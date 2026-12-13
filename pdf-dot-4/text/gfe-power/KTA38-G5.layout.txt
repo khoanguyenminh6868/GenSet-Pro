@@ -1,0 +1,154 @@
+Specification Sheet
+
+KTA38-G5
+
+Fuel Optimized
+
+Description                                          Cooling System – Gear driven centrifugal water
+                                                     pump. Large volume water passages provide
+The KTA38-Series benefits from years of              even flow of coolant around cylinder liners,
+technical development and improvement to             valves and injectors. Bypass thermostats
+bring customers an innovative and future proof       regulate coolant temperature. Spin-on corrosion
+diesel engine that keeps pace with ever              resistors check rust and corrosion, control acidity
+changing generator set requirements.                 and remove Impurities.
+
+Recognized globally for its performance under        Cylinder Block – Alloy cast iron with removable
+even the most severe climatic conditions, the        wet liners. Cross bolt support to main bearing
+KTA38-Series is widely acknowledged as the           cap provides extra strength and stability.
+most robust and cost-effective diesel engine in
+its power range for the generator set market.        Service and Support - G-Drive products are
+                                                     backed by an uncompromising level of technical
+Features                                             support and after sales service, delivered
+                                                     through a world class service network.
+Aftercooler – Large capacity after cooler
+results in cooler, denser intake air for more        Turbocharger – Cummins Turbo Technologies
+efficient combustion and reduced internal            (CTT) exhaust gas driven turbocharger mounted
+stresses for longer life.                            at top of engine provides more power, improved
+                                                     fuel economy, altitude compensation, and lower
+Fuel System – Cummins exclusive low-                 smoke and noise levels.
+pressure PT™ system with wear compensating
+pump and integral dual flyweight governor.
+Camshaft actuated fuel injectors give accurate
+metering and timing. Fuel lines are internal
+drilled passages in cylinder heads. Spin-on fuel
+filter.
+
+                            This engine has been     cummins.com
+                            designed in facilities
+                            certified to ISO9001
+                            and manufactured in
+                            facilities certified to
+                            ISO9001 or ISO9002.
+   This equipment has been designed and
+   tested to meet EU product safety
+   regulations. Material compliance
+   declaration is available upon request
+
+©2021 Cummins Inc. | KTA38-G5 (06/21)
+1500 rpm (50 Hz Ratings)
+
+   Gross engine output                    Net engine output                          Typical generator set output
+
+Standby Prime     Base                 Standby Prime         Base  Standby (ESP)              Prime (PRP)              Base (COP)
+
+     kWm/BHP                                   kWm/BHP             kWe          kVA        kWe  kVA                 kWe       kVA
+
+970/1300 880/1180 656/880              938/1258 858/1150 634/850      887       1109       811  1014                   600    750
+
+1800 rpm (60 Hz Ratings)
+
+   Gross engine output                    Net engine output                        Typical generator set output
+
+Standby Prime     Base                 Standby Prime       Base    Standby (ESP)           Prime (PRP)                 Base (COP)
+
+     kWm/BHP                                   kWm/BHP             kWe          kVA      kWe    kVA                 kWe       kVA
+
+-            -          -              -       -             -     -            -          -         -                 -      -
+
+General Engine Data                                             FR6140
+                                                                4 cycle, 60-degree Vee, turbocharged, aftercooled
+Fuel Rating                                                     159 mm (6.25 in.)
+Type                                                            159 mm (6.25 in.)
+Bore mm                                                         37.8 litre (2300 in.3)
+Stroke mm                                                       12 cylinder
+Displacement litre                                              35 amps
+Cylinder block                                                  24-volt
+Battery charging alternator                                     Direct Injection Cummins PT
+Starting voltage                                                Dual spin-on paper element fuel filters with water separator
+Fuel system                                                     Spin-on full flow filter
+Fuel filter                                                     135
+Lube oil filter type(s)                                         SAE 0
+Lube oil capacity (l)
+Flywheel dimensions
+
+ Coolpac Performance Data                                       Jacket Water and Charged Air Cooled
+                                                                50% ethylene glycol; 50% water
+  Cooling system design                                         210
+  Coolant ratio                                                 50
+  Coolant capacity (l)                                          24
+  Limiting ambient temp.** (°C)                                 14
+  Fan power (kWm)                                               Dry replaceable element with restriction indicator
+  Cooling system air flow (m3/s)**
+  Air cleaner type
+
+** @ 13 mm H20
+
+Fuel Consumption 1500 (50 Hz)                                         Fuel Consumption 1800 (60 Hz)
+
+%            kWm        BHP               L/hr US Gal./hr                  %          kWm       BHP                 L/hr US Gal./hr
+
+Standby Power           1300                                          Standby Power               -
+
+100          970        1180              228     60.3                     100        -           -                 -         -
+                        885                                                                       -
+Prime Power             590                                           Prime Power                 -
+                        295                                                                       -
+100          880                          209     55.1                     100        -                             -         -
+                        880                                                                       -
+75           660                          161     42.5                     75         -                             -         -
+
+50           440                          113     29.9                     50         -                             -         -
+
+25           220                          65      17.3                     25         -                             -         -
+
+Continuous Power                                                      Continuous Power
+
+100          656                          158     41.7                     100        -                             -         -
+
+                                                                                                                       cummins.com
+
+©2021 Cummins Inc. | KTA38-G5 (06/21)
+*Drawing for illustration purposes only.
+
+Weights and Dimensions
+
+Length  Width                             Height  Weight (dry)
+                                          mm      kg
+mm      mm
+                                          2463    4990
+3388.5  1752
+
+Ratings Definitions          Limited-Time Running         Prime Power (PRP):           Base Load (Continuous)
+                             Power (LTP):                                              Power (COP):
+Emergency Standby                                         Applicable for supplying
+Power (ESP):                 Applicable for supplying     power to varying electrical  Applicable for supplying
+                             power to a constant          load for unlimited hours.    power continuously to a
+Applicable for supplying     electrical load for limited  Prime Power (PRP) is in      constant electrical load for
+power to varying electrical  hours. Limited-Time          accordance with ISO 8528.    unlimited hours. Continuous
+load for the duration of     Running Power (LTP) is in    Ten percent overload         Power (COP) in accordance
+power interruption of a      accordance with ISO 8528.    capability is available in   with ISO 8528, ISO 3046,
+reliable utility source.                                  accordance with ISO 3046,    AS 2789, DIN6271 and
+Emergency Standby Power                                   AS 2789, DIN 6271 and        BS 5514.
+(ESP) is in accordance with                               BS 5514.
+ISO 8528. Fuel Stop power
+in accordance with
+ISO 3046, AS 2789,
+DIN 6271 and BS 5514.
+
+For more information contact your local Cummins distributor
+or visit cummins.com
+
+©2021 Cummins Inc. All rights reserved. Cummins is a registered trademark of Cummins Inc. PowerCommand, AmpSentry, InPower and “Our energy working for you.” are trademarks of
+Cummins Inc. Other company, product, or service names may be trademarks or service marks of others. Specifications are subject to change without notice.
+KTA38-G5 PD00000068 (06/21)
+

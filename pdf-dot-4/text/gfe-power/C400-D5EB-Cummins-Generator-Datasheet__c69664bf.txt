@@ -1,0 +1,130 @@
+Generator set data sheet
+| Model: | C400D5EB
+| Frequency: | 50 Hz
+| Fuel type: | Diesel
+| Spec sheet: | EMERS-5888-EN
+| Noise data sheet : | MSP-TBD
+| Cooling data sheet: | MCP-TBD
+| Prototype test summary | data
+| sheet: | PTS-TBD
+| Alternator data sheet: | ADS-305
+| Standby | Prime
+| Fuel consumption | kVA (kW) | kVA (kW)
+| Ratings | 400 (320) | 364 (291)
+| Load | 1/4 | 1/2 | 3/4
+| Full | 1/4 | 1/2 | 3/4
+Full
+| Gal (UK)/hr | 7.3 | 12.2 | 16.2 | 20 | 7.1 | 11.5 | 15.3 | 18.5
+| L/hr | 33.1 | 55.3 | 73.5 | 100.9 | 28.6 | 52.9 | 72 | 89.2
+| Engine | Standby rating
+| Prime | rating
+| Engine manufacturer | Cummins
+| Engine model | QSZ13-G7
+| Configuration | 4 cycle; in-line 6 cylinder diesel
+| Aspiration | Turbocharged and charge air-cooled
+| Gross engine power output, kWm | 419 | 366
+| BMEP at set rated load, kPa | 2578 | 2258
+| Bore, mm | 130
+| Stroke, mm | 163
+| Rated speed, rpm | 1500
+| Piston speed, m/s | 8.1
+| Compression ratio | 17:1
+| Lube oil capacity, L | 75.33
+| Overspeed limit, rpm | 1500 ±10%
+| Regenerative power, kW | 33
+| Governor type | Electronic
+| Starting voltage | 24 Volts DC
+Fuel flow
+| Maximum fuel | flow, L/hr | 247
+| Maximum fuel | inlet restriction, mm Hg | 203
+| Maximum fuel | inlet temperature, °C | 71
+power.cummins.com
+©2021 Cummins Inc. | EMERD-6301-EN (06/21)
+| Air | Standby rating
+| Prime | rating
+| Combustion air, m3/min | 29.9 | 28.6
+| Maximum air cleaner restriction, kPa | 3.2 – 6.2
+Exhaust
+| Exhaust gas flow at set rated load, kg/min | 36.9 | 35.1
+| Exhaust gas temperature, °C | 513 | 491
+| Maximum exhaust back pressure, kPa | 13
+Standard set-mounted radiator cooling
+| Ambient design, °C | 50
+| Fan load, kWm | 14.2
+| Coolant capacity (with radiator), L | 77.1
+| Cooling system air flow, m3/sec @ 12.7 mm H2O | 8.1
+| Total heat rejection**, Btu/min | 16700 | 13700
+| Maximum cooling air flow static restriction mm H2O | 25.4
+*Based on cooling air flow static restriction 12.7mmH2O
+| **Total heat rejection includes jacket water circuit, aftercooler circuit, | fuel circuit,
+| heat | radiated
+| to | room.
+| Weights* | Open
+Enclosed
+| Unit dry weight kgs | 3884 | 5020/4813**
+| Unit wet weight kgs | 3934 | 5070/4863**
+| * Weights represent a set with standard | features.
+| See | outline
+| drawing for weights | of
+| other | configurations.
+**Weights are for 4-point chassis lift.
+| Dimensions | Length
+| Width | Height
+| Standard open set dimensions mm | 3376 | 1500 | 2191
+| Enclosed set standard dimensions mm | 5095/5095** | 1564/1564** | 2441/2330**
+**Dimensions are for 4-point chassis lift.
+Genset outline
+Open set
+Enclosed set
+| Outlines are for illustrative purposes only. | Please
+| refer | to
+| the | genset
+| outline | drawing
+| for | an
+| exact | representation
+| of | this
+model.
+power.cummins.com
+©2021 Cummins Inc. | EMERD-6301-EN (06/21)
+| Alternator | data
+| Connection | Temp rise ºC
+| Duty | Alternator
+Voltage
+| Wye, 3-phase | 163/125 C
+| S/P | HC5C | 190-220V,380-440V
+| Wye, 3-phase | 150/105 C
+| S/P | HC5C | 190-220V,380-440V
+Ratings definitions
+| Emergency Standby | Limited-Time Running
+| Prime Power (PRP): | Base Load (Continuous)
+| Power (ESP): | Power (LTP):
+Power (COP):
+| Applicable for supplying | Applicable for supplying | Applicable for supplying | Applicable for supplying
+| power to varying | power to a constant
+| power to varying electrical | power continuously to a
+| electrical load for the | electrical load for limited
+| load for unlimited hours. | constant electrical load for
+| duration of power | hours. Limited-Time
+| Prime Power (PRP) is in | unlimited hours. Continuous
+| interruption of a reliable | Running Power (LTP) is in | accordance with ISO 8528.
+Power (COP) is in
+| utility source. Emergency | accordance with ISO 8528.
+| Ten percent overload | accordance with ISO 8528,
+| Standby Power (ESP) is | capability is available in | ISO 3046, AS 2789,
+| in accordance with ISO | accordance with ISO 3046, | DIN 6271 and BS 5514.
+| 8528. Fuel stop power in | AS 2789, DIN 6271 and
+| accordance with | BS 5514.
+ISO 3046, AS 2789,
+DIN 6271 and BS 5514.
+Formulas for calculating full load currents:
+| Three phase output | Single phase output
+| kW x 1000 | kW x SinglePhaseFactor x 1000
+| Voltage x 1.73 x 0.8 | Voltage
+For more information contact your local Cummins distributor
+or visit power.cummins.com
+| ©2021 Cummins Inc. All rights reserved. Cummins is a registered trademark of Cummins Inc. PowerCommand, AmpSentry, InPower | and “Our energy working
+| for | you.”
+| are | trademarks
+of
+| Cummins Inc. Other company, product, or service names may be trademarks or service marks of others. Specifications are subject to | change without notice.
+EMERD-6301-EN (06/21)

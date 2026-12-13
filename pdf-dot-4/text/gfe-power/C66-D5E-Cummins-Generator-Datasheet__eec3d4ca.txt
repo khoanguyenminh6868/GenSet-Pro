@@ -1,0 +1,120 @@
+Generator set data sheet
+| Model: | C66 D5e (B3.3)
+| Frequency: | 50 Hz
+| Fuel type: | Diesel
+| Spec sheet: | S-6282-EN
+| Noise data sheet (open): | MSP-3027
+| Airflow data sheet: | MCP-2023
+| Standby | Prime
+| Fuel consumption | kVA (kW) | kVA (kW)
+| Ratings | 66 (53) | 60 (48)
+| Load | 1/4 | 1/2 | 3/4
+| Full | 1/4 | 1/2 | 3/4
+Full
+| US gph | 1.3 | 2.1 | 3.2 | 4.3 | 1.2 | 1.9 | 2.8 | 3.7
+| L/hr | 4.8 | 7.8 | 12 | 16.2 | 4.5 | 7.3 | 10.6 | 14
+| Engine | Standby rating
+| Prime | rating
+| Engine manufacturer | Cummins
+| Engine model | 4BTAA3.3-G14
+| Configuration | In-line; 4 cylinder diesel
+| Aspiration | Turbocharged and after-cooled
+| Gross engine power output, kWm | 62.6 | 58
+| BMEP at set rated load, kPa | 1538 | 1428
+| Bore, mm | 95
+| Stroke, mm | 115
+| Rated speed, rpm | 1500
+| Piston speed, m/s | 5.75
+| Compression ratio | 19:1
+| Lube oil capacity, L | 8
+| Overspeed limit, rpm | 1650
+| Regenerative power, kW | N/A
+| Governor type | Mechanical as standard
+| Starting voltage | 12 V DC
+Fuel flow
+| Maximum fuel | flow, L/hr | 45
+| Maximum fuel | inlet restriction, mm Hg
+| (clean | filter) | 101.6
+| Maximum fuel | inlet temperature, °C | 70
+power.cummins.com
+©2017 Cummins Inc. | D-6281-EN (11/19)
+| Air | Standby
+| rating | Prime
+rating
+| Combustion air, m3/min | 4.92 | 4.47
+| Maximum air cleaner restriction, kPa | 2.5
+Exhaust
+| Exhaust gas flow at set rated load, m3/min | 13.02 | 11.63
+| Exhaust gas temperature, °C | 497 | 492
+| Maximum exhaust back pressure, kPa | 10
+Standard set-mounted radiator cooling
+| Ambient design, °C @ 12.7mm H2O | 55
+| Fan load, kWm | 2 +/- 1
+| Coolant capacity (with radiator), L | 10.7
+| Cooling system air flow, m3/sec @ 12.7 mm H2O | 1.611
+| Total heat rejection, Btu/min | 1877 | 1734
+| Maximum cooling air flow static restriction, mm H2O | 25.4
+| Weights | Open
+Enclosed
+| Unit dry weight, kg (standard skid) | 1019 | 1423
+| Unit wet weight, kg (standard skid) | 1107 | 1511
+| Unit dry weight, kg (optional skid) | 1237 | 1640
+| Unit wet weight, kg (optional skid) | 1325 | 1728
+| Dimensions | Length
+| Width | Height
+| Open set dimensions (standard skid) | 2050 | 967 | 1510
+| Enclosed set dimensions (standard skid) | 2270 | 975 | 1920
+| Open set dimensions (optional skid) | 2270 | 967 | 1720
+| Enclosed set dimensions (optional skid) | 2270 | 975 | 2115
+power.cummins.com
+©2017 Cummins Inc. | D-6281-EN (11/19)
+Genset outline
+Open set
+Enclosed set
+| Outlines are for illustrative | purposes only. Please
+| refer | to
+| the genset | outline
+| drawing | for an exact representation
+of this model.
+| Alternator | data
+| Connection1 | Temp rise ºC | Duty2
+| Alternator | Voltage
+| Wye, 3-phase | 163/125
+| S/P | UCI22 4F/UC224E | 380-415
+| Wye, 3-phase | 150/105
+| S/P | UCI22 4G/UC224F | 380-415
+power.cummins.com
+©2017 Cummins Inc. | D-6281-EN (11/19)
+Ratings definitions
+| Emergency Standby | Limited-Time running
+| Prime Power (PRP): | Base load (Continuous)
+| Power (ESP): | Power (LTP):
+Power (COP):
+| Applicable for supplying | Applicable for supplying | Applicable for supplying | Applicable for supplying
+| power to varying electrical | power to a constant
+| power to varying electrical | power continuously to a
+| load for the duration of | electrical load for limited
+| load for unlimited hours. | constant electrical load for
+| power interruption of a | hours. Limited-Time
+| Prime Power (PRP) is in | unlimited hours. Continuous
+| reliable utility source. | Running Power (LTP) is in | accordance with ISO 8528.
+Power (COP) is in
+| Emergency Standby Power | accordance with ISO 8528.
+| Ten percent overload | accordance with ISO 8528,
+| (ESP) is in accordance with | capability is available in | ISO 3046, AS 2789 and
+| ISO 8528. Fuel Stop power | accordance with ISO 3046, | DIN 6271.
+| in accordance with | AS 2789 and DIN 6271.
+ISO 3046, AS 2789 and
+DIN 6271.
+Formulas for calculating full load currents:
+| Three phase output | Single phase output
+| kW x 1000 | kW x SinglePhaseFactor x 1000
+| Voltage x 1.73 x 0.8 | Voltage
+For more information contact your local Cummins distributor
+or visit power.cummins.com
+| ©2017 Cummins Inc. All rights reserved. Cummins is a registered trademark of Cummins Inc. PowerCommand, AmpSentry, InPower | and “Our energy working
+| for | you.”
+| are | trademarks
+of
+| Cummins Inc. Other company, product, or service names may be trademarks or service marks of others. Specifications are subject to | change without notice.
+D-6281-EN (11/19)

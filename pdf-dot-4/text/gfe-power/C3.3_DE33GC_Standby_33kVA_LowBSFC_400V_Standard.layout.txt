@@ -1,0 +1,112 @@
+Cat® DE33GC
+
+Diesel Generator Sets
+
+Standby: 50 Hz & 60 Hz                                             Engine Model               Cat® C3.3 Inline 4-stroke Diesel
+  Image shown might not reflect actual configuration               Bore x Stroke          105.0 mm x 127.0 mm (4.1 in x 5.0 in)
+                                                                   Displacement
+                                                                   Compression Ratio                    3.3 L (201.4 in³)
+                                                                   Aspiration                                 19.25:1
+                                                                   Fuel Injection System
+                                                                   Governor                           Naturally Aspirated
+                                                                                                               Inline
+
+                                                                                                           Mechanical
+
+                          Standby
+
+  Model  50 Hz kVA (ekW)                              60 Hz kVA (ekW)                     Emission Strategy
+DE33 GC                                                                                        Low BSFC
+         33.0 (26.,4)                                 37.5 (30.0)
+
+PACKAGE PERFORMANCE                                                     50 Hz                        Standby     60 Hz
+Performance                                                            33.0 kVA                     Low BSFC    37.5 kVA
+                                                                       26.4 kW                                  30.0 kW
+Genset power rating
+Genset power rating with fan @ 0.8 power factor                        P2490B                                   P2490A
+Emissions
+Performance number                                                                                  50 (13.2)
+Fuel Consumption
+Fuel tank capacity, litres (US gal)                                    7.9 (2.1)                                9.8 (2.6)
+100% load with fan, L/hr (gal/hr)                                      5.8 (1.5)                                6.8 (1.8)
+75% load with fan, L/hr (gal/hr)                                       4.1 (1.1)                                5.1 (1.3)
+50% load with fan, L/hr (gal/hr)
+Cooling System1                                                        69.6 (2458)                              90.6 (3200)
+Radiator air flow, m³/min (cfm)
+Total coolant capacity, L (gal)                                                                     10.2 (2.7)
+Inlet Air
+Max. combustion air intake restriction, kPa (in H2O)                                                6.5 (26.1)
+Combustion air inlet flow rate, m³/min (cfm)
+Exhaust System                                                                            2.2 (76)              2.6 (91)
+Exhaust stack gas temperature, °C (°F)
+Exhaust gas flow rate, m³/min (cfm)                                    520 (968)                                530 (986)
+Exhaust system backpressure (maximum allowable), kPa (in. water)       5.8 (205)                                6.6 (233)
+Heat Rejection                                                         8.0 (2.4)                                10.0 (3.0)
+Heat rejection to jacket water, kW (Btu/min)
+Heat rejection to alternator, kW (Btu/min)                             18.0 (1024)                              22.0 (1251)
+Heat rejection to atmosphere from engine, kW (Btu/min)                  3.3 (188)                                3.7 (210)
+Heat rejection to exhaust (total) kW (Btu/min)                           6 (342)                                  6 (342)
+
+LEHE2683-00                                                            25.0 (1423)                              34.0 (1935)
+DE33 GC Diesel Generator Sets
+Electric Power
+
+Alternator2                        380       50 Hz                       400   480          440       60 Hz       380         240
+Voltages                           44          415                       49                            220        37          44
+Motor starting capability @ 30%   50.1         53                       47.6   59           50          50       50.6        87.6
+Voltage Dip, skVA                163/27       45.9                     163/27                          98.4     163/27      163/27
+Current, amps                                163/27                            45.1         49.2     163/27
+Temperature Rise, °C
+Frame Size                                                                     163/27 163/27
+Excitation
+                                                                               A1737L4
+
+                                                                                     S.E
+
+WEIGHTS & DIMENSIONS
+
+                                                                                                             C
+
+                                 A                                                                B
+
+Note: General configuration not to be used for installation. See general dimension drawings for detail.
+
+  Dim “A”                         Dim “B”                                       Dim “C”                      Dry Weight
+
+     mm (in)                        mm (in)                                        mm (in)                         kg (lb)
+
+1945 (77.3)                      870 (34.3)                                    1238 (48.7)                   959 (14,700)
+
+#Weight includes standard generator, Enclosure and Integral Tank base
+
+APPLICABLE CODES AND STANDARDS:                                        DEFINITIONS AND CONDITIONS
+
+AS1359, NFPA37, NFPA70, NFPA99, NFPA110, IEC 60034-1,                  1 For ambient and altitude capabilities consult your Cat dealer.
+ISO 3046, ISO 8528, 2006/95/EC, 2006/42/EC, 2004/108/EC.                Air flow restriction (system) is added to existing restriction
+Note: Codes may not be available in all model configurations.           from factory.
+Please consult your local Cat Dealer representative
+for availability.                                                      2 .Generator temperature rise is based on a 27°C ambient per
+                                                                        NEMA MG1-32.
+STANDBY: Output available with varying load for the duration
+of the interruption of the normal source power. Average power
+output is 70% of the standby power rating. Typical operation
+is 200 hours per year, with maximum expected usage of
+500 hours per year.
+
+RATINGS: Ratings are based on SAE J1349 standard
+conditions. These ratings also apply at ISO 3046
+standard conditions.
+
+LFHE 2576-01 (11/20)                                                                                                            www.cat.com/electricpower
+                                                                                                                                            ©2020 Caterpillar
+
+                                                                                                                                           All rights reserved.
+
+                                                                             Materials and specifications are subject to change without notice.
+
+                                                                              The International System of Units (SI) is used in this publication.
+                                 CAT, CATERPILLAR, LET’S DO THE WORK, their respective logos, “Caterpillar Corporate Yellow”
+
+                                       the “Power Edge” and Cat “Modern Hex” trade dress as well as corporate and product identity
+                                                    used herein, are trademarks of Caterpillar and may not be used without permission.
+

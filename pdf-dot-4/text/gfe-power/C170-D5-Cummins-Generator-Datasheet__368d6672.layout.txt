@@ -1,0 +1,152 @@
+Generator set data sheet
+
+Model:            C170 D5
+Frequency:        50
+Fuel type:        Diesel
+
+Spec sheet:                                                         SS28-CPGK
+Noise data sheet (open/enclosed):                                   ND50-CS550
+Airflow data sheet:                                                 AF50-550
+Derate data sheet (open/enclosed):                                  TBD
+Transient data sheet:                                               TD50-550
+
+Fuel consumption  Standby              1/2                   3/4    Full        Prime              1/2          3/4    Full
+                                       6.1                   8.3    10.5                           5.3          8.1    9.5
+Ratings           kVA (kW)             23.20                 31.50  39.60       kVA (kW)           20.00        30.60  36.00
+Load              170 (136)                                                     155 (124)
+gph               1/4                                                           1/4
+L/hr              4.0                                                           3.2
+                  15.20                                                         12.10
+
+Engine                                                              Standby                               Prime
+                                                                    rating                                rating
+Engine manufacturer
+Engine model                                                        TCL
+Configuration
+Aspiration                                                          6BTAA5.9-G7
+Gross engine power output, kWm
+BMEP at set rated load, kPa                                         4-cycle, In-line, 6-cylinder,
+Bore, mm
+Stroke, mm                                                          Turbocharged and charged air cooled
+Rated speed, rpm
+Piston speed, m/s                                                   160                                   145
+Compression ratio
+Lube oil capacity, L                                                2178                                  1972
+Overspeed limit, rpm
+Regenerative power, kW                                              102
+Governor type
+Starting voltage                                                    120
+
+Fuel flow                                                           1500
+
+Maximum fuel flow, L/hr                                             6
+Maximum fuel inlet restriction, mm Hg
+Maximum fuel inlet temperature, °C                                  16.5 :1
+
+                                                                    16.4
+
+                                                                    1800
+
+                                                                    NA
+
+                                                                    Electronic
+
+                                                                    12V
+
+                                                                    45
+                                                                    101 / 203 (clean / dirty filter)
+                                                                    71
+
+                                                                                                                  cumminspower.com
+
+©2013 Cummins Power Generation Inc. | EMERD-5836a-EN (11/13
+Air                                                           Standby                                       Prime
+                                                              rating                                        rating
+Combustion air, m3/min                                        12.43                                         11.81
+Maximum air cleaner restriction, kPa                          4
+
+Exhaust                                                       32.37                                         31.12
+                                                              533                                           517
+Exhaust gas flow at set rated load, m3/min                    10.25
+Exhaust gas temperature, °C
+Maximum exhaust back pressure, kPa
+
+Standard set-mounted radiator cooling                         50                                            2900
+                                                              9.8
+Ambient design, °C                                            22.1
+Fan load, kWm                                                 3.77
+Coolant capacity (with radiator), L                           3128
+Cooling system air flow, m3/sec @ 12.7 mmH2O                  12.7
+Total heat rejection, Btu/min
+Maximum cooling air flow static restriction mm H2O
+
+Weights*                                                      Open          Enclosed
+
+Unit dry weight kgs                                           1635          2390
+
+Unit wet weight kgs                                           1650          2400
+
+* Weights represent a set with standard features. See outline drawing for weights of other configurations.
+
+Dimensions                                                    Length        Width                                   Height
+
+Standard open set dimensions                                  2537          1090                                    1846
+Standard enclosed set dimensions                              3460          1090                                    2387
+
+Genset outline
+
+                                                              Open set
+
+                                                              Enclosed set
+
+Outlines are for illustrative purposes only. Please refer to the genset outline drawing for an exact representation of this model.
+
+                                                                                                                   cumminspower.com
+
+©2013 Cummins Power Generation Inc. | EMERD-5836a-EN (11/13)
+Alternator data                      Temp rise ºC         Duty2         Alternator                                                 Voltage
+                                          163             ESP           UCI274F                                         190-208 & 380 - 416 V
+          Connection1                     150             ESP           UCI274G                                         190-208 & 380 - 416 V
+              WYE                         125             PRP           UCI274F                                         190-208 & 380 - 416 V
+              WYE                         105             PRP           UCI274G                                         190-208 & 380 - 416 V
+              WYE
+              WYE
+
+Ratings definitions                  Limited-time running power         Prime power (PRP):                              Base load (continuous)
+                                     (LTP):                                                                             power (COP):
+Emergency standby power                                                 Applicable for supplying power
+(ESP):                               Applicable for supplying power     to varying electrical load for                  Applicable for supplying
+                                     to a constant electrical load for  unlimited hours. Prime Power                    power continuously to a
+Applicable for supplying power to    limited hours. Limited Time        (PRP) is in accordance with ISO                 constant electrical load for
+varying electrical load for the      Running Power (LTP) is in          8528. Ten percent overload                      unlimited hours. Continuous
+duration of power interruption of a  accordance with ISO 8528.          capability is available in                      Power (COP) is in accordance
+reliable utility source. Emergency                                      accordance with ISO 3046,                       with ISO 8528, ISO 3046, AS
+Standby Power (ESP) is in                                               AS 2789, DIN 6271 and BS                        2789, DIN 6271 and BS 5514.
+accordance with ISO 8528. Fuel                                          5514.
+Stop power in accordance with
+ISO 3046, AS 2789, DIN 6271 and
+BS 5514.
+
+Formulas for calculating full load currents:
+
+Three phase output                   Single phase output
+
+     kW x 1000                       kW x SinglePhaseFactor x 1000
+Voltage x 1.73 x 0.8                                 Voltage
+
+See your distributor for more information.                                                                              cumminspower.com
+Cummins Power Generation
+Manston Park, Columbus Avenue
+Manston, Ramsgate
+Kent CT12 5BF, UK
+Telephone: +44 (0) 1843 255000
+Fax +44 (0) 1843 255902
+E-mail: cpg.uk@cummins.com
+Web: www.cumminspower.com
+
+©2013 Cummins Power Generation Inc. All rights reserved.
+Cummins Power Generation and Cummins are registered trademarks of Cummins Inc. PowerCommand, AmpSentry, InPower
+and “Our energy working for you.” are trademarks of Cummins Power Generation. Other company, product, or service names
+may be trademarks or service marks of others. Specifications are subject to change without notice.
+EMERD-5836a-EN (11/13)
+

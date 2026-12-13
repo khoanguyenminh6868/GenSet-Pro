@@ -1,0 +1,345 @@
+UCI274E - Winding 311 Single Phase
+          Technical Data Sheet
+APPROVED DOCUMENT
+           UCI274E
+
+SPECIFICATIONS & OPTIONS
+
+STANDARDS                                                                      WINDINGS & ELECTRICAL PERFORMANCE
+                                                                               All generator stators are wound to 2/3 pitch. This
+Stamford industrial generators meet the requirements of                        eliminates triplen (3rd, 9th, 15th …) harmonics on the
+BS EN 60034 and the relevant section of other                                  voltage waveform and is found to be the optimum design
+international standards such as BS5000, VDE 0530,                              for trouble-free supply of non-linear loads. The 2/3 pitch
+NEMA MG1-32, IEC34, CSA C22.2-100, AS1359.                                     design avoids excessive neutral currents sometimes seen
+Other standards and certifications can be considered on                        with higher winding pitches, when in parallel with the
+request.                                                                       mains. A fully connected damper winding reduces
+                                                                               oscillations during paralleling. This winding, with the 2/3
+VOLTAGE REGULATORS                                                             pitch and carefully selected pole and tooth designs,
+                                                                               ensures very low waveform distortion.
+SX460 AVR - STANDARD
+With this self excited control system the main stator                          TERMINALS & TERMINAL BOX
+supplies power via the Automatic Voltage Regulator (AVR)                       Standard generators are reconnectable with 12 ends
+to the exciter stator. The high efficiency semiconductors of                   brought out to the terminals, which are mounted on a
+the AVR ensure positive build-up from initial low levels of                    cover at the non-drive end of the generator. A sheet steel
+residual voltage.                                                              terminal box contains the AVR and provides ample space
+The exciter rotor output is fed to the main rotor through a                    for the customers' wiring and gland arrangements. It has
+three phase full wave bridge rectifier. This rectifier is                      removable panels for easy access.
+protected by a surge suppressor against surges caused,
+for example, by short circuit.                              APPROVED DOCUMENT  SHAFT & KEYS
+                                                                               All generator rotors are dynamically balanced to better
+AS440 AVR                                                                      than BS6861:Part 1 Grade 2.5 for minimum vibration in
+With this self-excited system the main stator provides                         operation. Two bearing generators are balanced with a
+power via the AVR to the exciter stator. The high                              half key.
+efficiency semi-conductors of the AVR ensure positive
+build-up from initial low levels of residual voltage.                          INSULATION/IMPREGNATION
+The exciter rotor output is fed to the main rotor through a                    The insulation system is class 'H'.
+three-phase full-wave bridge rectifier. The rectifier is                       All wound components are impregnated with materials
+protected by a surge suppressor against surges caused,                         and processes designed specifically to provide the high
+for example, by short circuit or out-of-phase paralleling.                     build required for static windings and the high mechanical
+The AS440 will support a range of electronic accessories,                      strength required for rotating components.
+including a 'droop' Current Transformer (CT) to permit
+parallel operation with other ac generators.                                   QUALITY ASSURANCE                               production
+                                                                               Generators are manufactured using
+MX341 AVR                                                                      procedures having a quality assurance level to
+This sophisticated AVR is incorporated into the Stamford                       BS EN ISO 9001.
+Permanent Magnet Generator (PMG) control system.
+The PMG provides power via the AVR to the main exciter,                        The stated voltage regulation may not be maintained in
+giving a source of constant excitation power independent                       the presence of certain radio transmitted signals. Any
+of generator output. The main exciter output is then fed to                    change in performance will fall within the limits of Criteria
+the main rotor, through a full wave bridge, protected by a                     'B' of EN 61000-6-2:2001. At no time will the steady-state
+surge suppressor. The AVR has in-built protection against                      voltage regulation exceed 2%.
+sustained over-excitation, caused by internal or external
+faults. This de-excites the machine after a minimum of 5                       DE RATES
+seconds.                                                                       All values tabulated on page 8 are subject to the following
+An engine relief load acceptance feature can enable full                       reductions
+load to be applied to the generator in a single step.
+                                                                               5% when air inlet filters are fitted.
+MX321 AVR                                                                      3% for every 500 metres by which the operating altitude
+The most sophisticated of all our AVRs combines all the                        exceeds 1000 metres above mean sea level.
+features of the MX341 with, additionally, over voltage                         3% for every 5 C by which the operational ambient
+protection built-in and short circuit current level                            temperature exceeds 40 C.
+adjustments as an optional facility.
+                                                                                Note: Requirement for operating in an ambient
+                                                                               exceeding 60 C must be referred to the factory.
+
+                                                                               NB Continuous development of our products entitles us to
+                                                                               change specification details without notice, therefore they
+                                                                               must not be regarded as binding.
+
+                                                                               Front cover drawing typical of product range.
+
+                                                              2
+                                             UCI274E
+
+                               WINDING 311 Single Phase
+
+CONTROL SYSTEM                 SEPARATELY EXCITED BY P.M.G.
+A.V.R.
+VOLTAGE REGULATION             MX321         MX341
+SUSTAINED SHORT CIRCUIT
+                               ± 0.5 %       ± 1.0 % With 4% ENGINE GOVERNING
+
+                               REFER TO SHORT CIRCUIT DECREMENT CURVES (page 7)
+
+CONTROL SYSTEM                 SELF EXCITED
+A.V.R.
+VOLTAGE REGULATION             SX460         AS440
+SUSTAINED SHORT CIRCUIT
+                               ± 1.0 %       ± 1.0 % With 4% ENGINE GOVERNING
+
+                               SERIES 4 CONTROL DOES NOT SUSTAIN A SHORT CIRCUIT CURRENT
+
+INSULATION SYSTEM                                                                CLASS H
+
+PROTECTION                                                                          IP23
+
+RATED POWER FACTOR                                                                  0.8
+
+STATOR WINDING                                                             DOUBLE LAYER CONCENTRIC
+
+WINDING PITCH                                           APPROVED DOCUMENT      TWO THIRDS
+
+WINDING LEADS                                                                       12
+
+STATOR WDG. RESISTANCE                       0.021 Ohms AT 22°C DOUBLE DELTA CONNECTED
+
+ROTOR WDG. RESISTANCE                                                      1.34 Ohms at 22°C
+
+EXCITER STATOR RESISTANCE                                                  20 Ohms at 22°C
+
+EXCITER ROTOR RESISTANCE                                                   0.091 Ohms PER PHASE AT 22°C
+
+R.F.I. SUPPRESSION             BS EN 61000-6-2 & BS EN 61000-6-4,VDE 0875G, VDE 0875N. refer to factory for others
+
+WAVEFORM DISTORTION                          NO LOAD < 1.5% NON-DISTORTING LINEAR LOAD < 5.0%
+
+MAXIMUM OVERSPEED                                                              2250 Rev/Min
+
+BEARING DRIVE END                                                          BALL. 6315-2RS (ISO)
+
+BEARING NON-DRIVE END                                                      BALL. 6310-2RS (ISO)
+
+WEIGHT COMP. GENERATOR                       1 BEARING                                                   2 BEARING
+WEIGHT WOUND STATOR
+WEIGHT WOUND ROTOR                           492 kg                                                      511 kg
+WR² INERTIA
+SHIPPING WEIGHTS in a crate                  180 kg                                                      180 kg
+PACKING CRATE SIZE
+                                              167.51 kg                                                   156.55 kg
+TELEPHONE INTERFERENCE                       1.3271 kgm2                                                 1.2765 kgm2
+COOLING AIR
+VOLTAGE DOUBLE DELTA                            525 kg                                                      539 kg
+VOLTAGE PARALLEL DELTA
+kVA BASE RATING FOR REACTANCE           123 x 67 x 103(cm)                                            123 x 67 x 103(cm)
+VALUES
+Xd DIR. AXIS SYNCHRONOUS                     50 Hz                                                       60 Hz
+
+                                             THF<2%                                                      TIF<50
+
+                                        0.514 m³/sec 1090 cfm                                         0.617 m³/sec 1308 cfm
+
+                               220/110       230/115                       240/120           220/110     230/115             240/120
+
+                               110           115                           120               110         115                 120
+
+                               85            85                            85                84          90                  96
+
+                               2.12          1.94                          1.78              2.50        2.45                2.40
+
+X'd DIR. AXIS TRANSIENT        0.19          0.17                          0.16              0.23        0.22                0.22
+
+X''d DIR. AXIS SUBTRANSIENT    0.13          0.12                          0.11              0.16        0.15                0.15
+
+Xq QUAD. AXIS REACTANCE        1.38          1.26                          1.16              1.62        1.59                1.56
+
+X''q QUAD. AXIS SUBTRANSIENT   0.17          0.15                          0.14              0.21        0.20                0.20
+
+XL LEAKAGE REACTANCE           0.07          0.07                          0.06              0.08        0.08                0.08
+
+X2 NEGATIVE SEQUENCE           0.14          0.13                          0.12              0.18        0.17                0.17
+
+X0 ZERO SEQUENCE               0.08          0.08                          0.07              0.10        0.10                0.10
+
+REACTANCES ARE SATURATED                                VALUES ARE PER UNIT AT RATING AND VOLTAGE INDICATED
+
+T'd TRANSIENT TIME CONST.                                                           0.032 s
+
+T''d SUB-TRANSTIME CONST.                                                           0.01 s
+
+T'do O.C. FIELD TIME CONST.                                                         0.85 s
+
+Ta ARMATURE TIME CONST.                                                             0.007 s
+
+SHORT CIRCUIT RATIO                                                                 1/Xd
+
+                                                        3
+50                  UCI274E
+Hz
+            Winding 311 Single Phase
+
+    SINGLE PHASE EFFICIENCY CURVES
+
+    APPROVED DOCUMENT
+
+    4
+60                  UCI274E
+Hz
+            Winding 311 Single Phase
+
+    SINGLE PHASE EFFICIENCY CURVES
+
+    APPROVED DOCUMENT
+
+    5
+                                                                                                  UCI274E
+
+                                                                                          Winding 311 Single Phase
+
+                                                                                    Locked Rotor Motor Starting Curve
+
+                                                                                                          50 Hz
+                                                                  MX SX 220V 230V
+                                              30                                              240V                                                                                      30  220V        230V        240V
+
+                                              25                                                                                                                                        25
+
+.                                                                                                                                         .
+
+                                              20                                                                                                                                        20
+
+P ER C EN T T R A N SIEN T V O L TA G E D IP  15                                                          APPROVED DOCUMENT               P ER C EN T T R A N SIEN T V O L TA G E D IP  15
+
+                                              10                                                                                                                                        10
+
+                                              5                                                                                                                                         5
+
+                                              0                                                                                                                                         0
+
+                                                  0  40  80  120  160               200  240  280         320                                                                               0 20 40 60 80 100 120 140 160 180 200 220 240 260
+
+                                                                  LOCKED ROTOR kVA                                                                                                                                                                              LOCKED ROTOR kVA
+
+                                                                                                                           60 Hz
+                                                                  MX SX 220V
+                                              30                                              230V  240V                                                                                30        220V        230V  240V
+
+                                              25                                                                                                                                        25
+
+.                                                                                                                                         .
+
+                                              20                                                                                                                                        20
+
+P ER C EN T T R A N SIEN T V O L TA G E D IP  15                                                                                          P ER C EN T T R A N SIEN T V O L TA G E D IP  15
+
+                                              10                                                                                                                                        10
+
+                                              5                                                                                                                                         5
+
+                                              0                                                                                                                                         0
+
+                                                0 20 40 60 80 100 120 140 160 180 200 220 240 260 280 300 320                                                                             0 20 40 60 80 100 120 140 160 180 200 220 240
+
+                                                                                                                     LOCKED ROTOR kVA                                                                                                                          LOCKED ROTOR kVA
+
+                                                                                                                                       6
+                                         UCI274E
+
+                                      Winding 311 Single Phase
+Single Phase Short Circuit Decrement Curve. No-load Excitation at Rated Speed
+
+                             Based on Double Delta connection.
+
+50  10000
+Hz
+
+                                                                                      SYMMETRICAL
+                                                                                      ASYMMETRICAL
+
+    CURRENT (Amps)1000
+
+                    100      0.01        TIME (secs) 0.1APPROVED DOCUMENT          1                        10
+                      0.001
+
+    Sustained Short Circuit = 1545 Amps
+
+60  10000
+Hz
+
+                                                                                      SYMMETRICAL
+                                                                                      ASYMMETRICAL
+
+    CURRENT (Amps)1000
+
+                    100
+
+                    0.001    0.01        TIME (secs) 0.1                           1                        10
+
+    Sustained Short Circuit = 1545 Amps
+
+                             Note
+                             The following multiplication factors should be used to adjust the values from
+                             curve between time 0.001 seconds and the minimum current point in respect
+                             of nominal operating voltage :
+
+                                   Voltage                  Factor
+                                    220V                    X 1.00
+                                    230V                    X 1.05
+                                    240V                    X 1.09
+
+                             The sustained current value is constant irrespective
+                             of voltage level
+
+                                            7
+            UCI274E
+
+    Winding 311 Single Phase
+
+    Class - Temp Rise Cont. F - 105/40°C       RATINGS                 Cont. F - 105/40°C  Cont. H - 125/40°C
+                                        0.8pf                                   1.0pf               1.0pf
+                                               Cont. H - 125/40°C
+                                                        0.8pf
+
+50  Double Delta (V) 220 230 240 220 230 240 220 230 240 220 230 240
+
+    Parallel Delta (V) 110 115 120 110 115 120 110 115 120 110 115 120
+                     kVA 75.0 75.0 75.0 85.0 85.0 85.0 75.0 75.0 75.0 85.0 85.0 85.0
+                      kW 60.0 60.0 60.0 68.0 68.0 68.0 75.0 75.0 75.0 85.0 85.0 85.0
+
+        Efficiency (%) 83.5 83.8 84.1 82.8 83.3 83.6 87.1 87.4 87.6 86.5 86.9 87.2
+              kW Input 71.9 71.6 71.3 82.1 81.6 81.3 86.1 85.8 85.6 98.3 97.8 97.5
+
+    Class - Temp Rise Cont. F - 105/40°C Cont. H - 125/40°C Cont. F - 105/40°C Cont. H - 125/40°CAPPROVED DOCUMENT
+    0.8pf                                                       0.8pf  1.0pf               1.0pf
+
+60  Double Delta (V) 220 230 240 220 230 240 220 230 240 220 230 240
+
+    Parallel Delta (V) 110 115 120 110 115 120 110 115 120 110 115 120
+                     kVA 76.5 80.0 84.0 84.0 90.0 96.0 76.5 80.0 84.0 84.0 90.0 96.0
+                      kW 61.2 64.0 67.2 67.2 72.0 76.8 76.5 80.0 84.0 84.0 90.0 96.0
+
+        Efficiency (%) 83.1 83.4 83.6 82.6 82.8 82.9 86.5 86.8 87.0 86.1 86.2 86.4
+              kW Input 73.6 76.7 80.4 81.4 87.0 92.6 88.4 92.2 96.6 97.6 104.4 111.1
+
+                                               DIMENSIONS
+
+                                               8
+APPROVED DOCUMENT
+
+                                Head Office Address:
+
+                      Barnack Road, Stamford
+                       Lincolnshire, PE9 2NB
+
+                            United Kingdom
+                     Tel: +44 (0) 1780 484000
+                     Fax: +44 (0) 1780 484100
+
+          www.cumminsgeneratortechnologies.com
+
+       Copyright 2010, Cummins Generator Technologies Ltd, All Rights Reserved
+Stamford and AvK are registered trade marks of Cummins Generator Technologies Ltd
+
+      Cummins and the Cummins logo are registered trade marks of Cummins Inc.
+
+                                                                                                                  UCI274E-311-1P-TD-EN-SG-A
+

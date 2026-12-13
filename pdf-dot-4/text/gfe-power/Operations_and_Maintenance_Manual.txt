@@ -1,0 +1,1066 @@
+DIESEL GENERATOR SET
+OPERATIONS & MAINTENANCE
+MANUAL
+Table of Contents
+| PRODUCT IDENTIFICATION INFORMATION | .........................................................................................................3.
+| Generator Set Identification Numbers | ...............................................................................................................3.
+| FOREWARD | ...............................................................................................................................................................................4..
+| SAFETY PRECAUTIONS | ......................................................................................................................................................5..
+| 1 INTRODUCTION | .....................................................................................................................................................................8
+| 1.1 Generator Names | ......................................................................................................................................................8...
+| 1.2 Genset Power Rating | ..............................................................................................................................................8..
+| 1.3 Genset Configuration | ..............................................................................................................................................8.
+| 1.4 Name Plate | ......................................................................................................................................................................9
+| 1.5 Documents and Accessories | ............................................................................................................................9....
+| 2. GENSET INSTALLATION | ...............................................................................................................................................1. 0
+| 2.1 Adequate Ventilation | .............................................................................................................................................1. 0
+| 2.2 Outdoor Installation | ...............................................................................................................................................1. 0
+| 2.3 Positioning Walk | -in Containers | ......................................................................................................................1..1
+| 2.4 Foundations and Vibration Isolation | ...........................................................................................................1. 1
+| 2.5 Genset Storage | .........................................................................................................................................................1..1.
+| 2.6 Machine Room Layout | ...........................................................................................................................................11
+| 2.7 Unit -Mounted Radiator Cooling | ....................................................................................................................1..2
+| 2.8 Remote Radiator Cooling | ....................................................................................................................................12
+| 3. EXHAUST SYSTEM INSTALLATION | .......................................................................................................................1..3
+| 3.1 Flexible Exhaust Connection | ...........................................................................................................................1..3.
+| 3.2 Condensation Trap | ..................................................................................................................................................1. 3
+| 3.3 Exhaust Piping | .........................................................................................................................................................1..3.
+| 3.4 Exhaust Silencers | ....................................................................................................................................................1..4
+| 3.5 Exhaust Outlet | .........................................................................................................................................................1..4.
+| 3.6 Backpressure | ...........................................................................................................................................................1..4..
+| 4. FUEL SYSTEM INSTALLATION | ................................................................................................................................1..5
+| 4.1 Main Fuel Tank | .........................................................................................................................................................1..5.
+| 4.2 Tank Location | ...........................................................................................................................................................1..5.
+| 4.3 Day Tank | .........................................................................................................................................................................16
+| 4.4 Fuel Lines | ......................................................................................................................................................................16
+| 4.5 Fuel Filtration | ...........................................................................................................................................................1..6.
+| 4.6 Auxiliary Fuel Pumps | ............................................................................................................................................1. 6
+| 4.7 Fuel Quality | ................................................................................................................................................................1..6
+1
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+| 5. GENSET OPERATIONS | .................................................................................................................................................1..7
+| 5.1 General Operating Instructions | ......................................................................................................................1..7
+| 5.2 Pre -Start Inspection | ...............................................................................................................................................1. 7
+| 5.3 Starting Procedure | .................................................................................................................................................1. 7
+| 5.4 Running Under Load | ............................................................................................................................................1. 7
+| 5.5 Stopping Procedure | ...............................................................................................................................................1. 8
+| 5.6 Cold Weather Operation | ......................................................................................................................................18
+| 5.7 Logbook Procedures | .............................................................................................................................................1. 8
+| 5.8 Load Testing | ..............................................................................................................................................................1..8.
+| 6. CONTROL MODULE OPERATION GUIDE | .........................................................................................................19
+| 6.1 DSE3110 Control Module | ........................................................................................................................................19
+| 6.2 DSE4520 Control Module | ....................................................................................................................................19
+| 6.3 DSE6120 and DSE7320 Control Modules | ................................................................................................2..0
+| 6.4 Other Control Systems | ..........................................................................................................................................21
+| 7. MAINTENENCE | ................................................................................................................................................................2..2
+| 7.1 Scheduled Service Intervals | ............................................................................................................................2..2.
+| 7.2 Maintenance Records | ..........................................................................................................................................2. 4
+| 8. TROUBLESHOOTING GUIDE | ....................................................................................................................................25
+| 9. WARRANTY | ..........................................................................................................................................................................27
+| 10. REMARKS | ...........................................................................................................................................................................2. 8
+| Quick Safety & Operation Checklist | .......................................................................................................................2..9.
+2
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+PRODUCT IDENTIFICATION INFORMATION
+Accurate product identification is essential for service, spare parts ordering, and warranty
+support. Always record generator set details immediately upon unpacking.
+Generator Set Identification Numbers
+| Record the product identification numbers from the generator | set
+nameplate(s).
+| Model Designation | :
+| Specification Number | :
+| Serial Number | :
+| Accessory Description: | Accessory Number:
+| Controller Identification | Record the controller description from the generator set
+operation manual, spec sheet, or sales invoice.
+| Controller Description | :
+| Engine Identification | Record the product identification information from the
+engine nameplate.
+| Manufacturer | :
+| Model Designation | :
+| Serial Number | :
+| Alternator Identification | Record the product identification information from the
+engine nameplate.
+| Manufacturer | :
+| Model Designation | :
+| Serial Number | :
+3
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+FOREWARD
+| Thank you for choosing GFE Power Products | .
+This manual provides essential information for correct installation, operation, and
+maintenance. It also includes troubleshooting guidelines and critical safety precautions.
+This manual must always remain with the generator set.
+Most accidents occur during operation, maintenance, or repairs due to negligence of
+safety rules or improper procedures. These accidents can be prevented if potential
+| hazards are recogni | sed beforehand. Operators must be trained, competent, and aware of
+| risks. Only authori | sed personnel should carry out operation, maintenance, and repair.
+Before operating, maintaining, or repairing the generator set, carefully read and fully
+| understand all safety regulations and local requirements. Non | -compliant or inferior
+components must not be used, as they may cause injury or damage.
+The information in this manual reflects the product at the time of publication. Updates
+may occur without notice. Always provide the generator’s serial number (located on the
+nameplate) when ordering parts or seeking support.
+4
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+| SAFETY | PRECAUTIONS
+Read this section carefully before operating or maintaining the generator set. These
+precautions are critical for personal safety and to protect the generator.
+Daily Safety Checks
+| • | Inspect the generator and surrounding room before starting or after shutdown.
+| • | Look for leaks of fuel, coolant, or lubricants
+.
+| • | Check for unusual conditions such as loose parts, strange smells, or noises.
+| Fuel | Handling
+| • | Always shut down the generator before refuelling.
+| • | No smoking or open flames during refuelling.
+| • | Do not overfill the tank; allow space for expansion.
+| • | Tighten filler caps securely.
+| • | Only use recommended fuels and lubricants to avoid
+damage.
+Carbon Monoxide Hazard
+| • | Never run the generator in enclosed or poorly ventilated areas. Exhaust gases
+contain carbon monoxide, which is odourless, invisible, and potentially fatal. Always
+ensure proper ventilation.
+Operational Safety
+| • | Do not operate the generator unless you are trained and authori
+sed.
+| • | Perform routine checks before starting.
+| • | Keep clear of moving parts, hot surfaces, and electrical terminals.
+| • | Use gloves when checking for leaks.
+| • | Never open the coolant filler cap until the engine has cooled.
+Electrical Safety
+| • | Always disconnect the battery before maintenance.
+| • | Avoid contact with terminals while running to prevent electric shock
+| s | .
+| • | Handle batteries with care: they contain corrosive electrolyte
+s.
+| • | Wear protective glasses and gloves when working with batteries.
+5
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+| • | Flush skin immediately if electrolyte is spilled.
+| Fire | Safety
+| • | Keep fire extinguishers near the generator room.
+| • | Do not store flammable materials near the generator.
+| • | Inspect hoses and fuel lines regularly for leaks.
+| • | Clean any spilled fuel or lubricant immediately.
+Transport and Lifting
+| • | Use lifting equipment rated for at least | 20% greater than
+| the generator | weight.
+| • | Only lift from designated points.
+| • | Never lift using engine or alternator lugs.
+| • | Drain fuel before transporting long distances.
+| • | Secure all parts before movement.
+Protective Equipment
+| • | Always wear helmets, gloves, safety shoes, and hearing protection.
+| • | Do not wear loose clothing, jewellery, or ties.
+| • | Use ear defenders in high
+| -noise environments | .
+6
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+| The following table summari | ses key safety precautions for generator operation and
+maintenance. It highlights the hazard, potential risk, and the required preventive
+measures.
+| Hazard | Risk
+Prevention
+| Carbon monoxide | Fatal poisoning:
+| Operate only in well | -ventilated areas
+| from exhaust | odourless
+| and invisible | D uct exhaust outside
+| gases | gas accumulates in
+Install CO detectors
+enclosed spaces
+| Fuel leakage or | Fire hazard, explosion
+| Shut down before | refuelling
+| spillage | risk, environmental
+No smoking/open flames
+| contamination | Use spill trays
+Clean spills immediately
+| Contact with live | Severe injury or death
+Disconnect battery before service
+| electrical | from electric shock
+Avoid exposed terminals
+| components | Use insulated tools
+| Contact with hot | Burns to skin
+Allow engine to cool
+| engine or exhaust | Use protective gloves
+| surfaces | Insulate exhaust piping
+| Exposure to | Entanglement,
+Keep guards in place
+| rotating belts, fans, | lacerations, or crushing
+| Avoid loose clothing or | jewellery
+| or shafts | injuries
+Maintain safe clearance
+| Battery electrolyte | Chemical burns,
+Wear goggles and gloves
+| (acid) and | explosion risk
+Handle batteries carefully
+| explosive gases | Provide ventilation
+| Flammable | Fire spreading to genset
+Keep combustibles clear
+| materials near | and facility
+Install fire extinguishers nearby
+| generator | Inspect fuel lines regularly
+| Incorrect lifting or | Crushing injuries
+| , | Use rated lifting equipment
+| handling of genset | equipment damage
+Lift only from designated points
+D rain fuel before moving
+7
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+1 INTRODUCTION
+| 1.1Generator | Nam es
+Each generator set is identified by a structured naming convention. This naming code
+provides information about the manufacturer, power rating, engine, alternator, and
+housing type.
+Example: GFE110 CSC
+GFE – Manufacturer (GFE Power Products)
+110– Standby power rating
+| C – Engine manufacturer code | e.g . C= Cummins, P= Perkins
+.
+| S – Alternator manufacturer code | e.g. S= Stamford, L= Leroy
+Somer.
+| C – Housing type | e.g. C= C anopied, O = O pen .
+1.2 Genset Power Rating
+| Power | ratings are determined under ISO standard reference conditions:
+| • | Altitude ≤ 1000 m
+| • | Ambient temperature ≤ 40 °C
+| • | Relative humidity ≤ 90%
+| • | If the actual environment exceeds these limits, output power must
+| be | derated.
+Derating Factors:
+| • | Altitude: Reduce power by 2% per 300 m above 1000 m.
+| • | Temperature: Reduce power by 4% per 5 °C above 40 °C.
+| Example | Power Categories:
+| • | Prime Power: Continuous operation at variable load, 10% overload allowed for | 1
+hour in 12.
+| • | Standby Power: For emergency use during utility failure. No overload allowed.
+| • | Continuous Power: Unrestricted running hours at constant load.
+Power Correction Formula:
+P = K1 × K2 × K3 × Pe
+Where:
+P = Actual output under site conditions (kW)
+K1 = Duty factor (1.0 for ≤ 12 h, 0.9 for > 12 h)
+K2 = Ambient temperature correction factor
+K3 = Altitude correction factor
+Pe = Rated power (kW)
+| Always consult the engine and alternator manuals | for
+| precise | correction
+data.
+1.3 Genset Configuration
+| Generator sets are available in two primary configurations | , open type and silent
+type.
+Open Type:
+| • | Units up to 625 kVA are supplied with integral base fuel tanks.
+8
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+| • | Units above 625 kVA are generally supplied without base tanks for safety.
+Silent Type:
+| • | Open units enclosed in acoustic canopies or containeri
+sed housings.
+| • | Noise levels significantly reduced.
+| • | Optional integral or external fuel tanks.
+| Key | Components:
+| • | Engine: High
+-performance diesel engines from manufacturers such as Cummins,
+Perkins, Volvo, Deutz.
+| • | Alternator: Self
+| -excited, high | -efficiency alternators with low waveform distortion.
+| • | Control System: Advanced digital controllers with protection, monitoring, and
+optional remote control.
+| • | Base Frames and Canopies: Rugged, corrosion
+-resistant, and designed for easy
+service access.
+| Optional | Accessories:
+| • | Engine block heaters for cold climates
+| • | Automatic transfer switches (ATS)
+| • | Parallel operation kits
+| • | Remote monitoring and communication
+systems
+| • | Extended capacity fuel tanks
+1.4 Name Plate
+The nameplate is affixed to the base frame of each generator. It lists critical data:
+| • | Model designation
+| • | Serial number
+| • | Date of manufacture
+| • | Prime and standby power
+ratings
+| • | Frequency, RPM, voltage,
+| phase, | power
+factor
+| • | Dimensions and weight
+Always record this information and reference it for service and warranty claims.
+1.5Documents and Accessories
+Each generator set is shipped with an accessories package containing:
+| • | Operation and Maintenance Manual
+| • | Engine and Alternator manuals
+| • | Wiring diagrams
+| • | Spare parts list
+| • | Warranty card
+| Check against the packing list upon delivery. Report any missing items | immediately
+.
+9
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+2. GENSET INSTALLATION
+Correct installation is the foundation for reliable operation. Improper installation can lead
+to performance issues, safety hazards, or premature equipment failure. Always comply
+| with national and local regulations for safety, ventilation, fire protection, | and
+electrical
+work.
+2.1 Adequate Ventilation
+Generator sets require proper airflow to ensure engine combustion, cooling, and removal
+of exhaust gases.
+Typical installation showing generator set ventilation
+Requirements:
+| • | Minimum clearance: 1 m around all sides, 2 m overhead.
+| • | Intake and discharge air paths must be unobstructed.
+| • | Prevent recirculation of hot air from exhaust into the intake.
+| • | If installed indoors, use ductwork to route hot air outside.
+Environmental Protection:
+| • | Protect against rain, snow, dust, and direct sunlight.
+| • | Avoid locations exposed to airborne contaminants such as smoke, oil mist, or
+corrosive vapours .
+2.2 Outdoor Installation
+| Outdoor units are typically supplied in weatherproof or sound | -attenuated enclosures.
+Considerations:
+| • | Place on firm, level ground.
+| • | Protect electrical cables from physical damage.
+10
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+| • | Ensure exhaust discharge does not create hazards.
+| • | Provide access for fuel delivery and maintenance.
+| • | Always ground the generator according to electrical codes.
+| 2.3 Positioning Walk | -in Containers
+Containerised units require stable placement:
+| • | Preferred foundation: reinforced concrete plinth.
+| • | Level surface to prevent misalignment.
+| • | Ensure the site can support the static and dynamic
+load.
+Handling:
+| • | Move only by forklift pockets or designated lifting
+eyes.
+| • | Never use engine or alternator lifting points.
+| • | Empty fuel tank before lifting.
+| • | Use spreader bars to avoid structural damage.
+2.4 Foundations and Vibration Isolation
+A reinforced concrete pad provides optimal support.
+| • | Depth: 150 –200 mm (6 | –8 in)
+| • | Extend at least 150 mm (6 in) beyond genset footprint
+| • | Must support combined weight of genset and accessories
+Vibration Control:
+| • | Small/medium gensets: isolators between engine/alternator and base frame.
+| • | Large gensets: isolators installed between base frame and foundation.
+| • | Always use flexible connections for exhaust, fuel lines, and ducts.
+| 2 | .5 Genset Storage
+| If | installation is delayed, proper storage is critical:
+| • | Store in a dry, well
+-ventilated location.
+| • | Clean thoroughly before storage.
+| • | Drain coolant and fuel if stored long term.
+| • | Protect alternator windings against condensation
+| with | heaters
+| or | desiccant.
+| • | Recharge starting batteries every 8 weeks.
+2.6 Machine Room Layout
+When installed indoors:
+| • | Ensure adequate intake and exhaust air paths.
+| • | Provide at least 1.5 m clearance around all sides.
+| • | Ensure compliance with fire safety codes.
+| • | Install fire extinguishers in the generator room.
+11
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+2.7 Unit -Mounted Radiator Cooling
+| Most gensets use unit | -mounted radiators.
+| • | Engine -driven fan circulates air across
+the radiator.
+| • | Radiator air should be ducted outdoors.
+| • | Keep ductwork short and unobstructed.
+| • | Avoid suction fans which may reduce alternator cooling.
+| • | Use flexible duct connections to reduce vibration and noise.
+2.8 Remote Radiator Cooling
+Remote radiators are used where ducting is impractical.
+| Design | Considerations:
+| • | Maximum operating pressure: 138 kPa (20 psi)
+| • | Maximum temperature: 121 °C (250 °F)
+| • | Static head: must not exceed engine manufacturer | limits (typically 5 | –15 m).
+| • | Use auxiliary pumps for greater distances or higher
+heads.
+| • | Vent lines must slope continuously upward to
+| an expansion | tank.
+| • | Ensure adequate airflow across radiator fins.
+12
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+3. EXHAUST SYSTEM INSTALLATION
+The exhaust system must be carefully designed to ensure safe removal of combustion
+| gases, minimi | se noise, and prevent excessive backpressure that can damage the engine.
+All work must comply with local building, fire, and safety codes.
+3.1 Flexible Exhaust Connection
+| Install a stainless | -steel flexible connector (minimum 300 mm length) between the engine
+exhaust manifold and the fixed exhaust piping. This prevents stress transfer to the
+| manifold and turbocharger caused by vibration or thermal expansion. Flexible connect | ors
+must not be bent sharply or used to correct misalignment.
+1
+| 1. | Support
+| 2. | Pitch line downward
+| 4 | 3 | 2 | 3.
+Silencer
+| 4. | Water trap
+| 5 | 5.
+Drain petcock
+| 6 | 6.
+Flexible section
+| 7 | 7.
+Solid section
+| 8. | Manifold
+8
+| 1. | Supports | 5. Drain petcock
+Pitch linEexdhoawunswtasrdyste6.mFlexib-leesnedctiionnlet silencer
+2.
+| 3. | Silencer | 7. Solid section 152--203 mm (6--8
+in.)
+| 4. | Water trap | 8. Manifold
+| 1. | Exhaust wall thimble
+| 2. | Silencer
+| 2 | 1 | 3. | 45° Y fitting
+| 4. | Water trap
+| 9 | 3 | 5.
+Drain petcock
+| 4 | 6.
+| Outer diameter adapter | and
+clamp
+| 7. | Flexible section
+| 5 | 8.
+Manifold
+| 6 | 9. | 45° elbow
+7
+8
+1. Exhaust wEaxlhl tahuimsbtlesy6s.teOmuter diam- estiedreadianplteertasnidlecnlacmepr
+| 2. Silencer | 7. Flexible section
+| 3. 45° Y fitting | 8. Manifold
+| 4. Water trap | 9. 45° elbow
+35..D2raCinopentcdocek nsation Trap
+| Condensation in exhaust lines can flow back into the engine, causing corrosion | or water
+| damage. Install a condensation trap at the lowest point of the exhaust system, | complete
+with a drain plug or automatic drain valve. Drain collected water regularly.
+3.3 Exhaust Piping
+| • | Use Schedule 40 black steel pipe. Avoid galvani
+sed or PVC materials.
+13
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+| • | Route piping as short and straight as possible, using long
+| -radius | elbows
+| instead | of
+sharp bends.
+| • | Support piping independently of the engine to allow for expansion and
+contraction.
+| • | Insulate all exhaust piping to reduce heat radiation and protect personnel.
+| • | Maintain minimum 150 mm clearance from combustible materials.
+| • | Provide access points for inspection and cleaning where long runs are
+unavoidable.
+3.4 Exhaust Silencers
+Silencers reduce exhaust noise to acceptable levels. Types include:
+| • | Industrial Grade: Standard noise attenuation.
+| • | Residential Grade: Medium attenuation.
+| • | Critical Grade: Maximum attenuation for noise
+-sensitive environments.
+Silencer selection must consider site requirements and local noise regulations.
+3.5 Exhaust Outlet
+| Locate exhaust outlets to avoid re | -entry of fumes into building ventilation, doors,
+or
+windows. Direct outlets away from walkways and populated areas. Fit outlets with rain
+| caps or weather hoods to prevent water ingress. In snowy climates, use angled outle | ts
+to
+prevent blockage.
+3.6 Backpressure
+Excessive exhaust backpressure reduces engine performance and increases exhaust
+temperature. Verify total system backpressure does not exceed engine manufacturer
+| limits (typically 3.4 | –6.8 kPa / 13 –27 in H₂O). Measure with a manometer at the
+| turbocharger ou | tlet during full
+-load operation.
+14
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+4. FUEL SYSTEM INSTALLATION
+A properly designed fuel system ensures continuous and safe operation. The system
+typically consists of a main storage tank, day tank, supply and return lines, filters, and
+| auxiliary pumps if required. Installation must comply with all local fire and envir | onmental
+codes.
+| 4 | .1 Main Fuel Tank
+| • | Diesel fuel is stable and safer to store than gasoline, but precautions are
+essential.
+| • | Tanks must be sized for at least 8 hours of
+| full load operation | or
+longer depending
+on site requirements.
+| • | Fill no more than 95% capacity to allow for expansion.
+| • | Tanks may be aboveground or underground, subject to local regulations.
+| • | Provide secondary containment (bund walls or double
+| -wall | tanks) to contain leaks.
+4.2 Tank Location
+Main storage tanks should be located away from buildings, ignition sources, and drains.
+Aboveground tanks must be installed on firm, level foundations with proper venting.
+| Underground tanks must be corrosion | -protected and equipped with leak monitoring
+syst ems.
+| 1 | 2 | 34
+13
+12
+9
+11
+| 8 | 7 | 6 | 5
+10
+| 1. | Injector return line | 8. Fuel supply line from main
+fuel tank to day tank
+D1a.y taInnkjevcteonrtreturn line
+| 2. | 9. Overflow line
+| 108.. FoFoutevlasulvpeply line from m | ain fuel to day tank
+| 3. | D2a.y taDnaky tank vent
+| 4. | A3u.xiliaDryayfutaenl kpump | 119. MaOinvefrufleolwstloinreage tank
+| 5. | Tank drain | 1210. .FuFeolottavnaklvveent
+E4le.ctricAufuxielilalreyvfuelelcpounmtrpol switch
+| 6. | 13. Tank filling inlet
+11. Main fuel storage tank
+| 7. | Fu5.el suTpanpklydlrianien from day tank to
+| engine | connection
+| 6. | Electric fuel level control switch | 12. Fuel tank vent
+| 7. | Fuel supply line from day tank to engine | 13. Tank filling inlet
+connection
+15
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+4.3 Day Tank
+Day tanks provide a controlled fuel supply close to the generator. Capacity should support
+at least 4 hours of operation at rated load. Day tanks must include:
+| • | High and low level alarms
+| • | Sight glass or level indicator
+| • | Venting to atmosphere
+| • | Overflow return to main tank
+| • | Transfer pump with automatic
+controls
+Fuel return from the injectors must always flow into the day tank to prevent recirculation
+into the main tank.
+| 4 | .4 Fuel Lines
+| • | Use seamless black iron, steel, or copper pipes. Flexible hoses only for connections
+at the engine.
+| • | Avoid galvani
+sed piping as zinc particles can damage injectors.
+| • | Slope supply lines downward toward the engine to prevent air pockets.
+| • | Return lines must be unrestricted and slope downward to the tank.
+| • | Provide shutoff valves for isolation during service.
+| • | Protect lines from mechanical damage and route away from hot surfaces.
+4.5 Fuel Filtration
+Install dual -stage filtration to protect the engine:
+| • | Primary filter/water separator near the tank outlet.
+| • | Secondary fine filter mounted on the engine.
+| Drain water separators daily to prevent microbial growth and | corrosion.
+4.6 Auxiliary Fuel Pumps
+If the main tank is located below the engine or more than 15 m away, an auxiliary transfer
+| pump is required. Pumps must be positive | -displacement type with check valves
+to
+maintain prime. Install pumps with strainers and vibration isolators. Provide backup
+pumps where uninterrupted supply is critical.
+| 4 | .7 Fuel Quality
+| • | Use diesel fuel meeting ASTM D975 or equivalent.
+| • | Keep tanks free of water to prevent microbial growth.
+| • | Periodically polish stored fuel to maintain stability.
+| • | In cold climates, use winter
+| -grade diesel or add | anti
+-gel additives.
+16
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+5. GENSET OPERATIONS
+This section describes correct operating procedures for the generator set. Follow these
+instructions carefully to ensure safe, reliable performance and to prevent equipment
+| damage. Only trained and authori | sed personnel should operate the genset.
+5.1 General Operating Instructions
+| • | Record operating parameters (oil pressure, coolant temperature, voltage,
+frequency, amperage) in the logbook at startup and at regular intervals.
+| • | Do not exceed rated load capacity under any circumstances.
+| • | Avoid prolonged operation at less than 30% load, which can cause wet stacking
+(unburned fuel accumulation).
+| • | Ensure ventilation and cooling systems are fully operational before running.
+| • | Keep the generator area clear of obstructions and combustible materials.
+5.2 Pre -Start Inspection
+Before starting the genset, carry out the following checks:
+| • | Verify coolant level and check for leaks.
+| • | Check engine oil level using dipstick.
+| • | Inspect
+| the fuel level in | the day tank and confirm transfer pump operation.
+| • | Confirm battery voltage and connections are secure.
+| • | Inspect air filters and intake system for obstructions.
+| • | Check exhaust system for blockages and ensure rain caps are free to move.
+| • | Inspect belts, hoses, and wiring harnesses for wear or looseness.
+| • | Confirm all breakers are in the open position.
+5.3 Starting Procedure
+| 1. | Ensure the emergency stop button is disengaged.
+| 2. | Place the control module in the desired operating mode (Auto or Manual).
+| 3. | Press the Start button (Manual mode) or wait for automatic start signal (Auto
+mode).
+| 4. | Observe oil pressure gauge; pressure must rise within 10 seconds.
+| 5. | Check coolant temperature and charging system voltage.
+| 6. | Allow the genset to warm up at no | -load for 3 –5 minutes.
+| 7. | Once parameters stabili
+se, close the output breaker and apply load gradually.
+5.4 Running Under Load
+| • | Monitor oil pressure, coolant temperature, and exhaust smoke during operation.
+| • | Record parameters every 30 minutes for long
+-duration runs.
+| • | Keep load changes gradual; avoid sudden application or removal of heavy loads.
+| • | If abnormal noise, vibration, or alarm occurs, remove load immediately and shut
+down.
+17
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+5.5 Stopping Procedure
+Normal Shutdown:
+| 1. | Remove load by opening the output breaker.
+| 2. | Allow the genset to run at no | -load for 3 | –5 minutes to cool the engine.
+| 3. | Press Stop/Reset on the control module.
+Emergency Shutdown:
+In case of fire, overspeed, loss of oil pressure, or other hazards, press the Emergency Stop
+button immediately. Investigate and correct the fault before restarting.
+| 5 | .6
+Cold Weather Operation
+| • | Use winter -grade diesel fuel to prevent gelling.
+| • | Ensure coolant contains the correct concentration of antifreeze.
+| • | Use engine block heaters to assist cold starts.
+| • | Keep batteries fully charged; cold temperatures reduce capacity.
+| • | Allow longer warm
+| -up times before applying load in freezing | conditions.
+5.7 Logbook Procedures
+Maintaining an accurate operating log is vital for warranty, troubleshooting, and service
+planning.
+| Entries | should include:
+| • | Date and time of operation
+| • | Operator name
+| • | Engine hours
+| • | Load percentage
+| • | Oil pressure, coolant temperature, voltage, frequency,
+current
+| • | Observations (smoke colour, unusual noises)
+| • | Maintenance performed
+Logs must be retained for the full operational life of the generator.
+5.8 Load Testing
+Load testing verifies that the genset can deliver rated capacity under site conditions.
+| • | Perform at least annually or after major repairs.
+| • | Use a resistive or load bank to simulate operating conditions.
+| • | Apply load in increments (25%, 50%, 75%, 100%) while monitoring all parameters.
+| • | Record performance data and verify against specifications.
+| • | Any abnormal deviation must be corrected before returning genset to service.
+18
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+6. CONTROL MODULE OPERATION GUIDE
+Modern generator sets are equipped with digital control modules that manage engine
+operation, monitor key parameters, provide alarms and shutdowns, and in many cases,
+| control automatic transfer to and from the utility supply. This section describes the mos | t
+common modules fitted and their operating modes.
+6.1 DSE3110 Control Module
+| The DSE3110 is a compact controller designed for manual and auto | -start
+| applications. | It
+supports both electronic and mechanical engines.
+Features:
+| • | LCD display with backlight for clear visibility.
+| • | Engine monitoring: speed, oil pressure, coolant temperature,
+| battery | voltage,
+hours run.
+| • | Electrical monitoring: voltage, frequency, and load current.
+| • | Warnings, shutdowns, and status indicators.
+| • | Configurable input/output functions.
+Operating Modes:
+| • | Manual: Operator starts and stops the genset from the panel.
+| • | Auto: Genset starts automatically on remote signal (such as mains failure).
+| • | Stop/Reset: Clears alarms and stops genset.
+Configuration:
+Accessible via the front panel by pressing Stop/Reset and Down simultaneously.
+Advanced configuration may require PC software connection.
+6.2 DSE4520 Control Module
+The DSE4520 provides enhanced monitoring and auto mains (utility) failure control. It is
+typically used where automatic transfer between utility and generator is required.
+19
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+Features:
+| • | Automatic mains monitoring and detection of supply failure.
+| • | Automatic starting and stopping of genset during outages.
+| • | Load transfer management with inbuilt Automatic Transfer Switch
+| (ATS) | logic.
+| • | LCD display showing status, alarms, and parameters.
+| • | Configurable alarms and timers (preheat, crank, cooldown).
+| • | Event logging with time/date stamping.
+Operating Modes:
+| • | Auto: Automatically monitors mains, starts genset on failure, stops when
+| supply | is
+restored.
+| • | Manual: Operator
+-controlled start and stop.
+| • | Stop/Reset: Stops genset and clears alarms.
+| • | Test Mode: Allows simulation of load transfer without utility failure.
+Configuration:
+Front panel configuration possible; advanced settings via PC software.
+6.3 DSE6120 and DSE7320 Control Modules
+The DSE6120 and DSE7320 are advanced controllers suitable for complex applications. The
+| DSE6120 is an auto | -start controller, while the DSE7320 adds auto mains (utility)
+monitoring and transfer capabilities.
+Features:
+| • | High -resolution LCD display with icons, text, and graphics.
+| • | Multilingual support.
+| • | Engine monitoring: oil pressure, coolant temp, speed, hours run.
+| • | Electrical monitoring: voltage (L
+-L, L -N), frequency, current, kW, kVA, kVAr, power
+factor.
+| • | Event logging with real
+-time clock.
+| • | Configurable alarms, warnings, and shutdowns.
+| • | Programmable inputs/outputs for custom applications.
+| • | Remote communication capability (via RS | -232, RS -485, Ethernet modules).
+| • | Load testing mode with or without mains supply.
+Operating Modes:
+| • | Auto: Fully automatic with mains monitoring and load transfer.
+| • | Manual: Operator
+-controlled starting and stopping.
+| • | Test: Allows genset testing under load without utility failure.
+| • | Stop: Shuts down genset and disables auto
+-start.
+Configuration:
+| Front panel programming | supported,
+advanced configuration via PC software or remote
+interface.
+20
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+6.4 Other Control Systems
+Other controller models may be supplied depending on customer requirements. Always
+refer to the dedicated manual provided with the control system for detailed
+programming, parameter setting, and advanced communication options. Integration
+| with SCADA or Bui | lding Management Systems (BMS) is possible using optional
+communication modules.
+21
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+7. MAINTENENCE
+Regular maintenance is essential to ensure the generator set remains reliable, safe, and
+efficient. This section provides detailed schedules and procedures for preventative
+| maintenance. Always follow both this manual and the engine/alternator manufacturer’ | s
+instructions.
+| General | Maintenance Guidelines
+| • | Perform inspections and maintenance at the specified intervals or more
+frequently in harsh environments.
+| • | Use only genuine spare parts or manufacturer
+-approved equivalents.
+| • | Record all maintenance activities in the logbook.
+| • | Always shut down the genset and disconnect the battery before servicing.
+| • | Ensure the genset cannot be started accidentally during maintenance.
+Daily Checks
+| • | Inspect for fuel, oil, or coolant leaks.
+| • | Check oil level and top up if necessary.
+| • | Verify coolant level in
+the radiator or expansion tank.
+| • | Inspect belts, hoses, and electrical connections.
+| • | Record readings: oil pressure, coolant temperature, voltage,
+| frequency, | amperage.
+| Weekly | Checks
+| • | Inspect air cleaner; clean or replace as required.
+| • | Drain water from fuel filters and water separators.
+| • | Test battery condition and clean terminals.
+| • | Check electrolyte levels (if applicable).
+| • | Run genset under load for at least 30 minutes to prevent
+| wet | stacking.
+Monthly Checks
+| • | Inspect exhaust system for leaks and secure mounting.
+| • | Inspect vibration isolators and tighten bolts.
+| • | Test control panel alarms and safety shutdowns.
+| • | Verify operation of fuel transfer pumps.
+| • | Exercise automatic transfer switch (ATS) if installed.
+7.1Scheduled Service Intervals
+Service intervals are based on engine running hours. Adjust schedules for dusty, humid, or
+extreme environments.
+Every 200 –250 hours:
+| o | Change engine oil and replace oil filter.
+| o | Replace fuel filter.
+| o | Check coolant condition and add treatment if necessary.
+22
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+Every 400 –500 hours:
+| o | Inspect and clean turbocharger and air intake system.
+| o | Check valve clearances (adjust if required).
+| o | Inspect alternator windings for dust or debris; clean if necessary.
+| Every | 800 –1000 hours:
+| o | Drain and flush cooling
+| system, refill with treated | coolant.
+| o | Replace air filters.
+| o | Inspect exhaust system internally for soot or corrosion.
+| o | Check governor and adjust settings as necessary.
+Every 2000 –2500 hours:
+| o | Perform comprehensive inspection of engine, alternator, and control system.
+| o | Replace coolant hoses, belts, and flexible fuel lines.
+| o | Overhaul starter motor and alternator bearings.
+Every 5000+ hours (major overhaul):
+| o | Follow manufacturer guidelines for piston, ring, bearing, and valve replacement.
+| o | Recondition or replace turbocharger and injectors.
+| o | Overhaul alternator as per manufacturer’s specification.
+Alternator Maintenance
+| o | Keep alternator air passages clear of dust and debris.
+| o | Inspect insulation and windings for moisture damage.
+| o | Check bearings for noise or play; lubricate or replace as required.
+| o | Perform insulation resistance testing annually with a megohmmeter.
+| Battery | Maintenance
+| o | Keep battery terminals clean, tight, and coated with petroleum jelly.
+| o | Recharge batteries fully every 8 | –12 weeks if genset is idle.
+| o | Replace batteries that show low cranking performance or damaged cases.
+| o | Store spare batteries in a cool, dry place.
+| o | Always use correct polarity when connecting.
+| Cooling | System Maintenance
+| o | Check coolant level daily; top up with premixed coolant as required.
+| o | Inspect radiator fins for
+| blockages, | clean with compressed air.
+| o | Test antifreeze concentration before winter.
+| o | Replace coolant every 800 | –1000 hours or annually.
+| o | Check operation of coolant heaters in cold climates.
+23
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+7.2 Maintenance Records
+A complete maintenance record must be kept for each generator set. This record
+supports warranty claims, ensures continuity of care, and assists troubleshooting. Log all
+| inspections, services, and repairs with dates, engine hours, and technician signatures | .
+24
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+8. TROUBLESHOOTING GUIDE
+This section provides systematic troubleshooting information for the generator set. It
+identifies common symptoms, probable causes, and corrective actions. Always observe
+| safety precautions when investigating faults. If the cause cannot be determined, cont | act
+authori sed service personnel.
+| Symptom | Possible Causes
+Corrective Actions
+| Engine fails to start | •
+| Low/discharged battery | • Recharge or replace battery
+| • | Empty fuel tank
+• Refill fuel tank
+| • | Air in fuel system
+• Bleed fuel lines
+| • | Fuel filters clogged
+• Replace filters
+| • | Faulty starter motor/solenoid
+• Repair/replace starter motor
+| • | Low ambient temperature
+• Use heaters or preheat
+system
+| Low oil pressure | • Low oil level
+• Top up oil
+| • Faulty oil pump | • Inspect/repair pump
+| • Blocked oil filter | • Replace filter
+| • Worn bearings | • Overhaul engine
+| • Faulty pressure sensor | • Replace sensor
+| Engine | • Low coolant level
+• Refill coolant
+| overheating | • Blocked radiator
+• Clean radiator fins
+| • Faulty coolant pump | • Replace coolant pump
+| • Stuck thermostat | • Replace thermostat
+| • Loose/broken fan belt | • Repair/replace fan belt
+| • Excessive load/high ambient | • Reduce load or improve
+| temp | cooling
+| Excessive exhaust | • Black: Overload, dirty air filter,
+• Reduce load, clean filter,
+| smoke | injector fault
+service injectors
+| • Blue: Oil consumption (rings, | • Replace seals, overhaul
+| seals, turbo) | turbo/engine
+| • White: Unburned fuel, low | • Check compression, preheat
+| compression, cold engine | engine
+| No output voltage | • Breaker open
+• Close breaker
+| • AVR failure | • Replace AVR
+| • Excitation circuit fault | • Inspect excitation system
+| • Loose/broken wiring | • Repair wiring
+| • Loss of residual magnetism | • Flash alternator field
+| Low or High | • Incorrect AVR setting
+• Adjust AVR to correct voltage
+| Output Voltage | • Faulty AVR or sensing circuit
+• Replace AVR if faulty
+| • Engine running at incorrect | • Adjust governor to maintain
+| speed | rated speed
+| Unstable | • Governor malfunction
+• Adjust/repair governor
+| frequency | • Fuel system irregularities
+• Service fuel system
+| Control Panel | • Faulty sensors (oil pressure,
+• Test and replace faulty
+| Displays Alarm | coolant temp, speed)
+sensors
+| • Inspect wiring for loose | or
+broken connections
+25
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+| • | Incorrect wiring
+• Replace or reprogram
+| • | Control module malfunction
+control module if necessary
+| Battery Will Not | •
+| Alternator or charger failure | • Test and repair or replace
+| Charge | •
+| Broken charging circuit wiring | alternator/charger
+| • | Loose battery connections
+• Inspect and repair charging
+circuit
+• Clean and tighten battery
+terminals
+| Excessive Vibration | • Misaligned or loose mounts
+• Tighten or realign mounts
+| • Worn engine components | • Inspect engine for
+| • Unbalanced load | mechanical wear
+• Balance loads across phases
+| Abnormal Noise | • Loose components
+• Secure loose parts
+| • Bearing wear | • Replace worn bearings
+| • Fuel knocking from incorrect | • Adjust injection timing
+timing
+26
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+9. WARRANTY
+The generator set is supplied with a limited warranty against defects in materials and
+workmanship. The warranty terms vary depending on the manufacturer of the engine,
+alternator, and control system. Refer to the specific warranty documents supplied with
+each component for detailed coverage.
+Warranty Coverage
+| • | Defects in materials and workmanship during the warranty period.
+| • | Repair or replacement of faulty parts at the discretion of the manufacturer.
+| • | Labor and travel costs may be covered within specified regions.
+| • | The warranty period typically begins from the date of commissioning or six
+months after shipment, whichever occurs first.
+Warranty Exclusions
+The warranty does not cover:
+| • | Normal wear and tear of consumables such as filters, belts, hoses, and fuses.
+| • | Damage caused by incorrect installation, misuse, neglect, or operation outside
+rated limits.
+| • | Damage from non
+| -genuine spare parts or unauthori | sed modifications.
+| • | Failure due to lack of maintenance or use of contaminated fuel, oil, or coolant.
+| • | Consequential damages such as loss of revenue or downtime.
+| Owner | Responsibilities
+| • | Ensure correct installation according to this manual and local codes.
+| • | Operate the genset within specified ratings.
+| • | Perform maintenance as outlined in the service schedule.
+| • | Keep detailed maintenance and operating records.
+| • | Report defects promptly to an authorised service representative.
+| • | Provide model, serial number, and commissioning date when making
+claims.
+Warranty Claim Procedure
+1. Notify the authorised dealer or service agent immediately upon discovering a
+defect.
+| 2. Provide full details including model, serial number, operating hours, and nature | of
+the defect.
+3. Submit maintenance records and operating logs if requested.
+4. The manufacturer will authorise repair, replacement, or inspection as required.
+5. Unauthorised repairs may void the warranty.
+27
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+10. REMARKS
+This manual has been rewritten for clarity, accuracy, and ease of use, while preserving the
+full technical detail necessary for professional installation, operation, and maintenance of
+your generator set.
+The manufacturer reserves the right to make changes to specifications, design, or
+documentation without prior notice. Always consult the latest manuals and bulletins for
+updated information.
+If additional clarification or support is required, please contact our technical service
+department. Ensure you have the generator set model and serial number available when
+making inquiries.
+28
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom
+Quick Safety & Operation Checklist
+| This one -page summary provides essential safety rules and basic operating procedures. | It
+is intended as a quick reference for trained operators. Always consult the full manual for
+detailed instructions and requirements.
+This checklist is not a substitute for the full manual. Always follow detailed procedures
+and maintenance schedules.
+| Safety | Checklist
+| • | Ensure generator area is well
+| -ventilated; never operate indoors | without
+exhaust
+ducting.
+| • | Verify fire extinguishers are nearby and accessible.
+| • | Inspect for leaks (fuel, oil, coolant) before starting.
+| • | Disconnect battery before performing any maintenance.
+| • | Wear protective equipment: gloves, goggles, ear protection.
+| • | Keep combustible materials clear of the genset.
+| • | Use correct lifting points and equipment when moving the genset.
+| Pre | -Start Checklist
+| • | Check oil, coolant, and fuel levels.
+| • | Inspect belts, hoses, and wiring for damage.
+| • | Confirm battery charge and secure connections.
+| • | Ensure all circuit breakers are open.
+| • | Verify air intake and exhaust outlets are unobstructed.
+| Starting | Procedure
+| 1. | Ensure Emergency Stop is disengaged.
+| 2. | Select Auto or Manual mode on control module.
+| 3. | Press Start (Manual mode) or wait for auto
+| -start | signal
+| (Auto | mode).
+| 4. | Observe oil pressure, coolant temperature, and voltage.
+| 5. | Allow 3 –5 minutes warm
+-up before applying load.
+Stopping Procedure
+1. Open output breaker to remove load.
+| 2. Allow genset to run at no | -load for 3 –5 minutes.
+3. Press Stop/Reset on control module.
+4. In an emergency, press Emergency Stop immediately.
+Maintenance Highlights
+| • | Daily: Check oil, coolant, fuel, and for leaks.
+| • | Weekly: Inspect air cleaner, drain water separators, test
+batteries.
+| • | 250 hrs: Change oil and filters.
+| • | 500 hrs: Check valve clearances, clean turbocharger.
+| • | 1000 hrs: Flush cooling system, replace air filters.
+| • | 2500 hrs: Replace belts, hoses, and bearings as needed.
+29
+| +44(0)1386 335007 | | sales@gfepowerproducts.com
+| www.gfepowerproducts.com
+15a Goodwood Road, Keytec 7 Business Park, Pershore, Worcestershire WR10 2JL United Kingdom

@@ -1,0 +1,124 @@
+| Generator set | data
+sheet
+| Model: | C825 D5A
+| Frequency: | 50
+| Fuel type: | Diesel
+| Spec sheet: | SS13-CPGK
+| Noise data sheet (open/enclosed): | ND50-OSHHP/ND50-CS550
+| Cooling system data: | MCP-1035
+| Standby | Prime
+| Fuel consumption | kVA (kW) | kVA (kW)
+| Ratings | 825 (660) | 750 (600)
+| Load | 1/4 | 1/2 | 3/4
+| Full | 1/4 | 1/2 | 3/4
+Full
+| US gph | 13.2 | 23.9 | 36.7 | 51.3 | 7.9 | 16.0 | 24.2 | 32.3
+| L/hr | 50 | 91 | 140 | 195 | 36 | 73 | 110 | 147
+| Engine | Standby Rating
+| Prime | Rating
+| Engine manufacturer | Cummins
+| Engine model | VTA28-G6
+| Configuration | Cast iron, 40º V12 cylinder
+| Aspiration | Turbocharged and after-cooled
+| Gross engine power output, kWm | 733 | 656
+| BMEP at set rated load, kPa | 2062 | 1874
+| Bore, mm | 140
+| Stroke, mm | 152
+| Rated speed, rpm | 1500
+| Piston speed, m/s | 7.6
+| Compression ratio | 13:1
+| Lube oil capacity, L | 83
+| Overspeed limit, rpm | 1725 ±50
+| Regenerative power, kW | 75
+| Governor type | Electronic
+| Starting voltage | 24 Volts DC
+Fuel flow
+| Maximum fuel flow, L/hr | 448
+| Maximum fuel inlet restriction, mm Hg | 203
+| Maximum fuel inlet temperature, °C | 70
+©2015 | Cummins Power Generation Inc. | All rights reserved | Specifications subject to change without notice | Cummins Power Generation and Cummins are registered trademarks of Cummins Inc.
+PowerCommand and “Our energy working for you.” are trademarks of Cummins Power Generation. Other company, product, or service names may be trademarks or service marks of others.
+DS354e-CPGK (6/15)
+| Air | Standby
+| Rating | Prime
+Rating
+| Combustion air, m3/min | 54.8 | 49.0
+| Maximum air cleaner restriction, kPa | 6.2
+Exhaust
+| Exhaust gas flow at set rated load, m3/min | 132.7 | 120.0
+| Exhaust gas temperature, °C | 489 | 464
+| Maximum exhaust back pressure, kPa | 10.1
+| Standard set-mounted radiator | cooling
+| Ambient design, °C | 40
+| Fan load, kWm | 19.6
+| Coolant capacity (with radiator), L | 182
+| Cooling system air flow, m3/sec @ 12.7 mmH2O | 14.5
+| Total heat rejection, Btu/min | 32700 | 27795
+| Maximum cooling air flow static restriction mm H2O | 25.4
+| Weights* | Open
+Enclosed
+| Unit dry weight kgs | 5645
+RTF
+| Unit wet weight kgs | 5844
+RTF
+| * Weights represent | a
+| set | with
+| standard | features.
+| See | outline drawing
+| for | weights
+| of | other
+configurations.
+| Dimensions | Length
+| Width | Height
+| Standard open set dimensions mm | 4047 | 1609 | 2179
+| Enclosed set standard dimensions mm | RTF | RTF | RTF
+Genset outline
+Open set
+Enclosed set
+Outlines are for illustrative purposes only. Please refer to the genset outline drawing for an exact representation of this model.
+| ©2015 | Cummins Power Generation Inc. | All rights reserved | Specifications subject to change without notice | Cummins Power Generation and Cummins are registered trademarks of Cummins | Inc.
+PowerCommand and “Our energy working for you.” are trademarks of Cummins Power Generation. Other company, product, or service names may be trademarks or service marks of others.
+DS354e-CPGK (6/15)
+| Alternator | data
+| Connection | Temp rise ºC
+| Duty | Alternator
+Voltage
+| Wye, 3-phase | 150/125 C
+| S/P | HC6G | 380-440V
+Ratings definitions
+| Emergency standby power | Limited-time running power
+Base load (continuous)
+| (ESP): | (LTP):
+| Prime power (PRP): | power (COP):
+| Applicable for supplying power to | Applicable for supplying power | Applicable for supplying power
+Applicable for supplying
+| varying electrical load for the | to a constant electrical load for
+| to varying electrical load for | power continuously to a
+| duration of power interruption of a | limited hours. Limited Time
+| unlimited hours. Prime Power | constant electrical load for
+| reliable utility source. Emergency | Running Power (LTP) is in
+| (PRP) is in accordance with | unlimited hours. Continuous
+| Standby Power (ESP) is in | accordance with ISO 8528. | ISO 8528. Ten percent overload
+Power (COP) is in accordance
+| accordance with ISO 8528. Fuel | capability is available in | with ISO 8528, ISO 3046,
+| Stop power in accordance with | accordance with ISO 3046, | AS 2789, DIN 6271 and
+| ISO 3046, AS 2789, DIN 6271 and | AS 2789, DIN 6271 and | BS 5514.
+| BS 5514. | BS 5514.
+Formulas for calculating full load currents:
+| Three phase output | Single phase output
+| kW x1000 | kW x SinglePhaseFactor x1000
+| Voltage x1.73 x 0.8 | Voltage
+See your distributor for more information.
+Cummins Power Generation
+Manston Park, Columbus Avenue
+Manston, Ramsgate
+Kent CT12 5BF, UK
+Telephone: +44 (0) 1843 255000
+Fax +44 (0) 1843 255902
+E-mail: cpg.uk@cummins.com
+Web: www.cumminspower.com
+| ©2015 | Cummins Power Generation Inc. | All rights reserved | Specifications subject to | change without notice | Cummins Power
+| Generation and Cummins are registered trademarks of Cummins | Inc.
+| PowerCommand and “Our energy working for you.” are trademarks of Cummins Power | Generation. Other company, product, or
+service names may be trademarks or service marks of others.
+DS354e-CPGK (6/15)

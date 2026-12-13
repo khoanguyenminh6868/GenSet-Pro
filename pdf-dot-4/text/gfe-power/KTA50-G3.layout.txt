@@ -1,0 +1,158 @@
+Specification Sheet
+
+KTA50-G3
+
+Fuel Optimized
+
+Description                                       Cooling System – A one pump, two loop
+                                                  system must be employed, i.e. the engine jacket
+The KTA50-Series benefits from years of           is cooled by one radiator or heat exchanger and
+technical development and improvement to          the aftercoolers are cooled by a separate
+bring customers an innovative and future proof    radiator or heat exchanger.
+diesel engine that keeps pace with ever
+changing generator set requirements.              Pistons – Pistons are dual Ni-resist, aluminium
+                                                  alloy, ground and shaped to compensate for
+Recognized globally for its performance under     thermal expansion, which assures a precise fit at
+even the most severe climatic conditions, the     all normal operating temperatures.
+KTA50-Series is widely acknowledged as the
+most robust and cost-effective diesel engine in   Service and Support - G-Drive products are
+its power range for the generator set market.     backed by an uncompromising level of technical
+                                                  support and after sales service, delivered
+Features                                          through a world class service network.
+
+Coolpac Integrated Design - Products are
+supplied complete with cooling package and air
+cleaner kit for a complete power package. Each
+component has been specifically developed and
+rigorously tested for G-Drive products, ensuring
+high performance, durability, and reliability.
+
+Aftercooler – Large capacity integral
+aftercoolers are supplied with cooling water
+separate from the engine jacket. This provides
+cooler, denser intake air for more complete
+combustion and reduced engine stresses for
+longer life and low exhaust emissions.
+
+                         This engine has been
+                         designed in facilities
+                         certified to ISO9001
+                         and manufactured in
+                         facilities certified to
+                         ISO9001 or ISO9002.
+
+This equipment has been designed and
+tested to meet EU product safety
+regulations. Material compliance
+declaration is available upon request
+
+                                                  cummins.com
+
+©2021 Cummins Inc. | KTA50-G3 (07/21)
+1500 rpm (50 Hz Ratings)
+
+     Gross engine output                          Net engine output                           Typical generator set output
+
+Standby      Prime  Base                     Standby  Prime              Base  Standby (ESP)      Prime (PRP)           Base (COP)
+
+         kWm/BHP                                      kWm/BHP                  kWe kVA kWe kVA kWe kVA
+
+1227/1645 1097/1470 900/1206                 1188/1593 1071/1436 874/1172      1141 1426 1028 1285 839 1048
+
+1800 rpm (60 Hz Ratings)
+
+     Gross engine output                              Net engine output                       Typical generator set output
+
+Standby      Prime                     Base  Standby  Prime              Base  Standby (ESP) Prime (PRP)                Base (COP)
+
+         kWm/BHP                                      kWm/BHP                  kWe kVA kWe kVA kWe kVA
+
+1380/1850 1220/1635 1000/1340                1329/1781 1182/1585 962/1290      1262 1578 1123 1404 914 1143
+
+General Engine Data                                            FR6250 (Standby) FR6120 (Prime)
+                                                               4 cycle, 60-degree Vee, turbocharged, Low-temp aftercooled
+Fuel Rating                                                    159 mm (6.25 in.)
+Type                                                           159 mm (6.25 in.)
+Bore mm                                                        50.3 litre (3067 in.3)
+Stroke mm                                                      16 cylinder
+Displacement litre                                             35 amps
+Cylinder block                                                 24-volt, negative ground
+Battery charging alternator                                    Cummins PT™ direct injection
+Starting voltage                                               Dual spin-on paper element fuel filters with standard water separator
+Fuel system                                                    Spin-on full flow filter
+Fuel filter                                                    177
+Lube oil filter type(s)                                        SAE 0
+Lube oil capacity (l)
+Flywheel dimensions
+
+ Coolpac Performance Data                                      1 pump / 2 loop
+                                                               50% ethylene glycol; 50% water
+  Cooling system design                                        152.0
+  Coolant ratio                                                55.6 (50Hz); 51.0 (60Hz)
+  Coolant capacity (l)                                         21.0 (50Hz); 36.0 (60Hz)
+  Limiting ambient temp.** (°C)                                30.3 (50Hz); 34.6 (60Hz)
+  Fan power (kWm)                                              Dry replaceable element with restriction indicator
+  Cooling system air flow (m3/s)**
+  Air cleaner type
+
+** @ 13 mm H20
+
+Fuel Consumption 1500 (50 Hz)                                                  Fuel Consumption 1800 (60 Hz)
+
+%            kWm    BHP                      L/hr US Gal/Hr                    %            kWm   BHP              L/hr US Gal/Hr
+
+Standby Power       1645                                                       Standby Power      1850
+
+100          1227   1470                     293      77.4                     100          1380  1635             330      87.3
+                    1102                                                                          1226
+Prime Power         735                                                        Prime Power        818
+                    368                                                                           409
+100          1097                            261      69.0                     100          1220                   291      76.9
+                    1206                                                                          1340
+75           822                             199      52.5                     75           915                    222      58.7
+
+50           548                             139      36.6                     50           610                    157      41.6
+
+25           275                             76       20.0                     25           305                    89       23.6
+
+Continuous Power                                                               Continuous Power
+
+100          900                             216      57.1                     100          1000                   242      63.8
+
+                                                                                                                   cummins.com
+
+©2021 Cummins Inc. | KTA50-G3 (07/21)
+*Drawing for illustration purposes only.
+
+Weights and Dimensions
+
+Length  Width                             Height  Weight (dry)
+                                          mm      kg
+mm      mm
+                                          2200    5900
+3275    2000
+
+Ratings Definitions          Limited-Time Running         Prime Power (PRP):           Base Load (Continuous)
+                             Power (LTP):                                              Power (COP):
+Emergency Standby                                         Applicable for supplying
+Power (ESP):                 Applicable for supplying     power to varying electrical  Applicable for supplying
+                             power to a constant          load for unlimited hours.    power continuously to a
+Applicable for supplying     electrical load for limited  Prime Power (PRP) is in      constant electrical load for
+power to varying electrical  hours. Limited-Time          accordance with ISO 8528.    unlimited hours. Continuous
+load for the duration of     Running Power (LTP) is in    Ten percent overload         Power (COP) in accordance
+power interruption of a      accordance with ISO 8528.    capability is available in   with ISO 8528, ISO 3046,
+reliable utility source.                                  accordance with ISO 3046,    AS 2789, DIN6271 and
+Emergency Standby Power                                   AS 2789, DIN 6271 and        BS 5514.
+(ESP) is in accordance with                               BS 5514.
+ISO 8528. Fuel Stop power
+in accordance with
+ISO 3046, AS 2789,
+DIN 6271 and BS 5514.
+
+For more information contact your local Cummins distributor
+or visit cummins.com
+
+©2021 Cummins Inc. All rights reserved. Cummins is a registered trademark of Cummins Inc. PowerCommand, AmpSentry, InPower and “Our energy working for you.” are trademarks of
+Cummins Inc. Other company, product, or service names may be trademarks or service marks of others. Specifications are subject to change without notice.
+KTA50-G3 PD00000070 (07/21)
+

@@ -1,0 +1,167 @@
+Generator set data sheet
+
+Model:                                      C400D5EB
+Frequency:                                  50 Hz
+Fuel type:                                  Diesel
+
+Spec sheet:                                                  EMERS-5888-EN
+Noise data sheet :                                           MSP-TBD
+Cooling data sheet:                                          MCP-TBD
+Prototype test summary data sheet:                           PTS-TBD
+Alternator data sheet:                                       ADS-305
+
+                                            Standby                          Prime
+
+Fuel consumption                            kVA (kW)                         kVA (kW)
+
+Ratings                                     400 (320)                        364 (291)
+Load
+Gal (UK)/hr                                 1/4        1/2   3/4    Full     1/4        1/2            3/4     Full
+L/hr
+                                            7.3        12.2  16.2   20       7.1        11.5           15.3    18.5
+
+                                            33.1       55.3  73.5   100.9 28.6          52.9           72      89.2
+
+Engine                                                       Standby rating                      Prime rating
+
+Engine manufacturer                                          Cummins
+Engine model
+Configuration                                                QSZ13-G7
+Aspiration
+Gross engine power output, kWm                               4 cycle; in-line 6 cylinder diesel
+BMEP at set rated load, kPa
+Bore, mm                                                     Turbocharged and charge air-cooled
+Stroke, mm
+Rated speed, rpm                                             419                                 366
+Piston speed, m/s
+Compression ratio                                            2578                                2258
+Lube oil capacity, L
+Overspeed limit, rpm                                         130
+Regenerative power, kW
+Governor type                                                163
+Starting voltage
+                                                             1500
+
+                                                             8.1
+
+                                                             17:1
+
+                                                             75.33
+
+                                                             1500 ±10%
+
+                                                             33
+
+                                                             Electronic
+
+                                                             24 Volts DC
+
+Fuel flow
+
+Maximum fuel flow, L/hr                                      247
+
+Maximum fuel inlet restriction, mm Hg                        203
+
+Maximum fuel inlet temperature, °C                           71
+
+                                                                                                           power.cummins.com
+
+©2021 Cummins Inc. | EMERD-6301-EN (06/21)
+Air                                                 Standby rating                                               Prime rating
+                                                    29.9                                                         28.6
+Combustion air, m3/min                              3.2 – 6.2
+
+Maximum air cleaner restriction, kPa
+
+Exhaust
+
+Exhaust gas flow at set rated load, kg/min          36.9                                                         35.1
+
+Exhaust gas temperature, °C                         513                                                          491
+
+Maximum exhaust back pressure, kPa                  13
+
+Standard set-mounted radiator cooling
+
+Ambient design, °C                                  50
+
+Fan load, kWm                                       14.2
+
+Coolant capacity (with radiator), L                 77.1
+
+Cooling system air flow, m3/sec @ 12.7 mm H2O       8.1
+
+Total heat rejection**, Btu/min                     16700                                                        13700
+
+Maximum cooling air flow static restriction mm H2O  25.4
+
+*Based on cooling air flow static restriction 12.7mmH2O
+
+**Total heat rejection includes jacket water circuit, aftercooler circuit, fuel circuit, heat radiated to room.
+
+Weights*                                            Open            Enclosed
+                                                    3884            5020/4813**
+Unit dry weight kgs
+
+Unit wet weight kgs                                 3934            5070/4863**
+
+* Weights represent a set with standard features. See outline drawing for weights of other configurations.
+**Weights are for 4-point chassis lift.
+
+ Dimensions                                         Length          Width                                               Height
+                                                    3376            1500                                                2191
+ Standard open set dimensions mm                    5095/5095**     1564/1564**                                         2441/2330**
+
+ Enclosed set standard dimensions mm
+**Dimensions are for 4-point chassis lift.
+
+Genset outline
+
+Open set
+
+Enclosed set
+
+Outlines are for illustrative purposes only. Please refer to the genset outline drawing for an exact representation of this model.
+
+                                                                                                                        power.cummins.com
+
+©2021 Cummins Inc. | EMERD-6301-EN (06/21)
+Alternator data  Temp rise ºC  Duty                           Alternator                        Voltage
+                 163/125 C     S/P                            HC5C                              190-220V,380-440V
+Connection       150/105 C     S/P                            HC5C
+Wye, 3-phase                                                                                    190-220V,380-440V
+
+Wye, 3-phase                                                                          Base Load (Continuous)
+                                                                                      Power (COP):
+Ratings definitions         Limited-Time Running         Prime Power (PRP):           Applicable for supplying
+                            Power (LTP):                                              power continuously to a
+Emergency Standby                                        Applicable for supplying     constant electrical load for
+Power (ESP):                Applicable for supplying     power to varying electrical  unlimited hours. Continuous
+                            power to a constant          load for unlimited hours.    Power (COP) is in
+Applicable for supplying    electrical load for limited  Prime Power (PRP) is in      accordance with ISO 8528,
+power to varying            hours. Limited-Time          accordance with ISO 8528.    ISO 3046, AS 2789,
+electrical load for the     Running Power (LTP) is in    Ten percent overload         DIN 6271 and BS 5514.
+duration of power           accordance with ISO 8528.    capability is available in
+interruption of a reliable                               accordance with ISO 3046,
+utility source. Emergency                                AS 2789, DIN 6271 and
+Standby Power (ESP) is                                   BS 5514.
+in accordance with ISO
+8528. Fuel stop power in
+accordance with
+ISO 3046, AS 2789,
+DIN 6271 and BS 5514.
+
+Formulas for calculating full load currents:
+
+Three phase output             Single phase output
+
+      kW x 1000                kW x SinglePhaseFactor x 1000
+Voltage x 1.73 x 0.8                           Voltage
+
+For more information contact your local Cummins distributor
+or visit power.cummins.com
+
+©2021 Cummins Inc. All rights reserved. Cummins is a registered trademark of Cummins Inc. PowerCommand, AmpSentry, InPower and “Our energy working for you.” are trademarks of
+Cummins Inc. Other company, product, or service names may be trademarks or service marks of others. Specifications are subject to change without notice.
+EMERD-6301-EN (06/21)
+

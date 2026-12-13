@@ -1,0 +1,244 @@
+Dongfeng Cummins engine
+
+           Performance parameter table
+
+          engine model:4B3.9-G12
+
+                Performance curve number:FR96598
+
+                                                                                                          Version00 2018Year5moon
+                        Engine performance data sheet for generator sets                    engine model                            FR96598 @ 1500RPM &1800RPM
+                                Dongfeng Cummins Engine Co., Ltd.
+                                                                                         4B3.9-G12
+
+                                                 Xiangfan, Hubei, China                    FR96598                                   Engine configuration number      Performance Control Part Number      release date
+
+                                 http://www.dcec.com.cn                                                    Inhalation method:       D381004GX02                         CPL: 5357                          2018/5/15
+                        18.0:1                                                                             Displacement:
+Compression ratio:      102 mm                                                                             Number of cylinders:     inhale naturally
+Bore size:              120mm
+                                                                                                     Fuel System:                   3.9L
+stroke:                 ≤3%                                                                                                         4
+
+Emission control:                                                                                                                   WeifuAPump/Electronic Speed Regulator
+Adjustment rate:
+
+The engine is tested with a fuel system, water pump, and oil pump, but without an air compressor, generator, fan, optional parts, and driving parts; the test
+
+conditions are intake resistance3.4kPa,exhaust resistance10kPa.
+
+Engine speed                           Standby power                   Basic output power                 Continuous power
+
+    RPM                            kW                 HP               kW                HP           kW                                HP
+    1500
+    1800                           30                 40               27                36           To be determined              To be determined
+
+                                   36                 48               33                44           To be determined              To be determined
+
+1500rpmEngine performance data                                                                       Fuel consumptionL/h
+
+                                                                                           10.0
+
+Output Power      kW               HP                Fuel consumption  L/h                   8.0
+
+    %                                                   g/kW.h         8.0
+
+Standby power                                                          7.4
+                                                                       6.1
+100                 30             41                 221              4.5                   6.0
+                                                                       3.0
+Basic output power
+                                                                       To be determined
+100                 27             37                 227                                    4.0
+
+75                  20             28                 248
+
+50                  14             18                 276                                    2.0
+
+25                  7              9                  365
+
+Continuous power                                                                             0.0
+                                                                                                   0
+To be determined To be determined  To be determined  To be determined                                                            5      10                        15           20                      25      30
+
+                                                                                                                                            Engine powerkW
+
+1800rpmEngine performance data                                                                       Fuel consumptionL/h
+
+                                                                                           12.0
+
+Output Power      kW               HP                Fuel consumption  L/h                 10.0
+
+    %                                                   g/kW.h         10.1
+
+Standby power                                                          9.4                   8.0
+                                                                       7.5
+100                 36             49                 232              5.5
+                                                                       4.0
+Basic output power                                                                           6.0
+                                                                       To be determined
+100                 33             45                 235                                    4.0
+                                   34                 251
+75                  25                                274
+                                   twenty two         396
+50                  17                                                                       2.0
+                                   11
+25                  8                                                                        0.0
+                                                                                                   0
+Continuous power                                                                                      5                             10      15                    20       25      30                      35  40
+
+To be determined To be determined  To be determined  To be determined                                                                       Engine powerkW
+
+Performance data at atmospheric pressure are100kPa, the intake air temperature is25degrees Celsius, altitude is80m, the water vapor partial pressure is1kPa, use standard0#Under diesel, follow GB/T18297
+experimental conditions were obtained.
+                                Engine Power Application Guide for Generator Sets
+
+          This guide is intended to guide the selection of alternator set engines for installation in suitable power applications. The genset engines in
+this guide are not suitable for variable speed DC genset applications.
+
+           Standby power (STANDBY POWER RATING)—— Only used in                                     PRIME POWER RATING——Used to provide electricity as a
+emergency power stations to provide emergency power. Do not have super                      replacement for commercial electricity. Applies to the following two
+load capacity. The cumulative operating time per year does not exceed 200 hours             Categories:
+And the average load does not exceed 80% of the reserve power. of which are in preparation
+Power point operation shall not exceed 25 hours per year.                                       UNLIMITED TIME RUNNING PRIME
+                                                                                                POWER
+      CONTINUOUS POWER RATING—
+                                                                                                 Unlimited time per year under variable load
+— For supplying public power. Maintain a constant 100% every year                           run. During any continuous 250-hour operating period,
+It can run without time limit on continuous power load. Does not have overload capability
+                                                                                            The average load of the variable load does not exceed 70% of the usual power
+force.
+                                                                                            .
+
+                                                                                                       The annual operating time under 100% common power conditions does not exceed
+
+                                                                                            After 500 hours.
+
+                                                                                                     Overtime is allowed during any consecutive 12-hour operating period.
+
+                                                                                            Run at 10% load for 1 hour. 10% power overload per year
+                                                                                            Running time must not exceed 25 hours.
+
+                                                                                                     Limited time operation of common power (LIMITED TIME
+
+                                                                                            RUNNING PRIME POWER)
+                                                                                                  per year for a limited time under constant load
+
+                                                                                            run. The engine operates under a load not exceeding the usual power.
+                                                                                            Possible operating hours 750 per year. The service life of any engine
+                                                                                            Life will be reduced when running under constant high load. Per year
+                                                                                            Constant load operation exceeding 750 hours should use sustained
+
+                                                                                            Continuous power model.
+
+The above information comes from CUMMINS AEB26.02
+                                                                                                              FR96598(continued) Chapter2Page
+
+Typical engine data                                                                                                      308
+
+                   Dry weight (with flywheel and alternator, without starter and air compressor)………………………-kg
+
+                   Instantaneous inertia of rotating parts (no flywheel)………………………………………………………………-kg·m2                   0.143
+
+                   The distance between the center of gravity and the rear end face of the cylinder………………………………………………………………3-7m3m
+
+                   Distance between the center of gravity and the crankshaft centerline (above the crankshaft)……………………………………………1…6-3mm
+
+                   low idle………………………………………………………………………………………………-RPM firing order                                         900-1100
+
+                   ………….……………………………………………………………………………………1-3-4-2
+
+Engine installation                                                                                                      1356
+                     The rear end face of the cylinder allows large (static) bending moments……………………………………………-Nm
+
+Exhaust system
+
+                   Large exhaust back pressure……………………………………………………………………………………-kPa                                       10
+
+air intake system
+
+                   Large allowable air intake resistance (use heavy-duty air filter)
+
+                   - Clean filter element……………………………………………………………….……-kPa                                                 3.7
+
+                   - Dirty filter element……………………………………………………………….……-kPa                                                 6.2
+
+Fuel System
+
+                   Fuel pump system type……………………………………………………………………………………WeifuAInline pump
+
+                   Large oil pump inlet resistance………………………………………………………………………… - kPa                                     13.6
+
+                   The fuel return pipe of the injector has large oil return resistance...……………………………………………………-kPa       67.7
+
+                   Large fuel return flow…………………………………………..…………………………………… - litre/hr                                     30
+
+Lubrication system                                                                                                       207
+                                                                                                                         345
+                           Normal operating oil pressure range                                                           121
+                                                                                                                         10.9
+                          - low idle speed Small oil pressure…….……………………………………………………………… - kPa
+                          - Rated points High oil pressure…….……………………………………………………………… - kPa
+                     Large oil pan oil temperature……………….……………………………………………………-℃ Small
+                 capacity of lubrication system (oil pan + oil filter)…….…………………………………………-litre
+
+cooling system
+
+                   Engine coolant volume (engine only)………………………………………………………………-litre Static height                       7.2
+                                                                                                                         14
+                   of coolant above the centerline of the engine crankshaft…………………………………………-m                            83-95
+                                                                                                                         69
+                   Thermostat standard adjustment temperature (range)……………………………………………………-℃                              110/104
+                                                                                                                         35
+                   Small pressure cap pressure………………………………………………………………………… -kPa High engine                              28
+
+                   coolant temperature at standby/rated power……………………………………………………… -℃                                    12V
+                                                                                                                         63
+                   Large engine external cooling cycle resistance                     - 1800 rpm……………………-kPa             0.00075
+
+                                                                                      - 1500 rpm……………………-kPa             625
+
+Electrical system                                                                                                                         24V
+                                                                                                                                            40
+                starter………………………………………………………………………………………………-volt Battery Charging
+                System (Negative Ground)………………………………………………………………-ampere                                                                 0.002
+
+                         Large starting circuit resistance……………………………………………………………………………………-ohm Small battery                            312)
+
+                   capacity                                                                                   - 0°F CCA
+
+                     - 12℃ is cold enough0℃………………………………………………………………
+                                                                                     FR96598(continued) Chapter3Page
+
+Each data applies standard fuel supply rate:FR96598
+
+                                                                   Standby power                       rated power
+
+Engine speed…………………………………………-rpm low idle speed                       1800              1500              1800                          1500
+                                                                   900-1100          900-1100          900-1100                      900-1100
+……………………………………………………..……. -rpm Output Power
+                                                                        36                30                33                            27
+……………………………………………-kW Piston speed.......                               7.2               6.0               7.2                           6.0
+                                                                       8.2               8.2               8.2                           8.2
+…………………………………….………-m/s friction loss power                             2.8               2.2               2.8                           2.2
+                                                                        43              34.5                43                          34.8
+……………………………………………-kW Engine coolant flow                              81.9              76.5              78.5                          72.5
+                                                                       370              420                340                          390
+……………………..…………..………-litre/sec. Intake air flow
+
+………………………………………………..…                                - liter/sec.
+
+Exhaust flow…………………………………………..…………                   - liter/sec.
+
+Exhaust gas temperature…………………..…………………..………-℃
+
+Ambient heat loss work (dry manifold)…………..…………… -kW               To be determined  To be determined  To be determined              To be determined
+
+Coolant heat loss work (dry manifold)……………..……… -kW                 35                29                32                           25.9
+
+Exhaust heat loss work…………..……………………                 - kW          To be determined  To be determined  To be determined              To be determined
+
+                                                                                     The fluctuation range of all data is±5%
+                                                                                     Data is subject to change without prior notice
+                                                                                     Dongfeng Cummins Engine Co., Ltd.
+

@@ -1,0 +1,135 @@
+| Generator set | data
+sheet
+| Model: | C170 D5
+| Frequency: | 50
+| Fuel type: | Diesel
+| Spec sheet: | SS28-CPGK
+| Noise data sheet (open/enclosed): | ND50-CS550
+| Airflow data sheet: | AF50-550
+| Derate data sheet (open/enclosed): | TBD
+| Transient data sheet: | TD50-550
+| Standby | Prime
+| Fuel consumption | kVA (kW) | kVA (kW)
+| Ratings | 170 (136) | 155 (124)
+| Load | 1/4 | 1/2 | 3/4
+| Full | 1/4 | 1/2 | 3/4
+Full
+| gph | 4.0 | 6.1 | 8.3 | 10.5 | 3.2 | 5.3 | 8.1 | 9.5
+| L/hr | 15.20 | 23.20 | 31.50 | 39.60 | 12.10 | 20.00 | 30.60 | 36.00
+| Engine | Standby
+Prime
+| rating | rating
+| Engine manufacturer | TCL
+| Engine model | 6BTAA5.9-G7
+| Configuration | 4-cycle, In-line, 6-cylinder,
+| Aspiration | Turbocharged and charged
+| air | cooled
+| Gross engine power output, kWm | 160 | 145
+| BMEP at set rated load, kPa | 2178 | 1972
+| Bore, mm | 102
+| Stroke, mm | 120
+| Rated speed, rpm | 1500
+| Piston speed, m/s | 6
+| Compression ratio | 16.5 :1
+| Lube oil capacity, L | 16.4
+| Overspeed limit, rpm | 1800
+| Regenerative power, kW | NA
+| Governor type | Electronic
+| Starting voltage | 12V
+Fuel flow
+| Maximum fuel flow, L/hr | 45
+| Maximum fuel inlet restriction, mm Hg | 101 / 203 (clean / dirty filter)
+| Maximum fuel inlet temperature, °C | 71
+cumminspower.com
+©2013 Cummins Power Generation Inc. | EMERD-5836a-EN (11/13
+| Air | Standby
+Prime
+| rating | rating
+| Combustion air, m3/min | 12.43 | 11.81
+| Maximum air cleaner restriction, kPa | 4
+Exhaust
+| Exhaust gas flow at set rated load, m3/min | 32.37 | 31.12
+| Exhaust gas temperature, °C | 533 | 517
+| Maximum exhaust back pressure, kPa | 10.25
+| Standard set-mounted radiator | cooling
+| Ambient design, °C | 50
+| Fan load, kWm | 9.8
+| Coolant capacity (with radiator), L | 22.1
+| Cooling system air flow, m3/sec @ 12.7 mmH2O | 3.77
+| Total heat rejection, Btu/min | 3128 | 2900
+| Maximum cooling air flow static restriction mm H2O | 12.7
+| Weights* | Open
+Enclosed
+| Unit dry weight kgs | 1635 | 2390
+| Unit wet weight kgs | 1650 | 2400
+| * Weights represent a set with standard features. | See
+| outline drawing | for
+| weights | of
+| other | configurations.
+| Dimensions | Length
+| Width | Height
+| Standard open set dimensions | 2537 | 1090 | 1846
+| Standard enclosed set dimensions | 3460 | 1090 | 2387
+Genset outline
+Open set
+Enclosed set
+| Outlines are for illustrative purposes only. Please refer | to
+| the | genset outline drawing
+| for | an
+| exact representation | of
+this model.
+cumminspower.com
+©2013 Cummins Power Generation Inc. | EMERD-5836a-EN (11/13)
+Alternator data
+| Connection1 | Temp rise
+| ºC | Duty2
+| Alternator | Voltage
+| WYE | 163
+| ESP | UCI274F | 190-208 & 380 - 416
+V
+| WYE | 150
+| ESP | UCI274G | 190-208 & 380 - 416
+V
+| WYE | 125
+| PRP | UCI274F | 190-208 & 380 - 416
+V
+| WYE | 105
+| PRP | UCI274G | 190-208 & 380 - 416
+V
+Ratings definitions
+| Emergency standby power | Limited-time running power
+Base load (continuous)
+| (ESP): | (LTP):
+| Prime power (PRP): | power (COP):
+| Applicable for supplying power to | Applicable for supplying power | Applicable for supplying power
+Applicable for supplying
+| varying electrical load for the | to a constant electrical load for
+| to varying electrical load for | power continuously to a
+| duration of power interruption of a | limited hours. Limited Time
+| unlimited hours. Prime Power | constant electrical load for
+| reliable utility source. Emergency | Running Power (LTP) is in
+| (PRP) is in accordance with ISO | unlimited hours. Continuous
+| Standby Power (ESP) is in | accordance with ISO 8528. | 8528. Ten percent overload
+Power (COP) is in accordance
+| accordance with ISO 8528. Fuel | capability is available in | with ISO 8528, ISO 3046, AS
+| Stop power in accordance with | accordance with ISO 3046, | 2789, DIN 6271 and BS 5514.
+| ISO 3046, AS 2789, DIN 6271 and | AS 2789, DIN 6271 and BS
+| BS 5514. | 5514.
+Formulas for calculating full load currents:
+| Three phase output | Single phase output
+| kW x1000 | kW x SinglePhaseFactor x1000
+| Voltage x1.73 x 0.8 | Voltage
+See your distributor for more information.
+Cummins Power Generation
+Manston Park, Columbus Avenue
+Manston, Ramsgate
+Kent CT12 5BF, UK
+Telephone: +44 (0) 1843 255000
+Fax +44 (0) 1843 255902
+E-mail: cpg.uk@cummins.com
+| Web: www.cumminspower.com | cumminspower.com
+©2013 Cummins Power Generation Inc. All rights reserved.
+Cummins Power Generation and Cummins are registered trademarks of Cummins Inc. PowerCommand, AmpSentry, InPower
+and “Our energy working for you.” are trademarks of Cummins Power Generation. Other company, product, or service names
+may be trademarks or service marks of others. Specifications are subject to change without notice.
+EMERD-5836a-EN (11/13)

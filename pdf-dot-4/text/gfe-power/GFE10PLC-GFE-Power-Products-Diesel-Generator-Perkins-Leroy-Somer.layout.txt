@@ -1,0 +1,289 @@
+                                                      GFE10PLC
+
+                                                             (Canopied)
+
+                                                           Available as an open set: GFE10PLO
+
+ Engine   Alternator            Model
+ Perkins  Leroy Somer         GFE10PLC
+403D-11G  TAL-A40-C           (Canopied)
+
+50Hz      1500rpm             3-Phase     Power factor                                           Emissions
+                                          Factor Φ = 0.8                                             N/A
+
+Ratings        Prime Power                Standby Power                             Rated                      Fuel
+                                                                                   current               consumption
+Voltage                (PRP)                   (ESP)
+   (V)                                                                               Amps                 @100% load
+  400     kWe                 kVA         kWe         kVA                             (A)                       L/h
+                                                                                      13                         3
+          7.2                 9           7.9         9.9
+
+Ratings   All three phase generator sets are rated at 0.8 power factor.
+          All single-phase generator sets are rated at unity or 1.0 power factor.
+
+Prime     This rating is applicable for supplying continuous electrical power at variable load.
+output    There is no limitation to the annual hours of operation and this model can supply
+          10% overload power for 1 hour in 12 hours.
+
+Standby   This rating is applicable for supplying electrical power (at variable load) in the event of a
+ output   utility power failure. No overload is permitted on these ratings.
+
+The above ratings are in accordance with ISO8528-1 and ISO3046-1. Standard reference conditions: 25°C, 100m A.S.L.,
+30% relative humidity.
+
+                                                                                                                      Page 1
+                                                                              Engine
+
+                                                                            Perkins 403D-11G
+
+General      Frequency                               Units      50
+performance  Engine speed                             Hz
+             Number of cylinders / arrangement      r/min       1500
+             Displacement                           Litres
+             Aspiration                                         3 cyl / vertical in-line
+             Combustion system                       mm
+             Governor type                          kWm         1.131L
+             Bore / stroke
+             Compression ratio                     Litres/hour  Naturally aspirated
+             Engine power (net)                    Litres/hour
+             Cooling system                        Litres/hour  Indirect injection
+             Rotation                              Litres/hour
+                                                                Mechanical
+                                                      Litres
+                                                                77 x 81             (3.03 x 3.18 in)
+                                                    Litres
+                                                    Litres      23:01
+
+                                                                Prime: 8.4          Standby: 9.2
+
+                                                                Water cooled
+
+                                                                Anti-clockwise viewed on flywheel
+
+Fuel         Fuel consumption at 110% Prime Power               3.6
+system       Fuel consumption at 100% Prime Power               3
+             Fuel consumption at 75% Prime Power                2.3
+             Fuel consumption at 50% Prime Power                1.7
+             Standard fuel tank capacity                        65L
+
+Air          Air inlet                                          Mounted air filter
+system       Air filter type                                    Dry
+
+Fuel and     Mechanically governed                              YES
+fuel system  Cassette type fuel injection pump                  YES
+             Split element fuel filter                          YES
+
+Oil          Total oil system capacity                          4.9
+system       Maximum sump capacity                              N/A
+             Wet sump with filler and dipstick                  YES
+             Spin-on full-flow lube oil filter                  YES
+
+Cooling      Total system capacity                 Litres       5.2
+system       - With radiator                       Litres       N/A
+             - Without radiator                                 up to 40°C
+             Thermostat operation range             °C          N/A
+             Maximum top tank temperature           °C
+                                                                12
+Electric     Electrical system voltage               V          Maintenance-free
+system       Battery                                            Available as option
+             Connecting cables
+
+Available    Battery charger
+options      Engine water heater
+             Battery isolator switch
+
+General      Manufacturer / brand                   Units          Alternator
+data         Model
+             Coupling / number of bearings           m              Leroy Somer TAL-A40-C
+             Phase / Poles                         min -1
+             Power factor                                       Leroy Somer
+             AVR Regulation                                     TAL-A40-C
+             Voltage Regulation                                 Flexible Disc / Single Bearing
+             Insulation class                                   3-Phase / 4-Pole
+             Drip proof                                         Cos Φ = 0.8
+             Excitation                                         Yes
+             Altitude                                           ±1 %
+             Overspeed                                          H
+                                                                IP23
+                                                                Shunt
+                                                                ≤1000
+                                                                2250
+
+                                                                                                      Page 2
+                                GFE Controller Summary
+
+Controller model / Deepsea DSE  Available: Optional: Optional:                        Optional:
+Controller photos
+                                DSE4520 DSE6110/20 DSE7310/20 DSE8610/20
+
+Standard supply                 ●                ○                             ○            ○
+
+Viewable parameters             ×                3                             3            3
+Phase voltage                                                                  ●            ●
+Current                         Instrumentation  ●                             ●            ●
+Frequency                                                                      ●            ●
+Active power                    ●                ●                             ●            ●
+Reactive power                                                                 ●            ●
+Apparent power                  ○                ●                             ●            ●
+Power factor                                                                   ●            ●
+Electric energy metering        ○                ●
+                                                                               ●            ●
+                                ×                ●                             ●            ●
+                                                                               ●            ●
+                                ○                ●                             ●            ●
+                                                                          MCCB / ●     MCCB / ●
+                                ×                ●
+                                                                               ●            ●
+Generator protection                 ●                ●                        ●            ●
+Abnormal voltage                     ○                ●                       ●/○          ●/○
+Overcurrent warning                  ●                ●                        ●            ●
+Overcurrent protection               ●                ●                        ●            ●
+Over frequency protection       MCCB / ●         MCCB / ●                      ●            ●
+Short circuit protection
+                                                                               ●            ●
+Engine figure                   ●                ●                             ●            ●
+Oil pressure                                                                   ●            ●
+Water temperature               ●                ●                             ●            ●
+Fuel meter / fuel sensor                                                       ●            ●
+Speed                           ●/○              ●/○                           ●            ●
+Battery voltage                                                                ●            ●
+Elapsed time                    ●                ●
+                                                                               ●            ●
+                                ●                ●                             ●            ●
+                                                                               ●            ●
+                                ●                ●                             ●            ●
+                                                                               ○            ○
+Engine protection               ×                ●                       RS232 / 484  RS232 / 485
+Low oil pressure warning                                                 RS232 / 484  RS232 / 485
+Low oil pressure protection     ●                ●                             ●            ●
+High temperature warning                                                       ●            ●
+High temperature protection     ○                ●                             ●            ●
+Overspeed warning                                                              ×            ●
+Overspeed protection            ●                ●                             ×            ●
+Alternator charger
+                                ×                ●
+
+                                ○                ●
+
+                                ●                ●
+
+Functions                       ●                ●
+Remote start
+AMF (Auto Main Failure)         ●                ●
+Programmable input
+Programmable output             ●                ●
+Expand module
+Communication function          ●                ●
+Communication port
+CAN                             ×                ○
+Service indicate
+Fault history                   ×                ×
+Gen-gen synchronising
+Gen-mains synchronising (20)    USB              USB
+
+    Remark: ● Standard supply   ●                ○
+
+                                ○                ○
+
+                                ●                ●
+
+                                ×                ×
+
+                                ×                ×
+
+                                ○ Available as optional × Not available
+
+                                                                                                   Page 3
+“Ensure a quieter life with our sound attenuation system.”                         Enclosure / Canopy
+
+                                                                                           Sound-attenuated or open option
+
+Features
+
+Extremely rugged and highly corrosion resistant construction
+Body made from 1.5mm sheet steel components with powder coating
+8-12 hours built-in fuel tank integrated into the skid-mount base
+Excellent design and craftmanship
+Compact structure and longer service life
+Residential silencer
+Black powder coated locks and hinges on steel are tested for corrosion resistance
+External refuelling port
+External paint carries a unique 12 month non-corrosion warranty
+
+Easy commissioning and maintenance
+Separated and isolated control module with easily reachable electrical power connections
+Side doors allowing 180°opening for easy accessibility
+Radiator fill access through cover in canopy roof
+Lube oil drain and radiator drain
+Manual lube oil pump provided for easy maintenance
+
+Security and safety
+Earth leakage protection
+40-50mm non-flammable sponge inside
+Control panel viewing window in a lockable access door
+Emergency stop button mounted on canopy exterior
+Fuel fill and battery can only be reached via lockable access doors
+Exhaust silencing system enclosed for operator's safety
+Efficient management of cooling air to avoid high water temperature
+
+Transportability
+Top access lifting points for crane lifting
+Fork lift pockets for easy moveability
+
+Overall dimensions, weight and noise
+
+Frame type    Dimensions                     Weight                  Base tank @100% load     Noise level
+            ( L x W x H ) mm                    kg                                            dB(A) at 7m
+  Canopied   1950x770x1136                      560                  Hours         Litres
+    Open     1350x500x1090                      335                                                TBC
+                                                                     TBC                  65       TBC
+
+                                                                     TBC                  53
+
+                                                                                                                            Page 4
+                                                  Automatic Transfer Switch
+
+                                                                                                      A.T.S - 4 Poles
+
+GFE offers as an optional accessory, not only a changeover switch but also an integrated mains
+detection and switch system for your 24 hour power protection. The system enables automatic
+start-up and operation of the generating set in the event of a mains power failure, overvoltage or
+loss of a mains automatic retransfer once it comes back.
+
+System advantages                                                                                   *image for illustration purposes only, actual product may differ
+Automatically transfer and re-transfer load from main power to gen-power without operator
+intervention (both automatic and manual)
+ATS Controller (AMF function), seamless integration with all GFE ATSs
+Available from 32 - 4000A
+Available in standard, bypass isolation and service-entrance configurations
+Configurable in open, closed and programmed transition operating modes
+Designed to interface seamlessly with GFE generators and switchgear
+Drip proof IP42 enclosure
+Easy installation: wall-mounted and floor standing
+
+Warranty
+
+GFE distributors, dealers or authorized representatives have warranty providing the operator
+performs a start-up within 6 months of the date of shipment from the factory, warranty coverage
+will begin on the start-up date (registering the start-up date to GFE within 6 months is essential
+and can be enforced). This warranty does not apply to malfunction caused by damages,
+unreasonable use, misuse, repair or service by unauthorized persons, or normal wear and tear.
+Warranty is supplied strictly in accordance with GFE's terms and conditions of sale and as per the
+warranty manual available on request.
+
+Warranty coverage
+
+Generators used with commercial utility source: One (1) year or 1000 hours (whichever occurs
+first) from date of shipment from the factory or registered start-up date.
+
+GFE Power Products Limited
+Unit 15A, Goodwood Road, Keytec 7 Business Park,
+Pershore, Worcestershire WR10 2JL
+United Kingdom
+Phone: +44 (0)1386 335007
+Email: sales@gfepowerproducts.com
+www.gfepowerproducts.com
+
+                                                                                                                                                                      Page 5
+

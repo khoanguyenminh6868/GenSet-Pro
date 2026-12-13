@@ -1,0 +1,258 @@
+     Stationary Pump Engine Performance Data    6LTAA9.5-G1                           290 kW @ 1500 r/min
+     DONGFENG CUMMINS ENGINE Co.,LTD                                                  280 kW @ 1800 r/min
+
+           XiangYang, Hubei Province, China     FR95002            CPL Code                Revision                     Version
+                  http://www.dcec.com.cn                           CPL4603                 2017/5/11                       02
+
+     Displacement: 9.5L                                 Aspiration: Turbocharged & Charge Air Cooled
+
+             Application: Genset                        Fuel System: Mechanical fuel pump and Electronic Governor
+
+All data is based on the engine operating without air compressor,fan,generator,fan,optional equipment and driven components .
+
+All data is based on the engine operating with 3.7 kPa inlet air restriction , 10 kPa exhaust restriction and with 10 kPa Inter-cooled
+
+implement differential pressure
+
+Curves shown above represent gross engine performance capabilities obtained and corrected in accordance with GB/T18297
+
+of 99kPa baiometric press，298K inlet air temperature，and 1kPa water vapor pressure .
+
+                                                Performance curve
+
+Engine Speed                     Standby Power  Prime Power        Continuous Power
+      RPM
+      1500                       kW   HP        kW      HP         kW                 HP
+      1800
+                                 320  429       290     389        254                340
+
+                                 310  416       280     375        244                327
+
+Engine Performance Data @ 1500 RPM                                 Litre/hour
+
+     OUTPUT POWER                     FUEL CONSUMPTION  80.0
+                                                        70.0
+%              kW                HP   g/kW.h    L/h     60.0
+                                                        50.0
+STANDBY POWER                                           40.0
+                                                        30.0
+100            320               429  200       78      20.0
+                                                        10.0
+PRIME POWER
+                                                         0.0
+100            290               389  199       70              0
+
+75             218               291  196       52
+
+50             145               194  197       35
+
+25             73                97   210       18
+
+CONTINUOUS POWER                                                   50 100 150 200 250 300 350
+
+100            254               340  198       61                         Engine Power Output - kW
+
+Engine Performance Data @ 1800 RPM                                 Litre/hour
+
+                                                        80.0
+
+     OUTPUT POWER                     FUEL CONSUMPTION  70.0
+
+%              kW                HP   g/kW.h    L/h     60.0
+
+STANDBY POWER
+
+                                                        50.0
+
+100            310               415  201       76
+
+PRIME POWER                                             40.0
+
+100            280               375  199       68      30.0
+
+75             210               281  197       50      20.0
+
+50             140               188  200       34      10.0
+
+25             70                94   221       19
+
+CONTINUOUS POWER                                        0.0        50 100 150 200 250 300 350
+                                                              0
+                                                                           Engine Power Output - kW
+100            244               327  198       59
+
+                                                                                                                                        1
+Stationary Pump Engine Performance Data      6LTAA9.5-G1                              290 kW @ 1500 r/min
+DONGFENG CUMMINS ENGINE Co.,LTD                                                       280 kW @ 1800 r/min
+
+      Xiangyang, Hubei Province, China         FR95002    CPL Code                        Revision                      Version
+             http://www.dcec.com.cn                       CPL4603                         2017/5/11                        02
+
+Displacement: 9.5L                                  Aspiration: Turbocharged & Charge Air Cooled
+
+Application: Genset                                 Fuel System: Mechanical fuel pump and Electronic Governor
+
+All data is based on the engine operating without air compressor,fan,generator,fan,optional equipment and driven components .
+
+All data is based on the engine operating with 3.7 kPa inlet air restriction , 10 kPa exhaust restriction and with 10 kPa Inter-cooled
+
+implement differential pressure
+
+Curves shown above represent gross engine performance capabilities obtained and corrected in accordance with GB/T18297
+
+of 99kPa baiometric press，298K inlet air temperature，and 1kPa water vapor pressure .
+
+General Performance Data
+
+Low idle speed:                                                                           800±50                        rpm
+
+Maximum no load speed:                                                                    1575/1890±20                  rpm
+
+Maximum overspeed capability(15sec max):                                                  2900                          rpm
+
+Cold start capability(Sea Level without Load)
+
+                  Without start add device:                                               -12                           ℃
+
+                  With air intake preheating:                                             NA                            ℃
+
+Cold start capability(Sea Level with Load)*
+
+                  Max parasitic load at 0℃ @ 500r/min without Aid:                        NA                            N.m
+
+                  Max parasitic load at -15℃ @ 500r/min without Aid:                      NA                            N.m
+
+* The data measured at 101kPa atmospheric pressure, crank speed 120r/min, Engine use 5W40 lube oil and diesel refer to GB19147
+
+Performance data
+
+                Parameter                STADNBY POWER    PRIME POWER
+Engine Speed(rpm)
+Output Power(kW)                             1800 1500    1800 1500
+Torque(N.m)
+Inlet air flow(L/s)                            310  320   280 290
+Charge air flow(kg/min)
+Exhaust gas flow(kg/min)                     1645 2037    1486 1846
+Exhaust gas temperature(deg C)
+Heat rejection to coolant(kW)                  345  310   326 281
+Radiator coolant flow(L/min)
+Heat rejection to CAC(kW)                      27   24    25                          22
+Turbo Comp.Outlet Pressure(kPa)
+Temperature(deg C)                             28   25    26                          23
+Fuel Consumption(kg/hr)
+                                               495  600   475 580
+
+                                               95   107   87                          97
+
+                                               5    3     5                           3
+
+                                               73   66    60                          53
+
+                                               235  241   211 210
+
+                                               199  208   183 190
+
+                                               62   64    56                          58
+
+                                                                                                                                        2
+                                 Stationary Pump Engine Performance Data  6LTAA9.5-G1             290 kW @ 1500 r/min
+                                 DONGFENG CUMMINS ENGINE Co.,LTD                                  280 kW @ 1800 r/min
+
+                                       Xiangyang, Hubei Province, China        FR95002      CPL Code  Revision               Version
+                                              http://www.dcec.com.cn                        CPL4603   2017/5/11                 02
+
+                                 Displacement: 9.5L                            Aspiration: Turbocharged & Charge Air Cooled
+
+                                 Application: Genset                           Fuel System: Mechanical fuel pump and Electronic Governor
+
+All data is based on the engine operating without air compressor,fan,generator,fan,optional equipment and driven components .
+
+All data is based on the engine operating with 3.7 kPa inlet air restriction , 10 kPa exhaust restriction and with 10 kPa Inter-cooled
+
+implement differential pressure
+
+Curves shown above represent gross engine performance capabilities obtained and corrected in accordance with GB/T18297
+
+of 99kPa baiometric press，298K inlet air temperature，and 1kPa water vapor pressure .
+
+                                                            1500rpm Altitude Derate Standby Power
+
+% Derate of Rated Power  80      55 C Amblent
+                         70      50C Ambient
+                         60      40C Ambient
+                         50      25C Ambient
+                         40
+                         30      500                  1000               1500  2000         2500      3000                   3500
+                         20
+                         10
+
+                          0
+                              0
+
+                                                                         Altitude (meters)
+
+                         80                                 1500rpm Altitude Derate Prime Power
+                         70
+% Derate of Rated Power  60      55 C Amblent
+                         50      50C Ambient
+                         40      40C Ambient
+                         30      25C Ambient
+                         20
+                         10      500                  1000               1500  2000         2500      3000                   3500
+
+                          0
+                              0
+
+                                                                         Altitude (meters)
+
+                                                                                                                                          3
+                                 Stationary Pump Engine Performance Data  6LTAA9.5-G1                   290 kW @ 1500 r/min
+                                 DONGFENG CUMMINS ENGINE Co.,LTD                                        280 kW @ 1800 r/min
+
+                                       Xiangyang, Hubei Province, China         FR95002           CPL Code  Revision          Version
+                                              http://www.dcec.com.cn                              CPL4603   2017/5/11            02
+
+                                 Displacement: 9.5L                             Aspiration: Turbocharged & Charge Air Cooled
+
+                                 Application: Genset                            Fuel System: Mechanical fuel pump and Electronic Governor
+
+All data is based on the engine operating without air compressor,fan,generator,fan,optional equipment and driven components .
+
+All data is based on the engine operating with 3.7 kPa inlet air restriction , 10 kPa exhaust restriction and with 10 kPa Inter-cooled
+
+implement differential pressure
+
+Curves shown above represent gross engine performance capabilities obtained and corrected in accordance with GB/T18297
+
+of 99kPa baiometric press，298K inlet air temperature，and 1kPa water vapor pressure .
+
+                                                            1800rpm Altitude Derate Standby Rating
+
+% Derate of Rated Power  80      55 C Amblent
+                         70      50C Ambient
+                         60      40C Ambient
+                         50      25C Ambient
+                         40
+                         30      500                  1000               1500   2000              2500      3000              3500
+                         20                                                                                   3000              3500
+                         10                                              Altitude (meters)
+
+                          0                                 1800rpm Altitude Derate Prime Rating
+                              0
+% Derate of Rated Power          55 C Amblent
+                         80      50C Ambient
+                         70      40C Ambient
+                         60      25C Ambient
+                         50
+                         40      500                  1000                1500              2000  2500
+                         30
+                         20
+                         10
+
+                          0
+                              0
+
+                                                                         Altitude (meters)
+
+                                                                                                                                           4
+

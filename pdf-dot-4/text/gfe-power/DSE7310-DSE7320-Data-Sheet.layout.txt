@@ -1,0 +1,182 @@
+                                                                                                                                                                                                                                                                    ®
+
+         DSEGenset
+
+DSE7310/20                                                                                                                    ENVIRONMENTAL TESTING STANDARDS
+
+AUTO START & AUTO MAINS FAILURE                                                                                                 ELECTRO-MAGNETIC COMPATIBILITY
+CONTROL MODULES                                                                                                                 BS EN 61000-6-2
+                                                                                                                                EMC Generic Immunity Standard for
+FEATURES                                                                                                                        the Industrial Environment
+                                                                                                                                BS EN 61000-6-4
+The DSE7310 is an Auto Start             The DSE7320 will also monitor the     The extensive list of features                   EMC Generic Emission Standard for
+Control Module and the DSE7320 is        mains (utility) supply. The modules   includes enhanced event and                      the Industrial Environment
+an Auto Mains (Utility) Failure          include USB, RS232 and RS485          performance monitoring, remote
+Control Module suitable for a wide       ports as well as dedicated            communications, PLC functionality                ELECTRICAL SAFETY
+variety of single, diesel or gas,        DSENet® terminals for system          and dual mutual standby (DSE7310                 BS EN 60950
+gen-set applications.                    expansion.                            only) to reduce engine wear.                     Safety of Information Technology Equipment,
+                                                                                                                                including Electrical Business Equipment
+Monitoring an extensive number of        Both modules are compatible with      The modules can be easily
+engine parameters, the modules will      electronic (CAN) and non-electronic   configured using the DSE                         TEMPERATURE
+display warnings, shutdown and           (magnetic pick-up/alternator          Configuration Suite PC software.                 BS EN 60068-2-1
+engine status information on the         sensing) engines and offer an         Selected front panel editing is also             Ab/Ae Cold Test -30 oC
+back-lit LCD screen, illuminated         extensive number of flexible inputs,  available.                                       BS EN 60068-2-2
+LEDs, remote PC and via SMS text         outputs and extensive engine                                                           Bb/Be Dry Heat +70 oC
+alerts (with external modem).            protections so the system can be
+                                         easily adapted to meet the most                                                        VIBRATION
+                                         demanding industry requirements.                                                       BS EN 60068-2-6
+                                                                                                                                Ten sweeps in each of three
+COMPREHENSIVE FEATURE LIST TO SUIT A                                                                                            major axes
+WIDE VARIETY OF GEN-SET APPLICATIONS                                                                                            5 Hz to 8 Hz @ +/-7.5 mm,
+                                                                                                                                8 Hz to 500 Hz @ 2 gn
+
+                                                                                                                                HUMIDITY
+                                                                                                                                BS EN 60068-2-30
+                                                                                                                                Db Damp Heat Cyclic 20/55 oC
+                                                                                                                                @ 95% RH 48 Hours
+                                                                                                                                BS EN 60068-2-78
+                                                                                                                                Cab Damp Heat Static 40 oC
+                                                                                                                                @ 93% RH 48 Hours
+
+                                                                                                                                SHOCK
+                                                                                                                                BS EN 60068-2-27
+                                                                                                                                Three shocks in each of three major axes
+                                                                                                                                15 gn in 11 mS
+
+                                                                                                                                DEGREES OF PROTECTION
+                                                                                                                                PROVIDED BY ENCLOSURES
+                                                                                                                                BS EN 60529
+                                                                                                                                IP65 - Front of module when installed into the
+                                                                                                                                control panel with the supplied sealing gasket.
+
+DSE2130                   MODEM MODBUS         PC
+
+DSE2157
+
+DSE2548                                               8                                             4                      4
+                                                                               DC OUTPUTS
+DSE2510/20                232  485                                                                     ANALOGUE
+                                                                                                       SENDERS
+DSENET®                   RS232 AND      USB          CONFIGURABLE                                                            EMERGENCY            DC POWER
+EXPANSION                 RS485          PORT         INPUTS                                                                  STOP                 SUPPLY 8-35V
+
+                                                                                      +
+
+DSE7310/20                                                                                                                                         DEUTZ
+                                                                                                                                                   ISUZU
+                    7                                                                                                                              PERKINS
+                   OTHER                                                                                                                           CATERPILLAR
+                                                                                                                                                   MTU
+MAINS (UTILITY)                                                                                                                                    VOLVO
+SENSING                                                                                                                                            CUMMINS
+DSE7320 ONLY                                                                                                                                       SCANIA
+
+      VOLTS               N/C VOLT FREE  N/O VOLT     GENERATOR SENSING                                CHARGE                 FUEL & CRANK         ELECTRONIC
+                          OUTPUT         FREE OUTPUT                                                   ALTERNATOR             OUTPUTS              ENGINES &
+                                                                                                                              (Flexible with CAN)  MAGNETIC PICK-UP
+                                                                                                            D +
+                                                      CURRENT                  VOLTS
+                                                                                                              W/L
+                                                                                                                              +
+
+            1ph                      1             1  1ph                      1ph
+
+            2ph                                       2ph                      2ph
+
+            3ph                                       3ph                      3ph
+
+            N                                         E                        N
+
+                                                      N
+
+                                                                                                                                                   ISSUE 6
+                                                                                                                                                                                                                                                                     ®
+
+          DSEGenset
+
+DSE7310/20                                                                                                                                          SPECIFICATION
+
+AUTO START & AUTO MAINS FAILURE                                                                                                                       DC SUPPLY
+CONTROL MODULES                                                                                                                                       CONTINUOUS VOLTAGE RATING
+                                                                                                                                                      8 V to 35 V Continuous
+FEATURES                            DSE7320
+                                                                                                                                                      CRANKING DROPOUTS
+DSE7310                                                                                                                                               Able to survive 0 V for 50 mS, providing
+                                                                                                                                                      supply was at least 10 V before dropout and
+KEY FEATURES                        • Reverse power (kW & kV Ar)                                         • DSENet® expansion compatible               supply recovers to 5 V. This is achieved
+• 4-Line back-lit LCD text display     protection                                                        • Heated display option available            without the need for internal batteries.
+• Five key menu navigation                                                                                                                            LEDs and backlight will not be maintained
+• Front panel editing with PIN      • LED and LCD alarm indication                                       KEY BENEFITS                                 during cranking.
+                                    • Power monitoring (kW h, kV Ar, kV                                  • 132 x 64 pixel ratio display for
+   protection                                                                                                                                         MAXIMUM OPERATING CURRENT
+• Customisable status screens          A h, kV Ar h)                                                        clarity                                   340 mA at 12 V, 160 mA at 24 V
+• Power save mode                   • Load switching (load shedding                                      • Real-time clock provides accurate
+• Support for up to three remote                                                                                                                      MAXIMUM STANDBY CURRENT
+                                       and dummy load outputs)                                              event logging                             160 mA at 12 V, 80 mA at 24 V
+   display units                    • Automatic load transfer (DSE7320)                                  • Multiple date and time scheduler
+• 9 configurable inputs             • Unbalanced load protection                                         • Set maintenance periods can be             CHARGE FAIL/EXCITATION RANGE
+• 8 configurable outputs            • Independent Earth Fault trip                                                                                    0 V to 35 V
+• Flexible sender inputs            • True dual mutual standby with load                                    configured to maintain optimum
+• Configurable timers and alarms                                                                            engine performance                        MAINS (UTILITY) DSE7320 ONLY
+• 3 configurable maintenance           balancing timer (DSE7310 only)                                    • Ethernet communications (via               VOLTAGE RANGE
+                                    • USB connectivity                                                      DSE855 module), provides                  15 V to 415 V AC (Ph to N)
+   alarms                           • Backed up real time clock                                             advanced remote monitoring                26 V to 719 V AC (Ph to Ph)
+• Multiple date and time scheduler  • Fully configurable via DSE                                         • Modules can be integrated into
+• Configurable event log (250)                                                                              building management systems               FREQUENCY RANGE
+• CAN engine support                   Configuration Suite PC software                                      (BMS)                                     3.5 Hz to 75 Hz
+• Integral PLC editor               • Configurable display languages                                     • Increased input and output
+• Easy access diagnostic page       • Remote SCADA monitoring via                                           expansion capability via DSENet®          OUTPUTS
+• CAN and Magnetic Pick-up/Alt.                                                                          • Licence-free PC software                   OUTPUT A (FUEL)
+                                       DSE Configuration Suite PC                                        • IP65 rating (with supplied gasket)         15 A DC at supply voltage
+   sensing                             software                                                             offers increased resistance to
+• Fuel usage monitor and low fuel   • User selectable RS232 and RS485                                       water ingress                             OUTPUT B (START)
+                                       communications                                                    • PLC editor allows user                     15 A DC at supply voltage
+   alarms                           • Configurable Gencomm pages                                            configurable functions to meet
+• Charge alternator failure alarm   • Advanced SMS messaging                                                specific application requirements         OUTPUTS C & D
+• Manual speed control (on             (additional external modem                                                                                     8 A 250 V (Volt free)
+                                       required)
+   compatible CAN engines)          • Start & stop capability via SMS                                                                                 AUXILIARY OUTPUTS E,F,G,H
+• Manual fuel pump control             messaging                                                                                                      2 A DC at supply voltage
+• Engine exerciser                  • Additional display screens to help
+• “Protections disabled” feature       with modem diagnostics                                                                                         GENERATOR
+• kW & kV Ar protection             • Idle control for starting & stopping.                                                                           VOLTAGE RANGE
+                                                                                                                                                      15 V to 415 V AC (Ph to N)
+RELATED MATERIALS                                                                                        PART NO’S                                    26 V to 719 V AC (Ph to Ph)
+                                                                                                         053-028
+TITLE                                                                                                    053-029                                      FREQUENCY RANGE
+DSE7310 Installation Instructions                                                                        057-101                                      3.5 Hz to 75 Hz
+DSE7320 Installation Instructions                                                                        057-074
+DSE7200/7300 Quick Start Guide                                                                           057-077                                      MAGNETIC PICK UP
+DSE7200/7300 Operator Manual                                                                                                                          VOLTAGE RANGE
+DSE7200/7300 Configuration Suite PC Manual                                                                                                            +/- 0.5 V to 70 V
+
+                                                                                                                                                      FREQUENCY RANGE
+                                                                                                                                                      10,000 Hz (max)
+
+                                                                                                                                                      DIMENSIONS
+                                                                                                                                                      OVERALL
+                                                                                                                                                      240 mm x 181 mm x 42 mm
+                                                                                                                                                      9.4” x 7.1” x 1.6”
+
+                                                                                                                                                      PANEL CUT-OUT
+                                                                                                                                                      220 mm x 160 mm
+                                                                                                                                                      8.7” x 6.3”
+
+                                                                                                                                                      MAXIMUM PANEL THICKNESS
+                                                                                                                                                      8 mm
+                                                                                                                                                      0.3”
+
+                                                                                                                                                      OPERATING TEMPERATURE RANGE
+                                                                                                                                                      -30°C to +70°C
+
+                                                                                                                                                      STORAGE TEMPERATURE RANGE
+                                                                                                                                                      -40°C to +80°C
+
+DEEP SEA ELECTRONICS PLC UK                                                                              DEEP SEA ELECTRONICS INC USA
+Highfield House, Hunmanby Industrial Estate, Hunmanby YO14 0PH                                           3230 Williams Avenue, Rockford, IL 61101-2668 USA
+TELEPHONE +44 (0) 1723 890099 FACSIMILE +44 (0) 1723 893303                                              TELEPHONE +1 (815) 316 8706 FACSIMILE +1 (815) 316 8708
+EMAIL sales@deepseaplc.com WEBSITE www.deepseaplc.com                                                    EMAIL sales@deepseausa.com WEBSITE www.deepseausa.com
+
+Deep Sea Electronics Plc maintains a policy of continuous development and reserves the right to change   Registered in England & Wales No.01319649  055-051/10/11 (13) US
+the details shown on this data sheet without prior notice. The contents are intended for guidance only.  VAT No.316923457
+

@@ -1,0 +1,246 @@
+Cummins Power Generation
+C500 D5e
+Diesel Generator Set
+
+> Specification sheet
+
+   C500 D5e
+   50Hz
+   Our energy working for you.™
+
+Made by Cummins Power Generation                                     Standard Features of Generator Set
+
+Cummins Power Generation commercial diesel generator sets            Engine: CumminsQSX15 seriesengine.
+integrate the universal design, production and testing standard of   Type：Four-stroke, water cooled, turbocharged and air-to-air
+Cummins, providing fully reliable and integrated power generation    a fte rco o l e d.
+systems with optimum performance for applications in standby power,
+prime power and continuousoperation.                                 Structure：Cast steel crankshaft, connecting rod, cast iron cylinder
+                                                                     b l o ck.
+In accordance with the standard of ISO8528-2005 and GB/T2820-
+2009 AC Generator Sets Driven by Reciprocating Internal Combustion   Cooling system：Built-in water circulating pump and thermostat
+Engine.                                                              improvesworking efficiency of engine.
+
+Certified to ISO9001 and ISO9002 for generator set design and        Filter：Cummins Fleetguard series high-precision filter.
+manufacture.
+                                                                     Alternator: Stamford HC series alternator.
+Cummins provides full quality assurance and is responsible for the
+warranty of generator sets including engine, alternator and control  Type：Revolving magnetic field, single bearing, 4 pole, brushless, drip
+system.                                                              proof structure, in accordance with GB755, BS5000, and IEC34-1.
+                                                                     Stator：Taper slot structure, 2/3 pitch windings, effectively
+National specialized service network ensures 24 hours after-sale     suppressing waveform distortion of third harmonic current and output
+service and the supply of partsand accessories.                      voltage under non-linear load.
+
+                                                                     Rotor：Flexible driving disc connected to engine directly, perfect
+                                                                     damper winding reducesparallel oscillation.
+
+                                                                     Cooling system：Directly drive centrifugal blower fan.
+
+                                                                     Control  System:                                              ®                  control system  based  on
+
+                                                                                             PowerCommand
+
+                                                                     m i cro p ro ce sso r.
+
+                                                                     Short-Circuit Protection: Schneider breaker, AmpSentryTM
+
+                                                                                                                                                    ®
+
+                                                                     patent protection, PowerCommand controller.
+
+                                                                     Base Frame: Bolted steel base frame with A/V mounting,
+                                                                     complex seismic structure and bottom oil tank.
+
+                                                                     Radiator: Standard genset mounted radiator.
+
+                                                                     Standard Accessories: Exhaust elbow, exhaust bellows,
+                                                                     exhaust silencer, etc.
+
+Genset model  Standby Power            Prime Power                     Engine                Al te rn a to r                                          Control System
+   C500 D5e                                                          QSX15-G8                HCI544C                                                     PCC2100
+              kVA  kW        kVA       kW
+
+              500  400       450       360
+
+230/400VAC，50Hz，0.8PF（lagging）3 phase
+
+Our energy working for you.™
+www.cumminspower.com
+
+© 2012 Cummins Power Generation Inc. All rights reserved. “Cummins Power Generation” and “Cummins” are registered trademarks of Cummins.
+
+“PowerCommand®”is the registered trademark of Cummins Power Generation. “Our energy working for you.™” is the trademark of Cummins Power Generation.
+Specifications are subject to change without notice.
+EA_S_CC_16 V4(2014/01)
+Generator Set Specifications                             Standby      Pri m e
+                                                         ± 1%
+Voltage regulation (no load to full load)                ± 1%
+Steady-state voltage variation
+Frequency regulation (no load to full load)              Isochronous
+Steady-state frequency variation                         ±0.25%
+EMC compatibility
+Fuel consumption, L/hr@100% load                         BS EN 61000-6-4 / BS EN 61000-6-2
+Battery starting capacity, A/hr
+T otal coolant capacity (with engine and water tank), L  103          93
+Bottom oil tankcapacity, L
+                                                         180*2
+Engine Specifications
+                                                         104
+Model
+Co n fi g u ra tio n                                     NA
+Displacement, L
+Compression ratio                                        QSX15-G8
+Asp i ra ti o n                                          Cast iron, in-line, 6-cylinder
+Fuel system                                              15
+Bore* stroke, mm                                         17.0:1
+Rated speed, rpm                                         Turbocharged and air-to-air aftercooled
+Governor type                                            Direct injection
+Starting voltage                                         137*169
+Battery charging alternator                              1500
+Cold starting current, CCA                               El e ctro n i c
+Lube oil capacity, L                                     24V, negative ground
+Combustion air (standby), m³/s                           24V,35A
+Coolant capacity, L
+Maximum fuel flow, L/hr                                  1425 (-18℃)
+Maximum fuel inlet resistance, mmHg                      91
+                                                         0.61
+Alternator Specifications                                24
+                                                         424
+Protection class                                         127
+Insulation system
+Standard temperature rise                                IP23
+Exciting type                                            Class H
+AC waveform total harmonic distortion
+Telephone influence factor（TIF）                          Standby, 150℃（at 40℃ ambient temperature）
+Telephone harmonic factor（THF）                           Se l f-e xci tin g
+                                                         <1.5% no load, <5% 3-phase balanced linear load
+Exhaust Specifications
+                                                         <50（per NEMA MG1-22.43）
+Exhaust gas flow at rated load, L/S                      <2%
+Exhaust gas temperature, ℃
+Maximum exhaust backpressure, kPa                        Standby      Pri m e
+                                                         1370         1255
+Cooling System Specifications                            515          488
+                                                         10
+Radiator ambient design, ℃
+Minimum air inlet (outlet) area, ㎡                       40
+Radiator tankcapacity, L
+Radiator cooling air flow (standby), m³/s                2.08（1.6）
+Total heat rejection, kW                                 80
+Maximum cooling air flow static resistance, Pa           8.8
+                                                         41.2
+                                                         124.5
+
+Our energy working for you.™
+www.cumminspower.com
+
+© 2012 Cummins Power Generation Inc. All rights reserved. “Cummins Power Generation” and “Cummins” are registered trademarks of Cummins.
+
+“PowerCommand®”is the registered trademark of Cummins Power Generation. “Our energy working for you.™” is the trademark of Cummins Power Generation.
+Specifications are subject to change without notice.
+EA_S_CC_16 V4(2014/01)
+PowerCommand® 2100                                                   L E D indicating lamps – includesLED indicating lampsfor the
+                                                                     following functions:
+                                                ®                    • Generator set running.
+                                                                     • Not-in-auto mode.
+The PowerCommand control system is a microprocessor based            • Common warning.
+generator set monitoring, and control system.                        • Five LED indicating lamps that are configurable for colour and
+The control provides an operator interface to the genset, digital    fu n cti o n .
+voltage regulation, digital governing and generator set protective   • Low oil pressure warning.
+fu n cti o n s.                                                      • High engine temperature warning.
+                                                                     • Low oil pressure shutdown.
+                                                ®                    • Overspeed shutdown.
+                                                                     • Fail to start.
+The PowerCommand 2100 generator set control is suitable for          E m ergency stop switch
+use on a wide range of generator sets in nonparalleling              Immediate shut down of the generator set on operation.
+a p p l i ca ti on s.                                                B a se engine protection
+
+  The PowerCommand® 2100 can be configured for any frequency,        • Overspeed shutdown.
+  voltage and power connection configuration from 120 to 600         • Low oil pressure warning/shutdown.
+  VAC for 50 Hz or 60 Hz operation.                                  • High engine temperature warning/shutdown.
+Power for the control is derived from the generator set starting     • Underspeed/sensor fail shutdown.
+batteries. The control functions over a voltage range from 8 VDC     • Fail to start/fail to crank.
+to 35 VDC.                                                           • Low/high battery voltage.
+
+Major features                                                       O ptions
+
+• 12 or 24 VDC battery operation.                                    • Analog AC metering panel.
+• Digital engine speed governing (optional) to provide isochronous   • Key type mode selector switch.
+                                                                     • Exhaust temperature monitoring.
+   frequency regulation.                                             • PowerCommand network.
+• Digital voltage regulation with 3-phase sensing.                   • CAN engine interface (optional on some models).
+• AmpSentry™ protection for true alternator overcurrent protection.  • Refer to the PowerCommand Controls Technical Bulletin for
+• Digital AC output metering with optional analog metering.          detailed information (S1409d).
+• Battery monitoring system to sense and warn against a weak
+
+   battery condition.
+• Digital alarm and status message display.
+• Generator set monitoring – Displays status of all critical engine
+
+  and alternator generator set functions.
+
+• Smart starting control system – Integrated fuel ramping to limit
+   blacksmoke and frequency overshoot.
+
+Control system
+
+Includesall functions to locally or remotely start and stop, and
+protect the generator set.
+
+Control switch – RUN/OFF/AUTO
+
+OFF mode – the generator set is shut down and cannot be started.
+RUN mode – the generator set will execute its start sequence.
+AUT O mode – the generator set can be started with a start signal
+from a remote device.
+
+Our energy working for you.™
+www.cumminspower.com
+
+© 2012 Cummins Power Generation Inc. All rights reserved. “Cummins Power Generation” and “Cummins” are registered trademarks of Cummins.
+
+“PowerCommand®”is the registered trademark of Cummins Power Generation. “Our energy working for you.™” is the trademark of Cummins Power Generation.
+Specifications are subject to change without notice.
+EA_S_CC_16 V4(2014/01)
+Standard Generator Set
+
+Model     Dim “A”（mm）                       Dim “B”（mm）                              Dim “C”（mm）         Weight* Dry Weigh（t kg）
+C500 D5e          3524                             1500                                     2035                      4550
+
+Standard Outline Drawings of Generator Set
+
+The outlines are for illustrativ e purposes only, not used for installation design.
+
+Please refer to genset outline draw ing for exact representation of this model for installation design.
+
+Ratings Definitions:                                                    Prime Power (PRP):
+                                                                        Applicable for supplying power to varying electrical load for
+Emergency Standby Power (ESP):                                          unlimited hours. Prime Power (PRP) is in accordance with
+Applicable for supplying power to varying electrical load for the       GB.T2820/ISO 8528. A 10% overload capability is available in
+duration of power interruption of a reliable utility source. Emergency  accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514.
+Standby Power (ESP) is in accordance with GB.T2820/ISO 8528.
+The effective oil limited power is in accordance with ISO 3046, AS      Base Load (Continuous) Power (COP):
+2789, DIN 6271 and BS 5514.                                             Applicable for supplying power continuously to a constant electrical
+                                                                        load for unlimited hours. Continuous Power (COP) is in accordance
+Limited-time Running Power (LTP):                                       with GB.T2820/ISO 8528, ISO 3046, AS 2789, DIN 6271 and BS
+Applicable for supplying power to a constant electrical load for        5514.
+limited hours. Limited-time Running Power (LTP) is in accordance
+with GB.T2820/ISO 8528.
+
+East Asia, Cummins Power Generation
+
+NO.2, Rongchang East Street, Beijing Economic -Technological Development Area, Beijing, P.R.China.
+Post code：100176
+Tel：86 (10) 5902 3000
+Fax：86 (10) 5902 3199
+Em a i l ：EastAsi a .Cu mmi nsPo we r@cu mm ins.co m
+Cumminshotline (China)：400-810-5252
+
+Our energy working for you.™
+www.cumminspower.com
+
+© 2012 Cummins Power Generation Inc. All rights reserved. “Cummins Power Generation” and “Cummins” are registered trademarks of Cummins.
+
+“PowerCommand®”is the registered trademark of Cummins Power Generation. “Our energy working for you.™” is the trademark of Cummins Power Generation.
+Specifications are subject to change without notice.
+EA_S_CC_16 V4(2014/01)
+

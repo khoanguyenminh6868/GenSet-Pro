@@ -1,0 +1,160 @@
+                                                                                       Model:                                                               C38 D5 (X Series)
+                                                                                 Frequency:                                                                 50
+                                                                                  Fuel Type:                                                                Diesel
+
+» Generator set data sheet
+
+Our energy working for you.™
+
+Spec sheet:                                             SS19-CPGK
+Noise data sheet (Open/enclosed):                       ND50-OS550 / ND50-CS550
+Airflow data sheet:                                     AF50-550
+Derate data sheet (Open/enclosed):                      DD50-OS550 / DD50-CS550
+Transient data sheet:                                   TD50-550
+
+Fuel consumption                        Standby                     Prime
+
+3-Phase Ratings                         kVA (kW)                    kVA (kW)
+1-Phase Ratings
+Load                                    38 (30.4)                   35 (28)
+gph
+L/hr                                    30 (30)                     27 (27)
+
+Engine                                  1/4        1/2  3/4   Full  1/4                                                                       1/2   3/4     Full
+
+Engine manufacturer                     0.8        1.1  1.6   2.3   0.6                                                                       0.9   1.3     1.9
+Engine model
+Configuration                           4          5    7     10    3                                                                         4     6       9
+Aspiration
+Gross engine power output, kWm                          Standby rating                                                                        Prime rating
+BMEP at set rated load, kPa                             Cummins
+Bore, mm                                                X 3.3 G1                                                                              32
+Stroke, mm                                              4 Cycle; In-line; 4 Cylinder Diesel                                                   757
+Rated speed, rpm                                        Naturally Aspirated
+Piston speed, m/s                                       36
+Compression ratio                                       804
+Lube oil capacity, L                                    91.4
+Overspeed limit, rpm                                    127
+Regenerative power, kW                                  1500
+Governor type                                           6.35
+Starting voltage                                        18.5:1
+                                                        6.5
+Fuel flow                                               1725 ±25
+                                                        2.8
+Maximum fuel flow, L/hr                                 Mechanical
+Maximum fuel inlet restriction, mm Hg                   12 Volts DC
+Maximum fuel inlet temperature (°C)
+                                                        40
+Air                                                     73
+                                                        60
+                                     3
+                                                        1.90                                                                                  1.90
+Combustion air, m /min
+Maximum air cleaner restriction, kPa                    2.5
+
+©2007 | Cummins Power Generation Inc. | All rights reserved | Specifications subject to change without notice | Cummins Power Generation and
+Cummins are registered trademarks of Cummins Inc. PowerCommand and “Our energy working for you.” are trademarks of Cummins Power
+Generation. Other company, product, or service names may be trademarks or service marks of others.
+Exhaust                                                                      Standby rating                Prime rating
+                                                                             2.3                           2.3
+                                                                          3  600                           550
+                                                                             4.75
+Exhaust gas flow at set rated load, m /min                                                                 1539
+Exhaust gas temperature, °C                                                  50
+Maximum exhaust back pressure, kPa                                           0.9
+                                                                             9.6
+Standard set-mounted radiator cooling                                        106
+                                                                             1653
+Ambient design, °C                                                           0.3
+Fan load, KWm
+Coolant capacity (with radiator), L
+
+Cooling system air flow, m3/sec @ 12.7mmH2O
+
+Total heat rejection, BTU/min
+
+Maximum cooling air flow static restriction mmH2O
+
+Open set derating factors kVA (kW)
+
+Note: Standard open genset options running at 400V, 150m above sea level. For enclosed product derates, please refer to datasheet - DD50-
+CS550.
+
+Standby              27°C         40°C                                       45°C            50°C          55°C
+Prime                38 (30.4)    37.3 (29.8)                                36.5 (29.2)     34.3 (27.4)   33.5 (26.8)
+                     33.9 (27.1)  33.1 (26.5)                                32.5 (26)       31.8 (25.4)   31.1 (24.9)
+
+Weights*                                                                     Open            Enclosed
+                                                                             745             1105
+Unit dry weight kgs                                                          910             1270
+
+Unit wet weight kgs
+
+* Weights represent a set with standard features. See outline drawing for weights of other configurations
+
+Dimensions                                                                   Length          Width         Height
+                                                                             1753            930           1250
+Standard open set dimensions                                                 2242            967           1513
+Enclosed set standard dimensions
+
+Genset outline
+
+Open set
+
+Enclosed set
+
+Outlines are for illustrative purposes only. Please refer to the genset outline drawing for an exact representation of this model.
+
+©2007 | Cummins Power Generation Inc. | All rights reserved | Specifications subject to change without notice | Cummins Power Generation and
+Cummins are registered trademarks of Cummins Inc. PowerCommand and “Our energy working for you.” are trademarks of Cummins Power
+Generation. Other company, product, or service names may be trademarks or service marks of others.
+Alternator data
+
+Feature code        Connection1               Temp rise degrees C Duty2       Alternator                                                      Voltage
+                                                                              PI144H                                                          380-440V
+TBC                 Wye, 3 Phase              163/125                    S/P
+
+Ratings definitions
+
+Emergency Standby Power (ESP) Limited-Time running Power                 Prime Power (PRP):                                                   Base Load (Continuous) Power
+                                                                         Applicable for supplying power to                                    Applicable for supplying power
+Applicable for supplying power to Applicable for supplying power to a    varying electrical load for unlimited                                continuously to a constant electrical
+                                                                         hours. Prime Power (PRP) is in                                       load for unlimited hours.
+varying electrical load for the    constant electrical load for limited  accordance with ISO 8528. Ten                                        Continuous Power (COP) in
+                                                                         percent overload capability is                                       accordance with ISO 8528, ISO
+duration of power interruption of a hours. Limited Time Running          available in accordance with ISO                                     3046, AS 2789, DIN 6271 and BS
+                                                                         3046, AS 2789, DIN 6271 and BS                                       5514.
+reliable utility source. Emergency Power (LTP) is in accordance with     5514.
+
+Standby Power (ESP) is in          ISO 8528.
+
+accordance with ISO 8528. Fuel
+
+Stop power in accordance with ISO
+
+3046, AS 2789, DIN 6271 and BS
+
+5514.
+
+Formulas for calculating full load currents:
+
+Three phase output                 Single phase output
+
+     kWx1000                       kWxSingleP haseFactor x1000
+Voltagex1. 73x0.8                                 Voltage
+
+See your distributor for more information.
+
+Cummins Power Generation
+Manston Park, Columbus Avenue
+Manston, Ramsgate
+Kent CT12 5BF, UK
+Telephone: +44 (0) 1843 255000
+Fax: +44 (0) 1843 255902
+E-Mail: cpg.uk@cummins.com
+Web: www.cumminspower.com
+
+©2007 | Cummins Power Generation Inc. | All rights reserved | Specifications subject to change without notice | Cummins Power Generation and
+Cummins are registered trademarks of Cummins Inc. PowerCommand and “Our energy working for you.” are trademarks of Cummins Power
+Generation. Other company, product, or service names may be trademarks or service marks of others.
+

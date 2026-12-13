@@ -1,0 +1,241 @@
+                                              GFE180DLC
+
+                                                        (Canopied)
+
+Engine   Alternator             Model
+         Leroy Somer         GFE180DLC
+Doosan   TAL-044-M           (Canopied)
+
+ P086TI
+
+50Hz     1500rpm             3-Phase     Power factor                                           Emissions
+                                         Factor Φ = 0.8                                             N/A
+
+Ratings       Prime Power                Standby Power                             Rated                      Fuel
+                                                                                  current               consumption
+Voltage               (PRP)                   (ESP)
+   (V)                                                                              Amps                 @100% load
+         kWe                 kVA         kWe         kVA                             (A)                       L/h
+400/230                                                                                                       43.1
+         144                 165         145         180
+
+Ratings  All three phase generator sets are rated at 0.8 power factor.
+         All single-phase generator sets are rated at unity or 1.0 power factor.
+
+Prime    This rating is applicable for supplying continuous electrical power at variable load.
+output   There is no limitation to the annual hours of operation and this model can supply
+         10% overload power for 1 hour in 12 hours.
+
+Standby  This rating is applicable for supplying electrical power (at variable load) in the event of a
+ output  utility power failure. No overload is permitted on these ratings.
+
+The above ratings are in accordance with ISO8528-1 and ISO3046-1. Standard reference conditions: 25°C, 100m A.S.L.,
+30% relative humidity.
+
+                                                                                                                     Page 1
+General      Frequency                               Units                Engine
+performance  Type                                     Hz
+             Engine speed                            r/min                                 P086TI
+             Number of cylinders / arrangement       Litres
+             Displacement                                       50
+             Aspiration                               mm        4-Stroke, Diesel Fuel
+             Combustion system                        kW        1500
+             Governor type                                      6 cyl / In-line
+             Bore / stroke                         Litres/Hour  8.1
+             Compression ratio                     Litres/Hour  Turbocharge-intercooler
+             Engine power (gross)                  Litres/Hour  Direct injection
+             Cooling system                        Litres/Hour  Electronic
+             Rotation                                           111 x 139
+                                                      Litres    16.4:1
+Fuel         Fuel consumption at 110% Prime Power               Standby: 199
+system       Fuel consumption at 100% Prime Power    Litres     Water cooled
+             Fuel consumption at 75% Prime Power     Litres     Anti-clockwise viewed on flywheel
+             Fuel consumption at 50% Prime Power
+             Standard fuel tank capacity                        48.4
+                                                                43.1
+Air          Air inlet                                          31.7
+system       Air filter type                                    21.1
+                                                                400
+Fuel and     Rotary type pump
+fuel system  Ecoplus fuel filter                                Mounted air filter
+                                                                Dry
+Oil          Total oil system capacity
+system       Maximum sump capacity                              YES
+             Wet sump with filler and dipstick                  YES
+             Full-flow spin-on oil filters
+                                                                15.5L
+                                                                N/A
+                                                                YES
+                                                                YES
+
+Cooling      Total system capacity                 Litres       48.5L
+system       - With radiator                       Litres       N/A
+             - Without radiator                                 up to 50°C
+             Thermostat operation range              °C         N/A
+             Maximum top tank temperature            °C
+                                                   VDC          24
+Electric     Electrical system voltage                          Maintenance free
+system       Battery                                Units
+                                                                Optional
+Available    Battery charger                         m          Optional
+options      Engine water heater                   min -1       Optional
+             Battery isolator switch
+                                                                   Alternator
+General      Manufacturer / brand
+data         Model                                                  Leroy Somer TAL-044-M
+             Coupling / number of bearings
+             Phase / Poles                                      Leroy Somer
+             Power factor                                       TAL-044-M
+             AVR Regulation                                     Flexible Disc / Single Bearing
+             Voltage Regulation                                 3-Phase / 4-Pole
+             Insulation class                                   Cos Φ = 0.8
+             Drip proof                                         Yes
+             Excitation                                         ±1 %
+             Altitude                                           H-F
+             Overspeed                                          IP21-23
+                                                                AVR, Brushless
+                                                                ≤1000
+                                                                2250
+
+                                                                                                   Page 2
+                                     GFE Controller Summary
+
+Controller model / LCD Display Type  Optional: Optional: Standard:      Optional:
+Standard supply
+                                     DSE4520 DSE6110 DSE7320            DSE8620
+
+                                     ○                ○            ●    ○
+
+Viewable parameters                  ×                3            3    3
+Phase voltage
+Current                              Instrumentation  ●            ●    ●
+Frequency
+Active power                         ●                ●            ●    ●
+Reactive power
+Apparent power                       ○                ●            ●    ●
+Power factor
+                                     ○                ●            ●    ●
+
+                                     ×                ●            ●    ●
+
+                                     ○                ●            ●    ●
+
+Generator protection                 ●                ●            ●    ●
+Abnormal voltage
+Overcurrent warning                  ○                ●            ●    ●
+Overcurrent protection
+Over frequency protection            ●                ●            ●    ●
+
+                                     ●                ●            ●    ●
+
+Engine figure                        ●                ●            ●    ●
+Oil pressure
+Coolant temperature                  ●                ●            ●    ●
+Fuel meter / fuel sensor
+Speed                                ●/○              ●/○          ●/○  ●/○
+Battery voltage
+Elapsed time                         ●                ●            ●    ●
+
+                                     ●                ●            ●    ●
+
+                                     ●                ●            ●    ●
+
+Engine protection                    ×                ●            ●    ●
+Low oil pressure warning
+Low oil pressure protection          ●                ●            ●    ●
+High temperature warning
+High temperature protection          ○                ●            ●    ●
+Overspeed warning
+Overspeed protection                 ●                ●            ●    ●
+Alternator charger
+                                     ×                ●            ●    ●
+
+                                     ○                ●            ●    ●
+
+                                     ●                ●            ●    ●
+
+Functions                            ●                ●            ●    ●
+Remote start
+
+AMF (Auto Main Failure)              ●                ●            ●    ●
+
+Programmable input                   ●                ●            ●    ●
+
+Programmable output                  ●                ●            ●    ●
+
+Remark: ● Standard supply ○ Available as optional × Not available
+
+                                                                                   Page 3
+                                           GFE Enclosure / Canopy
+
+“Ensure a quieter life with our sound attenuation system.”                       Sound-attenuated or open option
+
+Features
+
+Extremely rugged and highly corrosion resistant construction
+Compatible with 2000/14/EC directives, certified noise emission level
+2 or 4 points for transport according to cabin size
+Hidden exhaust inside the canopy
+Emergency stop button located on the canopy
+Improved air suction channel to ensure homogenous cooling in the canopy
+Lid on cab for radiator and antifreeze top up
+Paint system protecting against corrosion and rust
+Improved sound insulation performance
+Demounted parts for easier transportation and maintenance
+
+Overall dimensions, weight and noise
+
+Frame type    Dimensions      Weight  Base tank @100% load                        Noise level
+            ( W x L x H ) mm     kg                                              dB(A) at 7m at
+  Canopied  1234x3872x1946            Hours                              Litres
+    Open    1200x2700x1750      2350                                                75% Load
+                                1810  TBC                                400            70
+                                                                                       N/A
+                                      TBC                                400
+
+                                                                                                                  Page 4
+                                                  GFE Automatic Transfer Switch
+
+                                                                                                                   A.T.S - 4 Poles
+
+GFE Power Products offer as an optional accessory, not only a changeover switch but also an
+integrated mains detection and switch system for your 24 hour power protection. The system
+enables automatic start-up and operation of the generating set in the event of a mains power
+failure, overvoltage or loss of a mains automatic retransfer once it comes back.
+
+System advantages                                                                                   *image for illustration purposes only, actual product may differ
+Automatically transfer and re-transfer load from main power to gen-power without operator
+intervention (both automatic and manual)
+ATS Controller (AMF function), seamless integration with all GFE ATSs
+Available from 32 - 4000A
+Available in standard, bypass isolation and service-entrance configurations
+Configurable in open, closed and programmed transition operating modes
+Designed to interface seamlessly with GFE generators and switchgear
+Drip proof IP42 enclosure
+Easy installation: wall-mounted and floor standing
+
+Warranty
+
+GFE distributors, dealers or authorized representatives have warranty providing the operator
+performs a start-up within 6 months of the date of shipment from the factory, warranty coverage
+will begin on the start-up date (registering the start-up date to GFE within 6 months is essential
+and can be enforced). This warranty does not apply to malfunction caused by damages,
+unreasonable use, misuse, repair or service by unauthorized persons, or normal wear and tear.
+Warranty is supplied strictly in accordance with GFE's terms and conditions of sale and as per the
+warranty manual available on request.
+
+Warranty coverage
+
+Generators used with commercial utility source: From One (1) to Two (2) years. Please see GFE
+Warranty Terms and Conditions of sale.
+
+GFE Power Products Limited
+Unit 15A, Goodwood Road, Keytec 7 Business Park,
+Pershore, Worcestershire WR10 2JL
+United Kingdom
+Phone: +44 (0)1386 335002
+Email: sales@gfepowerproducts.com
+www.gfepowerproducts.com
+
+                                                                                                                                                                      Page 5
+

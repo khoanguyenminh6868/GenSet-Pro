@@ -1,0 +1,117 @@
+ELECTRIC POWER - Technical Spec Sheet                                      Fuel Strategy: LOW FUEL CONSUMPTION
+
+STANDARD                                                                                                              C18
+                                                                                                   572 ekW/ 715 kVA
+C18                                                                                         50 Hz/ 1500 rpm/ 400 V
+572 ekW/ 715 kVA/ 50 Hz/ 1500 rpm/ 400 V/ 0.8 Power Factor
+
+Rating Type: STANDBY
+
+Image shown may not reflect actual configuration                           Metric               English
+
+Package Performance                                                                    572 ekW
+    Genset Power Rating with Fan @ 0.8 Power Factor
+    Genset Power Rating                                                                715 kVA
+    Aftercooler (Separate Circuit)
+                                                                           N/A                  N/A
+Fuel Consumption
+    100% Load with Fan                                                     146.1 L/hr           38.6 gal/hr
+    75% Load with Fan                                                      108.0 L/hr           28.5 gal/hr
+    50% Load with Fan                                                      73.2 L/hr            19.3 gal/hr
+    25% Load with Fan                                                      41.1 L/hr            10.9 gal/hr
+
+Cooling System¹                                                            20.8 L               5.5 gal
+    Engine Coolant Capacity
+                                                            37.8 m³/min                         1334.7 cfm
+Inlet Air                                                      52 ° C                             125 ° F
+    Combustion Air Inlet Flow Rate
+    Max. Allowable Combustion Air Inlet Temp                  570.4 ° C                           1058.8 ° F
+                                                            111.8 m³/min                         3946.1 cfm
+Exhaust System                                                                                  40.0 in. water
+    Exhaust Stack Gas Temperature                             10.0 kPa
+    Exhaust Gas Flow Rate
+    Exhaust System Backpressure (Maximum Allowable)
+
+TSS-EM1390-00-GS-EPG-10992895.pdf  © 2017 Caterpillar All Rights Reserved                                       Page 1 of 3
+ELECTRIC POWER - Technical Spec Sheet                                                    Fuel Strategy: LOW FUEL CONSUMPTION
+
+STANDARD
+
+C18
+572 ekW/ 715 kVA/ 50 Hz/ 1500 rpm/ 400 V/ 0.8 Power Factor
+
+Rating Type: STANDBY
+
+Heat Rejection                                                                           181 kW             10278 Btu/min
+    Heat Rejection to Jacket Water                                                       548 kW             31158 Btu/min
+    Heat Rejection to Exhaust (Total)                                                    109 kW             6196 Btu/min
+    Heat Rejection to Aftercooler                                                        90 kW              5120 Btu/min
+    Heat Rejection to Atmosphere from Engine                                             31 kW              1769 Btu/min
+    Heat Rejection to Atmosphere from Generator
+
+Alternator²                                                                                      2064 skVA
+    Motor Starting Capability @ 30% Voltage Dip                                                  1032 amps
+    Current                                                                                       A3355L4
+    Frame Size
+    Excitation                                                                                        SE
+    Temperature Rise                                                                               150 ° C
+
+Emissions (Nominal)³                                        2982.3 mg/Nm³                                   6.1 g/hp-hr
+    NOx                                                     347.9 mg/Nm³                                    0.7 g/hp-hr
+    CO                                                                                                      0.0 g/hp-hr
+    HC                                                        3.8 mg/Nm³                                    0.0 g/hp-hr
+    PM                                                        8.7 mg/Nm³
+
+DEFINITIONS AND CONDITIONS
+
+1. For ambient and altitude capabilities consult your Cat dealer. Air flow restriction (system) is added to existing
+     restriction from factory.
+
+2. UL 2200 Listed packages may have oversized generators with a different temperature rise and motor starting
+     characteristics. Generator temperature rise is based on a 40° C ambient per NEMA MG1-32.
+
+3. Emissions data measurement procedures are consistent with those described in EPA CFR 40 Part 89, Subpart D &
+     E and ISO8178-1 for measuring HC, CO, PM, NOx. Data shown is based on steady state operating conditions of
+     77° F, 28.42 in HG and number 2 diesel fuel with 35° API and LHV of 18,390 btu/lb. The nominal emissions data
+     shown is subject to instrumentation, measurement, facility and engine to engine variations. Emissions data is based
+     on 100% load and thus cannot be used to compare to EPA regulations which use values based on a weighted cycle.
+
+TSS-EM1390-00-GS-EPG-10992895.pdf                © 2017 Caterpillar All Rights Reserved                                  Page 2 of 3
+ELECTRIC POWER - Technical Spec Sheet                                      Fuel Strategy: LOW FUEL CONSUMPTION
+
+STANDARD
+
+C18
+572 ekW/ 715 kVA/ 50 Hz/ 1500 rpm/ 400 V/ 0.8 Power Factor
+
+Rating Type: STANDBY
+
+Applicable Codes and Standards:
+AS1359, CSA C22.2 No100-04, UL142,UL489, UL869, UL2200,
+NFPA37, NFPA70, NFPA99, NFPA110, IBC, IEC60034-1, ISO3046, ISO8528,
+NEMA MG1-22,NEMA MG1-33, 2006/95/EC, 2006/42/EC, 2004/108/EC.
+
+Note: Codes may not be available in all model configurations. Please consult your local Cat Dealer representative for
+availability.
+
+STANDBY:Output available with varying load for the duration of the interruption of the normal source power. Average
+power output is 70% of the standby power rating. Typical operation is 200 hours per year, with maximum expected usage
+of 500 hours per year.
+
+Ratings are based on SAE J1349 standard conditions. These ratings also apply at ISO3046 standard conditions
+
+Fuel Rates are based on fuel oil of 35º API [16º C (60º F)] gravity having an LHV of 42 780 kJ/kg (18,390 Btu/lb) when
+used at 29º C (85º F) and weighing 838.9 g/liter (7.001 lbs/U.S. gal.). Additional ratings may be available for specific
+customer requirements, contact your Cat representative for details. For information regarding Low Sulfur fuel and
+Biodiesel capability, please consult your Cat dealer.
+
+                                                                                                                            www.Cat-ElectricPower.com
+
+Performance No.: EM1390-00         The International System of Units (SI) is used in this publication. CAT, CATERPILLAR, their respective
+Feature Code: C18DEAP               logos, ADEM, EUI, S•O•S, "Caterpillar Yellow" and the "Power Edge" trade dress, as well as corporate
+Generator Arrangement: 5027420     and product identity used herein, are trademarks of Caterpillar and may not be used without permission.
+Date: 07/27/2017
+Source Country: U.K.
+
+TSS-EM1390-00-GS-EPG-10992895.pdf  © 2017 Caterpillar All Rights Reserved  Page 3 of 3
+

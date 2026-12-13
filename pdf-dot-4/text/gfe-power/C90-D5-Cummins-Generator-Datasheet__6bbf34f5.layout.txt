@@ -1,0 +1,153 @@
+Generator set data sheet
+
+Model:                                   C90 D5 (6B)
+Frequency:                               50
+Fuel type:                               Diesel
+
+Spec sheet:                                                   SS28-CPGK
+Noise data sheet (open/enclosed):                             ND50-CS550
+Airflow data sheet:                                           AF50-550
+Derate data sheet (open/enclosed):                            TBD
+Transient data sheet:                                         TD50-550
+
+                                         Standby                          Prime
+
+Fuel consumption                         kVA (kW)                         kVA (kW)
+
+Ratings                                  90 (72)                          82 (65.6)
+Load
+gph                                      1/4       1/2   3/4     Full     1/4           1/2   3/4     Full
+L/hr
+                                         1.4       2.5   3.8     5.2      1.3           2.3   3.4     4.7
+
+                                         6.2       11.5  17.1    23.6     5.7           10.3  15.4    21.2
+
+Engine                                                   Standby rating                 Prime rating
+
+Engine manufacturer                                      Cummins
+Engine model
+Configuration                                            6BTA5.9 G5
+Aspiration
+Gross engine power output, kWm                           Inline 6-Cylinder diesel
+BMEP at set rated load, kPa
+Bore, mm                                                 Turbocharged and after-cooled
+Stroke, mm
+Rated speed, rpm                                         102                            93
+Piston speed, m/s
+Compression ratio                                        1386                           1265
+Lube oil capacity, L
+Overspeed limit, rpm                                     102
+Regenerative power, kW
+Governor type                                            120
+Starting voltage
+                                                         1500
+
+                                                         6
+
+                                                         17.6:1
+
+                                                         16.4
+
+                                                         1800
+
+                                                         6.545454545
+
+                                                         Electronic
+
+                                                         12 Volts DC
+
+Fuel flow
+
+Maximum fuel flow, L/hr                                  45
+
+Maximum fuel inlet restriction, mm Hg                    8
+
+Maximum fuel inlet temperature, (°C)                     71
+
+                                                                                              power.cummins.com
+
+©2017 Cummins Inc. | DS380-CPGK (10/17)
+Air                                                  Standby rating                                         Prime rating
+                                                     131.00                                                 120.00
+Combustion air, m3/min                               6
+
+Maximum air cleaner restriction, kPa
+
+Exhaust
+
+Exhaust gas flow at set rated load, m3/min 21.4 19.5
+
+Exhaust gas temperature, °C                          540                                                    533
+
+Maximum exhaust back pressure, kPa                   10.5
+
+Standard set-mounted radiator cooling                54                                                     8419
+                                                     5.60992
+Ambient design, °C                                   19.75
+Fan load, kWm                                        3.44
+Coolant capacity (with radiator), L                  9259
+Cooling system air flow, m3/sec @ 12.7mm H2O         12.7
+Total heat rejection, BTU/min
+Maximum cooling air flow static restriction, mm H2O
+
+Weights*                                             Open            Enclosed
+
+Unit dry weight, kgs                                 1244            1944
+
+Unit wet weight, kgs                                 1555            2255
+
+* Weights represent a set with standard features. See outline drawing for weights of other configurations.
+
+Dimensions                                           Length          Width                                        Height
+                                                     2268            1094                                         1576
+Standard open set dimensions                         3151            1142                                         1714
+Enclosed set standard dimensions
+
+Genset outline
+
+Open set
+
+Enclosed set
+
+Outlines are for illustrative purposes only. Please refer to the genset outline drawing for an exact representation of this model.
+
+                                                                                                                  power.cummins.com
+
+©2017 Cummins Inc. | DS380-CPGK (10/17)
+Alternator data       Temp rise ºC            2               Alternator                     Voltage
+                      163/125                                 UCI224G                        380-415
+Connection1                         Duty
+                                    S/P                                                Base load (Continuous)
+Wye, 3 phase                                                                           Power (COP):
+                                                                                       Applicable for supplying
+Ratings definitions          Limited-Time running         Prime Power (PRP):           power continuously to a
+                             Power (LTP):                                              constant electrical load for
+Emergency Standby                                         Applicable for supplying     unlimited hours. Continuous
+Power (ESP):                 Applicable for supplying     power to varying electrical  Power (COP) in accordance
+                             power to a constant          load for unlimited hours.    with ISO 8528, ISO 3046,
+Applicable for supplying     electrical load for limited  Prime Power (PRP) is in      AS 2789, DIN 6271 and
+power to varying electrical  hours. Limited-Time          accordance with ISO 8528.    BS 5514.
+load for the duration of     Running Power (LTP) is in    Ten percent overload
+power interruption of a      accordance with ISO 8528.    capability is available in
+reliable utility source.                                  accordance with ISO 3046,
+Emergency Standby Power                                   AS 2789, DIN 6271 and
+(ESP) is in accordance with                               BS 5514.
+ISO 8528. Fuel Stop power
+in accordance with
+ISO 3046, AS 2789,
+DIN 6271 and BS 5514.
+
+Formulas for calculating full load currents:
+
+Three phase output                  Single phase output
+
+      kW x 1000              kW x Single Phase Factor x 1000
+Voltage x 1.73 x 0.8                          Voltage
+
+For more information contact your local Cummins distributor
+or visit power.cummins.com
+
+©2017 Cummins Inc. All rights reserved. Cummins is a registered trademark of Cummins Inc. PowerCommand, AmpSentry, InPower and “Our energy working for you.” are trademarks of
+Cummins Inc. Other company, product, or service names may be trademarks or service marks of others. Specifications are subject to change without notice.
+DS380-CPGK (10/17)
+

@@ -1,0 +1,145 @@
+Generator set data sheet
+
+Model:      C200 D5e
+Frequency:  50 Hz
+Fuel type:  Diesel
+
+                                       Standby                            Prime
+
+Fuel consumption                       kVA (kWe)                          kVA (kWe)
+
+Ratings                                200 (160)                          182 (146)
+Load
+gph                                    1/4        1/2   3/4         Full  1/4                1/2   3/4     Full
+L/hr
+                                       3.3        6.0   8.1         10.0  3.1                5.6   7.6     9.3
+Engine
+                                       15.1       27.4  36.8        45.3  13.9               25.5  34.5    42.3
+Engine manufacturer
+Engine model                                            Standby Rating                       Prime Rating
+Configuration
+Aspiration                                              Tata Cummins Limited (JV)
+Gross engine power output, kWm
+BMEP at set rated load, kPa                             QSB7-G5
+Bore, mm
+Stroke, mm                                              4 cycle; in-line; 6 cylinder diesel
+Rated speed, rpm
+Piston speed, m/s                                       Turbo charged and charge air cooled
+Compression ratio
+Lube oil capacity, L                                    213                                  182
+Overspeed limit, rpm
+Regenerative power, kW                                  2537                                 2172
+Governor type
+Starting voltage                                        107
+
+Fuel flow                                               124
+
+Maximum fuel flow, L/hr                                 1500
+Maximum fuel inlet restriction, mm Hg
+Maximum fuel inlet temperature, °C                      6.2
+
+                                                        17.2:1
+
+                                                        19
+
+                                                        1800 ± 50
+
+                                                        14
+
+                                                        Electronic
+
+                                                        12 Volts DC
+
+                                                        106
+                                                        254
+                                                        71
+
+©2015 | Cummins Power Generation Inc. | All rights reserved | Specifications subject to change without notice | Cummins Power Generation and Cummins are registered trademarks of Cummins Inc.
+PowerCommand and “Our energy working for you.” are trademarks of Cummins Power Generation. Other company, product, or service names may be trademarks or service marks of others.
+DS330e-CPGK (9/15)
+Air                                                 Standby Rating                                          Prime Rating
+                                                                                                            12.30
+Combustion air, m3/min                              12.72
+Maximum air cleaner restriction, kPa                6.2
+
+Exhaust
+
+Exhaust gas flow at set rated load, m3/min          35.8                                                    34.1
+
+Exhaust gas temperature, °C                         561                                                     544
+
+Maximum exhaust back pressure, kPa                  10.2
+
+Standard set-mounted radiator cooling               50                                                      5825
+                                                    6.8
+Ambient design, °C                                  30.2
+Fan load, kWm                                       5.91
+Coolant capacity (with radiator), L                 6516
+Cooling system air flow, m3/sec @ 12.7 mmH2O        8.12
+Total heat rejection, Btu/min
+Maximum cooling air flow static restriction mm H2O
+
+Weights*                                            Open            Enclosed
+
+Unit dry weight kgs                                 1644            3018
+
+Unit wet weight kgs                                 1670            3044
+
+* Weights represent a set with standard features. See outline drawing for weights of other configurations.
+
+Dimensions                                          Length          Width                                         Height
+
+Standard open set dimensions mm                     2656            1100                                          1822
+Enclosed set standard dimensions mm                 3904            1142                                          2276
+
+Genset outline
+
+Open set
+
+Enclosed set
+
+Outlines are for illustrative purposes only. Please refer to the genset outline drawing for an exact representation of this model.
+
+©2015 | Cummins Power Generation Inc. | All rights reserved | Specifications subject to change without notice | Cummins Power Generation and Cummins are registered trademarks of Cummins Inc.
+PowerCommand and “Our energy working for you.” are trademarks of Cummins Power Generation. Other company, product, or service names may be trademarks or service marks of others.
+DS330e-CPGK (9/15)
+Alternator data       Temp rise ºC   Duty                               Alternator                      Voltage
+                      163/125        S/P                                UCI274H                         380-415V
+  Connection          125/105        S/P                                UCI274J                         380-440V
+  Wye, 3-phase
+  Wye, 3-phase
+
+Ratings definitions                  Limited-time running power         Prime power (PRP):              Base load (continuous)
+                                     (LTP):                                                             power (COP):
+Emergency standby power                                                 Applicable for supplying power
+(ESP):                               Applicable for supplying power     to varying electrical load for  Applicable for supplying
+                                     to a constant electrical load for  unlimited hours. Prime Power    power continuously to a
+Applicable for supplying power to    limited hours. Limited Time        (PRP) is in accordance with     constant electrical load for
+varying electrical load for the      Running Power (LTP) is in          ISO 8528. Ten percent overload  unlimited hours. Continuous
+duration of power interruption of a  accordance with ISO 8528.          capability is available in      Power (COP) is in accordance
+reliable utility source. Emergency                                      accordance with ISO 3046,       with ISO 8528, ISO 3046,
+Standby Power (ESP) is in                                               AS 2789 and DIN 6271.           AS 2789 and DIN 6271.
+accordance with ISO 8528. Fuel
+Stop power in accordance with
+ISO 3046, AS 2789 and DIN 6271.
+
+Formulas for calculating full load currents:
+
+Three phase output                   Single phase output
+
+     kW x 1000                       kW x SinglePhaseFactor x 1000
+Voltage x 1.73 x 0.8                                 Voltage
+
+See your distributor for more information.
+Cummins Power Generation
+Manston Park, Columbus Avenue
+Manston, Ramsgate
+Kent CT12 5BF, UK
+Telephone: +44 (0) 1843 255000
+Fax +44 (0) 1843 255902
+E-mail: cpg.uk@cummins.com
+
+©2015 | Cummins Power Generation Inc. | All rights reserved | Specifications subject to change without notice | Cummins Power Generation and Cummins are registered trademarks of Cummins Inc.
+PowerCommand and “Our energy working for you.” are trademarks of Cummins Power Generation. Other company, product, or service names may be trademarks or service marks of others.
+DS330e-CPGK (9/15)
+

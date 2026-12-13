@@ -1,0 +1,205 @@
+| DIESEL GENERATOR | SET
+DE150E0
+Image shown may not reflect actual package
+Output Ratings
+| Generator Set Model - | 3
+| Phase | Prime*
+Standby*
+| 400/230 V, 50 Hz | 135.0 kVA | 150.0 kVA
+| 108.0 kW | 120.0 kW
+| 480/277 V, 60 Hz | 150.0 kVA | 165.0 kVA
+| 120.0 kW | 132.0 kW
+* Refer to ratings definitions on page 4.
+Ratings at 0.8 power factor.
+Technical Data
+| Engine Make & Model: | Cat® C7.1
+| Generator Model: | R2273L4
+| Control Panel: | EMCP 4.1
+| Base Frame Type: | Heavy Duty
+| Fabricated | Steel
+| Circuit Breaker Type: | 3 Pole MCCB
+| Frequency: | 50 Hz | 60 Hz
+| Engine Speed: RPM | 1500 | 1800
+| Fuel Tank Capacity: litres (US gal) | 349 (92.2)
+| Fuel Consumption, Prime: l/hr (US gal/hr) | 29.9 (7.9) | 33.1 (8.7)
+| Fuel Consumption, Standby : l/hr (US gal/hr) | 33.4 (8.8) | 36.7 (9.7)
+LEHE1148-00
+DIESEL GENERATOR SET
+Engine Technical Data
+| Physical Data | Lubrication System
+| Manufacturer: | Caterpillar
+| Oil Filter Type: | Spin-On, Full Flow
+| Model: | C7.1
+| Total Oil Capacity | l
+| (US | gal): | 16.5 (4.4)
+| No. of Cylinders/Alignment: | 6 / In Line
+| Oil Pan l (US gal): | 14.9 (3.9)
+| Cycle: | 4 Stroke
+| Oil Type: | API CH4 / CI4 15W-40
+| Induction: | Turbocharged
+| Cooling Method: | Water
+| Cooling Method: | Water
+| Performance | 50 Hz | 60 Hz
+| Governing Type: | Mechanical
+| Governing Class: | ISO 8528 G2
+| Engine Speed: RPM | 1500 | 1800
+| Compression Ratio: | 18.2:1
+Gross Engine Power: kW (hp)
+| Displacement: l (cu.in) | -Standby: | 136.9 (184.0) | 155.4 (208.0)
+| 7.0 (427.8) | -Prime: | 123.7 (166.0) | 140.5 (188.0)
+| Bore/Stroke: mm (in) | 105.0 (4.1)/135.0 | (5.3)
+BMEP: kPa (psi)
+| Moment of Inertia: kg m² (lb. | in²) | 1.40 (4784)
+| -Standby: | 1562.0 (226.5) | 1477.0 (214.2)
+| Engine Electrical System: | -Prime: | 1411.0 (204.6) | 1336.0 (193.7)
+| -Voltage/Ground: | 12/Negative
+| Regenerative Power: kW | 6.2 | 7.0
+| -Battery Charger Amps: | 65
+| Weight: kg (lb) - Dry: | 725 (1598)
+Fuel System
+| - Wet: | 748 (1649)
+| Fuel Filter Type: | Replaceable Element
+| Recommended Fuel: | Class A2 Diesel or BSEN590
+| Air System | 50 Hz | 60 Hz
+| Fuel Consumption: l/hr | (US gal/hr)
+| 110% | 100% | 75% | 50%
+| Air Filter Type: | Paper
+| Element | Load | Load | Load | Load
+| Combustion Air Flow: | Prime
+| m³/min (cfm) | -Standby: | 8.1 (286) | 11.5 (405) | 50 Hz | 33.4 (8.8) | 29.9 (7.9) | 22.6 (6.0) | 16.2 (4.3)
+| -Prime: | 7.6 (270) | 11.0 (387) | 60 Hz | 36.7 (9.7) | 33.1 (8.7) | 25.5 (6.7) | 19.7 (5.2)
+Max. Combustion Air Intake
+| Restriction: kPa (in H2O) | 5.0 (20.1) | 5.0 (20.1)
+Standby
+| Radiator Cooling Air Flow: | 50 Hz | 33.4 (8.8) | 24.9 (6.6) | 17.6 (4.6)
+| m³/min (cfm) | 228.6 (8073) | 234.0 (8264) | 60 Hz | 36.7 (9.7) | 27.5 (7.3) | 20.7 (5.5)
+External Restriction to
+| Cooling Air Flow: Pa (in H2O) | 125 (0.5) | 125 (0.5) | (based on diesel fuel with a specific gravity of 0.85 and conforming to
+BS2869, Class A2)
+| Exhaust System | 50 Hz | 60 Hz
+| Cooling System | 50 Hz | 60 Hz
+| Silencer Type: | Industrial
+| Cooling System Capacity: | Silencer Model & Quantity: | EXSY1 (1)
+| l (US gal) | 21.0 (5.5) | 21.0 (5.5)
+Pressure Drop Across
+| Water Pump Type: | Centrifugal
+| Silencer System: kPa (in Hg) | 0.45 (0.133) 0.72 (0.213)
+| Heat Rejected to Water & | Silencer Noise Reduction
+| Lube Oil: kW (Btu/min) | Level: dB | 10 | 10
+| -Standby: | 82.0 (4663) | 92.0 (5232)
+Max. Allowable Back
+| -Prime: | 74.9 (4259) | 84.2 (4788)
+| Pressure: kPa (in. Hg) | 6.0 (1.8) | 6.0 (1.8)
+| Heat Radiation to Room: Heat radiated | from engine and alternator
+Exhaust Gas Flow:
+| kW (Btu/min) | -Standby: | 25.9 (1473) | 27.0 (1535)
+| m³/min (cfm) | -Standby: | 22.7 (800) | 29.1 (1026)
+| -Prime: | 21.6 (1228) | 24.1 (1371)
+| -Prime: | 20.8 (733) | 27.2 (959)
+| Radiator Fan Load: kW (hp) | 5.0 (6.7) | 7.0 (9.4)
+Exhaust Gas Temperature: °C (°F)
+| Cooling system designed to operate in ambient conditions up to 50°C | -Standby: | 576 (1069) | 526 (979)
+| (122°F). Contact your local Cat dealer for power ratings at specific site | -Prime: | 576 (1069) | 526 (979)
+conditions.
+LEHE1148-00
+DIESEL GENERATOR SET
+| Generator Performance | Data
+| 50 | Hz | 60 Hz
+| Data Item | 415/240V | 400/230V | 380/220V | 220/127V | 480/277V | 380/220V | 240/120V | 440/254V
+| 230/115V | 220/110V | 240/139V | 220/110V | 208/120V | 220/127V
+200/115V
+Motor Starting
+| Capability* kVA | 281 | 260 | 233 | 307 | 306 | 195 | 231 | 262
+Short Circuit
+| Capacity** % | 300 | 300 | 300 | 300 | 300 | 300 | 300 | 300
+Reactances:
+Per Unit
+| Xd | 2.508 | 2.700 | 2.881 | 2.231 | 2.750 | 2.683 | 3.328 | 3.273
+| X'd | 0.183 | 0.197 | 0.210 | 0.163 | 0.201 | 0.272 | 0.243 | 0.239
+| X''d | 0.090 | 0.097 | 0.103 | 0.080 | 0.099 | 0.134 | 0.120 | 0.118
+4GCEVCPEGUUJQYPCTGCRRNKECDNGVQRTKOGTCVKPIU
+$CUGFQPXQNVCIGFKRCVRQYGTHCEVQTCPF5*706GZEKVCVKQPU[UVGO
+9KVJQRVKQPCN#WZKNKCT[9KPFKPI
+Generator Technical Data
+| Physical Data | Operating
+Data
+| R Frame | Overspeed: RPM | 2250
+| Model: | R2273L4
+| Voltage Regulation: (steady state) | +/- 0.5%
+| No. of Bearings: | 1
+| Wave Form NEMA = TIF: | 50
+| Insulation Class: | H
+| Wave Form IEC = THF: | 2.0%
+| Winding Pitch - Code: | 2/3 - M0
+| Total Harmonic Content LL/LN: | 2.0%
+| Wires: | Radio Interference:
+| Suppression is in line | with European
+| 12 | Standard EN61000-6
+| Ingress Protection Rating: | IP23
+Radiant Heat: kW (Btu/min)
+| Excitation System: | SHUNT | -50 Hz: | 10.6 (603)
+| AVR Model: | -60 Hz: | 12.1 (688)
+Mark V
+LEHE1148-00
+| DIESEL | GENERATOR
+SET
+| Technical | Data
+| Voltage | Prime
+| Standby | Voltage
+| Prime | Standby
+| 50 Hz | 60 Hz
+| kVA | kW
+| kVA | kW
+| kVA | kW
+| kVA | kW
+| 415/240V | 135.0 | 108.0 | 150.0 | 120.0 | 480/277V | 150.0 | 120.0 | 165.0 | 132.0
+| 400/230V | 135.0 | 108.0 | 150.0 | 120.0 | 220/127V | 150.0 | 120.0 | 165.0 | 132.0
+| 380/220V | 130.0 | 104.0 | 142.0 | 113.6 | 380/220V | 140.0 | 112.0 | 153.0 | 122.4
+| 230/115V | 135.0 | 108.0 | 150.0 | 120.0 | 240/120V | 150.0 | 120.0 | 165.0 | 132.0
+| 220/127V | 135.0 | 108.0 | 148.0 | 118.4
+| 220/110V | 130.0 | 104.0 | 142.0 | 113.6
+| 200/115V | 135.0 | 108.0 | 150.0 | 120.0 | 220/110V | 140.0 | 112.0 | 153.0 | 122.4
+| 208/120V | 150.0 | 120.0 | 165.0 | 132.0
+| 240/139V | 150.0 | 120.0 | 165.0 | 132.0
+Weights & Dimensions
+| Weights: kg (lb) | Dimensions:
+| mm | (in)
+| Net (+ lube oil) | 1569 (3459)
+| Length | 2500 (98.4)
+| Wet (+ lube oil & coolant) | 1590 (3505)
+| Width | 1120 (44.1)
+| Fuel, lube oil & coolant | 1886 (4157)
+| Height | 1430 (56.3)
+| Note: General configuration not | to be used
+| for | installation.
+| See | general
+dimension
+drawings for detail.
+| Definitions | General Data
+| Standby Rating | Documents
+| A full set of operation | and
+| maintenance | manuals
+| and | circuit
+wiring
+diagrams.
+Quality Standards
+| Prime Rating | The equipment meets the following standards: IEC60034-1,
+| Output available with varying load for an unlimited time. Average | IEC60034-22, ISO3046, ISO8528, NEMA MG 1-32,
+| power output is 70% of the prime power rating. Typical peak | NEMA MG 1-33, 2004/108/EC, 2006/42/EC, 2006/95/EC.
+demand is 100% of prime rated ekW with 10% overload capability
+for emergency use for a maximum of 1 hour in 12.
+Overload operation cannot exceed 25 hours per year.
+S. tandard Reference Conditions
+Note: Standard reference conditions 25°C (77°F) air inlet temp,
+100m (328ft) A.S.L. 30% relative humidity. Fuel consumption data
+at full load with diesel fuel with specific gravity of 0.85 and
+conforming to BS2869: 1998, Class A2.
+www.Cat-ElectricPower.com
+© 2016 Caterpillar
+All rights reserved.
+| 2TKEG.KUV%7.12)B+%7.12)B6 | Materials and specifications are subject to change without notice.
+| Gen. Arr. Number:502-7327 | The International System of Uniyts (SI) is used in this publication.
+CAT, CATERPILLAR, their respective logos, "Caterpillar Yellow," the
+| 5QWTEG%JKPC'WTQRG | "Power Edge" trade dress, as well as corporate and product
+| LEH'1148-00 (08/) | identity used herein, are trademarks of Caterpillar and may not be
+used without permission.

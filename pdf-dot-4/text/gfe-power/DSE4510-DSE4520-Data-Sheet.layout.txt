@@ -1,0 +1,184 @@
+         DSEGenset                                                                                                                   ENVIRONMENTAL TESTING STANDARDS
+
+DSE4510/20                                                                                                                             ELECTRO-MAGNETIC COMPATIBILITY
+                                                                                                                                       BS EN 61000-6-2
+AUTO START AND AUTO MAINS FAILURE                                                                                                      EMC Generic Immunity Standard for
+CONTROL MODULES                                                                                                                        the Industrial Environment
+                                                                                                                                       BS EN 61000-6-4
+(ALTERNATOR FREQUENCY & CAN SPEED SENSING)                                                                                             EMC Generic Emission Standard for
+                                                                                                                                       the Industrial Environment
+FEATURES
+                                                                                                                                       ELECTRICAL SAFETY
+The DSE4510 Auto Start Control         Electronic J1939 (CAN) and non-       *AVAILABLE VARIANTS                                       BS EN 60950
+Module and the DSE4520 Auto            electronic (alternator frequency                                                                Safety of Information Technology Equipment,
+Mains (Utility) Failure Control        sensing) engine support for diesel,                       Auto start with real time clock       including Electrical Business Equipment
+Module are suitable for a wide         gas and petrol engines all in one
+variety of single gen-set              variant. With a number of flexible    4510-03  Auto start with real time clock &                TEMPERATURE
+applications.                          inputs, outputs and protections, the  4510-04  heated display                                   BS EN 60068-2-1
+                                       module can be easily adapted to       4520-03                                                   Ab/Ae Cold Test -30 oC
+Whilst maintaining functions           suit a wide range of applications.    4520-04  Auto Mains Failure with real time                BS EN 60068-2-2
+included within higher end                                                            clock                                            Bb/Be Dry Heat +70 oC
+controllers, such as generator or      Through USB Communication both
+load power monitoring, the             modules can be easily configured               Auto Mains Failure with real time                VIBRATION
+DSE45xx range of especially            using the DSE Configuration Suite              clock & heated display                           BS EN 60068-2-6
+compact controllers provide the        PC Software or can be fully                                                                     Ten sweeps in each of three
+user with the ultimate size to         configured through the module's                                                                 major axes
+feature ratio.                         front panel editor.                                                                             5 Hz to 8 Hz at +/-7.5 mm,
+                                                                                                                                       8 Hz to 500 Hz at 2 gn
+Monitoring engine speed, oil           All DSE products are supported by
+pressure, coolant temperature,         the DSE global technical support                                                                HUMIDITY
+frequency, voltage, current, power     team which gives our customers                                                                  BS EN 60068-2-30
+and fuel level, the modules will give  and end users access to 24 hour                                                                 Db Damp Heat Cyclic 20/55 oC
+comprehensive engine and               system help and advice.                                                                         at 95% RH 48 Hours
+alternator protection. This will be                                                                                                    BS EN 60068-2-78
+indicated on the largest back-lit                                                                                                      Cab Damp Heat Static 40 oC
+LCD icon display in its class via an                                                                                                   at 93% RH 48 Hours
+array of warning, electrical trip and
+shutdown alarms.                                                                                                                       SHOCK
+                                                                                                                                       BS EN 60068-2-27
+                                                                                                                                       Three shocks in each of three major axes
+                                                                                                                                       15 gn in 11 mS
+
+                                                                                                                                       DEGREES OF PROTECTION
+                                                                                                                                       PROVIDED BY ENCLOSURES
+                                                                                                                                       BS EN 60529
+                                                                                                                                       IP65 - Front of module when installed into the
+                                                                                                                                       control panel with the optional sealing gasket.
+
+COMPREHENSIVE FEATURE LIST TO SUIT A
+WIDE VARIETY OF GEN-SET APPLICATIONS
+
+                            PC
+
+                                                   4                         4                                                    3
+
+USB                                  CONFIGURABLE          DC OUTPUT                            ANALOGUE SENDERS                        DC POWER
+PORT                                 INPUTS                (2 for DSE4510)                                                              SUPPLY
+
+                                                                             +
+
+DSE4510/20                                                                                                                                                DEUTZ
+                                                                                                                                                          ISUZU
+                  7     DC OUTPUT      GENERATOR /         DC OUTPUT         GENERATOR          CHARGE                               FUEL AND START       PERKINS
+                 OTHER  4520 1 OF 4    LOAD CURRENT        4510 1 OF 2       SENSING            ALTERNATOR                           OUTPUTS              CATERPILLAR
+                                                           4520 1 OF 4                                                                                    MTU
+MAINS (UTILITY)              +                                                      VOLTS            D +                             (Flexible with CAN)  VOLVO
+SENSING                                                                                                                                                   CUMMINS
+(DSE4520)                                                                                  1ph         W/L                                                SCANIA
+                                                                                           2ph
+      VOLTS                                                                                3ph                                                            ELECTRONIC
+                                                                                           N                                                              ENGINE CAN
+
+                                                           +                                                                         +
+
+      1ph               1                             1ph     1
+
+      2ph                                             2ph
+
+      3ph                                             3ph
+
+      N
+
+                                                                                                                                                          ISSUE 1
+                                                                                                                                                                                                                                                                     ®
+
+          DSEGenset
+
+DSE4510/20                                                                                                                                          SPECIFICATION
+
+AUTO START AND AUTO MAINS FAILURE                                                                                                                     DC SUPPLY
+CONTROL MODULES                                                                                                                                       CONTINUOUS VOLTAGE RATING
+                                                                                                                                                      8 V to 35 V Continuous
+(ALTERNATOR FREQUENCY & CAN SPEED SENSING)
+                                                                                                                                                      CRANKING DROPOUTS
+FEATURES                                  DSE4520                                                                                                     Able to survive 0 V for 50 mS, providing
+                                                                                                                                                      supply was at least 10 V before dropout and
+                                                                                                                                                      supply recovers to 5 V. This is achieved
+                                                                                                                                                      without the need for internal batteries.
+                                                                                                                                                      LEDs and backlight will not be maintained
+                                                                                                                                                      during cranking.
+
+                                                                                                                                                    MAXIMUM OPERATING CURRENT
+                                                                                                                                                    85 mA at 12 V, 96 mA at 24 V
+
+DSE4510                                                                                                                                             MAXIMUM STANDBY CURRENT
+                                                                                                                                                    51 mA at 12 V, 47 mA at 24 V
+
+                                                                                                                                                    MAXIMUM SLEEP CURRENT
+                                                                                                                                                    35 mA at 12 V, 32 mA at 24 V
+
+                                                                                                                                                    MAXIMUM DEEP SLEEP CURRENT
+                                                                                                                                                    <10 uA at 12 V, <10 uA at 24 V
+
+                                                                                                                                                    MAINS (UTILITY) DSE4520 ONLY
+                                                                                                                                                    VOLTAGE RANGE
+                                                                                                                                                    15 V to 415 V AC (Ph to N)
+                                                                                                                                                    26 V to 719 V AC (Ph to Ph)
+
+                                                                                                                                                    FREQUENCY RANGE
+                                                                                                                                                    3.5 Hz to 75 Hz
+
+                                                                                                                                                    OUTPUTS
+                                                                                                                                                    OUTPUT A (FUEL)
+                                                                                                                                                    10 A short term, 5 A continuous,
+                                                                                                                                                    at supply voltage
+
+KEY BENEFITS                         KEY FEATURES                                                        • Fuel and start outputs                     OUTPUT B (START)
+• Ultimate size to feature ratio     • Alternator frequency & CAN                                           (configurable when using CAN)             10 A short term, 5 A continuous,
+• Automatically transfers between                                                                                                                     at supply voltage
+                                        speed sensing in one variant                                     • 4 configurable DC outputs (2 for
+   mains (utility) and generator     • Largest back-lit icon display in                                     DSE4510)                                  AUXILIARY OUTPUTS C & D
+   (DSE4520 only)                                                                                                                                     2 A DC at supply voltage
+• Hours counter provides accurate       its class                                                        • 3 configurable analogue/digital
+   information for monitoring and    • Heated display option                                                inputs                                    AUXILIARY OUTPUTS E & F DSE4520
+   maintenance periods               • Real time clock provides                                                                                       2 A DC at supply voltage
+• User-friendly set-up and button                                                                        • 4 configurable digital inputs
+   layout for ease of use               accurate event logging                                           • Configurable staged loading                GENERATOR
+• Multiple parameters are            • Fully configurable via the fascia                                                                              VOLTAGE RANGE
+   monitored simultaneously which                                                                           outputs                                   15 V to 415 V AC (Ph to N)
+   are clearly displayed on the         or PC using USB                                                  • 3 engine maintainance alarms               26 V to 719 V AC (Ph to Ph)
+   largest back-lit icon display in     communication                                                    • Engine speed protection
+   its class                         • Extremely efficient power save                                    • Engine hours counter                       FREQUENCY RANGE
+• The module can be configured          mode                                                             • Engine pre-heat                            3.5 Hz to 75 Hz
+   to suit a wide range of           • 3 phase generator sensing                                         • Engine run-time scheduler
+   applications                      • 3 phase mains (utility) sensing                                   • Engine idle control for starting &         DIMENSIONS
+• Uses DSE Configuration Suite          (DSE4520 only)                                                                                                OVERALL
+   PC Software for simplified        • Compatible with 600 V ph to ph                                       stopping                                  140 mm x 113 mm x 43 mm
+   configuration                        nominal systems                                                  • Battery voltage monitoring                 5.5’’ x 4.4” x 1.7”
+• Compatible with a wide range       • Generator/load power                                              • Start on low battery voltage
+   of CAN engines                       monitoring (kW, kV A, kV Ar, pf)                                 • Configurable remote start input            PANEL CUT-OUT
+• Licence-free PC software           • Accumulated power monitoring                                      • 1 alternative configuration                118 mm x 92 mm
+• IP65 rating (with optional            (kW h, kVA h, kVAr h)                                            • Comprehensive warning,                     4.6’’ x 3.6”
+   gasket) offers increased          • Generator overload protection
+   resistance to water ingress          (kW)                                                                electrical trip or shutdown               MAXIMUM PANEL THICKNESS
+                                     • Generator/load current                                               protection upon fault condition           8 mm
+                                        monitoring and protection                                        • LCD alarm indication                       0.3”
+                                                                                                         • Event log (50)
+RELATED MATERIALS                                                                                                                                     STORAGE TEMPERATURE RANGE
+                                                                                                         PART NO’S                                    -40 °C to +85 °C
+TITLE                                                                                                    053-157                                      -40 °F to +185 °F
+DSE4510/20 Installation Instructions                                                                     057-171
+DSE4510/20 Operator Manual                                                                               057-172                                      OPERATING TEMPERATURE RANGE
+DSE4510/20 Configuration Suite PC Manual                                                                                                              -30 °C to +70 °C
+                                                                                                                                                      -22 °F to +158 °F
+
+                                                                                                                                                      -40 °C to +70 °C (for heated display variant)
+                                                                                                                                                      -40 °F to +158 °F (for heated display variant)
+
+                                                                                                                                                    OPTIONAL PARTS
+
+                                                                                                                                                    PART             PART NUMBER
+
+                                                                                                                                                    IP65 Gasket      020-282
+
+DEEP SEA ELECTRONICS PLC UK                                                                              DEEP SEA ELECTRONICS INC USA
+Highfield House, Hunmanby Industrial Estate, Hunmanby YO14 0PH
+TELEPHONE +44 (0) 1723 890099 FACSIMILE +44 (0) 1723 893303                                              3230 Williams Avenue, Rockford, IL 61101-2668 USA
+EMAIL sales@deepseaplc.com WEBSITE www.deepseaplc.com
+                                                                                                         TELEPHONE +1 (815) 316 8706 FACSIMILE +1 (815) 316 8708
+
+                                                                                                         EMAIL sales@deepseausa.com WEBSITE www.deepseausa.com
+
+Deep Sea Electronics Plc maintains a policy of continuous development and reserves the right to change   Registered in England & Wales No.01319649                   055-132/09/12 (7) US
+the details shown on this data sheet without prior notice. The contents are intended for guidance only.  VAT No.316923457
+

@@ -1,0 +1,159 @@
+Specification Sheet
+
+QSK60-G3
+
+Fuel Optimized
+
+Description                                        Features
+
+The QSK60 is a V 16-cylinder engine with a 60-     The QSK60 uses the Cummins High Pressure
+litre displacement. This Quantum series utilizes   Injection (HPI) PT full authority electronic
+sophisticated electronics and premium              fuel system. Featuring a high pressure (HPI-
+engineering to provide outstanding performance     PT) full authority fuel system, that has
+levels, reliability, and versatility for Standby,  exceptional fuel efficiency. The CM2250 ECM
+Prime and Continuous Power applications.           provides the Power Generation Interface (PGI),
+                                                   the widely accepted SAE J1939 industry
+                          This engine has been     standard CAN based communication network
+                          designed in facilities   and advanced engine protection, ensuring faster
+                          certified to ISO9001     connectivity along with a superior fault-finding
+                          and manufactured in      capability.
+                          facilities certified to
+                          ISO9001 or ISO9002.      CTT (Cummins Turbo Technologies)
+ This equipment has been designed and              HX82/HX83 turbocharging utilizes exhaust
+ tested to meet EU product safety                  energy with greater efficiency for improved
+ regulations. Material compliance                  emissions and fuel consumption.
+ declaration is available upon request
+                                                   Low Temperature After-cooling - Two-pump
+                                                   Two-loop (2P2L)
+
+                                                   Ferrous Cast Ductile Iron (FCD) Pistons -
+                                                   High strength design delivers superior durability.
+
+                                                   G-Drive Integrated Design - Each component
+                                                   has been specifically developed and rigorously
+                                                   tested for G-Drive products, ensuring high
+                                                   performance, durability, and reliability.
+
+                                                   Service and Support - G-Drive products are
+                                                   backed by an uncompromising level of technical
+                                                   support and after sales service, delivered
+                                                   through a world class service network.
+
+                                                   Coolpac Integrated Design - Products are
+                                                   supplied complete with cooling package and air
+                                                   cleaner kit for a complete power package. Each
+                                                   component has been specifically developed and
+                                                   rigorously tested for G-Drive products, ensuring
+                                                   high performance, durability, and reliability.
+
+                                                   cummins.com
+
+©2022 Cummins Inc. | QSK60-G3 (04/22)
+1500 rpm (50 Hz Ratings)
+
+     Gross engine output                       Net engine output                             Typical generator set output
+
+Standby      Prime         Base           Standby       Prime           Base      Standby (ESP) Prime (PRP)                    Base (COP)
+
+         kWm/BHP                                      kWm/BHP                      kWe kVA kWe kVA kWe kVA
+
+1790/2400 1615/2165 1305/1750             1721/2307 1564/2097 1254/1681           1652 2065 1501 1876 1203 1504
+
+1800 rpm (60 Hz Ratings)
+
+   Gross engine output                    Net engine output                            Typical generator set output
+
+Standby Prime       Base               Standby Prime              Base  Standby (ESP)        Prime (PRP)                    Base (COP)
+
+         kWm/BHP                               kWm/BHP                  kWe        kVA       kWe                kVA      kWe   kVA
+
+-            -          -              -           -              -     -          -         -                       -      -  -
+
+General Engine Data                                                  FR60181
+                                                                     4 cycle, turbocharged, After-cooled
+Fuel Rating                                                          159
+Type                                                                 190
+Bore mm                                                              60.2
+Stroke mm                                                            16 cylinder
+Displacement litre                                                   40 amps
+Cylinder block                                                       24-volt
+Battery charging alternator                                          Direct Injection Cummins MCRS
+Starting voltage                                                     Spin-on fuel filters with water separator
+Fuel system                                                          Spin-on full flow filter
+Fuel filter                                                          280
+Lube oil filter type(s)                                              SAE 0
+Lube oil capacity (l)
+Flywheel dimensions
+
+ Coolpac Performance Data                                            2 pump - 2 loop
+                                                                     50% ethylene glycol; 50% water
+  Cooling system design                                              490
+  Coolant ratio                                                      50
+  Coolant capacity (l)                                               44
+  Limiting ambient temp.** (°C)                                      34
+  Fan power (kWm)                                                    Dry replaceable element with restriction indicator
+  Cooling system air flow (m3/s)**
+  Air cleaner type
+
+** @ 13 mm H20
+
+Fuel Consumption 1500 (50 Hz)                                              Fuel Consumption 1800 (60 Hz)
+
+%            kWm        BHP               L/hr US                             %         kWm                     BHP      L/hr US
+                                                         Gal./hr                                                                        Gal./hr
+                        2399                                                                                      -
+Standby Power                                                              Standby Power
+                        2165                                                                                      -
+100          1790       1624              406         107.1                   100         -                       -      -     -
+                        1082                                                                                      -
+Prime Power             541                                                Prime Power                            -
+
+100          1615       1749              363         95.7                    100         -                       -      -     -
+
+75           1211                         270         71.3                    75          -                              -     -
+
+50           808                          190         50.2                    50          -                              -     -
+
+25           404                          112         29.5                    25          -                              -     -
+
+Continuous Power                                                           Continuous Power
+
+100          1305                         292         77.1                    100         -                              -     -
+
+                                                                                                                            cummins.com
+
+©2022 Cummins Inc. | QSK60-G3 (04/22)
+*Drawing for illustration purposes only.
+
+Weights and Dimensions
+
+Length  Width                             Height  Weight (dry)
+                                          mm      kg
+mm      mm
+                                          3201    9685
+4979    2494
+
+Ratings Definitions          Limited-Time Running         Prime Power (PRP):           Base Load (Continuous)
+                             Power (LTP):                                              Power (COP):
+Emergency Standby                                         Applicable for supplying
+Power (ESP):                 Applicable for supplying     power to varying electrical  Applicable for supplying
+                             power to a constant          load for unlimited hours.    power continuously to a
+Applicable for supplying     electrical load for limited  Prime Power (PRP) is in      constant electrical load for
+power to varying electrical  hours. Limited-Time          accordance with ISO 8528.    unlimited hours. Continuous
+load for the duration of     Running Power (LTP) is in    Ten percent overload         Power (COP) in accordance
+power interruption of a      accordance with ISO 8528.    capability is available in   with ISO 8528, ISO 3046,
+reliable utility source.                                  accordance with ISO 3046,    AS 2789, DIN6271 and
+Emergency Standby Power                                   AS 2789, DIN 6271 and        BS 5514.
+(ESP) is in accordance with                               BS 5514.
+ISO 8528. Fuel Stop power
+in accordance with
+ISO 3046, AS 2789,
+DIN 6271 and BS 5514.
+
+For more information contact your local Cummins distributor
+or visit cummins.com
+
+©2022 Cummins Inc. All rights reserved. Cummins is a registered trademark of Cummins Inc. PowerCommand, AmpSentry, InPower and “Our energy working for you.” are trademarks of
+Cummins Inc. Other company, product, or service names may be trademarks or service marks of others. Specifications are subject to change without notice.
+QSK60-G3 PD00000812 (04/22)
+

@@ -1,0 +1,121 @@
+Specification sheet
+KTA50-GS8
+Fuel Optimized
+Description
+| The KTA50-Series benefits from years of | Pistons – Pistons are dual Ni-resist, aluminium
+| technical development and improvement to | alloy, ground and shaped to compensate for
+| bring customers an innovative and future proof | thermal expansion, which assures a precise fit at
+| diesel engine that keeps pace with ever | all normal operating temperatures.
+| changing generator set requirements. | Service and Support - G-Drive products are
+| Recognized globally for its performance under | backed by an uncompromising level of technical
+| even the most severe climatic conditions, the | support and after sales service, delivered
+| KTA50-Series is widely acknowledged as the | through a world class service network.
+most robust and cost-effective diesel engine in
+its power range for the generator set market.
+Features
+Coolpac Integrated Design - Products are
+supplied complete with cooling package and air
+cleaner kit for a complete power package. Each
+component has been specifically developed and
+rigorously tested for G-Drive products, ensuring
+high performance, durability and reliability.
+Aftercooler – Large capacity integral
+aftercoolers are supplied with cooling water
+separate from the engine jacket. This provides
+cooler, denser intake air for more complete
+combustion and reduced engine stresses for
+longer life and low exhaust emissions.
+Cooling System – A two pump, two loop
+system must be employed; i.e. the engine jacket
+is cooled by one radiator or heat exchanger and
+the aftercoolers are cooled by a separate
+radiator or heat exchanger.
+This engine has been designed
+in facilities certified to ISO9001
+and manufactured in facilities
+certified to ISO9001 or ISO9002.
+cummins.com
+©2019 Cummins Inc. | KTA50-GS8 (4/19)
+1500 rpm (50 Hz ratings)
+| Gross engine output | Net
+| engine output | Typical generator set
+output
+| Standby | Prime
+| Base | Standby
+| Prime | Base
+| Standby | (ESP)
+| Prime (PRP) | Base
+(COP)
+| kWm/BHP | kWm/BHP
+| kWe | kVA
+| kWe | kVA
+| kWe | kVA
+| 1429/1915 | 1287/1725
+| - | 1397/1872 | 1255/1682
+| - | 1340 | 1675 | 1200 | 1500
+| - | -
+General engine data
+| Type | 4-Cycle; 60° Vee; 16-Cylinder; Turbocharged and Low Temp.
+Aftercooled
+| Bore mm | 159 mm (6.25 in.)
+| Stroke mm | 159 mm (6.25 in.)
+| Displacement litre | 50.3 litre (3067 in.3)
+| Cylinder block | Cast iron, 16 cylinder
+| Battery charging alternator | 35 amps
+| Starting voltage | 24 volt, negative ground
+| Fuel system | Cummins PT™ direct injection
+| Fuel filter | Dual spin on paper element fuel filters with standard water separator
+| Lube oil filter type(s) | Spin-on full flow filter
+| Lube oil capacity (l) | 178
+| Flywheel dimensions | SAE0
+| Coolpac performance | data
+| Cooling system design | 2 pump – 2 loop
+| Coolant ratio | 50% ethylene glycol; 50% water
+| Coolant capacity (l) | 496
+| Limiting ambient temp.** (°C) | 48
+| Fan power (kWm) | 32
+| Cooling system air flow (m3/s)** | 28.8
+| Air cleaner type | Dry replaceable element with restriction
+indicator
+** @ 13 mm H20
+| Fuel consumption 1500 | (50 Hz)
+| Weights | and
+dimensions
+| % | kWm
+| BHP | L/ph
+| g/kWh | Length
+| Width | Height
+Weight (dry)
+| Standby Power | mm (A)
+| mm (B) | mm
+kg
+| 100 | 1429 | 1915 | 345 | 91.2 | 3720 | 2000 | 2516 | 6580
+Prime Power
+| 100 | 1287 | 1725 | 309 | 81.6
+| 75 | 965 | 1294 | 238 | 62.8
+| 50 | 644 | 863 | 167 | 44.1
+| 25 | 322 | 431 | 88 | 23.3
+Ratings definitions
+| Emergency Standby Power | Limited-Time Running Power
+| Prime Power (PRP): | Base Load (Continuous) Power
+| (ESP): | (LTP):
+(COP):
+| Applicable for supplying power to | Applicable for supplying power
+| to | Applicable for supplying power to
+Applicable for supplying power
+| varying electrical load for the | a constant electrical load for
+| varying electrical load for | continuously to a constant
+| duration of power interruption of a | limited hours. Limited-Time
+| unlimited hours. Prime Power | electrical load for unlimited hours.
+| reliable utility source. Emergency | Running Power (LTP) is in
+| (PRP) is in accordance with ISO | Continuous Power (COP) in
+| Standby Power (ESP) is in | accordance with ISO 8528. | 8528. Ten percent overload | accordance with ISO 8528, ISO
+| accordance with ISO 8528. Fuel | capability is available in | 3046, AS 2789, DIN6271 and
+| Stop power in accordance with | accordance with ISO 3046, AS | BS 5514.
+| ISO 3046, AS 2789, | 2789, DIN 6271 and
+| DIN 6271 and BS 5514. | BS 5514.
+For more information contact your local Cummins distributor or
+visit cummins.com
+©2019 Cummins Inc. All rights reserved. Cummins is a registered trademark of Cummins Inc. PowerCommand, AmpSentry, InPower and “Our energy working for you.” are trademarks
+of Cummins Inc. Other company, product, or service names may be trademarks or service marks of others. Specifications are subject to change without notice.
+KTA50-GS8 (4/19)

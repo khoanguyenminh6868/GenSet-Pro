@@ -1,0 +1,243 @@
+                                                   S1L2-Y1 Winding 17
+
+                           S1L2-Y1 - Technical Data Sheet
+
+Standards
+Stamford industrial alternators meet the requirements of IEC EN 60034 and the relevant section of other international
+standards such as BS5000, VDE 0530, NEMA MG1-32, IEC34, CSA C22.2-100 and AS1359. Other standards and
+certifications can be considered on request.
+
+Quality Assurance
+Alternators are manufactured using production procedures having a quality assurance level to BS EN ISO 9001.
+
+        Excitation and Voltage Regulators  AVR Power
+        Excitation System                  Self-Excited
+        AVR Type                           ± 1%
+        AS540                              10.3 V
+        Voltage Regulation                 46.6 V
+        No Load Excitation Voltage (V)
+        Full Load Excitation Voltage (V)
+
+Page 1  S1L2-Y1_wdg17_ES10456879_RevA_22.11.2019
+                           S1L2-Y1 Winding 17
+
+Electrical Data
+
+Insulation System                                                       Class H
+Stator Winding                                              Double Layer Concentric
+Winding Pitch
+Winding Leads                                                        Two Thirds
+Winding Number                                                             12
+Number of Poles                                                            17
+IP Rating                                                                   4
+RFI Suppression                                                           IP23
+Waveform Distortion
+Short Circuit Ratio                    EN 61000-6-2 & EN 61000-6-4, refer to factory for others
+Steady State X/R Ratio     NO LOAD < 2.5% NON-DISTORTING BALANCED LINEAR LOAD < 5.0%
+
+Telephone Interference                                                    1/Xd
+Voltage Series Star                                                       N/A
+Voltage Parallel Star                                                    60 Hz
+Voltage Series Delta                                                    TIF<75
+                                                                          600
+                                                                          300
+                                                                          346
+
+kVA Base Rating (Class H)                                    75
+
+Saturated Values in Per Unit at Base Ratings and Voltages    2.112
+Xd Dir. Axis Synchronous                                     0.073
+X'd Dir. Axis Transient                                      0.065
+X''d Dir. Axis Subtransient                                  1.299
+Xq Quad. Axis Reactance                                      0.128
+X''q Quad. Axis Subtransient                                 0.073
+XL Stator Leakage Reactance                                  0.064
+X2 Negative Sequence Reactance                               0.053
+X0 Zero Sequence Reactance
+Unsaturated Values in Per Unit at Base Ratings and Voltages  2.534
+Xd Dir. Axis Synchronous                                     0.084
+X'd Dir. Axis Transient                                      0.076
+X''d Dir. Axis Subtransient                                  1.338
+Xq Quad. Axis Reactance                                      0.154
+X''q Quad. Axis Subtransient                                 0.082
+XL Stator Leakage Reactance                                  0.077
+X2 Negative Sequence Reactance                               0.062
+X0 Zero Sequence Reactance
+Time Constants (Seconds)                                     0.015
+T’d TRANSIENT TIME CONST.                                    0.002
+T’’d SUB-TRANSTIME CONST.                                    0.672
+T’do O.C. FIELD TIME CONST.                                  0.005
+Ta ARMATURE TIME CONST.
+
+Page 2                     S1L2-Y1_wdg17_ES10456879_RevA_22.11.2019
+                                   S1L2-Y1 Winding 17
+
+Resistances in Ohms (Ω) at 220C                  0.132 Ω per phase series star connected
+Stator Winding Resistance (Ra)                                         1.279 Ω
+Rotor Winding Resistance (Rf)                                         16.000 Ω
+Exciter Stator Winding Resistance
+Exciter Rotor Winding Resistance                               0.137 Ω per phase
+Positive Sequence Resistance (R1)                                      0.165 Ω
+Negative Sequence Resistance (R2)                                      0.19 Ω
+Zero Sequence Resistance (R0)                                          0.165 Ω
+Aux Winding Resistance                                                    N/A
+
+Mechanical data                                                     0.212 m³/sec
+                                    All alternator rotors are dynamically balanced to better than
+Cooling Air                        BS6861: Part 1 Grade 2.5 for minimum vibration in operation.
+
+Shaft and Keys                                                     Single Bearing
+                                                                       240.9 kg
+Bearing                                                                109.5 kg
+Weight Complete Alternator                                             93.1 kg
+Weight Wound Stator
+Weight Wound Rotor                                                  0.4355 kgm2
+Moment of Inertia                                                       289 kg
+Shipping weight in a Crate
+Packing Crate Size                                             1050X570X960 mm
+Maximum Over Speed                                         2250 RPM for two minutes
+Bearing Drive End
+Bearing Non-Drive End                                                     N/A
+                                                            Ball Bearing, 6306-2RS1
+
+Page 3                             S1L2-Y1_wdg17_ES10456879_RevA_22.11.2019
+               S1L2-Y1 Winding 17
+        Three Phase Efficiency Curves
+
+                        60Hz Curves
+
+Page 4  S1L2-Y1_wdg17_ES10456879_RevA_22.11.2019
+                               S1L2-Y1 Winding 17
+                    Locked Rotor Motor Starting Curves
+
+60Hz
+
+        Transient Voltage Dip Scaling Factor  Transient Voltage Rise Scaling Factor
+
+        Lagging PF  Scaling Factor            Lagging PF                  Scaling Factor
+
+        <= 0.4      1.00                      <= 0.4                                1.25
+
+        0.5         0.95                      0.5                                   1.20
+
+        0.6         0.90                      0.6                                   1.15
+
+        0.7         0.86                      0.7                                   1.10
+
+        0.8         0.83                      > 0.7                                 1.00
+
+        0.9         0.75
+
+        0.95        0.70
+
+        1           0.65
+
+        Note: To determine % Transient Voltage Dip or Rise at various PF, multiply
+
+        the % Voltage Dip from the curve directly by the scaling factor.
+
+Page 5              S1L2-Y1_wdg17_ES10456879_RevA_22.11.2019
+                                        S1L2-Y1 Winding 17
+                        Three-phase Short Circuit Decrement Curve
+
+       60Hz
+
+Note 1                                                           Note 2
+The following multiplication factors should be used to           The following multiplication factor should be used to convert
+adjust the values from curve between time 0.001                  the values calculated in accordance with NOTE 1 to those
+seconds and the minimum current point in respect of              applicable to the various types of short circuit :
+nominal operating voltage :
+
+50Hz                 60Hz                                                                 3-phase 2-phase L-L 1-phase L-N
+
+Voltage      Factor  Voltage  Factor                             Instantaneous            x 1.00   x 0.87      x 1.30
+
+       -     -       600V     X 1.00                             Minimum                  x 1.00   x 1.80      x 3.20
+                                                                 Sustained                  N/A     N/A         N/A
+       -     -       -        -                                  Max. sustained duration
+                                                                                          10 sec.  5 sec.      2 sec.
+       -     -       -        -
+
+       -     -       -        -                                                 All other times are unchanged
+
+The sustained current value is constant irrespective of voltage  Note 3
+                                                                 Curves are drawn for Star connected machines under no-load
+level                                                            excitation at rated speeds. For other connection the following
+                                                                 multipliers should be applied to current values as shown :
+                                                                 Parallel Star = Curve current value X 2
+                                                                 Series Delta = Curve current value X 1.732
+
+Page 6                           S1L2-Y1_wdg17_ES10456879_RevA_22.11.2019
+                              S1L2-Y1 Winding 17
+                   Typical Alternator Operating Charts
+
+        600V/60Hz
+
+Page 7             S1L2-Y1_wdg17_ES10456879_RevA_22.11.2019
+                                               S1L2-Y1 Winding 17
+
+                           RATINGS AT 0.8 POWER FACTOR
+
+        Class - Temp Rise  Standby - 163/27°C  Standby - 150/40°C  Cont. H - 125/40°C    Cont. F - 105/40°C
+
+50       Series Star (V)   N/A                 N/A                 N/A                             N/A
+        Parallel Star (V)
+Hz      Series Delta (V)                                                                           N/A
+
+        kVA                                                                                        600
+                                                                                                   300
+        kW                 N/A                 N/A                 N/A                             346
+                                                                                                  68.0
+        Efficiency (%)                                                                            54.4
+              kW Input                                                                            90.2
+                                                                                                  60.3
+60 Series Star (V)         600                 600                 600
+
+Hz Parallel Star (V) 300                       300                 300
+
+        Series Delta (V)   346                 346                 346
+
+        kVA                80.0                78.8                75.0
+
+        kW                 64.0                63.0                60.0
+
+        Efficiency (%)     89.0                89.2                89.6
+
+        kW Input           71.9                70.7                67.0
+
+De-Rates
+All values tabulated above are subject to the following reductions:
+
+     - 3% for every 500 meters by which the operating altitude exceeds 1000 meters above mean sea level
+     - 3% for every 5°C by which the operational ambient temperature exceeds 40°C
+     - For any other operating conditions impacting the cooling circuit please refer to applications
+Note: Requirement for operating in an ambient exceeding 60°C and altitude exceeding 4000 meters must be
+referred to applications.
+
+Dimensional and Torsional Drawing
+For dimensional and torsional information please refer to the alternator General Arrangement and rotor drawings
+available on our website (http://stamford-avk.com/)
+
+Note: Continuous development of our products means that the information contained in our data sheets can change
+without notice, and specifications should always be confirmed with Cummins Generator Technologies prior to
+purchase.
+
+Page 8                                         S1L2-Y1_wdg17_ES10456879_RevA_22.11.2019
+Follow us @stamfordavk
+
+Cummins Generator Technologies
+
+View our videos at youtube.com/stamfordavk
+
+news.stamford-avk.com
+For Applications Support:
+applications@cummins.com
+For Customer Service:
+service-engineers@stamford-avk.com
+For General Enquiries:
+info@cumminsgeneratortechnologies.com
+
+Copyright 2019. Cummins Generator Technologies Ltd. All rights reserved.
+Cummins and the Cummins logo are registered trade marks of Cummins Inc.
+STAMFORD is a registered trade mark of Cummins Generator Technologies Ltd.
+

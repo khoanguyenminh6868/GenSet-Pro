@@ -1,0 +1,152 @@
+Generator set data sheet
+
+Model:                                  C44 D5e (B3.3)
+Frequency:                              50 Hz
+Fuel type:                              Diesel
+
+Spec sheet:                                                  S-6282-EN
+Noise data sheet (open):                                     MSP-3025
+Airflow data sheet:                                          MCP-2021
+
+                                        Standby                         Prime
+
+Fuel consumption                        kVA (kW)                        kVA (kW)
+
+Ratings                                 44 (35)                         40 (32)
+Load
+US gph                                  1/4       1/2   3/4      Full   1/4            1/2   3/4     Full
+L/hr
+                                        1.1       1.5   2.3      2.7    1.0            1.4   2.2     2.7
+
+                                        4.0       5.7   8.8      10.4   3.9            5.4   8.4     10.2
+
+Engine                                                  Standby rating                 Prime rating
+
+Engine manufacturer                                     Cummins
+Engine model
+Configuration                                           4BTAA3.3-G14
+Aspiration
+Gross engine power output, kWm                          In-line; 4 cylinder diesel
+BMEP at set rated load, kPa
+Bore, mm                                                Turbocharged and after-cooled
+Stroke, mm
+Rated speed, rpm                                        62.6                           58
+Piston speed, m/s
+Compression ratio                                       1538                           1428
+Lube oil capacity, L
+Overspeed limit, rpm                                    95
+Regenerative power, kW
+Governor type                                           115
+Starting voltage
+                                                        1500
+
+                                                        5.75
+
+                                                        19:1
+
+                                                        8
+
+                                                        1650
+
+                                                        N/A
+
+                                                        Mechanical as standard
+
+                                                        12 V DC
+
+Fuel flow                                               45
+                                                        101.6
+Maximum fuel flow, L/hr                                 70
+Maximum fuel inlet restriction, mm Hg (clean filter)
+Maximum fuel inlet temperature, °C
+
+                                                                                             power.cummins.com
+
+©2017 Cummins Inc. | D-6279-EN (10/17)
+Air                                                  Standby rating            Prime rating
+                                                     4.92                      4.47
+Combustion air, m3/min                               2.5
+Maximum air cleaner restriction, kPa                                           11.63
+                                                     13.02                     492
+Exhaust                                              497
+                                                     10                        1734
+Exhaust gas flow at set rated load, m3/min
+Exhaust gas temperature, °C                          55              Enclosed        Height
+Maximum exhaust back pressure, kPa                   2 +/- 1         1236            1510
+                                                     10.3            1414            1920
+Standard set-mounted radiator cooling                1.611           1543            1720
+                                                     1877            1631            2115
+Ambient design, °C @ 12.7mm H2O                      25.4
+Fan load, kWm                                                        Width
+Coolant capacity (with radiator), L                  Open            967
+Cooling system air flow, m3/sec @ 12.7 mm H2O        922             975
+Total heat rejection, Btu/min                        1010            967
+Maximum cooling air flow static restriction, mm H2O  1140            975
+                                                     1228
+Weights
+                                                     Length
+Unit dry weight, kg (Standard skid)                  2050
+Unit wet weight, kg (Standard skid)                  2270
+Unit dry weight, kg (optional skid)                  2270
+Unit wet weight, kg (optional skid)                  2270
+
+Dimensions
+
+Open set dimensions (standard skid)
+Enclosed set dimensions (standard skid)
+Open set dimensions (optional skid)
+Enclosed set dimensions (optional skid)
+
+                                                                                     power.cummins.com
+
+©2017 Cummins Inc. | D-6279-EN (10/17)
+Genset outline
+
+Open set
+
+Enclosed set
+
+Outlines are for illustrative purposes only. Please refer to the genset outline drawing for an exact representation of this model.
+
+Alternator data  Temp rise ºC                     2  Alternator  Voltage
+                 163/125                             UCI22 4C    380-415
+Connection1      150/105                Duty         UCI22 4D    380-415
+                                        S/P
+Wye, 3-phase                            S/P
+
+Wye, 3-phase
+
+                                                                 power.cummins.com
+
+©2017 Cummins Inc. | D-6279-EN (10/17)
+Ratings definitions          Limited-Time running         Prime Power (PRP):           Base load (Continuous)
+                             Power (LTP):                                              Power (COP):
+Emergency Standby                                         Applicable for supplying
+Power (ESP):                 Applicable for supplying     power to varying electrical  Applicable for supplying
+                             power to a constant          load for unlimited hours.    power continuously to a
+Applicable for supplying     electrical load for limited  Prime Power (PRP) is in      constant electrical load for
+power to varying electrical  hours. Limited-Time          accordance with ISO 8528.    unlimited hours. Continuous
+load for the duration of     Running Power (LTP) is in    Ten percent overload         Power (COP) is in
+power interruption of a      accordance with ISO 8528.    capability is available in   accordance with ISO 8528,
+reliable utility source.                                  accordance with ISO 3046,    ISO 3046, AS 2789 and
+Emergency Standby Power                                   AS 2789 and DIN 6271.        DIN 6271.
+(ESP) is in accordance with
+ISO 8528. Fuel Stop power
+in accordance with
+ISO 3046, AS 2789 and
+DIN 6271.
+
+Formulas for calculating full load currents:
+
+Three phase output           Single phase output
+
+      kW x 1000              kW x SinglePhaseFactor x 1000
+Voltage x 1.73 x 0.8                         Voltage
+
+For more information contact your local Cummins distributor
+or visit power.cummins.com
+
+©2017 Cummins Inc. All rights reserved. Cummins is a registered trademark of Cummins Inc. PowerCommand, AmpSentry, InPower and “Our energy working for you.” are trademarks of
+Cummins Inc. Other company, product, or service names may be trademarks or service marks of others. Specifications are subject to change without notice.
+D-6279-EN (10/17)
+

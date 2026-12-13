@@ -1,0 +1,90 @@
+Cat® DE150 GC
+Diesel Generator Sets
+| Standby: 50 Hz & 60 Hz | Engine Model | Cat® C7.1 Inline 4-stroke Diesel
+| Bore x Stroke | 105.0 mm x 135.0 mm (4.1 in x 5.3
+in)
+| Displacement | 7.0 L (427.8 in³)
+| Compression Ratio | 18.2:1
+| Aspiration | Turbocharged
+| Fuel Injection System | Inline
+| Governor | Mechanical
+| Image shown might not reflect | actual
+configuration.
+Standby
+| Model | 50 Hz kVA (ekW) | 60 Hz kVA (ekW)
+Emission Strategy
+| DE150 GC | 150,0 (120.0) | 165.0 (132.0)
+Low BSFC
+PACKAGE PERFORMANCE
+| Performance | Standby
+| 50 Hz | 60 Hz
+| Genset power rating | 150.0 kVA | 165.0 kVA
+| Genset power rating with fan @ 0.8 power factor | 120.0 kW | 132.0 kW
+| Emissions | Low BSFC
+| Performance number | P4408A | P4454A
+Fuel Consumption
+| Fuel tank capacity, litres (US gal) | 325 (85.9)
+| 100% load with fan, L/hr (gal/hr) | 33.2 (8.8) | 36.2 (9.6)
+| 75% load with fan, L/hr (gal/hr) | 24.8 (6.6) | 27.4 (7.2)
+| 50% load with fan, L/hr (gal/hr) | 17.4 (4.6) | 20.6 (5.4)
+Cooling System1
+| Radiator air flow, m³/min (cfm) | 228.6 (8073) | 234.0 (8264)
+| Total coolant capacity, L (gal) | 21.0 (5.5)
+Inlet Air
+| Max. combustion air intake restriction, kPa (in H2O) | 5.0 (20.1)
+| Combustion air inlet flow rate, m³/min (cfm) | 8.1 (286) | 11.9 (420)
+Exhaust System
+| Exhaust stack gas temperature, °C (°F) | 576 (1069) | 526 (979)
+| Exhaust gas flow rate, m³/min (cfm) | 22.7 (800) | 29.7 (1049)
+| Exhaust system backpressure (maximum allowable), kPa | (in.
+| water) | 6.0 (1.8)
+Heat Rejection
+| Heat rejection to jacket water, kW (Btu/min) | 82.0 (4663) | 92.0 (5232)
+| Heat rejection to alternator, kW (Btu/min) | 9.8 (557) | 10.2 (580)
+| Heat rejection to atmosphere from engine, kW (Btu/min) | 16.4 (933) | 14.9 (847)
+| Heat rejection to exhaust (total) kW (Btu/min) | 102 (5801) | 124.5 (7080)
+| LEHE2689-00 | 1/2
+DE150 GC Diesel Generator Sets
+Electric Power
+| Alternator2 | 50 Hz | 60 Hz
+| Voltages | 380 | 415 | 400 | 480 | 440 | 220 | 380 | 240
+| Motor starting capability | @ | 30% | 378 | 453 | 419 | 504 | 425 | 425 | 316 | 377
+Voltage Dip, skVA
+| Current, amps | 227.8 | 208.7 | 216.5 | 198.5 | 216.5 | 433 | 250.7 | 396.9
+| Temperature Rise, °C | 130/40 | 130/40 | 130/40 | 130/40 | 130/40 | 130/40 | 163/27 | 150/40
+| Frame Size | A2625L4
+| Excitation | S.E
+WEIGHTS & DIMENSIONS
+C
+| A | B
+| Note: General configuration not to be used for installation. | See general dimension
+| drawings | for
+detail.
+| Dim “A” | Dim “B”
+| Dim “C” | Dry Weight
+| mm (in) | mm (in) | mm (in)
+kg (lb)
+| 3325 (130.9) | 1134 (44.6) | 1666 (65.6) | 1834 (4042.2)
+| #Weight | includes standard generator, Enclosure and Integral Tank base.
+| APPLICABLE CODES AND STANDARDS: | DEFINITIONS AND CONDITIONS
+| AS1359, NFPA37, NFPA70, NFPA99, NFPA110, IEC 60034-1, | 1 For ambient and altitude capabilities consult your Cat dealer.
+| ISO 3046, ISO 8528, 2006/95/EC, 2006/42/EC, 2004/108/EC. | Air flow restriction (system) is added to existing restriction
+| Note: Codes may not be available in all model configurations. | from factory.
+| Please consult your local Cat Dealer representative | 2 .Generator temperature rise is based on a 27°C ambient per
+| for availability. | NEMA MG1-32.
+STANDBY: Output available with varying load for the duration
+of the interruption of the normal source power. Average power
+output is 70% of the standby power rating. Typical operation
+is 200 hours per year, with maximum expected usage of
+500 hours per year.
+RATINGS: Ratings are based on SAE J1349 standard
+conditions. These ratings also apply at ISO 3046 standard
+conditions.
+www.cat.com/electricpower
+©2020 Caterpillar
+All rights reserved.
+Materials and specifications are subject to change without notice.
+The International System of Units (SI) is used in this publication.
+CAT, CATERPILLAR, LET’S DO THE WORK, their respective logos, “Caterpillar Corporate Yellow”
+the “Power Edge” and Cat “Modern Hex” trade dress as well as corporate and product identity
+| LEHE2689-00 (11/20) | used herein, are trademarks of Caterpillar and may not be used without permission.

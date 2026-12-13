@@ -1,0 +1,166 @@
+Specification Sheet
+QSZ13-G10
+Fuel Optimized
+| Description | Features
+| Evolved from the proven and successful base engine | Coolpac Integrated Design - Products are supplied
+| platform of an automotive engine, the QSZ13 engine | complete with cooling package and air cleaner kit for a
+| utilizes the Cummins High Pressure Injection (XPI) | complete power package. A Heavy-duty air cleaner is
+| fuel system and is widely accepted for its high levels | offered as an option.
+| of in-service reliability and performance. | Full Authority Electronic Engine - Advanced engine
+| The QSZ13 engine was developed using Cummins | monitoring, diagnostics, protection, and control,
+| unique in-house capability, adapting core | coupled with the XPI fuel system, capable of
+| technologies in electronics, fuel systems, turbo | delivering extreme fuel injection pressures with
+| charging, filtration. The QSZ13 engine has low | multiple injection events, improved fuel efficiency,
+| derating thresholds for temperature and altitude, | lower noise, and enhanced engine performance.
+| which coupled with 50°C ambient capable cooling | Fuel Filtration System – Three-stage fuel filtration
+| system, makes these engines top performers in the | system provides high levels of protection against fuel
+| harshest conditions. | becoming contaminated with dust, dirt, or water.
+| Robust, clean, resilient, and capable of matching the | Controls - Fitted with a Power Generation Interface
+| duty cycle and operating conditions of many | (PGI) to improve emissions, the widely accepted SAE
+| applications, the QSZ13 engine is suitable for both | J1939 industry standard CAN based communication
+| open and enclosed installations as well as stationary | network provides advanced engine protection,
+| or mobile applications. | ensuring faster connectivity along with a superior
+fault-finding capability.
+| This engine has been | Crankcase Breather – Cummins patented variable
+impactor breather design and coalescing filter
+| designed in facilities | removes emissions as required by regulations, with
+| certified to ISO9001 | the added benefit of eliminating oil drips and mist
+| and manufactured in | while keeping the surroundings clean.
+| facilities certified to | Reduced Operating Costs – Extended service
+| ISO9001 or ISO9002. | intervals for the oil and filter changes.
+| This equipment has been designed and | Service and Support – G-Drive products are backed
+| tested to meet EU product safety | by an uncompromising level of technical support and
+| regulations. Material compliance | after sales support, delivered through a world class
+| declaration is available upon request | service network.
+cummins.com
+©2021 Cummins Inc. | QSZ13-G10 (10/21)
+1500 rpm (50 Hz Ratings)
+| Gross engine output | Net
+| engine output | Typical generator set output
+| Standby | Prime
+| Base | Standby
+| Prime | Base
+| Standby | (ESP)
+| Prime (PRP) | Base
+(COP)
+| kWm/BHP | kWm/BHP
+| kWe | kVA
+| kWe | kVA
+| kWe | kVA
+| 509/682 | 463/621 | 412/553 | 488/654 | 448/600 | 397/532 | 454 | 568 | 416 | 520 | 369 | 461
+1800 rpm (60 Hz Ratings)
+| Gross engine output | Net
+| engine output | Typical generator set output
+| Standby | Prime
+| Base | Standby
+| Prime | Base
+| Standby | (ESP)
+| Prime (PRP) | Base
+(COP)
+| kWm/BHP | kWm/BHP
+| kWe | kVA
+| kWe | kVA
+| kWe | kVA
+| -/- | -/- | -/- | -/- | -/- | -/- | -/- | -/- | -/- | -/- | -/- | -/-
+General Engine Data
+| Fuel Rating | FR21288
+| Type | 4 cycle, in-line, turbocharged, Charge Air
+cooled
+| Bore mm | 130 mm (5.12 in.)
+| Stroke mm | 163 mm (6.42in.)
+| Displacement litre | 13 litre (793 in.3)
+| Cylinder block | 6 cylinder
+| Battery charging alternator | 80 amps
+| Starting voltage | 24-volt
+| Fuel system | Cummins XPI
+| Fuel filter | Spin-on fuel filters with water separator
+| Lube oil filter type(s) | Spin-on full flow filter
+| Lube oil capacity (l) | 75.3
+| Flywheel dimensions | SAE1
+| Coolpac Performance | Data
+| Cooling system design | Air-air charge cooled
+| Coolant ratio | 50% ethylene glycol; 50% water
+| Coolant capacity (l) | 77.1
+| Limiting ambient temp.** (°C) | 50
+| Fan power (kWm) | 14.2
+| Cooling system air flow (m3/s)** | 10.3
+| Air cleaner type | Normal duty dry replaceable element
+| with | restriction
+indicator
+** @ 12.7 mm H20
+| Fuel Consumption 1500 (50 | Hz) | Fuel Consumption 1800 | (60 Hz)
+| % | kWm
+| BHP | L/hr
+| US | %
+| kWm | BHP
+| L/hr | US
+| Gal./hr | Gal./hr
+| Standby Power | Standby Power
+| 100 | 509 | 682 | 118 | 30.2 | 100
+| - | - | - | -
+| Prime Power | Prime Power
+| 100 | 463 | 621 | 107 | 27.4 | 100
+| - | - | - | -
+| 75 | 347 | 466 | 80 | 20.5 | 75
+| - | - | - | -
+| 50 | 232 | 311 | 54 | 13.9 | 50
+| - | - | - | -
+| 25 | 116 | 155 | 29 | 7.4 | 25
+| - | - | - | -
+| Continuous Power | Continuous Power
+| 100 | 412 | 553 | 95 | 24.4 | 100
+| - | - | - | -
+cummins.com
+©2021 Cummins Inc. | QSZ13-G10 (10/21)
+*Drawing for illustration purposes only.
+| Weights | and
+Dimensions
+| Length | Width
+| Height | Weight (dry)
+| mm | mm | mm
+kg
+| 2437 | 1255 | 1841 | 1530
+Ratings Definitions
+| Emergency Standby | Limited-Time Running
+| Prime Power (PRP): | Base Load
+| Power (ESP): | Power (LTP):
+(Continuous)
+Power
+(COP):
+| Applicable for supplying | Applicable for supplying | Applicable for supplying
+Applicable for
+| power to varying | power to a constant
+| power to varying | supplying
+| electrical load for the | electrical load for limited
+| electrical load for | power
+| duration of power | hours. Limited-Time
+| unlimited hours. Prime | continuously
+| interruption of a reliable | Running Power (LTP) is
+| Power (PRP) is in | to a constant
+| utility source. | in accordance with ISO
+| accordance with ISO | electrical load
+| Emergency Standby | 8528. | 8528. Ten percent
+for unlimited
+| Power (ESP) is in | overload capability is
+hours.
+| accordance with ISO | available in accordance
+Continuous
+| 8528. Fuel Stop power | with ISO 3046, AS
+Power (COP)
+| in accordance with | 2789, DIN 6271 and
+in
+| ISO 3046, AS 2789, | BS 5514.
+accordance
+| DIN 6271 and BS 5514. | with ISO
+8528, ISO
+3046, AS
+2789,
+DIN6271 and
+BS 5514.
+For more information contact your local Cummins distributor
+or visit power.cummins.com
+| ©2021 Cummins Inc. All rights reserved. Cummins is a registered trademark of Cummins Inc. PowerCommand, AmpSentry, InPower and “Our energy working | for
+| you.” | are
+| trademarks | of
+Cummins Inc. Other company, product, or service names may be trademarks or service marks of others. Specifications are subject to change without notice.
+QSZ13-G10 PD00000805 (10/21)

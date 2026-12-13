@@ -1,0 +1,176 @@
+                                                                                       Model:                                                               C220 D5e (QSB7G5)
+                                                                                 Frequency:                                                                 50
+                                                                                  Fuel Type:                                                                Diesel
+
+» Generator set data sheet
+
+Our energy working for you.™
+
+Spec sheet:                                              SS22-CPGK
+Noise data sheet (Open/enclosed):                        ND50-OS550 / ND50-CS550
+Airflow data sheet:                                      AF50-550
+Derate data sheet (Open/enclosed):                       DD50-OS550 / DD50-CS550
+Transient data sheet:                                    TD50-550
+
+Fuel consumption                       Standby                              Prime
+                                       kVA (kW)
+Ratings                                220 (176)                            kVA (kW)
+Load                                   1/4
+gph                                    3.6                                  200 (160)
+L/hr                                   16.40
+                                                  1/2    3/4         Full   1/4                                                               1/2    3/4    Full
+Engine                                            6.4    8.7         10.7                                                                            8.1    10.0
+                                                  29.29  39.38       48.83  3.3                                                               6.0    36.78  45.60
+Engine manufacturer
+Engine model                                                                15.15 27.51
+Configuration
+Aspiration                                               Standby rating                                                                       Prime rating
+Gross engine power output, kWm
+BMEP at set rated load, kPa                              Cummins
+Bore, mm
+Stroke, mm                                               QSB7G5
+Rated speed, rpm
+Piston speed, m/s                                        4 Cycle; In-line; 6 Cylinder Diesel
+Compression ratio
+Lube oil capacity, L                                     Turbo Charged and Charge Air Cooled
+Overspeed limit, rpm
+Regenerative power, kW                                   213                                                                                  182
+Governor type
+Starting voltage                                         2537                                                                                 2172
+
+Fuel flow                                                107
+
+Maximum fuel flow, L/hr                                  124
+Maximum fuel inlet restriction, mm Hg
+Maximum fuel inlet temperature (°C)                      1500
+
+Air                                                      6.2
+
+Combustion air, m3/min                                   17.3:1
+Maximum air cleaner restriction, kPa
+                                                         15.1-17.4
+
+                                                         1500+15%
+
+                                                         14
+
+                                                         Electronic
+
+                                                         12V Volts DC
+
+                                                         106
+                                                         127-254
+                                                         71
+
+                                                         12.72                                                                                12.30
+                                                         3.7-6.2
+
+©2009 | Cummins Power Generation Inc. | All rights reserved | Specifications subject to change without notice | Cummins Power Generation and
+Cummins are registered trademarks of Cummins Inc. PowerCommand and “Our energy working for you.” are trademarks of Cummins Power
+Generation. Other company, product, or service names may be trademarks or service marks of others.
+Exhaust                                                     Standby rating                                 Prime rating
+                                                            35.82                                          34.14
+Exhaust gas flow at set rated load, m3/min                  561                                            544
+                                                            10.2
+Exhaust  gas  temperature,  °                                                                              5825
+                                                            50
+                            C                               6.8
+                                                            30.2
+Maximum exhaust back pressure, kPa                          5.91
+                                                            6516
+Standard set-mounted radiator cooling                       8.12
+
+Ambient  design,  °
+
+                  C
+
+Fan load, KWm
+
+Coolant capacity (with radiator), L
+
+Cooling system air flow, m3/sec @ 12.7mmH2O
+
+Total heat rejection, BTU/min
+
+Maximum cooling air flow static restriction mmH2O
+
+Open set derating factors kVA (kW)
+
+Note: Standard open genset options running at 400V, 150m above sea level. For enclosed product derates, please refer to datasheet - DD50-
+CS550.
+
+Standby              27°C                    40°C           45°C            50°C                           55°C
+Prime                220 (176)               212 (169.6)    205.6 (164.5)   199.3 (159.4)                  192.9 (154.3)
+                     200 (160)               192.8 (154.2)  187 (149.6)     181.1 (144.9)                  174 (139.2)
+
+Weights*                                                    Open            Enclosed
+                                                            1544            2698
+Unit dry weight kgs                                         1670            3301
+
+Unit wet weight kgs
+
+* Weights represent a set with standard features. See outline drawing for weights of other configurations
+
+Dimensions                                                  Length          Width                          Height
+                                                            2656            1100                           1658
+Standard open set dimensions                                3900            1100                           2246
+Enclosed set standard dimensions
+
+Genset outline
+
+Open set
+
+Enclosed set
+
+Outlines are for illustrative purposes only. Please refer to the genset outline drawing for an exact representation of this model.
+
+©2009 | Cummins Power Generation Inc. | All rights reserved | Specifications subject to change without notice | Cummins Power Generation and
+Cummins are registered trademarks of Cummins Inc. PowerCommand and “Our energy working for you.” are trademarks of Cummins Power
+Generation. Other company, product, or service names may be trademarks or service marks of others.
+Alternator    data                   Temp rise degrees C                   Duty2              Alternator                                      Voltage
+                                     163/125                               S/P                UCI274H                                         380-415V
+Feature code           Connection1   125/105                               S/P                UCI274J                                         380-440V
+B681-2                 Wye, 3 Phase  0                                     0                  0                                               0
+B726-3                 Wye, 3 Phase  0                                     0                  0                                               0
+0                      0             0                                     0                  0                                               0
+0                      0             0                                     0                  0                                               0
+0                      0
+0                      0
+
+Ratings definitions                  Limited-Time running                  Prime Power (PRP)                                                  Base Load (Continuous)
+                                     Power (LTP):                                                                                             Power (COP)
+Emergency Standby
+Power (ESP)                          Applicable for supplying power to a   Applicable for supplying power to                                  Applicable for supplying power
+                                     constant electrical load for limited  varying electrical load for                                        continuously to a constant electrical
+Applicable for supplying power to    hours. Limited Time Running           unlimited hours. Prime Power                                       load for unlimited hours.
+varying electrical load for the      Power (LTP) is in accordance with     (PRP) is in accordance with ISO                                    Continuous Power (COP) in
+duration of power interruption of a  ISO 8528.                             8528. Ten percent overload                                         accordance with ISO 8528, ISO
+reliable utility source. Emergency                                         capability is available in                                         3046, AS 2789, DIN 6271 and BS
+Standby Power (ESP) is in                                                  accordance with ISO 3046, AS                                       5514.
+accordance with ISO 8528. Fuel                                             2789, DIN 6271 and BS 5514.
+Stop power in accordance with ISO
+3046, AS 2789, DIN 6271 and BS
+5514.
+
+Formulas for calculating full load currents:
+
+Three phase output                   Single phase output
+
+     kWx1000                         kWxSingleP haseFactorx1000
+Voltagex1. 73x0.8                                   Voltage
+
+See your distributor for more information.
+
+Cummins Power Generation
+Manston Park, Columbus Avenue
+Manston, Ramsgate
+Kent CT12 5BF, UK
+Telephone: +44 (0) 1843 255000
+Fax: +44 (0) 1843 255902
+E-Mail: cpg.uk@cummins.com
+Web: www.cumminspower.com
+
+©2009 | Cummins Power Generation Inc. | All rights reserved | Specifications subject to change without notice | Cummins Power Generation and
+Cummins are registered trademarks of Cummins Inc. PowerCommand and “Our energy working for you.” are trademarks of Cummins Power
+Generation. Other company, product, or service names may be trademarks or service marks of others.
+

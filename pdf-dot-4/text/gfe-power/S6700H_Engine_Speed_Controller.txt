@@ -1,0 +1,359 @@
+S6700
+ENGINE SPEED CONTROLLER
+MANUAL
+| I. | Introduction
+| The S6700H Speed Control Unit is an all | -electronic device designed to
+| control engine | speed with fast
+| and precise | response
+| according to | the
+momentary load changes. Based on a closed loop control, the basic
+characteristics of this unit is to reach rated speed and output power stably
+as well as reducing smoke emission through adjustment of firing fuel and
+speed fluctuation. S6700H provides power source reversal connect
+protection, actuator faults protection, speed sensor's signal missed
+| protection, over | -speed protection and system input error protection;
+| II. | Technical Parameters
+| Working | environment | －40 ～80 ℃
+| Environmental | temperature
+| Relative humidity | 95%
+| Supply | 24VDC
+| Input power | Actuator current range | 0-10A（continuous ）
+| Speed sensor signal | 1-20V
+| Rated frequency | 1k～5k HZ
+| Frequency | trimming | Over ±200HZ (when
+| scope | connected | with 5K Ώ)
+| Steady frequency | zone | <0.5%
+| Momentary | frequency | <10%
+| Characteristics | ：
+deviation --anticlimax
+| Momentary | frequency | >-7%
+deviation --sudden apply
+| Frequency | recovery time | <2s
+| Frequency | drop | 0 ～ 3%(adjustable
+when
+pin10 、11short circuit)
+| Temperature | drift | ±1%（maximum
+）
+| III. | The S6700H
+| Speed Control Unit | Wiring/Outline
+(see final page)
+| IV . | Function Description
+| A. | Basic function
+a> closed loop speed control
+b> parallel machine control
+c> external speed trimming
+| d> external idle speed /switch | rated
+speed
+2
+| B. | Protection
+a> power source reversal connect protection
+b>actuator faults protection
+c>speed sensor's signal missed protection
+| d> over -speed and external high level input | alarm
+| V. | Adjustments
+| Before starting engine: | Check the wiring, remove terminal 1 and 2 ' s
+connections and measure the resistance value of the actuator. If the value
+is OK, connect the removed wirings with the positive and negative
+electrode of the battery. If applied, the actuator will energize to maximum
+fuel position with a sound of “Pa”, and return to minimum fuel position with
+| another sound of “Pa” when | power is off. At last, check fuel pump
+racks to
+| insure they can | move smoothly.
+| The FIRING adjustment | : The FIRING
+| is a single coil | potentiometer,
+which
+| set the oil supply when | firing, and
+the maximum effective adjust angle is
+270°. It is factory set at mid position. The oil supply is increased by clockwise
+| rotation of the | FIRING adjustment
+| control, and | decreased by
+| counterclockwise rotation | of that.
+Screw the FIRING clockwise to the end
+before starting the engine, then rotate FIRING from the maximum
+| clockwise to the minimum counterclockwise when | the power generator
+set is ready; Start the engine and rotate the FIRING clockwise to a position
+where engine is just able to working. Then, start the generator repeatedly
+| and adjust FIRING until reach the lowest smoke | emissions
+.
+| The SPEED RAMPING Adjustment: | The SPEED RAMPING adjustment
+| is | a
+single coil potentiometer which sets time of adjustment from engine’s idle
+speed to rated speed, the maximum effective adjust angle is 270°. It always
+points to the mid position when delivered. Rotate the SPEED RAMPING
+adjustment clockwise to prolong the time(the minimum is 20 seconds),
+and counterclockwise to shorten it.
+3
+| The RATED SPEED adjustment: | The RATED SPEED adjustment is a loopy
+| potentiometer | which
+| sets rated speed | of the engine.
+| It is originally | set
+as 3.5KHZ. Rotate the SPEED adjustment clockwise to increase the speed
+and anticlockwise to decrease the speed.
+| Formula: f=nz/60 .............................................f.ormula | 5-1
+f: impulse frequency(HZ)
+n: speed (r/min)
+| z: teeth number of | flying wheel
+on the engine
+| The IDLE adjustment | : The IDLE adjustment is a single coil potentiometer
+which sets the idle speed. Enter idle state after short connecting the pin 7
+and pin12. Rotate the IDLE adjustment clockwise to increase the speed and
+| anticlockwise | to decrease the speed. You can apply a switch between | pin7
+and pin 12 to converse the engine idle speed to rated speed. The idle speed
+approximately set as 60% of rated speed when delivered, just as 2.1kHZ. The
+| proportion | --- 60% keeps the same even when you change the rated speed.
+Needn't reset the idle speed.
+| The STAB adjustment | : It is a single coil potentiometer which originally
+| points to mid position. Once | the engine start and
+| set speed reached, | rotate
+the STAB adjustment clockwise until engine instability happens, it is place
+A; Then drastically move the STAB counterclockwise until engine stability
+returns. And then rotate the STAB clockwise to the place which is 20
+| degree counterclockwise of place | A. To insure the stability (under any load
+condition).
+| The GAIN adjustment | : It is a single coil potentiometer which originally
+| points to mid position. Once the engine start and | set speed reached,
+rotate
+the GAIN adjustment clockwise until engine instability happens, it is place
+B. Then drastically move the GAIN counterclockwise until engine stability
+returns. And then rotate the GAIN clockwise to the place which is 20 degree
+counterclockwise of place B. To insure the stability(under any loading
+condition)
+| The DROOP adjustment | : The DROOP adjustment sets the frequency
+descending characteristic( apply when parallel control). It is available when
+pin10 connects with pin11. Rotate the DROOP adjustment clockwise to
+increase the frequency descending and counterclockwise to decrease the
+frequency descending.
+4
+| The SW5 , SPEED OVER | , SPEED OVER SCOPE adjustment | : The SW5 is
+OFF( Over -speed protection is closed) when delivered. When input
+| frequency reach | the set value of over -speed, or the system error
+input
+present high level, the alarm light turns on, meanwhile, the speed control
+unit stop offering power for the actuator, the ALARM closed. The SPEED
+| OVER can adjust the set alarm frequency when over | -speed occurs; Rotate
+the SPEED OVER counterclockwise to decrease the alarm frequency, which
+| is set as 4.6kHZ. The | SPEED
+| OVER SCOPE | is to determine
+the scope of
+| impulse | frequency
+| set by the SPEED | OVER. See diagram 5 | -1
+| Notice: Over -speed protection | should follow the professional
+suggestion,
+do not change the set random.
+| The SW1 adjustment | : It is OFF when delivered. Can switch to ON when the
+actuator response slowly. Can switch to OFF when S6700H work well but
+the actuator jump rapidly.
+| The SW2 , W3 adjustment | : They are ON/OFF
+| when delivered | to show
+the
+circuit disconnected; When the actuator jump irregular because of the soft
+connection, turn the switch to OFF/ON.
+| The SW4 adjustment | : It is factory set as OFF; When the GAIN is in a low
+position and there is a fast instability in the system, put the SW4 OFF;
+When there is a slow instability in the system, put the SW4 ON;
+5
+| VI . | Parallel Control
+The assignment of power when parallel control can be categorized into two
+types:
+| 1. Apply DROOP | to set frequency/ power diagram. The frequency of each
+generator is the same when parallel control, the corresponding power can
+| be defined according to the diagram. For example, generator | A and B offer
+| 30kw and 50kw power when the total output power is 80kw;A | and B can
+| offer power by | half -half once you set the same frequency/power
+diagram
+| for them when the generator | model is the same;
+| 2. Apply Load Dispenser | on terminal 13 to assign power automatically. The
+| input voltage scope of terminal 13 is 0 | -9V. When terminal 13 connect with
+an input 4V, the speed nearly keeps the same as no input connect, so take
+4V as a critical value when need to adjust the dispenser. The speed will
+decrease when the input voltage is increased.
+| VII . | Operation
+and Maintenance
+| • | Wiring
+| S6700H is rugged enough to be placed in a control cabinet. If water, | mist, or
+condensation may come in contact with the controller, it should be
+mounted vertically. This will allow the fluid to drain away from the speed
+control unit. It will need special shield equipment if there is strong magnetic
+nearby.
+| Terminal | Below 6 meters | Above 6 meters
+6
+| Terminal | 1-2 connect to the | 2.5mm 2 | 4.0 mm 2
+actuator
+| Terminal 3-4 connect | to
+| the | 2×0.75mm 2 or 2×1mm 2 with shielding
+| speed sensor (The lowest | mesh, the end of the shielding
+| mesh | on
+| operation signal between | 3 and
+| the controller should be connected | to
+| 4 is AC 2.5V) | terminal 5
+| Terminal | 5-6 connect to the | 2.5 mm 2 | 4.0 mm 2
+battery jar（24V ）
+| Terminal | 7-9 connect to the
+| In electromagnetic | field, cable shield
+| trimming | Should
+| be placed. | The shielding
+mesh
+| Terminal | 7-12 connect
+| to the | should be connected | to terminal 7.
+| switch (idle/ rated speed | switch)
+| Terminal 10-11connect | to
+switch( DROOP ）
+| Terminal | 13 for
+input signal such
+| as synchronizer, | load dispenser,
+| ramp generator. | Apply when
+| parallel control | or instability
+adjustment
+Terminal 14 for 10V power output
+FAULT IN
+| ALARM | It is a output contact
+switch, the
+| maximum | is 5A.The
+| connection | is refer
+to
+the load.
+| • | Debugging
+The most job of debugging is GAIN and STAB, whose value decide the
+frequency wave of engine under different load, as well as the frequency
+| wave and recover time when load arise rapidly or anticlimax. | Skill:
+1. GAIN and STAB are interactional. To make engine work stable is a
+| precondition, | when one is rotated clockwise, the other one's adjustable
+clockwise angle lessened.
+| 2. GAIN has more force on frequency | wave when load change
+rapidly.
+| 3. STAB has more force on frequency | recover time when load change
+rapidly.
+| • | Steps of Using
+Speed -over protection
+| 1.Choose the alarm speed according | to the rated speed,
+| it | is 115%of the
+rated speed usually.
+| 2.Calculate the impulse frequency according to the formula 5 | -1 and
+number of teeth of engine fly wheel.
+| 3.Set the SPEED OVER SCOPE switch according to the diagram 5 | -1 under
+| power cut off condition. | Switch | SW5 to ON; Rotate SPEED
+| OVER | clockwise
+7
+to the maximum.
+4.Connect to the power, input stable alarm impulse frequency to Terminal
+| 3 and 4. The frequency | can be offered by the signal generator or the
+over -
+speed engine when system allowed.
+| 5. Rotate the SPEED | OVER counterclockwise
+| slowly till the alarm | light turn
+on, then rotate it clockwise for 10 degree angle.
+NOTE: The SPEED OVER is a single coil potentiometer which is easy to
+adjusted.
+| VIII . | SYSTEM
+TROUBLESHOOTING
+| Symptoms | Probable
+| cause | Treatments
+| Air in fuel system | Discharge
+the air
+| Speed signals missing | Check the
+| sensor | and cables
+| Power | of S6700H
+| is | off
+| Check the | power
+| supply and | wiring
+| or connected | reversely
+| Engine | can
+| not | Driving
+| bars are | Reinstall and adjust
+| be started | deadlocked
+in null -position.
+| S6700H | allowed
+| output | Adjust
+FIRING clockwise
+| current | too low
+| External input protect | in
+| check | the system error
+input
+effect
+| The adjusting direction of | Check, reinstall and adjust
+fuel -adjustment
+mechanism and
+movement direction of the
+actuator conflict, or their
+| Engine starts | null -positions are not
+| over -speed | consistent with each other.
+| The rated | speed
+| is set too | Decrease
+the rated speed
+high
+| The governor | parameter
+| is | Increase the GAIN moderately.
+wrongly adjusted
+| allower Output current | too
+Adjust FIRING counterclockwise
+high
+| clamping stagnation of the | Check and reinstall. Drip moderate
+| driving bar between the | amount of engine oil on the pre
+| actuator and rack happens | and post bearings of the actuator.
+| or the gap is too large | Push it with hands several times. If
+it moves smoothly without any
+| clamping stagnation, it | can be
+8
+used normally.
+Unstable
+engine
+| rotation | speed
+| Engine overloads | reduce the load of the engine
+| Speed sensor loose or wear | Retighten
+or change
+| The installation | gap of | Check and reinstall (about 0.8mm)
+Speed sensor is too large
+| Governor | parameter
+| is | 1) high frequency oscillation of
+| adjusted | wrongly
+| rotation speed | （ ＞ 10Hz ） :
+| Decrease | the GAIN moderately.
+2) low frequency oscillation of
+| rotation speed | （＜1Hz ）:
+Increase the GAIN moderately.
+| Power | supply
+| of the | Check power supply and cables.
+governor breaks off
+| Feedback | signals
+| of the | Check the
+sensor and its cables
+speed breaks off
+| Setting | signals
+| of | the
+| Check the | remote -control
+| Engine | shuts
+| speed breaks off | adjustment
+and its cables
+| off | Open -circuit
+| or short - | Check the
+actuator and its cables
+| unexpectedly | circuit
+of actuator’s
+| electronic | cable happens
+| Fuel supply | of the engine
+| Add fuel | and
+| discharge | air in the
+| stops | pipes
+| Speed -over protection | Reset the speed
+voer protection
+| effective and set frequency | frequency
+too low
+| Null -positions | of the
+Check and reinstall
+| actuator and | control
+rack
+| Engine | will
+| not | conflict
+| shut off | Control rack is deadlocked
+Check and reinstall
+| Power | supply
+| of the | Check power supply and cables
+| governor can't | disconnect
+| The engine | Control rack is
+| deadlocked | Check
+| and reinstall | or cleaning
+| rotation speed | the fuel injection system
+can not be
+adjusted
+9
+10

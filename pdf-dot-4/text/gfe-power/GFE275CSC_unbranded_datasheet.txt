@@ -1,0 +1,259 @@
+GFE275CSC
+(Canopied)
+| Engine | Alternator
+Model
+| Cummins | Stamford | GFE275CSC
+| 6LTAA8.9-G3 | UCDI 274K
+(Canopied)
+| Power factor | Emissions
+| 50Hz | 1500rpm | 3-Phase | Factor Φ = 0.8
+N/A
+| Ratings | Prime Power
+| Standby Power | Rated
+Fuel
+| current | consumption
+| Voltage | (PRP)
+| (ESP) | Amps | @100% load
+| (V) | kWe
+| kVA | kWe
+| kVA | (A)
+L/h
+| 400 | 200 | 250 | 220 | 275 | 396 | 53
+| Ratings | All three phase generator sets are rated at 0.8 power factor.
+All single-phase generator sets are rated at unity or 1.0 power factor.
+| Prime | This rating is applicable for supplying continuous electrical power at variable load.
+| output | There is no limitation to the annual hours of operation and this model can supply
+10% overload power for 1 hour in 12 hours.
+| Standby | This rating is applicable for supplying electrical power (at variable load) in the event of a
+| output | utility power failure. No overload is permitted on these ratings.
+The above ratings are in accordance with ISO8528-1 and ISO3046-1. Standard reference conditions: 25°C, 100m A.S.L.,
+30% relative humidity.
+Page 1
+Engine
+Cummins 6LTAA8.9-G3
+Units
+| General | Frequency
+| Hz | 50
+| performance | Engine speed
+| r/min | 1500
+| Number of cylinders / arrangement | 6 cyl / vertical in-line
+| Displacement | Litres | 8.9 L
+| Aspiration | Turbocharged
+| Combustion system | Direct injection
+| Governor type | Electronic
+| Bore / stroke | mm | 114 x 145
+| Starter Motor / Charge Alternator (V | dc) | 24 V DC
+| Engine power (gross) | kWm | Prime: 250 | Standby: 265
+| Cooling system | Water cooled
+| Rotation | Anti-clockwise viewed on flywheel
+| Fuel | Fuel consumption at 110% Prime Power
+| Litres/hour | 58.3
+| system | Fuel consumption at 100% Prime Power
+| Litres/hour | 53
+| Fuel consumption at 75% Prime Power | Litres/hour | 39.8
+| Fuel consumption at 50% Prime Power | Litres/hour | 26.5
+| Standard fuel tank capacity | Litres | 320
+| Air | Air inlet
+Mounted air filter
+| system | Air filter type
+Dry
+| Fuel and | Electronically governed
+YES
+| fuel system | Rotary type pump
+YES
+| Ecoplus fuel filter | YES
+| Oil | Total oil system capacity
+| Litres | 27.6
+| system | Maximum sump capacity
+| Litres | N/A
+| Wet sump with filler and dipstick | YES
+| Spin-on oil filter | YES
+| Cooling | Total system capacity
+| system | - With radiator
+| Litres | N/A
+| - Without radiator | Litres
+N/A
+| Thermostat operation range | °C | up to 40°C
+| Maximum top tank temperature | °C
+N/A
+| Electric | Electrical system voltage
+| V | 24
+| system | Battery
+Maintenance-free
+| Connecting cables | Included
+| Available | Battery charger
+Included
+| options | Engine water heater
+Included
+| Battery isolator switch | Included
+Alternator
+Stamford UCD1 274K
+Units
+| General | Manufacturer / brand
+Stamford
+| data | Model | UCD1 274K
+| Coupling / number of | bearings
+| Flexible Disc / Single | Bearing
+| Phase / Poles | 3-Phase / 4-Pole
+| Power factor | Cos Φ = 0.8
+| AVR Regulation | Yes
+| Voltage Regulation | ±1 %
+| Insulation class | H
+| Drip proof | IP23
+| Excitation | Shunt
+| Altitude | m | ≤1000
+| Overspeed | min -1 | 2250
+Page 2
+| DSE | Controller Summary
+| Controller model / Deepsea DSE | Optional:
+| Standard: | Optional: | Optional:
+| DSE4520 | DSE6120 | DSE7310/20 | DSE8610/20
+Controller photos
+| Standard supply | ○
+| ● | ○ | ○
+Viewable parameters
+| Phase voltage | × | 3 | 3 | 3
+| Current | Instrumentation
+| ● | ● | ●
+| Frequency | ● | ● | ● | ●
+| Active power | ○
+| ● | ● | ●
+| Reactive power | ○
+| ● | ● | ●
+| Apparent power | ×
+| ● | ● | ●
+| Power factor | ○
+| ● | ● | ●
+| Electric energy metering | ×
+| ● | ● | ●
+Generator protection
+| Abnormal voltage | ● | ● | ● | ●
+| Overcurrent warning | ○
+| ● | ● | ●
+| Overcurrent protection | ● | ● | ● | ●
+| Over frequency protection | ● | ● | ● | ●
+| Short circuit protection | MCCB
+| / | ●
+| MCCB | /
+| ● | MCCB
+| / | ●
+| MCCB | /
+●
+Engine figure
+| Oil pressure | ● | ● | ● | ●
+| Water temperature | ● | ● | ● | ●
+| Fuel meter / fuel sensor | ●/○ | ●/○ | ●/○ | ●/○
+| Speed | ● | ● | ● | ●
+| Battery voltage | ● | ● | ● | ●
+| Elapsed time | ● | ● | ● | ●
+Engine protection
+| Low oil pressure warning | ×
+| ● | ● | ●
+| Low oil pressure protection | ● | ● | ● | ●
+| High temperature warning | ○
+| ● | ● | ●
+| High temperature protection | ● | ● | ● | ●
+| Overspeed warning | ×
+| ● | ● | ●
+| Overspeed protection | ○
+| ● | ● | ●
+| Alternator charger | ● | ● | ● | ●
+Functions
+| Remote start | ● | ● | ● | ●
+| AMF (Auto Main Failure) | ● | ● | ● | ●
+| Programmable input | ● | ● | ● | ●
+| Programmable output | ● | ● | ● | ●
+| Expand module | ×
+| ○ | ○ | ○
+| Communication function | × | × | RS232 / 484 | RS232
+| / | 485
+| Communication port | USB | USB | RS232 / 484 | RS232
+| / | 485
+| CAN | ●
+| ○ | ● | ●
+| Service indicate | ○ | ○
+| ● | ●
+| Fault history | ● | ● | ● | ●
+| Gen-gen synchronising | × | × | ×
+●
+| Gen-mains synchronising | (20)
+| × | × | ×
+●
+| Remark: | ● Standard
+| supply | ○
+| Available | as
+| optional | ×
+| Not | available
+Page 3
+Enclosure / Canopy
+| “Ensure a quieter life with our sound attenuation system.” | Sound-attenuated or open option
+Features
+Extremely rugged and highly corrosion resistant construction
+Unique appearance with high sound absorbing and thermal properties
+8-12 hours built-in fuel tank integrated into the skid-mount base
+Excellent design and craftmanship
+Full weatherproof enclosure, suitable for operations in harsh condictions
+Thermo-acoustic installation which can withstand fire, high temperature and severe conditions
+Residential exhaust muffler manufactured from galvanised steel
+High quality polyester powder paint
+Designed on modular principles with interchangeable components permitting on-site repairs
+Easy commissioning and maintenance
+| Control panel viewing window with lockable access door for quick, safe and easy | monitoring
+Side doors allowing 180°opening for easy accessibility
+Lifting point for easy mobility
+Lube oil drain and radiator drain
+Internally mounted exhaust silencers constructed to withstand rough conditions
+Security and safety
+Earth leakage protection
+Secure and lockable access doors for fuel fill and battery
+Fully guarded cooling fan and battery charging alternator
+| Emergency stop push button mounted on the enclosure exterior for | urgent
+| and | safe
+shutdown
+Efficient management of cooling air to avoid high water temperature
+Transportability
+Top access lifting points for crane lifting
+Fork lift pockets for easy movability
+| Overall | dimensions,
+| weight | and
+noise
+| Frame type | Dimensions
+| Weight | Base tank | @100% load
+Noise level
+| ( L x W x H ) mm | kg
+| Hours | Litres | dB(A) at 7m
+| Canopied | 3550x1320x2010 | 2840 | 6 | 320 | 83
+Open
+Page 4
+Automatic Transfer Switch
+A.T.S - 4 Poles
+We offer as aannooppttiioonnaallaacccceessssoorryy,,nnoottoonnlylyaacchhaannggeeoovveerrswswitictchhbbuuttalaslosoananinitnetgergartaetdedmmaianisns
+detection and switch system for your 2244hhoouurrppoowweerrpprrootteeccttiioonn..TThheessyysstteemmeennaabblelessaauuttoommaatitcic
+ssttaarrtt--uupp aanndd ooppeerraattiioonn ooff tthhee ggeenneerraattiinnggsseettiinntthheeeevveennttooffaammaaininssppoowweerrfafailiulurere, ,oovevrevrovoltlatgaegeor
+olorssloosfsaomf aaimnsaianustoaumtaotmicarteictrraentsrfaenrsofenrcoenitcecoitmceosmbeasckb.ack.
+System advantagges
+Automatically transfer annddrree--ttrraannssffeerrloloaaddffrroommmmaaininppoowweerrtotoggeenn-p-poowweerrwwitihthoouuttooppeerartaotorr
+intervention (both automatic and mannuuaall))
+ATS Controller (AMF function), sseeaammlleessssiinntteeggrraattioionnwwitithhaalllGGFFEEAATTSSss
+Available fromm3322--44000000AA
+Available in standardd, bbyyppassssiissoollaattiioonnaannddsseerrvvicicee--eennttrraanncceeccoonnfifgiguurartaitoionnss
+Configurable in ooppenn,,cclloosseeddaannddpprrooggrraammmmeeddttrraannssititioionnooppeerraattininggmmooddeess
+| DDeessiiggnneedd ttoo iinntteerrffaaccee sseeaammlleessssllyywwiitthhGGFFEEggeenneerraattoorrssaannddsswwititcchhggeeaarr | *image for illustration purposes only, actual product may differ
+DDrriipp pprrooooff IIPP4422 eenncclloossuurree
+EEaassyy iinnssttaallllaattiioonn:: wwaallll--mmoouunntteeddaannddfflloooorrssttaannddiinngg
+Warranty
+OOuurr ddiissttrriibbuuttoorrss,, ddeeaalleerrssoorraauutthhoorriizzeeddrreepprreesseennttaattiviveesshhaavveewwaarrrraanntytypprroovvididininggththeeooppeerartaotorr
+ppeerrffoorrmmss aa ssttaarrtt--uupp wwiitthhiinn66mmoonntthhssoofftthheeddaatteeooffsshhiippmmeennttffrroommtthheeffaaccttoorryy,,wwaarrrraanntytycoverage
+cwoilvlebreaggien wonilltbheegsintaortn-utphedasttear(tr-eugpisdtaetrein(grethgeistsetarirntg-utphedastteartto-uupsdwaittehitno6ums wonitthhisni6s emsosenntthisalisand
+essential and can be enforced). This warranty does not apply to malfunction caused by damages,
+can be enforced). This warranty does not apply to malfunction caused by damages, unreasonable
+unreasonable use, misuse, repair or service by unauthorized persons, or normal wear and tear.
+use, misuse, repair or service by unauthorized persons, or normal wear and tear. Warranty is
+Warranty is supplied strictly in accordance with our terms and conditions of sale and as per the
+supplied strictly in accordance with our terms and conditions of sale and as per the warranty
+warranty manual available on request.
+manual available on request.
+Warranty coverage
+Generators used with commerciaalluuttiilliittyyssoouurrccee::OOnnee((11))yyeeaarroorr11000000hhoouurrss(w(whhicichheevveerrooccucursrs
+ffiirrsstt)) ffrroomm ddaattee ooffsshhiippmmeennttffrroommtthheeffaaccttoorryyoorrrreeggisistteerreeddssttaarrtt-u-uppddaattee..
+Page 5

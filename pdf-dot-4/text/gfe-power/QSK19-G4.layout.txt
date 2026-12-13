@@ -1,0 +1,156 @@
+Specification sheet
+
+QSK19-G4
+
+EPA Tier 2
+
+Description                                                        Features
+
+The QSK19 is an in-line 6 cylinder engine                          High pressure fuel pump, Modular
+with a 19 litre displacement. This Quantum                         Common Rail fuel System (MCRS) and
+series utilizes sophisticated electronics and                      state of the art integrated electronic control
+premium engineering to provide                                     system provide superior performance,
+outstanding performance levels, reliability                        efficiency and diagnostics. The electronic
+and versatility for Standby, Prime and                             fuel pumps deliver up to 1600 bar injection
+Continuous Power applications.                                     pressure and eliminate mechanical linkage
+                                                                   adjustments. The new MCRS utilizes an
+                                 This equipment has been built     electric priming pump which is integrated
+                                 to comply with CE certification   with the off-engine stage-1 fuel filter head
+                                 requirement subject to EU         and is controlled and powered by the engine
+                                 RoHS exclusion per EU             ECM. The stage-2 fuel filters are mounted
+                                 2011/65.                          on-engine.
+                                 This engine has been
+                                 designed in facilities certified  CTT (Cummins Turbo Technologies)
+                                 to ISO9001 and manufactured       HX83 turbo-charging utilizes exhaust
+                                 in facilities certified to        energy with greater efficiency for improved
+                                 ISO9001 or ISO9002.               emissions and fuel consumption.
+
+                                                                   Charge Air Cooling – QSK19 engine
+                                                                   requires the use of an Air-to-Air heat
+                                                                   exchanger or Charge-Air-Cooler (CAC) to
+                                                                   reduce intake manifold temperature and to
+                                                                   meet the lower emissions requirements.
+
+                                                                   Ferrous Cast Ductile Iron (FCD) Pistons -
+                                                                   High strength design delivers superior
+                                                                   durability.
+
+                                                                   G-Drive Integrated Design - Each
+                                                                   component has been specifically developed
+                                                                   and rigorously tested for G-Drive products,
+                                                                   ensuring high performance, durability and
+                                                                   reliability.
+
+                                                                   Service and Support - G-Drive products
+                                                                   are backed by an uncompromising level of
+                                                                   technical support and after sales service,
+                                                                   delivered through a world class service
+                                                                   network.
+
+                                                                   power.cummins.com
+
+©2019 Cummins Inc. | QSK19-G4 (4/19)
+1500 rpm (50 Hz ratings)
+
+Gross engine output                   Net engine output                       Typical generator set output
+
+Standby Prime     Base                Standby Prime  Base      Standby (ESP)             Prime (PRP)         Base (COP)
+
+     kWm/BHP                                kWm/BHP            kWe       kVA          kWe           kVA      kWe   kVA
+
+634/850 574/770 500/670               609/817 555/744 481/645  572       715          520           650      451   564
+
+1800 rpm (60 Hz ratings)
+
+Gross engine output                   Net engine output                       Typical generator set output
+
+Standby Prime     Base                Standby Prime  Base      Standby (ESP)             Prime (PRP)         Base (COP)
+
+     kWm/BHP                                kWm/BHP            kWe       kVA          kWe           kVA      kWe   kVA
+
+634/850 559/750 459/615               593/795 526/705 425/570  550       688          500           625      400   500
+
+General engine data                                      4 cycle, turbocharged
+                                                         159 mm (6.25 in.)
+Type                                                     159 mm (6.25 in.)
+Bore mm                                                  19
+Stroke mm                                                Cast iron, 6 cylinder
+Displacement litre                                       35 amps
+Cylinder block                                           24 volt, negative ground
+Battery charging alternator                              Cummins direct injection MCRS
+Starting voltage                                         Spin-on fuel filters with water separator
+Fuel system                                              Spin-on full flow filter
+Fuel filter                                              84
+Lube oil filter type(s)                                  SAE 0
+Lube oil capacity (l)
+Flywheel dimensions
+
+ Coolpac performance data                                Air-air charge cooled
+                                                         50% ethylene glycol; 50% water
+  Cooling system design
+  Coolant ratio                                          Engine Only- not applicable
+  Coolant capacity (l)
+  Limiting ambient temp.** (°C)                          Dry replaceable element with restriction indicator
+  Fan power (kWm)
+  Cooling system air flow (m3/s)**
+  Air cleaner type
+
+** @ 13 mm H20
+
+Fuel consumption 1500 (50 Hz)                                  Fuel consumption 1800 (60 Hz)
+
+%            kWm     BHP              L/ph  g/kWh                   %         kWm                   BHP      L/ph  g/kWh
+
+Standby Power        850              161    42.6              Standby Power                        850      165    43.5
+
+100          634     770              147    38.8                   100       634                   750      143    37.8
+                     578              111    29.3                                                   563      109    28.7
+Prime Power          385               78    20.6              Prime Power                          375       77    20.3
+                     193               40    10.6                                                   188       43    11.3
+100          574                                                    100       559
+                     670              128    33.9                                                   615      118    31.2
+75           431                                                    75        420
+
+50           287                                                    50        280
+
+25           144                                                    25        140
+
+Continuous Power                                               Continuous Power
+
+100          500                                                    100       459
+
+                                                                                                             power.cummins.com
+
+©2019 Cummins Inc. | QSK19-G4 (4/19)
+Weights and dimensions (engine only)
+
+Length  Width                Height   Weight (dry)
+                                      kg
+mm      mm                   mm
+                                      1900
+1695    985                  1723
+
+Ratings definitions          Limited-Time Running         Prime Power (PRP):           Base Load (Continuous)
+                             Power (LTP):                                              Power (COP):
+Emergency Standby                                         Applicable for supplying
+Power (ESP):                 Applicable for supplying     power to varying electrical  Applicable for supplying
+                             power to a constant          load for unlimited hours.    power continuously to a
+Applicable for supplying     electrical load for limited  Prime Power (PRP) is in      constant electrical load for
+power to varying electrical  hours. Limited-Time          accordance with ISO 8528.    unlimited hours. Continuous
+load for the duration of     Running Power (LTP) is in    Ten percent overload         Power (COP) in accordance
+power interruption of a      accordance with ISO 8528.    capability is available in   with ISO 8528, ISO 3046,
+reliable utility source.                                  accordance with ISO 3046,    AS 2789, DIN6271 and
+Emergency Standby Power                                   AS 2789, DIN 6271 and        BS 5514.
+(ESP) is in accordance with                               BS 5514.
+ISO 8528. Fuel Stop power
+in accordance with
+ISO 3046, AS 2789,
+DIN 6271 and BS 5514.
+
+For more information contact your local Cummins distributor
+or visit power.cummins.com
+
+©2019 Cummins Inc. All rights reserved. Cummins is a registered trademark of Cummins Inc. PowerCommand, AmpSentry, InPower and “Our energy working for you.” are trademarks of
+Cummins Inc. Other company, product, or service names may be trademarks or service marks of others. Specifications are subject to change without notice.
+QSK19-G4 (4/19)
+

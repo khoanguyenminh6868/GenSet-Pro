@@ -1,0 +1,258 @@
+CHONGQING CUMMINS ENGINE COMPANY LTD.
+ENGINE PERFORMANCE CURVE
+| CONFIGURATION | ENGINE MODEL: | KTA38-G2 | CURVE NUMBER: FR-6082 | CPL No.⩤ 0851
+| D233020DX02 | DATE⩤ 2013/9/23
+| Displacement⩤ | 38L | (2300)
+| Aspiration: | Turbocharged , Aftercooled
+RATING
+| BoreXStroke⩤ | 159X159mm | (6.25X6.25 in.)
+| Fuel System: | Cummins PT | 896 | kW(1200 BHP)@1800r/min
+| Compress Ratio: 14.5:1 | No. of Cylinder˖ V-12 | 731 kW(980 BHP)@1500r/min
+All data is based on the engine operating with fuel system, water pump, and 20 in. H2O(4.98kPa) inlet air restriction with 5.8
+in.(147mm) inner diameter, and with 2 in. Hg(7kPa) exhaust restriction with 8 in.(203mm) inner diameter; not included are alternator,
+fan, optional equipment and driven components. Coolant flows and heat rejection data based on coolant as 50% ethylene glycol/50%
+water. All data is subject to change without notice.
+GROSS ENGINE POWER OUTPUT
+| SPEED | STANDBY POWER
+| PRIME POWER | CONTINUOUS POWER
+| rpm | BHP
+| kW | BHP
+| kW | BHP
+kW
+| 1800 | 1200 | 896 | 1085 | 810 | 900 | 672
+| 1500 | 980 | 731 | 890 | 664 | 810 | 604
+| FUEL | CONSUMPTION
+| 250 | OUTPUT POWER
+| CONSUMPTION | BFSC
+| % | BHP
+| kW | Lb/h
+| Kg/h | g/kW.h Lb/BHP.h
+| Fuel Consumption Kg/H200 | 1800RPM
+STNADBY
+| 150 | 100 | 1200 | 896 | 422 | 191 | 213 | 0.351
+PRIME
+| 100 | 1085 | 810 | 382 | 173 | 214 | 0.352
+| 100 | 75 | 814 | 608 | 294 | 133 | 219 | 0.361
+| 50 | 611 | 456 | 208 | 94 | 207 | 0.340
+| 50 | 25 | 458 | 342 | 126 | 57 | 167 | 0.274
+0
+| 0 | 200 | 400 | 600 | 800 | 1000
+GROSS ENGINE OUTPUT kW
+1500RPM
+180
+| 160 | STANDBY
+| Fuel Consumption Kg/H | 140 | 100 | 980 | 731 | 345 | 156 | 214 | 0.352
+PRIME
+| 120 | 100 | 890 | 664 | 313 | 142 | 214 | 0.352
+| 100 | 75 | 668 | 498 | 240 | 109 | 218 | 0.359
+| 80 | 50 | 501 | 374 | 169 | 77 | 205 | 0.337
+| 25 | 376 | 281 | 99 | 45 | 160 | 0.264
+60
+40
+20
+0
+| 0 | 200 | 400 | 600 | 800
+Gross engine power outpu kW
+Curves shown above represent gross engine performance capabilites obtained and corrected in accordance with SAE J1995
+conditions of 29.61 in. Hg(100kPa) barometric pressure [300ft.(91m) altitude] 77deg F (25 deg C) inlet temperature, and 0.30 in.
+Hg(1kPa) water vapor pressure with No.2 diesel fuel.
+| TECHNICAL DATA DEPT. | CERTIFIED WITHIN 5%
+CHIEF ENGINEER
+Cumminis Confidential
+POWER RATING APPLICATION GUIDELINES
+FOR
+GENERATOR DRIVE ENGINES
+These guidelines have been foumulated to ensure proper application of generator drive engines in A.C.
+generator set installations. Generator drive engines are not designed for and shall not be used in variable speed
+D.C. generator set appliacations.
+| STANDBY POWER RATING is appliable | PRIME POWER RATING is applicable for
+| for supplying emergency power for the | supplying electric power in lieu of
+| duration of the utility power outage. No | commercially purchased power. Prime
+| overload capability is available for this | Power applications must be in the form of
+| rating. Under no condition is an engine | one of the following two categories:
+allowed to operate in parallel with the
+| public utility at the standby Power | UNLIMITED TIME RUNNING PRIME POWER
+| rating. | Prime Power is available for an unli-
+| This rating should | mited number of hours per year in a
+| be applied where | variable load application. Variable load
+| reliable utility power | shouled not exceed a 70% average of
+| is available. A | period of 250 hours.
+standby rated
+| engine should be | The total operating time at 100% Prime
+| sized for a maximum | Power shall not exceed 500 hours per
+| of an 80% average | year.
+load factor and 200
+| hours of operation | A 10% overload capablility is available
+| per year. This | for aperiod of 1 hour within a 12 hour
+| includes less than | period of operation. Total operating
+| 25 hours per year at | time at the 10% overload power shall
+| the Standby Power | not exceed 25 hours per year.
+rating. Standby
+ratings should never
+be applied except in
+true emergency
+| power outages. | LIMITED TIME RUNNING PRIME POWER
+Negotiated power
+| outages contracted | Prime Power is available for a limited
+| with a utility | number of hours in a non-variable
+| company are not | load application. It is intended for use
+| considered an | in situations where power outages are
+| emergency. | contracted, such as in utility power
+curtailment. Engines may be operated
+| CONTINUOUS POWER RATING | in parallel to the public utility up to 750
+| Applicable for supplying utility | hours per year at power levels never to
+| power at a constant 100% load for | exceed the Prime Power rating. The
+| an unlimited number of hours per | customer should be aware, however,
+| year. No overload capability is | theat the life of any engine will be
+| available for this rating. | reduced by this constant high load
+operation. Any operation exceeding
+750 hours per year at Prime Power
+rating should use the Continuous
+Power rating.
+Reference Standards:
+BS-5514 and DIN-6271 standards are based on ISO-3046.
+Operation At Elevated Temperatrue And Altitude:
+The engine may be operated at:
+1800RPM up to 5,000 ft.(1,500m) and 104°F (40ć) without power deration.
+1500RPM up to 5,000 ft.1,500m) and 104°F (40ć) without power deration.
+For sustained operation above these conditions, derate by 4% per 1,000ft. (300m),
+and 1% per 10°F (2% per 11ć).
+|  | 3DJHRI
+&+21*4,1*&800,16(1*,1(&203$1</7'
+(1*,1('$7$6+((7
+| ENGINE | KTA38-G2
+| MODEL(S): | REFERENCE INFORMATION:
+| STAND_BY: | 1200 BH | @1800r/min
+| 896 kW | CONFIGURATION……………………………………D233020DX02
+| PRIME: | 1085 BH | @1800r/min | CPL NUMBER ………………………………………0851
+| 810 kW | PERFORMANCE CURVE NUMBER………………FR-6082
+GENERALENGINE DATA
+Type…………………………………………………………………………………………………4 Cycle , 60° Vee , 12 Cylind
+Aspiration……………………………………………………………………………………………Turbocharged , Aftercooled
+| Bore—in.(mm)×stroke—in.(mm)…………………………………………………………………6.25×6.25 | (159×159)
+| Displacement—in3(L)………………………………………………………………………………2300 | (38)
+Compression Ratio…………………………………………………………………………………14.5:1
+Dry Weight
+| Fan Hub to Flywheel Engine —lb(kg)…………………………………………………………8200 | (3719)
+| Radiator Cooled Engine —lb(kg)………………………………………………………………9625 | (4366)
+Wet Weight
+| Fan Hub to Flywheel Engine —lb(kg)…………………………………………………………8700 | (3946)
+| Radiator Cooled Engine —lb(kg)………………………………………………………………11030 | (5003)
+| Moment of Inertia of Rotating Components (Excluding Flywheel) —lbm.ft2(kg•m2)…………94 | (3.96)
+| ·With FW 6001 Flywheel | —kg•m2(lbm.ft2)………………………………………………10.45 | (248.0)
+| ·With FW 6011 Flywheel | —kg•m2(lbm.ft2)………………………………………………20.78 | (493.0)
+| C.G. Distance From Front Face of Block—in(mm)…………………………………………… 31.5 | (801)
+| C.G. Distance Above Crank Centerline—in(mm)………………………………………………11 | (279)
+| Maximum Allowable Bending Moment at Rear Face of Block —N•m(lb.ft)…………………2000 | (907)
+Firing Order…………………………………………………………………………………………1R-6L-5R-2L-3R-4L-6R-1L-
+2R-5L-4R-3L
+ENGINE MOUNTING
+Moment of Inertia About Roll Axis —lb.ft2(kg•m2)………………………………………………
+EXHAUST SYSTEM
+| Maximum Allowable Back Pressure (1500/1800 rpm) —in.Hg(kPa)…………………………2.3/3 | (7.8/10.2)
+| Maximum Allowable Back Pressure —in.Hg(kPa)………………………………………………3 | (10)
+| Exhaust Pipe Size Normally Acceptable —in(mm)……………………………………………6 | (152)
+AIR INDUCTION SYSTEM
+Maximum Allowable Intake Air Restriction With Heavy Duty Air Cleaner
+| Clean Element —in.H2O(kPa)…………………………………………………………………15 | (3.73)
+| Clean Element —in.H2O(kPa)…………………………………………………………………15 | (3.73)
+| ,QWDNH$LU$ODUP7HPSHUDWXUHUSP—ഒr)ಹಹಹಹಹಹಹಹಹಹಹ…………82 | (180)
+COOLING SYSTEM
+Coolant Capacity
+| With heat exchanger HX 4073 ( With out explantion tank) —U.S.Gal(L)…………………18 | (66)
+| With explantion tank & LTA—U.S.Gal(L)……………………………………………………30 | (112)
+| Maximum Coolant Friction Heat External to Engine @1500 rpm —PSI(kPa)………………7 | (48.3)
+| @1500 rpm —PSI(kPa)………10 | (68.9)
+| Minimum Raw Water Flow @ 90°F(32ć) to Heat Exchanger With HX 4073—GPM(L/min54 | (204.4)
+&+21*4,1*&800,16(1*,1(&203$1</7'
+&+21*4,1*&+,1$
+$OO'DWDLV6XEMHFWWR&KDQJH:LWKRXW1RWLFHFRQVXOWWKHIROORZLQJ&XPPLQVLQWUDQHWVLWHIRUPRVWUHFHQWGDWD
+KWWSZZZFFHFHDVLDFXPPLQVFRP3XEOLVKGHVLJQ
+|  | 3DJHRI
+&+21*4,1*&800,16(1*,1(&203$1</7'
+(1*,1('$7$6+((7
+| Maximum Raw Water Inlet Pressure @ Heat Exchanger HX 4073—PSI(kPa)…………… 50 | (344.7)
+| Maximum Raw Water Inlet Pressure @ Heat Exchanger HX 6076 —PSI(kPa)……………50 | (344.7)
+| Maximum Allowable Top Tank Temperature (Stand_by/Prime) —°F(ć)……………………220/212 | (104/100)
+| Standard Thermostat (modulating) Range— °F(ć)……………………………………………180-200 | (82-93)
+| Maximum Allowable Coolant Temperature —°F(ć)……………………………………………205 | (96.1)
+| Minimum Coolant Makeup Capacity —U.S.Gal(L)………………………………………………6.3 | (23.8)
+| Maximum Raw water Inlet Friction —PSI(kPa)…………………………………………………10 | (254.0)
+| Minimum Allowable Fill Rate —U.S.GPM(L/min)………………………………………………5 | (18.9)
+Maximum Allowable Initial Fill Time —min………………………………………………………5
+Minimum Allowable Coolant Expansion Space —% of System Capacity……………………5
+| Maximum Allowable Inlet Coolant Temperature at Limited situation (Stand_by/Prime) —° | (71/66)
+LUBRICATION SYSTEM
+Oil Pressure
+| @ Idle —PSI(kPa)………………………………………………………………………………20 | (138)
+| @ Rated Speed —PSI(kPa)………………………………………………………………… 45-65 | (310-448)
+| Oil Flow at Rated Speed —U.S.GPM(L/min)……………………………………………………124 | (469.4)
+| Maximum Allowable Oil Temperature —°F(ć)…………………………………………………250 | (121.0)
+By-Pass Filter Capacity
+| Spin-on Cartridge Type —U.S.Gal(L)…………………………………………………………2 X 0.7 | (2 X 2.6)
+| Replaceable Element Type —U.S.Gal(L) ……………………………………………………2 X 2.9 | (2 X 11.0)
+Oil Pan Capacity (Option OP6024)
+| High —U.S.Gal(L)………………………………………………………………………………40.0 | (151.4)
+| Total System Capacity (Excluding By-Pass Filter) —U.S.Gal(L)………………………………45.0 | (170.3)
+| Total System Capacity (Excluding By-Pass Filter) —U.S.Gal(L)………………………………35.7 | (135.1)
+Angularty of Standard Oil Pan ( Option OP6
+Front Down………………………………………………………………………………………30°
+FUEL SYSTEM
+| Fuel Injection System………………………………………………………………………………Cummins | PT
+Maximum Fuel Consumption at Maximum Rated Output and Speed —lb/h(kg/h)…………
+Maximum allowable Restriction to PT Fuel Pump
+| With Clean Fuel Filter —in.Hg(kPa)…………………………………………………………4 | (13.55)
+| With Dirty Fuel Filter —in.Hg(kPa)……………………………………………………………10 | (33.86)
+Maximum Fuel Supply at Rated Power and Speed —lb/h(kg/h)………………………………
+Maximum Allowable Injector Return Line Restriction
+| With Check Valves —in.Hg(kPa)………………………………………………………………7 | (22)
+| Less Check Valves —in.Hg(kPa)…………………………………………………………… 3 | (8)
+| Minimum Allowable Fuel Tank Vent Capability —ft3/h˄L/h˅……………………………… 15 | (425)
+(With 2.5 in. Hg (63 mm Hg) or Less Back Pressure)
+| Starter (Heavy, Anode)üVolt…………………………………………………………………… | 24
+| Battary Recharge System,Negative ground—A………………………………………………… | 35
+| Maximum Allowable Resistance of Starting Circuit—ȍ……………………………………… | 0.002
+Minimum Recommended Battary Capacity
+| ·Cold Soak at 50°F(10ć) or Above—0°F CCA……………………………………………… | 1200
+| ·Cold Soak at 32~50°F(0~10ć) or Above—0°F CCA……………………………………… | 1280
+| ·Cold Soak at 0~32°F(-18~0ć) or Above—0°F CCA……………………………………… | 1800
+&+21*4,1*&800,16(1*,1(&203$1</7'
+&+21*4,1*&+,1$
+$OO'DWDLV6XEMHFWWR&KDQJH:LWKRXW1RWLFHFRQVXOWWKHIROORZLQJ&XPPLQVLQWUDQHWVLWHIRUPRVWUHFHQWGDWD
+KWWSZZZFFHFHDVLDFXPPLQVFRP3XEOLVKGHVLJQ
+|  | 3DJHRI
+&+21*4,1*&800,16(1*,1(&203$1</7'
+(1*,1('$7$6+((7
+PERFORMANCE DATA
+All data is based on the engine operating with fuel system, water pump, lubricating oil pump, air cleaner, and
+muffler, not included are altemator, compressor, fan, optional equipment and driven components. Data repressents
+gross engine performance capabilities obtained and corrected in accordance with SAE J1349 conditions fo 29.61 in
+Hg(100 kPa) barometric pressure[300ft. (90 m) altitude], 77°F (25ć) inlet air temperature, and 0.30 in. Hg (1kPa)
+water vapor pressure with No. 2 diesel fuel or a fuel corresponding to ASTM D2. All data is subject to change without
+notice
+| 67$1'B%< | 35,0(
+| +] | +]
+| +] | +]
+| Engine Speed r/min…………………………………………… | 1800 | 1500 | 1800 | 1500
+| Idle Speed r/min……………………………………………… | 725-775 | 725-775 | 725-775 | 725-775
+| Gross Power Output BHP(kW)……………………………… 1200(896) | 980(731) | 1085(810) | 890(664)
+| Brake Mean Effective Pressure PSI(kPa)…………………… 228(1574) | 224(1541) | 206(1423) | 203(1400)
+| Piston Speed ft/min(m/s)……………………………………… 1870(9.5) | 1555(7.9) | 1870(9.5) | 1555(7.9)
+| Friction Horsepower BHP(kW)……………………………… | 170(127) | 115(86) | 170(127) | 115(86)
+| Intake Air FlowCFM( L/s)………………………………………2900(1369) | 1950(920) | 2650(1251) | 1800(850)
+| Exhaust Gas Flow CFM( L/s)………………………………… 7795(3679) | 5580(2634) | 6970(3290) | 5080(2398)
+| Exhaust Gas Temperature °F(ć)…………………………… 935(502) | 1025(552) | 905(485) | 1005(541)
+| Heat Rejection to Ambient BTU/min(kW)…………………… 7720(136) | 6300(111) | 7015(0) | 5745(101)
+| Heat Rejection to Coolant BTU/min(kW)…………………… 31200(549) | 25480(448) | 28210(496) | 23140(407)
+| Engine Water Flow L/s(U.S.GPM) @ 4psi………………… | 390(24.6) | 310(19.6) | 390(24.6) | 310(19.6)
+| Chanvge | Log
+| Date | Author
+Change Description
+| 2013/6/25 | Jiang Li
+Released
+| 2013/9/23 | Jiang Li
+Added Continuous Rating
+&+21*4,1*&800,16(1*,1(&203$1</7'
+&+21*4,1*&+,1$
+$OO'DWDLV6XEMHFWWR&KDQJH:LWKRXW1RWLFHFRQVXOWWKHIROORZLQJ&XPPLQVLQWUDQHWVLWHIRUPRVWUHFHQWGDWD
+KWWSZZZFFHFHDVLDFXPPLQVFRP3XEOLVKGHVLJQ

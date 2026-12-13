@@ -1,0 +1,297 @@
+                              Model :           4M10G88/5                             Date :                                                                              23/08/22
+                                                                                      Page :                                                                                   1 / 4
+                               PowerKit Engine Datasheet
+
+Ratings
+
+                       Gross Engine Output                                  Net Engine Output *
+
+RPM                 PRP                    ESP                              PRP               ESP
+
+              kWm         BHP  kWm              BHP                    kWm       BHP  kWm                                                                                 BHP
+
+1500            72        97           80       107                    69        93   77                                                                                  104
+
+1 kWm = 1,34102 BHP
+* When the engine is used with a cooling system using an electrically driven fan, net engine output data may change and quoted figures should be used for reference only
+
+Basic data
+
+Engine model                  ............................................................................................ 4M10G88/5
+
+N° of Cylinders / Valves      ........................................................................................................ 4 / 8
+
+Cylinders arrangement         ..................................................................................................... In line
+
+Bore x Stroke (mm)            ............................................................................................... 105 × 118
+
+Displacement (L)              ...................................................................................................... 4.087
+
+Thermodynamic Cycle           ....................................................................................... Diesel 4 stroke
+
+Mean Piston Speed (m/s) .......................................................................................................... 5.9                                                DPK-TDS-EN-4M10-0001-22-08-23 Moteurs Baudouin reserve the right to modify these specifications, without notice. Document not contractual.
+
+BMEP @ ESP (Bar)              ........................................................................................................ 15.7
+
+Cooling System                .............................................................. Liquid (water + 50% antifreeze)
+
+Injection System              ......................................................................................................Direct
+
+Fuel System                   ...................................................................................Mechanical Pump
+
+Aspiration                    ......................................................................................... Turbocharged
+
+Compression ratio             ................................................................................................... 17.5 : 1
+
+Flywheel housing              .....................................................................................................SAE 3
+
+Flywheel                      ....................................................................................................... 11.5"
+
+N° of teeth on flywheel ring gear ..................................................................................................... 128
+
+Inertia of flywheel (kg•m²) ...................................................................................................... 0.391
+
+Inertia of crankshaft (kg•m²) ...................................................................................................... 0.111
+
+Emission standard             ......................................................................................................... N/A
+
+Overall Dimensions with radiator (Length x Width x Height) (mm) ................................. 1258×708×885
+
+Engine dry weight without radiator and without radiator pipes (kg) .................................................. 400
+
+Engine dry weight with radiator and radiator pipes (kg) ................................................................... 453
+
+Engine wet weight with radiator (includes oil, coolant) (kg) ............................................................. 483
+
+                                                                                              Baudouin.com
+
+Technoparc du Brégadan - 13260 Cassis / France – Tel. +33 488 688 500
+                         Model :  4M10G88/5                            Date :  23/08/22
+                                                                       Page :       2 / 4
+                         PowerKit Engine Datasheet
+
+Air intake system
+
+Air intake temperature rise (°C) ........................................................................................................ ≤ 5
+
+Air intake restriction clean filter (mBar) ........................................................................................... ≤ 30
+
+Air intake restriction dirty filter (mBar) ............................................................................................ ≤ 60
+
+Recommended air flow @ PRP (m³/min) ....................................................................................... 4.46
+
+Recommended air flow @ ESP (m³/min) ........................................................................................ 4.77
+
+Min. diameter of intake pipe (mm) ..................................................................................................... 60
+
+Aftercooling system
+
+Aftercooler system type  ......................................................................................................... N/A
+
+Max. intake temperature @ 25°C ambient temperature (°C) ........................................................... N/A
+
+Max. difference between intake temperature and ambient temperature (°C) ................................... N/A
+
+Max. intake pressure drop of aftercooler (mBar) .............................................................................. N/A
+
+Lubrication system
+
+Oil capacity Low / High (L) .................................................................................................... 12 / 14
+
+Oil pressure in normal condition idle speed (Bar) ............................................................................. ≥ 1
+
+Oil pressure in normal condition at 1500 Rpm @ PRP (Bar) ..........................................................3 - 5                       DPK-TDS-EN-4M10-0001-22-08-23 Moteurs Baudouin reserve the right to modify these specifications, without notice. Document not contractual.
+
+Lowest oil pressure alarm (shutdown) (Bar) ........................................................................................1
+
+Max. oil temperature (°C) ......................................................................................................... 110
+
+Oil flow at 1500 Rpm (L/min) ........................................................................................................... 44
+
+Oil fuel consumption ratio based on engine fuel consumption data ............................................≤ 0.1%
+
+Total system capacity (including filters) (L) ........................................................................................ 13
+
+Heat balance test data (with ambient temperature 32 °C)
+
+Total heat dissipation @ ESP (kJ/s) ............................................................................................. 127.3
+
+- Heat Rejection to Jacket Water @ ESP (kJ/s) ......................................................................... 51.4
+
+- Heat Rejection to AfterCooler @ ESP (kJ/s) ............................................................................. N/A
+
+- Radiated Heat to Ambient @ ESP (kJ/s) ................................................................................. 10.8
+
+- Heat Rejected to Exhaust @ ESP (kJ/s) ................................................................................. 65.1
+
+Exhaust system
+
+Max. exhaust back pressure (mBar) ................................................................................................. 50
+
+Max. exhaust temperature before turbocharger (°C) ....................................................................... 700
+
+Max. exhaust temperature after turbocharger (°C) .......................................................................... 570
+
+Exhaust flow @ PRP (m³/min) ...................................................................................................... 15.74
+
+Exhaust flow @ ESP (m³/min) ...................................................................................................... 17.25
+
+Min. diameter of exhaust pipe (mm) .................................................................................................. 70
+
+Max. bending moment of exhaust gas exit flange (Nm) ..................................................................... 10
+
+                                                                               Baudouin.com
+
+Technoparc du Brégadan - 13260 Cassis / France – Tel. +33 488 688 500
+                         Model :       4M10G88/5                       Date : 23/08/22
+
+                         PowerKit Engine Datasheet                     Page :  3 / 4
+
+Cooling system with standard radiator
+
+System designed for ambient temperature up to (°C) ¹ ...................................................................... 50
+
+Radiator type            ............................................................................................. Mechanical
+
+Fan type                 .................................................................................. Belt driven pusher
+
+Min. inside diameter of coolant outlet pipe (mm) ............................................................................... 36
+
+Coolant capacity of radiator and pipes (L) ........................................................................................ 8.5
+
+Coolant alarm (shutdown) temperature (°C) .................................................................................... 105
+
+Thermostat opening temperature / full open temperature (°C) ................................................... 76 / 89
+
+Max. additional restriction for external cooling circuit (Bar) ............................................................. 0,27
+
+Coolant capacity of the engine (L) .................................................................................................... 9.4
+
+Cooling fan airflow (m³/min) ......................................................................................................... 146
+
+Fan absorbed power (kW) .......................................................................................................... 1,5
+
+Additional restriction (for reference) - Duct allowance (Pa) ................................................................ 50
+
+Fuel system
+
+Governor                 ............................................................................................... Electronic
+
+Governor steady state speed stability at constant load (ISO 8528-5 Class G3) 2 ..................≤ +/- 0.5 %
+
+Max. restriction at fuel inlet (Bar) .................................................................................................... 0.09
+
+Max. pressure at fuel inlet (Bar) ..................................................................................................... 0.12    DPK-TDS-EN-4M10-0001-22-08-23 Moteurs Baudouin reserve the right to modify these specifications, without notice. Document not contractual.
+
+Max. fuel return restriction (Bar) ..................................................................................................... 0.12
+
+Max. fuel inlet temperature (°C) ........................................................................................................ 50
+
+Fuel supply flow (L/hr)  ........................................................................................................... 84
+
+Min. internal diameter of inlet pipe (mm) ........................................................................................... 12
+
+Min. internal diameter of return pipe (mm) ........................................................................................ 12
+
+Electrical system
+
+Electrical system voltage (negative to ground) (Vdc) ......................................................................... 12
+
+Starter power (kW)       .......................................................................................................... 3.8
+
+Battery charger current (A) ........................................................................................................... 80
+
+Battery charger absorbed power (kW) ............................................................................................ 1,12
+
+Max. electric resistance of starting circuit (Ω) ............................................................................... 0.004
+
+Min. sectional area of wire (mm²) ...................................................................................................... 50
+
+Min. cold start temperature without auxiliary starting device (°C) 3 ...................................................- 15
+
+Min. cold start temperature with auxiliary starting device (°C) 3 .........................................................-25
+
+¹ The indicated value is based on the AOT value of 50°C for an engine tested at 100% of the ESP Power, reflecting
+    temperature in an open condition, without an enclosure or container, without any airflow obstruction in the front of the
+    radiator, without air recirculation, with free exhaust gas exit and with the engine thermostatic valve in its full open condition,
+    without a closing plate present. The reference air restriction is equal to 50Pa. For the equivalent ATB (Air-to-Boil)
+    performance in a customer or project basis, please consult Baudouin Application Engineering.
+
+² This refers only to the frequency response of the engine and should not be confused with the performance class of the
+    Generator Set, which is subject to additional contributing factors such as alternator selection and control settings.
+
+³ Engines used in emergency standby application or applications that require immediate start under load, they must be
+    equipped with coolant heaters. Baudouin recommend heaters installation to be executed by providing constant coolant
+    circulation across all the engine components. Two heaters are required for V-type engines, one per each side.
+
+                                                                               Baudouin.com
+
+Technoparc du Brégadan - 13260 Cassis / France – Tel. +33 488 688 500
+                     Model :                         4M10G88/5              Date : 23/08/22
+
+                     PowerKit Engine Datasheet                              Page :  4 / 4
+
+Noise
+
+Diesel engine noise (Acoustic power level) (dB(A)) ...................................................................... 105,6
+
+Noise - upper side (dB(A)) ........................................................................................................ 88,7
+
+Noise - right side (view from flywheel) (dB(A)) ............................................................................... 91,3
+
+Noise - left side (view from flywheel) (dB(A)) .................................................................................. 92,5
+
+Noise – front (radiator) side (dB(A)) ............................................................................................... 92,3
+
+Noise – rear (flywheel) side (dB(A)) ............................................................................................... 91,7
+
+Notes :
+  a) Noise test made at 100% of the ESP power, at 1 mt. distance, on engine without radiator, without cooling fan and without silencer.
+  b) Noise test refers to GB/T 1859 norm : “Reciprocating internal combustion engines. Measurement of emitted airborne noise.
+         Engineering method and survey method”.
+
+                                                     Fuel consumption
+
+Rating               gr/kWh                                            L/hr
+
+100% ESP             218.9                                             21,3
+
+100% PRP             212.8                                             18,8
+
+75% PRP              208.7                                             13,5
+
+50% PRP              210.6                                             9,1
+
+25% PRP              243.1                                             5,24
+
+                              Fuel consumption tolerance 3 %
+
+Ratings definitions                                                                                                                         DPK-TDS-EN-4M10-0001-22-08-23 Moteurs Baudouin reserve the right to modify these specifications, without notice. Document not contractual.
+
+Emergency Standby Power (ESP)                        Prime Power (PRP)
+
+Emergency Standby Power is the maximum               Prime Power is the maximum power
+power available for a varying load for the duration  available for unlimited hours of usage in a
+of a main power network failure. The average         variable load application. The average load
+load factor over 24 hours of operation should not    factor should not exceed 70% of the engine’s
+exceed 70% of the engine’s ESP power rating.         PRP power rating during any 24 hour period.
+Typical operational hours of the engine is 200       An overload capability of 10% is available,
+hours per year, with a maximum usage of 500          however, this is limited to 1 hour within every
+hours per year. This includes an annual              12 hour period.
+maximum of 25 hours per year at the ESP power
+rating. No overload capability is allowed. The
+engine is not to be used for sustained utility
+paralleling applications.
+
+1) All ratings are based on operating conditions under ISO 8528-1, ISO 3046, DIN6271. Performance tolerance of ±5%.
+2) Test conditions : 100 kPa, 25°C air inlet temperature, relative humidity of 30%, with fuel density 0.84 kg/L. Derating may be required
+
+       for conditions outside these; please contact the factory for details.
+3) Power output curves are based on the engine operating with fuel system, water pump and lubricating oil pump; not included are
+
+       battery charging alternator, fan and optional equipment.
+
+                                                                                    Baudouin.com
+
+Technoparc du Brégadan - 13260 Cassis / France – Tel. +33 488 688 500
+

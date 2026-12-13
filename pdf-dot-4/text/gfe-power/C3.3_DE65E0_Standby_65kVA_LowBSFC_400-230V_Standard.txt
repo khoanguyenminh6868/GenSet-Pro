@@ -1,0 +1,208 @@
+| DIESEL GENERATOR | SET
+DE65E0
+Image shown may not reflect actual package
+Output Ratings
+| Generator Set Model - | 3
+| Phase | Prime*
+Standby*
+| 400/230 V, 50 Hz | 60.0 kVA | 65.0 kVA
+| 48.0 kW | 52.0 kW
+| 480/277 V, 60 Hz | 68.8 kVA | 75.0 kVA
+| 55.0 kW | 60.0 kW
+* Refer to ratings definitions on page 4.
+Ratings at 0.8 power factor.
+Technical Data
+| Engine Make & Model: | %CVs%
+| Generator Model: | R1953L4
+| Control Panel: | EMCP 4.1
+| Base Frame Type: | Heavy Duty
+Fabricated Steel
+| Circuit Breaker Type: | 3 Pole MCB | / 3 Pole MCCB
+| Frequency: | 50 Hz | 60 Hz
+| Engine Speed: RPM | 1500 | 1800
+| Fuel Tank Capacity: litres (US gal) | 219 (57.9)
+| Fuel Consumption, Prime: l/hr (US gal/hr) | 13.7 (3.6) | 16.3 (4.3)
+| Fuel Consumption, Standby : l/hr (US gal/hr) | 15.0 (4.0) | 18.0 (4.8)
+.'*'
+DIESEL GENERATOR SET
+Engine Technical Data
+| Physical Data | Lubrication System
+| Manufacturer: | Caterpillar
+| Oil Filter Type: | Spin-On, Full Flow
+| Model: | C3.3
+| Total Oil Capacity | l
+| (US | gal): | 8.3 (2.2)
+| No. of Cylinders/Alignment: | 3 / In Line
+| Oil Pan l (US gal): | 7.8 (2.1)
+| Cycle: | 4 Stroke
+| Oil Type: | API CG4 / CH4 15W-40
+| Induction: | Turbocharged
+| Cooling Method: | Water
+| Cooling Method: | Water
+| Performance | 50 Hz | 60 Hz
+| Governing Type: | Mechanical
+| Governing Class: | ISO8528G2
+| Engine Speed: RPM | 1500 | 1800
+| Compression Ratio: | Gross Engine Power: kW (hp)
+| 17.25:1 | -Standby:
+| Displacement: l (cu.in) | 3.3 (201.4) | 60.5 (81.0) | 69.6 (93.0)
+| -Prime: | 55.0 (74.0) | 63.3 (85.0)
+| Bore/Stroke: mm (in) | 105.0 (4.1)/127.0 | (5.0)
+BMEP: kPa (psi)
+| Moment of Inertia: kg m² (lb. | in²) | 1.14 (3896)
+| -Standby: | 1467.0 (212.8) | 1407.0 (204.0)
+| Engine Electrical System: | -Prime: | 1333.0 (193.4) | 1279.0 (185.5)
+| -Voltage/Ground: | 12/Negative
+| Regenerative Power: kW | 7.0 | 9.0
+| -Battery Charger Amps: | 65
+| Weight: kg (lb) - Dry: | 341 (752)
+Fuel System
+| - Wet: | 348 (767)
+Fuel Filter Type:
+Replaceable Element
+| Recommended Fuel: | Class A2 Diesel or BSEN590
+| Air System | 50 Hz | 60 Hz
+| Fuel Consumption: l/hr | (US gal/hr)
+| 110% | 100% | 75% | 50%
+| Air Filter Type: | Replaceable Element
+| Load | Load | Load | Load
+| Combustion Air Flow: | Prime
+| m³/min (cfm) | -Standby: | 3.9 (138) | 4.9 (173) | 50 Hz | 15.0 (4.0) | 13.7 (3.6) | 10.2 (2.7) | 7.1 (1.9)
+| -Prime: | 3.8 (134) | 4.7 (166) | 60 Hz | 18.0 (4.8) | 16.3 (4.3) | 12.3 (3.2) | 8.8 (2.3)
+Max. Combustion Air Intake
+| Restriction: kPa (in H2O) | 8.0 (32.1) | 8.0 (32.1)
+Standby
+| Radiator Cooling Air Flow: | 50 Hz | 15.0 (4.0) | 11.0 (2.9) | 7.6 (2.0)
+| m³/min (cfm) | 110.4 (3899) 145.8 (5149) | 60 Hz | 18.0 (4.8) | 13.4 (3.5) | 9.4 (2.5)
+External Restriction to
+| Cooling Air Flow: Pa (in H2O) | 125 (0.5) | 125 (0.5) | (based on diesel fuel with a specific gravity of 0.85 and conforming to
+BS2869, Class A2)
+| Exhaust System | 50 Hz | 60 Hz
+| Cooling System | 50
+| Hz | 60
+Hz
+| Silencer Type: | Industrial
+| Cooling System Capacity: | Silencer Model & Quantity: | EXSY1 (1)
+| l (US gal) | 10.2 | (2.7) | 10.2 | (2.7)
+Pressure Drop Across
+| Water Pump Type: | Centrifugal
+| Silencer System: kPa (in Hg) | 0.98 (0.289) 1.22 (0.360)
+| Heat Rejected to Water & | Silencer Noise Reduction
+| Lube Oil: kW (Btu/min) | Level: dB | 19 | 18
+| -Standby: | 37.7 (2144) | 42.8 (2434)
+Max. Allowable Back
+| -Prime: | 35.2 (2002) | 41.0 (2332)
+| Pressure: kPa (in. Hg) | 10.0 (3.0) | 15.0 (4.4)
+| Heat Radiation to Room: Heat radiated | from engine and alternator
+Exhaust Gas Flow:
+| kW (Btu/min) | -Standby: | 17.0 (967) | 18.0 (1024)
+| m³/min (cfm) | -Standby: | 10.4 (367) | 12.5 (441)
+| -Prime: | 15.2 (864) | 17.1 (972)
+| -Prime: | 10.1 (357) | 11.8 (417)
+| Radiator Fan Load: kW (hp) | 1.0 (1.3) | 1.7 (2.3)
+Exhaust Gas Temperature: °C (°F)
+| Cooling system designed to operate in ambient conditions up to 50°C | -Standby: | 571 (1060) | 564 (1047)
+| (122°F). Contact your local Cat dealer for power ratings at specific site | -Prime: | 557 (1035) | 534 (993)
+conditions.
+.'*'
+DIESEL GENERATOR SET
+| Generator Performance | Data
+| 50 | Hz | 60 Hz
+| Data Item | 415/240V | 400/230V | 380/220V | 220/127V | 480/277V | 380/220V | 240/120V | 440/254V
+| 230/115V | 220/110V | 240/139V | 220/110V | 208/120V | 220/127V
+200/115V
+Motor Starting
+| Capability* kVA | 74 | 74 | 62 | 87 | 62 | 50 | 50 | 62
+Short Circuit
+| Capacity** % | 300 | 300 | 300 | 300 | 300 | 300 | 300 | 300
+Reactances:
+Per Unit
+| Xd | 3.220 | 3.460 | 3.830 | 2.860 | 3.310 | 3.660 | 4.410 | 3.940
+| X'd | 0.280 | 0.300 | 0.330 | 0.250 | 0.290 | 0.420 | 0.380 | 0.340
+| X''d | 0.112 | 0.121 | 0.134 | 0.100 | 0.116 | 0.169 | 0.154 | 0.137
+4GCEVCPEGUUJQYPCTGCRRNKECDNGVQRTKOGTCVKPIU
+$CUGFQPXQNVCIGFKRCVRQYGTHCEVQTCPF5*706GZEKVCVKQPU[UVGO
+9KVJQRVKQPCN#WZKNKCT[9KPFKPI
+Generator Technical Data
+| Physical Data | Operating Data
+| 4Frame | Overspeed: RPM | 2250
+| Model: | R1953L4
+| Voltage Regulation: (steady state) | +/- 1.0%
+| No. of Bearings: | 1
+| Wave Form NEMA = TIF: | 50
+| Insulation Class: | H
+| Wave Form IEC = THF: | 2.0%
+| Winding Pitch - Code: | 2/3 - M0
+| Total Harmonic Content LL/LN: | 2.0%
+| Wires: | Radio Interference:
+| Suppression is in line | with European
+| 12 | Standard EN61000-6
+| Ingress Protection Rating: | IP23
+Radiant Heat: kW (Btu/min)
+| Excitation System: | -50 Hz: | 6.0 (341)
+SHUNT
+| AVR Model: | -60 Hz: | 7.0 (398)
+Mark V
+.'*'
+| DIESEL | GENERATOR
+SET
+| Technical | Data
+| Voltage | Prime
+| Standby | Voltage
+| Prime | Standby
+| 50 Hz | 60 Hz
+| kVA | kW
+| kVA | kW
+| kVA | kW
+| kVA | kW
+| 415/240V | 60.0 | 48.0 | 65.0 | 52.0 | 480/277V | 68.8 | 55.0 | 75.0 | 60.0
+| 400/230V | 60.0 | 48.0 | 65.0 | 52.0 | 220/127V | 68.8 | 55.0 | 75.0 | 60.0
+| 380/220V | 60.0 | 48.0 | 65.0 | 52.0 | 380/220V | 62.9 | 50.3 | 69.2 | 55.4
+| 230/115V | 60.0 | 48.0 | 65.0 | 52.0 | 240/120V | 68.3 | 54.6 | 75.0 | 60.0
+| 220/127V | 60.0 | 48.0 | 65.0 | 52.0
+| 220/110V | 60.0 | 48.0 | 65.0 | 52.0
+| 200/115V | 60.0 | 48.0 | 65.0 | 52.0 | 220/110V | 62.9 | 50.3 | 69.2 | 55.4
+| 208/120V | 68.8 | 55.0 | 75.0 | 60.0
+| 240/139V | 68.3 | 54.6 | 75.0 | 60.0
+Weights & Dimensions
+| Weights: kg (lb) | Dimensions:
+| mm | (in)
+| Net (+ lube oil) | 946 (2086)
+| Length | 1925 (75.8)
+| Wet (+ lube oil & coolant) | 959 (2114)
+| Width | 1120 (44.1)
+| Fuel, lube oil & coolant | 1144 (2523)
+| Height | 1361 (53.6)
+| Note: General configuration not | to be used
+| for | installation.
+| See | general
+dimension
+drawings for detail.
+| Definitions | General Data
+| Standby Rating | Documents
+| A full set of operation | and
+| maintenance | manuals
+| and | circuit
+wiring
+diagrams.
+Quality Standards
+| Prime Rating | The equipment meets the following standards: IEC60034-1,
+| Output available with varying load for an unlimited time. Average | IEC60034-22, ISO3046, ISO8528, NEMA MG 1-32,
+| power output is 70% of the prime power rating. Typical peak | NEMA MG 1-33, 2004/108/EC, 2006/42/EC, 2006/95/EC.
+demand is 100% of prime rated ekW with 10% overload capability
+for emergency use for a maximum of 1 hour in 12.
+Overload operation cannot exceed 25 hours per year.
+S. tandard Reference Conditions
+Note: Standard reference conditions 25°C (77°F) air inlet temp,
+100m (328ft) A.S.L. 30% relative humidity. Fuel consumption data
+at full load with diesel fuel with specific gravity of 0.85 and
+conforming to BS2869: 1998, Class A2.
+www.Cat-ElectricPower.com
+© 201 Caterpillar
+All rights reserved.
+| 2TKEG.KUV%2)B+%2)B6 | Materials and specifications are subject to change without notice.
+| Gen. Arr. Number: | The International System of Uniyts (SI) is used in this publication.
+CAT, CATERPILLAR, their respective logos, "Caterpillar Yellow," the
+| 5QWTEG%JKPC'WTQRG | "Power Edge" trade dress, as well as corporate and product
+| LEH' (0/) | identity used herein, are trademarks of Caterpillar and may not be
+used without permission.

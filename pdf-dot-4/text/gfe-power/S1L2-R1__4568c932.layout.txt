@@ -1,0 +1,223 @@
+                                               S1L2-R1 Winding 05 / 705
+
+                           S1L2-R1 - Technical Data Sheet
+
+Standards
+STAMFORD industrial alternators meet the requirements of IEC EN 60034 and the relevant section of other
+international standards such as BS5000, VDE 0530, NEMA MG1-32, IEC34, CSA C22.2-100 and AS1359. Other
+standards and certifications can be considered on request.
+
+Quality Assurance
+Alternators are manufactured using production procedures having a quality assurance level to BS EN ISO 9001.
+
+        Excitation and Voltage Regulators  AVR Power
+        Excitation System                  Self-Excited / Aux winding
+        AVR Type                           ± 1%
+        AS540                              13 V
+        Voltage Regulation                 36 V
+        No Load Excitation Voltage (V)
+        Full Load Excitation Voltage (V)
+
+Page 1  A055R779_RevC_07.07.2017
+                                S1L2-R1 Winding 05 / 705
+
+Electrical Data
+
+ Insulation System                                                         Class H
+ Stator Winding                                                 Double Layer Concentric
+ Winding Pitch
+ Winding Leads                                                           Two Thirds
+ Winding Number                                                                 4
+ Number of Poles
+IP Rating                                                                  05 / 705
+ RFI Suppression                                                                4
+ Waveform Distortion
+ Short Circuit Ratio                                                         IP23
+ Steady State X/R Ratio                   EN 61000-6-2 & EN 61000-6-4, refer to factory for others
+                                NO LOAD < 2% NON-DISTORTING BALANCED LINEAR LOAD < 5.0%
+
+                                                                             1/Xd
+                                                                              3.9
+
+                                                             50 Hz
+
+Telephone Interference                                       THF<2%
+Voltage Series
+Power Factor                    230                                  230
+
+                                0.8                                  1.0
+
+kVA Base Rating (Class H)       30                                   32.4
+
+Saturated Values in Per Unit at Base Ratings and Voltages
+
+Xd Dir. Axis Synchronous        0.994                                1.074
+                                                                     0.133
+X'd Dir. Axis Transient         0.123                                0.110
+                                                                     1.080
+X''d Dir. Axis Subtransient     0.102                                0.137
+                                                                     0.066
+Xq Quad. Axis Reactance         1.000                                0.180
+                                                                     0.005
+X''q Quad. Axis Subtransient    0.127
+                                                                     1.469
+XL Stator Leakage Reactance     0.061                                0.153
+                                                                     0.129
+X2 Negative Sequence Reactance  0.167                                1.112
+                                                                     0.165
+X0 Zero Sequence Reactance      0.005                                0.074
+                                                                     0.216
+Unsaturated Values in Per Unit at Base Ratings and Voltages          0.006
+
+Xd Dir. Axis Synchronous        1.360
+
+X'd Dir. Axis Transient         0.141
+
+X''d Dir. Axis Subtransient     0.119
+
+Xq Quad. Axis Reactance         1.030
+
+X''q Quad. Axis Subtransient    0.152
+
+XL Stator Leakage Reactance     0.069
+
+X2 Negative Sequence Reactance  0.200
+
+X0 Zero Sequence Reactance      0.006
+
+Time Constants (Seconds)                                     0.033
+T’d TRANSIENT TIME CONST.                                    0.002
+T’’d SUB-TRANSTIME CONST.                                    0.204
+T’do O.C. FIELD TIME CONST.                                  0.013
+Ta ARMATURE TIME CONST.
+
+Page 2                          A055R779_RevC_07.07.2017
+                                   S1L2-R1 Winding 05 / 705
+
+Resistances in Ohms (Ω) at 220C                     0.067 Ω per phase series connected
+Stator Winding Resistance (Ra)                                          1.1 Ω
+Rotor Winding Resistance (Rf)                                          14.5 Ω
+Exciter Stator Winding Resistance
+Exciter Rotor Winding Resistance                               0.205 Ω per phase
+Positive Sequence Resistance (R1)                                      0.084 Ω
+Negative Sequence Resistance (R2)                                      0.096 Ω
+Zero Sequence Resistance (R0)                                          0.084 Ω
+Aux Winding Resistance (with                                           2.61 Ω
+winding 705 only)
+                                                              0. 176 m³/sec (50Hz)
+Mechanical data                     All alternator rotors are dynamically balanced to better than
+                                   BS6861: Part 1 Grade 2.5 for minimum vibration in operation.
+Cooling Air
+                                                                   Single Bearing
+Shaft and Keys                                                        199.65 kg
+                                                                       85.08 kg
+Bearing                                                                78.04 kg
+Weight Complete Alternator
+Weight Wound Stator                                                 0.3544 kgm2
+Weight Wound Rotor                                                      247 kg
+Moment of Inertia
+Shipping weight in a Crate                                     1050X570X960 mm
+Packing Crate Size                                         2250 RPM for two minutes
+Maximum Over Speed
+Bearing Drive End                                                         N/A
+Bearing Non-Drive End                                       Ball Bearing, 6306-2RS1
+
+Page 3                             A055R779_RevC_07.07.2017
+            S1L2-R1 Winding 05 / 705
+        Single Phase Efficiency Curves
+
+50Hz
+
+Page 4  A055R779_RevC_07.07.2017
+                      S1L2-R1 Winding 05 / 705
+               Locked Rotor Motor Starting Curves
+
+50Hz
+
+        Transient Voltage Dip Scaling Factor     Transient Voltage Rise Scaling Factor
+                                              For voltage rise multiply voltage dip by 1.25
+        PF     Factor
+
+        < 0.5  1.00
+
+        0.5    0.97
+
+        0.6    0.93
+
+        0.7    0.90
+
+        0.8    0.85
+
+        0.9    0.83
+
+        1.0    0.80
+
+Page 5         A055R779_RevC_07.07.2017
+                                                  S1L2-R1 Winding 705
+                                            Short Circuit Decrement Curve
+                            Note: Applicable only for Winding 705 ( Auxiliary winding).
+                  Winding 05 (no Auxiliary winding) will not provide short circuit capability.
+
+50Hz
+
+        Sustained Short Circuit = 392 Amps
+
+Page 6  A055R779_RevC_07.07.2017
+                         S1L2-R1 Winding 05 / 705
+                   Typical Alternator Operating Chart
+
+        230V/50Hz
+
+Page 7             A055R779_RevC_07.07.2017
+                             S1L2-R1 Winding 05 / 705
+                           RATINGS AT 0.8/1.0 POWER FACTOR
+
+        Class - Temp Rise  Standby - 163/27°C  Standby - 150/40°C  Cont. H - 125/40°C  Cont. F - 105/40°C
+                                 230 230            230 230            230 230              230 230
+50      Series (V)
+                                 0.8 1.0             0.8 1.0            0.8 1.0              0.8 1.0
+Hz      Power Factor             33.0 35.6          32.0 34.6          30.0 32.4            27.3 29.5
+                                 26.4 35.6          25.6 34.6          24.0 32.4            21.8 29.5
+        kVA                      81.7 85.9          82.1 86.1          82.9 86.8            83.7 87.5
+                                 32.3 41.5          31.2 40.2          29.0 37.3            26.1 33.7
+        kW
+
+        Efficiency (%)
+              kW Input
+
+De-Rates
+All values tabulated above are subject to the following reductions:
+
+     - 3% for every 500 meters by which the operating altitude exceeds 1000 meters above mean sea level
+     - 3% for every 5°C by which the operational ambient temperature exceeds 40°C
+     - For any other operating conditions impacting the cooling circuit please refer to applications
+Note: Requirement for operating in an ambient exceeding 60°C and altitude exceeding 4000 meters must be
+referred to applications.
+
+Dimensional and Torsional Drawing
+For dimensional and torsional information please refer to the alternator General Arrangement and rotor drawings
+available on our website (http://stamford-avk.com/)
+
+Note: Continuous development of our products means that the information contained in our data sheets can change
+without notice, and specifications should always be confirmed with Cummins Generator Technologies prior to
+purchase.
+
+Page 8                                         A055R779_RevC_07.07.2017
+Follow us @stamfordavk
+
+Cummins Generator Technologies
+
+View our videos at youtube.com/stamfordavk
+
+news.stamford-avk.com
+For Applications Support:
+applications@cummins.com
+For Customer Service:
+service-engineers@stamford-avk.com
+For General Enquiries:
+info@cumminsgeneratortechnologies.com
+
+Copyright 2016. Cummins Generator Technologies Ltd. All rights reserved.
+Cummins and the Cummins logo are registered trade marks of Cummins Inc.
+STAMFORD is a registered trade mark of Cummins Generator Technologies Ltd.
+

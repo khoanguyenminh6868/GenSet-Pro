@@ -1,0 +1,126 @@
+| Generator set | data
+sheet
+| Model: | C17 D5
+(X-series)
+| Frequency: | 50 Hz
+| Fuel type: | Diesel
+| Spec sheet: | SS26-CPGK
+| Noise data sheet (open/enclosed): | ND50-OS550/ND50-CS550
+| Airflow data sheet: | AF50-550
+| Derate data sheet (open/enclosed): | DD50-OS550/DD50-CS550
+| Transient data sheet: | TD50-550
+| Standby | Prime
+| Fuel consumption | kVA (kW) | kVA (kW)
+| Ratings | 16.5 (13.2) | 15 (12)
+| Load | 1/4 | 1/2 | 3/4
+| Full | 1/4 | 1/2 | 3/4
+Full
+| gph | 0.6 | 0.8 | 1.0 | 1.2 | 0.6 | 0.7 | 0.9 | 1.1
+| L/hr | 2.3 | 3.0 | 3.7 | 4.6 | 2.2 | 2.8 | 3.4 | 4.3
+| Engine | Standby
+Prime
+| rating | rating
+| Engine manufacturer | Cummins
+| Engine model | X2.5G2
+| Configuration | 4 cycle, in-line, 3 cylinder
+diesel
+| Aspiration | Naturally aspirated
+| Gross engine power output, kWm | 27 | 24.37
+| BMEP at set rated load, kPa | 863.9 | 779.8
+| Bore, mm | 91.4
+| Stroke, mm | 127
+| Rated speed, rpm | 1500
+| Piston speed, m/s | 6.35
+| Compression ratio | 18.5:1
+| Lube oil capacity, L | 7.3
+| Overspeed limit, rpm | 1725
+| Regenerative power, kW | 2
+| Governor type | Mechanical - Std
+| Starting voltage | 12 Volts DC
+Fuel flow
+| Maximum fuel flow, L/hr | 40
+| Maximum fuel inlet restriction, mm Hg | 73.66
+| Maximum fuel inlet temperature, °C | 60
+cumminspower.com
+©2014 Cummins Power Generation Inc. | DS338-CPGK-RevF (6/14)
+| Air | Standby
+Prime
+| rating | rating
+| Combustion air, m3/min | 2.30 | 2.30
+| Maximum air cleaner restriction, kPa | 4
+Exhaust
+Exhaust gas flow at set rated load, m3/min
+| Exhaust gas temperature, °C | 660 | 660
+| Maximum exhaust back pressure, kPa | 3.38
+| Standard set-mounted radiator | cooling
+| Ambient design, °C | 50
+| Fan load, kWm | 0.95
+| Coolant capacity (with radiator), L | 15
+| Cooling system air flow, m3/sec @ 12.7 mmH2O | 0.78
+| Total heat rejection, Btu/min | 882
+Maximum cooling air flow static restriction mm H2O
+| Weights* | Open
+Enclosed
+| Unit dry weight kgs | 641 | 881
+| Unit wet weight kgs | 752 | 1032
+| * Weights represent a set with standard features. | See
+| outline drawing | for
+| weights | of
+| other | configurations.
+| Dimensions | Length (A)
+| Width (B) | Height (C)
+| Standard open set dimensions in mm | 1667 | 930 | 1282
+| Enclosed set standard dimensions in mm | 2082 | 987 | 1525
+Genset outline
+Open set
+Enclosed set
+| Outlines are for illustrative purposes only. Please refer | to the genset outline drawing for an
+| exact representation | of this model.
+cumminspower.com
+©2014 Cummins Power Generation Inc. | DS338-CPGK-RevF (6/14)
+| Alternator | data
+| Connection1 | Temp rise
+| ºC | Duty2
+| Alternator | Voltage
+| 3 phase | 163/125
+| S/P | PI044G | 380-416
+| 3 phase | 125 /105
+| S/P | PI044H | 380-440
+| 1 phase | 125/105
+| S/P | PI044H | 220-240
+Ratings definitions
+| Emergency standby power | Limited-time running power
+Base load (continuous)
+| (ESP): | (LTP):
+| Prime power (PRP): | power (COP):
+| Applicable for supplying power to | Applicable for supplying power | Applicable for supplying power
+Applicable for supplying
+| varying electrical load for the | to a constant electrical load for
+| to varying electrical load for | power continuously to a
+| duration of power interruption of a | limited hours. Limited Time
+| unlimited hours. Prime Power | constant electrical load for
+| reliable utility source. Emergency | Running Power (LTP) is in
+| (PRP) is in accordance with ISO | unlimited hours. Continuous
+| Standby Power (ESP) is in | accordance with ISO 8528. | 8528. Ten percent overload
+Power (COP) is in accordance
+| accordance with ISO 8528. Fuel | capability is available in | with ISO 8528, ISO 3046,
+| Stop power in accordance with | accordance with ISO 3046, | AS 2789 and DIN 6271.
+| ISO 3046, AS 2789 and DIN 6271. | AS 2789 and DIN 6271.
+Formulas for calculating full load currents:
+| Three phase output | Single phase output
+| kW x1000 | kW x SinglePhaseFactor x1000
+| Voltage x1.73 x 0.8 | Voltage
+See your distributor for more information.
+Cummins Power Generation
+Manston Park, Columbus Avenue
+Manston, Ramsgate
+Kent CT12 5BF, UK
+Telephone: +44 (0) 1843 255000
+Fax +44 (0) 1843 255902
+E-mail: cpg.uk@cummins.com
+| Web: www.cumminspower.com | cumminspower.com
+©2014 Cummins Power Generation Inc. All rights reserved.
+Cummins Power Generation and Cummins are registered trademarks of Cummins Inc. PowerCommand, AmpSentry, InPower
+and “Our energy working for you.” are trademarks of Cummins Power Generation. Other company, product, or service names
+may be trademarks or service marks of others. Specifications are subject to change without notice.
+DS338-CPGK-RevF (6/14)

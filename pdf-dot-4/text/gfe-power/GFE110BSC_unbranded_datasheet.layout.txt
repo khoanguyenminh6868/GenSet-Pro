@@ -1,0 +1,273 @@
+                                                GFE110BSC
+
+                                                         (Canopied)
+
+   Engine   Alternator            Model
+  Baudouin    Stamford         GFE110BSC
+4M10G110/5   UCI274C           (Canopied)
+
+50Hz        1500rpm            3-Phase     Power factor                                            Emissions
+                                           Factor Φ = 0.8                                              N/A
+
+Ratings         Prime Power                Standby Power                              Rated                      Fuel
+                                                                                     current               consumption
+Voltage                 (PRP)                   (ESP)
+   (V)                                                                                 Amps                 @100% load
+  400       kWe                kVA         kWe         kVA                              (A)                       L/h
+                                                                                        140                       21
+            80                 100         88          110
+
+Ratings     All three phase generator sets are rated at 0.8 power factor.
+            All single-phase generator sets are rated at unity or 1.0 power factor.
+
+Prime       This rating is applicable for supplying continuous electrical power at variable load.
+output      There is no limitation to the annual hours of operation and this model can supply
+            10% overload power for 1 hour in 12 hours.
+
+Standby     This rating is applicable for supplying electrical power (at variable load) in the event of a
+ output     utility power failure. No overload is permitted on these ratings.
+
+The above ratings are in accordance with ISO8528-1 and ISO3046-1. Standard reference conditions: 25°C, 100m A.S.L.,
+30% relative humidity.
+
+                                                                                                                        Page 1
+                                                                                 Engine
+
+                                                                           Baudouin 4M10G110/5
+
+General      Frequency                                   Units      50
+performance  Engine speed                                 Hz
+             Number of cylinders / arrangement          r/min       1500
+             Displacement                               Litres
+             Aspiration                                             4 cyl / in-line
+             Combustion system                           mm
+             Governor type                              kWm         4.1 L
+             Bore / stroke
+             Starter Motor / Charge Alternator (V dc)  Litres/hour  Turbocharged & Aftercooled
+             Engine power (gross)                      Litres/hour
+             Cooling system                            Litres/hour  Direct injection
+             Rotation                                  Litres/hour
+                                                                    Electronic
+                                                          Litres
+                                                                    105 x 118
+                                                        Litres
+                                                        Litres      12 V DC
+
+                                                                    Prime: 80           Standby: 88
+
+                                                                    Water cooled
+
+                                                                    Anti-clockwise viewed on flywheel
+
+Fuel         Fuel consumption at 110% Prime Power                   23
+system       Fuel consumption at 100% Prime Power                   21
+             Fuel consumption at 75% Prime Power                    16
+             Fuel consumption at 50% Prime Power                    10.5
+             Standard fuel tank capacity                            130
+
+Air          Air inlet                                              Mounted air filter
+system       Air filter type                                        Dry
+
+Fuel and     Electronically governed                                YES
+fuel system  Rotary type pump                                       N/A
+             Ecoplus fuel filter                                    YES
+
+Oil          Total oil system capacity                              13
+system       Maximum sump capacity                                  N/A
+             Wet sump with filler and dipstick                      YES
+             Spin-on oil filter                                     YES
+
+Cooling      Total system capacity                     Litres       N/A
+system       - With radiator                           Litres       9.9
+             - Without radiator                                     up to 40°C
+             Thermostat operation range                  °C         N/A
+             Maximum top tank temperature                °C
+                                                         V          24
+Electric     Electrical system voltage                              Maintenance-free
+system       Battery                                    Units       Included
+             Connecting cables                                      Included
+                                                         m          Included
+Available    Battery charger                           min -1       Included
+options      Engine water heater
+             Battery isolator switch                                   Alternator
+
+General      Manufacturer / brand                                              Stamford UCI274C
+data         Model
+             Coupling / number of bearings                          Stamford
+             Phase / Poles                                          UCI274C
+             Power factor                                           Flexible Disc / Single Bearing
+             AVR Regulation                                         3-Phase / 4-Pole
+             Voltage Regulation                                     Cos Φ = 0.8
+             Insulation class                                       Yes
+             Drip proof                                             ±1 %
+             Excitation                                             H
+             Altitude                                               IP23
+             Overspeed                                              Shunt
+                                                                    ≤1000
+                                                                    2250
+
+                                                                                                       Page 2
+                                DSE Controller Summary
+
+Controller model / Deepsea DSE  Optional: Standard: Optional:                         Optional:
+Controller photos
+                                DSE4520          DSE6120 DSE7310/20 DSE8610/20
+
+Standard supply                 ○                ●                             ○            ○
+
+Viewable parameters             ×                3                             3            3
+Phase voltage                                                                  ●            ●
+Current                         Instrumentation  ●                             ●            ●
+Frequency                                                                      ●            ●
+Active power                    ●                ●                             ●            ●
+Reactive power                                                                 ●            ●
+Apparent power                  ○                ●                             ●            ●
+Power factor                                                                   ●            ●
+Electric energy metering        ○                ●
+                                                                               ●            ●
+                                ×                ●                             ●            ●
+                                                                               ●            ●
+                                ○                ●                             ●            ●
+                                                                          MCCB / ●     MCCB / ●
+                                ×                ●
+                                                                               ●            ●
+Generator protection                 ●                ●                        ●            ●
+Abnormal voltage                     ○                ●                       ●/○          ●/○
+Overcurrent warning                  ●                ●                        ●            ●
+Overcurrent protection               ●                ●                        ●            ●
+Over frequency protection       MCCB / ●         MCCB / ●                      ●            ●
+Short circuit protection
+                                                                               ●            ●
+Engine figure                   ●                ●                             ●            ●
+Oil pressure                                                                   ●            ●
+Water temperature               ●                ●                             ●            ●
+Fuel meter / fuel sensor                                                       ●            ●
+Speed                           ●/○              ●/○                           ●            ●
+Battery voltage                                                                ●            ●
+Elapsed time                    ●                ●
+                                                                               ●            ●
+                                ●                ●                             ●            ●
+                                                                               ●            ●
+                                ●                ●                             ●            ●
+                                                                               ○            ○
+Engine protection               ×                ●                       RS232 / 484  RS232 / 485
+Low oil pressure warning                                                 RS232 / 484  RS232 / 485
+Low oil pressure protection     ●                ●                             ●            ●
+High temperature warning                                                       ●            ●
+High temperature protection     ○                ●                             ●            ●
+Overspeed warning                                                              ×            ●
+Overspeed protection            ●                ●                             ×            ●
+Alternator charger
+                                ×                ●
+
+                                ○                ●
+
+                                ●                ●
+
+Functions                       ●                ●
+Remote start
+AMF (Auto Main Failure)         ●                ●
+Programmable input
+Programmable output             ●                ●
+Expand module
+Communication function          ●                ●
+Communication port
+CAN                             ×                ○
+Service indicate
+Fault history                   ×                ×
+Gen-gen synchronising
+Gen-mains synchronising (20)    USB              USB
+
+    Remark: ● Standard supply   ●                ○
+
+                                ○                ○
+
+                                ●                ●
+
+                                ×                ×
+
+                                ×                ×
+
+                                ○ Available as optional × Not available
+
+                                                                                                   Page 3
+“Ensure a quieter life with our sound attenuation system.”  Enclosure / Canopy
+
+                                                                    Sound-attenuated or open option
+
+Features
+
+Extremely rugged and highly corrosion resistant construction
+Unique appearance with high sound absorbing and thermal properties
+8-12 hours built-in fuel tank integrated into the skid-mount base
+Excellent design and craftmanship
+Full weatherproof enclosure, suitable for operations in harsh conditions
+Thermo-acoustic installation which can withstand fire, high temperature and severe conditions
+Residential exhaust muffler manufactured from galvanised steel
+High quality polyester powder paint
+Designed on modular principles with interchangeable components permitting on-site repairs
+
+Easy commissioning and maintenance
+Control panel viewing window with lockable access door for quick, safe and easy monitoring
+Side doors allowing 180°opening for easy accessibility
+Lifting point for easy mobility
+Lube oil drain and radiator drain
+Internally mounted exhaust silencers constructed to withstand rough conditions
+
+Security and safety
+Earth leakage protection
+Secure and lockable access doors for fuel fill and battery
+Fully guarded cooling fan and battery charging alternator
+Emergency stop push button mounted on the enclosure exterior for urgent and safe shutdown
+Efficient management of cooling air to avoid high water temperature
+
+Transportability
+Top access lifting points for crane lifting
+Fork lift pockets for easy movability
+
+Overall dimensions, weight and noise
+
+Frame type    Dimensions                     Weight  Base tank @100% load                      Noise level
+            ( L x W x H ) mm                    kg                                             dB(A) at 7m
+  Canopied  2450x1043x1278                           Hours  Litres
+    Open                                       1480                                                  76
+                                                     6      130
+
+                                                                                                            Page 4
+Automatic Transfer Switch
+
+                                                    A.T.S - 4 Poles
+
+We offer as an optional accessory, not only a changeover switch but also an integrated mains
+detection and switch system for your 24 hour power protection. The system enables automatic
+start-up and operation of the generating set in the event of a mains power failure, overvoltage or
+loss of a mains automatic retransfer once it comes back.
+
+System advantages                                                                                      *image for illustration purposes only, actual product may differ
+Automatically transfer and re-transfer load from main power to gen-power without operator
+intervention (both automatic and manual)
+ATS Controller (AMF function), seamless integration with all GFE ATSs
+Available from 32 - 4000A
+Available in standard, bypass isolation and service-entrance configurations
+Configurable in open, closed and programmed transition operating modes
+Designed to interface seamlessly with GFE generators and switchgear
+Drip proof IP42 enclosure
+Easy installation: wall-mounted and floor standing
+
+Warranty
+
+Our distributors, dealers or authorized representatives have warranty providing the operator
+performs a start-up within 6 months of the date of shipment from the factory, warranty coverage
+will begin on the start-up date (registering the start-up date to us within 6 months is essential and
+can be enforced). This warranty does not apply to malfunction caused by damages, unreasonable
+use, misuse, repair or service by unauthorized persons, or normal wear and tear. Warranty is
+supplied strictly in accordance with our terms and conditions of sale and as per the warranty
+manual available on request.
+
+Warranty coverage
+
+Generators used with commercial utility source: One (1) year or 1000 hours (whichever occurs
+first) from date of shipment from the factory or registered start-up date.
+
+                                                                                                                                                                         Page 5
+
