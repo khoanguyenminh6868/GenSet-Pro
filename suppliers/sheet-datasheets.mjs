@@ -53,6 +53,21 @@ NAMING["kaihua-genset"] = byFile;
 NAMING["landtop-fuzhou"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(g) || (/^[A-Za-z0-9]{10}\.pdf$/.test(file) && !/^LTP/i.test(file)) }; };
 NAMING["voltgent"] = byFile;
 NAMING["pauway-tianjin"] = byFile;
+// powerzoo (PDF đợt 1b tiếp): "B100P5+(4M10G110+5)-aidljBpiKirloSRklrkrioikn.pdf", "C40P5-4BT3.9-G1-aidpo….pdf",
+// "YC150P5（YC6B205L-D20）50Hz-aidll….pdf": the name begins with the set the sheet prints (byFile), and the engine the name
+// writes after it must be the one the sheet prints (as agg's sheets of another set's template: "Y9P5（3TNV76-GGE）" printing
+// "3TNM68-GGE" is not taken, neither as the web's set nor as a configuration of its own). A name with no engine leaves it to the text.
+NAMING["powerzoo"] = (file) => {
+  const b = byFile(file);
+  return { ...b, fits: (g, engine) => {
+    if (!b.fits(g)) return false;
+    // (letters and digits only: the name writes "/" and spaces as "+", "4M10G110+5" = "4M10G110/5"; the tail "50Hz",
+    // "-EU+Stage+Ⅴ" is no part of the engine)
+    const az = (x) => String(x).toUpperCase().replace(/[^A-Z0-9]/g, "");
+    const rest = az(file.replace(/\.pdf$/i, "").replace(/-aid[A-Za-z]+$/, "").replace(/-EU\+Stage\+Ⅴ$/, "").replace(/-?\d{2}Hz$/i, "").slice(String(g).length));
+    return !/\d/.test(rest) || rest === az(engine || "");
+  } };
+};
 const ORDER = ["ST", "LE", "LI", "MC", ""];
 // The web rows of the supplier (cn/<id>.json, its tables other than the sheets read now): for each set, the engines and the
 // frequencies they are written with. A sheet is kept only for a set the web names with the SAME engine (keyOf) and, when the
