@@ -1,43 +1,46 @@
 [
  {
   "n": 101,
-  "url": "https://www.pulitaenergy.com/natural-gas-generator-set/20kw-25kva-natural-gas-generator-set.html",
-  "title": "ODM. 20kW 25kVA Natural Gas Generator Set",
+  "url": "https://www.pulitaenergy.com/diesel-generator-set/20kw-25kva-diesel-generator-set.html",
+  "title": "Export 20kw / 25kva Diesel Generator Set",
   "header": [
-   "| Genset | Genset Model | PLC-20GF | PLR-30GF"
+   "| Genset | Genset Model | PLD-20GF | PLD-22GF"
   ],
   "rows": [
-   "| Rated Power (kW/kVA) | 20/25 | 20/25",
-   "| Standby Power (kW/kVA) | 22/27.5 | 22/27.5",
-   "| Rated Current (A) | 36 | 36",
-   "| Gas Engine Model | PC4L-NG | PR4102-NG",
-   "| Rated Power (kW) | 22 | 22",
-   "| Displacement (L) | 3.9 | 4.1",
-   "| Bore× Stock (mm) | 102*120 | 102*120",
+   "| Rated Power (kW/kVA) | 20/25 | 22/27.5",
+   "| Standby Power (kW/kVA) | 22/27.5 | 24.2/30.3",
+   "| Rated Current (A) | 36 | 40",
+   "| Diesel Engine Model | 404D-22TG | 4B3.9-G1",
+   "| Rated Power (kW) | 27.7 | 24KW",
+   "| Displacement (L) | 2.2 | 3.9",
+   "| Bore× Stock (mm) | 84*100 | 102*120",
+   "| Air Intake Way | Turbo-charging | Natural",
+   "| Rated Speed (r/min) | 1500/1800 (50/60Hz) | 1500/1800 (50/60Hz)",
+   "| Fuel consumption(L/Kw·h) | 0.21 | 0.21",
    "| FD1F-4 | FD1F-4",
-   "| Dimension(for Open Genset, mm) | 1800*900*1400 | 1620*600*1320",
-   "| Weight (KG) | 800 | 620"
+   "| Dimension (for Open Genset, mm) | 1850*800*1160 | 1850*800*1160",
+   "| Weight (KG) | 780 | 780"
   ]
  },
  {
   "n": 102,
-  "url": "https://www.pulitaenergy.com/biogas-generator-set/30kw-37-5kva-biogas-generator-set.html",
-  "title": "30kw 37.5kva Biogas Generator Set Supplier China",
+  "url": "https://www.pulitaenergy.com/natural-gas-generator-set/1000kw-1250kva-natural-gas-generator-set.html",
+  "title": "Sale 1000kW 1250kVA Natural Gas Generator Set",
   "header": [
-   "| Genset | Genset Model | PLT-30GF | PLTR-30GF"
+   "| Genset | Genset Model | PLC-1000GF | PLB-1000GF"
   ],
   "rows": [
-   "| Rated Power (kW/kVA) | 30/37.5 | 30/37.5",
-   "| Standby Power (kW/kVA) | 33/41.2 | 33/41.2",
-   "| Rated Current (A) | 54 | 54",
-   "| Gas Engine Model | PC4L-BG | HT4100D",
-   "| Rated Power (kW) | 33 | 33",
-   "| Displacement (L) | 3.9 | 4.5",
-   "| Bore× Stock (mm) | 102*120 | 102*120",
-   "| Air Intake Way | Turbocharged | Natural",
-   "| FD1F | FD1J",
-   "| Dimension (for Open Genset, mm) | 1800*900*1400 | 1750*740*1480",
-   "| Weight (KG) | 800 | 812"
+   "| Rated Power (kW/kVA) | 1000/1250 | 1000/1250",
+   "| Standby Power (kW/kVA) | 1100/1375 | 1100/1375",
+   "| Rated Current (A) | 1800 | 1800",
+   "| Gas Engine Model | H16V190ZLT-2 | 16M33D1280NG10",
+   "| Rated Power (kW) | 1250 | 1280",
+   "| Displacement (L) | 71.4 | 52.5",
+   "| Bore× Stock (mm) | 190*210 | 150*185",
+   "| Air Intake Way | Turbocharged | Turbocharged",
+   "| FD6E-4 | FD6E-4",
+   "| Dimension (for Open Genset, mm) | 5735*2030*2700 | 6090*2200*2700",
+   "| Weight (KG) | 18000 | 12300"
   ]
  },
  {
@@ -62,25 +65,814 @@
  },
  {
   "n": 104,
-  "url": "https://www.pulitaenergy.com/diesel-generator-set/20kw-25kva-diesel-generator-set.html",
-  "title": "Export 20kw / 25kva Diesel Generator Set",
+  "url": "https://www.pulitaenergy.com/natural-gas-generator-set/500kw-625kva-natural-gas-generator-set.html",
+  "title": "500kW 625kVA Natural Gas Generator Set Wholesaler",
   "header": [
-   "| Genset | Genset Model | PLD-20GF | PLD-22GF"
+   "| Genset | Genset Model | PLC-500GF | PLB-500GF"
   ],
   "rows": [
-   "| Rated Power (kW/kVA) | 20/25 | 22/27.5",
-   "| Standby Power (kW/kVA) | 22/27.5 | 24.2/30.3",
-   "| Rated Current (A) | 36 | 40",
-   "| Diesel Engine Model | 404D-22TG | 4B3.9-G1",
-   "| Rated Power (kW) | 27.7 | 24KW",
-   "| Displacement (L) | 2.2 | 3.9",
-   "| Bore× Stock (mm) | 84*100 | 102*120",
-   "| Air Intake Way | Turbo-charging | Natural",
-   "| Rated Speed (r/min) | 1500/1800 (50/60Hz) | 1500/1800 (50/60Hz)",
-   "| Fuel consumption(L/Kw·h) | 0.21 | 0.21",
+   "| Rated Power (kW/kVA) | 500/625 | 500/625",
+   "| Standby Power (kW/kVA) | 550/687.5 | 550/687.5",
+   "| Rated Current (A) | 900 | 900",
+   "| Gas Engine Model | PCTA38V-NG | 12M26D605E300NG",
+   "| Rated Power (kW) | 530 | 550",
+   "| Displacement (L) | 38 | 31.8",
+   "| Bore× Stock (mm) | 159*159 | 150*185",
+   "| Air Intake Way | Turbocharged | Turbocharged",
+   "| FD5L-4 | FD5L-4",
+   "| Dimension (for Open Genset, mm) | 4600*2000*2200 | 4500*2000*2200",
+   "| Weight (KG) | 5700 | 5600"
+  ]
+ },
+ {
+  "n": 105,
+  "url": "https://www.pulitaenergy.com/biogas-generator-set/30kw-37-5kva-biogas-generator-set.html",
+  "title": "30kw 37.5kva Biogas Generator Set Supplier China",
+  "header": [
+   "| Genset | Genset Model | PLT-30GF | PLTR-30GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 30/37.5 | 30/37.5",
+   "| Standby Power (kW/kVA) | 33/41.2 | 33/41.2",
+   "| Rated Current (A) | 54 | 54",
+   "| Gas Engine Model | PC4L-BG | HT4100D",
+   "| Rated Power (kW) | 33 | 33",
+   "| Displacement (L) | 3.9 | 4.5",
+   "| Bore× Stock (mm) | 102*120 | 102*120",
+   "| Air Intake Way | Turbocharged | Natural",
+   "| FD1F | FD1J",
+   "| Dimension (for Open Genset, mm) | 1800*900*1400 | 1750*740*1480",
+   "| Weight (KG) | 800 | 812"
+  ]
+ },
+ {
+  "n": 106,
+  "url": "https://www.pulitaenergy.com/natural-gas-generator-set/400kw-500kva-natural-gas-generator-set.html",
+  "title": "400kw 500kva Natural Gas Generator Set China",
+  "header": [],
+  "rows": [
+   "| Rated Power (kW/kVA) | 400//500",
+   "| Standby Power (kW/kVA) | 440/550",
+   "| Rated Current (A) | 720",
+   "| Rated Power (kW) | 440",
+   "| Displacement (L) | 38",
+   "| Bore× Stock (mm) | 159*159",
+   "| Rated Speed (r/min) | 1500/1800 (50/60Hz)",
+   "| Fuel consumption(m³/Kw·h) | 0.3m³/kw·h",
+   "| Frequency (Hz) | 50/60",
+   "| Phase/Connection | 3 Phase 4 Wire, Y-connection, 0.8 Power Factor (Cosφ)",
+   "| Protection Level/Insulation Class | IP23/H",
+   "| Dimension (for Open Genset, mm) | 4300*1620*2370",
+   "| Weight (KG) | 3700"
+  ]
+ },
+ {
+  "n": 107,
+  "url": "https://www.pulitaenergy.com/natural-gas-generator-set/20kw-25kva-natural-gas-generator-set.html",
+  "title": "ODM. 20kW 25kVA Natural Gas Generator Set",
+  "header": [
+   "| Genset | Genset Model | PLC-20GF | PLR-30GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 20/25 | 20/25",
+   "| Standby Power (kW/kVA) | 22/27.5 | 22/27.5",
+   "| Rated Current (A) | 36 | 36",
+   "| Gas Engine Model | PC4L-NG | PR4102-NG",
+   "| Rated Power (kW) | 22 | 22",
+   "| Displacement (L) | 3.9 | 4.1",
+   "| Bore× Stock (mm) | 102*120 | 102*120",
    "| FD1F-4 | FD1F-4",
+   "| Dimension(for Open Genset, mm) | 1800*900*1400 | 1620*600*1320",
+   "| Weight (KG) | 800 | 620"
+  ]
+ },
+ {
+  "n": 108,
+  "url": "https://www.pulitaenergy.com/natural-gas-generator-set/300kw-375kva-natural-gas-generator-set.html",
+  "title": "300kW 375kVA Natural Gas Generator Set for Sale",
+  "header": [
+   "| Genset | Genset Model | PLC-300GF | PLS-250GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 300/375 | 300/375",
+   "| Standby Power (kW/kVA) | 330/413 | 330/413",
+   "| Rated Current (A) | 540 | 540",
+   "| Gas Engine Model | PCTA19L-NG | MT13.15-330",
+   "| Rated Power (kW) | 340 | 330",
+   "| Displacement (L) | 19 | 12.419",
+   "| Bore× Stock (mm) | 159*159 | 126*166",
+   "| Air Intake Way | Turbocharged | Turbocharged",
+   "| FD4L-4 | FD4L-4",
+   "| Dimension (for Open Genset, mm) | 3850*1230*2170 | 3500*1240*1900",
+   "| Weight (KG) | 3300 | 3400"
+  ]
+ },
+ {
+  "n": 109,
+  "url": "https://www.pulitaenergy.com/natural-gas-generator-set/250kw-312-5kva-natural-gas-generator-set.html",
+  "title": "250kW 312.5kVA Natural Gas Generator Set Factory",
+  "header": [
+   "| Genset | Genset Model | PLC-250GF | PLW-250GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 250/312.5 | 250/312.5",
+   "| Standby Power (kW/kVA) | 275/243.75 | 275/243.75",
+   "| Rated Current (A) | 450 | 450",
+   "| Gas Engine Model | PCTA19L-NG | WP13D317E300NG",
+   "| Rated Power (kW) | 300 | 288",
+   "| Displacement (L) | 19 | 12.5",
+   "| Bore× Stock (mm) | 159*159 | 127*165",
+   "| Air Intake Way | Turbocharged | Turbocharged",
+   "| FD4M-4 | FD4M-4",
+   "| Dimension (for Open Genset, mm) | 3850*1230*2170 | 3110*1134*1850",
+   "| Weight (KG) | 3300 | 2275"
+  ]
+ },
+ {
+  "n": 110,
+  "url": "https://www.pulitaenergy.com/natural-gas-generator-set/200kw-250kva-natural-gas-generator-set.html",
+  "title": "200kw 250kva Natural Gas Generator Set Manufacturer",
+  "header": [
+   "| Genset | Genset Model | PLT-200GF | PLTR-200GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 200/250 | 200/250",
+   "| Standby Power (kW/kVA) | 220/275 | 220/275",
+   "| Rated Current (A) | 360 | 360",
+   "| Gas Engine Model | PCTA14L-NG | HT618IZLD",
+   "| Rated Power (kW) | 220 | 220",
+   "| Displacement (L) | 14 | 13",
+   "| Bore× Stock (mm) | 140*152 | 127*165",
+   "| Rated Speed (r/min) | 1500/1800 (50/60Hz) | 1500/1800 (50/60Hz)",
+   "| Fuel consumption(m³/Kw·h) | 0.3m³/kw·h | 0.3m³/kw·h",
+   "| FD3H | FD3H",
+   "| Frequency (Hz) | 50/60 | 50/60",
+   "| Dimension(for Open Genset, mm) | 3200*1000*1930 | 3100*1000*1780",
+   "| Weight (KG) | 1700 | 2400"
+  ]
+ },
+ {
+  "n": 111,
+  "url": "https://www.pulitaenergy.com/natural-gas-generator-set/150kw-187-5kva-natural-gas-generator-set.html",
+  "title": "Export 150kW 187.5kVA Natural Gas Generator Set",
+  "header": [
+   "| Genset | Genset Model | PLC-150GF | PLR-150GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 150/187.5 | 150/187.5",
+   "| Standby Power (kW/kVA) | 165/206.3 | 165/206.3",
+   "| Rated Current (A) | 270 | 270",
+   "| Gas Engine Model | PCTA9L-NG | HT12ZD-NG",
+   "| Rated Power (kW) | 180 | 160",
+   "| Displacement (L) | 8.9 | 10",
+   "| Bore× Stock (mm) | 114*135 | 126*155",
+   "| Air Intake Way | Turbocharged | Turbocharged",
+   "| FD3F-4 | FD3F-4",
+   "| Dimension(for Open Genset, mm) | 2450*1100*1650 | 2900*1000*1650",
+   "| Weight (KG) | 1550 | 1800"
+  ]
+ },
+ {
+  "n": 112,
+  "url": "https://www.pulitaenergy.com/natural-gas-generator-set/100kw-125kva-natural-gas-generator-set.html",
+  "title": "100kw 125kva Natural Gas Generator Set Factory",
+  "header": [
+   "| Genset | Genset Model | PLT-100GF | PLTR-100GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 100/125 | 100/125",
+   "| Standby Power (kW/kVA) | 110/137.5 | 110/137.5",
+   "| Rated Current (A) | 180 | 180",
+   "| Gas Engine Model | PCTAA8L-BG | HT615ZD",
+   "| Rated Power (kW) | 110 | 110",
+   "| Displacement (L) | 8.3 | 14",
+   "| Bore× Stock (mm) | 114*135 | 140*152",
+   "| Rated Speed (r/min) | 1500/1800 (50/60Hz) | 1500/1800 (50/60Hz)",
+   "| Fuel consumption(m³/Kw·h) | 0.3m³/kw·h | 0.3m³/kw·h",
+   "| FD3C | FD3C",
+   "| Frequency (Hz) | 50/60 | 50/60",
+   "| Dimension(for Open Genset, mm) | 2450*1100*1650 | 2850*740*1550",
+   "| Weight (KG) | 1500 | 1600"
+  ]
+ },
+ {
+  "n": 113,
+  "url": "https://www.pulitaenergy.com/natural-gas-generator-set/80kw-100kva-natural-gas-generator-set.html",
+  "title": "80kw 100kva Natural Gas Generator Set Supplier China",
+  "header": [
+   "| Genset | Genset Model | PLT-80GF | PLTR-80GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 80/100 | 80/100",
+   "| Standby Power (kW/kVA) | 88/110 | 88/110",
+   "| Rated Current (A) | 144 | 144",
+   "| Gas Engine Model | PCTA8L-BG | HT6105IZLD",
+   "| Rated Power (kW) | 5.9 | 88",
+   "| Displacement (L) | 5.9 | 10",
+   "| Bore× Stock (mm) | 102*120 | 126*130",
+   "| Air Intake Way | Turbo Charged | Turbo Charged",
+   "| Rated Speed (r/min) | 1500/1800 (50/60Hz) | 1500/1800 (50/60Hz)",
+   "| Fuel consumption(m³/Kw·h) | 0.3m³/kw·h | 0.3m³/kw·h",
+   "| FD3A | FD3A",
+   "| Frequency (Hz) | 50/60 | 50/60",
+   "| Dimension(for Open Genset, mm) | 2200*900*1400 | 2850*740*1550",
+   "| Weight (KG) | 1140 | 1600"
+  ]
+ },
+ {
+  "n": 114,
+  "url": "https://www.pulitaenergy.com/natural-gas-generator-set/50kw-62-5kva-natural-gas-generator-set.html",
+  "title": "Manufacture 50kw 62.5kva Natural Gas Generator Set",
+  "header": [
+   "| Genset | Genset Model | PLT-50GF | PLTR-50GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 50/62.5 | 50/62.5",
+   "| Standby Power (kW/kVA) | 55/68.4 | 55/68.4",
+   "| Rated Current (A) | 90 | 90",
+   "| Gas Engine Model | PC6L-BG | HT6105D",
+   "| Rated Power (kW) | 55 | 55",
+   "| Displacement (L) | 5.9 | 6.1",
+   "| Bore× Stock (mm) | 102*120 | 105*130",
+   "| Air Intake Way | Turbocharged | Natural",
+   "| Rated Speed (r/min) | 1500/1800 (50/60Hz) | 1500/1800 (50/60Hz)",
+   "| Fuel consumption(m³/Kw·h) | 0.3m³/kw·h | 0.3m³/kw·h",
+   "| FD2C | FD2C",
+   "| Frequency (Hz) | 50/60 | 50/60",
+   "| Dimension(for Open Genset, mm) | 2200*900*1400 | 2150*740*1480",
+   "| Weight (KG) | 1050 | 870"
+  ]
+ },
+ {
+  "n": 115,
+  "url": "https://www.pulitaenergy.com/natural-gas-generator-set/30kw-37kva-natural-gas-generator-set.html",
+  "title": "High Quality 30kW 37kVA Natural Gas Generator Set",
+  "header": [
+   "| Genset | Genset Model | PLC-30GF | PLR-30GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 30/37 | 30/37",
+   "| Standby Power (kW/kVA) | 33/41 | 33/41",
+   "| Rated Current (A) | 45 | 45",
+   "| Gas Engine Model | PCTA4L-NG | PR4105-NG",
+   "| Rated Power (kW) | 40 | 38",
+   "| Displacement (L) | 3.9 | 4.15",
+   "| Bore× Stock (mm) | 102*120 | 105*120",
+   "| Air Intake Way | Turbocharged | Natural",
+   "| FD1J-4 | FD1J-4",
+   "| Dimension(for Open Genset, mm) | 1800*900*1400 | 1750*740*1480",
+   "| Weight (KG) | 900 | 812"
+  ]
+ },
+ {
+  "n": 116,
+  "url": "https://www.pulitaenergy.com/biogas-generator-set/400kw-500kva-biogas-generator-set.html",
+  "title": "400kw 500kva Biogas Generator Set for Sale",
+  "header": [],
+  "rows": [
+   "| Rated Power (kW/kVA) | 400//500",
+   "| Standby Power (kW/kVA) | 440/550",
+   "| Rated Current (A) | 720",
+   "| Rated Power (kW) | 440",
+   "| Displacement (L) | 38",
+   "| Bore× Stock (mm) | 159*159",
+   "| Rated Speed (r/min) | 1500/1800 (50/60Hz)",
+   "| Fuel consumption(m³/Kw·h) | 0.6m³/kw·h",
+   "| Frequency (Hz) | 50/60",
+   "| Phase/Connection | 3 Phase 4 Wire, Y-connection, 0.8 Power Factor (Cosφ)",
+   "| Protection Level/Insulation Class | IP23/H",
+   "| Dimension (for Open Genset, mm) | 4300*1620*2370",
+   "| Weight (KG) | 3700"
+  ]
+ },
+ {
+  "n": 117,
+  "url": "https://www.pulitaenergy.com/biogas-generator-set/200kw-250kva-biogas-generator-set.html",
+  "title": "Manufacture 200kw 250kva Biogas Generator Set",
+  "header": [
+   "| Genset | Genset Model | PLT-200GF | PLTR-200GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 200/250 | 200/250",
+   "| Standby Power (kW/kVA) | 220/275 | 220/275",
+   "| Rated Current (A) | 360 | 360",
+   "| Gas Engine Model | PCTA14L-NG | HT618IZLD",
+   "| Rated Power (kW) | 220 | 220",
+   "| Displacement (L) | 14 | 13",
+   "| Bore× Stock (mm) | 140*152 | 127*165",
+   "| Rated Speed (r/min) | 1500/1800 (50/60Hz) | 1500/1800 (50/60Hz)",
+   "| Fuel consumption(m³/Kw·h) | 0.6m³/kw·h | 0.6m³/kw·h",
+   "| FD3H | FD3H",
+   "| Frequency (Hz) | 50/60 | 50/60",
+   "| Dimension (for Open Genset, mm) | 3200*1000*1930 | 3100*1000*1780",
+   "| Weight (KG) | 1700 | 2400"
+  ]
+ },
+ {
+  "n": 118,
+  "url": "https://www.pulitaenergy.com/biogas-generator-set/100kw-125kva-biogas-generator-set.html",
+  "title": "100kw 125kva Biogas Generator Set Manufacturer China",
+  "header": [
+   "| Genset | Genset Model | PLT-100GF | PLTR-100GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 100/125 | 100/125",
+   "| Standby Power (kW/kVA) | 110/137.5 | 110/137.5",
+   "| Rated Current (A) | 180 | 180",
+   "| Gas Engine Model | PCTAA8L-BG | HT615ZD",
+   "| Rated Power (kW) | 110 | 110",
+   "| Displacement (L) | 8.3 | 14",
+   "| Bore× Stock (mm) | 114*135 | 140*152",
+   "| Rated Speed (r/min) | 1500/1800 (50/60Hz) | 1500/1800 (50/60Hz)",
+   "| Fuel consumption(m³/Kw·h) | 0.6m³/kw·h | 0.6m³/kw·h",
+   "| FD3C | FD3C",
+   "| Frequency (Hz) | 50/60 | 50/60",
+   "| Dimension (for Open Genset, mm) | 2450*1100*1650 | 2850*740*1550",
+   "| Weight (KG) | 1500 | 1600"
+  ]
+ },
+ {
+  "n": 119,
+  "url": "https://www.pulitaenergy.com/biogas-generator-set/80kw-100kva-biogas-generator-set.html",
+  "title": "80kw 100kva Biogas Generator Set Company",
+  "header": [
+   "| Genset | Genset Model | PLT-80GF | PLTR-80GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 80/100 | 80/100",
+   "| Standby Power (kW/kVA) | 88/110 | 88/110",
+   "| Rated Current (A) | 144 | 144",
+   "| Gas Engine Model | PCTA8L-BG | HT6105IZLD",
+   "| Rated Power (kW) | 88 | 88",
+   "| Displacement (L) | 5.9 | 10",
+   "| Bore× Stock (mm) | 102*120 | 126*130",
+   "| Air Intake Way | Turbo Charged | Turbo Charged",
+   "| Rated Speed (r/min) | 1500/1800 (50/60Hz) | 1500/1800 (50/60Hz)",
+   "| Fuel consumption(m³/Kw·h) | 0.6m³/kw·h | 0.6m³/kw·h",
+   "| FD3A | FD3A",
+   "| Frequency (Hz) | 50/60 | 50/60",
+   "| Dimension (for Open Genset, mm) | 2200*900*1400 | 2850*740*1550",
+   "| Weight (KG) | 1140 | 1600"
+  ]
+ },
+ {
+  "n": 120,
+  "url": "https://www.pulitaenergy.com/biogas-generator-set/50kw-62-5kva-biogas-generator-set.html",
+  "title": "50kw 62.5kva Biogas Generator Set Price",
+  "header": [
+   "| Genset | Genset Model | PLT-50GF | PLTR-50GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 50/62.5 | 50/62.5",
+   "| Standby Power (kW/kVA) | 55/68.4 | 55/68.4",
+   "| Rated Current (A) | 90 | 90",
+   "| Gas Engine Model | PC6L-BG | HT6105D",
+   "| Rated Power (kW) | 55 | 55",
+   "| Displacement (L) | 5.9 | 5.9",
+   "| Bore× Stock (mm) | 102*120 | 105*130",
+   "| Air Intake Way | Turbocharged | Natural",
+   "| Rated Speed (r/min) | 1500/1800 (50/60Hz) | 1500/1800 (50/60Hz)",
+   "| Fuel consumption(m³/Kw·h) | 0.6m³/kw·h | 0.6m³/kw·h",
+   "| FD2C | FD2C",
+   "| Frequency (Hz) | 50/60 | 50/60",
+   "| Dimension (for Open Genset, mm) | 2200*900*1400 | 2150*740*1480",
+   "| Weight (KG) | 1050 | 870"
+  ]
+ },
+ {
+  "n": 121,
+  "url": "https://www.pulitaenergy.com/biogas-generator-set/20kw-25kva-biogas-generator-set.html",
+  "title": "20kw 25kva Biogas Generator Set Supplier China",
+  "header": [
+   "| Genset | Genset Model | PLT-20GF | PLTR-20GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 20/25 | 20/25",
+   "| Standby Power (kW/kVA) | 22/27.5 | 22/27.5",
+   "| Rated Current (A) | 36 | 36",
+   "| Gas Engine Model | PC4L-BG | HT4100D",
+   "| Rated Power (kW) | 22 | 22",
+   "| Displacement (L) | 3.9 | 4.1",
+   "| Bore× Stock (mm) | 102*120 | 100*120",
+   "| FD1F | FD1F",
+   "| Dimension (for Open Genset, mm) | 1800*900*1400 | 1620*600*1320",
+   "| Weight (KG) | 800 | 620"
+  ]
+ },
+ {
+  "n": 122,
+  "url": "https://www.pulitaenergy.com/lpg-generator-set/200kw-250kva-lpg-gas-generator-set.html",
+  "title": "200kw 250kva LPG Gas Generator Set China",
+  "header": [
+   "| Genset | Genset Model | PLT-200GF | PLTR-200GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 200/250 | 200/250",
+   "| Standby Power (kW/kVA) | 220/275 | 220/275",
+   "| Rated Current (A) | 360 | 360",
+   "| Gas Engine Model | PCTA14L-NG | HT618IZLD",
+   "| Rated Power (kW) | 220 | 220",
+   "| Displacement (L) | 14 | 13",
+   "| Bore× Stock (mm) | 140*152 | 127*165",
+   "| Rated Speed (r/min) | 1500/1800 (50/60Hz) | 1500/1800 (50/60Hz)",
+   "| FD3H | FD3H",
+   "| Frequency (Hz) | 50/60 | 50/60",
+   "| Dimension (for Open Genset, mm) | 3200*1000*1930 | 3100*1000*1780",
+   "| Weight (KG) | 1700 | 2400"
+  ]
+ },
+ {
+  "n": 123,
+  "url": "https://www.pulitaenergy.com/lpg-generator-set/160kw-200kw-lpg-gas-generator-set.html",
+  "title": "Manufacture 160kw 200kw LPG Gas Generator Set",
+  "header": [
+   "| Genset | Genset Model | PLT-160GF | PLTR-160GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 160/200 | 160/200",
+   "| Standby Power (kW/kVA) | 176/220 | 176/220",
+   "| Rated Current (A) | 288 | 288",
+   "| Gas Engine Model | PCTA9L-NG | HT615IZLD",
+   "| Rated Power (kW) | 176 | 176",
+   "| Displacement (L) | 9 | 12",
+   "| Bore× Stock (mm) | 114*135 | 126*155",
+   "| Air Intake Way | Turbo Charged | Turbo Charged",
+   "| Rated Speed (r/min) | 1500/1800 (50/60Hz) | 1500/1800 (50/60Hz)",
+   "| Frequency (Hz) | 50/60 | 50/60",
+   "| Dimension (for Open Genset, mm) | 2450*1100*1650 | 2900*740*1650",
+   "| Weight (KG) | 1550 | 2000"
+  ]
+ },
+ {
+  "n": 124,
+  "url": "https://www.pulitaenergy.com/lpg-generator-set/100kw-125kva-lpg-gas-generator-set.html",
+  "title": "100kw 125kva LPG Gas Generator Set Manufacturer",
+  "header": [
+   "| Genset | Genset Model | PLT-100GF | PLTR-100GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 100/125 | 100/125",
+   "| Standby Power (kW/kVA) | 110/137.5 | 110/137.5",
+   "| Rated Current (A) | 180 | 180",
+   "| Gas Engine Model | PCTAA8L-BG | HT615ZD",
+   "| Rated Power (kW) | 110 | 110",
+   "| Displacement (L) | 8.3 | 14",
+   "| Bore× Stock (mm) | 114*135 | 140*152",
+   "| Rated Speed (r/min) | 1500/1800 (50/60Hz) | 1500/1800 (50/60Hz)",
+   "| FD3C | FD3C",
+   "| Frequency (Hz) | 50/60 | 50/60",
+   "| Dimension (for Open Genset, mm) | 2450*1100*1650 | 2850*740*1550",
+   "| Weight (KG) | 1500 | 1600"
+  ]
+ },
+ {
+  "n": 125,
+  "url": "https://www.pulitaenergy.com/lpg-generator-set/80kw-100kva-lpg-gas-generator-set.html",
+  "title": "China 80kw 100kva LPG Gas Generator Set",
+  "header": [
+   "| Genset | Genset Model | PLT-80GF | PLTR-80GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 80/100 | 80/100",
+   "| Standby Power (kW/kVA) | 88/110 | 88/110",
+   "| Rated Current (A) | 144 | 144",
+   "| Gas Engine Model | PCTA8L-BG | HT6105IZLD",
+   "| Rated Power (kW) | 88 | 88",
+   "| Displacement (L) | 5.9 | 10",
+   "| Bore× Stock (mm) | 102*120 | 126*130",
+   "| Air Intake Way | Turbo Charged | Turbo Charged",
+   "| Rated Speed (r/min) | 1500/1800 (50/60Hz) | 1500/1800 (50/60Hz)",
+   "| FD3A | FD3A",
+   "| Frequency (Hz) | 50/60 | 50/60",
+   "| Dimension (for Open Genset, mm) | 2200*900*1400 | 2850*740*1550",
+   "| Weight (KG) | 1140 | 1600"
+  ]
+ },
+ {
+  "n": 126,
+  "url": "https://www.pulitaenergy.com/lpg-generator-set/50kw-62-5kvalpg-gas-generator-set.html",
+  "title": "China 50kw 62.5kvaLPG Gas Generator Set",
+  "header": [
+   "| Genset | Genset Model | PLT-50GF | PLTR-50GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 50/62.5 | 50/62.5",
+   "| Standby Power (kW/kVA) | 55/68.4 | 55/68.4",
+   "| Rated Current (A) | 90 | 90",
+   "| Gas Engine Model | PC6L-BG | HT6105D",
+   "| Rated Power (kW) | 55 | 55",
+   "| Displacement (L) | 5.9 | 5.9",
+   "| Bore× Stock (mm) | 102*120 | 105*130",
+   "| Rated Speed (r/min) | 1500/1800 (50/60Hz) | 1500/1800 (50/60Hz)",
+   "| FD2C | FD2C",
+   "| Frequency (Hz) | 50/60 | 50/60",
+   "| Dimension (for Open Genset, mm) | 2200*900*1400 | 2150*740*1480",
+   "| Weight (KG) | 1050 | 870"
+  ]
+ },
+ {
+  "n": 127,
+  "url": "https://www.pulitaenergy.com/diesel-generator-set/1000kw-1250kva-diesel-generator-set.html",
+  "title": "1000kw / 1250kva Diesel Generator Set Wholesaler",
+  "header": [
+   "| Genset | Genset Model | PLD-1000GF | PLD-1000GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 1000/1250 | 1000/1250",
+   "| Standby Power (kW/kVA) | 1100/1375 | 1100/1375",
+   "| Rated Current (A) | 1800 | 1800",
+   "| Diesel Engine Model | 12M33D1210E200 | 4012-46TWG2A",
+   "| Rated Power (kW) | 1100 | 1113",
+   "| Displacement (L) | 39.2 | 45.842",
+   "| Bore× Stock (mm) | 150*185 | 160*190",
+   "| Air Intake Way | Turbo-charging | Turbo-charging",
+   "| Alternator | Brand/Model | Faraday",
+   "| FD6E-4 | FD6E-4",
+   "| Dimension (for Open Genset, mm) | 4700*2200*2400 | 4700*2200*2400",
+   "| Weight (KG) | 9200 | 9200"
+  ]
+ },
+ {
+  "n": 128,
+  "url": "https://www.pulitaenergy.com/diesel-generator-set/800kw-1000kva-diesel-generator-set.html",
+  "title": "800kw / 1000kva Diesel Generator Set Supplier China",
+  "header": [
+   "| Genset | Genset Model | PLD-800GF | PLD-800GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 800/1000 | 800/1000",
+   "| Standby Power (kW/kVA) | 880/1100 | 880/1100",
+   "| Rated Current (A) | 1440 | 1440",
+   "| Diesel Engine Model | 4008-TAG2 | 12M26D968E200",
+   "| Rated Power (kW) | 899 | 880",
+   "| Displacement (L) | 30.5 | 31.8",
+   "| Bore× Stock (mm) | 160*190 | 150*150",
+   "| Air Intake Way | Turbo-charging | Turbo-charging",
+   "| Alternator | Brand/Model | Faraday",
+   "| FD6C-4 | FD6C-4",
+   "| Dimension (for Open Genset, mm) | 4400*2000*2250 | 4400*2000*2250",
+   "| Weight (KG) | 7900 | 7900"
+  ]
+ },
+ {
+  "n": 129,
+  "url": "https://www.pulitaenergy.com/diesel-generator-set/500kw-625kva-diesel-generator-set.html",
+  "title": "500kw / 625kva Diesel Generator Set for Sale",
+  "header": [
+   "| Genset | Genset Model | PLD-500GF | PLD-520GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 500/625 | 520/650",
+   "| Standby Power (kW/kVA) | 550/687.5 | 572/715",
+   "| Rated Current (A) | 900 | 936",
+   "| Diesel Engine Model | 2806A-E18TAG2 | 6M33D633E200",
+   "| Rated Power (kW) | 565 | 575",
+   "| Displacement (L) | 18.1 | 19.6",
+   "| Bore× Stock (mm) | 145*183 | 150*185",
+   "| Air Intake Way | Turbo-charging | Turbo-charging",
+   "| Alternator | Brand/Model | Faraday",
+   "| Dimension (for Open Genset, mm) | 3800*1600*2200 | 3800*1600*2200",
+   "| Weight (KG) | 4600 | 4600"
+  ]
+ },
+ {
+  "n": 130,
+  "url": "https://www.pulitaenergy.com/diesel-generator-set/400kw-500kva-diesel-generator-set.html",
+  "title": "China 400kw / 500kva Diesel Generator Set",
+  "header": [
+   "| Genset | Genset Model | PLD-400GF | PLD-400GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 400/500 | 400/500",
+   "| Standby Power (kW/kVA) | 440/550 | 440/550",
+   "| Rated Current (A) | 720 | 720",
+   "| Diesel Engine Model | 2506C-E15TAG2 | QSZ13-G3",
+   "| Rated Power (kW) | 435 | 450",
+   "| Displacement (L) | 15.2 | 13",
+   "| Bore× Stock (mm) | 137*171 | 130*163",
+   "| Air Intake Way | Turbo-charging | Turbo-charging",
+   "| Alternator | Brand/Model | Faraday",
+   "| FD5M-4 | FD5M-4",
+   "| Dimension (for Open Genset, mm) | 3500*1300*2050 | 3500*1300*2050",
+   "| Weight (KG) | 3700 | 3700"
+  ]
+ },
+ {
+  "n": 131,
+  "url": "https://www.pulitaenergy.com/diesel-generator-set/360kw-450kva-diesel-generator-set.html",
+  "title": "360kw / 450kva Diesel Generator Set Supplier",
+  "header": [
+   "| Genset | Genset Model | PLD-360GF | PLD-360GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 360/450 | 360/450",
+   "| Standby Power (kW/kVA) | 396/495 | 396/495",
+   "| Rated Current (A) | 648 | 648",
+   "| Diesel Engine Model | 2506C-E15TAG1 | 6ZTAA13-G2",
+   "| Rated Power (kW) | 434 | 390",
+   "| Displacement (L) | 15.2 | 13",
+   "| Bore× Stock (mm) | 137*171 | 130*163",
+   "| Air Intake Way | Turbo-charging | Turbo-charging",
+   "| Alternator | Brand/Model | Faraday",
+   "| FD5S-4 | FD5S-4",
+   "| Dimension (for Open Genset, mm) | 3500*1300*2050 | 3500*1300*2050",
+   "| Weight (KG) | 2600 | 2600"
+  ]
+ },
+ {
+  "n": 132,
+  "url": "https://www.pulitaenergy.com/diesel-generator-set/250kw-312.5kva-diesel-generator-set.html",
+  "title": "250kw / 312.5kva Diesel Generator Set Exporter China",
+  "header": [
+   "| Genset | Genset Model | PLD-240GF | PLD-250GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 240/300 | 250/312.5",
+   "| Standby Power (kW/kVA) | 264/330 | 275/343.8",
+   "| Rated Current (A) | 432 | 450",
+   "| Diesel Engine Model | 1506A-E88TAG5 | 6LTAA9.5-G1",
+   "| Rated Power (kW) | 293 | 290",
+   "| Displacement (L) | 8.8 | 9.5",
+   "| Bore× Stock (mm) | 117*146 | 116.5*148",
+   "| Air Intake Way | Turbo-charging | Turbo-charging",
+   "| Alternator | Brand/Model | Faraday",
+   "| FD4M -4 | FD4M -4",
+   "| Dimension (for Open Genset, mm) | 2650*1000*1800 | 2650*1000*1800",
+   "| Weight (KG) | 1980 | 1980"
+  ]
+ },
+ {
+  "n": 133,
+  "url": "https://www.pulitaenergy.com/diesel-generator-set/200kw-250kva-diesel-generator-set.html",
+  "title": "200kw / 250kva Diesel Generator Set China",
+  "header": [
+   "| Genset | Genset Model | PLD-200GF | PLD-200GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 200/250 | 200/250",
+   "| Standby Power (kW/kVA) | 220/275 | 220/275",
+   "| Rated Current (A) | 360 | 360",
+   "| Diesel Engine Model | 1506A-E88TAG3 | 6LTAA8.9-G2",
+   "| Rated Power (kW) | 245 | 220",
+   "| Displacement (L) | 8.8 | 8.9",
+   "| Bore× Stock (mm) | 112*149 | 114*145",
+   "| Air Intake Way | Turbo-charging | Turbo-charging",
+   "| Alternator | Brand/Model | Faraday",
+   "| FD3H-4 | FD3H-4",
+   "| Dimension (for Open Genset, mm) | 2650*1000*1800 | 2650*1000*1800",
+   "| Weight (KG) | 1980 | 1980"
+  ]
+ },
+ {
+  "n": 134,
+  "url": "https://www.pulitaenergy.com/diesel-generator-set/160kw-200kva-diesel-generator-set.html",
+  "title": "160kw / 200kva Diesel Generator Set Company",
+  "header": [
+   "| Genset | Genset Model | PLD-160GF | PLD-160GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 160/200 | 160/200",
+   "| Standby Power (kW/kVA) | 176/220 | 176/220",
+   "| Rated Current (A) | 288 | 288",
+   "| Diesel Engine Model | 1106A-70TAG3 | 6CTAA8.3-G2",
+   "| Rated Power (kW) | 185 | 183",
+   "| Displacement (L) | 7.01 | 8.3",
+   "| Bore× Stock (mm) | 105*135 | 114*135",
+   "| Air Intake Way | Turbo-charging | Turbo-charging",
+   "| Alternator | Brand/Model | Faraday",
+   "| FD3F-4 | FD3F-4",
+   "| Dimension (for Open Genset, mm) | 2650*1000*1800 | 2650*1000*1800",
+   "| Weight (KG) | 1850 | 1850"
+  ]
+ },
+ {
+  "n": 135,
+  "url": "https://www.pulitaenergy.com/diesel-generator-set/120kw-150kva-diesel-generator-set.html",
+  "title": "Sale 120kw / 150kva Diesel Generator Set",
+  "header": [
+   "| Genset | Genset Model | PLD-120GF | PLD-128GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 120/150 | 128/160",
+   "| Standby Power (kW/kVA) | 132/165 | 140.8/176",
+   "| Rated Current (A) | 216 | 230",
+   "| Diesel Engine Model | 1106A-70TG1 | 6BTAA5.9-G12",
+   "| Rated Power (kW) | 140 | 140",
+   "| Displacement (L) | 7.01 | 5.9",
+   "| Bore× Stock (mm) | 105*135 | 102*120",
+   "| Air Intake Way | Turbo-charging | Turbo-charging",
+   "| Alternator | Brand/Model | Faraday",
+   "| Dimension (for Open Genset, mm) | 2400*950*1510 | 2400*950*1510",
+   "| Weight (KG) | 1500 | 1500"
+  ]
+ },
+ {
+  "n": 136,
+  "url": "https://www.pulitaenergy.com/diesel-generator-set/100kw-125kva-diesel-generator-set.html",
+  "title": "ODM. 100kw / 125kva Diesel Generator Set",
+  "header": [
+   "| Genset | Genset Model | PLD-100GF | PLD-112GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 100/125 | 112/140",
+   "| Standby Power (kW/kVA) | 110/137.5 | 123.2/154",
+   "| Rated Current (A) | 180 | 202",
+   "| Diesel Engine Model | 6BTA5.9-G2 | WP6D132E200",
+   "| Rated Power (kW) | 106 | 120",
+   "| Displacement (L) | 5.9 | 6.75",
+   "| Bore× Stock (mm) | 102*120 | 105*130",
+   "| Air Intake Way | Turbo-charging | Turbo-charging",
+   "| Alternator | Brand/Model | Faraday",
+   "| Dimension (for Open Genset, mm) | 2400*950*1510 | 2400*950*1510",
+   "| Weight (KG) | 1500 | 1500"
+  ]
+ },
+ {
+  "n": 137,
+  "url": "https://www.pulitaenergy.com/diesel-generator-set/80kw-100kva-diesel-generator-set.html",
+  "title": "ODM. 80kw / 100kva Diesel Generator Set",
+  "header": [
+   "| Genset | Genset Model | PLD-80GF | PLD-80GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 80/100 | 80/100",
+   "| Standby Power (kW/kVA) | 88/110 | 88/110",
+   "| Rated Current (A) | 144 | 144",
+   "| Diesel Engine Model | 1104C-44TAG2 | 6BT5.9-G2",
+   "| Rated Power (kW) | 103 | 86",
+   "| Displacement (L) | 4.41 | 5.9",
+   "| Bore× Stock (mm) | 105*127 | 102*120",
+   "| Air Intake Way | Turbo-charging | Turbo-charging",
+   "| Alternator | Brand/Model | Faraday",
+   "| FD3A-4 | FD3A-4",
+   "| Dimension(for Open Genset, mm) | 2200*880*1360 | 2200*880*1360",
+   "| Weight (KG) | 1250 | 1250"
+  ]
+ },
+ {
+  "n": 138,
+  "url": "https://www.pulitaenergy.com/diesel-generator-set/50kw-62-5kva-diesel-generator-set.html",
+  "title": "ODM. 50kw / 62.5kva Diesel Generator Set",
+  "header": [
+   "| Genset | Genset Model | PLD-50GF | PLD-50GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 50/62.5 | 50/62.5",
+   "| Standby Power (kW/kVA) | 55/68.8 | 55/68.8",
+   "| Rated Current (A) | 90 | 90",
+   "| Diesel Engine Model | 1104A-44TG1 | 4BTA3.9-G2",
+   "| Rated Power (kW) | 58 | 58",
+   "| Displacement (L) | 3.3 | 3.9",
+   "| Bore× Stock (mm) | 105*127 | 102*120",
+   "| Air Intake Way | Turbo-charging | Turbo-charging",
+   "| Alternator | Brand/Model | Faraday",
+   "| FD2C-4 | FD2C-4",
+   "| Dimension (for Open Genset, mm) | 1850*800*1290 | 1850*800*1290",
+   "| Weight (KG) | 975 | 975"
+  ]
+ },
+ {
+  "n": 139,
+  "url": "https://www.pulitaenergy.com/diesel-generator-set/40kw-50kva-diesel-generator-set.html",
+  "title": "40kw / 50kva Diesel Generator Set Exporter China",
+  "header": [
+   "| Genset | Genset Model | PLD-40GF | PLD-40GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 40/50 | 40/50",
+   "| Standby Power (kW/kVA) | 44/55 | 44/55",
+   "| Rated Current (A) | 72 | 72",
+   "| Diesel Engine Model | 4BTA3.9-G2 | WP2.3D48E200",
+   "| Rated Power (kW) | 50 | 44",
+   "| Displacement (L) | 3.9 | 2.3",
+   "| Bore× Stock (mm) | 102*120 | 89*92",
+   "| Air Intake Way | Turbo-charging | Natural",
+   "| Alternator | Brand/Model | Faraday",
+   "| FD2B-4 | FD2B-4",
+   "| Dimension (for Open Genset, mm) | 1850*800*1290 | 1850*800*1290",
+   "| Weight (KG) | 900 | 900"
+  ]
+ },
+ {
+  "n": 140,
+  "url": "https://www.pulitaenergy.com/diesel-generator-set/30kw-37-5kva-diesel-generator-set.html",
+  "title": "30kw / 37.5kva Diesel Generator Set Price",
+  "header": [
+   "| Genset | Genset Model | PLD-36GF | PLD-30GF"
+  ],
+  "rows": [
+   "| Rated Power (kW/kVA) | 36/45 | 30/37.5",
+   "| Standby Power (kW/kVA) | 39.6/49.5 | 33/41.3",
+   "| Rated Current (A) | 65 | 54",
+   "| Diesel Engine Model | 1103A-33TG1 | 4BT3.9-G1",
+   "| Rated Power (kW) | 46.5 | 36",
+   "| Displacement (L) | 3.3 | 3.9",
+   "| Bore× Stock (mm) | 105*127 | 102*120",
+   "| Air Intake Way | Turbo-charging | Turbo-charging",
+   "| Alternator | Brand/Model | Faraday",
+   "| FD2B-4 | FD1J-4",
    "| Dimension (for Open Genset, mm) | 1850*800*1160 | 1850*800*1160",
-   "| Weight (KG) | 780 | 780"
+   "| Weight (KG) | 830 | 830"
   ]
  }
 ]
