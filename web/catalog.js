@@ -3601,6 +3601,79 @@
     }
     return specs;
   }
+  // PDF đợt 1a, landtop-fuzhou (landtop.cn, 138 sheets "Web: www.landtop.cn …" / "| LTP-154R | Generator" / "Specification"):
+  // page 1 "| LANDTOP-KOFO series | Model | LTP154R", "| Standby Power | 123KW/154KVA", "| Prime Power | 112KW/140KVA", "| Rated
+  // Voltage/ Frequency | 400V 50HZ", "| Current | 202A", "| Engine Model | …", "| Alternator Model | …", "| Control Panel | …";
+  // the size rows "| <left column text> | Open type | 2300 | 900 | 1400 | 1350" (columns Length / Width / Height / Weight, units
+  // "| mm | mm | mm" + "kg"). Page 2 runs the "Engine Data" and "Alternator Data" columns line by line (engine, alternator,
+  // engine…): only labels written ONCE are read ("Brand", "Model", "Frequency/Speed", "Rated Power (KW)" are in both columns:
+  // not read). Not read: the sizes (three cells, no "L×W×H" cell to keep as written: noted), "Fuel Consumption Rate | ≤205"
+  // (its unit "(G/KWH)" two lines below, g/kWh), "Fuel Tank Capacity (L) | About 8 hours fuel tank", "Altitude Condition" (of
+  // the set, no genset key). "Cylinder (L) | 6" is the count of cylinders (checked by sheetGates against bore × stroke and
+  // displacement). The label carries the unit ("Bore and Stroke (MM) | 110*140", "Displacement (L) | 7.98"): `unitCell`.
+  SHEET_FORMATS.push({ supplierId: "landtop-fuzhou", format: "landtopLTP", parts: true, title: /^Datasheet: LTP\S+$/ });
+  SHEET_PICK.landtopLTP = (lines) => {
+    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    const top = L.findIndex((l) => /^Web: www\.landtop\.cn /.test(l));
+    if (top < 0 || !/^\| LTP-?\S+ \| Generator$/.test(L[top + 2] || "") || L[top + 3] !== "Specification") return null;
+    for (let k = top; k <= top + 3; k++) keep(k);
+    const gi = L.findIndex((l) => /^\| (LANDTOP-\S+ series \| )?Model \| LTP\S+$/.test(l));
+    if (gi < 0) return null;
+    o.genset = cellsOf(L[gi]).pop(); o.setLine = L[gi]; keep(gi);
+    const cell = (re) => { const i = L.findIndex((l) => { const c = cellsOf(l); return l.startsWith("|") && c.length === 2 && re.test(c[0]); }); return i >= 0 ? { i, v: cellsOf(L[i])[1] } : null; };
+    const pw = (x) => { const m = x && x.v.match(/^(\d+(?:\.\d+)?)KW\/(\d+(?:\.\d+)?)KVA$/); return m ? { kW: +m[1], kVA: +m[2] } : null; };
+    const sb = cell(/^Standby Power$/), pr = cell(/^Prime Power$/);
+    if (pw(sb) || pw(pr)) {
+      o.power = {};
+      if (pw(sb)) { o.power.standby = pw(sb); keep(sb.i); }
+      if (pw(pr)) { o.power.prime = pw(pr); keep(pr.i); }
+    }
+    const vf = cell(/^Rated Voltage\/ Frequency$/), vm = vf && vf.v.match(/^(\d{3}(?:\/\d{3})?V) (50|60)HZ$/);
+    if (vm) { o.freq = +vm[2]; keep(vf.i); o.specs.push({ key: "voltage", label: "Rated Voltage", value: vm[1] }); }
+    const em = cell(/^Engine Model$/), am = L.findIndex((l) => /^\| (PHOTO FOR REFERENCE ONLY \| )?Alternator Model \| \S/.test(l));
+    if (em) { o.engine = em.v; o.line = L[em.i]; keep(em.i); }
+    if (am >= 0) { o.alt = { model: cellsOf(L[am]).pop(), brand: "", specs: [] }; keep(am); }
+    const cp = cell(/^Control Panel$/);
+    if (cp) { o.ctl = { value: cp.v, label: "Control Panel", i: cp.i }; keep(cp.i); }
+    // Labels written once on the sheet (part null: the two columns of page 2 run together).
+    const D = [
+      ["current", /^Current$/], ["phase", /^Phase$/], ["pf", /^Power Factor$/], ["ambient", /^Ambient Temperature$/],
+      ["compr", /^Compression Ratio$/], ["bore", /^Bore and Stroke \(MM\)$/, "mm"], ["disp", /^Displacement \(L\)$/, "L"],
+      ["engType", /^Engine Character$/], ["cooling", /^Cooling system$/], ["cyl", /^Cylinder \(L\)$/], ["gov", /^Governor$/],
+      ["start", /^Start Mode$/], ["asp", /^Intake Way$/], ["oil", /^Oil Capacity \(L\)$/, "L"],
+      ["wires", /^Connection$/], ["bearing", /^Bearing Number$/], ["ip", /^Protection Class$/], ["insul", /^Insulation Class$/],
+      ["excit", /^Excitation$/], ["pitch", /^Winding\/ Pitch$/], ["avr", /^Voltage-regulating System$/],
+    ];
+    const unit = new Map(D.filter((d) => d[2]).map((d) => [d[0], d[2]]));
+    // "| Intake Way | Turbocharged and air-to-air" + "inter-cooled": a cell the PDF cut (the next line goes on): not read.
+    const defs = D.map(([key, label]) => ({ part: null, key, label, ...(key === "asp" ? { value: /^(Turbocharged|Naturally aspirated|Turbocharged and intercooled)$/ } : {}) }));
+    defs.push({ part: null, key: "vreg", label: /^Steady State Voltage$/, next: /^Regulation$/ });
+    const got = sheetLabels(L, defs, [], keep, o.notes);
+    o.specs.push(...got.map((sp) => (unit.has(sp.key) && /^\d+(\.\d+)?(\*\d+(\.\d+)?)?$/.test(sp.value) ? { ...sp, unitCell: unit.get(sp.key) } : sp)));
+    // Weights of the two builds: the size rows under the "Length / Width / Height / Weight" and "| mm | mm | mm" + "kg" titles.
+    // The column titles stand in the 6 lines above "| mm | mm | mm", run into the left column's text ("| environment
+    // temperature. | Length", "| Width | Height", "Weight"): they must read Length, Width, Height, Weight in that order (kept).
+    const ui = L.findIndex((l) => l === "| mm | mm | mm");
+    // (from the line with "Length": the heading "Dimensions and" + "Weight" stands above it)
+    const l0 = ui >= 0 ? [...Array(6).keys()].map((k) => ui - 6 + k).find((k) => k >= 0 && cellsOf(L[k]).includes("Length")) : undefined;
+    const tl = l0 == null ? [] : [...Array(ui - l0).keys()].map((k) => l0 + k).filter((k) => cellsOf(L[k]).some((c) => /^(Length|Width|Height|Weight)$/.test(c)));
+    const titles = tl.flatMap((k) => cellsOf(L[k]).filter((c) => /^(Length|Width|Height|Weight)$/.test(c))).join(" ");
+    if (ui >= 0 && L[ui + 1] === "kg" && titles === "Length Width Height Weight") {
+      tl.forEach(keep);
+      for (const [re, build] of [[/^Open type$/, "open"], [/^Silent type$/, "enclosed"]]) {
+        const i = L.findIndex((l, k) => k > ui && cellsOf(l).some((c) => re.test(c)));
+        if (i < 0) continue;
+        const c = cellsOf(L[i]), j = c.findIndex((x) => re.test(x)), v = c.slice(j + 1);
+        if (v.length !== 4 || !v.every((x) => /^\d+$/.test(x))) { o.notes.push(["dòng kích thước khác mẫu", "weight", L[i]]); continue; }
+        keep(ui); keep(ui + 1); keep(i);
+        const sp = { key: "weight", label: "Weight", value: v[3], unitCell: "kg", build };
+        (build === "open" ? o.specs : (o.encSpecs = o.encSpecs || [])).push(sp);
+        o.notes.push(["kích thước ghi ba ô Length / Width / Height: không đọc", "dims", `${build} ${v.slice(0, 3).join(" | ")}`]);
+      }
+    }
+    o.rows = rows();
+    return o;
+  };
   // PDF đợt 1, voltgent: the "DIESEL GENERATOR SET / OPEN + SILENT" sheets (file names are hashes; the set is the sheet's
   // first line, "VC138-5-S3", and every page's foot "| www.voltgent.com | VC138-5-S3 | · 01" must name the same set). Two
   // columns of the PDF run together ("| Prime Power (kVA) | 125 | utility interruption. …", "| L/h | Exhaust gas flow | 3.89" +
@@ -4254,7 +4327,8 @@
     // A displacement the sheet writes with no unit anywhere (33 green-power sheets "| Cylindrée totale | Cilindrada | 8800",
     // cgm "SERIE 4" sheets): left out, not given "cc" by its size; a figure normFig cannot compare votes against the majority of
     // every supplier (đo top 30 #1343).
-    const bare = specs.filter((sp) => sp.key === "disp" && /^\d+([.,]\d+)?$/.test(sp.value));
+    // (A unit the sheet writes in the LABEL, landtop's "Displacement (L) | 7.98", comes as the reader's `unitCell`: not bare.)
+    const bare = specs.filter((sp) => sp.key === "disp" && /^\d+([.,]\d+)?$/.test(sp.value) && !sp.unitCell);
     // EXCEPTION for the green-power sheets only (Khoa 08/12/2026: 33 sheets write the displacement with no unit, "8800", "18130"): read as cc,
     // the value stays the sheet's figure word for word ("8800", it must be in the stored row) and the spec carries `unitCell: "cc"`, which
     // spec-norm / config-bot / spec-standard already read as the unit cell. Not a rule of spec-norm nor of any other supplier (cgm "SERIE 4"
