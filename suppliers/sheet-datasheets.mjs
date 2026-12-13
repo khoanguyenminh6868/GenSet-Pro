@@ -117,6 +117,15 @@ NAMING["powerco-systems"] = (file) => ({ group: file, variant: "", byText: true,
   const m = file.match(/^Data-Sheet-PCS(\d+)P?-PCS(\d+)P(?:-\d+)?\.pdf$/), s = g.split(", ").map((x) => x.match(/^PCS(\d+)P$/)?.[1]);
   return !!m && s.length >= 2 && s[0] === m[1] && s[s.length - 1] === m[2];
 } });
+// PDF đợt 4b: biao-xiamen names its sheets by upload time or a number ("20260122144157_94417.pdf", "12.pdf"), never the set: the
+// sheet's own text names it.
+NAMING["biao-xiamen"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^\d+(_\d+)?\.pdf$/i.test(file) });
+// genlitec names a power, a make and an engine ("50hz-120kw-cummins-6btaa5-9-g2-diesel-generator-30-file-1.pdf"), never the set;
+// the engine of the name is not always the sheet's (that sheet prints 6BTAA5.9-G12 on both pages): the sheet's text decides.
+NAMING["genlitec"] = (file) => ({ group: file, variant: "", byText: true, fits: () => true });
+// younes-bros names a make, an engine and a power ("ListerPetter-LP443G3-83KVA.pdf"), or nothing of the set
+// ("Specification Sheet…"): the sheet's own head line "YBLP 83 – LP443G3" decides.
+NAMING["younes-bros"] = (file) => ({ group: file, variant: "", byText: true, fits: () => true });
 const ORDER = ["ST", "LE", "LI", "MC", ""];
 // The web rows of the supplier (cn/<id>.json, its tables other than the sheets read now): for each set, the engines and the
 // frequencies they are written with. A sheet is kept only for a set the web names with the SAME engine (keyOf) and, when the
