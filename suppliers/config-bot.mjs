@@ -2721,8 +2721,11 @@ export const powerAgree = (p, q) => {
 // rows: đã xếp theo rowOrder. → Set các dòng rời danh sách chọn; dòng giữ nhận `sameSet` (mảng { u, a, other, power, specs }).
 // tierOf(r): nhóm xếp của dòng (`tier` của candidates: 0 trước, số lớn xếp sau); mặc định: mọi dòng cùng nhóm.
 const freqAgree = (x, y) => x == null || y == null || x === y;
-// Tên tổ máy của bảng web kết thúc bằng "60" hoặc "-6" (máy 60 Hz: PWY900-60, HC34GF60, P13.5-6).
-const WEB_60_NAME = /(?:60|-6)$/i;
+// Tên tổ máy của bảng web có hậu tố 60 Hz ĐỨNG SAU số cỡ (soát #1653, điều phối 13/12/2026): "<số><chữ>[- / cách]60",
+// "<số><- / cách>60" hoặc "<số>-6" (PWY900-60, HC34GF60, PWC275D-60, PWY110D-60, P13.5-6). Số cỡ kết thúc bằng 60 KHÔNG phải 60 Hz:
+// PWP60, HC-60, P160, GF-360, KP-6 không khớp. Mẫu điều phối đề xuất /\d(?:(?:[A-Za-z]+|[-/ ])60|-6)$/ bỏ sót "<số><chữ>-60" (quét
+// danh mục: 33 tên pauway PWC275D-60 … PWY412D-60): thêm "[-/ ]?" sau chữ.
+export const WEB_60_NAME = /\d(?:[A-Za-z]+[-/ ]?60|[-/ ]60|-6)$/i;
 // is60(r): dòng là máy 60 Hz xếp sau khi HSMT không nêu tần số (`silent60` của candidates).
 export function oneSetRows(rows, tierOf = () => 0, is60 = (r) => !!r.silent60) {
   const groups = new Map(), gone = new Set(), idx = new Map(rows.map((r, i) => [r, i]));

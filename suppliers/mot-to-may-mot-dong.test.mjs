@@ -3,7 +3,7 @@
 // hành trình × số xi lanh so với ngưỡng HSMT theo số chữ số thập phân của ngưỡng (roundCompat), không dung sai %.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { candidates, hintsOf, cnSuppliers, oneSetRows, powerAgree, catalogMd } from "./config-bot.mjs";
+import { candidates, hintsOf, cnSuppliers, oneSetRows, powerAgree, catalogMd, WEB_60_NAME } from "./config-bot.mjs";
 
 process.env.GENBID_STD_ENGINE = "0";
 const C = globalThis.GenbidCatalog;
@@ -113,6 +113,13 @@ test("khác nhóm xếp: chỉ gộp khi bảng web ghi Hz hoặc tên tổ máy
   assert.equal(oneSetRows(rowsOf("PWP165", null).map((x) => ({ ...x, u: { ...x.u, freq: null } })), late, () => false).size, 1);
   // Cùng nhóm xếp: điều kiện này không áp.
   assert.equal(oneSetRows(rowsOf("KH-24GF", null)).size, 1);
+  // Số cỡ kết thúc bằng 60 không phải hậu tố 60 Hz: không gộp.
+  for (const g of ["PWP60", "HC-60", "P160", "GF-360", "KP-6"]) assert.equal(oneSetRows(rowsOf(g, null), late, is60).size, 0, g);
+});
+
+test("WEB_60_NAME: hậu tố 60 / -6 phải đứng sau số cỡ", () => {
+  for (const g of ["PWY900-60", "HC34GF60", "P13.5-6", "PWY4500-60", "P13.5 60", "PWC275D-60", "PWY110D-60", "PWY2500TF-60", "HC-10GF-60"]) assert.ok(WEB_60_NAME.test(g), g);
+  for (const g of ["PWP60", "HC-60", "P160", "GF-360", "KP-6", "GF360", "HC-160"]) assert.ok(!WEB_60_NAME.test(g), g);
 });
 
 test("KHÔNG gộp: khác tên tổ máy, hoặc hai dòng cùng là bảng web (không có tờ PDF)", () => {
