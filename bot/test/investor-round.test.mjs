@@ -4,6 +4,7 @@
 // trừ tên trường.
 import test from "node:test";
 import assert from "node:assert/strict";
+import fs from "node:fs";
 import { createRequire } from "node:module";
 const P = createRequire(import.meta.url)("../genbid-hsmt/sync-pure.js");
 
@@ -172,6 +173,56 @@ test("nhận biết cá nhân bằng idTypes / loại hình của trang, không 
   assert.equal(is({ detail: { orgCode: "vnz000055565" }, types }), false); // thiếu cả hai trường: không coi là cá nhân
   assert.equal(is({}), false);
   assert.equal(is({ detail: { idTypes: null, businessType: null } }), false);
+});
+
+// Đo thật 13/12/2026: một đơn vị sự nghiệp có idTypes ",TAX_CODE" (thừa dấu phẩy) từng bị tính là cá nhân.
+test("idTypes dạng danh sách: là đơn vị chỉ khi còn ít nhất một phần và mọi phần là TAX_CODE", () => {
+  const org = { businessType: "NON_BUSINESS_UNIT" };
+  const saved = (detail) => !P.investorIsIndividual({ detail }) && !P.investorKindUnknown({ detail });
+  for (const t of [",TAX_CODE", "TAX_CODE", "TAX_CODE,", " TAX_CODE , ", "tax_code", "TAX_CODE,TAX_CODE"]) {
+    assert.equal(saved({ ...org, idTypes: t }), true, t);
+    assert.equal(saved({ idTypes: t }), true, t + " (không có loại hình)");
+    assert.equal(P.investorIsIndividual({ row: { idTypes: t } }), false, t + " (dòng danh sách)");
+  }
+  for (const t of [",", " , ,", "TAX_CODE,CITIZEN_ID_GIA", "CITIZEN_ID_GIA,TAX_CODE", ",PASSPORT_GIA", "TAX_CODE;CITIZEN_ID_GIA", "TAX_CODE_GIA"]) {
+    assert.equal(saved({ ...org, idTypes: t }), false, t); // loại hình đơn vị cũng không cứu
+    assert.equal(saved({ idTypes: t }), false, t);
+  }
+  assert.equal(saved({ idTypes: "" }), false); // trống và không có loại hình: chưa rõ, không lưu
+  assert.equal(saved({ idTypes: "", businessType: null }), false);
+  assert.equal(saved({ idTypes: ",TAX_CODE", businessType: "HO_KD" }), false); // hộ kinh doanh vẫn không lưu
+});
+
+test("idTypes trống: lưu khi trang ghi rõ loại hình đơn vị; cá nhân / hộ kinh doanh / mã không có trong danh mục thì không", () => {
+  const types = [{ code: "BR", name: "Chi nhánh" }, { code: "HKD_X", name: "Hộ kinh doanh cá thể" }, { code: "CN_X", name: "Cá nhân" }, { code: "NFD_X", name: "Hộ kinh doanh".normalize("NFD") }]; // mã GIẢ
+  const saved = (detail, row, t = types) => !P.investorIsIndividual({ detail, row, types: t }) && !P.investorKindUnknown({ detail, row, types: t });
+  for (const idTypes of [null, "", undefined]) {
+    assert.equal(saved({ idTypes, businessType: "BR" }), true);
+    assert.equal(saved({ idTypes, businessType: "" }, { businessType: "BR" }), true); // loại hình chỉ có ở dòng danh sách
+    for (const b of ["HKD_X", "CN_X", "NFD_X", "HO_KD", "MA_LA", "", " ", null]) assert.equal(saved({ idTypes, businessType: b }), false, String(b));
+  }
+  assert.equal(saved({ idTypes: "TAX_CODE", businessType: "HKD_X" }), false); // hộ kinh doanh có MST
+  assert.equal(saved({ idTypes: "TAX_CODE", businessType: "BR" }, { businessType: "HO_KD" }), false); // hai nguồn lệch: nghi cá nhân thì không lưu
+  assert.equal(saved({ idTypes: "TAX_CODE", businessType: "MA_LA" }), false); // mã lạ, dù có MST: chưa rõ
+  assert.equal(saved({ idTypes: "TAX_CODE", businessType: "BR" }, { businessType: "MA_LA" }), false);
+  assert.equal(saved({ idTypes: "TAX_CODE", businessType: null }), true); // có MST, trang không ghi loại hình: như cũ
+  // Danh mục không tải được (rỗng, hỏng): chỉ mã đơn vị đã biết được lưu, dù có TAX_CODE hay không.
+  for (const t of [[], null, {}, [null], [{ code: "BR" }]]) {
+    for (const idTypes of ["", "TAX_CODE", ",TAX_CODE"]) {
+      for (const b of ["LLC1", "BR", "NON_BUSINESS_UNIT", "SC", "RO"]) assert.equal(saved({ idTypes, businessType: b }, undefined, t), true, b);
+      for (const b of ["HGD", "HO_GD", "HOGIADINH", "HO_CT", "HCT", "MA_LA", "HO_KD", "CA_NHAN"]) assert.equal(saved({ idTypes, businessType: b }, undefined, t), false, b);
+    }
+  }
+  // Tên loại hình: hai dấu cách, "Hộ KD", "Thương nhân cá nhân"; "Hội…" là đơn vị.
+  const named = (name) => saved({ idTypes: "TAX_CODE", businessType: "X1" }, undefined, [{ code: "X1", name }]);
+  for (const n of ["Hộ  kinh doanh", "Hộ KD", "Hộ gia đình", "Thương nhân cá nhân", "CÁ NHÂN"]) assert.equal(named(n), false, n);
+  for (const n of ["Hội đồng quản lý quỹ", "Hợp tác xã", "Doanh nghiệp tư nhân"]) assert.equal(named(n), true, n);
+  // Giấy tờ lệch giữa trang chi tiết và dòng danh sách.
+  assert.equal(saved({ idTypes: "TAX_CODE", businessType: "BR" }, { idTypes: "CITIZEN_ID_GIA" }), false);
+  assert.equal(saved({ idTypes: "", businessType: "BR" }, { idTypes: "CITIZEN_ID_GIA" }), false);
+  const src = fs.readFileSync(new URL("../genbid-hsmt/genbid-sync.js", import.meta.url), "utf8");
+  assert.match(src, /investorKindUnknown\(\{ detail: info, row, types \}\)/);
+  assert.match(src, /!investorKindsLoaded\(types\) && .*throw new Error\("không tải được danh mục loại hình"\)/);
 });
 
 test("mã cá nhân đã xem (chỉ dấu băm, không lưu mã) không bị đọc lại; mã khác vẫn lấy", () => {
