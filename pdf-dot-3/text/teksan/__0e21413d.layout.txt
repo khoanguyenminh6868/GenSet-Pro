@@ -1,0 +1,201 @@
+TJT4F97JD (208 VAC)
+
+60 Hz Mobil Jeneratör
+
+Güç Çıkış Değerleri                                     kVA                                  107
+                                                         kW                                  85
+Standby Güç (ESP)                                       kVA                                  97
+Prime Güç (PRP)                                          kW                                  77
+
+Ebat                                     En x Boy x Yük                       Ağırlık  Yakıt Tankı Ses dB(A)
+                                              (mm)                             (kg)    (lt)       @ 7m
+Kabinli
+Kabinsiz                                   44.5x122x80.7                       4600    145        68
+                                                N/A                             N/A
+                                                                                       N/A        N/A
+
+Sürekli Güç                              Standby Güç                                   Prime Güç
+
+Sabit yük altında sürekli çalışma gücü.  Değişken yük altında sınırlı sürede           Değişken yük altında sürekli çalışma
+Ortalama yük değeri %100 olabilir.       çalışma gücü. Ortalama %70 yük                gücü. Ortalama yük değeri %70
+Aşırı yüklenemez.                        değerinde yılda toplam 200 saat               olmalıdır. 12 saatte 1 saat %10 aşırı
+                                         çalışabilir. Şebeke enerjisi                  yüklenebilir.
+                                         kesintilerinde yedek güç olarak
+                                         kullanılır. Aşırı yüklenemez.
+
+                                                                                             TTDTJT4F97JD20261214TR
+TJT4F97JD (208 VAC)
+
+60 Hz Mobil Jeneratör
+
+Motor                                          lt              JOHN DEERE
+                                              mm              4045HFG04_99
+İmalatçı                                      mm
+Model                                                              Sıralı
+Silindir Düzeni                                lt                    4
+Silindir Sayısı                                lt                   4,5
+Hacim                                        VDC                    4,2
+Bore                                          Hz                     5
+Stroke                                        kW
+Kompresyon Oranı                              lt/h                17,0:1
+Hava Emiş Sistemi                             lt/h            TURBO ŞARJ
+Governor Tipi                                 lt/h             ELEKTRONİK
+Soğutma Sistemi                               lt/h
+Soğutma Sıvı Kapasitesi                       °C                    SU
+Yağlama Yağı Kapasitesi                     m3/min                 3,19
+Elektrik Sistemi                            m3/min                 3,88
+Devir / Frekans 60 Hz                       m3/min                  12
+Maksimum Toplam Çıkış Gücü (Standby 60 Hz)                  1800 rpm / 60 Hz
+Yakıt Sarfiyatı %110 ESP 60 Hz                                     92,1
+Yakıt Sarfiyatı %100 PRP 60 Hz                                     6,47
+Yakıt Sarfiyatı %75 PRP 60 Hz                                      5,88
+Yakıt Sarfiyatı %50 PRP 60 Hz
+Egzoz Gazı Çıkış Sıcaklığı 60 Hz                                     -
+Egzoz Gazı Çıkış Debisi 60 Hz                                        -
+Yanma Hava Debisi 60 Hz                                            810
+Soğutma Hava Debisi 60 Hz                                            -
+                                                                     -
+Alternatör                                                       28181,9
+
+Faz Sayısı                                                           3
+Güç Faktörü                                                         0,8
+Yatak Sayısı                                                       TEK
+Kutup Sayısı                                                         4
+Terminal Uç Sayısı                                                  12
+İzolasyon Sınıfı                                                    H
+Koruma Sınıfı                                                      IP 23
+                                                    AVR (Otomatik Voltaj Regülatörü),
+İkaz Sistemi                                                     Fırçasız
+
+                                                    TTDTJT4F97JD20261214TR
+TJT4F97JD (208 VAC)
+
+60 Hz Mobil Jeneratör
+
+   Standart Ekipmanlar                                                     Opsiyonel Ekipmanlar
+
+Motor                                                                   Teksan'ın sunduğu opsiyonel jeneratör seti ekipmanlarından
+                                                                        bazıları;
+Teksan jeneratör setlerinde ISO 8528, ISO 3046, BS 5514, DIN 6271       ■ Otomatik yakıt dolum sistemi
+standartlarına uygun, düşük yakıt sarfiyatlı, Avrupa emisyon            ■ Çift cidarlı yakıt tankı
+standartlarına uygun Stage 5 emisyon seviyesi, hassas hız ayarı ve      ■ Çift AVR ve PMG’li alternatör
+düzeni sağlayan, yakıt pompasına monteli, mekanik veya elektronik       ■ Senkronizasyon sistemleri
+tip governörlü dünyanın önde gelen son teknoloji ürünü motor            ■ Jeneratör çıkış şalteri
+markaları kullanılmaktadır.                                             ■ Şebeke-jeneratör transfer panosu (otomatik modül ile)
+                                                                        ■ Römork
+Alternatör                                                              ■ Uzaktan izleme
+
+Teksan ürünlerinde gerekli tüm test aşamalarından geçmiş, IEC              Kabin Özellikleri
+60034-1; CEI EN 60034-1; BS 4999-5000; VDE 0530, NF 51-100,111;
+OVE M-10, NEMA MG 1.22. standartlarına uygun, bakım                     T EKS A N KİRA LA M A S ERİS İ kabinleri standart olarak
+gerektirmeyen yataklama sistemine sahip, hassas voltaj ayarı            aşağıdaki özellikleri taşırlar;
+sağlayan elektronik tip voltaj regülatörlü, son teknoloji ürünü, tüm    ■ 2000/14/EC direktiflerine uyumlu, sertifikalı gürültü emisyon
+dünyada kalite, yüksek verimli ve dayanıklılığıyla tercih edilen lider
+alternatör markaları kullanılmaktadır.                                    seviyesi
+                                                                        ■ Kolay taşıma ve istiflemeyi sağlayan forklift cepleri
+Kontrol Panosu                                                          ■ Kabin içerisine gizlenmiş tek nokta kaldırma sistemi
+                                                                        ■ Kolay römork bağlantısına olanak veren şasi tasarımı
+Teksan jeneratör setlerinde kullanılan standart kontrol panoları        ■ Halat ile çekilerek hareket etme olanağı sağlayan şasi çeki
+rahat ve güvenli kullanım sağlar. Tüm ölçülmüş ve istatistiksel
+parametreler, çalışma modları, uyarı ve alarmlar ile jeneratörün          mapası
+durumu kontrol panolarından kolaylıkla izlenebilir. Ön yüzünde          ■ İhtiyaca göre harici ve dahili yakıt depolarından yakıt beslemesini
+elektronik kontrol modülü ve acil durdurma butonu bulunan panelin
+metal gövdesi çelik sacdan imal edilip elektrostatik toz boya ile         sağlayan 3 yollu valf ve entegre quick coupling bağlantıları
+boyanmıştır. Teksan, kaliteli standart panolarının yanı sıra            ■ Dışarıdan yakıt dolumu sağlayan yakıt dolum sistemi
+müşterilerinin özel isteklerine uygun pano tasarım ve çözümleri de      ■ Şasi içerisine entegre yakıt tankı ve taşma havuzu
+sunmaktadır.                                                            ■ Elektromekanik yüzde yakıt seviye göstergesi
+                                                                        ■ Akü devre kesici
+Şasi ve Yakıt Deposu                                                    ■ Kirlenme karşıtı film kaplı sünger
+                                                                        ■ Kabin üzerinde yer alan acil stop butonu
+Jeneratör setinin yükünü taşıyacak özellik ve dayanıklılıkta çelikten   ■ Optimize edilmiş soğutma Performansı ve ses düşümünü
+imal edilen sert yapısal tasarımı ve anti-vibrasyon takozları
+sayesinde titreşim seviyesini minimuma indirgemektedir. Şasilerin         sağlayan Aeroakustik hava cepleri
+hepsi kaldırma mapaları içerir. Tamamı Teksan tarafından üretilen       ■ Yukarıya doğru dizayn edilmiş radyatör hava ve egzoz atışı
+özel Kiralama Jeneratörü şasileri üzerinde forklift cepleri             ■ Radyatöre kolaylıkla su ve antifriz doldurulmasını sağlayan kabin
+bulunmaktadır. Entegre yakıt tankları %75 yükteki çalışmada, ilave
+yakıt ikmaline gerek kalmadan 40 saate kadar sürekli çalışmaya            üstü kapak
+imkan verir.                                                            ■ Kolaylıkla Ad-Blue ekleme imkanı
+                                                                        ■ Korozyona ve paslanmaya karşı güçlendirilmiş boya sistemi
+Soğutma Sistemi                                                         ■ Ses izolasyonu açısından geliştirilmiş performans
+                                                                        ■ Kompakt tasarım sayesinde nakliye kolaylığı
+Kaliteli endüstriyel tip radyatör, genleşme tankı ve soğutucu fandan
+oluşan sistem jeneratör ekipmanlarının uygun ısı derecesinde sabit
+kalmasını sağlar.
+
+Soket Kit ve Powerlocks
+
+Avrupa standartlarında, Operasyonel olarak hızlı kurulum ve
+kullanım sağlayan, kullanıcı dostu elektriksel bağlantı noktaları.
+
+                                                                        TTDTJT4F97JD20261214TR
+TJT4F97JD (208 VAC)
+
+60 Hz Mobil Jeneratör
+
+   Kontrol Cihazı Özellikleri: DSE-7310                                            Önemli Faydalar
+
+■ Yapılandırılabilir güç açma modu                                              ■ Zaman izleme ve bakım periyotları için doğru bilgi sağlar
+■ MPU Hata Gecikmesi                                                            ■ Kullanım kolaylığı için kullanıcı dostu kurulum ve buton
+■ Gelişmiş grafik kullanıcı arayüzü
+■ Gelişmiş PLC Arayüzü                                                            düzeni
+■ MSC ID içinde PLC GenComm geçersiz kılma                                      ■ Tam görünürlük için birden fazla parametre aynı anda
+■ 4 satırlı arkadan aydınlatmalı LCD metin ekranı
+■ Çoklu ekran dilleri                                                             izlenebilme ve görüntülenebilme
+■ Beş yönlü navigasyon menüsü                                                   ■ Kullanıcı esnekliği için çok çeşitli uygulamalara uyacak
+■ LCD alarm göstergesi
+■ Opsiyonel Isıtmalı ekran seçeneği                                               şekilde yapılandırılabilme
+■ Özelleştirilebilir açılış metni ve ekran görüntüleri                          ■ PLC düzenleyici, kullanıcıya özel uygulama
+■ DSENet genişletmeye uyumlu
+■ Veri kaydı                                                                      gereksinimlerini karşılamak için, kullanıcı tarafından
+■ Dahili PLC arayüzü                                                              yapılandırılabilen işlevlere izin verir.
+■ Korumaları devre dışı bırakma özelliği
+■ USB, RS232 ve RS485 kullanarak PC ile yapılandırabilme                        Çok sayıda motor parametresini izleyen modüller, arkadan
+■ PIN korumalı ön panel konfigürasyonu                                          aydınlatmalı LCD ekran, aydınlatılmış LED'ler, uzak PC ve
+■ Güç tasarrufu modu                                                            SMS metin uyarıları (harici modem ile), kapatma ve motor
+■ Jeneratör 3 faz algılama ve koruma                                            durumu bilgilerini görüntüleyebilme.
+■ Jeneratör akım ve güç görüntüleme (kW, kvar, kVA, pf)                         DSE7310, elektronik (CAN) ve elektronik olmayan (manyetik
+■ kW, kVAr, aşırı yük ve ters güç alarmları                                     toplama/alternatör algılama) motorlarla uyumludur ve çok
+■ Aşırı akım koruması                                                           sayıda esnek giriş, çıkış ve kapsamlı motor korumaları
+■ Dengesiz yük koruması                                                         sunar, böylece sistem en zorlu endüstri gereksinimlerini
+■ Toprak kaçağı koruması                                                        karşılayacak şekilde kolayca uyarlanabilir
+■ butonlar vasıtası ile şalter kontrolü
+■ CAN bağlantısı çalışırken konfigüre edilebilir yakıt ve çalıştırma çıkışları  TKapsamlı özellikler listesi, gelişmiş olay ve performans
+■ yapılandırılabilir 6 DC çıkış                                                 izleme, uzaktan iletişim ve PLC işlevselliğini içerir. RS232
+■ yapılandırılabilir 2 voltajsız röle çıkışı                                    veya RS485 iletişimi kullanan DSE7310 MKII'de artık yedekli
+■ Yapılandırılabilir 6 analog/dijital giriş                                     çalışma ve bekleme mevcuttur. Bu, gerçek motor çalışma
+■ 0 V - 10 V ve 4 mA - 20 mA sensör desteği                                     saati dengeleme gibi daha gelişmiş özelliklerle daha basit ve
+■ Yapılandırılabilir 8 dijital giriş                                            daha rahat bir kurulum sağlar.
+■ Yapılandırılabilir 5 kademe dummy lod ve yük atma çıkışları
+■ Tek varyantta CAN, MPU ve alternatör frekansı hız algılama                    Modüller, DSE Configuration Suite PC yazılımı kullanılarak
+■ Gerçek zamanlı saat                                                           kolayca yapılandırılabilir. Seçilebilen ön panel düzenlemesi
+■ Manuel ve otomatik yakıt pompası kontrolü                                     de mevcuttur.
+■ Motor ön ısıtma ve ısıtma sonrası fonksiyonları
+■ Motor çalışma zamanı programlayıcısı
+■ Başlatma ve durdurma için motor rölanti kontrolü
+■ Fuel Yakıt kullanım ekranı ve düşük yakıt seviyesi alarmı
+■ eş zamanlı RS232 ve RS485 haberleşme portlarının kullanımı
+■ Doğru motor saati dengelemesi için RS232 veya RS485 kullanarak
+
+  gerçek yedekli bekleme
+■ Yapılandırılabilir MODBUS sayfaları ile MODBUS RTU desteği.
+■ SMS mesajlaşma (ilave harici modem gereklidir)
+■ mesajlaşma yoluyla start ve stop özelliği
+■ Yapılandırılabilir 3 bakım alarmı
+■ Tier 4 motor desteği de dahil, çeşitli CAN motorlarıyla uyumludur
+■ Basitleştirilmiş yapılandırma için DSE Configuration Suite PC Yazılımını
+
+  kullanır
+■ Lisanssız PC yazılımı
+■ IP65 derecesi (birlikte verilen conta ile) ile su girişine karşı daha fazla
+
+  dirençlidir
+■ Modüller, MODBUS RTU kullanılarak bina yönetim sistemlerine (BMS)
+
+  entegre edilebilir
+
+■ Teknik bilgi ve değerler ISO8528, ISO3046, NEMA MG1.22, IEC 600341, BS 4999-5000, VDE 0530 standartlarına uygundur.
+■ ISO9001, ISO14001, ISO 45001, TSE, CE standartlarına uygun olarak üretim yapılmaktadır.
+■ Teksan ürünlerini sürekli geliştirmektedir. Buna bağlı olarak bu dokümanda yer alan bilgiler haber vermeksizin değiştirme hakkına sahiptir.
+
+TBA: Bilgi İsteyiniz TBD: Araştırılıyor NA: Bilgi Yok N/A: Uygulanamaz TTDTJT4F97JD20261214TR
+

@@ -1,0 +1,211 @@
+TJ30-RPE (400 VAC)
+50 Hz Mobil Jeneratör
+Güç Çıkış Değerleri
+| Standby Güç (ESP) | kVA | 33
+| kW | 26
+| Prime Güç (PRP) | kVA | 30
+| kW | 24
+| Ebat | En x Boy x Yük
+| Ağırlık | Yakıt Tankı
+Ses dB(A)
+| (mm) | (kg)
+| (lt) | @ 7m
+| Kabinli | 1130 x 2800 x 1690 | 1376 | 270
+TBA
+| Kabinsiz | N/A | N/A | N/A | N/A
+| Sürekli Güç | Standby Güç
+Prime Güç
+| Sabit yük altında sürekli çalışma gücü. | Değişken yük altında sınırlı sürede
+Değişken yük altında sürekli çalışma
+| Ortalama yük değeri %100 olabilir. | çalışma gücü.Ortalama %70yük | gücü.Ortalama yük değeri %70
+| Aşırı yüklenemez. | değerinde yılda toplam 200 saat | olmalıdır.12saatte 1saat %10aşırı
+| çalışabilir. Şebeke enerjisi | yüklenebilir.
+kesintilerinde yedek güç olarak
+kullanılır.Aşırı yüklenemez.
+TTDTJ30-RPE20261214TR
+TJ30-RPE (400 VAC)
+50 Hz Mobil Jeneratör
+Motor
+| İmalatçı | PERKINS
+| Model | 1103A-33G
+| Silindir Düzeni | SIRALI
+| Silindir Sayısı | 3
+| Hacim | lt | 3,3
+| Bore | mm | 105
+| Stroke | mm | 127
+| Kompresyon Oranı | 19,25:1
+| Hava Emiş Sistemi | DOĞAL EMİŞ
+| Governor Tipi | MEKANİK
+| Soğutma Sistemi | SU
+| Soğutma Sıvı Kapasitesi | lt | 10,2
+| Yağlama Yağı Kapasitesi | lt | 7,9
+| Elektrik Sistemi | VDC | 12
+| Devir / Frekans 50 Hz | rpm | 1500 rpm / 50 Hz
+| Maksimum Toplam Çıkış Gücü(Standby50Hz) | kW | 31
+| Yakıt Sarfiyatı %110 ESP 50 Hz | lt/h | 7,9
+| Yakıt Sarfiyatı %100 PRP 50 Hz | lt/h | 7,1
+| Yakıt Sarfiyatı %75 PRP 50 Hz | lt/h | 5,4
+| Yakıt Sarfiyatı %50 PRP 50 Hz | lt/h | 3,9
+| Egzoz Gazı Çıkış Sıcaklığı 50 Hz | °C | 520
+| Egzoz Gazı Çıkış Debisi 50 Hz | m3/min | 5,8
+| Yanma Hava Debisi 50 Hz | m3/min | 2,15
+| Soğutma Hava Debisi 50 Hz | m3/min | 53
+Alternatör
+| Faz Sayısı | 3
+| Güç Faktörü | 0,8
+| Yatak Sayısı | TEK
+| Kutup Sayısı | 4
+| Terminal Uç Sayısı | 12
+| İzolasyon Sınıfı | H
+| Koruma Sınıfı | IP 23
+| İkaz Sistemi | A
+| VR | (O
+| t | o
+| m | atik Voltaj
+| R | egülat
+| ö | rü),
+Fırçasız
+| TTDTJ30-RPE20261214T | R
+TJ30-RPE (400 VAC)
+50 Hz Mobil Jeneratör
+| Standart Ekipmanlar | Opsiyonel Ekipmanlar
+| Motor | Teksan'ın sunduğu opsiyonel jeneratör seti ekipmanlarından
+bazıları;
+| Teksan jeneratör setlerinde ISO 8528, ISO 3046, BS 5514, DIN 6271 | ■ Otomatik yakıt dolum sistemi
+| standartlarına uygun, düşük yakıt sarfiyatlı, Avrupa emisyon | ■ Çift cidarlı yakıt tankı
+| standartlarına uygun Stage 5 emisyon seviyesi, hassas hız ayarı ve | ■ Çift AVR ve PMG’li alternatör
+| düzeni sağlayan, yakıt pompasına monteli, mekanik veya elektronik | ■ Senkronizasyon sistemleri
+| tip governörlü dünyanın önde gelen son teknoloji ürünü motor | ■ Jeneratör çıkış şalteri
+| markaları kullanılmaktadır. | ■ Şebeke-jeneratör transfer panosu (otomatik modül ile)
+| Alternatör | ■ Römork
+■ Uzaktan izleme
+Teksan ürünlerinde gerekli tüm test aşamalarından geçmiş, IEC
+60034-1; CEI EN 60034-1; BS 4999-5000; VDE 0530, NF 51-100,111;
+OVEM-10, NEMA MG 1.22.standartlarına uygun, bakım
+gerektirmeyen yataklama sistemine sahip, hassas voltaj ayarı
+sağlayan elektronik tip voltaj regülatörlü, son teknoloji ürünü, tüm
+dünyada kalite, yüksek verimli ve dayanıklılığıyla tercih edilen lider
+alternatör markaları kullanılmaktadır.
+Kontrol Panosu
+Teksan jeneratör setlerinde kullanılan standart kontrol panoları
+rahat ve güvenli kullanım sağlar.Tüm ölçülmüş ve istatistiksel
+parametreler, çalışma modları, uyarı ve alarmlar ile jeneratörün
+durumukontrol panolarındankolaylıkla izlenebilir.Önyüzünde
+elektronik kontrol modülü ve acil durdurma butonu bulunan panelin
+metal gövdesi çelik sacdan imal edilip elektrostatik toz boya ile
+| boyanmıştır.Teksan, kaliteli standart panolarınınyanı sıra | Kabin Özellikleri
+müşterilerinin özel isteklerine uygun pano tasarım ve çözümleri de
+| sunmaktadır. | TEKSAN KİRALAMA SERİSİ kabinleri standart olarak
+| Şasi ve Yakıt Deposu | aşağıdaki özellikleri taşırlar;
+■ 2000/14/EC direktiflerine uyumlu, sertifikalı gürültü emisyon
+| Jeneratör setinin yükünü taşıyacak özellik ve dayanıklılıkta çelikten | seviyesi
+| imal edilen sert yapısal tasarımı ve anti-vibrasyon takozları | ■ Kolaytaşıma ve istiflemeyi sağlayanforklift cepleri
+| sayesinde titreşim seviyesini minimuma indirgemektedir.Şasilerin | ■ Kabin içerisine gizlenmiş tek nokta kaldırma sistemi
+| hepsi kaldırma mapaları içerir.Tamamı Teksantarafındanüretilen | ■ Kolayrömork bağlantısına olanak verenşasi tasarımı
+| özel Kiralama Jeneratörü şasileri üzerinde forklift cepleri | ■ Halat ile çekilerek hareket etme olanağı sağlayan şasi çeki
+| bulunmaktadır.Entegre yakıt tankları %75yükteki çalışmada, ilave | mapası
+| yakıt ikmaline gerek kalmadan 40 saate kadar sürekli çalışmaya | ■ İhtiyaca göre harici ve dahili yakıt depolarından yakıt beslemesini
+| imkan verir. | sağlayan3yolluvalf ve entegre quick couplingbağlantıları
+■ Dışarıdan yakıt dolumu sağlayan yakıt dolum sistemi
+| Soğutma Sistemi | ■ Şasi içerisine entegre yakıt tankı ve taşma havuzu
+■ Elektromekanik yüzde yakıt seviye göstergesi
+| Kaliteli endüstriyel tip radyatör, genleşme tankı ve soğutucu fandan | ■ Akü devre kesici
+| oluşan sistem jeneratör ekipmanlarının uygun ısı derecesinde sabit | ■ Kirlenme karşıtı film kaplı sünger
+| kalmasını sağlar. | ■ Kabin üzerinde yer alan acil stop butonu
+| Soket Kit ve Powerlocks | ■ Optimize edilmiş soğutma Performansı ve ses düşümünü
+sağlayan Aeroakustik hava cepleri
+■ Yukarıya doğru dizayn edilmiş radyatör hava ve egzoz atışı
+| Avrupa standartlarında, Operasyonel olarak hızlı kurulum ve | ■ Radyatöre kolaylıkla su ve antifriz doldurulmasını sağlayan kabin
+| kullanım sağlayan, kullanıcı dostu elektriksel bağlantı noktaları. | üstü kapak
+■ Kolaylıkla Ad-Blue ekleme imkanı
+■ Korozyona ve paslanmaya karşı güçlendirilmiş boya sistemi
+■ Ses izolasyonu açısından geliştirilmiş performans
+■ Kompakt tasarım sayesinde nakliye kolaylığı
+TTDTJ30-RPE20261214TR
+TJ30-RPE (400 VAC)
+50 Hz Mobil Jeneratör
+Kontrol Cihazı Özellikleri: DSE-7310
+| ■ | Yapılandırılabilir güç açma modu
+| ■ | MPU Hata Gecikmesi
+| ■ | Gelişmiş grafik kullanıcı arayüzü
+| ■ | Gelişmiş PLC Arayüzü
+| ■ | MSC ID içinde PLC GenComm geçersiz kılma
+| ■ | 4 satırlı arkadan aydınlatmalı LCD metin ekranı
+| ■ | Çoklu ekran dilleri
+| ■ | Beş yönlü navigasyon menüsü
+| ■ | LCD alarm göstergesi
+| ■ | Opsiyonel Isıtmalı ekran seçeneği
+| ■ | Özelleştirilebilir açılış metni ve ekran görüntüleri
+| ■ | DSENet genişletmeye uyumlu
+| ■ | Veri kaydı
+| ■ | Dahili PLC arayüzü
+Önemli Faydalar
+| ■ | Korumaları devre dışı bırakma özelliği
+| ■ | USB, RS232 ve RS485 kullanarak PC ile yapılandırabilme
+| ■ | PIN korumalı ön panel konfigürasyonu
+| ■ | Zaman izleme ve bakım periyotları için doğru bilgi sağlar
+| ■ | Güç tasarrufu modu
+| ■ | Kullanım kolaylığı için kullanıcı dostu kurulum ve buton
+| ■ | Jeneratör 3 faz algılama ve koruma
+düzeni
+| ■ | Jeneratör akım ve güç görüntüleme (kW, kvar, kVA, pf)
+| ■ | Tam görünürlük için birden fazla parametre aynı anda
+| ■ | kW, kVAr, aşırı yük ve ters güç alarmları
+izlenebilme ve görüntülenebilme
+| ■ | Aşırı akım koruması
+| ■ | Kullanıcı esnekliği için çok çeşitli uygulamalara uyacak
+| ■ | Dengesiz yük koruması
+şekilde yapılandırılabilme
+| ■ | Toprak kaçağı koruması
+| ■ | PLC düzenleyici, kullanıcıya özel uygulama
+| ■ | butonlar vasıtası ile şalter kontrolü
+gereksinimlerini karşılamak için, kullanıcı tarafından
+| ■ | CAN bağlantısı çalışırken konfigüre edilebilir yakıt ve çalıştırma çıkışları
+yapılandırılabilen işlevlere izin verir.
+| ■ | yapılandırılabilir 6 DC çıkış
+| ■ | yapılandırılabilir 2 voltajsız röle çıkışı
+Çok sayıda motor parametresini izleyen modüller, arkadan
+| ■ | Yapılandırılabilir 6 analog/dijital giriş
+aydınlatmalı LCD ekran, aydınlatılmış LED'ler, uzak PC ve
+| ■ | 0 V - 10 V ve 4 mA - 20 mA sensör desteği
+SMS metin uyarıları (harici modem ile), kapatma ve motor
+| ■ | Yapılandırılabilir 8 dijital giriş
+durumu bilgilerini görüntüleyebilme.
+| ■ | Yapılandırılabilir 5kademe dummylodve yük atma çıkışları | DSE7310, elektronik (CAN) ve elektronik olmayan (manyetik
+| ■ | Tek varyantta CAN, MPU ve alternatör frekansı hız algılama
+toplama/alternatör algılama) motorlarla uyumludur ve çok
+| ■ | Gerçek zamanlı saat
+sayıda esnek giriş, çıkış ve kapsamlı motor korumaları
+| ■ | Manuel ve otomatik yakıt pompası kontrolü
+sunar, böylece sistem en zorlu endüstri gereksinimlerini
+| ■ | Motor ön ısıtma ve ısıtma sonrası fonksiyonları
+karşılayacak şekilde kolayca uyarlanabilir
+| ■ | Motor çalışma zamanı programlayıcısı
+| ■ | Başlatma ve durdurma için motor rölanti kontrolü
+TKapsamlı özellikler listesi, gelişmiş olayve performans
+| ■ | Fuel Yakıt kullanım ekranı ve düşük yakıt seviyesi alarmı | izleme, uzaktaniletişim ve PLCişlevselliğini içerir.RS232
+| ■ | eş zamanlı RS232 ve RS485 haberleşme portlarının kullanımı | veya RS485 iletişimi kullanan DSE7310 MKII'de artık yedekli
+| ■ | Doğru motor saati dengelemesi için RS232 veya RS485 kullanarak
+çalışma ve bekleme mevcuttur.Bu, gerçek motor çalışma
+| gerçek yedekli bekleme | saati dengeleme gibi daha gelişmiş özelliklerle daha basit ve
+| ■ | Yapılandırılabilir MODBUS sayfaları ile MODBUS RTU desteği.
+daha rahat bir kurulum sağlar.
+| ■ | SMS mesajlaşma (ilave harici modem gereklidir)
+| ■ | mesajlaşma yoluyla start ve stop özelliği
+Modüller, DSEConfigurationSuite PCyazılımı kullanılarak
+| ■ | Yapılandırılabilir 3 bakım alarmı
+kolayca yapılandırılabilir.Seçilebilenönpanel düzenlemesi
+| ■ | Tier 4motor desteği de dahil, çeşitli CAN motorlarıyla uyumludur
+de mevcuttur.
+| ■ | Basitleştirilmiş yapılandırma içinDSEConfigurationSuite PCYazılımını
+kullanır
+| ■ | Lisanssız PC yazılımı
+| ■ | IP65 derecesi (birlikte verilen conta ile) ile su girişine karşı daha fazla
+dirençlidir
+| ■ | Modüller, MODBUS RTU kullanılarak bina yönetim sistemlerine (BMS)
+entegre edilebilir
+■ TeknikbilgivedeğerlerISO8528,ISO3046,NEMAMG1.22,IEC600341,BS4999-5000,VDE0530standartlarınauygundur.
+■ ISO9001,ISO14001,ISO45001,TSE,CEstandartlarınauygunolaraküretimyapılmaktadır.
+■ Teksanürünlerinisürekligeliştirmektedir.Bunabağlıolarakbudokümandayeralanbilgilerhabervermeksizindeğiştirmehakkınasahiptir.
+| TBA: Bilgi İsteyiniz | TBD: Araştırılıyor
+| NA: Bilgi Yok | N/A: Uygulanamaz | TTDTJ30-RPE20261214TR
