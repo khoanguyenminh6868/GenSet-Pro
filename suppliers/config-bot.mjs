@@ -5405,6 +5405,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     altAttrChecks(c, result.requirements || [], altAttrs, factsOf(c, "alternator"));
     makerSheetChecks(c, result.requirements || [], { engine: factsOf(c, "engine"), alternator: factsOf(c, "alternator") }, { hsmtCompr });
     comprChecks(c, result.requirements || [], factsOf(c, "engine"), { hsmtCompr, comprReq: comprRun.req });
+    govChecks(c, result.requirements || [], factsOf(c, "engine"));
     khoaRules(c, result.requirements || [], row, { origin });
     originChecks(c, result, result.originGenset || origin, sup);
     madeChecks(c, result.requirements || [], row, built);
@@ -5413,6 +5414,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     makerCtlChecks(c, result.requirements || []);
     makerAltChecks(c, result.requirements || [], altNeed, { sourcesDir });
     altSheetChecks(c, result.requirements || []);
+    altModelChecks(c, result.requirements || []);
     if (namedHere) NG.brandLicensedChecks(c, result.requirements || [], namedHere, NG.namedHit(c, namedHere, namedCtx), (id) => sup.get(id));
     comboChecks(c, { combo, row: rowOf(c.genset?.src || c.engine?.src), engFacts: [...factsOf(c, "engine"), ...ratingsFor(RT.eng, c.engine?.model)], altFacts: factsOf(c, "alternator"), altRatings: ratingsFor(RT.alt, c.alternator?.model), altKva: c.alternator?.model ? altKva.get(CAT.keyOf(c.alternator.model)) || [] : [], reqs: result.requirements || [], phase: setPhaseOf(c) });
     // Last of all: a met / not met resting on a one-source value is "cần xác nhận" (Khoa 24/11/2026: never met).
@@ -7431,7 +7433,8 @@ export function clarifyOf(result, hsmtText, combo, problems = [], { scan = true 
 }
 // A configuration with no controller, when the HSMT asks for one, is "not met" on the controller (Khoa, 2026-11-02):
 // its controller checks would all be "unclear", which ranked it above configurations that offer one but miss a point
-// elsewhere. The check is written by the code and shown like the others.
+// elsewhere. The check is written by the code and shown like the others. A configuration that names its controller (model
+// or make) with no source in the system: the same check "chưa rõ" (Khoa 13/12/2026, noController).
 export const NO_CONTROLLER = "Bộ điều khiển của cấu hình";
 // Đồng bộ thương hiệu (Khoa, 2026-11-06, IB2600594596: HSMT "đồng bộ 02 trong 03 bộ phận chính (động cơ, đầu phát, bộ
 // điều khiển) bởi nhà sản xuất máy phát điện", the suggestion gave Cummins + Nianfeng + SmartGen sets of a Chinese
@@ -7527,9 +7530,21 @@ function noController(c, reqs) {
   const has = !!c.controller?.model && !c.controller.unverified, mine = (x) => x.byCode && (x.item === NO_CONTROLLER || x.item === "Bảng điều khiển của cấu hình");
   // A controller added later (Tìm NCC's check) takes the code's check away again.
   if (has) { if ((c.checks || []).some(mine)) c.checks = c.checks.filter((x) => !mine(x)); return; }
-  if (!reqs.some((r) => r.part === "controller" && r.level !== "option") || (c.checks || []).some(mine)) return;
-  c.checks = [{ item: NO_CONTROLLER, requirement: "Có bộ điều khiển đáp ứng các yêu cầu bộ điều khiển của HSMT", offered: "Không có bộ điều khiển nào có nguồn trong cấu hình này",
-    part: "controller", level: "core", status: "not_met", byCode: true, note: "Code ghi: cấu hình không có bộ điều khiển nên tính là không đạt ở bộ điều khiển." }, ...(c.checks || [])];
+  if (!reqs.some((r) => r.part === "controller" && r.level !== "option")) return;
+  // A controller the configuration names (its model, or only its make) that the system has no sheet / source for is
+  // "chưa rõ", not "không đạt" (Khoa 13/12/2026, chua-ro-ba-ca ca 1: IB2600581977 Deutz SQHD275 DSE8610, IB2600604739
+  // Mitsubishi MB-M900 "Deep Sea"): only a configuration that says nothing of its controller is not met. Written again on
+  // every run (Tìm NCC may name one later; check twice = once).
+  const model = String(c.controller?.model || "").trim(), make = String(c.controller?.make || "").trim();
+  const named = model || make ? `${model ? `${model}${make && !norm(model).includes(norm(make)) ? ` (${make})` : ""}` : `hãng ${make}`}` : "";
+  const x = named
+    ? { item: NO_CONTROLLER, requirement: "Có bộ điều khiển đáp ứng các yêu cầu bộ điều khiển của HSMT", offered: `Bộ điều khiển ${named}: hệ thống chưa có tờ thông số / nguồn chứng minh`,
+      part: "controller", level: "core", status: "unclear", byCode: true, note: `Code ghi: cấu hình có ${model ? "tên" : "hãng"} bộ điều khiển (${named}) nhưng hệ thống chưa có tờ / nguồn chứng minh nên chưa rõ, không tính là không đạt (Khoa 13/12/2026).` }
+    : { item: NO_CONTROLLER, requirement: "Có bộ điều khiển đáp ứng các yêu cầu bộ điều khiển của HSMT", offered: "Không có bộ điều khiển nào có nguồn trong cấu hình này",
+      part: "controller", level: "core", status: "not_met", byCode: true, note: "Code ghi: cấu hình không có bộ điều khiển nên tính là không đạt ở bộ điều khiển." };
+  const old = (c.checks || []).find(mine);
+  if (old && old.item === NO_CONTROLLER && old.status === x.status && old.offered === x.offered) return;
+  c.checks = [x, ...(c.checks || []).filter((y) => !mine(y))];
 }
 // The requirements a genset table's header or row answers for every set in it: frequency ("50HZ"), phases ("3Phase 4Wire"),
 // power factor ("PF=0.8") and voltage ("400/230V", only when the HSMT's figures are the header's). The agent left them
@@ -8101,9 +8116,7 @@ const SHEET_CMP = {
   displacement: (v, req) => { const n = figsOf(v)[0], cc = /cc|ml|cm3|cm³/i.test(v); return bound(n == null ? null : cc ? n / 1000 : n, limOf(req), req); },
   // The count only: a requirement that also asks the arrangement (thẳng hàng, chữ V) is not compared.
   cylinders: (v, req) => (/th[ẳa]ng\s*h[àa]ng|ch[ữu]\s*V|in-?\s*line|\bV\s?-?\d|\bL\s?\d/i.test(req) ? null : bound(figsOf(v)[0], limOf(req), req)),
-  governor: (v, req) => { const el = /đi[ệe]n\s*t[ửu]|electr/i, me = /c[ơo]\s*kh[íi]|mechan/i, ve = /electr|\bECU\b|电子|电喷/i, vm = /mechan|机械/i;
-    const want = el.test(req) && !me.test(req) ? "e" : me.test(req) && !el.test(req) ? "m" : null, got = ve.test(v) && !vm.test(v) ? "e" : vm.test(v) && !ve.test(v) ? "m" : null;
-    return want && got ? want === got : null; },
+  governor: (v, req) => { const want = govWant(req), got = govKind(v); return want && got ? want === got : null; },
   aspiration: (v, req) => { const want = /t[ăa]ng\s*[áa]p|turbo/i.test(req) && !/h[úu]t\s*kh[íi]\s*t[ựu]\s*nhi[êe]n|natural/i.test(req);
     const got = /turbo|增压|charged/i.test(v) ? true : /natural|自然|\bNA\b/i.test(v) ? false : null; return want && got != null ? got : null; },
   alt_insulation: (v, req) => { const ls = [...req.matchAll(/(?:class|c[ấa]p|lo[ạa]i|c[áa]ch\s*đi[ệe]n)\s*([BFHC])\b/gi)].map((m) => m[1].toUpperCase()), got = SHEET_CLASS(v);
@@ -8111,6 +8124,48 @@ const SHEET_CMP = {
   alt_efficiency: (v, req) => (/%/.test(req) ? bound(figsOf(v)[0], limOf(req), req) : null),
 };
 const PART_OF_CODE = (code) => (code.startsWith("alt_") ? "alternator" : "engine");
+// ---------- Model đầu phát HSMT nêu đích danh (Khoa 13/12/2026, chua-ro-ba-ca ca 3) ----------
+// The HSMT names an alternator model ("Model: TAL-A44-J", IB2600609805) and the configuration's alternator is another model: the
+// check is "chưa rõ" with the note that the supplier must show it is equivalent, even when the HSMT writes no "hoặc tương đương".
+// Only the model's own requirement (code alt_model): the make / origin of the alternator (alt_make, alt_origin) and its figures
+// (power, insulation...) are judged as before. A configuration whose alternator IS the named model, or that has none: as it is.
+export const ALT_EQUIV_NOTE = "NCC phải chứng minh đầu phát chào tương đương model HSMT nêu (Khoa 13/12/2026).";
+export function altModelChecks(c, reqs) {
+  const model = String(c.alternator?.model || "").trim();
+  if (!model) return c;
+  for (const r of reqs || []) {
+    if (codeOf(r) !== "alt_model" || (r.part && r.part !== "alternator")) continue;
+    const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item));
+    if (!x || x.status !== "not_met" || x.parts?.length || modelNamed(reqTxt(r), model)) continue;
+    Object.assign(x, { status: "unclear", altEquiv: true, note: [x.note, `Code ghi: HSMT nêu model đầu phát "${r.requirement || r.quote}", cấu hình dùng đầu phát ${model}: chưa rõ, ${ALT_EQUIV_NOTE}`].filter(Boolean).join(" ") });
+  }
+  return c;
+}
+// ---------- Bộ điều tốc: nguồn mâu thuẫn cơ ↔ điện tử = chưa rõ (Khoa 13/12/2026, chua-ro-ba-ca ca 2) ----------
+// The governor an HSMT asks ("e" điện tử / electronic, "m" cơ khí / mechanical, null: both or neither) and the one a value
+// states (the same, null: both, neither). One reading for makerSheetChecks (SHEET_CMP.governor) and govChecks.
+export function govWant(req) { const t = String(req || ""), el = /đi[ệe]n\s*t[ửu]|electr/i, me = /c[ơo]\s*kh[íi]|mechan/i; return el.test(t) && !me.test(t) ? "e" : me.test(t) && !el.test(t) ? "m" : null; }
+export function govKind(v) { const t = String(v || ""), ve = /electr|\bECU\b|电子|电喷/i, vm = /mechan|机械/i; return ve.test(t) && !vm.test(t) ? "e" : vm.test(t) && !ve.test(t) ? "m" : null; }
+const GOV_VI = { e: "điện tử", m: "cơ khí" };
+// A governor check "không đạt" (the agent's, or another rule's that is not the maker's sheet) of an engine whose sources (every
+// supplier row and sheet naming it: factsOf engine, key "gov") give BOTH kinds: "chưa rõ", naming each source, as the rule of
+// sources that disagree does for the compression ratio (comprChecks). Every source of the other kind than the HSMT asks (or one
+// kind only): left as it is. A check by the maker's sheet (makerSheetChecks "to-hang"), by version or by parts: left as it is.
+export function govChecks(c, reqs, facts = []) {
+  for (const r of reqs || []) {
+    if (codeOf(r) !== "governor" || (r.part && r.part !== "engine") || !c.engine?.model) continue;
+    const want = govWant(r.requirement) || govWant(r.quote);
+    const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item));
+    if (!want || !x || x.status !== "not_met" || x.rule === "to-hang" || x.version || x.parts?.length) continue;
+    const list = (facts || []).filter((f) => f.key === "gov").map((f) => ({ k: govKind(f.value), value: String(f.value).trim(), supplierId: f.supplierId, n: f.n, line: f.line }));
+    const kinds = new Set(list.map((f) => f.k).filter(Boolean));
+    if (!(kinds.has("e") && kinds.has("m"))) continue;
+    const each = list.filter((f) => f.k).map((f) => `${f.value} (${f.supplierId}${f.n != null ? ` [${f.n}]` : ""})`).join("; ");
+    Object.assign(x, { status: "unclear", conflict: true, govConflict: list.filter((f) => f.k).map((f) => ({ kind: f.k, supplierId: f.supplierId, n: f.n, line: f.line })),
+      note: [x.note, `Code ghi: HSMT yêu cầu điều tốc ${GOV_VI[want]}; các nguồn của động cơ ${c.engine.model} ghi khác nhau (cơ khí ↔ điện tử): ${each}; chưa rõ, cần nhà cung cấp xác nhận bản giao (Khoa 13/12/2026).`].filter(Boolean).join(" ") });
+  }
+  return c;
+}
 export function makerSheetChecks(c, reqs, facts = {}, { hsmtCompr = null } = {}) {
   for (const r of reqs) {
     const exact = r.code === "compression" ? comprExactOf(r, hsmtCompr) : null;

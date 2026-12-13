@@ -72,6 +72,13 @@ NAMING["sanq-power"] = (file) => ({ group: file, variant: "", byText: true,
 NAMING["landtop-fuzhou"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(g) || (/^[A-Za-z0-9]{10}\.pdf$/.test(file) && !/^LTP/i.test(file)) }; };
 NAMING["voltgent"] = byFile;
 NAMING["pauway-tianjin"] = byFile;
+// PDF đợt 2: long-gen "CATALOGUE-GENSET-LGFS-187.pdf" names the set (byFile); mecca "MC110YT+Generator+Set+Technical+Data-….pdf" too.
+// uleengen names a power and an engine make ("100KVA-Cummins-diesel-generator-specification.pdf"), never the set: the sheet's own
+// text names it (the reader's "| GENERATOR | UC100GFS"). `fits` gets the set and the engine only: it checks the file name's shape;
+// that the file's power and engine make are the sheet's is checked on every stored sheet by pdf-dot-2.test.mjs.
+NAMING["long-gen"] = (file) => byFile(file.replace(/^CATALOGUE-GENSET-/i, ""));
+NAMING["mecca-power"] = byFile;
+NAMING["uleengen"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^\d+(\.\d+)?(KVA|KW)-[A-Za-z]+-diesel-generator-(specification|silent|standby)\.pdf$/i.test(file) });
 // powerzoo (PDF đợt 1b tiếp): "B100P5+(4M10G110+5)-aidljBpiKirloSRklrkrioikn.pdf", "C40P5-4BT3.9-G1-aidpo….pdf",
 // "YC150P5（YC6B205L-D20）50Hz-aidll….pdf": the name begins with the set the sheet prints (byFile), and the engine the name
 // writes after it must be the one the sheet prints (as agg's sheets of another set's template: "Y9P5（3TNV76-GGE）" printing
