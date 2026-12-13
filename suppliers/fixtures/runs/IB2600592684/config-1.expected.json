@@ -122,29 +122,6 @@
    "unverifiedChecks": 0,
    "notMet": [],
    "lossWarn": []
-  },
-  {
-   "rank": 6,
-   "engine": "Hyundai DM01VP",
-   "alternator": "Leroy-Somer TAL-A42-C",
-   "controller": "Deep Sea DSE6020 MKII",
-   "named": "equivalent",
-   "suppliers": [
-    "jet-power:104"
-   ],
-   "checks": {
-    "genset": "5/0/3/6",
-    "engine": "0/2/11/0",
-    "alternator": "3/1/4/0",
-    "controller": "4/0/1/0"
-   },
-   "unverifiedChecks": 0,
-   "notMet": [
-    "Số xi lanh",
-    "Dung tích xi lanh",
-    "Kích từ đầu phát (PMG / AREP)"
-   ],
-   "lossWarn": []
   }
  ]
 }
