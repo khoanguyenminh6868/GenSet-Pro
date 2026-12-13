@@ -77,3 +77,16 @@ test("genlitec n1010 / n1012: chỉ bỏ ô 85 x110, giữ 4 xi lanh và 2.3 L",
   const e = one(recs, 1041, "engine");
   assert.deepEqual([spec(e, "cyl"), spec(e, "disp"), spec(e, "bore")], [[], [], []]);
 });
+
+test("fdk-energy: 9 tờ chạy lại bộ đọc, datasheets/ = đọc lại chữ sources/ = cn/ (dòng \"| Engine Manufacturer | Cummins\")", () => {
+  const ds = JSON.parse(fs.readFileSync(path.join(ROOT, "datasheets", "fdk-energy.json"), "utf8"));
+  const cn = JSON.parse(fs.readFileSync(path.join(ROOT, "cn", "fdk-energy.json"), "utf8"));
+  for (const n of [1034, 1042, 1043, 1044, 1048, 1324, 1327, 1328, 1332]) {
+    const md = fs.readFileSync(path.join(ROOT, "sources", "fdk-energy", `${n}.md`), "utf8");
+    const o = C.sheetPick("fdk-energy", md.slice(md.indexOf("\n\n") + 2).replace(/\n$/, "").split("\n"));
+    const d = ds.filter((t) => t.n === n), c = cn.specTables.filter((t) => t.n === n);
+    assert.equal(d.length, 1); assert.equal(c.length, 1);
+    assert.deepEqual(d[0].rows, o.rows, `n${n}`); assert.deepEqual(c[0].rows, o.rows, `n${n}`);
+    assert.ok(o.rows.includes("| Engine Manufacturer | Cummins"), `n${n}`);
+  }
+});
