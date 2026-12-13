@@ -76,7 +76,7 @@ test("dây histReadConfig: chữ sẵn có / webform giữ làm phương án d�
   assert.match(b, /const fb = \(cfg\) => histPickConfig\(\[cfg, kc, wc\]\) \|\| cfg;/);
   assert.match(b, /if \(!pick\.length\) return fb\(\{ kvas: \[\], text: "", /);
   assert.match(b, /if \(!got\.length\) return histPickConfig\(\[kc, wc\]\);/);
-  assert.match(b, /return fb\(histConfigOf\(texts\.join\("\\n"\), histFileSrc\(got, texts\)\)\);/);
+  assert.match(b, /return fb\(configOf\(texts\.join\("\\n"\), histFileSrc\(got, texts\)\)\);/);
   assert.ok(!/tệp HSMT: \$\{got\.join/.test(b), "không còn ghi tên mọi tệp đã tải");
   assert.match(b, /texts = r\.texts;/);
   assert.match(b, /else texts = got\.map\(/);

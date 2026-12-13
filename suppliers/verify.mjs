@@ -6,7 +6,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
-const ROLES = new Set(["genset_oem", "engine_maker", "alternator_maker", "controller_maker", "distributor"]);
+const ROLES = new Set(["genset_oem", "engine_maker", "alternator_maker", "controller_maker", "distributor", "other"]);
 const STATUS = new Set(["verified", "partial", "incomplete"]);
 const FUELS = new Set(["diesel", "gas", "dual", "hfo", "gasoline", "other"]);
 const RATINGS = new Set(["prime", "standby", "continuous", "unspecified"]);
