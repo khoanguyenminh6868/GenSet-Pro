@@ -1,0 +1,180 @@
+3512E Marine Propulsion Engines
+
+ENGINE SPECIFICATIONS
+
+CONFIGURATION       V 12, 4-Stroke Cycle Diesel           BORE X STROKE        170 mm x 215 mm / 6.69 in x 8.46 in
+EMISSIONS           IMO II / III Switchable /
+RATED ENGINE SPEED  EU Stage V / U.S. EPA Tier 4          REFILL CAPACITY      250 hour Shallow Sump: 155 L / 41 gal
+DISPLACEMENT        1600 / 1800                           LUBE OIL SYSTEM      500 hour Standard Sump: 311 L / 82 gal
+ASPIRATION                                                W/OIL FILTER CHANGE  1000 hour Deep Sump: 614 L / 162 gal
+GOVERNOR            58.6 L / 3574 in³
+FLYWHEEL HOUSING                                          OIL CHANGE INTERVAL  250 / 500 / 1000 hour
+                    Twin Turbocharged - Aftercooled
+                                                          ROTATION             Clockwise or Counterclockwise
+                    Electronic (ADEM5)                    (FROM FLYWHEEL END)
+                    SAE No. 00 with SAE No. 00                                 SCAC (Separate Circuit
+                    Flywheel (183 teeth)                  COOLING              Aftercooler Core)
+
+KEY FEATURES & BENEFITS                                   • Strengthened cylinder heads and valves for
+                                                            durability and peak cylinder pressure capability,
+  • Utilizes SCR technology for IMO III, EU Stage V, and    resulting in high engine duty cycle
+     U.S. EPA Tier 4 certification
+
+  • Utilizes a closed loop air assisted DEF dosing
+     strategy that contributes to efficient mixing
+     and control, service life before replacement is
+     extended, adapts to urea quality
+
+  • Enhanced control of fuel injection optimized
+     through crank timing and ADEM5 ECM technology
+     monitors engine operation and helps to minimize
+     fuel consumption
+RATINGS & FUEL DATA
+
+Rating  mhp   bhp    bkW   rpm   Rotation U.S. g/h g/bkW-h IMO U.S. EPA EU  China
+                                                                             NC
+A       1360  1341   1000  1600 CW / CCW 60.4   194.2  II/III  NC  NC        NC
+                                                                             NC
+A       1523  1502   1120  1600 CW / CCW 66.9   192.2  II/III  NC  NC        NC
+                                                                             NC
+A       1523  1502   1120  1800 CW / CCW 70.3   202.0  II/III  NC  NC        NC
+                                                                             NC
+A       1598  1576   1175  1800 CW / CCW 73.2   200.5  II/III  NC  NC        NC
+                                                                             NC
+A       1672  1649   1230  1800 CW / CCW 76.3   199.5  II/III  NC  NC        NC
+                                                                             NC
+A       1724  1700   1268  1600 CW / CCW 75.3   191.1  II/III  NC  NC        NC
+                                                                             NC
+A       1835  1810   1350  1600 CW / CCW 80.2   191.2  II/III  NC  NC        NC
+                                                                             NC
+A       2029  2000   1492  1600 CW / CCW 90.5   195.2  II/III  NC  NC        NC
+                                                                             NC
+A       2281  2250   1678  1800 CW / CCW 104.9  201.2  II/III  NC  NC        NC
+                                                                             NC
+B       2141  2112   1575  1600 CW / CCW 93.8   191.6  II/III  NC  NC        NC
+                                                                             NC
+B       2408  2375   1771  1800 CW / CCW 110.9  201.4  II/III  NC  NC        NC
+                                                                             NC
+C       2243  2213   1650  1600 CW / CCW 98.3   191.8  II/III  NC  NC        NC
+                                                                             NC
+C       2586  2550   1902  1800 CW / CCW 118.3  200.3  II/III  NC  NC        NC
+                                                                             NC
+A       1360  1341   1000  1600  CCW  61.0      196.4  III     T4  NC        NC
+                                                                             NC
+A       1523  1502   1120  1600  CCW  67.7      194.6  III     T4  NC        NC
+
+A       1523  1502   1120  1800  CCW  71.0      204.1  III     T4  NC
+
+A       1598  1576   1175  1800  CCW  73.9      202.4  III     T4  NC
+
+A       1672  1649   1230  1800  CCW  77.0      201.5  III     T4  NC
+
+A       1724  1700   1268  1600  CCW  76.3      193.7  III     T4  NC
+
+A       1835  1810   1350  1600  CCW  81.3      193.9  III     T4  NC
+
+A       2027  2000   1491  1600  CCW  90.1      194.4  III     T4  NC
+
+A       2281  2250   1678  1800  CCW  104.9     201.2  III     T4  NC
+
+B       2141  2112   1575  1600  CCW  95.4      194.8  III     T4  NC
+
+B       2408  2375   1771  1800  CCW  110.9     201.5  III     T4  NC
+
+C       2243  2213   1650  1600  CCW  100.1     195.2  III     T4  NC
+
+C       2585  2550   1901  1800  CCW  118.3     200.3  III     T4  NC
+
+A       1360  1341   1000  1600 CW / CCW 61.9   199.1  NC      NC  EU-V
+
+A       1523  1502   1120  1600 CW / CCW 68.6   197.0  NC      NC  EU-V
+
+A       1724  1700   1268  1600 CW / CCW 77.0   195.5  NC      NC  EU-V
+
+B       1835  1810   1350  1600 CW / CCW 82.2   195.9  NC      NC  EU-V
+
+                                                       BSFC (g/bkW-h) and VFC (U.S. g/h) are provided at rated RPM & Power.
+STANDARD EQUIPMENT                                         OPTIONAL ATTACHMENT
+
+  • Corrosion-resistant aftercooler core                     • Plate-type heat exchanger with integrated SCAC
+  • Dual ADEM5 engine control modules with                      and Jacket Water expansion tanks
+
+     electronic unit injection and low pressure              • Special appearance packages with chrome covers
+     fuel system                                             • Marine society certifications
+  • Dual water-cooled turbochargers                          • Power take-off
+  • Vibration damper and guard                               • Certified marine alarm and protection safety system
+  • Meets SOLAS regulations                                  • Standard instrument panel with color touchscreen
+  • Duplex fuel and oil filtration
+  • Auxiliary fresh water pump                                  display
+  • Gear driven centrifugal jacket water pump                • Mounting rails and trunnion mount options
+     with enhanced capacity                                  • Engine mounted fuel cooler (SCAC water cooled)
+                                                             • Sea water pump with 25% added capacity for cooling
+
+                                                                auxiliary vessel equipment
+                                                             • Closed crank case ventilation
+
+CLEAN EMISSIONS MODULE (CEM)
+
+Dimensions and Weight                                          Clean Emissions Module (CEM)
+                                                               Available in U-flow configurations (shown) and Z-flow configurations.
+Model            Length (1)  Height (2)  Width (3)  Weight
+                                                               Dosing Cabinet
+12 Brick Z-Flow  3453.6 mm   1012.4 mm   1627.2 mm  1253.6 kg
+12 Brick U-Flow  135.97 in   39.86 in    64.06 in   2763.7 lb
+Dosing Cabinet                                      1261.5 kg
+                 2712.0 mm   1012.4 mm   1627.2 mm  2783.3 lb
+                 106.77 in   39.86 in    64.06 in
+                                                    ---
+                 948.6 mm    534.5 mm    477.3 mm
+                 37.35 in    21.05 in    18.79 in
+
+The 3512E engine requires Selective Catalyst Reduction
+(SCR) technology.
+
+The easy-to-install Cat® SCR System is an exhaust gas
+aftertreatment solution certified to be U.S. EPA Tier 4 /
+
+EU Stage V / IMO III emission standards.
+
+• IMO II-III switchable calibrations available
+• Maintains engine efficiency, durability and reliability
+• Easy to install with minimum impact to vessel design
+• Compact package from one single source
+• Available for new builds and retrofits
+• For detailed dimensions and installation requirements,
+
+  please refer to latest revision of A&I guide LEBM0023.
+Rating Definitions and Conditions:                                    ENGINE DIMENSIONS & WEIGHT
+
+A Rating (Unrestricted Continuous)                                    LENGTH      Max: 125.4 in. / 3184.1 mm
+                                                                      HEIGHT      Min: 123.5 in. / 3136.1 mm
+Typical Applications: For Vessels operating at rated load and rated   WIDTH
+speed up to 100% of the time without interruption or load cycling     DRY WEIGHT  Max: 92.1 in. / 2340.3 mm
+(80% to 100% load factor).                                                        Min: 91.9 in. / 2334.6 mm
+
+Typical operation ranges from 5000 to 8000 hours per year.                        Max: 81.9 in. / 2080.1 mm
+                                                                                  Min: 80.2 in. / 2036.7 mm
+B Rating (Heavy Duty)
+                                                                                  Max: 12824.3 lb / 5817 kg
+Typical applications: For vessels operating at rated load and rated               Min: 12606.0 lb / 5718 kg
+speed up to 80% of the time with some load cycling (40% to 80%
+load factor).                                                         3184.1                                                                                           2080.1
+                                                                      (125.4)                                                                                          (81.9)
+Typical operation ranges from 3000 to 5000 hours per year.
+                                                                                                                                                               2340.3
+C Rating (Maximum Continuous)                                                                                                                                  (92.1)
+
+Typical applications: For vessels operating at rated load and rated
+speed up to 50% of the time with cyclical load and speed (20% to 80%
+load factor).
+
+Typical operation ranges from 2000 to 4000 hours per year.
+
+                                                                                                                                                                               2340.3
+                                                                                                                                                                               (92.1)
+
+LEHM23047-00
+
+© 2025 Caterpillar. All Rights Reserved. CAT, CATERPILLAR, LET’S DO THE WORK, their respective logos, “Caterpillar Corporate Yellow”, the “Power Edge”
+and Cat “Modern Hex” trade dress as well as corporate and product identity used herein, are trademarks of Caterpillar and may not be used without permission.
+

@@ -1,0 +1,407 @@
+CAT® COMPACTION
+CONTROL TECHNOLOGIES
+For Asphalt and Soil
+R
+QUALITY.
+UNIFORMITY.
+CONFIDENCE.
+Compaction technologies from Caterpillar enhance work site
+efficiency and ensure high quality work.
+| Cat® Compaction Control is a suite of technologies that | governmental agencies are demanding more accountability
+| empower the compactor operator by providing data that can | for the quality of road work, and greater service life from the
+| improve performance, leading to better quality and greater | roads that are built. As road building costs increase and the
+| efficiency. These technologies, including measurement, | construction business becomes more competitive, contractors
+| positioning and analysis systems, build upon each other and | are also looking for ways to increase efficiency and reduce the
+| are the foundational components of what Caterpillar defines as | amount of rework.
+an “intelligent compaction” system.
+Cat Compaction Control helps compaction operators to
+| Traditionally, compaction has been an inexact science. | understand job site factors that lead to quality, uniform
+| Operators rely primarily on intuition and their own senses, or | compaction. Rather than relying on intuition and guesswork,
+| alternatively follow a “method specification” procedure to | operators use real time data from Cat Compaction Control
+| complete compaction work. Point-by-point testing methodology | to analyze and deduce when the compaction conforms to
+| reveals areas of inadequate construction, followed by the | specification, ensuring complete coverage and efficient,
+| inevitable rework to bring failed areas up to the specified | uniform work, allowing them to move on to the next job when
+| quality. This process has been acceptable in the past, but | the work is complete.
+MEASURE.
+Cat Compaction Control technology allows the operator to monitor work
+site conditions that affect job quality and efficiency in real time.
+DOCUMENT.
+GNSS (Global Navigation Satellite System) positioning technology
+| INTELLIGENT | allows operators, site supervisors and engineers to record and
+visualize the quality and uniformity of the work over the entire site.
+COMPACTION
+ANALYZE.
+Data collected can be analyzed and used for documentation or
+| 2 | to simply uncover hidden efficiencies.
+UNDERSTANDING
+COMPACTION
+MEASUREMENT
+| Density is the traditional measurement that agencies use | When the compactor makes a measurement, the value is the
+| to assess the capability of a compacted material to support | product of a vast number of variables: soil composition, the
+| the load placed upon it. However, compaction measurement | effect of moisture, the weight of the compactor, environmental
+| technology available for soil and asphalt compactors measures | factors, temperature. These variables are constantly changing
+| indications of stiffness. Stiffness is the ability of a certain | as the compactor works, and thus the measurements can
+| volume and shape of material to resist deformation and is | change as well. Two identical compactors would likely produce
+| considered a more direct reflection of load bearing strength | different results on the same area of material. For that reason,
+| than density. | the measurements are considered to be relative values rather
+than absolute values– relative to all factors at the time of
+| It is important to recognize that what the system on the | measurement. In other words, indications.
+compactor is measuring is not the same as the measurement
+| used by agencies to determine if the work meets specifications, | The systems measure a volume of material at depths that vary
+| and they can be difficult to correlate. Despite this, the different | depending on the machine used, the material type and other
+| measurements are able to reach the same goal of quality | factors. This volume will encompass all layers to the full depth
+| compaction using different methodologies. In the case of the | of measurement, providing a composite value. It is important
+| compactor-borne system, it can guide the operator to ensure | to realize this when you are compacting multiple lifts, thin lifts
+| that compaction will meet specification. | or asphalt pavement layers. The measurement is essentially an
+average of all materials to the depth of measurement influence.
+3
+| 100% | <5% increase
+| As a compactor works, the operator monitors the | Target Value
+| measurement values. With each pass, the values increase | COMPACTION
+as the material becomes more compact. Correspondingly,
+the rate of change between one pass and the next
+decreases. When this rate reaches a pre-determined
+range, typically less than 5% change (or what is the
+equivalent of a few points of value), the operator can
+be reasonably assured that the material is very near full
+| compaction. At this point the operator can call for the | 0%
+testing crews and move on to the next area. A successful
+| test will allow the operator to establish the target value, | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
+| a benchmark or compaction value goal for that area that | PASSES
+indicates compaction likely meets the specification.
+With each subsequent pass, compaction increases and
+the rate of increase becomes less. When the percent of
+increase diminishes to less than 5%, the Target Value can
+be established.
+| INTERPRETING THE DATA | Average Value
+Measured Value
+| ROCK | MOISTURE CONTENT IS DIFFERENT
+| The many variables found on any compaction job have a great | and have a muting effect on the vibrations, which make
+| effect on the measurements. When conditions lack uniformity | the measurements vary widely. Granular soils transmit the
+| or are not consistent, the measurement values can vary. | vibrations well, so the measurements vary less. This is the
+reason that CMV is recommended for use on granular soil but
+| Variability is regarded as an indication of the reliability of a | not on clays.
+measurement. Simply put, the more the measurements vary
+| over a patch of ground, the less reliable they are. It is normal | However, values can suddenly increase or decrease during a
+| for the measurements to vary a small amount– however, | period of low variability. This can be an indication of a problem
+| the greater the degree of variability, the less reliable the | in the materials: the presence of a boulder, a clay ball or a
+| measurement. When variability is high, it indicates that | buried tree trunk, for example. If the general range of the values
+| something is preventing accuracy. This can be a change in soil | changes it can indicate a change in the moisture content or the
+| composition, a change in soil moisture or other factors. | composition of the material. The data can indicate when further
+investigation is necessary.
+For example, accelerometer based measurement systems
+(like CMV) use a vibrating drum to strike the ground, and then
+measure the ground reaction. Clayey soils are highly elastic
+4
+SOLUTIONS
+| Vibratory Soil | Vibratory Soil
+| Vibratory Asphalt | Pneumatic Tire
+| Smooth Single Drum | Padfoot Single Drum
+Double Drum
+| Machine Drive Power | a | a
+(MDP)
+| Compaction Meter Value | a | a
+(CMV)
+| MDP and CMV | a
+| Temperature | a | a
+| GNSS Mapping | a | a | a | a
+| Auto Adjustable Compaction | a
+(AAC)
+| Machine-to-Machine | a | a | a | a
+| SOIL TECHNOLOGIES | ASPHALT TECHNOLOGIES
+| COMPACTION METER VALUE (CMV) | COMPACTION METER VALUE (CMV)
+| – Accelerometer-based | – Accelerometer-based
+| – Provides an indication of soil stiffness at depths between | – Provides an indication of the stiffness of the road,
+| 1-1.2 m (3-5 feet) depending on machine size and soil | represented as a composite value of the asphalt layers
+as
+| conditions | well as a portion of the base conditions underlying
+| – Smooth drum machines on granular soil | – Tandem drum vibratory compactors
+| MACHINE DRIVE POWER (MDP) | TEMPERATURE
+| – Energy-based | – Infrared sensors
+| – Provides an indication of soil stiffness at depths between | – Provides real time measurements of mat temperatures
+| 30-60 cm (1-2 feet) depending on machine size and soil | – Allows the operator to efficiently compact the mat and
+| conditions | keep up with the paver
+| – Smooth or padfoot drum machines on granular or | – Tandem drum vibratory compactors and pneumatic tire
+| cohesive soil | compactors
+– Measures with vibration on or off
+AUTO ADJUSTABLE COMPACTION (AAC)
+– Ensures the machine applies the optimal amount of
+compaction force into the asphalt without the direct
+command of the operator
+| POSITIONING | TECHNOLOGIES
+| GNSS MAPPING | MACHINE-TO-MACHINE COMMUNICATION
+| – Utilizes global navigational satellite constellations to map | – Allows operators to see the progress of their machines as
+| and record the position of measurements made | well as the progress of machines working the same area,
+| – Allows the operator to visualize the progress of work as | helping to ensure maximum efficiency, full coverage and
+| well as enabling the documentation of work quality for the | uniform quality
+purpose of analysis
+– Several correction options are available depending on the
+degree of accuracy desired, including autonomous, SBAS
+and RTK
+5
+GRANULAR OR COHESIVE SOIL
+Note: smooth drum machines can also use MDP technology.
+| cm | in
+| 30 | 12
+MDP
+| 60 | 24
+| 90 | 36
+| 120 | 48
+Depth of measurement influence
+GRANULAR SOIL
+| cm | in
+| 30 | 12
+CMV
+| 60 | 24
+| 90 | 36
+| 120 | 48
+Depth of measurement influence
+| ASPHALT | AND BASE LAYERS
+The measurements are a composite value
+of all layers to the full depth of compaction
+influence– this can include multiple asphalt
+and/or soil layers
+| cm | in
+| 30 | 12
+CMV
+| 60 | 24
+| 90 | 36
+| 120 | 48
+Depth of measurement influence
+6
+SOIL TECHNOLOGIES
+TWO MEASUREMENT TECHNOLOGIES AVAILABLE
+• Provide indications of soil stiffness
+• Technologies suitable for wide range of applications
+• Technologies complement each other; each provide unique capabilities
+• Smooth drum (CS) soil compactors can have both technologies on one machine,
+providing widest application range and maximum versatility
+| CMV - COMPACTION METER VALUE | MDP - MACHINE DRIVE POWER
+| • Measures only when vibratory system is active | • Provides indications of soil stiffness
+| • Provides indications of soil stiffness | • Energy-based measurement correlates compaction with
+| • CMV (Compaction Meter Value) is accelerometer-based | rolling resistance; does not require vibration
+| • For use on smooth drum (CS) machines only | • | For use on all Cat compactors over 10 metric tons: smooth
+| • Suitable for granular applications | drum (CS) or padfoot (CP), or smooth drum models with
+| • Measures deep: 1 to 1.2 m (3.3 to 4 ft), depending on | padfoot shell kits
+| materials | • Suitable for granular and cohesive soil applications
+• Measures to the depth of an average lift: 30-60 cm (12-24 in)
+• Measures with the vibratory system active or inactive
+7
+| MACHINE DRIVE | POWER
+(MDP)
+| HOW DOES IT WORK? | WIDE APPLICATION RANGE
+| MDP measures the energy necessary to overcome rolling | • MDP compatible with all soil types: fines, granular and cohesive
+| resistance, a more tangible and direct indication of soil | • MDP compatible with smooth drums, padfoot drums or smooth
+| stiffness, converting it to an estimated unitless value. | drums equipped with padfoot shell kits
+| • | MDP measures with the vibratory system on or off, allowing
+operators to measure during working passes and shut the
+vibratory system off for proofing passes
+• System is scalable, flexible with wide range of target potential
+MORE CONFIDENCE IN THE MEASUREMENT
+• MDP closer to the depth that the machine is able to compact,
+| Propelling over soft ground | Propelling over stiff ground
+closer to the thickness of the lift
+| requires more energy | requires less energy
+• MDP measurements are more easily correlated to portable
+measuring devices that testing personnel utilize (plate load test,
+for example)
+• Intuitive system:
+– Loose materials require more energy to propel through
+– Stiff materials require less energy to propel through
+• MDP measurements are less affected by the dampening effect
+of cohesive soils; you can trust the measurement
+| • | Less variability compared to other compaction measurement
+technologies available on the market makes measurement more
+| Cat® Compaction Control | -
+| Mapping | Color Display
+trustworthy
+MDP Gauge on Standard
+LCD Display
+6
+| Cat Compaction Control | -
+MDP
+1. Speed Sensor
+2. Pressure Sensors
+| 7 | 3. Angle Sensor
+| 8 | 4. Controller
+5. LCD Display
+| 9 | Mapping, SBAS
+6. GNSS Antenna
+7. Color Display
+| 5 | 8. GNSS Receiver
+| 4 | Upgrade to RTK
+9. Radio Kit
+1
+2
+3
+8
+| 4 | Cat Compaction Control - CMV
+1. Accelerometer
+2. Controller
+3. LCD Display
+| 5 | Mapping, SBAS
+| 6 | 4. GNSS Antenna
+5. Color Display
+6. GNSS Receiver
+| 8 | 7. Angle Sensor (optional)
+Upgrade to RTK
+| 3 | 8. Radio Kit
+2
+7
+1
+COMPACTION METER VALUE
+(CMV)
+| CMV – HOW DOES IT WORK? | INDUSTRY-STANDARD TECHNOLOGY
+| CMV calculates an indication of soil stiffness, converting | • Most intelligent compaction solutions available on the
+| it to an estimated unitless value. | market are accelerometer-based technologies
+MEASURES DEEP
+• CMV measures 1 to 1.2 m (39 to 48 in) deep depending on
+the soil type, moisture and other factors
+| • | CMV can indicate the presence of buried objects (rocks,
+tree trunks, clay balls) that could affect the quality of the
+base
+| Vibratory energy is imparted on the | The material vibrates in response,
+• CMV can provide indications of soil stiffness as well as
+| soil by the vibrating drum | which is detected and measured by
+need for additional moisture to aid compaction
+the accelerometer
+• CMV helps contractors find and remedy potential problems
+while the ground is open and the costs are lower
+• Reliable solution for granular materials
+• Less reliable for cohesive materials
+| Cat Compaction Control - | Mapping Color Display
+| CMV Gauge on Standard | 9
+LCD Display
+ASPHALT
+TECHNOLOGIES
+COMPACTION METER VALUE (CMV)
+Compaction Meter Value is a combined stiffness of the asphalt
+| HIGHLIGHTS | layer, base layer(s) and sub-base materials.
+– CMV technology utilizes a drum-mounted accelerometer
+to measure and record composite stiffness of the material
+below the drum
+– A unitless value calculation derived from the recorded data
+provides an indication of composite stiffness
+– The unitless value calculation is referred to as a "composite
+stiffness value" that indicates stiffness of the current and
+supporting layers beneath the drum
+– Scalable accuracy to provide the highest level of Global
+Navigation Satellite System positioning (GNSS)
+– Mapping system is able to record compaction, frequency,
+and pass-count data to the specific location the
+measurement was taken
+CMV can help indicate road structure
+health on "mill and fill" applications.
+10
+PASS 1
+PASS 2
+PASS 3
+PASS 4
+AUTO ADJUSTABLE
+COMPACTION
+AVAILABLE ON CB54B AND CD54B ONLY
+| EXCLUSIVE COMPACTION PERFORMANCE | INCREASED PRODUCTIVITY
+| – Front and rear drums are equipped with auto-adjusting | – Optimizes performance, helpful near sensitive structures
+| technology | – Full range of amplitude adjustment occurs in as little as 4
+| – Each drum is controlled independently | seconds
+| – Delivers highest level of amplitude without over-compacting | – Eliminates de-coupling and damage to asphalt
+| – Dedicated accelerometer and processor controls each | – Sensitivity adjustments for a variety of mix designs
+| drum | – Meets VT2 classification for Europe
+| SIMPLE OPERATION | LOWER COST COMPACTION
+| – Automatic feature simplifies operation and optimizes | – Uniform compaction helps meet quality standards
+| compaction performance | – Minimal training required for inexperienced operators
+– Controls stay with the operator when swiveling the seat
+11
+PASS-COUNT AND
+TEMPERATURE MAPPING
+| PASS-COUNT MAPPING | TEMPERATURE SENSORS
+| – Achieve target density and increase roller efficiency | – Dual infrared (IR) sensors mounted on the front and rear of the
+| – Record and monitor pass pattern to ensure consistent | machine deliver real-time temperature readings
+| coverage | – Air-purged IR sensor minimizes inaccurate readings caused
+| – Optimize drum overlap to help keep pace with the paver | by debris on sensor
+| – Simplify nighttime operation | – Keep operator informed of when to begin rolling and when to
+| – Prevent incomplete passes | stop
+| – Prevent overcompaction by overworking areas | – Help avoid tender-zones that often occur in the 104°-110° C
+(219°-230° F) temperature range
+| TEMPERATURE MAPPING | – Optimal mat temperatures for compaction
+| – Provides a visual readout of mat temperature to keep the | • Upper limit is around 149° C (300° F)
+| machine in the proper temperature range | • Lower limit is around 85° C (185° F)
+| – Records and monitors temperature for future analysis of the | – Eliminates hand-held devices; sensor readouts are
+| proper temperature range | integrated into standard machine display
+12
+POSITIONING
+TECHNOLOGIES
+FOR SOIL OR ASPHALT APPLICATIONS
+Autonomous
+| SBAS | The uncorrected satellite positioning signal. Not
+typically used for construction purposes.
+| 1-2 m | (3-5
+ft)
+SBAS: Satellite Based Augmentation System
+System triangulates to multiple ground-based
+“anchor” points to provide a correction
+| AUTONOMOUS | measurement for the satellite signal.
+| 10 m (30 ft) | RTK
+RTK: Real Time Kinematic
+| 1 cm | (0.4
+| in) | horizontal
+Utilizes local radio base stations (UTS- Universal
+| 2 cm | (0.8
+| in) | vertical
+Total Stations) or cell/modem based technologies
+(VRS - Virtual Reference Stations) to provide the
+highest degree of correction of the satellite signal.
+Can provide elevation data in addition to ground
+positioning.
+MAPPING ACCURACY
+(day-to-day float)
+GNSS MAPPING TECHNOLOGY
+• Ties compaction or temperature measurements to the
+location they were taken
+• Keeps track of pass counts and coverage to ensure
+uniform work
+• Provides real time maps of compaction work
+• Allows operators, managers and agencies to visualize
+and monitor work as it happens
+• Provides documentation for quality
+• Versatile options whether accuracy or value is
+paramount: SBAS, RTK
+• Initial investment can be scaled up to meet job-specific
+needs
+13
+MACHINE TO MACHINE
+COMMUNICATION
+IMPROVE COMPACTION RESULTS
+| – Shows composite real time progress of multiple | machines
+– Improves job site efficiency
+– Easily monitor fleet patterns
+– Pickup pass patterns where others left off
+– Simplify nighttime operation
+14
+DOCUMENTATION
+AND ANALYSIS
+DOCUMENT THE WORK WITH VISIONLINK™
+• Allows managers and agencies to monitor progress of the work in real time
+• Provides detailed project data for documentation
+• Data can be mined to reveal hidden efficiencies that may reduce operational costs
+• Make decisions for rework early, when costs are lower
+15
+Caterpillar has a legacy of introducing innovations that have
+changed the way the world builds roads. Technology that
+makes the work easier, the results more predictable and the
+costs lower. We partner with our customers to ensure that
+the equipment we provide meets their expectations and helps
+them to grow their business. And with each new generation of
+machines we introduce, more and more customers around the
+world make the decision to switch to Cat.
+For more complete information on Cat products, dealer services,
+and industry solutions, visit us on the web at www.cat.com.
+QEDQ2045 (08/16)
+© 2016 Caterpillar
+All Rights Reserved
+Materials and specifications are subject to change without notice.
+VisionLink is a trademark of Trimble Navigation Limited, registered in the United States and in other countries.
+R
+Featured machines in photography may include additional equipment for special applications.
+CAT, CATERPILLAR, BUILT FOR IT, their respective logos, and “Caterpillar Yellow” and the POWER EDGE trade dress, as
+well as corporate and product identity used herein, are trademarks of Caterpillar and may not be used without permission.
