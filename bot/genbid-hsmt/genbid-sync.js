@@ -528,7 +528,9 @@ function bcdgText(file, timeoutMs, cacheDir) {
     const failed = !timedOut && (r.status !== 0 || /^FAILED /m.test(err));
     return { text: r.status === 0 ? r.stdout || "" : "", ocr: n, scan: scanPages > 0 || n > 0, timedOut, failed };
   }
-  return { text: histFileText(file, path.join(os.tmpdir(), "genbid-bcdg-" + process.pid)), ocr: 0, scan: false, timedOut: false };
+  const tmp = path.join(os.tmpdir(), "genbid-bcdg-" + process.pid);
+  try { return { text: histFileText(file, tmp), ocr: 0, scan: false, timedOut: false }; }
+  finally { try { fs.rmSync(tmp, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 }); } catch {} } // mỗi gói nén giải ra tới 1 GB
 }
 // A PDF the Agent handed back cut short has no %%EOF at its end (IB2500371475 12/11: 450 KB of 759 KB).
 const pdfComplete = (f) => { if (!/\.pdf$/i.test(f)) return true; try { const b = fs.readFileSync(f); return b.subarray(Math.max(0, b.length - 2048)).includes("%%EOF"); } catch { return false; } };
@@ -868,11 +870,19 @@ const REQFAIL_FILE = path.join(ROOT, ".genbid-reqfail.json"); // { <TBMT>: số 
 // are unpacked with tar.exe (libarchive) and their documents read, two levels deep at most.
 let histTmpN = 0;
 // The same limits as archiveText before unpacking, and only plain files and folders after (no link to elsewhere on this PC).
-function archiveTooBig(src) {
-  const rar = path.extname(src) === ".rar" && UNRAR;
-  const ls = cp.spawnSync(rar ? UNRAR : TAR, rar ? ["lt", "-p-", src] : ["-tvf", src], { encoding: "utf8", maxBuffer: 64 << 20, timeout: 300e3 });
-  const why = archiveRefusal(rar ? unrarList(ls.stdout) : tarList(ls.stdout));
-  if (why) log(`    ${path.basename(src)}: ${why}`);
+// Không liệt kê được (hết giờ, lệnh lỗi) thì cũng từ chối: không có danh sách thì không biết số mục, dung lượng, đường dẫn (soát #1556 N1).
+// tar lỗi giữa chừng mà vẫn liệt kê được một phần thì cho qua (mục nó không liệt kê được cũng không giải nén được); .zip tên không phải
+// UTF-8 liệt kê ra rỗng thì cho qua: unzipPlain tự kiểm cùng giới hạn. name: tên tệp nén trong HSMT (cho dòng lý do).
+function archiveTooBig(src, name = path.basename(src)) {
+  const ext = path.extname(src).toLowerCase(), rar = ext === ".rar" && UNRAR;
+  const ls = cp.spawnSync(rar ? UNRAR : TAR, rar ? ["lt", "-p-", src] : ["-tvf", src], { encoding: "utf8", maxBuffer: 64 << 20, timeout: 300e3, windowsHide: true });
+  const list = rar ? unrarList(ls.stdout) : tarList(ls.stdout);
+  let fail = "";
+  if (ls.status == null) fail = ls.error?.code === "ENOBUFS" ? "danh sách quá dài" : ls.error && ls.error.code !== "ETIMEDOUT" ? `không chạy được lệnh (${ls.error.code})` : "quá thời gian";
+  else if (rar) fail = ls.status === 1 && list.length ? "" : unrarFail(ls.status);
+  else if (ls.status && !list.length && ext !== ".zip") fail = tarFail(ls.status, ls.stderr);
+  const why = fail ? `không liệt kê được tệp nén: ${fail}, không giải nén` : archiveRefusal(list);
+  if (why) readNote(name, why);
   return !!why;
 }
 const plainFiles = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? plainFiles(path.join(d, e.name)) : e.isFile() ? [path.join(d, e.name)] : []));
@@ -882,18 +892,32 @@ function histFileText(f, tmp, depth = 0) {
   const plain = path.join(tmp, "f" + histTmpN++ + ext);
   fs.copyFileSync(f, plain);
   if ([".zip", ".rar", ".7z"].includes(ext) && depth < 2) {
-    const files = histUnpack(plain, tmp);
+    const files = histUnpack(plain, tmp, path.basename(f));
     return files ? histArchivePick(files).map((x) => histFileText(x, tmp, depth + 1)).join("\n") : "";
   }
-  return fileText(plain);
+  return fileText(plain, undefined, path.basename(f)); // dòng lý do nêu tên tệp trong HSMT, không phải tên tạm f<N>
 }
-// Giải nén một tệp nén của HSMT → danh sách tệp đọc được (pdf / docx / xlsx / txt / nén); null khi tệp nén quá lớn / bị từ chối.
-function histUnpack(plain, tmp) {
-  if (archiveTooBig(plain)) return null;
-  const out = path.join(tmp, "x" + histTmpN++);
+// Giải nén một tệp nén của HSMT → danh sách tệp đọc được (pdf / doc / docx / rtf / xlsx / txt / nén); null khi tệp nén quá lớn / bị từ chối.
+// .rar đi qua UnRAR như archiveText: tar.exe bỏ qua mục RAR có tên tiếng Việt (IB2500075505, IB2400248942: ra trống). Máy không có UnRAR thì
+// dùng tar và ghi rõ. Lỗi giải nén, hay không có tệp nào đọc được, đều có dòng lý do. name: tên tệp nén trong HSMT (cho dòng lý do).
+const HIST_DOC_RE = /\.(pdf|docx?|rtf|xlsx|txt|zip|rar|7z)$/i;
+function histUnpack(plain, tmp, name = path.basename(plain)) {
+  if (archiveTooBig(plain, name)) return null;
+  const out = path.join(tmp, "x" + histTmpN++), ext = path.extname(plain).toLowerCase();
   fs.mkdirSync(out, { recursive: true });
-  cp.spawnSync(TAR, ["-xf", plain, "-C", out], { encoding: "utf8", timeout: 120e3 });
-  return plainFiles(out).filter((x) => /\.(pdf|docx|xlsx|txt|zip|rar|7z)$/i.test(x));
+  const rar = ext === ".rar" && UNRAR;
+  if (ext === ".rar" && !UNRAR) readNote(name, "máy không có UnRAR, giải nén bằng tar: tệp có tên tiếng Việt có thể bị thiếu");
+  const r = cp.spawnSync(rar ? UNRAR : TAR, rar ? ["x", "-y", "-p-", "-inul", plain, out + path.sep] : ["-xf", plain, "-C", out], { encoding: "utf8", maxBuffer: 64 << 20, timeout: 300e3, windowsHide: true });
+  let why = rar ? unrarFail(r.status) : tarFail(r.status, r.stderr);
+  if (ext === ".zip" && !fs.readdirSync(out).length && why !== "có mật khẩu") { const z = unzipPlain(plain, out); if (z) why = z; else if (fs.readdirSync(out).length) why = ""; }
+  // Đường dẫn thoát: archiveTooBig đã từ chối mục ra ngoài thư mục; ở đây chỉ nhận tệp thường nằm thật trong out (không theo liên kết).
+  // Tên dành riêng của Windows (NUL, aux\…): UnRAR tự đổi tên, tar giữ nguyên; mục không lấy được đường dẫn thật thì bỏ, không làm hỏng cả gói.
+  const root = fs.realpathSync(out) + path.sep;
+  const inside = (x) => { try { return fs.realpathSync(x).startsWith(root); } catch { return false; } };
+  const all = plainFiles(out).filter(inside), files = all.filter((x) => HIST_DOC_RE.test(x));
+  if (why) readNote(name, why + (files.length ? `, đọc ${files.length} tệp giải nén được` : ""));
+  else if (!files.length) readNote(name, all.length ? `không có tệp văn bản trong ${all.length} tệp giải nén` : "giải nén không ra tệp nào");
+  return files;
 }
 // Bản của phần bù Chương V trong Sync (ro: { until, yieldIf, check }): dừng được giữa các tệp và giữa các trang OCR; scan trên
 // REQ_SCAN_FIND trang thì tìm Chương V trước (ocr-pdf.js --find, như lệnh specs); tệp nén có sẵn tệp Chương V / HSMT / yêu cầu kỹ thuật
@@ -904,13 +928,13 @@ async function histFileTextRo(f, tmp, ro, depth = 0) {
   const plain = path.join(tmp, "f" + histTmpN++ + ext);
   fs.copyFileSync(f, plain);
   if ([".zip", ".rar", ".7z"].includes(ext) && depth < 2) {
-    const files = histUnpack(plain, tmp);
+    const files = histUnpack(plain, tmp, path.basename(f));
     if (!files) return "";
     const r = await reqReadEach(histArchivePick(files, { focus: true }), (x) => histFileTextRo(x, tmp, ro, depth + 1), ro.check);
     return r.stopped ? { stopped: r.stopped } : r.texts.join("\n");
   }
   if ((ext === ".pdf" || IMG_EXT.includes(ext)) && !READ.noOcr) return ocrTextStoppable(plain, REQ_SCAN_FIND, ro, path.basename(f));
-  return fileText(plain);
+  return fileText(plain, undefined, path.basename(f));
 }
 async function histReadConfig(ctx, page, d, ro = null) {
   const key = d.notifyNo;
@@ -1171,7 +1195,7 @@ async function specsArchive(f, tmp, depth = 0) {
   if (archiveTooBig(src)) return "";
   if (path.extname(src) === ".rar" && UNRAR) cp.spawnSync(UNRAR, ["x", "-y", "-inul", src, out + path.sep], { timeout: 300e3 });
   else cp.spawnSync(TAR, ["-xf", src, "-C", out], { encoding: "utf8", timeout: 300e3 });
-  if (path.extname(src) === ".zip" && !fs.readdirSync(out).length) unzipPlain(src, out);
+  if (path.extname(src) === ".zip" && !fs.readdirSync(out).length) { const z = unzipPlain(src, out); if (z) readNote(path.basename(f), z); }
   const tech = (x) => CFG_FILE_RE.test(path.basename(x).normalize("NFC")) ? 1 : 0;
   const docsIn = plainFiles(out).filter((x) => /\.(pdf|docx|doc|xlsx|txt|zip|rar|7z|jpe?g|png|tiff?)$/i.test(x)).sort((a, b) => tech(b) - tech(a)).slice(0, 8);
   const parts = [];
@@ -1858,16 +1882,19 @@ const ARCHIVE_EXT = [".zip", ".rar", ".7z"];
 const UNRAR = PLAT.UNRAR; // WinRAR's UnRAR.exe on Windows, `unrar` on Linux; null when the machine has none
 // A .zip whose entry names are not UTF-8 (IB2500143599 "Chương V - Yêu cầu kỹ thuật.zip", IB2600279956, IB2600035196): tar.exe
 // answers "Archive entry has empty or unreadable filename" and extracts nothing. .NET reads the entries; each is saved as
-// e<n>-<ASCII part of its name><ext>.
+// e<n>-<ASCII part of its name><ext>. Returns why nothing was unpacked when the zip is over ARCHIVE_LIMITS, else "".
 function unzipPlain(src, out) {
   const q = (s) => "'" + s.replace(/'/g, "''") + "'";
   const script = `Add-Type -AssemblyName System.IO.Compression.FileSystem
 $z = [IO.Compression.ZipFile]::OpenRead(${q(src)}); $i = 0
-try { foreach ($e in $z.Entries) { if (-not $e.Name) { continue }
+try { $s = 0; foreach ($e in $z.Entries) { $s += $e.Length }
+  if ($z.Entries.Count -gt ${ARCHIVE_LIMITS.entries} -or $s -gt ${ARCHIVE_LIMITS.bytes}) { exit 7 }
+  foreach ($e in $z.Entries) { if (-not $e.Name) { continue }
   $ext = [IO.Path]::GetExtension($e.Name); $b = [IO.Path]::GetFileNameWithoutExtension($e.Name) -replace '[^\\x20-\\x7E]', '' -replace '[\\\\/:*?"<>|]', '_'
   if ($b.Length -gt 50) { $b = $b.Substring(0, 50) }
   [IO.Compression.ZipFileExtensions]::ExtractToFile($e, (Join-Path ${q(out)} ('e{0}-{1}{2}' -f $i, $b.Trim(), $ext)), $true); $i++ } } finally { $z.Dispose() }`;
-  cp.spawnSync(PLAT.PWSH, PLAT.psArgv(script), { encoding: "utf8", timeout: 300e3 });
+  const r = cp.spawnSync(PLAT.PWSH, PLAT.psArgv(script), { encoding: "utf8", timeout: 300e3, windowsHide: true });
+  return r.status === 7 ? `quá giới hạn ${ARCHIVE_LIMITS.entries} mục hoặc ${Math.round(ARCHIVE_LIMITS.bytes / 1048576)} MB, không giải nén` : "";
 }
 // Listed first (archiveRefusal: entry count, unpacked size, entries that would land outside the folder), then unpacked;
 // a password, a broken archive or a limit is noted (READ.notes) with the archive's name instead of giving nothing silently.
@@ -1889,7 +1916,7 @@ function archiveText(f, depth = 0, name = path.basename(f)) {
     if (refuse) { readNote(name, refuse); return ""; }
     const x = rar ? run(UNRAR, ["x", "-y", "-p-", "-inul", src, out + path.sep]) : run(TAR, ["-xf", src, "-C", out]);
     let why = rar ? unrarFail(x.status) : tarFail(x.status, x.stderr);
-    if (path.extname(src) === ".zip" && !fs.readdirSync(out).length && why !== "có mật khẩu") { unzipPlain(src, out); if (fs.readdirSync(out).length) why = ""; }
+    if (path.extname(src) === ".zip" && !fs.readdirSync(out).length && why !== "có mật khẩu") { const z = unzipPlain(src, out); if (z) why = z; else if (fs.readdirSync(out).length) why = ""; }
     // Only plain files and folders inside out (no link to elsewhere on this PC).
     const inside = (p) => { try { return fs.realpathSync(p).startsWith(fs.realpathSync(out) + path.sep); } catch { return false; } };
     let links = 0;

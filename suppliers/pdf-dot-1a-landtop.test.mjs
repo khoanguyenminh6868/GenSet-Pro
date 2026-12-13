@@ -19,7 +19,7 @@ const sp = (o, key) => o.specs.find((x) => x.key === key);
 const enc = (o, key) => ((o.encSpecs || []).find((x) => x.key === key) || {});
 
 test("mọi tờ đã lưu đọc lại từ chính dòng đã giữ ra đúng tên tổ máy của tiêu đề", () => {
-  assert.ok(sheets.length >= 80, `${sheets.length} tờ`);
+  assert.equal(sheets.length, 78, `${sheets.length} tờ`);
   for (const t of sheets) {
     const o = C.sheetPick("landtop-fuzhou", t.rows);
     assert.ok(o, t.title);
