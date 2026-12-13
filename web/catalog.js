@@ -4060,6 +4060,108 @@
     o.rows = rows();
     return o;
   };
+  // PDF đợt 1a (tiếp), fdk-energy (fdkenergy.com, 393 sheets "GuangDong FuDianKang Power Co., Ltd." / "GUANGDONG FUDIANKANG
+  // DIESEL GENSET CO., LTD" … "DATA SHEET" / "DIESEL GENERATOR 200KW" / "MODEL#FDK-CG250/H1" / "50HZ/1500RPM"): the set is the
+  // "| Genset Model | FDK-…" cell as printed, and it must be the head's MODEL# (CC1000-H1-KTA38-G2A.pdf heads "MODEL#FDK-CC1000/H1"
+  // over "| Genset Model | FDK-CC800/H1": the sheet names two sets, not read). The web writes "CG250-H1 CONTACT" (no "FDK-"): the
+  // sheet's set is its own model, not matched to the web one by guess. The engine "| Engine Model | …" stands in the set part and
+  // again under "| Engine Specifications |": every one the same (else not read). Frequency: "| Output Frequency / Rated speed |
+  // 50Hz/1500rpm" and the head "50HZ/1500RPM" the same. Alternator: the model under "Alternator Specifications" ("UCDI274J"),
+  // its make the "Alternator manufacturer" cell; the set part's "Stamford UCDI274J" must end with it. Sizes: "| Open | Soundproof"
+  // + "Version", two "| Overall Size: | …" (open, soundproof), "| L×W×H (mm) | L×W×H (mm)", two "| Weight (kg) | …".
+  // The two columns of the spec pages run together ("| CHINA CCEC | Displacement | 37.8L"): a label's own next cell only. Read
+  // up to "Sales Promises" (after it some sheets add the engine maker's pages: other figures, other units). Not read: fuel ("|
+  // Injection | Fuel Consumption at | 100% load | 191 at 1500rpm" + "| Cummins PT | (L/HOUR)": the unit lines apart), "Friction
+  // Energy Output | 35kw" (the old generic reading of these sheets took it as a "rated" power), "Cylinder Arrangement", "Cycle",
+  // "Type Injection System", the two-line "| Total Lubrication System | Capacity" + "| (L) | 26.5", a size "20FT CONTAINER".
+  SHEET_FORMATS.push({ supplierId: "fdk-energy", format: "fdkFDK", parts: true, title: /^Datasheet: FDK-\S+$/ });
+  SHEET_PICK.fdkFDK = (lines) => {
+    const L0 = lines.map((l) => String(l).trim()), end = L0.indexOf("Sales Promises");
+    if (end < 0) return null;
+    const L = L0.slice(0, end + 1), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    keep(end);
+    const top = L.findIndex((l, i) => l === "DATA SHEET" && /^DIESEL ?GENERATOR ?\d+(\.\d+)?KW$/.test(L[i + 1] || "") && /^MODEL#FDK-\S+$/.test(L[i + 2] || "") && /^(50|60)HZ\/\d{4}RPM$/.test(L[i + 3] || ""));
+    if (top < 0) return null;
+    if (/FUDIANKANG/i.test(L[0])) keep(0);
+    for (let k = top; k <= top + 3; k++) keep(k);
+    const head = L[top + 2].slice("MODEL#".length), [, hz, hrpm] = L[top + 3].match(/^(50|60)HZ\/(\d{4})RPM$/);
+    const gl = L.map((l, i) => (/^\| Genset Model \| /.test(l) ? i : -1)).filter((i) => i >= 0);
+    if (gl.length !== 1) return null;
+    const g = cellsOf(L[gl[0]])[1];
+    if (g !== head) { o.notes.push(["tờ ghi hai tên tổ máy (MODEL# ≠ Genset Model): không đọc", "genset", `${head} / ${g}`]); return null; }
+    o.genset = g; o.setLine = L[gl[0]]; keep(gl[0]);
+    const ei = L.findIndex((l) => /^\| Engine Specifications \| /.test(l)), ai = L.indexOf("Alternator Specifications");
+    if (ei < 0 || ai < ei) return null;
+    // A "| label | value" line of exactly two cells, in [from, to).
+    const cell = (label, from = 0, to = L.length) => { const i = L.findIndex((l, k) => k >= from && k < to && l.startsWith("|") && cellsOf(l).length === 2 && cellsOf(l)[0] === label); return i >= 0 ? { i, v: cellsOf(L[i])[1] } : null; };
+    const pw = (x) => { const m = x && x.v.match(/^(\d+(?:\.\d+)?)KW\/(\d+(?:\.\d+)?)KVA$/i); return m ? { kW: +m[1], kVA: +m[2] } : null; };
+    const pr = cell("Prime Power", 0, ei), sb = cell("Standby Power", 0, ei);
+    if (pw(pr) || pw(sb)) {
+      o.power = {};
+      if (pw(pr)) { o.power.prime = pw(pr); keep(pr.i); }
+      if (pw(sb)) { o.power.standby = pw(sb); keep(sb.i); }
+    }
+    const of = cell("Output Frequency / Rated speed", 0, ei), fm = of && of.v.match(/^(50|60)Hz\/(\d{4})rpm$/i);
+    if (fm && fm[1] === hz && fm[2] === hrpm) { o.freq = +hz; keep(of.i); }
+    else if (of) o.notes.push(["tần số của dòng tổ máy khác đầu tờ", "freq", `${L[top + 3]} / ${of.v}`]);
+    // The engine: every "| Engine Model | X" line (set part, engine part) the same code.
+    const em = L.map((l, i) => (/^\| Engine Model \| \S+$/.test(l) ? i : -1)).filter((i) => i >= 0), ev = [...new Set(em.map((i) => cellsOf(L[i])[1]))];
+    if (ev.length === 1 && em.some((i) => i < ei) && em.some((i) => i > ei)) { o.engine = ev[0]; o.line = L[em.find((i) => i < ei)]; em.forEach(keep); }
+    else if (ev.length > 1) o.notes.push(["tờ ghi hai mã động cơ", "engine", ev.join(" / ")]);
+    const mk = cell("Engine Make", 0, ei);
+    if (mk) { o.brand = mk.v; keep(mk.i); }
+    keep(ei); keep(ai);
+    const sa = cell("Alternator model", 0, ei), am = cell("Alternator model", ai), ab = cell("Alternator manufacturer", ai);
+    if (am && sa && (sa.v === am.v || sa.v.endsWith(" " + am.v))) { o.alt = { model: am.v, brand: ab ? ab.v : "", specs: [] }; keep(sa.i); keep(am.i); if (ab) keep(ab.i); }
+    else if (am || sa) o.notes.push(["model đầu phát hai dòng khác nhau", "alt", `${sa && sa.v} / ${am && am.v}`]);
+    const rf = cell("Rated frequency", ai), rfm = rf && rf.v.match(/^(50|60)Hz$/);
+    if (rf && rfm && o.freq && +rfm[1] !== o.freq) { o.notes.push(["tần số đầu phát khác tổ máy", "freq", rf.v]); delete o.freq; }
+    const cs = cell("Control System", 0, ei);
+    if (cs) { o.ctl = { value: cs.v, label: "Control System", i: cs.i }; keep(cs.i); }
+    const S = [[/^\| FDK Diesel Generator Set \| Data$/, "genset"], [/^\| Engine Specifications \| /, "engine"], [/^Alternator Specifications$/, "alternator"],
+      [/^Control System \S+ \(DETAILED in INSTRUCTION\)$/, null], [/^Soundproof Enclosure Specification$/, null], [/^Optional$/, null]];
+    const D = [
+      // (shapes: the PDF cuts cells at the column edge, "277V/48", "Naturally" + "aspirated" on another line; "N.A." is no figure.
+      // "Type Injection System | Direct" + "| Injection | …" + "| Cummins PT | …": the cell runs over three lines, not read.)
+      ["genset", "voltage", /^Rated Voltage$/, null, /^\d{3}V\/\d{3}V$/], ["genset", "phase", /^Phase$/],
+      ["engine", "bore", /^Bore x Stroke \(mm x mm\)$/, "mm"], ["engine", "disp", /^Displacement$/], ["engine", "cyl", /^Cylinder quantity$/],
+      ["engine", "compr", /^Compression Ratio$/], ["engine", "asp", /^Aspiration$/, null, /^(Turbo-charged|Turbo charged|Turbocharged|Naturally aspirated)$/],
+      ["engine", "gov", /^(Speed governor|Governor type)$/], ["engine", "start", /^Starter motor$/, null, /\d/],
+      // The engine's kW at its speed, "204/1500" / "813kw/1500" under "(KW/RPM)": as written (sheetGates: ≥ the set's kW).
+      ["engine", "engPower", /^Prime power \/ Speed \(KW\/RPM\)$/, null, null, "prime"], ["engine", "engPower", /^Standby power\/ Speed \(KW\/RPM\)$/, null, null, "standby"],
+      ["alternator", "speed", /^Rated speed$/], ["alternator", "altPhase", /^Number of phases?$/],
+      ["engine", "coolant", /^Coolant Capacity( Engine Only)? \(L\)$/, "L", /^\d+(\.\d+)?L?$/], ["engine", "oil", /^Total Lubrication System Capacity \(L\)$/, "L", /^\d+(\.\d+)?L?$/],
+      ["alternator", "pf", /^Power factor$/], ["alternator", "vreg", /^Voltage regulation NL-FL$/], ["alternator", "insul", /^Insulation grade$/],
+      ["alternator", "ip", /^Protection grade$/],
+    ];
+    const unit = new Map(D.filter((d) => d[3]).map((d) => [d[1], d[3]]));
+    const got = sheetLabels(L, D.map(([part, key, label, , value, tag]) => ({ part, key, label, ...(value ? { value } : {}), ...(tag ? { tag } : {}) })), S, keep, o.notes);
+    o.specs.push(...got.map((sp) => (unit.has(sp.key) && /^\d+(\.\d+)?([×x*]\d+(\.\d+)?)?$/.test(sp.value) ? { ...sp, unitCell: unit.get(sp.key) } : sp)));
+    // "| Exciter type | Single bearing, Brushless," (the cell goes on as "| Self-excited | …"): read as written, as before this
+    // reader (spec-standard bearingOfExcit, Khoa 24/11/2026: brushless is no excitation, the rest is the bearing).
+    const ex = L.findIndex((l, k) => k > ai && l === "| Exciter type | Single bearing, Brushless,");
+    if (ex >= 0) { keep(ex); o.specs.push({ key: "excit", label: "Exciter type", value: "Single bearing, Brushless," }); }
+    // Sizes and weights of the open and soundproof builds.
+    // (the column heads "| Open | Soundproof" + "Version", or one line "Open Soundproof Version": P725E-H1)
+    const h2 = L.findIndex((l, k) => l === "| Open | Soundproof" && L[k + 1] === "Version"), h1 = L.indexOf("Open Soundproof Version");
+    const hi = h2 >= 0 ? h2 : h1, o0 = h2 >= 0 ? h2 + 2 : h1 + 1;
+    // (CG2200E-H1 writes "| L×W×H(mm) | L×W×H(mm)" and "| Weight(kg) | …" with no space)
+    const two = (k, label) => [k, k + 1].every((x) => L[x] && L[x].startsWith("|") && cellsOf(L[x]).length === 2 && label.test(cellsOf(L[x])[0]));
+    if (hi >= 0 && two(o0, /^Overall Size:$/) && /^\| L×W×H ?\(mm\) \| L×W×H ?\(mm\)$/.test(L[o0 + 2] || "") && two(o0 + 3, /^Weight ?\(kg\)$/)) {
+      // (every line of the block kept, also a cell not read: sheetRecords reads the block again from the rows)
+      for (let k = hi; k <= o0 + 4; k++) keep(k);
+      [["open", 0], ["enclosed", 1]].forEach(([build, j]) => {
+        const add = (sp) => (build === "open" ? o.specs : (o.encSpecs = o.encSpecs || [])).push({ ...sp, build });
+        const d = cellsOf(L[o0 + j])[1], w = cellsOf(L[o0 + 3 + j])[1];
+        // (labels as the sheet writes them; the unit "(mm)" stands in the "| L×W×H (mm) |" line under the sizes)
+        if (/^\d+[×xX]\d+[×xX]\d+$/.test(d)) { add({ key: "dims", label: "Overall Size:", value: d, unitCell: "mm" }); }
+        else o.notes.push(["kích thước không phải L×W×H", "dims", `${build} ${d}`]);
+        if (/^\d+(\.\d+)?$/.test(w)) { add({ key: "weight", label: cellsOf(L[o0 + 3 + j])[0], value: w, unitCell: "kg" }); }
+      });
+    }
+    o.rows = rows();
+    return o;
+  };
   // PDF đợt 1, voltgent: the "DIESEL GENERATOR SET / OPEN + SILENT" sheets (file names are hashes; the set is the sheet's
   // first line, "VC138-5-S3", and every page's foot "| www.voltgent.com | VC138-5-S3 | · 01" must name the same set). Two
   // columns of the PDF run together ("| Prime Power (kVA) | 125 | utility interruption. …", "| L/h | Exhaust gas flow | 3.89" +
