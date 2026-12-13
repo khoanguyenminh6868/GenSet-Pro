@@ -1,1 +1,83 @@
-[]
+[
+ {
+  "n": 101,
+  "url": "https://auroragenerators.com/product/6-kw-yanmar-diesel-generator/",
+  "title": "AGi6Y (6 kW Yanmar Diesel Generator)",
+  "header": [],
+  "rows": [
+   "| Model | AGi6Y",
+   "| Output Power | 6 kW",
+   "| Output Voltage | 120/240 Volts",
+   "| Output Current | 50/25 Amps",
+   "| Yanmar Engine | 3TNM74F-NGGE",
+   "| Mecc Alte Alternator | NPE32 2S4 C",
+   "| DynaGen Controller | TG350"
+  ]
+ },
+ {
+  "n": 102,
+  "url": "https://auroragenerators.com/product/28-kw-perkins-diesel-generator/",
+  "title": "AGi28P (28 kW Perkins Diesel Generator)",
+  "header": [],
+  "rows": [
+   "| Model | AGi28P",
+   "| Generator Type | Emergency Standby",
+   "| Output Power | 28 kW",
+   "| Output Voltage | 120/240 Volts",
+   "| Output Current | 200 Amp / 100 Amp",
+   "| Perkins Engine | 404D-22TG",
+   "| Mecc Alte Alternator | NPE32 VL4 C",
+   "| DynaGen Controller | TG350"
+  ]
+ },
+ {
+  "n": 103,
+  "url": "https://auroragenerators.com/product/25-kw-industrial-commercial-diesel-generator/",
+  "title": "AGi25H-T (25 kW Industral Commercial Diesel Generator)",
+  "header": [],
+  "rows": [
+   "| Model | AGi25H-T",
+   "| Generator Type | Emergency Standby, Off-Grid, Prime Power",
+   "| Output Power | 25 kW",
+   "| Output Voltage | 120/240 Volts",
+   "| Output Current | 200 Amp / 100 Amp",
+   "| Hatz Engine | 3H50TIC",
+   "| Emissions | US EPA Tier 4 standard",
+   "| DynaGen Controller | DynaGen TG410",
+   "| Mecc Alte Alternator | ECP32 2S4 C"
+  ]
+ },
+ {
+  "n": 104,
+  "url": "https://auroragenerators.com/product/40-kw-vehicle-mounted-diesel-generator/",
+  "title": "AGi40H-LBB (40 kW Vehicle Mounted Diesel Generator)",
+  "header": [],
+  "rows": [
+   "| Model | AGi40H-LBB",
+   "| Generator Type | Emergency Standby, Off-Grid, Prime Power, Vehicle Mounted Generator",
+   "| Output Power | 40 kW",
+   "| Output Voltage | 120/240 Volts",
+   "| Output Current | 166 / 333 Amps",
+   "| Hatz Engine | 4H50TIC",
+   "| Emissions | US EPA Tier 4 standard",
+   "| Mecc Alte Alternator | ECP32 2S4 C",
+   "| DynaGen Controller | TG350"
+  ]
+ },
+ {
+  "n": 105,
+  "url": "https://auroragenerators.com/product/24-kw-yanmar-bare-bones-diesel-generator/",
+  "title": "AGi24Y-BB (24 kW Yanmar Bare Bones Diesel Generator)",
+  "header": [],
+  "rows": [
+   "| Model | AGi24Y-BB",
+   "| Generator Type | Emergency Standby",
+   "| Output Power | 24 kW",
+   "| Output Voltage | 120/240 Volts",
+   "| Output Current | 200 Amp / 100 Amp",
+   "| Yanmar Engine | 4TNV84T-BGGES",
+   "| Mecc Alte Alternator | NPE32 VL4 C",
+   "| DynaGen Controller | TG350"
+  ]
+ }
+]
