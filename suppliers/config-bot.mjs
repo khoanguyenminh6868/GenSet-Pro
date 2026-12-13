@@ -6616,8 +6616,6 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
   const altRow = new Set(topOk.filter((r) => r.a?.model).map((r) => r.e.key));
   const fixNoAlt = new Set(topOk.filter((r) => !r.a?.model && !fixFirst.has(r.e.key) && !altRow.has(r.e.key)).map((r) => r.e.key));
   const engines = [...[...byEngine].filter(([k]) => fixFirst.has(k)), ...[...byEngine].filter(([k]) => fixNoAlt.has(k)), ...[...byEngine].filter(([k]) => !fixFirst.has(k) && !fixNoAlt.has(k))];
-  // The suppliers of this run (a row in it), for a controller no supplier of the engine offers (PR 3: NCC chào trước tờ hãng).
-  const runIds = [...new Set(ok.map((r) => r.u.supplierId))].sort(cmpStr);
   for (const [key, rs] of engines) {
     if (out.length >= count) break;
     const e = rs[0].e, mk = String(e.make || "").split("/")[0].trim().toLowerCase();
@@ -6701,9 +6699,12 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
       ctlBy = id; ctlRow = row; ctlWhy = `NCC ${id} chào cho máy này${gen ? ` ${o.model}, không ghi đời; ${c.model}` : ""}; đủ ${c.total} chức năng truyền thông HSMT nêu${gen ? ` (chứng minh trên tờ ${c.model}, cần hỏi đời)` : ""}${fnTxt(c)}`;
       if (gen) genGap = `Bộ điều khiển: ${CO.genNote(id, o.model)} (chức năng truyền thông chứng minh trên tờ ${c.model}).`;
     };
-    // The run's suppliers naming the chosen controller in a sentence not for this machine (with a row of this engine first).
+    // A supplier OF THIS CONFIGURATION (the same up-to-3 list as `supList` below) naming the chosen controller in a sentence not for
+    // this machine. Soát #1584 N3: a supplier of the run with no row of this engine is never asked "có lắp cho tổ máy này không"
+    // (G2 / G3 / G4 asked acepow-fuan / kaihua-genset while the configuration's suppliers were voltgent / weichai-power / agg-fuzhou).
+    const cfgIds = [...new Set([ids.includes(altBy) ? altBy : null, ...ids].filter(Boolean))].slice(0, 3);
     const usedOf = (c) => {
-      for (const id of [...ids, ...runIds.filter((x) => !ids.includes(x))]) {
+      for (const id of cfgIds) {
         const o = (sup.get(id)?.controllers || []).find((y) => matchOf(y, c, true) || matchOf(y, c, false));
         if (o) return { id, model: o.model };
       }

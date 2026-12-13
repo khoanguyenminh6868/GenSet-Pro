@@ -48,6 +48,11 @@ test("IB2600603983: bản ghép 6M31G825/5 + LSA 49.3 M8 + DSE7320 MKII (tờ h�
   assert.match(g.composedWhy.controller, /datasheet chứng minh (\d+)\/(\d+) chức năng bộ điều khiển khác HSMT nêu/);
   assert.match(g.composedWhy.controller, /NCC voltgent chào DSE6120 cho máy này \(không chọn: đạt \d\/7 chức năng truyền thông HSMT nêu\)/);
   assert.ok(g.gaps.some((x) => /^Bộ điều khiển: NCC voltgent chào DSE6120 cho máy này .*; code chọn DSE7320 MKII\.$/.test(x)), g.gaps.join(" | "));
+  // Soát #1584 N3: câu "NCC X có dùng …" / gap "có lắp cho tổ máy này không" chỉ hỏi NCC CỦA cấu hình (acepow-fuan không có dòng 6M31G825/5).
+  for (const c of md.composed.configs) {
+    const own = new Set(c.suppliers.map((s) => s.supplierId));
+    for (const t of [c.composedWhy.controller, ...c.gaps]) for (const [, id] of t.matchAll(/NCC (\S+) có dùng/g)) assert.ok(own.has(id), `${c.engine.model}: hỏi ${id} ngoài NCC của cấu hình ${[...own].join(", ")}`);
+  }
 });
 
 // ---------- thứ tự trong composeConfigs (bảng ctlRows giả) ----------
@@ -59,6 +64,18 @@ const ctlRows = (rows, need = null) => ({ names: ["RS485"], need, byMake: new Ma
 const factsOf = (...models) => new Map(models.map((m, i) => [`controller:${CAT.keyOf(m)}`, [{ supplierId: "dse", n: 1001 + i, line: "x" }]]));
 const SUPS = (offer) => [{ id: "a", controllers: offer ? [{ brand: "Deep Sea", model: offer, line: `Deep Sea ${offer}`, src: [1] }] : [] }, { id: "dse", role: "controller_maker" }];
 const compose1 = (ctl, offer, facts) => CB.composeConfigs({ rows: [row("E1", "X", "a", 1, offer ? `| E1 | 1 | Deep Sea ${offer} |` : null)], need: NEED80, makerList: MAKER, ctlRows: ctl, suppliers: SUPS(offer), facts }).configs[0];
+
+test("soát #1584 N3: NCC của lượt không có dòng của động cơ không bị hỏi 'có lắp cho tổ máy này không'", () => {
+  const sups = [{ id: "a", controllers: [] }, { id: "b", controllers: [{ brand: "Deep Sea", model: "DSE7320", line: "Deep Sea DSE7320 for all gensets of the world", src: [9] }] }, { id: "dse", role: "controller_maker" }];
+  const both = CB.composeConfigs({ rows: [row("E1", "X", "a", 1), row("E2", "Y", "b", 9)], need: NEED80, makerList: MAKER, ctlRows: ctlRows([{ model: "DSE7320 MKII", fn: fn(5, 0) }]), suppliers: sups, facts: factsOf("DSE7320 MKII") }).configs;
+  const g = both.find((c) => c.engine.model === "E1");
+  assert.equal(g.controller.model, "DSE7320 MKII");
+  assert.doesNotMatch(g.composedWhy.controller, /NCC b/);
+  assert.ok(!g.gaps.some((x) => /NCC b/.test(x)), g.gaps.join(" | "));
+  // NCC b có dòng E2 thì vẫn được hỏi trên cấu hình E2 (của chính nó).
+  const g2 = both.find((c) => c.engine.model === "E2");
+  if (g2) assert.match(g2.composedWhy.controller, /NCC b có dùng DSE7320/);
+});
 
 test("thứ tự: bộ chứng minh nhiều chức năng hơn thắng bộ NCC chào trên dòng; NCC chào bộ khác thì ghi kèm lý do", () => {
   const ctl = ctlRows([{ model: "DSE7320 MKII", step: 73, fn: fn(22, 1) }, { model: "DSE7420 MKII", step: 74, fn: fn(22, 11) }]);

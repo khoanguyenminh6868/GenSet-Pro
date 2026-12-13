@@ -76,11 +76,12 @@ test("chỉ động cơ có dòng qua mọi luật, trần mỗi hãng, BĐK NCC
   }
   // ten-bdk-dung-may (Khoa 13/12/2026 quyết 2; trước: a "chào" cho mọi động cơ, kể cả động cơ của b qua tầng "NCC khác của lượt"):
   // a ghi DSE7320 MKII ở trang bộ điều khiển [3001], không ở dòng / trang của máy nào → câu chung: tờ hãng, ghi "NCC a có dùng".
-  for (const c of r.configs.slice(0, 2)) {
-    assert.deepEqual(c.controller.src, { kind: "maker", supplierId: "dse", n: 1016 });
-    assert.match(c.composedWhy.controller, /NCC a có dùng DSE7320 MKII, chưa rõ cho máy này, cần hỏi/);
-  }
+  for (const c of r.configs.slice(0, 2)) assert.deepEqual(c.controller.src, { kind: "maker", supplierId: "dse", n: 1016 });
+  assert.match(r.configs[0].composedWhy.controller, /NCC a có dùng DSE7320 MKII, chưa rõ cho máy này, cần hỏi/);
   assert.ok(r.configs[1].suppliers.every((s) => s.supplierId === "b"));
+  // Soát #1584 N3: cấu hình của b (a không có dòng động cơ đó) không hỏi a "có lắp cho tổ máy này không".
+  assert.doesNotMatch(r.configs[1].composedWhy.controller, /NCC a/);
+  assert.ok(!r.configs[1].gaps.some((x) => /NCC a/.test(x)), r.configs[1].gaps.join(" | "));
   // Dòng QSB5-G3 của a ghi chính bộ đó → a chào cho máy này; động cơ của b (a không có dòng) vẫn theo tờ hãng.
   const rowsA = rows.map((x) => (x.e.key === "QSB5-G3" ? { ...x, u: { ...x.u, line: "| QSB5-G3 | 101 | Deep Sea DSE7320 MKII |" } } : x));
   const rA = composeConfigs({ rows: rowsA, top: [], need: NEED, makerList: MAKER, ctlRows: CTL, suppliers: SUP, facts });
@@ -441,9 +442,9 @@ test("ten-bdk-dung-may: NCC khác của lượt không còn là bên chào; NCC 
   const e1 = r.configs.find((c) => c.engine.model === "E1");
   assert.deepEqual(e1.controller.src, { kind: "maker", supplierId: "dse", n: 1001 });
   assert.equal(e1.controller.askBy, undefined);
-  assert.match(e1.composedWhy.controller, /NCC genmac có dùng DSE4520 MKII, chưa rõ cho máy này, cần hỏi/);
-  assert.doesNotMatch(e1.composedWhy.controller, /có dùng DSE7320/);
-  assert.ok(e1.gaps.some((x) => /NCC genmac có dùng DSE4520 MKII, chưa rõ cho máy này/.test(x)));
+  // Soát #1584 N3: genmac không có dòng E1 (không phải NCC của cấu hình E1) → không hỏi genmac trên cấu hình E1.
+  assert.doesNotMatch(e1.composedWhy.controller, /NCC genmac/);
+  assert.ok(!e1.gaps.some((x) => /NCC genmac/.test(x)), e1.gaps.join(" | "));
   const e9 = r.configs.find((c) => c.engine.model === "E9");
   assert.equal(e9.controller.src.supplierId, "genmac"); assert.equal(e9.controller.askBy, undefined);
   // Bộ NCC khác (không có dòng E1) chào đúng bộ thấp nhất: trước được chọn kèm askBy, nay tờ hãng.
