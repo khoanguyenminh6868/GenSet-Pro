@@ -1,6 +1,6 @@
 # Trình Khoa 13/12/2026, lần 2 (sau tin tổng kết 08:00)
 
-Chưa trả lời. Câu nào Khoa duyệt thì ghi vào sổ / bộ nhớ rồi giao việc.
+Khoa 13/12 ~08:55 DUYỆT câu 1, 2, 3, 4, 6, 8 theo đề xuất; các câu khác chưa trả lời. Câu nào Khoa duyệt thì ghi vào sổ / bộ nhớ rồi giao việc.
 
 1. Elitech EPS1100WC-3S mất khỏi web vì nguồn chỉ ghi động cơ "Baudouin 12M26" (tên họ, không phải mã). Đề xuất: nhận. Chặn #1567.
 2. sanq: "SQP10（S）" trên tờ là model "SQP10" của web. Đề xuất: đồng ý (180 tờ). Thuộc #1571.
