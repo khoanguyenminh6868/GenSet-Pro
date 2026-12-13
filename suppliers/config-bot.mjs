@@ -4374,7 +4374,9 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
   const ctlSrcOffer = (c) => {
     const src = c.controller?.src;
     if (src?.kind !== "controller") return null;
-    const entry = (sup.get(src.supplierId)?.controllers || []).find((x) => norm(x.line) === norm(src.line) && (src.n == null || (x.src || []).includes(Number(src.n))));
+    // One line may hold several entries ("DSE6020, HGM6120N, DSE7320 (AMF) Series …"): the entry of this controller's model.
+    const onLine = (sup.get(src.supplierId)?.controllers || []).filter((x) => norm(x.line) === norm(src.line) && (src.n == null || (x.src || []).includes(Number(src.n))));
+    const mk = CM.ctlKey(ctlModelOf(c.controller)), entry = onLine.find((x) => x.model && CM.ctlKey(x.model) === mk) || onLine[0];
     const rows = (c.suppliers || []).filter((x) => x.supplierId === src.supplierId && x.n != null);
     if (!entry?.model || !rows.length) return { offer: false, kind: "general", supplierId: src.supplierId, model: entry?.model || c.controller.model };
     const ks = rows.map((s) => offerIdx().classify({ supplierId: s.supplierId, n: s.n, line: s.line, engineKey: CAT.keyOf(c.engine?.model || ""), genset: c.genset?.model || "" }, entry).kind);
