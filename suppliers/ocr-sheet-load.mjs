@@ -1,0 +1,107 @@
+// OCR sheets → supplier data (keypower-pr-du-lieu, điều phối 13/12/2026). Reads the OCR results of one supplier (branch
+// `ocr/<ncc>-run`, folder `ocr-data/<ncc>/`: one `<id>.json` per web page, `_gate-<run>.json` per run) and writes, for every
+// sheet the gate ACCEPTED in a run, whose model, engine and Hz the sheet itself prints and are the web page's own, a table
+// "Datasheet: <model>" (n 1001… in the sheet number range, `isSheetNo`) into suppliers/cn/<ncc>.json and the sheet's lines into
+// suppliers/sources/<ncc>/<n>.md. A value is a cell the gate KEPT (`judge.keep`), word for word; nothing is read again, mended,
+// converted or guessed. The table keeps only the lines catalog.js's reader (SHEET_PICK.keypowerOCR) reads; the source file keeps
+// every kept cell. Sheets not loaded are listed with the reason (--report <tsv>).
+//
+//   node suppliers/ocr-sheet-load.mjs keypower --ocr <dir> [--report <tsv>] [--dry]
+//
+// Earlier "Datasheet:" tables of the supplier in the sheet range are replaced (re-run safe); other tables are untouched.
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
+const here = path.dirname(fileURLToPath(import.meta.url));
+await import(pathToFileURL(path.join(here, "..", "web", "catalog.js")).href);
+const C = globalThis.GenbidCatalog;
+
+// Model / engine of a web page table ("Model: KP-C25P", "Engine Model: 4B3.9-G1", "Frequency: 50Hz").
+export function webRow(rows) {
+  const get = (re) => { for (const r of rows || []) { const m = String(r).match(re); if (m) return m[1].trim(); } return null; };
+  return { model: get(/^Model:\s*(.+)$/), engine: get(/^Engine Model:\s*(.+)$/), hz: get(/^Frequency:\s*(\d+)\s*Hz$/i), prime: get(/^Prime Power \(kW\/kVA\):\s*(.+)$/), standby: get(/^Standby Power \(kW\/kVA\):\s*(.+)$/) };
+}
+const same = (a, b) => a != null && b != null && String(a).replace(/\s+/g, "").toUpperCase() === String(b).replace(/\s+/g, "").toUpperCase();
+
+// Accepted ids of every run (gate files): ids − rejected − no PDF. An id in two runs is an error (a sheet loaded twice).
+export function acceptedIds(dir) {
+  const ids = new Map(), seen = new Set();
+  for (const f of fs.readdirSync(dir).filter((f) => /^_gate-.+\.json$/.test(f)).sort()) {
+    const g = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
+    const out = new Set([...(g.rejected || []), ...(g.noPdf || [])].map((r) => r.id));
+    for (const id of g.ids || []) {
+      if (seen.has(id)) throw new Error(`${id} ở hai lượt`);
+      seen.add(id);
+      if (!out.has(id)) ids.set(id, g.run);
+    }
+  }
+  return ids;
+}
+
+// The lines of one sheet: frame rows in frame order, kept cells only ("-" for a column not kept in a two-column row).
+export function sheetLines(sheet) {
+  const k = sheet.judge.keep, f = sheet.sheet.fields, lines = [`| GENERATOR MODEL | ${k.model[0]}`];
+  for (const r of C.KP_OCR_ROWS) {
+    // The make cell as the sheet prints it ("Cummins®"; the gate keeps it upper-cased, without ®): the voted cell, only when kept.
+    const v = r[0] === "engineMake" ? (k.engineMake ? [f.engineMake[0]] : null) : k[r[0]];
+    if (!v || !v.some((x) => x != null)) continue;
+    const vals = Array.from({ length: r[4] }, (_, i) => (v[i] == null ? "-" : String(v[i])));
+    lines.push(C.kpOcrLine(r, vals));
+  }
+  return lines;
+}
+
+export function decide(sheet, web) {
+  const k = sheet.judge.keep;
+  if (sheet.judge.reject) return { why: `cổng kiểm loại: ${sheet.judge.reject}` };
+  if (!k.model?.[0]) return { why: `tờ không đọc được model (${sheet.judge.drop?.model || "trống"})` };
+  if (!same(k.model[0], web.model)) return { why: `model tờ "${k.model[0]}" ≠ trang "${web.model}"` };
+  if (!k.engine?.[0]) return { why: `tờ không có mã động cơ đã nhận (${sheet.judge.drop?.engine || "trống"}; tờ đọc "${sheet.sheet.fields.engine?.[0] ?? ""}", trang "${web.engine}")` };
+  if (!same(k.engine[0], web.engine)) return { why: `động cơ tờ "${k.engine[0]}" ≠ trang "${web.engine}"` };
+  if (!k.hz?.[0]) return { why: `tờ không có tần số đã nhận (${sheet.judge.drop?.hz || "trống"})` };
+  if (String(k.hz[0]) !== String(web.hz)) return { why: `tần số tờ ${k.hz[0]} ≠ trang ${web.hz}` };
+  return { ok: true };
+}
+
+function main() {
+  const args = process.argv.slice(2), opt = (k) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : null; };
+  const id = args[0], dir = opt("--ocr");
+  if (id !== "keypower" || !dir) { console.error("usage: ocr-sheet-load.mjs keypower --ocr <dir> [--report <tsv>] [--dry]"); process.exit(2); }
+  const cnFile = path.join(here, "cn", `${id}.json`), rec = JSON.parse(fs.readFileSync(cnFile, "utf8"));
+  const ids = acceptedIds(dir);
+  const pageTable = new Map();
+  for (const s of rec.sources) { const m = String(s.url).match(/_(p\d+)\.html$/); if (!m) continue; const t = rec.specTables.find((t) => t.n === s.n); if (t) pageTable.set(m[1], t); }
+  const isOld = (n) => C.isSheetNo(n);
+  const report = [["id", "lượt", "n", "kết quả", "lý do / ghi chú", "model", "động cơ", "Hz", "công suất tờ", "công suất trang"]];
+  const tables = [], sources = [];
+  let n = 1001;
+  for (const [pid, run] of [...ids].sort((a, b) => +a[0].slice(1) - +b[0].slice(1))) {
+    const sheet = JSON.parse(fs.readFileSync(path.join(dir, `${pid}.json`), "utf8"));
+    const t = pageTable.get(pid), web = t ? webRow(t.rows) : null;
+    const k = sheet.judge?.keep || {};
+    const row = (res, why) => report.push([pid, run, res === "nạp" ? n : "", res, why, k.model?.[0] ?? "", k.engine?.[0] ?? "", k.hz?.[0] ?? "", (k.power || []).map((x) => x ?? "-").join(" · "), web ? `${web.prime ?? "-"} · ${web.standby ?? "-"}` : ""]);
+    if (!web) { row("không nạp", "không có bảng trang máy của trang này trong cn/"); continue; }
+    const d = decide(sheet, web);
+    if (!d.ok) { row("không nạp", d.why); continue; }
+    const lines = sheetLines(sheet), title = `Datasheet: ${k.model[0]}`;
+    const o = C.sheetPick(id, lines);
+    if (!o || o.genset !== k.model[0]) throw new Error(`${pid}: bộ đọc không đọc được tờ`);
+    const eye = (sheet.judge.eye || []).length ? `công suất tờ khác trang (${sheet.judge.eye.join(", ")}): giữ cả hai` : "";
+    row("nạp", eye);
+    const accessed = String(sheet.readAt || "").slice(0, 10);
+    const md = [`URL: ${sheet.pdf}`, `Accessed: ${accessed}`, `From: ${sheet.url}`, "", `OCR tờ PDF ${id} (ảnh, không có lớp chữ): 6 lượt OCR bỏ phiếu, cổng kiểm nhận (lượt ${run}); chỉ ô cổng kiểm nhận. Dòng: nhãn | đơn vị (theo khung tờ sheet-templates/${id}.json) | giá trị in trên tờ (cột 2: bản vỏ SILENT TYPE; "-" = ô không nhận). PDF sha256 ${sheet.pdfSha256}.`, "", ...lines, ""].join("\n");
+    sources.push({ n, url: sheet.pdf, accessedAt: accessed, tier: "A", quote: [lines[0]], file: `sources/${id}/${n}.md`, _md: md });
+    tables.push({ n, title, header: [], rows: o.rows });
+    n++;
+  }
+  const loaded = report.filter((r) => r[3] === "nạp").length;
+  console.log(`tờ nhận ${ids.size}, nạp ${loaded}, không nạp ${ids.size - loaded}`);
+  if (opt("--report")) fs.writeFileSync(opt("--report"), report.map((r) => r.join("\t")).join("\n") + "\n");
+  if (args.includes("--dry")) return;
+  for (const s of rec.sources.filter((s) => isOld(s.n))) { const f = path.join(here, s.file || `sources/${id}/${s.n}.md`); if (fs.existsSync(f)) fs.unlinkSync(f); }
+  rec.sources = [...rec.sources.filter((s) => !isOld(s.n)), ...sources.map(({ _md, ...s }) => s)].sort((a, b) => a.n - b.n);
+  rec.specTables = [...rec.specTables.filter((t) => !isOld(t.n)), ...tables].sort((a, b) => a.n - b.n);
+  for (const s of sources) fs.writeFileSync(path.join(here, s.file), s._md);
+  fs.writeFileSync(cnFile, JSON.stringify(rec, null, 2) + "\n");
+}
+if (import.meta.url === pathToFileURL(process.argv[1]).href) main();
