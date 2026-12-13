@@ -177,6 +177,16 @@
         "| Model | Rated power output (kW@RPM) | Peak torque (N.m@RPM) | Cylinders | Displacement (L) | Aspiration"
       ],
       "file": "sources/penlucky/120.md"
+    },
+    {
+      "n": 5001,
+      "url": "https://penluckypower.msupernova.com/wp-content/uploads/sites/233/2024/06/PENLUCKY-POWER-CATALOG.pdf",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| PLR20 | 20 | 18 | R485 | SWT184ES | 1550*723*1058 | 1990*1060*1680"
+      ],
+      "file": "sources/penlucky/5001.md"
     }
   ],
   "confidence": "medium",
@@ -628,6 +638,29 @@
         "| 6CT8.3-GM129 | 129@1800 | 142@1800 | 6 | 8.3 | Ordinary charged",
         "| 6CTA8.3-GM155 | 155@1500 | 170@1500 | 6 | 8.3 | charged, inter-cooled",
         "| 6CTA8.3-GM175 | 175@1800 | 193@1800 | 6 | 8.3 | charged, inter-cooled"
+      ]
+    },
+    {
+      "n": 5001,
+      "title": "Catalog PENLUCKY-POWER-CATALOG — trang 13 — PLR SERIES (50Hz)",
+      "header": [
+        "| Penlucky Model | Standby(KVA) | Prime（KVA) | Engine Model | Alternator SURIRELLA | Dimension mm Open Type | Dimension mm Soundproof Type"
+      ],
+      "rows": [
+        "| PLR20 | 20 | 18 | R485 | SWT184ES | 1550*723*1058 | 1990*1060*1680",
+        "| PLR25 | 25 | 22 | R490 | SWT184E | 1550*723*1058 | 1990*1060*1680",
+        "| PLR33 | 33 | 30 | R490ZD | SWT184E | 1770*723*1058 | 2290*1060*1680",
+        "| PLR40 | 40 | 36 | R4100D | SWT184H | 1770*757*1058 | 2290*1060*1680",
+        "| PLR50 | 50 | 45 | R4100ZD | SWT224C | 1770*757*1058 | 2290*1060*1680",
+        "| PLR75 | 75 | 68 | R4105ZD | SWT224F | 1930*860*1218 | 2440*1060*1680",
+        "| PLR110 | 110 | 100 | R6105AZLD | SWT274C | 1930*860*1218 | 2475*860*1451",
+        "| PLR125 | 125 | 113 | R6105AZLD | SWT274D | 2475*860*1451 | 3230*1170*1800",
+        "| PLR150 | 150 | 136 | R6105AZLD | SWT274E | 2475*860*1451 | 3230*1170*1800",
+        "| PLR175 | 175 | 160 | R6015IZLD | SWT274F | 2475*860*1451 | 3230*1170*1800",
+        "| PLR220 | 220 | 200 | R6113AZLD | SWT274H | 2980*1170*1780 | 3590*1310*2050",
+        "| PLR306 | 306 | 275 | 6D10D258A | SWT434D | 2980*1170*1780 | 3590*1310*2050",
+        "| PLR330 | 330 | 300 | 6D10D258A | SWT434D | 2980*1170*1780 | 3890*1460*2150",
+        "| PLR400 | 400 | 350 | 6D12D320A | SWT434E | 2980*1170*1780 | 3890*1460*2150"
       ]
     }
   ],
