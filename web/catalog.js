@@ -4101,18 +4101,26 @@
       if (pw(pr)) { o.power.prime = pw(pr); keep(pr.i); }
       if (pw(sb)) { o.power.standby = pw(sb); keep(sb.i); }
     }
-    const of = cell("Output Frequency / Rated speed", 0, ei), fm = of && of.v.match(/^(50|60)Hz\/(\d{4})rpm$/i);
+    // (n1043 CG2200E/H1 writes the label "Output Frequency/ Rated speed", no space before the slash: the same cell)
+    const of = cell("Output Frequency / Rated speed", 0, ei) || cell("Output Frequency/ Rated speed", 0, ei), fm = of && of.v.match(/^(50|60)Hz\/(\d{4})rpm$/i);
     if (fm && fm[1] === hz && fm[2] === hrpm) { o.freq = +hz; keep(of.i); }
     else if (of) o.notes.push(["tần số của dòng tổ máy khác đầu tờ", "freq", `${L[top + 3]} / ${of.v}`]);
     // The engine: every "| Engine Model | X" line (set part, engine part) the same code.
     const em = L.map((l, i) => (/^\| Engine Model \| \S+$/.test(l) ? i : -1)).filter((i) => i >= 0), ev = [...new Set(em.map((i) => cellsOf(L[i])[1]))];
     if (ev.length === 1 && em.some((i) => i < ei) && em.some((i) => i > ei)) { o.engine = ev[0]; o.line = L[em.find((i) => i < ei)]; em.forEach(keep); }
     else if (ev.length > 1) o.notes.push(["tờ ghi hai mã động cơ", "engine", ev.join(" / ")]);
-    const mk = cell("Engine Make", 0, ei);
+    // The engine's make: "| Engine Make | YUCHAI" of the set part; ten sheets (QSK38-G2 n1034, QSK60 n1042–1044, QSK78-G9 n1048
+    // …) have none there, only "| Engine Manufacturer | Cummins" in the engine part (soát #1619 mục 4: the old reading kept it).
+    const mk = cell("Engine Make", 0, ei) || cell("Engine Manufacturer", ei, ai);
     if (mk) { o.brand = mk.v; keep(mk.i); }
     keep(ei); keep(ai);
     const sa = cell("Alternator model", 0, ei), am = cell("Alternator model", ai), ab = cell("Alternator manufacturer", ai);
-    if (am && sa && (sa.v === am.v || sa.v.endsWith(" " + am.v))) { o.alt = { model: am.v, brand: ab ? ab.v : "", specs: [] }; keep(sa.i); keep(am.i); if (ab) keep(ab.i); }
+    // Nianfeng (soát #1619 mục 1, điều phối 13/12/2026): the set part writes "| Alternator model | NIANFENG NF184D", the
+    // alternator part "NF184D" + "| Alternator manufacturer | NIANFENG"; the web table of fdk names the same alternator
+    // "NIANFENG NF184D" (its key, CN_ALT_CODE). The model is the set part's whole cell, as the web writes it, so the sheet and the
+    // web row of one set have one alternator key (as "NF184D" it was a second doc with no make, and one set took two top-30 rows).
+    const nf = am && sa && ab && /^NIANFENG$/i.test(ab.v) && sa.v === `${ab.v} ${am.v}`;
+    if (am && sa && (sa.v === am.v || sa.v.endsWith(" " + am.v))) { o.alt = { model: nf ? sa.v : am.v, brand: ab ? ab.v : "", specs: [] }; keep(sa.i); keep(am.i); if (ab) keep(ab.i); }
     else if (am || sa) o.notes.push(["model đầu phát hai dòng khác nhau", "alt", `${sa && sa.v} / ${am && am.v}`]);
     const rf = cell("Rated frequency", ai), rfm = rf && rf.v.match(/^(50|60)Hz$/);
     if (rf && rfm && o.freq && +rfm[1] !== o.freq) { o.notes.push(["tần số đầu phát khác tổ máy", "freq", rf.v]); delete o.freq; }
