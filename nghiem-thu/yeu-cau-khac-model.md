@@ -1,4 +1,6 @@
-XONG: PR nháp #1651 `claude/yeu-cau-khac-model-dau-phat` (từ `origin/main` `64d46135`, sau khi #1642 đã merge), SHA cuối `fb73be6e`, CI xanh (suppliers, server).
+XONG: PR nháp #1651 `claude/yeu-cau-khac-model-dau-phat`, SHA cuối `83bf7c10` (bản đầu `fb73be6e`; sửa sau soát `5cfa2913`; gộp main `e612db65`), CI xanh (suppliers, server), mergeable clean.
+
+**Sửa sau soát #1651 (lỗi điều phối nêu):** cấu hình dùng đúng model "Yêu cầu khác" nêu mà HSMT nêu model khác ở MỤC KHÁC: trước đây check HSMT vẫn not_met nên cấu hình bị bỏ; nay check đó là chưa rõ "theo Yêu cầu khác" (`altUser`), check của chính người dùng không đụng. Lượt sau người dùng bỏ "Yêu cầu khác" → luật HSMT (chưa rõ + NCC chứng minh tương đương); đổi model → not_met. Test hai mục khác nhau qua `rankConfigs`: UCI274 được giữ, TAL-A44-J và UC274F bị bỏ; lũy đẳng hai lượt. Cây gộp main `e612db65`: suppliers 3.208 qua / 0 đỏ; chấm lại 22 lượt giống từng byte với main (55 / 38).
 
 # yeu-cau-khac-model — "Yêu cầu khác" nêu model đầu phát; tên BĐK giữ chỗ (13/12/2026)
 
