@@ -51,7 +51,7 @@ for (const f of [...new Set([...listed("specs"), ...listed("datasheets")])]) {
   for (const n of used) {
     const src = path.join("sources", id, `${n}.md`), head = fs.readFileSync(path.join(ROOT, src), "utf8").split("\n", 2);
     const first = tables.find((t) => t.n === n), url = head[0].replace(/^URL:\s*/, "").trim(), old = before.get(n);
-    const quote = [...new Set([first.header[0] || first.rows[0], ...(old?.url === url ? old.quote || [] : [])])];
+    const quote = [...new Set([first.header[0] || first.rows.find((l) => l.trim().length >= 8) || first.rows[0], ...(old?.url === url ? (old.quote || []).filter((q) => String(q).length >= 8) : [])])];
     rec.sources.push({ n, url, accessedAt: head[1].replace(/^Accessed:\s*/, "").trim(), tier: "A", quote, file: src.replace(/\\/g, "/") });
   }
   // Pages saved by the crawl that no table uses are removed.
