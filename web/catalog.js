@@ -3014,13 +3014,13 @@
   // of the table and read "<volt>V / <50|60>Hz / <1500|1800>rpm" with the speed of that frequency; each record of the table whose own
   // frequency is that one and that has no voltage of its own gets `voltage` = "<volt>V" (`titleCell` = the cell). The frequency is read from
   // the same title already (freqIn of the header). Out: n105 (title 60 Hz, page name "50Hz …": frequency empty, so no voltage), n111
-  // (that title is a HEADER_LINES line, not saved), n119 (two frequencies, voltage ranges), n109 (a table across).
+  // (that title is a HEADER_LINES line, not saved), n119 (two frequencies, voltage ranges), n109 (a table across), n112 / n115 / n123
+  // "416V / 60Hz / 1800RPM": 416 V is no STD_VOLT of row-flags-lib, so the row would be flagged `absurd` and leave Gợi ý (chờ Khoa).
   const HEADER_VOLTS = [
     ...[101, 102, 113, 116, 125, 126, 128, 129, 130, 132, 134, 135, 136, 137].map((n) => ["jet-power", n, "400V / 50Hz / 1500RPM"]),
     ...[104, 122, 127].map((n) => ["jet-power", n, "400V / 50Hz / 1500rpm"]),
     ["jet-power", 124, "400V / 50Hz /1500RPM"],
     ...[103, 107].map((n) => ["jet-power", n, "440V / 60Hz / 1800rpm"]),
-    ...[112, 115, 123].map((n) => ["jet-power", n, "416V / 60Hz / 1800RPM"]),
     ["jet-power", 106, "480V / 60Hz / 1800RPM"],
     ["jet-power", 114, "480V/ 60Hz / 1800rpm"],
   ];
