@@ -545,12 +545,111 @@
       ],
       "file": "sources/aurora-generators/2012.md",
       "official": true
+    },
+    {
+      "n": 1001,
+      "url": "https://auroragenerators.com/wp-content/uploads/agi6y-e_specifications.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "6 kW Diesel Generator"
+      ],
+      "file": "sources/aurora-generators/1001.md"
+    },
+    {
+      "n": 1002,
+      "url": "https://auroragenerators.com/wp-content/uploads/agi28p-e_specifications.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "28 kW Standby Generator"
+      ],
+      "file": "sources/aurora-generators/1002.md"
+    },
+    {
+      "n": 1003,
+      "url": "https://auroragenerators.com/wp-content/uploads/agi25h-t_specifications.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| 25 kW | Model - AGi25H-T | 25 kW | Model - AGi25H-T"
+      ],
+      "file": "sources/aurora-generators/1003.md"
     }
   ],
   "confidence": "medium",
   "checkedAt": "2026-11-13",
   "checkedBy": "discover-bot (Claude)",
   "specTables": [
+    {
+      "n": 1001,
+      "title": "Datasheet: AGi6Y",
+      "header": [],
+      "rows": [
+        "6 kW Diesel Generator",
+        "Model - AGi6Y",
+        "| Sound Level | <70 dB @ 23 ft.*",
+        "| Fuel Tank | 12 gal / 45 L",
+        "| Make & Model | Yanmar 3TNM74F-NGGE",
+        "| Make & Model | DynaGen TG350",
+        "| Emissions | U.S. EPA T4 Final & CARB",
+        "| Cylinders | 3",
+        "| Aspiration | Natural",
+        "| Displacement | 0.99 (cc) / 61 (ci)",
+        "| Cooling System | Radiator water cooled",
+        "| Coolant Capacity | 5.81 qt / 5.5 L",
+        "| Lube Oil Capacity | 3.1 qt / 2.9 L",
+        "| Make & Model | Mecc Alte NPE32 2S4 C*",
+        "| Type | 1800 RPM, 4 pole, brushless, AVR,",
+        "| Efficiency | 81.1 %",
+        "| Insulation | Class H"
+      ]
+    },
+    {
+      "n": 1002,
+      "title": "Datasheet: AGi28P",
+      "header": [],
+      "rows": [
+        "28 kW Standby Generator",
+        "Model - AGi28P",
+        "| Sound Level | <76 dB @ 23 ft.*",
+        "| Fuel Tank | 12 gal / 45 L",
+        "| Make / Model | Perkins 404D-22TG",
+        "| Make / Model | DynaGen TG350",
+        "| Emissions | U.S. EPA T4i Stationary & CARB",
+        "| Cylinders | 4",
+        "| Aspiration | Turbocharged",
+        "| Displacement | 135.2 in³ / 2.216 L",
+        "| Cooling System | Radiator water cooled",
+        "| Coolant Capacity | 2.4 gal / 9.3 L",
+        "| Lube Oil Capacity | 2.8 gal / 10.6 L",
+        "| Make / Model | Mecc Alte NPE32 VL4 C",
+        "| 1800 RPM / 4 Pole / Brushless | /",
+        "| Efficiency | 83%",
+        "| Insulation | Class H"
+      ]
+    },
+    {
+      "n": 1003,
+      "title": "Datasheet: AGi25H-T",
+      "header": [],
+      "rows": [
+        "| 25 kW | Model - AGi25H-T | 25 kW | Model - AGi25H-T",
+        "| 25,000 watts standby | Engine",
+        "| Power | 25,000 watts prime",
+        "| Make | Model | Hatz | 3H50TIC",
+        "| 120 V - 200 A | Power | 35.4 kWm | 47.3 HP @ 1800",
+        "| Emissions | U.S. EPA & CARB Tier 4",
+        "| Cylinders | 3",
+        "| Alternator | Mecc Alte | ECP28 VL4",
+        "| Fuel Tank | 50 gal | 190 L",
+        "| Displacment | 89.339 in³ | 1.464 L",
+        "| Cooling System | Radiator water cooled",
+        "| Coolant Capacity | 3.35 gal | 12.7 L",
+        "| Lube Oil Capacity | 1.32 gal | 5.0 L",
+        "| Make | Model | Mecc Alte | NPE32 | L4 C*"
+      ]
+    },
     {
       "n": 2001,
       "title": "AGi12Y (12 kW Diesel Generator)",

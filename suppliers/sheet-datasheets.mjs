@@ -48,6 +48,10 @@ const NAMING = {
 // names none (voltgent's "6aa8fb1be0be3.pdf", kaihua's "20250830094639252.pdf") leaves the check to the sheet's own text.
 const compact = (x) => String(x).toUpperCase().replace(/\.PDF$/, "").replace(/[^A-Z0-9]/g, "");
 const byFile = (file) => ({ group: file, variant: "", byText: true, fits: (g) => /^\d+\.pdf$|^[0-9a-f]{12,}\.pdf$/i.test(file) || compact(file).startsWith(compact(g)) });
+// aurora-generators (pdf-edge, 13/12/2026): "agi28p-e_specifications.pdf" prints "AGi28P". NEW_SETS: the maker's own sheets of sets the
+// record does not have yet (Khoa duyệt ba tờ này): kept as new sets; a set the web has is still compared (webFit).
+NAMING["aurora-generators"] = byFile;
+const NEW_SETS = new Set(["aurora-generators"]);
 NAMING["voltgent"] = byFile;
 NAMING["pauway-tianjin"] = byFile;
 NAMING["kaihua-genset"] = byFile;
@@ -166,6 +170,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       cand.get(k).push({ l, d, o, why: webFit(sets, o) });
     }
     for (const [, cs] of cand) {
+      for (const c of cs) if (NEW_SETS.has(id) && c.why === "model chưa có trên web") c.why = null;
       const fit = cs.filter((c) => !c.why);
       if (fit.length !== 1) {
         for (const c of cs) (c.why === "model chưa có trên web" ? log.notOnWeb : c.why ? log.webDiff : log.ambiguous).push(`${c.l.url}\t${c.o.genset}\t${c.o.engine}\t${c.why || `${fit.length} tờ cùng model + động cơ khớp web`}`);
