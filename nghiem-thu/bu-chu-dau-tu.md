@@ -32,14 +32,14 @@ So từng gói sau mỗi lần ghi: 0 gói mất dữ liệu. 243 gói thêm ch�
 - Số thật bị bỏ sót, để trống, không đoán (5 gói): IB2200058001 "Công suất: 151Kw" (động cơ); IB2600457659 "Công suất: 15,5 KW" và "32,1 KW" (động cơ lai); IB2500302333 "144/155kw" (scan hỏng); IB2400548089 "mức công suất 2000kW" và IB2400550289 "mức công suất 1.200kW" (công thức tính nhiên liệu).
 - Số nhận nhầm còn sót: IB2300270603 4 kW (tủ rack); IB2300245556 và IB2300245748 0,5 kW (mô tơ 14 V) và 6,4 kW (mức tải thử).
 
-**19 gói từng đọc bằng luật tạm, chữ gốc tải lại** (17 gói đọc xong; IB2200097633 và IB2400367999 là scan, còn OCR):
+**19 gói từng đọc bằng luật tạm, chữ gốc tải lại** (18 gói đọc xong; IB2400367999 là scan, OCR quá giờ, chưa có chữ gốc):
 
-- 10 gói giữ nguyên mọi công suất.
+- 11 gói giữ nguyên mọi công suất.
 - IB2600610867: còn 500 / 550 / 450 kVA, 360 / 400 / 441 kW; bỏ máy biến áp, máy cũ 143 kVA, máy khoan.
 - IB2200026268: chỉ bỏ 3 kW mô tơ khởi động.
 - Ra trống: IB2400014966 (Chương III chỉ có máy hàn, máy cắt; "Phần 2.pdf" cũng không có yêu cầu máy phát), IB2400519152 (container), IB2300093176 (linh kiện, 77 ký tự).
 - IB2400272005: chỉ giữ 344 ký tự của phần bảo dưỡng máy phát, bỏ UPS. Tên "TCKT UPS", "KT UPS" nay không còn được chọn.
-- IB2500062950: ra trống, vì yêu cầu nằm trong "C5 + Banve_goi 9 may.rar" mà tên "C5" trơn không được nhận.
+- IB2500062950: ra trống vì tên "C5" trơn không được nhận. Đọc thử "C5 + Banve_goi 9 may.rar" qua chốt nội dung thì giữ đủ 9/9 công suất, không lẫn số nào.
 
 **Cái giá của việc bỏ "C5", "Phần 2", "TCKT" trơn:** trong 95 gói không chọn được tệp, khoảng 30 gói có tệp mang đúng các tên này (11 gói "Phần 2", 13 gói "C5…", 7 gói "TCKT"). Các gói đó đã có chữ từ đường khác; gói mới kiểu này sẽ để trống.
 

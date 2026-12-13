@@ -1,0 +1,97 @@
+ncc	model_danh_sach	url	http	byte	sha256	ket_qua	n_nguon	to_may_tren_to	ghi_chu
+fg-wilson	P7.5-1S	https://s7d2.scene7.com/is/content/Caterpillar/CM20160905-12528-29970	200	200447	0aa15356687931a30615130be97ceb4072b477332938d379f07d4dc26d992fc4	đã nạp	1001	P7.5-1S	
+fg-wilson	P7.5-4S	https://s7d2.scene7.com/is/content/Caterpillar/CM20160905-12528-17479	200	504074	d6beca4900625a71978af987dec2e02b7aad348c1c22566067804471d6618fb3	đã nạp	1002	P7.5-4S	
+fg-wilson	P9.5-1	https://s7d2.scene7.com/is/content/Caterpillar/CM20160905-12528-16351	200	214863	bbb4c281d5967599cc3787831dc5e51fbcadbbe18b9e864c5b0501b7ec4c614b	đã nạp	1003	P9.5-1	
+fg-wilson	P9.5-4	https://s7d2.scene7.com/is/content/Caterpillar/CM20160905-12528-09949	200	200865	b87aa675da11b96c578a695c440ab723f80fcc0d3b9dabbaa689fdf6831f4911	đã nạp	1004	P9.5-4	
+fg-wilson	P11-6S	https://s7d2.scene7.com/is/content/Caterpillar/CM20160906-19854-31132	200	504092	1186d6fe2ba587c3193a8f265bc673219251d789a223ed7e86a882b9968f0410	đã nạp	1005	P11-6S	
+fg-wilson	P12-1S	https://s7d2.scene7.com/is/content/Caterpillar/CM20180220-20493-41228	200	200323	d554f7935cb81e8434e3082d27f653c4ad849f6a84836f372e7655c26eef8a6f	đã nạp	1006	P12-1S	
+fg-wilson	P13.5-6	https://s7d2.scene7.com/is/content/Caterpillar/CM20160906-19854-39215	200	201147	a30096f71085ed390d8eeec29527ac1f1c077bc5843033f93c4e1398ce4e4ba5	đã nạp	1007	P13.5-6	
+fg-wilson	P14-6S	https://s7d2.scene7.com/is/content/Caterpillar/CM20160906-19854-04505	200	504076	b2d0cb79dd79c7fec87f678ee95be9307aaf4e3a6458c93d98c0fc9bde15c85b	đã nạp	1008	P14-6S	
+fg-wilson	P16-1	https://s7d2.scene7.com/is/content/Caterpillar/CM20161109-05578-47076	200	200563	1343b1f85bfc14a8ebd5f85b620a17b158c5028445871ef514e4154134e85b57	đã nạp	1009	P16-1	
+fg-wilson	P16.5-1S	https://s7d2.scene7.com/is/content/Caterpillar/CM20160906-20884-20241	200	200662	14ebe5f2f101e1afbc696ee548473ab7911608ebb46b4e4e07f3028782bbe5d4	đã nạp	1010	P16.5-1S	
+fg-wilson	P18-6	https://s7d2.scene7.com/is/content/Caterpillar/CM20160906-22526-05314	200	200914	68cbe2e688e59edd420ac15782ff6bcb839ca1b0fd6c37e16a76196ab0d6fb11	đã nạp	1011	P18-6	
+fg-wilson	P22-1	https://s7d2.scene7.com/is/content/Caterpillar/CM20160906-22526-58481	200	200470	35ecce0aba52305013a23ac64b22dc22eb7f34691d79f2119c70cc9e2ebddc77	đã nạp	1012	P22-1	
+fg-wilson	P22-6	https://s7d2.scene7.com/is/content/Caterpillar/CM20160906-22526-03523	200	200907	09a1773034ef2eb41396ce2202b4dae420c3ed5f5cabd1b47153c74caf25a840	đã nạp	1013	P22-6	
+fg-wilson	P26-3S	https://s7d2.scene7.com/is/content/Caterpillar/CM20150721-17860-35119	200	1070955	dd7bebcc0656b89fa8560ebcd5ae275ad98e2e654e5e0fd5010e02b08ab3f596	tải, không nạp			P26-3S / 1103A-33G1 / model chưa có trên web
+fg-wilson	P26-6S	https://s7d2.scene7.com/is/content/Caterpillar/CM20150625-22586-29358	200	1070981	4693f9ec51606ab39e74ba25ad7900f4e9320360129024906f06976c7a660a6d	đã nạp	1014	P26-6S	
+fg-wilson	P26-3SU	https://s7d2.scene7.com/is/content/Caterpillar/CM20260920-2445e-7518a	200	272451	b3ecc4bde3b7f0d16b029ee45775f1e182ed379af479461a69242bb2ed4226af	đã nạp	1015	P26-3SU	
+fg-wilson	P33-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20230816-6c2f3-40c2a	200	1066757	16fd9106a333e96976a4dd5c7c93f2ef1f970096c06358f53a7b4a0e00a3b357	đã nạp	1016	P33-3	
+fg-wilson	P33-3U	https://s7d2.scene7.com/is/content/Caterpillar/CM20230816-d7fcc-4a004	200	1066720	8a1d9d51f2e12d9b72a98cd764c15cd9ac2a73fb2688d288a33a5a26a03f791c	đã nạp	1017	P33-3U	
+fg-wilson	P33-6	https://s7d2.scene7.com/is/content/Caterpillar/CM20150625-21914-03992	200	203851	5f2ab87bc5c8c8a69c168e934c321e16569e7bd6ff122aa5fe1982d672e83f18	đã nạp	1018	P33-6	
+fg-wilson	P40-3S	https://s7d2.scene7.com/is/content/Caterpillar/CM20200714-2cc14-34b44	200	1070990	759ed4cc983c5aa3a05a7ff736b041d9a7f8a647c43d7ee5f30dba5cafb06b18	đã nạp	1019	P40-3S	
+fg-wilson	P40-4S	https://s7d2.scene7.com/is/content/Caterpillar/CM20150624-20114-56631	200	1070774	404c0353cb646ad00b583532870633e525ac18e5ce5c478fff6c1c8ffad80a4f	tải, không nạp			P40-4S / 1103C-33TG3 / động cơ khác web (1103C-33TG2/3)
+fg-wilson	P50-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20150624-22054-31761	200	206189	bc4731733f3f737c734f3ec9d4fb170a19f2d76e9e3b57b13e2a6da66972e24b	đã nạp	1020	P50-3	
+fg-wilson	P50-4	https://s7d2.scene7.com/is/content/Caterpillar/CM20150624-20114-21502	200	203666	5dbc481a51515c9e8c478dba29a55805a9ee160c5197cb11525af549f024058a	đã nạp	1021	P50-4	
+fg-wilson	P50-5S	https://s7d2.scene7.com/is/content/Caterpillar/CM20150624-22054-08851	200	1071058	3b15b29652cdfbe11b99e81a3174fc54dae69470ba4aef407c01517a783e65b2	đã nạp	1022	P50-5S	
+fg-wilson	P55-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20150624-22054-19535	200	206183	b6e9844ee886899782241ee0252ad5ad5372bed837b741d06db06b5826a16a73	đã nạp	1023	P55-3	
+fg-wilson	P55-4	https://s7d2.scene7.com/is/content/Caterpillar/CM20160729-57151-26691	200	90333	503668fd4db393d0366479c3df181ee8a0b1e03cc3416fdc37eae24b1eb0b61f	đã nạp	1024	P55-4	
+fg-wilson	P55-6S	https://s7d2.scene7.com/is/content/Caterpillar/CM20150625-21914-53436	200	90221	2ac38eecfc3251c86231d091480faa1c4b337af332f4c52e2e5842640302af68	đã nạp	1025	P55-6S	
+fg-wilson	P65-5	https://s7d2.scene7.com/is/content/Caterpillar/CM20150624-22054-11461	200	206135	0ff2525a51acfd972c18947fd9cd61859722258b82c0f57eea56820ce1d533be	đã nạp	1026	P65-5	
+fg-wilson	P65-6	https://s7d2.scene7.com/is/content/Caterpillar/CM20150625-21955-51868	200	90359	a62d92ba966e9e1595ff02a1befe6bfb9e25d54fb2571ae1f00d978cf01d879a	đã nạp	1027	P65-6	
+fg-wilson	P88-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20150624-22054-54378	200	90556	24ec6029ad7fd3c18459faef2d925a88a25e882d453f55286dfce35f071ac457	đã nạp	1028	P88-3	
+fg-wilson	P88-6	https://s7d2.scene7.com/is/content/Caterpillar/CM20150625-21955-41696	200	90452	8e83b852d580bc594a31a6940bc232d4c1d9569af9adcea1dd1a69fa8ee80d64	đã nạp	1029	P88-6	
+fg-wilson	P90-3S	https://s7d2.scene7.com/is/content/Caterpillar/CM20150624-22054-57844	200	90328	5b0586950fcb1a71a2a9f7e6ac484e1d4d57b22d17dbf5090c2a4d1b27e85a94	đã nạp	1030	P90-3S	
+fg-wilson	P90-6S	https://s7d2.scene7.com/is/content/Caterpillar/CM20150625-22435-34026	200	90283	494620462b107bc2236e4b138f39fdc55a0bba26f594eadb310292baa72ee382	đã nạp	1031	P90-6S	
+fg-wilson	P110-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20150624-22054-33948	200	90430	5e9e70b96262ca75d9c755aa084cf3e53421a19cc1c95d43125278337c2b9914	đã nạp	1032	P110-3	
+fg-wilson	P110-6	https://s7d2.scene7.com/is/content/Caterpillar/CM20150625-22225-52872	200	90307	9695812e7ff63841d1419de42bd4e631bfb179227fa34ccfa883ebb2b1179288	đã nạp	1033	P110-6	
+fg-wilson	P150-5	https://s7d2.scene7.com/is/content/Caterpillar/CM20200805-40e13-6ea02	200	212876	e7233ec957b3d10a4f6ad48d6a2435572ecb495705ee4667db7eb1b4cd76d1be	đã nạp	1034	P150-5	
+fg-wilson	P165-5	https://s7d2.scene7.com/is/content/Caterpillar/CM20150624-22054-45763	200	212213	496116c0a1079d204080cfa5a547bce46f403bd9f5f07c0bb6d8f8bb8fe73a59	đã nạp	1035	P165-5	
+fg-wilson	P175-2	https://s7d2.scene7.com/is/content/Caterpillar/CM20160830-09462-62911	200	209613	9c29a1411ebe8a332b706d04dd9d45e3e355da62140540c478eb3472ea67a180	đã nạp	1036	P175-2	
+fg-wilson	P200-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20150624-22054-47883	200	212152	1fb1e303c50e7ede09e972193e616125932f27a102a51397d40e225419515e7c	đã nạp	1037	P200-3	
+fg-wilson	P200-6	https://s7d2.scene7.com/is/content/Caterpillar/CM20160830-09462-10544	200	209667	6a209dc81e0b820cdb122b7218ada4acbdab1f4a7157cdd157ed0ea477955102	đã nạp	1038	P200-6	
+fg-wilson	P220-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20150624-22054-48426	200	209719	38a280d72c9b3f55410e26bc4566a41e18567818ac19f0d59a90858540126115	đã nạp	1039	P220-3	
+fg-wilson	P249-5	https://s7d2.scene7.com/is/content/Caterpillar/CM20180103-31966-46697	200	1202026	6c2c4091d96431b6b8e0c99d5934ea8e7dfa04faad245de38e9ebb8799814686	đã nạp	1040	P249-5	
+fg-wilson	P250-5	https://s7d2.scene7.com/is/content/Caterpillar/CM20180103-31966-27234	200	1201997	826a8f16109df24090d9a6befa29794087000c33c978ff000606ab1a7cd6ec35	đã nạp	1041	P250-5	
+fg-wilson	P275-2	https://s7d2.scene7.com/is/content/Caterpillar/CM20180103-33247-07840	200	1201991	438e55751cae8215ea4b193662644d3e6f8809e9b74f98c3748b0171d1ef23e2	đã nạp	1042	P275-2	
+fg-wilson	P275-5	https://s7d2.scene7.com/is/content/Caterpillar/CM20180103-33247-16432	200	1202007	d7eace105b3890a942a939297aa964819ac2968210b890975044b540f739d728	đã nạp	1043	P275-5	
+fg-wilson	P300-4	https://s7d2.scene7.com/is/content/Caterpillar/CM20180103-33247-25576	200	1202009	992eae60277e026d4315f1a6c2065135479ad2319ba9f7fac33f02366268956f	đã nạp	1044	P300-4	
+fg-wilson	P300-5	https://s7d2.scene7.com/is/content/Caterpillar/CM20180103-33247-46092	200	1202006	3daeb2703346a868488221f4e61a79f4ff9471d1136b2865208f11e4fdb67350	đã nạp	1045	P300-5	
+fg-wilson	P313-5	https://s7d2.scene7.com/is/content/Caterpillar/CM20180103-33247-42451	200	1202053	e85bc83dc45068c131263f998de07796722d78b740c3dbbf5c099d9295760882	đã nạp	1046	P313-5	
+fg-wilson	P344-5	https://s7d2.scene7.com/is/content/Caterpillar/CM20180103-33247-02020	200	1202060	305f9754e5bc416eae3ab0fd47029eeab3bfaee310f54d9f1e9511b8d04b8942	đã nạp	1047	P344-5	
+fg-wilson	P375-4	https://s7d2.scene7.com/is/content/Caterpillar/CM20180103-33247-55236	200	1202045	6c686f302c2d0e8dff8aed97c1e42e7553f74a42e441c6ccd3710a17b1cd0da7	đã nạp	1048	P375-4	
+fg-wilson	P895-1	https://s7d2.scene7.com/is/content/Caterpillar/CM20190226-27990-54104	200	1117188	aca1899871026856352f8722aa9a425418a930f085b408a2fd9e6954bfee221e	đã nạp	1049	P895-1	
+fg-wilson	P938-1	https://s7d2.scene7.com/is/content/Caterpillar/CM20190226-27990-63519	200	633276	3c66a38835398af0db4c96ae7d870658bae1433356d5905b672bbf144f97320e	đã nạp	1050	P938-1	
+fg-wilson	P375-5	https://s7d2.scene7.com/is/content/Caterpillar/CM20180103-33247-01091	200	1202042	9ce34a7b227a75b81f14f276f8f012b434bbd08ac804c6c4e9c0d96c1313e705	đã nạp	1051	P375-5	
+fg-wilson	P400-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20151023-12997-31484	200	344414	d035c04804963f7dbae135b9b05222bb311a1045871b02a04f82526bd1b713fc	tải, không nạp			tờ tiếng Tây Ban Nha, chưa có bộ đọc
+fg-wilson	P438-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20180111-20089-20975	200	163834	56498421275e8f3c24453dc990057d4ae15b5a305bd4b97edbd84ac874699104	đã nạp	1052	P438-3	
+fg-wilson	P450-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20180111-20089-27762	200	161515	b1053187da666dba8b229d2eb7f54a7f55a0b4dc6f2eaf78819499026d67df24	đã nạp	1053	P450-3	
+fg-wilson	P500-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20180111-20089-44169	200	1116174	515ccf99994ba3177c37427d837ba5776efe219fe844772543ec50fbc25fe4b3	tải, không nạp			tờ in P500-3_SA, 450/500 kVA, web P500-3 455/500
+fg-wilson	P501-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20180111-20089-03397	200	162344	84336a28e6e646ddd43ad47f6a98663fca5065e4d7d12d795fd48403380acf97	đã nạp	1054	P501-3	
+fg-wilson	P550-2	https://s7d2.scene7.com/is/content/Caterpillar/CM20180111-20089-39642	200	237986	84c387901f58662b22b1dbcd2d823acf6fbb7a71446be6ec5310335afffd2f6e	đã nạp	1055	P550-2	
+fg-wilson	P563-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20180111-20089-40740	200	242486	f0dac5cb8dd89b2a1ebb82de2b251439f02f1fcfd00528871ed7bb1680c50259	đã nạp	1056	P563-3	
+fg-wilson	P605-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20180111-20089-05489	200	1060899	02e51057f736078c545b83bafea1934071925146aa82a5758a7f2725c827af42	đã nạp	1057	P605-3	
+fg-wilson	P625-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20180111-20089-64466	200	240319	3a29a5a4206f7e360c7bf2afab7e47cd762f898ddd119edc90b13d7e88766fb4	đã nạp	1058	P625-3	
+fg-wilson	P660-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20180111-20089-39663	200	1063066	6386213e411e0edc63b77ef907acbfc9e1c66654c86095342d488bc5fc1fdfe6	đã nạp	1059	P660-3	
+fg-wilson	P688-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20180111-20089-57491	200	1082311	3d54130476324e4c57b7038e4ca92ebe93b8116fc9b464cf3df8cc0e1874dcb2	đã nạp	1060	P688-3	
+fg-wilson	P715-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20180111-20089-24813	200	1064784	2329721dc457720a59282d9257133e615e1768c788120ac4cd8faf4c548a033b	đã nạp	1061	P715-3	
+fg-wilson	P750-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20180111-20089-30374	200	1004917	dd47d12517898ef1fb70ed6dd0b98fc49b45fab5f044374fc26df19feb7912dc	đã nạp	1062	P750-3	
+fg-wilson	P813-1	https://s7d2.scene7.com/is/content/Caterpillar/CM20190226-27990-33174	200	248983	a863d3fe4bde34deb82cd99d2bb5a2c5aac3f92dab01b15dd02dd0a2feff78d7	đã nạp	1063	P813-1	
+fg-wilson	P850-1	https://s7d2.scene7.com/is/content/Caterpillar/CM20181018-08278-16073	200	1071241	bcbdab45554cd65c847c22ab191452684a85678ef3a997a2b58284fa8b8a5baa	đã nạp	1064	P850-1	
+fg-wilson	P2500-1P	https://s7d2.scene7.com/is/content/Caterpillar/CM20250709-268f6-1fe50	200	828653	46526a1003f7f1d24ef49a6187cd0f77d018fbde540ead3d01d1a94ea57257cd	đã nạp	1065	P2500-1P	
+fg-wilson	P2000-3M / P2000-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20260306-9cb51-5ac1c	200	760400	45a578f5a5e9e1af88c8cf9618d76424f93d7a91f7cbc87ef6d9104ee41b974d	đã nạp	1066	P2000-3M	
+fg-wilson	P2250-3M / P2250-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20260306-dfc0c-04f49	200	754681	7e13a98f30c38a3477fa4c13a4aa0b6bed6888cdb5fa7c7b8a74fb99e56698b4	đã nạp	1067	P2250-3M	
+fg-wilson	P1000-1M / P1000-1	https://s7d2.scene7.com/is/content/Caterpillar/CM20241015-6089e-cbd75	200	1632186	0c184f639be35259bda86dfb606dc8d118454398e74dfb8fe0ba350fab37adff	đã nạp	1068	P1000-1M	
+fg-wilson	P1100-1M / P1100-1	https://s7d2.scene7.com/is/content/Caterpillar/CM20241015-854db-f5c27	200	1978782	fc8b10993f2391eff06e0fa32cdea3014e6df43aa77b3051058efa8a3de855dc	đã nạp	1069	P1100-1M	
+fg-wilson	P1250-1M / P1250-1	https://s7d2.scene7.com/is/content/Caterpillar/CM20241015-c9586-c550b	200	1674393	d12bc96a2ebde084c6b0f1718df2a5879f8eca44c11b385aee00eabe6908626d	đã nạp	1070	P1250-1M	
+fg-wilson	P1375-1M / P1375-1	https://s7d2.scene7.com/is/content/Caterpillar/CM20241015-418c9-aef32	200	1545397	a3d7bba693012ac38ebecb3605c6e5543fd6f89414fcf6aaaecbcdee06f4bf04	đã nạp	1071	P1375-1M	
+fg-wilson	P1500-1M / P1500-1	https://s7d2.scene7.com/is/content/Caterpillar/CM20241015-36f72-7a115	200	1551309	a8d363db838557b91034c442f9dc1038d264ddce65afa628252f90a2bd796516	đã nạp	1072	P1500-1M	
+fg-wilson	P1650-1M / P1650-1	https://s7d2.scene7.com/is/content/Caterpillar/CM20241015-4c845-c9129	200	1547176	be80c0e4e8d5803890adddbe71e31c4e197bdc01d6e8bd5c82541dae5f054cce	đã nạp	1073	P1650-1M	
+fg-wilson	P1875-1M / P1875-1	https://s7d2.scene7.com/is/content/Caterpillar/CM20241015-358cf-264f2	200	1553686	c573ddaebec2cccf3048a240c7918a03f03b816c8318834674d129605698e8a4	đã nạp	1074	P1875-1M	
+fg-wilson	P2500-3M / P2500-3	https://s7d2.scene7.com/is/content/Caterpillar/CM20260306-9707a-7b6c9	200	755073	4db88f427f9890116cc821be3e2c28ca83697b42a45d20682ca73cf08736a94e	đã nạp	1075	P2500-3M	
+fg-wilson	PE2500-2 (High Voltage)	https://s7d2.scene7.com/is/content/Caterpillar/CM20261008-2b581-f202f	200	749413	09f87b9da1f09e7ad74ae63ab0c2a974b656ac11e279cb8d4af0a8c1b23a5547	đã nạp	1076	PE2500-2 (High Voltage)	
+fg-wilson	PE2500-2	https://s7d2.scene7.com/is/content/Caterpillar/CM20261123-a4c41-2940e	200	568306	2328f0ca6df873260e8fa78c7f54b830631dd6eeaaa48003ffc329c60ed8af60	đã nạp	1077	PE2500-2	
+fg-wilson	PE2500-1	https://s7d2.scene7.com/is/content/Caterpillar/CM20261120-878ae-adb6a	200	436925	59603541226f1610c5065c2f4ca948a15420d31d5931478794fc41d4d26ea313	đã nạp	1078	PE2500-1	
+elcos	dải PRO	https://www.elcospowergenerators.com/download/PRO-ELCOS-EN.pdf	404	90508	0fb453c13940208a228ea6659702ca405cf71b202a1a538d3ddf90eca4af4ace	không tải được			HTTP 404
+elcos	dải RB	https://www.elcospowergenerators.com/download/RB-ELCOS-EN.pdf	200	2168785	d2b0b2c5a46a0d05ad845e0bbbd68207d0114ddf464508e46a3bdfed86ae0345	tải, không nạp			catalog ảnh + tính năng, không có bảng tổ máy
+elcos	dải SS	https://www.elcospowergenerators.com/download/SS-ELCOS-EN.pdf	200	2449568	142e618cd94d4a53577cad3d1b904c69b03a6b7ad1f8103968eee4a5fb540dfd	đã nạp	1001	163 dòng	
+elcos	dải TLC	https://www.elcospowergenerators.com/download/TLC-ELCOS-EN.pdf	200	772781	93d4f2962fbe630506180527de609d79b13d024cac7e716ad03e6c79b016f932	đã nạp	1003	23 dòng	
+elcos	dải ECHO	https://www.elcospowergenerators.com/download/ECHO-ELCOS-EN.pdf	200	1148378	3669ed8b86b33015ca1097e886499454ddd4ad36a6f9ef081094dd5e62080127	đã nạp	1004	18 dòng	
+elcos	dải ZIP	https://www.elcospowergenerators.com/download/ZIP-ELCOS-EN.pdf	404	90508	0fb453c13940208a228ea6659702ca405cf71b202a1a538d3ddf90eca4af4ace	không tải được			HTTP 404
+elcos	dải GMV	https://www.elcospowergenerators.com/download/GMV-ELCOS-EN.pdf	200	3300641	293f3daa6735ca30cc579674a1ebc1cd87b01c7bd49753c33aa7dd73a3cd0077	đã nạp	1002	36 dòng	
+elcos	dải SAPS	https://www.elcospowergenerators.com/download/SAPS-ELCOS-EN.pdf	200	2191020	cc5b025b44d51118d3d1a6d2ca3b06dcbbd52193bf04a1d9e5e02fe0e2a06254	tải, không nạp			hệ hybrid, không có tổ máy
+elcos	dải TF	https://www.elcospowergenerators.com/download/TF-ELCOS-EN.pdf	200	1044574	41648fdf12cdd37c17d5070b36a4011a624c3bb07e4203a61bdf97e276760779	tải, không nạp			tháp đèn, công suất đầu phát không gắn tổ máy phát
+elcos	dải AGRIPLUS2	https://www.elcospowergenerators.com/download/AGRIPLUS2-ELCOS-EN.pdf	200	862971	29bb481b00708b03f1f367daef3e1505a97eb6d34ce9b242d185d01a9a41683c	tải, không nạp			đầu phát kéo bằng máy kéo, không có động cơ
+aurora-generators	agi6y-e	https://auroragenerators.com/wp-content/uploads/agi6y-e_specifications.pdf	200	380897	e6bcea7a8387722da6babb7cd7dbe58eff3303f9cdfa18124b94aa02ae9e2cb5	đã nạp	1001	AGi6Y	
+aurora-generators	agi28p-e	https://auroragenerators.com/wp-content/uploads/agi28p-e_specifications.pdf	200	287932	661e8045ee9c951c4a42865726b755602b54269ecbfbbeca239e6780544e26f2	đã nạp	1002	AGi28P	
+aurora-generators	agi25h-t	https://auroragenerators.com/wp-content/uploads/agi25h-t_specifications.pdf	200	268948	55ade78583b83ba2f207990c4741eba1927b2c3981c89dfa49c825df97035017	đã nạp	1003	AGi25H-T	
+marathon-generators	bảng định mức 60 Hz	https://literature.marathonelectric.com/wp-content/uploads/woocommerce_uploads/2025/12/MG-CT24015E-R23-SB0073E-Marathon-Generator-Rating-Guide-60Hz-1imori.pdf	200	6668067	4b424fc2b24e821e5a6e924921dc51762bb580112a23c34e5dfe0ed990154b35	đã nạp	1001	207 dòng	
