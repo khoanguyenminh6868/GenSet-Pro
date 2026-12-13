@@ -56,3 +56,37 @@ test("mẫu R: chỉ Standby; \"Continuous output\" không là prime (Khoa 20/11
   assert.match(val(e, "controller"), /HGM6120NC$/);
   assert.equal(val(a, "avr"), "AVR AS440");
 });
+
+test("mẫu R (soát #1620 mục 2): xi lanh × π/4 × nòng² × hành trình lệch dung tích > 5 % → bỏ xi lanh + dung tích ở đúng 7 tờ, không sửa số", () => {
+  const ns = [1074, 1084, 1058, 1060, 1035, 1045, 1050];
+  let checked = 0;
+  for (const t of sheets) {
+    const o = C.sheetPick("wintpower", t.rows), e = recs.find((r) => r.n === t.n && r.kind === "engine");
+    const bo = t.rows.find((r) => /^\| Bore\(mm\) \| /.test(r)), st = t.rows.find((r) => /^\| Stoke\(mm\) \| /.test(r));
+    if (!bo || !st) continue;
+    checked++;
+    const drop = ns.includes(t.n);
+    assert.equal(!!sp(e, "cyl") || !!sp(e, "disp"), !drop, `n${t.n} ${t.title}`);
+    assert.equal(o.notes.some((x) => /lệch dung tích quá 5 %/.test(x[0])), drop, `n${t.n}`);
+  }
+  assert.equal(checked, 38);
+  // WT-R80: "| Number of cylinders | 6", 105 × 135, "| Total displacement(L) | 4.67" (4 cylinders give 4.67 L): neither 6 nor 4 is loaded
+  const e = at("WT-R80");
+  assert.equal(e.model, "R4105BZLDS");
+  assert.equal(sp(e, "cyl"), undefined);
+  assert.equal(sp(e, "disp"), undefined);
+  assert.equal(val(e, "compr"), "17:1"); // not a geometry cell: kept
+});
+
+test("ô nén mâu thuẫn nguồn khác (điều phối 13/12/2026, soát #1620 mục 1): bỏ ở đúng 7 tờ; ô nén một nguồn giữ chữ tờ", () => {
+  const gone = { 1083: "QSZ13-G3", 1027: "KTA38-G2B", 1017: "4BTA3.9G11", 1031: "4RT55-88D", 1016: "4BT3.9-G2", 1063: "4BTA3.9-G2", 1077: "4BTA3.9-G2" };
+  for (const [n, engine] of Object.entries(gone)) {
+    const t = sheets.find((x) => x.n === +n), o = C.sheetPick("wintpower", t.rows), e = recs.find((r) => r.n === +n && r.kind === "engine");
+    assert.equal(o.engine, engine, `n${n}`);
+    assert.ok(o.specs.some((x) => x.key === "compr"), `n${n}: tờ có ô nén`);
+    assert.equal(sp(e, "compr"), undefined, `n${n}`);
+  }
+  // one source (no other supplier writes a ratio for N4100DS-30 / JE493DB-02): as the sheet writes it
+  assert.equal(val(at("WT-R22"), "compr"), "17:1");
+  assert.equal(val(at("WT-I27"), "compr"), "18.2:1");
+});

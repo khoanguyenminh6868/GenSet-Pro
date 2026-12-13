@@ -3784,7 +3784,22 @@
   // voltage (the table head "400/230V" ↔ "| 380V,50Hz,1500 rpm |" of the spec page), "Rated Output | kw/bHP" (cells apart),
   // the sizes (they stand at the end of other labels' lines), the layouts without the set row (WT-R / WT-YD "… KVA Technical
   // Data sheet" pages, WT-SC "| WT-SC1000 | 1000KVA" sheets, the alternator / controller / Perkins sheets).
-  SHEET_FORMATS.push({ supplierId: "wintpower", format: "wintpowerWT", parts: true, title: /^Datasheet: WT-[A-Z]+\d\S*$/ });
+  // `drop` (điều phối 13/12/2026, soát #1620 mục 1): a compression ratio of one sheet that DIFFERS from what the other sources
+  // write for the same engine is left out, no figure written (one supplier's sheet alone would turn the engine into a conflict and
+  // let rows the tender's ratio had ruled out back into the suggestions). Word for word: the set, the engine, the sheet's line,
+  // the other sources' figure. Not a rule of any other sheet or supplier.
+  const WT_COMPR_DROP = [
+    [1083, "WT-C550", "QSZ13-G3", "| Compress the ratio | 13.9:1", "17 (aosif, depco-power, fdk-energy, jinlongteng-fujian, kaihua-genset, pauway-tianjin, sanq-power, voltgent, weiman-fujian) / 17.1 (longkai-power)"],
+    [1027, "WT-C880", "KTA38-G2B", "| Compress the ratio | 13.0:1", "14.5 (depco-power, fdk-energy, hosem-power, jinlongteng-fujian, kaihua-genset, kanpor-fuan, pauway-tianjin, sanq-power, voltgent, weiman-fujian)"],
+    [1017, "WT-C88", "4BTA3.9G11", "| Compress the ratio | 16.5:1", "17.3 (aosif, depco-power, jinlongteng-fujian, kaihua-genset, landtop-fuzhou, longkai-power, pauway-tianjin, sanq-power, voltgent)"],
+    [1031, "WT-R100", "4RT55-88D", "| Compression ratio | 17:1", "16 (powerpack)"],
+    // (the same as two suppliers, but against the majority: the sheet's vote takes the engine's winning figure away, a new conflict)
+    [1016, "WT-C44", "4BT3.9-G2", "| Compress the ratio | 16.5:1", "18 (9 NCC: aosif, depco-power, fdk-energy, jinlongteng-fujian, kaihua-genset, landtop-fuzhou, pauway-tianjin, voltgent, weiman-fujian) / 16.5 (chenxing-weifang, zhengdian-zhengzhou) / 17.3 (depco-power, sanq-power)"],
+    [1063, "WT-C70", "4BTA3.9-G2", "| Compress the ratio | 16.5:1", "17.3 (8 NCC: depco-power, jinlongteng-fujian, kaihua-genset, pauway-tianjin, sanq-power, shanhua, voltgent, weiman-fujian) / 16.5 (chenxing-weifang, fdk-energy, zhengdian-zhengzhou) / 18 (aosif, fdk-energy)"],
+    [1077, "WT-C55", "4BTA3.9-G2", "| Compress the ratio | 16.5:1", "17.3 (8 NCC: depco-power, jinlongteng-fujian, kaihua-genset, pauway-tianjin, sanq-power, shanhua, voltgent, weiman-fujian) / 16.5 (chenxing-weifang, fdk-energy, zhengdian-zhengzhou) / 18 (aosif, fdk-energy)"],
+  ].map(([n, genset, engine, line, others]) => ({ genset, engine, keys: ["compr"], khoa: "điều phối 13/12/2026 (soát #1620 mục 1)",
+    why: `[wintpower n${n}] tờ ghi "${line}"; nguồn khác ghi ${others}: hai nguồn khác nhau, bỏ ô nén của tờ, không ghi số thay` }));
+  SHEET_FORMATS.push({ supplierId: "wintpower", format: "wintpowerWT", parts: true, title: /^Datasheet: WT-[A-Z]+\d\S*$/, drop: WT_COMPR_DROP });
   const wintpowerC = (lines) => {
     const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
     const hm = (L[0] || "").match(/^(WT-[A-Z]+\d+[A-Z]*) (?:\d+KVA )?Technical Data sheet$/);
@@ -3886,6 +3901,22 @@
       // ("| Current … (A) |" of the prime level: "Prime output current" is the prime figure; a current is the set's, either level)
       const u = unit || (key === "current" && /^\d+(\.\d+)?$/.test(x.v) ? "A" : null); // ("…current(A) | 38": the label's unit)
       keep(x.i); o.specs.push({ key, label: x.label, value: x.v, ...(u ? { unitCell: u } : {}) });
+    }
+    // Geometry (soát #1620 mục 2, điều phối 13/12/2026): the bore and the stroke stand on two lines ("| Bore(mm) | 105", "| Stoke(mm)
+    // | 135": no bore × stroke cell, so sheetGates cannot check them). cylinders × π/4 × bore² × stroke must be within 5 % of
+    // "Total displacement(L)"; otherwise the sheet contradicts itself and which cell is wrong is not known (WT-R80: "6" cylinders,
+    // 105 × 135, 4.67 L: 4 cylinders give 4.67 L): the cylinders and the displacement are left out, no figure mended. The two lines
+    // are kept (read, not loaded: the reading of the kept rows must give the same).
+    const bo = at(/^Bore\(mm\)$/), st = at(/^Stoke\(mm\)$/), cy = o.specs.find((sp) => sp.key === "cyl"), dp = o.specs.find((sp) => sp.key === "disp");
+    if (bo && st && /^\d+(\.\d+)?$/.test(bo.v) && /^\d+(\.\d+)?$/.test(st.v)) {
+      keep(bo.i); keep(st.i);
+      if (cy && dp) {
+        const geo = (+cy.value * Math.PI / 4 * (+bo.v) ** 2 * +st.v) / 1e6;
+        if (Math.abs(geo / +dp.value - 1) > 0.05) {
+          o.notes.push(["tờ: xi lanh × nòng² × hành trình lệch dung tích quá 5 %, bỏ xi lanh và dung tích", "cyl, disp", `${cy.value} × ${bo.v} × ${st.v} = ${geo.toFixed(2)} L ≠ ${dp.value} L`]);
+          o.specs = o.specs.filter((sp) => sp !== cy && sp !== dp);
+        }
+      }
     }
     // Sizes: "| Dimension(L*W*H)(mm) - open type | 1750x800x1300", "| Weight(kg) | 830kg", "| Dimension(L*W*H)(mm) - silent type | …"
     // (one weight line, right under the open build's size: the open set's).
