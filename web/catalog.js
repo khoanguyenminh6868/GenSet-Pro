@@ -4234,7 +4234,25 @@
   // Injection | Fuel Consumption at | 100% load | 191 at 1500rpm" + "| Cummins PT | (L/HOUR)": the unit lines apart), "Friction
   // Energy Output | 35kw" (the old generic reading of these sheets took it as a "rated" power), "Cylinder Arrangement", "Cycle",
   // "Type Injection System", the two-line "| Total Lubrication System | Capacity" + "| (L) | 26.5", a size "20FT CONTAINER".
-  SHEET_FORMATS.push({ supplierId: "fdk-energy", format: "fdkFDK", parts: true, title: /^Datasheet: FDK-\S+$/ });
+  // `drop` (điều phối 13/12/2026, soát #1619 mục 2): a compression ratio of one sheet that DIFFERS from what the other sources
+  // write for the same engine (pauway / voltgent / depco …) is left out, no figure written: one supplier's sheet alone would
+  // otherwise turn the engine into a conflict and let rows the tender's ratio had ruled out back into the suggestions. Word
+  // for word: the set, the engine, the sheet's line, the other sources' figure. Not a rule of any other sheet or supplier.
+  const FDK_COMPR_DROP = [
+    [1203, "FDK-SC165V1/H1", "6HTAA6.5-G32", "16:1", "17.3 (pauway-tianjin, voltgent)"],
+    [1205, "FDK-SC206V1/H1", "6HTAA6.5-G33", "16:1", "17.3 (pauway-tianjin, voltgent)"],
+    [1207, "FDK-SC220V1/H1", "6HTAA6.5-G34", "16:1", "17.3 (pauway-tianjin, voltgent)"],
+    [1211, "FDK-SC275V1/H1", "6DTAA8.9-G33", "18:1", "16.5 (pauway-tianjin, voltgent)"],
+    [1275, "FDK-W1250/H1", "12M33D1108E200", "15:1", "15.7 (depco-power)"],
+    [1285, "FDK-SC69V1/H1", "4HTAA4.3-G32", "16:1", "17.3 (pauway-tianjin)"],
+    [1286, "FDK-CC275/H1", "MTA11-G2", "16.0:1", "16.1 (depco-power, longkai-power, sanq-power)"],
+    [1287, "FDK-CC275/H1", "MTA11-G2A", "16.0:1", "16.1 (weiman-fujian)"],
+    [1289, "FDK-CC350/H1", "NTA855-G2", "14.5:1", "14 (depco-power, jinlongteng-fujian, pauway-tianjin, zhengdian-zhengzhou)"],
+    [1224, "FDK-SC563V2/H1", "6KTAA25-G311", "16:1", "14.5 (voltgent; depco-power ghi cả 14.5 và 16)"],
+    [1268, "FDK-W550/H1", "WP13D490E310", "16:1", "15 (landtop-fuzhou, longkai-power, shanhua; depco-power 16)"],
+  ].map(([n, genset, engine, line, others]) => ({ genset, engine, keys: ["compr"], khoa: "điều phối 13/12/2026 (soát #1619 mục 2)",
+    why: `[fdk-energy n${n}] tờ ghi "| Compression Ratio | ${line}"; nguồn khác ghi ${others}: hai nguồn khác nhau, bỏ ô nén của tờ, không ghi số thay` }));
+  SHEET_FORMATS.push({ supplierId: "fdk-energy", format: "fdkFDK", parts: true, title: /^Datasheet: FDK-\S+$/, drop: FDK_COMPR_DROP });
   SHEET_PICK.fdkFDK = (lines) => {
     const L0 = lines.map((l) => String(l).trim()), end = L0.indexOf("Sales Promises");
     if (end < 0) return null;

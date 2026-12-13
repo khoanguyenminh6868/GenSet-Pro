@@ -70,3 +70,41 @@ test("tờ ghi hai tên tổ máy (MODEL# ≠ Genset Model) hay hai mã động 
   const o = C.sheetPick("fdk-energy", t.rows.map((r, k) => (k === em ? "| Engine Model | 4B3.9G1" : r)));
   assert.ok(o && !o.engine);
 });
+
+test("Nianfeng (soát #1619 mục 1): đầu phát mang tên \"NIANFENG NF184D\" như bảng web fdk, không \"NF184D\" trơ", () => {
+  const nf = recs.filter((o) => o.kind === "alternator" && sheets.some((t) => t.n === o.n) && /^NIANFENG /.test(o.model));
+  assert.equal(nf.length, 158);
+  for (const o of recs) if (o.kind === "alternator" && sheets.some((t) => t.n === o.n)) assert.doesNotMatch(o.model, /^NFS?\d/, `n${o.n} ${o.model}`);
+  const n = nOf("FDK-Y23V1/H1"), a = at(n, "alternator"), e = at(n);
+  assert.equal(a.model, "NIANFENG NF184D");
+  assert.equal(e.other, "NIANFENG NF184D");
+  // the web table's row of the same set names the same alternator: one key
+  // (n108 "NIANFENG NF184D"; n103 writes the NF option "NIANFENG NFS184-D" for the same set)
+  const web = C.fromSupplier(S).filter((o) => o.kind === "alternator" && o.genset === "Y23V1-H1" && !C.isSheetNo(o.n));
+  assert.ok(web.some((o) => C.keyOf(o.model) === C.keyOf(a.model)), web.map((o) => o.model).join(", "));
+});
+
+test("hãng động cơ từ \"| Engine Manufacturer | Cummins\" khi tờ không có \"Engine Make\"; tần số n1043 (nhãn \"Output Frequency/ Rated speed\")", () => {
+  for (const g of ["FDK-CG1250E/H1", "FDK-CG2063EV2/H1", "FDK-CG2200E/H1", "FDK-CG2500EV1/H1", "FDK-CG3000E/H1"]) {
+    const e = at(nOf(g));
+    assert.deepEqual(e.makes.map((m) => m.name), ["Cummins"], g);
+  }
+  assert.equal(at(nOf("FDK-CG2200E/H1")).freq, 50);
+  // "Engine Make" first when the sheet has both: "| Engine Make | YUCHAI" over "| Engine Manufacturer | YUCHAI (China)"
+  assert.equal(C.sheetPick("fdk-energy", sheets.find((t) => t.title === "Datasheet: FDK-Y23V1/H1").rows).brand, "YUCHAI");
+});
+
+test("ô nén mâu thuẫn nguồn khác (điều phối 13/12/2026, soát #1619 mục 2): bỏ ở đúng 11 tờ, tờ khác giữ chữ tờ", () => {
+  const gone = { 1203: "6HTAA6.5-G32", 1205: "6HTAA6.5-G33", 1207: "6HTAA6.5-G34", 1211: "6DTAA8.9-G33", 1275: "12M33D1108E200", 1285: "4HTAA4.3-G32",
+    1286: "MTA11-G2", 1287: "MTA11-G2A", 1289: "NTA855-G2", 1224: "6KTAA25-G311", 1268: "WP13D490E310" };
+  for (const [n, engine] of Object.entries(gone)) {
+    const e = at(+n);
+    assert.equal(C.sheetPick("fdk-energy", sheets.find((t) => t.n === +n).rows).engine, engine, `n${n}`);
+    assert.ok(C.sheetPick("fdk-energy", sheets.find((t) => t.n === +n).rows).specs.some((x) => x.key === "compr"), `n${n}: tờ có ô nén`);
+    assert.equal(sp(e, "compr"), undefined, `n${n}`);
+    assert.ok(val(e, "cyl"), `n${n}: chỉ bỏ ô nén`);
+  }
+  // one-source figures stay as the sheet writes them (12M33D1320E200 "15:1", soát #1619: no other source)
+  const one = recs.find((o) => o.kind === "engine" && o.model === "12M33D1320E200" && sheets.some((t) => t.n === o.n));
+  assert.equal(val(one, "compr"), "15:1");
+});
