@@ -66,6 +66,26 @@ test("histReadConfig: tệp Chương V chỉ 15 ký tự không đè chữ web d
   for (const e of [short, pw]) fs.rmSync(e.root, { recursive: true, force: true });
 });
 
+// Tệp tên mở rộng (#1594): chỉ phần máy phát được nhận; tệp Chương V thật vẫn đọc như cũ.
+test("histReadConfig: Chương III / YCKT chỉ cho công suất của máy phát; không có phần máy phát thì không ghi chữ; có chữ web thì Chương III không được đọc", async () => {
+  const THUE = "Máy hàn 23 kW\nMáy cắt thép 5 kW\nMáy biến áp 250 kVA\n" + "Nhà thầu nộp hồ sơ đúng hạn theo quy định của bên mời thầu.\n".repeat(5); // trên 200 ký tự: không bị coi là bản scan
+  const run = async (o, ro) => { const e = readEnv(o); const c = plain(await e.run(ro)); fs.rmSync(e.root, { recursive: true, force: true }); return { c, read: e.calls.read }; };
+  for (const ro of [false, true]) {
+    const a = await run({ files: [F("Chương III.pdf")], texts: { "Chương III.pdf": THUE + "\n" + POWER } }, ro);
+    assert.deepEqual(a.c.kvas, [{ v: 500, u: "kVA" }]);
+    assert.doesNotMatch(a.c.text, /Máy hàn|biến áp/);
+    const b = await run({ files: [F("Chương III.pdf")], texts: { "Chương III.pdf": THUE } }, ro);
+    assert.deepEqual([b.c.kvas, b.c.text], [[], ""]);
+    assert.match(b.c.src, /không có phần yêu cầu máy phát điện/);
+    const w = await run({ known: LONG, files: [F("Chương III.pdf")], texts: { "Chương III.pdf": POWER } }, ro);
+    assert.deepEqual(w.read, []); assert.match(w.c.src, /^HSMT trên web/); // chữ web thắng, không đọc Chương III
+    const k = await run({ known: LONG, files: [F("YCKT.pdf")], texts: { "YCKT.pdf": THUE } }, ro);
+    assert.match(k.c.src, /^HSMT trên web/); assert.deepEqual(k.c.kvas, []); // YCKT không có máy phát: không đè chữ web
+    const v = await run({ files: [F("Chương V.pdf"), F("YCKT.pdf", 2)], texts: { "Chương V.pdf": THUE, "YCKT.pdf": POWER } }, ro);
+    assert.deepEqual(v.read, ["Chương V.pdf"]); assert.equal(v.c.kvas.length, 3); // đường Chương V: y như cũ, không chốt nội dung
+  }
+});
+
 test("histReadConfig: scan không ra chữ → giữ chữ web; tải tệp lỗi: có chữ sẵn thì giữ, không có thì null (thử lại lần sau)", async () => {
   const scan = readEnv({ known: LONG, files: [F("Chương V.pdf")], texts: { "Chương V.pdf": "" } });
   assert.match((await scan.run()).src, /^HSMT trên web/);

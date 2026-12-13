@@ -52,6 +52,8 @@ Tách từ [[orchestrator-delegate-by-model]] ngày 07/12/2026 (phần em quan s
 - Phần sửa nhỏ sau soát (vài chục dòng, có test, CI xanh, cờ tắt = main): điều phối tự đọc diff rồi merge, khỏi mở phiên soát mới (tiết kiệm token, Khoa 09/12 không phản đối).
 - `Sync-DieuPhoi.ps1` báo "CÒN DẤU XUNG ĐỘT" khi báo cáo TRÍCH một khối xung đột git (dòng bắt đầu `<<<<<<<`): không phải xung đột thật, thụt dòng khối trích rồi chạy lại (07/12 soat-1329.md). Brief soát nên dặn trích khối xung đột có thụt dòng.
 - `Backup -Check` / Stop hook báo khác tệp mà phiên này không sửa: phiên khác đang sửa; Backup sẽ đẩy luôn phần của họ (ghi trong PR); phiên bot khác sửa dở `genbid-hsmt\` thì KHÔNG Backup hộ, báo Khoa.
+- Hook báo lệch bot: kiểm CHIỀU trước (`git hash-object` tệp máy ↔ main ↔ commit cũ). Máy CŨ hơn main → `Update-GenBidBot.ps1`, KHÔNG Backup (sẽ lùi main); đang có lượt chạy mã bot thì chờ hết lượt.
+- Windows không cập nhật mtime của tệp đang mở: xem tiến trình còn chạy bằng độ dài tệp, không bằng mtime (13/12 báo Codex xong sai).
 - Bot Windows tắt mà không rõ ai tắt: thường là Khoa, KHÔNG tự bật.
 - `C:\Projects\GenSet Pro\CLAUDE.md` (ngoài repo) là bản chép do Install / Update-GenBidBot tạo; lệch tới lần update-bot kế (Khoa 30/11 bảo bỏ qua việc chép tay).
 - Thư mục `wt-*` Windows hay từ chối xoá: `cd` về checkout chính trước, `git worktree prune` là đủ.

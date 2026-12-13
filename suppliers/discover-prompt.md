@@ -11,6 +11,7 @@ Mục tiêu: thêm vào hệ thống nhà cung cấp mới thuộc 3 loại:
 | `genset_oem` | Nhà máy lắp ráp tổ máy phát điện hoàn chỉnh, có thương hiệu riêng |
 | `engine_maker` | Hãng sản xuất động cơ dùng cho máy phát (kể cả liên doanh tại Trung Quốc) |
 | `alternator_maker` | Hãng sản xuất đầu phát (alternator) |
+| `other` | NCC đã có bản ghi nhưng bán sản phẩm khác, không phải tổ máy (tháp đèn: bruno-generators; Khoa 13/12/2026). Không dùng cho NCC mới: NCC không bán tổ máy / động cơ / đầu phát / BĐK thì không thêm |
 
 Giai đoạn này chỉ lấy công ty **tại Trung Quốc** (`country: "CN"`), trừ khi Khoa nói khác. Không lấy nhà phân phối tại Việt Nam, không lấy công ty chỉ buôn bán.
 
