@@ -1,4 +1,15 @@
-# Keypower OCR giai đoạn 2 — DỪNG ở lượt 13 (13/12/2026 04:25Z), chờ điều phối
+# Keypower OCR giai đoạn 2 — câu 5 XONG (13/12/2026 04:58Z), lượt 14 đang chạy
+
+**Câu 5 (điều phối duyệt a + b, 04:40Z):** PR nháp **#1610** (`08a92d22`, từ main): `engPrime` / `engStandby` bỏ phiếu theo phần số
+(`numVote`, lưu "N/rpm (kW/rpm)"), `--revote`, ô "NA/1500" / "-/1500" không có số, `groups` 2 trường sinh lại từ 48 tờ mốc; 2998 test.
+Gộp vào nhánh chạy (`7d2ffa67`, xung đột `suppliers/CLAUDE.md` với #1603: giữ cả hai), `--revote` (`956b14e7`): so MỌI ô 688 tờ →
+0 đổi, +148 ô đọc, +140 ô nhận, 0 tờ đổi nhận / loại; **mất 1 ô: p99 engStandby 213** — engPrime mới 236 > 213, luật có sẵn
+PRP ≤ ESP bỏ cả hai; ảnh xác nhận TỜ in 236/1500 và 213/1500 (tờ tự mâu thuẫn, không phải OCR sai) → không đổi luật, nêu để điều
+phối biết. Soát mắt 142 ô (140 mới + p99 ×2): **0 sai** (tôi đủ 4 trang + agent con độc lập). Lượt 13 tính lại: engStandby 28 / 37,
+không dừng. `_dung.json` đã xoá → lượt 14 (`617dde12`). #1603 và #1610 cùng sửa `suppliers/CLAUDE.md` + `ocr-sheets-run.mjs`:
+merge cái sau sẽ cần gộp tay `suppliers/CLAUDE.md` (giữ cả hai đoạn).
+
+# (trước) DỪNG ở lượt 13 (13/12/2026 04:25Z), chờ điều phối
 
 **Kết luận:** lượt 10–13 đọc 179 tờ, nhận 170; soát mắt 1885 ô (358 ô công suất) → **0 ô sai**. Tổng 13 / ~19 lượt, 600 tờ đọc,
 562 nhận. Lượt 13 (run 49060508499-3; lần 1, 2 hỏng ở Read sheets, lần 3 OK 04:10Z): 41 đọc / 39 nhận / 2 loại (4,9 %) / 7 không PDF;
