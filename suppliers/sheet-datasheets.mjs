@@ -87,6 +87,10 @@ NAMING["powerzoo"] = (file) => {
     return !/\d/.test(rest) || rest === az(engine || "");
   } };
 };
+// winco (`multi`: one sheet, several sets; điều phối 13/12/2026 "nạp cả model chưa có trên web"): the file name "SP-258_DR100F4.pdf" must name
+// one of the sets the sheet prints, by their letters and figures ("DR100"); a name of a size only ("SP-203_30PTOC4.pdf") likewise.
+// Not checked against the sheet's whole name: SP-260_DR600F4.pdf prints DR600V4 (the Volvo set), the printed name is kept.
+NAMING["winco"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => g.split(", ").some((x) => compact(file).includes(compact(x.match(/^(?:\d+[A-Z]+|[A-Z]+\d+)/)[0]))) });
 const ORDER = ["ST", "LE", "LI", "MC", ""];
 // The web rows of the supplier (cn/<id>.json, its tables other than the sheets read now): for each set, the engines and the
 // frequencies they are written with. A sheet is kept only for a set the web names with the SAME engine (keyOf) and, when the
@@ -259,6 +263,22 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     }
     found.sort((a, b) => a.n - b.n);
     saved.sort((a, b) => a.n - b.n);
+    groups.clear();
+  }
+  // multi formats (winco): every sheet that names a set, whether the web has the set or not; nothing else is compared.
+  if (fmt.multi) {
+    for (const [, ls] of groups) for (const l of ls) {
+      let d; try { d = await sheetText(l.url, opt("--text-cache")); } catch (e) { log.failed.push(`${l.url}\t${e.message}`); continue; }
+      log.read++;
+      const o = C.sheetPick(id, d.text.split("\n"));
+      if (!o || !o.genset || !o.ratings.length || o.rows.length < 3) { log.noSheet.push(l.url); continue; }
+      if (!l.fits(o.genset)) { log.wrongName.push(`${l.url}\t${o.genset}`); continue; }
+      if (JSON.stringify(C.sheetPick(id, o.rows)) !== JSON.stringify(o)) { (log.reread = log.reread || []).push(`${l.url}\t${o.genset}`); continue; }
+      if (n > LAST) throw new Error(`vượt dải ${FIRST}–${LAST}: dừng, không ghi gì`);
+      saved.push({ n, body: `URL: ${d.url}\nAccessed: ${opt("--accessed") || new Date().toISOString().slice(0, 10)}\nFrom: ${l.from}\n\n${d.text}\n` });
+      found.push({ n, url: d.url, title: `Datasheet: ${o.genset}`, from: l.from, header: [], rows: o.rows });
+      n++;
+    }
     groups.clear();
   }
   for (const [g, ls] of groups) {
