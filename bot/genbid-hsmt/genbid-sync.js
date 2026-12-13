@@ -56,7 +56,7 @@ const writeJson = (f, o) => { fs.mkdirSync(path.dirname(f), { recursive: true })
 // Pure helpers (file choice, sections, Chương V parts and join, quote checks, history rows): sync-pure.js, tested in bot/test.
 const {
   sig, isDecisionFile, has, isGenset, histUrl, histTender, histWinningPrice, histPower, histNeedsConfig, configText, setsOf, histConfigOf, withNormHighlights,
-  histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, plainVi, chapterV, specsPick, specsFinish, isServiceTender, isAutoTender, NOTICE_MAX,
+  histTbmtUrl, CFG_FILE_RE, histCfgPick, histPickIsWide, histWideConfigOf, plainVi, chapterV, specsPick, specsFinish, isServiceTender, isAutoTender, NOTICE_MAX,
   GOODS_MAX, WEBFORM_MAX, KEEP, splitSections, technicalOfIII, chapterRuns, trimHsmt, compact, headCut, noticeBody,
   densestCut, SPECS_PART_OVERLAP, SPECS_PARTS_MAX, partsOf, specsMerge, specsEmpty, partHead, askCut, askTrace,
   checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
@@ -894,14 +894,14 @@ function archiveTooBig(src, name = path.basename(src)) {
   return !!why;
 }
 const plainFiles = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? plainFiles(path.join(d, e.name)) : e.isFile() ? [path.join(d, e.name)] : []));
-function histFileText(f, tmp, depth = 0) {
+function histFileText(f, tmp, depth = 0, wide = false) {
   const ext = path.extname(f).toLowerCase();
   fs.mkdirSync(tmp, { recursive: true });
   const plain = path.join(tmp, "f" + histTmpN++ + ext);
   fs.copyFileSync(f, plain);
   if ([".zip", ".rar", ".7z"].includes(ext) && depth < 2) {
     const files = histUnpack(plain, tmp, path.basename(f));
-    return files ? histArchivePick(files).map((x) => histFileText(x, tmp, depth + 1)).join("\n") : "";
+    return files ? histArchivePick(files, { wide }).map((x) => histFileText(x, tmp, depth + 1, wide)).join("\n") : "";
   }
   return fileText(plain, undefined, path.basename(f)); // dòng lý do nêu tên tệp trong HSMT, không phải tên tạm f<N>
 }
@@ -930,7 +930,7 @@ function histUnpack(plain, tmp, name = path.basename(plain)) {
 // Bản của phần bù Chương V trong Sync (ro: { until, yieldIf, check }): dừng được giữa các tệp và giữa các trang OCR; scan trên
 // REQ_SCAN_FIND trang thì tìm Chương V trước (ocr-pdf.js --find, như lệnh specs); tệp nén có sẵn tệp Chương V / HSMT / yêu cầu kỹ thuật
 // thì bỏ qua bản vẽ. Trả chữ, hoặc { stopped } (không dùng chữ dở).
-async function histFileTextRo(f, tmp, ro, depth = 0) {
+async function histFileTextRo(f, tmp, ro, depth = 0, wide = false) {
   const ext = path.extname(f).toLowerCase();
   fs.mkdirSync(tmp, { recursive: true });
   const plain = path.join(tmp, "f" + histTmpN++ + ext);
@@ -938,7 +938,7 @@ async function histFileTextRo(f, tmp, ro, depth = 0) {
   if ([".zip", ".rar", ".7z"].includes(ext) && depth < 2) {
     const files = histUnpack(plain, tmp, path.basename(f));
     if (!files) return "";
-    const r = await reqReadEach(histArchivePick(files, { focus: true }), (x) => histFileTextRo(x, tmp, ro, depth + 1), ro.check);
+    const r = await reqReadEach(histArchivePick(files, { focus: true, wide }), (x) => histFileTextRo(x, tmp, ro, depth + 1, wide), ro.check);
     return r.stopped ? { stopped: r.stopped } : r.texts.join("\n");
   }
   if ((ext === ".pdf" || IMG_EXT.includes(ext)) && !READ.noOcr) return ocrTextStoppable(plain, REQ_SCAN_FIND, ro, path.basename(f));
@@ -958,7 +958,9 @@ async function histReadConfig(ctx, page, d, ro = null) {
   const fb = (cfg) => histPickConfig([cfg, kc, wc]) || cfg;
   if (ro) { const w = await ro.check(); if (w) return { stopped: w }; } // Sync: hết giờ / có việc chờ thì không mở trang tệp
   const f = await snippet(page, "files-extract.js");
-  const pick = (f.files || []).filter((x) => CFG_FILE_RE.test(x.name.normalize("NFC")) && !CFG_SKIP_RE.test(x.name.normalize("NFC"))).slice(0, 2);
+  const pick = histCfgPick(f.files, { hasReq: !!(kc?.text || wc?.text) });
+  // Tệp chọn theo tên mở rộng (không phải Chương V): chỉ lấy phần máy phát điện trong chữ đọc được.
+  const wide = histPickIsWide(pick), configOf = wide ? histWideConfigOf : histConfigOf;
   if (!pick.length) return fb({ kvas: [], text: "", src: (f.files || []).length ? "HSMT không có tệp yêu cầu kỹ thuật" : "không có tệp HSMT", at: now() });
   if (!agentStarted) { ps("GenBid-HSMT.ps1", ["-StartOnly"], 5); agentStarted = true; }
   const dir = path.join(ROOT, "genbid-work", "histcfg"), list = path.join(dir, `files-${key}.txt`);
@@ -972,12 +974,12 @@ async function histReadConfig(ctx, page, d, ro = null) {
     let texts;
     if (ro) {
       if (got.length) { const w = await ro.check(); if (w) return { stopped: w }; }
-      const r = await reqReadEach(got, (x) => histFileTextRo(path.join(dir, key, x), path.join(dir, key, "_x"), ro), ro.check);
+      const r = await reqReadEach(got, (x) => histFileTextRo(path.join(dir, key, x), path.join(dir, key, "_x"), ro, 0, wide), ro.check);
       if (r.stopped) return { stopped: r.stopped }; // dừng giữa chừng: không dùng chữ dở, không ghi
       texts = r.texts;
-    } else texts = got.map((x) => histFileText(path.join(dir, key, x), path.join(dir, key, "_x")));
+    } else texts = got.map((x) => histFileText(path.join(dir, key, x), path.join(dir, key, "_x"), 0, wide));
     if (!got.length) return histPickConfig([kc, wc]); // tải tệp lỗi: có chữ sẵn thì giữ chữ đó, không thì null (lần sau thử lại)
-    return fb(histConfigOf(texts.join("\n"), histFileSrc(got, texts))); // nguồn = đúng tệp đã cho chữ
+    return fb(configOf(texts.join("\n"), histFileSrc(got, texts))); // nguồn = đúng tệp đã cho chữ
   } finally { if (!opt("keep")) fs.rmSync(path.join(dir, key), { recursive: true, force: true }); fs.rmSync(list, { force: true }); }
 }
 // list: gói cho sẵn (Sync: gói cũ còn thiếu chữ yêu cầu, tối đa REQ_BACKFILL_MAX) thay cho "gói chưa rõ công suất"; until: mốc giờ dừng.

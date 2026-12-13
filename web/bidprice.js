@@ -198,7 +198,7 @@
   // battery charger or a tank "cùng thương hiệu với máy phát", "đồng bộ, mới 100%".
   // "Đông cơ" (OCR that lost the dot, IB2400155713 "Đông cơ và đầu phát cùng 1 thương hiệu sản xuất") is the engine; "bộ phận
   // điều khiển" (IB2300230061 "Động cơ, đầu phát điện, bộ phận điều khiển, … bởi cùng một hãng duy nhất") the controller.
-  const SYNC_PARTS = [["engine", /đ[ộô]ng\s*cơ|\bengine/i], ["alternator", /đầu\s*phát|củ\s*phát|\balternator|(?<!(tổ|điều\s*khiển)\s*)máy\s*phát(\s*điện)?(?=\s*(và|,|\/)\s*động\s*cơ)|(?<=động\s*cơ\s*(và|,|\/)\s*)máy\s*phát(\s*điện)?/i], ["controller", /(bộ\s*phận\s*giám\s*sát,?|bộ\s*phận|bộ|bảng|hệ\s*thống|tủ|màn\s*hình)\s*(giám\s*sát\s*)?(điều\s*khiển|đk)|,\s*điều\s*khiển|\bcontroller|control\s*panel/i]];
+  const SYNC_PARTS = [["engine", /đ[ộô]ng\s*cơ|\bengine/i], ["alternator", /đầu\s*phát|củ\s*phát|\balternator|(?<!(tổ|điều\s*khiển)\s*)máy\s*phát(\s*điện)?(?=\s*(và|,|\/)\s*động\s*cơ)|(?<=động\s*cơ\s*(và|,|\/)\s*)máy\s*phát(\s*điện)?/i], ["controller", /(bộ\s*phận\s*giám\s*sát,?|bộ\s*phận|bộ|bảng|hệ\s*thống|tủ|màn\s*hình)\s*(giám\s*sát\s*)?(điều\s*khiển|đk|[đd]i[êe]u\s*khi[ểêe]n)|,\s*điều\s*khiển|\bcontroller|control\s*panel/i]];
   const SYNC_N = /đồng\s*bộ\s*(0?[123]|hai|ba)\s*(trong|\/|trên)\s*(0?3|ba)\b/i;
   // "cùng 01 thương hiệu", "cùng 1 thương hiệu" (IB2400496799, IB2400155713) are "cùng một"; "Động cơ, đầu phát và bộ điều
   // khiển do hãng sản xuất tổ máy sản xuất đồng bộ" (IB2600395994) names the genset's maker without "cùng"; "cùng 01 (một)
@@ -361,12 +361,21 @@
     // starts a line (rows of a past lot's summary start with it; a power in a value does not count).
     const unitOf = [], singles = [];
     for (let k = 0, u = ""; k < lines.length; k++) { const m = lines[k].match(SYNC_UNIT); if (m) u = m[1].toLowerCase().replace(/\s+/g, ""); unitOf.push(u); }
+    // The ways of a choice ("đáp ứng một trong bốn yêu cầu sau:" then one "+ …" line a way, Khoa 13/12/2026: not a requirement),
+    // however many: every bullet line right after the line that states the choice.
+    const ofChoice = lines.map(() => false);
+    for (let k = 0; k < lines.length; k++) if (SYNC_CHOICE.test(lines[k]) && /:\s*$/.test(lines[k])) for (let j = k + 1; j < lines.length && /^\s*([-+•*–]|[a-zđ]\))\s*\S/i.test(lines[j]); j++) ofChoice[j] = true;
     for (let i = 0; i < lines.length; i++) {
       // The lines the clause may run over: the line before and three after (two-column tables of the HSMT), but not past
       // the start of another row "Nhãn: giá trị" (SYNC_ROW), and not back into the row before when this line starts a row.
       let end = i + 1;
       while (end < Math.min(lines.length, i + 4) && !row(end)) end++;
-      const start = row(i) && row(i - 1) ? i : i - 1;
+      let start = row(i) && row(i - 1) ? i : i - 1;
+      // A sentence wrapped over more lines (an OCR'd table cell, IB2600194231 HSMT: "+ Tổ máy phát điện phải có động cơ, đầu
+      // phát" / "và bộ dieu khiên được sản xuat và bảo hành" / "1 | Ching loại: bởi một hãng duy nhất."; Khoa 13/12/2026: đòi
+      // cả ba): back over a line that goes on in lower case to the line it continues, at most two more; a row "Nhãn: giá trị"
+      // it reaches ("Tổ máy phát điện bao gồm: Động cơ,", IB2500448140) is where the sentence starts, never past it.
+      for (let k = 0; k < 2 && start > 0 && start < i && !row(start) && /^\s*\p{Ll}/u.test(lines[start]) && !/[.:;]\s*$/.test(lines[start - 1]); k++) start--;
       // A clause may run over the next line (two-column tables of the HSMT): the trigger must start on this one.
       const here = flat(i, i + 1), two = flat(i, Math.min(i + 2, end));
       const win = flat(start, end), base = start < i ? Math.max(0, flat(start, i).length - 1) : 0;
@@ -395,7 +404,7 @@
         const near = seg.slice(Math.max(0, at - from - 60), at - from + m[0].length + 60).replace(SYNC_ATS_ITEM, " ");
         if (SYNC_NOT.test(near)) continue;
         // The choice is said once above the list of ways ("đáp ứng một trong bốn yêu cầu sau:" then one "+ …" line a way).
-        if (SYNC_CHOICE.test(`${flat(i - 3, i)} ${here.slice(0, m.index)}`) || SYNC_OR.test(win.slice(at + m[0].length))) continue;
+        if (ofChoice[i] || SYNC_CHOICE.test(`${flat(i - 3, i)} ${here.slice(0, m.index)}`) || SYNC_OR.test(win.slice(at + m[0].length))) continue;
         if (SYNC_IF.test(seg.slice(0, at - from)) || SYNC_THEN.test(win.slice(at + m[0].length))) continue;
         let parts = SYNC_PARTS.filter(([, r]) => r.test(seg)).map(([p]) => p), need;
         if (re === SYNC_N) {
