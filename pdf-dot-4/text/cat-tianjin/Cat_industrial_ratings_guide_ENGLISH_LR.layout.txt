@@ -1,0 +1,741 @@
+INDUSTRIAL ENGINE
+
+RATINGS GUIDE
+                                                                       Table of Contents
+
+Customer Value  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 4
+Cat® Engines  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 5
+EU Stage V Engines . . . . . . . . . . . . . . . . . . . . . . . . . 6-11
+U.S. EPA Tier 4 Final Engines  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 12-17
+China Nonroad Stage IV  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 18-20
+UN ECE R96 Stage IIIA or Below  .  .  .  .  .  .  .  .  .  .  .  .  . 21-29
+Basic Specifications  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 30-32
+
+                                                                                                                  3
+Customer Value
+
+Premium Engines and Components                                       On-Site Productivity
+
+Able to meet the toughest challenges in the harshest conditions,     Reduce machine downtime and running costs to increase the
+Cat® engines are built to meet your needs. Easy to repair, service,  productivity and profitability of your operations. We deliver the
+and rebuild they’re ready to deliver a lifetime of low-cost          latest technology to help you stay ahead of the competition and
+productivity. With Cat Finance packages we can even assist           keep your equipment running at maximum efficiency. Our goal is to
+in your product purchase.                                            make sure you get full value from your engines, right from the start.
+
+Aftermarket Care
+
+Whether you want urgent repairs and parts or just access to
+quality technical advise, your Cat dealer is always on hand.
+Our dealer network is available worldwide, offering same-day
+or next-day delivery and an expert team that manages every
+aspect of servicing and maintenance.
+
+4
+                                                                     Cat® Engines
+
+The charts represent only a selection of the power ratings available from the Cat industrial engine range and may not yet be in full production.
+Other emission standards may be available. Contact your local Cat dealer for advice for your power train.
+
+Diesel Engine Ratings Definitions                                    Rating conditions for engines up to and including 7.1 liter
+                                                                     displacement are based on ISO/TR14396.
+IND-A: (Continuous): Continuous heavy–duty service where the
+engine is operated at maximum power and speed up to 100% of the      Ratings for engines above 7.1 liter displacement
+time without interruption or load cycling.                           are based on SAEJ1995.
+
+IND-B: For service where power and/or speed are cyclic (time at      Abbreviations for Engine Aspirations
+full load not to exceed 80%).                                        NA = Naturally Aspirated
+                                                                     T = Turbocharged
+IND-C: (Intermittent): Is the horsepower and speed capability of     TA = Turbocharged and Aftercooled
+the engine where maximum power and/or speed are cyclic (time at      TTA = Twin turbocharged and Aftercooled
+full load not to exceed 50%).
+                                                                     Abbreviations for Aftertreatment
+IND-D: For service where maximum power is required for periodic      DOC = Diesel Oxidation Catalyst
+overloads (time at full load not to exceed 10% of the duty cycle).   DPF = Diesel Particulate Filter
+                                                                     SCR = Selective Catalytic Reduction
+IND-E: For service where maximum power is required for a short
+time for initial starting or sudden overload. For emergency service  Information is subject to change without notification.
+where standard power is unavailable (time at full load not to
+exceed 5% of the duty cycle).
+
+                                                                                                                                                  5
+EU Stage V
+
+     Liters  Model  Cylinders  Aspiration   Power       Rated Speed  Maximum        Maximum     Aftertreatment  Rating Available as a
+      0.51    C0.5      2          NA       kW (hp)          rpm       Torque     Torque Speed          -        Type Power Unit
+      0.76    C0.7      3          NA                                Nm (lb ft)                         -
+                                           8.8 (11.8)       3000       30 (22)          rpm                     C  -
+      1.1     C1.1      3          NA       9 (12.1)        2200       40 (30)         2100             -
+                                    T      12.2 (16.4)      2800       46 (34)         1800                     C  -
+      1.7     C1.7      3          NA      13.3 (17.8)      3600       44 (32)         2000             -
+6                                   T      14.7 (19.7)      2200       67 (49)         2400       DOC+DPF                      Y
+                                            16.1 (22)       2400       67 (49)         2100                     C
+                                            18.4 (25)       2800       67 (49)         2100
+                                            18.4 (25)       2400       86 (63)         2100                                    -
+                                            18.4 (25)       2800       86 (63)         1600
+                                            18.4 (25)       2800       85 (63)         1600                                    -
+                                            18.4 (25)       2200       92 (68)         1800                     C
+                                            18.4 (25)       2800       90 (66)         1600
+                                            18.4 (25)       2200       94 (69)         1800                                    Y
+                                             36 (48)        2800                       1700
+                                                                     166.5 (123)       1600
+                                                                                                             EU Stage V
+
+Liters  Model  Cylinders Aspiration      Power     Rated Speed  Maximum       Maximum     Aftertreatment  Rating Available as a
+ 2.2     C2.2                           kW (hp)         rpm      Torque     Torque Speed     DOC+DPF       Type Power Unit
+ 2.8     C2.8                       T                           Nm (lb ft)
+ 3.6     C3.6      4                    36.4 (49)      2800     190 (140)         rpm        DOC+DPF      C  Y
+                                         45 (60)       2800     222 (164)        1600        DOC+DPF
+                                    TA   45 (60)       2800     235 (173)        1600     DOC+DPF+SCR        -
+                                         50 (67)       2800     252 (186)        1600
+                                    T    55 (74)       2800     270 (199)        1600                     C  Y
+                   4                     55 (74)    2200-2400   265 (195)        1600
+                                         55 (74)    2200-2400   300 (221)        1600                        -
+                                    TA   55 (74)       2400     380 (280)        1600
+                                         55 (74)    2200-2400   424 (313)        1380
+               4  TA                     70 (94)    2200-2400   450 (332)        1200                                    -
+                                        86 (115)    2200-2400   500 (369)        1500                     C
+                                        95 (127)    2000-2400   530 (391)        1500
+                                        100 (134)   2000-2200   550 (406)        1500                                    Y
+                                                                                 1500                                    -
+                                                                                                          D
+                                                                                                                         Y
+
+                                                                                                                                 7
+EU Stage V
+
+   Liters   Model  Cylinders Aspiration      Power     Rated Speed  Maximum       Maximum     Aftertreatment  Rating Available as a
+    4.4      C4.4                           kW (hp)         rpm      Torque     Torque Speed  DOC+DPF+SCR      Type Power Unit
+                                        TA                          Nm (lb ft)
+                       4                    82 (110)    2000-2200   450 (332)         rpm                                       -
+                                            98 (131)    2000-2200   530 (391)        1400
+                                       TTA  102 (137)   2000-2200   560 (413)        1400                                    Y
+                                            106 (142)   2000-2200   560 (413)        1400                     C
+                                            110 (148)   2000-2200   560 (413)        1400
+                                            105 (141)   2000-2200   750 (553)        1400                                    -
+                                            112 (150)   2000-2200   750 (553)        1400
+                                            129 (173)   2000-2200   750 (553)        1400                        Y
+                                            140 (188)   1800-2000   825 (609)        1400
+                                            150 (201)               825 (609)        1400                     D  -
+                                                           2200                      1400
+
+8
+                                                                                                              EU Stage V
+
+Liters  Model  Cylinders Aspiration      Power     Rated Speed  Maximum        Maximum     Aftertreatment  Rating Available as a
+  7      C7.1                       TA  kW (hp)         rpm       Torque     Torque Speed  DOC+DPF+SCR      Type Power Unit
+ 9.3    C9.3B                                                    Nm (lb ft)                DOC+DPF+SCR
+                   6                    129 (173)   1800-2200    842 (621)         rpm                                       -
+                                   TTA  151 (202)   1800-2200    908 (670)        1400
+                                        151 (202)   1800-2200    983 (725)        1400                       C
+                                        186 (249)   1800-2200                     1400                                       Y
+                                        205 (275)   1800-2200   1214 (895)        1400
+                                        225 (302)   1800-2200   1257 (927)        1400                     D  -
+                                        239 (320)               1274 (940)        1400
+                                        250 (335)      1800     1282 (946)        1400                     A
+                                        280 (375)   1800-2200   1537 (1134)       1400
+               6  TA                    310 (416)   1800-2200   1721 (1269)       1400                     B
+                                        340 (456)   1800-2200   1904 (1404)       1400                                    Y
+                                                    1800-2000   2088 (1540)       1400
+                                                                                                           C
+
+                                                                                                           D
+
+                                                                                                                                  9
+EU Stage V
+
+     Liters  Model  Cylinders Aspiration   Power     Rated Speed  Maximum        Maximum     Aftertreatment  Rating Available as a
+      12.5   C13B                         kW (hp)         rpm       Torque     Torque Speed  DOC+DPF+SCR      Type Power Unit
+      12.9   C13D   6  TA                                          Nm (lb ft)                DOC+DPF+SCR
+      15.2    C15                         340 (456)   1800-2100                      rpm     DOC+DPF+SCR       A
+10                                        370 (496)   1800-2100   2082 (1536)       1400                       B
+                                          400 (536)   1800-2100   2266 (1671)       1400
+                                          430 (577)   1800-2100   2450 (1807)       1400                                       Y
+                                          340 (456)   1800-2100   2634 (1943)       1400                       C
+                                          460 (617)   1800-2100   2201 (1623)       1300                       D
+                                          480 (644)   1800-2100   2901 (2140)       1300
+                                          500 (670)   1800-2100   3051 (2250)       1300                     A
+                                          515 (691)   1800-2100   3200 (2360)       1300
+                    6  TA                 354 (475)   1800-2100   3200 (2360)       1300                     B  Y
+                                          354 (475)   1800-2100   2174 (1604)       1400
+                                          403 (540)   1800-2100   2174 (1604)       1400                     C
+                                          433 (581)   1800-2100   2472 (1823)       1400
+                                                                  2655 (1958)       1400                     D
+
+                                                                                                             A
+
+                    6  TA                                                                                    B
+                                                                                                                            Y
+
+                                                                                                             C
+
+                                                                                                             D
+                                                                                                               EU Stage V
+
+Liters  Model  Cylinders  Aspiration    Power      Rated Speed  Maximum         Maximum     Aftertreatment  Rating Available as a
+18.1     C18       6          TA       kW (hp)          rpm      Torque       Torque Speed  DOC+DPF+SCR      Type Power Unit
+                             TTA                                Nm (lb ft)
+ 27      C27       12         TA       429 (575)    1800-2000                       rpm           DOC         A
+ 32      C32       12         TA       447 (599)    1800-2000                                     DOC         B
+ 78     3516E      16         TA       470 (630)    1800-2000   2694 (1987)   1300                DOC
+                                       563 (755)                                                  SCR                         Y
+                                       597 (800)       1800     2811 (2073)   1300                            C
+                                       597 (801)       1800
+                                       653 (876)       1800     2951 (2177)   1300
+                                       709 (951)       1800
+                                      783 (1050)       1800     3501 (2582)   1300
+                                      746 (1000)       1800
+                                      839 (1125)       1800     3710 (2736)   1300                          D
+                                      1566 (2100)      1800
+                                                       1650     3711 (2737)   1200                          A
+
+                                                                3984 (2939)   1200                          B  Y
+
+                                                                4354 (3212)   1200                          C
+
+                                                                4679 (3451)   1200                          D  -
+
+                                                                5186 (3825)   1200                          B  Y
+
+                                                                5499 (4056)   1200                          C  -
+
+                                                                11220 (8276)  1200                          A  -
+
+                                                                                                                  11
+U.S. EPA Tier 4 Final
+
+    Liters  Model      Cylinders  Aspiration   Power       Rated Speed  Maximum        Maximum     Aftertreatment  Rating Available as a
+    0.51     C0.5          2          NA       kW (hp)          rpm       Torque     Torque Speed          -        Type Power Unit
+    0.76     C0.7          3          NA                                Nm (lb ft)                         -
+     1.1     C1.1          3          NA      7.5 (10.1)       2800      26 (19.2)         rpm             -       C  -
+                                              8.8 (11.8)       2200       41 (30)         2200
+     1.7     C1.7          3           T      14.7 (19.7)      2200       67 (49)         2000             -       C  -
+                                      NA       16.1 (22)       2400       67 (49)         2100       DOC+DPF
+                                               18.4 (25)       2800       67 (49)         2100                                    Y
+                                       T       18.4 (25)       2400       86 (63)         2100                     C
+                                               18.4 (25)       2800       86 (63)         1600
+                                               18.4 (25)       2800       85 (63)         1600                                    -
+                                               18.4 (25)       2200       92 (68)         1800
+                                               18.4 (25)       2800       90 (66)         1600                                    -
+                                               18.4 (25)       2200       94 (69)         1800                     C
+                                                36 (48)        2800                       1700
+                                                                        166.5 (123)       1600                                    Y
+
+12
+                                                                                          U.S. EPA Tier 4 Final
+
+Liters  Model  Cylinders Aspiration      Power     Rated Speed  Maximum       Maximum     Aftertreatment  Rating Available as a
+ 2.2     C2.2                           kW (hp)         rpm      Torque     Torque Speed     DOC+DPF       Type Power Unit
+ 2.8     C2.8                       T                           Nm (lb ft)
+ 3.6     C3.6      4                    36.4 (49)      2800     190 (140)         rpm        DOC+DPF      C  Y
+                                         45 (60)       2800     222 (164)        1600        DOC+DPF
+                                    TA   45 (60)       2800     235 (173)        1600     DOC+DPF+SCR        -
+                                         50 (67)       2800     252 (186)        1600
+                                    T    55 (74)       2800     270 (199)        1600                     C  Y
+                   4                     55 (74)    2200-2400   265 (195)        1600
+                                         55 (74)    2200-2400   300 (221)        1600                        -
+                                    TA   55 (74)       2400     380 (280)        1600
+                                         55 (74)    2200-2400   424 (313)        1380
+               4  TA                     70 (94)    2200-2400   450 (332)        1200                                    -
+                                        86 (115)    2200-2400   500 (369)        1500                     C
+                                        95 (127)    2000-2400   530 (391)        1500
+                                        100 (134)   2000-2200   550 (406)        1500                                    Y
+                                                                                 1500                                    -
+                                                                                                          D
+                                                                                                                         Y
+
+                                                                                                                            13
+U.S. EPA Tier 4 Final
+
+    Liters  Model      Cylinders Aspiration      Power     Rated Speed  Maximum       Maximum     Aftertreatment  Rating Available as a
+     4.4     C4.4                               kW (hp)         rpm      Torque     Torque Speed  DOC+DPF+SCR      Type Power Unit
+                                            TA                          Nm (lb ft)
+                           4                    82 (110)    2000-2200   450 (332)         rpm                                       -
+                                                98 (131)    2000-2200   530 (391)        1400
+                                           TTA  102 (137)   2000-2200   560 (413)        1400                                    Y
+                                                106 (142)   2000-2200   560 (413)        1400                     C
+                                                110 (148)   2000-2200   560 (413)        1400
+                                                105 (141)   2000-2200   750 (553)        1400                                    -
+                                                112 (150)   2000-2200   750 (553)        1400
+                                                129 (173)   2000-2200   750 (553)        1400                        Y
+                                                140 (188)   1800-2000   825 (609)        1400
+                                                150 (201)               825 (609)        1400                     D  -
+                                                               2200                      1400
+
+14
+                                                                                           U.S. EPA Tier 4 Final
+
+Liters  Model  Cylinders Aspiration      Power     Rated Speed  Maximum        Maximum     Aftertreatment  Rating Available as a
+  7      C7.1                       TA  kW (hp)         rpm       Torque     Torque Speed  DOC+DPF+SCR      Type Power Unit
+ 9.3    C9.3B                                                    Nm (lb ft)                DOC+DPF+SCR
+                   6                    129 (173)   1800-2200    842 (621)         rpm                                       -
+                                   TTA  151 (202)   1800-2200    908 (670)        1400
+                                        151 (202)   1800-2200    983 (725)        1400                       C
+                                        186 (249)   1800-2200                     1400                                       Y
+                                        205 (275)   1800-2200   1214 (895)        1400
+                                        225 (302)   1800-2200   1257 (927)        1400                     D  -
+                                        239 (320)               1274 (940)        1400
+                                        250 (335)      1800     1282 (946)        1400                     A
+                                        280 (375)   1800-2200   1537 (1134)       1400
+               6  TA                    310 (416)   1800-2200   1721 (1269)       1400                     B
+                                        340 (456)   1800-2200   1904 (1404)       1400                                    Y
+                                                    1800-2000   2088 (1540)       1400
+                                                                                                           C
+
+                                                                                                           D
+
+                                                                                                                             15
+U.S. EPA Tier 4 Final
+
+     Liters  Model     Cylinders Aspiration   Power     Rated Speed  Maximum        Maximum     Aftertreatment  Rating Available as a
+      12.5   C13B                            kW (hp)         rpm       Torque     Torque Speed  DOC+DPF+SCR      Type Power Unit
+      12.9   C13D      6  TA                                          Nm (lb ft)                DOC+DPF+SCR
+      15.2    C15                            340 (456)   1800-2100                      rpm     DOC+DPF+SCR       A
+16                                           370 (496)   1800-2100   2082 (1536)       1400                       B
+                                             400 (536)   1800-2100   2266 (1671)       1400
+                                             430 (577)   1800-2100   2450 (1807)       1400                                       Y
+                                             340 (456)   1800-2100   2634 (1943)       1400                       C
+                                             460 (617)   1800-2100   2201 (1623)       1300                       D
+                                             480 (644)   1800-2100   2901 (2140)       1300
+                                             500 (670)   1800-2100   3051 (2250)       1300                     A
+                                             515 (691)   1800-2100   3200 (2360)       1300
+                       6  TA                 354 (475)   1800-2100   3200 (2360)       1300                     B  Y
+                                             354 (475)   1800-2100   2174 (1604)       1400
+                                             403 (540)   1800-2100   2174 (1604)       1400                     C
+                                             433 (581)   1800-2100   2472 (1823)       1400
+                                                                     2655 (1958)       1400                     D
+
+                                                                                                                A
+
+                       6  TA                                                                                    B
+                                                                                                                               Y
+
+                                                                                                                C
+
+                                                                                                                D
+                                                                                            U.S. EPA Tier 4 Final
+
+Liters  Model  Cylinders  Aspiration    Power      Rated Speed  Maximum         Maximum     Aftertreatment  Rating Available as a
+18.1     C18       6          TA       kW (hp)          rpm      Torque       Torque Speed  DOC+DPF+SCR      Type Power Unit
+                             TTA                                Nm (lb ft)
+ 27      C27       12         TA       429 (575)    1800-2000                       rpm           DOC         A
+ 32      C32       12                  447 (599)    1800-2000                                     DOC         B
+ 78     3516E      16         TA       470 (630)    1800-2000   2694 (1987)   1300
+                              TA       563 (755)                                                  DOC                         Y
+                                       597 (800)       1800     2811 (2073)   1300                SCR         C
+                                       597 (801)       1800
+                                       653 (876)       1800     2951 (2177)   1300
+                                       709 (951)       1800
+                                      783 (1050)       1800     3501 (2582)   1300
+                                      746 (1000)       1800
+                                      839 (1125)       1800     3710 (2736)   1300                          D
+                                      895 (1200)       1800
+                                      1566 (2100)      1800     3711 (2737)   1200                          A
+                                                       1650
+                                                                3984 (2939)   1200                          B  Y
+
+                                                                4354 (3212)   1200                          C
+
+                                                                4679 (3451)   1200                          D  -
+
+                                                                5186 (3825)   1200                          B  Y
+
+                                                                5499 (4056)   1200                          C
+                                                                                                                           -
+                                                                5861 (4323)   1200
+                                                                                                            D
+
+                                                                11220 (8276)  1200                          A  -
+
+                                                                                                                              17
+China Nonroad Stage IV
+
+     Liters  Model  Cylinders Aspiration     Power     Rated Speed  Maximum       Maximum     Aftertreatment  Rating Available as a
+      1.1     C1.1                          kW (hp)         rpm      Torque     Torque Speed          -        Type Power Unit
+      1.7     C1.7                                                  Nm (lb ft)                        -
+      2.2     C2.2                     NA   16.1 (22)      2400       68 (50)         rpm             -       C  -
+      3.6     C3.6      3                   18.4 (25)      2800       68 (50)        2100
+      4.4     C4.4                           21 (28)       3400       70 (52)        2100       DOC+DPF
+                           T                18.4 (25)      2400       86 (63)        2400       DOC+DPF
+18                                          18.9 (25)      2200       98 (72)        1600
+                        3  NA                34 (46)       2400     141 (104)        1400                     C  -
+                                             36 (48)       2800     140 (103)        1800
+                                       NA   36.4 (49)      2500     190 (140)        1800                     C  -
+                        4                    74 (99)       2200     430 (317)        1700
+                                            82 (110)       2200     450 (332)        1500
+                                         T  110 (148)      2000     560 (413)        1500
+                                            112 (150)      2200     650 (479)        1400
+                        4  TA               117 (157)   1900-2200   730 (538)        1400                     C  -
+                                            129 (173)   1900-2200   750 (553)        1400
+                           TA                                                        1400
+
+                        4                                                                                     C  -
+                                       TTA
+                                                                                           China Nonroad Stage IV
+
+Liters  Model  Cylinders Aspiration      Power     Rated Speed  Maximum        Maximum     Aftertreatment  Rating Available as a
+  7      C7.1                           kW (hp)         rpm       Torque     Torque Speed  DOC+DPF+SCR      Type Power Unit
+ 9.3    C9.3B                       TA                           Nm (lb ft)                DOC+DPF+SCR
+        C13B                            130 (174)   1800-2200    842 (621)         rpm     DOC+DPF+SCR     C  -
+12.5               6                    151 (202)   1800-2200    870 (642)        1400
+                                   TTA  151 (202)   1800-2200    983 (725)        1400
+                                        168 (225)   1800-2200                     1400
+               6  TA                    186 (249)   1800-2200   1092 (805)        1400                     A
+                                        205 (275)   1800-2200   1214 (895)        1400                     B
+               6  TA                    250 (335)               1257 (927)        1400
+                                        280 (375)      2200     1537 (1134)       1400                                    Y
+                                        310 (416)      2200     1721 (1269)       1400                     C
+                                        340 (456)      2200     1904 (1404)       1400                     D
+                                        340 (456)      2000     2088 (1540)       1400                     A
+                                        370 (496)      2100     2082 (1536)       1400                     B
+                                        400 (536)      2100     2266 (1671)       1400
+                                        430 (577)      2100     2450 (1807)       1400                                    Y
+                                                       2100     2634 (1943)       1400                     C
+                                                                                                           D
+
+                                                                                                                             19
+China Nonroad Stage IV
+
+    Liters  Model  Cylinders Aspiration   Power     Rated Speed  Maximum        Maximum     Aftertreatment  Rating Available as a
+    15.2     C15                         kW (hp)         rpm       Torque     Torque Speed  DOC+DPF+SCR      Type Power Unit
+    18.1     C18                                                  Nm (lb ft)                DOC+DPF+SCR
+                                         354 (475)      2100                        rpm                     A
+                                         354 (475)      2100     2174 (1604)       1400
+                        6  TA            403 (540)      2100     2174 (1604)       1400                     B
+                                         433 (581)      2100     2472 (1823)       1400                                    Y
+                                         429 (575)      2000     2655 (1958)       1400
+                                         447 (599)      2000     2694 (1987)       1300                     C
+                                         470 (630)      2000     2811 (2073)       1300
+                                                                 2951 (2177)       1300                     D
+
+                                                                                                            A
+
+                        6  TA                                                                               B  Y
+
+                                                                                                            C
+
+20
+                                                                            UN ECE R96 Stage IIIA or Below
+
+Liters  Model  Cylinders  Aspiration   Power       Rated Speed  Maximum       Maximum     Aftertreatment  Rating Available as a
+0.51     C0.5      2          NA       kW (hp)          rpm      Torque     Torque Speed          -        Type Power Unit
+0.76     C0.7      3          NA                                Nm (lb ft)                        -
+ 1.1     C1.1      3          NA       8.2 (11)        2800       30 (22)         rpm             -                      -
+                                      10.2 (13.7)      3600       30 (22)        2100                     C
+ 1.5     C1.5      3          NA       15.3 (21)       3600       50 (37)        2600             -
+                                       19.7 (26)       3000       67 (49)        2400                                    Y
+ 1.7     C1.7      3           T                       3400       67 (49)        2100             -
+                              NA        21 (28)        2200       96 (71)        2400                     C  Y
+                                        21 (28)        2600       96 (71)        1800
+                                        23 (31)        2800       96 (71)        1800                     C  Y
+                                        24 (32)        3000       96 (71)        1800
+                                        25 (34)        2600      112 (83)        1800                                    Y
+                                        27 (36)        2800      112 (83)        1800                     C
+                                        29 (39)        3000      112 (83)        1800
+                                        30 (40)        2400      105 (77)        1800                        -
+                                        24 (32)                                  1800
+                                                                                                          C  -
+
+                                                                                                                            21
+UN ECE R96 Stage IIIA or Below
+
+     Liters  Model  Cylinders Aspiration  Power     Rated Speed  Maximum       Maximum     Aftertreatment  Rating Available as a
+      2.2     C2.2                        kW (hp)        rpm      Torque     Torque Speed          -        Type Power Unit
+      2.8     C2.8                                               Nm (lb ft)                        -
+      3.6     C3.6              NA        36 (48)       2600     143 (105)         rpm             -
+                                          37 (50)       2800     143 (105)        1800
+22                  4                     38 (51)       3000     143 (105)        1800                     C  Y
+                                     T    43 (58)       2600     185 (136)        1800
+                                          45 (60)       2800     192 (142)        1800
+                                TA        46 (62)       3000     189 (139)        1800
+                                          49 (66)       2800     200 (148)        1800
+                    4           T         55 (74)    2200-2400   265 (195)        1800                     C  -
+                                          55 (74)    2200-2400   300 (221)        1600
+                    4           TA        55 (74)    2200-2400   424 (313)        1600                     C  -
+                                          70 (94)    2200-2400   450 (332)        1200
+                                          82 (110)   2000-2400   500 (369)        1500
+                                          86 (115)   2000-2400   500 (369)        1500
+                                          90 (121)   2000-2400   500 (369)        1500
+                                                                                  1500
+                                                                            UN ECE R96 Stage IIIA or Below
+
+Liters  Model  Cylinders Aspiration      Power     Rated Speed  Maximum       Maximum     Aftertreatment  Rating Available as a
+ 4.4     C4.4                      NA   kW (hp)         rpm      Torque     Torque Speed          -        Type Power Unit
+                                    T                           Nm (lb ft)
+                                         56 (75)       2200     265 (195)         rpm                                       -
+                   4                    75 (101)       2200     392 (289)        1700                                       Y
+                                    TA  75 (101)       2200     420 (310)        1400                                       -
+                                        75 (101)       2200     441 (325)        1400
+                                        82 (110)       2200     486 (358)        1400                       C
+                                        83 (111)       2200     418 (308)        1400
+                                        87 (117)       2200     516 (381)        1400                                       Y
+                                        97 (130)       2200     516 (381)        1400
+                                        106 (142)      2200     558 (412)        1400
+                                                                                 1400
+
+                                                                                                          23
+UN ECE R96 Stage IIIA or Below
+
+     Liters  Model  Cylinders Aspiration   Power     Rated Speed  Maximum       Maximum     Aftertreatment  Rating Available as a
+       7      C7.1                        kW (hp)         rpm      Torque     Torque Speed          -        Type Power Unit
+               C7                                                 Nm (lb ft)                        -
+      7.2           6           TA        112 (150)      2200     672 (496)         rpm                     C  Y
+24                                        117 (157)      2200     706 (521)        1100
+                    6           TA        118 (158)      2000     692 (510)        1400                     B
+                                          129 (173)      2200     800 (590)        1200                                    -
+                                          129 (173)      2000     900 (664)        1400
+                                          159 (213)      2200     975 (719)        1400                     C
+                                          186 (249)      2200                      1400                     D
+                                          205 (275)      2200     1050 (774)       1400
+                                          168 (225)   1800-2200   1050 (774)       1400
+                                          172 (231)   1800-2200   1028 (758)       1400
+                                          187 (251)   1800-2200   924 (682)        1650
+                                          205 (275)   1800-2200   1142 (842)       1400
+                                          224 (300)   2100-2200   1257 (927)       1400
+                                                                  1275 (940)       1400
+                                                                          UN ECE R96 Stage IIIA or Below
+
+Liters  Model  Cylinders Aspiration   Power     Rated Speed  Maximum        Maximum     Aftertreatment  Rating Available as a
+ 9.3    C9.3B                        kW (hp)         rpm       Torque     Torque Speed          -        Type Power Unit
+11.1     C11                                                  Nm (lb ft)                        -
+12.5     C13                         230 (308)   1800-2200                      rpm             -       A
+                                     250 (335)   1800-2200   1416 (1044)       1400
+               6  TA                 280 (375)   1800-2200   1532 (1130)       1400                                    Y
+                                     310 (416)   1800-1900   1715 (1265)       1400                     B
+                                     242 (325)   1800-2100   1810 (1335)       1400
+                                     261 (350)   1800-2100   1487 (1097)       1400                     C
+                                     287 (385)   1800-2100   1596 (1177)       1400
+                                     313 (420)   1800-2100   1760 (1298)       1400                     A
+                                     336 (451)   1800-2100   1919 (1415)       1400
+                                     287 (385)   1800-2100   2056 (1517)       1400                     B
+                                     354 (475)   1800-2100   1760 (1298)       1400
+               6  TA                 385 (516)               2094 (1545)       1400                     C  Y
+                                     388 (520)      1800     2353 (1736)       1400
+                                     400 (536)   1800-2100   2215 (1634)       1400                     D
+                                                 1800-2000   2122 (1565)       1800
+                                                                                                        E
+
+                                                                                                        A
+
+                                                                                                        D
+
+               6  TA                                                                                    C  Y
+
+                                                                                                        E
+
+                                                                                                        C
+
+                                                                                                                          25
+UN ECE R96 Stage IIIA or Below
+
+    Liters  Model       Cylinders Aspiration   Power     Rated Speed  Maximum        Maximum     Aftertreatment  Rating Available as a
+    14.6                                      kW (hp)         rpm       Torque     Torque Speed          -        Type Power Unit
+    15.2    3406C                                                      Nm (lb ft)                        -
+                                              269 (361)      1800                        rpm                       A
+                                              328 (440)      2000     1696 (1251)       1200                       B
+                                              343 (460)      2100     1920 (1416)       1400
+                                              384 (515)      1900     1989 (1467)       1400                                       Y
+                                              218 (292)      1750     2316 (1708)       1350                       C
+                                              321 (430)      2100                                                  D
+                                              339 (455)      2300           -             -
+                        6       TA            343 (460)      1750           -             -
+                                              360 (483)      2100           -             -
+            3406C Fire                        354 (475)   1800-2100         -             -                      -  -
+              Pump                            403 (540)   1800-2100         -             -
+                                              433 (581)   1800-2100   2171 (1601)       1400
+            C15         6       TA            444 (595)   1800-2100   2464 (1817)       1400                     B
+                                                                      2649 (1954)       1400                     C
+                                                                      2719 (2006)       1400
+                                                                                                                                Y
+                                                                                                                 D
+                                                                                                                 E
+
+26
+                                                                                UN ECE R96 Stage IIIA or Below
+
+Liters  Model     Cylinders Aspiration      Power     Rated Speed  Maximum        Maximum     Aftertreatment  Rating Available as a
+18.1                                   TA  kW (hp)         rpm       Torque     Torque Speed          -        Type Power Unit
+          C18                                                       Nm (lb ft)
+                                           429 (575)   1800-2100                      rpm                     A
+        C18 Fire                           448 (601)   1800-2100   2627 (1938)       1400
+         Pump                              470 (630)   1800-2100   2742 (2022)       1400                     B  Y
+                                           522 (700)   1800-2100   2768 (2042)       1400
+                                           571 (766)   1800-2100   3201 (2361)       1400                     C
+                                           597 (800)   1800-2100   3495 (2578)       1400
+                  6  TTA                   448 (601)   1750-2100   3655 (2696)       1400                     D
+                                           522 (700)   1500-2100                                              E
+                                           597 (801)   1750-2100         -             -
+                                                                         -             -                                     -
+                                                                         -             -
+                     TA                                                                                       -
+
+                                                                                                                                27
+UN ECE R96 Stage IIIA or Below
+
+    Liters  Model  Cylinders  Aspiration    Power      Rated Speed  Maximum        Maximum     Aftertreatment  Rating Available as a
+     27      3412      12         TA       kW (hp)          rpm       Torque     Torque Speed          -        Type Power Unit
+     32      C27       12         TA                                 Nm (lb ft)                        -
+                                           465 (624)       1800                        rpm                     A
+             C32                           540 (724)       1800     2757 (2034)       1300                                    -
+                                           597 (801)    1800-2100   2971 (2191)       1400
+                                           653 (876)    1800-2100   3657 (2697)       1400                     C
+                                           709 (951)    1800-2100   4000 (2950)       1400
+                                          783 (1050)    1800-2100   4322 (3188)       1400                     A
+                                          858 (1151)    1800-2100   4798 (3539)       1400
+                                           709 (951)    1800-2100   5255 (3876)       1400                     B
+                                          839 (1125)    1800-2100   4338 (3200)       1400
+                                          895 (1200)    1800-2100   5143 (3793)       1400                     C  Y
+                                          1007 (1350)   1800-2100   5484 (4045)       1400
+                                                                    6166 (4548)       1400                     D
+
+                                                                                                               E
+
+                                                                                                               B  Y
+
+                                                                                                               C
+
+                                                                                                               D  -
+
+                                                                                                               E
+
+28
+                                                                                        UN ECE R96 Stage IIIA or Below
+
+Liters   Model     Cylinders  Aspiration    Power      Rated Speed  Maximum         Maximum     Aftertreatment  Rating Available as a
+51.8    3512 Fire      12         TA       kW (hp)          rpm      Torque       Torque Speed          -        Type Power Unit
+58.6                   12         TA                                Nm (lb ft)                          -
+ 69      Pump          16         TA      1066 (1430)      1460                         rpm             -
+ 78      3512B         16         TA      1193 (1600)      1750                                         -
+         3512C                            1119 (1501)      1800     -             -                             -
+                                          1231 (1651)      1800
+          3516                            1120 (1502)      1800     -             -                                            -
+                                          1011 (1356)      1200                                                 A
+        3516 Fire                         1242 (1666)      1300     6526 (4814)   1450
+         Pump                             1275 (1710)      1800
+         3516C                            1492 (2001)      1800     7178 (5294)   1450                          C
+                                          1417 (1900)      1460
+                                          1480 (1985)      1750     7130 (5259)   1500                          A  -
+                                          1566 (2100)      1750
+                                                                    8279 (6107)   1000                          A
+
+                                                                    9211 (6794)   1000                          C
+
+                                                                    7032 (5187)   1400                          A
+                                                                                                                               -
+                                                                    8390 (6188)   1400
+                                                                                                                C
+
+                                                                    -             -                             -
+
+                                                                    -             -
+
+                                                                    10254 (7563)  1300                          A  -
+
+                                                                                                                                  29
+Basic Specifications
+
+All of our engines are offered with a choice of factory configurable options. The weight and dimensions will depend on the final
+configuration selected to match your machine. The figures in this table are therefore indicative only, and do not include aftertreatment.
+
+    Model   Bore      Stroke                 Length             Width         Height        Dry Weight
+           mm (in)    mm (in)               mm (in)             mm (in)       mm (in)         kg (lbs)
+                                 Front of crank pulley to rear
+                                  face of flywheel housing.
+
+    C0.5   67 (2.6)   72 (2.8)   407 (16)                       371 (14.6)    523 (20.6)    57 (126)
+
+    C0.7   67 (2.6)   72 (2.8)   480 (18.9)                     371 (14.6)    528 (20.8)    71 (157)
+
+    C1.1   77 (3)     81 (3.2)   500 (19.7)                     513 (20.2)    588 (23.1)    108 (238)
+
+    C1.5   84 (3.3)   90 (3.5)   572 (22.5)                     541 (21.3)    643 (25.3)    156.5 (345)
+
+    C1.7   84 (3.3)   100 (3.9)  719 (28.3)                     535 (21.1)    565 (22.2)    190 (419)
+
+    C2.2   84 (3.3)   100 (3.9)  808 (31.8)                     535 (21.1)    758 (29.8)    242 (534)
+
+    C2.8   90 (3.5)   110 (4.3)  633.1 (24.9)                   542.5 (21.4)  785.5 (30.9)  320 (706)
+
+    C3.6   98 (3.9)   120 (4.7)  667 (26.3)                     564 (22.2)    787 (31)      372 (820)
+
+    C4.4   105 (4.1)  127 (5)    631 (24.8)                     626 (24.6)    958 (37.7)    360 (794)
+
+    C7.1   105 (4.1)  135 (5.3)  1050 (41.3)                    668 (26.3)    817 (32.2)    506 (1116)
+
+    C7     110 (4.3)  127 (5)    1053 (41.5)                    758 (29.8)    1032 (40.6)   588 (1297)
+
+30
+                                                                                       Basic Specifications
+
+      Model         Bore       Stroke                  Length               Width        Height     Dry Weight
+                  mm (in)      mm (in)                mm (in)              mm (in)      mm (in)       kg (lbs)
+      C9.3B                                Front of crank pulley to rear
+       C11        115 (4.5)    149 (5.9)    face of flywheel housing.     791 (31.1)    1068 (42)   865 (1907)
+       C13        130 (5.1)    140 (5.5)            1125 (44.3)           1054 (41.5)  1186 (46.7)  1138 (2509)
+      C13B        130 (5.1)    157 (6.2)            1203 (47.4)           1054 (41.5)  1186 (46.7)  1138 (2509)
+      C13D        130 (5.1)    157 (6.2)             1295 (51)            994 (39.1)   1134 (44.6)  1125 (2481)
+      3406C       130 (5.1)    162 (6.4)            1274 (50.2)           969 (38.1)   1273 (50.1)  1154 (2545)
+3406C Fire Pump  137.2 (5.4)  165.1 (6.5)           1381 (54.4)           906 (35.7)   1335 (52.6)  1300 (2866)
+       C15       137.2 (5.4)  165.1 (6.5)           1660 (65.4)           906 (35.7)   1335 (52.6)  1300 (2866)
+       C18        137 (5.4)    171 (6.7)            1660 (65.4)           943 (37.1)   1239 (48.8)  1542 (3400)
+ C18 Fire Pump    145 (5.7)    183 (7.2)            1438 (56.6)           943 (37.1)   1239 (48.8)  1542 (3400)
+       3412       145 (5.7)    183 (7.2)            1438 (56.6)           999 (39.3)   1263 (49.7)  1673 (3689)
+       C27       137.2 (5.4)   152.4 (6)            1453 (57.2)           912 (35.9)   1312 (51.7)  2936 (6474)
+       C32        137 (5.4)     152 (6)             1660 (65.4)           1479 (58.2)   1320 (52)   2946 (6496)
+                  145 (5.7)    162 (6.4)            1915 (75.4)           1519 (59.8)  1339 (52.7)  2946 (6496)
+                                                     1880 (74)
+                                                                                                                   31
+Basic Specifications
+
+         Model        Bore      Stroke                 Length               Width        Height     Dry Weight
+                    mm (in)     mm (in)               mm (in)              mm (in)      mm (in)       kg (lbs)
+    3512 Fire Pump                         Front of crank pulley to rear
+         3512B      170 ( 6.7)  190 (7.5)   face of flywheel housing.      1703 (67)   1743 (68.6)  6350 (14002)
+         3512C      170 (6.7)   190 (7.5)                                 1785 (70.3)  1806 (71.1)  6078 (13402)
+          3516      170 (6.7)   215 (8.5)            2890 (114)           1785 (70.3)  1806 (71.1)  6078 (13402)
+                    170 (6.7)   190 (7.5)                                  1703 (67)   1720 (67.7)  7484 (16502)
+    3516 Fire Pump  170 (6.7)   190 (7.5)            3067 (121)            1703 (67)   1902 (74.9)  8074 (17803)
+         3516C      170 (6.7)   215 (8.5)                                 1530 (60.2)  2062 (81.2)  7840 (17287)
+         3516E      170 (6.7)   215 (8.5)            3067 (121)           1616 (63.6)   2108 (83)   8176 (18028)
+
+                                                     3366 (133)
+
+                                                     3730 (147)
+
+                                                     3278 (129)
+
+                                                     3105 (122)
+
+32
+Notes
+
+      33
+Notes
+
+34
+Notes
+
+      35
+Caterpillar.
+Your Local Resource.
+Worldwide.
+
+Your Cat dealer can answer any questions you have about Cat Power Systems,
+customer support, parts, or service capability anywhere in the world. To find
+your local Cat dealer, visit our website www.cat.com and click on Find Dealer.
+
+Caterpillar Customer Interaction Center
+501 Southwest Jefferson Avenue
+Peoria, IL 61630 USA
+
+Tel. (888) 614-4328 toll free in United States and Canada
+Tel. +1 (309) 675-2337 International
+
+Materials and specifications are subject to change without notice. Rating ranges listed include the lowest and highest available for a
+specific engine or family of engines. Load factor and time at rated load and speed will determine the best engine/rating match.
+
+LEGH0002-16 (02-24)
+
+© 2024 Caterpillar. All Rights Reserved. CAT, CATERPILLAR, LET’S DO THE WORK, their respective logos, “Caterpillar Corporate Yellow”,
+the “Power Edge” and Cat “Modern Hex” trade dress as well as corporate and product identity used herein, are trademarks of
+Caterpillar and may not be used without permission.
+
