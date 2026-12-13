@@ -1,0 +1,204 @@
+WHITE PAPER
+
+GEL batteries Comparison vs. AGM
+Source: EXIDE TECHNOLOGIES
+
+INTRODUCTION
+
+          Sonnenschein - a brand with a heritage of more than 100 years of
+          high quality battery manufacture in Germany.
+          60 years ago, the Sonnenschein company laid the foundation for
+          unrivaled success by inventing Gel batteries. The continuous
+          improvement of the dryfit technology ensures that dryfit® Gel
+          batteries always represent the most up-to-date level of
+          engineering expertise.
+GEL batteries Comparison vs. AGM
+
+KEY FEATURES OF GEL BATTERIES                         In the next paragraphs, different topics will be
+                                                      addressed:
+Gel batteries are known to be the premium technical
+product of all VRLA batteries (Valve Regulated Lead-          - GEL VS AGM
+Acid)                                                         - TECHNICAL COMPARISON
+                                                              - CONCLUSIONS
+1. Maintenance-free (no topping up)
+2. Long service life
+3. High number of cycles (IEC 60254-1)
+4. Extraordinary deep discharge protection
+5. Low self discharge rate
+6. Superior shelf life
+7. No acid stratification
+GEL batteries Comparison vs. AGM
+GEL VS AGM
+
+As can be seen in this graphic representation, dryfit®       Capacity development:
+Gel batteries give multiples advantages compared to
+the AGM batteries, such as a significantly lower total       The graph below shows the capacity behavior of the
+cost of ownership than an AGM battery and a more             two types of battery along the use. dryfit® Gel
+sustainable performance along the battery life.              batteries reach the maximum capacity after few
+                                                             cycles of use and then maintain a stable value for long
+Main important points to highlight are the battery life and  use before starting to lower capacity while AGM
+the capacity stability.                                      batteries have a significant reduction in capacity after
+                                                             few cycles.
+Battery life:
+
+The dryfit® Gel batteries used in Pramac trucks
+have a cyclic endurance of 700 cycles, against the
+wide range of AGM batteries with an average of 350
+cycles (IEC 60254-1).
+
+When comparing these data, it means that a Gel dryfit®
+battery lasts two times the average life of an AGM
+battery, so a significant lower cost of ownership along
+the life of the truck.
+GEL batteries Comparison vs. AGM                           Deep Discharge Protection:
+
+TECHNICAL COMPARISON                                        dryfit® GEL batteries are mass-restricted
+                                                                systems while AGM batteries are acid-
+Amount of Electrolyte:                                          restricted.
+
+ The amount of electrolyte inside dryfit® GEL              Based on their large electrolyte content, Gel
+     batteries is significantly higher (up to 20%               batteries have an integrated deep discharge
+     more) compared to AGM batteries of the same                protection.
+     box dimensions.
+                                                            Gel batteries are mass-restricted systems that
+ The available cell volume of Gel batteries is                 contain sulphuric acid, even when completely
+     completely filled with electrolyte, thus providing a       discharged, preventing growth of large lead-
+     level of electrolyte sufficiently higher than in AGM       sulphate crystals on the plates. As a result, the
+     batteries.                                                 structure of the active mass (carrier of the
+                                                                electrical energy) is protected against irreversible
+ Accordingly, Gel batteries are enabled with a low             damage, which ensures that the capacity
+     acid density, which decreases the corrosion rate           recovers after a deep discharge event.
+     and increases the operational life of a lead-acid
+     battery.                                               AGM batteries are acid-restricted systems,
+                                                                containing only an aqueous lead-sulphate
+ At the same time, a significant reservoir of                  solution when deeply discharged. Such a solution
+     electrolyte defines high heat capacity, which              supports the growth of large lead-sulphate
+     ensures that the impact of temperature variations is       crystals. These big crystals cause irreversible
+     moderate. Therefore, the average operating                 damage to the structure of the active mass
+     temperature of Gel batteries is lower compared to          (carrier of the electrical energy). Therefore, the
+     AGM batteries. This has a positive effect on the           capacity does not fully recover after a deep
+     lifetime of Gel batteries.                                 discharge event.
+GEL batteries Comparison vs. AGM                            Acid stratification:
+
+     Separator:                                              dryfit® GEL batteries are very efficient at
+                                                                 absorbing the sulphuric acid released during
+ dryfit® GEL batteries are manufactured with                    recharging, while AGM batteries have a lower
+     high quality micro porous leaf separators, while            absorption effectiveness.
+     in AGM batteries a macro porous glass mat
+     fulfils the separator and the electrolyte               During the recharging process of a lead-acid
+     absorbency function.                                        battery, the lead-sulphate in the plates is
+                                                                 transformed back into active mass, while
+ High-quality micro porous leaf separators for Gel              sulphuric acid is released. For valve regulated
+     batteries are effectively avoiding (soft) short             lead-acid (VRLA) batteries it is essential to
+     circuits, especially in the case of deep discharge          efficiently absorb the released acid, otherwise
+     events. Moreover, leaf separators are very                  acid stratification takes place. In this case, the
+     resistant: Even if they are soaked with electrolyte,        acid density at the lower ends of the plates is
+     their tear-resistance properties are equal to the dry       higher than in the upper region.
+     state.
+                                                             Acid stratification leads to the following effects:
+ The macro porous glass mat of AGM batteries                    Due to the unequal acid concentration inside the
+     supports the growth of lead-sulphate dendrites.             battery the active mass in the upper part of the
+     These dendrites can penetrate the separator and             plates cannot be fully discharged, while the lower
+     cause (soft) short circuits. As a result, the self-         regions of the plates will be frequently deep
+     discharge rate increases and the available capacity         discharged. This leads to an accelerated loss of
+     decreases. Moreover, the tear resistance of a glass         capacity. Additionally the high acid density on the
+     mat separator soaked with electrolyte is                    lower region of the plates increases the corrosion
+     significantly decreased compared to the dry state           rate and decreases the service life of a battery
+     (similar to paper towels).                                  suffering from acid stratification.
+GEL batteries Comparison vs. AGM                           Cyclic endurance:
+
+Capacity:                                                   dryfit® Gel batteries offer more cycles and
+                                                                higher energy throughput over their lifetime
+ In most cases the nominal capacity of Gel and                 than AGM batteries.
+     AGM batteries are different at comparable box
+     size.                                                  The cyclic endurance of the different AGM
+                                                                batteries has a wide range; an average value is
+ AGM batteries commonly display a higher nominal               350 cycles (IEC 60254-1). More cycles can be
+     capacity as their set of plates is assembled with a        achieved if the depth of discharge is decreased to
+     high compression rate, which results in a compact          60% or lower. Therefore, AGM batteries offer
+     construction. Nevertheless, the real available             significantly lower energy throughput over the
+     capacity per cycle is lower, because the maximum           lifetime than Gel batteries.
+     depth of discharge (DOD) is often limited to 60% to
+     ensure the cyclability.                                dryfit® Gel batteries are available in two different
+                                                                ranges with a cyclic endurance of 450 cycles (GF-
+ Gel batteries must have an adequate distance in               Y) or 700 cycles (GF-V) at 70% DOD in
+     between plates to ensure sufficient Gel fills the          compliance with IEC 60254-1 (standard for
+     space. Therefore, the nominal capacity - relative to       traction batteries). The energy throughput over
+     the box size - is normally lower than for AGM              the lifetime is therefore higher compared to AGM
+     batteries. However, the real available capacity of         batteries.
+     Gel batteries is in most cases higher than that of
+     comparable AGM batteries, because a DOD of 70%
+     up to 80% is permitted.
+GEL batteries Comparison vs. AGM                        High currents:
+
+Robustness:                                              In most cases, AGM batteries can handle
+                                                             higher currents than Gel batteries of the same
+ dryfit® Gel batteries are more robust than AGM             box size.
+     batteries.
+                                                         Due to their method of construction and design,
+ Robustness means batteries have a long service             the distance between the plates inside AGM
+     life, even under harsh conditions like increased        batteries is quite low therefore AGM batteries can
+     operating temperatures, heavy cyclic load and           handle quite high currents. Nevertheless, this
+     sometimes-deep discharge events.                        characteristic does not result in longer running
+                                                             time in real applications.
+ dryfit® Gel batteries are much more robust when
+     encountering these stress factors than AGM          Inside Gel batteries the distance between the
+     batteries, where a small distortion of this             plates is greater compared to AGM batteries.
+     precariously balanced battery system can cause an       Therefore, the maximum currents are lower.
+     accelerated capacity loss and premature failure.        Normally this has no negative impact on the
+                                                             running time in a real application. If higher
+                                                             currents are really needed for the application, a
+                                                             Gel battery with higher capacity should be
+                                                             chosen.
+
+                                                        TPPL:
+
+                                                         Thin-Plate Pure-Lead (TPPL) Technology, also
+                                                             known as pure lead batteries, are AGM batteries
+                                                             and share all benefits and drawbacks with them
+
+                                                         In TPPL batteries, thinner lead plates are used to
+                                                             increase the capacity and peak currents. At the
+                                                             same time, the corrosion is decreased by a very low
+                                                             alloy content (pure lead).
+
+                                                         However, lead grids with very low alloy content still
+                                                             corrode. In TPPL batteries, the grids are so thin that
+                                                             an early failure cannot be excluded. Additionally,
+                                                             the thin lead grid does contain a smaller amount of
+                                                             active mass that has also a smaller contact area
+                                                             where it is attached to the grid. These effects sum
+                                                             up to a potentially reduced lifetime of such a battery
+GEL batteries Comparison vs. AGM
+
+Technical overview
+In the table below, you can find the summary of the
+behavior of the two types of batteries, concerning the
+different technical aspects.
+GEL batteries Comparison vs. AGM
+
+CONCLUSIONS
+
+In conclusion, the Gel dryfit® batteries can ensure a
+long service life and high energy throughput, offering
+in this way a low total cost of ownership.
+
+                                                        Source: Exide technologies
+
+                                                                               Exide Technologies is one of the
+                                                                               largest battery manufacturers with
+                                                                               operations in more than 80 countries.
+
+                                                                               GNB® Industrial Power - a division of
+                                                                               Exide Technologies - offers a wide
+                                                                               range of energy storage products
+                                                                               and services, including solutions for
+                                                                               forklifts and electric vehicles.
+
+PR INDUSTRIAL
+Località Il Piano, 53031 Casole d'Elsa (SI) Italy /
+Tel. +39 05779651 Fax: +39 0577949076
+info@pramac.com / www.lifter.it / www.pramac.com
+Worldwide Service & Parts Online Center:
+www.pramacparts.com
+
