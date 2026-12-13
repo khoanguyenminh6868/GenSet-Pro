@@ -128,6 +128,26 @@ test("không có tờ nào chứng minh: giữ chữ NCC ghi, nói rõ chưa có
   assert.match(r.configs[0].controller.docNote, /Chưa có datasheet hãng của DSE9999/);
 });
 
+// Soát #1584 (điều phối 13/12/2026): "loại oan". Trang của MỘT tổ máy bán hai bản 50 / 60 Hz (koten-power [157] KDY-60/S | KDY-68/S,
+// cùng YT4B2Z-D, "| Model | HGM6120N") và trang sản phẩm trên bảng cả dãy (stone-power [107] tiêu đề 450KVA, "Engine Model | 6ZTAA13-G4")
+// là trang của đúng máy đó; tiêu đề dải ("20KW To 400KW", bobig-power [113]) và bảng giá nhiều máy (genmac [2007]) thì không.
+test("soát #1584: trang một tổ máy 50 / 60 Hz và trang sản phẩm trên bảng cả dãy là trang của đúng máy; dải công suất / bảng giá thì không", () => {
+  const ss = ["koten-power", "stone-power", "bobig-power", "genmac"].map(rec), b = CAT.build(ss);
+  const ix = CO.ctlOfferIndex({ built: b, sup: new Map(ss.map((s) => [s.id, s])), sourcesDir: new URL("./sources", import.meta.url).pathname });
+  const kinds = (id, n, engine, genset) => {
+    const e = b.engines.find((x) => x.key === CAT.keyOf(engine)), u = e.uses.find((x) => x.supplierId === id && x.n === n && (!genset || x.genset === genset));
+    return Object.fromEntries(ix.forRow({ ...u, engineKey: e.key }).map((x) => [x.entry.model, x.kind]));
+  };
+  assert.equal(kinds("koten-power", 157, "YT4B2Z-D", "KDY-60/S").HGM6120N, "page");
+  assert.equal(kinds("koten-power", 157, "YT4B2Z-D", "KDY-68/S").HGM6120N, "page");
+  const st = kinds("stone-power", 107, "6ZTAA13-G4", "SC450E5");
+  assert.equal(st.DSE6020, "page"); assert.equal(st.DSE7320, "page");
+  // Cùng SC450E5 450 kVA nhưng động cơ KTA19-G3 chỉ có trong bảng cả dãy: không phải máy của trang.
+  assert.equal(kinds("stone-power", 107, "KTA19-G3", "SC450E5").DSE7320, "general");
+  assert.equal(kinds("bobig-power", 113, "WP2.3D25E200", "BWC28").DSE7320, "general");
+  assert.equal(kinds("genmac", 2007, "1103A-33G", "ALPHA G30PO").DSE7320, "general");
+});
+
 test("kết quả cũ (không có asked / used / ctlUse): web vẫn vẽ như trước", () => {
   const html = fs.readFileSync(new URL("../web/index.html", import.meta.url), "utf8");
   const lines = html.split("\n"), i = lines.findIndex((l) => l.startsWith("function cfgCtlSubHtml"));

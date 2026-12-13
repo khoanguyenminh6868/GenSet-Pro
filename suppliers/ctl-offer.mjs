@@ -26,14 +26,18 @@ const words = (s) => String(s || "").split(/[\s|:;,()/·]+/).filter(Boolean);
 
 // built: CAT.build(suppliers); sup: Map id → record; sourcesDir: suppliers/sources (or a test folder).
 export function ctlOfferIndex({ built, sup, sourcesDir }) {
-  const pages = new Map(), texts = new Map(), codes = new Map();
-  // The machines of each page of a supplier: engine key + genset key of every row catalog.js read on it.
+  const pages = new Map(), texts = new Map(), codes = new Map(), freqs = new Map(), pageUses = new Map();
+  // The machines of each page of a supplier: engine key + genset key of every row catalog.js read on it (and each one's frequency).
   for (const e of built?.engines || []) for (const u of e.uses || []) {
     for (const n of [u.n, ...(u.also || []).map((x) => x.n)]) {
       if (n == null) continue;
-      const k = `${u.supplierId}|${Number(n)}`;
-      if (!pages.has(k)) pages.set(k, new Set());
-      pages.get(k).add(`${e.key}|${keyOf(u.genset || "")}`);
+      const k = `${u.supplierId}|${Number(n)}`, mk = `${e.key}|${keyOf(u.genset || "")}`;
+      if (!pages.has(k)) { pages.set(k, new Set()); pageUses.set(k, []); }
+      pages.get(k).add(mk);
+      pageUses.get(k).push({ u, ek: e.key, mk });
+      const fk = `${k}|${mk}`;
+      if (!freqs.has(fk)) freqs.set(fk, new Set());
+      freqs.get(fk).add(u.freq ?? null);
     }
     if (!codes.has(u.supplierId)) codes.set(u.supplierId, new Map());
     const m = codes.get(u.supplierId);
@@ -43,12 +47,58 @@ export function ctlOfferIndex({ built, sup, sourcesDir }) {
   const machinesOf = (id, n) => pages.get(`${id}|${Number(n)}`) || new Set();
   // One machine on the page: one engine, at most one genset name (catalog.js may read the same set twice, with and without its
   // genset name: ade-power [2004] "C550D5").
-  const oneMachine0 = (ms) => { const e = new Set(), g = new Set(); for (const m of ms) { const [ek, gk] = m.split("|"); e.add(ek); if (gk) g.add(gk); } return ms.size > 0 && e.size === 1 && g.size <= 1 ? { ek: [...e][0], gk: [...g][0] || "" } : null; };
+  // Soát #1584 (điều phối 13/12/2026): ONE genset model sold as a 50 Hz and a 60 Hz set of the same engine (koten-power [157]
+  // "KDY-60/S | KDY-68/S", 50Hz | 60Hz, one YT4B2Z-D) is one machine too: two genset names, each read at one frequency, 50 and 60.
+  // Two names of one frequency (or unread) stay two machines.
+  const hzPair = (id, n, ek, gs) => {
+    if (gs.length !== 2) return false;
+    const f = gs.map((g) => freqs.get(`${id}|${Number(n)}|${ek}|${g}`) || new Set([null]));
+    return f.every((x) => x.size === 1 && [...x][0] != null) && new Set(f.map((x) => [...x][0])).size === 2 && f.every((x) => [50, 60].includes([...x][0]));
+  };
+  const oneMachine0 = (ms, id, n) => {
+    const e = new Set(), g = new Set();
+    for (const m of ms) { const [ek, gk] = m.split("|"); e.add(ek); if (gk) g.add(gk); }
+    if (!ms.size || e.size !== 1) return null;
+    const ek = [...e][0], gs = [...g];
+    if (gs.length <= 1) return { ek, gk: gs[0] || "", gks: new Set(gs) };
+    return id != null && hzPair(id, n, ek, gs) ? { ek, gk: "", gks: new Set(gs) } : null;
+  };
   // … and the page itself does not name many engines: a catalog of many sets of which catalog.js read one (cummins-china-investment
   // [2001]: 68 engine codes, one row read) is no one-machine page. A one-model page with a menu of related products names 1–5.
   const ENGINE_KEYS = new Set((built?.engines || []).map((e) => e.key).filter((k) => k.length >= 5 && /\d/.test(k) && /[A-Z]/.test(k)));
   const MANY_ENGINES = 8;
-  const oneMachine = (ms, id, n) => { const one = oneMachine0(ms); return one && (id == null || pageEngines(id, n) < MANY_ENGINES) ? one : null; };
+  const oneMachine = (ms, id, n) => { const one = oneMachine0(ms, id, n); return one && (id == null || pageEngines(id, n) < MANY_ENGINES) ? one : null; };
+  // A product page over a table of the range (soát #1584, stone-power [107]: title "3 Phase 360KW / 450KVA CUMMINS … With DSE6020
+  // Control System", "Model Number: SC450E5", "Engine Model | 6ZTAA13-G4", then a table SC25E5 … SC625E5): the page's own machine is
+  // the ONE row whose power is a figure of the page's table title and whose engine is named on a line of the page other than its
+  // rows. More than one such row (or none) → no product machine. → the machine key (engine|genset) or null.
+  const POWER_RE = /(\d+(?:\.\d+)?)\s*(k\s*va|k\s*w)\b/gi;
+  const products = new Map();
+  const productOf = (id, n) => {
+    const k = `${id}|${Number(n)}`;
+    if (products.has(k)) return products.get(k);
+    let out = null;
+    const s = sup.get(id), fig = new Set();
+    // One product: the title names at most one kW and one kVA figure, never a band ("20KW To 400KW", "10KVA To 90 Kva", "3-10kW":
+    // bobig-power [113] / [424] / [328] are pages of a range).
+    for (const t of (s?.specTables || []).filter((x) => Number(x.n) === Number(n))) {
+      const tt = String(t.title || "");
+      if (/\d\s*(?:k\s*w|kva)?\s*(?:-|–|~|\bto\b)\s*\d+(?:\.\d+)?\s*(?:k\s*w|kva)\b/i.test(tt)) { fig.add("band"); continue; }
+      for (const m of tt.matchAll(POWER_RE)) fig.add(`${Number(m[1])}${/va/i.test(m[2]) ? "kVA" : "kW"}`);
+    }
+    if (fig.has("band") || [...fig].filter((f) => f.endsWith("kVA")).length > 1 || [...fig].filter((f) => f.endsWith("kW")).length > 1) fig.clear();
+    // A catalog of many sets of which catalog.js read few (genmac [2007]: price list PDF, one ALPHA G30PO read, its title written from
+    // that one row) is no product page: the page names no more engine codes than the rows read on it (+2).
+    const readEngines = new Set((pageUses.get(k) || []).map((x) => x.ek)).size;
+    if (fig.size && pageEngines(id, n) <= readEngines + 2) {
+      const uses = pageUses.get(k) || [], rowLines = new Set(uses.flatMap(({ u }) => [u.line, ...(u.lines?.rows || [])]).filter(Boolean));
+      const named = new Set(ctlLinesOf(id, n).filter((x) => !rowLines.has(x.line.trim()) && !rowLines.has(x.line)).flatMap((x) => words(x.line).map(keyOf)));
+      const hit = new Set(uses.filter(({ u, ek }) => named.has(ek) && Object.values(u.power || {}).some((p) => (p?.kVA != null && fig.has(`${p.kVA}kVA`)) || (p?.kW != null && fig.has(`${p.kW}kW`)))).map((x) => x.mk));
+      if (hit.size === 1) out = [...hit][0];
+    }
+    products.set(k, out);
+    return out;
+  };
   // The lines of a page that name a controller, each with the keys it names (read once per page: catalog.js controllersIn is
   // slow and candidates asks the same page for every row of it).
   const ctlLinesOf = (id, n) => {
@@ -106,11 +156,14 @@ export function ctlOfferIndex({ built, sup, sourcesDir }) {
     const hits = Number.isFinite(n) ? [...ctlLinesOf(id, n).filter((x) => say(x.line, x.keys, x.sq)).map((x) => x.line), ...pageRows.filter((l) => say(l))] : [];
     // The entry was read from this very page (controllers.mjs), a page of this one machine: its line is the page's (cat-tianjin
     // [2001] DE65E0 "GCCP 控制面板", a name catalog.js does not read).
-    const onePage = oneMachine(mach, id, n);
+    const prod = Number.isFinite(n) && row.engineKey ? productOf(id, n) : null;
+    const onePage = oneMachine(mach, id, n) || (prod && prod === `${row.engineKey}|${keyOf(row.genset || "")}` ? { ek: row.engineKey, gk: keyOf(row.genset || ""), gks: new Set([keyOf(row.genset || "")].filter(Boolean)) } : null);
     if (!hits.length && onePage && (entry.src || []).map(Number).includes(n)) return { kind: "page", n, line: entry.line };
     if (hits.length) {
       // A one-machine page: its line names no other machine code (a line of the page that reads as another set is that set's).
-      const clean = hits.find((l) => !namesOther(id, l, own.size ? own : mine) && !foreignCode(id, l, own.size ? own : mine, key));
+      // The 50 / 60 Hz name of the same set (hzPair) is this machine too.
+      const ownP = own.size ? new Set([...own, ...(onePage?.gks || [])]) : mine;
+      const clean = hits.find((l) => !namesOther(id, l, ownP) && !foreignCode(id, l, ownP, key));
       if (onePage && clean) return { kind: "page", n, line: clean };
       // A line of the page naming this row's genset / engine code and no other machine is the row of this machine in the source
       // text (cummins-china-investment [2001]: "C275D5B 275 220 … 6LTAA9.5-G3 … PC 1.2", the PDF row catalog.js stored otherwise).
@@ -128,7 +181,7 @@ export function ctlOfferIndex({ built, sup, sourcesDir }) {
         // The same machine only when both name the same genset (an engine is in many gensets: ade-power [2004] C550D5 is not the
         // QSZ13-G10 set of [2152]); the row's genset from the row, else from its own one-machine page.
         const rowG = keyOf(row.genset || "") || onePage?.gk || "";
-        const same = !!one.gk && rowG === one.gk && (!row.engineKey || row.engineKey === one.ek);
+        const same = !!rowG && one.gks.has(rowG) && (!row.engineKey || row.engineKey === one.ek);
         if (same) return { kind: "page", n: m, line: entry.line };
         return { kind: "other", n: m, line: entry.line };
       }
