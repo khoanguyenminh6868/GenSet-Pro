@@ -90,3 +90,34 @@ test("ô nén mâu thuẫn nguồn khác (điều phối 13/12/2026, soát #1620
   assert.equal(val(at("WT-R22"), "compr"), "17:1");
   assert.equal(val(at("WT-I27"), "compr"), "18.2:1");
 });
+
+test("ô dung tích / nòng in sai của mẫu C (điều phối 13/12/2026, soát #1620 lần 2 mục 5): bỏ đúng 8 ô ở 6 tờ, dòng tờ giữ; tờ chỉ lệch bảng wintpower n103 cũ giữ ô", () => {
+  // n → [tổ máy, động cơ, [khoá, dòng tờ nguyên văn]…]
+  const gone = {
+    1022: ["WT-C165", "6BTAA5.9G12", [["disp", "| Displacement | L | 8.3 | BS5514,AS1359,ICE34"], ["bore", "| Bore/Stroke | mm | 114X1135"]]],
+    1023: ["WT-C175", "6CTA8.3G2", [["bore", "| Bore/Stroke | mm | 114X1135"]]],
+    1025: ["WT-C275", "6LTAA8.9-G3", [["disp", "| Displacement | L | 8.3 | BS5514,AS1359,ICE34"]]],
+    1064: ["WT-C300", "6LTAA8.9-G3", [["disp", "| Displacement | L | 8.3 | BS5514,AS1359,ICE34"]]],
+    1078: ["WT-C350", "6LTAA9.5-G1", [["disp", "| Displacement | L | 10.8 | BS5514,AS1359,ICE34"]]],
+    1083: ["WT-C550", "QSZ13-G3", [["disp", "| Displacement | L | 18.9 | BS5514,AS1359,ICE34"], ["bore", "| Bore/Stroke | mm | 159X159"]]],
+  };
+  const notes = [], all = C.fromSupplier(S, notes);
+  for (const [n, [genset, engine, cells]] of Object.entries(gone)) {
+    const t = sheets.find((x) => x.n === +n), o = C.sheetPick("wintpower", t.rows), e = all.find((r) => r.n === +n && r.kind === "engine");
+    assert.equal(o.genset, genset, `n${n}`);
+    assert.equal(o.engine, engine, `n${n}`);
+    const keys = cells.map(([k]) => k);
+    for (const [k, line] of cells) {
+      assert.ok(t.rows.includes(line), `n${n}: dòng tờ giữ`);
+      assert.ok(o.specs.some((x) => x.key === k), `n${n}: bộ đọc vẫn đọc ${k}`);
+      assert.equal(sp(e, k), undefined, `n${n} ${k}`);
+    }
+    // the other figures of the sheet: kept (disp / bore not listed for the sheet stay)
+    for (const k of ["disp", "bore", "coolant", "oil", "fuel", "gov"].filter((k) => !keys.includes(k))) assert.ok(sp(e, k), `n${n}: giữ ${k}`);
+    assert.equal(notes.filter((q) => q.n === +n && /soát #1620 lần 2 mục 5/.test(q.detail || "")).length, keys.length, `n${n}: ghi note`);
+  }
+  assert.equal(notes.filter((q) => /soát #1620 lần 2 mục 5/.test(q.detail || "")).length, 8);
+  // kept: these differ only from wintpower's own old table n103 (no other supplier, or comappower #127 3.61L for N4100DS-30)
+  for (const [n, disp] of [[1036, "3.61"], [1037, "3.61"], [1038, "3.61"], [1039, "4.15"], [1040, "4.15"], [1048, "11.6"], [1049, "11.97"], [1075, "11.6"]])
+    assert.equal(val(all.find((r) => r.n === n && r.kind === "engine"), "disp"), disp, `n${n}`);
+});

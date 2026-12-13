@@ -3847,7 +3847,22 @@
     [1077, "WT-C55", "4BTA3.9-G2", "| Compress the ratio | 16.5:1", "17.3 (8 NCC: depco-power, jinlongteng-fujian, kaihua-genset, pauway-tianjin, sanq-power, shanhua, voltgent, weiman-fujian) / 16.5 (chenxing-weifang, fdk-energy, zhengdian-zhengzhou) / 18 (aosif, fdk-energy)"],
   ].map(([n, genset, engine, line, others]) => ({ genset, engine, keys: ["compr"], khoa: "điều phối 13/12/2026 (soát #1620 mục 1)",
     why: `[wintpower n${n}] tờ ghi "${line}"; nguồn khác ghi ${others}: hai nguồn khác nhau, bỏ ô nén của tờ, không ghi số thay` }));
-  SHEET_FORMATS.push({ supplierId: "wintpower", format: "wintpowerWT", parts: true, title: /^Datasheet: WT-[A-Z]+\d\S*$/, drop: WT_COMPR_DROP });
+  // The same for the displacement / bore the C sheets print wrong (điều phối 13/12/2026, soát #1620 lần 2 mục 5): the sheet's figure
+  // is another engine's (6BTAA5.9 "8.3 L", QSZ13 "18.9 L" / "159X159") or a misprint ("114X1135"), against 20–38 other suppliers.
+  // Word for word as above. The C sheets that differ only from wintpower's own old table n103 (N4100DS30, N4105DS38 / DS42,
+  // WT12D308E, WT13330DE: n1036–1040, n1048, n1049, n1075) are kept: no other supplier writes those engines' displacement.
+  const WT_GEOM_DROP = [
+    [1022, "WT-C165", "6BTAA5.9G12", ["disp"], "| Displacement | L | 8.3 | BS5514,AS1359,ICE34", "5.9 (33 / 37 nguồn của 25 NCC, vd aosif #116, depco-power #2474, genlitec #102, wintpower #101; còn lại 5.88 ×3, 6.7 ×1)"],
+    [1022, "WT-C165", "6BTAA5.9G12", ["bore"], "| Bore/Stroke | mm | 114X1135", "102×120 (29 / 30 nguồn của 22 NCC, vd aosif #1025, depco-power #2474, genlitec #102; zhengchi-power 102×125)"],
+    [1023, "WT-C175", "6CTA8.3G2", ["bore"], "| Bore/Stroke | mm | 114X1135", "114×135 (39 / 44 nguồn của 28 NCC, vd aosif #1028, depco-power #2472, fdk-energy #1010)"],
+    [1025, "WT-C275", "6LTAA8.9-G3", ["disp"], "| Displacement | L | 8.3 | BS5514,AS1359,ICE34", "8.9 (29 / 30 nguồn của 21 NCC, vd aosif #116, depco-power #2469, wintpower #101)"],
+    [1064, "WT-C300", "6LTAA8.9-G3", ["disp"], "| Displacement | L | 8.3 | BS5514,AS1359,ICE34", "8.9 (29 / 30 nguồn của 21 NCC, vd aosif #116, depco-power #2469, wintpower #101)"],
+    [1078, "WT-C350", "6LTAA9.5-G1", ["disp"], "| Displacement | L | 10.8 | BS5514,AS1359,ICE34", "9.5 (27 / 28 nguồn của 20 NCC, vd aosif #116, depco-power #2509, fdk-energy #1016)"],
+    [1083, "WT-C550", "QSZ13-G3", ["disp"], "| Displacement | L | 18.9 | BS5514,AS1359,ICE34", "13 (27 / 29 nguồn của 24 NCC, vd aosif #116, depco-power #2462, wintpower #101) / 14 (rise-power) / 19.6 (sunkings)"],
+    [1083, "WT-C550", "QSZ13-G3", ["bore"], "| Bore/Stroke | mm | 159X159", "130×163 (20 / 20 nguồn của 19 NCC, vd aosif #1048, depco-power #2462, fdk-energy #1019)"],
+  ].map(([n, genset, engine, keys, line, others]) => ({ genset, engine, keys, khoa: "điều phối 13/12/2026 (soát #1620 lần 2 mục 5)",
+    why: `[wintpower n${n}] tờ ghi "${line}"; nguồn khác ghi ${others}: tờ in số của máy khác / in sai, bỏ ô của tờ, không ghi số thay` }));
+  SHEET_FORMATS.push({ supplierId: "wintpower", format: "wintpowerWT", parts: true, title: /^Datasheet: WT-[A-Z]+\d\S*$/, drop: [...WT_COMPR_DROP, ...WT_GEOM_DROP] });
   const wintpowerC = (lines) => {
     const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
     const hm = (L[0] || "").match(/^(WT-[A-Z]+\d+[A-Z]*) (?:\d+KVA )?Technical Data sheet$/);
