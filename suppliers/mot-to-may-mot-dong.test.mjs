@@ -103,10 +103,13 @@ test("KHÔNG gộp: khác tên tổ máy, hoặc hai dòng cùng là bảng web 
   assert.deepEqual(tops(run([web(["| P12-1S | 12 | 9.6 | 403A-11G1 |"]), sheet(["| P12-1S | 12 | 9.6 | 403A-11G1 | FGL10031 |"])], { sheets: [] })), ["1006:FGL10031", "101:-"]);
 });
 
-test("powerAgree: mức / đơn vị cả hai cùng ghi phải bằng nhau tới làm tròn số nguyên; mức một bên ghi không mâu thuẫn", () => {
-  assert.ok(powerAgree({ prime: { kVA: 12, kW: 9.6 } }, { prime: { kVA: 12, kW: 10 } }));
+test("powerAgree: mức / đơn vị cả hai cùng ghi lệch ≤ 1 và ≤ 1 %; mức một bên ghi không mâu thuẫn", () => {
+  assert.ok(powerAgree({ prime: { kVA: 12, kW: 9.6 } }, { prime: { kVA: 12, kW: 9.6 } }));
+  assert.ok(powerAgree({ standby: { kVA: 4538, kW: 3630 } }, { standby: { kVA: 4537, kW: 3630 } })); // pauway: 3630 / 0,8 = 4537,5
   assert.ok(powerAgree({ prime: { kVA: 12 } }, { standby: { kVA: 13.2 } }));
   assert.ok(!powerAgree({ prime: { kVA: 12 } }, { prime: { kVA: 13 } }));
+  assert.ok(!powerAgree({ prime: { kW: 9.6 } }, { prime: { kW: 10 } }));
+  assert.ok(!powerAgree({ prime: { kVA: 15 } }, { prime: { kVA: 12.5 } })); // fg-wilson P13.56 tờ ↔ web
   assert.ok(!powerAgree({ standby: { kW: 880 } }, { standby: { kW: 900 } }));
 });
 

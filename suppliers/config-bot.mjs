@@ -2677,12 +2677,13 @@ const choiceKey = (r) => `${r.u.supplierId}\n${r.e.key}\n${r.a?.key || squashOf(
 // của dòng) ghi ở `sameSet` kèm nguồn của ĐÚNG dòng đó. Hai bên ghi hai đầu phát khác nhau là hai cấu hình thật: giữ cả hai. Hai
 // dòng cùng bảng web hay cùng là tờ PDF: không xét ở đây.
 const altPartOf = (r) => r.a?.key || squashOf(r.u.other || "");
-// Công suất không mâu thuẫn: mỗi mức (prime / standby) và đơn vị (kVA / kW) CẢ HAI dòng cùng ghi thì bằng nhau tới làm tròn số
-// nguyên (≤ 0,5). Mức chỉ một bên ghi không tính là mâu thuẫn.
+// Công suất không mâu thuẫn: mỗi mức (prime / standby) và đơn vị (kVA / kW) CẢ HAI dòng cùng ghi thì lệch ≤ 1 (làm tròn số nguyên:
+// pauway PWY4500-60 standby 4537 ↔ 4538 kVA, cùng 3630 kW ÷ 0,8 = 4537,5) VÀ ≤ 1 % (như roundCompat: 12 ↔ 13 kVA, 9,6 ↔ 10 kW, fg-wilson
+// P13.56 prime 15 ↔ 12,5 kVA là mâu thuẫn). Mức chỉ một bên ghi không tính là mâu thuẫn.
 export const powerAgree = (p, q) => {
   for (const lvl of Object.keys(p || {})) for (const unit of ["kVA", "kW"]) {
-    const x = p[lvl]?.[unit], y = q?.[lvl]?.[unit];
-    if (x != null && y != null && Math.abs(x - y) > 0.5) return false;
+    const x = p[lvl]?.[unit], y = q?.[lvl]?.[unit], d = x != null && y != null ? Math.abs(x - y) : 0;
+    if (d > 1 + 1e-9 || d > Math.max(Math.abs(x), Math.abs(y)) * 0.01 + 1e-9) return false;
   }
   return true;
 };
