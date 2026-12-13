@@ -1,0 +1,20 @@
+gói	cỡ HSMT kVA	xuất xứ	BĐK/hãng HSMT nêu	dòng chung top8	NCC top8 (cũ→mới)	dòng đúng cỡ ±3% (cũ→mới)	dòng lệch ≥+10% (cũ→mới)	dòng không có thông tin BĐK (cũ→mới)	hạng 1 cũ	hạng 1 mới	kết luận
+IB2300065310#0	2000	all	-	0/8	4→4	6→4	0→4	0→0	longkai-power 16M33G2250/5	fdk-energy YC12VC2700-D31	tệ đi
+IB2300080302#0	1000	g7eu	-	5/8	5→4	6→6	2→2	5→7	fg-wilson 4008TAG2A	fg-wilson 4008TAG2A	bằng
+IB2300260615#0	500	all	-	1/8	7→4	8→8	0→0	0→0	sunkings 6ZTAA13-G4	fdk-energy 2506C-E15TAG2	bằng
+IB2300260615#1	2000	all	-	0/8	4→4	6→4	0→4	0→0	longkai-power 16M33G2250/5	fdk-energy YC12VC2700-D31	tệ đi
+IB2300340114#0	62.5	all	Deep Sea	2/8	7→6	4→3	1→4	0→1	yongcai-elecmama 6BT5.9-G1	fdk-energy 6BT5.9-G2	tệ đi
+IB2400061965#0	30	all	-	0/8	3→4	5→4	0→4	0→0	kaihua-genset 1103A-33G	fdk-energy YC4V45Z-D20	tệ đi
+IB2400156683#0	80	all	Deep SeaDSE6120	2/8	6→5	1→1	2→5	0→0	yongcai-elecmama 6BT5.9-G2	longkai-power 6BT5.9-G1	tệ đi
+IB2400191578#0	50	g7eu	-	3/8	4→6	3→2	3→3	0→4	energy-gruppi 1103A-33TG2	energy-gruppi 1103A-33TG2	bằng
+IB2400257900#0	180	all	-	4/8	3→5	4→3	1→4	0→2	yongcai-elecmama CA6DL1-24D	ade-power QSB7-G5	tệ đi
+IB2400428936#0	80	all	-	1/8	7→3	8→4	0→0	0→0	sanq-power NEF45SM3.S500	fudiankang-hunan 1104A-44TG2	tệ đi
+IB2400497572#0	12	all	-	1/8	8→4	0→0	0→2	0→0	kaihua-genset 403A-15G1	gb-power 403D-15G	tệ đi
+IB2400533611#0	630	all	-	1/8	5→5	1→1	3→6	0→0	fdk-energy 12GTAA27-G31	fdk-energy KT38-GA	tệ đi
+IB2500129189#0	250	all	-	1/8	4→7	8→5	0→3	0→0	fdk-energy 6LTAA8.9-G2	fdk-energy 6LTAA8.9-G2	tệ đi
+IB2500159012#0	500	g7eu	-	2/8	5→5	7→7	0→0	0→4	energy-gruppi 2506C-E15TAG2	energy-gruppi 2506C-E15TAG2	bằng
+IB2500337345#0	250	all	-	0/8	5→2	8→8	0→0	0→0	jet-power 1206D-E70TTAG3	fdk-energy 6LTAA8.9-G2	bằng
+IB2500364714#0	500	all	-	7/8	3→4	3→3	5→4	0→1	yongcai-elecmama KTA19-G3A	ade-power KTAA19-G6	tốt hơn
+IB2600308125#0	350	g7	-	7/8	5→5	2→2	3→3	7→8	lister-petter LP612EG2	lister-petter LP612EG2	bằng
+IB2600511162#0	1500	all	-	0/8	6→4	6→5	0→3	0→0	dingbo KTA50-GS8	fdk-energy YC12VTD2000-D30	tệ đi
+IB2600513216#0	2750	all	-	1/8	4→3	4→5	0→1	0→0	kaihua-genset 12M55G6D3/5	fdk-energy YC16VC3600-D31	tốt hơn
