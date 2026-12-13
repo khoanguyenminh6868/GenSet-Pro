@@ -38,9 +38,10 @@ test("cấu hình không có bộ điều khiển, gói có đồng bộ thươn
   withRun(r, (run, b) => {
     const input = clone(b.result);
     delete input.configs[1].controller; // APM403: cấu hình này còn lại sau khi bỏ bộ điều khiển
-    const one = run(input), c = one.result.configs.find((x) => x.checks.some((y) => y.item === NO_CONTROLLER));
-    assert.ok(c && c.checks.some((y) => y.item === "Đồng bộ thương hiệu"), "cần cấu hình có cả hai check");
-    assert.equal(c.checks[0].item, NO_CONTROLLER);
+    // bo-khong-dat (Khoa 13/12/2026): cấu hình không BĐK là không đạt nên bị bỏ, ghi ở `dropped` với lỗi NO_CONTROLLER.
+    const one = run(input), d = (one.result.dropped || []).find((x) => x.fails.some((f) => f.item === NO_CONTROLLER));
+    assert.ok(d, "cần cấu hình bị bỏ vì không có BĐK");
+    assert.ok(!one.result.configs.some((x) => x.checks.some((y) => y.item === NO_CONTROLLER)));
     assert.deepEqual(run(one.result).result, one.result);
   });
 });
