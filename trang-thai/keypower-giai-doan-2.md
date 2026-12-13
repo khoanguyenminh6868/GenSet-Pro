@@ -1,9 +1,9 @@
 # Keypower OCR giai đoạn 2
 
-- 2026-12-12T23:10Z: **CẦN PHIÊN MỚI (bàn giao, context dài) — lượt 10 đang chạy** (run 49036350839, đầu `bc2d6917`). Bàn giao: `nghiem-thu/keypower-giai-doan-2-ban-giao.md` (lần 2: quy trình mỗi lượt, luật tự chạy, bẫy). #1554 MERGE (`7eb7917c`), main gộp vào nhánh chạy (`0ca0d3d3`). Lượt 9: 46 đọc, 45 nhận, 1 loại (đúng), 3 không PDF; 338 hàng → 0 sai; không dừng.
-- Hai nhãn mẫu tờ mới (`coolantcapacityengine`, `exhaustgastemperature`, p547 / p68) vào `gate.knownLabels` của khung (bỏ qua, không sinh số; nhãn lạ khác vẫn dừng): commit trên #1541, đã gộp vào `ocr/keypower-run`. Kiểm: lượt 4 chạy lại phép nhãn lạ → 0 nhãn còn lại.
-- NỢ: thêm các hàng nước động cơ, nhiệt độ khí xả, tốc độ piston, công suất đề nhiều máy đề vào khung tờ (cuối đợt, một lần; đổi khung → đo lại cả tờ + sinh lại mốc).
-- Đã xong: gộp main + `--rejudge`; soát lại công suất 133 tờ lượt 1–3 (266 ô, 0 sai); lượt 4: 43 đọc / 42 nhận / 1 loại (p1006 oan) / 7 không PDF.
-- PR #1541 ĐÃ MERGE (`63546756`, 20:12Z); main gộp vào `ocr/keypower-run` (`d064a58b`, `[skip ci]`): mã nhánh chạy = main. #1541 gồm: workflow cắt ảnh công suất trên runner + gate giữ ảnh công suất mọi tờ nhận + soát #1533 N1–N4 + nhãn đã biết.
-- Tổng: 9 / ~19 lượt xong, 421 tờ đọc, 392 nhận. Báo cáo `nghiem-thu/keypower-giai-doan-2.md` (+ `.tsv`).
+- 2026-12-13T01:30Z: **lượt 11 đang chạy** (push `ea13470a` lên `ocr/keypower-run`). Phiên mới nhận bàn giao lần 2 (`nghiem-thu/keypower-giai-doan-2-ban-giao.md`).
+- Lượt 10 XONG: run 49036350839-2 (lần 1 lỗi ConnectTimeout lúc 22:48Z, chạy lại 01:12Z, xong 01:25Z). 48 đọc / 45 nhận / 3 loại (6,3 %) / 1 không PDF; 588 ô soát (506 khối ảnh, 96 ô công suất) → **0 ô sai**.
+- Lượt 10 dừng CHỈ vì nhãn lạ `maxexhausttemperature` (p79, p80: tờ in "Max. exhaust temperature"; hàng thật, không sinh số). Đã thêm vào `gate.knownLabels`: PR nháp **#1590** (`b1b1dac2`, từ main), đã gộp vào nhánh chạy (`57b4a5a7`, `[skip ci]`; diff ngoài `ocr-data/` rỗng). Chờ điều phối review / merge #1590.
+- Loại lượt 10: p80 đúng (tờ in KP-C2750P, trang KP-C3363P), p93 OAN (OCR "KP-P80OP"), p991 model không đủ phiếu → mất tờ, không sinh số sai.
+- Tổng: 10 / ~19 lượt, 469 tờ đọc, 437 nhận. Chi tiết `nghiem-thu/keypower-giai-doan-2.tsv`.
+- NỢ (cuối đợt): thêm vào khung các hàng nước động cơ, nhiệt độ khí xả (cả hai cách viết), tốc độ piston, công suất đề nhiều máy đề.
 - Chờ: xoá tay `tmp/keypower-crops-*`, `ocr/keypower-powercrops` (proxy cấm xoá ref).
