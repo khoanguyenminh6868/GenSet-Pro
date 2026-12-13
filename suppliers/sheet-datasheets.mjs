@@ -48,9 +48,11 @@ const NAMING = {
 // names none (voltgent's "6aa8fb1be0be3.pdf", kaihua's "20250830094639252.pdf") leaves the check to the sheet's own text.
 const compact = (x) => String(x).toUpperCase().replace(/\.PDF$/, "").replace(/[^A-Z0-9]/g, "");
 const byFile = (file) => ({ group: file, variant: "", byText: true, fits: (g) => /^\d+\.pdf$|^[0-9a-f]{12,}\.pdf$/i.test(file) || compact(file).startsWith(compact(g)) });
+NAMING["kaihua-genset"] = byFile;
+// PDF đợt 1a: landtop names most sheets with 10 random letters ("3ZTm3PBjcf.pdf"), some with the set ("LTP10P.pdf").
+NAMING["landtop-fuzhou"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(g) || (/^[A-Za-z0-9]{10}\.pdf$/.test(file) && !/^LTP/i.test(file)) }; };
 NAMING["voltgent"] = byFile;
 NAMING["pauway-tianjin"] = byFile;
-NAMING["kaihua-genset"] = byFile;
 // superwatt-swt (PDF đợt 1b): "0a8aa03cf53d-SV770-EN-TWD1645GE.pdf", "…-332kW-60HZ-diesel-generator-SCM415X-6ZTAA13-G3-…":
 // one word of the name (between "-") is the set the sheet prints; a name with no such word ("…-SC250-…" for a sheet
 // printing "SC250X") is not that sheet's.
@@ -90,6 +92,15 @@ function webFit(sets, o) {
     eng.some((x) => !same(x) && hit.some((y) => y.n === x.n && y.line === x.line));
   if (hit.length && other) return `web ghi thêm động cơ khác cùng dòng (${[...new Set(eng.map((x) => x.model))].join(", ")}): chưa nạp`;
   if (eng.length && !eng.some(same)) return `động cơ khác web (${[...new Set(eng.map((x) => x.model))].join(", ")})`;
+  // PDF đợt 1a: the web row names its engine in a cell the catalog does not read as a code (landtop "| LTP14P | … |
+  // 403A-15G1无锡 | LTP164S-10": no engine record): the sheet's engine must be that code (its letters and digits begin the
+  // sheet's, "403A-15G1(China)"), else it is another engine ("403D-15G(China)"); a sheet of each would split the set in two.
+  if (!eng.length) {
+    const ascii = (x) => String(x).toUpperCase().replace(/[^A-Z0-9]/g, "");
+    const others = new Set(w.map((x) => ascii(x.model)).concat([ascii(o.genset)]));
+    const codes = [...new Set(w.flatMap((x) => String(x.line || "").replace(/^\|\s*/, "").split(/\s*\|\s*/)).filter((c) => /\d/.test(c) && /[A-Z]/i.test(c) && ascii(c).length >= 5 && !others.has(ascii(c))))];
+    if (codes.length && !codes.some((c) => ascii(o.engine).startsWith(ascii(c)) || ascii(c).startsWith(ascii(o.engine)))) return `động cơ khác web (chữ dòng web: ${codes.join(", ")})`;
+  }
   const fq = [...new Set(eng.filter((x) => same(x) && x.freq != null).map((x) => x.freq))];
   if (fq.length && o.freq != null && !fq.includes(o.freq)) return `tần số khác web (${fq.join(", ")} Hz)`;
   return null;
