@@ -1,31 +1,49 @@
 # Tổ máy: datasheet bộ điều khiển (PR A) + hiện ngay (PR B) — phiên con to-may-tai-san, 13/12/2026
 
 ## Tóm tắt (30 dòng đầu cố định)
-- PR A #1631 (nháp, nhánh `to-may-bdk`, đầu 2d9ead92): khối "Thông số bộ điều khiển" của chi tiết tổ máy đi từ model
-  `controllersIn` nhận ra trong ô nguồn → doc theo `GenbidSpecStd.ctlDocsOf` (đúng khoá có số, MK2/MK3, rồi đời `GENERATION`).
-  Dòng có ghi BĐK ra được doc: 69 → 1.105 / 1.296 (soát hết 1.296 dòng = 1.357 cặp dòng × model, bảng `to-may-tai-san.tsv`).
-- `GENERATION` chuyển NGUYÊN VĂN từ `suppliers/config-bot.mjs` sang `web/spec-std.js` (config-bot đọc `STD.GENERATION`): một bản
-  cho bot và trang, hành vi bot y cũ (suppliers 3.046 / 3.048 xanh, 0 lỗi).
-- Đời NCC không ghi: 953 cặp (DSE6120 → DSE6120 MKIII 26 trường; DSE7320 → DSE7320 MKII 29; HGM6120 → HGM6120N 18;
-  HGM6110 → HGM6110N 17; AMF25 → InteliLite 4 AMF25 21) — tiêu đề "Datasheet của <đời>" + "không ghi đời … cần hỏi lại NCC".
-  Nhiều đời có số: 0 ca hôm nay (mã đã có: liệt kê gập, không tự chọn).
-- Không nhận ra / chỉ hãng: 191 ô (RUIFEN6120 156, FG100 23, Mebay 6120 12) → chữ nguồn + "chưa có datasheet trong hệ thống".
-- Ô hai bộ: 60 (HGM6110/DSE7320 53, DSE7320 / SmartGen 5, …) → "một trong hai bộ điều khiển, theo nguồn" + hai khối.
-- PR B: xem phần "PR B" bên dưới (đang làm).
+- PR A #1631 (nháp, `to-may-bdk`, đầu 2d9ead92, CI xanh): BĐK của chi tiết tổ máy từ model `controllersIn` của ô nguồn → doc theo
+  `GenbidSpecStd.ctlDocsOf` (đúng khoá có số → MK2/MK3 → đời `GENERATION`). Dòng ra doc: 69 → 1.105 / 1.296 (soát hết, `.tsv`).
+  `GENERATION` chuyển NGUYÊN VĂN từ config-bot sang `web/spec-std.js` (một bản; suppliers 3.046 / 3.048 xanh, 0 lỗi).
+  Đời NCC không ghi: 953 cặp (DSE6120 → MKIII 26 trường, DSE7320 → MKII 29, HGM6120 → HGM6120N 18, HGM6110 → N 17, AMF25 →
+  InteliLite 4 AMF25 21), tiêu đề "Datasheet của <đời>" + "cần hỏi lại NCC". Không nhận ra 191 ô (RUIFEN6120 156, FG100 23,
+  Mebay 12) → chữ nguồn + "chưa có datasheet trong hệ thống". Ô hai bộ 60 → "một trong hai, theo nguồn".
+- PR B #1633 (nháp, `to-may-hien-ngay`, đầu 86c73777, XẾP TRÊN #1631): `api/specstd.js ?sync` + IndexedDB `genbid-specstd`.
+  Đo (fake-shim trễ 300 / 1.000 ms mỗi yêu cầu, máy tính và 390 px như nhau):
+    mở lần đầu   main 1.227 / 4.022 ms → nhánh 638 / 2.037 ms (dấu + doc + bộ phận song song: 4 vòng chờ → 2)
+    sau F5       main 1.247 / 4.012 ms → nhánh 62–79 ms, 0 yêu cầu mạng (kho đủ cho dấu đang đọc)
+    mở lại cùng trang: 9–19 ms cả hai (đã nhớ trong trang từ trước)
+  Phép kiểm giữ nguyên: kho chỉ dùng khi đủ cho ĐÚNG dấu `meta.at`; NCC vừa sửa / khác mã đọc / đang đăng → câu lý do như cũ.
+  Đăng xuất / không còn quyền: `shim.js local.wipe` xoá kho; sync 401 / 403 xoá kho. Tắt: localStorage `genbid:specsync`="0".
+- Egress (chọn phương án 1, không đổi Supabase): lần đầu mỗi máy ~74 MB Supabase → Vercel thô (53 MB cắt, ~3,5 MB gzip tới
+  trình duyệt); sau đó chỉ doc đổi — 30 ngày tới 13/12: 300 lượt đăng ghi 32.590 doc / 356 MB thô (`to-may-tai-san/luot-dang-30-ngay.tsv`;
+  trung vị 0 doc / lượt, p90 181, 2 lượt > 2.000 doc). Trần mỗi máy ≈ 74 + 356 MB / tháng nếu mở tab sau MỌI lượt đăng.
 
 ## Câu cần Khoa quyết (kèm đề xuất)
-1. "DSE7320 / EMCP4.4" (jiuan-power, 1 dòng): EMCP 4.4 (Caterpillar) chưa có trong `CONTROLLERS` nên chỉ hiện DSE7320.
-   Đề xuất: để nguyên (thêm hãng BĐK là việc bộ đọc riêng, cần tờ hãng).
-2. RUIFEN6120 (156 dòng eastern-lion-fuan), FG100 (23 dòng voltgent): không phải model hãng nào trong hệ thống. Đề xuất: giữ câu
-   "chưa nhận ra model bộ điều khiển; chưa có datasheet", không đoán là SmartGen HGM6120.
-3. Sau khi #1584 vào main: `ctlNameApply` có thể gọi `GenbidSpecStd.ctlDocsOf` thay khối chọn doc của nó (cùng thứ tự luật).
-   Đề xuất: làm ở PR soát sau, không gộp vào PR này.
+1. Egress PR B: 3 máy dùng nhiều ≈ tới ~1,3 GB / tháng trên 5 GB (chưa đo được Supabase có nén chặng Supabase → Vercel không:
+   proxy của phiên trả 401, không đọc được thật). Đề xuất: merge, xem trang Usage của Supabase sau 7 ngày; cao thì làm phương án 2
+   (tệp gzip ở Storage, ~15 lần ít hơn) — cần bucket + chính sách, SQL ở cuối báo cáo, Khoa tự áp.
+2. "DSE7320 / EMCP4.4" (1 dòng): EMCP 4.4 chưa có trong `CONTROLLERS` → chỉ hiện DSE7320. Đề xuất: để nguyên.
+3. RUIFEN6120 / FG100: không là model hãng nào trong hệ thống. Đề xuất: giữ câu "chưa nhận ra…", không đoán là SmartGen.
+4. Sau khi #1584 vào main: `ctlNameApply` gọi `GenbidSpecStd.ctlDocsOf` (cùng thứ tự luật). Đề xuất: PR soát sau.
+5. Thứ tự merge: #1631 trước, rồi đổi base #1633 về main. Ảnh: `to-may-tai-san/a-truoc|a-sau|b-sau-f5-*.png`.
 
 ## Chi tiết PR A
-- Mã: `web/to-may.js` `ctlOf` thêm `models` (brand, model, key) và `brands` (hãng không model) — CÙNG kết quả `controllersIn`
-  mà ô lọc dùng. `web/index.html` `gsCtlHtml` / `gsCtlModelHtml`: tải SONG SONG mọi khoá có thể là doc của model
-  (`ctlDocCandidates`: khoá, MKII/MKIII, đời GENERATION có trong danh mục), rồi chọn bằng `ctlDocsOf`. Doc của NCC vừa sửa / khác
-  mã đọc / đang đăng → câu lý do, không số (gsPartCheck). Vẽ số bằng `catStdCtlHtml`.
-- Bảng: `nghiem-thu/to-may-tai-san.tsv` — cột ncc, model tổ máy, chữ nguồn, model nhận ra, doc hiện, đời NCC không ghi,
-  số trường, doc trước (cách cũ), số trường trước.
-- Test: `web/test/to-may-bdk.spec.mjs` (6 ca, máy tính + 390 px), tab-to-may / to-may-tach-dong-co xanh, static xanh.
+- `web/to-may.js` `ctlOf` thêm `models` / `brands` (cùng `controllersIn` ô lọc dùng). `web/index.html` `gsCtlHtml` /
+  `gsCtlModelHtml`: tải song song mọi khoá có thể là doc (`ctlDocCandidates`), chọn bằng `ctlDocsOf`, vẽ `catStdCtlHtml`.
+- Bảng `nghiem-thu/to-may-tai-san.tsv`: ncc, model tổ máy, chữ nguồn, model nhận ra, doc hiện, đời NCC không ghi, số trường,
+  doc trước (cách cũ), số trường trước — 1.357 cặp dòng × model của 1.296 dòng.
+- Test `web/test/to-may-bdk.spec.mjs` (6 ca, máy tính + 390 px).
+
+## Chi tiết PR B — so ba phương án (số đo 13/12/2026 trên `suppliers/cn`)
+| phương án | byte lần đầu / máy | mỗi lượt đăng sau | đổi Supabase | ghi chú |
+|---|---|---|---|---|
+| 1. API theo lô, chỉ doc đổi (CHỌN) | ~74 MB Supabase→Vercel, ~3,5 MB gzip tới máy | chỉ doc đổi (trung vị 0) | không | `?sync` + updated_at |
+| 2. Tệp gzip do workflow sinh | ~3,5 MB từ Storage | phải chia mảnh để chỉ tải phần đổi | bucket + policy | chờ Khoa |
+| 3. Tính trên máy từ dữ liệu NCC | 0 | 0 | không | standardOf nạp config-bot + tờ hãng mọi NCC (~123 s cả bộ ở đây); một model cần dữ liệu NCC khác, không chứng minh y hệt → loại |
+- Doc thô theo phần: tổ máy 55,2 MB (252 doc, lớn nhất 1,5 MB đã cắt), động cơ 10,6, đầu phát 7,4, BĐK 1,0. Cắt: 43,0 / 5,5 / 4,2 / 0,35 MB.
+- Vercel ~4,5 MB / phản hồi: `?sync` ≤ 20 doc tổ máy / 1.000 doc bộ phận và ~3 MB mỗi lượt.
+- Bẫy ghi vào web/CLAUDE.md: mọi lần ghi spec_std phải đặt `updated_at` (không thì trang không tải lại doc đó).
+
+## SQL phương án 2 (CHỈ khi Khoa chọn; chưa áp)
+    insert into storage.buckets (id, name, public) values ('specstd', 'specstd', false) on conflict do nothing;
+    create policy specstd_read on storage.objects for select to authenticated using (bucket_id = 'specstd' and public.is_member());
