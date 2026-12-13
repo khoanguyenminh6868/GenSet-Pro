@@ -94,7 +94,10 @@ export function ctlOfferIndex({ built, sup, sourcesDir }) {
     const rowText = [row.line, ...(row.lines?.rows || [])].filter(Boolean);
     if (rowText.some(sayRow)) return { kind: "row", n: Number(row.n), line: rowText.find(sayRow) };
     const n = Number(row.n), tables = (s.specTables || []).filter((t) => Number(t.n) === n && (!row.line || (t.rows || []).includes(row.line) || (t.header || []).includes(row.line)));
-    const head = tables.flatMap((t) => [t.title, ...(t.header || [])]).find((l) => say(l));
+    // The table's column titles name it, or its title does without naming one set (a power or a machine code: stone-power [107]
+    // "3 Phase 360KW / 450KVA … Generator Set With DSE6020 Control System" is the page's one product over a table of the range).
+    const oneSet = (t) => /\d\s*(?:k\s*w|kva)\b/i.test(t) || foreignCode(id, t, new Set());
+    const head = tables.flatMap((t) => [...(t.header || []), ...(oneSet(t.title || "") ? [] : [t.title])]).find((l) => say(l));
     if (head) return { kind: "range", n, line: head };
     const mach = machinesOf(id, n), mine = new Set([...mach].flatMap((x) => x.split("|")).filter(Boolean));
     const own = new Set([row.engineKey, keyOf(row.genset || "")].filter(Boolean));
