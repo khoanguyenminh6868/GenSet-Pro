@@ -1,0 +1,146 @@
+BATTERY ENERGY
+STORAGE SYSTEMS
+QT 45/90
+        QT 45/90                                                  Diesel generating sets worldwide          QT 45/90        Diesel generating sets worldwide
+
+TECHNICAL DATA                                                                                      INVERTERS                      Victron Quattro
+                                                                                                                             48/15,000/200-100/100
+Nominal Rated Power @ 25 °C                        36 / 45 kW/kVA                                    Type
+Nominal Energy Storage Capacity                        86.4 kW/h                                     Quantity                           (230 V)
+Rated Voltage (50Hz)                                                                                 Recharge Current                     3 Un
+Maximum Passthrough Current                          230 / 400 Vac                                   Total Nominal Power                 600 A
+Maximum Output Current (Boost mode)                       100 A                                      Continuous Power                   45 kVA
+Operating Temperature - discharging                       125 A                                      Overload                           36 kW
+Operating Temperature - charging                                                                     200% of Nominal Power
+Protection                                            -20 + 60 ºC                                    150% of Nominal Power          0.5 Seconds
+                                                      0 to +55 ºC                                    130% of Nominal Power          5.0 Seconds
+Plug Inlets*                         Over Load, Over Temperature, Short                                                              30 Minutes
+Socket Outlets *                       Circuit, Adjustable Earth Leakage,                           CONTROL PANEL
+                                          RCBO on single phase outlets                                                           7" touch screen AJP
+                                      2 x 125 A Three Phase 5-Pin (IP67)                            Model                           customised HMI
+                                     1 x 125 A Three Phase 5-Pin, 3 x 32 A
+                                             Single Phase 3-Pin (IP67)                              Remote Generator Start  GX Touch 70. CERBO GX.
+                                                                                                                                 AJP control module.
+                                     Each socket with circuit breaker                               Remote Communication        2 wire remote start or
+                                                   protection                                                                        Ethernet RJ45
+
+Automatic Generator Start / Stop     State-of-charge, Timer, Over-Load,                                                     (communication with genset
+                                                Over-Temperature                                                            controller - DSE or Comap)
+
+Remote Monitoring                    VRM via LAN, WiFi, GSM                                                                           Victron VRM
+
+*Alternative socket options or power locks available on request.
+
+BATTERIES
+
+Type                                 Polarium SLB48-100-135-5 -
+                                               Generation 5
+Quantity                                            18 Un
+Voltage                                           48 VDC
+Chemistry
+                                        Lithium Iron Phosphate
+DoD % (depth of discharge)                          (LFP)
+Energy Density                                        80
+Lifetime (80% DoD)
+Battery Management System                        125 Wh/kg
+                                               6000 Cycles
+
+                                                  Included
+        QT 45/90                            Diesel generating sets worldwide          QT 45/90                  Diesel generating sets worldwide
+
+OPERATION                                               1.92 h                OPERATION - SOLAR CHARGERS        Victron Inverter RS Smart
+                                                        2.90 h                                                         Solar 48/6000
+ Discharding Autonomy                                   5.81 h                Type                                            18 A
+ Discharge Autonomy @100% Nominal Power                 2.25 h                Max Input Current                              450 V
+ Discharge Autonomy @ 66% Nominal Power                                       Max PV Voltage                                 4 kW
+ Discharge Autonomy @ 33% Nominal Power                60 kVA                 Max PV Power @ 48V                              MC4
+ Recharge @ 100% Current                                160 A                 PV Connectors
+ Performance                                                                  Auxiliary Supply Outlet 230V@20A   32A Single Phase 3-Pin
+ Recommended Generator Size                  2251mm x 1500mm x                                                               (IP67)
+ Max Outlet Hybrid System                             1888mm                  SCOPE OF SUPPLY
+                                                       2505kg
+OPERATION - MECHANICAL                                                        • Heavy duty canopy is high quality, manufactured from galvanised sheet steel suitably
+                                                Air conditioner for               treated with polyester powder coated paint for additional durability. Includes fork pockets
+Dimensions L x W x H                       temperature and humidity               and two point lift.
+Weight
+Cooling                                                control                • Emergency stop on canopy and control panel.
+                                         Temperature range: -40°C to
+Two Point Lift                                                                • Automatic precharge for battery protection.
+Ingress Rating                                         +55 °C
+Fork Pockets                             R513a – low global warming           • Earthing point (earth spike not
+Dual Point Lift                           potential (GWP) refrigerant             included).
+
+                                             3 kW cooling capacity            • Generator RJ45 / Remote start
+                                           1.25 kW heating capacity               connectors.
+
+                                                         Yes
+                                                         IP66
+                                                      Included
+                                                      Included
+        QT 45/90                                                                                                                                           QT 45/90
+
+                                                                                                                         Diesel generating sets worldwide            Diesel generating sets worldwide
+
+BATTERY ENERGY STORAGE SYSTEMS                                                                                                                             QT Range Overview
+
+• Next-generation QT (Quietude) Battery Energy Storage System                                                                                              • QT 45/90 – 45 kVA inverter | 90 kVAh storage
+    (BESS) Delivers reliable, ultra-quiet, emissions-free power                                                                                            • QT 30/60 – 30 kVA inverter | 60 kVAh storage
+                                                                                                                                                           • QT 30/45 – 30 kVA inverter | 45 kVAh storage
+• Ideal for sites requiring consistent UPS or variable power                                                                                               • QT 15/30 – 15 kVA inverter | 30 kVAh storage
+    demand
+                                                                                                                                                           Key Benefits
+• High-performance, flexible energy storage solution
+• Supports charging from renewables, grid or generator                                                                                                     • Significant noise and CO2 emissions reduction
+• Enables efficient and sustainable power integration                                                                                                      • Reduced generator run time and fuel consumption - lower
+• Available with single-phase and three-phase charging for wide
+                                                                                                                                                               operating costs
+    application compatibility                                                                                                                              • Enhanced generator performance through optimal load
+• Intelligent generator integration activates only when battery
+                                                                                                                                                               management
+    recharge is required                                                                                                                                   • Additional power capacity to support peak demand
+• Reduced generator run hours lower wear and maintenance                                                                                                   • Immediate power support for motor starting, reducing the
+
+    requirements                                                                                                                                               need for oversized generators
+• Operates generator closer to peak fuel efficiency
+• Delivers lower fuel consumption, reduced emissions and cost
+
+    savings
+• Advanced remote monitoring built into every QT unit
+• User-friendly web interface with real-time performance data
+• Enables report generation, alerts and simplified site
+
+    management
+HEADQUARTERS
+
+AJ Power Limited
+1 Charlestown Drive
+Craigavon
+BT63 5GA
+Northern Ireland
+United Kingdom
+Telephone +44 (0) 28 3836 1000
+Fax +44 (0) 28 3836 1010
+
+www.ajpower.net
+
+facebook.com/ajpowerltd
+twitter.com/ajpower
+linkedin.com/company/ajpower
+
+                                                                   AWARDS FOR  EN
+
+                                ’S
+                                                             TERPRISE
+                                INT
+                                THE KING
+                                                                DE
+                                ERNATIONAL 2024 TRA
+
+Every effort has been made to ensure that the information in this
+publication is as accurate and current as possible. However,
+inaccuracies, errors or omissions may occur and details of the
+specifications may be changed at any time without notice.
+
+Publication No.
+© AJ Power Limited QT459FEB2026
+
