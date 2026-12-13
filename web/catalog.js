@@ -2827,7 +2827,7 @@
         // one, "| Model | 1 5 GF | Model | F3L912D |"): which code is which part is not known from a row (chat-luong-3 LROW).
         if (cells.some((c) => /^(型号|model|机组型号|type)$/i.test(c))) { note(t, ti, ri, "dòng là cặp nhãn | giá trị", line); return; }
         const rowText = raw.join(" ");
-        const freq = tailHz || freqIn(rowText) || tFreq;
+        const freq = tailHz || freqIn(rowText) || (captionBoth(s, t0, line) ? freqIn(headerText + " " + title) : tFreq);
         let gi = -1, ei = -1, ai = -1;
         if (engineTable) ei = codes[0];
         else {
@@ -3089,8 +3089,105 @@
     ["mecca-power", 188, "| MC41M | 41 | 33 | 37.5 | 30 | 4BTA3.9-GM47 | 47 | 12.0 | 4L | 3.9 | 1750*750*1130 | 850", "| CUMMINS Marine Series 50HZ 400/230 V 41-1100KVA"],
     ["mecca-power", 190, "| CCFJ-20 | 28 | 22 | 25 | 20 | 4BTA3.9-GM47 | 12 | 4L | 3.9 | E | 1670*850*1270 | 800", "| DCEC Cummins Marine Diesel Generator Set 50HZ 430/230V 20-132KW"],
     ["mecca-power", 190, "| CCFJ-150 | 206 | 165 | 188 | 150 | NT855-D(M) | 47 | 6L | 14 | E | 2760*1000*1790 | 2700", "| CCEC Cummins Marine Diesel Generator Set 50HZ 400/230V 150-1500KW"],
+    // web-dot-5 PR 1 (điều phối 13/12/2026, Khoa duyệt đợt 5): walter-yangzhou "| 50HZ" / "| 60 HZ" và ettes-power "| … (50Hz, 1500rpm)"
+    // là dòng một ô ngay trên tiêu đề bảng (giữa chỉ có dòng bảng). Bỏ, không đưa vào: ettes n158 "MTU Gensets List (60Hz, 1800rpm)" mà câu
+    // dưới bảng ghi "based on standard ratings of 50Hz/400V", n171 bảng EC-30B6 "(50Hz, 1500rpm)" mà câu dưới ghi "based on 60Hz, 1800rpm"
+    // (trang tự mâu thuẫn: tần số để trống); ettes n196 dòng Hz có nhiều ô (không phải chú thích của bảng).
+    ["walter-yangzhou", 101, "| WET-C2090 | 2090 | 2000 | Cummins | KTA50-G16B | 6200*2300*2550", "| 50HZ"],
+    ["walter-yangzhou", 101, "| WET-YC2063 | 2063 | 1875 | Yuchai | YC16VTD2510-D32 | 5300*2400*2600", "| 60 HZ"],
+    ["walter-yangzhou", 102, "| WET-C1100 | 1100 | 1000 | Cummins | KTA38-G5 | 4400*1800*2400", "| 50HZ"],
+    ["walter-yangzhou", 102, "| WET-CU1038 | 1038 | 938 | Cummins | KTA38-G2B | 4450*1700*2360", "| 60 HZ"],
+    ["walter-yangzhou", 103, "| WET-C500 | 500 | 450 | Cummins | KTA19-G3 | 3400*1400*1900", "| 50HZ"],
+    ["walter-yangzhou", 103, "| WET-CU525 | 525 | 500 | Cummins | QSZ13-G3 | 3100*1250*1850", "| 60 HZ"],
+    ["walter-yangzhou", 104, "| WET-C215 | 215 | 200 | Cummins | 6CTAA8.3-G2 | 2600*900*1560", "| 50HZ"],
+    ["walter-yangzhou", 104, "| WET-CU209 | 209 | 190 | Cummins | 6CTA8.3-G2 | 2500*900*1560", "| 60 HZ"],
+    ["walter-yangzhou", 105, "| WET-C30 | 30 | 27 | Cummins | 4B3.9-G2 | 1800*850*1300", "| 50HZ"],
+    ["walter-yangzhou", 105, "| WET-CU28 | 28 | 25 | Cummins | 4B3.9-G11 | 1900*800*1400", "| 60 HZ"],
+    ["walter-yangzhou", 106, "| WET-24 | 30 | 24 | 27 | 22 | 4B3.9-G2 | 1800*850*1300", "| 50HZ"],
+    ["walter-yangzhou", 106, "| WET-22 | 28 | 22 | 25 | 20 | 4B3.9-G11 | 1900*800*1400", "| 60HZ"],
+    ["walter-yangzhou", 107, "| WET-8 | 10 | 8 | 9 | 7 | 403A-11 G1 | 1350*500*1090", "| 50HZ"],
+    ["walter-yangzhou", 107, "| WET-10 | 13 | 10 | 11 | 9 | 403D-11G | 1350*500*1090", "| 60HZ"],
+    ["walter-yangzhou", 108, "| WET-23 | 28.75 | 23 | 25 | 20 | WP2.3D25E200 | 1500*750*1050", "| 50HZ"],
+    ["walter-yangzhou", 109, "| WET-23 | 28.75 | 23 | 25 | 20 | YC4V35-D20 | 1700*650*1000", "| 50HZ"],
+    ["walter-yangzhou", 109, "| WET-22 | 27.5 | 22 | 25 | 20 | YC4V35-D21 | 1400*650*1000", "| 60HZ"],
+    ["walter-yangzhou", 110, "| WET-16 | 20 | 16 | 18.75 | 15 | 4Z2.3-G11 |", "| 50Hz"],
+    ["walter-yangzhou", 110, "| WET-22 | 27.5 | 22 | 25 | 20 | 4Z2.3-G21 | 1800*820*1247", "| 60Hz"],
+    ["walter-yangzhou", 111, "| WET-70 | 87.5 | 70 | 85 | 68 | TAD530GE | 2200*800*1500", "| 50HZ"],
+    ["walter-yangzhou", 112, "| WET-550 | 687.5 | 550 | 625 | 500 | S6R2-PTA-C | 3600*1600*2300", "| 50HZ"],
+    ["walter-yangzhou", 113, "| WET-6 | 8 | 6 | 7 | 5 | SP103NA | 1500*750*1030", "| 50HZ"],
+    ["walter-yangzhou", 113, "| WET-8 | 10 | 8 | 9 | 7 | SP103NE | 1500*750*1050", "| 60HZ"],
+    ["walter-yangzhou", 114, "| CCFJ40YW | 40 | 50 | 50/400 | 4BTA3.9-GM47 | 47/1500 | 4 | 102*102 | 3.9 | 10.02 | 1810*730*1280 | 1000", "| 50HZ"],
+    ["walter-yangzhou", 115, "| CCFJ24JW | 24 | 30 | 50/400 | D226B-3CD | 30/1500 | 3 | 105*120 | 3.117 | 5.52 | 1580*1200*1180 | 1130", "| 50HZ"],
+    ["walter-yangzhou", 115, "| CCFJ24JW | 24 | 30 | 60/440 | D226B-3CD1 | 40/1800 | 3 | 105*120 | 3.117 | 5.52 | 1580*1200*1180 | 1130", "| 60HZ"],
+    ["walter-yangzhou", 115, "| CCFJ350JW | 350 | 437.5 | 50/400 | 6M26CD447E200 | 406/1500 | 6 | 150*150 | 15.9 | 69 | 3500*1500*1800 | 4000", "| 50HZ"],
+    ["walter-yangzhou", 116, "| CCFJ50JW | 50 | 62.5 | 60/480 | 4BTA3.9-GM65 | 65/1800 | 4 | 102*102 | 3.9 | 12.53 | 1740*850*1270 | 850", "| 60HZ"],
+    ["walter-yangzhou", 116, "| CCFJ30JW | 30 | 37.5 | 50/400 | 4BTA3.9-GM47 | 47/1500 | 4 | 102*102 | 3.9 | 6.39 | 1650*850*1270 | 760", "| 50HZ"],
+    ["walter-yangzhou", 116, "| CCFJ40JW | 40 | 50 | 50/400 | B3.9CMII64G | 47/1500 | 4 | 102*102 | 3.9 | 8.8 | 1750*850*1350 | 950", "| 50HZ"],
+    ["walter-yangzhou", 116, "| CCFJ150JW | 150 | 187.5 | 50/400 | NT855-DM | 180/1500 | 6 | 140*152 | 14 | 28.65 | 300*1050*1650 | 2600", "| 50HZ"],
+    ["walter-yangzhou", 2002, "| WET-220 | 275 | 220 | 250 | 200 | YC6MK350L-D20 | 2900*1100*1600", "| 50HZ"],
+    ["walter-yangzhou", 2003, "| WET-200 | 250 | 200 | 237.5 | 190 | WP10D238E200 | 2850*1040*1580", "| 50HZ"],
+    ["ettes-power", 101, "| EM-66B5 | 66 | 93 | E0834LE322 | 80 | 4.L | 4.6 | 36.5% | 45.0% | 81.5% |", "| MAN Biogas Engine Generator & CHP (50Hz, 1500rpm)"],
+    ["ettes-power", 101, "| EM-66B6 | 66 | 93 | E0834LE322 | 80 | 4.L | 4.6 | 36.5% | 45.0% | 81.5% |", "| MAN Biogas Cogeneration & CHP (60Hz, 1800rpm)"],
+    ["ettes-power", 102, "| EJ-300N5 | 300 | 375 | JC15DT | 350 | 6.L | 15 | 37.2 % | 46.5 % | 83.1 % |", "| CNPC Series Natural Gas Engine Generators & CHPs (50Hz, 1000rpm)"],
+    ["ettes-power", 102, "| EJ-300N6 | 300 | 375 | JC15DT | 350 | 6.L | 15 | 37.2 % | 46.5 % | 83.1 % |", "| CNPC Series Natural Gas Engine Generations & CHPs (60Hz, 1200rpm)"],
+    ["ettes-power", 103, "| ※TCG-400N5 | 400 | 404 | TCG3016V08 CG132-8 | 436 | 8.V | 17.5 | 43.1% | 43.6% | 86.7% |", "| MWM Natural Gas Generations & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 103, "| TCG-400N6 | 400 | 427 | TCG3016V8 CG132-8 | 436 | 8.V | 17.5 | 42.1% | 45.0% | 87.1% |", "| MWM Natural Gas Generating Sets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 104, "| ☆EM-35N5 | 35 | / | E0834E312 | 37 | 4.L | 4.6 | 32.0% | / | / |", "| MAN Natural Gas Generators & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 104, "| EM-50N6 | 50 | 79 | E0834E302 | 62 | 4.L | 4.6 | 34.0% | 49.0% | 83.0% |", "| MAN Natural Gas Generating Sets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 105, "| EC-30N5 | 30 | 45 | 4BT3.9-G | 45 | 4.L | 3.9 | 32.5 % | 48.7 % | 81.2 % |", "| Cummins Natural Gas Generators & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 105, "| EC-30N6 | 30 | 45 | 4BT3.9-G | 45 | 4.L | 3.9 | 32.5 % | 48.7 % | 81.2 % |", "| Cummins Natural Gas Generators & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 143, "| ET-300 | 220 | 275 | 240 | 300 | 6R1600G10F | 274 | 6.L | TBA | 3120*1180*1800 | 2950 |", "| Models List of MTU Gensets ( 50Hz, 1500rpm)"],
+    ["ettes-power", 143, "| ET-880 | 640 | 800 | 704 | 880 | 12V2000G45 | 780 | 12.V | TBA | 3971*1848*2150 | 5080 |", "| Models List of MTU Gensets (60Hz, 1800rpm)"],
+    ["ettes-power", 144, "| EC-22 | 18 | 20 | 20 | 22 | 4B3.9-G11 | 22/30 | 4.L | 3.9 | 1820*760*1280 | 850 |", "| Models List of Cummins Diesel Gensets (50Hz, 1500rpm)"],
+    ["ettes-power", 144, "| EC-30 | 22 | 28 | 24 | 30 | 4B3.9-G | 30/40 | 4.L | 3.9 | 1820*760*1280 | 876 |", "| Cummins Gensets List (60Hz, 1800rpm)"],
+    ["ettes-power", 145, "| EC-40M5 | 40 | 50 | 4BTA3.9-GM47 | 47/63 | 4.L | 3.9 | 1670x850x1270 | 800 |", "| Models List of Cummins Marine Gensets (50Hz, 1500rpm)"],
+    ["ettes-power", 145, "| EC-40M6 | 40 | 50 | 4BTA3.9-GM65 | 65/87 | 4.L | 3.9 | 1670x850x1270 | 700 |", "| Models List of Cummins Marine Gensets (60Hz, 1800rpm)"],
+    ["ettes-power", 146, "| EP-10 | 7 | 9 | 8 | 10 | 403A-11G1★ | TBA | 3.L | TBA | 1150*500*1100 | 280 |", "| Perinks Gensets List (50Hz, 1500rpm)"],
+    ["ettes-power", 146, "| EP-12 | 9 | 11 | 10 | 12 | 403D-11G ★ | TBA | 3.L | TBA | 1300*690*1320 | 280 |", "| Perinks Gensets List (60Hz, 1800rpm)"],
+    ["ettes-power", 147, "| EC-28 | 20 | 25 | 22 | 28 | 4B3.9-G | 27/36 | 4.L | 3.9 | 1820*760*1280 | 876 |", "| Models List of Cummins Diesel Gensets (50Hz, 1500rpm)"],
+    ["ettes-power", 147, "| EC-30 | 22 | 28 | 24 | 30 | 4B3.9-G | 30/40 | 4.L | 3.9 | 1820*760*1280 | 876 |", "| Cummins Gensets List (60Hz, 1800rpm)"],
+    ["ettes-power", 148, "| EH-130M5 | 130 | 163 | TBD234V6 | 186/249 | 6.V | 10.8 | 2300x1122x1800 | 3000 |", "| Deutz Gensets List (50Hz, 1500rpm)"],
+    ["ettes-power", 148, "| EH-180M6 | 180 | 225 | TBD234V6 | 222/297 | 6.V | 10.8 | 2300x1122x1800 | 3000 |", "| Deutz Gensets List (60Hz, 1800rpm)"],
+    ["ettes-power", 159, "| ES-750 | 546 | 682 | 600 | 750 | S6R2-PTA-C | 635 | 6.L | TBA | 3560*1420*2050 | 5150 |", "| Models List of Mitsubishi Gensets (50Hz, 1500rpm)"],
+    ["ettes-power", 159, "| ES-600 | 435 | 544 | 480 | 600 | S6A3-PTA-S | TBA | 6.L | TBA | 3560*1420*2050 | 4885 |", "| Models List of Mitsubishi Gensets (60Hz, 1800rpm)"],
+    ["ettes-power", 160, "| EC-40M5 | 40 | 50 | 4BTA3.9-GM47 | 47/63 | 4.L | 3.9 | 1670x850x1270 | 800 |", "| Models List of Cummins Marine Gensets (50Hz, 1500rpm)"],
+    ["ettes-power", 160, "| EC-40M6 | 40 | 50 | 4BTA3.9-GM65 | 65/87 | 4.L | 3.9 | 1670x850x1270 | 700 |", "| Models List of Cummins Marine Gensets (60Hz, 1800rpm)"],
+    ["ettes-power", 164, "| EP-12 | 9 | 11 | 10 | 12 | 403D-11G ★ | TBA | 3.L | TBA | 1300*690*1320 | 280 |", "| Models List of Perinks Gensets (60Hz, 1800rpm)"],
+    ["ettes-power", 171, "| EC-30B5 | 30 | 45 | 4BTA3.9-G | 37 | 4.L | 3.9 | 32.5 % | 48.4 % | 80.9 % |", "| Cummins Biogas Generation & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 172, "| EJ-500B5 | 500 | 649 | G12V190ZLT | 550 | 12.V | 71 | 36.2 % | 47.0 % | 83.2 % |", "| CNPC Series Biogas Generating Sets & CHPs (50Hz, 1000rpm)"],
+    ["ettes-power", 172, "| EJ-500B6 | 500 | 649 | G12V190ZLT | 550 | 12.V | 71 | 36.2 % | 47.0 % | 83.2 % |", "| CNPC Series Biogas Gensets & CHPs (60Hz, 1200rpm)"],
+    ["ettes-power", 173, "| ※TCG -400B5 | 400 | 394 | TCG3016V 8CG132-8 | 436 | 8.V | 17.5 | 42.8% | 42.2% | 85.0% |", "| MWM Series Biogas Power Cogenerations (50Hz, 1500rpm)"],
+    ["ettes-power", 173, "| ※ TCG-400B6 | 400 | 414 | TCG3016V8 CG132-8 | 436 | 8.V | 17.5 | 42.8% | 42.2% | 85.0% |", "| MWM Series Biogas Gensets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 176, "| EC-30N5 | 30 | 45 | 4BTA3.9-G | 45 | 4.L | 3.9 | 32.5% | 48.7% | 81.2% | TBA", "| Models List of Cummins Natural Gas Gensets & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 176, "| EC-30N6 | 30 | 45 | 4BTA3.9-G | 45 | 4.L | 3.9 | 32.5% | 48.7% | 81.2% |", "| Models List of Cummins Natural Gas Gensets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 176, "| EJ-300N5 | 300 | 375 | JC15DT | 350 | 6.L | 15 | 37.2% | 46.5% | 83.1% |", "| Models List of CNPC Natural Gas Gensets & CHPs (50Hz, 1000rpm)"],
+    ["ettes-power", 176, "| EJ-300N6 | 300 | 375 | JC15DT | 350 | 6.L | 15 | 37.2% | 46.5% | 83.1% |", "| Models List of CNPC Natural Gas Gensets & CHPs (60Hz, 1200rpm)"],
+    ["ettes-power", 176, "| ☆EM-35N5 | 35 | / | E0834E312 | 37 | 4.L | 4.6 | 32.0% | / | / | TBA |", "| MAN Natural Gas Gensets & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 176, "| EM-50N6 | 50 | 79 | E0834E302 | 62 | 4.L | 4.6 | 34.0% | 49.0% | 83.0% | TBA", "| MAN Natural Gas Gensets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 176, "| ※EW-400N5 | 400 | 404 | TCG3016V08/ CG132-8 | 436 | 8.V | 17.5 | 43.1% | 43.6% | 86.7% | TBA", "| MWM Natural Gas Gensets & CHP (50Hz, 1500rpm)"],
+    ["ettes-power", 176, "| ※EW-400N6 | 400 | 427 | TCG3016V08/ CG132-V8 | 436 | 8.V | 17.5 | 42.1% | 45.0% | 87.1% | TBA", "| MWM Natural Gas Gensets & CHP (60Hz, 1800rpm)"],
+    ["ettes-power", 178, "| EC-24B5 | 24 | 35 | 4BTA3.9-G | 37 | 4.L | 3.9 | 32.4% | 48.3% | 80.7% |", "| Model List of Cummins Biogas Gensets & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 178, "| EC-24B6 | 24 | 35 | 4BTA3.9-G | 37 | 4.L | 3.9 | 32.4% | 48.3% | 80.7% |", "| Model List of Cummins Biogas Gensets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 178, "| EM-66B5 | 66 | 93 | E0834LE302 | 68 | 4.L | 4.6 | 36.5% | 45.0% | 81.5% |", "| Models List of MAN Biogas Gensets & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 178, "| EM-66B6 | 66 | 93 | E0834LE302 | 68 | 4.L | 4.6 | 36.5% | 45.0% | 81.5% |", "| Models List of MAN Biogas Gensets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 178, "| ※ EW-400B5 | 400 | 394 | TCG3016V8/CG132-8 | 436 | 8.V | 17.5 | 42.8% | 42.2% | 85.0% |", "| Models List of MWM Biogas Gensets & CHP (50Hz, 1500rpm)"],
+    ["ettes-power", 178, "| ※ EW-400B6 | 400 | 414 | TCG3016V8/CG132-8 | 436 | 8.V | 17.5 | 42.8% | 42.2% | 85.0% |", "| Models List of MWM Biogas Gensets & CHP (60Hz, 1800rpm)"],
+    ["ettes-power", 186, "| EM-420M5 | 420 | 525 | 5L 16/24 | 450/603 | 5.L | 24.0 | 4151x1390x2354 | 9500 |", "| Models List of MAN HFO/Diesel Marine Gensets (50Hz, 1000rpm)"],
+    ["ettes-power", 186, "| EM-470M5 | 470 | 588 | 5L 16/24 | 500/670 | 5.L | 24.0 | 4151x1390x2354 | 9500 |", "| Models List of MAN HFO/Dieses Marine Gensets (60Hz, 1200 rpm & 900rpm)"],
   ];
   const captionOf = (s, t) => { const r0 = String(t.rows?.[0] ?? "").trim(); const x = TABLE_CAPTIONS.find((e) => e[0] === s.id && e[1] === +t.n && e[2] === r0); return x ? x[3] : ""; };
+  // A row written word for word in a table captioned 50 Hz AND in a table captioned 60 Hz of the same page (walter-yangzhou n102 / n106 /
+  // n107 "| WET-P1375 | 1375 | 1250 | Perkins | 4012-46TWG2A | …", ettes-power n143 / n186; web-dot-5 PR 1): the page says both, so the
+  // caption gives that row no frequency (it stays as the header / title say, here none) instead of two records at 50 and 60 Hz.
+  // Only the suppliers listed (CAPTION_BOTH_IDS): mecca-power n151 writes "Dual Frequency Engine" over both tables, its rows stay as before.
+  const CAPTION_BOTH_IDS = ["walter-yangzhou", "ettes-power"];
+  const captionBoth = (s, t, line) => {
+    if (!CAPTION_BOTH_IDS.includes(s.id)) return false;
+    const hz = (c) => (/\b50\s*hz\b/i.test(c) ? 50 : /\b60\s*hz\b/i.test(c) ? 60 : null);
+    const mine = hz(captionOf(s, t)), row = String(line ?? "").trim();
+    if (mine == null) return false;
+    return (s.specTables || []).some((u) => u !== t && +u.n === +t.n && (u.rows || []).some((r) => String(r).trim() === row) && hz(captionOf(s, u)) === 110 - mine);
+  };
   // mecca-power records still without a frequency (mecca-freq-532, Khoa 25/11/2026: "tìm cùng mã trong hệ thống / internet, có thì lấy tần số, không
   // có thì để trống"). An explicit list "n|genset|[prime kVA, kW, standby kVA, kW]|Hz": the SAME code with the SAME power appears in other mecca
   // records whose frequency is stated (catalog page named "(50Hz)" / "(60Hz)", or a TABLE_CAPTIONS line) and all of them give ONE frequency. Evidence
@@ -3481,6 +3578,95 @@
     }
     return specs;
   }
+  // PDF đợt 1, voltgent: the "DIESEL GENERATOR SET / OPEN + SILENT" sheets (file names are hashes; the set is the sheet's
+  // first line, "VC138-5-S3", and every page's foot "| www.voltgent.com | VC138-5-S3 | · 01" must name the same set). Two
+  // columns of the PDF run together ("| Prime Power (kVA) | 125 | utility interruption. …", "| L/h | Exhaust gas flow | 3.89" +
+  // "kg/min": the unit of the line above, then the next label): only the label's own next cell is read, a unit on the next
+  // line joins it. Sizes "| Open set | 2150 × 1050 × 1515 mm | 1323 kg | 260 L" / "| Silent set | …" (the open build in specs,
+  // the silent one in encSpecs), the current of the standard voltage's row ("| 400/230V | 199.2 A | 180.4": Standby, Prime),
+  // the controller line under "| CONTROL | MODULE" ("Deep Sea DSE6120"). The sheets name no alternator model: none is given.
+  SHEET_FORMATS.push({ supplierId: "voltgent", format: "voltgent", parts: true, title: /^Datasheet: V[A-Z]*\d\S*$/ });
+  SHEET_PICK.voltgent = (lines) => {
+    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    // The set: the name every page's foot prints; the sheet's first line ("VC138-5-S3") must be it when present. That line is
+    // not kept (a quote must be ≥ 8 characters, verify.mjs): the kept rows start at "DIESEL GENERATOR SET / OPEN + SILENT".
+    const hi = L.findIndex((l) => /^DIESEL GENERATOR SET \//.test(l));
+    if (hi < 0 || hi > 1) return null;
+    // "| www.voltgent.com | VC55-5 | · 01", "… | VC55-5 · 02", "… | VP180-6 ·02", "… | VC55-5 ·": the set, the page number dropped.
+    const foot = L.filter((l) => /^\| www\.voltgent\.com \| /.test(l)).map((l) => cellsOf(l)[1].replace(/\s*·\s*\d*$/, ""));
+    if (foot.length < 3 || foot.some((x) => x !== foot[0]) || !/^[A-Z]{1,4}\d[A-Z0-9.\-]*$/.test(foot[0])) return null;
+    if (hi === 1 && L[0] !== foot[0]) return null;
+    // the record's line: the first foot, unique per set ("DIESEL GENERATOR SET / …" is every sheet's: mergeRepeats would fold them)
+    o.genset = foot[0]; o.setLine = L.find((l) => /^\| www\.voltgent\.com \| /.test(l));
+    keep(hi);
+    L.forEach((l, i) => { if (/^\| www\.voltgent\.com \| /.test(l)) keep(i); });
+    const S = [[/^\| GENERAL \| CHARACTERISTICS$/, "genset"], [/^ENGINE DATA$/, "engine"], [/^\| ALTERNATOR \| DATA$/, "alternator"], [/^\| CONTROL \| MODULE$/, null]];
+    const D = [
+      ["genset", "pf", /^Power Factor \(Cos Phi\)$/], ["genset", "phase", /^Phase$/], ["genset", "voltage", /^Standard Voltage \(V\)$/],
+      ["genset", "speed", /^Rated Speed \(rpm\)$/],
+      ["engine", "bore", /^Bore × stroke$/], ["engine", "disp", /^Displacement$/], ["engine", "engType", /^Engine type$/],
+      ["engine", "cooling", /^Cooling system$/], ["engine", "gov", /^Governor type$/], ["engine", "compr", /^Compression ratio$/],
+      ["engine", "asp", /^Aspiration type$/], ["engine", "cyl", /^Cylinders and arrangement$/],
+      ["engine", "exhTemp", /^Maximum exhaust$/, null, /^temperature$/], ["engine", "exhFlow", /^Exhaust gas flow$/, /^(kg\/min|m³\/min|m3\/min)$/],
+      ["engine", "backPress", /^Maximum allowed back$/, null, /^pressure$/], ["engine", "starterKw", /^Starting power$/],
+      // A unit the PDF put on the next line ("| Intake air flow | 254" + "| L/s | Recommended battery | …"; "| Total coolant
+      // capacity | 9" + "| L | (engine only)"; "| Engine oil capacity | 7" + "L"). "4.8" + "(engine ） L": no unit read.
+      ["engine", "intakeAir", /^Intake air flow$/, /^(m³\/min|m3\/min|L\/s)$/], ["engine", "coolAir", /^Cooling air flow$/, /^(m³\/min|m3\/min|L\/s)$/],
+      ["engine", "battery", /^Recommended battery$/], ["engine", "elecv", /^Auxiliary voltage$/],
+      ["engine", "oil", /^Engine oil capacity$/, /^L$/], ["engine", "coolant", /^Total coolant capacity$/, /^L$/],
+      ["engine", "fuel", /^100% load PRP$/, /^L\/h$/], ["engine", "fuel75", /^75% load PRP$/, /^L\/h$/], ["engine", "fuel50", /^50% load PRP$/, /^L\/h$/],
+      ["alternator", "altPhase", /^Number of phases$/], ["alternator", "poles", /^Poles$/], ["alternator", "insul", /^Insulation$/],
+      ["alternator", "ip", /^Enclosure \(according to IEC 34-5\)$/], ["alternator", "excit", /^Excitation system$/],
+      ["alternator", "avr", /^Voltage regulator$/], ["alternator", "bearing", /^Number of bearings$/],
+    ].map(([part, key, label, join, next]) => ({ part, key, label, join, next }));
+    o.specs.push(...sheetLabels(L, D, S, keep, o.notes));
+    // A cut aspiration cell ("| Aspiration type | Turbocharged and" + "| Air filter | Dry" + "Aftercooled"): kept as written,
+    // as the old "[EN]" tables had it; spec-standard joins the listed ones (CUT_JOIN_LINES, K1), the others stay not standard.
+    const ai = L.map((l, i) => (/^\| Aspiration type \| /.test(l) ? i : -1)).filter((i) => i >= 0);
+    const cutAsp = o.notes.findIndex((x) => x[0] === "ô bị cắt" && x[1] === "asp");
+    if (ai.length === 1 && cutAsp >= 0 && cellsOf(L[ai[0]]).length === 2 && !o.specs.some((sp) => sp.key === "asp")) {
+      keep(ai[0]); o.specs.push({ key: "asp", label: "Aspiration type", value: cellsOf(L[ai[0]])[1] }); o.notes.splice(cutAsp, 1);
+    }
+    // Power: the four label lines of the genset part, each read once.
+    const lv = (re) => { const i = L.findIndex((l) => re.test(cellsOf(l)[0] || "") && l.startsWith("|")); const v = i >= 0 ? cellsOf(L[i])[1] : null; return v && /^\d+(\.\d+)?$/.test(v) ? (keep(i), +v) : null; };
+    const sa = lv(/^Standby Power \(kVA\)$/), sw = lv(/^Standby Power \(kW\)$/), pa = lv(/^Prime Power \(kVA\)$/), pw = lv(/^Prime Power \(kW\)$/);
+    o.power = {};
+    if (sa != null || sw != null) o.power.standby = { kVA: sa, kW: sw };
+    if (pa != null || pw != null) o.power.prime = { kVA: pa, kW: pw };
+    const fi = L.findIndex((l) => /^\| Frequency \(Hz\) \| (50|60)( \||$)/.test(l));
+    if (fi >= 0) { o.freq = +cellsOf(L[fi])[1]; keep(fi); }
+    // Engine: "| Engine brand | Cummins", "| Engine model | QSB5.9-G31" (the same code as "| Diesel Engine | …").
+    const one = (re) => { const i = L.findIndex((l) => re.test(l)); return i >= 0 ? { i, v: cellsOf(L[i])[1] } : null; };
+    const eb = one(/^\| Engine brand \| /), em = one(/^\| Engine model \| /), de = one(/^\| Diesel Engine \| /);
+    // "| Diesel Engine | 1506A-": the cell the PDF cut at the dash; the engine model line is whole and starts with it.
+    // "| Diesel Engine | BF4M2012C" over "| Engine model | BF4M2012C G1": the summary line writes the code's first word; the model
+    // line (its own label) is the engine, when it starts with the summary's text.
+    // "| Diesel Engine | R24MANS01.2" over "| Engine model | R24MANS01.23A0", "12V4000G14R" over "12V4000G14RF": the summary
+    // cell cut at its width (11 characters) — the model line is the engine when it starts with the whole summary text (it may be
+    // cut too: "CURSOR13TE2A." — then it is not the web's engine and the sheet is not taken).
+    if (em && (!de || keyOf(de.v) === keyOf(em.v) || (/-$/.test(de.v) && em.v.startsWith(de.v)) || em.v.startsWith(de.v + " ") || (de.v.length >= 10 && em.v.startsWith(de.v)))) { o.engine = em.v; o.line = L[em.i]; keep(em.i); if (de) keep(de.i); }
+    else if (em) o.notes.push(["hai dòng động cơ khác nhau", "engine", `${em.v} / ${de.v}`]);
+    if (eb) { o.brand = eb.v; keep(eb.i); }
+    // Current at the standard voltage: the row "| 400/230V | 199.2 A | 180.4" (Standby first, as the header writes).
+    const sv = (o.specs.find((sp) => sp.key === "voltage") || {}).value;
+    const ci = sv ? L.findIndex((l) => l.startsWith("|") && cellsOf(l)[0].replace(/\s*V$/, "") === sv && /^\d+(\.\d+)? A$/.test(cellsOf(l)[1] || "")) : -1;
+    const rv = ci >= 0 ? L.findIndex((l, k) => k < ci && k >= ci - 8 && /^\| Rated voltage \| Standby/.test(l)) : -1;
+    if (rv >= 0) { keep(rv); keep(ci); o.specs.push({ key: "current", label: "Standby current", value: cellsOf(L[ci])[1] }); }
+    // Sizes of the two builds.
+    for (const [re, build] of [[/^\| Open set \| /, "open"], [/^\| Silent set \| /, "enclosed"]]) {
+      const i = L.findIndex((l) => re.test(l)), c = i >= 0 ? cellsOf(L[i]) : [];
+      if (c.length !== 4 && c.length !== 3) continue;
+      keep(i);
+      const put = (sp) => (build === "open" ? o.specs : (o.encSpecs = o.encSpecs || [])).push({ ...sp, build });
+      if (/^\d+ × \d+ × \d+ mm$/.test(c[1])) put({ key: "dims", label: "Dimensions (L × W × H)", value: c[1] });
+      if (/^\d+(\.\d+)? kg$/.test(c[2])) put({ key: "weight", label: "Dry weight", value: c[2] });
+      if (/^\d+(\.\d+)? L$/.test(c[3] || "")) put({ key: "tank", label: "Fuel tank", value: c[3] });
+    }
+    const ki = L.findIndex((l) => /^\| CONTROL \| MODULE$/.test(l));
+    if (ki >= 0 && L[ki + 1] && !L[ki + 1].startsWith("|")) { o.ctl = { label: "CONTROL MODULE", value: L[ki + 1], i: ki + 1 }; keep(ki); keep(ki + 1); }
+    o.rows = rows();
+    return o;
+  };
   // PDF đợt 1, pauway-tianjin (pauway.cn, "wp-content/themes/PAUWAY/pdf/<set>.pdf"): two layouts of Chinese sheets, one reader.
   //   "发电机组 / 技术参数表" (PWC, PWY, PWP, PWM, PWS…): head "| 型号：PWC1000 | 400V丨50Hz丨1500RPM", "| 发动机 | 康明斯",
   //     "| 发电机 | 利莱森玛", "| KTA38-G2A | TAL A49 E" (engine | alternator), "| PRP | 730kW", "| ESP | 800kW", "| 主用功率 |
@@ -3594,6 +3780,204 @@
       }
     }
     if (oi >= 0) { keep(oi); keep(i); }
+    o.rows = rows();
+    return o;
+  };
+  // PDF đợt 1, kaihua-genset (HiChai, kaihuagenset.com + hichaipower.com): the "GENERATOR SET ∣TECHNICAL SHEETS" sheets
+  // (248 of 277 PDFs, file names "hc-…pdf"). Page heads "| MODEL: HC-1000GF | 400V | 1500rpm | 50Hz" (the PDF spaces some
+  // letters: "H C -1000GF"), "| ESP | 1375 kVA", "| PRP | 1250 kVA", then a ratings table with one row per voltage
+  // "| 400/230 | 50 | 3 | 0.8 | 1913 | 1100/1375 | 1000/1250" (Voltage, Hz, Phase, PF, Standby Amps, Standby kW/kVA, Prime
+  // kW/kVA; or "72kW/90kVA"), then ENGINE SPECIFICATION / ALTERNATOR SPECIFICATION / GENERATING SET DATA label lines and the
+  // open / soundproof sizes. Read: the row of the head's voltage (power, current, phases, PF, voltage), the label lines, the
+  // alternator model of page 1 ("| ENGINE | MTU" "| ALTERNATOR | STAMFORD" "| 12V4000G21R | S6L1D-G4", or "| ENGINE |
+  // 4M10G88/5" "| ALTERNATOR | TAL-A44-C"). Not read: the features lists (two columns run together: "Daily fuel tank |
+  // Rainproof type" is not a tank), the 20 ft container sizes, the overload sentence (no label).
+  // `shape`: the sheet's own way of writing a figure that SPEC.ok does not take and spec-norm reads as written ("1500rpm",
+  // "16 in “V”"): only these keys, only this format.
+  SHEET_FORMATS.push({ supplierId: "kaihua-genset", format: "kaihuaHC", parts: true, title: /^Datasheet: HC-\S+$/,
+    shape: { speed: /^(1500|1800)rpm$/, cyl: /^\d{1,2} in “?V”?$/ } });
+  SHEET_PICK.kaihuaHC = (lines) => {
+    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    if (keep(L.findIndex((l) => /^GENERATOR SET ∣TECHNICAL SHEETS$/.test(l))) < 0) return null;
+    const gi = L.findIndex((l) => /^\| MODEL: [A-Z ]+-\S/.test(l));
+    if (gi < 0) return null;
+    const head = cellsOf(L[gi]), name = head[0].replace(/^MODEL:\s*/, "");
+    // "H C -1000GF": letters the PDF spaced out; the name is read without those spaces only when what remains is one code.
+    o.genset = /^H ?C ?-\S+$/.test(name) ? name.replace(/^H ?C ?-/, "HC-") : name;
+    o.setLine = L[gi];
+    keep(gi);
+    L.forEach((l, i) => { if (/^\| \| \| (50|60)Hz$/.test(l)) keep(i); });
+    const hz = [...new Set(L.filter((l) => /^\| MODEL: /.test(l) || /^\| \| \| (50|60)Hz$/.test(l)).flatMap((l) => cellsOf(l)).map((c) => (c.match(/^(50|60)Hz$/) || [])[1]).filter(Boolean))];
+    if (hz.length === 1) o.freq = +hz[0];
+    const volt = (head.find((c) => /^\d{3}V$/.test(c)) || "").replace("V", "");
+    // The ratings row of the head's voltage.
+    const pair = (c) => { const m = c.match(/^(\d+(?:\.\d+)?)(?:kW)?\/(\d+(?:\.\d+)?)(?:kVA)?$/i); return m ? { kW: +m[1], kVA: +m[2] } : null; };
+    const ri = L.findIndex((l) => { const c = cellsOf(l); return l.startsWith("|") && c.length === 7 && c[0].startsWith(volt + "/") && /^(50|60)$/.test(c[1]) && pair(c[5]) && pair(c[6]); });
+    const ratingsHead = L.findIndex((l) => /^\| GENERATOR \| RATINGS$/.test(l));
+    // The column titles between "| GENERATOR | RATINGS" and the first row, as the PDF splits them (kept): the layouts seen on
+    // the 248 sheets. Two sheets title the amps column "Prime … Amps": no current read there (which level is not "Standby").
+    const first = ratingsHead >= 0 ? L.findIndex((l, k) => k > ratingsHead && /^\| \d{3}\/\d{3} \|/.test(l)) : -1;
+    const titles = first > ratingsHead ? L.slice(ratingsHead + 1, first).join(" ¦ ") : "";
+    const HC_TITLES = [
+      "| Voltage | Hz ¦ | Phase | PF ¦ | Standby | Standby Ratings ¦ Prime Ratings ¦ | （COSΦ） | Amps ¦ | (kW / kVA) | (kW / kVA)",
+      "| PF | Standby ¦ | Standby Ratings | Prime Ratings ¦ | Voltage | Hz ¦ | Phase | （COSΦ） ¦ | Amps | (kW / kVA) | (kW / kVA)",
+      "| PF | Standby ¦ | Standby Ratings | Prime Ratings ¦ | Voltage | Hz ¦ | Phase | （COSΦ） ¦ | Amps | (kW / kVA) ¦ ( kW / kVA)",
+      "| PF | Standby | Standby ¦ | Ratings | Prime Ratings ¦ | Voltage | Hz ¦ | Phase | （COSΦ） ¦ | Amps | (kW / ¦ | kVA) | ( kW / kVA)",
+    ];
+    const primeAmps = titles === "| Voltage | Hz ¦ | Phase | PF ¦ | Prime | Standby Ratings ¦ Prime Ratings ¦ | （COSΦ） | Amps ¦ | (kW / kVA) | (kW / kVA)";
+    if (ri >= 0 && first >= 0 && ri >= first && ri - ratingsHead < 12 && volt && (HC_TITLES.includes(titles) || primeAmps)) {
+      const c = cellsOf(L[ri]), sb = pair(c[5]), pr = pair(c[6]);
+      // The head's ESP / PRP kVA must be the row's: otherwise the order of the columns is not sure.
+      const esp = L.find((l) => /^\| ESP \| /.test(l)), prp = L.find((l) => /^\| PRP \| /.test(l));
+      const kva = (l) => +((l || "").match(/\| (\d+(?:\.\d+)?)\s*kVA$/) || [])[1];
+      if (+c[1] === o.freq && kva(esp) === sb.kVA && kva(prp) === pr.kVA) {
+        o.power = { standby: sb, prime: pr };
+        keep(ri); keep(L.indexOf(esp)); keep(L.indexOf(prp)); keep(ratingsHead);
+        for (let k = ratingsHead + 1; k < first; k++) keep(k);
+        o.specs.push({ key: "voltage", label: "Voltage", value: c[0] }, { key: "phase", label: "Phase", value: c[2] }, { key: "pf", label: "PF", value: c[3] });
+        if (primeAmps) o.notes.push(["cột dòng điện ghi \"Prime … Amps\": không đọc", "current", c[4]]);
+        else o.specs.push({ key: "current", label: "Standby Amps", value: c[4] });
+      } else o.notes.push(["dòng định mức không khớp ESP / PRP hoặc tần số", "power", L[ri]]);
+    } else if (ri >= 0) o.notes.push(["tiêu đề cột định mức khác mẫu: không đọc", "power", titles]);
+    const S = [[/^ENGINE SPECIFICATION$/, "engine"], [/^ALTERNATOR SPECIFICATION$/, "alternator"], [/^GENERATING SET DATA$/, "genset"], [/^STANDARD FEATURES$/, null]];
+    const D = [
+      ["engine", "asp", /^Air intake system$/], ["engine", "fuelsys", /^Fuel system$/], ["engine", "cyl", /^Cylinder arrangement$/],
+      ["engine", "disp", /^Displacement$/], ["engine", "bore", /^Bore and stroke$/], ["engine", "compr", /^Compression ratio$/],
+      ["engine", "speed", /^Rated speed$/], ["engine", "engPower", /^Max\. Standby power at rated speed$/], ["engine", "gov", /^Governor type$/],
+      ["engine", "exhFlow", /^Exhaust gas flow$/, /^min$/], ["engine", "exhTemp", /^Exhaust temperature$/], ["engine", "backPress", /^Max back pressure$/],
+      ["engine", "intakeAir", /^Combustion air flow$/], ["engine", "coolAir", /^Air flow required for radiator$/],
+      ["engine", "oil", /^Total oil capacity$/], ["engine", "coolant", /^Coolant capacity$/],
+      ["alternator", "altPhase", /^Number of Phase$/], ["alternator", "bearing", /^Number of Bearing$/], ["alternator", "ip", /^Protection Class$/],
+      ["alternator", "altitude", /^Altitude$/], ["alternator", "excit", /^Exciter Type$/], ["alternator", "insul", /^Insulation Class\/Temperature Rise$/],
+      ["alternator", "tif", /^Telephone Influence Factor \(TIF\)$/], ["alternator", "thf", /^THF$/], ["alternator", "eff", /^Alternator Efficiency$/],
+      ["genset", "vAdjust", /^Related range of voltage setting$/], ["genset", "freg", /^Steady-state frequency band$/],
+    ].map(([part, key, label, join]) => ({ part, key, label, join }));
+    o.specs.push(...sheetLabels(L, D, S, keep, o.notes));
+    // Fuel: "| @ | 100% (Prime Power) Load | 189g/kWh | 244L/h", or the same run over the next one or two lines ("| … | 189" +
+    // "| g/kWh | 244" + "L/h"): the figure written right before "L/h" (g/kWh not read: one figure per load), its load from the line.
+    for (const [key, load] of [["fuel", "100%"], ["fuel75", "75%"], ["fuel50", "50%"]]) {
+      const i = L.findIndex((l) => l.startsWith(`| @ | ${load} (Prime Power) Load`));
+      if (i < 0) continue;
+      let j = i + 1;
+      while (j < L.length && j <= i + 2 && !/^\| Fuel \||^Oil System$/.test(L[j])) j++;
+      const run = L.slice(i, j).join(" | "), m = run.match(/(?:^|\s)(\d+(?:\.\d+)?)\s*(?:\|\s*)?(L\/h)(?:\s*\||$)/i);
+      if (!m || (run.match(/L\/h/gi) || []).length !== 1) { o.notes.push(["tiêu hao không đọc được", key, run]); continue; }
+      for (let k = i; k <= j; k++) keep(k);
+      o.specs.push({ key, label: `${load} (Prime Power) Load`, value: `${m[1]} ${m[2]}` });
+    }
+    // Engine make + model: "| Manufacturer / Model | MTU/12V4000G21R" or "| … | Volvo TAD1346GE" / "| … | CCEC Cummins KTA19-G4".
+    const mi = L.findIndex((l) => /^\| Manufacturer \/ Model \| /.test(l));
+    if (mi >= 0) {
+      const v = cellsOf(L[mi])[1], m = v.match(/^(.+?)\s*[/ ]\s*([A-Z0-9][A-Z0-9.\-/]*\d[A-Z0-9.\-/]*)$/i);
+      if (m) { o.brand = m[1]; o.engine = m[2]; o.line = L[mi]; keep(mi); }
+    }
+    // The alternator model on page 1: a code of the lines from "| ENGINE |" to "GENERAL FEATURES" that is not the engine.
+    const e1 = L.findIndex((l) => /^\| ENGINE \| /.test(l)), f1 = L.findIndex((l) => /^GENERAL FEATURES$/.test(l));
+    if (e1 >= 0 && f1 > e1 && f1 - e1 <= 4 && o.engine) {
+      const block = L.slice(e1, f1), cs = block.flatMap((l) => cellsOf(l));
+      const ai = block.findIndex((l) => /^\| ALTERNATOR \| /.test(l)), altCell = ai >= 0 ? cellsOf(block[ai])[1] : "";
+      const codes = cs.filter((c) => c !== "ENGINE" && c !== "ALTERNATOR" && /\d/.test(c) && keyOf(c) !== keyOf(o.engine));
+      if (codes.length === 1) {
+        o.alt = { model: codes[0], brand: codes[0] === altCell ? "" : altCell, specs: [] };
+        for (let k = e1; k <= f1; k++) keep(k);
+      }
+    }
+    // Sizes under "DIMENSIONS & WEIGHT": "Standard Configuration (open type)" (also "(open type with base fuel tank)") → the open
+    // build, "Soundproof Type" → the enclosed build; "Soundproof Type (standard 20’ft HQ container)" is a container's size and
+    // "Standard Configuration (with base fuel tank)" a third build: not read (noted). Lines: "| Overall Dimensions: 4700×1950×2450
+    // | mm", "Overall Dimensions: 3230×1200×1830 mm", "| Overall Dimensions: | 2810×1140×1830" + "mm"; "Weight: 8400 kg".
+    const wi = keep(L.findIndex((l) => l === "DIMENSIONS & WEIGHT" || /^\| ?Standard Configuration \(open type/.test(l)));
+    let build = null;
+    const put = (sp) => (build === "enclosed" ? (o.encSpecs = o.encSpecs || []) : o.specs).push({ ...sp, build });
+    for (let i = wi; wi >= 0 && i < L.length; i++) {
+      const l = L[i], flat = l.replace(/^\|\s*/, "").replace(/\s*\|\s*/g, " ");
+      if (/^Specifications are subject/.test(flat)) { keep(i); break; }
+      if (/^Standard Configuration \(open type(\)| with)/.test(flat)) { build = "open"; keep(i); continue; }
+      if (/^Soundproof Type$/.test(flat)) { build = "enclosed"; keep(i); continue; }
+      if (/^(Soundproof Type \(|Standard Configuration \(with)/.test(flat)) { keep(i); o.notes.push(["bản khác (container / bồn đáy): không đọc", "dims", l]); build = "skip"; continue; }
+      if (!build || build === "skip") continue;
+      const dm = flat.match(/^Overall Dimensions: (\d+×\d+×\d+)(?: mm)?$/), unitNext = dm && !/ mm$/.test(flat) && L[i + 1] === "mm";
+      if (dm && (/ mm$/.test(flat) || unitNext)) { keep(i); if (unitNext) keep(i + 1); put({ key: "dims", label: "Overall Dimensions", value: `${dm[1]} mm` }); continue; }
+      const wm = flat.match(/^Weight: (\d+(?:\.\d+)?) ?kg$/);
+      if (wm) { keep(i); put({ key: "weight", label: "Weight", value: `${wm[1]} kg` }); }
+    }
+    o.rows = rows();
+    return o;
+  };
+  // kaihua-genset, the "DIESEL GENERATOR / DATA SHEET / Powered By Cummins" sheets ("Model: 350kVA KH-280GF"; 27 PDFs of
+  // kaihuagenset.com, numbered file names): the ratings row "| KH-280GF | 127/220 60 | 3 | 0.8 | 350 | 280 | 385 | 308" under
+  // "Prime Power | Standby Power", "KVA | KW" (voltage and Hz in one cell), the size rows "| KH-280GF | Open | 3060*1100*1710 |
+  // 3100" + "| Silent | 3600*1400*2120 | 3850", "Other datas", then Engine / ALTERNATOR label lines. A unit written in the line
+  // above a group ("Fuel Consumption (litre/hour)", "Engine output(kW)") is the group's: the value carries it as `unitCell`.
+  // Not read: two figures in one cell ("482 / 466", overload / prime), the controller (the sheet names two: "ComAp InteliLite 4
+  // AMF 25 or Deepsea DSE6120"), "A.V.R. | Included", "Winding pitch | Two thirds" (not of the keys' shape).
+  // breaker: "| Circuit Breaker capacity (A) | 1250" (the label carries the unit; the cell is the bare figure).
+  SHEET_FORMATS.push({ supplierId: "kaihua-genset", format: "kaihuaKH", parts: true, title: /^Datasheet: KH-\S+$/, shape: { breaker: /^\d{2,4}$/ } });
+  SHEET_PICK.kaihuaKH = (lines) => {
+    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    if (!(L[0] === "DIESEL GENERATOR" && L[1] === "DATA SHEET" && /^Powered By /.test(L[2] || ""))) return null;
+    keep(0); keep(1); keep(2);
+    const gi = L.findIndex((l) => /^Model: \d+(\.\d+)?kVA KH-\S+$/.test(l));
+    if (gi < 0) return null;
+    o.genset = L[gi].split(" ").pop(); o.setLine = L[gi];
+    keep(gi);
+    // The row may run the model into the voltage cell ("| KH-150GF 127/220 60 | 3 | …"): its cells are then the same, one fewer.
+    const rowCells = (l) => { const c = cellsOf(l); return c.length === 7 && c[0].startsWith(o.genset + " ") ? [o.genset, c[0].slice(o.genset.length + 1), ...c.slice(1)] : c; };
+    const ri = L.findIndex((l) => { const c = rowCells(l); return l.startsWith("|") && c.length === 8 && c[0] === o.genset; });
+    if (ri >= 0) {
+      const c = rowCells(L[ri]), vh = c[1].match(/^(\d{3}\/\d{3}) (50|60)$/), n = c.slice(4).map(Number);
+      // The title's kVA ("Model: 187.5kVA KH-150GF") must be the row's prime kVA, the row may round it (188).
+      const tk = +((L[gi].match(/^Model: (\d+(?:\.\d+)?)kVA/) || [])[1]);
+      if (vh && c.slice(4).every((x) => /^\d+(\.\d+)?$/.test(x)) && n[0] < n[2] && n[1] < n[3] && (tk === n[0] || Math.round(tk) === n[0])) {
+        o.power = { prime: { kVA: n[0], kW: n[1] }, standby: { kVA: n[2], kW: n[3] } };
+        o.freq = +vh[2];
+        keep(ri);
+        o.specs.push({ key: "voltage", label: "Voltage (V)", value: vh[1] }, { key: "phase", label: "Phase", value: c[2] }, { key: "pf", label: "P.F.", value: c[3] });
+      } else o.notes.push(["dòng định mức không đọc được", "power", L[ri]]);
+    }
+    // Sizes: "| KH-280GF | Open | 3060*1100*1710 | 3100", "| Silent | 3600*1400*2120 | 3850" (header "L*W*H(mm) | Weight(kg)").
+    const hi = L.findIndex((l) => /^\| L\*W\*H\(mm\) \| Weight\(kg\)/.test(l));
+    for (let i = hi; hi >= 0 && i < hi + 8 && i < L.length; i++) {
+      const c = cellsOf(L[i]), k = c[0] === o.genset ? 1 : 0;
+      if (!L[i].startsWith("|") || !/^(Open|Silent)$/.test(c[k] || "") || c.length !== k + 3 || !/^\d+\*\d+\*\d+$/.test(c[k + 1]) || !/^\d+$/.test(c[k + 2])) continue;
+      const build = c[k] === "Open" ? "open" : "enclosed", put = (sp) => (build === "open" ? o.specs : (o.encSpecs = o.encSpecs || [])).push({ ...sp, build });
+      keep(hi); keep(i);
+      put({ key: "dims", label: "L*W*H(mm)", value: c[k + 1], unitCell: "mm" });
+      put({ key: "weight", label: "Weight(kg)", value: c[k + 2], unitCell: "kg" });
+    }
+    const S = [[/^\| Other datas \| /, "genset"], [/^GENERAL ENGINE DATA$/, "engine"], [/^ALTERNATOR$/, "alternator"], [/^CONTROL SYSTEM$/, null]];
+    const D = [
+      ["genset", "breaker", /^Circuit Breaker capacity \(A\)$/], ["genset", "tank", /^Base Fuel Tank Capacity \(L\)$/],
+      ["engine", "speed", /^Engine speed \(rpm\)$/], ["engine", "engType", /^Type$/], ["engine", "asp", /^Aspiration$/],
+      ["engine", "bore", /^Bore \* Stroke \(mm\)$/], ["engine", "disp", /^Displacment \(litre\)$/], ["engine", "compr", /^Compression Ratio$/],
+      ["engine", "backPress", /^Maximum Back Pressure \(kPa\)$/], ["engine", "coolant", /^Coolant Capacity — Engine Only \(liter\)$/],
+      ["engine", "elecv", /^Cranking Motor \(Heavy Duty, Positive Engagement\) \(volt\)$/],
+      ["alternator", "excit", /^Control system$/], ["alternator", "vreg", /^Voltage regulation$/], ["alternator", "insul", /^Insulation system$/],
+      ["alternator", "ip", /^Protection$/], ["alternator", "wires", /^Winding leads$/], ["alternator", "altPhase", /^Phase$/],
+      ["alternator", "thf", /^THF$/], ["alternator", "tif", /^TIF$/], ["alternator", "overspeed", /^Max\. overspeed \(Rev\/Min\)$/], ["alternator", "bearing", /^Bearing$/],
+    ].map(([part, key, label]) => ({ part, key, label }));
+    const got = sheetLabels(L, D, S, keep, o.notes);
+    // Breaker / tank: the unit is the label's "(A)" / "(L)"; the cell is a bare figure.
+    o.specs.push(...got.map((sp) => (sp.key === "breaker" && /^\d+$/.test(sp.value) ? { ...sp, unitCell: "A" } : sp)));
+    // Grouped figures: the unit and level are the group line's ("Engine output(kW)" then "| Standby power rating | 347").
+    const group = (head, items) => {
+      const h = L.findIndex((l) => l === head);
+      if (h < 0) return;
+      for (const [key, label, unit] of items) {
+        const i = L.findIndex((l, k) => k > h && k <= h + 6 && cellsOf(l)[0] === label && cellsOf(l).length === 2 && /^\d+(\.\d+)?$/.test(cellsOf(l)[1]));
+        if (i < 0) continue;
+        keep(h); keep(i);
+        o.specs.push({ key, label: `${head} ${label}`, value: cellsOf(L[i])[1], unitCell: unit });
+      }
+    };
+    group("Engine output(kW)", [["engPower", "Standby power rating", "kW"], ["engPower", "Prime power rating", "kW"]]);
+    group("Fuel Consumption (litre/hour)", [["fuel", "100% output power", "L/h"], ["fuel75", "75% output power", "L/h"], ["fuel50", "50% output power", "L/h"]]);
+    const one = (re) => { const i = L.findIndex((l) => re.test(l)); return i >= 0 ? { i, v: cellsOf(L[i])[1] } : null; };
+    const eb = one(/^\| Engine brand \| /), em = one(/^\| Engine model \| /), ab = one(/^\| Alternator brand \| /), am = one(/^\| Alternator model \| /);
+    if (em) { o.engine = em.v; o.line = L[em.i]; keep(em.i); }
+    if (eb) { o.brand = eb.v; keep(eb.i); }
+    if (am) { o.alt = { model: am.v, brand: ab ? ab.v : "", specs: [] }; keep(am.i); if (ab) keep(ab.i); }
+    // Engine power: two levels under one key, each its own label; the record keeps both as written.
     o.rows = rows();
     return o;
   };
