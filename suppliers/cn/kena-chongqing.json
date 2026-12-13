@@ -87,33 +87,43 @@
     },
     {
       "n": 101,
-      "url": "https://www.cqkaina.com/product-custom-200kva-200kw-300-kva-400kw-silent-diesel-generator-300kw-400kva-500kva-genset-electric-power-generator",
-      "accessedAt": "2026-11-13",
-      "tier": "A",
-      "quote": [
-        "| Details Genset | Model | ZSY-300 | Type | silent optional open"
-      ],
-      "file": "sources/kena-chongqing/101.md"
-    },
-    {
-      "n": 103,
-      "url": "https://www.cqkaina.com/product-50kva-silent-power-generator-diesel-prime-55kva-silent-diesel-generator-3phase-and-dat-large-generator-60kw-100kw-111kw",
-      "accessedAt": "2026-11-13",
+      "url": "https://www.cqkaina.com/product-50kva-silent-power-generator-diesel-prime-55kva-silent-diesel-generator-3phase-and-dat-large-generator-60kw-100kw-111kw271",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Details Genset | Model | ZSY-50 | Type | silent optional open"
       ],
-      "file": "sources/kena-chongqing/103.md"
+      "file": "sources/kena-chongqing/101.md"
     },
     {
-      "n": 108,
+      "n": 114,
+      "url": "https://www.cqkaina.com/product-300kw-silent-electrical-diesel-generators-300kva-375-kva-buy-diesel-generator-key-commercial-silence-generator-for-africa",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Details Genset | Model | ZSY-300 | Type | silent optional open"
+      ],
+      "file": "sources/kena-chongqing/114.md"
+    },
+    {
+      "n": 116,
+      "url": "https://www.cqkaina.com/product-commercial-car-wash-250bar-4000psi-machine/-professional-car-cleaning-110v/220v-electric-high-pressure-washing-machine",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Model | Max Pressure （BAR/PSI） | | Flow Rate （LPM） | Power （KW） | RPM | Voltage | HZ"
+      ],
+      "file": "sources/kena-chongqing/116.md"
+    },
+    {
+      "n": 118,
       "url": "https://www.cqkaina.com/product-hot-sales-2kw-3kw-5kw-8kw-9kw-10kw-portable-gasoline-generator-for-home-use",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model No. | KN4800 | KN6500 | KN8000 | KN10000 | KN12000"
       ],
-      "file": "sources/kena-chongqing/108.md"
+      "file": "sources/kena-chongqing/118.md"
     }
   ],
   "confidence": "medium",
@@ -122,27 +132,7 @@
   "specTables": [
     {
       "n": 101,
-      "title": "Custom 200kva 300kva 400kva 500kva Silent Diesel Generator",
-      "header": [
-        "| Details Genset | Model | ZSY-300 | Type | silent optional open"
-      ],
-      "rows": [
-        "| Frequency (Hz) | 50/60 | Speed rpm | 1500/1800",
-        "| N. W(kg) | 3945 | Size L*W*H mm | 3900*1250*2200",
-        "| Fuel Con. (L/H) | 64.9 | Fuel capacity tank | 596.4",
-        "| Running time (H) | 8 | Sound decibel (DB) | 70-90",
-        "| Model | 618ZLD | Fuel | Diesel",
-        "| Cylinder | 6 | Cooling system | water",
-        "| Starter | electric | Displacement(L) | 12.5",
-        "| Pure copper content | 100% | Efficient | 92%",
-        "| Radiator | 40℃-50℃ | Battery | Electric start 24V charger",
-        "| 3 phase power | Rated power | 300kw/375kva | Rated voltage | 230V/380V/400V/415V",
-        "| Standby power | 330kw/413kva | Rated current | 941A/570A/541A/522A"
-      ]
-    },
-    {
-      "n": 103,
-      "title": "50kVA Silent Diesel Generator, 3-Phase",
+      "title": "50kVA Silent Diesel Generator, 3-Phase, 60–111kW",
       "header": [
         "| Details Genset | Model | ZSY-50 | Type | silent optional open"
       ],
@@ -161,7 +151,40 @@
       ]
     },
     {
-      "n": 108,
+      "n": 114,
+      "title": "300kW Silent Diesel Generator 375kVA",
+      "header": [
+        "| Details Genset | Model | ZSY-300 | Type | silent optional open"
+      ],
+      "rows": [
+        "| Frequency (Hz) | 50/60 | Speed rpm | 1500/1800",
+        "| N. W(kg) | 3945 | Size L*W*H mm | 3900*1250*2200",
+        "| Fuel Con. (L/H) | 64.9 | Fuel capacity tank | 596.4",
+        "| Running time (H) | 8 | Sound decibel (DB) | 70-90",
+        "| Model | 618ZLD | Fuel | Diesel",
+        "| Cylinder | 6 | Cooling system | water",
+        "| Starter | electric | Displacement(L) | 12.5",
+        "| Pure copper content | 100% | Efficient | 92%",
+        "| Radiator | 40℃-50℃ | Battery | Electric start 24V charger",
+        "| 3 phase power | Rated power | 300kw/375kva | Rated voltage | 230V/380V/400V/415V",
+        "| Standby power | 330kw/413kva | Rated current | 941A/570A/541A/522A"
+      ]
+    },
+    {
+      "n": 116,
+      "title": "PRODUCT Wholesale Products Suppliers and Manufacturer - Chongqing Kena Electronmechanical Co.,Ltd.",
+      "header": [
+        "| Model | Max Pressure （BAR/PSI） | | Flow Rate （LPM） | Power （KW） | RPM | Voltage | HZ"
+      ],
+      "rows": [
+        "| KN-2500 | 120 | 1740 | 14 | 2.5 | 1450 | 220 | 50 |",
+        "| KN-2700 | 130 | 1900 | 15 | 3 | 1450 | 220 | 50 |",
+        "| KN-3700 | 150 | 2175 | 16 | 3.5 | 1450 | 220 | 50 |",
+        "| KN-4000 | 220 | 3200 | 18 | 4 | 1450 | 220 | 50 |"
+      ]
+    },
+    {
+      "n": 118,
       "title": "Open Type Gasoline Generators",
       "header": [],
       "rows": [
