@@ -101,15 +101,18 @@ test("khác nhóm xếp (máy 60 Hz / trái câu đồng bộ xếp sau): gộp 
 test("khác nhóm xếp: chỉ gộp khi bảng web ghi Hz hoặc tên tổ máy web có hậu tố 60 / -6 (kaihua KH-24GF không gộp)", () => {
   const T = [web(["| P12-1S | 12 | 9.6 | 403A-11G1 |"]), sheet(["| P12-1S | 12 | 9.6 | 403A-11G1 | FGL10031 |"])];
   const r = run(T, { sheets: [] }), w = r.all.find((x) => x.u.n === 101), s = r.all.find((x) => x.u.n === 1006);
-  const late = (x) => (x.u.n === 1006 ? 1 : 0), rowsOf = (wu) => [{ ...w, u: { ...w.u, ...wu }, why: [] }, { ...s, u: { ...s.u, sheetParts: true }, why: [] }];
-  // Bảng web không ghi Hz, tên không hậu tố 60: không gộp vào tờ ở nhóm sau.
-  assert.equal(oneSetRows(rowsOf({ freq: null, genset: "KH-24GF" }), late).size, 0);
-  // Tên có hậu tố 60 / -6: gộp.
-  for (const g of ["PWY900-60", "HC34GF60", "P13.5-6"]) assert.equal(oneSetRows(rowsOf({ freq: null, genset: g }).map((x) => ({ ...x, u: { ...x.u, genset: g } })), late).size, 1, g);
-  // Bảng web ghi Hz (fg-wilson P250-5 ghi 50 Hz, tờ trái câu đồng bộ): gộp.
-  assert.equal(oneSetRows(rowsOf({ freq: 50 }), late).size, 1);
+  // Dòng tờ là máy 60 Hz xếp sau (HSMT không nêu tần số); cả hai dòng cùng tên tổ máy `g`.
+  const late = (x) => (x.u.n === 1006 ? 1 : 0), is60 = (x) => x.u.n === 1006;
+  const rowsOf = (g, freq) => [{ ...w, u: { ...w.u, genset: g, freq }, why: [] }, { ...s, u: { ...s.u, genset: g, freq: 60, sheetParts: true }, why: [] }];
+  // Bảng web không ghi Hz, tên không hậu tố 60: không gộp vào tờ 60 Hz.
+  assert.equal(oneSetRows(rowsOf("KH-24GF", null), late, is60).size, 0);
+  // Tên có hậu tố 60 / -6, hoặc bảng web ghi Hz: gộp.
+  for (const g of ["PWY900-60", "HC34GF60", "P13.5-6"]) assert.equal(oneSetRows(rowsOf(g, null), late, is60).size, 1, g);
+  assert.equal(oneSetRows(rowsOf("KH-24GF", 60), late, is60).size, 1);
+  // Khác nhóm xếp chỉ vì câu đồng bộ thương hiệu (không phải 60 Hz: pauway PWP165, fg-wilson P250-5): gộp, không cần Hz / hậu tố.
+  assert.equal(oneSetRows(rowsOf("PWP165", null).map((x) => ({ ...x, u: { ...x.u, freq: null } })), late, () => false).size, 1);
   // Cùng nhóm xếp: điều kiện này không áp.
-  assert.equal(oneSetRows(rowsOf({ freq: null, genset: "KH-24GF" }).map((x) => ({ ...x, u: { ...x.u, genset: "KH-24GF" } }))).size, 1);
+  assert.equal(oneSetRows(rowsOf("KH-24GF", null)).size, 1);
 });
 
 test("KHÔNG gộp: khác tên tổ máy, hoặc hai dòng cùng là bảng web (không có tờ PDF)", () => {

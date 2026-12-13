@@ -2723,7 +2723,8 @@ export const powerAgree = (p, q) => {
 const freqAgree = (x, y) => x == null || y == null || x === y;
 // Tên tổ máy của bảng web kết thúc bằng "60" hoặc "-6" (máy 60 Hz: PWY900-60, HC34GF60, P13.5-6).
 const WEB_60_NAME = /(?:60|-6)$/i;
-export function oneSetRows(rows, tierOf = () => 0) {
+// is60(r): dòng là máy 60 Hz xếp sau khi HSMT không nêu tần số (`silent60` của candidates).
+export function oneSetRows(rows, tierOf = () => 0, is60 = (r) => !!r.silent60) {
   const groups = new Map(), gone = new Set(), idx = new Map(rows.map((r, i) => [r, i]));
   for (const r of rows) {
     if (!r.u.genset) continue;
@@ -2742,11 +2743,12 @@ export function oneSetRows(rows, tierOf = () => 0) {
       if (!p) continue;
       const [keep, drop] = w.score > p.score || (w.score === p.score && idx.get(w) < idx.get(p)) ? [w, p] : [p, w];
       if (tierOf(keep) < tierOf(drop)) continue;
-      // Khác nhóm xếp (mot-to-may-sua-nho, soát #1637 câu 2, điều phối 13/12/2026): chỉ khi dòng bảng web tự cho biết nó là máy nào —
-      // tên tổ máy có hậu tố 60 / -6 (pauway PWY900-60) hoặc bảng web ghi Hz (fg-wilson P250-5, 50 Hz). kaihua KH-24GF / KH-32GF /
-      // KH-200GF: bảng web dùng một tên cho cả 50 và 60 Hz, không ghi Hz → không gộp vào tờ 60 Hz.
+      // Khác nhau ở máy 60 Hz khi HSMT không nêu (`is60`, mot-to-may-sua-nho, soát #1637 câu 2, điều phối 13/12/2026): chỉ gộp khi dòng
+      // bảng web tự cho biết nó là máy nào — tên tổ máy có hậu tố 60 / -6 (pauway PWY900-60) hoặc bảng web ghi Hz. kaihua KH-24GF /
+      // KH-32GF / KH-200GF: bảng web dùng một tên cho cả 50 và 60 Hz, không ghi Hz → không gộp vào tờ 60 Hz. Khác nhau ở câu đồng bộ
+      // thương hiệu (tờ ghi đầu phát trái câu, bảng web không ghi: pauway PWP165, fg-wilson P250-5) KHÔNG cần điều kiện này: cùng máy.
       const webRow = w.u.sheetParts ? p : w;
-      if (tierOf(keep) !== tierOf(drop) && webRow.u.freq == null && !WEB_60_NAME.test(String(webRow.u.genset).trim())) continue;
+      if (is60(keep) !== is60(drop) && webRow.u.freq == null && !WEB_60_NAME.test(String(webRow.u.genset).trim())) continue;
       gone.add(drop);
       if (keep === w) keptBare.add(choiceKey(w));
       const kp = keep.u.power || {}, power = {};
