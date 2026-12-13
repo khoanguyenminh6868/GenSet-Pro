@@ -1,5 +1,5 @@
 {
-  "id": "mwm", "country": "DE", "role": "genset_oem", "status": "verified", "conf": "medium",
+  "id": "mwm", "country": "DE", "role": "engine_maker", "status": "verified", "conf": "medium",
   "en": "Caterpillar Energy Solutions GmbH", "zh": null, "brands": ["MWM"],
   "web": "https://www.mwm.net/", "prov": null, "city": null, "founded": null, "fsrc": [], "related": ["caterpillar"],
   "src": {
