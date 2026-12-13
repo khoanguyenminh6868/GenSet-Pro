@@ -125,7 +125,7 @@ const baudouin = (ctl, core) => cfgOf(["Baudouin", "6M31G825/5", core, 7], 8, { 
 
 // Đây là điểm ƯỚC của điều phối (chỉ "chưa rõ"); thứ hạng thật do agent chấm: phiên soát #1584 chạy lại ra hạng 3 vì kích thước tổ
 // máy rộng 2130 > 2000 mm "không đạt". Test chỉ khoá luật xếp (rankConfigs theo scoreOf), không khoá hạng thật của gói.
-test("IB2600603983 (điểm ước): với DSE7320 MKII (~13 chưa rõ, 0 không đạt) bản Baudouin đứng hạng 1; thêm một 'không đạt' thì xếp sau mọi cấu hình 0 'không đạt'", () => {
+test("IB2600603983 (điểm ước): với DSE7320 MKII (~13 chưa rõ, 0 không đạt) bản Baudouin đứng hạng 1; thêm một 'không đạt' thì bị bỏ (bo-khong-dat, Khoa 13/12/2026)", () => {
   const result = { requirements: [], configs: [...SCORES.map((s, i) => cfgOf(s, i)), baudouin("DSE7320 MKII", 13)] };
   CB.rankConfigs(result);
   assert.equal(result.configs[0].engine.model, "6M31G825/5");
@@ -134,7 +134,9 @@ test("IB2600603983 (điểm ước): với DSE7320 MKII (~13 chưa rõ, 0 không
   b.checks.push({ item: "Kích thước tổ máy", part: "genset", level: "core", status: "not_met" });
   const r2 = { requirements: [], configs: [...SCORES.slice(0, 2).map((s, i) => cfgOf(s, i)), b] };
   CB.rankConfigs(r2);
-  assert.equal(r2.configs[2].engine.model, "6M31G825/5");
+  assert.equal(r2.configs.length, 2);
+  assert.ok(!r2.configs.some((c) => c.engine.model === "6M31G825/5"));
+  assert.equal(r2.dropped[0].fails[0].item, "Kích thước tổ máy");
 });
 
 test("noteDropped: cấu hình ra ngoài 8 theo điểm ghi số không đạt / chưa rõ của nó và của cấu hình thứ 8 (không còn câu mặc định gộp)", () => {

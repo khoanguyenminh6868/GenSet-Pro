@@ -128,6 +128,8 @@
   // như API lỗi, trang dùng đường đọc cũ. Mọi lần gọi ghi vào gb.specstd.
   // `sup` như shim.js (ghi vào lần gọi khi bật; dữ liệu giả trả nguyên, có `ids` thì có).
   window.GENBID_SPECSTD_TIMEOUT_MS = 30000; // như shim.js: câu "quá N giây" của trang đọc hằng này
+  // patch.specstdDelayMs: mỗi yêu cầu bản chuẩn (dấu, mã đọc, doc tổ máy / bộ phận, đồng bộ) chờ chừng ấy ms (mạng chậm giả lập).
+  const slow = () => (patch.specstdDelayMs ? new Promise((r) => setTimeout(r, patch.specstdDelayMs)) : null);
   const hung = (what) => new Promise((_, rej) => setTimeout(() => rej({ message: `${what}: quá ${window.GENBID_SPECSTD_TIMEOUT_MS / 1000} giây`, timeout: true }), patch.specstdHangMs || 200));
   window.genbidSpecStd = async (part, fields, has, sup = false) => {
     (gb.specstd ||= []).push({ part, fields: clone(fields), has, ...(sup ? { sup: true } : {}) });
@@ -144,6 +146,7 @@
   // (không có NCC / model → null như API); "fail" = lỗi HTTP (patch.specstdFailStatus, mặc định 500); patch.specstdGensetHang = treo.
   // Không đặt: như API lỗi. Mọi lần gọi vào gb.specstdGenset.
   window.genbidSpecStdGenset = async (sid, key) => {
+    await slow();
     (gb.specstdGenset ||= []).push({ sid, key });
     if (patch.specstdGensetHang) return hung(`specstd genset ${sid}`);
     const g = patch.specstdGenset;
@@ -154,11 +157,30 @@
   // Một doc động cơ / đầu phát / BĐK (chi tiết tổ máy, api/specstd.js ?part=<part>&key=): patch.specstdPart = { "<part>:<khoá>": doc }
   // (không có → null như API); "fail" = lỗi HTTP (patch.specstdFailStatus). Không đặt: null. Mọi lần gọi vào gb.specstdPart.
   window.genbidSpecStdPart = async (part, key) => {
+    await slow();
     (gb.specstdPart ||= []).push({ part, key });
     const g = patch.specstdPart;
     if (g === "fail") { const status = patch.specstdFailStatus || 500; throw { message: `specstd ${part}: HTTP ${status}`, status }; }
     const d = g?.[`${part}:${key}`];
     return d ? clone(d) : null;
+  };
+  // Đồng bộ doc bộ phận về máy (api/specstd.js ?sync=part, to-may-hien-ngay): patch.specstdSync = { part: [{ id, hash, at, doc }] }
+  // — như DB: MỖI doc MỘT dòng (ghi lại = đổi at). Lọc + sắp + con trỏ keyset (at, id) như API; mỗi lượt patch.specstdSyncPage dòng
+  // (mặc định 50). "fail" = lỗi HTTP (patch.specstdFailStatus), hàm (kind, cursor) → lượt tuỳ ý. Không đặt: lỗi 404 (trang đi đường
+  // tải từng doc như trước). Mọi lần gọi vào gb.specstdSync.
+  window.genbidSpecStdSync = async (kind, cursor) => {
+    await slow();
+    await seeded;
+    (gb.specstdSync ||= []).push({ kind, cursor: cursor ? { ...cursor } : null });
+    const s = patch.specstdSync;
+    if (typeof s === "function") return clone(await s(kind, cursor));
+    if (!s || s === "fail") { const status = s === "fail" ? patch.specstdFailStatus || 500 : 404; throw { message: `specstd sync ${kind}: HTTP ${status}`, status }; }
+    const cmp = (a, b) => (a.at < b.at ? -1 : a.at > b.at ? 1 : a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
+    const all = [...(s[kind] || [])].sort(cmp).filter((r) => !cursor?.since || r.at > cursor.since || (r.at === cursor.since && r.id > cursor.after));
+    const n = patch.specstdSyncPage || 50, rows = all.slice(0, n);
+    if (!rows.length) return { rows: [], more: false, cursor: cursor || null };
+    const last = rows[rows.length - 1];
+    return clone({ rows, more: all.length > n, cursor: { since: last.at, after: last.id } });
   };
   // Dấu phiên bản (api/specstd.js ?meta=1 | head): patch.specstdMeta = object (hoặc null = chưa có dấu, "fail" = API lỗi).
   // Không đặt: dấu "done" khớp mọi NCC đang có trong DB giả và mã đọc mặc định (một tệp, cùng băm ở hai phía).
@@ -166,6 +188,7 @@
   // không đặt thì băm mặc định khớp dấu mặc định. patch.specstdHeadFail = lần đọc lại phần đầu của dấu lỗi. Mọi lần gọi vào gb.specstdMeta.
   const DEFAULT_READERS = { "web/catalog.js": "auto" };
   window.genbidSpecStdMeta = async (head = false) => {
+    await slow();
     await seeded;
     (gb.specstdMeta ||= []).push(head ? "head" : "full");
     let m = patch.specstdMeta;
@@ -180,11 +203,13 @@
     if (m === undefined) m = { v: 1, state: "done", at: "auto", readers: DEFAULT_READERS, ahead: [], suppliers: "auto" };
     if (m === null) return null;
     // suppliers: "auto" = khớp mọi NCC hiện có (ca chỉ thử mã đọc / ahead).
-    if (m.suppliers === "auto") m = { ...m, suppliers: auto() };
+    // autoDrop: NCC bỏ khỏi dấu "auto" (ca "NCC vừa sửa trên web sau lần đăng" của riêng NCC đó).
+    if (m.suppliers === "auto") { const all = auto(); for (const id of m.autoDrop || []) delete all[id]; m = { ...m, suppliers: all }; }
     if (head) { const h = patch.specstdMetaHead || m; return { state: h.state ?? null, at: h.at ?? null, commit: h.commit ?? null }; }
     return clone(m);
   };
   window.genbidReaderHashes = async () => {
+    await slow();
     if (patch.readersHang) return hung("web/catalog.js");
     if (patch.readers === "fail") throw { message: "Không băm được mã đọc (server thử)." };
     return patch.readers === undefined ? clone(DEFAULT_READERS) : patch.readers ? clone(patch.readers) : null;

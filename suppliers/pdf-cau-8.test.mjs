@@ -45,8 +45,9 @@ test("sheetTake: luật nhận tờ (a) / (b) / (d), mã cắt và tần số kh
 
 test("số tờ đã lưu: tờ cũ giữ n, tờ mới sau n cuối của PDF đợt 1", () => {
   const count = (id, lo, hi) => S[id].specTables.filter((t) => t.n >= lo && t.n <= hi).length;
-  assert.deepEqual(IDS.map((id) => count(id, 1001, 1999)), [481, 551, 269]);
-  assert.deepEqual(IDS.map((id, i) => count(id, [1461, 1536, 1154][i], 1999)), [21, 16, 116]);
+  // PDF câu 8 PR 3: voltgent +42 tờ Industrial Range (n 1552–1593) sau n cuối 1551.
+  assert.deepEqual(IDS.map((id) => count(id, 1001, 1999)), [481, 593, 269]);
+  assert.deepEqual(IDS.map((id, i) => count(id, [1461, 1536, 1154][i], 1999)), [21, 16 + 42, 116]);
   for (const id of IDS) for (const t of S[id].specTables.filter((x) => C.isSheetNo(x.n))) {
     const src = S[id].sources.find((x) => x.n === t.n);
     assert.ok(src && src.file === `sources/${id}/${t.n}.md` && src.quote[0] === t.rows[0], `${id} n${t.n}`);

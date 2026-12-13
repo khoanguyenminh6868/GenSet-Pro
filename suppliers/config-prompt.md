@@ -134,7 +134,19 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    (engine, alternator, controller), a configuration that does not offer it has that check `not_met` and is not a
    suggestion. When it contradicts the HSMT, follow it and say so in `notes`.
 2. From catalog.md, find configurations (one engine + one alternator + a controller) that meet them, starting from
-   "Ứng viên". What matters most (Khoa, 2026-11-02): the engine and the controller, then the alternator and the genset
+   "Ứng viên". A configuration with ANY `not_met` on a requirement that is not `option` is NOT a suggestion (Khoa
+   2026-12-13: "cấu hình nào không đạt thì không được đưa vào danh sách gợi ý nữa"): after its own checks the code drops
+   it from the list (Tìm NCC and internet ones too) and the check command prints "ĐÃ BỎ N CẤU HÌNH KHÔNG ĐẠT" with the
+   requirement each one failed. `unclear` / `confirm`, and a `not_met` on an `option` requirement only, stay. Never turn a
+   `not_met` into `unclear` to keep a configuration: a `not_met` resting on one source or on sources that disagree is
+   already `unclear` by the rules below (the code does it for the compression ratio and, Khoa 2026-12-13, for the
+   governor: sources of the engine giving mechanical AND electronic → `unclear`; every source against the HSMT stays
+   `not_met`). Use the places freed for other candidates of catalog.md that meet those
+   requirements. When the check command says "KHÔNG CÒN CẤU HÌNH NÀO ĐẠT": try the other candidates of catalog.md first
+   (an engine / alternator / controller meeting exactly the requirements that failed) and run check again; when none is
+   left, do step 4 (internet) for ONE configuration. Step 4 is done once: when the check command says "KỂ CẢ CẤU HÌNH ĐÃ
+   TÌM TRÊN INTERNET: DỪNG" (the internet configuration failed too), stop; do not search again. The code's message names
+   the requirements that failed. What matters most (Khoa, 2026-11-02): the engine and the controller, then the alternator and the genset
    as a whole, then the `option` requirements. Prefer an
    engine and an alternator that appear together in the same genset row (a real configuration a manufacturer sells).
    Alternator from its maker's datasheet (Khoa 2026-11-20: "miễn sao đạt yêu cầu của hsmt thì cứ gợi ý"): catalog.md
@@ -168,10 +180,17 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    it is the least accepted: a value at or above it is `met`, below it `not_met`. For a figure with no better side (bore,
    stroke, dimensions, weight, a speed or voltage of a design) a different value is `unclear`, with
    the offered value in `offered` and a `note` saying it differs from the HSMT, never `not_met`; the same value is `met`.
-   Except the compression ratio (Khoa, 2026-11-20): a bare ratio ("Tỉ số nén | 14 : 01") is the exact one asked. Every
-   source of the engine giving another ratio (13,6:1 / 16:1 against 14:1) is `not_met`; a value only rounded otherwise
-   (14,0:1, 14,1:1 against 14:1) is the same; sources that disagree among themselves, or none, stay `unclear`. The code
-   checks this too and writes the `not_met`. A ratio with ≥ / ≤ is compared as a least / a most, as before.
+   Except the compression ratio (Khoa, 2026-11-20 and 2026-12-13: "nếu không thỏa yêu cầu tỉ số nén phải đánh là không
+   đạt"): a bare ratio ("Tỉ số nén | 14 : 01") is the exact one asked; "≥ / > / tối thiểu / hoặc tốt hơn" a least, "≤ / <
+   / tối đa" a most, two limits / "16 - 18:1" / "17 ± 0,5" a range (both ends included). A value only rounded otherwise
+   (14,0:1, 14,1:1 against 14:1) is the same; at a limit written with > / < it is `unclear`. Every source of the engine
+   outside what is asked (13,6:1 / 16:1 against 14:1; 16,5:1 against "≥ 17:1") is `not_met`, at level core, even when
+   other figures look good; some sources inside and some outside, or a source you cannot read, is `unclear` with every
+   figure and its source in `offered` / `note`; no source giving it is `unclear` (never guess a ratio). A ratio the HSMT
+   gives only "tham khảo" / "tương đương", or "khoảng 17" with no two ends, is compared as before. Every configuration is
+   graded on it, a supplier row, a configuration of your own or one found on the internet (its page's figure). The code
+   checks this too: it adds the requirement when the HSMT states it and you did not list it, and writes `not_met` /
+   `unclear` from the sources (a configuration not meeting it is dropped from the list, see step 2).
    An engine or alternator figure (cylinders, displacement, bore, governor, aspiration, emission, insulation, IP, AVR...)
    that the configuration's own row does not give may be taken from "Thông số theo model" of that same model: copy its
    `factSrc` into the check, set `part` to `engine` or `alternator`, and quote `sourceQuote` from that factSrc line.
@@ -281,17 +300,20 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    A version the code adds only takes a free place of the 8: it never pushes out a configuration you wrote. With no place
    left, it is named on your configuration's line instead. Only suppliers inside this run's origin group count.   When the HSMT asks for a controller, a configuration with no `controller` counts as `not_met` on the controller
    (the code adds that check, Khoa 2026-11-02): give each configuration the controller its row or its supplier offers.
+   A configuration that names its controller (its model, or only its make when the source names no model) but has no
+   datasheet / source of it in the system is `unclear` on that check, not `not_met` (Khoa 2026-12-13): write the controller
+   as the source names it; only a configuration that says nothing of its controller is dropped for it.
    "Đồng bộ thương hiệu" (Khoa 2026-11-06): when input.md has that section, the HSMT wants at least N of the engine,
    alternator and controller made by the genset's own maker. The code adds that requirement and writes its check in
    every configuration from the makes (do not write it yourself; give each part's `make` when a source states it): a set
    assembled from three makes (Cummins / Yuchai engine + Stamford / Nianfeng alternator + SmartGen / Deep Sea, built by a
-   Chinese assembler) fails it, and it ranks with the engine and the controller. Look first for a genset of a maker that
+   Chinese assembler) fails it, and a configuration failing it is dropped (step 2). Look first for a genset of a maker that
    makes the engine and the alternator or controller itself (Cummins with Stamford / PowerCommand, Caterpillar / Perkins /
    FG Wilson, Kohler / SDMO, MTU, Mitsubishi, Denyo...) with `genset.make` set; when catalog.md has none, do step 4.
-   Keep at most 8 configurations, best first: fewest `not_met` on the engine and the controller, then on the
-   alternator and the genset, then a supplier that truly fits (step 3), then fewest `unclear` in the same order, then
-   the `option` requirements, then power closest above the requirement. The code ranks them again this way. A
-   configuration with a `not_met` on power, frequency, a named make or origin is not a suggestion. Give several
+   Keep at most 8 configurations, all without a `not_met` on a requirement that is not `option` (above: the code drops
+   any other), best first: a supplier that truly fits (step 3), then fewest `unclear` on the engine and the controller,
+   then on the alternator and the genset, then fewest `not_met` / `unclear` on the `option` requirements, then power
+   closest above the requirement. The code ranks them again this way. Give several
    different engines when the catalog has them, not eight rows of one engine.
    A genset the HSMT names (Khoa 2026-11-12; input.md "Tổ máy HSMT nêu đích danh", e.g. "Nhà sản xuất Huyndai", "Mã hiệu
    DHY110K SE"): the configuration of that model (its catalog.md row says "tổ máy đúng model HSMT nêu đích danh") comes first,
@@ -299,6 +321,10 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    equivalent. Still suggest equivalents as usual: the code labels each configuration (named model, named make,
    equivalent), puts the named one first and warns when the HSMT allows no equivalent; do not label them yourself, and do
    not write `not_met` on the make / model check of an equivalent only for being another make (leave it `unclear`).
+   An alternator model the HSMT names (code `alt_model`, e.g. "Model: TAL-A44-J"; Khoa 2026-12-13): a configuration with
+   another alternator model is `unclear` on that check, with the note that the supplier must show it is equivalent, even
+   when the HSMT writes no "hoặc tương đương" (the code turns a `not_met` there into `unclear`). The alternator's figures
+   (power, insulation...) and a make / origin the HSMT asks of the alternator are checked as before.
    A supplier whose record says `brandLicensed: true` only CARRIES the brand (a company licensed to sell it, not the maker;
    Khoa 2026-11-13, e.g. GRV Power Products for Hyundai): its configuration is still the named make / model and ranks
    as before, but the code turns the make check ("hãng sản xuất tổ máy") into `confirm` ("thương hiệu Hyundai do <pháp nhân>
@@ -323,7 +349,8 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    Bộ điều khiển HSMT nêu đích danh (Khoa, 2026-11-18; section "Bộ điều khiển HSMT nêu đích danh" in input.md): the HSMT
    names a controller of one make (PowerCommand, AmpSentry, EMCP, ADEM, KODIA, EVC 2.0). Prefer configurations with that
    controller; the code writes the requirement and its check itself (do not write them): another controller is `not_met`
-   at the controller (shown, ranked after). It does not limit the engine make.
+   at the controller (so the configuration is dropped), except when the HSMT writes "… hoặc tương đương" next to the term:
+   then another controller is `unclear` (the supplier shows it is equivalent). It does not limit the engine make.
 3. For every configuration, name the suppliers in the system that sell it (`suppliers`, at most 3, best first): only
    `supplierId`s from catalog.md, each with a row of that supplier (`n`, `line` exactly as in catalog.md) that names
    this engine and, best, this alternator at the power required. Under "Đồng bộ thương hiệu", a supplier truly fits only
@@ -333,7 +360,7 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    not needed and does not count in the order. `why` states only facts shown in catalog.md, in one short Vietnamese
    phrase about what the supplier offers (e.g. "Chào đúng động cơ, đầu phát và bộ điều khiển của cấu hình", "Chào đúng
    động cơ, chưa ghi đầu phát"); the row itself goes only in `line`, and the role / confidence labels never appear. A supplier truly fits when its row names this engine and the configuration has no
-   `not_met` on power, frequency, a named make or origin.
+   `not_met` on any requirement that is not `option` (a configuration with one is dropped anyway, step 2).
 4. A genset the HSMT names that catalog.md does not have: search for THAT model first, on its own brand's pages (the maker's
    site, or the company licensed to sell under that brand: both count as the maker's source, tier A / B), save them, and
    write the configuration from them with `src.tier` on every internet `src`. The rule "only suppliers based in China" of a
@@ -341,8 +368,11 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    the origin the HSMT asks of the set is still checked (a source that does not state it leaves the check `unclear`).
    input.md says whether a seller's page (dealer, marketplace) may stand in for it; when it may not, and the brand has no
    page, declare the search in `searched` (`what: "source"`) and the code shows "chưa có nguồn thông số" for the model.
-   Then, only when no configuration of step 2 has a supplier that truly fits: search the internet (WebSearch) for the ONE
-   best configuration and the supplier that sells it. Under G7 / G20 that supplier is a genset maker based in a country
+   Then, only when no configuration of step 2 has a supplier that truly fits (also when the check command says "KHÔNG CÒN
+   CẤU HÌNH NÀO ĐẠT" and no other candidate of catalog.md meets the requirements that failed): search the internet
+   (WebSearch) for the ONE best configuration and the supplier that sells it. It must meet the compression ratio the HSMT
+   asks and every requirement that is not `option` its saved pages state (Khoa 2026-12-13): the code drops an internet
+   configuration with a `not_met` like any other, so do not write one you already see fail. Under G7 / G20 that supplier is a genset maker based in a country
    of the group (its `country` in newCatalog.json), never an assembler in China. Official pages first: a genset maker's page or datasheet that
    lists a genset with its engine and alternator, then the engine and alternator makers' datasheets. The genset found
    must be in the same power band as the catalog's candidates (the title of catalog.md gives it: 100% to 120% of the size, to

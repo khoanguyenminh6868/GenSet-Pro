@@ -33,7 +33,8 @@ test("dựng lại mọi trang keypower từ tệp nguồn đã lưu = cn/keypow
   const cn = J("cn/keypower.json").specTables.filter((t) => t.n >= 101 && t.n !== 1);
   const byN = new Map();
   for (const t of cn) (byN.get(t.n) || byN.set(t.n, []).get(t.n)).push({ header: t.header || [], rows: t.rows });
-  const files = fs.readdirSync(path.join(ROOT, "sources/keypower")).map((f) => Number(f.replace(/\.md$/, ""))).filter((n) => n >= 101);
+  // Trang máy, không gồm tờ PDF đọc bằng OCR (n 1001–1999, dải số tờ `isSheetNo`; ocr-sheet-load.mjs, keypower-pr-du-lieu 13/12/2026).
+  const files = fs.readdirSync(path.join(ROOT, "sources/keypower")).map((f) => Number(f.replace(/\.md$/, ""))).filter((n) => n >= 101 && !(n >= 1001 && n <= 1999));
   assert.equal(files.length, 970);
   for (const n of files) assert.deepEqual(tablesOf(textOf("keypower", n)).map((t) => ({ header: t.header || [], rows: t.rows })), byN.get(n) || [], `n${n}`);
 });
