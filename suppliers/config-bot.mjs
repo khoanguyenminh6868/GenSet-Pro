@@ -8137,17 +8137,38 @@ export const ALT_EQUIV_NOTE = "NCC phải chứng minh đầu phát chào tươn
 // model (the configuration is dropped); only the HSMT's is "chưa rõ". The HSMT and "Yêu cầu khác" both naming one: "Yêu cầu khác"
 // decides, so no requirement of that code is softened (a check this rule softened on an earlier run goes back to not_met).
 const isUserReq = (r) => r?.from === "user";
+const altUserText = (r, model) => `Code ghi: HSMT nêu model đầu phát "${r.requirement || r.quote}", cấu hình dùng đầu phát ${model} đúng model "Yêu cầu khác" nêu: chưa rõ, theo "Yêu cầu khác" (Khoa 13/12/2026).`;
 const altEquivText = (r, model) => `Code ghi: HSMT nêu model đầu phát "${r.requirement || r.quote}", cấu hình dùng đầu phát ${model}: chưa rõ, ${ALT_EQUIV_NOTE}`;
 export function altModelChecks(c, reqs) {
   const model = String(c.alternator?.model || "").trim();
   if (!model) return c;
   const asks = (reqs || []).filter((r) => codeOf(r) === "alt_model" && (!r.part || r.part === "alternator"));
   const user = asks.some(isUserReq);
-  // The model "Yêu cầu khác" names IS this alternator: nothing to do (the HSMT's other model does not count then).
-  if (user && asks.some((r) => isUserReq(r) && modelNamed(reqTxt(r), model))) return c;
+  // The model "Yêu cầu khác" names IS this alternator (soát #1651): its own check is left alone, and an HSMT check of another
+  // model (another item) is "chưa rõ" by "Yêu cầu khác", so the configuration the user asks for is not dropped by it.
+  const userHit = user && asks.some((r) => isUserReq(r) && modelNamed(reqTxt(r), model));
+  const userItem = (x) => asks.some((q) => isUserReq(q) && norm(q.item) === norm(x.item));
   for (const r of asks) {
     const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item));
     if (!x || x.parts?.length || modelNamed(reqTxt(r), model)) continue;
+    if (userHit) {
+      if (isUserReq(r) || userItem(x)) continue;
+      if (x.status === "not_met" || (x.status === "unclear" && x.altEquiv)) {
+        for (const q of asks) x.note = String(x.note || "").split(altEquivText(q, model)).join("").trim();
+        delete x.altEquiv;
+        x.status = "unclear"; x.altUser = true;
+        if (!String(x.note || "").includes(altUserText(r, model))) x.note = [x.note, altUserText(r, model)].filter(Boolean).join(" ");
+      }
+      continue;
+    }
+    // "Yêu cầu khác" no longer names this alternator (removed, or another model): the check that rule softened goes back.
+    if (x.altUser) {
+      for (const q of asks) x.note = String(x.note || "").split(altUserText(q, model)).join("").trim();
+      delete x.altUser;
+      if (user) x.status = "not_met";
+      else { x.altEquiv = true; x.status = "unclear"; x.note = [x.note, altEquivText(r, model)].filter(Boolean).join(" "); }
+      continue;
+    }
     if (user) {
       if (x.altEquiv && x.status === "unclear") {
         x.status = "not_met"; delete x.altEquiv;

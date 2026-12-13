@@ -54,6 +54,47 @@ test("cấu hình dùng đúng model Yêu cầu khác nêu: không đổi gì, k
   assert.equal(u.checks[0].status, "unclear", "không bị đưa về not_met vì model HSMT");
 });
 
+test("soát #1651: HSMT (TAL-A44-J) và Yêu cầu khác (UCI274) ở HAI mục khác nhau → cấu hình UCI274 giữ, TAL-A44-J và UC274F bỏ", () => {
+  const h = { ...hsmtReq };
+  const u = { ...userReq, item: "Model đầu phát (Yêu cầu khác)" };
+  const mk = (alt, hs, us) => cfg(alt, [
+    { item: h.item, part: "alternator", level: "core", status: hs, offered: alt, note: "agent" },
+    { item: u.item, part: "alternator", level: "core", status: us, offered: alt, note: "agent" },
+  ]);
+  const run = (configs, reqs) => { for (const c of configs) altModelChecks(c, reqs); const r = { requirements: reqs, configs }; rankConfigs(r); return r; };
+  const configs = [mk("UCI274", "not_met", "met"), mk("TAL-A44-J", "met", "not_met"), mk("UC274F", "not_met", "not_met")];
+  const r = run(configs, [h, u]);
+  assert.deepEqual(r.configs.map((c) => c.alternator.model), ["UCI274"]);
+  assert.deepEqual(r.dropped.map((d) => d.name).sort(), ["Cummins 6BTAA5.9-G12", "Cummins 6BTAA5.9-G12"]);
+  const kept = r.configs[0], hx = kept.checks.find((x) => x.item === h.item), ux = kept.checks.find((x) => x.item === u.item);
+  assert.equal(hx.status, "unclear");
+  assert.equal(hx.altUser, true);
+  assert.match(hx.note, /đúng model "Yêu cầu khác" nêu: chưa rõ, theo "Yêu cầu khác"/);
+  assert.equal(ux.status, "met", "check của chính người dùng không đụng");
+  // Lũy đẳng: lượt hai y lượt một.
+  const once = JSON.stringify(kept.checks);
+  run([kept], [h, u]);
+  assert.equal(JSON.stringify(kept.checks), once);
+  // Lượt sau người dùng bỏ "Yêu cầu khác": check HSMT theo luật HSMT (chưa rõ + NCC chứng minh tương đương), không còn câu "theo Yêu cầu khác".
+  const later = kept.checks.filter((x) => x.item !== u.item);
+  const c2 = { ...kept, checks: later };
+  const r2 = run([c2], [h]);
+  assert.equal(r2.configs.length, 1);
+  const hx2 = c2.checks.find((x) => x.item === h.item);
+  assert.equal(hx2.status, "unclear");
+  assert.equal(hx2.altUser, undefined);
+  assert.equal(hx2.altEquiv, true);
+  assert.ok(!hx2.note.includes("Yêu cầu khác"));
+  assert.ok(hx2.note.includes(ALT_EQUIV_NOTE));
+  assert.equal(hx2.note, "agent " + hx2.note.slice(6));
+  // Lượt sau người dùng đổi sang model khác (không phải UCI274): check HSMT về lại không đạt, cấu hình bị bỏ.
+  const c3 = cfg("UCI274", [{ ...hx }, { item: u.item, part: "alternator", level: "core", status: "not_met", offered: "UCI274" }]);
+  const r3 = run([c3], [h, { ...u, requirement: "HCI444" }]);
+  assert.equal(r3.configs.length, 0);
+  assert.equal(c3.checks[0].status, "not_met");
+  assert.equal(c3.checks[0].note, "agent");
+});
+
 test("soát #1642 L2: BĐK ghi chữ giữ chỗ không tính là có tên → vẫn không đạt", () => {
   const ctlReq = { item: "Chức năng bảo vệ", part: "controller", level: "core", requirement: "Bảo vệ quá tốc" };
   for (const v of ["Không có", "không", "N/A", "n/a", "-", "—", "chưa rõ", "Chưa có", "   ", "?", "none", "Unknown"]) {
