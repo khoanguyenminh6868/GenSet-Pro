@@ -6,10 +6,10 @@ import { pathToFileURL } from "node:url";
 const [OLD, NEW, TSV, PFX, NEWSRC] = process.argv.slice(2).map((x, i) => (i < 2 ? path.resolve(x) : x));
 const [newSup, rng] = NEWSRC.split(":"), [lo, hi] = rng.split("-").map(Number);
 const N = (s) => String(s || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
-const FIELD = { cyl: ["cyl"], disp: ["disp"], maxDisp: ["disp"], compr: ["compr"] };
+const FIELD = { cyl: ["cyl"], disp: ["disp"], maxDisp: ["disp"], compr: ["compr"], fuel: ["fuel"], fuel50: ["fuel50"], fuel75: ["fuel75"] };
 const lines = fs.readFileSync(TSV, "utf8").split("\n").slice(1).map((l) => l.split("\t")).filter((r) => /^(LOẠI MỚI|MỞ LOẠI)/.test(r[1]));
 const need = new Map(); // engineKey → Set(field)
-for (const r of lines) for (const f of (r[5] || "").split("+")) if (FIELD[f]) { const k = N(r[3]); if (!need.has(k)) need.set(k, new Set()); for (const sp of FIELD[f]) need.get(k).add(sp); }
+for (const r of lines) for (const f of ((/^MỞ/.test(r[1]) ? r[4] : r[5]) || "").split("+")) if (FIELD[f]) { const k = N(r[3]); if (!need.has(k)) need.set(k, new Set()); for (const sp of FIELD[f]) need.get(k).add(sp); }
 const index = async (dir) => {
   const { loadSide } = await import(pathToFileURL(path.join(dir, "suppliers/spec-diff.mjs")).href);
   const side = loadSide(dir), m = new Map();
@@ -27,7 +27,7 @@ const index = async (dir) => {
 const a = await index(OLD), b = await index(NEW);
 const cls = {}, rows = [["khoá động cơ", "thông số", "nguồn cũ (NCC#n: giá trị)", "nguồn mới (NCC#n: giá trị)", "tờ mới ghi", "phân loại", "số dòng LOẠI MỚI / MỞ LOẠI", "lượt (đếm)"]];
 const cnt = new Map();
-for (const r of lines) for (const f of (r[5] || "").split("+")) if (FIELD[f]) for (const sp of FIELD[f]) { const k = N(r[3]) + "|" + sp, c = cnt.get(k) || { n: 0, ids: new Set(), kinds: new Set() }; c.n++; c.ids.add(r[0]); c.kinds.add(r[1]); cnt.set(k, c); }
+for (const r of lines) for (const f of ((/^MỞ/.test(r[1]) ? r[4] : r[5]) || "").split("+")) if (FIELD[f]) for (const sp of FIELD[f]) { const k = N(r[3]) + "|" + sp, c = cnt.get(k) || { n: 0, ids: new Set(), kinds: new Set() }; c.n++; c.ids.add(r[0]); c.kinds.add(r[1]); cnt.set(k, c); }
 const fmt = (m) => (m ? [...m].map(([s, o]) => `${s}: ${[...o.v].join("/")}`).join("; ") : "(không)");
 for (const [k, c] of [...cnt].sort((x, y) => y[1].n - x[1].n)) {
   const mo = a.get(k), mn = b.get(k);

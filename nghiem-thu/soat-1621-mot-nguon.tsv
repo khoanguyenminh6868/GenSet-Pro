@@ -1,0 +1,66 @@
+khoá động cơ	thông số	nguồn cũ (NCC#n: giá trị)	nguồn mới (NCC#n: giá trị)	tờ mới ghi	phân loại	số dòng LOẠI MỚI / MỞ LOẠI	lượt (đếm)
+V2003TE2BG	disp	(không)	keypower#1111: 1.999 L; keypower#1265: 1.999 L	keypower#1111: 1.999 L; keypower#1265: 1.999 L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi (2 tờ mới cùng khoá)	107	20
+V2203E2BG	disp	(không)	keypower#1109: 2.197 L; keypower#1263: 2.197 L	keypower#1109: 2.197 L; keypower#1263: 2.197 L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi (2 tờ mới cùng khoá)	82	11
+D1803E2BG	cyl	(không)	keypower#1108: 3	keypower#1108: 3	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	66	30
+D1803E2BG	disp	(không)	keypower#1108: 1.826 L	keypower#1108: 1.826 L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	47	20
+DC13093A0272	compr	(không)	keypower#1326: 16.3:1	keypower#1326: 16.3:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	38	11
+V3300TE2BG	disp	(không)	keypower#1112: 3.318 L; keypower#1267: 3.318 L	keypower#1112: 3.318 L; keypower#1267: 3.318 L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi (2 tờ mới cùng khoá)	36	9
+D1703E2BG	disp	(không)	keypower#1107: 1.647 L; keypower#1262: 1.647 L	keypower#1107: 1.647 L; keypower#1262: 1.647 L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi (2 tờ mới cùng khoá)	32	7
+DC13093A0272	disp	(không)	keypower#1326: 12.7 L	keypower#1326: 12.7 L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	30	8
+V3300E2BG	compr	(không)	keypower#1266: 22.6 : 1	keypower#1266: 22.6 : 1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	30	8
+HC12V132ZLLAG2A	compr	(không)	keypower#1320: 16.5:1	keypower#1320: 16.5:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	26	1
+V2003TE2BG	compr	(không)	keypower#1111: 23: 1; keypower#1265: 23: 1	keypower#1111: 23: 1; keypower#1265: 23: 1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi (2 tờ mới cùng khoá)	25	5
+DC13072A0213	compr	(không)	keypower#1314: 16.3:1; keypower#1324: 16.3:1	keypower#1314: 16.3:1; keypower#1324: 16.3:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi (2 tờ mới cùng khoá)	24	6
+DP222CA	compr	depco-power#2093: 15.0:1; depco-power#2175: 15.0:1; lees-power#1197: 15：1	depco-power#2093: 15.0:1; depco-power#2175: 15.0:1; keypower#1341: 14.6:1; lees-power#1197: 15：1	keypower#1341: 14.6:1	tờ mới KHÁC nguồn cũ (3 nguồn cũ ghi giá trị khác)	23	1
+DC13072A0214	compr	(không)	keypower#1063: 16.3:1; keypower#1325: 16.3:1	keypower#1063: 16.3:1; keypower#1325: 16.3:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi (2 tờ mới cùng khoá)	22	2
+YC4D65D20	compr	(không)	keypower#1376: 17.5:1	keypower#1376: 17.5:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	22	6
+DC13093A0274	disp	(không)	keypower#1330: 12.7 L	keypower#1330: 12.7 L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	21	7
+V2403E2BG	disp	(không)	keypower#1110: 2.434 L; keypower#1264: 2.434 L	keypower#1110: 2.434 L; keypower#1264: 2.434 L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi (2 tờ mới cùng khoá)	20	8
+V1505E2BG	compr	(không)	keypower#1106: 24 : 1; keypower#1261: 24 : 1	keypower#1106: 24 : 1; keypower#1261: 24 : 1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi (2 tờ mới cùng khoá)	20	2
+YC6B210LD20	disp	jianghao-genset#107: 7.25; waeta-fujian#108: 7.25	jianghao-genset#107: 7.25; keypower#1384: 6.87 L; waeta-fujian#108: 7.25	keypower#1384: 6.87 L	tờ mới KHÁC nguồn cũ (2 nguồn cũ ghi giá trị khác)	19	1
+V3300E2BG	disp	(không)	keypower#1266: 3.318 L	keypower#1266: 3.318 L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	18	5
+V3300TE2BG	compr	(không)	keypower#1112: 21.8: 1; keypower#1267: 21.8: 1	keypower#1112: 21.8: 1; keypower#1267: 21.8: 1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi (2 tờ mới cùng khoá)	18	4
+10V1600G10F	compr	(không)	keypower#1122: 17.5:1	keypower#1122: 17.5:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	17	1
+DC13320A0263	compr	(không)	keypower#1062: 21.3:1	keypower#1062: 21.3:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	16	6
+DC13093A0274	compr	(không)	keypower#1330: 16.3:1	keypower#1330: 16.3:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	15	5
+YC4A140D30	compr	(không)	keypower#1353: 17.5:1	keypower#1353: 17.5:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	15	1
+V2403E2BG	compr	(không)	keypower#1110: 20.2: 1; keypower#1264: 20.2: 1	keypower#1110: 20.2: 1; keypower#1264: 20.2: 1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi (2 tờ mới cùng khoá)	14	6
+DC13320A0262	disp	(không)	keypower#1316: 12.7 L	keypower#1316: 12.7 L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	14	4
+DC13093A0272	cyl	(không)	keypower#1326: 6	keypower#1326: 6	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	14	4
+12M33D1420E201	compr	(không)	keypower#1250: 15:1	keypower#1250: 15:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	14	2
+3TNM74FNGGE	cyl	(không)	keypower#1272: 3	keypower#1272: 3	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	13	7
+V2203E2BG	compr	(không)	keypower#1109: 23: 1; keypower#1263: 23: 1	keypower#1109: 23: 1; keypower#1263: 23: 1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi (2 tờ mới cùng khoá)	13	2
+YC4D60D25	compr	shanhua#1006: 17.0：1; shanhua#1009: 17.0：1	keypower#1349: 17.5:1; shanhua#1006: 17.0：1; shanhua#1009: 17.0：1	keypower#1349: 17.5:1	tờ mới KHÁC nguồn cũ (2 nguồn cũ ghi giá trị khác)	13	3
+DC13320A0262	compr	(không)	keypower#1316: 21.3:1	keypower#1316: 21.3:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	12	5
+DC16093A0252	compr	(không)	keypower#1315: 16.7:1; keypower#1329: 16.7:1	keypower#1315: 16.7:1; keypower#1329: 16.7:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi (2 tờ mới cùng khoá)	10	1
+DC13320A0263	cyl	(không)	keypower#1062: 6	keypower#1062: 6	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	10	2
+DC13320A0261	disp	(không)	keypower#1068: 12.7 L	keypower#1068: 12.7 L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	9	3
+DC13320A0262	cyl	(không)	keypower#1316: 6	keypower#1316: 6	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	8	2
+DC13320A0263	disp	(không)	keypower#1062: 12.7 L	keypower#1062: 12.7 L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	8	2
+HC12V132ZLLAG2B	compr	(không)	keypower#1311: 16.5:1	keypower#1311: 16.5:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	8	1
+V2403E2BG	cyl	(không)	keypower#1110: 4; keypower#1264: 4	keypower#1110: 4; keypower#1264: 4	CHỈ MỘT NGUỒN: chỉ tờ mới ghi (2 tờ mới cùng khoá)	7	5
+3TNM74FNGGE	disp	(không)	keypower#1272: 0.993 L	keypower#1272: 0.993 L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	6	3
+DC13093A0274	cyl	(không)	keypower#1330: 6	keypower#1330: 6	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	6	2
+3TNM74FNGGE	compr	(không)	keypower#1272: 23.5:1	keypower#1272: 23.5:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	6	2
+WP23D36E201	disp	jianghao-genset#109: 2.29	jianghao-genset#109: 2.29; keypower#1231: 2.3L	keypower#1231: 2.3L	tờ mới KHÁC nguồn cũ (1 nguồn cũ ghi giá trị khác)	5	2
+DC16093A0251	compr	(không)	keypower#1317: 16.7:1	keypower#1317: 16.7:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	5	2
+DC13071A0201	compr	(không)	keypower#1321: 17.3:1	keypower#1321: 17.3:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	4	4
+16V4000G74S	disp	(không)	keypower#1287: 76.3 L	keypower#1287: 76.3 L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	4	2
+JE493ZDBE03	compr	(không)	keypower#1290: 18.2 :1	keypower#1290: 18.2 :1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	4	1
+3TNV76GGE	compr	(không)	keypower#1268: 23.5:1	keypower#1268: 23.5:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	4	1
+16M33D1580E311	cyl	(không)	keypower#1251: 16	keypower#1251: 16	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	4	2
+12V4000G74S	disp	(không)	keypower#1286: 57.2L	keypower#1286: 57.2L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	4	1
+DC16072A0213	compr	(không)	keypower#1066: 16.7:1; keypower#1333: 16.7:1	keypower#1066: 16.7:1; keypower#1333: 16.7:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi (2 tờ mới cùng khoá)	4	1
+12V4000G74S	compr	(không)	keypower#1286: 16.4:1	keypower#1286: 16.4:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	4	1
+D1803E2BG	compr	(không)	keypower#1108: 20.2: 1	keypower#1108: 20.2: 1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	3	3
+12M33D1450E310	disp	(không)	keypower#1095: 39.2L	keypower#1095: 39.2L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	3	1
+KDI3404TCR	disp	(không)	keypower#1150: 3.359 L	keypower#1150: 3.359 L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	3	3
+DC16072A0212	compr	(không)	keypower#1064: 16.7:1; keypower#1331: 16.7:1	keypower#1064: 16.7:1; keypower#1331: 16.7:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi (2 tờ mới cùng khoá)	3	1
+DC16071A0201	compr	(không)	keypower#1327: 16.7:1	keypower#1327: 16.7:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	2	1
+16V4000G74F	disp	(không)	keypower#1131: 76.3 L	keypower#1131: 76.3 L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	2	1
+DC13320A0261	compr	(không)	keypower#1068: 21.3:1	keypower#1068: 21.3:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	2	1
+16M33D1580E311	disp	(không)	keypower#1251: 52.3L	keypower#1251: 52.3L	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	2	1
+16M33D1580E311	compr	(không)	keypower#1251: 15:1	keypower#1251: 15:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	2	1
+HC12V132ZLLAG1A	compr	(không)	keypower#1075: 16.5:1	keypower#1075: 16.5:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	1	1
+DC16320A0261	compr	(không)	keypower#1319: 16.7:1	keypower#1319: 16.7:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	1	1
+WP23D36E201	compr	(không)	keypower#1231: 17.5:1	keypower#1231: 17.5:1	CHỈ MỘT NGUỒN: chỉ tờ mới ghi	1	1

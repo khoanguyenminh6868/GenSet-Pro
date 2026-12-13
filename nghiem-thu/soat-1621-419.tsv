@@ -1,0 +1,420 @@
+id	lượt	web model	web động cơ	web Hz	model nhận	động cơ nhận	Hz nhận	phân loại tự tính	lý do gốc (judge.drop)	phiếu động cơ khớp web đúng từng ký tự /6	khớp bỏ dấu câu /6	phiếu model khớp web /6	phiếu Hz khớp /6	đủ để nạp nếu hạ ngưỡng phiếu (≥ k/6, mọi trường)
+p10	49069210755-1	KP-C40P	4BT3.9-G1	50	KP-C40P		50	động cơ không nhận: chỉ khớp khi bỏ dấu câu	chỉ khớp web khi bỏ dấu câu ("4BT3.9G1" ↔ "4BT3.9-G1"): để trống, web bù	0	6	6	6	0
+p11	49051281651-1	KP-C40P	4BT3.9-G2	50	KP-C40P		50	động cơ không nhận: chỉ khớp khi bỏ dấu câu	chỉ khớp web khi bỏ dấu câu ("4BT3.9G2" ↔ "4BT3.9-G2"): để trống, web bù	1	6	6	6	1
+p12	49076283901-1	KP-C56P	4BTA3.9-G2	50	KP-C56P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4BTA3.9-G2" "4BTA3.9G2"	4	6	6	6	4
+p13	49077367454-1	KP-C65P	4BTA3.9-G2	50	KP-C65P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4BTA3.9-G2(AC58)" "4BTA3.9-G2(3C58)" "4BTA3.9-G2(0C58)"	0	0	6	6	0
+p14	49070474602-1	KP-C80P	4BTA3.9-G11	50	KP-C80P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4BTA3.9-G11" "4BTA3.9G11"	4	6	6	6	4
+p15	49022397707-1	KP-C100P	4BTA3.9-G13	50	KP-C100P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4BTA3.9-G13" "4BTA3.9G13"	4	6	6	6	4
+p16	49070474602-1	KP-C100P	6BT5.9-G2	50	KP-C100P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "B6BT5.9-G2" "BBT5.9-G2" "6BT5.9-G2"	3	3	6	6	3
+p17	49071821250-2	KP-C115P	6BTA5.9-G2	50	KP-C115P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BBTA5.9-G2" chỉ khác web "6BTA5.9-G2" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p18	48992381254-1	KP-C135P	6BTAA5.9-G2	50	KP-C135P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BBTAAS.9-G2" "BBTAA5.9-G2" "BBTAAS5.9-G2"	0	0	6	6	0
+p19	49052630757-3	KP-C150P	6BTAA5.9-G12	50	KP-C150P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BBTAA5.9-G12" chỉ khác web "6BTAA5.9-G12" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p20	48995392804-1	KP-C180P	6CTA8.3-G1	50	KP-C180P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BCTA8.3-G1" "BCTA8.3G1" "B6CTAB.3-G1" "BCTAB.3-G1" "B6CTA8.3-G1"	0	0	6	6	0
+p21	48996885975-1	KP-C180P	6CTA8.3-G2	50	KP-C180P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BCTA8.3-G2" chỉ khác web "6CTA8.3-G2" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p22	48992381254-1	KP-C200P	6CTAA8.3-G2	50	KP-C200P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BCTAA8.3-G2" "BCTAA8B.3-G2" "BCTAAB.3-G2"	0	0	6	6	0
+p23	49036350839-2	KP-C250P	6LTAA8.9-G2	50	KP-C250P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BLTAAB.9-G2" "BLTAA8.9-G2"	0	0	6	6	0
+p24	49035034067-1	KP-C250P	6LTAA8.9-G3	50	KP-C250P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BLTAA8B.9-G3" "BLTAAB.S-G3" "BLTAAB.9-G3" "B6LTAA8.9-G3" "BLTAA8.9-G3"	0	0	6	6	0
+p25	49052630757-3	KP-C275P	6LTAA9.5-G3	50	KP-C275P		50	động cơ không nhận: khác trang	khác trang web ("BLTAAS.5-G3" ↔ "6LTAA9.5-G3"), cần nhìn ảnh	0	0	6	6	0
+p26	49077367454-1	KP-C313P	6LTAA9.5-G1	50	KP-C313P		50	động cơ không nhận: khác trang	khác trang web ("BLTAAS.5-G1" ↔ "6LTAA9.5-G1"), cần nhìn ảnh	0	0	6	6	0
+p27	49077367454-1	KP-C388P	6ZTAA13-G3	50	KP-C388P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BZTAA13-G3" "BZTAA13G3" "6ZTAA13G3" "B6ZTAA13G3"	0	1	6	6	0
+p28	49070474602-1	KP-C425P	6ZTAA13-G2	50	KP-C425P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BZTAA13G2" chỉ khác web "6ZTAA13-G2" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	1	6	6	0
+p29	49022397707-1	KP-C438P	6ZTAA13-G4	50	KP-C438P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "QS213-G2" "(Sz213-G2" "05213G2" "QSz13-G2" "QSZ13-G2" "QSz213-G2"	0	0	6	6	0
+p30	49069210755-1	KP-C438P	QSZ13-G2	50	KP-C438P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "QS213-G2" "(Sz213-G2" "05213G2" "QSz13-G2" "QSZ13-G2" "QSz213-G2"	2	2	6	6	2
+p33	49060508499-3	KP-C500P	QSZ13-G10	50	KP-C500P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "QSz213-G10" "(Sz13-G10" "05213G10" "QSz13-G10" "@SZ13-G10"	2	2	6	6	2
+p35	48992381254-1	KP-C275P	NTA855-G1A	50	KP-C275P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "NTAB55-G1A" "NTABS5-G1A" "NTABS5G1A" "NTA855-G1A" "NTAB855-G1A"	1	1	6	6	1
+p36	49052630757-3	KP-C313P	NTA855-G1B	50	KP-C313P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "NTAB55-G1B" "NTAB55G1B" "NTA855-G1B"	2	2	6	6	2
+p37	49074956516-1	KP-C345P	NTA855-G2A	50	KP-C345P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "NTAB55-G2A" "NTA855-G2A"	2	2	6	6	2
+p38	49052630757-3	KP-C350P	NTA855-G4	50	KP-C350P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "NTAB55-G4" "NTABS5-G4" "NTA855-G4"	2	2	6	6	2
+p39	49051281651-1	KP-C375P	NTAA855-G7	50	KP-C375P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "NTAAB55-G7" chỉ khác web "NTAA855-G7" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	6	1
+p48	49060508499-3	KP-C575P	KTAA19-G6	50	KP-C575P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "KTAA19-GB" "KTAA19-GE" "KTAA19-G6"	3	3	6	6	3
+p49	49051281651-1	KP-C600P	KTAA19-G6A	50	KP-C600P		50	động cơ không nhận: khác trang	khác trang web ("KTAA19-GBA" ↔ "KTAA19-G6A"), cần nhìn ảnh	0	0	6	6	0
+p60	49036350839-2	KP-C1250P	KTA50-G3	50	KP-C1250P		50	động cơ không nhận: khác trang	khác trang web ("KTAS0-G3" ↔ "KTA50-G3"), cần nhìn ảnh	1	1	6	6	1
+p61	48992381254-1	KP-C1375P	KTA50-G8	50	KP-C1375P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "KTA50-G8" "KTASO-GB" "KTAS0-G8"	3	3	6	6	3
+p62	49070474602-1	KP-C1475P	KTA50-GS8	50	KP-C1475P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "KTA50-GS8" "KTAS0-GS8"	3	3	6	6	3
+p72	49051281651-1	KP-C1875P	QSK60-G3	50	KP-C1875P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "QSKB0-G3" chỉ khác web "QSK60-G3" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	6	1
+p74	49022397707-1	KP-C2000P	QSK60-G4	50	KP-C2000P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "QSKB0-G4" "QSK60-G4" "QSKB60-G4"	2	2	6	6	2
+p75	49074956516-1	KP-C2250P	QSK60-G8	50	KP-C2250P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "QSKB0-G8" chỉ khác web "QSK60-G8" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	6	1
+p76	48995392804-1	KP-C2250P	QSK60-G21	50	KP-C2250P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "QSKB0-G21" chỉ khác web "QSK60-G21" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	6	1
+p77	49036350839-2	KP-C2500P	QSK60-G23	50	KP-C2500P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "QSKB0-G23" "QSK60-G23"	2	2	6	6	2
+p82	49060508499-3	KP-P9P	403D-11G	50	KP-P9P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "403D-11G" "4030-116"	4	4	4	6	4
+p90	49036350839-2	KP-P45P	1103A-33TG1	50		1103A-33TG1	50	model không nhận	không đủ phiếu: "KP-P45P" "KP-P45pP"; nhận tờ vì công suất + Hz + mã động cơ "1103A-33TG1" + tiêu hao 100 % 7.2 L/h khớp	6	6	3	6	3
+p91	49013171018-1	KP-P60P	1103A-33TG2	50		1103A-33TG2	50	model không nhận	không đủ phiếu: "KP-P6OP" "KP-PEOP" "KP-P60P" "KP-PG6OP"; nhận tờ vì công suất + Hz + mã động cơ "1103A-33TG2" khớp tran	6	6	1	6	1
+p99	49035034067-1	KP-P225P	1506A-E88TAG2	50	KP-P225P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "1506AEBBTAG2" chỉ khác web "1506A-E88TAG2" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p100	49071821250-2	KP-P225P	1206A-E70TTAG2	50	KP-P225P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "120BAE70TTAG2" "120B6AE70TTAG2" "1206AE70TTAG2"	0	3	6	6	0
+p101	48995392804-1	KP-P250P	1206A-E70TTAG3	50	KP-P250P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "120BAE70TTAG3" "1206AE70TTAG3" "1206AE70TTAGS"	0	3	6	6	0
+p102	49077367454-1	KP-P250P	1506A-E88TAG3	50	KP-P250P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "1506AEBBTAG3" chỉ khác web "1506A-E88TAG3" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	6	1
+p103	49069210755-1	KP-P300P	1706A-E93TAG1	50	KP-P300P		50	động cơ không nhận: chỉ khớp khi bỏ dấu câu	chỉ khớp web khi bỏ dấu câu ("1706AE93TAG1" ↔ "1706A-E93TAG1"): để trống, web bù	0	3	6	6	0
+p104	49076283901-1	KP-P350P	1706A-E93TAG2	50	KP-P350P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "170BAES3TAG2" "1706AE93TAG2" "1706A-E93TAG2"	2	5	6	6	2
+p105	49071821250-2	KP-P350P	2206C-E13TAG2	50	KP-P350P		50	động cơ không nhận: chỉ khớp khi bỏ dấu câu	chỉ khớp web khi bỏ dấu câu ("2206CE13TAG2" ↔ "2206C-E13TAG2"): để trống, web bù	1	4	6	6	1
+p107	49036350839-2	KP-P450P	2506C-E15TAG1	50	KP-P450P		50	động cơ không nhận: chỉ khớp khi bỏ dấu câu	chỉ khớp web khi bỏ dấu câu ("2506CE15TAG1" ↔ "2506C-E15TAG1"): để trống, web bù	1	4	6	6	1
+p108	49071821250-2	KP-P500P	2506C-E15TAG2	50	KP-P500P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "250B8C-E15TAG2" "2508CE15TAG2" "2506CE15TAGR" "2506C-E15TAG2" "2506CE15TAG2"	1	3	6	6	1
+p109	49013171018-1	KP-P590P	2806C-E18TAG1A	50	KP-P590P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "280BC-E18TAGTA" "2806CE18TAGTA" "280BCE18TAGTA" "280B6CE18TAG1A" "2806CE18TAG1A"	0	2	6	6	0
+p110	49022397707-1	KP-P650P	2806A-E18TAG2	50	KP-P650P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "280BAE18TAG2" chỉ khác web "2806A-E18TAG2" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	2	6	6	1
+p122	49052630757-3	KP-V85P	TAD530GE	50		TAD 530GE	50	model không nhận	không đủ phiếu: "KP-V85P" "KP-v85P" "KP-Vv85P"; nhận tờ vì công suất + Hz + mã động cơ "TAD 530GE" + tiêu hao 100 % 19.1	6	6	4	6	4
+p124	49035034067-1	KP-V125P	TAD531GE	50	KP-V125P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "TAD532GE" "TADS32GE" "TADS532GE"	0	0	6	6	0
+p128	49035034067-1	KP-V250P	TAD734GE	50		TAD734GE	50	model không nhận	không đủ phiếu: "KP-V250P" "KP-v250P"; nhận tờ vì công suất + Hz + mã động cơ "TAD734GE" + tiêu hao 100 % 52.6 L/h khớp 	6	6	6	6	6
+p150	49070474602-1	KP-SN275P	DC09 072A 02-12	50	KP-SN275P		50	động cơ không nhận: khác trang	khác trang web ("DCOS 072A 02-12" ↔ "DC09 072A 02-12"), cần nhìn ảnh	0	0	6	6	0
+p151	49074956516-1	KP-SN300P	DC09 072A 02-13	50	KP-SN300P		50	động cơ không nhận: khác trang	khác trang web ("DCOS 072A 02-13" ↔ "DC09 072A 02-13"), cần nhìn ảnh	0	0	6	6	0
+p152	49020977984-1	KP-SN325P	DC09 072A 02-14	50	KP-SN325P		50	động cơ không nhận: khác trang	khác trang web ("DCOS 072A 02-14" ↔ "DC09 072A 02-14"), cần nhìn ảnh	0	0	6	6	0
+p158	49051281651-1	KP-SN600P	DC16 093A 02-53	50		DC16 093A 02-53	50	model không nhận	không đủ phiếu: "KP-SNGOOP" "KP-SN600P" "KP-SNG0OP" "KP-SN60OP"; nhận tờ vì công suất + Hz + mã động cơ "DC16 093A 02-53	6	6	1	6	1
+p159	49036350839-2	KP-SN625P	DC16 093A 02-54	50		DC16 093A 02-54	50	model không nhận	không đủ phiếu: "KP-SNG625P" "KP-SN625P" "KP-SNG25P"; nhận tờ vì công suất + Hz + mã động cơ "DC16 093A 02-54" + tiêu ha	6	6	3	6	3
+p164	49077367454-1	KP-SN250P	DC09 320A 02-61	50	KP-SN250P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "DCOS 320A 02-61" "DCO9 320A 02-61"	0	0	6	6	0
+p165	49036350839-2	KP-SN275P	DC09 320A 02-62	50	KP-SN275P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "DCOS 320A 02-62" "DCO9 320A 02-62"	0	0	6	6	0
+p166	49025885745-1	KP-SN300P	DC09 320A 02-63	50	KP-SN300P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "DCOS 320A 02-63" "DCO9 320A 02-63"	0	0	6	6	0
+p167	49051281651-1	KP-SN325P	DC09 320A 02-64	50	KP-SN325P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "DCOS 320A 02-64" "DCOS 320A 02-684" "DCO9 320A 02-64"	0	0	6	6	0
+p179	48996885975-1	KP-D85P	BF4M2012C G2	50	KP-D85P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF4M2012C G2" "BFAM2012C G2" "BF4AM2012C G2"	3	3	5	6	3
+p180	48992381254-1	KP-D100P	BF4M1013EC G1	50	KP-D100P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF4M1013EC G1" "BFAM1013EC G1" "BF4AM1013EC G1"	3	3	6	6	3
+p182	48995392804-1	KP-D135P	BF4M1013FC	50	KP-D135P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF4M1013FC" "BFAM1013FC" "BF4AM1013FC"	2	2	6	6	2
+p183	49070474602-1	KP-D160P	BF6M1013EC G1	50	KP-D160P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF6M1013EC G1" "BFEM1013EC G1"	2	2	6	6	2
+p184	49077367454-1	KP-D175P	BF6M1013EC G2	50	KP-D175P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF6M1013EC G2" "BFEM1013EC G2"	2	2	6	6	2
+p185	49070474602-1	KP-D180P	BF6M1013FC G2	50	KP-D180P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF6M1013FC G2" "BFEM1013FC G2"	2	2	6	6	2
+p186	48992381254-1	KP-D200P	BF6M1013FC G3	50	KP-D200P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF6M1013FC G3" "BFEM1013FC G3"	2	2	6	6	2
+p188	49060508499-3	KP-D225P	BF6M1015-LA GA	50	KP-D225P		50	động cơ không nhận: khác trang	khác trang web ("BFEM1015-LA GA" ↔ "BF6M1015-LA GA"), cần nhìn ảnh	1	1	6	6	1
+p189	48995392804-1	KP-D250P	BF6M1015C-LA G1A	50	KP-D250P		50	động cơ không nhận: khác trang	khác trang web ("BFEM1015C-LA G1A" ↔ "BF6M1015C-LA G1A"), cần nhìn ảnh	1	1	6	6	1
+p190	49070474602-1	KP-D275P	BF6M1015C-LA G2A	50	KP-D275P		50	động cơ không nhận: khác trang	khác trang web ("BFEM1015C-LA G2A" ↔ "BF6M1015C-LA G2A"), cần nhìn ảnh	1	1	6	6	1
+p191	49070474602-1	KP-D313P	BF6M1015C-LA G3A	50	KP-D313P		50	động cơ không nhận: khác trang	khác trang web ("BFEM1015C-LA G3A" ↔ "BF6M1015C-LA G3A"), cần nhìn ảnh	1	1	6	6	1
+p192	49022397707-1	KP-D350P	BF6M1015C-LA G4	50	KP-D350P		50	động cơ không nhận: khác trang	khác trang web ("BFEM1015C-LA G4" ↔ "BF6M1015C-LA G4"), cần nhìn ảnh	1	1	6	6	1
+p193	49071821250-2	KP-D375P	BF6M1015CP-LA G	50	KP-D375P		50	động cơ không nhận: khác trang	khác trang web ("BFEM1015CP-LA G" ↔ "BF6M1015CP-LA G"), cần nhìn ảnh	0	1	6	6	0
+p194	49076283901-1	KP-D438P	BF8M1015C-LA G1A	50	KP-D438P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF8M1015C-LA G1A" "BFBM1015CLA G1A" "BFBM1015C-LA G1A"	2	2	6	6	2
+p195	49035034067-1	KP-D450P	BF8M1015C-LA G2	50	KP-D450P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BFBM1015C-LA G2" "BFBM1015CLA G2" "BF8M1015C-LA G2"	2	2	6	6	2
+p197	49013171018-1	KP-D500P	BF8M1015CP-LA G2	50	KP-D500P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF8M1015CP-LA G2" "BFBM1015CP-LA G2"	3	3	5	6	3
+p198	49036350839-2	KP-D500P	BF8M1015CP-LA G3	50	KP-D500P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF8M1015CP-LA G3" "BFBM1015CP-LA G3"	3	3	5	6	3
+p199	49051281651-1	KP-D538P	BF8M1015CP-LA G4	50	KP-D538P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF8M1015CP-LA G4" "BFBM1015CP-LA G4"	3	3	6	6	3
+p200	49025885745-1	KP-D560P	BF8M1015CP-LA G5	50	KP-D560P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF8M1015CP-LA G5" "BFBM1015CP-LA G5"	3	3	5	6	3
+p208	48992381254-1	KP-W60P	WP4.1D66E200	50	KP-W60P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "WP4.1DBBE200" "WP4.1DB6E200" "\WP4.1DBBE200" "WP4.1D66E200"	2	2	3	6	2
+p213	49036350839-2	KP-W125P	WP6D132E200	50	KP-W125P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "WPBD132E200" "WPED132E200"	0	0	6	6	0
+p214	49020977984-1	KP-W150P	WP6D152E200	50	KP-W150P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "WPBD152E200" "WPED152E200"	0	0	6	6	0
+p215	49036350839-2	KP-W170P	WP6D167E200	50	KP-W170P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "WPBD167E200" "WPED167E200"	0	0	6	6	0
+p225	49077367454-1	KP-W500P	WP13D490E310	50	KP-W500P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "WP13D480E310" "WP13D490E310" "WP13D48S0E310"	3	3	6	6	3
+p226	49020977984-1	KP-W563P	6M33D633E200	50	KP-W563P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "B6M33DB33E200" "6M33D633E200" "BM33D633E200"	3	3	6	6	3
+p227	49052630757-3	KP-W625P	6M33D633E200	50	KP-W625P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "B6M33DB33E200" "6M33D633E200" "BM33D633E200"	3	3	5	6	3
+p229	49036350839-2	KP-W750P	6M33D725E310	50	KP-W750P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BM33D725E310" "B6M33D725E310" "6M33D725E310"	3	3	6	6	3
+p250	49074956516-1	KP-K9P	D1105-E2BG	50	KP-K9P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "D1105-E2BG" "D1105E2BG"	2	6	6	6	2
+p260	49036350839-2	KP-Y9P	3TNV76-GGE	50		3TNV76-GGE	50	model không nhận	không đủ phiếu: "KP-YSP" "KP-Y9P"; nhận tờ vì công suất + Hz + mã động cơ "3TNV76-GGE" + tiêu hao 100 % 2.5 L/h khớp tra	5	5	1	6	1
+p261	49060508499-3	KP-Y10P	3TNV82A-GGE	50	KP-Y10P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "3TNVB2A-GGE" chỉ khác web "3TNV82A-GGE" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p263	49077367454-1	KP-Y16P	4TNV88-GGE	50	KP-Y16P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4TNVB8-GGE" "4TNVBB-GGE" "4TNV88-GGE"	3	3	6	6	3
+p264	48996885975-1	KP-Y20P	4TNV84T-GGE	50	KP-Y20P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "ATNVBAT-GGE" "4TNVBAT-GGE" "ATNV84T-GGE" "ATNVB4T-GGE" "4TNVB4T-GGE"	0	0	6	6	0
+p265	49022397707-1	KP-Y30P	4TNV98-GGE	50	KP-Y30P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4TNVS8-GGE" "4TNVI8-GGE" "4TNVIB-GGE" "A4TNVI8-GGE" "4TNVO8-GGE"	0	0	6	6	0
+p266	48992381254-1	KP-Y33P	4TNV98-GGE	50	KP-Y33P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4TNVS8-GGE" "4TNVI8-GGE" "4TNVIB-GGE" "A4TNVI8-GGE" "4TNVO8-GGE"	0	0	6	6	0
+p267	49076283901-1	KP-Y40P	4TNV98T-GGE	50	KP-Y40P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4TNVIO8T-GGE" "4TNVI8T-GGE" "ATNVIBT-GGE" "A4TNVI8T-GGE" "A4TNVO8T-GGE" "4TNVO8T-GGE"	0	0	5	6	0
+p280	49076283901-1	KP-M2750P	120V 4000 G63	50	KP-M2750P		50	động cơ không nhận: khác trang	khác trang web ("20V 4000 G63" ↔ "120V 4000 G63"), cần nhìn ảnh	0	0	6	6	0
+p281	49077367454-1	KP-M3000P	20V 4000 G63L	50	KP-M3000P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "20V 4000 GB3L" "20V 4000 G63L" "20V 4000 GB63L"	2	2	6	6	2
+p284	48995392804-1	KP-M500S	10V 1600 G70F	50		10V 1600 G70F	50	model không nhận	không đủ phiếu: "KP-M500S" "KP-MS00S"; nhận tờ vì công suất + Hz + mã động cơ "10V 1600 G70F" khớp trang	6	6	4	6	4
+p285	49030485034-2	KP-M563S	10V 1600 G80F	50	KP-M563S		50	động cơ không nhận: khác trang	khác trang web ("10V 1600 GBOF" ↔ "10V 1600 G80F"), cần nhìn ảnh	0	0	4	6	0
+p287	49025885745-1	KP-M713S	12V 1600 G80F	50	KP-M713S		50	động cơ không nhận: khác trang	khác trang web ("12V 1600 GBOF" ↔ "12V 1600 G80F"), cần nhìn ảnh	0	0	6	6	0
+p293	49069210755-1	KP-M1650P	12V4000G14F	50	KP-M1650P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "12v4000G14F" "12V4000G14F" "12vV4000G14F"	5	5	6	6	5
+p294	49051281651-1	KP-M1838P	12V4000G24F	50	KP-M1838P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "12v4000G24F" "12vV4000G24F" "12V4000G24F"	4	4	6	6	4
+p298	48992381254-1	KP-M2750P	20V4000G24F	50	KP-M2750P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "20V4000G24F" "20v4000G24F"	6	6	6	6	6
+p300	48992381254-1	KP-M3200P	20V4000G44F	50	KP-M3200P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "20V4000G44F" "20v4000G44F"	6	6	6	6	6
+p301	49071821250-2	KP-M1800S	12V4000G74F	50	KP-M1800S		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "12vV4000G74F" "12V4000G74F"	3	3	6	6	3
+p304	49077367454-1	KP-M2500S	16V4000G84F	50	KP-M2500S		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "16V4000G84F" "16V4000GB4F"	3	3	6	6	3
+p305	49077367454-1	KP-M2750S	20V4000G64F	50	KP-M2750S		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "20V4000G64F" "20v4000G64F"	6	6	6	6	6
+p309	49074956516-1	KP-I20P	JE493DB-04	50		JE493DB-04	50	model không nhận	chữ I / 1 dễ lẫn: tờ đọc "KP-120P", trang "KP-I20P"; nhận tờ vì công suất + Hz + mã động cơ "JE493DB-04" + tiêu hao 100 	6	6	0	6	0
+p311	49074956516-1	KP-I30P	JE493ZDB-04	50		JE493ZDB-04	50	model không nhận	chữ I / 1 dễ lẫn: tờ đọc "KP-130P", trang "KP-I30P"; nhận tờ vì công suất + Hz + mã động cơ "JE493ZDB-04" + tiêu hao 100	5	5	1	6	1
+p312	49052630757-3	KP-I40P	JE493ZDB-02	50		JE493ZDB-02	50	model không nhận	chữ I / 1 dễ lẫn: tờ đọc "KP-140P", trang "KP-I40P"; nhận tờ vì công suất + Hz + mã động cơ "JE493ZDB-02" + tiêu hao 100	5	5	0	6	0
+p323	48992381254-1	KP-MB670P	S6R2-PTA-C	50	KP-MB670P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "SBR2-PTA-C" "S6Re-PTAC" "S6R2-PTA-C"	2	2	5	6	2
+p324	49076283901-1	KP-MB750P	S6R2-PTAA-C	50	KP-MB750P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "SBR2-PTAA-C" "SBRe-PTAAC" "SBR2-PTAAC" "SB6R2-PTAAC" "S6R2-PTAALC"	0	0	6	6	0
+p327	49030485034-2	KP-MB1500P	S12R-PTAA2-C	50	KP-MB1500P		50	động cơ không nhận: chỉ khớp khi bỏ dấu câu	chỉ khớp web khi bỏ dấu câu ("S12R-PTAA2C" ↔ "S12R-PTAA2-C"): để trống, web bù	0	6	6	6	0
+p331	49060508499-3	KP-MB2000P	S16R-PTAA2-C	50	KP-MB2000P		50	động cơ không nhận: chỉ khớp khi bỏ dấu câu	chỉ khớp web khi bỏ dấu câu ("S16R-PTAA2C" ↔ "S16R-PTAA2-C"): để trống, web bù	0	6	6	6	0
+p334	48995392804-1	KP-S16P	4Z2.3-G21	50	KP-S16P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "472.3621" "472.3G21"	0	0	4	6	0
+p335	49025885745-1	KP-S20P	4Z2.7-G11	50	KP-S20P		50	động cơ không nhận: khác trang	khác trang web ("472.7611" ↔ "4Z2.7-G11"), cần nhìn ảnh	0	0	4	6	0
+p336	49030485034-2	KP-S20P	4Z2.7-G21	50	KP-S20P		50	động cơ không nhận: khác trang	khác trang web ("472.7621" ↔ "4Z2.7-G21"), cần nhìn ảnh	0	0	4	6	0
+p337	49071821250-2	KP-S25P	4Z3.0-G11	50			50	model không nhận	không đủ phiếu: "473.0611" "473.0G11" "4Z3.0G11"	0	1	4	6	0
+p339	49071821250-2	KP-S28P	4Z3.0-G11	50			50	model không nhận	không đủ phiếu: "473.0611" "473.0G11" "4Z3.0G11"	0	1	4	6	0
+p341	48992381254-1	KP-S30P	4Z3.2-G11	50	KP-S30P		50	động cơ không nhận: khác trang	khác trang web ("473.2611" ↔ "4Z3.2-G11"), cần nhìn ảnh	0	0	6	6	0
+p342	49051281651-1	KP-S30P	4Z3.2-G21	50	KP-S30P		50	động cơ không nhận: khác trang	khác trang web ("473.2621" ↔ "4Z3.2-G21"), cần nhìn ảnh	0	0	6	6	0
+p343	49060508499-3	KP-S40P	4ZT3.2-G11	50	KP-S40P		50	động cơ không nhận: khác trang	khác trang web ("4773.2-G11" ↔ "4ZT3.2-G11"), cần nhìn ảnh	0	0	6	6	0
+p344	49074956516-1	KP-S40P	4ZT3.2-G21	50	KP-S40P		50	động cơ không nhận: khác trang	khác trang web ("4773.2-G21" ↔ "4ZT3.2-G21"), cần nhìn ảnh	0	0	6	6	0
+p345	49060508499-3	KP-S50P	4ZT3.5-G21	50	KP-S50P		50	động cơ không nhận: khác trang	khác trang web ("4773.5-G21" ↔ "4ZT3.5-G21"), cần nhìn ảnh	0	0	5	6	0
+p346	49074956516-1	KP-S60P	4ZT4.1-G21	50	KP-S60P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4774.1-G21" "47741621" "47141621" "47Z74.1-G21" "4Z74.1-G21"	0	0	6	6	0
+p350	49077367454-1	KP-S60P	4HT4.3-G22	50	KP-S60P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4HT4.3-G22" "4HT4.3G22" "4HT4.3622"	2	5	6	6	2
+p352	49069210755-1	KP-S85P	4HT4.3-G23	50	KP-S85P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4HT4.3-G23" "4HT4.3G23" "4HT4.3623"	3	5	5	6	3
+p354	48995392804-1	KP-S112P	4HTAA4.3-G23	50		4HTAA4.3-G23	50	model không nhận	không đủ phiếu: "KP-S112P" "KP-5112P"; nhận tờ vì công suất + Hz + mã động cơ "4HTAA4.3-G23" + tiêu hao 100 % 28.3 L/h k	6	6	4	6	4
+p355	49036350839-2	KP-S125P	4HTAA4.3-G22	50		4HTAA4.3-G22	50	model không nhận	không đủ phiếu: "KP-S125P" "KP-5125P"; nhận tờ vì công suất + Hz + mã động cơ "4HTAA4.3-G22" + tiêu hao 100 % 28.3 L/h k	6	6	4	6	4
+p356	49051281651-1	KP-S140P	6HTAA6.5-G21	50	KP-S140P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BHTAAB.5-G21" chỉ khác web "6HTAA6.5-G21" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	5	6	0
+p357	49076283901-1	KP-S150P	6HTAA6.5-G22	50	KP-S150P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BHTAAB.5-G22" chỉ khác web "6HTAA6.5-G22" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	5	6	0
+p358	49022397707-1	KP-S175P	6HTAA6.5-G23	50			50	model không nhận	mã đọc "BHTAAB.5-G23" chỉ khác web "6HTAA6.5-G23" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	4	6	0
+p359	49030485034-2	KP-S200P	6DTAA8.9-G21	50	KP-S200P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BDTAAB.9-G21" "BDTAAB.9G21" "6DTAAB.9G21" "B6DTAA8.9G21" "B6DTAAB.9-G21"	0	0	6	6	0
+p360	49013171018-1	KP-S225P	6DTAA8.9-G24	50			50	model không nhận	không đủ phiếu: "BDTAAB.9-G24" "BDTAAB.9G24" "6DTAAB.9G24" "BDTAAB.S-G24" "6DTAA8.9-G24" "6DTAAB.9-G24"	1	1	3	6	1
+p361	49022397707-1	KP-S250P	6DTAA8.9-G23	50	KP-S250P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BDTAA8.9-G23" "BDTAAB.9G23" "6DTAAB.9G23" "BDTAAB.9-G23" "6DTAA8.9G23" "6DTAAB.9-G23"	0	1	5	6	0
+p363	49013171018-1	KP-S300P	6ETAA11.8-G21	50	KP-S300P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BETAA11.8-G21" chỉ khác web "6ETAA11.8-G21" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p365	49013171018-1	KP-S313P	6ETAA11.8-G21	50	KP-S313P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BETAA11.8-G21" chỉ khác web "6ETAA11.8-G21" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	5	6	0
+p366	49071821250-2	KP-S350P	6ETAA11.8-G21	50	KP-S350P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BETAA11.8-G21" chỉ khác web "6ETAA11.8-G21" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p368	49022397707-1	KP-S375P	6ETAA11.8-G31	50	KP-S375P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BETAA11.8-G31" chỉ khác web "6ETAA11.8-G31" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	5	6	0
+p369	48992381254-1	KP-S400P	6ETAA12.8-G32	50	KP-S400P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BETAA12.8-G32" chỉ khác web "6ETAA12.8-G32" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p370	48992381254-1	KP-S450P	6ETAA12.8-G31	50	KP-S450P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BETAA12.8-G31" chỉ khác web "6ETAA12.8-G31" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p375	48995392804-1	KP-S563P	6KTAA25-G310	50	KP-S563P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BKTAA25-G310" chỉ khác web "6KTAA25-G310" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	5	6	0
+p377	49074956516-1	KP-S625P	6KTAA25-G39	50	KP-S625P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BKTAA25-G39" chỉ khác web "6KTAA25-G39" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	5	6	0
+p378	49070474602-1	KP-S660P	SC27G900D2	50	KP-S660P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "SC27GS00D2" "SC27G300D2" "SC27G900D2"	1	1	6	6	1
+p379	49020977984-1	KP-S660P	6KTAA25-G39	50	KP-S660P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BKTAA25-G39" chỉ khác web "6KTAA25-G39" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p380	49052630757-3	KP-S700P	6KTAA25-G38	50	KP-S700P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BKTAA25-G38" chỉ khác web "6KTAA25-G38" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p381	48992381254-1	KP-S750P	6KTAA25-G32	50	KP-S750P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BKTAA25-G32" chỉ khác web "6KTAA25-G32" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p382	49051281651-1	KP-S800P	6KTAA25-G31	50	KP-S800P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BKTAA25-G31" chỉ khác web "6KTAA25-G31" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p383	49036350839-2	KP-S900P	6WTAA35-G32	50	KP-S900P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BWTAA35-G32" chỉ khác web "6WTAA35-G32" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	5	6	0
+p384	49030485034-2	KP-S1000P	6WTAA35-G31	50			50	model không nhận	mã đọc "BWTAA35-G31" chỉ khác web "6WTAA35-G31" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	4	6	0
+p387	49074956516-1	KP-KL19P	KDI 1903M	50	KP-KL19P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "KDI 1903M" "KDI 1803M"	4	4	6	6	4
+p394	49020977984-1	KP-25P	4DW92-35D	50	KP-25P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "44DW82-35D" "44DW92-35D"	0	0	5	6	0
+p395	49022397707-1	KP-30P	4DW92-39D-HMS20W	50	KP-30P		50	động cơ không nhận: khác trang	khác trang web ("4DX21-45D" ↔ "4DW92-39D-HMS20W"), cần nhìn ảnh	0	0	6	6	0
+p401	49036350839-2	KP-100P	CA6DF2D-14D	50	KP-100P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "CABDF2D - 14D" chỉ khác web "CA6DF2D-14D" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p402	49035034067-1	KP-125P	CA6DF2-17D	50	KP-125P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "CABDF2-17D" chỉ khác web "CA6DF2-17D" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p404	49069210755-1	KP-188P	CA6DL1-24D	50	KP-188P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "CABDL1-24D" chỉ khác web "CA6DL1-24D" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p405	49013171018-1	KP-225P	CA6DL2-27D	50	KP-225P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "CABDL2-27D" chỉ khác web "CA6DL2-27D" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	5	6	0
+p406	48996885975-1	KP-250P	CA6DL2-30D	50	KP-250P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "CABDL2-30D" chỉ khác web "CA6DL2-30D" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p407	49052630757-3	KP-313P	CA6DM2J-39D	50	KP-313P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "CABDM2J-39D" chỉ khác web "CA6DM2J-39D" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p409	49076283901-1	KP-400P	CA6DM3J-48D	50	KP-400P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "CABDM3J-48D" chỉ khác web "CA6DM3J-48D" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p410	49036350839-2	KP-450P	CA6DM3-46DG33	50	KP-450P		50	động cơ không nhận: khác trang	khác trang web ("CABDM3J-46DG33" ↔ "CA6DM3-46DG33"), cần nhìn ảnh	0	0	6	6	0
+p411	49035034067-1	KP-625P	CA6DX3-77DG31	50	KP-625P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "CABDX3-77DG31" chỉ khác web "CA6DX3-77DG31" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p436	49020977984-1	KP-B18P	4M06G20/5	50	KP-B18P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "4M0BG20/5" chỉ khác web "4M06G20/5" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p437	49077367454-1	KP-B23P	4M06G25/5	50	KP-B23P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "4M0BG25/5" chỉ khác web "4M06G25/5" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p438	49036350839-2	KP-B30P	4M06G35/5	50	KP-B30P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4MOBG35/5" "4M0BG35/5"	0	0	6	6	0
+p439	49030485034-2	KP-B40P	4M06G44/5	50	KP-B40P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4M0BG44 /5" "4M0BG44/5" "4M06G44/5"	3	3	4	6	3
+p441	49074956516-1	KP-B50P	4M06G55/5	50	KP-B50P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4MOBG55/5" "4M0BG55/5" "4M0OBG55/5"	0	0	5	6	0
+p445	49051281651-1	KP-B135P	6M11G150/5	50	KP-B135P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BM11G150/5" "6M11G150/5" "B6M11G150/5"	2	2	6	6	2
+p446	49071821250-2	KP-B150P	6M11G165/5	50	KP-B150P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BM11G165/5" chỉ khác web "6M11G165/5" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	6	1
+p447	49071821250-2	KP-B200P	6M16G220/5	50	KP-B200P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BM16G220/5" "6M16G220/5" "B6M16G220/5"	2	2	6	6	2
+p448	49013171018-1	KP-B225P	6M16G250/5	50	KP-B225P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BM16G250/5" "6M16G250/5"	2	2	6	6	2
+p449	48996885975-1	KP-B250P	6M16G275/5	50	KP-B250P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BM16G275/5" chỉ khác web "6M16G275/5" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	6	1
+p450	48992381254-1	KP-B320P	6M16G350/5	50	KP-B320P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BM16G350/5" "6M16G350/5"	2	2	6	6	2
+p453	49025885745-1	KP-B450P	6M21G500/5	50	KP-B450P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BM21G500/5" "6M21G500/5" "B6M21G500/5"	2	2	6	6	2
+p454	48992381254-1	KP-B500P	6M21G550/5	50	KP-B500P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BM21G550/5" "6M21G550/5"	2	2	6	6	2
+p456	49077367454-1	KP-B650P	6M33G715/5	50	KP-B650P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BM33G715/5" chỉ khác web "6M33G715/5" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	6	1
+p457	49025885745-1	KP-B680P	6M33G750/5	50	KP-B680P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BM33G750/5" chỉ khác web "6M33G750/5" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	5	6	1
+p458	49030485034-2	KP-B750P	6M33G825/5	50	KP-B750P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "BM33G825/5" chỉ khác web "6M33G825/5" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	6	1
+p460	49020977984-1	KP-B900P	12M26G1000/5	50		12M26G1000/5	50	model không nhận	không đủ phiếu: "KP-B90OOP" "KP-B900P" "KP-BS0OOP" "KP-BS0OP"; nhận tờ vì công suất + Hz + mã động cơ "12M26G1000/5" + t	5	5	2	6	2
+p466	48996885975-1	KP-B1550P	16M33G1700/5	50	KP-B1550P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "16M33G1700/5" "18M33G1700/5"	4	4	6	6	4
+p469	49077367454-1	KP-B1875P	16M33G2000/5	50	KP-B1875P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "16M33G2000/5" "18M33G2000/5"	4	4	6	6	4
+p470	48996885975-1	KP-B2000P	16M33G2250/5	50	KP-B2000P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "16M33G2250/5" "18M33G2250/5"	4	4	6	6	4
+p476	48995392804-1	KP-B2750P	16M55G3000/5	50	KP-B2750P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "16M55G3000/5" "18M55G3000/5"	4	4	6	6	4
+p477	49025885745-1	KP-B3000P	16M55G3300/5	50	KP-B3000P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "16M55G3300/5" "18M55G3300/5"	4	4	6	6	4
+p478	49077367454-1	KP-B3250P	16M55G3750/5	50	KP-B3250P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "16M55G3750/5" "18M55G3750/5"	4	4	6	6	4
+p483	49052630757-3	KP-H200P	P086TI	50	KP-H200P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "PO8BTI" "POBBTI" "POBETI" "PO8GBTI" "POB6TI"	0	0	6	6	0
+p484	49013171018-1	KP-H225P	DP086LA	50	KP-H225P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "DPO8BLA" "DPOBBLA" "DPOBGLA" "DPOSELA" "DPOB6LA"	0	0	6	6	0
+p486	49076283901-1	KP-H300P	P126TI-II	50	KP-H300P		50	động cơ không nhận: khác: ô có 9 nét chữ, chữ đọc "P126THI" cần 7	ô có 9 nét chữ, chữ đọc "P126THI" cần 7	0	0	6	6	0
+p489	48992381254-1	KP-H460P	DP158LC	50	KP-H460P		50	động cơ không nhận: khác trang	khác trang web ("P158LC" ↔ "DP158LC"), cần nhìn ảnh	0	0	6	6	0
+p493	48996885975-1	KP-H688P	DP222LB	50		DP222LB	50	model không nhận	không đủ phiếu: "KP-HE688P" "KP-H688P"; nhận tờ vì công suất + Hz + mã động cơ "DP222LB" + tiêu hao 100 % 147.1 L/h khớp	6	6	4	6	4
+p496	49074956516-1	KP-H800P	DP222CBS	50	KP-H800P		50	động cơ không nhận: khác trang	khác trang web ("DP222CB" ↔ "DP222CBS"), cần nhìn ảnh	0	0	6	6	0
+p501	49071821250-2	KPX-C30P	4B3.9-G2	60	KPX-C30P		60	động cơ không nhận: chỉ khớp khi bỏ dấu câu	chỉ khớp web khi bỏ dấu câu ("4B3.9G2" ↔ "4B3.9-G2"): để trống, web bù	1	6	6	5	1
+p502	49076283901-1	KPX-C45P	4BT3.9-G2	60	KPX-C45P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4BT3.9-G2" "4BT3.9G2"	3	6	6	5	3
+p504	49077367454-1	KPX-C90P	4BTA3.9-G11	60	KPX-C90P		60	động cơ không nhận: chỉ khớp khi bỏ dấu câu	chỉ khớp web khi bỏ dấu câu ("4BTA3.9G11" ↔ "4BTA3.9-G11"): để trống, web bù	1	6	4	5	1
+p505	49030485034-2	KPX-C105P	6BT5.9-G2	60	KPX-C105P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "B6BT5.9-G2(AC86)" "BBT5.9-G2(AC86)" "6BT5.9-G2(ACBE)" "6BT5.9-G2(AC86)"	0	0	6	5	0
+p506	49051281651-1	KPX-C125P	6BT5.9-G2	60	KPX-C125P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "B6BT5.9-G2(ACS6)" "BBT5.9-G2(ACI6)" "6BT5.9-G2(AC36)" "BBT5.9-G2(ACS6)" "6BT5.9-G2(AC96)" "B6BT5.9-G2(A	0	0	6	5	0
+p507	49070474602-1	KPX-C130P	6BTA5.9-G2	60	KPX-C130P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BBTA5.9-G2" "BBTA5.9G2" "B6BTAS.9G2" "B6BTA5.9-G2" "BBTAS5.9-G2"	0	0	6	5	0
+p508	49035034067-1	KPX-C145P	6BTAA5.9-G2	60	KPX-C145P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BBTAAS.8-G2" "BBTAA5.9-G2" "BBTAAS.9G2" "BBTAAS.9-G2"	0	0	6	5	0
+p509	49035034067-1	KPX-C160P	6BTAA5.9-G12	60	KPX-C160P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BBTAA5.9-G12" "BBTAAG.9G12" "BBTAAS.9G12" "BBTAA5.8-G12" "BBTAA5.9G12" "BBTAAS5.9-G12"	0	0	6	5	0
+p510	49071821250-2	KPX-C190P	6CTA8.3-G2	60	KPX-C190P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BCTAB.3-G2" "6CTA8.3-G2" "BCTA8.3-G2"	1	1	6	5	1
+p511	49060508499-3	KPX-C210P	6CTAA8.3-G2	60	KPX-C210P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BCTAAB.3-G2" "BCTAA8.3G2" "B6CTAAB.3-G2"	0	0	6	5	0
+p512	48996885975-1	KPX-C260P	6LTAA8.9-G2	60	KPX-C260P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "BLTAAB.9-G2" chỉ khác web "6LTAA8.9-G2" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	5	0
+p513	49025885745-1	KPX-C280P	6LTAA8.9-G3	60	KPX-C280P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BLTAA8B.9-G3" "BLTAAB.9-G3" "B6LTAAB.9-G3" "B6LTAA8.9-G3" "BLTAA8.9-G3"	0	0	6	5	0
+p514	49077367454-1	KPX-C285P	6LTAA9.5-G3	60	KPX-C285P		60	động cơ không nhận: khác trang	khác trang web ("BLTAAS.5-G3" ↔ "6LTAA9.5-G3"), cần nhìn ảnh	0	0	6	5	0
+p515	49051281651-1	KPX-C320P	6LTAA9.5-G1	60	KPX-C320P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BLTAA9.5-G1" "BLTAAS.5-G1"	0	0	6	5	0
+p516	49070474602-1	KPX-C388P	6ZTAA13-G3	60	KPX-C388P		60	động cơ không nhận: khác trang	khác trang web ("B6ZTAA13-G3" ↔ "6ZTAA13-G3"), cần nhìn ảnh	1	1	6	6	1
+p517	49069210755-1	KPX-C438P	6ZTAA13-G2	60	KPX-C438P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "B6ZTAA13-G2" "BZTAA13-G2" "6ZTAA13-G2"	1	1	6	6	1
+p518	48995392804-1	KPX-C438P	QSZ13-G2	60	KPX-C438P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "QSz213-G2" "3521362" "0521362" "QSz13G2" "QSz213G2"	0	1	6	6	0
+p519	49013171018-1	KPX-C475P	QSZ13-G3	60	KPX-C475P		60	động cơ không nhận: chỉ khớp khi bỏ dấu câu	chỉ khớp web khi bỏ dấu câu ("QSZ13G3" ↔ "QSZ13-G3"): để trống, web bù	0	3	6	6	0
+p520	49030485034-2	KPX-C550P	QSZ13-G11	60	KPX-C550P		60	động cơ không nhận: chỉ khớp khi bỏ dấu câu	chỉ khớp web khi bỏ dấu câu ("QSZ13G11" ↔ "QSZ13-G11"): để trống, web bù	0	3	6	5	0
+p522	48992381254-1	KPX-C300P	NTA855-G1	60	KPX-C300P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "NTAB855-G1" "NTAB55-G1" "NTAB55G1" "NTA855-G1"	2	2	6	5	2
+p523	49060508499-3	KPX-C344P	NTA855-G1B	60	KPX-C344P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "NTA855-G1B" "NTAB55-G1B" "NTAB55-GB"	3	3	6	5	3
+p526	49069210755-1	KPX-C438P	KTA19-G2	60	KPX-C438P		60	động cơ không nhận: chỉ khớp khi bỏ dấu câu	chỉ khớp web khi bỏ dấu câu ("KTA19G2" ↔ "KTA19-G2"): để trống, web bù	0	5	6	5	0
+p527	49036350839-2	KPX-C512P	KTA19-G3	60	KPX-C512P		60	động cơ không nhận: chỉ khớp khi bỏ dấu câu	chỉ khớp web khi bỏ dấu câu ("KTA19G3" ↔ "KTA19-G3"): để trống, web bù	1	5	6	5	1
+p529	49025885745-1	KPX-C550P	KTA19-G4	60	KPX-C550P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "KTA18-G4" "KTA19-G4" "KTA19G4"	3	5	6	5	3
+p532	49070474602-1	KPX-C775P	KT38-G	60	KPX-C775P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "KT38-G" "KT38G"	3	6	6	5	3
+p533	49022397707-1	KPX-C875P	KTA38-G1	60	KPX-C875P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "KTA38-G1" "KTA38G1"	3	6	6	5	3
+p534	49020977984-1	KPX-C900P	KTA38-G2	60	KPX-C900P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "KTA38-G2" "KTA38G2"	4	6	6	5	4
+p538	49025885745-1	KPX-C1375S	KTA38-G9	60	KPX-C1375S		60	động cơ không nhận: khác: không thấy vạch chia cột	không thấy vạch chia cột	0	0	5	6	0
+p539	49020977984-1	KPX-C1375P	KTA50-G3	60	KPX-C1375P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "KTA50-G3" "KTA50G3" "KTAS0G3" "KTAS0-G3"	2	3	6	4	2
+p540	49052630757-3	KPX-C1575P	KTA50-G9	60	KPX-C1575P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "KTA50-G9" "KTA50G9" "KTAS0GS" "KTA50-GS" "KTAS0-G9"	1	2	6	4	1
+p544	49020977984-1	KPX-C1038P	QST30-G3	60	KPX-C1038P		60	động cơ không nhận: chỉ khớp khi bỏ dấu câu	chỉ khớp web khi bỏ dấu câu ("QST30G3" ↔ "QST30-G3"): để trống, web bù	0	6	6	5	0
+p545	49022397707-1	KPX-C1138P	QST30-G4	60	KPX-C1138P		60	động cơ không nhận: chỉ khớp khi bỏ dấu câu	chỉ khớp web khi bỏ dấu câu ("QST30G4" ↔ "QST30-G4"): để trống, web bù	0	6	6	5	0
+p551	49022397707-1	KPX-C2844P	QSK78-G11	60	KPX-C2844P		60	động cơ không nhận: khác trang	khác trang web ("QSK78-G7" ↔ "QSK78-G11"), cần nhìn ảnh	0	0	6	4	0
+p563	49060508499-3	KPX-P90P	1104A-44TG2	60		1104A-44TG2	60	model không nhận	không đủ phiếu: "KPX-PS0P" "KPX-P90P" "KPX-PO0P" "KPX-POOP" "KPX-PSOP"; nhận tờ vì công suất + Hz + mã động cơ "1104A-44	3	4	2	5	2
+p568	49076283901-1	KPX-P213P	1206A-E70TTAG1	60	KPX-P213P		60	động cơ không nhận: khác trang	khác trang web ("1206AE70TAG1" ↔ "1206A-E70TTAG1"), cần nhìn ảnh	0	0	6	5	0
+p569	49030485034-2	KPX-P245P	1506A-E88TAG2	60	KPX-P245P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "150BAEB8TAG2" "1506AEB8TAG2" "1506AEBBTAG2" "1506A-EBBTAG2" "1506A-EB8TAG2"	0	0	6	6	0
+p570	49030485034-2	KPX-P281P	1506A-E88TAG3	60	KPX-P281P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "150BAEB8TAG3" "1506AEB8TAG3" "1506AEBBTAG3" "1506A-EBBTAG3" "1506A-E88TAG3"	1	1	6	6	1
+p571	48995392804-1	KPX-P350P	1706A-E93TAG1	60	KPX-P350P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "170BAES3TAG1" "1706AE93TAGT" "1706AE93TAG1" "1706A-E93TAG1T" "1706AE9S3TAG1"	0	2	6	6	0
+p572	49069210755-1	KPX-P400P	2206C-E13TAG2	60	KPX-P400P		60	động cơ không nhận: chỉ khớp khi bỏ dấu câu	chỉ khớp web khi bỏ dấu câu ("2206CE13TAG2" ↔ "2206C-E13TAG2"): để trống, web bù	1	4	6	4	1
+p573	49035034067-1	KPX-P500P	2506C-E15TAG1	60	KPX-P500P		60	động cơ không nhận: chỉ khớp khi bỏ dấu câu	chỉ khớp web khi bỏ dấu câu ("2506CE15TAG1" ↔ "2506C-E15TAG1"): để trống, web bù	1	4	6	4	1
+p574	49030485034-2	KPX-P560P	2506C-E15TAG3	60	KPX-P560P		60	động cơ không nhận: chỉ khớp khi bỏ dấu câu	chỉ khớp web khi bỏ dấu câu ("2506CE15TAG3" ↔ "2506C-E15TAG3"): để trống, web bù	1	5	5	4	1
+p575	48992381254-1	KPX-P625P	2806C-E18TAG1A	60	KPX-P625P		60	động cơ không nhận: chỉ khớp khi bỏ dấu câu	chỉ khớp web khi bỏ dấu câu ("2806CE18TAG1A" ↔ "2806C-E18TAG1A"): để trống, web bù	0	3	6	4	0
+p584	49035034067-1	KPX-V130P	TAD532GE	60	KPX-V130P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "TADS532GE" "TAD532GE" "TADS32GE"	3	3	6	5	3
+p599	49030485034-2	KPX-SN275P	DC09 072A 02-11	60	KPX-SN275P		60	động cơ không nhận: khác trang	khác trang web ("DCOS 072A 02-11" ↔ "DC09 072A 02-11"), cần nhìn ảnh	0	0	6	4	0
+p600	49070474602-1	KPX-SN300P	DC09 072A 02-12	60	KPX-SN300P		60	động cơ không nhận: khác trang	khác trang web ("DCOS 072A 02-12" ↔ "DC09 072A 02-12"), cần nhìn ảnh	0	0	6	4	0
+p601	49071821250-2	KPX-SN330P	DC09 072A 02-13	60	KPX-SN330P		60	động cơ không nhận: khác trang	khác trang web ("DCOS 072A 02-13" ↔ "DC09 072A 02-13"), cần nhìn ảnh	0	0	6	4	0
+p611	49051281651-1	KPX-SN275P	DC09 071A 02-01	60	KPX-SN275P		60	động cơ không nhận: khác trang	khác trang web ("DCOS 071A 02-01" ↔ "DC09 071A 02-01"), cần nhìn ảnh	0	0	6	4	0
+p612	49074956516-1	KPX-SN300P	DC09 071A 02-02	60	KPX-SN300P		60	động cơ không nhận: khác trang	khác trang web ("DCOS 071A 02-02" ↔ "DC09 071A 02-02"), cần nhìn ảnh	0	0	6	4	0
+p613	49051281651-1	KPX-SN330P	DC09 071A 02-03	60	KPX-SN330P		60	động cơ không nhận: khác trang	khác trang web ("DCOS 071A 02-03" ↔ "DC09 071A 02-03"), cần nhìn ảnh	0	0	6	4	0
+p618	49020977984-1	KPX-B23P	4M06G20/6	60	KPX-B23P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "4M0BG20/6" chỉ khác web "4M06G20/6" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	5	0
+p619	49076283901-1	KPX-B28P	4M06G25/6	60	KPX-B28P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "4M0BG25/6" chỉ khác web "4M06G25/6" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	4	0
+p620	49071821250-2	KPX-B38P	4M06G33/6	60	KPX-B38P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4MOBG33/6" "4M0BG33/6"	0	0	6	4	0
+p621	48995392804-1	KPX-B45P	4M06G41/6	60	KPX-B45P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "4M0BG41/6" chỉ khác web "4M06G41/6" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	4	1
+p622	49051281651-1	KPX-B53P	4M06G50/6	60	KPX-B53P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4MOBG50/6" "4M0BG50/6" "4MO0BG50/6" "4MOB6G50/6"	0	0	6	5	0
+p623	49069210755-1	KPX-B63P	4M06G55/6	60	KPX-B63P		60	động cơ không nhận: khác trang	khác trang web ("4MOBG55/6" ↔ "4M06G55/6"), cần nhìn ảnh	0	0	5	5	0
+p624	49025885745-1	KPX-B90P	4M10G83/6	60		4M10G83/6	60	model không nhận	không đủ phiếu: "KPX-B9OP" "KPX-BSOP" "KPX-B90P" "KPX-BOOP"; nhận tờ vì công suất + Hz + mã động cơ "4M10G83/6" khớp tra	6	6	1	5	1
+p626	48996885975-1	KPX-B125P	6M11G110/6	60	KPX-B125P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "B6M11G110/6" "BM11G110/6" "6M11G110/6"	1	1	6	5	1
+p627	48992381254-1	KPX-B150P	6M11G135/6	60	KPX-B150P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "BM11G135/6" chỉ khác web "6M11G135/6" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	5	1
+p628	49035034067-1	KPX-B180P	6M11G160/6	60	KPX-B180P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "B6M11G160/6" "B8M11G160/6" "6M11G160/6"	2	2	6	5	2
+p630	49060508499-3	KPX-B225P	6M16G200/6	60	KPX-B225P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BM16G200/6" "B8M16G200/6" "6M16G200/6" "B6M16G200/6"	2	2	6	5	2
+p631	49020977984-1	KPX-B250P	6M16G220/6	60	KPX-B250P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BM16G220/6" "B8M16G220/6" "6M16G220/6"	2	2	6	5	2
+p632	49076283901-1	KPX-B280P	6M16G250/6	60	KPX-B280P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BM16G250/6" "B8M16G250/6" "6M16G250/6"	2	2	6	5	2
+p633	49070474602-1	KPX-B350P	6M16G308/6	60	KPX-B350P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "B6M16G308/6" "B8M16G308/6" "6M16G308/6" "BM16G308/6"	2	2	6	5	2
+p634	49020977984-1	KPX-B375P	6M21G330/6	60	KPX-B375P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BM21G330/6" "B8M21G330/6" "6M21G330/6" "B6M21G330/6"	2	2	6	5	2
+p635	49035034067-1	KPX-B438P	6M21G390/6	60	KPX-B438P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BM21G390/6" "B8M21G390/6" "6M21G380/6" "BM21G380/6" "6M21G390/6" "B6M21G390/6"	1	1	6	5	1
+p636	49076283901-1	KPX-B450P	6M21G400/6	60	KPX-B450P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BM21G400/6" "B8M21G400/6" "6M216400/6" "6M21G400/6" "B6M21G400/6"	1	1	6	5	1
+p637	49035034067-1	KPX-B500P	6M21G460/6	60	KPX-B500P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BM21G460/6" "B8M21G460/6" "6M21G460/6" "B6M21G460/6"	2	2	6	5	2
+p638	49025885745-1	KPX-B625P	6M33G575/6	60	KPX-B625P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "BM33G575/6" chỉ khác web "6M33G575/6" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	5	1
+p639	49076283901-1	KPX-B650P	6M33G575/6	60	KPX-B650P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "BM33G575/6" chỉ khác web "6M33G575/6" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	5	1
+p640	49077367454-1	KPX-B720P	6M33G633/6	60	KPX-B720P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "BM33G633/6" chỉ khác web "6M33G633/6" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	5	1
+p641	49076283901-1	KPX-B750P	6M33G660/6	60	KPX-B750P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "BM33G660/6" chỉ khác web "6M33G660/6" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	5	1
+p643	49013171018-1	KPX-B1000P	12M26G900/6	60	KPX-B1000P		60	động cơ không nhận: khác trang	khác trang web ("12M26GS00/6" ↔ "12M26G900/6"), cần nhìn ảnh	0	0	6	5	0
+p644	49035034067-1	KPX-B1125P	12M26G1000/6	60	KPX-B1125P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "12M28G1000/6" "12M26G1000/6"	4	4	6	5	4
+p650	49036350839-2	KPX-B2000P	16M33G1750/6	60	KPX-B2000P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "16M33G1750/6" "18M33G1750/6"	4	4	6	5	4
+p665	49077367454-1	KPX-W84P	WP4.1D95E201	60		WP4.1D95E201	60	model không nhận	không đủ phiếu: "KPX-W84pP" "KPX-W84P" "KPX-W84p" "KPX-W8ap"; nhận tờ vì công suất + Hz + mã động cơ "WP4.1D95E201" + ti	4	4	3	5	3
+p669	49074956516-1	KPX-W125P	WP6D132E201	60	KPX-W125P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "WPBD132E201" "\WPBD132E201" "WPED132E201"	0	0	6	5	0
+p670	49030485034-2	KPX-W150P	WP6D158E201	60	KPX-W150P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "WPBD158E201" "WPED158E201"	0	0	6	5	0
+p671	49020977984-1	KPX-W188S	WP6D180E201	60	KPX-W188S		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "WPBD180E201" "\WPBD180E201" "WPED180E201"	0	0	6	5	0
+p682	49035034067-1	KPX-W625P	6M33D670E201	60	KPX-W625P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "B6M33D670E201" "BM33D670E201" "6M33D670E201"	2	2	5	5	2
+p685	49069210755-1	KPX-W750P	6M33D740E311	60	KPX-W750P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "B6M33D740E311" "BM33D740E311" "6M33D740E311"	2	2	6	6	2
+p704	49052630757-3	KPX-K10P	D1105-E2BG	60	KPX-K10P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "D1105-E2BG" "D1105E2BG"	2	6	6	5	2
+p714	49070474602-1	KPX-Y12P	3TNV82A-GGE	60	KPX-Y12P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "3TNVB2A-GGE" chỉ khác web "3TNV82A-GGE" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	4	0
+p715	48992381254-1	KPX-Y12P	3TNV82A-BGGE	60	KPX-Y12P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "3TNVB82A-BGGE" "3TNVB2A-BGGE" "3TNV82A-BGGE"	2	2	6	4	2
+p718	49051281651-1	KPX-Y21P	4TNV88-GGE	60	KPX-Y21P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4TNVB8-GGE" "4TNVBB-GGE" "4TNV88-GGE"	3	3	6	4	3
+p719	48996885975-1	KPX-Y21P	4TNV88-GGE	60	KPX-Y21P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4TNVB8-BGGE" "4TNV8B-BGGE" "4TNV88-BGGE"	0	0	6	4	0
+p720	48995392804-1	KPX-Y26P	4TNV84T-GGE	60	KPX-Y26P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "ATNVBAT-GGE" "4TNVBAT-GGE" "ATNV84T-GGE" "ATNVB4T-GGE" "4TNVB4T-GGE"	0	0	6	4	0
+p722	49071821250-2	KPX-Y34P	4TNV98-GGE	60	KPX-Y34P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4TNVS8-GGE" "4TNVI8-GGE" "4TNVIB-GGE" "A4TNVI8-GGE" "4TNVO8-GGE"	0	0	6	4	0
+p723	49036350839-2	KPX-Y34P	4TNV98-ZGGE	60	KPX-Y34P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4TNVS8-ZGGE" "4TNVI8-ZGGE" "4TNV9B-ZGGE" "4TNVO8-ZGGE" "4TNV9O8-ZGGE"	0	0	6	4	0
+p724	49035034067-1	KPX-Y40P	4TNV98-GGE	60	KPX-Y40P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4TNVS8-ZGGE" "4TNVI8-ZGGE" "4TNV9B-ZGGE" "4TNVO8-ZGGE" "4TNV9O8-ZGGE"	0	0	6	4	0
+p725	49070474602-1	KPX-Y40P	4TNV98-ZGGE	60	KPX-Y40P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4TNVS8-ZGGE" "4TNVI8-ZGGE" "4TNV9B-ZGGE" "4TNVO8-ZGGE" "4TNV9O8-ZGGE"	0	0	6	4	0
+p726	49077367454-1	KPX-Y49P	4TNV98T-GGE	60	KPX-Y49P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4TNVIO8T-GGE" "4TNVI8T-GGE" "ATNVIBT-GGE" "A4TNVI8T-GGE" "A4TNVO8T-GGE" "4TNVO8T-GGE"	0	0	6	4	0
+p727	48996885975-1	KPX-Y49P	4TNV98T-ZGGE	60	KPX-Y49P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4TNVIO8T-ZGGE" "4TNVI8T-ZGGE" "4TNVOBT-ZGGE" "A4TNVI8T-ZGGE" "4TNVO8T-ZGGE"	0	0	6	4	0
+p731	49071821250-2	KPX-Y9P	3TNV80F-NGGE	60	KPX-Y9P		60	động cơ không nhận: khác trang	khác trang web ("3TNVBOF-NGGE" ↔ "3TNV80F-NGGE"), cần nhìn ảnh	0	0	2	4	0
+p733	48992381254-1	KPX-Y26P	4TNV86CT-GGE	60	KPX-Y26P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4TNVBBCT-GGE" "4TNV8BCT-GGE" "4TNVB6CT-GGE"	0	0	6	4	0
+p734	49020977984-1	KPX-Y40P	4TNV98C-GGE	60	KPX-Y40P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4TNVS8C-GGE" "4TNVIBC-GGE" "4TNVO8C-GGE"	0	0	6	4	0
+p735	49025885745-1	KPX-Y49P	4TNV98CT-GGE	60	KPX-Y49P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4TNVS8CT-GGE" "4TNVIBCT-GGE" "4TNVI8CT-GGE" "4TNVO8CT-GGE"	0	0	6	4	0
+p737	48995392804-1	KPX-M938P	12V 2000 G85	60	KPX-M938P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "12V 2000 G85" "12V 2000 GBS"	4	4	6	5	4
+p739	49076283901-1	KPX-M1188P	16V 2000 G85	60	KPX-M1188P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "16V 2000 G85" "16V 2000 GBS"	4	4	6	5	4
+p740	49052630757-3	KPX-M1375P	18V 2000 G85	60	KPX-M1375P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "18V 2000 G85" "18V 2000 GBS"	4	4	6	5	4
+p747	49077367454-1	KPX-M3500P	20V 4000 G83L	60	KPX-M3500P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "20V 4000 G83L" "20V 4000 GB3L" "20V 4000 GB83L"	2	2	6	5	2
+p750	49070474602-1	KPX-M2300P	16V4000G14S	60	KPX-M2300P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "16v4000G14S" "16V4000G14S"	6	6	6	5	6
+p754	48992381254-1	KPX-M3500P	20V4000G44S	60	KPX-M3500P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "20v40006G44S" "20v4000G44S" "20v4000644S"	2	2	6	5	2
+p758	49052630757-3	KPX-M2860S	16V 4000 G84S	60	KPX-M2860S		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "16V 4000 GB4S" "16V 4000 G84S" "16V 4000 GB84S"	2	2	6	5	2
+p759	49076283901-1	KPX-M3200S	20V 4000 G64S	60	KPX-M3200S		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "20V 4000 GB4S" "20V 4000 G64S" "20V 4000 GB64S"	3	3	6	5	3
+p763	49069210755-1	KPX-I30P	JE493DBE-01	60			60	model không nhận	không đủ phiếu: "JE493DBE-O1" "JE493DBEQ1" "JE493DBE-01"	2	2	2	4	2
+p773	49076283901-1	KPX-S20P	4Z2.3-G12	60	KPX-S20P		60	động cơ không nhận: khác trang	khác trang web ("472.3612" ↔ "4Z2.3-G12"), cần nhìn ảnh	0	0	6	5	0
+p774	49076283901-1	KPX-S25P	4Z2.7-G12	60	KPX-S25P		60	động cơ không nhận: khác trang	khác trang web ("472.7612" ↔ "4Z2.7-G12"), cần nhìn ảnh	0	1	6	5	0
+p775	49076283901-1	KPX-S30P	4Z3.0-G12	60	KPX-S30P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "473.0612" "473.0G12"	0	0	6	5	0
+p776	49013171018-1	KPX-S38P	4Z3.2-G12	60	KPX-S38P		60	động cơ không nhận: khác trang	khác trang web ("473.2612" ↔ "4Z3.2-G12"), cần nhìn ảnh	0	1	6	5	0
+p777	49051281651-1	KPX-S42P	4ZT3.2-G12	60	KPX-S42P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4773.2-G12" "4713.2G12" "4713.2-G12" "47713.2-6G12"	0	0	5	5	0
+p778	49035034067-1	KPX-S63P	4HT4.3-G21	60	KPX-S63P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4HT4.3-G21" "4HT4.3G21" "4HT4.36G21"	1	4	6	5	1
+p780	48995392804-1	KPX-S85P	4HT4.3-G23	60	KPX-S85P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "4HT4.3-G23" "4HT4.3G23" "4HT4.3623"	3	5	6	5	3
+p784	49051281651-1	KPX-S150P	6HTAA6.5-G21	60	KPX-S150P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "BHTAAB.5-G21" chỉ khác web "6HTAA6.5-G21" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	5	4	0
+p785	49020977984-1	KPX-S160P	6HTAA6.5-G22	60	KPX-S160P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "BHTAAB.5-G22" chỉ khác web "6HTAA6.5-G22" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	4	0
+p786	49036350839-2	KPX-S188P	6HTAA6.5-G23	60			60	model không nhận	mã đọc "BHTAAB.5-G23" chỉ khác web "6HTAA6.5-G23" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	3	4	0
+p787	49035034067-1	KPX-S200P	6DTAA8.9-G21	60	KPX-S200P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BDTAAB.9-G21" "BDTAAB.9G21" "6DTAAB.9G21" "B6DTAA8.9G21" "B6DTAAB.9-G21"	0	0	5	4	0
+p788	49069210755-1	KPX-S214P	6DTAA8.9-G21	60			60	model không nhận	không đủ phiếu: "BDTAAB.9-G21" "BDTAAB.9G21" "6DTAAB.9G21" "B6DTAA8.9G21" "B6DTAAB.9-G21"	0	0	3	4	0
+p790	49060508499-3	KPX-S275P	6DTAA8.9-G23	60	KPX-S275P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BDTAA8.9-G23" "BDTAAB.9G23" "6DTAAB.9G23" "BDTAAB.9-G23" "6DTAA8.9G23" "6DTAAB.9-G23"	0	1	4	5	0
+p791	49070474602-1	KPX-S313P	6ETAA11.8-G21	60	KPX-S313P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "BETAA11.8-G21" chỉ khác web "6ETAA11.8-G21" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	4	5	0
+p792	49071821250-2	KPX-S350P	6ETAA11.8-G21	60	KPX-S350P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "BETAA11.8-G21" chỉ khác web "6ETAA11.8-G21" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	4	0
+p793	49070474602-1	KPX-S375P	6ETAA11.8-G31	60	KPX-S375P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "BETAA11.8-G31" chỉ khác web "6ETAA11.8-G31" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	4	4	0
+p794	49013171018-1	KPX-S400P	6ETAA12.8-G32	60	KPX-S400P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "BETAA12.8-G32" chỉ khác web "6ETAA12.8-G32" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	5	0
+p795	49052630757-3	KPX-S450P	6ETAA12.8-G32	60	KPX-S450P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "BETAA12.8-G32" chỉ khác web "6ETAA12.8-G32" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	4	5	0
+p796	48995392804-1	KPX-S560P	6KTAA25-G35.1	60	KPX-S560P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "BKTAA25-G35.1" chỉ khác web "6KTAA25-G35.1" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	4	0
+p797	48996885975-1	KPX-S625P	6KTAA25-G34.1	60	KPX-S625P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "BKTAA25-G34.1" chỉ khác web "6KTAA25-G34.1" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	5	5	0
+p798	49025885745-1	KPX-S680P	6KTAA25-G33.1	60	KPX-S680P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "BKTAA25-G33.1" chỉ khác web "6KTAA25-G33.1" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	5	0
+p799	49060508499-3	KPX-S750P	6KTAA25-G32.1	60	KPX-S750P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "BKTAA25-G321" chỉ khác web "6KTAA25-G32.1" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	5	5	0
+p800	49077367454-1	KPX-S800P	6KTAA25-G31.1	60	KPX-S800P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "BKTAA25-G31.1" chỉ khác web "6KTAA25-G31.1" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	5	0
+p806	48992381254-1	KPX-KL44P	KDI1903TCR	60	KPX-KL44P		60	động cơ không nhận: khác trang	khác trang web ("KDI 2504TCR" ↔ "KDI1903TCR"), cần nhìn ảnh	0	0	6	4	0
+p807	48996885975-1	KPX-KL60P	KDI 3404TCR	60		KDI 3404TCR	60	model không nhận	không đủ phiếu: "KPX-KL60OP" "KPX-KL6OP" "KPX-KLEOP" "KPX-KLE6OP"; nhận tờ vì công suất + Hz + mã động cơ "KDI 3404TCR" 	6	6	0	5	0
+p820	48992381254-1	KPX-F119P	CA6DF2D-16D	60	KPX-F119P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "CABDF2D-16D" chỉ khác web "CA6DF2D-16D" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p821	49013171018-1	KPX-F138P	CA6DF2-18D	60	KPX-F138P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "CABDF2-18D" chỉ khác web "CA6DF2-18D" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p822	49020977984-1	KPX-F150P	CA6DF2-21D	60	KPX-F150P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "CABDF2-21D" chỉ khác web "CA6DF2-21D" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p823	49051281651-1	KPX-F168P	CA6DF2-21D	60	KPX-F168P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "CABDF2-21D" chỉ khác web "CA6DF2-21D" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p825	49069210755-1	KPX-F245P	CA6DL2-32D	60	KPX-F245P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "CABDL2-32D" chỉ khác web "CA6DL2-32D" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p826	49022397707-1	KPX-F313P	CA6DM2J-42D	60	KPX-F313P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "CABDM2J-42D" chỉ khác web "CA6DM2J-42D" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p827	49036350839-2	KPX-F338P	CA6DM2J-42D	60	KPX-F338P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "CABDM2J-42D" chỉ khác web "CA6DM2J-42D" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p828	48995392804-1	KPX-F400P	CA6DM3J-49D	60	KPX-F400P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "CABDM3J-49D" chỉ khác web "CA6DM3J-49D" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p833	49069210755-1	KPX-D65P	BF4M2012	60	KPX-D65P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF4M2012" "BFAM2012" "BF4AM2012"	3	3	4	5	3
+p835	49071821250-2	KPX-D100P	BF4M2012C G2	60	KPX-D100P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF4M2012C G2" "BFAM2012C G2" "BF4AM2012C G2"	3	3	6	5	3
+p836	49077367454-1	KPX-D115P	BF4M1013EC G1	60	KPX-D115P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF4M1013EC G1" "BFAM1013EC G1" "BF4AM1013EC G1"	3	3	6	5	3
+p837	49077367454-1	KPX-D125P	BF4M1013EC G2	60	KPX-D125P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF4M1013EC G2" "BFAM1013EC G2" "BF4AM1013EC G2"	3	3	6	5	3
+p838	49070474602-1	KPX-D133P	BF4M1013FC	60	KPX-D133P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF4M1013FC" "BFAM1013FC" "BF4AM1013FC"	2	2	6	5	2
+p839	49060508499-3	KPX-D168P	BF6M1013EC G2	60	KPX-D168P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF6M1013EC G2" "BFEM1013EC G2"	2	2	6	5	2
+p840	49013171018-1	KPX-D200P	BF6M1013FCG2	60	KPX-D200P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF6M1013FC G2" "BFEM1013FC G2"	2	2	6	5	2
+p841	48995392804-1	KPX-D228P	BF6M1013FCG3	60	KPX-D228P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF6M1013FC G3" "BFEM1013FC G3"	2	2	6	5	2
+p842	49020977984-1	KPX-D250P	BF6M1015-LA GB	60	KPX-D250P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF6M1015-LA GB" "BFEM1015-LA GB"	2	2	6	5	2
+p843	48995392804-1	KPX-D275P	BF6M1015C-LA G1B	60	KPX-D275P		60	động cơ không nhận: khác trang	khác trang web ("BFEM1015C-LA G1B" ↔ "BF6M1015C-LA G1B"), cần nhìn ảnh	0	1	6	5	0
+p844	49069210755-1	KPX-D313P	BF6M1015C-LA G2B	60	KPX-D313P		60	động cơ không nhận: khác trang	khác trang web ("BFEM1015C-LA G2B" ↔ "BF6M1015C-LA G2B"), cần nhìn ảnh	1	1	6	5	1
+p845	48992381254-1	KPX-D350P	BF6M1015C-LA G3B	60	KPX-D350P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF6M1015C-LA G3B" "BFEM1015C-LA G3B"	3	3	6	5	3
+p847	49060508499-3	KPX-D400P	BF6M1015CP-LA G2B	60	KPX-D400P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF6M1015CP-LA G2B" "BFEM1015CP-LA G2B" "BFE6M1015CP-LA G2B"	2	2	5	5	2
+p848	49020977984-1	KPX-D450P	BF8M1015C-LA G1B	60	KPX-D450P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF8M1015C-LA G1B" "BFBM1015CLA G1B" "BFBM1015C-LA G1B"	3	3	5	5	3
+p849	49035034067-1	KPX-D475P	BF8M1015CP-LA G1B	60	KPX-D475P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF8M1015C-LA G1B" "BFBM1015CLA G1B" "BFBM1015C-LA G1B"	0	0	5	5	0
+p850	49030485034-2	KPX-D500P	BF8M1015CP-LA G2B	60	KPX-D500P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF8M1015CP-LA G2B" "BFBM1015CP-LA G2B"	3	3	5	4	3
+p851	49035034067-1	KPX-D563P	BF8M1015CP-LA G3B	60	KPX-D563P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "BF8M1015CP-LA G3B" "BFBM1015CP-LA G3B"	4	4	6	5	4
+p852	49036350839-2	KPX-D688P	HC12V132ZL-LAG1B	60	KPX-D688P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "HC12V132ZL-LAG1B" "HC12V132ZL-LAGB"	4	4	6	4	4
+p864	49060508499-3	KP-B80P	4M10G88/5	50		4M10G88/5	50	model không nhận	không đủ phiếu: "KP-BSOP" "KP-BS8OP" "KP-B8OP"; nhận tờ vì công suất + Hz + mã động cơ "4M10G88/5" + tiêu hao 100 % 18.8	6	6	0	6	0
+p906	48996885975-1	KP-SN600P	DC16 072A 02-11	50		DC16 072A 02-11	50	model không nhận	không đủ phiếu: "KP-SNGOOP" "KP-SN600P" "KP-SNG0OP" "KP-SN60OP"; nhận tờ vì công suất + Hz + mã động cơ "DC16 072A 02-11	5	5	1	6	1
+p907	49036350839-2	KP-SN600P	DC16 078A 02-41	50		DC16 078A 02-41	50	model không nhận	không đủ phiếu: "KP-SNGOOP" "KP-SN600P" "KP-SNG0OP" "KP-SN60OP"; nhận tờ vì công suất + Hz + mã động cơ "DC16 078A 02-41	5	5	1	6	1
+p971	49035034067-1	KPX-SN350P	DC09 071A 02-04	60	KPX-SN350P		60	động cơ không nhận: khác trang	khác trang web ("DCOS 071A 02-04" ↔ "DC09 071A 02-04"), cần nhìn ảnh	0	0	6	4	0
+p972	49030485034-2	KPX-SN360P	DC09 072A 02-14	60	KPX-SN360P		60	động cơ không nhận: khác trang	khác trang web ("DCOS 072A 02-14" ↔ "DC09 072A 02-14"), cần nhìn ảnh	0	0	6	4	0
+p986	49076283901-1	KPX-SN600P	DC13 093A 02-75	60		DC13 093A 02-75	60	model không nhận	không đủ phiếu: "KPX-SNG60OP" "KPX-SN600OP" "KPX-SN60O0P" "KPX-SNGOOP"; nhận tờ vì công suất + Hz + mã động cơ "DC13 093	6	6	0	4	0
+p987	49071821250-2	KPX-SN600P	DC16 078A 02-41	60		DC16 078A 02-41	60	model không nhận	không đủ phiếu: "KPX-SNG60OP" "KPX-SN600OP" "KPX-SN60O0P" "KPX-SNGOOP"; nhận tờ vì công suất + Hz + mã động cơ "DC16 078	5	5	0	4	0
+p988	49030485034-2	KPX-SN600P	DC16 093A 02-53	60		DC16 093A 02-53	60	model không nhận	không đủ phiếu: "KPX-SNG60OP" "KPX-SN600OP" "KPX-SN60O0P" "KPX-SNGOOP"; nhận tờ vì công suất + Hz + mã động cơ "DC16 093	6	6	0	4	0
+p997	49020977984-1	KPX-H210P	P086TI	60	KPX-H210P		60	động cơ không nhận: khác trang	khác trang web ("POBETI" ↔ "P086TI"), cần nhìn ảnh	0	0	6	5	0
+p998	48996885975-1	KPX-H228P	P086TI	60	KPX-H228P		60	động cơ không nhận: khác trang	khác trang web ("POBETI" ↔ "P086TI"), cần nhìn ảnh	0	0	6	5	0
+p999	49036350839-2	KPX-H256P	DP086LA	60	KPX-H256P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "DPO8GLA" "DPOBGBLA" "DPOBGLA" "DPOBBLA" "DPOSGLA"	0	0	6	5	0
+p1001	49071821250-2	KPX-H344P	P126TI-II	60	KPX-H344P		60	động cơ không nhận: khác: ô có 9 nét chữ, chữ đọc "P126THI" cần 7	ô có 9 nét chữ, chữ đọc "P126THI" cần 7	0	0	6	5	0
+p1007	49022397707-1	KPX-H625P	DP180LA	60		DP180LA	60	model không nhận	không đủ phiếu: "KPX-HE25P" "KPX-H625P"; nhận tờ vì công suất + Hz + mã động cơ "DP180LA" + tiêu hao 100 % 140.5 L/h khớ	6	6	3	5	3
+p1014	49035034067-1	KP-YC22P	YC4V35-D20	50	KP-YC22P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YC4V35-D20" "YC4Vv35-D20"	3	3	6	6	3
+p1021	49052630757-3	KPX-YC22P	YC4V35-D21	60	KPX-YC22P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YC4V35-D21" "YC4v35-D21" "YC4Vv35-D21"	4	4	6	4	4
+p1039	49022397707-1	KP-YC30P	YC4V45Z-D20	50	KP-YC30P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YC4Vv45Z-D20" "YC4V45Z-D20" "YC4v45Z-D20"	3	3	6	6	3
+p1044	49035034067-1	KP-YC50P	YCD4V33H6-75	50	KP-YC50P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "YCD4V33HB-75" chỉ khác web "YCD4V33H6-75" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p1046	48996885975-1	KP-YC63P	YC4D90-D34	50		YC4D90-D34	50	model không nhận	không đủ phiếu: "KP-YCE63P" "KP-YCE3P" "KP-YC63P"; nhận tờ vì công suất + Hz + mã động cơ "YC4D90-D34" + tiêu hao 100 % 	4	4	2	6	2
+p1047	49013171018-1	KP-YC63P	YC4D90Z-D25	50		YC4D90Z-D25	50	model không nhận	không đủ phiếu: "KP-YCE63P" "KP-YCE3P" "KP-YC63P"; nhận tờ vì công suất + Hz + mã động cơ "YC4D90Z-D25" + tiêu hao 100 %	4	4	2	6	2
+p1059	49036350839-2	KP-YC150P	YC6A205-D30	50	KP-YC150P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "YCBA205-D30" chỉ khác web "YC6A205-D30" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p1061	49060508499-3	KP-YC150P	YCD6Q23H8-210	50	KP-YC150P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCDBQR23H8-210" "YCDBB23H8-210" "YCDBQA23H8-210" "YCDBR23H8-210" "YCDB6QR23H8-210" "YCDBQ23H8-210"	0	0	6	6	0
+p1062	49020977984-1	KP-YC175P	YC6A230-D30	50	KP-YC175P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "YCBA230-D30" chỉ khác web "YC6A230-D30" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p1063	49025885745-1	KP-YC188P	YC6A245-D30	50	KP-YC188P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "YCBA245-D30" chỉ khác web "YC6A245-D30" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p1064	48995392804-1	KP-YC188P	YC6A245L-D21	50	KP-YC188P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "YCBA245L-D21" chỉ khác web "YC6A245L-D21" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p1065	49013171018-1	KP-YC200P	YC6A275-D30	50	KP-YC200P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "YCBA275-D30" chỉ khác web "YC6A275-D30" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p1066	49022397707-1	KP-YC200P	YCD6Q33H6-260	50	KP-YC200P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCDBQR33HB-260" "YCDBR33H6-260" "YCDBA33H6-260" "YCDBR33HB-260" "YCDBQR33H6-260" "YCDBQ33H6-260"	0	0	6	6	0
+p1067	49070474602-1	KP-YC250P	YC6MK350-D30	50	KP-YC250P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBMK350-D30" "YCB6MK350-D30" "YC6MK350-D30"	1	1	6	6	1
+p1068	49025885745-1	KP-YC250P	YC6MK350L-D20	50	KP-YC250P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "YCBMK350L-D20" chỉ khác web "YC6MK350L-D20" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	6	1
+p1069	49052630757-3	KP-YC313P	YC6MK420-D30	50	KP-YC313P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBMK420-D30" "YCB6MK420-D30" "YC6MK420-D30"	2	2	6	6	2
+p1070	49036350839-2	KP-YC313P	YC6MK420L-D20	50	KP-YC313P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "YCBMK420L-D20" chỉ khác web "YC6MK420L-D20" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	6	1
+p1071	48996885975-1	KP-YC350P	YC6MK450-D30	50	KP-YC350P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBMK450-D30" "YCB6MK450-D30" "YC6MK450-D30"	1	1	6	6	1
+p1072	49071821250-2	KP-YC375P	YC6K500-D30	50	KP-YC375P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "YCBK500-D30" chỉ khác web "YC6K500-D30" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p1073	49052630757-3	KP-YC375P	YC6K500-D31	50	KP-YC375P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "YCBK500-D31" chỉ khác web "YC6K500-D31" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p1075	48992381254-1	KP-YC375P	YC6MJ500L-D21	50	KP-YC375P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "YCBMJ500L-D21" chỉ khác web "YC6MJ500L-D21" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	6	1
+p1077	49025885745-1	KP-YC400P	YC6MJ540-D30	50	KP-YC400P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBMJ540-D30" "YC6MJ540-D30" "YCB6MJ540-D30"	3	3	6	6	3
+p1078	48992381254-1	KP-YC450P	YC6K600-D30	50	KP-YC450P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBKB00-D30" "YCBK600-D30"	0	0	6	6	0
+p1080	49035034067-1	KP-YC450P	YC6MJ600-D30	50	KP-YC450P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "YC6MJB00-D30" chỉ khác web "YC6MJ600-D30" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	6	0
+p1081	49035034067-1	KP-YC450P	YC6T600L-D22	50	KP-YC450P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBTB00L-D22" "YCBT600L-D22"	0	0	6	6	0
+p1082	49020977984-1	KP-YC500P	YC6K660-D30	50	KP-YC500P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBKB60-D30" "YCBK660-D30"	0	0	6	6	0
+p1083	48996885975-1	KP-YC500P	YC6T660-D31	50	KP-YC500P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBT660-D31" "YC6T660-D31"	2	2	6	6	2
+p1084	49069210755-1	KP-YC500P	YC6T660L-D20	50	KP-YC500P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "YCBT660L-D20" chỉ khác web "YC6T660L-D20" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	6	1
+p1085	49025885745-1	KP-YC563P	YC6TD780-D31	50	KP-YC563P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBTD780-D31" "YCG6TD780-D31" "YC6TD780-D31"	2	2	6	6	2
+p1086	49036350839-2	KP-YC625P	YC6TD840-D31	50	KP-YC625P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBTD840-D31" "YC6TD840-D31"	2	2	5	6	2
+p1087	49052630757-3	KP-YC688P	YC6TD900-D31	50			50	model không nhận	không đủ phiếu: "YCBTDI00-D31" "YCB6TDI00D31" "YCETDS00D31" "YCBTDS00-D31" "YCETD900-D31" "YC6TDS00-D31"	0	0	3	6	0
+p1088	49071821250-2	KP-YC750P	YC6TD1000-D30	50	KP-YC750P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBTD1000-D30" "YC6TD1000-D30" "YC6TD1000D30"	3	4	6	6	3
+p1089	49052630757-3	KP-YC813P	YC6TH1070-D31	50	KP-YC813P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBTH1070-D31" "YC6TH1070-D31"	4	4	6	6	4
+p1090	49030485034-2	KP-YC900P	YC6TH1220-D31	50	KP-YC900P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBTH1220-D31" "YC6TH1220-D31" "YC6TH1220-031"	2	2	5	6	2
+p1091	49036350839-2	KP-YC1000P	YC6TH1320-D31	50	KP-YC1000P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBTH1320-D31" "YC6TH1320-D31" "YC6TH1320-031"	2	2	6	6	2
+p1093	49076283901-1	KP-YC1250P	YC6C1660-D30	50	KP-YC1250P		50	động cơ không nhận: chữ dễ lẫn	mã đọc "YCBC1660-D30" chỉ khác web "YC6C1660-D30" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	6	1
+p1095	48996885975-1	KP-YC1375P	YC12VTD1830-D30	50	KP-YC1375P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YC12VTD1830-D30" "YC12VTD1830:030" "YC12VvTD1830-D30"	3	3	6	6	3
+p1098	49069210755-1	KP-YC1650P	YC12VC2270-D31	50	KP-YC1650P		50	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YC12VC2270-D31" "YC12VvC2270-D31"	4	4	6	6	4
+p1109	49022397707-1	KPX-YC30P	YC4V45Z-D21	60	KPX-YC30P		60	động cơ không nhận: khác trang	khác trang web ("YC4Vv45Z-D21" ↔ "YC4V45Z-D21"), cần nhìn ảnh	2	2	6	4	2
+p1121	48995392804-1	KPX-YC188P	YC6A245-D32	60	KPX-YC188P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "YCBA245-D32" chỉ khác web "YC6A245-D32" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	5	0
+p1122	49071821250-2	KPX-YC188P	YC6A245L-D21	60	KPX-YC188P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "YCBA245L-D21" chỉ khác web "YC6A245L-D21" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	5	0
+p1123	49036350839-2	KPX-YC200P	YC6A285-D32	60	KPX-YC200P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "YCBA285-D32" chỉ khác web "YC6A285-D32" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	5	0
+p1124	49025885745-1	KPX-YC220P	YC6A305-D32	60	KPX-YC220P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "YCBA305-D32" chỉ khác web "YC6A305-D32" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	0	0	6	5	0
+p1125	48995392804-1	KPX-YC250P	YC6MK360-D30	60	KPX-YC250P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBMK360-D30" "YC6MK360-D30" "YCB6MK360-D30"	2	2	6	5	2
+p1126	49020977984-1	KPX-YC250P	YC6MK360L-D20	60	KPX-YC250P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "YCBMK360L-D20" chỉ khác web "YC6MK360L-D20" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	5	1
+p1127	49071821250-2	KPX-YC313P	YC6MK420-D31	60	KPX-YC313P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBMK420-D31" "YCEMK420-D31" "YCB6MK420-D31"	0	0	6	5	0
+p1128	49074956516-1	KPX-YC313P	YC6MK420L-D21	60	KPX-YC313P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBMK420L-D21" "YCB6MK420L-D21"	0	0	6	5	0
+p1129	49020977984-1	KPX-YC375P	YC6MJ515L-D22	60	KPX-YC375P		60	động cơ không nhận: chữ dễ lẫn	mã đọc "YCBMJ515L-D22" chỉ khác web "YC6MJ515L-D22" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được	1	1	6	5	1
+p1131	49013171018-1	KPX-YC500P	YC6T660L-D21	60	KPX-YC500P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBTB60L-D21" "YCBT660L-D21"	0	0	6	5	0
+p1132	49030485034-2	KPX-YC563P	YC6TD780-D32	60	KPX-YC563P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBTD780-D32" "YC6TD780-D32" "YCBTD780-032"	3	3	6	5	3
+p1133	49074956516-1	KPX-YC625P	YC6TD840-D32	60	KPX-YC625P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBTD840-D32" "YC6TD840-D32"	3	3	6	5	3
+p1134	48996885975-1	KPX-YC688P	YC6TD940-D32	60			60	model không nhận	không đủ phiếu: "YCBTD940-D32" "YC6TDY40-D32" "YCBTD940-032" "YCBTDY40-D32" "YC6TD940-D32"	2	2	4	5	2
+p1135	49025885745-1	KPX-YC750P	YC6TD1020-D32	60	KPX-YC750P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBTD1020-D32" "YC6TD1020-D32" "YC6TD1020D32"	2	3	6	5	2
+p1136	49069210755-1	KPX-YC813P	YC6TH1070-D33	60	KPX-YC813P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBTH1070-D33" "YC6TH1070-D33" "YC6TH1070-033"	3	3	6	5	3
+p1137	49074956516-1	KPX-YC900P	YC6TH1220-D33	60	KPX-YC900P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBTH1220-D33" "YC6TH1220-D33" "YC6TH1220-033"	3	3	4	5	3
+p1138	49022397707-1	KPX-YC1000P	YC6TH1350-D33	60	KPX-YC1000P		60	động cơ không nhận: không đủ phiếu	không đủ phiếu: "YCBTH1350-D33" "YC6TH1350-D33" "YC6TH1350-033"	3	3	6	5	3

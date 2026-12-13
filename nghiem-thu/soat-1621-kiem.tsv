@@ -1,0 +1,14 @@
+phần	id/n	mục	nhãn / chi tiết	giá trị A	giá trị B	kết quả
+công suất	1011	khác trang (giữ cả hai)	p53	570/712 ; 640/800	570/712 ; 630/787	khác
+công suất	1022	khác trang (giữ cả hai)	p69	 ; 1452/ 1815	1320/1650 ; 1460/1825	khác
+công suất	1026	khác trang (giữ cả hai)	p78	2000/ 2500 ; 2200/ 2750	2000/2500 ; 2000/2750	khác
+công suất	1057	khác trang (giữ cả hai)	p136	400/500 ; 440/550	456/570 ; 500/625	khác
+công suất	1077	khác trang (giữ cả hai)	p204	18/23 ; 20/25	18/23 ; 0/25	khác
+công suất	1112	khác trang (giữ cả hai)	p258	28/35 ; 30.8/38.5	28/35 ; 31/39	khác
+công suất	1179	đảo cột prime/standby so với trang	p535	750/938 ; 750/938	750/938 ; 830/1038	ĐẢO
+công suất	1209	khác trang (giữ cả hai)	p585	128/160 ; 141/178	128/160 ; 141/176	khác
+công suất	1260	khác trang (giữ cả hai)	p702	3000/ 3750 ; 3300/ 4125	3000/3750 ; 2800/3500	khác
+công suất	1267	khác trang (giữ cả hai)	p712	34/43 ; 38/47.5	34/43 ; 38/48	khác
+công suất	1269	khác trang (giữ cả hai)	p716	12/15 ; 13.2/16.5	12.0/15 ; 13.2/16.5	khác
+công suất	1270	khác trang (giữ cả hai)	p717	12/15 ; 13.2/16.5	12.0/15 ; 13.2/16.5	khác
+công suất	1273	khác trang (giữ cả hai)	p732	12/15 ; 13.2/16.5	12.0/15 ; 13.2/16.5	khác
