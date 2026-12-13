@@ -1,0 +1,313 @@
+n	kind	model	loại	kq	chi_tiet
+1024	engine	KTA19-G4	hãng động cơ	LỆCH	Cummins ↔ Cummins INDIA
+1028	engine	QSK23-G2	hãng động cơ	LỆCH	Cummins ↔ Cummins India
+1029	engine	QSK23-G3	hãng động cơ	LỆCH	Cummins ↔ Cummins India
+1030	engine	QST30-G3	hãng động cơ	LỆCH	Cummins ↔ Cummins Original
+1031	engine	KTA38-G5	hãng động cơ	LỆCH	Cummins ↔ Cummins INDIA
+1032	engine	QST30-G4	hãng động cơ	LỆCH	Cummins ↔ Cummins USA
+1033	engine	KTA38-G9	hãng động cơ	LỆCH	Cummins ↔ Cummins INDIA
+1034	engine	QSK38-G2	hãng động cơ	LỆCH	 ↔ undefined
+1036	engine	QSK38-G3	hãng động cơ	LỆCH	Cummins ↔ Cummins UK
+1039	engine	QSK50-G4	hãng động cơ	LỆCH	Cummins ↔ Cummins INDIA
+1040	engine	QSK50-G7	hãng động cơ	LỆCH	Cummins ↔ Cummins INDIA
+1042	engine	QSK60-G7	hãng động cơ	LỆCH	 ↔ undefined
+1043	engine	QSK60-G4	tần số	LỆCH	null ↔ undefined / 50HZ/1500RPM
+1043	engine	QSK60-G4	hãng động cơ	LỆCH	 ↔ undefined
+1043	alternator	S7L1D-G41	tần số	LỆCH	null ↔ undefined / 50HZ/1500RPM
+1044	engine	QSK60-G8	hãng động cơ	LỆCH	 ↔ undefined
+1045	engine	QSK60-G21	hãng động cơ	LỆCH	Cummins ↔ Cummins UK
+1046	engine	QSK60-G23	hãng động cơ	LỆCH	Cummins ↔ Cummins UK
+1047	engine	QSK78-G18	hãng động cơ	LỆCH	Cummins ↔ Cummins UK
+1048	engine	QSK78-G9	hãng động cơ	LỆCH	 ↔ undefined
+1066	engine	QSK19-G4	hãng động cơ	LỆCH	Cummins ↔ Cummins CHINA
+1068	engine	KTA38-G2	hãng động cơ	LỆCH	Cummins ↔ Cummins CHINA
+1069	engine	KTA38-G2B	hãng động cơ	LỆCH	Cummins ↔ Cummins CHINA
+1070	engine	KTA38-G2A	hãng động cơ	LỆCH	Cummins ↔ Cummins CHINA
+1071	engine	KTA38-G5	hãng động cơ	LỆCH	Cummins ↔ Cummins CHINA
+1074	engine	QSK38-G5	hãng động cơ	LỆCH	Cummins ↔ Cummins CHINA
+1077	engine	403A-11G1	hãng động cơ	LỆCH	Perkins ↔ Perkins CHINA
+1078	engine	403A-15G1	hãng động cơ	LỆCH	Perkins ↔ Perkins CHINA
+1079	engine	403A-15G2	hãng động cơ	LỆCH	 ↔ PerkinsCHINA
+1080	engine	404A-22G1	hãng động cơ	LỆCH	Perkins ↔ Perkins CHINA
+1081	engine	1103A-33G	hãng động cơ	LỆCH	Perkins ↔ Perkins India
+1082	engine	1103A-33TG1	hãng động cơ	LỆCH	Perkins ↔ Perkins India
+1083	engine	1103A-33TG2	hãng động cơ	LỆCH	Perkins ↔ Perkins India
+1084	engine	1104A-44TG1	hãng động cơ	LỆCH	Perkins ↔ Perkins CHINA
+1085	engine	1104A-44TG2	hãng động cơ	LỆCH	Perkins ↔ Perkins CHINA
+1086	engine	1104C-44TAG2	hãng động cơ	LỆCH	Perkins ↔ Perkins CHINA
+1087	engine	1106A-70TG1	hãng động cơ	LỆCH	Perkins ↔ Perkins CHINA
+1088	engine	1106A-70TAG2	hãng động cơ	LỆCH	Perkins ↔ Perkins CHINA
+1089	engine	1106A-70TAG3	hãng động cơ	LỆCH	Perkins ↔ Perkins CHINA
+1090	engine	1106A-70TAG4	hãng động cơ	LỆCH	Perkins ↔ Perkins CHINA
+1091	engine	1506A-E88TAG2	hãng động cơ	LỆCH	Perkins ↔ Perkins USA
+1092	engine	1506A-E88TAG3	hãng động cơ	LỆCH	Perkins ↔ Perkins USA
+1093	engine	1506A-E88TAG5	hãng động cơ	LỆCH	Perkins ↔ Perkins USA
+1094	engine	1506A-E88TAG5	hãng động cơ	LỆCH	Perkins ↔ Perkins USA
+1095	engine	2206C-E13TAG2	hãng động cơ	LỆCH	Perkins ↔ Perkins USA
+1096	engine	2206C-E13TAG2	hãng động cơ	LỆCH	Perkins ↔ Perkins USA
+1098	engine	2506C-E15TAG1	hãng động cơ	LỆCH	Perkins ↔ Perkins USA
+1100	engine	2806C-E18TAG1A	hãng động cơ	LỆCH	Perkins ↔ Perkins USA
+1101	engine	2806A-E18TAG2	hãng động cơ	LỆCH	Perkins ↔ Perkins USA
+1102	engine	2806A-E18TAG2	hãng động cơ	LỆCH	Perkins ↔ Perkins USA
+1103	engine	4006-23TAG2A	hãng động cơ	LỆCH	Perkins ↔ Perkins India
+1104	engine	4006-23TAG3A	hãng động cơ	LỆCH	Perkins ↔ Perkins India
+1105	engine	4008-TAG2	hãng động cơ	LỆCH	Perkins ↔ Perkins India
+1106	engine	4008-TAG2	hãng động cơ	LỆCH	Perkins ↔ Perkins India
+1107	engine	4008-30TAG3	hãng động cơ	LỆCH	Perkins ↔ Perkins India
+1108	engine	4012-46TWG2A	hãng động cơ	LỆCH	Perkins ↔ Perkins India
+1109	engine	4012-46TWG3A	hãng động cơ	LỆCH	Perkins ↔ Perkins India
+1110	engine	4012-46TAG2A	hãng động cơ	LỆCH	Perkins ↔ Perkins India
+1111	engine	4012-46TAG3A	hãng động cơ	LỆCH	Perkins ↔ Perkins India
+1112	engine	4016TAG1A	hãng động cơ	LỆCH	Perkins ↔ Perkins India
+1113	engine	4016TAG2A	hãng động cơ	LỆCH	Perkins ↔ Perkins India
+1114	engine	4016-61TRG3	hãng động cơ	LỆCH	Perkins ↔ Perkins India
+1115	engine	S6R2-PTA-C	hãng động cơ	LỆCH	 ↔ SME
+1121	engine	S16R-PTA-C	hãng động cơ	LỆCH	 ↔ SME
+1123	engine	S16R-PTAA2-C	hãng động cơ	LỆCH	 ↔ SME
+1124	engine	S16R2-PTAW-C	hãng động cơ	LỆCH	 ↔ SME
+1125	alternator	NF184D	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1126	alternator	NF184D	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1127	alternator	NF184F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1128	alternator	NF184G	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1129	alternator	NF184G	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1130	alternator	NF184H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1131	alternator	NF184H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1132	alternator	NF224D	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1133	alternator	NF224D	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1134	alternator	NF224F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1135	alternator	NF224F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1136	alternator	NF224G	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1137	alternator	NF224G	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1138	alternator	NF274C	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1139	alternator	NF274C	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1140	alternator	NF274DS	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1141	alternator	NF274E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1142	alternator	NF274E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1143	alternator	NF274FS	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1144	alternator	NF274FS	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1145	alternator	NF274H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1146	alternator	NF274H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1147	alternator	NF274H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1148	alternator	NF274H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1149	alternator	NF274K	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1150	alternator	NF274K	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1151	alternator	NF314E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1152	alternator	NF314E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1153	alternator	NF314F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1154	alternator	NF314G	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1155	alternator	NF314G	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1156	alternator	NF314G	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1157	alternator	NF314H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1158	alternator	NF314H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1159	alternator	NF314J	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1160	alternator	NF314J	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1161	alternator	NF354D	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1162	alternator	NF354D	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1163	alternator	NF354E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1164	alternator	NF354F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1165	alternator	NF354F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1166	alternator	NF354H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1167	alternator	NF354H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1168	alternator	NF354H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1169	alternator	NF404C	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1170	alternator	NF404C	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1171	alternator	NF404D	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1172	alternator	NF404E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1173	alternator	NF404E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1174	alternator	NF404F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1175	alternator	NF404F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1176	alternator	NF404G	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1177	alternator	NF404G	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1178	alternator	NF404G	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1179	alternator	NF404H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1180	alternator	NF454C	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1181	alternator	NF454C	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1182	alternator	NF454E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1183	alternator	NF454E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1184	alternator	NF454E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1185	alternator	NF454E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1186	alternator	NF454F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1187	alternator	NF454F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1188	alternator	NF454H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1189	alternator	NF454H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1190	alternator	NF4541	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1191	alternator	NF564D	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1192	alternator	NF564E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1193	engine	SC4H95D2	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1193	alternator	NF224F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1194	engine	4HTAA4.3-G33	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1194	alternator	NF224G	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1195	engine	SC4H115D2	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1195	alternator	NF224G	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1196	engine	4HTAA4.3-G34	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1196	alternator	NF274C	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1197	engine	SC4H140D2	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1197	alternator	NF274C	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1198	engine	4HTAA4.3-G36	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1198	alternator	NF274E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1199	engine	SC4H180D2	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1199	alternator	NF274E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1201	engine	QSZ13-G7	đầu phát đi kèm(other)	LỆCH	null ↔ S4L1D-F41
+1202	engine	S16R-PTAW-C	hãng động cơ	LỆCH	Mitsubishi ↔ Mitsubishi China
+1203	engine	6HTAA6.5-G32	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1203	alternator	NF274FS	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1204	engine	SC7H205D2	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1204	alternator	NF274FS	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1205	engine	6HTAA6.5-G33	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1205	alternator	NF274H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1206	engine	SC7H250D2	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1206	alternator	NF274H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1207	engine	6HTAA6.5-G34	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1207	alternator	NF274H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1208	engine	SC8D280D2	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1208	alternator	NF274H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1209	engine	6DTAA8.9-G32	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1209	alternator	NF274J	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1210	engine	SC9D310D2	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1210	alternator	NF274J	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1211	engine	6DTAA8.9-G33	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1211	alternator	NF274K	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1212	engine	SC9D340D2	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1212	alternator	NF274K	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1213	engine	6ETAA11.8-G32	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1213	alternator	NF314E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1214	engine	SC13G420D2	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1214	alternator	NF314E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1215	engine	6ETAA11.8-G33	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1215	alternator	NF314F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1216	engine	SC12E460D2	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1216	alternator	NF314F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1217	engine	6ETAA11.8-G31	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1217	alternator	NF314G	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1218	engine	SC15G500D2	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1218	alternator	NF314G	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1219	engine	6ETAA12.8-G32	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1219	alternator	NF314H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1220	engine	SC13E550D2	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1220	alternator	NF314H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1221	engine	6ETAA12.8-G31	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1221	alternator	NF314J	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1222	engine	SC25G610D2	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1222	alternator	NF314J	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1223	engine	6ETAA12.8-G310	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1223	alternator	NF354D	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1224	engine	6KTAA25-G311	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1224	alternator	NF354D	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1225	engine	12GTAA27-G34	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1225	alternator	NF354D	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1226	engine	SC25G690D2	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1226	alternator	NF354D	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1227	engine	6KTAA25-G310	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1227	alternator	NF354E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1228	engine	12GTAA27-G33	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1228	alternator	NF354E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1229	engine	SC27G755D2	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1229	alternator	NF354E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1230	engine	6KTAA25-G39	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1230	alternator	NF354F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1231	engine	12GTAA27-G32	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1231	alternator	NF354F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1232	engine	SC27G830D2	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1232	alternator	NF354F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1233	engine	6KTAA25-G38	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1233	alternator	NF354H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1234	engine	12GTAA27-G31	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1234	alternator	NF354H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1235	engine	SC27G900D2	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1235	alternator	NF354H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1236	engine	6KTAA25-G32	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1236	alternator	NF354H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1237	engine	6KTAA25-G37	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1237	alternator	NF354H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1238	engine	SC25K990D2	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1238	alternator	NF354H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1239	engine	6KTAA25-G31	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1239	alternator	NF404C	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1240	engine	6KTAA25-G320	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1240	alternator	NF404D	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1241	engine	6WTAA35-G32	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1241	alternator	NF404D	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1242	engine	6KTAA25-G321	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1242	alternator	NF404E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1243	engine	6WTAA35-G31	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1243	alternator	NF404E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1244	engine	6WTAA35-G310	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1244	alternator	NF404F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1245	engine	6WTAA35-G311	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1245	alternator	NF404G	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1246	engine	12KTA58-G36	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1246	alternator	NF404H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1247	engine	12KTA58-G35	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1247	alternator	NF454C	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1248	engine	12KTA58-G34	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1248	alternator	NF454D	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1249	engine	12KTA58-G33	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1249	alternator	NF454E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1250	engine	12KTA58-G32	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1250	alternator	NF454F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1251	engine	12KTA58-G31	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1251	alternator	NF454H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1252	alternator	NF184E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1253	alternator	NF184G	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1254	alternator	NF184H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1255	alternator	NF224D	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1256	alternator	NF224F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1257	alternator	NF224G	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1258	alternator	NF274C	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1259	alternator	NF274E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1260	alternator	NF274FS	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1261	alternator	NF274H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1262	alternator	NF274J	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1263	alternator	NF274K	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1264	alternator	NF314E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1265	alternator	NF314E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1266	alternator	NF314H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1267	alternator	NF314J	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1268	alternator	NF354D	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1269	alternator	NF354F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1270	alternator	NF354H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1271	alternator	NF354H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1272	alternator	NF404C	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1273	alternator	NF404D	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1274	alternator	NF404E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1275	alternator	NF404F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1276	alternator	NF404G	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1277	alternator	NF404G	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1278	alternator	NF404H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1279	alternator	NF404H	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1280	alternator	NF454C	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1281	alternator	NF454D	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1282	alternator	NF454E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1283	alternator	NF454E	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1284	alternator	NF454F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1285	engine	4HTAA4.3-G32	hãng động cơ	LỆCH	SDEC ↔ SHANGCHAI
+1285	alternator	NF224F	hãng đầu phát	LỆCH	 ↔ NIANFENG
+1297	engine	KTAA19-G6A	đầu phát đi kèm(other)	LỆCH	null ↔ HCI544E
+1298	engine	QSK19-G4	hãng động cơ	LỆCH	Cummins ↔ Cummins CHINA
+1299	engine	QSK38-G5	hãng động cơ	LỆCH	Cummins ↔ Cummins CHINA
+1309	engine	QSK19-G8	hãng động cơ	LỆCH	Cummins ↔ Cummins CHINA
+1310	engine	KT38-G	hãng động cơ	LỆCH	Cummins ↔ Cummins CHINA
+1311	engine	KTA38-G1	hãng động cơ	LỆCH	Cummins ↔ Cummins CHINA
+1312	engine	KTA38-G2	hãng động cơ	LỆCH	Cummins ↔ Cummins CHINA
+1313	engine	KTA38-G4	hãng động cơ	LỆCH	Cummins ↔ Cummins CHINA
+1314	engine	KTA38-G9	hãng động cơ	LỆCH	Cummins ↔ Cummins CHINA
+1315	engine	QSK38-G5	hãng động cơ	LỆCH	Cummins ↔ Cummins CHINA
+1316	engine	QSK38-G4	hãng động cơ	LỆCH	Cummins ↔ Cummins CHINA
+1317	engine	KTA50-G3	hãng động cơ	LỆCH	Cummins ↔ Cummins CHINA
+1318	engine	KTA50-G9	hãng động cơ	LỆCH	Cummins ↔ Cummins CHINA
+1321	engine	VTA28-G5	hãng động cơ	LỆCH	Cummins ↔ Cummins INDIA
+1322	engine	QSK23-G2	hãng động cơ	LỆCH	Cummins ↔ Cummins Original
+1323	engine	QST30-G4	hãng động cơ	LỆCH	Cummins ↔ Cummins USA
+1324	engine	QSK38-G2	hãng động cơ	LỆCH	 ↔ undefined
+1327	engine	QSK60-G4	hãng động cơ	LỆCH	 ↔ undefined
+1328	engine	QSK60-G8	hãng động cơ	LỆCH	 ↔ undefined
+1329	engine	QSK60-G21	hãng động cơ	LỆCH	Cummins ↔ Cummins ONAN UK
+1330	engine	QSK60-G23	hãng động cơ	LỆCH	Cummins ↔ Cummins ONAN UK
+1331	engine	QSK78-G18	công suất prime	LỆCH	undefined ↔ {"kW":2200,"kVA":2500}
+1331	engine	QSK78-G18	hãng động cơ	LỆCH	Cummins ↔ Cummins UK
+1331	alternator	LVSI804S	công suất prime	LỆCH	undefined ↔ {"kW":2200,"kVA":2500}
+1332	engine	QSK78-G9	hãng động cơ	LỆCH	 ↔ undefined
+1335	engine	KTA19-G4	hãng động cơ	LỆCH	Cummins ↔ Cummins Original
+1336	engine	QSK23-G2	hãng động cơ	LỆCH	Cummins ↔ Cummins Original
+1337	engine	QSK38-G5	hãng động cơ	LỆCH	Cummins ↔ Cummins UK
+1338	engine	KTA50-G3	hãng động cơ	LỆCH	Cummins ↔ Cummins ONAN
