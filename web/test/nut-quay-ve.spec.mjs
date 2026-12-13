@@ -1,0 +1,134 @@
+// Nút "← <tên màn trước>" (Khoa 13/12/2026): mọi màn mở từ một màn khác có nút về đúng màn đó, đúng chỗ đang cuộn; X chỉ đóng.
+// Kèm ba lỗi giao diện tìm thấy cùng ngày: Back đứng yên sau link <a href="#"> sang NCC, cột giá trị bị ép hẹp ở chi tiết động
+// cơ trên điện thoại, chữ "Bộ điều khiển" tràn ô tab. Chạy ở máy tính và điện thoại 390.
+import { test, expect, SEED, RICH, openApp, openTab } from "./fixtures.mjs";
+
+const tender = (k) => SEED.colls.feed.current.tenders.find((t) => t.notifyNo === k) || SEED.colls.bidhist[k];
+const back = (page) => page.locator("[data-navback]").filter({ visible: true });
+const h3 = (page) => page.locator("#mdl .dethead h3");
+const scroll = (page) => page.locator("#mdl .mscroll").evaluate((e) => e.scrollTop);
+async function firstItem(page) {
+  await expect(page.locator("#catList tr[data-catitem]").first()).toBeVisible({ timeout: 60000 });
+  await page.locator("#catList tr[data-catitem] .hlname").first().click();
+  await expect(h3(page)).toBeVisible();
+}
+
+for (const [view, use] of [["máy tính", { viewport: { width: 1366, height: 800 } }], ["điện thoại", { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true }]]) {
+  test.describe(view, () => {
+    test.use(use);
+    test.setTimeout(90000);
+
+    test("Tổ máy → nhà cung cấp: nút về đúng tổ máy; Back của trình duyệt về ngay lần đầu", async ({ page }) => {
+      await openApp(page, "#to-may");
+      await firstItem(page);
+      await expect(back(page)).toHaveCount(0); // mở từ danh sách của chính màn này: chỉ có "← Danh sách"
+      const model = (await h3(page).evaluate((e) => e.firstChild.textContent)).trim();
+      for (const how of ["nút", "Back"]) {
+        await page.locator("#mdl .dethead a[data-supopen]").first().click();
+        await expect(page.locator("#supBack")).toBeVisible();
+        await expect(back(page)).toHaveText("← " + model);
+        if (how === "nút") await back(page).click(); else await page.goBack();
+        await expect(page.locator("#catBack")).toBeVisible();
+        await expect(h3(page)).toContainText(model);
+        await expect(back(page)).toHaveCount(0);
+      }
+    });
+
+    test("gói → nhà cung cấp → danh sách → nhà cung cấp khác: nút vẫn về gói, đúng tab và chỗ cuộn", async ({ page }) => {
+      await openApp(page, "#goi/" + RICH);
+      await openTab(page, "config");
+      const link = page.locator("#dbody [data-supopen]:not([data-gsfind])").filter({ visible: true }).first();
+      await link.evaluate((e) => e.scrollIntoView({ block: "center" }));
+      const at = await page.locator("#dbody").evaluate((e) => e.scrollTop);
+      await link.click();
+      await expect(back(page)).toHaveText("← Gói " + RICH);
+      await page.locator("#supBack").click();
+      await page.locator("#supList tr[data-supopen] .hlname").first().click();
+      await expect(page.locator("#supBack")).toBeVisible();
+      await expect(back(page)).toHaveText("← Gói " + RICH);
+      await back(page).click();
+      await expect(page.locator("#ov")).toBeHidden();
+      await expect(page.locator('#dtabs [data-dt="config"]')).toHaveAttribute("aria-selected", "true");
+      expect(Math.abs((await page.locator("#dbody").evaluate((e) => e.scrollTop)) - at)).toBeLessThan(5);
+    });
+
+    test("gói → nhà thầu → chính gói đó → nút về nhà thầu → nút về gói; X đóng hẳn", async ({ page }) => {
+      await openApp(page);
+      await page.locator(`#grid tr[data-key="${RICH}"] td.c-name`).click();
+      await expect(page.locator("#dtitle")).toHaveText(tender(RICH).bidName);
+      await expect(back(page)).toHaveCount(0);
+      const bd = page.locator("#dbody table.bdtbl [data-bdopen]").first(), name = (await bd.innerText()).trim();
+      await bd.click();
+      await expect(back(page)).toHaveText("← Gói " + RICH);
+      await page.locator(`#bdBody [data-bdtender="${RICH}"]`).first().click();
+      await expect(page.locator("#ov")).toBeHidden();
+      await expect(back(page)).toHaveText("← " + name);
+      await back(page).click();
+      await expect(h3(page)).toHaveText(name);
+      await back(page).click();
+      await expect(page.locator("#ov")).toBeHidden();
+      await expect(back(page)).toHaveCount(0);
+      // Mở lại từ nhà thầu rồi bấm X: về danh sách gói, không mở lại nhà thầu.
+      await bd.click();
+      await page.locator(`#bdBody [data-bdtender="${RICH}"]`).first().click();
+      await expect(back(page)).toHaveText("← " + name);
+      await page.locator("#dclose").click();
+      await expect(page.locator("#ov")).toBeHidden();
+      await expect(page.locator("#drawer")).not.toHaveClass(/\bopen\b/);
+    });
+
+    test("ô số liệu → gói: nút về danh sách của ô đó", async ({ page }) => {
+      await openApp(page);
+      await page.locator("[data-kpi]").first().click();
+      const title = await page.locator("#dtitle").textContent();
+      await page.locator("#dbody [data-openkey]").first().click();
+      await expect(back(page)).toHaveText("← " + title);
+      await back(page).click();
+      await expect(page.locator("#dtitle")).toHaveText(title);
+    });
+
+    test("nhà cung cấp → động cơ / đầu phát: nút về đúng nhà cung cấp và chỗ cuộn", async ({ page }) => {
+      await openApp(page, "#nha-cung-cap");
+      await page.locator('#supBody tr[data-supopen="kaichen-jiangsu"] .hlname').click();
+      const item = page.locator("#supModels tr[data-catitem]").filter({ visible: true }).first();
+      await expect(item).toBeVisible({ timeout: 60000 });
+      await item.evaluate((e) => e.scrollIntoView({ block: "center" }));
+      const at = await scroll(page);
+      await item.locator("td").first().click();
+      await expect(page.locator("#catBack")).toBeVisible();
+      await back(page).click();
+      await expect(page.locator("#supBack")).toBeVisible();
+      await expect.poll(async () => Math.abs((await scroll(page)) - at)).toBeLessThan(30);
+    });
+
+    test("thanh tab của gói: tab đang mở nằm trong màn hình, mép mờ khi còn tab khuất", async ({ page }) => {
+      await openApp(page, "#goi/" + RICH);
+      const tabs = page.locator("#dtabs"), inView = () => tabs.evaluate((el) => { const b = el.querySelector('[aria-selected="true"]').getBoundingClientRect(), r = el.getBoundingClientRect(); return b.left >= r.left - 1 && b.right <= r.right + 1; });
+      const wide = await tabs.evaluate((e) => e.scrollWidth > e.clientWidth);
+      expect(wide).toBe(view === "điện thoại");
+      if (wide) await expect(tabs).toHaveClass(/more-r/); else await expect(tabs).not.toHaveClass(/more-/);
+      await openTab(page, "hsdt");
+      await page.locator("#dclose").click();
+      await page.goBack(); // mở lại gói ở đúng tab
+      await expect(tabs.locator('[data-dt="hsdt"]')).toHaveAttribute("aria-selected", "true");
+      expect(await inView()).toBe(true);
+      if (wide) await expect(tabs).toHaveClass(/more-l/);
+    });
+  });
+}
+
+for (const width of [360, 390]) test(`điện thoại ${width}: cột giá trị của chi tiết động cơ đủ rộng, chữ tab không tràn ô, nút đóng ≥ 40 px`, async ({ page }) => {
+  test.setTimeout(90000);
+  await page.setViewportSize({ width, height: 800 });
+  await openApp(page, "#dong-co");
+  await expect(page.locator("#catList tr[data-catitem]").first()).toBeVisible({ timeout: 60000 });
+  const over = await page.locator(".cattabs button").evaluateAll((bs) => bs.filter((b) => b.scrollWidth > b.clientWidth + 1).map((b) => b.textContent));
+  expect(over).toEqual([]);
+  expect(await page.locator("#mdl").evaluate((e) => e.querySelector(".cattabs").getBoundingClientRect().right <= e.getBoundingClientRect().right)).toBe(true);
+  const x = await page.locator("#mdl .mbanner [data-close]").boundingBox();
+  expect(Math.min(x.width, x.height)).toBeGreaterThanOrEqual(40);
+  await firstItem(page);
+  const cols = await page.locator("#catBody dl.kvd").evaluateAll((ds) => ds.map((d) => getComputedStyle(d).gridTemplateColumns.split(" ").map(parseFloat)));
+  expect(cols.length).toBeGreaterThan(0);
+  for (const [label, value] of cols) expect(value).toBeGreaterThan(label * 1.3);
+});
