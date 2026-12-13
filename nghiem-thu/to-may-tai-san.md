@@ -7,7 +7,7 @@
   Đời NCC không ghi: 953 cặp (DSE6120 → MKIII 26 trường, DSE7320 → MKII 29, HGM6120 → HGM6120N 18, HGM6110 → N 17, AMF25 →
   InteliLite 4 AMF25 21), tiêu đề "Datasheet của <đời>" + "cần hỏi lại NCC". Không nhận ra 191 ô (RUIFEN6120 156, FG100 23,
   Mebay 12) → chữ nguồn + "chưa có datasheet trong hệ thống". Ô hai bộ 60 → "một trong hai, theo nguồn".
-- PR B #1633 (nháp, `to-may-hien-ngay`, đầu 86c73777, XẾP TRÊN #1631): `api/specstd.js ?sync` + IndexedDB `genbid-specstd`.
+- PR B #1633 (nháp, `to-may-hien-ngay`, đầu 4584aece, XẾP TRÊN #1631): `api/specstd.js ?sync` + IndexedDB `genbid-specstd`.
   Đo (fake-shim trễ 300 / 1.000 ms mỗi yêu cầu, máy tính và 390 px như nhau):
     mở lần đầu   main 1.227 / 4.022 ms → nhánh 638 / 2.037 ms (dấu + doc + bộ phận song song: 4 vòng chờ → 2)
     sau F5       main 1.247 / 4.012 ms → nhánh 62–79 ms, 0 yêu cầu mạng (kho đủ cho dấu đang đọc)
