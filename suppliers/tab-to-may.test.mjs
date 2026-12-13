@@ -37,7 +37,7 @@ test("C: dòng tổ máy biao-xiamen AI-1500 ghi '≥5%' → doc tổ máy có 5
 });
 
 test("danh sách (từ danh mục) = bản chuẩn: cùng model, tên, công suất, tần số, động cơ, đầu phát; chi tiết vẽ đủ mục", () => {
-  const list = ["superwatt-swt", "awt-aiweite", "biao-xiamen", "acepow-fuan"].map(sup);
+  const list = ["superwatt-swt", "awt-aiweite", "biao-xiamen", "acepow-fuan", "tecgen-fujian", "gti-power"].map(sup);
   const rows = TM.indexOf(CAT.build(list), CAT.gensetKeyOf);
   const std = new Map();
   for (const d of standardOf(list).filter((x) => x.part === "genset")) for (const [k, m] of Object.entries(d.models)) std.set(`${d.supplierId}|${k}`, m);
@@ -50,8 +50,13 @@ test("danh sách (từ danh mục) = bản chuẩn: cùng model, tên, công su�
     assert.equal(set(r.freq), set((m.fields.frequency || []).map((x) => x.value)), r.id);
     assert.equal(set(r.engines.map((x) => TM.joinKey(x.model))), set((m.fields.engine_model || []).map((x) => TM.joinKey(x.value))), r.id);
     assert.equal(set(r.alternators.map((x) => TM.joinKey(x.model))), set((m.fields.alternator_model || []).map((x) => TM.joinKey(x.value))), r.id);
+    assert.equal(set(r.controllers.map((x) => TM.joinKey(x.text))), set((m.fields.controller_model || []).map((x) => TM.joinKey(x.value))), r.id);
     assert.equal(TM.shownCount(m), Object.values(m.fields).reduce((a, xs) => a + xs.length, 0), r.id);
   }
+  assert.ok(rows.some((r) => r.controllers.length));
+  // Lọc bộ điều khiển / đầu phát: mỗi lựa chọn của facetsOf ra đúng số model ghi cạnh nó.
+  const fc = TM.facetsOf(rows);
+  for (const [k, xs] of [["ctl", fc.ctls], ["alt", fc.alts]]) for (const [v, n] of xs) assert.equal(TM.countsOf(rows.filter((r) => TM.matches(r, { [k]: v }))).models, n, `${k} ${v}`);
   // superwatt: tổ máy của bảng không ghi mã động cơ mang cờ noCode + hãng động cơ của bảng.
   const sc = rows.find((r) => r.id === `superwatt-swt|${CAT.keyOf("SC688")}`);
   assert.equal(sc.noCode, true);
