@@ -1,0 +1,292 @@
+o-cu-moi	#HEADER	cu_n	moi_n	loai	khoa	cu	moi
+o-cu-moi	2001	1001	ĐỔI	POWER.prime	30kva/·kw	30kva/24kw
+o-cu-moi	2001	1001	THÊM	fuel		5.5
+o-cu-moi	2001	1001	THÊM	pf		0.8
+o-cu-moi	2001	1001	THÊM	speed		1500
+o-cu-moi	2001	1001	THÊM	cyl		4
+o-cu-moi	2001	1001	THÊM	disp		3.86
+o-cu-moi	2001	1001	THÊM	bore		102x118
+o-cu-moi	2001	1001	THÊM	compr		17.0:1
+o-cu-moi	2001	1001	THÊM	gov		electronic
+o-cu-moi	2001	1001	THÊM	start		24vdc
+o-cu-moi	2001	1001	THÊM	controller		digitalpanelhgm420
+o-cu-moi	2001	1001	THÊM	POWER.standby		33kva/26.5kw
+o-cu-moi	2001	1001	THÊM	other		wr184g16;4dx21-45d
+o-cu-moi	2001	1001	THÊM	engine.alternator		wr184g16
+o-cu-moi	2002	1002	ĐỔI	POWER.prime	40kva/·kw	40kva/32kw
+o-cu-moi	2002	1002	THÊM	fuel		8.33
+o-cu-moi	2002	1002	THÊM	pf		0.8
+o-cu-moi	2002	1002	THÊM	speed		1500
+o-cu-moi	2002	1002	THÊM	cyl		4
+o-cu-moi	2002	1002	THÊM	disp		3.86
+o-cu-moi	2002	1002	THÊM	bore		102x118
+o-cu-moi	2002	1002	THÊM	compr		17.0:1
+o-cu-moi	2002	1002	THÊM	gov		electronic
+o-cu-moi	2002	1002	THÊM	start		24vdc
+o-cu-moi	2002	1002	THÊM	controller		smartgenhgm420
+o-cu-moi	2002	1002	THÊM	POWER.standby		44kva/35.2kw
+o-cu-moi	2002	1002	THÊM	other		wr184j16;4dx21-53d
+o-cu-moi	2002	1002	THÊM	engine.alternator		wr184j16
+o-cu-moi	2003	1003	ĐỔI	POWER.prime	50kva/·kw	50kva/40kw
+o-cu-moi	2003	1003	THÊM	fuel		10.2
+o-cu-moi	2003	1003	THÊM	pf		0.8
+o-cu-moi	2003	1003	THÊM	speed		1500
+o-cu-moi	2003	1003	THÊM	cyl		4
+o-cu-moi	2003	1003	THÊM	disp		3.86
+o-cu-moi	2003	1003	THÊM	bore		102x118
+o-cu-moi	2003	1003	THÊM	compr		17.0:1
+o-cu-moi	2003	1003	THÊM	gov		electronic
+o-cu-moi	2003	1003	THÊM	start		24vdc
+o-cu-moi	2003	1003	THÊM	controller		digitalpanelhgm420
+o-cu-moi	2003	1003	THÊM	POWER.standby		55kva/44kw
+o-cu-moi	2003	1003	THÊM	other		wr224d16;4dx23-65d
+o-cu-moi	2003	1003	THÊM	engine.alternator		wr224d16
+o-cu-moi	2004	1004	MẤT	POWER.prime	60kva/·kw	
+o-cu-moi	2004	1004	THÊM	fuel		12.4
+o-cu-moi	2004	1004	THÊM	pf		0.8
+o-cu-moi	2004	1004	THÊM	speed		1500
+o-cu-moi	2004	1004	THÊM	cyl		4
+o-cu-moi	2004	1004	THÊM	disp		3.86
+o-cu-moi	2004	1004	THÊM	bore		102x118
+o-cu-moi	2004	1004	THÊM	compr		17.0:1
+o-cu-moi	2004	1004	THÊM	gov		electronic
+o-cu-moi	2004	1004	THÊM	start		24vdc
+o-cu-moi	2004	1004	THÊM	controller		digitalpanelhgm420
+o-cu-moi	2004	1004	THÊM	other		wr224e16;4dx23-78d
+o-cu-moi	2004	1004	THÊM	engine.alternator		wr224e16
+o-cu-moi	2005	1005	ĐỔI	POWER.prime	75kva/·kw	75kva/60kw
+o-cu-moi	2005	1005	THÊM	fuel		15.3
+o-cu-moi	2005	1005	THÊM	pf		0.8
+o-cu-moi	2005	1005	THÊM	speed		1500
+o-cu-moi	2005	1005	THÊM	cyl		4
+o-cu-moi	2005	1005	THÊM	disp		4.75
+o-cu-moi	2005	1005	THÊM	bore		110x125
+o-cu-moi	2005	1005	THÊM	gov		electronic
+o-cu-moi	2005	1005	THÊM	start		24vdc
+o-cu-moi	2005	1005	THÊM	controller		digitalpanelhgm420
+o-cu-moi	2005	1005	THÊM	POWER.standby		82.5kva/66kw
+o-cu-moi	2005	1005	THÊM	other		wr224f16;4110/125z09d
+o-cu-moi	2005	1005	THÊM	engine.alternator		wr224f16
+o-cu-moi	2006	1006	ĐỔI	POWER.prime	100kva/·kw	100kva/80kw
+o-cu-moi	2006	1006	THÊM	fuel		19.1
+o-cu-moi	2006	1006	THÊM	pf		0.8
+o-cu-moi	2006	1006	THÊM	speed		1500
+o-cu-moi	2006	1006	THÊM	cyl		6
+o-cu-moi	2006	1006	THÊM	disp		6.55
+o-cu-moi	2006	1006	THÊM	bore		110x115
+o-cu-moi	2006	1006	THÊM	compr		17.0:1
+o-cu-moi	2006	1006	THÊM	gov		electronic
+o-cu-moi	2006	1006	THÊM	start		24vdc
+o-cu-moi	2006	1006	THÊM	controller		digitalpanelhgm420
+o-cu-moi	2006	1006	THÊM	POWER.standby		110kva/88kw
+o-cu-moi	2006	1006	THÊM	other		wr274c14;6df2d-14d
+o-cu-moi	2006	1006	THÊM	engine.alternator		wr274c14
+o-cu-moi	2007	1007	ĐỔI	POWER.prime	150kva/·kw	150kva/120kw
+o-cu-moi	2007	1007	THÊM	fuel		19.1
+o-cu-moi	2007	1007	THÊM	pf		0.8
+o-cu-moi	2007	1007	THÊM	speed		1500
+o-cu-moi	2007	1007	THÊM	cyl		6
+o-cu-moi	2007	1007	THÊM	disp		7.13
+o-cu-moi	2007	1007	THÊM	bore		110x125
+o-cu-moi	2007	1007	THÊM	compr		17.0:1
+o-cu-moi	2007	1007	THÊM	gov		electronic
+o-cu-moi	2007	1007	THÊM	start		24vdc
+o-cu-moi	2007	1007	THÊM	controller		digitalpanelhgm420
+o-cu-moi	2007	1007	THÊM	POWER.standby		165kva/132kw
+o-cu-moi	2007	1007	THÊM	other		wr274el14;6df2-19d
+o-cu-moi	2007	1007	THÊM	engine.alternator		wr274el14
+nen-dung-tich-xi-lanh	#HEADER	engine	key	sup	n	gia_tri_moi	cu(base)	nguon_khac(NCC:giá trị)	so_nguon_khac	khac_het
+nen-dung-tich-xi-lanh	4DX2145D	cyl	maverick-generators	1001	4	(bản ghi mới)	keypower:4 ; waeta-fujian:4 L ; world-power-fuzhou:4 ; xinhengxin-fujian:4 ; yongcai-elecmama:4 ; yongcai-elecmama:4	6	
+nen-dung-tich-xi-lanh	4DX2145D	disp	maverick-generators	1001	3.86	(bản ghi mới)	hosem-power:3.86 ; jet-power:3.86 ; keypower:3.86 L ; waeta-fujian:3.86 ; yongcai-elecmama:3.86 L	5	
+nen-dung-tich-xi-lanh	4DX2145D	compr	maverick-generators	1001	17.0: 1	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	4DX2153D	cyl	maverick-generators	1002	4	(bản ghi mới)	depco-power:4 ; depco-power:4 ; keypower:4 ; keypower:4 ; powerzoo:4 ; powerzoo:4 ; victory-generator:4 ; voltgent:4-L ; voltgent:4-L ; voltgent:4-L ; waeta-fujian:4 L ; waeta-fujian:4 L	12	
+nen-dung-tich-xi-lanh	4DX2153D	disp	maverick-generators	1002	3.86	(bản ghi mới)	depco-power:3.86 ; depco-power:3.86 ; keypower:3.86 L ; keypower:3.86 L ; powerzoo:3.86 L ; powerzoo:3.86 L ; victory-generator:3.857 ; voltgent:3.86 L ; voltgent:3.86 L ; voltgent:3.86 L ; waeta-fuji	12	
+nen-dung-tich-xi-lanh	4DX2153D	compr	maverick-generators	1002	17.0: 1	(bản ghi mới)	depco-power:17.0:1 ; depco-power:17.0:1 ; voltgent:17:1 ; voltgent:17:1 ; voltgent:17:1	5	
+nen-dung-tich-xi-lanh	4DX2365D	cyl	maverick-generators	1003	4	(bản ghi mới)	xinhengxin-fujian:4 ; yongcai-elecmama:4 ; yongcai-elecmama:4	3	
+nen-dung-tich-xi-lanh	4DX2365D	disp	maverick-generators	1003	3.86	(bản ghi mới)	acepow-fuan:3.86 ; acepow-fuan:3.86 ; acepow-fuan:3.86 ; jet-power:3.86 ; yongcai-elecmama:3.86 L	5	
+nen-dung-tich-xi-lanh	4DX2365D	compr	maverick-generators	1003	17.0: 1	(bản ghi mới)	acepow-fuan:17.0:1 ; acepow-fuan:17.0:1 ; acepow-fuan:17.0:1	3	
+nen-dung-tich-xi-lanh	4DX2378D	cyl	maverick-generators	1004	4	(bản ghi mới)	depco-power:4 ; victory-generator:4 ; voltgent:4-L ; waeta-fujian:4 L	4	
+nen-dung-tich-xi-lanh	4DX2378D	disp	maverick-generators	1004	3.86	(bản ghi mới)	depco-power:3.86 ; victory-generator:3.857 ; voltgent:3.86 L ; waeta-fujian:3.86	4	
+nen-dung-tich-xi-lanh	4DX2378D	compr	maverick-generators	1004	17.0: 1	(bản ghi mới)	depco-power:17.0:1 ; voltgent:17:1	2	
+nen-dung-tich-xi-lanh	4110125Z09D	cyl	maverick-generators	1005	4	(bản ghi mới)	depco-power:4 ; powerzoo:4 ; waeta-fujian:4 L ; xinhengxin-fujian:4	4	
+nen-dung-tich-xi-lanh	4110125Z09D	disp	maverick-generators	1005	4.75	(bản ghi mới)	depco-power:4.75 ; jet-power:4.75 ; powerzoo:4.75 L ; waeta-fujian:4.75 ; yongcai-elecmama:4.75 L	5	
+nen-dung-tich-xi-lanh	6DF2D14D	cyl	maverick-generators	1006	6	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	6DF2D14D	disp	maverick-generators	1006	6.55	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	6DF2D14D	compr	maverick-generators	1006	17.0: 1	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	6DF219D	cyl	maverick-generators	1007	6	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	6DF219D	disp	maverick-generators	1007	7.13	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	6DF219D	compr	maverick-generators	1007	17.0: 1	(bản ghi mới)		0	
+top30-doi	#HEADER	luot	loai	ly_do	diem	dong	ghi_chu
+top30-doi	IB2200014769#0	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2200014769#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	bobig-power|SC4H160D2|BW274C||BSD110|80|100|88|110|SC4H160D2|105|BW274C|2000*850*1580|2750*1100*1430	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2200022891#0	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2200022891#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	bobig-power|4HTAA43G21|BW274C||BSD110|80|100|88|110|4HTAA43G21|95|BW274C|2200*800*1500|2650*1040*1400	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2200040782#0	vào	động cơ có bản ghi đổi	269	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2200040782#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	jet-power|Y4105ZLD|JET224D/40KW||YD55|55|44|50|40|Y4105ZLD/55KW|L4|MECHANICAL|41|105×118|JET224D/40KW|1900*900*1250|980|2300*1000*1300|1230	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2200043601#0	vào	động cơ có bản ghi đổi	275	bobig-power|4DX2365D|BW224D||BFA55S|40/45|44/55|4DX2365D|48|BW224D|2300*1000*1250	điểm cuối gốc 267 → nhánh 267
+top30-doi	IB2200043601#0	vào	động cơ có bản ghi đổi	269	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 267 → nhánh 267
+top30-doi	IB2200043601#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	275	bobig-power|N4105ZDS|BW224D||BW55S|40|50|44|55|N4105ZDS|56|BW224D	điểm cuối gốc 267 → nhánh 267
+top30-doi	IB2200043601#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	267	hosem-power|BF4M2012|UCI224E||MODEL|ADE66|STANDBYPOWER|KVA|66|PRIMEPOWER|KVA|60|FREQUENCY|HZ|50|OUTPUTVOLTAGE|V|400/230|DIMENSIONFOROPENTYPE|MM|1950X820X1250|WEIGHTFOROPE	điểm cuối gốc 267 → nhánh 267
+top30-doi	IB2200062073#1	vào	lấp chỗ (dòng khác ra)	266	bobig-power|4Z32G11|BW184G||BSD34375S|25|31|28|34|4Z32G11|32|BW184G	điểm cuối gốc 246 → nhánh 245
+top30-doi	IB2200062073#1	vào	lấp chỗ (dòng khác ra)	245	acepow-fuan|Y4105D|BC184H||APYD30|50HZ|30|33|38|41|BC184H|Y4105D|38KW/1500RPM	điểm cuối gốc 246 → nhánh 245
+top30-doi	IB2200062073#1	ra	động cơ có bản ghi đổi	269	bobig-power|4DX2145D|BW184G||BFA33S|24/30|26/33|4DX2145D|33|BW184G|2100*880*1120	điểm cuối gốc 246 → nhánh 245
+top30-doi	IB2200062073#1	ra	động cơ có bản ghi đổi	269	yongcai-elecmama|4DX2145D|ELECMAMA184G||YCM24FA|33|26|30|24|FAWDE|4DX2145D|3336|4|230G/KWH|ELECMAMA184G|25KW	điểm cuối gốc 246 → nhánh 245
+top30-doi	IB2200065469#0	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2200065469#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	rise-power|D1146|LSA442VS3||RDL8060|80/100|88/110|D1146|LSA442VS3|2200×820×1370|2900×1080×1600|1350|2900	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2300003199#1	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2300003199#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	bobig-power|4HTAA43G21|BW274C||BSD110|80|100|88|110|4HTAA43G21|95|BW274C|2200*800*1500|2650*1040*1400	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2300027083#0	vào	động cơ có bản ghi đổi	469	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 469 → nhánh 469
+top30-doi	IB2300027083#0	vào	động cơ có bản ghi đổi	469	acepow-fuan|4DX2365D|UC224D||GENSETMODEL|APX15|APX50|APX60|APX85|PRIMEOUTPUT(KVA/KW)|15/12|50/40|60/48|85/68|STANDBYOUTPUT(KVA/KW)|165/132|55/44|66/53|93/75|RATEDVOLTAGE(	điểm cuối gốc 469 → nhánh 469
+top30-doi	IB2300027083#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	469	jet-power|WP41D66E200|JET224D||WP55|55|44|50|40|WP41D66E200|4L|ELECTRONIC|105*118|41|13|JET224D	điểm cuối gốc 469 → nhánh 469
+top30-doi	IB2300027083#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	469	fdk-energy|YCD4V33H675|NIANFENGNFS224D||Y56V2H1CONTACT|56KVA/45KW|50KVA/40KW|YCD4V33H675|YUCHAI(CHINA)|NIANFENGNFS224D|CLICKHERE|DOWNLOAD	điểm cuối gốc 469 → nhánh 469
+top30-doi	IB2300117998#0	vào	động cơ có bản ghi đổi	275	bobig-power|4DX2365D|BW224D||BFA55S|40/45|44/55|4DX2365D|48|BW224D|2300*1000*1250	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2300117998#0	vào	động cơ có bản ghi đổi	269	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2300117998#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	275	bobig-power|N4105ZDS|BW224D||BW55S|40|50|44|55|N4105ZDS|56|BW224D	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2300117998#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	268	longkai-power|4HT43G21|LK224E||POWERYOURFUTURE|4HT43G21|SDECGENERATOR|PRIMEPOWER:45KW/5625KVAGENERATORWILLBEREADYTORUN:“PEACEOF|MODEL|LG45SDALTERNATOR|RATEDPRIMEPOWER|KVA	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2300131371#0	vào	lấp chỗ (dòng khác ra)	224	bobig-power|4DX2250D|BW184H||BFA42S|30/38|33/42|4DX2250D|37|BW184H|2300*970*1200	điểm cuối gốc 197 → nhánh 196
+top30-doi	IB2300131371#0	vào	lấp chỗ (dòng khác ra)	210	yongcai-elecmama|4DX2153DHMS20W|ELECMAMA184H||YCM30FA|41|33|38|30|FAWDE|4DX2153DHMS20W|3943|4|230G/KWH|ELECMAMA184H|30KW	điểm cuối gốc 197 → nhánh 196
+top30-doi	IB2300131371#0	vào	lấp chỗ (dòng khác ra)	196	victory-generator|F4L912TD|||VD33F|50|30|375|33|41|F4L912TD|228|MECHANICAL|TURBOCHARGED|100*120|377	điểm cuối gốc 197 → nhánh 196
+top30-doi	IB2300131371#0	ra	động cơ có bản ghi đổi	284	wintpower|4DX2145D|PI144H||WTFA34|25/31|28/34|4DX2145D|PI144H|TALA42E|WT184G25	điểm cuối gốc 197 → nhánh 196
+top30-doi	IB2300131371#0	ra	động cơ có bản ghi đổi	275	bobig-power|4DX2145D|BW184G||BFA33S|24/30|26/33|4DX2145D|33|BW184G|2100*880*1120	điểm cuối gốc 197 → nhánh 196
+top30-doi	IB2300131371#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	218	yongcai-elecmama|4DX2250D|ELECMAMA184H||YCM30FA|41|33|38|30|FAWDE|4DX2250D|3741|4|220G/KWH|ELECMAMA184H|30KW	điểm cuối gốc 197 → nhánh 196
+top30-doi	IB2300134577#0	vào	động cơ có bản ghi đổi	275	bobig-power|4DX2365D|BW224D||BFA55S|40/45|44/55|4DX2365D|48|BW224D|2300*1000*1250	điểm cuối gốc 267 → nhánh 269
+top30-doi	IB2300134577#0	vào	động cơ có bản ghi đổi	269	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 267 → nhánh 269
+top30-doi	IB2300134577#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	275	bobig-power|N4105ZDS|BW224D||BW55S|40|50|44|55|N4105ZDS|56|BW224D	điểm cuối gốc 267 → nhánh 269
+top30-doi	IB2300134577#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	267	jet-power|1103A33TG2|UCI224E||P66|66|53|60|48|1103A33TG2|3L|105X127|33|139|UCI224E|1900*760*1200|890|2450*1000*1250|1220	điểm cuối gốc 267 → nhánh 269
+top30-doi	IB2300134577#1	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2300134577#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	acepow-fuan|LR4N5LPD|UC274C||APYT80|50|3|80|88|100|110|UC274C|LR4N5LPD	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2300135189#0	vào	dòng NCC đổi (bản ghi đổi)	269	maverick-generators|4DX2145D|WR184G16||SILENTTYPE(SOUNDPROOF)|AGF33S|400|432	điểm cuối gốc 83 → nhánh 83
+top30-doi	IB2300135189#0	vào	dòng NCC đổi (bản ghi đổi)	236	maverick-generators|4DX2153D|WR184J16||SILENTTYPE(SOUNDPROOF)|AGF44S|400|576	điểm cuối gốc 83 → nhánh 83
+top30-doi	IB2300135189#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	236	tecgen-fujian|Y4102ZD|TG184S32||TG45YD|45|36|40|32|Y4102ZD|TG184S32	điểm cuối gốc 83 → nhánh 83
+top30-doi	IB2300135189#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	229	voltgent|4DW9239D|||VF335|33|264|30|24|FAWDE|4DW9239D|[EN][RU][ES][PT]	điểm cuối gốc 83 → nhánh 83
+top30-doi	IB2300163186#1	vào	lấp chỗ (dòng khác ra)	275	bobig-power|K4100D|BW184G||BWT33|24|30|26|33|K4100D|30|BW184G|1550*610*1250|2100*880*1150	điểm cuối gốc 255 → nhánh 251
+top30-doi	IB2300163186#1	vào	lấp chỗ (dòng khác ra)	254	wintpower|4TNV98TGGE|PI144J||WTYM44|32/40|35/44|4TNV98TGGE|PI144J|TALA42F|WT184J|2150X930X1150|1650X800X1080	điểm cuối gốc 255 → nhánh 251
+top30-doi	IB2300163186#1	vào	lấp chỗ (dòng khác ra)	251	acepow-fuan|Y4105D|BC184H||APYD30|50HZ|30|33|38|41|BC184H|Y4105D|38KW/1500RPM	điểm cuối gốc 255 → nhánh 251
+top30-doi	IB2300163186#1	ra	động cơ có bản ghi đổi	284	wintpower|4DX2145D|PI144H||WTFA34|25/31|28/34|4DX2145D|PI144H|TALA42E|WT184G25	điểm cuối gốc 255 → nhánh 251
+top30-doi	IB2300163186#1	ra	động cơ có bản ghi đổi	275	bobig-power|4DX2145D|BW184G||BFA33S|24/30|26/33|4DX2145D|33|BW184G|2100*880*1120	điểm cuối gốc 255 → nhánh 251
+top30-doi	IB2300163186#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	jet-power|K4100D|JET184G||GF33|33|26|30|24|K4100D|L4|MECHANICAL|361|100×115|JET184G	điểm cuối gốc 255 → nhánh 251
+top30-doi	IB2300190927#0	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2300190927#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	rise-power|D1146|LSA442VS3||RDL8060|80/100|88/110|D1146|LSA442VS3|2200×820×1370|2900×1080×1600|1350|2900	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2300244588#0	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2300244588#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	bobig-power|4HTAA43G21|BW274C||BSD110|80|100|88|110|4HTAA43G21|95|BW274C|2200*800*1500|2650*1040*1400	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2300268629#0	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2300268629#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	bobig-power|4HTAA43G21|BW274C||BSD110|80|100|88|110|4HTAA43G21|95|BW274C|2200*800*1500|2650*1040*1400	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2300273061#0	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2300273061#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	rise-power|D1146|LSA442VS3||RDL8060|80/100|88/110|D1146|LSA442VS3|2200×820×1370|2900×1080×1600|1350|2900	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2300301452#0	vào	lấp chỗ (dòng khác ra)	197	eastern-lion-fuan|ZH4100D|EL184G||GF/GFSHC34|25|31|28|34|ZH4100D|301|EL184G|25|RUIFEN6120|DETAIL	điểm cuối gốc 200 → nhánh 197
+top30-doi	IB2300301452#0	ra	động cơ có bản ghi đổi	287	wintpower|4DX2145D|PI144H||WTFA34|25/31|28/34|4DX2145D|PI144H|TALA42E|WT184G25	điểm cuối gốc 200 → nhánh 197
+top30-doi	IB2300343943#0	vào	dòng NCC đổi (bản ghi đổi)	244	maverick-generators|4DX2145D|WR184G16||SILENTTYPE(SOUNDPROOF)|AGF33S|400|432	điểm cuối gốc 83 → nhánh 83
+top30-doi	IB2300343943#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	236	rise-power|A498BD|SLW22||RXL22|22/28|24/30|A498BD|SLW22|1560×560×960|640	điểm cuối gốc 83 → nhánh 83
+top30-doi	IB2300360864#0	vào	động cơ có bản ghi đổi	275	bobig-power|4DX2365D|BW224D||BFA55S|40/45|44/55|4DX2365D|48|BW224D|2300*1000*1250	điểm cuối gốc 255 → nhánh 267
+top30-doi	IB2300360864#0	vào	động cơ có bản ghi đổi	269	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 255 → nhánh 267
+top30-doi	IB2300360864#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	275	bobig-power|N4105ZDS|BW224D||BW55S|40|50|44|55|N4105ZDS|56|BW224D	điểm cuối gốc 255 → nhánh 267
+top30-doi	IB2300360864#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	255	sanq-power|S38G6|UCI224D||SQIC55|44/55|40/50|S38G6|USA|UCI224D|106|1120|1499|2115×1044×1516|2350×1133×1516	điểm cuối gốc 255 → nhánh 267
+top30-doi	IB2300363458#1	vào	động cơ có bản ghi đổi	275	bobig-power|4DX2365D|BW224D||BFA55S|40/45|44/55|4DX2365D|48|BW224D|2300*1000*1250	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2300363458#1	vào	động cơ có bản ghi đổi	269	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2300363458#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	275	bobig-power|N4105ZDS|BW224D||BW55S|40|50|44|55|N4105ZDS|56|BW224D	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2300363458#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	uleengen|YC4D90ZD21|224D||UY50GF|40|50|YC4D90ZD21|YUCHAI|60|4L|108×115|421|≤205|224D|1800X750X1200|950	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2300389043#1	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2300389043#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	bobig-power|4HTAA43G21|BW274C||BSD110|80|100|88|110|4HTAA43G21|95|BW274C|2200*800*1500|2650*1040*1400	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2400030247#0	vào	động cơ có bản ghi đổi	275	bobig-power|4DX2365D|BW224D||BFA55S|40/45|44/55|4DX2365D|48|BW224D|2300*1000*1250	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2400030247#0	vào	động cơ có bản ghi đổi	269	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2400030247#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	275	bobig-power|N4105ZDS|BW224D||BW55S|40|50|44|55|N4105ZDS|56|BW224D	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2400030247#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	268	longkai-power|4HT43G21|LK224E||POWERYOURFUTURE|4HT43G21|SDECGENERATOR|PRIMEPOWER:45KW/5625KVAGENERATORWILLBEREADYTORUN:“PEACEOF|MODEL|LG45SDALTERNATOR|RATEDPRIMEPOWER|KVA	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2400032584#0	vào	động cơ có bản ghi đổi	275	bobig-power|4DX2365D|BW224D||BFA55S|40/45|44/55|4DX2365D|48|BW224D|2300*1000*1250	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2400032584#0	vào	động cơ có bản ghi đổi	269	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2400032584#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	275	bobig-power|N4105ZDS|BW224D||BW55S|40|50|44|55|N4105ZDS|56|BW224D	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2400032584#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	268	longkai-power|4HT43G21|LK224E||POWERYOURFUTURE|4HT43G21|SDECGENERATOR|PRIMEPOWER:45KW/5625KVAGENERATORWILLBEREADYTORUN:“PEACEOF|MODEL|LG45SDALTERNATOR|RATEDPRIMEPOWER|KVA	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2400043707#0	vào	dòng NCC đổi (bản ghi đổi)	254	maverick-generators|4110/125Z09D|WR224F16||SILENTTYPE(SOUNDPROOF)|AGF82S|400|108	điểm cuối gốc 146 → nhánh 146
+top30-doi	IB2400043707#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	225	yongcai-elecmama|1004TG|ELECMAMA224F||YCM58LO|80|64|73|58|LOVOL|1004TG|657|4|159L/H|ELECMAMA224F|58KW	điểm cuối gốc 146 → nhánh 146
+top30-doi	IB2400062394#0	vào	động cơ có bản ghi đổi	275	bobig-power|4DX2365D|BW224D||BFA55S|40/45|44/55|4DX2365D|48|BW224D|2300*1000*1250	điểm cuối gốc 267 → nhánh 269
+top30-doi	IB2400062394#0	vào	động cơ có bản ghi đổi	269	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 267 → nhánh 269
+top30-doi	IB2400062394#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	275	bobig-power|N4105ZDS|BW224D||BW55S|40|50|44|55|N4105ZDS|56|BW224D	điểm cuối gốc 267 → nhánh 269
+top30-doi	IB2400062394#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	267	jet-power|1103A33TG2|UCI224E||P66|66|53|60|48|1103A33TG2|3L|105X127|33|139|UCI224E|1900*760*1200|890|2450*1000*1250|1220	điểm cuối gốc 267 → nhánh 269
+top30-doi	IB2400062394#1	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2400062394#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	acepow-fuan|LR4N5LPD|UC274C||APYT80|50|3|80|88|100|110|UC274C|LR4N5LPD	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2400125043#0	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2400125043#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	bobig-power|4HTAA43G21|BW274C||BSD110|80|100|88|110|4HTAA43G21|95|BW274C|2200*800*1500|2650*1040*1400	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2400133990#0	vào	lấp chỗ (dòng khác ra)	282	fdk-energy|WP23D48E200|NIANFENGNF224D||W50H1CONTACT|50KVA/40KW|45KVA/36KW|WP23D48E200|WEICHAI(CHINA)|NIANFENGNF224D|CLICKHERE|DOWNLOAD	điểm cuối gốc 245 → nhánh 255
+top30-doi	IB2400133990#0	vào	động cơ có bản ghi đổi	255	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 245 → nhánh 255
+top30-doi	IB2400133990#0	vào	động cơ có bản ghi đổi	255	yongcai-elecmama|4DX2365D|ELECMAMA224D||YCM40FA|55|44|50|40|FAWDE|4DX2365D|4853|4|215G/KWH|ELECMAMA224D|40KW	điểm cuối gốc 245 → nhánh 255
+top30-doi	IB2400133990#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	276	longkai-power|WP23D48E200|LK224D||POWERYOURFUTURE|WP23D48E200|CUMMINSGENERATOR|PRIMEPOWER:36KW/45KVAGENERATORWILLBEREADYTORUN:“PEACEOF|MODEL|LG40WPALTERNATOR|RATEDPRIMEPO	điểm cuối gốc 245 → nhánh 255
+top30-doi	IB2400133990#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	245	sr-genset|4BT39G2|S1L2K1||50|40|45|36|4BT39G2|MECH|S1L2K1|TALA42E|SA18436|1900*940*1450|2286*956*1255	điểm cuối gốc 245 → nhánh 255
+top30-doi	IB2400133990#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	245	rcg-power|4M06G50/5|S1L2N1||RWB45D5S(STAGE2)|45KVA/36KW|50KVA/40KW|4M06G50/5|S1L2N1|PDF	điểm cuối gốc 245 → nhánh 255
+top30-doi	IB2400164837#0	vào	lấp chỗ (dòng khác ra)	225	yongcai-elecmama|4BTA39GM47|PI144H||CCFJ24JWDC|24|30|DCEC|4BTA39GM47|47KW|4|609|MPH244|PI144H	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2400164837#0	ra	động cơ có bản ghi đổi	239	yongcai-elecmama|4DX2145D|ELECMAMA184G||YCM24FA|33|26|30|24|FAWDE|4DX2145D|3336|4|230G/KWH|ELECMAMA184G|25KW	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2400232891#0	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2400232891#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	bobig-power|4HTAA43G21|BW274C||BSD110|80|100|88|110|4HTAA43G21|95|BW274C|2200*800*1500|2650*1040*1400	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2400234459#0	vào	động cơ có bản ghi đổi	275	bobig-power|4DX2365D|BW224D||BFA55S|40/45|44/55|4DX2365D|48|BW224D|2300*1000*1250	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2400234459#0	vào	động cơ có bản ghi đổi	269	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2400234459#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	275	bobig-power|N4105ZDS|BW224D||BW55S|40|50|44|55|N4105ZDS|56|BW224D	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2400234459#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	268	longkai-power|4HT43G21|LK224E||POWERYOURFUTURE|4HT43G21|SDECGENERATOR|PRIMEPOWER:45KW/5625KVAGENERATORWILLBEREADYTORUN:“PEACEOF|MODEL|LG45SDALTERNATOR|RATEDPRIMEPOWER|KVA	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2400265203#0	vào	động cơ có bản ghi đổi	275	bobig-power|4DX2365D|BW224D||BFA55S|40/45|44/55|4DX2365D|48|BW224D|2300*1000*1250	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2400265203#0	vào	động cơ có bản ghi đổi	269	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2400265203#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	275	bobig-power|N4105ZDS|BW224D||BW55S|40|50|44|55|N4105ZDS|56|BW224D	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2400265203#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	268	longkai-power|4HT43G21|LK224E||POWERYOURFUTURE|4HT43G21|SDECGENERATOR|PRIMEPOWER:45KW/5625KVAGENERATORWILLBEREADYTORUN:“PEACEOF|MODEL|LG45SDALTERNATOR|RATEDPRIMEPOWER|KVA	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2400265203#1	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2400265203#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	bobig-power|4HTAA43G21|BW274C||BSD110|80|100|88|110|4HTAA43G21|95|BW274C|2200*800*1500|2650*1040*1400	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2400299108#0	vào	dòng NCC đổi (bản ghi đổi)	269	maverick-generators|4DX2365D|WR224D16||SILENTTYPE(SOUNDPROOF)|AGF55S|400|72	điểm cuối gốc 139 → nhánh 139
+top30-doi	IB2400299108#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	229	elitech-power|1104A44TG1|||EPS50PA3|PERKINS|50KVA|55KVA|1104A44TG1|50HZ|3PHASE|DOWNLOADPDF|EPS50PA3PERKINS50KVADIESELGENERATORSPECS	điểm cuối gốc 139 → nhánh 139
+top30-doi	IB2400299108#2	vào	dòng NCC đổi (bản ghi đổi)	253	maverick-generators|6DF2D14D|WR274C14||SILENTTYPE(SOUNDPROOF)|AGF110S|400|144	điểm cuối gốc 161 → nhánh 161
+top30-doi	IB2400299108#2	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	229	longkai-power|YC6B130ZD20|||LG80YC|110|88|100|80|YC6B130ZD20|OP2250*880*1400|AT2938*1080*1690|	điểm cuối gốc 161 → nhánh 161
+top30-doi	IB2400311120#1	vào	lấp chỗ (dòng khác ra)	226	bobig-power|K4102D|BW184H||BWT41|30|38|33|41|K4102D|33|BW184H|1860*620*1170|2200*890*1200	điểm cuối gốc 226 → nhánh 226
+top30-doi	IB2400311120#1	ra	động cơ có bản ghi đổi	229	hosem-power|4DX2145D|||MODEL|AXC33|STANDBYPOWER|KVA|33|PRIMEPOWER|KVA|30|FREQUENCY|HZ|50|OUTPUTVOLTAGE|V|400/230|DIMENSIONFOROPENTYPE|MM|1600X800X1150|WEIGHTFOROPENTYPE|K	điểm cuối gốc 226 → nhánh 226
+top30-doi	IB2400313681#1	vào	động cơ có bản ghi đổi	250	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 250 → nhánh 250
+top30-doi	IB2400313681#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	250	yongcai-elecmama|Y4102ZLD|ELECMAMA224D||YCM40YD50|55|44|50|40|YANGDONG|Y4102ZLD|48|ELECMAMA224D|40KW	điểm cuối gốc 250 → nhánh 250
+top30-doi	IB2400438227#1	vào	động cơ có bản ghi đổi	265	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 265 → nhánh 265
+top30-doi	IB2400438227#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	265	bobig-power|4HTAA43G21|BW274C||BSD110|80|100|88|110|4HTAA43G21|95|BW274C|2200*800*1500|2650*1040*1400	điểm cuối gốc 265 → nhánh 265
+top30-doi	IB2400440257#0	vào	lấp chỗ (dòng khác ra)	225	yongcai-elecmama|4BTA39GM47|PI144H||CCFJ24JWDC|24|30|DCEC|4BTA39GM47|47KW|4|609|MPH244|PI144H	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2400440257#0	ra	động cơ có bản ghi đổi	239	yongcai-elecmama|4DX2145D|ELECMAMA184G||YCM24FA|33|26|30|24|FAWDE|4DX2145D|3336|4|230G/KWH|ELECMAMA184G|25KW	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2400442989#0	vào	lấp chỗ (dòng khác ra)	275	bobig-power|Y4100D|BW184G||BY33S|24|30|26|33|Y4100D|32|BW184G	điểm cuối gốc 251 → nhánh 247
+top30-doi	IB2400442989#0	vào	lấp chỗ (dòng khác ra)	272	bobig-power|4Z32G11|BW184G||BSD34375S|25|31|28|34|4Z32G11|32|BW184G	điểm cuối gốc 251 → nhánh 247
+top30-doi	IB2400442989#0	vào	lấp chỗ (dòng khác ra)	250	rise-power|A498BD|SLW25||RXL25|25/31|28/34|A498BD|SLW25|1560×560×960|640	điểm cuối gốc 251 → nhánh 247
+top30-doi	IB2400442989#0	vào	lấp chỗ (dòng khác ra)	247	sr-genset|4B39G2|S0L2P1||3375|27|30|24|4B39G2|MECH|S0L2P1|TALA40G|SA18424|1900*940*1450|2286*956*1255	điểm cuối gốc 251 → nhánh 247
+top30-doi	IB2400442989#0	ra	động cơ có bản ghi đổi	284	wintpower|4DX2145D|PI144H||WTFA34|25/31|28/34|4DX2145D|PI144H|TALA42E|WT184G25	điểm cuối gốc 251 → nhánh 247
+top30-doi	IB2400442989#0	ra	động cơ có bản ghi đổi	275	bobig-power|4DX2145D|BW184G||BFA33S|24/30|26/33|4DX2145D|33|BW184G|2100*880*1120	điểm cuối gốc 251 → nhánh 247
+top30-doi	IB2400442989#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	275	bobig-power|BFM3G2|BW184G||BDD33|24|30|26|33|BFM3G2|29|BW184G|1550*610*1220|2050*930*1150	điểm cuối gốc 251 → nhánh 247
+top30-doi	IB2400442989#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	yongcai-elecmama|Y4100D|ELECMAMA184G||YCM24YD50|33|26|30|24|YANGDONG|Y4100D|30|ELECMAMA184G|25KW	điểm cuối gốc 251 → nhánh 247
+top30-doi	IB2400466201#0	vào	động cơ có bản ghi đổi	255	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 255 → nhánh 255
+top30-doi	IB2400466201#0	vào	động cơ có bản ghi đổi	255	yongcai-elecmama|4DX2365D|ELECMAMA224D||YCM40FA|55|44|50|40|FAWDE|4DX2365D|4853|4|215G/KWH|ELECMAMA224D|40KW	điểm cuối gốc 255 → nhánh 255
+top30-doi	IB2400466201#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	255	jet-power|4ZT35G21|JET224D||SD55|55|44|50|40|4ZT35G21|4L|98×115|35|210|JET224D	điểm cuối gốc 255 → nhánh 255
+top30-doi	IB2400466201#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	255	uleengen|4DX2265D|224D||UX50GF|40|50|4DX2265D|48|4|102*118|386|98|224D|1800×760×1150|900	điểm cuối gốc 255 → nhánh 255
+top30-doi	IB2400489270#0	vào	lấp chỗ (dòng khác ra)	228	yongcai-elecmama|QC498D|ELECMAMA184F||YCM20QC50|28|22|25|20|QUANCHAI|QC498D|22525|ELECMAMA184F|22KW	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2400489270#0	ra	động cơ có bản ghi đổi	239	yongcai-elecmama|4DX2145D|ELECMAMA184G||YCM24FA|33|26|30|24|FAWDE|4DX2145D|3336|4|230G/KWH|ELECMAMA184G|25KW	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2400560854#0	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2400560854#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	rise-power|D1146|LSA442VS3||RDL8060|80/100|88/110|D1146|LSA442VS3|2200×820×1370|2900×1080×1600|1350|2900	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2400587900#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2400606080#0	vào	dòng NCC đổi (bản ghi đổi)	269	maverick-generators|4DX2365D|WR224D16||SILENTTYPE(SOUNDPROOF)|AGF55S|400|72	điểm cuối gốc 122 → nhánh 122
+top30-doi	IB2400606080#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	229	rcg-power|4DX2275D|WR224D||RXC50D5S|50KVA/40KW|55KVA/44KW|4DX2275D|WR224D|PDF	điểm cuối gốc 122 → nhánh 122
+top30-doi	IB2500021409#0	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2500021409#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	bobig-power|4HTAA43G21|BW274C||BSD110|80|100|88|110|4HTAA43G21|95|BW274C|2200*800*1500|2650*1040*1400	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2500031588#1	vào	động cơ có bản ghi đổi	275	bobig-power|4DX2365D|BW224D||BFA55S|40/45|44/55|4DX2365D|48|BW224D|2300*1000*1250	điểm cuối gốc 267 → nhánh 269
+top30-doi	IB2500031588#1	vào	động cơ có bản ghi đổi	269	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 267 → nhánh 269
+top30-doi	IB2500031588#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	275	bobig-power|N4105ZDS|BW224D||BW55S|40|50|44|55|N4105ZDS|56|BW224D	điểm cuối gốc 267 → nhánh 269
+top30-doi	IB2500031588#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	267	jet-power|1103A33TG2|UCI224E||P66|66|53|60|48|1103A33TG2|3L|105X127|33|139|UCI224E|1900*760*1200|890|2450*1000*1250|1220	điểm cuối gốc 267 → nhánh 269
+top30-doi	IB2500062950#1	vào	động cơ có bản ghi đổi	275	bobig-power|4DX2365D|BW224D||BFA55S|40/45|44/55|4DX2365D|48|BW224D|2300*1000*1250	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2500062950#1	vào	động cơ có bản ghi đổi	269	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2500062950#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	275	bobig-power|N4105ZDS|BW224D||BW55S|40|50|44|55|N4105ZDS|56|BW224D	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2500062950#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	268	longkai-power|4HT43G21|LK224E||POWERYOURFUTURE|4HT43G21|SDECGENERATOR|PRIMEPOWER:45KW/5625KVAGENERATORWILLBEREADYTORUN:“PEACEOF|MODEL|LG45SDALTERNATOR|RATEDPRIMEPOWER|KVA	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2500062950#2	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2500062950#2	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	bobig-power|4HTAA43G21|BW274C||BSD110|80|100|88|110|4HTAA43G21|95|BW274C|2200*800*1500|2650*1040*1400	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2500198727#0	vào	động cơ có bản ghi đổi	275	bobig-power|4DX2365D|BW224D||BFA55S|40/45|44/55|4DX2365D|48|BW224D|2300*1000*1250	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2500198727#0	vào	động cơ có bản ghi đổi	269	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2500198727#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	275	bobig-power|N4105ZDS|BW224D||BW55S|40|50|44|55|N4105ZDS|56|BW224D	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2500198727#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	268	longkai-power|4HT43G21|LK224E||POWERYOURFUTURE|4HT43G21|SDECGENERATOR|PRIMEPOWER:45KW/5625KVAGENERATORWILLBEREADYTORUN:“PEACEOF|MODEL|LG45SDALTERNATOR|RATEDPRIMEPOWER|KVA	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2500222084#0	vào	lấp chỗ (dòng khác ra)	216	gordon-power|WP23D47E201|||GDWP50|36|45|40|50|WP23D47E201|1800|43|108|L489×92|2289|143×80×109|220×890×128	điểm cuối gốc 216 → nhánh 216
+top30-doi	IB2500222084#0	ra	động cơ có bản ghi đổi	267	yongcai-elecmama|4DX2145D|ELECMAMA184G|GENSETMODEL:YCM24FAPHASENUMBER:3PHASEPOWERFACTOR:08LAGGING|GENSETMODEL|YCM24FA|POWERFACTOR|08LAGGING|ENGINEMODEL|FAW4DX2145D|ENGINE	điểm cuối gốc 216 → nhánh 216
+top30-doi	IB2500327119#1	vào	dòng NCC đổi (bản ghi đổi)	253	maverick-generators|6DF2D14D|WR274C14||SILENTTYPE(SOUNDPROOF)|AGF110S|400|144	điểm cuối gốc 161 → nhánh 161
+top30-doi	IB2500327119#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	229	koten-power|LR6A3ZD|||KY100D5|80|100|88|110|LR6A3ZD|	điểm cuối gốc 161 → nhánh 161
+top30-doi	IB2600089010#0	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2600089010#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	bobig-power|4HTAA43G21|BW274C||BSD110|80|100|88|110|4HTAA43G21|95|BW274C|2200*800*1500|2650*1040*1400	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2600341462#1	vào	động cơ có bản ghi đổi	275	bobig-power|4DX2365D|BW224D||BFA55S|40/45|44/55|4DX2365D|48|BW224D|2300*1000*1250	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2600341462#1	vào	động cơ có bản ghi đổi	269	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2600341462#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	275	bobig-power|N4105ZDS|BW224D||BW55S|40|50|44|55|N4105ZDS|56|BW224D	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2600341462#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	268	longkai-power|4HT43G21|LK224E||POWERYOURFUTURE|4HT43G21|SDECGENERATOR|PRIMEPOWER:45KW/5625KVAGENERATORWILLBEREADYTORUN:“PEACEOF|MODEL|LG45SDALTERNATOR|RATEDPRIMEPOWER|KVA	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2600341462#2	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2600341462#2	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	bobig-power|4HTAA43G21|BW274C||BSD110|80|100|88|110|4HTAA43G21|95|BW274C|2200*800*1500|2650*1040*1400	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2600490227#1	vào	động cơ có bản ghi đổi	275	bobig-power|4DX2365D|BW224D||BFA55S|40/45|44/55|4DX2365D|48|BW224D|2300*1000*1250	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2600490227#1	vào	động cơ có bản ghi đổi	269	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2600490227#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	275	bobig-power|N4105ZDS|BW224D||BW55S|40|50|44|55|N4105ZDS|56|BW224D	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2600490227#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	268	longkai-power|4HT43G21|LK224E||POWERYOURFUTURE|4HT43G21|SDECGENERATOR|PRIMEPOWER:45KW/5625KVAGENERATORWILLBEREADYTORUN:“PEACEOF|MODEL|LG45SDALTERNATOR|RATEDPRIMEPOWER|KVA	điểm cuối gốc 268 → nhánh 269
+top30-doi	IB2600490227#2	vào	động cơ có bản ghi đổi	269	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTAGE(V)|400/	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2600490227#2	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	269	bobig-power|4HTAA43G21|BW274C||BSD110|80|100|88|110|4HTAA43G21|95|BW274C|2200*800*1500|2650*1040*1400	điểm cuối gốc 269 → nhánh 269
