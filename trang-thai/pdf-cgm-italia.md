@@ -1,0 +1,6 @@
+- 2026-12-13T10:45Z: XONG catalog cgm-italia 2026-catalogo-industrial. PR nháp #1632 (`pdf-cgm-italia`), SHA cuối 5aaed79ec66a756f17a2ff0cd7478b52b0e9083f, CI xanh, không merge.
+- Số đo: 297 model đọc, nạp 13 (7 model mới, 5 động cơ khác web, 1 web trống động cơ); kiểm riêng 102 giá trị 0 sai; spec-diff 0 đổi / 0 mất / 13 thêm; verify 0 lỗi; quality --check qua; tab-to-may-so 0 lệch; test 3.081 đạt.
+- Top 30: 1.129 lượt, 41 đổi, 50 vào / 37 ra, 0 chưa giải thích.
+- Báo cáo: nghiem-thu/pdf-cgm-italia.md (+ .tsv).
+- Câu chờ Khoa (4, có đề xuất): e80F / e100F mã đầu mã web (đề xuất không nạp); 30B "4M6G6D0/S" in thiếu 0 (đề xuất không nạp); "QKS60G23" giữ như in?; 900B / 1000B giữ cấu hình riêng.
+- Tiếp: việc thêm của điều phối trên #1626 (trạng thái ở trang-thai/pdf-dot-2.md). Bị chặn: không.
