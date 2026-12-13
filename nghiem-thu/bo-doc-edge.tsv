@@ -103,171 +103,91 @@ spec-diff	traknus	133	engine	PL2250P PL2250S/B	4016-61TRG3	power		prime 2250 kVA
 spec-diff	traknus	133	alternator	PL2250P PL2250S/B	PI734H	power		prime 2250 kVA/1818 kW; standby 2500 kVA/2000 kW	| PL2250P PL2250S/B | 4016-61TRG3 | DSE7320 | PI734H | 1800 | 1440 | 2250 | 1818 | 2500 | 2000
 spec-diff	traknus	134	engine	PL2500P PL2500S/B	4016-61TRG3X	power		prime 2250 kVA/1818 kW; standby 2500 kVA/2000 kW	| PL2500P PL2500S/B | 4016-61TRG3X | DSE7320 | P80-LVS1804S | 1800 | 1440 | 2250 | 1818 | 2500 | 2000
 spec-diff	traknus	134	alternator	PL2500P PL2500S/B	P80-LVS1804S	power		prime 2250 kVA/1818 kW; standby 2500 kVA/2000 kW	| PL2500P PL2500S/B | 4016-61TRG3X | DSE7320 | P80-LVS1804S | 1800 | 1440 | 2250 | 1818 | 2500 | 2000
-spec-diff	fg-wilson	101	engine	P7.5-1S	403A-11G1	disp		1.1l	| Displacement | 1.1l (69 cu. in)
 spec-diff	fg-wilson	101	engine	P7.5-1S	403A-11G1	bore		77 × 81 mm	| Bore | 77 mm (3 in) || | Stroke | 81 mm (3.2 in)
-spec-diff	fg-wilson	102	engine	P7.5-4S	403D-11G	disp		1.1l	| Displacement | 1.1l (69 cu. in)
-spec-diff	fg-wilson	103	engine	P9.5-1	403A-11G1	disp		1.1l	| Displacement | 1.1l (69 cu. in)
 spec-diff	fg-wilson	103	engine	P9.5-1	403A-11G1	bore		77 × 81 mm	| Bore | 77 mm (3 in) || | Stroke | 81 mm (3.2 in)
-spec-diff	fg-wilson	104	engine	P9.5-4	403D-11G	disp		1.1l	| Displacement | 1.1l (69 cu. in)
 spec-diff	fg-wilson	104	engine	P9.5-4	403D-11G	bore		77 × 81 mm	| Bore | 77 mm (3 in) || | Stroke | 81 mm (3.2 in)
-spec-diff	fg-wilson	105	engine	P11-6S	403D-15G	disp		1.5l	| Displacement | 1.5l (91.3 cu. in)
 spec-diff	fg-wilson	105	engine	P11-6S	403D-15G	bore		84 × 90 mm	| Bore | 84 mm (3.3 in) || | Stroke | 90 mm (3.5 in)
-spec-diff	fg-wilson	106	engine	P12-1S	403A-15G2	disp		1.5L	| Displacement | 1.5L (91.3 cu. in)
 spec-diff	fg-wilson	106	engine	P12-1S	403A-15G2	bore		84 × 90 mm	| Bore | 84 mm (3.3 in) || | Stroke | 90 mm (3.5 in)
 spec-diff	fg-wilson	107	engine	P13.5-6	403D-15G	bore		84 × 90 mm	| Bore | 84 mm (3.3 in) || | Stroke | 90 mm (3.5 in)
-spec-diff	fg-wilson	108	engine	P14-6S	404D-22G1	disp		2.2l	| Displacement | 2.2l (135.2 cu. in)
 spec-diff	fg-wilson	108	engine	P14-6S	404D-22G1	bore		84 × 100 mm	| Bore | 84 mm (3.3 in) || | Stroke | 100 mm (3.9 in)
-spec-diff	fg-wilson	109	engine	P16-1	403A-15G2	disp		1.5l	| Displacement | 1.5l (91.3 cu. in)
 spec-diff	fg-wilson	109	engine	P16-1	403A-15G2	bore		84 × 90 mm	| Bore | 84 mm (3.3 in) || | Stroke | 90 mm (3.5 in)
-spec-diff	fg-wilson	110	engine	P16.5-1S	404A-22G1	disp		2.2l	| Displacement | 2.2l (135.2 cu. in)
 spec-diff	fg-wilson	110	engine	P16.5-1S	404A-22G1	bore		84 × 100 mm	| Bore | 84 mm (3.3 in) || | Stroke | 100 mm (3.9 in)
-spec-diff	fg-wilson	111	engine	P18-6	404D-22G1	disp		2.2l	| Displacement | 2.2l (135.2 cu. in)
 spec-diff	fg-wilson	111	engine	P18-6	404D-22G1	bore		84 × 100 mm	| Bore | 84 mm (3.3 in) || | Stroke | 100 mm (3.9 in)
-spec-diff	fg-wilson	112	engine	P22-1	404A-22G1	disp		2.2l	| Displacement | 2.2l (135.2 cu. in)
 spec-diff	fg-wilson	112	engine	P22-1	404A-22G1	bore		84 × 100 mm	| Bore | 84 mm (3.3 in) || | Stroke | 100 mm (3.9 in)
-spec-diff	fg-wilson	113	engine	P22-6	404D-22G	disp		2.2l	| Displacement | 2.2l (135.2 cu. in)
 spec-diff	fg-wilson	113	engine	P22-6	404D-22G	bore		84 × 100 mm	| Bore | 84 mm (3.3 in) || | Stroke | 100 mm (3.9 in)
-spec-diff	fg-wilson	115	engine	P26-6S	1103D-33G3	disp		3.3l	| Displacement | 3.3l (201.4 cu. in)
 spec-diff	fg-wilson	115	engine	P26-6S	1103D-33G3	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	116	engine	P26-3SU	1103A-33G1	disp		3.3l	| Displacement | 3.3l (201.4 cu. in)
 spec-diff	fg-wilson	116	engine	P26-3SU	1103A-33G1	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	117	engine	P33-3	1103A-33G1	disp		3.3l	| Displacement | 3.3l (201.4 cu. in)
 spec-diff	fg-wilson	117	engine	P33-3	1103A-33G1	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	118	engine	P33-3U	1103A-33G1	disp		3.3l	| Displacement | 3.3l (201.4 cu. in)
 spec-diff	fg-wilson	118	engine	P33-3U	1103A-33G1	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	119	engine	P33-6	1103D-33G3	disp		3.3l	| Displacement | 3.3l (201.4 cu. in)
 spec-diff	fg-wilson	119	engine	P33-6	1103D-33G3	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	120	engine	P40-3S	1103A-33TG1	disp		3.3l	| Displacement | 3.3l (201.4 cu. in)
 spec-diff	fg-wilson	120	engine	P40-3S	1103A-33TG1	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	121	engine	P40-4S	1103C-33TG2/3	disp		3.3l	| Displacement | 3.3l (201.4 cu. in)
 spec-diff	fg-wilson	121	engine	P40-4S	1103C-33TG2/3	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	122	engine	P50-3	1103A-33TG1	disp		3.3l	| Displacement | 3.3l (201.4 cu. in)
 spec-diff	fg-wilson	122	engine	P50-3	1103A-33TG1	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	123	engine	P50-4	1103C-33TG2/3	disp		3.3l	| Displacement | 3.3l (201.4 cu. in)
 spec-diff	fg-wilson	123	engine	P50-4	1103C-33TG2/3	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	124	engine	P50-5S	1103A-33TG2	disp		3.3l	| Displacement | 3.3l (201.4 cu. in)
 spec-diff	fg-wilson	124	engine	P50-5S	1103A-33TG2	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	125	engine	P55-3	1103A-33TG2	disp		3.3l	| Displacement | 3.3l (201.4 cu in)
 spec-diff	fg-wilson	125	engine	P55-3	1103A-33TG2	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	126	engine	P55-4	1104C-44TG2/3	disp		4.4l	| Displacement | 4.4l (268.5 cu. in)
 spec-diff	fg-wilson	126	engine	P55-4	1104C-44TG2/3	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	127	engine	P55-6S	1104D-44TG2/3	disp		4.4l	| Displacement | 4.4l (268.5 cu. in)
 spec-diff	fg-wilson	127	engine	P55-6S	1104D-44TG2/3	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	128	engine	P65-5	1103A-33TG2	disp		3.3l	| Displacement | 3.3l (201.4 cu. in)
 spec-diff	fg-wilson	128	engine	P65-5	1103A-33TG2	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	129	engine	P65-6	1104D-44TG2/3	disp		4.4l	| Displacement | 4.4l (268.5 cu. in)
 spec-diff	fg-wilson	129	engine	P65-6	1104D-44TG2/3	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	130	engine	P88-3	1104A-44TG2	disp		4.4l	| Displacement | 4.4l (268.5 cu. in)
 spec-diff	fg-wilson	130	engine	P88-3	1104A-44TG2	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	131	engine	P88-6	1104D-E44TAG1	disp		4.4l	| Displacement | 4.4l (268.5 cu. in)
 spec-diff	fg-wilson	131	engine	P88-6	1104D-E44TAG1	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	132	engine	P90-3S	1104C-44TAG2	disp		4.4l	| Displacement | 4.4l (268.5 cu. in)
 spec-diff	fg-wilson	132	engine	P90-3S	1104C-44TAG2	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	133	engine	P90-6S	1104D-E44TAG2	disp		4.4l	| Displacement | 4.4l (268.5 cu. in)
 spec-diff	fg-wilson	133	engine	P90-6S	1104D-E44TAG2	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	134	engine	P110-3	1104C-44TAG2	disp		4.4l	| Displacement | 4.4l (268.5 cu. in)
 spec-diff	fg-wilson	134	engine	P110-3	1104C-44TAG2	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	135	engine	P110-6	1104D-E44TAG2	disp		4.4l	| Displacement | 4.4l (268.5 cu. in)
 spec-diff	fg-wilson	135	engine	P110-6	1104D-E44TAG2	bore		105 × 127 mm	| Bore | 105 mm (4.1 in) || | Stroke | 127 mm (5 in)
-spec-diff	fg-wilson	136	engine	P150-5	1106A-70TG1	disp		7.0l	| Displacement | 7.0l (427.8 cu. in)
 spec-diff	fg-wilson	136	engine	P150-5	1106A-70TG1	bore		105 × 135 mm	| Bore | 105 mm (4.1 in) || | Stroke | 135 mm (5.3 in)
-spec-diff	fg-wilson	137	engine	P165-5	1106A-70TAG2	disp		7.0l	| Displacement | 7.0l (427.8 cu. in)
 spec-diff	fg-wilson	137	engine	P165-5	1106A-70TAG2	bore		105 × 135 mm	| Bore | 105 mm (4.1 in) || | Stroke | 135 mm (5.3 in)
-spec-diff	fg-wilson	138	engine	P175-2	1106D-E70TAG3	disp		7.0l	| Displacement | 7.0l (427.8 cu. in)
 spec-diff	fg-wilson	138	engine	P175-2	1106D-E70TAG3	bore		105 × 135 mm	| Bore | 105 mm (4.1 in) || | Stroke | 135 mm (5.3 in)
-spec-diff	fg-wilson	139	engine	P200-3	1106A-70TAG3	disp		7.0l	| Displacement | 7.0l (427.8 cu. in)
 spec-diff	fg-wilson	139	engine	P200-3	1106A-70TAG3	bore		105 × 135 mm	| Bore | 105 mm (4.1 in) || | Stroke | 135 mm (5.3 in)
-spec-diff	fg-wilson	140	engine	P200-6	1106D-E70TAG4	disp		7.0l	| Displacement | 7.0l (427.8 cu. in)
 spec-diff	fg-wilson	140	engine	P200-6	1106D-E70TAG4	bore		105 × 135 mm	| Bore | 105 mm (4.1 in) || | Stroke | 135 mm (5.3 in)
-spec-diff	fg-wilson	141	engine	P220-3	1106A-70TAG4	disp		7.0l	| Displacement | 7.0l (427.8 cu. in)
 spec-diff	fg-wilson	141	engine	P220-3	1106A-70TAG4	bore		105 × 135 mm	| Bore | 105 mm (4.1 in) || | Stroke | 135 mm (5.3 in)
-spec-diff	fg-wilson	142	engine	P249-5	1506A-E88TAG2	disp		8.8l	| Displacement | 8.8l (537 cu. in)
 spec-diff	fg-wilson	142	engine	P249-5	1506A-E88TAG2	bore		112 × 149.0 mm	| Bore | 112 mm (4.4 in) || | Stroke | 149.0mm (5.9 in)
 spec-diff	fg-wilson	143	engine	P250-5	1506A-E88TAG2	bore		112 × 149 mm	| Bore | 112 mm (4.4 in) || | Stroke | 149 mm (5.9 in)
-spec-diff	fg-wilson	144	engine	P275-2	1506D-E88TAG4	disp		8.8l	| Displacement | 8.8l (537 cu. in)
 spec-diff	fg-wilson	144	engine	P275-2	1506D-E88TAG4	bore		112 × 149 mm	| Bore | 112 mm (4.4 in) || | Stroke | 149 mm (5.9 in)
-spec-diff	fg-wilson	145	engine	P275-5	1506A-E88TAG3	disp		8.8l	| Displacement | 8.8l (537 cu. in)
 spec-diff	fg-wilson	145	engine	P275-5	1506A-E88TAG3	bore		112 × 149 mm	| Bore | 112 mm (4.4 in) || | Stroke | 149 mm (5.9 in)
-spec-diff	fg-wilson	146	engine	P300-4	1506D-E88TAG4	disp		8.8l	| Displacement | 8.8l (537 cu. in)
 spec-diff	fg-wilson	146	engine	P300-4	1506D-E88TAG4	bore		112 × 149 mm	| Bore | 112 mm (4.4 in) || | Stroke | 149 mm (5.9 in)
-spec-diff	fg-wilson	147	engine	P300-5	1506A-E88TAG4	disp		8.8l	| Displacement | 8.8l (537 cu. in)
 spec-diff	fg-wilson	147	engine	P300-5	1506A-E88TAG4	bore		112 × 149 mm	| Bore | 112 mm (4.4 in) || | Stroke | 149 mm (5.9 in)
-spec-diff	fg-wilson	148	engine	P313-5	1506A-E88TAG3	disp		8.8l	| Displacement | 8.8l (537 cu. in)
 spec-diff	fg-wilson	148	engine	P313-5	1506A-E88TAG3	bore		112 × 149 mm	| Bore | 112 mm (4.4 in) || | Stroke | 149 mm (5.9 in)
-spec-diff	fg-wilson	149	engine	P344-5	1506A-E88TAG4	disp		8.8l	| Displacement | 8.8l (537 cu. in)
 spec-diff	fg-wilson	149	engine	P344-5	1506A-E88TAG4	bore		112 × 149 mm	| Bore | 112 mm (4.4 in) || | Stroke | 149 mm (5.9 in)
-spec-diff	fg-wilson	150	engine	P375-4	1506D-E88TAG4	disp		8.8l	| Displacement | 8.8l (537 cu. in)
 spec-diff	fg-wilson	150	engine	P375-4	1506D-E88TAG4	bore		112 × 149 mm	| Bore | 112 mm (4.4 in) || | Stroke | 149 mm (5.9 in)
-spec-diff	fg-wilson	151	engine	P895-1	2806A-E18TTAG6	disp		18.1l	| Displacement | 18.1l (1104.5 cu. in)
 spec-diff	fg-wilson	151	engine	P895-1	2806A-E18TTAG6	bore		145 × 183.0 mm	| Bore | 145 mm (5.7 in) || | Stroke | 183.0mm (7.2 in)
-spec-diff	fg-wilson	152	engine	P938-1	2806A-E18TTAG7	disp		18.1l	| Displacement | 18.1l (1104.5 cu. in)
 spec-diff	fg-wilson	152	engine	P938-1	2806A-E18TTAG7	bore		145 × 183.0 mm	| Bore | 145 mm (5.7 in) || | Stroke | 183.0mm (7.2 in)
-spec-diff	fg-wilson	153	engine	P375-5	1506A-E88TAG5	disp		8.8l	| Displacement | 8.8l (537 cu. in)
 spec-diff	fg-wilson	153	engine	P375-5	1506A-E88TAG5	bore		112 × 149 mm	| Bore | 112 mm (4.4 in) || | Stroke | 149 mm (5.9 in)
-spec-diff	fg-wilson	154	engine	P400-3	2206A-E13TAG2	disp		12.5l	| Displacement | 12.5l (762.8 cu. in)
 spec-diff	fg-wilson	154	engine	P400-3	2206A-E13TAG2	bore		130 × 157.0 mm	| Bore | 130 mm (5.1 in) || | Stroke | 157.0mm (6.2 in)
-spec-diff	fg-wilson	155	engine	P438-3	2206A-E13TAG5	disp		12.5l	| Displacement | 12.5l (762.8 cu. in)
 spec-diff	fg-wilson	155	engine	P438-3	2206A-E13TAG5	bore		130 × 157.0 mm	| Bore | 130 mm (5.1 in) || | Stroke | 157.0mm (6.2 in)
-spec-diff	fg-wilson	156	engine	P450-3	2206A-E13TAG3	disp		12.5l	| Displacement | 12.5l (762.8 cu. in)
 spec-diff	fg-wilson	156	engine	P450-3	2206A-E13TAG3	bore		130 × 157.0 mm	| Bore | 130 mm (5.1 in) || | Stroke | 157.0mm (6.2 in)
-spec-diff	fg-wilson	157	engine	P500-3	2506A-E15TAG1	disp		15.2l	| Displacement | 15.2l (927.6 cu. in)
 spec-diff	fg-wilson	157	engine	P500-3	2506A-E15TAG1	bore		137 × 171.0 mm	| Bore | 137 mm (5.4 in) || | Stroke | 171.0mm (6.7 in)
-spec-diff	fg-wilson	158	engine	P501-3	2206A-E13TAG6	disp		12.5l	| Displacement | 12.5l (762.8 cu. in)
 spec-diff	fg-wilson	158	engine	P501-3	2206A-E13TAG6	bore		130 × 157.0 mm	| Bore | 130 mm (5.1 in) || | Stroke | 157.0mm (6.2 in)
-spec-diff	fg-wilson	159	engine	P550-2	2506D-E15TAG2	disp		15.2l	| Displacement | 15.2l (927.6 cu. in)
 spec-diff	fg-wilson	159	engine	P550-2	2506D-E15TAG2	bore		137 × 171 mm	| Bore | 137 mm (5.4 in) || | Stroke | 171 mm (6.7 in)
-spec-diff	fg-wilson	160	engine	P563-3	2506A-E15TAG3	disp		15.2l	| Displacement | 15.2l (927.6 cu. in)
 spec-diff	fg-wilson	160	engine	P563-3	2506A-E15TAG3	bore		137 × 171.0 mm	| Bore | 137 mm (5.4 in) || | Stroke | 171.0mm (6.7 in)
-spec-diff	fg-wilson	161	engine	P605-3	2806A-E18TAG1	disp		18.1l	| Displacement | 18.1l (1104.5 cu. in)
 spec-diff	fg-wilson	161	engine	P605-3	2806A-E18TAG1	bore		145 × 183.0 mm	| Bore | 145 mm (5.7 in) || | Stroke | 183.0mm (7.2 in)
-spec-diff	fg-wilson	162	engine	P625-3	2506A-E15TAG4	disp		15.2l	| Displacement | 15.2l (927.6 cu. in)
 spec-diff	fg-wilson	162	engine	P625-3	2506A-E15TAG4	bore		137 × 171.0 mm	| Bore | 137 mm (5.4 in) || | Stroke | 171.0mm (6.7 in)
-spec-diff	fg-wilson	163	engine	P660-3	2806A-E18TAG1A	disp		18.1l	| Displacement | 18.1l (1104.5 cu. in)
 spec-diff	fg-wilson	163	engine	P660-3	2806A-E18TAG1A	bore		145 × 183.0 mm	| Bore | 145 mm (5.7 in) || | Stroke | 183.0mm (7.2 in)
-spec-diff	fg-wilson	164	engine	P688-3	2806A-E18TAG1A	disp		18.1l	| Displacement | 18.1l (1104.5 cu. in)
 spec-diff	fg-wilson	164	engine	P688-3	2806A-E18TAG1A	bore		145 × 183.0 mm	| Bore | 145 mm (5.7 in) || | Stroke | 183.0mm (7.2 in)
-spec-diff	fg-wilson	165	engine	P715-3	2806A-E18TAG2	disp		18.1l	| Displacement | 18.1l (1104.5 cu. in)
 spec-diff	fg-wilson	165	engine	P715-3	2806A-E18TAG2	bore		145 × 183.0 mm	| Bore | 145 mm (5.7 in) || | Stroke | 183.0mm (7.2 in)
-spec-diff	fg-wilson	166	engine	P750-3	2806A-E18TAG3	disp		18.1l	| Displacement | 18.1l (1104.5 cu. in)
 spec-diff	fg-wilson	166	engine	P750-3	2806A-E18TAG3	bore		145 × 183.0 mm	| Bore | 145 mm (5.7 in) || | Stroke | 183.0mm (7.2 in)
-spec-diff	fg-wilson	167	engine	P813-1	2806A-E18TTAG6A	disp		18.1l	| Displacement | 18.1l (1104.5 cu. in)
 spec-diff	fg-wilson	167	engine	P813-1	2806A-E18TTAG6A	bore		145 × 183.0 mm	| Bore | 145 mm (5.7 in) || | Stroke | 183.0mm (7.2 in)
-spec-diff	fg-wilson	168	engine	P850-1	2806A-E18TTAG5	disp		18.1l	| Displacement | 18.1l (1104.5 cu. in)
 spec-diff	fg-wilson	168	engine	P850-1	2806A-E18TTAG5	bore		145 × 183.0 mm	| Bore | 145 mm (5.7 in) || | Stroke | 183.0mm (7.2 in)
-spec-diff	fg-wilson	169	engine	P2500-1P	4016-61TRG3X	disp		61.1l	| Displacement | 61.1l (3730 cu. in)
 spec-diff	fg-wilson	169	engine	P2500-1P	4016-61TRG3X	bore		160 × 190 mm	| Bore | 160 mm (6.3 in) || | Stroke | 190 mm (7.5 in)
-spec-diff	fg-wilson	170	engine	P2000-3M / P2000-3	4016-61TRG1	disp		61.1l	| Displacement | 61.1l (3730 cu. in)
 spec-diff	fg-wilson	170	engine	P2000-3M / P2000-3	4016-61TRG1	bore		160 × 190 mm	| Bore | 160 mm (6.3 in) || | Stroke | 190 mm (7.5 in)
-spec-diff	fg-wilson	171	engine	P2250-3M / P2250-3	4016-61TRG2	disp		61.1l	| Displacement | 61.1l (3730 cu. in)
 spec-diff	fg-wilson	171	engine	P2250-3M / P2250-3	4016-61TRG2	bore		160 × 190 mm	| Bore | 160 mm (6.3 in) || | Stroke | 190 mm (7.5 in)
-spec-diff	fg-wilson	172	engine	P1000-1M / P1000-1	4008TAG1A	disp		30.6l	| Displacement | 30.6l (1864.9 cu. in)
 spec-diff	fg-wilson	172	engine	P1000-1M / P1000-1	4008TAG1A	bore		160 × 190 mm	| Bore | 160 mm (6.3 in) || | Stroke | 190 mm (7.5 in)
-spec-diff	fg-wilson	173	engine	P1100-1M / P1100-1	4008TAG2A	disp		30.6l	| Displacement | 30.6l (1864.9 cu. in)
 spec-diff	fg-wilson	173	engine	P1100-1M / P1100-1	4008TAG2A	bore		160 × 190 mm	| Bore | 160 mm (6.3 in) || | Stroke | 190 mm (7.5 in)
-spec-diff	fg-wilson	174	engine	P1250-1M / P1250-1	4008-30TAG3	disp		30.6l	| Displacement | 30.6l (1867.3 cu. in)
 spec-diff	fg-wilson	174	engine	P1250-1M / P1250-1	4008-30TAG3	bore		160 × 190 mm	| Bore | 160 mm (6.3 in) || | Stroke | 190 mm (7.5 in)
-spec-diff	fg-wilson	175	engine	P1375-1M / P1375-1	4012-46TWG2A	disp		45.8l	| Displacement | 45.8l (2797.5 cu. in)
 spec-diff	fg-wilson	175	engine	P1375-1M / P1375-1	4012-46TWG2A	bore		160 × 190 mm	| Bore | 160 mm (6.3 in) || | Stroke | 190 mm (7.5 in)
-spec-diff	fg-wilson	176	engine	P1500-1M / P1500-1	4012-46TWG3A	disp		45.8l	| Displacement | 45.8l (2797.5 cu. in)
 spec-diff	fg-wilson	176	engine	P1500-1M / P1500-1	4012-46TWG3A	bore		160 × 190 mm	| Bore | 160 mm (6.3 in) || | Stroke | 190 mm (7.5 in)
-spec-diff	fg-wilson	177	engine	P1650-1M / P1650-1	4012-46TAG2A	disp		45.8l	| Displacement | 45.8l (2797.5 cu. in)
 spec-diff	fg-wilson	177	engine	P1650-1M / P1650-1	4012-46TAG2A	bore		160 × 190 mm	| Bore | 160 mm (6.3 in) || | Stroke | 190 mm (7.5 in)
-spec-diff	fg-wilson	178	engine	P1875-1M / P1875-1	4012-46TAG3A	disp		45.8l	| Displacement | 45.8l (2794.9 cu. in)
 spec-diff	fg-wilson	178	engine	P1875-1M / P1875-1	4012-46TAG3A	bore		160 × 190 mm	| Bore | 160 mm (6.3 in) || | Stroke | 190 mm (7.5 in)
-spec-diff	fg-wilson	179	engine	P2500-3M / P2500-3	4016-61TRG3	disp		61.1l	| Displacement | 61.1l (3730 cu. in)
 spec-diff	fg-wilson	179	engine	P2500-3M / P2500-3	4016-61TRG3	bore		160 × 190 mm	| Bore | 160 mm (6.3 in) || | Stroke | 190 mm (7.5 in)
-spec-diff	fg-wilson	180	engine	PE2500-2 (High Voltage)	5016AC-E61TRG3	disp		61.1l	| Displacement | 61.1l (3728.6 cu. in)
 spec-diff	fg-wilson	180	engine	PE2500-2 (High Voltage)	5016AC-E61TRG3	bore		160 × 190 mm	| Bore | 160 mm (6.3 in) || | Stroke | 190 mm (7.5 in)
-spec-diff	fg-wilson	181	engine	PE2500-2	5016AC-E61TRG3	disp		61.1l	| Displacement | 61.1l (3730 cu. in)
 spec-diff	fg-wilson	181	engine	PE2500-2	5016AC-E61TRG3	bore		160 × 190 mm	| Bore | 160 mm (6.3 in) || | Stroke | 190 mm (7.5 in)
-spec-diff	fg-wilson	182	engine	PE2500-1	5016A-E61TRG3	disp		61.1l	| Displacement | 61.1l (3730 cu. in)
 spec-diff	fg-wilson	182	engine	PE2500-1	5016A-E61TRG3	bore		160 × 190 mm	| Bore | 160 mm (6.3 in) || | Stroke | 190 mm (7.5 in)
 spec-diff	stephill	2004	engine	SSDP115	1104C-E44TAG2	tank		470 Litres	| FUEL TANK: | 470 Litres
 spec-diff	stephill	2004	engine	SSDP115	1104C-E44TAG2	noise		69dBA @ 7 metres	| NOISE LEVEL: | 69dBA @ 7 metres
 spec-diff	stephill	2004	engine	SSDP115	1104C-E44TAG2	weight		1900 KG	| WEIGHT: | 1900 KG
 spec-diff	stephill	2005	engine	SSDP70	1103A-33TG2	tank		360 Litres	| FUEL TANK: | 360 Litres
 spec-diff	stephill	2005	engine	SSDP70	1103A-33TG2	noise		65dBA @ 7 metres	| NOISE LEVEL: | 65dBA @ 7 metres
-spec-diff	stephill	2005	engine	SSDP70	1103A-33TG2	weight		MGW 1766 KG	| WEIGHT: | MGW 1766 KG
 spec-diff	stephill	2006	engine	SSDP50	1103A-33TG1	tank		350.0 Litres	| FUEL TANK: | 350.0 Litres
 spec-diff	stephill	2006	engine	SSDP50	1103A-33TG1	noise		63dBA @ 7 metres	| NOISE LEVEL: | 63dBA @ 7 metres
 spec-diff	stephill	2006	engine	SSDP50	1103A-33TG1	weight		1375 KG KG	| WEIGHT: | 1375 KG KG
@@ -304,7 +224,6 @@ spec-diff	stephill	102	engine	SSDY30V	4TNV98C-ITE	tank		310 Litres	| FUEL TANK: 
 spec-diff	stephill	102	engine	SSDY30V	4TNV98C-ITE	noise		68dBA @ 7 metres	| NOISE LEVEL: | 68dBA @ 7 metres
 spec-diff	stephill	103	engine	SSDP47	1103A-33TG1	tank		350 Litres	| FUEL TANK: | 350 Litres
 spec-diff	stephill	103	engine	SSDP47	1103A-33TG1	noise		63dBA @ 7 metres	| NOISE LEVEL: | 63dBA @ 7 metres
-spec-diff	stephill	103	engine	SSDP47	1103A-33TG1	weight		MGW 1755 KG	| WEIGHT: | MGW 1755 KG
 spec-diff	stephill	112	engine	SSG6000D	L100	tank		24.0 Litres	| FUEL TANK: | 24.0 Litres
 spec-diff	stephill	112	engine	SSG6000D	L100	noise		66dBA @ 7 metres	| NOISE LEVEL: | 66dBA @ 7 metres
 spec-diff	stephill	112	engine	SSG6000D	L100	weight		187 KG	| WEIGHT: | 187 KG
@@ -420,7 +339,7 @@ spec-diff	kigerpower	120	engine	KG3600LAiE	KG178F	noise		82dB	| Noise Level (at 
 spec-diff	kigerpower	120	engine	KG3600LAiE	KG178F	tank		12.5L	| Fuel Tank | 12.5L
 
 phần	lượt	loại	NCC	khoá dòng (120 ký tự đầu)	trước	sau
-top30	IB2200016199#1	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	91
+top30	IB2200016199#1	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	83
 top30	IB2200019427#0	vào top	traknus	traknus|2806AE18TAG2|HCI534F||PL650PPL650S/B|2806AE18TAG2|DSE7320|HCI534F|*|*|650|520|700|560		269
 top30	IB2200019427#0	vào top	conductorjasa	conductorjasa|2806AE18TTAG4|||PJPS700WP2806AE18TTAG4|2806AE18TTAG4|700|770	131	131
 top30	IB2200019427#0	rời top	welland-power	welland-power|2806AE18TAG2|S5L1DF41||53WP0720A01|722|3|50|PERKINS|2806AE18TAG2|NONE|TROP|STAMFORD|S5L1DF41|VIEW	193	193
@@ -441,18 +360,14 @@ top30	IB2200019427#0	đổi hạng (cùng điểm)	interpower-international	inte
 top30	IB2200019427#0	đổi hạng (cùng điểm)	ade-power	ade-power|2806AE18TTAG5|||STANDBYPOWER(ESP)RATING|805KVA/644KW|PRIMEPOWER(PRP)RATING|730KVA/584KW|ENGINE|PERKINS2806AE18	14	15
 top30	IB2200019427#0	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|6M31G725/5|||GP700A/B|GP700S/B	25	26
 top30	IB2200026268#0	đổi điểm	kigerpower	kigerpower|KG178F|||RATEDPOWER|30KW	15	23
-top30	IB2200026268#0	đổi hạng (cùng điểm)	kangwo-guangdong	kangwo-guangdong|178FA|||GKW3GF|3|375|54|单缸|178FA|78*64|700*480*510|150	5	6
+top30	IB2200026268#0	đổi hạng (cùng điểm)	kangwo-guangdong	kangwo-guangdong|178FA|||GKW3GF|3|375|54|单缸|178FA|78*64|700*480*510|150	4	5
+top30	IB2200026268#1	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|30KVA/24KW	75	83
 top30	IB2200035219#0	đổi điểm	kigerpower	kigerpower|KG192F|||RATEDPOWER(KVA)|6	15	23
 top30	IB2200035219#0	đổi điểm	kigerpower	kigerpower|KG1100F|||RATEDPOWER(KVA)|8	-18	-10
-top30	IB2200046063#0	vào top	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	59	75
-top30	IB2200046063#0	rời top	zc-power	zc-power|1100F(E)||||SPECIFICATION|ZC5S|ZC65S|ZC10S|RATEDPOWER|50KW/625KVA|65KW/81KVA|100KW/125KVA|MAXPOWER|55KW|70KW|10	71	71
-top30	IB2200053768#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	95
+top30	IB2200053768#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	87
 top30	IB2200062524#0	đổi điểm	kigerpower	kigerpower|KG1100F|||RATEDPOWER(KVA)|8	-8	0
-top30	IB2200063776#0	đổi điểm	fg-wilson	fg-wilson|5016AE61TRG3|||MINIMUMRATING|2250KVA/1800KW	75	91
-top30	IB2200063776#0	đổi điểm	fg-wilson	fg-wilson|5016ACE61TRG3|||50HZPRIME|2250KVA/1800KW	75	91
-top30	IB2200063776#0	đổi hạng (cùng điểm)	honny-dongguan	honny-dongguan|QTAA16VEG2220|GPH22504P||HGM2500EAHV105|2500|2250|2000|1800|450|1237|QTAA16VEG2220|2200|2000|V16|185|200|	23	25
-top30	IB2200063776#0	đổi hạng (cùng điểm)	honny-dongguan	honny-dongguan|QTA12VEG2210|GPH22504P||HGM2500EBHV105|2500|2250|2000|1800|463|1237|QTA12VEG2210|2210|2010|V12|185|200|65	24	26
-top30	IB2200063776#0	đổi hạng (cùng điểm)	honny-dongguan	honny-dongguan|QTAA12VEG2210|GPH22504P||HGM2500ECHV105|2500|2250|2000|1800|463|1237|QTAA12VEG2210|2210|2010|V12|185|200|	25	27
+top30	IB2200063776#0	đổi điểm	fg-wilson	fg-wilson|5016AE61TRG3|||MINIMUMRATING|2250KVA/1800KW	75	83
+top30	IB2200063776#0	đổi điểm	fg-wilson	fg-wilson|5016ACE61TRG3|||50HZPRIME|2250KVA/1800KW	75	83
 top30	IB2200063776#0	đổi hạng (cùng điểm)	honny-dongguan	honny-dongguan|QTAA16VEG2440|GPH25004P||HGM2750EAHV105|2750|2500|2200|2000|502|1374|QTAA16VEG2440|2440|2220|V16|185|200|	26	28
 top30	IB2200066148#1	vào top	kigerpower	kigerpower|KG192F|||RATEDPOWER(KVA)|6	-5	3
 top30	IB2200066148#1	rời top	simpson-power	simpson-power|ZS190F|||SGH8500E|65/65|ZS190F|710×549×595|	-3	-3
@@ -461,13 +376,11 @@ top30	IB2200066148#1	đổi điểm	kigerpower	kigerpower|KG186FA|||RATEDPOWER(K
 top30	IB2200066148#1	đổi hạng (cùng điểm)	kangwo-guangdong	kangwo-guangdong|186FA|||GKW5GF静|42|525|183|单缸|186FA|86*72|960*555*780|175	22	24
 top30	IB2200066148#1	đổi hạng (cùng điểm)	cameo-power	cameo-power|CP188FE|||VOLTAGE(V)|230/400|230|230|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|5|12|5|MAXIMUMPOWER(KVA)|55	23	25
 top30	IB2200066148#1	đổi hạng (cùng điểm)	cameo-power	cameo-power|CP188F|||VOLTAGE(V)|230/400|230|230|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|5|12|5|MAXIMUMPOWER(KVA)|55|	24	26
-top30	IB2300027073#3	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	53	69
+top30	IB2300027073#3	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	53	61
 top30	IB2300027073#3	đổi hạng (cùng điểm)	tecnogen	tecnogen|S4L2SD|||MI17MSX*|148|135|188|17|S4L2SD|M|4|1758|137|162|28|34|N|AUS731017|ACP7320|65|75|150|80|125|560	29	30
-top30	IB2300067330#0	vào top	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	59	75
-top30	IB2300067330#0	rời top	zc-power	zc-power|1100F(E)||||SPECIFICATION|ZC5S|ZC65S|ZC10S|RATEDPOWER|50KW/625KVA|65KW/81KVA|100KW/125KVA|MAXPOWER|55KW|70KW|10	71	71
-top30	IB2300083611#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|60KVA/48KW	75	91
-top30	IB2300089882#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	91
-top30	IB2300089882#0	đổi điểm	fg-wilson	fg-wilson|1104C44TG2/3|||MINIMUMRATING|50KVA/40KW	75	91
+top30	IB2300083611#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|60KVA/48KW	75	83
+top30	IB2300089882#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	83
+top30	IB2300089882#0	đổi điểm	fg-wilson	fg-wilson|1104C44TG2/3|||MINIMUMRATING|50KVA/40KW	75	83
 top30	IB2300106309#0	đổi điểm	kigerpower	kigerpower|KG178F|||RATEDPOWER|30KW	15	23
 top30	IB2300106309#0	đổi hạng (cùng điểm)	kangwo-guangdong	kangwo-guangdong|178FA|||GKW3GF|3|375|54|单缸|178FA|78*64|700*480*510|150	5	6
 top30	IB2300130364#0	vào top	kigerpower	kigerpower|KG186F|||RATEDPOWER(KVA)|5	15	23
@@ -475,8 +388,8 @@ top30	IB2300130364#0	vào top	kigerpower	kigerpower|KG186FA|||RATEDPOWER(KVA)|5	
 top30	IB2300130364#0	rời top	cameo-power	cameo-power|CP188FE|||VOLTAGE(V)|230/400|230|230|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|5|12|5|MAXIMUMPOWER(KVA)|55	15	15
 top30	IB2300130364#0	rời top	cameo-power	cameo-power|CP188F|||VOLTAGE(V)|230/400|230|230|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|5|12|5|MAXIMUMPOWER(KVA)|55|	15	15
 top30	IB2300130364#0	đổi hạng (cùng điểm)	kangwo-guangdong	kangwo-guangdong|186FA|||GKW5GF静|42|525|183|单缸|186FA|86*72|960*555*780|175	28	30
-top30	IB2300135189#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|30KVA/24KW	75	91
-top30	IB2300135189#0	đổi điểm	fg-wilson	fg-wilson|1103C33TG2/3|||MINIMUMRATING|36KVA/36KW	55	71
+top30	IB2300135189#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|30KVA/24KW	75	83
+top30	IB2300135189#0	đổi điểm	fg-wilson	fg-wilson|1103C33TG2/3|||MINIMUMRATING|36KVA/36KW	55	63
 top30	IB2300154003#0	đổi điểm	kigerpower	kigerpower|KG178F|||RATEDPOWER|38KW	6	14
 top30	IB2300154003#0	đổi hạng (cùng điểm)	bison-zhejiang	bison-zhejiang|BS186FA|||MODEL|BS6500DSE|RATEDFREQUENCY(HZ)|50/60|RATEDOUTPUT(KW)|45|RATEDROTATIONSPEED(R/MIN)|3000/3600	6	7
 top30	IB2300154003#0	đổi hạng (cùng điểm)	bison-zhejiang	bison-zhejiang|BS186FA|||MODEL|BS6000E|OUTPUTPOWER|45KW|VOLTAGE&FREQUENCY|230V/50HZ|ENGINETYPE|BS186FA|ALTERNATOR|COPPER	7	8
@@ -487,33 +400,13 @@ top30	IB2300202439#2	đổi điểm	kigerpower	kigerpower|KG178F|||RATEDPOWER|30
 top30	IB2300202439#2	đổi hạng (cùng điểm)	kangwo-guangdong	kangwo-guangdong|178FA|||GKW3GF|3|375|54|单缸|178FA|78*64|700*480*510|150	6	7
 top30	IB2300202439#3	đổi điểm	kigerpower	kigerpower|KG178F|||RATEDPOWER|30KW	15	23
 top30	IB2300202439#3	đổi hạng (cùng điểm)	kangwo-guangdong	kangwo-guangdong|178FA|||GKW3GF|3|375|54|单缸|178FA|78*64|700*480*510|150	5	6
-top30	IB2300215868#0	vào top	agg-fuzhou	agg-fuzhou|AS8900G23|||AS275D5|275/220|250/200|AS8900G23|AGG	15	15
-top30	IB2300215868#0	rời top	fg-wilson	fg-wilson|1506DE88TAG4|||MINIMUMRATING|250KVA/200KW	75	
-top30	IB2300215868#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP689EG3||LP689EG3230253224247200250220275255280249274220275240300ECUSTAGEIIISWITCHABLE$14,664	15	14
-top30	IB2300215868#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP689G3||LP689G3230253224247200250220275255282249276220275242303ELECTRICSTAGEIISWITCHABLE$11,753	16	15
-top30	IB2300215868#0	đổi hạng (cùng điểm)	scania-engines	scania-engines|DC09320A||250250KVA	17	16
-top30	IB2300215868#0	đổi hạng (cùng điểm)	changsong-weifang	changsong-weifang|changsong-weifang|13069TAG1|||200GF|200/250|13069TAG1|2950*1300*1665|2193	18	17
-top30	IB2300215868#0	đổi hạng (cùng điểm)	scania-engines	scania-engines|DC09085A||DC09085A234260	19	18
-top30	IB2300215868#0	đổi hạng (cùng điểm)	cat-tianjin	cat-tianjin|C9ATAAC|||备用额定功率|275KVA275KVA	20	19
-top30	IB2300215868#0	đổi hạng (cùng điểm)	mecca-power	mecca-power|BF6M1015CLA|||MC275D|200|250|220|275|BF6M1015CLA|	21	20
-top30	IB2300215868#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP689EG4||LP689EG4255280249274220275240300280308274302240300264330ECUSTAGEIIISWITCHABLE$15,223	22	21
-top30	IB2300215868#0	đổi hạng (cùng điểm)	changsong-weifang	changsong-weifang|changsong-weifang|13069TAG3|||220GF|220/275|13069TAG3|2950*1300*1760|2393	23	22
-top30	IB2300215868#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP612G1||LP612G1255280245270224280246308268282258272240300264330ELECTRICSTAGEIISWITCHABLE$15,588	24	23
-top30	IB2300215868#0	đổi hạng (cùng điểm)	mecca-power	mecca-power|QSL9G9|||MC300C|220|275|240|300|QSL9G9|	25	24
-top30	IB2300215868#0	đổi hạng (cùng điểm)	scania-engines	scania-engines|DC13507A||GROSSPOWER300330300330KVA	26	25
-top30	IB2300215868#0	đổi hạng (cùng điểm)	zhengdian-zhengzhou	zhengdian-zhengzhou|12V135ZCAF|TFW22004||CCFJ200XX|200/250|361|12V135ZCAF|TFW22004|3050×1145×1585|2574	27	26
-top30	IB2300215868#0	đổi hạng (cùng điểm)	yanfa-yancheng	yanfa-yancheng|NT855GH1|||*YC220GFH|220|275|200|250|NT855GH1|14|276|201|3050|1100|1900|2600	28	27
-top30	IB2300215868#0	đổi hạng (cùng điểm)	kirloskar-oil-engines	kirloskar-oil-engines|6SL90ETA4G2||250KVA	29	28
-top30	IB2300215868#0	đổi hạng (cùng điểm)	agg-fuzhou	agg-fuzhou|AS8900G24|||AS275D6|275/220|250/200|AS8900G24|AGG	30	29
-top30	IB2300239791#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	91
-top30	IB2300239791#0	đổi điểm	fg-wilson	fg-wilson|1104C44TG2/3|||MINIMUMRATING|50KVA/40KW	75	91
+top30	IB2300215868#0	đổi điểm	fg-wilson	fg-wilson|1506DE88TAG4|||MINIMUMRATING|250KVA/200KW	75	83
+top30	IB2300215868#0	đổi hạng (cùng điểm)	john-deere-power	john-deere-power|6090HFG06||50(1500)**2502563353432732803663759116416822022508212215265269234237292296	13	14
+top30	IB2300239791#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	83
+top30	IB2300239791#0	đổi điểm	fg-wilson	fg-wilson|1104C44TG2/3|||MINIMUMRATING|50KVA/40KW	75	83
+top30	IB2300239791#0	đổi hạng (cùng điểm)	landtop-fuzhou	landtop-fuzhou|4DX2265DHMS60W|LTP224S40||LTP55FW|55|44|50|40|4DX2265DHMS60W|FORTRUSTELECTRONIC|LTP224S40	26	28
 top30	IB2300239791#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|SA435G1||SA435G1495446551440504455596556562550635569ELECTRICSTAGEIICHANGEABLE$4,040	27	29
 top30	IB2300239791#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP430EVG2S566||LP430EVG2S56649544655154005044055ECUSTAGEVCHANGEABLE$11,789	29	30
-top30	IB2300249535#0	vào top	kigerpower	kigerpower|KG186F|||RATEDPOWER(KVA)|5	15	23
-top30	IB2300249535#0	vào top	kigerpower	kigerpower|KG186FA|||RATEDPOWER(KVA)|5	15	23
-top30	IB2300249535#0	rời top	cameo-power	cameo-power|CP188FE|||VOLTAGE(V)|230/400|230|230|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|5|12|5|MAXIMUMPOWER(KVA)|55	15	15
-top30	IB2300249535#0	rời top	cameo-power	cameo-power|CP188F|||VOLTAGE(V)|230/400|230|230|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|5|12|5|MAXIMUMPOWER(KVA)|55|	15	15
-top30	IB2300249535#0	đổi hạng (cùng điểm)	kangwo-guangdong	kangwo-guangdong|186FA|||GKW5GF静|42|525|183|单缸|186FA|86*72|960*555*780|175	28	30
 top30	IB2300260682#1	đổi điểm	kigerpower	kigerpower|KG178F|||RATEDPOWER|38KW	9	17
 top30	IB2300260682#1	đổi hạng (cùng điểm)	zhengdian-zhengzhou	zhengdian-zhengzhou|195|STC54||CCFJ5XX|5/625|91|195|STC54|1100×480×1000|305	21	22
 top30	IB2300260682#1	đổi hạng (cùng điểm)	bison-zhejiang	bison-zhejiang|BS186FA|||MODEL|BS6500DSE|RATEDFREQUENCY(HZ)|50/60|RATEDOUTPUT(KW)|45|RATEDROTATIONSPEED(R/MIN)|3000/3600	22	23
@@ -521,9 +414,8 @@ top30	IB2300260682#1	đổi hạng (cùng điểm)	bison-zhejiang	bison-zhejiang
 top30	IB2300260682#1	đổi hạng (cùng điểm)	kangwo-guangdong	kangwo-guangdong|186F|||GKW4GF|4|5|72|单缸|186F|86*70|755*520*625|103	24	25
 top30	IB2300260682#2	vào top	kigerpower	kigerpower|KG188F|||RATEDPOWER|55KW	9	17
 top30	IB2300260682#2	rời top	bison-zhejiang	bison-zhejiang|BS192FB|||MODEL|BS8500DSE|RATEDFREQUENCY(HZ)|50/60|RATEDOUTPUT(KW)|6|RATEDROTATIONSPEED(R/MIN)|3000/3600|	16	16
-top30	IB2300296794#0	đổi điểm	koten-power	koten-power|404D22G1|||FREQUENCY|50HZ|60HZ|PRIMEPOWER|16KW|20KVA|20KW|25KVA|STANDBYPOWER|18KW|22KVA|22KW|28KVA|RATEDVOLT	673	689
-top30	IB2300296794#0	đổi điểm	world-power-fuzhou	world-power-fuzhou|404D22G1|||WDPGP20|16|20|18|22|404D22G1|4|M|	633	649
-top30	IB2300296794#0	đổi hạng (cùng điểm)	sr-genset	sr-genset|404A22G|||50|400|16|20|176|22|PERKINS|404A22G|SRGENSET|SAL184A1	13	14
+top30	IB2300296794#0	đổi điểm	koten-power	koten-power|404D22G1|||FREQUENCY|50HZ|60HZ|PRIMEPOWER|16KW|20KVA|20KW|25KVA|STANDBYPOWER|18KW|22KVA|22KW|28KVA|RATEDVOLT	673	681
+top30	IB2300296794#0	đổi điểm	world-power-fuzhou	world-power-fuzhou|404D22G1|||WDPGP20|16|20|18|22|404D22G1|4|M|	633	641
 top30	IB2300296794#0	đổi hạng (cùng điểm)	awt-aiweite	awt-aiweite|404J22G|||AWTP18|16|20|18|23|404J22G|1500*710*1100|500|2000*850*1250|800	14	15
 top30	IB2300296794#0	đổi hạng (cùng điểm)	kaihua-genset	kaihua-genset|403D22TG|||KH20GF|275|22|25|20|403D22TG|1350X530X1000|510	19	20
 top30	IB2300320565#0	đổi điểm	kigerpower	kigerpower|KG178F|||RATEDPOWER|30KW	8	16
@@ -547,7 +439,7 @@ top30	IB2300329776#0	đổi hạng (cùng điểm)	lees-power	lees-power|YD380DJ
 top30	IB2300329776#0	đổi hạng (cùng điểm)	yanmar	yanmar|TF160M|||GENERATORSET|CAPACITY|[KVA]|5|65|10|65|9|125|15	26	25
 top30	IB2300329776#0	đổi hạng (cùng điểm)	lees-power	lees-power|YD385DJP194|||LSY11S6|11|10|11|10|YD385DJP194|PDF	27	26
 top30	IB2300329776#0	đổi hạng (cùng điểm)	keypower	keypower|S3L2||FUELCONSL/H(100%):FREQUENCY:50HZMODEL:KPMB11PPRIMEPOWER(KW/KVA):84/105STANDBYPOWER(KW/KVA):92/115FUELCONS	30	27
-top30	IB2300343943#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|24KVA/24KW	75	91
+top30	IB2300343943#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|24KVA/24KW	75	83
 top30	IB2300364360#1	vào top	kigerpower	kigerpower|KG186F|||RATEDPOWER(KVA)|5	15	23
 top30	IB2300364360#1	vào top	kigerpower	kigerpower|KG186FA|||RATEDPOWER(KVA)|5	15	23
 top30	IB2300364360#1	rời top	cameo-power	cameo-power|CP188FE|||VOLTAGE(V)|230/400|230|230|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|5|12|5|MAXIMUMPOWER(KVA)|55	15	15
@@ -556,15 +448,11 @@ top30	IB2300364360#1	đổi hạng (cùng điểm)	kangwo-guangdong	kangwo-guang
 top30	IB2300371415#0	đổi điểm	kigerpower	kigerpower|KG188F|||RATEDPOWER|55KW	5	13
 top30	IB2300371415#0	đổi hạng (cùng điểm)	bison-zhejiang	bison-zhejiang|BS192FB|||MODEL|BS8500DSE|RATEDFREQUENCY(HZ)|50/60|RATEDOUTPUT(KW)|6|RATEDROTATIONSPEED(R/MIN)|3000/3600|	29	30
 top30	IB2300386535#0	đổi điểm	kigerpower	kigerpower|KG192F|||RATEDPOWER(KVA)|6	15	23
-top30	IB2400030643#0	đổi điểm	fg-wilson	fg-wilson|1506DE88TAG4|||MINIMUMRATING|250KVA/200KW	75	91
+top30	IB2400030643#0	đổi điểm	fg-wilson	fg-wilson|1506DE88TAG4|||MINIMUMRATING|250KVA/200KW	75	83
 top30	IB2400099464#0	đổi điểm	kigerpower	kigerpower|KG1100F|||RATEDPOWER(KVA)|8	-8	0
-top30	IB2400120387#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|60KVA/48KW	75	91
-top30	IB2400122312#0	đổi điểm	fg-wilson	fg-wilson|1506DE88TAG4|||MINIMUMRATING|250KVA/200KW	75	91
-top30	IB2400146806#0	đổi điểm	fg-wilson	fg-wilson|1103C33TG2/3|||MINIMUMRATING|45KVA/36KW	62	78
-top30	IB2400146806#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|NEF45AM1A|||IV52TSX*|50|45|55|50|NEF45AM1A|M|4|4500|415|45|77|83|N|AUS7310|ACP7320|67|185|230|113|158|1100	20	21
-top30	IB2400146806#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|SA432G2||SA432G2394436541532403544424639543535443948ELECTRICSTAGEIICHANGEABLE$3,773	21	22
-top30	IB2400146806#0	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|4TNV98TGECS|||40Y||40|32|44|352|4TNV98TGECS|M|2|4|505/377|78|100|B50|665|1650X850X1600|C50|840|2000X885X1335|	22	23
-top30	IB2400146806#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP322EVG2S554||MERCURYMAXLP322EVG2S55440443754153204035044ECUSTAGEVCHANGEABLE$11,289	23	24
+top30	IB2400120387#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|60KVA/48KW	75	83
+top30	IB2400122312#0	đổi điểm	fg-wilson	fg-wilson|1506DE88TAG4|||MINIMUMRATING|250KVA/200KW	75	83
+top30	IB2400146806#0	đổi điểm	fg-wilson	fg-wilson|1103C33TG2/3|||MINIMUMRATING|45KVA/36KW	62	70
 top30	IB2400159665#0	rời top	kigerpower	kigerpower|KG1100F|||RATEDPOWER(KVA)|9	9	
 top30	IB2400159665#0	rời top	kigerpower	kigerpower|KG1105F|||RATEDPOWER(KVA)|10	-3	
 top30	IB2400159665#0	rời top	kigerpower	kigerpower|KG1103F|||RATEDPOWER(KVA)|10	-3	
@@ -572,58 +460,39 @@ top30	IB2400159665#0	đổi hạng (cùng điểm)	kangwo-guangdong	kangwo-guang
 top30	IB2400159665#0	đổi hạng (cùng điểm)	lees-power	lees-power|YD385DJP194|||LSY11S6|11|10|11|10|YD385DJP194|PDF	18	17
 top30	IB2400159665#0	đổi hạng (cùng điểm)	kangwo-guangdong	kangwo-guangdong|R2V840|||GKW9GF|9|1125|162|双缸|R2V840|86*70|870*630*700|195	21	18
 top30	IB2400159665#0	đổi hạng (cùng điểm)	lees-power	lees-power|YD480DJP195|||LSY12S|12|11|12|11|YD480DJP195|PDF	22	19
-top30	IB2400164837#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|24KVA/24KW	71	87
-top30	IB2400164837#0	đổi hạng (cùng điểm)	sr-genset	sr-genset|4DW1|SAL184D2||50|400|22|275|242|3025|SRGENSET|4DW1|SRGENSET|SAL184D2|PDF	29	30
+top30	IB2400164837#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|24KVA/24KW	71	79
 top30	IB2400183966#0	đổi điểm	kigerpower	kigerpower|KG192F|||RATEDPOWER(KVA)|6	-3	5
 top30	IB2400183966#0	đổi hạng (cùng điểm)	simpson-power	simpson-power|ZS190F|||SGH8500E|65/65|ZS190F|710×549×595|	29	30
-top30	IB2400186078#1	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	91
-top30	IB2400186078#1	đổi hạng (cùng điểm)	voltgent	voltgent|3M18G0/5|||VR155S5|15|12|15|12|RAYWIN|3M18G0/5|[EN][RU][ES][PT]	17	18
-top30	IB2400186078#1	đổi hạng (cùng điểm)	elitech-power	elitech-power|3M18G0/5||MODEL:EPS153VR|15KVA|3PHASE|50HZ|POWER(KVA)|15|ENGINEMODEL|3M18G0/5|PHASE|3PHASE|FREQUENCY(HZ)|5	18	19
-top30	IB2400186078#1	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP311EVG1S818||LP311EVG1S81813215122149612106132ECUSTAGEVCHANGEABLE$3,900	19	20
-top30	IB2400191578#0	vào top	fg-wilson	fg-wilson|1104C44TG2/3|||MINIMUMRATING|50KVA/40KW	75	91
+top30	IB2400186078#1	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	83
+top30	IB2400186078#1	đổi hạng (cùng điểm)	voltgent	voltgent|3M18G0/5|||VR155S5|15|12|15|12|RAYWIN|3M18G0/5|[EN][RU][ES][PT]	19	20
+top30	IB2400186078#1	đổi hạng (cùng điểm)	elitech-power	elitech-power|3M18G0/5||MODEL:EPS153VR|15KVA|3PHASE|50HZ|POWER(KVA)|15|ENGINEMODEL|3M18G0/5|PHASE|3PHASE|FREQUENCY(HZ)|5	20	21
+top30	IB2400186078#1	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP311EVG1S818||LP311EVG1S81813215122149612106132ECUSTAGEVCHANGEABLE$3,900	21	22
+top30	IB2400191578#0	vào top	fg-wilson	fg-wilson|1104C44TG2/3|||MINIMUMRATING|50KVA/40KW	75	83
 top30	IB2400191578#0	rời top	lister-petter	lister-petter|LP432EG2||LP432EG255605255754050445560665756355062555685ECUSTAGEIIICHANGEABLE$4,768	75	75
-top30	IB2400191578#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	91
-top30	IB2400191578#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|NEF45AM2|||IV61TSX|55|50|||NEF45AM2|M|4|4500|45||83||N|AUS7310|ACP7320|67|185|230|113|158|1120	23	24
-top30	IB2400191578#0	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|4BTAA33G13|||60CU||60|48|66|528|4BTAA33G13|E|0|4|71/53|11|120|B100|860|2100X1000X1800|C100|1115|2300X1085X167	24	26
-top30	IB2400191578#0	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|4M10G2D0/S|||GP66A/B|GP|66S/B	25	27
+top30	IB2400191578#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	83
 top30	IB2400191578#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|1104C44TG3|||PK72TSX*|66|60|||1104C44TG3|M|4|4410|53||9,4||T|AUS7310|ACP7320|67|185|230|113|158|1315	26	28
 top30	IB2400191578#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|SA435G1||SA435G1495446551440504455596556562550635569ELECTRICSTAGEIICHANGEABLE$4,040	27	29
 top30	IB2400191578#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP430EVG2S566||LP430EVG2S56649544655154005044055ECUSTAGEVCHANGEABLE$11,789	29	30
-top30	IB2400224420#0	đổi điểm	voltgent	voltgent|404D22G1|||P186|165|132|18|144|404D22G1|FGL10040|FG100	435	451
+top30	IB2400224420#0	đổi điểm	voltgent	voltgent|404D22G1|||P186|165|132|18|144|404D22G1|FGL10040|FG100	435	443
 top30	IB2400224420#0	đổi hạng (cùng điểm)	ettes-power	ettes-power|403A15G2★|||EP17|12|15|13|17|403A15G2★|TBA|3L|TBA|1250*500*1100|370|	20	21
 top30	IB2400224420#0	đổi hạng (cùng điểm)	elitech-power	elitech-power|4M06G15/5||MODEL:EPS15BDA3S|15KVA|1PHASE,3PHASE|50HZ,60HZ|POWER(KVA)|15|ENGINEMODEL|4M06G15/5|PHASE|1PHASE	21	22
 top30	IB2400224420#0	đổi hạng (cùng điểm)	elitech-power	elitech-power|403F15G||MODEL:EPS15PKA3S|15KVA|3PHASE|50HZ|POWER(KVA)|15|ENGINEMODEL|403F15G|PHASE|3PHASE|FREQUENCY(HZ)|5	22	23
 top30	IB2400224420#0	đổi hạng (cùng điểm)	lees-power	lees-power|403D11G|||LSP13S36|13|12|10|9|403D11G|PDF	23	24
-top30	IB2400257256#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	91
+top30	IB2400257256#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	83
 top30	IB2400257256#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP311EVG1S818||LP311EVG1S81813215122149612106132ECUSTAGEVCHANGEABLE$3,900	15	16
-top30	IB2400275648#0	vào top	hgi-generators	hgi-generators|1103D33G3|||OUTPUTPOWER|240KW(300KVA)	75	91
-top30	IB2400275648#0	rời top	cgm-italia	cgm-italia|4TNV98IGECS|||E33Y||33|264|363|29|4TNV98IGECS|M|3A|4|412/307|67|100|B50|610|1650X850X1600|C30|785|1800X885X13	65	65
-top30	IB2400275648#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|30KVA/24KW	75	91
-top30	IB2400275648#0	đổi điểm	tecnogen	tecnogen|1103D33G3|||PK37TSX**|33|30|40|36|1103D33G3/G2|M|3|3300|29|33,1|5,7|6,1|N|AUS7310|ACP7320|67|135|196|98|136|100	75	91
-top30	IB2400275648#0	đổi điểm	fg-wilson	fg-wilson|1103C33TG2/3|||MINIMUMRATING|36KVA/36KW	55	71
-top30	IB2400275648#0	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|4TNV98C|||GP33A/YSV|GP33S/YSV	18	20
-top30	IB2400275648#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|S4SZ361SD|||MI36TSX**|33|30|||S4SZ361SD|M|4|3331|276||58||N|AUS7310|ACP7320|67|135|196|98|136|960	19	21
-top30	IB2400275648#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|S4SSD|||MI35TSX*|33|30|39|36|S4SSD|M|4|3331|275|334|59|69|N|AUS7310|ACP7320|67|135|196|98|136|960	20	22
-top30	IB2400275648#0	đổi hạng (cùng điểm)	mase-generators	mase-generators|4TNV98C||POTENZAMAXTRIFASE33KVA400V	21	24
-top30	IB2400275648#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|SA432G1||STARLITESA432G130534290325253127343754235540030383341ELECTRICSTAGEIICHANGEABLE$3,079	24	25
-top30	IB2400275648#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP322EVG1S543||LP322EVG1S54332353033025312834ECUSTAGEVCHANGEABLE$10,964	25	26
-top30	IB2400275648#0	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|4TNV98CIYE|||V35Y||35|28|385|308|4TNV98CIYE|E|5|4|436/325|67|100|B50|655|1650X850X1600|C50|830|2000X885X1335|	26	28
-top30	IB2400275648#0	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|4BTAA33G16|||GP44A/CT|GP44S/CT	27	29
-top30	IB2400275648#1	rời top	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|60KVA/48KW	75	
-top30	IB2400275648#1	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|N45SM1F|||E60F||60|48|66|528|FPTN45SM1F|M|3A|4|731/545|125|120|B100|935|2100X1000X1800|C100|1190|2300X1085X16	12	11
-top30	IB2400275648#1	đổi hạng (cùng điểm)	tecnogen	tecnogen|1104D44TG3|||PK73TSX**|66|60|75|67|1104D44TG3/G2|M|4|4400|54|59,3|10,2|12,1|T|AUS7310|ACP7320|67|185|230|113|15	13	12
-top30	IB2400275648#1	đổi hạng (cùng điểm)	lister-petter	lister-petter|SA441G1||SA441G159655406094860536670776507360756683ELECTRICSTAGEIICHANGEABLE$4,568	14	13
-top30	IB2400275648#1	đổi hạng (cùng điểm)	geko-gemmingen	geko-gemmingen|N45SM1F||ELEKTRLEISTUNG3~(KVA):60	15	14
-top30	IB2400275648#1	đổi hạng (cùng điểm)	hgi-generators	hgi-generators|1104D44TG3|||OUTPUTPOWER|480KW(600KVA)	16	15
-top30	IB2400275648#1	đổi hạng (cùng điểm)	vm-motori	vm-motori|D754TPE2GEN||D754TPE2GEN30L494X107635769631158641887305STAGEII	17	16
-top30	IB2400275648#1	đổi hạng (cùng điểm)	lister-petter	lister-petter|SA441G2||SA441G2647059066453665872768371079658171589ELECTRICSTAGEIICHANGEABLE$4,988	18	17
-top30	IB2400299108#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	91
-top30	IB2400299108#1	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|60KVA/48KW	75	91
+top30	IB2400275648#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|30KVA/24KW	75	83
+top30	IB2400275648#0	đổi điểm	tecnogen	tecnogen|1103D33G3|||PK37TSX**|33|30|40|36|1103D33G3/G2|M|3|3300|29|33,1|5,7|6,1|N|AUS7310|ACP7320|67|135|196|98|136|100	75	83
+top30	IB2400275648#0	đổi điểm	fg-wilson	fg-wilson|1103C33TG2/3|||MINIMUMRATING|36KVA/36KW	55	63
+top30	IB2400275648#0	đổi hạng (cùng điểm)	mase-generators	mase-generators|4TNV98C||POTENZAMAXTRIFASE33KVA400V	21	23
+top30	IB2400275648#1	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|60KVA/48KW	75	83
+top30	IB2400275648#1	đổi hạng (cùng điểm)	tecnogen	tecnogen|4045TF158|||JD72TSX|75|68|84|75|4045TF158|M|4|4500|605|71|106|12|T|AUS7310|ACP7320|67|185|230|113|158|1500	10	11
+top30	IB2400299108#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	83
+top30	IB2400299108#1	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|60KVA/48KW	75	83
 top30	IB2400339967#0	vào top	lees-power	lees-power|YD380DJP192|||LSY13S36|13|12|11|10|YD380DJP192|PDF	-5	-5
 top30	IB2400339967#0	vào top	cgm-italia	cgm-italia|F2L2011|||12,5DZA||125|10|137|11|F2L2011|M|0|2|161/12|27|55|B20|460|1400X700X1400|C20|545|1580X735X1105|75|QM	-10	-10
 top30	IB2400339967#0	rời top	kigerpower	kigerpower|KG1105F|||RATEDPOWER(KVA)|10	15	
 top30	IB2400339967#0	rời top	kigerpower	kigerpower|KG1103F|||RATEDPOWER(KVA)|10	15	
-top30	IB2400339967#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	53	69
+top30	IB2400339967#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	53	61
 top30	IB2400339967#0	đổi hạng (cùng điểm)	long-gen	long-gen|385D|WHI164B||LGXL11|8|10|9|11|385D|WHI164B|1450*650*1100|400|1600*800*1100|600|DOWNLOAD	15	16
 top30	IB2400339967#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP311EVG1S818||LP311EVG1S81813215122149612106132ECUSTAGEVCHANGEABLE$3,900	16	17
 top30	IB2400339967#0	đổi hạng (cùng điểm)	zhengdian-zhengzhou	zhengdian-zhengzhou|1100|STC84||CCFJ8XX|8/10|144|1100|STC84|1100×480×1000|325	17	18
@@ -640,7 +509,7 @@ top30	IB2400349459#1	rời top	cameo-power	cameo-power|CP188FE|||VOLTAGE(V)|230/
 top30	IB2400349459#1	rời top	cameo-power	cameo-power|CP188F|||VOLTAGE(V)|230/400|230|230|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|5|12|5|MAXIMUMPOWER(KVA)|55|	15	15
 top30	IB2400349459#1	đổi hạng (cùng điểm)	kangwo-guangdong	kangwo-guangdong|186FA|||GKW5GF静|42|525|183|单缸|186FA|86*72|960*555*780|175	28	30
 top30	IB2400355977#0	đổi điểm	kigerpower	kigerpower|KG1100F|||RATEDPOWER(KVA)|8	1	9
-top30	IB2400365165#1	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	95
+top30	IB2400365165#1	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	87
 top30	IB2400367398#0	vào top	traknus	traknus|1206AE70TTAG3|HCI434C||PL250PPL250S/B|1206AE70TTAG3|DSE7320|HCI434C|*|*|250|200|275|220		469
 top30	IB2400367398#0	vào top	ade-power	ade-power|P126TIII|||STANDBYPOWER(ESP)RATING|275KVA/220KW|PRIMEPOWER(PRP)RATING|250KVA/200KW|ENGINE|DOOSANP126TIII|ENGIN	414	414
 top30	IB2400367398#0	vào top	cgm-italia	cgm-italia|1706JE93TAG1|||V250P||250|200|275|220|1706JE93TAG1|E|5|6|2962/221|40|250|B300|2448|2800X1310X1800|C300|3113|3	139	139
@@ -674,8 +543,7 @@ top30	IB2400367398#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|L
 top30	IB2400367398#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP689G3||LP689G3230253224247200250220275255282249276220275242303ELECTRICSTAGEIISWITCHABLE$11,753	28	29
 top30	IB2400384429#0	đổi điểm	kigerpower	kigerpower|KG192F|||RATEDPOWER(KVA)|6	6	14
 top30	IB2400426562#0	đổi điểm	kigerpower	kigerpower|KG1100F|||RATEDPOWER(KVA)|8	-8	0
-top30	IB2400440257#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|24KVA/24KW	71	87
-top30	IB2400440257#0	đổi hạng (cùng điểm)	sr-genset	sr-genset|4DW1|SAL184D2||50|400|22|275|242|3025|SRGENSET|4DW1|SRGENSET|SAL184D2|PDF	29	30
+top30	IB2400440257#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|24KVA/24KW	71	79
 top30	IB2400440704#0	vào top	kigerpower	kigerpower|KG186F|||RATEDPOWER(KVA)|5	15	23
 top30	IB2400440704#0	vào top	kigerpower	kigerpower|KG186FA|||RATEDPOWER(KVA)|5	15	23
 top30	IB2400440704#0	rời top	cameo-power	cameo-power|CP188FE|||VOLTAGE(V)|230/400|230|230|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|5|12|5|MAXIMUMPOWER(KVA)|55	15	15
@@ -708,11 +576,7 @@ top30	IB2400446772#0	đổi hạng (cùng điểm)	green-power-generators	green-
 top30	IB2400446772#0	đổi hạng (cùng điểm)	conductorjasa	conductorjasa|S12HPTA|||MJPS1000S12HPTA1000KVAPRIME|S12HPTA|1000|1100|165L/JAM|	20	22
 top30	IB2400446772#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|QST30G4|||CU1100TV|1100|1000|1260|1145|QST30G4|E|12|30500|853|965|136,5|160,5|T|AUS7310|ACP7320|1100|460|201|24	22	23
 top30	IB2400446772#0	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|400830TAG3|||GP1260|A/P|GP1260SM/P	23	24
-top30	IB2400448320#1	đổi điểm	fg-wilson	fg-wilson|1506DE88TAG4|||MINIMUMRATING|338KVA/270KW	62	78
-top30	IB2400448320#1	đổi hạng (cùng điểm)	scania-engines	scania-engines|DC13507A||GROSSPOWER300330300330KVA	21	22
-top30	IB2400448320#1	đổi hạng (cùng điểm)	scania-engines	scania-engines|DC13505A||GROSSPOWER350350KVA	22	23
-top30	IB2400448320#1	đổi hạng (cùng điểm)	john-deere-power	john-deere-power|6090HFG84||50(1500)23027730837125330433940890941702308192244240305213270266337	23	24
-top30	IB2400448320#1	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP612EG1||LP612EG1280308270298250313272340307338297328280350308385ECUSTAGEIIISWITCHABLE$17,758	24	25
+top30	IB2400448320#1	đổi điểm	fg-wilson	fg-wilson|1506DE88TAG4|||MINIMUMRATING|338KVA/270KW	62	70
 top30	IB2400448320#1	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP612G2||LP612G2280308270298260325286358307338297328280350308385ELECTRICSTAGEIISWITCHABLE$15,715	25	26
 top30	IB2400448320#1	đổi hạng (cùng điểm)	cat-tianjin	cat-tianjin|C9ATAAC|||备用额定功率|330KVA330KVA	26	27
 top30	IB2400448320#1	đổi hạng (cùng điểm)	scania-engines	scania-engines|DC09072A||GROSSPOWER(KVA)329361366405	27	28
@@ -729,18 +593,14 @@ top30	IB2400453053#0	đổi hạng (cùng điểm)	genmac	genmac|2506AE15TAG2||E
 top30	IB2400453053#0	đổi hạng (cùng điểm)	welland-power	welland-power|6M21G8D0/S|HCI544D1||53WB0550B01|559|3|50|BAUDOUIN|6M21G8D0/S|NONE|TROP|STAMFORD|HCI544D1|VIEW	18	19
 top30	IB2400453053#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|2506CE15TAG2|||PK552TSX*|550|500|560|510|2506CE15TAG2|E|6|15000|435|435|76,1|74,1|T|AUS7310|ACP7320|69|1000|485	19	20
 top30	IB2400453053#0	đổi hạng (cùng điểm)	fg-wilson	fg-wilson|2506DE15TAG2|||MINIMUMRATING|500KVA/400KW	20	21
-top30	IB2400473260#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	91
+top30	IB2400473260#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	83
 top30	IB2400473260#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP311EVG1S818||LP311EVG1S81813215122149612106132ECUSTAGEVCHANGEABLE$3,900	25	26
-top30	IB2400482562#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|24KVA/24KW	71	87
-top30	IB2400482562#0	đổi điểm	hgi-generators	hgi-generators|1103D33G3|||OUTPUTPOWER|240KW(300KVA)	45	61
-top30	IB2400482562#0	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|R24MSFS0131A01|||30F||30|24|33|264|R24MSFS0131A01|E|0|4|361/269|59|100|B50|590|1650X850X1600|C30|765|1800X885	14	15
-top30	IB2400482562#0	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|4TNV98T|||GP33A/YT|GP33S/YT	15	16
-top30	IB2400482562#0	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|KDI2504M|||E25KH||25|20|275|22|KOHLERKDI2504M|M|3A|4|302/225|44|55|B20|530|1400X700X1400|C20|620|1580X735X110	16	17
+top30	IB2400482562#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|24KVA/24KW	71	79
+top30	IB2400482562#0	đổi điểm	hgi-generators	hgi-generators|1103D33G3|||OUTPUTPOWER|240KW(300KVA)	45	53
 top30	IB2400482562#0	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|4M06G6D0/S|||GP33A/B|GP33S/B	17	18
 top30	IB2400482562#0	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|4M06G6D0/S|||30B||30|24|33|264|4M06G6D0/S|E|0|4|389/29|100|B50|610|1650X850X1600|C30|785|1800X885X1335|69|QM4	18	19
-top30	IB2400482562#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP429EG1||LP429EG1273025280222824303033283124302632ECUSTAGEIIICHANGEABLE$3,743	26	27
 top30	IB2400482562#0	đổi hạng (cùng điểm)	vm-motori	vm-motori|D703E0GEN||D703E0GEN21L394X10025233129862586796250FUELOPTIMISED	27	28
-top30	IB2400489270#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|24KVA/24KW	71	87
+top30	IB2400489270#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|24KVA/24KW	71	79
 top30	IB2400494037#0	vào top	traknus	traknus|404A22G|PI144D||PL20P|404A22G|DSE4520|PI144D|*|*|20,3|16,2|22,1|17,7		267
 top30	IB2400494037#0	vào top	traknus	traknus|404A22G|TALA40F||SMALL|PL20PSS|404A22G|TALA40F|*|*|203|162|221|177		192
 top30	IB2400494037#0	rời top	powerpack	powerpack|R24MAFS0123A01|||400V,50HZ|20KVA/16KW|22KVA/17,6KW|ENGINETECHNICALDATA|MAKE||FPTIVECO|MODEL||R24MAFS0123A01|NO	115	115
@@ -771,12 +631,9 @@ top30	IB2400494037#0	đổi hạng (cùng điểm)	kubota-japan	kubota-japan|V22
 top30	IB2400494037#0	đổi hạng (cùng điểm)	sanyu-kogyo	sanyu-kogyo|D1105||出KVA20/2224/3033/3853/53580/82	26	28
 top30	IB2400494037#0	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|404J22G|||GP22A/PSV|GP22S/PSV	27	29
 top30	IB2400494037#0	đổi hạng (cùng điểm)	powerpack	powerpack|4TNV84TGGEA|||400V,50HZ|21KVA/16,8KW|23KVA/18,4KW|ENGINETECHNICALDATA|MAKE||YANMAR|MODEL||4TNV84TGGEA|NOOFCYLI	28	30
-top30	IB2400494037#1	vào top	fg-wilson	fg-wilson|1104C44TG2/3|||MINIMUMRATING|50KVA/40KW	75	91
+top30	IB2400494037#1	vào top	fg-wilson	fg-wilson|1104C44TG2/3|||MINIMUMRATING|50KVA/40KW	75	83
 top30	IB2400494037#1	rời top	lister-petter	lister-petter|LP432EG2||LP432EG255605255754050445560665756355062555685ECUSTAGEIIICHANGEABLE$4,768	75	75
-top30	IB2400494037#1	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	91
-top30	IB2400494037#1	đổi hạng (cùng điểm)	tecnogen	tecnogen|NEF45AM2|||IV61TSX|55|50|||NEF45AM2|M|4|4500|45||83||N|AUS7310|ACP7320|67|185|230|113|158|1120	23	24
-top30	IB2400494037#1	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|4BTAA33G13|||60CU||60|48|66|528|4BTAA33G13|E|0|4|71/53|11|120|B100|860|2100X1000X1800|C100|1115|2300X1085X167	24	26
-top30	IB2400494037#1	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|4M10G2D0/S|||GP66A/B|GP|66S/B	25	27
+top30	IB2400494037#1	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	83
 top30	IB2400494037#1	đổi hạng (cùng điểm)	tecnogen	tecnogen|1104C44TG3|||PK72TSX*|66|60|||1104C44TG3|M|4|4410|53||9,4||T|AUS7310|ACP7320|67|185|230|113|158|1315	26	28
 top30	IB2400494037#1	đổi hạng (cùng điểm)	lister-petter	lister-petter|SA435G1||SA435G1495446551440504455596556562550635569ELECTRICSTAGEIICHANGEABLE$4,040	27	29
 top30	IB2400494037#1	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP430EVG2S566||LP430EVG2S56649544655154005044055ECUSTAGEVCHANGEABLE$11,789	29	30
@@ -786,7 +643,7 @@ top30	IB2400496799#1	vào top	traknus	traknus|1206AE70TTAG3|HCI434C||PL250PPL250
 top30	IB2400496799#1	vào top	ade-power	ade-power|6M16G6D0/S|||STANDBYPOWER(ESP)RATING|275KVA/220KW|PRIMEPOWER(PRP)RATING|250KVA/200KW|ENGINE|BAUDOUIN6M16G6D0/S	214	214
 top30	IB2400496799#1	rời top	ade-power	ade-power|1206AE70TTAG3|||STANDBYPOWER(ESP)RATING|275KVA/220KW|PRIMEPOWER(PRP)RATING|250KVA/200KW|ENGINE|PERKINS1206AE70	214	214
 top30	IB2400496799#1	rời top	welland-power	welland-power|6M16G6D0/S|TAL046D||53WB0275A02|275|3|50|BAUDOUIN|6M16G6D0/S|NONE|TROP|LEROYSOMER|TAL046D|VIEW	194	194
-top30	IB2400496799#1	đổi điểm	fg-wilson	fg-wilson|1506DE88TAG4|||MINIMUMRATING|250KVA/200KW	75	91
+top30	IB2400496799#1	đổi điểm	fg-wilson	fg-wilson|1506DE88TAG4|||MINIMUMRATING|250KVA/200KW	75	83
 top30	IB2400496799#1	đổi hạng (cùng điểm)	john-deere-power	john-deere-power|6090HFG06||50(1500)**2502563353432732803663759116416822022508212215265269234237292296	7	8
 top30	IB2400496799#1	đổi hạng (cùng điểm)	allam-power	allam-power|1506AE88TAG3|||RATEDOUTPUT||KVA|250|RATINGCLASSIFICATION|PRP	13	14
 top30	IB2400496799#1	đổi hạng (cùng điểm)	genmac	genmac|1206AE70TTAG3||GAMMAG250PO2752501206AE70TTAG31500DIESEL670102707QT2AG45002480112020001950	14	15
@@ -797,10 +654,7 @@ top30	IB2400496799#1	đổi hạng (cùng điểm)	ade-power	ade-power|6LTAA95G3
 top30	IB2400496799#1	đổi hạng (cùng điểm)	genmac	genmac|1506AE88TAG5||EXPERTG300PO3303001506AE88TAG51500DIESEL6880090019QTVA73203000126019402810	20	21
 top30	IB2400496799#1	đổi hạng (cùng điểm)	rehlko	rehlko|P126TIII||400/23050264330476240300	21	22
 top30	IB2400496799#1	đổi hạng (cùng điểm)	cps-generators	cps-generators|1506AE88TAG4||AP275S275KVA3PHCANOPIEDDIESELGENERATORPOWEREDBYPERKINS1506AE88TAG4	22	23
-top30	IB2400513782#0	đổi điểm	voltgent	voltgent|404D22G1|||P186|165|132|18|144|404D22G1|FGL10040|FG100	141	157
-top30	IB2400513782#0	đổi hạng (cùng điểm)	comappower	comappower|D1703E2BG|||COM17K|17KVA|13KW|15KVA|12KW|D1703E2BG|3|COM17K	16	17
-top30	IB2400513782#0	đổi hạng (cùng điểm)	superwatt-power	superwatt-power|D1703BG|||SK17|12/15|132/165|D1703BG|1560X730X1170|1915X900X1235	17	18
-top30	IB2400513782#0	đổi hạng (cùng điểm)	powerzoo	powerzoo|D1703E2BG|||K15P6|12/15|132/165|D1703E2BG|VIEWDETAIL»	18	19
+top30	IB2400513782#0	đổi điểm	voltgent	voltgent|404D22G1|||P186|165|132|18|144|404D22G1|FGL10040|FG100	141	149
 top30	IB2400513782#0	đổi hạng (cùng điểm)	ettes-power	ettes-power|403A15G2★|||EP17|12|15|13|17|403A15G2★|TBA|3L|TBA|1250*500*1100|370|	19	20
 top30	IB2400513782#0	đổi hạng (cùng điểm)	powerzoo	powerzoo|D1803E2BG|||K15P5|12/15|144/18|D1803E2BG|VIEWDETAIL»	20	21
 top30	IB2400513782#0	đổi hạng (cùng điểm)	longkai-power	longkai-power|4JA1D1|||LG12I|17|13|15|12|4JA1D1|OP1500*750*1050|AT2008*900*1130|	21	22
@@ -808,24 +662,21 @@ top30	IB2400513782#0	đổi hạng (cùng điểm)	powerzoo	powerzoo|3TNV88FUGGE
 top30	IB2400513782#0	đổi hạng (cùng điểm)	powerzoo	powerzoo|3TNV88BGGE|||Y15P6|120/15|132/165|3TNV88BGGE|VIEWDETAIL»	23	24
 top30	IB2400513782#0	đổi hạng (cùng điểm)	elitech-power	elitech-power|4M06G15/5||MODEL:EPS15BDA3S|15KVA|1PHASE,3PHASE|50HZ,60HZ|POWER(KVA)|15|ENGINEMODEL|4M06G15/5|PHASE|1PHASE	24	25
 top30	IB2400514548#0	đổi điểm	kigerpower	kigerpower|KG192F|||RATEDPOWER(KVA)|6	15	23
-top30	IB2400514819#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	91
+top30	IB2400514819#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	83
 top30	IB2400514819#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP311EVG1S818||LP311EVG1S81813215122149612106132ECUSTAGEVCHANGEABLE$3,900	6	7
-top30	IB2400529458#0	rời top	fg-wilson	fg-wilson|1103C33TG2/3|||MINIMUMRATING|45KVA/36KW	62	
-top30	IB2400529458#0	đổi hạng (cùng điểm)	john-deere-power	john-deere-power|3029HFG89||60(1800)425646628892263083436434538404850	11	10
+top30	IB2400529458#0	đổi điểm	fg-wilson	fg-wilson|1103C33TG2/3|||MINIMUMRATING|45KVA/36KW	62	70
 top30	IB2400531851#0	rời top	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	
 top30	IB2400531851#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|SA423G1||SA423G1161815316913161418202219321316201822ELECTRICSTAGEIICHANGEABLE$2,420	7	6
 top30	IB2400531851#0	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|3TNV88FUGB|||V13Y||13|104|143|114|3TNV88FUGB|M|5|3|168/125|3|100|B20|435|1650X700X1400|C30|610|1800X885X1335|	8	7
-top30	IB2400542354#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	95
-top30	IB2400606080#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	91
-top30	IB2500001551#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|24KVA/24KW	55	71
-top30	IB2500001551#0	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|R24MSNS0131A01|||GP33A/I|GP33S/I	14	15
-top30	IB2500001551#0	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|4TNV98C|||GP33A/YSV|GP33S/YSV	15	16
+top30	IB2400542354#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	87
+top30	IB2400606080#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	83
+top30	IB2500001551#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|24KVA/24KW	55	63
 top30	IB2500067556#0	đổi điểm	kigerpower	kigerpower|KG192F|||RATEDPOWER(KVA)|6	15	23
-top30	IB2500118275#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	91
+top30	IB2500118275#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	83
 top30	IB2500118275#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP311EVG1S818||LP311EVG1S81813215122149612106132ECUSTAGEVCHANGEABLE$3,900	28	29
-top30	IB2500118283#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	91
+top30	IB2500118283#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	83
 top30	IB2500118283#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP311EVG1S818||LP311EVG1S81813215122149612106132ECUSTAGEVCHANGEABLE$3,900	28	29
-top30	IB2500118294#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	91
+top30	IB2500118294#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	83
 top30	IB2500118294#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP311EVG1S818||LP311EVG1S81813215122149612106132ECUSTAGEVCHANGEABLE$3,900	28	29
 top30	IB2500140108#0	đổi điểm	kigerpower	kigerpower|KG178F|||RATEDPOWER|38KW	6	14
 top30	IB2500140108#0	đổi hạng (cùng điểm)	bison-zhejiang	bison-zhejiang|BS186FA|||MODEL|BS6500DSE|RATEDFREQUENCY(HZ)|50/60|RATEDOUTPUT(KW)|45|RATEDROTATIONSPEED(R/MIN)|3000/3600	6	7
@@ -836,21 +687,19 @@ top30	IB2500140108#1	vào top	kigerpower	kigerpower|KG186FA|||RATEDPOWER(KVA)|5	
 top30	IB2500140108#1	rời top	cameo-power	cameo-power|CP188FE|||VOLTAGE(V)|230/400|230|230|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|5|12|5|MAXIMUMPOWER(KVA)|55	15	15
 top30	IB2500140108#1	rời top	cameo-power	cameo-power|CP188F|||VOLTAGE(V)|230/400|230|230|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|5|12|5|MAXIMUMPOWER(KVA)|55|	15	15
 top30	IB2500140108#1	đổi hạng (cùng điểm)	kangwo-guangdong	kangwo-guangdong|186FA|||GKW5GF静|42|525|183|单缸|186FA|86*72|960*555*780|175	28	30
-top30	IB2500140418#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	95
+top30	IB2500140418#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	87
 top30	IB2500144659#0	đổi điểm	kigerpower	kigerpower|KG1100F|||RATEDPOWER(KVA)|8	-8	0
 top30	IB2500189560#0	rời top	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	
 top30	IB2500189560#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|SA423G1||SA423G1161815316913161418202219321316201822ELECTRICSTAGEIICHANGEABLE$2,420	7	6
 top30	IB2500189560#0	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|3TNV88FUGB|||V13Y||13|104|143|114|3TNV88FUGB|M|5|3|168/125|3|100|B20|435|1650X700X1400|C30|610|1800X885X1335|	8	7
-top30	IB2500189675#0	đổi điểm	kaihua-genset	kaihua-genset|5016AE61TRG3|||KH1800GF|2475|1980|2250|1800|5016AE61TRG3|5770X2800X3520|13450	165	181
-top30	IB2500189675#0	đổi điểm	mecca-power	mecca-power|5016ACE61TRG3|||MC2500P|1800|2250|2000|2500|5016ACE61TRG3|	125	141
-top30	IB2500189675#0	đổi hạng (cùng điểm)	rise-power	rise-power|3516CHD|||3516C|2500|2000|2750|2200|3516CHD|N/A|16|7808|<5723|401|475|6994*2569*3174|22250	26	27
+top30	IB2500189675#0	đổi điểm	kaihua-genset	kaihua-genset|5016AE61TRG3|||KH1800GF|2475|1980|2250|1800|5016AE61TRG3|5770X2800X3520|13450	165	173
+top30	IB2500189675#0	đổi điểm	mecca-power	mecca-power|5016ACE61TRG3|||MC2500P|1800|2250|2000|2500|5016ACE61TRG3|	125	133
 top30	IB2500189675#0	đổi hạng (cùng điểm)	yanan-power	yanan-power|16M55G0D3/5|||YNS3080B|3080KVA|2464KW|2464KVA|2240KW|16M55G0D3/5|16|YNS3080B	29	30
-top30	IB2500198459#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	91
+top30	IB2500198459#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	83
 top30	IB2500198459#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP311EVG1S818||LP311EVG1S81813215122149612106132ECUSTAGEVCHANGEABLE$3,900	7	8
-top30	IB2500198948#0	đổi điểm	fg-wilson	fg-wilson|1506DE88TAG4|||MINIMUMRATING|250KVA/200KW	75	91
-top30	IB2500249901#1	đổi điểm	fg-wilson	fg-wilson|5016AE61TRG3|||MINIMUMRATING|2250KVA/1800KW	62	78
-top30	IB2500249901#1	đổi điểm	fg-wilson	fg-wilson|5016ACE61TRG3|||50HZPRIME|2250KVA/1800KW	62	78
-top30	IB2500249901#1	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP1258EG5||LP1258EG518502035TBDTBD1600200017602200////////ECUSTAGEIII/$236,830	28	30
+top30	IB2500198948#0	đổi điểm	fg-wilson	fg-wilson|1506DE88TAG4|||MINIMUMRATING|250KVA/200KW	75	83
+top30	IB2500249901#1	đổi điểm	fg-wilson	fg-wilson|5016AE61TRG3|||MINIMUMRATING|2250KVA/1800KW	62	70
+top30	IB2500249901#1	đổi điểm	fg-wilson	fg-wilson|5016ACE61TRG3|||50HZPRIME|2250KVA/1800KW	62	70
 top30	IB2500280002#0	vào top	traknus	traknus|403D15G|PI044G||PL15PPL15S/B|403D15G|DSE4520|PI044G|*|*|13,1|10,4|14,5|11,6		265
 top30	IB2500280002#0	vào top	genmac	genmac|3TNV88BGMF||DUPLEXG15YO15133TNV88BGMF1500DIESEL3164010037QFIAG450014006601360430	147	147
 top30	IB2500280002#0	rời top	genmac	genmac|403D15G||DUPLEXG13POE31413403D15G1500DIESEL3149610036QFIAG450014006601360424	211	211
@@ -858,26 +707,21 @@ top30	IB2500280002#0	rời top	hgi-generators	hgi-generators|V1505|||OUTPUTPOWER
 top30	IB2500280002#0	đổi hạng (cùng điểm)	aj-power	aj-power|403A15G2|MA1114C2||AJ17|50HZ|THREEPHASE|1500|150|165||403A15G2DERATE|MA1114C2|AJ17THREEPHASE50HZ	27	28
 top30	IB2500280002#0	đổi hạng (cùng điểm)	teksan	teksan|403D11G|||OUTPUTPOWER|480VAC|440VAC|416VAC|380VAC|220VAC|208VAC|STANDBY(ESP)|KVA|12|PRIME(PRP)|KVA|11|MODEL|403D1	28	29
 top30	IB2500280002#0	đổi hạng (cùng điểm)	wacker-neuson	wacker-neuson|KSD1403NA||PRIMEOUTPUTKW/KVA135/13520/2528/35IECIENCY	29	30
-top30	IB2500280002#1	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|165KVA/132KW	73	89
-top30	IB2500280002#1	đổi hạng (cùng điểm)	kubota-japan	kubota-japan|V1305|||MODEL|UNIT|J116|FREQUENCY|HZ|50|STANDBYOUTPUT|KVA(KW)|176(176)|PRIMEOUTPUT|KVA(KW)|160(160)|VOLTAGE	5	6
+top30	IB2500280002#1	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|165KVA/132KW	73	81
 top30	IB2500315839#1	đổi điểm	kigerpower	kigerpower|KG178F|||RATEDPOWER|30KW	15	23
 top30	IB2500315839#1	đổi hạng (cùng điểm)	kangwo-guangdong	kangwo-guangdong|178FA|||GKW3GF|3|375|54|单缸|178FA|78*64|700*480*510|150	5	6
 top30	IB2500315839#2	đổi điểm	kigerpower	kigerpower|KG192F|||RATEDPOWER(KVA)|6	15	23
-top30	IB2500323621#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	91
+top30	IB2500323621#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	83
 top30	IB2500323621#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|S4L2SD|||MI17MSX*|148|135|188|17|S4L2SD|M|4|1758|137|162|28|34|N|AUS731017|ACP7320|65|75|150|80|125|560	23	24
 top30	IB2500323621#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP311EVG1S818||LP311EVG1S81813215122149612106132ECUSTAGEVCHANGEABLE$3,900	24	25
-top30	IB2500386455#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	91
-top30	IB2500386455#0	đổi điểm	fg-wilson	fg-wilson|1104C44TG2/3|||MINIMUMRATING|50KVA/40KW	75	91
-top30	IB2500386455#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|NEF45AM2|||IV61TSX|55|50|||NEF45AM2|M|4|4500|45||83||N|AUS7310|ACP7320|67|185|230|113|158|1120	16	17
-top30	IB2500386455#0	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|4BTAA33G13|||60CU||60|48|66|528|4BTAA33G13|E|0|4|71/53|11|120|B100|860|2100X1000X1800|C100|1115|2300X1085X167	17	19
-top30	IB2500386455#0	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|4M10G2D0/S|||GP66A/B|GP|66S/B	18	20
+top30	IB2500386455#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	83
+top30	IB2500386455#0	đổi điểm	fg-wilson	fg-wilson|1104C44TG2/3|||MINIMUMRATING|50KVA/40KW	75	83
 top30	IB2500386455#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|1104C44TG3|||PK72TSX*|66|60|||1104C44TG3|M|4|4410|53||9,4||T|AUS7310|ACP7320|67|185|230|113|158|1315	19	21
 top30	IB2500386455#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|SA435G1||SA435G1495446551440504455596556562550635569ELECTRICSTAGEIICHANGEABLE$4,040	20	22
 top30	IB2500386455#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP430EVG2S566||LP430EVG2S56649544655154005044055ECUSTAGEVCHANGEABLE$11,789	22	23
 top30	IB2500386455#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP432EG2||LP432EG255605255754050445560665756355062555685ECUSTAGEIIICHANGEABLE$4,768	23	24
 top30	IB2500386455#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP322EVG2S866||LP322EVG2S866495446551540504455ECUSTAGEVCHANGEABLE$11,289	24	25
-top30	IB2500390999#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	95
-top30	IB2500390999#0	đổi hạng (cùng điểm)	kubota-japan	kubota-japan|D722|||MODEL|UNIT|J313|FREQUENCY|HZ|60|STANDBYOUTPUT|KVA(KW)|137(110)|PRIMEOUTPUT|KVA(KW)|125(100)|VOLTAGES	6	7
+top30	IB2500390999#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	87
 top30	IB2500400828#0	vào top	traknus	traknus|4008TAG2|HCI634J||PL1000PPL1000S/B|4008TAG2|DSE7320|HCI634J|800|640|1010|808|1125|900		268
 top30	IB2500400828#0	vào top	traknus	traknus|400830TAG3|PI734A||PL1125PPL1125S/B|400830TAG3|DSE7320|PI734A|950|760|1125|900|1250|1000		256
 top30	IB2500400828#0	vào top	ade-power	ade-power|4008TAG2|||STANDBYPOWER(ESP)RATING|1110KVA/888KW|PRIMEPOWER(PRP)RATING|1010KVA/808KW|ENGINE|PERKINS4008TAG2|EN	213	213
@@ -906,11 +750,10 @@ top30	IB2500400828#0	đổi hạng (cùng điểm)	conductorjasa	conductorjasa|S
 top30	IB2500400828#0	đổi hạng (cùng điểm)	powerpack	powerpack|12M26G1100/5|||400V,50HZ|1000KVA/800KW|1100KVA/880KW|ENGINETECHNICALDATA|MAKE||BAUDOUIN|MODEL||12M26G1100/5|NO	22	23
 top30	IB2500400828#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|QST30G4|||CU1100TV|1100|1000|1260|1145|QST30G4|E|12|30500|853|965|136,5|160,5|T|AUS7310|ACP7320|1100|460|201|24	23	24
 top30	IB2500400828#0	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|400830TAG3|||GP1260|A/P|GP1260SM/P	24	25
-top30	IB2500415487#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	95
+top30	IB2500415487#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	87
 top30	IB2500415487#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|S4L2SD|||MI17MSX*|148|135|188|17|S4L2SD|M|4|1758|137|162|28|34|N|AUS731017|ACP7320|65|75|150|80|125|560	23	24
-top30	IB2500419471#0	vào top	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	91
+top30	IB2500419471#0	vào top	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	83
 top30	IB2500419471#0	rời top	lister-petter	lister-petter|LP311EVG1S818||LP311EVG1S81813215122149612106132ECUSTAGEVCHANGEABLE$3,900	75	75
-top30	IB2500419471#0	đổi hạng (cùng điểm)	kubota-japan	kubota-japan|D722|||MODEL|UNIT|J313|FREQUENCY|HZ|60|STANDBYOUTPUT|KVA(KW)|137(110)|PRIMEOUTPUT|KVA(KW)|125(100)|VOLTAGES	29	30
 top30	IB2500422009#0	vào top	traknus	traknus|1103A33TG2|UCI224E||PL60PPL60S/B|1103A33TG2|DSE6020|UCI224E|*|*|60|48|66|52,8		261
 top30	IB2500422009#0	vào top	ade-power	ade-power|4BTAA33G15|||STANDBYPOWER(ESP)RATING|61KVA/488KW|PRIMEPOWER(PRP)RATING|54KVA/432KW|ENGINE|CUMMINS4BTAA33G15|EN	150	150
 top30	IB2500422009#0	rời top	ade-power	ade-power|1103A33TG2|||STANDBYPOWER(ESP)RATING|66KVA/528KW|PRIMEPOWER(PRP)RATING|60KVA/48KW|ENGINE|PERKINS1103A33TG2|ENG	194	194
@@ -935,18 +778,15 @@ top30	IB2500422009#0	đổi hạng (cùng điểm)	agg-power	agg-power|4BTA39G2|
 top30	IB2500422009#0	đổi hạng (cùng điểm)	powerpack	powerpack|4TNV106TGGEA|||400V,50HZ|57KVA/45,6KW|63KVA/50,4KW|ENGINETECHNICALDATA|MAKE||YANMAR|MODEL||4TNV106TGGEA|NOOFCY	27	28
 top30	IB2500422009#0	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|4BTAA33G13|||GP55A/C|GP55S/C	28	29
 top30	IB2500422009#0	đổi hạng (cùng điểm)	powerpack	powerpack|R38MSNS0166A02|||400V,50HZ|60KVA/48KW|66KVA/53KW|ENGINETECHNICALDATA|MAKE||FPTIVECO|MODEL||R38MSNS0166A02|NOOF	29	30
-top30	IB2500460613#1	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	53	69
+top30	IB2500460613#1	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	53	61
 top30	IB2500460613#1	đổi hạng (cùng điểm)	tecnogen	tecnogen|S4L2SD|||MI17MSX*|148|135|188|17|S4L2SD|M|4|1758|137|162|28|34|N|AUS731017|ACP7320|65|75|150|80|125|560	29	30
 top30	IB2500460613#2	rời top	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	
 top30	IB2500460613#2	đổi hạng (cùng điểm)	lister-petter	lister-petter|SA423G1||SA423G1161815316913161418202219321316201822ELECTRICSTAGEIICHANGEABLE$2,420	7	6
 top30	IB2500460613#2	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|3TNV88FUGB|||V13Y||13|104|143|114|3TNV88FUGB|M|5|3|168/125|3|100|B20|435|1650X700X1400|C30|610|1800X885X1335|	8	7
 top30	IB2500471911#0	rời top	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	
 top30	IB2500471911#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|SA423G1||SA423G1161815316913161418202219321316201822ELECTRICSTAGEIICHANGEABLE$2,420	8	7
-top30	IB2500472655#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	91
-top30	IB2500472655#0	đổi điểm	fg-wilson	fg-wilson|1104C44TG2/3|||MINIMUMRATING|50KVA/40KW	75	91
-top30	IB2500472655#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|NEF45AM2|||IV61TSX|55|50|||NEF45AM2|M|4|4500|45||83||N|AUS7310|ACP7320|67|185|230|113|158|1120	22	23
-top30	IB2500472655#0	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|4BTAA33G13|||60CU||60|48|66|528|4BTAA33G13|E|0|4|71/53|11|120|B100|860|2100X1000X1800|C100|1115|2300X1085X167	23	25
-top30	IB2500472655#0	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|4M10G2D0/S|||GP66A/B|GP|66S/B	24	26
+top30	IB2500472655#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	83
+top30	IB2500472655#0	đổi điểm	fg-wilson	fg-wilson|1104C44TG2/3|||MINIMUMRATING|50KVA/40KW	75	83
 top30	IB2500472655#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|SA435G1||SA435G1495446551440504455596556562550635569ELECTRICSTAGEIICHANGEABLE$4,040	25	27
 top30	IB2500472655#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP430EVG2S566||LP430EVG2S56649544655154005044055ECUSTAGEVCHANGEABLE$11,789	27	28
 top30	IB2500472655#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP432EG2||LP432EG255605255754050445560665756355062555685ECUSTAGEIIICHANGEABLE$4,768	28	29
@@ -961,37 +801,26 @@ top30	IB2500476713#0	đổi hạng (cùng điểm)	genmac	genmac|3TNV88BGMF||DUP
 top30	IB2500476713#0	đổi hạng (cùng điểm)	genmac	genmac|4TNV88BIECS||DUPLEXG20YOE320184TNV88BIECS1500DIESEL4219010026QFIAG450014006601360459	9	8
 top30	IB2500476713#0	đổi hạng (cùng điểm)	genmac	genmac|4TNV88BGMF||DUPLEXG20YOE320184TNV88BGMF1500DIESEL4219010028QFIAG450014006601360459	10	9
 top30	IB2500476713#0	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|4M06G2D0/S|||18B||18|144|198|158|4M06G2D0/S|E|0|4|228/17|100|B50|570|1650X850X1600|C30|745|1800X885X1335|69|Q	11	10
-top30	IB2500483608#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	95
+top30	IB2500483608#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	87
 top30	IB2500483608#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|S4L2SD|||MI17MSX*|148|135|188|17|S4L2SD|M|4|1758|137|162|28|34|N|AUS731017|ACP7320|65|75|150|80|125|560	23	24
-top30	IB2500498271#0	vào top	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|165KVA/132KW	73	89
-top30	IB2500498271#0	rời top	kubota-japan	kubota-japan|V1305|||MODEL|UNIT|J116|FREQUENCY|HZ|50|STANDBYOUTPUT|KVA(KW)|176(176)|PRIMEOUTPUT|KVA(KW)|160(160)|VOLTAGE	84	84
-top30	IB2500498331#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	91
+top30	IB2500498331#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	83
 top30	IB2500498331#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|S4L2SD|||MI17MSX*|148|135|188|17|S4L2SD|M|4|1758|137|162|28|34|N|AUS731017|ACP7320|65|75|150|80|125|560	23	24
 top30	IB2500498331#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP311EVG1S818||LP311EVG1S81813215122149612106132ECUSTAGEVCHANGEABLE$3,900	24	25
-top30	IB2500500319#1	vào top	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	91
+top30	IB2500500319#1	vào top	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	83
 top30	IB2500500319#1	rời top	lister-petter	lister-petter|LP311EVG1S818||LP311EVG1S81813215122149612106132ECUSTAGEVCHANGEABLE$3,900	75	75
-top30	IB2500500319#1	đổi hạng (cùng điểm)	kubota-japan	kubota-japan|D722|||MODEL|UNIT|J313|FREQUENCY|HZ|60|STANDBYOUTPUT|KVA(KW)|137(110)|PRIMEOUTPUT|KVA(KW)|125(100)|VOLTAGES	29	30
-top30	IB2500512614#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|24KVA/24KW	66	82
-top30	IB2500512614#0	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|R24MSFS0131A01|||30F||30|24|33|264|R24MSFS0131A01|E|0|4|361/269|59|100|B50|590|1650X850X1600|C30|765|1800X885	19	20
-top30	IB2500512614#0	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|4TNV98T|||GP33A/YT|GP33S/YT	20	21
-top30	IB2500512614#0	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|X33G1|||GP33A/C|GP33S/C	21	22
-top30	IB2500512614#0	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|KDI2504M|||E25KH||25|20|275|22|KOHLERKDI2504M|M|3A|4|302/225|44|55|B20|530|1400X700X1400|C20|620|1580X735X110	22	23
+top30	IB2500512614#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|24KVA/24KW	66	74
 top30	IB2500512614#0	đổi hạng (cùng điểm)	coelmo	coelmo|4M06G6D0/S||POTENZAPRP(KVA)30POTENZAPRP(KW)24	23	24
-top30	IB2500512614#1	đổi điểm	fg-wilson	fg-wilson|1103C33TG2/3|||MINIMUMRATING|45KVA/36KW	62	78
-top30	IB2500512614#1	đổi hạng (cùng điểm)	tecnogen	tecnogen|NEF45AM1A|||IV52TSX*|50|45|55|50|NEF45AM1A|M|4|4500|415|45|77|83|N|AUS7310|ACP7320|67|185|230|113|158|1100	20	21
-top30	IB2500512614#1	đổi hạng (cùng điểm)	lister-petter	lister-petter|SA432G2||SA432G2394436541532403544424639543535443948ELECTRICSTAGEIICHANGEABLE$3,773	21	22
-top30	IB2500512614#1	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|4TNV98TGECS|||40Y||40|32|44|352|4TNV98TGECS|M|2|4|505/377|78|100|B50|665|1650X850X1600|C50|840|2000X885X1335|	22	23
-top30	IB2500512614#1	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP322EVG2S554||MERCURYMAXLP322EVG2S55440443754153204035044ECUSTAGEVCHANGEABLE$11,289	23	24
+top30	IB2500512614#1	đổi điểm	fg-wilson	fg-wilson|1103C33TG2/3|||MINIMUMRATING|45KVA/36KW	62	70
 top30	IB2500531255#0	rời top	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|165KVA/132KW	73	
 top30	IB2500531255#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|SA423G1||SA423G1161815316913161418202219321316201822ELECTRICSTAGEIICHANGEABLE$2,420	13	12
 top30	IB2500531255#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|TR3||TR3G1500FSI181KVAPRP50HZTR3G1500FSI181KVAPRP50HZ	14	13
 top30	IB2500531255#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|SA427G1||SA427G120523195216172119232452723526020252228ELECTRICSTAGEIICHANGEABLE$2,520	15	14
 top30	IB2500531255#0	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|4TNV88BIB|||V18Y||18|144|198|158|4TNV88BIB|M|5|4|224/167|4|100|B20|460|1650X700X1400|C30|635|1800X885X1335|69	16	15
-top30	IB2500536474#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	95
+top30	IB2500536474#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	87
 top30	IB2500536474#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|S4L2SD|||MI17MSX*|148|135|188|17|S4L2SD|M|4|1758|137|162|28|34|N|AUS731017|ACP7320|65|75|150|80|125|560	23	24
 top30	IB2500570880#0	vào top	traknus	traknus|1206AE70TTAG3|HCI434C||PL250PPL250S/B|1206AE70TTAG3|DSE7320|HCI434C|*|*|250|200|275|220		269
 top30	IB2500570880#0	rời top	welland-power	welland-power|1206AE70TTAG3|TAL046E||53WP0275A02|276|3|50|PERKINS|1206AE70TTAG3|NONE|TROP|LEROYSOMER|TAL046E|VIEW	194	194
-top30	IB2500570880#0	đổi điểm	fg-wilson	fg-wilson|1506DE88TAG4|||MINIMUMRATING|250KVA/200KW	75	91
+top30	IB2500570880#0	đổi điểm	fg-wilson	fg-wilson|1506DE88TAG4|||MINIMUMRATING|250KVA/200KW	75	83
 top30	IB2500570880#0	đổi hạng (cùng điểm)	john-deere-power	john-deere-power|6090HFG06||50(1500)**2502563353432732803663759116416822022508212215265269234237292296	8	9
 top30	IB2500570880#0	đổi hạng (cùng điểm)	genmac	genmac|TAD841GE||EXPERTG250VO275250TAD841GE1500DIESEL6715090021QTVA73203000130019502640	17	18
 top30	IB2500570880#0	đổi hạng (cùng điểm)	allam-power	allam-power|1506AE88TAG3|||RATEDOUTPUT||KVA|250|RATINGCLASSIFICATION|PRP	18	19
@@ -1001,7 +830,7 @@ top30	IB2500570880#0	đổi hạng (cùng điểm)	energy-gruppi	energy-gruppi|D
 top30	IB2500570880#0	đổi hạng (cùng điểm)	genmac	genmac|1506AE88TAG5||EXPERTG300PO3303001506AE88TAG51500DIESEL6880090019QTVA73203000126019402810	22	23
 top30	IB2500570880#0	đổi hạng (cùng điểm)	cps-generators	cps-generators|1506AE88TAG5||AP300S300KVA3PHCANOPIEDDIESELGENERATORPOWEREDBYPERKINS1506AE88TAG5	23	24
 top30	IB2500570880#0	đổi hạng (cùng điểm)	cps-generators	cps-generators|1506AE88TAG4||AP275S275KVA3PHCANOPIEDDIESELGENERATORPOWEREDBYPERKINS1506AE88TAG4	24	25
-top30	IB2500571943#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	91
+top30	IB2500571943#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	75	83
 top30	IB2500571943#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP311EVG1S818||LP311EVG1S81813215122149612106132ECUSTAGEVCHANGEABLE$3,900	7	8
 top30	IB2500573995#0	vào top	traknus	traknus|1103A33TG2|UCI224E||PL60PPL60S/B|1103A33TG2|DSE6020|UCI224E|*|*|60|48|66|52,8		261
 top30	IB2500573995#0	vào top	ade-power	ade-power|4M06G10D0/S|||STANDBYPOWER(ESP)RATING|57KVA/45KW|PRIMEPOWER(PRP)RATING|52KVA/41KW|ENGINE|BAUDOUIN4M06G10D0/S|E	178	178
@@ -1018,50 +847,116 @@ top30	IB2500573995#0	đổi hạng (cùng điểm)	genmac	genmac|4M06G10D0/S||ED
 top30	IB2500573995#0	đổi hạng (cùng điểm)	denyo	denyo|BB4BG1T||(KVA)STANDBY31536753745407495556668378888110	12	13
 top30	IB2500573995#0	đổi hạng (cùng điểm)	denyo	denyo|BJ4JJ1X||(KVA)STANDBY222754074955566	13	14
 top30	IB2500573995#0	đổi hạng (cùng điểm)	welland-power	welland-power|4M06G10D0/S|TAL042G||53WB0055A01|55|3|50|BAUDOUIN|4M06G10D0/S|NONE|TROP|LEROYSOMER|TAL042G|VIEW	14	15
-top30	IB2500598824#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	375	391
+top30	IB2500598824#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	375	383
 top30	IB2500598824#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|S4L2SD|||MI17MSX*|148|135|188|17|S4L2SD|M|4|1758|137|162|28|34|N|AUS731017|ACP7320|65|75|150|80|125|560	27	28
-top30	IB2500598824#1	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|165KVA/132KW	373	389
-top30	IB2500598824#1	đổi hạng (cùng điểm)	kubota-japan	kubota-japan|V1305|||MODEL|UNIT|J116|FREQUENCY|HZ|50|STANDBYOUTPUT|KVA(KW)|176(176)|PRIMEOUTPUT|KVA(KW)|160(160)|VOLTAGE	26	27
-top30	IB2500598824#2	vào top	tecnogen	tecnogen|1103D33G3|||PK37TSX**|33|30|40|36|1103D33G3/G2|M|3|3300|29|33,1|5,7|6,1|N|AUS7310|ACP7320|67|135|196|98|136|100	375	391
-top30	IB2500598824#2	vào top	fg-wilson	fg-wilson|1103C33TG2/3|||MINIMUMRATING|36KVA/36KW	355	371
-top30	IB2500598824#2	rời top	tecnogen	tecnogen|S4SSD|||MI35TSX*|33|30|39|36|S4SSD|M|4|3331|275|334|59|69|N|AUS7310|ACP7320|67|135|196|98|136|960	391	391
+top30	IB2500598824#1	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|165KVA/132KW	373	381
+top30	IB2500598824#2	vào top	fg-wilson	fg-wilson|1103C33TG2/3|||MINIMUMRATING|36KVA/36KW	355	363
 top30	IB2500598824#2	rời top	cgm-italia	cgm-italia|404JE22TA|||V40P||40|32|44|352|404JE22TA|E|5|4|503/375|73|100|B50|661|1650X850X1600|C50|836|2000X885X1335|69|	358	358
-top30	IB2500598824#2	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|30KVA/24KW	375	391
-top30	IB2500598824#2	đổi điểm	hgi-generators	hgi-generators|1103D33G3|||OUTPUTPOWER|240KW(300KVA)	375	391
-top30	IB2500598824#2	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|4TNV98C|||GP33A/YSV|GP33S/YSV	22	24
-top30	IB2500598824#2	đổi hạng (cùng điểm)	tecnogen	tecnogen|S4SZ361SD|||MI36TSX**|33|30|||S4SZ361SD|M|4|3331|276||58||N|AUS7310|ACP7320|67|135|196|98|136|960	23	25
+top30	IB2500598824#2	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|30KVA/24KW	375	383
+top30	IB2500598824#2	đổi điểm	hgi-generators	hgi-generators|1103D33G3|||OUTPUTPOWER|240KW(300KVA)	375	383
 top30	IB2500598824#2	đổi hạng (cùng điểm)	mase-generators	mase-generators|4TNV98C||POTENZAMAXTRIFASE33KVA400V	25	27
-top30	IB2500598824#2	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|4TNV98CIYE|||V35Y||35|28|385|308|4TNV98CIYE|E|5|4|436/325|67|100|B50|655|1650X850X1600|C50|830|2000X885X1335|	28	29
-top30	IB2500598824#2	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|4TNV98IGECS|||E33Y||33|264|363|29|4TNV98IGECS|M|3A|4|412/307|67|100|B50|610|1650X850X1600|C30|785|1800X885X13	29	30
-top30	IB2600020985#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	91
-top30	IB2600020985#0	đổi điểm	fg-wilson	fg-wilson|1104C44TG2/3|||MINIMUMRATING|50KVA/40KW	75	91
-top30	IB2600020985#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|NEF45AM2|||IV61TSX|55|50|||NEF45AM2|M|4|4500|45||83||N|AUS7310|ACP7320|67|185|230|113|158|1120	18	19
-top30	IB2600020985#0	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|4BTAA33G13|||60CU||60|48|66|528|4BTAA33G13|E|0|4|71/53|11|120|B100|860|2100X1000X1800|C100|1115|2300X1085X167	19	21
-top30	IB2600020985#0	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|4M10G2D0/S|||GP66A/B|GP|66S/B	20	22
+top30	IB2600020985#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	83
+top30	IB2600020985#0	đổi điểm	fg-wilson	fg-wilson|1104C44TG2/3|||MINIMUMRATING|50KVA/40KW	75	83
 top30	IB2600020985#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|1104C44TG3|||PK72TSX*|66|60|||1104C44TG3|M|4|4410|53||9,4||T|AUS7310|ACP7320|67|185|230|113|158|1315	21	23
 top30	IB2600020985#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|SA435G1||SA435G1495446551440504455596556562550635569ELECTRICSTAGEIICHANGEABLE$4,040	22	24
 top30	IB2600020985#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP430EVG2S566||LP430EVG2S56649544655154005044055ECUSTAGEVCHANGEABLE$11,789	24	25
 top30	IB2600020985#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP432EG2||LP432EG255605255754050445560665756355062555685ECUSTAGEIIICHANGEABLE$4,768	25	26
 top30	IB2600020985#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP322EVG2S866||LP322EVG2S866495446551540504455ECUSTAGEVCHANGEABLE$11,289	26	27
-top30	IB2600027651#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|24KVA/24KW	355	371
+top30	IB2600027651#0	đổi điểm	fg-wilson	fg-wilson|1103D33G3|||MINIMUMRATING|24KVA/24KW	355	363
 top30	IB2600027651#0	đổi hạng (cùng điểm)	jcb-power	jcb-power|KDI2504M||503400/230V2451962702161500	24	25
-top30	IB2600027651#1	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|60KVA/48KW	375	391
-top30	IB2600027651#1	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|904JE36TA|||V60P||60|48|66|528|904JE36TA|E|5|4|642/479|98|120|B100|1045|2100X1000X1800|C100|1320|2300X1085X16	13	14
-top30	IB2600027651#1	đổi hạng (cùng điểm)	airman	airman|4JJ1X|||OUTPUT@RATEDSPD(1,800RPM)|865HP|PRIMEPOWER|65KVA/51KW|STANDBYPOWER|693KVA/554KW|VOLTAGE1PHASE(SWITCHABLE)	14	15
+top30	IB2600027651#1	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|60KVA/48KW	375	383
 top30	IB2600027651#1	đổi hạng (cùng điểm)	genmac	genmac|NEF45SM1A||ALPHAG60IO6660NEF45SM1A1500DIESEL4450011512QFIAG450017657001360816	15	16
-top30	IB2600092758#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	91
-top30	IB2600092758#0	đổi điểm	fg-wilson	fg-wilson|1104C44TG2/3|||MINIMUMRATING|50KVA/40KW	75	91
-top30	IB2600092758#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|NEF45AM2|||IV61TSX|55|50|||NEF45AM2|M|4|4500|45||83||N|AUS7310|ACP7320|67|185|230|113|158|1120	18	19
-top30	IB2600092758#0	đổi hạng (cùng điểm)	cgm-italia	cgm-italia|4BTAA33G13|||60CU||60|48|66|528|4BTAA33G13|E|0|4|71/53|11|120|B100|860|2100X1000X1800|C100|1115|2300X1085X167	19	21
-top30	IB2600092758#0	đổi hạng (cùng điểm)	green-power-generators	green-power-generators|4M10G2D0/S|||GP66A/B|GP|66S/B	20	22
+top30	IB2600092758#0	đổi điểm	fg-wilson	fg-wilson|1104D44TG2/3|||MINIMUMRATING|50KVA/50KW	75	83
+top30	IB2600092758#0	đổi điểm	fg-wilson	fg-wilson|1104C44TG2/3|||MINIMUMRATING|50KVA/40KW	75	83
 top30	IB2600092758#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|1104C44TG3|||PK72TSX*|66|60|||1104C44TG3|M|4|4410|53||9,4||T|AUS7310|ACP7320|67|185|230|113|158|1315	21	23
 top30	IB2600092758#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|SA435G1||SA435G1495446551440504455596556562550635569ELECTRICSTAGEIICHANGEABLE$4,040	22	24
 top30	IB2600092758#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP430EVG2S566||LP430EVG2S56649544655154005044055ECUSTAGEVCHANGEABLE$11,789	24	25
 top30	IB2600092758#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP432EG2||LP432EG255605255754050445560665756355062555685ECUSTAGEIIICHANGEABLE$4,768	25	26
 top30	IB2600092758#0	đổi hạng (cùng điểm)	lister-petter	lister-petter|LP322EVG2S866||LP322EVG2S866495446551540504455ECUSTAGEVCHANGEABLE$11,289	26	27
-top30	IB2600260970#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	95
+top30	IB2600260970#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	87
 top30	IB2600260970#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|S4L2SD|||MI17MSX*|148|135|188|17|S4L2SD|M|4|1758|137|162|28|34|N|AUS731017|ACP7320|65|75|150|80|125|560	23	24
-top30	IB2600477305#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	95
+top30	IB2600477305#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	87
 top30	IB2600477305#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|S4L2SD|||MI17MSX*|148|135|188|17|S4L2SD|M|4|1758|137|162|28|34|N|AUS731017|ACP7320|65|75|150|80|125|560	23	24
-top30	IB2600507094#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	95
+top30	IB2600507094#0	đổi điểm	fg-wilson	fg-wilson|404D22G1|||MINIMUMRATING|13KVA/13KW	79	87
 top30	IB2600507094#0	đổi hạng (cùng điểm)	tecnogen	tecnogen|S4L2SD|||MI17MSX*|148|135|188|17|S4L2SD|M|4|1758|137|162|28|34|N|AUS731017|ACP7320|65|75|150|80|125|560	23	24
+
+phần	lượt	NCC	động cơ (khoá)	luật	lý do (candidates)
+ung-vien-roi	IB2200012797#0	kigerpower	KG1100F	disp	dung tích 0.66 L < 1.6 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200012797#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 1.6 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200012797#0	kigerpower	KG1103F	disp	dung tích 0.733 L < 1.6 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200012797#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 1.6 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200016981#0	kigerpower	KG1100F	disp	dung tích 0.66 L < 1.498 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200016981#0	kigerpower	KG1100F	disp	dung tích 0.66 L < 1.498 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200016981#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 1.498 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200016981#0	kigerpower	KG1103F	disp	dung tích 0.733 L < 1.498 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200016981#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 1.498 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200029921#0	kigerpower	KG1100F	disp	dung tích 0.66 L < 2.1 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200029921#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 2.1 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200029921#0	kigerpower	KG1103F	disp	dung tích 0.733 L < 2.1 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200029921#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 2.1 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200029952#0	kigerpower	KG1100F	disp	dung tích 0.66 L < 2.1 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200029952#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 2.1 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200029952#0	kigerpower	KG1103F	disp	dung tích 0.733 L < 2.1 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200029952#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 2.1 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200086314#0	kigerpower	KG1100F	disp	dung tích 0.66 L < 1.532 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200086314#0	kigerpower	KG1100F	disp	dung tích 0.66 L < 1.532 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200086314#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 1.532 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200086314#0	kigerpower	KG1103F	disp	dung tích 0.733 L < 1.532 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2200086314#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 1.532 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2300065474#0	kigerpower	KG1100F	disp	dung tích 0.66 L < 2 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2300065474#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 2 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2300065474#0	kigerpower	KG1103F	disp	dung tích 0.733 L < 2 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2300065474#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 2 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2300178837#0	kigerpower	KG1100F	disp	dung tích 0.66 L < 1.532 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2300178837#0	kigerpower	KG1100F	disp	dung tích 0.66 L < 1.532 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2300178837#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 1.532 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2300178837#0	kigerpower	KG1103F	disp	dung tích 0.733 L < 1.532 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2300178837#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 1.532 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2300245748#0	kigerpower	KG1100F	disp	dung tích 0.66 L < 2.3 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2300245748#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 2.3 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2300245748#0	kigerpower	KG1103F	disp	dung tích 0.733 L < 2.3 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2300245748#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 2.3 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2300255495#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 2.156 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2300293049#0	kigerpower	KG1100F	disp	dung tích 0.66 L < 0.674 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2300329776#0	kigerpower	KG1100F	disp	dung tích 0.66 L < 1.64 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2300329776#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 1.64 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2300329776#0	kigerpower	KG1103F	disp	dung tích 0.733 L < 1.64 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2300329776#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 1.64 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400040566#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 0.794 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400121273#0	kigerpower	KG1100F	disp	dung tích 0.66 L < 2.3 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400121273#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 2.3 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400121273#0	kigerpower	KG1103F	disp	dung tích 0.733 L < 2.3 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400121273#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 2.3 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400159665#0	kigerpower	KG1100F	disp	dung tích 0.66 L < 2.67 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400159665#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 2.67 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400159665#0	kigerpower	KG1103F	disp	dung tích 0.733 L < 2.67 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400159665#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 2.67 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400282042#0	kigerpower	KG1100F	disp	dung tích 0.66 L < 1.532 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400282042#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 1.532 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400282042#0	kigerpower	KG1103F	disp	dung tích 0.733 L < 1.532 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400282042#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 1.532 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400339967#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 2.2 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400339967#0	kigerpower	KG1103F	disp	dung tích 0.733 L < 2.2 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400339967#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 2.2 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400410218#0	kigerpower	KG1100F	disp	dung tích 0.66 L < 2.1 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400410218#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 2.1 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400410218#0	kigerpower	KG1103F	disp	dung tích 0.733 L < 2.1 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400410218#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 2.1 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400481610#0	kigerpower	KG1100F	disp	dung tích 0.66 L < 1.645 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400481610#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 1.645 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400481610#0	kigerpower	KG1103F	disp	dung tích 0.733 L < 1.645 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400481610#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 1.645 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2400531851#0	fg-wilson	404D22G1	disp	dung tích 2.22 L < 2.3 L HSMT yêu cầu
+ung-vien-roi	IB2400531851#0	fg-wilson	404D22G1	disp	dung tích 2.22 L < 2.3 L HSMT yêu cầu
+ung-vien-roi	IB2500118115#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 2 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2500118115#0	kigerpower	KG1103F	disp	dung tích 0.733 L < 2 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2500118115#0	kigerpower	KG1105F	disp	dung tích 0.733 L < 2 L HSMT yêu cầu (bản chuẩn)
+ung-vien-roi	IB2500189560#0	fg-wilson	404D22G1	disp	dung tích 2.22 L < 2.3 L HSMT yêu cầu
+ung-vien-roi	IB2500189560#0	fg-wilson	404D22G1	disp	dung tích 2.22 L < 2.3 L HSMT yêu cầu
+ung-vien-roi	IB2500460613#2	fg-wilson	404D22G1	disp	dung tích 2.22 L < 2.3 L HSMT yêu cầu
+ung-vien-roi	IB2500460613#2	fg-wilson	404D22G1	disp	dung tích 2.22 L < 2.3 L HSMT yêu cầu
+ung-vien-roi	IB2500471911#0	fg-wilson	404D22G1	disp	dung tích 2.22 L < 2.3 L HSMT yêu cầu
+ung-vien-roi	IB2500471911#0	fg-wilson	404D22G1	disp	dung tích 2.22 L < 2.3 L HSMT yêu cầu
+ung-vien-roi	IB2500476713#0	fg-wilson	404D22G1	disp	dung tích 2.22 L < 2.3 L HSMT yêu cầu
+ung-vien-roi	IB2500476713#0	fg-wilson	404D22G1	disp	dung tích 2.22 L < 2.3 L HSMT yêu cầu
+ung-vien-roi	IB2500531255#0	fg-wilson	404D22G1	disp	dung tích 2.22 L < 2.3 L HSMT yêu cầu
