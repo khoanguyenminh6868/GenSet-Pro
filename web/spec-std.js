@@ -711,6 +711,47 @@
     return { sections, values: rows, top: [], oneOnly: false, text: `${rows.length} thông số` };
   }
 
+  // Đời / tên đầy đủ của bộ điều khiển ghi không đời (chuyển nguyên văn từ suppliers/config-bot.mjs, nay config-bot đọc lại từ đây:
+  // MỘT bản cho bot và trang). A controller written without its generation ("DSE7320", as most genset tables write it) also
+  // takes the facts of the datasheets of its generations ("DSE7320 MKII"), each marked with `version`, and its check
+  // then says the generation is to be confirmed. A controller written with one ("DSE7320 MKII") takes only its own.
+  // The same rule for ComAp (Khoa, 2026-11-02): "AMF25" or "InteliLite AMF25" written without its generation takes the
+  // datasheet of "InteliLite 4 AMF25" (or "InteliLite NT AMF25"), to be confirmed.
+  const comapCore = (k) => k.match(/^(?:INTELILITE)?((?:AMF|MRS)\d+)$/)?.[1];
+  const GENERATION = [
+    (key, k) => !/MK(II|III|2|3)$/.test(key) && new RegExp(`^${key}MK(II|III)$`).test(k),
+    // bdk-ten-tat: "AMF5" written by a supplier ("ComAp AMF5") takes the datasheet of InteliNano AMF 5 ([comap 1021]).
+    (key, k) => !!comapCore(key) && k.match(/^INTELI(?:LITE(?:4|NT)|NANO)((?:AMF|MRS)\d+)$/)?.[1] === comapCore(key),
+    // SmartGen "HGM6110" written without its letter (2026-11-03: 13 suppliers write it so): the current "HGM6110N".
+    (key, k) => /^HGM\d{4}$/.test(key) && k === `${key}N`,
+    // "InteliGen" written alone: every InteliGen generation with a datasheet (NT, NTC, 500, 1000...), to be confirmed.
+    (key, k) => key === "INTELIGEN" && /^INTELIGEN(NTC?|\d{1,4})$/.test(k),
+    // bdk-ds-4 (Khoa/điều phối 22/11/2026): suppliers' short names of ComAp's own order codes ("IG-NT GC", "IG-NTC-BB", IG500, IG1000)
+    // take the datasheet of that InteliGen, to be confirmed (IG200 is not mapped: InteliGen 200 and InteliGen4 200 are two products).
+    (key, k) => ({ IGNT: "INTELIGENNT", IGNTCBB: "INTELIGENNTC", IG500: "INTELIGEN500", IG1000: "INTELIGEN1000" })[key] === k,
+    // "InteliLite 4", "InteliMains", "InteliSys" written without a model: every datasheet of that family, to be confirmed.
+    (key, k) => (key === "INTELILITE4" && /^INTELILITE4(AMF|MRS)\d+$/.test(k)) || (key === "INTELIMAINS" && /^INTELIMAINS(NTC?|\d{1,4})$/.test(k)) || (key === "INTELISYS" && /^INTELISYS(NTC?|GAS|\d{1,4})$/.test(k)),
+  ];
+  // Doc bản chuẩn cho bộ điều khiển NCC ghi (khoá danh mục `key`), cùng thứ tự luật như tên BĐK của Gợi ý (#1584 ten-bdk-dung-may:
+  // doc đúng khoá có số → khoá đó; "MK2" / "MK3" = MKII / MKIII viết khác; không thì các đời theo GENERATION có số). `keys` = mọi
+  // khoá doc biết, `has(k)` = doc k có số. → { keys: [khoá doc], gen: true khi là đời NCC không ghi (cần hỏi lại) }.
+  // Nhiều đời có số thì trả HẾT (bên gọi liệt kê, không tự chọn); rỗng = chưa có datasheet.
+  const ctlAlias = (key) => String(key || "").replace(/MK2$/, "MKII").replace(/MK3$/, "MKIII");
+  function ctlDocsOf(key, keys, has) {
+    if (!key) return { keys: [], gen: false };
+    if (has(key)) return { keys: [key], gen: false };
+    const a = ctlAlias(key);
+    if (a !== key && has(a)) return { keys: [a], gen: false };
+    const gens = [...new Set([...keys].filter((k) => k !== key && GENERATION.some((g) => g(key, k)) && has(k)))].sort();
+    return { keys: gens, gen: gens.length > 0 };
+  }
+  // Mọi khoá có thể là doc của `key` (trước khi biết doc nào có số): khoá đó, cách viết MKII / MKIII, các đời theo GENERATION.
+  function ctlDocCandidates(key, keys) {
+    if (!key) return [];
+    const ks = new Set(keys);
+    return [...new Set([key, ctlAlias(key), ...[...ks].filter((k) => k !== key && GENERATION.some((g) => g(key, k)))])].filter((k) => ks.has(k));
+  }
+
   const ratingDutyText = (d) => (d == null ? "nguồn không ghi" : RATING_DUTY[d]);
   const ratingsText = (c) => (c ? c.text : "");
 
@@ -815,5 +856,7 @@
   const api = { GROUPS, FIG_GROUPS, figOf, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, windingMeets, CTL_SECTIONS, CTL_FIELDS, PROT_CANON, PROT_SIDE, PROT_SUBS, IO_KINDS, protCanonOf, protCanonAll, ctlOf, groupOf,
     READERS, WEB_READERS, STAMP_ID, stampCheck,
     BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, comprFit, comprVerdictOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
+  // to-may-bdk: dòng riêng (không sửa dòng `api`, nhánh khác cũng sửa dòng đó).
+  Object.assign(api, { GENERATION, ctlDocsOf, ctlDocCandidates, ctlAlias });
   root.GenbidSpecStd = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);
