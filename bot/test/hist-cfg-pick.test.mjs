@@ -139,6 +139,14 @@ test("bảng thông số dài: hết 12 dòng không nhắc máy phát thì ngư
   assert.deepEqual(kv(["Tổ máy phát điện 100 kVA", ...pad, "Điện trở 500 kW"]), ["100kVA"]);
   assert.deepEqual(kv(["Tổ máy phát điện 100 kVA", "Máy nén khí", ...pad, "Công suất liên tục ≥ 55 kW"]), ["100kVA"]);
 });
+test("chữ thường gặp trong bảng máy phát không bị coi là thiết bị khác; tên máy phát ngắt dòng trong ô bảng vẫn nhận", () => {
+  for (const l of ["Cảm biến áp suất dầu bôi trơn", "Máy đảm bảo hoạt động liên tục", "Đèn LED báo trạng thái: Run, Stop", "Máy cắt loại 3 vị trí On-Off-On", "Máy CAT, Cummins hoặc tương đương", "Máy bao gồm: vỏ chống ồn, ắc quy", "Kết nối máy tính qua cổng USB", "Vỏ container tiêu chuẩn"])
+    assert.deepEqual(kv(["Máy phát điện 100 kVA", l, "Công suất dự phòng", "≥ 110 kVA/88kW"]), ["100kVA", "110kVA", "88kW"], l);
+  for (const l of ["Máy biến thế", "MBA", "Trạm biến áp", "Load Bank", "Máy cắt thép", "Máy đầm cóc", "Bộ lưu điện"])
+    assert.deepEqual(kv(["Máy phát điện 100 kVA", l, "Công suất tối đa ≥ 630 kVA"]), ["100kVA"], l);
+  assert.deepEqual(kv(["VTTB và Máy", "3   Máy   10   2", "phát điện công", "suất 40kVA"]), ["40kVA"]);
+  assert.deepEqual(kv(["Máy phát điện 100 kVA", "Công suất phần tản nhiệt két nước 55 kW"]), ["100kVA"]);
+});
 test("không có phần máy phát: không chữ, không công suất, nguồn ghi lý do; có phần máy phát thì chỉ giữ chữ phần đó", () => {
   const none = P.histWideConfigOf(["Container 20 feet dùng cho máy phát điện", "Số lượng: 01", "Xuất xứ: nhà thầu nêu"].join("\n"), "tệp HSMT: HSMCG.pdf");
   assert.deepEqual([none.kvas, none.text], [[], ""]);

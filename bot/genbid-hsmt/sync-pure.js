@@ -231,7 +231,8 @@ const histPickIsWide = (pick) => !!pick?.length && !cfgStrictName(pick[0].name);
 // Đi từng dòng: dòng nói máy phát mở phần; dòng mở đầu bằng thiết bị khác, hay máy thi công, đóng phần.
 // HIST_GEN_SPAN dòng không nhắc gì tới máy phát thì tạm ngưng; dòng thông số máy phát (HIST_GEN_REOPEN) mở lại, phần đã đóng thì không.
 const HIST_GEN = /may\s*(no\s*)?phat(?!\s*(song|thanh|hinh|nhac|so))|\bmpd\b|\bmfd\b|\bto\s*may\b|\bgenset\b|generator/g;
-const HIST_OTHER = /\bmay\s*(han|cat|uon|dam|tron|bom|nen|ep|khoan|dao|xuc|ui|lu|cau|mai|tien|phay|bao|in|photo|lanh|giat|say|bien\s*ap|cua|nang|chieu|tinh|hut|thoi|xay|van\s*thang|thi\s*cong|dieu\s*hoa)\b|\bbien\s*ap\b(?!\s*(dong|tu))|\btram\s*bien\b|\btba\b|\bdieu\s*hoa\b(?!\s*(dong|khong khi vao))|\bthang\s*may\b|\bups\b|\b(bo\s*)?luu\s*dien\b|\bden\s*(led|chieu|cao|duong|pha)|\bbong\s*den\b|\bcan\s*(cau|truc)\b|\bo\s*to\b|\bcontainer\b/g;
+// Không đóng phần máy phát: cảm biến áp suất, máy đảm bảo, máy cắt của ATS ("loại 3 vị trí", không khí), đèn báo, vỏ container của tổ máy.
+const HIST_OTHER = /\bmay\s*(han|cat(?!\s*(loai|mach|khong\s*khi|chan\s*khong|dau\s*cuc|acb|mccb|may\b))|uon|dam(?!\s*bao)|tron|bom|nen|ep|khoan|dao(?!\s*dien)|xuc|ui|lu|cau|mai|tien|phay|bao(?!\s*(gom|ve|hanh|duong|tri|dam))|in|photo|lanh|giat|say|bien\s*ap|cua|nang|chieu|hut|thoi|xay|van\s*thang|thi\s*cong|dieu\s*hoa)\b|(?<!\bcam\s*)\bbien\s*(ap|the)\b(?!\s*(dong|tu))|\btram\s*bien\b|\b(tba|mba|mbt)\b|\bdieu\s*hoa\b(?!\s*(dong|khong khi vao))|\bthang\s*may\b|\bups\b|\b(bo\s*)?luu\s*dien\b|\bload\s*bank\b|\bbong\s*den\b|\bden\s*(duong|cao\s*ap)\b|\bcan\s*(cau|truc)\b|\bo\s*to\b|(?<!\b(vo|trong|dang|kieu|bang)\s*)\bcontainer\b/g;
 const HIST_GEN_PART = /\bdong\s*co\b|\bdau\s*phat\b|\bprime\b|\bstandby\b|\bbo\s*dieu\s*khien\b|\bbang\s*dieu\s*khien\b|\bnhien\s*lieu\b|\bkich\s*tu\b|\b(cach|giam|chong)\s*am\b|\bcong\s*suat\s*(lien\s*tuc|du\s*phong|dinh\s*muc|toi\s*da)|\bvong\s*(tua|quay|\/\s*phut)|\b(prp|esp)\b|^\W*(\d+\W+)?cong\s*suat\b.*\d\s*kva/;
 const HIST_GEN_REOPEN = /\bdau\s*phat\b|\bprime\b|\bstandby\b|\b(prp|esp)\b|\bkich\s*tu\b|\bcong\s*suat\s*(lien\s*tuc|du\s*phong|dinh\s*muc|toi\s*da)|^\W*(\d+\W+)?cong\s*suat\b.*\d\s*kva/;
 const HIST_GEN_KINDS = [/\bdong\s*co\b/, /\bdau\s*phat\b/, /\b(bo|bang)\s*dieu\s*khien\b/, /\btan\s*so\b|\b50\s*hz\b/, /\bdien\s*ap\b|\b(220|230)\s*\/\s*(380|400)\b/, /\bvong\s*(tua|quay|\/\s*phut)/, /\bso\s*pha\b|\b3\s*pha\b/, /\bnhien\s*lieu\b/, /\bkich\s*tu\b|\bavr\b/, /\b(cach|giam|chong)\s*am\b/];
@@ -243,12 +244,14 @@ const HIST_GEN_SPAN = 12, HIST_CONTRACTOR_SPAN = 40, HIST_KINDS_MIN = 4;
 // Trả { lines: các dòng của phần máy phát (nguyên văn), power: các dòng đã che số không phải của máy phát, kinds: số loại thông số máy phát }.
 function histGensetPart(text) {
   const lines = [], power = [], kinds = new Set();
-  let left = 0, contractor = 0, open = false, starter = false; // starter: dòng trước nói mô tơ khởi động
+  let left = 0, contractor = 0, open = false, starter = false, cut = false; // starter: dòng trước nói mô tơ khởi động
   const at = (re, s) => [...s.matchAll(re)].map((m) => m.index);
   for (const raw of String(text || "").normalize("NFC").split(/\r?\n/)) {
     const line = raw.replace(/\s+/g, " ").trim();
     if (!line) continue;
-    const p = plainVi(line), gen = at(HIST_GEN, p), other = at(HIST_OTHER, p);
+    const p = plainVi(line.replace(/([Mm][Áá][Yy]\s+)CAT\b/g, "$1---")), gen = at(HIST_GEN, p), other = at(HIST_OTHER, p);
+    if (!gen.length && cut && /^phat\s*dien\b/.test(p)) gen.push(0); // "Máy" | "phát điện công suất 50kVA": tên bị ngắt dòng trong ô bảng
+    cut = /\bmay\b(\s+\d+)*$/.test(p);
     if (HIST_SPEC_HEAD.test(p)) contractor = 0;
     if (HIST_CONTRACTOR.test(p)) { contractor = HIST_CONTRACTOR_SPAN; left = 0; open = false; continue; }
     if (contractor > 0) { contractor--; continue; }
@@ -261,7 +264,7 @@ function histGensetPart(text) {
     } else { left = HIST_GEN_SPAN; open = true; }
     lines.push(line);
     for (const [i, re] of HIST_GEN_KINDS.entries()) if (re.test(p)) kinds.add(i);
-    const moto = /\bmo\s*to\b/.test(p), skip = moto || (starter && !gen.length && !HIST_GEN_REOPEN.test(p)); // công suất mô tơ khởi động không phải của tổ máy
+    const moto = /\bmo\s*to\b|\btan\s*nhiet\b/.test(p), skip = moto || (starter && !gen.length && !HIST_GEN_REOPEN.test(p)); // công suất mô tơ khởi động, tản nhiệt két nước không phải của tổ máy
     starter = moto;
     if (skip) continue;
     if (gen.length && HIST_OLD.test(p) && !/\bmoi\b/.test(p)) continue;
