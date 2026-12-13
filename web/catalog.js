@@ -3005,7 +3005,7 @@
       if (f) { o.fuel = f.fuel; o.fuelFrom = f.from; o.fuelWhy = f.why; }
     }
     if (notes) silentRows(s, out, notes, note);
-    return sheetConfigs(s, powerDoubts(s, titleGensets(s, meccaFreq(s, altMakeAsk(mergeRepeats(splitEngineCells(s, namedPower(s, tableDrops(s, rowExceptions(s, comboCyls(s, headingDoubts(s, columnSpecs(s, out, note)), note), note), note), note), note)))))), note);
+    return sheetConfigs(s, powerDoubts(s, titleGensets(s, meccaFreq(s, altMakeAsk(mergeRepeats(splitEngineCells(s, namedPower(s, tableDrops(s, rowExceptions(s, comboCyls(s, headingDoubts(s, headerVolts(s, columnSpecs(s, out, note), note)), note), note), note), note), note)))))), note);
   }
   // PDF câu 8 (d), Khoa 13/12/2026: the sheet (a `parts` format of SHEET_FORMATS) of a set the web writes in ONE row with the sheet's
   // engine AND another code ("| HC-BD350 | 350 | 320 | WP10D320E200 6M16G350/5 |", "4M10G83/6 WP4.1D95E201", "6M33G8D3/5
@@ -3060,6 +3060,37 @@
         note(t, ti, ri, "dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)", line);
       });
     });
+  }
+  // Voltage written in a column title over the whole table (web-dot-5-tiep, Khoa duyệt 13/12/2026 "làm bằng danh sách tường minh"; test
+  // `header-volt.test.mjs`): jet-power heads each table "| Model | 400V / 50Hz / 1500RPM | SDEC Diesel Engine | …" and no row writes a
+  // voltage. An explicit list, NOT a rule: [supplier, n, the title cell word for word]. The cell must stand in the FIRST saved header line
+  // of the table and read "<volt>V / <50|60>Hz / <1500|1800>rpm" with the speed of that frequency; each record of the table whose own
+  // frequency is that one and that has no voltage of its own gets `voltage` = "<volt>V" (`titleCell` = the cell). The frequency is read from
+  // the same title already (freqIn of the header). Out: n105 (title 60 Hz, page name "50Hz …": frequency empty, so no voltage), n111
+  // (that title is a HEADER_LINES line, not saved), n119 (two frequencies, voltage ranges), n109 (a table across), n112 / n115 / n123
+  // "416V / 60Hz / 1800RPM": 416 V is no STD_VOLT of row-flags-lib, so the row would be flagged `absurd` and leave Gợi ý (chờ Khoa).
+  const HEADER_VOLTS = [
+    ...[101, 102, 113, 116, 125, 126, 128, 129, 130, 132, 134, 135, 136, 137].map((n) => ["jet-power", n, "400V / 50Hz / 1500RPM"]),
+    ...[104, 122, 127].map((n) => ["jet-power", n, "400V / 50Hz / 1500rpm"]),
+    ["jet-power", 124, "400V / 50Hz /1500RPM"],
+    ...[103, 107].map((n) => ["jet-power", n, "440V / 60Hz / 1800rpm"]),
+    ["jet-power", 106, "480V / 60Hz / 1800RPM"],
+    ["jet-power", 114, "480V/ 60Hz / 1800rpm"],
+  ];
+  const HV_CELL = /^(\d{3})V\s*\/\s*(50|60)Hz\s*\/\s*(1500|1800)rpm$/i;
+  function headerVolts(s, out, note) {
+    const list = HEADER_VOLTS.filter((x) => x[0] === s.id);
+    if (!list.length) return out;
+    for (const o of out) {
+      const t = s.specTables[o.table], x = t && list.find((e) => e[1] === +t.n && cellsOf(t.header?.[0] || "").includes(e[2]));
+      const m = x && x[2].match(HV_CELL);
+      if (!m || (m[2] === "50") !== (m[3] === "1500")) continue;
+      if (o.freq !== +m[2]) { note(t, o.table, o.row ?? null, "điện áp ở tiêu đề cột: tần số của bản ghi khác tiêu đề, không gán", x[2]); continue; }
+      if ((o.specs || []).some((sp) => sp.key === "voltage")) continue;
+      // Label = the voltage part of the cell as written: a label naming "Hz" is read by spec-norm as a frequency cell, not a voltage.
+      o.specs = [...(o.specs || []), { key: "voltage", label: `${m[1]}V`, value: `${m[1]}V`, titleCell: x[2] }];
+    }
+    return out;
   }
   // Engine tables Khoa listed one by one (catalog nhóm 3, câu 6 = C, Khoa 20/11/2026): an engine maker's figures on a genset
   // supplier's page, no genset in the row. Keyed by supplier + n + the FIRST header line word for word (a re-crawl that
@@ -9341,7 +9372,7 @@
 
   // fuelOf(table, url, line?): { fuel, from, why } or null (the rule of the section "Fuel of a table and of its rows").
   const fuelOf = (t, url, line = null) => fuelFrom(fuelSigns(t, url), line);
-  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, gensetKeyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, COLUMN_FIRST, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS, makerAcrossFacts, isPageNo, isSheetNo };
+  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, HEADER_VOLTS, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, gensetKeyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, COLUMN_FIRST, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS, makerAcrossFacts, isPageNo, isSheetNo };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GenbidCatalog = api;
 })(typeof window !== "undefined" ? window : globalThis);
