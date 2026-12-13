@@ -190,7 +190,10 @@ test("Q9 BĐK ghi không đời (DSE7320) → doc đời hiện hành (DSE7320MK
   const ctl = (c) => c.checks.filter((x) => x.part === "controller").flatMap((x) => (x.parts?.length ? x.parts : [x]));
   const before = new Map(res.configs.filter((c) => c.controller?.model === "DSE7320").map((c) => [c.rank, ctl(c).map((p) => p.status)]));
   const out = CB.check(res, { hsmtText: b.hsmtText, suppliers: b.suppliers, readWeb: () => null, origin: b.meta.origin, basis: b.meta.basis, ctlStd: new Map([["DSE7320MKII", SG]]) }).result;
-  const leaves = out.configs.filter((c) => c.controller?.model === "DSE7320").flatMap(ctl);
+  // ten-bdk-dung-may (Khoa 13/12/2026 quyết 1): check đặt tên theo tờ (DSE7320 MKII), chữ NCC ghi ở `asked.model`.
+  const wrote = (c) => c.controller?.asked?.model || c.controller?.model;
+  assert.ok(out.configs.filter((c) => wrote(c) === "DSE7320").every((c) => c.controller.model === "DSE7320 MKII" && c.controller.asked.gen));
+  const leaves = out.configs.filter((c) => wrote(c) === "DSE7320").flatMap(ctl);
   const coded = leaves.filter((p) => p.ctlStd);
   assert.ok(coded.length > 0, "có lá được code chấm");
   for (const p of coded) { assert.equal(p.status, "confirm"); assert.equal(p.ctlStd.version, "DSE7320MKII"); assert.match(p.note, /cần NCC xác nhận đúng đời/); }

@@ -57,7 +57,7 @@
    "rank": 3,
    "engine": "Yuchai YC6MK420-D30",
    "alternator": "Nianfeng NIANFENG NF314E",
-   "controller": "Deep Sea DSE7320",
+   "controller": "Deep Sea DSE7320 MKII",
    "named": null,
    "suppliers": [
     "fdk-energy:108",
@@ -84,7 +84,7 @@
    "rank": 4,
    "engine": "Yuchai YC6MK420L-D20",
    "alternator": "Nianfeng NIANFENG NF314E",
-   "controller": "Deep Sea DSE7320",
+   "controller": "Deep Sea DSE7320 MKII",
    "named": null,
    "suppliers": [
     "fdk-energy:108",
@@ -109,7 +109,7 @@
    "rank": 5,
    "engine": "Weichai WP10D320E200",
    "alternator": "Nianfeng NIANFENG NF314E",
-   "controller": "Deep Sea DSE7320",
+   "controller": "Deep Sea DSE7320 MKII",
    "named": null,
    "suppliers": [
     "fdk-energy:108",

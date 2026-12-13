@@ -51,10 +51,31 @@ const byFile = (file) => ({ group: file, variant: "", byText: true, fits: (g) =>
 // aurora-generators (pdf-edge, 13/12/2026): "agi28p-e_specifications.pdf" prints "AGi28P".
 NAMING["aurora-generators"] = byFile;
 NAMING["kaihua-genset"] = byFile;
+// agg-power (PDF đợt 1b): "DG SPEC CU110D5-6BT5.9-G2.pdf", "DG SPEC CU1250G5-NG-K50N-G10_104452.pdf": the name after "SPEC "
+// starts with the set the sheet prints, then "-" (or ends).
+NAMING["agg-power"] = (file) => ({ group: file, variant: "", byText: true,
+  fits: (g) => { const n = file.replace(/\.pdf$/i, "").replace(/^[A-Z]{2} SPEC\s+/i, ""); return n.toUpperCase() === g.toUpperCase() || n.toUpperCase().startsWith(g.toUpperCase() + "-"); } });
+// superwatt-swt (PDF đợt 1b): "0a8aa03cf53d-SV770-EN-TWD1645GE.pdf", "…-332kW-60HZ-diesel-generator-SCM415X-6ZTAA13-G3-…":
+// one word of the name (between "-") is the set the sheet prints; a name with no such word ("…-SC250-…" for a sheet
+// printing "SC250X") is not that sheet's.
+NAMING["superwatt-swt"] = (file) => ({ group: file, variant: "", byText: true,
+  fits: (g) => file.replace(/\.pdf$/i, "").split(/[-_]+/).some((w) => w.toUpperCase() === g.toUpperCase()) });
+// hosem-power (PDF đợt 1b): "Specification of A-C200.pdf" names the set; "Specification of 1000kVA Cummins Generator Set.pdf"
+// names none (the sheet's text decides).
+NAMING["hosem-power"] = (file) => ({ group: file, variant: "", byText: true,
+  fits: (g) => { const m = file.match(/\bA-[A-Z]+\d+[A-Z]?(?![A-Z0-9])/i); return m ? C.keyOf(m[0]) === C.keyOf(g) : true; } });
+// sanq-power (PDF đợt 1b): "SQP10（S）  403A-11G1.pdf", "SQC125-6（S） 6BT5.9-G2.pdf": the name before "（S）" is the set (the
+// sheet prints "Model ：SQP10（S）", read as SQP10); a file name without "（S）" must start with the set ("SQP16.pdf").
+NAMING["sanq-power"] = (file) => ({ group: file, variant: "", byText: true,
+  fits: (g) => { const m = file.match(/^(.+?)\s*[（(]S[）)]/); return m ? C.keyOf(m[1]) === C.keyOf(g) : compact(file).startsWith(compact(g)); } });
 // PDF đợt 1a: landtop names most sheets with 10 random letters ("3ZTm3PBjcf.pdf"), some with the set ("LTP10P.pdf").
 NAMING["landtop-fuzhou"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(g) || (/^[A-Za-z0-9]{10}\.pdf$/.test(file) && !/^LTP/i.test(file)) }; };
 NAMING["voltgent"] = byFile;
 NAMING["pauway-tianjin"] = byFile;
+// winco (`multi`: one sheet, several sets; điều phối 13/12/2026 "nạp cả model chưa có trên web"): the file name "SP-258_DR100F4.pdf" must name
+// one of the sets the sheet prints, by their letters and figures ("DR100"); a name of a size only ("SP-203_30PTOC4.pdf") likewise.
+// Not checked against the sheet's whole name: SP-260_DR600F4.pdf prints DR600V4 (the Volvo set), the printed name is kept.
+NAMING["winco"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => g.split(", ").some((x) => compact(file).includes(compact(x.match(/^(?:\d+[A-Z]+|[A-Z]+\d+)/)[0]))) });
 const ORDER = ["ST", "LE", "LI", "MC", ""];
 // The web rows of the supplier (cn/<id>.json, its tables other than the sheets read now): for each set, the engines and the
 // frequencies they are written with. A sheet is kept only for a set the web names with the SAME engine (keyOf) and, when the
@@ -227,6 +248,22 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     }
     found.sort((a, b) => a.n - b.n);
     saved.sort((a, b) => a.n - b.n);
+    groups.clear();
+  }
+  // multi formats (winco): every sheet that names a set, whether the web has the set or not; nothing else is compared.
+  if (fmt.multi) {
+    for (const [, ls] of groups) for (const l of ls) {
+      let d; try { d = await sheetText(l.url, opt("--text-cache")); } catch (e) { log.failed.push(`${l.url}\t${e.message}`); continue; }
+      log.read++;
+      const o = C.sheetPick(id, d.text.split("\n"));
+      if (!o || !o.genset || !o.ratings.length || o.rows.length < 3) { log.noSheet.push(l.url); continue; }
+      if (!l.fits(o.genset)) { log.wrongName.push(`${l.url}\t${o.genset}`); continue; }
+      if (JSON.stringify(C.sheetPick(id, o.rows)) !== JSON.stringify(o)) { (log.reread = log.reread || []).push(`${l.url}\t${o.genset}`); continue; }
+      if (n > LAST) throw new Error(`vượt dải ${FIRST}–${LAST}: dừng, không ghi gì`);
+      saved.push({ n, body: `URL: ${d.url}\nAccessed: ${opt("--accessed") || new Date().toISOString().slice(0, 10)}\nFrom: ${l.from}\n\n${d.text}\n` });
+      found.push({ n, url: d.url, title: `Datasheet: ${o.genset}`, from: l.from, header: [], rows: o.rows });
+      n++;
+    }
     groups.clear();
   }
   for (const [g, ls] of groups) {
