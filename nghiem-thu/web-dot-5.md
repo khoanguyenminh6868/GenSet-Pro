@@ -27,6 +27,30 @@ Việc tiếp: xem `web-dot-5-ban-giao.md` (comappower tờ dọc + ghép bản 
 
 ## Chi tiết (sau 30 dòng tóm tắt)
 
+### Top 30 #1561 (trả lời soát soat-1561-1567 mục 4)
+Số: đo của tôi (main 8d4f928b, bidhist 23:09Z) 63 / 1.126 lượt đổi; đo của soát (main 9d60dd9c, bidhist 23:45Z) 55 lượt. Hai lượt soát nêu được
+tái hiện ĐÚNG trên cây main 9d60dd9c và 9d60dd9c + #1561 (chỉ 2 gói của bidhist), có ghi vết từng lần `take` (bản ghi vết ở scratch, không commit).
+Luật liên quan (dòng theo `suppliers/config-bot.mjs` ở main 9d60dd9c): `choose` chạy hai lượt, kết quả là lượt luật B có 5 dòng đầu của lượt A ghim
+(:3082, `PIN_TOP = 5` :2529); lượt lấp chung `pick(rows, max, { models: capOn })` :3061; trong `pick` có luật B :2993–3004: một dòng chỉ được chọn khi
+model của nó có số dòng đã chọn ≤ `least` = số dòng ÍT NHẤT của mọi model cùng hãng còn dòng mở điểm > 0 (:2998, :3001), trừ dòng "NCC mới" của
+model chưa đủ `B_MIN_SUPPLIERS = 2` NCC (:3000, :2532). Dòng 60 Hz không có trong `rows` của gói 50 Hz (bị lọc trước khi chọn).
+1. **IB2400475109#0** (vào rcg-power S12HPTA|S6L1DE4 244, ra mecca-power 5008AE30TAG2 156): ở main, dòng ettes S12H-PTA-S (khoá S12HPTAS, điểm 145,
+   n159, tần số trống) là model Mitsubishi CHƯA có dòng nào → `least`(Mitsubishi) = 0, nên dòng S12HPTA thứ ba (rcg 244; đã có stone 269, rcg 247) không
+   qua :3001 dù điểm cao; dòng ettes điểm 145 thấp hơn dòng thứ 30 (156) nên chính nó cũng không được chọn — nó chỉ CHẶN. #1561 cho n159 tần số 60
+   (chú thích "Models List of Mitsubishi Gensets (60Hz, 1800rpm)") → dòng ra khỏi `rows` → `least` = 2 → rcg 244 vào (:3003 qua :3061), dòng điểm thấp
+   nhất (mecca 156) ra. Vết: main `TAKE B … rcg-power S12HPTA 247` rồi hết chỗ; nhánh thêm `TAKE B 3003<3061 rcg-power S12HPTA 244`, bỏ mecca 156.
+2. **IB2500291421#0** (ra ettes S6RPTA 224, yongcai YC6C820LC21 167, kaihua DC13093A0273 165, voltgent DC13093A0273 165; vào acepow S6R2PTAC 251,
+   rcg S6R2PTA 229, eastpower S6RPTA 180, jianghao S6RPTA 175). Ở main, Mitsubishi có dòng ettes S6A3-PTAA-S (khoá S6A3PTAAS, 160, n159) là model chưa
+   có dòng → `least` = 0 suốt lượt: Mitsubishi chỉ nhận 6 dòng "NCC mới" (fdk + sanq S6R2PTAC, rcg + wintpower S6R2PTA, ettes + comappower S6RPTA; vết
+   `LEAST Mitsubishi 0 fresh …` ×6), các dòng thứ ba (acepow 251, rcg 229, jianghao 175) chờ, chỗ cuối về hãng khác (yongcai 167, kaihua / voltgent 165).
+   #1561: ettes n159 bảng 60 Hz → cả S6RPTA (ES-575) lẫn S6A3PTAAS (ES-600 / ES-625) ra khỏi `rows`. Mitsubishi còn S6RPTA 1 dòng (comappower) →
+   eastpower S6RPTA vào như "NCC mới" (:3000); `least` lên 1 rồi 2 → rcg S6R2PTA (1 ≤ 1), acepow S6R2PTAC và jianghao S6RPTA (2 ≤ 2) qua :3001; ba
+   dòng điểm thấp nhất của hãng khác ra. Vết nhánh: `LEAST Mitsubishi 1 count rcg-power S6R2PTA`, `LEAST … 1 fresh eastpower-genset S6RPTA`,
+   `LEAST … 2 count acepow-fuan S6R2PTAC`, `LEAST … 2 count jianghao-genset S6RPTA`.
+Kết luận: cả hai lượt đổi chỉ vì dòng ettes nay biết là 60 Hz rời `rows`; mã #1561 không đụng `config-bot.mjs`. Nhận xét cho điều phối (không sửa ở
+đây): luật B để một dòng ĐIỂM THẤP của model chưa có chỗ (dưới dòng thứ 30) chặn các dòng điểm cao hơn của cùng hãng — dòng chặn không bao giờ
+vào top nên tác dụng chỉ là nhường chỗ cho hãng khác. Nếu không đúng ý Khoa thì `least` chỉ nên tính model có dòng còn với tới top (việc riêng).
+
 ### Ca bỏ, liệt kê (trang tự mâu thuẫn)
 ettes n158 (chú thích 60Hz ↔ câu dưới bảng 50Hz/400V), ettes n171 bảng EC-30B6 (chú thích 50Hz ↔ câu dưới "60Hz, 1800rpm"); 16 dòng ghi
 nguyên văn ở cả bảng 50 Hz và 60 Hz cùng trang (walter n102 / n106 / n107, ettes n143 / n186): để trống tần số. #1568: minsun n105 GF-C25,
