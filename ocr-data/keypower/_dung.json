@@ -1,0 +1,10 @@
+{
+ "run": "49069210755-1",
+ "stop": [
+  "3 tờ \"không thấy nhãn / lưới\" (mẫu tờ mới?): p543 p552 p69",
+  "nhãn lạ \"coolingsystemdesign\" trên 2 tờ: p552 p69"
+ ],
+ "review": 505,
+ "broken": [],
+ "note": "Chạm điều kiện dừng: chỉ xoá khi điều phối / Khoa cho chạy tiếp."
+}
