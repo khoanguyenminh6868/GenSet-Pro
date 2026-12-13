@@ -1,0 +1,124 @@
+muc	n	tờ / tổ máy	ô / lý do	cũ / chi tiết	mới	chữ tờ
+o-cu-mat	2002→1001	PCS12P	đầu phát Mecc Alte (UK)	ECP3-2L		| Mecc Alte (UK) | ECP3-1L | ECP3-2L | ECP3-3L | ECP28-M
+o-cu-mat	2002→1001	PCS12P	đầu phát Newage Stamford	S0L1-P		| Newage Stamford | S0L1-H | S0L1-P | S0L1-P | S0L2-G
+o-cu-mat	2002→1001	PCS12P	đầu phát Leroy Somer	TAL040D		| Leroy Somer | TAL040B | TAL040D | TAL040D | TAL040F
+o-cu-mat	2003→1002	PCS30P	60Hz prime kVA	24		| PCS30P (PRIME) | 1103A-33G | 30 | 24 | 24 | 27
+o-cu-mat	2003→1002	PCS30P	60Hz prime kW	27		| PCS30P (PRIME) | 1103A-33G | 30 | 24 | 24 | 27
+o-cu-mat	2011→1011	PCS910P	60Hz prime kVA	884		| PCS910P (PRIME) | 4008TAG1A | 910 | 728 | 884 | 707
+o-cu-mat	2011→1011	PCS910P	60Hz prime kW	707		| PCS910P (PRIME) | 4008TAG1A | 910 | 728 | 884 | 707
+o-cu-mat	2011→1011	PCS910P	60Hz standby kVA	875		| PCS910P (STANDBY) | 4008TAG1A | 1000 | 800 | 875 | 700
+o-cu-mat	2011→1011	PCS910P	60Hz standby kW	700		| PCS910P (STANDBY) | 4008TAG1A | 1000 | 800 | 875 | 700
+khong-doc	1001	Data-Sheet-PCS8P-PCS20P.pdf	tờ trong danh sách SHEET_FORMATS: dòng của bảng cột không đủ một ô mỗi cột: không đọc	Power at Flywheel: kw: | Power at Flywheel: kw | N/A | N/A | 16		
+khong-doc	1001	Data-Sheet-PCS8P-PCS20P.pdf	tờ trong danh sách SHEET_FORMATS: dòng của bảng cột không đủ một ô mỗi cột: không đọc	Power at Flywheel: kw: | Power at Flywheel: kw | N/A | N/A | 18		
+khong-doc	1001	Data-Sheet-PCS8P-PCS20P.pdf	tờ trong danh sách SHEET_FORMATS: tên cột bảng động cơ khác tên tổ máy: số động cơ theo mã, đầu phát không đọc	genset: PCS12P / PCS13P (403A-15G1)		
+khong-doc	1002	Data-Sheet-PCS30P-PCS60P.pdf	tờ trong danh sách SHEET_FORMATS: dòng của bảng cột không đủ một ô mỗi cột: không đọc	Aspriation:: | Aspriation: | Natural		
+khong-doc	1002	Data-Sheet-PCS30P-PCS60P.pdf	tờ trong danh sách SHEET_FORMATS: kW / kVA không là một cặp: không đọc	prime: 60 Hz 24 / 27: | PCS30P (PRIME) | 1103A-33G | 30 | 24 | 24 | 27		
+khong-doc	1002	Data-Sheet-PCS30P-PCS60P.pdf	tờ trong danh sách SHEET_FORMATS: ngoại lệ POWERCO_DROP ([powerco 1103A-33TG2] tờ ghi 4 xi lanh, mọi nguồn khác của mã ghi 3 (và 105 x 127 × 4 = 4,4 L ≠ 3,3 L của chính tờ))	cyl: PCS60P: 4 In line		
+khong-doc	1004	Data-Sheet-PCS135-PCS200P.pdf	tờ trong danh sách SHEET_FORMATS: ô không đúng dạng: không đọc	compr: PCS135P: 18:2:1		
+khong-doc	1004	Data-Sheet-PCS135-PCS200P.pdf	tờ trong danh sách SHEET_FORMATS: ô không đúng dạng: không đọc	compr: PCS150P: 18:2:1		
+khong-doc	1004	Data-Sheet-PCS135-PCS200P.pdf	tờ trong danh sách SHEET_FORMATS: ô không đúng dạng: không đọc	compr: PCS180P: 18:2:1		
+khong-doc	1004	Data-Sheet-PCS135-PCS200P.pdf	tờ trong danh sách SHEET_FORMATS: ô không đúng dạng: không đọc	compr: PCS200P: 18:2:1		
+khong-doc	1004	Data-Sheet-PCS135-PCS200P.pdf	tờ trong danh sách SHEET_FORMATS: dòng của bảng cột không đủ một ô mỗi cột: không đọc	Power at Flywheel: kw: | Power at Flywheel: kw | N/A | 147 | 173		
+khong-doc	1004	Data-Sheet-PCS135-PCS200P.pdf	tờ trong danh sách SHEET_FORMATS: dòng của bảng cột không đủ một ô mỗi cột: không đọc	Power at Flywheel: kw: | Power at Flywheel: kw | N/A | 164 | 192		
+khong-doc	1004	Data-Sheet-PCS135-PCS200P.pdf	tờ trong danh sách SHEET_FORMATS: dòng của bảng cột không đủ một ô mỗi cột: không đọc	110%: | 110% | N/A | 41.7		
+khong-doc	1004	Data-Sheet-PCS135-PCS200P.pdf	tờ trong danh sách SHEET_FORMATS: dòng của bảng cột không đủ một ô mỗi cột: không đọc	100%: | 100% | N/A | 38.2		
+khong-doc	1004	Data-Sheet-PCS135-PCS200P.pdf	tờ trong danh sách SHEET_FORMATS: dòng của bảng cột không đủ một ô mỗi cột: không đọc	75%: | 75% | N/A | 29.1		
+khong-doc	1004	Data-Sheet-PCS135-PCS200P.pdf	tờ trong danh sách SHEET_FORMATS: dòng của bảng cột không đủ một ô mỗi cột: không đọc	50%: | 50% | N/A | 19.1		
+khong-doc	1005	Data-Sheet-PCS225P-PCS250P-1206.pdf	tờ trong danh sách SHEET_FORMATS: ô không đúng dạng: không đọc	compr: PCS225P: 15:8:1		
+khong-doc	1005	Data-Sheet-PCS225P-PCS250P-1206.pdf	tờ trong danh sách SHEET_FORMATS: ô không đúng dạng: không đọc	compr: PCS250P: 15:8:1		
+khong-doc	1006	Data-Sheet-PCS225P-PCS300P-1506.pdf	tờ trong danh sách SHEET_FORMATS: ô không đúng dạng: không đọc	compr: PCS225P: 16:1:1		
+khong-doc	1006	Data-Sheet-PCS225P-PCS300P-1506.pdf	tờ trong danh sách SHEET_FORMATS: ô không đúng dạng: không đọc	compr: PCS250P: 16:1:1		
+khong-doc	1006	Data-Sheet-PCS225P-PCS300P-1506.pdf	tờ trong danh sách SHEET_FORMATS: ô không đúng dạng: không đọc	compr: PCS275P: 16:1:1		
+khong-doc	1006	Data-Sheet-PCS225P-PCS300P-1506.pdf	tờ trong danh sách SHEET_FORMATS: ô không đúng dạng: không đọc	compr: PCS300P: 16:1:1		
+khong-doc	1007	Data-Sheet-PCS350P-PCS400P.pdf	tờ trong danh sách SHEET_FORMATS: tiêu hao trái thứ tự 110 > 100 > 75 > 50 %: không đọc	fuel: PCS350P 60 Hz: 110% 87 / 100% 88 / 75% 81 / 50% 62		
+khong-doc	1007	Data-Sheet-PCS350P-PCS400P.pdf	tờ trong danh sách SHEET_FORMATS: tiêu hao trái thứ tự 110 > 100 > 75 > 50 %: không đọc	fuel: PCS400P 60 Hz: 110% 87 / 100% 88 / 75% 81 / 50% 62		
+khong-doc	1011	Data-Sheet-PCS910P-PCS1125P.pdf	tờ trong danh sách SHEET_FORMATS: dòng của bảng cột không đủ một ô mỗi cột: không đọc	Power at Flywheel: kw: | Power at Flywheel: kw | 763 | 842		
+khong-doc	1011	Data-Sheet-PCS910P-PCS1125P.pdf	tờ trong danh sách SHEET_FORMATS: dòng của bảng cột không đủ một ô mỗi cột: không đọc	Power at Flywheel: kw: | Power at Flywheel: kw | 843 | 948		
+khong-doc	1011	Data-Sheet-PCS910P-PCS1125P.pdf	tờ trong danh sách SHEET_FORMATS: prime lớn hơn standby: để trống cả hai	power: PCS910P 60 Hz		
+khong-doc	1012	Data-Sheet-PCS1250P-PCS1700P.pdf	tờ trong danh sách SHEET_FORMATS: dòng của bảng cột không đủ một ô mỗi cột: không đọc	75%: | 75% | 196		
+khong-doc	1012	Data-Sheet-PCS1250P-PCS1700P.pdf	tờ trong danh sách SHEET_FORMATS: dòng của bảng cột không đủ một ô mỗi cột: không đọc	50%: | 50% | 143		
+khong-doc	1013	Data-Sheet-PCS1860P-PCS2500P.pdf	tờ trong danh sách SHEET_FORMATS: dòng của bảng cột không đủ một ô mỗi cột: không đọc	Power at Flywheel: kw: | Power at Flywheel: kw | 1684 | 1895 | 2083		
+khong-doc	1013	Data-Sheet-PCS1860P-PCS2500P.pdf	tờ trong danh sách SHEET_FORMATS: dòng của bảng cột không đủ một ô mỗi cột: không đọc	110%: | 110% | 401 | 463 | 529		
+khong-doc	1001	Data-Sheet-PCS8P-PCS20P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS8P (STANDBY) | 403A-11G1 | 10 | 8		
+khong-doc	1001	Data-Sheet-PCS8P-PCS20P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS13P (STANDBY) | 403A-15G1 | 14.3 | 11.4		
+khong-doc	1001	Data-Sheet-PCS8P-PCS20P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS15P (STANDBY) | 403A-15G2 | 16 | 12.8 | 20 | 16		
+khong-doc	1001	Data-Sheet-PCS8P-PCS20P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS20P (STANDBY) | 404A-22G1 | 22 | 17.6		
+khong-doc	1001	Data-Sheet-PCS8P-PCS20P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS8P | 400 | 1250 | 710 | 1040		
+khong-doc	1001	Data-Sheet-PCS8P-PCS20P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS12-15P | 500 | 1260 | 710 | 1140		
+khong-doc	1001	Data-Sheet-PCS8P-PCS20P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS20P | 600 | 1360 | 710 | 1180		
+khong-doc	1002	Data-Sheet-PCS30P-PCS60P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS30P (STANDBY) | 1103A-33G | 33 | 26 | 35.6 | 28.5		
+khong-doc	1002	Data-Sheet-PCS30P-PCS60P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS45P (STANDBY) | 1103A-33TG1 | 49.5 | 39.6 | 56 | 44.8		
+khong-doc	1002	Data-Sheet-PCS30P-PCS60P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS60P (STANDBY) | 1103A-33TG2 | 66 | 52.8 | 72.5 | 58		
+khong-doc	1002	Data-Sheet-PCS30P-PCS60P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS30P | 800 | 1600 | 750 | 1310		
+khong-doc	1002	Data-Sheet-PCS30P-PCS60P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS45P | 1000 | 1650 | 750 | 1420		
+khong-doc	1002	Data-Sheet-PCS30P-PCS60P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS60P | 1020 | 1650 | 750 | 1420		
+khong-doc	1003	Data-Sheet-PCS65P-PCS100P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS65P (STANDBY) | 1104A-44TG1 | 72 | 57.6 | 81 | 64.8		
+khong-doc	1003	Data-Sheet-PCS65P-PCS100P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS80P (STANDBY) | 1104A-44TG2 | 88 | 69.6 | 100 | 80		
+khong-doc	1003	Data-Sheet-PCS65P-PCS100P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS100P (STANDBY) | 1104C-44TAG2 | 110 | 88 | 125 | 100		
+khong-doc	1003	Data-Sheet-PCS65P-PCS100P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS65P | 1100 | 1840 | 740 | 1410		
+khong-doc	1003	Data-Sheet-PCS65P-PCS100P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS80P | 1100 | 1840 | 740 | 1550		
+khong-doc	1003	Data-Sheet-PCS65P-PCS100P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS100P | 1150 | 1890 | 740 | 1560		
+khong-doc	1004	Data-Sheet-PCS135-PCS200P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS135P (STANDBY) | 1106A-70TG1 | 150 | 120		
+khong-doc	1004	Data-Sheet-PCS135-PCS200P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS150P (STANDBY) | 1106A-70TAG2 | 165 | 132 | 188 | 150		
+khong-doc	1004	Data-Sheet-PCS135-PCS200P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS180P (STANDBY) | 1106A-70TAG3 | 200 | 160 | 219 | 175		
+khong-doc	1004	Data-Sheet-PCS135-PCS200P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS200P (STANDBY) | 1106A-70TAG4 | 220 | 176		
+khong-doc	1004	Data-Sheet-PCS135-PCS200P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS135P/140P | 1550 | 2210 | 760 | 1570		
+khong-doc	1004	Data-Sheet-PCS135-PCS200P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS150P | 1615 | 2320 | 760 | 1670		
+khong-doc	1004	Data-Sheet-PCS135-PCS200P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS180P | 1635 | 2510 | 820 | 1670		
+khong-doc	1004	Data-Sheet-PCS135-PCS200P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS200P | 1685 | 2510 | 820 | 1670		
+khong-doc	1005	Data-Sheet-PCS225P-PCS250P-1206.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS225P (STANDBY) | 1206A-E70TTAG2 | 250 | 200 | 260 | 208		
+khong-doc	1005	Data-Sheet-PCS225P-PCS250P-1206.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS250P (STANDBY) | 1206A-E70TTAG3 | 275 | 220 | 260 | 208		
+khong-doc	1005	Data-Sheet-PCS225P-PCS250P-1206.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS225/230P | 2900 | 2650 | 1110 | 1810		
+khong-doc	1005	Data-Sheet-PCS225P-PCS250P-1206.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS250P | 3000 | 2750 | 1110 | 1860		
+khong-doc	1006	Data-Sheet-PCS225P-PCS300P-1506.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS225P (STANDBY) | 1506A-E88TAG2 | 250 | 200 | 275 | 220		
+khong-doc	1006	Data-Sheet-PCS225P-PCS300P-1506.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS250P (STANDBY) | 1506A-E88TAG3 | 275 | 220 | 320 | 250		
+khong-doc	1006	Data-Sheet-PCS225P-PCS300P-1506.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS275P (STANDBY) | 1506A-E88TAG4 | 303 | 242 | 350 | 275		
+khong-doc	1006	Data-Sheet-PCS225P-PCS300P-1506.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS300P (STANDBY) | 1506A-E88TAG5 | 330 | 264 | 390 | 310		
+khong-doc	1006	Data-Sheet-PCS225P-PCS300P-1506.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS225P | 3200 | 2650 | 1110 | 1810		
+khong-doc	1006	Data-Sheet-PCS225P-PCS300P-1506.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS250P | 3200 | 2650 | 1110 | 1810		
+khong-doc	1006	Data-Sheet-PCS225P-PCS300P-1506.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS275P | 3300 | 2650 | 1110 | 1810		
+khong-doc	1006	Data-Sheet-PCS225P-PCS300P-1506.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS300P | 3400 | 2750 | 1110 | 1860		
+khong-doc	1007	Data-Sheet-PCS350P-PCS400P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS350P (STANDBY) | 2206A-E13TAG2 | 385 | 308 | 438 | 350		
+khong-doc	1007	Data-Sheet-PCS350P-PCS400P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS400P (STANDBY) | 2206A-E13TAG3 | 440 | 352 | 438 | 350		
+khong-doc	1007	Data-Sheet-PCS350P-PCS400P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS350P | 3600 | 3100 | 1130 | 2150		
+khong-doc	1007	Data-Sheet-PCS350P-PCS400P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS400P | 3700 | 3100 | 1130 | 2150		
+khong-doc	1008	Data-Sheet-PCS450P-PCS500P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS450P (STANDBY) | 2506A-E15TAG1 | 495 | 396 | 563 | 450		
+khong-doc	1008	Data-Sheet-PCS450P-PCS500P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS500P (STANDBY) | 2506A-E15TAG2 | 550 | 440 | 563 | 450		
+khong-doc	1008	Data-Sheet-PCS450P-PCS500P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS450P | 3900 | 3390 | 1130 | 2230		
+khong-doc	1008	Data-Sheet-PCS450P-PCS500P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS500P | 3950 | 3390 | 1130 | 2230		
+khong-doc	1009	Data-Sheet-PCS600P-PCS750P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS600P (STANDBY) | 2806A-E18TAG1 | 660 | 528 | 687 | 550		
+khong-doc	1009	Data-Sheet-PCS600P-PCS750P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS650P (STANDBY) | 2806A-E18TAG2 | 710 | 568 | 687 | 550		
+khong-doc	1009	Data-Sheet-PCS600P-PCS750P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS700P (STANDBY) | 2806A-E18TTAG4 | 770 | 616 | 900 | 720		
+khong-doc	1009	Data-Sheet-PCS600P-PCS750P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS750P (STANDBY) | 2806A-E18TTAG5 | 825 | 660 | 900 | 720		
+khong-doc	1009	Data-Sheet-PCS600P-PCS750P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS600P | 4600 | 3400 | 1540 | 2240		
+khong-doc	1009	Data-Sheet-PCS600P-PCS750P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS650P | 4700 | 3400 | 1540 | 2240		
+khong-doc	1009	Data-Sheet-PCS600P-PCS750P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS700P | 4900 | 3400 | 1540 | 2240		
+khong-doc	1009	Data-Sheet-PCS600P-PCS750P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS750P | 5000 | 3400 | 1540 | 2240		
+khong-doc	1010	Data-Sheet-PCS745P-PCS800P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS745P (STANDBY) | 4006-23TAG2A | 815 | 652 | 825 | 660		
+khong-doc	1010	Data-Sheet-PCS745P-PCS800P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS800P (STANDBY) | 4006-23TAG3A | 890 | 712 | 938 | 750		
+khong-doc	1010	Data-Sheet-PCS745P-PCS800P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS745P | 6400 | 3990 | 1711 | 2300		
+khong-doc	1010	Data-Sheet-PCS745P-PCS800P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS800P | 6500 | 3990 | 1711 | 2300		
+khong-doc	1011	Data-Sheet-PCS910P-PCS1125P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS910P (STANDBY) | 4008TAG1A | 1000 | 800 | 875 | 700		
+khong-doc	1011	Data-Sheet-PCS910P-PCS1125P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS1000P (STANDBY) | 4008TAG2A | 1100 | 880 | 1100 | 880		
+khong-doc	1011	Data-Sheet-PCS910P-PCS1125P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS1125P (STANDBY) | 4008-30TAG3 | 1250 | 1000		
+khong-doc	1011	Data-Sheet-PCS910P-PCS1125P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS910P | 7400 | 4650 | 2050 | 2270		
+khong-doc	1011	Data-Sheet-PCS910P-PCS1125P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS1000P | 7500 | 4650 | 2050 | 2270		
+khong-doc	1011	Data-Sheet-PCS910P-PCS1125P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS1125P | 7800 | 4780 | 2200 | 2270		
+khong-doc	1012	Data-Sheet-PCS1250P-PCS1700P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS1250P (STANDBY) | 4012-46TWG2A | 1375 | 1100 | 1375 | 1097		
+khong-doc	1012	Data-Sheet-PCS1250P-PCS1700P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS1350P (STANDBY) | 4012-46TWG3A | 1485 | 1188 | 1500 | 1200		
+khong-doc	1012	Data-Sheet-PCS1250P-PCS1700P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS1500P (STANDBY) | 4012-46TAG2A | 1650 | 1320 | 1663 | 1330		
+khong-doc	1012	Data-Sheet-PCS1250P-PCS1700P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS1700P (STANDBY) | 4012-46TAG3A | 1890 | 1512 | 1875 | 1500		
+khong-doc	1012	Data-Sheet-PCS1250P-PCS1700P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS1250P | 8900 | 4730 | 1780 | 2450		
+khong-doc	1012	Data-Sheet-PCS1250P-PCS1700P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS1350P | 9000 | 4730 | 1980 | 2450		
+khong-doc	1012	Data-Sheet-PCS1250P-PCS1700P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS1500P | 10000 | 4990 | 2190 | 2510		
+khong-doc	1012	Data-Sheet-PCS1250P-PCS1700P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS1700P | 10600 | 5100 | 2160 | 2810		
+khong-doc	1013	Data-Sheet-PCS1860P-PCS2500P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS1860P (STANDBY) | 4016-61 TRG1 | 2020 | 1616		
+khong-doc	1013	Data-Sheet-PCS1860P-PCS2500P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS2000P (STANDBY) | 4016-61 TRG2 | 2250 | 1800		
+khong-doc	1013	Data-Sheet-PCS1860P-PCS2500P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS2250P (STANDBY) | 4016-61 TRG3 | 2500 | 2000		
+khong-doc	1013	Data-Sheet-PCS1860P-PCS2500P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS1860P | 13200 | 5710 | 2780 | 3510		
+khong-doc	1013	Data-Sheet-PCS1860P-PCS2500P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS2000P | 13200 | 5710 | 2780 | 3510		
+khong-doc	1013	Data-Sheet-PCS1860P-PCS2500P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS2250P | 13300 | 5710 | 2780 | 3510		
+khong-doc	1013	Data-Sheet-PCS1860P-PCS2500P.pdf	dòng máy có mã nhưng không dựng được bản ghi (không xác định được ô động cơ / đầu phát)	| PCS2500P | 13500 | 5710 | 2780 | 4100		
+mot-nguon	n1009	2806A-E18TAG1	cyl	6 In line	không NCC khác ghi ô này cho mã	
+mot-nguon	n1009	2806A-E18TAG1	compr	14.5:1	không NCC khác ghi ô này cho mã	
+drop	1002	PCS60P 1103A-33TG2	cyl	4 In line	bỏ (POWERCO_DROP)	| Number of Cylinder: | 3 In line | 3 In line | 4 In line

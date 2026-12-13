@@ -1,0 +1,216 @@
+IB2200019427#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|2806AE18TAG2|||PCS650P(PRIME)|2806AE18TAG2|650|520|625|500
+IB2200019427#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	allam-power|2806AE18TAG2|||RATEDOUTPUT||KVA|650|RATINGCLASSIFICATION|PRP
+IB2200101576#0	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	scania-engines|DC13506A||GROSSPOWER500500KVA
+IB2200101576#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	fg-wilson|2806AE18TAG1|||MINIMUMRATING|550KVA/440KW
+IB2300027073#3	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2300027073#3	-	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	lister-petter|TR2||TR2|TR2G1500FBI118KVAPRP50HZTR2G1500FSFBSAE4|118KVAPRP50HZ
+IB2300080302#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|4008TAG2A|||PCS1000P(PRIME)|4008TAG2A|1000|800|1000|800
+IB2300080302#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|400830TAG3|||PCS1125P(PRIME)|400830TAG3|1125|900
+IB2300080302#0	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	elcos|12M33G1250/5||GEBD1250/1125SS12501125BAUDOUIN12M33G1250/5W50°STAGE0E650X240X2821144210006762000
+IB2300080302#0	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	green-power-generators|12M33G1250/5|||GP1260|A/B|GP1260SM/B
+IB2300080302#0	-	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	elcos|16V2000G26F||GMVMT1100/1000BF11061005MTU16V2000G26FW50°STAGE0E450X200X2157646NOTANK
+IB2300080302#0	-	động cơ + đầu phát có thêm số tờ powerco	welland-power|4008TAG2A|TAL049E||53WP1100A01|1100|3|50|PERKINS|4008TAG2A|NONE|TROP|LEROYSOMER|TAL049E|VIEW
+IB2300080302#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	green-power-generators|400830TAG3|||GP1260|A/P|GP1260SM/P
+IB2300080302#0	-	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	cgm-italia|12M33G1250/5|||1150B||1150|920|1265|1012|12M33G1250/5|E|0|12|12708/948|0|B1700|10290|5000X2100X2600|C1500|16500|7800X2500X4000|70|QM3000|QA3000
+IB2300194512#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|2806AE18TTAG5|||PCS750P(PRIME)|2806AE18TTAG5|750|600|820|656
+IB2300194512#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	generatordieselchina|2806AE18TTAG5|||RP750D5/S|660/825|600/750|2806AE18TTAG5|1130/1507|DETAILS→
+IB2300217672#0	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	comappower|10V1600G10S|||COM563MTU|563KVA|450KW|520KVA|416KW|10V1600G10S/G70S|10|COM563MTU
+IB2300217672#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	voltgent|2806AE18TAG1|||P6053|550|440|605|484|2806AE18TAG1|FG33A450|FG100
+IB2300369012#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|4008TAG2A|||PCS1000P(PRIME)|4008TAG2A|1000|800|1000|800
+IB2300369012#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|400830TAG3|||PCS1125P(PRIME)|400830TAG3|1125|900
+IB2300369012#0	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	elcos|12M33G1250/5||GEBD1250/1125SS12501125BAUDOUIN12M33G1250/5W50°STAGE0E650X240X2821144210006762000
+IB2300369012#0	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	green-power-generators|12M33G1250/5|||GP1260|A/B|GP1260SM/B
+IB2300369012#0	-	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	elcos|16V2000G26F||GMVMT1100/1000BF11061005MTU16V2000G26FW50°STAGE0E450X200X2157646NOTANK
+IB2300369012#0	-	động cơ + đầu phát có thêm số tờ powerco	welland-power|4008TAG2A|TAL049E||53WP1100A01|1100|3|50|PERKINS|4008TAG2A|NONE|TROP|LEROYSOMER|TAL049E|VIEW
+IB2300369012#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	green-power-generators|400830TAG3|||GP1260|A/P|GP1260SM/P
+IB2300369012#0	-	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	cgm-italia|12M33G1250/5|||1150B||1150|920|1265|1012|12M33G1250/5|E|0|12|12708/948|0|B1700|10290|5000X2100X2600|C1500|16500|7800X2500X4000|70|QM3000|QA3000
+IB2400058723#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|2806AE18TAG2|||PCS650P(PRIME)|2806AE18TAG2|650|520|625|500
+IB2400058723#0	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	genmac|6M33G825/5||EXPERTG750BO8257506M33G825/51500DIESEL619609008QTVA73203800132022005900
+IB2400058723#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|2806AE18TAG2||EXPERTG650PO7206702806AE18TAG21500DIESEL6181309009QTVA73203500153622754680
+IB2400058723#0	-	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	green-power-generators|TWD1683GE|||GP730A/VSV|GP730S/VSV
+IB2400058723#1	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|400623TAG3A|||PCS800P(PRIME)|400623TAG3A|800|640|844|675
+IB2400058723#1	+	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	agg-power|4008TAG1A||900/720
+IB2400058723#1	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|400623TAG3A||ZEUSG800PO860800400623TAG3A1500DIESEL6229004003QTVA73204000210021006230
+IB2400058723#1	-	dòng bảng cũ n2001+ bỏ (bảng thay bằng tờ)	powerco-systems|4008TAG1A||PCS910P(PRIME)4008TAG1A910728884707
+IB2400073944#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|2806AE18TTAG5|||PCS750P(PRIME)|2806AE18TTAG5|750|600|820|656
+IB2400073944#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|400623TAG3A|||PCS800P(PRIME)|400623TAG3A|800|640|844|675
+IB2400073944#0	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	elcos|12M26G900/5||GEBD900/810SS900880810800BAUDOUIN12M26G900/5W50°STAGE0E570X225X26291329007731250
+IB2400073944#0	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	cgm-italia|400623TA2A|||750P||750|600|825|660|2806AE18TTAG5|E|0|6|866/646|118|400|B750|5630|3450X1550X2300|C800|7680|5450X2200X2650|70|QM1000|QA1000
+IB2400073944#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	elcos|400623TAG3A||GEPK880/800SS880940800845PERKINS400623TAG3AW40°STAGE0E570X225X26283449007731250
+IB2400073944#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	coelmo|2806AE18TTAG5||POTENZAPRP(KVA)750POTENZAPRP(KW)600
+IB2400073944#0	-	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	cgm-italia|12M26G900/5|||800B||800|640|880|704|6M31G900/5|E|0|8|937/699|400|B800|6970|4100X2010X2400|C800|8640|5450X2200X2650|70|QM1000|QA1000
+IB2400073944#0	-	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	tecnogen|QSK23G3|||CU901TSX|880|800|1000|910|QSK23G3|E|6|23100|682|776|111|125,7|T|AUS7310|ACP7320|75|1300|555|220|230|9400
+IB2400127023#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A11G1|||PCS8P(PRIME)|403A11G1|9|72
+IB2400127023#0	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|403A11G1||PCS8P(PRIME)403A11G1972N/AN/A
+IB2400333602#0	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	scania-engines|DC13505A||GROSSPOWER350350KVA
+IB2400333602#0	-	dòng bảng cũ n2001+ bỏ (bảng thay bằng tờ)	powerco-systems|2206AE13TAG2||PCS350P(PRIME)2206AE13TAG2350280400320
+IB2400362865#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|1106A70TG1|||PCS135P(PRIME)|1106A70TG1|135|108
+IB2400362865#0	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|1106A70TG1||PCS135P(PRIME)1106A70TG1135108N/AN/A
+IB2400365165#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A11G1|||PCS8P(PRIME)|403A11G1|9|72
+IB2400365165#0	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|403A11G1||PCS8P(PRIME)403A11G1972N/AN/A
+IB2400367398#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|1506AE88TAG3|||PCS250P(PRIME)|1506AE88TAG3|250|200|290|230
+IB2400367398#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|1506AE88TAG4|||PCS275P(PRIME)|1506AE88TAG4|275|220|315|250
+IB2400367398#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	welland-power|1506AE88TAG3|UCDI274K1||53WP0275B00|275|3|50|PERKINS|1506AE88TAG3|NONE|TROP|STAMFORD|UCDI274K1|VIEW
+IB2400367398#0	-	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	agg-power|6LTAA89G2||250/200
+IB2400444280#0	+	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	allam-power|2206AE13TAG2|||RATEDOUTPUT||KVA|350|RATINGCLASSIFICATION|PRP
+IB2400444280#0	-	dòng bảng cũ n2001+ bỏ (bảng thay bằng tờ)	powerco-systems|2206AE13TAG2||PCS350P(PRIME)2206AE13TAG2350280400320
+IB2400453053#0	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	welland-power|KTA19G4|S5L1DD41||53WC0550B00|565|3|50|CUMMINS|KTA19G4|NONE|TROP|STAMFORD|S5L1DD41|VIEW
+IB2400453053#0	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	cgm-italia|6M21G6D5/S|||V500B||500|400|550|440|6M21G6D5/S|E|5|6|5845/436|400|B400|3390|2950X1550X2100|C500|5140|4850X1820X2550|69|QM500|QA500
+IB2400453053#0	-	dòng bảng cũ n2001+ bỏ (bảng thay bằng tờ)	powerco-systems|2806AE18TAG1||PCS600P(PRIME)2806AE18TAG1600480625500
+IB2400453053#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	fg-wilson|2806AE18TAG1|||MINIMUMRATING|550KVA/440KW
+IB2400457172#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A11G1|||PCS8P(PRIME)|403A11G1|9|72
+IB2400457172#0	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|403A11G1||PCS8P(PRIME)403A11G1972N/AN/A
+IB2400496799#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|1206AE70TTAG2|||PCS225P(PRIME)|1206AE70TTAG2|225|180|235|188
+IB2400496799#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|1506AE88TAG2|||PCS225P(PRIME)|1506AE88TAG2|225|180|250|200
+IB2400496799#0	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|1206AE70TTAG2||PCS225P(PRIME)1206AE70TTAG2225180235188
+IB2400496799#0	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|1506AE88TAG2||PCS225P(PRIME)1506AE88TAG2225180250200
+IB2400496799#1	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|1506AE88TAG3|||PCS250P(PRIME)|1506AE88TAG3|250|200|290|230
+IB2400496799#1	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|1506AE88TAG4|||PCS275P(PRIME)|1506AE88TAG4|275|220|315|250
+IB2400496799#1	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	allam-power|1506AE88TAG3|||RATEDOUTPUT||KVA|250|RATINGCLASSIFICATION|PRP
+IB2400496799#1	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	cps-generators|1506AE88TAG4||AP275S275KVA3PHCANOPIEDDIESELGENERATORPOWEREDBYPERKINS1506AE88TAG4
+IB2400514819#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144
+IB2400514819#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423
+IB2400542354#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2400542354#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	agg-power|403A15G1||P15D5INDUSTRIALRANGEPOWEREDBYPERKINS
+IB2400577020#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2400577020#1	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|1206AE70TTAG2|||PCS225P(PRIME)|1206AE70TTAG2|225|180|235|188
+IB2400577020#1	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|1506AE88TAG2|||PCS225P(PRIME)|1506AE88TAG2|225|180|250|200
+IB2400577020#1	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|1206AE70TTAG2||PCS225P(PRIME)1206AE70TTAG2225180235188
+IB2400577020#1	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|1506AE88TAG2||PCS225P(PRIME)1506AE88TAG2225180250200
+IB2500017038#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|1506AE88TAG2|||PCS225P(PRIME)|1506AE88TAG2|225|180|250|200
+IB2500017038#0	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|1506AE88TAG2||PCS225P(PRIME)1506AE88TAG2225180250200
+IB2500039578#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|2806AE18TAG2|||PCS650P(PRIME)|2806AE18TAG2|650|520|625|500
+IB2500039578#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|2806AE18TAG1|||PCS600P(PRIME)|2806AE18TAG1|600|480|625|500
+IB2500039578#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	allam-power|2806AE18TAG2|||RATEDOUTPUT||KVA|650|RATINGCLASSIFICATION|PRP
+IB2500039578#0	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|2806AE18TAG1||PCS600P(PRIME)2806AE18TAG1600480625500
+IB2500118275#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2500118275#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144
+IB2500118275#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423
+IB2500118275#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	welland-power|403A15G1|S0L2G1||53WP0015A00|14|3|50|PERKINS|403A15G1|NONE|TROP|STAMFORD|S0L2G1|VIEW
+IB2500118283#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2500118283#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144
+IB2500118283#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423
+IB2500118283#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	agg-power|403A15G1||P15D5INDUSTRIALRANGEPOWEREDBYPERKINS
+IB2500118294#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2500118294#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144
+IB2500118294#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423
+IB2500118294#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	welland-power|403A15G1|S0L2G1||53WP0015A00|14|3|50|PERKINS|403A15G1|NONE|TROP|STAMFORD|S0L2G1|VIEW
+IB2500159012#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|2506AE15TAG2|||PCS500P(PRIME)|2506AE15TAG2|500|400|500|400
+IB2500159012#0	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	genmac|6M33G660/5||EXPERTG600BO6606006M33G660/51500DIESEL6196090010QTVA73203800132022005700
+IB2500159012#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|2506AE15TAG2||EXPERTG500PO5205002506AE15TAG21500DIESEL61500090012QTVA73203550126022004050
+IB2500159012#0	-	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	cps-generators|DC13072A||AS500S500KVA3PHCANOPIEDDIESELGENERATORWITHSCANIAENGINEDC13072A0214
+IB2500167533#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|1206AE70TTAG2|||PCS225P(PRIME)|1206AE70TTAG2|225|180|235|188
+IB2500167533#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|1506AE88TAG2|||PCS225P(PRIME)|1506AE88TAG2|225|180|250|200
+IB2500167533#0	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|1206AE70TTAG2||PCS225P(PRIME)1206AE70TTAG2225180235188
+IB2500167533#0	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|1506AE88TAG2||PCS225P(PRIME)1506AE88TAG2225180250200
+IB2500198459#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144
+IB2500198459#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423
+IB2500280002#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2500280002#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144
+IB2500280002#0	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	elcos|3TNV88||GEYA017\015TLC17191517YANMAR3TNV88W50°STAGE3AM195X90X1808756002315725
+IB2500280002#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|403A15G1||DUPLEXG13PO1413403A15G11500DIESEL3149610035QFIAG450014006601360423
+IB2500280002#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	elcos|403A15G2||GEPK017/015SS17191517PERKINS403A15G2W50°STAGE0M175X90X140667110365820
+IB2500280002#0	-	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	denyo|V2203K3A||130/150KVA
+IB2500280002#1	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144
+IB2500280002#1	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423
+IB2500314001#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A11G1|||PCS8P(PRIME)|403A11G1|9|72
+IB2500314001#0	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|403A11G1||PCS8P(PRIME)403A11G1972N/AN/A
+IB2500323621#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2500323621#0	+	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	welland-power|403A15G2|TAL042A||51WP0017A01|14|1|50|PERKINS|403A15G2|NONE|TROP|LEROYSOMER|TAL042A|VIEW
+IB2500323621#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423
+IB2500323621#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	fg-wilson|404A22G1|||MINIMUMRATING|15KVA/15KW
+IB2500376934#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A11G1|||PCS8P(PRIME)|403A11G1|9|72
+IB2500376934#0	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|403A11G1||PCS8P(PRIME)403A11G1972N/AN/A
+IB2500390999#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2500390999#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144
+IB2500390999#0	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	elcos|3TNV88F||GEYAS5017/015SS17171515YANMAR3TNV88FW50°STAGE5M175X90X140630110435820
+IB2500390999#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	elcos|403A15G2||GEPK017/015SS17191517PERKINS403A15G2W50°STAGE0M175X90X140667110365820
+IB2500390999#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	agg-power|403A15G1||P15D5INDUSTRIALRANGEPOWEREDBYPERKINS
+IB2500390999#0	-	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	tecnogen|403D15G|||PK15MSX**|14,3|13|17|15,5|403D15G|M|3|1496|12|14,4|2,6|3,0|N|AUS731017|ACP7320|65|75|150|80|125|585
+IB2500400828#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|4008TAG2A|||PCS1000P(PRIME)|4008TAG2A|1000|800|1000|800
+IB2500400828#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|400830TAG3|||PCS1125P(PRIME)|400830TAG3|1125|900
+IB2500400828#0	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	green-power-generators|12M33G1250/5|||GP1260|A/B|GP1260SM/B
+IB2500400828#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	welland-power|4008TAG2A|S6L1DE41||53WP1100A00|1123|3|50|PERKINS|4008TAG2A|NONE|TROP|STAMFORD|S6L1DE41|VIEW
+IB2500400828#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	green-power-generators|400830TAG3|||GP1260|A/P|GP1260SM/P
+IB2500400828#0	-	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	cgm-italia|12M33G1250/5|||1150B||1150|920|1265|1012|12M33G1250/5|E|0|12|12708/948|0|B1700|10290|5000X2100X2600|C1500|16500|7800X2500X4000|70|QM3000|QA3000
+IB2500415487#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2500415487#0	+	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	welland-power|403A15G2|TAL042A||51WP0017A01|14|1|50|PERKINS|403A15G2|NONE|TROP|LEROYSOMER|TAL042A|VIEW
+IB2500415487#0	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	elcos|3TNV88F||GEYAS5017/015SS17171515YANMAR3TNV88FW50°STAGE5M175X90X140630110435820
+IB2500415487#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	elcos|403A15G2||GEPK017/015SS17191517PERKINS403A15G2W50°STAGE0M175X90X140667110365820
+IB2500415487#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423
+IB2500415487#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	fg-wilson|404A22G1|||MINIMUMRATING|15KVA/15KW
+IB2500415487#1	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144
+IB2500415487#1	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	elcos|403A15G2||GEPK017/015SS17191517PERKINS403A15G2W50°STAGE0M175X90X140667110365820
+IB2500419471#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2500419471#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	agg-power|403A15G1||P15D5INDUSTRIALRANGEPOWEREDBYPERKINS
+IB2500460613#1	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2500460613#1	-	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	lister-petter|TR2||TR2|TR2G1500FBI118KVAPRP50HZTR2G1500FSFBSAE4|118KVAPRP50HZ
+IB2500480924#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A11G1|||PCS8P(PRIME)|403A11G1|9|72
+IB2500480924#0	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|403A11G1||PCS8P(PRIME)403A11G1972N/AN/A
+IB2500483608#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2500483608#0	+	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	welland-power|403A15G2|TAL042A||51WP0017A01|14|1|50|PERKINS|403A15G2|NONE|TROP|LEROYSOMER|TAL042A|VIEW
+IB2500483608#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423
+IB2500483608#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	fg-wilson|404A22G1|||MINIMUMRATING|15KVA/15KW
+IB2500498271#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144
+IB2500498271#0	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	genmac|KDI1903M||DUPLEXG21KOE32119KDI1903M1500DIESEL3164910029QFIAG450014006601360464
+IB2500498271#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423
+IB2500498271#0	-	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	hgi-generators|D1703|||OUTPUTPOWER|128KW(160KVA)
+IB2500498331#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2500498331#0	+	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	welland-power|403A15G2|TAL042A||51WP0017A01|14|1|50|PERKINS|403A15G2|NONE|TROP|LEROYSOMER|TAL042A|VIEW
+IB2500498331#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423
+IB2500498331#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	fg-wilson|404A22G1|||MINIMUMRATING|15KVA/15KW
+IB2500500319#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A11G1|||PCS8P(PRIME)|403A11G1|9|72
+IB2500500319#0	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|403A11G1||PCS8P(PRIME)403A11G1972N/AN/A
+IB2500500319#1	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2500500319#1	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144
+IB2500500319#1	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423
+IB2500500319#1	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	agg-power|403A15G1||P15D5INDUSTRIALRANGEPOWEREDBYPERKINS
+IB2500531255#1	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|1104A44TG2|||PCS80P(PRIME)|1104A44TG2|80|64|90|72
+IB2500531255#1	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	elcos|N45TE1F||GEAI3A088/080SS8880FPTN45TE1FW50°STAGE3AE260X110X16815032501666125
+IB2500531255#1	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	elcos|1104A44TG2||GEPK088/080SS881008090PERKINS1104A44TG2W50°STAGE0M260X110X16815272501866125
+IB2500536474#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2500536474#0	+	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	welland-power|403A15G2|TAL042A||51WP0017A01|14|1|50|PERKINS|403A15G2|NONE|TROP|LEROYSOMER|TAL042A|VIEW
+IB2500536474#0	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	elcos|3TNV88F||GEYAS5017/015SS17171515YANMAR3TNV88FW50°STAGE5M175X90X140630110435820
+IB2500536474#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	elcos|403A15G2||GEPK017/015SS17191517PERKINS403A15G2W50°STAGE0M175X90X140667110365820
+IB2500536474#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423
+IB2500536474#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	fg-wilson|404A22G1|||MINIMUMRATING|15KVA/15KW
+IB2500598824#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2500598824#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144
+IB2500598824#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423
+IB2500598824#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	agg-power|403A15G1||P15D5INDUSTRIALRANGEPOWEREDBYPERKINS
+IB2500598824#1	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144
+IB2500598824#1	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	genmac|4TNV88BGMF||DUPLEXG20YOE320184TNV88BGMF1500DIESEL4219010028QFIAG450014006601360459
+IB2500598824#1	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423
+IB2500598824#1	-	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	fg-wilson|404D22G1|||MINIMUMRATING|165KVA/132KW
+IB2600027651#1	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|1104A44TG1|||PCS65P(PRIME)|1104A44TG1|65|52|74|592
+IB2600027651#1	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|1104A44TG1||PCS65P(PRIME)1104A44TG1655274592
+IB2600075436#1	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|1506AE88TAG2|||PCS225P(PRIME)|1506AE88TAG2|225|180|250|200
+IB2600075436#1	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|1506AE88TAG2||PCS225P(PRIME)1506AE88TAG2225180250200
+IB2600112737#1	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|1506AE88TAG2|||PCS225P(PRIME)|1506AE88TAG2|225|180|250|200
+IB2600112737#1	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|1506AE88TAG2||PCS225P(PRIME)1506AE88TAG2225180250200
+IB2600260970#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2600260970#0	+	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	welland-power|403A15G2|TAL042A||51WP0017A01|14|1|50|PERKINS|403A15G2|NONE|TROP|LEROYSOMER|TAL042A|VIEW
+IB2600260970#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423
+IB2600260970#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	fg-wilson|404A22G1|||MINIMUMRATING|15KVA/15KW
+IB2600280799#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A11G1|||PCS8P(PRIME)|403A11G1|9|72
+IB2600280799#0	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|403A11G1||PCS8P(PRIME)403A11G1972N/AN/A
+IB2600307179#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A11G1|||PCS8P(PRIME)|403A11G1|9|72
+IB2600307179#0	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|403A11G1||PCS8P(PRIME)403A11G1972N/AN/A
+IB2600307179#1	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2600307179#1	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	welland-power|403A15G1|S1L2J1||51WP0015A00|13|1|50|PERKINS|403A15G1|NONE|TROP|STAMFORD|S1L2J1|VIEW
+IB2600327799#1	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|1506AE88TAG2|||PCS225P(PRIME)|1506AE88TAG2|225|180|250|200
+IB2600327799#1	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|1506AE88TAG2||PCS225P(PRIME)1506AE88TAG2225180250200
+IB2600327799#2	+	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	allam-power|2206AE13TAG2|||RATEDOUTPUT||KVA|350|RATINGCLASSIFICATION|PRP
+IB2600327799#2	-	dòng bảng cũ n2001+ bỏ (bảng thay bằng tờ)	powerco-systems|2206AE13TAG2||PCS350P(PRIME)2206AE13TAG2350280400320
+IB2600395994#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|400623TAG3A|||PCS800P(PRIME)|400623TAG3A|800|640|844|675
+IB2600395994#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|4008TAG1A|||PCS910P(PRIME)|4008TAG1A|910|728|884|707
+IB2600395994#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	elcos|400623TAG3A||GEPK880/800SS880940800845PERKINS400623TAG3AW40°STAGE0E570X225X26283449007731250
+IB2600395994#0	-	dòng bảng cũ n2001+ bỏ, tổ máy vào lại bằng dòng tờ mới	powerco-systems|4008TAG1A||PCS910P(PRIME)4008TAG1A910728884707
+IB2600477305#0	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104
+IB2600477305#0	+	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	welland-power|403A15G2|TAL042A||51WP0017A01|14|1|50|PERKINS|403A15G2|NONE|TROP|LEROYSOMER|TAL042A|VIEW
+IB2600477305#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	welland-power|403A15G2|S1L2J1||51WP0017A00|15|1|50|PERKINS|403A15G2|NONE|TROP|STAMFORD|S1L2J1|VIEW
+IB2600477305#0	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	fg-wilson|404A22G1|||MINIMUMRATING|15KVA/15KW
+IB2600477305#1	+	dòng tờ powerco mới (n1001+) vào	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144
+IB2600477305#1	+	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	elcos|404J22G||GEPKS5021/020SS21272024PERKINS404J22GW50°STAGE5M175X90X140737110286032
+IB2600477305#1	-	động cơ có thêm số tờ powerco (điểm khoá động cơ / trần mỗi động cơ)	elcos|403A15G2||GEPK017/015SS17191517PERKINS403A15G2W50°STAGE0M175X90X140667110365820
+IB2600477305#1	-	ranh top 30 (lượt có dòng powerco / động cơ powerco vào, ra)	stephill|V2203|||OUTPUT:|190KVA/152KW
