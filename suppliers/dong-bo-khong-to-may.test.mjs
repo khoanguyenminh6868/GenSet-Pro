@@ -63,6 +63,8 @@ test("the strictest over every line: another row naming the set's maker makes it
     "Động cơ: không cần cùng hãng với tổ máy",
     "● 15 điểm: Hãng sản xuất động cơ cùng hãng với tổ máy",
   ).of, "parts");
+  // a lot's text that lost its labels: the set's maker asked of a part that cannot be told → not clear (IB2200026268)
+  assert.equal(of("Nằm trên máy và trên ATS", "Cùng thương hiệu với hãng sản xuất tổ máy").of, "unclear");
   // another genset of the tender: its own rows
   assert.equal(BP.brandSyncOf(["Máy 10 kVA: Tính đồng bộ: Động cơ và đầu phát cùng một hãng sản xuất", "Máy 500 kVA: Động cơ - hãng: Cùng nhà sản xuất tổ máy"].join("\n")).of, "parts");
 });

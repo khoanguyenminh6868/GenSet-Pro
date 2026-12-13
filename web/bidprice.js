@@ -409,7 +409,10 @@
     // A line asking a part of the set's maker's make, of the genset (unit) of line `at` or of no unit: the line (verbatim) or null.
     // A part named on it or on the row label above; not a bidder's qualification ("Nhà thầu là hãng sản xuất tổ máy hoặc đại lý"),
     // the website the brand is shown on, a scoring criterion, a way of a choice, "không cùng", an ATS / canopy row.
+    // { row, part }: `part` false when no part can be told (a lot's text that lost its labels: "Nằm trên máy và trên ATS" / "Cùng
+    // thương hiệu với hãng sản xuất tổ máy", IB2200026268): whose make is asked is not clear; a row with a part comes first.
     const setMakerRow = (at) => {
+      let loose = null;
       for (let k = 0; k < lines.length; k++) {
         if (ofChoice[k] || !SET_MAKER_ASK.test(lines[k].replace(SET_SITE, " "))) continue;
         if (unitOf[k] && unitOf[at] && unitOf[k] !== unitOf[at]) continue;
@@ -418,12 +421,14 @@
         // ("Yêu cầu kỹ thuật động cơ" over "Hãng sản xuất: Cùng nhà sản xuất tổ máy", IB2400249622)
         let ctx = `${row(k) ? "" : lines[k - 1] || ""} ${lines[k]}`;
         for (let j = k - 1; !SYNC_PARTS.some(([, r]) => r.test(ctx)) && j >= Math.max(0, k - 20); j--) if (lines[j].trim().length <= 50 && SYNC_PARTS.some(([, r]) => r.test(lines[j]))) ctx += ` ${lines[j]}`;
-        if (!SYNC_PARTS.some(([, r]) => r.test(ctx)) || SET_MAKER_NOT.test(lines[k]) || SYNC_NOT.test(lines[k]) || SYNC_SCORE.test(flat(k - 2, k + 2)) || SYNC_CHOICE.test(flat(k - 3, k + 1))) continue;
+        if (SET_MAKER_NOT.test(lines[k]) || SYNC_NOT.test(lines[k]) || SYNC_SCORE.test(flat(k - 2, k + 2)) || SYNC_CHOICE.test(flat(k - 3, k + 1))) continue;
         // A row of a table glued into one long line: the words around the ask, verbatim.
         const l = lines[k].trim(), m = SET_MAKER_ASK.exec(l);
-        return l.length <= 300 || !m ? l : l.slice(Math.max(0, m.index - 120), m.index + m[0].length + 120).trim();
+        const said = l.length <= 300 || !m ? l : l.slice(Math.max(0, m.index - 120), m.index + m[0].length + 120).trim();
+        if (SYNC_PARTS.some(([, r]) => r.test(ctx))) return { row: said, part: true };
+        loose ??= { row: said, part: false };
       }
-      return null;
+      return loose;
     };
     for (let i = 0; i < lines.length; i++) {
       // The lines the clause may run over: the line before and three after (two-column tables of the HSMT), but not past
@@ -487,8 +492,9 @@
         // The strictest over every line of the text (soát #1591, Khoa 13/12/2026 "không yêu cầu về hãng tổ máy thì xưởng TQ vẫn
         // ok": asked on ANY line, it applies): another row of the same genset naming the set's maker ("Động cơ: cùng thương hiệu
         // với hãng sản xuất tổ máy", "Hãng sản xuất động cơ là hãng sản xuất tổ máy phát điện") makes it "genset".
-        const setRow = of === "genset" ? null : setMakerRow(i);
-        if (setRow) of = "genset";
+        // A row of no part that can be told: "unclear" (listed, read as before), not "parts".
+        const found = of === "genset" ? null : setMakerRow(i), setRow = found && (found.part || of === "parts") ? found.row : null;
+        if (setRow) of = found.part ? "genset" : "unclear";
         return { need: Math.min(need, parts.length), parts, quote, text: seg.trim().slice(0, 400), of, ...(setRow ? { setRow, ...(setRow !== quote ? { rows: [quote, setRow] } : {}) } : {}) };
        }
       }
