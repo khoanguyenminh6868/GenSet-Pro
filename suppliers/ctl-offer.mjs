@@ -16,11 +16,12 @@ const CAT_ = () => globalThis.GenbidCatalog;
 const keyOf = (s) => CAT_().keyOf(String(s || ""));
 // The controller models a line names, as catalog.js reads them.
 const LINE_KEYS = new Map();
-const namesCtl = (line, key) => {
+const lineKeys = (line) => {
   const l = String(line || "");
   if (!LINE_KEYS.has(l)) { if (LINE_KEYS.size > 200000) LINE_KEYS.clear(); LINE_KEYS.set(l, new Set(CAT_().controllersIn(l).filter((x) => x.model).map((x) => keyOf(x.model)))); }
-  return LINE_KEYS.get(l).has(key);
+  return LINE_KEYS.get(l);
 };
+const squash = (s) => String(s || "").normalize("NFKC").toLowerCase().replace(/[^a-z0-9]/g, "");
 const words = (s) => String(s || "").split(/[\s|:;,()/·]+/).filter(Boolean);
 
 // built: CAT.build(suppliers); sup: Map id → record; sourcesDir: suppliers/sources (or a test folder).
@@ -40,6 +41,9 @@ export function ctlOfferIndex({ built, sup, sourcesDir }) {
     if (u.genset) m.set(keyOf(u.genset), e.key);
   }
   const machinesOf = (id, n) => pages.get(`${id}|${Number(n)}`) || new Set();
+  // One machine on the page: one engine, at most one genset name (catalog.js may read the same set twice, with and without its
+  // genset name: ade-power [2004] "C550D5").
+  const oneMachine = (ms) => { const e = new Set(), g = new Set(); for (const m of ms) { const [ek, gk] = m.split("|"); e.add(ek); if (gk) g.add(gk); } return ms.size > 0 && e.size === 1 && g.size <= 1 ? { ek: [...e][0], gk: [...g][0] || "" } : null; };
   // The lines of a page that name a controller, each with the keys it names (read once per page: catalog.js controllersIn is
   // slow and candidates asks the same page for every row of it).
   const ctlLinesOf = (id, n) => {
@@ -47,9 +51,15 @@ export function ctlOfferIndex({ built, sup, sourcesDir }) {
     if (!texts.has(k)) {
       const f = path.join(sourcesDir, String(id), `${Number(n)}.md`);
       const lines = fs.existsSync(f) ? fs.readFileSync(f, "utf8").split("\n") : [];
-      texts.set(k, lines.flatMap((line) => { const keys = new Set(CAT_().controllersIn(line).filter((x) => x.model).map((x) => keyOf(x.model))); return keys.size ? [{ line, keys }] : []; }));
+      texts.set(k, lines.map((line) => ({ line, keys: new Set(CAT_().controllersIn(line).filter((x) => x.model).map((x) => keyOf(x.model))), sq: squash(line) })));
     }
     return texts.get(k);
+  };
+  // Does a line name the entry? As catalog.js reads it, or the words the supplier wrote (controllers.mjs keeps them in `text`:
+  // "PowerCommand 2.2" catalog.js does not read alone), at least 5 letters / digits.
+  const says = (entry, key) => {
+    const w = squash(entry.text || entry.model);
+    return (line, keys = null, sq = null) => (keys || lineKeys(line)).has(key) || (w.length >= 5 && (sq ?? squash(line)).includes(w));
   };
   // Does the line name a machine (engine / genset code of this supplier) other than the row's?
   const namesOther = (id, line, mine) => {
@@ -62,16 +72,19 @@ export function ctlOfferIndex({ built, sup, sourcesDir }) {
   const classify = (row, entry) => {
     const key = keyOf(entry?.model), id = row?.supplierId, s = sup.get(id);
     if (!key || !s) return { kind: "general" };
+    const say = says(entry, key);
     const rowText = [row.line, ...(row.lines?.rows || [])].filter(Boolean);
-    if (rowText.some((l) => namesCtl(l, key))) return { kind: "row", n: Number(row.n), line: rowText.find((l) => namesCtl(l, key)) };
+    if (rowText.some((l) => say(l))) return { kind: "row", n: Number(row.n), line: rowText.find((l) => say(l)) };
     const n = Number(row.n), tables = (s.specTables || []).filter((t) => Number(t.n) === n && (!row.line || (t.rows || []).includes(row.line) || (t.header || []).includes(row.line)));
-    const head = tables.flatMap((t) => [t.title, ...(t.header || [])]).find((l) => namesCtl(l, key));
+    const head = tables.flatMap((t) => [t.title, ...(t.header || [])]).find((l) => say(l));
     if (head) return { kind: "range", n, line: head };
     const mach = machinesOf(id, n), mine = new Set([...mach].flatMap((x) => x.split("|")).filter(Boolean));
     const own = new Set([row.engineKey, keyOf(row.genset || "")].filter(Boolean));
-    const hits = Number.isFinite(n) ? ctlLinesOf(id, n).filter((x) => x.keys.has(key)).map((x) => x.line) : [];
+    // The page's own lines: its saved source, and the rows of its saved tables (a one-model sheet).
+    const pageRows = Number.isFinite(n) ? (s.specTables || []).filter((t) => Number(t.n) === n).flatMap((t) => t.rows || []) : [];
+    const hits = Number.isFinite(n) ? [...ctlLinesOf(id, n).filter((x) => say(x.line, x.keys, x.sq)).map((x) => x.line), ...pageRows.filter((l) => say(l))] : [];
     if (hits.length) {
-      if (mach.size === 1) return { kind: "page", n, line: hits[0] };
+      if (oneMachine(mach)) return { kind: "page", n, line: hits[0] };
       const range = hits.find((l) => RANGE_WORDS.test(l) && !namesOther(id, l, own.size ? own : mine));
       if (range) return { kind: "range", n, line: range };
       const other = hits.find((l) => namesOther(id, l, own.size ? own : mine));
@@ -79,10 +92,12 @@ export function ctlOfferIndex({ built, sup, sourcesDir }) {
     }
     // Elsewhere: the entry's own pages. A one-machine page of another machine (or a line naming another machine) is "máy khác".
     for (const m of (entry.src || []).map(Number)) {
-      const ms = machinesOf(id, m);
-      if (ms.size === 1 && m !== n) {
-        const [only] = ms, [ek, gk] = only.split("|");
-        const same = own.size ? (row.engineKey ? row.engineKey === ek : true) && (!gk || !row.genset || keyOf(row.genset) === gk) : false;
+      const one = m !== n ? oneMachine(machinesOf(id, m)) : null;
+      if (one) {
+        // The same machine only when both name the same genset (an engine is in many gensets: ade-power [2004] C550D5 is not the
+        // QSZ13-G10 set of [2152]); the row's genset from the row, else from its own one-machine page.
+        const rowG = keyOf(row.genset || "") || oneMachine(mach)?.gk || "";
+        const same = !!one.gk && rowG === one.gk && (!row.engineKey || row.engineKey === one.ek);
         if (same) return { kind: "page", n: m, line: entry.line };
         return { kind: "other", n: m, line: entry.line };
       }
