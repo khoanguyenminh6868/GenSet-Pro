@@ -4175,7 +4175,7 @@ HSMT đòi THƯƠNG HIỆU ${GROUP_NAME[origin]}, không nói nơi sản xuất 
       `- catalog.md không đủ cấu hình hãng ${hints.trait.engineMake}: làm bước 4, chỉ tìm tổ máy động cơ ${hints.trait.engineMake}.`, ""] : []),
     ...(hints.trait?.controllers?.length ? [`## Bộ điều khiển HSMT nêu đích danh: ${hints.trait.controllers.map((x) => `${x.term} (${x.makeName})`).join(", ")}`,
       ...hints.trait.controllers.map((x) => `HSMT ghi: "${x.line}"`),
-      `- Ưu tiên cấu hình có đúng bộ điều khiển đó (dòng catalog.md có lý do "có bộ điều khiển … HSMT nêu"). Code tự ghi yêu cầu "Bộ điều khiển … (HSMT nêu đích danh)" và tự kiểm tra cho từng cấu hình (đừng tự viết check này): bộ điều khiển khác là KHÔNG ĐẠT ở bộ điều khiển (vẫn hiện, xếp sau). Từ này KHÔNG giới hạn hãng động cơ.`, ""] : []),
+      `- Ưu tiên cấu hình có đúng bộ điều khiển đó (dòng catalog.md có lý do "có bộ điều khiển … HSMT nêu"). Code tự ghi yêu cầu "Bộ điều khiển … (HSMT nêu đích danh)" và tự kiểm tra cho từng cấu hình (đừng tự viết check này): bộ điều khiển khác là KHÔNG ĐẠT ở bộ điều khiển nên cấu hình bị BỎ khỏi danh sách (Khoa 13/12/2026); HSMT ghi "… hoặc tương đương" cạnh từ đó thì bộ điều khiển khác là chưa rõ (NCC chứng minh tương đương). Từ này KHÔNG giới hạn hãng động cơ.`, ""] : []),
     // Yêu cầu khác (Khoa, 2026-11-01): typed on the web next to Gợi ý / Tìm NCC, checked like the HSMT's requirements.
     ...(extraOf(reqData) ? ["## Yêu cầu khác (người dùng nhập trên web, bắt buộc kiểm tra như yêu cầu của HSMT)", extraOf(reqData), ""] : []),
     "## Thông số kỹ thuật theo phân tích (chỉ để định hướng, trích dẫn phải lấy từ hsmt.txt)",
@@ -4826,7 +4826,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
   // (1) a term of one engine make in the engine requirements → only engines of that make (below, before the cut to
   // MAX_CONFIGS; rankConfigs lifts the ceiling per make for it); "… hoặc tương đương" filters nothing (câu 3: the make only
   // scores in candidates). (5) a controller term → one requirement of the code's own per term, checked per configuration
-  // (câu 2 (a): a configuration without it is "không đạt" at the controller, ranked after, still shown); the engine make is
+  // (câu 2 (a): a configuration without it is "không đạt" at the controller; since bo-khong-dat 13/12/2026 dropNotMet drops it,
+  // and "… hoặc tương đương" makes another controller "chưa rõ"); the engine make is
   // not filtered.
   const trait = ET.filterOf(technicalPart(hsmtText || ""));
   // The code's own, of an earlier check or copied by the agent from it (its byCode taken away), go before they are written again.
@@ -5376,12 +5377,15 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
         const base = { item: TRAIT_CTL_ITEM(t.term), requirement: `Bộ điều khiển có ${t.term} (của ${t.makeName}) như HSMT nêu`, hsmtQuote: t.line, offered: named || "Không có bộ điều khiển có nguồn", part: "controller", level: "core", byCode: true, trait: t.term };
         if (k.model && raws.some((s) => ET.termHit(t.term, s))) return { ...base, status: "met", note: `Code ghi: bộ điều khiển ${named} là / có ${t.term}.` };
         if (k.model && brands.some((b) => b.includes(norm(t.makeName)))) return { ...base, status: "unclear", note: `Code ghi: bộ điều khiển ${named} của ${t.makeName} nhưng nguồn không ghi ${t.term}: cần nhà cung cấp xác nhận.` };
+        // "… hoặc tương đương" (bo-khong-dat, Khoa 13/12/2026): bộ điều khiển hãng khác không phải "không đạt" (cấu hình bị bỏ), mà
+        // chưa rõ: NCC chứng minh tương đương. Không có bộ điều khiển vẫn không đạt.
+        if (k.model && t.equivalent) return { ...base, status: "unclear", note: `Code ghi: HSMT nêu ${t.term} (${t.makeName}) hoặc tương đương; bộ điều khiển ${named} cần nhà cung cấp chứng minh tương đương.` };
         return { ...base, status: "not_met", note: `Code ghi: HSMT nêu đích danh ${t.term} (${t.makeName}); ${named ? `bộ điều khiển ${named} không phải ${t.term}` : "cấu hình không có bộ điều khiển"}.` };
       });
       c.checks = [...out, ...c.checks];
     }
     // (6) Fuel (Khoa 20/11/2026): a configuration whose catalog rows (the c.suppliers lines) say gas / gasoline for a diesel
-    // HSMT (or the other way round) is "không đạt" at the engine, ranked after, still shown; a row with no fuel written says
+    // HSMT (or the other way round) is "không đạt" at the engine (dropped by dropNotMet since 13/12/2026); a row with no fuel written says
     // nothing. Only rows of the catalog: the code writes nothing about an engine found on the internet.
     c.checks = (c.checks || []).filter((x) => !x?.fuelRule);
     {
@@ -5498,7 +5502,9 @@ export function noteDropped(given, result, problems = []) {
     if (re.test(result.summary)) result.summary = result.summary.replace(re, `${n}$1`);
     result.summary += ` (Code đã bỏ ${gone.map((g) => g.name).join(", ")} sau khi agent viết tóm tắt này; danh sách còn ${n} cấu hình.)`;
   }
-  result.notes = [...(result.notes || []), ...gone.map((g) => `Code đã bỏ cấu hình ${g.name} agent đề xuất: ${why(g)}.`)];
+  // Bỏ vì không đạt (dropNotMet): đã có ghi chú "Đã bỏ N cấu hình không đạt …", không ghi lý do "trùng / vượt trần" sai cho nó.
+  const notMet = new Set((result.dropped || []).map((d) => d.key));
+  result.notes = [...(result.notes || []), ...gone.filter((g) => !notMet.has(g.key)).map((g) => `Code đã bỏ cấu hình ${g.name} agent đề xuất: ${why(g)}.`)];
 }
 export function checkDir(dir, suppliers, added = [], origin) {
   const meta = fs.existsSync(path.join(dir, "meta.json")) ? JSON.parse(fs.readFileSync(path.join(dir, "meta.json"), "utf8")) : {};
@@ -7407,7 +7413,8 @@ export function clarifyOf(result, hsmtText, combo, problems = [], { scan = true 
     if (!re || !r.quote || !inH(r.quote) || !(result.configs || []).length) continue;
     const figs = numbersLoose(rowNoOff(r.requirement || r.quote)).filter((v) => v > 1);
     const met = (result.configs || []).some((c) => (c.checks || []).some((x) => norm(x.item) === norm(r.item) && x.status === "met"));
-    const said = (result.notes || []).some((n) => re.test(n) && figs.some((v) => numbersLoose(n).includes(v)));
+    // Ghi chú "Đã bỏ N cấu hình không đạt …" của code (dropNotMet) không phải agent nói: không tính (check lần hai phải y lần một).
+    const said = (result.notes || []).some((n) => !DROP_NOTE.test(n) && re.test(n) && figs.some((v) => numbersLoose(n).includes(v)));
     if (!met && said && figs.length) push({ item: r.item, code: r.code, quoteA: r.quote, why: `${r.item} là giá trị thiết kế của từng model động cơ; không động cơ nào trong các cấu hình gợi ý ghi đúng ${r.requirement || figText(figs[0])}. Đề nghị cho phép dải giá trị hoặc giá trị tương đương.`, by: "code" });
   }
   // The agent's: each quote word for word in the HSMT, else dropped (like any quote of the result).
@@ -8651,9 +8658,66 @@ export function rankConfigs(result) {
   if ((result.notes || []).some((n) => MARK_NOTE.test(n))) syncMarkNote(result);
   return out;
 }
+// Bỏ cấu hình không đạt (bo-khong-dat, Khoa 13/12/2026: "từ này cấu hình nào không đạt thì không được đưa vào danh sách gợi ý
+// nữa"; test `bo-khong-dat.test.mjs`): sau mọi luật chấm của check và sau noController (nó thêm NO_CONTROLLER), TRƯỚC khi xếp hạng
+// và giữ 8, cấu hình có một check (hay một phần của nhóm BĐK, như scoreOf đếm) "không đạt" ở yêu cầu bắt buộc (level khác
+// "option") bị bỏ, để cấu hình đạt phía sau vào thay. Chưa rõ / cần xác nhận giữ; "không đạt" chỉ ở option giữ. Mọi đường gọi
+// rankConfigs (check, hàng trúng, Tìm NCC, merge-find) đều qua đây: cấu hình NCC, ghép, internet, từng cỡ, cấu hình giữ từ Tìm NCC
+// (keptFind / keptWeb) và tổ máy HSMT nêu đích danh không được miễn. Không bỏ âm thầm: `result.dropped` (tích luỹ qua các lần chấm
+// lại, cấu hình về lại danh sách thì rời khỏi đó) + ghi chú DROP_NOTE; hết cấu hình thì `result.message` nêu yêu cầu làm trượt.
+export const DROP_NOTE = /^Đã bỏ \d+ cấu hình không đạt/, DROP_MSG = /^Không còn cấu hình nào đạt mọi yêu cầu bắt buộc/;
+const GENERIC_EMPTY = "Không có động cơ và đầu phát nào trong hệ thống hay trên internet đáp ứng đủ yêu cầu của HSMT.";
+const clip = (s, n = 70) => { s = String(s || "").replace(/\s+/g, " ").trim(); return s.length > n ? `${s.slice(0, n - 1).replace(/\s+\S*$/, "")}…` : s; };
+export function notMetOf(c, reqs = []) {
+  const byItem = new Map(reqs.map((r) => [norm(r.item), r])), out = [];
+  for (const x of c.checks || []) {
+    const r = byItem.get(norm(x.item));
+    if ((x.level || r?.level) === "option") continue;
+    const ps = x.parts?.length ? x.parts.filter((p) => p.status === "not_met") : x.status === "not_met" ? [x] : [];
+    for (const p of ps) out.push({ item: p === x ? x.item : `${x.item}: ${p.item}`, offered: clip(p.offered || x.offered), hsmt: clip(x.requirement || r?.requirement || x.hsmtQuote || r?.quote) });
+  }
+  return out;
+}
+export const dropKey = (c) => `${cfgKey(c)}|${CAT.keyOf(c.controller?.model || "")}`;
+const dropName = (c) => `${cfgName(c)}${c.genset?.model && c.engine?.model ? ` (động cơ ${c.engine.model})` : ""}`;
+const failText = (f) => `${f.item}: chào ${f.offered || "không ghi"} ↔ HSMT ${f.hsmt || "không ghi"}`;
+export function dropNotMet(result) {
+  const reqs = result.requirements || [], kept = [], gone = [];
+  for (const c of result.configs || []) {
+    const fails = notMetOf(c, reqs);
+    if (fails.length) gone.push({ key: cfgKey(c), dkey: dropKey(c), name: dropName(c), ...(c.composed ? { composed: true } : {}), ...(isWebCfg(c) ? { web: true } : {}), fails });
+    else kept.push(c);
+  }
+  result.configs = kept;
+  const left = new Set(kept.map(dropKey));
+  const all = [...(result.dropped || []).filter((d) => !left.has(d.dkey) && !gone.some((g) => g.dkey === d.dkey)), ...gone];
+  if (result.notes || all.length) result.notes = (result.notes || []).filter((n) => !DROP_NOTE.test(n));
+  if (all.length) {
+    result.dropped = all;
+    const shown = all.slice(0, 5).map((d) => `${d.name} (${failText(d.fails[0])}${d.fails.length > 1 ? `; +${d.fails.length - 1} điểm` : ""})`);
+    result.notes.push(`Đã bỏ ${all.length} cấu hình không đạt yêu cầu bắt buộc: ${shown.join("; ")}${all.length > 5 ? `; và ${all.length - 5} cấu hình khác` : ""}.`);
+  } else delete result.dropped;
+  if (kept.length) { if (DROP_MSG.test(result.message || "")) delete result.message; return; }
+  if (!all.length || (result.message && result.message !== GENERIC_EMPTY && !DROP_MSG.test(result.message))) return;
+  const by = new Map();
+  for (const d of all) for (const it of new Set(d.fails.map((f) => f.item.split(":")[0]))) by.set(it, (by.get(it) || 0) + 1);
+  const top = [...by].sort((a, b) => b[1] - a[1]).map(([it, n]) => `${it} (${n}/${all.length} cấu hình)`);
+  result.message = `Không còn cấu hình nào đạt mọi yêu cầu bắt buộc: đã bỏ ${all.length} cấu hình không đạt; yêu cầu làm trượt: ${top.join(", ")}.`;
+}
+// Lời của lệnh check cho agent (config-prompt.md bước 2 / bước 4): cấu hình đã bỏ và, khi không còn cấu hình đạt, việc phải làm.
+export function droppedText(result) {
+  const d = result.dropped || [];
+  if (!d.length) return "";
+  const head = `ĐÃ BỎ ${d.length} CẤU HÌNH KHÔNG ĐẠT yêu cầu bắt buộc (không vào danh sách gợi ý):\n${d.map((x) => `- ${x.name}: ${x.fails.map(failText).join("; ")}`).join("\n")}`;
+  if ((result.configs || []).length) return `${head}\nCòn ${result.configs.length} cấu hình đạt. Còn chỗ trong 8 thì thêm ứng viên khác của catalog.md đạt các yêu cầu trên.`;
+  // Soát #1634 E1: đã tìm trên mạng (một cấu hình internet nằm trong danh sách bỏ) mà vẫn trượt → dừng, không bảo bước 4 lần nữa.
+  if (d.some((x) => x.web)) return `${head}\nKHÔNG CÒN CẤU HÌNH NÀO ĐẠT, KỂ CẢ CẤU HÌNH ĐÃ TÌM TRÊN INTERNET: DỪNG, không tìm thêm trên mạng (bước 4 chỉ một lần). Giữ result.json như vậy; code ghi message nêu yêu cầu làm trượt.`;
+  return `${head}\nKHÔNG CÒN CẤU HÌNH NÀO ĐẠT: thử trước các ứng viên khác trong catalog.md (động cơ / đầu phát / bộ điều khiển đạt đúng các yêu cầu đã làm trượt), chạy lại check; vẫn không có thì làm bước 4: WebSearch MỘT cấu hình thoả tỉ số nén và mọi yêu cầu bắt buộc mà nguồn ghi.`;
+}
 function rankConfigsOf(result) {
   const reqs = result.requirements || [];
   for (const c of result.configs || []) noController(c, reqs);
+  dropNotMet(result);
   const cmp = (a, b) => { for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return a[i] - b[i]; return 0; };
   let list = (result.configs || []).map((c, i) => ({ c, i, s: scoreOf(c, reqs) }));
   // Same score: an engine of a Chinese make first (Khoa, 2026-11-05). Under G7 / G20 / Khác there is none.
@@ -8996,6 +9060,8 @@ export function runOutcome(dir, r, prevResult, now = new Date()) {
   const stopped = RG.stoppedNote(RG.readTrace(r.stdout || "").end, r.error?.message || "");
   if (stopped && prevResult?.configs) {
     const kept = JSON.parse(JSON.stringify(prevResult));
+    // Soát #1634 M4: kết quả cũ đăng lại cũng qua rankConfigs (dropNotMet bỏ cấu hình không đạt của lượt lưu trước luật 13/12/2026).
+    rankConfigs(kept);
     kept.notes = [...(kept.notes || []).filter((n) => !/^Lượt Gợi ý lại lúc .* bị dừng giữa chừng/.test(n)), `Lượt Gợi ý lại lúc ${now.toISOString().slice(0, 16).replace("T", " ")} UTC bị dừng giữa chừng (${stopped}); đang hiển thị kết quả lần trước — bấm Gợi ý lại.`];
     return { kept, stopped };
   }
@@ -9417,8 +9483,10 @@ async function mergeFindIntoConfig(key, records, { cap, origin, suppliers = reco
     // The same object: out.checked is set below, after the push (it was lost in a copy, 2026-11-06).
     out.label = part.label; outs.push(out);
     if (!out.joined.length && !out.created.length) continue;
+    out.touched = true;
     const at = new Date().toISOString().slice(0, 16).replace("T", " ");
-    result.notes = [...(result.notes || []), `Tìm NCC lúc ${at} UTC: ${mergeText(out)}, bằng code từ dòng bảng của nhà cung cấp.`];
+    // Soát #1634 L2: câu "bổ sung / thêm" viết SAU rankConfigs (dropNotMet có thể bỏ cấu hình vừa thêm / vừa bổ sung NCC).
+    const noteAt = (result.notes || (result.notes = [])).length;
     // The new configurations are checked against the stored requirements by a small agent (Khoa, 2026-11-02).
     if (out.created.length) {
       // MỘT quyết định cho mọi cỡ máy của gói, lập khi có cấu hình mới cần đối chiếu.
@@ -9435,12 +9503,27 @@ async function mergeFindIntoConfig(key, records, { cap, origin, suppliers = reco
       // Read guard of the check run (catalog parts read whole, a run stopped half-way).
       for (const n of out.checked.readNotes || []) result.notes.push(`Đối chiếu cấu hình Tìm NCC: ${n}`);
     }
+    const keyOf = new Map((result.configs || []).map((c) => [c.rank, dropKey(c)]));
     rankConfigs(result);
+    findAfterRank(result, out, keyOf);
+    result.notes.splice(noteAt, 0, `Tìm NCC lúc ${at} UTC: ${mergeText(out)}, bằng code từ dòng bảng của nhà cung cấp.`);
   }
-  if (outs.some((o) => o.joined.length || o.created.length)) await post([{ coll: "configmatch", id: key, data: { ...prev, at: new Date().toISOString(), result: whole } }]);
+  if (outs.some((o) => o.touched)) await post([{ coll: "configmatch", id: key, data: { ...prev, at: new Date().toISOString(), result: whole } }]);
   if (!whole.sizes) return outs[0];
   // One summary for the sizes: mergeText reads joined / created / checked; each line says its size.
-  return { joined: outs.flatMap((o) => o.joined.map((j) => ({ ...j, label: o.label }))), created: outs.flatMap((o) => o.created.map((c) => ({ ...c, label: o.label }))), checked: outs.reduce((a, o) => ({ checked: a.checked + (o.checked?.checked || 0) }), { checked: 0 }) };
+  return { joined: outs.flatMap((o) => o.joined.map((j) => ({ ...j, label: o.label }))), created: outs.flatMap((o) => o.created.map((c) => ({ ...c, label: o.label }))), checked: outs.reduce((a, o) => ({ checked: a.checked + (o.checked?.checked || 0) }), { checked: 0 }),
+    gone: outs.reduce((a, o) => a + (o.gone || 0), 0), touched: outs.some((o) => o.touched) };
+}
+// Soát #1634 L2: sau rankConfigs, `joined` / `created` của mergeFind chỉ còn cấu hình còn trong danh sách (hạng mới); cấu hình vừa thêm /
+// vừa bổ sung NCC mà dropNotMet bỏ thì đếm ở `gone` (mergeText nói "bị bỏ vì không đạt"). `keyOf`: hạng trước rankConfigs → dropKey.
+export function findAfterRank(result, out, keyOf) {
+  const rankOf = new Map((result.configs || []).map((c) => [dropKey(c), c.rank])), dropped = new Set((result.dropped || []).map((d) => d.dkey));
+  let gone = 0;
+  const keep = (x) => { const k = keyOf.get(x.rank); if (k && rankOf.has(k)) { x.rank = rankOf.get(k); return true; } if (k && dropped.has(k)) { gone++; return false; } return true; };
+  out.joined = out.joined.filter(keep);
+  out.created = out.created.filter(keep);
+  out.gone = gone;
+  return out;
 }
 // Tìm NCC: the configurations made in code for the suppliers found have only their power read. A small agent
 // (check-prompt.md) checks each against the requirements stored with the suggestion, reading only those
@@ -9733,7 +9816,8 @@ export function savePages(result, dir, { key, size = null, suppliers = [], root 
   if (deferPrune) out.prune = prune; else prune();
   return out;
 }
-const mergeText = (m) => (!m ? "chưa có cấu hình gợi ý để bổ sung (bấm Gợi ý)" : !m.joined.length && !m.created.length ? "không có dòng bảng nào đúng công suất và xuất xứ để bổ sung vào cấu hình" : [m.joined.length && `bổ sung ${m.joined.map((j) => `${j.supplierId} vào cấu hình #${j.rank}${j.label ? ` máy ${j.label}` : ""}`).join(", ")}`, m.created.length && `thêm ${m.created.length} cấu hình mới${m.checked?.checked ? ` (đã đối chiếu HSMT ${m.checked.checked} cấu hình)` : " (chưa đối chiếu đủ HSMT)"}, mỗi cấu hình chỉ có nhà cung cấp vừa tìm được (${m.created.map((c) => c.supplierId).join(", ")})`].filter(Boolean).join("; "));
+// Soát #1634 L2: `gone` (findAfterRank) = cấu hình vừa thêm / vừa bổ sung NCC mà bị bỏ vì không đạt yêu cầu bắt buộc.
+export const mergeText = (m) => (!m ? "chưa có cấu hình gợi ý để bổ sung (bấm Gợi ý)" : !m.joined.length && !m.created.length && !m.gone ? "không có dòng bảng nào đúng công suất và xuất xứ để bổ sung vào cấu hình" : [m.gone && `${m.gone} cấu hình vừa thêm / bổ sung bị bỏ vì không đạt yêu cầu bắt buộc (xem "Đã bỏ")`, m.joined.length && `bổ sung ${m.joined.map((j) => `${j.supplierId} vào cấu hình #${j.rank}${j.label ? ` máy ${j.label}` : ""}`).join(", ")}`, m.created.length && `thêm ${m.created.length} cấu hình mới${m.checked?.checked ? ` (đã đối chiếu HSMT ${m.checked.checked} cấu hình)` : " (chưa đối chiếu đủ HSMT)"}, mỗi cấu hình chỉ có nhà cung cấp vừa tìm được (${m.created.map((c) => c.supplierId).join(", ")})`].filter(Boolean).join("; "));
 
 async function find(req, suppliers) {
   const key = req.key, tried = [];
@@ -9950,8 +10034,11 @@ if (process.argv[1] && path.resolve(process.argv[1]) === SCRIPT) {
     if (uncovered?.length) console.log(`\nCÓ THỂ SÓT YÊU CẦU — ${uncovered.length} dòng thông số của phân tích chưa có yêu cầu nào nói tới (đọc HSMT: là yêu cầu về tổ máy / động cơ / đầu phát / bộ điều khiển thì thêm vào requirements và checks, không phải thì bỏ qua):\n${uncovered.join("\n")}`);
     if (result.brandSync) {
       const st = { met: "đạt", not_met: "KHÔNG ĐẠT", unclear: "chưa rõ" }, lines = (result.configs || []).map((c) => { const x = c.checks.find((x) => x.item === SYNC_ITEM); return `#${c.rank} ${st[x?.status] || "?"}: ${x?.offered || ""}. ${x?.note || ""}`; });
-      console.log(`\nĐỒNG BỘ THƯƠNG HIỆU (code kiểm):\n${lines.join("\n")}${lines.some((l) => / đạt:/.test(l)) ? "" : "\nKhông cấu hình nào đạt: làm bước 4 (tìm tổ máy chính hãng trên internet)."}`);
+      console.log(`\nĐỒNG BỘ THƯƠNG HIỆU (code kiểm):\n${lines.join("\n")}${lines.some((l) => / đạt:/.test(l)) || !lines.length ? "" : "\nKhông cấu hình nào đạt: làm bước 4 (tìm tổ máy chính hãng trên internet)."}`);
     }
+    // Cấu hình không đạt yêu cầu bắt buộc bị bỏ (dropNotMet, Khoa 13/12/2026): agent thay bằng ứng viên khác, hết thì bước 4.
+    const dropped = droppedText(result);
+    if (dropped) console.log(`\n${dropped}`);
   } else if (cmd === "spec-prep") {
     const id = arg("id"), out = arg("out") || path.join(os.tmpdir(), "genbid-spec", id);
     await specPrep(id, out, (await allDocs("supplier")).map((d) => d.data));
