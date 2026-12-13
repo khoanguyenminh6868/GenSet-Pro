@@ -1,0 +1,213 @@
+Prüfer/Prüferin:
+Prüfprotokoll für mobile Stromerzeuger
+Zu prüfendes Gerät:
+Bezeichnung:
+Artikel/Seriennummer:
+Baujahr:
+Ausführung:
+| Für Stromerzeuger der Ausführung D sind umfassendere Prüfungen als die hier | genan
+nten erforderlich. Diese
+sind von einer erfahrenen Elektrofachkraft festzulegen.
+Betriebsstunden: __________ h (falls Betriebsstundenzähler vorhanden)
+| Grund der Prüfung: | Wiederholungsprüfung
+Instandsetzung/Reparatur
+Erforderliche Prüfausstattung:
+• Geeignete Prüf- und Messgeräte
+• Geeigneter Werkzeugsatz
+• Prüfprotokoll
+| • Prüfplakette zur Kennzeichnung des | Prüflings
+| nach | bestandener
+Prüfung
+| Sichtprüfung auf: | Sichtprüfung
+ja / nein:
+1. Sind sicherheitsbeeinträchtigende Schäden am Gehäuse vorhanden? ...........................................
+2. Sind Beschädigungen an den zugänglichen Verbindungsleitungen festzustellen? ..........................
+3. Sichtbare Mängel an Biegeschutz und Zugentlastung der Verbindungsleitungen? .........................
+4. Gibt es Anzeichen von Überlastung und unsachgemäßem Gebrauch? ...........................................
+5. Sind Unzulässige Eingriffe/Änderungen festzustellen? ...................................................................
+6. Sind die Schutzabdeckungen in einem ordnungsgemäßen Zustand? .............................................
+7. Ist sicherheitsbeeinträchtigende Verschmutzung oder Korrosion festzustellen? ...........................
+8. Sind alle erforderlichen Luftfilter vorhanden? ................................................................................
+9. Sind alle Kühlluft-Öffnungen frei? ...................................................................................................
+10. Sind Kraftstoff-, Schmierstoff- und Kühlsystem dicht? …...............................................................
+11. Sind alle Aufschriften und Warnhinweise einwandfrei lesbar? ….................................................
+12. Gibt es lockere PE-/PB-Anschlüsse oder lose Klemm-/Anschlussverbindungen? …......................
+13. Schutzart des Stromerzeugers IP54? ……………………………..............................................................
+Sichtprüfung in Ordnung ..................................................................................................................
+Anmerkungen zur Prüfung:
+E 10-047-02
+Messung Widerstand Schutzleiter [RPE]/Potentialausgleichsleiter [RPB]
+Grenzwert
+| Messstelle | Grenzwert [Ω]
+| Istwert [Ω] | eingehalten:
+ja / nein:
+| PE/PB der Steckdosen untereinander | ≤ 0,1
+| PE/PB der Steckdosen → Klemme PB/PE | ≤ 0,1
+[Ausführungen A und B]
+| Prüfung Isolationsüberwachung | Funktion
+| Die Isolationsüberwachung muss auf Funktion überprüft werden. | ja / nein:
+Test: Hauptsicherungsschalter löst aus / optisches
+| Isolationsüberwachung (abschaltend): | Signal
+Reset: Optisches Signal erlischt / Hauptsicherungs-
+schalter kann wieder eingeschaltet werden
+Test: Warnsignal ertönt / ISO Warnung im Display
+oder optisches Signal sichtbar/ Hauptsicherungs-
+schalter löst nicht aus.
+| Isolationsüberwachung (nicht abschaltend): | Quittierung: Warnsignal erlischt / ISO Warnung im
+Display oder optisches Signal bleibt.
+Reset: ISO Warnung im Display oder optisches Signal
+erlischt.
+[Ausführungen A und B ohne Isolationsüberwachung]
+Messung Isolationswiderstand [RISO] mit 500 V DC zwischen den
+Steckdosen und der Klemme PB/PE.
+| Bei Stromerzeugern mit Isolationsüberwachung (IMD) entfällt diese Messung. Die IMD kann durch die Messung | beschädigt werden.
+Grenzwert
+| Messstelle | Grenzwert [MΩ]
+| Istwert [MΩ] | eingehalten:
+ja / nein:
+| aktiver Leiter → Klemme PB | ≥ 10
+| [Ausführungen A und B ohne | Isolationsüberwachung]
+Messung Ableitstrom
+Grenzwert
+| Ausführung | Grenzwert
+| [mA] | Istwert [mA]
+eingehalten:
+ja / nein:
+| ohne Isolationsüberwachung | ≤ 3,5
+| Mit Isolationsüberwachung | ≤ 7,0
+Eine vereinfachte Messmethode ist die direkte Messung während des Betriebes mit einem Strommessgerät und einem
+Schutzwiderstand von 2 kΩ in Reihe zwischen einem aktiven Leiter und PB.
+Die Messung ist nacheinander zwischen jedem aktiven Leiter (einschließlich Neutralleiter) und PB durchzuführen.
+E 10-047-02
+Prüfung Fehlerstrom-Schutzeinrichtung (RCD)
+| Typ: | A
+| F | B
+B+
+Zu prüfen ist die Auslösezeit Δt mit dem Bemessungsdifferenzstrom IΔn
+| Bei Typ B und B+ ist die Prüfung zusätzlich auch mit glattem Gleichfehlerstrom in Höhe | des
+zweifachen
+Bemessungsdifferenzstroms IΔn durchzuführen.
+Die Messungen sind für jeden einzelnen RCD durchzuführen und zu dokumentieren.
+| Der jeweilige Bemessungsdifferenzstrom IΔn , sowie die Auslösezeit Δt des zu messenden RCD, | sind
+vom RCD
+abzulesen.
+Anmerkungen zur Prüfung:
+Grenzwerte
+| RCD Nr. | Grenzwert
+| Istwert | eingehalten:
+ja / nein
+| Δt | ≤
+| ms | ms
+1
+| IΔn | ≤
+| mA | mA
+| Δt | ≤
+| ms | ms
+2
+| IΔn | ≤
+| mA | mA
+| Δt | ≤
+| ms | ms
+3
+| IΔn | ≤
+| mA | mA
+| Δt | ≤
+| ms | ms
+4
+| IΔn | ≤
+| mA | mA
+| Δt | ≤
+| ms | ms
+5
+| IΔn | ≤
+| mA | mA
+| Δt | ≤
+| ms | ms
+6
+| IΔn | ≤
+| mA | mA
+Erprobungen
+Funktion:
+| Antrieb | ja / nein:
+Starten (von Hand und Elektrostart)
+Runder Motorlauf
+Regelverhalten bei Lastzuschaltung , schnelle Ausregelung
+Abgase ohne übermäßige Rauchentwicklung
+| E | 10-047-02
+Anmerkungen:
+Toleranzen
+| Spannung und Frequenz | eingehalten:
+ja / nein:
+| Die Ausführungsklassen nach DIN EN 12601 | Spannung U0 (zwischen Außenleiter und Neutral-
+| unterteilen die Anforderungen für Stromerzeuger | leiter) ohne Belastung an jeder Steckdose messen.
+hinsichtlich Spannungs- und Frequenzverhalten in
+| gering (G1), mittel (G2) und hoch (G3) | Spannungsbereich
+| G1 ≤ 10 kW | 360 V – 440 V | 207 V – 253 V
+| G1 | > 10
+| kW | 380
+| V | – | 420
+| V | 218 V – 241V
+| G2 | 390
+| V | – | 410
+| V | 225 V – 235 V
+| G3 | 396
+| V | – | 404
+| V | 228 V – 232 V
+Spannungsbereich 400 V:
+| Zulässige Spannungsabweichung | Ohne Last, gemessen: ____________ V
+Klasse (gemäß Typenschild):
+| G1: ± 10 % bei Stromerzeugern ≤ 10 kW | Mit Last, gemessen: ____________ V
+G1: ± 5 % bei Stromerzeugern > 10 kW
+| G2: ± 2,5 %, | Spannungsbereich 230 V:
+G3: ± 1 %
+Ohne Last, gemessen:
+L1 _________V, L2 _________ V, L3 _________V
+Mit Last, Gemessen:
+L1 _________V, L2 _________ V, L3 _________V
+| Zulässige Frequenzabweichung | Ohne Last , gemessen : ____________Hz
+| Klasse (gemäß Typschild): | Mit Last , gemessen:
+____________Hz
+G1: ≤ 8 %, f = 46,0 Hz - 54,0 Hz
+G2: ≤ 5 %, f = 47,5 Hz - 52,5 Hz
+G3: ≤ 3 %, f = 48,5 Hz - 51,5 Hz
+Ja / Nein
+| E | 10-047-02
+Rechtsdrehfeld
+Funktion der Anzeigeinstrumente und der Bedienelemente
+Funktion des Betriebsstundenzählers (falls vorhanden)
+Anmerkungen:
+Bewertung der Prüfung
+ja / nein:
+| Funktions- und Sicherheitsprüfung | mängelfrei?
+Prüfplakette angebracht?
+| Nächster Prüftermin: | / 20 | (Empfehlung: alle 12 Monate)
+Anmerkungen:
+Unterschrift
+| Prüfer/Prüferin: | _____________________________________________
+| Ort: | _____________________________________________
+| Prüfdatum: | _____________________________________________
+| Verwendete Prüf- | und Messgeräte
+kalibriert bis
+(TT.MM.JJJJ)
+| E | 10-047-02
+Prüfer/Prüferin:
+| Wartungsprotokoll für | mobile
+Stromerzeuger
+Zu prüfendes Gerät:
+Bezeichnung:
+Artikel/Seriennummer:
+Baujahr:
+Betriebsstunden: __________ h
+Wartungskit Briggs 16 / 18 HP: 164030
+Wartungskit Briggs 21 / 23 HP: 164031
+| Tätigkeit durchgeführt | erledigt
+ja / nein:
+| 1. Ölfilter gewechselt und Öl abgelassen / eingefüllt (jährlich oder alle | 100
+Betriebsstunden)?
+2. Luftfilter gewechselt (jährlich oder alle 100 Betriebsstunden)?
+3. Luftvorfilter gewechselt (jährlich oder alle 100 Betriebsstunden)?
+4. Kraftstofffilter gewechselt (jährlich oder alle 100 Betriebsstunden)?
+5. Zündkerzen gewechselt? (jährlich oder alle 100 Betriebsstunden)?
+Sichtprüfung in Ordnung
+Anmerkungen zur Prüfung:
+| E | 10-047-02
