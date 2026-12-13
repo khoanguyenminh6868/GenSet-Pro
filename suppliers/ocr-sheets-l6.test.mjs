@@ -46,3 +46,8 @@ test("pistonspeed is a known label of the keypower template", () => {
 test("lượt 10: maxexhausttemperature (Max. exhaust temperature, p79 / p80) is a known label of the keypower template", () => {
   assert.ok(T.gate.knownLabels.includes("maxexhausttemperature"));
 });
+
+test("lượt 14: coolingsystemdesign (p552 / p69) and enginewaterflowtoengine are known labels of the keypower template", () => {
+  assert.ok(T.gate.knownLabels.includes("coolingsystemdesign"));
+  assert.ok(T.gate.knownLabels.includes("enginewaterflowtoengine"));
+});
