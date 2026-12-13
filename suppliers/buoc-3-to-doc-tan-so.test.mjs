@@ -12,6 +12,9 @@ const C = globalThis.GenbidCatalog;
 const cn = (id) => JSON.parse(fs.readFileSync(new URL(`./cn/${id}.json`, import.meta.url), "utf8"));
 const vert = (id, notes = []) => C.fromSupplier(cn(id), notes).filter((o) => o.sheet === "bảng dọc");
 const one = (id, n, over = {}) => { const s = cn(id); return { ...s, specTables: s.specTables.filter((t) => t.n === n).map((t) => ({ ...t, ...over })) }; };
+// westinpower: bảng tờ cũ n1117 / n1119 / n1121 (cn/ nay giữ bảng tờ đọc lại bằng westinpowerT, PDF đợt 1a 13/12/2026)
+const OLD_W = JSON.parse(fs.readFileSync(new URL("./fixtures/westinpower-to-cu.json", import.meta.url), "utf8")).specTables;
+const oldW = (n) => ({ ...cn("westinpower"), specTables: OLD_W.filter((t) => n == null || t.n === n) });
 const has = (id, n, line) => assert.ok(cn(id).specTables.some((t) => t.n === n && [...(t.header || []), ...t.rows].includes(line)), `${id} n${n}: không còn dòng ${line}`);
 
 test("kubota-japan: '| Frequency | Hz | 50 / 60' (ô đơn vị chen giữa) cho tần số của cả 27 bản ghi (n125: ngoại lệ Khoa 30/11/2026)", () => {
@@ -70,8 +73,8 @@ test("tốc độ có đơn vị: lees '| Rated speed | rpm | 1800' → 60 Hz, w
   assert.equal(lees.find((o) => o.n === 1100).freq, 60);
   assert.equal(lees.find((o) => o.n === 1093).freq, 50); // "| Rated speed | rpm | 1500"
   assert.equal(lees.filter((o) => o.freq === 60).length, 19);
-  has("westinpower", 1117, "| Rated rotation speed | r/min | 1500");
-  assert.deepEqual(vert("westinpower").map((o) => o.freq), [50, 50, 50]);
+  assert.ok(OLD_W.find((t) => t.n === 1117).rows.includes("| Rated rotation speed | r/min | 1500"));
+  assert.deepEqual(C.fromSupplier(oldW()).filter((o) => o.sheet === "bảng dọc").map((o) => o.freq), [50, 50, 50]);
 });
 
 test("nhãn đôi: powerpack '| Speed / Frequency | RPM / Hz. | 1500/50', aosif '| Frequency/Speed | 50Hz/1500rpm' → 50 Hz", () => {
@@ -93,7 +96,7 @@ test("không cho tần số: '1500/1800 (50/60Hz)' (pulita n104), bảng không 
   assert.equal(r.filter((o) => o.sheet === "bảng dọc")[0].freq, null);
   assert.ok(notes.some((x) => /cả 50 lẫn 60/.test(x.reason)));
   // "Frequency regulation , steady state | ≤5%" (westinpower) và "Max. stand by power at rated RPM" không là nhãn tần số / tốc độ
-  const w = one("westinpower", 1117), wt = w.specTables[0];
+  const w = oldW(1117), wt = w.specTables[0];
   const keep = wt.rows.filter((l) => !/rotation speed|Engine speed Rated/i.test(l));
   assert.ok(keep.some((l) => /Frequency regulation/.test(l)));
   assert.equal(C.fromSupplier({ ...w, specTables: [{ ...wt, rows: keep }] }).filter((o) => o.sheet === "bảng dọc")[0].freq, null);
