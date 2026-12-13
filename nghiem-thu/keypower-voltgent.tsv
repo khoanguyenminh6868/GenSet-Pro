@@ -1,0 +1,179 @@
+mục	NCC	n	khoá / loại	giá trị / dòng nguyên văn	chi tiết
+a KP_SPEC_SKIP	keypower	1341	compr	| Compression ratio | 14.6:1	DP222CA; depco-power #2093 / #2175 15.0:1, lees-power #1197 15:1
+a KP_SPEC_SKIP	keypower	1349	compr	| Compression ratio | 17.5:1	YC4D60-D25; shanhua #1006 / #1009 17.0:1
+a KP_SPEC_SKIP	keypower	1096	compr	| Compression ratio | 15:1	16M33D1530E310; longkai-power #1153 13.9:1
+a KP_SPEC_SKIP	keypower	1100	compr	| Compression ratio | 15:1	20M33D2020E310; longkai-power #1158 13.9:1
+a KP_SPEC_SKIP	keypower	1384	disp	| Displacement | 6.87 L	YC6B210L-D20; jianghao-genset #107 / waeta-fujian #108 7.25
+a KP_SPEC_SKIP	keypower	1226	cyl	| Number of cylinders | 16	20M33G2000/6; kaihua-genset #1044 / voltgent #1418 / weichai-power #110 / yanan-power #106 20
+a KP_SPEC_SKIP	keypower	1226	disp	| Displacement | 52.3 L	20M33G2000/6; kaihua-genset #1044 / voltgent #1418 65.4 L
+a KP_SPEC_SKIP	keypower	1226	bore	| Bore x Stroke | 150 x 185 mm	20M33G2000/6; đi cùng hình học 16 xi lanh của tờ
+a KP_SPEC_SKIP	keypower	1138	bore	| Bore x Stroke | 105x 115mm	4ZTAA4.1-G21; 9 nguồn 105 × 118
+a KP_SPEC_SKIP	keypower	1179	power.standby	| Power | kW/kVA | 750/938 | 750/938	KTA38-G2B; tờ standby = prime, trang 830/1038; giữ prime 750/938
+b hình học	voltgent	1558	cyl+bore+disp	4-L | 83*103 | 2.5 (L ở unitCell)	4 × π/4 × 83² × 103 = 2,23 L ≠ 2,5 L (10,8 %)
+b hình học	landtop-fuzhou	1037	cyl+bore+disp	4 | 105*115 | 3.5 (L ở unitCell)	4 × π/4 × 105² × 115 = 3,98 L ≠ 3,5 L; NCC khác: 98 × 115 (jet-power, pauway-tianjin, yunding-jiangsu)
+c CUT_JOIN	voltgent	1130	aspiration	| Aspiration type | Turbochanger& + Aftercooler	→ turbo_aftercooled (gộp vào mục voltgent sẵn có của 4BTA39G11)
+c CUT_JOIN	voltgent	1230	aspiration	| Aspiration type | Turbo-Charged, + Aircooler	→ turbo_aftercooled (S16R2PTAWC, cùng westinpower)
+bản chuẩn bớt			engine-16M33D1530E310-df62dc98.json /fields/compression	{"ids": ["keypower"], "joined": null, "joinedLines": null, "missing": null, "raw": "15:1", "unit": null, "value": 15}	
+bản chuẩn bớt			engine-20M33D2020E310-61b1cc9c.json /fields/compression	{"ids": ["keypower"], "joined": null, "joinedLines": null, "missing": null, "raw": "15:1", "unit": null, "value": 15}	
+bản chuẩn bớt			engine-20M33G2000_6-d88e3ac1.json /fields/bore_stroke	{"ids": ["kaihua-genset", "keypower", "voltgent", "weichai-power"], "joined": null, "joinedLines": null, "missing": null, "raw": "150 × 185 mm", "unit": "mm", "value": "150 × 185"}	
+bản chuẩn bớt			engine-20M33G2000_6-d88e3ac1.json /fields/cylinders	{"ids": ["keypower"], "joined": null, "joinedLines": null, "missing": null, "raw": "16", "unit": null, "value": 16}	
+bản chuẩn bớt			engine-20M33G2000_6-d88e3ac1.json /fields/displacement	{"ids": ["keypower"], "joined": null, "joinedLines": null, "missing": null, "raw": "52.3 L", "unit": "L", "value": 52.3}	
+bản chuẩn thêm			engine-20M33G2000_6-d88e3ac1.json /fields/bore_stroke	{"ids": ["kaihua-genset", "voltgent", "weichai-power"], "joined": null, "joinedLines": null, "missing": null, "raw": "150 × 185 mm", "unit": "mm", "value": "150 × 185"}	
+bản chuẩn bớt			engine-4BTA39G11-d6a3a5e3.json /fields/aspiration	{"ids": ["voltgent"], "joined": null, "joinedLines": null, "missing": ["enum"], "raw": "Turbochanger&", "unit": null, "value": "Turbochanger&"}	
+bản chuẩn bớt			engine-4F24TIG11-2b763ddf.json /fields/bore_stroke	{"ids": ["voltgent"], "joined": null, "joinedLines": null, "missing": null, "raw": "83*103", "unit": "mm", "value": "83 × 103"}	
+bản chuẩn bớt			engine-4F24TIG11-2b763ddf.json /fields/cyl_layout	{"ids": ["voltgent"], "joined": null, "joinedLines": null, "missing": null, "raw": "4-L", "unit": null, "value": "inline"}	
+bản chuẩn bớt			engine-4F24TIG11-2b763ddf.json /fields/cylinders	{"ids": ["voltgent"], "joined": null, "joinedLines": null, "missing": null, "raw": "4-L", "unit": null, "value": 4}	
+bản chuẩn bớt			engine-4F24TIG11-2b763ddf.json /fields/displacement	{"ids": ["voltgent"], "joined": null, "joinedLines": null, "missing": null, "raw": "2.5", "unit": "L", "value": 2.5}	
+bản chuẩn bớt			engine-4ZT35G21-3f6ab501.json /fields/bore_stroke	{"ids": ["genlitec", "jiuan-power", "landtop-fuzhou"], "joined": null, "joinedLines": null, "missing": null, "raw": "105 x 115 mm", "unit": "mm", "value": "105 × 115"}	
+bản chuẩn bớt			engine-4ZT35G21-3f6ab501.json /fields/cylinders	{"ids": ["genlitec", "jet-power", "jinjia-power", "jiuan-power", "landtop-fuzhou", "pauway-tianjin", "waeta-fujian", "yunding-jiangsu"], "joined": null, "joinedLines": null, "missing": null, "raw": "4", "unit": null, "value": 4}	
+bản chuẩn bớt			engine-4ZT35G21-3f6ab501.json /fields/displacement	{"ids": ["genlitec", "jet-power", "jinjia-power", "landtop-fuzhou", "pauway-tianjin", "waeta-fujian", "yunding-jiangsu"], "joined": null, "joinedLines": null, "missing": null, "raw": "3.5L", "unit": "L", "value": 3.5}	
+bản chuẩn thêm			engine-4ZT35G21-3f6ab501.json /fields/bore_stroke	{"ids": ["genlitec", "jiuan-power"], "joined": null, "joinedLines": null, "missing": null, "raw": "105 x 115 mm", "unit": "mm", "value": "105 × 115"}	
+bản chuẩn thêm			engine-4ZT35G21-3f6ab501.json /fields/cylinders	{"ids": ["genlitec", "jet-power", "jinjia-power", "jiuan-power", "pauway-tianjin", "waeta-fujian", "yunding-jiangsu"], "joined": null, "joinedLines": null, "missing": null, "raw": "4", "unit": null, "value": 4}	
+bản chuẩn thêm			engine-4ZT35G21-3f6ab501.json /fields/displacement	{"ids": ["genlitec", "jet-power", "jinjia-power", "pauway-tianjin", "waeta-fujian", "yunding-jiangsu"], "joined": null, "joinedLines": null, "missing": null, "raw": "3.5L", "unit": "L", "value": 3.5}	
+bản chuẩn bớt			engine-4ZTAA41G21-9d392a3f.json /fields/bore_stroke	{"ids": ["keypower"], "joined": null, "joinedLines": null, "missing": null, "raw": "105x 115mm", "unit": "mm", "value": "105 × 115"}	
+bản chuẩn bớt			engine-DP222CA-d8cb3e53.json /fields/compression	{"ids": ["keypower"], "joined": null, "joinedLines": null, "missing": null, "raw": "14.6:1", "unit": null, "value": 14.6}	
+bản chuẩn bớt			engine-S16R2PTAWC-f6faded7.json /fields/aspiration	{"ids": ["voltgent"], "joined": null, "joinedLines": null, "missing": ["enum"], "raw": "Turbo-Charged,", "unit": null, "value": "Turbo-Charged,"}	
+bản chuẩn bớt			engine-S16R2PTAWC-f6faded7.json /fields/aspiration	{"ids": ["westinpower"], "joined": null, "joinedLines": null, "missing": null, "raw": "Turbo-charged , After cooler", "unit": null, "value": "turbo_aftercooled"}	
+bản chuẩn thêm			engine-S16R2PTAWC-f6faded7.json /fields/aspiration	{"ids": ["voltgent", "westinpower"], "joined": null, "joinedLines": "Aircooler", "missing": null, "raw": "Turbo-Charged,", "unit": null, "value": "turbo_aftercooled"}	
+bản chuẩn bớt			engine-YC4D60D25-a2508239.json /fields/compression	{"ids": ["keypower"], "joined": null, "joinedLines": null, "missing": null, "raw": "17.5:1", "unit": null, "value": 17.5}	
+bản chuẩn bớt			engine-YC6B210LD20-f22c87b9.json /fields/displacement	{"ids": ["keypower"], "joined": null, "joinedLines": null, "missing": null, "raw": "6.87 L", "unit": "L", "value": 6.87}	
+bản chuẩn bớt			genset-keypower-71f97d73.json /models/KPXC938P/fields/power	{"ids": null, "joined": null, "joinedLines": null, "missing": null, "raw": "938", "unit": null, "value": {"hz": 60, "kva": 938, "kw": 750, "rating": "standby"}}	
+top30 CHỈ all ĐỔI (ngoài top 30)		IB2200016981#1			 → 
+top30 CHỈ all ĐỔI (ngoài top 30)		IB2300089882#0			 → 
+top30 CHỈ all ĐỔI (ngoài top 30)		IB2300131371#0			 → 
+top30 CHỈ all ĐỔI (ngoài top 30)		IB2300163844#1			 → 
+top30 CHỈ all ĐỔI (ngoài top 30)		IB2300198424#0			 → 
+top30 CHỈ all ĐỔI (ngoài top 30)		IB2300266461#0			 → 
+top30 RA top: bị LOẠI khỏi ứng viên	rcg-power	IB2300315082#0	DP222CA	rcg-power|DP222CA|TALA49B||RHD750D5S|750KVA/600KW|825KVA/660KW|DP222CA|TALA49B|PDF	top 6/247 | 247 → ngoài top | không ứng viên
+top30 ĐỔI HẠNG (điểm giữ)	wintpower	IB2300315082#0	WD287TAD61L	wintpower|WD287TAD61L|LSA491M65||WTW825E|825|660KW|750|600KW|WD287TAD61L|LSA491M65|LVI634B|WT355L600N	top 7/245 | 245 → top 6/245 | 245
+top30 ĐỔI HẠNG (điểm giữ)	acepow-fuan	IB2300315082#0	12M26D748E200	acepow-fuan|12M26D748E200|LV634B||APW600|600|750|660|825|LV634B|600|660|12M26D748E200|680	top 8/245 | 245 → top 7/245 | 245
+top30 ĐỔI HẠNG (điểm giữ)	sr-genset	IB2300315082#0	KTA38G	sr-genset|KTA38G|S5L1DF4||850|680|7725|618|KTA38G|ELEC|S5L1DF4|TALA473F|SA354648|4550*2100*2320|5400*2260*2550	top 9/244 | 244 → top 8/244 | 244
+top30 ĐỔI HẠNG (điểm giữ)	rcg-power	IB2300315082#0	S12A2PTA	rcg-power|S12A2PTA|S6L1DC4||RJM800D5S|800KVA/640KW|880KVA/704KW|S12A2PTA|S6L1DC4|PDF	top 10/240 | 240 → top 9/240 | 240
+top30 ĐỔI HẠNG (điểm giữ)	sr-genset	IB2300315082#0	DP222CB	sr-genset|DP222CB|TALA49C||90625|725|8075|646|DP222CB|ECM|TALA49C|SAV6640|S6L1DC4|3960*1600*2250|5060*1912*2500	top 11/239 | 239 → top 10/239 | 239
+top30 ĐỔI HẠNG (điểm giữ)	rcg-power	IB2300315082#0	DP222CB	rcg-power|DP222CB|TALA49C||RHD810D5S|810KVA/648KW|891KVA/713KW|DP222CB|TALA49C|PDF	top 12/239 | 239 → top 11/239 | 239
+top30 ĐỔI HẠNG (điểm giữ)	acepow-fuan	IB2300315082#0	12M33D748E310	acepow-fuan|12M33D748E310|LV634B||APW600|600|750|660|825|LV634B|600|660|12M33D748E310|680	top 13/237 | 237 → top 12/237 | 237
+top30 ĐỔI HẠNG (điểm giữ)	yongcai-elecmama	IB2300315082#0	KTA38DM	yongcai-elecmama|KTA38DM|HCM634H||CCFJ600JWCC|600|750|CCEC|KTA38DM|664KW|12|1503|MXH6304|HCM634H	top 14/237 | 237 → top 13/237 | 237
+top30 ĐỔI HẠNG (điểm giữ)	acepow-fuan	IB2300315082#0	12M33D792E310	acepow-fuan|12M33D792E310|LV634C||APW640|640|800|700|875|LV634C|640|704|12M33D792E310|720	top 15/230 | 230 → top 14/230 | 230
+top30 RA top: bị LOẠI khỏi ứng viên	comappower	IB2300315082#0	DP222CA	comappower|DP222CA|||COM825DS|825KVA|660KW|750KVA|600KW|DP222CA|12|COM825DS	top 16/229 | 229 → ngoài top | không ứng viên
+top30 ĐỔI HẠNG (điểm giữ)	longkai-power	IB2300315082#0	KT38GA	longkai-power|KT38GA|||LG600C|825|660|750|600|KT38GA|OP4400*1760*2250|20FT|DOWNLOAD	top 17/229 | 229 → top 15/229 | 229
+top30 ĐỔI HẠNG (điểm giữ)	elitech-power	IB2300315082#0	SC27G900D2	elitech-power|SC27G900D2||MODEL:EPS750SDA3S|750KVA|3PHASE|50HZ|POWER(KVA)|750|ENGINEMODEL|SC27G900D2|PHASE|3PHASE|FREQUENCY(HZ)|50HZ	top 18/229 | 229 → top 16/229 | 229
+top30 ĐỔI HẠNG (điểm giữ)	rcg-power	IB2300315082#0	DP222CC	rcg-power|DP222CC|S6L1DD4||RHD900D5S|900KVA/720KW|990KVA/792KW|DP222CC|S6L1DD4|PDF	top 19/227 | 227 → top 17/227 | 227
+top30 ĐỔI HẠNG (điểm giữ)	comappower	IB2300315082#0	S12A2PTA	comappower|S12A2PTA|||COM853SL|853KVA|682KW|775KVA|620KW|S12A2PTA|JAPAN|12|COM853SL	top 20/226 | 226 → top 19/226 | 226
+top30 ĐỔI HẠNG (điểm giữ)	acepow-fuan	IB2300315082#0	12M33D902E310	acepow-fuan|12M33D902E310|LV634C||APW720|720|900|800|1000|LV634C|728|801|12M33D902E310|820	top 21/225 | 225 → top 20/225 | 225
+top30 ĐỔI HẠNG (điểm giữ)	sanq-power	IB2300315082#0	D2842LE213	sanq-power|D2842LE213|LVI634B||SQN825|660/825|600/750|D2842LE213|LVI634B|206|4000|7600|3610×1610×2040|6058X2438X2896	top 22/223 | 223 → top 21/223 | 223
+top30 ĐỔI HẠNG (điểm giữ)	jet-power	IB2300315082#0	K29G1210D	jet-power|K29G1210D|JET634B||GF825|825|660|750|600|K29G1210D|12V|ELECTRIC|296|138×165|JET634B	top 23/221 | 221 → top 22/221 | 221
+top30 ĐỔI HẠNG (điểm giữ)	uleengen	IB2300315082#0	12M33CD748E200	uleengen|12M33CD748E200|MXH6304||CCFJ600W|600|750|12M33CD748E200|680|12|150*185|392|1500|IMOII|MXH6304|3596*1521*1927|6410	top 24/221 | 221 → top 23/221 | 221
+top30 ĐỔI HẠNG (điểm giữ)	kaihua-genset	IB2300315082#0	8M33G1D0/5	kaihua-genset|8M33G1D0/5|S6L1DC41||HCBD880III|880|800|8M33G1D0/5|S6L1DC41|4200*2100*2080|ISO20'FTHQ|DOWNLOAD	top 25/216 | 216 → top 24/216 | 216
+top30 ĐỔI HẠNG (điểm giữ)	jet-power	IB2300315082#0	K33G1310D	jet-power|K33G1310D|JET634C||GF880|880|704|800|640|K33G1310D|12V|ELECTRIC|314|140×170|JET634C	top 26/214 | 214 → top 25/214 | 214
+top30 ĐỔI HẠNG (điểm giữ)	eastern-lion-fuan	IB2300315082#0	WD327TAD73	eastern-lion-fuan|WD327TAD73|EL354H||GF/GFSWX600|600|750|667|834|WD327TAD73/1500|730803|EL354H|600|SMARTGEN6120|DETAIL	top 27/213 | 213 → top 26/213 | 213
+top30 ĐỔI HẠNG (điểm giữ)	byc-power	IB2300315082#0	YCTD201000G30	byc-power|YCTD201000G30|634B||BYYC825|600|750|660|825|YCTD201000G30|1500|668|634B|600	top 28/213 | 213 → top 27/213 | 213
+top30 ĐỔI HẠNG (điểm giữ)	eastern-lion-fuan	IB2300315082#0	WD327TAD82	eastern-lion-fuan|WD327TAD82|EL404C||GF/GFSWX640|640|800|711|889|WD327TAD82/1500|820902|EL404C|640|SMARTGEN6120|DETAIL	top 29/206 | 206 → top 28/206 | 206
+top30 ĐỔI HẠNG (điểm giữ)	eastern-lion-fuan	IB2300315082#0	WD327TAD78	eastern-lion-fuan|WD327TAD78|EL404C||GF/GFSWX640|640|800|711|889|WD327TAD78/1500|780858|EL404C|640|SMARTGEN6120|DETAIL	top 30/206 | 206 → top 29/206 | 206
+top30 VÀO top: điểm giữ (chọn lại)	rcg-power	IB2300315082#0	S12A2PTA2	rcg-power|S12A2PTA2|S6L1DD4||RJM900D5S|900KVA/720KW|1000KVA/800KW|S12A2PTA2|S6L1DD4|PDF	ngoài top | 227 → top 18/227 | 227
+top30 VÀO top: điểm giữ (chọn lại)	penlucky	IB2300315082#0	12M26D792E201	penlucky|12M26D792E201|TALA473F||PLW900/B7|900|8182|12M26D792E201|TALA473F|4030*1871*2131|ISO20’FTHQ|VIEW	ngoài top | 206 → top 30/206 | 206
+top30 CHỈ all ĐỔI (ngoài top 30)		IB2400311120#1			 → 
+top30 RA top: bị LOẠI khỏi ứng viên	comappower	IB2400448320#0	YC6B210LD20	comappower|YC6B210LD20|||COM165|165KVA|132KW|150KVA|120KW|YC6B210LD20|6|COM165	top 5/229 | 229 → ngoài top | không ứng viên
+top30 RA top: điểm giữ (bị đẩy)	bdadl-shanghai	IB2400448320#0	1106A70TAG2	bdadl-shanghai|1106A70TAG2|||BDAP120|120/150|珀金斯|1106A70TAG2|6|701|16|≤215|2410*930*1650|1550	top 19/139 | 139 → ngoài top | 139
+top30 ĐỔI HẠNG (điểm giữ)	bdadl-shanghai	IB2400448320#0	6BTAA59G12	bdadl-shanghai|6BTAA59G12|||BDAC120|120/150|东风康明斯|6BTAA59G12|6|588|16|≤206|2300*850*1450|1100	top 20/139 | 139 → top 19/139 | 139
+top30 ĐỔI HẠNG (điểm giữ)	cat-tianjin	IB2400448320#0	C7.1	cat-tianjin|C7.1|||最大额定功率|165KVA165KVA	top 21/139 | 139 → top 20/139 | 139
+top30 VÀO top: điểm giữ (chọn lại)	comappower	IB2400448320#0	1106A70TAG2	comappower|1106A70TAG2|||COM165PE|165KVA|132KW|150KVA|120KW|1106A70TAG2|6|COM165PE	ngoài top | 229 → top 5/229 | 229
+top30 VÀO top: điểm giữ (chọn lại)	bdadl-shanghai	IB2400448320#0	6HTAA65G31	bdadl-shanghai|6HTAA65G31|||BDAS120|120/150|上柴股份|6HTAA65G31(国三)|6|65|15|≤192|2400*940*1400|1250	ngoài top | 139 → top 21/139 | 139
+top30 CHỈ all ĐỔI (ngoài top 30)		IB2400495696#0			 → 
+top30 CHỈ all ĐỔI (ngoài top 30)		IB2500089757#0			 → 
+top30 RA top: bị LOẠI khỏi ứng viên	kaichen-jiangsu	IB2500222084#0	YC4D60D25	kaichen-jiangsu|YC4D60D25|||KCY40GF|32|40|35|44|YC4D60D25|	top 23/229 | 229 → ngoài top | không ứng viên
+top30 RA top: bị LOẠI khỏi ứng viên	powerzoo	IB2500222084#0	YC4D60D25	powerzoo|YC4D60D25|||YC40P5|32/40|352/44|YC4D60D25|VIEWDETAIL»	top 24/229 | 229 → ngoài top | không ứng viên
+top30 ĐỔI HẠNG (điểm giữ)	voltgent	IB2500222084#0	4ZTAA32G33	voltgent|4ZTAA32G33|||VSC455S3|45|36|40|32|SDEC|4ZTAA32G33|[EN][RU][ES][PT]	top 25/229 | 229 → top 23/229 | 229
+top30 ĐỔI HẠNG (điểm giữ)	eastern-lion-fuan	IB2500222084#0	YC4D60D21	eastern-lion-fuan|YC4D60D21|EL224C||GF/GFSYC34|34|43|38|48|YC4D60D21|40|EL224C|34|SMARTGEN6120|DETAIL	top 26/223 | 223 → top 24/223 | 223
+top30 ĐỔI HẠNG (điểm giữ)	yongcai-elecmama	IB2500222084#0	1004G	yongcai-elecmama|1004G|ELECMAMA224C||YCM34LO|47|37|43|34|LOVOL|1004G|40|4|69L/H|ELECMAMA224C|34KW	top 27/223 | 223 → top 25/223 | 223
+top30 ĐỔI HẠNG (điểm giữ)	jet-power	IB2500222084#0	V3800T	jet-power|V3800T|JET184J||K45D5|450|360|400|320|V3800T|T2|230|4|EGV|3769|100×120|JET184J|1800*750*1050|720|2200*950*1150|950	top 28/221 | 221 → top 26/221 | 221
+top30 ĐỔI HẠNG (điểm giữ)	aosif	IB2500222084#0	WP23D47E201	aosif|WP23D47E201|||AW50|44/35|50/40|WP23D47E201|111|4L|23|	top 29/220 | 220 → top 27/220 | 220
+top30 ĐỔI HẠNG (điểm giữ)	powerzoo	IB2500222084#0	YC4D65D20	powerzoo|YC4D65D20|||Y45P6|36/45|40/50|YC4D65D20|VIEWDETAIL»	top 30/216 | 216 → top 28/216 | 216
+top30 VÀO top: điểm giữ (chọn lại)	gordon-power	IB2500222084#0	WP23D47E201	gordon-power|WP23D47E201|||GDWP50|36|45|40|50|WP23D47E201|1800|43|108|L489×92|2289|143×80×109|220×890×128	ngoài top | 216 → top 29/216 | 216
+top30 VÀO top: điểm giữ (chọn lại)	acepow-fuan	IB2500222084#0	F4L912TD	acepow-fuan|F4L912TD|||MODELNUMBER:|APD15|ENGINEMODEL:|F4L912TD|ALTERNATORTYPE:|SELFEXCITATION,BRUSHLESSTYPE|MODEL|APD43|PRIMEPOWER(KVA/KW)|43/34|STANDBYPOWER(KVA/KW)|473/374|RATEDVOLTAGE(V)|400/230|RATEDSPEED(RPM)|1500|RATEDFREQUENCY(HZ)|50|POWERFACTOR|08|MODEL|F4L912TD|RATEDPOWER(KW)|38|STARTINGSYSTEM|DC12VELECTRONICSTART|BORE×STROKE(MM)|100*120|POWERFACTOR|08|PROTECTIONGRADE|IP23|VOLTAGEREGULATION,STEADYSTATE|≤±1%	ngoài top | 215 → top 30/215 | 215
+top30 CHỈ all ĐỔI (ngoài top 30)		IB2500410768#0			 → 
+top30 ALL: dòng THÊM vào ứng viên	voltgent	IB2200016981#1	4F24TIG11	voltgent|4F24TIG11|||VR405S5|40|32|40|32|RAYWIN|4F24TIG11|[EN][RU][ES][PT]	 → 169
+top30 ALL: dòng THÊM vào ứng viên	voltgent	IB2200016981#1	4F24TIG11	voltgent|4F24TIG11||VR405S5	 → 169
+top30 ALL: dòng THÊM vào ứng viên	elitech-power	IB2200016981#1	4F24TIG11	elitech-power|4F24TIG11||MODEL:EPS403VR|40KVA|3PHASE|50HZ|POWER(KVA)|40|ENGINEMODEL|4F24TIG11|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTENDEDOPTIONAVAILABLE	 → 169
+top30 ALL: dòng BỚT khỏi ứng viên	yunding-jiangsu	IB2300089882#0	YC4D60D25	yunding-jiangsu|YC4D60D25|||YDY40GF|40|50|72|YC4D60D25|4|102*118|386|12|220|1800*750*1200|920	189 → 
+top30 ALL: dòng BỚT khỏi ứng viên	kaichen-jiangsu	IB2300131371#0	YC4D60D25	kaichen-jiangsu|YC4D60D25|||KCY40GF|32|40|35|44|YC4D60D25|	196 → 
+top30 ALL: dòng BỚT khỏi ứng viên	powerzoo	IB2300131371#0	YC4D60D25	powerzoo|YC4D60D25|||YC40P5|32/40|352/44|YC4D60D25|VIEWDETAIL»	196 → 
+top30 ALL: dòng BỚT khỏi ứng viên	landtop-fuzhou	IB2300131371#0	YC4D60D25	landtop-fuzhou|YC4D60D25|LTP184S532||LTP44YC|44|35|40|32|ELECTRONIC|YC4D60D25|LTP184S532	146 → 
+top30 ALL: dòng BỚT khỏi ứng viên	waeta-fujian	IB2300131371#0	YC4D60D25	waeta-fujian|YC4D60D25|||WTAYC41|41|33|38|30|YC4D60D25|4L|421|YUCHAISERIESXLSX	112 → 
+top30 ALL: dòng BỚT khỏi ứng viên	app-power-anpu	IB2300131371#0	YC4D60D25	app-power-anpu|YC4D60D25|||APP30GF|30|38|33|41|YC4D60D25|	112 → 
+top30 ALL: dòng BỚT khỏi ứng viên	walter-yangzhou	IB2300131371#0	YC4D60D25	walter-yangzhou|YC4D60D25|||WETY44|44|40|YUCHAI|YC4D60D25|1800*700*1000	106 → 
+top30 ALL: dòng THÊM vào ứng viên	voltgent	IB2300163844#1	4F24TIG11	voltgent|4F24TIG11|||VR405S5|40|32|40|32|RAYWIN|4F24TIG11|[EN][RU][ES][PT]	 → 136
+top30 ALL: dòng THÊM vào ứng viên	elitech-power	IB2300163844#1	4F24TIG11	elitech-power|4F24TIG11||MODEL:EPS403VR|40KVA|3PHASE|50HZ|POWER(KVA)|40|ENGINEMODEL|4F24TIG11|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTENDEDOPTIONAVAILABLE	 → 136
+top30 ALL: dòng THÊM vào ứng viên	voltgent	IB2300198424#0	4F24TIG11	voltgent|4F24TIG11|||VR405S5|40|32|40|32|RAYWIN|4F24TIG11|[EN][RU][ES][PT]	 → 169
+top30 ALL: dòng THÊM vào ứng viên	voltgent	IB2300198424#0	4F24TIG11	voltgent|4F24TIG11||VR405S5	 → 169
+top30 ALL: dòng THÊM vào ứng viên	elitech-power	IB2300198424#0	4F24TIG11	elitech-power|4F24TIG11||MODEL:EPS403VR|40KVA|3PHASE|50HZ|POWER(KVA)|40|ENGINEMODEL|4F24TIG11|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTENDEDOPTIONAVAILABLE	 → 169
+top30 ALL: dòng THÊM vào ứng viên	elitech-power	IB2300266461#0	4F24TIG11	elitech-power|4F24TIG11||MODEL:EPS403VR|40KVA|3PHASE|50HZ|POWER(KVA)|40|ENGINEMODEL|4F24TIG11|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTENDEDOPTIONAVAILABLE	 → 169
+top30 ALL: dòng BỚT khỏi ứng viên	rcg-power	IB2300315082#0	DP222CA	rcg-power|DP222CA|TALA49B||RHD750D5S|750KVA/600KW|825KVA/660KW|DP222CA|TALA49B|PDF	247 → 
+top30 ALL: dòng BỚT khỏi ứng viên	rcg-power	IB2300315082#0	DP222CA	rcg-power|DP222CA|S5L1DH4||RHD750D5S|750KVA/600KW|825KVA/660KW|DP222CA|S5L1DH4|PDF	247 → 
+top30 ALL: dòng BỚT khỏi ứng viên	comappower	IB2300315082#0	DP222CA	comappower|DP222CA|||COM825DS|825KVA|660KW|750KVA|600KW|DP222CA|12|COM825DS	229 → 
+top30 ALL: dòng BỚT khỏi ứng viên	longkai-power	IB2300315082#0	DP222CA	longkai-power|DP222CA|||LG610DS|840|671|763|610|DP222CA|OP3700*1700*2200|20FT|	227 → 
+top30 ALL: dòng BỚT khỏi ứng viên	powerzoo	IB2300315082#0	DP222CA	powerzoo|DP222CA||MODEL:H762P5PRIMEPOWER(KW/KVA):610/762STANDBYPOWER(KW/KVA):671/838ENGINE:DP222CAFREQUENCY:50HZFUELCONS100%(L/H):177ENGINEMODEL:DP222CAPROTECTIONGRADE:IP23	227 → 
+top30 ALL: dòng BỚT khỏi ứng viên	aosif	IB2300315082#0	DP222CA	aosif|DP222CA|||AD839|763/610|839/671|DP222CA|118|12V|219|	227 → 
+top30 ALL: dòng BỚT khỏi ứng viên	longkai-power	IB2300315082#0	DP222CA	longkai-power|DP222CA|||LG690DS/I|950|760|863|690|DP222CA|OP3700*1700*2200|AT4888*1800*2500|	214 → 
+top30 ALL: dòng BỚT khỏi ứng viên	comappower	IB2300315082#0	DP222CA	comappower|DP222CA|||COM935DS|935KVA|748KW|863KVA|680KW|DP222CA|12|COM935DS	214 → 
+top30 ALL: dòng BỚT khỏi ứng viên	long-gen	IB2300315082#0	DP222CA	long-gen|DP222CA|TALA49B||LGDO825|600|750|660|825|DP222CA|WHI6B|TALA49B|4000X1400X2200|5000|5200X1700X2400|6000|DOWNLOAD	197 → 
+top30 ALL: dòng BỚT khỏi ứng viên	mecca-power	IB2300315082#0	DP222CA	mecca-power|DP222CA|||MC840D|839|671|763|610|DP222CA|KOREA|161|12V|219|ECU|/|3800*1700*2200|4900	187 → 
+top30 ALL: dòng BỚT khỏi ứng viên	xingguang-jiangsu	IB2300315082#0	DP222CA	xingguang-jiangsu|DP222CA|||XG840S3|840|764|DOOSAN|DP222CA|PDF	187 → 
+top30 ALL: dòng BỚT khỏi ứng viên	long-gen	IB2300315082#0	DP222CA	long-gen|DP222CA|TALA49C||LGDO950|690|8625|760|950|DP222CA|WHI6B|TALA49C|4000X1400X2200|5000|5200X1700X2400|6000|DOWNLOAD	182 → 
+top30 ALL: dòng BỚT khỏi ứng viên	xingguang-jiangsu	IB2300315082#0	DP222CA	xingguang-jiangsu|DP222CA|||XG950S36|950|865|DOOSAN|DP222CA|PDF	174 → 
+top30 ALL: dòng BỚT khỏi ứng viên	agg-fuzhou	IB2300315082#0	DP222CA	agg-fuzhou|DP222CA|||H825E5|825/660|750/600|DP222CA|HYUNDAI	139 → 
+top30 ALL: dòng BỚT khỏi ứng viên	agg-fuzhou	IB2300315082#0	DP222CA	agg-fuzhou|DP222CA|||H825E5|825/660|750/600|DP222CA	139 → 
+top30 ALL: dòng BỚT khỏi ứng viên	lees-power	IB2300315082#0	DP222CA	lees-power|DP222CA|||LSDS840S3|840|764|672|611|DP222CA|PDF	137 → 
+top30 ALL: dòng BỚT khỏi ứng viên	depco-power	IB2300315082#0	DP222CA	depco-power|DP222CA||ITEMNO:DPKDD840FREQUENCY(HZ):50PHASE:3VOLTAGE(V):380ENGINE:HYUNDAIENGINEMODEL:DP222CAPRP(KW):610PRP(KVA):763ESP(KW):670ESP(KVA):838ARRANGEMENT:V12GOVERNOR:ELECTRICAL|DETAILSGENERATORSET|GENSETMODEL|DPKDD840|TYPE|SILENT|FREQUENCY(HZ)|50|SPEED(RPM)|1500|PHASE|3|RATEDVOLTAGE|380V|PRIMEOUTPUT|610KW/763KVA|STANDBYOUTPUT|670KW/838KVA|CYLINDER|12|COOLINGSYSTEM|WATER|NW(KG)|6400|SIZE(L*W*H)MM|4800*1800*2520|FUELCON(L/H)||FUELCAPACITYTANK|950L|RUNNINGTIME(H)|8|SOUNDDECIBEL|70DB75DB|DETAILSENGINE|BRAND|HYUNDAI|MODEL|DP222CA|FUEL|DIESEL|CYLINDER|12|COOLINGSYSTEM|WATERCOOLING|CYLIDERARRANGEMANT|INLINE|BOREANDSTROKE(MM)|128X142|CYLE|4STAOKE|COMPRESSIONRATIO|150:1|GOVERNOR|ELECTRICAL|DISPLACEMENT(L)|21927|DETAILSALTERNATOR|BRAND|DEPCO,LEROYSOMER,STAMFORD,MECCALTE|MODEL|DPC640/TALA49C/LSA493M8/S6L1DC4/ECO431S4A|NOOFBEARINGS|1|INSULATIONCLASS|H|WIRES|12|INGRESSPROTECTION|IP23|EXCITATIONSYSTEM|SHUNT|VOLRAGE|±1%	137 → 
+top30 ALL: dòng BỚT khỏi ứng viên	waeta-fujian	IB2300315082#0	DP222CA	waeta-fujian|DP222CA|||WTADS838|838|670|763|610|DP222CA|12V|219|DOOSANSERIESXLSX	137 → 
+top30 ALL: dòng BỚT khỏi ứng viên	keypower	IB2300315082#0	DP222CA	keypower|DP222CA||FUELCONSL/H(100%):FREQUENCY:50HZMODEL:KPH762PPRIMEPOWER(KW/KVA):610/762STANDBYPOWER(KW/KVA):671/838FUELCONS100%(L/H):177ENGINEMODEL:DP222CAPROTECTIONGRADE:IP23	137 → 
+top30 ALL: dòng BỚT khỏi ứng viên	walter-yangzhou	IB2300315082#0	DP222CA	walter-yangzhou|DP222CA|||WETH840|840|763|DOOSAN|DP222CA|3700*1700*2200	137 → 
+top30 ALL: dòng BỚT khỏi ứng viên	walter-yangzhou	IB2300315082#0	DP222CA	walter-yangzhou|DP222CA|||WET671|840|671|763|610|DP222CA|3700*1700*2200	137 → 
+top30 ALL: dòng BỚT khỏi ứng viên	agg-fuzhou	IB2300315082#0	DP222CA	agg-fuzhou|DP222CA|||H938E6|938/750|850/680|DP222CA|HYUNDAI	126 → 
+top30 ALL: dòng BỚT khỏi ứng viên	agg-fuzhou	IB2300315082#0	DP222CA	agg-fuzhou|DP222CA|||H938E6|938/750|850/680|DP222CA	126 → 
+top30 ALL: dòng BỚT khỏi ứng viên	lees-power	IB2300315082#0	DP222CA	lees-power|DP222CA|||LSDS950S36|950|865|760|692|DP222CA|PDF	124 → 
+top30 ALL: dòng BỚT khỏi ứng viên	waeta-fujian	IB2300315082#0	DP222CA	waeta-fujian|DP222CA|||WTADS950|950|760|863|690|DP222CA|12V|219|DOOSANSERIESXLSX	124 → 
+top30 ALL: dòng BỚT khỏi ứng viên	previa-ningde	IB2300315082#0	DP222CA	previa-ningde|DP222CA|||PR610DS|840|671|763|610|DP222CA|OP3700*1700*2200|20FT	122 → 
+top30 ALL: dòng BỚT khỏi ứng viên	previa-ningde	IB2300315082#0	DP222CA	previa-ningde|DP222CA|||PR690DS/I|950|760|863|690|DP222CA|OP3700*1700*2200|AT4888*1800*2500	109 → 
+top30 ALL: dòng THÊM vào ứng viên	voltgent	IB2400311120#1	4F24TIG11	voltgent|4F24TIG11|||VR405S5|40|32|40|32|RAYWIN|4F24TIG11|[EN][RU][ES][PT]	 → 136
+top30 ALL: dòng THÊM vào ứng viên	voltgent	IB2400311120#1	4F24TIG11	voltgent|4F24TIG11||VR405S5	 → 136
+top30 ALL: dòng THÊM vào ứng viên	elitech-power	IB2400311120#1	4F24TIG11	elitech-power|4F24TIG11||MODEL:EPS403VR|40KVA|3PHASE|50HZ|POWER(KVA)|40|ENGINEMODEL|4F24TIG11|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTENDEDOPTIONAVAILABLE	 → 136
+top30 ALL: dòng BỚT khỏi ứng viên	comappower	IB2400448320#0	YC6B210LD20	comappower|YC6B210LD20|||COM165|165KVA|132KW|150KVA|120KW|YC6B210LD20|6|COM165	229 → 
+top30 ALL: dòng BỚT khỏi ứng viên	fdk-energy	IB2400448320#0	YC6B210LD20	fdk-energy|YC6B210LD20|NIANFENGNFL274D||Y165V2H2(60HZ)CONTACT|165KVA/132KW|150KVA/120KW|YC6B210LD20|YUCHAI(CHINA)|NIANFENGNFL274D|CLICKHERE|	269 → 
+top30 ALL: dòng BỚT khỏi ứng viên	fdk-energy	IB2400448320#0	YC6B210LD20	fdk-energy|YC6B210LD20|NIANFENGNFL274D||Y165V2H2CONTACT|165KVA/132KW|150KVA/120KW|YC6B210LD20|YUCHAI(CHINA)|NIANFENGNFL274D|CLICKHERE	269 → 
+top30 ALL: dòng BỚT khỏi ứng viên	uleengen	IB2400448320#0	YC6B210LD20	uleengen|YC6B210LD20|274ES||UY150GF|120|150|YC6B210LD20|YUCHAI|140|6|108*125|6871|28|274ES|2300X830X1300|1600	269 → 
+top30 ALL: dòng BỚT khỏi ứng viên	uleengen	IB2400448320#0	YC6B210LD20	uleengen|YC6B210LD20|274ES||UY150GF|120|150|YC6B210LD20|140|6|108*125|6871|28|274ES|2300X830X1300|1600	269 → 
+top30 ALL: dòng BỚT khỏi ứng viên	longkai-power	IB2400448320#0	YC6B210LD20	longkai-power|YC6B210LD20|||LG120YC|165|132|150|120|YC6B210LD20|OP2450*950*1450|AT3288*1130*1850|	229 → 
+top30 ALL: dòng BỚT khỏi ứng viên	powerzoo	IB2400448320#0	YC6B210LD20	powerzoo|YC6B210LD20|||Y150P6|120/150|132/165|YC6B210LD20|VIEWDETAIL»	229 → 
+top30 ALL: dòng BỚT khỏi ứng viên	uleengen	IB2400448320#0	YC6B210LD20	uleengen|YC6B210LD20|||UY150GF|120|150|YC6B210LD20|玉柴|140|6|108*125|6871|28|274人|2300X830X1300|1600	229 → 
+top30 ALL: dòng BỚT khỏi ứng viên	uleengen	IB2400448320#0	YC6B210LD20	uleengen|YC6B210LD20|||UY150GF|120|150|YC6B210LD20|140|6|108*125|6871|28|274人|2300X830X1300|1600	229 → 
+top30 ALL: dòng BỚT khỏi ứng viên	minsun-motor	IB2400448320#0	YC6B210LD20	minsun-motor|YC6B210LD20|SYA274E||GFY150|150|120|YC6B210LD20|SYA274E	229 → 
+top30 ALL: dòng BỚT khỏi ứng viên	kaihua-genset	IB2400448320#0	YC6B210LD20	kaihua-genset|YC6B210LD20|||KH125GF|173|157|YC6B210LD20|2430*900*1280|1350	224 → 
+top30 ALL: dòng BỚT khỏi ứng viên	deman-power	IB2400448320#0	YC6B210LD20	deman-power|YC6B210LD20||DM165YC165KVA132KW150KVA120KWYC6B210LD206CONTACTUS	189 → 
+top30 ALL: dòng BỚT khỏi ứng viên	mecca-power	IB2400448320#0	YC6B210LD20	mecca-power|YC6B210LD20|||MC165YC|165|132|150|120|YC6B210LD20|CN|326|6L/TCA|73|M/E|2400*880*1560|1580	189 → 
+top30 ALL: dòng BỚT khỏi ứng viên	mecca-power	IB2400448320#0	YC6B210LD20	mecca-power|YC6B210LD20|||MC163YC|120|150|130|163|YC6B210LD20|	189 → 
+top30 ALL: dòng BỚT khỏi ứng viên	awt-aiweite	IB2400448320#0	YC6B210LD20	awt-aiweite|YC6B210LD20|||AWTY125|125|156|139|174|YC6B210LD20|2500*850*1450|1450|3200*1300*1850|2350	185 → 
+top30 ALL: dòng BỚT khỏi ứng viên	awt-aiweite	IB2400448320#0	YC6B210LD20	awt-aiweite|YC6B210LD20|||AWTY125|125|156|138|173|YC6B210LD20|2500*850*1300|1700|3200*1300*1850|2600	185 → 
+top30 ALL: dòng BỚT khỏi ứng viên	landtop-fuzhou	IB2400448320#0	YC6B210LD20	landtop-fuzhou|YC6B210LD20|LTP274S3120||LTP165YC|165|132|150|120|ELECTRONIC|YC6B210LD20|LTP274S3120	179 → 
+top30 ALL: dòng BỚT khỏi ứng viên	jianghao-genset	IB2400448320#0	YC6B210LD20	jianghao-genset|YC6B210LD20|||JHY140GF|175|140|YC6B210LD20|6L|108*132|725|21|210|1400*810*1120|760	172 → 
+top30 ALL: dòng BỚT khỏi ứng viên	excel-power-ningde	IB2400448320#0	YC6B210LD20	excel-power-ningde|YC6B210LD20|||EPYC150|120|150|72|165|YC6B210LD20|2736|2400*1050*1470|2800*1100*1600|	139 → 
+top30 ALL: dòng BỚT khỏi ứng viên	mamo-power	IB2400448320#0	YC6B210LD20	mamo-power|YC6B210LD20|||TYC165|120|150|132|165|YC6B210LD20|140|O|O|O	139 → 
+top30 ALL: dòng BỚT khỏi ứng viên	pauway-tianjin	IB2400448320#0	YC6B210LD20	pauway-tianjin|YC6B210LD20|||PWY16560|120/150|132/165|YC6B210LD20|VIEWPDF	139 → 
+top30 ALL: dòng BỚT khỏi ứng viên	walter-yangzhou	IB2400448320#0	YC6B210LD20	walter-yangzhou|YC6B210LD20|||WETYC165B|165|150|YUCHAI|YC6B210LD20|2300*1100*1500	139 → 
+top30 ALL: dòng BỚT khỏi ứng viên	yanan-power	IB2400448320#0	YC6B210LD20	yanan-power|YC6B210LD20|||YN165YC|165KVA|132KW|150KVA|120KW|YC6B210LD20|6|YN165YC	139 → 
+top30 ALL: dòng BỚT khỏi ứng viên	waeta-fujian	IB2400448320#0	YC6B210LD20	waeta-fujian|YC6B210LD20|||WTAYC165|165|132|150|120|YC6B210LD20|6L|725|YUCHAISERIESXLSX	139 → 
+top30 ALL: dòng BỚT khỏi ứng viên	previa-ningde	IB2400448320#0	YC6B210LD20	previa-ningde|YC6B210LD20|||PR120YC|165|132|150|120|YC6B210LD20|OP2450*950*1450|AT3288*1130*1850	124 → 
+top30 ALL: dòng THÊM vào ứng viên	voltgent	IB2400495696#0	4F24TIG11	voltgent|4F24TIG11|||VR405S5|40|32|40|32|RAYWIN|4F24TIG11|[EN][RU][ES][PT]	 → 136
+top30 ALL: dòng THÊM vào ứng viên	elitech-power	IB2400495696#0	4F24TIG11	elitech-power|4F24TIG11||MODEL:EPS403VR|40KVA|3PHASE|50HZ|POWER(KVA)|40|ENGINEMODEL|4F24TIG11|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTENDEDOPTIONAVAILABLE	 → 136
+top30 ALL: dòng THÊM vào ứng viên	voltgent	IB2500089757#0	4F24TIG11	voltgent|4F24TIG11|||VR405S5|40|32|40|32|RAYWIN|4F24TIG11|[EN][RU][ES][PT]	 → 136
+top30 ALL: dòng THÊM vào ứng viên	elitech-power	IB2500089757#0	4F24TIG11	elitech-power|4F24TIG11||MODEL:EPS403VR|40KVA|3PHASE|50HZ|POWER(KVA)|40|ENGINEMODEL|4F24TIG11|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTENDEDOPTIONAVAILABLE	 → 136
+top30 ALL: dòng BỚT khỏi ứng viên	kaichen-jiangsu	IB2500222084#0	YC4D60D25	kaichen-jiangsu|YC4D60D25|||KCY40GF|32|40|35|44|YC4D60D25|	229 → 
+top30 ALL: dòng BỚT khỏi ứng viên	powerzoo	IB2500222084#0	YC4D60D25	powerzoo|YC4D60D25|||YC40P5|32/40|352/44|YC4D60D25|VIEWDETAIL»	229 → 
+top30 ALL: dòng BỚT khỏi ứng viên	powerzoo	IB2500222084#0	YC4D60D25	powerzoo|YC4D60D25||MODEL:YC40P5PRIMEPOWER(KW/KVA):32/40STANDBYPOWER(KW/KVA):352/44ENGINE:YC4D60D25FREQUENCY:50HZFUELCONS100%(L/H):105ENGINEMODEL:YC4D60D25PROTECTIONGRADE:IP23	229 → 
+top30 ALL: dòng BỚT khỏi ứng viên	awt-aiweite	IB2500222084#0	YC4D60D25	awt-aiweite|YC4D60D25|||AWTY35|35|44|40|50|YC4D60D25|1600*800*1100|500|2200*1000*1450|950	180 → 
+top30 ALL: dòng BỚT khỏi ứng viên	landtop-fuzhou	IB2500222084#0	YC4D60D25	landtop-fuzhou|YC4D60D25|LTP184S532||LTP44YC|44|35|40|32|ELECTRONIC|YC4D60D25|LTP184S532	179 → 
+top30 ALL: dòng BỚT khỏi ứng viên	keypower	IB2500222084#0	YC4D60D25	keypower|YC4D60D25|||GENERATORMODEL|KPYC40P	139 → 
+top30 ALL: dòng BỚT khỏi ứng viên	keypower	IB2500222084#0	YC4D60D25	keypower|YC4D60D25||FUELCONSL/H(100%):FREQUENCY:50HZMODEL:KPYC40PPRIMEPOWER(KW/KVA):32/40STANDBYPOWER(KW/KVA):352/44FUELCONS100%(L/H):105ENGINEMODEL:YC4D60D25PROTECTIONGRADE:IP23	139 → 
+top30 ALL: dòng BỚT khỏi ứng viên	walter-yangzhou	IB2500222084#0	YC4D60D25	walter-yangzhou|YC4D60D25|||WET40|4375|35|45|36|YC4D60D25|1800*700*1000	130 → 
+top30 ALL: dòng BỚT khỏi ứng viên	zhengchi-power	IB2500222084#0	YC4D60D25	zhengchi-power|YC4D60D25|||35KW|40KW|玉柴|ZCDLY40|YC4D60D25|50HZ|230/400|63/105|155G/KWH|三相四线|6|82|1320×552×1180|700|更多	125 → 
+top30 ALL: dòng THÊM vào ứng viên	voltgent	IB2500410768#0	4F24TIG11	voltgent|4F24TIG11|||VR405S5|40|32|40|32|RAYWIN|4F24TIG11|[EN][RU][ES][PT]	 → 136
+top30 ALL: dòng THÊM vào ứng viên	elitech-power	IB2500410768#0	4F24TIG11	elitech-power|4F24TIG11||MODEL:EPS403VR|40KVA|3PHASE|50HZ|POWER(KVA)|40|ENGINEMODEL|4F24TIG11|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTENDEDOPTIONAVAILABLE	 → 136
