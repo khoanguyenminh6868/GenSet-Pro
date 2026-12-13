@@ -3036,9 +3036,10 @@
   // added. `engine` / `alt`: the cell under the source's "Engine Model" / "Alternator Model" title (cellsOf of the row); only
   // that cell is read as the part, and only when it is a code. The outputs of such a table are read by its titles only.
   const HEADER_LINES = [
-    ...[["KDGC22S", "50Hz 3 phases+4 wires, 400/230V, pf 0.8."], ["KDGC27S1", "60Hz 3 phases+4 wires, 220/127V, pf 0.8."]].map(([first, hz]) => ({
+    // Bản cào 12/12/2026 (PR dữ liệu 4 NCC) ghi dòng mô tả 60 Hz là "generator set s" (dòng 168 của 137.md), chép nguyên văn.
+    ...[["KDGC22S", "sets", "50Hz 3 phases+4 wires, 400/230V, pf 0.8."], ["KDGC27S1", "set s", "60Hz 3 phases+4 wires, 220/127V, pf 0.8."]].map(([first, sets, hz]) => ({
       supplierId: "camda-generator", n: 137, header: "| Open Type | kVA | kW | kVA | kW", first, engine: 5, alt: 6,
-      add: [`| Camda diesel generator sets powered by Cummins, open type. ${hz}`, "| Genset Model | Standby power | Prime power | Engine Model | Alternator Model | Dimension L×W×H（mm) | Weight (kg)"] })),
+      add: [`| Camda diesel generator ${sets} powered by Cummins, open type. ${hz}`, "| Genset Model | Standby power | Prime power | Engine Model | Alternator Model | Dimension L×W×H（mm) | Weight (kg)"] })),
     { supplierId: "camda-generator", n: 158, header: "| Open Type | kVA | kW | kVA | kW", first: "KDGP8S", engine: 5,
       add: ["| Camda Diesel Generator Set s powered by Perkins, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8.", "| Genset Model | Standby power | Prime power | Engine Model | Dimension L×W×H（mm) | Weight (kg)"] },
     { supplierId: "camda-generator", n: 158, header: "| Open Type | kVA | kW | kVA | kW", first: "KDGP10S1", engine: 5,
@@ -3069,6 +3070,27 @@
   const TABLE_CAPTIONS = [
     ["camda-generator", 138, "| KDGC22S | 27 | 22 | 25 | 20 | 4B3.9-G2 | PI144E | 2350×1133×1516", "| | Camda diesel generator sets powered by Cummins, silent type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
     ["camda-generator", 155, "| KDGC660S | 800 | 660 | 725 | 580 | 4006-23TAG2A | LSA49.1M6 | 6058×2438×2591 | 10370", "| camda containerized Diesel Generator Set s powered by Perkins 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    // camda lượt cào 12/12/2026 (PR dữ liệu 4 NCC, quyết định điều phối 12/12 câu 4): n157 Perkins silent (bảng 50 Hz + bảng 60 Hz),
+    // n167 Yuchai open (16 bảng một dòng dưới MỘT dòng mô tả 50Hz, giữa chỉ là dòng bảng). n160 (khí Yuchai) KHÔNG có dòng mô tả Hz
+    // (chỉ "| Frequency | 50Hz / 60Hz" của trang) nên để trống.
+    ["camda-generator", 157, "| KDGP8S | 10 | 8 | 9 | 7 | 403D-11G | 2200×1033×1304 | 896", "| Camda diesel generator sets powered by Perkins, silent type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 157, "| KDGP10S1 | 12 | 10 | 11 | 9 | 403D-11G | 2200×1033×1304 | 946", "| Camda diesel generator set s powered by Perkins, silent type. 60Hz 3 phases+4 wires, 220/127V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY33S | YC4D60-D21 | 33/30 | EG180-40N2/40KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY50S | YC4D85Z-D20 | 50/45 | EG225-50N2/50KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY66S | YC4A110Z-D20 | 66/60 | EG225-60N2/60KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY88S | YC6B135Z-D20 | 88/80 | EG225-80N2/80KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY100S | YC6B155L-D21 | 100/90 | EG225-90N2/90KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY110S | YC6B180L-D20 | 110/100 | EG225-100N2/100KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY132S | YC6A200Z-D20 | 132/120 | EG280-120N/120KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY154S | YC6A230L-D20 | 154/140 | EG280-140N/140KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY165S | YC6A245L-D21 | 165/150 | EG280-160N/160KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY220S | YC6MK350L-D20 | 220/200 | EG280-200N/200KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY250S | YC6MK420L-D20 | 250/220 | EG280-230N/230KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY310S | YC6T550L-D21 | 310/280 | EG315-280N/280KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY330S | YC6T550L-D21 | 330/300 | EG315-300N/300KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY400S | YC6T600L-D22 | 400/360 | EG315-360N/360KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY440S | YC6T660L-D20 | 440/400 | EG315-400N/400KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY600S | YC6TD840L-D20 | 600/550 | EG355-560N/560KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
     ["mecca-power", 101, "| MC22C | 22 | 17.6 | 20 | 16 | 4B3.9-G11 | CN | 5.7 | 4L | 3.9 | M", "| Powered by DCEC CUMMINS Series 50HZ 400/230 V 22-550KVA"],
     ["mecca-power", 101, "| MC28C | 28 | 22 | 25 | 20 | 4B3.9-G11 | CN | 7.1 | 4L | 3.9 | M", "| Powered by DCEC CUMMINS 60HZ 220-480 V 33-550KVA"],
     ["mecca-power", 101, "| MC66C | 66 | 53 | 60 | 48 | QSB3.9-G2 | CN | 18 | 4L | 3.9 | ECU", "| Powered by DCEC CUMMINS Series 50HZ 400/230 V 22-550KVA"],
@@ -4892,6 +4914,10 @@
     // 19/11/2026): the whole table now takes the set's power from its name (NAMED_POWER, Khoa 20/11/2026).
     // mpmc MS530-2: "Standby Power: 553kVA/530kW" under "Prime Power: 602kVA" and the label table's "663kVA / 530kW".
     { supplierId: "mpmc-powertech", n: 114, genset: "MS530-2", line: "Standby Power: 553kVA/530kW", act: "drop", khoa: "Khoa 19/11/2026", why: "nguồn tự mâu thuẫn (standby 553 kVA và 663 kVA, nhỏ hơn prime 602 kVA): bỏ dòng" },
+    // elitech n174 (trang chủ, lượt cào 12/12/2026): ô động cơ "Baudouin 12M26" là TÊN HỌ động cơ, không phải mã; đọc thành khoá "12M26" thì
+    // fact của tờ họ Baudouin (12 xi lanh, dung tích…) gắn vào khoá đó thay cho mã thật (12M26G2D0/S…), soát top 30 IB2400208175#0. Bỏ
+    // bản ghi của dòng (chữ nguồn giữ nguyên trong cn/ và sources/); test du-lieu-4-ncc kiểm mã thật của họ 12M26 còn đủ.
+    { supplierId: "elitech-power", n: 174, genset: "EPS1100WC-3S", line: "| EPS1100WC-3S | Baudouin 12M26 | 1000 | 800 | 1100 | 880 | Stage II | Stamford | DSE | 50/60 | 3 | Link", act: "drop", khoa: "Khoa 12/12/2026 (PR dữ liệu 4 NCC, qua điều phối)", why: "\"Baudouin 12M26\" là tên họ động cơ, không phải mã động cơ: bỏ khoá động cơ của dòng, giữ chữ nguồn" },
     // `dropspec` (catalog-b2): the row stays, only the listed spec keys of the row are left out (the source gets ONE figure
     // wrong; the rest of the row is read as before). Not a rule: no other row changes.
     // Weight: 1,440 kg on a 1,600 kW set and 5,500 kg on a 20 kW set (the same page's 4B3.9-G2 row of the 20 kW set says 600 kg).
