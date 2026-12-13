@@ -88,6 +88,14 @@ NAMING["longkai-power"] = byFile;
 // that the file's power and engine make are the sheet's is checked on every stored sheet by pdf-dot-2.test.mjs.
 NAMING["long-gen"] = (file) => byFile(file.replace(/^CATALOGUE-GENSET-/i, ""));
 NAMING["mecca-power"] = byFile;
+// PDF đợt 4c (gas sets): repower-gas names the set's power ("300kw 50Hz Technical Specification.pdf", "Main specification of 1.2MW gas
+// genset.pdf", "1900kw Natural Gas Genset(20V).pdf"): the sheet's set must begin with that kW ("300GF-T", "1200GF-T"). jichai-huanneng
+// "1.pdf", "Technical-data.pdf", "natural-gas-generator.pdf" name no set: the sheet's own text names it.
+NAMING["repower-gas"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => {
+  const m = file.match(/(?:^|\s)(\d+(?:\.\d+)?)(kw|mw)\b/i), kw = m && Math.round(+m[1] * (/mw/i.test(m[2]) ? 1000 : 1));
+  return !!kw && new RegExp(`^${kw}GF`).test(g);
+} });
+NAMING["jichai-huanneng"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^(\d+|[A-Za-z-]+)\.pdf$/.test(file) });
 NAMING["uleengen"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^\d+(\.\d+)?(KVA|KW)-[A-Za-z]+-diesel-generator-(specification|silent|standby)\.pdf$/i.test(file) });
 // powerzoo (PDF đợt 1b tiếp): "B100P5+(4M10G110+5)-aidljBpiKirloSRklrkrioikn.pdf", "C40P5-4BT3.9-G1-aidpo….pdf",
 // "YC150P5（YC6B205L-D20）50Hz-aidll….pdf": the name begins with the set the sheet prints (byFile), and the engine the name
