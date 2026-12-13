@@ -1,0 +1,167 @@
+Model: MHL400S-1-MG                                                             MPMC Standard Features
+
+ Powered by CAMC
+
+                                                                                 Lower Environmental Emission
+                                                                                 Diverse Fuel Sources
+                                                                                 Renewable Feedstock Sources
+                                                                                 Safe Fuel Storage&Transportation
+                                                                                 High Power Generation Efficiency
+                                                                                 Low Noise and Vibration
+                                                                                 Cost-Effective:
+                                                                                 Replaceable filters,
+                                                                                 Anti-vibration Mount,
+
+    General Information                                Rated Power
+
+Frequency                        Voltage    Prime Power Standby Power
+
+Hz                               V          kVA        kW                       kVA        kW   Environmental
+                                                                                                Conditions
+50Hz              Rated          600V/346V  400        280                      440        308
+                                                                                                 Ambient temperature:
+                  Power Factor                         0.7Lagging                                +5°C~+45°C (Rated Power)
+                                                                                                 Altitude: ≤1000m
+                  Engine                              GS14M440HF-45                              Anti-dust, anti-corrosion and
+                                                                                                 ultra-silent
+                  Rated Speed                          1500 RPM
+                                                                                                  *Remark: If your conditions are
+                  Fuel Type                            Methanol                                       different from the above, please
+                                                                                                      contact our sales.
+                  Lube-oil Type             Lube-oil specially for methanol engines
+
+                  Alternator                           LYG 354C
+
+                  Noise Level                    50Hz                                60Hz
+
+Average Value                 Series dB(A)                                   TBA
+@1m,75%load                                      75
+
+                                                                             TBA
+
+Dimension and Weight                        Open-type                           Silent-type
+
+Length (L) mm                                    TBA                                 5000
+                                                                                     1500
+Width (W) mm                                     TBA                                 2450
+                                                                                     5900
+Height (H) mm                                    TBA
+
+Net. Weight (kg)                                 TBA
+
+Note: Specifications and illustrations are subject to revision without notice.
+
+                                                                                                        www.mpmc-china.com
+Engine Specifications
+
+Engine model                                                       GS14M440HF-45
+Emission
+Number of cylinders                                                N/A
+Cylinder arrangement                                               6
+Cycle                                                              Vertical Inline
+Bore x Stroke
+Displacement                                                       Four stroke
+Compression ratio                                                  133×164 mm
+Gross prime power /speed                                           13.67 L
+Gross standby power /speed                                         11.5：1
+Cooling system                                                     324kWm/1500 rpm
+Steady State Stability Band at any Constant Load                   356kWm/1500 rpm
+                                                                   Forced water cooling
+Total lubrication system capacity                                  ≤±0.5%
+Starter motor                                                      41 L
+Charge alternator                                                  DC 24V
+Industrial silencer / Residential silencer / Critical silencer  DC 28V 1.96KW
+Heavy duty air filter / Single-core air filter                   Spark arrestor
+Anti-vibration mount                                              -18℃ start up battery / -45℃ start up battery
+Water-fuel separator /  Multi-water-fuel separators              Flexible fuel connection hoses
+Coolant level sensor                                              Jacket water heater /  Fuel jacket water heater
+Lube-oil pressure sensor                                          Coolant temperature sensor
+Lube-oil auto refilling meter                                     Lube-oil temperature sensor
+Smoke temperature sensor                                          Lube-oil auto refilling tank
+Replaceable fuel filter, oil filter                               Lube-oil manual pump
+                                                                   Breath box
+
+                                                                   www.mpmc-china.com
+Alternator Specifications
+
+Alternator model              LYG354C
+Number of phase               3
+Power factor (Cos Phi)        0.7
+Poles                         4
+Winding leads                 6
+Insulation level              H class
+Temperature rise              F class
+Excitation                    SHUNT
+IP rating                     IP22
+Bearing                       Single bearing
+Voltage regulator             ±1%
+Space heater                 Air filter (5% derating)
+Anti-harsh environment       RTD STD
+
+Control Panel
+
+ Deif AGC150
+
+ Automatic Genset Controller
+
+                              Key benefits
+
+                               Easy power management setup
+                               Easy and user-friendly interface
+                               New design - Easy to mount
+                               Guided experience
+                               User levels in settings
+                               Shortcut menu
+                               PLC functions
+                               Built-in analogue AVR and GOV control
+                               Tier 4 final support
+
+                                                                                                        www.mpmc-china.com
+Key features                                                    • Two analogue outputs (-10 to 10 V)
+
+• Engine start sequences                                        • Four multi-inputs:
+ • Engine and generator protections                                 ▫ Resistor, 0 to 4000 Ω
+ • Engine communication via CANbus                                  ▫ Voltage, 0 to 10 V
+ • Run coil and crank configurable when using electric engine       ▫ Current, 4 to 20 mA
+ • Tier 4 Final support with clear alarm indications                ▫ Digital input
+ • Diesel and gas genset support
+ • 3-phase generator and busbar sensoring                       • Deadbus sensoring
+ • Phase compensation for D/Y transformer                       • Ground relay
+ • Four current sensing inputs                                  • Mains support for stand-alone system (AMF)
+ • Integrated governor and AVR outputs for control
+ • State-of-the-art synchronisation and load sharing            • Analogue load sharing with external box
+ • Synchroscope and sync check                                  • 128 genset support via digital load sharing (CANshare)
+ • Digital voltage regulation support for different DVR         • ROCOF and Vector jump protection
+ • Voltage and frequency matching
+                                                                • Fuel usage monitoring
+ • Three synchronisation methods: Dynamic, Static and Close     • Maintenance alarms
+    before excitation                                           • Grid support
+                                                                • Ethernet interface as standard
+ • 12 digital outputs (configurable)
+ • 12 digital inputs (configurable)                            
+
+Generator Options
+
+Basement：
+ 60L fuel tank
+ Fuel pipeline
+
+Electrical system：
+
+China Brand Breaker / ABB Breaker /Schneider Breaker MEN
+
+/Others:                                                      External AC charger
+
+Manual breaker /Motorized breaker                            Socket:
+
+3P Breaker /4P Breaker                                       Plug:
+
+RCD
+
+Silent Generator Only：                                         Zinc alloy door lock
+                                                               Zinc alloy hinge
+Galvanized canopy                                             Access door for radiator
+Stainless steel canopy & hardware                             Aluminum canopy
+Sponge materials /Rock wool with mesh plate
+IP 21 /IP 22 /IP23
+

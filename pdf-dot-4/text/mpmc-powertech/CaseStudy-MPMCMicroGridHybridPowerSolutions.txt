@@ -1,0 +1,149 @@
+| CASE STUDY | Global Leader in
+| Micro Grid Hybrid Power Plants | Distributed Solar
+Hybrid Solutions
+& Oﬀ Grid Systems
+Composition of typical hybrid energy power plants
+| Battery Energy Storage System | Clean Energy
+| Diesel Power | Auxiliary Equipment
+Micro Grid Hybrid Power Plants Project
+Sites: Qty. 4
+Total Power Installation: 6MW
+Each Site: Diesel Generators 2 units of 500kw & 2 units of 250kw
+Diesel Generators
+Each site equipped with totally 4 units of diesel generators
+(2 units of 500kw and 2 units of 250kw) as backup power, to coordinate with
+PV panels and BESS.
+All sites connect with SCADA,
+realizing real energy management, and ensuring maximum fuel eﬃciency of
+the diesel generators while supporting the loads.
+Excitation after closing, ensuring fast response of backup power during power
+shortages.
+Battery Energy Storage Systems
+Each Site: ≥1MWh BESS, 80% DOD, 6000 lifecycles.
+Redundant design. DC coupled.
+Functions: PQ, VF, VSG, Balck Start, Grid-forming.
+SCADA
+Each site can run the SCADA independently and communicate with Master
+system in real time. StarLink for communication backup.
+Realtime data and remote control. Weather forecasting for emergency
+response.
+Smart maintenance management with alarms and records. 10-years data
+tracking. Reports can be generated to support on-site spare parts management,
+PV Panels
+Each Site: > 1MWc PV power
+System Diagram
+Operation Logic
+Basic Design: PV+BESS as prime power, diesel generators as backup power
+With EMS and SCADA, the whole power plant realizes intelligent automatic management:
+1. Stabilize the power supply by weather analyzing and forecasting, and adjust the power deployment.
+2. Analyze and manage the loads, working state of PV and the BESS, to maximize fuel eﬃciency of diesel generators.
+3. Independently and ﬂexibly adjust the operating status and distribution of power generation and loads to maximize the operating
+eﬃciency;
+4. Have the ability to form a large power grid with other micro grid (HV power grid / LV power grid). Each site can communicate with
+each other and the master system
+Fuctions of SCADA
+MPMC Self-developed SCADA supports realtime remote monitoring and control.Alarms and Faults management and setting of all
+equipment, history records management etc. Maintenance management: Early warnings and reminders, record tracking, supports
+warehouse management of on-site spare parts. Monthly reports, Annual reports. Customizable operation reports.SL3 network
+security. Hierarchical management of accounts. StarLink for communication backup.
+SCADA features
+| Input fixed | Meteorolog
+| Photovoltaic | Battery data
+| PCS data | HVAC data
+| Fireproof | Genset data
+Other accessories status
+| value | ical data
+| data | system data
+Pack/cluster/stack voltage;
+Pack/cluster/stack current;
+Pack/cluster temperature;
+Pack/cluster/stack SOC; Cluster
+| Estimated | SOH;
+STS all information in the
+| annual peak | Protecting pack from:
+| Real time | communication protocol;
+| load; | Real-time operating
+| Overvoltage/undervoltage,overcurre | Real-time
+| power; Real | Smoke
+| Real-time | Opening/closing status and
+| Air conditioner | Light
+| data and fault | nt,short circuit,high/low
+| operating data | time
+| detection; | operating data
+protection alarm of system
+| Input | temperature
+| intensity； | alarms * detail in
+| temperature; | and fault alarms
+| Temperature; | Temperature
+| and fault alarms | circuit breaker; Transformer
+| setting; Manual | Severe weather
+| the communication | Protecting cluster from:
+| * detail in the | Operating
+| check; | * detail in the
+protection alarm;
+| fire sprinkler | warning
+| protocol | Overcurrent,overdischarge,high
+| communication | status; Fault
+| Operating status; | communication
+Power environment tracker;
+| trigger; | temperature,overcharge;
+| protocol | alarm
+| Fault alarm | protocol
+Server running status; Oil pump
+| Manual switch | Protecting stack from:
+running status; Mailbox liquid
+| of equipment | overvoltage/undervoltage,overcurre
+level status
+nt,short circuit,high/low
+temperature;
+Internal Fault detection;
+Communication Fault detection
+| Processing | SCADA-Switch-
+| Switch- | Switch-PLC/SCADA-
+| Switch- | Switch-
+| Unit | PLC
+| PLC/SCADA | EMS
+| Switch-PLC/SCADA-EMS | PLC/SCADA-
+| Switch-SCADA | Switch-SCADA
+| PLC/SCADA- | Switch-SCADA
+| EMS | EMS
+pack/cluster/stack voltage;
+pack/cluster/stack current;
+pack/cluster temperature;
+pack/cluster/stack SOC; Cluster
+| SOH; | STS all information in the
+| Protecting pack from: | Real time
+communication protocol;
+| Real-time operating | Overvoltage/undervoltage,overcurre
+| Real-time | power; Real
+| Smoke | Real-time
+Opening/closing status and
+| Light | data and fault
+| nt,short circuit,high/low | operating data
+| time | detection;
+| operating data | protection alarm of system
+| Output | intensity；
+| alarms * detail in | temperature;
+| and fault alarms | Temperature;
+| Temperature | and fault alarms
+circuit breaker; Transformer
+| Severe weather | the communication
+| Protecting cluster from: | * detail in the
+| Operating | check;
+| * detail in the | protection alarm;
+| warning | protocol
+| Overcurrent,overdischarge,high | communication
+| status; Fault | Operating status;
+| communication | Power environment tracker;
+| temperature,overcharge; | protocol
+| alarm | Fault alarm
+| protocol | Server running status; Oil pump
+| Protecting stack from: | running status; Mailbox liquid
+| overvoltage/undervoltage,overcurre | level status
+nt,short circuit,high/low
+temperature;
+Internal Fault detection;
+Communication Fault detection
+Additional
+settings
+www.mpmchybrid.com

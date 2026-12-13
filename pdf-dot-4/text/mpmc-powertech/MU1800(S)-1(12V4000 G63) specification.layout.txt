@@ -1,0 +1,177 @@
+Model: MU1800(S)-1
+
+ Powered by MTU
+
+                                                                                   Applicable Standards
+
+                                                                                    ISO 8528-5:2018
+                                                                                    GB/T2820.5-2009
+                                                                                    CE
+
+      General Information          Prime power             Standby power
+Rated Power (kVA)
+Power Rating (kW)                  1800                     1980                   Environmental Conditions
+Frequency (Hz)                     1440                     1584
+Engine Model                                                                        Ambient temperature: +5°C~+40°C
+Engine Speed (RPM)                                   50                             Altitude: ≤1000m
+Phase                                         12V4000 G63
+PF                                                                                   Remark: If your conditions are different
+Control System                                     1500                              from the above, please contact our
+                                                      3                              sales.
+                                                     0.8
+                                                                                   Factory Inspection
+                                                   Digital
+                                                                                    Complete design and quality inspection
+Rated voltage (V)                                     400/230                       0%, 25%, 50%, 75%, 100%, 110% load
+                                   (According to customer requirements)
+                                                                                     test.
+Fuel tank capacity operating time                      /                            Function test.
+                                                                                    Protection test
+                   110% load                        393.8
+                                                     358                           Painting Process
+Fuel Consumption   100% load                        268.5
+         (L/h)     75% load                          179                            MPMC has the most advanced
+                                                                                     automatic spraying / powder coating
+                   50% load                                                          production line, and is equipped with
+                                                                                     various sandblasting equipment to
+                              Dimension and Weight                                   ensure higher quality.
+
+Model                              MU1800-1                 MU1800S-1               Canopy painting: Henkel pretreatment
+Length (L) mm                      Open type                Silent type              process and world famous brand
+                                                                                     AkzoNobel powder.
+                                      6273                      40’HC
+                                                                                    Base Frame painting: Sandblasting
+Width (W) mm                       2200                     40’HC                    process and AkzoNobel powder
+                                                                                     (Hempel paint is optional).
+Height (H) mm                      2445                     40’HC
+                                                                                                                       www.mpmc-china.com
+Dry weight (kg)                    13000                    22665
+
+Tank capacity (L)                  /                                            /
+
+The loading capacity (40'HC)       1 unit                   1 unit
+
+Note: Specifications and illustrations are subject to revision without notice.
+Engine Specifications
+
+Engine model & manufacturer                         12V4000 G63 (MTU)
+
+Emission Certification                              China Tier III
+                                                    12
+Number of cylinders                                 90°V
+                                                    Four stroke
+Cylinder arrangement                                Turbocharged
+                                                    170 x 210 mm
+Cycle                                               57.2 L
+                                                    16.4：1
+Aspiration                                          1575 kW/1500 rpm
+                                                    1733 kW/1500 rpm
+Bore x Stroke                                       ECM
+                                                    Forced Water Cooling Cycle
+Displacement                                        ≤ 5%
+                                                    260 L
+Compression ration                                  160 L
+                                                    193 g/kWh @1500 rpm
+Prime power /speed                                  DC 24V
+                                                    DC 24V
+Standby power /speed                                 Starter battery (with lead acid) including rack and cables
+                                                     Flexible fuel connection hoses
+Speed governor                                       Exhaust silencer and bellows
+                                                     Operation manuals and circuit diagram documents
+Cooling system
+
+Frequency droop
+
+Total lubrication system capacity
+
+Coolant capacity (engine only)
+
+Fuel consumption                100% load
+
+Starter motor
+
+Charge alternator
+ Heavy duty diesel engine
+ Anti-vibration mount
+ Replaceable fuel filter, oil filter & air filter
+ Cooling radiator and fan
+
+Alternator Specifications                           3
+                                                    0.8
+Alternator                                          4
+Number of phase                                     H class
+Power factor (Cos Phi)                              2/3
+Poles                                               IP23
+Insulation type                                     Single bearing
+Winding Pitch                                       A.V.R
+IP rating                                           Flexible disc
+Bearing
+Voltage regulator
+Coupling
+
+                                                                    www.mpmc-china.com
+Control Panel
+
+ DSE 4520 MKII
+
+ Auto start and auto mains failure control module
+  (Alternator frequency & can speed sensing)
+
+                                                                          Key benefits
+
+                                                                           Ultimate size to feature ratio.
+                                                                           Automatically transfers between mains (utility) and generator.
+                                                                           Hours counter provides accurate information for monitoring and
+
+                                                                             maintenance periods.
+                                                                           User-friendly set-up and button layout for ease of use.
+                                                                           Multiple parameters are monitored simultaneously which are
+
+                                                                             clearly displayed on the largest back-lit icon display in its class.
+                                                                           The module can be conﬁgured to suit a wide range of applications.
+                                                                           Compatible with a wide range of CAN engines including Tier 4.
+                                                                           IP65 rating (with optional gasket) offers increased resistance to
+
+                                                                             water ingress.
+
+Key features                                                               4 conﬁgurable digital inputs.
+                                                                           Conﬁgurable staged loading outputs.
+ Auto Start and AMF mode in one module.                                   3 engine maintenance alarms.
+ J1939-75 support and CAN alarm ignore function.                          Engine speed protection.
+ Alternator frequency & CAN speed sensing in one variant.                 Engine hours counter.
+ Largest back-lit icon display in its class.                              Engine pre-heat.
+ Heated display option.                                                   Engine run-time scheduler.
+ Real time clock provides accurate event logging.                         Engine idle control for starting & stopping.
+ Fully conﬁgurable via the fascia or PC using USB communication.          Tier 4 engine instrumentation screens.
+ Extremely efﬁcient power save mode.                                      Battery voltage monitoring.
+ 3 phase generator sensing.                                               Start on low battery voltage.
+ 3 phase mains (utility) sensing                                          Conﬁgurable remote start input.
+ Compatible with 600 V ph to ph nominal systems.                          1 alternative conﬁguration.
+ Generator/load power monitoring (kW, kVA, kVar, PF).                     Comprehensive warning, electrical trip or shutdown protection
+ Accumulated power monitoring (kWh, kVAh, kVarh).
+ Generator overload protection.                                             upon fault condition.
+ Generator/load current monitoring and protection.                        LCD alarm indication.
+ Fuel and start outputs (conﬁgurable when using CAN).                     Event log (50)
+ 4 conﬁgurable DC outputs.
+ 3 conﬁgurable analogue/digital inputs
+
+Options                                Alternator                  Fuel System                   Generating Set
+
+            Engine        □ PMG excitation         □ 12 / 24 hour base tank           □ Deepsea, ComAp, Smartgen
+                          □ Space heater           □ Bunded fuel tank                   etc. controller
+□ Water Jacket Preheater  □ Winding temperature    □ External fuel tank
+□ Oil Preheater                                    □ Automatic fuel feeding           □ Trailer
+□ Oil manual pump           measuring              □ Switch between external tank     □ Tools with the machine
+
+                                                     and base tank (three-way valve)
+
+MPMC POWERTECH CORP.                                                      Follow us                                                          ISSUE 1 @ MPMC CN
+
+sales@mpmc-china.com | www.mpmc-china.com                                          https://www.facebook.com/mpmcgroup
+Photographs are for illustrative purposes only and may not reflect final           https://www.linkedin.com/company/mpmcpowertech/
+specification.                                                                     https://www.youtube.com/user/MPMCGenerator
+
+                                                                          All information in this document is substantially correct at time
+                                                                          of printing and may be altered subsequently. Final weight and
+                                                                          dimensions will depend on completed specification.
+

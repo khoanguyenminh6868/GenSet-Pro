@@ -1,0 +1,326 @@
+Model: MCLS275(S)-2
+
+ Powered by Cummins
+
+                                                                                             Applicable Standards
+
+                                                                                              ISO 8528-5:2018
+                                                                                              GB/T2820.5-2009
+                                                                                              CE
+                                                                                              ISO 3046
+                                                                                              ISO 12944 (*SC only)
+
+General Information                                  Rated Power                             Environmental Conditions
+
+Frequency                     Voltage    Prime Power      Standby Power                       Ambient temperature: +5°C~+40°C
+                                                                                               (Rated Power)
+Hz                            V          kVA         kW   kVA                         kW
+                                                                                              Maximal ambient temperature：50°C
+                              415V/240V  275         220  305.3                       244.2   Altitude: ≤1000m
+                                                                                              Anti-dust, anti-corrosion and ultra-silent
+                              400V/230V  275         220  305.3                       244.2
+                                                                                               *Remark: If your conditions are
+50Hz                          380V/220V  275         220  305.3                       244.2    different from the above, please
+                                                                                               contact our sales.
+                              220V/110V  N/A         N/A  N/A                         N/A
+                                                                                             Factory Inspection
+                              480V/277V 312.5        250  343.8                       275
+                                                                                              Complete design and quality inspection
+                  Rated 440V/254V 312.5              250  343.8                       275     0%, 25%, 50%, 75%, 100%, 110% load
+
+60Hz                          400V/230V  N/A         N/A  N/A                         N/A      test
+Rated                                                                                         IP test
+                              380V/220V  N/A         N/A  N/A                         N/A     Noise test
+                                                                                              Function test
+                              220V/127V 312.5        250  343.8                       275     Protection test
+
+                              220V/110V  TBA         TBA  TBA                         TBA
+
+               Power Factor                          0.8 Lagging
+
+                  Engine                             NTA855-G1
+
+               Rated Speed                  1800 RPM (Changeable)
+                                         Grade No. 2D per ASTM D975
+                  Fuel Type
+
+               Lube-oil Type             API Service CF Class SAE 15W-40
+
+                  Alternator                         LYG 314B
+
+               Noise Level                     50Hz                             60Hz
+                                               TBA                              TBA
+Average Value     OE Series dB(A)
+@1m,75%load       SR Series dB(A)              TBA                              TBA
+                                               50Hz                             60Hz
+Fuel Consumption                                                                80.7
+                                                 65
+                  L/h@110%
+
+                  L/h@100%                     59.2                             73.4
+                  L/h@75%
+Load Ration                                    44.7                             55.1
+
+                               L/h@50%        30.9                  36.7
+          Dimension and Weight
+Length (L) mm                            OE Series             SR Series
+                                         Open-type             Silent-type
+
+                                             3406                   4300
+
+Width (W) mm                                   1160                             1622
+
+Height (H) mm                                  1891                             2191
+
+Net. Weight (kg)                               3079                             4250
+
+Note: Specifications and illustrations are subject to revision without notice.
+
+                                                                                             www.mpmc-china.com
+Engine Specifications
+
+Engine model                                                       NTA855-G1
+Emission
+Number of cylinders & Arrangement                                  N/A
+Cycle
+Aspiration                                                         6 & Inline
+Bore x Stroke
+Displacement                                                       Four stroke
+Compression ratio                                                  Turbocharged & Aftercooled
+Gross prime power /speed
+Gross standby power /speed                                         140 x 152 mm
+Speed governor
+Cooling system                                                     14.0 L
+Steady State Stability Band at any Constant Load
+Total lubrication system capacity                                  14.5 ：1
+Coolant capacity (engine only)
+Starter motor & Charge alternator                                  240 kWm/1500 rpm            287 kWm/1800 rpm
+
+Fuel available                                                     264 kWm/1500 rpm            317 kWm/1800 rpm
+                                                                   Electronic
+Industrial silencer / Residential silencer / Critical silencer
+Heavy duty air filter / Single-core air filter                   Water Cooled
+Anti-vibration mount
+Water-fuel separator /  Multi-water-fuel separators              TBA
+Coolant level sensor
+Lube-oil pressure sensor                                          38.6 L
+Lube-oil auto refilling meter
+Smoke temperature sensor                                          20.8 L
+Replaceable fuel filter, oil filter
+                                                                   DC 24V                      DC 24V 35Amps
+
+                                                                   Grade No. 2D per ASTM D975
+
+                                                                   HVO(EN 15940) & B20
+                                                                   Spark arrestor
+                                                                   -18℃ start up battery / -45℃ start up battery
+                                                                   Flexible fuel connection hoses
+                                                                   Jacket water heater /  Fuel jacket water heater
+                                                                   Coolant temperature sensor
+                                                                   Lube-oil temperature sensor
+                                                                   Lube-oil auto refilling tank
+                                                                   Lube-oil manual pump
+                                                                   Breath box
+
+                                                                                               www.mpmc-china.com
+Engine Derating Curves
+
+                        50Hz/1500RPM
+
+1. No correction is required below 1500m; Over 1500m, the power drops by 4% for each
+     300m of increase.
+
+2. No correction is required below 40℃; Over 40 ℃, the power drops by 2% for each 11℃ of
+     increase.
+
+                                                               60Hz/1800RPM
+
+1. No correction is required below 1500m; Over 1500m, the power drops by 4% for each
+     300m of increase.
+
+2. No correction is required below 40℃; Over 40 ℃, the power drops by 2% for each 11℃ of
+     increase.
+
+                                      www.mpmc-china.com
+Alternator Specifications
+
+Alternator model                                   LYG314B-V02
+
+Number of phase                                    3
+
+Power factor (Cos Phi)                             0.8
+
+Poles                                              4
+
+Winding leads                                      12
+
+Insulation level                                   H class
+
+Temperature rise                                   H class
+
+Excitation                                         Brushless
+
+AVR model                                          KRS440B
+
+Winding Pitch                                      5/6
+
+IP rating                                          IP22
+
+Bearing                                            Single bearing
+
+Voltage regulator                                  ±1.0%
+Space heater                                      Air filter (5% derating)
+Anti-harsh environment                            RTD STD
+
+                                         Alternator Ratings Table
+
+Class-Temp Rise                    Cont.H-125/40℃                             Standby-163/27℃
+
+            Series Star(V)  380    400   415             440       380        400    415       440
+
+50Hz Output(kVA)            275    275   275             N/A       305.3      305.3  305.3     N/A
+
+            Efficiency(%)   92.6   93    93.1            N/A       92.6       93     93.1      N/A
+
+            Series Star(V)  416    440   460             480       416        440    460       480
+
+60Hz Output(kVA)            293.8  316   N/A             330       323.1      346    N/A       363
+
+            Efficiency(%)   92.7   92.8  N/A             93        92.7       92.8   N/A       93
+
+                                                                                               www.mpmc-china.com
+Alternator Operating Charts
+
+                                       400V@50Hz
+
+                                       TBA
+
+                                       480V@60Hz
+
+                                       TBA
+
+One-step Load Acceptance                    50Hz                                   60Hz
+
+                           ISO 8528-5   50% sudden      100% sudden    50% sudden  100% sudden
+                                       power increase  power decrease
+   Transient frequency difference (%)                                  power increase power decrease
+   Frequency recovery time (s)
+   Transient voltage deviation (%)     TBA             TBA             TBA               TBA
+   Voltage recovery time (s)
+                                       TBA             TBA             TBA               TBA
+
+                                       TBA             TBA             TBA               TBA
+
+                                       TBA             TBA             TBA               TBA
+
+                                                       *All data comes from actual testing and is for reference only.
+Control Panel
+
+ DSE 4520 MKII
+
+ Auto start and auto mains failure control module
+  (Alternator frequency & can speed sensing)
+
+                                                                   Key benefits
+
+                                                                    Ultimate size to feature ratio.
+                                                                    Automatically transfers between mains (utility) and generator.
+                                                                    Hours counter provides accurate information for monitoring and
+
+                                                                      maintenance periods.
+                                                                    User-friendly set-up and button layout for ease of use.
+                                                                    Multiple parameters are monitored simultaneously which are
+
+                                                                      clearly displayed on the largest back-lit icon display in its class.
+                                                                    The module can be conﬁgured to suit a wide range of applications.
+                                                                    Compatible with a wide range of CAN engines including Tier 4.
+                                                                    IP65 rating (with optional gasket) offers increased resistance to
+
+                                                                      water ingress.
+
+Key features                                                        4 conﬁgurable digital inputs.
+                                                                    Conﬁgurable staged loading outputs.
+ Auto Start and AMF mode in one module.                            3 engine maintenance alarms.
+ J1939-75 support and CAN alarm ignore function.                   Engine speed protection.
+ Alternator frequency & CAN speed sensing in one variant.          Engine hours counter.
+ Largest back-lit icon display in its class.                       Engine pre-heat.
+ Heated display option.                                            Engine run-time scheduler.
+ Real time clock provides accurate event logging.                  Engine idle control for starting & stopping.
+ Fully conﬁgurable via the fascia or PC using USB communication.   Tier 4 engine instrumentation screens.
+ Extremely efﬁcient power save mode.                               Battery voltage monitoring.
+ 3 phase generator sensing.                                        Start on low battery voltage.
+ 3 phase mains (utility) sensing                                   Conﬁgurable remote start input.
+ Compatible with 600 V ph to ph nominal systems.                   1 alternative conﬁguration.
+ Generator/load power monitoring (kW, kVA, kVar, PF).              Comprehensive warning, electrical trip or shutdown protection
+ Accumulated power monitoring (kWh, kVAh, kVarh).
+ Generator overload protection.                                      upon fault condition.
+ Generator/load current monitoring and protection.                 LCD alarm indication.
+ Fuel and start outputs (conﬁgurable when using CAN).              Event log (50)
+ 4 conﬁgurable DC outputs.
+ 3 conﬁgurable analogue/digital inputs
+
+Expansion devices
+
+N/A
+General Arrangement
+
+Main Components
+
+1 Radiator                1                        9                                                   Lockable refueling cap
+                                                           4
+2 Expansion coolant tank                                      8 gauge 6 Mechanical fuel level
+3 Start up battery 2                                13                     7
+                                                                                       7 Breaker panel Control panel
+
+                                                                                       8 Alternator
+
+4 Base frame with AVM                                                                  9 Engine
+5 for rotating mechanism Protective mesh plate 3
+                                                                            6
+                                                              5
+
+                                                                      14 Outside refueling port
+
+10 SR Canopy                   17                                 16  15 Anti-collision feet
+11 Hinge       10
+12 Drain port                                                                  16 Air inlet louver
+13 Door lock    11                                                15
+                            12
+                                                                               17 Lifting lug
+
+                                                              14
+
+                                   18                                22 21 Smoke cap
+18 panel Control panel & breaker                                              22 Radiator access plate
+19 Cable tie-point 19
+20 Forklift hole                                                  21
+
+                                               20
+Generator Options                                  Drag holes
+                                                   Expansion joint
+Basement：                                          Quick connector of external fuel pipe & tank
+                                                   Three-way valve
+6 hours fuel tank                                 Mechanical fuel level gauge
+8 hours fuel tank                                 Electronic fuel level sensor
+12 hours fuel tank                                C-3 painting /C-4 painting /C-5 painting
+24 hours fuel tank                                Others:
+Bonded fuel tank
+Fuel leakage sensor                               MEN
+Lifting points                                    External AC charger
+Forklift holes                                    Socket:
+                                                   Plug:
+Electrical system：
+                                                   Zinc alloy door lock
+CHINT Breaker / ABB Breaker /Schneider Breaker  Zinc alloy hinge
+/Others:                                          Access door for radiator
+Manual breaker /Motorized breaker                Aluminum canopy
+3P Breaker /4P Breaker
+RCD
+
+Silent Generator Only：
+
+Galvanized canopy
+Stainless steel canopy & hardware
+Sponge materials /Rock wool with mesh plate
+IP 21 /IP 22 /IP23
+

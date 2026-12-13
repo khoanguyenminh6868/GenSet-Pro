@@ -1,0 +1,157 @@
+Model: MHL400S-1-MG
+Powered by CAMC
+MPMC Standard Features
+|  | Lower Environmental Emission
+|  | Diverse Fuel Sources
+|  | Renewable Feedstock Sources
+|  | Safe Fuel Storage&Transportation
+|  | High Power Generation Efficiency
+|  | Low Noise and Vibration
+|  | Cost-Effective:
+|  | Replaceable filters,
+|  | Anti-vibration Mount,
+| General Information | Rated Power
+| Frequency | Voltage
+| Prime Power | Standby Power
+| Hz | V
+| kVA | kW
+| kVA | kW
+Environmental
+| 50Hz | Rated | 600V/346V | 400 | 280 | 440 | 308
+Conditions
+| Power Factor | 0.7Lagging
+|  | Ambient temperature:
+| Engine | GS14M440HF-45
+|  | +5°C~+45°C (Rated Power)
+| Rated Speed | 1500 RPM
+|  | Altitude: ≤1000m
+|  | Anti-dust, anti-corrosion and
+| Fuel Type | Methanol
+|  | ultra-silent
+| Lube-oil Type | Lube-oil specially for methanol engines
+| Alternator | LYG 354C
+*Remark: If your conditions are
+| Noise Level | 50Hz | 60Hz
+different from the above, please
+contact our sales.
+| Average Value | Series dB(A) | 75
+TBA
+| @1m,75%load | TBA
+| Dimension and Weight | Open-type
+Silent-type
+| Length (L) mm | TBA | 5000
+| Width (W) mm | TBA | 1500
+| Height (H) mm | TBA | 2450
+| Net. Weight (kg) | TBA | 5900
+| Note: Specifications | and
+| illustrations | are
+| subject | to
+| revision | without
+notice.
+www.mpmc-china.com
+Engine Specifications
+| Engine model | GS14M440HF-45
+| Emission | N/A
+| Number of cylinders | 6
+| Cylinder arrangement | Vertical Inline
+| Cycle | Four stroke
+| Bore x Stroke | 133×164 mm
+| Displacement | 13.67 L
+| Compression ratio | 11.5：1
+| Gross prime power /speed | 324kWm/1500 rpm
+| Gross standby power /speed | 356kWm/1500 rpm
+| Cooling system | Forced water cooling
+| Steady State Stability Band at any Constant Load | ≤±0.5%
+| Total lubrication system capacity | 41 L
+| Starter motor | DC 24V
+| Charge alternator | DC 28V 1.96KW
+| Industrial silencer / Residential silencer / Critical | silencer
+Spark arrestor
+| Heavy duty air filter / Single-core air filter | -18℃ start up battery / -45℃ start up battery
+| Anti-vibration mount | Flexible fuel connection hoses
+| Water-fuel separator /  Multi-water-fuel separators | Jacket water heater /  Fuel jacket water heater
+| Coolant level sensor | Coolant temperature sensor
+| Lube-oil pressure sensor | Lube-oil temperature sensor
+| Lube-oil auto refilling meter | Lube-oil auto refilling tank
+| Smoke temperature sensor | Lube-oil manual pump
+| Replaceable fuel filter, oil filter | Breath box
+www.mpmc-china.com
+Alternator Specifications
+| Alternator model | LYG354C
+| Number of phase | 3
+| Power factor (Cos Phi) | 0.7
+| Poles | 4
+| Winding leads | 6
+| Insulation level | H class
+| Temperature rise | F class
+| Excitation | SHUNT
+| IP rating | IP22
+| Bearing | Single bearing
+| Voltage regulator | ±1%
+| Space heater | Air filter (5%
+derating)
+| Anti-harsh environment | RTD STD
+Control Panel
+Deif AGC150
+| Automatic Genset | Controller
+| Key | benefits
+|  | Easy power management setup
+|  | Easy and user-friendly interface
+|  | New design - Easy to mount
+|  | Guided experience
+|  | User levels in settings
+|  | Shortcut menu
+|  | PLC functions
+|  | Built-in analogue AVR and GOV control
+|  | Tier 4 final support
+www.mpmc-china.com
+Key features
+| • Engine start sequences | • | Two analogue outputs (-10 to 10 V)
+| • Engine and generator protections | •
+Four multi-inputs:
+| • Engine communication via CANbus | ▫ Resistor, 0 to 4000 Ω
+| • Run coil and crank configurable when | using
+| electric | engine | ▫ Voltage, 0 to 10 V
+| • | Tier 4 Final support with clear alarm indications | ▫ Current, 4 to 20 mA
+| • | Diesel and gas genset support
+▫ Digital input
+| • | 3-phase generator and busbar sensoring
+| • | Deadbus sensoring
+| • | Phase compensation for D/Y transformer
+| • | Ground relay
+| • | Mains support for stand-alone system (AMF)
+| • | Four current sensing inputs
+| • | Analogue load sharing with external box
+| • | Integrated governor and AVR outputs for control
+| • | 128 genset support via digital load sharing (CANshare)
+| • | State-of-the-art synchronisation and load sharing
+| • | ROCOF and Vector jump protection
+| • | Synchroscope and sync check
+| • | Fuel usage monitoring
+| • | Digital voltage regulation support for different
+| DVR | •
+Maintenance alarms
+| • | Voltage and frequency matching
+| • | Grid support
+| • | Three synchronisation methods:
+| Dynamic, Static and Close | •
+Ethernet interface as standard
+| before excitation | 
+| • | 12 digital outputs (configurable)
+| • | 12 digital inputs (configurable)
+Generator Options
+Basement：
+ 60L fuel tank
+ Fuel pipeline
+Electrical system：
+| China Brand Breaker / ABB Breaker | /Schneider
+| Breaker | MEN
+| /Others: | External AC charger
+| Manual breaker /Motorized breaker | Socket:
+| 3P Breaker /4P Breaker | Plug:
+RCD
+Silent Generator Only：
+| Galvanized canopy | Zinc alloy door lock
+| Stainless steel canopy & hardware | Zinc alloy hinge
+| Sponge materials /Rock wool with mesh plate | Access door for radiator
+| IP 21 /IP 22 /IP23 | Aluminum canopy

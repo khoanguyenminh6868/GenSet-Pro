@@ -1,0 +1,2618 @@
+MPMC LIGHTING TOWER
+LHS Series
+OPERATION AND MAINTENANCE MANUAL
+This manual contains important
+| safety information and must be | NO:
+OM-LHS
+| made available to personnel who | REV: A
+operate and maintain this
+| machine. | DATE: Jun.2020
+| CONTENTS | 1
+CONTENTS···············································································1
+FOREWORD··············································································2
+WARRANTY··············································································3
+DECALS··················································································4
+SAFETY··················································································7
+GENERAL INFORMATION·····························································13
+OPERATION INSTRUCTIONS··························································16
+MAINTENANCE ········································································23
+ELECTRICAL SYSTEMS ······························································32
+CONTROLLER OPERATION ··························································33
+FAULT FINDING········································································41
+| 2 | FOREWORD
+| The contents of this manual are considered to be | The use of the machine in any of the situation
+| proprietary and confidentialto MPMC and should not | types listed in table 1
+| be reproduced without the prior written permission of | a) Is not approved by MPMC
+| MPMC. | b) May impair the safety of users and other
+persons
+| Nothing contained in this document is intended | c) May prejudice any claims made against
+| to extend any promise, warranty or representation, | MPMC.
+expressed or implied, regarding the MPMC products
+described herein. Any such warranties or other terms
+| and conditions of sale of products shall be in | TABLE 1
+| accordance with the standard terms and conditions of | Use of the machine exceeding the ambient
+| sale for such products, which are available upon | temperature range specified in the GENERAL
+| request. | INFORMATION SECTION of this manual.
+| This manual contains instructions and technical | This machine is not intended and must not be
+| data covering all routine operation and scheduled | used
+| in | potentially
+| explosive | atmosphere,
+| maintenance tasks by operation and maintenance | including situations where flammable gases or
+| staff. Major overhauls are outside the scope of this | vapors may be present.
+| manual and should be referred to an authorized | Use of the machine fitted
+| with | non
+MPMC
+| MPMC service department. | approved components / lubricants / fluids.
+| The design specification of this machine is according | Use of the machine with safety
+| or | control
+| to the EC directives. | components missing or disabled.
+GENERATOR
+| All components, accessories, pipes and | Use of the generator
+| to | supply
+| load(s) | greater
+| connectors added to the machine should be: | than those specified.
+|  | Of good quality, procured from a reputable
+| Use | of
+| unsafe | or
+| unserviceable | electrical
+| manufacturer and, wherever possible, be of a | equipment connected to the generator.
+| type approved by MPMC. | Use of electrical equipment:
+|  | Accompaniedwith instructions for safe
+(a) Having incorrect voltage and/or frequency
+| installation, operation and maintenance. | ratings.
+(b)Containing computer equipment and/or similar
+| Details of approvedequipmentareavailable from | electronics.
+MPMC Service departments.
+| The use of repair parts / lubricants / fluids other | The company is not liable for errors in translation
+| than those included in the MPMC approved parts | of this manual from the original English version.
+list may create hazardous conditions over which
+MPMC has no control. Therefore MPMC cannot be
+| held | responsible
+| for | equipment
+| in | which
+non-approved repair parts are installed.
+| MPMC reserves the right to make changes | COPYRIGHT 2020
+| and improvements to products without notice and | MPMC POWERTECH CORP.
+without incurring any obligation to make such
+changes or add such improvements to products
+sold previously.
+The intended uses of this machine are outlined
+below and examples of unapproved usage are also
+given, however MPMC cannot anticipate every
+application or work situation that may arise.
+| WARRANTY | 3
+The warranty Period is based on the purchasing date and operation time. The one which is due first is
+used as the criterion, unless different specific regulations are made in this manual or in relevant commercial
+contracts.
+|  | ·1000 working hours, or
+|  | ·Twelve months after the purchase date, or
+|  | ·Fifteen months since the generating sets leave the factory.
+The time which occurs first is used as the criterion.
+MPMC will provide a new part or repaired part, at its sole discretion, in place of any part that is found to
+be defective in material and workmanship during the period described above. Such parts will be repaired or
+replaced without charge to the initial user during normal working hours at the place of business of an MPMC
+distributor authorized to sell the equipment or other establishment authorized by MPMC. MPMC will log the
+engine serial numbers with the originating OEM and the MPMC alternators.
+The above warranties do not apply to failures occurring as a result of abuse; misuse, negligent repairs,
+corrosion, erosion and normal wear and tear, alterations or modifications made to the product without
+express written consent of MPMC; or failure to follow the recommended operating practices and
+maintenance procedures as provided in the product’s operating and maintenance publications.
+Accessories or equipment furnished by MPMC, but manufactured by others, including, but not limited to,
+engines, tires, batteries, electrical equipment, hydraulic unit, shall carry only the manufacturer’s warranty,
+which MPMC can lawfully assign to the initial user.
+This warranty policy applies to all the products sold by MPMC POWERTECH CORP. to the distributors
+or the end users, regardless where the products are purchased. But only the customers who have
+commercial contract with MPMC POWERTECH CORP. can enjoy the warranty, the end user can enjoy
+warranty from the equipment supplier.
+MPMC After-sales Department, authorized after-sales service centers and your local distributor are
+committed to providing you with superb service. If you have any problem about MPMC products or need
+more help, please contact MPMC After-sales Department as following:
+MPMC POWERTECH CORP.
+| Head Quarter: 3rd Floor, 1st Building, Baolong City Square, No. 2449 Jinhai Rd., Pudong District, Shanghai, | China
+201209
+Factory: No. 1199 Development Ave., Binhai New District, Haimen City, Jiangsu Province, China 226151
+Tel:+86-15000854420 (Sales director)
+Tel: 0086-21-31208088 Ext: 6003︱Fax: 0086-21-31208098
+Email: service@mpmc-china.com
+| 4 | DECALS
+| GRAPHIC | FORM AND MEANING OF ISO
+SYMBOLS
+| Prohibition / Mandatory | Information / Instructions
+Warning
+| WARNING: Electrical shock | WARNING − Hot surface.
+WARNING − Hot and harmful
+| risk | exhaust gas.
+v
+| WARNING − Pressurized | WARNING - Pressurized
+WARNING - Flammable liquid.
+| vessel. | component or system
+| WARNING − Maintain correct | WARNING − Before
+WARNING − For operating
+| tyre pressure. (Refer to the | connecting the tow bar or | temperature below 0℃,
+| GENERAL INFORMATION | commencing to tow consult
+consult the operation and
+| section of this manual). | the operation and
+maintenance manual.
+maintenance manual.
+| DECALS | 5
+WARNING –Chemical risk
+| WARNING − Do not | WARNING – Consult the
+| undertake any maintenance | operation and maintenance
+| on this machine until the | manual before commencing and
+| electrical supply is | maintenance.
+disconnected.
+| Do not remove the Operation | Do not stack.
+Do not operate the machine
+| and Maintenance | without the guard being fitted.
+manual and manual holder
+from this machine.
+| Do not exceed the trailer | Do not operate with the
+Do not use fork lift truck
+| speed limit. | doors or enclosure open
+from this side
+| Use fork lift truck from this | Emergency stop
+Tie down point
+side only.
+| 6 | DECALS
+| Lifting point | On (power)
+Off (power)
+| Read the Operation and | When parking use prop
+No naked flames
+| Maintenance manual before | stand, handbrake and
+| operation or maintenance of this | wheel chocks.
+machine is undertaken.
+| Diesel fuel | Parking brake.
+Rough Service Designation.
+| No open flame | Wet Location Operation.
+Oil drain.
+| Replace any cracked | Warning: Ultra violet radiation.
+| protective shield. | Can cause serious skin burn
+and eye inflammation.
+Do not operate lights with
+missing or broken lens.
+Do not operate if glass bulb is
+broken or punctured.
+Electrical ground/earth.
+| SAFETY | 7
+| WARNINGS | death.
+Warnings call attention toinstructionswhichmust
+| be followed precisely to avoid injury or death. | Never inspect or service the unit without first
+| CAUTIONS | disconnecting battery cable(s) to prevent accidental
+| Cautionscall attention to instructions which must | starting.
+| be followed precisely to avoid damaging the | Wear eye protection while cleaning unit with
+| product, process or its surroundings. | compressed air, to prevent debris from injuring
+| NOTES | eyes.
+Notes are used for supplementary information.
+Do not enter ballast box while engine is running.
+Do not steam clean ballast box. Capacitor/Ballast
+can cause severe injury.
+General Information
+| Never operate the unit without first observing all | Do not operate lights with broken or missing
+| safety warnings and carefully reading the operation | lens or broken glass bulb. Ultra violet radiation can
+| and maintenance manual shipped from the factory | cause serious skin burn and eye inflammation.
+| with this machine. | Do not place hand in tower recess while tower
+| Ensure | that
+| the | operator
+| reads | and
+is being lowered or raised. Pinch points can cause
+| understands the decals and consults | the manuals
+severe injury.
+| before maintenance or operation. | Ground
+| equipment | in
+| accordance | with
+| Ensure that the Operation and | Maintenance
+applicable codes. (Consult local electrician).
+| manual, and the manual holder, are | not removed
+Do not operate electrical equipment while
+| from the machine. | standing in water, on wet ground, with wet hands or
+| Ensure | that
+| maintenance | personnel
+| are | shoes.
+| adequately trained, competent and have read the | Use extreme caution when working on electrical
+| Maintenance Manuals. | components. Battery voltage (12V) is present
+| This machine is not designed for operating life | unless the battery cables have been disconnected.
+| sustaining equipment. It is equipped with a safety | Higher voltage (potentially 500 volts) is present at
+| shutdown system that will cause the machine to | all times when the engine is running.
+| stop operating whenever a shutdown condition is | Always treat electrical circuits as if they were
+| present. | energized.
+| Hazards may exist on the jobsite should | this
+| Before | attempting
+| any | repair
+service,
+| unit shutdown automatically and all lamps | be
+disconnect all leads to electrical power loads.
+| extinguished. Personnel should be advised of | this
+| and have additional lighting. | Do NOT connect or disconnect lamps while the
+| Hot pressurized fluid − remove cap slowly to | engine is running. Make sure that all protective
+| relieve PRESSURE from hot radiator. Protect skin | covers
+| are | in
+| place | and
+| that | the
+| and eyes. HOT water or steam and chemical | canopy/doors are closed during operation.
+| additives can cause serious personal injury. | The specification of this machine is such that
+| Electrical shock hazard will cause severe injury | the machine is not suitable for use in flammable gas
+| or death. Do NOT operate the place light tower | risk areas. If such an application is required then all
+| under electric power lines. | local regulations, codes of practice and site rules
+must be observed. To ensure that the machine can
+| Improper operation of this machine can result in | operate in a safe and reliable manner, additional
+| severe injury or death. | equipment such as gas detection, exhaust spark
+Hazardous Voltage can cause serious injury or
+| 8 | SAFETY
+times.
+| arrestors, and intake | (shut-off) valves may be
+| required, dependent on | local regulations or the
+The following substances are used in the
+| degree of risk involved. | manufacture of this machine and may be hazardous
+to health if used incorrectly:
+A weekly visual check must be made on all
+| fasteners/fixing screws securing mechanical parts. | 
+engine lubricant
+| In particular, safety-related parts such as coupling | 
+preservative grease
+| hitch, drawbar components, road-wheels, and lifting | 
+rust preventative
+| bail should be checked for total security. | 
+diesel fuel
+|  | battery electrolyte
+| All components which are loose, damaged or | AVOID INGESTION, SKIN
+| CONTACT | AND
+| unserviceable, must be rectified without delay. | INHALATION OF FUMES
+| This machine produces loud noise with the | Safety data sheets for engine lubricants should
+| doors open or service valve vented. Extended | be obtained from the lubricant supplier.
+exposure to loud noise can cause hearing loss.
+| Always wear hearing protection when doors are | Never operate the engine of this machine
+| open or service valve is vented. | inside a building without adequate ventilation.
+| Do not use petroleum products (solvents or | Avoid breathing exhaust fumes when working on or
+| fuels) under high pressure as this can penetrate the | near the machine.
+| skin and result in serious illness. Wear eye | This
+| machine | may
+| include | such
+| protection while cleaning unit with compressed air | materials as oil, diesel fuel, antifreeze, brake
+| to prevent debris from injuring eye(s). | fluid, oil/air filters and batteries which may require
+proper disposal when performing maintenance
+| Rotating fan blade can cause serious injury. Do | and
+| service | tasks. Contact local authorities for
+| not operate without guard in place. | proper disposal of these materials.
+| Use care to avoid contacting hot surfaces | When recycling or disposing of any electrical
+| (engine exhaust manifold and piping, air receiver | components, light bulbs etc., do not mix with
+| and air discharge piping, etc.). | general waste.
+There is a separate collection system for used
+| WARNING: Under no circumstances should | electronic products in accordance with legislation
+| volatile liquids such as Ether be used for | that requires proper treatment, recovery and
+| starting this machine. | recycling.
+Please contact your local authorities for the
+correct method of disposal or recycling
+Never operate unit with guards, covers or
+screens removed. Keep hands, hair, clothing, tools
+blow gun tips, etc. well away from moving parts.
+Do not alter or modify this machine.
+Materials
+| The following substances may | be
+produced
+during the operation of this machine:
+. Brake lining dust
+. Engine exhaust fumes
+AVOID INHALATION
+Ensure that adequate ventilation of the cooling
+system and exhaust gases is maintained at all
+| SAFETY | 9
+The generator set should be operated by those
+| Battery | who have been trained in its use and delegated to
+| A battery contains lead-acid and can give off | do so, and who have read and understood the
+| gases which are corrosive and potentially explosive. | operation manual. Failure to follow the instructions,
+| Avoid contact with skin, eyes and clothing. In case | procedures and safety precautions in the manual
+| of contact, flush area immediately with water. | may increase the possibility of accidents and
+injuries.
+| DO NOT ATTEMPT TO SLAVE START | Do not start the generator set unless it is safe to
+| A FROZEN BATTERY SINCE THIS MAY | do so. Do not attempt to operate the generator set
+| CAUSE IT TO EXPLODE. | with a known unsafe condition.
+| Exercise extreme caution when using booster | Fit a danger notice to the generator set and
+| battery. | To jump battery, connect ends of one
+render it inoperative by disconnecting the battery
+| booster cable to the positive (+) terminal of each | and
+disconnecting all ungrounded conductors so
+| battery. Connect one end of other cable to the | others who may not know of the unsafe condition
+| negative (−) terminal of the booster battery and | will not attempt to operate it until the condition is
+| other end to a ground connection away from dead | corrected.
+| battery (to avoid a spark occurring near any | The generator set should only be used with the
+| explosive gases that may be present). After starting | earth point connected directly to the general
+| unit, always disconnect cables in reverse order. | earth/ground mass. An earth spike kit is available
+| Radiator | as an optional extra for this purpose (refer to the
+| Hot engine coolant and steam can cause injury. | parts catalogue).
+| Ensure that the radiator filler cap is removed with | WARNING: DO NOT OPERATE THE MACHINE
+| due care and attention. | UNLESS IT HAS BEEN SUITABLY EARTHED.
+Do not remove the pressure cap from a HOT
+radiator. Allow radiator to cool down before
+removing pressure cap.
+Do not make contact with electrically energized
+| Generator sets | parts of the generator set and/or interconnecting
+| The generator set is designed for safety in use. | cables or conductors with any part of the body or
+| However, the responsibility for safe operation rests | with any non-insulated conductive object.
+| with those who install, use and maintain it. The | Make sure the generator set is effectively
+| following safety precautions are offered as a guide, | grounded
+| in | accordance
+| with | all
+applicable
+| which, if conscientiously followed, will minimize the | Regulations prior to attempting to make or break
+| possibility of accidents throughout the useful life of | load connections and prior to attempting operation.
+this equipment.
+Emergency Stop Controls
+| Important Note:− | In
+| addition | to
+| the | key
+| operated | emergency
+stop control on the main
+control panel, a second control is provided at the
+socket control panel in the event of electrical
+hazards associated with generator operation. Use
+this second control to immediately isolate all
+electrical power to all sockets, then use the key
+control to stop the engine.
+Operation of the generator must be in
+accordance with recognized electrical codes and
+local health and safety codes.
+| 10 | SAFETY
+|  | All ancillary equipment is stored in a safe and
+| Keep all parts of the body and any hand-held | secure manner.
+| tools or other conductive objects, away from | 
+The brakes and lights are functioning correctly
+| exposed live parts of the generator set engine | and meet necessary road traffic requirements.
+| electrical system. Maintain dry footing, stand on | 
+Break-away cables/safety chains are connected
+| insulating surfaces and do not contact any other | to the towing vehicle.
+portion of the generator set when making
+| adjustments or repairs to exposed live parts of the | The machine must be towed in a level attitude in
+| generator set engine electrical system. | order to maintain correct handling, braking and
+lighting functions. This can be achieved by correct
+| Close and lock all access | doors
+| when | the
+selection and adjustment of the vehicle towing hitch
+| generator set is left unattended. | and, on variable height running gear, adjustment of
+the drawbar.
+Do not use extinguishers intended for Class A
+| or Class B fires on electrical fires. Use only | To ensure full braking efficiency, the front
+| extinguishers suitable for class BC or class ABC | (towing eye) section must always be set level.
+fires.
+When adjusting variable height running gear:-
+Keep the towing vehicle or equipment carrier,
+| the light tower, tools and all personnel at least 3 | Ensure front (towing eye) section is set level
+meters from all power lines and buried power
+| cables. | When raising towing eye, set rear joint first,
+then front joint.
+Attempt repairs only in clean, dry, well lighted
+| and ventilated areas. Connect the generator set | When lowering towing eye, set front joint first,
+| only to loads and/or electrical systems that are | then rear joint.
+compatible with its electrical characteristics and that
+| are within it’s rated capacity. | After setting, fully tighten each joint by hand and
+then tighten further to the next pin. Refit the pin.
+Transport
+| When loading or transporting machines, ensure | When parking always use the handbrake and, if
+| that the specified lifting and tie down points are | necessary, suitable wheel chocks.
+| used. | Make sure wheels, tyres and tow bar
+| When loading or transporting machines ensure | connectors are in safe operating condition and
+| that the towing vehicle, its size, weight, towing | tow bar is properly connected before towing.
+| hitch and electrical supply are all suitable to provide | Do not store or transport hazardous
+or
+| safe and stable towing at speeds either, up to the | combustible materials in or on this unit.
+legal maximum for the country in which it is being
+| towed or, as specified for the machine model if | Do not suspend this machine with
+other
+| lower than the legal maximum. | equipment hanging from the running gear.
+Ensure that the maximum trailer weight does
+not exceed the maximum gross weight of the
+machine (by limiting the equipment load), limited by
+the capacity of the running gear.
+Note:
+Gross mass (on data plate) is for the basic
+machine and fuel only, excluding any fitted options,
+tools, equipment and foreign materials.
+Before towing the machine, ensure that:-
+|  | The tyres and towing hitch are in a serviceable
+condition.
+|  | The canopy is secure.
+| SAFETY | 11
+Safety chains / connections and their adjustment
+The legal requirements for the joint operation of
+the breakaway cable and safety chains are as yet
+unidentified by 71/320/EEC or UK regulations.
+Consequently we offer the following advice /
+instructions.
+Where brakes only are fitted:
+a) Ensure that the breakaway cable is
+| securely | coupled
+| to | the handbrake lever and
+also to a substantial point on the towing vehicle.
+| b) | Ensure that the effective cable length is as
+Store the front outriggers and all jacks. To
+| short as possible, whilst still allowing enough | secure each jack handle, wrap the jack positioning
+| slackness for the trailer to articulate without the | pin chain around the handle to keep it from being
+| handbrake being applied. | damaged during towing.
+| Where brakes and safety chains are fitted: | Towing
+| a) | Loop the chains onto the towing vehicle
+CAUTION: Do not tow or move with mast extended.
+using the towing vehicle hitch as an anchorage point,
+| or any other point of similar strength. | Do not tow this unit with a vehicle whose towing
+| b) | Ensure that the effective chain length is as
+capacity is less than the unit gross weight shown in
+| short as possible whilst still allowing normal | General Data.
+| articulation of the trailer and effective operation of | Do not exceed maximum speed of 50km/h (or
+| the breakaway cable. | local legal maximum, if lower) when towing unit.
+| Where safety chains only are fitted: | Welding
+| a) | Loop the chains onto the towing vehicle
+Prior to any welding, disconnect alternator relays,
+| using the towing vehicle hitch as an anchorage point, | voltage regulator, meters, circuit breakers and
+| or any other point of similar strength. | battery cables. Open all circuit breakers, and remove
+| b) | When adjusting the safety chains there
+any external connections. Connect the welding
+| should be sufficient free length in the chains to allow | ground as close as possible to the area being
+| normal articulation, whilst also being short enough to | welded.
+| prevent the tow bar from touching the ground in the | Mast Operation
+event of an accidental separation of the towing
+| vehicle from the trailer. | Before and during all mast operation, ensure that
+the area is clear of persons and obstructions over a
+| Before towing | 2m radius and that there are no obstructions
+overhead. When the mast is fully extended or is
+| Make sure wheels, tires and tow bar connectors | prevented from extending further, immediately
+| are in safe operating condition and tow bar is | release the control switch, to ensure that no cable
+| properly connected before towing. | over tension occurs.
+Check that no person is behind the machine
+(within 10m) while the tower is raised or lowered.
+| 12 | SAFETY
+The unit must have all outriggers extended and
+be level before raising mast. (Use the level bubble on
+| the top of the unit to ensure it is level). | Lamps
+Inspect lamps and replace broken or missing
+lamp lens or punctured glass bulbs. Do NOT operate
+lights with broken or missing lens or broken glass
+bulb.
+Flammable fuels
+This machine is fully bunded to contain leakages
+and spillages, which occur within the machine
+enclosure.
+The bund will contain all fluids normally installed
+in the machine, plus an additional 10%. Drain plugs
+for the bunded base are located underneath the unit.
+| The | machine
+| must | only
+| be | operated
+when
+leveled.
+Drains for engine water, engine oil and fuel tank
+are located at the rear right corner of the machine.
+Draining of contaminated fluids
+| Contaminated fluid | must
+| be | removed
+by
+authorized person only.
+Captured fluids can be drained from the bund by
+removal of the plug at the rear base of the frame.
+This plug must be replaced after draining.
+Drainage of machine fluids
+During maintenance operations, drain machine fluids
+using the drain ports indicated.
+WARNING: Major leakages or spillages must
+be drained before the machine is towed.
+Disposal of contaminated fluids from bund
+Contaminated fluids removed from bund, must
+be disposed to designated containers only
+| DO NOT climb on tower. | Perform repairs and
+| adjustments with the tower in | the down (transport)
+position.
+| Damaged cables | may break during tower
+| operation allowing the | tower to fall. Do not operate
+| tower with damaged | cables. Replace damaged
+cables.
+| GENERAL INFORMATION | 13
+| Three | view of the lighting tower
+1. Engine
+2. Generators
+3. Cabinet
+4. Control System
+5. Chassis
+6. Exhaust System
+7. Draw bar
+8. Mast
+9. Lamps
+10. Rear light
+11. Output socket
+12. Air exhaust port
+13. Air inlet
+14. Supporting legs
+15. Gradienter
+16. Fixed screw
+17. Radiator
+18. Refueling cap
+| 14 | GENERAL
+INFORMATION
+MODEL: MLT4KME-4000LHS
+| LIGHT TOWER | LAMP
+| Rated Power Output−kilowatts | 6KVA
+| Type(Standard) | Metal Halide Floodlight
+| Number of Lamps | 4
+| Lamp | 4x1000W
+| Type of Lamps | Metal−halide 1000 W
+| Protection Glass | IP65
+| Overall Length | 2639 mm
+| Luminous Flux | 110 Lumens/Watt
+| Overall Height | 2536 mm
+| Lamps Rotation | 75°Auto
+| Overall Width − Transporting | 1350 mm
+| Overall Width − Operating | 2150 mm
+Trailer
+| Maximum Tower Height | 9m
+| Model | 1200B Rubber Torsion A
+| xle | (Al-ko)
+| Maximum wind speed rating | 85km/h (52mph)
+| Braking System | Stable Towing Height
+| Shipping weight. | 1150 kg
+| Trailer Load | 1200KG
+| Tank capacity | 75L
+| HYDRAULIC DATA | Control system
+| Maximum working pressure | 168 bar
+| Manufacturer | SmartGen (China)
+| Hydraulic oil capacity | 8 litres
+| Model | ALC404
+| Pump operating voltage | 12 VDC
+| Features | Manual &Auto start control
+| ENGINE | Event log (99events)
+Remote start input
+| Model | D905(KUBOTA),D1105 Optional
+| Type | Diesel water cooled
+WHEELS AND TYRES
+| Numberof cylinders. | 3
+| Number of wheels. | 2
+| Speedat full load. | 1500 rpm
+| Tyre size. | 185 R14C
+| Speedat full load. | 1800 rpm
+| Tyre pressure. | 3.5 bar(50 PSI)
+| Power available at1500 r/min | 6.6Kw
+| Power available at1800 r/min | 7.8Kw
+| Fuel Consumption(1500/1800) | 1.69/1.91 litre/hr
+Further information may be obtained by request
+| Oil Capability/ | 5.1L/APICDAbove
+throughMPMCcustomer services department.
+| Electrical system. | 12V negative earth
+| Alternator | 30 amps @ 12 Volts
+ALTERNATOR (GENERATOR)
+| Manufacturer | SINCRO (Italy)
+| Model | EK2MCT
+| Rated Output Power | 6KVA
+| Alternator Type | Brushless & Single phase
+| Excitation mode | Capacitor exciter
+| Voltage | 240 V
+| Frequency | 50/60 Hz
+| Voltage stability | +/− 6%
+| Standardsocket outlet | 2 x 10 Amps, 16/32A Optional
+| GENERAL INFORMATION | 15
+MODEL: MLT4PME-4000LHS
+LIGHT TOWER
+| Rated Power Output−kilowatts | 6KVA
+LAMP
+| Number of Lamps | 4
+| Type(Standard) | Metal Halide Floodlight
+| Type of Lamps | Metal−halide 1000 W
+| Lamp | 4x1000W
+| Overall Length | 2836 mm
+| Protection Glass | IP65
+| Overall Height | 2536 mm
+| Luminous Flux | 110 Lumens/Watt
+| Overall Width − Transporting | 1360 mm
+| Lamps Rotation | 75°Auto
+| Overall Width − Operating | 2160 mm
+Trailer
+| Maximum Tower Height | 9m
+| Maximum wind speed rating | 85 km/h (52mph)
+| Model | 1200B Rubber Torsion A
+| xle | (Al-ko)
+| Shipping weight. | 1150 kg
+| Braking System | Stable Towing Height
+| Tank capacity | 75L
+| Trailer Load | 1200KG
+HYDRAULIC DATA
+| Maximum working pressure | 168 bar
+Control system
+| Hydraulic oil capacity | 8 litres
+| Manufacturer | SmartGen (China)
+| Pump operating voltage | 12 VDC
+| Model | ALC404
+| Features | Manual &Auto start control
+| ENGINE | Event log (99events)
+| Model | 403D-11G,403A-11G(Option)(Perkins)
+Remote start input
+| Type | Diesel water cooled
+| WHEELS AND | TYRES
+| Number of cylinders. | 3
+| Number of wheels. | 2
+| Speed at full load. | 1500/1800 rpm
+| Tyre size. | 185 R14C
+| Displacement (Liter) | 1.131 L
+| Tyre pressure. | 3.5 bar (50 PSI)
+| Prime power (1500/1800rpm) | 8.6/10.7 KW(Gross)
+Standby power (1500/1800rpm) 9.5/11.8 KW(Gross)
+| Fuel Consumption | 2.16/2.55 litre/hr
+Further information may be obtained by request
+| Oil Capability/ | 4.9L/APICDAbove
+through MPMC customer services department.
+| Electrical system. | 12V negative earth
+| Starter motor/ Alternator | 2KW/12V
+ALTERNATOR (GENERATOR)
+| Manufacturer | Meccalte(Italy)
+| Model | LT3N-130/4(LT3N-100/4)
+| Rated Output Power | 6KVA
+| Alternator Type | Brushless & Single phase
+| Excitation mode | Capacitor exciter
+| Voltage | 230 V
+| Frequency | 50/60 Hz
+| Voltage stability | +/− 6%
+| Standard socket outlet | 2 x 10 Amps,16/32A Optional
+| 16 | OPERATING INSTRUCTION
+| COMMISSIONING | Ensure that the machine is positioned securely
+and on a stable foundation. Any risk of movement
+| Upon receipt of the lighting tower, and prior to | should be removed by suitable means, especially to
+| putting it into service, it is important to strictly adhere | avoid strain on any rigid discharge piping.
+| to | the
+| instructions | given
+| below | PRIOR
+TO
+| STARTING. | Attach the battery cables to the battery(s)
+| ensuring that they are tightened securely. | Attach
+| Ensure | that
+| the | operator
+| reads | and
+the negative cable before attaching the positive
+| understands the decals and consults | the
+cable.
+manuals before maintenance or operation.
+SET−UP (PRIOR TO RAISING MAST)
+Ensure that the position of the emergency stop
+| device is known and recognized by its markings. | 1. Make sure the lighting tower is detached from
+| Ensure that it is functioning correctly and that the | towing vehicle.
+method of operation is known.
+2. Make sure the parking brake is correctly engaged.
+| Running gear drawbar − Machines are shipped | 3. Inspect cables. Cables should not be frayed, cut,
+to some areas with the drawbar removed. Fitting
+| involves four nuts / bolts to secure the drawbar to the | abraded,
+| or | otherwise
+| damaged. | Replace
+| axle and two bolts to fit the drawbar to the front of the | damaged cables.
+machine with the saddle and spacer block.
+4. Check hydraulic oil level. Fill if necessary / as
+| Support the side of the machine, fit the wheel | required.
+| chocks to stop the machine moving and attach the | 5. Ensure no obstruction is overhead within 15
+drawbar. Refer to the torque value table in the
+| MAINTENANCE section of this manual for the | meters.
+| correct torque values. | 6. Be sure lamps are secure on cross bar and
+| CAUTION: | position as desired.
+| This is a safety critical procedure. Double check | 7.Extend all outriggers fully and insert locking pins
+| the torque settings after assembly (see table) | fully. Ensure drawbar jack and all outrigger and/or
+| Fit the prop stand and coupling. Remove the | jacks are firmly in contact with ground.
+| supports and set the machine level. | 8.Level unit using jacks and bubble level indicator.
+| Before towing the unit, ensure that the tyre | 9.Jacks must support entire unit weight (tyres off the
+| pressures are correct (refer to the GENERAL | ground).
+INFORMATION section of this manual) and that
+| the handbrake is functioning correctly (refer to | BEFORE STARTING THE ENGINE
+| the MAINTENANCE section of this manual). Before | Before starting the engine, carry out the following
+| towing the unit during the hours of darkness, ensure | checks:
+that the lights are functioning correctly (where fitted).
+| Ensure that all transport and packing materials | 1.Engine oil level: Add as specified.
+are all complete.
+2.Engine coolant level: Add as specified.
+Ensure that the correct fork lift truck slots or
+| marked lifting / tie down points are used whenever | 3.Fuel/water filter: Drain any accumulation of water.
+| the machine is lifted or transported. | Clean or replace element as required.
+| When selecting the working position of the | 4.Air cleaner service indicator (if equipped): Service
+| machine ensure that there is sufficient clearance for | when showing “red”
+ventilation and exhaust requirements, observing any
+| specified minimum dimensions (to walls, floors etc.). | 5.Fuel level in tank: Fill, using CLEAN DIESEL fuel,
+| Adequate clearance needs to be allowed around | at the end of the day to minimize condensation.
+and above the machine to permit safe access for
+specified maintenance tasks.
+| OPERATING INSTRUCTION | 17
+6.Battery: Keep terminals clean and lightly greased.
+| 7.Engine belts and hoses: Check for | proper
+fit
+and/or damage. Service as required.
+8.Air Vents/Grilles: Both engine radiator and
+generator cooling air Check for obstructions
+(leaves, paper, etc.).
+9.Visual inspection: Check for excessive fluid leaks,
+evidence of arcing around control panel, loose
+wire-routing clamps, etc.
+CAUTION: Call a qualified person to make
+electrical repairs.
+| 18 | OPERATING INSTRUCTION
+| 3 | 2 | 1 | 14
+13
+12
+11
+10
+9
+4
+| 5 | 8
+| 6 | 7
+| Reference | Description
+Function
+| 1 | RUN
+Run/start the engine
+| 2 | Auto model
+Auto start mode
+| 3 | OFF
+Stop the engine, Reset when alarm
+| 4 | Manual Mode
+Manual start mode
+| 5 | Light On/Off
+Turn on/off the light
+| 6 | Main power breaker | General power control (for all 4 lamps)
+| 7 | Socket switch output
+Control the outlet socket
+| 8 | Control panel power switch
+Protects control system circuits
+| 9 | Mast down button
+Mast down
+| 10 | lamp tilt button
+Tilts lamp head to required angle
+| 11 | Control panel bolt
+Screw the bolt can open/close the panel
+| 12 | lamp tilt button
+Tilts lamp head to required angle
+| 13 | Mast raise button
+Mast up
+| 14 | Control panel lighting LED
+| Illuminates the switches at night (always | on)
+| OPERATING INSTRUCTION | 19
+STARTING THE ENGINE
+| 1. The Lamp power breaker should be “OFF”. | 5. Turn control system power “OFF”.
+| 2. Turn the control system power switch “ON”. | NOTE: If the lights are turned off, they
+should
+| 3. | Press the engine start
+| button to start the | not be restarted for 15 minutes.
+engine.
+4. Allow the engine to warm up for 3 to 5 minutes.
+5. Turn the main power breaker on.
+6. The Lamp power breaker may now be switched
+“ON”.
+WARNING: Keepside doorsclosedfor
+optimum cooling and safety of unit while
+running.
+NOTE:The engine in this unit is protected with
+sensors for high coolant temperatureand low oil
+pressure. Should either of these conditions occur,
+the engine will automatically stop causing a loss of
+power to all lamps.Before restarting the unit,
+check the fuel level and engine/radiatorthoroughly
+and correct the problem. The lamps should not be
+restarted in 15 minutes.
+Socket outlet (According to
+| LIGHTING THE LAMPS | the customer required)
+| When the engine speed is stable, close the main | (Standard: 10A, 1Phase, 220V)
+switch, and then close the lamps switch one by one,
+with special attention, each lamp switch close again
+after the before lamp light up completely.
+NOTE: Recommends that closing each circuit
+breaker interval 1-3 minutes, according to the
+actual situation lighting.
+SOCKET OUTLETS
+With engine running
+1. Turn on the socket breakers.
+2. Plug the equipment into the sockets.
+STOPPING THE ENGINE while lights are ON
+1. Turn the Lamps “OFF” by switching the main
+breaker (7) “OFF”
+2. Turn the socket breakers “OFF” if they are on.
+3. Turn the main power breaker “OFF”.
+| 4. Press the stop button | to stop the engine.
+| 20 | OPERATING INSTRUCTION
+| UNIT | SHOWN
+| WITH | MAST
+| IN | TRANSPORT
+POSITON
+1
+| 2 | 3
+| 4 | 5
+6
+7
+| MAST OPERATION | tower. Release the pin [2] & tighten the screw [3]
+after rotating the tower to the desired position.
+WARNING: Check that no person is behind the
+| machine (within 10m) while the tower is raised | Adjust the Angle of lamps and lanterns
+| or lowered. | 1. If need lighting larger area press the lamp tilt
+| Check that no obstruction is overhead. | button (10)- left direction key.
+| Before operating the mast, inspect the cable | 2. After the lighting work is finish, adjust the lamps
+| for damage. Replace damaged cables if | and lanterns to the horizontal position, press the
+| necessary. | lamp tilt button (12) right direction key.
+| Before and during all mast operation, ensure | Lowering the tower
+| the area is clear of persons and obstructions | 1. Switch the lamps off.
+within a 2m radius.
+| When the mast has reached its maximum travel | 2.
+Continues press the mast down button, until
+| height, immediately release the control switch, | the mast can not be lower
+| to avoid cable over tension. | 3. | Loose the screw [3], lift the pin [2] to rotate
+mast. Release the pin [2] & tie the screw [3] after
+| Raising the tower | rotating the mast to the desired position.
+| 1. Remove the transport straps and mast locks | 4.
+Make sure that the pin has engaged and
+| 2. Start the engine. | locked the mast in position.
+| 3. Use the mast control switch to raise the tower. | 5. Use the mast control switch to lower the mast
+to transport position
+4. Lift the pin [2] & loosen the screw [3] to rotate
+| OPERATING INSTRUCTION | 21
+TOWING
+WARNING: Make sure the hitch is completely
+| WARNING: Make sure that the tow vehicle has | engaged to the tow vehicle and is secure.
+| a towing capacity of the weight of this lighting | Failure to do so could result in serious
+| tower as stated in “GENERAL INFORMATION” | personal injury.
+| section of this manual. | Do not use the eye or coupler with any bent or
+otherwise damaged parts.
+NOTE: This unit is equipped with a mast lowering
+| switch. When parking brake is released the mast | LIFTING THE MACHINE
+| will lower. Avoid towing with raised mast | Before lifting the machine, carry out the following
+checks:
+1. No loose objects are stored inside or on top of the
+| WARNING: Beware of lamps lowering when | machine.
+| operating under mast area. | 2. No additional equipment is hung onto or under the
+machine.
+| 1. Connect the machine to the vehicle. | 3. Any device used for lifting is rated at a minimum
+| 2. Rotate the lamps to transport position and secure | of 2000kg.
+| by fitting straps [1] around the lamp bodies. | 4.
+No personnel should be on or under the machine
+| WARNING: The lamp bodies may be HOT. | at any time during lifting.
+| 3. | Make sure that the tow vehicles hitch [5] is the
+Lifting can be done by either:
+| proper size to securely connect to the eye or | 1. Using the lifting eye on the top of the unit or
+| coupler on the unit. | 2. Using the forklift holes at the rear of the unit
+| 4. Check eye or coupler bolts for any looseness or | RE−STARTING AFTER AN EMERGENCY STOP
+wear. Tighten or replace as required.
+| 5. Check the wheels. | If the machine has been switched off because of
+a machine malfunction, then identify and correct the
+| 6. Position the tow vehicle to align the hitch with the | fault before attempting to re-start. Check the DSE
+| eye or coupler [5]. | controller for error messages.
+| 7. Stand aside while operating the jockey wheel [6] | If the machine has been switched off for reasons
+| to seat the eye or coupler onto the hitch. | of safety, then ensure that the machine can be
+| 8. Secure the hitch. | operated safely before re-starting.
+| 9. | Make sure outriggers and jacks are stored in
+| Refer to the PRIOR TO STARTING | and
+| transport position and the handles are secured by | STARTING THE UNIT instructions earlier in
+this
+| the chains. | section before re-starting the machine.
+10. Attach the brake actuator breakaway chain /cable
+| [8]. | MONITORING DURING OPERATION
+| 11. Make sure the units towing lights are working | Should any of the safety shut-down conditions
+occur,
+| properly, in accordance to the towing vehicle’s | the unit will stop. These are:
+| lighting as well as local regulations. | ●Low engine oil pressure
+| 12. Connect the towing lighting plug. | ●High engine water temperature
+13. Remove wheel chocks.
+14. Release hand brake [4].
+| 15. | Check that
+| the | units
+| brakes | are
+operating
+correctly.
+16. Unit is ready to be towed.
+| 22 | OPERATING INSTRUCTION
+DECOMMISSIONING
+When the machine is to be permanently decommissioned or dismantled, it is important to ensure that all
+hazard risks are either eliminated or notified to the recipient of the machine. In particular:-
+|  | Do not destroy batteries or components containing asbestos without disposing the materials safely.
+|  | Do not dispose of any pressure vessel that is not clearly marked with its relevant data plate information or
+rendered unusable by drilling, cutting etc.
+|  | Do not allow lubricants or coolants to be released into land surface or drains.
+|  | Do not dispose of a complete machine without documentation relating to instructions for its use.
+| MAINTENANCE | 23
+| MAINTENANCE | SCHEDULE
+| Initial | Hours
+Monthly/ Hours
+| km | Hours
+| Daily | Weekly
+| (miles) | 200/400 | 1/− | 3/250 | 6/500 | 12/1000
+| 850(500) | 50
+| Engine Oil Level | C
+| *Radiator Coolant Level | C
+| Gauges/Lamps | C
+| *Air Cleaner Service Indicators | C
+| Fuel Tank (Fill at end of day) | C
+| *Fuel/Water Separator Drain | C
+| Oil Leaks | C
+| Fuel Leaks | C
+| Drain Water From Fuel Filters | C
+| Coolant Leaks | C
+| Header Tank Cap. | C
+| Fan/Alternator Belts | C
+| Battery Connections | C
+| Tire Pressure and Surface | C
+| *Wheel Lug Nuts | C
+| Hoses (Oil, Air, Intake, etc.) | C
+| Automatic Shutdown System | C
+| Air Cleaner System | C
+| *Engine Rad/Oil Cooler Exterior | C
+| Fasteners, Guards | C
+| Air Cleaner Elements | R/WI
+| *Fuel/Water Separator Element | R
+| Engine Oil Change | R
+R/−
+| Engine Oil Filter | R
+R/−
+| *Water Pump Grease. | R
+| *Wheels (Bearings, Seals, etc.) | C
+| *Engine Coolant | C
+| *Disregard if not appropriate for this particular machine. | (1)
+G = Grease
+| or 3000 miles/5000km whichever is the sooner | R=Replace
+| (2) or as defined by local or national legislation | T = Test
+| C = Check (adjust, clean or replace as necessary) | W I =or when indicated if earlier.
+| CBT =check before towing. | Refer to specific sections of the
+| operation | manual
+| for | more
+| CR= Check and report | information.
+D = Drain
+| 24 | MAINTENANCE
+| Initial. | Hours
+| Monthly | /
+Hours
+| km | Hours
+| Daily | Weekly
+| (miles) | 200/400 | 1/− | 3/250 | 6/500 | 12/1,000
+| 850(500) | 50
+| Fuel Filter Element | −/R
+| *Injection Nozzle Check | C
+| Shutdown Switch Settings | T
+| *Feed Pump Strainer Cleaning. | C
+| Coolant Replacement | R
+| *Valve Clearance Check | C
+| Lights (running, brake, & turn) | CBT
+| Pintle Eye Bolts | CBT
+| *Brakes | C | C
+| *Brake linkage | C
+| Emergency stop | T
+| Fasteners | C
+| Running gear linkage | G
+| Running gear bolts(1) | C
+| Evidenceof Arcing Around Elect. | C
+Terminals
+| Tower Cables | C
+| Nylon Guides / Slide check | C
+| Hydraulic Oil Level | C
+R
+| Loose Wire Routing Clamps | C
+| Proper Grounding Circuit | C
+| Wiring Insulation | C
+| Obstructions in Air Vents | C
+| Control Compartment (Interior) | C
+| Engine Shutdown System | C
+Switches (setting)
+| Exterior Finish | As needed
+| Engine | Refer to
+Engine Operation Manual
+| Decals | Replace decals
+if removed, damaged or missing
+| *Disregard if not appropriate for this particular machine. | R=Replace
+| (1) or 3000 miles/5000km whichever is the sooner | T = Test
+| (2) or as defined by local or national legislation | W I =or when indicated if earlier.
+| C = Check (adjust, clean or replace as necessary) | Refer to specific sections of the operation manual
+| CBT =check before towing. | for more information.
+| CR = Check and report | Do not tow this unit with a vehicle that has a
+| D = Drain | towing capacity that is less than the unit gross weight
+| G = Grease | shown in General Data.
+| MAINTENANCE | 25
+| ROUTINE MAINTENANCE | 
+Warning signs indicating that Maintenance Work
+| This section refers to the various components | is in Progress are posted in a position that can be
+| which require periodic maintenance and replacement. | clearly seen.
+| The SERVICE/MAINTENANCE CHART indicates | Upon completion of maintenance tasks and
+| the various components’ descriptions and the | prior to returning the machine into service, ensure
+| intervals when maintenance has to take place. | Oil
+that:-
+| capacities, etc., can be found in the GENERAL | 
+The machine is suitably tested.
+| INFORMATION section of this manual. | 
+All guards and safety protection devices are
+| For any specification or specific requirement on | refitted.
+| service or preventative maintenance for the engine, | 
+All panels are replaced, canopy and doors
+| refer to the Engine Manufacturer’s Manual. | closed.
+| Ensure that maintenance personnel are | 
+Hazardous materials are effectively contained
+| adequately trained, competentand have read the | and disposed of.
+Maintenance Manuals.
+| Prior to attempting any maintenance work, | ELECTRICAL SYSTEM
+| ensure that:- | WARNING: Always disconnect the battery
+|  | The machine cannot be started accidentally or
+cables before performing any maintenance or
+| otherwise, by posting warning signs and/or fitting | service.
+appropriate anti-start devices.
+|  | All residual electrical power sources (mains and
+Inspect the safety shutdown system switches and
+| battery) are isolated. | the instrument panel relay contacts for evidence of
+arcing and pitting. Clean where necessary.
+| Prior to opening or removing panels or covers | Check the mechanical action of the components.
+to work inside a machine, ensure that:-
+|  | Anyone entering the machine is aware of
+Check the security of electrical terminals on the
+| the | reduced
+| level | of protection and
+| the | switches and relays i.e. nuts or screws loose, which
+| additional hazards, including hot surfaces | may cause local hot spot oxidation.
+| and intermittentlymoving parts. | Inspect the components and wiring for signs of
+|  | The machine cannot be started accidentally or
+overheating i.e. discoloration, charring of cables,
+| otherwise, by posting warning signs and/or fitting | deformation of parts, acrid smells and blistered paint.
+| appropriate anti-start devices. | ELECTRICAL TERMINALS
+| Prior to attempting any maintenance work on | Check daily for evidence of arcing around the
+| a running machine,ensure that:- | electrical terminals
+|  | The work carried out is limited to only those tasks
+GROUNDING CIRCUIT
+| which require the machine to run. | Daily check that the grounding circuit is in
+|  | The work carried out with safety protection
+accordance with local code requirements. Check to
+| devices disabled or removed is limited to only | ensure continuity between the grounding terminal,
+| those tasks which require the machine to be | frame, generator and engine block.
+| running with safety protection devices disabled | WIRING INSULATION
+or removed.
+|  | All hazards present are known (e.g. pressurized
+Daily check for loose, or frayed wiring insulation
+| components, | electrically
+| live | components,
+or sleeving.
+removed panels, covers and guards, extreme
+| temperatures, | inflow
+| and | outflow
+| of | air,
+| intermittently | moving
+| parts, | safety
+valve
+discharge etc.).
+|  | Appropriate personal protective equipment is
+worn.
+|  | Loose clothing, jewelry, long hair etc. is made
+safe.
+| 26 | MAINTENANCE
+| BATTERY | Each month, inspect the radiator exterior for
+| Keep the battery terminals and cable clamps | obstructions, dirt and debris. If present, blow water or
+| clean and lightly coated with petroleum jelly to | compressed air containing a non-flammable solvent
+| prevent corrosion. | between the fins in a direction opposite the normal air
+| The retaining clamp should be kept tight enough | flow. Should the radiator be clogged internally,
+| to prevent the battery from moving. | reverse flushing, using a commercial product and the
+supplier’s recommended procedure, may correct the
+| INSTRUMENTS | problem.
+Inspect the instrument lamps, gauges and
+| switches prior to start-up and during operation to | ENGINE PROTECTION SHUTDOWN SYSTEM
+ensure proper functioning.
+| CONTROL COMPARTMENT | The operation of the engine protection shutdown
+| Every six months or 500 hours with the unit “OFF”, | system should be checked every month, or whenever
+| perform visual inspection for loose connections, dirt, | it appears to be not operating properly. The three
+| arcing, damage to electrical components. | switches involved in this protective shutdown system
+are the engine coolant high temperature switch, the
+| TOWER CABLES | engine oil pressure switch and the low fuel level
+| Each day the tower lifting cables should be | switch (optional).
+| inspected to ensure the ends are attached securely. | The engine oil pressure switch prevents the
+| The cables should be checked for fraying or other | engine from operating with low oil pressure. Once a
+| damage and replaced if damaged. Also the pulleys | month, remove a wire from the engine oil pressure
+| should be checked for unusual wear or damage and | switch to check the shutdown system for proper
+| replaced if worn excessively or damaged. | operation.
+| WIRE ROUTING CLAMPS | Test the engine oil pressure switch by removing it
+| Daily check for loose wire routing clamps. Clamps | and connecting it to a source of controlled pressure
+| must be secure and properly mounted. Also check | while monitoring an ohmmeter connected to the
+| wiring for wear, deterioration and vibration abrasion. | switch terminals.
+| TOWER GUIDES | As pressure is applied slowly from the controlled
+| Every month inspect all of the tower guides for | source, the switch should close at 12 psi (84 kPa) and
+| proper operation. Clean sliding surfaces. Replace any | show continuity through the contacts. As the pressure
+| missing or damaged parts before raising the tower. | is slowly decreased to 10 psi (70 kPa) the contacts
+| ENGINE RADIATOR | should open and the ohmmeter should show a lack of
+continuity through the contacts. Replace a defective
+| Check the coolant level in the radiator. The | switch before continuing to operate the unit.
+| coolant must cover the tubes in the top tank | Once a year, the temperature actuated switch
+| (approximately 1 inch high on a clean measuring | rod,
+should be tested by removing it from the unit and
+| inserted down filler neck). | placing it in a bath of heated oil. The engine coolant
+| WARNING: Remove cap slowly to relieve | high temperature switch will require a temperature of
+| Pressure from HOT radiator. Protect skin and | approximately 220℉ (104℃) to actuate.
+eyes. Hot water or steam and chemical
+| additives can cause serious personal injury. | CAUTION: Never operate the unit with a defective
+safety shutdown switch or by by−passing a switch.
+The engine coolant system is normally filled with
+a 50/50 mixture of water and ethylene glycol. This
+permanent type anti-freeze contains rust inhibitors
+and provides protection to−35℉ (−37℃). The use of
+such a mixture is recommended for both summer and
+winter operation.
+It is recommended to test the freezing protection
+of the coolant every six months or prior to freezing
+temperatures. Replenish with a fresh mixture every
+twelve months.
+| MAINTENANCE | 27
+| AIR FILTER ELEMENTS | FUEL SYSTEM
+| The air filter should be inspected regularly | The fuel tank should be filled daily or every eight
+| (refer to the SERVICE/MAINTENANCE CHART) and | hours. To minimize condensation in the fuel tank(s), it
+| the element replaced when the restriction indicator | is advisable to top up after the machine is shut down
+| shows red or every 6 Months (500 hours), whichever | or at the end of each working day. At six month
+| comes first. The dust collector box(es) should be | intervals drain any sediment or condensate that may
+| cleaned daily (more frequently in dusty operating | have accumulated in the tank(s).
+| conditions) and not allowed to become more than half | FUEL FILTER WATER SEPARATOR
+full.
+| Removal | The fuel filter water separator contains a filter
+element which should be replaced at regular intervals
+| CAUTION: Never remove and replace element(s) | (see the SERVICE/MAINTENANCE CHART).
+| when the machine is running. | LUBRICATION
+The engine is initially supplied with engine oil
+| Clean the exterior of the filter housing and | sufficient for a nominal period of operation (for more
+| remove the filter element by releasing the nut. | information, consult the Engine section of this
+| Inspection | manual).
+| Check for cracks, holes or any other damage to | CAUTION: Always check the oil levels before a
+new machine is put into service.
+the element by holding it up to a light source, or by
+passing a lamp inside.
+| Check the seal at the end of the element and | If, for any reason, the unit has been drained, it
+| replace if any sign of damage is evident. | must be re-filled with new oil before it is put into
+operation.
+| Reassembly | ENGINE LUBRICATING OIL
+| Assemble the new element into the filter housing | The engine oil should be changed at the engine
+| ensuring that the seal seats properly. | manufacturer’s recommended intervals. Refer to the
+| Reset the restriction indicator by depressing the | Engine section of this manual.
+| rubber diaphragm. Assemble the dust collector box | ENGINE LUBRICATING OIL SPECIFICATION
+parts, ensuring that they are correctly positioned.
+| Before restarting the machine, check that all | Refer to the Engine section of this manual.
+| clamps are tight. | ENGINE OIL FILTER ELEMENT
+| VENTILATION | The engine oil filter element should be changed at
+| Always check that the air inlets and outlets are | the engine manufacturer’s recommended intervals.
+| clear of debris etc. | Refer to the Engine section of this manual.
+| CAUTION: NEVER clean by blowing air inwards. | TYRES/TYRE PRESSURE
+See the GENERAL INFORMATION section of
+this manual.
+| COOLING FAN DRIVE | RUNNING GEAR/WHEELS
+| Periodically check that the fan mounting bolts in | Check the wheel nut torque 20 miles (30
+| the fan hub have not loosened. If, for any reason, it | kilometers) after refitting the wheels. Refer to the
+| becomes necessary to remove the fan or re-tighten | TORQUE SETTING TABLE later in this section.
+the fan mounting bolts, apply a good grade of
+| commercially available thread locking compound to | Lifting jacks should only be used under the axle.
+| the bolt threads and tighten to the torque value shown | The bolts securing the running gear to the chassis
+| in the TORQUE SETTING TABLE later in this section. | should be checked
+periodically for tightness (refer
+| The fan belt(s) should be checked regularly for | to
+| the | SERVICE/MAINTENANCE
+| CHART | for
+| wear and correct tensioning. | frequency) and re-tightened where necessary. Refer
+to the TORQUE SETTING TABLE later in this section.
+| 28 | MAINTENANCE
+The brake actuators must not be pre-tensioned − if
+| RUNNING GEAR WHEEL BEARINGS | necessary loosen the brake linkage [7] on the brake
+| Wheel bearings should be packed with grease | equalization assembly [8].
+| every 6 months. The type of grease used should | Check that brake actuators and cables [11] operate
+| conform to specification MIL−G−10924. | smoothly.
+BRAKES
+Check and adjust the brake linkage at 500 miles
+(850Km) then every 3000 miles (5000Km) or 3
+months (whichever is the sooner) to compensate for
+any stretch of the adjustable cables. Check and
+adjust the wheel brakes to compensate for wear.
+ADJUSTING THE OVERRUN BRAKING
+SYSTEM
+1: Preparation
+Jack up the machine
+Disengage the handbrake lever [1].
+| Fully extend the draw bar [2] on the overrun braking | 7
+Brake linkage
+system.
+| 8 | Equalization assembly
+| 9 | Compression spring
+| 10 | Equalizer plate
+| 11 | Cable
+3
+| 2 | CAUTION
+| 5 | The compression spring [9] must only be lightly
+| 6 | pre-tensioned and when operating must never
+| 1 | touch the axle tube.
+| 4 | Never adjust the brakes at the brake linkage [7].
+| 1 | Parking brake
+| 2 | Drawing ball
+| 3 | Supporting wheel
+| 4 | Supporting leg
+| 5 | Brake cable
+| 6 | Draw bar
+Requirements:
+During the adjustment procedure always start with
+the wheel brakes. Always rotate the wheel in the
+direction of forward movement.
+Ensure that an M10 safety screw is fitted to the
+handbrake pivot.
+| MAINTENANCE | 29
+| 2. Brake Shoe Adjustment | All Models
+Engage the handbrake lever [1] and check that
+the position of the equalizer plate [10] is at right
+angles to the pulling direction. If necessary correct the
+position of the equalizer plate [10] on the cables [11].
+The compression spring [9] must only be slightly
+pre-tensioned and when engaged must not touch the
+axle tube.
+4: Brake linkage adjustment
+Adjust the brake linkage [7] lengthways without
+pre-tension.
+Readjustment
+Engage the handbrake lever [1] forcefully a
+| 12 Adjusting screw | number of times to set the brake.
+| 13 Cable entry | Check the alignment of the equalization assembly
+[8], this should be at right angles to the pulling
+| Width across flats | of | adjusting screw [12]
+direction
+| Brake size | Key width | Check the play in the brake linkage [7]
+| 60x35 / 200x50 | SW 17 | If necessary adjust the brake linkage [7] again
+| 250x40 | SW 19
+without play and without pre-tensioning
+| 300x60 | SW 22
+There must still be a little play in cable [5]
+(Variable Height Only)
+| Tighten adjusting screw [12] clockwise until the | Check the position of the hand brake lever [1].
+| wheel locks. | The start of resistance should be approximately
+| Loosen adjusting screw [12] anti-clockwise | 10−15mm above the horizontal position.
+| (approx. ½ turn) until the wheel can be moved freely. | Check that the wheels move freely when the
+| Slight dragging noises that do not impede the free | handbrake is disengaged.
+movement of the wheel are permissible.
+| This adjustment procedure must be carried out as | Final test
+| described on both wheel brakes. | Check the fastenings on the transmission system
+| When the brake has been adjusted accurately the | (cables, brake equalization system and linkage).
+| actuating distance is approximately 5−8mm on the | Check the handbrake cable [5] for a small amount
+| cable [11] | of play and adjust if necessary (Variable height only)
+| 3: Compensator assembly adjustment | Check the compression spring [9] for
+| Variable Height models | pre-tensioning.
+| Fit an M10 safety screw to the handbrake pivot. | Test run
+| Disconnect the handbrake cable [5] at one end. | If necessary carry out 2−3 test brake actions.
+| Pre-adjust brake linkage [7] lengthways (a little | Test brake action
+| play is permissible) and re-insert the cable [5], | Check the play in brake linkage [7] and if
+| adjusting it to give a small amount of play. | necessary adjust the length of brake linkage [7] until
+| Remove the M10 safety screw from the | there is no play.
+handbrake pivot.
+| 30 | MAINTENANCE
+| Apply the handbrake while rolling the machine | GENERAL CLEANING INSTRUCTIONS
+| forward, travel of the handbrake lever up to 2/3 of | Keeping the machine clean of any oil and dirt is
+| maximum is allowed. | recommended for both appearance and maximum
+| Re-adjusting the overrun braking system | service life of the equipment. The frequency of
+| Re-adjustment of the wheel brakes will | cleaning will be dependent on local conditions and the
+| compensate for brake lining wear. Follow the | severity and frequency of operation.
+| procedure described in 2: Brake Shoe Adjustment. | NOTE: Do not use high pressure water, steam or
+| Check the play in the brake linkage [7] and | solvent on the exterior finish of the unit housing.
+re-adjust if necessary.
+| Important | TORQUE VALUES
+| Check the brake actuators and cables [11]. The | TABLE 1
+brake actuators must not be pre-tensioned.
+| Excessive operation of the handbrake lever, | ft lbf
+Nm
+which may have been caused by worn brake linings,
+| must not be corrected by re-adjusting (shortening) the | Engine mounts to engine | 29−35 | 39−47
+brake linkage [7].
+| Re-adjustment | Air filter to bracket | 16−20 | 22−27
+| The handbrake lever [1] should be engaged | Autella clamp to exhaust | 9−11 | 12−15
+forcefully several times to set the braking system.
+| Check the setting of the brake equalization | Enclosure | 9−11 | 12−15
+| assembly [8], which should be at right angles to the | Drop Leg | 53−63 | 72−85
+pulling direction.
+| Check the play in the brake linkage [7] again, | Exhaust flange to manifold | 17−21 | 23−28
+ensuring that there is no play in the brake linkage and
+| that it is adjusted without pre-tension Check the | Fan guard | 9−11 | 12−15
+position of the hand brake lever [1], cable [5] (with
+| little play) and the compression spring [9] (only slight | Fan to hub | 12−15 | 16−20
+pre-tension). The start of resistance of the handbrake
+| lever should be approximately 10−15mm above the | Running gear front to chassis | 63−69 | 82−93
+horizontal position.
+| Final test | Running gear rear to chassis | 63−69 | 82−93
+Check the fastenings on the transmission system
+| (cables, brake equalization system and linkage). | Running gear drawbar
+| to | axle | 29−35 | 39−47
+| Apply the handbrake while rolling the machine | Band clamp on hose | 106−133 | 143−180
+forward, travel of the handbrake lever up to 2/3 of
+| maximum is allowed. | Wheel nuts | 50−80 | 67−109
+Check the handbrake cable [5] for a small amount
+| of play and adjust if necessary (Variable height only) | USE VALUES FROM TABLE | 2
+IF NOT SPECIFIED
+| Check the compression spring [9] for slight | IN TABLE 1
+pre-tensioning.
+CAUTION: Check the wheel nut torque 20 miles
+(30 kilometers) after refitting the wheels (Refer to
+the TORQUE SETTING TABLE later in this
+section).
+| MAINTENANCE | 31
+| TABLE2 | METRIC FASTENERS | 9 | 5 | 1 | 4 | 8
+| NOMNAL DESIGN TORQUE | 10 | 6 | 2 | 3 | 7
+| PROPERTY | PROPERTY | PROPERTY
+| TYPICAL | RECTANGULAR TORQUE
+| GRADE8.8 | GRADE 10.9 | GRADE 12.9
+PATTERN
+| (HEAD MARKING) | (HEAD MARKING) | (HEAD MARKING)
+| 8.8 | 10.9 | 12.9 | 1
+4
+CAPSCREW OR
+NUT THREAD
+| SIZE AND PITCH | 8.8 | 10.9 | 12.9 | 3 | 2
+TYPICAL SQUARE TORQUE
+| 8.8 | 10.9 | 12.9
+PATTERN
+| (Nm.) | (FT-LBF)
+| (Nm.) | (FT-LBF)
+| (Nm.) | (FT-LBF)
+1
+| M6×1.0 | 11 | 8 | 15 | 11 | 18 | 13 | 6 | 7
+| M8×1.25 | 26 | 19 | 36 | 27 | 43 | 31
+| 4 | 3
+| M10×1.5 | 52 | 36 | 72 | 53 | 84 | 62
+| M12×1.75 | 91 | 67 | 126 | 93 | 147 | 109 | 8 | 5
+| M14×2 | 146 | 107 | 200 | 148 | 234 | 173 | 2
+| M16×2 | 226 | 166 | 313 | 231 | 365 | 270
+| TYPICALCIRCULAR | TORQUE
+| M20×2.5 | 441 | 325 | 610 | 450 | 713 | 526
+PATTERN
+| 32 | ELECTRICAL SYSETM
+SCHEMATIC DIAGRAM FOR AC ELECTRICAL HARNESS
+| ELECTRICAL SYSETM | 33
+| 34 | ELECTRICAL SYSETM
+| ELECTRICAL SYSETM | 35
+| 36 | ALC404 CONTROLLER OPERATION
+| 1 | OVERVIEW
+ALC404 Lighting Tower Controller, suits for both AC and DC light tower set, is used for automation
+and monitor control systems of single light tower unit (diesel/petrol genset) to achieve not only scheduled
+start/stop, sunrise and sunset start/stop, manual start/stop as well as start/stop genset via remote input
+port but also turn on/off the flashlights of the light tower in proper order. It integrates with digitalization,
+intellectualization and network technologies and enjoys functions including precise data measurement,
+alarm protection as well as remote control, remote measuring and remote communication.
+ALC404 Lighting Tower Controller adopts micro-processor technology and combines automation
+control function with beacon lights control function. It fits with performance including LCD display,
+selectable Chinese/English languages interface, modular design, compact structure, reliable operation
+and simple connections, which is very easy to use and convenient to maintain.
+| 2 | ERFORMANCE AND CHARACTERISTICS
+| ─ | Based on microprocessor, fitted with 132x64 LCD screen with graphic icons
+| and | backlit,
+selectable
+Chinese/English languages interface and pushbuttons;
+| ─ | Be compatible with both AC and DC light tower sets;
+| ─ | Deep sleep function;
+| ─ | Reducing the number of the lighting lamps along with the fuel level drops;
+| ─ | With lamp fault check function;
+| ALC404 CONTROLLER OPERATION | 37
+| ─ | Starting battery under voltage condition can start gen-set to charge the start battery;
+| ─ | Not only suitable for 3P4W, 3P3W, 1P2W, 2P3W(120V/240V) power system with 50Hz/60Hz
+frequency, but also suitable for DC power supply system;
+| ─ | Collect and display parameters including generator/mains 3 phase voltage and current, frequency,
+| and | power as below,
+| Generator | Mains(mains supply is active)
+| Line voltage: Uab，Ubc，Uca | Line voltage: Uab，Ubc，Uca
+| Phase voltage: Ua，Ub，Uc | Phase voltage: Ua，Ub，Uc
+| Frequency: | Hz
+| Frequency: | Hz
+Load
+| Current: Ia，Ib，Ic | Unit: A
+| Total active power: P | Unit: kW
+| Total reactive power: Q | Unit: kVar
+| Total apparent power: S | Unit: kVA
+| Power factor: λ | Unit: 1
+| Accumulated power generated: W | Unit: kWh
+| Current accumulated power generated: | W
+Unit: kWh
+| ─ | Generator with over voltage, under voltage,
+| over | frequency, under
+| frequency, | and
+| over | current
+functions; mains with over voltage, under voltage, over frequency and under frequency functions;
+| ─ | Detect DC voltage, current, and power while controlling of DC light tower set;
+| ─ | Precise collect generator parameters as below,
+| Temperature(programmable) | °C/°F
+| Engine oil pressure (programmable) | kPa/Bar/Psi
+| Fuel level (programmable) | %
+| Fuel left | L
+| Engine speed | r/min(RPM)
+| Starter battery voltage | V
+| D+ voltage of charger | V
+Accumulated start times
+Accumulated running time
+Currently running time
+| ─ | Precise real-time clock and real-time calendar functions allow scheduled start/stop (every day, every
+week, every month and custom week), sunrise and sunset start/stop light tower set; moreover,
+scheduled start time, running duration time, sunrise time and sunset time can be set by users as
+users’ wish;
+| ─ | Remote start/stop function;
+| ─ | Manual start/stop control of light tower set and manual on/off control of lighting lamps;
+| 38 | ALC404 CONTROLLER OPERATION
+| ─ | Standard USB communication port makes it easier to communicate with PC and faster to configure
+parameters; network monitoring can be achieved via USB port;
+| ─ | CANBUS interface can connect with J1939 EFI engine, which can not only monitor the normal data
+of EFI engine (like water temp., oil pressure, speed, and fuel consumption), but also control gen-set
+start/stop and rise/drop seed via CANBUS port.
+| ─ | Mains can supply power for controller lighting lamps or manual on/off control of lighting lamps.
+| ─ | Gen-set running accumulation and output energy accumulation functions convenient for users to
+regular maintenance and fuel consumption statistics;
+| ─ | Scheduled start time and various delays can be set on the spot and also comes with password
+protection in case of laypeople disoperation.
+| ─ | ALC404 controller can control up to 4 lamps and 4 feedback indicators were be fitted on the panel. In
+addition, the turn on interval time between two lights can be set by users.
+| ─ | 99 pieces of event logs can be circularly stored and inquired on the spot; also can be print or be
+inquired via PC.
+| ─ | More kinds of curves of temperature, oil pressure, fuel level can be used directly and users can
+select “User Configured” sensor curves for unknown engine sensor；
+| ─ | Widely power supply range DC(8~35)V, suitable to different starting battery voltage environment;
+| ─ | Modular design, pluggable terminal, built-in mounting, compact structure with easy installation;
+| ALC404 CONTROLLER OPERATION | 39
+| 3 | SPECIFICATION
+Table 3 – Technical Parameters
+| Items | Contents
+| Working Voltage | DC8. 0V to 35. 0V, uninterruptible power supply
+| Overall Consumption | <3W (Standby mode: ≤2W; Deep Sleep mode: ≤0.2W)
+Gen./Mains Voltage Input:
+| 3 Phase 4 Wire | 15V AC - 360V AC (ph-N)
+| 3 Phase 3 Wire | 30V AC - 620V AC (ph-ph)
+| Single Phase 2 Wire | 15V AC - 360V AC (ph-N)
+| 2 Phase 3 Wire | 15V AC - 360V AC (ph-N)
+| DC | 0V DC - 75V DC
+| Alternator Frequency | 50/60Hz
+| Speed Sensor Voltage | 1. 0 V to 24 V (RMS)
+| Speed Sensor Frequency | Maximum 10,000 Hz
+| Starter Relay Output | 5A DC B+ power supply output
+| Configurable Relay Output | 1 | 5A DC B+ power supply output
+| Configurable Relay Output | 2 | 1A DC B+ power supply output
+| Configurable Relay Output | 3 | 1A DC B+ power supply output
+| Configurable Relay Output | 4 | 1A DC30V volt free output
+| Configurable Relay Output | 5 | 1A DC30V volt free output
+| Configurable Relay Output | 6 | 1A DC30V volt free output
+| Configurable Relay Output | 7 | 1A DC30V volt free output
+| Case Dimensions | 135 mm x 110 mm x 44 mm
+| Panel Cutout | 116mm x 90mm
+| AC CT Secondary Current | Rated: 5A
+| DC Current Input | Hall sensor’s secondary side current: (4~20)mA
+| Working Conditions | Temperature: (-25~+70)°C | Relative Humidity: (20~93)%RH
+| Storage Conditions | Temperature:(-25~+70)°C
+| Protection Level | IP65: rubber seal installed between the controller enclosure and panel
+fascia.
+Apply AC2.2kV voltage between high voltage terminal and low voltage
+| Insulation Intensity | terminal;
+The leakage current is not more than 3mA within 1min.
+| Weight | 0.34kg
+| 40 | ALC404 CONTROLLER OPERATION
+| 4 | OPERATION
+| 4.1 | PUSHBUTTONS
+Table 4 – Keys Description
+| Icon | Function
+Description
+Stop running light tower set;
+| Stop/Reset | Reset alarms in stop mode;
+Lamp test in stop mode (press at least 3 seconds);
+Quick stop in stopping process.
+| Start | Start lighting tower set in manual mode; Quick start in
+starting
+process (press once to jump one status of light tower set).
+| Manual Mode | Press this key to configure tower set as manual start mode.
+Press this key and controller enters into auto start mode select
+| Auto Mode | interface; use
+to select Auto Start mode and press
+| or | to confirm the selection.
+Press this key to change-over screens between mains screen and
+| Light On/Off | light On/Off screen. In light On/Off screen (in manual mode), press
+| to turn off the light and press | to turn on the light.
+Press this key to enter into menu screen.
+| Menu／Confirm | In parameter setting page press this key to right shift cursor and
+confirm the setting information.
+Press this key to scroll screens in parameter display page, menu
+page and records query page;
+Up cursor and increase value in parameter setting page.
+| Up／Config. “+” | Press this key to wake up controller while controller is in deep sleep
+mode;
+In light On/ Off screen (in manual mode), press this key to control
+the number of lighting lamps (press once to turn on one lamp).
+Press this key to scroll screens in parameter display page, menu
+page and records query page;
+Down cursor and decrease value in parameter setting page.
+| Down/Config. “-” | Press this key to wake up controller while controller is in deep sleep
+mode;
+In light On/ Off screen (in manual mode), press this key to control
+the number of lighting lamps (press once to turn off one lamp).
+| ALC404 CONTROLLER OPERATION | 41
+NOTE: Partial indicators description,
+Alarm Indicator: slowly flash when warning alarms occur; fast flash when shutdown alarms
+occur; not illuminate if no alarms occur.
+Status Indicator: not illuminate while genset is standby; normally illuminate while genset is
+normal runnig.
+| 42 | ALC404 CONTROLLER
+OPERATION
+| Mains Screen | Description
+Second screen display：Lighting tower set running
+| Manual Mode | status, current time, alarm information and etc.
+Manual Start
+| Current Time | 14:45:15
+Gens Normal Running
+| 1 | 2 | 3 | 4
+| Generator | Press
+button
+| UL-L 399 399 399 V | The screen displays generator line | voltage(L1-L2,
+UL-N 230 230 230 V
+| F = 50.0 Hz 1500RPM | L2-L3, L3-L1), phase voltage(L1 | 、 L2 、 L3),
+| 1 | 2 | 3 | 4
+frequency and engine speed.
+DC light tower set without this page.
+| Load | Press
+button
+| Current 19.9 19.9 19.9 A | The screen displays load current, total active
+| Power 13.7kW | 0.0kVar
+power, total apparent power, total reactive power
+| PF = 1.00 | PS 13.7kVA
+| 1 | 2 | 3 | 4
+and power factor. If current and power values
+below 100, parameters will retain one decimal; if
+current and power values equal or above 100, no
+| decimal will be displayed, and | users can check
+precise data via PC software.
+The screen display DC voltage, current and power
+when DC current is fitted.
+| Engine Temp. | 80℃
+| Press | button
+| Oil Pressure | 400 kPa
+The screen displays lighting tower set input values
+| Fuel Level | 80 %
+of flexible sensors.
+| Gens Normal Running | If one sensor is configured as “Not Used”, no
+| 1 | 2 | 3 | 4
+information about this sensor will be displayed; if
+the sensor open circuit, “++++” will be displayed; if
+the sensor curve configured as “DIN High Activate”
+or “DIN Low Activated”, “HHHH” or “LLLL” will be
+displayed.
+| ALC404 | CONTROLLER OPERATION | 43
+| Mains Screen | Description
+| Plant Battery | 24.0 V
+| Press | button
+| D+ Voltage | 24.0 V
+| Engine Speed | 1500 RPM
+The screen displays battery voltage, charger
+| 2017-11-23(4)14:46:00 | voltage, engine speed of lighting tower set and
+| 1 | 2 | 3 | 4
+current time of controller (the number in the
+parentheses is week information).
+Total Data
+| Starts | 1
+| Press | button
+| Hours Run | 1:03:40
+| The screen displays accumulated | start times,
+| Energy | 14.0kWh
+| 1 | 2 | 3 | 4
+| accumulated output active energy, | accumulated
+run time (HH: MM: SS).
+Current Boot Data
+| Hours Run | 0:32:45
+| Energy | 7.0kWh
+| Press | button
+| Gens Normal Running | The screen displays currently start time (HH:
+MM:
+| 1 | 2 | 3 | 4
+SS) and output active energy of this time.
+| Alarm | 01/01
+Warn Alarm
+| High Canopy Temp. Warn | Press
+button
+| The screen displays alarms | information
+that
+detected by the controller.
+| 44 | ALC404 CONTROLLER OPERATION
+| 4.4 | Scheduled START/STOP OPERATION
+| 4.4.1 | SCHEDULED START Mode SELECT OPERATION
+Scheduled start operation has four modes to choose (00 daily, 01 weekly, 02 monthly and 03 custom
+week). The following content take the Scheduled Start (00 daily) as the example, and the other modes’
+operation method is likewise. Detailed operation process is as below,
+Table 6 – Scheduled Start Setting
+| No. | Process
+| Description | Panel Display
+| Enter | into
+| Press | key to enter into Auto Start mode,
+Auto Start Mode Selection
+| Auto Start | indicator besides it illuminates, simulteniouly, | 01 Remote Start Mode
+| 1 | Mode
+| Auto Start Mode Selection screen will be | 02 Auto Timer Mode
+| Selection | displayed. Then choose 02 Scheduled Start via | 03 Sunrise/set Mode
+| navigation | pressing
+| or | .
+screen
+Timer Running Action
+Return
+| Enter | into
+| Press | key to enter into Auto
+| Timer | 01 Mode Start
+| Auto Timer | Mode setting screen, and select 03
+| Timer | 02 Mode Close
+| Mode | Configure option via pressing
+| or | . | 03 Timer Configure
+| 2 | detailed
+| Then press | or
+| to enter into Timer | Timer Running Action
+| setting | Runing Action setting page and choose 01
+| navigation | Timer Mode Select through pressing
+| and | Return
+| screen | . | 01Timer Mode Select
+02Auto Run Timer Set
+| Press | key to enter into 01 Timer Mode | 01Timer Mode Select
+| Timer | Select setting screen, and press
+again to
+| Mode | select 00 Daily option via pressing
+| or | . | 00Daily
+| 3 | Select
+| Then press | to confirm and save the | 00Daily
+| setting. At this time, through pressing | or
+to return to auto timer mode detailed setting
+navigation screen.
+| ALC404 CONTROLLER OPERATION | 45
+| No. | Process
+| Description | Panel Display
+Timer Running Action
+| In auto timer mode detailed setting screen, | Return
+| press | or | to select 02Auto Run Timer | 01Timer Mode Select
+| Set. | 02Auto Run Timer Set
+| Press | to enter into 02Auto Run Timer
+| Set screen, and then press | again to
+| configure Start Time and Duration Time | Timer Running Action
+| through | ,
+| and | keys. | 02Auto Run Timer Set
+| 4 | Auto Run
+| If setting completely, press | or
+to
+| Timer Set | return to the auto timer mode detailed setting
+| Start Time | Duration
+| navigation screen and select Return by pressing | 18:30 | 12:00
+| or | keys.
+| Press | to return to Auto Timer Mode
+Timer Running Action
+| detailed setting navigation screen, and select | Return
+| Return throught | or
+| , and then press | 01Timer Mode Selection
+| to return to Timer Running Action | 02Auto Run Timer Set
+confirmation screen.
+Timer Running Action Return
+01 Mode Start
+| Select 01 Mode Start via | or
+| key and | 02 Mode Close
+| press | to confirm the action. Controller will | 03 Timer Configure
+jump to the 2nd page of main screen, at this
+| Timer | point, Aoto Mode (Daily) start.
+| 5 | Running | Select 02 Mode Close via
+| or | keys
+Auto Timer Mode (Daily)
+| Action | and press
+| to confirm the action. Controller | Start Time | 18:30:00
+| Start/Close | will jump to the 2nd page of main screen, at this
+| Current Time | 18:29:45
+| point, Aoto Mode (Daily) closed. | Standby
+| 1 | 2 | 3 | 4
+| 46 | ALC404 CONTROLLER OPERATION
+| 4.4.2 | SCHEDULED START OPERATION PROCESS
+Table 7 – Scheduled Start/Stop Operation
+| No. | Operation Process
+Panel Display
+| Configure the controller as scheduled start mode and | Auto Timer
+Mode (Daily)
+| choose “Timer Mode (00 Daily)”, and start time set as | Start Time | 18:30:00
+| 1 | 18:30, continuous running time (hours run) set as
+| Current Time | 18:29:45
+| 12:00(12hours). | Standby
+| 1 | 2 | 3 | 4
+Time Left
+| When there are 10s left from start time, audible alarm | 11:59:55
+| Start Time | 18:30:00
+| relay is active (if configured, when start time is up, audible | Current Time | 18:29:50
+| alarm relay will stop output). When start time is up and start | Standby
+| 2 | 1 | 2 | 3 | 4
+| remaining time is more than 0s, light tower set begin | Time Left
+11:59:55
+| cranking. Continuous running countdown will be displayed | Start Time | 18:30:00
+| on the first line. | Current Time | 18:29:50
+| Cranking | 2s
+| 1 | 2 | 3 | 4
+Time Left
+11:58:57
+| If engine speed, generator voltage and frequency has | Start Time | 18:30:00
+| Current Time | 18:31:02
+| reached on-load requirements (speed ≥ on-load speed, | 3# Light On | 2s
+| 3 | voltage ≥ on-load voltage and frequency ≥ on-load | 1 | 2 | 3 | 4
+Time Left
+| frequency), all the lights will illuminate in proper order and | 11:58:48
+| Start Time | 18:30:00
+| the illumination interval delay is 2s (can be set as 1~300s). | Current Time | 18:31:11
+| Gens | Normal
+Running
+| 1 | 2 | 3 | 4
+| When “stop delay” time is 00:00:00 manually select 02 | Time Left
+| Mode Close in Auto Timer Mode screen (01 Mode Start | 00:00:00
+| Start Time | 18:30:00
+| must be reselect if another time scheduled start is needed)， | Current Time | 06:30:00
+| and then press | to confirm the act. then 1#～#4 lights | 4# Light Off | 2s
+| 4 | 1 | 2 | 3 | 4
+| will off in proper order and the extinguishing interval delay | Auto Timer Mode (Daily)
+| Start Time | 18:30:00
+| can be set as 1s～300s. The light tower set begin stopping | Current Time | 06:30:39
+| when all the lights off. | Cooling Delay | 29s
+| 1 | 2 | 3 | 4
+| Remark: The auto timer mode will be canceled automatically when select other auto start mode! if select Auto | Timer
+Mode(Daily), lighting tower set will be auto started everyday at the pre-set time.
+| ALC404 CONTROLLER | OPERATION | 47
+| 4.5 | SUNRISE/SUNSET START OPERATION
+| 4.5.1 | SUNRISE/SUNSET START MODE SETTINGS
+Table 8 – Sunrise/Sunset Start Operation
+| No. | Process
+| Description | Panel Display
+Users should connect PC and ALC400
+controller using USB communication line and
+test ALC404 software, procedures are as
+follows: Open test software—edit config.—set
+| sunrise/sunset—select | city/user-defined
+city
+| Download city | information (longitude, latitude and time zone)
+| 1 | info via PC
+/
+| software | — download PC software information to the
+controller. After download finished, choose any
+other city to re-read configuration, and then
+return back to the sunset/sunrise start screen to
+confirm that whether the city to be chosen is the
+one downloaded a moment ago or not.
+| Press | ，its indicator lights on, and lighting
+Timer Mode Select
+| Enter into Auto | tower set enters into Timer Mode Select screen. | 01 Remote Start Mode
+| Timer Mode | 02 Auto Timer Mode
+| 2 | detailed setting
+| Meanwhile, the panel display Timer Mode Select | 03 Sunrise/set Mode
+navigation
+| screen | screen; Press
+| and | to select 03
+Sunrise/Sunset Mode.
+Sunrise/set Action
+Return
+01 Mode Start
+| Enter into | Press
+| key to enter into Sunrise/Sunset | 02 Mode Close
+| Sunrise/Sunset | 03 Sunset Time Delay
+| 3 | Action detailed | Mode setiing navigation screen, and select 03
+| setting | Sunrise/Sunset Mode via pressing
+| and | 03 Sunset Time Delay
+navigition
+| screen | keys. | CurrentVal +00000min
++00000
+| 48 | ALC404 CONTROLLER OPERATION
+| No. | Process
+| Description | Panel Display
+| Press | to enter into Sunset Time Delay
+| setting screen, and configure the delay value | 03 Sunset Time Delay
+| through | or
+| key after pressing | (delay
+| Sunset start | value can be confured as “+” ahead of preset start | CurrentVal +00000min
+| 4 | time delay
+| time and “-“ after of preset start time). And then | +00000
+| setting | press
+key to save the setting into the
+| controller. Meanwile, press | or
+to return
+to Sunrise/set Action setting scrren.
+| In Sunrise/set Action setting navigition | Sunrise/set Action
+| screen, press | or | to select 04 Sunrise | 01 Mode Start
+| Time Delay and press | to enter the setting | 02 Mode Close
+| Sunset stop | page. Press
+| again and configure the delay | 03 Sunset Time Delay
+| 5 | time delay
+| value through | or
+| key(delay value can be | 04 Sunrise Time Delay
+| setting | confured as “+” ahead of preset stop time and | 04 Sunrise Time Delay
+“-“ after preset of stop time). And then press
+| key to save the setting into the controller. | CurrentVal +00000min
+| Meanwile, press | or
+| to return to | +00000
+Sunrise/set Action setting scrren.
+Sunrise/set Action
+| Select 01 Mode Start via | or
+| key and | Return
+| press | to confirm the action. Controller will | 01 Mode Start
+| jump to the 2nd page of main screen, at this point, | 02 Mode Close
+| Timer | Sunrise/set Mode set completely. | 03 Sunset Time Delay
+| 6 | Runnning | Select 02 Mode Close via
+| or | keys
+| Action | and press
+| to confirm the action. Controller | Auto Sunrise/set Mode
+| Start/Close | will jump to the 2nd page of main screen, at this
+| Start Time | 16:55:00
+| point, Sunrise/set Mode closed. | Current Time 16:54:50
+Standby
+| 1 | 2 | 3 | 4
+| ALC404 CONTROLLER | OPERATION | 49
+| 4.5.2 | SUNRISE/SUNSET START/STOP OPERATION PROCESS
+| Table 9 – Sunrise/Sunset Start/Stop Operation | Process
+| No. | Operation Process
+Panel Display
+| Configure the controller as Auto Sunrise/set Mode, city | Auto Sunrise/set Mode
+| information as Beijing via PC sofware, sunset start time delay as | Start Time | 16:55:00
+| 1 | +0min and sunrise stop time delay as +0min. The actual start
+| Current Time | 16:54:50
+| ime is 16:55:00 and stop time is 07:06:00. | Standby
+| 1 | 2 | 3 | 4
+Auto Sunrise/set Mode
+| Start Time | 16:55:00
+| When there are 10s left from start time (start time can be | Current Time | 16:54:50
+Standby
+| configured via PC software), audible alarm relay is active (if | 1 | 2 | 3 | 4
+| 2 | configured, when start time is up, audible alarm relay will stop
+| output). When start time is up, light tower set begin cranking. | Stop Time | 07:06:00
+| Start Time | 16:55:00
+| Stop time will be displayed on the first line. | Current Time | 16:55:00
+| Fuel Output Delay | 1s
+| 1 | 2 | 3 | 4
+| Stop Time | 07:06:00
+| Start Time | 16:55:00
+| If engine speed, generator voltage and frequency has | Current Time | 16:55:54
+| 2# Light On | 2s
+| reached on-load requirements (speed ≥ on-load speed, voltage | 1 | 2 | 3 | 4
+| 3 | ≥ on-load voltage and frequency ≥ on-load frequency), all the
+| Stop Time | 07:06:00
+| lights will illuminate in proper order and the illumination interval | Start Time | 16:55:00
+| Current Time | 15:56:00
+| delay is 2s (can be set as 1~300s). | Gens Normal
+Running
+| 1 | 2 | 3 | 4
+| When “Current Time” is 07:06:00 (controller’s current time | Stop Time | 07:06:00
+| can be set via PC software) manually select 02 Mode Close(if | Start Time | 16:55:00
+| select, light tower set will not start according to the sunset time | Current Time | 07:06:00
+| 4# Light Off | 2s
+| unless to reselect 01 Mode Start), then 1#～4# lights will off in | 1 | 2 | 3 | 4
+4
+| proper order and the extinguishing interval delay can be set as | Auto Sunrise/set Mode
+| 1s～300s. The light tower set begin stopping when all the lights | Start Time | 16:55:00
+| Current Time | 07:06:09
+| off. | Stop Cooling Delay | 59s
+| 1 | 2 | 3 | 4
+| Remark: The Sunrise/Sunset mode will be canceled automatically when select | other auto start mode！
+| 50 | ALC404 CONTROLLER OPERATION
+| 4.6 | AUTO REMOTE START/STOP OPERATION
+| 4.6.1 | AUTO REMOTE START MODE SETTING
+Table 10 – Auto Remote Start Mode Setting
+| No. | Process
+| Description | Panel Display
+| 1 | Config | Configure input port 1 as Remote Start Input.
+/
+input port
+| Enter into | Timer Mode Select
+| Auto Timer | Press
+，its indicator lights on, and lighting tower
+| Mode | set enters into Auto Start Mode. Meanwhile, the | 01 Remote Start Mode
+| 2 | detailed
+| panel display Timer Mode Select screen; Press | 02 Auto Timer Mode
+| setting | and | to select 01 Remote Start Mode. | 03 Sunrise/set Mode
+navigation
+screen
+Remote Start Mode
+| Confirm | Press
+| to confirm remote start mode, and then | Wait Remote Start
+| 3 | remote | controller will jump to the 2nd page. Meanwhile, | Current Time 17:30:00
+| start mode | remote start mode set completely.
+Standby
+| 1 | 2 | 3 | 4
+| 4.6.2 | AUTO REMOTE START/STOP PROCESS OPERATION
+| Table 11 – Remote Start/Stop | Operation
+| No. | Operation Process
+Panel Display
+Remote Start Mode
+Wait Remote Start
+| 1 | Configure
+| controller as Remote Start Mode. | Current Time | 17:30:00
+Standby
+| 1 | 2 | 3 | 4
+Remote Start Mode
+| Start Delay | 5s
+| Current Time | 17:30:01
+| When remote start input port is active, remote start delay | Standby
+| begins and audible alarm relay is active (if configured). | 1 | 2 | 3 | 4
+| 2 | Remote Start Mode
+| When remote start delay is over and remote start signal is | Remote Start
+| active, light tower set begins cranking. | Current Time | 17:30:06
+| Fuel Output | 1s
+| 1 | 2 | 3 | 4
+| ALC404 CONTROLLER | OPERATION | 51
+| No. | Operation Process
+Panel Display
+| If engine speed, generator voltage and frequency has | Remote Start Mode
+| reached on-load requirements (speed ≥ on-load speed, | Remote Start
+| 3 | voltage ≥ on-load voltage and frequency ≥ on-load
+| Current Time | 17:30:58
+| frequency), all the lights will illuminate in proper order and | 1# Light On | 2s
+| the illumination interval delay is 2s (can be set as 1~300s). | 1 | 2 | 3 | 4
+Remote Start Mode
+| Stop Delay | 5s
+| Current Time | 07:00:00
+Gens Normal Running
+| 1 | 2 | 3 | 4
+| When remote start input port is inactive, remote stop | Remote Start Mode
+| delay begins; when stop delay is over, 1#～4# lights will off | Wait Remote Start
+| 4 | Current Time | 07:00:09
+| in proper order and the extinguishing interval delay can be | 3# Light Off | 2s
+| set as 1s～300s. The light tower set begin stopping when all | 1 | 2 | 3 | 4
+| the lights off. | Remote Start Mode
+Wait Remote Start
+| Current Time | 07:00:15
+| Cooling Time | 59s
+| 1 | 2 | 3 | 4
+| 4.7 | MANUAL START/STOP OPERATION
+| Table | 12
+| - | Light On/Off Screen
+| Main Screen | Description
+| o | c
+| Press | key to inter into Light On/Off
+screen,
+| 1 | 2 | 3 | 4
+| and press | again to exit. This screen
+shows
+| 399V | 24.0V
+users how to manually turn on/off lights.
+| F = 50.0Hz | 0.0kW
+| “O” stands for “Open”, | refers to
+and
+| Gens Normal Running | means
+is active;
+| “C” stands for “Close”, | refers to
+and
+| means | is active;
+| 52 | ALC404 CONTROLLER OPERATION
+Table 13 - Manually Start/Stop Unit Operation
+| No. | Operation Process
+Panel Display
+Manual Mode
+Wait Manual Start
+| Current Time | 17:00:00
+Standby
+| Press | ，its indicator lights on, and controller enters | 1 | 2 | 3 | 4
+| 1 | Manual Mode.
+| Press | ，light tower set begins cranking
+Manual Mode
+Manual Start
+| Current Time | 17:00:02
+| Cranking | 5s
+| 1 | 2 | 3 | 4
+| If light tower set high-speed warming up is over, | Manual Mode
+| meanwhile, | engine speed, generator voltage and
+Manual Start
+| 2 | frequency has reached on-load requirements (speed ≥
+| Current Time | 17:00:58
+| on-load speed, voltage ≥ on-load voltage and frequency ≥ | Gens Normal Running
+| on-load frequency), and then light tower set enters into | 1 | 2 | 3 | 4
+normal running process.
+| o | c
+| 1 | 2 | 3 | 4
+| 399V | 24.0V
+| Press | enters into Light On/Off screen, press | F = 50.0Hz | 0.0kW
+| 1#～4# lights will off in proper order (press once, one light | Gens Normal
+Running
+| 3 | off). If manually turn off the light, press | 4#～1# lights
+| will off in proper order (press once, one light off). | o
+c
+| 1 | 2 | 3 | 4
+| 399V | 24.0V
+| F = 50.0Hz | 3.4kW
+1# Lamp Off
+| o | c
+| 1 | 2 | 3 | 4
+399V
+| If manually turn off the light, | press
+| in Light On/Off | 24.0V
+| F = 50.0Hz | 10.3kW
+| 4 | screen, 4#～1# lights will off in
+| proper | order (press once, | 4# Lamp Off
+| one light off). | o
+c
+| 1 | 2 | 3 | 4
+| 399V | 24.0V
+| F = 50.0Hz | 0.0kW
+| Gens Normal | Running
+| ALC404 CONTROLLER OPERATION | 53
+| No. | Operation Process
+Panel Display
+| If users need to stop the light tower set, press | , 1#～ | 1 | 2 | 24.0V
+| 4# lights will off in proper order when all lights are in closed | 3 | 4 | 80℃
+| 399V | 400kPa
+| status, and the extinguishing interval delay can be set as | F = 50.0Hz | 80%
+| 4# Lamp Off Delay | 2s
+| 5 | 1 ～ 300s (can be configured). The light tower set begin
+Manual Mode
+| stopping when the lights are off. Press | again during
+Manual Stop
+| Current Time | 07:00:10
+| this procedure will lead to all lights off at the same time and | Cooling Time | 59s
+| 1 | 2 | 3 | 4
+controller enters into ETS status.
+| 4.8 | FORCE START OPERATION
+| Simultaneously pressing | and
+in manual mode can force start light tower set, at the
+moment, starter disconnect controlled by the operator instead of judging from crank disconnect
+conditions. When light tower set successfully start, operator will release the keys and controller
+enters into safety running delay.
+| 54 | ALC404 CONTROLLER OPERATION
+| 5 | PROTECTIONS
+| 5.1 | WARNING ALARMS
+| Warnings | are not lead to light tower
+set shutdown and alarm information will be displayed on the LCD.
+Table 14 - Warning Alarms
+| No. | Type
+Description
+When controller detects the high temperature input is active, it will
+| 1 | High Temperature
+send warning signal and the corresponding alarm information will be
+displayed on the LCD.
+When controller detects the low oil pressure warning input is active, it
+| 2 | Low Oil Pressure
+will send warning signal and the corresponding alarm information will
+be displayed on the LCD.
+When controller detects the engine speed of light tower set is higher
+| 3 | Over Speed
+than the set value, it will send warning signal and the corresponding
+alarm information will be displayed on the LCD.
+When controller detects the engine speed of light tower set is lower
+| 4 | Under Speed
+than the set value, it will send warning signal and the corresponding
+alarm information will be displayed on the LCD.
+When controller detects the engine speed of light tower set is 0, and
+| 5 | Loss of Speed Signal
+action select “Warning”, it will send warning signal and the
+corresponding alarm information will be displayed on the LCD.
+| Generator | Over
+If it is enabled, when controller detects the frequency of light tower
+| 6 | Frequency
+set is higher than the set value, it will send warning signal and the
+corresponding alarm information will be displayed on the LCD.
+| Generator | Under
+If it is enabled, when controller detects the frequency of light tower
+| 7 | Frequency
+set is lower than the set value, it will send warning signal and the
+corresponding alarm information will be displayed on the LCD.
+If it is enabled, when controller detects the voltage of light tower set
+| 8 | Generator Over Voltage
+is higher than the set value, it will send warning signal and the
+corresponding alarm information will be displayed on the LCD.
+If it is enabled, when controller detects the voltage of light tower set
+| 9 | Generator Under Voltage
+is lower than the set value, it will send warning signal and the
+corresponding alarm information will be displayed on the LCD.
+If it is enabled, when controller detects the current of light tower set is
+| 10 | Generator Over Current
+higher than the set value, it will send warning signal and the
+corresponding alarm information will be displayed on the LCD.
+If light power set fail to stop after the “ETS solenoid hold/ wait for
+| 11 | Fail to Stop
+stop delay” is expired, it will send warning signal and the
+corresponding alarm information will be displayed on the LCD.
+| ALC404 CONTROLLER OPERATION | 55
+| No. | Type
+Description
+When controller detects the low fuel level warning input is active, it
+| 12 | Low Fuel Level
+will send warning signal and the corresponding alarm information will
+be displayed on the LCD.
+If it is enabled, when controller detects the charger voltage of light
+| 13 | Charge Alt Fail
+tower set is lower than the set value, it will send warning signal and
+the corresponding alarm information will be displayed on the LCD.
+If it is enabled, when controller detects the battery voltage is lower
+| 14 | Battery Under Voltage
+than the set value, it will send warning signal and the corresponding
+alarm information will be displayed on the LCD.
+When controller detects the battery voltage is higher than the set
+| 15 | Battery Over Voltage
+value, it will send warning signal and the corresponding alarm
+information will be displayed on the LCD.
+When controller detects coolant level warning input is active, it will
+| 16 | Low Coolant Level
+send warning signal and the corresponding alarm information will be
+displayed on the LCD.
+| 17 | Input | 1
+| Warning | When input port 1-5 is selected as user defined and action type
+| 18 | Input | 2
+| Warning | choose warning alarm, if input port is active, controller will send
+| 19 | Input | 3
+| Warning | warning signal and the corresponding alarm information will be
+| 20 | Input | 4
+| Warning | displayed on the LCD. If input name is configured by users as xxx,
+| 21 | Input | 5
+| Warning | then “xxx Warning” will be displayed on the LCD.
+When controller detects external charge fail input is active, it will
+| 22 | External Charge Fail
+send warning signal and the corresponding alarm information will be
+displayed on the LCD.
+If it is enabled, when controller detects the beacon lamp failure, and
+| 23 | Light Fault Warning
+action select warning, it will send warning signal and the
+corresponding alarm information will be displayed on the LCD.
+| 24 | Sensor | 1
+| Low | If it is enabled, when controller detects the sensor value is lower than
+the minimum set value, it will send warning signal and the
+| 25 | Sensor | 2
+| Low | corresponding alarm information will be displayed on the LCD. If the
+sensor name is configured by users as xxx, then “xxx Low” warning
+| 26 | Sensor | 3
+| Low | will be displayed on the LCD.
+| 27 | Sensor | 1
+| High | If it is enabled, when controller detects the sensor value is higher
+than the maximum set value, it will send warning signal and the
+| 28 | Sensor | 2
+| High | corresponding alarm information will be displayed on the LCD. If the
+| 29 | Sensor | 3
+| High | sensor name is configured by users as xxx, then “xxx High” warning
+will be displayed on the LCD.
+| 30 | Sensor | 1
+| Open | Circuit
+When controller detects the programmable sensor is open circuit,
+meanwhile, action select as warning, it will send warning signal and
+| 31 | Sensor | 2
+| Open | Circuit
+the corresponding alarm information will be displayed on the LCD. If
+the sensor name is configured by users as xxx, then “xxx Open
+| 32 | Sensor | 3
+| Open | Circuit
+Circuit” warning will be displayed on the LCD.
+| 56 | ALC404 CONTROLLER OPERATION
+| No. | Type
+Description
+When controller receives engine warning alarm signals via J1939, it
+| 33 | ECU
+| Warning | will send warning signal and corresponding alarm information will be
+displayed on the LCD.
+If it is enabled, when controller detects the coolant temperature
+| 34 | ECU
+| Coolant Temp. | High
+transferred by EFI engine is higher than the maximum limit of preset
+value, it will send warning signal and the corresponding alarm
+information will be displayed on the LCD.
+If it is enabled, when controller detects the oil pressure transferred by
+| 35 | ECU Oil Pressure Low
+EFI engine is lower than the minimum limit of preset value, it will
+send warning signal and the corresponding alarm information will be
+displayed on the LCD.
+If it is enabled, when controller detects the fuel level of light tower set
+| 36 | Low Fuel Level Light-off
+is lower than the preset light-off value, it will send warning signal and
+the corresponding alarm information will be displayed on the LCD.
+If it is enabled, when controller detects the frequency of mains is
+| 37 | Mains Over Frequency
+higher than the maximum limit of preset value, it will send warning
+signal and the corresponding alarm information will be displayed on
+the LCD.
+If it is enabled, when controller detects the frequency of mains is
+| 38 | Mains Under Frequency
+lower than the minimum limit of preset value, it will send warning
+signal and the corresponding alarm information will be displayed on
+the LCD.
+If it is enabled, when controller detects the voltage of mains is higher
+| 39 | Mains
+| Over Voltage | than the maximum limit of preset value, it will send warning signal
+and the corresponding alarm information will be displayed on the
+LCD.
+If it is enabled, when controller detects the voltage of mains is lower
+| 40 | Mains
+| Under Voltage | than the minimum limit of preset value, it will send warning signal and
+the corresponding alarm information will be displayed on the LCD.
+| ALC404 CONTROLLER OPERATION | 57
+| 5.2 | SHUTDOWN ALARMS
+When controller detects shutdown alarm, it will send signal to turn off #1～#4 lights and shuts down
+generator and corresponding alarm information will be displayed on LCD.
+Table 15 - Shutdown Alarms
+| No. | Type
+Description
+When controller detects emergency stop signal, it will send a shutdown
+| 1 | Emergency Stop
+signal and the corresponding alarm information will be displayed on the
+LCD.
+When controller detects the High Temp. Shutdown input is active, it will
+| 2 | High Temp. Shutdown
+send a shutdown signal and the corresponding alarm information will be
+displayed on the LCD.
+| Low | Oil
+| Pressure | When controller detects the Low Oil Pressure Shutdown input is active,
+| 3 | Shutdown
+it will send a shutdown signal and the corresponding alarm information
+will be displayed on the LCD.
+If it is enabled, when controller detects the beacon lamp failure, and
+| 4 | Light Fault Shutdown
+action select shutdown, it will send shutdown signal and the
+corresponding alarm information will be displayed on the LCD.
+When controller detects the generator speed is higher than the
+| 5 | Over Speed
+maximum limit of preset value, it will send a shutdown signal and the
+corresponding alarm information will be displayed on the LCD.
+If it is enabled, when controller detects the generator speed is lower
+| 6 | Under Speed
+than the minimum limit of preset value, it will send a shutdown signal
+and the corresponding alarm information will be displayed on the LCD.
+When controller detects the generator speed is 0, meanwhile, action
+| 7 | Loss of Speed Signal
+select as shutdown, it will send a shutdown signal and the
+corresponding alarm information will be displayed on the LCD.
+If it is enabled, when controller detects the generator frequency is
+| 8 | Over Frequency
+higher than the maximum limit of preset value, it will send a shutdown
+signal and the corresponding alarm information will be displayed on the
+LCD.
+If it is enabled, when controller detects the generator frequency is lower
+| 9 | Under Frequency
+than the minimum limit of preset value, it will send a shutdown signal
+and the corresponding alarm information will be displayed on the LCD.
+If it is enabled, when controller detects the generator voltage is higher
+| 10 | Over Voltage
+than the maximum limit of preset value, it will send a shutdown signal
+and the corresponding alarm information will be displayed on the LCD.
+If it is enabled, when controller detects the generator voltage is lower
+| 11 | Under Voltage
+than the minimum limit of preset value, it will send a shutdown signal
+and the corresponding alarm information will be displayed on the LCD.
+| 58 | ALC404 CONTROLLER OPERATION
+| No. | Type
+Description
+If it is enabled, when controller detects the current is higher than the
+| 12 | Over Current
+maximum limit of preset value, meanwhile, action select as shutdown, it
+will send a shutdown signal and the corresponding alarm information
+will be displayed on the LCD.
+If gen-set start failure within setting of start times, it will send a
+| 13 | Fail To Start
+shutdown signal and the corresponding alarm information will be
+displayed on the LCD.
+| Pressure Sensor | When controller detects the Pressure Sensor Open Circuit input is
+| 14 | Open Circuit
+active, it will send shutdown signal and the corresponding alarm
+information will be displayed on the LCD.
+When input port 1 is selected as user defined and action type choose
+shutdown alarm, if input port is active, controller will send warning
+| 15 | Input 1 Shutdown
+signal and the corresponding alarm information will be displayed on the
+LCD. If input name is configured by users as xxx, then “xxx Shutdown”
+will be displayed on the LCD.
+When input port 2 is selected as user defined and action type choose
+shutdown alarm, if input port is active, controller will send warning
+| 16 | Input 2 Shutdown
+signal and the corresponding alarm information will be displayed on the
+LCD. If input name is configured by users as xxx, then “xxx Shutdown”
+will be displayed on the LCD.
+When input port 3 is selected as user defined and action type choose
+shutdown alarm, if input port is active, controller will send warning
+| 17 | Input 3 Shutdown
+signal and the corresponding alarm information will be displayed on the
+LCD. If input name is configured by users as xxx, then “xxx Shutdown”
+will be displayed on the LCD.
+When input port 4 is selected as user defined and action type choose
+shutdown alarm, if input port is active, controller will send warning
+| 18 | Input 4 Shutdown
+signal and the corresponding alarm information will be displayed on the
+LCD. If input name is configured by users as xxx, then “xxx Shutdown”
+will be displayed on the LCD.
+When input port 5 is selected as user defined and action type choose
+shutdown alarm, if input port is active, controller will send warning
+| 19 | Input 5 Shutdown
+signal and the corresponding alarm information will be displayed on the
+LCD. If input name is configured by users as xxx, then “xxx Shutdown”
+will be displayed on the LCD.
+When controller detects the Low Fuel Level input is active, it will send
+| 20 | Low Fuel Level
+shutdown signal and the corresponding alarm information will be
+displayed on the LCD.
+| ALC404 CONTROLLER OPERATION | 59
+| No. | Type
+Description
+If it is enabled, when controller detects the sensor 1 value is lower than
+the minimum limit of preset value, it will send shutdown signal and the
+| 21 | Sensor | 1 Low
+corresponding alarm information will be displayed on the LCD. If the
+sensor name is configured by users as xxx, then “xxx Low” shutdown
+information will be displayed on the LCD.
+If it is enabled, when controller detects the sensor 2 value is lower than
+the minimum limit of preset value, it will send shutdown signal and the
+| 22 | Sensor 2 Low
+corresponding alarm information will be displayed on the LCD. If the
+sensor name is configured by users as xxx, then “xxx Low” shutdown
+information will be displayed on the LCD.
+If it is enabled, when controller detects the sensor 3 value is lower than
+the minimum limit of preset value, it will send shutdown signal and the
+| 23 | Sensor 3 Low
+corresponding alarm information will be displayed on the LCD. If the
+sensor name is configured by users as xxx, then “xxx Low” shutdown
+information will be displayed on the LCD.
+If it is enabled, when controller detects the sensor 1 value is higher than
+the maximum limit of preset value, it will send shutdown signal and the
+| 24 | Sensor 1 High
+corresponding alarm information will be displayed on the LCD. If the
+sensor name is configured by users as xxx, then “xxx High” shutdown
+information will be displayed on the LCD.
+If it is enabled, when controller detects the sensor 2 value is higher than
+the maximum limit of preset value, it will send shutdown signal and the
+| 25 | Sensor 2 High
+corresponding alarm information will be displayed on the LCD. If the
+sensor name is configured by users as xxx, then “xxx High” shutdown
+information will be displayed on the LCD.
+If it is enabled, when controller detects the sensor 3 value is higher than
+the maximum limit of preset value, it will send shutdown signal and the
+| 26 | Sensor 3 High
+corresponding alarm information will be displayed on the LCD. If the
+sensor name is configured by users as xxx, then “xxx High” shutdown
+information will be displayed on the LCD.
+| Temp. Sensor Open | When controller detects the Temp. Sensor Open Circuit Shutdown input
+| 27 | Circuit
+is active, it will send shutdown signal and the corresponding alarm
+information will be displayed on the LCD.
+When controller detects the programmable sensor 1 is open circuit,
+meanwhile, action select as shutdown, it will send shutdown signal and
+| 28 | Sensor 1 Open Circuit
+the corresponding alarm information will be displayed on the LCD. If the
+sensor name is configured by users as xxx, then “xxx Open Circuit”
+shutdown will be displayed on the LCD.
+| 60 | ALC404 CONTROLLER OPERATION
+| No. | Type
+Description
+When controller detects the programmable sensor 2 is open circuit,
+meanwhile, action select as shutdown, it will send shutdown signal and
+| 29 | Sensor | 2
+| Open | Circuit
+the corresponding alarm information will be displayed on the LCD. If the
+sensor name is configured by users as xxx, then “xxx Open Circuit”
+shutdown will be displayed on the LCD.
+When controller detects the programmable sensor 3 is open circuit,
+meanwhile, action select as shutdown, it will send shutdown signal and
+| 30 | Sensor 3 Open Circuit
+the corresponding alarm information will be displayed on the LCD. If the
+sensor name is configured by users as xxx, then “xxx Open Circuit”
+shutdown will be displayed on the LCD.
+When controller detects the Coolant Level Low Shutdown input is
+| 31 | Coolant Level Low
+active, it will send shutdown signal and the corresponding alarm
+information will be displayed on the LCD.
+When controller receives engine shutdown alarm signals via J1939, it
+| 32 | ECU Shutdown
+will send shutdown signal and corresponding alarm information will be
+displayed on the LCD.
+When engine is firing, controller receives no data via J1939, it will send
+| 33 | ECU Communicate Fail
+shutdown signal and the corresponding alarm information will be
+displayed on the LCD.
+If it is enabled, when controller detects the coolant temperature
+| 34 | ECU Coolant Temp.
+transferred by EFI engine is higher than the maximum limit of preset
+| High | value, it will send shutdown signal and the corresponding alarm
+information will be displayed on the LCD.
+If it is enabled, when controller detects the oil pressure transferred by
+| 35 | ECU Oil Pressure
+| Low | EFI engine is lower than the minimum limit of preset value, it will send
+shutdown signal and the corresponding alarm information will be
+displayed on the LCD.
+| Low Voltage Start | After low starter battery voltage start is active, if charging time exceeds
+| 36 | Charging Timeout
+the pre-set max. charging time, t will send shutdown signal and the
+corresponding alarm information will be displayed on the LCD.
+NOTE: The shutdown alarm types of input ports are active only when they are configured by users.
+NOTE: for ECU warning and shutdown alarm illustration, if detailed alarm content displayed, users can check
+engine according to the details; otherwise, users can check engine manual based on the SPN alarm codes to
+achieve the information.
+| ALC404 | CONTROLLER
+| OPERATION | 61
+| 5.3 | TRIP AND STOP ALARMS
+When the controller detects trip and stop signal, it will send signal to turn off #1～#4 lights and then
+generator cooling down and stop.
+| Table 16 | – Trip and Stop Alarms
+| No. | Type
+| Detection range | Description
+When controller detects the current is higher than the
+| 1 | Over Current
+| Always active | maximum limit of preset value, it will send a “trip and stop”
+signal and the corresponding alarm information will be
+displayed on the LCD.
+When the controller detects digital input port 1 trip alarms, it
+| Digital | Input
+will send a “trip and stop” alarm signal and the
+| 2 | 1 Trip
+| and | User-defined
+corresponding alarm information will be displayed on the
+| Stop | LCD. If the input port name is configured by users as xxx,
+then “xxx trip and stop” will be displayed on the LCD.
+When the controller detects digital input port 2 trip alarms, it
+| Digital | Input
+will send a “trip and stop” alarm signal and the
+| 3 | 2 Trip
+| and | User-defined
+corresponding alarm information will be displayed on the
+| Stop | LCD. If the input port name is configured by users as xxx,
+then “xxx trip and stop” will be displayed on the LCD.
+When the controller detects digital input port 3 trip alarms, it
+| Digital | Input
+will send a “trip and stop” alarm signal and the
+| 4 | 3 Trip
+| and | User-defined
+corresponding alarm information will be displayed on the
+| Stop | LCD. If the input port name is configured by users as xxx,
+then “xxx trip and stop” will be displayed on the LCD.
+When the controller detects digital input port 4 trip alarms, it
+| Digital | Input
+will send a “trip and stop” alarm signal and the
+| 5 | 4 Trip
+| and | User-defined
+corresponding alarm information will be displayed on the
+| Stop | LCD. If the input port name is configured by users as xxx,
+then “xxx trip and stop” will be displayed on the LCD.
+When the controller detects digital input port 5 trip alarms, it
+| Digital | Input
+will send a “trip and stop” alarm signal and the
+| 6 | 5 Trip
+| and | User-defined
+corresponding alarm information will be displayed on the
+| Stop | LCD. If the input port name is configured by users as xxx,
+then “xxx trip and stop” will be displayed on the LCD.
+NOTE: The trip and stop alarm types of digital input ports are active only when they are configured by users.
+| 62 | ALC404 CONTROLLER OPERATION
+| 6 | PARAMETERS SETTING
+| 6.1 | SETTING MENU DESCRIPTION
+| Start the controller, then press | to
+| enter into | the parameters setting
+| menu, | menu
+| items | are
+as
+follows:
+Return
+Set Parameters
+Time Calibration
+Language Select
+Event Log
+Controller Information
+| Users can select item as their required | in
+| parameters | setting menu screen.
+| 6.2 | PARAMETERS SETTING
+When entered password interface, inputting “00318” can set all parameter items in table 7.1 AUTO
+START PARAMETER SETTINGS and table 7.2 GENERIC PARAMETER SETTINGS. If the password is
+changed only input the password same as controllers’, can the parameter be set via PC software. If there
+is need to set more parameters or password is forgotten, please contact the factory.
+NOTES:
+a) Please change the controller parameters when generator is in standby mode (e. g. Crank disconnect
+conditions selection, digital inputs, relay outputs, various delays), otherwise, shutdown and other abnormal
+conditions may occurs.
+b) Over voltage set value must be higher than under voltage set value, otherwise over voltage and under voltage
+condition may occur simultaneously.
+c) Over speed set value must be higher than under speed set value, otherwise over speed and under speed
+condition may occur simultaneously.
+d) Please set the generator frequency value as low as possible when cranking, in order to make the starter be
+separated quickly as soon as possible.
+e) Auxiliary input 1~7 cannot set as same items; otherwise, there are abnormal functions. However, the auxiliary
+output 1~6 can be set as same items.
+f) Flexible sensor 1~3 can be configured as temperature sensor, pressure sensor or fuel level sensor.
+Simultaneously, sensors must connect to related coolant temperature, oil pressure and fuel level display on
+the mains screen (when EFI engine set is controlled, only fuel level display is connected).
+| 6.3 | CONTROLLER TIME CALIBRATION
+| ALC404 CONTROLLER | OPERATION | 63
+| 6.3 | CONTROLLER TIME CALIBRATION
+Table 30 – Time Calibration Process
+| No. | Operation Process
+Panel Display
+| After | controller power on, press
+, then select Time
+| Calibration, press | again to the Date and Time Setting
+interface. The date and time displayed will be stopped and
+Time Calibration
+| digital that highlight with black is currently adaptable for user | Current Time
+| 1 | 2017-12-04 (1) 08:27:55
+| by pressing | key and
+key to increase and decrease
+| the value. Press | key to confirm setting and the bit will
+right move automatically. Number “1” in the parenthesis is
+the week information. It is set by the microprocessor based
+on current date, so the user does not need to modify it.
+| NOTE：Press | at any time during setting process can interrupt current setting and return to the main
+menue.
+| 6.4 | LANGUAGE SELECTION
+| In | this screen, Chinese and English
+| can | be
+optional.
+| 6.5 | EVENT LOG
+Maximum 99 pieces of event logs (time of start/stop and fault shutdown events) can be circularly
+stored into ALC404 controller, and fault shutdown events include fault shutdown type and occurs time and
+date. If the alarm records are more than 99 pieces, then the latest record will replace the oldest one.
+Event log display please to see the following table,
+| 64 | ALC404
+CONTROLLER OPERATION
+Table 31 – Event Logs
+| No. | Operation Process
+Panel Display
+Event Log
+01/29
+Manual Start
+2017-12-04 08:12:09
+| Press | in main screen, and then select Event Log, press
+Event Log
+| again to inquiry the event log (See right picture). Press | 02/29
+| 1 | Fail to Start Shutdown
+| and | to read records and
+| or | to exit | 2017-12-04 08:13:09
+directly.
+Event Log
+03/29
+Remote Start
+2017-12-04 08:17:09
+| 6.6 | CONTROLLER INFORMATION
+| Controller information page displays release information (software/hardware version and issue | date),
+boot screen and input/output ports status.
+| ALC404 CONTROLLER OPERATION | 65
+| 7 | INSTALLATION
+| 7.1 | FIXING CLIPS
+| ─ | Controller is panel built-in design; it is fixed by clips when installed.
+| ─ | Withdraw the fixing clip screw (turn anticlockwise) until it reaches proper
+position.
+| ─ | Pull the fixing clip backwards (towards the back of the module) ensuring
+| two clips | are
+| inside | their
+allotted slots.
+| ─ | Turn the fixing clip screws clockwise until they are fixed on the panel.
+Note: Care should be taken not to over tighten the screws of fixing clips.
+| 7.2 | OVERALL and cutout DIMENSIONs
+| ALC404 controller is penal built-in design, and | fixed
+| by | clips
+| when | installed.
+| Overall | dimension
+and
+cutout dimension are as follows,
+Figure 9 - Overall Dimensions
+| 7.3 | WIRING CONNECTION DESCRIPTION
+Battery Voltage Input: ALC404 controller can suit for widely range of battery voltage DC (8~35) V.
+Negative of battery must be connected with the engine shell. Diameter of wire that connects from power
+supply to battery must be over 1.5mm2. If floating charge configured, please firstly connect output wires
+of charger to battery’s positive and negative directly, then, connect wires from battery’s positive and
+negative to controller’s positive and negative input ports in order to prevent charge disturbing the
+controller’s normal working.
+Speed Sensor Input: Speed sensor is the magnetic equipment which be installed in starter and for
+detecting flywheel teeth. Its connection wires to controller should apply for 2 cores shielding line. The
+shielding layer should connect to No. 20 terminal in controller and the else two signal wires are
+connected to No.19 and No.20 terminals in controller. The output voltage of speed sensor should be
+within (1~24) VAC (effective value) during the full speed. 12VAC is recommended (in rated speed).
+When install the speed sensor, let the sensor is spun to contacting flywheel first, then, port out 1/3 lap,
+and lock the nuts of sensor at last.
+Output and Expand Relays: All outputs of controller are relay contact output type. If need to
+expand the relays, please add freewheel diode to both ends of expand relay’s coils (when coils of relay
+has DC current) or, increase resistance-capacitance return circuit (when coils of relay has AC current),
+in order to prevent disturbance to controller or others equipment.
+AC Current Input: Current input ofALC404 controller must be connected to outside current transformer.
+And the current transformer’s secondary side current must be 5A.At the same time, the phases of current
+transformer and input voltage must correct. Otherwise, the current of collecting and active power maybe not
+correct.
+| 66 | ALC404 CONTROLLER OPERATION
+NOTE:
+| a) | ICOM port must be connected to negative pole of battery.
+| b) | When there is load current, transformer’s secondary side prohibit open circuit.
+DC Current Input: Current input of ALC404 controller must be external connected to DC Hall sensor
+with output current 4~20mA.
+Withstand Voltage Test: When controller had been installed in control panel, if need the high
+voltage test, please disconnect controller’s all terminal connections, in order to prevent high voltage into
+controller and damage it.
+| 8 | TROUBLESHOOTING
+Here are the common faults and troubleshooting. If there is any other problem, please feel free to
+contact SmartGen’s service.
+| Symptoms | Possible Solutions
+| Controller | no
+| response | with
+Check starting batteries;
+| power. | Check controller connection wirings;
+Check DC fuse.
+Check whether the water/cylinder temperature is too high or not;
+| Light tower set shutdown | Check the generator AC voltage;
+Check DC fuse.
+Check emergence stop button is correct or not;
+| Controller emergency stop | Check whether the starting battery positive be connected with
+the
+emergency stop input;
+Check whether the circuit is open circuit.
+| Low oil pressure alarm | after
+Check the oil pressure sensor and its connections.
+crank disconnect
+| High water/cylinder temp. | alarm
+Check the temperature sensor and its connections.
+after crank disconnect
+| Check related switch and its connections | according
+| to | the
+information
+| Shutdown Alarm in running | on LCD;
+Check programmable inputs.
+Check fuel circuit and its connections;
+| Start Failure | Check starting batteries;
+Check speed sensor and its connections;
+Refer to engine manual.
+| Starter no response | Check starter connections;
+Check starting batteries.
+MPMC POWERTECH CORP.
+Head Quarter: 3rd Floor, 1st Building, Baolong City Square, No. 2449 Jinhai Rd.,
+Pudong District, Shanghai, China 201209
+| Factory: No. 1199 Development Ave., Binhai New District, Haimen City, Jiangsu | Province,
+| China | 226151
+Tel:+86-15000854420 (Sales director)
+Tel: 0086-21-31208088 Ext: 6003︱Fax: 0086-21-31208098
+Email: sales@mpmc-china.com
+Web:www.mpmc-china.com

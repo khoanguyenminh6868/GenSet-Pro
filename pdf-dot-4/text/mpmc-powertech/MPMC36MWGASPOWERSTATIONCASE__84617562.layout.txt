@@ -1,0 +1,264 @@
+CAS2024E年上半年S度工作T总结U及 DY
+                  下半年度工作规划
+
+MPMC 36MW Ga—s—营T销u部r分b销i大n区e Project in Texas
+
+姓名：
+
+     年 月 日
+
+More Power More Confidence
+Project Overview
+
+1. This project site uses six Weichai Baudouin 16M33 and 54 6M33 gas generator sets as the main power supply for 24-hour
+
+uninterrupted operation.
+
+2. To improve the reliability and stability of long-term operation of the project, low-voltage 3 parallel machines are used to supply 1MW of
+
+power.
+
+3. All equipment must meet the customer's requirement for 7x24-hour long-term operation.                                  2
+Initial plan
+
+Generator 1 Generator 2 Generator 3 Generator 4 Generator 5 Generator 6 Generator 7 Generator 8 Generator 9  Generator  Generator  Generator  Generator
+                                                                                                                  10         11         12         13
+
+                                                       10.5kv power output
+
+                                                       Machine 24-channel input
+                                                          (2 channels per unit)
+                                                                 415v input
+
+Machine 1  Machine 2  Machine 3  Machine 4  Machine 5  Machine 6  Machine 7      Machine 8  Machine 9        Machine 10 Machine 11 Machine 12
+
+                                                                                                                                                         3
+Drawbacks of the initial plan
+
+                   High-voltage generators place high demands on the
+
+       1 technical and safety standards of on-site maintenance
+
+                   personnel.
+
+       2 and subsequent maintenance costs. Step-down transformers increase on-site construction costs
+       3 and had a long construction period. The original plan was not conducive to line maintenance
+Final plan                   The following suggestions are provided:
+
+    Machine        Gas       1.Each unit should be arranged separately, with a spatial distance of 3 meters. Six units form a group, operating on
+    Machine        Pipeline  a "five active, one standby" basis. The above arrangement is the most cable-efficient and ensures that the control
+    Machine                  distance from the controller to the units does not exceed 40 meters (actual wire length).
+    Machine
+    Machine                  2.In this plan, each unit corresponds to one outgoing cabinet, equipped with one frame circuit breaker. The closing
+                             and opening of the frame circuit breaker can be controlled automatically by the controller or manually.
+
+                             3.The total load current is relatively large, approximately 8000A. Since a single circuit breaker cannot handle such
+
+             unit            a high current, and the unit controller monitors the generated current and power of each unit, independent
+
+                             protection (e.g., against over-power, under-voltage, or overload) can be implemented without affecting other normal
+
+                             circuits. The standby unit requires manual activation.
+
+             unit
+
+                             4.A total of six outgoing cabinets are needed, with the busbar rated current reaching 8000A. Due to the high
+
+                             external ambient temperature and large current, refrigeration air conditioning should be installed inside the low-
+
+             unit            voltage distribution cabinet container.
+
+             unit 5.The load alarm should be directly wired from the busbar to the two incoming cabinets of the load, connected via
+                                             cables.
+
+             unit            6.According to the diagram, the plan can be divided into two groups, each operating on a "five active, one standby"
+
+                             basis. The main challenge lies in the long-term operational capability of the units and the stability of gas supply.
+
+             unit            7.For cable construction, cables should be laid overhead or buried (due to high ambient temperatures, the cable
+
+                             covering should be increased).
+
+                             8.This plan involves fewer cable specifications. Since the actual current is not excessively high, it is recommended
+                             to connect the power directly.
+
+                             9.The above is only a preliminary plan. Detailed design requires specific communication on each detail, as well as
+                             further overall design after the following steps.
+Advantages of the plan
+
+    1 power supply reliability and stability. Divided into several independent power supply units to improve
+    2 difficulty and budget More conducive to on-site construction, reducing construction
+
+               Saved the customer approximately 98,000 USD in transformer
+
+    3 procurement costs and approximately 50% in motor procurement
+
+               costs.
+Photos of the layout at the Texas site
+MPMC design and manufacture a 10,000A current-carrying cabinet
+for a 16M33 gas engine unit.
+     Core Product 2：Emergency Generator Set，Intelligent Power Equipment
+
+Special Project to Extend Equipment Lifespan—Engine Oil
+
+① U-shaped oil    According to industry research, there are three key points for improving the service life of
+level maintainer  generator sets:
+                  ➢ Load monitoring and compensation capabilities
+                  ➢ Reliable lubrication
+                  ➢ Clean air intake
+
+                  For engine lubrication issuesThrough ①U-shaped
+
+                  oil level maintainer
+
+                  Measure the oil level in the engine oil pan, then, based on the engine maintenance
+                  cycle, periodically add new oil from the oil tank to the oil pan and drain the used oil
+                  from the bottom of the oil pan to ensure that the unit remains in good lubrication
+                  condition over a long period of time.
+
+New oil tank      Waste oil tank
+
+                                                                         9
+    Smart Kit Retrofit for Gas Turbine Units
+
+The engine automatically compensates for oil loss and automatically changes the oil.
+     Core Product 2：Emergency Generator Set，Intelligent Power Equipment
+
+Launching a special project on reliability—batteries
+
+                                                             The reliable start-up of the unit is highly dependent on the battery being sufficiently charged, but:
+                                                             Most current control systems only monitor the static voltage of the battery and do not pay attention to the
+                                                             voltage drop during battery startup. However, even if the battery voltage can be maintained after capacity
+                                                             degradation, reliable startup cannot be guaranteed.
+
+   In response to the above issues
+   MPMC uses smart terminals and IoT technology (which can be
+   converted into a wired local area network) to monitor each
+   start-up process of the unit (fault recording, 0.1-second data),
+   check the battery voltage drop, and allow customers to replace
+   the battery pack based on the intuitive display of battery
+   degradation to ensure reliable start-up.
+
+                                                                                                                                                                                                                                                                 11
+Software Features - Device Management
+Software Features - Warning/Alarm Audible and Visual Alerts
+
+                                                                                                                                                         Warning/Alarm Audible and Visual
+                                                                                                                                                         Alerts:
+
+                                                                                                                                                         Early warning and alarm strategies can
+                                                                                                                                                         be set for generator sets. When an
+                                                                                                                                                        early warning or alarm occurs, the
+                                                                                                                                                         system will automatically trigger an
+                                                                                                                                                         “audible and visual alarm” alert and
+                                                                                                                                                         display the current alarm-triggering
+                                                                                                                                                         generator set, alarm time, and alarm
+                                                                                                                                                         description on the system interface.
+                                                                                                                                                         This enables monitoring personnel to
+                                                                                                                                                        promptly identify generator set
+                                                                                                                                                         abnormalities, implement fault
+                                                                                                                                                         prevention or resolution measures, and
+                                                                                                                                                         minimize losses caused by equipment
+                                                                                                                                                         failures or power supply disruptions.
+Software Features - Single-unit Monitoring
+
+                                            Single-unit monitoring:
+
+                                            1. Comprehensive monitoring of
+                                                  engine data, load data, generator
+                                                  data, busbar data, early warnings,
+                                                  and alarms for a single generator
+                                                  set;
+
+                                            2. Remote control and unattended
+                                                  operation of the generator set
+                                                  through functions such as start-up,
+                                                  shutdown, setting start-up mode,
+                                                  setting manual/automatic mode,
+                                                  and alarm reset, thereby reducing
+                                                  on-site equipment operation and
+                                                  management costs.
+Software Function - Power Generation Statistics
+
+                                                 单机监控：
+
+                                                 Power Generation Statistics:
+
+                                                 11. . S实ta现tis对tics单o台n p发ow电er机ge组ne发rat动ion机
+
+                                                     can be compiled for each power
+
+                                                 数据gen、er负ati载on数un据it o、r p发ow电er机数据、
+
+                                                     plant/project comprising multiple
+
+                                                 母排数据、预警和报警等数据
+
+                                                     power generation units over
+
+                                                 的全diff面ere监nt测tim；e periods to
+
+                                                     understand the power generation
+
+                                                 2. t通ren过ds启o机f th、e p停ow机er、ge设ne置ra启tio动n
+
+                                                     units/power plant.
+
+                                                 模式、设置手动/自动模式、报
+
+                                                 2. This facilitates managers in
+
+                                                 警复位等操作功能实现对发电
+
+                                                     assessing power demand and
+
+                                                 机组pow的e远r g程en控era制tio和n c机os旁ts,无pr人ovi值ding
+
+                                                     a basis for decision-making in
+
+                                                 守，for减mu少lat现ing场sc设ien备tif操ic p作ow和e管r 理
+
+                                                     generation plans, controlling
+
+                                                 成本pow。er generation costs,
+
+                                                     improving power generation
+                                                     efficiency, predicting future power
+                                                     demand, and reasonably
+                                                     scheduling power generation units.
+Customized Case Study - Automated Operation and Maintenance of Gas Generators
+
+ Gas Power Plant Operation                                  单机监控：
+ Monitoring:
+                                                            1. 实现对单台发电机组发动机
+  1. Remote monitoring and                                  数据、负载数据、发电机数据、
+       management of power plants                           母排数据、预警和报警等数据
+       established with gas/diesel                          的全面监测；
+       generator sets (such as oil                          2. 通过启机、停机、设置启动
+       and gas extraction);                                 模式、设置手动/自动模式、报
+                                                            警复位等操作功能实现对发电
+  2. Unmanned/minimally                                     机组的远程控制和机旁无人值
+       manned operation through                             守，减少现场设备操作和管理
+       automated start-up and                               成本。
+       shutdown control strategies,
+       reducing labor costs while
+       improving generator set
+       operating efficiency and
+       power supply reliability,
+       reducing energy waste,
+       lowering carbon emissions,
+       and improving management
+       efficiency.
+
+Note: The monitoring system visualization supports
+customization for different devices/application scenarios.
+       Online cloud operation and maintenance and operation and maintenance plan formulation
+
+Online 24/7 real-time monitoring of power generation units
+36MW gas turbine generator set successfully connected to the grid at project site
+THANKS
+
+                                                           Mobile: +86-150 0085 4420 (Whatsapp/Wechat)
+                                                           Email: sales@mpmc-china.com
+                                                           Web: www.mpmc-group.com
+

@@ -1,0 +1,2301 @@
+INSTALLATION AND OPERATION MAINTENANCE
+MANUAL
+-DIESEL GENERATOR SETS
+
+This manual contains important   Versions: V2020
+safety information and must be
+made available to personnel who
+operate and maintain this
+machine.
+                                                  Table of Contents
+
+Product Identification Information ...................................................................................................................................0
+Foreword ....................................................................................................................................................................................1
+Safety Precautions ..................................................................................................................................................................... 2
+1.Introduction ............................................................................................................................................................................ 7
+
+      1.1 Genset power rating .................................................................................................................................................... 7
+      1.3 Genset configuration ................................................................................................................................................... 8
+2. Genset Installation ...............................................................................................................................................................10
+      2.1 Adequate ventilation .............................................................................................................................................. 10
+      2.2 Outdoor Installation ................................................................................................................................................11
+      2.3 Positioning of Walk-in Containers ........................................................................................................................ 12
+
+            2.3.1 Concrete Plinth ............................................................................................................................................... 13
+            2.3.2 Moving the Generatorset ...............................................................................................................................13
+      2.4 Foundations and Vibration Isolation ....................................................................................................................15
+            2.4.1 Foundation ................................................................................................................................................... 15
+            2.4.2 Vibration Isolation ....................................................................................................................................... 15
+      2.5 Storage .....................................................................................................................................................................16
+            2.5.1 Genset storage ................................................................................................................................................16
+            2.5.2 Engine Storage ................................................................................................................................................ 17
+            2.5.3 Alternator Storage .......................................................................................................................................... 17
+            2.5.4 Battery Storage ............................................................................................................................................... 17
+      2.6 The machine room layout instructions ................................................................................................................17
+      2.7 Unit-Mounted Radiator Cooling ........................................................................................................................... 18
+            2.7.1 System Features ........................................................................................................................................... 18
+            2.7.2 Installation Considerations .......................................................................................................................... 19
+3. Exhaust System Installation ................................................................................................................................................. 21
+      3.1 Flexible Exhaust Line ........................................................................................................................................21
+      3.2 Condensation Trap .............................................................................................................................................22
+      3.3 Piping ......................................................................................................................................................................22
+      3.4 Exhaust Outlet ..................................................................................................................................................... 26
+      3.5 Exhaust System Backpressure ......................................................................................................................26
+4. Fuel System Installation ....................................................................................................................................................... 27
+      4.1 Main Tank ..............................................................................................................................................................27
+      4.2 Tank location ........................................................................................................................................................ 28
+      4.3 Day Tanks ............................................................................................................................................................. 29
+      4.4 Fuel Lines .............................................................................................................................................................. 30
+      4.5 Auxiliary Fuel Pumps .........................................................................................................................................30
+5. Genset Operations ............................................................................................................................................................... 31
+      5.1 General Instructions .................................................................................................................................................. 31
+      5.2 Start the genset ......................................................................................................................................................... 31
+            5.2.1 Preparation before starting ............................................................................................................................ 31
+      5.3 Stop the genset ..........................................................................................................................................................43
+            5.3.1 Stop the Genset .............................................................................................................................................. 43
+            5.3.2 Emergent stop ............................................................................................................................................. 44
+      5.4 Start genset under cold environment ....................................................................................................................... 44
+6. Gensets Maintenance ..........................................................................................................................................................45
+      6.1 Diesel engine maintenance ....................................................................................................................................... 45
+            6.1.1 Cooling system ................................................................................................................................................45
+            6.1.2 Lubricating system ..........................................................................................................................................47
+            6.1.3 Fuel system ..................................................................................................................................................... 48
+
+                                                                                                                                                                 Page: 54
+            6.1.4 Intake and exhaust system ............................................................................................................................. 49
+      6.2 Alternator maintenance ............................................................................................................................................ 51
+
+            6.2.1 Inspection before start ................................................................................................................................... 51
+      6.3 Battery instruction and maintenance ........................................................................................................................52
+
+            6.3.1 Connect and disconnect ................................................................................................................................. 52
+            6.3.2 Cleanup ...........................................................................................................................................................52
+            6.3.3 The battery charging .......................................................................................................................................52
+      6.4 Heater ........................................................................................................................................................................ 53
+ 7.Maintenance Plan ............................................................................................................................................................. 54
+      7.1 Routine maintenance ................................................................................................................................................ 54
+      7.2 Every 200-400 working hours ....................................................................................................................................54
+      7.3 Every 800 working hours ........................................................................................................................................... 56
+      7.4 Every 1200 working hours ......................................................................................................................................... 56
+      7.5 Per 2500hours or as needed ..................................................................................................................................... 56
+ 8. Troubleshooting Guide ...................................................................................................................................................... 57
+      8.1 Diesel engine ..............................................................................................................................................................57
+      8.2 Alternator ...................................................................................................................................................................61
+      8.3 Electric control ...........................................................................................................................................................61
+9. Warranty Guide ....................................................................................................................................................................63
+Product Identification Information
+
+  Product identification numbers determine service parts.  Controller Identification
+  Record the product identification numbers in the spaces
+  below immediately after unpacking the products so that    Record the controller description from the generator
+  the numbers are readily available for future reference.   set operation manual, spec sheet, or sales invoice.
+  Record field-installed kit numbers after installing the   Controller Description
+  kits.
+                                                           Engine Identification
+Generator Set Identification Numbers
+                                                             Record the product identification information from
+ Record the product identification numbers from the          the engine nameplate.
+ generator set nameplate(s).                                Manufacturer
+ Model Designation                                          Model Designation
+ Specification Number                                       Serial Number
+ Serial Number
+                                                           Alternator Identification
+Accessory Number Accessory Description
+                                                            Record the product identification information from the
+                                                            engine nameplate.
+                                                            Manufacturer
+                                                            Model Designation
+                                                            Serial Number
+                                                           Foreword
+
+Thank you for choosing our products!
+
+This manual contains information for the correct operation and maintenance of your generator set and important
+safety and installation information, including troubleshooting guidelines.
+. (Hereinafter diesel generator set is referred as genset).
+
+This manual must be kept with the genset at all times.
+
+      Most accidents happened in operation, maintenance and repairs, which caused by ignoring the basic
+security rules, preventive actions and correct operation. Most accidents can be avoided If operators recognize
+all kinds of potential danger before it happens. Operators must notice the potential danger and be trained to be
+competent to use tools correctly, avoiding possible risks. The operation, maintenance and repairs must only be
+carried out by authorized and competent personnel
+
+      Before operating, maintaining or fixing the genset, carefully read and fully understand the following safety
+regulations and check all local requirements. This will reduce the possibility of personnel injury, damage to the
+equipment or improper service.
+
+      If any components need to be changed, we recommend to use our company components or those with
+same technical regulations. It may cause personal injury and damage to the equipment if non-compliant
+components being used.
+
+      The information contained in this manual was based on the genset in production at the time of publication.
+our company reserves the right to update any portion of this information without notice.
+
+      The serial number is shown on the nameplate of each genset, which should be kept properly. Please advise
+our company of this serial number if you need to change parts.
+
+Please contact us if you meet any problem in this manual that is incompletely covered or not mentioned. We will
+appreciate it and propose solutions to you in the soonest possible time.
+
+1  Installation and Operation Maintenance manual
+Safety Precautions
+
+Please read this chapter carefully. It has great importance to your personal safety and the life of the genset. It
+provides basic safety precautions which should be taken during the maintenance.
+
+Daily check items
+
+Carefully check the genset and the machine room before starting or
+after turning off the genset. This will help you to discover the diesel
+fuel, coolant or lubricant leakage and some unusual
+circumstances that have occurred or will occur.
+
+Refuel
+
+When refueling, there is risk of fire and explosion.
+No smoking & must shut down the genset. Do not overfill the
+tank. Firmly tighten the fuel tank filler cap after refueling.
+
+Only use the fuel and lubricant which are recommended
+in this manual. Using of inappropriate fuel and Lubricant
+may lead to operation problems, even cause the damage
+to engine and reduce the genset operation life.
+
+Carbon monoxide poisoning
+
+Only start the genset in a well-ventilated place.
+If install the genset in a closed space, please ensure
+there is good ventilation, so that exhaust gas generated by
+the engine can be discharged from the working area properly.
+
+Operation and maintenance
+
+If you are not sure how to operate the genset, please do
+not operate it. You should contact with our company’s distributor in
+your country or contact with our company directly. All the
+maintenance and reparation must be conducted after
+genset turned off.
+Before every starting, please do the routine check.
+Checking the genset regularly according to the maintenance
+period which is recommended in this manual.
+
+Most of the chemicals, such as antifreeze, anti-rust agents              Installation and Operation Maintenance manual
+are harmful to health. So please be especially careful at
+the time of using these chemicals.
+I t is very dangerous to approach the running genset.
+Loose-fitting clothing, hair, fingers or falling tools may be
+
+             2
+                                                                      Safety Precautions
+
+entangled into the rotating parts of the engine and cause
+serious injury. There is risk of electric shock while
+approaching the alternator.
+
+You must wear protective gloves when you look for the
+leakage section or points. High pressure fuel from
+the fuel system will penetrate the skin and cause serious
+injury, even septicemia. Hot lubricant can also cause burns.
+So, do not start the genset when the lubricating filler cap is open.
+
+There is a risk of being burnt when working on a high-temperature
+engine, pay attention to the hot surface.
+
+Do not remove the coolant filler cap before the engine
+cooled down. Otherwise, steam or hot coolant may be ejected
+and cause burn.
+
+Before checking and repairing electrical system, please
+ensure to turn off the genset and cut off the main breaker
+power. the battery contains corrosive electrolyte. While charging
+battery or moving batteries, it is necessary to protect the
+skin and clothes, and be sure to wear protective glasses
+and gloves. If the battery electrolyte is spilled on the skin,
+wash immediately with plenty of water and soap; if the
+electrolyte is splashed into eyes, rinse immediately with
+plenty of water, and go to the hospital right afterwards.
+
+Operation and maintenance records
+
+There is operation and maintenance record form supplied
+with the genset. As a running log, each starting, shut down,
+the operating parameters of each one hour should be
+recorded, each time maintenance and troubleshooting
+should be recorded in the appropriate form. The record table
+is the most important information for warranty and failure
+analysis. In case that you fail to provide true and valid original
+records, you will lose the right to claim for warranty.
+
+For unattended genset, the data of each routine inspection
+and maintenance should be recorded as well.
+
+Before operating and maintaining genset, please read the regulations
+
+and requirements stated in the instructions carefully. The operating
+
+in violation of instructions may cause injury to personnel and
+
+              damage to equipment.                                    Installation and Operation Maintenance manual
+
+3
+Safety Information
+
+■ The safety symbols: There are corresponding safety symbols on the proper location of the genset. Please
+   identify and understand these safety symbols correctly.
+
+■ Genset transportation and lifting safety
+
+! According to the weight stated on the genset nameplate to select the appropriate slings or use proper
+
+   lifting vehicles. Overloading lifting or overloading transportation is prohibited.
+
+! Two or more than two people when operating the genset is a must. Make sure non-alone operation.
+! When lifting height exceeds the height of the operator, the operator should wear a helmet.
+! Moving the genset while the genset is running is prohibited. Make sure to move the genset after it have been
+
+   shut down for quite a long time. Drain fuel when transporting the generator over long distances or rough
+   terrain.
+
+! Before transportation, please ensure that all components of the genset are firmly installed, access door
+
+   is locked in place, and the parts which are loose easily during transportation have already been fixed.
+
+! Please be sure to take corresponding rain proof actions when transporting genset.
+
+■ Genset operation and maintenance safety
+
+! Please train operator before operating and maintaining the genset. Ensure that the operation and
+
+   maintenance are conducted according to operation and maintenance manual. Ensure to use the correct
+   spare parts for the maintenance.
+
+! Install the genset correctly according to operation and maintenance manual. Installation, maintenance
+
+   and repairs must be conducted by authorized personnel who have the technical capability.
+
+! Genset parameters are factory-configured. Please do not arbitrarily modify them. The modification must
+
+   be done by technical engineers.
+
+! Please use gloves for protection when you refilling in antifreeze, replacing the antifreeze, fuel, lubricant.
+
+4  Installation and Operation Maintenance manual
+                                                      Safety Information
+
+   filter or battery.
+
+! Please wear a helmet and protective footwear when operating on the genset or inside the canopy.
+! Please never wear loose clothes, tie, and jewelry during operation. Please use ear defenders when you
+
+   operate the genset inside a closed space.
+
+! Please make sure to turn off the genset, disconnect battery before maintaining, checking, changing
+
+   lubricant, adding coolant, replacing filters, adjusting the belts or tightening the mounting bolts.
+
+! When the protection guard of the alternator and engine fan has been removed, never try to start the
+
+   genset, or try to put your hand and head into it.
+
+! For preventing splashing scalding, opening the radiator cap when the genset is still running or before the
+
+   coolant cool down is prohibited.
+
+! Regularly checking if there are any items around may interfere the operation. For ensure a safe
+
+   operation environment, please clear them out in a timely manner.
+   the emergency stop button needs regular check to ensure the proper function of it.
+
+! Ensure reliable earth connection.
+! Non-professional operators are not allowed to disassemble any parts of engine, alternator or control
+
+   system.
+
+! Never ingest fuel, lubricating oil, antifreeze, electrolyte, and never touch these fluids. Once you are
+
+   exposed to these fluids, you should use the water to wash immediately.
+
+! The genset should use the output cable witch meet the voltage class standard, the cable end must be
+
+   protected.
+
+! Make sure to check the bolt connection after a period time of running. And make sure to tighten them
+
+   regularly.
+
+! After disassembly, please make sure to put the electrical external shield back to the original location.
+
+■ Extinguishing(Fire Safety)
+
+! Prohibit smoking or using naked flames when checking the battery, operating and maintaining the
+
+genset.
+
+! Inflammable and explosive materials cannot be stored inside the machine room, silent canopy or near
+
+the genset. Check the fuel/lubricant tube and surrounding of the genset regularly to see if there is any
+
+leakage. When maintaining the genset, ensure that no fuel/lubricant splashed to the insulation of the
+
+5                             Installation and Operation Maintenance manual
+Safety Information
+
+   canopy. If any splash found, clean it up immediately.
+
+! The machine room should be equipped with fire extinguishers. Please check them regularly and make
+
+   sure that they are always in good condition.
+
+! Used cotton contaminated with oil which should be cleared up in time, and shall not be stacked inside or
+
+   around the genset.
+
+■ Machine room environment
+
+! Ensure keep good ventilation in the machine room.
+! Genset emissions are harmful, and should not be ranked in the machine room. The exhaust gases
+
+   need to be discharged to the outside through the exhaust pipe.
+
+6  Installation and Operation Maintenance manual
+   1.Introduction
+
+1.1 Genset power rating
+
+   1.2.1 Genset standard power conditions
+          Genset can output the power rating stated on the name plate under following standard environmental
+
+      conditions:
+           a) Altitude ≤ 1000m;
+           b) Ambient temperature: ≤ 40 ℃;
+           c) Relative humidity: ≤ 90%;
+          If the operating environment of the genset does not conform to the environmental conditions above, then
+          the output power need to be corrected.
+           The proposed power correction should be carried out according to the following criteria:
+          Altitude: Each additional 300m beyond the standard environmental conditions (altitude 1000m), power
+          decreased by 2%;
+          Temperature: Each 5 ℃ higher than environmental conditions (temperature 40 ° C), power decrease
+          4.0%.
+
+   1.2.2 our company genset power rating is in accordance with ISO standard. There are three ways can be
+          used to presented the power rating.
+          a) Prime power: Replace the main power grid, provide power to the variable load mode. Overload of
+             10% is permitted for 1 hour in every 12 hours operation.
+          b) Standby Power: Power available at variable load in the event of a main power network failure. No
+             overload is permitted.
+          c) Continuous power: Within the predetermined maintenance cycle, under the specified environmental
+             conditions, the power is delivered for unrestricted running hours.
+           The power rating on the our company genset name plate according below rules:
+           - 50HZ genset: prime power(kVA) .
+           - 60HZ genset: standby power(kW).
+
+   1.2.3 Power correction
+          When the genset works under condition which not conform to the 1.2.1 article, then its power output
+
+      should be corrected.
+          P = K1 * K2 * K3 * Pe
+          • P –The actual output under real working conditions (kW)
+          • K1-diesel engine correction factor (K1 = 1.0, when continuous working hours is no more than 12h.
+            K1=0.9 when running hours more than 12h)
+          • K2-ambient temperature correction factor ; K3-altitude correction factor
+          • Pe – Genset rating power (kW)
+          Different brands of engine have their own correction starting point (altitude and temperature), please
+
+      refer to the engine and alternator manual or contact with our company.
+          The correction is according to the following standard:
+
+7  Installation and Operation Maintenance manual
+          Elevation: every 300m higher than the standard condition (1000m), power drop 2%
+          Temperature: every 5℃ increase from standard environment condition, power drop 4.0%.
+
+                                                        Introduction
+
+1.3 Genset configuration
+
+   1.3.1 Genset structure
+          There are two types of our company gensets, open type and silent type.
+          The open type genset which below (include) 625kVA come with base fuel tank. For safety, open type
+
+      genset above 625kVA comes without base fuel tank.
+          The silent type genset is open type genset with silent canopy. So, the genset operation noise is
+
+      significantly reduced. Silent genset comes with base fuel tank. For genset above 625kva, the silent canopy
+      is standard container. Optional fuel tank is located inside the container.
+
+          Please refer to below drawing for detail.
+
+                                Figure1-1
+
+   12  34  5                                          6  7
+
+1.MCB control cabinet 2.Control system 3. Alternator
+4.Air intake system 5.Engine 6.Radiator 7.Exhaust
+
+8                                                     Installation and Operation Maintenance manual
+Introduction
+
+   1.3.2 Engine: According the different power range, our company gensets adopt with world famous brand
+          engines, such as Perkins, Cummins and Volvo which are powerful with reliable performance, low
+          emission, low fuel consumption and easy maintenance characteristic.
+
+   .1.3.3 Alternator: our company gensets adopt world famous self-excitation alternator. They have high
+
+        steady-state and transient performance, less waveform distortion, strong overload capability, small radio
+
+        aggravation, stable operation, low failure rate.
+
+   1.3.4 Control system: our company genset adopt high-performance control system, it can achieve more
+          accurate operational data monitoring, safer and more comprehensive protection system, more
+          reasonable and more user-friendly operating interface. It also can realize remote control, man-machine
+          interface control, and can be combined with the user's system and realize centralized control.
+
+   1.3.5 Genset base frame and silent canopy: our company focus on providing high level products to customers,
+          and strive to design the base frame and canopy more reasonable size and achieve the highest
+          performance. The well designed canopy in line with international trends, reflecting the industry
+          characteristics. The structure is simple and the disassembly is easy. Silent canopy can be dissembled
+          as individual shipping items, so as to reduce shipping cost.
+
+   1.3.6 Optional devices as following:
+          Heating devices which suitable to work in low temperature regions
+          External fuel return expansion port
+          Convenient AC output plugs
+          ATS
+          Multi-gensets paralleling system
+          Remote communication
+          Large capacity external fuel tank and pump
+
+9  Installation and Operation Maintenance manual
+                                            2. Genset Installation
+
+                      2. Genset Installation
+
+      Correct installation of genset is the foundation of proper operation. In order to meet the operation and
+maintenance requirement, we suggest customer to built a machine room for genset, especially for open type
+genset,
+
+      In addition to meet the requirements for genset normal operation, the room design should also meet the
+requirements of the local laws regarding the extinguishing and protection.
+
+                Prior to installation, please read carefully the requirements and safety
+       instructions regarding installation and operation, and ensure safety, correct
+       installation.
+
+2.1 Adequate ventilation
+
+This section discusses factors important in the effective and safe installation of the generator set.
+Selecting a location for the generator set can be the most important part of any installation procedure. The
+following factors are important in determining the location:
+
+    Figure2-1 Typical installation showing generator set ventilation
+
+10                                                                    Installation and Operation Maintenance manual
+Genset Installation
+
+● Protection from the elements such as rain, snow, sleet, wind driven precipitation, flood water, direct sunlight, freezing
+temperatures or excessive heat.
+● Protection from exposure to airborne contaminants such as abrasive or conductive dust, lint, smoke, oil mist, vapors,
+engine exhaust fumes or other contaminants.
+● Protection from impact from falling objects such as trees or poles, or from motor vehicles or lift trucks.
+● Clearance around the generator set for cooling and access for service: at least 1-meter (3ft 3in) around the set and at
+least 2 meters (6ft 6in) headroom above the set.
+● Access to move the entire generator set into the room. Air inlet and outlet vents can often be made removable to provide
+an access point.
+● Limited access to unauthorized personnel.
+If it is necessary to locate the generator set outside of the building, the generator set should be enclosed in a
+weatherproof canopy or container-type housing which is available for all sets.
+
+Figure2-2 – Typical installation showing generator set access and operator workstation
+
+2.2 Outdoor Installation
+
+Installation and handling is greatly simplified when the generator set has been equipped with an enclosure. Two basic types
+may be fitted. The first type is a close fitting canopy enclosure. This will be both weatherproof and sound attenuated. The other
+enclosure type is a walk-in type container, similar to a shipping container. It may be weatherproof or sound attenuated.
+
+These enclosures provide a self-contained generator set system that is easily transportable and requires minimal installation. They
+also automatically give protection from the elements and protection from unauthorized access.
+
+Warning:
+! Make sure all personnel are out of the canopy or container, if equipped, before closing and latching enclosure
+doors.
+! Before closing canopy or enclosure doors, ensure all obstructions (especially hands and fingers) are clear to
+prevent damage or injury.
+! For transport purposes, some silencer outlets on generator sets housed in walk-in type enclosures will be
+fitted with cover plates. These are to be replaced with the supplied stub pipes complete with fitted rain hood.
+! Ensure there is no debris on the base frame prior to starting, as loose items will cause radiator damage.
+
+  Because enclosed generator sets are easily transportable and may be installed and operated in a temporary location,
+
+11                        Installation and Operation Maintenance manual
+                                                       Genset Installation
+
+many of the fixed installation details given in this chapter may not apply. The following considerations must be taken
+into account when temporarily installing the generator set:
+● Locating the generator set where it will be protected from damage and away from the exhaust
+fumes of other engines or other airborne contaminants such as dust, lint, smoke, oil mist or
+vapors.
+
+● Ensure the generator set is not positioned in such a way that it will obstruct the entrance or
+exit to the area where the it is situated.
+
+● Locating the generator set on firm, level ground which will not subside or be otherwise
+affected by the vibration caused by the operation of the generator set
+
+● Ensuring that fumes from the exhaust outlet will not be a hazard especially when wind
+is taken into account.
+
+● Ensure there is enough area around the generator set for access and serviceability.
+
+● Electrical grounding of the generator set at all times, in accordance with local regulations.
+
+● Providing access to refill the fuel tank when required.
+
+● Protecting electrical cables installed between the generator set and the load. If these are laid
+on the ground, ensure they are boxed in or covered to prevent damage or injury to personnel.
+
+WARNING
+! Enclosed generator sets should be installed outside. In the event that the enclosed
+
+generator set is installed inside, adequate fresh cooling air must be provided and that
+both engine and hot coolant air exhausts must be ducted outside the building. The
+ducting and exhaust pipework must be designed to minimize back pressure which
+would have a detrimental effect on generator set performance.
+
+2.3 Positioning of Walk-in Containers
+
+Proper installation of the container is required if successful generation of power is to be achieved. The following
+information must be considered in the selection of the operating site for the container. The containerized generator
+set must be placed on a flat surface in order to maintain proper alignment. Containers can be successfully installed on
+a concrete plinth or level, natural surface. The foundation must bear the static weight of the module plus any dynamic
+forces from engine operation.
+
+Warning:
+
+For generator sets housed in walk-in type containers, crankcase breather outlets terminated at the external face of
+theenclosure will be plugged. These must be removed prior to operation.
+
+12  Installation and Operation Maintenance manual
+Genset Installation
+
+2.3.1 Concrete Plinth
+
+Setting the container on a concrete plinth is the preferred method for permanent installation for both ISO and Design to Order
+(DTO) containers. The concrete plinth should have been designed to withstand the weight of the container. Please consult the
+installer for further details.
+
+2.3.2 Moving the Generator set
+
+The generator set base frame is specifically designed for ease of moving the set. Improper handling can seriously damage
+components.
+Using a forklift, the generator set can be lifted or carefully pushed/pulled by the base frame. If pushing, do not push the base
+frame directly with fork.
+
+Warning:
+! Always use wood between forks and the base frame to spread the load and also between the forklift carriage
+
+and the side of the canopy to preventdamage.
+
+                                                                                             Figure 2-3
+                                                                                             Transporting a generator set using a forklift
+                                                                                             truck and forklift trolley
+
+    Figure 2-4
+    Typical generator set with Oil Field Skid
+    base option
+
+13  Installation and Operation Maintenance manual
+    Genset Installation
+
+If the generator set will be regularly moved, it should be fitted with the optional Oil Field Skid which provides forklift
+pockets in the base frame along with eyes for pulling. The smaller sets have forklift pockets in the base frame as
+standard.
+
+Warning:
+
+ ！Please ensure the fuel tank is empty when lifting the generator set to ensure safe and stable lifting.
+ ！Never lift the generator set by attaching to the engine or alternator lifting lugs.
+ ！Ensure the lifting rigging and supporting structure is in good condition and is suitably rated.
+ ！Keep all personnel away from the generator set when it is suspended.
+
+2.3.3 Genset transportation
+
+                Incorrect lifting and transportation may cause damage to the genset.
+
+      In order avoid accidental damage during transportation, please make sure the loading capacity of the
+transportation equipment should be 1.2 time of the total weight of the genset and its accessories. Packaging
+the genset safely with necessary rainproof, anti-pressure, anti-bumps actions, so as to ensure that genset will
+not be damaged during transportation. During transportation, the genset should be fixed firmly inside coach to
+avoid the parts loose caused by vibration. Prohibit putting any heavy objects on top of the genset. During
+transportation, people are not allowed to stay inside the genset.
+
+      While loading or unloading the genset from vehicle, you should use the appropriate load forklift or lifting
+equipment to avoid the genset dumping or falling on the ground. When loading or unloading the genset from
+the container, you should use suspension locomotive carefully elevate diesel genset or carefully push or pull
+the base of the genset with a forklift. When you push the genset, please do not push genset with forklift rod,
+you should put a piece of wood or other damping in between. This will dispersed the pushing strength and
+avoid damage to genset. When using the lifting equipment to lift the genset, please use the lifting hole on the
+base and lifting beams on the open type genset. Please use the lifting eye on top of silent type genset. In
+order to avoid the unit falling on the ground and even loss of balance swaying, the slings should meet the
+safety requirements, and the carrying capacity of the forklift fork arm should be greater than the genset weight
+about 120% to 130%.
+
+    It is very dangerous to use the rings on the engine and alternator to lift
+    the genset. It will cause injury and machine damage.
+
+    To lift and install the generator set you can use the single / two-point lifting points or the lifting points provided on the
+base frame. Points of attachment should be checked for cracked welds or loose nuts and bolts before lifting. A
+spreader bar is required to prevent damage to the generator set whilst lifting from the base frame (see Figure 4h). It
+should be positioned over the center of gravity, to allow a vertical lift. Guide ropes should be used to prevent twisting or
+swinging of the generator set once it has been lifted clear of the ground. Place the generator set down on a level
+surface capable of supporting its weight.
+
+Warning
+
+ ！Please ensure the fuel tank is empty when lifting the generator set to ensure safe and stable lifting.
+
+ ！Centre of gravity decal is located on the base / canopy of the generator set.
+
+14  Installation and Operation Maintenance manual
+Genset Installation
+
+ ！The center of gravity may not always be located at the center of the generator set.
+ ！Do not attempt to lift in high winds.
+
+2.4 Foundations and Vibration Isolation
+
+The generator set is supplied on a rigid base frame that precisely aligns the alternator and engine and needs only be
+bolted down to a suitably prepared surface.
+
+                                                                                          1.Vibration Isolators showing
+                                                                                          2. Flexible Exhaust Coupling
+                                                                                          3. Flexible Air Discharge Duct
+
+Figure 2-5 – Typical installation vibration reduction techniques
+
+2.4.1 Foundation
+
+A reinforced concrete pad makes the best foundation for the generator set. It provides a rigid support to
+prevent deflection and vibration. Typically, the foundation should be from 150 mm to 200 mm (6 to 8 inches)
+deep and at least 150 mm (6 inches) wider and longer than the generator set. The ground or floor below the
+foundation should be properly prepared and should be structurally suited to carry the combined weight of the
+foundation pad and the generator set. (If the generator set is to be installed above the ground floor the
+building structure must be able to support the weight of the generator set, fuel storage and accessories.)
+Relevant building codes should be consulted and complied with. If the floor is wet from time to time, such as
+in a boiler room, the pad should be raised above the floor. This will provide a dry footing for the generator set
+and for those who connect, service or operate it. It will also minimize corrosive action on the base frame.
+
+2.4.2 Vibration Isolation
+
+To minimize engine vibrations being transmitted to the building, the generator set is fitted with vibration
+isolators. On small and medium sized generator sets these isolators are fitted between the engine/alternator
+feet and the
+
+base frame. This allows the frame to be rigidly bolted to the foundation. On larger generator sets the coupled
+engine/alternator is rigidly attached to the base frame and the vibration isolators are supplied loose for fitting
+between the base frame and the foundation. In all cases the sets should be securely bolted to the ground
+(either
+
+15                                                                Installation and Operation Maintenance manual
+                                                       Genset Installation
+
+        through the base frame or through the vibration isolators) to prevent movement.
+        Vibration isolation is also required between the generator set and its external connections. This is achieved by
+        the use of flexible connections in the fuel lines, exhaust system, radiator air discharge duct, electrical conduit for
+        control and power cables and other externally connected support systems.
+
+        Long term storage can have detrimental effects on both the engine and alternator. These effects can be
+        minimized by properly preparing and storing the generator set.
+
+2.5 Storage
+
+2.5.1 Genset storage
+
+         In order take full advantage of the warranty period and meet client’s usage requirement, we suggest that
+   client shall install and commission the genset soonest possible after receiving. Meanwhile, client should
+   arrange professional technician to responsible for the genset operation and maintenance.
+
+         In case the genset have to be stored for a period of time, then the proper storage plan must be
+   considered accordingly. Long-term storage will cause negative impact on the engine and alternator, and the
+   proper storage method will minimize the negative impact to the most. So the proper storage is essential.
+
+         The storage of genset should follow some steps, including fully clean the genset, keeping genset in dry,
+   well ventilation place, add appropriate high quality lubricant, fully drain the water from the radiator and
+   anti-rust treatment.
+
+         Ensure the safety of the storage place to avoid the damage and injury. Storage place should conform to
+   safety standard and equipped with fire extinguishers.
+
+         While long time storage the genset, the coolant may cause the engine cooling system corrosion. In some
+   low temperature area, coolant may frozen and cause damage to the engine. So, please drain the coolant
+   completely before the genset storage. In general, it is required to drain the water from radiator, engine body,
+   water pump (if drain outlet available), Lubricant cooling system (if drain outlet available), water heater jacket
+   (if drain outlet available) and filter. The drain outlets for each machine may be different, please refer to the
+   document come with the genset.
+
+         To prevent the moisture entering the main coil of alternator, to prevent the condensation reducing the
+   insulation performance of the alternator and impacting the proper performance of the genset, please make
+   sure genset is stored in dry condition. It is recommended to adopting some special method such as heating
+   and dehumidification apparatus device to make sure the main coil dry. For details, please refer to the
+   document of the alternators.
+
+              Warning: The storage environment should avoid overheat, undercooling,
+               sun and rain. It is also very important to maintain the proper humidity.
+
+16  Installation and Operation Maintenance manual
+                                                       Genset Installation
+
+          The battery in the genset is maintenance-free; it should be recharged every 5-8 weeks to avoid the life
+          time reducing. The battery storage should avoid direct exposure to the sun or rain.
+         After a period of storage, before the genset put into operation or installation, please check the if there is
+   any damage, any oxidize of the eclectic system, any loose of the connection parts, Check if the main coil of
+   the alternator is still dry, if the genset body is clean. Please take necessary action if needed.
+
+2.5.2 Engine Storage
+
+        The engine should be put through an engine “preservation” procedure that includes cleaning the engine and
+        replacing all the fluids with new or preserving fluids. Please consult your local Dealer for more information on
+        engine storage.
+
+2.5.3 Alternator Storage
+
+        When an alternator is in storage, moisture tends to condense in the windings. To minimize condensation, store
+        the generator set in a dry storage area. If possible, use space heaters to keep the windings dry.
+        Please consult your local Dealer for more information on alternator storage.
+
+2.5.4 Battery Storage
+
+        While the battery is stored, it should receive a refreshing charge every 12 weeks (8 weeks in a tropical climate)
+        up to a fully charged condition.
+
+2.6 The machine room layout instructions
+
+      It is suggested that all the genset should be installed inside the machine room, so as to make sure that
+genset life time and normal operation will not be negative impacted by sun, rain and sand etc.
+
+      Figure2-6 show the standard installation of genset. The principle of the machine room layout as following:
+
+      1. Ensure the genset kept away from the sun, rain, sand, overheating, undercooling impaction.
+      2. Ensure the genset running under the proper condition of intake and exhaust and well ventilation.
+      3. Ensure to minimize the impaction to the environment caused by noise and exhaust produced by genset.
+      4. Ensure there is enough space around the genset, so the maintenance can be conducted easily. In
+
+         general the space which 1.5M away from genset (around and top) should not install or stack anything
+         else.
+      5. Machine room should meet the fire safety requirement. There should be fire extinguisher available. The
+         genset should keep a safety distance away from the Ignition source.
+
+17  Installation and Operation Maintenance manual
+Genset Installation
+
+                           2              3
+
+    1
+
+       9                8                                                                       5
+                                                               4
+
+                     7
+
+1. Exhaust thimble (for wall or ceiling)              6
+2. Silencer
+3. Supports                               6. Mounting base
+4. Flexible sections                      7. Controller
+5. Duct work for cooling air outlet       8. Electrical conduit
+                                          9. Fresh air intake
+
+                     Figure2-6: Standard installation drawing
+
+2.7 Unit-Mounted Radiator Cooling
+
+ The unit-mounted radiator is the most common cooling system for engine-driven generator sets 20 kW and larger.
+
+2.7.1 System Features
+
+ The system’s major components include an engine- driven fan and circulating water pump, a radiator, and a thermostat.
+ The pump circulates water through the engine until it reaches operating temperature. Then the engine thermostat opens,
+ allowing water circulation through the radiator. The thermostat restricts water flow as necessary to prevent overcooling.
+ The fan blows air from the engine side of the radiator across the cooling surface.
+
+18                                           Installation and Operation Maintenance manual
+2.7.2 Installation                                              Genset Installation
+
+                                    1                          2
+                                                                       3
+
+                                                       65 4
+
+Considerations  1. Air inlet opening
+                2. Ductwork mounting flange
+                3. Air outlet duct
+                4. Support legs
+                5. Flexible section with radiator duct flange
+                6. Pusher fan
+
+Figure 2-7 shows a typical unit-mounted radiator installation. Note the direction of airflow and refer to the figure as
+needed during installation.
+
+Figure 2-7 Radiator-Cooled Generator Set Installation
+
+Avoid suction fan use. The alternator airflow should move in the same direction as the engine’s standard pusher fan.
+Using a suction fan to reverse airflow is not recommended because it may interfere with the alternator cooling airflow.
+This in turn reduces the maximum engine power available because higher temperature combustion air is drawn into the
+air cleaner.
+
+Use ductwork to direct airflow. Direct the radiator air outside the room or enclosure using sheet metal ductwork with
+structural supports. Keep ductwork as short, straight, and unobstructed as possible. Combined static pressure
+restrictions greater than 0.12 kPa or 13 mm (0.5 in.) water columnon the radiator inlet and outlet openings cause reduced
+airflow and contribute to overheating especially in high ambient air temperatures. Use heavy canvas, silicone rubber, or
+similar flexible material for the connection between the radiator duct flange and the ductwork to reduce noise and
+vibration transmission.
+
+Outlet and inlet location and sizing. Size the outlet duct area 150% larger than the radiator duct flange area. Size the
+inlet air opening at least as large but preferably 50% larger than the outlet.
+
+19                                                             Installation and Operation Maintenance manual
+Genset Installation
+
+ Since the exhaust air of larger units is both high volume and high velocity, direct the exhaust flow away from areas
+ occupied by people or animals.
+
+ Louver use. Design temperature-controlling louvers to prevent air inlet restrictions and air pressure reductions inside
+ the building. Low building pressure can extinguish pilot lights on gas-fired appliances or cause problems with the
+ building ventilation system.
+
+ Additionally, bringing large quantities of winter air into a building wastes building heat and risks frozen water pipes in
+ normally heated spaces. Use dampers and controlled air outlet louvers as shown in Figure 4-6 to eliminate these
+ problems and allow recovery of engine heat to reduce building heat loss. Close the louvers to the exterior and open the
+ interior louvers when the outdoor temperature is below 18°C--21°C (65°F--70°F). Reverse the louver
+ settings when the outdoor temperature is above 21°C--24°C (70°F--75°F).
+
+1                   2  3  4
+
+     6                 5                                       Figure 2-8
+                                                               Air Control Louvers
+1. Exterior                  4. Generator set
+2. Interior                  5. Dampers
+3. Air outlet duct           6. Controlled air outlet louvers
+
+20                                                             Installation and Operation Maintenance manual
+                                                                 3. Exhaust System Installation
+
+                             3. Exhaust System Installation
+
+  Satisfactory generator set performance requires proper exhaust system installation. Figure 3-1 and Figure 3-2 show
+  typical arrangements of recommended exhaust systems. The following sections detail exhaust system components.
+
+3.1 Flexible Exhaust Line
+
+  Install a section of seamless stainless steel flexible exhaust line at least 305 mm (12 in.) long within 610 mm (2 ft.) of the
+  engine exhaust outlet. See Figure 3-1and Figure3-2.
+
+                                                         1
+
+                        4  3                   2                                             2  1
+
+          5                                                      9                        3
+    6
+                                                                                          4
+
+           7                                                        65
+8                                                                   7
+                                                                    8
+
+1. Supports             5. Drain petcock                         1. Exhaust wall thimble  6. Outer diameter adapter and clamp
+2. Pitch line downward  6. Flexible section                      2. Silencer              7. Flexible section
+3. Silencer             7. Solid section 152--203 mm (6--8 in.)  3. 45° Y fitting         8. Manifold
+4. Water trap           8. Manifold                              4. Water trap            9. 45° elbow
+                                                                 5. Drain petcock
+
+Figure 3-1 Exhaust system, End inlet silencer                    Figure 3-2 Exhaust System, Side Inlet Silencer
+
+The flexible line limits stress on the engine exhaust manifold or turbocharger. Never allow the engine manifold or
+turbocharger to support the silencer or exhausting piping.
+
+Note: Do not bend the flexible section or use it to compensate for misalignment between the engine exhaust and the
+        exhaust piping.
+
+When using threaded flexible exhaust connectors, place a 152--203 mm (6--8 in.) length of pipe between the flexible
+exhaust connectors and the exhaust manifold. See Figure 5-1. The pipe reduces the temperature of the flexible
+connection, simplifies flexible section removal, and reduces strain on the engine exhaust manifold.
+
+21                                                                  Installation and Operation Maintenance manual
+                                                                    Exhaust System Installation
+
+3.2 Condensation Trap
+
+Some silencers are equipped with a drain pipe plug for draining condensation; see Figure 3-3. Otherwise, install a wye-
+or tee-type condensation trap with a drain plug or petcock between the engine and the exhaust silencer as shown in
+Figure 3-4. The trap prevents condensed moisture in the engine exhaust from draining into the engine after shutdown.
+Periodically drain collected moisture from the trap.
+
+                                                                 1                                    1
+
+   1. Pipe Plug                                                     1. Condensation trap
+
+  Silencer Condensation Drain Plug                                  Condensation Trap
+
+3.3 Piping                                                          For units with exhaust temperatures below 538 ℃
+                                                                    (1000 °F), route the exhaust piping a minimum of 457
+Note: Select piping with a diameter that is the same size           mm (18 in.) from combustible material, including
+as, or larger than, the manifold outlet’s inside diameter.          building materials and natural surroundings. If exhaust
+                                                                    Temperatures exceed538 ℃ , the minimum distance is
+Keep exhaust lines as short and straight as possible.               914 mm (36 in.).
+                                                                    When planning exhaust silencer and piping placement,
+Use schedule 40 black-iron pipe.                                    consider the location of combustible materials. If the
+                                                                    proximity of the exhaust system to the combustible
+Use sweep elbows with a radius of at least three times              materials cannot be avoided, follow a regular
+the pipe diameter.                                                  maintenance schedule to ensure that combustible
+                                                                    materials are kept away from the exhaust pipes after
+Use exhaust piping that conforms to applicable codes.               installation. Combustible materials include building
+                                                                    materials as well as natural surroundings. Keep dry field
+Support the exhaust piping securely, allowing for                   grass, foliage, and combustible landscaping material a
+thermal expansion.                                                  safe distance from the exhaust system.
+
+Insulate the exhaust piping with high-temperature                                     Installation and Operation Maintenance manual
+insulation to reduce the heat rejected by exhaust piping
+and consequently the amount of ventilating air
+required.
+
+In general, exhaust temperatures measured at the
+engine’s exhaust outlet are less than 538°C (1000°F),
+except for infrequent brief periods; therefore, low-heat
+appliance standards apply. Each generator set
+specification sheet provides exhaust temperatures.
+
+             22
+Exhaust System Installation                                  Rain cap. To prevent precipitation from entering the
+                                                             exhaust pipe, install a rain cap on vertical outlets. See
+3.4 Exhaust Outlet                                           Figure 5-5. In a climate where freezing is common, do
+                                                             not use a rain cap. Instead, extend the exhaust piping at
+ Outlet location. Engine performance and efficiency          least 610 mm (24 in.) beyond the roof line and create a
+ depend on the location of the exhaust outlet. Direct the    gradual U bend at the end to direct the exhaust outlet
+ exhaust outlet away from the air inlet to prevent exhaust   downward. Keep the pipe outlet at least 457 mm (18 in.)
+ gases from entering the air inlet and clogging the dry-     from the roof to prevent hot exhaust from igniting the roof
+ type air filter elements. Hot exhaust drawn through the     material.
+ radiator adversely affects engine cooling. Locate the       Note: Do not use a rain cap in areas subject to freezing
+ exhaust outlet to prevent exhaust fumes from entering a
+ building orenclosure.                                               temperatures.
+
+ Noise reduction. The exhaust outlet configuration affects   Generator set with enclosure. To avoid exceeding the
+ the apparent noise level for people or animals in the       engine manufacturer’s maximum allowable
+ vicinity. An upward-directed outlet seems quieter than      backpressure specification, enclosure tail pipe
+ one directed downward or horizontally. Additionally, a      extensions or attachments are not recommended.
+ 30- to 45-degree angled cut at the end of a horizontal
+ exhaust outlet pipe reduces turbulence at the outlet,               0.75 kPa (0.25 in. of mercury or 3.4 in. of water) to
+ thereby reducing the noise level.                                   backpressure calculations.
+
+3.5 Exhaust System Backpressure                                1. Select the exhaust silencer type for the
+                                                                   application—hospital, critical, residential, or
+ Exhaust backpressure limits engine power and excessive            industrial. See the silencer specification sheet for
+ backpressure causes serious engine damage. Excessive              definitions for each exhaust silencer type.
+ backpressure usually results from one or more of the              Confirm silencer type availability for your
+ following reasons:                                                generator set with your authorized
+                                                                   distributor/dealer, as some generator sets do not
+ ● The exhaust pipe diameter is toosmall.                          use all four types.
+ ● The exhaust pipe is too long.
+ ● The exhaust system has too many sharpbends.                     Example: Determine the silencer backpressure for the
+ ● The exhaust silencer is too small.                              recommended critical silencer on a 230 kW, 60 Hz
+ ● The exhaust silencer is not the correct design for the          diesel generatorset.
+
+    application.                                               2. Refer to the generator set specification sheet for:
+
+ Use the following procedure to verify that the installed          a. Engine exhaust flow at rated kW in m3/min.
+ exhaust system does not exceed the engine’s maximum                    (cfm)
+ exhaust backpressure limit as specified in the generator               Example: 57.5 m3/min. (2030 cfm)
+ set specification sheet.
+                                                                   b. Maximum allowable backpressure in kPa (in.
+ Exhaust System Backpressure Calculation Procedure                      of Hg)
+                                                                        Example: 10.2 kPa (3.0 in. Hg)
+ Determine the total backpressure by calculating the
+ effects of the individual exhaust system components           Installation and Operation Maintenance manual
+ and adding the results. Make calculations using either
+ English or metric units. Exhaust pipe references are
+ nominal pipe NPT (in.) sizes. The procedure shows an
+ example with italic text. Calculations relate to end inlet
+ silencers.
+
+ Note: When calculating backpressure drop for side inlet
+          silencers,use the end inlet values shown andadd
+
+            26
+                                                             4. Fuel System Installation
+
+  Comply with applicable state and local codes when          Storage. Because it is less volatile than gas or gasoline, diesel
+  installing any fuel system.                                fuel is safer to store and handle. Regulations for diesel
+                                                             storage tank placement are less stringent than the
+4.1 Main Tank                                                regulations for gas or gasoline storage. In some locations,
+                                                             large main tanks are permitted inside the building or
+  The main components of a typical diesel fuel system are a  enclosure.
+  main fuel storage tank, a day tank, fuel lines, and an
+  auxiliary fuel pump. See Figure 4-1.
+
+                                                             1     2  34
+
+13
+           12
+
+                                        9                    7  6                                           5
+
+                     11                                       8. Fuel supply line from main fuel tank to day tank
+                                                     8        9. Overflow line
+                                                             10. Foot valve
+                        10
+1. Injector return line                                      11. Main fuel storage tank
+2. Day tank vent                                             12. Fuel tank vent
+3. Day tank                                                  13. Tank filling inlet
+4. Auxiliary fuel pump
+5. Tank drain
+6. Electric fuel level control switch
+7. Fuel supply line from day tank to engine connection
+
+ Figure 4-1 Diesel Fuel System
+
+27                                                           Installation and Operation Maintenance manual
+                                                             Fuel system Installation
+
+4.2 Tank location                                            Provide easy access to fuel filters and sediment drains
+                                                             for regular and frequent service. Clean fuel is especially
+ Locate fuel storage tanks above ground or bury them         important to diesel engines, which have easily clogged
+ underground in accordance with applicable codes.            fuel injectors and pumps.
+ Figure 4-2 shows a commonly used above-ground
+ subbase tank contained in the generator set mounting
+ base.
+
+                                                  2                                                  4
+                    1                                                          3
+                                                             3. Subbase fuel tank
+ 1. Generator set skid                                       4. End view
+ 2. Side view
+                                                             Fuel alternatives. Most diesel engines operate
+   Figure 4-2 Subbase Fuel Tank                              satisfactorily on No. 2 domestic burner oil available in
+                                                             most parts of the US. If the site heating system is oil-
+Tank size.                                                   fired, consider supplying the engine with fuel from the
+                                                             same tank used for heating oil to reduce costs and to
+Codes requiring standby power often specify a minimum        ensure a continually fresh fuel supply for the engine.
+onsite fuel supply. Such requirements are included in        This practice necessitates that the fuel oil meets the
+NFPA 70, National Electrical Code, and NFPA 99,              engine manufacturer’s minimum requirements for wax
+Standard for Health Care Facilities. Diesel fuel             point, pour point, sulfur content, and certain number as
+deteriorates if stored for more than one year; therefore,    these factors influence cold weather starting and
+size the tank to ensure that regular generator set           generator set power output. When supplying multiple
+exercising will use the tank’s contents within one year. If  applications from the same main fuel tank, provide each
+there are no applicable code requirements, the               with a separate supplyline.
+manufacturer recommends a tank sized for eight hours
+of operation at rated load. Refer to the generator set          Installation and Operation Maintenance manual
+specification sheet for fuel consumptiondata.
+
+Tank venting. Vent the main fuel tanks to allow air and
+other gases to escape to the atmosphere without
+allowing dust, dirt, and moisture to enter the tank.
+
+Fuel expansion. Never fill the tank more than 95% full to
+allow for fuel expansion. On overhead main tanks, use a
+fuel shutoff solenoid to prevent hydraulic lock or tank
+overflow caused by excessive static head fuel pressures.
+
+          28
+ Fuel system Installation
+
+4.3 Day Tanks
+
+(100°F) and are subject to damage if operated with fuel temperatures above 60℃ (140°F), a day tank providing The
+terms day tank and transfer tank are interchangeable. Having a day tank adjacent to the engine allows the engine fuel
+transfer pump to easily draw fuel during startup and provides a convenient location to connect fuel injector return
+lines. See Figure 4-3. Connect a float-switch-controlled solenoid antiphon valve or a float valve to prevent siphoning
+fuel from the main storage tank if the main tank fuel level is above the day tank inlet.
+Tank size. Standard tanks are available in sizes from 55--1555 L (14.5--410 gal.) without integral electric fuel transfer
+pumps. Because engines are at least four hours of fuel consumption should be used to provide enough capacity to
+cool the fuel returning from the engine. If smaller day tanks are used, the generator set manufacturer may
+recommend installing a fuel cooler or routing engine fuel return lines to the main storage tank. See Figure 4-3.
+
+                                                                         3
+
+               1  2                                                                  4
+
+                                                     7
+                                                                               6
+
+                                                                    5
+
+12      11 10
+
+                                               98     7. Fuel shutoff solenoid
+1. Return line from fuel pump                         8. Day tank
+2. Return line from fuel injectors/fuel rack          9. Fuel supply line from day tank to engine connection
+3. Vent (to outside)                                 10. Filter
+4. Overhead main tank                                11. Flexible line
+5. Maximum 76 m (25 ft.), minimum 25 mm (1 in.)      12. Fuel pump
+6. Fuel supply line from main fuel tank to day tank
+
+Figure 4-3 Diesel Fuel System with Overhead Main Tank and Day Tank
+
+    29                                               Installation and Operation Maintenance manual
+                                                                Fuel system Installation
+
+Optional equipment includes fuel level gauges, manual priming pumps, float switches for pump control, float valves,
+rupture basins, and low level alarms. Remove the plastic shipping plugs and install metallic pipe plugs in all unused
+fuel tank ports to provide a liquid-tight seal. subject to fuel temperature deration above 38℃.
+
+ 4.4 Fuel Lines                                              injectors than the engine uses; therefore, a system has
+                                                             one supply line from the fuel tank and at least one
+ The following items describe fuel line selection and        return line from the fuel injectors. Size the fuel return
+ application. Never use the fuel piping or fuel line clamps  linesno smaller than the fuel supplylines.
+ to ground any electrical equipment.
+                                                             Route the return fuel line to either the day tank or the
+ Line type. Use Schedule 40 black-iron pipe, steel           main storage tank. Place the return lines as far away
+ tubing, or copper tubing for diesel fuel systems. Diesel    from the pickup or fuel dip tube as possible to prevent
+ fuel reacts adversely with galvanized tanks and piping,     air entry and to keep warm fuel from being
+ producing flaking sediment that quickly clogs filters and   reintroduced to the engine. If fuel lines are routed to
+ causes fuel pump and fuel injector failure. Ensure that     the day tank, note the day tank size requirements in
+ any flexible fuel lines used are approved for diesel fuel.  Section 4.3, Day Tanks.
+
+ Line size. Use the smallest diameter fuel line that still   A properly designed fuel return line is unrestricted
+ delivers enough fuel to the engine with an acceptable       and as short as possible, and it allows gravity return of
+ pressure drop of 6.9 kPa (1.0 psi). Using oversize piping   fuel to the storage tanks. In installations where gravity
+ increases the chance of air introduction into the fuel      return is not possible, obtain approval of the design
+ system during engine priming, which increases the           from the generator set supplier based upon the
+ potential for fuel pump damage and hard starting.           engine’s specifications before installing a fuel system
+                                                             with static head pressure on the return lines. Fuel
+ Flexible connectors. Use flexible connections spanning      return line restriction can cause engine hydraulic lock
+ a minimum of 152 mm (6 in.) between the stationary          or uncontrollable over speed on somesystems.
+ piping and the engine fuel inlet connection.
+                                                             doubles the horizontal and vertical distance limits of a
+ Return lines. A diesel system delivers more fuel to the     single engine- driven pump.
+
+4.5 Auxiliary Fuel Pumps                                     On engines using more than 38 L (10 gal.) of fuel per
+                                                             hour or when drawing fuel more than 1.8 m (6 ft.)
+ Primary, engine-driven fuel pumps typically develop         vertically or 12 m (40 ft.) horizontally, use an electric
+ a maximum of 48 kPa (7 psi) pressure and draw fuel          motor-driven positive displacement pump with a day
+ to approximately 1.2--1.4 m (4--5 ft.) vertically or 6 m    tank and float switch. Electrically connect the fuel
+ (20 ft.) horizontally. When the main tank is located a      pump to the transfer switch load side for maximum
+ greater distance from the engine or for a more              reliability. This type of pump can typically lift fuel 5.5
+ reliable fuel system, use an auxiliary pump alone or        m (18 ft.) or draw it horizontally up to 61 m (200 ft.).
+ in connection with a day tank. See Figure 6-3. Limit
+ auxiliary fuel pump pressure to approximately 35 kPa        Where vertical runs exceed 5.5 m (18 ft.) or
+ (5 psi).                                                    horizontal runs exceed 61 m (200 ft.), remote-mount
+                                                             the pump adjacenttothe fuel storagetank. This type of
+ Use a shutoff solenoid valve wired into the engine          installation allows these pumps to push fuel over 305
+ run circuit or a check valve to help keep the fuel line     m (1000 ft.) horizontally or more than 31 m (100 ft.)
+ primed. Install the check valve on the outlet side of       vertically and deliver adequate fuel for generator sets
+ the auxiliary fuel pump to minimize inlet restriction.      up to 2000 kW. Always connect a
+                                                             positive-displacement pump directly to a day tank
+ Auxiliary fuel pump options. On engines using less          and float switch to protect the engine fuel system
+ than 38 L (10 gal.) of fuel per hour (approximately         from excessive fuel pressures.
+ 100 kW or less), connect an engine starting battery-
+ powered electric fuel transfer pump in series with
+ the engine-driven transfer pump. Locate the electric
+ pump nearer to the fuel tank than to the engine. An
+ auxiliary pump located at the fuel tank approximately
+
+30                                                           Installation and Operation Maintenance manual
+5. Genset Operations
+
+5.1 General Instructions
+
+      Because of all major components and accessories of our company series diesel genset are from the
+world-renowned manufacturers, and the O.E.M manufacturer has rich assembling experience, advanced production
+technology and strict testing process before delivery, if the user is in full accordance with requirements in this operation
+manual, our company series diesel genset can ensure the long term normal use.
+
+      The diesel genset are equipped with an advanced electrical control system, mainly with the following types:
+MRS15/DSE7320 auto control system, and IG-NTC-BB /DSE8610/intelligent parallel monitoring system. With these
+systems, users can operate the diesel genset manually、automatically or monitoring. They all have auto fault alarm and
+protection functions. That is when the running genset has failure, The control system will automatically send out
+warning signals and even shut down to ensure the genset works under normal condition at any time and immediately
+take relevant treatment.
+
+5.2 Start the genset
+
+      The following steps particularly present the preparation works, initial start/stop and normal start/stop.
+
+5.2.1 Preparation before starting
+
+(1). Overall inspection
+
+Turn off switches on control panel before inspection.
+ Re-clean and inspect the genset room, ensure there is
+
+    no inflammable and explosive material is around and
+    ensure there is smooth air in and out.
+ Complete inspection to ensure correct, reliable and
+    non-aging phenomenon with the electrical and control part.
+
+Do not short circuit output electrode of the battery.
+ Check the reliability of the fasteners and throttling
+
+    system to ensure all the operating mechanisms are
+    flexible, portable and reliable. Inspect belts of Water
+    pump, battery charger and fan are in pretention
+    condition.
+ Clean the surface of the genset, ensure no leakage of
+    cooling liquid, fuel and engine oil.
+
+(2). Inspect engine oil level
+   Inspect and ensure the engine oil level is between the
+   highest and lowest level, and it is better closing to but
+   not exceeding the highest level.
+
+(3). Inspect fuel level
+    Check the diesel in the fuel tank, refuel it if necessary.
+
+Warning! Not to infuse unfiltered fuel into the engine.
+
+ Check and ensure there is no air in the fuel oil loop. If there is,
+    unscrew the bleed screw of the fuel filter, use manual
+
+31                                                               Installation and Operation Maintenance manual
+           pump pumping the fuel to the bleed screw and
+           injecting, tighten the bleed screw at last.
+
+Genset Operations
+
+   (4). Coolant level
+      It is better be 5cm under the covering cap to ensure
+      no blocking in the external of the radiator.
+
+   (5). Inspecting air filter
+      Check the indicator of air filter. Replace the air filter if
+      the indicator is red.
+
+     Important!
+
+      Running the engine without air filter is prohibited.
+   (6). Inspect electric quantity of the battery.
+
+      Should recharge to full condition if it can’t reach starting
+      requirements.
+
+     Important! Only use the fuel and engine
+
+                        oil recommended in this manual.
+
+5.2.2 Start the genset
+         The following steps can be used to debug/initial start the diesel genset which is equipped with MRS15 control
+
+   panel, or the initial start after a period of time’s breakdown of the genset failure. Regarding the details of MRS15
+   and other control systems, please refer to the next section of “Control Module Operation Guide”, or consult our
+   company.
+   (1). Starting genset
+
+       Finish all the inspection work before starting.
+       Connect the battery to the genset, first with positive pole, then with negative pole
+       Start diesel genset
+
+1.First press                                             2.Then press start
+Stop/Reset                                                button to start
+                                                          the engine.
+
+Warning! Load connection and operation should be conducted by qualified and experienced technicians
+
+Important! Start up with load is prohibited
+
+      If the genset can’t be started normally the first time, then it will try to auto start every 10 seconds. If it still
+can’t achieve normal start after 3 times’ consecutive start, the genset start failed. The genset should be stopped
+to check the reason for starting failure, or refer to the “Engine Operation Instruction” for getting more
+information. Before starting the diesel genset again, make sure the failure has been excluded.
+
+(2). Genset operation                                     Installation and Operation Maintenance manual
+    Check the unnormal noise or vibration of the genset
+
+     32
+ Check if there is leakage problem for the three liquid
+    ( coolant, fuel and oil) & air exhaust system.
+
+                                                          Genset Operations
+
+          Check if there is any unusual indication for the meter of control system, especially high water temperature or
+         low oil pressure, the oil pressure should be in normal condition after normal start the genset for 10 seconds.
+          Check the output voltage and frequency from the control panel. Because genset has been well adjusted in
+
+             factory, the output voltage of the genset should be in normal range. For genset with mechanical speed
+             governor, the frequency should be close to 52Hz under no-load condition; For genset with electronic speed
+             governor or ECM speed governor, the frequency should be close to 50Hz under no-load condition.
+          Adjustment should be conducted by a qualified electrician or technician, the output voltage of the alternator
+             can be adjusted by a potentiometer in the AVR which is in the terminal box of the alternator. For details,
+             please refer to “Alternator installation and maintenance manual”.
+          When using phase checker to inspect the phase, pay attention to connect the phase meter to one side of the
+             circuit breaker. The checking should be done by qualified technicians.
+          Every starting, stopping or one hour running, record the operating parameter of the genset one time.
+          Only after making sure that the electrical equipment allows with the power supply from the genset, under
+             the supervision of the distribution personnel, then the circuit breaker closing or ATS end distribution
+             operation can be done.
+          Load of genset can not exceeding the rated value.
+
+       Cautious! Running continuously under no-load condition
+
+                         For over half an hour or below 30% load is
+                      prohibited. This is to avoid the leakage of lube oil.
+
+       Danger! No dismantling any components of the
+
+                         genset when it is running.
+
+       Danger! Do not stretch hands to the area under
+
+                       fan cover or any place which has relative
+                       motion.
+
+       Warning! Don’t attempt to touch the surface
+
+                      of exhaust pipe, turbo charger, high
+                      temperature coolant or heater since
+                      there are possibilities of scalding people.
+
+5.3 Stop the genset
+
+5.3.1 Stop the Genset
+
+        1.Press                                           Installation and Operation Maintenance manual
+        Stop/Reset
+        Button to stop the
+        genset.
+
+43
+       Important! Without exceptional circumstance, the genset should not be running for about 5min
+
+                           without any load before stopping.
+
+ Genset Operations
+
+5.3.2 Emergent stop
+
+            Emergent stop the genset with anyone of the following problem:
+          Low engine oil pressure, failure light is red;
+          High temperature with cooling water, failure light is red
+          When genset rotate speed over 1650rpm (namely frequency meter indicates
+
+             over 55Hz)
+          When the genset has sharp and unusual knocking noise;
+          When parts damaged, and may cause damage to any component of the genset.
+
+          When the moving parts such as cylinder, piston, bearing bush or governor is stuck;
+          When the output voltage is over the full-scale reading in the meter;
+          When the fire, leakage of electricity or other natural hazard may happen or it is dangerous for the
+
+             genset and operation staff.
+            At this moment, press the emergency stop button, which will switch off genset and disconnect all load
+      from genset. At the meantime, the red “emergency stop” indicator lights. The button should be again
+      rotated out to relieve alarm signal.
+            When the genset is running normally or in the process of supplying power for the equipment, it is
+      suggested that do not press “Emergency stop” button if there is no special emergency happens.
+
+   5.3.3 After stop
+
+       Check if there is leakage of engine or genset room;
+       Shut down fuel valve
+       If the genset needs to stop using for a period, turn off the main control panel power switch.
+       Release all the fuel and cooling water, and regularly charge the battery in accordance with the
+
+          maintenance rule.
+       When the ambient temperature is below 5,after the genset stops, it must take antifreeze measures to
+
+          avoid the body and the water tank been frost and cracked.
+
+5.4 Start genset under cold environment
+
+      Preparation works must be done when the genset is started in cold environment. Using winter fuel which
+is applicable to local temperature (qualified brand). This will decrease the danger of emerging waxiness
+sediment in fuel injection system. When the ambient temperature is extremely low, we suggest using fuel
+heater which heats the coolant of the engine.
+
+     Important! Ensure to fill antifreeze to the cooling system.
+
+      Battery must be in good condition. Low temperature may reduce battery capacity. The larger capacity
+battery should be considered base on actual situation.
+
+44  Installation and Operation Maintenance manual
+6. Gensets Maintenance
+
+6.1 Diesel engine maintenance
+
+6.1.1 Cooling system
+
+            All our company’s standard diesel generator sets are equipped with recycles water cooling system with fan.
+      The whole system basically includes the following parts:
+
+             Water pump
+             Water pipe in engine body and gasket
+             Thermostat
+             Bypass pipe between thermostat and water pump
+             Radiator
+             Pipes and hose
+             Oil cooler
+            In some nonstandard generator sets, such as separate radiator gensets, the radiator will be replaced by heat
+      exchanger, expansion tank or remote water tank. If the remote water tank is installed in a high position, the
+      transition bank needs to be added to avoid the damage of heat exchanger caused by the high internal pressure,
+      meanwhile, all series of our company’s generator sets can add coolant filter which can:
+            1) Stop the impurity into the coolant and avoid the scale forming in the cooling system;
+            2) Improve the antirust protection capacity of the coolant
+            The dunghill on the surface of the radiator can reduce the cooling capacity largely. So it is necessary to wash
+      the radiator and keep it clean always.
+      (1). Coolant
+
+            Coolant has three functions:
+            1) Supply enough heat exchange capacity
+            2) Stop the rusting of the whole cooling system
+            3) Offer enough anti-frost protection
+            Coolant can be either mixture of water and antirust or mixture of water and antifreeze. The PH data of water
+      should be 6-8, so we suggest choosing pure water. Pls do not use water only for coolant.
+            In cold climate, the coolant should contain 40%-60% of antifreeze. When the proportion of antifreeze is 40%,
+      the freezing point can reduce to -25Centigrade. When the proportion is 60%, the freezing point can reach to
+      -56Centigrade. We suggest customer to choose 50% antifreeze (glycol) and 50% pure water as coolant and well mix
+      them outside before fill into the radiator.
+
+    Antifreeze content:
+
+    Temperature: -5℃ -25℃     -40℃  -56℃
+
+45  Proportion:  40%     40%  50% Installatio6n0a%nd Operation Maintenance manual
+                                                               Gensets Maintenance
+
+      More than 60% antifreeze is not recommended because it will reduce the anti-freezing protect capacity.
+Glycol is the first choice of antifreeze.
+
+      In warm climate above frozen point, the coolant should be mixture of antirust fluid instead of antifreeze. The
+best proportion of antirust and water is around 1:30, which will have antirust function and without influence of
+cooling of generator. After fill the coolant, start the machine to heat the engine and make the antirust distribute
+uniformity inside the engine. The diethylene glycol is recommended antirust.
+
+IMPORTANT! Do not mix any kind of antifreeze and
+
+                   antirust fluid together which will form lots
+                   of bubble and reduce the cooling capacity.
+
+IMPORTANT! Forbid to use Alcohol in cooling system.
+DANGEROUS! Antifreeze and antirust fluid is dangerous
+
+                   for human. Do not drink it. Don’t leave chance to
+                   them to touch skin and eyes. Operate according
+
+                     to the package instruction.
+
+(2). Coolant effluent
+
+      Before long term storage of generator sets, pls drain away the coolant. Make sure the machine is closed and
+cool down before this operation. Generally required to drain away all of the coolant in radiator, engine body, water
+pump (if have outlet), oil cooler (if have outlet), coolant heater (if have outlet), water filter. The different engine
+model has different water outlet position.
+
+(3). Coolant replacing
+
+      Coolant need to be replaced per half a year at least to avoid the deposition in cooling system. The other
+important reason to replace the coolant is avoid the increasing rust which may affect the additive validity and
+damage the water temperature sensor.
+
+IMPORTANT! When replacing the coolant, rinse the whole
+
+                  system by clean water. Only when the water
+                  flushed out is clean enough, and then starts
+                  to fill new coolant.
+
+WARNING! Make sure the engine is stopped and completely
+
+                  cool down before this operation. Unless
+                  emergency, do not open the water fill-in gap
+                  when the engine temperature is still high.
+                  Otherwise the steam or high temperature
+                  coolant may spout out.
+
+      Pls pay attention to the following items when add the coolant:
+      1) Don’t fill too fast, avoid the bubble isolation.
+      2) The liquid level should be located 5cm under the fill port plug welding point. After filling, pls start and
+
+         pre-heat the machine. Meanwhile inspect the liquid level.
+
+IMPORTANT: Keep the same content coolant as former.
+
+46  Installation and Operation Maintenance manual
+Gensets Maintenance
+
+(4). Clean the radiator exterior
+      Dismantle the protection cover of the radiator. Wash the radiator with clean water and neutral detergent.
+
+Choose the soft brush as tool. Be careful, do not damage the heat sink.
+IMPORTANT: Do not use the high-pressure water pipe to clean the radiator.
+
+6.1.2 Lubricating system
+
+(1). Lubrication oil
+
+The main function of lubrication oil is supply the long lasting protection oil film between moving parts of
+
+diesel engine to reduce the attrition and abrasion. Meanwhile, it can prevent the corrosion in the parts surfaces.
+
+Cylinders in high temperature and bearing are heavily reliant on the lubrication oil film. Lubrication oil is also a
+
+very important coolant for lots of engine parts.
+
+Pls choose suitable lubrication oil described in the following table:
+
+ Lub.Oil grade            standard  Viscosity index  Remark:
+                                                     CCMC - Euro Luboil Quality standard
+D5，D4                      CCMC           SEA        APT- American Petroleum Institute Quality
+CE，CF                        API          SEA        standard
+CF-4，CG-4                    API          SEA        SEA - standard from Society of Automotive
+                                                     Engineers for temperature / viscosity.
+                                                     Like15w/40 etc…
+
+IMPORTANT! Do not start or operate the engine when
+open the cap of oil, avoid the spraying.
+IMPORTANT! Using the lubricant which doesn’t meet
+
+                  the Specifications may lead to the mis-
+                  operation and reliability deterioration.
+IMPORTANT! Using the wrong type or low grade lubricant
+                  will cause the warranty unavailable.
+WARNING! Mix different specifications or
+                 different brands of lubricants is forbidden.
+
+(2). Lubrication oil and oil filter replacing
+
+      Renewal of oil must comply with the recommended
+      change interval. While replacing the oil,
+      do replace the oil filter.
+      1) Pump extracts lubricant;
+      2) Clean filter mount, avoiding the dirt into
+      the engine when install the new filter.
+
+IMPORTANT! Hot lubricant will hurt the skin, Pls avoid to touch it.
+
+      3) Turn off the bottom plug, drain off the lubricant; Screw the bottom plug, replace the filter.
+      4) Fill lubricant into the new filter. Coat some lubricant in the gasket, screw the filter to the engine by hand
+until gasket touches the base, and then tighten more half circle.
+      6) Add the lubrication to suitable level
+      7) Start the generator, check if the oil pressure is normal, and any leak around the filter.
+
+IMPORTANT! Add the lubrication and make sure the level is between the Max and Min mark.
+
+47                                                   Installation and Operation Maintenance manual
+                                                                   Gensets Maintenance
+
+6.1.3 Fuel system
+
+            Please choose the qualified fuel according to the following instruction. Please make sure of the cleanness
+      when refueling and fuel system operation. Any work involving injection pump or injector need to be carried out by
+      a professional technician. Otherwise, the engine warranty will expire!
+
+      WARNING! When operating in the fuel system, you must make sure that the engine has cooled down. Fuel
+                     spilled on hot surfaces or electrical components may cause a fire.
+
+            The fuel system of standard configuration generator, including the main components: the base tank, fuel
+      pump, fuel oil filter, manual oil pump , fuel injectors and related pipeline.
+
+      (1). Fuel specification.
+
+            Choosing the recommended fuel is vital important for environment and reliability of operation.
+            Fuel should conform to Chinese and International commercial oil standards, Such as:
+            -- EN590 (according to China nation environment and cooling requirements)
+            -- ASTM-D975-No 1-D, 2-D
+            -- JIS KK2204
+            Sulfur content: According to the laws of the different countries, if the sulfur content exceeds 0.5% of the total
+
+                               weight, it should be appropriate to shorten the oil change interval.
+            Customer must use the fuel recommended in the operating manual. For diesel engines, the use of low quality
+      fuel may render the control rod cement and over-speed rotation of the engine, resulting generator sets damage or
+      serious personal injury. Poor quality fuel will shorten the maintenance cycle, increasing maintenance costs; reduce
+      the service life of the unit normal.
+            For Chinese users who are not in frost areas, it is recommended using 0# light diesel. In other areas, pls chose
+      better quality diesel with low temperature resistance.
+            IMPORTANT! There is a risk of fire and explosion
+
+                              when refueling, no smoking.
+            IMPORTANT! Do not let the fuel overflow, seal the
+
+                              fuel cap safety.
+            The water in the fuel can cause corrosion to metal parts
+      of the fuel system, and make bacteria and micro-organisms
+      grow in the tank easily, leading to the filter blocking.
+      Furthermore, in the cold weather water will freeze and influence
+      normal working of the fuel system. The particulate impurities may block the key part like fuel pump, then impact
+      the normal fuel supply /or damage generator.
+            When the generator sets keep long time working or the fuel moisture content is relatively large, it is
+      recommended to install oil-water separator by the final user.
+            All model generators of our company can add oil-water separator according to customer’s requirements.
+      Oil-water separator is not the standard configuration. User could list this special requirement when ordering
+      generator.
+
+      IMPORTANT! Must be sure that no water or any other impurities in the fuel into the engine.
+
+48  Installation and Operation Maintenance manual
+Gensets Maintenance
+
+           (2). Replace the fuel filter
+
+            Keep it clean! Do not let any dirt into the fuel system.
+
+     WARNING! To avoid fuel spilled on the hot surface and cause a fire, replacing the fuel filter must be carried out
+
+                       in the cooler conditions.
+
+            1) Remove the filter. Coat a little oil on the new filter gasket. Hand screw on the filter so that the gasket and
+      seat contact. Then tighten more semi-circle, do not screwed more. Exhaust air from the fuel system.
+
+            2) Start the machine, check for leaks.
+
+      (3). The fuel injection pump
+
+            The fuel injection pumps used in our company diesel generator sets are of superior quality and reliable
+      performance, which can ensure long term operation.
+
+      (4). Nozzle
+
+            The function of the nozzle is:
+            To equally distribute fuel for reliable ignition and combustion
+            --To directly inject the fuel into the combustion chamber, and to provide the best mix of fuel and air. The
+      injection pressure can be adjusted by the spring in advance.
+
+      (5). Exhaust system
+
+            If there is air in the fuel system, it may affect the generator sets normal start and running. The air exhaust of
+      the fuel system can be processed according to the following method:
+
+            Check and make sure that there is no loose with fuel line connector. Loosen the exhaust screw on the fuel
+      filter, press the manual pump until no bubbles in the overflowed fuel, then tighten the screw. Pump the fuel 15-20
+      times continually, check the leaks.
+
+    1-exhaust screw              2- manual fuel pump
+
+6.1.4 Intake and exhaust system
+
+(1). The air intake system
+
+The air intake system is an extremely important part of the engine installation. It has a direct and important
+
+impact for power output, fuel consumption, air exhaust and service life of the engine. The design and installation
+
+of the air intake system must guarantee that the engine can have clean and dry cold air with minimal resistance,
+
+and have reliable ventilation and durability.
+
+The intake system is mainly composed of the following parts:
+
+49                                             Installation and Operation Maintenance manual
+--Intake pipe
+
+                                                                  Gensets Maintenance
+
+      --Air filter
+      Wherein the installation position of the intake pipe has the following
+      requirements:
+      ---Dust concentrations is as little as possible
+      ---The temperature is as closer as possible to the ambient
+      ---Water or other substances can not enter
+      Must avoid the intake of exhaust air and hot air into the intake system
+      The design and installation of the intake system should guarantee the fuel burning, engine body cooling and
+generator room ventilation.
+      our company series diesel generator sets are fitted with dry paper type air filter which comes with a
+resistance indicator that can indicate the blockage of the filter. Every time before starting the machine, please
+check the resistance indicator. When you see the red flag is completely exposed from the window, please replace
+the air filter immediately. The old filter should be replaced for scrap processing and can not be re-use any more.
+
+WARNING! When replacing the air filter, be careful to avoid the dirt drop into the air intake system.
+
+(2). Exhaust system
+
+      The design and installation of the exhaust system should consider the following aspects:
+      --To ensure that the back pressure of the entire exhaust system is not higher than the allowable value.
+      --Support the exhaust system and avoid the exhaust manifold and turbocharger pressed by longitudinal and
+lateral force.
+      --Reserved extra space for thermal expansion and contraction (especially when the exhaust pipe is over 10
+meters in length, the extra space should be determined by computing the telescoping amount and take the
+appropriate installation measures)
+      --Enough space for vibration
+      --Reduce exhaust noise
+
+IMPORTANT! The back pressure of the exhaust system must be kept within a predetermined limit.
+
+      Standard back pressure data and the calculation method of the exhaust backpressure can be consulted from
+our company agency or contact our company directly.
+
+      High back pressure may cause:
+      --Output power loss
+      --Fuel economy deterioration
+      --Exhaust temperature rising
+      our company series generator sets choose heavy-duty industry silencer which works to absorb noise through
+sound absorption bush fitted inside the muffler, and the reduction of noise range is wide.
+      Plus the back pressure value of muffler and exhaust pipe to get the back pressure value of the whole system.
+      If install more than one unit generator sets, do not share one exhaust flue for these units.
+      Use the bellows pipe to separate the exhaust pipe and turbocharger which has three functions:
+      --Isolate the vibration and weight of the exhaust duct from the engine.
+      --Compensate the thermal expansion of the exhaust duct.
+      --Compensate the side-sway of the pendulum movement when generator sets startup and shutdown, if the
+generator sets are mounted on anti-vibration base.
+
+WARNING! Rain or condensation water into the diesel engine will cause serious damage. Therefore, install a
+
+                 waterspout in the long exhaust pipes and the position should be as close as possible to the diesel
+                 engine.
+
+50             Installation and Operation Maintenance manual
+                               Gensets Maintenance
+
+6.2 Alternator maintenance
+
+6.2.1 Inspection before start
+
+(1). Earthing
+
+      The alternator is unearthed from the factory, and it must be properly earthed according to the site
+regulations.
+
+DANGER! Incorrect earthing and protection will result in loss of life and personal injury.
+
+2. Reconnection
+
+      Most alternators can be re-wired to have different output voltages. For the reconnection method, please refer
+to “Alternator installation and maintenance manual”. Before changing the voltage, check whether other
+components are suitable for new voltage, such as power-off switch, current transformers, cables and ammeter,
+voltmeter, etc.
+
+3. Insulation check
+
+      When start the generator sets which is not working for a long time, first of all, check the resistance of the
+generator coil. In this case, the automatic voltage regulator (AVR) and all control lines should be disconnected.
+Disconnect the wiring between midpoint and ground, measure the resistance between the terminal and the
+ground with a 500v megger of similar instrument. The insulation resistance of machine-to-ground should be more
+than 2MΩ. If the data is less than 2 MΩ, the drying treatment must be done to the coil.
+
+      Detailed test steps can refer to “Alternator installation and maintenance manual”.
+      7.2.2 Maintenance considerations:
+      It is recommended that the user do regular inspection and cleaning to the generator and all attachments.
+      Test the coil insulation before the first use as per the steps which are mentioned in “Alternator installation
+and maintenance manual”. If the alternator will be stored for long period, please inspect the winding coil
+insulation every 3-6 months according to the local humidity. It is recommended that in the high humidity areas,
+the user can install the space heater to keep the alternator dry. This will be helpful to reduce the failure rate and
+ensure the normal service life.
+      The alternator inside and outside should be cleaned on a regular basis, and the clean frequency depends on
+the local environment. When clean the alternator, follow these steps: cut off all the power, wipe all of the dust, dirt,
+grease, water and any liquid, also the ventilation net. Because once these things drop into the coil, the overheating
+or insulation destruction will happen. It is better to clean the dust and dirt by vacuum sweeper. Do not use the
+inflatable or high pressure water jet.
+      The “Alternator installation and maintenance manual” provides more detailed maintenance information and
+guidance to find fault.
+
+WARNING! Incorrect installation, operation, maintenance or replacement of parts will result in death or
+
+                 serious injury or damage to the equipment. The service personnel must have qualifications of the
+                 electrical and mechanical service.
+
+DANGER! Electric shock can cause serious injury or even death.
+
+IMPORTANT! During the electrical wiring, it is strictly forbidden to connect the ground line and generator
+
+                 midline directly.
+
+51                             Installation and Operation Maintenance manual
+ Gensets Maintenance
+
+6.3 Battery instruction and maintenance
+
+      WARNING! There is a danger of fire and explosion.
+
+      Open frame or sparks are forbidden near the battery.
+      WARNING! Never mistake the positive and negative terminals
+      of the battery, otherwise it will lead to sparks and explosions
+      WARNING! The battery electrolyte contains extremely corrosive
+      sulfuric acid. During the maintenance of battery, the operator
+      should wear acid resistant aprons and wear a mask or protective
+      goggles. When add the electrolyte, please slow down and prevent
+      against splashing. Once the electrolyte is accidentally splashed on the skin or clothing,
+      wash immediately with plenty of water.
+
+6.3.1 Connect and disconnect
+
+            First, connect the red wire (+) to the battery positive pole (+), then connect the black wire (-) to the battery
+      negative pole (-).
+
+            When disconnect the battery, disconnect the negative pole (-) (black wire) firstly, and then disconnect the
+      positive pole (+) (red wire).
+
+6.3.2 Cleanup
+
+            Keep the battery dry and clean. Oxides and dirt on the battery and terminals will cause a short circuit, the
+      voltage drop and the discharge, particularly in wet weather. Clean the battery terminals and cables with a brass
+      brush to remove the oxides. Tighten the cable connector and coat with a protective grease or Vaseline at the
+      joints.
+
+6.3.3 The battery charging
+
+            our company series generator sets are equipped with maintenance-free battery and battery float charger on
+      the control panel. If the generator sets are not used for a long time or first starting, the user should measure the
+      battery voltage. If the voltage is too low, the user should charge the battery with the battery float charger.
+
+            The power supply of battery float charger is standard single phase mains voltage (AC220v). Its main function
+      is to avoid the excessive discharge when the generator sets is not used for a long time which will cause the battery
+      damage or start failure. The user only needs to connect the AC220V single phase mains with the controller
+      connection terminal, no need to add any other battery charger. The advantage is that the user only need to
+      connect the power supply correctly and there is no need to do any additional maintenance of battery. Moreover,
+      due to its unique way of charging and comprehensive protection of over-current and over-voltage, it will not cause
+      any damage to the battery when charging with the standard AC220V voltage. When generator sets start
+      successfully, the electric control system will disconnect the float circuit automatically. This plays a better protective
+      effect on the charger and the battery at the same time.
+
+52  Installation and Operation Maintenance manual
+                                                                      Gensets Maintenance
+
+6.4 Heater
+
+   There are three types of heaters for generator sets:
+   ---Water jacket heater: It is used to heat the coolant automatically when the heater is connected with single phase
+
+      state power correctly. When the generator sets is in standby mode, the device can automatically detect the
+      coolant temperature and start to heat once the temperature is below the set limit. Until the temperature is raised
+      to about 50 centigrade, it will automatically stop heating. The water jacket heater must be installed for possible icy
+      area. The power of the heater is 220V AC mains.
+
+      NOTE: Be sure to stop the water jacket heater during the generator sets operation. Otherwise it may burn out.
+                our company has already designed the control functions for our installed heaters which can make sure
+                the power automatically cut off when the generator sets start to work.
+
+      NOTE: The manual maintenance valve on the heater pipeline should be open.
+
+   ---Anti-condensation heater: When the generator sets are used in the high ambient humidity, the anti-condensation
+      heater needs to be installed in the alternator to avoid the insulation performance reduction caused by the internal
+      condensation. Generally the power supply is generator battery.
+
+   ---Oil heater. It is used to heat the lubrication oil when the Oil Heater is connected with 220V Single phase state
+      power. When the generator sets is in standby mode, the device can automatically detects the oil temperature and
+      start to heat once the temperature is below the set limit. Until the temperature is raised to about 40 centigrade, it
+      will automatically stop heating. The lubrication heater must be installed for extremely cold area. The power of the
+      heater is 220V state power.
+
+53  Installation and Operation Maintenance manual
+7.Maintenance Plan
+
+      Correct maintenance is the necessary protection for long-term trouble-free operation and normal power supply.
+Therefore, all users should maintain the diesel generator sets according to the following steps and content.
+
+     Note: The maintenance content for different types of generator sets may be slightly different. This section is for
+
+                reference only. For more details, please refer to the “Engine operation manual” and “Alternator
+                installation and maintenance manual”.
+
+7.1 Routine maintenance
+
+7.1.1 Before each start
+
+1). Clean the surface
+2). Check the coolant level
+The coolant level should be as close as possible to 3cm below flap welding surface, and it is not recommended to
+add too much.
+3). Check appearance of radiator core and intercooler.
+
+    If the radiator and intercooler is too dirty, please remove the protection device and wish it with a low
+    concentration of detergent. Please be careful not to spoil the sheet above.
+
+WARNING! Do not use high-pressure water to rinse and Install it correctly once finish washing.
+
+4). Check the air filter blockage.
+   If the clogging indicator is in the red zone, please replace the filter immediately when the generator stops. After
+   replacing, press the red button to reset the indicator. The replaced filter does not allow reuse.
+
+IMPORTANT! If the generator sets have been kept on working, the filter should be checked every 8 working
+
+               hours. Before the indicator shows in the red area, do not move it.
+
+5). Check the lubrication oil level.
+
+IMPORTANT! Make sure the oil level is between the maximum and minimum of the dipstick scale value.
+
+Check the oil level every 8 working hours if the generator set continuous working.
+
+IMPORTANT! The used filter can not be reused!
+
+   6). Check whether the control system electrical connection is loose or not.
+7.1.2 After running
+
+      1). Carefully check and tighten the rotating parts bolts, especially the connecting bolts of fuel pump, water pump,
+      pulley and fun, and tighten the anchor bolts.
+      2). Check fluid (coolant, fuel, oil) leakage, clean-up if necessary.
+      3). Exclude the simple breakdown and irregularities in operation.
+      4). Clean up the dust on the air filter element.
+      5). Check the lubrication level; if necessary, add equal quality oil which can meet the technical requirements.
+      6). Check the coolant level; if necessary, add some pure water.
+      7). Check whether the electrical connection of the control system is loose or not.
+      8). Comprehensively clean the surface of the whole generator sets.
+
+7.2 Every 200-400 working hours
+
+      Besides the above maintenance projects, add the following:
+
+54                                             Installation and Operation Maintenance manual
+1). Check if the battery is abnormal.
+2). Check the filters (water, oil, fuel); replace it if necessary.
+
+                                                                                       Maintenance Plan
+
+3). Check and adjust fan belt tightness.
+4). If necessary, add or replace the coolant in radiator and engine body.
+5). Check if the wiring thread of the alternator and electric control parts is solid.
+6). Replace the oil.
+
+IMPORTANT! After the first 50 working hours running of a new generator set, do replace all of the oil and
+
+                 filters (The oil grade is not lower than the API-CE standard)
+
+7). Replace the oil filter and bypass filter.
+   Use special tools to remove the filter. Ensure that full fill the oil to the new filter to drain the air, and then screw
+   it on by hand, once come into contact with the gasket, tighten 3/4 turn more. Start the generator sets and
+   check whether there is leakage.
+
+8). Replace the air filter and fuel filter
+   Use special tools to remove the fuel filter. Lubricate the liner and screw the new filter full-filled of clean diesel.
+   Once come into contact with the gasket, screw 1-2 turns more.
+
+Be careful! Can not have any dust entering the fuel system.
+
+WARNING! The fuel filters can be replaced after the generator set has cooled completely, in order to avoid fire
+
+                 caused by diesel spilled into the drain pipe.
+
+      9). Check and adjust the valve clearance (different engines have different schedule of valve clearance adjustment,
+          Please refer to “Engine operation manual”)
+
+7.3 Every 800 working hours
+
+      1). If possible, thoroughly remove the accumulated sludge in the diesel tap.
+      2). Check if there is any leakage in the inlet/outlet pipe of the turbocharger.
+      3). Check if there is any damage of the pipe connection fasteners, if necessary, replace and fasten the new ones.
+      4). Check the fuel injection pressure and atomization, if necessary, clean the injector coupled parts, re-adjust the
+
+         fuel injection pressure; replace the default fuel injector nozzle.
+      5). Check and adjust the fuel injection pump advance angle, replace the injection pump oil.
+      6). Clean the fuel tank and pipes.
+      7). Clean the oil pan, oil filter.
+      8). Inspect and tight rod bolts, main bearing bolts, cylinder head bolts.
+      9). Check the battery electrolyte, if necessary, add some.
+      10). Check proofread instrument.
+      11). Check and adjust the excitation circuit.
+
+7.4 Every 1200 working hours
+
+      1). Complete all of the checking works of every 800 working hours.
+      2). Check and adjust valve clearance (different engines have different schedule of valve clearance adjustment,
+
+         Please refer to “Engine operation manual”).
+
+     IMPORTANT! Stop the generator set when checking.
+7.5 Per 2500hours or as needed
+
+      1). Complete all works of every 1200hours.
+
+56                                                                  Installation and Operation Maintenance manual
+2). Check the injection nozzle.
+   The tightening torque of injection nozzle is 50N.m, for turning it is 15-20N.m. If necessary, replace the nozzle.
+
+8. Troubleshooting Guide
+
+IMPORTANT! Just the professionally trained qualified engineers and technicians can check the injection
+
+                 system.
+
+3). Check the turbocharger work situation and do a comprehensive inspection of diesel engine and its accessories
+   by professional engineer.
+
+8.1 Diesel engine                                  Approach:
+                                                   A) Charging up accumulator, replace accumulator if
+  8.1.1. Engine start failure
+                                                        necessary.
+    Reason:                                        B) Exclude any disconnection/poor contact failure, check
+    A) Lack of battery charging
+    B) Control circuit poor contact/circuit break       connector oxidation and change it if necessary. Clean
+    C) Control module failure                           oxide on the surface.
+    D) Start relays failure                        C) Replace the control module
+    E) Start motor failure                         D) Replace the starter relay
+    F) Any malfunction of the start circuit        E) Contact with authorized personnel
+                                                   F) Check all the other parts of the start circuit.
+
+8.1.2. Engine start difficult or can not start, exhaust pipe smoke
+
+Reason:                                            Approach:
+A) Start motor speed is too low                    A) Refer to “can not start the engine” section.
+B) Fuel relay failure                              B) Repair /replace the fuel relay.
+C) Wrong use of the cold start device              C) View the user book to check how to operate the cold
+D) Fuel filter blockage
+E) Air exist in the fuel system                         start system.
+F) Suction fuel duct blockage                      D) Replace the fuel filter
+G) Air intake system blockage                      E) Vent the air from fuel filter
+H) Water in fuel                                   F) Clean the duct
+I) Use the wrong type or brand of the fuel         G) Clean the intake system
+J) Injection pump inlet and return pipe            H) Replace the fuel and install the oil-water separator.
+                                                   I) Replace the fuel and try to start the engine
+     connector is loose                            J) Tighten the pipe connector.
+K) Fuel pump failure                               K) Check /repair fuel pump, if necessary, replace it.
+L) Fuel supply timing wrong                        L) Check fuel injection pump data and adjust.
+
+      57                                                           Installation and Operation Maintenance manual
+ M) Valve timing wrong                            M) Adjust to the required data
+ N) Exhaust duct obstruction                      N) Inspect the exhaust pipe is blocked or not.
+
+Troubleshooting Guide
+
+8.1.3. Engine start difficult or can not start, exhaust pipe no smoke.
+
+Reason:                                           Approach:
+A) No oil in the fuel tank                        A) Add fuel
+B) Stop solenoid failure                          B) Check electromagnet, replace it if necessary.
+C) Fuel delay failure                             C) Repair /Replace the fuel relay.
+D) No oil spray from injector                     D) Loose the injection pump hose, start the engine at
+
+E) Oil pump suction pipe joints loose                  the same time, check whether the fuel overflow
+                                                  E) Tighten all of the filters pipe joints between the fuel
+F) Fuel filter blocking or suction tube
+     obstruction                                       tank and fuel pump.
+                                                  F) Replace fuel filter, Check the fuel hose non-blocking
+G) Intake or exhaust system obstruction           G) Check the intake and exhaust system has
+H) Fuel pump failure
+                                                       non-blocking
+                                                  H) Check/repair fuel pump, replace it if necessary.
+                                                  I) Check/ clean or replace the fuel injector
+
+I) Injector hole obstruction
+
+8.1.4. Engine can start but can not keep running
+
+Reason:                                           Approach:
+A) Air exist in the fuel system                   A) Vent the air out from the fuel system
+B) Fuel relay failure                             B) Repair/replace the fuel relay
+C) Fuel system leak or blockage                   C) Check the fuel line
+D) Fuel filter blockage                           D) Replace fuel filter
+E) Using the wrong type or grade of fuel          E) Replace the fuel
+F) Water in fuel                                  F) Replace the fuel and install the oil-water separator
+                                                  G) Clean intake line
+G) Intake system blocking
+
+8.1.5. Black smoke                                Approach:
+ Reason:                                          A) Check intake /exhaust system have a non-blocking
+ A) intake /exhaust system blocking               B) Check/adjust or replace injector
+                                                  C) Check the start system
+ B) injector fault                                D) Replace the fuel
+ C) cold start system failure                     E) Check the exhaust pipe is blocked or not, check the
+ D) using wrong type or brand of fuel
+ E) exhaust duct obstruction                           pipe size is correct or not.
+                                                  F) Adjust the valve clearance
+ F) wrong valve clearance                         G) Check the return line non-blocking
+
+        58                                                        Installation and Operation Maintenance manual
+G) return pipe blocking
+
+                                             Troubleshooting Guide
+
+8.1.6. Take the blue smoke or white smoke    Approach:
+ Reason:                                     A) Replace the lubrication oil and filters and make sure
+ A) Using the wrong type of lubricant
+                                                  to choose the correct type of oil.
+ B) Cold start system malfunction            B) Install the cold start device, inspect, repair or
+
+ C) Excessive engine lubrication oil              replace it if necessary.
+ D) Turbocharger seals and bearing wear      C) Check the oil level
+ E) Using the wrong type or grade of fuel    D) Repair /replace turbocharger
+ F) Go over the engine overhaul deadline     E) Replace fuel
+ G) Water leak of the cylinder head          F) Engine overhaul
+                                             G) Inspect cylinder head and gasket, replace it if
+
+                                                  necessary.
+
+8.1.7. Engine can not reach to rated speed   Approach:
+ Reason:                                      Reduce the load
+ A) Overloaded too much                       Check the speed by handheld or digital
+ B) Tachometer mistake
+                                                  tachometer
+ C) Suction tube obstruction                  Check the inlet non-blocking, replace it if necessary.
+                                              Check/adjust the governor
+ D) Government failure or improper settings   Check/adjust the governor
+ E) Government mix speed is set too low       Replace the fuel, install oil-water separator
+ F) Water in fuel
+
+8.1.8. Engine can not be shut down           Approach:
+ Reason:                                     1. Exclude any disconnection /poor contact failure,
+ H) Poor contact / open circuit
+                                                  inspect the connector for oxidation, and clean it if
+ I) Controller stop button failure                necessary.
+ J) Stop solenoid failure                    2. Replace/repair controller stop button
+ K) Fuel return pipe blocking                3. Check /replace the stop solenoid
+                                             4. Check the return pipe non-blocking, distorting or
+                                                  depression.
+
+59                                           Installation and Operation Maintenance manual
+Troubleshooting Guide
+
+8.1.9. Engine output power shortage
+
+Reason:                                           Approach:
+ Overload too much                               A) Reduce the load
+ Decline of power caused by high altitude        B) Correct the power output when the altitude is more
+ High ambient temperature
+                                                       than 1000meters.
+ Fuel duct obstruction                           C) Correct the power output when the temperature is
+ Intake or exhaust system blocking
+ Air exist in fuel – air bubbles in fuel system       over 40Centigrade
+ Return pipe blocked or the fuel tank with       D) Inspect the fuel system non-blocking
+                                                  E) Inspect the air intake and exhaust system have a
+     poor ventilation
+ Using the wrong type or grade of fuel                non-blocking
+ Injection pump failure                          F) Vent the air from fuel, tighten the pipe connector
+
+                                                       and filter.
+                                                  G) Check the fuel return system had non-blocking
+                                                  H) Replace the fuel
+                                                  I) Check /replace the fuel injection pump
+
+8.1.10. Low oil pressure                          Approach:
+ Reason:                                          J) Check for lubricant leaks. Add or emission lubricants.
+ 1. lubricants bit inappropriate                  K) Check the oil pressure meter /sensor
+                                                  L) Replace oil, choose the correct grade
+ 2. oil pressure meter /sensor failure            M) Replace the oil filter
+ 3. wrong oil grade
+ 4. oil filter blocking
+
+8.1.11. High water temperature                    Approach:
+ Reason:                                          A) Add coolant
+ O) Coolant level is too low                      B) Clean the radiator according to the instruction, repair
+ P) The radiator is blocked or damaged
+                                                        it if necessary.
+ Q) Radiator hose depression or obstruction       C) Check the hose, replace if necessary.
+ R) Fan drive belt slack
+                                                  D) Check the tension of the belt, tight if necessary.
+ S) Lubricants bit inappropriate                  E) Add or emission lubricants. Check the oil dipstick scale.
+                                                  F) Inspect/repair the water temperature meter. Replace if
+ T) Thermometer failure
+                                                        necessary.
+ U) Water temperature sensor failure              G) Check /repair the water temperature sensor
+ V) Fan damaged                                   H) Replace the fan
+ W) Water pipe obstruction                        I) Check and clean the water pipes
+ X) Water pump failure                            J) Check/repair the water pump
+ Y) Thermostat failure                            K) Check/repair the thermostat
+
+60                                                Installation and Operation Maintenance manual
+                                                       Troubleshooting Guide
+
+8.1.12. Engine running is unstable
+
+Reason:                                     Approach:
+ Fuel pipe obstruction                     a) Check /replace the fuel pipe
+ Fuel pump failure                         b) Check/repair fuel pump, replace if necessary
+ Fuel filter is dirty                      c) Replace the fuel filter
+ Governor is set incorrectly               d) Adjust /replace governor
+ Injector failure                          e) Check /adjust or replace injector
+ Fuel tank ventilation blocked             f) Clean-up / install the ventilation tube
+ Air exist in fuel system                  g) Vent the air from fuel
+ Air filter blocked                        h) Clean /replace air filter
+ Valve clearance is incorrect              i) Inspect /adjust valve clearance
+ Lubricants excessive, or use the wrong    j) Check /adjust the amount of oil or replace it.
+
+     grade/brand of oil.
+
+8.1.13. Engine vibration
+
+Reason:                                     Approach:
+ Injector fault                            A) Check /repair injector
+ The governor is set incorrectly           B) Adjust / replace governor
+ Engine assembly fault                     C) Contact with authorized personnel
+ Injection pump failure                    D) Contact with agency to repair the pump
+ Flywheel housing, flywheel concentricity  E) Contact with agency
+
+    doesn’t meet the requirements
+
+8.2 Alternator                                         8.2.3. Output voltage is too high
+
+  8.2.1. No voltage output when running
+
+      A. Check the connection of AVR F1-F2 is correct  A. Check whether the engine speed is too high or not.
+and reliable.                                          B. Check/ adjust the settings of AVR
+
+      B. Check the outlet is correct                   9.2.4. No-load voltage is too low
+      C. Check the remanence voltage, magnetized if
+necessary                                                    A. Check the engine speed is too low
+      D. Check the fuse in control box is normal             B. Check the settings of AVR
+                                                       9.2.5. Load voltage is too low
+  8.2.2. Output voltage is instable
+                                                             A. Check the engine speed
+      A. Check the speed of the unit is stable.              B. Check whether it is overloaded or not.
+      B. Check the settings of AVR is correct                C. Check/ adjust the settings of AVR
+
+8.3 Electric control
+
+  8.3.1. Generator sets don’t start when press down the start button.
+
+      A. Check whether any loose happened in the circuit or not, whether the controller is good or not.
+      B. Check any malfunction indication, repair the faults and reset the corresponding fault information.
+      C. Check that the emergency stop button is relaxed.
+
+61                                                     Installation and Operation Maintenance manual
+   D. Check the battery voltage. If the voltage is too low, recharge the battery to full. If the voltage is normal, please
+
+Troubleshooting Guide
+
+   check whether the voltage signal is sent to every control units step by step according to the circuit diagram, such
+       as the throttle solenoid valve and starting motor etc…
+
+8.3.2. Generator sets can not start even the start motor is workable
+
+   A. Check the fuel level and ensure that the tubing is properly connected
+   B. Check the fuel relay abnormal
+   C. Check the fuel delivery system if there is air and clogged
+   D. Check the air filter is blocked or not
+   E. In cold regions, ensure the machine is preheated before starting.
+8.3.3. High water temperature fault alarm/shutdown
+
+   A. Check whether it is overloaded
+   B. Check the radiator is blocked
+   C. Check the fan belt tightness
+   D. Check the coolant level after the machine is completely cooled down.
+   E. Check whether the water temperature sensor is damaged or not
+   F. Check whether the thermostat valve is correctly opened
+   G. Check whether the gap between the pump and radiator is correct.
+   H. Confirm the temperature of the generator room is not higher than 40centigrade
+8.3.4. Low oil pressure alarm / shutdown
+
+   A. Check the oil level
+   B. Check the oil pressure sensor is damaged
+   C. Check the oil filter and duct is not blocked
+   D. Check the oil quality and viscosity
+   E. Check the oil temperature
+
+8.3.5. Over speed shutdown
+
+   A. Check the setting of the overspeed protection in the controller, adjust if impropriety
+   B. For mechanical type governor, inspect the throttle lever is flexible and ensure proper regulation.
+   C. For electrical type governor, check the settings of the governor and adjust if necessary.
+   D. reset the alarm signal on the screen after troubleshooting.
+
+8.3.6. High voltage alarm
+
+   A. Check the high voltage protection limit setting in the controller, adjust if impropriety
+   B. Measure the actual value of the output voltage
+   C. Confirm that the display instrument is no deviation
+   D. If the actual voltage is too high, check and adjust the AVR following the steps
+   E. Confirm the speed /frequency is normal
+   F. If the actual voltage is normal, check the voltage display circuit
+                                                                             Troubleshooting Guide
+
+8.3.7. Low voltage alarm
+
+A. Check the low voltage protection limit setting in the controller, adjust if impropriety.
+B. Measure the actual value of the output voltage
+C. Confirm that the display instrument is no deviation
+D. If the actual voltage is too low, check and adjust the AVR following the steps.
+E. Confirm the speed /frequency is normal
+F. If the actual voltage is normal, check the voltage display circuit.
+G. Confirm the load changes slightly when an alarm occurs
+H. Ensure that the generator sets is not overload working
+
+8.3.8. In automatic mode, the generator sets can not start up automatically
+
+   A. Check the connection between generator sets and ATS is correct
+   B. Confirm the ATS converter switch is not in “AUTO” position
+   C. Confirm the ATS control wire is not loose
+   D. Check whether the fuel relay is normal, replace if necessary
+
+8.3.9. In automatic mode, the generator sets can not shutdown automatically
+
+   A. Confirm the utility is completely back to normal
+   B. Confirm it is still in the set time of automatically shutdown delay
+   C. Check the fuel relay is normal, replace if necessary
+   D. Check the stop solenoid is normal, replace if necessary
+
+                       9. Warranty Guide
+
+Please check the “WARRANTY GUIDE”
+
