@@ -42,3 +42,15 @@ Nhờ bản vá giải nén (#1556): IB2500075505, IB2600343070 từ trống th�
 - 12 mã không lưu: 11 mã chưa rõ loại hình (idTypes và businessType đều null), **1 đơn vị bị tính nhầm là cá nhân**.
 - Giá trị gây nhầm: idTypes = ",TAX_CODE" (thừa dấu phẩy), businessType = NON_BUSINESS_UNIT. `investorIsIndividual` so đúng bằng "TAX_CODE" nên coi là giấy tờ cá nhân. Chưa gặp cá nhân thật nào.
 - Cần sửa: tách idTypes theo dấu phẩy, bỏ phần rỗng; mọi phần đều là TAX_CODE thì là đơn vị; có phần khác thì vẫn không lưu. Sau khi sửa, gỡ dấu "bỏ qua" của mã này rồi chạy tiếp phần còn lại (khoảng 2,5 giờ).
+
+## Kiểm nội dung 18 gói đọc bằng luật tạm (không kể IB2400014966)
+
+Đọc chữ config đang có trên web của từng gói. Không gói nào khác lẫn máy hàn, máy cắt.
+
+- **Đúng yêu cầu máy phát (7):** IB2200012983, IB2200026268, IB2200054989, IB2300036798, IB2400167992, IB2400559944, IB2500062950.
+- **Đúng máy phát, gói bảo trì / phụ tùng (4):** IB2200097633, IB2300023321, IB2200032463 (kèm nhiều câu mẫu HSYC), IB2300093176 (chỉ 77 ký tự).
+- **Công suất đúng, chữ lẫn hàng khác (3):** IB2200052150 (đèn, UPS), IB2600604619 (bàn ghế, tủ), IB2600584005 (câu mẫu HSYC, có ví dụ máy điều hòa).
+- **Công suất lẫn số sai (1):** IB2600610867. Đúng: 450/500 kVA, 360/400 kW (441 kW chưa rõ, không thấy trong phần chữ đã xem). Lẫn: 25, 50, 2000 kVA (định mức thay máy biến áp), 400 kVA (trạm biến áp), 143 kVA (máy cũ tháo ra), 550 kVA (chỗ khác trong HSYC), 1,5 kW.
+- **Không có yêu cầu máy phát dùng được (3):** IB2400519152 (container), IB2400367999 (câu mẫu HSYC và dầu nhớt), IB2400272005 (chủ yếu UPS, vài dòng bảo dưỡng máy phát).
+
+Các ca lẫn này do chữ trong HSYC, không phải do chọn sai tệp, nên #1594 không sửa được.

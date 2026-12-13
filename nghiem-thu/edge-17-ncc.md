@@ -28,7 +28,7 @@
 | perkins | Có, đủ | 76 động cơ phát điện | ≈ 119 nguồn | Chưa đối chiếu từng model | Chỉ khảo sát |
 | perkins-wuxi | Dùng chung trang Perkins | — | 11 trang | Như trên | Chỉ khảo sát |
 | cummins-inc, cummins-engines | Không vào được | — | — | — | Dừng cả hai |
-| yanmar | Trang YTG có 2 bảng: model, đầu phát, khối lượng | 7 máy nhỏ YTG5.0S–YTG15T | Chưa đối chiếu | Chưa đối chiếu | Chỉ khảo sát |
+| yanmar | Trang YTG có 2 bảng: model, đầu phát, khối lượng | 7 máy nhỏ YTG5.0S–YTG15T | Đã có các model YTG | Chưa đối chiếu từng trường | Chỉ khảo sát |
 | deutz-ag | Trang tổ máy không có bảng; công cụ tìm động cơ chưa xem | — | — | — | Chỉ khảo sát |
 | honda-power | Không có bảng | ≈ 20 máy xăng xách tay | — | — | Không đáng làm |
 | marathon-generators | Không, chỉ ở PDF | 11 dòng đầu phát | Bảng định mức 50 Hz | Bảng 60 Hz | 1 PDF cần xin |

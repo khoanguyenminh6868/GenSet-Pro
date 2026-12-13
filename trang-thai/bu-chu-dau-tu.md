@@ -11,3 +11,4 @@
 - SAI CẦN SỬA: IB2400014966 trên web có công suất máy thi công (luật tạm đọc nhầm Chương III); đọc lại sau khi lượt chủ đầu tư xong. Số đúng: 1.423 có chữ, 44 thiếu.
 - Chủ đầu tư: sau 3 lượt còn 517/768 mã, 0 lỗi. Báo cáo: nghiem-thu/bu-chu-dau-tu.md.
 - 13/12 sáng: lượt chủ đầu tư ĐÃ DỪNG theo điều kiện của task: 1 đơn vị (idTypes ",TAX_CODE", NON_BUSINESS_UNIT) bị tính nhầm là cá nhân. Đã ghi 239/768 doc, mất 0, đổi 0. Chờ điều phối: sửa luật idTypes rồi chạy tiếp. Phiên này không còn dùng genbid-hsmt.
+- 13/12: PR nháp sửa idTypes: #1595, commit 738ba4ed02ddefcdda8cd2672c9f1b73e71f561e, nhánh fix/investor-idtypes; test 310 đạt. Đã kiểm nội dung 18 gói luật tạm: 14 gói công suất / nội dung đúng, 1 gói lẫn công suất sai (IB2600610867), 3 gói không có yêu cầu máy phát (IB2400519152, IB2400367999, IB2400272005); chi tiết ở nghiem-thu. Chờ: merge #1594 và PR này, chép genbid-hsmt, rồi đọc lại IB2400014966 và chạy tiếp 517 mã.
