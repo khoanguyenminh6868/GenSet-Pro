@@ -120,6 +120,11 @@ NAMING["genlitec"] = (file) => ({ group: file, variant: "", byText: true, fits: 
 // younes-bros names a make, an engine and a power ("ListerPetter-LP443G3-83KVA.pdf"), or nothing of the set
 // ("Specification Sheet…"): the sheet's own head line "YBLP 83 – LP443G3" decides.
 NAMING["younes-bros"] = (file) => ({ group: file, variant: "", byText: true, fits: () => true });
+// PDF đợt 4b: genesal-energy "GEN110FC_50Hz_NEF45-TM2A_ECP-34-2S4A.pdf", "GEN14-5KC_60Hz_…" (the canopied name): its letters and
+// figures are the set the sheet prints first ("GEN110F", "GEN14,5K") + "C".
+NAMING["genesal-energy"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => compact(file.split("_")[0]) === compact(g) + "C" });
+// plus-power names its sheets by a hash ("006490eb9eebd12999cbc56fa7dbcb75.pdf"): the sheet's text decides.
+NAMING["plus-power"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^[0-9a-f]{32}\.pdf$/i.test(file) });
 const ORDER = ["ST", "LE", "LI", "MC", ""];
 // The web rows of the supplier (cn/<id>.json, its tables other than the sheets read now): for each set, the engines and the
 // frequencies they are written with. A sheet is kept only for a set the web names with the SAME engine (keyOf) and, when the
