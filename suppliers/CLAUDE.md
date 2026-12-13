@@ -76,6 +76,10 @@
   Phép đếm tỉ lệ đọc (`cellStats`) coi ô tỉ số nén tờ tự in lỗi ("17:01", `judge` bỏ) là KHÔNG có số, như TBD: lượt 6 giai đoạn 2
   dừng oan khi 10 / 16 ô trống là tờ in lỗi; đổi `cellStats` thì sinh lại `groups` của mốc (7 / 48 tờ mốc in lỗi). Nhãn tờ có mà
   khung chưa đọc (hàng thật của mẫu tờ mới) vào `gate.knownLabels` bằng tay kèm ghi chú `gateNote`, không sinh số.
+  Bỏ phiếu so chữ PHÂN BIỆT hoa thường: OCR đọc đơn vị lúc "kW" lúc "KW" làm ô cùng số rớt "không đủ phiếu" (lượt 13: 282 ô
+  engPrime / engStandby). Hai hàng đó có `numVote` (phiếu theo phần số, lưu "N/rpm (kW/rpm)", câu 5 13/12/2026); bật cho hàng khác
+  phải đo trước. Phiếu nằm trong `readSheet`: kết quả đã đọc dùng `ocr-sheets-run.mjs --revote` (chỉ điền ô trống, không chạy lại
+  phép đếm nét chữ vì PDF đã xoá → soát mắt mọi ô mới).
 - Lỗi mạng của runner (`ocr-sheets-net.mjs`, điều phối 13/12/2026): `get` thử lại CHỈ khi hết giờ / đứt kết nối (5 mã ở
   `NET_CODES`), chờ 30 → 60 → 120 → 300 s; mã HTTP / CAPTCHA không qua đó. Test chạy `ocr-sheets-run.mjs` với máy chủ giả cắt
   kết nối PHẢI đặt `OCR_NET_WAITS` (vd. "0.01,0.01,0.01,0.01"), không thì test chờ thật 8,5 phút mỗi địa chỉ.
