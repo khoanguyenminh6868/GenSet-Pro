@@ -37,7 +37,7 @@ test("mecca-power: mọi trang merge-specs dùng có tệp nguồn", () => {
 });
 
 test("mecca-power: cn/ đúng bằng kết quả merge-specs từ specs/", () => {
-  const cn = (JSON.parse(read("cn", `${ID}.json`)).specTables || []).filter((t) => t.n < 2000);
+  const cn = (JSON.parse(read("cn", `${ID}.json`)).specTables || []).filter((t) => t.n < 1000); // trang (101–999); tờ PDF 1001+ (PDF đợt 2) không qua merge-specs
   assert.deepEqual(cn.map((t) => [t.n, t.header, t.rows]), merged().map((t) => [t.n, t.header, t.rows]));
 });
 
