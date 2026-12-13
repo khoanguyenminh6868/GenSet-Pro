@@ -109,7 +109,7 @@
     "360/1800 (kW /rpm)"
    ],
    "engStandby": [
-    null
+    "400/1800 (kW/rpm)"
    ],
    "gov": [
     "ECU"
@@ -195,7 +195,6 @@
    "tank": "không đủ phiếu: \"OPTION\"",
    "asp": "không đủ phiếu: \"TCA\"",
    "bore": "không đủ phiếu: \"130x 181 mm\" \"130x 161 mm\" \"130% 161 mm\"",
-   "engStandby": "không đủ phiếu: \"400/1800 (kW /rpm)\" \"400/1800 (KW /rpm)\"",
    "exhTemp": "không đủ phiếu: \"800°C\" \"600°C\"",
    "coolAir": "tờ ghi TBD",
    "ip": "không đủ phiếu: \"P23\""
@@ -1539,6 +1538,9 @@
    "engPrime": [
     "360/1800 (kW /rpm)"
    ],
+   "engStandby": [
+    "400/1800 (kW/rpm)"
+   ],
    "gov": [
     "ECU"
    ],
@@ -1614,7 +1616,6 @@
    "tank": "chỉ đọc được một cột: OPTION | 520",
    "asp": "không đủ phiếu: \"TCA\"",
    "bore": "không đủ phiếu: \"130x 181 mm\" \"130x 161 mm\" \"130% 161 mm\"",
-   "engStandby": "không đủ phiếu: \"400/1800 (kW /rpm)\" \"400/1800 (KW /rpm)\"",
    "exhTemp": "không đủ phiếu: \"800°C\" \"600°C\"",
    "coolAir": "tờ ghi TBD",
    "ip": "không đủ phiếu: \"P23\"",

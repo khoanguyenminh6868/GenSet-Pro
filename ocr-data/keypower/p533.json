@@ -106,7 +106,7 @@
     "14.5:1"
    ],
    "engPrime": [
-    null
+    "769/1800 (kW/rpm)"
    ],
    "engStandby": [
     "847/1800 (kW /rpm)"
@@ -188,7 +188,6 @@
    "coolSysAir": "không thấy nhãn (Intake air flow)",
    "coolDesign": "không thấy nhãn (Piston speed)",
    "engine": "không đủ phiếu: \"KTA38-G1\" \"KTA38G1\"",
-   "engPrime": "không đủ phiếu: \"7699/1800 (KW /rpm)\" \"7638/1800 (kW /rpm)\" \"769/1800 (KW /rpm)\" \"768/1800 (kW /rpm)\" \"769/1800 (KW/rpm)\" \"769/1800 (kW /rpm)\"",
    "ip": "không đủ phiếu: \"P23\""
   },
   "raw": {
@@ -1519,6 +1518,9 @@
    "compr": [
     "14.5:1"
    ],
+   "engPrime": [
+    "769/1800 (kW/rpm)"
+   ],
    "engStandby": [
     "847/1800 (kW /rpm)"
    ],
@@ -1596,7 +1598,6 @@
    "coolSysAir": "không thấy nhãn (Intake air flow)",
    "coolDesign": "không thấy nhãn (Piston speed)",
    "engine": "không đủ phiếu: \"KTA38-G1\" \"KTA38G1\"",
-   "engPrime": "không đủ phiếu: \"7699/1800 (KW /rpm)\" \"7638/1800 (kW /rpm)\" \"769/1800 (KW /rpm)\" \"768/1800 (kW /rpm)\" \"769/1800 (KW/rpm)\" \"769/1800 (kW /rpm)\"",
    "ip": "không đủ phiếu: \"P23\"",
    "chargeA": "chưa đủ dữ liệu đặt khoảng hợp lý (2 tờ đã soát có ô này, cần ≥ 5): để trống"
   },

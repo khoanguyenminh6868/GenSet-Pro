@@ -109,7 +109,7 @@
     null
    ],
    "engStandby": [
-    null
+    "990/1800 (kW/rpm)"
    ],
    "gov": [
     "ECU"
@@ -196,7 +196,6 @@
    "tank#2": "tờ ghi N/A",
    "engine": "không đủ phiếu: \"YCBTH1350-D33\" \"YC6TH1350-D33\" \"YC6TH1350-033\"",
    "engPrime": "không đủ phiếu: \"9800/1800 (kW /rpm)\" \"900/1800 (kW /rpm)\" \"900/1800 (kW /rpm]\"",
-   "engStandby": "không đủ phiếu: \"990,/1800 (kW /rpm)\" \"990/1800 (kW /rpm)\" \"990/1800 (kW/rpm)\" \"9890/1800 (kW /rpm)\" \"990/1800 (KW/rpm)\" \"8990/1800 (kW /rpm)\"",
    "oil": "không đủ phiếu: \"115 L\" \"115L\" \"116L\" \"116 L\" \"1151L\"",
    "coolant": "không đủ phiếu: \"185 L\" \"185L\" \"165 L\"",
    "coolAir": "tờ ghi TBA",
@@ -1557,6 +1556,9 @@
    "compr": [
     "14:1"
    ],
+   "engStandby": [
+    "990/1800 (kW/rpm)"
+   ],
    "gov": [
     "ECU"
    ],
@@ -1630,7 +1632,6 @@
    "tank#2": "tờ ghi N/A",
    "engine": "không đủ phiếu: \"YCBTH1350-D33\" \"YC6TH1350-D33\" \"YC6TH1350-033\"",
    "engPrime": "không đủ phiếu: \"9800/1800 (kW /rpm)\" \"900/1800 (kW /rpm)\" \"900/1800 (kW /rpm]\"",
-   "engStandby": "không đủ phiếu: \"990,/1800 (kW /rpm)\" \"990/1800 (kW /rpm)\" \"990/1800 (kW/rpm)\" \"9890/1800 (kW /rpm)\" \"990/1800 (KW/rpm)\" \"8990/1800 (kW /rpm)\"",
    "oil": "không đủ phiếu: \"115 L\" \"115L\" \"116L\" \"116 L\" \"1151L\"",
    "coolant": "không đủ phiếu: \"185 L\" \"185L\" \"165 L\"",
    "coolAir": "tờ ghi TBA",

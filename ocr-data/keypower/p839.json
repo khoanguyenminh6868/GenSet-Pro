@@ -109,7 +109,7 @@
     "181/1800 (kW/rpm)"
    ],
    "engStandby": [
-    null
+    "197/1800 (kW/rpm)"
    ],
    "gov": [
     "Electronic"
@@ -198,7 +198,6 @@
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "engine": "không đủ phiếu: \"BF6M1013EC G2\" \"BFEM1013EC G2\"",
    "disp": "không đủ phiếu: \"745 L\" \"7.151\" \"7.5L\" \"7.15L\" \"2151\"",
-   "engStandby": "không đủ phiếu: \"197 /1800 (KW /rpm)\" \"197,/1800 (KW /rpm)\" \"187,/1800 (KW /rpm)\" \"197/1800 (kW /rpm)\" \"197/1800 (KW /rpm)\"",
    "coolant": "không đủ phiếu: \"98L\" \"9.8L\"",
    "speedStab": "phần sau ký hiệu có 6 nét chữ, chữ đọc: \"<x5%\" \"<#5%\" \"<+5%\"",
    "fuelEsp": "tờ ghi TBD",
@@ -1550,6 +1549,9 @@
    "engPrime": [
     "181/1800 (kW/rpm)"
    ],
+   "engStandby": [
+    "197/1800 (kW/rpm)"
+   ],
    "gov": [
     "Electronic"
    ],
@@ -1622,7 +1624,6 @@
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "engine": "không đủ phiếu: \"BF6M1013EC G2\" \"BFEM1013EC G2\"",
    "disp": "không đủ phiếu: \"745 L\" \"7.151\" \"7.5L\" \"7.15L\" \"2151\"",
-   "engStandby": "không đủ phiếu: \"197 /1800 (KW /rpm)\" \"197,/1800 (KW /rpm)\" \"187,/1800 (KW /rpm)\" \"197/1800 (kW /rpm)\" \"197/1800 (KW /rpm)\"",
    "coolant": "không đủ phiếu: \"98L\" \"9.8L\"",
    "speedStab": "phần sau ký hiệu có 6 nét chữ, chữ đọc: \"<x5%\" \"<#5%\" \"<+5%\"",
    "fuelEsp": "tờ ghi TBD",

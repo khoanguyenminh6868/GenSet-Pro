@@ -109,7 +109,7 @@
     null
    ],
    "engStandby": [
-    null
+    "180/1800 (kW/rpm)"
    ],
    "gov": [
     "Electronic"
@@ -194,7 +194,6 @@
    "height#2": "không đủ phiếu: \"1780\" \"1760\"",
    "engine": "không đủ phiếu: \"B6M11G160/6\" \"B8M11G160/6\" \"6M11G160/6\"",
    "engPrime": "không đủ phiếu: \"1684/1800 (KW /rpm)\" \"184/1800 (KW /rpm)\" \"164,/1800 (kW /rpm)\" \"1684/1800 (kW /rpm)\" \"164/1800 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"180/1800 (KW /rpm)\" \"1180/1800 (kW /rpm)\" \"180/1800 (kW /rpm)\"",
    "speedStab": "phần sau ký hiệu có 9 nét chữ, chữ đọc: \"<+/-05%\"",
    "ip": "không đủ phiếu: \"P23\""
   },
@@ -1557,6 +1556,9 @@
    "compr": [
     "18:1"
    ],
+   "engStandby": [
+    "180/1800 (kW/rpm)"
+   ],
    "gov": [
     "Electronic"
    ],
@@ -1634,7 +1636,6 @@
    "height#2": "không đủ phiếu: \"1780\" \"1760\"",
    "engine": "không đủ phiếu: \"B6M11G160/6\" \"B8M11G160/6\" \"6M11G160/6\"",
    "engPrime": "không đủ phiếu: \"1684/1800 (KW /rpm)\" \"184/1800 (KW /rpm)\" \"164,/1800 (kW /rpm)\" \"1684/1800 (kW /rpm)\" \"164/1800 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"180/1800 (KW /rpm)\" \"1180/1800 (kW /rpm)\" \"180/1800 (kW /rpm)\"",
    "speedStab": "phần sau ký hiệu có 9 nét chữ, chữ đọc: \"<+/-05%\"",
    "ip": "không đủ phiếu: \"P23\"",
    "height": "chỉ đọc được một cột: 1510 | 1780"

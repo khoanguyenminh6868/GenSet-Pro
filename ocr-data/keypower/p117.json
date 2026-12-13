@@ -109,7 +109,7 @@
     "1331/1500 (kW /rpm)"
    ],
    "engStandby": [
-    null
+    "1459/1500 (kW/rpm)"
    ],
    "gov": [
     "Electronical"
@@ -194,7 +194,6 @@
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "cycle": "không đủ phiếu: \"4 stroke, compression ignition\"",
    "compr": "không đủ phiếu: \"13:1 nominal\"",
-   "engStandby": "không đủ phiếu: \"1459/1500 (kW /rpm)\" \"1459/1500 (KW /rpm)\" \"1458/1500 (kW /rpm)\"",
    "intake": "tờ ghi TBD",
    "coolAir": "tờ ghi TBD",
    "ip": "không đủ phiếu: \"P23\""
@@ -1551,6 +1550,9 @@
    "engPrime": [
     "1331/1500 (kW /rpm)"
    ],
+   "engStandby": [
+    "1459/1500 (kW/rpm)"
+   ],
    "gov": [
     "Electronical"
    ],
@@ -1625,7 +1627,6 @@
    "tank": "chỉ đọc được một cột: TBD | 2000",
    "cycle": "không đủ phiếu: \"4 stroke, compression ignition\"",
    "compr": "không đủ phiếu: \"13:1 nominal\"",
-   "engStandby": "không đủ phiếu: \"1459/1500 (kW /rpm)\" \"1459/1500 (KW /rpm)\" \"1458/1500 (kW /rpm)\"",
    "intake": "tờ ghi TBD",
    "coolAir": "tờ ghi TBD",
    "ip": "không đủ phiếu: \"P23\""

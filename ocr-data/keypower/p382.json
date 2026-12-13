@@ -106,7 +106,7 @@
     "14.5: 1"
    ],
    "engPrime": [
-    null
+    "728/1500 (kW/rpm)"
    ],
    "engStandby": [
     "800/1500 (kW /rpm)"
@@ -199,7 +199,6 @@
    "tank": "tờ ghi NA",
    "tank#2": "tờ ghi NA",
    "asp": "không đủ phiếu: \"TCA\"",
-   "engPrime": "không đủ phiếu: \"728/1500 (KW /rpm)\" \"728/1500 (kW /rpm)\" \"728/1500 (KW /rpm]\" \"728/1500 (KW/rpm)\"",
    "exhTemp": "không đủ phiếu: \"800°C\" \"600°C\"",
    "coolAir": "tờ ghi TBD",
    "ip": "không đủ phiếu: \"P23\""
@@ -1553,6 +1552,9 @@
    "compr": [
     "14.5: 1"
    ],
+   "engPrime": [
+    "728/1500 (kW/rpm)"
+   ],
    "engStandby": [
     "800/1500 (kW /rpm)"
    ],
@@ -1629,7 +1631,6 @@
    "tank": "tờ ghi NA",
    "tank#2": "tờ ghi NA",
    "asp": "không đủ phiếu: \"TCA\"",
-   "engPrime": "không đủ phiếu: \"728/1500 (KW /rpm)\" \"728/1500 (kW /rpm)\" \"728/1500 (KW /rpm]\" \"728/1500 (KW/rpm)\"",
    "exhTemp": "không đủ phiếu: \"800°C\" \"600°C\"",
    "coolAir": "tờ ghi TBD",
    "ip": "không đủ phiếu: \"P23\"",

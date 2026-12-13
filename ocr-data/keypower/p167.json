@@ -106,7 +106,7 @@
     "19:1"
    ],
    "engPrime": [
-    null
+    "289/1500 (kW/rpm)"
    ],
    "engStandby": [
     null
@@ -197,7 +197,6 @@
    "weight": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "engine": "không đủ phiếu: \"DCOS 320A 02-64\" \"DCOS 320A 02-684\" \"DCO9 320A 02-64\"",
-   "engPrime": "không đủ phiếu: \"289,/1500 (kW /rpm)\" \"289/1500 (kW /rpm)\" \"2839/1500 (kW /rpm]\" \"2838/1500 (kW /rpm)\" \"289/1500 (KW/rpm)\"",
    "engStandby": "tờ ghi N/A",
    "exhTemp": "không đủ phiếu: \"501\"",
    "exhFlow": "không đủ phiếu: \"24\"",
@@ -1556,6 +1555,9 @@
    "compr": [
     "19:1"
    ],
+   "engPrime": [
+    "289/1500 (kW/rpm)"
+   ],
    "gov": [
     "EMS"
    ],
@@ -1621,7 +1623,6 @@
    "weight": "chỉ đọc được một cột: TBD | 3089",
    "tank": "chỉ đọc được một cột: TBD | 500",
    "engine": "không đủ phiếu: \"DCOS 320A 02-64\" \"DCOS 320A 02-684\" \"DCO9 320A 02-64\"",
-   "engPrime": "không đủ phiếu: \"289,/1500 (kW /rpm)\" \"289/1500 (kW /rpm)\" \"2839/1500 (kW /rpm]\" \"2838/1500 (kW /rpm)\" \"289/1500 (KW/rpm)\"",
    "engStandby": "tờ ghi N/A",
    "exhTemp": "không đủ phiếu: \"501\"",
    "exhFlow": "không đủ phiếu: \"24\"",

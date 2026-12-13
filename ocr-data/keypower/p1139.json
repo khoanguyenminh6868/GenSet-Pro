@@ -106,7 +106,7 @@
     "14:1"
    ],
    "engPrime": [
-    null
+    "1000/1800 (kW/rpm)"
    ],
    "engStandby": [
     "1100/1800 (kW /rpm)"
@@ -194,7 +194,6 @@
    "power": "không đủ phiếu: \"8900/1125\" \"800/1125\" \"900/1125\" \"9900/1125\"",
    "tank": "tờ ghi N/A",
    "tank#2": "tờ ghi N/A",
-   "engPrime": "không đủ phiếu: \"1000/1800 (kW /rpm)\" \"1000/1800 (KW /rpm)\"",
    "coolAir": "tờ ghi TBA",
    "ip": "không đủ phiếu: \"P23\""
   },
@@ -1492,7 +1491,6 @@
    "power": "không đủ phiếu: \"8900/1125\" \"800/1125\" \"900/1125\" \"9900/1125\"",
    "tank": "tờ ghi N/A",
    "tank#2": "tờ ghi N/A",
-   "engPrime": "không đủ phiếu: \"1000/1800 (kW /rpm)\" \"1000/1800 (KW /rpm)\"",
    "coolAir": "tờ ghi TBA",
    "ip": "không đủ phiếu: \"P23\""
   },

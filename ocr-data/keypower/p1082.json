@@ -106,7 +106,7 @@
     "17.5:1"
    ],
    "engPrime": [
-    null
+    "441/1500 (kW/rpm)"
    ],
    "engStandby": [
     "490/1500 (kW /rpm)"
@@ -194,7 +194,6 @@
    "tank": "tờ ghi NA",
    "engineMake": "không đủ phiếu: \"YUCHAI®\" \"YUCHAI°\"",
    "engine": "không đủ phiếu: \"YCBKB60-D30\" \"YCBK660-D30\"",
-   "engPrime": "không đủ phiếu: \"441 /1500 (kW /rpm)\" \"441 /1500 (KW/rpm)\" \"441/1500 (KW/rpm)\" \"441 /1500 (kW/rpm)\" \"441/1500 (kW/rpm)\"",
    "coolant": "tờ ghi TBA",
    "coolAir": "tờ ghi TBA",
    "ip": "không đủ phiếu: \"P23\""
@@ -1559,6 +1558,9 @@
    "compr": [
     "17.5:1"
    ],
+   "engPrime": [
+    "441/1500 (kW/rpm)"
+   ],
    "engStandby": [
     "490/1500 (kW /rpm)"
    ],
@@ -1633,7 +1635,6 @@
    "tank": "tờ ghi NA",
    "engineMake": "không đủ phiếu: \"YUCHAI®\" \"YUCHAI°\"",
    "engine": "không đủ phiếu: \"YCBKB60-D30\" \"YCBK660-D30\"",
-   "engPrime": "không đủ phiếu: \"441 /1500 (kW /rpm)\" \"441 /1500 (KW/rpm)\" \"441/1500 (KW/rpm)\" \"441 /1500 (kW/rpm)\" \"441/1500 (kW/rpm)\"",
    "coolant": "tờ ghi TBA",
    "coolAir": "tờ ghi TBA",
    "ip": "không đủ phiếu: \"P23\"",

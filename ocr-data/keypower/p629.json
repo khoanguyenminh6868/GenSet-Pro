@@ -106,7 +106,7 @@
     "18:1"
    ],
    "engPrime": [
-    null
+    "182/1800 (kW/rpm)"
    ],
    "engStandby": [
     "200/1800 (kW /rpm)"
@@ -192,7 +192,6 @@
    "coolSysAir": "không thấy nhãn (Cooling air flow)",
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "height#2": "không đủ phiếu: \"1780\" \"1760\"",
-   "engPrime": "không đủ phiếu: \"182/1800 (KW /rpm)\" \"182/1800 (kW /rpm)\"",
    "speedStab": "phần sau ký hiệu có 9 nét chữ, chữ đọc: \"<+/-05%\"",
    "ip": "không đủ phiếu: \"P23\""
   },
@@ -1548,6 +1547,9 @@
    "compr": [
     "18:1"
    ],
+   "engPrime": [
+    "182/1800 (kW/rpm)"
+   ],
    "engStandby": [
     "200/1800 (kW /rpm)"
    ],
@@ -1626,7 +1628,6 @@
    "coolSysAir": "không thấy nhãn (Cooling air flow)",
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "height#2": "không đủ phiếu: \"1780\" \"1760\"",
-   "engPrime": "không đủ phiếu: \"182/1800 (KW /rpm)\" \"182/1800 (kW /rpm)\"",
    "speedStab": "phần sau ký hiệu có 9 nét chữ, chữ đọc: \"<+/-05%\"",
    "ip": "không đủ phiếu: \"P23\"",
    "engine": "mã đọc \"BM11G176/6\" chỉ khác web \"6M11G176/6\" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được",

@@ -109,7 +109,7 @@
     null
    ],
    "engStandby": [
-    null
+    "678/1800 (kW/rpm)"
    ],
    "gov": [
     "EMS"
@@ -198,7 +198,6 @@
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "disp": "không đủ phiếu: \"18.4 L\" \"16.4 L\"",
    "engPrime": "không đủ phiếu: \"619,/1800 (KW /rpm)\" \"6819/1800 (kW /rpm)\" \"6139/1800 (kW /rpm]\" \"618/1800 (kW /rpm)\" \"619/1800 (KW/rpm)\" \"619/1800 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"678/1800 (KW /rpm)\" \"6878/1800 (kW /rpm)\" \"678/1800 (kW/rpm)\" \"678/1800 (kW /rpm)\" \"678/1800 (KW/rpm)\"",
    "exhTemp": "không đủ phiếu: \"552\"",
    "exhFlow": "không đủ phiếu: \"46\"",
    "backP": "không đủ phiếu: \"100\"",
@@ -1537,6 +1536,9 @@
    "compr": [
     "16.7:1"
    ],
+   "engStandby": [
+    "678/1800 (kW/rpm)"
+   ],
    "gov": [
     "EMS"
    ],
@@ -1603,7 +1605,6 @@
    "tank": "chỉ đọc được một cột: TBD | 850",
    "disp": "không đủ phiếu: \"18.4 L\" \"16.4 L\"",
    "engPrime": "không đủ phiếu: \"619,/1800 (KW /rpm)\" \"6819/1800 (kW /rpm)\" \"6139/1800 (kW /rpm]\" \"618/1800 (kW /rpm)\" \"619/1800 (KW/rpm)\" \"619/1800 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"678/1800 (KW /rpm)\" \"6878/1800 (kW /rpm)\" \"678/1800 (kW/rpm)\" \"678/1800 (kW /rpm)\" \"678/1800 (KW/rpm)\"",
    "exhTemp": "không đủ phiếu: \"552\"",
    "exhFlow": "không đủ phiếu: \"46\"",
    "backP": "không đủ phiếu: \"100\"",

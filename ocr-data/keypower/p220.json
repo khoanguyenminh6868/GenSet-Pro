@@ -106,7 +106,7 @@
     null
    ],
    "engPrime": [
-    null
+    "291/1500 (kW/rpm)"
    ],
    "engStandby": [
     "320/1500 (kW /rpm)"
@@ -195,7 +195,6 @@
    "startKw": "không đủ phiếu: \"54\" \"5.4\"",
    "layout": "không đủ phiếu: \"In-line\" \"In-ine\" \"Inline\"",
    "compr": "không đủ phiếu: \"17:01\" \"17.01\"",
-   "engPrime": "không đủ phiếu: \"291/1500 (KW /rpm)\" \"291/1500 (kW /rpm)\" \"291/1500 (kW/rpm]\" \"291/1500 (KW/rpm)\" \"2911/1500 (kW /rpm)\"",
    "exhFlow": "không đủ phiếu: \"1483 kg/h\"",
    "backP": "không đủ phiếu: \"10-11 kPa\"",
    "intake": "không đủ phiếu: \"1424 kg/h\"",
@@ -1539,6 +1538,9 @@
    "disp": [
     "9.726 L"
    ],
+   "engPrime": [
+    "291/1500 (kW/rpm)"
+   ],
    "engStandby": [
     "320/1500 (kW /rpm)"
    ],
@@ -1611,7 +1613,6 @@
    "startKw": "không đủ phiếu: \"54\" \"5.4\"",
    "layout": "không đủ phiếu: \"In-line\" \"In-ine\" \"Inline\"",
    "compr": "tờ in \"17:01\" (lỗi in tỉ số nén): để trống",
-   "engPrime": "không đủ phiếu: \"291/1500 (KW /rpm)\" \"291/1500 (kW /rpm)\" \"291/1500 (kW/rpm]\" \"291/1500 (KW/rpm)\" \"2911/1500 (kW /rpm)\"",
    "exhFlow": "không đủ phiếu: \"1483 kg/h\"",
    "backP": "không đủ phiếu: \"10-11 kPa\"",
    "intake": "không đủ phiếu: \"1424 kg/h\"",

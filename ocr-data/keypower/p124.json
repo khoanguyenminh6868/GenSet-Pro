@@ -106,10 +106,10 @@
     "18:1"
    ],
    "engPrime": [
-    null
+    "113/1500 (kW/rpm)"
    ],
    "engStandby": [
-    null
+    "125/1500 (kW/rpm)"
    ],
    "gov": [
     "ECU"
@@ -203,8 +203,6 @@
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "engine": "không đủ phiếu: \"TAD532GE\" \"TADS32GE\" \"TADS532GE\"",
-   "engPrime": "không đủ phiếu: \"113/1500 (KW /rpm)\" \"113/1500 (kW/rpm)\" \"113/1500 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"125/1500 (KW /rpm)\" \"1256/1500 (KW /rpm)\" \"125/1500 (kW /rpm)\"",
    "coolant": "không đủ phiếu: \"72\" \"72k\" \"724k\" \"72 Lk\" \"7.2L\" \"72.1\"",
    "coolAir": "không đủ phiếu: \"2.89 m3/s\" \"2.9 md/s\" \"2.9 m¥/s\" \"2.9 m/s\" \"2.9 m3/s\" \"2.9 mé/s\"",
    "ip": "không đủ phiếu: \"P23\""
@@ -1551,6 +1549,12 @@
    "compr": [
     "18:1"
    ],
+   "engPrime": [
+    "113/1500 (kW/rpm)"
+   ],
+   "engStandby": [
+    "125/1500 (kW/rpm)"
+   ],
    "gov": [
     "ECU"
    ],
@@ -1625,8 +1629,6 @@
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "engine": "không đủ phiếu: \"TAD532GE\" \"TADS32GE\" \"TADS532GE\"",
-   "engPrime": "không đủ phiếu: \"113/1500 (KW /rpm)\" \"113/1500 (kW/rpm)\" \"113/1500 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"125/1500 (KW /rpm)\" \"1256/1500 (KW /rpm)\" \"125/1500 (kW /rpm)\"",
    "coolant": "không đủ phiếu: \"72\" \"72k\" \"724k\" \"72 Lk\" \"7.2L\" \"72.1\"",
    "coolAir": "không đủ phiếu: \"2.89 m3/s\" \"2.9 md/s\" \"2.9 m¥/s\" \"2.9 m/s\" \"2.9 m3/s\" \"2.9 mé/s\"",
    "ip": "không đủ phiếu: \"P23\"",

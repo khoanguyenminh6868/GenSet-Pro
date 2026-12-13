@@ -109,7 +109,7 @@
     null
    ],
    "engStandby": [
-    null
+    "740/1800 (kW/rpm)"
    ],
    "gov": [
     null
@@ -197,7 +197,6 @@
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "layout": "không đủ phiếu: \"V-form 80° angle\" \"V-form 90° angle\"",
    "engPrime": "không đủ phiếu: \"666,/1800 (kW /rpm)\" \"666,/1800 (KW /rpm]\" \"666/1800 (KW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"740/1800 (KW /rpm)\" \"740/1800 (kW /rpm)\" \"740/1800 (kW/rpm)\" \"7407/1800 (kW/rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "speedStab": "phần sau ký hiệu có 6 nét chữ, chữ đọc: \"<x5%\" \"<#5%\" \"<+5%\"",
    "exhFlow": "không đủ phiếu: \"TBD\" \"8D\"",
@@ -1553,6 +1552,9 @@
    "compr": [
     "16.5:1"
    ],
+   "engStandby": [
+    "740/1800 (kW/rpm)"
+   ],
    "coolOpen": [
     "40°C tropical radiator"
    ],
@@ -1609,7 +1611,6 @@
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "layout": "không đủ phiếu: \"V-form 80° angle\" \"V-form 90° angle\"",
    "engPrime": "không đủ phiếu: \"666,/1800 (kW /rpm)\" \"666,/1800 (KW /rpm]\" \"666/1800 (KW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"740/1800 (KW /rpm)\" \"740/1800 (kW /rpm)\" \"740/1800 (kW/rpm)\" \"7407/1800 (kW/rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "speedStab": "phần sau ký hiệu có 6 nét chữ, chữ đọc: \"<x5%\" \"<#5%\" \"<+5%\"",
    "exhFlow": "không đủ phiếu: \"TBD\" \"8D\"",

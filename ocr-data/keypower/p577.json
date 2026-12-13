@@ -109,7 +109,7 @@
     null
    ],
    "engStandby": [
-    null
+    "829/1800 (kW/rpm)"
    ],
    "gov": [
     "Electronical"
@@ -196,7 +196,6 @@
    "width#2": "không đủ phiếu: \"2090\" \"20980\"",
    "weight": "không đủ phiếu: \"8000\" \"6000\"",
    "engPrime": "không đủ phiếu: \"759/1800 (KW /rpm)\" \"7598/1800 (kW /rpm)\" \"7569/1800 (KW /rpm]\" \"759/1800 (KW/rpm)\" \"759/1800 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"829,/1800 (kW /rpm)\" \"829/1800 (kW/rpm)\" \"8298/1800 (kW /rpm)\" \"829/1800 (KW/rpm)\" \"829/1800 (kW /rpm)\"",
    "intake": "tờ ghi TBD",
    "coolAir": "không đủ phiếu: \"TBD\" \"BD\"",
    "ip": "không đủ phiếu: \"P23\""
@@ -1536,6 +1535,9 @@
    "compr": [
     "13.6:1"
    ],
+   "engStandby": [
+    "829/1800 (kW/rpm)"
+   ],
    "gov": [
     "Electronical"
    ],
@@ -1612,7 +1614,6 @@
    "width#2": "không đủ phiếu: \"2090\" \"20980\"",
    "weight": "chỉ đọc được một cột: 8000 | 9780",
    "engPrime": "không đủ phiếu: \"759/1800 (KW /rpm)\" \"7598/1800 (kW /rpm)\" \"7569/1800 (KW /rpm]\" \"759/1800 (KW/rpm)\" \"759/1800 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"829,/1800 (kW /rpm)\" \"829/1800 (kW/rpm)\" \"8298/1800 (kW /rpm)\" \"829/1800 (KW/rpm)\" \"829/1800 (kW /rpm)\"",
    "intake": "tờ ghi TBD",
    "coolAir": "không đủ phiếu: \"TBD\" \"BD\"",
    "ip": "không đủ phiếu: \"P23\"",

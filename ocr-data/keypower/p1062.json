@@ -109,7 +109,7 @@
     "155/1500 (kW /rpm)"
    ],
    "engStandby": [
-    null
+    "171/1500 (kW/rpm)"
    ],
    "gov": [
     "ECU"
@@ -194,7 +194,6 @@
    "startKw": "không đủ phiếu: \"6/5.5\" \"8/5.5\"",
    "auxV": "không đủ phiếu: \"24V /12Vv\" \"24v /1ev\" \"24V /12V\" \"24v /12Vv\" \"24Vv /12Vv\"",
    "height#2": "không đủ phiếu: \"1785\" \"1765\"",
-   "engStandby": "không đủ phiếu: \"171/1500 (KW /rpm)\" \"1717/1500 (KW /rpm]\" \"1717/1500 (kW /rpm)\" \"1711/1500 (KW /rpm)\" \"171/1500 (kW /rpm)\"",
    "coolAir": "tờ ghi TBA",
    "ip": "không đủ phiếu: \"P23\""
   },
@@ -1547,6 +1546,9 @@
    "engPrime": [
     "155/1500 (kW /rpm)"
    ],
+   "engStandby": [
+    "171/1500 (kW/rpm)"
+   ],
    "gov": [
     "ECU"
    ],
@@ -1624,7 +1626,6 @@
    "startKw": "không đủ phiếu: \"6/5.5\" \"8/5.5\"",
    "auxV": "không đủ phiếu: \"24V /12Vv\" \"24v /1ev\" \"24V /12V\" \"24v /12Vv\" \"24Vv /12Vv\"",
    "height#2": "không đủ phiếu: \"1785\" \"1765\"",
-   "engStandby": "không đủ phiếu: \"171/1500 (KW /rpm)\" \"1717/1500 (KW /rpm]\" \"1717/1500 (kW /rpm)\" \"1711/1500 (KW /rpm)\" \"171/1500 (kW /rpm)\"",
    "coolAir": "tờ ghi TBA",
    "ip": "không đủ phiếu: \"P23\"",
    "engine": "mã đọc \"YCBA230-D30\" chỉ khác web \"YC6A230-D30\" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được",

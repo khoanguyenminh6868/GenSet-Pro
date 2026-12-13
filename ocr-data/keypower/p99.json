@@ -106,7 +106,7 @@
     "16.1:1"
    ],
    "engPrime": [
-    null
+    "236/1500 (kW/rpm)"
    ],
    "engStandby": [
     "213/1500 (kW /rpm)"
@@ -193,7 +193,6 @@
    "coolSysAir": "không thấy nhãn (Cooling air flow)",
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "startKw": "không đủ phiếu: \"5.30r6\" \"5.3 or 6\" \"5.3o0r6\" \"5.30rb6\"",
-   "engPrime": "không đủ phiếu: \"236,/1500 (kW /rpm)\" \"2368/1500 (kW /rpm)\" \"236/1500 (kW /rpm]\" \"236/1500 (kW /rpm)\" \"236/1500 (KW/rpm)\"",
    "intake": "tờ ghi TBA",
    "coolAir": "tờ ghi TBA",
    "ip": "không đủ phiếu: \"P23\""
@@ -1530,9 +1529,6 @@
    "compr": [
     "16.1:1"
    ],
-   "engStandby": [
-    "213/1500 (kW /rpm)"
-   ],
    "gov": [
     "ECU"
    ],
@@ -1606,11 +1602,12 @@
    "coolSysAir": "không thấy nhãn (Cooling air flow)",
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "startKw": "không đủ phiếu: \"5.30r6\" \"5.3 or 6\" \"5.3o0r6\" \"5.30rb6\"",
-   "engPrime": "không đủ phiếu: \"236,/1500 (kW /rpm)\" \"2368/1500 (kW /rpm)\" \"236/1500 (kW /rpm]\" \"236/1500 (kW /rpm)\" \"236/1500 (KW/rpm)\"",
    "intake": "tờ ghi TBA",
    "coolAir": "tờ ghi TBA",
    "ip": "không đủ phiếu: \"P23\"",
    "engine": "mã đọc \"1506AEBBTAG2\" chỉ khác web \"1506A-E88TAG2\" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được",
+   "engPrime": "lớn hơn công suất dự phòng",
+   "engStandby": "nhỏ hơn công suất liên tục",
    "tank": "cột 1: \"100\" ngoài khoảng hợp lý 125–685 L ở 180 kW (soát #1483 C2): để trống, không sửa số; cột 2: \"50\" ngoài khoảng hợp lý 147–850 L ở 180 kW (soát #1483 C2): để trống, không sửa số",
    "weight": "cột 2: \"610\" ngoài khoảng hợp lý 1260–11900 kg ở 180 kW (soát #1483 C2): để trống, không sửa số"
   },

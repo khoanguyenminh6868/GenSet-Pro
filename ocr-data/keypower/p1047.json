@@ -106,7 +106,7 @@
     "17.5:1"
    ],
    "engPrime": [
-    null
+    "60/1500 (kW/rpm)"
    ],
    "engStandby": [
     "66/1500 (kW /rpm)"
@@ -193,7 +193,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "model": "không đủ phiếu: \"KP-YCE63P\" \"KP-YCE3P\" \"KP-YC63P\"",
    "startKw": "không đủ phiếu: \"5.5\" \"55\"",
-   "engPrime": "không đủ phiếu: \"60/1500 (kW /rpm)\" \"80/1500 (KW /rpm)\" \"60/1500 (KW /rpm)\" \"60/1500 (kW/rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "oil": "không đủ phiếu: \"13.5 L\" \"13.5L\" \"135L\"",
    "coolAir": "tờ ghi TBA",
@@ -1552,6 +1551,9 @@
    "compr": [
     "17.5:1"
    ],
+   "engPrime": [
+    "60/1500 (kW/rpm)"
+   ],
    "engStandby": [
     "66/1500 (kW /rpm)"
    ],
@@ -1625,7 +1627,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "model": "không đủ phiếu: \"KP-YCE63P\" \"KP-YCE3P\" \"KP-YC63P\"; nhận tờ vì công suất + Hz + mã động cơ \"YC4D90Z-D25\" + tiêu hao 100 % 15.3 L/h khớp trang",
    "startKw": "không đủ phiếu: \"5.5\" \"55\"",
-   "engPrime": "không đủ phiếu: \"60/1500 (kW /rpm)\" \"80/1500 (KW /rpm)\" \"60/1500 (KW /rpm)\" \"60/1500 (kW/rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "oil": "không đủ phiếu: \"13.5 L\" \"13.5L\" \"135L\"",
    "coolAir": "tờ ghi TBA",

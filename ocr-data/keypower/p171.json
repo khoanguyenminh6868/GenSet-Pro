@@ -106,7 +106,7 @@
     "16.7:1"
    ],
    "engPrime": [
-    null
+    "481/1500 (kW/rpm)"
    ],
    "engStandby": [
     null
@@ -198,7 +198,6 @@
    "weight": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "disp": "không đủ phiếu: \"18.4 L\" \"16.4 L\"",
-   "engPrime": "không đủ phiếu: \"481/1500 (kW /rpm)\" \"481/1500 (KW /rpm)\" \"481/1500 (kW/rpm)\"",
    "engStandby": "tờ ghi N/A",
    "coolant": "không đủ phiếu: \"18 L\" \"18L\" \"16L\" \"16 L\"",
    "exhTemp": "không đủ phiếu: \"480\"",
@@ -1543,6 +1542,9 @@
    "compr": [
     "16.7:1"
    ],
+   "engPrime": [
+    "481/1500 (kW/rpm)"
+   ],
    "gov": [
     "EMS"
    ],
@@ -1606,7 +1608,6 @@
    "weight": "chỉ đọc được một cột: TBD | 4615",
    "tank": "chỉ đọc được một cột: TBD | 850",
    "disp": "không đủ phiếu: \"18.4 L\" \"16.4 L\"",
-   "engPrime": "không đủ phiếu: \"481/1500 (kW /rpm)\" \"481/1500 (KW /rpm)\" \"481/1500 (kW/rpm)\"",
    "engStandby": "tờ ghi N/A",
    "coolant": "không đủ phiếu: \"18 L\" \"18L\" \"16L\" \"16 L\"",
    "exhTemp": "không đủ phiếu: \"480\"",

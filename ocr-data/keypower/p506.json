@@ -109,7 +109,7 @@
     "115/1800 (kW /rpm)"
    ],
    "engStandby": [
-    null
+    "127/1800 (kW/rpm)"
    ],
    "gov": [
     "Electronic"
@@ -196,7 +196,6 @@
    "engine": "không đủ phiếu: \"B6BT5.9-G2(ACS6)\" \"BBT5.9-G2(ACI6)\" \"6BT5.9-G2(AC36)\" \"BBT5.9-G2(ACS6)\" \"6BT5.9-G2(AC96)\" \"B6BT5.9-G2(AC96)\"",
    "disp": "không đủ phiếu: \"59L\" \"5.9L\"",
    "compr": "không đủ phiếu: \"17.3:01\"",
-   "engStandby": "không đủ phiếu: \"127 /1800 (KW /rpm)\" \"127,/1800 (KW /rpm)\" \"127/1800 (KW /rpm)\" \"127/1800 (kW /rpm)\" \"127 /1800 (kW /rpm)\"",
    "oil": "không đủ phiếu: \"18.4 L\" \"18.4L\" \"16.4 L\"",
    "ip": "không đủ phiếu: \"P23\""
   },
@@ -1550,6 +1549,9 @@
    "engPrime": [
     "115/1800 (kW /rpm)"
    ],
+   "engStandby": [
+    "127/1800 (kW/rpm)"
+   ],
    "gov": [
     "Electronic"
    ],
@@ -1626,7 +1628,6 @@
    "engine": "không đủ phiếu: \"B6BT5.9-G2(ACS6)\" \"BBT5.9-G2(ACI6)\" \"6BT5.9-G2(AC36)\" \"BBT5.9-G2(ACS6)\" \"6BT5.9-G2(AC96)\" \"B6BT5.9-G2(AC96)\"",
    "disp": "không đủ phiếu: \"59L\" \"5.9L\"",
    "compr": "không đủ phiếu: \"17.3:01\"",
-   "engStandby": "không đủ phiếu: \"127 /1800 (KW /rpm)\" \"127,/1800 (KW /rpm)\" \"127/1800 (KW /rpm)\" \"127/1800 (kW /rpm)\" \"127 /1800 (kW /rpm)\"",
    "oil": "không đủ phiếu: \"18.4 L\" \"18.4L\" \"16.4 L\"",
    "ip": "không đủ phiếu: \"P23\"",
    "bore": "thiếu một trong ba số nên không kiểm được",

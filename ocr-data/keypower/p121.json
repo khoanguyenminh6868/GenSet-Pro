@@ -106,7 +106,7 @@
     null
    ],
    "engPrime": [
-    null
+    "1975/1500 (kW/rpm)"
    ],
    "engStandby": [
     "2183/1500 (kW /rpm)"
@@ -195,7 +195,6 @@
    "auxV": "không đủ phiếu: \"2 x 24 Volt Electric\"",
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "compr": "không đủ phiếu: \"13:1 nominal\"",
-   "engPrime": "không đủ phiếu: \"1975/1500 (kW /rpm)\" \"1975/1500 (KW /rpm)\"",
    "intake": "tờ ghi TBD",
    "coolAir": "tờ ghi TBD",
    "ip": "không đủ phiếu: \"P23\""
@@ -1546,6 +1545,9 @@
    "disp": [
     "61.123 L"
    ],
+   "engPrime": [
+    "1975/1500 (kW/rpm)"
+   ],
    "engStandby": [
     "2183/1500 (kW /rpm)"
    ],
@@ -1624,7 +1626,6 @@
    "auxV": "không đủ phiếu: \"2 x 24 Volt Electric\"",
    "tank": "chỉ đọc được một cột: TBD | 2000",
    "compr": "không đủ phiếu: \"13:1 nominal\"",
-   "engPrime": "không đủ phiếu: \"1975/1500 (kW /rpm)\" \"1975/1500 (KW /rpm)\"",
    "intake": "tờ ghi TBD",
    "coolAir": "tờ ghi TBD",
    "ip": "không đủ phiếu: \"P23\""

@@ -106,10 +106,10 @@
     "18:1"
    ],
    "engPrime": [
-    null
+    "144/1800 (kW/rpm)"
    ],
    "engStandby": [
-    null
+    "158/1800 (kW/rpm)"
    ],
    "gov": [
     "Electronic"
@@ -192,8 +192,6 @@
    "coolSysAir": "không thấy nhãn (Cooling air flow)",
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "height#2": "không đủ phiếu: \"1780\" \"1760\"",
-   "engPrime": "không đủ phiếu: \"144 /1800 (KW /rpm)\" \"144/1800 (KW /rpm)\" \"144,/1800 (kW /rpm)\" \"144 /1800 (kW /rpm)\" \"144/1800 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"158/1800 (KW /rpm)\" \"1588/1800 (KW /rpm)\" \"158/1800 (kW /rpm)\" \"1568/1800 (kW /rpm)\"",
    "speedStab": "phần sau ký hiệu có 9 nét chữ, chữ đọc: \"<+/-05%\"",
    "ip": "không đủ phiếu: \"P23\""
   },
@@ -1549,6 +1547,12 @@
    "compr": [
     "18:1"
    ],
+   "engPrime": [
+    "144/1800 (kW/rpm)"
+   ],
+   "engStandby": [
+    "158/1800 (kW/rpm)"
+   ],
    "gov": [
     "Electronic"
    ],
@@ -1624,8 +1628,6 @@
    "coolSysAir": "không thấy nhãn (Cooling air flow)",
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "height#2": "không đủ phiếu: \"1780\" \"1760\"",
-   "engPrime": "không đủ phiếu: \"144 /1800 (KW /rpm)\" \"144/1800 (KW /rpm)\" \"144,/1800 (kW /rpm)\" \"144 /1800 (kW /rpm)\" \"144/1800 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"158/1800 (KW /rpm)\" \"1588/1800 (KW /rpm)\" \"158/1800 (kW /rpm)\" \"1568/1800 (kW /rpm)\"",
    "speedStab": "phần sau ký hiệu có 9 nét chữ, chữ đọc: \"<+/-05%\"",
    "ip": "không đủ phiếu: \"P23\"",
    "engine": "mã đọc \"BM11G135/6\" chỉ khác web \"6M11G135/6\" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được",

@@ -106,7 +106,7 @@
     null
    ],
    "engPrime": [
-    null
+    "60/1500 (kW/rpm)"
    ],
    "engStandby": [
     "66/1500 (kW /rpm)"
@@ -195,7 +195,6 @@
    "startKw": "không đủ phiếu: \"5/3.7\"",
    "auxV": "không đủ phiếu: \"24V /12Vv\" \"24v /1ev\" \"24V /12V\" \"24v /12Vv\" \"24Vv /12Vv\"",
    "compr": "không đủ phiếu: \"16.7:1\" \"18.7:1\" \"18.7:\"",
-   "engPrime": "không đủ phiếu: \"60/1500 (kW /rpm)\" \"80/1500 (KW /rpm)\" \"60/1500 (KW /rpm)\"",
    "coolAir": "tờ ghi TBA",
    "fuel100": "không đủ phiếu: \"17.0 L/H\" \"17.0L/H\" \"170L/H\" \"170 L/H\"",
    "ip": "không đủ phiếu: \"P23\""
@@ -1547,6 +1546,9 @@
    "disp": [
     "4.214L"
    ],
+   "engPrime": [
+    "60/1500 (kW/rpm)"
+   ],
    "engStandby": [
     "66/1500 (kW /rpm)"
    ],
@@ -1625,7 +1627,6 @@
    "startKw": "không đủ phiếu: \"5/3.7\"",
    "auxV": "không đủ phiếu: \"24V /12Vv\" \"24v /1ev\" \"24V /12V\" \"24v /12Vv\" \"24Vv /12Vv\"",
    "compr": "không đủ phiếu: \"16.7:1\" \"18.7:1\" \"18.7:\"",
-   "engPrime": "không đủ phiếu: \"60/1500 (kW /rpm)\" \"80/1500 (KW /rpm)\" \"60/1500 (KW /rpm)\"",
    "coolAir": "tờ ghi TBA",
    "fuel100": "không đủ phiếu: \"17.0 L/H\" \"17.0L/H\" \"170L/H\" \"170 L/H\"",
    "ip": "không đủ phiếu: \"P23\""

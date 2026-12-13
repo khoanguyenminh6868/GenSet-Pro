@@ -106,7 +106,7 @@
     "15:1"
    ],
    "engPrime": [
-    null
+    "1200/1500 (kW/rpm)"
    ],
    "engStandby": [
     "1320/1500 (kW /rpm)"
@@ -198,7 +198,6 @@
    "weight#2": "tờ ghi NA",
    "tank": "tờ ghi NA",
    "tank#2": "tờ ghi NA",
-   "engPrime": "không đủ phiếu: \"1200/1500 (kW /rpm)\" \"1200/1500 (KW /rpm)\" \"1200/1500 (kW/rpm)\"",
    "exhFlow": "tờ ghi N/A",
    "intake": "tờ ghi N/A",
    "ip": "không đủ phiếu: \"P23\""
@@ -1554,6 +1553,9 @@
    "compr": [
     "15:1"
    ],
+   "engPrime": [
+    "1200/1500 (kW/rpm)"
+   ],
    "engStandby": [
     "1320/1500 (kW /rpm)"
    ],
@@ -1632,7 +1634,6 @@
    "weight#2": "tờ ghi NA",
    "tank": "tờ ghi NA",
    "tank#2": "tờ ghi NA",
-   "engPrime": "không đủ phiếu: \"1200/1500 (kW /rpm)\" \"1200/1500 (KW /rpm)\" \"1200/1500 (kW/rpm)\"",
    "exhFlow": "tờ ghi N/A",
    "intake": "tờ ghi N/A",
    "ip": "không đủ phiếu: \"P23\"",

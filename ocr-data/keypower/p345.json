@@ -109,7 +109,7 @@
     "49/1500 (kW /rpm)"
    ],
    "engStandby": [
-    null
+    "54/1500 (kW/rpm)"
    ],
    "gov": [
     null
@@ -194,7 +194,6 @@
    "asp": "không đủ phiếu: \"TC\"",
    "disp": "ô có 4 nét chữ, chữ đọc \"35L\" cần 3",
    "compr": "không đủ phiếu: \"18:01\"",
-   "engStandby": "không đủ phiếu: \"54/1500 (kW /rpm)\" \"54/1500 (KW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "coolant": "ô có 4 nét chữ, chữ đọc \"35L\" cần 3",
    "coolAir": "tờ ghi TBD",
@@ -1552,6 +1551,9 @@
    "engPrime": [
     "49/1500 (kW /rpm)"
    ],
+   "engStandby": [
+    "54/1500 (kW/rpm)"
+   ],
    "coolOpen": [
     "40°C tropical radiator"
    ],
@@ -1614,7 +1616,6 @@
    "asp": "không đủ phiếu: \"TC\"",
    "disp": "ô có 4 nét chữ, chữ đọc \"35L\" cần 3",
    "compr": "tờ in \"18:01\" (lỗi in tỉ số nén): để trống",
-   "engStandby": "không đủ phiếu: \"54/1500 (kW /rpm)\" \"54/1500 (KW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "coolant": "ô có 4 nét chữ, chữ đọc \"35L\" cần 3",
    "coolAir": "tờ ghi TBD",

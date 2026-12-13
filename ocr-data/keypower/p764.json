@@ -106,7 +106,7 @@
     "18.2 :1"
    ],
    "engPrime": [
-    null
+    "34/1800 (kW/rpm)"
    ],
    "engStandby": [
     "38 /1800 (kW/rpm)"
@@ -193,7 +193,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "fuel": "không đủ phiếu: \"8.9\" \"6.9\"",
    "asp": "không đủ phiếu: \"TC\"",
-   "engPrime": "không đủ phiếu: \"34 /1800 (KW /rpm)\" \"34 /1800 (kW /rpm)\" \"34 /1800 (KW/rpm]\" \"34 /1800 (KW/rpm)\" \"34 /1800 (kW/rpm)\"",
    "gov": "không đủ phiếu: \"M\"",
    "oil": "ô có 4 nét chữ, chữ đọc \"56L\" cần 3",
    "coolant": "tờ ghi TBD",
@@ -1568,6 +1567,9 @@
    "compr": [
     "18.2 :1"
    ],
+   "engPrime": [
+    "34/1800 (kW/rpm)"
+   ],
    "engStandby": [
     "38 /1800 (kW/rpm)"
    ],
@@ -1614,7 +1616,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "fuel": "không đủ phiếu: \"8.9\" \"6.9\"",
    "asp": "không đủ phiếu: \"TC\"",
-   "engPrime": "không đủ phiếu: \"34 /1800 (KW /rpm)\" \"34 /1800 (kW /rpm)\" \"34 /1800 (KW/rpm]\" \"34 /1800 (KW/rpm)\" \"34 /1800 (kW/rpm)\"",
    "gov": "không đủ phiếu: \"M\"",
    "oil": "ô có 4 nét chữ, chữ đọc \"56L\" cần 3",
    "coolant": "tờ ghi TBD",

@@ -106,7 +106,7 @@
     "13:1"
    ],
    "engPrime": [
-    null
+    "1331/1800 (kW/rpm)"
    ],
    "engStandby": [
     "1459/1800 (kW /rpm)"
@@ -196,7 +196,6 @@
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "layout": "không đủ phiếu: \"B60°V\" \"BO°V\" \"60°V\"",
-   "engPrime": "không đủ phiếu: \"1331/1800 (kW /rpm)\" \"1331/1800 (KW /rpm)\"",
    "intake": "tờ ghi TBD",
    "coolAir": "tờ ghi TBD",
    "ip": "không đủ phiếu: \"P23\""
@@ -1544,6 +1543,9 @@
    "compr": [
     "13:1"
    ],
+   "engPrime": [
+    "1331/1800 (kW/rpm)"
+   ],
    "engStandby": [
     "1459/1800 (kW /rpm)"
    ],
@@ -1620,7 +1622,6 @@
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "layout": "không đủ phiếu: \"B60°V\" \"BO°V\" \"60°V\"",
-   "engPrime": "không đủ phiếu: \"1331/1800 (kW /rpm)\" \"1331/1800 (KW /rpm)\"",
    "intake": "tờ ghi TBD",
    "coolAir": "tờ ghi TBD",
    "ip": "không đủ phiếu: \"P23\"",

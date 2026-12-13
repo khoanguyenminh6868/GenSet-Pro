@@ -109,7 +109,7 @@
     null
    ],
    "engStandby": [
-    null
+    "721/1500 (kW/rpm)"
    ],
    "gov": [
     "Electronical"
@@ -196,7 +196,6 @@
    "cycle": "không đủ phiếu: \"4 stroke, compression ignition\"",
    "compr": "không đủ phiếu: \"13.8:1\" \"13.6:\" \"13.6:1\"",
    "engPrime": "không đủ phiếu: \"6858/1500 (kW /rpm)\" \"6858/1500 (KW /rpm)\" \"658/1500 (kW /rpm)\" \"658/1500 (KW/rpm)\"",
-   "engStandby": "không đủ phiếu: \"721/1500 (KW /rpm)\" \"721/1500 (kW /rpm)\" \"721/1500 (kW/rpm)\" \"721/1500 (KW/rpm)\" \"7211/1500 (kW /rpm)\"",
    "oil": "không đủ phiếu: \"113.4 L\" \"1134 L\"",
    "intake": "tờ ghi TBD",
    "coolAir": "tờ ghi TBD",
@@ -1556,6 +1555,9 @@
    "disp": [
     "22.921 L"
    ],
+   "engStandby": [
+    "721/1500 (kW/rpm)"
+   ],
    "gov": [
     "Electronical"
    ],
@@ -1626,7 +1628,6 @@
    "cycle": "không đủ phiếu: \"4 stroke, compression ignition\"",
    "compr": "không đủ phiếu: \"13.8:1\" \"13.6:\" \"13.6:1\"",
    "engPrime": "không đủ phiếu: \"6858/1500 (kW /rpm)\" \"6858/1500 (KW /rpm)\" \"658/1500 (kW /rpm)\" \"658/1500 (KW/rpm)\"",
-   "engStandby": "không đủ phiếu: \"721/1500 (KW /rpm)\" \"721/1500 (kW /rpm)\" \"721/1500 (kW/rpm)\" \"721/1500 (KW/rpm)\" \"7211/1500 (kW /rpm)\"",
    "oil": "không đủ phiếu: \"113.4 L\" \"1134 L\"",
    "intake": "tờ ghi TBD",
    "coolAir": "tờ ghi TBD",

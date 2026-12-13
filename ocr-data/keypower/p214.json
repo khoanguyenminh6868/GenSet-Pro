@@ -109,7 +109,7 @@
     "138/1500 (kW /rpm)"
    ],
    "engStandby": [
-    null
+    "152/1500 (kW/rpm)"
    ],
    "gov": [
     "Electronic"
@@ -195,7 +195,6 @@
    "engine": "không đủ phiếu: \"WPBD152E200\" \"WPED152E200\"",
    "disp": "không đủ phiếu: \"8.75 L\" \"6.75L\"",
    "compr": "không đủ phiếu: \"18:01\"",
-   "engStandby": "không đủ phiếu: \"152/1500 (KW /rpm)\" \"152/1500 (kW/rpm)\" \"1562/1500 (kW /rpm)\" \"152/1500 (kW /rpm)\"",
    "oil": "không đủ phiếu: \"18 L\" \"18L\" \"16L\" \"16 L\"",
    "exhFlow": "không đủ phiếu: \"B43 kg/h\" \"843 kg/h\" \"643 kg/h\"",
    "backP": "không đủ phiếu: \"6+0.5 kPa\" \"60.5 kPa\"",
@@ -1555,6 +1554,9 @@
    "engPrime": [
     "138/1500 (kW /rpm)"
    ],
+   "engStandby": [
+    "152/1500 (kW/rpm)"
+   ],
    "gov": [
     "Electronic"
    ],
@@ -1615,7 +1617,6 @@
    "engine": "không đủ phiếu: \"WPBD152E200\" \"WPED152E200\"",
    "disp": "không đủ phiếu: \"8.75 L\" \"6.75L\"",
    "compr": "tờ in \"18:01\" (lỗi in tỉ số nén): để trống",
-   "engStandby": "không đủ phiếu: \"152/1500 (KW /rpm)\" \"152/1500 (kW/rpm)\" \"1562/1500 (kW /rpm)\" \"152/1500 (kW /rpm)\"",
    "oil": "không đủ phiếu: \"18 L\" \"18L\" \"16L\" \"16 L\"",
    "exhFlow": "không đủ phiếu: \"B43 kg/h\" \"843 kg/h\" \"643 kg/h\"",
    "backP": "không đủ phiếu: \"6+0.5 kPa\" \"60.5 kPa\"",

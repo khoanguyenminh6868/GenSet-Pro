@@ -106,7 +106,7 @@
     "14:1"
    ],
    "engPrime": [
-    null
+    "628/1800 (kW/rpm)"
    ],
    "engStandby": [
     null
@@ -196,7 +196,6 @@
    "weight#2": "không đủ phiếu: \"8000\" \"6000\"",
    "tank": "tờ ghi N/A",
    "engine": "không đủ phiếu: \"YCBTD940-D32\" \"YC6TDY40-D32\" \"YCBTD940-032\" \"YCBTDY40-D32\" \"YC6TD940-D32\"",
-   "engPrime": "không đủ phiếu: \"628,/1800 (kW /rpm)\" \"628/1800 (kW /rpm]\" \"628/1800 (kW /rpm)\" \"628/1800 (KW/rpm)\"",
    "engStandby": "không đủ phiếu: \"691,/1800 (KW /rpm)\" \"691,/1800 (kW /rpm)\" \"691/1800 (kW/rpm)\" \"8691/1800 (kW /rpm)\" \"691/1800 (KW/rpm)\" \"6911/1800 (kW /rpm)\"",
    "coolAir": "tờ ghi TBA",
    "ip": "không đủ phiếu: \"P23\""
@@ -1553,6 +1552,9 @@
    "compr": [
     "14:1"
    ],
+   "engPrime": [
+    "628/1800 (kW/rpm)"
+   ],
    "gov": [
     "ECU"
    ],
@@ -1632,7 +1634,6 @@
    "weight#2": "không đủ phiếu: \"8000\" \"6000\"",
    "tank": "tờ ghi N/A",
    "engine": "không đủ phiếu: \"YCBTD940-D32\" \"YC6TDY40-D32\" \"YCBTD940-032\" \"YCBTDY40-D32\" \"YC6TD940-D32\"",
-   "engPrime": "không đủ phiếu: \"628,/1800 (kW /rpm)\" \"628/1800 (kW /rpm]\" \"628/1800 (kW /rpm)\" \"628/1800 (KW/rpm)\"",
    "engStandby": "không đủ phiếu: \"691,/1800 (KW /rpm)\" \"691,/1800 (kW /rpm)\" \"691/1800 (kW/rpm)\" \"8691/1800 (kW /rpm)\" \"691/1800 (KW/rpm)\" \"6911/1800 (kW /rpm)\"",
    "coolAir": "tờ ghi TBA",
    "ip": "không đủ phiếu: \"P23\"",

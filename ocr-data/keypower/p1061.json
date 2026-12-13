@@ -106,10 +106,10 @@
     "17.5:1"
    ],
    "engPrime": [
-    null
+    "140/1500 (kW/rpm)"
    ],
    "engStandby": [
-    null
+    "154/1500 (kW/rpm)"
    ],
    "gov": [
     "ECU"
@@ -193,8 +193,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "height#2": "không đủ phiếu: \"1785\" \"1765\"",
    "engine": "không đủ phiếu: \"YCDBQR23H8-210\" \"YCDBB23H8-210\" \"YCDBQA23H8-210\" \"YCDBR23H8-210\" \"YCDB6QR23H8-210\" \"YCDBQ23H8-210\"",
-   "engPrime": "không đủ phiếu: \"140/1500 (KW /rpm)\" \"140/1500 (kW/rpm)\" \"140/1500 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"154/1500 (KW /rpm)\" \"154,/1500 (KW /rpm)\" \"154/1500 (kW /rpm)\"",
    "coolAir": "tờ ghi TBA",
    "ip": "không đủ phiếu: \"P23\""
   },
@@ -1557,6 +1555,12 @@
    "compr": [
     "17.5:1"
    ],
+   "engPrime": [
+    "140/1500 (kW/rpm)"
+   ],
+   "engStandby": [
+    "154/1500 (kW/rpm)"
+   ],
    "gov": [
     "ECU"
    ],
@@ -1633,8 +1637,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "height#2": "không đủ phiếu: \"1785\" \"1765\"",
    "engine": "không đủ phiếu: \"YCDBQR23H8-210\" \"YCDBB23H8-210\" \"YCDBQA23H8-210\" \"YCDBR23H8-210\" \"YCDB6QR23H8-210\" \"YCDBQ23H8-210\"",
-   "engPrime": "không đủ phiếu: \"140/1500 (KW /rpm)\" \"140/1500 (kW/rpm)\" \"140/1500 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"154/1500 (KW /rpm)\" \"154,/1500 (KW /rpm)\" \"154/1500 (kW /rpm)\"",
    "coolAir": "tờ ghi TBA",
    "ip": "không đủ phiếu: \"P23\"",
    "height": "chỉ đọc được một cột: 1515 | 1785"

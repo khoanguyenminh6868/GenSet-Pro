@@ -109,7 +109,7 @@
     null
    ],
    "engStandby": [
-    null
+    "400/1500 (kW/rpm)"
    ],
    "gov": [
     "ECU"
@@ -195,7 +195,6 @@
    "asp": "không đủ phiếu: \"TCA\"",
    "compr": "không đủ phiếu: \"17:01\" \"17.01\"",
    "engPrime": "không đủ phiếu: \"360,/1500 (kW /rpm)\" \"360/1500 (kW /rpm)\" \"360/1500 (KW /rpm]\" \"3680/1500 (kW /rpm)\" \"3860/1500 (KW/rpm)\"",
-   "engStandby": "không đủ phiếu: \"400/1500 (kW /rpm)\" \"400/1500 (KW /rpm)\" \"400/1300 (kW/rpm)\"",
    "exhTemp": "không đủ phiếu: \"800°C\" \"600°C\"",
    "intake": "không đủ phiếu: \"471.87 L/S\" \"471.67 L/S\"",
    "coolAir": "tờ ghi TBD",
@@ -1547,6 +1546,9 @@
    "disp": [
     "12.8L"
    ],
+   "engStandby": [
+    "400/1500 (kW/rpm)"
+   ],
    "gov": [
     "ECU"
    ],
@@ -1619,7 +1621,6 @@
    "asp": "không đủ phiếu: \"TCA\"",
    "compr": "tờ in \"17:01\" (lỗi in tỉ số nén): để trống",
    "engPrime": "không đủ phiếu: \"360,/1500 (kW /rpm)\" \"360/1500 (kW /rpm)\" \"360/1500 (KW /rpm]\" \"3680/1500 (kW /rpm)\" \"3860/1500 (KW/rpm)\"",
-   "engStandby": "không đủ phiếu: \"400/1500 (kW /rpm)\" \"400/1500 (KW /rpm)\" \"400/1300 (kW/rpm)\"",
    "exhTemp": "không đủ phiếu: \"800°C\" \"600°C\"",
    "intake": "không đủ phiếu: \"471.87 L/S\" \"471.67 L/S\"",
    "coolAir": "tờ ghi TBD",

@@ -109,7 +109,7 @@
     null
    ],
    "engStandby": [
-    null
+    "5111/1800 (kW/rpm)"
    ],
    "gov": [
     "Electronic"
@@ -190,7 +190,6 @@
    "coolSysAir": "không thấy nhãn (Intake air flow)",
    "coolDesign": "không thấy nhãn (Engine water flow)",
    "engPrime": "không đủ phiếu: \"4863/1800 (kW /rpm)\" \"463/1800 (KW /rpm)\" \"463/1800 (kW/rpm)\" \"463/1800 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"5111/1800 (KW /rpm)\" \"511/1800 (kW /rpm)\" \"511/1800 (kW/rpm]\" \"5111/1800 (kW /rpm)\" \"5111/1800 (KW/rpm)\" \"5511/1800 (kW /rpm)\"",
    "intake": "không đủ phiếu: \"847 L/S\" \"647 L/S\"",
    "fuel50": "không đủ phiếu: \"81 L/H\" \"81L/H\" \"61L/H\" \"61 L/H\"",
    "ip": "không đủ phiếu: \"P23\""
@@ -1599,11 +1598,11 @@
    "coolSysAir": "không thấy nhãn (Intake air flow)",
    "coolDesign": "không thấy nhãn (Engine water flow)",
    "engPrime": "không đủ phiếu: \"4863/1800 (kW /rpm)\" \"463/1800 (KW /rpm)\" \"463/1800 (kW/rpm)\" \"463/1800 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"5111/1800 (KW /rpm)\" \"511/1800 (kW /rpm)\" \"511/1800 (kW/rpm]\" \"5111/1800 (kW /rpm)\" \"5111/1800 (KW/rpm)\" \"5511/1800 (kW /rpm)\"",
    "intake": "không đủ phiếu: \"847 L/S\" \"647 L/S\"",
    "fuel50": "không đủ phiếu: \"81 L/H\" \"81L/H\" \"61L/H\" \"61 L/H\"",
    "ip": "không đủ phiếu: \"P23\"",
    "engine": "chỉ khớp web khi bỏ dấu câu (\"KTA19G3\" ↔ \"KTA19-G3\"): để trống, web bù",
+   "engStandby": "5111 kWm không hợp 450 kWe",
    "chargeA": "chưa đủ dữ liệu đặt khoảng hợp lý (2 tờ đã soát có ô này, cần ≥ 5): để trống"
   },
   "eye": [],

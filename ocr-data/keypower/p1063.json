@@ -109,7 +109,7 @@
     null
    ],
    "engStandby": [
-    null
+    "181/1500 (kW/rpm)"
    ],
    "gov": [
     "ECU"
@@ -196,7 +196,6 @@
    "height": "không đủ phiếu: \"1530\" \"15630\"",
    "weight": "không đủ phiếu: \"15685\" \"1585\"",
    "engPrime": "không đủ phiếu: \"1865/1500 (kW /rpm)\" \"1685/1500 (KW /rpm)\" \"1865/1500 (kW/rpm)\" \"165/1500 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"181/1500 (KW /rpm)\" \"181/1500 (kW /rpm)\"",
    "coolAir": "tờ ghi TBA",
    "ip": "không đủ phiếu: \"P23\""
   },
@@ -1542,6 +1541,9 @@
    "compr": [
     "17.5:1"
    ],
+   "engStandby": [
+    "181/1500 (kW/rpm)"
+   ],
    "gov": [
     "ECU"
    ],
@@ -1621,7 +1623,6 @@
    "height": "chỉ đọc được một cột: 1530 | 1780",
    "weight": "chỉ đọc được một cột: 1585 | 2365",
    "engPrime": "không đủ phiếu: \"1865/1500 (kW /rpm)\" \"1685/1500 (KW /rpm)\" \"1865/1500 (kW/rpm)\" \"165/1500 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"181/1500 (KW /rpm)\" \"181/1500 (kW /rpm)\"",
    "coolAir": "tờ ghi TBA",
    "ip": "không đủ phiếu: \"P23\"",
    "engine": "mã đọc \"YCBA245-D30\" chỉ khác web \"YC6A245-D30\" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được"

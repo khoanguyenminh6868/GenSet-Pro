@@ -106,7 +106,7 @@
     null
    ],
    "engPrime": [
-    null
+    "120/1500 (kW/rpm)"
    ],
    "engStandby": [
     "132/1500 (kW /rpm)"
@@ -195,7 +195,6 @@
    "engine": "không đủ phiếu: \"WPBD132E200\" \"WPED132E200\"",
    "disp": "không đủ phiếu: \"8.75 L\" \"6.75L\" \"8.75L\"",
    "compr": "không đủ phiếu: \"18:01\"",
-   "engPrime": "không đủ phiếu: \"120/1500 (KW /rpm)\" \"120/1500 (kW/rpm)\" \"120/1500 (kW /rpm)\"",
    "exhFlow": "không đủ phiếu: \"483 kg/h\" \"463 kg/h\"",
    "backP": "không đủ phiếu: \"8.5 kPa\" \"6.5 kPa\"",
    "intake": "không đủ phiếu: \"544 kg/h\"",
@@ -1549,6 +1548,9 @@
    "asp": [
     "Turbocharged and aftercooled"
    ],
+   "engPrime": [
+    "120/1500 (kW/rpm)"
+   ],
    "engStandby": [
     "132/1500 (kW /rpm)"
    ],
@@ -1621,7 +1623,6 @@
    "engine": "không đủ phiếu: \"WPBD132E200\" \"WPED132E200\"",
    "disp": "không đủ phiếu: \"8.75 L\" \"6.75L\" \"8.75L\"",
    "compr": "tờ in \"18:01\" (lỗi in tỉ số nén): để trống",
-   "engPrime": "không đủ phiếu: \"120/1500 (KW /rpm)\" \"120/1500 (kW/rpm)\" \"120/1500 (kW /rpm)\"",
    "exhFlow": "không đủ phiếu: \"483 kg/h\" \"463 kg/h\"",
    "backP": "không đủ phiếu: \"8.5 kPa\" \"6.5 kPa\"",
    "intake": "không đủ phiếu: \"544 kg/h\"",

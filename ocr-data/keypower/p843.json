@@ -109,7 +109,7 @@
     "244 /1800 (kW /rpm)"
    ],
    "engStandby": [
-    null
+    "271/1800 (kW/rpm)"
    ],
    "gov": [
     "M/E"
@@ -197,7 +197,6 @@
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "disp": "không đủ phiếu: \"11.806 L\" \"11.906 L\"",
-   "engStandby": "không đủ phiếu: \"271/1800 (KW /rpm)\" \"271/1800 (kW /rpm)\" \"271/1800 (kW/rpm)\" \"271/1800 (KW/rpm)\" \"2711/1800 (kW /rpm)\"",
    "speedStab": "phần sau ký hiệu có 6 nét chữ, chữ đọc: \"<x5%\" \"<#5%\" \"<+5%\"",
    "exhFlow": "không đủ phiếu: \"1850 kg/h\"",
    "coolAir": "tờ ghi TBD",
@@ -1551,6 +1550,9 @@
    "engPrime": [
     "244 /1800 (kW /rpm)"
    ],
+   "engStandby": [
+    "271/1800 (kW/rpm)"
+   ],
    "gov": [
     "M/E"
    ],
@@ -1616,7 +1618,6 @@
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "disp": "không đủ phiếu: \"11.806 L\" \"11.906 L\"",
-   "engStandby": "không đủ phiếu: \"271/1800 (KW /rpm)\" \"271/1800 (kW /rpm)\" \"271/1800 (kW/rpm)\" \"271/1800 (KW/rpm)\" \"2711/1800 (kW /rpm)\"",
    "speedStab": "phần sau ký hiệu có 6 nét chữ, chữ đọc: \"<x5%\" \"<#5%\" \"<+5%\"",
    "exhFlow": "không đủ phiếu: \"1850 kg/h\"",
    "coolAir": "tờ ghi TBD",

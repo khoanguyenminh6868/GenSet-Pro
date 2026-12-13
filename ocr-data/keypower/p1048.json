@@ -109,7 +109,7 @@
     "70/1500 (kW /rpm)"
    ],
    "engStandby": [
-    null
+    "77/1500 (kW/rpm)"
    ],
    "gov": [
     null
@@ -193,7 +193,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "startKw": "không đủ phiếu: \"5.5\" \"55\"",
    "weight": "không đủ phiếu: \"855\" \"955\" \"a55\"",
-   "engStandby": "không đủ phiếu: \"77/1500 (kW /rpm)\" \"77/1500 (kW/rpm)\" \"77/1500 (KW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "oil": "không đủ phiếu: \"13.5 L\" \"13.5L\" \"135L\"",
    "coolAir": "tờ ghi TBA",
@@ -1555,6 +1554,9 @@
    "engPrime": [
     "70/1500 (kW /rpm)"
    ],
+   "engStandby": [
+    "77/1500 (kW/rpm)"
+   ],
    "coolOpen": [
     "40°C tropical radiator"
    ],
@@ -1622,7 +1624,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "startKw": "không đủ phiếu: \"5.5\" \"55\"",
    "weight": "chỉ đọc được một cột: 955 | 1125",
-   "engStandby": "không đủ phiếu: \"77/1500 (kW /rpm)\" \"77/1500 (kW/rpm)\" \"77/1500 (KW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "oil": "không đủ phiếu: \"13.5 L\" \"13.5L\" \"135L\"",
    "coolAir": "tờ ghi TBA",

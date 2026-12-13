@@ -106,7 +106,7 @@
     null
    ],
    "engPrime": [
-    null
+    "1100/1500 (kW/rpm)"
    ],
    "engStandby": [
     "1210/1500 (kW /rpm)"
@@ -194,7 +194,6 @@
    "tank": "tờ ghi NA",
    "tank#2": "tờ ghi NA",
    "compr": "không đủ phiếu: \"15.7: 1\" \"18.7: 1\" \"16.7: 1\"",
-   "engPrime": "không đủ phiếu: \"1100/1500 (kW /rpm)\" \"1100/1500 (KW /rpm)\"",
    "exhFlow": "không đủ phiếu: \"5738kg/h\" \"5739kg/h\"",
    "intake": "không đủ phiếu: \"5520 kg/h\"",
    "coolAir": "tờ ghi TBD",
@@ -1552,6 +1551,9 @@
    "disp": [
     "39.2L"
    ],
+   "engPrime": [
+    "1100/1500 (kW/rpm)"
+   ],
    "engStandby": [
     "1210/1500 (kW /rpm)"
    ],
@@ -1626,7 +1628,6 @@
    "tank": "tờ ghi NA",
    "tank#2": "tờ ghi NA",
    "compr": "không đủ phiếu: \"15.7: 1\" \"18.7: 1\" \"16.7: 1\"",
-   "engPrime": "không đủ phiếu: \"1100/1500 (kW /rpm)\" \"1100/1500 (KW /rpm)\"",
    "exhFlow": "không đủ phiếu: \"5738kg/h\" \"5739kg/h\"",
    "intake": "không đủ phiếu: \"5520 kg/h\"",
    "coolAir": "tờ ghi TBD",

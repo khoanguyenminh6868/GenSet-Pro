@@ -106,7 +106,7 @@
     "16:1"
    ],
    "engPrime": [
-    null
+    "251/1800 (kW/rpm)"
    ],
    "engStandby": [
     "276/1800 (kW/rpm)"
@@ -197,7 +197,6 @@
    "height": "không đủ phiếu: \"TBD\" \"T8D\"",
    "weight": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
-   "engPrime": "không đủ phiếu: \"251,/1800 (kW /rpm)\" \"251/1800 (kW /rpm)\" \"251/1800 (kW /rpm]\" \"251/1800 (KW/rpm)\" \"2511/1800 (kW /rpm)\"",
    "exhTemp": "không đủ phiếu: \"427\"",
    "exhFlow": "không đủ phiếu: \"ee\" \"22\"",
    "backP": "không đủ phiếu: \"100\"",
@@ -1551,6 +1550,9 @@
    "compr": [
     "16:1"
    ],
+   "engPrime": [
+    "251/1800 (kW/rpm)"
+   ],
    "engStandby": [
     "276/1800 (kW/rpm)"
    ],
@@ -1622,7 +1624,6 @@
    "height": "chỉ đọc được một cột: TBD | 2250",
    "weight": "chỉ đọc được một cột: TBD | 30186",
    "tank": "chỉ đọc được một cột: TBD | 500",
-   "engPrime": "không đủ phiếu: \"251,/1800 (kW /rpm)\" \"251/1800 (kW /rpm)\" \"251/1800 (kW /rpm]\" \"251/1800 (KW/rpm)\" \"2511/1800 (kW /rpm)\"",
    "exhTemp": "không đủ phiếu: \"427\"",
    "exhFlow": "không đủ phiếu: \"ee\" \"22\"",
    "backP": "không đủ phiếu: \"100\"",

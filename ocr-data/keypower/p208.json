@@ -106,7 +106,7 @@
     null
    ],
    "engPrime": [
-    null
+    "60/1500 (kW/rpm)"
    ],
    "engStandby": [
     "66/1500 (kW /rpm)"
@@ -194,7 +194,6 @@
    "fuel": "không đủ phiếu: \"15.8\" \"15.6\"",
    "engine": "không đủ phiếu: \"WP4.1DBBE200\" \"WP4.1DB6E200\" \"\\WP4.1DBBE200\" \"WP4.1D66E200\"",
    "compr": "không đủ phiếu: \"172.5:1\" \"17.51\" \"17.5:\" \"17.5:1\" \"12.5:\" \"17.5.1\"",
-   "engPrime": "không đủ phiếu: \"60/1500 (kW /rpm)\" \"80/1500 (kW/rpm)\" \"60/1500 (KW /rpm)\"",
    "exhFlow": "không đủ phiếu: \"315.3 kg/h\"",
    "intake": "không đủ phiếu: \"302 kg/h\"",
    "coolAir": "tờ ghi TBD",
@@ -1566,6 +1565,9 @@
    "disp": [
     "4.087 L"
    ],
+   "engPrime": [
+    "60/1500 (kW/rpm)"
+   ],
    "engStandby": [
     "66/1500 (kW /rpm)"
    ],
@@ -1631,7 +1633,6 @@
    "fuel": "không đủ phiếu: \"15.8\" \"15.6\"",
    "engine": "không đủ phiếu: \"WP4.1DBBE200\" \"WP4.1DB6E200\" \"\\WP4.1DBBE200\" \"WP4.1D66E200\"",
    "compr": "không đủ phiếu: \"172.5:1\" \"17.51\" \"17.5:\" \"17.5:1\" \"12.5:\" \"17.5.1\"",
-   "engPrime": "không đủ phiếu: \"60/1500 (kW /rpm)\" \"80/1500 (kW/rpm)\" \"60/1500 (KW /rpm)\"",
    "exhFlow": "không đủ phiếu: \"315.3 kg/h\"",
    "intake": "không đủ phiếu: \"302 kg/h\"",
    "coolAir": "tờ ghi TBD",

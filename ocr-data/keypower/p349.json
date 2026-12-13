@@ -106,7 +106,7 @@
     null
    ],
    "engPrime": [
-    null
+    "51/1500 (kW/rpm)"
    ],
    "engStandby": [
     "56/1500 (kW /rpm)"
@@ -195,7 +195,6 @@
    "asp": "không đủ phiếu: \"TC\"",
    "disp": "không đủ phiếu: \"4.3L\" \"43L\"",
    "compr": "không đủ phiếu: \"18:01\"",
-   "engPrime": "không đủ phiếu: \"51/1500 (kW /rpm)\" \"51/1500 (KW /rpm)\" \"51/1500 (kW/rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "exhTemp": "không đủ phiếu: \"800°C\" \"600°C\"",
    "coolAir": "tờ ghi TBD",
@@ -1549,6 +1548,9 @@
    "cycle": [
     "Four stroke"
    ],
+   "engPrime": [
+    "51/1500 (kW/rpm)"
+   ],
    "engStandby": [
     "56/1500 (kW /rpm)"
    ],
@@ -1624,7 +1626,6 @@
    "asp": "không đủ phiếu: \"TC\"",
    "disp": "không đủ phiếu: \"4.3L\" \"43L\"",
    "compr": "tờ in \"18:01\" (lỗi in tỉ số nén): để trống",
-   "engPrime": "không đủ phiếu: \"51/1500 (kW /rpm)\" \"51/1500 (KW /rpm)\" \"51/1500 (kW/rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "exhTemp": "không đủ phiếu: \"800°C\" \"600°C\"",
    "coolAir": "tờ ghi TBD",

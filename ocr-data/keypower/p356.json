@@ -109,7 +109,7 @@
     "128/1500 (kW /rpm)"
    ],
    "engStandby": [
-    null
+    "141/1500 (kW/rpm)"
    ],
    "gov": [
     null
@@ -193,7 +193,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "asp": "không đủ phiếu: \"TCA\"",
    "compr": "không đủ phiếu: \"16:01\"",
-   "engStandby": "không đủ phiếu: \"141/1500 (KW /rpm)\" \"141/1500 (KW /rpm]\" \"141/1500 (kW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "oil": "không đủ phiếu: \"17.5 L\" \"17.5L\" \"175L\"",
    "coolant": "ô có 4 nét chữ, chữ đọc \"96L\" cần 3",
@@ -1556,6 +1555,9 @@
    "engPrime": [
     "128/1500 (kW /rpm)"
    ],
+   "engStandby": [
+    "141/1500 (kW/rpm)"
+   ],
    "coolOpen": [
     "40°C tropical radiator"
    ],
@@ -1614,7 +1616,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "asp": "không đủ phiếu: \"TCA\"",
    "compr": "tờ in \"16:01\" (lỗi in tỉ số nén): để trống",
-   "engStandby": "không đủ phiếu: \"141/1500 (KW /rpm)\" \"141/1500 (KW /rpm]\" \"141/1500 (kW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "oil": "không đủ phiếu: \"17.5 L\" \"17.5L\" \"175L\"",
    "coolant": "ô có 4 nét chữ, chữ đọc \"96L\" cần 3",

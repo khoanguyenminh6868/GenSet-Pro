@@ -106,7 +106,7 @@
     "17.5:1"
    ],
    "engPrime": [
-    null
+    "25/1500 (kW/rpm)"
    ],
    "engStandby": [
     "27.5 /1500 (kW /rpm)"
@@ -192,7 +192,6 @@
    "coolSysAir": "không thấy nhãn (Cooling air flow)",
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "length": "không đủ phiếu: \"1850\" \"1650\"",
-   "engPrime": "không đủ phiếu: \"25/1500 (kW /rpm)\" \"25/1500 (kW/rpm)\" \"25/1500 (KW /rpm)\"",
    "coolant": "không đủ phiếu: \"12.5 L\" \"12.5L\" \"125L\" \"1251L\"",
    "coolAir": "tờ ghi TBA",
    "fuel75": "không đủ phiếu: \"52L/H\" \"5.2 L/H\"",
@@ -1553,6 +1552,9 @@
    "compr": [
     "17.5:1"
    ],
+   "engPrime": [
+    "25/1500 (kW/rpm)"
+   ],
    "engStandby": [
     "27.5 /1500 (kW /rpm)"
    ],
@@ -1625,7 +1627,6 @@
    "coolSysAir": "không thấy nhãn (Cooling air flow)",
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "length": "chỉ đọc được một cột: 1850 | 2100",
-   "engPrime": "không đủ phiếu: \"25/1500 (kW /rpm)\" \"25/1500 (kW/rpm)\" \"25/1500 (KW /rpm)\"",
    "coolant": "không đủ phiếu: \"12.5 L\" \"12.5L\" \"125L\" \"1251L\"",
    "coolAir": "tờ ghi TBA",
    "fuel75": "không đủ phiếu: \"52L/H\" \"5.2 L/H\"",

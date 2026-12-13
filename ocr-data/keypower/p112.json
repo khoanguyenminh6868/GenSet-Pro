@@ -106,7 +106,7 @@
     null
    ],
    "engPrime": [
-    null
+    "705/1500 (kW/rpm)"
    ],
    "engStandby": [
     "786/1500 (kW /rpm)"
@@ -198,7 +198,6 @@
    "weight": "không đủ phiếu: \"8000\" \"6000\"",
    "cycle": "không đủ phiếu: \"4 stroke, compression ignition\"",
    "compr": "không đủ phiếu: \"13.8:1\" \"13.6:\" \"13.6:1\"",
-   "engPrime": "không đủ phiếu: \"705/1500 (kW /rpm)\" \"705/1500 (KW /rpm)\" \"705/1500 (KW/rpm)\"",
    "oil": "không đủ phiếu: \"113.4 L\" \"1134 L\"",
    "exhFlow": "không đủ phiếu: \"193 m3/min\" \"183 m3/min\"",
    "intake": "tờ ghi TBD",
@@ -1505,7 +1504,6 @@
    "weight": "không đủ phiếu: \"8000\" \"6000\"",
    "cycle": "không đủ phiếu: \"4 stroke, compression ignition\"",
    "compr": "không đủ phiếu: \"13.8:1\" \"13.6:\" \"13.6:1\"",
-   "engPrime": "không đủ phiếu: \"705/1500 (kW /rpm)\" \"705/1500 (KW /rpm)\" \"705/1500 (KW/rpm)\"",
    "oil": "không đủ phiếu: \"113.4 L\" \"1134 L\"",
    "exhFlow": "không đủ phiếu: \"193 m3/min\" \"183 m3/min\"",
    "intake": "tờ ghi TBD",

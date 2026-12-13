@@ -106,7 +106,7 @@
     "18.5:1"
    ],
    "engPrime": [
-    null
+    "55/1800 (kW/rpm)"
    ],
    "engStandby": [
     "60/1800 (kW /rpm)"
@@ -195,7 +195,6 @@
    "weight#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
-   "engPrime": "không đủ phiếu: \"55/1800 (kW /rpm)\" \"55/1800 (KW /rpm)\" \"55,1800 (KW /rpm)\" \"55/1800 (kW/rpm)\"",
    "oil": "không đủ phiếu: \"75L\" \"7.5L\"",
    "coolant": "không đủ phiếu: \"4.8L\" \"48L\" \"481L\"",
    "speedStab": "phần sau ký hiệu có 6 nét chữ, chữ đọc: \"<x5%\" \"<#5%\" \"<+5%\"",
@@ -1549,6 +1548,9 @@
    "compr": [
     "18.5:1"
    ],
+   "engPrime": [
+    "55/1800 (kW/rpm)"
+   ],
    "engStandby": [
     "60/1800 (kW /rpm)"
    ],
@@ -1621,7 +1623,6 @@
    "weight#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
-   "engPrime": "không đủ phiếu: \"55/1800 (kW /rpm)\" \"55/1800 (KW /rpm)\" \"55,1800 (KW /rpm)\" \"55/1800 (kW/rpm)\"",
    "oil": "không đủ phiếu: \"75L\" \"7.5L\"",
    "coolant": "không đủ phiếu: \"4.8L\" \"48L\" \"481L\"",
    "speedStab": "phần sau ký hiệu có 6 nét chữ, chữ đọc: \"<x5%\" \"<#5%\" \"<+5%\"",

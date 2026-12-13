@@ -106,7 +106,7 @@
     "14.5:1"
    ],
    "engPrime": [
-    null
+    "915/1800 (kW/rpm)"
    ],
    "engStandby": [
     "1007/1800 (kW /rpm)"
@@ -190,7 +190,6 @@
    "coolSysAir": "không thấy nhãn (Intake air flow)",
    "coolDesign": "không thấy nhãn (Engine water flow)",
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
-   "engPrime": "không đủ phiếu: \"915/1800 (kW /rpm)\" \"915/1800 (KW/rpm)\" \"9915/1800 (kW /rpm)\"",
    "fuel75": "không đủ phiếu: \"184 L/H\" \"164 L/H\"",
    "ip": "không đủ phiếu: \"P23\""
   },
@@ -1527,6 +1526,9 @@
    "compr": [
     "14.5:1"
    ],
+   "engPrime": [
+    "915/1800 (kW/rpm)"
+   ],
    "engStandby": [
     "1007/1800 (kW /rpm)"
    ],
@@ -1603,7 +1605,6 @@
    "coolSysAir": "không thấy nhãn (Intake air flow)",
    "coolDesign": "không thấy nhãn (Engine water flow)",
    "tank": "chỉ đọc được một cột: TBD | 1000",
-   "engPrime": "không đủ phiếu: \"915/1800 (kW /rpm)\" \"915/1800 (KW/rpm)\" \"9915/1800 (kW /rpm)\"",
    "fuel75": "không đủ phiếu: \"184 L/H\" \"164 L/H\"",
    "ip": "không đủ phiếu: \"P23\"",
    "chargeA": "chưa đủ dữ liệu đặt khoảng hợp lý (2 tờ đã soát có ô này, cần ≥ 5): để trống"

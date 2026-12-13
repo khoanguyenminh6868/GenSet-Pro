@@ -106,7 +106,7 @@
     "16.5:1"
    ],
    "engPrime": [
-    null
+    "480/1500 (kW/rpm)"
    ],
    "engStandby": [
     "530/1500 (kW /rpm)"
@@ -197,7 +197,6 @@
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "engine": "không đủ phiếu: \"BF8M1015CP-LA G4\" \"BFBM1015CP-LA G4\"",
    "layout": "không đủ phiếu: \"V-form 80° angle\" \"V-form 90° angle\"",
-   "engPrime": "không đủ phiếu: \"480/1500 (kW /rpm)\" \"480/1500 (KW /rpm)\" \"480/1500 (kW/rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "speedStab": "phần sau ký hiệu có 6 nét chữ, chữ đọc: \"<x5%\" \"<#5%\" \"<+5%\"",
    "exhTemp": "không đủ phiếu: \"830°C\" \"630°C\"",
@@ -1556,6 +1555,9 @@
    "compr": [
     "16.5:1"
    ],
+   "engPrime": [
+    "480/1500 (kW/rpm)"
+   ],
    "engStandby": [
     "530/1500 (kW /rpm)"
    ],
@@ -1618,7 +1620,6 @@
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "engine": "không đủ phiếu: \"BF8M1015CP-LA G4\" \"BFBM1015CP-LA G4\"",
    "layout": "không đủ phiếu: \"V-form 80° angle\" \"V-form 90° angle\"",
-   "engPrime": "không đủ phiếu: \"480/1500 (kW /rpm)\" \"480/1500 (KW /rpm)\" \"480/1500 (kW/rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "speedStab": "phần sau ký hiệu có 6 nét chữ, chữ đọc: \"<x5%\" \"<#5%\" \"<+5%\"",
    "exhTemp": "không đủ phiếu: \"830°C\" \"630°C\"",

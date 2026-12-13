@@ -106,7 +106,7 @@
     "17.3:1"
    ],
    "engPrime": [
-    null
+    "62/1800 (kW/rpm)"
    ],
    "engStandby": [
     "68/1800 (kW /rpm)"
@@ -194,7 +194,6 @@
    "engine": "không đủ phiếu: \"4HT4.3-G21\" \"4HT4.3G21\" \"4HT4.36G21\"",
    "asp": "không đủ phiếu: \"TC\"",
    "disp": "không đủ phiếu: \"4.3L\" \"43L\"",
-   "engPrime": "không đủ phiếu: \"62/1800 (kW /rpm)\" \"62/1800 (kW/rpm)\" \"62/1800 (KW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "speedStab": "ký hiệu đầu ô theo hình nét là \"\", khung cần \"≤\"",
    "exhTemp": "không đủ phiếu: \"800°C\" \"600°C\"",
@@ -1554,6 +1553,9 @@
    "compr": [
     "17.3:1"
    ],
+   "engPrime": [
+    "62/1800 (kW/rpm)"
+   ],
    "engStandby": [
     "68/1800 (kW /rpm)"
    ],
@@ -1625,7 +1627,6 @@
    "engine": "không đủ phiếu: \"4HT4.3-G21\" \"4HT4.3G21\" \"4HT4.36G21\"",
    "asp": "không đủ phiếu: \"TC\"",
    "disp": "không đủ phiếu: \"4.3L\" \"43L\"",
-   "engPrime": "không đủ phiếu: \"62/1800 (kW /rpm)\" \"62/1800 (kW/rpm)\" \"62/1800 (KW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "speedStab": "ký hiệu đầu ô theo hình nét là \"\", khung cần \"≤\"",
    "exhTemp": "không đủ phiếu: \"800°C\" \"600°C\"",

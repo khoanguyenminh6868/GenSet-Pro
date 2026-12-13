@@ -106,7 +106,7 @@
     "16.5:1"
    ],
    "engPrime": [
-    null
+    "306/1800 (kW/rpm)"
    ],
    "engStandby": [
     "341/1800 (kW /rpm)"
@@ -198,7 +198,6 @@
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "engine": "không đủ phiếu: \"BF6M1015C-LA G3B\" \"BFEM1015C-LA G3B\"",
    "disp": "không đủ phiếu: \"11.806 L\" \"11.906 L\"",
-   "engPrime": "không đủ phiếu: \"306,/1800 (kW /rpm)\" \"3086/1800 (kW /rpm)\" \"306,/1800 (KW /rpm]\" \"306/1800 (kW /rpm)\" \"306/1800 (KW/rpm)\"",
    "speedStab": "phần sau ký hiệu có 6 nét chữ, chữ đọc: \"<x5%\" \"<#5%\" \"<+5%\"",
    "exhTemp": "không đủ phiếu: \"485°C\" \"465°C\"",
    "exhFlow": "không đủ phiếu: \"2150 kg/h\"",
@@ -1554,6 +1553,9 @@
    "compr": [
     "16.5:1"
    ],
+   "engPrime": [
+    "306/1800 (kW/rpm)"
+   ],
    "engStandby": [
     "341/1800 (kW /rpm)"
    ],
@@ -1617,7 +1619,6 @@
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "engine": "không đủ phiếu: \"BF6M1015C-LA G3B\" \"BFEM1015C-LA G3B\"",
    "disp": "không đủ phiếu: \"11.806 L\" \"11.906 L\"",
-   "engPrime": "không đủ phiếu: \"306,/1800 (kW /rpm)\" \"3086/1800 (kW /rpm)\" \"306,/1800 (KW /rpm]\" \"306/1800 (kW /rpm)\" \"306/1800 (KW/rpm)\"",
    "speedStab": "phần sau ký hiệu có 6 nét chữ, chữ đọc: \"<x5%\" \"<#5%\" \"<+5%\"",
    "exhTemp": "không đủ phiếu: \"485°C\" \"465°C\"",
    "exhFlow": "không đủ phiếu: \"2150 kg/h\"",

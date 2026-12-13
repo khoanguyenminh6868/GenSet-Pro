@@ -106,7 +106,7 @@
     "17.25:1"
    ],
    "engPrime": [
-    null
+    "55/1500 (kW/rpm)"
    ],
    "engStandby": [
     "60.5/1500 (kW /rpm)"
@@ -195,7 +195,6 @@
    "fuel": "không đủ phiếu: \"14.8\" \"14.6\"",
    "battN": "không đủ phiếu: \"2 (PARALLELING)\"",
    "weight#2": "không đủ phiếu: \"1850\" \"1650\"",
-   "engPrime": "không đủ phiếu: \"55/1500 (kW /rpm)\" \"55/1500 (KW /rpm)\" \"55/1500 (kW/rpm)\"",
    "coolant": "không đủ phiếu: \"10.2 L\" \"102L\" \"10.2L\"",
    "intake": "tờ ghi TBA",
    "coolAir": "tờ ghi TBA",
@@ -1554,6 +1553,9 @@
    "compr": [
     "17.25:1"
    ],
+   "engPrime": [
+    "55/1500 (kW/rpm)"
+   ],
    "engStandby": [
     "60.5/1500 (kW /rpm)"
    ],
@@ -1629,7 +1631,6 @@
    "fuel": "không đủ phiếu: \"14.8\" \"14.6\"",
    "battN": "không đủ phiếu: \"2 (PARALLELING)\"",
    "weight#2": "không đủ phiếu: \"1850\" \"1650\"",
-   "engPrime": "không đủ phiếu: \"55/1500 (kW /rpm)\" \"55/1500 (KW /rpm)\" \"55/1500 (kW/rpm)\"",
    "coolant": "không đủ phiếu: \"10.2 L\" \"102L\" \"10.2L\"",
    "intake": "tờ ghi TBA",
    "coolAir": "tờ ghi TBA",

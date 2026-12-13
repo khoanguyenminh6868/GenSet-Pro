@@ -106,7 +106,7 @@
     "17.5:1"
    ],
    "engPrime": [
-    null
+    "107/1800 (kW/rpm)"
    ],
    "engStandby": [
     null
@@ -195,7 +195,6 @@
    "auxV": "không đủ phiếu: \"24V/12V\" \"24v/12v\" \"24v/12V\" \"24v/1aVv\"",
    "tank": "không đủ phiếu: \"185\" \"165\"",
    "tank#2": "không đủ phiếu: \"185\" \"1865\" \"165\"",
-   "engPrime": "không đủ phiếu: \"107 /1800 (KW /rpm)\" \"107/1800 (KW /rpm)\" \"107,/1800 (kW/rpm)\" \"107/1800 (kW /rpm)\"",
    "engStandby": "không đủ phiếu: \"118/1800 (KW /rpm)\" \"1187/1800 (KW /rpm)\" \"118/1800 (kW /rpm)\" \"1118/1800 (KW /rpm)\" \"1118/1800 (kW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "coolAir": "tờ ghi TBA",
@@ -1550,6 +1549,9 @@
    "compr": [
     "17.5:1"
    ],
+   "engPrime": [
+    "107/1800 (kW/rpm)"
+   ],
    "coolOpen": [
     "40°C tropical radiator"
    ],
@@ -1625,7 +1627,6 @@
    "auxV": "không đủ phiếu: \"24V/12V\" \"24v/12v\" \"24v/12V\" \"24v/1aVv\"",
    "tank": "không đủ phiếu: \"185\" \"165\"",
    "tank#2": "không đủ phiếu: \"185\" \"1865\" \"165\"",
-   "engPrime": "không đủ phiếu: \"107 /1800 (KW /rpm)\" \"107/1800 (KW /rpm)\" \"107,/1800 (kW/rpm)\" \"107/1800 (kW /rpm)\"",
    "engStandby": "không đủ phiếu: \"118/1800 (KW /rpm)\" \"1187/1800 (KW /rpm)\" \"118/1800 (kW /rpm)\" \"1118/1800 (KW /rpm)\" \"1118/1800 (kW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "coolAir": "tờ ghi TBA",

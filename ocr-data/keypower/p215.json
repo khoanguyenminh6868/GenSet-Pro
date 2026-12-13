@@ -106,7 +106,7 @@
     null
    ],
    "engPrime": [
-    null
+    "150/1500 (kW/rpm)"
    ],
    "engStandby": [
     null
@@ -195,7 +195,6 @@
    "engine": "không đủ phiếu: \"WPBD167E200\" \"WPED167E200\"",
    "disp": "không đủ phiếu: \"8.75 L\" \"6.75L\" \"8.75L\"",
    "compr": "không đủ phiếu: \"18:01\"",
-   "engPrime": "không đủ phiếu: \"150/1500 (KW /rpm)\" \"150/1500 (kW/rpm)\" \"150/1500 (kW /rpm)\"",
    "engStandby": "không đủ phiếu: \"167 /1500 (KW /rpm)\" \"1687/1500 (KW /rpm)\" \"1867/1500 (kW/rpm)\" \"1867/1500 (kW /rpm)\" \"167/1500 (KW /rpm)\" \"167/1500 (kW /rpm)\"",
    "exhFlow": "không đủ phiếu: \"B00 kg/h\" \"600 kg/h\"",
    "backP": "không đủ phiếu: \"7.50.5 kPa\" \"7.5+0.5 kPa\"",
@@ -1550,6 +1549,9 @@
    "asp": [
     "Turbocharged and aftercooled"
    ],
+   "engPrime": [
+    "150/1500 (kW/rpm)"
+   ],
    "gov": [
     "Electronic"
    ],
@@ -1619,7 +1621,6 @@
    "engine": "không đủ phiếu: \"WPBD167E200\" \"WPED167E200\"",
    "disp": "không đủ phiếu: \"8.75 L\" \"6.75L\" \"8.75L\"",
    "compr": "tờ in \"18:01\" (lỗi in tỉ số nén): để trống",
-   "engPrime": "không đủ phiếu: \"150/1500 (KW /rpm)\" \"150/1500 (kW/rpm)\" \"150/1500 (kW /rpm)\"",
    "engStandby": "không đủ phiếu: \"167 /1500 (KW /rpm)\" \"1687/1500 (KW /rpm)\" \"1867/1500 (kW/rpm)\" \"1867/1500 (kW /rpm)\" \"167/1500 (KW /rpm)\" \"167/1500 (kW /rpm)\"",
    "exhFlow": "không đủ phiếu: \"B00 kg/h\" \"600 kg/h\"",
    "backP": "không đủ phiếu: \"7.50.5 kPa\" \"7.5+0.5 kPa\"",

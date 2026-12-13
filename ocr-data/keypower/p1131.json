@@ -109,7 +109,7 @@
     null
    ],
    "engStandby": [
-    null
+    "485/1800 (kW/rpm)"
    ],
    "gov": [
     null
@@ -194,7 +194,6 @@
    "tank": "tờ ghi N/A",
    "engine": "không đủ phiếu: \"YCBTB60L-D21\" \"YCBT660L-D21\"",
    "engPrime": "không đủ phiếu: \"4411/1800 (kW /rpm)\" \"4417/1800 (KW /rpm)\" \"441,/1800 (KW /rpm)\" \"441 /1800 (kW /rpm)\" \"441/1800 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"485,/1800 (kW /rpm)\" \"485/1800 (KW /rpm)\" \"485/1800 (kW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "coolAir": "tờ ghi TBA",
    "ip": "không đủ phiếu: \"P23\""
@@ -1562,6 +1561,9 @@
    "compr": [
     "15:1"
    ],
+   "engStandby": [
+    "485/1800 (kW/rpm)"
+   ],
    "coolOpen": [
     "40°C tropical radiator"
    ],
@@ -1636,7 +1638,6 @@
    "tank": "tờ ghi N/A",
    "engine": "không đủ phiếu: \"YCBTB60L-D21\" \"YCBT660L-D21\"",
    "engPrime": "không đủ phiếu: \"4411/1800 (kW /rpm)\" \"4417/1800 (KW /rpm)\" \"441,/1800 (KW /rpm)\" \"441 /1800 (kW /rpm)\" \"441/1800 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"485,/1800 (kW /rpm)\" \"485/1800 (KW /rpm)\" \"485/1800 (kW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "coolAir": "tờ ghi TBA",
    "ip": "không đủ phiếu: \"P23\""

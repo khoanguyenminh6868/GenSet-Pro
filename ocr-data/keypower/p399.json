@@ -106,7 +106,7 @@
     null
    ],
    "engPrime": [
-    null
+    "84/1500 (kW/rpm)"
    ],
    "engStandby": [
     "92/1500 (kW /rpm)"
@@ -195,7 +195,6 @@
    "asp": "không đủ phiếu: \"TC\"",
    "disp": "không đủ phiếu: \"4.75L\" \"4.75 L\" \"475L\"",
    "compr": "không đủ phiếu: \"17:01\" \"17.01\"",
-   "engPrime": "không đủ phiếu: \"84/1500 (kW /rpm)\" \"84/1500 (kW/rpm)\" \"84/1500 (KW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "oil": "không đủ phiếu: \"18 L\" \"18L\" \"16L\" \"16 L\"",
    "coolant": "không đủ phiếu: \"7.5L.\" \"75\" \"751\" \"75.\" \"ZBL\" \"750\"",
@@ -1556,6 +1555,9 @@
    "cycle": [
     "Four stroke"
    ],
+   "engPrime": [
+    "84/1500 (kW/rpm)"
+   ],
    "engStandby": [
     "92/1500 (kW /rpm)"
    ],
@@ -1619,7 +1621,6 @@
    "asp": "không đủ phiếu: \"TC\"",
    "disp": "không đủ phiếu: \"4.75L\" \"4.75 L\" \"475L\"",
    "compr": "tờ in \"17:01\" (lỗi in tỉ số nén): để trống",
-   "engPrime": "không đủ phiếu: \"84/1500 (kW /rpm)\" \"84/1500 (kW/rpm)\" \"84/1500 (KW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "oil": "không đủ phiếu: \"18 L\" \"18L\" \"16L\" \"16 L\"",
    "coolant": "không đủ phiếu: \"7.5L.\" \"75\" \"751\" \"75.\" \"ZBL\" \"750\"",

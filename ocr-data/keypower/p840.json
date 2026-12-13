@@ -109,7 +109,7 @@
     null
    ],
    "engStandby": [
-    null
+    "204/1800 (kW/rpm)"
    ],
    "gov": [
     "Electronic"
@@ -199,7 +199,6 @@
    "engine": "không đủ phiếu: \"BF6M1013FC G2\" \"BFEM1013FC G2\"",
    "disp": "không đủ phiếu: \"745 L\" \"7.151\" \"7.5L\" \"7.15L\" \"2151\"",
    "engPrime": "không đủ phiếu: \"1886/1800 (kW /rpm)\" \"1886/1800 (KW /rpm)\" \"186/1800 (kW/rpm)\" \"186,/1800 (kW /rpm)\" \"186/1800 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"204 /1800 (kW /rpm)\" \"204,/1800 (kW /rpm)\" \"204/1800 (kW/rpm)\" \"204/1800 (KW/rpm)\" \"2004/1800 (kW /rpm)\"",
    "coolant": "không đủ phiếu: \"98L\" \"9.8L\"",
    "speedStab": "phần sau ký hiệu có 6 nét chữ, chữ đọc: \"<x5%\" \"<#5%\" \"<+5%\"",
    "fuelEsp": "tờ ghi TBD",
@@ -1548,6 +1547,9 @@
    "compr": [
     "19:1"
    ],
+   "engStandby": [
+    "204/1800 (kW/rpm)"
+   ],
    "gov": [
     "Electronic"
    ],
@@ -1621,7 +1623,6 @@
    "engine": "không đủ phiếu: \"BF6M1013FC G2\" \"BFEM1013FC G2\"",
    "disp": "không đủ phiếu: \"745 L\" \"7.151\" \"7.5L\" \"7.15L\" \"2151\"",
    "engPrime": "không đủ phiếu: \"1886/1800 (kW /rpm)\" \"1886/1800 (KW /rpm)\" \"186/1800 (kW/rpm)\" \"186,/1800 (kW /rpm)\" \"186/1800 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"204 /1800 (kW /rpm)\" \"204,/1800 (kW /rpm)\" \"204/1800 (kW/rpm)\" \"204/1800 (KW/rpm)\" \"2004/1800 (kW /rpm)\"",
    "coolant": "không đủ phiếu: \"98L\" \"9.8L\"",
    "speedStab": "phần sau ký hiệu có 6 nét chữ, chữ đọc: \"<x5%\" \"<#5%\" \"<+5%\"",
    "fuelEsp": "tờ ghi TBD",

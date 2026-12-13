@@ -106,7 +106,7 @@
     null
    ],
    "engPrime": [
-    null
+    "31/1800 (kW/rpm)"
    ],
    "engStandby": [
     "34/1800 (kW /rpm)"
@@ -194,7 +194,6 @@
    "length": "không đủ phiếu: \"1550\" \"15650\"",
    "asp": "không đủ phiếu: \"TC\"",
    "compr": "không đủ phiếu: \"17:01\" \"17.01\"",
-   "engPrime": "không đủ phiếu: \"31/1800 (kW /rpm)\" \"31/1800 (kW/rpm)\" \"31/1800 (KW /rpm)\"",
    "coolant": "không đủ phiếu: \"BL\" \"6L\"",
    "coolAir": "tờ ghi TBD",
    "ip": "không đủ phiếu: \"P23\""
@@ -1548,6 +1547,9 @@
    "disp": [
     "2.54 L"
    ],
+   "engPrime": [
+    "31/1800 (kW/rpm)"
+   ],
    "engStandby": [
     "34/1800 (kW /rpm)"
    ],
@@ -1622,7 +1624,6 @@
    "length": "chỉ đọc được một cột: 1550 | 2050",
    "asp": "không đủ phiếu: \"TC\"",
    "compr": "tờ in \"17:01\" (lỗi in tỉ số nén): để trống",
-   "engPrime": "không đủ phiếu: \"31/1800 (kW /rpm)\" \"31/1800 (kW/rpm)\" \"31/1800 (KW /rpm)\"",
    "coolant": "không đủ phiếu: \"BL\" \"6L\"",
    "coolAir": "tờ ghi TBD",
    "ip": "không đủ phiếu: \"P23\"",

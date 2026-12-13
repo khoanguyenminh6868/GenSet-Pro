@@ -103,7 +103,7 @@
     "50.3 L"
    ],
    "engPrime": [
-    null
+    "1574/1800 (kW/rpm)"
    ],
    "engStandby": [
     "15750/1800 (kW /rpm)"
@@ -186,7 +186,6 @@
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "layout": "ô có 1 nét chữ, chữ đọc \"Vv\" cần 2",
-   "engPrime": "không đủ phiếu: \"1574/1800 (kW /rpm)\" \"1574/1800 (kW/rpm)\" \"1574/1800 (KW /rpm)\"",
    "exhFlow": "tờ ghi TBD",
    "intake": "tờ ghi TBD",
    "coolantRatio": "không đủ phiếu: \"50% ethylene glycol; 50% water\"",
@@ -1462,6 +1461,9 @@
    "disp": [
     "50.3 L"
    ],
+   "engPrime": [
+    "1574/1800 (kW/rpm)"
+   ],
    "fuelSys": [
     "Direct injection Cummins MCRS"
    ],
@@ -1528,7 +1530,6 @@
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "layout": "ô có 1 nét chữ, chữ đọc \"Vv\" cần 2",
-   "engPrime": "không đủ phiếu: \"1574/1800 (kW /rpm)\" \"1574/1800 (kW/rpm)\" \"1574/1800 (KW /rpm)\"",
    "exhFlow": "tờ ghi TBD",
    "intake": "tờ ghi TBD",
    "coolantRatio": "không đủ phiếu: \"50% ethylene glycol; 50% water\"",

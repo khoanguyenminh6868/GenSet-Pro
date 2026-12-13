@@ -106,7 +106,7 @@
     "16.8:1"
    ],
    "engPrime": [
-    null
+    "281/1500 (kW/rpm)"
    ],
    "engStandby": [
     null
@@ -193,7 +193,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "tank": "tờ ghi NA",
    "engine": "không đủ phiếu: \"YCBMK420-D30\" \"YCB6MK420-D30\" \"YC6MK420-D30\"",
-   "engPrime": "không đủ phiếu: \"281,/1500 (kW /rpm)\" \"281/1500 (kW /rpm)\" \"281/1500 (kW/rpm]\" \"281/1500 (KW/rpm)\" \"2811/1500 (kW /rpm)\"",
    "engStandby": "không đủ phiếu: \"309/1500 (kW /rpm)\" \"3089/1500 (kW /rpm)\" \"309/1500 (kW/rpm)\" \"309/1500 (KW/rpm)\"",
    "coolAir": "tờ ghi TBA",
    "fuelEsp": "không đủ phiếu: \"74.9 L/H\" \"749 L/H\" \"748 L/H\" \"7489 L/H\"",
@@ -1562,6 +1561,9 @@
    "compr": [
     "16.8:1"
    ],
+   "engPrime": [
+    "281/1500 (kW/rpm)"
+   ],
    "gov": [
     "ECU"
    ],
@@ -1635,7 +1637,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "tank": "tờ ghi NA",
    "engine": "không đủ phiếu: \"YCBMK420-D30\" \"YCB6MK420-D30\" \"YC6MK420-D30\"",
-   "engPrime": "không đủ phiếu: \"281,/1500 (kW /rpm)\" \"281/1500 (kW /rpm)\" \"281/1500 (kW/rpm]\" \"281/1500 (KW/rpm)\" \"2811/1500 (kW /rpm)\"",
    "engStandby": "không đủ phiếu: \"309/1500 (kW /rpm)\" \"3089/1500 (kW /rpm)\" \"309/1500 (kW/rpm)\" \"309/1500 (KW/rpm)\"",
    "coolAir": "tờ ghi TBA",
    "fuelEsp": "không đủ phiếu: \"74.9 L/H\" \"749 L/H\" \"748 L/H\" \"7489 L/H\"",

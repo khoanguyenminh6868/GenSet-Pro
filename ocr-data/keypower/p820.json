@@ -109,7 +109,7 @@
     null
    ],
    "engStandby": [
-    null
+    "128/1800 (kW/rpm)"
    ],
    "gov": [
     null
@@ -194,7 +194,6 @@
    "height#2": "không đủ phiếu: \"1850\" \"1650\"",
    "asp": "không đủ phiếu: \"TC\"",
    "engPrime": "không đủ phiếu: \"1186/1800 (KW /rpm)\" \"116/1800 (kW/rpm)\" \"116/1800 (kW /rpm)\" \"1116/1800 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"128/1800 (KW /rpm)\" \"128/1800 (kW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "coolAir": "tờ ghi TBD",
    "ip": "không đủ phiếu: \"P23\""
@@ -1539,6 +1538,9 @@
    "compr": [
     "17.5:1"
    ],
+   "engStandby": [
+    "128/1800 (kW/rpm)"
+   ],
    "coolOpen": [
     "40°C tropical radiator"
    ],
@@ -1610,7 +1612,6 @@
    "height#2": "không đủ phiếu: \"1850\" \"1650\"",
    "asp": "không đủ phiếu: \"TC\"",
    "engPrime": "không đủ phiếu: \"1186/1800 (KW /rpm)\" \"116/1800 (kW/rpm)\" \"116/1800 (kW /rpm)\" \"1116/1800 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"128/1800 (KW /rpm)\" \"128/1800 (kW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "coolAir": "tờ ghi TBD",
    "ip": "không đủ phiếu: \"P23\"",

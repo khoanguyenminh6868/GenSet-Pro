@@ -106,7 +106,7 @@
     null
    ],
    "engPrime": [
-    null
+    "55/1800 (kW/rpm)"
    ],
    "engStandby": [
     "60.5/1800 (kW /rpm)"
@@ -195,7 +195,6 @@
    "weight": "không đủ phiếu: \"1080\" \"1060\"",
    "asp": "không đủ phiếu: \"TC\"",
    "compr": "không đủ phiếu: \"17:01\" \"17.01\"",
-   "engPrime": "không đủ phiếu: \"55/1800 (kW /rpm)\" \"55/1800 (KW /rpm)\" \"55,1800 (KW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "backP": "không đủ phiếu: \"8.3 kPa\" \"6.3 kPa\"",
    "intake": "không đủ phiếu: \"75L/8\" \"75L/5\" \"75L/S\"",
@@ -1559,6 +1558,9 @@
    "disp": [
     "3.86 L"
    ],
+   "engPrime": [
+    "55/1800 (kW/rpm)"
+   ],
    "engStandby": [
     "60.5/1800 (kW /rpm)"
    ],
@@ -1625,7 +1627,6 @@
    "weight": "chỉ đọc được một cột: 1080 | 1380",
    "asp": "không đủ phiếu: \"TC\"",
    "compr": "tờ in \"17:01\" (lỗi in tỉ số nén): để trống",
-   "engPrime": "không đủ phiếu: \"55/1800 (kW /rpm)\" \"55/1800 (KW /rpm)\" \"55,1800 (KW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "backP": "không đủ phiếu: \"8.3 kPa\" \"6.3 kPa\"",
    "intake": "không đủ phiếu: \"75L/8\" \"75L/5\" \"75L/S\"",

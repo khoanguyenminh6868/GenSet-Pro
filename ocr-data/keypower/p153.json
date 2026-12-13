@@ -106,7 +106,7 @@
     "16.3:1"
    ],
    "engPrime": [
-    null
+    "326/1500 (kW/rpm)"
    ],
    "engStandby": [
     "356/1500 (kW /rpm)"
@@ -197,7 +197,6 @@
    "weight": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank#2": "không đủ phiếu: \"800\" \"600\"",
-   "engPrime": "không đủ phiếu: \"326,/1500 (kW /rpm)\" \"326/1500 (kW /rpm)\" \"326,/1500 (KW /rpm]\" \"3326/1500 (kW /rpm)\" \"326/1500 (KW/rpm)\"",
    "coolant": "không đủ phiếu: \"18 L\" \"18L\" \"16L\" \"16 L\"",
    "exhTemp": "không đủ phiếu: \"475\"",
    "exhFlow": "không đủ phiếu: \"26\"",
@@ -1545,6 +1544,9 @@
    "compr": [
     "16.3:1"
    ],
+   "engPrime": [
+    "326/1500 (kW/rpm)"
+   ],
    "engStandby": [
     "356/1500 (kW /rpm)"
    ],
@@ -1613,7 +1615,6 @@
    "weight": "chỉ đọc được một cột: TBD | 3885",
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank#2": "không đủ phiếu: \"800\" \"600\"",
-   "engPrime": "không đủ phiếu: \"326,/1500 (kW /rpm)\" \"326/1500 (kW /rpm)\" \"326,/1500 (KW /rpm]\" \"3326/1500 (kW /rpm)\" \"326/1500 (KW/rpm)\"",
    "coolant": "không đủ phiếu: \"18 L\" \"18L\" \"16L\" \"16 L\"",
    "exhTemp": "không đủ phiếu: \"475\"",
    "exhFlow": "không đủ phiếu: \"26\"",

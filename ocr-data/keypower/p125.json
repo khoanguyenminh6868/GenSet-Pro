@@ -106,10 +106,10 @@
     "18:1"
    ],
    "engPrime": [
-    null
+    "134/1500 (kW/rpm)"
    ],
    "engStandby": [
-    null
+    "148/1500 (kW/rpm)"
    ],
    "gov": [
     "Mechanical"
@@ -203,8 +203,6 @@
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "disp": "không đủ phiếu: \"745 L\" \"7.151\" \"7.5L\" \"Z15iL\" \"7.15L\" \"2151\"",
-   "engPrime": "không đủ phiếu: \"134/1500 (KW /rpm)\" \"134,/1500 (kW/rpm)\" \"134/1500 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"148/1500 (KW /rpm)\" \"148/1500 (kW /rpm)\"",
    "coolant": "không đủ phiếu: \"98L\" \"9.8L\"",
    "coolAir": "không đủ phiếu: \"2.89 m3/s\" \"2.9 md/s\" \"2.9 m¥/s\" \"2.9 m/s\" \"2.9 m3/s\" \"2.9 mé/s\"",
    "ip": "không đủ phiếu: \"P23\""
@@ -1533,6 +1531,12 @@
    "compr": [
     "18:1"
    ],
+   "engPrime": [
+    "134/1500 (kW/rpm)"
+   ],
+   "engStandby": [
+    "148/1500 (kW/rpm)"
+   ],
    "gov": [
     "Mechanical"
    ],
@@ -1610,8 +1614,6 @@
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "disp": "không đủ phiếu: \"745 L\" \"7.151\" \"7.5L\" \"Z15iL\" \"7.15L\" \"2151\"",
-   "engPrime": "không đủ phiếu: \"134/1500 (KW /rpm)\" \"134,/1500 (kW/rpm)\" \"134/1500 (kW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"148/1500 (KW /rpm)\" \"148/1500 (kW /rpm)\"",
    "coolant": "không đủ phiếu: \"98L\" \"9.8L\"",
    "coolAir": "không đủ phiếu: \"2.89 m3/s\" \"2.9 md/s\" \"2.9 m¥/s\" \"2.9 m/s\" \"2.9 m3/s\" \"2.9 mé/s\"",
    "ip": "không đủ phiếu: \"P23\"",

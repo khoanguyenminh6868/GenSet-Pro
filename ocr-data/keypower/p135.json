@@ -106,10 +106,10 @@
     "16.5:1"
    ],
    "engPrime": [
-    null
+    "430/1500 (kW/rpm)"
    ],
    "engStandby": [
-    null
+    "473/1500 (kW/rpm)"
    ],
    "gov": [
     "ECU"
@@ -203,8 +203,6 @@
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "disp": "không đủ phiếu: \"16.12L\" \"18.12L\"",
-   "engPrime": "không đủ phiếu: \"430/1500 (kW /rpm)\" \"430/1500 (KW /rpm)\" \"430/1500 (kW/rpm)\"",
-   "engStandby": "không đủ phiếu: \"473/1500 (kW /rpm)\" \"473/1500 (KW /rpm)\" \"4737/1500 (kW /rpm)\"",
    "ip": "không đủ phiếu: \"P23\""
   },
   "raw": {
@@ -1524,6 +1522,12 @@
    "compr": [
     "16.5:1"
    ],
+   "engPrime": [
+    "430/1500 (kW/rpm)"
+   ],
+   "engStandby": [
+    "473/1500 (kW/rpm)"
+   ],
    "gov": [
     "ECU"
    ],
@@ -1607,8 +1611,6 @@
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank#2": "không đủ phiếu: \"TBD\" \"T8D\"",
    "disp": "không đủ phiếu: \"16.12L\" \"18.12L\"",
-   "engPrime": "không đủ phiếu: \"430/1500 (kW /rpm)\" \"430/1500 (KW /rpm)\" \"430/1500 (kW/rpm)\"",
-   "engStandby": "không đủ phiếu: \"473/1500 (kW /rpm)\" \"473/1500 (KW /rpm)\" \"4737/1500 (kW /rpm)\"",
    "ip": "không đủ phiếu: \"P23\"",
    "bore": "thiếu một trong ba số nên không kiểm được",
    "cyl": "thiếu một trong ba số nên không kiểm được",

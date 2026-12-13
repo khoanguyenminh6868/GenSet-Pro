@@ -106,7 +106,7 @@
     null
    ],
    "engPrime": [
-    null
+    "20/1500 (kW/rpm)"
    ],
    "engStandby": [
     "22/1500 (kW /rpm)"
@@ -194,7 +194,6 @@
    "power#2": "không đủ phiếu: \"17.68/22\" \"17.86/22\" \"17.6/22\"",
    "startKw": "không đủ phiếu: \"3.5\" \"35\"",
    "compr": "không đủ phiếu: \"17:01\" \"17.01\"",
-   "engPrime": "không đủ phiếu: \"20/1500 (kW /rpm)\" \"20/1500 (kW/rpm)\" \"20/1500 (KW /rpm)\"",
    "coolant": "không đủ phiếu: \"BL\" \"6L\"",
    "coolAir": "không đủ phiếu: \"TBD\" \"BD\"",
    "ip": "không đủ phiếu: \"P23\""
@@ -1630,10 +1629,10 @@
    "power#2": "không đủ phiếu: \"17.68/22\" \"17.86/22\" \"17.6/22\"",
    "startKw": "không đủ phiếu: \"3.5\" \"35\"",
    "compr": "tờ in \"17:01\" (lỗi in tỉ số nén): để trống",
-   "engPrime": "không đủ phiếu: \"20/1500 (kW /rpm)\" \"20/1500 (kW/rpm)\" \"20/1500 (KW /rpm)\"",
    "coolant": "không đủ phiếu: \"BL\" \"6L\"",
    "coolAir": "không đủ phiếu: \"TBD\" \"BD\"",
    "ip": "không đủ phiếu: \"P23\"",
+   "engPrime": "tốc độ khác dòng Rated speed",
    "engStandby": "tốc độ khác dòng Rated speed",
    "fuel100": "5.459 L/h không hợp 5.6 L/h ở 100 %"
   },

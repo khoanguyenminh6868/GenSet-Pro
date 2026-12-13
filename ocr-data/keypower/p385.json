@@ -106,7 +106,7 @@
     "22.8:1"
    ],
    "engPrime": [
-    null
+    "16.4/1500 (kW/rpm)"
    ],
    "engStandby": [
     "18 /1500(kW /rpm)"
@@ -191,7 +191,6 @@
    "fanKw": "không thấy nhãn (Start type)",
    "coolSysAir": "không thấy nhãn (Cooling air flow)",
    "coolDesign": "không thấy nhãn (Cooling air flow)",
-   "engPrime": "không đủ phiếu: \"16.4 /1500 (kW /rpm)\" \"16.4 /1500 (KW /rpm)\"",
    "oil": "không đủ phiếu: \"2.4L\" \"24L\"",
    "coolant": "tờ ghi TBD",
    "exhTemp": "không đủ phiếu: \"TBD\" \"8D\"",
@@ -1603,7 +1602,6 @@
    "fanKw": "không thấy nhãn (Start type)",
    "coolSysAir": "không thấy nhãn (Cooling air flow)",
    "coolDesign": "không thấy nhãn (Cooling air flow)",
-   "engPrime": "không đủ phiếu: \"16.4 /1500 (kW /rpm)\" \"16.4 /1500 (KW /rpm)\"",
    "oil": "không đủ phiếu: \"2.4L\" \"24L\"",
    "coolant": "tờ ghi TBD",
    "exhTemp": "không đủ phiếu: \"TBD\" \"8D\"",
@@ -1614,6 +1612,7 @@
    "fuel75": "tờ ghi TBD",
    "fuel50": "không đủ phiếu: \"TBD\" \"BD\"",
    "ip": "không đủ phiếu: \"P23\"",
+   "engPrime": "16.4 kWm không hợp 6.4 kWe",
    "engStandby": "18 kWm không hợp 7 kWe",
    "bore": "xi lanh × đường kính × hành trình = 1.62 L, tờ ghi 1.028 L",
    "cyl": "xi lanh × đường kính × hành trình = 1.62 L, tờ ghi 1.028 L",

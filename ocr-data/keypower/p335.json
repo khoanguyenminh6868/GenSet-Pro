@@ -106,7 +106,7 @@
     null
    ],
    "engPrime": [
-    null
+    "22/1500 (kW/rpm)"
    ],
    "engStandby": [
     "24/1500 (kW /rpm)"
@@ -193,7 +193,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "power#2": "không đủ phiếu: \"17.68/22\" \"17.86/22\" \"17.6/22\"",
    "compr": "không đủ phiếu: \"18:01\"",
-   "engPrime": "không đủ phiếu: \"22/1500 (kW /rpm)\" \"22/1500 (kW/rpm)\" \"22/1500 (KW /rpm)\"",
    "gov": "không đủ phiếu: \"M\"",
    "coolant": "không đủ phiếu: \"2.7L\" \"2.7\" \"7.\" \"2.7)\" \"27.\" \"27.1\"",
    "coolAir": "tờ ghi TBA",
@@ -1567,6 +1566,9 @@
    "disp": [
     "2.7L"
    ],
+   "engPrime": [
+    "22/1500 (kW/rpm)"
+   ],
    "engStandby": [
     "24/1500 (kW /rpm)"
    ],
@@ -1634,7 +1636,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "power#2": "không đủ phiếu: \"17.68/22\" \"17.86/22\" \"17.6/22\"",
    "compr": "tờ in \"18:01\" (lỗi in tỉ số nén): để trống",
-   "engPrime": "không đủ phiếu: \"22/1500 (kW /rpm)\" \"22/1500 (kW/rpm)\" \"22/1500 (KW /rpm)\"",
    "gov": "không đủ phiếu: \"M\"",
    "coolant": "không đủ phiếu: \"2.7L\" \"2.7\" \"7.\" \"2.7)\" \"27.\" \"27.1\"",
    "coolAir": "tờ ghi TBA",

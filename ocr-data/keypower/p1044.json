@@ -106,10 +106,10 @@
     "17.5:1"
    ],
    "engPrime": [
-    null
+    "50/1500 (kW/rpm)"
    ],
    "engStandby": [
-    null
+    "55/1500 (kW/rpm)"
    ],
    "gov": [
     "ECU"
@@ -193,8 +193,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "startKw": "không đủ phiếu: \"3.8/4.5\"",
    "auxV": "không đủ phiếu: \"12v/24V\" \"1ev/24v\" \"12V/24V\"",
-   "engPrime": "không đủ phiếu: \"50/1500 (kW /rpm)\" \"50/1500 (KW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"55/1500 (kW /rpm)\" \"55/1500 (KW /rpm)\" \"55/1500 (kW/rpm)\"",
    "coolAir": "tờ ghi TBA",
    "fuel50": "không đủ phiếu: \"8.3 L/H\" \"6.3 L/H\" \"6.3L/H\"",
    "ip": "không đủ phiếu: \"P23\""
@@ -1549,6 +1547,12 @@
    "compr": [
     "17.5:1"
    ],
+   "engPrime": [
+    "50/1500 (kW/rpm)"
+   ],
+   "engStandby": [
+    "55/1500 (kW/rpm)"
+   ],
    "gov": [
     "ECU"
    ],
@@ -1622,8 +1626,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "startKw": "không đủ phiếu: \"3.8/4.5\"",
    "auxV": "không đủ phiếu: \"12v/24V\" \"1ev/24v\" \"12V/24V\"",
-   "engPrime": "không đủ phiếu: \"50/1500 (kW /rpm)\" \"50/1500 (KW /rpm)\"",
-   "engStandby": "không đủ phiếu: \"55/1500 (kW /rpm)\" \"55/1500 (KW /rpm)\" \"55/1500 (kW/rpm)\"",
    "coolAir": "tờ ghi TBA",
    "fuel50": "không đủ phiếu: \"8.3 L/H\" \"6.3 L/H\" \"6.3L/H\"",
    "ip": "không đủ phiếu: \"P23\"",

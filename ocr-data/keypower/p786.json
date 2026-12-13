@@ -109,7 +109,7 @@
     "180/1800 (kW /rpm)"
    ],
    "engStandby": [
-    null
+    "198/1800 (kW/rpm)"
    ],
    "gov": [
     null
@@ -193,7 +193,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "model": "không đủ phiếu: \"KPX-S188P\" \"KPX-5188P\"",
    "asp": "không đủ phiếu: \"TCA\"",
-   "engStandby": "không đủ phiếu: \"198/1800 (KW /rpm)\" \"188/1800 (KW /rpm)\" \"198/1800 (kW /rpm)\" \"1988/1800 (kW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "oil": "không đủ phiếu: \"17.5 L\" \"17.5L\" \"175L\"",
    "coolant": "ô có 4 nét chữ, chữ đọc \"96L\" cần 3",
@@ -1554,6 +1553,9 @@
    "engPrime": [
     "180/1800 (kW /rpm)"
    ],
+   "engStandby": [
+    "198/1800 (kW/rpm)"
+   ],
    "coolOpen": [
     "40°C tropical radiator"
    ],
@@ -1618,7 +1620,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "model": "không đủ phiếu: \"KPX-S188P\" \"KPX-5188P\"; nhận tờ vì công suất + Hz + mã động cơ \"BHTAAB.5-G23\" + tiêu hao 100 % 43.4 L/h khớp trang",
    "asp": "không đủ phiếu: \"TCA\"",
-   "engStandby": "không đủ phiếu: \"198/1800 (KW /rpm)\" \"188/1800 (KW /rpm)\" \"198/1800 (kW /rpm)\" \"1988/1800 (kW /rpm)\"",
    "gov": "không đủ phiếu: \"E\"",
    "oil": "không đủ phiếu: \"17.5 L\" \"17.5L\" \"175L\"",
    "coolant": "ô có 4 nét chữ, chữ đọc \"96L\" cần 3",

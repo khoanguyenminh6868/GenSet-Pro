@@ -109,7 +109,7 @@
     "438/1500 (kW /rpm)"
    ],
    "engStandby": [
-    null
+    "480/1500 (kW/rpm)"
    ],
    "gov": [
     "EMS"
@@ -199,7 +199,6 @@
    "weight#2": "không đủ phiếu: \"40186\" \"4016\"",
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank#2": "không đủ phiếu: \"800\" \"600\"",
-   "engStandby": "không đủ phiếu: \"480/1500 (kW /rpm)\" \"480/1500 (KW /rpm)\"",
    "coolant": "không đủ phiếu: \"18 L\" \"18L\" \"16L\" \"16 L\"",
    "exhTemp": "không đủ phiếu: \"536\"",
    "exhFlow": "không đủ phiếu: \"34\"",
@@ -1550,6 +1549,9 @@
    "engPrime": [
     "438/1500 (kW /rpm)"
    ],
+   "engStandby": [
+    "480/1500 (kW/rpm)"
+   ],
    "gov": [
     "EMS"
    ],
@@ -1617,7 +1619,6 @@
    "weight#2": "không đủ phiếu: \"40186\" \"4016\"",
    "tank": "không đủ phiếu: \"TBD\" \"T8D\"",
    "tank#2": "không đủ phiếu: \"800\" \"600\"",
-   "engStandby": "không đủ phiếu: \"480/1500 (kW /rpm)\" \"480/1500 (KW /rpm)\"",
    "coolant": "không đủ phiếu: \"18 L\" \"18L\" \"16L\" \"16 L\"",
    "exhTemp": "không đủ phiếu: \"536\"",
    "exhFlow": "không đủ phiếu: \"34\"",

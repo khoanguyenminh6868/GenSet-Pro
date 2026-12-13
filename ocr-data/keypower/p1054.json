@@ -106,7 +106,7 @@
     "16:1"
    ],
    "engPrime": [
-    null
+    "110/1500 (kW/rpm)"
    ],
    "engStandby": [
     "121/1500 (KW /rpm)"
@@ -193,7 +193,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "startKw": "không đủ phiếu: \"5/3.7\"",
    "auxV": "không đủ phiếu: \"24V/12V\" \"24v/12v\" \"24v/1aVv\"",
-   "engPrime": "không đủ phiếu: \"110/1500 (KW /rpm)\" \"110/1500 (kW/rpm)\" \"110/1500 (kW /rpm)\" \"1110/1500 (kW /rpm)\"",
    "coolAir": "tờ ghi TBA",
    "ip": "không đủ phiếu: \"P23\""
   },
@@ -1550,6 +1549,9 @@
    "compr": [
     "16:1"
    ],
+   "engPrime": [
+    "110/1500 (kW/rpm)"
+   ],
    "engStandby": [
     "121/1500 (KW /rpm)"
    ],
@@ -1629,7 +1631,6 @@
    "coolDesign": "không thấy nhãn (Cooling air flow)",
    "startKw": "không đủ phiếu: \"5/3.7\"",
    "auxV": "không đủ phiếu: \"24V/12V\" \"24v/12v\" \"24v/1aVv\"",
-   "engPrime": "không đủ phiếu: \"110/1500 (KW /rpm)\" \"110/1500 (kW/rpm)\" \"110/1500 (kW /rpm)\" \"1110/1500 (kW /rpm)\"",
    "coolAir": "tờ ghi TBA",
    "ip": "không đủ phiếu: \"P23\""
   },

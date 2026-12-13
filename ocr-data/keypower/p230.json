@@ -106,10 +106,10 @@
     null
    ],
    "engPrime": [
-    null
+    "720/1500 (kW/rpm)"
    ],
    "engStandby": [
-    null
+    "792/1500 (kW/rpm)"
    ],
    "gov": [
     "Electronic"
@@ -194,8 +194,6 @@
    "tank": "tờ ghi NA",
    "tank#2": "tờ ghi NA",
    "compr": "không đủ phiếu: \"15.7: 1\" \"18.7: 1\" \"16.7: 1\"",
-   "engPrime": "không đủ phiếu: \"720/1500 (KW /rpm)\" \"720/1500 (kW /rpm)\" \"7207/1500 (KW /rpm]\" \"720/1500 (KW/rpm)\"",
-   "engStandby": "không đủ phiếu: \"792/1500 (KW /rpm)\" \"792/1500 (kW /rpm)\" \"792/1500 (KW /rpm]\" \"792/1500 (KW/rpm)\"",
    "exhFlow": "không đủ phiếu: \"4215 kg/h\"",
    "intake": "không đủ phiếu: \"4070 kg/h\"",
    "coolAir": "tờ ghi TBD",
@@ -1553,6 +1551,12 @@
    "disp": [
     "31.8L"
    ],
+   "engPrime": [
+    "720/1500 (kW/rpm)"
+   ],
+   "engStandby": [
+    "792/1500 (kW/rpm)"
+   ],
    "gov": [
     "Electronic"
    ],
@@ -1624,8 +1628,6 @@
    "tank": "tờ ghi NA",
    "tank#2": "tờ ghi NA",
    "compr": "không đủ phiếu: \"15.7: 1\" \"18.7: 1\" \"16.7: 1\"",
-   "engPrime": "không đủ phiếu: \"720/1500 (KW /rpm)\" \"720/1500 (kW /rpm)\" \"7207/1500 (KW /rpm]\" \"720/1500 (KW/rpm)\"",
-   "engStandby": "không đủ phiếu: \"792/1500 (KW /rpm)\" \"792/1500 (kW /rpm)\" \"792/1500 (KW /rpm]\" \"792/1500 (KW/rpm)\"",
    "exhFlow": "không đủ phiếu: \"4215 kg/h\"",
    "intake": "không đủ phiếu: \"4070 kg/h\"",
    "coolAir": "tờ ghi TBD",

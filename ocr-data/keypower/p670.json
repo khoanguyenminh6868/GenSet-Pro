@@ -106,7 +106,7 @@
     null
    ],
    "engPrime": [
-    null
+    "144/1800 (kW/rpm)"
    ],
    "engStandby": [
     null
@@ -194,7 +194,6 @@
    "height#2": "không đủ phiếu: \"1780\" \"1760\"",
    "engine": "không đủ phiếu: \"WPBD158E201\" \"WPED158E201\"",
    "compr": "không đủ phiếu: \"18:01\"",
-   "engPrime": "không đủ phiếu: \"144 /1800 (KW /rpm)\" \"144/1800 (KW /rpm)\" \"144,/1800 (kW/rpm)\" \"144 /1800 (kW /rpm)\" \"144/1800 (kW/rpm)\" \"144 /1800 (kW/rpm)\"",
    "engStandby": "không đủ phiếu: \"158/1800 (KW /rpm)\" \"1568/1800 (kW/rpm)\" \"1658/1800 (kW /rpm)\" \"158/1800 (kW/rpm)\"",
    "exhFlow": "không đủ phiếu: \"743 kg/h\"",
    "backP": "ô có 9 nét chữ, chữ đọc \"60.5 kPa\" cần 7",
@@ -1558,6 +1557,9 @@
    "disp": [
     "6.75 L"
    ],
+   "engPrime": [
+    "144/1800 (kW/rpm)"
+   ],
    "gov": [
     "Electronic"
    ],
@@ -1626,7 +1628,6 @@
    "height#2": "không đủ phiếu: \"1780\" \"1760\"",
    "engine": "không đủ phiếu: \"WPBD158E201\" \"WPED158E201\"",
    "compr": "tờ in \"18:01\" (lỗi in tỉ số nén): để trống",
-   "engPrime": "không đủ phiếu: \"144 /1800 (KW /rpm)\" \"144/1800 (KW /rpm)\" \"144,/1800 (kW/rpm)\" \"144 /1800 (kW /rpm)\" \"144/1800 (kW/rpm)\" \"144 /1800 (kW/rpm)\"",
    "engStandby": "không đủ phiếu: \"158/1800 (KW /rpm)\" \"1568/1800 (kW/rpm)\" \"1658/1800 (kW /rpm)\" \"158/1800 (kW/rpm)\"",
    "exhFlow": "không đủ phiếu: \"743 kg/h\"",
    "backP": "ô có 9 nét chữ, chữ đọc \"60.5 kPa\" cần 7",
