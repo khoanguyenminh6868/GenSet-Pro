@@ -189,3 +189,28 @@ test("chữ OCR mất dấu, NFD, 'máy nổ phát điện', MPĐ vẫn nhận; 
   for (const l of ["May phat dien 45 kVA", "Máy phát điện 45 kVA".normalize("NFD"), "Máy nổ phát điện 45 kVA", "MPĐ 45 kVA", "Genset 45 kVA", "MÁY PHÁT 45KVA"]) assert.deepEqual(kv([l]), ["45kVA"], l);
   assert.deepEqual(kv(["Máy phát thanh 5 kW", "Máy phát sóng 10 kW"]), []);
 });
+test("T1 soát #1594: máy nổ của bơm / máy cày, điện mặt trời, điện gió không phải máy phát", () => {
+  for (const l of ["Bơm nước chạy máy nổ 7 kW", "Máy cày dùng máy nổ 12 kW", "Máy xay xát máy nổ 15 kW", "Thiết bị phát điện năng lượng mặt trời công suất 100 kW", "Tổ phát điện sức gió 3 kW", "Tổ phát điện gió, công suất 3 kW"]) {
+    assert.deepEqual(kv([l]), [], l);
+    assert.deepEqual(kv(["Máy phát điện 500 kVA", l]), ["500kVA"], l);
+  }
+  assert.deepEqual(kv(["Bộ phát điện", "mặt trời 100 kWp công suất 100 kW"]), []);
+  assert.deepEqual(kv(["Máy phát điện 500 kVA", "Vỏ chống ánh nắng mặt trời", "Công suất liên tục 500 kVA", "Công suất dự phòng 550 kVA"]), ["500kVA", "550kVA"]);
+  assert.deepEqual(kv(["Tổ phát điện diesel 100 kVA làm mát bằng gió"]), ["100kVA"]);
+  assert.deepEqual(kv(["Máy nổ phát điện công suất 10 kW"]), ["10kW"]);
+});
+test("T2 soát #1594: gói nhiều máy khác cỡ giữ thứ tự HSMT, kể cả khi số nằm ở ô riêng không nhãn", () => {
+  assert.deepEqual(kv(["Máy phát điện loại 1", "Bộ", "1000 kVA", "Máy phát điện loại 2: 250 kVA"]), ["1000kVA", "250kVA"]);
+  assert.deepEqual(kv(["Máy phát điện loại 1", "Bộ", "02", "800 kW", "Máy phát điện loại 2: 250 kVA"]), ["800kW", "250kVA"]);
+  assert.deepEqual(kv(["Máy phát điện loại 1: 250 kVA", "Máy phát điện loại 2", "1000 kVA", "Máy phát điện loại 3: 500 kVA"]), ["250kVA", "1000kVA", "500kVA"]);
+  assert.deepEqual(kv(["Máy phát điện", "Mô tơ đề", "4 kW", "Công suất liên tục 500 kVA"]), ["500kVA"]);
+});
+test("T3 soát #1594: công suất tải / phụ tải / tiêu thụ không phải công suất máy; 'công suất tại …' thì phải", () => {
+  for (const l of ["Công suất tải 300 kW", "Công suất phụ tải 300 kW", "Công suất của phụ tải: 300 kVA", "Phụ tải ưu tiên 300 kVA", "Tủ ATS 800A, công suất tiêu thụ 0,2 kW"]) {
+    assert.deepEqual(kv(["Máy phát điện", l, "Công suất liên tục 500 kVA"]), ["500kVA"], l);
+    assert.deepEqual(kv(["Máy phát điện 500 kVA", l]), ["500kVA"], l);
+  }
+  assert.deepEqual(kv(["Máy phát điện", "Công suất tại 1500 vòng/phút: 400 kW"]), ["400kW"]);
+  assert.deepEqual(kv(["Máy phát điện", "Công suất tải liên tục 400 kVA"]), ["400kVA"]);
+  assert.deepEqual(kv(["Máy phát điện dự phòng cấp điện cho phụ tải, 500 kVA"]), ["500kVA"]);
+});
