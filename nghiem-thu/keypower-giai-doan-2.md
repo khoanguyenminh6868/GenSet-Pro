@@ -1,4 +1,27 @@
-# Keypower OCR giai đoạn 2 — DỪNG ở lượt 7 (12/12/2026; lượt 4–6 xem dưới)
+# Keypower OCR giai đoạn 2 — DỪNG ở lượt 13 (13/12/2026 04:25Z), chờ điều phối
+
+**Kết luận:** lượt 10–13 đọc 179 tờ, nhận 170; soát mắt 1885 ô (358 ô công suất) → **0 ô sai**. Tổng 13 / ~19 lượt, 600 tờ đọc,
+562 nhận. Lượt 13 (run 49060508499-3; lần 1, 2 hỏng ở Read sheets, lần 3 OK 04:10Z): 41 đọc / 39 nhận / 2 loại (4,9 %) / 7 không PDF;
+441 ô (82 công suất), 0 sai. **DỪNG vì `engStandby` đọc 21 / 39 ô có in (thiếu 10,3 > ngưỡng 9,8)**; `_dung.json` GIỮ NGUYÊN.
+- Nguyên nhân (đo trên MỌI tờ nhận lượt 1–13): bỏ phiếu so chữ PHÂN BIỆT hoa / thường, phần đơn vị OCR lúc "kW" lúc "KW" (p156: 6 / 6
+  lượt "480/1500", 4 "kW /rpm" + 2 "KW /rpm" → hai giá trị ≥ 2 phiếu → "không đủ phiếu"). 282 ô `engPrime` / `engStandby` không đủ
+  phiếu; bỏ phiếu không phân biệt hoa thường (`upper` đã có trong khung, hai hàng này không bật) thì nhận thêm **144** (84 engPrime,
+  60 engStandby), 138 vẫn không đủ. Danh sách 144 ô ở `.tsv` mục "engPrime / engStandby hoa thường". Không sinh số sai (chỉ mất ô).
+- Hai ô in không có số công suất: p290 "NA/1500", p391 "-/1500" (phép đếm vẫn tính là ô có in).
+- Câu 5 (MỚI, cần quyết — đổi luật nhận số nên tôi không tự làm):
+  (a) Đề xuất: `engPrime` / `engStandby` bỏ phiếu theo PHẦN SỐ "kW/rpm" (bỏ khoảng trắng, không phân biệt hoa thường phần đơn vị),
+  lưu giá trị chuẩn "N/rpm (kW/rpm)"; KHÔNG dùng `upper` nguyên dạng vì lưu thành "(KW /RPM)". Phiếu nằm trong `readSheet` nên phải
+  bỏ phiếu lại từ `sheet.raw` cho mọi tờ đã đọc (thêm đường `--revote`), so trước ↔ sau mọi ô, soát mắt 144 ô mới nhận.
+  (b) `cellStats` coi "NA/1500", "-/1500" là ô không có số (như TBD). Chỉ (b) thì lượt 13 hết dừng (21 / 37) nhưng giữ nguyên lỗi
+  (a) — không đề xuất làm (b) một mình.
+  Lựa chọn khác: xoá `_dung.json` chạy tiếp, sửa (a) cuối đợt cùng NỢ khung (các lượt sau có thể dừng lại vì cùng lý do).
+- Loại lượt 13: p270 OAN (ảnh KP-M650P, OCR "KP-ME50P"), p497 đúng (tờ in KP-H913P, trang KP-H900P). p546 c1 (ảnh 1275/1594), p799 c1
+  (ảnh 600/750) không đủ phiếu. p730 dài OCR 1480 (ảnh 1460), p188 cao 1780 (ảnh 1760) tự bỏ.
+- PR: #1590 (nhãn `maxexhausttemperature`) MERGE `cd0f559a`; #1603 nháp (thử lại khi lỗi mạng, 2974 test) đã gộp vào nhánh chạy, chờ review.
+- Lỗi mạng: lượt 12 hỏng 2 lần, lượt 13 hỏng 2 lần (cả với mã #1603 — 5 lần thử mỗi địa chỉ vẫn hết giờ), chạy lại sau 12 phút đều qua.
+- 101 trang sitemap không ghi Hz: 0 tổ máy (72 tải giả, 9 bồn dầu, 9 bơm, 5 đèn, 4 tích điện, 2 máy xúc); p1146 p1147 máy phát gas.
+
+# (trước) DỪNG ở lượt 7 (12/12/2026; lượt 4–6 xem dưới)
 
 **Kết luận:** soát lại MỌI ô công suất của 133 tờ nhận ở lượt 1–3 bằng ảnh mới cắt trên runner: **266 ô, 250 ô có số khớp ảnh, 0 sai**
 (16 ô trống có lý do đúng); p274 3 ô mới khớp. Lượt 4 (run 49013171018-1): 43 tờ đọc, 42 nhận, 1 loại, 7 trang không PDF; soát 440 ô
