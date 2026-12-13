@@ -1,0 +1,12 @@
+NCC	n	loại	tổ máy	khoá	nhãn	giá trị	ghi chú
+powerzoo	1752	engine	P13P5	fuel	100% load PRP	3.67 L/H	KHÔNG THẤY
+powerzoo	1752	engine	P13P5	fuel75	75% load PRP	2.79 L/H	KHÔNG THẤY
+powerzoo	1752	engine	P13P5	fuel50	50% load PRP	2.04 L/H	KHÔNG THẤY
+superwatt-swt	1030	engine	SY688	dims	L×W×H（mm）	4800×1500×2240	giá trị có trong tờ, nhãn không cùng dòng
+superwatt-swt	1030	engine	SY688	weight	（Kg）	6075	giá trị có trong tờ, nhãn không cùng dòng
+superwatt-swt	1032	engine	SCM30X	dims	L×W×H（mm）	2300×1030×1875	giá trị có trong tờ, nhãn không cùng dòng
+superwatt-swt	1032	engine	SCM30X	weight	（Kg）	1060	giá trị có trong tờ, nhãn không cùng dòng
+landtop-fuzhou	1079	engine	LTP47R	weight	Weight	723	giá trị có trong tờ, nhãn không cùng dòng
+landtop-fuzhou	1079	engine	LTP47R	weight	Weight	986	giá trị có trong tờ, nhãn không cùng dòng
+landtop-fuzhou	1079	alternator	LTP47R	weight	Weight	723	giá trị có trong tờ, nhãn không cùng dòng
+landtop-fuzhou	1079	alternator	LTP47R	weight	Weight	986	giá trị có trong tờ, nhãn không cùng dòng
