@@ -51,7 +51,9 @@ test("cgm-italia n101: 27 ô động cơ trong danh sách thành bản ghi độ
 
 test("cgm-italia n101: 1140CU (ô động cơ trống) vẫn không có bản ghi, giữ note vỏ máy", () => {
   const notes = [], e = engines(CGM, notes);
-  assert.ok(!e.some((x) => x.genset === "1140CU"));
+  // Chỉ dòng web n101: catalog 2026 (n5001, catalog-cgm.mjs) ghi động cơ KTA38-G9 cho 1140CU ở bản ghi riêng.
+  assert.ok(!e.some((x) => x.genset === "1140CU" && x.n === 101));
+  assert.ok(e.some((x) => x.genset === "1140CU" && x.n === 5001 && x.model === "KTA38-G9"));
   const t = CGM.specTables.findIndex((x) => x.n === 101 && x.rows.some((l) => l.startsWith("| 1140CU |")));
   const ri = CGM.specTables[t].rows.findIndex((l) => l.startsWith("| 1140CU |"));
   assert.ok(notes.some((x) => x.table === t && x.row === ri && /vỏ máy/.test(x.reason)));

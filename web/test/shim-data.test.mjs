@@ -71,7 +71,8 @@ test("R100: không phải thành viên (truy vấn thành công, không dòng) �
   const { win, seen } = load({ member: { data: [], error: null } });
   win.claude.use("db");
   await tick();
-  assert.deepEqual(seen.wipes, ["genbid-docs", "genbid-catalog"]);
+  // #1633: kho bản chuẩn trên máy ("genbid-specstd") cũng bị xoá (web/shim.js `wipe`).
+  assert.deepEqual(seen.wipes, ["genbid-docs", "genbid-catalog", "genbid-specstd"]);
   assert.match(seen.gates[0], /chưa được cấp quyền/);
 });
 

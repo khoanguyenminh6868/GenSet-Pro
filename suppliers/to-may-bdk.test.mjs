@@ -20,14 +20,13 @@ const has = (k) => !!(DOCS.get(k) && SS.groupOf("ctl", DOCS.get(k).fields));
 const pick = (text) => TM.ctlOf(text).models.map((m) => ({ m: `${m.brand} ${m.model}${m.suffix ? ` ${m.suffix}` : ""}`, ...TM.ctlPick(m, KEYS, has) }));
 
 test("dữ liệu: các doc so sánh có / không có số như báo cáo soát", () => {
-  for (const k of ["DSE6120MKIII", "DSE7320MKII", "HGM6120N", "HGM6120U", "HGM6110N", "HGM6110CAN", "INTELILITE4AMF25"]) assert.ok(has(k), k);
-  assert.ok(KEYS.includes("DSE6120MKII") && !has("DSE6120MKII"), "DSE6120 MKII có trong hệ thống mà chưa có số");
+  for (const k of ["DSE6120MKII", "DSE6120MKIII", "DSE7320MKII", "HGM6120N", "HGM6120U", "HGM6110N", "HGM6110CAN", "INTELILITE4AMF25"]) assert.ok(has(k), k);
   for (const k of ["DSE7320", "DSE6120", "HGM6120", "HGM6110", "DSE7320MKIII", "HGM6110NR"]) assert.ok(!has(k), k);
 });
 
 test("soát #1631 lỗi 2: đuôi đời / hậu tố viết cách hoặc trong ngoặc — chỉ doc đúng model + đuôi, không đời khác, không 'không ghi đời'", () => {
   const cases = [
-    ["Deepsea 6120 MKII", "MKII", []], ["Deepsea 6120 MK2", "MK2", []], ["Deepsea 7320 MKIII", "MKIII", []],
+    ["Deepsea 6120 MKII", "MKII", ["DSE6120MKII"]], ["Deepsea 6120 MK2", "MK2", ["DSE6120MKII"]], ["Deepsea 7320 MKIII", "MKIII", []],
     ["DSE7320 (MKII)", "MKII", ["DSE7320MKII"]], ["Deepsea 7320 (MK2)", "MK2", ["DSE7320MKII"]],
     ["HGM 6120 U", "U", ["HGM6120U"]], ["HGM6120 U", "U", ["HGM6120U"]], ["Smartgen 6120 U", "U", ["HGM6120U"]],
     ["HGM 6110 NR", "NR", []], ["HGM6110 CAN", "CAN", ["HGM6110CAN"]],
@@ -60,12 +59,15 @@ test("soát #1631 lỗi 1: ô hai bộ mà một bộ không nhận ra vẫn là
   assert.deepEqual(TM.ctlOf("HGM6110/DSE7320").models.map((m) => m.key), ["HGM6110", "DSE7320"]);
 });
 
-test("soát #1631 lỗi 3: hậu tố N / tên đầy đủ là 'biến thể', MK là 'đời'; DSE6120 nêu MKII chưa có số", () => {
+test("soát #1631 lỗi 3: hậu tố N / tên đầy đủ là 'biến thể', MK là 'đời'; DSE6120 hiện cả MKII và MKIII, đời chưa có số thì nêu tên", () => {
   const [d6] = pick("Deep Sea DSE6120");
-  assert.deepEqual(d6.keys, ["DSE6120MKIII"]);
+  assert.deepEqual(d6.keys, ["DSE6120MKII", "DSE6120MKIII"]); // MKII có số từ manual 057-236, nguồn 1089 (#1638)
   assert.equal(d6.gen, true);
   assert.equal(d6.kind, "đời");
-  assert.deepEqual(d6.noData, ["DSE6120MKII"]);
+  assert.deepEqual(d6.noData, []);
+  // Đời có trong hệ thống mà chưa có số: giả MKII chưa có số.
+  const p6 = TM.ctlPick(TM.ctlOf("Deep Sea DSE6120").models[0], KEYS, (k) => k !== "DSE6120MKII" && has(k));
+  assert.deepEqual([p6.keys, p6.gen, p6.noData], [["DSE6120MKIII"], true, ["DSE6120MKII"]]);
   const [d7] = pick("DSE7320");
   assert.deepEqual([d7.keys, d7.kind], [["DSE7320MKII"], "đời"]);
   for (const [t, k] of [["Smartgen 6120", "HGM6120N"], ["Smartgen HGM6110", "HGM6110N"], ["ComAp AMF25", "INTELILITE4AMF25"]]) {
@@ -76,11 +78,11 @@ test("soát #1631 lỗi 3: hậu tố N / tên đầy đủ là 'biến thể', 
 
 test("mọi chữ nguồn có dòng thật của báo cáo soát (34 cặp chữ × model): doc hiện y bảng soát, trừ ca lỗi 1", () => {
   const table = [
-    ["Deep Sea DSE6120", ["DSE6120MKIII"]], ["Smartgen 6120", ["HGM6120N"]], ["ComAp InteliNano AMF 5", ["INTELINANOAMF5"]], ["DEIF-SGC420", ["SGC420"]],
-    ["HGM6110/DSE7320", ["HGM6110N", "DSE7320MKII"]], ["DSE7320", ["DSE7320MKII"]], ["DSE6120", ["DSE6120MKIII"]], ["DSE7420", ["DSE7420"]],
+    ["Deep Sea DSE6120", ["DSE6120MKII", "DSE6120MKIII"]], ["Smartgen 6120", ["HGM6120N"]], ["ComAp InteliNano AMF 5", ["INTELINANOAMF5"]], ["DEIF-SGC420", ["SGC420"]],
+    ["HGM6110/DSE7320", ["HGM6110N", "DSE7320MKII"]], ["DSE7320", ["DSE7320MKII"]], ["DSE6120", ["DSE6120MKII", "DSE6120MKIII"]], ["DSE7420", ["DSE7420"]],
     ["DSE7320 / SmartGen", ["DSE7320MKII"]], ["Deepsea Brand Model DSE7320", ["DSE7320MKII"]], ["DSE7410", ["DSE7410"]], ["Deepsea DSE7320", ["DSE7320MKII"]],
-    ["Smartgen HGM6120N", ["HGM6120N"]], ["Deep Sea DSE6120 / SmartGen HGM6120", ["DSE6120MKIII", "HGM6120N"]], ["Deep Sea DSE7320 / SmartGen HGM6120 (AMF + ATS)", ["DSE7320MKII", "HGM6120N"]],
-    ["Smartgen HGM6120 Control System", ["HGM6120N"]], ["Deepsea 6120", ["DSE6120MKIII"]], ["Deep Sea DSE7320 / ComAp AMF25 (AMF + ATS)", ["DSE7320MKII", "INTELILITE4AMF25"]],
+    ["Smartgen HGM6120N", ["HGM6120N"]], ["Deep Sea DSE6120 / SmartGen HGM6120", ["DSE6120MKII", "DSE6120MKIII", "HGM6120N"]], ["Deep Sea DSE7320 / SmartGen HGM6120 (AMF + ATS)", ["DSE7320MKII", "HGM6120N"]],
+    ["Smartgen HGM6120 Control System", ["HGM6120N"]], ["Deepsea 6120", ["DSE6120MKII", "DSE6120MKIII"]], ["Deep Sea DSE7320 / ComAp AMF25 (AMF + ATS)", ["DSE7320MKII", "INTELILITE4AMF25"]],
     ["DSE7320 / ComAp AMF25 (RS-485 MODBUS)", ["DSE7320MKII", "INTELILITE4AMF25"]], ["Deep Sea DSE7320 / SmartGen HGM6120", ["DSE7320MKII", "HGM6120N"]], ["DSE7320 / EMCP4.4", ["DSE7320MKII"]],
     ["Smartgen HGM6110", ["HGM6110N"]], ["HGM6110N", ["HGM6110N"]], ["HGM6120N", ["HGM6120N"]], ["DSE6020", ["DSE6020"]],
     ["RUIFEN6120", []], ["FG100", []], ["Mebay 6120", []],
