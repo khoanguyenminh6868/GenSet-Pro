@@ -297,7 +297,9 @@
     if (SYNC_SET_MAKER.test(site) || has(String.raw`(?:cùng|đồng\s*bộ)[^,;.]{0,40}?(?:với|của|theo)\s+[^,;.]{0,30}?${SET_W}`)) return "genset";
     // (an item of the list of parts: next to "động cơ / đầu phát / bộ điều khiển", not "Cấu hình tổ máy, tiêu chuẩn" of a label)
     const PART_W = String.raw`(?:động\s*cơ|đầu\s*phát|(?:bộ|bảng|hệ\s*thống)\s*điều\s*khiển)`;
-    if (has(String.raw`(?:^|[\s,:(])${setOr}\s*(?:,|và\b)\s*${PART_W}|${PART_W}[^,;.:]{0,20}?(?:,|và\b)\s*${SET_W}\s*(?:,|và\b|đều|cùng|đồng\s*bộ)`) || new RegExp(String.raw`${SET_W}(?:\s*đồng\s*bộ)?\s*$`, "i").test(before)) return "genset";
+    // "Toàn bộ máy phát điện gồm động cơ, đầu phát, bảng điều khiển phải cùng 01 thương hiệu" (IB2400229394, the welland case Khoa
+    // judged 12/12/2026): the whole set of one make.
+    if (has(String.raw`toàn\s*bộ\s*${setOr}|(?:^|[\s,:(])${setOr}\s*(?:,|và\b)\s*${PART_W}|${PART_W}[^,;.:]{0,20}?(?:,|và\b)\s*${SET_W}\s*(?:,|và\b|đều|cùng|đồng\s*bộ)`) || new RegExp(String.raw`${SET_W}(?:\s*đồng\s*bộ)?\s*$`, "i").test(before)) return "genset";
     // Made AND assembled by the one maker ("được thiết kế, sản xuất, lắp ráp bởi cùng một nhà sản xuất", "do một nhà sản xuất duy nhất
     // thiết kế, sản xuất và lắp ráp"): the set's maker, or only the parts'? Listed, read as before. "… cùng một hãng sản xuất, lắp ráp
     // tổng thành" (IB2400299108: the parts' make, then the set assembled) is not this.

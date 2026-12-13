@@ -20,6 +20,7 @@ test("whose make the clause asks: the parts among themselves, the genset's maker
   assert.equal(ofOf("Tổ máy: Tình trạng, xuất xứ, đồng bộ: Máy phát điện mới 100%, nhập khẩu đồng bộ nguyên chiếc gồm vỏ cách âm, động cơ, đầu phát cùng một hãng sản xuất với tổ máy"), "genset");
   assert.equal(ofOf("Đặc tính cơ bản: Tính đồng bộ: Toàn bộ tổ máy, động cơ, đầu phát đều được sản xuất bởi một hãng hoặc một thương hiệu"), "genset");
   assert.equal(ofOf("Tổ máy phát điện: Tính đồng bộ: Tổ máy đồng bộ cùng một nhà sản xuất, gồm động cơ, đầu phát, bộ điều khiển"), "genset");
+  assert.equal(ofOf("Tổ máy phát điện 1600 kVA: Tính đồng bộ thương hiệu: Toàn bộ máy phát điện gồm động cơ, đầu phát, bảng điều khiển phải cùng 01 thương hiệu và 01 hãng sản xuất."), "genset");
   assert.equal(ofOf("- Động cơ (Engine), Đầu phát (Alternator) và Bộ điều khiển (Control Panel) phải được hãng sản xuất tổ máy sản xuất đồng bộ"), "genset");
   assert.equal(ofOf("Tổ máy 300 kVA: Đồng bộ thương hiệu: 2 trong 3 bộ phận chính (động cơ, đầu phát, bộ điều khiển) phải cùng thương hiệu của tổ máy phát điện"), "genset");
   assert.equal(ofOf("Đồng bộ 02 trong 03 bộ phận chính (động cơ, đầu phát, bộ điều khiển) bởi nhà sản xuất máy phát điện"), "genset");
