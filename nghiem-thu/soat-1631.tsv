@@ -1,35 +1,40 @@
-so_dong	chu_nguon	model_nhan_ra	khoa_model	doc_hien	ten_doc	doi_ncc_khong_ghi	so_bo_trong_o	ncc	ket_luan
-419	Deep Sea DSE6120	Deep Sea DSE6120	DSE6120	DSE6120MKIII	DSE6120 MKIII	có	1	voltgent	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-348	Smartgen 6120	SmartGen HGM6120	HGM6120	HGM6120N	HGM6120N	có	1	eastern-lion-fuan	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-156	RUIFEN6120	(unrecognised)						eastern-lion-fuan	không doc: chữ nguồn + 'chưa có datasheet'
-132	ComAp InteliNano AMF 5	ComAp InteliNano AMF5	INTELINANOAMF5	INTELINANOAMF5	InteliNano AMF5		1	voltgent	đúng model nguồn ghi
-60	DEIF-SGC420	DEIF SGC-420	SGC420	SGC420	SGC-420		1	landtop-fuzhou	đúng model nguồn ghi
-53	HGM6110/DSE7320	Deep Sea DSE7320	DSE7320	DSE7320MKII	DSE7320MKII	có	2	haitai-weifang	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-53	HGM6110/DSE7320	SmartGen HGM6110	HGM6110	HGM6110N	HGM6110N	có	2	haitai-weifang	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-37	DSE7320	Deep Sea DSE7320	DSE7320	DSE7320MKII	DSE7320MKII	có	1	gti-power,tecgen-fujian	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-23	FG100	(unrecognised)						voltgent	không doc: chữ nguồn + 'chưa có datasheet'
-13	DSE6120	Deep Sea DSE6120	DSE6120	DSE6120MKIII	DSE6120 MKIII	có	1	gti-power	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-12	Mebay 6120	(brand-only)						eastern-lion-fuan	không doc: chữ nguồn + 'chưa có datasheet'
-12	DSE7420	Deep Sea DSE7420	DSE7420	DSE7420	DSE7420		1	voltgent	đúng model nguồn ghi
-5	DSE7320 / SmartGen	Deep Sea DSE7320	DSE7320	DSE7320MKII	DSE7320MKII	có	2	jiuan-power	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-4	Deepsea Brand Model DSE7320	Deep Sea DSE7320	DSE7320	DSE7320MKII	DSE7320MKII	có	1	hosem-power	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-4	DSE7410	Deep Sea DSE7410	DSE7410	DSE7410	DSE7410		1	voltgent	đúng model nguồn ghi
-3	Deepsea DSE7320	Deep Sea DSE7320	DSE7320	DSE7320MKII	DSE7320MKII	có	1	jiuan-power,koten-power	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-2	Smartgen HGM6120N	SmartGen HGM6120N	HGM6120N	HGM6120N	HGM6120N		1	hosem-power,tecgen-fujian	đúng model nguồn ghi
-2	Deep Sea DSE6120 / SmartGen HGM6120	Deep Sea DSE6120	DSE6120	DSE6120MKIII	DSE6120 MKIII	có	2	jiuan-power	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-2	Deep Sea DSE6120 / SmartGen HGM6120	SmartGen HGM6120	HGM6120	HGM6120N	HGM6120N	có	2	jiuan-power	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-2	Deep Sea DSE7320 / SmartGen HGM6120 (AMF + ATS)	Deep Sea DSE7320	DSE7320	DSE7320MKII	DSE7320MKII	có	2	jiuan-power	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-2	Deep Sea DSE7320 / SmartGen HGM6120 (AMF + ATS)	SmartGen HGM6120	HGM6120	HGM6120N	HGM6120N	có	2	jiuan-power	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-1	Smartgen HGM6120 Control System	SmartGen HGM6120	HGM6120	HGM6120N	HGM6120N	có	1	acepow-fuan	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-1	Deepsea 6120	Deep Sea DSE6120	DSE6120	DSE6120MKIII	DSE6120 MKIII	có	1	aosif	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-1	Deep Sea DSE7320 / ComAp AMF25 (AMF + ATS)	Deep Sea DSE7320	DSE7320	DSE7320MKII	DSE7320MKII	có	2	jiuan-power	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-1	Deep Sea DSE7320 / ComAp AMF25 (AMF + ATS)	ComAp AMF25	AMF25	INTELILITE4AMF25	InteliLite 4 AMF25	có	2	jiuan-power	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-1	DSE7320 / ComAp AMF25 (RS-485 MODBUS)	Deep Sea DSE7320	DSE7320	DSE7320MKII	DSE7320MKII	có	2	jiuan-power	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-1	DSE7320 / ComAp AMF25 (RS-485 MODBUS)	ComAp AMF25	AMF25	INTELILITE4AMF25	InteliLite 4 AMF25	có	2	jiuan-power	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-1	Deep Sea DSE7320 / SmartGen HGM6120	Deep Sea DSE7320	DSE7320	DSE7320MKII	DSE7320MKII	có	2	jiuan-power	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-1	Deep Sea DSE7320 / SmartGen HGM6120	SmartGen HGM6120	HGM6120	HGM6120N	HGM6120N	có	2	jiuan-power	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-1	DSE7320 / EMCP4.4	Deep Sea DSE7320	DSE7320	DSE7320MKII	DSE7320MKII	có	1	jiuan-power	LỖI: ô hai bộ (DSE7320 hoặc EMCP4.4) nhưng EMCP4.4 không nhận ra → màn không nói 'một trong hai'
-1	Smartgen HGM6110	SmartGen HGM6110	HGM6110	HGM6110N	HGM6110N	có	1	kaichen-jiangsu	đời/hậu tố NCC không ghi: màn nói rõ + 'cần hỏi lại'
-1	HGM6110N	SmartGen HGM6110N	HGM6110N	HGM6110N	HGM6110N		1	sunkings	đúng model nguồn ghi
-1	HGM6120N	SmartGen HGM6120N	HGM6120N	HGM6120N	HGM6120N		1	tecgen-fujian	đúng model nguồn ghi
-1	DSE6020	Deep Sea DSE6020	DSE6020	DSE6020	DSE6020		1	tecgen-fujian	đúng model nguồn ghi
+so_dong	chu_nguon	model_nhan_ra	doi_hau_to_viet_cach	bo_khong_nhan_ra	doc_hien	loai	concon_chua_co_so	ncc
+419	Deep Sea DSE6120	Deep Sea DSE6120			DSE6120MKIII	đời	DSE6120MKII	voltgent
+348	Smartgen 6120	SmartGen HGM6120			HGM6120N	biến thể		eastern-lion-fuan
+156	RUIFEN6120	unrecognised						eastern-lion-fuan
+132	ComAp InteliNano AMF 5	ComAp InteliNano AMF5			INTELINANOAMF5			voltgent
+60	DEIF-SGC420	DEIF SGC-420			SGC420			landtop-fuzhou
+53	HGM6110/DSE7320	SmartGen HGM6110			HGM6110N	biến thể		haitai-weifang
+53	HGM6110/DSE7320	Deep Sea DSE7320			DSE7320MKII	đời		haitai-weifang
+37	DSE7320	Deep Sea DSE7320			DSE7320MKII	đời		gti-power,tecgen-fujian
+36	DSE 7310 MKII	Deep Sea DSE7310 MKII			DSE7310MKII			winco
+23	FG100	unrecognised						voltgent
+13	DSE6120	Deep Sea DSE6120			DSE6120MKIII	đời	DSE6120MKII	gti-power
+12	Mebay 6120	brand-only						eastern-lion-fuan
+12	DSE7420	Deep Sea DSE7420			DSE7420			voltgent
+9	Deepsea DSE7320	Deep Sea DSE7320			DSE7320MKII	đời		hosem-power,jiuan-power,koten-power
+5	Smartgen HGM6120N	SmartGen HGM6120N			HGM6120N			hosem-power,tecgen-fujian
+5	DSE7320 / SmartGen	Deep Sea DSE7320			DSE7320MKII	đời		jiuan-power
+4	Deepsea Brand Model DSE7320	Deep Sea DSE7320			DSE7320MKII	đời		hosem-power
+4	DSE7410	Deep Sea DSE7410			DSE7410			voltgent
+2	Deep Sea DSE6120 / SmartGen HGM6120	Deep Sea DSE6120			DSE6120MKIII	đời	DSE6120MKII	jiuan-power
+2	Deep Sea DSE6120 / SmartGen HGM6120	SmartGen HGM6120			HGM6120N	biến thể		jiuan-power
+2	Deep Sea DSE7320 / SmartGen HGM6120 (AMF + ATS)	Deep Sea DSE7320			DSE7320MKII	đời		jiuan-power
+2	Deep Sea DSE7320 / SmartGen HGM6120 (AMF + ATS)	SmartGen HGM6120			HGM6120N	biến thể		jiuan-power
+2	DSE 7310	Deep Sea DSE7310			DSE7310MKII	đời		winco
+2	DSE 3110	Deep Sea DSE3110			DSE3110			winco
+1	Smartgen HGM6120 Control System	SmartGen HGM6120			HGM6120N	biến thể		acepow-fuan
+1	Deepsea 6120	Deep Sea DSE6120			DSE6120MKIII	đời	DSE6120MKII	aosif
+1	Deep Sea DSE7320 / ComAp AMF25 (AMF + ATS)	Deep Sea DSE7320			DSE7320MKII	đời		jiuan-power
+1	Deep Sea DSE7320 / ComAp AMF25 (AMF + ATS)	ComAp AMF25			INTELILITE4AMF25	biến thể		jiuan-power
+1	DSE7320 / ComAp AMF25 (RS-485 MODBUS)	Deep Sea DSE7320			DSE7320MKII	đời		jiuan-power
+1	DSE7320 / ComAp AMF25 (RS-485 MODBUS)	ComAp AMF25			INTELILITE4AMF25	biến thể		jiuan-power
+1	Deep Sea DSE7320 / SmartGen HGM6120	Deep Sea DSE7320			DSE7320MKII	đời		jiuan-power
+1	Deep Sea DSE7320 / SmartGen HGM6120	SmartGen HGM6120			HGM6120N	biến thể		jiuan-power
+1	DSE7320 / EMCP4.4	Deep Sea DSE7320		EMCP4.4	DSE7320MKII	đời		jiuan-power
+1	Smartgen HGM6110	SmartGen HGM6110			HGM6110N	biến thể		kaichen-jiangsu
+1	HGM6110N	SmartGen HGM6110N			HGM6110N			sunkings
+1	HGM6120N	SmartGen HGM6120N			HGM6120N			tecgen-fujian
+1	DSE6020	Deep Sea DSE6020			DSE6020			tecgen-fujian
+1	DSE7320 MKII	Deep Sea DSE7320 MKII			DSE7320MKII			winco
+1	BASLER DGC 2020HD	unrecognised						winco
