@@ -48,6 +48,7 @@ const NAMING = {
 // names none (voltgent's "6aa8fb1be0be3.pdf", kaihua's "20250830094639252.pdf") leaves the check to the sheet's own text.
 const compact = (x) => String(x).toUpperCase().replace(/\.PDF$/, "").replace(/[^A-Z0-9]/g, "");
 const byFile = (file) => ({ group: file, variant: "", byText: true, fits: (g) => /^\d+\.pdf$|^[0-9a-f]{12,}\.pdf$/i.test(file) || compact(file).startsWith(compact(g)) });
+NAMING["voltgent"] = byFile;
 NAMING["pauway-tianjin"] = byFile;
 NAMING["kaihua-genset"] = byFile;
 // sanq-power (PDF đợt 1b): "SQP10（S）  403A-11G1.pdf", "SQC125-6（S） 6BT5.9-G2.pdf": the name before "（S）" is the set (the
