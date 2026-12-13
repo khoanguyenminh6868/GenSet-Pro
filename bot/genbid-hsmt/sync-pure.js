@@ -230,13 +230,16 @@ const histPickIsWide = (pick) => !!pick?.length && !cfgStrictName(pick[0].name);
 // ---------- Phần máy phát điện trong chữ của tệp bước 2 (soát #1594 N1) ----------
 // Đi từng dòng: dòng nói máy phát mở phần; dòng mở đầu bằng thiết bị khác, hay máy thi công, đóng phần.
 // HIST_GEN_SPAN dòng không nhắc gì tới máy phát thì tạm ngưng; dòng thông số máy phát (HIST_GEN_REOPEN) mở lại, phần đã đóng thì không.
-const HIST_GEN = /may\s*(no\s*)?phat(?!\s*(song|thanh|hinh|nhac|so))|\bmay\s*no\b|\b(to|bo|cum|thiet\s*bi)\s*phat\s*dien\b(?!\s*(mat\s*troi|gio\b))|\bgenerating\s*sets?\b|\bmpd\b|\bmfd\b|\bto\s*may\b|\bgenset\b|generator/g;
+const HIST_GEN = /may\s*(no\s*)?phat(?!\s*(song|thanh|hinh|nhac|so))|\bmay\s*no\b(?=.{0,40}(phat\s*dien|kva))|\b(to|bo|cum|thiet\s*bi)\s*phat\s*dien\b(?!\s*gio\b|.{0,25}(mat\s*troi|nang\s*luong|suc\s*gio|thuy\s*dien))|\bgenerating\s*sets?\b|\bmpd\b|\bmfd\b|\bto\s*may\b|\bgenset\b|generator/g;
 // Không đóng phần máy phát: cảm biến áp suất, máy đảm bảo, máy cắt của ATS ("loại 3 vị trí", không khí), đèn báo, vỏ container của tổ máy.
-const HIST_OTHER = /\bmay\s*(han|cat(?!\s*(loai|mach|khong\s*khi|chan\s*khong|dau\s*cuc|acb|mccb|may\b))|uon|dam(?!\s*bao)|tron|bom|nen|ep|khoan|dao(?!\s*dien)|xuc|ui|lu|cau|mai|tien|phay|bao(?!\s*(gom|ve|hanh|duong|tri|dam))|in|photo|lanh|giat|say|bien\s*ap|cua|nang|chieu|hut|thoi|xay|van\s*thang|thi\s*cong|dieu\s*hoa)\b|(?<!\bcam\s*)\bbien\s*(ap|the)\b(?!\s*(dong|tu))|\btram\s*bien\b|\b(tba|mba|mbt)\b|\bdieu\s*hoa\b(?!\s*(dong|khong khi vao))|\bthang\s*may\b|\bups\b|\b(bo\s*)?luu\s*dien\b|\bload\s*bank\b|\bbong\s*den\b|\bden\s*(duong|cao\s*ap)\b|\bcan\s*(cau|truc)\b|\bo\s*to\b|(?<!\b(vo|trong|dang|kieu|bang)\s*)\bcontainer\b/g;
+// Điện mặt trời / gió là hàng khác (soát #1594 T1); "ánh nắng mặt trời", "bức xạ mặt trời" ở vỏ che thì không.
+const HIST_OTHER = /(?<!\b(anh|nang|xa|nhiet)\s*)\bmat\s*troi\b|\bkwp\b|\b(suc|dien|nang\s*luong|tua\s*bin|turbine?)\s*gio\b|\bmay\s*(han|cat(?!\s*(loai|mach|khong\s*khi|chan\s*khong|dau\s*cuc|acb|mccb|may\b))|uon|dam(?!\s*bao)|tron|bom|nen|ep|khoan|dao(?!\s*dien)|xuc|ui|lu|cau|mai|tien|phay|bao(?!\s*(gom|ve|hanh|duong|tri|dam))|in|photo|lanh|giat|say|bien\s*ap|cua|nang|chieu|hut|thoi|xay|van\s*thang|thi\s*cong|dieu\s*hoa)\b|(?<!\bcam\s*)\bbien\s*(ap|the)\b(?!\s*(dong|tu))|\btram\s*bien\b|\b(tba|mba|mbt)\b|\bdieu\s*hoa\b(?!\s*(dong|khong khi vao))|\bthang\s*may\b|\bups\b|\b(bo\s*)?luu\s*dien\b|\bload\s*bank\b|\bbong\s*den\b|\bden\s*(duong|cao\s*ap)\b|\bcan\s*(cau|truc)\b|\bo\s*to\b|(?<!\b(vo|trong|dang|kieu|bang)\s*)\bcontainer\b/g;
 const HIST_GEN_PART = /\bdong\s*co\b|\bdau\s*phat\b|\bprime\b|\bstandby\b|\bbo\s*dieu\s*khien\b|\bbang\s*dieu\s*khien\b|\bnhien\s*lieu\b|\bkich\s*tu\b|\b(cach|giam|chong)\s*am\b|\bcong\s*suat\s*(lien\s*tuc|du\s*phong|dinh\s*muc|toi\s*da)|\bvong\s*(tua|quay|\/\s*phut)|\b(prp|esp)\b|^\W*(\d+\W+)?cong\s*suat\b.*\d\s*kva/;
 const HIST_GEN_REOPEN = /\bdau\s*phat\b|\bprime\b|\bstandby\b|\b(prp|esp)\b|\bkich\s*tu\b|\bcong\s*suat\s*(lien\s*tuc|du\s*phong|dinh\s*muc|toi\s*da)|^\W*(\d+\W+)?cong\s*suat\b.*\d\s*kva/;
 // Thiết bị phụ nằm trong / cạnh phần máy phát (soát #1594 R1): không đóng phần, nhưng số đứng sau không phải công suất tổ máy.
-const HIST_AUX = /\bmo\s*to\b|\bmotor\b|\bmortor\b|\btan\s*nhiet\b|\bracks?\b|(?<!\bkhong\s*)\bquat\b|\bchieu\s*sang\b|\bcamera\b|\bthong\s*gio\b|\b(may\s*)?bom\s*(nhien\s*lieu|dau|nuoc|tay|chim)\b|\btu\s*dien\b|\bmay\s*tinh\b|\bpa\s*lang\b|\b(bo|may)\s*sac\b|\bbo\s*say\b|\bdien\s*tro\b|\btieu\s*(hao|thu)\s*nhien\s*lieu\b|\bo\s*tai\b/g;
+const HIST_AUX = /\bmo\s*to\b|\bmotor\b|\bmortor\b|\btan\s*nhiet\b|\bracks?\b|(?<!\bkhong\s*)\bquat\b|\bchieu\s*sang\b|\bcamera\b|\bthong\s*gio\b|\b(may\s*)?bom\s*(nhien\s*lieu|dau|nuoc|tay|chim)\b|\btu\s*dien\b|\bmay\s*tinh\b|\bpa\s*lang\b|\b(bo|may)\s*sac\b|\bbo\s*say\b|\bdien\s*tro\b|\btieu\s*(hao|thu)\s*nhien\s*lieu\b|\bo\s*tai\b|\bcong\s*suat\s*tieu\s*thu\b/g;
+// Công suất của tải, không phải của máy (soát #1594 T3). Xét trên chữ CÓ dấu: bỏ dấu thì "công suất tại 1500 vòng/phút" trùng "công suất tải".
+const HIST_LOAD = /(?<!\p{L})công\s*[sx]uất\s*(?:(?:của|các|cho)\s*)*(?:phụ\s*)?tải(?!\p{L})(?!\s*(?:liên\s*tục|dự\s*phòng|định\s*mức|tối\s*đa))/giu, HIST_LOAD_ALONE = /(?<!\p{L})phụ\s*tải(?!\p{L})/giu;
 // Nhãn công suất của tổ máy: số trên dòng có nhãn (hay ngay dòng sau nhãn) là công suất chính.
 const HIST_LABEL = /\bcong\s*[sx]uat\b|\bprime\b|\bstandby\b|\b(prp|esp)\b|\bpower\b|\brating\b|\boutput\b|\bdau\s*ra\b|\bpmax\b/, HIST_LABEL_MAIN = /\bcong\s*[sx]uat\s*(ra\s*tai\s*|phat\s*dien\s*|dau\s*ra\s*)?(lien\s*tuc|du\s*phong|dinh\s*muc|toi\s*da)|\bprime\b|\bstandby\b|\b(prp|esp)\b/g;
 const HIST_RPM = /\d{3,4}\s*(vong|v\s*\/\s*p|rpm|r\/min)/; // "≥ 11 kW ở 1500 vòng/phút": công suất động cơ
@@ -250,7 +253,7 @@ const HIST_GEN_SPAN = 12, HIST_CONTRACTOR_SPAN = 40, HIST_KINDS_MIN = 4;
 // Trả { lines: các dòng của phần máy phát (nguyên văn), power: các dòng đã che số không phải của máy phát, kinds: số loại thông số máy phát }.
 function histGensetPart(text) {
   const lines = [], first = [], power = [], kinds = new Set(); // first: dòng nói máy phát / có nhãn công suất → đứng đầu kvas (web lấy số đầu)
-  let left = 0, contractor = 0, open = false, prev = "", cut = false;
+  let left = 0, contractor = 0, open = false, prev = "", cut = false, named = false;
   const at = (re, s) => [...s.matchAll(re)].map((m) => m.index);
   // Số và đơn vị bị ngắt dòng ("500" | "KVA") thì nối lại; bỏ dấu tổ hợp sót sau NFC để vị trí chữ ở bản không dấu khớp dòng gốc.
   const src = String(text || "").normalize("NFC").replace(/[\u0300-\u036f]/g, "").replace(/(\d)[^\S\n]*\r?\n\s*(?=(?:kva|kw|mva)\b)/gi, "$1 ");
@@ -272,7 +275,11 @@ function histGensetPart(text) {
     } else { left = HIST_GEN_SPAN; open = true; }
     lines.push(line);
     for (const [i, re] of HIST_GEN_KINDS.entries()) if (re.test(p)) kinds.add(i);
-    const aux = at(HIST_AUX, p), main = at(HIST_LABEL_MAIN, p), label = HIST_LABEL.test(p), has = histPower(line).length > 0;
+    const load = p.length === line.length ? [...at(HIST_LOAD, line), ...(gen.length ? [] : at(HIST_LOAD_ALONE, line))] : [];
+    const aux = [...at(HIST_AUX, p), ...load].sort((a, b) => a - b), main = at(HIST_LABEL_MAIN, p), label = HIST_LABEL.test(p), has = histPower(line).length > 0;
+    // named: dòng tên máy chưa có số, chưa qua dòng động cơ / đầu phát → ô chỉ có số kế tiếp là công suất của máy đó, giữ đúng thứ tự HSMT (T2).
+    const own = named && !aux.length && prev !== "aux" && histValueOnly(p);
+    named = !has && (gen.length > 0 || (named && !HIST_GEN_PART.test(p) && !aux.length));
     const before = prev; // dòng trước: nhãn công suất hay thiết bị phụ mà chưa có số
     prev = has ? "" : aux.length && !main.length ? "aux" : label ? "label" : before && p.length < 30 ? before : "";
     if (!has || (gen.length && HIST_OLD.test(p) && !/\bmoi\b/.test(p))) continue;
@@ -295,7 +302,7 @@ function histGensetPart(text) {
       const last = marks.filter(([, k]) => k === "gen" || k === "other").at(-1);
       if (last?.[1] === "other") { left = 0; open = false; }
     }
-    if (gen.length || main.length || label || before === "label") first.push(s); else
+    if (gen.length || main.length || label || before === "label" || own) first.push(s); else
     power.push(s);
   }
   return { lines, power: [...first, ...power], kinds: kinds.size };

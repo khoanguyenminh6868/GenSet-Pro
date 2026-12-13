@@ -287,6 +287,20 @@ const EU_W = /\bEU\b|[Cc]h[âa]u [ÂâAa]u|European Union/, JOINS = /([,/;]|(^|\
 const EU_ONLY = /^\(?(và |hoặc |hay |, ?|\/ ?)?(các nước )?(thuộc )?(khối |nhóm )?(EU|(liên minh )?châu âu)( ?\(EU\))?\)?[.;,]?$/i;
 const ORIGIN_W = /xu[ấa]t x[ứu]|ngu[ồo]n g[ốo]c|s[ảa]n xu[ấa]t|nh[ậa]p kh[ẩa]u|th[ưư][ơo]ng hi[ệe]u|h[ãa]ng|origin|made in/i;
 const NOT_RULE = /ưu đãi|ưu tiên|khuyến (nghị|khích)|ví dụ|vi du|nhà thầu (nước ngoài|trong nước)|quốc tịch|không (yêu cầu|bắt buộc|hạn chế)|\(\s*\d+\s*điểm|tương đương|asean|asian|châu á|nga\b|russia|hàn quốc|korea|ấn độ|india|trung quốc|china|đối với[^:\n]{0,80}\bG\s?-?(7|20)\b[^:\n]{0,30}:/i;
+// Each clause its own rule (Khoa 13/12/2026): "Động cơ thương hiệu G7, xuất xứ Asian" (IB2500553750), "ưu tiên Kubota, Yanmar…;
+// thương hiệu G7; xuất xứ khối các nước ASEAN" (IB2500084609, IB2500211376), "Model C18 hoặc tương đương; nhà sản xuất chính
+// hãng; xuất xứ G7." (IB2500386628): the clause that names G7 / G20 is the part's rule, the clause of ASEAN / a preference /
+// "tương đương" is left out (before, the whole line was). A clause ends at ";", at ". " and at ", " before a label of its own
+// (xuất xứ, thương hiệu, hãng…): "xuất xứ G7, ASEAN" is one clause, still no rule. Only the words of a clause count here: an
+// example, a score, a preference of the law ("ưu đãi"), the bidder's own country, "không yêu cầu" or a condition ("Đối với
+// … G7:") stay a rule of the whole line (LINE_NOT).
+const LINE_NOT = /ưu đãi|khuyến (nghị|khích)|ví dụ|vi du|nhà thầu (nước ngoài|trong nước)|quốc tịch|không (yêu cầu|bắt buộc|hạn chế)|\(\s*\d+\s*điểm|đối với[^:\n]{0,80}\bG\s?-?(7|20)\b[^:\n]{0,30}:/i;
+const CLAUSE_CUT = /;\s*|\.\s+(?=\p{Lu})|,\s*(?=(?:xu[ấa]t\s*x[ứu]|ngu[ồo]n\s*g[ốo]c|th[ưu][ơo]ng\s*hi[ệe]u|nh[ãa]n\s*hi[ệe]u|h[ãa]ng|nh[àa]\s*s[ảa]n\s*xu[ấa]t|n[ưu][ớo]c\s*s[ảa]n\s*xu[ấa]t|model|k[ýy]\s*hi[ệe]u|made\s*in|origin|brand)(?![\p{L}\p{N}]))/iu;
+export function ruleClausesOf(l) {
+  if (!NOT_RULE.test(l) && !/\basia\b/i.test(l)) return null;
+  if (LINE_NOT.test(l)) return "";
+  return l.split(CLAUSE_CUT).filter((c) => c && /\bG\s?-?(7|20)\b/.test(c) && !NOT_RULE.test(c) && !/\basia\b/i.test(c)).join("; ");
+}
 // What the G7 / G20 line is about (Khoa, 2026-11-10, IB2600603983: "Nhà sản xuất / nhãn hiệu: Nhóm các nước khối G7, EU"
 // under Động cơ, Đầu phát and Bộ điều khiển, nothing of the kind for the genset): "parts" when it names only the
 // engine, alternator or controller, "genset" when it names the set / the goods, or nothing tells. The line itself, then
@@ -298,6 +312,21 @@ const HEAD_NO = /^(I{1,3}|IV|VI{0,3}|IX|X|[A-D])[.)]?(\s|$)/;
 // 10/12/2026; the controller too: "Tổ máy phát điện diesel: Thương hiệu bộ điều khiển: Bộ điều khiển thương hiệu G7." of
 // the same HSMT); "Thương hiệu tổ máy thuộc nhóm G7" (IB2500405459) stays the set's.
 const SET_PARTS = [/động cơ|engine/i, /đầu phát|alternator/i, /điều khiển|controller/i, /vỏ|canopy/i, /\btủ\b|máy cắt|\bACB\b|ATS/i];
+// The part of the section a line stands in: the nearest heading above it within 80 lines ("III" then "Yêu cầu đối với đầu phát
+// điện", "B Thông số động cơ"), read as partOfGroupLine reads a label: "engine" / "genset" / "other" / null (no such heading).
+const PART_SECTION_HEAD = /^(I{1,3}|IV|VI{0,3}|IX|X|[A-D]|\d{1,2})[.)]?(\s|$)/;
+function sectionPartOf(L, i) {
+  for (let j = i - 1; j >= 0 && j >= i - 80; j--) {
+    if (!PART_SECTION_HEAD.test(L[j] || "") || (L[j] || "").length > 120) continue;
+    const head = [L[j].replace(PART_SECTION_HEAD, ""), L[j].replace(PART_SECTION_HEAD, "").trim() ? "" : L[j + 1] || ""].join(" ");
+    if (!/yêu\s*cầu|thông\s*số|đặc\s*tính/i.test(head)) continue;
+    const all = [...head.matchAll(GROUP_PART)];
+    if (!all.length) continue;
+    const w = all[all.length - 1][0];
+    return /động cơ|engine/i.test(head) ? "engine" : /tổ máy|máy phát điện|genset|generator set/i.test(w) ? "genset" : "other";
+  }
+  return null;
+}
 function scopeOfLine(L, i) {
   // Between the set's word and the G7 / G20 it asks: a part named after the group ("… G20, … CO kiểm tra được thông
   // tin tổ máy, động cơ", IB2500459891) is not what the group is of.
@@ -358,6 +387,7 @@ export function partOfGroupLine(l) {
 // the others keep the tender's (a size sizesOf reads from a standby figure, "10 kVA" of IB2500460613's 8.5 kVA machine, has no
 // line of its own, and a block that figure opens is not one genset's).
 export function originOfHsmt(text, sizing = null) {
+  if (sizing?.size?.part) { const r = runTextOf(text, sizing); return originOfHsmt(r.text, r.sizing); }
   if (sizing?.sizes?.length > 1) {
     const whole = originOfHsmt(text), part = whole && sizeTextOf(text, sizing.size, sizing.sizes);
     const mine = part && originOfHsmt(part.named) ? originOfHsmt(part.all) : null;
@@ -367,7 +397,10 @@ export function originOfHsmt(text, sizing = null) {
   const L = String(text ?? "").split("\n").map((x) => x.replace(/\s+/g, " ").trim());
   L.forEach((l, i) => {
     if (l.length > 600 || !/\bG\s?-?(7|20)\b/.test(l) || !ORIGIN_W.test([L[i - 2], L[i - 1], l].join(" "))) return;
-    if (NOT_RULE.test(l) || /\basia\b/i.test(l) || /ví dụ|vi du/i.test([L[i - 2], L[i - 1]].join(" "))) return;
+    if (/ví dụ|vi du/i.test([L[i - 2], L[i - 1]].join(" "))) return;
+    // The clauses that are a rule when another clause of the line is not (ruleClausesOf); the line itself when all are.
+    const cl = ruleClausesOf(l), g7 = cl ?? l;
+    if (cl === "") return;
     // Only the controller's, the alternator's or a spare part's origin ("4 Bảng điều khiển Xuất xứ Châu Âu, G7"): the
     // origin here picks the engine, so it is not one.
     const near = [L[i - 1], l].join(" ");
@@ -377,13 +410,19 @@ export function originOfHsmt(text, sizing = null) {
     // the engine's, even with "thương hiệu" in it ("4.2 Thương hiệu bộ điều khiển: EU/G7" beside "2.2 Thương hiệu động
     // cơ: G7", IB2600309163: the engine was filtered by G7 + EU). madeChecks reads each part's group from its own line.
     if (partOfGroupLine(l) === "other") return;
-    const group = /\bG\s?-?20\b/.test(l) ? "g20" : "g7";
+    // A cell of a table whose label names no part ("Xuất xứ" / "Thuộc các nước G7 hoặc G20") under the heading of the alternator's
+    // or the controller's section ("III" / "Yêu cầu đối với đầu phát điện", IB2400592848 HSMT): that part's group, not the engine's.
+    if (partOfGroupLine(l) === null && !/động cơ|engine|tổ máy|máy phát điện|genset/i.test([L[i - 2], L[i - 1]].join(" ")) && sectionPartOf(L, i) === "other") return;
+    // A line of another item read by its clauses ("Tủ ATS: Thiết bị chuyển đổi chính: Xuất xứ EU/G7; … hoặc tương đương",
+    // IB2400224420): its label names that item and no engine / set.
+    if (cl && OTHER_ITEM.test(l.slice(0, Math.max(0, l.search(/\bG\s?-?(7|20)\b/)))) && !/động cơ|engine|tổ máy|máy phát điện|genset/i.test(l.slice(0, Math.max(0, l.search(/\bG\s?-?(7|20)\b/))))) return;
+    const group = /\bG\s?-?20\b/.test(g7) ? "g20" : "g7";
     // EU on the line, or on the cell's other line: the next one when this one ends with a comma / "hoặc" or the next is
     // only that word; the one before when it ends so ("Các nước EU," / "G7").
     const next = L[i + 1] || "", prev = L[i - 1] || "";
     const euNext = next.length <= 80 && EU_W.test(next) && !NOT_RULE.test(next) && (JOINS.test(l) || EU_ONLY.test(next));
     const euPrev = prev.length <= 80 && EU_W.test(prev) && JOINS.test(prev) && !NOT_RULE.test(prev);
-    const origin = EU_W.test(l) || euNext || euPrev ? `${group}eu` : group;
+    const origin = EU_W.test(g7) || euNext || euPrev ? `${group}eu` : group;
     const quote = [euPrev && !EU_W.test(l) ? prev : "", l, euNext && !EU_W.test(l) ? next : ""].filter(Boolean).join(" ").slice(0, 300);
     const wide = (o) => (o.startsWith("g20") ? 2 : 0) + (o.endsWith("eu") ? 1 : 0);
     // Each scope its own group (Codex R230, Khoa 09/12/2026): "Tổ máy xuất xứ G7" + "Động cơ: xuất xứ G20" is G7 of the
@@ -403,7 +442,10 @@ export function originOfHsmt(text, sizing = null) {
   L.forEach((l, i) => {
     // An example on the line or in its own cell (the line above, unless this line starts a row of its own).
     if (l.length > 600 || !/\bG\s?-?(7|20)\b/.test(l) || NOT_BASIS.test(l) || (!ROW_START.test(l) && NOT_BASIS.test(L[i - 1] || ""))) return;
-    kinds.add(basisOfLine(L, i));
+    // A line read by its clauses (ruleClausesOf): the basis its G7 / G20 clauses say ("thương hiệu G7" beside "xuất xứ Asian"
+    // is the brand), else its label.
+    const cl = ruleClausesOf(l);
+    kinds.add((cl && placeOrBrand(cl)) || basisOfLine(L, i));
   });
   return { ...best, ...(bestG && bestP && bestG.origin !== bestP.origin ? { gensetOrigin: bestG.origin, gensetQuote: bestG.quote } : {}),
     scope: whole ? "genset" : "parts", basis: whole && kinds.size === 1 && kinds.has("brand") ? "brand" : "origin" };
@@ -439,7 +481,9 @@ export function partOriginOfHsmt(text) {
     if (l.length > 600 || !G.test(l) || (!ROW_START.test(l) && NOT_BASIS.test(L[i - 1] || ""))) return;
     if (!ORIGIN_W.test([L[i - 2], L[i - 1], l].join(" "))) return;
     // The clauses ("; " or ". " apart) that name the group.
-    const parts = l.split(/;\s*|\.\s+(?=[A-ZÀ-Ỹ])/), lineBasis = basisOfLine(L, i);
+    // A line ruleClausesOf reads by its clauses ("Động cơ thương hiệu G7, xuất xứ Asian", Khoa 13/12/2026) is cut at ", <label>" too,
+    // so the G7 clause alone tells brand or place; other lines as before.
+    const parts = l.split(ruleClausesOf(l) ? CLAUSE_CUT : /;\s*|\.\s+(?=[A-ZÀ-Ỹ])/), lineBasis = basisOfLine(L, i);
     let at = 0;
     for (const cl of parts) {
       const start = l.indexOf(cl, at); at = start + cl.length;
@@ -776,7 +820,8 @@ export function sizesOf(texts, name = "", context = "") {
 }
 const cfgNumOf = (v) => Number(v).toLocaleString("vi-VN", { maximumFractionDigits: 2 });
 export const sizeText = (s) => `${s.qty ? `${s.qty} x ` : ""}${s.label}`;
-const sameSize = (a, b) => a?.cap && b?.cap && a.cap.unit === b.cap.unit && Math.abs(a.cap.value - b.cap.value) < 1e-6;
+// Two parts of one size (partSizesOf) are two runs.
+const sameSize = (a, b) => a?.cap && b?.cap && a.cap.unit === b.cap.unit && Math.abs(a.cap.value - b.cap.value) < 1e-6 && (a.part || "") === (b.part || "");
 // The sizes of a tender: from its analysis, else its name.
 // read: doc (tests pass a fake).
 export async function sizesFor(key, bidName, read = doc) {
@@ -1184,6 +1229,8 @@ export function makerConstCells(rows = []) {
 // ẩn trên web bằng cách đăng lại incomplete vẫn lọt fact (đường cũ, và bản chuẩn qua `inRun`). Lọc ở mọi hàm nhận danh sách NCC cho
 // dữ liệu Gợi ý; giữ nguyên danh tính bản ghi (dấu `rememberStamp` của cổng bản chuẩn). NCC verified / partial / không ghi: y như cũ.
 // Không có NCC incomplete → trả lại chính mảng (normRowsOf nhớ theo danh tính mảng; soát #1330: tạo mảng mới chậm ≈ 3 %).
+// Vai NCC mà dòng không là ứng viên tổ máy của `candidates` (vai-other-bruno, Khoa 13/12/2026): `other` = bán sản phẩm khác (tháp đèn).
+export const NOT_GENSET_ROLES = new Set(["other"]);
 export const usableSuppliers = (list) => { const l = list || []; return l.some((s) => s?.status === "incomplete") ? l.filter((s) => s?.status !== "incomplete") : l; };
 // Tờ đầu phát theo số pha (Khoa duyệt N2 soát #1361, 08/12/2026; s1l2-r1 09/12/2026; test `to-dau-phat-so-pha.test.mjs`): một mã
 // đầu phát (S1L2-R1) có bản một pha (Wdg 05 / 705, stamford-avk-china n1085 "Single Phase Efficiency Curves") và bản ba pha. Số pha
@@ -1799,7 +1846,9 @@ export function oemBanOf(text) {
   return null;
 }
 export function hintsOf(text, extra = "", sizing = null) {
-  const t = `${technicalPart(text)}\n${String(extra ?? "").normalize("NFC")}`;
+  // A run of one part of a size (partSizesOf): the part's own text.
+  if (sizing?.size?.part) ({ text, sizing } = runTextOf(text, sizing));
+  const t =`${technicalPart(text)}\n${String(extra ?? "").normalize("NFC")}`;
   const names = (list) => list.filter(([re]) => re.test(t)).map(([, n]) => n);
   const ctrl = CAT.CONTROLLERS.filter((c) => c.word.test(t)).map((c) => c.brand);
   for (const c of CAT.controllersIn(t)) if (!ctrl.includes(c.brand)) ctrl.push(c.brand);
@@ -1808,7 +1857,10 @@ export function hintsOf(text, extra = "", sizing = null) {
   // (E-TVCS → Kubota) → only that make (rule 1, candidates / check / rankConfigs); written with "hoặc tương đương" → that
   // make counts as named (points, no filter: Khoa câu 3); a controller term (PowerCommand, EMCP…) → that controller,
   // the engine make untouched (rule 5).
-  const trait = ET.filterOf(t), oemBan = oemBanOf(t);
+  // The ban on an OEM set of a tender of several sizes: of the size whose lines (or the lines common to every size) state it
+  // (soát #1525 L4), not of every size.
+  const oemText = sizing?.sizes?.length > 1 ? sizeTextOf(text, sizing.size, sizing.sizes)?.all ?? t : t;
+  const trait = ET.filterOf(t), oemBan = oemBanOf(oemText);
   const engineMakes = names(CAT.ENGINE_BRANDS);
   for (const m of [trait.engineMake, ...trait.unused.filter((u) => u.equivalent && u.at === "engine").map((u) => u.makeName)]) if (m && !engineMakes.includes(m)) engineMakes.push(m);
   return { engineMakes, trait, altMakes: names(CAT.ALT_BRANDS), ctrlMakes: ctrl, ctrlModels: CAT.controllersIn(t).filter((c) => c.model).map((c) => CAT.keyOf(c.model)),
@@ -2220,6 +2272,89 @@ export function sizeTextOf(text, size, sizes) {
   const kind = (i) => (tags[i] === -2 ? "common" : tags[i] >= 0 ? (tags[i] === j ? "own" : "other") : sec[i] >= 0 ? (sec[i] === j ? "own" : "other") : "common");
   const ks = L.map((_, i) => kind(i));
   return { all: L.filter((_, i) => ks[i] !== "other").join("\n"), named: L.filter((_, i) => ks[i] === "own").join("\n") };
+}
+// Parts of one size (Khoa 13/12/2026, IB2400592848: "Phần A - Máy diesel 8,5 kVA" asks an engine G7 and no same make, "Phần B -
+// Máy xăng 8,5 kVA" an engine G7 / G20 of the alternator's make): each part is read on its own, never one part's rule for the other.
+// A part is a heading "Phần A", "Hạng mục 2", "Lô 1", "Mục II" that opens a line and names one power figure before its first
+// ":" (or alone on the line: the heading of a section). PART_HEAD: [unit, the rest of the heading].
+const PART_HEAD = /^\s*(?:[-+•*]\s*)?((?:ph[ầa]n|h[ạa]ng\s*m[ụu]c|l[ôo]|m[ụu]c)\s+(?:\d{1,3}|[IVX]{1,5}|[A-Z]))(?![\p{L}\p{N}])\s*[-–:.)]?\s*([^:\n]{0,100})(:?)/iu;
+const PART_FIG = /(\d{1,4}(?:[.,]\d+)?)\s*(kVA|kW)\b/i;
+// An HSMT names its parts by their sets instead ("Máy phát điện 8,5KVA chạy nhiên liệu dầu Diesel, có vỏ cách âm" heading the diesel
+// set's table, "Máy phát điện 8,5KVA chạy nhiên liệu xăng, có vỏ cách âm" the petrol set's, IB2400592848 HSMT): a line alone that
+// starts with the set (isHead), one power figure, the set's fuel, no value after a ":", at most 120 characters. The part is the
+// fuel's ("máy diesel" / "máy xăng" / "máy khí"): a heading of no fuel is no part (measured 13/12/2026 on 1.552 HSMT: such
+// headings are a contents line, the heading of a section and its repeat, "1.1 … trong nhà" — 23 tenders split for nothing).
+const SET_FUEL = [["diesel", /\bdiesel\b|(?:nhiên\s*liệu|chạy|bằng)\s*dầu/i], ["xăng", /xăng(?!\s*dầu)/i], ["khí", /(?:chạy|nhiên\s*liệu|bằng)\s*(?:khí|gas)\b|\bbiogas\b/i]];
+const setHeadOf = (l) => {
+  const s = l.trim();
+  if (s.length > 120 || /:\s*\S/.test(s) || !isHead(s) || (s.match(/\d[\d.,]*\s*(kVA|kW)\b/gi) || []).length !== 1) return null;
+  const fuels = SET_FUEL.filter(([, re]) => re.test(s));
+  if (fuels.length !== 1) return null;
+  const m = [s, `máy ${fuels[0][0]}`, s, ""];
+  return Object.assign(m, { index: 0, setName: s.replace(/[,;.]\s*$/, "").slice(0, 80) });
+};
+const partKey = (u) => u.toLowerCase().normalize("NFC").replace(/\s+/g, " ").replace(/^h[ạa]ng m[ụu]c/, "hạng mục").replace(/^ph[ầa]n/, "phần").replace(/^l[ôo]/, "lô").replace(/^m[ụu]c/, "mục");
+// Each line's part (its key) or "" (no part: common to every part). A line that opens with a part's heading is that part's; the
+// lines after a heading that stands alone ("Phần A: Máy phát điện diesel 8,5 kVA", nothing after it) are of it up to the next
+// heading of a part or a chapter.
+function partLinesOf(text) {
+  const L = String(text ?? "").split("\n"), of = [], heads = new Map();
+  let cur = "";
+  for (const l of L) {
+    const m = l.match(PART_HEAD) || setHeadOf(l);
+    if (m) {
+      const k = partKey(m[1]), f = m[2].match(PART_FIG), alone = !m[3] || !l.slice(m.index + m[0].length).trim();
+      if (f && !heads.has(k)) heads.set(k, { name: m.setName || m[1].trim().replace(/\s+/g, " "), fig: { v: numOf(f[1]), unit: f[2].toLowerCase() }, quote: l.trim().slice(0, 200) });
+      of.push(k); cur = alone ? k : "";
+    } else {
+      if (/^\s*(ch[ưu][ơo]ng|chuong)\s+[ivx\d]+/i.test(l)) cur = "";
+      of.push(cur);
+    }
+  }
+  // A heading with no power figure ("Mục 3 - Bảo hành") is no part: its lines are common.
+  return { L, of: of.map((k) => (heads.has(k) ? k : "")), heads };
+}
+// The text of part `key`: its own lines and the lines of no part.
+export const partTextOf = (text, key) => { const { L, of } = partLinesOf(text); return L.filter((_, i) => !of[i] || of[i] === key).join("\n"); };
+// What a part asks of the origin group and the same make (the readers a part changes).
+// Only what picks the rows (the engine's group, the same make): a controller's "nhập khẩu chính hãng G7" in one lot of a
+// maintenance tender (IB2400115378, Phần B / C of one 500 kVA set) is no other genset.
+const partAsk = (t) => { const o = originOfHsmt(t), s = BP.brandSyncOf(t); return JSON.stringify([o && [o.origin, o.scope, o.basis, o.gensetOrigin], s && [s.need, s.parts]]); };
+// `sizes` (sizesOf) with a size that two parts or more name each (prime ±5 %, a kW figure at 0.8) split into one entry a part
+// ({ ...size, part, partName, label "8,5 kVA – Phần A", quote the heading, base the size }), only when the parts ask differently
+// (partAsk): parts that ask the same stay one run (IB2300131187: three lots of the same 12 kVA set). Else `sizes` as given.
+export function partSizesOf(sizes, text) {
+  if (!sizes?.length || !text) return sizes || [];
+  const { heads } = partLinesOf(text);
+  if (heads.size < 2) return sizes;
+  const fits = (fig, s) => { const v = fig.unit === "kw" ? s.kva * 0.8 : s.kva; return fig.v >= v * 0.95 && fig.v <= v * 1.05; };
+  const out = [];
+  for (const s of sizes) {
+    const mine = [...heads].filter(([, h]) => fits(h.fig, s) && sizes.filter((x) => fits(h.fig, x)).length === 1);
+    const asks = mine.length >= 2 ? mine.map(([k]) => partAsk(partTextOf(text, k))) : [];
+    if (mine.length < 2 || new Set(asks).size < 2) { out.push(s); continue; }
+    for (const [k, h] of mine) out.push({ ...s, part: k, partName: h.name, label: `${s.label} – ${h.name}`, quote: h.quote, base: s });
+  }
+  // Never a size of the tender pushed past MAX_SIZES by the parts of another.
+  return out.length > MAX_SIZES && sizes.length > 1 ? sizes : out;
+}
+// The text and sizing a reader of the run uses: a run of a part reads that part's text (partTextOf) with the sizes of no part
+// (a tender of one size: no sizing); any other run as given.
+export function runTextOf(text, sizing) {
+  const p = sizing?.size?.part;
+  if (!p) return { text, sizing };
+  // By value: meta.json keeps `sizing` as JSON, so the bases are copies.
+  const base = [];
+  for (const x of (sizing.sizes || []).filter((y) => !y.part || y.part === p).map((y) => (y.part ? y.base : y))) if (x && !base.some((b) => sameSize(b, x))) base.push(x);
+  const size = sizing.size.base;
+  return { text: partTextOf(text, p), sizing: base.length > 1 ? { size: base.find((x) => x === size || sameSize(x, size)) || size, sizes: base } : null };
+}
+// The same make the run's text asks (brandSyncOf of the part's text for a run of a part).
+export const syncOfRun = (text, sizing) => BP.brandSyncOf(runTextOf(text, sizing).text);
+// The runs of a tender: one a size (sizesOf), one a part of a size the parts ask differently of (partSizesOf), else one.
+export function runsOf(found, text, capOf = () => null) {
+  const list = partSizesOf(found, text);
+  return list.length > 1 ? list.slice(0, MAX_SIZES).map((s) => ({ cap: s.cap, sizing: { size: s, sizes: list } })) : [{ cap: capOf(), sizing: null }];
 }
 // The minimums of the run of `size` among `sizes` (sizesOf) in the HSMT text `t`; `extra` (the requests added on the web)
 // is outside every block. `how` says per key where the figure came from: own, common, none (and why).
@@ -2670,6 +2805,9 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // power reads (Hyundai's DHY110KSE table gives the engine's 100 kW only, no kVA) and goes first.
       const gNamed = !!hints.named?.models?.length && !!(u.line || u.lines) && hints.named.models.some((m) => NG.namesModel([u.title, u.genset, u.line, ...(u.lines?.rows || [])].filter(Boolean).join("\n"), m));
       if (!(gNamed && hints.named.strict) && ((!u.line && !u.lines) || !near(u) || (hints.freq && u.freq && u.freq !== hints.freq) || (viaCn && !cn.has(u.supplierId)))) continue;
+      // NCC vai `other` (bán sản phẩm khác, không phải tổ máy: bruno-generators tháp đèn; Khoa 13/12/2026): dòng của nó không là ứng
+      // viên tổ máy, kể cả khi HSMT nêu model (động cơ của tháp đèn không phải cấu hình máy phát). Số của dòng vẫn ở `facts` như cũ.
+      if (NOT_GENSET_ROLES.has(sup.get(u.supplierId)?.role)) continue;
       // Dòng nghi sai (Chất lượng 1, Khoa 18/11/2026; row-flags-lib.mjs blockedRows): số vô lý chưa được "cho dùng", hoặc
       // "bỏ hẳn" trên màn Nhà cung cấp → cả dòng ra khỏi ứng viên, kể cả model HSMT nêu (dữ liệu dòng sai, không phải
       // động cơ sai). Thông số của dòng vẫn ở `facts` như trước (số đông, chấm đạt), chỉ dòng không được chọn làm cấu hình.
@@ -3843,7 +3981,7 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   // A tender of several sizes: the group of this run's size (originOfHsmt `sizing`, Khoa 13/12/2026).
   const sizing = multi ? { size: multi.size, sizes: multi.sizes } : null;
   const auto = fromHsmt ? originOfHsmt(text, sizing) : null;
-  const sync = BP.brandSyncOf(text);
+  const sync = syncOfRun(text, sizing);
   // The genset make / model the HSMT names (named-genset.mjs): the analysis' lines checked against the HSMT, else the
   // HSMT's own rows. A tender of several sizes with a model each: the rows of those models are scored, not let past the
   // power band (the model of the other size would come in).
@@ -3908,7 +4046,8 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
     ...(multi?.only ? ["", `## Gói có nhiều cỡ máy: ${multi.sizes.map(sizeText).join("; ")}`, `Lượt Tìm NCC này CHỈ tìm cho máy ${sizeText(multi.size)}.`]
     : multi?.find ? ["", `## Gói có nhiều cỡ máy: ${multi.sizes.map(sizeText).join("; ")}`, `Tìm nhà cung cấp cho mọi cỡ máy này (danh mục trong catalog.md chỉ xếp cho máy ${multi.size.label}).`]
     : multi ? ["", `## Gói có nhiều cỡ máy: ${multi.sizes.map(sizeText).join("; ")}`,
-      `Lượt này CHỈ gợi ý cấu hình cho máy ${sizeText(multi.size)} (code đọc từ: "${multi.size.quote}"); các cỡ khác có lượt riêng. Chỉ ghi các yêu cầu của HSMT áp dụng cho máy này hoặc chung cho mọi máy của gói; bỏ yêu cầu chỉ dành cho máy cỡ khác (công suất, tiêu hao nhiên liệu, dung tích, kích thước... của máy khác).`] : []),
+      `Lượt này CHỈ gợi ý cấu hình cho máy ${sizeText(multi.size)} (code đọc từ: "${multi.size.quote}"); các cỡ khác có lượt riêng. Chỉ ghi các yêu cầu của HSMT áp dụng cho máy này hoặc chung cho mọi máy của gói; bỏ yêu cầu chỉ dành cho máy cỡ khác (công suất, tiêu hao nhiên liệu, dung tích, kích thước... của máy khác).`,
+      ...(multi.size.part ? [`Gói có nhiều phần cùng cỡ máy mà mỗi phần đòi khác nhau: lượt này CHỈ cho ${multi.size.partName}; chỉ ghi yêu cầu của các dòng ${multi.size.partName} và các dòng chung, KHÔNG lấy yêu cầu của phần khác (xuất xứ, đồng bộ thương hiệu, nhiên liệu...).`] : [])] : []),
     `Lệnh lưu trang web: node "${SCRIPT}" save --dir . --url "<url>"`,
     `Lệnh kiểm tra result.json: node "${SCRIPT}" check --dir .`,
     // newCatalog.json (step 4) checked the way the bot will add it (2026-11-17: a `names` list made Kubota fail verify.mjs
@@ -3928,8 +4067,9 @@ HSMT đòi THƯƠNG HIỆU ${GROUP_NAME[origin]}, không nói nơi sản xuất 
     : "Không giới hạn xuất xứ động cơ (HSMT không đòi G7 / G20). Gợi ý cả cấu hình động cơ hãng Trung Quốc (Weichai, Yuchai, SDEC...) lẫn động cơ hãng nước khác; cấu hình động cơ hãng Trung Quốc đáp ứng HSMT tốt hơn hoặc ngang cấu hình động cơ hãng nước khác thì xếp trước (Khoa, 2026-11-05). Code xếp lại theo kết quả kiểm tra."
       + (grp ? `\nNhà cung cấp (Khoa, 2026-11-10): HSMT không đòi G7 / G20 nên chỉ gợi ý nhà cung cấp ĐẶT TẠI TRUNG QUỐC (quốc gia CN trong catalog.md) có động cơ, đầu phát, bộ điều khiển phù hợp với HSMT; các bộ phận đó có thể là hãng Trung Quốc hoặc hãng nước khác (Cummins, Perkins, Stamford, Leroy-Somer, Deep Sea, ComAp, SmartGen...) do nhà cung cấp Trung Quốc chào. Code đã bỏ dòng của ${offGroup} nhà cung cấp ngoài Trung Quốc khỏi catalog.md và sẽ bỏ họ (cùng cấu hình lấy từ dòng bảng của họ) khỏi kết quả. Khi tìm trên internet (bước 4) cũng chỉ lấy nhà cung cấp / nhà máy tổ máy ở Trung Quốc, ghi \`country\` "CN" trong newCatalog.json.` : ""), "",
     // Đồng bộ thương hiệu (Khoa, 2026-11-06): read by code, checked by code from the makes of each configuration.
-    ...(sync ? [`## Đồng bộ thương hiệu: HSMT đòi ít nhất ${sync.need}/${sync.parts.length} bộ phận (${sync.parts.map((p) => SYNC_VI[p]).join(", ")}) do chính hãng sản xuất tổ máy làm ra`,
+    ...(sync ? [`## Đồng bộ thương hiệu: HSMT đòi ${syncText(sync).replace(/^Ít nhất/, "ít nhất")}`,
       `HSMT ghi: "${sync.text}"`,
+      ...(sync.of === "parts" ? ["Câu này chỉ đòi các bộ phận cùng hãng VỚI NHAU, không đòi hãng tổ máy (Khoa 13/12/2026): cấu hình của xưởng lắp ráp, kể cả xưởng Trung Quốc, có các bộ phận đó cùng một hãng là ĐẠT; không cần tổ máy chính hãng."] : []),
       `Code tự ghi yêu cầu "${SYNC_ITEM}" và kiểm tra nó cho từng cấu hình theo hãng của động cơ, đầu phát, bộ điều khiển và hãng tổ máy (đừng tự viết check này). Ghi "make" của từng bộ phận khi nguồn ghi. Cấu hình lắp ráp từ động cơ, đầu phát, bộ điều khiển của các hãng khác nhau (vd. động cơ Cummins + đầu phát Nianfeng/Stamford + SmartGen do một xưởng Trung Quốc lắp) là KHÔNG ĐẠT. Ưu tiên tổ máy của chính hãng làm ra cả động cơ và đầu phát / bộ điều khiển (Cummins: động cơ Cummins + đầu phát Stamford/Cummins + PowerCommand; Caterpillar/Perkins/FG Wilson/Olympian; Kohler/SDMO; MTU; Mitsubishi; Denyo...). Khi catalog.md không có cấu hình nào đạt yêu cầu này thì làm bước 4 (tìm trên internet) để tìm một tổ máy chính hãng đạt.`, ""] : []),
     // Tổ máy HSMT nêu đích danh (Khoa 2026-11-12, named-genset.mjs): the named model first, the others equivalents.
     ...(namedG ? [`## Tổ máy HSMT nêu đích danh: ${[namedG.makeRaw || namedG.make, namedG.models.join(" / ")].filter(Boolean).join(" ")}${namedG.makeRaw && namedG.make && namedG.makeRaw !== namedG.make ? ` (hãng ${namedG.make})` : ""}`,
@@ -4514,7 +4654,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
   };
   // Đồng bộ thương hiệu (Khoa, 2026-11-06): read from the HSMT by code, one requirement of the code's own in place of
   // any the agent wrote about it; its check is written below from the makes, never by the agent.
-  const sync = BP.brandSyncOf(hsmtText);
+  // A run of one part (partSizesOf): the part's own clause.
+  const sync = syncOfRun(hsmtText, sizing);
   // Tỉ số nén HSMT ghi trơ (Khoa 20/11/2026): the code's own reading of the HSMT, for makerSheetChecks / comprChecks.
   const hsmtCompr = comprOf(technicalPart(hsmtText || ""));
   result.requirements = (result.requirements || []).filter((r) => !isSyncItem(r.item));
@@ -7058,7 +7199,10 @@ export const NO_CONTROLLER = "Bộ điều khiển của cấu hình";
 export const SYNC_ITEM = "Đồng bộ thương hiệu";
 const SYNC_VI = { engine: "động cơ", alternator: "đầu phát", controller: "bộ điều khiển" };
 const isSyncItem = (s) => norm(s || "") === norm(SYNC_ITEM) || (/đồng\s*bộ|cùng\s*(một\s*)?(hãng|thương\s*hiệu|nhãn\s*hiệu|nhà\s*sản\s*xuất)/i.test(s || "") && !/h[oò][àa]\s*đồng\s*bộ|kiểm\s*định|phiếu/i.test(s || ""));
-const syncText = (s) => `Ít nhất ${s.need}/${s.parts.length} bộ phận (${s.parts.map((p) => SYNC_VI[p]).join(", ")}) do chính hãng sản xuất tổ máy làm ra`;
+// A clause that asks only the parts to be of one make among themselves (brandSyncOf `of` "parts"; Khoa 13/12/2026: "Không yêu cầu về
+// hãng tổ máy thì xưởng TQ vẫn ok"): the parts of one make, whoever sells or assembles the set.
+const syncText = (s) => (s.of === "parts" ? `Ít nhất ${s.need}/${s.parts.length} bộ phận (${s.parts.map((p) => SYNC_VI[p]).join(", ")}) cùng một hãng (HSMT không đòi hãng tổ máy)`
+  : `Ít nhất ${s.need}/${s.parts.length} bộ phận (${s.parts.map((p) => SYNC_VI[p]).join(", ")}) do chính hãng sản xuất tổ máy làm ra`);
 export function syncCheck(sync, fam, makers = [], models = {}) {
   const parts = sync.parts, need = sync.need, known = parts.filter((p) => fam[p]), unknown = parts.length - known.length;
   const offered = parts.map((p) => `${SYNC_VI[p]} ${models[p] ? `${models[p]} ` : ""}(${fam[p] ? `hãng ${fam[p]}` : "chưa rõ hãng"})`).join(", ");
@@ -7068,6 +7212,12 @@ export function syncCheck(sync, fam, makers = [], models = {}) {
   // The rows of a merged requirement (brandSyncOf `rows`) all, joined " ‖ " as in `sync.text` (soát #1529 N3; a byCode check:
   // its quote is not looked up in the HSMT as one piece).
   const out = { item: SYNC_ITEM, requirement: syncText(sync), hsmtQuote: sync.rows?.length > 1 ? sync.rows.join(" ‖ ") : sync.quote, offered, part: "genset", level: "core", byCode: true };
+  // Only the parts among themselves: the families of the parts decide, the supplier (an assembler in China too) does not.
+  if (sync.of === "parts") {
+    if (best >= need) return { ...out, status: "met", note: `Code ghi: ${best}/${parts.length} bộ phận cùng hãng ${top}; HSMT chỉ đòi các bộ phận cùng hãng với nhau, không đòi hãng tổ máy.` };
+    if (best + unknown < need) return { ...out, status: "not_met", note: `Code ghi: ${known.length === parts.length ? "các bộ phận thuộc" : "các bộ phận đã rõ hãng thuộc"} ${new Set(known.map((p) => fam[p])).size} hãng khác nhau, không hãng nào có đủ ${need}/${parts.length} bộ phận.` };
+    return { ...out, status: "unclear", note: `Code ghi: chưa rõ hãng của ${parts.filter((p) => !fam[p]).map((p) => SYNC_VI[p]).join(", ")}${best ? ` (đã rõ: ${known.map((p) => `${SYNC_VI[p]} ${fam[p]}`).join(", ")})` : ""}; HSMT chỉ đòi các bộ phận cùng hãng với nhau.` };
+  }
   // makers: [{ name, fam }] the genset may be of (fam null: an assembler, whose own parts can only be the unknown ones).
   const byMaker = makers.map((m) => ({ ...m, n: m.fam ? count(m.fam) : 0 })).sort((a, b) => b.n - a.n)[0];
   if (byMaker && byMaker.fam && byMaker.n >= need) return { ...out, status: "met", note: `Code ghi: tổ máy ${byMaker.fam}, ${byMaker.n}/${parts.length} bộ phận cùng hãng ${byMaker.fam}.` };
@@ -7076,9 +7226,14 @@ export function syncCheck(sync, fam, makers = [], models = {}) {
   // (they buy SmartGen / Deep Sea…), so an engine of another make leaves it at most 1 part (2026-11-06: a Doosan set of
   // a Fujian assembler with no alternator or controller named ranked first as "unclear").
   const ownMax = parts.includes("alternator") && !fam.alternator ? 1 : 0;
-  if (byMaker && !makers.some((m) => m.fam) && fam.engine && ownMax < need) {
+  // The engine's make counts only when the clause asks the engine (soát #1525 L1: "đầu phát + BĐK" was not met with a known
+  // engine and unclear with an unknown one, for the same supplier, alternator and controller); the note names only the parts
+  // the clause asks (L2).
+  const asksEngine = parts.includes("engine");
+  if (byMaker && !makers.some((m) => m.fam) && (asksEngine ? fam.engine : true) && ownMax < need) {
     const who = [...new Set(makers.map((m) => m.name))].slice(0, 3).join(" / ");
-    return { ...out, status: "not_met", note: `Code ghi: tổ máy do xưởng lắp ráp ${who} làm; động cơ ${fam.engine} không phải của xưởng và xưởng lắp ráp không tự làm bộ điều khiển, nên tối đa ${ownMax}/${parts.length} bộ phận là của hãng tổ máy.` };
+    const not = [asksEngine && fam.engine ? `động cơ ${fam.engine} không phải của xưởng` : "", parts.includes("controller") ? "xưởng lắp ráp không tự làm bộ điều khiển" : "", parts.includes("alternator") && fam.alternator ? `đầu phát ${fam.alternator} không phải của xưởng` : ""].filter(Boolean);
+    return { ...out, status: "not_met", note: `Code ghi: tổ máy do xưởng lắp ráp ${who} làm; ${not.join(" và ") || "xưởng lắp ráp không tự làm các bộ phận này"}, nên tối đa ${ownMax}/${parts.length} bộ phận là của hãng tổ máy.` };
   }
   if (byMaker && byMaker.n + unknown < need) {
     const who = [...new Set(makers.map((m) => m.fam || m.name))].slice(0, 3).join(" / ");
@@ -7107,9 +7262,13 @@ export function syncRowVerdict(sync, oem, { e, a = null, s = null, ctl = [], alt
   const out = { off: false, why: [] }, cut = (q) => { q = String(q || ""); return q.length > 140 ? `${q.slice(0, 140)}…` : q; };
   if (sync) {
     const v = syncCheck(sync, fam, maker && !unsure ? [{ name: who, fam: gm }] : []);
-    if (v.status === "not_met") { out.off = true; out.why.push(`trái câu đồng bộ thương hiệu HSMT${sync.quote ? ` "${cut(sync.quote)}"` : ""}: ${v.note.replace(/^Code ghi: /, "")} Xếp sau.`); }
-    else if (unsure) out.why.push(`đồng bộ thương hiệu cần xác nhận (hồ sơ ${who} mang tên hãng ${supplierFamily(s, true)}, chưa rõ là chính hãng hay xưởng lắp ráp)`);
+    // Every row of a merged requirement (brandSyncOf `rows`, soát #1525 L2), not its first only.
+    const said = sync.rows?.length > 1 ? sync.rows.map(cut).join(" ‖ ") : cut(sync.quote);
+    if (v.status === "not_met") { out.off = true; out.why.push(`trái câu đồng bộ thương hiệu HSMT${said ? ` "${said}"` : ""}: ${v.note.replace(/^Code ghi: /, "")} Xếp sau.`); }
+    // (a clause of the parts only does not ask who made the set: whether the supplier is the make or an assembler does not matter)
+    else if (unsure && sync.of !== "parts") out.why.push(`đồng bộ thương hiệu cần xác nhận (hồ sơ ${who} mang tên hãng ${supplierFamily(s, true)}, chưa rõ là chính hãng hay xưởng lắp ráp)`);
     else if (v.status === "unclear") out.why.push(`đồng bộ thương hiệu cần xác nhận: ${v.note.replace(/^Code ghi: /, "")}`);
+    else if (v.status === "met" && sync.of === "parts") out.why.push(`đạt câu đồng bộ thương hiệu HSMT${said ? ` "${said}"` : ""}: ${v.note.replace(/^Code ghi: /, "")}`);
   }
   if (oem) {
     const q = `trái câu HSMT "${cut(oem.clause || oem.quote)}"`;
@@ -8579,7 +8738,8 @@ async function answer(req, suppliers) {
       }
     }
     const prev = (await doc("configmatch", key).catch(() => null))?.result;
-    const found = await sizesFor(key, req.bidName), sizes = found.length > 1 ? found.slice(0, MAX_SIZES) : [null];
+    // Parts of one size that ask differently are runs of their own (partSizesOf, Khoa 13/12/2026); the HSMT text tells.
+    const found = partSizesOf(await sizesFor(key, req.bidName), (await hsmtTextOf(key).catch(() => null))?.text || ""), sizes = found.length > 1 ? found.slice(0, MAX_SIZES) : [null];
     // Bản chuẩn: MỘT quyết định cho cả gói, trước khi các cỡ máy chạy song song (buoc-5-truoc-khi-bat mục 2).
     const stdRun = await stdRunOf(suppliers);
     // Bản chuẩn BĐK cho check (cờ GENBID_STD_CTL, mặc định bật, "0" tắt → null): cũng MỘT quyết định cho cả gói.
@@ -8686,7 +8846,7 @@ ${r.stderr || ""}`, "utf8");
     if (sizes[0]) {
       const one = outs.find((o) => o.result)?.result || {};
       result = { origin: one.origin, ...(one.originAuto ? { originAuto: one.originAuto } : {}), ...(extraOf(req) ? { extra: extraOf(req) } : {}),
-        sizes: outs.map((o) => ({ cap: o.size.cap, kva: o.size.kva, qty: o.size.qty, label: o.size.label, quote: o.size.quote, ...(o.result ? { result: o.result } : { error: o.error }) })),
+        sizes: outs.map((o) => ({ cap: o.size.cap, kva: o.size.kva, qty: o.size.qty, label: o.size.label, quote: o.size.quote, ...(o.size.part ? { part: o.size.part } : {}), ...(o.result ? { result: o.result } : { error: o.error }) })),
         ...(found.length > MAX_SIZES ? { skipped: found.slice(MAX_SIZES).map(sizeText) } : {}) };
       if (!outs.some((o) => o.result)) throw new Error(outs.map((o) => `Máy ${o.size.label}: ${o.error}`).join(" "));
     } else result = outs[0].result;
