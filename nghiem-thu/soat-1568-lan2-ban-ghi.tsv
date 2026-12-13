@@ -1,0 +1,629 @@
+loai	ncc	n	kind	genset	model	freqTruoc	freqSau	congSuatTruoc	congSuatSau	dong
+DOI	minsun-motor	101	engine	GF-P80	1104A-44TG2		50	{"rated":{"kVA":80,"kW":64}}	{"rated":{"kVA":80,"kW":64}}	| GF-P80 | 80 | 64 | 1104A-44TG2 | SY-A 224G
+DOI	minsun-motor	101	alternator	GF-P80	SY-A 224G		50	{"rated":{"kVA":80,"kW":64}}	{"rated":{"kVA":80,"kW":64}}	| GF-P80 | 80 | 64 | 1104A-44TG2 | SY-A 224G
+DOI	minsun-motor	101	engine	GF-P100	1104C-44TAG2		50	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-P100 | 100 | 80 | 1104C-44TAG2 | SY-A 274C
+DOI	minsun-motor	101	alternator	GF-P100	SY-A 274C		50	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-P100 | 100 | 80 | 1104C-44TAG2 | SY-A 274C
+DOI	minsun-motor	101	engine	GF-P125	1106A-70TG1		50	{"rated":{"kVA":125,"kW":100}}	{"rated":{"kVA":125,"kW":100}}	| GF-P125 | 125 | 100 | 1106A-70TG1 | SY-A 274D
+DOI	minsun-motor	101	alternator	GF-P125	SY-A 274D		50	{"rated":{"kVA":125,"kW":100}}	{"rated":{"kVA":125,"kW":100}}	| GF-P125 | 125 | 100 | 1106A-70TG1 | SY-A 274D
+DOI	minsun-motor	101	engine	GF-P150	1106A-70TAG2		50	{"rated":{"kVA":150,"kW":120}}	{"rated":{"kVA":150,"kW":120}}	| GF-P150 | 150 | 120 | 1106A-70TAG2 | SY-A 274F
+DOI	minsun-motor	101	alternator	GF-P150	SY-A 274F		50	{"rated":{"kVA":150,"kW":120}}	{"rated":{"kVA":150,"kW":120}}	| GF-P150 | 150 | 120 | 1106A-70TAG2 | SY-A 274F
+DOI	minsun-motor	101	engine	GF-P180	1106A-70TAG3		50	{"rated":{"kVA":180,"kW":144}}	{"rated":{"kVA":180,"kW":144}}	| GF-P180 | 180 | 144 | 1106A-70TAG3 | SY-A 274G
+DOI	minsun-motor	101	alternator	GF-P180	SY-A 274G		50	{"rated":{"kVA":180,"kW":144}}	{"rated":{"kVA":180,"kW":144}}	| GF-P180 | 180 | 144 | 1106A-70TAG3 | SY-A 274G
+DOI	minsun-motor	101	engine	GF-P200	1106A-70TAG4		50	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-P200 | 200 | 160 | 1106A-70TAG4 | SY-A 274H
+DOI	minsun-motor	101	alternator	GF-P200	SY-A 274H		50	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-P200 | 200 | 160 | 1106A-70TAG4 | SY-A 274H
+DOI	minsun-motor	101	engine	GF-P250	1206A-E70TTAG2		50	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-P250 | 250 | 200 | 1206A-E70TTAG2 | SY-A 274K
+DOI	minsun-motor	101	alternator	GF-P250	SY-A 274K		50	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-P250 | 250 | 200 | 1206A-E70TTAG2 | SY-A 274K
+DOI	minsun-motor	101	engine	GF-P300	1706A-E93TAG1		50	{"rated":{"kVA":300,"kW":240}}	{"rated":{"kVA":300,"kW":240}}	| GF-P300 | 300 | 240 | 1706A-E93TAG1 | SY-A 314D
+DOI	minsun-motor	101	alternator	GF-P300	SY-A 314D		50	{"rated":{"kVA":300,"kW":240}}	{"rated":{"kVA":300,"kW":240}}	| GF-P300 | 300 | 240 | 1706A-E93TAG1 | SY-A 314D
+DOI	minsun-motor	101	engine	GF-P350	1706A-E93TAG2		50	{"rated":{"kVA":350,"kW":280}}	{"rated":{"kVA":350,"kW":280}}	| GF-P350 | 350 | 280 | 1706A-E93TAG2 | SY-A 314E
+DOI	minsun-motor	101	alternator	GF-P350	SY-A 314E		50	{"rated":{"kVA":350,"kW":280}}	{"rated":{"kVA":350,"kW":280}}	| GF-P350 | 350 | 280 | 1706A-E93TAG2 | SY-A 314E
+DOI	minsun-motor	101	engine	GF-P400	2206C-E13TAG3		50	{"rated":{"kVA":400,"kW":320}}	{"rated":{"kVA":400,"kW":320}}	| GF-P400 | 400 | 320 | 2206C-E13TAG3 | SY-A 314F
+DOI	minsun-motor	101	alternator	GF-P400	SY-A 314F		50	{"rated":{"kVA":400,"kW":320}}	{"rated":{"kVA":400,"kW":320}}	| GF-P400 | 400 | 320 | 2206C-E13TAG3 | SY-A 314F
+DOI	minsun-motor	101	engine	GF-P80	1104A-44TG2		60	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-P80 | 80 | 100 | 1104A-44TG2 | SY-A 224G
+DOI	minsun-motor	101	alternator	GF-P80	SY-A 224G		60	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-P80 | 80 | 100 | 1104A-44TG2 | SY-A 224G
+DOI	minsun-motor	101	engine	GF-P96	1104C-44TAG2		60	{"rated":{"kVA":120,"kW":96}}	{"rated":{"kVA":120,"kW":96}}	| GF-P96 | 96 | 120 | 1104C-44TAG2 | SY-A 274C
+DOI	minsun-motor	101	alternator	GF-P96	SY-A 274C		60	{"rated":{"kVA":120,"kW":96}}	{"rated":{"kVA":120,"kW":96}}	| GF-P96 | 96 | 120 | 1104C-44TAG2 | SY-A 274C
+DOI	minsun-motor	101	engine	GF-P120	1106A-70TG1		60	{"rated":{"kVA":150,"kW":120}}	{"rated":{"kVA":150,"kW":120}}	| GF-P120 | 120 | 150 | 1106A-70TG1 | SY-A 274E
+DOI	minsun-motor	101	alternator	GF-P120	SY-A 274E		60	{"rated":{"kVA":150,"kW":120}}	{"rated":{"kVA":150,"kW":120}}	| GF-P120 | 120 | 150 | 1106A-70TG1 | SY-A 274E
+DOI	minsun-motor	101	engine	GF-P144	1106A-70TAG2		60	{"rated":{"kVA":180,"kW":144}}	{"rated":{"kVA":180,"kW":144}}	| GF-P144 | 144 | 180 | 1106A-70TAG2 | SY-A 274F
+DOI	minsun-motor	101	alternator	GF-P144	SY-A 274F		60	{"rated":{"kVA":180,"kW":144}}	{"rated":{"kVA":180,"kW":144}}	| GF-P144 | 144 | 180 | 1106A-70TAG2 | SY-A 274F
+DOI	minsun-motor	101	engine	GF-P160	1106A-70TAG3		60	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-P160 | 160 | 200 | 1106A-70TAG3 | SY-A 274G
+DOI	minsun-motor	101	alternator	GF-P160	SY-A 274G		60	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-P160 | 160 | 200 | 1106A-70TAG3 | SY-A 274G
+DOI	minsun-motor	101	engine	GF-P200	1506A-E88TAG3		60	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-P200 | 200 | 250 | 1506A-E88TAG3 | SY-A 274J
+DOI	minsun-motor	101	alternator	GF-P200	SY-A 274J		60	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-P200 | 200 | 250 | 1506A-E88TAG3 | SY-A 274J
+DOI	minsun-motor	101	engine	GF-P240	1506A-E88TAG3		60	{"rated":{"kVA":300,"kW":240}}	{"rated":{"kVA":300,"kW":240}}	| GF-P240 | 240 | 300 | 1506A-E88TAG3 | SY-A 314C
+DOI	minsun-motor	101	alternator	GF-P240	SY-A 314C		60	{"rated":{"kVA":300,"kW":240}}	{"rated":{"kVA":300,"kW":240}}	| GF-P240 | 240 | 300 | 1506A-E88TAG3 | SY-A 314C
+DOI	minsun-motor	101	engine	GF-P280	1506A-E88TAG5		60	{"rated":{"kVA":350,"kW":280}}	{"rated":{"kVA":350,"kW":280}}	| GF-P280 | 280 | 350 | 1506A-E88TAG5 | SY-A 314E
+DOI	minsun-motor	101	alternator	GF-P280	SY-A 314E		60	{"rated":{"kVA":350,"kW":280}}	{"rated":{"kVA":350,"kW":280}}	| GF-P280 | 280 | 350 | 1506A-E88TAG5 | SY-A 314E
+DOI	minsun-motor	102	engine	GF-C20	4B3.9-G11		50	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-C20 | 20 | 16 | 4B3.9-G11 | SY-A 184ES
+DOI	minsun-motor	102	alternator	GF-C20	SY-A 184ES		50	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-C20 | 20 | 16 | 4B3.9-G11 | SY-A 184ES
+DOI	minsun-motor	102	engine	GF-C25	4B3.9-G1		50	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-C25 | 25 | 20 | 4B3.9-G1 | SY-A 184E
+DOI	minsun-motor	102	alternator	GF-C25	SY-A 184E		50	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-C25 | 25 | 20 | 4B3.9-G1 | SY-A 184E
+DOI	minsun-motor	102	engine	GF-C25	4B3.9-G2		50	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-C25 | 25 | 20 | 4B3.9-G2 | SY-A 184E
+DOI	minsun-motor	102	alternator	GF-C25	SY-A 184E		50	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-C25 | 25 | 20 | 4B3.9-G2 | SY-A 184E
+DOI	minsun-motor	102	engine	GF-C30	4BT3.9-G1		50	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-C30 | 30 | 24 | 4BT3.9-G1 | SY-A 184G
+DOI	minsun-motor	102	alternator	GF-C30	SY-A 184G		50	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-C30 | 30 | 24 | 4BT3.9-G1 | SY-A 184G
+DOI	minsun-motor	102	engine	GF-C30	4BT3.9-G2		50	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-C30 | 30 | 24 | 4BT3.9-G2 | SY-A 184G
+DOI	minsun-motor	102	alternator	GF-C30	SY-A 184G		50	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-C30 | 30 | 24 | 4BT3.9-G2 | SY-A 184G
+DOI	minsun-motor	102	engine	GF-C50	4BTA3.9-G2		50	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-C50 | 50 | 40 | 4BTA3.9-G2 | SY-A 224D
+DOI	minsun-motor	102	alternator	GF-C50	SY-A 224D		50	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-C50 | 50 | 40 | 4BTA3.9-G2 | SY-A 224D
+DOI	minsun-motor	102	engine	GF-C60	4BTA3.9-G2		50	{"rated":{"kVA":60,"kW":48}}	{"rated":{"kVA":60,"kW":48}}	| GF-C60 | 60 | 48 | 4BTA3.9-G2 | SY-A 224E
+DOI	minsun-motor	102	alternator	GF-C60	SY-A 224E		50	{"rated":{"kVA":60,"kW":48}}	{"rated":{"kVA":60,"kW":48}}	| GF-C60 | 60 | 48 | 4BTA3.9-G2 | SY-A 224E
+DOI	minsun-motor	102	engine	GF-C80	4BTA3.9-G11		50	{"rated":{"kVA":80,"kW":64}}	{"rated":{"kVA":80,"kW":64}}	| GF-C80 | 80 | 64 | 4BTA3.9-G11 | SY-A 224G
+DOI	minsun-motor	102	alternator	GF-C80	SY-A 224G		50	{"rated":{"kVA":80,"kW":64}}	{"rated":{"kVA":80,"kW":64}}	| GF-C80 | 80 | 64 | 4BTA3.9-G11 | SY-A 224G
+DOI	minsun-motor	102	engine	GF-C100	6BT5.9-G1		50	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-C100 | 100 | 80 | 6BT5.9-G1 | SY-A 274C
+DOI	minsun-motor	102	alternator	GF-C100	SY-A 274C		50	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-C100 | 100 | 80 | 6BT5.9-G1 | SY-A 274C
+DOI	minsun-motor	102	engine	GF-C100	6BT5.9-G2		50	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-C100 | 100 | 80 | 6BT5.9-G2 | SY-A 274C
+DOI	minsun-motor	102	alternator	GF-C100	SY-A 274C		50	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-C100 | 100 | 80 | 6BT5.9-G2 | SY-A 274C
+DOI	minsun-motor	102	engine	GF-C120	6BTA5.9-G2		50	{"rated":{"kVA":120,"kW":96}}	{"rated":{"kVA":120,"kW":96}}	| GF-C120 | 120 | 96 | 6BTA5.9-G2 | SY-A 274D
+DOI	minsun-motor	102	alternator	GF-C120	SY-A 274D		50	{"rated":{"kVA":120,"kW":96}}	{"rated":{"kVA":120,"kW":96}}	| GF-C120 | 120 | 96 | 6BTA5.9-G2 | SY-A 274D
+DOI	minsun-motor	102	engine	GF-C140	6BTAA5.9-G2		50	{"rated":{"kVA":140,"kW":112}}	{"rated":{"kVA":140,"kW":112}}	| GF-C140 | 140 | 112 | 6BTAA5.9-G2 | SY-A 274E
+DOI	minsun-motor	102	alternator	GF-C140	SY-A 274E		50	{"rated":{"kVA":140,"kW":112}}	{"rated":{"kVA":140,"kW":112}}	| GF-C140 | 140 | 112 | 6BTAA5.9-G2 | SY-A 274E
+DOI	minsun-motor	102	engine	GF-C160	6BTAA5.9-G12		50	{"rated":{"kVA":160,"kW":128}}	{"rated":{"kVA":160,"kW":128}}	| GF-C160 | 160 | 128 | 6BTAA5.9-G12 | SY-A 274F
+DOI	minsun-motor	102	alternator	GF-C160	SY-A 274F		50	{"rated":{"kVA":160,"kW":128}}	{"rated":{"kVA":160,"kW":128}}	| GF-C160 | 160 | 128 | 6BTAA5.9-G12 | SY-A 274F
+DOI	minsun-motor	102	engine	GF-C180	6CTA8.3-G1		50	{"rated":{"kVA":180,"kW":144}}	{"rated":{"kVA":180,"kW":144}}	| GF-C180 | 180 | 144 | 6CTA8.3-G1 | SY-A 274G
+DOI	minsun-motor	102	alternator	GF-C180	SY-A 274G		50	{"rated":{"kVA":180,"kW":144}}	{"rated":{"kVA":180,"kW":144}}	| GF-C180 | 180 | 144 | 6CTA8.3-G1 | SY-A 274G
+DOI	minsun-motor	102	engine	GF-C180	6CTA8.3-G2		50	{"rated":{"kVA":180,"kW":144}}	{"rated":{"kVA":180,"kW":144}}	| GF-C180 | 180 | 144 | 6CTA8.3-G2 | SY-A 274G
+DOI	minsun-motor	102	alternator	GF-C180	SY-A 274G		50	{"rated":{"kVA":180,"kW":144}}	{"rated":{"kVA":180,"kW":144}}	| GF-C180 | 180 | 144 | 6CTA8.3-G2 | SY-A 274G
+DOI	minsun-motor	102	engine	GF-C200	6CTAA8.3-G2		50	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-C200 | 200 | 160 | 6CTAA8.3-G2 | SY-A 274H
+DOI	minsun-motor	102	alternator	GF-C200	SY-A 274H		50	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-C200 | 200 | 160 | 6CTAA8.3-G2 | SY-A 274H
+DOI	minsun-motor	102	engine	GF-C250	6LTAA8.9-G2		50	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-C250 | 250 | 200 | 6LTAA8.9-G2 | SY-A 274K
+DOI	minsun-motor	102	alternator	GF-C250	SY-A 274K		50	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-C250 | 250 | 200 | 6LTAA8.9-G2 | SY-A 274K
+DOI	minsun-motor	102	engine	GF-C300	6LTAA9.5-G3		50	{"rated":{"kVA":300,"kW":240}}	{"rated":{"kVA":300,"kW":240}}	| GF-C300 | 300 | 240 | 6LTAA9.5-G3 | SY-A 314D
+DOI	minsun-motor	102	alternator	GF-C300	SY-A 314D		50	{"rated":{"kVA":300,"kW":240}}	{"rated":{"kVA":300,"kW":240}}	| GF-C300 | 300 | 240 | 6LTAA9.5-G3 | SY-A 314D
+DOI	minsun-motor	102	engine	GF-C325	6LTAA9.5-G1		50	{"rated":{"kVA":325,"kW":260}}	{"rated":{"kVA":325,"kW":260}}	| GF-C325 | 325 | 260 | 6LTAA9.5-G1 | SY-A 314ES
+DOI	minsun-motor	102	alternator	GF-C325	SY-A 314ES		50	{"rated":{"kVA":325,"kW":260}}	{"rated":{"kVA":325,"kW":260}}	| GF-C325 | 325 | 260 | 6LTAA9.5-G1 | SY-A 314ES
+DOI	minsun-motor	102	engine	GF-C350	NTA855-G2A		50	{"rated":{"kVA":350,"kW":280}}	{"rated":{"kVA":350,"kW":280}}	| GF-C350 | 350 | 280 | NTA855-G2A | SY-A 314E
+DOI	minsun-motor	102	alternator	GF-C350	SY-A 314E		50	{"rated":{"kVA":350,"kW":280}}	{"rated":{"kVA":350,"kW":280}}	| GF-C350 | 350 | 280 | NTA855-G2A | SY-A 314E
+DOI	minsun-motor	102	engine	GF-C375	NTAA855-G7		50	{"rated":{"kVA":375,"kW":300}}	{"rated":{"kVA":375,"kW":300}}	| GF-C375 | 375 | 300 | NTAA855-G7 | SY-A 314FS
+DOI	minsun-motor	102	alternator	GF-C375	SY-A 314FS		50	{"rated":{"kVA":375,"kW":300}}	{"rated":{"kVA":375,"kW":300}}	| GF-C375 | 375 | 300 | NTAA855-G7 | SY-A 314FS
+DOI	minsun-motor	102	engine	GF-C400	6ZTAA13-G2		50	{"rated":{"kVA":400,"kW":320}}	{"rated":{"kVA":400,"kW":320}}	| GF-C400 | 400 | 320 | 6ZTAA13-G2 | SY-A 314F
+DOI	minsun-motor	102	alternator	GF-C400	SY-A 314F		50	{"rated":{"kVA":400,"kW":320}}	{"rated":{"kVA":400,"kW":320}}	| GF-C400 | 400 | 320 | 6ZTAA13-G2 | SY-A 314F
+DOI	minsun-motor	102	engine	GF-C450	QSZ13-G2		50	{"rated":{"kVA":450,"kW":360}}	{"rated":{"kVA":450,"kW":360}}	| GF-C450 | 450 | 360 | QSZ13-G2 | SY-A 354C
+DOI	minsun-motor	102	alternator	GF-C450	SY-A 354C		50	{"rated":{"kVA":450,"kW":360}}	{"rated":{"kVA":450,"kW":360}}	| GF-C450 | 450 | 360 | QSZ13-G2 | SY-A 354C
+DOI	minsun-motor	102	engine	GF-C500	QSZ13-G3		50	{"rated":{"kVA":500,"kW":400}}	{"rated":{"kVA":500,"kW":400}}	| GF-C500 | 500 | 400 | QSZ13-G3 | SY-A 354D
+DOI	minsun-motor	102	alternator	GF-C500	SY-A 354D		50	{"rated":{"kVA":500,"kW":400}}	{"rated":{"kVA":500,"kW":400}}	| GF-C500 | 500 | 400 | QSZ13-G3 | SY-A 354D
+DOI	minsun-motor	103	engine	GF-C38	4BT3.9-G1		50	{"rated":{"kVA":38,"kW":30}}	{"rated":{"kVA":38,"kW":30}}	| GF-C38 | 38 | 30 | 4BT3.9-G1 | SY-A 184H
+DOI	minsun-motor	103	alternator	GF-C38	SY-A 184H		50	{"rated":{"kVA":38,"kW":30}}	{"rated":{"kVA":38,"kW":30}}	| GF-C38 | 38 | 30 | 4BT3.9-G1 | SY-A 184H
+DOI	minsun-motor	103	engine	GF-C38	4BT3.9-G2		50	{"rated":{"kVA":38,"kW":30}}	{"rated":{"kVA":38,"kW":30}}	| GF-C38 | 38 | 30 | 4BT3.9-G2 | SY-A 184H
+DOI	minsun-motor	103	alternator	GF-C38	SY-A 184H		50	{"rated":{"kVA":38,"kW":30}}	{"rated":{"kVA":38,"kW":30}}	| GF-C38 | 38 | 30 | 4BT3.9-G2 | SY-A 184H
+DOI	minsun-motor	105	engine	GF-C500	KTA19-G3A		50	{"rated":{"kVA":500,"kW":400}}	{"rated":{"kVA":500,"kW":400}}	| GF-C500 | 500 | 400 | KTA19-G3A | SY-A 354D
+DOI	minsun-motor	105	alternator	GF-C500	SY-A 354D		50	{"rated":{"kVA":500,"kW":400}}	{"rated":{"kVA":500,"kW":400}}	| GF-C500 | 500 | 400 | KTA19-G3A | SY-A 354D
+DOI	minsun-motor	105	engine	GF-C550	KTAA19-G5		50	{"rated":{"kVA":550,"kW":440}}	{"rated":{"kVA":550,"kW":440}}	| GF-C550 | 550 | 440 | KTAA19-G5 | SY-A 354E
+DOI	minsun-motor	105	alternator	GF-C550	SY-A 354E		50	{"rated":{"kVA":550,"kW":440}}	{"rated":{"kVA":550,"kW":440}}	| GF-C550 | 550 | 440 | KTAA19-G5 | SY-A 354E
+DOI	minsun-motor	105	engine	GF-C625	KTAA19-G6A		50	{"rated":{"kVA":625,"kW":500}}	{"rated":{"kVA":625,"kW":500}}	| GF-C625 | 625 | 500 | KTAA19-G6A | SY-A 354F
+DOI	minsun-motor	105	alternator	GF-C625	SY-A 354F		50	{"rated":{"kVA":625,"kW":500}}	{"rated":{"kVA":625,"kW":500}}	| GF-C625 | 625 | 500 | KTAA19-G6A | SY-A 354F
+DOI	minsun-motor	105	engine	GF-C750	KTA38-G2		50	{"rated":{"kVA":750,"kW":600}}	{"rated":{"kVA":750,"kW":600}}	| GF-C750 | 750 | 600 | KTA38-G2 | SY-A 354FS
+DOI	minsun-motor	105	alternator	GF-C750	SY-A 354FS		50	{"rated":{"kVA":750,"kW":600}}	{"rated":{"kVA":750,"kW":600}}	| GF-C750 | 750 | 600 | KTA38-G2 | SY-A 354FS
+DOI	minsun-motor	105	engine	GF-C800	KTA38-G2B		50	{"rated":{"kVA":800,"kW":640}}	{"rated":{"kVA":800,"kW":640}}	| GF-C800 | 800 | 640 | KTA38-G2B | SY-A 404C
+DOI	minsun-motor	105	alternator	GF-C800	SY-A 404C		50	{"rated":{"kVA":800,"kW":640}}	{"rated":{"kVA":800,"kW":640}}	| GF-C800 | 800 | 640 | KTA38-G2B | SY-A 404C
+DOI	minsun-motor	105	engine	GF-C900	KTA38-G2A		50	{"rated":{"kVA":900,"kW":720}}	{"rated":{"kVA":900,"kW":720}}	| GF-C900 | 900 | 720 | KTA38-G2A | SY-A 404D
+DOI	minsun-motor	105	alternator	GF-C900	SY-A 404D		50	{"rated":{"kVA":900,"kW":720}}	{"rated":{"kVA":900,"kW":720}}	| GF-C900 | 900 | 720 | KTA38-G2A | SY-A 404D
+DOI	minsun-motor	105	engine	GF-C1000	KTA38-G5		50	{"rated":{"kVA":1000,"kW":800}}	{"rated":{"kVA":1000,"kW":800}}	| GF-C1000 | 1000 | 800 | KTA38-G5 | SY-A 404E
+DOI	minsun-motor	105	alternator	GF-C1000	SY-A 404E		50	{"rated":{"kVA":1000,"kW":800}}	{"rated":{"kVA":1000,"kW":800}}	| GF-C1000 | 1000 | 800 | KTA38-G5 | SY-A 404E
+DOI	minsun-motor	105	engine	GF-C1125	KTA38-G9		50	{"rated":{"kVA":1125,"kW":900}}	{"rated":{"kVA":1125,"kW":900}}	| GF-C1125 | 1125 | 900 | KTA38-G9 | SY-A 404F
+DOI	minsun-motor	105	alternator	GF-C1125	SY-A 404F		50	{"rated":{"kVA":1125,"kW":900}}	{"rated":{"kVA":1125,"kW":900}}	| GF-C1125 | 1125 | 900 | KTA38-G9 | SY-A 404F
+DOI	minsun-motor	105	engine	GF-C1250	KTA50-G3		50	{"rated":{"kVA":1250,"kW":1000}}	{"rated":{"kVA":1250,"kW":1000}}	| GF-C1250 | 1250 | 1000 | KTA50-G3 | SY-A 404G
+DOI	minsun-motor	105	alternator	GF-C1250	SY-A 404G		50	{"rated":{"kVA":1250,"kW":1000}}	{"rated":{"kVA":1250,"kW":1000}}	| GF-C1250 | 1250 | 1000 | KTA50-G3 | SY-A 404G
+DOI	minsun-motor	105	engine	GF-C1500	KTA50-GS8		50	{"rated":{"kVA":1500,"kW":1200}}	{"rated":{"kVA":1500,"kW":1200}}	| GF-C1500 | 1500 | 1200 | KTA50-GS8 | SY-A 404K
+DOI	minsun-motor	105	alternator	GF-C1500	SY-A 404K		50	{"rated":{"kVA":1500,"kW":1200}}	{"rated":{"kVA":1500,"kW":1200}}	| GF-C1500 | 1500 | 1200 | KTA50-GS8 | SY-A 404K
+DOI	minsun-motor	108	engine	GF-W20	WP2.3D25E200		50	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-W20 | 20 | 16 | WP2.3D25E200 | SY-A 184ES
+DOI	minsun-motor	108	alternator	GF-W20	SY-A 184ES		50	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-W20 | 20 | 16 | WP2.3D25E200 | SY-A 184ES
+DOI	minsun-motor	108	engine	GF-W25	WP2.3D25E200		50	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-W25 | 25 | 20 | WP2.3D25E200 | SY-A 184E
+DOI	minsun-motor	108	alternator	GF-W25	SY-A 184E		50	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-W25 | 25 | 20 | WP2.3D25E200 | SY-A 184E
+DOI	minsun-motor	108	engine	GF-W30	WP2.3D33E200		50	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-W30 | 30 | 24 | WP2.3D33E200 | SY-A 184G
+DOI	minsun-motor	108	alternator	GF-W30	SY-A 184G		50	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-W30 | 30 | 24 | WP2.3D33E200 | SY-A 184G
+DOI	minsun-motor	108	engine	GF-W37.5	WP2.3D40E200		50	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-W37.5 | 37.5 | 30 | WP2.3D40E200 | SY-A 184H
+DOI	minsun-motor	108	alternator	GF-W37.5	SY-A 184H		50	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-W37.5 | 37.5 | 30 | WP2.3D40E200 | SY-A 184H
+DOI	minsun-motor	108	engine	GF-W50	WP2.3D48E200		50	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-W50 | 50 | 40 | WP2.3D48E200 | SY-A 224D
+DOI	minsun-motor	108	alternator	GF-W50	SY-A 224D		50	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-W50 | 50 | 40 | WP2.3D48E200 | SY-A 224D
+DOI	minsun-motor	108	engine	GF-W62.5	WP4.1D66E200		50	{"rated":{"kVA":62.5,"kW":50}}	{"rated":{"kVA":62.5,"kW":50}}	| GF-W62.5 | 62.5 | 50 | WP4.1D66E200 | SY-A 224E
+DOI	minsun-motor	108	alternator	GF-W62.5	SY-A 224E		50	{"rated":{"kVA":62.5,"kW":50}}	{"rated":{"kVA":62.5,"kW":50}}	| GF-W62.5 | 62.5 | 50 | WP4.1D66E200 | SY-A 224E
+DOI	minsun-motor	108	engine	GF-W80	WP4.1D80E200		50	{"rated":{"kVA":80,"kW":64}}	{"rated":{"kVA":80,"kW":64}}	| GF-W80 | 80 | 64 | WP4.1D80E200 | SY-A 224G
+DOI	minsun-motor	108	alternator	GF-W80	SY-A 224G		50	{"rated":{"kVA":80,"kW":64}}	{"rated":{"kVA":80,"kW":64}}	| GF-W80 | 80 | 64 | WP4.1D80E200 | SY-A 224G
+DOI	minsun-motor	108	engine	GF-W100	WP4.1D100E200		50	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-W100 | 100 | 80 | WP4.1D100E200 | SY-A 274C
+DOI	minsun-motor	108	alternator	GF-W100	SY-A 274C		50	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-W100 | 100 | 80 | WP4.1D100E200 | SY-A 274C
+DOI	minsun-motor	108	engine	GF-W125	WP6D132E200		50	{"rated":{"kVA":125,"kW":100}}	{"rated":{"kVA":125,"kW":100}}	| GF-W125 | 125 | 100 | WP6D132E200 | SY-A 274D
+DOI	minsun-motor	108	alternator	GF-W125	SY-A 274D		50	{"rated":{"kVA":125,"kW":100}}	{"rated":{"kVA":125,"kW":100}}	| GF-W125 | 125 | 100 | WP6D132E200 | SY-A 274D
+DOI	minsun-motor	108	engine	GF-W150	WP6D152E200		50	{"rated":{"kVA":150,"kW":120}}	{"rated":{"kVA":150,"kW":120}}	| GF-W150 | 150 | 120 | WP6D152E200 | SY-A 274F
+DOI	minsun-motor	108	alternator	GF-W150	SY-A 274F		50	{"rated":{"kVA":150,"kW":120}}	{"rated":{"kVA":150,"kW":120}}	| GF-W150 | 150 | 120 | WP6D152E200 | SY-A 274F
+DOI	minsun-motor	108	engine	GF-W180	WP6D167E200		50	{"rated":{"kVA":180,"kW":144}}	{"rated":{"kVA":180,"kW":144}}	| GF-W180 | 180 | 144 | WP6D167E200 | SY-A 274G
+DOI	minsun-motor	108	alternator	GF-W180	SY-A 274G		50	{"rated":{"kVA":180,"kW":144}}	{"rated":{"kVA":180,"kW":144}}	| GF-W180 | 180 | 144 | WP6D167E200 | SY-A 274G
+DOI	minsun-motor	108	engine	GF-W200	WP10D200E200		50	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-W200 | 200 | 160 | WP10D200E200 | SY-A 274H
+DOI	minsun-motor	108	alternator	GF-W200	SY-A 274H		50	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-W200 | 200 | 160 | WP10D200E200 | SY-A 274H
+DOI	minsun-motor	108	engine	GF-W225	WP10D238E200		50	{"rated":{"kVA":225,"kW":180}}	{"rated":{"kVA":225,"kW":180}}	| GF-W225 | 225 | 180 | WP10D238E200 | SY-A 274J
+DOI	minsun-motor	108	alternator	GF-W225	SY-A 274J		50	{"rated":{"kVA":225,"kW":180}}	{"rated":{"kVA":225,"kW":180}}	| GF-W225 | 225 | 180 | WP10D238E200 | SY-A 274J
+DOI	minsun-motor	108	engine	GF-W250	WP10D264E200		50	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-W250 | 250 | 200 | WP10D264E200 | SY-A 274K
+DOI	minsun-motor	108	alternator	GF-W250	SY-A 274K		50	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-W250 | 250 | 200 | WP10D264E200 | SY-A 274K
+DOI	minsun-motor	108	engine	GF-W312.5	WP10D320E200		50	{"rated":{"kVA":312.5,"kW":250}}	{"rated":{"kVA":312.5,"kW":250}}	| GF-W312.5 | 312.5 | 250 | WP10D320E200 | SY-A 314E
+DOI	minsun-motor	108	alternator	GF-W312.5	SY-A 314E		50	{"rated":{"kVA":312.5,"kW":250}}	{"rated":{"kVA":312.5,"kW":250}}	| GF-W312.5 | 312.5 | 250 | WP10D320E200 | SY-A 314E
+DOI	minsun-motor	108	engine	GF-W375	WP12D353E200		50	{"rated":{"kVA":375,"kW":300}}	{"rated":{"kVA":375,"kW":300}}	| GF-W375 | 375 | 300 | WP12D353E200 | SY-A 314FS
+DOI	minsun-motor	108	alternator	GF-W375	SY-A 314FS		50	{"rated":{"kVA":375,"kW":300}}	{"rated":{"kVA":375,"kW":300}}	| GF-W375 | 375 | 300 | WP12D353E200 | SY-A 314FS
+DOI	minsun-motor	108	engine	GF-W400	WP13D405E200		50	{"rated":{"kVA":400,"kW":320}}	{"rated":{"kVA":400,"kW":320}}	| GF-W400 | 400 | 320 | WP13D405E200 | SY-A 314F
+DOI	minsun-motor	108	alternator	GF-W400	SY-A 314F		50	{"rated":{"kVA":400,"kW":320}}	{"rated":{"kVA":400,"kW":320}}	| GF-W400 | 400 | 320 | WP13D405E200 | SY-A 314F
+DOI	minsun-motor	108	engine	GF-W450	WP13D440E310		50	{"rated":{"kVA":450,"kW":360}}	{"rated":{"kVA":450,"kW":360}}	| GF-W450 | 450 | 360 | WP13D440E310 | SY-A 354C
+DOI	minsun-motor	108	alternator	GF-W450	SY-A 354C		50	{"rated":{"kVA":450,"kW":360}}	{"rated":{"kVA":450,"kW":360}}	| GF-W450 | 450 | 360 | WP13D440E310 | SY-A 354C
+DOI	minsun-motor	108	engine	GF-W500	WP13D490E310		50	{"rated":{"kVA":500,"kW":400}}	{"rated":{"kVA":500,"kW":400}}	| GF-W500 | 500 | 400 | WP13D490E310 | SY-A 354D
+DOI	minsun-motor	108	alternator	GF-W500	SY-A 354D		50	{"rated":{"kVA":500,"kW":400}}	{"rated":{"kVA":500,"kW":400}}	| GF-W500 | 500 | 400 | WP13D490E310 | SY-A 354D
+DOI	minsun-motor	108	engine	GF-W625	6M33D633E200		50	{"rated":{"kVA":625,"kW":500}}	{"rated":{"kVA":625,"kW":500}}	| GF-W625 | 625 | 500 | 6M33D633E200 | SY-A 354E
+DOI	minsun-motor	108	alternator	GF-W625	SY-A 354E		50	{"rated":{"kVA":625,"kW":500}}	{"rated":{"kVA":625,"kW":500}}	| GF-W625 | 625 | 500 | 6M33D633E200 | SY-A 354E
+DOI	minsun-motor	108	engine	GF-W687.5	6M33D670E200		50	{"rated":{"kVA":687.5,"kW":550}}	{"rated":{"kVA":687.5,"kW":550}}	| GF-W687.5 | 687.5 | 550 | 6M33D670E200 | SY-A 354F
+DOI	minsun-motor	108	alternator	GF-W687.5	SY-A 354F		50	{"rated":{"kVA":687.5,"kW":550}}	{"rated":{"kVA":687.5,"kW":550}}	| GF-W687.5 | 687.5 | 550 | 6M33D670E200 | SY-A 354F
+DOI	minsun-motor	108	engine	GF3-W750	6M33D725E310		50	{"rated":{"kVA":750,"kW":600}}	{"rated":{"kVA":750,"kW":600}}	| GF3-W750 | 750 | 600 | 6M33D725E310 | SY-A 354F
+DOI	minsun-motor	108	alternator	GF3-W750	SY-A 354F		50	{"rated":{"kVA":750,"kW":600}}	{"rated":{"kVA":750,"kW":600}}	| GF3-W750 | 750 | 600 | 6M33D725E310 | SY-A 354F
+DOI	minsun-motor	108	engine	GF-W800	12M26D792E200		50	{"rated":{"kVA":800,"kW":640}}	{"rated":{"kVA":800,"kW":640}}	| GF-W800 | 800 | 640 | 12M26D792E200 | SY-A 404C
+DOI	minsun-motor	108	alternator	GF-W800	SY-A 404C		50	{"rated":{"kVA":800,"kW":640}}	{"rated":{"kVA":800,"kW":640}}	| GF-W800 | 800 | 640 | 12M26D792E200 | SY-A 404C
+DOI	minsun-motor	108	engine	GF-W900	12M26D902E200		50	{"rated":{"kVA":900,"kW":720}}	{"rated":{"kVA":900,"kW":720}}	| GF-W900 | 900 | 720 | 12M26D902E200 | SY-A 404D
+DOI	minsun-motor	108	alternator	GF-W900	SY-A 404D		50	{"rated":{"kVA":900,"kW":720}}	{"rated":{"kVA":900,"kW":720}}	| GF-W900 | 900 | 720 | 12M26D902E200 | SY-A 404D
+DOI	minsun-motor	108	engine	GF-W1000	12M26D968E200		50	{"rated":{"kVA":1000,"kW":800}}	{"rated":{"kVA":1000,"kW":800}}	| GF-W1000 | 1000 | 800 | 12M26D968E200 | SY-A 404E
+DOI	minsun-motor	108	alternator	GF-W1000	SY-A 404E		50	{"rated":{"kVA":1000,"kW":800}}	{"rated":{"kVA":1000,"kW":800}}	| GF-W1000 | 1000 | 800 | 12M26D968E200 | SY-A 404E
+DOI	minsun-motor	108	engine	GF-W1125	12M33D1108E200		50	{"rated":{"kVA":1125,"kW":900}}	{"rated":{"kVA":1125,"kW":900}}	| GF-W1125 | 1125 | 900 | 12M33D1108E200 | SY-A 404F
+DOI	minsun-motor	108	alternator	GF-W1125	SY-A 404F		50	{"rated":{"kVA":1125,"kW":900}}	{"rated":{"kVA":1125,"kW":900}}	| GF-W1125 | 1125 | 900 | 12M33D1108E200 | SY-A 404F
+DOI	minsun-motor	108	engine	GF-W1250	12M33D1210E200		50	{"rated":{"kVA":1250,"kW":1000}}	{"rated":{"kVA":1250,"kW":1000}}	| GF-W1250 | 1250 | 1000 | 12M33D1210E200 | SY-A 404G
+DOI	minsun-motor	108	alternator	GF-W1250	SY-A 404G		50	{"rated":{"kVA":1250,"kW":1000}}	{"rated":{"kVA":1250,"kW":1000}}	| GF-W1250 | 1250 | 1000 | 12M33D1210E200 | SY-A 404G
+DOI	minsun-motor	108	engine	GF-W1375	12M33D1320E200		50	{"rated":{"kVA":1375,"kW":1100}}	{"rated":{"kVA":1375,"kW":1100}}	| GF-W1375 | 1375 | 1100 | 12M33D1320E200 | SY-A 404G
+DOI	minsun-motor	108	alternator	GF-W1375	SY-A 404G		50	{"rated":{"kVA":1375,"kW":1100}}	{"rated":{"kVA":1375,"kW":1100}}	| GF-W1375 | 1375 | 1100 | 12M33D1320E200 | SY-A 404G
+DOI	minsun-motor	108	engine	GF-W20	WP2.3D30E201		60	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-W20 | 20 | 16 | WP2.3D30E201 | SY-A 184ES
+DOI	minsun-motor	108	alternator	GF-W20	SY-A 184ES		60	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-W20 | 20 | 16 | WP2.3D30E201 | SY-A 184ES
+DOI	minsun-motor	108	engine	GF-W25	WP2.3D30E201		60	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-W25 | 25 | 20 | WP2.3D30E201 | SY-A 184E
+DOI	minsun-motor	108	alternator	GF-W25	SY-A 184E		60	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-W25 | 25 | 20 | WP2.3D30E201 | SY-A 184E
+DOI	minsun-motor	108	engine	GF-W30	WP2.3D36E201		60	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-W30 | 30 | 24 | WP2.3D36E201 | SY-A 184F
+DOI	minsun-motor	108	alternator	GF-W30	SY-A 184F		60	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-W30 | 30 | 24 | WP2.3D36E201 | SY-A 184F
+DOI	minsun-motor	108	engine	GF-W37.5	WP2.3D47E201		60	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-W37.5 | 37.5 | 30 | WP2.3D47E201 | SY-A 184G
+DOI	minsun-motor	108	alternator	GF-W37.5	SY-A 184G		60	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-W37.5 | 37.5 | 30 | WP2.3D47E201 | SY-A 184G
+DOI	minsun-motor	108	engine	GF-W50	WP2.3D58E201		60	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-W50 | 50 | 40 | WP2.3D58E201 | SY-A 224C
+DOI	minsun-motor	108	alternator	GF-W50	SY-A 224C		60	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-W50 | 50 | 40 | WP2.3D58E201 | SY-A 224C
+DOI	minsun-motor	108	engine	GF-W62	WP4.1D80E201		60	{"rated":{"kVA":62.5,"kW":50}}	{"rated":{"kVA":62.5,"kW":50}}	| GF-W62 | 62.5 | 50 | WP4.1D80E201 | SY-A 224D
+DOI	minsun-motor	108	alternator	GF-W62	SY-A 224D		60	{"rated":{"kVA":62.5,"kW":50}}	{"rated":{"kVA":62.5,"kW":50}}	| GF-W62 | 62.5 | 50 | WP4.1D80E201 | SY-A 224D
+DOI	minsun-motor	108	engine	GF-W80	WP4.1D80E201		60	{"rated":{"kVA":80,"kW":64}}	{"rated":{"kVA":80,"kW":64}}	| GF-W80 | 80 | 64 | WP4.1D80E201 | SY-A 224F
+DOI	minsun-motor	108	alternator	GF-W80	SY-A 224F		60	{"rated":{"kVA":80,"kW":64}}	{"rated":{"kVA":80,"kW":64}}	| GF-W80 | 80 | 64 | WP4.1D80E201 | SY-A 224F
+DOI	minsun-motor	108	engine	GF-W100	WP4.1D95E201		60	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-W100 | 100 | 80 | WP4.1D95E201 | SY-A 224G
+DOI	minsun-motor	108	alternator	GF-W100	SY-A 224G		60	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-W100 | 100 | 80 | WP4.1D95E201 | SY-A 224G
+DOI	minsun-motor	108	engine	GF-W125	WP6D132E201		60	{"rated":{"kVA":125,"kW":100}}	{"rated":{"kVA":125,"kW":100}}	| GF-W125 | 125 | 100 | WP6D132E201 | SY-A 274C
+DOI	minsun-motor	108	alternator	GF-W125	SY-A 274C		60	{"rated":{"kVA":125,"kW":100}}	{"rated":{"kVA":125,"kW":100}}	| GF-W125 | 125 | 100 | WP6D132E201 | SY-A 274C
+DOI	minsun-motor	108	engine	GF-W150	WP6D158E201		60	{"rated":{"kVA":150,"kW":120}}	{"rated":{"kVA":150,"kW":120}}	| GF-W150 | 150 | 120 | WP6D158E201 | SY-A 274E
+DOI	minsun-motor	108	alternator	GF-W150	SY-A 274E		60	{"rated":{"kVA":150,"kW":120}}	{"rated":{"kVA":150,"kW":120}}	| GF-W150 | 150 | 120 | WP6D158E201 | SY-A 274E
+DOI	minsun-motor	108	engine	GF-W180	WP6D180E201		60	{"rated":{"kVA":180,"kW":144}}	{"rated":{"kVA":180,"kW":144}}	| GF-W180 | 180 | 144 | WP6D180E201 | SY-A 274F
+DOI	minsun-motor	108	alternator	GF-W180	SY-A 274F		60	{"rated":{"kVA":180,"kW":144}}	{"rated":{"kVA":180,"kW":144}}	| GF-W180 | 180 | 144 | WP6D180E201 | SY-A 274F
+DOI	minsun-motor	108	engine	GF-W200	WP10D200E201		60	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-W200 | 200 | 160 | WP10D200E201 | SY-A 274G
+DOI	minsun-motor	108	alternator	GF-W200	SY-A 274G		60	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-W200 | 200 | 160 | WP10D200E201 | SY-A 274G
+DOI	minsun-motor	108	engine	GF-W225	WP10D238E201		60	{"rated":{"kVA":225,"kW":180}}	{"rated":{"kVA":225,"kW":180}}	| GF-W225 | 225 | 180 | WP10D238E201 | SY-A 274H
+DOI	minsun-motor	108	alternator	GF-W225	SY-A 274H		60	{"rated":{"kVA":225,"kW":180}}	{"rated":{"kVA":225,"kW":180}}	| GF-W225 | 225 | 180 | WP10D238E201 | SY-A 274H
+DOI	minsun-motor	108	engine	GF-W250	WP10D264E201		60	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-W250 | 250 | 200 | WP10D264E201 | SY-A 274J
+DOI	minsun-motor	108	alternator	GF-W250	SY-A 274J		60	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-W250 | 250 | 200 | WP10D264E201 | SY-A 274J
+DOI	minsun-motor	108	engine	GF-W312	WP10D360E201		60	{"rated":{"kVA":312.5,"kW":250}}	{"rated":{"kVA":312.5,"kW":250}}	| GF-W312 | 312.5 | 250 | WP10D360E201 | SY-A 314D
+DOI	minsun-motor	108	alternator	GF-W312	SY-A 314D		60	{"rated":{"kVA":312.5,"kW":250}}	{"rated":{"kVA":312.5,"kW":250}}	| GF-W312 | 312.5 | 250 | WP10D360E201 | SY-A 314D
+DOI	minsun-motor	108	engine	GF-W375	WP13D385E201		60	{"rated":{"kVA":375,"kW":300}}	{"rated":{"kVA":375,"kW":300}}	| GF-W375 | 375 | 300 | WP13D385E201 | SY-A 314E
+DOI	minsun-motor	108	alternator	GF-W375	SY-A 314E		60	{"rated":{"kVA":375,"kW":300}}	{"rated":{"kVA":375,"kW":300}}	| GF-W375 | 375 | 300 | WP13D385E201 | SY-A 314E
+DOI	minsun-motor	108	engine	GF-W400	WP13D448E201		60	{"rated":{"kVA":400,"kW":320}}	{"rated":{"kVA":400,"kW":320}}	| GF-W400 | 400 | 320 | WP13D448E201 | SY-A 314F
+DOI	minsun-motor	108	alternator	GF-W400	SY-A 314F		60	{"rated":{"kVA":400,"kW":320}}	{"rated":{"kVA":400,"kW":320}}	| GF-W400 | 400 | 320 | WP13D448E201 | SY-A 314F
+DOI	minsun-motor	108	engine	GF-W450	WP13D460E311		60	{"rated":{"kVA":450,"kW":360}}	{"rated":{"kVA":450,"kW":360}}	| GF-W450 | 450 | 360 | WP13D460E311 | SY-A 354C
+DOI	minsun-motor	108	alternator	GF-W450	SY-A 354C		60	{"rated":{"kVA":450,"kW":360}}	{"rated":{"kVA":450,"kW":360}}	| GF-W450 | 450 | 360 | WP13D460E311 | SY-A 354C
+DOI	minsun-motor	108	engine	GF-W500	WP13D510E311		60	{"rated":{"kVA":500,"kW":400}}	{"rated":{"kVA":500,"kW":400}}	| GF-W500 | 500 | 400 | WP13D510E311 | SY-A 354D
+DOI	minsun-motor	108	alternator	GF-W500	SY-A 354D		60	{"rated":{"kVA":500,"kW":400}}	{"rated":{"kVA":500,"kW":400}}	| GF-W500 | 500 | 400 | WP13D510E311 | SY-A 354D
+DOI	minsun-motor	108	engine	GF-W625	6M33D670E201		60	{"rated":{"kVA":625,"kW":500}}	{"rated":{"kVA":625,"kW":500}}	| GF-W625 | 625 | 500 | 6M33D670E201 | SY-A 354E
+DOI	minsun-motor	108	alternator	GF-W625	SY-A 354E		60	{"rated":{"kVA":625,"kW":500}}	{"rated":{"kVA":625,"kW":500}}	| GF-W625 | 625 | 500 | 6M33D670E201 | SY-A 354E
+DOI	minsun-motor	108	engine	GF-W687.5	6M33D670E201		60	{"rated":{"kVA":687.5,"kW":550}}	{"rated":{"kVA":687.5,"kW":550}}	| GF-W687.5 | 687.5 | 550 | 6M33D670E201 | SY-A 354FS
+DOI	minsun-motor	108	alternator	GF-W687.5	SY-A 354FS		60	{"rated":{"kVA":687.5,"kW":550}}	{"rated":{"kVA":687.5,"kW":550}}	| GF-W687.5 | 687.5 | 550 | 6M33D670E201 | SY-A 354FS
+DOI	minsun-motor	108	engine	GF-W800	6M33D740E311		60	{"rated":{"kVA":800,"kW":640}}	{"rated":{"kVA":800,"kW":640}}	| GF-W800 | 800 | 640 | 6M33D740E311 | SY-A 354F
+DOI	minsun-motor	108	alternator	GF-W800	SY-A 354F		60	{"rated":{"kVA":800,"kW":640}}	{"rated":{"kVA":800,"kW":640}}	| GF-W800 | 800 | 640 | 6M33D740E311 | SY-A 354F
+DOI	minsun-motor	108	engine	GF-W900	12M26D902E201		60	{"rated":{"kVA":900,"kW":720}}	{"rated":{"kVA":900,"kW":720}}	| GF-W900 | 900 | 720 | 12M26D902E201 | SY-A 404D
+DOI	minsun-motor	108	alternator	GF-W900	SY-A 404D		60	{"rated":{"kVA":900,"kW":720}}	{"rated":{"kVA":900,"kW":720}}	| GF-W900 | 900 | 720 | 12M26D902E201 | SY-A 404D
+DOI	minsun-motor	108	engine	GF-W1000	12M26D1012E201		60	{"rated":{"kVA":1000,"kW":800}}	{"rated":{"kVA":1000,"kW":800}}	| GF-W1000 | 1000 | 800 | 12M26D1012E201 | SY-A 404E
+DOI	minsun-motor	108	alternator	GF-W1000	SY-A 404E		60	{"rated":{"kVA":1000,"kW":800}}	{"rated":{"kVA":1000,"kW":800}}	| GF-W1000 | 1000 | 800 | 12M26D1012E201 | SY-A 404E
+DOI	minsun-motor	108	engine	GF-W1125	12M33D1265E201		60	{"rated":{"kVA":1125,"kW":900}}	{"rated":{"kVA":1125,"kW":900}}	| GF-W1125 | 1125 | 900 | 12M33D1265E201 | SY-A 404F
+DOI	minsun-motor	108	alternator	GF-W1125	SY-A 404F		60	{"rated":{"kVA":1125,"kW":900}}	{"rated":{"kVA":1125,"kW":900}}	| GF-W1125 | 1125 | 900 | 12M33D1265E201 | SY-A 404F
+DOI	minsun-motor	108	engine	GF-W1250	12M33D1265E201		60	{"rated":{"kVA":1250,"kW":1000}}	{"rated":{"kVA":1250,"kW":1000}}	| GF-W1250 | 1250 | 1000 | 12M33D1265E201 | SY-A 404G
+DOI	minsun-motor	108	alternator	GF-W1250	SY-A 404G		60	{"rated":{"kVA":1250,"kW":1000}}	{"rated":{"kVA":1250,"kW":1000}}	| GF-W1250 | 1250 | 1000 | 12M33D1265E201 | SY-A 404G
+DOI	minsun-motor	108	engine	GF-W1375	12M33D1320E201		60	{"rated":{"kVA":1375,"kW":1100}}	{"rated":{"kVA":1375,"kW":1100}}	| GF-W1375 | 1375 | 1100 | 12M33D1320E201 | SY-A 404H
+DOI	minsun-motor	108	alternator	GF-W1375	SY-A 404H		60	{"rated":{"kVA":1375,"kW":1100}}	{"rated":{"kVA":1375,"kW":1100}}	| GF-W1375 | 1375 | 1100 | 12M33D1320E201 | SY-A 404H
+DOI	minsun-motor	108	engine	GF-W1500	12M33D1420E201		60	{"rated":{"kVA":1500,"kW":1200}}	{"rated":{"kVA":1500,"kW":1200}}	| GF-W1500 | 1500 | 1200 | 12M33D1420E201 | SY-A 404J
+DOI	minsun-motor	108	alternator	GF-W1500	SY-A 404J		60	{"rated":{"kVA":1500,"kW":1200}}	{"rated":{"kVA":1500,"kW":1200}}	| GF-W1500 | 1500 | 1200 | 12M33D1420E201 | SY-A 404J
+DOI	minsun-motor	109	engine	GF-S400	6ETAA12.8-G21	50	50	{"rated":{"kVA":400,"kW":320}}	{"rated":{"kVA":400,"kW":320}}	| GF-S400 | 400 | 320 | 6ETAA12.8-G21 | SY-A 314F
+DOI	minsun-motor	109	alternator	GF-S400	SY-A 314F	50	50	{"rated":{"kVA":400,"kW":320}}	{"rated":{"kVA":400,"kW":320}}	| GF-S400 | 400 | 320 | 6ETAA12.8-G21 | SY-A 314F
+DOI	minsun-motor	109	engine	GF-S20	4Z2.3-G12	50	60	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-S20 | 20 | 16 | 4Z2.3-G12 | SY-A 184ES
+DOI	minsun-motor	109	alternator	GF-S20	SY-A 184ES	50	60	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-S20 | 20 | 16 | 4Z2.3-G12 | SY-A 184ES
+DOI	minsun-motor	109	engine	GF-S25	4Z2.7-G12	50	60	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-S25 | 25 | 20 | 4Z2.7-G12 | SY-A 184E
+DOI	minsun-motor	109	alternator	GF-S25	SY-A 184E	50	60	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-S25 | 25 | 20 | 4Z2.7-G12 | SY-A 184E
+DOI	minsun-motor	109	engine	GF-S30	4Z3.0-G12	50	60	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-S30 | 30 | 24 | 4Z3.0-G12 | SY-A 184F
+DOI	minsun-motor	109	alternator	GF-S30	SY-A 184F	50	60	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-S30 | 30 | 24 | 4Z3.0-G12 | SY-A 184F
+DOI	minsun-motor	109	engine	GF-S37.5	4Z3.2-G12	50	60	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-S37.5 | 37.5 | 30 | 4Z3.2-G12 | SY-A 184G
+DOI	minsun-motor	109	alternator	GF-S37.5	SY-A 184G	50	60	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-S37.5 | 37.5 | 30 | 4Z3.2-G12 | SY-A 184G
+DOI	minsun-motor	109	engine	GF-S50	4ZT3.2-G12	50	60	{"rated":{"kVA":45,"kW":34}}	{"rated":{"kVA":45,"kW":34}}	| GF-S50 | 45 | 34 | 4ZT3.2-G12 | SY-A 184J
+DOI	minsun-motor	109	alternator	GF-S50	SY-A 184J	50	60	{"rated":{"kVA":45,"kW":34}}	{"rated":{"kVA":45,"kW":34}}	| GF-S50 | 45 | 34 | 4ZT3.2-G12 | SY-A 184J
+DOI	minsun-motor	109	engine	GF-S60	4ZT3.5-G21	50	60	{"rated":{"kVA":60,"kW":48}}	{"rated":{"kVA":60,"kW":48}}	| GF-S60 | 60 | 48 | 4ZT3.5-G21 | SY-A 224D
+DOI	minsun-motor	109	alternator	GF-S60	SY-A 224D	50	60	{"rated":{"kVA":60,"kW":48}}	{"rated":{"kVA":60,"kW":48}}	| GF-S60 | 60 | 48 | 4ZT3.5-G21 | SY-A 224D
+DOI	minsun-motor	109	engine	GF-S75	4ZTAA4.1-G21	50	60	{"rated":{"kVA":75,"kW":60}}	{"rated":{"kVA":75,"kW":60}}	| GF-S75 | 75 | 60 | 4ZTAA4.1-G21 | SY-A 224E
+DOI	minsun-motor	109	alternator	GF-S75	SY-A 224E	50	60	{"rated":{"kVA":75,"kW":60}}	{"rated":{"kVA":75,"kW":60}}	| GF-S75 | 75 | 60 | 4ZTAA4.1-G21 | SY-A 224E
+DOI	minsun-motor	109	engine	GF-S100	4HTAA4.3-G21	50	60	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-S100 | 100 | 80 | 4HTAA4.3-G21 | SY-A 224G
+DOI	minsun-motor	109	alternator	GF-S100	SY-A 224G	50	60	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-S100 | 100 | 80 | 4HTAA4.3-G21 | SY-A 224G
+DOI	minsun-motor	109	engine	GF-S125	4HTAA4.3-G23	50	60	{"rated":{"kVA":125,"kW":100}}	{"rated":{"kVA":125,"kW":100}}	| GF-S125 | 125 | 100 | 4HTAA4.3-G23 | SY-A 274C
+DOI	minsun-motor	109	alternator	GF-S125	SY-A 274C	50	60	{"rated":{"kVA":125,"kW":100}}	{"rated":{"kVA":125,"kW":100}}	| GF-S125 | 125 | 100 | 4HTAA4.3-G23 | SY-A 274C
+DOI	minsun-motor	109	engine	GF-S150	6HTAA6.5-G22	50	60	{"rated":{"kVA":150,"kW":120}}	{"rated":{"kVA":150,"kW":120}}	| GF-S150 | 150 | 120 | 6HTAA6.5-G22 | SY-A 274E
+DOI	minsun-motor	109	alternator	GF-S150	SY-A 274E	50	60	{"rated":{"kVA":150,"kW":120}}	{"rated":{"kVA":150,"kW":120}}	| GF-S150 | 150 | 120 | 6HTAA6.5-G22 | SY-A 274E
+DOI	minsun-motor	109	engine	GF-S180	6HTAA6.5-G23	50	60	{"rated":{"kVA":180,"kW":144}}	{"rated":{"kVA":180,"kW":144}}	| GF-S180 | 180 | 144 | 6HTAA6.5-G23 | SY-A 274F
+DOI	minsun-motor	109	alternator	GF-S180	SY-A 274F	50	60	{"rated":{"kVA":180,"kW":144}}	{"rated":{"kVA":180,"kW":144}}	| GF-S180 | 180 | 144 | 6HTAA6.5-G23 | SY-A 274F
+DOI	minsun-motor	109	engine	GF-S200	6HTAA6.5-G23	50	60	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-S200 | 200 | 160 | 6HTAA6.5-G23 | SY-A 274G
+DOI	minsun-motor	109	alternator	GF-S200	SY-A 274G	50	60	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-S200 | 200 | 160 | 6HTAA6.5-G23 | SY-A 274G
+DOI	minsun-motor	109	engine	GF-S225	6DTAA8.9-G21	50	60	{"rated":{"kVA":225,"kW":180}}	{"rated":{"kVA":225,"kW":180}}	| GF-S225 | 225 | 180 | 6DTAA8.9-G21 | SY-A 274H
+DOI	minsun-motor	109	alternator	GF-S225	SY-A 274H	50	60	{"rated":{"kVA":225,"kW":180}}	{"rated":{"kVA":225,"kW":180}}	| GF-S225 | 225 | 180 | 6DTAA8.9-G21 | SY-A 274H
+DOI	minsun-motor	109	engine	GF-S250	6DTAA8.9-G24	50	60	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-S250 | 250 | 200 | 6DTAA8.9-G24 | SY-A 274J
+DOI	minsun-motor	109	alternator	GF-S250	SY-A 274J	50	60	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-S250 | 250 | 200 | 6DTAA8.9-G24 | SY-A 274J
+DOI	minsun-motor	109	engine	GF-S325	6ETAA11.8-G22	50	60	{"rated":{"kVA":325,"kW":260}}	{"rated":{"kVA":325,"kW":260}}	| GF-S325 | 325 | 260 | 6ETAA11.8-G22 | SY-A 314D
+DOI	minsun-motor	109	alternator	GF-S325	SY-A 314D	50	60	{"rated":{"kVA":325,"kW":260}}	{"rated":{"kVA":325,"kW":260}}	| GF-S325 | 325 | 260 | 6ETAA11.8-G22 | SY-A 314D
+DOI	minsun-motor	109	engine	GF-S375	6ETAA12.8-G22	50	60	{"rated":{"kVA":375,"kW":300}}	{"rated":{"kVA":375,"kW":300}}	| GF-S375 | 375 | 300 | 6ETAA12.8-G22 | SY-A 314E
+DOI	minsun-motor	109	alternator	GF-S375	SY-A 314E	50	60	{"rated":{"kVA":375,"kW":300}}	{"rated":{"kVA":375,"kW":300}}	| GF-S375 | 375 | 300 | 6ETAA12.8-G22 | SY-A 314E
+THEM	minsun-motor	109	engine	GF-S400	6ETAA12.8-G21		60		{"rated":{"kVA":400,"kW":320}}	| GF-S400 | 400 | 320 | 6ETAA12.8-G21 | SY-A 314F
+THEM	minsun-motor	109	alternator	GF-S400	SY-A 314F		60		{"rated":{"kVA":400,"kW":320}}	| GF-S400 | 400 | 320 | 6ETAA12.8-G21 | SY-A 314F
+DOI	minsun-motor	109	engine	GF-S450	6ETAA12.8-G310.1	50	60	{"rated":{"kVA":450,"kW":360}}	{"rated":{"kVA":450,"kW":360}}	| GF-S450 | 450 | 360 | 6ETAA12.8-G310.1 | SY-A 354C
+DOI	minsun-motor	109	alternator	GF-S450	SY-A 354C	50	60	{"rated":{"kVA":450,"kW":360}}	{"rated":{"kVA":450,"kW":360}}	| GF-S450 | 450 | 360 | 6ETAA12.8-G310.1 | SY-A 354C
+DOI	minsun-motor	109	engine	GF-S500	6ETAA12.8-G310.1	50	60	{"rated":{"kVA":500,"kW":400}}	{"rated":{"kVA":500,"kW":400}}	| GF-S500 | 500 | 400 | 6ETAA12.8-G310.1 | SY-A 354D
+DOI	minsun-motor	109	alternator	GF-S500	SY-A 354D	50	60	{"rated":{"kVA":500,"kW":400}}	{"rated":{"kVA":500,"kW":400}}	| GF-S500 | 500 | 400 | 6ETAA12.8-G310.1 | SY-A 354D
+DOI	minsun-motor	109	engine	GF-S550	6KTAA25-G311	50	60	{"rated":{"kVA":550,"kW":440}}	{"rated":{"kVA":550,"kW":440}}	| GF-S550 | 550 | 440 | 6KTAA25-G311 | SY-A 354ES
+DOI	minsun-motor	109	alternator	GF-S550	SY-A 354ES	50	60	{"rated":{"kVA":550,"kW":440}}	{"rated":{"kVA":550,"kW":440}}	| GF-S550 | 550 | 440 | 6KTAA25-G311 | SY-A 354ES
+DOI	minsun-motor	109	engine	GF-S625	6KTAA25-G310	50	60	{"rated":{"kVA":625,"kW":500}}	{"rated":{"kVA":625,"kW":500}}	| GF-S625 | 625 | 500 | 6KTAA25-G310 | SY-A 354E
+DOI	minsun-motor	109	alternator	GF-S625	SY-A 354E	50	60	{"rated":{"kVA":625,"kW":500}}	{"rated":{"kVA":625,"kW":500}}	| GF-S625 | 625 | 500 | 6KTAA25-G310 | SY-A 354E
+DOI	minsun-motor	109	engine	GF-S687.5	6KTAA25-G39	50	60	{"rated":{"kVA":687.5,"kW":550}}	{"rated":{"kVA":687.5,"kW":550}}	| GF-S687.5 | 687.5 | 550 | 6KTAA25-G39 | SY-A 354FS
+DOI	minsun-motor	109	alternator	GF-S687.5	SY-A 354FS	50	60	{"rated":{"kVA":687.5,"kW":550}}	{"rated":{"kVA":687.5,"kW":550}}	| GF-S687.5 | 687.5 | 550 | 6KTAA25-G39 | SY-A 354FS
+DOI	minsun-motor	109	engine	GF-S750	6KTAA25-G32.1	50	60	{"rated":{"kVA":750,"kW":600}}	{"rated":{"kVA":750,"kW":600}}	| GF-S750 | 750 | 600 | 6KTAA25-G32.1 | SY-A 354F
+DOI	minsun-motor	109	alternator	GF-S750	SY-A 354F	50	60	{"rated":{"kVA":750,"kW":600}}	{"rated":{"kVA":750,"kW":600}}	| GF-S750 | 750 | 600 | 6KTAA25-G32.1 | SY-A 354F
+DOI	minsun-motor	109	engine	GF-S800	6KTAA25-G31.1	50	60	{"rated":{"kVA":800,"kW":640}}	{"rated":{"kVA":800,"kW":640}}	| GF-S800 | 800 | 640 | 6KTAA25-G31.1 | SY-A 404C
+DOI	minsun-motor	109	alternator	GF-S800	SY-A 404C	50	60	{"rated":{"kVA":800,"kW":640}}	{"rated":{"kVA":800,"kW":640}}	| GF-S800 | 800 | 640 | 6KTAA25-G31.1 | SY-A 404C
+DOI	minsun-motor	111	engine	GF-P20	404A-22G1		50	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-P20 | 20 | 16 | 404A-22G1 | SY-A 184E
+DOI	minsun-motor	111	alternator	GF-P20	SY-A 184E		50	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-P20 | 20 | 16 | 404A-22G1 | SY-A 184E
+DOI	minsun-motor	111	engine	GF-P25	1103A-33G		50	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-P25 | 25 | 20 | 1103A-33G | SY-A 184E
+DOI	minsun-motor	111	alternator	GF-P25	SY-A 184E		50	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-P25 | 25 | 20 | 1103A-33G | SY-A 184E
+DOI	minsun-motor	111	engine	GF-P30	1103A-33G		50	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-P30 | 30 | 24 | 1103A-33G | SY-A 184G
+DOI	minsun-motor	111	alternator	GF-P30	SY-A 184G		50	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-P30 | 30 | 24 | 1103A-33G | SY-A 184G
+DOI	minsun-motor	111	engine	GF-P37.5	1103A-33TG1		50	null	null	| GF-P37.5 | 37.5 | 40 | 1103A-33TG1 | SY-A 184H
+DOI	minsun-motor	111	alternator	GF-P37.5	SY-A 184H		50	null	null	| GF-P37.5 | 37.5 | 40 | 1103A-33TG1 | SY-A 184H
+DOI	minsun-motor	111	engine	GF-P45	1103A-33TG1		50	{"rated":{"kVA":45,"kW":36}}	{"rated":{"kVA":45,"kW":36}}	| GF-P45 | 45 | 36 | 1103A-33TG1 | SY-A 224C
+DOI	minsun-motor	111	alternator	GF-P45	SY-A 224C		50	{"rated":{"kVA":45,"kW":36}}	{"rated":{"kVA":45,"kW":36}}	| GF-P45 | 45 | 36 | 1103A-33TG1 | SY-A 224C
+DOI	minsun-motor	111	engine	GF-P50	1104A-44TG1		50	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-P50 | 50 | 40 | 1104A-44TG1 | SY-A 224D
+DOI	minsun-motor	111	alternator	GF-P50	SY-A 224D		50	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-P50 | 50 | 40 | 1104A-44TG1 | SY-A 224D
+DOI	minsun-motor	111	engine	GF-P60	1104A-44TG1		50	{"rated":{"kVA":60,"kW":48}}	{"rated":{"kVA":60,"kW":48}}	| GF-P60 | 60 | 48 | 1104A-44TG1 | SY-A 224E
+DOI	minsun-motor	111	alternator	GF-P60	SY-A 224E		50	{"rated":{"kVA":60,"kW":48}}	{"rated":{"kVA":60,"kW":48}}	| GF-P60 | 60 | 48 | 1104A-44TG1 | SY-A 224E
+DOI	minsun-motor	112	engine	GF-P9	403D-11G		50	{"rated":{"kVA":9,"kW":7}}	{"rated":{"kVA":9,"kW":7}}	| GF-P9 | 9 | 7 | 403D-11G | SY-A 164B
+DOI	minsun-motor	112	alternator	GF-P9	SY-A 164B		50	{"rated":{"kVA":9,"kW":7}}	{"rated":{"kVA":9,"kW":7}}	| GF-P9 | 9 | 7 | 403D-11G | SY-A 164B
+DOI	minsun-motor	112	engine	GF-P12.5	403A-15G		50	{"rated":{"kVA":12.5,"kW":10}}	{"rated":{"kVA":12.5,"kW":10}}	| GF-P12.5 | 12.5 | 10 | 403A-15G | SY-A 164C
+DOI	minsun-motor	112	alternator	GF-P12.5	SY-A 164C		50	{"rated":{"kVA":12.5,"kW":10}}	{"rated":{"kVA":12.5,"kW":10}}	| GF-P12.5 | 12.5 | 10 | 403A-15G | SY-A 164C
+DOI	minsun-motor	112	engine	GF-P15	403A-15G2		50	{"rated":{"kVA":15,"kW":12}}	{"rated":{"kVA":15,"kW":12}}	| GF-P15 | 15 | 12 | 403A-15G2 | SY-A 164D
+DOI	minsun-motor	112	alternator	GF-P15	SY-A 164D		50	{"rated":{"kVA":15,"kW":12}}	{"rated":{"kVA":15,"kW":12}}	| GF-P15 | 15 | 12 | 403A-15G2 | SY-A 164D
+DOI	minsun-motor	112	engine	GF-P37.5	1103A-33TG1		50	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-P37.5 | 37.5 | 30 | 1103A-33TG1 | SY-A 184H
+DOI	minsun-motor	112	alternator	GF-P37.5	SY-A 184H		50	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-P37.5 | 37.5 | 30 | 1103A-33TG1 | SY-A 184H
+DOI	minsun-motor	112	engine	GF-P50	1103A-33TG1		50	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-P50 | 50 | 40 | 1103A-33TG1 | SY-A 224D
+DOI	minsun-motor	112	alternator	GF-P50	SY-A 224D		50	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-P50 | 50 | 40 | 1103A-33TG1 | SY-A 224D
+DOI	minsun-motor	112	engine	GF-P450	2506C-E15TAG1		50	{"rated":{"kVA":450,"kW":360}}	{"rated":{"kVA":450,"kW":360}}	| GF-P450 | 450 | 360 | 2506C-E15TAG1 | SY-A 354C
+DOI	minsun-motor	112	alternator	GF-P450	SY-A 354C		50	{"rated":{"kVA":450,"kW":360}}	{"rated":{"kVA":450,"kW":360}}	| GF-P450 | 450 | 360 | 2506C-E15TAG1 | SY-A 354C
+DOI	minsun-motor	112	engine	GF-P500	2506C-E15TAG2		50	{"rated":{"kVA":500,"kW":400}}	{"rated":{"kVA":500,"kW":400}}	| GF-P500 | 500 | 400 | 2506C-E15TAG2 | SY-A 354D
+DOI	minsun-motor	112	alternator	GF-P500	SY-A 354D		50	{"rated":{"kVA":500,"kW":400}}	{"rated":{"kVA":500,"kW":400}}	| GF-P500 | 500 | 400 | 2506C-E15TAG2 | SY-A 354D
+DOI	minsun-motor	112	engine	GF-P600	2806C-E18TAG1A		50	{"rated":{"kVA":600,"kW":480}}	{"rated":{"kVA":600,"kW":480}}	| GF-P600 | 600 | 480 | 2806C-E18TAG1A | SY-A 354E
+DOI	minsun-motor	112	alternator	GF-P600	SY-A 354E		50	{"rated":{"kVA":600,"kW":480}}	{"rated":{"kVA":600,"kW":480}}	| GF-P600 | 600 | 480 | 2806C-E18TAG1A | SY-A 354E
+DOI	minsun-motor	112	engine	GF-P750	4006-23TAG2A		50	{"rated":{"kVA":750,"kW":600}}	{"rated":{"kVA":750,"kW":600}}	| GF-P750 | 750 | 600 | 4006-23TAG2A | SY-A 354F
+DOI	minsun-motor	112	alternator	GF-P750	SY-A 354F		50	{"rated":{"kVA":750,"kW":600}}	{"rated":{"kVA":750,"kW":600}}	| GF-P750 | 750 | 600 | 4006-23TAG2A | SY-A 354F
+DOI	minsun-motor	112	engine	GF-P800	4006-23TAG3A		50	{"rated":{"kVA":800,"kW":640}}	{"rated":{"kVA":800,"kW":640}}	| GF-P800 | 800 | 640 | 4006-23TAG3A | SY-A 404C
+DOI	minsun-motor	112	alternator	GF-P800	SY-A 404C		50	{"rated":{"kVA":800,"kW":640}}	{"rated":{"kVA":800,"kW":640}}	| GF-P800 | 800 | 640 | 4006-23TAG3A | SY-A 404C
+DOI	minsun-motor	112	engine	GF-P1000	4008TAG2A		50	{"rated":{"kVA":1000,"kW":800}}	{"rated":{"kVA":1000,"kW":800}}	| GF-P1000 | 1000 | 800 | 4008TAG2A | SY-A 404E
+DOI	minsun-motor	112	alternator	GF-P1000	SY-A 404E		50	{"rated":{"kVA":1000,"kW":800}}	{"rated":{"kVA":1000,"kW":800}}	| GF-P1000 | 1000 | 800 | 4008TAG2A | SY-A 404E
+DOI	minsun-motor	112	engine	GF-P1250	4012-46TWG2A		50	{"rated":{"kVA":1250,"kW":1000}}	{"rated":{"kVA":1250,"kW":1000}}	| GF-P1250 | 1250 | 1000 | 4012-46TWG2A | SY-A 404G
+DOI	minsun-motor	112	alternator	GF-P1250	SY-A 404G		50	{"rated":{"kVA":1250,"kW":1000}}	{"rated":{"kVA":1250,"kW":1000}}	| GF-P1250 | 1250 | 1000 | 4012-46TWG2A | SY-A 404G
+DOI	minsun-motor	112	engine	GF-P10	403D-15G		60	{"rated":{"kW":10,"kVA":12.5}}	{"rated":{"kW":10,"kVA":12.5}}	| GF-P10 | 10 | 12.5 | 403D-15G | SY-A 164B
+DOI	minsun-motor	112	alternator	GF-P10	SY-A 164B		60	{"rated":{"kW":10,"kVA":12.5}}	{"rated":{"kW":10,"kVA":12.5}}	| GF-P10 | 10 | 12.5 | 403D-15G | SY-A 164B
+DOI	minsun-motor	112	engine	GF-P12	403D-15G		60	{"rated":{"kW":12,"kVA":15}}	{"rated":{"kW":12,"kVA":15}}	| GF-P12 | 12 | 15 | 403D-15G | SY-A 164C
+DOI	minsun-motor	112	alternator	GF-P12	SY-A 164C		60	{"rated":{"kW":12,"kVA":15}}	{"rated":{"kW":12,"kVA":15}}	| GF-P12 | 12 | 15 | 403D-15G | SY-A 164C
+DOI	minsun-motor	112	engine	GF-P15	403A-15G2		60	{"rated":{"kW":15,"kVA":18.75}}	{"rated":{"kW":15,"kVA":18.75}}	| GF-P15 | 15 | 18.75 | 403A-15G2 | SY-A 164D
+DOI	minsun-motor	112	alternator	GF-P15	SY-A 164D		60	{"rated":{"kW":15,"kVA":18.75}}	{"rated":{"kW":15,"kVA":18.75}}	| GF-P15 | 15 | 18.75 | 403A-15G2 | SY-A 164D
+DOI	minsun-motor	112	engine	GF-P20	404D-22G		60	{"rated":{"kW":20,"kVA":25}}	{"rated":{"kW":20,"kVA":25}}	| GF-P20 | 20 | 25 | 404D-22G | SY-A 184E
+DOI	minsun-motor	112	alternator	GF-P20	SY-A 184E		60	{"rated":{"kW":20,"kVA":25}}	{"rated":{"kW":20,"kVA":25}}	| GF-P20 | 20 | 25 | 404D-22G | SY-A 184E
+DOI	minsun-motor	112	engine	GF-P24	1103A-33G		60	{"rated":{"kW":24,"kVA":30}}	{"rated":{"kW":24,"kVA":30}}	| GF-P24 | 24 | 30 | 1103A-33G | SY-A 184F
+DOI	minsun-motor	112	alternator	GF-P24	SY-A 184F		60	{"rated":{"kW":24,"kVA":30}}	{"rated":{"kW":24,"kVA":30}}	| GF-P24 | 24 | 30 | 1103A-33G | SY-A 184F
+DOI	minsun-motor	112	engine	GF-P30	1103A-33G		60	{"rated":{"kW":30,"kVA":37.5}}	{"rated":{"kW":30,"kVA":37.5}}	| GF-P30 | 30 | 37.5 | 1103A-33G | SY-A 184G
+DOI	minsun-motor	112	alternator	GF-P30	SY-A 184G		60	{"rated":{"kW":30,"kVA":37.5}}	{"rated":{"kW":30,"kVA":37.5}}	| GF-P30 | 30 | 37.5 | 1103A-33G | SY-A 184G
+DOI	minsun-motor	112	engine	GF-P36	1103A-33TG1		60	{"rated":{"kW":36,"kVA":45}}	{"rated":{"kW":36,"kVA":45}}	| GF-P36 | 36 | 45 | 1103A-33TG1 | SY-A 224CS
+DOI	minsun-motor	112	alternator	GF-P36	SY-A 224CS		60	{"rated":{"kW":36,"kVA":45}}	{"rated":{"kW":36,"kVA":45}}	| GF-P36 | 36 | 45 | 1103A-33TG1 | SY-A 224CS
+DOI	minsun-motor	112	engine	GF-P40	1103A-33TG1		60	{"rated":{"kW":40,"kVA":50}}	{"rated":{"kW":40,"kVA":50}}	| GF-P40 | 40 | 50 | 1103A-33TG1 | SY-A 224C
+DOI	minsun-motor	112	alternator	GF-P40	SY-A 224C		60	{"rated":{"kW":40,"kVA":50}}	{"rated":{"kW":40,"kVA":50}}	| GF-P40 | 40 | 50 | 1103A-33TG1 | SY-A 224C
+DOI	minsun-motor	112	engine	GF-P50	1104A-44TG1		60	{"rated":{"kW":50,"kVA":62.5}}	{"rated":{"kW":50,"kVA":62.5}}	| GF-P50 | 50 | 62.5 | 1104A-44TG1 | SY-A 224D
+DOI	minsun-motor	112	alternator	GF-P50	SY-A 224D		60	{"rated":{"kW":50,"kVA":62.5}}	{"rated":{"kW":50,"kVA":62.5}}	| GF-P50 | 50 | 62.5 | 1104A-44TG1 | SY-A 224D
+DOI	minsun-motor	112	engine	GF-P64	1104A-44TG1		60	{"rated":{"kW":64,"kVA":80}}	{"rated":{"kW":64,"kVA":80}}	| GF-P64 | 64 | 80 | 1104A-44TG1 | SY-A 224F
+DOI	minsun-motor	112	alternator	GF-P64	SY-A 224F		60	{"rated":{"kW":64,"kVA":80}}	{"rated":{"kW":64,"kVA":80}}	| GF-P64 | 64 | 80 | 1104A-44TG1 | SY-A 224F
+DOI	minsun-motor	113	engine	GF-I15	JE493DB-04		50	{"rated":{"kVA":15,"kW":12}}	{"rated":{"kVA":15,"kW":12}}	| GF-I15 | 15 | 12 | JE493DB-04 | SY-A 164D
+DOI	minsun-motor	113	alternator	GF-I15	SY-A 164D		50	{"rated":{"kVA":15,"kW":12}}	{"rated":{"kVA":15,"kW":12}}	| GF-I15 | 15 | 12 | JE493DB-04 | SY-A 164D
+DOI	minsun-motor	113	engine	GF-I20	JE493DB-04		50	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-I20 | 20 | 16 | JE493DB-04 | SY-A 184ES
+DOI	minsun-motor	113	alternator	GF-I20	SY-A 184ES		50	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-I20 | 20 | 16 | JE493DB-04 | SY-A 184ES
+DOI	minsun-motor	113	engine	GF-I25	JE493DB-02		50	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-I25 | 25 | 20 | JE493DB-02 | SY-A 184EL
+DOI	minsun-motor	113	alternator	GF-I25	SY-A 184EL		50	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-I25 | 25 | 20 | JE493DB-02 | SY-A 184EL
+DOI	minsun-motor	113	engine	GF-I30	JE493ZDB-04		50	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-I30 | 30 | 24 | JE493ZDB-04 | SY-A 184G
+DOI	minsun-motor	113	alternator	GF-I30	SY-A 184G		50	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-I30 | 30 | 24 | JE493ZDB-04 | SY-A 184G
+DOI	minsun-motor	113	engine	GF-I37.5	JE493ZLDB-02		50	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-I37.5 | 37.5 | 30 | JE493ZLDB-02 | SY-A 184H
+DOI	minsun-motor	113	alternator	GF-I37.5	SY-A 184H		50	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-I37.5 | 37.5 | 30 | JE493ZLDB-02 | SY-A 184H
+DOI	minsun-motor	113	engine	GF-I50	JE493ZLDC-02		50	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-I50 | 50 | 40 | JE493ZLDC-02 | SY-A 224D
+DOI	minsun-motor	113	alternator	GF-I50	SY-A 224D		50	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-I50 | 50 | 40 | JE493ZLDC-02 | SY-A 224D
+DOI	minsun-motor	113	engine	GF-I20	JE493DB-03		60	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-I20 | 20 | 16 | JE493DB-03 | SY-A 184ES
+DOI	minsun-motor	113	alternator	GF-I20	SY-A 184ES		60	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-I20 | 20 | 16 | JE493DB-03 | SY-A 184ES
+DOI	minsun-motor	113	engine	GF-I25	JE493DB-03		60	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-I25 | 25 | 20 | JE493DB-03 | SY-A 184E
+DOI	minsun-motor	113	alternator	GF-I25	SY-A 184E		60	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-I25 | 25 | 20 | JE493DB-03 | SY-A 184E
+DOI	minsun-motor	113	engine	GF-I30	JE493DB-01		60	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-I30 | 30 | 24 | JE493DB-01 | SY-A 184F
+DOI	minsun-motor	113	alternator	GF-I30	SY-A 184F		60	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-I30 | 30 | 24 | JE493DB-01 | SY-A 184F
+DOI	minsun-motor	113	engine	GF-I37.5	JE493ZDB-03		60	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-I37.5 | 37.5 | 30 | JE493ZDB-03 | SY-A 184G
+DOI	minsun-motor	113	alternator	GF-I37.5	SY-A 184G		60	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-I37.5 | 37.5 | 30 | JE493ZDB-03 | SY-A 184G
+DOI	minsun-motor	113	engine	GF-I45	JE493ZLDB-01		60	{"rated":{"kVA":45,"kW":36}}	{"rated":{"kVA":45,"kW":36}}	| GF-I45 | 45 | 36 | JE493ZLDB-01 | SY-A 224C
+DOI	minsun-motor	113	alternator	GF-I45	SY-A 224C		60	{"rated":{"kVA":45,"kW":36}}	{"rated":{"kVA":45,"kW":36}}	| GF-I45 | 45 | 36 | JE493ZLDB-01 | SY-A 224C
+DOI	minsun-motor	113	engine	GF-I62.5	JE493ZLDC-01		60	{"rated":{"kVA":62.5,"kW":50}}	{"rated":{"kVA":62.5,"kW":50}}	| GF-I62.5 | 62.5 | 50 | JE493ZLDC-01 | SY-A 224D
+DOI	minsun-motor	113	alternator	GF-I62.5	SY-A 224D		60	{"rated":{"kVA":62.5,"kW":50}}	{"rated":{"kVA":62.5,"kW":50}}	| GF-I62.5 | 62.5 | 50 | JE493ZLDC-01 | SY-A 224D
+DOI	minsun-motor	114	engine	GF-F15	4DW81-23D		50	{"rated":{"kVA":15,"kW":12}}	{"rated":{"kVA":15,"kW":12}}	| GF-F15 | 15 | 12 | 4DW81-23D | SY-A 164D
+DOI	minsun-motor	114	alternator	GF-F15	SY-A 164D		50	{"rated":{"kVA":15,"kW":12}}	{"rated":{"kVA":15,"kW":12}}	| GF-F15 | 15 | 12 | 4DW81-23D | SY-A 164D
+DOI	minsun-motor	114	engine	GF-F20	4DW91-29D		50	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-F20 | 20 | 16 | 4DW91-29D | SY-A 184ES
+DOI	minsun-motor	114	alternator	GF-F20	SY-A 184ES		50	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-F20 | 20 | 16 | 4DW91-29D | SY-A 184ES
+DOI	minsun-motor	114	engine	GF-F25	4DW92-35D		50	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-F25 | 25 | 20 | 4DW92-35D | SY-A 184E
+DOI	minsun-motor	114	alternator	GF-F25	SY-A 184E		50	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-F25 | 25 | 20 | 4DW92-35D | SY-A 184E
+DOI	minsun-motor	114	engine	GF-F30	4DW92-39D		50	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-F30 | 30 | 24 | 4DW92-39D | SY-A 184G
+DOI	minsun-motor	114	alternator	GF-F30	SY-A 184G		50	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-F30 | 30 | 24 | 4DW92-39D | SY-A 184G
+DOI	minsun-motor	114	engine	GF-F38	4DX21-53D		50	{"rated":{"kVA":38,"kW":30}}	{"rated":{"kVA":38,"kW":30}}	| GF-F38 | 38 | 30 | 4DX21-53D | SY-A 184H
+DOI	minsun-motor	114	alternator	GF-F38	SY-A 184H		50	{"rated":{"kVA":38,"kW":30}}	{"rated":{"kVA":38,"kW":30}}	| GF-F38 | 38 | 30 | 4DX21-53D | SY-A 184H
+DOI	minsun-motor	114	engine	GF-F50	4DX22-65D		50	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-F50 | 50 | 40 | 4DX22-65D | SY-A 224D
+DOI	minsun-motor	114	alternator	GF-F50	SY-A 224D		50	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-F50 | 50 | 40 | 4DX22-65D | SY-A 224D
+DOI	minsun-motor	114	engine	GF-F60	4DX23-78D		50	{"rated":{"kVA":60,"kW":48}}	{"rated":{"kVA":60,"kW":48}}	| GF-F60 | 60 | 48 | 4DX23-78D | SY-A 224E
+DOI	minsun-motor	114	alternator	GF-F60	SY-A 224E		50	{"rated":{"kVA":60,"kW":48}}	{"rated":{"kVA":60,"kW":48}}	| GF-F60 | 60 | 48 | 4DX23-78D | SY-A 224E
+DOI	minsun-motor	114	engine	GF-F73	4110/125Z-09D		50	{"rated":{"kVA":73,"kW":58}}	{"rated":{"kVA":73,"kW":58}}	| GF-F73 | 73 | 58 | 4110/125Z-09D | SY-A 224F
+DOI	minsun-motor	114	alternator	GF-F73	SY-A 224F		50	{"rated":{"kVA":73,"kW":58}}	{"rated":{"kVA":73,"kW":58}}	| GF-F73 | 73 | 58 | 4110/125Z-09D | SY-A 224F
+DOI	minsun-motor	114	engine	GF-F80	CA4F2-12D		50	{"rated":{"kVA":80,"kW":68}}	{"rated":{"kVA":80,"kW":68}}	| GF-F80 | 80 | 68 | CA4F2-12D | SY-A 224G
+DOI	minsun-motor	114	alternator	GF-F80	SY-A 224G		50	{"rated":{"kVA":80,"kW":68}}	{"rated":{"kVA":80,"kW":68}}	| GF-F80 | 80 | 68 | CA4F2-12D | SY-A 224G
+DOI	minsun-motor	114	engine	GF-F100	6CDF2D-14D		50	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-F100 | 100 | 80 | 6CDF2D-14D | SY-A 274C
+DOI	minsun-motor	114	alternator	GF-F100	SY-A 274C		50	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-F100 | 100 | 80 | 6CDF2D-14D | SY-A 274C
+DOI	minsun-motor	114	engine	GF-F125	CA6DF2-17D		50	{"rated":{"kVA":125,"kW":100}}	{"rated":{"kVA":125,"kW":100}}	| GF-F125 | 125 | 100 | CA6DF2-17D | SY-A 274D
+DOI	minsun-motor	114	alternator	GF-F125	SY-A 274D		50	{"rated":{"kVA":125,"kW":100}}	{"rated":{"kVA":125,"kW":100}}	| GF-F125 | 125 | 100 | CA6DF2-17D | SY-A 274D
+DOI	minsun-motor	114	engine	GF-F150	CA6DF2-19D		50	{"rated":{"kVA":150,"kW":120}}	{"rated":{"kVA":150,"kW":120}}	| GF-F150 | 150 | 120 | CA6DF2-19D | SY-A 274F
+DOI	minsun-motor	114	alternator	GF-F150	SY-A 274F		50	{"rated":{"kVA":150,"kW":120}}	{"rated":{"kVA":150,"kW":120}}	| GF-F150 | 150 | 120 | CA6DF2-19D | SY-A 274F
+DOI	minsun-motor	114	engine	GF-F200	CA6DL1-24D		50	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-F200 | 200 | 160 | CA6DL1-24D | SY-A 274H
+DOI	minsun-motor	114	alternator	GF-F200	SY-A 274H		50	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-F200 | 200 | 160 | CA6DL1-24D | SY-A 274H
+DOI	minsun-motor	114	engine	GF-F225	CA6DL2-27D		50	{"rated":{"kVA":225,"kW":180}}	{"rated":{"kVA":225,"kW":180}}	| GF-F225 | 225 | 180 | CA6DL2-27D | SY-A 274J
+DOI	minsun-motor	114	alternator	GF-F225	SY-A 274J		50	{"rated":{"kVA":225,"kW":180}}	{"rated":{"kVA":225,"kW":180}}	| GF-F225 | 225 | 180 | CA6DL2-27D | SY-A 274J
+DOI	minsun-motor	114	engine	GF-F250	CA6DL2-30D		50	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-F250 | 250 | 200 | CA6DL2-30D | SY-A 274K
+DOI	minsun-motor	114	alternator	GF-F250	SY-A 274K		50	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-F250 | 250 | 200 | CA6DL2-30D | SY-A 274K
+DOI	minsun-motor	114	engine	GF-F313	CA6DM2J-39D		50	{"rated":{"kVA":313,"kW":250}}	{"rated":{"kVA":313,"kW":250}}	| GF-F313 | 313 | 250 | CA6DM2J-39D | SY-A 314D
+DOI	minsun-motor	114	alternator	GF-F313	SY-A 314D		50	{"rated":{"kVA":313,"kW":250}}	{"rated":{"kVA":313,"kW":250}}	| GF-F313 | 313 | 250 | CA6DM2J-39D | SY-A 314D
+DOI	minsun-motor	114	engine	GF-F375	CA6DM3J-48D		50	{"rated":{"kVA":375,"kW":300}}	{"rated":{"kVA":375,"kW":300}}	| GF-F375 | 375 | 300 | CA6DM3J-48D | SY-A 314F
+DOI	minsun-motor	114	alternator	GF-F375	SY-A 314F		50	{"rated":{"kVA":375,"kW":300}}	{"rated":{"kVA":375,"kW":300}}	| GF-F375 | 375 | 300 | CA6DM3J-48D | SY-A 314F
+DOI	minsun-motor	114	engine	GF-F12.5	4DW81-28D		60	{"rated":{"kVA":12.5,"kW":10}}	{"rated":{"kVA":12.5,"kW":10}}	| GF-F12.5 | 12.5 | 10 | 4DW81-28D | SY-A 164B
+DOI	minsun-motor	114	alternator	GF-F12.5	SY-A 164B		60	{"rated":{"kVA":12.5,"kW":10}}	{"rated":{"kVA":12.5,"kW":10}}	| GF-F12.5 | 12.5 | 10 | 4DW81-28D | SY-A 164B
+DOI	minsun-motor	114	engine	GF-F19	4DW81-28D		60	{"rated":{"kVA":19,"kW":15}}	{"rated":{"kVA":19,"kW":15}}	| GF-F19 | 19 | 15 | 4DW81-28D | SY-A 184ES
+DOI	minsun-motor	114	alternator	GF-F19	SY-A 184ES		60	{"rated":{"kVA":19,"kW":15}}	{"rated":{"kVA":19,"kW":15}}	| GF-F19 | 19 | 15 | 4DW81-28D | SY-A 184ES
+DOI	minsun-motor	114	engine	GF-F28	4DW91-38D		60	{"rated":{"kVA":28,"kW":22}}	{"rated":{"kVA":28,"kW":22}}	| GF-F28 | 28 | 22 | 4DW91-38D | SY-A 184E
+DOI	minsun-motor	114	alternator	GF-F28	SY-A 184E		60	{"rated":{"kVA":28,"kW":22}}	{"rated":{"kVA":28,"kW":22}}	| GF-F28 | 28 | 22 | 4DW91-38D | SY-A 184E
+DOI	minsun-motor	114	engine	GF-F32	4DW92-42D		60	{"rated":{"kVA":32,"kW":25}}	{"rated":{"kVA":32,"kW":25}}	| GF-F32 | 32 | 25 | 4DW92-42D | SY-A 184F
+DOI	minsun-motor	114	alternator	GF-F32	SY-A 184F		60	{"rated":{"kVA":32,"kW":25}}	{"rated":{"kVA":32,"kW":25}}	| GF-F32 | 32 | 25 | 4DW92-42D | SY-A 184F
+DOI	minsun-motor	114	engine	GF-F38	4DX21-53D		60	{"rated":{"kVA":38,"kW":30}}	{"rated":{"kVA":38,"kW":30}}	| GF-F38 | 38 | 30 | 4DX21-53D | SY-A 184G
+DOI	minsun-motor	114	alternator	GF-F38	SY-A 184G		60	{"rated":{"kVA":38,"kW":30}}	{"rated":{"kVA":38,"kW":30}}	| GF-F38 | 38 | 30 | 4DX21-53D | SY-A 184G
+DOI	minsun-motor	114	engine	GF-F45	4DX21-61D		60	{"rated":{"kVA":45,"kW":36}}	{"rated":{"kVA":45,"kW":36}}	| GF-F45 | 45 | 36 | 4DX21-61D | SY-A 224CS
+DOI	minsun-motor	114	alternator	GF-F45	SY-A 224CS		60	{"rated":{"kVA":45,"kW":36}}	{"rated":{"kVA":45,"kW":36}}	| GF-F45 | 45 | 36 | 4DX21-61D | SY-A 224CS
+DOI	minsun-motor	114	engine	GF-F50	4DX22-75D		60	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-F50 | 50 | 40 | 4DX22-75D | SY-A 224C
+DOI	minsun-motor	114	alternator	GF-F50	SY-A 224C		60	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-F50 | 50 | 40 | 4DX22-75D | SY-A 224C
+DOI	minsun-motor	114	engine	GF-F60	4DX23-82D		60	{"rated":{"kVA":60,"kW":48}}	{"rated":{"kVA":60,"kW":48}}	| GF-F60 | 60 | 48 | 4DX23-82D | SY-A 224D
+DOI	minsun-motor	114	alternator	GF-F60	SY-A 224D		60	{"rated":{"kVA":60,"kW":48}}	{"rated":{"kVA":60,"kW":48}}	| GF-F60 | 60 | 48 | 4DX23-82D | SY-A 224D
+DOI	minsun-motor	114	engine	GF-F80	4110/125Z-11D		60	{"rated":{"kVA":80,"kW":64}}	{"rated":{"kVA":80,"kW":64}}	| GF-F80 | 80 | 64 | 4110/125Z-11D | SY-A 224F
+DOI	minsun-motor	114	alternator	GF-F80	SY-A 224F		60	{"rated":{"kVA":80,"kW":64}}	{"rated":{"kVA":80,"kW":64}}	| GF-F80 | 80 | 64 | 4110/125Z-11D | SY-A 224F
+DOI	minsun-motor	114	engine	GF-F100	CA4DF2-14D		60	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-F100 | 100 | 80 | CA4DF2-14D | SY-A 274CS
+DOI	minsun-motor	114	alternator	GF-F100	SY-A 274CS		60	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-F100 | 100 | 80 | CA4DF2-14D | SY-A 274CS
+DOI	minsun-motor	114	engine	GF-F120	CA6DF2D-16D		60	{"rated":{"kVA":120,"kW":96}}	{"rated":{"kVA":120,"kW":96}}	| GF-F120 | 120 | 96 | CA6DF2D-16D | SY-A 274C
+DOI	minsun-motor	114	alternator	GF-F120	SY-A 274C		60	{"rated":{"kVA":120,"kW":96}}	{"rated":{"kVA":120,"kW":96}}	| GF-F120 | 120 | 96 | CA6DF2D-16D | SY-A 274C
+DOI	minsun-motor	114	engine	GF-F140	CA6DF2-18D		60	{"rated":{"kVA":140,"kW":112}}	{"rated":{"kVA":140,"kW":112}}	| GF-F140 | 140 | 112 | CA6DF2-18D | SY-A 274D
+DOI	minsun-motor	114	alternator	GF-F140	SY-A 274D		60	{"rated":{"kVA":140,"kW":112}}	{"rated":{"kVA":140,"kW":112}}	| GF-F140 | 140 | 112 | CA6DF2-18D | SY-A 274D
+DOI	minsun-motor	114	engine	GF-F160	CA6DF2-21D		60	{"rated":{"kVA":160,"kW":128}}	{"rated":{"kVA":160,"kW":128}}	| GF-F160 | 160 | 128 | CA6DF2-21D | SY-A 274E
+DOI	minsun-motor	114	alternator	GF-F160	SY-A 274E		60	{"rated":{"kVA":160,"kW":128}}	{"rated":{"kVA":160,"kW":128}}	| GF-F160 | 160 | 128 | CA6DF2-21D | SY-A 274E
+DOI	minsun-motor	114	engine	GF-F200	CA6DL1-27D		60	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-F200 | 200 | 160 | CA6DL1-27D | SY-A 274G
+DOI	minsun-motor	114	alternator	GF-F200	SY-A 274G		60	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-F200 | 200 | 160 | CA6DL1-27D | SY-A 274G
+DOI	minsun-motor	114	engine	GF-F250	CA6DL2-32D		60	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-F250 | 250 | 200 | CA6DL2-32D | SY-A 274J
+DOI	minsun-motor	114	alternator	GF-F250	SY-A 274J		60	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-F250 | 250 | 200 | CA6DL2-32D | SY-A 274J
+DOI	minsun-motor	114	engine	GF-F325	CA6DM2J-42D		60	{"rated":{"kVA":325,"kW":260}}	{"rated":{"kVA":325,"kW":260}}	| GF-F325 | 325 | 260 | CA6DM2J-42D | SY-A 314D
+DOI	minsun-motor	114	alternator	GF-F325	SY-A 314D		60	{"rated":{"kVA":325,"kW":260}}	{"rated":{"kVA":325,"kW":260}}	| GF-F325 | 325 | 260 | CA6DM2J-42D | SY-A 314D
+DOI	minsun-motor	114	engine	GF-F375	CA6DM3J-49D		60	{"rated":{"kVA":375,"kW":300}}	{"rated":{"kVA":375,"kW":300}}	| GF-F375 | 375 | 300 | CA6DM3J-49D | SY-A 314E
+DOI	minsun-motor	114	alternator	GF-F375	SY-A 314E		60	{"rated":{"kVA":375,"kW":300}}	{"rated":{"kVA":375,"kW":300}}	| GF-F375 | 375 | 300 | CA6DM3J-49D | SY-A 314E
+DOI	minsun-motor	115	engine	GF-R25	K4100D		50	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-R25 | 25 | 20 | K4100D | SY-A 184E
+DOI	minsun-motor	115	alternator	GF-R25	SY-A 184E		50	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-R25 | 25 | 20 | K4100D | SY-A 184E
+DOI	minsun-motor	115	engine	GF-R30	K4100D		50	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-R30 | 30 | 24 | K4100D | SY-A 184G
+DOI	minsun-motor	115	alternator	GF-R30	SY-A 184G		50	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-R30 | 30 | 24 | K4100D | SY-A 184G
+DOI	minsun-motor	115	engine	GF-R37.5	K4100ZD		50	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-R37.5 | 37.5 | 30 | K4100ZD | SY-A 184H
+DOI	minsun-motor	115	alternator	GF-R37.5	SY-A 184H		50	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-R37.5 | 37.5 | 30 | K4100ZD | SY-A 184H
+DOI	minsun-motor	115	engine	GF-R45	K4102ZD		50	{"rated":{"kVA":45,"kW":36}}	{"rated":{"kVA":45,"kW":36}}	| GF-R45 | 45 | 36 | K4102ZD | SY-A 224D
+DOI	minsun-motor	115	alternator	GF-R45	SY-A 224D		50	{"rated":{"kVA":45,"kW":36}}	{"rated":{"kVA":45,"kW":36}}	| GF-R45 | 45 | 36 | K4102ZD | SY-A 224D
+DOI	minsun-motor	115	engine	GF-R50	ZH4105ZD		50	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-R50 | 50 | 40 | ZH4105ZD | SY-A 224D
+DOI	minsun-motor	115	alternator	GF-R50	SY-A 224D		50	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-R50 | 50 | 40 | ZH4105ZD | SY-A 224D
+DOI	minsun-motor	115	engine	GF-R62.5	ZH4105ZD		50	{"rated":{"kVA":62.5,"kW":50}}	{"rated":{"kVA":62.5,"kW":50}}	| GF-R62.5 | 62.5 | 50 | ZH4105ZD | SY-A 224E
+DOI	minsun-motor	115	alternator	GF-R62.5	SY-A 224E		50	{"rated":{"kVA":62.5,"kW":50}}	{"rated":{"kVA":62.5,"kW":50}}	| GF-R62.5 | 62.5 | 50 | ZH4105ZD | SY-A 224E
+DOI	minsun-motor	115	engine	GF-R75	R4105ZLD		50	{"rated":{"kVA":75,"kW":60}}	{"rated":{"kVA":75,"kW":60}}	| GF-R75 | 75 | 60 | R4105ZLD | SY-A 224F
+DOI	minsun-motor	115	alternator	GF-R75	SY-A 224F		50	{"rated":{"kVA":75,"kW":60}}	{"rated":{"kVA":75,"kW":60}}	| GF-R75 | 75 | 60 | R4105ZLD | SY-A 224F
+DOI	minsun-motor	115	engine	GF-R100	R6105AZD		50	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-R100 | 100 | 80 | R6105AZD | SY-A 274C
+DOI	minsun-motor	115	alternator	GF-R100	SY-A 274C		50	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-R100 | 100 | 80 | R6105AZD | SY-A 274C
+DOI	minsun-motor	115	engine	GF-R125	R6105AZLD		50	{"rated":{"kVA":125,"kW":100}}	{"rated":{"kVA":125,"kW":100}}	| GF-R125 | 125 | 100 | R6105AZLD | SY-A 274D
+DOI	minsun-motor	115	alternator	GF-R125	SY-A 274D		50	{"rated":{"kVA":125,"kW":100}}	{"rated":{"kVA":125,"kW":100}}	| GF-R125 | 125 | 100 | R6105AZLD | SY-A 274D
+DOI	minsun-motor	115	engine	GF-R150	R6105IZLD		50	{"rated":{"kVA":150,"kW":120}}	{"rated":{"kVA":150,"kW":120}}	| GF-R150 | 150 | 120 | R6105IZLD | SY-A 274F
+DOI	minsun-motor	115	alternator	GF-R150	SY-A 274F		50	{"rated":{"kVA":150,"kW":120}}	{"rated":{"kVA":150,"kW":120}}	| GF-R150 | 150 | 120 | R6105IZLD | SY-A 274F
+DOI	minsun-motor	115	engine	GF-R187	R6110IZLD		50	{"rated":{"kVA":187.5,"kW":150}}	{"rated":{"kVA":187.5,"kW":150}}	| GF-R187 | 187.5 | 150 | R6110IZLD | SY-A 274G
+DOI	minsun-motor	115	alternator	GF-R187	SY-A 274G		50	{"rated":{"kVA":187.5,"kW":150}}	{"rated":{"kVA":187.5,"kW":150}}	| GF-R187 | 187.5 | 150 | R6110IZLD | SY-A 274G
+DOI	minsun-motor	115	engine	GF-R250	6126ZLD		50	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-R250 | 250 | 200 | 6126ZLD | SY-A 274K
+DOI	minsun-motor	115	alternator	GF-R250	SY-A 274K		50	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-R250 | 250 | 200 | 6126ZLD | SY-A 274K
+DOI	minsun-motor	115	engine	GF-R325	618ZLD		50	{"rated":{"kVA":325,"kW":260}}	{"rated":{"kVA":325,"kW":260}}	| GF-R325 | 325 | 260 | 618ZLD | SY-A 314D
+DOI	minsun-motor	115	alternator	GF-R325	SY-A 314D		50	{"rated":{"kVA":325,"kW":260}}	{"rated":{"kVA":325,"kW":260}}	| GF-R325 | 325 | 260 | 618ZLD | SY-A 314D
+DOI	minsun-motor	117	engine	GF-Y25	YC4V45Z-D20		50	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-Y25 | 25 | 20 | YC4V45Z-D20 | SY-A 184E
+DOI	minsun-motor	117	alternator	GF-Y25	SY-A 184E		50	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-Y25 | 25 | 20 | YC4V45Z-D20 | SY-A 184E
+DOI	minsun-motor	117	engine	GF-Y30	YC4V45Z-D20		50	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-Y30 | 30 | 24 | YC4V45Z-D20 | SY-A 184G
+DOI	minsun-motor	117	alternator	GF-Y30	SY-A 184G		50	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-Y30 | 30 | 24 | YC4V45Z-D20 | SY-A 184G
+DOI	minsun-motor	117	engine	GF-Y38	YC4V55Z-D20		50	{"rated":{"kVA":38,"kW":30}}	{"rated":{"kVA":38,"kW":30}}	| GF-Y38 | 38 | 30 | YC4V55Z-D20 | SY-A 184H
+DOI	minsun-motor	117	alternator	GF-Y38	SY-A 184H		50	{"rated":{"kVA":38,"kW":30}}	{"rated":{"kVA":38,"kW":30}}	| GF-Y38 | 38 | 30 | YC4V55Z-D20 | SY-A 184H
+DOI	minsun-motor	117	engine	GF-Y50	YC4D60-D21		50	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-Y50 | 50 | 40 | YC4D60-D21 | SY-A 224D
+DOI	minsun-motor	117	alternator	GF-Y50	SY-A 224D		50	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-Y50 | 50 | 40 | YC4D60-D21 | SY-A 224D
+DOI	minsun-motor	117	engine	GF-Y62.5	YC4D90Z-D21		50	{"rated":{"kVA":62.5,"kW":50}}	{"rated":{"kVA":62.5,"kW":50}}	| GF-Y62.5 | 62.5 | 50 | YC4D90Z-D21 | SY-A 224E
+DOI	minsun-motor	117	alternator	GF-Y62.5	SY-A 224E		50	{"rated":{"kVA":62.5,"kW":50}}	{"rated":{"kVA":62.5,"kW":50}}	| GF-Y62.5 | 62.5 | 50 | YC4D90Z-D21 | SY-A 224E
+DOI	minsun-motor	117	engine	GF-Y75	YC4A100Z-D20		50	{"rated":{"kVA":75,"kW":60}}	{"rated":{"kVA":75,"kW":60}}	| GF-Y75 | 75 | 60 | YC4A100Z-D20 | SY-A 224G
+DOI	minsun-motor	117	alternator	GF-Y75	SY-A 224G		50	{"rated":{"kVA":75,"kW":60}}	{"rated":{"kVA":75,"kW":60}}	| GF-Y75 | 75 | 60 | YC4A100Z-D20 | SY-A 224G
+DOI	minsun-motor	117	engine	GF-Y100	YC4A140L-D20		50	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-Y100 | 100 | 80 | YC4A140L-D20 | SY-A 274C
+DOI	minsun-motor	117	alternator	GF-Y100	SY-A 274C		50	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-Y100 | 100 | 80 | YC4A140L-D20 | SY-A 274C
+DOI	minsun-motor	117	engine	GF-Y125	YC6B180L-D20		50	{"rated":{"kVA":125,"kW":100}}	{"rated":{"kVA":125,"kW":100}}	| GF-Y125 | 125 | 100 | YC6B180L-D20 | SY-A 274D
+DOI	minsun-motor	117	alternator	GF-Y125	SY-A 274D		50	{"rated":{"kVA":125,"kW":100}}	{"rated":{"kVA":125,"kW":100}}	| GF-Y125 | 125 | 100 | YC6B180L-D20 | SY-A 274D
+DOI	minsun-motor	117	engine	GF-Y140	YC6B180L-D20		50	{"rated":{"kVA":140,"kW":112}}	{"rated":{"kVA":140,"kW":112}}	| GF-Y140 | 140 | 112 | YC6B180L-D20 | SY-A 274E
+DOI	minsun-motor	117	alternator	GF-Y140	SY-A 274E		50	{"rated":{"kVA":140,"kW":112}}	{"rated":{"kVA":140,"kW":112}}	| GF-Y140 | 140 | 112 | YC6B180L-D20 | SY-A 274E
+DOI	minsun-motor	117	engine	GF-Y160	YC6B205L-D20		50	{"rated":{"kVA":160,"kW":128}}	{"rated":{"kVA":160,"kW":128}}	| GF-Y160 | 160 | 128 | YC6B205L-D20 | SY-A 274F
+DOI	minsun-motor	117	alternator	GF-Y160	SY-A 274F		50	{"rated":{"kVA":160,"kW":128}}	{"rated":{"kVA":160,"kW":128}}	| GF-Y160 | 160 | 128 | YC6B205L-D20 | SY-A 274F
+DOI	minsun-motor	117	engine	GF-Y180	YC6G245L-D21		50	{"rated":{"kVA":180,"kW":144}}	{"rated":{"kVA":180,"kW":144}}	| GF-Y180 | 180 | 144 | YC6G245L-D21 | SY-A 274G
+DOI	minsun-motor	117	alternator	GF-Y180	SY-A 274G		50	{"rated":{"kVA":180,"kW":144}}	{"rated":{"kVA":180,"kW":144}}	| GF-Y180 | 180 | 144 | YC6G245L-D21 | SY-A 274G
+DOI	minsun-motor	117	engine	GF-Y200	YC6G245L-D21		50	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-Y200 | 200 | 160 | YC6G245L-D21 | SY-A 274H
+DOI	minsun-motor	117	alternator	GF-Y200	SY-A 274H		50	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-Y200 | 200 | 160 | YC6G245L-D21 | SY-A 274H
+DOI	minsun-motor	117	engine	GF-Y250	YC6MK350L-D20		50	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-Y250 | 250 | 200 | YC6MK350L-D20 | SY-A 274K
+DOI	minsun-motor	117	alternator	GF-Y250	SY-A 274K		50	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-Y250 | 250 | 200 | YC6MK350L-D20 | SY-A 274K
+DOI	minsun-motor	117	engine	GF-Y300	YC6MK420L-D20		50	{"rated":{"kVA":300,"kW":240}}	{"rated":{"kVA":300,"kW":240}}	| GF-Y300 | 300 | 240 | YC6MK420L-D20 | SY-A 314C
+DOI	minsun-motor	117	alternator	GF-Y300	SY-A 314C		50	{"rated":{"kVA":300,"kW":240}}	{"rated":{"kVA":300,"kW":240}}	| GF-Y300 | 300 | 240 | YC6MK420L-D20 | SY-A 314C
+DOI	minsun-motor	117	engine	GF-Y375	YC6MJ500L-D21		50	{"rated":{"kVA":375,"kW":300}}	{"rated":{"kVA":375,"kW":300}}	| GF-Y375 | 375 | 300 | YC6MJ500L-D21 | SY-A 314F
+DOI	minsun-motor	117	alternator	GF-Y375	SY-A 314F		50	{"rated":{"kVA":375,"kW":300}}	{"rated":{"kVA":375,"kW":300}}	| GF-Y375 | 375 | 300 | YC6MJ500L-D21 | SY-A 314F
+DOI	minsun-motor	117	engine	GF-Y450	YC6T600L-D22		50	{"rated":{"kVA":450,"kW":360}}	{"rated":{"kVA":450,"kW":360}}	| GF-Y450 | 450 | 360 | YC6T600L-D22 | SY-A 354C
+DOI	minsun-motor	117	alternator	GF-Y450	SY-A 354C		50	{"rated":{"kVA":450,"kW":360}}	{"rated":{"kVA":450,"kW":360}}	| GF-Y450 | 450 | 360 | YC6T600L-D22 | SY-A 354C
+DOI	minsun-motor	117	engine	GF-Y500	YC6T660L-D20		50	{"rated":{"kVA":500,"kW":400}}	{"rated":{"kVA":500,"kW":400}}	| GF-Y500 | 500 | 400 | YC6T660L-D20 | SY-A 354D
+DOI	minsun-motor	117	alternator	GF-Y500	SY-A 354D		50	{"rated":{"kVA":500,"kW":400}}	{"rated":{"kVA":500,"kW":400}}	| GF-Y500 | 500 | 400 | YC6T660L-D20 | SY-A 354D
+DOI	minsun-motor	117	engine	GF-Y550	YC6TD780-D31		50	{"rated":{"kVA":550,"kW":440}}	{"rated":{"kVA":550,"kW":440}}	| GF-Y550 | 550 | 440 | YC6TD780-D31 | SY-A 354E
+DOI	minsun-motor	117	alternator	GF-Y550	SY-A 354E		50	{"rated":{"kVA":550,"kW":440}}	{"rated":{"kVA":550,"kW":440}}	| GF-Y550 | 550 | 440 | YC6TD780-D31 | SY-A 354E
+DOI	minsun-motor	117	engine	GF-Y625	YC6TD840-D31		50	{"rated":{"kVA":625,"kW":500}}	{"rated":{"kVA":625,"kW":500}}	| GF-Y625 | 625 | 500 | YC6TD840-D31 | SY-A 354F
+DOI	minsun-motor	117	alternator	GF-Y625	SY-A 354F		50	{"rated":{"kVA":625,"kW":500}}	{"rated":{"kVA":625,"kW":500}}	| GF-Y625 | 625 | 500 | YC6TD840-D31 | SY-A 354F
+DOI	minsun-motor	117	engine	GF-Y687.5	YC6TD900-D31		50	{"rated":{"kVA":687.5,"kW":550}}	{"rated":{"kVA":687.5,"kW":550}}	| GF-Y687.5 | 687.5 | 550 | YC6TD900-D31 | SY-A 354F
+DOI	minsun-motor	117	alternator	GF-Y687.5	SY-A 354F		50	{"rated":{"kVA":687.5,"kW":550}}	{"rated":{"kVA":687.5,"kW":550}}	| GF-Y687.5 | 687.5 | 550 | YC6TD900-D31 | SY-A 354F
+DOI	minsun-motor	117	engine	GF-Y750	YC6TD1000-D30		50	{"rated":{"kVA":750,"kW":600}}	{"rated":{"kVA":750,"kW":600}}	| GF-Y750 | 750 | 600 | YC6TD1000-D30 | SY-A 354FS
+DOI	minsun-motor	117	alternator	GF-Y750	SY-A 354FS		50	{"rated":{"kVA":750,"kW":600}}	{"rated":{"kVA":750,"kW":600}}	| GF-Y750 | 750 | 600 | YC6TD1000-D30 | SY-A 354FS
+DOI	minsun-motor	117	engine	GF-Y800	YC6TH1070-D31		50	{"rated":{"kVA":800,"kW":640}}	{"rated":{"kVA":800,"kW":640}}	| GF-Y800 | 800 | 640 | YC6TH1070-D31 | SY-A 404C
+DOI	minsun-motor	117	alternator	GF-Y800	SY-A 404C		50	{"rated":{"kVA":800,"kW":640}}	{"rated":{"kVA":800,"kW":640}}	| GF-Y800 | 800 | 640 | YC6TH1070-D31 | SY-A 404C
+DOI	minsun-motor	117	engine	GF-Y900	YC6TH1220-D31		50	{"rated":{"kVA":900,"kW":720}}	{"rated":{"kVA":900,"kW":720}}	| GF-Y900 | 900 | 720 | YC6TH1220-D31 | SY-A 404D
+DOI	minsun-motor	117	alternator	GF-Y900	SY-A 404D		50	{"rated":{"kVA":900,"kW":720}}	{"rated":{"kVA":900,"kW":720}}	| GF-Y900 | 900 | 720 | YC6TH1220-D31 | SY-A 404D
+DOI	minsun-motor	117	engine	GF-Y1000	YC6C1320-D31		50	{"rated":{"kVA":1000,"kW":800}}	{"rated":{"kVA":1000,"kW":800}}	| GF-Y1000 | 1000 | 800 | YC6C1320-D31 | SY-A 404E
+DOI	minsun-motor	117	alternator	GF-Y1000	SY-A 404E		50	{"rated":{"kVA":1000,"kW":800}}	{"rated":{"kVA":1000,"kW":800}}	| GF-Y1000 | 1000 | 800 | YC6C1320-D31 | SY-A 404E
+DOI	minsun-motor	117	engine	GF-Y1125	YC6C1520-D31		50	{"rated":{"kVA":1125,"kW":900}}	{"rated":{"kVA":1125,"kW":900}}	| GF-Y1125 | 1125 | 900 | YC6C1520-D31 | SY-A 404F
+DOI	minsun-motor	117	alternator	GF-Y1125	SY-A 404F		50	{"rated":{"kVA":1125,"kW":900}}	{"rated":{"kVA":1125,"kW":900}}	| GF-Y1125 | 1125 | 900 | YC6C1520-D31 | SY-A 404F
+DOI	minsun-motor	117	engine	GF-Y1250	YC6C1660-D31		50	{"rated":{"kVA":1250,"kW":1000}}	{"rated":{"kVA":1250,"kW":1000}}	| GF-Y1250 | 1250 | 1000 | YC6C1660-D31 | SY-A 404G
+DOI	minsun-motor	117	alternator	GF-Y1250	SY-A 404G		50	{"rated":{"kVA":1250,"kW":1000}}	{"rated":{"kVA":1250,"kW":1000}}	| GF-Y1250 | 1250 | 1000 | YC6C1660-D31 | SY-A 404G
+DOI	minsun-motor	117	engine	GF-Y1375	YC12VTD1830-D30		50	{"rated":{"kVA":1375,"kW":1100}}	{"rated":{"kVA":1375,"kW":1100}}	| GF-Y1375 | 1375 | 1100 | YC12VTD1830-D30 | SY-A 404H
+DOI	minsun-motor	117	alternator	GF-Y1375	SY-A 404H		50	{"rated":{"kVA":1375,"kW":1100}}	{"rated":{"kVA":1375,"kW":1100}}	| GF-Y1375 | 1375 | 1100 | YC12VTD1830-D30 | SY-A 404H
+DOI	minsun-motor	117	engine	GF-Y1500	YC12VTD2000-D30		50	{"rated":{"kVA":1500,"kW":1200}}	{"rated":{"kVA":1500,"kW":1200}}	| GF-Y1500 | 1500 | 1200 | YC12VTD2000-D30 | SY-A 404K
+DOI	minsun-motor	117	alternator	GF-Y1500	SY-A 404K		50	{"rated":{"kVA":1500,"kW":1200}}	{"rated":{"kVA":1500,"kW":1200}}	| GF-Y1500 | 1500 | 1200 | YC12VTD2000-D30 | SY-A 404K
+DOI	minsun-motor	117	engine	GF-Y37.5	YC4D65-D20		60	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-Y37.5 | 37.5 | 30 | YC4D65-D20 | SY-A 184G
+DOI	minsun-motor	117	alternator	GF-Y37.5	SY-A 184G		60	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-Y37.5 | 37.5 | 30 | YC4D65-D20 | SY-A 184G
+DOI	minsun-motor	117	engine	GF-Y50	YC4D65-D20		60	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-Y50 | 50 | 40 | YC4D65-D20 | SY-A 224C
+DOI	minsun-motor	117	alternator	GF-Y50	SY-A 224C		60	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-Y50 | 50 | 40 | YC4D65-D20 | SY-A 224C
+DOI	minsun-motor	117	engine	GF-Y62.5	YC4D80Z-D20		60	{"rated":{"kVA":62.5,"kW":50}}	{"rated":{"kVA":62.5,"kW":50}}	| GF-Y62.5 | 62.5 | 50 | YC4D80Z-D20 | SY-A 224D
+DOI	minsun-motor	117	alternator	GF-Y62.5	SY-A 224D		60	{"rated":{"kVA":62.5,"kW":50}}	{"rated":{"kVA":62.5,"kW":50}}	| GF-Y62.5 | 62.5 | 50 | YC4D80Z-D20 | SY-A 224D
+DOI	minsun-motor	117	engine	GF-Y75	YC4D100Z-D20		60	{"rated":{"kVA":75,"kW":60}}	{"rated":{"kVA":75,"kW":60}}	| GF-Y75 | 75 | 60 | YC4D100Z-D20 | SY-A 224E
+DOI	minsun-motor	117	alternator	GF-Y75	SY-A 224E		60	{"rated":{"kVA":75,"kW":60}}	{"rated":{"kVA":75,"kW":60}}	| GF-Y75 | 75 | 60 | YC4D100Z-D20 | SY-A 224E
+DOI	minsun-motor	117	engine	GF-Y100	YC6B130Z-D20		60	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-Y100 | 100 | 80 | YC6B130Z-D20 | SY-A 224G
+DOI	minsun-motor	117	alternator	GF-Y100	SY-A 224G		60	{"rated":{"kVA":100,"kW":80}}	{"rated":{"kVA":100,"kW":80}}	| GF-Y100 | 100 | 80 | YC6B130Z-D20 | SY-A 224G
+DOI	minsun-motor	117	engine	GF-Y125	YC6B160Z-D20		60	{"rated":{"kVA":125,"kW":100}}	{"rated":{"kVA":125,"kW":100}}	| GF-Y125 | 125 | 100 | YC6B160Z-D20 | SY-A 274C
+DOI	minsun-motor	117	alternator	GF-Y125	SY-A 274C		60	{"rated":{"kVA":125,"kW":100}}	{"rated":{"kVA":125,"kW":100}}	| GF-Y125 | 125 | 100 | YC6B160Z-D20 | SY-A 274C
+DOI	minsun-motor	117	engine	GF-Y150	YC6B210L-D20		60	{"rated":{"kVA":150,"kW":120}}	{"rated":{"kVA":150,"kW":120}}	| GF-Y150 | 150 | 120 | YC6B210L-D20 | SY-A 274E
+DOI	minsun-motor	117	alternator	GF-Y150	SY-A 274E		60	{"rated":{"kVA":150,"kW":120}}	{"rated":{"kVA":150,"kW":120}}	| GF-Y150 | 150 | 120 | YC6B210L-D20 | SY-A 274E
+DOI	minsun-motor	117	engine	GF-Y180	YC6A245L-D20		60	{"rated":{"kVA":180,"kW":144}}	{"rated":{"kVA":180,"kW":144}}	| GF-Y180 | 180 | 144 | YC6A245L-D20 | SY-A 274F
+DOI	minsun-motor	117	alternator	GF-Y180	SY-A 274F		60	{"rated":{"kVA":180,"kW":144}}	{"rated":{"kVA":180,"kW":144}}	| GF-Y180 | 180 | 144 | YC6A245L-D20 | SY-A 274F
+DOI	minsun-motor	117	engine	GF-Y200	YC6A245L-D20		60	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-Y200 | 200 | 160 | YC6A245L-D20 | SY-A 274G
+DOI	minsun-motor	117	alternator	GF-Y200	SY-A 274G		60	{"rated":{"kVA":200,"kW":160}}	{"rated":{"kVA":200,"kW":160}}	| GF-Y200 | 200 | 160 | YC6A245L-D20 | SY-A 274G
+DOI	minsun-motor	117	engine	GF-Y225	YC6MK360L-D20		60	{"rated":{"kVA":225,"kW":180}}	{"rated":{"kVA":225,"kW":180}}	| GF-Y225 | 225 | 180 | YC6MK360L-D20 | SY-A 274H
+DOI	minsun-motor	117	alternator	GF-Y225	SY-A 274H		60	{"rated":{"kVA":225,"kW":180}}	{"rated":{"kVA":225,"kW":180}}	| GF-Y225 | 225 | 180 | YC6MK360L-D20 | SY-A 274H
+DOI	minsun-motor	117	engine	GF-Y250	YC6MK360L-D20		60	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-Y250 | 250 | 200 | YC6MK360L-D20 | SY-A 274J
+DOI	minsun-motor	117	alternator	GF-Y250	SY-A 274J		60	{"rated":{"kVA":250,"kW":200}}	{"rated":{"kVA":250,"kW":200}}	| GF-Y250 | 250 | 200 | YC6MK360L-D20 | SY-A 274J
+DOI	minsun-motor	117	engine	GF-Y312.5	YC6MK420L-D21		60	{"rated":{"kVA":312.5,"kW":250}}	{"rated":{"kVA":312.5,"kW":250}}	| GF-Y312.5 | 312.5 | 250 | YC6MK420L-D21 | SY-A 314D
+DOI	minsun-motor	117	alternator	GF-Y312.5	SY-A 314D		60	{"rated":{"kVA":312.5,"kW":250}}	{"rated":{"kVA":312.5,"kW":250}}	| GF-Y312.5 | 312.5 | 250 | YC6MK420L-D21 | SY-A 314D
+DOI	minsun-motor	117	engine	GF-Y375	YC6MJ515L-D22		60	{"rated":{"kVA":375,"kW":300}}	{"rated":{"kVA":375,"kW":300}}	| GF-Y375 | 375 | 300 | YC6MJ515L-D22 | SY-A 314E
+DOI	minsun-motor	117	alternator	GF-Y375	SY-A 314E		60	{"rated":{"kVA":375,"kW":300}}	{"rated":{"kVA":375,"kW":300}}	| GF-Y375 | 375 | 300 | YC6MJ515L-D22 | SY-A 314E
+DOI	minsun-motor	117	engine	GF-Y400	YC6MJ515L-D22		60	{"rated":{"kVA":400,"kW":320}}	{"rated":{"kVA":400,"kW":320}}	| GF-Y400 | 400 | 320 | YC6MJ515L-D22 | SY-A 314F
+DOI	minsun-motor	117	alternator	GF-Y400	SY-A 314F		60	{"rated":{"kVA":400,"kW":320}}	{"rated":{"kVA":400,"kW":320}}	| GF-Y400 | 400 | 320 | YC6MJ515L-D22 | SY-A 314F
+DOI	minsun-motor	117	engine	GF-Y450	YC6T660L-D21		60	{"rated":{"kVA":450,"kW":360}}	{"rated":{"kVA":450,"kW":360}}	| GF-Y450 | 450 | 360 | YC6T660L-D21 | SY-A 354C
+DOI	minsun-motor	117	alternator	GF-Y450	SY-A 354C		60	{"rated":{"kVA":450,"kW":360}}	{"rated":{"kVA":450,"kW":360}}	| GF-Y450 | 450 | 360 | YC6T660L-D21 | SY-A 354C
+DOI	minsun-motor	117	engine	GF-Y500	YC6T660L-D21		60	{"rated":{"kVA":500,"kW":400}}	{"rated":{"kVA":500,"kW":400}}	| GF-Y500 | 500 | 400 | YC6T660L-D21 | SY-A 354D
+DOI	minsun-motor	117	alternator	GF-Y500	SY-A 354D		60	{"rated":{"kVA":500,"kW":400}}	{"rated":{"kVA":500,"kW":400}}	| GF-Y500 | 500 | 400 | YC6T660L-D21 | SY-A 354D
+DOI	minsun-motor	117	engine	GF-Y625	YC6TD840-D32		60	{"rated":{"kVA":625,"kW":500}}	{"rated":{"kVA":625,"kW":500}}	| GF-Y625 | 625 | 500 | YC6TD840-D32 | SY-A 354E
+DOI	minsun-motor	117	alternator	GF-Y625	SY-A 354E		60	{"rated":{"kVA":625,"kW":500}}	{"rated":{"kVA":625,"kW":500}}	| GF-Y625 | 625 | 500 | YC6TD840-D32 | SY-A 354E
+DOI	minsun-motor	117	engine	GF-Y687.5	YC6TD940-D32		60	{"rated":{"kVA":687.5,"kW":550}}	{"rated":{"kVA":687.5,"kW":550}}	| GF-Y687.5 | 687.5 | 550 | YC6TD940-D32 | SY-A 354FS
+DOI	minsun-motor	117	alternator	GF-Y687.5	SY-A 354FS		60	{"rated":{"kVA":687.5,"kW":550}}	{"rated":{"kVA":687.5,"kW":550}}	| GF-Y687.5 | 687.5 | 550 | YC6TD940-D32 | SY-A 354FS
+DOI	minsun-motor	117	engine	GF-Y750	YC6TD1020-D32		60	{"rated":{"kVA":750,"kW":600}}	{"rated":{"kVA":750,"kW":600}}	| GF-Y750 | 750 | 600 | YC6TD1020-D32 | SY-A 354F
+DOI	minsun-motor	117	alternator	GF-Y750	SY-A 354F		60	{"rated":{"kVA":750,"kW":600}}	{"rated":{"kVA":750,"kW":600}}	| GF-Y750 | 750 | 600 | YC6TD1020-D32 | SY-A 354F
+DOI	minsun-motor	117	engine	GF-Y800	YC6TH1070-D33		60	{"rated":{"kVA":800,"kW":640}}	{"rated":{"kVA":800,"kW":640}}	| GF-Y800 | 800 | 640 | YC6TH1070-D33 | SY-A 404C
+DOI	minsun-motor	117	alternator	GF-Y800	SY-A 404C		60	{"rated":{"kVA":800,"kW":640}}	{"rated":{"kVA":800,"kW":640}}	| GF-Y800 | 800 | 640 | YC6TH1070-D33 | SY-A 404C
+DOI	minsun-motor	117	engine	GF-Y900	YC6TH1220-D33		60	{"rated":{"kVA":900,"kW":720}}	{"rated":{"kVA":900,"kW":720}}	| GF-Y900 | 900 | 720 | YC6TH1220-D33 | SY-A 404D
+DOI	minsun-motor	117	alternator	GF-Y900	SY-A 404D		60	{"rated":{"kVA":900,"kW":720}}	{"rated":{"kVA":900,"kW":720}}	| GF-Y900 | 900 | 720 | YC6TH1220-D33 | SY-A 404D
+DOI	minsun-motor	117	engine	GF-Y1000	YC6TH1350-D33		60	{"rated":{"kVA":1000,"kW":800}}	{"rated":{"kVA":1000,"kW":800}}	| GF-Y1000 | 1000 | 800 | YC6TH1350-D33 | SY-A 404E
+DOI	minsun-motor	117	alternator	GF-Y1000	SY-A 404E		60	{"rated":{"kVA":1000,"kW":800}}	{"rated":{"kVA":1000,"kW":800}}	| GF-Y1000 | 1000 | 800 | YC6TH1350-D33 | SY-A 404E
+DOI	minsun-motor	117	engine	GF-Y1125	YC12VTD1500-D32		60	{"rated":{"kVA":1125,"kW":900}}	{"rated":{"kVA":1125,"kW":900}}	| GF-Y1125 | 1125 | 900 | YC12VTD1500-D32 | SY-A 404F
+DOI	minsun-motor	117	alternator	GF-Y1125	SY-A 404F		60	{"rated":{"kVA":1125,"kW":900}}	{"rated":{"kVA":1125,"kW":900}}	| GF-Y1125 | 1125 | 900 | YC12VTD1500-D32 | SY-A 404F
+DOI	minsun-motor	117	engine	GF-Y1250	YC12VTD1680-D32		60	{"rated":{"kVA":1250,"kW":1000}}	{"rated":{"kVA":1250,"kW":1000}}	| GF-Y1250 | 1250 | 1000 | YC12VTD1680-D32 | SY-A 404G
+DOI	minsun-motor	117	alternator	GF-Y1250	SY-A 404G		60	{"rated":{"kVA":1250,"kW":1000}}	{"rated":{"kVA":1250,"kW":1000}}	| GF-Y1250 | 1250 | 1000 | YC12VTD1680-D32 | SY-A 404G
+DOI	minsun-motor	117	engine	GF-Y1375	YC12VTD1860-D32		60	{"rated":{"kVA":1375,"kW":1100}}	{"rated":{"kVA":1375,"kW":1100}}	| GF-Y1375 | 1375 | 1100 | YC12VTD1860-D32 | SY-A 404H
+DOI	minsun-motor	117	alternator	GF-Y1375	SY-A 404H		60	{"rated":{"kVA":1375,"kW":1100}}	{"rated":{"kVA":1375,"kW":1100}}	| GF-Y1375 | 1375 | 1100 | YC12VTD1860-D32 | SY-A 404H
+DOI	minsun-motor	117	engine	GF-Y1500	YC12VTD2070-D32		60	{"rated":{"kVA":1500,"kW":1200}}	{"rated":{"kVA":1500,"kW":1200}}	| GF-Y1500 | 1500 | 1200 | YC12VTD2070-D32 | SY-A 404J
+DOI	minsun-motor	117	alternator	GF-Y1500	SY-A 404J		60	{"rated":{"kVA":1500,"kW":1200}}	{"rated":{"kVA":1500,"kW":1200}}	| GF-Y1500 | 1500 | 1200 | YC12VTD2070-D32 | SY-A 404J
+DOI	minsun-motor	117	engine	GF-Y1700	YC16VTD2270-D32		60	{"rated":{"kVA":1700,"kW":1360}}	{"rated":{"kVA":1700,"kW":1360}}	| GF-Y1700 | 1700 | 1360 | YC16VTD2270-D32 | SY-A 454D
+DOI	minsun-motor	117	alternator	GF-Y1700	SY-A 454D		60	{"rated":{"kVA":1700,"kW":1360}}	{"rated":{"kVA":1700,"kW":1360}}	| GF-Y1700 | 1700 | 1360 | YC16VTD2270-D32 | SY-A 454D
+DOI	minsun-motor	117	engine	GF-Y1875	YC16VTD2510-D32		60	{"rated":{"kVA":1875,"kW":1500}}	{"rated":{"kVA":1875,"kW":1500}}	| GF-Y1875 | 1875 | 1500 | YC16VTD2510-D32 | SY-A 454E
+DOI	minsun-motor	117	alternator	GF-Y1875	SY-A 454E		60	{"rated":{"kVA":1875,"kW":1500}}	{"rated":{"kVA":1875,"kW":1500}}	| GF-Y1875 | 1875 | 1500 | YC16VTD2510-D32 | SY-A 454E
+DOI	minsun-motor	117	engine	GF-Y2062	YC16VTD2700-D32		60	{"rated":{"kVA":2062,"kW":1650}}	{"rated":{"kVA":2062,"kW":1650}}	| GF-Y2062 | 2062 | 1650 | YC16VTD2700-D32 | SY-A 454F
+DOI	minsun-motor	117	alternator	GF-Y2062	SY-A 454F		60	{"rated":{"kVA":2062,"kW":1650}}	{"rated":{"kVA":2062,"kW":1650}}	| GF-Y2062 | 2062 | 1650 | YC16VTD2700-D32 | SY-A 454F
+DOI	minsun-motor	118	engine	GF-Y10	YD385D		50	{"rated":{"kVA":10,"kW":8}}	{"rated":{"kVA":10,"kW":8}}	| GF-Y10 | 10 | 8 | YD385D | SY-A 164B
+DOI	minsun-motor	118	alternator	GF-Y10	SY-A 164B		50	{"rated":{"kVA":10,"kW":8}}	{"rated":{"kVA":10,"kW":8}}	| GF-Y10 | 10 | 8 | YD385D | SY-A 164B
+DOI	minsun-motor	118	engine	GF-Y12.5	YD480D		50	{"rated":{"kVA":12.5,"kW":10}}	{"rated":{"kVA":12.5,"kW":10}}	| GF-Y12.5 | 12.5 | 10 | YD480D | SY-A 164C
+DOI	minsun-motor	118	alternator	GF-Y12.5	SY-A 164C		50	{"rated":{"kVA":12.5,"kW":10}}	{"rated":{"kVA":12.5,"kW":10}}	| GF-Y12.5 | 12.5 | 10 | YD480D | SY-A 164C
+DOI	minsun-motor	118	engine	GF-Y15	YD485D		50	{"rated":{"kVA":15,"kW":12}}	{"rated":{"kVA":15,"kW":12}}	| GF-Y15 | 15 | 12 | YD485D | SY-A 164D
+DOI	minsun-motor	118	alternator	GF-Y15	SY-A 164D		50	{"rated":{"kVA":15,"kW":12}}	{"rated":{"kVA":15,"kW":12}}	| GF-Y15 | 15 | 12 | YD485D | SY-A 164D
+DOI	minsun-motor	118	engine	GF-Y20	YND490D		50	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-Y20 | 20 | 16 | YND490D | SY-A 184ES
+DOI	minsun-motor	118	alternator	GF-Y20	SY-A 184ES		50	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-Y20 | 20 | 16 | YND490D | SY-A 184ES
+DOI	minsun-motor	118	engine	GF-Y25	Y490D		50	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-Y25 | 25 | 20 | Y490D | SY-A 184EL
+DOI	minsun-motor	118	alternator	GF-Y25	SY-A 184EL		50	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-Y25 | 25 | 20 | Y490D | SY-A 184EL
+DOI	minsun-motor	118	engine	GF-Y30	Y4100D		50	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-Y30 | 30 | 24 | Y4100D | SY-A 184G
+DOI	minsun-motor	118	alternator	GF-Y30	SY-A 184G		50	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-Y30 | 30 | 24 | Y4100D | SY-A 184G
+DOI	minsun-motor	118	engine	GF-Y37.5	Y4105D		50	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-Y37.5 | 37.5 | 30 | Y4105D | SY-A 184H
+DOI	minsun-motor	118	alternator	GF-Y37.5	SY-A 184H		50	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-Y37.5 | 37.5 | 30 | Y4105D | SY-A 184H
+DOI	minsun-motor	118	engine	GF-Y50	Y4102ZLD		50	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-Y50 | 50 | 40 | Y4102ZLD | SY-A 224D
+DOI	minsun-motor	118	alternator	GF-Y50	SY-A 224D		50	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-Y50 | 50 | 40 | Y4102ZLD | SY-A 224D
+DOI	minsun-motor	118	engine	GF-Y60	Y4105ZLD		50	{"rated":{"kVA":60,"kW":48}}	{"rated":{"kVA":60,"kW":48}}	| GF-Y60 | 60 | 48 | Y4105ZLD | SY-A 224E
+DOI	minsun-motor	118	alternator	GF-Y60	SY-A 224E		50	{"rated":{"kVA":60,"kW":48}}	{"rated":{"kVA":60,"kW":48}}	| GF-Y60 | 60 | 48 | Y4105ZLD | SY-A 224E
+DOI	minsun-motor	118	engine	GF-Y70	YD4EZLD		50	{"rated":{"kVA":70,"kW":56}}	{"rated":{"kVA":70,"kW":56}}	| GF-Y70 | 70 | 56 | YD4EZLD | SY-A 224F
+DOI	minsun-motor	118	alternator	GF-Y70	SY-A 224F		50	{"rated":{"kVA":70,"kW":56}}	{"rated":{"kVA":70,"kW":56}}	| GF-Y70 | 70 | 56 | YD4EZLD | SY-A 224F
+DOI	minsun-motor	118	engine	GF-Y80	Y4110ZLD		50	{"rated":{"kVA":80,"kW":64}}	{"rated":{"kVA":80,"kW":64}}	| GF-Y80 | 80 | 64 | Y4110ZLD | SY-A 224G
+DOI	minsun-motor	118	alternator	GF-Y80	SY-A 224G		50	{"rated":{"kVA":80,"kW":64}}	{"rated":{"kVA":80,"kW":64}}	| GF-Y80 | 80 | 64 | Y4110ZLD | SY-A 224G
+DOI	minsun-motor	118	engine	GF-Y10	YD380D		60	{"rated":{"kVA":10,"kW":8}}	{"rated":{"kVA":10,"kW":8}}	| GF-Y10 | 10 | 8 | YD380D | SY-A 164A
+DOI	minsun-motor	118	alternator	GF-Y10	SY-A 164A		60	{"rated":{"kVA":10,"kW":8}}	{"rated":{"kVA":10,"kW":8}}	| GF-Y10 | 10 | 8 | YD380D | SY-A 164A
+DOI	minsun-motor	118	engine	GF-Y12.5	YD385D		60	{"rated":{"kVA":12.5,"kW":10}}	{"rated":{"kVA":12.5,"kW":10}}	| GF-Y12.5 | 12.5 | 10 | YD385D | SY-A 164B
+DOI	minsun-motor	118	alternator	GF-Y12.5	SY-A 164B		60	{"rated":{"kVA":12.5,"kW":10}}	{"rated":{"kVA":12.5,"kW":10}}	| GF-Y12.5 | 12.5 | 10 | YD385D | SY-A 164B
+DOI	minsun-motor	118	engine	GF-Y15	YD480D		60	{"rated":{"kVA":15,"kW":12}}	{"rated":{"kVA":15,"kW":12}}	| GF-Y15 | 15 | 12 | YD480D | SY-A 164C
+DOI	minsun-motor	118	alternator	GF-Y15	SY-A 164C		60	{"rated":{"kVA":15,"kW":12}}	{"rated":{"kVA":15,"kW":12}}	| GF-Y15 | 15 | 12 | YD480D | SY-A 164C
+DOI	minsun-motor	118	engine	GF-Y20	YND485D		60	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-Y20 | 20 | 16 | YND485D | SY-A 184ES
+DOI	minsun-motor	118	alternator	GF-Y20	SY-A 184ES		60	{"rated":{"kVA":20,"kW":16}}	{"rated":{"kVA":20,"kW":16}}	| GF-Y20 | 20 | 16 | YND485D | SY-A 184ES
+DOI	minsun-motor	118	engine	GF-Y25	YND490D		60	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-Y25 | 25 | 20 | YND490D | SY-A 184E
+DOI	minsun-motor	118	alternator	GF-Y25	SY-A 184E		60	{"rated":{"kVA":25,"kW":20}}	{"rated":{"kVA":25,"kW":20}}	| GF-Y25 | 25 | 20 | YND490D | SY-A 184E
+DOI	minsun-motor	118	engine	GF-Y30	Y495D		60	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-Y30 | 30 | 24 | Y495D | SY-A 184F
+DOI	minsun-motor	118	alternator	GF-Y30	SY-A 184F		60	{"rated":{"kVA":30,"kW":24}}	{"rated":{"kVA":30,"kW":24}}	| GF-Y30 | 30 | 24 | Y495D | SY-A 184F
+DOI	minsun-motor	118	engine	GF-Y37.5	Y4102D		60	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-Y37.5 | 37.5 | 30 | Y4102D | SY-A 184G
+DOI	minsun-motor	118	alternator	GF-Y37.5	SY-A 184G		60	{"rated":{"kVA":37.5,"kW":30}}	{"rated":{"kVA":37.5,"kW":30}}	| GF-Y37.5 | 37.5 | 30 | Y4102D | SY-A 184G
+DOI	minsun-motor	118	engine	GF-Y50	Y4105D		60	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-Y50 | 50 | 40 | Y4105D | SY-A 224C
+DOI	minsun-motor	118	alternator	GF-Y50	SY-A 224C		60	{"rated":{"kVA":50,"kW":40}}	{"rated":{"kVA":50,"kW":40}}	| GF-Y50 | 50 | 40 | Y4105D | SY-A 224C
+DOI	minsun-motor	118	engine	GF-Y62.5	Y4105ZLD		60	{"rated":{"kVA":62.5,"kW":50}}	{"rated":{"kVA":62.5,"kW":50}}	| GF-Y62.5 | 62.5 | 50 | Y4105ZLD | SY-A 224D
+DOI	minsun-motor	118	alternator	GF-Y62.5	SY-A 224D		60	{"rated":{"kVA":62.5,"kW":50}}	{"rated":{"kVA":62.5,"kW":50}}	| GF-Y62.5 | 62.5 | 50 | Y4105ZLD | SY-A 224D
+DOI	minsun-motor	118	engine	GF-Y72.5	YD4EZLD		60	{"rated":{"kVA":72.5,"kW":58}}	{"rated":{"kVA":72.5,"kW":58}}	| GF-Y72.5 | 72.5 | 58 | YD4EZLD | SY-A 224E
+DOI	minsun-motor	118	alternator	GF-Y72.5	SY-A 224E		60	{"rated":{"kVA":72.5,"kW":58}}	{"rated":{"kVA":72.5,"kW":58}}	| GF-Y72.5 | 72.5 | 58 | YD4EZLD | SY-A 224E
+DOI	minsun-motor	118	engine	GF-Y85	Y4110ZLD		60	{"rated":{"kVA":85,"kW":68}}	{"rated":{"kVA":85,"kW":68}}	| GF-Y85 | 85 | 68 | Y4110ZLD | SY-A 224F
+DOI	minsun-motor	118	alternator	GF-Y85	SY-A 224F		60	{"rated":{"kVA":85,"kW":68}}	{"rated":{"kVA":85,"kW":68}}	| GF-Y85 | 85 | 68 | Y4110ZLD | SY-A 224F
+DOI	rise-power	110	engine	RDL28	D226B-3D		50	{"prime":{"kVA":35,"kW":28},"standby":{"kVA":38.5,"kW":30.8}}	{"prime":{"kVA":35,"kW":28},"standby":{"kVA":38.5,"kW":30.8}}	| RDL28 | 28/35 | 30.8/38.5 | D226B-3D | LSA43.2S1 | 1650×760×1350 | 2500×1000×1
+DOI	rise-power	110	alternator	RDL28	LSA43.2S1		50	{"prime":{"kVA":35,"kW":28},"standby":{"kVA":38.5,"kW":30.8}}	{"prime":{"kVA":35,"kW":28},"standby":{"kVA":38.5,"kW":30.8}}	| RDL28 | 28/35 | 30.8/38.5 | D226B-3D | LSA43.2S1 | 1650×760×1350 | 2500×1000×1
+DOI	rise-power	110	engine	RDL40	TD226B-3D		50	{"prime":{"kVA":50,"kW":40},"standby":{"kVA":55,"kW":44}}	{"prime":{"kVA":50,"kW":40},"standby":{"kVA":55,"kW":44}}	| RDL40 | 40/50 | 44/55 | TD226B-3D | LSA43.2S35 | 1650×760×1350 | 2500×1000×150
+DOI	rise-power	110	alternator	RDL40	LSA43.2S35		50	{"prime":{"kVA":50,"kW":40},"standby":{"kVA":55,"kW":44}}	{"prime":{"kVA":50,"kW":40},"standby":{"kVA":55,"kW":44}}	| RDL40 | 40/50 | 44/55 | TD226B-3D | LSA43.2S35 | 1650×760×1350 | 2500×1000×150
+DOI	rise-power	110	engine	RDL54	TD226B-4D		50	{"prime":{"kVA":68,"kW":54.4},"standby":{"kVA":75,"kW":59.8}}	{"prime":{"kVA":68,"kW":54.4},"standby":{"kVA":75,"kW":59.8}}	| RDL54 | 54.4/68 | 59.8/75 | TD226B-4D | LSA43.2L68 | 2000×760×1400 | 2650×1000
+DOI	rise-power	110	alternator	RDL54	LSA43.2L68		50	{"prime":{"kVA":68,"kW":54.4},"standby":{"kVA":75,"kW":59.8}}	{"prime":{"kVA":68,"kW":54.4},"standby":{"kVA":75,"kW":59.8}}	| RDL54 | 54.4/68 | 59.8/75 | TD226B-4D | LSA43.2L68 | 2000×760×1400 | 2650×1000
+DOI	rise-power	110	engine	RDL80	TD226B-6D		50	{"prime":{"kVA":100,"kW":80},"standby":{"kVA":110,"kW":88}}	{"prime":{"kVA":100,"kW":80},"standby":{"kVA":110,"kW":88}}	| RDL80 | 80/100 | 88/110 | TD226B-6D | LSA44.2S75 | 2200×800×1500 | 2900×1080×1
+DOI	rise-power	110	alternator	RDL80	LSA44.2S75		50	{"prime":{"kVA":100,"kW":80},"standby":{"kVA":110,"kW":88}}	{"prime":{"kVA":100,"kW":80},"standby":{"kVA":110,"kW":88}}	| RDL80 | 80/100 | 88/110 | TD226B-6D | LSA44.2S75 | 2200×800×1500 | 2900×1080×1
+DOI	rise-power	110	engine	RDL100	TBD226B-6D		50	{"prime":{"kVA":135,"kW":108},"standby":{"kVA":149,"kW":118.8}}	{"prime":{"kVA":135,"kW":108},"standby":{"kVA":149,"kW":118.8}}	| RDL100 | 108/135 | 118.8/149 | TBD226B-6D | LSA44.2S75 | 2300×800×1550 | 3200×
+DOI	rise-power	110	alternator	RDL100	LSA44.2S75		50	{"prime":{"kVA":135,"kW":108},"standby":{"kVA":149,"kW":118.8}}	{"prime":{"kVA":135,"kW":108},"standby":{"kVA":149,"kW":118.8}}	| RDL100 | 108/135 | 118.8/149 | TBD226B-6D | LSA44.2S75 | 2300×800×1550 | 3200×
+DOI	rise-power	110	engine	RDL120	TBD226B-6D5		50	{"prime":{"kVA":150,"kW":120},"standby":{"kVA":165,"kW":132}}	{"prime":{"kVA":150,"kW":120},"standby":{"kVA":165,"kW":132}}	| RDL120 | 120/150 | 132/165 | TBD226B-6D5 | LSA44.2M95 | 2400×800×1550 | 3200×1
+DOI	rise-power	110	alternator	RDL120	LSA44.2M95		50	{"prime":{"kVA":150,"kW":120},"standby":{"kVA":165,"kW":132}}	{"prime":{"kVA":150,"kW":120},"standby":{"kVA":165,"kW":132}}	| RDL120 | 120/150 | 132/165 | TBD226B-6D5 | LSA44.2M95 | 2400×800×1550 | 3200×1
+DOI	rise-power	110	engine	RDL32-60	D226B-3D		60	{"prime":{"kVA":40,"kW":32},"standby":{"kVA":44,"kW":35.2}}	{"prime":{"kVA":40,"kW":32},"standby":{"kVA":44,"kW":35.2}}	| RDL32-60 | 32/40 | 35.2/44 | D226B-3D | LSA43.2S1 | 1650×760×1350 | 2500×1000×
+DOI	rise-power	110	alternator	RDL32-60	LSA43.2S1		60	{"prime":{"kVA":40,"kW":32},"standby":{"kVA":44,"kW":35.2}}	{"prime":{"kVA":40,"kW":32},"standby":{"kVA":44,"kW":35.2}}	| RDL32-60 | 32/40 | 35.2/44 | D226B-3D | LSA43.2S1 | 1650×760×1350 | 2500×1000×
+DOI	rise-power	110	engine	RDL44-60	TD226B-3D		60	{"prime":{"kVA":56,"kW":44.8},"standby":{"kVA":61.6,"kW":49.2}}	{"prime":{"kVA":56,"kW":44.8},"standby":{"kVA":61.6,"kW":49.2}}	| RDL44-60 | 44.8/56 | 49.2/61.6 | TD226B-3D | LSA43.2S35 | 1650×760×1350 | 2500
+DOI	rise-power	110	alternator	RDL44-60	LSA43.2S35		60	{"prime":{"kVA":56,"kW":44.8},"standby":{"kVA":61.6,"kW":49.2}}	{"prime":{"kVA":56,"kW":44.8},"standby":{"kVA":61.6,"kW":49.2}}	| RDL44-60 | 44.8/56 | 49.2/61.6 | TD226B-3D | LSA43.2S35 | 1650×760×1350 | 2500
+DOI	rise-power	110	engine	RDL64-60	TD226B-4D		60	{"prime":{"kVA":80,"kW":64},"standby":{"kVA":88,"kW":70.4}}	{"prime":{"kVA":80,"kW":64},"standby":{"kVA":88,"kW":70.4}}	| RDL64-60 | 64/80 | 70.4/88 | TD226B-4D | LSA43.2L8 | 2000×760×1400 | 2650×1000
+DOI	rise-power	110	alternator	RDL64-60	LSA43.2L8		60	{"prime":{"kVA":80,"kW":64},"standby":{"kVA":88,"kW":70.4}}	{"prime":{"kVA":80,"kW":64},"standby":{"kVA":88,"kW":70.4}}	| RDL64-60 | 64/80 | 70.4/88 | TD226B-4D | LSA43.2L8 | 2000×760×1400 | 2650×1000
+DOI	rise-power	110	engine	RDL94-60	TD226B-6D		60	{"prime":{"kVA":118,"kW":94.4},"standby":{"kVA":130,"kW":104}}	{"prime":{"kVA":118,"kW":94.4},"standby":{"kVA":130,"kW":104}}	| RDL94-60 | 94.4/118 | 104/130 | TD226B-6D | LSA44.2VS45 | 2200×800×1500 | 2900
+DOI	rise-power	110	alternator	RDL94-60	LSA44.2VS45		60	{"prime":{"kVA":118,"kW":94.4},"standby":{"kVA":130,"kW":104}}	{"prime":{"kVA":118,"kW":94.4},"standby":{"kVA":130,"kW":104}}	| RDL94-60 | 94.4/118 | 104/130 | TD226B-6D | LSA44.2VS45 | 2200×800×1500 | 2900
+DOI	rise-power	110	engine	RDL120-60	TBD226B-6D		60	{"prime":{"kVA":152,"kW":121.6},"standby":{"kVA":167.2,"kW":133.7}}	{"prime":{"kVA":152,"kW":121.6},"standby":{"kVA":167.2,"kW":133.7}}	| RDL120-60 | 121.6/152 | 133.7/167.2 | TBD226B-6D | LSA44.2M95 | 2300×800×1550 
+DOI	rise-power	110	alternator	RDL120-60	LSA44.2M95		60	{"prime":{"kVA":152,"kW":121.6},"standby":{"kVA":167.2,"kW":133.7}}	{"prime":{"kVA":152,"kW":121.6},"standby":{"kVA":167.2,"kW":133.7}}	| RDL120-60 | 121.6/152 | 133.7/167.2 | TBD226B-6D | LSA44.2M95 | 2300×800×1550 
+DOI	acepow-fuan	101	alternator	APYD-20	BC184E		50	{"rated":{"kW":16,"kVA":20},"standby":{"kW":17.6,"kVA":22}}	{"rated":{"kW":16,"kVA":20},"standby":{"kW":17.6,"kVA":22}}	| APYD-20 | 16 | 17.6 | 20 | 22 | BC184E | 18
+DOI	acepow-fuan	113	alternator	APYD-12	BC164D		50	{"rated":{"kW":12,"kVA":15},"standby":{"kW":13.2,"kVA":16.5}}	{"rated":{"kW":12,"kVA":15},"standby":{"kW":13.2,"kVA":16.5}}	| APYD-12 | 12 | 13.2 | 15.0 | 16.5 | BC164D | 12.8
