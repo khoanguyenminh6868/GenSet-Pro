@@ -1855,7 +1855,10 @@ export function hintsOf(text, extra = "", sizing = null) {
   // (E-TVCS → Kubota) → only that make (rule 1, candidates / check / rankConfigs); written with "hoặc tương đương" → that
   // make counts as named (points, no filter: Khoa câu 3); a controller term (PowerCommand, EMCP…) → that controller,
   // the engine make untouched (rule 5).
-  const trait = ET.filterOf(t), oemBan = oemBanOf(t);
+  // The ban on an OEM set of a tender of several sizes: of the size whose lines (or the lines common to every size) state it
+  // (soát #1525 L4), not of every size.
+  const oemText = sizing?.sizes?.length > 1 ? sizeTextOf(text, sizing.size, sizing.sizes)?.all ?? t : t;
+  const trait = ET.filterOf(t), oemBan = oemBanOf(oemText);
   const engineMakes = names(CAT.ENGINE_BRANDS);
   for (const m of [trait.engineMake, ...trait.unused.filter((u) => u.equivalent && u.at === "engine").map((u) => u.makeName)]) if (m && !engineMakes.includes(m)) engineMakes.push(m);
   return { engineMakes, trait, altMakes: names(CAT.ALT_BRANDS), ctrlMakes: ctrl, ctrlModels: CAT.controllersIn(t).filter((c) => c.model).map((c) => CAT.keyOf(c.model)),
@@ -7208,9 +7211,14 @@ export function syncCheck(sync, fam, makers = [], models = {}) {
   // (they buy SmartGen / Deep Sea…), so an engine of another make leaves it at most 1 part (2026-11-06: a Doosan set of
   // a Fujian assembler with no alternator or controller named ranked first as "unclear").
   const ownMax = parts.includes("alternator") && !fam.alternator ? 1 : 0;
-  if (byMaker && !makers.some((m) => m.fam) && fam.engine && ownMax < need) {
+  // The engine's make counts only when the clause asks the engine (soát #1525 L1: "đầu phát + BĐK" was not met with a known
+  // engine and unclear with an unknown one, for the same supplier, alternator and controller); the note names only the parts
+  // the clause asks (L2).
+  const asksEngine = parts.includes("engine");
+  if (byMaker && !makers.some((m) => m.fam) && (asksEngine ? fam.engine : true) && ownMax < need) {
     const who = [...new Set(makers.map((m) => m.name))].slice(0, 3).join(" / ");
-    return { ...out, status: "not_met", note: `Code ghi: tổ máy do xưởng lắp ráp ${who} làm; động cơ ${fam.engine} không phải của xưởng và xưởng lắp ráp không tự làm bộ điều khiển, nên tối đa ${ownMax}/${parts.length} bộ phận là của hãng tổ máy.` };
+    const not = [asksEngine && fam.engine ? `động cơ ${fam.engine} không phải của xưởng` : "", parts.includes("controller") ? "xưởng lắp ráp không tự làm bộ điều khiển" : "", parts.includes("alternator") && fam.alternator ? `đầu phát ${fam.alternator} không phải của xưởng` : ""].filter(Boolean);
+    return { ...out, status: "not_met", note: `Code ghi: tổ máy do xưởng lắp ráp ${who} làm; ${not.join(" và ") || "xưởng lắp ráp không tự làm các bộ phận này"}, nên tối đa ${ownMax}/${parts.length} bộ phận là của hãng tổ máy.` };
   }
   if (byMaker && byMaker.n + unknown < need) {
     const who = [...new Set(makers.map((m) => m.fam || m.name))].slice(0, 3).join(" / ");
@@ -7239,7 +7247,9 @@ export function syncRowVerdict(sync, oem, { e, a = null, s = null, ctl = [], alt
   const out = { off: false, why: [] }, cut = (q) => { q = String(q || ""); return q.length > 140 ? `${q.slice(0, 140)}…` : q; };
   if (sync) {
     const v = syncCheck(sync, fam, maker && !unsure ? [{ name: who, fam: gm }] : []);
-    if (v.status === "not_met") { out.off = true; out.why.push(`trái câu đồng bộ thương hiệu HSMT${sync.quote ? ` "${cut(sync.quote)}"` : ""}: ${v.note.replace(/^Code ghi: /, "")} Xếp sau.`); }
+    // Every row of a merged requirement (brandSyncOf `rows`, soát #1525 L2), not its first only.
+    const said = sync.rows?.length > 1 ? sync.rows.map(cut).join(" ‖ ") : cut(sync.quote);
+    if (v.status === "not_met") { out.off = true; out.why.push(`trái câu đồng bộ thương hiệu HSMT${said ? ` "${said}"` : ""}: ${v.note.replace(/^Code ghi: /, "")} Xếp sau.`); }
     else if (unsure) out.why.push(`đồng bộ thương hiệu cần xác nhận (hồ sơ ${who} mang tên hãng ${supplierFamily(s, true)}, chưa rõ là chính hãng hay xưởng lắp ráp)`);
     else if (v.status === "unclear") out.why.push(`đồng bộ thương hiệu cần xác nhận: ${v.note.replace(/^Code ghi: /, "")}`);
   }

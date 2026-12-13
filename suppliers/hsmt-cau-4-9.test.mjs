@@ -108,3 +108,38 @@ test("(4) IB2600194231: the three parts 'được sản xuất và bảo hành b
   // A condition wrapped over lines ("nếu …") stays a condition (IB2400218348 HSMT)
   assert.equal(syncOf(["      + Hồ sơ chứng nhận xuất xứ (CO), chất lượng (CQ) của cả tổ máy, nếu hãng", "sản xuất máy phát điện và các hãng sản xuất các bộ phận chính của máy phát điện", "(động cơ, đầu phát, bảng điều khiển) cùng một hãng sản xuất. Hoặc"]), null);
 });
+
+// Soát #1525 / #1553 (nghiem-thu/soat-1525-1553.md, nhánh dieu-phoi) L1, L2, L4.
+test("L1: an assembler's row is judged alike whatever its engine's make when the clause does not ask the engine", () => {
+  const sync = { need: 2, parts: ["alternator", "controller"], quote: "Đầu phát và bộ điều khiển cùng một hãng sản xuất" };
+  const s = { country: "CN", role: "genset_oem", names: { en: "Xx Power Equipment Co" } };
+  const known = C.syncRowVerdict(sync, null, { e: { make: "Perkins", model: "1106A-70TAG4" }, a: null, s, ctl: [] });
+  const unknown = C.syncRowVerdict(sync, null, { e: { make: "", model: "X123" }, a: null, s, ctl: [] });
+  assert.equal(known.off, unknown.off);
+  assert.equal(known.off, true);
+  // L2: the reason names only the parts the clause asks
+  assert.doesNotMatch(known.why.join(" "), /động cơ/);
+  assert.match(known.why.join(" "), /bộ điều khiển/);
+  // the clause asks the engine: its make still counts, both ways
+  const e3 = { need: 3, parts: ["engine", "alternator", "controller"], quote: "Động cơ, đầu phát, bộ điều khiển cùng một hãng" };
+  assert.equal(C.syncRowVerdict(e3, null, { e: { make: "Perkins", model: "1106A-70TAG4" }, s, ctl: [] }).off, true);
+  assert.match(C.syncRowVerdict(e3, null, { e: { make: "Perkins", model: "1106A-70TAG4" }, s, ctl: [] }).why.join(" "), /động cơ \S+ không phải của xưởng/);
+});
+
+test("L2: the reason quotes every row of a merged requirement", () => {
+  const sync = BP.brandSyncOf(["Động cơ: Hãng: cùng được sản xuất bởi nhà sản xuất tổ máy", "Đầu phát: Hãng: cùng được sản xuất bởi nhà sản xuất tổ máy"].join("\n"));
+  assert.equal(sync.rows.length, 2);
+  const v = C.syncRowVerdict(sync, null, { e: { make: "Perkins", model: "1106A-70TAG4" }, a: { make: "Stamford", model: "UCI274C" }, s: { country: "CN", role: "genset_oem", names: { en: "Xx Power" } }, ctl: [] });
+  assert.equal(v.off, true);
+  assert.match(v.why[0], /Động cơ: Hãng.*‖.*Đầu phát: Hãng/);
+});
+
+test("L4: the OEM ban of a tender of several sizes is of the size that states it", () => {
+  const t = ["Máy 500 kVA: Công suất liên tục ≥ 500 kVA", "Máy 500 kVA: Tính đồng bộ: tổ máy lắp ráp OEM không được chấp nhận", "Máy 30 kVA: Công suất liên tục ≥ 30 kVA", "Máy 30 kVA: Động cơ: 4 kỳ"].join("\n");
+  const sizes = C.sizesOf(["500 kVA, 30 kVA"], "Máy 500 kVA và 30 kVA");
+  assert.equal(sizes.length, 2);
+  const of = (kva) => C.hintsOf(t, "", { size: sizes.find((s) => s.kva === kva), sizes }).oemBan;
+  assert.ok(of(500));
+  assert.equal(of(30), undefined);
+  assert.ok(C.hintsOf(t).oemBan);
+});
