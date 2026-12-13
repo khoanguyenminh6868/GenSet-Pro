@@ -125,7 +125,86 @@ export async function getRendered(url) {
     return { html: await page.content(), url: page.url() };
   } finally { await page.close().catch(() => {}); }
 }
+// ---- NHÁNH THỬ thu-cao/dot6 (web-dot-6, 13/12/2026), KHÔNG merge: lịch sự theo brief điều phối ----
+// robots.txt (nhóm Chrome / Mozilla, không có thì "*"), ≥ 1,5 s giữa hai yêu cầu cùng host (Crawl-delay nếu lớn hơn,
+// trần 10 s); 401 / 403 / 429 / TLS / CAPTCHA / trang đăng nhập → DỪNG cả host (không hỏi thêm gì), ghi dòng "POLITE";
+// địa chỉ robots cấm → lỗi "robots.txt cấm" (bảng cũ giữ). Không vào wincogen.com.
+const POLITE_GAP = 1500, robotsCache = new Map(), lastHit = new Map(), stoppedHosts = new Map();
+const polHost = (u) => { try { return new URL(u).hostname.replace(/^www\.|^m\./, ""); } catch { return ""; } };
+const CAPTCHA_RE = /captcha|cf-chl|challenge-platform|verify you are human|are you a robot|attention required|安全验证|滑动验证|人机验证/i;
+const LOGIN_RE = /(^|\/)(login|signin|sign-in|member\/login|passport)(\/|\.|\?|$)/i;
+async function robotsOf(u) {
+  const o = new URL(u).origin;
+  if (robotsCache.has(o)) return robotsCache.get(o);
+  let txt = "", status = 0;
+  try { await politeWait(o + "/robots.txt", 0); const r = await fetch(o + "/robots.txt", { headers: { "User-Agent": UA }, redirect: "follow", signal: AbortSignal.timeout(20000) }); status = r.status; if (r.ok) txt = await r.text(); } catch { status = -1; }
+  const groups = []; let cur = null, lastUA = false;
+  for (const raw of txt.split(/\r?\n/)) {
+    const l = raw.replace(/#.*/, "").trim(); const m = l.match(/^([a-z-]+)\s*:\s*(.*)$/i); if (!m) continue;
+    const k = m[1].toLowerCase(), v = m[2].trim();
+    if (k === "user-agent") { if (!lastUA) groups.push((cur = { agents: [], rules: [], delay: 0 })); cur.agents.push(v.toLowerCase()); lastUA = true; continue; }
+    lastUA = false;
+    if (!cur) continue;
+    if (k === "disallow" && v) cur.rules.push([false, v]);
+    else if (k === "allow" && v) cur.rules.push([true, v]);
+    else if (k === "crawl-delay") cur.delay = Number(v) || 0;
+  }
+  const g = groups.find((x) => x.agents.some((a) => a !== "*" && /chrome|mozilla/.test(a))) || groups.find((x) => x.agents.includes("*")) || { rules: [], delay: 0 };
+  const rec = { status, rules: g.rules, delay: Math.min(10, g.delay || 0) };
+  robotsCache.set(o, rec);
+  console.log(`POLITE robots ${o} status=${status} rules=${rec.rules.length} crawlDelay=${rec.delay}`);
+  return rec;
+}
+const ruleRe = (p) => new RegExp("^" + p.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, ".*").replace(/\\\$$/, "$"));
+async function robotsAllow(u) {
+  const r = await robotsOf(u), { pathname, search } = new URL(u), p = pathname + search;
+  let best = null;
+  for (const [a, pre] of r.rules) if (ruleRe(pre).test(p) && (!best || pre.length > best[1].length || (pre.length === best[1].length && a))) best = [a, pre];
+  return !best || best[0];
+}
+async function politeWait(u, delay) {
+  const o = new URL(u).origin, gap = Math.max(POLITE_GAP, (delay || 0) * 1000), d = (lastHit.get(o) || 0) + gap - Date.now();
+  if (d > 0) await new Promise((r) => setTimeout(r, d));
+  lastHit.set(o, Date.now());
+}
+const politeStop = (u, why) => { const h = polHost(u); if (!stoppedHosts.has(h)) { stoppedHosts.set(h, why); console.log(`POLITE DỪNG ${h}: ${why} (${u})`); } };
+async function politeAsk(u) {
+  const h = polHost(u);
+  if (/(^|\.)wincogen\.com$/i.test(h)) throw new Error("không vào wincogen.com (brief)");
+  if (stoppedHosts.has(h)) throw new Error(`site đã dừng: ${stoppedHosts.get(h)}`);
+  if (!(await robotsAllow(u))) { console.log(`POLITE robots cấm ${u}`); throw new Error("robots.txt cấm"); }
+  await politeWait(u, (await robotsOf(u)).delay);
+}
+function politeCheck(u, e, html, finalUrl) {
+  if (e) {
+    const f = failOf(e);
+    if (f.kind === "http" && [401, 403, 429].includes(f.status)) politeStop(u, f.label);
+    else if (f.kind === "conn" && /TLS/.test(f.label)) politeStop(u, f.label);
+    return;
+  }
+  const title = (String(html).match(/<title[^>]*>([\s\S]{0,300}?)<\/title>/i) || [, ""])[1];
+  const text = htmlToText(html);
+  if (/cf-chl|challenge-platform/i.test(html) || CAPTCHA_RE.test(title) || (text.length < 1500 && CAPTCHA_RE.test(text))) { politeStop(u, "CAPTCHA"); throw new Error("CAPTCHA"); }
+  if (finalUrl && finalUrl !== u && LOGIN_RE.test(new URL(finalUrl).pathname)) { politeStop(u, "trang đăng nhập"); throw new Error("trang đăng nhập"); }
+}
+const getRaw = async (url) => {
+  if (RENDER) return getRendered(url);
+  const r = await fetch(url, { headers: { "User-Agent": UA, "Accept-Language": "en,zh-CN;q=0.8" }, redirect: "follow", signal: AbortSignal.timeout(25000) });
+  if (!r.ok || !/html/i.test(r.headers.get("content-type") || "html")) throw new Error("HTTP " + r.status);
+  const buf = Buffer.from(await r.arrayBuffer());
+  const head = buf.subarray(0, 4000).toString("latin1");
+  const cs = ((r.headers.get("content-type") || "").match(/charset=([\w-]+)/i) || head.match(/charset=["']?([\w-]+)/i) || [, "utf-8"])[1].toLowerCase();
+  let html; try { html = new TextDecoder(cs === "gb2312" || cs === "gbk" ? "gb18030" : cs).decode(buf); } catch { html = buf.toString("utf8"); }
+  return { html, url: r.url || url };
+};
 export async function get(url) {
+  await politeAsk(url);
+  let page;
+  try { page = await getRaw(url); } catch (e) { politeCheck(url, e); throw e; }
+  politeCheck(url, null, page.html, page.url);
+  return page;
+}
+async function getUnused(url) {
   if (RENDER) return getRendered(url);
   const r = await fetch(url, { headers: { "User-Agent": UA, "Accept-Language": "en,zh-CN;q=0.8" }, redirect: "follow", signal: AbortSignal.timeout(25000) });
   if (!r.ok || !/html/i.test(r.headers.get("content-type") || "html")) throw new Error("HTTP " + r.status);
@@ -274,7 +353,10 @@ export async function sitemapUrls(site, host, read = readXml) {
   return out;
 }
 async function readXml(url) {
-  const r = await fetch(url, { headers: { "User-Agent": UA }, redirect: "follow", signal: AbortSignal.timeout(25000) });
+  await politeAsk(url);
+  let r;
+  try { r = await fetch(url, { headers: { "User-Agent": UA }, redirect: "follow", signal: AbortSignal.timeout(25000) }); } catch (e) { politeCheck(url, e); throw e; }
+  if ([401, 403, 429].includes(r.status)) politeStop(url, "HTTP " + r.status + " (sitemap)");
   return r.ok ? await r.text() : "";
 }
 // Reads one site: the start pages, then the links in the order of crawlQueue, at most `max` pages. With `follow` false
