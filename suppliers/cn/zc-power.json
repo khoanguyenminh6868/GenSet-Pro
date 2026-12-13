@@ -91,123 +91,593 @@
     },
     {
       "n": 101,
-      "url": "https://zccpower.com/power-range/1001kw-plus-generators/",
-      "accessedAt": "2026-10-29",
+      "url": "https://zccpower.com/electric-generators/single-cylinder-silent-diesel-generators/",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "| | Specification | Cummins QST30/KTA50 | Caterpillar 3512 | Kohler 1000REOZMD"
+        "| | Specification | ZC-5S | ZC-6.5S | ZC-10S"
       ],
       "file": "sources/zc-power/101.md"
     },
     {
       "n": 102,
-      "url": "https://zccpower.com/power-range/101-300kw-generators/",
-      "accessedAt": "2026-10-29",
+      "url": "https://zccpower.com/electric-generators/industrial-generators/",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "| | Cost Component | Standby Application (50 hrs/year) | Prime Power (2,000 hrs/year)"
+        "| | Specification | Diesel Gensets | Natural Gas Gensets"
       ],
       "file": "sources/zc-power/102.md"
     },
     {
       "n": 103,
-      "url": "https://zccpower.com/power-range/10-100kw-generators/",
-      "accessedAt": "2026-10-29",
+      "url": "https://zccpower.com/electric-generators/single-phase-generators/",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "| | Power Range | Open Type (USD) | Silent Canopy (USD) | Typical Applications"
+        "| | Factor | Single-Phase Generators | Three-Phase Generators"
       ],
       "file": "sources/zc-power/103.md"
     },
     {
       "n": 104,
-      "url": "https://zccpower.com/electric-generators/twin-cylinder-silent-diesel-generators/",
-      "accessedAt": "2026-10-29",
+      "url": "https://zccpower.com/electric-generators/three-phase-generators/",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "| | Feature | Twin Cylinder (ZC Power) | Single Cylinder"
+        "| | Factor | Three-Phase Generator | Single-Phase Generator"
       ],
       "file": "sources/zc-power/104.md"
     },
     {
       "n": 105,
-      "url": "https://zccpower.com/electric-generators/single-cylinder-silent-diesel-generators/",
-      "accessedAt": "2026-10-29",
+      "url": "https://zccpower.com/commercial-standby-generator-buying-guide/",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "| | Specification | ZC-5S | ZC-6.5S | ZC-10S"
+        "| | Size Range | Typical Equipment Cost | Applications"
       ],
       "file": "sources/zc-power/105.md"
     },
     {
       "n": 106,
-      "url": "https://zccpower.com/electric-generators/industrial-generators/",
-      "accessedAt": "2026-10-29",
+      "url": "https://zccpower.com/electric-generators/gasoline-generators/",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "| | Specification | Diesel Gensets | Natural Gas Gensets"
+        "| | Factor | Gasoline Generator | Diesel Generator"
       ],
       "file": "sources/zc-power/106.md"
     },
     {
       "n": 107,
-      "url": "https://zccpower.com/electric-generators/single-phase-generators/",
-      "accessedAt": "2026-10-29",
+      "url": "https://zccpower.com/electric-generators/inverter-gasoline-generators/",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "| | Factor | Single-Phase Generators | Three-Phase Generators"
+        "| | Specification | 2kW Model | 3kW Model | 5kW Model | 8kW Model"
       ],
       "file": "sources/zc-power/107.md"
     },
     {
       "n": 108,
-      "url": "https://zccpower.com/electric-generators/three-phase-generators/",
-      "accessedAt": "2026-10-29",
+      "url": "https://zccpower.com/power-range/",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "| | Factor | Three-Phase Generator | Single-Phase Generator"
+        "| | Real Power (kW) | Apparent Power (kVA) at 0.8 PF | kVA at 0.9 PF"
       ],
       "file": "sources/zc-power/108.md"
     },
     {
       "n": 109,
-      "url": "https://zccpower.com/electric-generators/gasoline-generators/",
-      "accessedAt": "2026-10-29",
+      "url": "https://zccpower.com/emergency-power-systems-guide/",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "| | Factor | Gasoline Generator | Diesel Generator"
+        "Standby Systems (NEC Article 701): The systems which provide power during times when utility service is unavailable but do not protect against immediate threats to life."
       ],
       "file": "sources/zc-power/109.md"
     },
     {
       "n": 110,
-      "url": "https://zccpower.com/electric-generators/inverter-gasoline-generators/",
-      "accessedAt": "2026-10-29",
+      "url": "https://zccpower.com/electric-generators/twin-cylinder-silent-diesel-generators/",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "| | Specification | 2kW Model | 3kW Model | 5kW Model | 8kW Model"
+        "| | Feature | Twin Cylinder (ZC Power) | Single Cylinder"
       ],
       "file": "sources/zc-power/110.md"
     },
     {
       "n": 111,
-      "url": "https://zccpower.com/power-range/",
-      "accessedAt": "2026-10-29",
+      "url": "https://zccpower.com/towing-500kw-trailer-mounted-generator/",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "| | Real Power (kW) | Apparent Power (kVA) at 0.8 PF | kVA at 0.9 PF"
+        "| | Unit | Dry weight | Wet or operating weight | Length"
       ],
       "file": "sources/zc-power/111.md"
     },
     {
       "n": 112,
+      "url": "https://zccpower.com/prime-vs-standby-power/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "Prime vs Standby Power: The Difference Between Generator Power Ratings (2026)"
+      ],
+      "file": "sources/zc-power/112.md"
+    },
+    {
+      "n": 113,
+      "url": "https://zccpower.com/generator-maintenance-guide/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Generator Size | DIY Annual Cost | Professional Annual Cost"
+      ],
+      "file": "sources/zc-power/113.md"
+    },
+    {
+      "n": 114,
+      "url": "https://zccpower.com/three-phase-generator-guide/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Factor | Single Phase Generator | Three Phase Generator"
+      ],
+      "file": "sources/zc-power/114.md"
+    },
+    {
+      "n": 115,
       "url": "https://zccpower.com/generator-brands/",
-      "accessedAt": "2026-10-29",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| | Factor | MTU | Perkins | Cummins | Yuchai | Weichai"
       ],
-      "file": "sources/zc-power/112.md"
+      "file": "sources/zc-power/115.md"
+    },
+    {
+      "n": 116,
+      "url": "https://zccpower.com/import-generator-from-china/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | HS Code | Output Range | Typical Use"
+      ],
+      "file": "sources/zc-power/116.md"
+    },
+    {
+      "n": 117,
+      "url": "https://zccpower.com/automatic-transfer-switch-sizing/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Generator Size | Approx. FLA at 480 V | Recommended ATS Rating"
+      ],
+      "file": "sources/zc-power/117.md"
+    },
+    {
+      "n": 118,
+      "url": "https://zccpower.com/diesel-standby-generator/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Standby Rating | Fuel Consumption at 75% Load"
+      ],
+      "file": "sources/zc-power/118.md"
+    },
+    {
+      "n": 119,
+      "url": "https://zccpower.com/motor-starting-generator-sizing/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Code Letter | kVA per HP | Code Letter | kVA per HP"
+      ],
+      "file": "sources/zc-power/119.md"
+    },
+    {
+      "n": 120,
+      "url": "https://zccpower.com/commercial-generator-buyers-guide/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Feature | Residential | Commercial"
+      ],
+      "file": "sources/zc-power/120.md"
+    },
+    {
+      "n": 121,
+      "url": "https://zccpower.com/cummins-engine-diesel-generator-set/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Engine model | Approximately 50 Hz (1,500 rpm) | Approximately 60 Hz (1,800 rpm)"
+      ],
+      "file": "sources/zc-power/121.md"
+    },
+    {
+      "n": 122,
+      "url": "https://zccpower.com/power-range/10-100kw-generators/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Power Range | Open Type (USD) | Silent Canopy (USD) | Typical Applications"
+      ],
+      "file": "sources/zc-power/122.md"
+    },
+    {
+      "n": 123,
+      "url": "https://zccpower.com/fuel-consumption-1000kw-diesel-generator/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Load | Output | Consumption (L/h) | Consumption (gal/h) | Litres per kWh"
+      ],
+      "file": "sources/zc-power/123.md"
+    },
+    {
+      "n": 124,
+      "url": "https://zccpower.com/heavy-duty-diesel-generator-maintenance/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Generator Size | Basic PM Contract | Comprehensive Contract"
+      ],
+      "file": "sources/zc-power/124.md"
+    },
+    {
+      "n": 125,
+      "url": "https://zccpower.com/commercial-standby-generator-sizing/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Facility Size | Typical Critical Load | Recommended Standby Capacity | Common Applications"
+      ],
+      "file": "sources/zc-power/125.md"
+    },
+    {
+      "n": 126,
+      "url": "https://zccpower.com/kva-to-kw-conversion/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Genset Rating (kVA) | Real Power (kW) at 0.8 PF"
+      ],
+      "file": "sources/zc-power/126.md"
+    },
+    {
+      "n": 127,
+      "url": "https://zccpower.com/power-range/101-300kw-generators/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Cost Component | Standby Application (50 hrs/year) | Prime Power (2,000 hrs/year)"
+      ],
+      "file": "sources/zc-power/127.md"
+    },
+    {
+      "n": 128,
+      "url": "https://zccpower.com/industrial-stationary-generator-500kw/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Load % | 500 kW (GPH) | 1,000 kW (GPH)"
+      ],
+      "file": "sources/zc-power/128.md"
+    },
+    {
+      "n": 129,
+      "url": "https://zccpower.com/stationary-generators/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Feature | Portable | Standby Generator | Stationary Prime Power"
+      ],
+      "file": "sources/zc-power/129.md"
+    },
+    {
+      "n": 130,
+      "url": "https://zccpower.com/stationary-generator-sizing/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Home Profile | Typical Load | Recommended Generator Size"
+      ],
+      "file": "sources/zc-power/130.md"
+    },
+    {
+      "n": 131,
+      "url": "https://zccpower.com/stationary-generator-cost/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Application | Typical Size Range | Unit Cost | Total Installed Cost"
+      ],
+      "file": "sources/zc-power/131.md"
+    },
+    {
+      "n": 132,
+      "url": "https://zccpower.com/natural-gas-stationary-generator/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Annual Runtime | Diesel TCO (100 kW) | Natural Gas TCO (100 kW) | Winner"
+      ],
+      "file": "sources/zc-power/132.md"
+    },
+    {
+      "n": 133,
+      "url": "https://zccpower.com/heavy-duty-diesel-generator-brands/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | kW Rating | Value / Chinese OEM | Mid-Range Brand | Tier 1 Brand"
+      ],
+      "file": "sources/zc-power/133.md"
+    },
+    {
+      "n": 134,
+      "url": "https://zccpower.com/commercial-standby-generator-cost/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Capacity | Factory-Direct Equipment | Tier 1 Dealer Equipment | Total Installed (Factory-Direct) | Total Installed (Tier 1) | Typical Applications"
+      ],
+      "file": "sources/zc-power/134.md"
+    },
+    {
+      "n": 135,
+      "url": "https://zccpower.com/commercial-generator-cost-per-kw/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Source | Price | Cost Per kW | Warranty | Operating Hours"
+      ],
+      "file": "sources/zc-power/135.md"
+    },
+    {
+      "n": 136,
+      "url": "https://zccpower.com/commercial-generator-installation-cost/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Generator Size | Equipment Cost | Installation Cost | Total Installed | Install % of Total"
+      ],
+      "file": "sources/zc-power/136.md"
+    },
+    {
+      "n": 137,
+      "url": "https://zccpower.com/small-business-generator-cost/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Generator Size | Typical Use Case | Equipment Cost (FOB)"
+      ],
+      "file": "sources/zc-power/137.md"
+    },
+    {
+      "n": 138,
+      "url": "https://zccpower.com/generator-brand-comparison-price/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Brand / Tier | Model | Equipment Price (2026) | Price per kW"
+      ],
+      "file": "sources/zc-power/138.md"
+    },
+    {
+      "n": 139,
+      "url": "https://zccpower.com/natural-gas-generator-price/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Size Class | Power Output | Typical Applications | Equipment Price Range"
+      ],
+      "file": "sources/zc-power/139.md"
+    },
+    {
+      "n": 140,
+      "url": "https://zccpower.com/natural-gas-generator-installation/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Generator Tier | Typical Output | Equipment Cost | Installed Cost"
+      ],
+      "file": "sources/zc-power/140.md"
+    },
+    {
+      "n": 141,
+      "url": "https://zccpower.com/commercial-generator-price/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Size Class | Equipment Price | Installed Price | Cost per kW (Equipment)"
+      ],
+      "file": "sources/zc-power/141.md"
+    },
+    {
+      "n": 142,
+      "url": "https://zccpower.com/generator-load-calculation/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Load | Quantity | Running kW | PF | Running kVA"
+      ],
+      "file": "sources/zc-power/142.md"
+    },
+    {
+      "n": 143,
+      "url": "https://zccpower.com/backup-generator-for-home-guide/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | kW Rating | Equipment Cost Range | Typical Applications"
+      ],
+      "file": "sources/zc-power/143.md"
+    },
+    {
+      "n": 144,
+      "url": "https://zccpower.com/stationary-generators-for-hospitals/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Facility Type | Bed Count | Typical Generator Size | Configuration"
+      ],
+      "file": "sources/zc-power/144.md"
+    },
+    {
+      "n": 145,
+      "url": "https://zccpower.com/heavy-duty-diesel-generator-fuel-consumption/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Fuel | 0.22– 0.22– 0.35/kWh | Diesel price × SFC ÷ alternator efficiency"
+      ],
+      "file": "sources/zc-power/145.md"
+    },
+    {
+      "n": 146,
+      "url": "https://zccpower.com/commercial-generator-manufacturer/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Project Type | Typical kW Range | Must-Have Certifications | Recommended Channel"
+      ],
+      "file": "sources/zc-power/146.md"
+    },
+    {
+      "n": 147,
+      "url": "https://zccpower.com/standby-generator-technical-guide/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Size Range | Typical Cost Range | Common Applications"
+      ],
+      "file": "sources/zc-power/147.md"
+    },
+    {
+      "n": 148,
+      "url": "https://zccpower.com/heavy-duty-diesel-generator-price-guide-2026/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Power Rating | Open Type (USD) | Silent Type (USD) | Containerized (USD) | Typical Applications"
+      ],
+      "file": "sources/zc-power/148.md"
+    },
+    {
+      "n": 149,
+      "url": "https://zccpower.com/diesel-vs-natural-gas-generator/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Factor | Diesel | Natural Gas"
+      ],
+      "file": "sources/zc-power/149.md"
+    },
+    {
+      "n": 150,
+      "url": "https://zccpower.com/residential-stationary-generator/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Home Profile | Typical Load | Recommended Generator Size"
+      ],
+      "file": "sources/zc-power/150.md"
+    },
+    {
+      "n": 151,
+      "url": "https://zccpower.com/standby-natural-gas-generator/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "Standby Natural Gas Generator Buyer’s Guide: Ratings, Reliability, Codes & Cost (2026)"
+      ],
+      "file": "sources/zc-power/151.md"
+    },
+    {
+      "n": 152,
+      "url": "https://zccpower.com/power-range/1001kw-plus-generators/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Specification | Cummins QST30/KTA50 | Caterpillar 3512 | Kohler 1000REOZMD"
+      ],
+      "file": "sources/zc-power/152.md"
+    },
+    {
+      "n": 153,
+      "url": "https://zccpower.com/heavy-duty-diesel-generator-installation/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Generator Size | Equipment | Installation & Labor | ATS/Switchgear | Foundation/Fuel | Permits/Commissioning | Total"
+      ],
+      "file": "sources/zc-power/153.md"
+    },
+    {
+      "n": 154,
+      "url": "https://zccpower.com/silent-generator-technical-guide/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Type | Noise Level | Best For | Size Range"
+      ],
+      "file": "sources/zc-power/154.md"
+    },
+    {
+      "n": 155,
+      "url": "https://zccpower.com/how-long-can-a-natural-gas-generator-run/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Standby (ESP) | 100-500 hrs/yr | Varies, no overload | Emergency backup during outages"
+      ],
+      "file": "sources/zc-power/155.md"
+    },
+    {
+      "n": 156,
+      "url": "https://zccpower.com/generator-load-sharing/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Quantity | Smaller set | Larger set | Combined load or base"
+      ],
+      "file": "sources/zc-power/156.md"
+    },
+    {
+      "n": 157,
+      "url": "https://zccpower.com/three-phase-generator-sizing/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Factor | Single-Phase | Three-Phase"
+      ],
+      "file": "sources/zc-power/157.md"
+    },
+    {
+      "n": 158,
+      "url": "https://zccpower.com/generator-sizing-for-ev-charging/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Charger | Charger Power | Recommended Genset"
+      ],
+      "file": "sources/zc-power/158.md"
+    },
+    {
+      "n": 159,
+      "url": "https://zccpower.com/what-size-generator-do-i-need/",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Home Size (sq ft) | Typical Generator Size"
+      ],
+      "file": "sources/zc-power/159.md"
     }
   ],
   "confidence": "low",
@@ -216,82 +686,6 @@
   "specTables": [
     {
       "n": 101,
-      "title": "1001+ kW Generators In Stock | Factory-Direct Pricing | ZC Power",
-      "header": [
-        "| | Specification | Cummins QST30/KTA50 | Caterpillar 3512 | Kohler 1000REOZMD"
-      ],
-      "rows": [
-        "| Standby Power Rating | 1000-1500 kW | 1000-1600 kW | 1000-1250 kW",
-        "| Engine Design Philosophy | Advanced electronic controls, compact footprint | Large displacement, heavy-duty construction | Reliable, serviceable design",
-        "| Best Application Fit | Data centers, high-tech facilities | Continuous heavy use, remote sites | Healthcare, commercial",
-        "| Fuel Efficiency at 75% Load | ~52-55 GPH diesel | ~54-58 GPH diesel | ~53-56 GPH diesel",
-        "| Typical Lead Time (New) | 50-70 weeks OEM | 45-65 weeks OEM | 40-60 weeks OEM"
-      ]
-    },
-    {
-      "n": 102,
-      "title": "101-300 kW Generators | Factory-Direct Pricing from $18,000 | ZC Power",
-      "header": [
-        "| | Cost Component | Standby Application (50 hrs/year) | Prime Power (2,000 hrs/year)"
-      ],
-      "rows": [
-        "| Initial Equipment Investment | $45,000 – $95,000 | $45,000 – $95,000",
-        "| Installation & Commissioning | $8,000 – $25,000 | $8,000 – $25,000",
-        "| Annual Maintenance (10 years) | $30,000 – $70,000 | $150,000 – $250,000",
-        "| Fuel Costs (10 years) | $40,000 – $60,000 | $1,600,000 – $2,000,000",
-        "| Major Overhaul (Year 15) | $35,000 – $55,000 | $35,000 – $55,000",
-        "| Total 10-Year Cost | $123,000 – $250,000 | $1,798,000 – $2,330,000"
-      ]
-    },
-    {
-      "n": 103,
-      "title": "10-100 kW Commercial Generators | Factory-Direct Pricing | ZC Power",
-      "header": [
-        "| | Power Range | Open Type (USD) | Silent Canopy (USD) | Typical Applications"
-      ],
-      "rows": [
-        "| 10-20 kW | $8,500 – $18,000 | Contact for Quote | Small retail, restaurants, clinics, offices",
-        "| 25-35 kW | $12,000 – $28,000 | Contact for Quote | Mid-size retail, small manufacturing, farms",
-        "| 40-50 kW | $18,000 – $38,000 | Contact for Quote | Commercial buildings, restaurants, supermarkets",
-        "| 60-75 kW | $25,000 – $48,000 | Contact for Quote | Office buildings, medical facilities, data centers",
-        "| 80-100 kW | $32,000 – $58,000 | Contact for Quote | Large retail, industrial sites, hospitals"
-      ]
-    },
-    {
-      "n": 104,
-      "title": "Twin Cylinder Silent Diesel Generators 10-20 kW | ZC Power",
-      "header": [
-        "| | Feature | Twin Cylinder (ZC Power) | Single Cylinder"
-      ],
-      "rows": [
-        "| Power Range | 10-20+ kW | 5-10 kW",
-        "| Vibration | Lower — opposed piston movement cancels inertial forces | Higher inherent vibration from a single piston",
-        "| Noise Character | Softer, more stable acoustics from higher combustion frequency | Intermittent, rougher sound profile",
-        "| Load Handling | Superior for fluctuating and motor-start loads | Best for stable, predictable loads",
-        "| Continuous Operation | Extended runtime with even heat distribution | Limited; single-zone heat concentration",
-        "| Voltage Stability | Faster governor response ; tighter voltage regulation | Noticeable fluctuation under changing loads",
-        "| Service Life | Extended component life from reduced mechanical stress | Adequate for occasional use"
-      ]
-    },
-    {
-      "n": 104,
-      "title": "Twin Cylinder Silent Diesel Generators 10-20 kW | ZC Power",
-      "header": [],
-      "rows": [
-        "| | Specification | ZC-12kW | ZC-15kW | ZC-18kW | ZC-20kW",
-        "| Prime Power | 12 kW / 15 kVA | 15 kW / 18.75 kVA | 18 kW / 22.5 kVA | 20 kW / 25 kVA",
-        "| Standby Power | 13 kW / 16.25 kVA | 16 kW / 20 kVA | 20 kW / 25 kVA | 22 kW / 27.5 kVA",
-        "| Rated Voltage | 220/380V | 220/380V | 220/380V | 220/380V",
-        "| Frequency | 50 Hz (60 Hz opt.) | 50 Hz (60 Hz opt.) | 50 Hz (60 Hz opt.) | 50 Hz (60 Hz opt.)",
-        "| Displacement | 997 cc | 1,247 cc | 1,326 cc | 1,326 cc",
-        "| Fuel Tank Capacity | 30 L | 30 L | 30 L | 30 L (ext. optional)",
-        "| Noise Level @ 7m | ≤75 dB(A) | ≤75 dB(A) | ≤75 dB(A) | ≤75 dB(A)",
-        "| Dimensions (L×W×H) | 1255×755×865 mm | 1255×755×982 mm | 1300×800×1000 mm | 1300×800×1000 mm",
-        "| Net Weight | ~300 kg | ~340 kg | ~350 kg | ~360 kg"
-      ]
-    },
-    {
-      "n": 105,
       "title": "5-10 kW Single Cylinder Silent Diesel Generator | ZC Power",
       "header": [],
       "rows": [
@@ -311,7 +705,7 @@
       ]
     },
     {
-      "n": 106,
+      "n": 102,
       "title": "Industrial Generators (20kW-4000kW) | Factory-Direct Pricing | ZC Power",
       "header": [
         "| | Specification | Diesel Gensets | Natural Gas Gensets"
@@ -326,7 +720,7 @@
       ]
     },
     {
-      "n": 107,
+      "n": 103,
       "title": "Commercial Single-Phase Generators | Factory-Direct Pricing | ZC Power",
       "header": [
         "| | Factor | Single-Phase Generators | Three-Phase Generators"
@@ -342,7 +736,7 @@
       ]
     },
     {
-      "n": 108,
+      "n": 104,
       "title": "Industrial Three-Phase Generators | 100kW-2000kW | Factory-Direct Pricing",
       "header": [
         "| | Factor | Three-Phase Generator | Single-Phase Generator",
@@ -357,7 +751,7 @@
       ]
     },
     {
-      "n": 108,
+      "n": 104,
       "title": "Industrial Three-Phase Generators | 100kW-2000kW | Factory-Direct Pricing",
       "header": [
         "| | Power Rating | Typical Applications | Voltage Options",
@@ -371,7 +765,21 @@
       ]
     },
     {
-      "n": 109,
+      "n": 105,
+      "title": "Commercial Standby Generator: Complete Buying Guide 2026",
+      "header": [
+        "| | Size Range | Typical Equipment Cost | Applications"
+      ],
+      "rows": [
+        "| 50-100 kW | 8,000− 8 , 000 − 25,000 | Small retail, restaurants",
+        "| 100-250 kW | 25,000− 25 , 000 − 70,000 | Office buildings, small manufacturing",
+        "| 250-500 kW | 70,000− 70 , 000 − 180,000 | Large commercial, light industrial",
+        "| 500-1,000 kW | 180,000− 180 , 000 − 400,000 | Industrial, hospitals, data centers",
+        "| 1,000+ kW | $400,000+ | Large industrial, critical infrastructure"
+      ]
+    },
+    {
+      "n": 106,
       "title": "Gasoline Generators | Factory-Direct Prices | ZC Power",
       "header": [
         "| | Factor | Gasoline Generator | Diesel Generator",
@@ -388,7 +796,7 @@
       ]
     },
     {
-      "n": 109,
+      "n": 106,
       "title": "Gasoline Generators | Factory-Direct Prices | ZC Power",
       "header": [
         "| | Model | Rated Power | Max Power | Voltage | Frequency | Engine | Fuel Tank | Runtime (50%) | Noise (7m) | Start | Weight"
@@ -402,7 +810,7 @@
       ]
     },
     {
-      "n": 109,
+      "n": 106,
       "title": "Gasoline Generators | Factory-Direct Prices | ZC Power",
       "header": [
         "| | Model | Rated Power | Max Power | Voltage | Frequency | Noise (7m) | Fuel Tank | Runtime (50%) | Start | Weight"
@@ -415,7 +823,7 @@
       ]
     },
     {
-      "n": 110,
+      "n": 107,
       "title": "Inverter Gasoline Generators — Clean, Quiet Power 1kW–8kW",
       "header": [
         "| | Specification | 2kW Model | 3kW Model | 5kW Model | 8kW Model"
@@ -437,7 +845,7 @@
       ]
     },
     {
-      "n": 111,
+      "n": 108,
       "title": "Generator Power Output Range: 8kVA to 4,000kVA | ZC Power",
       "header": [
         "| | Real Power (kW) | Apparent Power (kVA) at 0.8 PF | kVA at 0.9 PF"
@@ -452,7 +860,122 @@
       ]
     },
     {
+      "n": 109,
+      "title": "Emergency Power Systems: Complete NFPA 110 Compliance Guide",
+      "header": [],
+      "rows": [
+        "Standby Systems (NEC Article 701): The systems which provide power during times when utility service is unavailable but do not protect against immediate threats to life.",
+        "Fuel supply: Must meet Class requirements with 133% safety factor",
+        "| Fuel requirement | Class × 133% | Class × 133%",
+        "Current demand load: 400 kW",
+        "| Fuel (10 years) | $180,000"
+      ]
+    },
+    {
+      "n": 110,
+      "title": "Twin Cylinder Silent Diesel Generators 10-20 kW | ZC Power",
+      "header": [
+        "| | Feature | Twin Cylinder (ZC Power) | Single Cylinder"
+      ],
+      "rows": [
+        "| Power Range | 10-20+ kW | 5-10 kW",
+        "| Vibration | Lower — opposed piston movement cancels inertial forces | Higher inherent vibration from a single piston",
+        "| Noise Character | Softer, more stable acoustics from higher combustion frequency | Intermittent, rougher sound profile",
+        "| Load Handling | Superior for fluctuating and motor-start loads | Best for stable, predictable loads",
+        "| Continuous Operation | Extended runtime with even heat distribution | Limited; single-zone heat concentration",
+        "| Voltage Stability | Faster governor response ; tighter voltage regulation | Noticeable fluctuation under changing loads",
+        "| Service Life | Extended component life from reduced mechanical stress | Adequate for occasional use"
+      ]
+    },
+    {
+      "n": 110,
+      "title": "Twin Cylinder Silent Diesel Generators 10-20 kW | ZC Power",
+      "header": [],
+      "rows": [
+        "| | Specification | ZC-12kW | ZC-15kW | ZC-18kW | ZC-20kW",
+        "| Prime Power | 12 kW / 15 kVA | 15 kW / 18.75 kVA | 18 kW / 22.5 kVA | 20 kW / 25 kVA",
+        "| Standby Power | 13 kW / 16.25 kVA | 16 kW / 20 kVA | 20 kW / 25 kVA | 22 kW / 27.5 kVA",
+        "| Rated Voltage | 220/380V | 220/380V | 220/380V | 220/380V",
+        "| Frequency | 50 Hz (60 Hz opt.) | 50 Hz (60 Hz opt.) | 50 Hz (60 Hz opt.) | 50 Hz (60 Hz opt.)",
+        "| Displacement | 997 cc | 1,247 cc | 1,326 cc | 1,326 cc",
+        "| Fuel Tank Capacity | 30 L | 30 L | 30 L | 30 L (ext. optional)",
+        "| Noise Level @ 7m | ≤75 dB(A) | ≤75 dB(A) | ≤75 dB(A) | ≤75 dB(A)",
+        "| Dimensions (L×W×H) | 1255×755×865 mm | 1255×755×982 mm | 1300×800×1000 mm | 1300×800×1000 mm",
+        "| Net Weight | ~300 kg | ~340 kg | ~350 kg | ~360 kg"
+      ]
+    },
+    {
+      "n": 111,
+      "title": "Towing a 500kW Trailer Mounted Generator | ZC Power",
+      "header": [
+        "| | Unit | Dry weight | Wet or operating weight | Length"
+      ],
+      "rows": [
+        "| Herc 500 kW, Tier 4 Final | 10,322 kg | 12,075 kg | 7.29 m",
+        "| Herc 500 kW, Tier 2 | 13,354 kg | 16,048 kg | 6.07 m",
+        "| JCB G625RS, 500 kW prime | Not published | 11,435 kg | 6.63 m",
+        "| Doosan G570, 456 kW prime | Not published | 8,424 kg | 6.63 m"
+      ]
+    },
+    {
       "n": 112,
+      "title": "Prime vs Standby Power: Generator Ratings Explained",
+      "header": [],
+      "rows": [
+        "Prime vs Standby Power: The Difference Between Generator Power Ratings (2026)",
+        "| Prime Rated Power | PRP | Unlimited | Variable, 24-h avg ≤70% | 10% for 1 h in 12 | Off-grid mining and remote sites",
+        "| Continuous Operating Power | COP | Unlimited | Constant, about 100% | None | Baseload pumping and process load",
+        "| Standby (ESP) | 550 to 575 kVA | Roughly 10% to 15% above prime",
+        "| Prime (PRP) | 500 kVA | Reference figure",
+        "| Continuous (COP) | 425 to 450 kVA | Roughly 10% to 15% below prime"
+      ]
+    },
+    {
+      "n": 113,
+      "title": "Generator Maintenance: Complete Diesel Generator Care Guide",
+      "header": [
+        "| | Generator Size | DIY Annual Cost | Professional Annual Cost"
+      ],
+      "rows": [
+        "| 20-50 kW | $300-500 | $800-1,200",
+        "| 100-200 kW | $600-900 | $1,500-2,500",
+        "| 500 kW+ | $1,500-2,500 | $4,000-8,000"
+      ]
+    },
+    {
+      "n": 114,
+      "title": "Three Phase Generator: Complete Industrial Power Guide | ZC Power",
+      "header": [
+        "| | Factor | Single Phase Generator | Three Phase Generator",
+        "| Power Delivery | Pulsating (zero 120x/sec) | Continuous, constant"
+      ],
+      "rows": [
+        "| Typical Range | 2kW – 50kW | 10kW – 4,000+ kW",
+        "| Motor Starting | Limited torque | High starting torque",
+        "| Efficiency | Lower (one conductor path) | Higher (three conductor paths)",
+        "| Wire Requirements | More copper per kW delivered | 25% less conductor material",
+        "| Applications | Residential, light commercial | Industrial, heavy commercial",
+        "| Generator Cost | Lower per kW at small sizes | Economies of scale above 15kW",
+        "| Standard Voltages | 120V, 240V | 208V, 240V, 480V, 400V",
+        "| Complexity | Simpler installation | Requires qualified electrician"
+      ]
+    },
+    {
+      "n": 114,
+      "title": "Three Phase Generator: Complete Industrial Power Guide | ZC Power",
+      "header": [
+        "| | kW Rating | Typical Range (Open Set) | Silent Canopy Addition | Trailer Mount Addition"
+      ],
+      "rows": [
+        "| 30-50kW | 8,000− 8 , 000 − 15,000 | + 3,000− 3 , 000 − 5,000 | + 2,000− 2 , 000 − 3,000",
+        "| 100-150kW | 20,000− 20 , 000 − 35,000 | + 5,000− 5 , 000 − 8,000 | + 3,000− 3 , 000 − 5,000",
+        "| 200-300kW | 40,000− 40 , 000 − 70,000 | + 8,000− 8 , 000 − 12,000 | + 5,000− 5 , 000 − 8,000",
+        "| 500-750kW | 90,000− 90 , 000 − 150,000 | + 15,000− 15 , 000 − 25,000 | N/A (stationary)",
+        "| 1000kW+ | 180,000− 180 , 000 − 350,000 | + 30,000− 30 , 000 − 50,000 | Containerized only"
+      ]
+    },
+    {
+      "n": 115,
       "title": "Diesel Generator Sets by Brand Compared | ZC Power",
       "header": [
         "| | Factor | MTU | Perkins | Cummins | Yuchai | Weichai"
@@ -464,6 +987,1183 @@
         "| Typical Price Tier | Premium ($$$$) | Mid-Range ($$$) | Premium ($$$$) | Value ($$) | Value ($$)",
         "| Fuel Efficiency | Excellent (<200 g/kWh) | Good | Excellent | Competitive | Excellent (world-record)",
         "| Service Interval | Longest in class | Moderate | Long | Standard | Standard to long"
+      ]
+    },
+    {
+      "n": 116,
+      "title": "How to Import Generator from China: 2026 Guide",
+      "header": [
+        "| | HS Code | Output Range | Typical Use",
+        "| 85021100 | Up to 75 kVA | Residential, small commercial"
+      ],
+      "rows": [
+        "| 85021200 | 75-375 kVA | Commercial, telecom, mid-industrial",
+        "| 85021310 | 375 kVA-2 MW | Industrial, mining",
+        "| 85021320 | Above 2 MW | Power plants, utilities"
+      ]
+    },
+    {
+      "n": 117,
+      "title": "Automatic Transfer Switch Sizing: Commercial Guide 2026",
+      "header": [
+        "| | Generator Size | Approx. FLA at 480 V | Recommended ATS Rating"
+      ],
+      "rows": [
+        "| 100 kW | 150 A | 200 A",
+        "| 250 kW | 376 A | 400 A",
+        "| 500 kW | 753 A | 800 A",
+        "| 750 kW | 1,128 A | 1,200 A",
+        "| 1,000 kW | 1,503 A | 1,600 A",
+        "| 1,500 kW | 2,255 A | 2,500 A",
+        "| 2,000 kW | 3,007 A | 3,200 A"
+      ]
+    },
+    {
+      "n": 118,
+      "title": "Diesel Standby Generator: NFPA Codes, Fuel Storage & Selection",
+      "header": [
+        "| | Standby Rating | Fuel Consumption at 75% Load"
+      ],
+      "rows": [
+        "| 100 kW | 25 L/hour",
+        "| 250 kW | 63 L/hour",
+        "| 500 kW | 125 L/hour",
+        "| 1,000 kW | 250 L/hour",
+        "| 1,500 kW | 375 L/hour",
+        "| 2,000 kW | 500 L/hour"
+      ]
+    },
+    {
+      "n": 118,
+      "title": "Diesel Standby Generator: NFPA Codes, Fuel Storage & Selection",
+      "header": [
+        "| | Facility Type | Typical kW Range | Fuel Tank Size (72 hours) | Key Code Requirement"
+      ],
+      "rows": [
+        "| Small retail/restaurant | 50-150 kW | 2,000-6,000 L | NFPA 110 Level 2",
+        "| Medical clinic | 150-300 kW | 6,000-12,000 L | NFPA 99, NFPA 110",
+        "| Hospital | 500-2,000+ kW | 25,000-100,000+ L | NFPA 110 Level 1, 96-hour fuel",
+        "| Data center | 500-2,000+ kW | 25,000-100,000+ L | Tier III/IV uptime standards",
+        "| Manufacturing plant | 300-1,500 kW | 15,000-60,000 L | NFPA 70, local industrial codes",
+        "| High-rise building | 200-800 kW | 10,000-40,000 L | NFPA 20 fire pump integration"
+      ]
+    },
+    {
+      "n": 119,
+      "title": "Motor Starting Generator Sizing: LRA & Voltage Dip Guide",
+      "header": [
+        "| | Code Letter | kVA per HP | Code Letter | kVA per HP"
+      ],
+      "rows": [
+        "| A | 0–3.14 | L | 9.0–9.99",
+        "| B | 3.15–3.54 | M | 10.0–11.19",
+        "| C | 3.55–3.99 | N | 11.2–12.49",
+        "| D | 4.0–4.49 | P | 12.5–13.99",
+        "| E | 4.5–4.99 | R | 14.0–15.99",
+        "| F | 5.0–5.59 | S | 16.0–17.99",
+        "| G | 5.6–6.29 | T | 18.0–19.99",
+        "| H | 6.3–7.09 | U | 20.0–22.39",
+        "| J | 7.1–7.99 | V | 22.4 and up",
+        "| K | 8.0–8.99 | |"
+      ]
+    },
+    {
+      "n": 120,
+      "title": "Commercial Generator: Complete Buyer's Guide 2025 | ZC Power",
+      "header": [
+        "| | Feature | Residential | Commercial",
+        "| Voltage Output | 120/240V single-phase | 208V, 480V three-phase"
+      ],
+      "rows": [
+        "| Power Range | 8-25 kW | 20 kW – 4,000+ kW",
+        "| Duty Cycle | Intermittent backup | Heavy duty, extended runtime",
+        "| Control Systems | Basic automatic start | Advanced AMF, remote monitoring, load management",
+        "| Enclosures | Standard weather protection | Sound-attenuated, weather-resistant, security features",
+        "| Code Requirements | Minimal | NEC Article 445, Article 700, NFPA 110",
+        "| Expected Lifespan | 10-15 years | 20-30 years",
+        "| Installation | Simpler, often plug-and-play | Complex, requires professional electrical contractors"
+      ]
+    },
+    {
+      "n": 120,
+      "title": "Commercial Generator: Complete Buyer's Guide 2025 | ZC Power",
+      "header": [
+        "| | Equipment Type | Running Load | Starting Surge | Notes"
+      ],
+      "rows": [
+        "| Rooftop HVAC unit (20-ton) | 25 kW | 75-125 kW | Highest surge typically",
+        "| Commercial walk-in cooler | 5 kW | 25-35 kW | Multiple compressor stages",
+        "| Commercial walk-in freezer | 8 kW | 40-56 kW | Larger compressors",
+        "| Hydraulic elevator | 20 kW | 40 kW | Varies by capacity and speed",
+        "| Fire pump (100 HP) | 75 kW | 450-525 kW | Across-the-line starting",
+        "| Server rack (standard) | 5 kW | 5 kW | Minimal surge with UPS",
+        "| Production equipment | Varies widely | Varies | Consult manufacturer specifications"
+      ]
+    },
+    {
+      "n": 120,
+      "title": "Commercial Generator: Complete Buyer's Guide 2025 | ZC Power",
+      "header": [
+        "| | Size Range | Typical Cost Range | Common Applications"
+      ],
+      "rows": [
+        "| 20-50 kW | 8,000− 8 , 000 − 20,000 | Small retail, restaurant, clinic",
+        "| 50-100 kW | 15,000− 15 , 000 − 35,000 | Medium retail, restaurant, small office",
+        "| 100-250 kW | 35,000− 35 , 000 − 80,000 | Large retail, office, small manufacturing",
+        "| 250-500 kW | 80,000− 80 , 000 − 200,000 | Manufacturing, healthcare, data centers",
+        "| 500-1000 kW | 200,000− 200 , 000 − 500,000 | Large industrial, hospitals, major data centers",
+        "| 1000+ kW | $500,000+ | Utility-scale, major industrial facilities"
+      ]
+    },
+    {
+      "n": 121,
+      "title": "Cummins Engine Diesel Generator Set: Read the Model Code",
+      "header": [
+        "| | Engine model | Approximately 50 Hz (1,500 rpm) | Approximately 60 Hz (1,800 rpm)"
+      ],
+      "rows": [
+        "| 6BTA5.9-G2 | ~106 kW | ~120 kW",
+        "| KTA19-G3 | ~403 kW | ~463 kW"
+      ]
+    },
+    {
+      "n": 122,
+      "title": "10-100 kW Commercial Generators | Factory-Direct Pricing | ZC Power",
+      "header": [
+        "| | Power Range | Open Type (USD) | Silent Canopy (USD) | Typical Applications"
+      ],
+      "rows": [
+        "| 10-20 kW | $8,500 – $18,000 | Contact for Quote | Small retail, restaurants, clinics, offices",
+        "| 25-35 kW | $12,000 – $28,000 | Contact for Quote | Mid-size retail, small manufacturing, farms",
+        "| 40-50 kW | $18,000 – $38,000 | Contact for Quote | Commercial buildings, restaurants, supermarkets",
+        "| 60-75 kW | $25,000 – $48,000 | Contact for Quote | Office buildings, medical facilities, data centers",
+        "| 80-100 kW | $32,000 – $58,000 | Contact for Quote | Large retail, industrial sites, hospitals"
+      ]
+    },
+    {
+      "n": 123,
+      "title": "Fuel Consumption Of 1000kw Diesel Generator: L/h Charts",
+      "header": [
+        "| | Load | Output | Consumption (L/h) | Consumption (gal/h) | Litres per kWh"
+      ],
+      "rows": [
+        "| 100% | 1000 kW | 240-270 | 63-71 | 0.24-0.27",
+        "| 75% | 750 kW | 190-210 | 50-55 | 0.25-0.28",
+        "| 50% | 500 kW | 140-155 | 37-41 | 0.28-0.31",
+        "| 25% | 250 kW | 76-95 | 20-25 | 0.30-0.38"
+      ]
+    },
+    {
+      "n": 123,
+      "title": "Fuel Consumption Of 1000kw Diesel Generator: L/h Charts",
+      "header": [
+        "| | What the seller advertises | Actual output | Typical full-load burn"
+      ],
+      "rows": [
+        "| “1000 kW generator” | 1000 kW (1250 kVA) | 240-270 L/h",
+        "| “1000 kVA generator” | 800 kW | 190-217 L/h",
+        "| “1250 kVA generator” | 1000 kW | 240-270 L/h"
+      ]
+    },
+    {
+      "n": 124,
+      "title": "Heavy Duty Diesel Generator Maintenance: 2026 Checklist",
+      "header": [
+        "| | Generator Size | Basic PM Contract | Comprehensive Contract"
+      ],
+      "rows": [
+        "| 100–250 kW | 1,500– 1 , 500– 3,500 | 3,500– 3 , 500– 6,000",
+        "| 500 kW | 3,000– 3 , 000– 6,000 | 6,000– 6 , 000– 12,000",
+        "| 1,000 kW | 6,000– 6 , 000– 12,000 | 12,000– 12 , 000– 25,000",
+        "| 2,000+ kW | $12,000+ | 25,000– 25 , 000– 50,000+"
+      ]
+    },
+    {
+      "n": 125,
+      "title": "Commercial Standby Generator Sizing: 2026 kW & kVA Guide",
+      "header": [
+        "| | Facility Size | Typical Critical Load | Recommended Standby Capacity | Common Applications"
+      ],
+      "rows": [
+        "| Small (10,000-30,000 sq ft) | 150-300 kW | 200-400 kW | Light assembly, packaging, food processing",
+        "| Medium (30,000-100,000 sq ft) | 300-700 kW | 400-1,000 kW | Heavy machining, plastics, metalworking",
+        "| Large (100,000+ sq ft) | 700-2,000 kW | 1,000-2,500 kW | Automotive, steel, chemical processing"
+      ]
+    },
+    {
+      "n": 125,
+      "title": "Commercial Standby Generator Sizing: 2026 kW & kVA Guide",
+      "header": [
+        "| | Facility Type | Typical Load | Recommended Standby Capacity | Notes"
+      ],
+      "rows": [
+        "| Small clinic | 75-150 kW | 100-200 kW | Life safety + critical care only",
+        "| Medium hospital (200-400 beds) | 400-1,000 kW | 600-1,500 kW | Include MRI, CT, surgical suites",
+        "| Large hospital (500+ beds) | 1,000-3,000 kW | 1,500-4,000 kW | Full facility backup, chiller plants"
+      ]
+    },
+    {
+      "n": 125,
+      "title": "Commercial Standby Generator Sizing: 2026 kW & kVA Guide",
+      "header": [
+        "| | Data Center Size | IT Load | Mechanical Load | Total Standby Capacity | Redundancy"
+      ],
+      "rows": [
+        "| Edge / Small (1-5 racks) | 20-50 kW | 30-75 kW | 75-150 kW | N+0 or N+1",
+        "| Medium (100-500 racks) | 200-1,000 kW | 300-1,500 kW | 750-3,000 kW | N+1 typical",
+        "| Hyperscale (1,000+ racks) | 5,000+ kW | 7,500+ kW | 15,000+ kW | 2N or N+2"
+      ]
+    },
+    {
+      "n": 125,
+      "title": "Commercial Standby Generator Sizing: 2026 kW & kVA Guide",
+      "header": [
+        "| | Facility Type | Typical Load | Recommended Standby Capacity"
+      ],
+      "rows": [
+        "| Small retail (5,000-15,000 sq ft) | 30-75 kW | 50-125 kW",
+        "| Large retail / mall anchor | 150-400 kW | 200-500 kW",
+        "| Restaurant / fast food | 40-100 kW | 75-150 kW",
+        "| Hotel (100-200 rooms) | 200-500 kW | 300-750 kW"
+      ]
+    },
+    {
+      "n": 125,
+      "title": "Commercial Standby Generator Sizing: 2026 kW & kVA Guide",
+      "header": [
+        "| | Building Size | Typical Load | Recommended Standby Capacity"
+      ],
+      "rows": [
+        "| Small office (10,000-25,000 sq ft) | 75-150 kW | 100-200 kW",
+        "| Medium office (25,000-75,000 sq ft) | 200-500 kW | 300-750 kW",
+        "| High-rise (100,000+ sq ft) | 750-2,000 kW | 1,000-2,500 kW"
+      ]
+    },
+    {
+      "n": 126,
+      "title": "kVA to kW Conversion: Formula, Table & Generator Guide",
+      "header": [
+        "| | Genset Rating (kVA) | Real Power (kW) at 0.8 PF"
+      ],
+      "rows": [
+        "| 10 | 8",
+        "| 15 | 12",
+        "| 20 | 16",
+        "| 30 | 24",
+        "| 50 | 40",
+        "| 75 | 60",
+        "| 100 | 80",
+        "| 150 | 120",
+        "| 200 | 160",
+        "| 250 | 200",
+        "| 400 | 320",
+        "| 500 | 400",
+        "| 750 | 600",
+        "| 1,000 | 800",
+        "| 1,500 | 1,200",
+        "| 2,000 | 1,600",
+        "| 3,000 | 2,400",
+        "| 4,000 | 3,200"
+      ]
+    },
+    {
+      "n": 127,
+      "title": "101-300 kW Generators | Factory-Direct Pricing from $18,000 | ZC Power",
+      "header": [
+        "| | Cost Component | Standby Application (50 hrs/year) | Prime Power (2,000 hrs/year)"
+      ],
+      "rows": [
+        "| Initial Equipment Investment | $45,000 – $95,000 | $45,000 – $95,000",
+        "| Installation & Commissioning | $8,000 – $25,000 | $8,000 – $25,000",
+        "| Annual Maintenance (10 years) | $30,000 – $70,000 | $150,000 – $250,000",
+        "| Fuel Costs (10 years) | $40,000 – $60,000 | $1,600,000 – $2,000,000",
+        "| Major Overhaul (Year 15) | $35,000 – $55,000 | $35,000 – $55,000",
+        "| Total 10-Year Cost | $123,000 – $250,000 | $1,798,000 – $2,330,000"
+      ]
+    },
+    {
+      "n": 128,
+      "title": "Industrial Stationary Generator 500kW: Specs & Costs [2026]",
+      "header": [],
+      "rows": [
+        "| | Load % | 500 kW (GPH) | 1,000 kW (GPH)",
+        "| 25% | ~11 | ~24",
+        "| 50% | ~18 | ~38",
+        "| 75% | ~28 | ~58",
+        "| 100% | ~35 | ~72"
+      ]
+    },
+    {
+      "n": 129,
+      "title": "Stationary Generators: Installation, Sizing & Cost Guide [2026]",
+      "header": [
+        "| | Feature | Portable | Standby Generator | Stationary Prime Power",
+        "| Mobility | Mobile | Fixed | Fixed"
+      ],
+      "rows": [
+        "| Typical Output | 1–10 kW | 6–150+ kW | 150–4,000+ kW",
+        "| Startup | Manual | Automatic (10–30 sec) | Manual or automatic",
+        "| Fuel | Gasoline | Natural gas, propane, diesel | Diesel, natural gas, dual-fuel",
+        "| Best For | Temporary, low-power needs | Home and commercial backup | Industrial, remote, off-grid"
+      ]
+    },
+    {
+      "n": 129,
+      "title": "Stationary Generators: Installation, Sizing & Cost Guide [2026]",
+      "header": [
+        "| | Application | Typical Load | Recommended Stationary Generator Size"
+      ],
+      "rows": [
+        "| Small home (essentials only) | 5–8 kW | 10–12 kW",
+        "| Large home (whole-house) | 15–25 kW | 30–48 kW",
+        "| Small retail / office | 20–40 kW | 50–75 kW",
+        "| Restaurant / medical clinic | 50–80 kW | 100–150 kW",
+        "| Mid-size manufacturing | 300–400 kW | 500–600 kW",
+        "| Large data center module | 600–800 kW | 1,000 kW (N+1 redundant)",
+        "| Heavy industrial campus | 1,500+ kW | 2,000–3,000+ kW"
+      ]
+    },
+    {
+      "n": 129,
+      "title": "Stationary Generators: Installation, Sizing & Cost Guide [2026]",
+      "header": [
+        "| | Size | Unit Cost | Total Installed Cost"
+      ],
+      "rows": [
+        "| 7–10 kW | 1,500– 1 , 500– 3,000 | 2,000– 2 , 000– 4,500",
+        "| 13–16 kW | 3,000– 3 , 000– 5,000 | 4,000– 4 , 000– 7,000",
+        "| 20–24 kW | 4,500– 4 , 500– 8,000 | 7,000– 7 , 000– 13,000",
+        "| 26–48 kW | 7,000– 7 , 000– 15,000 | 12,000– 12 , 000– 32,000"
+      ]
+    },
+    {
+      "n": 129,
+      "title": "Stationary Generators: Installation, Sizing & Cost Guide [2026]",
+      "header": [
+        "| | Size | Typical Application | Total Installed Cost"
+      ],
+      "rows": [
+        "| 20–45 kW | Small retail, offices | 7,500– 7 , 500– 15,000",
+        "| 70–150 kW | Restaurants, clinics | 20,000– 20 , 000– 53,000",
+        "| 150–300 kW | Large commercial, high-rise | 50,000– 50 , 000– 100,000+"
+      ]
+    },
+    {
+      "n": 130,
+      "title": "Stationary Generator Sizing: 2026 kW & kVA Guide",
+      "header": [
+        "| | Home Profile | Typical Load | Recommended Generator Size"
+      ],
+      "rows": [
+        "| Essentials only (lights, fridge, router) | 4-8 kW | 8-12 kW",
+        "| Partial home + small AC | 10-14 kW | 14-20 kW",
+        "| Whole house, average home | 16-20 kW | 22-26 kW",
+        "| Large home / multi-AC / EV charger | 24-36 kW | 32-48 kW"
+      ]
+    },
+    {
+      "n": 130,
+      "title": "Stationary Generator Sizing: 2026 kW & kVA Guide",
+      "header": [
+        "| | Condition | Output Adjustment | 500 kW Equivalent"
+      ],
+      "rows": [
+        "| Sea level, 25C | 100% | 500 kW",
+        "| 1,000 m (3,280 ft) elevation | 96% | 480 kW",
+        "| 2,000 m (6,562 ft) elevation | 92% | 460 kW",
+        "| 35C (95F) ambient | 99% | 495 kW",
+        "| 45C (113F) ambient | 98% | 490 kW"
+      ]
+    },
+    {
+      "n": 131,
+      "title": "Stationary Generator Cost: 2026 Pricing by Size & Application",
+      "header": [
+        "| | Application | Typical Size Range | Unit Cost | Total Installed Cost"
+      ],
+      "rows": [
+        "| Residential | 7–26+ kW | 2,500– 2 , 500– 9,000+ | 5,000– 5 , 000– 32,000",
+        "| Commercial | 20–150 kW | 6,000– 6 , 000– 67,500 | 12,000– 12 , 000– 135,000",
+        "| Industrial | 150 kW–1 MW+ | 50,000– 50 , 000– 300,000+ | 150,000– 150 , 000– 500,000+"
+      ]
+    },
+    {
+      "n": 132,
+      "title": "Natural Gas Stationary Generators: 2026 TCO Guide",
+      "header": [
+        "| | Annual Runtime | Diesel TCO (100 kW) | Natural Gas TCO (100 kW) | Winner"
+      ],
+      "rows": [
+        "| 50 hrs/year | ~$75,000 | ~$82,000 | Diesel",
+        "| 200 hrs/year | ~$88,000 | ~$86,000 | Tie",
+        "| 500 hrs/year | ~$105,000 | ~$95,000 | Natural Gas",
+        "| 1,000+ hrs/year | ~$135,000 | ~$110,000 | Natural Gas"
+      ]
+    },
+    {
+      "n": 132,
+      "title": "Natural Gas Stationary Generators: 2026 TCO Guide",
+      "header": [
+        "| | Factor | Natural Gas | Diesel | Propane",
+        "| Fuel Cost per kWh | Lowest | Medium | Highest",
+        "| Runtime | Unlimited (pipeline) | Tank-limited | Tank-limited",
+        "| Upfront Cost | Higher | Medium | Lower",
+        "| Maintenance | Lowest | Highest | Medium",
+        "| Emissions | Cleanest | Highest particulates | Clean",
+        "| Reliability in Disasters | Medium | Highest | High"
+      ],
+      "rows": [
+        "| Max Unit Size | ~500 kW | 4,000+ kW | ~500 kW",
+        "| Code Compliance | Limited | Universal | Limited"
+      ]
+    },
+    {
+      "n": 133,
+      "title": "Heavy Duty Diesel Generator Brands: 2026 Industrial Guide",
+      "header": [
+        "| | kW Rating | Value / Chinese OEM | Mid-Range Brand | Tier 1 Brand"
+      ],
+      "rows": [
+        "| 500 kW | 55,000– 55 , 000– 75,000 | 70,000– 70 , 000– 95,000 | 90,000– 90 , 000– 140,000",
+        "| 1,000 kW | 100,000– 100 , 000– 150,000 | 140,000– 140 , 000– 200,000 | 200,000– 200 , 000– 320,000",
+        "| 2,000 kW | 220,000– 220 , 000– 320,000 | 300,000– 300 , 000– 450,000 | 450,000– 450 , 000– 700,000+"
+      ]
+    },
+    {
+      "n": 134,
+      "title": "Commercial Standby Generator Cost: 2026 Pricing by Capacity",
+      "header": [
+        "| | Capacity | Factory-Direct Equipment | Tier 1 Dealer Equipment | Total Installed (Factory-Direct) | Total Installed (Tier 1) | Typical Applications"
+      ],
+      "rows": [
+        "| 50 kW | 8,000− 8 , 000 − 18,000 | 18,000− 18 , 000 − 35,000 | 16,000− 16 , 000 − 40,000 | 35,000− 35 , 000 − 70,000 | Small retail, restaurant, office",
+        "| 75 kW | 12,000− 12 , 000 − 28,000 | 28,000− 28 , 000 − 52,000 | 22,000− 22 , 000 − 56,000 | 50,000− 50 , 000 − 100,000 | Medium retail, clinic, warehouse",
+        "| 100 kW | 16,000− 16 , 000 − 38,000 | 35,000− 35 , 000 − 65,000 | 28,000− 28 , 000 − 73,000 | 70,000− 70 , 000 − 130,000 | Large retail, restaurant, office building",
+        "| 150 kW | 28,000− 28 , 000 − 58,000 | 58,000− 58 , 000 − 95,000 | 46,000− 46 , 000 − 106,000 | 95,000− 95 , 000 − 175,000 | Light manufacturing, medical clinic"
+      ]
+    },
+    {
+      "n": 134,
+      "title": "Commercial Standby Generator Cost: 2026 Pricing by Capacity",
+      "header": [
+        "| | Capacity | Factory-Direct Equipment | Tier 1 Dealer Equipment | Total Installed (Factory-Direct) | Total Installed (Tier 1) | Typical Applications"
+      ],
+      "rows": [
+        "| 200 kW | 38,000− 38 , 000 − 78,000 | 78,000− 78 , 000 − 140,000 | 63,000− 63 , 000 − 143,000 | 140,000− 140 , 000 − 250,000 | Manufacturing, hotel, mid-size commercial",
+        "| 300 kW | 55,000− 55 , 000 − 110,000 | 110,000− 110 , 000 − 195,000 | 90,000− 90 , 000 − 195,000 | 195,000− 195 , 000 − 350,000 | Large commercial, light industrial",
+        "| 500 kW | 85,000− 85 , 000 − 180,000 | 180,000− 180 , 000 − 350,000 | 135,000− 135 , 000 − 305,000 | 320,000− 320 , 000 − 600,000 | Industrial, hospital wings, data centers"
+      ]
+    },
+    {
+      "n": 134,
+      "title": "Commercial Standby Generator Cost: 2026 Pricing by Capacity",
+      "header": [
+        "| | Capacity | Factory-Direct Equipment | Tier 1 Dealer Equipment | Total Installed (Factory-Direct) | Total Installed (Tier 1) | Typical Applications"
+      ],
+      "rows": [
+        "| 750 kW | 140,000− 140 , 000 − 280,000 | 280,000− 280 , 000 − 520,000 | 220,000− 220 , 000 − 460,000 | 460,000− 460 , 000 − 850,000 | Large industrial, critical infrastructure",
+        "| 1,000 kW | 200,000− 200 , 000 − 400,000 | 380,000− 380 , 000 − 700,000 | 300,000− 300 , 000 − 620,000 | 620,000− 620 , 000 − 1.2M | Hospitals, data centers, heavy industry",
+        "| 1,500 kW | 320,000− 320 , 000 − 650,000 | 600,000− 600 , 000 − 1.1M | 470,000− 470 , 000 − 970,000 | 970,000− 970 , 000 − 1.8M | Large data centers, manufacturing complexes",
+        "| 2,000+ kW | 450,000− 450 , 000 − 900,000+ | 850,000− 850 , 000 − 1.6M+ | 650,000− 650 , 000 − 1.35M+ | 1.35M− 1.35 M − 2.5M+ | Utility-scale backup, large campuses"
+      ]
+    },
+    {
+      "n": 134,
+      "title": "Commercial Standby Generator Cost: 2026 Pricing by Capacity",
+      "header": [
+        "| | Factor | Diesel Standby | Natural Gas Standby | Propane Standby"
+      ],
+      "rows": [
+        "| Equipment cost per kW | 180− 180 − 400 | 220− 220 − 500 | 200− 200 − 450",
+        "| Fuel infrastructure | 5,000− 5 , 000 − 50,000+ | 5,000− 5 , 000 − 25,000 | 3,000− 3 , 000 − 20,000",
+        "| Fuel cost per kWh | 0.08− 0.08 − 0.15 | 0.06− 0.06 − 0.12 | 0.12− 0.12 − 0.20",
+        "| Annual maintenance | 3,000− 3 , 000 − 15,000 | 2,000− 2 , 000 − 10,000 | 2,500− 2 , 500 − 12,000",
+        "| Runtime independence | High | Low | Medium",
+        "| Best for | Critical standby, large loads | Clean burning, small to medium | No gas line, remote"
+      ]
+    },
+    {
+      "n": 134,
+      "title": "Commercial Standby Generator Cost: 2026 Pricing by Capacity",
+      "header": [
+        "| | Capacity | ATS Equipment | ATS Installation | Total ATS Cost"
+      ],
+      "rows": [
+        "| 50-100 kW | 2,000− 2 , 000 − 6,000 | 2,000− 2 , 000 − 5,000 | 4,000− 4 , 000 − 11,000",
+        "| 150-300 kW | 5,000− 5 , 000 − 15,000 | 4,000− 4 , 000 − 10,000 | 9,000− 9 , 000 − 25,000",
+        "| 500-1,000 kW | 15,000− 15 , 000 − 40,000 | 8,000− 8 , 000 − 20,000 | 23,000− 23 , 000 − 60,000",
+        "| 1,500+ kW | 40,000− 40 , 000 − 100,000+ | 15,000− 15 , 000 − 40,000 | 55,000− 55 , 000 − 140,000+"
+      ]
+    },
+    {
+      "n": 134,
+      "title": "Commercial Standby Generator Cost: 2026 Pricing by Capacity",
+      "header": [],
+      "rows": [
+        "| | Component | 50-150 kW | 200-500 kW | 1,000+ kW",
+        "| Concrete pad/foundation | 3,000− 3 , 000 − 8,000 | 8,000− 8 , 000 − 20,000 | 20,000− 20 , 000 − 50,000",
+        "| Electrical tie-in and switchgear | 8,000− 8 , 000 − 25,000 | 25,000− 25 , 000 − 65,000 | 65,000− 65 , 000 − 150,000",
+        "| Exhaust system | 2,000− 2 , 000 − 6,000 | 5,000− 5 , 000 − 12,000 | 12,000− 12 , 000 − 25,000",
+        "| Cooling and ventilation | 3,000− 3 , 000 − 8,000 | 8,000− 8 , 000 − 18,000 | 18,000− 18 , 000 − 40,000"
+      ]
+    },
+    {
+      "n": 134,
+      "title": "Commercial Standby Generator Cost: 2026 Pricing by Capacity",
+      "header": [
+        "| | Capacity | Tier 1 Dealer Equipment | Tier 1 Installed Total"
+      ],
+      "rows": [
+        "| 100 kW | 35,000− 35 , 000 − 65,000 | 70,000− 70 , 000 − 130,000",
+        "| 500 kW | 180,000− 180 , 000 − 350,000 | 320,000− 320 , 000 − 600,000",
+        "| 1,000 kW | 380,000− 380 , 000 − 700,000 | 620,000− 620 , 000 − 1.2M"
+      ]
+    },
+    {
+      "n": 134,
+      "title": "Commercial Standby Generator Cost: 2026 Pricing by Capacity",
+      "header": [
+        "| | Capacity | Factory-Direct Equipment | Factory-Direct Installed Total"
+      ],
+      "rows": [
+        "| 100 kW | 16,000− 16 , 000 − 38,000 | 35,000− 35 , 000 − 75,000",
+        "| 500 kW | 85,000− 85 , 000 − 180,000 | 135,000− 135 , 000 − 305,000",
+        "| 1,000 kW | 180,000− 180 , 000 − 380,000 | 300,000− 300 , 000 − 620,000"
+      ]
+    },
+    {
+      "n": 134,
+      "title": "Commercial Standby Generator Cost: 2026 Pricing by Capacity",
+      "header": [
+        "| | Capacity | Annual Fuel (Exercise) | Annual Maintenance | Annual Testing | Total Annual"
+      ],
+      "rows": [
+        "| 100 kW | 800− 800 − 1,500 | 1,500− 1 , 500 − 3,500 | 800− 800 − 2,000 | 3,100− 3 , 100 − 7,000",
+        "| 500 kW | 3,000− 3 , 000 − 6,000 | 5,000− 5 , 000 − 12,000 | 2,000− 2 , 000 − 5,000 | 10,000− 10 , 000 − 23,000",
+        "| 1,000 kW | 6,000− 6 , 000 − 12,000 | 10,000− 10 , 000 − 22,000 | 4,000− 4 , 000 − 8,000 | 20,000− 20 , 000 − 42,000"
+      ]
+    },
+    {
+      "n": 135,
+      "title": "Commercial Generator Cost Per kW: 2026 Pricing Guide",
+      "header": [
+        "| | Source | Price | Cost Per kW | Warranty | Operating Hours"
+      ],
+      "rows": [
+        "| New Tier 1 (Cat dealer) | $225,000 | $450/kW | 1 to 2 years | Zero",
+        "| Used Tier 1 (Cummins broker) | $175,000 | $350/kW | None | 3,000 to 8,000",
+        "| Factory-direct new (ZC Power) | $110,000 | $220/kW | 1 year / 1,000 hours | Zero"
+      ]
+    },
+    {
+      "n": 135,
+      "title": "Commercial Generator Cost Per kW: 2026 Pricing Guide",
+      "header": [
+        "| | Cost Component | Used Tier 1 | Factory-Direct New | New Tier 1"
+      ],
+      "rows": [
+        "| Equipment cost/kW | $350 | $220 | $450",
+        "| Installation/kW | $250 | $250 | $250",
+        "| Fuel cost/kW-year | $180 | $150 | $140",
+        "| Maintenance/kW-year | $25 | $15 | $12",
+        "| Overhaul reserve/kW | $50 | $10 | $10",
+        "| 10-year TCO/kW | $2,950 | $1,820 | $2,130"
+      ]
+    },
+    {
+      "n": 136,
+      "title": "Commercial Generator Installation Cost: 2026 Per-kW Guide",
+      "header": [
+        "| | Generator Size | Equipment Cost | Installation Cost | Total Installed | Install % of Total"
+      ],
+      "rows": [
+        "| 20–50 kW | 6,000– 6 , 000– 25,000 | 5,000– 5 , 000– 15,000 | 12,000– 12 , 000– 45,000 | 35–45%",
+        "| 50–100 kW | 16,000– 16 , 000– 60,000 | 12,000– 12 , 000– 35,000 | 30,000– 30 , 000– 95,000 | 35–50%",
+        "| 100–250 kW | 45,000– 45 , 000– 90,000 | 25,000– 25 , 000– 65,000 | 75,000– 75 , 000– 160,000 | 35–55%",
+        "| 250–500 kW | 90,000– 90 , 000– 300,000 | 60,000– 60 , 000– 125,000 | 150,000– 150 , 000– 425,000 | 35–50%",
+        "| 500–1,000 kW | 175,000– 175 , 000– 425,000 | 100,000– 100 , 000– 200,000 | 300,000– 300 , 000– 625,000 | 30–45%",
+        "| 1,500+ kW | 350,000– 350 , 000– 1M+ | 150,000– 150 , 000– 350,000+ | 500,000– 500 , 000– 1.5M+ | 25–40%"
+      ]
+    },
+    {
+      "n": 136,
+      "title": "Commercial Generator Installation Cost: 2026 Per-kW Guide",
+      "header": [],
+      "rows": [
+        "| | Component | 50–150 kW | 200–500 kW | 1,000+ kW",
+        "| Concrete pad / foundation | 2,000– 2 , 000– 5,000 | 5,000– 5 , 000– 15,000 | 15,000– 15 , 000– 40,000",
+        "| Electrical labor and tie-in | 5,000– 5 , 000– 15,000 | 15,000– 15 , 000– 35,000 | 35,000– 35 , 000– 80,000",
+        "| ATS (supply + install) | 2,000– 2 , 000– 8,000 | 8,000– 8 , 000– 25,000 | 25,000– 25 , 000– 60,000",
+        "| Fuel tank / system | 3,000– 3 , 000– 8,000 | 8,000– 8 , 000– 20,000 | 20,000– 20 , 000– 50,000",
+        "| Permits and inspections | 500– 500– 2,000 | 1,000– 1 , 000– 5,000 | 3,000– 3 , 000– 10,000",
+        "| Commissioning and load bank | 1,000– 1 , 000– 3,000 | 3,000– 3 , 000– 8,000 | 8,000– 8 , 000– 20,000",
+        "| Delivery / crane / logistics | 1,000– 1 , 000– 3,000 | 3,000– 3 , 000– 8,000 | 8,000– 8 , 000– 25,000"
+      ]
+    },
+    {
+      "n": 136,
+      "title": "Commercial Generator Installation Cost: 2026 Per-kW Guide",
+      "header": [],
+      "rows": [
+        "| | Phase | 50–150 kW | 200–500 kW | 1,000+ kW"
+      ]
+    },
+    {
+      "n": 137,
+      "title": "Small Business Generator Cost: 2026 Pricing Guide (20–100 kW)",
+      "header": [
+        "| | Generator Size | Typical Use Case | Equipment Cost (FOB)"
+      ],
+      "rows": [
+        "| 20 kW | Small retail, office, café | 3,500– 3 , 500– 8,000",
+        "| 30 kW | Restaurant, small clinic, boutique | 5,000– 5 , 000– 12,000",
+        "| 50 kW | Medium retail, warehouse, restaurant | 10,000– 10 , 000– 20,000",
+        "| 75 kW | Large restaurant, medical clinic, office | 16,000– 16 , 000– 30,000",
+        "| 100 kW | Medical, light industrial, small hotel | 22,000– 22 , 000– 40,000"
+      ]
+    },
+    {
+      "n": 137,
+      "title": "Small Business Generator Cost: 2026 Pricing Guide (20–100 kW)",
+      "header": [
+        "| | Region | Equipment Cost | Installation Cost | Total Installed | Cost per kW"
+      ],
+      "rows": [
+        "| United States | 3,500– 3 , 500– 40,000 | 5,000– 5 , 000– 35,000 | 8,000– 8 , 000– 75,000 | 300– 300– 600",
+        "| Africa (Nigeria, Kenya, SA) | 3,500– 3 , 500– 40,000 | 6,000– 6 , 000– 45,000 | 10,000– 10 , 000– 85,000 | 400– 400– 700",
+        "| Middle East (UAE, Saudi, Qatar) | 3,500– 3 , 500– 40,000 | 5,500– 5 , 500– 38,000 | 9,000– 9 , 000– 78,000 | 350– 350– 600",
+        "| Southeast Asia (Indonesia, Philippines, Vietnam) | 3,500– 3 , 500– 40,000 | 4,000– 4 , 000– 28,000 | 8,000– 8 , 000– 68,000 | 250– 250– 500",
+        "| Latin America (Brazil, Mexico, Colombia) | 3,500– 3 , 500– 40,000 | 5,000– 5 , 000– 32,000 | 9,000– 9 , 000– 72,000 | 300– 300– 550"
+      ]
+    },
+    {
+      "n": 138,
+      "title": "Generator Brand Comparison Price: Tier 1 vs Factory-Direct",
+      "header": [
+        "| | Brand / Tier | Model | Equipment Price (2026) | Price per kW"
+      ],
+      "rows": [
+        "| Caterpillar (Tier 1) | C4.4 100 kW | ~ 55,000− 55 , 000 − 65,000 | 550− 550 − 650/kW",
+        "| Cummins (Tier 1) | C100D6 100 kW | ~ 45,000− 45 , 000 − 55,000 | 450− 450 − 550/kW",
+        "| Kohler / Rehlko (Tier 2) | 100REOZJF | ~ 25,500− 25 , 500 − 35,840 list | 255− 255 − 358/kW",
+        "| Generac (Tier 2) | SG100 100 kW | ~ 28,000− 28 , 000 − 35,000 | 280− 280 − 350/kW",
+        "| Factory-Direct OEM (Tier 3) | 100 kW silent set | ~ 12,000− 12 , 000 − 18,000 | 120− 120 − 180/kW"
+      ]
+    },
+    {
+      "n": 138,
+      "title": "Generator Brand Comparison Price: Tier 1 vs Factory-Direct",
+      "header": [
+        "| | Brand / Tier | Model | Equipment Price (2026) | Price per kW"
+      ],
+      "rows": [
+        "| Caterpillar (Tier 1) | C15 500 kW | ~ 150,000− 150 , 000 − 180,000 | 300− 300 − 360/kW",
+        "| Cummins (Tier 1) | C500D5 500 kW | ~ 120,000− 120 , 000 − 150,000 | 240− 240 − 300/kW",
+        "| Kohler / Rehlko (Tier 2) | 500REOZJC | ~ 113,000− 113 , 000 − 154,000 | 226− 226 − 308/kW",
+        "| Generac (Tier 2) | SD500 500 kW | ~ 90,000− 90 , 000 − 110,000 | 180− 180 − 220/kW",
+        "| Factory-Direct OEM (Tier 3) | 500 kW silent set | ~ 35,000− 35 , 000 − 55,000 | 70− 70 − 110/kW"
+      ]
+    },
+    {
+      "n": 138,
+      "title": "Generator Brand Comparison Price: Tier 1 vs Factory-Direct",
+      "header": [
+        "| | Brand / Tier | Model | Equipment Price (2026) | Price per kW"
+      ],
+      "rows": [
+        "| Caterpillar (Tier 1) | 3512 1,000 kW | ~ 350,000− 350 , 000 − 450,000 | 350− 350 − 450/kW",
+        "| Cummins (Tier 1) | QSK60 2,000 kW | ~ 1,349,000− 1 , 349 , 000 − 1,399,000 | 675− 675 − 700/kW",
+        "| MTU (Tier 1) | Series 4000 1,500 kW | ~ 400,000− 400 , 000 − 500,000 | 267− 267 − 333/kW",
+        "| Factory-Direct OEM (Tier 3) | 1,000 kW silent set | ~ 78,000− 78 , 000 − 120,000 | 78− 78 − 120/kW"
+      ]
+    },
+    {
+      "n": 139,
+      "title": "Natural Gas Generator Price: 15 K − 15K−750K + Diesel Comparison",
+      "header": [
+        "| | Size Class | Power Output | Typical Applications | Equipment Price Range"
+      ],
+      "rows": [
+        "| Small Commercial | 20-60 kW | Retail, restaurants, small offices | 13,000− 13 , 000 − 45,000",
+        "| Mid-Range | 70-150 kW | Clinics, grocery stores, light manufacturing | 40,000− 40 , 000 − 120,000",
+        "| Industrial | 200-500 kW | Hospitals, data centers, heavy industry | 90,000− 90 , 000 − 300,000+",
+        "| Large Industrial | 500-1,000+ kW | Plants, critical infrastructure | 175,000− 175 , 000 − 750,000+"
+      ]
+    },
+    {
+      "n": 139,
+      "title": "Natural Gas Generator Price: 15 K − 15K−750K + Diesel Comparison",
+      "header": [
+        "| | Fuel Type | Cost per kWh (2026) | Annual Cost at 1,000 hrs (500 kW)"
+      ],
+      "rows": [
+        "| Natural Gas | 0.10− 0.10 − 0.16 | 50,000− 50 , 000 − 80,000",
+        "| Diesel | 0.19− 0.19 − 0.27 | 95,000− 95 , 000 − 135,000",
+        "| Annual Savings (NG) | N/A | 45,000− 45 , 000 − 55,000"
+      ]
+    },
+    {
+      "n": 140,
+      "title": "Natural Gas Generator Installation: Cost & Timeline",
+      "header": [
+        "| | Generator Tier | Typical Output | Equipment Cost | Installed Cost"
+      ],
+      "rows": [
+        "| Residential whole-home | 10-26 kW | 6,000− 6 , 000 − 15,000 | 8,500− 8 , 500 − 20,000+",
+        "| Commercial standby | 50-200 kW | 20,000− 20 , 000 − 80,000 | 30,000− 30 , 000 − 110,000",
+        "| Industrial / prime | 500 kW+ | 100,000− 100 , 000 − 300,000+ | 150,000− 150 , 000 − 400,000+"
+      ]
+    },
+    {
+      "n": 141,
+      "title": "Commercial Generator Price: 300 − 300−450/kW Equipment Guide",
+      "header": [
+        "| | Size Class | Equipment Price | Installed Price | Cost per kW (Equipment)"
+      ],
+      "rows": [
+        "| 20-50 kW | 22,000− 22 , 000 − 35,000 | 45,000− 45 , 000 − 70,000 | 600− 600 − 1,100",
+        "| 51-99 kW | 35,000− 35 , 000 − 52,000 | 70,000− 70 , 000 − 110,000 | 450− 450 − 680"
+      ]
+    },
+    {
+      "n": 141,
+      "title": "Commercial Generator Price: 300 − 300−450/kW Equipment Guide",
+      "header": [
+        "| | Size Class | Equipment Price | Installed Price | Cost per kW (Equipment)"
+      ],
+      "rows": [
+        "| 100-200 kW | 55,000− 55 , 000 − 110,000 | 120,000− 120 , 000 − 220,000 | 350− 350 − 550",
+        "| 250-500 kW | 120,000− 120 , 000 − 240,000 | 220,000− 220 , 000 − 450,000 | 300− 300 − 480"
+      ]
+    },
+    {
+      "n": 141,
+      "title": "Commercial Generator Price: 300 − 300−450/kW Equipment Guide",
+      "header": [
+        "| | Size Class | Equipment Price | Installed Price | Cost per kW (Equipment)"
+      ],
+      "rows": [
+        "| 600-1,000 kW | 250,000− 250 , 000 − 400,000 | 500,000− 500 , 000 − 800,000 | 250− 250 − 400",
+        "| 1,500-2,000 kW | 500,000− 500 , 000 − 750,000 | 900,000− 900 , 000 − 1,500,000 | 250− 250 − 375"
+      ]
+    },
+    {
+      "n": 141,
+      "title": "Commercial Generator Price: 300 − 300−450/kW Equipment Guide",
+      "header": [
+        "| | Brand | 1 MW Equipment Price | Cost per kW | Positioning"
+      ],
+      "rows": [
+        "| ZC Power (Factory-Direct) | 125,000− 125 , 000 − 180,000 | 125− 125 − 180 | Value-Industrial / Custom OEM",
+        "| Generac | 250,000− 250 , 000 − 320,000 | 250− 250 − 320 | Value Commercial",
+        "| Cummins | 300,000− 300 , 000 − 380,000 | 300− 300 − 380 | Mid-Premium / Global Support",
+        "| Kohler | 350,000− 350 , 000 − 420,000 | 350− 350 − 420 | Premium / Sensitive Loads",
+        "| Caterpillar | 450,000− 450 , 000 − 600,000 | 450− 450 − 600 | Ultra-Premium / Heavy Industrial"
+      ]
+    },
+    {
+      "n": 141,
+      "title": "Commercial Generator Price: 300 − 300−450/kW Equipment Guide",
+      "header": [
+        "| | kW Rating | Equipment Cost | 5-Year EFA Monthly | Operating Lease Monthly"
+      ],
+      "rows": [
+        "| 50 kW | $30,000 | 550− 550 − 750 | 350− 350 − 500",
+        "| 150 kW | $80,000 | 1,400− 1 , 400 − 1,900 | 900− 900 − 1,200",
+        "| 500 kW | $180,000 | 3,200− 3 , 200 − 4,200 | 2,000− 2 , 000 − 2,800",
+        "| 1,000 kW | $300,000 | 5,300− 5 , 300 − 7,000 | 3,300− 3 , 300 − 4,600"
+      ]
+    },
+    {
+      "n": 142,
+      "title": "Generator Load Calculation: Step-by-Step Engineering Guide",
+      "header": [
+        "| | Load | Quantity | Running kW | PF | Running kVA"
+      ],
+      "rows": [
+        "| HVAC chiller | 1 | 45 | 0.85 | 53",
+        "| Air handling units | 4 | 3 each | 0.90 | 13",
+        "| Lighting | — | 18 | 0.95 | 19",
+        "| Medical equipment | — | 12 | 0.90 | 13",
+        "| Pumps | 2 | 5 each | 0.85 | 12",
+        "| Connected total | | | | 110 kVA"
+      ]
+    },
+    {
+      "n": 142,
+      "title": "Generator Load Calculation: Step-by-Step Engineering Guide",
+      "header": [
+        "| | Starting Method | Starting Current vs FLA | Starting kVA vs Running | Typical Voltage Dip Reduction"
+      ],
+      "rows": [
+        "| DOL (Direct On Line) | 5-7× | ~6× | Baseline",
+        "| Star-Delta (Y-Δ) | ~2-3× | ~2× | 40-50%",
+        "| Soft Starter | 1.5-2.5× | 1.5-2× | 40-60%",
+        "| VFD | 1.0-1.5× | 1.0-1.5× | 70-90%"
+      ]
+    },
+    {
+      "n": 143,
+      "title": "Backup Generator for Home: Complete 2026 Buying Guide | ZC Power",
+      "header": [
+        "| | kW Rating | Equipment Cost Range | Typical Applications"
+      ],
+      "rows": [
+        "| 8–10 kW | 2,500– 2 , 500– 4,000 | Essential circuits, small homes",
+        "| 14–18 kW | 4,000– 4 , 000– 6,000 | Mid-size homes, partial AC",
+        "| 20–22 kW | 5,000– 5 , 000– 7,500 | Large homes, whole-house backup",
+        "| 26–48 kW | 7,000– 7 , 000– 15,000 | Estates, large properties",
+        "| 48+ kW | 15,000– 15 , 000– 30,000+ | Commercial-grade residential"
+      ]
+    },
+    {
+      "n": 144,
+      "title": "Stationary Generators for Hospitals: NFPA 99 Compliance Guide",
+      "header": [
+        "| | Facility Type | Bed Count | Typical Generator Size | Configuration",
+        "| Small clinic / outpatient | N/A | 30 — 100 kW | Single unit"
+      ],
+      "rows": [
+        "| Community hospital | 50 — 150 | 300 — 750 kW | Single or paralleled pair",
+        "| Large acute-care / teaching | 200 — 500+ | 1 MW — 3 MW+ | Paralleled N+1 plant",
+        "| Trauma center / Level 1 | 300 — 800+ | 2 MW — 5 MW+ | Paralleled N+1 or 2N"
+      ]
+    },
+    {
+      "n": 145,
+      "title": "500kW–4,000kW Heavy Duty Diesel Generator Fuel Consumption",
+      "header": [],
+      "rows": [
+        "| Fuel | 0.22– 0.22– 0.35/kWh | Diesel price × SFC ÷ alternator efficiency",
+        "Fuel consumption: 187.5 L/h",
+        "Fuel cost per kWh: ( 1.20/L×187.5L/h)÷750kW=∗∗ 1.20/ L × 187.5 L / h ) ÷ 750 kW = ∗ ∗ 0.30/kWh**",
+        "| Standby/urban | 8–24 hours",
+        "| Prime power with reliable fuel delivery | 24–48 hours",
+        "Output: 1,500 × 0.70 = 1,050 kW",
+        "Consumption: 1,050 × 0.23 = 241.5 L/h",
+        "Tank capacity: 241.5 × 72 × 1.1 = 19,127 L"
+      ]
+    },
+    {
+      "n": 146,
+      "title": "Commercial Generator Manufacturer: 10-Point Scorecard",
+      "header": [
+        "| | Project Type | Typical kW Range | Must-Have Certifications | Recommended Channel"
+      ],
+      "rows": [
+        "| Small retail or office | 50-150 kW | ISO9001 | Direct manufacturer or local dealer",
+        "| Medical clinic or school | 150-300 kW | ISO9001, CE | Direct manufacturer",
+        "| Hospital or data center | 500-2,000+ kW | ISO9001, CE, CCC, engine OEM authorization | Direct manufacturer",
+        "| Manufacturing plant | 300-1,500 kW | ISO9001, CE | Direct manufacturer",
+        "| Mining or oil and gas | 500-2,000+ kW | ISO9001, CE, industry-specific certs | Direct manufacturer",
+        "| Distributor/OEM program | 50-4000 kVA | ISO9001, CE, OEM/ODM capability | Direct manufacturer"
+      ]
+    },
+    {
+      "n": 147,
+      "title": "Standby Generator: Complete Technical Guide 2025 | ZC Power",
+      "header": [
+        "| | Size Range | Typical Cost Range | Common Applications"
+      ],
+      "rows": [
+        "| 8-20 kW | 2,000− 2 , 000 − 5,000 | Residential, small retail",
+        "| 20-50 kW | 5,000− 5 , 000 − 15,000 | Small commercial, restaurants",
+        "| 50-150 kW | 15,000− 15 , 000 − 40,000 | Medium commercial, offices",
+        "| 150-500 kW | 40,000− 40 , 000 − 150,000 | Large commercial, industrial",
+        "| 500-1000 kW | 150,000− 150 , 000 − 400,000 | Manufacturing, hospitals",
+        "| 1000+ kW | $400,000+ | Large industrial, data centers"
+      ]
+    },
+    {
+      "n": 148,
+      "title": "Heavy Duty Diesel Generator Price Guide (2026) | ZC Power",
+      "header": [
+        "| | Power Rating | Open Type (USD) | Silent Type (USD) | Containerized (USD) | Typical Applications"
+      ],
+      "rows": [
+        "| 100 kW | 15,000– 15 , 000– 22,000 | 18,000– 18 , 000– 27,000 | 22,000– 22 , 000– 32,000 | Small commercial, telecom, rural clinics",
+        "| 250 kW | 28,000– 28 , 000– 40,000 | 34,000– 34 , 000– 50,000 | 38,000– 38 , 000– 55,000 | Manufacturing plants, hotels, mid-size data centers",
+        "| 500 kW | 45,000– 45 , 000– 65,000 | 55,000– 55 , 000– 80,000 | 60,000– 60 , 000– 90,000 | Hospitals, large commercial facilities, industrial backup",
+        "| 1,000 kW | 85,000– 85 , 000– 120,000 | 105,000– 105 , 000– 150,000 | 115,000– 115 , 000– 165,000 | Mining operations, oil & gas, large manufacturing",
+        "| 1,500 kW | 130,000– 130 , 000– 180,000 | 160,000– 160 , 000– 220,000 | 175,000– 175 , 000– 240,000 | Heavy industry, utility-scale backup, desalination plants",
+        "| 2,000 kW+ | 180,000– 180 , 000– 300,000+ | 220,000– 220 , 000– 370,000+ | 250,000– 250 , 000– 420,000+ | Power stations, mega-construction, offshore platforms"
+      ]
+    },
+    {
+      "n": 148,
+      "title": "Heavy Duty Diesel Generator Price Guide (2026) | ZC Power",
+      "header": [
+        "| | Cost Category | % of Total | Typical Range (500 kW Project)"
+      ],
+      "rows": [
+        "| Equipment (genset) | 60 – 70% | 45,000– 45 , 000– 65,000",
+        "| Installation & labor | 15 – 25% | 12,000– 12 , 000– 22,000",
+        "| ATS & switchgear | 5 – 10% | 5,000– 5 , 000– 12,000",
+        "| Foundation & fuel system | 5 – 10% | 4,000– 4 , 000– 10,000",
+        "| Permits, inspections, commissioning | 2 – 5% | 2,000– 2 , 000– 5,000",
+        "| Total Project Cost | 100% | 68,000– 68 , 000– 114,000"
+      ]
+    },
+    {
+      "n": 148,
+      "title": "Heavy Duty Diesel Generator Price Guide (2026) | ZC Power",
+      "header": [
+        "| | Power Rating | Fuel Consumption (L/hr at 75% load) | Annual Fuel Cost (USD, 2,000 hrs)"
+      ],
+      "rows": [
+        "| 250 kW | 52 – 58 | 78,000– 78 , 000– 87,000",
+        "| 500 kW | 98 – 112 | 147,000– 147 , 000– 168,000",
+        "| 1,000 kW | 195 – 220 | 292,000– 292 , 000– 330,000",
+        "| 1,500 kW | 290 – 330 | 435,000– 435 , 000– 495,000"
+      ]
+    },
+    {
+      "n": 149,
+      "title": "Diesel vs Natural Gas Generator: Complete 2026 Guide | ZC Power",
+      "header": [
+        "| | Factor | Diesel | Natural Gas",
+        "| Fuel Energy Density | 129,000 BTU/gallon | 36,000 BTU/gallon equivalent",
+        "| Power Range | 10 kW to 4,000+ kW | 8 kW to 400 kW (typically)",
+        "| Initial Cost | Higher (20-30% premium) | Lower"
+      ],
+      "rows": [
+        "| Fuel Cost per kWh | 0.15− 0.15 − 0.25 | 0.08− 0.08 − 0.15",
+        "| Maintenance Frequency | More frequent | Less frequent",
+        "| Startup Reliability | 99%+ in disasters | 79% in major disasters",
+        "| Runtime Duration | Limited by tank size | Unlimited (if pipeline works)",
+        "| Code Compliance | Universal acceptance | Limited (no fire pumps)",
+        "| Emissions | Higher particulates | Lower CO2",
+        "| Expected Lifespan | 20-30 years | 15-20 years",
+        "| Cold Weather Starting | Reliable to -20°F | Generally easier",
+        "| Motor Starting Torque | Superior | Adequate for smaller loads"
+      ]
+    },
+    {
+      "n": 150,
+      "title": "Residential Stationary Generators: 2026 Sizing & Cost Guide",
+      "header": [
+        "| | Home Profile | Typical Load | Recommended Generator Size"
+      ],
+      "rows": [
+        "| Essentials only (lights, fridge, router) | 4-8 kW | 7.5-12 kW",
+        "| Partial home + small AC | 10-14 kW | 14-18 kW",
+        "| Whole house, average home | 16-20 kW | 20-24 kW",
+        "| Large home / multi-AC / EV charger | 24-32 kW | 26-32 kW",
+        "| Luxury estate / commercial-grade | 36-44 kW | 36-48 kW"
+      ]
+    },
+    {
+      "n": 150,
+      "title": "Residential Stationary Generators: 2026 Sizing & Cost Guide",
+      "header": [
+        "| | Generator Size | Unit Cost Range | Typical Application"
+      ],
+      "rows": [
+        "| 7.5-10 kW | 2,000− 2 , 000 − 3,500 | Essentials only",
+        "| 14-18 kW | 4,000− 4 , 000 − 5,500 | Partial home + small AC",
+        "| 20-24 kW | 5,000− 5 , 000 − 6,500 | Whole house, average home",
+        "| 26-32 kW | 6,500− 6 , 500 − 15,000 | Large home / multi-AC / EV charger",
+        "| 36-48 kW | 14,000− 14 , 000 − 21,000 | Luxury estate"
+      ]
+    },
+    {
+      "n": 150,
+      "title": "Residential Stationary Generators: 2026 Sizing & Cost Guide",
+      "header": [
+        "| | Fuel Type | Cost per Hour (22 kW) | Cost per Day"
+      ],
+      "rows": [
+        "| Natural gas | 1.50− 1.50 − 3.00 | ~ 36− 36 − 72",
+        "| Propane | 2.50− 2.50 − 4.00 | ~ 60− 60 − 96",
+        "| Diesel | Higher | ~$175"
+      ]
+    },
+    {
+      "n": 151,
+      "title": "Standby Natural Gas Generator: The Honest Buyer's Guide",
+      "header": [],
+      "rows": [
+        "Standby Natural Gas Generator Buyer’s Guide: Ratings, Reliability, Codes & Cost (2026)",
+        "| Standby (ESP) | About 200 to 500 hours a year, outage only | None | Around 70 percent | Emergency backup where the grid is the normal source",
+        "| Prime (PRP) | Unlimited hours at variable load | 10 percent for 1 hour in 12 | 70 to 80 percent | Sites with no reliable grid or long daily outages",
+        "| Continuous (COP) | Unlimited hours at constant load | None | 100 percent | Baseload or long-duration constant operation",
+        "| Engineering, permits, and AHJ fees | About 4,000to 4 , 000 t o 10,000"
+      ]
+    },
+    {
+      "n": 152,
+      "title": "1001+ kW Generators In Stock | Factory-Direct Pricing | ZC Power",
+      "header": [
+        "| | Specification | Cummins QST30/KTA50 | Caterpillar 3512 | Kohler 1000REOZMD"
+      ],
+      "rows": [
+        "| Standby Power Rating | 1000-1500 kW | 1000-1600 kW | 1000-1250 kW",
+        "| Engine Design Philosophy | Advanced electronic controls, compact footprint | Large displacement, heavy-duty construction | Reliable, serviceable design",
+        "| Best Application Fit | Data centers, high-tech facilities | Continuous heavy use, remote sites | Healthcare, commercial",
+        "| Fuel Efficiency at 75% Load | ~52-55 GPH diesel | ~54-58 GPH diesel | ~53-56 GPH diesel",
+        "| Typical Lead Time (New) | 50-70 weeks OEM | 45-65 weeks OEM | 40-60 weeks OEM"
+      ]
+    },
+    {
+      "n": 153,
+      "title": "Heavy Duty Diesel Generator Installation: Complete 2026 Guide",
+      "header": [
+        "| | Generator Size | Equipment | Installation & Labor | ATS/Switchgear | Foundation/Fuel | Permits/Commissioning | Total"
+      ],
+      "rows": [
+        "| 500 kW | 45,000– 45 , 000– 85,000 | 12,000– 12 , 000– 22,000 | 5,000– 5 , 000– 12,000 | 4,000– 4 , 000– 10,000 | 2,000– 2 , 000– 5,000 | 68,000– 68 , 000– 114,000",
+        "| 1,000 kW | 90,000– 90 , 000– 150,000 | 20,000– 20 , 000– 35,000 | 10,000– 10 , 000– 20,000 | 8,000– 8 , 000– 18,000 | 3,000– 3 , 000– 7,000 | 131,000– 131 , 000– 230,000",
+        "| 2,000+ kW | 180,000– 180 , 000– 400,000+ | 40,000– 40 , 000– 80,000 | 20,000– 20 , 000– 45,000 | 15,000– 15 , 000– 35,000 | 5,000– 5 , 000– 12,000 | 260,000– 260 , 000– 572,000+"
+      ]
+    },
+    {
+      "n": 154,
+      "title": "Silent Generator: Complete Technical Guide 2025 | ZC Power",
+      "header": [
+        "| | Type | Noise Level | Best For | Size Range"
+      ],
+      "rows": [
+        "| Inverter Portable | 50-60 dB | Camping, RV, light home backup | 1-7 kW",
+        "| Silent Portable | 60-70 dB | Residential, small commercial | 5-15 kW",
+        "| Silent Diesel (Canopy) | 65-75 dB | Commercial, industrial | 10-3,000+ kW",
+        "| Super Silent | 55-65 dB | Hospitals, data centers, residential | 10-2,000 kW"
+      ]
+    },
+    {
+      "n": 154,
+      "title": "Silent Generator: Complete Technical Guide 2025 | ZC Power",
+      "header": [
+        "| | kVA Range | Typical dB Level | Enclosure Type | Applications"
+      ],
+      "rows": [
+        "| 8-50 kVA | 65-75 dB | Standard silent | Small commercial, residential",
+        "| 50-200 kVA | 68-75 dB | Enhanced silent | Mid-size commercial",
+        "| 200-1000 kVA | 70-80 dB | Industrial silent | Large commercial, industrial",
+        "| 1000+ kVA | 75-85 dB | Containerized | Utility, large industrial"
+      ]
+    },
+    {
+      "n": 155,
+      "title": "How Long Can a Natural Gas Generator Run Continuously?",
+      "header": [],
+      "rows": [
+        "| Standby (ESP) | 100-500 hrs/yr | Varies, no overload | Emergency backup during outages",
+        "| Prime (PRP) | Unlimited | ~80% avg, 10% overload 1 hr in 12 | Primary power where the grid is absent or unreliable",
+        "| Continuous (COP) | Unlimited | 100% load | Constant, unvarying base load",
+        "Standby Rating: 100 to 500 Hours Per Year",
+        "Continuous Rating: 100 Percent Load, Unlimited Hours"
+      ]
+    },
+    {
+      "n": 156,
+      "title": "Generator Load Sharing: kW, kVAr and Unequal Ratings",
+      "header": [
+        "| | Quantity | Smaller set | Larger set | Combined load or base"
+      ],
+      "rows": [
+        "| Assumed real-power base | 500 kW | 1,000 kW | 1,500 kW",
+        "| Assumed apparent rating | 625 kVA | 1,250 kVA | 1,875 kVA",
+        "| Illustrative reactive base | 375 kVAr | 750 kVAr | 1,125 kVAr",
+        "| Allocated real output | 300 kW | 600 kW | 900 kW",
+        "| Allocated reactive output | 225 kVAr | 450 kVAr | 675 kVAr",
+        "| Calculated apparent output | 375 kVA | 750 kVA | 1,125 kVA",
+        "| Output power factor | 0.8 | 0.8 | 0.8"
+      ]
+    },
+    {
+      "n": 157,
+      "title": "Three Phase Generator Sizing: Formulas & Examples",
+      "header": [
+        "| | Factor | Single-Phase | Three-Phase",
+        "| Power delivery | Pulsing (hits zero each half-cycle) | Nearly constant",
+        "| Motor starting torque | Low; needs start capacitors | High; self-starting",
+        "| Conductor material for same kW | Baseline | ~25% less copper",
+        "| Typical applications | Homes, small offices, lighting | Industry, HVAC, commercial buildings"
+      ],
+      "rows": [
+        "| Common genset range | 5–50 kVA | 20–4,000 kVA",
+        "| Cost per kW of capacity | Higher | Lower"
+      ]
+    },
+    {
+      "n": 157,
+      "title": "Three Phase Generator Sizing: Formulas & Examples",
+      "header": [
+        "| | Genset Rating | Amps at 480V/60Hz | Amps at 400V/50Hz"
+      ],
+      "rows": [
+        "| 100 kVA | 120 A | 144 A",
+        "| 250 kVA | 301 A | 361 A",
+        "| 350 kVA | 421 A | 505 A",
+        "| 500 kVA | 601 A | 722 A"
+      ]
+    },
+    {
+      "n": 157,
+      "title": "Three Phase Generator Sizing: Formulas & Examples",
+      "header": [
+        "| | Load | kW | PF | Running kVA | Phase Notes"
+      ],
+      "rows": [
+        "| Compressor A, 50 HP, DOL start | 37 | 0.8 | 47 | Three-phase",
+        "| Compressor B, 50 HP, soft starter | 37 | 0.8 | 47 | Three-phase",
+        "| Welders (3) | 60 | 0.7 | 86 | Spread across phases",
+        "| HVAC | 40 | 0.8 | 50 | Three-phase",
+        "| Lighting & office | 25 | 0.9 | 28 | Single-phase, balanced"
+      ]
+    },
+    {
+      "n": 158,
+      "title": "Generator Sizing for EV Charger: Level 1 to DC Fast",
+      "header": [
+        "| | Charger | Charger Power | Recommended Genset",
+        "| Level 1, 120V 12A | 1.4 kW | 2–3 kW inverter"
+      ],
+      "rows": [
+        "| Level 2, 240V 32A | 7.2 kW | 10–12 kVA",
+        "| Level 2, 240V 48A | 11.5 kW | 15–18 kVA",
+        "| Level 2, three-phase 22 kW | 22 kW | 30–35 kVA",
+        "| DCFC 20–30 kW | 20–30 kW | 40–60 kVA",
+        "| DCFC 60 kW | 60 kW | 90–100+ kVA"
+      ]
+    },
+    {
+      "n": 158,
+      "title": "Generator Sizing for EV Charger: Level 1 to DC Fast",
+      "header": [
+        "| | Scenario | Fuel Burn | Effective Cost per kWh* | Cost per 100 km of Range*"
+      ],
+      "rows": [
+        "| 2.2 kW inverter, Level 1 (light load) | ~0.9 L/hr | ~$0.60 | ~$9",
+        "| 15 kVA diesel, 7.2 kW Level 2 (good load) | ~2.3 L/hr | ~$0.35 | ~$5.30",
+        "| 100 kVA diesel, 60 kW DCFC (optimal load) | ~17 L/hr | ~$0.31 | ~$4.60"
+      ]
+    },
+    {
+      "n": 159,
+      "title": "What Size Generator Do I Need? Free 2026 Calculator & Charts",
+      "header": [
+        "| | Home Size (sq ft) | Typical Generator Size",
+        "| Under 1,000 | 8-12 kW"
+      ],
+      "rows": [
+        "| 1,000-1,500 | 10-15 kW",
+        "| 1,500-2,000 | 12-18 kW",
+        "| 2,000-2,500 | 16-22 kW",
+        "| 2,500-3,500 | 22-36 kW",
+        "| 3,500+ | 37-48+ kW"
+      ]
+    },
+    {
+      "n": 159,
+      "title": "What Size Generator Do I Need? Free 2026 Calculator & Charts",
+      "header": [
+        "| | Factor | Gas Appliances | All-Electric"
+      ],
+      "rows": [
+        "| Typical 2,000 sq ft home | 14-22 kW | 25-36 kW",
+        "| Biggest loads | Central AC, well pump | AC + electric heat, water heater, range, dryer",
+        "| Size class | Baseline | Often one full class up"
       ]
     }
   ],
