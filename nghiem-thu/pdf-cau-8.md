@@ -14,8 +14,8 @@
 - Bản chuẩn: doc NCC khác 0 đổi. Tổ máy: 69 / 69 model bị tách có cấu hình con không chứa tờ = đúng model cũ; 139 cấu hình chỉ chứa một tờ mới (0 nguồn khác); 14 cấu hình (d) = n119 + tờ. Bộ phận: 14 động cơ + 5 đầu phát mới, 114 doc đổi, giá trị cũ mất 0 (trừ 4 `made_in` "?" → GB / CN theo hãng tờ ghi).
 - tab-to-may-so 0 lệch (mọi loại) · verify 0 lỗi · test suppliers 2.945 đạt / 0 lỗi / 2 bỏ qua · web/test 322 đạt · quality --check qua sau ghi mốc (voltage thiếu đơn vị 10,4 → 12,3 %: tờ HC "400/230"; engPower thiếu tốc độ 65,8 → 66,3 %).
 - Top 30 (cùng bidhist, gốc = cây gộp ba PR 40325c1b): 485 / 1.126 lượt đổi; 883 dòng vào / 883 ra; MỌI dòng đổi có lý do, 0 chưa giải thích (bảng dưới, `pdf-cau-8.tsv` phần top30).
-- PR 2 (thương hiệu / nơi sản xuất / loại máy / bước tải / ISO 8528): đang làm. Khảo sát chữ tờ: chỉ có ISO 8528-5 cấp G (pauway) và loại máy (cả 3 NCC: open / silent); thương hiệu, nơi sản xuất, bước tải % KHÔNG tờ nào ghi nguyên văn (chỉ email / tên công ty / câu quảng cáo; "突加" là sai lệch khi đóng tải, không phải % nhận tải).
-- PR 3 (voltgent Industrial Range + ô nạp khí cắt dòng): chưa làm.
+- PR 2 XONG (nháp): #1582 `pdf-cau-8/pr2` a49c2b26 (base `pdf-cau-8/chung`). genset_type: pauway "开式" 354, voltgent "OPEN + SILENT" 457 / "SILENT" 71, kaihua "open type" 242 / "Soundproof Type" 159 / "Open" 27 / "Silent" 27; iso8528_class pauway G3 434 / G2 47. Thương hiệu, nơi sản xuất, bước tải: KHÔNG tờ nào ghi nguyên văn → không khoá. spec-diff 2.027 bản ghi chỉ thêm hai khoá; tab-to-may-so 0; test 3.272 / 0 lỗi; top 30 0 / 1.126 đổi.
+- PR 3 (voltgent Industrial Range + ô nạp khí cắt dòng): CHƯA LÀM — bàn giao `nghiem-thu/pdf-cau-8-ban-giao.md` (phiên đã quá 45 % bộ nhớ).
 - Câu cần Khoa quyết:
   1. Đuôi chữ mã MTU tờ ghi mà web không ghi (kaihua 16V4000G23F ↔ 16V4000G23, 12V4000G43S ↔ 12V4000G43 …, 8 tờ): đang là cấu hình riêng (không đoán một mã). Đề xuất giữ.
   2. Tên in trên tờ bị cắt "PWY2500TF-6", "PWY2750TF-6" (tệp …-60.pdf): nạp theo tên in. Đề xuất giữ.
