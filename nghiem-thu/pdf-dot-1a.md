@@ -5,7 +5,7 @@
 - Tải + tách chữ cả 6 NCC trên Actions: nhánh `pdf-dot-1/tai-1a` (run 49036074886, 4 máy, 2 s / tệp, robots.txt; 0 lần 401/403/429/CAPTCHA).
   aosif 391/391 · landtop 149/490 (341 × 404) · fdk 393/394 (1 × 404) · wintpower 273/274 (1 không phải PDF) · westinpower 167/167 · longkai 211/212 (1 × 404).
 - **aosif: 0 tờ nạp, KHÔNG mở PR.** 117 tờ là ảnh (< 200 ký tự, cần OCR — đợt 3); 273 tờ chữ KHÔNG in tên tổ máy (chỉ "General Performance Data" + công suất + động cơ; tên ở ảnh), không gắn theo động cơ + công suất được (công suất tờ ≠ web, vd 4B3.9-G11 tờ 20 kVA/16 kW ↔ web AC24 20/17); 1 tờ in "Model AC2200" nhưng động cơ KTA50-G16B ↔ web QSK50-G16B* → chờ luật "cấu hình riêng". 134 bảng tờ aosif cũ (bản ghi động cơ không tổ máy) giữ nguyên.
-- **landtop-fuzhou: PR nháp #1581** `pdf-dot-1a/landtop` db61d750326e3219165ef0d741cb4f9d9aaa3107 (trên #1552 7066b565), KHÔNG merge.
+- **landtop-fuzhou: PR nháp #1581** `pdf-dot-1a/landtop` 374efcaf312359c491c2c6f1c68c8ce9b1160d79 (trên #1552, gộp main 3d78af17), KHÔNG merge.
   - Nạp 78 tờ. Kiểm bằng mã riêng: 2.758 giá trị / 145 bản ghi, mọi giá trị là ô ngay sau đúng ô nhãn trong chữ tờ → 0 sai.
   - spec-diff 0 đổi / 0 mất / 145 thêm; đảo vai 0; chuẩn hoá 0. tab-to-may-so 0 lệch. verify 0 lỗi. quality --check qua. Test suppliers 2.929 đạt (+2 bỏ qua; 1 lỗi do tôi xoá nhầm tệp nguồn khi thử, đã khôi phục, chạy lại đạt) · web/test 322 đạt.
   - Độ phủ (bản chuẩn, doc tổ máy landtop): 6 → 14 trường; model 679 → 679 (không tách doc); tần số / điện áp / pha / PF 0 → 78, dòng điện 77, khối lượng 78, môi trường 78, BĐK 60, mã động cơ 647 → 656. Giá trị NCC khác mất / đổi: 0.

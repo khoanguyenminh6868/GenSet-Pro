@@ -6,4 +6,5 @@
 - Báo cáo: `nghiem-thu/quyet-13-12-ncc.md` + `.tsv`.
 - Chờ quyết: bruno-generators chưa đổi vai (schema không có vai tháp đèn; đề xuất thêm vai `other`, PR riêng).
 - Điều phối làm trên web: bấm Xoá hai NCC (`supdeleted`) trước / khi merge #1574; kiểm `specmatch/meikangsi-sichuan`. Chi tiết ở báo cáo.
+- CI #1573: `spec-diff` xanh; `web` đỏ 1 ca `requests.spec.mjs:46` (bộ chọn Xuất xứ một dòng, theo phông) — ca của main: job web của #1564 và #1576 cũng đỏ ca này; cần sửa ở main (việc riêng). #1574: suppliers xanh.
 - Bị chặn: send_message về điều phối (theo brief), chỉ báo qua tệp.
