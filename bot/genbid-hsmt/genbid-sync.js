@@ -56,7 +56,7 @@ const writeJson = (f, o) => { fs.mkdirSync(path.dirname(f), { recursive: true })
 // Pure helpers (file choice, sections, Chương V parts and join, quote checks, history rows): sync-pure.js, tested in bot/test.
 const {
   sig, isDecisionFile, has, isGenset, histUrl, histTender, histWinningPrice, histPower, histNeedsConfig, configText, setsOf, histConfigOf, withNormHighlights,
-  histTbmtUrl, CFG_FILE_RE, CFG_SKIP_RE, plainVi, chapterV, specsPick, specsFinish, isServiceTender, isAutoTender, NOTICE_MAX,
+  histTbmtUrl, CFG_FILE_RE, histCfgPick, plainVi, chapterV, specsPick, specsFinish, isServiceTender, isAutoTender, NOTICE_MAX,
   GOODS_MAX, WEBFORM_MAX, KEEP, splitSections, technicalOfIII, chapterRuns, trimHsmt, compact, headCut, noticeBody,
   densestCut, SPECS_PART_OVERLAP, SPECS_PARTS_MAX, partsOf, specsMerge, specsEmpty, partHead, askCut, askTrace,
   checkResult, comparedNothing, unwrapAnalysis, missedAuto, feedMerge, autoConfigSkip, apiBudgetOf, aiUseOf, AI_TASK_OF, spendMeter, searchTermsOf, mergeFound, isGpkd,
@@ -950,7 +950,7 @@ async function histReadConfig(ctx, page, d, ro = null) {
   const fb = (cfg) => histPickConfig([cfg, kc, wc]) || cfg;
   if (ro) { const w = await ro.check(); if (w) return { stopped: w }; } // Sync: hết giờ / có việc chờ thì không mở trang tệp
   const f = await snippet(page, "files-extract.js");
-  const pick = (f.files || []).filter((x) => CFG_FILE_RE.test(x.name.normalize("NFC")) && !CFG_SKIP_RE.test(x.name.normalize("NFC"))).slice(0, 2);
+  const pick = histCfgPick(f.files, { hasReq: !!(kc?.text || wc?.text) });
   if (!pick.length) return fb({ kvas: [], text: "", src: (f.files || []).length ? "HSMT không có tệp yêu cầu kỹ thuật" : "không có tệp HSMT", at: now() });
   if (!agentStarted) { ps("GenBid-HSMT.ps1", ["-StartOnly"], 5); agentStarted = true; }
   const dir = path.join(ROOT, "genbid-work", "histcfg"), list = path.join(dir, `files-${key}.txt`);
