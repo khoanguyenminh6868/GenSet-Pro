@@ -140,7 +140,8 @@ for (let gi = 0; gi < hist.length; gi++) {
   const key = d.notifyNo, text = d.config.text, kvaText = (d.config.kvas || []).map((k) => `${k.v} ${k.u}`).join(", ");
   // The HSMT text tells what each bare figure of `kvas` is (standby, maximum, engine): sizesOf context.
   const found = B.sizesOf([kvaText, d.bidName], d.bidName, text);
-  const runs = found.length > 1 ? found.slice(0, B.MAX_SIZES).map((s) => ({ cap: s.cap, sizing: { size: s, sizes: found } })) : [{ cap: B.capacity([d.bidName, kvaText]), sizing: null }];
+  // Parts of one size that ask differently are runs of their own (runsOf / partSizesOf, Khoa 13/12/2026); a code without it: by size.
+  const runs = B.runsOf ? B.runsOf(found, text, () => B.capacity([d.bidName, kvaText])) : found.length > 1 ? found.slice(0, B.MAX_SIZES).map((s) => ({ cap: s.cap, sizing: { size: s, sizes: found } })) : [{ cap: B.capacity([d.bidName, kvaText]), sizing: null }];
   runs.forEach((rn, ri) => {
     if (!rn.cap) return;
     const id = `${gi}:${key}#${ri}`;
@@ -148,7 +149,7 @@ for (let gi = 0; gi < hist.length; gi++) {
     let val;
     try {
       // The group of this run's size, as prep (originOfHsmt `sizing`); a code without the parameter ignores it.
-      const hints0 = B.hintsOf(text, "", rn.sizing), auto = B.originOfHsmt(text, rn.sizing), origin = auto?.origin || "all", sync = BP.brandSyncOf(text);
+      const hints0 = B.hintsOf(text, "", rn.sizing), auto = B.originOfHsmt(text, rn.sizing), origin = auto?.origin || "all", sync = B.syncOfRun ? B.syncOfRun(text, rn.sizing) : BP.brandSyncOf(text);
       const partsOnly = B.partsOnlyOf(origin, text, rn.sizing), brand = auto?.basis === "brand" && !partsOnly;
       const { cat, facts } = catFor(origin, sync, partsOnly, brand, B.gensetOriginOf ? B.gensetOriginOf(origin, text, rn.sizing) : origin);
       const R = B.candidates(cat, rn.cap, hints0, { suppliers: sups, origin, cn, sync, facts, ...(blocked ? { blocked } : {}), ...(stdMap ? { std: stdMap } : {}) });

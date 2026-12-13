@@ -23,7 +23,7 @@ const REPO = path.join(ROOT, "..");
 const LOG = path.join(ROOT, "discover-log.json");
 // Companies Khoa works with: checked first on every run (seeds), each by a search on its own name.
 const WATCH = path.join(ROOT, "discover-watchlist.json");
-const ROLES = new Set(["genset_oem", "engine_maker", "alternator_maker", "controller_maker", "distributor"]);
+const ROLES = new Set(["genset_oem", "engine_maker", "alternator_maker", "controller_maker", "distributor", "other"]);
 const KINDS = new Set(["genset", "engine", "alternator"]);
 const FUELS = new Set(["diesel", "gas", "dual", "hfo", "gasoline", "other"]);
 const RATINGS = new Set(["prime", "standby", "continuous", "unspecified"]);

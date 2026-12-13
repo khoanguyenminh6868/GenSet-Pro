@@ -114,7 +114,7 @@ test("dây: tệp scan > 40 trang tìm Chương V trước bằng --find như l�
   assert.equal(P.REQ_SCAN_FIND, Number(spec[1]), "cùng ngưỡng với specs");
   const ro = body("histFileTextRo");
   assert.match(ro, /ocrTextStoppable\(plain, REQ_SCAN_FIND, ro, /);
-  assert.match(ro, /histArchivePick\(files, \{ focus: true \}\)/);
+  assert.match(ro, /histArchivePick\(files, \{ focus: true, wide \}\)/);
   assert.match(ro, /reqReadEach\([^\n]*ro\.check\)/);
   const st = body("ocrTextStoppable");
   assert.match(st, /"--find", String\(find\)/);
@@ -125,7 +125,7 @@ test("dây: tệp scan > 40 trang tìm Chương V trước bằng --find như l�
   assert.match(body("ocrText"), /cp\.spawnSync\(process\.execPath, \[path\.join\(KIT, "ocr-pdf\.js"\), f, "--find", String\(find\)\]/);
   assert.match(body("ocrText"), /return ocrResult\(r, f, t0, name\)/);
   assert.match(body("fileText"), /return ocrText\(f, find, name\)/);
-  assert.match(body("histFileText"), /histArchivePick\(files\)\.map\(/);
+  assert.match(body("histFileText"), /histArchivePick\(files, \{ wide \}\)\.map\(/);
 });
 
 test("dây historyConfigRound / histReadConfig: gói dừng giữa chừng không ghi gì và không tính lỗi; dấu 'quá lâu' ở tệp riêng; kiểm giờ trước tệp và sau tải", () => {
