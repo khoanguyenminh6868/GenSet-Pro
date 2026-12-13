@@ -7449,7 +7449,8 @@
     return Number(m[1].replace(",", "."));
   };
   // [label, values] of a line: label | value | … , or label | value | label | value (`pairs`), or "label：value".
-  const sheetLabels = (line, pairs) => {
+  // (Tên gsSheetLabels: `sheetLabels` của tờ PDF pauway (#1544) đã có ở trên, cùng phạm vi.)
+  const gsSheetLabels = (line, pairs) => {
     const c = cellsOf(line);
     if (!pairs) return c.length ? [[c[0], c.slice(1)]] : [];
     const out = [];
@@ -7518,7 +7519,7 @@
           if (parts.length !== 2 || vs.some((y) => y == null)) n1(`công suất ${lv.level} không đọc được: để trống`, line);
           else lv.order.forEach((u, i) => put(lv.level, u, vs[i]));
         }
-        for (const [label, vals] of sheetLabels(line, x.pairs)) {
+        for (const [label, vals] of gsSheetLabels(line, x.pairs)) {
           if (x.stop && x.stop.test(label)) { stopped = true; break; }
           if (x.model.label && model == null && x.model.label.test(label)) model = String(vals[0] || "").trim() || null;
           if (x.freq && freq == null && x.freq.test(label)) { const m = String(vals[0] || "").trim().match(/^(50|60)\s*(?:hz)?$/i); freq = m ? Number(m[1]) : 0; }
