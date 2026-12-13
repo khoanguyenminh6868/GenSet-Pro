@@ -106,15 +106,57 @@
   // Bộ điều khiển của tổ máy (cot-bo-dieu-khien, Khoa 13/12/2026): ô "controller" của dòng nguồn, đúng nguồn của trường controller_model
   // trong bản chuẩn (chi tiết). text = chữ nguồn (hiện ở cột); tags = tên để lọc: "<hãng> <model>" theo controllersIn của catalog.js,
   // mã chưa biết hãng giữ chữ nguồn ("RUIFEN6120"), ô ghi nhiều bộ điều khiển có nhiều tên.
+  // Đuôi đời / hậu tố viết CÁCH hoặc trong ngoặc ngay sau chữ model controllersIn nhận ("Deepsea 6120 MKII", "HGM 6120 U",
+  // "DSE7320 (MK2)", "HGM6110 CAN"; soát #1631 lỗi 2): controllersIn (dùng chung với ô lọc, không đổi) bỏ phần đó, nên chi tiết từng lấy
+  // doc của đời KHÁC và nói "không ghi đời". Ở đây đọc đuôi đó để chi tiết chỉ nhận doc của đúng model + đuôi (ctlPick). Trong ngoặc chỉ
+  // nhận dạng MK ("(AMF + ATS)" là chức năng); viết cách là 1–3 chữ HOA trọn từ ("Control System" không phải đuôi).
+  const SUFFIX_RE = [/^\s*\(\s*(MK\s?(?:III|II|I|[1-3]))\s*\)/i, /^\s+(MK\s?(?:III|II|I|[1-3]))(?![A-Za-z0-9])/i, /^\s+([A-Z]{1,3})(?![A-Za-z0-9.])/];
+  const suffixAfter = (text, at) => { const rest = text.slice(at); for (const re of SUFFIX_RE) { const m = rest.match(re); if (m) return m[1].replace(/\s+/g, "").toUpperCase(); } return null; };
+  // Phần của ô ghi nhiều bộ ("DSE7320 / EMCP4.4") mà controllersIn không nhận ra gì nhưng có dạng mã (chữ + số): vẫn là MỘT bộ của ô
+  // (soát #1631 lỗi 1: "một trong hai", không giấu bộ thứ hai). Tách theo "/", "+", "," ngoài ngoặc; phần trong ngoặc bỏ.
+  const segsOf = (text) => String(text).replace(/\([^()]*\)/g, " ").split(/[\/+,]|\s(?:or|hoặc)\s/i).map((x) => x.trim()).filter(Boolean);
   function ctlOf(text) {
-    const found = root.GenbidCatalog?.controllersIn ? root.GenbidCatalog.controllersIn(`controller ${text}`) : [];
+    const C = root.GenbidCatalog;
+    const found = C?.controllersIn ? C.controllersIn(`controller ${text}`) : [];
     const tags = found.length === 1 && !found[0].model ? [] : found.map((c) => (c.model ? `${c.brand} ${c.model}` : c.brand));
-    // models: các model controllersIn nhận ra trong ô (chi tiết tìm doc bản chuẩn theo khoá danh mục `key`); brands: hãng ghi mà
-    // không có model (Mebay 6120). Ô hai bộ ("HGM6110/DSE7320") có hai model: một trong hai, theo nguồn.
-    const keyOf = root.GenbidCatalog?.keyOf || ((s) => String(s));
-    const models = [], brands = [];
-    for (const c of found) if (c.model) { if (!models.some((m) => m.key === keyOf(c.model))) models.push({ brand: c.brand, model: c.model, key: keyOf(c.model) }); } else if (!brands.includes(c.brand)) brands.push(c.brand);
-    return { text, tags: tags.length ? [...new Set(tags)] : [text], models, brands };
+    // models: các model controllersIn nhận ra trong ô (chi tiết tìm doc bản chuẩn theo khoá danh mục `key`; `suffix` = đuôi viết cách,
+    // `key` khi đó là khoá model + đuôi, `base` là khoá không đuôi); brands: hãng ghi mà không có model (Mebay 6120); unknown: phần
+    // ô không nhận ra mà có dạng mã ("EMCP4.4"). Ô hai bộ ("HGM6110/DSE7320") có hai mục: một trong hai, theo nguồn.
+    const keyOf = C?.keyOf || ((s) => String(s));
+    const src = `controller ${text}`, models = [], brands = [], used = new Set();
+    for (const c of found) {
+      if (!c.model) { if (!brands.includes(c.brand)) brands.push(c.brand); continue; }
+      // controllersIn trả theo thứ tự hãng, nên tìm chữ model từ đầu ô (cùng chữ xuất hiện hai lần thì lấy lần sau lần đã dùng).
+      let at = c.text ? src.indexOf(c.text) : -1;
+      while (at >= 0 && used.has(at)) at = src.indexOf(c.text, at + 1);
+      if (at >= 0) used.add(at);
+      const suffix = at >= 0 ? suffixAfter(src, at + c.text.length) : null;
+      const base = keyOf(c.model), key = suffix ? keyOf(`${c.model}${suffix}`) : base;
+      if (!models.some((m) => m.key === key)) models.push({ brand: c.brand, model: c.model, key, ...(suffix ? { suffix, base } : {}), at: at < 0 ? 1e9 : at });
+    }
+    // Thứ tự như ô nguồn ghi ("HGM6110/DSE7320": HGM6110 trước), không theo thứ tự hãng của CONTROLLERS.
+    models.sort((a, b) => a.at - b.at);
+    for (const m of models) delete m.at;
+    const unknown = found.length ? segsOf(text).filter((x) => /[A-Za-z]/.test(x) && /\d/.test(x) && !(C?.controllersIn ? C.controllersIn(`controller ${x}`) : []).length) : [];
+    return { text, tags: tags.length ? [...new Set(tags)] : [text], models, brands, unknown };
+  }
+  // Doc bản chuẩn cho một model của ô (to-may-bdk; trang tải `cands` rồi gọi lại với `has` = doc có số):
+  //   có đuôi nguồn ghi → CHỈ doc đúng model + đuôi (cách viết MK2 = MKII), không lấy đời / biến thể khác;
+  //   không đuôi → GenbidSpecStd.ctlDocsOf (đúng khoá có số, rồi các đời GENERATION có số).
+  // → { keys, gen, kind: "đời" (MKII / MKIII) | "biến thể" (HGM6120 → HGM6120N, AMF25 → InteliLite 4 AMF25), cands, noData: khoá
+  // đời / biến thể khác có trong hệ thống mà chưa có số }.
+  function ctlCands(m, keys) {
+    const S = root.GenbidSpecStd;
+    if (!S || !m?.key) return [];
+    if (m.suffix) { const ks = new Set(keys); return [...new Set([m.key, S.ctlAlias(m.key)])].filter((k) => ks.has(k)); }
+    return S.ctlDocCandidates(m.key, keys);
+  }
+  function ctlPick(m, keys, has) {
+    const S = root.GenbidSpecStd, cands = ctlCands(m, keys);
+    if (m.suffix) { const k = cands.find((x) => has(x)); return { keys: k ? [k] : [], gen: false, kind: null, cands, noData: [] }; }
+    const res = S.ctlDocsOf(m.key, cands, has);
+    const kind = res.gen ? (res.keys.every((k) => /MK(II|III)$/.test(k)) ? "đời" : "biến thể") : null;
+    return { ...res, kind, cands, noData: res.gen ? cands.filter((k) => k !== m.key && !res.keys.includes(k) && !has(k)) : [] };
   }
   // Hãng đầu phát của một dòng để lọc: NO_PART = dòng không có đầu phát, NO_MAKE = có mã đầu phát mà chưa rõ hãng.
   const NO_PART = "—", NO_MAKE = "?";
@@ -528,4 +570,5 @@
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   Object.assign(api, extra); // ba-viec-man-hinh: dòng riêng, không sửa dòng `api` (nhánh khác cũng sửa dòng đó)
   Object.assign(api, { lister }); // tang-toc-to-may: dòng riêng như trên
+  Object.assign(api, { ctlOf, ctlCands, ctlPick }); // to-may-bdk: dòng riêng như trên
 })(typeof window !== "undefined" ? window : globalThis);

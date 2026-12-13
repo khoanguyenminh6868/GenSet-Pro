@@ -4818,9 +4818,11 @@ let gsCtlKeyMemo = { cat: null, keys: [] };
 const gsCtlKeys = () => { const cat = catalog(); if (gsCtlKeyMemo.cat !== cat) gsCtlKeyMemo = { cat, keys: (cat.controllers || []).map((e) => e.key) }; return gsCtlKeyMemo.keys; };
 const gsFieldCount = (doc) => Object.values(doc?.fields || {}).filter((l) => Array.isArray(l) && l.length).length;
 function gsCtlModelHtml(r, x, c, m) {
-  const S = window.GenbidSpecStd, TM = window.GenbidToMay, cands = S.ctlDocCandidates(m.key, gsCtlKeys());
-  const name = `${m.brand} ${m.model}`;
-  if (!cands.length) return h`<div class="note">${name} (nguồn ghi "${c.text}"): chưa có datasheet trong hệ thống.</div>`;
+  const S = window.GenbidSpecStd, TM = window.GenbidToMay, cands = TM.ctlCands(m, gsCtlKeys());
+  const name = `${m.brand} ${m.model}${m.suffix ? ` ${m.suffix}` : ""}`;
+  // Đuôi nguồn ghi mà hệ thống không có doc của đúng model + đuôi: KHÔNG lấy số của đời / biến thể khác (soát #1631 lỗi 2).
+  const noSuffix = () => h`<div class="note">Nguồn ghi "${c.text}" (${m.brand} ${m.model}, đuôi "${m.suffix}"): chưa có datasheet trong hệ thống của đúng ${name}; không lấy số của đời / biến thể khác.</div>`;
+  if (!cands.length) return m.suffix ? noSuffix() : h`<div class="note">${name} (nguồn ghi "${c.text}"): chưa có datasheet trong hệ thống.</div>`;
   const ys = new Map(cands.map((k) => [k, gsPartStdOf("controller", k, r.id)]));
   if ([...ys.values()].some((y) => y.st === "loading")) return h`<div class="loading small">${raw(progress(`Đang tải thông số chuẩn của ${name}...`))}</div>`;
   if ([...ys.values()].some((y) => y.st === "off")) return h`<div class="note">Bản chuẩn đang tắt trên máy này.</div>`;
@@ -4829,16 +4831,20 @@ function gsCtlModelHtml(r, x, c, m) {
   // Doc của NCC vừa sửa trên web / khác mã đọc / đang đăng: không hiện số (câu lý do), như động cơ / đầu phát.
   for (const y of ys.values()) if (y.st === "ok") { const ck = gsPartCheck(x, y.doc); if (!ck.ok) return h`<div class="note">${ck.why} Thông số chuẩn của bộ điều khiển ${name} chưa hiện được; tải lại trang để kiểm lại.</div>`; }
   const docOf = (k) => (ys.get(k)?.st === "ok" ? ys.get(k).doc : null);
-  const res = S.ctlDocsOf(m.key, cands, (k) => !!(docOf(k) && S.groupOf("ctl", docOf(k).fields)));
+  const res = TM.ctlPick(m, gsCtlKeys(), (k) => !!(docOf(k) && S.groupOf("ctl", docOf(k).fields)));
   const link = (k, t) => h`<a href="#" data-catopen="controller" data-catkey="${k}">${t}</a>`;
   const body = (k) => { const d = docOf(k); return h`<div class="small muted tmcount">${gsFieldCount(d)} trường có giá trị.</div>${raw(catStdCtlHtml({ std: S.groupOf("ctl", d.fields) }))}`; };
   const nm = (k) => String(docOf(k)?.model || k);
-  if (!res.keys.length) return h`<div class="note">${name} (nguồn ghi "${c.text}"): chưa có datasheet trong hệ thống.${raw(gsCtlKeys().includes(m.key) ? h` ${raw(link(m.key, "Xem trang bộ điều khiển"))}` : "")}</div>`;
+  // Chữ nguồn không có tiền tố model ("Smartgen 6120" → HGM6120; soát #1631 lỗi 4): nói hệ thống đọc ra model nào.
+  const read = !window.GenbidCatalog.keyOf(c.text).includes(m.base || m.key) ? h` · nguồn ghi "${c.text}", hệ thống đọc là ${m.brand} ${m.model}${m.suffix ? ` ${m.suffix}` : ""}` : "";
+  if (!res.keys.length) return m.suffix ? noSuffix() : h`<div class="note">${name} (nguồn ghi "${c.text}"): chưa có datasheet trong hệ thống.${raw(gsCtlKeys().includes(m.key) ? h` ${raw(link(m.key, "Xem trang bộ điều khiển"))}` : "")}</div>`;
+  const kind = res.kind || "đời";
+  const other = res.noData.length ? ` Hệ thống còn ${res.noData.map(nm).join(", ")} nhưng chưa có số.` : "";
   if (res.keys.length === 1) {
     const k = res.keys[0];
-    return h`<div class="small"><b>Datasheet của ${m.brand} ${nm(k)}</b> · ${raw(link(k, "Xem trang bộ điều khiển"))}</div>${raw(res.gen ? h`<div class="note">Nhà cung cấp ghi "${c.text}", không ghi đời: số dưới đây là của đời ${nm(k)} (đời có datasheet hãng trong hệ thống), cần hỏi lại NCC đời bộ điều khiển.</div>` : "")}${raw(body(k))}`;
+    return h`<div class="small"><b>Datasheet của ${m.brand} ${nm(k)}</b>${raw(read)} · ${raw(link(k, "Xem trang bộ điều khiển"))}</div>${raw(res.gen ? h`<div class="note">Nhà cung cấp ghi "${c.text}", không ghi ${kind}: số dưới đây là của ${kind} ${nm(k)} (${kind} có datasheet hãng trong hệ thống), cần hỏi lại NCC ${kind} bộ điều khiển.${other}</div>` : "")}${raw(body(k))}`;
   }
-  return h`<div class="note">Nhà cung cấp ghi "${c.text}", không ghi đời; hệ thống có datasheet của ${res.keys.length} đời (${res.keys.map(nm).join(", ")}): cần hỏi lại NCC đời nào. Bấm một đời để xem số của đời đó.</div>`
+  return h`<div class="note">Nhà cung cấp ghi "${c.text}", không ghi ${kind}; hệ thống có datasheet của ${res.keys.length} ${kind} (${res.keys.map(nm).join(", ")}): cần hỏi lại NCC ${kind} nào. Bấm một ${kind} để xem số của ${kind} đó.${other}</div>`
     + res.keys.map((k) => h`<details class="ctlfold"><summary><span class="chev" aria-hidden="true">▸</span>Datasheet của ${m.brand} ${nm(k)}</summary><div class="ctlfoldb"><div class="small">${raw(link(k, "Xem trang bộ điều khiển"))}</div>${raw(body(k))}</div></details>`).join("");
 }
 function gsCtlHtml(r, x) {
@@ -4848,9 +4854,11 @@ function gsCtlHtml(r, x) {
     const ms = c.models || [];
     if (!ms.length) return h`<div class="note">Nguồn ghi "${c.text}"${c.brands?.length ? ` (hãng ${c.brands.join(", ")}, không ghi model)` : ": chưa nhận ra model bộ điều khiển"}; chưa có datasheet trong hệ thống.</div>`;
     // Ô ghi nhiều bộ ("HGM6110/DSE7320", "DSE7320 / SmartGen": hãng không model cũng là một bộ).
-    const names = [...ms.map((m) => `${m.brand} ${m.model}`), ...(c.brands || []).map((b) => `${b} (không ghi model)`)];
+    // Phần ô không nhận ra ("EMCP4.4") cũng là một bộ (soát #1631 lỗi 1): tên trong "một trong hai" + dòng "chưa có datasheet".
+    const names = [...ms.map((m) => `${m.brand} ${m.model}${m.suffix ? ` ${m.suffix}` : ""}`), ...(c.brands || []).map((b) => `${b} (không ghi model)`), ...(c.unknown || []).map((u) => `"${u}" (chưa nhận ra model)`)];
     const two = names.length > 1 ? h`<div class="note">Ô nguồn ghi "${c.text}": ${names.length === 2 ? "một trong hai" : `một trong ${names.length}`} bộ điều khiển, theo nguồn (${names.join(" hoặc ")}).</div>` : "";
-    return two + ms.map((m) => h`<div class="tmctl">${raw(names.length > 1 ? h`<div class="ctlsub">${m.brand} ${m.model}</div>` : "")}${raw(gsCtlModelHtml(r, x, c, m))}</div>`).join("");
+    return two + ms.map((m) => h`<div class="tmctl">${raw(names.length > 1 ? h`<div class="ctlsub">${m.brand} ${m.model}${m.suffix ? ` ${m.suffix}` : ""}</div>` : "")}${raw(gsCtlModelHtml(r, x, c, m))}</div>`).join("")
+      + (c.unknown || []).map((u) => h`<div class="tmctl tmctlunk"><div class="ctlsub">${u}</div><div class="note">${u}: chưa có datasheet trong hệ thống (chưa nhận ra model bộ điều khiển).</div></div>`).join("");
   }).join("");
 }
 function gsPartsHtml(r, x) {
