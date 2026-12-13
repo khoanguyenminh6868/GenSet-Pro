@@ -10,28 +10,28 @@
  },
  "keys": {
   "fuel": {
-   "n": 17377,
+   "n": 17669,
    "valuePct": 100,
    "missingPct": {
-    "load": 61.7,
-    "unit": 6,
+    "load": 60.7,
+    "unit": 5.9,
     "number": 0,
     "ambiguous": 0.1
    }
   },
   "fuel75": {
-   "n": 2701,
+   "n": 2993,
    "valuePct": 99.9,
    "missingPct": {
-    "unit": 5.1,
+    "unit": 4.6,
     "value": 0.1
    }
   },
   "fuel50": {
-   "n": 2199,
+   "n": 2491,
    "valuePct": 99.9,
    "missingPct": {
-    "unit": 6,
+    "unit": 5.3,
     "value": 0.1
    }
   },
@@ -45,27 +45,27 @@
    }
   },
   "dims": {
-   "n": 27419,
+   "n": 27963,
    "valuePct": 100,
    "missingPct": {
-    "order": 55.1,
-    "enclosure": 81.9,
-    "unit": 28.5,
+    "order": 55.8,
+    "enclosure": 81.2,
+    "unit": 28.4,
     "ambiguous": 0.2
    }
   },
   "weight": {
-   "n": 23885,
+   "n": 24424,
    "valuePct": 100,
    "missingPct": {
-    "basis": 85.5,
-    "enclosure": 85.5,
-    "unit": 5.6,
+    "basis": 85.8,
+    "enclosure": 84.6,
+    "unit": 5.5,
     "ambiguous": 0.2
    }
   },
   "disp": {
-   "n": 15415,
+   "n": 15562,
    "valuePct": 99.2,
    "missingPct": {
     "number": 0.8,
@@ -73,55 +73,55 @@
    }
   },
   "bore": {
-   "n": 11616,
+   "n": 11908,
    "valuePct": 100,
    "missingPct": {
-    "unit": 22,
+    "unit": 22.3,
     "ambiguous": 0,
     "stroke": 1.2
    }
   },
   "cyl": {
-   "n": 19024,
+   "n": 19169,
    "valuePct": 100,
    "missingPct": {
-    "layout": 70.9,
+    "layout": 70.4,
     "value": 0
    }
   },
   "compr": {
-   "n": 3906,
+   "n": 4058,
    "valuePct": 100,
    "missingPct": {}
   },
   "speed": {
-   "n": 5489,
+   "n": 5644,
    "valuePct": 100,
    "missingPct": {
-    "unit": 11.8
+    "unit": 11.5
    }
   },
   "voltage": {
-   "n": 7036,
+   "n": 7334,
    "valuePct": 100,
    "missingPct": {
-    "unit": 6.9
+    "unit": 10.5
    }
   },
   "phase": {
-   "n": 6531,
+   "n": 6828,
    "valuePct": 100,
    "missingPct": {}
   },
   "pf": {
-   "n": 3334,
+   "n": 3630,
    "valuePct": 100,
    "missingPct": {
-    "ambiguous": 0.7
+    "ambiguous": 0.6
    }
   },
   "tank": {
-   "n": 3313,
+   "n": 3316,
    "valuePct": 71.7,
    "missingPct": {
     "enclosure": 57.3,
@@ -131,12 +131,12 @@
    }
   },
   "engPower": {
-   "n": 9659,
+   "n": 9866,
    "valuePct": 99.9,
    "missingPct": {
-    "speed": 65.3,
+    "speed": 65.4,
     "unit": 2.6,
-    "ambiguous": 1.2
+    "ambiguous": 1.4
    }
   },
   "emission": {
@@ -153,17 +153,17 @@
    "missingPct": {}
   },
   "wires": {
-   "n": 849,
+   "n": 856,
    "valuePct": 100,
    "missingPct": {}
   },
   "bearing": {
-   "n": 1332,
+   "n": 1485,
    "valuePct": 100,
    "missingPct": {}
   },
   "overspeed": {
-   "n": 27,
+   "n": 34,
    "valuePct": 100,
    "missingPct": {}
   },
@@ -173,46 +173,46 @@
    "missingPct": {}
   },
   "elecv": {
-   "n": 829,
+   "n": 836,
    "valuePct": 100,
    "missingPct": {
-    "unit": 14.7
+    "unit": 14.6
    }
   },
   "altitude": {
-   "n": 461,
+   "n": 607,
    "valuePct": 100,
    "missingPct": {}
   },
   "altPhase": {
-   "n": 436,
+   "n": 589,
    "valuePct": 100,
    "missingPct": {}
   },
   "exhTemp": {
-   "n": 1101,
+   "n": 1240,
    "valuePct": 100,
    "missingPct": {}
   },
   "exhFlow": {
-   "n": 1016,
+   "n": 1161,
    "valuePct": 100,
    "missingPct": {}
   },
   "backPress": {
-   "n": 956,
+   "n": 1109,
    "valuePct": 100,
    "missingPct": {}
   },
   "intakeAir": {
-   "n": 1102,
-   "valuePct": 92.8,
+   "n": 1248,
+   "valuePct": 93.7,
    "missingPct": {
-    "unitDoubt": 7.2
+    "unitDoubt": 6.3
    }
   },
   "coolAir": {
-   "n": 347,
+   "n": 493,
    "valuePct": 100,
    "missingPct": {}
   },
@@ -229,13 +229,13 @@
    "missingPct": {}
   },
   "vAdjust": {
-   "n": 593,
+   "n": 739,
    "valuePct": 100,
    "missingPct": {}
   }
  },
  "power": {
-  "n": 57713,
+  "n": 58153,
   "missingPct": {
    "rating": 13.8,
    "freq": 63.3,
@@ -249,19 +249,19 @@
    "loose": 16
   },
   "disp": {
-   "before": 424,
-   "strict": 160,
-   "loose": 158
+   "before": 427,
+   "strict": 163,
+   "loose": 161
   },
   "bore": {
-   "before": 243,
-   "strict": 52,
-   "loose": 75
+   "before": 247,
+   "strict": 55,
+   "loose": 78
   },
   "compr": {
-   "before": 139,
-   "strict": 83,
-   "loose": 83
+   "before": 141,
+   "strict": 84,
+   "loose": 84
   }
  }
 }

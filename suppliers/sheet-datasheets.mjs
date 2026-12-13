@@ -50,6 +50,7 @@ const compact = (x) => String(x).toUpperCase().replace(/\.PDF$/, "").replace(/[^
 const byFile = (file) => ({ group: file, variant: "", byText: true, fits: (g) => /^\d+\.pdf$|^[0-9a-f]{12,}\.pdf$/i.test(file) || compact(file).startsWith(compact(g)) });
 NAMING["voltgent"] = byFile;
 NAMING["pauway-tianjin"] = byFile;
+NAMING["kaihua-genset"] = byFile;
 const ORDER = ["ST", "LE", "LI", "MC", ""];
 // The web rows of the supplier (cn/<id>.json, its tables other than the sheets read now): for each set, the engines and the
 // frequencies they are written with. A sheet is kept only for a set the web names with the SAME engine (keyOf) and, when the
