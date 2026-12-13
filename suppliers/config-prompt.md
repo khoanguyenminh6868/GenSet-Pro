@@ -305,10 +305,10 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    Chinese assembler) fails it, and a configuration failing it is dropped (step 2). Look first for a genset of a maker that
    makes the engine and the alternator or controller itself (Cummins with Stamford / PowerCommand, Caterpillar / Perkins /
    FG Wilson, Kohler / SDMO, MTU, Mitsubishi, Denyo...) with `genset.make` set; when catalog.md has none, do step 4.
-   Keep at most 8 configurations, best first: fewest `not_met` on the engine and the controller, then on the
-   alternator and the genset, then a supplier that truly fits (step 3), then fewest `unclear` in the same order, then
-   the `option` requirements, then power closest above the requirement. The code ranks them again this way. A
-   configuration with a `not_met` on any requirement that is not `option` is not a suggestion (above). Give several
+   Keep at most 8 configurations, all without a `not_met` on a requirement that is not `option` (above: the code drops
+   any other), best first: a supplier that truly fits (step 3), then fewest `unclear` on the engine and the controller,
+   then on the alternator and the genset, then fewest `not_met` / `unclear` on the `option` requirements, then power
+   closest above the requirement. The code ranks them again this way. Give several
    different engines when the catalog has them, not eight rows of one engine.
    A genset the HSMT names (Khoa 2026-11-12; input.md "Tổ máy HSMT nêu đích danh", e.g. "Nhà sản xuất Huyndai", "Mã hiệu
    DHY110K SE"): the configuration of that model (its catalog.md row says "tổ máy đúng model HSMT nêu đích danh") comes first,

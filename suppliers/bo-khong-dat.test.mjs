@@ -2,7 +2,10 @@
 // nữa"): dropNotMet ở đầu rankConfigsOf, ghi chú + result.dropped, message khi về 0, lời của lệnh check, BĐK "hoặc tương đương".
 import test from "node:test";
 import assert from "node:assert/strict";
-import { rankConfigs, dropNotMet, notMetOf, droppedText, noteDropped, cfgKey, cfgName, NO_CONTROLLER, DROP_NOTE, DROP_MSG } from "./config-bot.mjs";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { rankConfigs, dropNotMet, notMetOf, droppedText, noteDropped, cfgKey, cfgName, NO_CONTROLLER, DROP_NOTE, DROP_MSG, runOutcome, findAfterRank, mergeText, dropKey } from "./config-bot.mjs";
 import { filterOf } from "./engine-traits.mjs";
 
 const reqs = [
@@ -133,6 +136,44 @@ test("noteDropped không ghi lý do 'trùng / vượt trần' cho cấu hình b�
   rankConfigs(r);
   noteDropped(given, r, []);
   assert.ok(!r.notes.some((n) => /^Code đã bỏ cấu hình Cummins A1/.test(n)));
+});
+
+test("soát #1634 M4: lượt dừng giữa chừng đăng lại kết quả cũ cũng bỏ cấu hình không đạt", () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "bkd-m4-"));
+  try {
+    const prev = { requirements: reqs, configs: [cfg("A1", [nm("Tỷ số nén")]), cfg("B2", [met("Tỷ số nén")])], notes: [] };
+    const o = runOutcome(dir, { stdout: "", error: { message: "quá 40 phút" } }, prev, new Date("2026-12-13T10:00:00Z"));
+    assert.deepEqual(o.kept.configs.map((c) => c.engine.model), ["B2"]);
+    assert.equal(o.kept.dropped.length, 1);
+    assert.ok(o.kept.notes.some((n) => DROP_NOTE.test(n)));
+    assert.match(o.kept.notes.at(-1), /bị dừng giữa chừng/);
+    assert.equal(prev.configs.length, 2, "không sửa kết quả cũ truyền vào");
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});
+
+test("soát #1634 L2: Tìm NCC không báo 'thêm / bổ sung' cho cấu hình bị bỏ ngay sau rankConfigs; hạng theo danh sách mới", () => {
+  const a = cfg("A1", [met("Tỷ số nén")], { rank: 1 }), b = cfg("B2", [nm("Tỷ số nén")], { rank: 2 }), c = cfg("C3", [met("Tỷ số nén")], { rank: 3 });
+  const r = { requirements: reqs, configs: [a, b, c] };
+  const out = { joined: [{ rank: 2, supplierId: "ncc-b" }, { rank: 3, supplierId: "ncc-c" }], created: [{ rank: 2, engine: "B2", supplierId: "ncc-b" }] };
+  const keyOf = new Map(r.configs.map((x) => [x.rank, dropKey(x)]));
+  rankConfigs(r);
+  findAfterRank(r, out, keyOf);
+  assert.deepEqual(out.joined, [{ rank: 2, supplierId: "ncc-c" }]);
+  assert.deepEqual(out.created, []);
+  assert.equal(out.gone, 2);
+  const t = mergeText(out);
+  assert.match(t, /^2 cấu hình vừa thêm \/ bổ sung bị bỏ vì không đạt yêu cầu bắt buộc/);
+  assert.match(t, /bổ sung ncc-c vào cấu hình #2/);
+  assert.doesNotMatch(t, /thêm \d+ cấu hình mới/);
+  assert.match(mergeText({ joined: [], created: [], gone: 1 }), /^1 cấu hình vừa thêm/);
+  assert.match(mergeText({ joined: [], created: [] }), /^không có dòng bảng nào/);
+});
+
+test("soát #1634 M2: input.md và config-prompt.md không còn câu 'không đạt vẫn hiện, xếp sau'", () => {
+  const bot = fs.readFileSync(new URL("./config-bot.mjs", import.meta.url), "utf8"), pr = fs.readFileSync(new URL("./config-prompt.md", import.meta.url), "utf8");
+  assert.doesNotMatch(bot, /\(vẫn hiện, xếp sau\)/);
+  assert.match(bot, /KHÔNG ĐẠT ở bộ điều khiển nên cấu hình bị BỎ khỏi danh sách/);
+  assert.doesNotMatch(pr, /shown, ranked after|best first: fewest `not_met` on the engine/);
 });
 
 test("BĐK HSMT nêu đích danh: 'hoặc tương đương' được ghi lên term", () => {
