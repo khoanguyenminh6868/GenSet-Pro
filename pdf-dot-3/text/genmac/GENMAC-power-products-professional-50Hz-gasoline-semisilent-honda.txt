@@ -1,0 +1,89 @@
+| SERIE | SEMISILENT BENZINA 5
+GASOLINE SEMISILENT SERIES
+CON MOTORE: ENGINE BRAND:
+APPLICAZIONI: / APPLICATIONS:
+Combipro
+| MODELLO | Potenza | Potenza
+| MOTORE | QUADRO
+| Prezzo | Optional | Optional | Optional
+| MODEL | Power | Power
+| CONTROL | Price
+| AVR | Interr.Diff.
+| Predispos. | Kit carrello
+| PRP | LTP
+| ENGINE | PANEL
+| (IVA esclusa) | Earth fault
+| Quadro Aut. | Trolley kit
+| breaker | Preset. ATS
+| kW | kW
+| modello giri | raffr.
+| L | W
+| H | dBA
+(QFPP)
+| kVA | kVA
+| model | RPM
+| cool. | l
+| h | cm | cm | cm
+| Kg | @7m (•)
+| € | € | € | € | €
+| 230V | 1PH Monofase Single-phase - Cosfi = | 0,9
+| Combipro | RG5000HC-M5 | 4,0 | 4,6 | GX270 3000 | 25 | 15 | QFPM-OS-PM23 | 80 | 64 | 70 | 89 | 69 | 1.945,00 | 155,00 | 90,00
+| n.a. | STD
+| 4,4 | 5,1
+| Combipro | RG5000HEC-M5 | 4,0 | 4,6 | GX270 3000 | 25 | 15 | QFPM-OS-PM23 | 80 | 64 | 70 | 101 | 69 | 2.515,00 | 155,00 | 90,00
+| n.a. | STD
+| 4,4 | 5,1
+| Combipro | RG7300HC-M5 | 5,8 | 6,4 | GX390 3000 | 25 | 12 | QFPM-OS-PM23 | 80 | 64 | 70 | 100 | 69 | 2.200,00 | 125,00 | 90,00
+| n.a. | STD
+| 6,4 | 7,1
+| Combipro | RG7300HEC-M5 | 5,8 | 6,4 | GX390 3000 | 25 | 12 | QFPM-OS-PM23 | 80 | 64 | 70 | 116 | 69 | 2.795,00 | 125,00 | 90,00
+| n.a. | STD
+| 6,4 | 7,1
+| Combipro | RG5000HAC-M5 | 4,0 | 4,6 | iGX270 3000 | 25 | 18 | QFPP-OS-PM22 | 80 | 64 | 70 | 104 | 69 | 3.025,00 | 155,00 | 90,00
+| STD | STD
+| 4,4 | 5,1
+| Combipro | RG7300HAC-M5 | 5,8 | 6,4 | iGX390 3000 | 25 | 14 | QFPP-OS-PM22 | 80 | 64 | 70 | 116 | 69 | 3.275,00 | 125,00 | 90,00
+| STD | STD
+| 6,4 | 7,1
+| 400V | 3PH Trifase Three-phase - Cosfi = 0,8
+| Combipro | G5500HC-M5** | 4,0 | 4,6 | GX270 3000 | 25 | 15 | QFPM-OS-PT26 | 80 | 64 | 70 | 99 | 69 | 2.235,00 | 145,00 | 160,00
+| n.a. | STD
+| 5,0 | 5,8
+| Combipro | G5500HEC-M5** | 4,0 | 4,6 | GX270 3000 | 25 | 15 | QFPM-OS-PT26 | 80 | 64 | 70 | 113 | 69 | 2.805,00 | 145,00 | 160,00
+| n.a. | STD
+| 5,0 | 5,8
+| Combipro | G7900HC-M5** | 5,8 | 6,4 | GX390 3000 | 25 | 12 | QFPM-OS-PT26 | 80 | 64 | 70 | 106 | 69 | 2.445,00 | 145,00 | 160,00
+| n.a. | STD
+| 7,3 | 8,0
+| Combipro | G7900HEC-M5** | 5,8 | 6,4 | GX390 3000 | 25 | 12 | QFPM-OS-PT26 | 80 | 64 | 70 | 120 | 69 | 3.040,00 | 145,00 | 160,00
+| n.a. | STD
+| 7,3 | 8,0
+| Combipro | G5500HAC-M5** | 4,0 | 4,6 | iGX270 3000 | 25 | 18 | QFPP-OS-PT25 | 80 | 64 | 70 | 115 | 69 | 3.305,00 | 145,00 | 160,00
+| STD | STD
+| 5,0 | 5,8
+| Combipro | G7900HAC-M5** | 5,8 | 6,4 | iGX390 3000 | 25 | 14 | QFPP-OS-PT25 | 80 | 64 | 70 | 122 | 69 | 3.510,00 | 145,00 | 160,00
+| STD | STD
+| 7,3 | 8,0
+| LEGENDA: | RG = Monofase
+| H = Motore Honda | A = Con avviamento elettrico | Autonomia al 75% del carico.
+| (•) | Valore misurato, rumorosità
+| ** | Modello con fase rinforzata
+| LEGEND: | Single phase
+| Honda engine | e motore con regolazione | Autonomy at 75% load.
+| conforme alla direttiva | disponibile anche nella versione AVR.
+| G = Trifase | elettronica dei giri.
+| Raffreddato ad aria. | 2000/14/CE.
+Model with reinforced phase
+| Three phase | With electric start and
+| Air cooled. | Tested value, noise level
+available also on AVR version.
+| -M5 = Vedi pag.19 | engine with electronic | according to 2000/14/CE.
+| See pag.19 | speed regulation.
+| n.a. Non disponibile | MODELLI IDONEI PER USO MOBILE
+| E = Avviamento elettrico | Not available
+MODELS SUITABLE FOR MOBILE USE
+Electric Start
+C = Semisilent
+QUADRO (per maggiori dettagli, vedere p.21)
+PANEL (for more details, see p.21)
+| QFPP-OS-PM22 / QFPM-OS-PM23 | QFPP-OS-PT25 / QFPM-OS-PT26

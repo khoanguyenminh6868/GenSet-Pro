@@ -1,0 +1,88 @@
+                                                                                                                               VERSION CABINADA 5
+                                                                                                                                   SILENT VERSION
+
+                                                                                                                                                   MARCA MOTOR: ENGINE BRAND:
+
+MODELO            480V 3PH            480V 3PH     ENGINE                                                                      TABLERO
+MODEL                                              MOTOR                                                                       DE CONTROL
+                  Trifásico           Trifásico
+DYNAMIC GU17PS    Three-phase         Three-phase
+DYNAMIC GU20PS
+DYNAMIC GU25PS    kW kVA kW kVA modelo                                   refrigera-  cilindros                                 CONTROL PANEL L  W  H                                          dBA
+STRONG GU40PS     PRP PRP LTP LTP model                                  cion
+STRONG GU50PS                                                            cool.       cylinders cm3 l             h                         mm mm mm Kg @7m
+STRONG GU80PS
+KING GU80PS       13 16 14 17 403D-15G                                               Diesel 3                    1496 70 21    QFIA-4520 1930 800 1230 550 67
+KING GU100PS
+QUEEN GU130PS     14 18 16 20 403A-15G2                                              Diesel 3                    1496 70 19    QFIA-4520 1930 800 1230 600 67
+QUEEN GU150PS
+QUEEN GU200PS     19 24 21 26 404D-22G                                               Diesel 4                    2210 70 15    QFIA-4520 1930 800 1230 650 67
+ROYAL GU230PS
+ROYAL GU250PS     28 35 31 38 1103A-33G                                              Diesel 3                    3300 100 15   QFIA-4520 2213 960 1258 1076 70
+ROYAL GU270PS
+ROYAL GU300PS     41 51 45 56 1103A-33TG1                                            Diesel 3                    3300 100 10   QFIA-4520 2213 960 1258 1247 67
+ROYAL GU350PS
+ROYAL GU375PS     55 68 60 75 1103A-33TG2                                            Diesel 3                    3300 100 8    QT1A-4520 2213 960 1258 1300 71
+MAGNUM GU450PS
+MAGNUM GU500PS    55 68 60 75 1103A-33TG2                                            Diesel 3                    3300 150 12   QT2A-4520 2250 1056 1700 1390 67
+MAGNUM GU550PS
+MAGNUM GU600PS    73 91 80 100 1104A-44TG2                                           Diesel 4                    4400 150 9    QT2A-4520 2250 1056 1700 1448 67
+OMEGA GU700PS
+OMEGA GU750PS     93 117 103 128 1104C-44TAG2                                        Diesel 4                    4400 270 13   QT2A-4520 2950 1056 1900 1685 70
+EXTREME GU825PS
+EXTREME GU950PS   122 152 135 169 1106A-70TG1                                        Diesel 6                    7010 270 10   QT2A-4520 2950 1056 1900 1719 70
+EXTREME GU1000PS
+EXTREME GU1100PS  135 169 150 188 1106A-70TAG2                                       Diesel 6                    7010 270 9    QT2A-4520 2950 1056 1900 1900 70
+EXTREME GU1300PS
+EXTREME GU1500PS  158 197 175 219 1106A-70TAG3                                       Diesel 6                    7010 350 10   QT2A-4520 3600 1226 2000 2200 69
+EXTREME GU1600PS
+                  185 231 202 253 1506A-E88TAG1                                      Diesel 6                    8800 350 9    QT2A-4520 3600 1226 2000 2250 69
+
+                  196 245 215 269 1506A-E88TAG2                                      Diesel 6                    8800 350 8    QT2A-4520 3600 1226 2000 2255 69
+
+                  227 284 250 313 1506A-E88TAG3                                      Diesel 6                    8800 350 7    QT2A-4520 3600 1226 2000 2255 70
+
+                  250 313 275 344 1506A-E88TAG4                                      Diesel 6                    8800 350 7    QT2A-4520 3600 1226 2000 3000 70
+
+                  270 338 300 375 1506A-E88TAG5                                      Diesel 6                    8800 350 6    QT2A-4520 3600 1226 2000 3000 70
+
+                  320 400 350 438 2206A-E13TAG2                                      Diesel 6                    12500 620 10  QT2A-4520 4500 1666 2250 4300 68
+
+                  350 438 400 500 2206D-E13TAG3                                      Diesel 6                    12500 620 8   QT2A-4520 4500 1666 2250 4730 69
+
+                  400 500 450 563 2506C-E15TAG1                                      Diesel 6                    15200 620 8   QT2A-4520 4500 1666 2250 4730 69
+
+                  455 569 500 625 2506C-E15TAG3                                      Diesel 6                    15200 620 6   QT2A-4520 4500 1666 2250 5200 70
+
+                  500 625 550 688 2806A-E18TAG1A                                     Diesel 6                    18130 950 10  QTVA-7320 4500 1840 2540 5970 72
+
+                  545 681 600 750 2806A-E18TAG3                                      Diesel 6                    18130 950 9   QTVA-7320 4500 1840 2540 5970 72
+
+                  600 750 660 825 4006-23TAG2A                                       Diesel 6                    22920 400 3   QTVA-7320 5666 2220 2970 9200 72
+
+                  675 844 750 938 4006-23TAG3A                                       Diesel 6                    22920 400 3   QTVA-7320 5666 2220 2970 8800 72
+
+                  707 884 780 975 4008TAG1                                           Diesel 8                    30560 400 3   QTVA-7320 8600 2200 3070 11710 72
+
+                  796 995 878 1.098 4008TAG2                                         Diesel 8                    30560 400 2   QTVA-7320 8600 2200 3000 11710 72
+
+                  1.002 1.253 1.108 1.385 4012-46TWG2A                               Diesel 12 45840 400 2                     QTVA-7320 8600 2200 3400 14100 72
+
+                  1.092 1.365 1.200 1.500 4012-46TWG3A                               Diesel 12 45840 400 2                     QTVA-7320 8600 2200 3400 13300 72
+
+                  1.208 1.510 1.329 1.661 4012-46TAG2A                               Diesel 12 45840 400 2                     QTVA-7320 8600 2200 3400 14300 72
+
+      LEYENDA:                                     LEGENDA:                                                                    PROFUNDIZACIÓN - COMPLEMENTS                Structure
+P Motor PERKINS                                    PERKINS engine                                                              p. 24 Estructura                            Ratings
+S Version cabinada                                 Silent version                                                              p. 28 Ratings                               Control panel
+                                                   Water cooled                                                                p. 38 Tablero de control                    ATS
+       Refrigerado por agua                        Autonomy at 75% load                                                        p. 42 Cuadros automaticos de transferencia  Controllers
+                                                                                                                               p. 44 Controladores                         Structure details
+       Autonomia con 75% de la carga                                                                                           p. 46 Detalles de estructura                Accessories
+                                                                                                                               p. 48 Accesorios                            ISO container
+También disponibles modelos de potencia major.                                                                                 p. 50 ISO container                         Special Versions
+Available also bigger power models.                                                                                            p. 51 Versiones especiales
+
+Consulte las páginas de 28 a 37 para todos los ratings disponibles con alternador estándar o sobredimensionado.
+See pages from 28 to 37 for all available voltages with standard and oversized alternators.
+

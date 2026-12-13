@@ -1,0 +1,72 @@
+VERSIONE SILENZIATA13
+SILENT VERSION
+CON MOTORE: ENGINE BRAND:
+| MODELLO | 400V 3PH | 400V 3PH
+| MOTORE | QUADRO
+| Trifase | Trifase
+| MODEL | ENGINE
+CONTROL
+| Three-phase | Three-phase
+| LTP | PRP
+| modello | cilindri
+| PANEL | L
+| W | H
+dBA
+| kVA | kVA
+| model | RPM
+| cylinders | cm3
+| l | h
+| cm | cm | cm
+| Kg | @7m
+(•)
+| DYNAMIC G20DS* | 22 | 30 | F3M2011 | 1500
+| Diesel | 3 | 2330 | 70 | 18 | QFIA-4520 | 190 | 80 | 123 | 650 | 66
+| STRONG G30DS* | 33 | 30 | F4M2011 | 1500
+| Diesel | 4 | 3108 | 100 | 18 | QFIA-4520 | 221.3 | 96 | 125.8 | 1076 | 69
+| STRONG G40DS | 42 | 40 | BF4M2011 | 1500
+| Diesel | 4 | 3108 | 100 | 14 | QFIA-4520 | 221.3 | 96 | 125.8 | 959 | 66
+| KING G60DS | 65 | 62 | BF4M2011C | 1500
+| Diesel | 4 | 3108 | 150 | 15 | QT2A-4520 | 225 | 105.6 | 170 | 1139 | 66
+| QUEEN 76DS | 81 | 76 | BF4M2012C | 1500
+| Diesel | 4 | 4040 | 270 | 26 | QT2A-4520 | 295 | 105.6 | 190 | 1500 | 66
+| QUEEN G105DS | 111 | 105 | BF4M1013EC | 1500
+| Diesel | 4 | 4764 | 270 | 16 | QT2A-4520 | 295 | 105.6 | 190 | 1685 | 69
+| QUEEN G130DS | 137 | 130 | BF4M1013FC | 1500
+| Diesel | 4 | 4764 | 270 | 13 | QT2A-4520 | 295 | 105.6 | 190 | 1719 | 69
+| ROYAL G150DS | 165 | 150 | BF6M1013EC | 1500
+| Diesel | 6 | 7150 | 350 | 14 | QT2A-4520 | 360 | 122.6 | 200 | 1689 | 69
+| ROYAL G180DS | 198 | 180 | BF6M1013FCG2 | 1500
+| Diesel | 6 | 7150 | 350 | 11 | QT2A-4520 | 360 | 122.6 | 200 | 2100 | 68
+| ROYAL G200DS | 220 | 200 | BF6M1013FCG3 | 1500
+| Diesel | 6 | 7150 | 350 | 10 | QT2A-4520 | 360 | 122.6 | 200 | 2225 | 68
+| ROYAL G250DS | 275 | 250 | TCD2013L064V | 1500
+| Diesel | 6 | 7146 | 350 | 8 | QT2A-4520 | 360 | 122.6 | 200 | 2255 | 68
+| OLYMPUS G300DS | 330 | 300 | BF6M1015CG2 | 1500
+| Diesel | 6 | 11900 | 500 | 10 | QT2A-4520 | 396 | 166.6 | 225 | 4000 | 67
+| OLYMPUS G350DS | 385 | 350 | BF6M1015CG3 | 1500
+| Diesel | 6 | 11900 | 500 | 9 | QT2A-4520 | 396 | 166.6 | 225 | 4300 | 67
+| MAGNUM G450DS | 480 | 450 | BF8M1015CG2 | 1500
+| Diesel | 8 | 15900 | 620 | 9 | QT2A-4520 | 450 | 166.6 | 225 | 4730 | 68
+| MAGNUM G500DS | 550 | 500 | BF8M1015CP | 1500
+| Diesel | 8 | 15900 | 620 | 7 | QT2A-4520 | 450 | 166.6 | 225 | 5000 | 68
+| LEGENDA CODICE: | LEGEND CODE:
+COMPLEMENTI - COMPLEMENTS
+| D | Motore DEUTZ
+| DEUTZ engine | p. 26
+| Struttura | Structure
+| S | Versione silenziata
+| Silent version | p. 28
+| Quadri | Control panel
+| * | Potenza disponibile, anche con motore conforme alla normativa
+| Also available with emission certified engine for mobile | use | p. 32
+| Quadri Automatici | ATS
+| emissioni, per uso mobile in Europa | in Europe
+| Autonomia al 75% del carico | Autonomy at 75% load | p. 34
+| Centraline | Controllers
+| (•) | Valore misurato, rumorosità conforme alla direttiva 2000/14/CE | Tested value, noise level compliant with 2000/14/CE | p. 36
+| Dettagli struttura | Structure details
+| p. 38 | Accessori
+Accessories
+| p. 42 | ISO container | ISO container
+| p. 43 | Versioni Speciali
+Special Versions

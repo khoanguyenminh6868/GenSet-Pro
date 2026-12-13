@@ -1,0 +1,70 @@
+| 10 | SERIE WORX
+WORX SERIES
+CON MOTORE: ENGINE BRAND:
+APPLICAZIONI: / APPLICATIONS:
+| BENZINA | /
+| GASOLINE | AVVIAMENTO ELETTRICO
+ELECTRIC START
+| MODELLO | Potenza Potenza MOTORE
+| QUADRO | Prezzo
+| Optional | Optional | Optional | Optional
+| MODEL | Power | Power
+| ENGINE | CONTROL PANEL
+| Price | AVR
+| Interr.Diff. | Predispos.
+| Risc. | Kit carrello
+| PRP | LTP
+| (IVA esclusa) | Earth fault
+| Quadro Aut. | Heater
+Trolley kit
+| breaker | Preset. ATS
+| kW | kW
+| modello giri | raffr.
+| L | W
+| H | dBA
+| kVA | kVA
+| model | RPM
+| cool. l | h
+| cm | cm | cm
+| Kg | @7m
+| (•) | € | € | € | € | € | €
+MODELLI IDONEI PER USO MOBILE / MODELS SUITABLE FOR MOBILE USE
+230V 1PH Monofase / Single-phase - Cosfi = 0,9
+| Daily | 4,5 | 6,0 | iGX390 3000 | 19 | 11 | QFDP-RGK30-PM7 103 62 | 80,4 | 193 | 67 | 4.340,00 | 60,00 | 90,00
+| STD | 200,00 | 185,00
+| RG7300HS-M5 | 5,0 | 6,7
+| Whisper | 9,0 | 10,0 | CH730 3000 | 49 | 25 | QFWP-RGK30-PM8 | 110 | 54 | 92,4 | 278 | 65 | 6.300,00 | 50,00 | 115,00
+| STD | 200,00 | 215,00
+| RG10100KS-M5 | 10,0 | 11,1
+| 400V | 3PH Trifase / Three-phase
+| - | Cosfi = | 0,8
+| Daily | 4,5 | 6,0 | iGX390 3000 | 19 | 11 | QFDP-RGK30-PT7 | 103 | 62 | 80,4 | 192 | 67 | 4.520,00 | -35,00 | 135,00 | STD 200,00 | 185,00
+| G7900HS-M5 | 5,6 | 7,5
+| Whisper | 9,0 | 10,0 | CH730 3000 | 49 | 25 | QFWP-RGK30-PT8 110 54 | 92,4 | 274 | 65 | 6.415,00 | -35,00 | 135,00 | STD 200,00 | 215,00
+| G12100KS-M5 *** | 11,3 | 12,5
+| LEGENDA: | RG = Monofase.
+| H= Honda | Autonomia al 75% del carico.
+| (•) | Valore misurato,
+| * La versione con AVR | MODELLI IDONEI PER USO MOBILE
+| LEGEND: | Single phase.
+| K= Kohler | Autonomy at 75% load.
+| rumorosità conforme | non ha fase rinforzata.
+MODELS SUITABLE FOR MOBILE USE
+| G = Trifase. | Raffreddato ad aria. | alla direttiva 2000/14/CE.
+Version with AVR does not
+| Three phase. | Air cooled.
+| Tested value, noise level | have reinforced phase.
+| S = Versione Silenziata. | according to 2000/14/CE.
+** Con AVR riduzione di potenza
+| Silent version. | Trifase = 6,5 kVA PRP / 7,2 kVA LTP.
+| -M5 = Vedi pag.19 | With AVR power reduction
+| See pag.19 | Three Phase = 6,5 kVA PRP / 7,2 kVA
+LTP.
+*** Potenza 1PH = 5kW
+(4kW se alternatore con AVR).
+1PH Power = 5kW
+(4kW if alternator with AVR).
+| QUADRO (per maggiori dettagli, vedere | p.21)
+PANEL (for more details, see p.21)
+| QFDP-RGK30-PM7 | QFDP-RGK30-PT7
+| QFWP-RGK30-PM8 | QFWP-RGK30-PT8

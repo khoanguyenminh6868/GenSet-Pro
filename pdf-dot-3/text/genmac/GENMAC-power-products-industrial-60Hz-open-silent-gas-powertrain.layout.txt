@@ -1,0 +1,63 @@
+                                                                                                                                                                 GAS 21
+
+                                                                                                                                                           MARCA MOTOR: ENGINE BRAND:
+
+VERSION ABIERTA
+OPEN VERSION
+
+MODELO                 480V 3PH                                       MOTOR                                                  Consumo @ 75% carico TABLERO
+MODEL                                                                 ENGINE
+                       POTENCIA CON GAS NATURAL  POTENCIA CON LPG                                                            Consumption @ 75% load DE
+                        POWER WITH NATURAL GAS    POWER WITH LPG      modelo
+                                                                      model                                                                             CONTROL
+
+                       kW kVA kW kVA kW kVA kW kVA                    RMG3000  raffr.                           cylind. cm3  METANO GPL                 PANEL CONTROL L W H
+                       PRP PRP LTP LTP PRP PRP LTP LTP                         cool.                                         NAT. GAS LPG                              mm mm mm Kg
+
+                                                                                     Gas                                     m3/h l / h
+
+BETA-GAS GU40GO        25 31 27 34 29 36 32 39                                                                  4 3000 9,6 15,0 QT2A-4520 2250 1020 1521 816
+
+GAMMA-GAS GU50GO 37 46 41 51 38 48 42 53 RMG4300                                          Gas 6 4300 13,5 19,7 QT2A-4520 2250 1020 1558 942
+
+GAMMA-GAS GU80GO 49 61 54 67 55 69 61 76 RMG5700                                          Gas 8 5700 19,4 24,1 QT2A-4520 2250 1020 1538 1004
+
+GAMMA-GAS GU100GO 77 97 85 106 82 102 90 112 RMG8000                                      Gas 8 8000 25,5 40,2 QT2A-4520 2250 1020 1555 1145
+
+GAMMA-GAS GU130GO 82 103 91 113 96 119 105 131 RMG9000                                    Gas 8 9000 26,1 41,6 QT2A-4520 2250 1020 1555 1145
+
+VERSION CABINADA
+SILENT VERSION
+
+MODELO                 480V 3PH                                       MOTOR                                                  Consumo @ 75% carico TABLERO
+MODEL                                                                 ENGINE
+                       POTENCIA CON GAS NATURAL  POTENCIA CON LPG                                                            Consumption @ 75% load DE
+                        POWER WITH NATURAL GAS    POWER WITH LPG      modelo
+                                                                      model                                                                CONTROL
+
+                       kW kVA kW kVA kW kVA kW kVA                    RMG3000  raffr.                           cylind. cm3  METANO GPL    PANEL CONTROL L W H                              dBA
+                       PRP PRP LTP LTP PRP PRP LTP LTP                         cool.                                         NAT. GAS LPG                 mm mm mm Kg                       @7m
+
+                                                                                     Gas                                     m3/h l / h
+
+KING-GAS GU40GS        25 31 27 34 29 36 32 39                                                                  4 3000 9,6 15,0 QT2A-4520 2250 1056 1700 1126 71
+
+QUEEN-GAS GU50GS 37 46 41 51 38 48 42 53 RMG4300                               Gas 6 4300 13,5 19,7 QT2A-4520 2950 1056 1900 1297 71
+
+QUEEN-GAS GU80GS 49 61 54 67 55 69 61 76 RMG5700                               Gas 8 5700 19,4 24,1 QT2A-4520 2950 1056 1900 1359 71
+
+QUEEN-GAS GU100GS      77 97 85 106 82 102 90 112 RMG8000                      Gas 8 8000 25,5 40,2 QT2A-4520 2950 1056 1900 1500 73
+
+QUEEN-GAS GU130GS      82 103 91 113 96 119 105 131 RMG9000                    Gas 8 9000 26,1 41,6 QT2A-4520 2950 1056 1900 1500 73
+
+      LEYENDA:         LEGEND CODE:                                                                                          PROFUNDIZACIÓN - COMPLEMENTS                Structure
+G Motore GM            GM engine                                                                                             p. 24 Estructura                            Ratings
+O Version abierta      Open version                                                                                          p. 28 Ratings                               Control panel
+S Versione silenziata  Silent version                                                                                        p. 38 Tablero de control                    ATS
+                                                                                                                             p. 42 Cuadros automaticos de transferencia  Controllers
+Consulte las páginas de 28 a 37 para todos los ratings disponibles    Imagen con fines ilustrativos,                         p. 44 Controladores                         Structure details
+con alternador estándar o sobredimensionado.                          tubería de suministro de gas no suplida.               p. 46 Detalles de estructura                Accessories
+See pages from 28 to 37 for all available voltages with standard and                                                         p. 48 Accesorios                            ISO container
+oversized alternators.                                                Picture for illustration purpuses,                     p. 50 ISO container                         Special Versions
+                                                                      gas feeding hose not included.                         p. 51 Versiones especiales
+

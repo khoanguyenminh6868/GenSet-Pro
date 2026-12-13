@@ -1,0 +1,36 @@
+16 VERSION ABIERTA
+  OPEN VERSION
+
+       MARCA MOTOR: ENGINE BRAND:
+
+MODELO         480V 3PH               480V 3PH     ENGINE        refrigera-      cilindros                               TABLERO        L  W                         H
+MODEL                                              MOTOR         cion            cylinders cm3                           DE CONTROL                                  mm Kg
+               Trifásico              Trifásico    modelo        cool.                                           l  h    CONTROL PANEL  mm mm                        1360 380
+DUPLEX GU18YO  Three-phase            Three-phase  model                                                                                                             1360 430
+DUPLEX GU24YO                                      3TNV88-GMG            Diesel  3  1642                         100 30  QFIA-4520      1400 660                     1360 470
+DUPLEX GU30YO  kW kVA                 kW kVA                                                                             QFIA-4520                                   1360 640
+ALPHA GU40YO   PRP PRP                LTP LTP      4TNV88-GMG                                                            QFIA-4520                                   1360 640
+ALPHA GU47YO                                                                                                             QFIA-4520                                   1360 705
+ALPHA GU58YO    13 17                  15 18       4TNV84T-GGEA                                                          QFIA-4520
+                                                                                                                         QT1A-4520
+               18 22 19 24                         4TNV98-GECS           Diesel 4   2190 100 23                                         1400 660
+
+               22 27 24 30                         4TNV98-GECS           Diesel 4   1995 100 19                                         1400 660
+
+               29 36 32 40                         4TNV98T-GECS          Diesel 4   3319 115 15                                         1650 700
+
+               34 42 38 47                                               Diesel 4   3319 115 15                                         1650 700
+
+               42 53 47 58                                               Diesel 4   3319 115 12                                         1650 700
+
+      LEYENDA:                                     LEGENDA:                                                              PROFUNDIZACIÓN - COMPLEMENTS                Structure
+Y Motor YANMAR                                     YANMAR engine                                                         p. 24 Estructura                            Ratings
+O Version abierta                                  Open version                                                          p. 28 Ratings                               Control panel
+                                                   Water cooled                                                          p. 38 Tablero de control                    ATS
+       Refrigerado por agua                        Autonomy at 75% load                                                  p. 42 Cuadros automaticos de transferencia  Controllers
+                                                                                                                         p. 44 Controladores                         Structure details
+       Autonomia con 75% de la carga                                                                                     p. 46 Detalles de estructura                Accessories
+                                                                                                                         p. 48 Accesorios                            ISO container
+Consulte las páginas de 28 a 37 para todos los ratings disponibles con alternador estándar o sobredimensionado.          p. 50 ISO container                         Special Versions
+See pages from 28 to 37 for all available voltages with standard and oversized alternators.                              p. 51 Versiones especiales
+

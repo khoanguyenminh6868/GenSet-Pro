@@ -1,0 +1,120 @@
+| 4 | SERIE PORTATILI BENZINA
+GASOLINE PORTABLES SERIES
+CON MOTORE: ENGINE BRAND:
+APPLICAZIONI: / APPLICATIONS:
+| Click | Combi
+Combiplus
+| MODELLO | Potenza | Potenza
+| MOTORE | QUADRO
+| Prezzo | Optional | Optional | Optional | Optional
+| MODEL | Power | Power
+| CONTROL | Price
+| AVR | Interr.Diff.
+| Predispos. | Kit carrello
+| PRP | LTP
+| ENGINE | PANEL
+| (IVA esclusa) | Earth fault
+| Quadro Aut. | Trolley kit
+| breaker | Preset. ATS | (pag.21)
+| kW | kW
+| modello giri | raffr.
+| L | W
+| H | dBA
+(QFPP)
+| kVA | kVA
+| model | RPM
+| cool. | l
+| h | cm | cm | cm
+| Kg | @7m (•)
+| € | € | € | € | €
+| 230V | 1PH Monofase Single-phase - Cosfi = | 0,9
+| Click RG3000HO | 2,2 | 2,6 | GP160 3000 | 3,1 | 3,5 | QFHM-OS-PM11 | 62 | 43 | 43 | 36
+| n.a.* | 690,00 | 150,00
+| n.a. | n.a. | 80,00
+| 2,4 | 2,9
+| Click RG4000HO | 2,6 | 3,1 | GP200 3000 | 3,1 | 2,6 | QFHM-OS-PM11 | 62 | 43 | 43 | 41
+| n.a.* | 755,00 | 145,00
+| n.a. | n.a. | 80,00
+| 2,9 | 3,4
+| Click RG5000HO | 4,0 | 4,6 | GX270 3000 | 5,3 | 3,2 | QFHM-OS-PM11 | 74 | 50 | 53 | 59
+| n.a.* | 1.205,00 | 155,00
+| n.a. | n.a. | 135,00
+| 4,4 | 5,1
+| Click RG7300HO | 5,8 | 6,4 | GX390 3000 | 6,1 | 2,9 | QFHM-OS-PM12 | 78 | 54 | 56 | 73
+| n.a.* | 1.480,00 | 135,00
+| n.a. | n.a. | 175,00
+| 6,4 | 7,1
+| Combi RG4000HO-M5 | 2,6 | 3,1 | GP200 3000 | 16 | 13 | QFHM-OS-PM11 | 62 | 43 | 43 | 52 | 72 | 1.035,00 | 145,00
+| n.a. | n.a. | 135,00
+| 2,9 | 3,4
+| Combi RG5000HO-M5 | 4,0 | 4,6 | GX270 3000 | 16 | 10 | QFHM-OS-PM11 | 74 | 50 | 53 | 65 | 72 | 1.380,00 | 155,00
+| n.a. | n.a. | 135,00
+| 4,4 | 5,1
+| Combi RG5000HEO-M5 | 4,0 | 4,6 | GX270 3000 | 16 | 10 | QFHM-OS-PM11 | 74 | 50 | 53 | 80 | 72 | 1.945,00 | 155,00
+| n.a. | n.a. | 135,00
+| 4,4 | 5,1
+| Combi RG7300HO-M5 | 5,8 | 6,4 | GX390 3000 | 25 | 12 | QFHM-OS-PM12 | 78 | 54 | 56 | 81 | 72 | 1.670,00 | 135,00
+| n.a. | n.a. | 175,00
+| 6,4 | 7,1
+| Combi RG7300HEO-M5 | 5,8 | 6,4 | GX390 3000 | 25 | 12 | QFHM-OS-PM12 | 78 | 54 | 56 | 96 | 72 | 2.260,00 | 135,00
+| n.a. | n.a. | 175,00
+| 6,4 | 7,1
+| Combiplus RG10000HEO-E5 | 9,4 | 11,1 | GX630 3000 | 19 | 3,8 | QFBM-OS-PM5 | 87 | 62 | 69 | 159
+| n.a.* | 3.755,00 | 50,00 | 145,00 | 170,00 | 185,00
+| 10,4 | 12,3
+| Combiplus RG13000HEO-E5 | 11,0 | 12,2 | GX690 3000 | 19 | 3,4 | QFBM-OS-PM5 | 87 | 62 | 69 | 158
+| n.a.* | 4.075,00 | 50,00 | 145,00 | 170,00 | 185,00
+| 12,2 | 13,6
+| Combiplus RG14000HEO-E5 | 12,8 | 14,0 | iGX800 3000 | 19 | 3,6 | QFBM-OS-PM5 | 87 | 62 | 69 | 175
+| n.a.* | 4.920,00 | 115,00 | 145,00
+| STD | 185,00
+| 14,2 | 15,6
+| 400V | 3PH Trifase Three-phase - Cosfi = 0,8
+| Click G5500HO** | 4,0 | 4,6 | GX270 3000 | 5,3 | 3,2 | QFHM-OS-PT23 | 74 | 50 | 53 | 71
+| n.a.* | 1.595,00 | 145,00
+| n.a. | n.a. | 135,00
+| 5,0 | 5,8
+| Click G7900HO** | 5,8 | 6,4 | GX390 3000 | 6,1 | 2,9 | QFHM-OS-PT23 | 78 | 54 | 56 | 80
+| n.a.* | 1.800,00 | 145,00
+| n.a. | n.a. | 175,00
+| 7,3 | 8,0
+| Combiplus G12000HEO-E5 | 9,4 | 11,1 | GX630 3000 | 19 | 3,8 | QFBM-OS-PT5 | 87 | 62 | 69 | 157
+| n.a.* | 3.875,00 | -35,00 | 160,00 | 170,00 | 185,00
+| 11,8 | 13,9
+| Combiplus G15000HEO-E5 | 11,0 | 12,2 | GX690 3000 | 19 | 3,4 | QFBM-OS-PT5 | 87 | 62 | 69 | 166
+| n.a.* | 4.170,00 | -35,00 | 160,00 | 170,00 | 185,00
+| 13,8 | 15,3
+| Combiplus G18000HEO-E5 | 12,8 | 14,0 | iGX800 3000 | 19 | 3,6 | QFBM-OS-PT5 | 87 | 62 | 69 | 166
+| n.a.* | 5.080,00 | 50,00 | 160,00
+| STD | 185,00
+| 16,0 | 17,5
+| LEGENDA: | RG
+| = | Monofase. | Autonomia al 75% del carico.
+| (•) | Valore misurato, rumorosità
+| * | Il livello di rumorosità di questo modello
+MODELLI IDONEI PER USO MOBILE
+| LEGEND: | Single phase. | Autonomy at 75% load.
+| conforme alla direttiva | non rientra nei limiti della 2000/14/CE.
+MODELS SUITABLE FOR MOBILE USE
+| G | =
+| Trifase. | Raffreddato ad aria. | 2000/14/CE.
+The noise level of this model is not
+| Three phase. | Air cooled.
+| Tested value, noise level | inside the limits of 2000/14/CE.
+| H | =
+| HONDA | -M5 = Vedi pag.19 | according to 2000/14/CE.
+| ** | Modello con fase rinforzata disponibile
+| E | =
+| Avviamento elettrico. | See pag.19
+| n.a. Non disponibile | anche nella versione AVR.
+| Electric Start. | -E5 = Vedi pag.19
+| Not available | Model with reinforced phase available
+| O | =
+| Versione aperta. | See pag.19
+also on AVR version.
+Open version.
+QUADRO (per maggiori dettagli, vedere p.21)
+PANEL (for more details, see p.21)
+| QFHM-OS-PM11 | QFHM-OS-PM12
+| QFBM-OS-PM5 | QFBM-OS-PT5
+QFHM-OS-PT23

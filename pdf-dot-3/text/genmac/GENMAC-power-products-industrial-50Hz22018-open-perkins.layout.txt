@@ -1,0 +1,91 @@
+4 VERSIONE APERTA
+ OPEN VERSION
+
+    CON MOTORE: ENGINE BRAND:
+
+MODELLO            400V 3PH            400V 3PH     MOTORE                cilindri                                                 QUADRO            L      W      H
+MODEL                                               ENGINE                cylinders cm3 l                                          CONTROL           cm     cm     cm
+                   Trifase             Trifase                      RPM                                                         h  PANEL             140    66     136         Kg
+DUPLEX G10PO       Three-phase         Three-phase  modello                                                                                          140    66     136         380
+DUPLEX G13PO                                        model           1500 Diesel 3   1496 100 50                                    QFIA-4520         140    66     136         380
+DUPLEX G15PO       LTP                 PRP          403A-11G1                                                                      QFIA-4520         140    66     136         442
+DUPLEX G20PO*      kVA                 kVA          403A-15G1       1500 Diesel 3   1496 100 35                                    QFIA-4520         165    70     136         474
+ALPHA G30PO*       10                  9            403A-15G2                                                                      QFIA-4520         165    70     136         631
+ALPHA G45PO        15                  13           404A-22G1       1500 Diesel 3   1496 100 32                                    QFIA-4520         165    70     136         744
+ALPHA G60PO*       17                  15           1103A-33G                                                                      QFIA-4520         179,4  72     150,5       801
+ALPHA G80PO*       22                  20           1103A-33TG1     1500 Diesel 4   2216 100 25                                    QFIA-4520         225    102    152.1       1007
+BETA G80PO*        33                  30           1103A-33TG2                                                                    QFIA-4520         225    102    160.1       1176
+GAMMA G100PO*      50                  45           1104A-44TG2     1500 Diesel 3   3300 115 21                                    QT2A-4520         225    102    153.8       1330
+GAMMA G130PO*      66                  60           1104A-44TG2                                                                    QT2A-4520         226.4  102    160.1       1364
+GAMMA G150PO*      88                  80           1104C-44TAG2    1500 Diesel 3   3300 115 14                                    QT2A-4520         290    119    162.1       1473
+STAR G180PO*       88                  80           1106A-70TG1                                                                    QT2A-4520         290    119    158.6       1760
+STAR G200PO        112                 102          1106A-70TAG2    1500 Diesel 3   3300 115 12                                    QT2A-4520         290    119    180         1785
+STAR G225PO        149                 135          1106A-70TAG3                                                                   QT2A-4520         290    119    180         1800
+STAR G250PO        165                 150          1106A-70TAG4    1500 Diesel 4   4400 115 8                                     QT2A-4520         290    119    170.6       1815
+STAR G300PO        198                 180          1506A-E88TAG2                                                                  QT2A-4520         350    163    206.4       1930
+MAJESTIC G350PO    220                 200          1506A-E88TAG3   1500 Diesel 4   4400 150 11                                    QT2A-4520         350    163    206.4       3000
+MAJESTIC G400PO    248                 225          1506A-E88TAG5                                                                  QT2A-4520         350    163    205.8       3350
+MAJESTIC G450PO    275                 250          2206A-E13TAG2   1500 Diesel 4   4400 270 16                                    QT2A-4520         350    163    205.8       3350
+MAJESTIC G500PO*   330                 300          2206A-E13TAG3                                                                  QT2A-4520         350    163    217.8       3500
+MAJESTIC G600PO    385                 350          2506C-E15TAG1   1500 Diesel 6   7010 270 12                                    QT2A-4520         350    163    217.8       4440
+MAJESTIC G650PO    440                 400          2506C-E15TAG2                                                                  QT2A-4520         398    170.6  256.6       4680
+EPSILON G750PO     495                 450          2806A-E18TAG1A  1500 Diesel 6   7010 270 11                                    QT2A-4520         398    170.6  256.6       6680
+EPSILON G800PO     550                 500          2806A-E18TAG2                                                                  QT2A-7320         489.2  206.2  226.3       6680
+ZEUS G1000PO       660                 600          4006-23TAG2A    1500 Diesel 6   7010 350 11                                    QT2A-7320         530    210    240         8410
+ZEUS G1260PO       700                 650          4006-23TAG3A                                                                   QTVA-7320         530    220    240         10500
+ZEUS G1500PO       825                 750          4008TAG2A       1500 Diesel 6   7010 350 10                                    QTVA-7320         520    255    275         12150
+ZEUS G1700PO       880                 800          4012-46TWG2A                                                                   QTVA-7320         605    215    255         12700
+ZEUS G2000PO       1133                1030         4012-46TAG2A    1500 Diesel 6   8800 350 10                                    QTVA-7320         605    215    255         13920
+ZEUS G2250PO       1375                1250         4012-46TAG3A                                                                   QTVA-7320                                   16220
+                   1650                1500         4016-61TRG2     1500 Diesel 6   8800 350 8                                     QTVA-7320
+                   1875                1688         4016-61TRG3
+                   2250                2000                         1500 Diesel 6   8800 350 7
+                   2420                2200
+                                                                    1500 Diesel 6   12500 620 11
+
+                                                                    1500 Diesel 6   12500 620 10
+
+                                                                    1500 Diesel 6   15000 620 9
+
+                                                                    1500 Diesel 6   15000 620 8
+
+                                                                    1500 Diesel 6   18100 620 7
+
+                                                                    1500 Diesel 6   18130 620 6
+
+                                                                    1500 Diesel 6   22900 1000 8
+
+                                                                    1500 Diesel 6   22900 1000 7,6
+
+                                                                    1500 Diesel 8   30600 400 2
+
+                                                                    1500 Diesel 12 45840 400 2
+
+                                                                    1500 Diesel 12 45840 400 1,7
+
+                                                                    1500 Diesel 12 45840 400 1
+
+                                                                    1500 Diesel 16 61120 400 1
+
+                                                                    1500 Diesel 16 61120 400 1
+
+LEGENDA CODICE:                                     LEGEND CODE:                                                                   COMPLEMENTI - COMPLEMENTS
+
+P Motore PERKINS                                    PERKINS engine                                                                 p. 24 Struttura          Structure
+
+O Versione aperta                                   Open version                                                                   p. 28 Quadri             Control panel
+
+Potenza disponibile, anche con motore conforme alla normativa Also available with emission certified engine for mobile use         p. 32 Quadri Automatici ATS
+* emissioni, per uso mobile in Europa
+                                                    in Europe
+
+Autonomia al 75% del carico                         Autonomy at 75% load                                                           p. 34 Centraline         Controllers
+
+Sui modelli da 1000kVA in su, il Radiatore Tropicalizzato è Optional e possono esserci anche piccole variazioni nelle potenze.     p. 36 Dettagli struttura Structure details
+Per maggiori informazioni contattare ufficio commerciale.
+                                                                                                                                   p. 38 Accessori          Accessories
+On models from 1000kVA and up Tropical Radiator is Optional and there can also be small variation in power.
+For further details pls. contact sales office.                                                                                     p. 42 ISO container      ISO container
+
+                                                                                                                                   p. 43 Versioni Speciali Special Versions
+

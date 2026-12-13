@@ -1,0 +1,84 @@
+| 22 | AIR COOLED
+CON MOTORE: ENGINE BRAND:
+VERSIONE APERTA
+OPEN VERSION
+| MODELLO | 400V 3PH | 400V 3PH
+| MOTORE | QUADRO
+| Trifase | Trifase
+| MODEL | ENGINE
+CONTROL
+| Three-phase | Three-phase
+| LTP | PRP
+| modello | cilindri
+| PANEL | L
+| W | H
+| kVA | kVA
+| model | RPM
+| cylinders | cm3
+| l | h
+| cm | cm | cm
+Kg
+| ALPHA-AIR G30DO | 31 | 30 | F3L912 | 1500
+| Diesel | 3 | 2827 | 115 | 22 | QFIA-4520 | 165 | 74.8 | 136 | 895
+| ALPHA-AIR G40DO | 42 | 40 | F4L912 | 1500
+| Diesel | 4 | 3770 | 115 | 16 | QFIA-4520 | 169 | 74.8 | 136 | 733
+| ALPHA-AIR G60DO | 63 | 62 | F6L912 | 1500
+| Diesel | 6 | 5644 | 115 | 11 | QFIA-4520 | 202.3 | 74.8 | 136 | 909
+| GAMMA-AIR G80DO | 77 | 73 | F6L914 | 1500
+| Diesel | 6 | 6500 | 270 | 22 | QT2A-4520 | 225 | 102 | 152 | 1448
+| GAMMA-AIR G100DO | 110 | 100 | BF6L914 | 1500
+| Diesel | 6 | 6500 | 270 | 15 | QT2A-4520 | 225 | 102 | 152 | 1617
+VERSIONE SILENZIATA
+SILENT VERSION
+| MODELLO | 400V 3PH | 400V 3PH
+| MOTORE | QUADRO
+| Trifase | Trifase
+| MODEL | ENGINE
+CONTROL
+| Three-phase | Three-phase
+| LTP | PRP
+| modello | cilindri
+| PANEL | L
+| W | H
+dBA
+| kVA | kVA
+| model | RPM
+| cylinders | cm3
+| l | h
+| cm | cm | cm
+| Kg | @7m
+(•)
+| KING-AIR G30DS | 31 | 30 | F3L912 | 1500
+| Diesel | 3 | 2827 | 150 | 28 | QT2A-4520 | 225 | 105.6 | 195 | 1245 | 72
+| KING-AIR G40DS | 42 | 40 | F4L912 | 1500
+| Diesel | 4 | 3770 | 150 | 21 | QT2A-4520 | 225 | 105.6 | 195 | 1342 | 72
+| KING-AIR G60DS | 63 | 62 | F6L912 | 1500
+| Diesel | 6 | 5644 | 150 | 14 | QT2A-4520 | 261 | 105.6 | 195 | 1550 | 72
+| QUEEN-AIR G80DS | 77 | 73 | F6L914 | 1500
+| Diesel | 6 | 6500 | 270 | 22 | QT2A-4520 | 267 | 105.6 | 200.2 | 1660 | 72
+| QUEEN-AIR G100DS | 110 | 100 | BF6L914 | 1500
+| Diesel | 6 | 6500 | 270 | 15 | QT2A-4520 | 267 | 105.6 | 200.2 | 1845 | 72
+| LEGENDA CODICE: | LEGEND CODE:
+COMPLEMENTI - COMPLEMENTS
+| D | Motore DEUTZ
+| DEUTZ engine | p. 24
+| Struttura | Structure
+| O | Versione aperta
+| Open version | p. 28
+| Quadri | Control panel
+| S | Versione silenziata
+| Silent version | p. 32
+| Quadri Automatici | ATS
+| Autonomia al 75% del carico | Autonomy at 75% load | p. 34
+| Centraline | Controllers
+| (•) | Valore misurato, rumorosità
+| conforme | alla
+| direttiva | 2000/14/CE
+| Tested value, noise level | compliant
+| with | 2000/14/CE | p. 36
+| Dettagli struttura | Structure details
+| p. 38 | Accessori
+Accessories
+| p. 42 | ISO container | ISO container
+| p. 43 | Versioni Speciali
+Special Versions

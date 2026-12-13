@@ -1,0 +1,77 @@
+8 VERSIONE APERTA
+ OPEN VERSION
+
+    CON MOTORE: ENGINE BRAND:
+
+MODELLO            400V 3PH 400V 3PH            MOTORE                                                                         QUADRO
+MODEL              Trifase             Trifase                                                                                 CONTROL
+                   Three-phase Three-phase ENGINE                                                                              PANEL
+ALPHA G30CO
+ALPHA G40CO        LTP                 PRP      modello                        cilindri   cm3 l                                QFIA-4520            L WH
+BETA G60CO                                                                                                                     QFIA-4520            cm cm cm Kg
+GAMMA G80CO*       kVA                 kVA      model       RPM                cylinders                                    h  QT2A-4520            165 70 136 640
+GAMMA G100CO*                                                                                                                  QT2A-4520            165 70 136 705
+STAR G130CO        33                  30       X3.3G1      1500 Diesel 3                 3300 115 19                          QT2A-4520            225 102 157.6 1080
+STAR G150CO*                                                                                                                   QT2A-4520            225 102 175.8 1161
+STAR G200CO-E      44                  40       S3.8G4      1500 Diesel 4                 3800 115 15                          QT2A-4520            225 102 175.8 1330
+STAR G250CO-E                                                                                                                  QT2A-4520            290 119 185.1 1364
+STAR G300CO*       66                  60       S3.8G7      1500 Diesel 4                 3800 150 14                          QT2A-4520            290 119 185.1 1473
+STAR G315CO*                                                                                                                   QT2A-4520            290 119 189.9 1785
+MAJESTIC G350C0    88                  80       6BTA5.9G5   1500 Diesel 6                 5900 270 15                          QT2A-4520            290 119 188.9 1815
+MAJESTIC G450C0                                                                                                                QT2A-4520            290 119 188.9 2500
+MAJESTIC G500CO    110                 100      6BTA5.9G5   1500 Diesel 6                 5900 270 15                          QT2A-4520            290 119 188 2150
+EPSILON G650CO                                                                                                                 QT2A-4520            350 163 201.6 3100
+ZEUS G800CO        149                 135      6BTAA5.9G6  1500 Diesel 6                 5900 350 13                          QT2A-7320            350 163 201.6 3400
+ZEUS G900CO                                                                                                                    QTVA-7320            350 163 201.6 3500
+ZEUS G910CO        165                 150      6BTAA5.9G7  1500 Diesel 6                 5900 350 12                          QTVA-7320            398 163 259.2 6000
+ZEUS G1000CO                                                                                                                   QTVA-7320            420 210 220 7200
+ZEUS G1010CO       220                 200      QSB7G5      1500 Diesel 6                 6690 350 10                          QTVA-7320            560 220 250 8200
+ZEUS G1250CO                                                                                                                   QTVA-7320            560 220 250 9800
+ZEUS G1400CO       275                 250      QSL9G3      1500 Diesel 6                 8800 350 7                           QTVA-7320            560 220 250 8600
+                                                                                                                               QTVA-7320            560 220 250 10100
+                   330                 300      QSL9G5      1500 Diesel 6                 8800 350 8                                                550 220 240 11200
+                                                                                                                                                    550 220 240 14300
+                   350                 317      6LTAA9.5G1  1500 Diesel 6                 9500 350 7
+
+                   385                 350      NTA855G4    1500 Diesel 6                 14000 620 11
+
+                   495                 450      QSX15G6     1500 Diesel 6                 15000 620 8
+
+                   550                 500      QSX15G8     1500 Diesel 6                 15000 620 8
+
+                   700                 636      VTA28G5     1500 Diesel 12                28000 400 4
+
+                   880                 800      QSK23G3     1500 Diesel 6                 23100 400 3
+
+                   1000 910                     QST30G3     1500 Diesel 12                30500 400 3
+
+                   1000 910                     KTA38G3     1500 Diesel 12                37800 400 2,6
+
+                   1100 1000 QST30G4                        1500 Diesel 12                30500 400 3
+
+                   1100 1000 KTA38G5                        1500 Diesel 12                37800 400 2,5
+
+                   1386 1260 KTA50G3                        1500 Diesel 16                50300 400 2
+
+                   1540 1400 KTA50G8                        1500 Diesel 16                50300 400 1,8
+
+LEGENDA CODICE:                                          LEGEND CODE:                                                          COMPLEMENTI - COMPLEMENTS
+
+C Motore CUMMINS                                         CUMMINS engine                                                        p. 24 Struttura      Structure
+
+O Versione aperta                                        Open version                                                          p. 28 Quadri         Control panel
+
+-E Motore conforme normativa emissioni, generatori per uso mobile Engine with emission conformity / mobile use generator       p. 32 Quadri Automatici ATS
+
+Potenza disponibile, anche con motore conforme alla normativa Also available with emission certified engine for mobile use     p. 34 Centraline     Controllers
+* emissioni, per uso mobile in Europa
+                                                         in Europe
+
+Autonomia al 75% del carico                              Autonomy at 75% load                                                  p. 36 Dettagli struttura Structure details
+
+                                                                                                                               p. 38 Accessori      Accessories
+
+                                                                                                                               p. 42 ISO container  ISO container
+
+                                                                                                                               p. 43 Versioni Speciali Special Versions
+

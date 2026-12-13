@@ -1,0 +1,37 @@
+| 10 | PORTABLES
+SERIES
+MARCA MOTOR: ENGINE BRAND:
+| MODELO | 480V 440V 380V 208V | 240V
+| MOTOR | TABLERO
+| MODEL | Trifásico
+| Monofásico | ENGINE
+DE CONTROL
+| Three-phase | Single-phase
+| kW LTP | kVA LTP
+| kW LTP | kVA LTP
+| modelo | RPM
+| refrig. | CONTROL PANEL
+| L | W
+| H | dBa
+| 3PH | 3PH | 1PH | 1PH (PF=1)
+| model | cool
+| l | h
+| mm | mm | mm
+| Kg | @7m
+| CLICK 5000R | - | - | 5,0 | 5,0 | EX27 | 3600 | 19 | 11 | QFHM-OS-PM19 | 745 | 520 | 590 | 65 | 72
+| COMBIPLUS 5000R | - | - | 5,0 | 5,0 | EX27 | 3600 | 19 | 11 | QFPM-OS-PM18 | 745 | 520 | 590 | 65 | 72
+| COMBIPLUS 7500R | - | - | 7,0 | 7,0 | EX40 | 3600 | 19 | 8 | QFPM-OS-PM18 | 810 | 550 | 680 | 85 | 72
+| COMBIPLUS 7500RE | - | - | 7,0 | 7,0 | EX40 | 3600 | 19 | 8 | QFPM-OS-PM18 | 810 | 550 | 680 | 90 | 72
+| COMBIPLUS 12000RE | - | - | 12,5 | 12,5 | EH65 | 3600 | 19 | 4 | QFBM-OS-PM20 | 870 | 620 | 690 | 157
+-
+| LEYENDA: | LEGENDA:
+PROFUNDIZACIÓN - COMPLEMENTS
+| R | Motor SUBARU
+| SUBARU engine | p. 11
+| Accesorios | Accessories
+| E | Arranque eléctrico
+| Electric start | p. 12
+| Tablero de control | Control panel
+| Refrigerado por aria | Air cooled | p. 14
+| Cuadros automaticos de transferencia | ATS
+| Autonomia con 75% de la carga | Autonomy at 75% load

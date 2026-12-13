@@ -1,0 +1,57 @@
+VERSION CABINADA 19
+SILENT VERSION
+MARCA MOTOR: ENGINE BRAND:
+| MODELO | 480V 3PH | 480V 3PH
+| ENGINE | TABLERO
+| Trifásico | Trifásico
+| MODEL | MOTOR
+DE CONTROL
+| Three-phase | Three-phase
+| kW | kVA
+| kW | kVA
+| modelo | refrigera-
+| cilindros | CONTROL PANEL
+| L | W
+| H | dBA
+| PRP | PRP
+| LTP | LTP
+| model | cion
+| cylinders | cm3
+| l | h
+| mm | mm | mm
+| Kg | @7m
+cool.
+| DYNAMIC GU14KS | 10 | 13 | 12 | 14 | KDW1404
+| Diesel | 4 | 1370 | 70 | 24 | QFIA-4520 | 1930 | 800 | 1230 | 530 | 68
+| DYNAMIC GU20KS | 14 | 18 | 16 | 20 | KDW1603
+| Diesel | 6 | 1650 | 70 | 16 | QFIA-4520 | 1930 | 800 | 1230 | 600 | 68
+| DYNAMIC GU25KS | 16 | 20 | 18 | 22 | KDI1903M
+| Diesel | 3 | 1860 | 70 | 18 | QFIA-4520 | 1930 | 800 | 1230 | 650 | 70
+| DYNAMIC GU30KS | 23 | 28 | 25 | 31 | KDI2504M
+| Diesel | 4 | 2480 | 70 | 12 | QFIA-4520 | 1930 | 800 | 1230 | 690 | 73
+| STRONG GU40KS | 29 | 36 | 31 | 39 | KDI2504TM
+| Diesel | 4 | 2480 | 100 | 11 | QFIA-4520 | 2213 | 960 | 1258 | 1076 | 73
+| STRONG GU50KS | 35 | 44 | 39 | 49 | KDI2504TCR
+| Diesel | 4 | 2480 | 100 | 11 | QFIA-4520 | 2213 | 960 | 1258 | 1247 | 73
+| LEYENDA: | LEGENDA:
+PROFUNDIZACIÓN - COMPLEMENTS
+| K | Motor KOHLER
+| KOHLER engine | p. 24
+| Estructura | Structure
+| S | Version cabinada
+| Silent version | p. 28
+| Ratings | Ratings
+| Refrigerado por agua | Water cooled | p. 38
+| Tablero de control | Control panel
+| p. 42 | Cuadros automaticos de transferencia
+ATS
+| Autonomia con 75% de la carga | Autonomy at 75% load | p. 44
+| Controladores | Controllers
+| Consulte las páginas de 28 a 37 para todos los ratings | disponibles con alternador estándar
+| o | sobredimensionado. | p. 46
+| Detalles de estructura | Structure details
+| See pages from 28 to 37 for all available voltages with | standard and oversized alternators. | p. 48
+| Accesorios | Accessories
+| p. 50 | ISO container | ISO container
+| p. 51 | Versiones especiales
+Special Versions

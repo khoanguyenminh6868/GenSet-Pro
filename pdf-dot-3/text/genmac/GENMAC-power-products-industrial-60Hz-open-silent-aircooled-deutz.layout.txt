@@ -1,0 +1,58 @@
+20 AIR COOLED
+
+       MARCA MOTOR: ENGINE BRAND:
+
+VERSION ABIERTA
+OPEN VERSION
+
+MODELO             480V 3PH           480V 3PH         ENGINE                                                                          TABLERO
+MODEL                                                  MOTOR                                                                           DE CONTROL
+                   Trifásico          Trifásico        modelo
+                   Three-phase        Three-phase      model                 refrigera-      cilindros                                 CONTROL     L     W                  H
+                                                       F3L912                cion            cylinders cm3                             PANEL                                mm Kg
+                   kW kVA             kW kVA                                 cool.                                     l     h                     mm mm
+                   PRP PRP            LTP LTP          F4L912                                                                                                               1360 895
+                                                                                     Diesel
+ALPHA-AIR GU40DO                      27 34 28 35      F6L912                                3                   2820  115 18          QFIA-4520 1650 700
+
+ALPHA-AIR GU50DO                      38 47 38 48      F6L914                   Diesel 4                         3770 115 13           QFIA-4520 1650 700 1360 992
+
+ALPHA-AIR GU80DO                      59 74 60 75      BF6L914                  Diesel 6                         5640 150 11           QT1A-4520 2250 1020 1521 1200
+
+GAMMA-AIR GU100DO                     68 85 71 89                               Diesel 6                         6500 270 19           QT2A-4520 2250 1020 1521 1161
+
+GAMMA-AIR GU130DO                     101 126 106 133                           Diesel 6                         6500 270 13           QT2A-4520 2250 1020 1521 1330
+
+VERSION CABINADA
+SILENT VERSION
+
+MODELO             480V 3PH           480V 3PH         MOTOR                                                                    TABLERO
+MODEL                                                  ENGINE                                                                   DE CONTROL
+                   Trifase            Trifase          modelo
+                   Three-phase        Three-phase      model    refrigera-      cilindros                                       CONTROL         L     W     H               dBA
+                                                       F3L912   cion            cylinders cm3
+                   kW kVA             kW kVA                    cool.                                            l        h     PANEL           mm mm mm Kg @7m
+                   PRP PRP            LTP LTP          F4L912
+                                                                        Diesel
+KING-AIR GU40DS                       27 34 28 35      F6L912                   3               2820             150 23         QT2A-4520 2250 1056 1950 1245 73
+
+KING-AIR GU50DS                       38 47 38 48      F6L914                Diesel 4           3770 150 17                     QT2A-4520 2250 1056 1950 1342 73
+
+KING-AIR GU80DS                       59 74 60 75      BF6L914               Diesel 6           5640 150 11                     QT2A-4520 2610 1056 1950 1550 73
+
+QUEEN-AIR GU100DS                     68 85 71 89                            Diesel 6           6500 270 19                     QT2A-4520 2670 1056 2002 1500 73
+
+QUEEN-AIR GU130DS                     101 126 106 133                        Diesel 6           6500 270 13                     QT2A-4520 2670 1056 2002 1685 73
+
+      LEYENDA:                                         LEGENDA:                                                                 PROFUNDIZACIÓN - COMPLEMENTS                Structure
+D Motor DEUTZ                                          DEUTZ engine                                                             p. 24 Estructura                            Ratings
+O Version abierta                                      Open version                                                             p. 28 Ratings                               Control panel
+S Version cabinada                                     Silent version                                                           p. 38 Tablero de control                    ATS
+                                                       Air cooled                                                               p. 42 Cuadros automaticos de transferencia  Controllers
+       Refrigerado por aire                            Autonomy at 75% load                                                     p. 44 Controladores                         Structure details
+                                                                                                                                p. 46 Detalles de estructura                Accessories
+       Autonomia con 75% de la carga                                                                                            p. 48 Accesorios                            ISO container
+                                                                                                                                p. 50 ISO container                         Special Versions
+Consulte las páginas de 28 a 37 para todos los ratings disponibles con alternador estándar o sobredimensionado.                 p. 51 Versiones especiales
+See pages from 28 to 37 for all available voltages with standard and oversized alternators.
+

@@ -1,0 +1,51 @@
+| OPEN PRO-EPA TIER IV FINAL SERIES | 5
+MARCA MOTOR: ENGINE BRAND:
+| MODELO | 480V 440V 380V 208V | 240V
+| MOTOR | TABLERO
+| MODEL | Trifásico
+| Monofásico | ENGINE
+DE CONTROL
+| Three-phase | Single-phase
+| kW LTP | kVA LTP
+| kW LTP | kVA LTP
+| modelo | RPM
+| refrig. | CONTROL PANEL
+| L | W
+| H | dBa
+| 3PH | 3PH | 1PH | 1PH (PF=1)
+| model | cool
+| l | h
+| mm | mm | mm
+| Kg | @7m
+| MINICAGE RGU9000KO-EPA | - | - | 8,6 | 8,6 | KDW702-EPA | 3600 | 39 | 13 | QS1P-4510-PM21 | 1150 | 580 | 940 | 250
+-
+| MINICAGE RGU14000KO-EPA | - | - | 14,5 | 14,5 | KDW1003-EPA | 3600 | 39 | 8 | QS1P-4510-PM21 | 1150 | 580 | 940 | 280
+-
+| MINICAGE RGU4KO-EPA | - | - | 4,6 | 4,6 | KDW702-EPA | 1800 | 39 | 26 | QS1P-4510-PM21 | 1150 | 580 | 940 | 250
+-
+| MINICAGE RGU7KO-EPA | - | - | 7,7 | 7,7 | KDW1003-EPA | 1800 | 39 | 17 | QS1P-4510-PM21 | 1150 | 580 | 940 | 280
+-
+| DUPLEX RGU14KO-EPA | 11 | 13 | 10,7 | 10,7 | KDW1404-EPA | 1800 | 100 | 34 | QFIP-4510-PT22 | 1400 | 660 | 1360 | 230
+-
+| DUPLEX RGU20KO-EPA | 15 | 19 | 15,4 | 15,4 | KDI1903M-EPA | 1800 | 100 | 25 | QFIP-4510-PT22 | 1400 | 660 | 1360 | 430
+-
+| ALPHA RGU40KO-EPA | 31 | 38 | 30,7 | 30,7 | KDI1903TCR-EPA | 1800 | 115 | 16 | QFIP-4510-PT22 | 1650 | 700 | 1360 | 640
+-
+| ALPHA RGU50KO-EPA | 39 | 49 | 36,9 | 36,9 | KDI2504TCR-EPA | 1800 | 115 | 13 | QFIP-4510-PT22 | 1650 | 700 | 1360 | 705
+-
+| LEYENDA: | LEGENDA:
+PROFUNDIZACIÓN - COMPLEMENTS
+| K | Motor KOHLER
+| KOHLER engine | p. 11
+| Accesorios | Accessories
+| O | Version abierta
+| Open version | p. 12
+| Tablero de control | Control panel
+| Refrigerado por agua | Water cooled | p. 14
+| Cuadros automaticos de transferencia | ATS
+| Autonomia con 75% de la carga | Autonomy at 75% load
+| RGU | Alternador sobredimensionado
+| (Full | power)
+Oversized alernator (Full power)
+| -EPA | Certificado EPA TIER IV FINAL
+Certified EPA TIER IV FINAL

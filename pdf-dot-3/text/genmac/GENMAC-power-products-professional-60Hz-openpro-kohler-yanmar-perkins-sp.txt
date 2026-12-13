@@ -1,0 +1,58 @@
+| 4 | OPEN PRO SERIES
+MARCA MOTOR: ENGINE BRAND:
+| MODELO | 480V 440V 380V 208V | 240V
+| MOTOR | TABLERO
+| MODEL | Trifásico
+| Monofásico | ENGINE
+DE CONTROL
+| Three-phase | Single-phase
+| kW LTP | kVA LTP
+| kW LTP | kVA LTP
+| modelo | RPM
+| refrig. | CONTROL PANEL
+| L | W
+| H | dBa
+| 3PH | 3PH | 1PH | 1PH (PF=1)
+| model | cool
+| l | h
+| mm | mm | mm
+| Kg | @7m
+| MINICAGE | RGU10000KO
+| - | - | 9,9 | 9,9 | KDW702 | 3600 | 39 | 13 | QS1P-4510-PM21 | 1150 | 580 | 940 | 250
+-
+| MINICAGE | RGU13000YO
+| - | - | 12,5 | 12,5 | 3TNV70-HMF | 3600 | 39 | 10 | QS1P-4510-PM21 | 1150 | 580 | 940 | 250
+-
+| MINICAGE | RGU15000KO
+| - | - | 14,5 | 14,5 | KDW1003 | 3600 | 39 | 8 | QS1P-4510-PM21 | 1150 | 580 | 940 | 280
+-
+| MINICAGE | RGU16000YO
+| - | - | 14,5 | 14,5 | 3TNV76-HMF | 3600 | 39 | 8 | QS1P-4510-PM21 | 1150 | 580 | 940 | 280
+-
+| MINICAGE | RGU5KO
+| - | - | 5,2 | 5,2 | KDW702 | 1800 | 39 | 26 | QS1P-4510-PM21 | 1150 | 580 | 940 | 250
+-
+| MINICAGE | RGU8KO
+| - | - | 8,5 | 8,5 | KDW1003 | 1800 | 39 | 17 | QS1P-4510-PM21 | 1150 | 580 | 940 | 280
+-
+| MINICAGE | RGU10PO
+| - | - | 9,9 | 9,9 | 403D-11G | 1800 | 39 | 17 | QS1P-4510-PM21 | 1150 | 580 | 940 | 280
+-
+| LEYENDA: | LEGENDA:
+PROFUNDIZACIÓN - COMPLEMENTS
+| K | Motor KOHLER
+| KOHLER engine | p. 11
+| Accesorios | Accessories
+| Y | Motor YANMAR
+| YANMAR engine | p. 12
+| Tablero de control | Control panel
+| P | Motor PERKINS
+| PERKINS engine | p. 14
+| Cuadros automaticos de transferencia | ATS
+| O | Version abierta
+Open version
+| Refrigerado por agua | Water cooled
+| Autonomia con 75% de la carga | Autonomy at 75% load
+| RGU | Alternador sobredimensionado
+| (Full | power)
+| Oversized alernator (Full | power)

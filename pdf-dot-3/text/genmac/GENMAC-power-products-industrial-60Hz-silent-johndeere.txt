@@ -1,0 +1,67 @@
+VERSION CABINADA 11
+SILENT VERSION
+MARCA MOTOR: ENGINE BRAND:
+| MODELO | 480V 3PH | 480V 3PH
+| ENGINE | TABLERO
+| Trifásico | Trifásico
+| MODEL | MOTOR
+DE CONTROL
+| Three-phase | Three-phase
+| kW | kVA
+| kW | kVA
+| modelo | refrigera-
+| cilindros | CONTROL PANEL
+| L | W
+| H | dBA
+| PRP | PRP
+| LTP | LTP
+| model | cion
+| cylinders | cm3
+| l | h
+| mm | mm | mm
+| Kg | @7m
+cool.
+| STRONG GU40JS | 27 | 34 | 31 | 39 | 3029DFU29
+| Diesel | 3 | 2900 | 100 | 16 | QFIA-4520 | 2213 | 960 | 1258 | 1076 | 70
+| STRONG GU50JS | 37 | 46 | 41 | 51 | 3029TFU29
+| Diesel | 3 | 2900 | 100 | 11 | QFIA-4520 | 2213 | 960 | 1258 | 1247 | 67
+| KING GU80JS | 66 | 83 | 73 | 91 | 4045TF158
+| Diesel | 4 | 4500 | 150 | 10 | QT2A-4520 | 2250 | 1056 | 1700 | 1390 | 67
+| KING GU100JS | 74 | 93 | 81 | 101 | 4045TF258
+| Diesel | 4 | 4500 | 150 | 9 | QT2A-4520 | 2250 | 1056 | 1700 | 1448 | 67
+| QUEEN GU130JS | 100 | 125 | 109 | 136 | 4045HF158
+| Diesel | 4 | 4500 | 270 | 13 | QT2A-4520 | 2950 | 1056 | 1900 | 1685 | 68
+| QUEEN GU150JS | 115 | 144 | 126 | 158 | 6068TF258
+| Diesel | 6 | 6800 | 270 | 11 | QT2A-4520 | 2950 | 1056 | 1900 | 1719 | 70
+| QUEEN GU200JS | 144 | 180 | 158 | 198 | 6068HF158
+| Diesel | 6 | 6800 | 270 | 8 | QT2A-4520 | 2950 | 1056 | 1900 | 1850 | 70
+| ROYAL GU230JS | 164 | 205 | 184 | 230 | 6068HF258
+| Diesel | 6 | 6800 | 350 | 10 | QT2A-4520 | 3600 | 1226 | 2000 | 2200 | 69
+| ROYAL GU250JS | 185 | 231 | 205 | 256 | 6068HFU74
+| Diesel | 6 | 6800 | 350 | 9 | QT2A-4520 | 3600 | 1226 | 2000 | 2250 | 69
+| ROYAL GU300JS | 214 | 267 | 235 | 294 | 6068HFU55
+| Diesel | 6 | 6800 | 350 | 8 | QT2A-4520 | 3600 | 1226 | 2000 | 2255 | 69
+| MAGNUM GU350JS | 261 | 326 | 287 | 359 | 6090HFU84
+| Diesel | 6 | 9000 | 620 | 10 | QT2A-4520 | 4500 | 1666 | 2250 | 4000 | 68
+| LEYENDA: | LEGENDA:
+PROFUNDIZACIÓN - COMPLEMENTS
+| J | Motor JOHN DEERE
+| JOHN DEERE engine | p. 24
+| Estructura | Structure
+| S | Version cabinada
+| Silent version | p. 28
+| Ratings | Ratings
+| Refrigerado por agua | Water cooled | p. 38
+| Tablero de control | Control panel
+| p. 42 | Cuadros automaticos de transferencia
+ATS
+| Autonomia con 75% de la carga | Autonomy at 75% load | p. 44
+| Controladores | Controllers
+| Consulte las páginas de 28 a 37 para todos los ratings | disponibles con alternador estándar
+| o | sobredimensionado. | p. 46
+| Detalles de estructura | Structure details
+| See pages from 28 to 37 for all available voltages with | standard and oversized alternators. | p. 48
+| Accesorios | Accessories
+| p. 50 | ISO container | ISO container
+| p. 51 | Versiones especiales
+Special Versions

@@ -1,0 +1,51 @@
+12 VERSION ABIERTA
+  OPEN VERSION
+
+       MARCA MOTOR: ENGINE BRAND:
+
+MODELO                         480V 3PH     480V 3PH     ENGINE        refrigera-      cilindros                         TABLERO        L  W                         H
+MODEL                                                    MOTOR         cion            cylinders cm3                     DE CONTROL                                  mm Kg
+                               Trifásico    Trifásico                  cool.                                     l  h    CONTROL PANEL  mm mm
+DUPLEX GU25DO                  Three-phase  Three-phase  modelo                                                          QFIA-4520                                   1360 430
+                                                         model                 Diesel  3  2330                   100 22  QFIA-4520      1400 660
+                               kW kVA       kW kVA                                                                       QFIA-4520
+                               PRP PRP      LTP LTP      F3M2011                                                         QT2A-4520
+                                                                                                                         QT2A-4520
+                                19 24        20 25                                                                       QT2A-4520
+                                                                                                                         QT2A-4520
+ALPHA GU40DO                   29 36 30 38 F4M2011                             Diesel 4   3110 115 17                    QT2A-4520      1650 700 1360 640
+                                                                                                                         QT2A-4520
+ALPHA GU50DO                   38 48 40 50 BF4M2011                            Diesel 4   3110 115 14                    QT2A-4520      1650 700 1360 705
+                                                                                                                         QT2A-4520
+BETA GU80DO                    53 66 56 70 BF4M2011C                           Diesel 4   3110 150 14                    QT2A-4520      2250 1020 1521 1080
+                                                                                                                         QT2A-4520
+GAMMA GU100DO 65 81 74 92 BF4M2012C                                            Diesel 4   4040 270 22                                   2250 1020 1521 1161
+
+GAMMA GU130DO 89 111 94 117 BF4M1013EC                                         Diesel 4   4760 270 15                                   2250 1020 1647 1330
+
+GAMMA GU150DO 108 135 114 143 BF4M1013FC                                       Diesel 4   4760 270 12                                   2250 1020 1743 1364
+
+STAR GU200DO                   137 171 144 180 BF6M1013EC                      Diesel 6   7150 350 13                                   2900 1190 1663 1473
+
+STAR GU250DO                   181 226 200 250 BF6M1013FCG3                    Diesel 6   7150 350 10                                   2900 1190 1864 1785
+
+STAR GU300DO                   203 254 229 286 TCD2013L064V                    Diesel 6   7150 350 8                                    2900 1190 1741 1815
+
+DELTA GU375DO                  270 338 299 374 BF6M1015CG2                     Diesel 9   11900 500 9                                   3500 1630 2246 2500
+
+DELTA GU500DO                  367 459 406 508 BF8M1015CG2                     Diesel 8   15870 500 7                                   3500 1630 2246 3350
+
+MAJESTIC GU600DO 429 536 470 588 BF8M1015CP                                    Diesel 8   15870 620 7                                   3500 1630 2240 3500
+
+      LEYENDA:                                           LEGENDA:                                                        PROFUNDIZACIÓN - COMPLEMENTS                Structure
+D Motor DEUTZ                                            DEUTZ engine                                                    p. 24 Estructura                            Ratings
+O Version abierta                                        Open version                                                    p. 28 Ratings                               Control panel
+                                                         Oil cooled                                                      p. 38 Tablero de control                    ATS
+       Refrigerado por aceite                            Water cooled                                                    p. 42 Cuadros automaticos de transferencia  Controllers
+       Refrigerado por agua                                                                                              p. 44 Controladores                         Structure details
+                                                                                                                         p. 46 Detalles de estructura                Accessories
+Autonomia con 75% de la carga                            Autonomy at 75% load                                            p. 48 Accesorios                            ISO container
+                                                                                                                         p. 50 ISO container                         Special Versions
+Consulte las páginas de 28 a 37 para todos los ratings disponibles con alternador estándar o sobredimensionado.          p. 51 Versiones especiales
+See pages from 28 to 37 for all available voltages with standard and oversized alternators.
+

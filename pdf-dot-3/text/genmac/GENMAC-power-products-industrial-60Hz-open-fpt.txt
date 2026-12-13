@@ -1,0 +1,69 @@
+| 6 | VERSION ABIERTA
+OPEN VERSION
+MARCA MOTOR: ENGINE BRAND:
+| MODELO | 480V 3PH | 480V 3PH
+| ENGINE | TABLERO
+| Trifásico | Trifásico
+| MODEL | MOTOR
+| Three-phase | Three-phase
+DE CONTROL
+| kW | kVA
+| kW | kVA
+| modelo | refrigera-
+| cilindros | CONTROL PANEL
+| L | W
+H
+| PRP | PRP
+| LTP | LTP
+| model | cion
+| cylinders | cm3
+| l | h
+| mm | mm | mm
+Kg
+cool.
+| ALPHA GU40IS | 28 | 35 | 30 | 38 | F32AM1A
+| Diesel | 4 | 3200 | 115 | 16 | QFIA-4520 | 1650 | 700 | 1360 | 640
+| ALPHA GU50IS | 38 | 47 | 41 | 51 | F32SM1A
+| Diesel | 4 | 3200 | 115 | 12 | QFIA-4520 | 1650 | 700 | 1360 | 705
+| BETA GU80IO | 54 | 67 | 59 | 74 | NEF45SM1A
+| Diesel | 4 | 4500 | 150 | 14 | QT2A-4520 | 2250 | 1020 | 1566 | 1080
+| BETA GU100IO | 79 | 98 | 87 | 109 | NEF45SM3
+| Diesel | 4 | 4500 | 150 | 11 | QT2A-4520 | 2250 | 1020 | 1566 | 1161
+| GAMMA GU130IO | 89 | 112 | 99 | 123 | NEF45TM2A
+| Diesel | 4 | 4500 | 270 | 15 | QT2A-4520 | 2250 | 1020 | 1611 | 1330
+| GAMMA GU150IO | 116 | 145 | 128 | 160 | NEF67SM1
+| Diesel | 6 | 6700 | 270 | 10 | QT2A-4520 | 2410 | 1190 | 1726 | 1364
+| STAR GU200IO | 144 | 180 | 158 | 198 | NEF67TM4
+| Diesel | 6 | 6700 | 350 | 11 | QT2A-4520 | 2900 | 1190 | 1586 | 1473
+| STAR GU250IO | 181 | 226 | 199 | 249 | NEF67TE2A
+| Diesel | 6 | 6700 | 350 | 9 | QT2A-4520 | 2900 | 1190 | 1586 | 1785
+| STAR GU300IO | 222 | 277 | 241 | 301 | CURSOR87TE3
+| Diesel | 6 | 8700 | 350 | 7 | QT2A-4520 | 2900 | 1190 | 1694 | 1815
+| STAR GU375IO | 272 | 340 | 296 | 370 | CURSOR87TE4
+| Diesel | 6 | 8700 | 350 | 6 | QT2A-4520 | 2900 | 1190 | 1889 | 2500
+| DELTA GU400IO | 308 | 385 | 337 | 421 | CURSOR13TE2A
+| Diesel | 6 | 12900 | 500 | 8 | QT2A-4520 | 3500 | 1630 | 1938 | 3000
+| DELTA GU450IO | 336 | 420 | 370 | 462 | CURSOR13TE3A
+| Diesel | 6 | 12900 | 500 | 6 | QT2A-4520 | 3500 | 1630 | 1938 | 3350
+| LEYENDA: | LEGENDA:
+PROFUNDIZACIÓN - COMPLEMENTS
+| I | Motor IVECO
+| IVECO engine | p. 24
+| Estructura | Structure
+| O | Version abierta
+| Open version | p. 28
+| Ratings | Ratings
+| Refrigerado por agua | Water cooled | p. 38
+| Tablero de control | Control panel
+| p. 42 | Cuadros automaticos de transferencia
+ATS
+| Autonomia con 75% de la carga | Autonomy at 75% load | p. 44
+| Controladores | Controllers
+| Consulte las páginas de 28 a 37 para todos los ratings | disponibles con alternador estándar
+| o sobredimensionado. | p. 46
+| Detalles de estructura | Structure details
+| See pages from 28 to 37 for all available voltages with | standard and oversized alternators. | p. 48
+| Accesorios | Accessories
+| p. 50 | ISO container | ISO container
+| p. 51 | Versiones especiales
+Special Versions

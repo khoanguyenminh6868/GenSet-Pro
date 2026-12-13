@@ -1,0 +1,57 @@
+VERSION CABINADA 17
+SILENT VERSION
+MARCA MOTOR: ENGINE BRAND:
+| MODELO | 480V 3PH | 480V 3PH
+| ENGINE | TABLERO
+| Trifásico | Trifásico
+| MODEL | MOTOR
+DE CONTROL
+| Three-phase | Three-phase
+| kW | kVA
+| kW | kVA
+| modelo | refrigera-
+| cilindros | CONTROL PANEL
+| L | W
+| H | dBA
+| PRP | PRP
+| LTP | LTP
+| model | cion
+| cylinders | cm3
+| l | h
+| mm | mm | mm
+| Kg | @7m
+cool.
+| DYNAMIC GU18YS | 13 | 17 | 15 | 18 | 3TNV88-GMG
+| Diesel | 3 | 1642 | 70 | 21 | QFIA-4520 | 1930 | 800 | 1230 | 600 | 67
+| DYNAMIC GU24YS | 18 | 22 | 19 | 24 | 4TNV88-GMG
+| Diesel | 4 | 2190 | 70 | 16 | QFIA-4520 | 1930 | 800 | 1230 | 650 | 67
+| DYNAMIC GU30YS | 22 | 27 | 24 | 30 | 4TNV84T-GGEA
+| Diesel | 4 | 1995 | 70 | 13 | QFIA-4520 | 1930 | 800 | 1230 | 690 | 67
+| STRONG GU40YS | 29 | 36 | 32 | 40 | 4TNV98-GECS
+| Diesel | 4 | 3319 | 100 | 13 | QFIA-4520 | 2213 | 960 | 1258 | 1080 | 70
+| STRONG GU47YS | 34 | 42 | 38 | 47 | 4TNV98-GECS
+| Diesel | 4 | 3319 | 100 | 13 | QFIA-4520 | 2213 | 960 | 1258 | 1076 | 70
+| STRONG GU58YS | 42 | 53 | 47 | 58 | 4TNV98T-GECS
+| Diesel | 4 | 3319 | 100 | 11 | QT1A-4520 | 2213 | 960 | 1258 | 1247 | 67
+| LEYENDA: | LEGENDA:
+PROFUNDIZACIÓN - COMPLEMENTS
+| Y | Motor YANMAR
+| YANMAR engine | p. 24
+| Estructura | Structure
+| S | Version cabinada
+| Silent version | p. 28
+| Ratings | Ratings
+| Refrigerado por agua | Water cooled | p. 38
+| Tablero de control | Control panel
+| p. 42 | Cuadros automaticos de transferencia
+ATS
+| Autonomia con 75% de la carga | Autonomy at 75% load | p. 44
+| Controladores | Controllers
+| Consulte las páginas de 28 a 37 para todos los ratings | disponibles con alternador estándar
+| o | sobredimensionado. | p. 46
+| Detalles de estructura | Structure details
+| See pages from 28 to 37 for all available voltages with | standard and oversized alternators. | p. 48
+| Accesorios | Accessories
+| p. 50 | ISO container | ISO container
+| p. 51 | Versiones especiales
+Special Versions

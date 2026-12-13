@@ -1,0 +1,299 @@
+1-2022  Battery Storage Unit  50Hz / 60Hz
+
+                                                   IT
+                                                  EN
+
+        50Hz  60Hz
+GSU-BATTERY STORAGE UNIT
+
+GSU
+
+Sistema ibrido = indipendenza dalla rete elettrica!
+Hybrid system = independence from the electric public grid!
+
+GSU è un sistema di accumulo           GSU is a smart storage system,      Nessuno spreco di energia
+intelligente, con batterie e           battery and integrated inverter/    prodotta da pannelli fotovoltaici
+inverter integrato (monofase o         charger (single-phase or            e ottimizzazione del gruppo
+trifase), in grado di coordinare:      three-phase), able to manage:       elettrogeno.
+gruppo elettrogeno, rete, pannelli     generating set, grid, photovoltaic
+fotovoltaici, l’energia accumulata,    panels, stored energy, supply of    No waste of energy
+alimentazione di carichi prioritari e  priority and non-priority loads.    produced by photovoltaic
+non prioritari.                                                            panels and Generating set
+                                                                           optimization.
+
+Continuità, gestione dei picchi di potenza e massimo comfort assicurati, Sempre!
+No interruption, Peak of power management, guaranteed comfort, Always!
+
+                                                                                               GSU è dotato di una centralina
+                                                                                               elettronica per la gestione
+                                                                                               intelligente dell’energia
+                                                                                               secondo il consumo richiesto.
+
+                                                                                             GSU is equipped with an
+                                                                                             electronic controller for
+                                                                                             smart energy management
+                                                                                             according to the required
+                                                                                             consumption.
+                                         GSU                                    50 Hz                                     60 Hz
+
+                                         Caratteristiche tecniche - Main characteristics
+
+                                         Tensione ingresso monofase          187-265 Vac 45-65 Hz                    90-140 Vac 45-65 Hz
+                                         AC 1ph input Voltage
+                                         Tensione ingresso monofase          325-460 Vac 45-65 Hz                 3ph 155-240 Vac 45-65Hz
+                                         AC 3ph input Voltage                    monofase 230V                       monofase 120V/240V
+                                         Tensione uscita monofase                 1 phase 230V                        1 phase 120V/240V
+                                         AC 1ph Output Voltage                  trifase 230/400V                       trifase 120/208V
+                                         Tensione uscita trifase                                                      3 phase 120/208V
+                                         AC 3ph Output Voltage                 3 phase 230/400V                              60 Hz
+                                         Frequenza uscita                             50 Hz
+                                         AC output frequency                                                2x potenza continua per max 5 secondi
+                                         Potenza di picco            2x potenza continua per max 5 secondi              2x for max 5 sec
+                                         Peak Power                              2x for max 5 sec                            > 90%
+                                         Rendimento totale                            > 90%
+                                         Overall Efficiency
+
+                                         Batterie - Storage
+
+                                         Tipo batterie                          Supercondensatori                         Supercondensatori
+                                         Battery type                            Supercapacitors                           Supercapacitors
+                                         Nr. Cicli                                20.000 (25°C)                             20.000 (25°C)
+                                         Cycles
+
+                                         DOD (Depth of Discharge)               90%                                       90%
+
+                                         Tempo di ricarica                         circa 2 ore                                          circa 2 ore
+                                         Recharching time                       approx 2 hours                                       approx 2 hours
+                                         Temperatura di lavoro       Scarica / Discharge: -20°C to +60°C                  Scarica / Discharge: -20°C to +60°C
+                                         Working temperature             Carica /Charge: 0°C to +55°C                         Carica /Charge: 0°C to +55°C
+                                         Temperatura di stoccaggio             da -20°C a +40°C                                     da -20°C a +40°C
+                                         Storage Temperature                   -20°C to +40°C                                       -20°C to +40°C
+
+                                         EPS ingressi/uscite - EPS Input Outup
+
+                                         Ingresso                    Con spine da pannello o morsettiera                  Con spine da pannello o morsettiera
+                                         Input                       With panel plugs or terminal bpard                   With panel plugs or terminal bpard
+                                         Uscita EPS
+                                         EPS Output                        Con prese o morsettiera                              Con prese o morsettiera
+                                         Carichi non prioritari        With sockets or terminal board                       With sockets or terminal board
+                                         Not priority output
+                                         Tempo di commutazione             Con prese o morsettiera                              Con prese o morsettiera
+                                         Transfer time                 With sockets or terminal board                       With sockets or terminal board
+
+                                                                                   <20 ms                                               <20 ms
+
+                                         Protezioni Ingressi uscite - Electrical Protection
+
+                                         Ingressi                       Interruttori magnetotermici                          Interruttori magnetotermici
+                                         Inputs                                    MCCB                                                 MCCB
+                                         Uscite
+                                         Outputs                     Int. magnetotermici + differenziali                  Int. magnetotermici + differenziali
+                                         Batterie                             MCCB + ELCB                                          MCCB + ELCB
+                                         Stotage Batteries
+                                                                       Interruttore magnetotermico                          Interruttore magnetotermico
+                                                                                   MCCB                                                 MCCB
+
+                                         Gestione gruppo elettrogeno - Generating set management
+
+VANTAGGI                                 Comando                     Contatto isolato - Chiude per avviare                Contatto isolato - Chiude per avviare
+Risparmio carburante,                    Command                         Dry contact - Close to start                         Dry contact - Close to start
+Riduzione del rumore,                    Programmabilità                  Fino a 7 condizioni di start                         Fino a 7 condizioni di start
+Riduzione delle emissioni,               Programs                         Up to 7 starting conditions                          Up to 7 starting conditions
+Durata del motore,                       Requisiti del gruppo
+Funzione EPS,                            Generator feature             Predisposto per start da remoto                      Predisposto per start da remoto
+Riduzione della potenza del generatore,                                    Autostart / remote start                             Autostart / remote start
+Elimimazione dei bassi carichi,
+Riduzione delle spese operative,         Caratteristiche meccaniche - Mechanical data
+Riduzione costi manutenzione,
+Solare fruibile senza rete.              Protezione                             IP23 (quadro IP54)                        IP23 (quadro IP54)
+                                         Protection                             IP23 (panel IP54)                         IP23 (panel IP54)
+BENEFITS                                 Normative - Standards
+Fuel Saving,
+Noise reduction,                         Sicurezza - UPS                     EN 60204-1 - IEC 62040-1               EN 60204-1 - IEC 62040-1
+Emissions reduction,                     Safety - UPS                 EN55014, EN61000-3-2, EN61000-3-3,     EN55014, EN61000-3-2, EN61000-3-3,
+Longer engine life,                      EMC                         EN61000-6-1, EN61000-6-2, EN61000-6-3  EN61000-6-1, EN61000-6-2, EN61000-6-3
+EPS function,
+Generating set sizing reduction,         Funzioni principali - Main Function
+Low load problems solved,
+OPeX reduction,                          EPS (Emergency Power Supply) - EPS Emergency Power Supply)
+Engine service cost reduction,           Carichi prioritari e carichi non prioritari - Priority and not priority loads
+PV power available offgrid.              Ore di quiete - Quiet hours
+                                         Power Control - Power Control
+                                         Assisting (boost)
+                                         Gestione fonte solare - PV power management
+                                         Solare usabile anche in mancanza rete - PV power available in offgrid condition
+                                         Differenti grid-code - Anti Islanding (grid code compliance)
+                                         Display a colori - Colour HMI
+                                         Monitoraggio locale e remoto - Local and Remote Monitoring
+                                                                                                                 GSU-BATTERY STORAGE UNIT
+
+                                                50Hz                    5             GSU 1ph 230V                   Potenza-Power (kW) @230V 50Hz (25°C)                20
+                                                                       10                                                                      15                        40
+                                                Cont                   48V                              10                                     30                        48V
+                                                              GSU 7.2-10 / 230V                         20                                     48V                        n.a
+                                                Peak                                                   48V
+                                                              GSU 10.8-10 / 230V                                                                                          n.a
+                        Energia - Energy (kWh)  7.2   48V                                                    n.a                             n.a
+                                                              GSU 14.4-10 230V                                                                                            n.a
+                                                10.8 48V                                      GSU 10.8-20 / 230V                             n.a
+                                                                       n.a                                                                                       GSU 21.6-40 230V
+                                                14.4 48V                                      GSU 14.4-20 230V                       GSU 14.4-30 230V
+                                                                       n.a                                                                                       GSU 28.8-40 230V
+                                                21.6 48V                                      GSU 21.6-20 230V                       GSU 21.6-30 230V
+                                                                       n.a                                                                                        GSU 36-40 230V
+                                                28.8 48V             70Adc                    GSU 28.8-20 230V                       GSU 28.8-30 230V                  280Adc
+                                                                    100Aac                                                                                             200Aac
+                             36.0 48V                         Single (double as opt)                           n.a                   GSU 36-30 230V                     Double
+
+Max corr. carica - Recharging current                                                                        140Adc                       200Adc
+Corr. passante - Feed through current                                                                        100Aac                       100Aac
+Ingresso - Input lines                                                                                       Double                        Double
+
+                                                50Hz                                  GSU 3ph 400V Potenza-Power (kWA) @400V 50Hz (25°C)
+
+                                                Cont             9                                           15                              24                     30
+
+                                                Peak             18                                          30                              48                     60
+
+                                                                 48V                                         48V                           48V                      48V
+
+                        Energia - Energy (kWh)  7.2   48V     GSU 7.2-18 / 400V               GSU 7.2-30 / 400V                            n.a.                     n.a.
+
+                                                10.8 48V      GSU 10.8-18 / 400V              GSU 10.8-30 / 400V                     GSU 10.8-48 / 400V             n.a.
+
+                                                14.4 48V      GSU 14.4-18 / 400V              GSU 14.4-30 / 400V                     GSU 14.4-48 / 400V          GSU 14.4-60 / 400V
+
+                                                21.6 48V         n.a.                         GSU 21.6-30 / 400V                     GSU 21.6-48 / 400V          GSU 21.6-60 / 400V
+
+                                                28.8 48V         n.a.                                        n.a.                    GSU 28.8-48 / 400V          GSU 28.8-60 / 400V
+
+                             36.0 48V                              n.a.                                n.a.                                n.a.                  GSU 36-60 / 400V
+
+Max corr. carica - Recharging current                            100Adc                             200Adc                               300Adc                        400Adc
+Corr. passante - Feed through current                            50Aac                              100Aac                               100Aac                        100Aac
+Ingresso - Input lines                                           Single                       Single (double as opt)                     Double                        Double
+
+                                                AUTONOMIA. L’autonomia del GSU si calcola con la relazione:              RUNTIME. The GSU runtime is calculated with the relation:
+                                                autonomia (ore) = energia x DOD / carico                                 runtime (hours) = energy x DOD / load
+                                                Esempio: GSU 14.4-18, con DOD=90% e carico 1,5 kW                        Example: GSU 14.4-18, with DOD = 90% and load 1.5 kW
+                                                L’autonomia risulta: 14.4 x 90 /100/1,5 = 8,64 ore                       The Runtime is: 14.4 x 90 /100/1,5 = 8,64 hours
+
+                                                60Hz                          GSU 1ph 120/240V Potenza-Power (kW) @120/240V 60Hz (25°C)
+
+                                                Cont           2 (120V only)          4                              6               10                  20                30
+                                                              4 (120V only)                                                                                                60
+                                                Peak                                  8                            12                20                  40               48V
+                                                                    24V                                                                                                    n.a.
+                                                              GSU 4-4 120V            24V                          24V               48V                 48V               n.a.
+                                                              GSU 5-4 120V                                                                                                 n.a.
+                                                4     24V     GSU 8-4 120V    GSU 4-8 240V                         n.a.              n.a.                n.a.              n.a.
+                                                              GSU 10-4 120V                                                                                                n.a.
+                        Energia - Energy (kWh)  5     24V     GSU 15-4 120V   GSU 5-8 240V GSU 5-12 240V                             n.a.                n.a.              n.a.
+                                                                                                                                                                    GSU 30-60 240V
+                                                8 24V / 48V         n.a.      GSU 8-8 240V GSU 8-12 240V                             n.a.                n.a.       GSU 40-60 240V
+                                                                    n.a.                                                                                                 420Adc
+                                                10 24V / 48V        n.a.      GSU 10-8 240V GSU 10-12 240V GSU 10-20 240V                                n.a.            300Aac
+                                                                   50Adc                                                                                                 Double
+                                                15 24V / 48V       50Aac      GSU 15-8 240V GSU 15-12 240V GSU 15-20 240V GSU 15-40 240V
+                                                                   Single
+                                                20 24V / 48V                  GSU 20-8 240V GSU 20-12 240V GSU 20-20 240V GSU 20-40 240V
+
+                                                30    48V                             n.a.                         n.a.              GSU 30-20 240V GSU 30-40 240V
+
+                                                40    48V                             n.a.                         n.a.              GSU 40-20 240V GSU 40-40 240V
+
+Max corr. carica - Recharging current                                                 100Adc                     140Adc              140Adc              280Adc
+
+Corr. passante - Feed through current                                                 50Aac                       50Aac              100Aac              200Aac
+
+Ingresso - Input lines                                                                Single                 Single (double as opt)  Double              Double
+
+                                                60Hz                          GSU 3ph 120/208V Potenza-Power (kWA) @120/208V 60Hz (25°C)
+
+                                                Cont          –                       –                              6               9                   15                         30
+
+                                                Peak          –                       –                            12                18                  30                         60
+
+                                                              –                       –                            24V               48V                 48V                        48V
+
+                        Energia - Energy (kWh)  4     24V     –                       –                      GSU 4-12 208V           n.a.                n.a.                       n.a.
+
+                                                5     24V     –                       –                      GSU 5-12 208V           n.a.                n.a.                       n.a.
+
+                                                8 24V / 48V   –                       –                      GSU 8-12 208V GSU 8-18 208V                 n.a.                       n.a.
+
+                                                10 24V / 48V  –                       –                      GSU 10-12 208V GSU 10-18 208V GSU 10-30 208V                           n.a.
+
+                                                15 24V / 48V  –                       –                      GSU 15-12 208V GSU 15-18 208V GSU 15-30 208V                           n.a.
+
+                                                20 24V / 48V  –                       –                      GSU 20-12 208V GSU 20-18 208V GSU 20-30 208V GSU 20-60 208V
+
+                                                30    48V     –                       –                            n.a.              GSU 30-18 208V GSU 30-30 208V GSU 30-60 208V
+
+                                                40    48V     –                       –                            n.a.              n.a.         GSU 40-30 208V GSU 40-60 208V
+
+Max corr. carica - Recharging current                         –                       –                           50Adc              100Adc              140Adc         140Adc
+
+Corr. passante - Feed through current                         –                       –                           50Aac              50Aac               100Aac         100Aac
+
+Ingresso - Input lines                                        –                       –                            Single            Double              Double           Double
+GSU-BATTERY STORAGE UNIT
+
+   ZERO RUMORE                   ZERO               MENO COSTI            MENO            MENO COSTI                          GRANDE
+MASSIMO COMFORT               EMISSIONI           MANUTENZIONE        CARBURANTE  TRASPORTO CARBURANTE                       RISPARMIO
+
+    ZERO NOISE                   ZERO           LESS MAINTENANCE           FUEL            LESS FUEL                             BIG
+EXTREME COMFORT               EMISSIONS                 COSTS            SAVING    TRANSPORTATION COST                        SAVINGS
+
+Sistema ibrido per ABITAZIONI E AZIENDE:                              Sistema ibrido per CASE ISOLATE DALLA RETE,
+ZERO rumore, ZERO emissioni, Massimo comfort, Grande risparmio.       RIFUGI DI MONTAGNA.
+Continuità, gestione dei picchi di potenza assicurati, Sempre!        Meno carburante, Meno costi di trasporto del carburante,
+                                                                      ZERO rumore, Meno manutenzione, Grande risparmio.
+Hybrid system for HOUSES AND OFFICES:
+ZERO noise, ZERO emission, Extreme comfort, Big savings.              Hybrid system for OFF-GRID HOUSES OR MOUNTAIN
+No interruption, Peak of power management, Guaranteed comfort,        RETREAT.
+Always!                                                               LESS fuel, LESS fuel transportation cost, ZERO noise,
+                                                                      LESS maintenance costs, Big savings.
+
+                                       GSU                                                                       GSU
+
+BLACK OUT? NO PROBLEM!                                                ZERO RUMORE! ZERO NOISE!
+
+                                                                                                                                  GSU
+
+                                                GSU                   CONTINUITÀ! NO INTERRUPTION!
+
+GRANDE RISPARMIO! BIG SAVINGS!                                        Sistema ibrido per TELEFONIA.
+                                                                      Evita il funzionamento del generatore a basso carico.
+
+Sistema ibrido per L’EDILIZIA.                                        MENO carburante, MENO costi di trasporto del carburante,
+Per bassa richiesta di potenza uso solo il GSU, evito di danneggiare  MENO manutenzione, Grande risparmio.
+il generatore con bassi carichi, GSU gestisce i picchi di potenza in
+parallelo col generatore.                                             Hybrid system for TELECOM.
+Mentre il generatore è in funzione, ricarica il GSU.                  Avoids generator running in low load condition.
+                                                                      LESS fuel, LESS fuel transportation cost, LESS maintenance
+Hybrid system for CONSTRUCTION.                                       costs, Big savings.
+
+When low load: we use only GSU power, avoiding generator
+
+running in low load condition, GSU manages power peaks in
+
+parallel with the generator.
+
+While generator is running, recharges the GSU.             GSU si ripaga da solo in 12/18 mesi
+
+                                                Return on Investment (ROI) within 12/18 months
+50Hz  60Hz
+
+                                                                        I dati sono indicativi e non impegnativi. The data are approximate, not binding.
+                                                                            campbelladv.com 45022_IT/EN
+
+      GENMAC group: head quarter             Genmac USA, Inc.
+
+      42044 GUALTIERI (Reggio Emilia) Italy  7060 NW 52nd St.
+      via Don Minzoni, 13                    Miami , FL 33166 - U.S.A.
+      Tel. 0039-0522.222311                  E-mail: info@genmac.it
+      Fax 0039-0522.829218 - 0522.222330     www.genmac.it
+      E-mail: info@genmac.it
+      www.genmac.it
+

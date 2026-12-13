@@ -1,0 +1,49 @@
+| 18 | VERSIONE APERTA
+OPEN VERSION
+CON MOTORE: ENGINE BRAND:
+| MODELLO | 400V 3PH | 400V 3PH
+| MOTORE | QUADRO
+| Trifase | Trifase
+| MODEL | ENGINE
+CONTROL
+| Three-phase | Three-phase
+| LTP | PRP
+| modello | cilindri
+| PANEL | L
+| W | H
+| kVA | kVA
+| model | RPM
+| cylinders | cm3
+| l | h
+| cm | cm | cm
+Kg
+| DUPLEX G15YO | 15 | 13 | 3TNV88-GMG | 1500
+| Diesel | 3 | 1640 | 100 | 37 | QFIA-4520 | 140 | 66 | 136 | 421
+| DUPLEX G20YO-E | 20 | 18 | 4TNV88-GMG | 1500
+| Diesel | 4 | 2190 | 100 | 28 | QFIA-4520 | 140 | 66 | 136 | 430
+| ALPHA G30YO* | 33 | 30 | 4TNV98-GECS | 1500
+| Diesel | 4 | 3320 | 115 | 18 | QFIA-4520 | 165 | 70 | 136 | 615
+| ALPHA G40YO* | 46 | 42 | 4TNV98T-GECS | 1500
+| Diesel | 4 | 3320 | 115 | 15 | QFIA-4520 | 165 | 70 | 136 | 681
+| LEGENDA CODICE: | LEGEND CODE:
+COMPLEMENTI - COMPLEMENTS
+| Y | Motore YANMAR
+| YANMAR engine | p. 24
+| Struttura | Structure
+| O | Versione aperta
+| Open version | p. 28
+| Quadri | Control panel
+| -E | Motore conforme normativa emissioni, generatori per uso mobile
+| Engine with emission conformity / mobile use generator | p. 32
+| Quadri Automatici | ATS
+| * | Potenza disponibile, anche con motore conforme alla normativa
+| Also available with emission certified engine for mobile use | p. 34
+| Centraline | Controllers
+| emissioni, per uso mobile in Europa | in Europe
+| Autonomia al 75% del carico | Autonomy at 75% load | p. 36
+| Dettagli struttura | Structure details
+| p. 38 | Accessori
+Accessories
+| p. 42 | ISO container | ISO container
+| p. 43 | Versioni Speciali
+Special Versions
