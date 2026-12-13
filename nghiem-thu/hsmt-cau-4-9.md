@@ -1,7 +1,8 @@
 # Đọc yêu cầu đồng bộ / xuất xứ HSMT — câu 4 và 9 Khoa 13/12/2026
 
 **Kết luận.** Hai PR NHÁP, chưa merge, đều đã gộp main (có #1553, #1525) và đặt base `main`.
-- **#1569** mục 1–4 (nhánh `claude/hsmt-cau-4-9`, đầu `0d3a150d03f65d4f37255597c9e8a6301ff1b229`). **#1580** mục 5 PDF hai cột (nhánh `claude/hsmt-hai-cot`, đầu `45314340906c53e64b19c8b4e7feb388ed65dc6d`). Hai PR độc lập, cùng sửa `web/bidprice.js brandSyncOf` ở chỗ khác nhau.
+- **#1569** mục 1–4 + L1 / L2 / L4 của soát #1525 (nhánh `claude/hsmt-cau-4-9`, đầu `9a4c94cc07a2aefaeb78ba52c40eaeedc72cd2c5`). **#1580** mục 5 PDF hai cột (nhánh `claude/hsmt-hai-cot`, đầu `45314340906c53e64b19c8b4e7feb388ed65dc6d`). Hai PR độc lập, cùng sửa `web/bidprice.js brandSyncOf` ở chỗ khác nhau. Việc thêm "câu không nêu hãng tổ máy" (Khoa 13/12 ~06:05): **#1591**, báo cáo `dong-bo-khong-to-may.md`.
+- **L1 / L2 / L4** (điều phối giao thêm): L1 nhánh xưởng lắp ráp của `syncCheck` chỉ xét hãng động cơ khi câu đòi động cơ (test hai chiều); L2 lý do trích đủ dòng ghép và chỉ nhắc bộ phận câu đòi; L4 câu cấm OEM gói nhiều cỡ theo cỡ nêu nó. Top 30 so với bản trước L: 2 lượt đổi (IB2200069368#0, IB2500473200#0, đúng 2 gói bảng F soát), hạng 1 không đổi.
 - **Đo đọc câu** trên MỌI chữ (tải API web 12/12 22:46:54Z: 1.552 HSMT có chữ, 1.417 lô bidhist), không lấy mẫu; mỗi mục đổi kèm câu nguyên văn ở `.tsv`:
   - #1569 `brandSyncOf`: 6 HSMT đổi kết luận, cả 6 khớp lô cùng gói (IB2600194231 null → 3/3 là mục 4); 1 HSMT chỉ đổi câu trích; 0 lô đổi.
   - #1569 nhóm nước: 11 mục đổi (7 nhận nhóm theo vế mục 2; 4 HSMT bỏ nhóm lọc động cơ vì G7 nằm dưới tiêu đề mục đầu phát / BĐK).
