@@ -1,0 +1,877 @@
+phan	c1	c2	c3	c4	c5	c6	c7	c8	c9	c10	c11
+ghep-ten	ghep	1003	FDK-CD50/H1	CD50/H1	4BTA3.9G2	prime 45 kVA / 36 kW, standby 50 kVA / 40 kW	S1L2-N1	50	102|4BTA3.9-G2|prime 45 kVA / 36 kW, standby 50 kVA / 40 kW|Stamford S1L2-N1|50	khớp	khớp
+ghep-ten	ghep	1004	FDK-CD65/H1	CD65/H1	4BTA3.9G2	prime 56 kVA / 45 kW, standby 63 kVA / 50 kW	S1L2-Y1	50	102|4BTA3.9-G2|prime 56 kVA / 45 kW, standby 63 kVA / 50 kW|Stamford S1L2-Y1|50	khớp	khớp
+ghep-ten	ghep	1006	FDK-CD85/H1	CD85/H1	6BT5.9G2	prime 75 kVA / 60 kW, standby 83 kVA / 66 kW	UCI224G	50	102|6BT5.9-G2|prime 75 kVA / 60 kW, standby 83 kVA / 66 kW|Stamford UCI224G|50	khớp	khớp
+ghep-ten	ghep	1008	FDK-CD125/H1	CD125/H1	6BTA5.9G2	prime 113 kVA / 90 kW, standby 125 kVA / 100 kW	UCI274D	50	102|6BTA5.9-G2|prime 113 kVA / 90 kW, standby 125 kVA / 100 kW|Stamford UCI274D|50	khớp	khớp
+ghep-ten	ghep	1009	FDK-CD150/H1	CD150/H1	6BTAA5.9G2	prime 138 kVA / 110 kW, standby 150 kVA / 120 kW	UCI274E	50	108|6BTAA5.9-G2|prime 138 kVA / 110 kW, standby 150 kVA / 120 kW|Stamford UCI274ES|50	khớp	KHÁC
+ghep-ten	ghep	1010	FDK-CD165/H1	CD165/H1	6CTA8.3G2	prime 150 kVA / 120 kW, standby 165 kVA / 132 kW	UCI274F	50	102|6CTA8.3-G2|prime 150 kVA / 120 kW, standby 165 kVA / 132 kW|Stamford UCI274F|50	khớp	khớp
+ghep-ten	ghep	1013	FDK-CD250/H1	CD250/H1	6LTAA8.9G2	prime 225 kVA / 180 kW, standby 250 kVA / 200 kW	UCDI274J	50	102|6LTAA8.9-G2|prime 225 kVA / 180 kW, standby 250 kVA / 200 kW|Stamford UCDI274J|50	khớp	khớp
+ghep-ten	ghep	1016	FDK-CD344/H1	CD344/H1	6LTAA9.5-G1	prime 313 kVA / 250 kW, standby 344 kVA / 275 kW	HCI444ES	50	102|6LTAA9.5-G1|prime 313 kVA / 250 kW, standby 344 kVA / 275 kW|Stamford S4L1D-E41|50	khớp	KHÁC
+ghep-ten	ghep	1018	FDK-CD500E/H1	CD500E/H1	QSZ13-G2	prime 450 kVA / 360 kW, standby 500 kVA / 400 kW	S4L1D-G41	50	102|QSZ13-G2|prime 450 kVA / 360 kW, standby 500 kVA / 400 kW|Stamford S4L1D-G41|50	khớp	khớp
+ghep-ten	ghep	1020	FDK-CG250/H1	CG250-H1	QSL9-G2	prime 225 kVA / 180 kW, standby 250 kVA / 200 kW	UCDI274J	50	103|QSL9-G2|prime 225 kVA / 180 kW, standby 250 kVA / 200 kW|Stamford UCDI274J|50	khớp	khớp
+ghep-ten	ghep	1021	FDK-CG275/H1	CG275-H1	QSL9-G3	prime 250 kVA / 200 kW, standby 275 kVA / 220 kW	UCDI274K	50	103|QSL9-G3|prime 250 kVA / 200 kW, standby 275 kVA / 220 kW|Stamford UCDI274K|50	khớp	khớp
+ghep-ten	ghep	1022	FDK-CG330/H1	CG330-H1	QSL9-G5	prime 300 kVA / 240 kW, standby 330 kVA / 264 kW	S4L1D-D41	50	103|QSL9-G5|prime 300 kVA / 240 kW, standby 330 kVA / 264 kW|Stamford S4L1D-D41|50	khớp	khớp
+ghep-ten	ghep	1023	FDK-CG500E/H1	CG500E-H1	QSX15-G6	prime 450 kVA / 360 kW, standby 500 kVA / 400 kW	S4L1D-G41	50	103|QSX15-G6|prime 450 kVA / 360 kW, standby 500 kVA / 400 kW|Stamford S4L1D-G41|50	khớp	khớp
+ghep-ten	ghep	1024	FDK-CG550/H1	CG550-H1	KTA19-G4	prime 500 kVA / 400 kW, standby 550 kVA / 440 kW	S5L1D-C41	50	103|KTA19-G4|prime 500 kVA / 400 kW, standby 550 kVA / 440 kW|Stamford S5L1D-C41|50	khớp	khớp
+ghep-ten	ghep	1025	FDK-CG550E/H1	CG550E-H1	QSX15-G8	prime 500 kVA / 400 kW, standby 550 kVA / 440 kW	S5L1D-C41	50	103|QSX15-G8|prime 500 kVA / 400 kW, standby 550 kVA / 440 kW|Stamford S5L1D-C41|50	khớp	khớp
+ghep-ten	ghep	1027	FDK-CG825/H1	CG825-H1	VTA28-G6	prime 750 kVA / 600 kW, standby 825 kVA / 660 kW	S5L1D-H41	50	103|VTA28-G6|prime 750 kVA / 600 kW, standby 825 kVA / 660 kW|Stamford S5L1D-H41|50	khớp	khớp
+ghep-ten	ghep	1028	FDK-CG825E/H1	CG825E/H1	QSK23-G2	prime 750 kVA / 600 kW, standby 825 kVA / 660 kW	S5L1D-H41	50	103|QSK23-G2|prime 750 kVA / 600 kW, standby 825 kVA / 660 kW|Stamford S5L1D-H41|50	khớp	khớp
+ghep-ten	ghep	1029	FDK-CG880E/H1	CG880E-H1	QSK23-G3	prime 800 kVA / 640 kW, standby 880 kVA / 704 kW	S6L1D-C41	50	103|QSK23-G3|prime 800 kVA / 640 kW, standby 880 kVA / 704 kW|Stamford S6L1D-C41|50	khớp	khớp
+ghep-ten	ghep	1030	FDK-CG1000E/H1	CG1000E-H1	QST30-G3	prime 900 kVA / 720 kW, standby 1000 kVA / 800 kW	S6L1D-D41	50	103|QST30-G3|prime 900 kVA / 720 kW, standby 1000 kVA / 800 kW|Stamford S6L1D-D41|50	khớp	khớp
+ghep-ten	ghep	1031	FDK-CG1100/H1	CG1100-H1	KTA38-G5	prime 1000 kVA / 800 kW, standby 1100 kVA / 880 kW	S6L1D-E41	50	103|KTA38-G5|prime 1000 kVA / 800 kW, standby 1100 kVA / 880 kW|Stamford S6L1D-E41|50	khớp	khớp
+ghep-ten	ghep	1032	FDK-CG1100E/H1	CG1100E-H1	QST30-G4	prime 1000 kVA / 800 kW, standby 1100 kVA / 880 kW	S6L1D-E41	50	103|QST30-G4|prime 1000 kVA / 800 kW, standby 1100 kVA / 880 kW|Stamford S6L1D-E41|50	khớp	khớp
+ghep-ten	ghep	1033	FDK-CG1250/H1	CG1250-H1	KTA38-G9	prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW	S6L1D-F41	50	103|KTA38-G9|prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW|Stamford S6L1D-F41|50	khớp	khớp
+ghep-ten	ghep	1034	FDK-CG1250E/H1	CG1250E-H1	QSK38-G2	prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW	S6L1D-F41	50	103|QSK38-G2|prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW|Stamford S6L1D-F41|50	khớp	khớp
+ghep-ten	ghep	1035	FDK-CG1375/H1	CG1375-H1	KTA50-G3	prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW	S6L1D-G41	50	103|KTA50-G3|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|Stamford S6L1D-G41|50	khớp	khớp
+ghep-ten	ghep	1036	FDK-CG1375E/H1	CG1375E-H1	QSK38-G3	prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW	S6L1D-G41	50	103|QSK38-G3|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|Stamford S6L1D-G41|50	khớp	khớp
+ghep-ten	ghep	1037	FDK-CG1500/H1	CG1500-H1	KTA50-G8	prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW	S6L1D-H41	50	103|KTA50-G8|prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW|Stamford S6L1D-H41|50	khớp	khớp
+ghep-ten	ghep	1038	FDK-CG1650/H1	CG1650-H1	KTA50-GS8	prime 1500 kVA / 1200 kW, standby 1650 kVA / 1320 kW	S7L1D-C41	50	103|KTA50-GS8|prime 1500 kVA / 1200 kW, standby 1650 kVA / 1320 kW|Stamford S7L1D-C41|50	khớp	khớp
+ghep-ten	ghep	1039	FDK-CG1700E/H1	CG1700E-H1	QSK50-G4	prime 1540 kVA / 1232 kW, standby 1700 kVA / 1360 kW	S7L1D-C41	50	103|QSK50-G4|prime 1540 kVA / 1232 kW, standby 1700 kVA / 1360 kW|Stamford S7L1D-C41|50	khớp	khớp
+ghep-ten	ghep	1040	FDK-CG1825E/H1	CG1825E-H1	QSK50-G7	prime 1650 kVA / 1320 kW, standby 1825 kVA / 1460 kW	S7L1D-D41	50	103|QSK50-G7|prime 1650 kVA / 1320 kW, standby 1825 kVA / 1460 kW|Stamford S7L1D-D41|50	khớp	khớp
+ghep-ten	ghep	1043	FDK-CG2200E/H1	CG2200E-H1	QSK60-G4	prime 2000 kVA / 1600 kW, standby 2200 kVA / 1760 kW	S7L1D-G41	50	103|QSK60-G4|prime 2000 kVA / 1600 kW, standby 2200 kVA / 1760 kW|Stamford S7L1D-G41|50	khớp	khớp
+ghep-ten	ghep	1044	FDK-CG2500EV1/H1	CG2500EV1-H1	QSK60-G8	prime 2250 kVA / 1800 kW, standby 2500 kVA / 2000 kW	S7L1D-H41	50	103|QSK60-G8|prime 2250 kVA / 1800 kW, standby 2500 kVA / 2000 kW|Stamford S7L1D-H41|50	khớp	khớp
+ghep-ten	ghep	1045	FDK-CG2500EV2/H1	CG2500EV2-H1	QSK60-G21	prime 2250 kVA / 1800 kW, standby 2500 kVA / 2000 kW	S7L1D-H41	50	103|QSK60-G21|prime 2250 kVA / 1800 kW, standby 2500 kVA / 2000 kW|Stamford S7L1D-H41|50	khớp	khớp
+ghep-ten	ghep	1046	FDK-CG2750EV1/H1	CG2750EV1-H1	QSK60-G23	prime 2500 kVA / 2000 kW, standby 2750 kVA / 2200 kW	S7L1D-J41	50	103|QSK60-G23|prime 2500 kVA / 2000 kW, standby 2750 kVA / 2200 kW|Stamford S7L1D-J41|50	khớp	khớp
+ghep-ten	ghep	1047	FDK-CG2750EV2/H1	CG2750EV2-H1	QSK78-G18	prime 2500 kVA / 2000 kW, standby 2750 kVA / 2200 kW	S7L1D-J41	50	103|QSK78-G18|prime 2500 kVA / 2000 kW, standby 2750 kVA / 2200 kW|Stamford S7L1D-J41|50	khớp	khớp
+ghep-ten	ghep	1048	FDK-CG3000E/H1	CG3000E-H1	QSK78-G9	prime 2750 kVA / 2200 kW, standby 3000 kVA / 2400 kW	S7L1D-K41	50	103|QSK78-G9|prime 2750 kVA / 2200 kW, standby 3000 kVA / 2400 kW|Stamford S7L1D-K41|50	khớp	khớp
+ghep-ten	ghep	1051	FDK-CC315/H1	CC315/H1	NTA855-G1A	prime 275 kVA / 220 kW, standby 313 kVA / 250 kW	S4L1D-D41	50	103|NTA855-G1A|prime 275 kVA / 220 kW, standby 313 kVA / 250 kW|Stamford S4L1D-D41|50	khớp	khớp
+ghep-ten	ghep	1052	FDK-CC350/H1	CC350/H1	NTA855-G1B	prime 312 kVA / 250 kW, standby 344 kVA / 275 kW	S4L1D-E41	50	103|NTA855-G1B|prime 312 kVA / 250 kW, standby 344 kVA / 275 kW|Stamford S4L1D-E41|50	khớp	khớp
+ghep-ten	ghep	1053	FDK-CC388V1/H1	CC388V1/H1	NTA855-G2A	prime 350 kVA / 280 kW, standby 388 kVA / 310 kW	S4L1D-E41	50	103|NTA855-G2A|prime 350 kVA / 280 kW, standby 388 kVA / 310 kW|Stamford S4L1D-E41|50	khớp	khớp
+ghep-ten	ghep	1054	FDK-CC388V2/H1	CC388V2/H1	NTA855-G4	prime 350 kVA / 280 kW, standby 388 kVA / 310 kW	S4L1D-E41	50	103|NTA855-G4|prime 350 kVA / 280 kW, standby 388 kVA / 310 kW|Stamford S4L1D-E41|50	khớp	khớp
+ghep-ten	ghep	1055	FDK-CC415V1/H1	CC415V1/H1	NTAA855-G7	prime 375 kVA / 300 kW, standby 413 kVA / 330 kW	S4L1D-F41	50	103|NTAA855-G7|prime 375 kVA / 300 kW, standby 413 kVA / 330 kW|Stamford S4L1D-F41|50	khớp	khớp
+ghep-ten	ghep	1056	FDK-CC415V2/H1	CC415V2/H1	QSNT-G3	prime 375 kVA / 300 kW, standby 413 kVA / 330 kW	S4L1D-F41	50	103|QSNT-G3|prime 375 kVA / 300 kW, standby 413 kVA / 330 kW|Stamford S4L1D-F41|50	khớp	khớp
+ghep-ten	ghep	1057	FDK-CC415V3/H1	CC415V3/H1	KTA19-G2	prime 375 kVA / 300 kW, standby 413 kVA / 330 kW	S4L1D-F41	50	103|KTA19-G2|prime 375 kVA / 300 kW, standby 413 kVA / 330 kW|Stamford S4L1D-F41|50	khớp	khớp
+ghep-ten	ghep	1058	FDK-CC450/H1	CC450/H1	QSNT-G3	prime 400 kVA / 320 kW, standby 450 kVA / 360 kW	S4L1D-F41	50	103|QSNT-G3|prime 400 kVA / 320 kW, standby 450 kVA / 360 kW|Stamford S4L1D-F41|50	khớp	khớp
+ghep-ten	ghep	1059	FDK-CC500/H1	CC500/H1	KTA19-G3	prime 450 kVA / 360 kW, standby 500 kVA / 400 kW	S4L1D-G41	50	103|KTA19-G3|prime 450 kVA / 360 kW, standby 500 kVA / 400 kW|Stamford S4L1D-G41|50	khớp	khớp
+ghep-ten	ghep	1060	FDK-CC550V1/H1	CC550V1/H1	KTA19-G3A	prime 500 kVA / 400 kW, standby 550 kVA / 440 kW	S5L1D-C41	50	103|KTA19-G3A|prime 500 kVA / 400 kW, standby 550 kVA / 440 kW|Stamford S5L1D-C41|50	khớp	khớp
+ghep-ten	ghep	1061	FDK-CC550V2/H1	CC550V2/H1	KTA19-G4	prime 500 kVA / 400 kW, standby 550 kVA / 440 kW	S5L1D-C41	50	103|KTA19-G4|prime 500 kVA / 400 kW, standby 550 kVA / 440 kW|Stamford S5L1D-C41|50	khớp	khớp
+ghep-ten	ghep	1062	FDK-CC630V1/H1	CC630V1/H1	KTA19-G8	prime 563 kVA / 450 kW, standby 631 kVA / 505 kW	S5L1D-E41	50	103|KTA19-G8|prime 563 kVA / 450 kW, standby 631 kVA / 505 kW|Stamford S5L1D-E41|50	khớp	khớp
+ghep-ten	ghep	1063	FDK-CC630V2/H1	CC630V2/H1	KTAA19-G6	prime 563 kVA / 450 kW, standby 631 kVA / 505 kW	S5L1D-E41	50	103|KTAA19-G6|prime 563 kVA / 450 kW, standby 631 kVA / 505 kW|Stamford S5L1D-E41|50	khớp	khớp
+ghep-ten	ghep	1064	FDK-CC688V1/H1	CC688V1/H1	KTA19-G8A	prime 625 kVA / 500 kW, standby 688 kVA / 550 kW	HCI544FS	50	103|KTA19-G8A|prime 625 kVA / 500 kW, standby 688 kVA / 550 kW|Stamford S5L1D-F41|50	khớp	KHÁC
+ghep-ten	ghep	1065	FDK-CC688V2/H1	CC688V2/H1	KTAA19-G6A	prime 625 kVA / 500 kW, standby 688 kVA / 550 kW	HCI544FS	50	103|KTAA19-G6A|prime 625 kVA / 500 kW, standby 688 kVA / 550 kW|Stamford S5L1D-F41|50	khớp	KHÁC
+ghep-ten	ghep	1066	FDK-CC725/H1	CC725/H1	QSK19-G4	prime 650 kVA / 520 kW, standby 725 kVA / 580 kW	S5L1D-F41	50	103|QSK19-G4|prime 650 kVA / 520 kW, standby 725 kVA / 580 kW|Stamford S5L1D-F41|50	khớp	khớp
+ghep-ten	ghep	1067	FDK-CC800/H1	CC800/H1	KT38-GA	prime 725 kVA / 580 kW, standby 800 kVA / 640 kW	S5L1D-H41	50	103|KT38-GA|prime 725 kVA / 580 kW, standby 800 kVA / 640 kW|Stamford S5L1D-H41|50	khớp	khớp
+ghep-ten	ghep	1068	FDK-CC825/H1	CC825/H1	KTA38-G2	prime 750 kVA / 600 kW, standby 825 kVA / 660 kW	S5L1D-H41	50	103|KTA38-G2|prime 750 kVA / 600 kW, standby 825 kVA / 660 kW|Stamford S5L1D-H41|50	khớp	khớp
+ghep-ten	ghep	1069	FDK-CC900/H1	CC900/H1	KTA38-G2B	prime 800 kVA / 640 kW, standby 900 kVA / 720 kW	S6L1D-C41	50	103|KTA38-G2B|prime 800 kVA / 640 kW, standby 900 kVA / 720 kW|Stamford S6L1D-C41|50	khớp	khớp
+ghep-ten	ghep	1070	FDK-CC1000/H1	CC1000/H1	KTA38-G2A	prime 910 kVA / 720 kW, standby 1000 kVA / 800 kW	S6L1D-D41	50	103|KTA38-G2A|prime 910 kVA / 720 kW, standby 1000 kVA / 800 kW|Stamford S6L1D-D41|50	khớp	khớp
+ghep-ten	ghep	1071	FDK-CC1100/H1	CC1100/H1	KTA38-G5	prime 1000 kVA / 800 kW, standby 1100 kVA / 880 kW	S6L1D-E41	50	103|KTA38-G5|prime 1000 kVA / 800 kW, standby 1100 kVA / 880 kW|Stamford S6L1D-E41|50	khớp	khớp
+ghep-ten	ghep	1072	FDK-CC1250/H1	CC1250/H1	KTA38-G9	prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW	S6L1D-F41	50	103|KTA38-G9|prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW|Stamford S6L1D-F41|50	khớp	khớp
+ghep-ten	ghep	1073	FDK-CC1375/H1	CC1375/H1	KTA50-G3	prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW	S6L1D-G41	50	103|KTA50-G3|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|Stamford S6L1D-G41|50	khớp	khớp
+ghep-ten	ghep	1074	FDK-CC1375E/H1	CC1375E/H1	QSK38-G5	prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW	S6L1D-G41	50	103|QSK38-G5|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|Stamford S6L1D-G41|50	khớp	khớp
+ghep-ten	ghep	1075	FDK-CC1500/H1	CC1500/H1	KTA50-G8	prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW	S6L1D-H41	50	103|KTA50-G8|prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW|Stamford S6L1D-H41|50	khớp	khớp
+ghep-ten	ghep	1076	FDK-CC1650/H1	CC1650/H1	KTA50-GS8	prime 1500 kVA / 1200 kW, standby 1650 kVA / 1320 kW	S7L1D-C41	50	103|KTA50-GS8|prime 1500 kVA / 1200 kW, standby 1650 kVA / 1320 kW|Stamford S7L1D-C41|50	khớp	khớp
+ghep-ten	ghep	1077	FDK-P10/H1	P10/H1	403A-11G1	prime 9 kVA / 7 kW, standby 10 kVA / 8 kW	S0L1-H1	50	108|403A-11G1|prime 9 kVA / 7 kW, standby 10 kVA / 8 kW|Stamford S0L1-H1|50	khớp	khớp
+ghep-ten	ghep	1078	FDK-P14/H1	P14/H1	403A-15G1	prime 13 kVA / 10 kW, standby 14 kVA / 11 kW	S0L1-L1	50	103|403A-15G1|prime 13 kVA / 10 kW, standby 14 kVA / 11 kW|Stamford S0L1-L1|50	khớp	khớp
+ghep-ten	ghep	1079	FDK-P16/H1	P16/H1	403A-15G2	prime 15 kVA / 12 kW, standby 16 kVA / 13 kW	S0L1-P1	50	103|403A-15G2|prime 15 kVA / 12 kW, standby 16 kVA / 13 kW|Stamford S0L1-P1|50	khớp	khớp
+ghep-ten	ghep	1080	FDK-P23/H1	P23/H1	404A-22G1	prime 20 kVA / 16 kW, standby 23 kVA / 18 kW	S0L2-G1	50	103|404A-22G1|prime 20 kVA / 16 kW, standby 23 kVA / 18 kW|Stamford S0L2-G1|50	khớp	khớp
+ghep-ten	ghep	1081	FDK-P33/H1	P33/H1	1103A-33G	prime 30 kVA / 24 kW, standby 33 kVA / 26 kW	S0L2-P1	50	103|1103A-33G|prime 30 kVA / 24 kW, standby 33 kVA / 26 kW|Stamford S0L2-P1|50	khớp	khớp
+ghep-ten	ghep	1082	FDK-P50/H1	P50/H1	1103A-33TG1	prime 45 kVA / 36 kW, standby 50 kVA / 40 kW	S1L2-N1	50	103|1103A-33TG1|prime 45 kVA / 36 kW, standby 50 kVA / 40 kW|Stamford S1L2-N1|50	khớp	khớp
+ghep-ten	ghep	1083	FDK-P65/H1	P65/H1	1103A-33TG2	prime 60 kVA / 48 kW, standby 65 kVA / 52 kW	S1L2-Y1	50	103|1103A-33TG2|prime 60 kVA / 48 kW, standby 65 kVA / 52 kW|Stamford S1L2-Y1|50	khớp	khớp
+ghep-ten	ghep	1084	FDK-P73/H1	P73/H1	1104A-44TG1	prime 65 kVA / 52 kW, standby 73 kVA / 58 kW	UCI224F	50	103|1104A-44TG1|prime 65 kVA / 52 kW, standby 73 kVA / 58 kW|Stamford UCI224F|50	khớp	khớp
+ghep-ten	ghep	1085	FDK-P88/H1	P88/H1	1104A-44TG2	prime 80 kVA / 64 kW, standby 88 kVA / 70 kW	UCI224G	50	103|1104A-44TG2|prime 80 kVA / 64 kW, standby 88 kVA / 70 kW|Stamford UCI224G|50	khớp	khớp
+ghep-ten	ghep	1086	FDK-P110/H1	P110/H1	1104C-44TAG2	prime 100 kVA / 80 kW, standby 110 kVA / 88 kW	UCI274C	50	103|1104C-44TAG2|prime 100 kVA / 80 kW, standby 110 kVA / 88 kW|Stamford UCI274C|50	khớp	khớp
+ghep-ten	ghep	1087	FDK-P150/H1	P150/H1	1106A-70TG1	prime 135 kVA / 108 kW, standby 150 kVA / 120 kW	UCI274E	50	103|1106A-70TG1|prime 135 kVA / 108 kW, standby 150 kVA / 120 kW|Stamford UCI274E|50	khớp	khớp
+ghep-ten	ghep	1088	FDK-P165/H1	P165/H1	1106A-70TAG2	prime 150 kVA / 120 kW, standby 165 kVA / 132 kW	UCI274F	50	103|1106A-70TAG2|prime 150 kVA / 120 kW, standby 165 kVA / 132 kW|Stamford UCI274F|50	khớp	khớp
+ghep-ten	ghep	1089	FDK-P198/H1	P198/H1	1106A-70TAG3	prime 180 kVA / 144 kW, standby 198 kVA / 158 kW	UCI274G	50	103|1106A-70TAG3|prime 180 kVA / 144 kW, standby 198 kVA / 158 kW|Stamford UCI274G|50	khớp	khớp
+ghep-ten	ghep	1090	FDK-P220/H1	P220/H1	1106A-70TAG4	prime 200 kVA / 160 kW, standby 220 kVA / 176 kW	UCI274H	50	103|1106A-70TAG4|prime 200 kVA / 160 kW, standby 220 kVA / 176 kW|Stamford UCI274H|50	khớp	khớp
+ghep-ten	ghep	1091	FDK-P250E/H1	P250E/H1	1506A-E88TAG2	prime 225 kVA / 180 kW, standby 250 kVA / 200 kW	UCI274J	50	103|1506A-E88TAG2|prime 225 kVA / 180 kW, standby 250 kVA / 200 kW|Stamford UCI274J|50	khớp	khớp
+ghep-ten	ghep	1092	FDK-P275E/H1	P275E/H1	1506A-E88TAG3	prime 250 kVA / 200 kW, standby 275 kVA / 220 kW	UCI274K	50	103|1506A-E88TAG3|prime 250 kVA / 200 kW, standby 275 kVA / 220 kW|Stamford UCI274K|50	khớp	khớp
+ghep-ten	ghep	1093	FDK-P300E/H1	P300E/H1	1506A-E88TAG5	prime 275 kVA / 220 kW, standby 300 kVA / 240 kW	S4L1S-D4	50	103|1506A-E88TAG5|prime 275 kVA / 220 kW, standby 300 kVA / 240 kW|Stamford S4L1S-D4|50	khớp	khớp
+ghep-ten	ghep	1094	FDK-P331E/H1	P331E/H1	1506A-E88TAG5	prime 300 kVA / 240 kW, standby 331 kVA / 265 kW	S4L1S-D4	50	103|1506A-E88TAG5|prime 300 kVA / 240 kW, standby 331 kVA / 265 kW|Stamford S4L1S-D4|50	khớp	khớp
+ghep-ten	ghep	1095	FDK-P344E/H1	P344E/H1	2206C-E13TAG2	prime 313 kVA / 250 kW, standby 344 kVA / 275 kW	S4L1S-E4	50	103|2206C-E13TAG2|prime 313 kVA / 250 kW, standby 344 kVA / 275 kW|Stamford S4L1S-E4|50	khớp	khớp
+ghep-ten	ghep	1096	FDK-P388E/H1	P388E/H1	2206C-E13TAG2	prime 350 kVA / 280 kW, standby 388 kVA / 310 kW	S4L1S-E4	50	103|2206C-E13TAG2|prime 350 kVA / 280 kW, standby 388 kVA / 310 kW|Stamford S4L1S-E4|50	khớp	khớp
+ghep-ten	ghep	1098	FDK-P500E/H1	P500E/H1	2506C-E15TAG1	prime 450 kVA / 360 kW, standby 500 kVA / 400 kW	S4L1D-G4	50	103|2506C-E15TAG1|prime 450 kVA / 360 kW, standby 500 kVA / 400 kW|Stamford S4L1D-G4|50	khớp	khớp
+ghep-ten	ghep	1100	FDK-P660E/H1	P660E/H1	2806C-E18TAG1A	prime 600 kVA / 480 kW, standby 660 kVA / 528 kW	S5L1D-E4	50	103|2806C-E18TAG1A|prime 600 kVA / 480 kW, standby 660 kVA / 528 kW|Stamford S5L1D-E4|50	khớp	khớp
+ghep-ten	ghep	1101	FDK-P688E/H1	P688E/H1	2806A-E18TAG2	prime 625 kVA / 500 kW, standby 688 kVA / 550 kW	HCI544FS	50	103|2806A-E18TAG2|prime 625 kVA / 500 kW, standby 688 kVA / 550 kW|Stamford HCI544FS|50	khớp	khớp
+ghep-ten	ghep	1102	FDK-P725E/H1	P725E/H1	2806A-E18TAG2	prime 650 kVA / 520 kW, standby 725 kVA / 580 kW	S5L1D-F4	50	103|2806A-E18TAG2|prime 650 kVA / 520 kW, standby 725 kVA / 580 kW|Stamford S5L1D-F4|50	khớp	khớp
+ghep-ten	ghep	1103	FDK-P825/H1	P825/H1	4006-23TAG2A	prime 750 kVA / 600 kW, standby 825 kVA / 660 kW	S5L1D-H4	50	108|4006-23TAG2A|prime 750 kVA / 600 kW, standby 825 kVA / 660 kW|Stamford S5L1D-H4|50	khớp	khớp
+ghep-ten	ghep	1104	FDK-P900/H1	P900/H1	4006-23TAG3A	prime 800 kVA / 640 kW, standby 900 kVA / 720 kW	S6L1D-C4	50	103|4006-23TAG3A|prime 800 kVA / 640 kW, standby 900 kVA / 720 kW|Stamford S6L1D-C4|50	khớp	khớp
+ghep-ten	ghep	1105	FDK-P1000/H1	P1000/H1	4008-TAG2	prime 900 kVA / 720 kW, standby 1000 kVA / 800 kW	S6L1D-D4	50	103|4008-TAG2|prime 900 kVA / 720 kW, standby 1000 kVA / 800 kW|Stamford S6L1D-D4|50	khớp	khớp
+ghep-ten	ghep	1106	FDK-P1100/H1	P1100/H1	4008-TAG2	prime 1000 kVA / 800 kW, standby 1100 kVA / 880 kW	S6L1D-E4	50	103|4008-TAG2|prime 1000 kVA / 800 kW, standby 1100 kVA / 880 kW|Stamford S6L1D-E4|50	khớp	khớp
+ghep-ten	ghep	1107	FDK-P1250/H1	P1250/H1	4008-30TAG3	prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW	S6L1D-F4	50	103|4008-30TAG3|prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW|Stamford S6L1D-F4|50	khớp	khớp
+ghep-ten	ghep	1108	FDK-P1375/H1	P1375/H1	4012-46TWG2A	prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW	S6L1D-G4	50	108|4012-46TWG2A|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|Stamford S6L1D-G4|50	khớp	khớp
+ghep-ten	ghep	1109	FDK-P1500/H1	P1500/H1	4012-46TWG3A	prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW	S6L1D-H4	50	103|4012-46TWG3A|prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW|Stamford S6L1D-H4|50	khớp	khớp
+ghep-ten	ghep	1110	FDK-P1650/H1	P1650/H1	4012-46TAG2A	prime 1500 kVA / 1200 kW, standby 1650 kVA / 1320 kW	S7L1D-C41	50	103|4012-46TAG2A|prime 1500 kVA / 1200 kW, standby 1650 kVA / 1320 kW|Stamford S7L1D-C41|50	khớp	khớp
+ghep-ten	ghep	1111	FDK-P1875/H1	P1875/H1	4012-46TAG3A	prime 1700 kVA / 1360 kW, standby 1875 kVA / 1500 kW	S7L1D-E41	50	103|4012-46TAG3A|prime 1700 kVA / 1360 kW, standby 1875 kVA / 1500 kW|Stamford S7L1D-E41|50	khớp	khớp
+ghep-ten	ghep	1112	FDK-P2063/H1	P2063/H1	4016TAG1A	prime 1875 kVA / 1500 kW, standby 2063 kVA / 1650 kW	S7L1D-F41	50	103|4016TAG1A|prime 1875 kVA / 1500 kW, standby 2063 kVA / 1650 kW|Stamford S7L1D-F41|50	khớp	khớp
+ghep-ten	ghep	1113	FDK-P2200/H1	P2200/H1	4016TAG2A	prime 2000 kVA / 1600 kW, standby 2200 kVA / 1760 kW	S7L1D-G41	50	103|4016TAG2A|prime 2000 kVA / 1600 kW, standby 2200 kVA / 1760 kW|Stamford S7L1D-G41|50	khớp	khớp
+ghep-ten	ghep	1114	FDK-P2500/H1	P2500/H1	4016-61TRG3	prime 2250 kVA / 1800 kW, standby 2500 kVA / 2000 kW	S7L1D-H41	50	103|4016-61TRG3|prime 2250 kVA / 1800 kW, standby 2500 kVA / 2000 kW|Stamford S7L1D-H41|50	khớp	khớp
+ghep-ten	ghep	1115	FDK-M688/H1	M688/H1	S6R2-PTA-C	prime 625 kVA / 500 kW, standby 688 kVA / 550 kW	HCI544FS	50	103|S6R2-PTA-C|prime 625 kVA / 500 kW, standby 688 kVA / 550 kW|Stamford S5L1D-F41| ; 108|S6R2-PTA-C|prime 625 kVA / 500 kW, standby 688 kVA / 550 kW|Stamford HCI544FS|50	khớp	KHÁC
+ghep-ten	ghep	1116	FDK-M750/H1	M750/H1	S6R2-PTA-C	prime 675 kVA / 540 kW, standby 750 kVA / 600 kW	S5L1D-G4	50	103|S6R2-PTA-C|prime 675 kVA / 540 kW, standby 750 kVA / 600 kW|Stamford S5L1D-G41| ; 108|S6R2-PTA-C|prime 675 kVA / 540 kW, standby 750 kVA / 600 kW|Stamford S5L1D-G4|50	khớp	KHÁC
+ghep-ten	ghep	1117	FDK-M825/H1	M825/H1	S6R2-PTAA-C	prime 750 kVA / 600 kW, standby 825 kVA / 660 kW	S5L1D-H4	50	103|S6R2-PTAA-C|prime 750 kVA / 600 kW, standby 825 kVA / 660 kW|Stamford S5L1D-H41| ; 108|S6R2-PTAA-C|prime 750 kVA / 600 kW, standby 825 kVA / 660 kW|Stamford S5L1D-H4|50	khớp	KHÁC
+ghep-ten	ghep	1118	FDK-M1375/H1	M1375/H1	S12R-PTA-C	prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW	S6L1D-G4	50	103|S12R-PTA-C|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|Stamford S6L1D-G41| ; 108|S12R-PTA-C|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|Stamford S6L1D-G4|50	khớp	KHÁC
+ghep-ten	ghep	1119	FDK-M1500/H1	M1500/H1	S12R-PTA2-C	prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW	S6L1D-H4	50	103|S12R-PTA2-C|prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW|Stamford S6L1D-H41| ; 108|S12R-PTA2-C|prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW|Stamford S6L1D-H4|50	khớp	KHÁC
+ghep-ten	ghep	1120	FDK-M1650/H1	M1650/H1	S12R-PTAA2-C	prime 1500 kVA / 1200 kW, standby 1650 kVA / 1320 kW	S7L1D-C41	50	103|S12R-PTAA2-C|prime 1500 kVA / 1200 kW, standby 1650 kVA / 1320 kW|Stamford S7L1D-C41|50	khớp	khớp
+ghep-ten	ghep	1121	FDK-M1925/H1	M1925/H1	S16R-PTA-C	prime 1750 kVA / 1400 kW, standby 1925 kVA / 1540 kW	S7L1D-E41	50	103|S16R-PTA-C|prime 1750 kVA / 1400 kW, standby 1925 kVA / 1540 kW|Stamford S7L1D-E41|50	khớp	khớp
+ghep-ten	ghep	1122	FDK-M2000/H1	M2000/H1	S16R-PTA2-C	prime 1875 kVA / 1500 kW, standby 2063 kVA / 1650 kW	S7L1D-F41	50	103|S16R-PTA2-C|prime 1875 kVA / 1500 kW, standby 2063 kVA / 1650 kW|Stamford S7L1D-F41|50	khớp	khớp
+ghep-ten	ghep	1123	FDK-M2200/H1	M2200/H1	S16R-PTAA2-C	prime 2000 kVA / 1600 kW, standby 2200 kVA / 1760 kW	S7L1D-G41	50	103|S16R-PTAA2-C|prime 2000 kVA / 1600 kW, standby 2200 kVA / 1760 kW|Stamford S7L1D-G41|50	khớp	khớp
+ghep-ten	ghep	1124	FDK-M2500/H1	M2500/H1	S16R2-PTAW-C	prime 2250 kVA / 1800 kW, standby 2500 kVA / 2000 kW	S7L1D-H41	50	103|S16R2-PTAW-C|prime 2250 kVA / 1800 kW, standby 2500 kVA / 2000 kW|Stamford S7L1D-H41|50	khớp	khớp
+ghep-ten	ghep	1125	FDK-Y23V1/H1	Y23V1-H1	YC4V35-D20	prime 20 kVA / 16 kW, standby 23 kVA / 18 kW	NIANFENG NF184D	50	103|YC4V35-D20|prime 20 kVA / 16 kW, standby 23 kVA / 18 kW|NIANFENG NFS184-D| ; 108|YC4V35-D20|prime 20 kVA / 16 kW, standby 23 kVA / 18 kW|NIANFENG NF184D|50	khớp	KHÁC
+ghep-ten	ghep	1126	FDK-Y23V2/H1	Y23V2-H1	YCDV254FHZ-25	prime 20 kVA / 16 kW, standby 23 kVA / 18 kW	NIANFENG NF184D	50	103|YCDV254FHZ-25|prime 20 kVA / 16 kW, standby 23 kVA / 18 kW|NIANFENG NFS184-D| ; 108|YCDV254FHZ-25|prime 20 kVA / 16 kW, standby 23 kVA / 18 kW|NIANFENG NF184D|50	khớp	KHÁC
+ghep-ten	ghep	1127	FDK-Y28/H1	Y28-H1	YCDV254FHZ-35	prime 25 kVA / 20 kW, standby 28 kVA / 22 kW	NIANFENG NF184F	50	103|YCDV254FHZ-35|prime 25 kVA / 20 kW, standby 28 kVA / 22 kW|NIANFENG NFS184-F| ; 108|YCDV254FHZ-35|prime 25 kVA / 20 kW, standby 28 kVA / 22 kW|NIANFENG NF184F|50	khớp	KHÁC
+ghep-ten	ghep	1128	FDK-Y33V1/H1	Y33V1-H1	YC4V45Z-D20	prime 30 kVA / 24 kW, standby 33 kVA / 26 kW	NIANFENG NF184G	50	103|YC4V45Z-D20|prime 30 kVA / 24 kW, standby 33 kVA / 26 kW|NIANFENG NFS184-GS| ; 108|YC4V45Z-D20|prime 30 kVA / 24 kW, standby 33 kVA / 26 kW|NIANFENG NF184G|50	khớp	KHÁC
+ghep-ten	ghep	1129	FDK-Y33V2/H1	Y33V2-H1	YCDV254FHZ-40	prime 30 kVA / 24 kW, standby 33 kVA / 26 kW	NIANFENG NF184G	50	103|YCDV254FHZ-40|prime 30 kVA / 24 kW, standby 33 kVA / 26 kW|NIANFENG NFS184-GS| ; 108|YCDV254FHZ-40|prime 30 kVA / 24 kW, standby 33 kVA / 26 kW|NIANFENG NF184G|50	khớp	KHÁC
+ghep-ten	ghep	1130	FDK-Y41V1/H1	Y41V1-H1	YC4V55Z-D20	prime 38 kVA / 30 kW, standby 41 kVA / 33 kW	NIANFENG NF184H	50	103|YC4V55Z-D20|prime 38 kVA / 30 kW, standby 41 kVA / 33 kW|NIANFENG NFS184-H| ; 108|YC4V55Z-D20|prime 38 kVA / 30 kW, standby 41 kVA / 33 kW|NIANFENG NF184H|50	khớp	KHÁC
+ghep-ten	ghep	1131	FDK-Y41V2/H1	Y41V2-H1	YCDV254FHZ-50	prime 38 kVA / 30 kW, standby 41 kVA / 33 kW	NIANFENG NF184H	50	103|YCDV254FHZ-50|prime 38 kVA / 30 kW, standby 41 kVA / 33 kW|NIANFENG NFS184-H| ; 108|YCDV254FHZ-50|prime 38 kVA / 30 kW, standby 41 kVA / 33 kW|NIANFENG NF184H|50	khớp	KHÁC
+ghep-ten	ghep	1132	FDK-Y56V1/H1	Y56V1-H1	YC4D80-D34	prime 50 kVA / 40 kW, standby 56 kVA / 45 kW	NIANFENG NF224D	50	103|YC4D80-D34|prime 50 kVA / 40 kW, standby 56 kVA / 45 kW|NIANFENG NFS224-D| ; 108|YC4D80-D34|prime 50 kVA / 40 kW, standby 56 kVA / 45 kW|NIANFENG NF224D|50	khớp	KHÁC
+ghep-ten	ghep	1133	FDK-Y56V2/H1	Y56V2-H1	YCD4V33H6-75	prime 50 kVA / 40 kW, standby 56 kVA / 45 kW	NIANFENG NF224D	50	103|YCD4V33H6-75|prime 50 kVA / 40 kW, standby 56 kVA / 45 kW|NIANFENG NFS224-D| ; 108|YCD4V33H6-75|prime 50 kVA / 40 kW, standby 56 kVA / 45 kW|NIANFENG NF224D|50	khớp	KHÁC
+ghep-ten	ghep	1134	FDK-Y69V1/H1	Y69V1-H1	YC4D90-D34	prime 63 kVA / 50 kW, standby 69 kVA / 55 kW	NIANFENG NF224F	50	103|YC4D90-D34|prime 63 kVA / 50 kW, standby 69 kVA / 55 kW|NIANFENG NFS224-E| ; 108|YC4D90-D34|prime 63 kVA / 50 kW, standby 69 kVA / 55 kW|NIANFENG NF224F|50	khớp	KHÁC
+ghep-ten	ghep	1135	FDK-Y69V2/H1	Y69V2-H1	YC4D90Z-D25	prime 63 kVA / 50 kW, standby 69 kVA / 55 kW	NIANFENG NF224F	50	103|YC4D90Z-D25|prime 63 kVA / 50 kW, standby 69 kVA / 55 kW|NIANFENG NFS224-E| ; 108|YC4D90Z-D25|prime 63 kVA / 50 kW, standby 69 kVA / 55 kW|NIANFENG NF224F|50	khớp	KHÁC
+ghep-ten	ghep	1136	FDK-Y83V1/H1	Y83V1-H1	YC4A100Z-D25	prime 75 kVA / 60 kW, standby 83 kVA / 66 kW	NIANFENG NF224G	50	103|YC4A100Z-D25|prime 75 kVA / 60 kW, standby 83 kVA / 66 kW|NIANFENG NFS224-F| ; 108|YC4A100Z-D25|prime 75 kVA / 60 kW, standby 83 kVA / 66 kW|NIANFENG NF224G|50	khớp	KHÁC
+ghep-ten	ghep	1137	FDK-Y83V2/H1	Y83V2-H1	YC4D105-D34	prime 75 kVA / 60 kW, standby 83 kVA / 66 kW	NIANFENG NF224G	50	103|YC4D105-D34|prime 75 kVA / 60 kW, standby 83 kVA / 66 kW|NIANFENG NFS224-F| ; 108|YC4D105-D34|prime 75 kVA / 60 kW, standby 83 kVA / 66 kW|NIANFENG NF224G|50	khớp	KHÁC
+ghep-ten	ghep	1138	FDK-Y113V1/H1	Y113V1-H1	YC4A140L-D25	prime 100 kVA / 80 kW, standby 113 kVA / 90 kW	NIANFENG NF274C	50	103|YC4A140L-D25|prime 100 kVA / 80 kW, standby 113 kVA / 90 kW|NIANFENG NFS224-H| ; 108|YC4A140L-D25|prime 100 kVA / 80 kW, standby 113 kVA / 90 kW|NIANFENG NF274C|50	khớp	KHÁC
+ghep-ten	ghep	1139	FDK-Y113V2/H1	Y113V2-H1	YC4D140-D31	prime 100 kVA / 80 kW, standby 113 kVA / 90 kW	NIANFENG NF274C	50	103|YC4D140-D31|prime 100 kVA / 80 kW, standby 113 kVA / 90 kW|NIANFENG NFS224-H| ; 108|YC4D140-D31|prime 100 kVA / 80 kW, standby 113 kVA / 90 kW|NIANFENG NF274C|50	khớp	KHÁC
+ghep-ten	ghep	1140	FDK-Y125/H1	Y125-H1	YC4D155-D31	prime 113 kVA / 90 kW, standby 125 kVA / 100 kW	NIANFENG NF274DS	50	103|YC4D155-D31|prime 113 kVA / 90 kW, standby 125 kVA / 100 kW|NIANFENG NFS274-DS| ; 108|YC4D155-D31|prime 113 kVA / 90 kW, standby 125 kVA / 100 kW|NIANFENG NF274DS|50	khớp	KHÁC
+ghep-ten	ghep	1141	FDK-Y138/H1	Y138-H1	YC4A180L-D2	prime 125 kVA / 100 kW, standby 138 kVA / 110 kW	NIANFENG NF274E	50	108|YC4A180L-D2|prime 125 kVA / 100 kW, standby 138 kVA / 110 kW|NIANFENG NF274E|50	khớp	KHÁC
+ghep-ten	ghep	1142	FDK-Y150/H1	Y150-H1	YC4A190-D30	prime 138 kVA / 110 kW, standby 150 kVA / 120 kW	NIANFENG NF274E	50	103|YC4A190-D30|prime 138 kVA / 110 kW, standby 150 kVA / 120 kW|NIANFENG NFS274-E| ; 108|YC4A190-D30|prime 138 kVA / 110 kW, standby 150 kVA / 120 kW|NIANFENG NF274E|50	khớp	KHÁC
+ghep-ten	ghep	1143	FDK-Y165V1/H1	Y165V1-H1	YC6A205-D30	prime 150 kVA / 120 kW, standby 165 kVA / 132 kW	NIANFENG NF274FS	50	103|YC6A205-D30|prime 150 kVA / 120 kW, standby 165 kVA / 132 kW|NIANFENG NFS274-FS| ; 108|YC6A205-D30|prime 150 kVA / 120 kW, standby 165 kVA / 132 kW|NIANFENG NF274FS|50	khớp	KHÁC
+ghep-ten	ghep	1144	FDK-Y165V2/H1	Y165V2-H1	YC6B205L-D20	prime 150 kVA / 120 kW, standby 165 kVA / 132 kW	NIANFENG NF274FS	50	103|YC6B205L-D20|prime 150 kVA / 120 kW, standby 165 kVA / 132 kW|NIANFENG NFS274-FS| ; 108|YC6B205L-D20|prime 150 kVA / 120 kW, standby 165 kVA / 132 kW|NIANFENG NF274FS|50	khớp	KHÁC
+ghep-ten	ghep	1145	FDK-Y200V1/H1	Y200V1-H1	YC6A245-D30	prime 188 kVA / 150 kW, standby 200 kVA / 160 kW	NIANFENG NF274H	50	103|YC6A245-D30|prime 188 kVA / 150 kW, standby 200 kVA / 160 kW|NIANFENG NFS274-G| ; 108|YC6A245-D30|prime 188 kVA / 150 kW, standby 200 kVA / 160 kW|NIANFENG NF274H|50	khớp	KHÁC
+ghep-ten	ghep	1146	FDK-Y200V2/H1	Y200V2-H1	YC6A245L-D21	prime 188 kVA / 150 kW, standby 200 kVA / 160 kW	NIANFENG NF274H	50	103|YC6A245L-D21|prime 188 kVA / 150 kW, standby 200 kVA / 160 kW|NIANFENG NFS274-G| ; 108|YC6A245L-D21|prime 188 kVA / 150 kW, standby 200 kVA / 160 kW|NIANFENG NF274H|50	khớp	KHÁC
+ghep-ten	ghep	1147	FDK-Y220V1/H1	Y220V1-H1	YC6A275-D30	prime 200 kVA / 160 kW, standby 220 kVA / 176 kW	NIANFENG NF274H	50	103|YC6A275-D30|prime 200 kVA / 160 kW, standby 220 kVA / 176 kW|NIANFENG NFS274-H| ; 108|YC6A275-D30|prime 200 kVA / 160 kW, standby 220 kVA / 176 kW|NIANFENG NF274H|50	khớp	KHÁC
+ghep-ten	ghep	1148	FDK-Y220V2/H1	Y220V2-H1	YCD6Q33H6-260	prime 200 kVA / 160 kW, standby 220 kVA / 176 kW	NIANFENG NF274H	50	103|YCD6Q33H6-260|prime 200 kVA / 160 kW, standby 220 kVA / 176 kW|NIANFENG NFS274-H| ; 108|YCD6Q33H6-260|prime 200 kVA / 160 kW, standby 220 kVA / 176 kW|NIANFENG NF274H|50	khớp	KHÁC
+ghep-ten	ghep	1149	FDK-Y275V1/H1	Y275V1-H1	YC6MK350-D30	prime 250 kVA / 200 kW, standby 275 kVA / 220 kW	NIANFENG NF274K	50	103|YC6MK350-D30|prime 250 kVA / 200 kW, standby 275 kVA / 220 kW|NIANFENG NFS274-K| ; 108|YC6MK350-D30|prime 250 kVA / 200 kW, standby 275 kVA / 220 kW|NIANFENG NF274K|50	khớp	KHÁC
+ghep-ten	ghep	1150	FDK-Y275V2/H1	Y275V2-H1	YC6MK350L-D20	prime 250 kVA / 200 kW, standby 275 kVA / 220 kW	NIANFENG NF274K	50	103|YC6MK350L-D20|prime 250 kVA / 200 kW, standby 275 kVA / 220 kW|NIANFENG NFS274-K| ; 108|YC6MK350L-D20|prime 250 kVA / 200 kW, standby 275 kVA / 220 kW|NIANFENG NF274K|50	khớp	KHÁC
+ghep-ten	ghep	1151	FDK-Y344V1/H1	Y344V1-H1	YC6MK420-D30	prime 313 kVA / 250 kW, standby 344 kVA / 275 kW	NIANFENG NF314E	50	103|YC6MK420-D30|prime 313 kVA / 250 kW, standby 344 kVA / 275 kW|NIANFENG NFS4-ES| ; 108|YC6MK420-D30|prime 313 kVA / 250 kW, standby 344 kVA / 275 kW|NIANFENG NF314E|50	khớp	KHÁC
+ghep-ten	ghep	1152	FDK-Y344V2/H1	Y344V2-H1	YC6MK420L-D20	prime 313 kVA / 250 kW, standby 344 kVA / 275 kW	NIANFENG NF314E	50	103|YC6MK420L-D20|prime 313 kVA / 250 kW, standby 344 kVA / 275 kW|NIANFENG NFS4-ES| ; 108|YC6MK420L-D20|prime 313 kVA / 250 kW, standby 344 kVA / 275 kW|NIANFENG NF314E|50	khớp	KHÁC
+ghep-ten	ghep	1153	FDK-Y375/H1	Y375-H1	YC6MK450-D30	prime 350 kVA / 280 kW, standby 375 kVA / 300 kW	NIANFENG NF314F	50	103|YC6MK450-D30|prime 350 kVA / 280 kW, standby 375 kVA / 300 kW|NIANFENG NFS4-F| ; 108|YC6MK450-D30|prime 350 kVA / 280 kW, standby 375 kVA / 300 kW|NIANFENG NF314F|50	khớp	KHÁC
+ghep-ten	ghep	1154	FDK-Y413V1/H1	Y413V1-H1	YC6K500-D31	prime 375 kVA / 300 kW, standby 413 kVA / 330 kW	NIANFENG NF314G	50	103|YC6K500-D31|prime 375 kVA / 300 kW, standby 413 kVA / 330 kW|NIANFENG NFS4-G| ; 108|YC6K500-D31|prime 375 kVA / 300 kW, standby 413 kVA / 330 kW|NIANFENG NF314G|50	khớp	KHÁC
+ghep-ten	ghep	1155	FDK-Y413V2/H1	Y413V2-H1	YC6MJ500-D30	prime 375 kVA / 300 kW, standby 413 kVA / 330 kW	NIANFENG NF314G	50	103|YC6MJ500-D30|prime 375 kVA / 300 kW, standby 413 kVA / 330 kW|NIANFENG NFS4-G| ; 108|YC6MJ500-D30|prime 375 kVA / 300 kW, standby 413 kVA / 330 kW|NIANFENG NF314G|50	khớp	KHÁC
+ghep-ten	ghep	1156	FDK-Y413V3/H1	Y413V3-H1	YC6MJ500L-D21	prime 375 kVA / 300 kW, standby 413 kVA / 330 kW	NIANFENG NF314G	50	103|YC6MJ500L-D21|prime 375 kVA / 300 kW, standby 413 kVA / 330 kW|NIANFENG NFS4-G| ; 108|YC6MJ500L-D21|prime 375 kVA / 300 kW, standby 413 kVA / 330 kW|NIANFENG NF314G|50	khớp	KHÁC
+ghep-ten	ghep	1157	FDK-Y450V1/H1	Y450V1-H1	YC6K520-D30	prime 400 kVA / 320 kW, standby 450 kVA / 360 kW	NIANFENG NF314H	50	103|YC6K520-D30|prime 400 kVA / 320 kW, standby 450 kVA / 360 kW|NIANFENG NFS4-H| ; 108|YC6K520-D30|prime 400 kVA / 320 kW, standby 450 kVA / 360 kW|NIANFENG NF314H|50	khớp	KHÁC
+ghep-ten	ghep	1158	FDK-Y450V2/H1	Y450V2-H1	YC6MJ540-D30	prime 400 kVA / 320 kW, standby 450 kVA / 360 kW	NIANFENG NF314H	50	103|YC6MJ540-D30|prime 400 kVA / 320 kW, standby 450 kVA / 360 kW|NIANFENG NFS4-H| ; 108|YC6MJ540-D30|prime 400 kVA / 320 kW, standby 450 kVA / 360 kW|NIANFENG NF314H|50	khớp	KHÁC
+ghep-ten	ghep	1159	FDK-Y500V1/H1	Y500V1-H1	YC6K600-D30	prime 450 kVA / 360 kW, standby 500 kVA / 400 kW	NIANFENG NF314J	50	103|YC6K600-D30|prime 450 kVA / 360 kW, standby 500 kVA / 400 kW|NIANFENG NFS4-J| ; 108|YC6K600-D30|prime 450 kVA / 360 kW, standby 500 kVA / 400 kW|NIANFENG NF314J|50	khớp	KHÁC
+ghep-ten	ghep	1160	FDK-Y500V2/H1	Y500V2-H1	YC6MJ600-D30	prime 450 kVA / 360 kW, standby 500 kVA / 400 kW	NIANFENG NF314J	50	103|YC6MJ600-D30|prime 450 kVA / 360 kW, standby 500 kVA / 400 kW|NIANFENG NFS4-J| ; 108|YC6MJ600-D30|prime 450 kVA / 360 kW, standby 500 kVA / 400 kW|NIANFENG NF314J|50	khớp	KHÁC
+ghep-ten	ghep	1161	FDK-Y550V1/H1	Y550V1-H1	YC6K660-D30	prime 500 kVA / 400 kW, standby 550 kVA / 440 kW	NIANFENG NF354D	50	103|YC6K660-D30|prime 500 kVA / 400 kW, standby 550 kVA / 440 kW|NIANFENG NFS5-D| ; 108|YC6K660-D30|prime 500 kVA / 400 kW, standby 550 kVA / 440 kW|NIANFENG NF354D|50	khớp	KHÁC
+ghep-ten	ghep	1162	FDK-Y550V2/H1	Y550V2-H1	YC6T660-D31	prime 500 kVA / 400 kW, standby 550 kVA / 440 kW	NIANFENG NF354D	50	103|YC6T660-D31|prime 500 kVA / 400 kW, standby 550 kVA / 440 kW|NIANFENG NFS5-D| ; 108|YC6T660-D31|prime 500 kVA / 400 kW, standby 550 kVA / 440 kW|NIANFENG NF354D|50	khớp	KHÁC
+ghep-ten	ghep	1163	FDK-Y625/H1	Y625-H1	YC6TD780-D31	prime 563 kVA / 450 kW, standby 625 kVA / 500 kW	NIANFENG NF354E	50	103|YC6TD780-D31|prime 563 kVA / 450 kW, standby 625 kVA / 500 kW|NIANFENG NFS5-E| ; 108|YC6TD780-D31|prime 563 kVA / 450 kW, standby 625 kVA / 500 kW|NIANFENG NF354E|50	khớp	KHÁC
+ghep-ten	ghep	1164	FDK-Y688V1/H1	Y688V1-H1	YC6TC840-D31	prime 625 kVA / 500 kW, standby 688 kVA / 550 kW	NIANFENG NF354F	50	103|YC6TC840-D31|prime 625 kVA / 500 kW, standby 688 kVA / 550 kW|NIANFENG NFS5-F| ; 108|YC6TC840-D31|prime 625 kVA / 500 kW, standby 688 kVA / 550 kW|NIANFENG NF354F|50	khớp	KHÁC
+ghep-ten	ghep	1165	FDK-Y688V2/H1	Y688V2-H1	YC6TD840-D31	prime 625 kVA / 500 kW, standby 688 kVA / 550 kW	NIANFENG NF354F	50	103|YC6TD840-D31|prime 625 kVA / 500 kW, standby 688 kVA / 550 kW|NIANFENG NFS5-F| ; 108|YC6TD840-D31|prime 625 kVA / 500 kW, standby 688 kVA / 550 kW|NIANFENG NF354F|50	khớp	KHÁC
+ghep-ten	ghep	1166	FDK-Y756V1/H1	Y756V1-H1	YC6TC900-D31	prime 688 kVA / 550 kW, standby 756 kVA / 605 kW	NIANFENG NF354H	50	103|YC6TC900-D31|prime 688 kVA / 550 kW, standby 756 kVA / 605 kW|NIANFENG NFS5-G| ; 108|YC6TC900-D31|prime 688 kVA / 550 kW, standby 756 kVA / 605 kW|NIANFENG NF354H|50	khớp	KHÁC
+ghep-ten	ghep	1167	FDK-Y756V2/H1	Y756V2-H1	YC6TD900-D31	prime 688 kVA / 550 kW, standby 756 kVA / 605 kW	NIANFENG NF354H	50	103|YC6TD900-D31|prime 688 kVA / 550 kW, standby 756 kVA / 605 kW|NIANFENG NFS5-G| ; 108|YC6TD900-D31|prime 688 kVA / 550 kW, standby 756 kVA / 605 kW|NIANFENG NF354H|50	khớp	KHÁC
+ghep-ten	ghep	1168	FDK-Y825/H1	Y825-H1	YC6TD1000-D30	prime 750 kVA / 600 kW, standby 825 kVA / 660 kW	NIANFENG NF354H	50	103|YC6TD1000-D30|prime 750 kVA / 600 kW, standby 825 kVA / 660 kW|NIANFENG NFS5-H| ; 108|YC6TD1000-D30|prime 750 kVA / 600 kW, standby 825 kVA / 660 kW|NIANFENG NF354H|50	khớp	KHÁC
+ghep-ten	ghep	1169	FDK-Y888V1/H1	Y888V1-H1	YC6TD1100-D30	prime 813 kVA / 650 kW, standby 888 kVA / 710 kW	NIANFENG NF404C	50	103|YC6TD1100-D30|prime 813 kVA / 650 kW, standby 888 kVA / 710 kW|NIANFENG NFS6-C| ; 108|YC6TD1100-D30|prime 813 kVA / 650 kW, standby 888 kVA / 710 kW|NIANFENG NF404C|50	khớp	KHÁC
+ghep-ten	ghep	1170	FDK-Y888V2/H1	Y888V2-H1	YC6TH1070-D31	prime 813 kVA / 650 kW, standby 888 kVA / 710 kW	NIANFENG NF404C	50	103|YC6TH1070-D31|prime 813 kVA / 650 kW, standby 888 kVA / 710 kW|NIANFENG NFS6-C| ; 108|YC6TH1070-D31|prime 813 kVA / 650 kW, standby 888 kVA / 710 kW|NIANFENG NF404C|50	khớp	KHÁC
+ghep-ten	ghep	1171	FDK-Y1000/H1	Y1000-H1	YC6TH1220-D31	prime 913 kVA / 730 kW, standby 1000 kVA / 800 kW	NIANFENG NF404D	50	103|YC6TH1220-D31|prime 913 kVA / 730 kW, standby 1000 kVA / 800 kW|NIANFENG NFS6-D| ; 108|YC6TH1220-D31|prime 913 kVA / 730 kW, standby 1000 kVA / 800 kW|NIANFENG NF404D|50	khớp	KHÁC
+ghep-ten	ghep	1172	FDK-Y1100V1/H1	Y1100V1-H1	YC6TH1320-D31	prime 1000 kVA / 800 kW, standby 1100 kVA / 880 kW	NIANFENG NF404E	50	103|YC6TH1320-D31|prime 1100 kVA / 880 kW, standby 1100 kVA / 880 kW|NIANFENG NFS6-E| ; 108|YC6TH1320-D31|prime 1100 kVA / 880 kW, standby 1100 kVA / 880 kW|NIANFENG NF404E|50	KHÁC	KHÁC
+ghep-ten	ghep	1173	FDK-Y1100V2/H1	Y1100V2-H1	YC12VTD1350-D30	prime 1000 kVA / 800 kW, standby 1100 kVA / 880 kW	NIANFENG NF404E	50	103|YC12VTD1350-D30|prime 1100 kVA / 880 kW, standby 1100 kVA / 880 kW|NIANFENG NFS6-E| ; 108|YC12VTD1350-D30|prime 1100 kVA / 880 kW, standby 1100 kVA / 880 kW|NIANFENG NF404E|50	KHÁC	KHÁC
+ghep-ten	ghep	1174	FDK-Y1250V1/H1	Y1250V1-H1	YC6C1520-D31	prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW	NIANFENG NF404F	50	103|YC6C1520-D31|prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW|NIANFENG NFS6-F| ; 108|YC6C1520-D31|prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW|NIANFENG NF404F|50	khớp	KHÁC
+ghep-ten	ghep	1175	FDK-Y1250V2/H1	Y1250V2-H1	YC12VTD1500-D30	prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW	NIANFENG NF404F	50	103|YC12VTD1500-D30|prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW|NIANFENG NFS6-F| ; 108|YC12VTD1500-D30|prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW|NIANFENG NF404F|50	khớp	KHÁC
+ghep-ten	ghep	1176	FDK-Y1375V1/H1	Y1375V1-H1	YC6C1660-D30	prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW	NIANFENG NF404G	50	103|YC6C1660-D30|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|NIANFENG NFS6-G| ; 108|YC6C1660-D30|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|NIANFENG NF404G|50	khớp	KHÁC
+ghep-ten	ghep	1177	FDK-Y1375V2/H1	Y1375V2-H1	YC6C1660-D31	prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW	NIANFENG NF404G	50	103|YC6C1660-D31|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|NIANFENG NFS6-G| ; 108|YC6C1660-D31|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|NIANFENG NF404G|50	khớp	KHÁC
+ghep-ten	ghep	1178	FDK-Y1375V3/H1	Y1375V3-H1	YC12VTD1680-D30	prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW	NIANFENG NF404G	50	103|YC12VTD1680-D30|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|NIANFENG NFS6-G| ; 108|YC12VTD1680-D30|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|NIANFENG NF404G|50	khớp	KHÁC
+ghep-ten	ghep	1179	FDK-Y1500/H1	Y1500-H1	YC12VTD1830-D30	prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW	NIANFENG NF404H	50	103|YC12VTD1830-D30|prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW|NIANFENG NF404H|50	khớp	KHÁC
+ghep-ten	ghep	1180	FDK-Y1650V1/H1	Y1650V1-H1	YC12VC2070-D31	prime 1500 kVA / 1200 kW, standby 1650 kVA / 1320 kW	NIANFENG NF454C	50	103|YC12VC2070-D31|prime 1500 kVA / 1200 kW, standby 1650 kVA / 1320 kW|NIANFENG NF454C|50	khớp	KHÁC
+ghep-ten	ghep	1181	FDK-Y1650V2/H1	Y1650V2-H1	YC12VTD2000-D30	prime 1500 kVA / 1200 kW, standby 1650 kVA / 1320 kW	NIANFENG NF454C	50	103|YC12VTD2000-D30|prime 1500 kVA / 1200 kW, standby 1650 kVA / 1320 kW|NIANFENG NF454C|50	khớp	KHÁC
+ghep-ten	ghep	1182	FDK-Y1875V1/H1	Y1875V1-H1	YC12VC2270-D31	prime 1688 kVA / 1350 kW, standby 1875 kVA / 1500 kW	NIANFENG NF454E	50	103|YC12VC2270-D31|prime 1688 kVA / 1350 kW, standby 1875 kVA / 1500 kW|NIANFENG NF454E|50	khớp	KHÁC
+ghep-ten	ghep	1183	FDK-Y1875V2/H1	Y1875V2-H1	YC16VTD2270-D30	prime 1688 kVA / 1350 kW, standby 1875 kVA / 1500 kW	NIANFENG NF454E	50	103|YC16VTD2270-D30|prime 1688 kVA / 1350 kW, standby 1875 kVA / 1500 kW|NIANFENG NF454E|50	khớp	KHÁC
+ghep-ten	ghep	1184	FDK-Y2063V1/H1	Y2063V1-H1	YC12VC2510-D31	prime 1875 kVA / 1500 kW, standby 2063 kVA / 1650 kW	NIANFENG NF454E	50	103|YC12VC2510-D31|prime 1875 kVA / 1500 kW, standby 2063 kVA / 1650 kW|NIANFENG NF454E|50	khớp	KHÁC
+ghep-ten	ghep	1185	FDK-Y2063V2/H1	Y2063V2-H1	YC16VTD2510-D30	prime 1875 kVA / 1500 kW, standby 2063 kVA / 1650 kW	NIANFENG NF454E	50	103|YC16VTD2510-D30|prime 1875 kVA / 1500 kW, standby 2063 kVA / 1650 kW|NIANFENG NF454E|50	khớp	KHÁC
+ghep-ten	ghep	1186	FDK-Y2200V1/H1	Y2200V1-H1	YC12VC2700-D31	prime 2000 kVA / 1600 kW, standby 2200 kVA / 1760 kW	NIANFENG NF454F	50	103|YC12VC2700-D31|prime 2000 kVA / 1600 kW, standby 2200 kVA / 1760 kW|NIANFENG NF454F|50	khớp	KHÁC
+ghep-ten	ghep	1187	FDK-Y2200V2/H1	Y2200V2-H1	YC16VTD2700-D30	prime 2000 kVA / 1600 kW, standby 2200 kVA / 1760 kW	NIANFENG NF454F	50	103|YC16VTD2700-D30|prime 2000 kVA / 1600 kW, standby 2200 kVA / 1760 kW|NIANFENG NF454F|50	khớp	KHÁC
+ghep-ten	ghep	1188	FDK-Y2500V1/H1	Y2500V1-H1	YC12VC3000-D30	prime 2250 kVA / 1800 kW, standby 2500 kVA / 2000 kW	NIANFENG NF454H	50	103|YC12VC3000-D30|prime 2250 kVA / 1800 kW, standby 2500 kVA / 2100 kW|NIANFENG NF454H|50	KHÁC	KHÁC
+ghep-ten	ghep	1189	FDK-Y2500V2/H1	Y2500V2-H1	YC16VC3000-D31	prime 2250 kVA / 1800 kW, standby 2500 kVA / 2000 kW	NIANFENG NF454H	50	103|YC16VC3000-D31|prime 2250 kVA / 1800 kW, standby 2500 kVA / 2100 kW|NIANFENG NF454H|50	KHÁC	KHÁC
+ghep-ten	ghep	1190	FDK-Y2750/H1	Y2750-H1	YC16VC3300-D31	prime 2500 kVA / 2000 kW, standby 2750 kVA / 2200 kW	NIANFENG NF4541	50	103|YC16VC3300-D31|prime 2500 kVA / 2000 kW, standby 2750 kVA / 2200 kW|NIANFENG NF4541|50	khớp	KHÁC
+ghep-ten	ghep	1191	FDK-Y3000/H1	Y3000-H1	YC16VC3600-D31	prime 2750 kVA / 2200 kW, standby 3000 kVA / 2400 kW	NIANFENG NF564D	50	103|YC16VC3600-D31|prime 2750 kVA / 2200 kW, standby 3000 kVA / 2400 kW|NIANFENG NF564D|50	khớp	KHÁC
+ghep-ten	ghep	1192	FDK-Y3250/H1	Y3250-H1	YC16VC4000-D31	prime 3000 kVA / 2400 kW, standby 3250 kVA / 2600 kW	NIANFENG NF564E	50	103|YC16VC4000-D31|prime 3000 kVA / 2400 kW, standby 3250 kVA / 2600 kW|NIANFENG NF564E|50	khớp	KHÁC
+ghep-ten	ghep	1193	FDK-SC69V2/H1	SC69V2-H1	SC4H95D2	prime 63 kVA / 50 kW, standby 69 kVA / 55 kW	NIANFENG NF224F	50	103|SC4H95D2|prime 63 kVA / 50 kW, standby 69 kVA / 55 kW|NIANFENG NF224F|50	khớp	KHÁC
+ghep-ten	ghep	1194	FDK-SC94V1/H1	SC94V1-H1	4HTAA4.3-G33	prime 85 kVA / 68 kW, standby 94 kVA / 75 kW	NIANFENG NF224G	50	103|4HTAA4.3-G33|prime 85 kVA / 68 kW, standby 94 kVA / 75 kW|NIANFENG NF224G|50	khớp	KHÁC
+ghep-ten	ghep	1195	FDK-SC94V2/H1	SC94V2-H1	SC4H115D2	prime 85 kVA / 68 kW, standby 94 kVA / 75 kW	NIANFENG NF224G	50	103|SC4H115D2|prime 85 kVA / 68 kW, standby 94 kVA / 75 kW|NIANFENG NF224G|50	khớp	KHÁC
+ghep-ten	ghep	1196	FDK-SC110V1/H1	SC110V1-H1	4HTAA4.3-G34	prime 100 kVA / 80 kW, standby 110 kVA / 88 kW	NIANFENG NF274C	50	103|4HTAA4.3-G34|prime 100 kVA / 80 kW, standby 110 kVA / 88 kW|NIANFENG NFS224-H| ; 108|4HTAA4.3-G34|prime 100 kVA / 80 kW, standby 110 kVA / 88 kW|NIANFENG NF274C|50	khớp	KHÁC
+ghep-ten	ghep	1197	FDK-SC110V2/H1	SC110V2-H1	SC4H140D2	prime 100 kVA / 80 kW, standby 110 kVA / 88 kW	NIANFENG NF274C	50	103|SC4H140D2|prime 100 kVA / 80 kW, standby 110 kVA / 88 kW|NIANFENG NFS224-H| ; 108|SC4H140D2|prime 100 kVA / 80 kW, standby 110 kVA / 88 kW|NIANFENG NF274C|50	khớp	KHÁC
+ghep-ten	ghep	1198	FDK-SC138V1/H1	SC138V1-H1	4HTAA4.3-G36	prime 125 kVA / 100 kW, standby 138 kVA / 110 kW	NIANFENG NF274E	50	103|4HTAA4.3-G36|prime 125 kVA / 100 kW, standby 138 kVA / 110 kW|NIANFENG NFS274-D| ; 108|4HTAA4.3-G36|prime 125 kVA / 100 kW, standby 138 kVA / 110 kW|NIANFENG NF274E|50	khớp	KHÁC
+ghep-ten	ghep	1199	FDK-SC138V2/H1	SC138V2-H1	SC4H180D2	prime 125 kVA / 100 kW, standby 138 kVA / 110 kW	NIANFENG NF274E	50	103|SC4H180D2|prime 125 kVA / 100 kW, standby 138 kVA / 110 kW|NIANFENG NFS274-D| ; 108|SC4H180D2|prime 125 kVA / 100 kW, standby 138 kVA / 110 kW|NIANFENG NF274E|50	khớp	KHÁC
+ghep-ten	ghep	1200	FDK-CD313/H1	CD313/H1	6LTAA9.5-G3	prime 275 kVA / 220 kW, standby 313 kVA / 250 kW	S4L1D-D4	50	102|6LTAA9.5-G3|prime 275 kVA / 220 kW, standby 313 kVA / 250 kW|Stamford S4L1D-D41|50	khớp	KHÁC
+ghep-ten	ghep	1203	FDK-SC165V1/H1	SC165V1-H1	6HTAA6.5-G32	prime 150 kVA / 120 kW, standby 165 kVA / 132 kW	NIANFENG NF274FS	50	103|6HTAA6.5-G32|prime 150 kVA / 120 kW, standby 165 kVA / 132 kW|NIANFENG NF274FS|50	khớp	KHÁC
+ghep-ten	ghep	1204	FDK-SC165V2/H1	SC165V2-H1	SC7H205D2	prime 150 kVA / 120 kW, standby 165 kVA / 132 kW	NIANFENG NF274FS	50	103|SC7H205D2|prime 150 kVA / 120 kW, standby 165 kVA / 132 kW|NIANFENG NF274FS|50	khớp	KHÁC
+ghep-ten	ghep	1205	FDK-SC206V1/H1	SC206V1-H1	6HTAA6.5-G33	prime 188 kVA / 150 kW, standby 206 kVA / 165 kW	NIANFENG NF274H	50	103|6HTAA6.5-G33|prime 188 kVA / 150 kW, standby 206 kVA / 165 kW|NIANFENG NFS274-G| ; 108|6HTAA6.5-G33|prime 188 kVA / 150 kW, standby 206 kVA / 165 kW|NIANFENG NF274H|50	khớp	KHÁC
+ghep-ten	ghep	1206	FDK-SC206V2/H1	SC206V2-H1	SC7H250D2	prime 188 kVA / 150 kW, standby 206 kVA / 165 kW	NIANFENG NF274H	50	103|SC7H250D2|prime 188 kVA / 150 kW, standby 206 kVA / 165 kW|NIANFENG NFS274-G| ; 108|SC7H250D2|prime 188 kVA / 150 kW, standby 206 kVA / 165 kW|NIANFENG NF274H|50	khớp	KHÁC
+ghep-ten	ghep	1207	FDK-SC220V1/H1	SC220V1-H1	6HTAA6.5-G34	prime 200 kVA / 160 kW, standby 220 kVA / 176 kW	NIANFENG NF274H	50	103|6HTAA6.5-G34|prime 200 kVA / 160 kW, standby 220 kVA / 176 kW|NIANFENG NF274H|50	khớp	KHÁC
+ghep-ten	ghep	1208	FDK-SC220V2/H1	SC220V2-H1	SC8D280D2	prime 200 kVA / 160 kW, standby 220 kVA / 176 kW	NIANFENG NF274H	50	103|SC8D280D2|prime 200 kVA / 160 kW, standby 220 kVA / 176 kW|NIANFENG NF274H|50	khớp	KHÁC
+ghep-ten	ghep	1209	FDK-SC250V1/H1	SC250V1-H1	6DTAA8.9-G32	prime 225 kVA / 180 kW, standby 250 kVA / 200 kW	NIANFENG NF274J	50	103|6DTAA8.9-G32|prime 225 kVA / 180 kW, standby 250 kVA / 200 kW|NIANFENG NF274J|50	khớp	KHÁC
+ghep-ten	ghep	1210	FDK-SC250V2/H1	SC250V2-H1	SC9D310D2	prime 225 kVA / 180 kW, standby 250 kVA / 200 kW	NIANFENG NF274J	50	103|SC9D310D2|prime 225 kVA / 180 kW, standby 250 kVA / 200 kW|NIANFENG NF274J|50	khớp	KHÁC
+ghep-ten	ghep	1211	FDK-SC275V1/H1	SC275V1-H1	6DTAA8.9-G33	prime 250 kVA / 200 kW, standby 275 kVA / 220 kW	NIANFENG NF274K	50	103|6DTAA8.9-G33|prime 250 kVA / 200 kW, standby 275 kVA / 220 kW|NIANFENG NF274K|50	khớp	KHÁC
+ghep-ten	ghep	1212	FDK-SC275V2/H1	SC275V2-H1	SC9D340D2	prime 250 kVA / 200 kW, standby 275 kVA / 220 kW	NIANFENG NF274K	50	103|SC9D340D2|prime 250 kVA / 200 kW, standby 275 kVA / 220 kW|NIANFENG NF274K|50	khớp	KHÁC
+ghep-ten	ghep	1213	FDK-SC344V1/H1	SC344V1-H1	6ETAA11.8-G32	prime 313 kVA / 250 kW, standby 344 kVA / 275 kW	NIANFENG NF314E	50	103|6ETAA11.8-G32|prime 344 kVA / 275 kW, standby 344 kVA / 275 kW|NIANFENG NFS4-ES| ; 108|6ETAA11.8-G32|prime 344 kVA / 275 kW, standby 344 kVA / 275 kW|NIANFENG NF314E|50	KHÁC	KHÁC
+ghep-ten	ghep	1214	FDK-SC344V2/H1	SC344V2-H1	SC13G420D2	prime 313 kVA / 250 kW, standby 344 kVA / 275 kW	NIANFENG NF314E	50	103|SC13G420D2|prime 344 kVA / 275 kW, standby 344 kVA / 275 kW|NIANFENG NFS4-ES| ; 108|SC13G420D2|prime 344 kVA / 275 kW, standby 344 kVA / 275 kW|NIANFENG NF314E|50	KHÁC	KHÁC
+ghep-ten	ghep	1215	FDK-SC385V1/H1	SC385V1-H1	6ETAA11.8-G33	prime 350 kVA / 280 kW, standby 385 kVA / 308 kW	NIANFENG NF314F	50	103|6ETAA11.8-G33|prime 350 kVA / 280 kW, standby 385 kVA / 308 kW|NIANFENG NFS4-F| ; 108|6ETAA11.8-G33|prime 350 kVA / 280 kW, standby 385 kVA / 308 kW|NIANFENG NF314F|50	khớp	KHÁC
+ghep-ten	ghep	1216	FDK-SC385V2/H1	SC385V2-H1	SC12E460D2	prime 350 kVA / 280 kW, standby 385 kVA / 308 kW	NIANFENG NF314F	50	103|SC12E460D2|prime 350 kVA / 280 kW, standby 385 kVA / 308 kW|NIANFENG NFS4-F| ; 108|SC12E460D2|prime 350 kVA / 280 kW, standby 385 kVA / 308 kW|NIANFENG NF314F|50	khớp	KHÁC
+ghep-ten	ghep	1217	FDK-SC413V1/H1	SC413V1-H1	6ETAA11.8-G31	prime 375 kVA / 300 kW, standby 413 kVA / 330 kW	NIANFENG NF314G	50	103|6ETAA11.8-G31|prime 375 kVA / 300 kW, standby 413 kVA / 330 kW|NIANFENG NFS4-G| ; 108|6ETAA11.8-G31|prime 375 kVA / 300 kW, standby 413 kVA / 330 kW|NIANFENG NF314G|50	khớp	KHÁC
+ghep-ten	ghep	1218	FDK-SC413V2/H1	SC413V2-H1	SC15G500D2	prime 375 kVA / 300 kW, standby 413 kVA / 330 kW	NIANFENG NF314G	50	103|SC15G500D2|prime 375 kVA / 300 kW, standby 413 kVA / 330 kW|NIANFENG NFS4-G| ; 108|SC15G500D2|prime 375 kVA / 300 kW, standby 413 kVA / 330 kW|NIANFENG NF314G|50	khớp	KHÁC
+ghep-ten	ghep	1219	FDK-SC450V1/H1	SC450V1-H1	6ETAA12.8-G32	prime 400 kVA / 320 kW, standby 450 kVA / 360 kW	NIANFENG NF314H	50	103|6ETAA12.8-G32|prime 400 kVA / 320 kW, standby 450 kVA / 360 kW|NIANFENG NFS4-H| ; 108|6ETAA12.8-G32|prime 400 kVA / 320 kW, standby 450 kVA / 360 kW|NIANFENG NF314H|50	khớp	KHÁC
+ghep-ten	ghep	1220	FDK-SC450V2/H1	SC450V2-H1	SC13E550D2	prime 400 kVA / 320 kW, standby 450 kVA / 360 kW	NIANFENG NF314H	50	103|SC13E550D2|prime 400 kVA / 320 kW, standby 450 kVA / 360 kW|NIANFENG NFS4-H| ; 108|SC13E550D2|prime 400 kVA / 320 kW, standby 450 kVA / 360 kW|NIANFENG NF314H|50	khớp	KHÁC
+ghep-ten	ghep	1221	FDK-SC500V1/H1	SC500V1-H1	6ETAA12.8-G31	prime 450 kVA / 360 kW, standby 500 kVA / 400 kW	NIANFENG NF314J	50	103|6ETAA12.8-G31|prime 450 kVA / 360 kW, standby 500 kVA / 400 kW|NIANFENG NFS4-J| ; 108|6ETAA12.8-G31|prime 450 kVA / 360 kW, standby 500 kVA / 400 kW|NIANFENG NF314J|50	khớp	KHÁC
+ghep-ten	ghep	1222	FDK-SC500V2/H1	SC500V2-H1	SC25G610D2	prime 450 kVA / 360 kW, standby 500 kVA / 400 kW	NIANFENG NF314J	50	103|SC25G610D2|prime 450 kVA / 360 kW, standby 500 kVA / 400 kW|NIANFENG NFS4-J| ; 108|SC25G610D2|prime 450 kVA / 360 kW, standby 500 kVA / 400 kW|NIANFENG NF314J|50	khớp	KHÁC
+ghep-ten	ghep	1223	FDK-SC563V1/H1	SC563V1-H1	6ETAA12.8-G310	prime 500 kVA / 400 kW, standby 563 kVA / 450 kW	NIANFENG NF354D	50	103|6ETAA12.8-G310|prime 500 kVA / 400 kW, standby 563 kVA / 450 kW|NIANFENG NFS5-D| ; 108|6ETAA12.8-G310|prime 500 kVA / 400 kW, standby 563 kVA / 450 kW|NIANFENG NF354D|50	khớp	KHÁC
+ghep-ten	ghep	1224	FDK-SC563V2/H1	SC563V2-H1	6KTAA25-G311	prime 500 kVA / 400 kW, standby 563 kVA / 450 kW	NIANFENG NF354D	50	103|6KTAA25-G311|prime 500 kVA / 400 kW, standby 563 kVA / 450 kW|NIANFENG NFS5-D| ; 108|6KTAA25-G311|prime 500 kVA / 400 kW, standby 563 kVA / 450 kW|NIANFENG NF354D|50	khớp	KHÁC
+ghep-ten	ghep	1225	FDK-SC563V3/H1	SC563V3-H1	12GTAA27-G34	prime 500 kVA / 400 kW, standby 563 kVA / 450 kW	NIANFENG NF354D	50	103|12GTAA27-G34|prime 500 kVA / 400 kW, standby 563 kVA / 450 kW|NIANFENG NFS5-D| ; 108|12GTAA27-G34|prime 500 kVA / 400 kW, standby 563 kVA / 450 kW|NIANFENG NF354D|50	khớp	KHÁC
+ghep-ten	ghep	1226	FDK-SC563V4/H1	SC563V4-H1	SC25G690D2	prime 500 kVA / 400 kW, standby 563 kVA / 450 kW	NIANFENG NF354D	50	103|SC25G690D2|prime 500 kVA / 400 kW, standby 563 kVA / 450 kW|NIANFENG NFS5-D| ; 108|SC25G690D2|prime 500 kVA / 400 kW, standby 563 kVA / 450 kW|NIANFENG NF354D|50	khớp	KHÁC
+ghep-ten	ghep	1227	FDK-SC625V1/H1	SC625V1-H1	6KTAA25-G310	prime 563 kVA / 450 kW, standby 625 kVA / 500 kW	NIANFENG NF354E	50	103|6KTAA25-G310|prime 563 kVA / 450 kW, standby 625 kVA / 500 kW|NIANFENG NFS5-E| ; 108|6KTAA25-G310|prime 563 kVA / 450 kW, standby 625 kVA / 500 kW|NIANFENG NF354E|50	khớp	KHÁC
+ghep-ten	ghep	1228	FDK-SC625V2/H1	SC625V2-H1	12GTAA27-G33	prime 563 kVA / 450 kW, standby 625 kVA / 500 kW	NIANFENG NF354E	50	103|12GTAA27-G33|prime 563 kVA / 450 kW, standby 625 kVA / 500 kW|NIANFENG NFS5-E| ; 108|12GTAA27-G33|prime 563 kVA / 450 kW, standby 625 kVA / 500 kW|NIANFENG NF354E|50	khớp	KHÁC
+ghep-ten	ghep	1229	FDK-SC625V3/H1	SC625V3-H1	SC27G755D2	prime 563 kVA / 450 kW, standby 625 kVA / 500 kW	NIANFENG NF354E	50	103|SC27G755D2|prime 563 kVA / 450 kW, standby 625 kVA / 500 kW|NIANFENG NFS5-E| ; 108|SC27G755D2|prime 563 kVA / 450 kW, standby 625 kVA / 500 kW|NIANFENG NF354E|50	khớp	KHÁC
+ghep-ten	ghep	1230	FDK-SC688V1/H1	SC688V1-H1	6KTAA25-G39	standby 688 kVA / 550 kW	NIANFENG NF354F	50	103|6KTAA25-G39|prime 625 kVA / 500 kW, standby 688 kVA / 550 kW|NIANFENG NFS5-F| ; 108|6KTAA25-G39|prime 625 kVA / 500 kW, standby 688 kVA / 550 kW|NIANFENG NF354F|50	KHÁC	KHÁC
+ghep-ten	ghep	1231	FDK-SC688V2/H1	SC688V2-H1	12GTAA27-G32	standby 688 kVA / 550 kW	NIANFENG NF354F	50	103|12GTAA27-G32|prime 625 kVA / 500 kW, standby 688 kVA / 550 kW|NIANFENG NFS5-F| ; 108|12GTAA27-G32|prime 625 kVA / 500 kW, standby 688 kVA / 550 kW|NIANFENG NF354F|50	KHÁC	KHÁC
+ghep-ten	ghep	1232	FDK-SC688V3/H1	SC688V3-H1	SC27G830D2	standby 688 kVA / 550 kW	NIANFENG NF354F	50	103|SC27G830D2|prime 625 kVA / 500 kW, standby 688 kVA / 550 kW|NIANFENG NFS5-F| ; 108|SC27G830D2|prime 625 kVA / 500 kW, standby 688 kVA / 550 kW|NIANFENG NF354F|50	KHÁC	KHÁC
+ghep-ten	ghep	1233	FDK-SC750V1/H1	SC750V1-H1	6KTAA25-G38	standby 750 kVA / 600 kW	NIANFENG NF354H	50	103|6KTAA25-G38|prime 688 kVA / 550 kW, standby 750 kVA / 600 kW|NIANFENG NFS5-G| ; 108|6KTAA25-G38|prime 688 kVA / 550 kW, standby 750 kVA / 600 kW|NIANFENG NF354H|50	KHÁC	KHÁC
+ghep-ten	ghep	1234	FDK-SC750V2/H1	SC750V2-H1	12GTAA27-G31	standby 750 kVA / 600 kW	NIANFENG NF354H	50	103|12GTAA27-G31|prime 688 kVA / 550 kW, standby 750 kVA / 600 kW|NIANFENG NFS5-G| ; 108|12GTAA27-G31|prime 688 kVA / 550 kW, standby 750 kVA / 600 kW|NIANFENG NF354H|50	KHÁC	KHÁC
+ghep-ten	ghep	1235	FDK-SC750V3/H1	SC750V3-H1	SC27G900D2	standby 750 kVA / 600 kW	NIANFENG NF354H	50	103|SC27G900D2|prime 688 kVA / 550 kW, standby 750 kVA / 600 kW|NIANFENG NFS5-G| ; 108|SC27G900D2|prime 688 kVA / 550 kW, standby 750 kVA / 600 kW|NIANFENG NF354H|50	KHÁC	KHÁC
+ghep-ten	ghep	1236	FDK-SC825V1/H1	SC825V1-H1	6KTAA25-G32	standby 825 kVA / 660 kW	NIANFENG NF354H	50	103|6KTAA25-G32|prime 750 kVA / 600 kW, standby 825 kVA / 660 kW|NIANFENG NFS5-H| ; 108|6KTAA25-G32|prime 750 kVA / 600 kW, standby 825 kVA / 660 kW|NIANFENG NF354H|50	KHÁC	KHÁC
+ghep-ten	ghep	1237	FDK-SC825V2/H1	SC825V2-H1	6KTAA25-G37	standby 825 kVA / 660 kW	NIANFENG NF354H	50	103|6KTAA25-G37|prime 750 kVA / 600 kW, standby 825 kVA / 660 kW|NIANFENG NFS5-H| ; 108|6KTAA25-G37|prime 750 kVA / 600 kW, standby 825 kVA / 660 kW|NIANFENG NF354H|50	KHÁC	KHÁC
+ghep-ten	ghep	1238	FDK-SC825V3/H1	SC825V3-H1	SC25K990D2	standby 825 kVA / 660 kW	NIANFENG NF354H	50	103|SC25K990D2|prime 750 kVA / 600 kW, standby 825 kVA / 660 kW|NIANFENG NFS5-H| ; 108|SC25K990D2|prime 750 kVA / 600 kW, standby 825 kVA / 660 kW|NIANFENG NF354H|50	KHÁC	KHÁC
+ghep-ten	ghep	1239	FDK-SC900/H1	SC900-H1	6KTAA25-G31	prime 800 kVA / 640 kW, standby 900 kVA / 720 kW	NIANFENG NF404C	50	103|6KTAA25-G31|prime 800 kVA / 640 kW, standby 900 kVA / 720 kW|NIANFENG NFS6-C| ; 108|6KTAA25-G31|prime 800 kVA / 640 kW, standby 900 kVA / 720 kW|NIANFENG NF404C|50	khớp	KHÁC
+ghep-ten	ghep	1240	FDK-SC1000V1/H1	SC1000V1-H1	6KTAA25-G320	prime 900 kVA / 720 kW, standby 1000 kVA / 800 kW	NIANFENG NF404D	50	103|6KTAA25-G320|prime 900 kVA / 720 kW, standby 1000 kVA / 800 kW|NIANFENG NFS6-D| ; 108|6KTAA25-G320|prime 900 kVA / 720 kW, standby 1000 kVA / 800 kW|NIANFENG NF404D|50	khớp	KHÁC
+ghep-ten	ghep	1241	FDK-SC1000V2/H1	SC1000V2-H1	6WTAA35-G32	prime 900 kVA / 720 kW, standby 1000 kVA / 800 kW	NIANFENG NF404D	50	103|6WTAA35-G32|prime 900 kVA / 720 kW, standby 1000 kVA / 800 kW|NIANFENG NFS6-D| ; 108|6WTAA35-G32|prime 900 kVA / 720 kW, standby 1000 kVA / 800 kW|NIANFENG NF404D|50	khớp	KHÁC
+ghep-ten	ghep	1242	FDK-SC1100V1/H1	SC1100V1-H1	6KTAA25-G321	prime 1000 kVA / 800 kW, standby 1100 kVA / 880 kW	NIANFENG NF404E	50	103|6KTAA25-G321|prime 1000 kVA / 800 kW, standby 1100 kVA / 880 kW|NIANFENG NFS6-E| ; 108|6KTAA25-G321|prime 1000 kVA / 800 kW, standby 1100 kVA / 880 kW|NIANFENG NF404E|50	khớp	KHÁC
+ghep-ten	ghep	1243	FDK-SC1100V2/H1	SC1100V2-H1	6WTAA35-G31	prime 1000 kVA / 800 kW, standby 1100 kVA / 880 kW	NIANFENG NF404E	50	103|6WTAA35-G31|prime 1000 kVA / 800 kW, standby 1100 kVA / 880 kW|NIANFENG NFS6-E| ; 108|6WTAA35-G31|prime 1000 kVA / 800 kW, standby 1100 kVA / 880 kW|NIANFENG NF404E|50	khớp	KHÁC
+ghep-ten	ghep	1244	FDK-SC1250/H1	SC1250-H1	6WTAA35-G310	prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW	NIANFENG NF404F	50	103|6WTAA35-G310|prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW|NIANFENG NFS6-F| ; 108|6WTAA35-G310|prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW|NIANFENG NF404F|50	khớp	KHÁC
+ghep-ten	ghep	1245	FDK-SC1375/H1	SC1375-H1	6WTAA35-G311	prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW	NIANFENG NF404G	50	103|6WTAA35-G311|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|NIANFENG NFS6-G| ; 108|6WTAA35-G311|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|NIANFENG NF404G|50	khớp	KHÁC
+ghep-ten	ghep	1246	FDK-SC1500/H1	SC1500-H1	12KTA58-G36	prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW	NIANFENG NF404H	50	103|12KTA58-G36|prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW|NIANFENG NFS6-H| ; 108|12KTA58-G36|prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW|NIANFENG NF404H|50	khớp	KHÁC
+ghep-ten	ghep	1247	FDK-SC1688/H1	SC1688-H1	12KTA58-G35	prime 1653 kVA / 1250 kW, standby 1688 kVA / 1350 kW	NIANFENG NF454C	50	103|12KTA58-G35|prime 1653 kVA / 1250 kW, standby 1688 kVA / 1350 kW|NIANFENG NFS7-C| ; 108|12KTA58-G35|prime 1653 kVA / 1250 kW, standby 1688 kVA / 1350 kW|NIANFENG NF454C|50	khớp	KHÁC
+ghep-ten	ghep	1248	FDK-SC1875/H1	SC1875-H1	12KTA58-G34	prime 1688 kVA / 1350 kW, standby 1875 kVA / 1500 kW	NIANFENG NF454D	50	103|12KTA58-G34|prime 1688 kVA / 1350 kW, standby 1875 kVA / 1500 kW|NIANFENG NFS7-ES| ; 108|12KTA58-G34|prime 1688 kVA / 1350 kW, standby 1875 kVA / 1500 kW|NIANFENG NF454D|50	khớp	KHÁC
+ghep-ten	ghep	1249	FDK-SC2063/H1	SC2063-H1	12KTA58-G33	prime 1875 kVA / 1500 kW, standby 2063 kVA / 1650 kW	NIANFENG NF454E	50	103|12KTA58-G33|prime 1875 kVA / 1500 kW, standby 2063 kVA / 1650 kW|NIANFENG NFS7-E| ; 108|12KTA58-G33|prime 1875 kVA / 1500 kW, standby 2063 kVA / 1650 kW|NIANFENG NF454E|50	khớp	KHÁC
+ghep-ten	ghep	1250	FDK-SC2200/H1	SC2200-H1	12KTA58-G32	prime 2000 kVA / 1600 kW, standby 2200 kVA / 1760 kW	NIANFENG NF454F	50	103|12KTA58-G32|prime 2000 kVA / 1600 kW, standby 2200 kVA / 1760 kW|NIANFENG NF454F|50	khớp	KHÁC
+ghep-ten	ghep	1251	FDK-SC2500/H1	SC2500-H1	12KTA58-G31	prime 2250 kVA / 1800 kW, standby 2500 kVA / 2000 kW	NIANFENG NF454H	50	103|12KTA58-G31|prime 2250 kVA / 1800 kW, standby 2500 kVA / 2000 kW|NIANFENG NF454H|50	khớp	KHÁC
+ghep-ten	ghep	1252	FDK-W25/H1	W25-H1	WP2.3D25E200	prime 23 kVA / 18 kW, standby 25 kVA / 20 kW	NIANFENG NF184E	50	103|WP2.3D25E200|prime 23 kVA / 18 kW, standby 25 kVA / 20 kW|NIANFENG NFS184-E| ; 108|WP2.3D25E200|prime 23 kVA / 18 kW, standby 25 kVA / 20 kW|NIANFENG NF184E|50	khớp	KHÁC
+ghep-ten	ghep	1253	FDK-W33/H1	W33-H1	WP2.3D33E200	prime 30 kVA / 24 kW, standby 33 kVA / 26 kW	NIANFENG NF184G	50	103|WP2.3D33E200|prime 30 kVA / 24 kW, standby 33 kVA / 26 kW|NIANFENG NFS184-GS| ; 108|WP2.3D33E200|prime 30 kVA / 24 kW, standby 33 kVA / 26 kW|NIANFENG NF184G|50	khớp	KHÁC
+ghep-ten	ghep	1254	FDK-W41/H1	W41-H1	WP2.3D40E200	prime 38 kVA / 30 kW, standby 41 kVA / 33 kW	NIANFENG NF184H	50	103|WP2.3D40E200|prime 38 kVA / 30 kW, standby 41 kVA / 33 kW|NIANFENG NFS184-H| ; 108|WP2.3D40E200|prime 38 kVA / 30 kW, standby 41 kVA / 33 kW|NIANFENG NF184H|50	khớp	KHÁC
+ghep-ten	ghep	1255	FDK-W50/H1	W50-H1	WP2.3D48E200	prime 45 kVA / 36 kW, standby 50 kVA / 40 kW	NIANFENG NF224D	50	103|WP2.3D48E200|prime 45 kVA / 36 kW, standby 50 kVA / 40 kW|NIANFENG NFS224-DS| ; 108|WP2.3D48E200|prime 45 kVA / 36 kW, standby 50 kVA / 40 kW|NIANFENG NF224D|50	khớp	KHÁC
+ghep-ten	ghep	1256	FDK-W69/H1	W69-H1	WP4.1D66E200	prime 63 kVA / 50 kW, standby 69 kVA / 55 kW	NIANFENG NF224F	50	103|WP4.1D66E200|prime 63 kVA / 50 kW, standby 69 kVA / 55 kW|NIANFENG NFS224-E| ; 108|WP4.1D66E200|prime 63 kVA / 50 kW, standby 69 kVA / 55 kW|NIANFENG NF224F|50	khớp	KHÁC
+ghep-ten	ghep	1257	FDK-W88/H1	W88-H1	WP4.1D80E200	prime 80 kVA / 64 kW, standby 88 kVA / 70 kW	NIANFENG NF224G	50	103|WP4.1D80E200|prime 80 kVA / 64 kW, standby 88 kVA / 70 kW|NIANFENG NFS224-GS| ; 108|WP4.1D80E200|prime 80 kVA / 64 kW, standby 88 kVA / 70 kW|NIANFENG NF224G|50	khớp	KHÁC
+ghep-ten	ghep	1258	FDK-W110/H1	W110-H1	WP4.1D100E200	prime 100 kVA / 80 kW, standby 110 kVA / 88 kW	NIANFENG NF274C	50	103|WP4.1D100E200|prime 100 kVA / 80 kW, standby 110 kVA / 88 kW|NIANFENG NFS224-H| ; 108|WP4.1D100E200|prime 100 kVA / 80 kW, standby 110 kVA / 88 kW|NIANFENG NF274C|50	khớp	KHÁC
+ghep-ten	ghep	1259	FDK-W138/H1	W138-H1	WP6D132E200	prime 125 kVA / 100 kW, standby 138 kVA / 110 kW	NIANFENG NF274E	50	103|WP6D132E200|prime 125 kVA / 100 kW, standby 138 kVA / 110 kW|NIANFENG NFS274-D| ; 108|WP6D132E200|prime 125 kVA / 100 kW, standby 138 kVA / 110 kW|NIANFENG NF274E|50	khớp	KHÁC
+ghep-ten	ghep	1260	FDK-W165/H1	W165-H1	WP6D152E200	prime 150 kVA / 120 kW, standby 165 kVA / 132 kW	NIANFENG NF274FS	50	103|WP6D152E200|prime 150 kVA / 120 kW, standby 165 kVA / 132 kW|NIANFENG NFS274-FS| ; 108|WP6D152E200|prime 150 kVA / 120 kW, standby 165 kVA / 132 kW|NIANFENG NF274FS|50	khớp	KHÁC
+ghep-ten	ghep	1261	FDK-W220/H1	W220-H1	WP10D200E200	prime 200 kVA / 160 kW, standby 220 kVA / 176 kW	NIANFENG NF274H	50	103|WP10D200E200|prime 200 kVA / 160 kW, standby 220 kVA / 176 kW|NIANFENG NFS274-H| ; 108|WP10D200E200|prime 200 kVA / 160 kW, standby 220 kVA / 176 kW|NIANFENG NF274H|50	khớp	KHÁC
+ghep-ten	ghep	1262	FDK-W250/H1	W250-H1	WP10D238E200	prime 225 kVA / 180 kW, standby 250 kVA / 200 kW	NIANFENG NF274J	50	103|WP10D238E200|prime 225 kVA / 180 kW, standby 250 kVA / 200 kW|NIANFENG NFS274-J| ; 108|WP10D238E200|prime 225 kVA / 180 kW, standby 250 kVA / 200 kW|NIANFENG NF274J|50	khớp	KHÁC
+ghep-ten	ghep	1263	FDK-W275/H1	W275-H1	WP10D264E200	prime 250 kVA / 200 kW, standby 275 kVA / 220 kW	NIANFENG NF274K	50	103|WP10D264E200|prime 250 kVA / 200 kW, standby 275 kVA / 220 kW|NIANFENG NFS274-K| ; 108|WP10D264E200|prime 250 kVA / 200 kW, standby 275 kVA / 220 kW|NIANFENG NF274K|50	khớp	KHÁC
+ghep-ten	ghep	1264	FDK-W344/H1	W344-H1	WP10D320E200	prime 313 kVA / 250 kW, standby 344 kVA / 275 kW	NIANFENG NF314E	50	103|WP10D320E200|prime 313 kVA / 250 kW, standby 344 kVA / 275 kW|NIANFENG NFS4-ES| ; 108|WP10D320E200|prime 313 kVA / 250 kW, standby 344 kVA / 275 kW|NIANFENG NF314E|50	khớp	KHÁC
+ghep-ten	ghep	1265	FDK-W413/H1	W413-H1	WP12D353E200	prime 375 kVA / 300 kW, standby 413 kVA / 330 kW	NIANFENG NF314E	50	103|WP12D353E200|prime 375 kVA / 300 kW, standby 413 kVA / 330 kW|NIANFENG NFS4-G| ; 108|WP12D353E200|prime 375 kVA / 300 kW, standby 413 kVA / 330 kW|NIANFENG NF314E|50	khớp	KHÁC
+ghep-ten	ghep	1266	FDK-W438/H1	W438-H1	WP13D385E200	prime 400 kVA / 320 kW, standby 438 kVA / 350 kW	NIANFENG NF314H	50	103|WP13D385E200|prime 400 kVA / 320 kW, standby 438 kVA / 350 kW|NIANFENG NFS4-H| ; 108|WP13D385E200|prime 400 kVA / 320 kW, standby 438 kVA / 350 kW|NIANFENG NF314H|50	khớp	KHÁC
+ghep-ten	ghep	1267	FDK-W500/H1	W500-H1	WP13D440E310	prime 450 kVA / 360 kW, standby 500 kVA / 400 kW	NIANFENG NF314J	50	103|WP13D440E310|prime 450 kVA / 360 kW, standby 500 kVA / 400 kW|NIANFENG NFS4-J| ; 108|WP13D440E310|prime 450 kVA / 360 kW, standby 500 kVA / 400 kW|NIANFENG NF314J|50	khớp	KHÁC
+ghep-ten	ghep	1268	FDK-W550/H1	W550-H1	WP13D490E310	prime 500 kVA / 400 kW, standby 550 kVA / 440 kW	NIANFENG NF354D	50	103|WP13D490E310|prime 500 kVA / 400 kW, standby 550 kVA / 440 kW|NIANFENG NFS5-D| ; 108|WP13D490E310|prime 500 kVA / 400 kW, standby 550 kVA / 440 kW|NIANFENG NF354D|50	khớp	KHÁC
+ghep-ten	ghep	1269	FDK-W688/H1	W688-H1	6M33D633E200	prime 625 kVA / 500 kW, standby 688 kVA / 550 kW	NIANFENG NF354F	50	103|6M33D633E200|prime 625 kVA / 500 kW, standby 688 kVA / 550 kW|NIANFENG NFS5-F| ; 108|6M33D633E200|prime 625 kVA / 500 kW, standby 688 kVA / 550 kW|NIANFENG NF354F|50	khớp	KHÁC
+ghep-ten	ghep	1270	FDK-W750/H1	W750-H1	6M33D670E200	prime 688 kVA / 550 kW, standby 750 kVA / 600 kW	NIANFENG NF354H	50	103|6M33D670E200|prime 688 kVA / 550 kW, standby 750 kVA / 600 kW|NIANFENG NFS5-G| ; 108|6M33D670E200|prime 688 kVA / 550 kW, standby 750 kVA / 600 kW|NIANFENG NF354H|50	khớp	KHÁC
+ghep-ten	ghep	1271	FDK-W825/H1	W825-H1	6M33D725E310	prime 750 kVA / 600 kW	NIANFENG NF354H	50	103|6M33D725E310|prime 750 kVA / 600 kW, standby 825 kVA / 600 kW|NIANFENG NFS5-H| ; 108|6M33D725E310|prime 750 kVA / 600 kW, standby 825 kVA / 600 kW|NIANFENG NF354H|50	KHÁC	KHÁC
+ghep-ten	ghep	1272	FDK-W888/H1	W888-H1	8M33D800E200	prime 800 kVA / 640 kW, standby 888 kVA / 710 kW	NIANFENG NF404C	50	103|8M33D800E200|prime 800 kVA / 640 kW, standby 888 kVA / 710 kW|NIANFENG NFS6-C| ; 108|8M33D800E200|prime 800 kVA / 640 kW, standby 888 kVA / 710 kW|NIANFENG NF404C|50	khớp	KHÁC
+ghep-ten	ghep	1273	FDK-W1000/H1	W1000-H1	8M33D890E200	prime 900 kVA / 720 kW, standby 1000 kVA / 800 kW	NIANFENG NF404D	50	103|8M33D890E200|prime 900 kVA / 720 kW, standby 1000 kVA / 800 kW|NIANFENG NFS6-D| ; 108|8M33D890E200|prime 900 kVA / 720 kW, standby 1000 kVA / 800 kW|NIANFENG NF404D|50	khớp	KHÁC
+ghep-ten	ghep	1274	FDK-W1100/H1	W1100-H1	8M33D975E310	prime 1000 kVA / 800 kW, standby 1100 kVA / 880 kW	NIANFENG NF404E	50	103|8M33D975E310|prime 1000 kVA / 800 kW, standby 1100 kVA / 880 kW|NIANFENG NFS6-E| ; 108|8M33D975E310|prime 1000 kVA / 800 kW, standby 1100 kVA / 880 kW|NIANFENG NF404E|50	khớp	KHÁC
+ghep-ten	ghep	1275	FDK-W1250/H1	W1250-H1	12M33D1108E200	prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW	NIANFENG NF404F	50	103|12M33D1108E200|prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW|NIANFENG NFS6-F| ; 108|12M33D1108E200|prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW|NIANFENG NF404F|50	khớp	KHÁC
+ghep-ten	ghep	1276	FDK-W1375V1/H1	W1375V1-H1	12M33D1210E200	prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW	NIANFENG NF404G	50	103|12M33D1210E200|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|NIANFENG NFS6-G| ; 108|12M33D1210E200|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|NIANFENG NF404G|50	khớp	KHÁC
+ghep-ten	ghep	1277	FDK-W1375V2/H1	W1375V2-H1	12M33D1240E310	prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW	NIANFENG NF404G	50	103|12M33D1240E310|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|NIANFENG NFS6-G| ; 108|12M33D1240E310|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|NIANFENG NF404G|50	khớp	KHÁC
+ghep-ten	ghep	1278	FDK-W1500V1/H1	W1500V1-H1	12M33D1320E200	prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW	NIANFENG NF404H	50	103|12M33D1320E200|prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW|NIANFENG NFS6-H| ; 108|12M33D1320E200|prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW|NIANFENG NF404H|50	khớp	KHÁC
+ghep-ten	ghep	1279	FDK-W1500V2/H1	W1500V2-H1	12M33D1320E310	prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW	NIANFENG NF404H	50	103|12M33D1320E310|prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW|NIANFENG NFS6-H| ; 108|12M33D1320E310|prime 1375 kVA / 1100 kW, standby 1500 kVA / 1200 kW|NIANFENG NF404H|50	khớp	KHÁC
+ghep-ten	ghep	1280	FDK-W1650/H1	W1650-H1	12M33D1500E310	prime 1500 kVA / 1200 kW, standby 1650 kVA / 1320 kW	NIANFENG NF454C	50	103|12M33D1500E310|prime 1500 kVA / 1200 kW, standby 1650 kVA / 1320 kW|NIANFENG NFS7-C| ; 108|12M33D1500E310|prime 1500 kVA / 1200 kW, standby 1650 kVA / 1320 kW|NIANFENG NF454C|50	khớp	KHÁC
+ghep-ten	ghep	1281	FDK-W1825/H1	W1825-H1	16M33D1580E310	prime 1650 kVA / 1320 kW, standby 1825 kVA / 1460 kW	NIANFENG NF454D	50	103|16M33D1580E310|prime 1650 kVA / 1320 kW, standby 1825 kVA / 1460 kW|NIANFENG NFS7-D| ; 108|16M33D1580E310|prime 1650 kVA / 1320 kW, standby 1825 kVA / 1460 kW|NIANFENG NF454D|50	khớp	KHÁC
+ghep-ten	ghep	1282	FDK-W1900/H1	W1900-H1	16M33D1680E310	prime 1750 kVA / 1400 kW, standby 1900 kVA / 1520 kW	NIANFENG NF454E	50	103|16M33D1680E310|prime 1750 kVA / 1400 kW, standby 1900 kVA / 1520 kW|NIANFENG NFS7-ES| ; 108|16M33D1680E310|prime 1750 kVA / 1400 kW, standby 1900 kVA / 1520 kW|NIANFENG NF454E|50	khớp	KHÁC
+ghep-ten	ghep	1283	FDK-W2063/H1	W2063-H1	16M33D1800E310	prime 1875 kVA / 1500 kW, standby 2063 kVA / 1650 kW	NIANFENG NF454E	50	103|16M33D1800E310|prime 1875 kVA / 1500 kW, standby 2063 kVA / 1650 kW|NIANFENG NFS7-E| ; 108|16M33D1800E310|prime 1875 kVA / 1500 kW, standby 2063 kVA / 1650 kW|NIANFENG NF454E|50	khớp	KHÁC
+ghep-ten	ghep	1284	FDK-W2200/H1	W2200-H1	16M33D1980E310	prime 2000 kVA / 1600 kW, standby 2200 kVA / 1760 kW	NIANFENG NF454F	50	103|16M33D1980E310|prime 2000 kVA / 1600 kW, standby 2200 kVA / 1760 kW|NIANFENG NFS7-F| ; 108|16M33D1980E310|prime 2000 kVA / 1600 kW, standby 2200 kVA / 1760 kW|NIANFENG NF454F|50	khớp	KHÁC
+ghep-ten	ghep	1285	FDK-SC69V1/H1	SC69V1-H1	4HTAA4.3-G32	prime 63 kVA / 50 kW, standby 69 kVA / 55 kW	NIANFENG NF224F	50	103|4HTAA4.3-G32|prime 63 kVA / 50 kW, standby 69 kVA / 55 kW|NIANFENG NF224F|50	khớp	KHÁC
+ghep-ten	ghep	1303	FDK-CC500/H2	CC500-H2	KTA19-G2	prime 450 kVA / 360 kW, standby 500 kVA / 400 kW	HCI444F	60	105|KTA19-G2|prime 450 kVA / 360 kW, standby 500 kVA / 400 kW|Stamford S4L1D-F41|60	khớp	KHÁC
+ghep-ten	ghep	1312	FDK-CC1000/H2	CC1000-H2	KTA38-G2	prime 906 kVA / 725 kW, standby 1000 kVA / 800 kW	HCI634H	60	105|KTA38-G2|prime 910 kVA / 720 kW, standby 1000 kVA / 800 kW|Stamford S6L1D-D41|60	KHÁC	KHÁC
+ghep-ten	ghep	1313	FDK-CC1250/H2	CC1250-H2	KTA38-G4	prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW	HCI634J	60	105|KTA38-G4|prime 1125 kVA / 900 kW, standby 1250 kVA / 1000 kW|Stamford S6L1D-E41|60	khớp	KHÁC
+ghep-ten	ghep	1314	FDK-CC1375/H2	CC1375-H2	KTA38-G9	standby 1375 kVA / 1100 kW	HCI634J	60	105|KTA38-G9|prime 1250 kVA / 1000 kW, standby 1375 kVA / 1100 kW|Stamford S6L1D-F41|60	KHÁC	KHÁC
+ghep-ten	ghep	1318	FDK-CC1875/H2	CC1875-H2	KTA50-G9	prime 1575 kVA / 1260 kW, standby 1875 kVA / 1500 kW	PI734C	60	105|KTA50-G9|prime 1600 kVA / 1280 kW, standby 1875 kVA / 1500 kW|Stamford S7L1D-C41|60	KHÁC	KHÁC
+ghep-ten	ghep	1339	FDK-CG1750/H2	CG1750-H2	QSK50-G3	prime 1594 kVA / 1275 kW, standby 1750 kVA / 1400 kW	PI734C	60	107|QSK50-G3|prime 1500 kVA / 1200 kW, standby 1750 kVA / 1400 kW|Stamford S7L1D-C41|60	KHÁC	KHÁC
+ghep-ten	khong-ghep-khac-dong-co	1050							FDK-CC275/H1 NT855-GA / web CC275/H1 NTA855GA		
+ghep-ten	khong-ghep-khac-dong-co	1202							FDK-M2500/H1 S16R-PTAW-C / web M2500/H1 S16R2PTAWC		
+ghep-ten	khong-ghep-khac-dong-co	1286							FDK-CC275/H1 MTA11-G2 / web CC275/H1 NTA855GA		
+ghep-ten	khong-ghep-khac-dong-co	1287							FDK-CC275/H1 MTA11-G2A / web CC275/H1 NTA855GA		
+ghep-ten	khong-ghep-khac-dong-co	1288							FDK-CC275/H1 NTA855-G1 / web CC275/H1 NTA855GA		
+ghep-ten	khong-ghep-khac-dong-co	1289							FDK-CC350/H1 NTA855-G2 / web CC350/H1 NTA855G1B		
+ghep-ten	khong-ghep-khac-dong-co	1299							FDK-CC1375/H1 QSK38-G5 / web CC1375/H1 KTA50G3		
+ghep-ten	khong-ghep-khac-dong-co	1307							FDK-CC688/H2 KTAA19-G5 / web CC688-H2 QSK19G4		
+ghep-ten	khong-ghep-khac-dong-co	1308							FDK-CC750/H2 KTAA19-G6A / web CC750-H2 QSK19G8		
+ghep-ten	khong-ghep-khac-dong-co	1320							FDK-CG550/H1 QSX15-G8 / web CG550-H1 KTA19G4		
+ghep-ten	khong-ghep-khac-dong-co	1323							FDK-CG1100/H1 QST30-G4 / web CG1100-H1 KTA38G5		
+ghep-ten	khong-ghep-khac-dong-co	1324							FDK-CG1250/H1 QSK38-G2 / web CG1250-H1 KTA38G9		
+ghep-ten	khong-ghep-khac-dong-co	1325							FDK-CG1375/H1 QSK38-G5 / web CG1375-H1 KTA50G3		
+to-2021-2026	cap	url_2021	url_2026_hoac_khac	khoa	ban_2021	ban_2026	loai
+to-2021-2026	FDK-CC1250/H1 KTA38-G9	https://fdkenergy.com/wp-content/uploads/2021/07/CC1250-H1-KTA38-G9.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1250-H1-KTA38-G9-1.pdf	alt.model	HCI634K	S6L1D-F41	khac
+to-2021-2026	FDK-CC1250/H1 KTA38-G9	https://fdkenergy.com/wp-content/uploads/2021/07/CC1250-H1-KTA38-G9.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1250-H1-KTA38-G9-1.pdf	dims	4600×1900×2350 mm	4300×1760×2377 mm	khac
+to-2021-2026	FDK-CC1250/H1 KTA38-G9	https://fdkenergy.com/wp-content/uploads/2021/07/CC1250-H1-KTA38-G9.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1250-H1-KTA38-G9-1.pdf	weight	8300 kg	8000 kg	khac
+to-2021-2026	FDK-CC1250/H1 KTA38-G9	https://fdkenergy.com/wp-content/uploads/2021/07/CC1250-H1-KTA38-G9.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1250-H1-KTA38-G9-1.pdf	enc.weight	20000 kg	10600 kg	khac
+to-2021-2026	FDK-CC1250/H1 KTA38-G9	https://fdkenergy.com/wp-content/uploads/2021/07/CC1250-H1-KTA38-G9.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1250-H1-KTA38-G9-1.pdf	power.prime.kVA		1125	chi_2026
+to-2021-2026	FDK-CC1250/H1 KTA38-G9	https://fdkenergy.com/wp-content/uploads/2021/07/CC1250-H1-KTA38-G9.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1250-H1-KTA38-G9-1.pdf	power.prime.kW		900	chi_2026
+to-2021-2026	FDK-CC1250/H1 KTA38-G9	https://fdkenergy.com/wp-content/uploads/2021/07/CC1250-H1-KTA38-G9.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1250-H1-KTA38-G9-1.pdf	enc.dims		5500X2400X2900 mm	chi_2026
+to-2021-2026	FDK-CC1375/H1 KTA50-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CC1375-H1-KTA50-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1375-H1-KTA50-G3-1.pdf	alt.model	LVI634G	S6L1D-G41	khac
+to-2021-2026	FDK-CC1375/H1 KTA50-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CC1375-H1-KTA50-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1375-H1-KTA50-G3-1.pdf	dims	4900×2150×2450 mm	4850×2000×2502 mm	khac
+to-2021-2026	FDK-CC1375/H1 KTA50-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CC1375-H1-KTA50-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1375-H1-KTA50-G3-1.pdf	weight	10300 kg	8500 kg	khac
+to-2021-2026	FDK-CC1375/H1 KTA50-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CC1375-H1-KTA50-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1375-H1-KTA50-G3-1.pdf	enc.weight	22000 kg	13500 kg	khac
+to-2021-2026	FDK-CC1375/H1 KTA50-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CC1375-H1-KTA50-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1375-H1-KTA50-G3-1.pdf	enc.dims		7000X2600X3000 mm	chi_2026
+to-2021-2026	FDK-CC1500/H1 KTA50-G8	https://fdkenergy.com/wp-content/uploads/2021/07/CC1500-H1-KTA50-G8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1500-H1-KTA50-G8-1.pdf	power.prime.kVA	1100	1375	khac
+to-2021-2026	FDK-CC1500/H1 KTA50-G8	https://fdkenergy.com/wp-content/uploads/2021/07/CC1500-H1-KTA50-G8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1500-H1-KTA50-G8-1.pdf	power.prime.kW	1375	1100	khac
+to-2021-2026	FDK-CC1500/H1 KTA50-G8	https://fdkenergy.com/wp-content/uploads/2021/07/CC1500-H1-KTA50-G8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1500-H1-KTA50-G8-1.pdf	alt.model	PI734B	S6L1D-H41	khac
+to-2021-2026	FDK-CC1500/H1 KTA50-G8	https://fdkenergy.com/wp-content/uploads/2021/07/CC1500-H1-KTA50-G8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1500-H1-KTA50-G8-1.pdf	dims	5100×2255×2565 mm	4900×2000×2441 mm	khac
+to-2021-2026	FDK-CC1500/H1 KTA50-G8	https://fdkenergy.com/wp-content/uploads/2021/07/CC1500-H1-KTA50-G8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1500-H1-KTA50-G8-1.pdf	weight	11400 kg	9500 kg	khac
+to-2021-2026	FDK-CC1500/H1 KTA50-G8	https://fdkenergy.com/wp-content/uploads/2021/07/CC1500-H1-KTA50-G8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1500-H1-KTA50-G8-1.pdf	enc.weight	25000 kg	14500 kg	khac
+to-2021-2026	FDK-CC1500/H1 KTA50-G8	https://fdkenergy.com/wp-content/uploads/2021/07/CC1500-H1-KTA50-G8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1500-H1-KTA50-G8-1.pdf	enc.dims		7000X2600X3000 mm	chi_2026
+to-2021-2026	FDK-CC1650/H1 KTA50-GS8	https://fdkenergy.com/wp-content/uploads/2021/07/CC1650-H1-KTA50-GS8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1650-H1-KTA50-GS8-1.pdf	alt.model	PI734C	S7L1D-C41	khac
+to-2021-2026	FDK-CC1650/H1 KTA50-GS8	https://fdkenergy.com/wp-content/uploads/2021/07/CC1650-H1-KTA50-GS8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1650-H1-KTA50-GS8-1.pdf	dims	5100×2255×2565 mm	5100×2000×2441 mm	khac
+to-2021-2026	FDK-CC1650/H1 KTA50-GS8	https://fdkenergy.com/wp-content/uploads/2021/07/CC1650-H1-KTA50-GS8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1650-H1-KTA50-GS8-1.pdf	weight	11400 kg	10400 kg	khac
+to-2021-2026	FDK-CC1650/H1 KTA50-GS8	https://fdkenergy.com/wp-content/uploads/2021/07/CC1650-H1-KTA50-GS8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1650-H1-KTA50-GS8-1.pdf	enc.weight	25000 kg	15400 kg	khac
+to-2021-2026	FDK-CC1650/H1 KTA50-GS8	https://fdkenergy.com/wp-content/uploads/2021/07/CC1650-H1-KTA50-GS8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC1650-H1-KTA50-GS8-1.pdf	enc.dims		7000X2600X3000 mm	chi_2026
+to-2021-2026	FDK-CC250/H1 NT855-GA	https://fdkenergy.com/wp-content/uploads/2021/07/CC250-H1-NT855GA.pdf	https://www.fudiankang.com/cdn/shop/files/CC250-H1_NT855GA.pdf	dims	3000×1054×1758 mm	2900×1030×1766 mm	khac
+to-2021-2026	FDK-CC250/H1 NT855-GA	https://fdkenergy.com/wp-content/uploads/2021/07/CC250-H1-NT855GA.pdf	https://www.fudiankang.com/cdn/shop/files/CC250-H1_NT855GA.pdf	weight	2460 kg	2100 kg	khac
+to-2021-2026	FDK-CC250/H1 NT855-GA	https://fdkenergy.com/wp-content/uploads/2021/07/CC250-H1-NT855GA.pdf	https://www.fudiankang.com/cdn/shop/files/CC250-H1_NT855GA.pdf	enc.dims	4200×1400×2150 mm	3600X1600X2300 mm	khac
+to-2021-2026	FDK-CC250/H1 NT855-GA	https://fdkenergy.com/wp-content/uploads/2021/07/CC250-H1-NT855GA.pdf	https://www.fudiankang.com/cdn/shop/files/CC250-H1_NT855GA.pdf	enc.weight	4100 kg	3500 kg	khac
+to-2021-2026	FDK-CC250/H1 NT855-GA	https://fdkenergy.com/wp-content/uploads/2021/07/CC250-H1-NT855GA.pdf	https://www.fudiankang.com/cdn/shop/files/CC250-H1_NT855GA.pdf	alt.model		UCDI274J	chi_2026
+to-2021-2026	FDK-CC250/H1 NT855-GA	https://fdkenergy.com/wp-content/uploads/2021/07/CC250-H1-NT855GA.pdf	https://www.fudiankang.com/cdn/shop/files/CC250-H1_NT855GA.pdf	alt.brand		STAMFORD	chi_2026
+to-2021-2026	FDK-CC275/H1 NT855-GA	https://fdkenergy.com/wp-content/uploads/2021/07/CC275-H1-NT855GA.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC275-H1-NT855GA-1.pdf	dims	3000×1054×1758 mm	2900×1030×1766 mm	khac
+to-2021-2026	FDK-CC275/H1 NT855-GA	https://fdkenergy.com/wp-content/uploads/2021/07/CC275-H1-NT855GA.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC275-H1-NT855GA-1.pdf	weight	2460 kg	2200 kg	khac
+to-2021-2026	FDK-CC275/H1 NT855-GA	https://fdkenergy.com/wp-content/uploads/2021/07/CC275-H1-NT855GA.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC275-H1-NT855GA-1.pdf	enc.dims	4200×1400×2150 mm	3600X1600X2300 mm	khac
+to-2021-2026	FDK-CC275/H1 NT855-GA	https://fdkenergy.com/wp-content/uploads/2021/07/CC275-H1-NT855GA.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC275-H1-NT855GA-1.pdf	enc.weight	4100 kg	3600 kg	khac
+to-2021-2026	FDK-CC315/H1 NTA855-G1A	https://fdkenergy.com/wp-content/uploads/2021/07/CC315-H1-NTA855-G1A.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC315-H1-NTA855-G1A-1.pdf	dims	3000×1054×1758 mm	2900×1030×1772 mm	khac
+to-2021-2026	FDK-CC315/H1 NTA855-G1A	https://fdkenergy.com/wp-content/uploads/2021/07/CC315-H1-NTA855-G1A.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC315-H1-NTA855-G1A-1.pdf	weight	2810 kg	2500 kg	khac
+to-2021-2026	FDK-CC315/H1 NTA855-G1A	https://fdkenergy.com/wp-content/uploads/2021/07/CC315-H1-NTA855-G1A.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC315-H1-NTA855-G1A-1.pdf	enc.dims	4200×1400×2150 mm	3600X1600X2300 mm	khac
+to-2021-2026	FDK-CC315/H1 NTA855-G1A	https://fdkenergy.com/wp-content/uploads/2021/07/CC315-H1-NTA855-G1A.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC315-H1-NTA855-G1A-1.pdf	enc.weight	4350 kg	3900 kg	khac
+to-2021-2026	FDK-CC315/H1 NTA855-G1A	https://fdkenergy.com/wp-content/uploads/2021/07/CC315-H1-NTA855-G1A.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC315-H1-NTA855-G1A-1.pdf	alt.model		S4L1D-D41	chi_2026
+to-2021-2026	FDK-CC315/H1 NTA855-G1A	https://fdkenergy.com/wp-content/uploads/2021/07/CC315-H1-NTA855-G1A.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC315-H1-NTA855-G1A-1.pdf	alt.brand		STAMFORD	chi_2026
+to-2021-2026	FDK-CC350/H1 NTA855-G1B	https://fdkenergy.com/wp-content/uploads/2021/07/CC350-H1-NTA855-G1B.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC350-H1-NTA855-G1B-1.pdf	power.standby.kVA	350	344	khac
+to-2021-2026	FDK-CC350/H1 NTA855-G1B	https://fdkenergy.com/wp-content/uploads/2021/07/CC350-H1-NTA855-G1B.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC350-H1-NTA855-G1B-1.pdf	power.standby.kW	280	275	khac
+to-2021-2026	FDK-CC350/H1 NTA855-G1B	https://fdkenergy.com/wp-content/uploads/2021/07/CC350-H1-NTA855-G1B.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC350-H1-NTA855-G1B-1.pdf	alt.model	HCI444ES	S4L1D-E41	khac
+to-2021-2026	FDK-CC350/H1 NTA855-G1B	https://fdkenergy.com/wp-content/uploads/2021/07/CC350-H1-NTA855-G1B.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC350-H1-NTA855-G1B-1.pdf	dims	3000×1054×1758 mm	2900×1030×1772 mm	khac
+to-2021-2026	FDK-CC350/H1 NTA855-G1B	https://fdkenergy.com/wp-content/uploads/2021/07/CC350-H1-NTA855-G1B.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC350-H1-NTA855-G1B-1.pdf	weight	2920 kg	2500 kg	khac
+to-2021-2026	FDK-CC350/H1 NTA855-G1B	https://fdkenergy.com/wp-content/uploads/2021/07/CC350-H1-NTA855-G1B.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC350-H1-NTA855-G1B-1.pdf	enc.dims	4200×1400×2150 mm	3600X1600X2300 mm	khac
+to-2021-2026	FDK-CC350/H1 NTA855-G1B	https://fdkenergy.com/wp-content/uploads/2021/07/CC350-H1-NTA855-G1B.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC350-H1-NTA855-G1B-1.pdf	enc.weight	4395 kg	3900 kg	khac
+to-2021-2026	FDK-CC500/H1 KTA19-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CC500-H1-KTA19-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC500-H1-KTA19-G3-1.pdf	alt.model	HCI544C	S4L1D-G41	khac
+to-2021-2026	FDK-CC500/H1 KTA19-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CC500-H1-KTA19-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC500-H1-KTA19-G3-1.pdf	dims	3350×1280×1934 mm	3200×1380×2018 mm	khac
+to-2021-2026	FDK-CC500/H1 KTA19-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CC500-H1-KTA19-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC500-H1-KTA19-G3-1.pdf	weight	3800 kg	3000 kg	khac
+to-2021-2026	FDK-CC500/H1 KTA19-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CC500-H1-KTA19-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC500-H1-KTA19-G3-1.pdf	enc.dims	4500×1600×2500 mm	4300X2000X2600 mm	khac
+to-2021-2026	FDK-CC500/H1 KTA19-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CC500-H1-KTA19-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC500-H1-KTA19-G3-1.pdf	enc.weight	5950 kg	4600 kg	khac
+to-2021-2026	FDK-CC800/H1 KT38-GA	https://fdkenergy.com/wp-content/uploads/2021/07/CC800-H1-KT38-GA.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC800-H1-KT38-GA-1.pdf	alt.model	LVI634B	S5L1D-H41	khac
+to-2021-2026	FDK-CC800/H1 KT38-GA	https://fdkenergy.com/wp-content/uploads/2021/07/CC800-H1-KT38-GA.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC800-H1-KT38-GA-1.pdf	dims	4100×1820×2300 mm	4150×1760×2377 mm	khac
+to-2021-2026	FDK-CC800/H1 KT38-GA	https://fdkenergy.com/wp-content/uploads/2021/07/CC800-H1-KT38-GA.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC800-H1-KT38-GA-1.pdf	weight	8000 kg	5000 kg	khac
+to-2021-2026	FDK-CC800/H1 KT38-GA	https://fdkenergy.com/wp-content/uploads/2021/07/CC800-H1-KT38-GA.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC800-H1-KT38-GA-1.pdf	enc.weight	12000 kg	7600 kg	khac
+to-2021-2026	FDK-CC800/H1 KT38-GA	https://fdkenergy.com/wp-content/uploads/2021/07/CC800-H1-KT38-GA.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CC800-H1-KT38-GA-1.pdf	enc.dims		5500X2400X2900 mm	chi_2026
+to-2021-2026	FDK-CG1375/H1 KTA50-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CG1375-H1-KTA50-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG1375-H1-KTA50-G3.pdf	brand	Cummins	Cummins INDIA	khac
+to-2021-2026	FDK-CG1375/H1 KTA50-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CG1375-H1-KTA50-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG1375-H1-KTA50-G3.pdf	alt.model	LVI634G	S6L1D-G41	khac
+to-2021-2026	FDK-CG1375/H1 KTA50-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CG1375-H1-KTA50-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG1375-H1-KTA50-G3.pdf	dims	4900×2150×2450 mm	4600×2030×2051 mm	khac
+to-2021-2026	FDK-CG1375/H1 KTA50-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CG1375-H1-KTA50-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG1375-H1-KTA50-G3.pdf	weight	10300 kg	8600 kg	khac
+to-2021-2026	FDK-CG1375/H1 KTA50-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CG1375-H1-KTA50-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG1375-H1-KTA50-G3.pdf	enc.dims	7000×2300×2800 mm	6000X2700X2800 mm	khac
+to-2021-2026	FDK-CG1375/H1 KTA50-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CG1375-H1-KTA50-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG1375-H1-KTA50-G3.pdf	enc.weight	12500 kg	11700 kg	khac
+to-2021-2026	FDK-CG1500/H1 KTA50-G8	https://fdkenergy.com/wp-content/uploads/2021/07/CG1500-H1-KTA50-G8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG1500-H1-KTA50-G8.pdf	brand	Cummins	Cummins INDIA	khac
+to-2021-2026	FDK-CG1500/H1 KTA50-G8	https://fdkenergy.com/wp-content/uploads/2021/07/CG1500-H1-KTA50-G8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG1500-H1-KTA50-G8.pdf	power.standby.kW	1232	1200	khac
+to-2021-2026	FDK-CG1500/H1 KTA50-G8	https://fdkenergy.com/wp-content/uploads/2021/07/CG1500-H1-KTA50-G8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG1500-H1-KTA50-G8.pdf	alt.model	LVI634G	S6L1D-H41	khac
+to-2021-2026	FDK-CG1500/H1 KTA50-G8	https://fdkenergy.com/wp-content/uploads/2021/07/CG1500-H1-KTA50-G8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG1500-H1-KTA50-G8.pdf	dims	5100×2255×2565 mm	5500×2270×2590 mm	khac
+to-2021-2026	FDK-CG1500/H1 KTA50-G8	https://fdkenergy.com/wp-content/uploads/2021/07/CG1500-H1-KTA50-G8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG1500-H1-KTA50-G8.pdf	weight	11400 kg	10000 kg	khac
+to-2021-2026	FDK-CG1500/H1 KTA50-G8	https://fdkenergy.com/wp-content/uploads/2021/07/CG1500-H1-KTA50-G8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG1500-H1-KTA50-G8.pdf	enc.weight	21000 kg	13700 kg	khac
+to-2021-2026	FDK-CG1500/H1 KTA50-G8	https://fdkenergy.com/wp-content/uploads/2021/07/CG1500-H1-KTA50-G8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG1500-H1-KTA50-G8.pdf	enc.dims		7500X2800X3150 mm	chi_2026
+to-2021-2026	FDK-CG1650/H1 KTA50-GS8	https://fdkenergy.com/wp-content/uploads/2021/07/CG1650-H1-KTA50-GS8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG1650-H1-KTA50-GS8.pdf	brand	Cummins	Cummins INDIA	khac
+to-2021-2026	FDK-CG1650/H1 KTA50-GS8	https://fdkenergy.com/wp-content/uploads/2021/07/CG1650-H1-KTA50-GS8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG1650-H1-KTA50-GS8.pdf	alt.model	PI734C	S7L1D-C41	khac
+to-2021-2026	FDK-CG1650/H1 KTA50-GS8	https://fdkenergy.com/wp-content/uploads/2021/07/CG1650-H1-KTA50-GS8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG1650-H1-KTA50-GS8.pdf	dims	5100×2255×2565 mm	5550×2270×2590 mm	khac
+to-2021-2026	FDK-CG1650/H1 KTA50-GS8	https://fdkenergy.com/wp-content/uploads/2021/07/CG1650-H1-KTA50-GS8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG1650-H1-KTA50-GS8.pdf	weight	11400 kg	10500 kg	khac
+to-2021-2026	FDK-CG1650/H1 KTA50-GS8	https://fdkenergy.com/wp-content/uploads/2021/07/CG1650-H1-KTA50-GS8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG1650-H1-KTA50-GS8.pdf	enc.weight	21000 kg	14200 kg	khac
+to-2021-2026	FDK-CG1650/H1 KTA50-GS8	https://fdkenergy.com/wp-content/uploads/2021/07/CG1650-H1-KTA50-GS8.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG1650-H1-KTA50-GS8.pdf	enc.dims		7600X2800X3150 mm	chi_2026
+to-2021-2026	FDK-CG250/H1 QSL9-G2	https://fdkenergy.com/wp-content/uploads/2021/07/CG250-H1-QSL9-G2.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG250-H1-QSL9-G2.pdf	oil	26.5 L		CHI_2021
+to-2021-2026	FDK-CG250/H1 QSL9-G2	https://fdkenergy.com/wp-content/uploads/2021/07/CG250-H1-QSL9-G2.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG250-H1-QSL9-G2.pdf	dims	3135×1100×1928 mm	2500×1000×1620 mm	khac
+to-2021-2026	FDK-CG250/H1 QSL9-G2	https://fdkenergy.com/wp-content/uploads/2021/07/CG250-H1-QSL9-G2.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG250-H1-QSL9-G2.pdf	weight	2300 kg	1600 kg	khac
+to-2021-2026	FDK-CG250/H1 QSL9-G2	https://fdkenergy.com/wp-content/uploads/2021/07/CG250-H1-QSL9-G2.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG250-H1-QSL9-G2.pdf	enc.weight	3094 kg	2700 kg	khac
+to-2021-2026	FDK-CG250/H1 QSL9-G2	https://fdkenergy.com/wp-content/uploads/2021/07/CG250-H1-QSL9-G2.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG250-H1-QSL9-G2.pdf	freq		50	chi_2026
+to-2021-2026	FDK-CG250/H1 QSL9-G2	https://fdkenergy.com/wp-content/uploads/2021/07/CG250-H1-QSL9-G2.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG250-H1-QSL9-G2.pdf	alt.model		UCDI274J	chi_2026
+to-2021-2026	FDK-CG250/H1 QSL9-G2	https://fdkenergy.com/wp-content/uploads/2021/07/CG250-H1-QSL9-G2.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG250-H1-QSL9-G2.pdf	alt.brand		STAMFORD	chi_2026
+to-2021-2026	FDK-CG275/H1 QSL9-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CG275-H1-QSL9-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG275-H1-QSL9-G3.pdf	dims	3135×1100×1928 mm	2550×1000×1620 mm	khac
+to-2021-2026	FDK-CG275/H1 QSL9-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CG275-H1-QSL9-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG275-H1-QSL9-G3.pdf	weight	2300 kg	1800 kg	khac
+to-2021-2026	FDK-CG275/H1 QSL9-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CG275-H1-QSL9-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG275-H1-QSL9-G3.pdf	enc.dims	3200×1133×1766 mm	3200×1400×2150 mm	khac
+to-2021-2026	FDK-CG275/H1 QSL9-G3	https://fdkenergy.com/wp-content/uploads/2021/07/CG275-H1-QSL9-G3.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG275-H1-QSL9-G3.pdf	enc.weight	3094 kg	2900 kg	khac
+to-2021-2026	FDK-CG330/H1 QSL9-G5	https://fdkenergy.com/wp-content/uploads/2021/07/CG330-H1-QSL9-G5.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG330-H1-QSL9-G5.pdf	alt.model	HCI444D	S4L1D-D41	khac
+to-2021-2026	FDK-CG330/H1 QSL9-G5	https://fdkenergy.com/wp-content/uploads/2021/07/CG330-H1-QSL9-G5.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG330-H1-QSL9-G5.pdf	dims	3135×1100×1928 mm	2650×1000×1620 mm	khac
+to-2021-2026	FDK-CG330/H1 QSL9-G5	https://fdkenergy.com/wp-content/uploads/2021/07/CG330-H1-QSL9-G5.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG330-H1-QSL9-G5.pdf	enc.dims	3200×1133×1766 mm	3300X1400X2150 mm	khac
+to-2021-2026	FDK-CG330/H1 QSL9-G5	https://fdkenergy.com/wp-content/uploads/2021/07/CG330-H1-QSL9-G5.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG330-H1-QSL9-G5.pdf	enc.weight	3094 kg	3400 kg	khac
+to-2021-2026	FDK-CG825/H1 VTA28-G6	https://fdkenergy.com/wp-content/uploads/2021/07/CG825-H1-VTA28-G6.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG825-H1-VTA28-G6.pdf	brand	Cummins Original	Cummins INDIA	khac
+to-2021-2026	FDK-CG825/H1 VTA28-G6	https://fdkenergy.com/wp-content/uploads/2021/07/CG825-H1-VTA28-G6.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG825-H1-VTA28-G6.pdf	power.standby.kW	650	660	khac
+to-2021-2026	FDK-CG825/H1 VTA28-G6	https://fdkenergy.com/wp-content/uploads/2021/07/CG825-H1-VTA28-G6.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG825-H1-VTA28-G6.pdf	alt.model	LVI634B	S5L1D-H41	khac
+to-2021-2026	FDK-CG825/H1 VTA28-G6	https://fdkenergy.com/wp-content/uploads/2021/07/CG825-H1-VTA28-G6.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG825-H1-VTA28-G6.pdf	dims	3450×1550×2120 mm	3800×1720×2173 mm	khac
+to-2021-2026	FDK-CG825/H1 VTA28-G6	https://fdkenergy.com/wp-content/uploads/2021/07/CG825-H1-VTA28-G6.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG825-H1-VTA28-G6.pdf	weight	6700 kg	6000 kg	khac
+to-2021-2026	FDK-CG825/H1 VTA28-G6	https://fdkenergy.com/wp-content/uploads/2021/07/CG825-H1-VTA28-G6.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG825-H1-VTA28-G6.pdf	enc.dims	5250×1900×2550 mm	5000X2400X2800 mm	khac
+to-2021-2026	FDK-CG825/H1 VTA28-G6	https://fdkenergy.com/wp-content/uploads/2021/07/CG825-H1-VTA28-G6.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/CG825-H1-VTA28-G6.pdf	enc.weight	8200 kg	8300 kg	khac
+to-2021-2026	FDK-M1375/H1 S12R-PTA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M1375-H1-S12R-PTA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M1375-H1-S12R-PTA-C.pdf	brand	Mitsubishi China	SME	khac
+to-2021-2026	FDK-M1375/H1 S12R-PTA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M1375-H1-S12R-PTA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M1375-H1-S12R-PTA-C.pdf	alt.model	LVI634G	S6L1D-G4	khac
+to-2021-2026	FDK-M1375/H1 S12R-PTA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M1375-H1-S12R-PTA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M1375-H1-S12R-PTA-C.pdf	dims	4900×2150×2450 mm	4550×1850×2365 mm	khac
+to-2021-2026	FDK-M1375/H1 S12R-PTA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M1375-H1-S12R-PTA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M1375-H1-S12R-PTA-C.pdf	enc.weight	18000 kg	12500 kg	khac
+to-2021-2026	FDK-M1375/H1 S12R-PTA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M1375-H1-S12R-PTA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M1375-H1-S12R-PTA-C.pdf	enc.dims		6100X2400X2900 mm	chi_2026
+to-2021-2026	FDK-M1500/H1 S12R-PTA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M1500-H1-S12R-PTA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M1500-H1-S12R-PTA2-C.pdf	brand	Mitsubishi China	SME	khac
+to-2021-2026	FDK-M1500/H1 S12R-PTA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M1500-H1-S12R-PTA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M1500-H1-S12R-PTA2-C.pdf	alt.model	PI734B	S6L1D-H4	khac
+to-2021-2026	FDK-M1500/H1 S12R-PTA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M1500-H1-S12R-PTA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M1500-H1-S12R-PTA2-C.pdf	dims	4900×2150×2450 mm	4550×1850×2365 mm	khac
+to-2021-2026	FDK-M1500/H1 S12R-PTA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M1500-H1-S12R-PTA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M1500-H1-S12R-PTA2-C.pdf	weight	9600 kg	10200 kg	khac
+to-2021-2026	FDK-M1500/H1 S12R-PTA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M1500-H1-S12R-PTA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M1500-H1-S12R-PTA2-C.pdf	enc.weight	18200 kg	13200 kg	khac
+to-2021-2026	FDK-M1500/H1 S12R-PTA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M1500-H1-S12R-PTA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M1500-H1-S12R-PTA2-C.pdf	enc.dims		6100X2400X2900 mm	chi_2026
+to-2021-2026	FDK-M1650/H1 S12R-PTAA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M1650-H1-S12R-PTAA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M1650-H1-S12R-PTAA2-C.pdf	brand	Mitsubishi China	SME	khac
+to-2021-2026	FDK-M1650/H1 S12R-PTAA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M1650-H1-S12R-PTAA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M1650-H1-S12R-PTAA2-C.pdf	alt.model	PI734C	S7L1D-C41	khac
+to-2021-2026	FDK-M1650/H1 S12R-PTAA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M1650-H1-S12R-PTAA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M1650-H1-S12R-PTAA2-C.pdf	dims	4900×2150×2450 mm	5100×2230×2581 mm	khac
+to-2021-2026	FDK-M1650/H1 S12R-PTAA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M1650-H1-S12R-PTAA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M1650-H1-S12R-PTAA2-C.pdf	weight	9600 kg	11200 kg	khac
+to-2021-2026	FDK-M1650/H1 S12R-PTAA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M1650-H1-S12R-PTAA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M1650-H1-S12R-PTAA2-C.pdf	enc.weight	18200 kg	16200 kg	khac
+to-2021-2026	FDK-M1650/H1 S12R-PTAA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M1650-H1-S12R-PTAA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M1650-H1-S12R-PTAA2-C.pdf	enc.dims		7000X2800X3000 mm	chi_2026
+to-2021-2026	FDK-M2000/H1 S16R-PTA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M2000-H1-S16R-PTA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M2000-H1-S16R-PTA2-C.pdf	brand	Mitsubishi China	SME	khac
+to-2021-2026	FDK-M2000/H1 S16R-PTA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M2000-H1-S16R-PTA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M2000-H1-S16R-PTA2-C.pdf	power.standby.kVA	2000	2063	khac
+to-2021-2026	FDK-M2000/H1 S16R-PTA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M2000-H1-S16R-PTA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M2000-H1-S16R-PTA2-C.pdf	power.standby.kW	1600	1650	khac
+to-2021-2026	FDK-M2000/H1 S16R-PTA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M2000-H1-S16R-PTA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M2000-H1-S16R-PTA2-C.pdf	alt.model	PI734E	S7L1D-F41	khac
+to-2021-2026	FDK-M2000/H1 S16R-PTA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M2000-H1-S16R-PTA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M2000-H1-S16R-PTA2-C.pdf	dims	6500×2150×3500 mm	5300×2230×2624 mm	khac
+to-2021-2026	FDK-M2000/H1 S16R-PTA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M2000-H1-S16R-PTA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M2000-H1-S16R-PTA2-C.pdf	weight	12200 kg	14000 kg	khac
+to-2021-2026	FDK-M2000/H1 S16R-PTA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M2000-H1-S16R-PTA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M2000-H1-S16R-PTA2-C.pdf	enc.weight	22800 kg	19000 kg	khac
+to-2021-2026	FDK-M2000/H1 S16R-PTA2-C	https://fdkenergy.com/wp-content/uploads/2021/08/M2000-H1-S16R-PTA2-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M2000-H1-S16R-PTA2-C.pdf	enc.dims		7500X2800X3200 mm	chi_2026
+to-2021-2026	FDK-M750/H1 S6R2-PTA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M750-H1-S6R2-PTA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M750-H1-S6R2-PTA-C.pdf	brand	Mitsubishi China	SME	khac
+to-2021-2026	FDK-M750/H1 S6R2-PTA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M750-H1-S6R2-PTA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M750-H1-S6R2-PTA-C.pdf	power.prime.kVA	663	675	khac
+to-2021-2026	FDK-M750/H1 S6R2-PTA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M750-H1-S6R2-PTA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M750-H1-S6R2-PTA-C.pdf	power.prime.kW	530	540	khac
+to-2021-2026	FDK-M750/H1 S6R2-PTA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M750-H1-S6R2-PTA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M750-H1-S6R2-PTA-C.pdf	alt.model	HCI544F	S5L1D-G4	khac
+to-2021-2026	FDK-M750/H1 S6R2-PTA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M750-H1-S6R2-PTA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M750-H1-S6R2-PTA-C.pdf	vreg	≤±1%		CHI_2021
+to-2021-2026	FDK-M750/H1 S6R2-PTA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M750-H1-S6R2-PTA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M750-H1-S6R2-PTA-C.pdf	excit	Single bearing, Brushless,		CHI_2021
+to-2021-2026	FDK-M750/H1 S6R2-PTA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M750-H1-S6R2-PTA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M750-H1-S6R2-PTA-C.pdf	dims	4000×1600×2200 mm	3670×1550×2055 mm	khac
+to-2021-2026	FDK-M750/H1 S6R2-PTA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M750-H1-S6R2-PTA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M750-H1-S6R2-PTA-C.pdf	weight	4800 kg	5200 kg	khac
+to-2021-2026	FDK-M750/H1 S6R2-PTA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M750-H1-S6R2-PTA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M750-H1-S6R2-PTA-C.pdf	enc.dims	5800×2000×2550 mm	4900X2200X2550 mm	khac
+to-2021-2026	FDK-M750/H1 S6R2-PTA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M750-H1-S6R2-PTA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M750-H1-S6R2-PTA-C.pdf	enc.weight	7500 kg	7300 kg	khac
+to-2021-2026	FDK-M825/H1 S6R2-PTAA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M825-H1-S6R2-PTAA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M825-H1-S6R2-PTAA-C.pdf	brand	Mitsubishi China	SME	khac
+to-2021-2026	FDK-M825/H1 S6R2-PTAA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M825-H1-S6R2-PTAA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M825-H1-S6R2-PTAA-C.pdf	alt.model	LVI634B	S5L1D-H4	khac
+to-2021-2026	FDK-M825/H1 S6R2-PTAA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M825-H1-S6R2-PTAA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M825-H1-S6R2-PTAA-C.pdf	dims	4000×1600×2200 mm	3750×1600×2043 mm	khac
+to-2021-2026	FDK-M825/H1 S6R2-PTAA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M825-H1-S6R2-PTAA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M825-H1-S6R2-PTAA-C.pdf	weight	5300 kg	5500 kg	khac
+to-2021-2026	FDK-M825/H1 S6R2-PTAA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M825-H1-S6R2-PTAA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M825-H1-S6R2-PTAA-C.pdf	enc.dims	5800×2000×2550 mm	5100X2200X2550 mm	khac
+to-2021-2026	FDK-M825/H1 S6R2-PTAA-C	https://fdkenergy.com/wp-content/uploads/2021/08/M825-H1-S6R2-PTAA-C.pdf	https://fdkenergy.com/wp-content/uploads/2026/03/M825-H1-S6R2-PTAA-C.pdf	enc.weight	8200 kg	7700 kg	khac
+top30	IB2200012983#0	ra	fdk-energy|QSL9G5|S4L1DD41||CG330H1CONTACT|330KVA/264KW|300KVA/240KW|QSL9G5|CUMMINS(USA)|STAMFORDS4L1DD41|CLICKHERE|DOWNLOAD	8		279	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2200012983#0	doi-cho	sanq-power|QSL9G5|HCI444D||SQIC330|264/330|240/300|QSL9G5|USA|HCI444D|636|3150|3488|2870×1120×1743|3200×1133×1766	9	8	279	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2200012983#0	vao	fdk-energy|QSL9G5|S4L1DD41||GENSETMODEL|FDKCG330/H1		1		287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2200060447#0	doi-cho	fdk-energy|6LTAA95G1|HCI444ES||GENSETMODEL|FDKCD344/H1	6	8	583	583	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2200060447#0	ra	fdk-energy|NTA855G1B|S4L1DE41||CC350/H1CONTACT|344KVA/275KW|312KVA/250KW|NTA855G1B|CUMMINS(CCECCHINA)|STAMFORDS4L1DE41|CLICKHERE|DOWNLOAD	7		583	583	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2200060447#0	doi-cho	fdk-energy|NTA855G2|HCI444ES||GENSETMODEL|FDKCC350/H1	8	10	583	583	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2200060447#0	ra	fdk-energy|QSL89G30|S4L1DE41||CD344N/H1CONTACT|344KVA/275KW|313KVA/250KW|QSL89G30|CUMMINS(CHINADONGFENG)|STAMFORDS4L1DE41|CLICKHERE|	9		583	583	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2200060447#0	doi-cho	sanq-power|QSL9G5|HCI444D||SQIC330|264/330|240/300|QSL9G5|USA|HCI444D|636|3150|3488|2870×1120×1743|3200×1133×1766	13	5	579	587	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2200060447#0	vao	fdk-energy|QSL9G5|S4L1DD41||GENSETMODEL|FDKCG330/H1		1		587	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2200060447#0	vao	fdk-energy|NTA855G1B|S4L1DE41||GENSETMODEL|FDKCC350/H1		9		583	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2200070865#0	ra	sanq-power|NT855GA|UCDI274J||SQC250|200/250|180/225|NT855GA|UCDI274J|475|2460|4200|3000×1054×1758|4300×1483×2145	11		574	574	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2200070865#0	doi-cho	aosif|QSL9G2|||AC250|180/225|250/200|QSL9G2|56|6L|89|	23	18	508	516	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2200070865#0	ra	xingguang-jiangsu|QSL89G2|||XG220S3E|220|200|CUMMINS|QSL89G2|PDF	29		473	473	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2200070865#0	ra	penlucky|6BTAA89G2|UCI274H1||PLC22060|250|230|6BTAA89G2|UCI274H1|2450*960*1850|3590*1150*2050|VIEW	30		468	468	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2200070865#0	vao	sanq-power|QSL9G2|UCDI274J||SQIC250|200/250|180/225|QSL9G2|USA|UCDI274J|477|2300|3094|3135×1100×1928|3200×1133×1766		11	566	574	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2200070865#0	vao	rise-power|NT855GA|||RCM1801|225|180|250|200|NT855GA|6L|14|<475|39|3000*1050*1750|2450|4300*1480*2140|4200		17	516	516	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2200070865#0	vao	mecca-power|QSL9G2|||MC250C|180|225|200|250|QSL9G2|		30	468	476	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2200082109#0	ra	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|E	1		287		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2200082109#0	ra	fdk-energy|NTA855G1A|S4L1DD41||CC315/H1CONTACT|313KVA/250KW|275KVA/220KW|NTA855G1A|CUMMINS(CCECCHINA)|STAMFORDS4L1DD41|CLICKHERE|DOWNLOAD	12		277	277	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2200082109#0	vao	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1		1		287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2200082109#0	vao	fdk-energy|NTA855G1A|S4L1DD41||GENSETMODEL|FDKCC315/H1		12		277	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2200084263#0	doi-cho	fdk-energy|MTA11G2A|UCDI274K||GENSETMODEL|FDKCC275/H1	16	17	487	487	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2200084263#0	ra	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|E	17		487		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2200084263#0	ra	fdk-energy|QSL89G34|UCDI274K||CD275N/H1CONTACT|275KVA/220KW|250KVA/200KW|QSL89G34|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	24		487	487	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2200084263#0	vao	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD		15	479	487	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2200084263#0	vao	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1		18		487	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2200092179#0	doi-cho	fdk-energy|WP10D238E200|NIANFENGNF274J||W250H1CONTACT|250KVA/200KW|225KVA/180KW|WP10D238E200|WEICHAI(CHINA)|NIANFENGNF274J|CLICKHERE|DOWNLOAD	12	13	271	271	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2200092179#0	doi-cho	fdk-energy|SC9D310D2|NIANFENGNF274J||SC250V2H1CONTACT|250KVA/200KW|225KVA/180KW|SC9D310D2|SHANGCHAI(CHINA)|NIANFENGNF274J|CLICKHERE|DOWNLOAD	13	14	271	271	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2200092179#0	doi-cho	sanq-power|QSL9G2|UCDI274J||SQIC250|200/250|180/225|QSL9G2|USA|UCDI274J|477|2300|3094|3135×1100×1928|3200×1133×1766	18	11	266	274	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2200097596#0	ra	camda-generator|6LTAA89G2|UCDI274K||KDGC220SL|275|220|250|200|6LTAA89G2|UCDI274K|3600×1333×1940	30		487	487	đầu phát có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2200097596#0	vao	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD		30	479	487	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300000242#0	doi-cho	fdk-energy|400623TAG2A|S5L1DH4||GENSETMODEL|FDKP825/H1	11	13	287	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300000242#0	ra	sanq-power|S6R2PTAAC|HCI634G||SQM825|825/660|750/600|S6R2PTAAC|HCI634G|170|5600|12200|3950X1600X2000|6050X2438X2896	12		287	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2300000242#0	ra	rcg-power|6M33G8D3/5|S5L1DH4||RWB750D5S(STAGE3)|750KVA/600KW|825KVA/660KW|6M33G8D3/5|S5L1DH4|PDF	18		247	247	đầu phát có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2300000242#0	ra	kaihua-genset|5006AE23TAG1|||KH600GF|825|660|750|600|5006AE23TAG1|4450×1650X2290|5413	23		165	165	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2300000242#0	ra	agg-fuzhou|12V1600G11F|||M825E5|825/660|750/600|12V1600G11F	29		75	75	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2300000242#0	vao	fdk-energy|S6R2PTAAC|S5L1DH4||GENSETMODEL|FDKM825/H1		4		287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300000242#0	vao	fdk-energy|VTA28G6|S5L1DH41||GENSETMODEL|FDKCG825/H1		5		287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300000242#0	vao	kaihua-genset|12V2000G65|S5L1DH4||MODEL:HC640GF|400V|1500RPM|50HZ		14	287	287	đầu phát có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2300000242#0	vao	rcg-power|S6R2PTAA|S5L1DH4||RJM750D5S|750KVA/600KW|825KVA/660KW|S6R2PTAA|S5L1DH4|PDF		20	231	231	đầu phát có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2300000816#0	ra	fdk-energy|VTA28G6|S5L1DH41||CG825H1CONTACT|825KVA/660KW|750KVA/600KW|VTA28G6|CUMMINS(INDIA)|STAMFORDS5L1DH41|CLICKHERE|DOWNLOAD	4		587	587	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300000816#0	vao	fdk-energy|VTA28G6|S5L1DH41||GENSETMODEL|FDKCG825/H1		4		587	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300094137#0	doi-cho	fdk-energy|6LTAA95G1|HCI444ES||GENSETMODEL|FDKCD344/H1	6	8	283	283	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300094137#0	doi-cho	fdk-energy|2206CE13TAG2|S4L1SE4||GENSETMODEL|FDKP344E/H1	7	9	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300094137#0	ra	fdk-energy|QSL9G5|S4L1DD41||CG330H1CONTACT|330KVA/264KW|300KVA/240KW|QSL9G5|CUMMINS(USA)|STAMFORDS4L1DD41|CLICKHERE|DOWNLOAD	8		279	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300094137#0	doi-cho	sanq-power|QSL9G5|HCI444D||SQIC330|264/330|240/300|QSL9G5|USA|HCI444D|636|3150|3488|2870×1120×1743|3200×1133×1766	9	6	279	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2300094137#0	ra	longkai-power|6LTAA95G1|LK444ES||POWERYOURFUTURE|6LTAA95G1|CUMMINSGENERATOR|PRIMEPOWER:256KW/320KVAGENERATORWILLBEREADYTORUN:“PEACEOF|MODEL|LG260CALTERNATOR|RAT	13		271	271	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2300094137#0	ra	ettes-power|1606AE93TAG5|||EP330|240|300|264|330|1606AE93TAG5|TBA|6L|TBA|2600*1255*1850|2300|	18		229	229	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2300094137#0	vao	fdk-energy|QSL9G5|S4L1DD41||GENSETMODEL|FDKCG330/H1		1		287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300094137#0	vao	longkai-power|6M21G400/5|LSA463L11||LG280BD|308|385|280|350|6M21G400/5|LK444FS|LSA463L11|OP3350*1150*1800|AT4188*1400*2220|		13	270	270	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2300094137#0	vao	penlucky|6LTAA95G1|UCDI274K1||PLC350D60|330|300|6LTAA95G1|UCDI274K1|2500*960*1850|3590*1150*2050|VIEW		15	247	247	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2300100562#1	ra	sanq-power|NT855GA|UCDI274J||SQC250|200/250|180/225|NT855GA|UCDI274J|475|2460|4200|3000×1054×1758|4300×1483×2145	8		281	281	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2300100562#1	ra	koten-power|1206AE70TTAG3|274K||KP250D5|200|250|220|275|1206AE70TTAG3|274K	30		264	264	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2300100562#1	vao	sanq-power|QSL9G2|UCDI274J||SQIC250|200/250|180/225|QSL9G2|USA|UCDI274J|477|2300|3094|3135×1100×1928|3200×1133×1766		5	273	281	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2300100562#1	vao	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J		22	270	270	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2300146729#0	doi-cho	fdk-energy|WP10D320E200|NIANFENGNF314E||W344H1CONTACT|344KVA/275KW|313KVA/250KW|WP10D320E200|WEICHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	17	18	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300146729#0	doi-cho	fdk-energy|YC6MK420LD20|NIANFENGNF314E||Y344V2H1CONTACT|344KVA/275KW|313KVA/250KW|YC6MK420LD20|YUCHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	18	19	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300146729#0	doi-cho	fdk-energy|YC6MK420D30|NIANFENGNF314E||Y344V1H1CONTACT|344KVA/275KW|313KVA/250KW|YC6MK420D30|YUCHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	21	22	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300146729#0	doi-cho	fdk-energy|6ETAA118G32|NIANFENGNF314E||GENSETMODEL|FDKSC344V1/H1	22	23	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300146729#0	doi-cho	sanq-power|QSL9G5|HCI444D||SQIC330|264/330|240/300|QSL9G5|USA|HCI444D|636|3150|3488|2870×1120×1743|3200×1133×1766	23	8	279	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2300158982#0	ra	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|E	3		867		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300158982#0	doi-cho	fdk-energy|6LTAA89G3|UCDI274K||CD275V2/H1CONTACT|275KVA/220KW|250KVA/200KW|6LTAA89G3|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	7	9	867	867	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300158982#0	ra	fdk-energy|NTA855G1|UCDI274K||GENSETMODEL|FDKCC275/H1	8		867	867	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300158982#0	doi-cho	sanq-power|QSL9G3|UCDI274K||SQIC275|220/275|200/250|QSL9G3|USA|UCDI274K|53|2347|3468|3135×1100×1928|3200×1133×1766	10	8	859	867	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2300158982#0	doi-cho	sanq-power|QSL9G5|HCI444D||SQIC330|264/330|240/300|QSL9G5|USA|HCI444D|636|3150|3488|2870×1120×1743|3200×1133×1766	15	14	839	847	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2300158982#0	ra	aosif|QSNTG6|||AC275VII|250/200|275/220|QSNTG6|62|6L|14|	29		721	721	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2300158982#0	ra	longkai-power|QSNTG6|||LG200C|275|220|250|200|QSNTG6|OP3000*1140*1850|AT3988*1400*2250|DOWNLOAD	30		721	721	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2300158982#0	vao	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD		2	859	867	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300158982#0	vao	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1		4		867	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300158982#0	vao	koten-power|NTA855G1|||KC250D5|200|250|220|275|NTA855G1|		29	729	729	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2300158982#0	vao	aosif|QSL9G3|||AC275|250/200|275/220|QSL9G3|59|6L|89|		30	721	729	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2300191244#0	doi-cho	fdk-energy|6LTAA89G3|UCDI274K||CD275V2/H1CONTACT|275KVA/220KW|250KVA/200KW|6LTAA89G3|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	5	7	287	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300191244#0	doi-cho	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD	7	2	279	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300191244#0	doi-cho	sanq-power|QSL9G3|UCDI274K||SQIC275|220/275|200/250|QSL9G3|USA|UCDI274K|53|2347|3468|3135×1100×1928|3200×1133×1766	9	6	279	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2300191244#0	doi-cho	sanq-power|QSL9G5|HCI444D||SQIC330|264/330|240/300|QSL9G5|USA|HCI444D|636|3150|3488|2870×1120×1743|3200×1133×1766	18	16	259	267	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2300192935#0	ra	fdk-energy|S12RPTAC|S6L1DG4||M1375/H1CONTACT|1375KVA/1100KW|1250KVA/1000KW|S12RPTAC|MITSUBISHI(SMESHANGHAI)|STAMFORDS6L1DG4|CLICKHERE|DOWNLOAD	1		587	587	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300192935#0	ra	fdk-energy|S12RPTA2C|S6L1DH4||M1500/H1CONTACT|1500KVA/1200KW|1375KVA/1100KW|S12RPTA2C|MITSUBISHI(SMESHANGHAI)|STAMFORDS6L1DH4|CLICKHERE|DOWNLOAD	5		577	577	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300192935#0	vao	fdk-energy|S12RPTAC|S6L1DG4||GENSETMODEL|FDKM1375/H1		1		587	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300192935#0	vao	fdk-energy|S12RPTA2C|S6L1DH4||GENSETMODEL|FDKM1500/H1		5		577	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300192935#1	ra	fdk-energy|S12RPTAA2C|S7L1DC41||M1650/H1CONTACT|1650KVA/1320KW|1500KVA/1200KW|S12RPTAA2C|MITSUBISHI(SMESHANGHAI)|STAMFORDS7L1DC41|CLICKHERE|DOWNLOAD	4		584	584	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300192935#1	vao	fdk-energy|S12RPTAA2C|S7L1DC41||GENSETMODEL|FDKM1650/H1		4		584	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300194512#0	ra	rcg-power|VTA28G6|S5L1DH4||RC750D5S|750KVA/600KW|825KVA/660KW|VTA28G6|S5L1DH4|PDF	7		247	247	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2300194512#0	vao	fdk-energy|VTA28G6|S5L1DH41||GENSETMODEL|FDKCG825/H1		3		287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300220577#0	doi-cho	fdk-energy|WP10D320E200|NIANFENGNF314E||W344H1CONTACT|344KVA/275KW|313KVA/250KW|WP10D320E200|WEICHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	17	18	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300220577#0	doi-cho	fdk-energy|YC6MK420LD20|NIANFENGNF314E||Y344V2H1CONTACT|344KVA/275KW|313KVA/250KW|YC6MK420LD20|YUCHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	18	19	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300220577#0	doi-cho	fdk-energy|YC6MK420D30|NIANFENGNF314E||Y344V1H1CONTACT|344KVA/275KW|313KVA/250KW|YC6MK420D30|YUCHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	21	22	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300220577#0	doi-cho	fdk-energy|6ETAA118G32|NIANFENGNF314E||GENSETMODEL|FDKSC344V1/H1	22	23	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300220577#0	doi-cho	sanq-power|QSL9G5|HCI444D||SQIC330|264/330|240/300|QSL9G5|USA|HCI444D|636|3150|3488|2870×1120×1743|3200×1133×1766	23	8	279	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2300275764#0	doi-cho	fdk-energy|MTA11G2A|UCDI274K||GENSETMODEL|FDKCC275/H1	4	5	567	567	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300275764#0	ra	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|E	5		567		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300275764#0	ra	fdk-energy|QSL89G34|UCDI274K||CD275N/H1CONTACT|275KVA/220KW|250KVA/200KW|QSL89G34|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	11		567	567	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300275764#0	vao	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD		3	559	567	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300275764#0	vao	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1		6		567	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300346506#0	ra	fdk-energy|NTA855G1A|S4L1DD41||CC315/H1CONTACT|313KVA/250KW|275KVA/220KW|NTA855G1A|CUMMINS(CCECCHINA)|STAMFORDS4L1DD41|CLICKHERE|DOWNLOAD	8		277	277	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2300346506#0	doi-cho	sanq-power|QSL9G5|HCI444D||SQIC330|264/330|240/300|QSL9G5|USA|HCI444D|636|3150|3488|2870×1120×1743|3200×1133×1766	27	19	259	267	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2300346506#0	vao	fdk-energy|NTA855G1A|S4L1DD41||GENSETMODEL|FDKCC315/H1		8		277	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400027592#0	ra	rise-power|S6R2PTAAC|MX6004||D600MG|600|660|S6R2PTAAC|645|6L|2996|MX6004|1083|4050×1660×1900|6040	3		269	269	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400027592#0	vao	fdk-energy|S6R2PTAAC|S5L1DH4||GENSETMODEL|FDKM825/H1		1		287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400030643#0	doi-cho	ade-power|QSL9G5|UCD274K||STANDBYPOWER(ESP)RATING|275KVA/220KW|PRIMEPOWER(PRP)RATING|250KVA/200KW|ENGINE|CUMMINSQSL9G5|ENGINEGOVERNOR|ELECTRONIC|ENGINESPEED|150	3	3	255	263	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400030643#0	ra	comappower|YM6S4LD|||GENERATORMODEL|COMYT250(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|250KVA/200KW|STANDBYPOWER|275KVA/220KW|ENGINEBRAND&MODEL|YTOYM6S4LD	9		229	229	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2400030643#0	ra	ade-power|6M16G6D0/S|||STANDBYPOWER(ESP)RATING|275KVA/220KW|PRIMEPOWER(PRP)RATING|250KVA/200KW|ENGINE|BAUDOUIN6M16G6D0/S|ENGINEGOVERNOR|ELECTRONIC|ENGINESPEED|1	12		214	214	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2400030643#0	doi-cho	cummins-inc|QSL9G5||RATINGS264(330)240(300)	26	25	111	119	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400030643#0	vao	ade-power|QSL9G5|HC4D||STANDBYPOWER(ESP)RATING|330KVA/264KW|PRIMEPOWER(PRP)RATING|300KVA/240KW|ENGINE|CUMMINSQSL9G5|ENGINEGOVERNOR|ELECTRONIC|ENGINESPEED|1500RP		4	226	234	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400030643#0	vao	comappower|1506AE88TAG3|||COM275PE|1100KVA|880KW|250KVA|200KW|1506AE88TAG3|6|COM275PE		10	229	229	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2400104800#0	doi-cho	jcb-power|QSL9G5||503400/230V300240330264081500ECO382L4A	9	5	221	229	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400104800#0	ra	welland-power|DC13320A0261|S4L1DE41||53WS0350C01|352|3|50|SCANIA|DC13320A0261|V|TROP|STAMFORD|S4L1DE41|VIEW	14		190	190	đầu phát có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400104800#0	vao	tecnogen|QSL9G5|||CU330TSX|330|300|378|344|QSL9G5|E|6|8900|258|293|41,5|49,1|T|AUS7310|ACP7320|68|600|390|120|223|3600		16	131	139	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400122312#0	doi-cho	ade-power|QSL9G5|UCD274K||STANDBYPOWER(ESP)RATING|275KVA/220KW|PRIMEPOWER(PRP)RATING|250KVA/200KW|ENGINE|CUMMINSQSL9G5|ENGINEGOVERNOR|ELECTRONIC|ENGINESPEED|150	1	1	455	463	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400122312#0	doi-cho	ade-power|QSL9G5|HC4D||STANDBYPOWER(ESP)RATING|330KVA/264KW|PRIMEPOWER(PRP)RATING|300KVA/240KW|ENGINE|CUMMINSQSL9G5|ENGINEGOVERNOR|ELECTRONIC|ENGINESPEED|1500RP	3	2	426	434	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400122312#0	doi-cho	cummins-inc|QSL9G5||RATINGS264(330)240(300)	27	27	111	119	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400202566#0	ra	fdk-energy|KT38GA|S5L1DH41||CC800/H1CONTACT|800KVA/640KW|725KVA/580KW|KT38GA|CUMMINS(CCECCHINA)|STAMFORDS5L1DH41|CLICKHERE|DOWNLOAD	2		284	284	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400202566#0	ra	fdk-energy|VTA28G6|S5L1DH41||CG825H1CONTACT|825KVA/660KW|750KVA/600KW|VTA28G6|CUMMINS(INDIA)|STAMFORDS5L1DH41|CLICKHERE|DOWNLOAD	4		281	281	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400202566#0	vao	fdk-energy|KT38GA|S5L1DH41||GENSETMODEL|FDKCC800/H1		2		284	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400202566#0	vao	fdk-energy|VTA28G6|S5L1DH41||GENSETMODEL|FDKCG825/H1		4		281	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400216393#0	ra	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|E	3		287		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400216393#0	ra	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J	5		287	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400216393#0	doi-cho	fdk-energy|6LTAA89G3|UCDI274K||CD275V2/H1CONTACT|275KVA/220KW|250KVA/200KW|6LTAA89G3|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	6	7	287	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400216393#0	ra	fdk-energy|NTA855G1|UCDI274K||GENSETMODEL|FDKCC275/H1	7		287	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400216393#0	doi-cho	sanq-power|QSL9G3|UCDI274K||SQIC275|220/275|200/250|QSL9G3|USA|UCDI274K|53|2347|3468|3135×1100×1928|3200×1133×1766	9	6	279	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400216393#0	vao	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD		2	279	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400216393#0	vao	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1		4		287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400216393#0	vao	sanq-power|NTA855G1A|HCI444D|MODEL:SQC315(S)		10	277	277	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400258597#0	ra	sanq-power|NT855GA|UCDI274J||SQC250|200/250|180/225|NT855GA|UCDI274J|475|2460|4200|3000×1054×1758|4300×1483×2145	11		574	574	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400258597#0	doi-cho	aosif|QSL9G2|||AC250|180/225|250/200|QSL9G2|56|6L|89|	23	18	508	516	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400258597#0	ra	xingguang-jiangsu|QSL89G2|||XG220S3E|220|200|CUMMINS|QSL89G2|PDF	29		473	473	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2400258597#0	ra	penlucky|6BTAA89G2|UCI274H1||PLC22060|250|230|6BTAA89G2|UCI274H1|2450*960*1850|3590*1150*2050|VIEW	30		468	468	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2400258597#0	vao	sanq-power|QSL9G2|UCDI274J||SQIC250|200/250|180/225|QSL9G2|USA|UCDI274J|477|2300|3094|3135×1100×1928|3200×1133×1766		11	566	574	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400258597#0	vao	rise-power|NT855GA|||RCM1801|225|180|250|200|NT855GA|6L|14|<475|39|3000*1050*1750|2450|4300*1480*2140|4200		17	516	516	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400258597#0	vao	mecca-power|QSL9G2|||MC250C|180|225|200|250|QSL9G2|		30	468	476	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400285076#0	ra	fdk-energy|QSL89G2|UCI274H||CD220EV2/H1CONTACT|220KVA/176KW|200KVA/160KW|QSL89G2|CUMMINS(CHINADONGFENG)|STAMFORDUCI274H|CLICKHERE|	8		271	271	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400285076#0	doi-cho	sanq-power|QSL9G2|UCDI274J||SQIC250|200/250|180/225|QSL9G2|USA|UCDI274J|477|2300|3094|3135×1100×1928|3200×1133×1766	12	8	266	274	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400285076#0	vao	fdk-energy|QSL9G2|UCDI274J||CG250H1CONTACT|250KVA/200KW|225KVA/180KW|QSL9G2|CUMMINS(USA)|STAMFORDUCDI274J|CLICKHERE|DOWNLOAD		7	266	274	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400298819#0	ra	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|E	1		287		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400298819#0	ra	fdk-energy|NTA855G1A|S4L1DD41||CC315/H1CONTACT|313KVA/250KW|275KVA/220KW|NTA855G1A|CUMMINS(CCECCHINA)|STAMFORDS4L1DD41|CLICKHERE|DOWNLOAD	8		277	277	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400298819#0	vao	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1		1		287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400298819#0	vao	fdk-energy|NTA855G1A|S4L1DD41||GENSETMODEL|FDKCC315/H1		8		277	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400367398#0	doi-cho	ade-power|QSL9G5|UCD274K||STANDBYPOWER(ESP)RATING|275KVA/220KW|PRIMEPOWER(PRP)RATING|250KVA/200KW|ENGINE|CUMMINSQSL9G5|ENGINEGOVERNOR|ELECTRONIC|ENGINESPEED|150	3	3	455	463	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400367398#0	doi-cho	ade-power|QSL9G5|HC4D||STANDBYPOWER(ESP)RATING|330KVA/264KW|PRIMEPOWER(PRP)RATING|300KVA/240KW|ENGINE|CUMMINSQSL9G5|ENGINEGOVERNOR|ELECTRONIC|ENGINESPEED|1500RP	10	4	426	434	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400367398#0	doi-cho	cps-generators|QSL9G3||AC250S250KVA3PHCANOPIEDDIESELGENERATORPOWEREDBYCUMMINSQSL9G3	11	11	421	429	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400367398#0	doi-cho	jcb-power|QSL9G5||503400/230V300240330264081500ECO382L4A	18	17	401	409	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400367398#0	doi-cho	welland-power|QSL9G3|UCDI274K1||53WC0275A00|275|3|50|CUMMINS|QSL9G3|IIIA|TROP|STAMFORD|UCDI274K1|VIEW	24	23	189	197	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400371783#0	doi-cho	ade-power|QSL9G5|HC4D||STANDBYPOWER(ESP)RATING|330KVA/264KW|PRIMEPOWER(PRP)RATING|300KVA/240KW|ENGINE|CUMMINSQSL9G5|ENGINEGOVERNOR|ELECTRONIC|ENGINESPEED|1500RP	1	1	246	254	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400371783#0	doi-cho	cummins-inc|QSL9G5||RATINGS264(330)240(300)	21	16	131	139	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400371783#0	doi-cho	younes-bros|QSL9G5|||CUMMINS|QSL9G550|||300KVA||50HZ|DIESEL|NEW|0	26	23	116	124	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400389666#0	doi-cho	fdk-energy|WP10D320E200|NIANFENGNF314E||W344H1CONTACT|344KVA/275KW|313KVA/250KW|WP10D320E200|WEICHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	17	18	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400389666#0	doi-cho	fdk-energy|YC6MK420LD20|NIANFENGNF314E||Y344V2H1CONTACT|344KVA/275KW|313KVA/250KW|YC6MK420LD20|YUCHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	18	19	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400389666#0	doi-cho	fdk-energy|YC6MK420D30|NIANFENGNF314E||Y344V1H1CONTACT|344KVA/275KW|313KVA/250KW|YC6MK420D30|YUCHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	21	22	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400389666#0	doi-cho	fdk-energy|6ETAA118G32|NIANFENGNF314E||GENSETMODEL|FDKSC344V1/H1	22	23	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400389666#0	doi-cho	sanq-power|QSL9G5|HCI444D||SQIC330|264/330|240/300|QSL9G5|USA|HCI444D|636|3150|3488|2870×1120×1743|3200×1133×1766	23	8	279	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400429887#0	ra	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|E	4		287		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400429887#0	doi-cho	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD	15	3	279	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400429887#0	vao	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J		8	287	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400432065#0	doi-cho	fdk-energy|MTA11G2A|UCDI274K||GENSETMODEL|FDKCC275/H1	3	4	867	867	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400432065#0	ra	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|E	4		867		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400432065#0	ra	fdk-energy|QSL89G34|UCDI274K||CD275N/H1CONTACT|275KVA/220KW|250KVA/200KW|QSL89G34|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	8		867	867	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400432065#0	doi-cho	sanq-power|QSL9G3|UCDI274K||SQIC275|220/275|200/250|QSL9G3|USA|UCDI274K|53|2347|3468|3135×1100×1928|3200×1133×1766	12	11	859	867	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400432065#0	vao	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD		2	859	867	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400432065#0	vao	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1		5		867	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400439995#0	ra	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|E	1		287		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400439995#0	ra	fdk-energy|NTA855G1A|S4L1DD41||CC315/H1CONTACT|313KVA/250KW|275KVA/220KW|NTA855G1A|CUMMINS(CCECCHINA)|STAMFORDS4L1DD41|CLICKHERE|DOWNLOAD	8		277	277	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400439995#0	vao	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1		1		287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400439995#0	vao	fdk-energy|NTA855G1A|S4L1DD41||GENSETMODEL|FDKCC315/H1		8		277	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400448320#1	doi-cho	ade-power|QSL9G5|HC4D||STANDBYPOWER(ESP)RATING|330KVA/264KW|PRIMEPOWER(PRP)RATING|300KVA/240KW|ENGINE|CUMMINSQSL9G5|ENGINEGOVERNOR|ELECTRONIC|ENGINESPEED|1500RP	1	1	246	254	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400448320#1	doi-cho	cummins-inc|QSL9G5||RATINGS264(330)240(300)	10	9	131	139	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400448320#1	doi-cho	younes-bros|QSL9G5|||CUMMINS|QSL9G550|||300KVA||50HZ|DIESEL|NEW|0	13	13	116	124	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400484488#0	doi-cho	ade-power|QSL9G5|HC4D||STANDBYPOWER(ESP)RATING|330KVA/264KW|PRIMEPOWER(PRP)RATING|300KVA/240KW|ENGINE|CUMMINSQSL9G5|ENGINEGOVERNOR|ELECTRONIC|ENGINESPEED|1500RP	4	4	246	254	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400484488#0	doi-cho	cummins-inc|QSL9G5||RATINGS264(330)240(300)	25	20	131	139	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400484488#0	ra	fg-wilson|2206AE13TAG2|||MINIMUMRATING|350KVA/280KW	30		122	122	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2400484488#0	vao	younes-bros|QSL9G5|||CUMMINS|QSL9G550|||300KVA||50HZ|DIESEL|NEW|0		27	116	124	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400491226#0	doi-cho	sanq-power|QSL9G2|UCDI274J||SQIC250|200/250|180/225|QSL9G2|USA|UCDI274J|477|2300|3094|3135×1100×1928|3200×1133×1766	11	9	266	274	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400496799#1	doi-cho	ade-power|QSL9G5|UCD274K||STANDBYPOWER(ESP)RATING|275KVA/220KW|PRIMEPOWER(PRP)RATING|250KVA/200KW|ENGINE|CUMMINSQSL9G5|ENGINEGOVERNOR|ELECTRONIC|ENGINESPEED|150	1	1	255	263	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400496799#1	doi-cho	ade-power|QSL9G5|HC4D||STANDBYPOWER(ESP)RATING|330KVA/264KW|PRIMEPOWER(PRP)RATING|300KVA/240KW|ENGINE|CUMMINSQSL9G5|ENGINEGOVERNOR|ELECTRONIC|ENGINESPEED|1500RP	2	2	226	234	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400496799#1	doi-cho	cummins-inc|QSL9G5||RATINGS264(330)240(300)	6	6	111	119	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400496799#1	doi-cho	cps-generators|QSL9G3||AC250S250KVA3PHCANOPIEDDIESELGENERATORPOWEREDBYCUMMINSQSL9G3	19	19	221	229	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400496799#1	doi-cho	welland-power|QSL9G3|UCDI274K1||53WC0275A00|275|3|50|CUMMINS|QSL9G3|IIIA|TROP|STAMFORD|UCDI274K1|VIEW	26	26	189	197	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400509473#0	ra	sanq-power|1506AE88TAG2|UCDI274J||SQP250|200/250|180/225|1506AE88TAG2|UCDI274J|USA|2760|4500|3000×1200×2000|4100×1490×2000	16		274	274	đầu phát có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400509473#0	doi-cho	fdk-energy|QSL9G2|UCDI274J||CG250H1CONTACT|250KVA/200KW|225KVA/180KW|QSL9G2|CUMMINS(USA)|STAMFORDUCDI274J|CLICKHERE|DOWNLOAD	20	15	266	274	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400509473#0	ra	rcg-power|6M12G6D3/5|TALA46C||RWB230D5S(STAGE3)|230KVA/184KW|250KVA/200KW|6M12G6D3/5|TALA46C|PDF	24		232	232	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2400509473#0	vao	sanq-power|QSL9G2|UCDI274J||SQIC250|200/250|180/225|QSL9G2|USA|UCDI274J|477|2300|3094|3135×1100×1928|3200×1133×1766		17	266	274	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2400509473#0	vao	tecgen-fujian|1206AE70TTAG2|UCI274J||MODELNUMBER|TG248PS|POWEROUTPUT|180KW/225KVA|NOISELEVEL|≤68DB(A)|FREQUENCY|50HZ|PROTECTIONSYSTEM|OVERLOAD|COOLINGSYSTEM|WAT		21	268	268	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2400589278#0	doi-cho	fdk-energy|WP10D320E200|NIANFENGNF314E||W344H1CONTACT|344KVA/275KW|313KVA/250KW|WP10D320E200|WEICHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	17	18	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400589278#0	doi-cho	fdk-energy|YC6MK420LD20|NIANFENGNF314E||Y344V2H1CONTACT|344KVA/275KW|313KVA/250KW|YC6MK420LD20|YUCHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	18	19	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400589278#0	doi-cho	fdk-energy|YC6MK420D30|NIANFENGNF314E||Y344V1H1CONTACT|344KVA/275KW|313KVA/250KW|YC6MK420D30|YUCHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	21	22	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400589278#0	doi-cho	fdk-energy|6ETAA118G32|NIANFENGNF314E||GENSETMODEL|FDKSC344V1/H1	22	23	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2400589278#0	doi-cho	sanq-power|QSL9G5|HCI444D||SQIC330|264/330|240/300|QSL9G5|USA|HCI444D|636|3150|3488|2870×1120×1743|3200×1133×1766	23	8	279	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2500065864#0	ra	fdk-energy|S12RPTAA2C|S7L1DC41||M1650/H1CONTACT|1650KVA/1320KW|1500KVA/1200KW|S12RPTAA2C|MITSUBISHI(SMESHANGHAI)|STAMFORDS7L1DC41|CLICKHERE|DOWNLOAD	24		284	284	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500065864#0	vao	fdk-energy|S12RPTAA2C|S7L1DC41||GENSETMODEL|FDKM1650/H1		24		284	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500114642#2	doi-cho	fdk-energy|MTA11G2A|UCDI274K||GENSETMODEL|FDKCC275/H1	7	8	787	787	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500114642#2	ra	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|E	8		787		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500114642#2	ra	fdk-energy|QSL89G34|UCDI274K||CD275N/H1CONTACT|275KVA/220KW|250KVA/200KW|QSL89G34|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	9		787	787	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500114642#2	doi-cho	sanq-power|QSL9G3|UCDI274K||SQIC275|220/275|200/250|QSL9G3|USA|UCDI274K|53|2347|3468|3135×1100×1928|3200×1133×1766	16	12	779	787	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2500114642#2	vao	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD		7	779	787	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500114642#2	vao	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1		9		787	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500129189#0	ra	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|E	3		287		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500129189#0	doi-cho	fdk-energy|SC9D340D2|NIANFENGNF274K||SC275V2H1CONTACT|275KVA/220KW|250KVA/200KW|SC9D340D2|SHANGCHAI(CHINA)|NIANFENGNF274K|CLICKHERE|DOWNLOAD	6	7	284	284	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500129189#0	doi-cho	fdk-energy|6DTAA89G33|NIANFENGNF274K||SC275V1H1CONTACT|275KVA/220KW|250KVA/200KW|6DTAA89G33|SHANGCHAI(CHINA)|NIANFENGNF274K|CLICKHERE|DOWNLOAD	7	8	284	284	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500129189#0	doi-cho	sanq-power|QSL9G3|UCDI274K||SQIC275|220/275|200/250|QSL9G3|USA|UCDI274K|53|2347|3468|3135×1100×1928|3200×1133×1766	11	6	279	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2500129189#0	vao	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD		2	279	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500198948#0	doi-cho	fdk-energy|MTA11G2A|UCDI274K||GENSETMODEL|FDKCC275/H1	3	4	287	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500198948#0	ra	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|E	4		287		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500198948#0	ra	fdk-energy|QSL89G34|UCDI274K||CD275N/H1CONTACT|275KVA/220KW|250KVA/200KW|QSL89G34|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	6		287	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500198948#0	doi-cho	sanq-power|QSL9G3|UCDI274K||SQIC275|220/275|200/250|QSL9G3|USA|UCDI274K|53|2347|3468|3135×1100×1928|3200×1133×1766	17	10	279	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2500198948#0	vao	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD		2	279	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500198948#0	vao	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1		5		287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500206907#0	ra	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|E	3		287		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500206907#0	ra	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J	5		287	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2500206907#0	ra	fdk-energy|6LTAA89G3|UCDI274K||CD275V2/H1CONTACT|275KVA/220KW|250KVA/200KW|6LTAA89G3|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	6		287	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500206907#0	doi-cho	sanq-power|QSL9G3|UCDI274K||SQIC275|220/275|200/250|QSL9G3|USA|UCDI274K|53|2347|3468|3135×1100×1928|3200×1133×1766	9	6	279	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2500206907#0	vao	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD		2	279	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500206907#0	vao	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1		4		287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500206907#0	vao	stone-power|NTA855G1A|HCI444D||SC288E5|250|230|313|288|NTA855G1A|HCI444D|MP2304|WHI4D		11	272	272	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2500235727#0	ra	sanq-power|NT855GA|UCDI274J||SQC250|200/250|180/225|NT855GA|UCDI274J|475|2460|4200|3000×1054×1758|4300×1483×2145	8		285	285	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2500235727#0	ra	wintpower|CA6DL227D|UCD274J||WTFA250|180/225|200/250|CA6DL227D|UCD274J|TALA46C|WT274G180	30		267	267	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2500235727#0	vao	sanq-power|QSL9G2|UCDI274J||SQIC250|200/250|180/225|QSL9G2|USA|UCDI274J|477|2300|3094|3135×1100×1928|3200×1133×1766		5	277	285	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2500235727#0	vao	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J		21	273	273	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2500344830#0	ra	fdk-energy|S12RPTAA2C|S7L1DC41||M1650/H1CONTACT|1650KVA/1320KW|1500KVA/1200KW|S12RPTAA2C|MITSUBISHI(SMESHANGHAI)|STAMFORDS7L1DC41|CLICKHERE|DOWNLOAD	21		284	284	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500344830#0	vao	fdk-energy|S12RPTAA2C|S7L1DC41||GENSETMODEL|FDKM1650/H1		21		284	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500393358#1	doi-cho	fdk-energy|WP10D320E200|NIANFENGNF314E||W344H1CONTACT|344KVA/275KW|313KVA/250KW|WP10D320E200|WEICHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	17	18	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500393358#1	doi-cho	fdk-energy|YC6MK420LD20|NIANFENGNF314E||Y344V2H1CONTACT|344KVA/275KW|313KVA/250KW|YC6MK420LD20|YUCHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	18	19	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500393358#1	doi-cho	fdk-energy|YC6MK420D30|NIANFENGNF314E||Y344V1H1CONTACT|344KVA/275KW|313KVA/250KW|YC6MK420D30|YUCHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	21	22	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500393358#1	doi-cho	fdk-energy|6ETAA118G32|NIANFENGNF314E||GENSETMODEL|FDKSC344V1/H1	22	23	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500393358#1	doi-cho	sanq-power|QSL9G5|HCI444D||SQIC330|264/330|240/300|QSL9G5|USA|HCI444D|636|3150|3488|2870×1120×1743|3200×1133×1766	23	8	279	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2500395874#0	doi-cho	fdk-energy|WP10D320E200|NIANFENGNF314E||W344H1CONTACT|344KVA/275KW|313KVA/250KW|WP10D320E200|WEICHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	17	18	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500395874#0	doi-cho	fdk-energy|YC6MK420LD20|NIANFENGNF314E||Y344V2H1CONTACT|344KVA/275KW|313KVA/250KW|YC6MK420LD20|YUCHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	18	19	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500395874#0	doi-cho	fdk-energy|YC6MK420D30|NIANFENGNF314E||Y344V1H1CONTACT|344KVA/275KW|313KVA/250KW|YC6MK420D30|YUCHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	21	22	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500395874#0	doi-cho	fdk-energy|6ETAA118G32|NIANFENGNF314E||GENSETMODEL|FDKSC344V1/H1	22	23	280	280	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500395874#0	doi-cho	sanq-power|QSL9G5|HCI444D||SQIC330|264/330|240/300|QSL9G5|USA|HCI444D|636|3150|3488|2870×1120×1743|3200×1133×1766	23	8	279	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2500410852#0	doi-cho	fdk-energy|MTA11G2A|UCDI274K||GENSETMODEL|FDKCC275/H1	4	5	287	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500410852#0	ra	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|E	5		287		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500410852#0	ra	fdk-energy|QSL89G34|UCDI274K||CD275N/H1CONTACT|275KVA/220KW|250KVA/200KW|QSL89G34|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	12		287	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500410852#0	vao	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD		3	279	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500410852#0	vao	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1		6		287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500438703#0	ra	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|E	4		287		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500438703#0	doi-cho	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD	14	3	279	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500438703#0	doi-cho	sanq-power|QSL9G3|UCDI274K||SQIC275|220/275|200/250|QSL9G3|USA|UCDI274K|53|2347|3468|3135×1100×1928|3200×1133×1766	15	14	279	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2500438703#0	ra	fdk-energy|NTA855G1A|S4L1DD41|CUMMINSMODEL:NT855G1AGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC315/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|220KW/275KV	16		277		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500438703#0	vao	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J		8	287	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2500438703#0	vao	fdk-energy|6LTAA95G3|S4L1DD4||GENSETMODEL|FDKCD313/H1		16	274	274	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500533266#1	ra	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|E	4		367		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500533266#1	doi-cho	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD	16	3	359	367	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500533266#1	vao	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J		8	367	367	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2500569560#0	ra	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|E	1		287		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500569560#0	ra	fdk-energy|NTA855G1A|S4L1DD41||CC315/H1CONTACT|313KVA/250KW|275KVA/220KW|NTA855G1A|CUMMINS(CCECCHINA)|STAMFORDS4L1DD41|CLICKHERE|DOWNLOAD	9		277	277	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500569560#0	vao	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1		1		287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500569560#0	vao	fdk-energy|NTA855G1A|S4L1DD41||GENSETMODEL|FDKCC315/H1		9		277	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2500570880#0	doi-cho	ade-power|QSL9G5|UCD274K||STANDBYPOWER(ESP)RATING|275KVA/220KW|PRIMEPOWER(PRP)RATING|250KVA/200KW|ENGINE|CUMMINSQSL9G5|ENGINEGOVERNOR|ELECTRONIC|ENGINESPEED|150	1	1	255	263	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2500570880#0	doi-cho	ade-power|QSL9G5|HC4D||STANDBYPOWER(ESP)RATING|330KVA/264KW|PRIMEPOWER(PRP)RATING|300KVA/240KW|ENGINE|CUMMINSQSL9G5|ENGINEGOVERNOR|ELECTRONIC|ENGINESPEED|1500RP	2	2	226	234	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2500570880#0	doi-cho	cummins-inc|QSL9G5||RATINGS264(330)240(300)	7	7	111	119	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2500570880#0	doi-cho	cps-generators|QSL9G3||AC250S250KVA3PHCANOPIEDDIESELGENERATORPOWEREDBYCUMMINSQSL9G3	23	22	221	229	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2500570880#0	doi-cho	welland-power|QSL9G3|UCDI274K1||53WC0275A00|275|3|50|CUMMINS|QSL9G3|IIIA|TROP|STAMFORD|UCDI274K1|VIEW	30	29	189	197	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2600072892#0	ra	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|E	3		287		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2600072892#0	ra	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J	5		287	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2600072892#0	ra	fdk-energy|6LTAA89G3|UCDI274K||CD275V2/H1CONTACT|275KVA/220KW|250KVA/200KW|6LTAA89G3|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	6		287	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2600072892#0	doi-cho	sanq-power|QSL9G3|UCDI274K||SQIC275|220/275|200/250|QSL9G3|USA|UCDI274K|53|2347|3468|3135×1100×1928|3200×1133×1766	9	6	279	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2600072892#0	vao	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD		2	279	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2600072892#0	vao	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1		4		287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2600072892#0	vao	stone-power|NTA855G1A|HCI444D||SC288E5|250|230|313|288|NTA855G1A|HCI444D|MP2304|WHI4D		11	272	272	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2600219527#1	ra	sanq-power|NT855GA|UCDI274J||SQC250|200/250|180/225|NT855GA|UCDI274J|475|2460|4200|3000×1054×1758|4300×1483×2145	8		287	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2600219527#1	ra	koten-power|1206AE70TTAG3|274K||KP250D5|200|250|220|275|1206AE70TTAG3|274K	30		270	270	bị đẩy / lấp chỗ (cùng điểm) do dòng fdk / dòng có tờ 2026 đổi trong lượt
+top30	IB2600219527#1	vao	sanq-power|QSL9G2|UCDI274J||SQIC250|200/250|180/225|QSL9G2|USA|UCDI274J|477|2300|3094|3135×1100×1928|3200×1133×1766		5	279	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2600219527#1	vao	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J		22	276	276	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2600327799#2	doi-cho	cummins-inc|QSL9G5||RATINGS264(330)240(300)	1	1	131	139	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2600327799#2	doi-cho	jcb-power|QSL9G5||503400/230V300240330264081500ECO382L4A	11	9	221	229	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2600327799#2	doi-cho	welland-power|QSL9G5|S4L1DD41||53WC0330A00|340|3|50|CUMMINS|QSL9G5|NONE|TROP|STAMFORD|S4L1DD41|VIEW	16	16	186	194	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2600470479#0	ra	fdk-energy|NT855GA|UCDI274K|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DATA|GENSETMODEL|FDKCC275/H1|ENGINEMAKE|CUMMINS|PRIMEPOWER|200KW/250KVA|E	3		287		dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2600470479#0	ra	stone-power|NT855GA|UCI274H||SC250E6|220|200|275|250|NT855GA|UCI274H|MP1604|WHI274J	5		287	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2600470479#0	ra	fdk-energy|6LTAA89G3|UCDI274K||CD275V2/H1CONTACT|275KVA/220KW|250KVA/200KW|6LTAA89G3|CUMMINS(CHINADONGFENG)|STAMFORDUCDI274K|CLICKHERE|	6		287	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2600470479#0	doi-cho	sanq-power|QSL9G3|UCDI274K||SQIC275|220/275|200/250|QSL9G3|USA|UCDI274K|53|2347|3468|3135×1100×1928|3200×1133×1766	9	6	279	287	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+top30	IB2600470479#0	vao	fdk-energy|QSL9G3|UCDI274K||CG275H1CONTACT|275KVA/220KW|250KVA/200KW|QSL9G3|CUMMINS(USA)|STAMFORDUCDI274K|CLICKHERE|DOWNLOAD		2	279	287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2600470479#0	vao	fdk-energy|NT855GA|UCDI274K||GENSETMODEL|FDKCC275/H1		4		287	dòng fdk (tên ghép / tờ 2026 mới / một chỗ)
+top30	IB2600470479#0	vao	stone-power|NTA855G1A|HCI444D||SC288E5|250|230|313|288|NTA855G1A|HCI444D|MP2304|WHI4D		11	272	272	động cơ có tờ fdk 2026 mới (số / phiếu đổi)
+chay-lai-ngoai-pham-vi	MAT	1026	Datasheet: Download	https://fdkenergy.com/wp-content/uploads/2026/03/CG688-H1-VTA28-G5.pdf
+chay-lai-ngoai-pham-vi	MAT	1041	Datasheet: Download	https://fdkenergy.com/wp-content/uploads/2026/03/CG2063EV1-H1-QSK60-G3.pdf
+chay-lai-ngoai-pham-vi	MAT	1049	Datasheet: Download	https://www.fudiankang.com/cdn/shop/files/CC250-H1_NT855GA.pdf
+chay-lai-ngoai-pham-vi	MAT	1097	Datasheet: Download	https://fdkenergy.com/wp-content/uploads/2026/03/P450E-H1.pdf
+chay-lai-ngoai-pham-vi	MAT	1099	Datasheet: Download	https://fdkenergy.com/wp-content/uploads/2026/03/P550E-H1.pdf
+chay-lai-ngoai-pham-vi	MAT	1200	Datasheet: FDK-CD313/H1	https://www.fudiankang.com/cdn/shop/files/CD313H1_6LTAA9.5-G3.pdf
+chay-lai-ngoai-pham-vi	MAT	1201	Datasheet: FDK-CD450EH1	https://www.fudiankang.com/cdn/shop/files/CD450EH1_QSZ13-G7.pdf
+chay-lai-ngoai-pham-vi	DOI_CHU	1034	Datasheet: FDK-CG1250E/H1 → Datasheet: FDK-CG1250E/H1	https://fdkenergy.com/wp-content/uploads/2026/03/CG1250E-H1-QSK38-G2.pdf
+chay-lai-ngoai-pham-vi	DOI_CHU	1042	Datasheet: FDK-CG2063EV2/H1 → Datasheet: FDK-CG2063EV2/H1	https://fdkenergy.com/wp-content/uploads/2026/03/CG2063EV2-H1-QSK60-G7.pdf
+chay-lai-ngoai-pham-vi	DOI_CHU	1043	Datasheet: FDK-CG2200E/H1 → Datasheet: FDK-CG2200E/H1	https://fdkenergy.com/wp-content/uploads/2026/03/CG2200E-H1-QSK60-G4.pdf
+chay-lai-ngoai-pham-vi	DOI_CHU	1044	Datasheet: FDK-CG2500EV1/H1 → Datasheet: FDK-CG2500EV1/H1	https://fdkenergy.com/wp-content/uploads/2026/03/CG2500EV1-H1-QSK60-G8.pdf
+chay-lai-ngoai-pham-vi	DOI_CHU	1048	Datasheet: FDK-CG3000E/H1 → Datasheet: FDK-CG3000E/H1	https://fdkenergy.com/wp-content/uploads/2026/03/CG3000E-H1-QSK78-G9.pdf
+chay-lai-ngoai-pham-vi	DOI_CHU	1324	Datasheet: FDK-CG1250/H1 → Datasheet: FDK-CG1250/H1	https://fdkenergy.com/wp-content/uploads/2021/07/CG1250-H1-QSK38-G2.pdf
+chay-lai-ngoai-pham-vi	DOI_CHU	1327	Datasheet: FDK-CG2250/H1 → Datasheet: FDK-CG2250/H1	https://fdkenergy.com/wp-content/uploads/2021/07/CG2250-H1-QSK60-G4.pdf
+chay-lai-ngoai-pham-vi	DOI_CHU	1328	Datasheet: FDK-CG2500/H1 → Datasheet: FDK-CG2500/H1	https://fdkenergy.com/wp-content/uploads/2021/07/CG2500-H1-QSK60-G8.pdf
+chay-lai-ngoai-pham-vi	DOI_CHU	1332	Datasheet: FDK-CG3000/H1 → Datasheet: FDK-CG3000/H1	https://fdkenergy.com/wp-content/uploads/2021/07/CG3000-H1-QSK78-G9.pdf
+22-to-cu-moi	1020	genset	FDK-CG250/H1	CG250-H1	doi
+22-to-cu-moi	1020	power.rated.kW	35		mat
+22-to-cu-moi	1020	engPower	204/1500	204/1500 | 231/1500	doi
+22-to-cu-moi	1020	start		DC24V	them
+22-to-cu-moi	1020	coolant		11	them
+22-to-cu-moi	1020	pf		0.8	them
+22-to-cu-moi	1020	controller		DSE7320	them
+22-to-cu-moi	1021	genset	FDK-CG275/H1	CG275-H1	doi
+22-to-cu-moi	1021	power.rated.kW	26		mat
+22-to-cu-moi	1021	engPower	227/1500	227/1500 | 257/1500	doi
+22-to-cu-moi	1021	start		DC24V	them
+22-to-cu-moi	1021	coolant		11	them
+22-to-cu-moi	1021	pf		0.8	them
+22-to-cu-moi	1021	controller		DSE7320	them
+22-to-cu-moi	1022	genset	FDK-CG330/H1	CG330-H1	doi
+22-to-cu-moi	1022	power.rated.kW	26		mat
+22-to-cu-moi	1022	engPower	268/1500	268/1500 | 310/1500	doi
+22-to-cu-moi	1022	disp		8.8L	them
+22-to-cu-moi	1022	start		DC24V	them
+22-to-cu-moi	1022	coolant		11	them
+22-to-cu-moi	1022	pf		0.8	them
+22-to-cu-moi	1022	controller		DSE7320	them
+22-to-cu-moi	1027	genset	FDK-CG825/H1	CG825-H1	doi
+22-to-cu-moi	1027	power.rated.kW	58		mat
+22-to-cu-moi	1027	disp		28L	them
+22-to-cu-moi	1027	start		DC24V	them
+22-to-cu-moi	1027	coolant		80	them
+22-to-cu-moi	1027	pf		0.8	them
+22-to-cu-moi	1027	controller		DSE7320	them
+22-to-cu-moi	1035	genset	FDK-CG1375/H1	CG1375-H1	doi
+22-to-cu-moi	1035	power.rated.kW	116		mat
+22-to-cu-moi	1035	engPower	1150kw/1500	1150kw/1500 | 1227kw/1500	doi
+22-to-cu-moi	1035	disp		50.3L	them
+22-to-cu-moi	1035	start		DC24V	them
+22-to-cu-moi	1035	coolant		161	them
+22-to-cu-moi	1035	pf		0.8	them
+22-to-cu-moi	1035	controller		DSE7320	them
+22-to-cu-moi	1037	genset	FDK-CG1500/H1	CG1500-H1	doi
+22-to-cu-moi	1037	power.rated.kW	116		mat
+22-to-cu-moi	1037	engPower	1200kw/1500	1200kw/1500 | 1429kw/1500	doi
+22-to-cu-moi	1037	disp		50.3L	them
+22-to-cu-moi	1037	start		DC24V	them
+22-to-cu-moi	1037	coolant		140	them
+22-to-cu-moi	1037	pf		0.8	them
+22-to-cu-moi	1037	controller		DSE7320	them
+22-to-cu-moi	1038	genset	FDK-CG1650/H1	CG1650-H1	doi
+22-to-cu-moi	1038	power.rated.kW	116		mat
+22-to-cu-moi	1038	engPower	1287kw/1500	1287kw/1500 | 1429kw/1500	doi
+22-to-cu-moi	1038	disp		50.3L	them
+22-to-cu-moi	1038	start		DC24V	them
+22-to-cu-moi	1038	coolant		165	them
+22-to-cu-moi	1038	pf		0.8	them
+22-to-cu-moi	1038	controller		DSE7320	them
+22-to-cu-moi	1050	power.rated.kW	22		mat
+22-to-cu-moi	1050	engPower	231/1500	231/1500 | 254/1500	doi
+22-to-cu-moi	1050	disp		14L	them
+22-to-cu-moi	1050	start		DC24V	them
+22-to-cu-moi	1050	coolant		20.8L	them
+22-to-cu-moi	1050	pf		0.8	them
+22-to-cu-moi	1050	controller		DSE7320	them
+22-to-cu-moi	1051	genset	FDK-CC315/H1	CC315/H1	doi
+22-to-cu-moi	1051	power.rated.kW	22		mat
+22-to-cu-moi	1051	engPower	261/1500	261/1500 | 291/1500	doi
+22-to-cu-moi	1051	disp		14L	them
+22-to-cu-moi	1051	start		DC24V	them
+22-to-cu-moi	1051	coolant		20.8L	them
+22-to-cu-moi	1051	pf		0.8	them
+22-to-cu-moi	1051	controller		DSE7320	them
+22-to-cu-moi	1052	genset	FDK-CC350/H1	CC350/H1	doi
+22-to-cu-moi	1052	power.rated.kW	22		mat
+22-to-cu-moi	1052	engPower	284/1500	284/1500 | 321/1500	doi
+22-to-cu-moi	1052	disp		14L	them
+22-to-cu-moi	1052	start		DC24V	them
+22-to-cu-moi	1052	coolant		20.8L	them
+22-to-cu-moi	1052	pf		0.8	them
+22-to-cu-moi	1052	controller		DSE7320	them
+22-to-cu-moi	1059	genset	FDK-CC500/H1	CC500/H1	doi
+22-to-cu-moi	1059	power.rated.kW	45		mat
+22-to-cu-moi	1059	engPower	403/1500	403/1500 | 448/1500	doi
+22-to-cu-moi	1059	disp		18.9L	them
+22-to-cu-moi	1059	start		DC24V	them
+22-to-cu-moi	1059	coolant		30L	them
+22-to-cu-moi	1059	pf		0.8	them
+22-to-cu-moi	1059	controller		DSE7320	them
+22-to-cu-moi	1067	genset	FDK-CC800/H1	CC800/H1	doi
+22-to-cu-moi	1067	power.rated.kW	86		mat
+22-to-cu-moi	1067	engPower	664kw/1500	664kw/1500 | 731kw/1500	doi
+22-to-cu-moi	1067	disp		37.8L	them
+22-to-cu-moi	1067	start		DC24V	them
+22-to-cu-moi	1067	coolant		118	them
+22-to-cu-moi	1067	pf		0.8	them
+22-to-cu-moi	1067	controller		DSE7320	them
+22-to-cu-moi	1072	genset	FDK-CC1250/H1	CC1250/H1	doi
+22-to-cu-moi	1072	power.rated.kW	86		mat
+22-to-cu-moi	1072	disp		37.8L	them
+22-to-cu-moi	1072	start		DC24V	them
+22-to-cu-moi	1072	coolant		124	them
+22-to-cu-moi	1072	pf		0.8	them
+22-to-cu-moi	1072	controller		DSE7320	them
+22-to-cu-moi	1073	genset	FDK-CC1375/H1	CC1375/H1	doi
+22-to-cu-moi	1073	power.rated.kW	116		mat
+22-to-cu-moi	1073	engPower	1150kw/1500	1150kw/1500 | 1227kw/1500	doi
+22-to-cu-moi	1073	disp		50.3L	them
+22-to-cu-moi	1073	start		DC24V	them
+22-to-cu-moi	1073	coolant		161	them
+22-to-cu-moi	1073	pf		0.8	them
+22-to-cu-moi	1073	controller		DSE7320	them
+22-to-cu-moi	1075	genset	FDK-CC1500/H1	CC1500/H1	doi
+22-to-cu-moi	1075	power.rated.kW	116		mat
+22-to-cu-moi	1075	engPower	1200kw/1500	1200kw/1500 | 1429kw/1500	doi
+22-to-cu-moi	1075	disp		50.3L	them
+22-to-cu-moi	1075	start		DC24V	them
+22-to-cu-moi	1075	coolant		140	them
+22-to-cu-moi	1075	pf		0.8	them
+22-to-cu-moi	1075	controller		DSE7320	them
+22-to-cu-moi	1076	genset	FDK-CC1650/H1	CC1650/H1	doi
+22-to-cu-moi	1076	power.rated.kW	116		mat
+22-to-cu-moi	1076	engPower	1287kw/1500	1287kw/1500 | 1429kw/1500	doi
+22-to-cu-moi	1076	disp		50.3L	them
+22-to-cu-moi	1076	start		DC24V	them
+22-to-cu-moi	1076	coolant		165	them
+22-to-cu-moi	1076	pf		0.8	them
+22-to-cu-moi	1076	controller		DSE7320	them
+22-to-cu-moi	1116	genset	FDK-M750/H1	M750/H1	doi
+22-to-cu-moi	1116	power.rated.kW	64		mat
+22-to-cu-moi	1116	engPower	575/1500	575/1500 | 635/1500	doi
+22-to-cu-moi	1116	disp		29.96L	them
+22-to-cu-moi	1116	speed		1500 rmp	them
+22-to-cu-moi	1116	pf		0.8	them
+22-to-cu-moi	1116	controller		DSE7320	them
+22-to-cu-moi	1117	genset	FDK-M825/H1	M825/H1	doi
+22-to-cu-moi	1117	power.rated.kW	64		mat
+22-to-cu-moi	1117	engPower	645/1500	645/1500 | 710/1500	doi
+22-to-cu-moi	1117	disp		29.96L	them
+22-to-cu-moi	1117	speed		1500 rmp	them
+22-to-cu-moi	1117	pf		0.8	them
+22-to-cu-moi	1117	controller		DSE7320	them
+22-to-cu-moi	1118	genset	FDK-M1375/H1	M1375/H1	doi
+22-to-cu-moi	1118	power.rated.kW	105		mat
+22-to-cu-moi	1118	engPower	1080/1500	1080/1500 | 1190/1500	doi
+22-to-cu-moi	1118	disp		49.03L	them
+22-to-cu-moi	1118	speed		1500 rmp	them
+22-to-cu-moi	1118	pf		0.8	them
+22-to-cu-moi	1118	controller		DSE7320	them
+22-to-cu-moi	1119	genset	FDK-M1500/H1	M1500/H1	doi
+22-to-cu-moi	1119	power.rated.kW	105		mat
+22-to-cu-moi	1119	engPower	1165/1500	1165/1500 | 1285/1500	doi
+22-to-cu-moi	1119	disp		49.03L	them
+22-to-cu-moi	1119	speed		1500 rmp	them
+22-to-cu-moi	1119	pf		0.8	them
+22-to-cu-moi	1119	controller		DSE7320	them
+22-to-cu-moi	1120	genset	FDK-M1650/H1	M1650/H1	doi
+22-to-cu-moi	1120	power.rated.kW	105		mat
+22-to-cu-moi	1120	engPower	1277/1500	1277/1500 | 1404/1500	doi
+22-to-cu-moi	1120	disp		49.03L	them
+22-to-cu-moi	1120	speed		1500 rmp	them
+22-to-cu-moi	1120	pf		0.8	them
+22-to-cu-moi	1120	controller		DSE7320	them
+22-to-cu-moi	1122	genset	FDK-M2000/H1	M2000/H1	doi
+22-to-cu-moi	1122	power.rated.kW	140		mat
+22-to-cu-moi	1122	engPower	1600/1500	1600/1500 | 1760/1500	doi
+22-to-cu-moi	1122	speed		1500 rmp	them
+22-to-cu-moi	1122	pf		0.8	them
+22-to-cu-moi	1122	controller		DSE7320	them
