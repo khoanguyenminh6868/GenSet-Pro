@@ -54,8 +54,8 @@ test("tab Tổ máy: danh sách mọi NCC, lọc, chi tiết đủ thông số c
   await listReady(page);
   await expect(page.locator('#catBody [data-catkind="genset"]')).toHaveAttribute("aria-selected", "true");
   await expect(page.locator('#catBody [data-catkind="genset"] .c')).toHaveText(String(TM.countsOf(ROWS).models));
-  await expect(page.locator("#catCount")).toHaveText(TM.countText(ROWS)); // hai con số: model và cấu hình theo động cơ
-  await expect(page.locator("#catList thead th")).toHaveText(["Model tổ máy", "Nhà cung cấp", "Công suất", "Tần số", "Động cơ lắp kèm", "Đầu phát lắp kèm", "Số dòng"]);
+  await expect(page.locator("#catCount")).toHaveText(TM.countText(ROWS));
+  await expect(page.locator("#catList thead th")).toHaveText(["Model tổ máy", "Nhà cung cấp", "Công suất", "Tần số", "Động cơ", "Đầu phát", "Bộ điều khiển"]);
   await shot(page, "tab-to-may-danh-sach-may-tinh.png");
   // Lọc công suất 500 kVA, chỉ mức liên tục: số model = luật của web/to-may.js trên danh sách.
   await page.locator("#gsPower").fill("500");
@@ -112,7 +112,7 @@ test("hồ sơ NCC: mục Tổ máy cùng bảng với tab, bảng không ghi m�
   const d = page.locator("#supModels details", { has: page.locator("summary", { hasText: /^Tổ máy · / }) });
   await expect(d.locator("summary")).toHaveText(`Tổ máy · ${cn.models} model${cn.configs !== cn.models ? ` · ${cn.configs} cấu hình theo động cơ` : ""}${nc ? ` · ${nc} bảng không ghi mã động cơ` : ""}`);
   if (mine.length > 15) await d.locator("summary").click();
-  await expect(d.locator("thead th")).toHaveText(["Model tổ máy", "Công suất", "Tần số", "Động cơ lắp kèm", "Đầu phát lắp kèm", "Số dòng"]);
+  await expect(d.locator("thead th")).toHaveText(["Model tổ máy", "Công suất", "Tần số", "Động cơ", "Đầu phát", "Bộ điều khiển"]);
   await expect(d).toContainText("Gợi ý cấu hình chưa dùng");
   const row = d.locator(`tr[data-catkey="superwatt-swt|${CAT.keyOf("SC688")}"]`);
   await expect(row).toContainText("Liên tục (prime): 625 kVA / 500 kW");
@@ -186,17 +186,40 @@ for (const theme of ["dark", "light"]) {
   });
 }
 
+// Cột + ô lọc Bộ điều khiển, ô lọc Đầu phát (Khoa 13/12/2026): cột ghi chữ nguồn, lọc theo tên chuẩn "<hãng> <model>".
+test("tab Tổ máy: cột Bộ điều khiển, lọc theo bộ điều khiển và đầu phát", async ({ page }) => {
+  await page.goto("/#to-may");
+  await listReady(page);
+  const fc = TM.facetsOf(ROWS), ids = () => page.locator("#catList tr[data-catitem]").evaluateAll((rs) => rs.map((r) => r.dataset.catitem).sort());
+  for (const [id, k, list] of [["gsCtl", "ctl", fc.ctls], ["gsAlt", "alt", fc.alts]]) {
+    expect(list.length).toBeGreaterThan(1);
+    const v = list[0][0], hit = ROWS.filter((r) => TM.matches(r, { [k]: v }));
+    expect(v).not.toBe("—");
+    await page.locator("#" + id).selectOption(v);
+    await expect(page.locator("#" + id)).toHaveClass(/on/);
+    await expect(page.locator("#catCount")).toHaveText(TM.countText(hit));
+    if (hit.length <= 60) expect(await ids()).toEqual(hit.map((r) => r.id).sort());
+    if (k === "ctl") {
+      const first = ROWS.find((r) => r.id === hit[0].id);
+      await expect(page.locator(`#catList tr[data-catitem="${first.id}"] td[data-l="Bộ điều khiển"]`)).toContainText(first.controllers[0].text);
+      await shot(page, "tab-to-may-loc-bo-dieu-khien.png");
+    }
+    await page.locator("#gsClear").click();
+    await expect(page.locator("#" + id)).toHaveValue("");
+  }
+});
+
 // Bộ lọc xếp theo lưới (Khoa 12/12/2026): mép các ô thẳng cột, không ô nào tràn; "Xoá lọc" trả mọi ô về trống.
 for (const [name, width] of [["máy tính", 1272], ["điện thoại", 375]]) test(`tab Tổ máy: bộ lọc thẳng cột, Xoá lọc (${name})`, async ({ page }) => {
   await page.setViewportSize({ width, height: 812 });
   await page.goto("/#to-may");
   await listReady(page);
   const box = async (sel) => { const b = await page.locator(sel).boundingBox(); return { l: Math.round(b.x), r: Math.round(b.x + b.width), t: Math.round(b.y), h: Math.round(b.height) }; };
-  const [q, sup, make, freq, pow, sort] = [await box("#gsQ"), await box("#gsSup"), await box("#gsMake"), await box("#gsFreq"), await box(".gspow"), await box("#gsSort")];
+  const [q, sup, make, alt, ctl, freq, pow, sort] = [await box("#gsQ"), await box("#gsSup"), await box("#gsMake"), await box("#gsAlt"), await box("#gsCtl"), await box("#gsFreq"), await box(".gspow"), await box("#gsSort")];
   expect([pow.l, pow.r]).toEqual([q.l, q.r]);
-  expect(new Set([q, sup, make, freq, pow, sort].map((b) => b.h)).size).toBe(1);
-  if (width > 640) { expect([sort.l, sort.r]).toEqual([freq.l, freq.r]); expect(new Set([q, sup, make, freq].map((b) => b.t)).size).toBe(1); }
-  else { expect([sup.l, make.r]).toEqual([q.l, q.r]); expect([freq.l, sort.r]).toEqual([q.l, q.r]); expect(sort.t).toBe(freq.t); }
+  expect(new Set([q, sup, make, alt, ctl, freq, pow, sort].map((b) => b.h)).size).toBe(1);
+  if (width > 640) { expect([ctl.l, ctl.r, freq.l, freq.r, sort.l, sort.r]).toEqual([sup.l, sup.r, make.l, make.r, alt.l, alt.r]); for (const row of [[q, sup, make, alt], [pow, ctl, freq, sort]]) expect(new Set(row.map((b) => b.t)).size).toBe(1); }
+  else { expect([sup.l, make.r]).toEqual([q.l, q.r]); expect([alt.l, ctl.r]).toEqual([q.l, q.r]); expect(ctl.t).toBe(alt.t); expect([freq.l, sort.r]).toEqual([q.l, q.r]); expect(sort.t).toBe(freq.t); }
   await expect(page.locator("#gsClear")).toBeHidden();
   await page.locator("#gsSup").selectOption("awt-aiweite");
   await page.locator("#gsPower").fill("500");
