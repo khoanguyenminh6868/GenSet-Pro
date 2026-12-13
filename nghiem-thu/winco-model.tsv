@@ -1,0 +1,129 @@
+model	standby_kW	standby_kVA	prime_kW	prime_kVA	rated_kW	rated_kVA	nhien_lieu	dien_ap_pha	dong_co	dau_phat	nguon_n	da_co_o_bang_winco_cu	url
+DR12I4	12.5	12.5	11.25	11.25			diesel	120/240 1-PH	3CE1		1013		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-226_DR12.pdf
+DR12I4	12.5	15.625	11.25	14.06			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	3CE1		1013		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-226_DR12.pdf
+DR20I4	20	20	18	18			diesel	120/240 1-PH	4LE2NYGV-01E		1014		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-211_DR20.pdf
+DR20I4	20	25	18	22.5			diesel	120/208 3-PH; 277/480 3-PH; 346/600 3-PH	4LE2NYGV-01E		1014		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-211_DR20.pdf
+DR20I4			18	22.5			diesel	120/240 3-PH	4LE2NYGV-01E		1014		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-211_DR20.pdf
+DR35F4	35	35	31.5	31.5			diesel	120/240 1-PH	N45 SM1X		1015		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-263_DR35F4.pdf
+DR35F4	35	43	31.5	39			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	N45 SM1X		1015		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-263_DR35F4.pdf
+DR45F4	45	45	40.5	40.5			diesel	120/240 1-PH	N45 SM1X		1016		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-254_DR45F4.pdf
+DR45F4	45	56	40.5	50			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	N45 SM1X		1016		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-254_DR45F4.pdf
+DR65F4	62	62	55.8	55.8			diesel	120/240 1-PH	N45 SM2X		1017		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-257_DR65F4.pdf
+DR65F4	62	77	55.8	69			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	N45 SM2X		1017		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-257_DR65F4.pdf
+DR90F4	86	86	77.4	77.4			diesel	120/240 1-PH	N45 TM2X		1018		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-253_DR90F4.pdf
+DR90F4	87	108	78.3	97			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	N45 TM2X		1018		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-253_DR90F4.pdf
+DR100F4	100	100	90	90			diesel	120/240 1-PH	NEF67 TM1X		1019		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-258_DR100F4.pdf
+DR100F4	105	131	94.5	118			diesel	120/208 3-PH	NEF67 TM1X		1019		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-258_DR100F4.pdf
+DR100F4	105	131	94.5	115			diesel	120/240 3-PH	NEF67 TM1X		1019		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-258_DR100F4.pdf
+DR100F4	115	143	103.5	129			diesel	277/480 3-PH; 346/600 3-PH	NEF67 TM1X		1019		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-258_DR100F4.pdf
+DR130F4	123	123	110.7	110			diesel	120/240 1-PH	NEF67 TM1X		1020		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-259_DR130F4.pdf
+DR130F4	130	163	117	146			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	NEF67 TM1X		1020		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-259_DR130F4.pdf
+DR175F4	167	167	150.3	150			diesel	120/240 1-PH	NEF67 TE2PV		1021		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-314_DR175F4.pdf
+DR175F4	175	219	157.5	196			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	NEF67 TE2PV		1021		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-314_DR175F4.pdf
+DR250F4	225	225	202	202			diesel	120/240 1-PH	C87TE 1PV		1022		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-303_DR250F4.pdf
+DR250F4	250	312	225	281			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	C87TE 1PV		1022		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-303_DR250F4.pdf
+DR300F4	300	375	270	337			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	C87TE 1PV		1023		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-310_DR300F4.pdf
+DR350F4	350	438	315	393			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	C13 TE3X		1024		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-274_DR350F4.pdf
+DR400V4-XX/1	400	500	360	450			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	TAD1353GE	S4L1D-G4; S4L1D-F1	1025		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-298_DR400V4.pdf
+DR400V4-XX/2	400	500	360	450			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	TAD1353GE	S4L1D-G4; S4L1D-F1	1025		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-298_DR400V4.pdf
+DR450V4-XX/1	450	562.5	405	506			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	TAD1650GE	HCI534D	1026		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-264_DR450V4.pdf
+DR450V4-XX/2	450	562.5	405	506			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	TAD1650GE	HCI534D	1026		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-264_DR450V4.pdf
+DR500V4-XX/1	500	625	450	562			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	TAD1641GE	HCI534E	1027		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-265_DR500V4.pdf
+DR500V4-XX/2	500	625	450	562			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	TAD1641GE	HCI534E	1027		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-265_DR500V4.pdf
+DR550V4-XX/1	550	687.5	495	618			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	TAD1642GE	HCI534F	1028		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-266_DR550V4.pdf
+DR550V4-XX/2	550	687.5	495	618			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	TAD1642GE	HCI534F	1028		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-266_DR550V4.pdf
+DR600V4-XX/1	600	750	540	675			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	TAD1644GE	HCI534F	1029		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-260_DR600F4.pdf
+DR600V4-XX/2	600	750	540	675			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	TAD1644GE	HCI534F	1029		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-260_DR600F4.pdf
+DR600B4	600	750	540	675				120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 347/600 3-PH	6M33G8D2/6		1030		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DR/SP-G535_DR600B4.pdf
+DE23I4	22	22	19.8	19.8			diesel	120/240 1-PH	4LE2TAGV05	S1L2-J1	1031		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DE/SP-295_DE23-GEN4.pdf
+DE23I4	23	28.75	20.7	25.875			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	4LE2TAGV05	S1L2-J1	1031		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DE/SP-295_DE23-GEN4.pdf
+DE30F4	30	30	30	30			diesel	120/240 1-PH	F34TE1W.S550	S1L2-K1	1032		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DE/SP-288_DE30F4.pdf
+DE30F4	30	37.5	30	37.5			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	F34TE1W.S550	S1L2-K1	1032		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DE/SP-288_DE30F4.pdf
+DE4040F4	37	37	37	37			diesel	120/240 1-PH	F34TE1W.S550	UCI224C	1033		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DE/SP-296_DE4040-GEN4.pdf
+DE4040F4	40	50	40	50			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	F34TE1W.S550	UCI224C	1033		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DE/SP-296_DE4040-GEN4.pdf
+DE50F4	45	45	40.5	40.5			diesel	120/240 1-PH	F34TE1W.S550	UCI224E	1034		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DE/SP-306_DE50-GEN5.pdf
+DE50F4	47	60	43.2	54			diesel	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	F34TE1W.S550	UCI224E	1034		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/DE/SP-306_DE50-GEN5.pdf
+PSS11B2W							gas	120/240 1-PH	VANGUARD 389447-1215-E1	S20F-160	1035		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PSS/SP-315_PSS11B2W.pdf
+PSS20B2W/D							gas	120/240 1-PH	VANGUARD 613277-0120-E1	ECP28CL/2	1036		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PSS/SP-309_PSS20.pdf
+PSS21F4					21	21	gas	120/240 1-PH	MSG425		1037		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PSS/SP-233_PSS21-Standby.pdf
+PSS21F4					22	27.5	gas	120/208 3-PH; 120/240 3-PH	MSG425		1037		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PSS/SP-233_PSS21-Standby.pdf
+PSS21F4					24	30	gas	277/480 3-PH; 346/600 3-PH	MSG425		1037		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PSS/SP-233_PSS21-Standby.pdf
+PSS30F4							gas	120/240 1-PH; 120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	MSG425		1038,1043		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PSS/SP-230_PSS30-Standby.pdf
+PSS65F4							gas	120/240 1-PH; 120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH	WSG 873	UCI224F1L	1040		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PSS/SP-312_PSS65F4.pdf
+PSS100P4/A							gas	120/240 1-PH; 120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH		UCI274D	1041		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PSS/SP-335_PSS100P4.pdf
+PSS150							gas	120/240 1-PH; 120/208 3-PH; 120/240 3-PH; 277/480 3-PH		UCI274G	1042		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PSS/SP-187_PSS150.pdf
+PSS45R4							gas	120/240 1-PH; 120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH		UCI224D1L	1044		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PSS/SP-299_PSS45-Prime.pdf
+W10PTOS/B	10				8.5			120/240 1-PH		S20W-130	1045		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-313_W10PTOS.pdf
+W15PTOS/F	15				13			120/240 1-PH		S20F-230	1046		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-122_W15PTOS.pdf
+W15PTOS/G	15				13			120/240 1-PH		S20F-230	1046		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-122_W15PTOS.pdf
+27PTOC4-03	27.6				23.5			120/240 1-PH		S0L2-U1	1047		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-203_30PTOC4.pdf
+30PTOC4-04	31.6				26.9			120/208 3-PH		S1L2-J1	1047		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-203_30PTOC4.pdf
+30PTOC4-17	31.6				26.9			120/240 3-PH		S1L2-J1	1047		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-203_30PTOC4.pdf
+35PTOC4-18	36				30.6			277/480 3-PH		S1L2-J1	1047		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-203_30PTOC4.pdf
+35PTOC4-21	36				30.6			346/600 3-PH		S1L2-J1	1047		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-203_30PTOC4.pdf
+50PTOC4-03	50				40			120/240 1-PH		UCI224D	1048		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-205_50PTOC4.pdf
+50PTOC4-04	50				42			120/208 3-PH		UCI224D	1048		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-205_50PTOC4.pdf
+50PTOC4-17	50				42			120/240 3-PH		UCI224D	1048		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-205_50PTOC4.pdf
+55PTOC4-18	55				46.4			277/480 3-PH		UCI224D	1048		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-205_50PTOC4.pdf
+55PTOC4-21	55				46.4			346/600 3-PH		UCI224D	1048		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-205_50PTOC4.pdf
+70PTOT4-03	69				56			120/240 1-PH		UCI224D	1049		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-208_70PTOT-80PTOT.pdf
+70PTOT4-04	71				67			120/208 3-PH		UCI224D	1049		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-208_70PTOT-80PTOT.pdf
+70PTOT4-17	71				67			120/240 3-PH		UCI224D	1049		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-208_70PTOT-80PTOT.pdf
+80PTOT4-18	80				75			277/480 3-PH		UCI224D	1049		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-208_70PTOT-80PTOT.pdf
+80PTOT4-21	79				75			346/600 3-PH		UCI224D	1049		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-208_70PTOT-80PTOT.pdf
+W100PTOS-03/G					100			120/240 1-PH		UCI274C	1051		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-234_W100PTOS-3.pdf
+W100PTOS-3	100				100			120/240 1-PH		UCI274C	1052		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-270_W100-W105-W120PTO.pdf
+W105PTOS-4	105				96			120/208 3-PH		UCI274D	1052		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-270_W100-W105-W120PTO.pdf
+W105PTOS-17	105				96			120/240 3-PH		UCI274D	1052		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-270_W100-W105-W120PTO.pdf
+W120PTOS-18	120				117			277/480 3-PH		UCI274D	1052		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-270_W100-W105-W120PTO.pdf
+W120PTOS-21	120				117			346/600 3-PH		UCI274D	1052		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-270_W100-W105-W120PTO.pdf
+W150PTOS-3	150				137			120/240 1-PH		UCI274C	1053		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-271_W145-W150-W165PTOS.pdf
+W145PTOS-4	145				145			120/208 3-PH		UCI274D	1053		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-271_W145-W150-W165PTOS.pdf
+W145PTOS-17	145				145			120/240 3-PH		UCI274D	1053		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-271_W145-W150-W165PTOS.pdf
+W165PTOS-18	165				150			277/480 3-PH		UCI274D	1053		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-271_W145-W150-W165PTOS.pdf
+W165PTOS-21	165				165			346/600 3-PH		UCI274D	1053		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-271_W145-W150-W165PTOS.pdf
+RP25I4	22	22	20	20			diesel	120/240 1-PH	4LE2T	S0L2-P	1054		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Mobile/SP-327_RP25I4.pdf
+RP25I4	23	28.75	21	26.25			diesel	120/208 3-PH; 277/480 3-PH; 120/240 3-PH; 346/600 3-PH	4LE2T	S0L2-P	1054		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Mobile/SP-327_RP25I4.pdf
+RP35F4	30	30	27	27			diesel	120/240 1-PH	F5 C	S1L2K	1055		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Mobile/SP-287_RP35.pdf
+RP35F4	30	37.5	27	33.75			diesel	120/208 3-PH; 277/480 3-PH	F5 C	S1L2K	1055		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Mobile/SP-287_RP35.pdf
+RP50F4	47.5	47.5	42.75	42.75			diesel	120/240 1-PH	F5 C	UCI224F1L	1056		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Mobile/SP-209_RP50.pdf
+RP50F4	47.5	59.375					diesel	120/208 3-PH; 277/480 3-PH	F5 C	UCI224F1L	1056		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Mobile/SP-209_RP50.pdf
+RP130F4	110		100				diesel	120/240 1-PH; 120/208 3-PH; 277/480 3-PH; 120/240 3-PH; 346/600 3-PH	N45ENTZW69	UCI274F	1057		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Mobile/SP-302_RP130.pdf
+RP210F4	180	180	162	162			diesel	120/240 1-PH	N67	UCDI274K	1058		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Mobile/SP-289_RP210.pdf
+RP210F4	180	225	162	202			diesel	120/208 3-PH; 277/480 3-PH	N67	UCDI274K	1058		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Mobile/SP-289_RP210.pdf
+RP415F4	370	462	333	416			diesel	120/208 3-PH; 277/480 3-PH	C13ENTZW69	S4L1D-G4	1059		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Mobile/SP-301_RP415.pdf
+GRP215P4							gas	120/240 1-PH; 120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH		UCDI274K	1060		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Mobile/SP-336_GRP215P4.pdf
+GRP310P4							gas	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH		S4L1D-D	1061		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Mobile/SP-342_GRP310P4.pdf
+GRP460P4							gas	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH		S4L1D-G41	1062		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Mobile/SP-334_GRP460P4.pdf
+DP3000HR					2.5				GX160		1063		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-202_DP3000HR.pdf
+DP7500HE-03/D					6.72			120/240 1-PH	GX390RT2X VCT2	S20W-95	1064		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-341_DP7500HE-03D.pdf
+DP14000VE-03/A					11.76			120/240 1-PH	VANGUARD 3864	ES20F-230	1065		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-308_DP14000VE.pdf
+W6010KE-03/C					5				KD440		1066		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-318_W6010KE-03.pdf
+WL12000HE-03/D					10.8			120/240 1-PH	GX630	S20FS-160	1067		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-316_WL12000HE-03-50A.pdf
+WL12000HE-03/B					10.8			120/240 1-PH	GX630	S20FS-160	1068		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-239_WL12000HE-03B.pdf
+WL12000HE-03/E					10.8			120/240 1-PH	GX630	S20FS-160	1068		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-239_WL12000HE-03B.pdf
+WL12000HE-04/A					10.8			120/208 3-PH	GX630	ET20F-200	1069		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-291_WL12000HE-3-PH.pdf
+WL12000HE-17/A					10.8			132/230 3-PH	GX630	ET20F-200	1069		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-291_WL12000HE-3-PH.pdf
+WL12000HE-18/A					10.8			277/480 3-PH	GX630	ET20F-200	1069		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-291_WL12000HE-3-PH.pdf
+WL16000HE-03/A					14			120/240 1-PH	iGX800	S20F-230	1070		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-323_WL16000HE-03B.pdf
+WL16000HE-03/B					14			120/240 1-PH	iGX800	S20F-230	1070		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-323_WL16000HE-03B.pdf
+WL19000VE-03/A					17			120/240 1-PH	VANGUARD 61G2	AMC3	1071		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-325_WL19000VE-03_E.pdf
+WL22000VE-03/A					19			120/240 1-PH	VANGUARD 6134	AME3	1072		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-304_WL22000VE-03A.pdf
+WL22000VE-03/C					19			120/240 1-PH	VANGUARD 6134	AME3	1073		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-317_WL22000VE-03C-ANDERSON.pdf
+WL25000VE-03/A					20			120/240 1-PH		AME3	1074		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-329_WL25000VE.pdf
+WL25000VE-03/B					20			120/240 1-PH		AME3	1075		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-333_WL25000VE-03B.pdf
+EC6010KE					5				KD440		1076		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-281_EC6010KE.pdf
+EC19000VE-03/A					17			120/240 1-PH		E1C13M D/2	1077		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-339%20_EC19000VE.pdf
+EC22000VE-03/B					19			120/240 1-PH	VANGUARD 6134	ECP28	1078		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-159_EC22000VE.pdf
+EC22000VE-03/C					19			120/240 1-PH	VANGUARD 6134	ECP28	1078		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-159_EC22000VE.pdf
+EC22000VE-04/B					19			120/208 3-PH	VANGUARD 6134	ECP28	1078		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-159_EC22000VE.pdf
+EC22000VE-17/B					19			120/240 3-PH	VANGUARD 6134	ECP28	1078		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-159_EC22000VE.pdf
+EC22000VE-18/B					19			277/480 3-PH	VANGUARD 6134	ECP28	1078		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-159_EC22000VE.pdf
+EC25000VE-03/A					20			120/240 1-PH	VANGUARD 61G2	ECP28	1079		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-326_EC25000VE.pdf
+EC25000XE-03/A					20			120/240 1-PH	CRX1000	ECP28C 3L	1080		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-332_EC25000XE.pdf
+EC25000XE-04/A					20			120/208 3-PH	CRX1000	ECP28C 3L	1080		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-332_EC25000XE.pdf
+EC25000XE-17/A					20			120/240 3-PH	CRX1000	ECP28C 3L	1080		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-332_EC25000XE.pdf
+EC25000XE-18/A					20			277/480 3-PH	CRX1000	ECP28C 3L	1080		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/Portables/SP-332_EC25000XE.pdf
+PSS40R4					40	40	gas	120/240 1-PH			1039		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PSS/SP-283_PSS40.pdf
+PSS40R4					40	50	gas	120/208 3-PH; 120/240 3-PH; 277/480 3-PH; 346/600 3-PH			1039		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PSS/SP-283_PSS40.pdf
+W85PTOS-3	85				65			120/240 1-PH			1050		https://www.wincogen.com/wp-content/uploads/PD/Spec_Sheets/PTO/SP-277_W85PTOS-1PH.pdf
