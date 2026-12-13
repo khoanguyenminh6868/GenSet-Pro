@@ -131,6 +131,7 @@
    "| 53WC1400A02 | 1414 | 3 | 50 | Cummins | KTA50G3 | None | TROP | Stamford | S7L1D-C41 | View",
    "| 53WC1560A00 | 1557 | 3 | 50 | Cummins | QSK50G3 | None | TROP | Stamford | S7L1D-C41 | View",
    "| 53WC1675A01 | 1650 | 3 | 50 | Cummins | KTA50G8 | None | TROP | Leroy Somer | LSA50.2L8 | View",
+   "| 53WC1675B01 | 1650 | 3 | 50 | Cummins | KTA50GS8 | None | TROP | Leroy Somer | LSA50.2L8 | View",
    "| 53WC1675A00 | 1652 | 3 | 50 | Cummins | KTA50G8 | None | TROP | Stamford | S7L1D-C41 | View",
    "| 53WC1675B00 | 1652 | 3 | 50 | Cummins | KTA50GS8 | None | TROP | Stamford | S7L1D-C41 | View",
    "| 53WC1700A00 | 1660 | 3 | 50 | Cummins | QSK50G4 | None | TROP | Stamford | S7L1D-C41 | View",
@@ -139,6 +140,7 @@
    "| 53WC2000A01 | 2061 | 3 | 50 | Cummins | QSK60G3 HPI | None | TROP | Stamford | S7L1D-G41 | View",
    "| 53WC2225A01 | 2200 | 3 | 50 | Cummins | QSK60G4 HPI | None | TROP | Leroy Somer | LSA52.3S6 | View",
    "| 53WC2225A00 | 2213 | 3 | 50 | Cummins | QSK60G4 HPI | None | TROP | Stamford | S7L1D-G41 | View",
+   "| 53WP0850A02 | | 3 | 50 | Perkins | 2806A-E18TTAG5 | None | TROP | Leroy Somer | TAL049C | View",
    "| 51WP0011A00 | 9 | 1 | 50 | Perkins | 403A-11G1 | None | TROP | Mecc Alte | ECP28-2S4C | View",
    "| 51WP0011A02 | 9 | 1 | 50 | Perkins | 403A-11G1 | None | TROP | Leroy Somer | TAL040D | View",
    "| 53WP0011A02 | 10 | 3 | 50 | Perkins | 403A-11G1 | None | TROP | Leroy Somer | TAL040B | View",
@@ -248,7 +250,6 @@
    "| 53WP0800A01 | 816 | 3 | 50 | Perkins | 4006-23TAG2A | None | TROP | Leroy Somer | TAL049C | View",
    "| 53WP0850A01 | 825 | 3 | 50 | Perkins | 2806A-E18TTAG5 | None | TROP | Stamford | S5L1D-H41 | View",
    "| 53WP0850A00 | 843 | 3 | 50 | Perkins | 2806A-E18TTAG5 | None | TROP | Stamford | S6L1D-C41 | View",
-   "| 53WP0850A02 | 846 | 3 | 50 | Perkins | 2806A-E18TTAG5 | None | TROP | Leroy Somer | TAL049C | View",
    "| 53WP0880A00 | 860 | 3 | 50 | Perkins | 4006-23TAG3A | None | TROP | Stamford | S6L1D-C41 | View",
    "| 53WP0880A02 | 893 | 3 | 50 | Perkins | 4006-23TAG3A | None | TROP | Leroy Somer | TAL049C | View",
    "| 53WP0880A01 | 896 | 3 | 50 | Perkins | 4006-23TAG3A | None | TROP | Stamford | S6L1D-D41 | View",
@@ -338,6 +339,7 @@
    "| | GenName | ESP kVA | Phases | Freq | Engine Brand | Engine Model | EU Emissions Level | Radtype | Alternator Brand | Alt. Model |"
   ],
   "rows": [
+   "| 53WP0850A02 | | 3 | 50 | Perkins | 2806A-E18TTAG5 | None | TROP | Leroy Somer | TAL049C | View",
    "| 51WP0011A00 | 9 | 1 | 50 | Perkins | 403A-11G1 | None | TROP | Mecc Alte | ECP28-2S4C | View",
    "| 51WP0011A02 | 9 | 1 | 50 | Perkins | 403A-11G1 | None | TROP | Leroy Somer | TAL040D | View",
    "| 53WP0011A02 | 10 | 3 | 50 | Perkins | 403A-11G1 | None | TROP | Leroy Somer | TAL040B | View",
@@ -447,7 +449,6 @@
    "| 53WP0800A01 | 816 | 3 | 50 | Perkins | 4006-23TAG2A | None | TROP | Leroy Somer | TAL049C | View",
    "| 53WP0850A01 | 825 | 3 | 50 | Perkins | 2806A-E18TTAG5 | None | TROP | Stamford | S5L1D-H41 | View",
    "| 53WP0850A00 | 843 | 3 | 50 | Perkins | 2806A-E18TTAG5 | None | TROP | Stamford | S6L1D-C41 | View",
-   "| 53WP0850A02 | 846 | 3 | 50 | Perkins | 2806A-E18TTAG5 | None | TROP | Leroy Somer | TAL049C | View",
    "| 53WP0880A00 | 860 | 3 | 50 | Perkins | 4006-23TAG3A | None | TROP | Stamford | S6L1D-C41 | View",
    "| 53WP0880A02 | 893 | 3 | 50 | Perkins | 4006-23TAG3A | None | TROP | Leroy Somer | TAL049C | View",
    "| 53WP0880A01 | 896 | 3 | 50 | Perkins | 4006-23TAG3A | None | TROP | Stamford | S6L1D-D41 | View",
@@ -601,7 +602,9 @@
   "url": "https://www.wellandpower.net/collections/cummins-powered-generators",
   "title": "Welland Power UK Diesel Generators",
   "header": [
-   "| | GenName | ESP kVA | Phases | Freq | Engine Brand | Engine Model | EU Emissions Level | Radtype | Alternator Brand | Alt. Model |",
+   "| | GenName | ESP kVA | Phases | Freq | Engine Brand | Engine Model | EU Emissions Level | Radtype | Alternator Brand | Alt. Model |"
+  ],
+  "rows": [
    "| 53WC0140A00 | 150 | 3 | 50 | Cummins | 6BTAA5.9G6 | None | TROP | Stamford | UCI274E1 | View",
    "| 53WC0160A00 | 170 | 3 | 50 | Cummins | 6BTAA5.9G7 | None | TROP | Stamford | UCI274F1 | View",
    "| 53WC0220A00 | 220 | 3 | 50 | Cummins | QSB7G5 | IIIA | TROP | Stamford | UCI274H1 | View",
@@ -613,9 +616,7 @@
    "| 53WC0550B01 | 550 | 3 | 50 | Cummins | KTA19G4 | None | TROP | Leroy Somer | TAL0473C | View",
    "| 53WC0500A00 | 561 | 3 | 50 | Cummins | QSX15G8 | None | TROP | Stamford | HCI544D1 | View",
    "| 53WC0550B00 | 565 | 3 | 50 | Cummins | KTA19G4 | None | TROP | Stamford | S5L1D-D41 | View",
-   "| 53WC0550C01 | 581 | 3 | 50 | Cummins | QSZ13G10 | None | TROP | Stamford | S5L1D-D41 | View"
-  ],
-  "rows": [
+   "| 53WC0550C01 | 581 | 3 | 50 | Cummins | QSZ13G10 | None | TROP | Stamford | S5L1D-D41 | View",
    "| 53WC0720A01 | 693 | 3 | 50 | Cummins | VTA28G5 | None | TROP | Stamford | S5L1D-F41 | View",
    "| 53WC0720A02 | 693 | 3 | 50 | Cummins | VTA28G5 | None | TROP | Leroy Somer | TAL0473F | View",
    "| 53WC0720A00 | 695 | 3 | 50 | Cummins | VTA28G5 | None | TROP | Stamford | HCI544F1 | View",
@@ -630,6 +631,7 @@
    "| 53WC1400A02 | 1414 | 3 | 50 | Cummins | KTA50G3 | None | TROP | Stamford | S7L1D-C41 | View",
    "| 53WC1560A00 | 1557 | 3 | 50 | Cummins | QSK50G3 | None | TROP | Stamford | S7L1D-C41 | View",
    "| 53WC1675A01 | 1650 | 3 | 50 | Cummins | KTA50G8 | None | TROP | Leroy Somer | LSA50.2L8 | View",
+   "| 53WC1675B01 | 1650 | 3 | 50 | Cummins | KTA50GS8 | None | TROP | Leroy Somer | LSA50.2L8 | View",
    "| 53WC1675A00 | 1652 | 3 | 50 | Cummins | KTA50G8 | None | TROP | Stamford | S7L1D-C41 | View",
    "| 53WC1675B00 | 1652 | 3 | 50 | Cummins | KTA50GS8 | None | TROP | Stamford | S7L1D-C41 | View",
    "| 53WC1700A00 | 1660 | 3 | 50 | Cummins | QSK50G4 | None | TROP | Stamford | S7L1D-C41 | View",
@@ -823,6 +825,7 @@
    "| 53WC1400A02 | 1414 | 3 | 50 | Cummins | KTA50G3 | None | TROP | Stamford | S7L1D-C41 | View",
    "| 53WC1560A00 | 1557 | 3 | 50 | Cummins | QSK50G3 | None | TROP | Stamford | S7L1D-C41 | View",
    "| 53WC1675A01 | 1650 | 3 | 50 | Cummins | KTA50G8 | None | TROP | Leroy Somer | LSA50.2L8 | View",
+   "| 53WC1675B01 | 1650 | 3 | 50 | Cummins | KTA50GS8 | None | TROP | Leroy Somer | LSA50.2L8 | View",
    "| 53WC1675A00 | 1652 | 3 | 50 | Cummins | KTA50G8 | None | TROP | Stamford | S7L1D-C41 | View",
    "| 53WC1675B00 | 1652 | 3 | 50 | Cummins | KTA50GS8 | None | TROP | Stamford | S7L1D-C41 | View",
    "| 53WC1700A00 | 1660 | 3 | 50 | Cummins | QSK50G4 | None | TROP | Stamford | S7L1D-C41 | View",
@@ -831,6 +834,7 @@
    "| 53WC2000A01 | 2061 | 3 | 50 | Cummins | QSK60G3 HPI | None | TROP | Stamford | S7L1D-G41 | View",
    "| 53WC2225A01 | 2200 | 3 | 50 | Cummins | QSK60G4 HPI | None | TROP | Leroy Somer | LSA52.3S6 | View",
    "| 53WC2225A00 | 2213 | 3 | 50 | Cummins | QSK60G4 HPI | None | TROP | Stamford | S7L1D-G41 | View",
+   "| 53WP0850A02 | | 3 | 50 | Perkins | 2806A-E18TTAG5 | None | TROP | Leroy Somer | TAL049C | View",
    "| 51WP0011A00 | 9 | 1 | 50 | Perkins | 403A-11G1 | None | TROP | Mecc Alte | ECP28-2S4C | View",
    "| 51WP0011A02 | 9 | 1 | 50 | Perkins | 403A-11G1 | None | TROP | Leroy Somer | TAL040D | View",
    "| 53WP0011A02 | 10 | 3 | 50 | Perkins | 403A-11G1 | None | TROP | Leroy Somer | TAL040B | View",
@@ -940,7 +944,6 @@
    "| 53WP0800A01 | 816 | 3 | 50 | Perkins | 4006-23TAG2A | None | TROP | Leroy Somer | TAL049C | View",
    "| 53WP0850A01 | 825 | 3 | 50 | Perkins | 2806A-E18TTAG5 | None | TROP | Stamford | S5L1D-H41 | View",
    "| 53WP0850A00 | 843 | 3 | 50 | Perkins | 2806A-E18TTAG5 | None | TROP | Stamford | S6L1D-C41 | View",
-   "| 53WP0850A02 | 846 | 3 | 50 | Perkins | 2806A-E18TTAG5 | None | TROP | Leroy Somer | TAL049C | View",
    "| 53WP0880A00 | 860 | 3 | 50 | Perkins | 4006-23TAG3A | None | TROP | Stamford | S6L1D-C41 | View",
    "| 53WP0880A02 | 893 | 3 | 50 | Perkins | 4006-23TAG3A | None | TROP | Leroy Somer | TAL049C | View",
    "| 53WP0880A01 | 896 | 3 | 50 | Perkins | 4006-23TAG3A | None | TROP | Stamford | S6L1D-D41 | View",
