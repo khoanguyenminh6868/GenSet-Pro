@@ -57,9 +57,9 @@ h3{font:600 14px/1.3 var(--f-body);margin:0}
 .btn.primary{background:var(--violet);border-color:var(--violet);color:#fff}
 .btn:disabled{opacity:.55;cursor:not-allowed}
 .btn.sm{padding:4px 9px;font-size:12.5px}
-.radios{gap:14px}.radios label{display:inline-flex;align-items:center;gap:5px;cursor:pointer}
+.radios{gap:14px}.radios label{display:inline-flex;align-items:center;gap:5px;cursor:pointer}@media(max-width:640px){.radios{gap:6px}.radios label{gap:2px;white-space:nowrap}.radios input{margin:3px 1px 3px 0}}
 .cmprev{justify-content:space-between}.actbar .btn{padding:4px 9px;font-size:12.5px}
-.actrow{margin:14px 0 16px}.actrow.cfgact{margin:4px 0 0}.cfgsum{margin:0}#cfgExtra{min-height:0;height:calc(3em + 4px)}.cmprev .btn{display:inline-flex;align-items:center;gap:5px}
+.actrow{margin:14px 0 16px}.actrow.cfgact{margin:4px 0 0}#cfgExtra{min-height:0;height:calc(3em + 4px)}.cmprev .btn{display:inline-flex;align-items:center;gap:5px}
 .btn.danger{color:var(--rose)}
 /* Tab Giá gợi ý and Sổ báo giá: each kind of button its own colour (Khoa, 2026-11-10): thêm xanh lá, xem xanh dương, sửa tím, tỷ giá vàng, xoá đỏ. */
 .btn.tint{color:var(--tc);border-color:color-mix(in srgb,var(--tc) 55%,transparent);background:color-mix(in srgb,var(--tc) 12%,var(--panel))}.btn.tint:hover{border-color:var(--tc);background:color-mix(in srgb,var(--tc) 20%,var(--panel))}
@@ -281,9 +281,10 @@ html.gb-busy,html.gb-busy *{cursor:progress}
 #drawer{position:fixed;top:0;right:0;bottom:0;width:min(1020px,100vw);background:var(--panel);border-left:1px solid var(--line);box-shadow:-12px 0 30px rgba(0,0,0,.25);z-index:50;display:flex;flex-direction:column;transform:translateX(105%);transition:transform .18s ease;padding-top:env(safe-area-inset-top,0px);padding-right:env(safe-area-inset-right,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 #drawer.open{transform:none}
 @media (prefers-reduced-motion:reduce){#drawer{transition:none}}
-.dhead{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:flex-start}
-.dhead .t{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
-.dhead .t h2{font-size:16px;overflow-wrap:anywhere}
+/* Tên gói nằm dưới nút X và trải hết bề ngang, chữ 14px để ít xuống dòng (Khoa, 2026-12-13). */
+.dhead{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:flex-start}
+.dhead .t{display:contents}.dhead #dmeta{flex:1 1 0;min-width:0}
+.dhead .t h2{order:1;flex:0 0 100%;font-size:14px;overflow-wrap:anywhere}
 .ccopy{display:inline-grid;place-items:center;width:18px;height:18px;padding:0;margin-left:4px;vertical-align:middle;border:1px solid var(--line);border-radius:5px;background:transparent;color:var(--dim);cursor:pointer;flex:none}.ccopy:hover{color:var(--fg);border-color:var(--violet)}
 .ccopy.cc-m{display:none}
 @media (max-width:640px){.ccopy.cc-d{display:none}.ccopy.cc-m{display:inline-grid}}
@@ -2796,7 +2797,7 @@ function analysisTabHtml(t) {
   const notesNote = s === "done" && notes.length ? h`<div class="note warn"><b>Lưu ý về độ tin cậy:</b><ul class="clean">${raw(notes.map((x) => h`<li>${x}</li>`).join(""))}</ul></div>` : "";
   // The reliability note sits at the very bottom, after the result (Khoa, 2026-11-10).
   if (a?._lite && a.status === "done") return head + errNote + progress("Đang tải kết quả phân tích...") + notesNote;
-  return head + errNote + ((s === "done" || s === "queued" || s === "requested") && a?.status === "done" && a.result ? (a.basis === "specs" ? specsOnlyHtml(a.result) : analysisHtml(a.result)) : "") + notesNote;
+  return head + errNote + ((s === "done" || s === "queued" || s === "requested") && a?.status === "done" && a.result ? (a.basis === "specs" ? specsOnlyHtml(a.result) : analysisHtml(a.result, t._key)) : "") + notesNote;
 }
 
 // ---------- Libraries and files on demand ----------
@@ -5056,7 +5057,8 @@ function cfgCtlMoreHtml(p) {
 // Xuất xứ (Khoa, 2026-10-29): Trung Quốc leaves out engines of foreign makes (Perkins, Cummins, Volvo Penta,
 // Baudouin, Kubota, Yanmar...) and engines whose source gives no make; Khác keeps only foreign makes. The list is web/catalog.js FOREIGN_ENGINE.
 // Tất cả is the default (Khoa, 2026-11-04; was Trung Quốc).
-const CFG_ORIGIN = [["all", "Tất cả"], ["cn", "Trung Quốc"], ["g7", "G7"], ["g20", "G20"], ["other", "Khác"]];
+// G20 bỏ khỏi bộ chọn, "T.Quốc" cho vừa một dòng trên điện thoại (Khoa 13/12/2026); "Tất cả" vẫn theo G20 khi HSMT đòi (config-bot.mjs).
+const CFG_ORIGIN = [["all", "Tất cả"], ["cn", "T.Quốc"], ["g7", "G7"], ["other", "Khác"]];
 const cfgOrigin = {};
 // Yêu cầu khác (Khoa, 2026-11-01): requirements typed here go with Gợi ý and Tìm NCC (configreq / findreq extra) and
 // are checked like the HSMT's own (config-prompt.md, find-prompt.md); the box starts with the last request's text.
@@ -5080,49 +5082,8 @@ function configTabHtml(t) {
       return actBar("Đã gợi ý", info, btns, "", "ok", "actrow cfgact");
     })()
     + (SHOW_FIND_NOTE && fprev?.result && !fwait && local.get("findDismiss", {})[key] !== fprev.at ? findResultHtml(fprev, key) : "")
-    + (prev?.result && !wait ? cfgClarifyHtml(prev.result, key) + (prev.result.sizes ? cfgSizesHtml(prev.result, key, busy) : cfgResultHtml(prev.result, { key, busy })) : "");
+    + (prev?.result && !wait ? (prev.result.sizes ? cfgSizesHtml(prev.result, key, busy) : cfgResultHtml(prev.result, { key, busy })) : "");
 }
-// Câu hỏi làm rõ HSMT (config-bot.mjs clarifyOf, điều phối 2026-11-11): điểm HSMT ghi hai giá trị khác nhau, giá trị thiết
-// kế không model nào ghi đúng, yêu cầu trái tiêu chuẩn — hỏi chủ đầu tư, không hỏi NCC. Gói nhiều cỡ: gộp các cỡ, bỏ trùng.
-// Trên màn hình chỉ hiện điểm và lý do (câu trích HSMT theo SHOW_SRC); văn bản chép ra thì nêu nguyên văn hai chỗ.
-const cfgSquish = (s) => String(s || "").replace(/\s+/g, " ").trim();
-function cfgClarifyOf(r) {
-  const out = [], seen = new Set();
-  for (const x of [...(r?.clarify || []), ...(r?.sizes || []).flatMap((z) => z.result?.clarify || [])]) {
-    const k = [cfgSquish(x.quoteA), cfgSquish(x.quoteB)].sort().join("|").toLowerCase();
-    if (!x?.item || seen.has(k)) continue;
-    seen.add(k); out.push(x);
-  }
-  return out;
-}
-function cfgClarifyText(list, key) {
-  const t = findTender(key), to = t?.procuringEntityName || t?.investorName || "Bên mời thầu";
-  return [`Kính gửi: ${to}`, "",
-    `Về việc: đề nghị làm rõ hồ sơ mời thầu gói thầu ${t?.bidName ? `"${cfgSquish(t.bidName)}" ` : ""}(số TBMT ${t?.notifyNo || key}).`, "",
-    "Sau khi nghiên cứu hồ sơ mời thầu, chúng tôi nhận thấy một số nội dung cần được làm rõ. Kính đề nghị Quý Bên mời thầu xem xét và trả lời các nội dung sau:", "",
-    ...list.map((x, i) => {
-      // The quote as written, without the table's row number in front ("15   Dao động điện áp ...").
-      const q = (s) => `"${cfgSquish(s).replace(/^\d{1,3}[.)]?\s+(?=\D)/, "").replace(/^[-+•]\s+/, "")}"`, why = cfgSquish(x.why);
-      return `${i + 1}. Về "${x.item}": HSMT ghi ${q(x.quoteA)}${x.quoteB ? ` và ở chỗ khác ghi ${q(x.quoteB)}` : ""}.${why ? ` ${why}${/[.!?]$/.test(why) ? "" : "."}` : ""}${/đề nghị/i.test(why) ? "" : " Đề nghị Quý Bên mời thầu xác nhận giá trị áp dụng."}`.replace(/\."\./g, '."');
-    }),
-    "", "Trân trọng cảm ơn."].join("\n");
-}
-function cfgClarifyHtml(r, key) {
-  const list = cfgClarifyOf(r);
-  if (!list.length) return "";
-  return h`<details class="note cfgclarify" open><summary class="small" style="display:flex;align-items:center;gap:6px;flex-wrap:wrap"><span><b>Câu hỏi làm rõ HSMT (${list.length})</b> <span class="muted">gửi chủ đầu tư, không phải nhà cung cấp</span></span><span class="spacer" style="flex:1"></span><button class="btn sm" data-cfgclar="${key}" title="Chép thành văn bản đề nghị làm rõ HSMT gửi chủ đầu tư">Chép văn bản gửi chủ đầu tư</button></summary>
-    <ol class="suplist">${raw(list.map((x) => h`<li class="small"><b>${x.item}</b>${x.why ? ` — ${x.why}` : ""}${raw(SHOW_SRC ? h`<div class="muted">HSMT: <q>${cfgSquish(x.quoteA)}</q>${raw(x.quoteB ? h` · <q>${cfgSquish(x.quoteB)}</q>` : "")}</div>` : "")}</li>`).join(""))}</ol></details>`;
-}
-document.addEventListener("click", async (e) => {
-  const b = e.target.closest?.("[data-cfgclar]");
-  if (!b) return;
-  e.preventDefault();
-  const key = b.dataset.cfgclar, list = cfgClarifyOf(state.configmatch[key]?.result);
-  if (!list.length) return;
-  const text = cfgClarifyText(list, key), msg = `Đã chép ${list.length} câu hỏi làm rõ HSMT`;
-  try { await navigator.clipboard.writeText(text); toast(msg); }
-  catch { const ta = document.createElement("textarea"); ta.value = text; document.body.append(ta); ta.select(); const ok = document.execCommand("copy"); ta.remove(); toast(ok ? msg : "Không chép được"); }
-});
 // Gói nhiều cỡ máy (Khoa, 2026-11-04): the bot suggests each size on its own (config-bot.mjs sizesOf, result.sizes);
 // each size's result is shown as a tender of one size, under its own heading.
 const sizeTitle = (z) => `Máy ${z.qty ? `${z.qty} x ` : ""}${z.label}`;
@@ -5251,10 +5212,10 @@ const cfgPowerChip = (c) => (cfgPowerUnclear(c) ? '<span class="chip warn cfgpow
 function cfgResultHtml(r, { key = "", size = "", busy = "" } = {}) {
   if (!r.configs?.length) return cfgNamedHtml(r) + h`<div class="note warn"><b>Không tìm thấy cấu hình phù hợp.</b> ${r.message || "Không có động cơ và đầu phát nào trong hệ thống hay trên internet đáp ứng đủ yêu cầu của HSMT."}</div>`
     + cfgReqHtml(r) + cfgAddedHtml(r) + cfgNotesHtml(r);
-  // PR 4: lượt cờ bật — ghi chú "Danh sách …" / "Không có model NCC nào đạt …" đứng đầu danh sách (cfgNotesHtml không lặp lại).
-  const run = cfgComposedRun(r), noWhole = run ? r.notes.find((n) => CFG_NO_WHOLE_NOTE.test(n)) : "";
-  const head = run ? h`${raw(noWhole ? h`<div class="note warn cfgnowhole"><b>${noWhole}</b></div>` : "")}<p class="muted small cfgwhole">${r.notes.find((n) => CFG_WHOLE_NOTE.test(n))}</p>` : "";
-  return cfgNamedHtml(r) + (r.summary ? h`<p class="cfgsum">${r.summary}</p>` : "") + head + '<div class="cfglist">' + r.configs.map((c, i) => {
+  // Khoa 13/12/2026: không in tóm tắt (r.summary) và hai ghi chú "Danh sách …" / "Không có model NCC nào đạt …" (dữ liệu vẫn giữ;
+  // cfgNotesList cũng bỏ hai ghi chú đó). `run` chỉ còn để vẽ chip loại.
+  const run = cfgComposedRun(r);
+  return cfgNamedHtml(r) + '<div class="cfglist">' + r.configs.map((c, i) => {
     const bad = (c.checks || []).some((x) => x.status === "not_met"), unclear = (c.checks || []).some((x) => (x.status !== "met" && x.status !== "confirm") || x.unverified);
     const cfm = (c.checks || []).some((x) => x.status === "confirm");
     const fit = bad ? ["Không đạt đủ", "bad"] : unclear ? ["Còn điểm chưa rõ", "warn"] : cfm ? ["Đạt, còn điểm cần NCC xác nhận", "cfm"] : ["Đạt mọi yêu cầu đã đọc", "ok"];
@@ -5362,7 +5323,7 @@ const cfgPartsHtml = (x) => (x.parts?.length ? h`<ul class="suplist">${raw(x.par
   const st = CFG_STATUS[p.status] || ["", "mut"];
   return h`<li class="small"><span class="chip ${st[1]}">${st[0]}</span> <b>${p.item || ""}</b>${p.offered ? `: ${p.offered}` : ""}${raw(cfgHintHtml(p))}${raw(cfgOptSrcHtml(p))}${raw(p.unverified ? ' <span class="chip warn">⚠ chưa khớp nguồn</span>' : "")}${raw(SHOW_SRC && p.sourceQuote ? h`<div class="muted small">Nguồn${p.factSrc ? ` (trên trang ${p.factSrc.supplierId})` : ""}: <q>${p.sourceQuote}</q></div>` : "")}${raw(p.note ? h`<div class="muted small">${p.note}</div>` : "")}</li>`;
 }).join(""))}</ul>` : "");
-const cfgReqHtml = (r) => (r.requirements?.length ? h`<details><summary class="small">Yêu cầu đọc từ HSMT (${r.requirements.length})</summary><ul class="suplist">${raw(r.requirements.map((q) => h`<li class="small"><b>${q.item || ""}</b> ${q.requirement || ""}${raw(q.from === "user" ? ' <span class="chip mut">Yêu cầu khác</span>' : "")}${raw(q.level === "option" ? ' <span class="chip mut">Tùy chọn khi đặt hàng</span>' : "")}${raw(SHOW_SRC && q.quote ? h` <span class="muted">— <q>${q.quote}</q></span>` : "")}</li>`).join(""))}</ul></details>` : "");
+const cfgReqHtml = (r) => (r.requirements?.length ? h`<details><summary class="small">Yêu cầu đọc từ HSMT (${r.requirements.length})</summary><ul class="suplist">${raw(r.requirements.map((q) => h`<li class="small"><b>${q.item || ""}</b> ${q.requirement || ""}${raw(q.from === "user" ? ' <span class="chip mut">Yêu cầu khác</span>' : "")}${raw(q.level === "option" ? ' <span class="chip mut">Tùy chọn khi đặt hàng</span>' : "")}${raw(SHOW_SRC && q.quote ? h` <span class="muted">— <q>${q.quote}</q></span>` : "")}${raw(SHOW_SRC && q.byCode && q.quotes?.length ? q.quotes.map((x) => h` <span class="muted">‖ <q>${x}</q></span>`).join("") : "")}</li>`).join(""))}</ul></details>` : "");
 // Internet finds added to the catalog by config-bot.mjs (each checked with verify.mjs before it is added).
 const cfgAddedHtml = (r) => (r.catalogAdded?.length ? h`<div class="note"><b>Bổ sung vào danh mục nhà cung cấp từ internet</b><ul class="suplist">${raw(r.catalogAdded.map((a) => a.error
   ? h`<li class="small">${a.supplierId || ""}: chưa bổ sung — ${a.error}</li>`
@@ -5635,7 +5596,28 @@ function specsOnlyHtml(a) {
     ${raw(specsTableHtml(a))}
   </div>`;
 }
-function analysisHtml(a) {
+// Văn bản đề nghị làm rõ HSMT từ questionsForClarification (Khoa 13/12/2026: nút chép chuyển từ tab Cấu hình gợi ý sang đây; tab đó
+// không còn mục câu hỏi. `clarify` của configmatch vẫn do bot ghi, trang không đọc).
+const anaAsks = (a) => (a?.questionsForClarification || []).map((x) => String(x || "").replace(/\s+/g, " ").trim()).filter(Boolean);
+function anaAskText(list, key) {
+  const t = findTender(key), to = t?.procuringEntityName || t?.investorName || "Bên mời thầu", name = String(t?.bidName || "").replace(/\s+/g, " ").trim();
+  return [`Kính gửi: ${to}`, "",
+    `Về việc: đề nghị làm rõ hồ sơ mời thầu gói thầu ${name ? `"${name}" ` : ""}(số TBMT ${t?.notifyNo || key}).`, "",
+    "Sau khi nghiên cứu hồ sơ mời thầu, chúng tôi nhận thấy một số nội dung cần được làm rõ. Kính đề nghị Quý Bên mời thầu xem xét và trả lời các nội dung sau:", "",
+    ...list.map((x, i) => `${i + 1}. ${x}`),
+    "", "Trân trọng cảm ơn."].join("\n");
+}
+document.addEventListener("click", async (e) => {
+  const b = e.target.closest?.("[data-anaask]");
+  if (!b) return;
+  e.preventDefault(); // nút nằm trong <summary>: không gập / mở mục
+  const key = b.dataset.anaask, list = anaAsks(analysisOf(key)?.result);
+  if (!list.length) return;
+  const text = anaAskText(list, key), msg = `Đã chép ${list.length} câu hỏi làm rõ HSMT`;
+  try { await navigator.clipboard.writeText(text); toast(msg); }
+  catch { const ta = document.createElement("textarea"); ta.value = text; document.body.append(ta); ta.select(); const ok = document.execCommand("copy"); ta.remove(); toast(ok ? msg : "Không chép được"); }
+});
+function analysisHtml(a, key) {
   const ki = a.keyInfo || {};
   // Thông tin chính leaves out Tên gói thầu, Số TBMT and Bên mời thầu (Khoa, 2026-10-27).
   const KI = [["investor", "Chủ đầu tư"], ["bidForm", "Hình thức LCNT"], ["bidMethod", "Phương thức"], ["closingTime", "Đóng thầu"], ["bidValidity", "Hiệu lực HSDT"], ["bidSecurity", "Bảo đảm dự thầu"], ["budget", "Giá gói thầu"], ["contractType", "Loại hợp đồng"], ["deliveryTime", "Tiến độ giao hàng"], ["deliveryLocation", "Địa điểm giao"], ["warranty", "Bảo hành"], ["evaluationMethod", "Phương pháp đánh giá"]];
@@ -5665,7 +5647,7 @@ function analysisHtml(a) {
     <details class="sec"><summary>Yêu cầu năng lực, kinh nghiệm (${(a.qualificationRequirements || []).length})</summary><div>${raw(list((a.qualificationRequirements || []).map((q) => q.requirement + (SHOW_SRC && q.reference ? ` (${q.reference})` : ""))))}</div></details>
     <details class="sec"><summary>Tài liệu phải nộp (${(a.requiredDocuments || []).length})</summary><div>${raw(list(a.requiredDocuments))}</div></details>
     <details class="sec"><summary>Điều khoản có dấu hiệu hạn chế (${(a.restrictiveClauses || []).length})</summary><div>${raw(list(a.restrictiveClauses))}</div></details>
-    <details class="sec"><summary>Câu hỏi nên gửi làm rõ (${(a.questionsForClarification || []).length})</summary><div>${raw(list(a.questionsForClarification))}</div></details>
+    <details class="sec"><summary style="display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap"><span>Câu hỏi nên gửi làm rõ (${anaAsks(a).length})</span>${raw(anaAsks(a).length ? h`<button class="btn sm" style="margin-left:auto" data-anaask="${key}" title="Chép thành văn bản đề nghị làm rõ HSMT gửi chủ đầu tư">Chép văn bản gửi chủ đầu tư</button>` : "")}</summary><div>${raw(list(anaAsks(a)))}</div></details>
   </div>`;
 }
 // Contract terms of chapters VI–VIII (ĐKC, ĐKCT, dự thảo hợp đồng): late-delivery penalty and its cap, payment,
