@@ -10,6 +10,7 @@ lượt	run	tờ đọc	nhận	loại	không PDF	ô soát	ô nhận sai	ghi chú
 9	49035034067-1	46	45	1	3	338	0	không dừng; loại p452 đúng (tờ KP-B375P ↔ trang KP-B400P); p411 tờ in ESP "500/688" bỏ đúng; p644 OCR "9900/1125" / "8900/1125" (ảnh 900/1125) không đủ phiếu; p402 cao c2 OCR 1850 (ảnh 1650) tự bỏ; p248 p316 p772 không PDF, p1130 lỗi đọc
 10	49036350839-1 (lỗi kết nối 22:48), -2 (01:12–01:25)	48	45	3	1	588	0	DỪNG chỉ vì nhãn lạ "maxexhausttemperature" p79 p80 (tờ in "Max. exhaust temperature", khung tìm "Maximum exhaust temperature": hàng thật, không sinh số) → #1590 thêm vào knownLabels, gộp vào nhánh chạy, chạy tiếp; 506 khối ảnh / 588 ô (96 ô công suất), agent con trang 1–14, tôi trang 0; loại: p80 đúng (tờ in KP-C2750P, công suất 2690/3363, trang KP-C3363P), p93 OAN (ảnh KP-P80P, OCR "KP-P80OP"), p991 model không đủ phiếu (ảnh KPX-SN650P) → mất tờ; ∅ không đủ phiếu: p567 c2 (ảnh 175/219), p443 c1 (ảnh 52/65), p650 c2 (ảnh 1760/ 2200); p54 khối lượng OCR 7480 (ảnh 7460), p77 dài 8006 (ảnh 6006), p567 cao 1850 (ảnh 1650) tự bỏ; p982 không PDF, p1130 lỗi đọc
 11	49051281651-1	46	44	2	3	458	0	không dừng; 386 khối ảnh / 458 ô (92 ô công suất), agent con trang 1–10, tôi trang 0; loại: p442 OAN (ảnh KP-B60P, OCR "KP-B6OP"), p683 đúng (tờ KPX-W720P, PRP in N.A, trang KPX-W720S); p158 nhận theo đường C1 (model OCR không đủ phiếu, ảnh KP-SN600P); ∅ không đủ phiếu: p1003 c1 (ảnh 315/394), p1037 c2 (ảnh 17.6/22), p382 c1 / c2 (ảnh 640/800, 720/900), p92 c1 (ảnh 52/65); p687 khối lượng OCR 8096 cả hai cột (ảnh 6096 / 8096) tự bỏ; p64 mẫu tờ khác, thiếu vài nhãn ngoài lõi (ô bỏ, không sinh số); p318 p590 p770 không PDF, p1130 lỗi đọc
+12	49052630757-1 (lỗi kết nối 01:44), -2 (lỗi kết nối 02:06), -3 (02:37–02:50)	44	42	2	4	398	0	không dừng; 335 khối ảnh / 398 ô (88 ô công suất), agent con trang 1–9, tôi trang 0; loại: p177 OAN (ảnh KP-D60P, OCR "KP-D6OP"), p686 model không đủ phiếu (ảnh KPX-W900P) → mất tờ; p312 model I / 1 dễ lẫn (ảnh KP-I40P) nhận theo đường C1; ∅ không đủ phiếu: p1021 c1 (ảnh 17.6/22); p25 cao OCR 1850 (ảnh 1650) tự bỏ; p141 p146 p498 p66 không PDF, p461 p1130 PDF trả 404
 
 # Soát lại công suất lượt 1–3 (12/12/2026): mọi ô c1 / c2 của 133 tờ nhận, ảnh tmp/keypower-crops-power-49011034901-1
 tờ	lượt	c1 nhận	c2 nhận	ảnh	khớp?
@@ -147,3 +148,108 @@ p1095	3	1100/ 1375	1200/ 1500	tmp/keypower-crops-power-49011034901-1	khớp
 p1118	3	100/125	110/137.5	tmp/keypower-crops-power-49011034901-1	khớp
 p1134	3	550/687.5	600/750	tmp/keypower-crops-power-49011034901-1	khớp
 p274 (oil / coolant / intake)	3	130 L / 120 L / 1.15 m3/s	-	tmp/keypower-crops-power-49013064041-1	khớp
+
+# 101 trang trong _sitemap.tsv không ghi 50 / 60 Hz và không có trong queue.txt (13/12/2026, phân loại theo tên trang): 0 tổ máy phát
+mã	loại	trang
+p1151	tích điện (ESS)	https://www.keypower.com/kpbs-5015l-liquid-cooled-battery-storage-container_p1151.html
+p1150	tích điện (ESS)	https://www.keypower.com/kpes-50-120a-air-cooled-hybrid-cabinet_p1150.html
+p1149	tích điện (ESS)	https://www.keypower.com/kpes-1000-2170l-all-in-one-ess-container_p1149.html
+p1148	tích điện (ESS)	https://www.keypower.com/kpes-125-261l-all-in-one-ess-cabinet_p1148.html
+p970	đèn chiếu sáng	https://www.keypower.com/kplt-b600s-led-light-tower_p970.html
+p969	đèn chiếu sáng	https://www.keypower.com/kplt-b1600h-led-light-tower_p969.html
+p968	đèn chiếu sáng	https://www.keypower.com/kplt-l600ms-led-light-tower_p968.html
+p967	đèn chiếu sáng	https://www.keypower.com/kplt-l1600e-led-light-tower_p967.html
+p966	đèn chiếu sáng	https://www.keypower.com/kplt-l1600c-led-light-tower_p966.html
+p965	máy bơm diesel	https://www.keypower.com/kppw12-cummins-engine-qsz13-p450-diesel-pump_p965.html
+p964	máy bơm diesel	https://www.keypower.com/kppw12-cummins-engine-6ltaa8-9-p310-diesel-pump_p964.html
+p963	máy bơm diesel	https://www.keypower.com/kppw10-cummins-engine-6ctaa8-3-p260-diesel-pump_p963.html
+p962	máy bơm diesel	https://www.keypower.com/kppw10-cummins-engine-6bt5-9-p130-diesel-pump_p962.html
+p961	máy bơm diesel	https://www.keypower.com/kppw8-cummins-engine-6btaa5-9-p180-diesel-pump_p961.html
+p960	máy bơm diesel	https://www.keypower.com/kppw8-cummins-engine-4bta3-9-p80-diesel-pump_p960.html
+p959	máy bơm diesel	https://www.keypower.com/kppw6-cummins-engine-4bt3-9-p55-diesel-pump_p959.html
+p958	máy bơm diesel	https://www.keypower.com/kppw6-cummins-engine-4b3-9-p40-diesel-pump_p958.html
+p957	tải giả	https://www.keypower.com/kplb-7500-6000kw-7500kva-combined-resistive-and-inductive-load-bank_p957.html
+p956	tải giả	https://www.keypower.com/kplb-6875-5500kw-6875kva-combined-resistive-and-inductive-load-bank_p956.html
+p955	tải giả	https://www.keypower.com/kplb-6250-5000kw-6250kva-combined-resistive-and-inductive-load-bank_p955.html
+p954	tải giả	https://www.keypower.com/kplb-5625-4500kw-5625kva-combined-resistive-and-inductive-load-bank_p954.html
+p953	tải giả	https://www.keypower.com/kplb-5000-4000kw-5000kva-combined-resistive-and-inductive-load-bank_p953.html
+p952	tải giả	https://www.keypower.com/kplb-4375-3500kw-4375kva-combined-resistive-and-inductive-load-bank_p952.html
+p951	tải giả	https://www.keypower.com/kplb-3750-3000kw-3750kva-combined-resistive-and-inductive-load-bank_p951.html
+p950	tải giả	https://www.keypower.com/kplb-3625-2900kw-3625kva-combined-resistive-and-inductive-load-bank_p950.html
+p949	tải giả	https://www.keypower.com/kplb-3500-2800kw-3500kva-combined-resistive-and-inductive-load-bank_p949.html
+p948	tải giả	https://www.keypower.com/kplb-3375-2700kw-3375kva-combined-resistive-and-inductive-load-bank_p948.html
+p947	tải giả	https://www.keypower.com/kplb-3250-2600kw-3250kva-combined-resistive-and-inductive-load-bank_p947.html
+p946	tải giả	https://www.keypower.com/kplb-3125-2500kw-3125kva-combined-resistive-and-inductive-load-bank_p946.html
+p945	tải giả	https://www.keypower.com/kplb-3000-2400kw-3000kva-combined-resistive-and-inductive-load-bank_p945.html
+p944	tải giả	https://www.keypower.com/kplb-2875-2300kw-2875kva-combined-resistive-and-inductive-load-bank_p944.html
+p943	tải giả	https://www.keypower.com/kplb-2750-2200kw-2750kva-combined-resistive-and-inductive-load-bank_p943.html
+p942	tải giả	https://www.keypower.com/kplb-2625-2100kw-2625kva-combined-resistive-and-inductive-load-bank_p942.html
+p941	tải giả	https://www.keypower.com/kplb-2500-2000kw-2500kva-combined-resistive-and-inductive-load-bank_p941.html
+p940	tải giả	https://www.keypower.com/kplb-2375-1900kw-2375kva-combined-resistive-and-inductive-load-bank_p940.html
+p939	tải giả	https://www.keypower.com/kplb-2250-1800kw-2250kva-combined-resistive-and-inductive-load-bank_p939.html
+p938	tải giả	https://www.keypower.com/kplb-2125-1700kw-2125kva-combined-resistive-and-inductive-load-bank_p938.html
+p937	tải giả	https://www.keypower.com/kplb-2000-1600kw-2000kva-combined-resistive-and-inductive-load-bank_p937.html
+p936	tải giả	https://www.keypower.com/kplb-1875-1500kw-1875kva-combined-resistive-and-inductive-load-bank_p936.html
+p935	tải giả	https://www.keypower.com/kplb-1750-1400kw-1750kva-combined-resistive-and-inductive-load-bank_p935.html
+p934	tải giả	https://www.keypower.com/kplb-1625-1300kw-1625kva-combined-resistive-and-inductive-load-bank_p934.html
+p933	tải giả	https://www.keypower.com/kplb-1500-1200kw-1500kva-combined-resistive-and-inductive-load-bank_p933.html
+p932	tải giả	https://www.keypower.com/kplb-1375-1100kw-1375kva-combined-resistive-and-inductive-load-bank_p932.html
+p931	tải giả	https://www.keypower.com/kplb-1250-1000kw-1250kva-combined-resistive-and-inductive-load-bank_p931.html
+p930	tải giả	https://www.keypower.com/kplb-1125-900kw-1125kva-combined-resistive-and-inductive-load-bank_p930.html
+p929	tải giả	https://www.keypower.com/kplb-1000-800kw-1000kva-combined-resistive-and-inductive-load-bank_p929.html
+p928	tải giả	https://www.keypower.com/kplb-875-700kw-875kva-combined-resistive-and-inductive-load-bank_p928.html
+p927	tải giả	https://www.keypower.com/kplb-750-600kw-750kva-combined-resistive-and-inductive-load-bank_p927.html
+p926	tải giả	https://www.keypower.com/kplb-625-500kw-620kva-combined-resistive-and-inductive-load-bank_p926.html
+p925	tải giả	https://www.keypower.com/kplb-500-400kw-500kva-combined-resistive-and-inductive-load-bank_p925.html
+p924	tải giả	https://www.keypower.com/kplb-375-300kw-375kva-combined-resistive-and-inductive-load-bank_p924.html
+p923	tải giả	https://www.keypower.com/kplb-250-200kw-250kva-combined-resistive-and-inductive-load-bank_p923.html
+p922	tải giả	https://www.keypower.com/kplb-125-100kw-125kva-combined-resistive-and-inductive-load-bank_p922.html
+p921	tải giả	https://www.keypower.com/kplb-6000-6000kw-resistive-load-bank_p921.html
+p920	tải giả	https://www.keypower.com/kplb-5500-5500kw-resistive-load-bank_p920.html
+p919	tải giả	https://www.keypower.com/kplb-5000-5000kw-resistive-load-bank_p919.html
+p918	tải giả	https://www.keypower.com/kplb-4500-4500kw-resistive-load-bank_p918.html
+p917	tải giả	https://www.keypower.com/kplb-4000-4000kw-resistive-load-bank_p917.html
+p916	tải giả	https://www.keypower.com/kplb-3500-3500kw-resistive-load-bank_p916.html
+p915	tải giả	https://www.keypower.com/kplb-3000-3000kw-resistive-load-bank_p915.html
+p914	tải giả	https://www.keypower.com/kplb-2900-2900kw-resistive-load-bank_p914.html
+p913	tải giả	https://www.keypower.com/kplb-2600-2600kw-resistive-load-bank_p913.html
+p912	tải giả	https://www.keypower.com/kplb-2800-2800kw-resistive-load-bank_p912.html
+p911	tải giả	https://www.keypower.com/kplb-2700-2700kw-resistive-load-bank_p911.html
+p900	tải giả	https://www.keypower.com/kplb-2500-2500kw-resistive-load-bank_p900.html
+p899	tải giả	https://www.keypower.com/kplb-2400-2400kw-resistive-load-bank_p899.html
+p898	tải giả	https://www.keypower.com/kplb-2300-2300kw-resistive-load-bank_p898.html
+p897	tải giả	https://www.keypower.com/kplb-2200-2200kw-resistive-load-bank_p897.html
+p896	tải giả	https://www.keypower.com/kplb-2100-2100kw-resistive-load-bank_p896.html
+p895	tải giả	https://www.keypower.com/kplb-2000-2000kw-resistive-load-bank_p895.html
+p894	tải giả	https://www.keypower.com/kplb-1900-1900kw-resistive-load-bank_p894.html
+p893	tải giả	https://www.keypower.com/kplb-1800-1800kw-resistive-load-bank_p893.html
+p892	tải giả	https://www.keypower.com/kplb-1700-1700kw-resistive-load-bank_p892.html
+p891	tải giả	https://www.keypower.com/kplb-1600-1600kw-resistive-load-bank_p891.html
+p890	tải giả	https://www.keypower.com/kplb-1500-1500kw-resistive-load-bank_p890.html
+p889	tải giả	https://www.keypower.com/kplb-1400-1400kw-resistive-load-bank_p889.html
+p888	tải giả	https://www.keypower.com/kplb-1300-1300kw-resistive-load-bank_p888.html
+p887	tải giả	https://www.keypower.com/kplb-1200-1200kw-resistive-load-bank_p887.html
+p886	tải giả	https://www.keypower.com/kplb-1100-1100kw-resistive-load-bank_p886.html
+p885	tải giả	https://www.keypower.com/kplb-1000-1000kw-resistive-load-bank_p885.html
+p884	tải giả	https://www.keypower.com/kplb-900-900kw-resistive-load-bank_p884.html
+p883	tải giả	https://www.keypower.com/kplb-800-800kw-resistive-load-bank_p883.html
+p882	tải giả	https://www.keypower.com/kplb-700-700kw-resistive-load-bank_p882.html
+p881	tải giả	https://www.keypower.com/kplb-600-600kw-resistive-load-bank_p881.html
+p880	tải giả	https://www.keypower.com/kplb-500-500kw-resistive-load-bank_p880.html
+p879	tải giả	https://www.keypower.com/kplb-400-400kw-resistive-load-bank_p879.html
+p878	tải giả	https://www.keypower.com/kplb-300-300kw-resistive-load-bank_p878.html
+p877	tải giả	https://www.keypower.com/kplb-200-200kw-resistive-load-bank_p877.html
+p876	tải giả	https://www.keypower.com/kplb-100-100kw-resistive-load-bank_p876.html
+p873	bồn dầu	https://www.keypower.com/kpft-5000d-5000l-fuel-tank_p873.html
+p872	bồn dầu	https://www.keypower.com/kpft-4000d-4000l-fuel-tank_p872.html
+p871	bồn dầu	https://www.keypower.com/kpft-3000d-3000l-fuel-tank_p871.html
+p870	bồn dầu	https://www.keypower.com/kpft-2500d-2500l-fuel-tank_p870.html
+p869	bồn dầu	https://www.keypower.com/kpft-2000d-2000l-fuel-tank_p869.html
+p868	bồn dầu	https://www.keypower.com/kpft-1500d-1500l-fuel-tank_p868.html
+p867	bồn dầu	https://www.keypower.com/kpft-1000d-1000l-fuel-tank_p867.html
+p866	bồn dầu	https://www.keypower.com/kpft-800d-800l-fuel-tank_p866.html
+p865	máy xúc mini	https://www.keypower.com/kp25-8-2-5t-yanmar-engine-mini-excavator_p865.html
+p858	bồn dầu	https://www.keypower.com/kpft-500d-500l-fuel-tank_p858.html
+p857	máy xúc mini	https://www.keypower.com/kp20-8-2t-perkins-engine-mini-excavator_p857.html
+p856	máy bơm diesel	https://www.keypower.com/kppw4-cummins-engine-404d-22g-diesel-pump_p856.html
+# ngoài 101 trang: p1146, p1147 là máy phát khí gas 50 Hz (không phải diesel), cũng không trong queue.txt
