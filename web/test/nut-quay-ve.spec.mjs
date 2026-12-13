@@ -132,3 +132,61 @@ for (const width of [360, 390]) test(`điện thoại ${width}: cột giá trị
   expect(cols.length).toBeGreaterThan(0);
   for (const [label, value] of cols) expect(value).toBeGreaterThan(label * 1.3);
 });
+
+// Khoa 13/12/2026: hai nút "← trang trước" và "← Danh sách" cùng một dòng ở mọi trang chi tiết, cả khi tên dài và khi trang tự vẽ lại.
+const DETAILS = [
+  ["nhà cung cấp", "#dong-co", async (page) => { await firstItem(page); await page.locator("#mdl .mscroll [data-supopen]").first().click(); }, "#supBack"],
+  ["động cơ", "#goi/" + RICH, async (page) => { await openTab(page, "config"); await page.locator("#dbody [data-catopen]").filter({ visible: true }).first().click(); }, "#catBack"],
+  ["nhà thầu", "#goi/" + RICH, async (page) => { await page.locator("#dbody [data-bdopen]").first().click(); }, "#bdBack"],
+  ["chủ đầu tư", "#goi/" + RICH, async (page) => { await page.locator("#dbody [data-invopen]").first().click(); }, "#invBack"],
+];
+for (const width of [360, 1366]) for (const [name, hash, go, list] of DETAILS) test(`hai nút quay về cùng một dòng: ${name} (${width} px)`, async ({ page }) => {
+  test.setTimeout(90000);
+  await page.setViewportSize({ width, height: 800 });
+  await openApp(page, hash);
+  await go(page);
+  const same = async () => {
+    await expect(page.locator(list)).toBeVisible({ timeout: 60000 });
+    const b = page.locator(".dethead [data-navback]");
+    await expect(b).toBeVisible();
+    const [x, y, m] = [await b.boundingBox(), await page.locator(list).boundingBox(), await page.locator("#mdl").boundingBox()];
+    expect(Math.abs(x.y - y.y)).toBeLessThan(1);
+    expect(Math.abs(x.height - y.height)).toBeLessThan(1);
+    expect(x.x + x.width).toBeLessThan(y.x);
+    expect(y.x + y.width).toBeLessThanOrEqual(m.x + m.width);
+  };
+  await same();
+  // Tên dài: cắt bằng "…", nút kia không xuống dòng.
+  await page.locator("[data-navback] span").filter({ visible: true }).last().evaluate((e) => { e.textContent = "← " + "CÔNG TY TNHH TÊN RẤT DÀI ".repeat(8); });
+  await same();
+  // Trang tự vẽ lại (dữ liệu về, không có lượt bấm): nút trở lại đúng chỗ.
+  await page.evaluate(() => { const r = document.querySelector("#mdl .dethead > .row"); document.querySelector("#mback").remove(); r.append(document.createElement("i")); });
+  await same();
+  await page.locator(list).click();
+  await expect(page.locator("#mdl .mbanner + #mback [data-navback]")).toBeVisible(); // danh sách: nút ngay dưới tên màn
+});
+
+test("điện thoại: bộ lọc Nhà cung cấp và Thông số cấu hình gập sẵn, bấm thì mở; máy tính luôn hiện", async ({ page }) => {
+  test.setTimeout(90000);
+  for (const [hash, box] of [["#nha-cung-cap", "#supFilt"], ["#dong-co", "#catFilt"], ["#to-may", "#catFilt"]]) {
+    await page.setViewportSize({ width: 390, height: 800 });
+    await page.goto("about:blank");
+    await openApp(page, hash);
+    await expect(page.locator(box + "Tg")).toHaveAttribute("aria-expanded", "false", { timeout: 60000 });
+    await expect(page.locator(box + " input").first()).toBeHidden();
+    await page.locator(box + "Tg").click();
+    await expect(page.locator(box + " input").first()).toBeVisible();
+    await page.locator(box + "Tg").click();
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await expect(page.locator(box + " input").first()).toBeVisible();
+  }
+});
+
+for (const width of [390, 1280]) test(`hồ sơ nhà cung cấp: nút Xóa sát mép phải, sau nút Loại trừ (${width} px)`, async ({ page }) => {
+  await page.setViewportSize({ width, height: 800 });
+  await openApp(page, "#nha-cung-cap");
+  await page.locator('#supBody tr[data-supopen="kaichen-jiangsu"] .hlname').click();
+  const [d, r] = [await page.locator("#supDel").boundingBox(), await page.locator(".supnamerow > .row").boundingBox()];
+  expect(Math.abs(d.x + d.width - (r.x + r.width))).toBeLessThan(2);
+  expect(await page.locator("#supDel").evaluate((e) => e.nextElementSibling)).toBe(null);
+});
