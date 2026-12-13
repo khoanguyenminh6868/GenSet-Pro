@@ -1,5 +1,7 @@
 # ten-bdk-dung-may (phiên con, nhánh ten-bdk-dung-may)
 - 2026-12-13 08:40 UTC: ĐẦU CUỐI, chờ soát — b8926b66a66fdd6f44b6f4ec667d881775ed4d36. XONG, chờ soát số đo. PR #1584 nháp, không merge, không đẩy thêm lên nhánh mã.
+- 08:49 UTC: trên GitHub có commit gộp main 32a9116e (cha b8926b66 + main 5cd9aef1, tài khoản chủ repo qua GitHub, không phải phiên này) → đầu PR nay là 32a9116e;
+  mã của PR không đổi so với b8926b66. Số đo trên đây là của b8926b66 ↔ main 08968fc1.
 - CI b8926b66: suppliers, web, server xanh. Test suppliers cục bộ 3.012 / 3.012 xanh.
 - Số đo (main 08968fc1 ↔ nhánh, 988 gói / 1.126 lượt, 0 lỗi; không gọi API tốn tiền, không ghi web):
   - Top 30: đổi thành viên 0, thứ tự 0, điểm 0. Chỉ chữ lý do BĐK đổi (1.107 lượt / 25.664 dòng).
