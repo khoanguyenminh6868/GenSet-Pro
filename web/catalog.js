@@ -5280,6 +5280,9 @@
     // (Khoa 13/12/2026 brief "Đọc lại đi", câu 3: a compression ratio / displacement / cylinder count of a re-read sheet that
     // DIFFERS from what another source writes for the same engine is left out, word for word, as fdk-energy's FDK_COMPR_DROP)
     [1166, "LG100WP", "WP6D132E201", ["compr"], "Khoa 13/12/2026 (đọc lại longkai, câu 3)", "tờ mới ghi \"| Compression ratio | 18\"; depco-power n2027 ghi \"| Cyle | 4 Staoke | Compression ratio | 17.5:1\": hai nguồn khác nhau, bỏ ô nén của tờ, không ghi số thay"],
+    // (Khoa duyệt 13/12/2026 câu 1 của nghiem-thu/longkai-doc-lai: a figure only longkai writes, the same "17.3：1" its template prints on
+    // the QSB sheets n1053 / n1069; it alone ruled 94 rows of other suppliers out. QSNT-G1 14 and QSK38-G6 14.5 stay.)
+    [1074, "LG160C", "QSL8.9-G2", ["compr"], "Khoa 13/12/2026 (đọc lại longkai, câu 1)", "tờ ghi \"| Compression ratio | 17.3：1\" cho QSL8.9-G2, đúng số khuôn longkai in trên tờ QSB (n1053 QSB3.9-G2, n1069 QSB6.7-G3); không nguồn nào khác ghi nén QSL8.9-G2: bỏ riêng ô nén, giữ mọi số khác"],
   ].map(([n, genset, engine, keys, khoa, why]) => ({ genset, engine, keys, khoa, why: `[longkai-power n${n} ${genset}] ${why}` }));
   // Sheets whose head kW is NOT read (soát #1542 N4, điều phối 12/12/2026: "tờ absurd giữ chỉ kVA", the sheets row-flags flagged
   // `absurd` were left out of LONGKAI_HEAD_KW): set + engine word for word; the kVA of the level stays.

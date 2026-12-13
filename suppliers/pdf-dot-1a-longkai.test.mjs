@@ -73,6 +73,13 @@ test("ngoại lệ dropspec cũ (nay `drop` của mẫu): kết quả giữ nguy
   assert.equal(val(at(1069), "cyl"), "6 in line");
   // n1166 (tờ mới): nén 18 ≠ depco 17.5 → bỏ ô nén (câu 3).
   assert.equal(val(at(1166), "compr"), undefined);
+  // n1074 LG160C QSL8.9-G2 "17.3：1" (một nguồn, số khuôn của tờ QSB; Khoa duyệt 13/12/2026): bỏ riêng ô nén, số khác giữ.
+  assert.equal(val(at(1074), "compr"), undefined);
+  assert.equal(val(at(1074), "cyl"), "6 in line");
+  assert.ok(at(1074).lines.rows.includes("| Compression ratio | 17.3：1"));
+  // QSNT-G1 (n1080) 14, QSK38-G6 (n1111) 14.5: giữ.
+  assert.equal(val(at(1080), "compr"), "14.0：1");
+  assert.equal(val(at(1111), "compr"), "14.5:1");
 });
 
 test("tiêu hao ≈ 0,06 L/kWh (Khoa 24/11/2026: n1085 LG288C, n1104 LG520C): luật kiểm chéo của tờ tự bỏ, không cần ngoại lệ", () => {
