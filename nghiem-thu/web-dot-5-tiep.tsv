@@ -1,0 +1,215 @@
+pr	luot	loai	ncc	dong	ly_do
+comappower	IB2200012854#0	vào	longkai-power	longkai-power|K4100ZDS|||LG38KF|52|41|47|38|K4100ZDS|OP1700*750*1150|AT2288*950*1280|	lấp chỗ dòng ra (điểm 159 không đổi)
+comappower	IB2200012854#0	ra	longkai-power	longkai-power|4BD1Z|||LG40I|55|44|50|40|4BD1Z|OP1850*800*1150|AT2388*1000*1450|	luật dung tích của HSMT loại MỌI dòng động cơ 4BD1Z: comappower là nguồn dung tích duy nhất của mã (3.856L)
+comappower	IB2200021336#0	vào	yongcai-elecmama	yongcai-elecmama|6CT83GM115|UCM274E||CCFJ100JWDC|100|125|DCEC|6CT83GM115|115KW|6|2494|MPH1004|UCM274E	lấp chỗ dòng ra (điểm 233 không đổi)
+comappower	IB2200021336#0	vào	comappower	comappower|CA6DF217DYFD10W|||GENERATORMODEL|COMFW125(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|125KVA/100KW|STANDBYPOWER|1375KVA/110KW|ENGINEBRAND&MODEL|F	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2200021336#0	ra	comappower	comappower|1106A70TG1|||COM150PE|150KVA|120KW|135KVA|108KW|1106A70TG1|6|COM150PE	bị đẩy ra (điểm 216 không đổi)
+comappower	IB2200021336#0	ra	yongcai-elecmama	yongcai-elecmama|WP6CD12015|||CCFJ100YWWC|100|125|WEICHAI|WP6CD12015|120KW|6|200|MPH1004|SBHW4D100	bị đẩy ra (điểm 169 không đổi)
+comappower	IB2200026268#1	vào	comappower	comappower|WP23D33E200|||GENERATORMODEL|COMWP33(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|30KVA/24KW|STANDBYPOWER|33KVA/264KW|ENGINEBRAND&MODEL|WEICHAIWP2	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2200026268#1	vào	comappower	comappower|4TNV98GGE|||GENERATORMODEL|COMYM33(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|30KVA/24KW|STANDBYPOWER|33KVA/264KW|ENGINEBRAND&MODEL|YANMAR4TNV98	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2200026268#1	ra	comappower	comappower|Y4102D|||COM33|33KVA|264KW|30KVA|24KW|Y4102D|4|COM33	bị đẩy ra (điểm 229 không đổi)
+comappower	IB2200026268#1	ra	comappower	comappower|4B39G2|||COM35C|35KVA|28KW|31KVA|25KW|4B39G2|4|COM35C	bị đẩy ra (điểm 226 không đổi)
+comappower	IB2200030282#0	vào	elitech-power	elitech-power|R6105AZD||MODEL:EPS110RCA3S|110KVA|3PHASE|50HZ|POWER(KVA)|110|ENGINEMODEL|R6105AZD|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTENDE	điểm đổi 189 → 197 (+8 = thêm một loại thông số cho khoá động cơ R6105AZD từ tờ comappower)
+comappower	IB2200030282#0	vào	gordon-power	gordon-power|R6105AZD|||GDW125|90|1125|100|125|R6105AZD|1800|110|2987|6105×135|701|199×100×135|270×102×152	điểm đổi 187 → 195 (+8 = thêm một loại thông số cho khoá động cơ R6105AZD từ tờ comappower)
+comappower	IB2200030282#0	ra	hosem-power	hosem-power|WP6CD132E200|||AWC100M|100|125|50/400|WP6CD132E200|120/1500|2125*1250*1170|1640	bị đẩy ra (điểm 191 không đổi)
+comappower	IB2200030282#0	ra	sunny-weifang	sunny-weifang|6105AZLD|TFW1004||DB100GF|100/125|6105AZLD|TFW1004|2500*780*1240|1700	bị đẩy ra (điểm 191 không đổi)
+comappower	IB2200046063#0	vào	comappower	comappower|3TNV88GGE|||GENERATORMODEL|COMYM14(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|125KVA/10KW|STANDBYPOWER|1375KVA/11KW|ENGINEBRAND&MODEL|YANMAR3TNV	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2200046063#0	ra	comappower	comappower|YD385D|||COM14|14KVA|11KW|13KVA|10KW|YD385D|3|COM14	bị đẩy ra (điểm 205 không đổi)
+comappower	IB2200053768#0	vào	comappower	comappower|3TNV88GGE|||GENERATORMODEL|COMYM14(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|125KVA/10KW|STANDBYPOWER|1375KVA/11KW|ENGINEBRAND&MODEL|YANMAR3TNV	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2200053768#0	vào	lei-shing-hong	lei-shing-hong|403A15G1|||机组功率主用|主用10KW/备用13KVA	lấp chỗ dòng ra (điểm 135 không đổi)
+comappower	IB2200053768#0	ra	comappower	comappower|403A15G1|||COM14PE|14KVA|11KW|13KVA|10KW|403A15G1|3|COM14PE	bị đẩy ra (điểm 225 không đổi)
+comappower	IB2200053768#0	ra	perkins-wuxi	perkins-wuxi|403D15G|||TYPICALELECTRICALOUTPUT|131175KVA(10414KWE)131175KVA(10414KWE)	bị đẩy ra (điểm 149 không đổi)
+comappower	IB2200060818#0	thứ tự			cùng tập dòng, đổi thứ tự
+comappower	IB2200083057#0	vào	comappower	comappower|D2765A11|||GENERATORMODEL|COMLR500(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|500KVA/400KW|STANDBYPOWER|550KVA/440KW|ENGINEBRAND&MODEL|LAMBERTD2	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2200083057#0	ra	comappower	comappower|TAD1650GE|||COM568V|568KVA|454KW|516KVA|413KW|TAD1650GE|6|COM568V	bị đẩy ra (điểm 226 không đổi)
+comappower	IB2300042675#0	vào	wintpower	wintpower|WD258D22|LSA462L6||WTW275E|275|220KW|250|200KW|WD258D22|LSA462L6|UCD274K|WT274L200N	lấp chỗ dòng ra (điểm 205 không đổi)
+comappower	IB2300042675#0	ra	bobig-power	bobig-power|6D10D235A|BW274K||BLB275|200|250|220|275|6D10D235A|235|BW274K|2900*950*1760|3800*1300*1700	luật dung tích của HSMT loại MỌI dòng động cơ 6D10D235A: comappower là nguồn dung tích duy nhất của mã (9.726L)
+comappower	IB2300046166#1	vào	comappower	comappower|WP13D405E200|||GENERATORMODEL|COMWP440(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|400KVA/320KW|STANDBYPOWER|440KVA/352KW|ENGINEBRAND&MODEL|WEICH	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2300046166#1	ra	comappower	comappower|TAD1354GE|||COM440V|440KVA|352KW|400KVA|320KW|TAD1354GE|6|COM440V	bị đẩy ra (điểm 229 không đổi)
+comappower	IB2300067330#0	vào	comappower	comappower|3TNV88GGE|||GENERATORMODEL|COMYM14(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|125KVA/10KW|STANDBYPOWER|1375KVA/11KW|ENGINEBRAND&MODEL|YANMAR3TNV	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2300067330#0	ra	comappower	comappower|YD385D|||COM14|14KVA|11KW|13KVA|10KW|YD385D|3|COM14	bị đẩy ra (điểm 205 không đổi)
+comappower	IB2300123990#0	vào	comappower	comappower|N4100DS30|||GENERATORMODEL|COMKF33(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|30KVA/24KW|STANDBYPOWER|33KVA/264KW|ENGINEBRAND&MODEL|KOFON4100DS3	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2300123990#0	ra	sunkings	sunkings|4BT39G|||SCF35|24|30|28|35|4BT39G|≤214|4|39|102*120	bị đẩy ra (điểm 389 không đổi)
+comappower	IB2300135189#0	vào	comappower	comappower|WP23D33E200|||GENERATORMODEL|COMWP33(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|30KVA/24KW|STANDBYPOWER|33KVA/264KW|ENGINEBRAND&MODEL|WEICHAIWP2	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2300135189#0	vào	comappower	comappower|4TNV98GGE|||GENERATORMODEL|COMYM33(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|30KVA/24KW|STANDBYPOWER|33KVA/264KW|ENGINEBRAND&MODEL|YANMAR4TNV98	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2300135189#0	ra	comappower	comappower|4B39G2|||COM35C|35KVA|28KW|31KVA|25KW|4B39G2|4|COM35C	bị đẩy ra (điểm 226 không đổi)
+comappower	IB2300135189#0	ra	comappower	comappower|Y4100D|||COM34|34KVA|27KW|31KVA|25KW|Y4100D|4|COM34	bị đẩy ra (điểm 226 không đổi)
+comappower	IB2300147913#0	vào	comappower	comappower|WP10D200E200|||GENERATORMODEL|COMWP220(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|200KVA/160KW|STANDBYPOWER|220KVA/176KW|ENGINEBRAND&MODEL|WEICH	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2300147913#0	ra	comappower	comappower|6M16G220/5|||COM220B|220KVA|176KW|160KVA|200KW|6M16G220/5|6|COM220B	bị đẩy ra (điểm 229 không đổi)
+comappower	IB2300163186#3	vào	sr-genset	sr-genset|6DTAA89G23|SA274216||264|242|240|220|6DTAA89G23|ELEC|SA274216|2950*1300*1680|3900*1300*2000	trước bị luật dung tích loại; số đông dung tích 6DTAA89G23 nay là 8.9 (3 phiếu: comappower, jet-power, waeta) nhờ phiếu comappower
+comappower	IB2300163186#3	ra	mecca-power	mecca-power|YC6MK265ZD20|||MC220YC|220|176|200|160|YC6MK265ZD20|CN|404|6L/TC|103|E|2950*1020*1700|2060	bị đẩy ra (điểm 189 không đổi)
+comappower	IB2300189145#0	vào	longkai-power	longkai-power|LR4M3LRD(G3)|||LG100YTO|138|110|125|100|LR4M3LRD(G3)|OP2250*880*1350|AT2938*1080*1690|	lấp chỗ dòng ra (điểm 161 không đổi)
+comappower	IB2300189145#0	vào	kaihua-genset	kaihua-genset|P086T11|||KH100GF|1375|110|125|100|P086T11|2650X950X1400|1800	lấp chỗ dòng ra (điểm 161 không đổi)
+comappower	IB2300189145#0	ra	bobig-power	bobig-power|CA6DF217DYFD10W|BW274D||BFA138|100|125|110|138|CA6DF217DYFD10W|125|BW274D|2350*950*1580|3100*1040*1420	luật dung tích của HSMT loại MỌI dòng động cơ CA6DF217DYFD10W: comappower là nguồn dung tích duy nhất của mã (7.13L)
+comappower	IB2300189145#0	ra	acepow-fuan	acepow-fuan|CA6DF217DYFD10W|UC274DS||APF100|100|125|110|1375|UC274DS|100|110|CA6DF217DYFD10W	luật dung tích của HSMT loại MỌI dòng động cơ CA6DF217DYFD10W: comappower là nguồn dung tích duy nhất của mã (7.13L)
+comappower	IB2300204696#0	vào	elitech-power	elitech-power|YCA05190GS50||MODEL:EPS1253VY|125KVA|3PHASE|50HZ|POWER(KVA)|125|ENGINEMODEL|YCA05190GS50|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|E	lấp chỗ dòng ra (điểm 161 không đổi)
+comappower	IB2300204696#0	ra	elitech-power	elitech-power|CA6DF217DYFD10W||MODEL:EPS120FWA3S|120KVA|3PHASE|50HZ|POWER(KVA)|120|ENGINEMODEL|CA6DF217DYFD10W|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|	luật dung tích của HSMT loại MỌI dòng động cơ CA6DF217DYFD10W: comappower là nguồn dung tích duy nhất của mã (7.13L)
+comappower	IB2300212042#0	thứ tự			cùng tập dòng, đổi thứ tự
+comappower	IB2300239791#0	vào	comappower	comappower|LR4B5D|||GENERATORMODEL|COMYT50(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|50KVA/40KW|STANDBYPOWER|55KVA/44KW|ENGINEBRAND&MODEL|YTOLR4B5D(WATERC	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2300239791#0	vào	comappower	comappower|4TNV106GGE|||GENERATORMODEL|COMYM55(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|50KVA/40KW|STANDBYPOWER|55KVA/44KW|ENGINEBRAND&MODEL|YANMAR4TNV10	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2300239791#0	vào	comappower	comappower|4HT43G21|||GENERATORMODEL|COMSD45(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|56KVA/45KW|STANDBYPOWER|61KVA/50KW|ENGINEBRAND&MODEL|SDEC4HT43G21(W	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2300239791#0	ra	comappower	comappower|4TNV106T|||COM62|62KVA|496KW|563KVA|45KW|4TNV106T|4|COM62	bị đẩy ra (điểm 192 không đổi)
+comappower	IB2300239791#0	ra	lister-petter	lister-petter|SA435G1||SA435G1495446551440504455596556562550635569ELECTRICSTAGEIICHANGEABLE$4,040	bị đẩy ra (điểm 75 không đổi)
+comappower	IB2300239791#0	ra	lister-petter	lister-petter|LP430EVG2S566||LP430EVG2S56649544655154005044055ECUSTAGEVCHANGEABLE$11,789	bị đẩy ra (điểm 75 không đổi)
+comappower	IB2300252125#0	vào	gordon-power	gordon-power|V8128×142|||GDDS450|320|400|360|560|P158LE|1500|363|651|V8128×142|146|298×143×195|450×170×223	lấp chỗ dòng ra (điểm 365 không đổi)
+comappower	IB2300252125#0	ra	bobig-power	bobig-power|D2765A11|BW354D||BLB523|380|475|418|523|D2765A11|420|BW354D|3200*1350*2460|4500*1810*2360	luật dung tích của HSMT loại MỌI dòng động cơ D2765A11: comappower là nguồn dung tích duy nhất của mã (12.6L)
+comappower	IB2300305099#0	vào	comappower	comappower|WT108231DE|||GENERATORMODEL|COMKF275(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|250KVA/200KW|STANDBYPOWER|275KVA/220KW|ENGINEBRAND&MODEL|KOFOWT1	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2300305099#0	ra	voltgent	voltgent|DC09320A0262|||VS3005S5|300|240|275|220|SCANIA|DC09320A0262|[EN][RU][ES][PT]	bị đẩy ra (điểm 163 không đổi)
+comappower	IB2300307974#0	vào	comappower	comappower|CA6DF217DYFD10W|||GENERATORMODEL|COMFW125(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|125KVA/100KW|STANDBYPOWER|1375KVA/110KW|ENGINEBRAND&MODEL|F	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2300307974#0	vào	bdadl-shanghai	bdadl-shanghai|1106A70TG1|||BDAP110|110/137|珀金斯|1106A70TG1|6|66|16|≤211|2410*930*1650|1550	lấp chỗ dòng ra (điểm 125 không đổi)
+comappower	IB2300307974#0	ra	comappower	comappower|1106A70TG1|||COM150PE|150KVA|120KW|135KVA|108KW|1106A70TG1|6|COM150PE	bị đẩy ra (điểm 216 không đổi)
+comappower	IB2300307974#0	ra	lister-petter	lister-petter|LP665G1||LP665G1128141122135110138120150136150130144120150132165ELECTRICSTAGEIISWITCHABLE$8,106	bị đẩy ra (điểm 60 không đổi)
+comappower	IB2300356137#0	vào	rcg-power	rcg-power|R74GE|R644||R80D5/S|80KVA/64KW|88KVA/70KW|R74GE|R644|PDF	lấp chỗ dòng ra (điểm 165 không đổi)
+comappower	IB2300356137#0	ra	acepow-fuan	acepow-fuan|WP41D100E210|UC274C||APD94|3|75|94|DEUTZ|WP41D100E210|90|UC274C	luật dung tích của HSMT loại MỌI dòng động cơ WP41D100E210: comappower là nguồn dung tích duy nhất của mã (4.087L)
+comappower	IB2300364488#0	thứ tự			cùng tập dòng, đổi thứ tự
+comappower	IB2300364915#0	vào	comappower	comappower|QSZ13G3|||GENERATORMODEL|COMC550(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|500KVA/400KW|STANDBYPOWER|550KVA/440KW|ENGINEBRAND&MODEL|CUMMINSQSZ1	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2300364915#0	vào	comappower	comappower|D2765A11|||GENERATORMODEL|COMLR500(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|500KVA/400KW|STANDBYPOWER|550KVA/440KW|ENGINEBRAND&MODEL|LAMBERTD2	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2300364915#0	vào	gordon-power	gordon-power|D22B3|||GDVM625|450|5625|500|625|D22B3|1800|525|122|V12128×142|21927|336×140×202|510×170×243	lấp chỗ dòng ra (điểm 92 không đổi)
+comappower	IB2300364915#0	ra	comappower	comappower|DP158LC|||COM575DS|575KVA|460KW|519KVA|415KW|DP158LC|8|COM575DS	bị đẩy ra (điểm 225 không đổi)
+comappower	IB2300364915#0	ra	comappower	comappower|DP158LD|||COM580DS|580KVA|463KW|526KVA|421KW|DP158LD|8|COM580DS	bị đẩy ra (điểm 224 không đổi)
+comappower	IB2300364915#0	ra	simpson-power	simpson-power|YC6T660D30|||SP0440DY|440/550|YC6T660D30|3400×1240×2200|SP0440DYPDF	bị đẩy ra (điểm 15 không đổi)
+comappower	IB2400030643#0	vào	comappower	comappower|6DTAA89G23|||GENERATORMODEL|COMSD200(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|250KVA/200KW|STANDBYPOWER|275KVA/220KW|ENGINEBRAND&MODEL|SDEC6DT	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400030643#0	vào	comappower	comappower|YM6S4LD|||GENERATORMODEL|COMYT250(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|250KVA/200KW|STANDBYPOWER|275KVA/220KW|ENGINEBRAND&MODEL|YTOYM6S4LD	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400030643#0	ra	comappower	comappower|YC6MK360D30|||COM275|275KVA|220KW|250KVA|200KW|YC6MK360D30|6|COM275	bị đẩy ra (điểm 229 không đổi)
+comappower	IB2400030643#0	ra	comappower	comappower|YC6MK350LD20|||COM275|275KVA|220KW|250KVA|200KW|YC6MK350LD20|6|COM275	bị đẩy ra (điểm 229 không đổi)
+comappower	IB2400111485#0	vào	comappower	comappower|WT108231DE|||GENERATORMODEL|COMKF275(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|250KVA/200KW|STANDBYPOWER|275KVA/220KW|ENGINEBRAND&MODEL|KOFOWT1	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400111485#0	vào	comappower	comappower|6D10D235A|||GENERATORMODEL|COMLR250(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|250KVA/200KW|STANDBYPOWER|275KVA/220KW|ENGINEBRAND&MODEL|LAMBERT6	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400111485#0	ra	kaihua-genset	kaihua-genset|DC09320A0262|||KH220GF|NONE|NONE|275|220|DC09320A0262|3400*1300*1900|2600	bị đẩy ra (điểm 363 không đổi)
+comappower	IB2400111485#0	ra	voltgent	voltgent|C87TEVP0400|||VFP3305S5|330|264|300|240|FPT|C87TEVP0400|[EN][RU][ES][PT]	bị đẩy ra (điểm 361 không đổi)
+comappower	IB2400120387#0	vào	comappower	comappower|N4105ZDS|||GENERATORMODEL|COMKF66(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|60KVA/48KW|STANDBYPOWER|66KVA/53KW|ENGINEBRAND&MODEL|KOFON4105ZDS(W	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400120387#0	ra	comappower	comappower|YC4D100ZD20|||COM75|75KVA|60KW|69KVA|55KW|YC4D100ZD20|4|COM75	bị đẩy ra (điểm 414 không đổi)
+comappower	IB2400122312#0	vào	comappower	comappower|6DTAA89G23|||GENERATORMODEL|COMSD200(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|250KVA/200KW|STANDBYPOWER|275KVA/220KW|ENGINEBRAND&MODEL|SDEC6DT	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400122312#0	ra	comappower	comappower|1506AE88TAG3|||COM275PE|1100KVA|880KW|250KVA|200KW|1506AE88TAG3|6|COM275PE	bị đẩy ra (điểm 229 không đổi)
+comappower	IB2400186078#1	vào	comappower	comappower|3TNV88GGE|||GENERATORMODEL|COMYM14(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|125KVA/10KW|STANDBYPOWER|1375KVA/11KW|ENGINEBRAND&MODEL|YANMAR3TNV	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400186078#1	ra	comappower	comappower|3TNV88|||COM14|14KVA|112KW|125KVA|10KW|3TNV88|3|COM14	bị đẩy ra (điểm 201 không đổi)
+comappower	IB2400216393#0	vào	bobig-power	bobig-power|6D10D235A|BW274K||BLB275|200|250|220|275|6D10D235A|235|BW274K|2900*950*1760|3800*1300*1700	điểm đổi 205 → 213 (+8 = thêm một loại thông số cho khoá động cơ 6D10D235A từ tờ comappower)
+comappower	IB2400216393#0	vào	uleengen	uleengen|6D10D235A|274K||UH250GF|200|250|6D10D235A|274K	điểm đổi 205 → 213 (+8 = thêm một loại thông số cho khoá động cơ 6D10D235A từ tờ comappower)
+comappower	IB2400216393#0	ra	ettes-power	ettes-power|6R1600G10F|||ET300|220|275|240|300|6R1600G10F|274|6L|TBA|3120*1180*1800|2950|	bị đẩy ra (điểm 211 không đổi)
+comappower	IB2400216393#0	ra	kaihua-genset	kaihua-genset|6R1600G10F|||KH224GF|308|246|280|224|6R1600G10F|3000X1335X1880|2795	bị đẩy ra (điểm 209 không đổi)
+comappower	IB2400238834#0	vào	comappower	comappower|4HTAA43G22|||GENERATORMODEL|COMSD100(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|125KVA/100KW|STANDBYPOWER|138KVA/110KW|ENGINEBRAND&MODEL|SDEC4HT	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400238834#0	ra	comappower	comappower|YC4A205D32|||COM165|165KVA|132KW|150KVA|120KW|YC4A205D32|4|COM165	bị đẩy ra (điểm 185 không đổi)
+comappower	IB2400249622#1	vào	comappower	comappower|P086TI|||GENERATORMODEL|COMDS220(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|200KVA/160KW|STANDBYPOWER|220KVA/176KW|ENGINEBRAND&MODEL|DOOSANP086T	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400249622#1	ra	comappower	comappower|YC6A305D32|||COM240|240KVA|192KW|219KVA|175KW|YC6A305D32|6|COM240	bị đẩy ra (điểm 220 không đổi)
+comappower	IB2400285076#0	vào	comappower	comappower|WP10D200E200|||GENERATORMODEL|COMWP220(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|200KVA/160KW|STANDBYPOWER|220KVA/176KW|ENGINEBRAND&MODEL|WEICH	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400285076#0	ra	comappower	comappower|YC6A305D32|||COM240|240KVA|192KW|219KVA|175KW|YC6A305D32|6|COM240	bị đẩy ra (điểm 220 không đổi)
+comappower	IB2400298819#0	vào	wintpower	wintpower|WD258D22|LSA462L6||WTW275E|275|220KW|250|200KW|WD258D22|LSA462L6|UCD274K|WT274L200N	lấp chỗ dòng ra (điểm 205 không đổi)
+comappower	IB2400298819#0	ra	bobig-power	bobig-power|6D10D235A|BW274K||BLB275|200|250|220|275|6D10D235A|235|BW274K|2900*950*1760|3800*1300*1700	luật dung tích của HSMT loại MỌI dòng động cơ 6D10D235A: comappower là nguồn dung tích duy nhất của mã (9.726L)
+comappower	IB2400299108#0	vào	comappower	comappower|LR4B5D|||GENERATORMODEL|COMYT50(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|50KVA/40KW|STANDBYPOWER|55KVA/44KW|ENGINEBRAND&MODEL|YTOLR4B5D(WATERC	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400299108#0	ra	comappower	comappower|YD4EZLD|||COM66|66KVA|53KW|60KVA|48KW|YD4EZLD|4|COM66	bị đẩy ra (điểm 209 không đổi)
+comappower	IB2400299108#1	vào	comappower	comappower|N4105ZDS|||GENERATORMODEL|COMKF66(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|60KVA/48KW|STANDBYPOWER|66KVA/53KW|ENGINEBRAND&MODEL|KOFON4105ZDS(W	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400299108#1	ra	comappower	comappower|YC4D100ZD20|||COM75|75KVA|60KW|69KVA|55KW|YC4D100ZD20|4|COM75	bị đẩy ra (điểm 214 không đổi)
+comappower	IB2400299108#2	vào	comappower	comappower|YC6B135ZD20|||GENERATORMODEL|COMYC80(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|100KVA/80KW|STANDBYPOWER|110KVA/88KW|ENGINEBRAND&MODEL|YUCHAIYC6	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400299108#2	vào	comappower	comappower|R6105AZD|||GENERATORMODEL|COMW110(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|100KVA/80KW|STANDBYPOWER|110KVA/88KW|ENGINEBRAND&MODEL|RICARDOR6105	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400299108#2	ra	comappower	comappower|6BTA59G2|||COM125C|125KVA|100KW|114KVA|91KW|6BTA59G2|6|COM125C	bị đẩy ra (điểm 215 không đổi)
+comappower	IB2400299108#2	ra	lister-petter	lister-petter|LP443EG5||LP443EG510611710011190110100125120132114126100125110138ECUSTAGEIIISWITCHABLE$8,651	bị đẩy ra (điểm 65 không đổi)
+comappower	IB2400352866#0	vào	comappower	comappower|QSZ13G3|||GENERATORMODEL|COMC550(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|500KVA/400KW|STANDBYPOWER|550KVA/440KW|ENGINEBRAND&MODEL|CUMMINSQSZ1	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400352866#0	ra	comappower	comappower|KTA19G3|||COM563C|563KVA|450KW|513KVA|410KW|KTA19G3|6|COM563C	bị đẩy ra (điểm 527 không đổi)
+comappower	IB2400371783#0	vào	comappower	comappower|P126TIII|||GENERATORMODEL|COMDS330(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|300KVA/240KW|STANDBYPOWER|330KVA/264KW|ENGINEBRAND&MODEL|DOOSANP12	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400371783#0	vào	comappower	comappower|YC6MJ480LD21|||COM375|375KVA|300KW|350KVA|280KW|YC6MJ480LD21|6|COM375	lấp chỗ dòng ra (điểm 180 không đổi)
+comappower	IB2400371783#0	ra	comappower	comappower|2806AE18TAG2|||COM700PE|313KVA|250KW|650KVA|520KW|2806AE18TAG2|6|COM700PE	bị đẩy ra (điểm 225 không đổi)
+comappower	IB2400371783#0	ra	comappower	comappower|NTA855G1|||COM344C|344KVA|275KW|313KVA|250KW|NTA855G1|6|COM344C	bị đẩy ra (điểm 225 không đổi)
+comappower	IB2400427929#3	vào	elitech-power	elitech-power|904JE36TAG1||MODEL:EPS503VP|50KVA|3PHASE|50HZ|POWER(KVA)|50|ENGINEMODEL|904JE36TAG1|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND	lấp chỗ dòng ra (điểm 154 không đổi)
+comappower	IB2400427929#3	vào	previa-ningde	previa-ningde|4JB1TS|||PR40I|55|44|50|40|4JB1TS|OP1700*750*1100|AT2188*900*1280	lấp chỗ dòng ra (điểm 49 không đổi)
+comappower	IB2400427929#3	ra	acepow-fuan	acepow-fuan|4BD1Z|UC224D||API40|40|50|44|55|UC224D|40|44|4BD1Z	luật dung tích của HSMT loại MỌI dòng động cơ 4BD1Z: comappower là nguồn dung tích duy nhất của mã (3.856L)
+comappower	IB2400427929#3	ra	longkai-power	longkai-power|4BD1Z|||LG40I|55|44|50|40|4BD1Z|OP1850*800*1150|AT2388*1000*1450|	luật dung tích của HSMT loại MỌI dòng động cơ 4BD1Z: comappower là nguồn dung tích duy nhất của mã (3.856L)
+comappower	IB2400439995#0	vào	kaichen-jiangsu	kaichen-jiangsu|618ZLD|||200|250|220|275|250KVA|RICARDO|618ZLD|KAICHEN|KCI250|ELECTRONIC4FOLDPROTECTION+AUTOMATICSTART|SILENTTYPE|3600*1400*1950|3300|100AH|CAPA	lấp chỗ dòng ra (điểm 205 không đổi)
+comappower	IB2400439995#0	ra	bobig-power	bobig-power|6D10D235A|BW274K||BLB275|200|250|220|275|6D10D235A|235|BW274K|2900*950*1760|3800*1300*1700	luật dung tích của HSMT loại MỌI dòng động cơ 6D10D235A: comappower là nguồn dung tích duy nhất của mã (9.726L)
+comappower	IB2400448320#1	vào	comappower	comappower|1506AE88TAG5|||GENERATORMODEL|COMP330(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|300KVA/240KW|STANDBYPOWER|330KVA/264KW|ENGINEBRAND&MODEL|PERKIN	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400448320#1	ra	comappower	comappower|1506AE88TAG5|||COM385PE|385KVA|308KW|350KVA|280KW|1506AE88TAG5|6|COM385PE	bị đẩy ra (điểm 212 không đổi)
+comappower	IB2400481114#0	vào	rcg-power	rcg-power|YCA08350D30|WR274K||RYC250D5S|250KVA/200KW|275KVA/220KW|YCA08350D30|WR274K|PDF	lấp chỗ dòng ra (điểm 205 không đổi)
+comappower	IB2400481114#0	ra	bobig-power	bobig-power|6D10D235A|BW274K||BLB275|200|250|220|275|6D10D235A|235|BW274K|2900*950*1760|3800*1300*1700	luật dung tích của HSMT loại MỌI dòng động cơ 6D10D235A: comappower là nguồn dung tích duy nhất của mã (9.726L)
+comappower	IB2400484488#0	vào	comappower	comappower|1506AE88TAG5|||GENERATORMODEL|COMP330(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|300KVA/240KW|STANDBYPOWER|330KVA/264KW|ENGINEBRAND&MODEL|PERKIN	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400484488#0	vào	comappower	comappower|P126TIII|||GENERATORMODEL|COMDS330(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|300KVA/240KW|STANDBYPOWER|330KVA/264KW|ENGINEBRAND&MODEL|DOOSANP12	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400484488#0	ra	comappower	comappower|YC6MK420LD20|||COM344|344KVA|275KW|313KVA|250KW|YC6MK420LD20|6|COM344	bị đẩy ra (điểm 225 không đổi)
+comappower	IB2400484488#0	ra	comappower	comappower|2806AE18TAG2|||COM700PE|313KVA|250KW|650KVA|520KW|2806AE18TAG2|6|COM700PE	bị đẩy ra (điểm 225 không đổi)
+comappower	IB2400491226#0	vào	comappower	comappower|WP10D200E200|||GENERATORMODEL|COMWP220(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|200KVA/160KW|STANDBYPOWER|220KVA/176KW|ENGINEBRAND&MODEL|WEICH	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400491226#0	vào	yongcai-elecmama	yongcai-elecmama|6LTAA89GM200|UCM274K||CCFJ180JWDC|180|225|DCEC|6LTAA89GM200|200KW|6|4375|MPH1804|UCM274K	lấp chỗ dòng ra (điểm 224 không đổi)
+comappower	IB2400491226#0	vào	comappower	comappower|612668DE|||GENERATORMODEL|COMW220(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|200KVA/160KW|STANDBYPOWER|220KVA/176KW|ENGINEBRAND&MODEL|RICARDO612	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400491226#0	vào	bdadl-shanghai	bdadl-shanghai|6CTAA83G2|||BDAC160|160/200|东风康明斯|6CTAA83G2|6|83|24|≤205|2500*850*1600|1400	lấp chỗ dòng ra (điểm 139 không đổi)
+comappower	IB2400491226#0	ra	comappower	comappower|6CTAA83G2|||COM220C|220KVA|176KW|200KVA|160KW|6CTAA83G2|6|COM220C	bị đẩy ra (điểm 229 không đổi)
+comappower	IB2400491226#0	ra	comappower	comappower|1506AE88TAG2|||COM250PE|1000KVA|800KW|230KVA|184KW|1506AE88TAG2|6|COM250PE	bị đẩy ra (điểm 214 không đổi)
+comappower	IB2400491226#0	ra	yongcai-elecmama	yongcai-elecmama|QC10ZLD|||YCM180QC|248|198|225|180|QC10ZLD|ELECMAMA274J|2550|1020|1550|1500	bị đẩy ra (điểm 184 không đổi)
+comappower	IB2400491226#0	ra	bdadl-shanghai	bdadl-shanghai|P086TI|||BDA180GF|180|225|韩国斗山|P086TI|6|111*139|8071|202|2600×1000×1500|1800	bị đẩy ra (điểm 126 không đổi)
+comappower	IB2400546306#0	vào	comappower	comappower|CA6DF217DYFD10W|||GENERATORMODEL|COMFW125(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|125KVA/100KW|STANDBYPOWER|1375KVA/110KW|ENGINEBRAND&MODEL|F	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400546306#0	ra	bdadl-shanghai	bdadl-shanghai|1106A70TG1|||BDAP110|110/137|珀金斯|1106A70TG1|6|66|16|≤211|2410*930*1650|1550	bị đẩy ra (điểm 129 không đổi)
+comappower	IB2400573523#0	vào	comappower	comappower|DP158LC|||GENERATORMODEL|COMDS500(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|450KVA/360KW|STANDBYPOWER|500KVA/400KW|ENGINEBRAND&MODEL|DOOSANDP15	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2400573523#0	ra	comappower	comappower|DP158LC|||COM510DS|510KVA|408KW|460KVA|368KW|DP158LC|8|COM510DS	bị đẩy ra (điểm 214 không đổi)
+comappower	IB2400595350#0	vào	uleengen	uleengen|WP41CD66E200|MPH404||CCFJ40W|40|50|WP41CD66E200|60|4|105*118|4087|1500|IMOII|MPH404|1580*720*1200|520	lấp chỗ dòng ra (điểm 205 không đổi)
+comappower	IB2400595350#0	ra	acepow-fuan	acepow-fuan|4BD1Z|UC224D||API40|40|50|44|55|UC224D|40|44|4BD1Z	luật dung tích của HSMT loại MỌI dòng động cơ 4BD1Z: comappower là nguồn dung tích duy nhất của mã (3.856L)
+comappower	IB2500056085#0	vào	comappower	comappower|6KTAA25G36|||GENERATORMODEL|COMSD400(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|500KVA/400KW|STANDBYPOWER|550KVA/440KW|ENGINEBRAND&MODEL|SDEC6KT	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2500056085#0	ra	comappower	comappower|YC6TD780D31|||COM625|625KVA|500KW|563KVA|450KW|YC6TD780D31|6|COM625	bị đẩy ra (điểm 216 không đổi)
+comappower	IB2500140418#0	vào	comappower	comappower|3TNV88GGE|||GENERATORMODEL|COMYM14(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|125KVA/10KW|STANDBYPOWER|1375KVA/11KW|ENGINEBRAND&MODEL|YANMAR3TNV	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2500140418#0	ra	comappower	comappower|403A15G1|||COM14PE|14KVA|11KW|13KVA|10KW|403A15G1|3|COM14PE	bị đẩy ra (điểm 225 không đổi)
+comappower	IB2500198948#0	vào	comappower	comappower|6DTAA89G23|||GENERATORMODEL|COMSD200(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|250KVA/200KW|STANDBYPOWER|275KVA/220KW|ENGINEBRAND&MODEL|SDEC6DT	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2500198948#0	vào	comappower	comappower|YM6S4LD|||GENERATORMODEL|COMYT250(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|250KVA/200KW|STANDBYPOWER|275KVA/220KW|ENGINEBRAND&MODEL|YTOYM6S4LD	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2500198948#0	ra	comappower	comappower|YC6MK360D30|||COM275|275KVA|220KW|250KVA|200KW|YC6MK360D30|6|COM275	bị đẩy ra (điểm 229 không đổi)
+comappower	IB2500198948#0	ra	comappower	comappower|YC6MK350LD20|||COM275|275KVA|220KW|250KVA|200KW|YC6MK350LD20|6|COM275	bị đẩy ra (điểm 229 không đổi)
+comappower	IB2500222084#0	vào	comappower	comappower|YC4D60D21|||GENERATORMODEL|COMYC32(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|40KVA/32KW|STANDBYPOWER|44KVA/35KW|ENGINEBRAND&MODEL|YUCHAIYC4D60D	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2500222084#0	ra	eastern-lion-fuan	eastern-lion-fuan|YC4D60D21|EL224C||GF/GFSYC34|34|43|38|48|YC4D60D21|40|EL224C|34|SMARTGEN6120|DETAIL	bị đẩy ra (điểm 223 không đổi)
+comappower	IB2500271735#0	vào	comappower	comappower|WP10D200E200|||GENERATORMODEL|COMWP220(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|200KVA/160KW|STANDBYPOWER|220KVA/176KW|ENGINEBRAND&MODEL|WEICH	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2500271735#0	vào	comappower	comappower|612668DE|||GENERATORMODEL|COMW220(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|200KVA/160KW|STANDBYPOWER|220KVA/176KW|ENGINEBRAND&MODEL|RICARDO612	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2500271735#0	ra	comappower	comappower|6M16G250/5|||COM250B|250KVA|200KW|184KVA|230KW|6M16G250/5|6|COM250B	bị đẩy ra (điểm 214 không đổi)
+comappower	IB2500271735#0	ra	comappower	comappower|PO86TI|||COM220DS|220KVA|176KW|200KVA|160KW|PO86TI|6|COM220DS	bị đẩy ra (điểm 197 không đổi)
+comappower	IB2500327119#1	vào	comappower	comappower|YC6B135ZD20|||GENERATORMODEL|COMYC80(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|100KVA/80KW|STANDBYPOWER|110KVA/88KW|ENGINEBRAND&MODEL|YUCHAIYC6	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2500327119#1	vào	comappower	comappower|R6105AZD|||GENERATORMODEL|COMW110(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|100KVA/80KW|STANDBYPOWER|110KVA/88KW|ENGINEBRAND&MODEL|RICARDOR6105	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2500327119#1	ra	comappower	comappower|6BTA59G2|||COM125C|125KVA|100KW|114KVA|91KW|6BTA59G2|6|COM125C	bị đẩy ra (điểm 215 không đổi)
+comappower	IB2500327119#1	ra	lister-petter	lister-petter|LP443EG5||LP443EG510611710011190110100125120132114126100125110138ECUSTAGEIIISWITCHABLE$8,651	bị đẩy ra (điểm 65 không đổi)
+comappower	IB2500327119#2	vào	comappower	comappower|4HTAA43G22|||GENERATORMODEL|COMSD100(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|125KVA/100KW|STANDBYPOWER|138KVA/110KW|ENGINEBRAND&MODEL|SDEC4HT	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2500327119#2	ra	comappower	comappower|YC4A180LD20|||COM138|138KVA|110KW|125KVA|100KW|YC4A180LD20|4|COM138	bị đẩy ra (điểm 229 không đổi)
+comappower	IB2500364714#0	vào	comappower	comappower|6KTAA25G36|||GENERATORMODEL|COMSD400(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|500KVA/400KW|STANDBYPOWER|550KVA/440KW|ENGINEBRAND&MODEL|SDEC6KT	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2500364714#0	vào	lister-petter	lister-petter|LP613EG3||LP613EG3450495435480400500435544////////ECUSTAGEIII/$26,786	lấp chỗ dòng ra (điểm 75 không đổi)
+comappower	IB2500364714#0	ra	comappower	comappower|KTA19G3A|||COM550C|550KVA|440KW|500KVA|400KW|KTA19G3A|6|COM550C	bị đẩy ra (điểm 229 không đổi)
+comappower	IB2500364714#0	ra	changsong-weifang	changsong-weifang|changsong-weifang|3008TAG3A|||400GF|400/500|3008TAG3A|3300*1406*1860|4120	bị đẩy ra (điểm 75 không đổi)
+comappower	IB2500410768#2	vào	sr-genset	sr-genset|6DTAA89G23|SA274216||264|242|240|220|6DTAA89G23|ELEC|SA274216|2950*1300*1680|3900*1300*2000	trước bị luật dung tích loại; số đông dung tích 6DTAA89G23 nay là 8.9 (3 phiếu: comappower, jet-power, waeta) nhờ phiếu comappower
+comappower	IB2500410768#2	ra	mecca-power	mecca-power|YC6MK265ZD20|||MC220YC|220|176|200|160|YC6MK265ZD20|CN|404|6L/TC|103|E|2950*1020*1700|2060	bị đẩy ra (điểm 189 không đổi)
+comappower	IB2500611943#0	vào	comappower	comappower|6BG1Z1|||GENERATORMODEL|COMIS110(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|100KVA/80KW|STANDBYPOWER|110KVA/88KW|ENGINEBRAND&MODEL|ISUZU6BG1Z1(W	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2500611943#0	ra	previa-ningde	previa-ningde|6BG1Z1|||PR50I|110|88|100|80|6BG1Z1|OP2250*880*1300|AT3288*1130*1850	bị đẩy ra (điểm 84 không đổi)
+comappower	IB2600164177#0	vào	comappower	comappower|4HTAA43G22|||GENERATORMODEL|COMSD100(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|125KVA/100KW|STANDBYPOWER|138KVA/110KW|ENGINEBRAND&MODEL|SDEC4HT	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2600164177#0	ra	comappower	comappower|YC4A180LD20|||COM138|138KVA|110KW|125KVA|100KW|YC4A180LD20|4|COM138	bị đẩy ra (điểm 229 không đổi)
+comappower	IB2600194231#0	vào	yongcai-elecmama	yongcai-elecmama|6CT83GM115|UCM274E||CCFJ100JWDC|100|125|DCEC|6CT83GM115|115KW|6|2494|MPH1004|UCM274E	lấp chỗ dòng ra (điểm 233 không đổi)
+comappower	IB2600194231#0	vào	comappower	comappower|4HTAA43G22|||GENERATORMODEL|COMSD100(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|125KVA/100KW|STANDBYPOWER|138KVA/110KW|ENGINEBRAND&MODEL|SDEC4HT	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2600194231#0	ra	comappower	comappower|6BT59G2|||COM138C|138KVA|110KW|125KVA|100KW|6BT59G2(G84E1)|6|COM138C	bị đẩy ra (điểm 225 không đổi)
+comappower	IB2600194231#0	ra	yongcai-elecmama	yongcai-elecmama|1006TAG|ELECMAMA274E||YCM108LO|149|119|135|108|LOVOL|1006TAG|121|6|28L/H|ELECMAMA274E|112KW	bị đẩy ra (điểm 224 không đổi)
+comappower	IB2600252022#0	vào	comappower	comappower|YC6B135ZD20|||GENERATORMODEL|COMYC80(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|100KVA/80KW|STANDBYPOWER|110KVA/88KW|ENGINEBRAND&MODEL|YUCHAIYC6	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2600252022#0	ra	eastern-lion-fuan	eastern-lion-fuan|YC6B135ZD20|EL274C||GF/GFSYC80|80|100|89|111|YC6B135ZD20|90|EL274C|80|SMARTGEN6120|DETAIL	bị đẩy ra (điểm 213 không đổi)
+comappower	IB2600252436#0	vào	comappower	comappower|6KTAA25G36|||GENERATORMODEL|COMSD400(SUPERSILENTCANOPY/OPENFRAMEOPTIONAL)|PRIMEPOWER|500KVA/400KW|STANDBYPOWER|550KVA/440KW|ENGINEBRAND&MODEL|SDEC6KT	bản ghi mới (tờ dọc comappower n114–n192)
+comappower	IB2600252436#0	ra	comappower	comappower|YC6TD780D31|||COM625|625KVA|500KW|563KVA|450KW|YC6TD780D31|6|COM625	bị đẩy ra (điểm 216 không đổi)
+victory-khong-nap	n160	engine	victory-generator	D1105-B2BG / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	YD380D / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	V1505-E2BG / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	403A-15G1 / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	YD480D / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	D1703-E2BG / tổ máy TL9000	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	403A-15G2 / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	YND485D / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	V2203-E2BG / tổ máy TL12000	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	V2003-T-E2BG / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	404A-22G1 / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	YSD490D / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	D1105-B2BG / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	YD380D / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	V1505-E2BG / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	403D-15G / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	YD480D / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	D1703-E2BG / tổ máy TL9000	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	YND485D / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	V2203-E2BG / tổ máy TL12000	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	404D-22G / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	V2003-T-E2BG / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n160	engine	victory-generator	YSD490D / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n162	engine	victory-generator	LT63 / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n162	alternator	victory-generator	VT950 / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n162	engine	victory-generator	LT73 / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n162	alternator	victory-generator	VT1100 / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n162	engine	victory-generator	LT63 / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n162	alternator	victory-generator	VT950 / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n162	engine	victory-generator	LT73 / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n162	alternator	victory-generator	VT1100 / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n165	engine	victory-generator	LT87 / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n165	alternator	victory-generator	VT1200C / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n165	engine	victory-generator	LT87 / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n165	alternator	victory-generator	VT1200CL / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n165	engine	victory-generator	LT87 / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n165	alternator	victory-generator	VT1200C / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n165	engine	victory-generator	LT87 / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
+victory-khong-nap	n165	alternator	victory-generator	VT1200CL / tổ máy None	trang mới (n160 tháp đèn; n162 / n165 máy xăng 0,65–1,2 kVA): không nạp
