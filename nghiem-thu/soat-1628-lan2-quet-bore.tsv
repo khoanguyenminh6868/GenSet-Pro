@@ -1,0 +1,296 @@
+NCC	n	bảng	model	bore	cyl	disp	L tính	lệch %	kết quả
+aosif	1080	180	QSG12-G3	132 mm × 144 mm	6	11.8L	11.82	0.2	đạt
+aosif	1089	198	VTA28-G6	140 mm × 152 mm	12	28.0 L	28.08	0.3	đạt
+aosif	1091	202	QST30-G3	140.0 mm × 165.1	12	30.5 L	30.50	-0.0	đạt
+aosif	1093	205	QST30-G4	140 mm × 165 mm	12	30.48 L	30.48	-0.0	đạt
+aosif	1101	221	QSK60-G3	159 mm × 190 mm	16	60.2 L	60.36	0.3	đạt
+aosif	1104	228	QSK78-G18	170 mm × 190 mm	18	77.6 L	77.63	0.0	đạt
+aosif	1105	230	QSK78-G9	170 mm × 190 mm	18	77.6 L	77.63	0.0	đạt
+aosif	1106	232	QSK95-G5	190 mm × 210 mm	16	95 L	95.27	0.3	đạt
+aosif	1107	234	QSK95-G4	190 mm × 210 mm	16	95 L	95.27	0.3	đạt
+huali-shandong	2002	0	WP2.3D33E200	89 mm × 92 mm		2.289 L			không đủ cyl/disp
+huali-shandong	2002	0	HLF30	89 mm × 92 mm		2.289 L			không đủ cyl/disp
+huali-shandong	2003	1	WP4.1D66E200	105 mm × 118 mm		4.087 L			không đủ cyl/disp
+huali-shandong	2003	1	HLF50	105 mm × 118 mm		4.087 L			không đủ cyl/disp
+huali-shandong	2007	5	WP13D385E200	127 mm × 165 mm		12.54 L			không đủ cyl/disp
+huali-shandong	2007	5	HLF300	127 mm × 165 mm		12.54 L			không đủ cyl/disp
+huali-shandong	2009	7	6M33D725E310	150 mm × 185 mm		19.6 L			không đủ cyl/disp
+huali-shandong	2009	7	HLF600	150 mm × 185 mm		19.6 L			không đủ cyl/disp
+jiuan-power	105	4	6M33D725E310	150mm × 185mm	6 Inline	19.6L	19.62	0.1	đạt
+jiuan-power	112	11	SC8D280D2	114mm × 135mm	6 Inline	8.27L	8.27	-0.0	đạt
+jiuan-power	115	14	WP10D238E200	126mm × 130mm	6 Inline	9.726L	9.73	-0.0	đạt
+jiuan-power	116	15	WP10D264E200	126mm × 130mm	6 Inline	9.726L	9.73	-0.0	đạt
+jiuan-power	117	16	WP10D200E200	126mm × 130mm	6 Inline	9.726L	9.73	-0.0	đạt
+jiuan-power	118	17	WP10D320E200	126mm × 130mm	6 Inline	9.726L	9.73	-0.0	đạt
+jiuan-power	120	19	KTA38-G2	159mm × 159mm					không đủ cyl/disp
+jiuan-power	121	20	6ZTAA13-G2	130mm × 163mm					không đủ cyl/disp
+jiuan-power	122	21	6ZTAA13-G2	130mm × 163mm					không đủ cyl/disp
+jiuan-power	123	22	1206A-E70TTAG3	105mm × 135mm	6 Inline	7.01L	7.01	0.1	đạt
+jiuan-power	124	23	2206C-E13TAG2	130mm × 157mm	6 Inline	12.5L	12.50	0.0	đạt
+jiuan-power	126	25	1103A-33TG1	105mm × 127mm	3 Inline	3.3L	3.30	-0.0	đạt
+jiuan-power	127	26	WP13D510E311	127mm × 165mm	6 Inline	12.54L	12.54	0.0	đạt
+jiuan-power	136	35	1706A-E93TAG1	115mm × 149mm	6 Inline	9.3L	9.29	-0.2	đạt
+jiuan-power	137	36	1706A-E93TAG2	115mm × 149mm	6 Inline	9.29L	9.29	-0.0	đạt
+jiuan-power	138	37	1106A-70TAG3	105mm × 135mm	6 Inline	7.01L	7.01	0.1	đạt
+jiuan-power	139	38	1206A-E70TTAG3	105mm × 135mm	6 Inline	7.01L	7.01	0.1	đạt
+jiuan-power	141	40	1106A-70TG1	105mm × 135mm	6 Inline	7.01L	7.01	0.1	đạt
+jiuan-power	146	45	6ZTAA13-G2	130mm × 163mm					không đủ cyl/disp
+jiuan-power	148	46	WP4.1D80E200	105mm × 118mm	4 Inline	4.088L	4.09	-0.0	đạt
+jiuan-power	149	47	WP4.1D80E200	105mm × 118mm	4 Inline	4.088L	4.09	-0.0	đạt
+jiuan-power	150	48	WP10D320E200	126mm × 130mm	6 Inline	9.726L	9.73	-0.0	đạt
+jiuan-power	151	49	WP2.3D48E200	89mm × 92mm	4 Inline	2.289L	2.29	0.0	đạt
+jiuan-power	152	50	WP4.1D113E200	105mm × 118mm	4 Inline	4.088L	4.09	-0.0	đạt
+jiuan-power	153	51	SC7H205D2	105mm × 124mm	6 Inline	6.44L	6.44	0.0	đạt
+jiuan-power	156	54	WP13D490E310	127mm × 165mm	6 Inline	12.54L	12.54	0.0	đạt
+jiuan-power	167	66	1104C-44TAG2	105mm × 127mm	4 Inline	4.4L	4.40	-0.0	đạt
+jiuan-power	169	68	1103A-33TG1	105mm × 127mm	3 Inline	3.3L	3.30	-0.0	đạt
+jiuan-power	172	71	1104C-44TAG2	105mm × 127mm	4 Inline	4.4L	4.40	-0.0	đạt
+ronsun-power	104	3	12V190 Series	190mm × 215mm					không đủ cyl/disp
+ronsun-power	119	18	H16V190ZLZ-2	190mm × 215mm					không đủ cyl/disp
+sunkings	116	15	NTA855-G2A	140mm × 152mm		14L			không đủ cyl/disp
+superwatt-swt	101	0	6ETAA11.8-G31	128 mm x 153 mm	6 cylinders, in-line	11.8 L	11.81	0.1	đạt
+superwatt-swt	104	4	KTA19-G3	159 mm x 159 mm	6 cylinders, in-line	19 L	18.94	-0.3	đạt
+superwatt-swt	105	5	YC6TD840-D31	152 mm x 180 mm	6 cylinders, in-line	19.6 L	19.60	-0.0	đạt
+superwatt-swt	110	10	12M55G4D3/5	180 mm x 215 mm		65.65 L			không đủ cyl/disp
+westinpower	1001	30	4016-61TRG3	160mm ×190mm	16 /60° V	61.123L	61.12	-0.0	đạt
+westinpower	1003	31	20V4000G14F	170 mm×210 mm	20/ 90°V	95.4 L	95.33	-0.1	đạt
+westinpower	1005	32	20V4000G24F	170 mm×210 mm	20 / 90°V	95.4 L	95.33	-0.1	đạt
+westinpower	1007	33	20V4000G34F	170 mm×210 mm	20 / 90°V	95.4 L	95.33	-0.1	đạt
+westinpower	1009	34	20M33G2500/5	150mm×185mm	20/V	65.4L	65.38	-0.0	đạt
+westinpower	1011	35	16V4000G14S	170 mm×210 mm	16 / 90°V	76.3 L	76.27	-0.0	đạt
+westinpower	1014	36	4012-46TWG2A	160mm ×190mm	12/60° V	45.842L	45.84	0.0	đạt
+westinpower	1017	37	4012-46TAG2A	160mm ×190mm	12/60° V	45.842L	45.84	0.0	đạt
+westinpower	1019	38	4016TAG2A	160mm ×190mm	16 /60° V	61.123L	61.12	-0.0	đạt
+westinpower	1023	40	YC12VC2070-D31	200mm×210 mm	12/ V	79.17 L	79.17	-0.0	đạt
+westinpower	1024	41	S12R-PTAA2-C	170 mm×180 mm	12 / 60°V	49.03 L	49.03	-0.0	đạt
+westinpower	1027	42	S16R-PTA-C	170 mm×180 mm	16 / 60°V	65.37 L	65.37	0.0	đạt
+westinpower	1030	43	S16R-PTA2-C	170 mm×180 mm	16 / 60°V	65.37 L	65.37	0.0	đạt
+westinpower	1033	44	S16R-PTAA2-C	170 mm×180 mm	16 / 60°V	65.37 L	65.37	0.0	đạt
+westinpower	1036	45	S16R2-PTAW-C	170 mm×220 mm	16/60°V	79.9 L	79.90	-0.0	đạt
+westinpower	1039	46	18V2000G26F	135 mm×156 mm	18 / 90°V	40.2 L	40.19	-0.0	đạt
+westinpower	1041	47	12V4000G14RF	170 mm×210 mm	12 / 90°V	57.2L	57.20	-0.0	đạt
+westinpower	1044	48	12V4000G24F	170 mm×210 mm	12 / 90°V	57.2L	57.20	-0.0	đạt
+westinpower	1046	49	12V4000G63F	170 mm×210 mm	12 / 90°V	57.2 L	57.20	-0.0	đạt
+westinpower	1047	50	16V4000G14F	170 mm×210 mm	16/ 90°V	76.3 L	76.27	-0.0	đạt
+westinpower	1050	51	12M33G1650/5	150mm×185mm	12/V	39.2L	39.23	0.1	đạt
+westinpower	1057	54	4012-46TAG2A	160mm ×190mm	12/60° V	45.842L	45.84	0.0	đạt
+westinpower	1059	55	18V2000G85	130 mm×150 mm		35.82 L			không đủ cyl/disp
+westinpower	1060	56	16V2000G45	130 mm×150 mm	16 / 90°V	31.84 L	31.86	0.0	đạt
+westinpower	1061	57	18V2000G85	130 mm×150 mm		35.82 L			không đủ cyl/disp
+westinpower	1063	58	4006-23TAG3A	160mm ×190mm	6/ L	22.921L	22.92	0.0	đạt
+westinpower	1066	59	4008TAG2A	160mm ×190mm	8/ L	30.5L	30.56	0.2	đạt
+westinpower	1069	60	16V2000G25	130 mm×150 mm	16 / 90°V	31.84 L	31.86	0.0	đạt
+westinpower	1072	61	16V2000G65	130 mm×150 mm	16 / 90°V	31.84 L	31.86	0.0	đạt
+westinpower	1075	62	12M26G1000/5	150mm×150mm	12/V	31.8L	31.81	0.0	đạt
+westinpower	1077	63	12M26G1100/5	150mm×150mm	12/V	31.8L	31.81	0.0	đạt
+westinpower	1079	64	YC12VTD1350-D30	152mm×180 mm	12/V	39.2 L	39.20	-0.0	đạt
+westinpower	1085	67	2506C-E15TAG1	137 mm ×171 mm	6/ L	15L	15.12	0.8	đạt
+westinpower	1088	68	2506C-E15TAG2	137 mm ×171 mm		15L			không đủ cyl/disp
+westinpower	1092	69	2806C-E18TAG1A	145 mm ×183mm	6/ L	18.13L	18.13	0.0	đạt
+westinpower	1095	70	2806A-E18TAG2	145 mm ×183mm	6/ L	18.13L	18.13	0.0	đạt
+westinpower	1097	71	YC6C1020-D31	200mm×210mm	6/ L	39.584 L	39.58	0.0	đạt
+westinpower	1098	72	6M21G550/5	127mm×165mm	6/L	12.54L	12.54	0.0	đạt
+westinpower	1100	73	1206A-E70TTAG3	105 mm ×135 mm	6/ L	7.01L	7.01	0.1	đạt
+westinpower	1103	74	1706A-E93TAG2	115 mm ×149 mm	6/ L	9.29L	9.29	-0.0	đạt
+westinpower	1106	75	YC6MK350-D30	123mm×145 mm	6/ L	10.34 L	10.34	-0.0	đạt
+westinpower	1107	76	6M16G275/5	126mm×130mm	6/L	9.726L	9.73	-0.0	đạt
+westinpower	1109	77	1506A-E88TAG5	112 mm ×149 mm		8.8L			không đủ cyl/disp
+westinpower	1112	78	1506A-E88TAG5	112 mm ×149 mm		8.8L			không đủ cyl/disp
+westinpower	1114	79	1106A-70TAG2	105 mm ×135 mm	6/ L	7.01L	7.01	0.1	đạt
+westinpower	1117	80	1106A-70TAG4	105 mm ×135 mm	6/ L	7.01L	7.01	0.1	đạt
+westinpower	1118	81	1106A-70TAG3	105 mm ×135 mm		7.01L			không đủ cyl/disp
+westinpower	1123	82	4M10G110/5	105mm×118mm	4/L	4.087L	4.09	0.0	đạt
+westinpower	1125	83	1106A-70TAG3	105 mm ×135 mm		7.01L			không đủ cyl/disp
+westinpower	1128	84	1106A-70TAG3	105 mm ×135 mm		7.01L			không đủ cyl/disp
+westinpower	1130	85	6HTAA6.5-G21	105 mm×124 mm		6.5 L			không đủ cyl/disp
+westinpower	1131	86	6HTAA6.5-G21	105 mm×124 mm		6.5 L			không đủ cyl/disp
+westinpower	1132	87	404A-22G1	84 mm ×100 mm	4 / L	2.216 L	2.22	0.0	đạt
+westinpower	1138	89	1103A-33G	105 mm ×127 mm	3 / L	3.3L	3.30	-0.0	đạt
+westinpower	1141	90	1103A-33TG1	105 mm ×127 mm	3 / L	3.3L	3.30	-0.0	đạt
+westinpower	1144	91	1103A-33TG2	105 mm ×127 mm	3 / L	3.3L	3.30	-0.0	đạt
+westinpower	1147	92	1104C-44TAG2	105 mm ×127 mm	4/ L	4.4L	4.40	-0.0	đạt
+westinpower	1150	93	4M06G44/5	89mm×92 mm	4/L	2.3L	2.29	-0.5	đạt
+winco	1002	6	GC160	64.0 mm x 50.0 mm		160CC			không đủ cyl/disp
+winco	1003	7	VANGUARD 3564	72.0 mm x 70.0 mm		570CC			không đủ cyl/disp
+winco	1004	8	PPG28	89 mm x 100 mm	4	2.5L	2.49	-0.5	đạt
+winco	1005	9	DE23	85 mm x 96 mm	4	2.2L	2.18	-1.0	đạt
+winco	1008	13	DE4040	99 mm x 110 mm	4	3.4 L	3.39	-0.4	đạt
+winco	1010	15	DE50	99 mm x 110 mm	4	3.4 L	3.39	-0.4	đạt
+winco	1011	16	DE50	99 mm x 110 mm	4	3.4 L	3.39	-0.4	đạt
+winco	1013	18	3CE1	88 mm x 90 mm	3	1.6L	1.64	2.6	đạt
+winco	1013	18	3CE1	88 mm x 90 mm	3	1.6L	1.64	2.6	đạt
+winco	1013	18	3CE1	88 mm x 90 mm	3	1.6L	1.64	2.6	đạt
+winco	1013	18	3CE1	88 mm x 90 mm	3	1.6L	1.64	2.6	đạt
+winco	1013	18	3CE1	88 mm x 90 mm	3	1.6L	1.64	2.6	đạt
+winco	1014	19	4LE2NYGV-01E	85 mm x 96 mm	4	2.2L	2.18	-1.0	đạt
+winco	1014	19	4LE2NYGV-01E	85 mm x 96 mm	4	2.2L	2.18	-1.0	đạt
+winco	1014	19	4LE2NYGV-01E	85 mm x 96 mm	4	2.2L	2.18	-1.0	đạt
+winco	1014	19	4LE2NYGV-01E	85 mm x 96 mm	4	2.2L	2.18	-1.0	đạt
+winco	1014	19	4LE2NYGV-01E	85 mm x 96 mm	4	2.2L	2.18	-1.0	đạt
+winco	1015	20	N45 SM1X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1015	20	N45 SM1X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1015	20	N45 SM1X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1015	20	N45 SM1X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1015	20	N45 SM1X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1016	21	N45 SM1X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1016	21	N45 SM1X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1016	21	N45 SM1X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1016	21	N45 SM1X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1016	21	N45 SM1X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1017	22	N45 SM2X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1017	22	N45 SM2X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1017	22	N45 SM2X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1017	22	N45 SM2X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1017	22	N45 SM2X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1018	23	N45 TM2X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1018	23	N45 TM2X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1018	23	N45 TM2X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1018	23	N45 TM2X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1018	23	N45 TM2X	104 mm x 132 mm	4	4.5L	4.49	-0.3	đạt
+winco	1019	24	NEF67 TM1X	104 mm x 132 mm	6	6.7L	6.73	0.4	đạt
+winco	1019	24	NEF67 TM1X	104 mm x 132 mm	6	6.7L	6.73	0.4	đạt
+winco	1019	24	NEF67 TM1X	104 mm x 132 mm	6	6.7L	6.73	0.4	đạt
+winco	1019	24	NEF67 TM1X	104 mm x 132 mm	6	6.7L	6.73	0.4	đạt
+winco	1019	24	NEF67 TM1X	104 mm x 132 mm	6	6.7L	6.73	0.4	đạt
+winco	1020	25	NEF67 TM1X	104 mm x 132 mm	6	6.7L	6.73	0.4	đạt
+winco	1020	25	NEF67 TM1X	104 mm x 132 mm	6	6.7L	6.73	0.4	đạt
+winco	1020	25	NEF67 TM1X	104 mm x 132 mm	6	6.7L	6.73	0.4	đạt
+winco	1020	25	NEF67 TM1X	104 mm x 132 mm	6	6.7L	6.73	0.4	đạt
+winco	1020	25	NEF67 TM1X	104 mm x 132 mm	6	6.7L	6.73	0.4	đạt
+winco	1021	26	NEF67 TE2PV	104 mm x 132 mm	6	6.7L	6.73	0.4	đạt
+winco	1021	26	NEF67 TE2PV	104 mm x 132 mm	6	6.7L	6.73	0.4	đạt
+winco	1021	26	NEF67 TE2PV	104 mm x 132 mm	6	6.7L	6.73	0.4	đạt
+winco	1021	26	NEF67 TE2PV	104 mm x 132 mm	6	6.7L	6.73	0.4	đạt
+winco	1021	26	NEF67 TE2PV	104 mm x 132 mm	6	6.7L	6.73	0.4	đạt
+winco	1022	27	C87TE 1PV	117 mm x 135 mm	6	8.7L	8.71	0.1	đạt
+winco	1022	27	C87TE 1PV	117 mm x 135 mm	6	8.7L	8.71	0.1	đạt
+winco	1022	27	C87TE 1PV	117 mm x 135 mm	6	8.7L	8.71	0.1	đạt
+winco	1022	27	C87TE 1PV	117 mm x 135 mm	6	8.7L	8.71	0.1	đạt
+winco	1022	27	C87TE 1PV	117 mm x 135 mm	6	8.7L	8.71	0.1	đạt
+winco	1024	29	C13 TE3X	135 mm x 150 mm	6	12.88L	12.88	0.0	đạt
+winco	1024	29	C13 TE3X	135 mm x 150 mm	6	12.88L	12.88	0.0	đạt
+winco	1024	29	C13 TE3X	135 mm x 150 mm	6	12.88L	12.88	0.0	đạt
+winco	1024	29	C13 TE3X	135 mm x 150 mm	6	12.88L	12.88	0.0	đạt
+winco	1025	30	TAD1353GE	131 mm x 158 mm	6	12.78 L	12.78	-0.0	đạt
+winco	1025	30	TAD1353GE	131 mm x 158 mm	6	12.78 L	12.78	-0.0	đạt
+winco	1025	30	TAD1353GE	131 mm x 158 mm	6	12.78 L	12.78	-0.0	đạt
+winco	1025	30	TAD1353GE	131 mm x 158 mm	6	12.78 L	12.78	-0.0	đạt
+winco	1025	30	TAD1353GE	131 mm x 158 mm	6	12.78 L	12.78	-0.0	đạt
+winco	1025	30	TAD1353GE	131 mm x 158 mm	6	12.78 L	12.78	-0.0	đạt
+winco	1025	30	TAD1353GE	131 mm x 158 mm	6	12.78 L	12.78	-0.0	đạt
+winco	1025	30	TAD1353GE	131 mm x 158 mm	6	12.78 L	12.78	-0.0	đạt
+winco	1026	31	TAD1650GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1026	31	TAD1650GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1026	31	TAD1650GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1026	31	TAD1650GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1026	31	TAD1650GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1026	31	TAD1650GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1026	31	TAD1650GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1026	31	TAD1650GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1027	32	TAD1641GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1027	32	TAD1641GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1027	32	TAD1641GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1027	32	TAD1641GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1027	32	TAD1641GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1027	32	TAD1641GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1027	32	TAD1641GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1027	32	TAD1641GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1028	33	TAD1642GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1028	33	TAD1642GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1028	33	TAD1642GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1028	33	TAD1642GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1028	33	TAD1642GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1028	33	TAD1642GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1028	33	TAD1642GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1028	33	TAD1642GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1029	34	TAD1644GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1029	34	TAD1644GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1029	34	TAD1644GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1029	34	TAD1644GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1029	34	TAD1644GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1029	34	TAD1644GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1029	34	TAD1644GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1029	34	TAD1644GE	144 mm x 165 mm	6	16.12 L	16.12	0.0	đạt
+winco	1030	35	6M33G8D2/6	150mm X 185mm	6	19.6L	19.62	0.1	đạt
+winco	1030	35	6M33G8D2/6	150mm X 185mm	6	19.6L	19.62	0.1	đạt
+winco	1030	35	6M33G8D2/6	150mm X 185mm	6	19.6L	19.62	0.1	đạt
+winco	1030	35	6M33G8D2/6	150mm X 185mm	6	19.6L	19.62	0.1	đạt
+winco	1031	36	4LE2TAGV05	85 mm x 96 mm	4	2.2L	2.18	-1.0	đạt
+winco	1031	36	4LE2TAGV05	85 mm x 96 mm	4	2.2L	2.18	-1.0	đạt
+winco	1031	36	4LE2TAGV05	85 mm x 96 mm	4	2.2L	2.18	-1.0	đạt
+winco	1031	36	4LE2TAGV05	85 mm x 96 mm	4	2.2L	2.18	-1.0	đạt
+winco	1031	36	4LE2TAGV05	85 mm x 96 mm	4	2.2L	2.18	-1.0	đạt
+winco	1032	37	F34TE1W.S550	99 mm x 110 mm	4	3.4L	3.39	-0.4	đạt
+winco	1032	37	F34TE1W.S550	99 mm x 110 mm	4	3.4L	3.39	-0.4	đạt
+winco	1032	37	F34TE1W.S550	99 mm x 110 mm	4	3.4L	3.39	-0.4	đạt
+winco	1032	37	F34TE1W.S550	99 mm x 110 mm	4	3.4L	3.39	-0.4	đạt
+winco	1032	37	F34TE1W.S550	99 mm x 110 mm	4	3.4L	3.39	-0.4	đạt
+winco	1033	38	F34TE1W.S550	99 mm x 110 mm	4	3.4L	3.39	-0.4	đạt
+winco	1033	38	F34TE1W.S550	99 mm x 110 mm	4	3.4L	3.39	-0.4	đạt
+winco	1033	38	F34TE1W.S550	99 mm x 110 mm	4	3.4L	3.39	-0.4	đạt
+winco	1033	38	F34TE1W.S550	99 mm x 110 mm	4	3.4L	3.39	-0.4	đạt
+winco	1033	38	F34TE1W.S550	99 mm x 110 mm	4	3.4L	3.39	-0.4	đạt
+winco	1034	39	F34TE1W.S550	99 mm x 110 mm	4	3.4L	3.39	-0.4	đạt
+winco	1034	39	F34TE1W.S550	99 mm x 110 mm	4	3.4L	3.39	-0.4	đạt
+winco	1034	39	F34TE1W.S550	99 mm x 110 mm	4	3.4L	3.39	-0.4	đạt
+winco	1034	39	F34TE1W.S550	99 mm x 110 mm	4	3.4L	3.39	-0.4	đạt
+winco	1034	39	F34TE1W.S550	99 mm x 110 mm	4	3.4L	3.39	-0.4	đạt
+winco	1035	40	VANGUARD 389447-1215-E1	75 mm x 70 mm		627 CC			không đủ cyl/disp
+winco	1036	41	VANGUARD 613277-0120-E1	85 mm x 86 mm		993 CC			không đủ cyl/disp
+winco	1037	42	MSG425	89 mm x 100 mm	4	2.5L	2.49	-0.5	đạt
+winco	1037	42	MSG425	89 mm x 100 mm	4	2.5L	2.49	-0.5	đạt
+winco	1037	42	MSG425	89 mm x 100 mm	4	2.5L	2.49	-0.5	đạt
+winco	1037	42	MSG425	89 mm x 100 mm	4	2.5L	2.49	-0.5	đạt
+winco	1037	42	MSG425	89 mm x 100 mm	4	2.5L	2.49	-0.5	đạt
+winco	1038	43	MSG425	89 mm x 100 mm	4	2.5L	2.49	-0.5	đạt
+winco	1038	43	MSG425	89 mm x 100 mm	4	2.5L	2.49	-0.5	đạt
+winco	1038	43	MSG425	89 mm x 100 mm	4	2.5L	2.49	-0.5	đạt
+winco	1038	43	MSG425	89 mm x 100 mm	4	2.5L	2.49	-0.5	đạt
+winco	1038	43	MSG425	89 mm x 100 mm	4	2.5L	2.49	-0.5	đạt
+winco	1040	45	WSG 873	107.2 mm x 101 mm	8	7.3L	7.29	-0.1	đạt
+winco	1040	45	WSG 873	107.2 mm x 101 mm	8	7.3L	7.29	-0.1	đạt
+winco	1040	45	WSG 873	107.2 mm x 101 mm	8	7.3L	7.29	-0.1	đạt
+winco	1040	45	WSG 873	107.2 mm x 101 mm	8	7.3L	7.29	-0.1	đạt
+winco	1040	45	WSG 873	107.2 mm x 101 mm	8	7.3L	7.29	-0.1	đạt
+winco	1043	48	MSG425	89 mm x 100 mm	4	2.5L	2.49	-0.5	đạt
+winco	1043	48	MSG425	89 mm x 100 mm	4	2.5L	2.49	-0.5	đạt
+winco	1043	48	MSG425	89 mm x 100 mm	4	2.5L	2.49	-0.5	đạt
+winco	1043	48	MSG425	89 mm x 100 mm	4	2.5L	2.49	-0.5	đạt
+winco	1043	48	MSG425	89 mm x 100 mm	4	2.5L	2.49	-0.5	đạt
+winco	1054	59	4LE2T	85 mm x 96 mm	4	2.2 L	2.18	-1.0	đạt
+winco	1054	59	4LE2T	85 mm x 96 mm	4	2.2 L	2.18	-1.0	đạt
+winco	1054	59	4LE2T	85 mm x 96 mm	4	2.2 L	2.18	-1.0	đạt
+winco	1054	59	4LE2T	85 mm x 96 mm	4	2.2 L	2.18	-1.0	đạt
+winco	1054	59	4LE2T	85 mm x 96 mm	4	2.2 L	2.18	-1.0	đạt
+winco	1055	60	F5 C	99 mm x 110 mm	4	3.4 L	3.39	-0.4	đạt
+winco	1055	60	F5 C	99 mm x 110 mm	4	3.4 L	3.39	-0.4	đạt
+winco	1055	60	F5 C	99 mm x 110 mm	4	3.4 L	3.39	-0.4	đạt
+winco	1056	61	F5 C	99 mm x 110 mm	4	3.4 L	3.39	-0.4	đạt
+winco	1056	61	F5 C	99 mm x 110 mm	4	3.4 L	3.39	-0.4	đạt
+winco	1056	61	F5 C	99 mm x 110 mm	4	3.4 L	3.39	-0.4	đạt
+winco	1058	63	N67	104mm x 132mm	6	6.7 L	6.73	0.4	đạt
+winco	1058	63	N67	104mm x 132mm	6	6.7 L	6.73	0.4	đạt
+winco	1058	63	N67	104mm x 132mm	6	6.7 L	6.73	0.4	đạt
+winco	1059	64	C13ENTZW69	135mm x 150mm	6	12.8 L	12.88	0.6	đạt
+winco	1059	64	C13ENTZW69	135mm x 150mm	6	12.8 L	12.88	0.6	đạt
+winco	1067	72	GX630	78.0 mm x 72.0 mm		688CC			không đủ cyl/disp
+winco	1068	73	GX630	78.0 mm x 72.0 mm		688CC			không đủ cyl/disp
+winco	1068	73	GX630	78.0 mm x 72.0 mm		688CC			không đủ cyl/disp
+winco	1069	74	GX630	78.0 mm x 72.0 mm		688CC			không đủ cyl/disp
+winco	1069	74	GX630	78.0 mm x 72.0 mm		688CC			không đủ cyl/disp
+winco	1069	74	GX630	78.0 mm x 72.0 mm		688CC			không đủ cyl/disp
+winco	1070	75	iGX800	83 mm x 72 mm		779CC			không đủ cyl/disp
+winco	1070	75	iGX800	83 mm x 72 mm		779CC			không đủ cyl/disp
+winco	1071	76	VANGUARD 61G2	85.5 mm x 86.5 mm		993CC			không đủ cyl/disp
+winco	1072	77	VANGUARD 6134	85.5 mm x 86.5 mm		993CC			không đủ cyl/disp
+winco	1073	78	VANGUARD 6134	85.5 mm x 86.5 mm		993CC			không đủ cyl/disp
+winco	1078	83	VANGUARD 6134	85.5 mm x 86.5 mm		993CC			không đủ cyl/disp
+winco	1078	83	VANGUARD 6134	85.5 mm x 86.5 mm		993CC			không đủ cyl/disp
+winco	1078	83	VANGUARD 6134	85.5 mm x 86.5 mm		993CC			không đủ cyl/disp
+winco	1078	83	VANGUARD 6134	85.5 mm x 86.5 mm		993CC			không đủ cyl/disp
+winco	1078	83	VANGUARD 6134	85.5 mm x 86.5 mm		993CC			không đủ cyl/disp
+winco	1079	84	VANGUARD 61G2	85.5 mm x 86.5 mm		993CC			không đủ cyl/disp
+winco	1080	85	CRX1000	90 mm x 78.5 mm	2	999CC			không đủ cyl/disp
+winco	1080	85	CRX1000	90 mm x 78.5 mm	2	999CC			không đủ cyl/disp
+winco	1080	85	CRX1000	90 mm x 78.5 mm	2	999CC			không đủ cyl/disp
+winco	1080	85	CRX1000	90 mm x 78.5 mm	2	999CC			không đủ cyl/disp

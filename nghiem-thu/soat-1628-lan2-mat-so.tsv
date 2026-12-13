@@ -1,0 +1,497 @@
+n bỏ	tờ bỏ	bản giữ cùng (gốc+S, động cơ, Hz, điện áp)	loại bản ghi	khoá	nhãn	giá trị chỉ tờ bỏ có	bản giữ ghi
+1002	Datasheet: TP2500L	Datasheet: TP2500T n1001	engine	weight	Open Type	14310 Kg	13621 Kg / 21201 Kg / 13621 Kg / 21201 Kg
+1002	Datasheet: TP2500L	Datasheet: TP2500T n1001	engine	weight	Silent Type	21890 Kg	13621 Kg / 21201 Kg / 13621 Kg / 21201 Kg
+1002	Datasheet: TP2500L	Datasheet: TP2500T n1001	alternator	weight	Open Type	14310 Kg	13621 Kg / 21201 Kg / 13621 Kg / 21201 Kg
+1002	Datasheet: TP2500L	Datasheet: TP2500T n1001	alternator	avr	AVR model	R449	MX322
+1002	Datasheet: TP2500L	Datasheet: TP2500T n1001	alternator	weight	Silent Type	21890 Kg	13621 Kg / 21201 Kg / 13621 Kg / 21201 Kg
+1004	Datasheet: TX2750L	Datasheet: TX2750T n1003	engine	fuel	Fuel Consumption	192 [g/kWh]	192g/kWh / 192g/kWh
+1004	Datasheet: TX2750L	Datasheet: TX2750T n1003	engine	dims	Open Type	6535 mm×2575 mm×3035mm	
+1004	Datasheet: TX2750L	Datasheet: TX2750T n1003	engine	weight	Open Type	24000 kg	
+1004	Datasheet: TX2750L	Datasheet: TX2750T n1003	engine	dims	Silent Type	15000 mm×3800 mm×4500mm	
+1004	Datasheet: TX2750L	Datasheet: TX2750T n1003	engine	weight	Silent Type	34000 kg	
+1004	Datasheet: TX2750L	Datasheet: TX2750T n1003	alternator	fuel	Fuel Consumption	192 [g/kWh]	192g/kWh / 192g/kWh
+1004	Datasheet: TX2750L	Datasheet: TX2750T n1003	alternator	dims	Open Type	6535 mm×2575 mm×3035mm	
+1004	Datasheet: TX2750L	Datasheet: TX2750T n1003	alternator	weight	Open Type	24000 kg	
+1004	Datasheet: TX2750L	Datasheet: TX2750T n1003	alternator	avr	AVR model	R449	MX322
+1004	Datasheet: TX2750L	Datasheet: TX2750T n1003	alternator	dims	Silent Type	15000 mm×3800 mm×4500mm	
+1004	Datasheet: TX2750L	Datasheet: TX2750T n1003	alternator	weight	Silent Type	34000 kg	
+1006	Datasheet: TX3000L	Datasheet: TX3000T n1005	engine	current	Rated Current	4366 [A]	4431 / 4431
+1006	Datasheet: TX3000L	Datasheet: TX3000T n1005	engine	fuel	Fuel Consumption	190 [g/kWh]	190g/kWh / 190g/kWh
+1006	Datasheet: TX3000L	Datasheet: TX3000T n1005	engine	dims	Open Type	6535mm×2575mm×3035mm	
+1006	Datasheet: TX3000L	Datasheet: TX3000T n1005	engine	weight	Open Type	24900 kg	
+1006	Datasheet: TX3000L	Datasheet: TX3000T n1005	engine	dims	Silent Type	15000 mm×3800 mm×4500mm	
+1006	Datasheet: TX3000L	Datasheet: TX3000T n1005	engine	weight	Silent Type	34900 kg	
+1006	Datasheet: TX3000L	Datasheet: TX3000T n1005	engine	power.standby		3025/2420	3070/2456 / 3070/2456
+1006	Datasheet: TX3000L	Datasheet: TX3000T n1005	engine	power.prime		2750/2200	2790/2232 / 2790/2232
+1006	Datasheet: TX3000L	Datasheet: TX3000T n1005	alternator	current	Rated Current	4366 [A]	4431 / 4431
+1006	Datasheet: TX3000L	Datasheet: TX3000T n1005	alternator	fuel	Fuel Consumption	190 [g/kWh]	190g/kWh / 190g/kWh
+1006	Datasheet: TX3000L	Datasheet: TX3000T n1005	alternator	dims	Open Type	6535mm×2575mm×3035mm	
+1006	Datasheet: TX3000L	Datasheet: TX3000T n1005	alternator	weight	Open Type	24900 kg	
+1006	Datasheet: TX3000L	Datasheet: TX3000T n1005	alternator	insul	lnsulation : class , temperature rise	H / H	
+1006	Datasheet: TX3000L	Datasheet: TX3000T n1005	alternator	avr	AVR model	R449	MA330
+1006	Datasheet: TX3000L	Datasheet: TX3000T n1005	alternator	dims	Silent Type	15000 mm×3800 mm×4500mm	
+1006	Datasheet: TX3000L	Datasheet: TX3000T n1005	alternator	weight	Silent Type	34900 kg	
+1008	Datasheet: TX3300L	Datasheet: TX3300T n1007	engine	fuel	Fuel Consumption	192 [g/kWh]	192g/kWh / 192g/kWh
+1008	Datasheet: TX3300L	Datasheet: TX3300T n1007	engine	dims	Open Type	6535 mm×2575 mm×3035mm	
+1008	Datasheet: TX3300L	Datasheet: TX3300T n1007	engine	weight	Open Type	26800 kg	
+1008	Datasheet: TX3300L	Datasheet: TX3300T n1007	engine	dims	Silent Type	15000 mm×3800 mm×4500mm	
+1008	Datasheet: TX3300L	Datasheet: TX3300T n1007	engine	weight	Silent Type	36800 kg	
+1008	Datasheet: TX3300L	Datasheet: TX3300T n1007	alternator	fuel	Fuel Consumption	192 [g/kWh]	192g/kWh / 192g/kWh
+1008	Datasheet: TX3300L	Datasheet: TX3300T n1007	alternator	dims	Open Type	6535 mm×2575 mm×3035mm	
+1008	Datasheet: TX3300L	Datasheet: TX3300T n1007	alternator	weight	Open Type	26800 kg	
+1008	Datasheet: TX3300L	Datasheet: TX3300T n1007	alternator	avr	AVR model	R449	MA330
+1008	Datasheet: TX3300L	Datasheet: TX3300T n1007	alternator	dims	Silent Type	15000 mm×3800 mm×4500mm	
+1008	Datasheet: TX3300L	Datasheet: TX3300T n1007	alternator	weight	Silent Type	36800 kg	
+1010	Datasheet: TB2500L	Datasheet: TB2500T n1009	alternator	avr	AVR model	R449	MX322
+1012	Datasheet: TX2500LS	Datasheet: TX2500TS n1011	engine	weight	Open Type	17455 kg	16270 kg / 16270 kg
+1012	Datasheet: TX2500LS	Datasheet: TX2500TS n1011	alternator	weight	Open Type	17455 kg	16270 kg / 16270 kg
+1012	Datasheet: TX2500LS	Datasheet: TX2500TS n1011	alternator	avr	AVR model	R449	MX321
+1013	Datasheet: TP1375L	Datasheet: TP1375T n1014	engine	current	Rated Current	1985 [A]	1942 / 1942
+1013	Datasheet: TP1375L	Datasheet: TP1375T n1014	engine	dims	Open Type	4603mm*1978mm*2448mm	4811mm*1977mm*2448mm / 12192mm*2438mm*2896mm / 4811mm*1977mm*2448mm / 12192mm*2438mm*2896mm
+1013	Datasheet: TP1375L	Datasheet: TP1375T n1014	engine	weight	Open Type	8986 Kg	9234 Kg / 16184 Kg / 9234 Kg / 16184 Kg
+1013	Datasheet: TP1375L	Datasheet: TP1375T n1014	engine	weight	Silent Type	15936 Kg	9234 Kg / 16184 Kg / 9234 Kg / 16184 Kg
+1013	Datasheet: TP1375L	Datasheet: TP1375T n1014	engine	power.standby		1375/1100	1345/1076 / 1345/1076
+1013	Datasheet: TP1375L	Datasheet: TP1375T n1014	alternator	current	Rated Current	1985 [A]	1942 / 1942
+1013	Datasheet: TP1375L	Datasheet: TP1375T n1014	alternator	dims	Open Type	4603mm*1978mm*2448mm	4811mm*1977mm*2448mm / 12192mm*2438mm*2896mm / 4811mm*1977mm*2448mm / 12192mm*2438mm*2896mm
+1013	Datasheet: TP1375L	Datasheet: TP1375T n1014	alternator	weight	Open Type	8986 Kg	9234 Kg / 16184 Kg / 9234 Kg / 16184 Kg
+1013	Datasheet: TP1375L	Datasheet: TP1375T n1014	alternator	avr	AVR model	D350	MX321
+1013	Datasheet: TP1375L	Datasheet: TP1375T n1014	alternator	weight	Silent Type	15936 Kg	9234 Kg / 16184 Kg / 9234 Kg / 16184 Kg
+1015	Datasheet: TP1375Z	Datasheet: TP1375T n1014	engine	current	Rated Current	1985 [A]	1942 / 1942
+1015	Datasheet: TP1375Z	Datasheet: TP1375T n1014	engine	weight	Open Type	9593 Kg	9234 Kg / 16184 Kg / 9234 Kg / 16184 Kg
+1015	Datasheet: TP1375Z	Datasheet: TP1375T n1014	engine	weight	Silent Type	16543 Kg	9234 Kg / 16184 Kg / 9234 Kg / 16184 Kg
+1015	Datasheet: TP1375Z	Datasheet: TP1375T n1014	engine	power.standby		1350/1080	1345/1076 / 1345/1076
+1015	Datasheet: TP1375Z	Datasheet: TP1375T n1014	alternator	current	Rated Current	1985 [A]	1942 / 1942
+1015	Datasheet: TP1375Z	Datasheet: TP1375T n1014	alternator	weight	Open Type	9593 Kg	9234 Kg / 16184 Kg / 9234 Kg / 16184 Kg
+1015	Datasheet: TP1375Z	Datasheet: TP1375T n1014	alternator	weight	Silent Type	16543 Kg	9234 Kg / 16184 Kg / 9234 Kg / 16184 Kg
+1016	Datasheet: TP1650L	Datasheet: TP1650T n1017	engine	dims	Open Type	4864mm*2192mm*2501mm	4985mm*2240mm*2569mm / 12192mm*2438mm*2896mm / 4985mm*2240mm*2569mm / 12192mm*2438mm*2896mm
+1016	Datasheet: TP1650L	Datasheet: TP1650T n1017	engine	weight	Open Type	13031 Kg	12864 Kg / 19814 Kg / 12864 Kg / 19814 Kg
+1016	Datasheet: TP1650L	Datasheet: TP1650T n1017	engine	weight	Silent Type	19981 Kg	12864 Kg / 19814 Kg / 12864 Kg / 19814 Kg
+1016	Datasheet: TP1650L	Datasheet: TP1650T n1017	alternator	dims	Open Type	4864mm*2192mm*2501mm	4985mm*2240mm*2569mm / 12192mm*2438mm*2896mm / 4985mm*2240mm*2569mm / 12192mm*2438mm*2896mm
+1016	Datasheet: TP1650L	Datasheet: TP1650T n1017	alternator	weight	Open Type	13031 Kg	12864 Kg / 19814 Kg / 12864 Kg / 19814 Kg
+1016	Datasheet: TP1650L	Datasheet: TP1650T n1017	alternator	avr	AVR model	D350	MX322
+1016	Datasheet: TP1650L	Datasheet: TP1650T n1017	alternator	weight	Silent Type	19981 Kg	12864 Kg / 19814 Kg / 12864 Kg / 19814 Kg
+1018	Datasheet: TP1650Z	Datasheet: TP1650T n1017	engine	dims	Open Type	4981mm*2192mm*2507mm	4985mm*2240mm*2569mm / 12192mm*2438mm*2896mm / 4985mm*2240mm*2569mm / 12192mm*2438mm*2896mm
+1018	Datasheet: TP1650Z	Datasheet: TP1650T n1017	alternator	dims	Open Type	4981mm*2192mm*2507mm	4985mm*2240mm*2569mm / 12192mm*2438mm*2896mm / 4985mm*2240mm*2569mm / 12192mm*2438mm*2896mm
+1020	Datasheet: TP2250L	Datasheet: TP2250T n1019	engine	current	Rated Current	3176 [A]	3248 / 3248
+1020	Datasheet: TP2250L	Datasheet: TP2250T n1019	engine	dims	Open Type	5986mm*2145mm*2543mm	5990mm*2160mm*2543mm / 12000mm*3200mm*3670mm / 5990mm*2160mm*2543mm / 12000mm*3200mm*3670mm
+1020	Datasheet: TP2250L	Datasheet: TP2250T n1019	engine	weight	Silent Type	22121 Kg	14361 Kg / 21941 Kg / 14361 Kg / 21941 Kg
+1020	Datasheet: TP2250L	Datasheet: TP2250T n1019	engine	power.standby		2200/1760	2250/1800 / 2250/1800
+1020	Datasheet: TP2250L	Datasheet: TP2250T n1019	alternator	current	Rated Current	3176 [A]	3248 / 3248
+1020	Datasheet: TP2250L	Datasheet: TP2250T n1019	alternator	dims	Open Type	5986mm*2145mm*2543mm	5990mm*2160mm*2543mm / 12000mm*3200mm*3670mm / 5990mm*2160mm*2543mm / 12000mm*3200mm*3670mm
+1020	Datasheet: TP2250L	Datasheet: TP2250T n1019	alternator	avr	AVR model	R449	MX321
+1020	Datasheet: TP2250L	Datasheet: TP2250T n1019	alternator	weight	Silent Type	22121 Kg	14361 Kg / 21941 Kg / 14361 Kg / 21941 Kg
+1021	Datasheet: TP2250Z	Datasheet: TP2250T n1019	engine	dims	Open Type	5986mm*2145mm*2543mm	5990mm*2160mm*2543mm / 12000mm*3200mm*3670mm / 5990mm*2160mm*2543mm / 12000mm*3200mm*3670mm
+1021	Datasheet: TP2250Z	Datasheet: TP2250T n1019	engine	dims	Silent Type	12192mm*2438mm*2896mm	5990mm*2160mm*2543mm / 12000mm*3200mm*3670mm / 5990mm*2160mm*2543mm / 12000mm*3200mm*3670mm
+1021	Datasheet: TP2250Z	Datasheet: TP2250T n1019	engine	weight	Silent Type	21311 Kg	14361 Kg / 21941 Kg / 14361 Kg / 21941 Kg
+1021	Datasheet: TP2250Z	Datasheet: TP2250T n1019	alternator	dims	Open Type	5986mm*2145mm*2543mm	5990mm*2160mm*2543mm / 12000mm*3200mm*3670mm / 5990mm*2160mm*2543mm / 12000mm*3200mm*3670mm
+1021	Datasheet: TP2250Z	Datasheet: TP2250T n1019	alternator	dims	Silent Type	12192mm*2438mm*2896mm	5990mm*2160mm*2543mm / 12000mm*3200mm*3670mm / 5990mm*2160mm*2543mm / 12000mm*3200mm*3670mm
+1021	Datasheet: TP2250Z	Datasheet: TP2250T n1019	alternator	weight	Silent Type	21311 Kg	14361 Kg / 21941 Kg / 14361 Kg / 21941 Kg
+1025	Datasheet: TMC1650L	Datasheet: TMC1650T n1024	engine	dims	Open Type	4930 mm×2112 mm×2579mm	5000mm×2226mm×2582mm / 12192mm×2438mm×2896mm / 5000mm×2226mm×2582mm / 12192mm×2438mm×2896mm
+1025	Datasheet: TMC1650L	Datasheet: TMC1650T n1024	alternator	dims	Open Type	4930 mm×2112 mm×2579mm	5000mm×2226mm×2582mm / 12192mm×2438mm×2896mm / 5000mm×2226mm×2582mm / 12192mm×2438mm×2896mm
+1025	Datasheet: TMC1650L	Datasheet: TMC1650T n1024	alternator	avr	AVR model	D350	MX322
+1026	Datasheet: TMC1650Z	Datasheet: TMC1650T n1024	engine	dims	Open Type	4988 mm×2112 mm×2579mm	5000mm×2226mm×2582mm / 12192mm×2438mm×2896mm / 5000mm×2226mm×2582mm / 12192mm×2438mm×2896mm
+1026	Datasheet: TMC1650Z	Datasheet: TMC1650T n1024	alternator	dims	Open Type	4988 mm×2112 mm×2579mm	5000mm×2226mm×2582mm / 12192mm×2438mm×2896mm / 5000mm×2226mm×2582mm / 12192mm×2438mm×2896mm
+1028	Datasheet: TMC1900L	Datasheet: TMC1900T n1027	engine	current	Rated Current	2707 [A]	2704 / 2704
+1028	Datasheet: TMC1900L	Datasheet: TMC1900T n1027	engine	dims	Open Type	5330 mm×2180 mm×2518mm	5340 mm×2180 mm×2518mm / 12192mm×2438mm×2896mm / 5340 mm×2180 mm×2518mm / 12192mm×2438mm×2896mm
+1028	Datasheet: TMC1900L	Datasheet: TMC1900T n1027	engine	weight	Open Type	13560 kg	13616 kg / 20566 kg / 13616 kg / 20566 kg
+1028	Datasheet: TMC1900L	Datasheet: TMC1900T n1027	engine	power.standby		1875/1500	1873/1498 / 1873/1498
+1028	Datasheet: TMC1900L	Datasheet: TMC1900T n1027	alternator	current	Rated Current	2707 [A]	2704 / 2704
+1028	Datasheet: TMC1900L	Datasheet: TMC1900T n1027	alternator	dims	Open Type	5330 mm×2180 mm×2518mm	5340 mm×2180 mm×2518mm / 12192mm×2438mm×2896mm / 5340 mm×2180 mm×2518mm / 12192mm×2438mm×2896mm
+1028	Datasheet: TMC1900L	Datasheet: TMC1900T n1027	alternator	weight	Open Type	13560 kg	13616 kg / 20566 kg / 13616 kg / 20566 kg
+1028	Datasheet: TMC1900L	Datasheet: TMC1900T n1027	alternator	avr	AVR model	R449	MX321
+1029	Datasheet: TMC1900Z	Datasheet: TMC1900T n1027	engine	current	Rated Current	2743 [A]	2704 / 2704
+1029	Datasheet: TMC1900Z	Datasheet: TMC1900T n1027	engine	dims	Open Type	5330 mm×2180 mm×2518mm	5340 mm×2180 mm×2518mm / 12192mm×2438mm×2896mm / 5340 mm×2180 mm×2518mm / 12192mm×2438mm×2896mm
+1029	Datasheet: TMC1900Z	Datasheet: TMC1900T n1027	engine	power.standby		1875/1520	1873/1498 / 1873/1498
+1029	Datasheet: TMC1900Z	Datasheet: TMC1900T n1027	alternator	current	Rated Current	2743 [A]	2704 / 2704
+1029	Datasheet: TMC1900Z	Datasheet: TMC1900T n1027	alternator	dims	Open Type	5330 mm×2180 mm×2518mm	5340 mm×2180 mm×2518mm / 12192mm×2438mm×2896mm / 5340 mm×2180 mm×2518mm / 12192mm×2438mm×2896mm
+1031	Datasheet: TMC2000L	Datasheet: TMC2000T n1030	engine	dims	Open Type	5320 mm×2180 mm×2880mm	5350 mm×2250 mm×2880mm / 12000mm×3200mm×3670mm / 5350 mm×2250 mm×2880mm / 12000mm×3200mm×3670mm
+1031	Datasheet: TMC2000L	Datasheet: TMC2000T n1030	engine	weight	Open Type	13600 kg	14300 kg / 14300 kg
+1031	Datasheet: TMC2000L	Datasheet: TMC2000T n1030	engine	power.prime		1860/1488	1875/1500 / 1875/1500
+1031	Datasheet: TMC2000L	Datasheet: TMC2000T n1030	alternator	dims	Open Type	5320 mm×2180 mm×2880mm	5350 mm×2250 mm×2880mm / 12000mm×3200mm×3670mm / 5350 mm×2250 mm×2880mm / 12000mm×3200mm×3670mm
+1031	Datasheet: TMC2000L	Datasheet: TMC2000T n1030	alternator	weight	Open Type	13600 kg	14300 kg / 14300 kg
+1031	Datasheet: TMC2000L	Datasheet: TMC2000T n1030	alternator	avr	AVR model	R449	MX321
+1032	Datasheet: TMC2000Z	Datasheet: TMC2000T n1030	engine	dims	Open Type	5335mm×2180mm×2880mm	5350 mm×2250 mm×2880mm / 12000mm×3200mm×3670mm / 5350 mm×2250 mm×2880mm / 12000mm×3200mm×3670mm
+1032	Datasheet: TMC2000Z	Datasheet: TMC2000T n1030	alternator	dims	Open Type	5335mm×2180mm×2880mm	5350 mm×2250 mm×2880mm / 12000mm×3200mm×3670mm / 5350 mm×2250 mm×2880mm / 12000mm×3200mm×3670mm
+1034	Datasheet: TMC2250L	Datasheet: TMC2250T n1033	engine	current	Rated Current	3176 [A]	3248 / 3248
+1034	Datasheet: TMC2250L	Datasheet: TMC2250T n1033	engine	dims	Open Type	5740 mm×2122 mm×2860mm	5750 mm×2135 mm×2860mm / 12000mm×3200mm×3670mm / 5750 mm×2135 mm×2860mm / 12000mm×3200mm×3670mm
+1034	Datasheet: TMC2250L	Datasheet: TMC2250T n1033	engine	weight	Open Type	14700 kg	14830 kg / 22410 kg / 14830 kg / 22410 kg
+1034	Datasheet: TMC2250L	Datasheet: TMC2250T n1033	engine	power.standby		2200/1760	2250/1800 / 2250/1800
+1034	Datasheet: TMC2250L	Datasheet: TMC2250T n1033	alternator	current	Rated Current	3176 [A]	3248 / 3248
+1034	Datasheet: TMC2250L	Datasheet: TMC2250T n1033	alternator	dims	Open Type	5740 mm×2122 mm×2860mm	5750 mm×2135 mm×2860mm / 12000mm×3200mm×3670mm / 5750 mm×2135 mm×2860mm / 12000mm×3200mm×3670mm
+1034	Datasheet: TMC2250L	Datasheet: TMC2250T n1033	alternator	weight	Open Type	14700 kg	14830 kg / 22410 kg / 14830 kg / 22410 kg
+1034	Datasheet: TMC2250L	Datasheet: TMC2250T n1033	alternator	avr	AVR model	R449	MX321
+1035	Datasheet: TMC2250Z	Datasheet: TMC2250T n1033	engine	dims	Open Type	5762 mm×2200mm×2860mm	5750 mm×2135 mm×2860mm / 12000mm×3200mm×3670mm / 5750 mm×2135 mm×2860mm / 12000mm×3200mm×3670mm
+1035	Datasheet: TMC2250Z	Datasheet: TMC2250T n1033	engine	weight	Open Type	14700 kg	14830 kg / 22410 kg / 14830 kg / 22410 kg
+1035	Datasheet: TMC2250Z	Datasheet: TMC2250T n1033	alternator	dims	Open Type	5762 mm×2200mm×2860mm	5750 mm×2135 mm×2860mm / 12000mm×3200mm×3670mm / 5750 mm×2135 mm×2860mm / 12000mm×3200mm×3670mm
+1035	Datasheet: TMC2250Z	Datasheet: TMC2250T n1033	alternator	weight	Open Type	14700 kg	14830 kg / 22410 kg / 14830 kg / 22410 kg
+1037	Datasheet: TMC2500L	Datasheet: TMC2500T n1036	alternator	avr	AVR model	R449	MX322
+1038	Datasheet: TX1375L	Datasheet: TX1375T n1039	engine	current	Rated Current	1985 [A]	1941 / 1941
+1038	Datasheet: TX1375L	Datasheet: TX1375T n1039	engine	dims	Open Type	4707 mm×1965 mm×2263mm	4845mm*2015mm*2350mm / 12192mm×2438 mm×2896mm / 4845mm*2015mm*2350mm / 12192mm×2438 mm×2896mm
+1038	Datasheet: TX1375L	Datasheet: TX1375T n1039	engine	weight	Open Type	14000 kg	9560 kg / 16510 kg / 9560 kg / 16510 kg
+1038	Datasheet: TX1375L	Datasheet: TX1375T n1039	engine	weight	Silent Type	20950 kg	9560 kg / 16510 kg / 9560 kg / 16510 kg
+1038	Datasheet: TX1375L	Datasheet: TX1375T n1039	engine	power.standby		1375/1100	1345/1076 / 1345/1076
+1038	Datasheet: TX1375L	Datasheet: TX1375T n1039	alternator	current	Rated Current	1985 [A]	1941 / 1941
+1038	Datasheet: TX1375L	Datasheet: TX1375T n1039	alternator	dims	Open Type	4707 mm×1965 mm×2263mm	4845mm*2015mm*2350mm / 12192mm×2438 mm×2896mm / 4845mm*2015mm*2350mm / 12192mm×2438 mm×2896mm
+1038	Datasheet: TX1375L	Datasheet: TX1375T n1039	alternator	weight	Open Type	14000 kg	9560 kg / 16510 kg / 9560 kg / 16510 kg
+1038	Datasheet: TX1375L	Datasheet: TX1375T n1039	alternator	avr	AVR model	D350	MX321
+1038	Datasheet: TX1375L	Datasheet: TX1375T n1039	alternator	weight	Silent Type	20950 kg	9560 kg / 16510 kg / 9560 kg / 16510 kg
+1040	Datasheet: TX1375Z	Datasheet: TX1375T n1039	engine	current	Rated Current	1949 [A]	1941 / 1941
+1040	Datasheet: TX1375Z	Datasheet: TX1375T n1039	engine	weight	Open Type	14270 kg	9560 kg / 16510 kg / 9560 kg / 16510 kg
+1040	Datasheet: TX1375Z	Datasheet: TX1375T n1039	engine	weight	Silent Type	21220 kg	9560 kg / 16510 kg / 9560 kg / 16510 kg
+1040	Datasheet: TX1375Z	Datasheet: TX1375T n1039	engine	power.standby		1350/1080	1345/1076 / 1345/1076
+1040	Datasheet: TX1375Z	Datasheet: TX1375T n1039	alternator	current	Rated Current	1949 [A]	1941 / 1941
+1040	Datasheet: TX1375Z	Datasheet: TX1375T n1039	alternator	weight	Open Type	14270 kg	9560 kg / 16510 kg / 9560 kg / 16510 kg
+1040	Datasheet: TX1375Z	Datasheet: TX1375T n1039	alternator	wires	Winding Leads	6	
+1040	Datasheet: TX1375Z	Datasheet: TX1375T n1039	alternator	weight	Silent Type	21220 kg	9560 kg / 16510 kg / 9560 kg / 16510 kg
+1042	Datasheet: TX1500L	Datasheet: TX1500T n1041	engine	current	Rated Current	2143 [A]	2165 / 2165
+1042	Datasheet: TX1500L	Datasheet: TX1500T n1041	engine	dims	Open Type	5320 mm×2180 mm×2880 mm	5750mm*2275mm*2600mm / 12192mm×2438 mm×2896mm / 5750mm*2275mm*2600mm / 12192mm×2438 mm×2896mm
+1042	Datasheet: TX1500L	Datasheet: TX1500T n1041	engine	weight	Open Type	9800 kg	9820 kg / 16770 kg / 9820 kg / 16770 kg
+1042	Datasheet: TX1500L	Datasheet: TX1500T n1041	engine	weight	Silent Type	16750 kg	9820 kg / 16770 kg / 9820 kg / 16770 kg
+1042	Datasheet: TX1500L	Datasheet: TX1500T n1041	engine	power.standby		1485/1188	1500/1200 / 1500/1200
+1042	Datasheet: TX1500L	Datasheet: TX1500T n1041	engine	power.prime		1350/1080	1365/1092 / 1365/1092
+1042	Datasheet: TX1500L	Datasheet: TX1500T n1041	alternator	current	Rated Current	2143 [A]	2165 / 2165
+1042	Datasheet: TX1500L	Datasheet: TX1500T n1041	alternator	dims	Open Type	5320 mm×2180 mm×2880 mm	5750mm*2275mm*2600mm / 12192mm×2438 mm×2896mm / 5750mm*2275mm*2600mm / 12192mm×2438 mm×2896mm
+1042	Datasheet: TX1500L	Datasheet: TX1500T n1041	alternator	weight	Open Type	9800 kg	9820 kg / 16770 kg / 9820 kg / 16770 kg
+1042	Datasheet: TX1500L	Datasheet: TX1500T n1041	alternator	avr	AVR model	D350	MX321
+1042	Datasheet: TX1500L	Datasheet: TX1500T n1041	alternator	weight	Silent Type	16750 kg	9820 kg / 16770 kg / 9820 kg / 16770 kg
+1043	Datasheet: TX1500Z	Datasheet: TX1500T n1041	engine	current	Rated Current	2167 [A]	2165 / 2165
+1043	Datasheet: TX1500Z	Datasheet: TX1500T n1041	engine	power.standby		1502/1201	1500/1200 / 1500/1200
+1043	Datasheet: TX1500Z	Datasheet: TX1500T n1041	alternator	current	Rated Current	2167 [A]	2165 / 2165
+1043	Datasheet: TX1500Z	Datasheet: TX1500T n1041	alternator	wires	Winding Leads	6	
+1045	Datasheet: TX2000L	Datasheet: TX2000T n1044	engine	dims	Open Type	5320 mm×2180 mm×2880 mm	5870mm*2300mm*2702mm / 12192mm×2438 mm×2896mm / 5870mm*2300mm*2702mm / 12192mm×2438 mm×2896mm
+1045	Datasheet: TX2000L	Datasheet: TX2000T n1044	engine	weight	Open Type	13600 kg	13900 kg / 20850 kg / 13900 kg / 20850 kg
+1045	Datasheet: TX2000L	Datasheet: TX2000T n1044	engine	weight	Silent Type	20550 kg	13900 kg / 20850 kg / 13900 kg / 20850 kg
+1045	Datasheet: TX2000L	Datasheet: TX2000T n1044	alternator	dims	Open Type	5320 mm×2180 mm×2880 mm	5870mm*2300mm*2702mm / 12192mm×2438 mm×2896mm / 5870mm*2300mm*2702mm / 12192mm×2438 mm×2896mm
+1045	Datasheet: TX2000L	Datasheet: TX2000T n1044	alternator	weight	Open Type	13600 kg	13900 kg / 20850 kg / 13900 kg / 20850 kg
+1045	Datasheet: TX2000L	Datasheet: TX2000T n1044	alternator	avr	AVR model	R449	MX321
+1045	Datasheet: TX2000L	Datasheet: TX2000T n1044	alternator	weight	Silent Type	20550 kg	13900 kg / 20850 kg / 13900 kg / 20850 kg
+1048	Datasheet: TX2250L	Datasheet: TX2250T n1047	engine	current	Rated Current	3334 [A]	3248 / 3248
+1048	Datasheet: TX2250L	Datasheet: TX2250T n1047	engine	dims	Open Type	6435 mm*2300 mm*2705mm	5870mm*2300mm*2705mm / 12000mm*3200mm*3670mm / 5870mm*2300mm*2705mm / 12000mm*3200mm*3670mm
+1048	Datasheet: TX2250L	Datasheet: TX2250T n1047	engine	weight	Open Type	17800 kg	14900 kg / 22480 kg / 14900 kg / 22480 kg
+1048	Datasheet: TX2250L	Datasheet: TX2250T n1047	engine	weight	Silent Type	25380 kg	14900 kg / 22480 kg / 14900 kg / 22480 kg
+1048	Datasheet: TX2250L	Datasheet: TX2250T n1047	engine	power.standby		2310/1848	2250/1800 / 2250/1800
+1048	Datasheet: TX2250L	Datasheet: TX2250T n1047	engine	power.prime		2100/1680	2080/1664 / 2080/1664
+1048	Datasheet: TX2250L	Datasheet: TX2250T n1047	alternator	current	Rated Current	3334 [A]	3248 / 3248
+1048	Datasheet: TX2250L	Datasheet: TX2250T n1047	alternator	dims	Open Type	6435 mm*2300 mm*2705mm	5870mm*2300mm*2705mm / 12000mm*3200mm*3670mm / 5870mm*2300mm*2705mm / 12000mm*3200mm*3670mm
+1048	Datasheet: TX2250L	Datasheet: TX2250T n1047	alternator	weight	Open Type	17800 kg	14900 kg / 22480 kg / 14900 kg / 22480 kg
+1048	Datasheet: TX2250L	Datasheet: TX2250T n1047	alternator	avr	AVR model	R449	MX321
+1048	Datasheet: TX2250L	Datasheet: TX2250T n1047	alternator	weight	Silent Type	25380 kg	14900 kg / 22480 kg / 14900 kg / 22480 kg
+1049	Datasheet: TX2250Z	Datasheet: TX2250T n1047	engine	current	Rated Current	3262 [A]	3248 / 3248
+1049	Datasheet: TX2250Z	Datasheet: TX2250T n1047	engine	weight	Silent Type	21580 kg	14900 kg / 22480 kg / 14900 kg / 22480 kg
+1049	Datasheet: TX2250Z	Datasheet: TX2250T n1047	engine	power.standby		2260/1808	2250/1800 / 2250/1800
+1049	Datasheet: TX2250Z	Datasheet: TX2250T n1047	engine	power.prime		2100/1680	2080/1664 / 2080/1664
+1049	Datasheet: TX2250Z	Datasheet: TX2250T n1047	alternator	current	Rated Current	3262 [A]	3248 / 3248
+1049	Datasheet: TX2250Z	Datasheet: TX2250T n1047	alternator	weight	Silent Type	21580 kg	14900 kg / 22480 kg / 14900 kg / 22480 kg
+1051	Datasheet: TB1650L	Datasheet: TB1650T n1050	alternator	avr	AVR model	D350	MX321
+1054	Datasheet: TP1650LS	(KHÔNG có bản giữ cùng Hz + điện áp)					
+1056	Datasheet: TP1375LS	Datasheet: TP1375TS n1055	engine	current	Rated Current	2089	2051
+1056	Datasheet: TP1375LS	Datasheet: TP1375TS n1055	engine	power.standby		1375/1100	1350/1080
+1058	Datasheet: TP1650LS	Datasheet: TP1650TS n1057	engine	current	Rated Current	2477	2537 / 2537
+1058	Datasheet: TP1650LS	Datasheet: TP1650TS n1057	engine	power.standby		1630/1304	1670/1330 / 1670/1330
+1058	Datasheet: TP1650LS	Datasheet: TP1650TS n1057	engine	power.prime		1485/1188	1500/1200 / 1500/1200
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	engine	current	Rated Current	2294 [A]	2279
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	engine	dims	Open Type	4650mm*1900mm*2500mm	
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	engine	weight	Open Type	7730 kg	
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	engine	cyl	Cylinder /Arrangement	18 / 90°V	
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	engine	backPress	Max back pressure	85mbar	
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	engine	oil	Total oil capacity w/filters	130L	
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	engine	coolant	Radiator & engine capacity	120 L	
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	engine	dims	Silent Type	12192mm×2438 mm×2896mm	
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	engine	weight	Silent Type	14680 kg	
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	engine	power.standby		1510/1208	1500/1200
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	alternator	current	Rated Current	2294 [A]	2279
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	alternator	dims	Open Type	4650mm*1900mm*2500mm	
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	alternator	weight	Open Type	7730 kg	
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	alternator	poles	Pole	4	
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	alternator	bearing	Bearing	1	
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	alternator	insul	lnsulation : class , temperature rise	H / H	
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	alternator	avr	AVR model	D350	
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	alternator	altitude	Altitude	≤1000m	
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	alternator	pitch	Winding Pitch	2/3	
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	alternator	dims	Silent Type	12192mm×2438 mm×2896mm	
+1062	Datasheet: TX1500LS	Datasheet: TX1500TS n1061	alternator	weight	Silent Type	14680 kg	
+1064	Datasheet: TP880L	Datasheet: TP880T n1063	engine	current	Rated Current	1299 [A]	1270 / 1270
+1064	Datasheet: TP880L	Datasheet: TP880T n1063	engine	dims	Open Type	4300mm*1720mm*2230mm	4318mm*1720mm*2230mm / 6058mm*2438mm*2591mm / 4318mm*1720mm*2230mm / 6058mm*2438mm*2591mm
+1064	Datasheet: TP880L	Datasheet: TP880T n1063	engine	weight	Open Type	5575 Kg	6630 Kg / 8922 Kg / 6630 Kg / 8922 Kg
+1064	Datasheet: TP880L	Datasheet: TP880T n1063	engine	weight	Silent Type	8753 Kg	6630 Kg / 8922 Kg / 6630 Kg / 8922 Kg
+1064	Datasheet: TP880L	Datasheet: TP880T n1063	engine	power.standby		900/718	880/704 / 880/704
+1064	Datasheet: TP880L	Datasheet: TP880T n1063	engine	power.prime		800/641	800/640 / 800/640
+1064	Datasheet: TP880L	Datasheet: TP880T n1063	alternator	current	Rated Current	1299 [A]	1270 / 1270
+1064	Datasheet: TP880L	Datasheet: TP880T n1063	alternator	dims	Open Type	4300mm*1720mm*2230mm	4318mm*1720mm*2230mm / 6058mm*2438mm*2591mm / 4318mm*1720mm*2230mm / 6058mm*2438mm*2591mm
+1064	Datasheet: TP880L	Datasheet: TP880T n1063	alternator	weight	Open Type	5575 Kg	6630 Kg / 8922 Kg / 6630 Kg / 8922 Kg
+1064	Datasheet: TP880L	Datasheet: TP880T n1063	alternator	avr	AVR model	R150	MX321
+1064	Datasheet: TP880L	Datasheet: TP880T n1063	alternator	wires	Winding Leads	6	
+1064	Datasheet: TP880L	Datasheet: TP880T n1063	alternator	weight	Silent Type	8753 Kg	6630 Kg / 8922 Kg / 6630 Kg / 8922 Kg
+1065	Datasheet: TP880Z	Datasheet: TP880T n1063	engine	current	Rated Current	1299 [A]	1270 / 1270
+1065	Datasheet: TP880Z	Datasheet: TP880T n1063	engine	weight	Open Type	5925 Kg	6630 Kg / 8922 Kg / 6630 Kg / 8922 Kg
+1065	Datasheet: TP880Z	Datasheet: TP880T n1063	engine	weight	Silent Type	9103 Kg	6630 Kg / 8922 Kg / 6630 Kg / 8922 Kg
+1065	Datasheet: TP880Z	Datasheet: TP880T n1063	engine	power.standby		900/718	880/704 / 880/704
+1065	Datasheet: TP880Z	Datasheet: TP880T n1063	engine	power.prime		800/641	800/640 / 800/640
+1065	Datasheet: TP880Z	Datasheet: TP880T n1063	alternator	current	Rated Current	1299 [A]	1270 / 1270
+1065	Datasheet: TP880Z	Datasheet: TP880T n1063	alternator	weight	Open Type	5925 Kg	6630 Kg / 8922 Kg / 6630 Kg / 8922 Kg
+1065	Datasheet: TP880Z	Datasheet: TP880T n1063	alternator	wires	Winding Leads	6	
+1065	Datasheet: TP880Z	Datasheet: TP880T n1063	alternator	weight	Silent Type	9103 Kg	6630 Kg / 8922 Kg / 6630 Kg / 8922 Kg
+1067	Datasheet: TP1100L	Datasheet: TP1100T n1066	engine	dims	Open Type	4560mm*2070mm*2269mm	4699mm*2070mm*2269mm / 12192mm*2438mm*2896mm / 4699mm*2070mm*2269mm / 12192mm*2438mm*2896mm
+1067	Datasheet: TP1100L	Datasheet: TP1100T n1066	engine	weight	Open Type	6916 Kg	7280 Kg / 14230 Kg / 7280 Kg / 14230 Kg
+1067	Datasheet: TP1100L	Datasheet: TP1100T n1066	engine	weight	Silent Type	13866 Kg	7280 Kg / 14230 Kg / 7280 Kg / 14230 Kg
+1067	Datasheet: TP1100L	Datasheet: TP1100T n1066	alternator	dims	Open Type	4560mm*2070mm*2269mm	4699mm*2070mm*2269mm / 12192mm*2438mm*2896mm / 4699mm*2070mm*2269mm / 12192mm*2438mm*2896mm
+1067	Datasheet: TP1100L	Datasheet: TP1100T n1066	alternator	weight	Open Type	6916 Kg	7280 Kg / 14230 Kg / 7280 Kg / 14230 Kg
+1067	Datasheet: TP1100L	Datasheet: TP1100T n1066	alternator	avr	AVR model	R150	MX321
+1067	Datasheet: TP1100L	Datasheet: TP1100T n1066	alternator	wires	Winding Leads	6	
+1067	Datasheet: TP1100L	Datasheet: TP1100T n1066	alternator	weight	Silent Type	13866 Kg	7280 Kg / 14230 Kg / 7280 Kg / 14230 Kg
+1068	Datasheet: TP1100Z	Datasheet: TP1100T n1066	engine	dims	Open Type	4675mm*2070mm*2269mm	4699mm*2070mm*2269mm / 12192mm*2438mm*2896mm / 4699mm*2070mm*2269mm / 12192mm*2438mm*2896mm
+1068	Datasheet: TP1100Z	Datasheet: TP1100T n1066	engine	weight	Open Type	7105 Kg	7280 Kg / 14230 Kg / 7280 Kg / 14230 Kg
+1068	Datasheet: TP1100Z	Datasheet: TP1100T n1066	engine	dims	Silent Type	6058mm*2438mm*2591mm	4699mm*2070mm*2269mm / 12192mm*2438mm*2896mm / 4699mm*2070mm*2269mm / 12192mm*2438mm*2896mm
+1068	Datasheet: TP1100Z	Datasheet: TP1100T n1066	engine	weight	Silent Type	10283 Kg	7280 Kg / 14230 Kg / 7280 Kg / 14230 Kg
+1068	Datasheet: TP1100Z	Datasheet: TP1100T n1066	alternator	dims	Open Type	4675mm*2070mm*2269mm	4699mm*2070mm*2269mm / 12192mm*2438mm*2896mm / 4699mm*2070mm*2269mm / 12192mm*2438mm*2896mm
+1068	Datasheet: TP1100Z	Datasheet: TP1100T n1066	alternator	weight	Open Type	7105 Kg	7280 Kg / 14230 Kg / 7280 Kg / 14230 Kg
+1068	Datasheet: TP1100Z	Datasheet: TP1100T n1066	alternator	wires	Winding Leads	6	
+1068	Datasheet: TP1100Z	Datasheet: TP1100T n1066	alternator	dims	Silent Type	6058mm*2438mm*2591mm	4699mm*2070mm*2269mm / 12192mm*2438mm*2896mm / 4699mm*2070mm*2269mm / 12192mm*2438mm*2896mm
+1068	Datasheet: TP1100Z	Datasheet: TP1100T n1066	alternator	weight	Silent Type	10283 Kg	7280 Kg / 14230 Kg / 7280 Kg / 14230 Kg
+1070	Datasheet: TX1000L	Datasheet: TX1000T n1069	engine	dims	Open Type	4380 mm×1770 mm×2100mm	4350mm*1650mm*2253mm / 6058 mm×2438 mm×2591mm / 4350mm*1650mm*2253mm / 6058 mm×2438 mm×2591mm
+1070	Datasheet: TX1000L	Datasheet: TX1000T n1069	engine	weight	Open Type	7000 kg	7300 kg / 10478 kg / 7300 kg / 10478 kg
+1070	Datasheet: TX1000L	Datasheet: TX1000T n1069	alternator	dims	Open Type	4380 mm×1770 mm×2100mm	4350mm*1650mm*2253mm / 6058 mm×2438 mm×2591mm / 4350mm*1650mm*2253mm / 6058 mm×2438 mm×2591mm
+1070	Datasheet: TX1000L	Datasheet: TX1000T n1069	alternator	weight	Open Type	7000 kg	7300 kg / 10478 kg / 7300 kg / 10478 kg
+1070	Datasheet: TX1000L	Datasheet: TX1000T n1069	alternator	avr	AVR model	R150	MX321
+1071	Datasheet: TX1000Z	Datasheet: TX1000T n1069	alternator	wires	Winding Leads	6	
+1073	Datasheet: TX1100L	Datasheet: TX1100T n1072	engine	dims	Open Type	4300 mm×1682 mm×2285mm	4430mm*1682mm*2285mm / 6058 mm×2438 mm×2591mm / 4430mm*1682mm*2285mm / 6058 mm×2438 mm×2591mm
+1073	Datasheet: TX1100L	Datasheet: TX1100T n1072	engine	weight	Open Type	7150 kg	7480 kg / 10658 kg / 7480 kg / 10658 kg
+1073	Datasheet: TX1100L	Datasheet: TX1100T n1072	alternator	dims	Open Type	4300 mm×1682 mm×2285mm	4430mm*1682mm*2285mm / 6058 mm×2438 mm×2591mm / 4430mm*1682mm*2285mm / 6058 mm×2438 mm×2591mm
+1073	Datasheet: TX1100L	Datasheet: TX1100T n1072	alternator	weight	Open Type	7150 kg	7480 kg / 10658 kg / 7480 kg / 10658 kg
+1073	Datasheet: TX1100L	Datasheet: TX1100T n1072	alternator	avr	AVR model	R150	MX321
+1074	Datasheet: TX1100Z	Datasheet: TX1100T n1072	alternator	wires	Winding Leads	6	
+1076	Datasheet: TB1000L	Datasheet: TB1000T n1075	alternator	avr	AVR model	R150	MX321
+1078	Datasheet: TB1120L	Datasheet: TB1120T n1077	engine	current	Rated Current	1588 [A]	1617 / 1617
+1078	Datasheet: TB1120L	Datasheet: TB1120T n1077	engine	power.standby		1100/880	1120/898 / 1120/898
+1078	Datasheet: TB1120L	Datasheet: TB1120T n1077	engine	power.prime		1000/800	1020/816 / 1020/816
+1078	Datasheet: TB1120L	Datasheet: TB1120T n1077	alternator	current	Rated Current	1588 [A]	1617 / 1617
+1078	Datasheet: TB1120L	Datasheet: TB1120T n1077	alternator	avr	AVR model	R150	MX321
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	engine	current	Rated Current	2861 [A]	2887
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	engine	dims	Open Type	4565mm*2070mm*2269mm	
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	engine	weight	Open Type	7637 Kg	
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	engine	cyl	Cylinder /Arrangement	8/ L	
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	engine	bore	Bore and Stroke	160mm ×190mm	
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	engine	exhTemp	Exhaust temperature	520°C	
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	engine	backPress	Max back pressure	3kPa	
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	engine	coolant	Radiator & engine capacity	162 L	
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	engine	dims	Silent Type	6058mm*2438mm*2591mm	
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	engine	weight	Silent Type	10815 Kg	
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	engine	power.standby		1090/872	1100/875
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	alternator	current	Rated Current	2861 [A]	2887
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	alternator	dims	Open Type	4565mm*2070mm*2269mm	
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	alternator	weight	Open Type	7637 Kg	
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	alternator	poles	Pole	4	
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	alternator	bearing	Bearing	1	
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	alternator	altitude	Altitude	≤1000m	
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	alternator	pitch	Winding Pitch	2/3	
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	alternator	wires	Winding Leads	6	
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	alternator	dims	Silent Type	6058mm*2438mm*2591mm	
+1082	Datasheet: TP1100ZS	Datasheet: TP1100TS n1080	alternator	weight	Silent Type	10815 Kg	
+1084	Datasheet: TP1100LS	Datasheet: TP1100TS n1083	engine	current	Rated Current	1655	1641
+1084	Datasheet: TP1100LS	Datasheet: TP1100TS n1083	engine	power.standby		1089/871	1080/864
+1084	Datasheet: TP1100LS	Datasheet: TP1100TS n1083	engine	power.prime		990/792	1000/800
+1086	Datasheet: TP500L	Datasheet: TP500T n1085	engine	dims	Open Type	3439mm*1182mm*1987mm	3460mm*1182mm*1987mm / 5306mm*1566mm*2585mm / 3460mm*1182mm*1987mm / 5306mm*1566mm*2585mm
+1086	Datasheet: TP500L	Datasheet: TP500T n1085	engine	weight	Open Type	3534 Kg	3686 Kg / 4936 Kg / 3686 Kg / 4936 Kg
+1086	Datasheet: TP500L	Datasheet: TP500T n1085	engine	weight	Silent Type	4784 Kg	3686 Kg / 4936 Kg / 3686 Kg / 4936 Kg
+1086	Datasheet: TP500L	Datasheet: TP500T n1085	engine	power.prime		455/364	450/360 / 450/360
+1086	Datasheet: TP500L	Datasheet: TP500T n1085	alternator	dims	Open Type	3439mm*1182mm*1987mm	3460mm*1182mm*1987mm / 5306mm*1566mm*2585mm / 3460mm*1182mm*1987mm / 5306mm*1566mm*2585mm
+1086	Datasheet: TP500L	Datasheet: TP500T n1085	alternator	weight	Open Type	3534 Kg	3686 Kg / 4936 Kg / 3686 Kg / 4936 Kg
+1086	Datasheet: TP500L	Datasheet: TP500T n1085	alternator	avr	AVR model	R150	AS440
+1086	Datasheet: TP500L	Datasheet: TP500T n1085	alternator	wires	Winding Leads	6	12
+1086	Datasheet: TP500L	Datasheet: TP500T n1085	alternator	weight	Silent Type	4784 Kg	3686 Kg / 4936 Kg / 3686 Kg / 4936 Kg
+1087	Datasheet: TP500Z	Datasheet: TP500T n1085	engine	weight	Open Type	3693 Kg	3686 Kg / 4936 Kg / 3686 Kg / 4936 Kg
+1087	Datasheet: TP500Z	Datasheet: TP500T n1085	engine	weight	Silent Type	4943 Kg	3686 Kg / 4936 Kg / 3686 Kg / 4936 Kg
+1087	Datasheet: TP500Z	Datasheet: TP500T n1085	engine	power.prime		455/364	450/360 / 450/360
+1087	Datasheet: TP500Z	Datasheet: TP500T n1085	alternator	weight	Open Type	3693 Kg	3686 Kg / 4936 Kg / 3686 Kg / 4936 Kg
+1087	Datasheet: TP500Z	Datasheet: TP500T n1085	alternator	weight	Silent Type	4943 Kg	3686 Kg / 4936 Kg / 3686 Kg / 4936 Kg
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	engine	dims	Open Type	3439mm*1182mm*1987mm	
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	engine	weight	Open Type	3750 Kg	
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	engine	cyl	Cylinder /Arrangement	6/ L	
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	engine	exhTemp	Exhaust temperature	550°C	
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	engine	backPress	Max back pressure	6.8kPa	
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	engine	oil	Total oil capacity w/filters	62L	
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	engine	coolant	Radiator & engine capacity	58 L	
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	engine	dims	Silent Type	5306mm*1566mm*2585mm	
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	engine	weight	Silent Type	5000 Kg	
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	alternator	dims	Open Type	3439mm*1182mm*1987mm	
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	alternator	weight	Open Type	3750 Kg	
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	alternator	poles	Pole	4	
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	alternator	bearing	Bearing	1	
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	alternator	insul	lnsulation : class , temperature rise	H / H	
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	alternator	avr	AVR model	R150	
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	alternator	altitude	Altitude	≤1000m	
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	alternator	pitch	Winding Pitch	2/3	
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	alternator	wires	Winding Leads	6	
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	alternator	dims	Silent Type	5306mm*1566mm*2585mm	
+1089	Datasheet: TP550L	Datasheet: TP550T n1088	alternator	weight	Silent Type	5000 Kg	
+1090	Datasheet: TP550Z	Datasheet: TP550T n1088	engine	dims	Open Type	3460mm*1182mm*1987mm	
+1090	Datasheet: TP550Z	Datasheet: TP550T n1088	engine	weight	Open Type	3743 Kg	
+1090	Datasheet: TP550Z	Datasheet: TP550T n1088	engine	cyl	Cylinder /Arrangement	6/ L	
+1090	Datasheet: TP550Z	Datasheet: TP550T n1088	engine	exhTemp	Exhaust temperature	550°C	
+1090	Datasheet: TP550Z	Datasheet: TP550T n1088	engine	backPress	Max back pressure	6.8kPa	
+1090	Datasheet: TP550Z	Datasheet: TP550T n1088	engine	oil	Total oil capacity w/filters	62L	
+1090	Datasheet: TP550Z	Datasheet: TP550T n1088	engine	coolant	Radiator & engine capacity	58 L	
+1090	Datasheet: TP550Z	Datasheet: TP550T n1088	engine	dims	Silent Type	5306mm*1566mm*2585mm	
+1090	Datasheet: TP550Z	Datasheet: TP550T n1088	engine	weight	Silent Type	4993 Kg	
+1090	Datasheet: TP550Z	Datasheet: TP550T n1088	alternator	dims	Open Type	3460mm*1182mm*1987mm	
+1090	Datasheet: TP550Z	Datasheet: TP550T n1088	alternator	weight	Open Type	3743 Kg	
+1090	Datasheet: TP550Z	Datasheet: TP550T n1088	alternator	poles	Pole	4	
+1090	Datasheet: TP550Z	Datasheet: TP550T n1088	alternator	bearing	Bearing	1	
+1090	Datasheet: TP550Z	Datasheet: TP550T n1088	alternator	altitude	Altitude	≤1000m	
+1090	Datasheet: TP550Z	Datasheet: TP550T n1088	alternator	pitch	Winding Pitch	2/3	
+1090	Datasheet: TP550Z	Datasheet: TP550T n1088	alternator	wires	Winding Leads	12	
+1090	Datasheet: TP550Z	Datasheet: TP550T n1088	alternator	dims	Silent Type	5306mm*1566mm*2585mm	
+1090	Datasheet: TP550Z	Datasheet: TP550T n1088	alternator	weight	Silent Type	4993 Kg	
+1091	Datasheet: TP660L	Datasheet: TP660T n1092	engine	dims	Open Type	3465mm*1536mm*1958mm	3465mm*1548mm*1980mm / 5306mm*1706mm*2935mm / 3465mm*1548mm*1980mm / 5306mm*1706mm*2935mm
+1091	Datasheet: TP660L	Datasheet: TP660T n1092	engine	weight	Open Type	3894 Kg	4004 Kg / 5299 Kg / 4004 Kg / 5299 Kg
+1091	Datasheet: TP660L	Datasheet: TP660T n1092	engine	weight	Silent Type	5189 Kg	4004 Kg / 5299 Kg / 4004 Kg / 5299 Kg
+1091	Datasheet: TP660L	Datasheet: TP660T n1092	alternator	dims	Open Type	3465mm*1536mm*1958mm	3465mm*1548mm*1980mm / 5306mm*1706mm*2935mm / 3465mm*1548mm*1980mm / 5306mm*1706mm*2935mm
+1091	Datasheet: TP660L	Datasheet: TP660T n1092	alternator	weight	Open Type	3894 Kg	4004 Kg / 5299 Kg / 4004 Kg / 5299 Kg
+1091	Datasheet: TP660L	Datasheet: TP660T n1092	alternator	avr	AVR model	R150	AS440
+1091	Datasheet: TP660L	Datasheet: TP660T n1092	alternator	wires	Winding Leads	6	
+1091	Datasheet: TP660L	Datasheet: TP660T n1092	alternator	weight	Silent Type	5189 Kg	4004 Kg / 5299 Kg / 4004 Kg / 5299 Kg
+1093	Datasheet: TP660Z	Datasheet: TP660T n1092	engine	dims	Open Type	3465mm*1536mm*1957mm	3465mm*1548mm*1980mm / 5306mm*1706mm*2935mm / 3465mm*1548mm*1980mm / 5306mm*1706mm*2935mm
+1093	Datasheet: TP660Z	Datasheet: TP660T n1092	engine	weight	Open Type	4025 Kg	4004 Kg / 5299 Kg / 4004 Kg / 5299 Kg
+1093	Datasheet: TP660Z	Datasheet: TP660T n1092	engine	dims	Silent Type	6058mm*2438mm*2591mm	3465mm*1548mm*1980mm / 5306mm*1706mm*2935mm / 3465mm*1548mm*1980mm / 5306mm*1706mm*2935mm
+1093	Datasheet: TP660Z	Datasheet: TP660T n1092	engine	weight	Silent Type	7203 Kg	4004 Kg / 5299 Kg / 4004 Kg / 5299 Kg
+1093	Datasheet: TP660Z	Datasheet: TP660T n1092	alternator	dims	Open Type	3465mm*1536mm*1957mm	3465mm*1548mm*1980mm / 5306mm*1706mm*2935mm / 3465mm*1548mm*1980mm / 5306mm*1706mm*2935mm
+1093	Datasheet: TP660Z	Datasheet: TP660T n1092	alternator	weight	Open Type	4025 Kg	4004 Kg / 5299 Kg / 4004 Kg / 5299 Kg
+1093	Datasheet: TP660Z	Datasheet: TP660T n1092	alternator	wires	Winding Leads	12	
+1093	Datasheet: TP660Z	Datasheet: TP660T n1092	alternator	dims	Silent Type	6058mm*2438mm*2591mm	3465mm*1548mm*1980mm / 5306mm*1706mm*2935mm / 3465mm*1548mm*1980mm / 5306mm*1706mm*2935mm
+1093	Datasheet: TP660Z	Datasheet: TP660T n1092	alternator	weight	Silent Type	7203 Kg	4004 Kg / 5299 Kg / 4004 Kg / 5299 Kg
+1096	Datasheet: TP700Z	Datasheet: TP700T n1095	engine	dims	Open Type	3505mm*1548mm*1975mm	3505mm*1548mm*1980mm / 5306mm*1706mm*2935mm / 3505mm*1548mm*1980mm / 5306mm*1706mm*2935mm
+1096	Datasheet: TP700Z	Datasheet: TP700T n1095	engine	weight	Open Type	4239 Kg	4160 Kg / 5455 Kg / 4160 Kg / 5455 Kg
+1096	Datasheet: TP700Z	Datasheet: TP700T n1095	engine	dims	Silent Type	6058mm*2438mm*2591mm	3505mm*1548mm*1980mm / 5306mm*1706mm*2935mm / 3505mm*1548mm*1980mm / 5306mm*1706mm*2935mm
+1096	Datasheet: TP700Z	Datasheet: TP700T n1095	engine	weight	Silent Type	7417 Kg	4160 Kg / 5455 Kg / 4160 Kg / 5455 Kg
+1096	Datasheet: TP700Z	Datasheet: TP700T n1095	alternator	dims	Open Type	3505mm*1548mm*1975mm	3505mm*1548mm*1980mm / 5306mm*1706mm*2935mm / 3505mm*1548mm*1980mm / 5306mm*1706mm*2935mm
+1096	Datasheet: TP700Z	Datasheet: TP700T n1095	alternator	weight	Open Type	4239 Kg	4160 Kg / 5455 Kg / 4160 Kg / 5455 Kg
+1096	Datasheet: TP700Z	Datasheet: TP700T n1095	alternator	wires	Winding Leads	12	
+1096	Datasheet: TP700Z	Datasheet: TP700T n1095	alternator	dims	Silent Type	6058mm*2438mm*2591mm	3505mm*1548mm*1980mm / 5306mm*1706mm*2935mm / 3505mm*1548mm*1980mm / 5306mm*1706mm*2935mm
+1096	Datasheet: TP700Z	Datasheet: TP700T n1095	alternator	weight	Silent Type	7417 Kg	4160 Kg / 5455 Kg / 4160 Kg / 5455 Kg
+1099	Datasheet: TB550L	Datasheet: TB550T n1098	alternator	avr	AVR model	R150	AS440
+1101	Datasheet: TP275L	Datasheet: TP275T n1100	engine	dims	Open Type	2650mm*1187mm*1755mm	2830mm*1120mm*1660mm / 3686mm*1256mm*2068mm / 2830mm*1120mm*1660mm / 3686mm*1256mm*2068mm
+1101	Datasheet: TP275L	Datasheet: TP275T n1100	engine	weight	Open Type	1908 Kg	1992 Kg / 2649 Kg / 1992 Kg / 2649 Kg
+1101	Datasheet: TP275L	Datasheet: TP275T n1100	engine	weight	Silent Type	2565 Kg	1992 Kg / 2649 Kg / 1992 Kg / 2649 Kg
+1101	Datasheet: TP275L	Datasheet: TP275T n1100	alternator	dims	Open Type	2650mm*1187mm*1755mm	2830mm*1120mm*1660mm / 3686mm*1256mm*2068mm / 2830mm*1120mm*1660mm / 3686mm*1256mm*2068mm
+1101	Datasheet: TP275L	Datasheet: TP275T n1100	alternator	weight	Open Type	1908 Kg	1992 Kg / 2649 Kg / 1992 Kg / 2649 Kg
+1101	Datasheet: TP275L	Datasheet: TP275T n1100	alternator	avr	AVR model	R150	AS440
+1101	Datasheet: TP275L	Datasheet: TP275T n1100	alternator	wires	Winding Leads	6	12
+1101	Datasheet: TP275L	Datasheet: TP275T n1100	alternator	weight	Silent Type	2565 Kg	1992 Kg / 2649 Kg / 1992 Kg / 2649 Kg
+1102	Datasheet: TP275Z	Datasheet: TP275T n1100	engine	dims	Open Type	2650mm*1187mm*1755mm	2830mm*1120mm*1660mm / 3686mm*1256mm*2068mm / 2830mm*1120mm*1660mm / 3686mm*1256mm*2068mm
+1102	Datasheet: TP275Z	Datasheet: TP275T n1100	engine	weight	Open Type	1885 Kg	1992 Kg / 2649 Kg / 1992 Kg / 2649 Kg
+1102	Datasheet: TP275Z	Datasheet: TP275T n1100	engine	weight	Silent Type	2542 Kg	1992 Kg / 2649 Kg / 1992 Kg / 2649 Kg
+1102	Datasheet: TP275Z	Datasheet: TP275T n1100	alternator	dims	Open Type	2650mm*1187mm*1755mm	2830mm*1120mm*1660mm / 3686mm*1256mm*2068mm / 2830mm*1120mm*1660mm / 3686mm*1256mm*2068mm
+1102	Datasheet: TP275Z	Datasheet: TP275T n1100	alternator	weight	Open Type	1885 Kg	1992 Kg / 2649 Kg / 1992 Kg / 2649 Kg
+1102	Datasheet: TP275Z	Datasheet: TP275T n1100	alternator	weight	Silent Type	2542 Kg	1992 Kg / 2649 Kg / 1992 Kg / 2649 Kg
+1104	Datasheet: TP385L	Datasheet: TP385T n1103	alternator	avr	AVR model	R150	AS440
+1104	Datasheet: TP385L	Datasheet: TP385T n1103	alternator	wires	Winding Leads	6	12
+1108	Datasheet: TB275L	Datasheet: TB275T n1107	alternator	avr	AVR model	R150	AS440
+1111	Datasheet: TP385ZS	Datasheet: TP385TS n1109	engine	dims	Open Type	2923mm*1187mm*1703mm	
+1111	Datasheet: TP385ZS	Datasheet: TP385TS n1109	engine	weight	Open Type	2800 Kg	
+1111	Datasheet: TP385ZS	Datasheet: TP385TS n1109	engine	cyl	Cylinder /Arrangement	6/ L	
+1111	Datasheet: TP385ZS	Datasheet: TP385TS n1109	engine	exhTemp	Exhaust temperature	512°C	
+1111	Datasheet: TP385ZS	Datasheet: TP385TS n1109	engine	backPress	Max back pressure	10kPa	
+1111	Datasheet: TP385ZS	Datasheet: TP385TS n1109	engine	oil	Total oil capacity w/filters	41L	
+1111	Datasheet: TP385ZS	Datasheet: TP385TS n1109	engine	coolant	Radiator & engine capacity	33.2 L	
+1111	Datasheet: TP385ZS	Datasheet: TP385TS n1109	engine	dims	Silent Type	4556mm*1406mm*2250mm	
+1111	Datasheet: TP385ZS	Datasheet: TP385TS n1109	engine	weight	Silent Type	3875 Kg	
+1111	Datasheet: TP385ZS	Datasheet: TP385TS n1109	alternator	dims	Open Type	2923mm*1187mm*1703mm	
+1111	Datasheet: TP385ZS	Datasheet: TP385TS n1109	alternator	weight	Open Type	2800 Kg	
+1111	Datasheet: TP385ZS	Datasheet: TP385TS n1109	alternator	poles	Pole	4	
+1111	Datasheet: TP385ZS	Datasheet: TP385TS n1109	alternator	bearing	Bearing	1	
+1111	Datasheet: TP385ZS	Datasheet: TP385TS n1109	alternator	altitude	Altitude	≤1000m	
+1111	Datasheet: TP385ZS	Datasheet: TP385TS n1109	alternator	pitch	Winding Pitch	2/3	
+1111	Datasheet: TP385ZS	Datasheet: TP385TS n1109	alternator	wires	Winding Leads	12	
+1111	Datasheet: TP385ZS	Datasheet: TP385TS n1109	alternator	dims	Silent Type	4556mm*1406mm*2250mm	
+1111	Datasheet: TP385ZS	Datasheet: TP385TS n1109	alternator	weight	Silent Type	3875 Kg	
+1113	Datasheet: TP385LS	Datasheet: TP385TS n1112	engine	current	Rated Current	577	585
+1113	Datasheet: TP385LS	Datasheet: TP385TS n1112	engine	power.standby		380/304	385/308
+1113	Datasheet: TP385LS	Datasheet: TP385TS n1112	engine	power.prime		345/276	350/280
+1115	Datasheet: TP165L	Datasheet: TP165T n1114	engine	weight	Open Type	1610 Kg	1492 Kg / 2071 Kg / 1492 Kg / 2071 Kg
+1115	Datasheet: TP165L	Datasheet: TP165T n1114	engine	weight	Silent Type	2189 Kg	1492 Kg / 2071 Kg / 1492 Kg / 2071 Kg
+1115	Datasheet: TP165L	Datasheet: TP165T n1114	alternator	weight	Open Type	1610 Kg	1492 Kg / 2071 Kg / 1492 Kg / 2071 Kg
+1115	Datasheet: TP165L	Datasheet: TP165T n1114	alternator	avr	AVR model	R120	AS440
+1115	Datasheet: TP165L	Datasheet: TP165T n1114	alternator	wires	Winding Leads	6	
+1115	Datasheet: TP165L	Datasheet: TP165T n1114	alternator	weight	Silent Type	2189 Kg	1492 Kg / 2071 Kg / 1492 Kg / 2071 Kg
+1116	Datasheet: TP165Z	Datasheet: TP165T n1114	engine	current	Rated Current	233 [A]	239 / 239
+1116	Datasheet: TP165Z	Datasheet: TP165T n1114	engine	weight	Open Type	1610 Kg	1492 Kg / 2071 Kg / 1492 Kg / 2071 Kg
+1116	Datasheet: TP165Z	Datasheet: TP165T n1114	engine	weight	Silent Type	2189 Kg	1492 Kg / 2071 Kg / 1492 Kg / 2071 Kg
+1116	Datasheet: TP165Z	Datasheet: TP165T n1114	engine	power.standby		161/129	165/132 / 165/132
+1116	Datasheet: TP165Z	Datasheet: TP165T n1114	alternator	current	Rated Current	233 [A]	239 / 239
+1116	Datasheet: TP165Z	Datasheet: TP165T n1114	alternator	weight	Open Type	1610 Kg	1492 Kg / 2071 Kg / 1492 Kg / 2071 Kg
+1116	Datasheet: TP165Z	Datasheet: TP165T n1114	alternator	wires	Winding Leads	12	
+1116	Datasheet: TP165Z	Datasheet: TP165T n1114	alternator	weight	Silent Type	2189 Kg	1492 Kg / 2071 Kg / 1492 Kg / 2071 Kg
+1119	Datasheet: TP220L	Datasheet: TP220T n1117	engine	fuel	Fuel Consumption	45.8L / h [Litre/hour]	45.8 / 45.8
+1119	Datasheet: TP220L	Datasheet: TP220T n1117	engine	weight	Open Type	1720 Kg	1726 Kg / 2305 Kg / 1726 Kg / 2305 Kg
+1119	Datasheet: TP220L	Datasheet: TP220T n1117	engine	weight	Silent Type	2229 Kg	1726 Kg / 2305 Kg / 1726 Kg / 2305 Kg
+1119	Datasheet: TP220L	Datasheet: TP220T n1117	alternator	fuel	Fuel Consumption	45.8L / h [Litre/hour]	45.8 / 45.8
+1119	Datasheet: TP220L	Datasheet: TP220T n1117	alternator	weight	Open Type	1720 Kg	1726 Kg / 2305 Kg / 1726 Kg / 2305 Kg
+1119	Datasheet: TP220L	Datasheet: TP220T n1117	alternator	avr	AVR model	R120	AS440
+1119	Datasheet: TP220L	Datasheet: TP220T n1117	alternator	weight	Silent Type	2229 Kg	1726 Kg / 2305 Kg / 1726 Kg / 2305 Kg
+1120	Datasheet: TP220LS	Datasheet: TP220TS n1128	engine	current	Rated Current	333	323
+1120	Datasheet: TP220LS	Datasheet: TP220TS n1128	engine	power.standby		219/175	212.5/170
+1121	Datasheet: TP220Z	Datasheet: TP220T n1117	engine	weight	Open Type	1760 Kg	1726 Kg / 2305 Kg / 1726 Kg / 2305 Kg
+1121	Datasheet: TP220Z	Datasheet: TP220T n1117	engine	weight	Silent Type	2339 Kg	1726 Kg / 2305 Kg / 1726 Kg / 2305 Kg
+1121	Datasheet: TP220Z	Datasheet: TP220T n1117	alternator	weight	Open Type	1760 Kg	1726 Kg / 2305 Kg / 1726 Kg / 2305 Kg
+1121	Datasheet: TP220Z	Datasheet: TP220T n1117	alternator	wires	Winding Leads	12	
+1121	Datasheet: TP220Z	Datasheet: TP220T n1117	alternator	weight	Silent Type	2339 Kg	1726 Kg / 2305 Kg / 1726 Kg / 2305 Kg
+1124	Datasheet: TB110L	Datasheet: TB110T n1123	alternator	avr	AVR model	R120	AS440
+1134	Datasheet: TP22L	Datasheet: TP22T n1132	engine	weight	Open Type	504 Kg	544 Kg / 768 Kg / 544 Kg / 768 Kg
+1134	Datasheet: TP22L	Datasheet: TP22T n1132	engine	weight	Silent Type	728 Kg	544 Kg / 768 Kg / 544 Kg / 768 Kg
+1134	Datasheet: TP22L	Datasheet: TP22T n1132	alternator	weight	Open Type	504 Kg	544 Kg / 768 Kg / 544 Kg / 768 Kg
+1134	Datasheet: TP22L	Datasheet: TP22T n1132	alternator	avr	AVR model	R120	AS540
+1134	Datasheet: TP22L	Datasheet: TP22T n1132	alternator	wires	Winding Leads	6	12
+1134	Datasheet: TP22L	Datasheet: TP22T n1132	alternator	weight	Silent Type	728 Kg	544 Kg / 768 Kg / 544 Kg / 768 Kg
+1136	Datasheet: TP22Z	Datasheet: TP22T n1132	engine	weight	Open Type	534 Kg	544 Kg / 768 Kg / 544 Kg / 768 Kg
+1136	Datasheet: TP22Z	Datasheet: TP22T n1132	engine	weight	Silent Type	795 Kg	544 Kg / 768 Kg / 544 Kg / 768 Kg
+1136	Datasheet: TP22Z	Datasheet: TP22T n1132	alternator	weight	Open Type	534 Kg	544 Kg / 768 Kg / 544 Kg / 768 Kg
+1136	Datasheet: TP22Z	Datasheet: TP22T n1132	alternator	weight	Silent Type	795 Kg	544 Kg / 768 Kg / 544 Kg / 768 Kg
+1139	Datasheet: TP33L	Datasheet: TP33T n1138	engine	weight	Open Type	734 Kg	752 Kg / 1118 Kg / 752 Kg / 1118 Kg
+1139	Datasheet: TP33L	Datasheet: TP33T n1138	engine	weight	Silent Type	1100 Kg	752 Kg / 1118 Kg / 752 Kg / 1118 Kg
+1139	Datasheet: TP33L	Datasheet: TP33T n1138	alternator	weight	Open Type	734 Kg	752 Kg / 1118 Kg / 752 Kg / 1118 Kg
+1139	Datasheet: TP33L	Datasheet: TP33T n1138	alternator	avr	AVR model	R120	AS540
+1139	Datasheet: TP33L	Datasheet: TP33T n1138	alternator	wires	Winding Leads	6	12
+1139	Datasheet: TP33L	Datasheet: TP33T n1138	alternator	weight	Silent Type	1100 Kg	752 Kg / 1118 Kg / 752 Kg / 1118 Kg
+1140	Datasheet: TP33Z	Datasheet: TP33T n1138	engine	weight	Open Type	729 Kg	752 Kg / 1118 Kg / 752 Kg / 1118 Kg
+1140	Datasheet: TP33Z	Datasheet: TP33T n1138	engine	weight	Silent Type	1095 Kg	752 Kg / 1118 Kg / 752 Kg / 1118 Kg
+1140	Datasheet: TP33Z	Datasheet: TP33T n1138	alternator	weight	Open Type	729 Kg	752 Kg / 1118 Kg / 752 Kg / 1118 Kg
+1140	Datasheet: TP33Z	Datasheet: TP33T n1138	alternator	weight	Silent Type	1095 Kg	752 Kg / 1118 Kg / 752 Kg / 1118 Kg
+1142	Datasheet: TP50L	Datasheet: TP50T n1141	engine	current	Rated Current	73 [A]	72 / 72
+1142	Datasheet: TP50L	Datasheet: TP50T n1141	engine	weight	Open Type	822 Kg	850 Kg / 1216 Kg / 850 Kg / 1216 Kg
+1142	Datasheet: TP50L	Datasheet: TP50T n1141	engine	weight	Silent Type	1188 Kg	850 Kg / 1216 Kg / 850 Kg / 1216 Kg
+1142	Datasheet: TP50L	Datasheet: TP50T n1141	engine	power.standby		50/40	49.5/40 / 49.5/40
+1142	Datasheet: TP50L	Datasheet: TP50T n1141	alternator	current	Rated Current	73 [A]	72 / 72
+1142	Datasheet: TP50L	Datasheet: TP50T n1141	alternator	weight	Open Type	822 Kg	850 Kg / 1216 Kg / 850 Kg / 1216 Kg
+1142	Datasheet: TP50L	Datasheet: TP50T n1141	alternator	avr	AVR model	R120	AS540
+1142	Datasheet: TP50L	Datasheet: TP50T n1141	alternator	wires	Winding Leads	6	12
+1142	Datasheet: TP50L	Datasheet: TP50T n1141	alternator	weight	Silent Type	1188 Kg	850 Kg / 1216 Kg / 850 Kg / 1216 Kg
+1143	Datasheet: TP50Z	Datasheet: TP50T n1141	engine	current	Rated Current	73 [A]	72 / 72
+1143	Datasheet: TP50Z	Datasheet: TP50T n1141	engine	weight	Open Type	835 Kg	850 Kg / 1216 Kg / 850 Kg / 1216 Kg
+1143	Datasheet: TP50Z	Datasheet: TP50T n1141	engine	weight	Silent Type	1201 Kg	850 Kg / 1216 Kg / 850 Kg / 1216 Kg
+1143	Datasheet: TP50Z	Datasheet: TP50T n1141	engine	power.standby		50/40	49.5/40 / 49.5/40
+1143	Datasheet: TP50Z	Datasheet: TP50T n1141	alternator	current	Rated Current	73 [A]	72 / 72
+1143	Datasheet: TP50Z	Datasheet: TP50T n1141	alternator	weight	Open Type	835 Kg	850 Kg / 1216 Kg / 850 Kg / 1216 Kg
+1143	Datasheet: TP50Z	Datasheet: TP50T n1141	alternator	weight	Silent Type	1201 Kg	850 Kg / 1216 Kg / 850 Kg / 1216 Kg
+1145	Datasheet: TP66L	Datasheet: TP66T n1144	engine	weight	Open Type	854 Kg	888 Kg / 1254 Kg / 888 Kg / 1254 Kg
+1145	Datasheet: TP66L	Datasheet: TP66T n1144	engine	weight	Silent Type	1220 Kg	888 Kg / 1254 Kg / 888 Kg / 1254 Kg
+1145	Datasheet: TP66L	Datasheet: TP66T n1144	alternator	weight	Open Type	854 Kg	888 Kg / 1254 Kg / 888 Kg / 1254 Kg
+1145	Datasheet: TP66L	Datasheet: TP66T n1144	alternator	avr	AVR model	R120	AS540
+1145	Datasheet: TP66L	Datasheet: TP66T n1144	alternator	wires	Winding Leads	6	12
+1145	Datasheet: TP66L	Datasheet: TP66T n1144	alternator	weight	Silent Type	1220 Kg	888 Kg / 1254 Kg / 888 Kg / 1254 Kg
+1146	Datasheet: TP66Z	Datasheet: TP66T n1144	engine	weight	Silent Type	1220 Kg	888 Kg / 1254 Kg / 888 Kg / 1254 Kg
+1146	Datasheet: TP66Z	Datasheet: TP66T n1144	alternator	weight	Silent Type	1220 Kg	888 Kg / 1254 Kg / 888 Kg / 1254 Kg
+1148	Datasheet: TP110L	Datasheet: TP110T n1147	engine	weight	Open Type	1107 Kg	1148 Kg / 1634 Kg / 1148 Kg / 1634 Kg
+1148	Datasheet: TP110L	Datasheet: TP110T n1147	engine	weight	Silent Type	1593 Kg	1148 Kg / 1634 Kg / 1148 Kg / 1634 Kg
+1148	Datasheet: TP110L	Datasheet: TP110T n1147	alternator	weight	Open Type	1107 Kg	1148 Kg / 1634 Kg / 1148 Kg / 1634 Kg
+1148	Datasheet: TP110L	Datasheet: TP110T n1147	alternator	avr	AVR model	R120	AS440
+1148	Datasheet: TP110L	Datasheet: TP110T n1147	alternator	wires	Winding Leads	6	
+1148	Datasheet: TP110L	Datasheet: TP110T n1147	alternator	weight	Silent Type	1593 Kg	1148 Kg / 1634 Kg / 1148 Kg / 1634 Kg
+1149	Datasheet: TP110Z	Datasheet: TP110T n1147	engine	current	Rated Current	162 [A]	159 / 159
+1149	Datasheet: TP110Z	Datasheet: TP110T n1147	engine	weight	Open Type	1103 Kg	1148 Kg / 1634 Kg / 1148 Kg / 1634 Kg
+1149	Datasheet: TP110Z	Datasheet: TP110T n1147	engine	weight	Silent Type	1589 Kg	1148 Kg / 1634 Kg / 1148 Kg / 1634 Kg
+1149	Datasheet: TP110Z	Datasheet: TP110T n1147	engine	power.standby		112/90	110/88 / 110/88
+1149	Datasheet: TP110Z	Datasheet: TP110T n1147	alternator	current	Rated Current	162 [A]	159 / 159
+1149	Datasheet: TP110Z	Datasheet: TP110T n1147	alternator	weight	Open Type	1103 Kg	1148 Kg / 1634 Kg / 1148 Kg / 1634 Kg
+1149	Datasheet: TP110Z	Datasheet: TP110T n1147	alternator	wires	Winding Leads	12	
+1149	Datasheet: TP110Z	Datasheet: TP110T n1147	alternator	weight	Silent Type	1589 Kg	1148 Kg / 1634 Kg / 1148 Kg / 1634 Kg
+1151	Datasheet: TB44L	Datasheet: TB44T n1150	alternator	avr	AVR model	R120	AS540
