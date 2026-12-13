@@ -101,6 +101,12 @@ NAMING["powerzoo"] = (file) => {
     return !/\d/.test(rest) || rest === az(engine || "");
   } };
 };
+// PDF đợt 4: mpmc-powertech "MCL1000S1OSSCKTA38G5LY404EDSE4520.pdf", "MC1150(S)-2(QSK38-G5) specification.pdf": the name's
+// letters and digits begin with the set's ("MCL1000(S)-1" → MCL1000S1).
+NAMING["mpmc-powertech"] = byFile;
+// gfe-power "500kVA_GFE550CSC_Tech_Data_Sheet.pdf", "18kVA_GFE20BSC-1.pdf": one "_" word of the name is the set the sheet prints.
+NAMING["gfe-power"] = (file) => ({ group: file, variant: "", byText: true,
+  fits: (g) => { const n = file.replace(/\.pdf$/i, "").toUpperCase(), G = String(g).toUpperCase(); return n.split("_").some((w) => w === G) || n.startsWith(G + "-GFE-") || n.startsWith(G + "_"); } });
 // winco (`multi`: one sheet, several sets; điều phối 13/12/2026 "nạp cả model chưa có trên web"): the file name "SP-258_DR100F4.pdf" must name
 // one of the sets the sheet prints, by their letters and figures ("DR100"); a name of a size only ("SP-203_30PTOC4.pdf") likewise.
 // Not checked against the sheet's whole name: SP-260_DR600F4.pdf prints DR600V4 (the Volvo set), the printed name is kept.
