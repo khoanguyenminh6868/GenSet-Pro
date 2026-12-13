@@ -95,23 +95,33 @@
     },
     {
       "n": 101,
-      "url": "http://www.changsongpower.com/cn/product/fadianji2131.html",
-      "accessedAt": "2026-11-13",
-      "tier": "A",
-      "quote": [
-        "| 机组型号 Gensets Model | 输出功率 Output Power | 柴油机型号 Engine Model | 机组外形尺寸 Gensets Overall Dimensions | 重量 Weight"
-      ],
-      "file": "sources/changsong-weifang/101.md"
-    },
-    {
-      "n": 102,
       "url": "http://www.changsongpower.com/cn/product/chaiyouji0855.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | | 6105AZLG"
       ],
-      "file": "sources/changsong-weifang/102.md"
+      "file": "sources/changsong-weifang/101.md"
+    },
+    {
+      "n": 103,
+      "url": "http://www.changsongpower.com/cn/product/fadianji2131.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| 机组型号 Gensets Model | 输出功率 Output Power | 柴油机型号 Engine Model | 机组外形尺寸 Gensets Overall Dimensions | 重量 Weight"
+      ],
+      "file": "sources/changsong-weifang/103.md"
+    },
+    {
+      "n": 105,
+      "url": "http://www.changsongpower.com/en/product/product-85-316.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "Rated power: 500Kw"
+      ],
+      "file": "sources/changsong-weifang/105.md"
     }
   ],
   "confidence": "medium",
@@ -120,6 +130,19 @@
   "specTables": [
     {
       "n": 101,
+      "title": "R6105系列固定动力用柴油机",
+      "header": [],
+      "rows": [
+        "| Model | | 6105AZLG",
+        "| Output power | kw | 121KW",
+        "| Fuel consumption | g/kw.h | 224",
+        "| Cylinders | | 6",
+        "| Bore | mm | 105",
+        "| Engine displacement | L | 3.93"
+      ]
+    },
+    {
+      "n": 103,
       "title": "30KW 帕金斯柴油发电机组",
       "header": [
         "| 机组型号 Gensets Model | 输出功率 Output Power | 柴油机型号 Engine Model | 机组外形尺寸 Gensets Overall Dimensions | 重量 Weight",
@@ -158,16 +181,33 @@
       ]
     },
     {
-      "n": 102,
-      "title": "R6105系列固定动力用柴油机",
+      "n": 105,
+      "title": "Yulai 500KW diesel generator set",
       "header": [],
       "rows": [
-        "| Model | | 6105AZLG",
-        "| Output power | kw | 121KW",
-        "| Fuel consumption | g/kw.h | 224",
-        "| Cylinders | | 6",
-        "| Bore | mm | 105",
-        "| Engine displacement | L | 3.93"
+        "Rated power: 500Kw",
+        "Voltage fluctuation rate (%): < < + 0.5",
+        "Standby power: 515Kw",
+        "Rated power factor: COS =0.8 (lag)",
+        "Voltage stability time (s): less than 1",
+        "Rated output voltage: 400/230V",
+        "Rated current (rated / standby): 900/927A",
+        "Frequency volatility (%): less than 0.5",
+        "Rated frequency: 50Hz",
+        "Rated speed: 1500rpm",
+        "Frequency stable time (S): less than 3",
+        "Fuel consumption (100% load): less than 195g/kW. H",
+        "Fuel number: (standard) 0# light diesel (normal temperature)",
+        "Noise (LP7m): 95dB (A)",
+        "Model: YC6T700L-D20",
+        "Cylinder diameter travel: 145 x 165 mm",
+        "Starting mode: DC24V electric boot",
+        "Speed: 1500rpm",
+        "Protection grade: IP22",
+        "Rated power: 500kW",
+        "Rated voltage: 400/230V",
+        "Output frequency: 50Hz",
+        "Output factor: COS =0.8 (lag)"
       ]
     }
   ]
