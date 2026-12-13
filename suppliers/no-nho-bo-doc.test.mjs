@@ -20,9 +20,12 @@ test("1. longkai tờ hai cột: 'Prime power | KW' dưới Engine- là công su
   // n1009 LG180SC: "| Rated prime power | kva | 225" (tổ máy) ... "| Engine-SDEC | Power factor | 0.8" ... "| Prime power | KW | 184" (động cơ)
   for (const o of recs("longkai-power", 1009)) {
     assert.equal(o.genset, "LG180SC");
-    // (soát #1542 N4: kW tổ máy nay là 180 của dòng tiêu đề "Prime Power: 180KW/225KVA" — LONGKAI_HEAD_KW — không phải 184 của động cơ)
+    // (soát #1542 N4: kW tổ máy nay là 180 của dòng tiêu đề "Prime Power: 180KW/225KVA" — LONGKAI_HEAD_KW, từ PDF đợt 1a đọc lại thì bộ
+    // đọc longkaiLG — không phải 184 của động cơ)
     assert.deepEqual(o.power.prime, { kVA: 225, kW: 180 }, "184 kW của động cơ không vào prime của tổ máy");
-    assert.deepEqual(o.specs.filter((x) => x.key === "engPower").map((x) => [x.label, x.value, x.unitCell]), [["Prime power", "184", "KW"]]);
+    // engPower chỉ ở bản ghi động cơ (bộ đọc theo phần); nhãn bị cắt dòng "| Rated net power(with | fan)" + "| Kw | 208" nay đọc được.
+    assert.deepEqual(o.specs.filter((x) => x.key === "engPower").map((x) => [x.label, x.value, x.unitCell]),
+      o.kind === "engine" ? [["Prime power", "184", "KW"], ["Rated net power(with fan)", "208", "Kw"]] : []);
   }
   // n1032 LG160SD: 200 kVA tổ máy + "Prime power | KW | 200" của động cơ: trước đây ra prime 200 kW / 200 kVA.
   // (soát #1542 N4: kW 160 từ dòng tiêu đề "Prime Power: 160KW/200KVA", không phải 200 của động cơ)

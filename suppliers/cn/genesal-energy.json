@@ -573,6 +573,136 @@
       ],
       "file": "sources/genesal-energy/2015.md",
       "official": true
+    },
+    {
+      "n": 1001,
+      "url": "https://genesalenergy.com/fichas-tecnicas/GEN31KC_60Hz_KDI-2504-M_ECP-28-2L4A.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "Datos técnicos / Technical data / Données techniques"
+      ],
+      "file": "sources/genesal-energy/1001.md"
+    },
+    {
+      "n": 1002,
+      "url": "https://genesalenergy.com/fichas-tecnicas/GEN14-5KC_60Hz_KDW-1404_ECP-3-1L4.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "XS POWER"
+      ],
+      "file": "sources/genesal-energy/1002.md"
+    },
+    {
+      "n": 1003,
+      "url": "https://genesalenergy.com/fichas-tecnicas/GEN220FC_50Hz_NEF67-TM7_ECO-38-2S4A-Mecanico.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "GEN220FC"
+      ],
+      "file": "sources/genesal-energy/1003.md"
+    },
+    {
+      "n": 1004,
+      "url": "https://genesalenergy.com/fichas-tecnicas/GEN176FC_50Hz_NEF67-TM4_ECP-34-3L4A.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "GEN176FC"
+      ],
+      "file": "sources/genesal-energy/1004.md"
+    },
+    {
+      "n": 1005,
+      "url": "https://genesalenergy.com/fichas-tecnicas/GEN149FC_50Hz_NEF67-TM4_ECP-34-1L4A.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "GEN149FC"
+      ],
+      "file": "sources/genesal-energy/1005.md"
+    },
+    {
+      "n": 1006,
+      "url": "https://genesalenergy.com/fichas-tecnicas/GEN110FC_50Hz_NEF45-TM2A_ECP-34-2S4A.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "GEN110FC"
+      ],
+      "file": "sources/genesal-energy/1006.md"
+    },
+    {
+      "n": 1007,
+      "url": "https://genesalenergy.com/fichas-tecnicas/GEN66KC_50Hz_KDI-3404-TM_ECP-32-2M4B.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "Datos técnicos / Technical data / Données techniques"
+      ],
+      "file": "sources/genesal-energy/1007.md"
+    },
+    {
+      "n": 1008,
+      "url": "https://genesalenergy.com/fichas-tecnicas/GEN44KC_50Hz_KDI-2504-TM-40_ECP-32-3S4B.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "Datos técnicos / Technical data / Données techniques"
+      ],
+      "file": "sources/genesal-energy/1008.md"
+    },
+    {
+      "n": 1009,
+      "url": "https://genesalenergy.com/fichas-tecnicas/GEN27KC_50Hz_KDI-2504-M_ECP-28-2L4A.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "Datos técnicos / Technical data / Données techniques"
+      ],
+      "file": "sources/genesal-energy/1009.md"
+    },
+    {
+      "n": 1010,
+      "url": "https://genesalenergy.com/fichas-tecnicas/GEN22KC_50Hz_KDI-1903-M_ECP-28-M4A.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "XS POWER"
+      ],
+      "file": "sources/genesal-energy/1010.md"
+    },
+    {
+      "n": 1011,
+      "url": "https://genesalenergy.com/fichas-tecnicas/GEN16KC_50Hz_KDW-1603_ECP-3-3L4.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "XS POWER"
+      ],
+      "file": "sources/genesal-energy/1011.md"
+    },
+    {
+      "n": 1012,
+      "url": "https://genesalenergy.com/fichas-tecnicas/GEN5-5KC_50Hz_KDW-702_ECP-3-1S4.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "XS POWER"
+      ],
+      "file": "sources/genesal-energy/1012.md"
+    },
+    {
+      "n": 1013,
+      "url": "https://genesalenergy.com/fichas-tecnicas/GEN2540HC_60Hz_S16R-PTAA2_ECO%2046-1L4A.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "XL POWER"
+      ],
+      "file": "sources/genesal-energy/1013.md"
     }
   ],
   "confidence": "medium",
@@ -915,6 +1045,377 @@
         "Peso (Kg) 7268",
         "Depósito (l) 1000 independiente",
         "Voltaje (V) 400/230 - 415/240 - 380/220"
+      ]
+    },
+    {
+      "n": 1001,
+      "title": "Datasheet: GEN31K",
+      "header": [],
+      "rows": [
+        "S POWER",
+        "GEN31K",
+        "GEN31KC",
+        "Datos técnicos / Technical data / Données techniques",
+        "| Modelo de | motor / Engine model / Modèle de moteur",
+        "Kohler",
+        "KDI 2504 M",
+        "| Cooling system | Radiator",
+        "| PRP power kVA/kWe | 28/22",
+        "| Rated at power factor (cos ϕ) | 0,8",
+        "| Number of cylinders / Nombre de cilindres | 4",
+        "Specific fuel consumption (l/h)",
+        "| al 100 % / at 100 % / à 100 % | 7,76",
+        "| al 75 % / at 75 % / à 75 % | 5,92",
+        "| Max. exhaust gas temperature (°C) | 520",
+        "| Exhaust gas flow (m3/h) | 328",
+        "| Max. allowed backpressure (kPa) | 8,5",
+        "| Combustion air flow (m3/h) | 108,87",
+        "| Weight of open power generator (kg) | 471",
+        "| Weight of soundproof power generator (kg) | 821"
+      ]
+    },
+    {
+      "n": 1002,
+      "title": "Datasheet: GEN14,5K",
+      "header": [],
+      "rows": [
+        "XS POWER",
+        "GEN14,5K",
+        "GEN14,5KC",
+        "Datos técnicos / Technical data / Données techniques",
+        "| Modelo de | motor / Engine model / Modèle de moteur",
+        "Kohler",
+        "KDW 1404",
+        "| Cooling system | Radiator",
+        "| Rated at power factor (cos ϕ) | 0,8",
+        "| Number of cylinders / Nombre de cilindres | 4",
+        "Specific fuel consumption (l/h)",
+        "| al 100 % / at 100 % / à 100 % | 4,45",
+        "| al 75 % / at 75 % / à 75 % | 3,34",
+        "| Max. exhaust gas temperature (°C) | 500",
+        "| Exhaust gas flow (m3/h) | 170",
+        "| Max. allowed backpressure (kPa) | 4,14",
+        "| Combustion air flow (m3/h) | 74",
+        "| Weight of open power generator (kg) | 277",
+        "| Weight of soundproof power generator (kg) | 517"
+      ]
+    },
+    {
+      "n": 1003,
+      "title": "Datasheet: GEN220F",
+      "header": [],
+      "rows": [
+        "M POWER",
+        "GEN220F",
+        "GEN220FC",
+        "Datos técnicos / Technical data / Données techniques",
+        "| Modelo de | motor / Engine model / Modèle de moteur",
+        "Iveco",
+        "NEF67 TM7",
+        "| Cooling system | Radiator",
+        "| PRP power kVA/kWe | 200/160",
+        "| Rated at power factor (cos ϕ) | 0,8",
+        "| Number of cylinders / Nombre de cilindres | 6 | A= 1750 mm B= 2641 mm C= 820 mm",
+        "| Velocidad (r.p.m.) / Speed (r.p.m.) / Vitesse (t.p.m.) | 1500",
+        "Specific fuel consumption (l/h)",
+        "| al 100 % / at 100 % / à 100 % | 42,1",
+        "| al 75 % / at 75 % / à 75 % | 37,3",
+        "| Fuel tank of open generator (l) | 300",
+        "| Max. exhaust gas temperature (°C) | 600",
+        "| Exhaust gas flow (m3/h) | 1844",
+        "| Max. allowed backpressure (kPa) | 5",
+        "| Combustion air flow (m3/h) | 586",
+        "| Weight of open power generator (kg) | 1350 | A= 1980 mm B= 3408 mm C= 1358 mm",
+        "| Weight of soundproof power generator (kg) | 2175"
+      ]
+    },
+    {
+      "n": 1004,
+      "title": "Datasheet: GEN176F",
+      "header": [],
+      "rows": [
+        "M POWER",
+        "GEN176F",
+        "GEN176FC",
+        "Datos técnicos / Technical data / Données techniques",
+        "| Modelo de | motor / Engine model / Modèle de moteur",
+        "Iveco",
+        "NEF67 TM4",
+        "| Cooling system | Radiator",
+        "| PRP power kVA/kWe | 160/128",
+        "| Rated at power factor (cos ϕ) | 0,8",
+        "| Number of cylinders / Nombre de cilindres | 6 | A= 1750 mm B= 2661 mm C= 820 mm",
+        "| Velocidad (r.p.m.) / Speed (r.p.m.) / Vitesse (t.p.m.) | 1500",
+        "Specific fuel consumption (l/h)",
+        "| al 100 % / at 100 % / à 100 % | 36,6",
+        "| al 75 % / at 75 % / à 75 % | 29,4",
+        "| Fuel tank of open generator (l) | 300",
+        "| Max. exhaust gas temperature (°C) | 497",
+        "| Exhaust gas flow (m3/h) | 1724",
+        "| Max. allowed backpressure (kPa) | 5",
+        "| Combustion air flow (m3/h) | 586",
+        "| Weight of open power generator (kg) | 1275 | A= 1980 mm B= 3408 mm C= 1358 mm",
+        "| Weight of soundproof power generator (kg) | 2100"
+      ]
+    },
+    {
+      "n": 1005,
+      "title": "Datasheet: GEN149F",
+      "header": [],
+      "rows": [
+        "M POWER",
+        "GEN149F",
+        "GEN149FC",
+        "Datos técnicos / Technical data / Données techniques",
+        "| Modelo de | motor / Engine model / Modèle de moteur",
+        "Iveco",
+        "NEF67 TM4",
+        "| Cooling system | Radiator",
+        "| PRP power kVA/kWe | 135/108",
+        "| Number of cylinders / Nombre de cilindres | 6 | A= 1750 mm B= 2661 mm C= 820 mm",
+        "| Velocidad (r.p.m.) / Speed (r.p.m.) / Vitesse (t.p.m.) | 1500",
+        "Specific fuel consumption (l/h)",
+        "| al 100 % / at 100 % / à 100 % | 36,6",
+        "| al 75 % / at 75 % / à 75 % | 29,4",
+        "| Fuel tank of open generator (l) | 300",
+        "| Max. exhaust gas temperature (°C) | 497",
+        "| Exhaust gas flow (m3/h) | 1724",
+        "| Max. allowed backpressure (kPa) | 5",
+        "| Combustion air flow (m3/h) | 586",
+        "| Weight of open power generator (kg) | 1257 | A= 1980 mm B= 3408 mm C= 1358 mm",
+        "| Weight of soundproof power generator (kg) | 2082"
+      ]
+    },
+    {
+      "n": 1006,
+      "title": "Datasheet: GEN110F",
+      "header": [],
+      "rows": [
+        "S POWER",
+        "GEN110F",
+        "GEN110FC",
+        "Datos técnicos / Technical data / Données techniques",
+        "| Modelo de | motor / Engine model / Modèle de moteur",
+        "Iveco",
+        "NEF45 TM2A",
+        "| Cooling system | Radiator",
+        "| PRP power kVA/kWe | 100/80",
+        "| Rated at power factor (cos ϕ) | 0,8",
+        "| Number of cylinders / Nombre de cilindres | 4 | A= 1517 mm B= 2201 mm C= 753 mm",
+        "| Velocidad (r.p.m.) / Speed (r.p.m.) / Vitesse (t.p.m.) | 1500",
+        "Specific fuel consumption (l/h)",
+        "| al 100 % / at 100 % / à 100 % | 22",
+        "| al 75 % / at 75 % / à 75 % | 16,2",
+        "| Fuel tank of open generator (l) | 200",
+        "| Max. exhaust gas temperature (°C) | 535",
+        "| Exhaust gas flow (m3/h) | 1240",
+        "| Max. allowed backpressure (kPa) | 5",
+        "| Combustion air flow (m3/h) | 427",
+        "| Weight of open power generator (kg) | 1029 | A= 1741 mm B= 2608 mm C= 1078 mm",
+        "| Weight of soundproof power generator (kg) | 1519"
+      ]
+    },
+    {
+      "n": 1007,
+      "title": "Datasheet: GEN66K",
+      "header": [],
+      "rows": [
+        "S POWER",
+        "GEN66K",
+        "GEN66KC",
+        "Datos técnicos / Technical data / Données techniques",
+        "| Modelo de | motor / Engine model / Modèle de moteur",
+        "Kohler",
+        "KDI 3404 TM",
+        "| Cooling system | Radiator",
+        "| PRP power kVA/kWe | 60/48",
+        "| Rated at power factor (cos ϕ) | 0,8",
+        "| Number of cylinders / Nombre de cilindres | 4 | A= 1325 mm B= 2003 mm C= 750 mm",
+        "| Velocidad (r.p.m.) / Speed (r.p.m.) / Vitesse (t.p.m.) | 1500",
+        "Specific fuel consumption (l/h)",
+        "| al 100 % / at 100 % / à 100 % | 14,2",
+        "| al 75 % / at 75 % / à 75 % | 10,8",
+        "| Fuel tank of open generator (l) | 200",
+        "| Max. exhaust gas temperature (°C) | 530",
+        "| Exhaust gas flow (m3/h) | 814",
+        "| Max. allowed backpressure (kPa) | 9",
+        "| Combustion air flow (m3/h) | 275",
+        "| Weight of open power generator (kg) | 764 | A= 1741 mm B= 2608 mm C= 1078 mm",
+        "| Weight of soundproof power generator (kg) | 1254"
+      ]
+    },
+    {
+      "n": 1008,
+      "title": "Datasheet: GEN44K",
+      "header": [],
+      "rows": [
+        "S POWER",
+        "GEN44K",
+        "GEN44KC",
+        "Datos técnicos / Technical data / Données techniques",
+        "| Modelo de | motor / Engine model / Modèle de moteur",
+        "Kohler",
+        "KDI 2504 TM-40",
+        "| Cooling system | Radiator",
+        "| PRP power kVA/kWe | 40/32",
+        "| Rated at power factor (cos ϕ) | 0,8",
+        "| Number of cylinders / Nombre de cilindres | 4 | A= 1203 mm B= 1824 mm C= 750 mm",
+        "| Velocidad (r.p.m.) / Speed (r.p.m.) / Vitesse (t.p.m.) | 1500",
+        "Specific fuel consumption (l/h)",
+        "| al 100 % / at 100 % / à 100 % | 10",
+        "| al 75 % / at 75 % / à 75 % | 7,6",
+        "| Fuel tank of open generator (l) | 200",
+        "| Max. exhaust gas temperature (°C) | 530",
+        "| Exhaust gas flow (m3/h) | 430",
+        "| Max. allowed backpressure (kPa) | 8",
+        "| Combustion air flow (m3/h) | 228",
+        "| Weight of open power generator (kg) | 605 | A= 1627 mm B= 2250 mm C= 930 mm",
+        "| Weight of soundproof power generator (kg) | 935"
+      ]
+    },
+    {
+      "n": 1009,
+      "title": "Datasheet: GEN27K",
+      "header": [],
+      "rows": [
+        "S POWER",
+        "GEN27K",
+        "GEN27KC",
+        "Datos técnicos / Technical data / Données techniques",
+        "| Modelo de | motor / Engine model / Modèle de moteur",
+        "Kohler",
+        "KDI 2504 M",
+        "| Cooling system | Radiator",
+        "| PRP power kVA/kWe | 25/20",
+        "| Rated at power factor (cos ϕ) | 0,8",
+        "| Number of cylinders / Nombre de cilindres | 4 | A= 1193 mm B= 1651 mm C= 750 mm",
+        "| Velocidad (r.p.m.) / Speed (r.p.m.) / Vitesse (t.p.m.) | 1500",
+        "Specific fuel consumption (l/h)",
+        "| al 100 % / at 100 % / à 100 % | 6,95",
+        "| al 75 % / at 75 % / à 75 % | 5,18",
+        "| Fuel tank of open generator (l) | 160",
+        "| Max. exhaust gas temperature (°C) | 520",
+        "| Exhaust gas flow (m3/h) | 270",
+        "| Max. allowed backpressure (kPa) | 7",
+        "| Combustion air flow (m3/h) | 88,7",
+        "| Weight of open power generator (kg) | 471 | A= 1627 mm B= 2250 mm C= 930 mm",
+        "| Weight of soundproof power generator (kg) | 821"
+      ]
+    },
+    {
+      "n": 1010,
+      "title": "Datasheet: GEN22K",
+      "header": [],
+      "rows": [
+        "XS POWER",
+        "GEN22K",
+        "GEN22KC",
+        "Datos técnicos / Technical data / Données techniques",
+        "| Modelo de | motor / Engine model / Modèle de moteur",
+        "Kohler",
+        "KDI 1903 M",
+        "| Cooling system | Radiator",
+        "| PRP power kVA/kWe | 20/16",
+        "| Rated at power factor (cos ϕ) | 0,8",
+        "| Number of cylinders / Nombre de cilindres | 3 | A= 1193 mm B= 1500 mm C= 750 mm",
+        "| Velocidad (r.p.m.) / Speed (r.p.m.) / Vitesse (t.p.m.) | 1500",
+        "Specific fuel consumption (l/h)",
+        "| al 100 % / at 100 % / à 100 % | 5,31",
+        "| al 75 % / at 75 % / à 75 % | 3,89",
+        "| Fuel tank of open generator (l) | 160",
+        "| Max. exhaust gas temperature (°C) | 540",
+        "| Exhaust gas flow (m3/h) | 202",
+        "| Max. allowed backpressure (kPa) | 5",
+        "| Combustion air flow (m3/h) | 66,13",
+        "| Weight of open power generator (kg) | 450 | A= 1342 mm B= 1950 mm C= 830 mm",
+        "| Weight of soundproof power generator (kg) | 690"
+      ]
+    },
+    {
+      "n": 1011,
+      "title": "Datasheet: GEN16K",
+      "header": [],
+      "rows": [
+        "XS POWER",
+        "GEN16K",
+        "GEN16KC",
+        "Datos técnicos / Technical data / Données techniques",
+        "| Modelo de | motor / Engine model / Modèle de moteur",
+        "Kohler",
+        "KDW 1603",
+        "| Cooling system | Radiator",
+        "| PRP power kVA/kWe | 15/12",
+        "| Rated at power factor (cos ϕ) | 0,8",
+        "| Number of cylinders / Nombre de cilindres | 3 | A= 1144 mm B= 1521 mm C= 750 mm",
+        "| Velocidad (r.p.m.) / Speed (r.p.m.) / Vitesse (t.p.m.) | 1500",
+        "Specific fuel consumption (l/h)",
+        "| al 100 % / at 100 % / à 100 % | 4,67",
+        "| al 75 % / at 75 % / à 75 % | 3,5",
+        "| Fuel tank of open generator (l) | 160",
+        "| Max. exhaust gas temperature (°C) | 480",
+        "| Exhaust gas flow (m3/h) | 160",
+        "| Max. allowed backpressure (kPa) | 4,15",
+        "| Combustion air flow (m3/h) | 74,2",
+        "| Weight of open power generator (kg) | 349 | A= 1342 mm B= 1950 mm C= 830 mm",
+        "| Weight of soundproof power generator (kg) | 589"
+      ]
+    },
+    {
+      "n": 1012,
+      "title": "Datasheet: GEN5,5K",
+      "header": [],
+      "rows": [
+        "XS POWER",
+        "GEN5,5K",
+        "GEN5,5KC",
+        "Datos técnicos / Technical data / Données techniques",
+        "| Modelo de | motor / Engine model / Modèle de moteur",
+        "Kohler",
+        "KDW 702",
+        "| Cooling system | Radiator",
+        "| PRP power kVA/kWe | 5/4",
+        "| Rated at power factor (cos ϕ) | 0,8",
+        "| Number of cylinders / Nombre de cilindres | 2 | A= 1082 mm B= 1369 mm C= 750 mm",
+        "| Velocidad (r.p.m.) / Speed (r.p.m.) / Vitesse (t.p.m.) | 1500",
+        "Specific fuel consumption (l/h)",
+        "| al 100 % / at 100 % / à 100 % | 1,73",
+        "| al 75 % / at 75 % / à 75 % | 1,3",
+        "| Fuel tank of open generator (l) | 160",
+        "| Max. exhaust gas temperature (°C) | 480",
+        "| Exhaust gas flow (m3/h) | 67",
+        "| Max. allowed backpressure (kPa) | 3,35",
+        "| Combustion air flow (m3/h) | 26",
+        "| Weight of open power generator (kg) | 225 | A= 1342 mm B= 1950 mm C= 830 mm",
+        "| Weight of soundproof power generator (kg) | 465"
+      ]
+    },
+    {
+      "n": 1013,
+      "title": "Datasheet: GEN2540H",
+      "header": [],
+      "rows": [
+        "XL POWER",
+        "GEN2540H",
+        "GEN2540HC",
+        "Datos técnicos / Technical data / Données techniques",
+        "| Modelo de | motor / Engine model / Modèle de moteur",
+        "Mitsubishi",
+        "S16R-PTAA2",
+        "| Cooling system | Radiator",
+        "| PRP power kVA/kWe | 2285/1828",
+        "| Rated at power factor (cos ϕ) | 0,8",
+        "| Number of cylinders / Nombre de cilindres | 16 | A= 3090 mm B= 6082 mm C= 2280 mm",
+        "| Velocidad (r.p.m.) / Speed (r.p.m.) / Vitesse (t.p.m.) | 1800",
+        "Specific fuel consumption (l/h)",
+        "| al 100 % / at 100 % / à 100 % | 478,49",
+        "| al 75 % / at 75 % / à 75 % | 365,77",
+        "| Fuel tank of open generator (l) | 1000 independiente",
+        "| Max. exhaust gas temperature (°C) | 530",
+        "| Exhaust gas flow (m3/h) | 30840",
+        "| Max. allowed backpressure (kPa) | 6",
+        "| Combustion air flow (m3/h) | 11640",
+        "| Weight of open power generator (kg) | 13699 | A= 2896 mm B= 12192 mm C= 2438 mm",
+        "| Weight of soundproof power generator (kg) | 20299"
       ]
     }
   ],

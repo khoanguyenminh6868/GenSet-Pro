@@ -35,8 +35,12 @@ test("N4. longkai: kW tổ máy theo dòng 'Prime Power: xKW/yKVA' của chính 
   const prime = (n) => [...new Set(recs("longkai-power", n).map((o) => JSON.stringify(o.power?.prime ?? null)))];
   assert.deepEqual(prime(1001), [JSON.stringify({ kVA: 68.75, kW: 55 })]);
   assert.deepEqual(prime(1164), [JSON.stringify({ kVA: 3250, kW: 2600 })]);
-  // Dòng tiêu đề khác số trong tên (LG50C "52KW/65KVA"), khác kVA bảng (LG136WP 170 vs 181.25), khác dạng ("1000W", thiếu "/", tách ô).
-  for (const n of [1054, 1132, 1115, 1012, 1050]) assert.ok(prime(n).every((p) => !JSON.parse(p) || JSON.parse(p).kW == null), String(n));
+  // Dòng tiêu đề khác số trong tên (LG50C "52KW/65KVA"), khác kVA bảng (LG136WP 170 vs 181.25: nay cả prime không đọc), "1000W" (W không K).
+  for (const n of [1054, 1132, 1115]) assert.ok(prime(n).every((p) => !JSON.parse(p) || JSON.parse(p).kW == null), String(n));
+  // Thiếu "/" (n1012 "250KW312.5KVA") và tách ô (n1050 "Prime Power: | 25KW/31.25KVA"): khớp tên + kVA bảng, soát #1551 câu 2 cho
+  // thêm; từ PDF đợt 1a đọc lại (Khoa 13/12/2026) bộ đọc longkaiLG đọc được.
+  assert.deepEqual(prime(1012), [JSON.stringify({ kVA: 312.5, kW: 250 })]);
+  assert.deepEqual(prime(1050), [JSON.stringify({ kVA: 31.25, kW: 25 })]);
   // 9 tờ cờ absurd (row-flags): không đụng.
   for (const n of [1053, 1094, 1107, 1158, 1165]) assert.ok(prime(n).every((p) => !JSON.parse(p) || JSON.parse(p).kW == null), String(n));
   // Mọi bản ghi được thêm kW: dòng tiêu đề nguyên văn nằm trong chữ tờ, kW / kVA đúng số của dòng đó, kVA trùng ô "Rated prime power | kva".
