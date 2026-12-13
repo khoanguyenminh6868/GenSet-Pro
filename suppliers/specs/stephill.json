@@ -1,1 +1,235 @@
-[]
+[
+ {
+  "n": 101,
+  "url": "https://www.stephill-generators.co.uk/products/super-silent-diesel-standby-1500rpm-p%20range/SSDP30-standby%20generator",
+  "title": "SSDP30 (Super Silent Diesel 1500rpm)",
+  "header": [
+   "SSDP30"
+  ],
+  "rows": [
+   "| OUTPUT: | 30.0kVA / 24.0kW",
+   "| ENGINE: | Perkins 1103A-33G",
+   "| FUEL TANK: | 280.0 Litres",
+   "| RUN TIME: | 52.0 Hours",
+   "| NOISE LEVEL: | 67dBA @ 7 metres",
+   "| DIMENSIONS: | L2150 x W1050 x H1580mm",
+   "| WEIGHT: | 1300 KG"
+  ]
+ },
+ {
+  "n": 102,
+  "url": "https://www.stephill-generators.co.uk/products/super-silent-diesel-1500rpm-35kva---140kva-stage-v%20eu/SSDY30V-stage%20V%20-%20diesel%20generator",
+  "title": "SSDY30V (Super Silent Diesel 1500rpm)",
+  "header": [
+   "SSDY30V"
+  ],
+  "rows": [
+   "| OUTPUT: | 29.3kW Standby / 26.3kW Prime - 230V Single Phase",
+   "| ENGINE: | Yanmar 4TNV98C-ITE",
+   "| FUEL TANK: | 310 Litres",
+   "| NOISE LEVEL: | 68dBA @ 7 metres",
+   "| DIMENSIONS: | L2150 x W1050 x H1580mm"
+  ]
+ },
+ {
+  "n": 103,
+  "url": "https://www.stephill-generators.co.uk/products/super-silent-diesel-standby-1500rpm-p%20range/SSDP47/1PH%20Standby%20Generator",
+  "title": "SSDP47 (Super Silent Diesel 1500rpm)",
+  "header": [
+   "SSDP47"
+  ],
+  "rows": [
+   "| OUTPUT: | 47.5kVA / 38.0kW",
+   "| ENGINE: | Perkins 1103A-33TG1",
+   "| FUEL TANK: | 350 Litres",
+   "| RUN TIME: | 42.0 Hours @ 75% Load",
+   "| NOISE LEVEL: | 63dBA @ 7 metres",
+   "| DIMENSIONS: | L2500 x W1050 x H1740mm",
+   "| WEIGHT: | MGW 1755 KG"
+  ]
+ },
+ {
+  "n": 104,
+  "url": "https://www.stephill-generators.co.uk/products/super-silent-diesel-1500rpm-35kva---140kva-stage-v%20eu/SSDP34-stage%20V%20-%20diesel%20generator",
+  "title": "SSDP34V (Super Silent Diesel 1500rpm)",
+  "header": [
+   "SSDP34V"
+  ],
+  "rows": [
+   "| OUTPUT: | 33.8kVA / 27.0kW",
+   "| ENGINE: | Perkins 404J-E22T EU Stage V",
+   "| FUEL TANK: | 310 Litres",
+   "| NOISE LEVEL: | 69dBA @ 7 metres",
+   "| DIMENSIONS: | L2150 x W1050 x H1580mm"
+  ]
+ },
+ {
+  "n": 105,
+  "url": "https://www.stephill-generators.co.uk/products/super-silent-diesel-1500rpm-35kva---140kva-stage-v%20eu/SSDY38-stage%20V%20-%20diesel%20generator",
+  "title": "SSDY40V (Super Silent Diesel 1500rpm)",
+  "header": [
+   "SSDY40V"
+  ],
+  "rows": [
+   "| OUTPUT: | 38.5kVA / 30.8kW",
+   "| ENGINE: | Yanmar 4TNV98C-IYE Stage V",
+   "| FUEL TANK: | 310 Litres",
+   "| RUN TIME: | 41.0 Hours @ 75% Load",
+   "| NOISE LEVEL: | 68dBA @ 7 metres",
+   "| DIMENSIONS: | L2150 x W1050 x H1580mm",
+   "| WEIGHT: | 1448 KG"
+  ]
+ },
+ {
+  "n": 106,
+  "url": "https://www.stephill-generators.co.uk/products/super-silent-diesel-1500rpm-35kva---140kva-stage-v%20eu/SSDY45V-stage%20V%20-%20diesel%20generator",
+  "title": "SSDP45V (Super Silent Diesel 1500rpm)",
+  "header": [
+   "SSDP45V"
+  ],
+  "rows": [
+   "| OUTPUT: | 42.5kVA / 34.0kW",
+   "| ENGINE: | Perkins 404J-E22TA",
+   "| FUEL TANK: | 310 Litres",
+   "| NOISE LEVEL: | 69dBA @ 7 metres",
+   "| DIMENSIONS: | L2150 x W1050 x H1580mm",
+   "| WEIGHT: | 1448 KG"
+  ]
+ },
+ {
+  "n": 107,
+  "url": "https://www.stephill-generators.co.uk/products/super-silent-diesel-1500rpm-35kva---140kva-stage-v%20eu/SSDP60V-stage%20V%20-%20diesel%20generator",
+  "title": "SSDP60V (Super Silent Diesel 1500rpm)",
+  "header": [
+   "SSDP60V"
+  ],
+  "rows": [
+   "| OUTPUT: | 56.0kVA / 44.8kW",
+   "| ENGINE: | Perkins 904J-E28TA",
+   "| FUEL TANK: | 360 Litres",
+   "| RUN TIME: | 25.5 Hours",
+   "| NOISE LEVEL: | 65dBA @ 7 metres",
+   "| DIMENSIONS: | L2470 x W1150 x H1640mm",
+   "| WEIGHT: | 1470 KG"
+  ]
+ },
+ {
+  "n": 108,
+  "url": "https://www.stephill-generators.co.uk/products/super-silent-diesel-Kubota-yanmar-range-1500rpm-generator-yanmar%20generator-kubota%20generator/SSDK12M",
+  "title": "SSDK12M (Super Silent Diesel 1500rpm)",
+  "header": [
+   "SSDK12M"
+  ],
+  "rows": [
+   "| OUTPUT: | 12.0kVA / 9.6kW",
+   "| ENGINE: | Kubota V1505-E4-BG2 (EU Stage V)",
+   "| FUEL TANK: | 120.0 Litres",
+   "| RUN TIME: | 41.0 Hours",
+   "| NOISE LEVEL: | 59dBA @ 7 metres",
+   "| DIMENSIONS: | L1800 x W800 x H1270mm",
+   "| WEIGHT: | 686 KG"
+  ]
+ },
+ {
+  "n": 109,
+  "url": "https://www.stephill-generators.co.uk/products/super-silent-diesel-Kubota-yanmar-range-1500rpm-generator-yanmar%20generator-kubota%20generator/SSDK16M",
+  "title": "SSDK16M (Super Silent Diesel 1500rpm)",
+  "header": [
+   "SSDK16M"
+  ],
+  "rows": [
+   "| OUTPUT: | 16.0kVA / 12.7kW",
+   "| ENGINE: | Kubota D1703 (EU Stage V)",
+   "| FUEL TANK: | 120.0 Litres",
+   "| RUN TIME: | 34.0 Hours",
+   "| NOISE LEVEL: | 64dBA @ 7 metres",
+   "| DIMENSIONS: | L1800 x W800 x H1270mm",
+   "| WEIGHT: | 787 KG"
+  ]
+ },
+ {
+  "n": 110,
+  "url": "https://www.stephill-generators.co.uk/products/super-silent-diesel-Kubota-yanmar-range-1500rpm-generator-yanmar%20generator-kubota%20generator/SSDK20M",
+  "title": "SSDK20M (Super Silent Diesel 1500rpm)",
+  "header": [
+   "SSDK20M"
+  ],
+  "rows": [
+   "| OUTPUT: | 19.0kVA / 15.2kW",
+   "| ENGINE: | Kubota V2203 (EU Stage V)",
+   "| FUEL TANK: | 120.0 Litres",
+   "| RUN TIME: | 26.0 Hours",
+   "| NOISE LEVEL: | 64dBA @ 7 metres",
+   "| DIMENSIONS: | L1800 x W800 x H1270mm",
+   "| WEIGHT: | 825 KG"
+  ]
+ },
+ {
+  "n": 111,
+  "url": "https://www.stephill-generators.co.uk/products/super-silent-diesel-Kubota-yanmar-range-1500rpm-generator-yanmar%20generator-kubota%20generator/ssdy21m",
+  "title": "SSDY21M (Super Silent Diesel 1500rpm)",
+  "header": [
+   "SSDY21M"
+  ],
+  "rows": [
+   "| OUTPUT: | 21.0kVA / 16.9kW",
+   "| ENGINE: | Yanmar 4TNV88-B",
+   "| FUEL TANK: | 120.0 Litres",
+   "| RUN TIME: | 28.0 Hours",
+   "| NOISE LEVEL: | 64dBA @ 7 meters",
+   "| DIMENSIONS: | L1800 x W800 x H1270mm",
+   "| WEIGHT: | 794 KG KG"
+  ]
+ },
+ {
+  "n": 112,
+  "url": "https://www.stephill-generators.co.uk/products/super-silent-diesel-range-3000rpm/SSG6000D",
+  "title": "SSG6000D (Super Silent Diesel 3000rpm)",
+  "header": [
+   "SSG6000D"
+  ],
+  "rows": [
+   "| OUTPUT: | 6.0kVA / 4.8kW",
+   "| ENGINE: | Yanmar L100 (EU Stage V)",
+   "| FUEL TANK: | 24.0 Litres",
+   "| RUN TIME: | 17.0 Hours @ 75% Load",
+   "| NOISE LEVEL: | 66dBA @ 7 metres",
+   "| DIMENSIONS: | L1270 x W785 x H890mm",
+   "| WEIGHT: | 187 KG"
+  ]
+ },
+ {
+  "n": 113,
+  "url": "https://www.stephill-generators.co.uk/products/super-silent-diesel-range-3000rpm/SSD6000S",
+  "title": "SSD6000S (Super Silent Diesel 3000rpm)",
+  "header": [
+   "SSD6000S"
+  ],
+  "rows": [
+   "| OUTPUT: | 6.0kVA / 4.8kW",
+   "| ENGINE: | Yanmar L100V (EU Stage V)",
+   "| FUEL TANK: | 24.0 Litres",
+   "| RUN TIME: | 17.0 hours",
+   "| NOISE LEVEL: | 60dBA @ 7 metres",
+   "| DIMENSIONS: | L1290 x W785 x H970mm",
+   "| WEIGHT: | 210 KG"
+  ]
+ },
+ {
+  "n": 114,
+  "url": "https://www.stephill-generators.co.uk/products/super-silent-diesel-range-3000rpm/SSD10000S",
+  "title": "SSD10000S (Super Silent Diesel 3000rpm)",
+  "header": [
+   "SSD10000S"
+  ],
+  "rows": [
+   "| OUTPUT: | 10.0kVA / 8.0kW",
+   "| ENGINE: | Kubota D722 (EU Stage V)",
+   "| FUEL TANK: | 37.0 Litres",
+   "| RUN TIME: | 13.0 Hours",
+   "| NOISE LEVEL: | 68dBA @ 7 metres",
+   "| DIMENSIONS: | L1285 x W655 x H900mm",
+   "| WEIGHT: | 301 KG"
+  ]
+ }
+]
