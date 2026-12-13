@@ -16,6 +16,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { pdfText, datasheetLinks } from "./crawl-datasheets.mjs";
 
@@ -71,6 +72,8 @@ NAMING["sanq-power"] = (file) => ({ group: file, variant: "", byText: true,
 // PDF đợt 1a: landtop names most sheets with 10 random letters ("3ZTm3PBjcf.pdf"), some with the set ("LTP10P.pdf").
 NAMING["landtop-fuzhou"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(g) || (/^[A-Za-z0-9]{10}\.pdf$/.test(file) && !/^LTP/i.test(file)) }; };
 NAMING["voltgent"] = byFile;
+// PDF đợt 1a (tiếp): fdk-energy names a sheet by the set without the "FDK-" the sheet prints ("CG250-H1-QSL9-G2.pdf" → "FDK-CG250/H1").
+NAMING["fdk-energy"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(String(g).replace(/^FDK-/, "")) }; };
 NAMING["pauway-tianjin"] = byFile;
 // PDF đợt 2: long-gen "CATALOGUE-GENSET-LGFS-187.pdf" names the set (byFile); mecca "MC110YT+Generator+Set+Technical+Data-….pdf" too.
 // uleengen names a power and an engine make ("100KVA-Cummins-diesel-generator-specification.pdf"), never the set: the sheet's own
@@ -175,7 +178,12 @@ function webFit(sets, o) {
 
 export async function sheetText(url, cacheDir) {
   const file = decodeURIComponent(new URL(url).pathname.split("/").pop());
-  const cached = cacheDir && path.join(cacheDir, file.replace(/\.pdf$/i, "") + ".txt");
+  // PDF đợt 1a: the download branch names a text "<file>__<first 8 hex of sha1(URL)>.txt" (two links of one file name are two
+  // sheets: fdk-energy 2021 ↔ 2026 uploads, westinpower one name per voltage); that name first, then "<file>.txt".
+  const base = cacheDir && path.join(cacheDir, file.replace(/\.pdf$/i, ""));
+  const byUrl = base && `${base}__${createHash("sha1").update(url).digest("hex").slice(0, 8)}.txt`;
+  if (byUrl && fs.existsSync(byUrl)) return { url, text: fs.readFileSync(byUrl, "utf8") };
+  const cached = base && base + ".txt";
   if (cached && fs.existsSync(cached)) return { url, text: fs.readFileSync(cached, "utf8") };
   const r = await fetch(url, { headers: { "User-Agent": UA }, redirect: "follow", signal: AbortSignal.timeout(60000) });
   if (!r.ok) throw new Error("HTTP " + r.status);
@@ -232,7 +240,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   // byText: read every sheet first, then keep a sheet only when it is the ONE sheet of its set + engine that fits the web
   // (kaihua names many engine options with one set name, "HC-150GF" with 1106A-70TG1 and TAD732GE: one sheet each).
   if (fmt.parts) {
-    const sets = webSets(id, (t) => !keepOld(t) || reading.has(t.url));
+    // (cn/ tables carry no url: an old sheet table replaced now is known by its n, PDF đợt 1a fdk-energy "Datasheet: Download")
+    const sets = webSets(id, (t) => !keepOld(t) || reading.has(t.url) || oldSheets.has(t.n));
     const cand = new Map();
     log.notOnWeb = []; log.webDiff = []; log.ambiguous = []; log.reread = [];
     for (const [, ls] of groups) for (const l of ls) {
