@@ -80,6 +80,8 @@ NAMING["pauway-tianjin"] = byFile;
 // text names it (the reader's "| GENERATOR | UC100GFS"). `fits` gets the set and the engine only: it checks the file name's shape;
 // that the file's power and engine make are the sheet's is checked on every stored sheet by pdf-dot-2.test.mjs.
 NAMING["long-gen"] = (file) => byFile(file.replace(/^CATALOGUE-GENSET-/i, ""));
+// PDF đợt 4c: maverick "FAW-33S-50Hz-3-Phase-Silent.pdf" / "AGF-44S-50Hz-…" prints "AGF-33S": the figure + "S" after the first "-".
+NAMING["maverick-generators"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => { const m = file.match(/^(?:FAW|AGF)-(\d+S)-50Hz-/); return !!m && g === `AGF-${m[1]}`; } });
 NAMING["mecca-power"] = byFile;
 NAMING["uleengen"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^\d+(\.\d+)?(KVA|KW)-[A-Za-z]+-diesel-generator-(specification|silent|standby)\.pdf$/i.test(file) });
 // powerzoo (PDF đợt 1b tiếp): "B100P5+(4M10G110+5)-aidljBpiKirloSRklrkrioikn.pdf", "C40P5-4BT3.9-G1-aidpo….pdf",

@@ -5408,6 +5408,48 @@
   const sheetCell = (L, re, from = 0, to = L.length) => { for (let i = from; i < to; i++) { const c = L[i].startsWith("|") ? cellsOf(L[i]) : []; const j = c.findIndex((x, k) => k < c.length - 1 && re.test(x)); if (j >= 0) return { i, v: c[j + 1], cells: c }; } return null; };
   const kwKva = (v) => { const m = String(v || "").match(/^(\d+(?:\.\d+)?)\s*kW\s*\/\s*(\d+(?:\.\d+)?)\s*kVA$/i); return m ? { kW: +m[1], kVA: +m[2] } : null; };
   const withUnits = (specs, units) => specs.map((sp) => (units[sp.key] && /^\d+(\.\d+)?(\s*[x×*]\s*\d+(\.\d+)?)?$/.test(sp.value) ? { ...sp, unitCell: units[sp.key] } : sp));
+  // PDF đợt 4c, maverick-generators (Khoa duyệt 13/12/2026: the sheets replace the "Tìm NCC" tables n2001–2007 of the same URLs; test
+  // `pdf-dot-4c-maverick.test.mjs`, chữ ở nhánh `pdf-dot-4/tai`): "FAW-33S-50Hz-3-Phase-Silent.pdf". The set is the name of the
+  // "| Silent type (Soundproof) | AGF-33S | 400 | 43.2" line; the power line "| … | AGF-33/S | 30 | 24 | 33 | 26.5" (Prime kVA kW,
+  // Standby kVA kW) is read only when its model is that name with "/S" for "S" (FAW-66S writes "AGF-69/S" over "AGF-66S": no power).
+  // Engine "| Engine Brand | FAWDE" + "| Engine Make & Model: | 4DX21-45D" (the engine block's "| Model | …" must be the same),
+  // alternator "| Alternator Model: | WR184G16" + "| Alternator manufacturer/Brand | WERNA" ("Alternator technology | Stamford
+  // Technology" is no make), controller "| Control System: | Digital Panel HGM420". Not read: the size line (three cells L / W / H),
+  // "Continuous Power (KW)" (the engine's), "Voltage V (optional) | 120/230/…".
+  SHEET_FORMATS.push({ supplierId: "maverick-generators", format: "maverickAGF", parts: true, title: /^Datasheet: AGF-\d+S$/,
+    // the sheet's compression ratio differs from every other supplier's for the same engine (luật Khoa duyệt 13/12/2026): only that cell.
+    drop: [{ genset: "AGF-82S", engine: "4110/125Z09D", keys: ["compr"], why: "[maverick 4110/125Z09D] tờ 17.0: 1 ↔ 17.5 (depco-power): mâu thuẫn nguồn, bỏ ô đó", khoa: "Khoa 13/12/2026 (PDF đợt 4c)" }] });
+  SHEET_PICK.maverickAGF = (lines) => {
+    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    const at = (re, from = 0) => { for (let i = from; i < L.length; i++) { const m = L[i].match(re); if (m) return { i, m }; } return null; };
+    const g = at(/^\| Silent type \(Soundproof\) \| (AGF-\d+S)( \| \d+ \| [\d.]+)?$/);
+    if (!g) return null;
+    keep(g.i);
+    o.genset = g.m[1]; o.setLine = L[g.i]; o.line = L[g.i];
+    const pw = at(/^\| • Complete protection functions and safety labels \| (AGF-\d+\/S) \| ([\d.]+) \| ([\d.]+) \| ([\d.]+) \| ([\d.]+)$/);
+    const ph = at(/^\| Prime \| Standby$/);
+    if (pw && ph && pw.i > ph.i && pw.m[1].replace("/", "") === o.genset) { keep(ph.i); keep(pw.i); o.power = { prime: { kVA: +pw.m[2], kW: +pw.m[3] }, standby: { kVA: +pw.m[4], kW: +pw.m[5] } }; }
+    else o.notes.push(["dòng công suất khác tên tổ máy", "power", pw ? pw.m[1] : ""]);
+    const eb = at(/^\| Engine Brand \| ([A-Z]+)$/), em = at(/^\| Engine Make & Model: \| ([0-9A-Z][0-9A-Z/-]+)$/), mm = at(/^\| Model \| ([0-9A-Z][0-9A-Z/-]+)$/);
+    if (em && (!mm || mm.m[1] === em.m[1])) { o.engine = em.m[1]; keep(em.i); if (mm) keep(mm.i); if (eb) { o.brand = eb.m[1]; keep(eb.i); } }
+    else o.notes.push(["hai dòng động cơ khác nhau", "engine", `${em ? em.m[1] : ""} / ${mm ? mm.m[1] : ""}`]);
+    const am = at(/^\| Alternator Model: \| ([0-9A-Z]+)$/), ab = at(/^\| Alternator manufacturer\/Brand \| ([A-Z]+)$/), a2 = at(/^\| Alternator model \| ([0-9A-Z]+)$/);
+    if (am && (!a2 || a2.m[1] === am.m[1])) { keep(am.i); if (a2) keep(a2.i); if (ab) keep(ab.i); o.alt = { model: am.m[1], brand: ab ? ab.m[1] : "", specs: [] }; }
+    const ct = at(/^\| Control System: \| (.+)$/);
+    if (ct) { o.ctl = { label: "Control System:", value: ct.m[1], i: ct.i }; keep(ct.i); }
+    const fq = at(/^\| Frequency & Phase: \| (50|60)Hz & 3 Phase$/);
+    if (fq) { o.freq = +fq.m[1]; keep(fq.i); }
+    const fu = at(/^\| Fuel Consumption: l\/hr \| Prime \| ([\d.]+)$/);
+    if (fu) { keep(fu.i); o.specs.push({ key: "fuel", label: "Fuel Consumption: l/hr Prime", value: fu.m[1], unitCell: "l/hr" }); }
+    for (const [key, re, unit] of [["pf", /^\| (Power Factor:) \| (0\.\d+)$/], ["speed", /^\| (Rated speed:\/r\/min) \| (1500|1800)$/], ["cyl", /^\| (Number of Cylinders) \| (\d{1,2})$/],
+      ["disp", /^\| (Displacement \(L\)) \| (\d+(?:\.\d+)?)$/, "L"], ["bore", /^\| (Bore×Stroke\(mm\)) \| (\d+ x \d+)$/, "mm"], ["compr", /^\| (Compression ratio) \| (\d+(?:\.\d+)?: ?1)$/],
+      ["gov", /^\| (Speed governing system) \| (Electronic|Mechanical)$/], ["start", /^\| (Starting method) \| (\d+V DC)$/]]) {
+      const x = at(re);
+      if (x) { keep(x.i); o.specs.push({ key, label: x.m[1], value: x.m[2], ...(unit ? { unitCell: unit } : {}) }); }
+    }
+    o.rows = rows();
+    return o;
+  };
   // long-gen "CATALOGUE-GENSET-…" (2 sheets): "JIANGSU LONGEN POWER TECHNOLOGY CO., | LTD." then "| Set | LGFS-187 | 50Hz" (or
   // "| Diesel | Generating Set | LGXL-17 | 50Hz"); "| General Features | Prime power | 120kW/150kVA", "| Standby power | …";
   // "| ● Engine | NEF67TM4.S500", "| ● Alternator | UCI274F", "| ● Controller | LGHGM6120NC"; numbered "Engine Specifications" /
