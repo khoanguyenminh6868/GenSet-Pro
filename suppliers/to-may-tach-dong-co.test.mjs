@@ -87,7 +87,7 @@ test("bản chuẩn cùng khoá với danh sách; số đếm model ≠ số c�
   const c = TM.countsOf(ROWS);
   assert.ok(c.configs > c.models);
   assert.equal(c.models, new Set(ROWS.map((r) => r.mid)).size);
-  assert.match(TM.countText(ROWS), new RegExp(`^${c.models} model · ${c.configs} cấu hình theo động cơ$`));
+  assert.equal(TM.countText(ROWS), `${c.models} model`);
   assert.equal(TM.countText(model("wintpower|WTC530")), "1 model");
   // Ô chọn NCC đếm model, không đếm cấu hình.
   assert.equal(new Map(TM.facetsOf(ROWS).suppliers).get("longkai-power"), new Set(ROWS.filter((r) => r.sid === "longkai-power").map((r) => r.mid)).size);
