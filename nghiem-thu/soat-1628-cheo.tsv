@@ -1,0 +1,423 @@
+n	tổ máy	phép kiểm	kết quả	chi tiết
+1001	TP2500T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	160mm ×190mm × 16 = 61.12 L ↔ 61.123L (0.0 %); bản ghi giữ cyl true disp true bore true
+1001	TP2500T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	470L / 344L / 234L · tờ-bộ 470; bản ghi giữ fuel true 75 true 50 true
+1001	TP2500T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	470 L/h ÷ 1800 kW = 0.261
+1001	TP2500T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	470 ↔ 470L
+1002	TP2500L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	160mm ×190mm × 16 = 61.12 L ↔ 61.123L (0.0 %); bản ghi giữ cyl true disp true bore true
+1002	TP2500L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	470L / 344L / 234L · tờ-bộ 470; bản ghi giữ fuel true 75 true 50 true
+1002	TP2500L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	470 L/h ÷ 1800 kW = 0.261
+1002	TP2500L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	470 ↔ 470L
+1003	TX2750T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×210 mm × 20 = 95.33 L ↔ 95.4 L (0.1 %); bản ghi giữ cyl true disp true bore true
+1003	TX2750T	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	192g/kWh / 195g/kWh / 211g/kWh · 192g/kWh
+1004	TX2750L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×210 mm × 20 = 95.33 L ↔ 95.4 L (0.1 %); bản ghi giữ cyl true disp true bore true
+1004	TX2750L	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	192g/kWh / 195g/kWh / 211g/kWh · 192
+1005	TX3000T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×210 mm × 20 = 95.33 L ↔ 95.4 L (0.1 %); bản ghi giữ cyl true disp true bore true
+1005	TX3000T	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	190g/kWh / 193g/kWh / 202g/kWh · 190g/kWh
+1006	TX3000L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×210 mm × 20 = 95.33 L ↔ 95.4 L (0.1 %); bản ghi giữ cyl true disp true bore true
+1006	TX3000L	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	190g/kWh / 193g/kWh / 202g/kWh · 190
+1007	TX3300T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×210 mm × 20 = 95.33 L ↔ 95.4 L (0.1 %); bản ghi giữ cyl true disp true bore true
+1007	TX3300T	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	192g/kWh / 192g/kWh / 200g/kWh · 192g/kWh
+1008	TX3300L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×210 mm × 20 = 95.33 L ↔ 95.4 L (0.1 %); bản ghi giữ cyl true disp true bore true
+1008	TX3300L	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	192g/kWh / 192g/kWh / 200g/kWh · 192
+1009	TB2500T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	150mm×185mm × 20 = 65.38 L ↔ 65.4L (0.0 %); bản ghi giữ cyl true disp true bore true
+1009	TB2500T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	LỆCH	/ / / / / · tờ-bộ null; bản ghi giữ fuel false 75 false 50 false
+1009	TB2500T	L/kWh ở 100 % prime trong 0,15 – 0,6	LỆCH	NaN L/h ÷ 1800 kW = NaN
+1010	TB2500L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	150mm×185mm × 20 = 65.38 L ↔ 65.4L (0.0 %); bản ghi giữ cyl true disp true bore true
+1010	TB2500L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	LỆCH	/ / / / / · tờ-bộ null; bản ghi giữ fuel false 75 false 50 false
+1010	TB2500L	L/kWh ở 100 % prime trong 0,15 – 0,6	LỆCH	NaN L/h ÷ 1800 kW = NaN
+1011	TX2500TS	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×210 mm × 16 = 76.27 L ↔ 76.3 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1011	TX2500TS	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	200g/kWh / 203g/kWh / 215g/kWh · 200g/kWh
+1012	TX2500LS	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×210 mm × 16 = 76.27 L ↔ 76.3 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1012	TX2500LS	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	200g/kWh / 203g/kWh / 215g/kWh · 200g/kWh
+1013	TP1375L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	160mm ×190mm × 12 = 45.84 L ↔ 45.842L (0.0 %); bản ghi giữ cyl true disp true bore true
+1013	TP1375L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	258L / 196L / 141L · tờ-bộ 258; bản ghi giữ fuel true 75 true 50 true
+1013	TP1375L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	258 L/h ÷ 1000 kW = 0.258
+1013	TP1375L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	258 ↔ 258L
+1014	TP1375T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	160mm ×190mm × 12 = 45.84 L ↔ 45.842L (0.0 %); bản ghi giữ cyl true disp true bore true
+1014	TP1375T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	258L / 196L / 141L · tờ-bộ 258; bản ghi giữ fuel true 75 true 50 true
+1014	TP1375T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	258 L/h ÷ 1000 kW = 0.258
+1014	TP1375T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	258 ↔ 258L
+1015	TP1375Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	160mm ×190mm × 12 = 45.84 L ↔ 45.842L (0.0 %); bản ghi giữ cyl true disp true bore true
+1015	TP1375Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	258L / 196L / 141L · tờ-bộ 258; bản ghi giữ fuel true 75 true 50 true
+1015	TP1375Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	258 L/h ÷ 1000 kW = 0.258
+1015	TP1375Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	258 ↔ 258L
+1016	TP1650L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	160mm ×190mm × 12 = 45.84 L ↔ 45.842L (0.0 %); bản ghi giữ cyl true disp true bore true
+1016	TP1650L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	301L / 234L / 157L · tờ-bộ 301; bản ghi giữ fuel true 75 true 50 true
+1016	TP1650L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	301 L/h ÷ 1200 kW = 0.251
+1016	TP1650L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	301 ↔ 301L
+1017	TP1650T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	160mm ×190mm × 12 = 45.84 L ↔ 45.842L (0.0 %); bản ghi giữ cyl true disp true bore true
+1017	TP1650T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	301L / 234L / 157L · tờ-bộ 301; bản ghi giữ fuel true 75 true 50 true
+1017	TP1650T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	301 L/h ÷ 1200 kW = 0.251
+1017	TP1650T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	301 ↔ 301L
+1018	TP1650Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	160mm ×190mm × 12 = 45.84 L ↔ 45.842L (0.0 %); bản ghi giữ cyl true disp true bore true
+1018	TP1650Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	301L / 234L / 157L · tờ-bộ 301; bản ghi giữ fuel true 75 true 50 true
+1018	TP1650Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	301 L/h ÷ 1200 kW = 0.251
+1018	TP1650Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	301 ↔ 301L
+1019	TP2250T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	160mm ×190mm × 16 = 61.12 L ↔ 61.123L (0.0 %); bản ghi giữ cyl true disp true bore true
+1019	TP2250T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	434L / 316L / 210L · tờ-bộ 434; bản ghi giữ fuel true 75 true 50 true
+1019	TP2250T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	434 L/h ÷ 1600 kW = 0.271
+1019	TP2250T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	434 ↔ 434L
+1020	TP2250L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	160mm ×190mm × 16 = 61.12 L ↔ 61.123L (0.0 %); bản ghi giữ cyl true disp true bore true
+1020	TP2250L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	434L / 316L / 210L · tờ-bộ 434; bản ghi giữ fuel true 75 true 50 true
+1020	TP2250L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	434 L/h ÷ 1600 kW = 0.271
+1020	TP2250L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	434 ↔ 434L
+1021	TP2250Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	160mm ×190mm × 16 = 61.12 L ↔ 61.123L (0.0 %); bản ghi giữ cyl true disp true bore true
+1021	TP2250Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	434L / 316L / 210L · tờ-bộ 434; bản ghi giữ fuel true 75 true 50 true
+1021	TP2250Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	434 L/h ÷ 1600 kW = 0.271
+1021	TP2250Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	434 ↔ 434L
+1022	TY1375Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	LỆCH	152mm×180 mm × 6 = 19.60 L ↔ 39.58 L (50.5 %); bản ghi giữ cyl true disp true bore true
+1022	TY1375Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	276.8 L / h / 222.7 L / h / 156.9 L / h · tờ-bộ 276.8; bản ghi giữ fuel true 75 true 50 true
+1022	TY1375Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	276.8 L/h ÷ 1000 kW = 0.277
+1022	TY1375Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	276.8 ↔ 276.8 L / h
+1023	TY1650Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	200mm×210 mm × 12 = 79.17 L ↔ 79.17 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1023	TY1650Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	339.2L / h / 266.6L / h / 186.9 L / h · tờ-bộ 339.2; bản ghi giữ fuel true 75 true 50 true
+1023	TY1650Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	339.2 L/h ÷ 1200 kW = 0.283
+1023	TY1650Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	339.2 ↔ 339.2L / h
+1024	TMC1650T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×180 mm × 12 = 49.03 L ↔ 49.03 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1024	TMC1650T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	LỆCH	340 L / h /  /  · tờ-bộ 340; bản ghi giữ fuel true 75 false 50 false
+1024	TMC1650T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	340 L/h ÷ 1200 kW = 0.283
+1024	TMC1650T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	340 ↔ 340 L / h
+1025	TMC1650L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×180 mm × 12 = 49.03 L ↔ 49.03 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1025	TMC1650L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	LỆCH	340 L / h /  /  · tờ-bộ 340; bản ghi giữ fuel true 75 false 50 false
+1025	TMC1650L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	340 L/h ÷ 1200 kW = 0.283
+1025	TMC1650L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	340 ↔ 340 L / h
+1026	TMC1650Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×180 mm × 12 = 49.03 L ↔ 49.03 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1026	TMC1650Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	LỆCH	340 L / h /  /  · tờ-bộ 340; bản ghi giữ fuel true 75 false 50 false
+1026	TMC1650Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	340 L/h ÷ 1200 kW = 0.283
+1026	TMC1650Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	340 ↔ 340 L / h
+1027	TMC1900T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×180 mm × 16 = 65.37 L ↔ 65.37 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1027	TMC1900T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	374 / 288 / 192 · tờ-bộ 374; bản ghi giữ fuel true 75 true 50 true
+1027	TMC1900T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	374 L/h ÷ 1370 kW = 0.273
+1027	TMC1900T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	374 ↔ 374
+1028	TMC1900L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×180 mm × 16 = 65.37 L ↔ 65.37 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1028	TMC1900L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	LỆCH	374 L / h /  /  · tờ-bộ 374; bản ghi giữ fuel true 75 false 50 false
+1028	TMC1900L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	374 L/h ÷ 1370 kW = 0.273
+1028	TMC1900L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	374 ↔ 374 L / h
+1029	TMC1900Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×180 mm × 16 = 65.37 L ↔ 65.37 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1029	TMC1900Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	LỆCH	374 L / h /  /  · tờ-bộ 374; bản ghi giữ fuel true 75 false 50 false
+1029	TMC1900Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	374 L/h ÷ 1370 kW = 0.273
+1029	TMC1900Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	374 ↔ 374 L / h
+1030	TMC2000T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×180 mm × 16 = 65.37 L ↔ 65.37 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1030	TMC2000T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	LỆCH	416 L / h /  /  · tờ-bộ 416; bản ghi giữ fuel true 75 false 50 false
+1030	TMC2000T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	416 L/h ÷ 1500 kW = 0.277
+1030	TMC2000T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	416 ↔ 416 L / h
+1031	TMC2000L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×180 mm × 16 = 65.37 L ↔ 65.37 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1031	TMC2000L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	LỆCH	416 L / h /  /  · tờ-bộ 416; bản ghi giữ fuel true 75 false 50 false
+1031	TMC2000L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	416 L/h ÷ 1488 kW = 0.280
+1031	TMC2000L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	416 ↔ 416 L / h
+1032	TMC2000Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×180 mm × 16 = 65.37 L ↔ 65.37 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1032	TMC2000Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	LỆCH	416 L / h /  /  · tờ-bộ 416; bản ghi giữ fuel true 75 false 50 false
+1032	TMC2000Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	416 L/h ÷ 1500 kW = 0.277
+1032	TMC2000Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	416 ↔ 416 L / h
+1033	TMC2250T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×180 mm × 16 = 65.37 L ↔ 65.37 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1033	TMC2250T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	LỆCH	440 L / h /  /  · tờ-bộ 440; bản ghi giữ fuel true 75 false 50 false
+1033	TMC2250T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	440 L/h ÷ 1600 kW = 0.275
+1033	TMC2250T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	440 ↔ 440 L / h
+1034	TMC2250L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×180 mm × 16 = 65.37 L ↔ 65.37 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1034	TMC2250L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	LỆCH	440 L / h /  /  · tờ-bộ 440; bản ghi giữ fuel true 75 false 50 false
+1034	TMC2250L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	440 L/h ÷ 1600 kW = 0.275
+1034	TMC2250L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	440 ↔ 440 L / h
+1035	TMC2250Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×180 mm × 16 = 65.37 L ↔ 65.37 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1035	TMC2250Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	LỆCH	440 L / h /  /  · tờ-bộ 440; bản ghi giữ fuel true 75 false 50 false
+1035	TMC2250Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	440 L/h ÷ 1600 kW = 0.275
+1035	TMC2250Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	440 ↔ 440 L / h
+1036	TMC2500T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×220 mm × 16 = 79.90 L ↔ 79.9 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1036	TMC2500T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	547 / 395 / 272 · tờ-bộ 547 L / h; bản ghi giữ fuel true 75 true 50 true
+1036	TMC2500T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	547 L/h ÷ 1818 kW = 0.301
+1036	TMC2500T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	547 L / h ↔ 547
+1037	TMC2500L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×220 mm × 16 = 79.90 L ↔ 79.9 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1037	TMC2500L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	547 / 395 / 272 · tờ-bộ 547 L / h; bản ghi giữ fuel true 75 true 50 true
+1037	TMC2500L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	547 L/h ÷ 1818 kW = 0.301
+1037	TMC2500L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	547 L / h ↔ 547
+1038	TX1375L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	135 mm×156 mm × 18 = 40.19 L ↔ 40.2 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1038	TX1375L	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	189g/kWh / 189g/kWh / 196g/kWh · 189
+1039	TX1375T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	135 mm×156 mm × 18 = 40.19 L ↔ 40.2 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1039	TX1375T	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	189g/kWh / 189g/kWh / 196g/kWh · 189
+1040	TX1375Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	135 mm×156 mm × 18 = 40.19 L ↔ 40.2 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1040	TX1375Z	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	189g/kWh / 189g/kWh / 196g/kWh · 189
+1041	TX1500T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×210 mm × 12 = 57.20 L ↔ 57.2L (0.0 %); bản ghi giữ cyl true disp true bore true
+1041	TX1500T	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	192g/kWh / 197g/kWh / 209g/kWh · 192
+1042	TX1500L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×210 mm × 12 = 57.20 L ↔ 57.2L (0.0 %); bản ghi giữ cyl true disp true bore true
+1042	TX1500L	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	192g/kWh / 197g/kWh / 209g/kWh · 192
+1043	TX1500Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×210 mm × 12 = 57.20 L ↔ 57.2L (0.0 %); bản ghi giữ cyl true disp true bore true
+1043	TX1500Z	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	192g/kWh / 197g/kWh / 209g/kWh · 192
+1044	TX2000T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×210 mm × 12 = 57.20 L ↔ 57.2L (0.0 %); bản ghi giữ cyl true disp true bore true
+1044	TX2000T	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	192g/kWh / 193g/kWh / 200g/kWh · 192
+1045	TX2000L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×210 mm × 12 = 57.20 L ↔ 57.2L (0.0 %); bản ghi giữ cyl true disp true bore true
+1045	TX2000L	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	192g/kWh / 193g/kWh / 200g/kWh · 192
+1046	TX2000Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×210 mm × 12 = 57.20 L ↔ 57.2 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1046	TX2000Z	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	192g/kWh / 193g/kWh / 200g/kWh · 192
+1047	TX2250T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×210 mm × 16 = 76.27 L ↔ 76.3 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1047	TX2250T	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	188g/kWh / 191g/kWh / 201g/kWh · 188
+1048	TX2250L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×210 mm × 16 = 76.27 L ↔ 76.3 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1048	TX2250L	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	188g/kWh / 191g/kWh / 201g/kWh · 188
+1049	TX2250Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	170 mm×210 mm × 16 = 76.27 L ↔ 76.3 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1049	TX2250Z	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	188g/kWh / 191g/kWh / 201g/kWh · 188
+1050	TB1650T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	150mm×185mm × 12 = 39.23 L ↔ 39.2L (0.1 %); bản ghi giữ cyl true disp true bore true
+1050	TB1650T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	324L / h / 234.2L / h / 156.1L / h · tờ-bộ 324L / h; bản ghi giữ fuel true 75 true 50 true
+1050	TB1650T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	324 L/h ÷ 1200 kW = 0.270
+1050	TB1650T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	324L / h ↔ 324L / h
+1051	TB1650L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	150mm×185mm × 12 = 39.23 L ↔ 39.2L (0.1 %); bản ghi giữ cyl true disp true bore true
+1051	TB1650L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	324L / h / 234.2L / h / 156.1L / h · tờ-bộ 324L / h; bản ghi giữ fuel true 75 true 50 true
+1051	TB1650L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	324 L/h ÷ 1200 kW = 0.270
+1051	TB1650L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	324L / h ↔ 324L / h
+1057	TP1650TS	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	160mm ×190mm × 12 = 45.84 L ↔ 45.842L (0.0 %); bản ghi giữ cyl true disp true bore true
+1057	TP1650TS	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	315L / 246L / 169L · tờ-bộ 315L / h; bản ghi giữ fuel true 75 true 50 true
+1057	TP1650TS	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	315 L/h ÷ 1200 kW = 0.263
+1057	TP1650TS	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	315L / h ↔ 315L
+1060	TX1150LS	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	130 mm×150 mm × 16 = 31.86 L ↔ 31.84 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1060	TX1150LS	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	206g/kWh / 210g/kWh / 215g/kWh · 206g/kWh
+1062	TX1500LS	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	130 mm×150 mm × 18 = 35.84 L ↔ 35.82 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1062	TX1500LS	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	204g/kWh / 209g/kWh / 213g/kWh · 204g/kWh
+1063	TP880T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	160mm ×190mm × 6 = 22.92 L ↔ 22.921L (0.0 %); bản ghi giữ cyl true disp true bore true
+1063	TP880T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	172L / h / 130L / h / 90L / h · tờ-bộ 172; bản ghi giữ fuel true 75 true 50 true
+1063	TP880T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	172 L/h ÷ 640 kW = 0.269
+1063	TP880T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	172 ↔ 172L / h
+1064	TP880L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	160mm ×190mm × 6 = 22.92 L ↔ 22.921L (0.0 %); bản ghi giữ cyl true disp true bore true
+1064	TP880L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	172L / h / 130L / h / 90L / h · tờ-bộ 172; bản ghi giữ fuel true 75 true 50 true
+1064	TP880L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	172 L/h ÷ 641 kW = 0.268
+1064	TP880L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	172 ↔ 172L / h
+1065	TP880Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	160mm ×190mm × 6 = 22.92 L ↔ 22.921L (0.0 %); bản ghi giữ cyl true disp true bore true
+1065	TP880Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	172L / h / 130L / h / 90L / h · tờ-bộ 172; bản ghi giữ fuel true 75 true 50 true
+1065	TP880Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	172 L/h ÷ 641 kW = 0.268
+1065	TP880Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	172 ↔ 172L / h
+1066	TP1100T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	160mm ×190mm × 8 = 30.56 L ↔ 30.5L (0.2 %); bản ghi giữ cyl true disp true bore true
+1066	TP1100T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	215L / h / 162L / h / 111L / h · tờ-bộ 215; bản ghi giữ fuel true 75 true 50 true
+1066	TP1100T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	215 L/h ÷ 800 kW = 0.269
+1066	TP1100T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	215 ↔ 215L / h
+1067	TP1100L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	160mm ×190mm × 8 = 30.56 L ↔ 30.5L (0.2 %); bản ghi giữ cyl true disp true bore true
+1067	TP1100L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	215L / h / 162L / h / 111L / h · tờ-bộ 215; bản ghi giữ fuel true 75 true 50 true
+1067	TP1100L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	215 L/h ÷ 800 kW = 0.269
+1067	TP1100L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	215 ↔ 215L / h
+1068	TP1100Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	160mm ×190mm × 8 = 30.56 L ↔ 30.5L (0.2 %); bản ghi giữ cyl true disp true bore true
+1068	TP1100Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	215L / h / 162L / h / 111L / h · tờ-bộ 215; bản ghi giữ fuel true 75 true 50 true
+1068	TP1100Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	215 L/h ÷ 800 kW = 0.269
+1068	TP1100Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	215 ↔ 215L / h
+1069	TX1000T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	130 mm×150 mm × 16 = 31.86 L ↔ 31.84 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1069	TX1000T	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	198g/kWh / 198g/kWh / 203g/kWh · 198
+1070	TX1000L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	130 mm×150 mm × 16 = 31.86 L ↔ 31.84 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1070	TX1000L	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	198g/kWh / 198g/kWh / 203g/kWh · 198
+1071	TX1000Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	130 mm×150 mm × 16 = 31.86 L ↔ 31.84 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1071	TX1000Z	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	198g/kWh / 198g/kWh / 203g/kWh · 198
+1072	TX1100T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	130 mm×150 mm × 16 = 31.86 L ↔ 31.84 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1072	TX1100T	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	201g/kWh / 196g/kWh / 201g/kWh · 201
+1073	TX1100L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	130 mm×150 mm × 16 = 31.86 L ↔ 31.84 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1073	TX1100L	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	201g/kWh / 196g/kWh / 201g/kWh · 201
+1074	TX1100Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	130 mm×150 mm × 16 = 31.86 L ↔ 31.84 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1074	TX1100Z	tiêu hao nguồn g/kWh (không áp luật L/h)	khớp	201g/kWh / 196g/kWh / 201g/kWh · 201
+1075	TB1000T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	150mm×150mm × 12 = 31.81 L ↔ 31.8L (0.0 %); bản ghi giữ cyl true disp true bore true
+1075	TB1000T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	195.5L / 146.5L / 100.8L · tờ-bộ 195.5L / h; bản ghi giữ fuel true 75 true 50 true
+1075	TB1000T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	195.5 L/h ÷ 720 kW = 0.272
+1075	TB1000T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	195.5L / h ↔ 195.5L
+1076	TB1000L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	150mm×150mm × 12 = 31.81 L ↔ 31.8L (0.0 %); bản ghi giữ cyl true disp true bore true
+1076	TB1000L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	195.5L / 146.5L / 100.8L · tờ-bộ 195.5L / h; bản ghi giữ fuel true 75 true 50 true
+1076	TB1000L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	195.5 L/h ÷ 720 kW = 0.272
+1076	TB1000L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	195.5L / h ↔ 195.5L
+1077	TB1120T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	150mm×150mm × 12 = 31.81 L ↔ 31.8L (0.0 %); bản ghi giữ cyl true disp true bore true
+1077	TB1120T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	207.1L / 155.3L / 106.6L · tờ-bộ 207.1L / h; bản ghi giữ fuel true 75 true 50 true
+1077	TB1120T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	207.1 L/h ÷ 816 kW = 0.254
+1077	TB1120T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	207.1L / h ↔ 207.1L
+1078	TB1120L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	150mm×150mm × 12 = 31.81 L ↔ 31.8L (0.0 %); bản ghi giữ cyl true disp true bore true
+1078	TB1120L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	207.1L / 155.3L / 106.6L · tờ-bộ 207.1L / h; bản ghi giữ fuel true 75 true 50 true
+1078	TB1120L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	207.1 L/h ÷ 800 kW = 0.259
+1078	TB1120L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	207.1L / h ↔ 207.1L
+1079	TY1100Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	152mm×180 mm × 12 = 39.20 L ↔ 39.2 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1079	TY1100Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	225.3 L / h / 168.3 L / h / 116.9 L / h · tờ-bộ 225.3; bản ghi giữ fuel true 75 true 50 true
+1079	TY1100Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	225.3 L/h ÷ 800 kW = 0.282
+1079	TY1100Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	225.3 ↔ 225.3 L / h
+1082	TP1100ZS	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	160mm ×190mm × 8 = 30.56 L ↔ 30.561 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1082	TP1100ZS	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	224L / 162L / 108L · tờ-bộ 224L / h; bản ghi giữ fuel true 75 true 50 true
+1082	TP1100ZS	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	224 L/h ÷ 800 kW = 0.280
+1082	TP1100ZS	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	224L / h ↔ 224L
+1085	TP500T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	137 mm ×171 mm × 6 = 15.12 L ↔ 15L (0.8 %); bản ghi giữ cyl true disp true bore true
+1085	TP500T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	99L / h / 73L / h / 51L / h · tờ-bộ 99; bản ghi giữ fuel true 75 true 50 true
+1085	TP500T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	99 L/h ÷ 360 kW = 0.275
+1085	TP500T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	99 ↔ 99L / h
+1086	TP500L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	137 mm ×171 mm × 6 = 15.12 L ↔ 15L (0.8 %); bản ghi giữ cyl true disp true bore true
+1086	TP500L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	99L / h / 73L / h / 51L / h · tờ-bộ 99; bản ghi giữ fuel true 75 true 50 true
+1086	TP500L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	99 L/h ÷ 364 kW = 0.272
+1086	TP500L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	99 ↔ 99L / h
+1087	TP500Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	137 mm ×171 mm × 6 = 15.12 L ↔ 15L (0.8 %); bản ghi giữ cyl true disp true bore true
+1087	TP500Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	99L / h / 73L / h / 51L / h · tờ-bộ 99; bản ghi giữ fuel true 75 true 50 true
+1087	TP500Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	99 L/h ÷ 364 kW = 0.272
+1087	TP500Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	99 ↔ 99L / h
+1089	TP550L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	137 mm ×171 mm × 6 = 15.12 L ↔ 15L (0.8 %); bản ghi giữ cyl true disp true bore true
+1089	TP550L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	106L / h / 81L / h / 55L / h · tờ-bộ 106; bản ghi giữ fuel true 75 true 50 true
+1089	TP550L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	106 L/h ÷ 400 kW = 0.265
+1089	TP550L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	106 ↔ 106L / h
+1090	TP550Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	137 mm ×171 mm × 6 = 15.12 L ↔ 15L (0.8 %); bản ghi giữ cyl true disp true bore true
+1090	TP550Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	106L / h / 81L / h / 55L / h · tờ-bộ 106; bản ghi giữ fuel true 75 true 50 true
+1090	TP550Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	106 L/h ÷ 400 kW = 0.265
+1090	TP550Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	106 ↔ 106L / h
+1091	TP660L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	145 mm ×183mm × 6 = 18.13 L ↔ 18.13L (0.0 %); bản ghi giữ cyl true disp true bore true
+1091	TP660L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	129L / h / 96L / h / 63L / h · tờ-bộ 129; bản ghi giữ fuel true 75 true 50 true
+1091	TP660L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	129 L/h ÷ 473 kW = 0.273
+1091	TP660L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	129 ↔ 129L / h
+1092	TP660T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	145 mm ×183mm × 6 = 18.13 L ↔ 18.13L (0.0 %); bản ghi giữ cyl true disp true bore true
+1092	TP660T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	129L / h / 96L / h / 63L / h · tờ-bộ 129; bản ghi giữ fuel true 75 true 50 true
+1092	TP660T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	129 L/h ÷ 473 kW = 0.273
+1092	TP660T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	129 ↔ 129L / h
+1093	TP660Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	145 mm ×183mm × 6 = 18.13 L ↔ 18.13L (0.0 %); bản ghi giữ cyl true disp true bore true
+1093	TP660Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	129L / h / 96L / h / 63L / h · tờ-bộ 129; bản ghi giữ fuel true 75 true 50 true
+1093	TP660Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	129 L/h ÷ 473 kW = 0.273
+1093	TP660Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	129 ↔ 129L / h
+1095	TP700T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	145 mm ×183mm × 6 = 18.13 L ↔ 18.13L (0.0 %); bản ghi giữ cyl true disp true bore true
+1095	TP700T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	132L / h / 97L / h / 66L / h · tờ-bộ 132; bản ghi giữ fuel true 75 true 50 true
+1095	TP700T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	132 L/h ÷ 520 kW = 0.254
+1095	TP700T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	132 ↔ 132L / h
+1096	TP700Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	145 mm ×183mm × 6 = 18.13 L ↔ 18.13L (0.0 %); bản ghi giữ cyl true disp true bore true
+1096	TP700Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	132L / h / 97L / h / 66L / h · tờ-bộ 132; bản ghi giữ fuel true 75 true 50 true
+1096	TP700Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	132 L/h ÷ 520 kW = 0.254
+1096	TP700Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	132 ↔ 132L / h
+1097	TY825Z-1	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	200mm×210mm × 6 = 39.58 L ↔ 39.584 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1097	TY825Z-1	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	172.5L / h / 137.1L / h / 97.4 L / h · tờ-bộ 172.5L / h; bản ghi giữ fuel true 75 true 50 true
+1097	TY825Z-1	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	172.5 L/h ÷ 600 kW = 0.287
+1097	TY825Z-1	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	172.5L / h ↔ 172.5L / h
+1098	TB550T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	127mm×165mm × 6 = 12.54 L ↔ 12.54L (0.0 %); bản ghi giữ cyl true disp true bore true
+1098	TB550T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	109.5L / h / 75.3L / h / 51L / h · tờ-bộ 109.5L / h; bản ghi giữ fuel true 75 true 50 true
+1098	TB550T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	109.5 L/h ÷ 400 kW = 0.274
+1098	TB550T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	109.5L / h ↔ 109.5L / h
+1099	TB550L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	127mm×165mm × 6 = 12.54 L ↔ 12.54L (0.0 %); bản ghi giữ cyl true disp true bore true
+1099	TB550L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	109.5L / h / 75.3L / h / 51L / h · tờ-bộ 109.5L / h; bản ghi giữ fuel true 75 true 50 true
+1099	TB550L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	109.5 L/h ÷ 400 kW = 0.274
+1099	TB550L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	109.5L / h ↔ 109.5L / h
+1100	TP275T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×135 mm × 6 = 7.01 L ↔ 7.01L (0.1 %); bản ghi giữ cyl true disp true bore true
+1100	TP275T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	56.9L / 41.5L / 28.1L · tờ-bộ 56.9; bản ghi giữ fuel true 75 true 50 true
+1100	TP275T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	56.9 L/h ÷ 200 kW = 0.284
+1100	TP275T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	56.9 ↔ 56.9L
+1101	TP275L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×135 mm × 6 = 7.01 L ↔ 7.01L (0.1 %); bản ghi giữ cyl true disp true bore true
+1101	TP275L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	56.9L / 41.5L / 28.1L · tờ-bộ 56.9; bản ghi giữ fuel true 75 true 50 true
+1101	TP275L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	56.9 L/h ÷ 200 kW = 0.284
+1101	TP275L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	56.9 ↔ 56.9L
+1102	TP275Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×135 mm × 6 = 7.01 L ↔ 7.01L (0.1 %); bản ghi giữ cyl true disp true bore true
+1102	TP275Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	56.9L / 41.5L / 28.1L · tờ-bộ 56.9; bản ghi giữ fuel true 75 true 50 true
+1102	TP275Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	56.9 L/h ÷ 200 kW = 0.284
+1102	TP275Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	56.9 ↔ 56.9L
+1103	TP385T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	115 mm ×149 mm × 6 = 9.29 L ↔ 9.29L (0.0 %); bản ghi giữ cyl true disp true bore true
+1103	TP385T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	LỆCH	78.4L / 79.2L / 82.1L · tờ-bộ 78.4L / h; bản ghi giữ fuel false 75 false 50 false
+1103	TP385T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	78.4 L/h ÷ 278 kW = 0.282
+1103	TP385T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	78.4L / h ↔ 78.4L
+1104	TP385L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	115 mm ×149 mm × 6 = 9.29 L ↔ 9.29L (0.0 %); bản ghi giữ cyl true disp true bore true
+1104	TP385L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	LỆCH	78.4L / 79.2L / 82.1L · tờ-bộ 78.4L / h; bản ghi giữ fuel false 75 false 50 false
+1104	TP385L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	78.4 L/h ÷ 278 kW = 0.282
+1104	TP385L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	78.4L / h ↔ 78.4L
+1105	TP385Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	115 mm ×149 mm × 6 = 9.29 L ↔ 9.29L (0.0 %); bản ghi giữ cyl true disp true bore true
+1105	TP385Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	LỆCH	78.4L / 79.2L / 82.1L · tờ-bộ 78.4; bản ghi giữ fuel false 75 false 50 false
+1105	TP385Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	78.4 L/h ÷ 278 kW = 0.282
+1105	TP385Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	78.4 ↔ 78.4L
+1106	TY275Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	123mm×145 mm × 6 = 10.34 L ↔ 10.34 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1106	TY275Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	57.5L / h / 45.1L / h / 32.5 L / h · tờ-bộ 57.5; bản ghi giữ fuel true 75 true 50 true
+1106	TY275Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	57.5 L/h ÷ 200 kW = 0.287
+1106	TY275Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	57.5 ↔ 57.5L / h
+1107	TB275T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	126mm×130mm × 6 = 9.73 L ↔ 9.726L (0.0 %); bản ghi giữ cyl true disp true bore true
+1107	TB275T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	56.9L / h / 42.2L / h / 28.3L / h · tờ-bộ 56.9L / h; bản ghi giữ fuel true 75 true 50 true
+1107	TB275T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	56.9 L/h ÷ 200 kW = 0.284
+1107	TB275T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	56.9L / h ↔ 56.9L / h
+1108	TB275L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	126mm×130mm × 6 = 9.73 L ↔ 9.726L (0.0 %); bản ghi giữ cyl true disp true bore true
+1108	TB275L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	56.9L / h / 42.2L / h / 28.3L / h · tờ-bộ 56.9L / h; bản ghi giữ fuel true 75 true 50 true
+1108	TB275L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	56.9 L/h ÷ 200 kW = 0.284
+1108	TB275L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	56.9L / h ↔ 56.9L / h
+1111	TP385ZS	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	112 mm ×149 mm × 6 = 8.81 L ↔ 8.8L (0.1 %); bản ghi giữ cyl true disp true bore true
+1111	TP385ZS	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	77.1L / 56.8L / 38.9L · tờ-bộ 77.1L / h; bản ghi giữ fuel true 75 true 50 true
+1111	TP385ZS	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	77.1 L/h ÷ 280 kW = 0.275
+1111	TP385ZS	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	77.1L / h ↔ 77.1L
+1114	TP165T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×135 mm × 6 = 7.01 L ↔ 7.01L (0.1 %); bản ghi giữ cyl true disp true bore true
+1114	TP165T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	33.4 L / h / 24.7 L / h / 16.4 L / h · tờ-bộ 33.4; bản ghi giữ fuel true 75 true 50 true
+1114	TP165T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	33.4 L/h ÷ 120 kW = 0.278
+1114	TP165T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	33.4 ↔ 33.4 L / h
+1115	TP165L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×135 mm × 6 = 7.01 L ↔ 7.01L (0.1 %); bản ghi giữ cyl true disp true bore true
+1115	TP165L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	33.4 L / h / 24.7 L / h / 16.4 L / h · tờ-bộ 33.4; bản ghi giữ fuel true 75 true 50 true
+1115	TP165L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	33.4 L/h ÷ 120 kW = 0.278
+1115	TP165L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	33.4 ↔ 33.4 L / h
+1116	TP165Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×135 mm × 6 = 7.01 L ↔ 7.01L (0.1 %); bản ghi giữ cyl true disp true bore true
+1116	TP165Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	33.4 L / h / 24.7 L / h / 16.4 L / h · tờ-bộ 33.4; bản ghi giữ fuel true 75 true 50 true
+1116	TP165Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	33.4 L/h ÷ 120 kW = 0.278
+1116	TP165Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	33.4 ↔ 33.4 L / h
+1117	TP220T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×135 mm × 6 = 7.01 L ↔ 7.01L (0.1 %); bản ghi giữ cyl true disp true bore true
+1117	TP220T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	45.8L / 34.7L / 23.1L · tờ-bộ 45.8; bản ghi giữ fuel true 75 true 50 true
+1117	TP220T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	45.8 L/h ÷ 160 kW = 0.286
+1117	TP220T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	45.8 ↔ 45.8L
+1119	TP220L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×135 mm × 6 = 7.01 L ↔ 7.01L (0.1 %); bản ghi giữ cyl true disp true bore true
+1119	TP220L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	45.8L / 34.7L / 23.1L · tờ-bộ 45.8L / h; bản ghi giữ fuel true 75 true 50 true
+1119	TP220L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	45.8 L/h ÷ 160 kW = 0.286
+1119	TP220L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	45.8L / h ↔ 45.8L
+1121	TP220Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×135 mm × 6 = 7.01 L ↔ 7.01L (0.1 %); bản ghi giữ cyl true disp true bore true
+1121	TP220Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	45.8L / 34.7L / 23.1L · tờ-bộ 45.8; bản ghi giữ fuel true 75 true 50 true
+1121	TP220Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	45.8 L/h ÷ 160 kW = 0.286
+1121	TP220Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	45.8 ↔ 45.8L
+1123	TB110T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105mm×118mm × 4 = 4.09 L ↔ 4.087L (0.0 %); bản ghi giữ cyl true disp true bore true
+1123	TB110T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	21.3L / h / 16L / h / 11L / h · tờ-bộ 21.3L / h; bản ghi giữ fuel true 75 true 50 true
+1123	TB110T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	21.3 L/h ÷ 80 kW = 0.266
+1123	TB110T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	21.3L / h ↔ 21.3L / h
+1124	TB110L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105mm×118mm × 4 = 4.09 L ↔ 4.087L (0.0 %); bản ghi giữ cyl true disp true bore true
+1124	TB110L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	21.3L / h / 16L / h / 11L / h · tờ-bộ 21.3L / h; bản ghi giữ fuel true 75 true 50 true
+1124	TB110L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	21.3 L/h ÷ 80 kW = 0.266
+1124	TB110L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	21.3L / h ↔ 21.3L / h
+1132	TP22T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	84 mm ×100 mm × 4 = 2.22 L ↔ 2.216 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1132	TP22T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	5.3 / 4.0 / 2.9 · tờ-bộ 5.3; bản ghi giữ fuel true 75 true 50 true
+1132	TP22T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	5.3 L/h ÷ 16 kW = 0.331
+1132	TP22T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	5.3 ↔ 5.3
+1134	TP22L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	84 mm ×100 mm × 4 = 2.22 L ↔ 2.216 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1134	TP22L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	5.3 / 4.0 / 2.9 · tờ-bộ 5.3; bản ghi giữ fuel true 75 true 50 true
+1134	TP22L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	5.3 L/h ÷ 16 kW = 0.331
+1134	TP22L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	5.3 ↔ 5.3
+1136	TP22Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	84 mm ×100 mm × 4 = 2.22 L ↔ 2.216 L (0.0 %); bản ghi giữ cyl true disp true bore true
+1136	TP22Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	5.3 / 4.0 / 2.9 · tờ-bộ 5.3; bản ghi giữ fuel true 75 true 50 true
+1136	TP22Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	5.3 L/h ÷ 16 kW = 0.331
+1136	TP22Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	5.3 ↔ 5.3
+1138	TP33T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×127 mm × 3 = 3.30 L ↔ 3.3L (0.0 %); bản ghi giữ cyl true disp true bore true
+1138	TP33T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	7.1L / h / 5.61 L / h / 4.06 L / h · tờ-bộ 7.1; bản ghi giữ fuel true 75 true 50 true
+1138	TP33T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	7.1 L/h ÷ 24 kW = 0.296
+1138	TP33T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	7.1 ↔ 7.1L / h
+1139	TP33L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×127 mm × 3 = 3.30 L ↔ 3.3L (0.0 %); bản ghi giữ cyl true disp true bore true
+1139	TP33L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	7.1L / h / 5.61 L / h / 4.06 L / h · tờ-bộ 7.1; bản ghi giữ fuel true 75 true 50 true
+1139	TP33L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	7.1 L/h ÷ 24 kW = 0.296
+1139	TP33L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	7.1 ↔ 7.1L / h
+1140	TP33Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×127 mm × 3 = 3.30 L ↔ 3.3L (0.0 %); bản ghi giữ cyl true disp true bore true
+1140	TP33Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	7.1L / h / 5.61 L / h / 4.06 L / h · tờ-bộ 7.1; bản ghi giữ fuel true 75 true 50 true
+1140	TP33Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	7.1 L/h ÷ 24 kW = 0.296
+1140	TP33Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	7.1 ↔ 7.1L / h
+1141	TP50T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×127 mm × 3 = 3.30 L ↔ 3.3L (0.0 %); bản ghi giữ cyl true disp true bore true
+1141	TP50T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	7.2 L / h / 5.61 L / h / 4.06 L / h · tờ-bộ 7.2; bản ghi giữ fuel true 75 true 50 true
+1141	TP50T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	7.2 L/h ÷ 36 kW = 0.200
+1141	TP50T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	7.2 ↔ 7.2 L / h
+1142	TP50L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×127 mm × 3 = 3.30 L ↔ 3.3L (0.0 %); bản ghi giữ cyl true disp true bore true
+1142	TP50L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	7.2 L / h / 5.61 L / h / 4.06 L / h · tờ-bộ 7.2; bản ghi giữ fuel true 75 true 50 true
+1142	TP50L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	7.2 L/h ÷ 36 kW = 0.200
+1142	TP50L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	7.2 ↔ 7.2 L / h
+1143	TP50Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×127 mm × 3 = 3.30 L ↔ 3.3L (0.0 %); bản ghi giữ cyl true disp true bore true
+1143	TP50Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	7.2 L / h / 5.61 L / h / 4.06 L / h · tờ-bộ 7.2; bản ghi giữ fuel true 75 true 50 true
+1143	TP50Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	7.2 L/h ÷ 36 kW = 0.200
+1143	TP50Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	7.2 ↔ 7.2 L / h
+1144	TP66T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×127 mm × 3 = 3.30 L ↔ 3.3L (0.0 %); bản ghi giữ cyl true disp true bore true
+1144	TP66T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	14.6L / h / 10.8 L / h / 7.56L / h · tờ-bộ 14.6; bản ghi giữ fuel true 75 true 50 true
+1144	TP66T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	14.6 L/h ÷ 48 kW = 0.304
+1144	TP66T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	14.6 ↔ 14.6L / h
+1145	TP66L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×127 mm × 3 = 3.30 L ↔ 3.3L (0.0 %); bản ghi giữ cyl true disp true bore true
+1145	TP66L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	14.6L / h / 10.8 L / h / 7.56L / h · tờ-bộ 14.6; bản ghi giữ fuel true 75 true 50 true
+1145	TP66L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	14.6 L/h ÷ 48 kW = 0.304
+1145	TP66L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	14.6 ↔ 14.6L / h
+1146	TP66Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×127 mm × 3 = 3.30 L ↔ 3.3L (0.0 %); bản ghi giữ cyl true disp true bore true
+1146	TP66Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	14.6L / h / 10.8 L / h / 7.56L / h · tờ-bộ 14.6; bản ghi giữ fuel true 75 true 50 true
+1146	TP66Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	14.6 L/h ÷ 48 kW = 0.304
+1146	TP66Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	14.6 ↔ 14.6L / h
+1147	TP110T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×127 mm × 4 = 4.40 L ↔ 4.4L (0.0 %); bản ghi giữ cyl true disp true bore true
+1147	TP110T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	22.6 / 17.1 / 11.2 · tờ-bộ 22.6; bản ghi giữ fuel true 75 true 50 true
+1147	TP110T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	22.6 L/h ÷ 80 kW = 0.283
+1147	TP110T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	22.6 ↔ 22.6
+1148	TP110L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×127 mm × 4 = 4.40 L ↔ 4.4L (0.0 %); bản ghi giữ cyl true disp true bore true
+1148	TP110L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	22.6 / 17.1 / 11.2 · tờ-bộ 22.6; bản ghi giữ fuel true 75 true 50 true
+1148	TP110L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	22.6 L/h ÷ 80 kW = 0.283
+1148	TP110L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	22.6 ↔ 22.6
+1149	TP110Z	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	105 mm ×127 mm × 4 = 4.40 L ↔ 4.4L (0.0 %); bản ghi giữ cyl true disp true bore true
+1149	TP110Z	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	22.6 / 17.1 / 11.2 · tờ-bộ 22.6; bản ghi giữ fuel true 75 true 50 true
+1149	TP110Z	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	22.6 L/h ÷ 80 kW = 0.283
+1149	TP110Z	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	22.6 ↔ 22.6
+1150	TB44T	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	89mm×92 mm × 4 = 2.29 L ↔ 2.3L (0.5 %); bản ghi giữ cyl true disp true bore true
+1150	TB44T	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	9.5L / h / 7L / h / 4.7L / h · tờ-bộ 9.5L / h; bản ghi giữ fuel true 75 true 50 true
+1150	TB44T	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	9.5 L/h ÷ 32 kW = 0.297
+1150	TB44T	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	9.5L / h ↔ 9.5L / h
+1151	TB44L	hình học nòng × hành trình × xi lanh ↔ dung tích (≤ 5 %)	khớp	89mm×92 mm × 4 = 2.29 L ↔ 2.3L (0.5 %); bản ghi giữ cyl true disp true bore true
+1151	TB44L	tiêu hao nguồn: 100 % > 75 % > 50 % (L/h)	khớp	9.5L / h / 7L / h / 4.7L / h · tờ-bộ 9.5L / h; bản ghi giữ fuel true 75 true 50 true
+1151	TB44L	L/kWh ở 100 % prime trong 0,15 – 0,6	khớp	9.5 L/h ÷ 32 kW = 0.297
+1151	TB44L	tiêu hao ô tờ-bộ = ô 100 % trang động cơ	khớp	9.5L / h ↔ 9.5L / h

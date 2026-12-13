@@ -1,0 +1,2006 @@
+n	loại	tổ máy	kiểu	khoá	cũ	mới
+1001	engine	TP2500T	trường freq	freq	null	50
+1001	engine	TP2500T	trường other	other	null	"S7L1D-J41"
+1001	engine	TP2500T	công suất standby	standby	{"kW":2000,"kVA":2500}	{"kVA":2500,"kW":2000}
+1001	engine	TP2500T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1001	engine	TP2500T	spec ĐỔI	|current	Rated Current = 3609	Rated Current = 3609 [A]
+1001	engine	TP2500T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1001	engine	TP2500T	spec MẤT	|excit	Exciter type = PMG	
+1001	engine	TP2500T	spec MẤT	|ip	Degree of protection = IP23	
+1001	engine	TP2500T	spec THÊM	open|weight		Open Type = 13621 Kg
+1001	engine	TP2500T	spec THÊM	|cyl		Cylinder /Arrangement = 16 /60° V
+1001	engine	TP2500T	spec THÊM	|bore		Bore and Stroke = 160mm ×190mm
+1001	engine	TP2500T	spec THÊM	|exhTemp		Exhaust temperature = 560°C
+1001	engine	TP2500T	spec THÊM	|backPress		Max back pressure = 3KPa
+1001	engine	TP2500T	spec THÊM	|oil		Total oil capacity w/filters = 213L
+1001	engine	TP2500T	spec THÊM	|coolant		Radiator & engine capacity = 260L
+1001	engine	TP2500T	spec THÊM	enclosed|dims		Silent Type = 12000mm*3200mm*3670mm
+1001	engine	TP2500T	spec THÊM	enclosed|weight		Silent Type = 21201 Kg
+1002	engine	TP2500L	trường freq	freq	null	50
+1002	engine	TP2500L	trường other	other	null	"LSA52.3 L9"
+1002	engine	TP2500L	công suất standby	standby	{"kW":2000,"kVA":2500}	{"kVA":2500,"kW":2000}
+1002	engine	TP2500L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1002	engine	TP2500L	spec ĐỔI	|current	Rated Current = 3609	Rated Current = 3609 [A]
+1002	engine	TP2500L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1002	engine	TP2500L	spec MẤT	|excit	Exciter type = AREP+PMI	
+1002	engine	TP2500L	spec MẤT	|ip	Degree of protection = IP23	
+1002	engine	TP2500L	spec THÊM	open|weight		Open Type = 14310 Kg
+1002	engine	TP2500L	spec THÊM	|cyl		Cylinder /Arrangement = 16 /60° V
+1002	engine	TP2500L	spec THÊM	|bore		Bore and Stroke = 160mm ×190mm
+1002	engine	TP2500L	spec THÊM	|exhTemp		Exhaust temperature = 560°C
+1002	engine	TP2500L	spec THÊM	|backPress		Max back pressure = 3KPa
+1002	engine	TP2500L	spec THÊM	|oil		Total oil capacity w/filters = 213L
+1002	engine	TP2500L	spec THÊM	|coolant		Radiator & engine capacity = 260L
+1002	engine	TP2500L	spec THÊM	enclosed|dims		Silent Type = 12000mm*3200mm*3670mm
+1002	engine	TP2500L	spec THÊM	enclosed|weight		Silent Type = 21890 Kg
+1003	engine	TX2750T	trường freq	freq	null	50
+1003	engine	TX2750T	trường other	other	null	"S7L1D-J41"
+1003	engine	TX2750T	công suất standby	standby	{"kW":2200,"kVA":2750}	{"kVA":2750,"kW":2200}
+1003	engine	TX2750T	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1003	engine	TX2750T	spec ĐỔI	|current	Rated Current = 3969	Rated Current = 3969 [A]
+1003	engine	TX2750T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1003	engine	TX2750T	spec ĐỔI	|fuel	Fuel Consumption = 192g/kWh	Fuel Consumption = 192g/kWh [g/kWh]
+1003	engine	TX2750T	spec MẤT	|excit	Exciter type = PMG	
+1003	engine	TX2750T	spec MẤT	|ip	Degree of protection = IP23	
+1003	engine	TX2750T	spec THÊM	|cyl		Cylinder /Arrangement = 20/ 90°V
+1003	engine	TX2750T	spec THÊM	|exhTemp		Exhaust temperature = 600℃
+1003	engine	TX2750T	spec THÊM	|backPress		Max back pressure = 85mbar
+1003	engine	TX2750T	spec THÊM	|oil		Total oil capacity w/filters = 390L
+1003	engine	TX2750T	spec THÊM	|coolant		Radiator & engine capacity = 205 L
+1004	engine	TX2750L	trường freq	freq	null	50
+1004	engine	TX2750L	trường other	other	null	"LSA52.3 L12"
+1004	engine	TX2750L	công suất standby	standby	{"kW":2200,"kVA":2750}	{"kVA":2750,"kW":2200}
+1004	engine	TX2750L	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1004	engine	TX2750L	spec ĐỔI	|current	Rated Current = 3969	Rated Current = 3969 [A]
+1004	engine	TX2750L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1004	engine	TX2750L	spec MẤT	|excit	Exciter type = AREP + PMI	
+1004	engine	TX2750L	spec MẤT	|ip	Degree of protection = IP23	
+1004	engine	TX2750L	spec THÊM	open|dims		Open Type = 6535 mm×2575 mm×3035mm
+1004	engine	TX2750L	spec THÊM	open|weight		Open Type = 24000 kg
+1004	engine	TX2750L	spec THÊM	|cyl		Cylinder /Arrangement = 20/ 90°V
+1004	engine	TX2750L	spec THÊM	|exhTemp		Exhaust temperature = 600℃
+1004	engine	TX2750L	spec THÊM	|backPress		Max back pressure = 85mbar
+1004	engine	TX2750L	spec THÊM	|oil		Total oil capacity w/filters = 390L
+1004	engine	TX2750L	spec THÊM	|coolant		Radiator & engine capacity = 205 L
+1004	engine	TX2750L	spec THÊM	enclosed|dims		Silent Type = 15000 mm×3800 mm×4500mm
+1004	engine	TX2750L	spec THÊM	enclosed|weight		Silent Type = 34000 kg
+1005	engine	TX3000T	trường freq	freq	null	50
+1005	engine	TX3000T	trường other	other	null	"LVSI 804S"
+1005	engine	TX3000T	công suất standby	standby	{"kW":2456,"kVA":3070}	{"kVA":3070,"kW":2456}
+1005	engine	TX3000T	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1005	engine	TX3000T	spec ĐỔI	|current	Rated Current = 4431	Rated Current = 4431 [A]
+1005	engine	TX3000T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1005	engine	TX3000T	spec ĐỔI	|fuel	Fuel Consumption = 190g/kWh	Fuel Consumption = 190g/kWh [g/kWh]
+1005	engine	TX3000T	spec MẤT	|excit	Exciter type = PMG	
+1005	engine	TX3000T	spec MẤT	|ip	Degree of protection = IP23	
+1005	engine	TX3000T	spec THÊM	|cyl		Cylinder /Arrangement = 20 / 90°V
+1005	engine	TX3000T	spec THÊM	|exhTemp		Exhaust temperature = 585℃
+1005	engine	TX3000T	spec THÊM	|backPress		Max back pressure = 85mbar
+1005	engine	TX3000T	spec THÊM	|oil		Total oil capacity w/filters = 390 L
+1005	engine	TX3000T	spec THÊM	|coolant		Radiator & engine capacity = 205 L
+1006	engine	TX3000L	trường freq	freq	null	50
+1006	engine	TX3000L	trường other	other	null	"LSA 52.3UL16"
+1006	engine	TX3000L	công suất standby	standby	{"kW":2420,"kVA":3025}	{"kVA":3025,"kW":2420}
+1006	engine	TX3000L	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1006	engine	TX3000L	spec ĐỔI	|current	Rated Current = 4366	Rated Current = 4366 [A]
+1006	engine	TX3000L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1006	engine	TX3000L	spec MẤT	|excit	Exciter type = AREP + PMI	
+1006	engine	TX3000L	spec MẤT	|ip	Degree of protection = IP23	
+1006	engine	TX3000L	spec THÊM	open|dims		Open Type = 6535mm×2575mm×3035mm
+1006	engine	TX3000L	spec THÊM	open|weight		Open Type = 24900 kg
+1006	engine	TX3000L	spec THÊM	|cyl		Cylinder /Arrangement = 20 / 90°V
+1006	engine	TX3000L	spec THÊM	|exhTemp		Exhaust temperature = 585℃
+1006	engine	TX3000L	spec THÊM	|backPress		Max back pressure = 85mbar
+1006	engine	TX3000L	spec THÊM	|oil		Total oil capacity w/filters = 390 L
+1006	engine	TX3000L	spec THÊM	|coolant		Radiator & engine capacity = 205 L
+1006	engine	TX3000L	spec THÊM	enclosed|dims		Silent Type = 15000 mm×3800 mm×4500mm
+1006	engine	TX3000L	spec THÊM	enclosed|weight		Silent Type = 34900 kg
+1007	engine	TX3300T	trường freq	freq	null	50
+1007	engine	TX3300T	trường other	other	null	"LVSI 804T"
+1007	engine	TX3300T	công suất standby	standby	{"kW":2640,"kVA":3300}	{"kVA":3300,"kW":2640}
+1007	engine	TX3300T	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1007	engine	TX3300T	spec ĐỔI	|current	Rated Current = 4763	Rated Current = 4763 [A]
+1007	engine	TX3300T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1007	engine	TX3300T	spec ĐỔI	|fuel	Fuel Consumption = 192g/kWh	Fuel Consumption = 192g/kWh [g/kWh]
+1007	engine	TX3300T	spec MẤT	|excit	Exciter type = PMG	
+1007	engine	TX3300T	spec MẤT	|ip	Degree of protection = IP23	
+1007	engine	TX3300T	spec THÊM	|cyl		Cylinder /Arrangement = 20 / 90°V
+1007	engine	TX3300T	spec THÊM	|exhTemp		Exhaust temperature = 585℃
+1007	engine	TX3300T	spec THÊM	|backPress		Max back pressure = 85mbar
+1007	engine	TX3300T	spec THÊM	|oil		Total oil capacity w/filters = 390 L
+1007	engine	TX3300T	spec THÊM	|coolant		Radiator & engine capacity = 205 L
+1008	engine	TX3300L	trường freq	freq	null	50
+1008	engine	TX3300L	trường other	other	null	"LSA 53.2 M9"
+1008	engine	TX3300L	công suất standby	standby	{"kW":2640,"kVA":3300}	{"kVA":3300,"kW":2640}
+1008	engine	TX3300L	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1008	engine	TX3300L	spec ĐỔI	|current	Rated Current = 4763	Rated Current = 4763 [A]
+1008	engine	TX3300L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1008	engine	TX3300L	spec MẤT	|excit	Exciter type = AREP + PMI	
+1008	engine	TX3300L	spec MẤT	|ip	Degree of protection = IP23	
+1008	engine	TX3300L	spec THÊM	open|dims		Open Type = 6535 mm×2575 mm×3035mm
+1008	engine	TX3300L	spec THÊM	open|weight		Open Type = 26800 kg
+1008	engine	TX3300L	spec THÊM	|cyl		Cylinder /Arrangement = 20 / 90°V
+1008	engine	TX3300L	spec THÊM	|exhTemp		Exhaust temperature = 585℃
+1008	engine	TX3300L	spec THÊM	|backPress		Max back pressure = 85mbar
+1008	engine	TX3300L	spec THÊM	|oil		Total oil capacity w/filters = 390 L
+1008	engine	TX3300L	spec THÊM	|coolant		Radiator & engine capacity = 205 L
+1008	engine	TX3300L	spec THÊM	enclosed|dims		Silent Type = 15000 mm×3800 mm×4500mm
+1008	engine	TX3300L	spec THÊM	enclosed|weight		Silent Type = 36800 kg
+1009	engine	TB2500T	trường freq	freq	null	50
+1009	engine	TB2500T	trường other	other	null	"S7L1D-J42"
+1009	engine	TB2500T	công suất standby	standby	{"kW":2000,"kVA":2500}	{"kVA":2500,"kW":2000}
+1009	engine	TB2500T	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1009	engine	TB2500T	spec ĐỔI	|current	Rated Current = 3609	Rated Current = 3609 [A]
+1009	engine	TB2500T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1009	engine	TB2500T	spec MẤT	|excit	Exciter type = PMG	
+1009	engine	TB2500T	spec MẤT	|ip	Degree of protection = IP23	
+1009	engine	TB2500T	spec THÊM	|cyl		Cylinder /Arrangement = 20/V
+1009	engine	TB2500T	spec THÊM	|bore		Bore and Stroke = 150mm×185mm
+1009	engine	TB2500T	spec THÊM	|backPress		Max back pressure = 75mBar
+1009	engine	TB2500T	spec THÊM	|oil		Total oil capacity w/filters = 235L
+1010	engine	TB2500L	trường freq	freq	null	50
+1010	engine	TB2500L	trường other	other	null	"LSA52.3 L9"
+1010	engine	TB2500L	công suất standby	standby	{"kW":2000,"kVA":2500}	{"kVA":2500,"kW":2000}
+1010	engine	TB2500L	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1010	engine	TB2500L	spec ĐỔI	|current	Rated Current = 3609	Rated Current = 3609 [A]
+1010	engine	TB2500L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1010	engine	TB2500L	spec MẤT	|excit	Exciter type = AREP+PMI	
+1010	engine	TB2500L	spec MẤT	|ip	Degree of protection = IP23	
+1010	engine	TB2500L	spec THÊM	|cyl		Cylinder /Arrangement = 20/V
+1010	engine	TB2500L	spec THÊM	|bore		Bore and Stroke = 150mm×185mm
+1010	engine	TB2500L	spec THÊM	|backPress		Max back pressure = 75mBar
+1010	engine	TB2500L	spec THÊM	|oil		Total oil capacity w/filters = 235L
+1011	engine	TX2500TS	trường freq	freq	null	60
+1011	engine	TX2500TS	trường other	other	null	"PI 734F"
+1011	engine	TX2500TS	công suất standby	standby	{"kW":2035,"kVA":2544}	{"kVA":2544,"kW":2035}
+1011	engine	TX2500TS	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1011	engine	TX2500TS	spec ĐỔI	|current	Rated Current = 3865	Rated Current = 3865 [A]
+1011	engine	TX2500TS	spec ĐỔI	|speed	Rated rotation speed = 1800	Engine speed Rated = 1800 RPM
+1011	engine	TX2500TS	spec ĐỔI	|fuel	Fuel Consumption = 200g/kWh	Fuel Consumption = 200g/kWh [g/kWh]
+1011	engine	TX2500TS	spec MẤT	|excit	Exciter type = PMG	
+1011	engine	TX2500TS	spec MẤT	|ip	Degree of protection = IP23	
+1011	engine	TX2500TS	spec THÊM	open|dims		Open Type = 6870mm*2740mm*2650mm
+1011	engine	TX2500TS	spec THÊM	open|weight		Open Type = 16270 kg
+1011	engine	TX2500TS	spec THÊM	|cyl		Cylinder /Arrangement = 16 / 90°V
+1011	engine	TX2500TS	spec THÊM	|exhTemp		Exhaust temperature = 465°C
+1011	engine	TX2500TS	spec THÊM	|backPress		Max back pressure = 85mbar
+1011	engine	TX2500TS	spec THÊM	|oil		Total oil capacity w/filters = 300 L
+1011	engine	TX2500TS	spec THÊM	|coolant		Radiator & engine capacity = 175 L
+1012	engine	TX2500LS	trường freq	freq	null	60
+1012	engine	TX2500LS	trường other	other	null	"LSA52.3 L9"
+1012	engine	TX2500LS	công suất standby	standby	{"kW":2035,"kVA":2544}	{"kVA":2544,"kW":2035}
+1012	engine	TX2500LS	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1012	engine	TX2500LS	spec ĐỔI	|current	Rated Current = 3865	Rated Current = 3865 [A]
+1012	engine	TX2500LS	spec ĐỔI	|speed	Rated rotation speed = 1800	Engine speed Rated = 1800 RPM
+1012	engine	TX2500LS	spec ĐỔI	|fuel	Fuel Consumption = 200g/kWh	Fuel Consumption = 200g/kWh [g/kWh]
+1012	engine	TX2500LS	spec MẤT	|excit	Exciter type = AREP+PMI	
+1012	engine	TX2500LS	spec MẤT	|ip	Degree of protection = IP23	
+1012	engine	TX2500LS	spec THÊM	open|dims		Open Type = 6870mm*2740mm*2650mm
+1012	engine	TX2500LS	spec THÊM	open|weight		Open Type = 17455 kg
+1012	engine	TX2500LS	spec THÊM	|cyl		Cylinder /Arrangement = 16 / 90°V
+1012	engine	TX2500LS	spec THÊM	|exhTemp		Exhaust temperature = 465°C
+1012	engine	TX2500LS	spec THÊM	|backPress		Max back pressure = 85mbar
+1012	engine	TX2500LS	spec THÊM	|oil		Total oil capacity w/filters = 300 L
+1012	engine	TX2500LS	spec THÊM	|coolant		Radiator & engine capacity = 175 L
+1013	engine	TP1375L	trường freq	freq	null	50
+1013	engine	TP1375L	trường other	other	null	"LSA50.2 M6"
+1013	engine	TP1375L	công suất standby	standby	{"kW":1100,"kVA":1375}	{"kVA":1375,"kW":1100}
+1013	engine	TP1375L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1013	engine	TP1375L	spec ĐỔI	|current	Rated Current = 1985	Rated Current = 1985 [A]
+1013	engine	TP1375L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1013	engine	TP1375L	spec MẤT	|excit	Exciter type = AREP	
+1013	engine	TP1375L	spec MẤT	|ip	Degree of protection = IP23	
+1013	engine	TP1375L	spec THÊM	open|dims		Open Type = 4603mm*1978mm*2448mm
+1013	engine	TP1375L	spec THÊM	open|weight		Open Type = 8986 Kg
+1013	engine	TP1375L	spec THÊM	|cyl		Cylinder /Arrangement = 12/60° V
+1013	engine	TP1375L	spec THÊM	|bore		Bore and Stroke = 160mm ×190mm
+1013	engine	TP1375L	spec THÊM	|exhTemp		Exhaust temperature = 422°C
+1013	engine	TP1375L	spec THÊM	|backPress		Max back pressure = 3kpa
+1013	engine	TP1375L	spec THÊM	|oil		Total oil capacity w/filters = 177L
+1013	engine	TP1375L	spec THÊM	|coolant		Radiator & engine capacity = 196 L
+1013	engine	TP1375L	spec THÊM	enclosed|dims		Silent Type = 12192mm*2438mm*2896mm
+1013	engine	TP1375L	spec THÊM	enclosed|weight		Silent Type = 15936 Kg
+1014	engine	TP1375T	trường freq	freq	null	50
+1014	engine	TP1375T	trường other	other	null	"S6L1D-G41"
+1014	engine	TP1375T	công suất standby	standby	{"kW":1076,"kVA":1345}	{"kVA":1345,"kW":1076}
+1014	engine	TP1375T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1014	engine	TP1375T	spec ĐỔI	|current	Rated Current = 1942	Rated Current = 1942 [A]
+1014	engine	TP1375T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1014	engine	TP1375T	spec MẤT	|excit	Exciter type = PMG	
+1014	engine	TP1375T	spec MẤT	|ip	Degree of protection = IP23	
+1014	engine	TP1375T	spec THÊM	open|dims		Open Type = 4811mm*1977mm*2448mm
+1014	engine	TP1375T	spec THÊM	open|weight		Open Type = 9234 Kg
+1014	engine	TP1375T	spec THÊM	|cyl		Cylinder /Arrangement = 12/60° V
+1014	engine	TP1375T	spec THÊM	|bore		Bore and Stroke = 160mm ×190mm
+1014	engine	TP1375T	spec THÊM	|exhTemp		Exhaust temperature = 422°C
+1014	engine	TP1375T	spec THÊM	|backPress		Max back pressure = 3kpa
+1014	engine	TP1375T	spec THÊM	|oil		Total oil capacity w/filters = 177L
+1014	engine	TP1375T	spec THÊM	|coolant		Radiator & engine capacity = 196 L
+1014	engine	TP1375T	spec THÊM	enclosed|dims		Silent Type = 12192mm*2438mm*2896mm
+1014	engine	TP1375T	spec THÊM	enclosed|weight		Silent Type = 16184 Kg
+1015	engine	TP1375Z	trường freq	freq	null	50
+1015	engine	TP1375Z	trường other	other	null	"SMF450B"
+1015	engine	TP1375Z	công suất standby	standby	{"kW":1080,"kVA":1350}	{"kVA":1350,"kW":1080}
+1015	engine	TP1375Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1015	engine	TP1375Z	spec ĐỔI	|current	Rated Current = 1985	Rated Current = 1985 [A]
+1015	engine	TP1375Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1015	engine	TP1375Z	spec MẤT	|excit	Exciter type = PMG	
+1015	engine	TP1375Z	spec MẤT	|ip	Degree of protection = IP23	
+1015	engine	TP1375Z	spec THÊM	open|dims		Open Type = 4811mm*1977mm*2448mm
+1015	engine	TP1375Z	spec THÊM	open|weight		Open Type = 9593 Kg
+1015	engine	TP1375Z	spec THÊM	|cyl		Cylinder /Arrangement = 12/60° V
+1015	engine	TP1375Z	spec THÊM	|bore		Bore and Stroke = 160mm ×190mm
+1015	engine	TP1375Z	spec THÊM	|exhTemp		Exhaust temperature = 422°C
+1015	engine	TP1375Z	spec THÊM	|backPress		Max back pressure = 3kpa
+1015	engine	TP1375Z	spec THÊM	|oil		Total oil capacity w/filters = 177L
+1015	engine	TP1375Z	spec THÊM	|coolant		Radiator & engine capacity = 196 L
+1015	engine	TP1375Z	spec THÊM	enclosed|dims		Silent Type = 12192mm*2438mm*2896mm
+1015	engine	TP1375Z	spec THÊM	enclosed|weight		Silent Type = 16543 Kg
+1016	engine	TP1650L	trường freq	freq	null	50
+1016	engine	TP1650L	trường other	other	null	"LSA50.2 L8"
+1016	engine	TP1650L	công suất standby	standby	{"kW":1320,"kVA":1650}	{"kVA":1650,"kW":1320}
+1016	engine	TP1650L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1016	engine	TP1650L	spec ĐỔI	|current	Rated Current = 2382	Rated Current = 2382 [A]
+1016	engine	TP1650L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1016	engine	TP1650L	spec MẤT	|excit	Exciter type = AREP	
+1016	engine	TP1650L	spec MẤT	|ip	Degree of protection = IP23	
+1016	engine	TP1650L	spec THÊM	open|dims		Open Type = 4864mm*2192mm*2501mm
+1016	engine	TP1650L	spec THÊM	open|weight		Open Type = 13031 Kg
+1016	engine	TP1650L	spec THÊM	|cyl		Cylinder /Arrangement = 12/60° V
+1016	engine	TP1650L	spec THÊM	|bore		Bore and Stroke = 160mm ×190mm
+1016	engine	TP1650L	spec THÊM	|exhTemp		Exhaust temperature = 455°C
+1016	engine	TP1650L	spec THÊM	|backPress		Max back pressure = 3kPa
+1016	engine	TP1650L	spec THÊM	|oil		Total oil capacity w/filters = 177L
+1016	engine	TP1650L	spec THÊM	|coolant		Radiator & engine capacity = 207 L
+1016	engine	TP1650L	spec THÊM	enclosed|dims		Silent Type = 12192mm*2438mm*2896mm
+1016	engine	TP1650L	spec THÊM	enclosed|weight		Silent Type = 19981 Kg
+1017	engine	TP1650T	trường freq	freq	null	50
+1017	engine	TP1650T	trường other	other	null	"S7L1D-C41"
+1017	engine	TP1650T	công suất standby	standby	{"kW":1320,"kVA":1650}	{"kVA":1650,"kW":1320}
+1017	engine	TP1650T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1017	engine	TP1650T	spec ĐỔI	|current	Rated Current = 2382	Rated Current = 2382 [A]
+1017	engine	TP1650T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1017	engine	TP1650T	spec MẤT	|excit	Exciter type = PMG	
+1017	engine	TP1650T	spec MẤT	|ip	Degree of protection = IP23	
+1017	engine	TP1650T	spec THÊM	open|dims		Open Type = 4985mm*2240mm*2569mm
+1017	engine	TP1650T	spec THÊM	open|weight		Open Type = 12864 Kg
+1017	engine	TP1650T	spec THÊM	|cyl		Cylinder /Arrangement = 12/60° V
+1017	engine	TP1650T	spec THÊM	|bore		Bore and Stroke = 160mm ×190mm
+1017	engine	TP1650T	spec THÊM	|exhTemp		Exhaust temperature = 455°C
+1017	engine	TP1650T	spec THÊM	|backPress		Max back pressure = 3kPa
+1017	engine	TP1650T	spec THÊM	|oil		Total oil capacity w/filters = 177L
+1017	engine	TP1650T	spec THÊM	|coolant		Radiator & engine capacity = 207 L
+1017	engine	TP1650T	spec THÊM	enclosed|dims		Silent Type = 12192mm*2438mm*2896mm
+1017	engine	TP1650T	spec THÊM	enclosed|weight		Silent Type = 19814 Kg
+1018	engine	TP1650Z	trường freq	freq	null	50
+1018	engine	TP1650Z	trường other	other	null	"SMF450D"
+1018	engine	TP1650Z	công suất standby	standby	{"kW":1320,"kVA":1650}	{"kVA":1650,"kW":1320}
+1018	engine	TP1650Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1018	engine	TP1650Z	spec ĐỔI	|current	Rated Current = 2382	Rated Current = 2382 [A]
+1018	engine	TP1650Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1018	engine	TP1650Z	spec MẤT	|excit	Exciter type = PMG	
+1018	engine	TP1650Z	spec MẤT	|ip	Degree of protection = IP23	
+1018	engine	TP1650Z	spec THÊM	open|dims		Open Type = 4981mm*2192mm*2507mm
+1018	engine	TP1650Z	spec THÊM	open|weight		Open Type = 12864 Kg
+1018	engine	TP1650Z	spec THÊM	|cyl		Cylinder /Arrangement = 12/60° V
+1018	engine	TP1650Z	spec THÊM	|bore		Bore and Stroke = 160mm ×190mm
+1018	engine	TP1650Z	spec THÊM	|exhTemp		Exhaust temperature = 455°C
+1018	engine	TP1650Z	spec THÊM	|backPress		Max back pressure = 3kPa
+1018	engine	TP1650Z	spec THÊM	|oil		Total oil capacity w/filters = 177L
+1018	engine	TP1650Z	spec THÊM	|coolant		Radiator & engine capacity = 207 L
+1018	engine	TP1650Z	spec THÊM	enclosed|dims		Silent Type = 12192mm*2438mm*2896mm
+1018	engine	TP1650Z	spec THÊM	enclosed|weight		Silent Type = 19814 Kg
+1019	engine	TP2250T	trường freq	freq	null	50
+1019	engine	TP2250T	trường other	other	null	"S7L1D-G41"
+1019	engine	TP2250T	công suất standby	standby	{"kW":1800,"kVA":2250}	{"kVA":2250,"kW":1800}
+1019	engine	TP2250T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1019	engine	TP2250T	spec ĐỔI	|current	Rated Current = 3248	Rated Current = 3248 [A]
+1019	engine	TP2250T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1019	engine	TP2250T	spec MẤT	|excit	Exciter type = PMG	
+1019	engine	TP2250T	spec MẤT	|ip	Degree of protection = IP23	
+1019	engine	TP2250T	spec THÊM	open|dims		Open Type = 5990mm*2160mm*2543mm
+1019	engine	TP2250T	spec THÊM	open|weight		Open Type = 14361 Kg
+1019	engine	TP2250T	spec THÊM	|cyl		Cylinder /Arrangement = 16 /60° V
+1019	engine	TP2250T	spec THÊM	|bore		Bore and Stroke = 160mm ×190mm
+1019	engine	TP2250T	spec THÊM	|exhTemp		Exhaust temperature = 493°C
+1019	engine	TP2250T	spec THÊM	|backPress		Max back pressure = 3kpa
+1019	engine	TP2250T	spec THÊM	|oil		Total oil capacity w/filters = 214L
+1019	engine	TP2250T	spec THÊM	|coolant		Radiator & engine capacity = 316 L
+1019	engine	TP2250T	spec THÊM	enclosed|dims		Silent Type = 12000mm*3200mm*3670mm
+1019	engine	TP2250T	spec THÊM	enclosed|weight		Silent Type = 21941 Kg
+1020	engine	TP2250L	trường freq	freq	null	50
+1020	engine	TP2250L	trường other	other	null	"LSA52.3 S6"
+1020	engine	TP2250L	công suất standby	standby	{"kW":1760,"kVA":2200}	{"kVA":2200,"kW":1760}
+1020	engine	TP2250L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1020	engine	TP2250L	spec ĐỔI	|current	Rated Current = 3176	Rated Current = 3176 [A]
+1020	engine	TP2250L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1020	engine	TP2250L	spec MẤT	|excit	Exciter type = AREP+PMI	
+1020	engine	TP2250L	spec MẤT	|ip	Degree of protection = IP23	
+1020	engine	TP2250L	spec THÊM	open|dims		Open Type = 5986mm*2145mm*2543mm
+1020	engine	TP2250L	spec THÊM	|cyl		Cylinder /Arrangement = 16 /60° V
+1020	engine	TP2250L	spec THÊM	|bore		Bore and Stroke = 160mm ×190mm
+1020	engine	TP2250L	spec THÊM	|exhTemp		Exhaust temperature = 493°C
+1020	engine	TP2250L	spec THÊM	|backPress		Max back pressure = 3kpa
+1020	engine	TP2250L	spec THÊM	|oil		Total oil capacity w/filters = 214L
+1020	engine	TP2250L	spec THÊM	|coolant		Radiator & engine capacity = 316 L
+1020	engine	TP2250L	spec THÊM	enclosed|dims		Silent Type = 12000mm*3200mm*3670mm
+1020	engine	TP2250L	spec THÊM	enclosed|weight		Silent Type = 22121 Kg
+1021	engine	TP2250Z	trường freq	freq	null	50
+1021	engine	TP2250Z	trường other	other	null	"SMF450G"
+1021	engine	TP2250Z	công suất standby	standby	{"kW":1800,"kVA":2250}	{"kVA":2250,"kW":1800}
+1021	engine	TP2250Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1021	engine	TP2250Z	spec ĐỔI	|current	Rated Current = 3248	Rated Current = 3248 [A]
+1021	engine	TP2250Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1021	engine	TP2250Z	spec MẤT	|excit	Exciter type = PMG	
+1021	engine	TP2250Z	spec MẤT	|ip	Degree of protection = IP23	
+1021	engine	TP2250Z	spec THÊM	open|dims		Open Type = 5986mm*2145mm*2543mm
+1021	engine	TP2250Z	spec THÊM	|cyl		Cylinder /Arrangement = 16 /60° V
+1021	engine	TP2250Z	spec THÊM	|bore		Bore and Stroke = 160mm ×190mm
+1021	engine	TP2250Z	spec THÊM	|exhTemp		Exhaust temperature = 493°C
+1021	engine	TP2250Z	spec THÊM	|backPress		Max back pressure = 3kpa
+1021	engine	TP2250Z	spec THÊM	|oil		Total oil capacity w/filters = 214L
+1021	engine	TP2250Z	spec THÊM	|coolant		Radiator & engine capacity = 316 L
+1021	engine	TP2250Z	spec THÊM	enclosed|dims		Silent Type = 12192mm*2438mm*2896mm
+1021	engine	TP2250Z	spec THÊM	enclosed|weight		Silent Type = 21311 Kg
+1022	engine	TY1375Z	trường freq	freq	null	50
+1022	engine	TY1375Z	trường other	other	null	"SMF450B"
+1022	engine	TY1375Z	công suất standby	standby	{"kW":1080,"kVA":1350}	{"kVA":1350,"kW":1080}
+1022	engine	TY1375Z	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1022	engine	TY1375Z	spec ĐỔI	|current	Rated Current = 1949	Rated Current = 1949 [A]
+1022	engine	TY1375Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1022	engine	TY1375Z	spec MẤT	|excit	Exciter type = PMG	
+1022	engine	TY1375Z	spec MẤT	|ip	Degree of protection = IP23	
+1022	engine	TY1375Z	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1022	engine	TY1375Z	spec THÊM	|bore		Bore and Stroke = 152mm×180 mm
+1022	engine	TY1375Z	spec THÊM	|exhTemp		Exhaust temperature = 550°C
+1022	engine	TY1375Z	spec THÊM	|backPress		Max back pressure = 10kPa
+1022	engine	TY1375Z	spec THÊM	|oil		Total oil capacity w/filters = 160L
+1022	engine	TY1375Z	spec THÊM	|coolant		Radiator & engine capacity = 230 L
+1023	engine	TY1650Z	trường freq	freq	null	50
+1023	engine	TY1650Z	trường other	other	null	"SMF450D"
+1023	engine	TY1650Z	công suất standby	standby	{"kW":1336,"kVA":1670}	{"kVA":1670,"kW":1336}
+1023	engine	TY1650Z	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1023	engine	TY1650Z	spec ĐỔI	|current	Rated Current = 2411	Rated Current = 2411 [A]
+1023	engine	TY1650Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1023	engine	TY1650Z	spec MẤT	|excit	Exciter type = PMG	
+1023	engine	TY1650Z	spec MẤT	|ip	Degree of protection = IP23	
+1023	engine	TY1650Z	spec THÊM	|cyl		Cylinder /Arrangement = 12/ V
+1023	engine	TY1650Z	spec THÊM	|bore		Bore and Stroke = 200mm×210 mm
+1023	engine	TY1650Z	spec THÊM	|exhTemp		Exhaust temperature = 550°C
+1023	engine	TY1650Z	spec THÊM	|backPress		Max back pressure = 10kPa
+1023	engine	TY1650Z	spec THÊM	|oil		Total oil capacity w/filters = 280L
+1023	engine	TY1650Z	spec THÊM	|coolant		Radiator & engine capacity = 608 L
+1024	engine	TMC1650T	trường freq	freq	null	50
+1024	engine	TMC1650T	trường other	other	null	"S7L1D-C41"
+1024	engine	TMC1650T	công suất standby	standby	{"kW":1320,"kVA":1650}	{"kVA":1650,"kW":1320}
+1024	engine	TMC1650T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1024	engine	TMC1650T	spec ĐỔI	|current	Rated Current = 2382	Rated Current = 2382 [A]
+1024	engine	TMC1650T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1024	engine	TMC1650T	spec MẤT	|excit	Exciter type = PMG	
+1024	engine	TMC1650T	spec MẤT	|ip	Degree of protection = IP23	
+1024	engine	TMC1650T	spec THÊM	open|dims		Open Type = 5000mm×2226mm×2582mm
+1024	engine	TMC1650T	spec THÊM	open|weight		Open Type = 10500 kg
+1024	engine	TMC1650T	spec THÊM	|cyl		Cylinder /Arrangement = 12 / 60°V
+1024	engine	TMC1650T	spec THÊM	|backPress		Max back pressure = 600mm H2O
+1024	engine	TMC1650T	spec THÊM	|oil		Total oil capacity w/filters = 180 L
+1024	engine	TMC1650T	spec THÊM	enclosed|dims		Silent Type = 12192mm×2438mm×2896mm
+1024	engine	TMC1650T	spec THÊM	enclosed|weight		Silent Type = 17450 kg
+1025	engine	TMC1650L	trường freq	freq	null	50
+1025	engine	TMC1650L	trường other	other	null	"LSA50.2 L8"
+1025	engine	TMC1650L	công suất standby	standby	{"kW":1320,"kVA":1650}	{"kVA":1650,"kW":1320}
+1025	engine	TMC1650L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1025	engine	TMC1650L	spec ĐỔI	|current	Rated Current = 2382	Rated Current = 2382 [A]
+1025	engine	TMC1650L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1025	engine	TMC1650L	spec MẤT	|excit	Exciter type = AREP	
+1025	engine	TMC1650L	spec MẤT	|ip	Degree of protection = IP23	
+1025	engine	TMC1650L	spec THÊM	open|dims		Open Type = 4930 mm×2112 mm×2579mm
+1025	engine	TMC1650L	spec THÊM	open|weight		Open Type = 10500 kg
+1025	engine	TMC1650L	spec THÊM	|cyl		Cylinder /Arrangement = 12 / 60°V
+1025	engine	TMC1650L	spec THÊM	|backPress		Max back pressure = 600mm H2O
+1025	engine	TMC1650L	spec THÊM	|oil		Total oil capacity w/filters = 180 L
+1025	engine	TMC1650L	spec THÊM	enclosed|dims		Silent Type = 12192mm×2438mm×2896mm
+1025	engine	TMC1650L	spec THÊM	enclosed|weight		Silent Type = 17450 kg
+1026	engine	TMC1650Z	trường freq	freq	null	50
+1026	engine	TMC1650Z	trường other	other	null	"SMF450D"
+1026	engine	TMC1650Z	công suất standby	standby	{"kW":1320,"kVA":1650}	{"kVA":1650,"kW":1320}
+1026	engine	TMC1650Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1026	engine	TMC1650Z	spec ĐỔI	|current	Rated Current = 2382	Rated Current = 2382 [A]
+1026	engine	TMC1650Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1026	engine	TMC1650Z	spec MẤT	|excit	Exciter type = PMG	
+1026	engine	TMC1650Z	spec MẤT	|ip	Degree of protection = IP23	
+1026	engine	TMC1650Z	spec THÊM	open|dims		Open Type = 4988 mm×2112 mm×2579mm
+1026	engine	TMC1650Z	spec THÊM	open|weight		Open Type = 10500 kg
+1026	engine	TMC1650Z	spec THÊM	|cyl		Cylinder /Arrangement = 12 / 60°V
+1026	engine	TMC1650Z	spec THÊM	|backPress		Max back pressure = 600mm H2O
+1026	engine	TMC1650Z	spec THÊM	|oil		Total oil capacity w/filters = 180 L
+1026	engine	TMC1650Z	spec THÊM	enclosed|dims		Silent Type = 12192mm×2438mm×2896mm
+1026	engine	TMC1650Z	spec THÊM	enclosed|weight		Silent Type = 17450 kg
+1027	engine	TMC1900T	trường freq	freq	null	50
+1027	engine	TMC1900T	trường other	other	null	"S7L1D-E41"
+1027	engine	TMC1900T	công suất standby	standby	{"kW":1498,"kVA":1873}	{"kVA":1873,"kW":1498}
+1027	engine	TMC1900T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1027	engine	TMC1900T	spec ĐỔI	|current	Rated Current = 2704	Rated Current = 2704 [A]
+1027	engine	TMC1900T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1027	engine	TMC1900T	spec MẤT	|excit	Exciter type = PMG	
+1027	engine	TMC1900T	spec MẤT	|ip	Degree of protection = IP23	
+1027	engine	TMC1900T	spec THÊM	open|dims		Open Type = 5340 mm×2180 mm×2518mm
+1027	engine	TMC1900T	spec THÊM	open|weight		Open Type = 13616 kg
+1027	engine	TMC1900T	spec THÊM	|cyl		Cylinder /Arrangement = 16 / 60°V
+1027	engine	TMC1900T	spec THÊM	|backPress		Max back pressure = 600mm H2O
+1027	engine	TMC1900T	spec THÊM	|oil		Total oil capacity w/filters = 230 L
+1027	engine	TMC1900T	spec THÊM	enclosed|dims		Silent Type = 12192mm×2438mm×2896mm
+1027	engine	TMC1900T	spec THÊM	enclosed|weight		Silent Type = 20566 kg
+1028	engine	TMC1900L	trường freq	freq	null	50
+1028	engine	TMC1900L	trường other	other	null	"LSA52.3 S5"
+1028	engine	TMC1900L	công suất standby	standby	{"kW":1500,"kVA":1875}	{"kVA":1875,"kW":1500}
+1028	engine	TMC1900L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1028	engine	TMC1900L	spec ĐỔI	|current	Rated Current = 2707	Rated Current = 2707 [A]
+1028	engine	TMC1900L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1028	engine	TMC1900L	spec MẤT	|excit	Exciter type = AREP + PMI	
+1028	engine	TMC1900L	spec MẤT	|ip	Degree of protection = IP23	
+1028	engine	TMC1900L	spec THÊM	open|dims		Open Type = 5330 mm×2180 mm×2518mm
+1028	engine	TMC1900L	spec THÊM	open|weight		Open Type = 13560 kg
+1028	engine	TMC1900L	spec THÊM	|cyl		Cylinder /Arrangement = 16 / 60°V
+1028	engine	TMC1900L	spec THÊM	|backPress		Max back pressure = 600mm H2O
+1028	engine	TMC1900L	spec THÊM	|oil		Total oil capacity w/filters = 230 L
+1028	engine	TMC1900L	spec THÊM	enclosed|dims		Silent Type = 12192mm×2438mm×2896mm
+1028	engine	TMC1900L	spec THÊM	enclosed|weight		Silent Type = 20566 kg
+1029	engine	TMC1900Z	trường freq	freq	null	50
+1029	engine	TMC1900Z	trường other	other	null	"SMF450F"
+1029	engine	TMC1900Z	công suất standby	standby	{"kW":1520,"kVA":1875}	{"kVA":1875,"kW":1520}
+1029	engine	TMC1900Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1029	engine	TMC1900Z	spec ĐỔI	|current	Rated Current = 2743	Rated Current = 2743 [A]
+1029	engine	TMC1900Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1029	engine	TMC1900Z	spec MẤT	|excit	Exciter type = PMG	
+1029	engine	TMC1900Z	spec MẤT	|ip	Degree of protection = IP23	
+1029	engine	TMC1900Z	spec THÊM	open|dims		Open Type = 5330 mm×2180 mm×2518mm
+1029	engine	TMC1900Z	spec THÊM	open|weight		Open Type = 13616 kg
+1029	engine	TMC1900Z	spec THÊM	|cyl		Cylinder /Arrangement = 16 / 60°V
+1029	engine	TMC1900Z	spec THÊM	|backPress		Max back pressure = 600mm H2O
+1029	engine	TMC1900Z	spec THÊM	|oil		Total oil capacity w/filters = 230 L
+1029	engine	TMC1900Z	spec THÊM	enclosed|dims		Silent Type = 12192mm×2438mm×2896mm
+1029	engine	TMC1900Z	spec THÊM	enclosed|weight		Silent Type = 20566 kg
+1030	engine	TMC2000T	trường freq	freq	null	50
+1030	engine	TMC2000T	trường other	other	null	"S7L1D-F41"
+1030	engine	TMC2000T	công suất standby	standby	{"kW":1600,"kVA":2000}	{"kVA":2000,"kW":1600}
+1030	engine	TMC2000T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1030	engine	TMC2000T	spec ĐỔI	|current	Rated Current = 2887	Rated Current = 2887 [A]
+1030	engine	TMC2000T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1030	engine	TMC2000T	spec MẤT	|excit	Exciter type = PMG	
+1030	engine	TMC2000T	spec MẤT	|ip	Degree of protection = IP23	
+1030	engine	TMC2000T	spec THÊM	open|dims		Open Type = 5350 mm×2250 mm×2880mm
+1030	engine	TMC2000T	spec THÊM	open|weight		Open Type = 14300 kg
+1030	engine	TMC2000T	spec THÊM	|cyl		Cylinder /Arrangement = 16 / 60°V
+1030	engine	TMC2000T	spec THÊM	|backPress		Max back pressure = 600mm H2O
+1030	engine	TMC2000T	spec THÊM	|oil		Total oil capacity w/filters = 230 L
+1030	engine	TMC2000T	spec THÊM	enclosed|dims		Silent Type = 12000mm×3200mm×3670mm
+1031	engine	TMC2000L	trường freq	freq	null	50
+1031	engine	TMC2000L	trường other	other	null	"LSA52.3 S5"
+1031	engine	TMC2000L	công suất standby	standby	{"kW":1600,"kVA":2000}	{"kVA":2000,"kW":1600}
+1031	engine	TMC2000L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1031	engine	TMC2000L	spec ĐỔI	|current	Rated Current = 2887	Rated Current = 2887 [A]
+1031	engine	TMC2000L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1031	engine	TMC2000L	spec MẤT	|excit	Exciter type = AREP + PMI	
+1031	engine	TMC2000L	spec MẤT	|ip	Degree of protection = IP23	
+1031	engine	TMC2000L	spec THÊM	open|dims		Open Type = 5320 mm×2180 mm×2880mm
+1031	engine	TMC2000L	spec THÊM	open|weight		Open Type = 13600 kg
+1031	engine	TMC2000L	spec THÊM	|cyl		Cylinder /Arrangement = 16 / 60°V
+1031	engine	TMC2000L	spec THÊM	|backPress		Max back pressure = 600mm H2O
+1031	engine	TMC2000L	spec THÊM	|oil		Total oil capacity w/filters = 230 L
+1031	engine	TMC2000L	spec THÊM	enclosed|dims		Silent Type = 12000mm×3200mm×3670mm
+1032	engine	TMC2000Z	trường freq	freq	null	50
+1032	engine	TMC2000Z	trường other	other	null	"SMF450F"
+1032	engine	TMC2000Z	công suất standby	standby	{"kW":1600,"kVA":2000}	{"kVA":2000,"kW":1600}
+1032	engine	TMC2000Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1032	engine	TMC2000Z	spec ĐỔI	|current	Rated Current = 2887	Rated Current = 2887 [A]
+1032	engine	TMC2000Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1032	engine	TMC2000Z	spec MẤT	|excit	Exciter type = PMG	
+1032	engine	TMC2000Z	spec MẤT	|ip	Degree of protection = IP23	
+1032	engine	TMC2000Z	spec THÊM	open|dims		Open Type = 5335mm×2180mm×2880mm
+1032	engine	TMC2000Z	spec THÊM	|cyl		Cylinder /Arrangement = 16 / 60°V
+1032	engine	TMC2000Z	spec THÊM	|backPress		Max back pressure = 600mm H2O
+1032	engine	TMC2000Z	spec THÊM	|oil		Total oil capacity w/filters = 230 L
+1032	engine	TMC2000Z	spec THÊM	enclosed|dims		Silent Type = 12000mm×3200mm×3670mm
+1033	engine	TMC2250T	trường freq	freq	null	50
+1033	engine	TMC2250T	trường other	other	null	"S7L1D-G41"
+1033	engine	TMC2250T	công suất standby	standby	{"kW":1800,"kVA":2250}	{"kVA":2250,"kW":1800}
+1033	engine	TMC2250T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1033	engine	TMC2250T	spec ĐỔI	|current	Rated Current = 3248	Rated Current = 3248 [A]
+1033	engine	TMC2250T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1033	engine	TMC2250T	spec MẤT	|excit	Exciter type = PMG	
+1033	engine	TMC2250T	spec MẤT	|ip	Degree of protection = IP23	
+1033	engine	TMC2250T	spec THÊM	open|dims		Open Type = 5750 mm×2135 mm×2860mm
+1033	engine	TMC2250T	spec THÊM	open|weight		Open Type = 14830 kg
+1033	engine	TMC2250T	spec THÊM	|cyl		Cylinder /Arrangement = 16 / 60°V
+1033	engine	TMC2250T	spec THÊM	|backPress		Max back pressure = 600mm H2O
+1033	engine	TMC2250T	spec THÊM	|oil		Total oil capacity w/filters = 230 L
+1033	engine	TMC2250T	spec THÊM	enclosed|dims		Silent Type = 12000mm×3200mm×3670mm
+1033	engine	TMC2250T	spec THÊM	enclosed|weight		Silent Type = 22410 kg
+1034	engine	TMC2250L	trường freq	freq	null	50
+1034	engine	TMC2250L	trường other	other	null	"LSA52.3 S6"
+1034	engine	TMC2250L	công suất standby	standby	{"kW":1760,"kVA":2200}	{"kVA":2200,"kW":1760}
+1034	engine	TMC2250L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1034	engine	TMC2250L	spec ĐỔI	|current	Rated Current = 3176	Rated Current = 3176 [A]
+1034	engine	TMC2250L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1034	engine	TMC2250L	spec MẤT	|excit	Exciter type = AREP + PMI	
+1034	engine	TMC2250L	spec MẤT	|ip	Degree of protection = IP23	
+1034	engine	TMC2250L	spec THÊM	open|dims		Open Type = 5740 mm×2122 mm×2860mm
+1034	engine	TMC2250L	spec THÊM	open|weight		Open Type = 14700 kg
+1034	engine	TMC2250L	spec THÊM	|cyl		Cylinder /Arrangement = 16 / 60°V
+1034	engine	TMC2250L	spec THÊM	|backPress		Max back pressure = 600mm H2O
+1034	engine	TMC2250L	spec THÊM	|oil		Total oil capacity w/filters = 230 L
+1034	engine	TMC2250L	spec THÊM	enclosed|dims		Silent Type = 12000mm×3200mm×3670mm
+1034	engine	TMC2250L	spec THÊM	enclosed|weight		Silent Type = 22410 kg
+1035	engine	TMC2250Z	trường freq	freq	null	50
+1035	engine	TMC2250Z	trường other	other	null	"SMF450G"
+1035	engine	TMC2250Z	công suất standby	standby	{"kW":1800,"kVA":2250}	{"kVA":2250,"kW":1800}
+1035	engine	TMC2250Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1035	engine	TMC2250Z	spec ĐỔI	|current	Rated Current = 3248	Rated Current = 3248 [A]
+1035	engine	TMC2250Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1035	engine	TMC2250Z	spec MẤT	|excit	Exciter type = PMG	
+1035	engine	TMC2250Z	spec MẤT	|ip	Degree of protection = IP23	
+1035	engine	TMC2250Z	spec THÊM	open|dims		Open Type = 5762 mm×2200mm×2860mm
+1035	engine	TMC2250Z	spec THÊM	open|weight		Open Type = 14700 kg
+1035	engine	TMC2250Z	spec THÊM	|cyl		Cylinder /Arrangement = 16 / 60°V
+1035	engine	TMC2250Z	spec THÊM	|backPress		Max back pressure = 600mm H2O
+1035	engine	TMC2250Z	spec THÊM	|oil		Total oil capacity w/filters = 230 L
+1035	engine	TMC2250Z	spec THÊM	enclosed|dims		Silent Type = 12000mm×3200mm×3670mm
+1035	engine	TMC2250Z	spec THÊM	enclosed|weight		Silent Type = 22410 kg
+1036	engine	TMC2500T	trường freq	freq	null	50
+1036	engine	TMC2500T	trường other	other	null	"S7L1D-J41"
+1036	engine	TMC2500T	công suất standby	standby	{"kW":2000,"kVA":2500}	{"kVA":2500,"kW":2000}
+1036	engine	TMC2500T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1036	engine	TMC2500T	spec ĐỔI	|current	Rated Current = 3609	Rated Current = 3609 [A]
+1036	engine	TMC2500T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1036	engine	TMC2500T	spec ĐỔI	|fuel	Fuel Consumption = 547 L / h	Fuel Consumption = 547 L / h [Litre/hour]
+1036	engine	TMC2500T	spec MẤT	|excit	Exciter type = PMG	
+1036	engine	TMC2500T	spec MẤT	|ip	Degree of protection = IP23	
+1036	engine	TMC2500T	spec THÊM	|cyl		Cylinder /Arrangement = 16/60°V
+1036	engine	TMC2500T	spec THÊM	|oil		Total oil capacity w/filters = 290 L
+1037	engine	TMC2500L	trường freq	freq	null	50
+1037	engine	TMC2500L	trường other	other	null	"LSA 52.3 L9"
+1037	engine	TMC2500L	công suất standby	standby	{"kW":2000,"kVA":2500}	{"kVA":2500,"kW":2000}
+1037	engine	TMC2500L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1037	engine	TMC2500L	spec ĐỔI	|current	Rated Current = 3609	Rated Current = 3609 [A]
+1037	engine	TMC2500L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1037	engine	TMC2500L	spec ĐỔI	|fuel	Fuel Consumption = 547 L / h	Fuel Consumption = 547 L / h [Litre/hour]
+1037	engine	TMC2500L	spec MẤT	|excit	Exciter type = AREP + PMI	
+1037	engine	TMC2500L	spec MẤT	|ip	Degree of protection = IP23	
+1037	engine	TMC2500L	spec THÊM	|cyl		Cylinder /Arrangement = 16/60°V
+1037	engine	TMC2500L	spec THÊM	|oil		Total oil capacity w/filters = 290 L
+1038	engine	TX1375L	trường freq	freq	null	50
+1038	engine	TX1375L	trường other	other	null	"LSA50.2 M6"
+1038	engine	TX1375L	công suất standby	standby	{"kW":1100,"kVA":1375}	{"kVA":1375,"kW":1100}
+1038	engine	TX1375L	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1038	engine	TX1375L	spec ĐỔI	|current	Rated Current = 1985	Rated Current = 1985 [A]
+1038	engine	TX1375L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1038	engine	TX1375L	spec MẤT	|excit	Exciter type = AREP	
+1038	engine	TX1375L	spec MẤT	|ip	Degree of protection = IP23	
+1038	engine	TX1375L	spec THÊM	open|dims		Open Type = 4707 mm×1965 mm×2263mm
+1038	engine	TX1375L	spec THÊM	open|weight		Open Type = 14000 kg
+1038	engine	TX1375L	spec THÊM	|cyl		Cylinder /Arrangement = 18 / 90°V
+1038	engine	TX1375L	spec THÊM	|exhTemp		Exhaust temperature = 500℃
+1038	engine	TX1375L	spec THÊM	|backPress		Max back pressure = 50mbar
+1038	engine	TX1375L	spec THÊM	|oil		Total oil capacity w/filters = 122 L
+1038	engine	TX1375L	spec THÊM	enclosed|dims		Silent Type = 12192mm×2438 mm×2896mm
+1038	engine	TX1375L	spec THÊM	enclosed|weight		Silent Type = 20950 kg
+1039	engine	TX1375T	trường freq	freq	null	50
+1039	engine	TX1375T	trường other	other	null	"S6L1D-G41"
+1039	engine	TX1375T	công suất standby	standby	{"kW":1076,"kVA":1345}	{"kVA":1345,"kW":1076}
+1039	engine	TX1375T	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1039	engine	TX1375T	spec ĐỔI	|current	Rated Current = 1941	Rated Current = 1941 [A]
+1039	engine	TX1375T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1039	engine	TX1375T	spec MẤT	|excit	Exciter type = PMG	
+1039	engine	TX1375T	spec MẤT	|ip	Degree of protection = IP23	
+1039	engine	TX1375T	spec THÊM	open|dims		Open Type = 4845mm*2015mm*2350mm
+1039	engine	TX1375T	spec THÊM	open|weight		Open Type = 9560 kg
+1039	engine	TX1375T	spec THÊM	|cyl		Cylinder /Arrangement = 18 / 90°V
+1039	engine	TX1375T	spec THÊM	|exhTemp		Exhaust temperature = 500℃
+1039	engine	TX1375T	spec THÊM	|backPress		Max back pressure = 50mbar
+1039	engine	TX1375T	spec THÊM	|oil		Total oil capacity w/filters = 122 L
+1039	engine	TX1375T	spec THÊM	enclosed|dims		Silent Type = 12192mm×2438 mm×2896mm
+1039	engine	TX1375T	spec THÊM	enclosed|weight		Silent Type = 16510 kg
+1040	engine	TX1375Z	trường freq	freq	null	50
+1040	engine	TX1375Z	trường other	other	null	"SMF450B"
+1040	engine	TX1375Z	công suất standby	standby	{"kW":1080,"kVA":1350}	{"kVA":1350,"kW":1080}
+1040	engine	TX1375Z	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1040	engine	TX1375Z	spec ĐỔI	|current	Rated Current = 1949	Rated Current = 1949 [A]
+1040	engine	TX1375Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1040	engine	TX1375Z	spec MẤT	|excit	Exciter type = PMG	
+1040	engine	TX1375Z	spec MẤT	|ip	Degree of protection = IP23	
+1040	engine	TX1375Z	spec THÊM	open|dims		Open Type = 4845mm*2015mm*2350mm
+1040	engine	TX1375Z	spec THÊM	open|weight		Open Type = 14270 kg
+1040	engine	TX1375Z	spec THÊM	|cyl		Cylinder /Arrangement = 18 / 90°V
+1040	engine	TX1375Z	spec THÊM	|exhTemp		Exhaust temperature = 500℃
+1040	engine	TX1375Z	spec THÊM	|backPress		Max back pressure = 50mbar
+1040	engine	TX1375Z	spec THÊM	|oil		Total oil capacity w/filters = 122 L
+1040	engine	TX1375Z	spec THÊM	enclosed|dims		Silent Type = 12192mm*2438 mm*2896mm
+1040	engine	TX1375Z	spec THÊM	enclosed|weight		Silent Type = 21220 kg
+1041	engine	TX1500T	trường freq	freq	null	50
+1041	engine	TX1500T	trường other	other	null	"S6L1D-H41"
+1041	engine	TX1500T	công suất standby	standby	{"kW":1200,"kVA":1500}	{"kVA":1500,"kW":1200}
+1041	engine	TX1500T	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1041	engine	TX1500T	spec ĐỔI	|current	Rated Current = 2165	Rated Current = 2165 [A]
+1041	engine	TX1500T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1041	engine	TX1500T	spec MẤT	|excit	Exciter type = PMG	
+1041	engine	TX1500T	spec MẤT	|ip	Degree of protection = IP23	
+1041	engine	TX1500T	spec THÊM	open|dims		Open Type = 5750mm*2275mm*2600mm
+1041	engine	TX1500T	spec THÊM	open|weight		Open Type = 9820 kg
+1041	engine	TX1500T	spec THÊM	|cyl		Cylinder /Arrangement = 12 / 90°V
+1041	engine	TX1500T	spec THÊM	|exhTemp		Exhaust temperature = 440℃
+1041	engine	TX1500T	spec THÊM	|backPress		Max back pressure = 85mbar
+1041	engine	TX1500T	spec THÊM	|oil		Total oil capacity w/filters = 260 L
+1041	engine	TX1500T	spec THÊM	|coolant		Radiator & engine capacity = 160 L
+1041	engine	TX1500T	spec THÊM	enclosed|dims		Silent Type = 12192mm×2438 mm×2896mm
+1041	engine	TX1500T	spec THÊM	enclosed|weight		Silent Type = 16770 kg
+1042	engine	TX1500L	trường freq	freq	null	50
+1042	engine	TX1500L	trường other	other	null	"LSA50.2 L7"
+1042	engine	TX1500L	công suất standby	standby	{"kW":1188,"kVA":1485}	{"kVA":1485,"kW":1188}
+1042	engine	TX1500L	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1042	engine	TX1500L	spec ĐỔI	|current	Rated Current = 2143	Rated Current = 2143 [A]
+1042	engine	TX1500L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1042	engine	TX1500L	spec MẤT	|excit	Exciter type = AREP	
+1042	engine	TX1500L	spec MẤT	|ip	Degree of protection = IP23	
+1042	engine	TX1500L	spec THÊM	open|dims		Open Type = 5320 mm×2180 mm×2880 mm
+1042	engine	TX1500L	spec THÊM	open|weight		Open Type = 9800 kg
+1042	engine	TX1500L	spec THÊM	|cyl		Cylinder /Arrangement = 12 / 90°V
+1042	engine	TX1500L	spec THÊM	|exhTemp		Exhaust temperature = 440℃
+1042	engine	TX1500L	spec THÊM	|backPress		Max back pressure = 85mbar
+1042	engine	TX1500L	spec THÊM	|oil		Total oil capacity w/filters = 260 L
+1042	engine	TX1500L	spec THÊM	|coolant		Radiator & engine capacity = 160 L
+1042	engine	TX1500L	spec THÊM	enclosed|dims		Silent Type = 12192mm×2438 mm×2896mm
+1042	engine	TX1500L	spec THÊM	enclosed|weight		Silent Type = 16750 kg
+1043	engine	TX1500Z	trường freq	freq	null	50
+1043	engine	TX1500Z	trường other	other	null	"SMF450C"
+1043	engine	TX1500Z	công suất standby	standby	{"kW":1201,"kVA":1502}	{"kVA":1502,"kW":1201}
+1043	engine	TX1500Z	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1043	engine	TX1500Z	spec ĐỔI	|current	Rated Current = 2167	Rated Current = 2167 [A]
+1043	engine	TX1500Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1043	engine	TX1500Z	spec MẤT	|excit	Exciter type = PMG	
+1043	engine	TX1500Z	spec MẤT	|ip	Degree of protection = IP23	
+1043	engine	TX1500Z	spec THÊM	open|dims		Open Type = 5750mm*2275mm*2600mm
+1043	engine	TX1500Z	spec THÊM	open|weight		Open Type = 9820 kg
+1043	engine	TX1500Z	spec THÊM	|cyl		Cylinder /Arrangement = 12 / 90°V
+1043	engine	TX1500Z	spec THÊM	|exhTemp		Exhaust temperature = 440℃
+1043	engine	TX1500Z	spec THÊM	|backPress		Max back pressure = 85mbar
+1043	engine	TX1500Z	spec THÊM	|oil		Total oil capacity w/filters = 260 L
+1043	engine	TX1500Z	spec THÊM	|coolant		Radiator & engine capacity = 160 L
+1043	engine	TX1500Z	spec THÊM	enclosed|dims		Silent Type = 12192mm*2438 mm*2896mm
+1043	engine	TX1500Z	spec THÊM	enclosed|weight		Silent Type = 16770 kg
+1044	engine	TX2000T	trường freq	freq	null	50
+1044	engine	TX2000T	trường other	other	null	"S7L1D-F41"
+1044	engine	TX2000T	công suất standby	standby	{"kW":1584,"kVA":1980}	{"kVA":1980,"kW":1584}
+1044	engine	TX2000T	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1044	engine	TX2000T	spec ĐỔI	|current	Rated Current = 2858	Rated Current = 2858 [A]
+1044	engine	TX2000T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1044	engine	TX2000T	spec MẤT	|excit	Exciter type = PMG	
+1044	engine	TX2000T	spec MẤT	|ip	Degree of protection = IP23	
+1044	engine	TX2000T	spec THÊM	open|dims		Open Type = 5870mm*2300mm*2702mm
+1044	engine	TX2000T	spec THÊM	open|weight		Open Type = 13900 kg
+1044	engine	TX2000T	spec THÊM	|cyl		Cylinder /Arrangement = 12 / 90°V
+1044	engine	TX2000T	spec THÊM	|exhTemp		Exhaust temperature = 450℃
+1044	engine	TX2000T	spec THÊM	|backPress		Max back pressure = 85mbar
+1044	engine	TX2000T	spec THÊM	|oil		Total oil capacity w/filters = 260 L
+1044	engine	TX2000T	spec THÊM	|coolant		Radiator & engine capacity = 160 L
+1044	engine	TX2000T	spec THÊM	enclosed|dims		Silent Type = 12192mm×2438 mm×2896mm
+1044	engine	TX2000T	spec THÊM	enclosed|weight		Silent Type = 20850 kg
+1045	engine	TX2000L	trường freq	freq	null	50
+1045	engine	TX2000L	trường other	other	null	"LSA52.3 S5"
+1045	engine	TX2000L	công suất standby	standby	{"kW":1584,"kVA":1980}	{"kVA":1980,"kW":1584}
+1045	engine	TX2000L	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1045	engine	TX2000L	spec ĐỔI	|current	Rated Current = 2858	Rated Current = 2858 [A]
+1045	engine	TX2000L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1045	engine	TX2000L	spec MẤT	|excit	Exciter type = AREP + PMI	
+1045	engine	TX2000L	spec MẤT	|ip	Degree of protection = IP23	
+1045	engine	TX2000L	spec THÊM	open|dims		Open Type = 5320 mm×2180 mm×2880 mm
+1045	engine	TX2000L	spec THÊM	open|weight		Open Type = 13600 kg
+1045	engine	TX2000L	spec THÊM	|cyl		Cylinder /Arrangement = 12 / 90°V
+1045	engine	TX2000L	spec THÊM	|exhTemp		Exhaust temperature = 450℃
+1045	engine	TX2000L	spec THÊM	|backPress		Max back pressure = 85mbar
+1045	engine	TX2000L	spec THÊM	|oil		Total oil capacity w/filters = 260 L
+1045	engine	TX2000L	spec THÊM	|coolant		Radiator & engine capacity = 160 L
+1045	engine	TX2000L	spec THÊM	enclosed|dims		Silent Type = 12192mm×2438 mm×2896mm
+1045	engine	TX2000L	spec THÊM	enclosed|weight		Silent Type = 20550 kg
+1046	engine	TX2000Z	trường freq	freq	null	50
+1046	engine	TX2000Z	trường other	other	null	"SMF450F"
+1046	engine	TX2000Z	công suất standby	standby	{"kW":1584,"kVA":1980}	{"kVA":1980,"kW":1584}
+1046	engine	TX2000Z	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1046	engine	TX2000Z	spec ĐỔI	|current	Rated Current = 2858	Rated Current = 2858 [A]
+1046	engine	TX2000Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1046	engine	TX2000Z	spec MẤT	|excit	Exciter type = PMG	
+1046	engine	TX2000Z	spec MẤT	|ip	Degree of protection = IP23	
+1046	engine	TX2000Z	spec THÊM	open|dims		Open Type = 5750mm*2275mm*2600mm
+1046	engine	TX2000Z	spec THÊM	open|weight		Open Type = 13900 kg
+1046	engine	TX2000Z	spec THÊM	|cyl		Cylinder /Arrangement = 12 / 90°V
+1046	engine	TX2000Z	spec THÊM	|exhTemp		Exhaust temperature = 450℃
+1046	engine	TX2000Z	spec THÊM	|backPress		Max back pressure = 85mbar
+1046	engine	TX2000Z	spec THÊM	|oil		Total oil capacity w/filters = 260 L
+1046	engine	TX2000Z	spec THÊM	|coolant		Radiator & engine capacity = 160 L
+1046	engine	TX2000Z	spec THÊM	enclosed|dims		Silent Type = 12192mm*2438 mm*2896mm
+1046	engine	TX2000Z	spec THÊM	enclosed|weight		Silent Type = 20850 kg
+1047	engine	TX2250T	trường freq	freq	null	50
+1047	engine	TX2250T	trường other	other	null	"S7L1D-G41"
+1047	engine	TX2250T	công suất standby	standby	{"kW":1800,"kVA":2250}	{"kVA":2250,"kW":1800}
+1047	engine	TX2250T	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1047	engine	TX2250T	spec ĐỔI	|current	Rated Current = 3248	Rated Current = 3248 [A]
+1047	engine	TX2250T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1047	engine	TX2250T	spec MẤT	|excit	Exciter type = PMG	
+1047	engine	TX2250T	spec MẤT	|ip	Degree of protection = IP23	
+1047	engine	TX2250T	spec THÊM	open|dims		Open Type = 5870mm*2300mm*2705mm
+1047	engine	TX2250T	spec THÊM	open|weight		Open Type = 14900 kg
+1047	engine	TX2250T	spec THÊM	|cyl		Cylinder /Arrangement = 16/ 90°V
+1047	engine	TX2250T	spec THÊM	|exhTemp		Exhaust temperature = 485℃
+1047	engine	TX2250T	spec THÊM	|backPress		Max back pressure = 85mbar
+1047	engine	TX2250T	spec THÊM	|oil		Total oil capacity w/filters = 300 L
+1047	engine	TX2250T	spec THÊM	|coolant		Radiator & engine capacity = 175 L
+1047	engine	TX2250T	spec THÊM	enclosed|dims		Silent Type = 12000mm*3200mm*3670mm
+1047	engine	TX2250T	spec THÊM	enclosed|weight		Silent Type = 22480 kg
+1048	engine	TX2250L	trường freq	freq	null	50
+1048	engine	TX2250L	trường other	other	null	"LSA52.3 S7"
+1048	engine	TX2250L	công suất standby	standby	{"kW":1848,"kVA":2310}	{"kVA":2310,"kW":1848}
+1048	engine	TX2250L	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1048	engine	TX2250L	spec ĐỔI	|current	Rated Current = 3334	Rated Current = 3334 [A]
+1048	engine	TX2250L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1048	engine	TX2250L	spec MẤT	|excit	Exciter type = AREP + PMI	
+1048	engine	TX2250L	spec MẤT	|ip	Degree of protection = IP23	
+1048	engine	TX2250L	spec THÊM	open|dims		Open Type = 6435 mm*2300 mm*2705mm
+1048	engine	TX2250L	spec THÊM	open|weight		Open Type = 17800 kg
+1048	engine	TX2250L	spec THÊM	|cyl		Cylinder /Arrangement = 16/ 90°V
+1048	engine	TX2250L	spec THÊM	|exhTemp		Exhaust temperature = 485℃
+1048	engine	TX2250L	spec THÊM	|backPress		Max back pressure = 85mbar
+1048	engine	TX2250L	spec THÊM	|oil		Total oil capacity w/filters = 300 L
+1048	engine	TX2250L	spec THÊM	|coolant		Radiator & engine capacity = 175 L
+1048	engine	TX2250L	spec THÊM	enclosed|dims		Silent Type = 12000mm*3200mm*3670mm
+1048	engine	TX2250L	spec THÊM	enclosed|weight		Silent Type = 25380 kg
+1049	engine	TX2250Z	trường freq	freq	null	50
+1049	engine	TX2250Z	trường other	other	null	"SMF450G"
+1049	engine	TX2250Z	công suất standby	standby	{"kW":1808,"kVA":2260}	{"kVA":2260,"kW":1808}
+1049	engine	TX2250Z	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1049	engine	TX2250Z	spec ĐỔI	|current	Rated Current = 3262	Rated Current = 3262 [A]
+1049	engine	TX2250Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1049	engine	TX2250Z	spec MẤT	|excit	Exciter type = PMG	
+1049	engine	TX2250Z	spec MẤT	|ip	Degree of protection = IP23	
+1049	engine	TX2250Z	spec THÊM	open|dims		Open Type = 5870mm*2300mm*2705mm
+1049	engine	TX2250Z	spec THÊM	open|weight		Open Type = 14900 kg
+1049	engine	TX2250Z	spec THÊM	|cyl		Cylinder /Arrangement = 16/ 90°V
+1049	engine	TX2250Z	spec THÊM	|exhTemp		Exhaust temperature = 485℃
+1049	engine	TX2250Z	spec THÊM	|backPress		Max back pressure = 85mbar
+1049	engine	TX2250Z	spec THÊM	|oil		Total oil capacity w/filters = 300 L
+1049	engine	TX2250Z	spec THÊM	|coolant		Radiator & engine capacity = 175 L
+1049	engine	TX2250Z	spec THÊM	enclosed|dims		Silent Type = 12000mm*3200mm*3670mm
+1049	engine	TX2250Z	spec THÊM	enclosed|weight		Silent Type = 21580 kg
+1050	engine	TB1650T	trường freq	freq	null	50
+1050	engine	TB1650T	trường other	other	null	"S7L1D-C41"
+1050	engine	TB1650T	công suất standby	standby	{"kW":1320,"kVA":1650}	{"kVA":1650,"kW":1320}
+1050	engine	TB1650T	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1050	engine	TB1650T	spec ĐỔI	|current	Rated Current = 2382	Rated Current = 2382 [A]
+1050	engine	TB1650T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1050	engine	TB1650T	spec ĐỔI	|fuel	Fuel Consumption = 324L / h	Fuel Consumption = 324L / h [L / h]
+1050	engine	TB1650T	spec MẤT	|excit	Exciter type = PMG	
+1050	engine	TB1650T	spec MẤT	|ip	Degree of protection = IP23	
+1050	engine	TB1650T	spec THÊM	|cyl		Cylinder /Arrangement = 12/V
+1050	engine	TB1650T	spec THÊM	|bore		Bore and Stroke = 150mm×185mm
+1050	engine	TB1650T	spec THÊM	|backPress		Max back pressure = 75mBar
+1050	engine	TB1650T	spec THÊM	|oil		Total oil capacity w/filters = 160L
+1051	engine	TB1650L	trường freq	freq	null	50
+1051	engine	TB1650L	trường other	other	null	"LSA50.2 L8"
+1051	engine	TB1650L	công suất standby	standby	{"kW":1320,"kVA":1650}	{"kVA":1650,"kW":1320}
+1051	engine	TB1650L	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1051	engine	TB1650L	spec ĐỔI	|current	Rated Current = 2382	Rated Current = 2382 [A]
+1051	engine	TB1650L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1051	engine	TB1650L	spec ĐỔI	|fuel	Fuel Consumption = 324L / h	Fuel Consumption = 324L / h [L / h]
+1051	engine	TB1650L	spec MẤT	|excit	Exciter type = AREP	
+1051	engine	TB1650L	spec MẤT	|ip	Degree of protection = IP23	
+1051	engine	TB1650L	spec THÊM	|cyl		Cylinder /Arrangement = 12/V
+1051	engine	TB1650L	spec THÊM	|bore		Bore and Stroke = 150mm×185mm
+1051	engine	TB1650L	spec THÊM	|backPress		Max back pressure = 75mBar
+1051	engine	TB1650L	spec THÊM	|oil		Total oil capacity w/filters = 160L
+1057	engine	TP1650TS	trường freq	freq	null	60
+1057	engine	TP1650TS	trường other	other	null	"S6L1D-H41"
+1057	engine	TP1650TS	công suất standby	standby	{"kW":1330,"kVA":1670}	{"kVA":1670,"kW":1330}
+1057	engine	TP1650TS	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1057	engine	TP1650TS	spec ĐỔI	|current	Rated Current = 2537	Rated Current = 2537 [A]
+1057	engine	TP1650TS	spec ĐỔI	|speed	Rated rotation speed = 1800	Engine speed Rated = 1800 RPM
+1057	engine	TP1650TS	spec ĐỔI	|fuel	Fuel Consumption = 315L / h	Fuel Consumption = 315L / h [L/h]
+1057	engine	TP1650TS	spec MẤT	|excit	Exciter type = PMG	
+1057	engine	TP1650TS	spec MẤT	|ip	Degree of protection = IP23	
+1057	engine	TP1650TS	spec THÊM	open|dims		Open Type = 5000mm*2200mm*2565mm
+1057	engine	TP1650TS	spec THÊM	open|weight		Open Type = 12084 Kg
+1057	engine	TP1650TS	spec THÊM	|cyl		Cylinder /Arrangement = 12/60° V
+1057	engine	TP1650TS	spec THÊM	|bore		Bore and Stroke = 160mm ×190mm
+1057	engine	TP1650TS	spec THÊM	|exhTemp		Exhaust temperature = 418°C
+1057	engine	TP1650TS	spec THÊM	|backPress		Max back pressure = 3kPa
+1057	engine	TP1650TS	spec THÊM	|oil		Total oil capacity w/filters = 177L
+1057	engine	TP1650TS	spec THÊM	|coolant		Radiator & engine capacity = 207L
+1057	engine	TP1650TS	spec THÊM	enclosed|dims		Silent Type = 12192mm*2438mm*2896mm
+1060	engine	TX1150LS	trường freq	freq	null	60
+1060	engine	TX1150LS	trường other	other	null	"TAL-A49-D"
+1060	engine	TX1150LS	công suất standby	standby	{"kW":913,"kVA":1142}	{"kVA":1142,"kW":913}
+1060	engine	TX1150LS	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1060	engine	TX1150LS	spec ĐỔI	|current	Rated Current = 2997	Rated Current = 2997 [A]
+1060	engine	TX1150LS	spec ĐỔI	|speed	Rated rotation speed = 1800	Engine speed Rated = 1800 RPM
+1060	engine	TX1150LS	spec ĐỔI	|fuel	Fuel Consumption = 206g/kWh	Fuel Consumption = 206g/kWh [g/kWh]
+1060	engine	TX1150LS	spec MẤT	|excit	Exciter type = SHUNT	
+1060	engine	TX1150LS	spec MẤT	|ip	Degree of protection = IP23	
+1060	engine	TX1150LS	spec THÊM	open|dims		Open Type = 4475mm*1650mm*2300mm
+1060	engine	TX1150LS	spec THÊM	open|weight		Open Type = 7015 kg
+1060	engine	TX1150LS	spec THÊM	|cyl		Cylinder /Arrangement = 16 / 90°V
+1060	engine	TX1150LS	spec THÊM	|backPress		Max back pressure = 85mbar
+1060	engine	TX1150LS	spec THÊM	|oil		Total oil capacity w/filters = 102L
+1060	engine	TX1150LS	spec THÊM	|coolant		Radiator & engine capacity = 110 L
+1060	engine	TX1150LS	spec THÊM	enclosed|dims		Silent Type = 6058 mm×2438 mm×2591mm
+1060	engine	TX1150LS	spec THÊM	enclosed|weight		Silent Type = 10193 kg
+1062	engine	TX1500LS	trường freq	freq	null	60
+1062	engine	TX1500LS	trường other	other	null	"LSA50.2 L7"
+1062	engine	TX1500LS	công suất standby	standby	{"kW":1208,"kVA":1510}	{"kVA":1510,"kW":1208}
+1062	engine	TX1500LS	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1062	engine	TX1500LS	spec ĐỔI	|current	Rated Current = 2294	Rated Current = 2294 [A]
+1062	engine	TX1500LS	spec ĐỔI	|speed	Rated rotation speed = 1800	Engine speed Rated = 1800 RPM
+1062	engine	TX1500LS	spec ĐỔI	|fuel	Fuel Consumption = 204g/kWh	Fuel Consumption = 204g/kWh [g/kWh]
+1062	engine	TX1500LS	spec MẤT	|excit	Exciter type = AREP	
+1062	engine	TX1500LS	spec MẤT	|ip	Degree of protection = IP23	
+1062	engine	TX1500LS	spec THÊM	open|dims		Open Type = 4650mm*1900mm*2500mm
+1062	engine	TX1500LS	spec THÊM	open|weight		Open Type = 7730 kg
+1062	engine	TX1500LS	spec THÊM	|cyl		Cylinder /Arrangement = 18 / 90°V
+1062	engine	TX1500LS	spec THÊM	|backPress		Max back pressure = 85mbar
+1062	engine	TX1500LS	spec THÊM	|oil		Total oil capacity w/filters = 130L
+1062	engine	TX1500LS	spec THÊM	|coolant		Radiator & engine capacity = 120 L
+1062	engine	TX1500LS	spec THÊM	enclosed|dims		Silent Type = 12192mm×2438 mm×2896mm
+1062	engine	TX1500LS	spec THÊM	enclosed|weight		Silent Type = 14680 kg
+1063	engine	TP880T	trường freq	freq	null	50
+1063	engine	TP880T	trường other	other	null	"S6L1D-C41"
+1063	engine	TP880T	công suất standby	standby	{"kW":704,"kVA":880}	{"kVA":880,"kW":704}
+1063	engine	TP880T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1063	engine	TP880T	spec ĐỔI	|current	Rated Current = 1270	Rated Current = 1270 [A]
+1063	engine	TP880T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1063	engine	TP880T	spec MẤT	|excit	Exciter type = PMG	
+1063	engine	TP880T	spec MẤT	|ip	Degree of protection = IP23	
+1063	engine	TP880T	spec THÊM	open|dims		Open Type = 4318mm*1720mm*2230mm
+1063	engine	TP880T	spec THÊM	open|weight		Open Type = 6630 Kg
+1063	engine	TP880T	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1063	engine	TP880T	spec THÊM	|bore		Bore and Stroke = 160mm ×190mm
+1063	engine	TP880T	spec THÊM	|exhTemp		Exhaust temperature = 500°C
+1063	engine	TP880T	spec THÊM	|backPress		Max back pressure = 6kPa
+1063	engine	TP880T	spec THÊM	|oil		Total oil capacity w/filters = 113.4L
+1063	engine	TP880T	spec THÊM	|coolant		Radiator & engine capacity = 120L
+1063	engine	TP880T	spec THÊM	enclosed|dims		Silent Type = 6058mm*2438mm*2591mm
+1063	engine	TP880T	spec THÊM	enclosed|weight		Silent Type = 8922 Kg
+1064	engine	TP880L	trường freq	freq	null	50
+1064	engine	TP880L	trường other	other	null	"TAL-A49-C"
+1064	engine	TP880L	công suất standby	standby	{"kW":718,"kVA":900}	{"kVA":900,"kW":718}
+1064	engine	TP880L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1064	engine	TP880L	spec ĐỔI	|current	Rated Current = 1299	Rated Current = 1299 [A]
+1064	engine	TP880L	spec MẤT	|excit	Exciter type = SHUNT	
+1064	engine	TP880L	spec MẤT	|ip	Degree of protection = IP23	
+1064	engine	TP880L	spec THÊM	open|dims		Open Type = 4300mm*1720mm*2230mm
+1064	engine	TP880L	spec THÊM	open|weight		Open Type = 5575 Kg
+1064	engine	TP880L	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1064	engine	TP880L	spec THÊM	|bore		Bore and Stroke = 160mm ×190mm
+1064	engine	TP880L	spec THÊM	|exhTemp		Exhaust temperature = 500°C
+1064	engine	TP880L	spec THÊM	|backPress		Max back pressure = 6kPa
+1064	engine	TP880L	spec THÊM	|oil		Total oil capacity w/filters = 113.4L
+1064	engine	TP880L	spec THÊM	|coolant		Radiator & engine capacity = 120L
+1064	engine	TP880L	spec THÊM	enclosed|dims		Silent Type = 6058mm*2438mm*2591mm
+1064	engine	TP880L	spec THÊM	enclosed|weight		Silent Type = 8753 Kg
+1065	engine	TP880Z	trường freq	freq	null	50
+1065	engine	TP880Z	trường other	other	null	"SMF400D"
+1065	engine	TP880Z	công suất standby	standby	{"kW":718,"kVA":900}	{"kVA":900,"kW":718}
+1065	engine	TP880Z	spec ĐỔI	|current	Rated Current = 1299	Rated Current = 1299 [A]
+1065	engine	TP880Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1065	engine	TP880Z	spec MẤT	|excit	Exciter type = PMG	
+1065	engine	TP880Z	spec MẤT	|ip	Degree of protection = IP23	
+1065	engine	TP880Z	spec THÊM	open|dims		Open Type = 4318mm*1720mm*2230mm
+1065	engine	TP880Z	spec THÊM	open|weight		Open Type = 5925 Kg
+1065	engine	TP880Z	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1065	engine	TP880Z	spec THÊM	|bore		Bore and Stroke = 160mm ×190mm
+1065	engine	TP880Z	spec THÊM	|exhTemp		Exhaust temperature = 500°C
+1065	engine	TP880Z	spec THÊM	|backPress		Max back pressure = 6kPa
+1065	engine	TP880Z	spec THÊM	|oil		Total oil capacity w/filters = 113.4L
+1065	engine	TP880Z	spec THÊM	|coolant		Radiator & engine capacity = 120L
+1065	engine	TP880Z	spec THÊM	enclosed|dims		Silent Type = 6058mm*2438mm*2591mm
+1065	engine	TP880Z	spec THÊM	enclosed|weight		Silent Type = 9103 Kg
+1066	engine	TP1100T	trường freq	freq	null	50
+1066	engine	TP1100T	trường other	other	null	"S6L1D-E41"
+1066	engine	TP1100T	công suất standby	standby	{"kW":880,"kVA":1100}	{"kVA":1100,"kW":880}
+1066	engine	TP1100T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1066	engine	TP1100T	spec ĐỔI	|current	Rated Current = 1588	Rated Current = 1588 [A]
+1066	engine	TP1100T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1066	engine	TP1100T	spec MẤT	|excit	Exciter type = PMG	
+1066	engine	TP1100T	spec MẤT	|ip	Degree of protection = IP23	
+1066	engine	TP1100T	spec THÊM	open|dims		Open Type = 4699mm*2070mm*2269mm
+1066	engine	TP1100T	spec THÊM	open|weight		Open Type = 7280 Kg
+1066	engine	TP1100T	spec THÊM	|cyl		Cylinder /Arrangement = 8/ L
+1066	engine	TP1100T	spec THÊM	|bore		Bore and Stroke = 160mm ×190mm
+1066	engine	TP1100T	spec THÊM	|exhTemp		Exhaust temperature = 465°C
+1066	engine	TP1100T	spec THÊM	|backPress		Max back pressure = 3kpa
+1066	engine	TP1100T	spec THÊM	|oil		Total oil capacity w/filters = 153L
+1066	engine	TP1100T	spec THÊM	|coolant		Radiator & engine capacity = 143 L
+1066	engine	TP1100T	spec THÊM	enclosed|dims		Silent Type = 12192mm*2438mm*2896mm
+1066	engine	TP1100T	spec THÊM	enclosed|weight		Silent Type = 14230 Kg
+1067	engine	TP1100L	trường freq	freq	null	50
+1067	engine	TP1100L	trường other	other	null	"TAL-A49-E"
+1067	engine	TP1100L	công suất standby	standby	{"kW":880,"kVA":1100}	{"kVA":1100,"kW":880}
+1067	engine	TP1100L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1067	engine	TP1100L	spec ĐỔI	|current	Rated Current = 1588	Rated Current = 1588 [A]
+1067	engine	TP1100L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1067	engine	TP1100L	spec MẤT	|excit	Exciter type = SHUNT	
+1067	engine	TP1100L	spec MẤT	|ip	Degree of protection = IP23	
+1067	engine	TP1100L	spec THÊM	open|dims		Open Type = 4560mm*2070mm*2269mm
+1067	engine	TP1100L	spec THÊM	open|weight		Open Type = 6916 Kg
+1067	engine	TP1100L	spec THÊM	|cyl		Cylinder /Arrangement = 8/ L
+1067	engine	TP1100L	spec THÊM	|bore		Bore and Stroke = 160mm ×190mm
+1067	engine	TP1100L	spec THÊM	|exhTemp		Exhaust temperature = 465°C
+1067	engine	TP1100L	spec THÊM	|backPress		Max back pressure = 3kpa
+1067	engine	TP1100L	spec THÊM	|oil		Total oil capacity w/filters = 153L
+1067	engine	TP1100L	spec THÊM	|coolant		Radiator & engine capacity = 143 L
+1067	engine	TP1100L	spec THÊM	enclosed|dims		Silent Type = 12192mm*2438mm*2896mm
+1067	engine	TP1100L	spec THÊM	enclosed|weight		Silent Type = 13866 Kg
+1068	engine	TP1100Z	trường freq	freq	null	50
+1068	engine	TP1100Z	trường other	other	null	"SMF400F"
+1068	engine	TP1100Z	công suất standby	standby	{"kW":880,"kVA":1100}	{"kVA":1100,"kW":880}
+1068	engine	TP1100Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1068	engine	TP1100Z	spec ĐỔI	|current	Rated Current = 1588	Rated Current = 1588 [A]
+1068	engine	TP1100Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1068	engine	TP1100Z	spec MẤT	|excit	Exciter type = PMG	
+1068	engine	TP1100Z	spec MẤT	|ip	Degree of protection = IP23	
+1068	engine	TP1100Z	spec THÊM	open|dims		Open Type = 4675mm*2070mm*2269mm
+1068	engine	TP1100Z	spec THÊM	open|weight		Open Type = 7105 Kg
+1068	engine	TP1100Z	spec THÊM	|cyl		Cylinder /Arrangement = 8/ L
+1068	engine	TP1100Z	spec THÊM	|bore		Bore and Stroke = 160mm ×190mm
+1068	engine	TP1100Z	spec THÊM	|exhTemp		Exhaust temperature = 465°C
+1068	engine	TP1100Z	spec THÊM	|backPress		Max back pressure = 3kpa
+1068	engine	TP1100Z	spec THÊM	|oil		Total oil capacity w/filters = 153L
+1068	engine	TP1100Z	spec THÊM	|coolant		Radiator & engine capacity = 143 L
+1068	engine	TP1100Z	spec THÊM	enclosed|dims		Silent Type = 6058mm*2438mm*2591mm
+1068	engine	TP1100Z	spec THÊM	enclosed|weight		Silent Type = 10283 Kg
+1069	engine	TX1000T	trường freq	freq	null	50
+1069	engine	TX1000T	trường other	other	null	"S6L1D-D41"
+1069	engine	TX1000T	công suất standby	standby	{"kW":801,"kVA":1001}	{"kVA":1001,"kW":801}
+1069	engine	TX1000T	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1069	engine	TX1000T	spec ĐỔI	|current	Rated Current = 1445	Rated Current = 1445 [A]
+1069	engine	TX1000T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1069	engine	TX1000T	spec MẤT	|excit	Exciter type = PMG	
+1069	engine	TX1000T	spec MẤT	|ip	Degree of protection = IP23	
+1069	engine	TX1000T	spec THÊM	open|dims		Open Type = 4350mm*1650mm*2253mm
+1069	engine	TX1000T	spec THÊM	open|weight		Open Type = 7300 kg
+1069	engine	TX1000T	spec THÊM	|cyl		Cylinder /Arrangement = 16 / 90°V
+1069	engine	TX1000T	spec THÊM	|exhTemp		Exhaust temperature = 530℃
+1069	engine	TX1000T	spec THÊM	|backPress		Max back pressure = 85mbar
+1069	engine	TX1000T	spec THÊM	|oil		Total oil capacity w/filters = 102 L
+1069	engine	TX1000T	spec THÊM	|coolant		Radiator & engine capacity = 110 L
+1069	engine	TX1000T	spec THÊM	enclosed|dims		Silent Type = 6058 mm×2438 mm×2591mm
+1069	engine	TX1000T	spec THÊM	enclosed|weight		Silent Type = 10478 kg
+1070	engine	TX1000L	trường freq	freq	null	50
+1070	engine	TX1000L	trường other	other	null	"TAL-A49-D"
+1070	engine	TX1000L	công suất standby	standby	{"kW":801,"kVA":1001}	{"kVA":1001,"kW":801}
+1070	engine	TX1000L	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1070	engine	TX1000L	spec ĐỔI	|current	Rated Current = 1445	Rated Current = 1445 [A]
+1070	engine	TX1000L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1070	engine	TX1000L	spec MẤT	|excit	Exciter type = SHUNT	
+1070	engine	TX1000L	spec MẤT	|ip	Degree of protection = IP23	
+1070	engine	TX1000L	spec THÊM	open|dims		Open Type = 4380 mm×1770 mm×2100mm
+1070	engine	TX1000L	spec THÊM	open|weight		Open Type = 7000 kg
+1070	engine	TX1000L	spec THÊM	|cyl		Cylinder /Arrangement = 16 / 90°V
+1070	engine	TX1000L	spec THÊM	|exhTemp		Exhaust temperature = 530℃
+1070	engine	TX1000L	spec THÊM	|backPress		Max back pressure = 85mbar
+1070	engine	TX1000L	spec THÊM	|oil		Total oil capacity w/filters = 102 L
+1070	engine	TX1000L	spec THÊM	|coolant		Radiator & engine capacity = 110 L
+1070	engine	TX1000L	spec THÊM	enclosed|dims		Silent Type = 6058mm×2438mm×2591 mm
+1071	engine	TX1000Z	trường freq	freq	null	50
+1071	engine	TX1000Z	trường other	other	null	"SMF400E"
+1071	engine	TX1000Z	công suất standby	standby	{"kW":801,"kVA":1001}	{"kVA":1001,"kW":801}
+1071	engine	TX1000Z	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1071	engine	TX1000Z	spec ĐỔI	|current	Rated Current = 1445	Rated Current = 1445 [A]
+1071	engine	TX1000Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1071	engine	TX1000Z	spec MẤT	|excit	Exciter type = PMG	
+1071	engine	TX1000Z	spec MẤT	|ip	Degree of protection = IP23	
+1071	engine	TX1000Z	spec THÊM	open|dims		Open Type = 4350mm*1650mm*2253mm
+1071	engine	TX1000Z	spec THÊM	open|weight		Open Type = 7300 kg
+1071	engine	TX1000Z	spec THÊM	|cyl		Cylinder /Arrangement = 16 / 90°V
+1071	engine	TX1000Z	spec THÊM	|exhTemp		Exhaust temperature = 530℃
+1071	engine	TX1000Z	spec THÊM	|backPress		Max back pressure = 85mbar
+1071	engine	TX1000Z	spec THÊM	|oil		Total oil capacity w/filters = 102 L
+1071	engine	TX1000Z	spec THÊM	|coolant		Radiator & engine capacity = 110 L
+1071	engine	TX1000Z	spec THÊM	enclosed|dims		Silent Type = 6058 mm×2438 mm×2591mm
+1071	engine	TX1000Z	spec THÊM	enclosed|weight		Silent Type = 10478 kg
+1072	engine	TX1100T	trường freq	freq	null	50
+1072	engine	TX1100T	trường other	other	null	"S6L1D-E41"
+1072	engine	TX1100T	công suất standby	standby	{"kW":880,"kVA":1100}	{"kVA":1100,"kW":880}
+1072	engine	TX1100T	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1072	engine	TX1100T	spec ĐỔI	|current	Rated Current = 1588	Rated Current = 1588 [A]
+1072	engine	TX1100T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1072	engine	TX1100T	spec MẤT	|excit	Exciter type = PMG	
+1072	engine	TX1100T	spec MẤT	|ip	Degree of protection = IP23	
+1072	engine	TX1100T	spec THÊM	open|dims		Open Type = 4430mm*1682mm*2285mm
+1072	engine	TX1100T	spec THÊM	open|weight		Open Type = 7480 kg
+1072	engine	TX1100T	spec THÊM	|cyl		Cylinder /Arrangement = 16 / 90°V
+1072	engine	TX1100T	spec THÊM	|exhTemp		Exhaust temperature = 535℃
+1072	engine	TX1100T	spec THÊM	|backPress		Max back pressure = 85mbar
+1072	engine	TX1100T	spec THÊM	|oil		Total oil capacity w/filters = 102 L
+1072	engine	TX1100T	spec THÊM	|coolant		Radiator & engine capacity = 110 L
+1072	engine	TX1100T	spec THÊM	enclosed|dims		Silent Type = 6058 mm×2438 mm×2591mm
+1072	engine	TX1100T	spec THÊM	enclosed|weight		Silent Type = 10658 kg
+1073	engine	TX1100L	trường freq	freq	null	50
+1073	engine	TX1100L	trường other	other	null	"TAL-A49-E"
+1073	engine	TX1100L	công suất standby	standby	{"kW":880,"kVA":1100}	{"kVA":1100,"kW":880}
+1073	engine	TX1100L	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1073	engine	TX1100L	spec ĐỔI	|current	Rated Current = 1588	Rated Current = 1588 [A]
+1073	engine	TX1100L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1073	engine	TX1100L	spec MẤT	|excit	Exciter type = SHUNT	
+1073	engine	TX1100L	spec MẤT	|ip	Degree of protection = IP23	
+1073	engine	TX1100L	spec THÊM	open|dims		Open Type = 4300 mm×1682 mm×2285mm
+1073	engine	TX1100L	spec THÊM	open|weight		Open Type = 7150 kg
+1073	engine	TX1100L	spec THÊM	|cyl		Cylinder /Arrangement = 16 / 90°V
+1073	engine	TX1100L	spec THÊM	|exhTemp		Exhaust temperature = 535℃
+1073	engine	TX1100L	spec THÊM	|backPress		Max back pressure = 85mbar
+1073	engine	TX1100L	spec THÊM	|oil		Total oil capacity w/filters = 102 L
+1073	engine	TX1100L	spec THÊM	|coolant		Radiator & engine capacity = 110 L
+1073	engine	TX1100L	spec THÊM	enclosed|dims		Silent Type = 6058 mm *2438 mm *2591 mm
+1074	engine	TX1100Z	trường freq	freq	null	50
+1074	engine	TX1100Z	trường other	other	null	"SMF400F"
+1074	engine	TX1100Z	công suất standby	standby	{"kW":880,"kVA":1100}	{"kVA":1100,"kW":880}
+1074	engine	TX1100Z	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1074	engine	TX1100Z	spec ĐỔI	|current	Rated Current = 1588	Rated Current = 1588 [A]
+1074	engine	TX1100Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1074	engine	TX1100Z	spec MẤT	|excit	Exciter type = PMG	
+1074	engine	TX1100Z	spec MẤT	|ip	Degree of protection = IP23	
+1074	engine	TX1100Z	spec THÊM	open|dims		Open Type = 4430mm*1682mm*2285mm
+1074	engine	TX1100Z	spec THÊM	open|weight		Open Type = 7480 kg
+1074	engine	TX1100Z	spec THÊM	|cyl		Cylinder /Arrangement = 16 / 90°V
+1074	engine	TX1100Z	spec THÊM	|exhTemp		Exhaust temperature = 535℃
+1074	engine	TX1100Z	spec THÊM	|backPress		Max back pressure = 85mbar
+1074	engine	TX1100Z	spec THÊM	|oil		Total oil capacity w/filters = 102 L
+1074	engine	TX1100Z	spec THÊM	|coolant		Radiator & engine capacity = 110 L
+1074	engine	TX1100Z	spec THÊM	enclosed|dims		Silent Type = 6058 mm×2438 mm×2591mm
+1074	engine	TX1100Z	spec THÊM	enclosed|weight		Silent Type = 10658 kg
+1075	engine	TB1000T	trường freq	freq	null	50
+1075	engine	TB1000T	trường other	other	null	"S6L1D-D41"
+1075	engine	TB1000T	công suất standby	standby	{"kW":800,"kVA":1000}	{"kVA":1000,"kW":800}
+1075	engine	TB1000T	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1075	engine	TB1000T	spec ĐỔI	|current	Rated Current = 1443	Rated Current = 1443 [A]
+1075	engine	TB1000T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1075	engine	TB1000T	spec ĐỔI	|fuel	Fuel Consumption = 195.5L / h	Fuel Consumption = 195.5L / h [L / h]
+1075	engine	TB1000T	spec MẤT	|excit	Exciter type = PMG	
+1075	engine	TB1000T	spec MẤT	|ip	Degree of protection = IP23	
+1075	engine	TB1000T	spec THÊM	|cyl		Cylinder /Arrangement = 12/V
+1075	engine	TB1000T	spec THÊM	|bore		Bore and Stroke = 150mm×150mm
+1075	engine	TB1000T	spec THÊM	|backPress		Max back pressure = 75mBar
+1075	engine	TB1000T	spec THÊM	|oil		Total oil capacity w/filters = 114L
+1076	engine	TB1000L	trường freq	freq	null	50
+1076	engine	TB1000L	trường other	other	null	"TAL-A49-D"
+1076	engine	TB1000L	công suất standby	standby	{"kW":800,"kVA":1000}	{"kVA":1000,"kW":800}
+1076	engine	TB1000L	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1076	engine	TB1000L	spec ĐỔI	|current	Rated Current = 1443	Rated Current = 1443 [A]
+1076	engine	TB1000L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1076	engine	TB1000L	spec ĐỔI	|fuel	Fuel Consumption = 195.5L / h	Fuel Consumption = 195.5L / h [L / h]
+1076	engine	TB1000L	spec MẤT	|excit	Exciter type = SHUNT	
+1076	engine	TB1000L	spec MẤT	|ip	Degree of protection = IP23	
+1076	engine	TB1000L	spec THÊM	|cyl		Cylinder /Arrangement = 12/V
+1076	engine	TB1000L	spec THÊM	|bore		Bore and Stroke = 150mm×150mm
+1076	engine	TB1000L	spec THÊM	|backPress		Max back pressure = 75mBar
+1076	engine	TB1000L	spec THÊM	|oil		Total oil capacity w/filters = 114L
+1077	engine	TB1120T	trường freq	freq	null	50
+1077	engine	TB1120T	trường other	other	null	"S6L1D-E41"
+1077	engine	TB1120T	công suất standby	standby	{"kW":898,"kVA":1120}	{"kVA":1120,"kW":898}
+1077	engine	TB1120T	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1077	engine	TB1120T	spec ĐỔI	|current	Rated Current = 1617	Rated Current = 1617 [A]
+1077	engine	TB1120T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1077	engine	TB1120T	spec ĐỔI	|fuel	Fuel Consumption = 207.1L / h	Fuel Consumption = 207.1L / h [L / h]
+1077	engine	TB1120T	spec MẤT	|excit	Exciter type = PMG	
+1077	engine	TB1120T	spec MẤT	|ip	Degree of protection = IP23	
+1077	engine	TB1120T	spec THÊM	|cyl		Cylinder /Arrangement = 12/V
+1077	engine	TB1120T	spec THÊM	|bore		Bore and Stroke = 150mm×150mm
+1077	engine	TB1120T	spec THÊM	|backPress		Max back pressure = 75mBar
+1077	engine	TB1120T	spec THÊM	|oil		Total oil capacity w/filters = 114L
+1078	engine	TB1120L	trường freq	freq	null	50
+1078	engine	TB1120L	trường other	other	null	"TAL-A49-E"
+1078	engine	TB1120L	công suất standby	standby	{"kW":880,"kVA":1100}	{"kVA":1100,"kW":880}
+1078	engine	TB1120L	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1078	engine	TB1120L	spec ĐỔI	|current	Rated Current = 1588	Rated Current = 1588 [A]
+1078	engine	TB1120L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1078	engine	TB1120L	spec ĐỔI	|fuel	Fuel Consumption = 207.1L / h	Fuel Consumption = 207.1L / h [L / h]
+1078	engine	TB1120L	spec MẤT	|excit	Exciter type = SHUNT	
+1078	engine	TB1120L	spec MẤT	|ip	Degree of protection = IP23	
+1078	engine	TB1120L	spec THÊM	|cyl		Cylinder /Arrangement = 12/V
+1078	engine	TB1120L	spec THÊM	|bore		Bore and Stroke = 150mm×150mm
+1078	engine	TB1120L	spec THÊM	|backPress		Max back pressure = 75mBar
+1078	engine	TB1120L	spec THÊM	|oil		Total oil capacity w/filters = 114L
+1079	engine	TY1100Z	trường freq	freq	null	50
+1079	engine	TY1100Z	trường other	other	null	"SMF400F"
+1079	engine	TY1100Z	công suất standby	standby	{"kW":900,"kVA":1125}	{"kVA":1125,"kW":900}
+1079	engine	TY1100Z	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1079	engine	TY1100Z	spec ĐỔI	|current	Rated Current = 1624	Rated Current = 1624 [A]
+1079	engine	TY1100Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1079	engine	TY1100Z	spec MẤT	|excit	Exciter type = PMG	
+1079	engine	TY1100Z	spec MẤT	|ip	Degree of protection = IP23	
+1079	engine	TY1100Z	spec THÊM	|cyl		Cylinder /Arrangement = 12/V
+1079	engine	TY1100Z	spec THÊM	|bore		Bore and Stroke = 152mm×180 mm
+1079	engine	TY1100Z	spec THÊM	|exhTemp		Exhaust temperature = 550°C
+1079	engine	TY1100Z	spec THÊM	|backPress		Max back pressure = 10kPa
+1079	engine	TY1100Z	spec THÊM	|oil		Total oil capacity w/filters = 210L
+1079	engine	TY1100Z	spec THÊM	|coolant		Radiator & engine capacity = 740 L
+1082	engine	TP1100ZS	trường freq	freq	null	60
+1082	engine	TP1100ZS	trường other	other	null	"SMF400D"
+1082	engine	TP1100ZS	công suất standby	standby	{"kW":872,"kVA":1090}	{"kVA":1090,"kW":872}
+1082	engine	TP1100ZS	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1082	engine	TP1100ZS	spec ĐỔI	|current	Rated Current = 2861	Rated Current = 2861 [A]
+1082	engine	TP1100ZS	spec ĐỔI	|speed	Rated rotation speed = 1800	Engine speed Rated = 1800 RPM
+1082	engine	TP1100ZS	spec ĐỔI	|fuel	Fuel Consumption = 224L / h	Fuel Consumption = 224L / h [L / h]
+1082	engine	TP1100ZS	spec MẤT	|excit	Exciter type = PMG	
+1082	engine	TP1100ZS	spec MẤT	|ip	Degree of protection = IP23	
+1082	engine	TP1100ZS	spec THÊM	open|dims		Open Type = 4565mm*2070mm*2269mm
+1082	engine	TP1100ZS	spec THÊM	open|weight		Open Type = 7637 Kg
+1082	engine	TP1100ZS	spec THÊM	|cyl		Cylinder /Arrangement = 8/ L
+1082	engine	TP1100ZS	spec THÊM	|bore		Bore and Stroke = 160mm ×190mm
+1082	engine	TP1100ZS	spec THÊM	|exhTemp		Exhaust temperature = 520°C
+1082	engine	TP1100ZS	spec THÊM	|backPress		Max back pressure = 3kPa
+1082	engine	TP1100ZS	spec THÊM	|coolant		Radiator & engine capacity = 162 L
+1082	engine	TP1100ZS	spec THÊM	enclosed|dims		Silent Type = 6058mm*2438mm*2591mm
+1082	engine	TP1100ZS	spec THÊM	enclosed|weight		Silent Type = 10815 Kg
+1085	engine	TP500T	trường freq	freq	null	50
+1085	engine	TP500T	trường other	other	null	"S4L1D-G41"
+1085	engine	TP500T	công suất standby	standby	{"kW":400,"kVA":500}	{"kVA":500,"kW":400}
+1085	engine	TP500T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1085	engine	TP500T	spec ĐỔI	|current	Rated Current = 722	Rated Current = 722 [A]
+1085	engine	TP500T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1085	engine	TP500T	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1085	engine	TP500T	spec MẤT	|ip	Degree of protection = IP23	
+1085	engine	TP500T	spec THÊM	open|dims		Open Type = 3460mm*1182mm*1987mm
+1085	engine	TP500T	spec THÊM	open|weight		Open Type = 3686 Kg
+1085	engine	TP500T	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1085	engine	TP500T	spec THÊM	|exhTemp		Exhaust temperature = 550°C
+1085	engine	TP500T	spec THÊM	|backPress		Max back pressure = 6.8kPa
+1085	engine	TP500T	spec THÊM	|oil		Total oil capacity w/filters = 62L
+1085	engine	TP500T	spec THÊM	|coolant		Radiator & engine capacity = 58 L
+1085	engine	TP500T	spec THÊM	enclosed|dims		Silent Type = 5306mm*1566mm*2585mm
+1085	engine	TP500T	spec THÊM	enclosed|weight		Silent Type = 4936 Kg
+1086	engine	TP500L	trường freq	freq	null	50
+1086	engine	TP500L	trường other	other	null	"TAL-A47-B"
+1086	engine	TP500L	công suất standby	standby	{"kW":400,"kVA":500}	{"kVA":500,"kW":400}
+1086	engine	TP500L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1086	engine	TP500L	spec ĐỔI	|current	Rated Current = 722	Rated Current = 722 [A]
+1086	engine	TP500L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1086	engine	TP500L	spec MẤT	|excit	Exciter type = SHUNT	
+1086	engine	TP500L	spec MẤT	|ip	Degree of protection = IP23	
+1086	engine	TP500L	spec THÊM	open|dims		Open Type = 3439mm*1182mm*1987mm
+1086	engine	TP500L	spec THÊM	open|weight		Open Type = 3534 Kg
+1086	engine	TP500L	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1086	engine	TP500L	spec THÊM	|exhTemp		Exhaust temperature = 550°C
+1086	engine	TP500L	spec THÊM	|backPress		Max back pressure = 6.8kPa
+1086	engine	TP500L	spec THÊM	|oil		Total oil capacity w/filters = 62L
+1086	engine	TP500L	spec THÊM	|coolant		Radiator & engine capacity = 58 L
+1086	engine	TP500L	spec THÊM	enclosed|dims		Silent Type = 5306mm*1566mm*2585mm
+1086	engine	TP500L	spec THÊM	enclosed|weight		Silent Type = 4784 Kg
+1087	engine	TP500Z	trường freq	freq	null	50
+1087	engine	TP500Z	trường other	other	null	"SMF355B"
+1087	engine	TP500Z	công suất standby	standby	{"kW":400,"kVA":500}	{"kVA":500,"kW":400}
+1087	engine	TP500Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1087	engine	TP500Z	spec ĐỔI	|current	Rated Current = 722	Rated Current = 722 [A]
+1087	engine	TP500Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1087	engine	TP500Z	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1087	engine	TP500Z	spec MẤT	|ip	Degree of protection = IP23	
+1087	engine	TP500Z	spec THÊM	open|dims		Open Type = 3460mm*1182mm*1987mm
+1087	engine	TP500Z	spec THÊM	open|weight		Open Type = 3693 Kg
+1087	engine	TP500Z	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1087	engine	TP500Z	spec THÊM	|exhTemp		Exhaust temperature = 550°C
+1087	engine	TP500Z	spec THÊM	|backPress		Max back pressure = 6.8kPa
+1087	engine	TP500Z	spec THÊM	|oil		Total oil capacity w/filters = 62L
+1087	engine	TP500Z	spec THÊM	|coolant		Radiator & engine capacity = 58 L
+1087	engine	TP500Z	spec THÊM	enclosed|dims		Silent Type = 5306mm*1566mm*2585mm
+1087	engine	TP500Z	spec THÊM	enclosed|weight		Silent Type = 4943 Kg
+1089	engine	TP550L	trường freq	freq	null	50
+1089	engine	TP550L	trường other	other	null	"TAL-A47-C"
+1089	engine	TP550L	công suất standby	standby	{"kW":440,"kVA":550}	{"kVA":550,"kW":440}
+1089	engine	TP550L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1089	engine	TP550L	spec ĐỔI	|current	Rated Current = 794	Rated Current = 794 [A]
+1089	engine	TP550L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1089	engine	TP550L	spec MẤT	|excit	Exciter type = SHUNT	
+1089	engine	TP550L	spec MẤT	|ip	Degree of protection = IP23	
+1089	engine	TP550L	spec THÊM	open|dims		Open Type = 3439mm*1182mm*1987mm
+1089	engine	TP550L	spec THÊM	open|weight		Open Type = 3750 Kg
+1089	engine	TP550L	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1089	engine	TP550L	spec THÊM	|exhTemp		Exhaust temperature = 550°C
+1089	engine	TP550L	spec THÊM	|backPress		Max back pressure = 6.8kPa
+1089	engine	TP550L	spec THÊM	|oil		Total oil capacity w/filters = 62L
+1089	engine	TP550L	spec THÊM	|coolant		Radiator & engine capacity = 58 L
+1089	engine	TP550L	spec THÊM	enclosed|dims		Silent Type = 5306mm*1566mm*2585mm
+1089	engine	TP550L	spec THÊM	enclosed|weight		Silent Type = 5000 Kg
+1090	engine	TP550Z	trường freq	freq	null	50
+1090	engine	TP550Z	trường other	other	null	"SMF355C"
+1090	engine	TP550Z	công suất standby	standby	{"kW":440,"kVA":550}	{"kVA":550,"kW":440}
+1090	engine	TP550Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1090	engine	TP550Z	spec ĐỔI	|current	Rated Current = 794	Rated Current = 794 [A]
+1090	engine	TP550Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1090	engine	TP550Z	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1090	engine	TP550Z	spec MẤT	|ip	Degree of protection = IP23	
+1090	engine	TP550Z	spec THÊM	open|dims		Open Type = 3460mm*1182mm*1987mm
+1090	engine	TP550Z	spec THÊM	open|weight		Open Type = 3743 Kg
+1090	engine	TP550Z	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1090	engine	TP550Z	spec THÊM	|exhTemp		Exhaust temperature = 550°C
+1090	engine	TP550Z	spec THÊM	|backPress		Max back pressure = 6.8kPa
+1090	engine	TP550Z	spec THÊM	|oil		Total oil capacity w/filters = 62L
+1090	engine	TP550Z	spec THÊM	|coolant		Radiator & engine capacity = 58 L
+1090	engine	TP550Z	spec THÊM	enclosed|dims		Silent Type = 5306mm*1566mm*2585mm
+1090	engine	TP550Z	spec THÊM	enclosed|weight		Silent Type = 4993 Kg
+1091	engine	TP660L	trường freq	freq	null	50
+1091	engine	TP660L	trường other	other	null	"TAL-A47-E"
+1091	engine	TP660L	công suất standby	standby	{"kW":520,"kVA":650}	{"kVA":650,"kW":520}
+1091	engine	TP660L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1091	engine	TP660L	spec ĐỔI	|current	Rated Current = 939	Rated Current = 939 [A]
+1091	engine	TP660L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1091	engine	TP660L	spec MẤT	|excit	Exciter type = SHUNT	
+1091	engine	TP660L	spec MẤT	|ip	Degree of protection = IP23	
+1091	engine	TP660L	spec THÊM	open|dims		Open Type = 3465mm*1536mm*1958mm
+1091	engine	TP660L	spec THÊM	open|weight		Open Type = 3894 Kg
+1091	engine	TP660L	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1091	engine	TP660L	spec THÊM	|exhTemp		Exhaust temperature = 565°C
+1091	engine	TP660L	spec THÊM	|backPress		Max back pressure = 6.9kPa
+1091	engine	TP660L	spec THÊM	|oil		Total oil capacity w/filters = 62L
+1091	engine	TP660L	spec THÊM	|coolant		Radiator & engine capacity = 61 L
+1091	engine	TP660L	spec THÊM	enclosed|dims		Silent Type = 5306mm*1706mm*2935mm
+1091	engine	TP660L	spec THÊM	enclosed|weight		Silent Type = 5189 Kg
+1092	engine	TP660T	trường freq	freq	null	50
+1092	engine	TP660T	trường other	other	null	"S5L1D-E41"
+1092	engine	TP660T	công suất standby	standby	{"kW":520,"kVA":650}	{"kVA":650,"kW":520}
+1092	engine	TP660T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1092	engine	TP660T	spec ĐỔI	|current	Rated Current = 939	Rated Current = 939 [A]
+1092	engine	TP660T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1092	engine	TP660T	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1092	engine	TP660T	spec MẤT	|ip	Degree of protection = IP23	
+1092	engine	TP660T	spec THÊM	open|dims		Open Type = 3465mm*1548mm*1980mm
+1092	engine	TP660T	spec THÊM	open|weight		Open Type = 4004 Kg
+1092	engine	TP660T	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1092	engine	TP660T	spec THÊM	|exhTemp		Exhaust temperature = 565°C
+1092	engine	TP660T	spec THÊM	|backPress		Max back pressure = 6.9kPa
+1092	engine	TP660T	spec THÊM	|oil		Total oil capacity w/filters = 62L
+1092	engine	TP660T	spec THÊM	|coolant		Radiator & engine capacity = 61 L
+1092	engine	TP660T	spec THÊM	enclosed|dims		Silent Type = 5306mm*1706mm*2935mm
+1092	engine	TP660T	spec THÊM	enclosed|weight		Silent Type = 5299 Kg
+1093	engine	TP660Z	trường freq	freq	null	50
+1093	engine	TP660Z	trường other	other	null	"SMF355D"
+1093	engine	TP660Z	công suất standby	standby	{"kW":520,"kVA":650}	{"kVA":650,"kW":520}
+1093	engine	TP660Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1093	engine	TP660Z	spec ĐỔI	|current	Rated Current = 939	Rated Current = 939 [A]
+1093	engine	TP660Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1093	engine	TP660Z	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1093	engine	TP660Z	spec MẤT	|ip	Degree of protection = IP23	
+1093	engine	TP660Z	spec THÊM	open|dims		Open Type = 3465mm*1536mm*1957mm
+1093	engine	TP660Z	spec THÊM	open|weight		Open Type = 4025 Kg
+1093	engine	TP660Z	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1093	engine	TP660Z	spec THÊM	|exhTemp		Exhaust temperature = 565°C
+1093	engine	TP660Z	spec THÊM	|backPress		Max back pressure = 6.9kPa
+1093	engine	TP660Z	spec THÊM	|oil		Total oil capacity w/filters = 62L
+1093	engine	TP660Z	spec THÊM	|coolant		Radiator & engine capacity = 61 L
+1093	engine	TP660Z	spec THÊM	enclosed|dims		Silent Type = 6058mm*2438mm*2591mm
+1093	engine	TP660Z	spec THÊM	enclosed|weight		Silent Type = 7203 Kg
+1095	engine	TP700T	trường freq	freq	null	50
+1095	engine	TP700T	trường other	other	null	"S5L1D-F4"
+1095	engine	TP700T	công suất standby	standby	{"kW":560,"kVA":700}	{"kVA":700,"kW":560}
+1095	engine	TP700T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1095	engine	TP700T	spec ĐỔI	|current	Rated Current = 1011	Rated Current = 1011 [A]
+1095	engine	TP700T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1095	engine	TP700T	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1095	engine	TP700T	spec MẤT	|ip	Degree of protection = IP23	
+1095	engine	TP700T	spec THÊM	open|dims		Open Type = 3505mm*1548mm*1980mm
+1095	engine	TP700T	spec THÊM	open|weight		Open Type = 4160 Kg
+1095	engine	TP700T	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1095	engine	TP700T	spec THÊM	|exhTemp		Exhaust temperature = 553°C
+1095	engine	TP700T	spec THÊM	|backPress		Max back pressure = 6.9kPa
+1095	engine	TP700T	spec THÊM	|oil		Total oil capacity w/filters = 62L
+1095	engine	TP700T	spec THÊM	|coolant		Radiator & engine capacity = 61 L
+1095	engine	TP700T	spec THÊM	enclosed|dims		Silent Type = 5306mm*1706mm*2935mm
+1095	engine	TP700T	spec THÊM	enclosed|weight		Silent Type = 5455 Kg
+1096	engine	TP700Z	trường freq	freq	null	50
+1096	engine	TP700Z	trường other	other	null	"SMF355E"
+1096	engine	TP700Z	công suất standby	standby	{"kW":560,"kVA":700}	{"kVA":700,"kW":560}
+1096	engine	TP700Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1096	engine	TP700Z	spec ĐỔI	|current	Rated Current = 1011	Rated Current = 1011 [A]
+1096	engine	TP700Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1096	engine	TP700Z	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1096	engine	TP700Z	spec MẤT	|ip	Degree of protection = IP23	
+1096	engine	TP700Z	spec THÊM	open|dims		Open Type = 3505mm*1548mm*1975mm
+1096	engine	TP700Z	spec THÊM	open|weight		Open Type = 4239 Kg
+1096	engine	TP700Z	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1096	engine	TP700Z	spec THÊM	|exhTemp		Exhaust temperature = 553°C
+1096	engine	TP700Z	spec THÊM	|backPress		Max back pressure = 6.9kPa
+1096	engine	TP700Z	spec THÊM	|oil		Total oil capacity w/filters = 62L
+1096	engine	TP700Z	spec THÊM	|coolant		Radiator & engine capacity = 61 L
+1096	engine	TP700Z	spec THÊM	enclosed|dims		Silent Type = 6058mm*2438mm*2591mm
+1096	engine	TP700Z	spec THÊM	enclosed|weight		Silent Type = 7417 Kg
+1097	engine	TY825Z-1	trường freq	freq	null	50
+1097	engine	TY825Z-1	trường other	other	null	"SMF400C"
+1097	engine	TY825Z-1	công suất standby	standby	{"kW":660,"kVA":825}	{"kVA":825,"kW":660}
+1097	engine	TY825Z-1	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1097	engine	TY825Z-1	spec ĐỔI	|current	Rated Current = 1191	Rated Current = 1191 [A]
+1097	engine	TY825Z-1	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1097	engine	TY825Z-1	spec ĐỔI	|fuel	Fuel Consumption = 172.5L / h	Fuel Consumption = 172.5L / h [L / h]
+1097	engine	TY825Z-1	spec MẤT	|excit	Exciter type = PMG	
+1097	engine	TY825Z-1	spec MẤT	|ip	Degree of protection = IP23	
+1097	engine	TY825Z-1	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1097	engine	TY825Z-1	spec THÊM	|bore		Bore and Stroke = 200mm×210mm
+1097	engine	TY825Z-1	spec THÊM	|exhTemp		Exhaust temperature = 550°C
+1097	engine	TY825Z-1	spec THÊM	|backPress		Max back pressure = 10kPa
+1097	engine	TY825Z-1	spec THÊM	|oil		Total oil capacity w/filters = 160L
+1097	engine	TY825Z-1	spec THÊM	|coolant		Radiator & engine capacity = 230 L
+1098	engine	TB550T	trường freq	freq	null	50
+1098	engine	TB550T	trường other	other	null	"S5L1D-D41"
+1098	engine	TB550T	công suất standby	standby	{"kW":440,"kVA":550}	{"kVA":550,"kW":440}
+1098	engine	TB550T	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1098	engine	TB550T	spec ĐỔI	|current	Rated Current = 794	Rated Current = 794 [A]
+1098	engine	TB550T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1098	engine	TB550T	spec ĐỔI	|fuel	Fuel Consumption = 109.5L / h	Fuel Consumption = 109.5L / h [L / h]
+1098	engine	TB550T	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1098	engine	TB550T	spec MẤT	|ip	Degree of protection = IP23	
+1098	engine	TB550T	spec THÊM	|cyl		Cylinder /Arrangement = 6/L
+1098	engine	TB550T	spec THÊM	|bore		Bore and Stroke = 127mm×165mm
+1098	engine	TB550T	spec THÊM	|backPress		Max back pressure = 120mBar
+1098	engine	TB550T	spec THÊM	|oil		Total oil capacity w/filters = 38L
+1099	engine	TB550L	trường freq	freq	null	50
+1099	engine	TB550L	trường other	other	null	"TAL-A473-C"
+1099	engine	TB550L	công suất standby	standby	{"kW":440,"kVA":550}	{"kVA":550,"kW":440}
+1099	engine	TB550L	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1099	engine	TB550L	spec ĐỔI	|current	Rated Current = 794	Rated Current = 794 [A]
+1099	engine	TB550L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1099	engine	TB550L	spec ĐỔI	|fuel	Fuel Consumption = 109.5L / h	Fuel Consumption = 109.5L / h [L / h]
+1099	engine	TB550L	spec MẤT	|excit	Exciter type = SHUNT	
+1099	engine	TB550L	spec MẤT	|ip	Degree of protection = IP23	
+1099	engine	TB550L	spec THÊM	|cyl		Cylinder /Arrangement = 6/L
+1099	engine	TB550L	spec THÊM	|bore		Bore and Stroke = 127mm×165mm
+1099	engine	TB550L	spec THÊM	|backPress		Max back pressure = 120mBar
+1099	engine	TB550L	spec THÊM	|oil		Total oil capacity w/filters = 38L
+1100	engine	TP275T	trường freq	freq	null	50
+1100	engine	TP275T	trường other	other	null	"UCDI 274K"
+1100	engine	TP275T	công suất standby	standby	{"kW":220,"kVA":275}	{"kVA":275,"kW":220}
+1100	engine	TP275T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1100	engine	TP275T	spec ĐỔI	|current	Rated Current = 397	Rated Current = 397 [A]
+1100	engine	TP275T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1100	engine	TP275T	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1100	engine	TP275T	spec MẤT	|ip	Degree of protection = IP23	
+1100	engine	TP275T	spec THÊM	open|dims		Open Type = 2830mm*1120mm*1660mm
+1100	engine	TP275T	spec THÊM	open|weight		Open Type = 1992 Kg
+1100	engine	TP275T	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1100	engine	TP275T	spec THÊM	|exhTemp		Exhaust temperature = 511°C
+1100	engine	TP275T	spec THÊM	|backPress		Max back pressure = 15kPa
+1100	engine	TP275T	spec THÊM	|coolant		Radiator & engine capacity = 25 L
+1100	engine	TP275T	spec THÊM	enclosed|dims		Silent Type = 3686mm*1256mm*2068mm
+1100	engine	TP275T	spec THÊM	enclosed|weight		Silent Type = 2649 Kg
+1101	engine	TP275L	trường freq	freq	null	50
+1101	engine	TP275L	trường other	other	null	"TAL-A46-D"
+1101	engine	TP275L	công suất standby	standby	{"kW":220,"kVA":275}	{"kVA":275,"kW":220}
+1101	engine	TP275L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1101	engine	TP275L	spec ĐỔI	|current	Rated Current = 397	Rated Current = 397 [A]
+1101	engine	TP275L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1101	engine	TP275L	spec MẤT	|excit	Exciter type = SHUNT	
+1101	engine	TP275L	spec MẤT	|ip	Degree of protection = IP23	
+1101	engine	TP275L	spec THÊM	open|dims		Open Type = 2650mm*1187mm*1755mm
+1101	engine	TP275L	spec THÊM	open|weight		Open Type = 1908 Kg
+1101	engine	TP275L	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1101	engine	TP275L	spec THÊM	|exhTemp		Exhaust temperature = 511°C
+1101	engine	TP275L	spec THÊM	|backPress		Max back pressure = 15kPa
+1101	engine	TP275L	spec THÊM	|coolant		Radiator & engine capacity = 25 L
+1101	engine	TP275L	spec THÊM	enclosed|dims		Silent Type = 3686mm*1256mm*2068mm
+1101	engine	TP275L	spec THÊM	enclosed|weight		Silent Type = 2565 Kg
+1102	engine	TP275Z	trường freq	freq	null	50
+1102	engine	TP275Z	trường other	other	null	"SMF270J"
+1102	engine	TP275Z	công suất standby	standby	{"kW":220,"kVA":275}	{"kVA":275,"kW":220}
+1102	engine	TP275Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1102	engine	TP275Z	spec ĐỔI	|current	Rated Current = 397	Rated Current = 397 [A]
+1102	engine	TP275Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1102	engine	TP275Z	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1102	engine	TP275Z	spec MẤT	|ip	Degree of protection = IP23	
+1102	engine	TP275Z	spec THÊM	open|dims		Open Type = 2650mm*1187mm*1755mm
+1102	engine	TP275Z	spec THÊM	open|weight		Open Type = 1885 Kg
+1102	engine	TP275Z	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1102	engine	TP275Z	spec THÊM	|exhTemp		Exhaust temperature = 511°C
+1102	engine	TP275Z	spec THÊM	|backPress		Max back pressure = 15kPa
+1102	engine	TP275Z	spec THÊM	|coolant		Radiator & engine capacity = 25 L
+1102	engine	TP275Z	spec THÊM	enclosed|dims		Silent Type = 3686mm*1256mm*2068mm
+1102	engine	TP275Z	spec THÊM	enclosed|weight		Silent Type = 2542 Kg
+1103	engine	TP385T	trường freq	freq	null	50
+1103	engine	TP385T	trường other	other	null	"S4L1D-E41"
+1103	engine	TP385T	công suất standby	standby	{"kW":307,"kVA":384}	{"kVA":384,"kW":307}
+1103	engine	TP385T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1103	engine	TP385T	spec ĐỔI	|current	Rated Current = 555	Rated Current = 555 [A]
+1103	engine	TP385T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1103	engine	TP385T	spec MẤT	|fuel	Fuel Consumption = 78.4L / h	
+1103	engine	TP385T	spec MẤT	|fuel75	Fuel consumption75% (of the Prime Power) = 79.2L	
+1103	engine	TP385T	spec MẤT	|fuel50	Fuel consumption50% (of the Prime Power) = 82.1L	
+1103	engine	TP385T	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1103	engine	TP385T	spec MẤT	|ip	Degree of protection = IP23	
+1103	engine	TP385T	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1103	engine	TP385T	spec THÊM	|exhTemp		Exhaust temperature = 557.5°C
+1103	engine	TP385T	spec THÊM	|backPress		Max back pressure = 10.0kPa
+1103	engine	TP385T	spec THÊM	|coolant		Radiator & engine capacity = 35.8 L
+1104	engine	TP385L	trường freq	freq	null	50
+1104	engine	TP385L	trường other	other	null	"TAL-A46-H"
+1104	engine	TP385L	công suất standby	standby	{"kW":307,"kVA":384}	{"kVA":384,"kW":307}
+1104	engine	TP385L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1104	engine	TP385L	spec ĐỔI	|current	Rated Current = 555	Rated Current = 555 [A]
+1104	engine	TP385L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1104	engine	TP385L	spec MẤT	|fuel	Fuel Consumption = 78.4L / h	
+1104	engine	TP385L	spec MẤT	|fuel75	Fuel consumption75% (of the Prime Power) = 79.2L	
+1104	engine	TP385L	spec MẤT	|fuel50	Fuel consumption50% (of the Prime Power) = 82.1L	
+1104	engine	TP385L	spec MẤT	|excit	Exciter type = SHUNT	
+1104	engine	TP385L	spec MẤT	|ip	Degree of protection = IP23	
+1104	engine	TP385L	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1104	engine	TP385L	spec THÊM	|exhTemp		Exhaust temperature = 557.5°C
+1104	engine	TP385L	spec THÊM	|backPress		Max back pressure = 10.0kPa
+1104	engine	TP385L	spec THÊM	|coolant		Radiator & engine capacity = 35.8 L
+1105	engine	TP385Z	trường freq	freq	null	50
+1105	engine	TP385Z	trường other	other	null	"SMF315E"
+1105	engine	TP385Z	công suất standby	standby	{"kW":307,"kVA":384}	{"kVA":384,"kW":307}
+1105	engine	TP385Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1105	engine	TP385Z	spec ĐỔI	|current	Rated Current = 555	Rated Current = 555 [A]
+1105	engine	TP385Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1105	engine	TP385Z	spec MẤT	|fuel	Fuel Consumption = 78.4 [Litre/hour]	
+1105	engine	TP385Z	spec MẤT	|fuel75	Fuel consumption75% (of the Prime Power) = 79.2L	
+1105	engine	TP385Z	spec MẤT	|fuel50	Fuel consumption50% (of the Prime Power) = 82.1L	
+1105	engine	TP385Z	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1105	engine	TP385Z	spec MẤT	|ip	Degree of protection = IP23	
+1105	engine	TP385Z	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1105	engine	TP385Z	spec THÊM	|exhTemp		Exhaust temperature = 557.5°C
+1105	engine	TP385Z	spec THÊM	|backPress		Max back pressure = 10.0kPa
+1105	engine	TP385Z	spec THÊM	|coolant		Radiator & engine capacity = 35.8 L
+1106	engine	TY275Z	trường freq	freq	null	50
+1106	engine	TY275Z	trường other	other	null	"SMF270J"
+1106	engine	TY275Z	công suất standby	standby	{"kW":220,"kVA":275}	{"kVA":275,"kW":220}
+1106	engine	TY275Z	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1106	engine	TY275Z	spec ĐỔI	|current	Rated Current = 397	Rated Current = 397 [A]
+1106	engine	TY275Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1106	engine	TY275Z	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1106	engine	TY275Z	spec MẤT	|ip	Degree of protection = IP23	
+1106	engine	TY275Z	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1106	engine	TY275Z	spec THÊM	|bore		Bore and Stroke = 123mm×145 mm
+1106	engine	TY275Z	spec THÊM	|exhTemp		Exhaust temperature = 580°C
+1106	engine	TY275Z	spec THÊM	|backPress		Max back pressure = 10kPa
+1106	engine	TY275Z	spec THÊM	|oil		Total oil capacity w/filters = 28L
+1106	engine	TY275Z	spec THÊM	|coolant		Radiator & engine capacity = 65 L
+1107	engine	TB275T	trường freq	freq	null	50
+1107	engine	TB275T	trường other	other	null	"UCDI 274K"
+1107	engine	TB275T	công suất standby	standby	{"kW":220,"kVA":275}	{"kVA":275,"kW":220}
+1107	engine	TB275T	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1107	engine	TB275T	spec ĐỔI	|current	Rated Current = 397	Rated Current = 397 [A]
+1107	engine	TB275T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1107	engine	TB275T	spec ĐỔI	|fuel	Fuel Consumption = 56.9L / h	Fuel Consumption = 56.9L / h [L / h]
+1107	engine	TB275T	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1107	engine	TB275T	spec MẤT	|ip	Degree of protection = IP23	
+1107	engine	TB275T	spec THÊM	|cyl		Cylinder /Arrangement = 6/L
+1107	engine	TB275T	spec THÊM	|bore		Bore and Stroke = 126mm×130mm
+1107	engine	TB275T	spec THÊM	|backPress		Max back pressure = 60mBar
+1107	engine	TB275T	spec THÊM	|oil		Total oil capacity w/filters = 30L
+1108	engine	TB275L	trường freq	freq	null	50
+1108	engine	TB275L	trường other	other	null	"TAL-A46-D"
+1108	engine	TB275L	công suất standby	standby	{"kW":220,"kVA":275}	{"kVA":275,"kW":220}
+1108	engine	TB275L	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1108	engine	TB275L	spec ĐỔI	|current	Rated Current = 397	Rated Current = 397 [A]
+1108	engine	TB275L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1108	engine	TB275L	spec ĐỔI	|fuel	Fuel Consumption = 56.9L / h	Fuel Consumption = 56.9L / h [L / h]
+1108	engine	TB275L	spec MẤT	|excit	Exciter type = SHUNT	
+1108	engine	TB275L	spec MẤT	|ip	Degree of protection = IP23	
+1108	engine	TB275L	spec THÊM	|cyl		Cylinder /Arrangement = 6/L
+1108	engine	TB275L	spec THÊM	|bore		Bore and Stroke = 126mm×130mm
+1108	engine	TB275L	spec THÊM	|backPress		Max back pressure = 60mBar
+1108	engine	TB275L	spec THÊM	|oil		Total oil capacity w/filters = 30L
+1111	engine	TP385ZS	trường freq	freq	null	60
+1111	engine	TP385ZS	trường other	other	null	"SMF315C"
+1111	engine	TP385ZS	công suất standby	standby	{"kW":310,"kVA":390}	{"kVA":390,"kW":310}
+1111	engine	TP385ZS	spec ĐỔI	|elecv	Starter Voltage = 24	Starter Voltage = 24 [V]
+1111	engine	TP385ZS	spec ĐỔI	|current	Rated Current = 1024	Rated Current = 1024 [A]
+1111	engine	TP385ZS	spec ĐỔI	|speed	Rated rotation speed = 1800	Engine speed Rated = 1800 RPM
+1111	engine	TP385ZS	spec ĐỔI	|fuel	Fuel Consumption = 77.1L / h	Fuel Consumption = 77.1L / h [L / h]
+1111	engine	TP385ZS	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1111	engine	TP385ZS	spec MẤT	|ip	Degree of protection = IP23	
+1111	engine	TP385ZS	spec THÊM	open|dims		Open Type = 2923mm*1187mm*1703mm
+1111	engine	TP385ZS	spec THÊM	open|weight		Open Type = 2800 Kg
+1111	engine	TP385ZS	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1111	engine	TP385ZS	spec THÊM	|exhTemp		Exhaust temperature = 512°C
+1111	engine	TP385ZS	spec THÊM	|backPress		Max back pressure = 10kPa
+1111	engine	TP385ZS	spec THÊM	|oil		Total oil capacity w/filters = 41L
+1111	engine	TP385ZS	spec THÊM	|coolant		Radiator & engine capacity = 33.2 L
+1111	engine	TP385ZS	spec THÊM	enclosed|dims		Silent Type = 4556mm*1406mm*2250mm
+1111	engine	TP385ZS	spec THÊM	enclosed|weight		Silent Type = 3875 Kg
+1114	engine	TP165T	trường freq	freq	null	50
+1114	engine	TP165T	trường other	other	null	"UCI 274F"
+1114	engine	TP165T	công suất standby	standby	{"kW":132,"kVA":165}	{"kVA":165,"kW":132}
+1114	engine	TP165T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1114	engine	TP165T	spec ĐỔI	|current	Rated Current = 239	Rated Current = 239 [A]
+1114	engine	TP165T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1114	engine	TP165T	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1114	engine	TP165T	spec MẤT	|ip	Degree of protection = IP23	
+1114	engine	TP165T	spec THÊM	open|dims		Open Type = 2481mm*1004mm*1534mm
+1114	engine	TP165T	spec THÊM	open|weight		Open Type = 1492 Kg
+1114	engine	TP165T	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1114	engine	TP165T	spec THÊM	|exhTemp		Exhaust temperature = 484°C
+1114	engine	TP165T	spec THÊM	|backPress		Max back pressure = 6kPa
+1114	engine	TP165T	spec THÊM	|oil		Total oil capacity w/filters = 16.5 L
+1114	engine	TP165T	spec THÊM	|coolant		Radiator & engine capacity = 21L
+1114	engine	TP165T	spec THÊM	enclosed|dims		Silent Type = 3436mm*1106mm*1968mm
+1114	engine	TP165T	spec THÊM	enclosed|weight		Silent Type = 2071 Kg
+1115	engine	TP165L	trường freq	freq	null	50
+1115	engine	TP165L	trường other	other	null	"TAL-A44-J"
+1115	engine	TP165L	công suất standby	standby	{"kW":132,"kVA":165}	{"kVA":165,"kW":132}
+1115	engine	TP165L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1115	engine	TP165L	spec ĐỔI	|current	Rated Current = 239	Rated Current = 239 [A]
+1115	engine	TP165L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1115	engine	TP165L	spec MẤT	|excit	Exciter type = SHUNT	
+1115	engine	TP165L	spec MẤT	|ip	Degree of protection = IP23	
+1115	engine	TP165L	spec THÊM	open|dims		Open Type = 2481mm*1004mm*1534mm
+1115	engine	TP165L	spec THÊM	open|weight		Open Type = 1610 Kg
+1115	engine	TP165L	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1115	engine	TP165L	spec THÊM	|exhTemp		Exhaust temperature = 484°C
+1115	engine	TP165L	spec THÊM	|backPress		Max back pressure = 6kPa
+1115	engine	TP165L	spec THÊM	|oil		Total oil capacity w/filters = 16.5 L
+1115	engine	TP165L	spec THÊM	|coolant		Radiator & engine capacity = 21L
+1115	engine	TP165L	spec THÊM	enclosed|dims		Silent Type = 3436mm*1106mm*1968mm
+1115	engine	TP165L	spec THÊM	enclosed|weight		Silent Type = 2189 Kg
+1116	engine	TP165Z	trường freq	freq	null	50
+1116	engine	TP165Z	trường other	other	null	"SMF270ES"
+1116	engine	TP165Z	công suất standby	standby	{"kW":129,"kVA":161}	{"kVA":161,"kW":129}
+1116	engine	TP165Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1116	engine	TP165Z	spec ĐỔI	|current	Rated Current = 233	Rated Current = 233 [A]
+1116	engine	TP165Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1116	engine	TP165Z	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1116	engine	TP165Z	spec MẤT	|ip	Degree of protection = IP23	
+1116	engine	TP165Z	spec THÊM	open|dims		Open Type = 2481mm*1004mm*1534mm
+1116	engine	TP165Z	spec THÊM	open|weight		Open Type = 1610 Kg
+1116	engine	TP165Z	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1116	engine	TP165Z	spec THÊM	|exhTemp		Exhaust temperature = 484°C
+1116	engine	TP165Z	spec THÊM	|backPress		Max back pressure = 6kPa
+1116	engine	TP165Z	spec THÊM	|oil		Total oil capacity w/filters = 16.5 L
+1116	engine	TP165Z	spec THÊM	|coolant		Radiator & engine capacity = 21L
+1116	engine	TP165Z	spec THÊM	enclosed|dims		Silent Type = 3436mm*1106mm*1968mm
+1116	engine	TP165Z	spec THÊM	enclosed|weight		Silent Type = 2189 Kg
+1123	engine	TB110T	trường freq	freq	null	50
+1123	engine	TB110T	trường other	other	null	"UCI 274C"
+1123	engine	TB110T	công suất standby	standby	{"kW":88,"kVA":110}	{"kVA":110,"kW":88}
+1123	engine	TB110T	spec ĐỔI	|elecv	Starter Voltage = 12	Starter Voltage = 12 [V]
+1123	engine	TB110T	spec ĐỔI	|current	Rated Current = 159	Rated Current = 159 [A]
+1123	engine	TB110T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1123	engine	TB110T	spec ĐỔI	|fuel	Fuel Consumption = 21.3L / h	Fuel Consumption = 21.3L / h [L / h]
+1123	engine	TB110T	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1123	engine	TB110T	spec MẤT	|ip	Degree of protection = IP23	
+1123	engine	TB110T	spec THÊM	|cyl		Cylinder /Arrangement = 4/L
+1123	engine	TB110T	spec THÊM	|bore		Bore and Stroke = 105mm×118mm
+1123	engine	TB110T	spec THÊM	|backPress		Max back pressure = 50mBar
+1123	engine	TB110T	spec THÊM	|oil		Total oil capacity w/filters = 15L
+1124	engine	TB110L	trường freq	freq	null	50
+1124	engine	TB110L	trường other	other	null	"TAL-A44-D"
+1124	engine	TB110L	công suất standby	standby	{"kW":88,"kVA":110}	{"kVA":110,"kW":88}
+1124	engine	TB110L	spec ĐỔI	|elecv	Starter Voltage = 12	Starter Voltage = 12 [V]
+1124	engine	TB110L	spec ĐỔI	|current	Rated Current = 159	Rated Current = 159 [A]
+1124	engine	TB110L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1124	engine	TB110L	spec ĐỔI	|fuel	Fuel Consumption = 21.3L / h	Fuel Consumption = 21.3L / h [L / h]
+1124	engine	TB110L	spec MẤT	|excit	Exciter type = SHUNT	
+1124	engine	TB110L	spec MẤT	|ip	Degree of protection = IP23	
+1124	engine	TB110L	spec THÊM	|cyl		Cylinder /Arrangement = 4/L
+1124	engine	TB110L	spec THÊM	|bore		Bore and Stroke = 105mm×118mm
+1124	engine	TB110L	spec THÊM	|backPress		Max back pressure = 50mBar
+1124	engine	TB110L	spec THÊM	|oil		Total oil capacity w/filters = 15L
+1132	engine	TP22T	trường freq	freq	null	50
+1132	engine	TP22T	trường other	other	null	"S0L2-G1"
+1132	engine	TP22T	công suất standby	standby	{"kW":18,"kVA":22}	{"kVA":22,"kW":18}
+1132	engine	TP22T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1132	engine	TP22T	spec ĐỔI	|current	Rated Current = 32	Rated Current = 32 [A]
+1132	engine	TP22T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1132	engine	TP22T	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1132	engine	TP22T	spec MẤT	|ip	Degree of protection = IP23	
+1132	engine	TP22T	spec THÊM	open|dims		Open Type = 1402mm*715mm*1155mm
+1132	engine	TP22T	spec THÊM	open|weight		Open Type = 544 Kg
+1132	engine	TP22T	spec THÊM	|cyl		Cylinder /Arrangement = 4 / L
+1132	engine	TP22T	spec THÊM	|exhTemp		Exhaust temperature = 505°C
+1132	engine	TP22T	spec THÊM	|backPress		Max back pressure = 10.2kPa
+1132	engine	TP22T	spec THÊM	|oil		Total oil capacity w/filters = 10.6 L
+1132	engine	TP22T	spec THÊM	|coolant		Radiator & engine capacity = 7.0 L
+1132	engine	TP22T	spec THÊM	enclosed|dims		Silent Type = 1856mm*826mm*1415mm
+1132	engine	TP22T	spec THÊM	enclosed|weight		Silent Type = 768 Kg
+1134	engine	TP22L	trường freq	freq	null	50
+1134	engine	TP22L	trường other	other	null	"TAL-A40-F"
+1134	engine	TP22L	công suất standby	standby	{"kW":18,"kVA":22}	{"kVA":22,"kW":18}
+1134	engine	TP22L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1134	engine	TP22L	spec ĐỔI	|current	Rated Current = 32	Rated Current = 32 [A]
+1134	engine	TP22L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1134	engine	TP22L	spec MẤT	|excit	Exciter type = SHUNT	
+1134	engine	TP22L	spec MẤT	|ip	Degree of protection = IP23	
+1134	engine	TP22L	spec THÊM	open|dims		Open Type = 1402mm*715mm*1155mm
+1134	engine	TP22L	spec THÊM	open|weight		Open Type = 504 Kg
+1134	engine	TP22L	spec THÊM	|cyl		Cylinder /Arrangement = 4 / L
+1134	engine	TP22L	spec THÊM	|exhTemp		Exhaust temperature = 505°C
+1134	engine	TP22L	spec THÊM	|backPress		Max back pressure = 10.2kPa
+1134	engine	TP22L	spec THÊM	|oil		Total oil capacity w/filters = 10.6 L
+1134	engine	TP22L	spec THÊM	|coolant		Radiator & engine capacity = 7.0 L
+1134	engine	TP22L	spec THÊM	enclosed|dims		Silent Type = 1856mm*826mm*1415mm
+1134	engine	TP22L	spec THÊM	enclosed|weight		Silent Type = 728 Kg
+1136	engine	TP22Z	trường freq	freq	null	50
+1136	engine	TP22Z	trường other	other	null	"SMF180C"
+1136	engine	TP22Z	công suất standby	standby	{"kW":18,"kVA":22}	{"kVA":22,"kW":18}
+1136	engine	TP22Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1136	engine	TP22Z	spec ĐỔI	|current	Rated Current = 32	Rated Current = 32 [A]
+1136	engine	TP22Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1136	engine	TP22Z	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1136	engine	TP22Z	spec MẤT	|ip	Degree of protection = IP23	
+1136	engine	TP22Z	spec THÊM	open|dims		Open Type = 1402mm*715mm*1155mm
+1136	engine	TP22Z	spec THÊM	open|weight		Open Type = 534 Kg
+1136	engine	TP22Z	spec THÊM	|cyl		Cylinder /Arrangement = 4 / L
+1136	engine	TP22Z	spec THÊM	|exhTemp		Exhaust temperature = 505°C
+1136	engine	TP22Z	spec THÊM	|backPress		Max back pressure = 10.2kPa
+1136	engine	TP22Z	spec THÊM	|oil		Total oil capacity w/filters = 10.6 L
+1136	engine	TP22Z	spec THÊM	|coolant		Radiator & engine capacity = 7.0 L
+1136	engine	TP22Z	spec THÊM	enclosed|dims		Silent Type = 1856mm*826mm*1415mm
+1136	engine	TP22Z	spec THÊM	enclosed|weight		Silent Type = 795 Kg
+1138	engine	TP33T	trường freq	freq	null	50
+1138	engine	TP33T	trường other	other	null	"S0L2-P1"
+1138	engine	TP33T	công suất standby	standby	{"kW":26,"kVA":33}	{"kVA":33,"kW":26}
+1138	engine	TP33T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1138	engine	TP33T	spec ĐỔI	|current	Rated Current = 48	Rated Current = 48 [A]
+1138	engine	TP33T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1138	engine	TP33T	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1138	engine	TP33T	spec MẤT	|ip	Degree of protection = IP23	
+1138	engine	TP33T	spec THÊM	open|dims		Open Type = 1765mm*785mm*1256mm
+1138	engine	TP33T	spec THÊM	open|weight		Open Type = 752 Kg
+1138	engine	TP33T	spec THÊM	|cyl		Cylinder /Arrangement = 3 / L
+1138	engine	TP33T	spec THÊM	|exhTemp		Exhaust temperature = 520°C
+1138	engine	TP33T	spec THÊM	|backPress		Max back pressure = 8kPa
+1138	engine	TP33T	spec THÊM	|oil		Total oil capacity w/filters = 8.3 L
+1138	engine	TP33T	spec THÊM	|coolant		Radiator & engine capacity = 10.2 L
+1138	engine	TP33T	spec THÊM	enclosed|dims		Silent Type = 2396mm*1056mm*1723mm
+1138	engine	TP33T	spec THÊM	enclosed|weight		Silent Type = 1118 Kg
+1139	engine	TP33L	trường freq	freq	null	50
+1139	engine	TP33L	trường other	other	null	"TAL-A42-C"
+1139	engine	TP33L	công suất standby	standby	{"kW":26,"kVA":33}	{"kVA":33,"kW":26}
+1139	engine	TP33L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1139	engine	TP33L	spec ĐỔI	|current	Rated Current = 48	Rated Current = 48 [A]
+1139	engine	TP33L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1139	engine	TP33L	spec MẤT	|excit	Exciter type = SHUNT	
+1139	engine	TP33L	spec MẤT	|ip	Degree of protection = IP23	
+1139	engine	TP33L	spec THÊM	open|dims		Open Type = 1765mm*785mm*1256mm
+1139	engine	TP33L	spec THÊM	open|weight		Open Type = 734 Kg
+1139	engine	TP33L	spec THÊM	|cyl		Cylinder /Arrangement = 3 / L
+1139	engine	TP33L	spec THÊM	|exhTemp		Exhaust temperature = 520°C
+1139	engine	TP33L	spec THÊM	|backPress		Max back pressure = 8kPa
+1139	engine	TP33L	spec THÊM	|oil		Total oil capacity w/filters = 8.3 L
+1139	engine	TP33L	spec THÊM	|coolant		Radiator & engine capacity = 10.2 L
+1139	engine	TP33L	spec THÊM	enclosed|dims		Silent Type = 2396mm*1056mm*1723mm
+1139	engine	TP33L	spec THÊM	enclosed|weight		Silent Type = 1100 Kg
+1140	engine	TP33Z	trường freq	freq	null	50
+1140	engine	TP33Z	trường other	other	null	"SMF180E"
+1140	engine	TP33Z	công suất standby	standby	{"kW":26,"kVA":33}	{"kVA":33,"kW":26}
+1140	engine	TP33Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1140	engine	TP33Z	spec ĐỔI	|current	Rated Current = 48	Rated Current = 48 [A]
+1140	engine	TP33Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1140	engine	TP33Z	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1140	engine	TP33Z	spec MẤT	|ip	Degree of protection = IP23	
+1140	engine	TP33Z	spec THÊM	open|dims		Open Type = 1765mm*785mm*1256mm
+1140	engine	TP33Z	spec THÊM	open|weight		Open Type = 729 Kg
+1140	engine	TP33Z	spec THÊM	|cyl		Cylinder /Arrangement = 3 / L
+1140	engine	TP33Z	spec THÊM	|exhTemp		Exhaust temperature = 520°C
+1140	engine	TP33Z	spec THÊM	|backPress		Max back pressure = 8kPa
+1140	engine	TP33Z	spec THÊM	|oil		Total oil capacity w/filters = 8.3 L
+1140	engine	TP33Z	spec THÊM	|coolant		Radiator & engine capacity = 10.2 L
+1140	engine	TP33Z	spec THÊM	enclosed|dims		Silent Type = 2396mm*1056mm*1723mm
+1140	engine	TP33Z	spec THÊM	enclosed|weight		Silent Type = 1095 Kg
+1141	engine	TP50T	trường freq	freq	null	50
+1141	engine	TP50T	trường other	other	null	"S1L2-N1"
+1141	engine	TP50T	công suất standby	standby	{"kW":40,"kVA":49.5}	{"kVA":49.5,"kW":40}
+1141	engine	TP50T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1141	engine	TP50T	spec ĐỔI	|current	Rated Current = 72	Rated Current = 72 [A]
+1141	engine	TP50T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1141	engine	TP50T	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1141	engine	TP50T	spec MẤT	|ip	Degree of protection = IP23	
+1141	engine	TP50T	spec THÊM	open|dims		Open Type = 1765mm*785mm*1256mm
+1141	engine	TP50T	spec THÊM	open|weight		Open Type = 850 Kg
+1141	engine	TP50T	spec THÊM	|cyl		Cylinder /Arrangement = 3 / L
+1141	engine	TP50T	spec THÊM	|exhTemp		Exhaust temperature = 537°C
+1141	engine	TP50T	spec THÊM	|backPress		Max back pressure = 10kPa
+1141	engine	TP50T	spec THÊM	|oil		Total oil capacity w/filters = 8.3 L
+1141	engine	TP50T	spec THÊM	|coolant		Radiator & engine capacity = 10.2 L
+1141	engine	TP50T	spec THÊM	enclosed|dims		Silent Type = 2396mm*1056mm*1723mm
+1141	engine	TP50T	spec THÊM	enclosed|weight		Silent Type = 1216 Kg
+1142	engine	TP50L	trường freq	freq	null	50
+1142	engine	TP50L	trường other	other	null	"TAL-A42-F"
+1142	engine	TP50L	công suất standby	standby	{"kW":40,"kVA":50}	{"kVA":50,"kW":40}
+1142	engine	TP50L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1142	engine	TP50L	spec ĐỔI	|current	Rated Current = 73	Rated Current = 73 [A]
+1142	engine	TP50L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1142	engine	TP50L	spec MẤT	|excit	Exciter type = SHUNT	
+1142	engine	TP50L	spec MẤT	|ip	Degree of protection = IP23	
+1142	engine	TP50L	spec THÊM	open|dims		Open Type = 1765mm*785mm*1256mm
+1142	engine	TP50L	spec THÊM	open|weight		Open Type = 822 Kg
+1142	engine	TP50L	spec THÊM	|cyl		Cylinder /Arrangement = 3 / L
+1142	engine	TP50L	spec THÊM	|exhTemp		Exhaust temperature = 537°C
+1142	engine	TP50L	spec THÊM	|backPress		Max back pressure = 10kPa
+1142	engine	TP50L	spec THÊM	|oil		Total oil capacity w/filters = 8.3 L
+1142	engine	TP50L	spec THÊM	|coolant		Radiator & engine capacity = 10.2 L
+1142	engine	TP50L	spec THÊM	enclosed|dims		Silent Type = 2396mm*1056mm*1723mm
+1142	engine	TP50L	spec THÊM	enclosed|weight		Silent Type = 1188 Kg
+1143	engine	TP50Z	trường freq	freq	null	50
+1143	engine	TP50Z	trường other	other	null	"SMF225C"
+1143	engine	TP50Z	công suất standby	standby	{"kW":40,"kVA":50}	{"kVA":50,"kW":40}
+1143	engine	TP50Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1143	engine	TP50Z	spec ĐỔI	|current	Rated Current = 73	Rated Current = 73 [A]
+1143	engine	TP50Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1143	engine	TP50Z	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1143	engine	TP50Z	spec MẤT	|ip	Degree of protection = IP23	
+1143	engine	TP50Z	spec THÊM	open|dims		Open Type = 1765mm*785mm*1256mm
+1143	engine	TP50Z	spec THÊM	open|weight		Open Type = 835 Kg
+1143	engine	TP50Z	spec THÊM	|cyl		Cylinder /Arrangement = 3 / L
+1143	engine	TP50Z	spec THÊM	|exhTemp		Exhaust temperature = 537°C
+1143	engine	TP50Z	spec THÊM	|backPress		Max back pressure = 10kPa
+1143	engine	TP50Z	spec THÊM	|oil		Total oil capacity w/filters = 8.3 L
+1143	engine	TP50Z	spec THÊM	|coolant		Radiator & engine capacity = 10.2 L
+1143	engine	TP50Z	spec THÊM	enclosed|dims		Silent Type = 2396mm*1056mm*1723mm
+1143	engine	TP50Z	spec THÊM	enclosed|weight		Silent Type = 1201 Kg
+1144	engine	TP66T	trường freq	freq	null	50
+1144	engine	TP66T	trường other	other	null	"S1L2-Y1"
+1144	engine	TP66T	công suất standby	standby	{"kW":53,"kVA":66}	{"kVA":66,"kW":53}
+1144	engine	TP66T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1144	engine	TP66T	spec ĐỔI	|current	Rated Current = 96	Rated Current = 96 [A]
+1144	engine	TP66T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1144	engine	TP66T	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1144	engine	TP66T	spec MẤT	|ip	Degree of protection = IP23	
+1144	engine	TP66T	spec THÊM	open|dims		Open Type = 1765mm*785mm*1256mm
+1144	engine	TP66T	spec THÊM	open|weight		Open Type = 888 Kg
+1144	engine	TP66T	spec THÊM	|cyl		Cylinder /Arrangement = 3 / L
+1144	engine	TP66T	spec THÊM	|exhTemp		Exhaust temperature = 571°C
+1144	engine	TP66T	spec THÊM	|backPress		Max back pressure = 10kPa
+1144	engine	TP66T	spec THÊM	|oil		Total oil capacity w/filters = 8.3 L
+1144	engine	TP66T	spec THÊM	|coolant		Radiator & engine capacity = 10.2 L
+1144	engine	TP66T	spec THÊM	enclosed|dims		Silent Type = 2396mm*1056mm*1723mm
+1144	engine	TP66T	spec THÊM	enclosed|weight		Silent Type = 1254 Kg
+1145	engine	TP66L	trường freq	freq	null	50
+1145	engine	TP66L	trường other	other	null	"TAL-A42-H"
+1145	engine	TP66L	công suất standby	standby	{"kW":53,"kVA":66}	{"kVA":66,"kW":53}
+1145	engine	TP66L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1145	engine	TP66L	spec ĐỔI	|current	Rated Current = 96	Rated Current = 96 [A]
+1145	engine	TP66L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1145	engine	TP66L	spec MẤT	|excit	Exciter type = SHUNT	
+1145	engine	TP66L	spec MẤT	|ip	Degree of protection = IP23	
+1145	engine	TP66L	spec THÊM	open|dims		Open Type = 1765mm*785mm*1256mm
+1145	engine	TP66L	spec THÊM	open|weight		Open Type = 854 Kg
+1145	engine	TP66L	spec THÊM	|cyl		Cylinder /Arrangement = 3 / L
+1145	engine	TP66L	spec THÊM	|exhTemp		Exhaust temperature = 571°C
+1145	engine	TP66L	spec THÊM	|backPress		Max back pressure = 10kPa
+1145	engine	TP66L	spec THÊM	|oil		Total oil capacity w/filters = 8.3 L
+1145	engine	TP66L	spec THÊM	|coolant		Radiator & engine capacity = 10.2 L
+1145	engine	TP66L	spec THÊM	enclosed|dims		Silent Type = 2396mm*1056mm*1723mm
+1145	engine	TP66L	spec THÊM	enclosed|weight		Silent Type = 1220 Kg
+1146	engine	TP66Z	trường freq	freq	null	50
+1146	engine	TP66Z	trường other	other	null	"SMF225E"
+1146	engine	TP66Z	công suất standby	standby	{"kW":53,"kVA":66}	{"kVA":66,"kW":53}
+1146	engine	TP66Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1146	engine	TP66Z	spec ĐỔI	|current	Rated Current = 96	Rated Current = 96 [A]
+1146	engine	TP66Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1146	engine	TP66Z	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1146	engine	TP66Z	spec MẤT	|ip	Degree of protection = IP23	
+1146	engine	TP66Z	spec THÊM	open|dims		Open Type = 1765mm*785mm*1256mm
+1146	engine	TP66Z	spec THÊM	|cyl		Cylinder /Arrangement = 3 / L
+1146	engine	TP66Z	spec THÊM	|exhTemp		Exhaust temperature = 571°C
+1146	engine	TP66Z	spec THÊM	|backPress		Max back pressure = 10kPa
+1146	engine	TP66Z	spec THÊM	|oil		Total oil capacity w/filters = 8.3 L
+1146	engine	TP66Z	spec THÊM	|coolant		Radiator & engine capacity = 10.2 L
+1146	engine	TP66Z	spec THÊM	enclosed|dims		Silent Type = 2396mm*1056mm*1723mm
+1146	engine	TP66Z	spec THÊM	enclosed|weight		Silent Type = 1220 Kg
+1147	engine	TP110T	trường freq	freq	null	50
+1147	engine	TP110T	trường other	other	null	"UCI 274C"
+1147	engine	TP110T	công suất standby	standby	{"kW":88,"kVA":110}	{"kVA":110,"kW":88}
+1147	engine	TP110T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1147	engine	TP110T	spec ĐỔI	|current	Rated Current = 159	Rated Current = 159 [A]
+1147	engine	TP110T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1147	engine	TP110T	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1147	engine	TP110T	spec MẤT	|ip	Degree of protection = IP23	
+1147	engine	TP110T	spec THÊM	open|dims		Open Type = 1939mm*840mm*1309mm
+1147	engine	TP110T	spec THÊM	open|weight		Open Type = 1148 Kg
+1147	engine	TP110T	spec THÊM	|cyl		Cylinder /Arrangement = 4/ L
+1147	engine	TP110T	spec THÊM	|exhTemp		Exhaust temperature = 543°C
+1147	engine	TP110T	spec THÊM	|backPress		Max back pressure = 18kPa
+1147	engine	TP110T	spec THÊM	|oil		Total oil capacity w/filters = 8.0 L
+1147	engine	TP110T	spec THÊM	|coolant		Radiator & engine capacity = 12.6 L
+1147	engine	TP110T	spec THÊM	enclosed|dims		Silent Type = 3146mm*1056mm*1856mm
+1147	engine	TP110T	spec THÊM	enclosed|weight		Silent Type = 1634 Kg
+1148	engine	TP110L	trường freq	freq	null	50
+1148	engine	TP110L	trường other	other	null	"TAL-A44-D"
+1148	engine	TP110L	công suất standby	standby	{"kW":88,"kVA":110}	{"kVA":110,"kW":88}
+1148	engine	TP110L	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1148	engine	TP110L	spec ĐỔI	|current	Rated Current = 159	Rated Current = 159 [A]
+1148	engine	TP110L	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1148	engine	TP110L	spec MẤT	|excit	Exciter type = SHUNT	
+1148	engine	TP110L	spec MẤT	|ip	Degree of protection = IP23	
+1148	engine	TP110L	spec THÊM	open|dims		Open Type = 1939mm*840mm*1309mm
+1148	engine	TP110L	spec THÊM	open|weight		Open Type = 1107 Kg
+1148	engine	TP110L	spec THÊM	|cyl		Cylinder /Arrangement = 4/ L
+1148	engine	TP110L	spec THÊM	|exhTemp		Exhaust temperature = 543°C
+1148	engine	TP110L	spec THÊM	|backPress		Max back pressure = 18kPa
+1148	engine	TP110L	spec THÊM	|oil		Total oil capacity w/filters = 8.0 L
+1148	engine	TP110L	spec THÊM	|coolant		Radiator & engine capacity = 12.6 L
+1148	engine	TP110L	spec THÊM	enclosed|dims		Silent Type = 3146mm*1056mm*1856mm
+1148	engine	TP110L	spec THÊM	enclosed|weight		Silent Type = 1593 Kg
+1149	engine	TP110Z	trường freq	freq	null	50
+1149	engine	TP110Z	trường other	other	null	"SMF270B"
+1149	engine	TP110Z	công suất standby	standby	{"kW":90,"kVA":112}	{"kVA":112,"kW":90}
+1149	engine	TP110Z	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1149	engine	TP110Z	spec ĐỔI	|current	Rated Current = 162	Rated Current = 162 [A]
+1149	engine	TP110Z	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1149	engine	TP110Z	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1149	engine	TP110Z	spec MẤT	|ip	Degree of protection = IP23	
+1149	engine	TP110Z	spec THÊM	open|dims		Open Type = 1939mm*840mm*1309mm
+1149	engine	TP110Z	spec THÊM	open|weight		Open Type = 1103 Kg
+1149	engine	TP110Z	spec THÊM	|cyl		Cylinder /Arrangement = 4/ L
+1149	engine	TP110Z	spec THÊM	|exhTemp		Exhaust temperature = 543°C
+1149	engine	TP110Z	spec THÊM	|backPress		Max back pressure = 18kPa
+1149	engine	TP110Z	spec THÊM	|oil		Total oil capacity w/filters = 8.0 L
+1149	engine	TP110Z	spec THÊM	|coolant		Radiator & engine capacity = 12.6 L
+1149	engine	TP110Z	spec THÊM	enclosed|dims		Silent Type = 3146mm*1056mm*1856mm
+1149	engine	TP110Z	spec THÊM	enclosed|weight		Silent Type = 1589 Kg
+1150	engine	TB44T	trường freq	freq	null	50
+1150	engine	TB44T	trường other	other	null	"S1L2-K1"
+1150	engine	TB44T	công suất standby	standby	{"kW":35,"kVA":44}	{"kVA":44,"kW":35}
+1150	engine	TB44T	spec ĐỔI	|elecv	Starter Voltage = 12	Starter Voltage = 12 [V]
+1150	engine	TB44T	spec ĐỔI	|current	Rated Current = 64	Rated Current = 64 [A]
+1150	engine	TB44T	spec ĐỔI	|speed	Rated rotation speed = 1500	Engine speed Rated = 1500 RPM
+1150	engine	TB44T	spec ĐỔI	|fuel	Fuel Consumption = 9.5L / h	Fuel Consumption = 9.5L / h [L / h]
+1150	engine	TB44T	spec MẤT	|excit	Exciter type = Brushless SHUNT	
+1150	engine	TB44T	spec MẤT	|ip	Degree of protection = IP23	
+1150	engine	TB44T	spec THÊM	|cyl		Cylinder /Arrangement = 4/L
+1150	engine	TB44T	spec THÊM	|bore		Bore and Stroke = 89mm×92 mm
+1150	engine	TB44T	spec THÊM	|backPress		Max back pressure = 80mBar
+1150	engine	TB44T	spec THÊM	|oil		Total oil capacity w/filters = 11.5L
+1117	engine	TP220T	trường other	other	null	"UCI 274H"
+1117	engine	TP220T	spec ĐỔI	|voltage	Rated Voltage = 400	Rated Voltage = 400 [V]
+1117	engine	TP220T	spec ĐỔI	|current	Rated Current = 318	Rated Current = 318 [A]
+1117	engine	TP220T	spec ĐỔI	|fuel	Fuel consumption100% (of the Prime Power) = 45.8L	Fuel Consumption = 45.8 [Litre/hour]
+1117	engine	TP220T	spec THÊM	open|dims		Open Type = 2481mm*1004mm*1534mm
+1117	engine	TP220T	spec THÊM	open|weight		Open Type = 1726 Kg
+1117	engine	TP220T	spec THÊM	|speed		Engine speed Rated = 1500 RPM
+1117	engine	TP220T	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1117	engine	TP220T	spec THÊM	|exhTemp		Exhaust temperature = 550°C
+1117	engine	TP220T	spec THÊM	|backPress		Max back pressure = 6kPa
+1117	engine	TP220T	spec THÊM	|oil		Total oil capacity w/filters = 18L
+1117	engine	TP220T	spec THÊM	|coolant		Radiator & engine capacity = 20.5L
+1117	engine	TP220T	spec THÊM	enclosed|dims		Silent Type = 3436mm*1106mm*1968mm
+1117	engine	TP220T	spec THÊM	enclosed|weight		Silent Type = 2305 Kg
+1119	engine	TP220L	trường other	other	null	"TAL-A44-M"
+1119	engine	TP220L	spec ĐỔI	|current	Rated Current = 318	Rated Current = 318 [A]
+1119	engine	TP220L	spec ĐỔI	|fuel	Fuel consumption100% (of the Prime Power) = 45.8L	Fuel Consumption = 45.8L / h [Litre/hour]
+1119	engine	TP220L	spec THÊM	open|dims		Open Type = 2481mm*1004mm*1534mm
+1119	engine	TP220L	spec THÊM	open|weight		Open Type = 1720 Kg
+1119	engine	TP220L	spec THÊM	|speed		Engine speed Rated = 1500 RPM
+1119	engine	TP220L	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1119	engine	TP220L	spec THÊM	|exhTemp		Exhaust temperature = 550°C
+1119	engine	TP220L	spec THÊM	|backPress		Max back pressure = 6kPa
+1119	engine	TP220L	spec THÊM	|oil		Total oil capacity w/filters = 18L
+1119	engine	TP220L	spec THÊM	|coolant		Radiator & engine capacity = 20.5L
+1119	engine	TP220L	spec THÊM	enclosed|dims		Silent Type = 3436mm*1106mm*1968mm
+1119	engine	TP220L	spec THÊM	enclosed|weight		Silent Type = 2229 Kg
+1121	engine	TP220Z	trường other	other	null	"SMF270G"
+1121	engine	TP220Z	spec ĐỔI	|current	Rated Current = 318	Rated Current = 318 [A]
+1121	engine	TP220Z	spec ĐỔI	|fuel	Fuel consumption100% (of the Prime Power) = 45.8L	Fuel Consumption = 45.8 [Litre/hour]
+1121	engine	TP220Z	spec THÊM	open|dims		Open Type = 2481mm*1004mm*1534mm
+1121	engine	TP220Z	spec THÊM	open|weight		Open Type = 1760 Kg
+1121	engine	TP220Z	spec THÊM	|speed		Engine speed Rated = 1500 RPM
+1121	engine	TP220Z	spec THÊM	|cyl		Cylinder /Arrangement = 6/ L
+1121	engine	TP220Z	spec THÊM	|exhTemp		Exhaust temperature = 550°C
+1121	engine	TP220Z	spec THÊM	|backPress		Max back pressure = 6kPa
+1121	engine	TP220Z	spec THÊM	|oil		Total oil capacity w/filters = 18L
+1121	engine	TP220Z	spec THÊM	|coolant		Radiator & engine capacity = 20.5L
+1121	engine	TP220Z	spec THÊM	enclosed|dims		Silent Type = 3436mm*1106mm*1968mm
+1121	engine	TP220Z	spec THÊM	enclosed|weight		Silent Type = 2339 Kg
+1001	alternator	TP2500T	BẢN GHI MỚI			
+1002	alternator	TP2500L	BẢN GHI MỚI			
+1003	alternator	TX2750T	BẢN GHI MỚI			
+1004	alternator	TX2750L	BẢN GHI MỚI			
+1005	alternator	TX3000T	BẢN GHI MỚI			
+1006	alternator	TX3000L	BẢN GHI MỚI			
+1007	alternator	TX3300T	BẢN GHI MỚI			
+1008	alternator	TX3300L	BẢN GHI MỚI			
+1009	alternator	TB2500T	BẢN GHI MỚI			
+1010	alternator	TB2500L	BẢN GHI MỚI			
+1011	alternator	TX2500TS	BẢN GHI MỚI			
+1012	alternator	TX2500LS	BẢN GHI MỚI			
+1013	alternator	TP1375L	BẢN GHI MỚI			
+1014	alternator	TP1375T	BẢN GHI MỚI			
+1015	alternator	TP1375Z	BẢN GHI MỚI			
+1016	alternator	TP1650L	BẢN GHI MỚI			
+1017	alternator	TP1650T	BẢN GHI MỚI			
+1018	alternator	TP1650Z	BẢN GHI MỚI			
+1019	alternator	TP2250T	BẢN GHI MỚI			
+1020	alternator	TP2250L	BẢN GHI MỚI			
+1021	alternator	TP2250Z	BẢN GHI MỚI			
+1022	alternator	TY1375Z	BẢN GHI MỚI			
+1023	alternator	TY1650Z	BẢN GHI MỚI			
+1024	alternator	TMC1650T	BẢN GHI MỚI			
+1025	alternator	TMC1650L	BẢN GHI MỚI			
+1026	alternator	TMC1650Z	BẢN GHI MỚI			
+1027	alternator	TMC1900T	BẢN GHI MỚI			
+1028	alternator	TMC1900L	BẢN GHI MỚI			
+1029	alternator	TMC1900Z	BẢN GHI MỚI			
+1030	alternator	TMC2000T	BẢN GHI MỚI			
+1031	alternator	TMC2000L	BẢN GHI MỚI			
+1032	alternator	TMC2000Z	BẢN GHI MỚI			
+1033	alternator	TMC2250T	BẢN GHI MỚI			
+1034	alternator	TMC2250L	BẢN GHI MỚI			
+1035	alternator	TMC2250Z	BẢN GHI MỚI			
+1036	alternator	TMC2500T	BẢN GHI MỚI			
+1037	alternator	TMC2500L	BẢN GHI MỚI			
+1038	alternator	TX1375L	BẢN GHI MỚI			
+1039	alternator	TX1375T	BẢN GHI MỚI			
+1040	alternator	TX1375Z	BẢN GHI MỚI			
+1041	alternator	TX1500T	BẢN GHI MỚI			
+1042	alternator	TX1500L	BẢN GHI MỚI			
+1043	alternator	TX1500Z	BẢN GHI MỚI			
+1044	alternator	TX2000T	BẢN GHI MỚI			
+1045	alternator	TX2000L	BẢN GHI MỚI			
+1046	alternator	TX2000Z	BẢN GHI MỚI			
+1047	alternator	TX2250T	BẢN GHI MỚI			
+1048	alternator	TX2250L	BẢN GHI MỚI			
+1049	alternator	TX2250Z	BẢN GHI MỚI			
+1050	alternator	TB1650T	BẢN GHI MỚI			
+1051	alternator	TB1650L	BẢN GHI MỚI			
+1057	alternator	TP1650TS	BẢN GHI MỚI			
+1060	alternator	TX1150LS	BẢN GHI MỚI			
+1062	alternator	TX1500LS	BẢN GHI MỚI			
+1063	alternator	TP880T	BẢN GHI MỚI			
+1064	alternator	TP880L	BẢN GHI MỚI			
+1065	alternator	TP880Z	BẢN GHI MỚI			
+1066	alternator	TP1100T	BẢN GHI MỚI			
+1067	alternator	TP1100L	BẢN GHI MỚI			
+1068	alternator	TP1100Z	BẢN GHI MỚI			
+1069	alternator	TX1000T	BẢN GHI MỚI			
+1070	alternator	TX1000L	BẢN GHI MỚI			
+1071	alternator	TX1000Z	BẢN GHI MỚI			
+1072	alternator	TX1100T	BẢN GHI MỚI			
+1073	alternator	TX1100L	BẢN GHI MỚI			
+1074	alternator	TX1100Z	BẢN GHI MỚI			
+1075	alternator	TB1000T	BẢN GHI MỚI			
+1076	alternator	TB1000L	BẢN GHI MỚI			
+1077	alternator	TB1120T	BẢN GHI MỚI			
+1078	alternator	TB1120L	BẢN GHI MỚI			
+1079	alternator	TY1100Z	BẢN GHI MỚI			
+1082	alternator	TP1100ZS	BẢN GHI MỚI			
+1085	alternator	TP500T	BẢN GHI MỚI			
+1086	alternator	TP500L	BẢN GHI MỚI			
+1087	alternator	TP500Z	BẢN GHI MỚI			
+1089	alternator	TP550L	BẢN GHI MỚI			
+1090	alternator	TP550Z	BẢN GHI MỚI			
+1091	alternator	TP660L	BẢN GHI MỚI			
+1092	alternator	TP660T	BẢN GHI MỚI			
+1093	alternator	TP660Z	BẢN GHI MỚI			
+1095	alternator	TP700T	BẢN GHI MỚI			
+1096	alternator	TP700Z	BẢN GHI MỚI			
+1097	alternator	TY825Z-1	BẢN GHI MỚI			
+1098	alternator	TB550T	BẢN GHI MỚI			
+1099	alternator	TB550L	BẢN GHI MỚI			
+1100	alternator	TP275T	BẢN GHI MỚI			
+1101	alternator	TP275L	BẢN GHI MỚI			
+1102	alternator	TP275Z	BẢN GHI MỚI			
+1103	alternator	TP385T	BẢN GHI MỚI			
+1104	alternator	TP385L	BẢN GHI MỚI			
+1105	alternator	TP385Z	BẢN GHI MỚI			
+1106	alternator	TY275Z	BẢN GHI MỚI			
+1107	alternator	TB275T	BẢN GHI MỚI			
+1108	alternator	TB275L	BẢN GHI MỚI			
+1111	alternator	TP385ZS	BẢN GHI MỚI			
+1114	alternator	TP165T	BẢN GHI MỚI			
+1115	alternator	TP165L	BẢN GHI MỚI			
+1116	alternator	TP165Z	BẢN GHI MỚI			
+1117	alternator	TP220T	BẢN GHI MỚI			
+1119	alternator	TP220L	BẢN GHI MỚI			
+1121	alternator	TP220Z	BẢN GHI MỚI			
+1123	alternator	TB110T	BẢN GHI MỚI			
+1124	alternator	TB110L	BẢN GHI MỚI			
+1132	alternator	TP22T	BẢN GHI MỚI			
+1134	alternator	TP22L	BẢN GHI MỚI			
+1136	alternator	TP22Z	BẢN GHI MỚI			
+1138	alternator	TP33T	BẢN GHI MỚI			
+1139	alternator	TP33L	BẢN GHI MỚI			
+1140	alternator	TP33Z	BẢN GHI MỚI			
+1141	alternator	TP50T	BẢN GHI MỚI			
+1142	alternator	TP50L	BẢN GHI MỚI			
+1143	alternator	TP50Z	BẢN GHI MỚI			
+1144	alternator	TP66T	BẢN GHI MỚI			
+1145	alternator	TP66L	BẢN GHI MỚI			
+1146	alternator	TP66Z	BẢN GHI MỚI			
+1147	alternator	TP110T	BẢN GHI MỚI			
+1148	alternator	TP110L	BẢN GHI MỚI			
+1149	alternator	TP110Z	BẢN GHI MỚI			
+1150	alternator	TB44T	BẢN GHI MỚI			
+1151	engine	TB44L	BẢN GHI MỚI			
+1151	alternator	TB44L	BẢN GHI MỚI			

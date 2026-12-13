@@ -1,0 +1,4 @@
+khoá động cơ	thông số	giá trị tờ westinpower (n)	NCC khác (NCC#n: giá trị)	kết luận
+1106A70TAG2	compr	1114: 17 : 1; 1115: 17 : 1; 1116: 17 : 1	agg-power#1019: 18.2 : 1; depco-power#2429: 16.0:1; depco-power#2521: 18.2:1; depco-power#2522: 18.2:1; depco-power#2523: 18.2:1; fdk-energy#1088: 6:1; genlitec#1020: 16.0:1; hosem-power#1007: 16.0 : 1; kaihua-genset#1057: 18.2:1; kaihua-genset#1088: 18.2; pauway-tianjin#1207: 18.2：1; powerpack#185: 16 : 1; sanq-power#1016: 18.2:1; sanq-power#1057: 18.2:1; shanhua#1023: 16.0:1; voltgent#1173: 16:1; voltgent#1208: 16:1; weiman-fujian#111: 16:1	MÂU THUẪN
+S16R2PTAWC	compr	1036: 14.1 ：1; 1037: 14.1 ：1	fdk-energy#1124: 14.0:1; jet-power#127: 14.0; pauway-tianjin#1036: 14.0：1; voltgent#1230: 14:1	MÂU THUẪN
+YC6C1660D30	bore	1022: 152mm×180 mm	fdk-energy#1176: 200×210; frs-shenyang#103: 200*210; fukangsi-yangzhou#2002: 200*210; pengpai-yangzhou#129: 200*210	MÂU THUẪN
