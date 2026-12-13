@@ -1,0 +1,705 @@
+lượt	loại	hạng cũ	hạng mới	điểm cũ→mới	NCC	nguyên nhân	dòng
+IB2200015701#0	vào		25	245→269	bobig-power	SCORE:động cơ / đầu phát có tờ landtop	bobig-power|4ZTAA41G31|BW224G||BSD88S|64|80|70|88|4ZTAA41G31|74|BW224G
+IB2200015701#0	vào		26	245→269	jet-power	SCORE:động cơ / đầu phát có tờ landtop	jet-power|4ZTAA41G31|JET224G||SD88|88|70|80|64|4ZTAA41G31|4L|105×118|41|192|JET224G
+IB2200015701#0	đổi hạng	25	27	263→263	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|CA4DF212D|UC224G||GENSETMODEL|APX15|APX50|APX60|APX85|PRIMEOUTPUT(KVA/KW)|15/12|50/40|60/48|85/68|STANDBYOUT
+IB2200015701#0	đổi hạng	26	28	263→263	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|CA4DF212D|224G||UX85GF|68|85|CA4DF212D|84|4|110*125|475|17|224G|2100×900×1400|1300
+IB2200015701#0	đổi hạng	27	29	256→256	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|WP41D100E200|JET224G1||WP100|100|80|90|72|WP41D100E200|4L|MECHANICAL|105×130|45|16|JET224G1
+IB2200015701#0	đổi hạng	28	30	256→256	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|D1146|LSA442VS3||RDL72|72/90|79/99|D1146|LSA442VS3|2200×820×1370|2900×1080×1600|1300|2800
+IB2200015701#0	ra	29		255→255	gb-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	gb-power|1104CE44TAG1|UCI224G|STANDARDFEATURES|MODEL|GBP80|STANDBYPOWER(50HZ)|704KW/88KVA|PRIMEPOWER(50HZ)|64KW/80KVA|EN
+IB2200015701#0	ra	30		252→252	acepow-fuan	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	acepow-fuan|LR4M3LD|UC274C||APYT75|50|3|75|83|94|103|UC274C|LR4M3LD
+IB2200016199#0	vào		18	→131	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403D11G(CHINA)|LTP164S7||LANDTOPPERKINSSERIES|MODEL|LTP10P
+IB2200016199#0	đổi hạng	18	19	100→100	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|TR2||TR2|TR2G1500FBI118KVAPRP50HZTR2G1500FSFBSAE4|118KVAPRP50HZ
+IB2200016199#0	đổi hạng	19	20	99→99	caterpillar	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	caterpillar|C1.1||9585DE95E3C1.1R96/EUSTAGEIIIAEQUIVALENT
+IB2200016199#0	đổi hạng	20	21	99→99	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|3D11G3/A|||VR95S5|9|7|9|7|RAYWIN|3D11G3/A|[EN][RU][ES][PT]
+IB2200016199#0	đổi hạng	21	22	99→99	kubota-japan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kubota-japan|D1703|||MODEL|UNIT|SQ1120|FREQUENCY|HZ|50|STANDBYOUTPUT|KVA(KW)|118(118)|PRIMEOUTPUT|KVA(KW)|112(112)|VOLTA
+IB2200016199#0	đổi hạng	22	23	87→87	xingguang-jiangsu	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	xingguang-jiangsu|ZS195|STC8||XG8GF|8/10|ZS195|STC8|1140×780×995|480
+IB2200016199#0	đổi hạng	23	24	87→87	mahindra-powerol	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	mahindra-powerol|M2155G1||DGMODELM10DRMB15DR
+IB2200016199#0	đổi hạng	24	25	87→87	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|3M18G4/5||MODEL:EPS103VR|10KVA|3PHASE|50HZ|POWER(KVA)|10|ENGINEMODEL|3M18G4/5|PHASE|3PHASE|FREQUENCY(HZ)|5
+IB2200016199#0	đổi hạng	25	26	67→67	world-power-fuzhou	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	world-power-fuzhou|403D11G1|||WDPGP9|7|9|8|10|403D11G1|3|M|
+IB2200016199#0	đổi hạng	26	27	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EVG1S515||LP311EVG1S5151112101118108811ECUSTAGEVCHANGEABLE$3,900
+IB2200016199#0	đổi hạng	27	28	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EG1||LP311EG111121011180108811132151221359612106132ECUSTAGEIIICHANGEABLE$3,241
+IB2200016199#0	đổi hạng	28	29	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|SA315G2||SA315G21011931038109111213211312510120106132ELECTRICSTAGEIICHANGEABLE$2,248
+IB2200016199#0	ra	29		37→37	long-gen	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	long-gen|385D|WHI164B||LGXL11|8|10|9|11|385D|WHI164B|1450*650*1100|400|1600*800*1100|600|DOWNLOAD
+IB2200016981#1	vào		23	197→229	elitech-power	SCORE:động cơ / đầu phát có tờ landtop	elitech-power|ZH4105ZLD|||EPS60RKA3|RICARDO|40KVA|40KVA|ZH4105ZLD|50HZ|3PHASE|DOWNLOADPDF|EPS60RKA3RICARDO40KVADIESELGEN
+IB2200016981#1	đổi hạng	23	24	229→229	yongcai-elecmama	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	yongcai-elecmama|1004G|ELECMAMA184J||YCM32LO|44|35|40|32|LOVOL|1004G|40|4|69L/H|ELECMAMA184J|32KW
+IB2200016981#1	đổi hạng	24	25	229→229	wintpower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	wintpower|Y4102ZD|||WTYD44|44/35|40/32|124|Y4102ZD|4L|M|41|2300X950X1230|1090|1800X850X1130|890
+IB2200016981#1	vào		26	197→229	kaichen-jiangsu	SCORE:động cơ / đầu phát có tờ landtop	kaichen-jiangsu|ZH4105ZLD|||32|40|352|44|40KVA|RICARDO|ZH4105ZLD|KAICHEN|KCI40|MECHANICAL|SILENTTYPE|2200*950*1400|1120|
+IB2200016981#1	đổi hạng	25	27	229→229	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|4DX2153D|||VF445|44|352|40|32|FAWDE|4DX2153D|[EN][RU][ES][PT]
+IB2200016981#1	đổi hạng	26	28	229→229	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|YC4D60D21|||EPS40YCA3B|YUCHAI|40KVA|44KVA|YC4D60D21|50HZ|3PHASE|DOWNLOADPDF|EPS40YCA3BYUCHAI40KVADIESELGEN
+IB2200016981#1	đổi hạng	27	29	229→229	kaichen-jiangsu	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kaichen-jiangsu|YC4D60D25|||KCY40GF|32|40|35|44|YC4D60D25|
+IB2200016981#1	đổi hạng	28	30	229→229	longkai-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	longkai-power|Y4102D|||LG32YD|44|35|40|32|Y4102D|OP1700*750*1100|AT2288*950*1280|
+IB2200016981#1	ra	29		229→229	powerzoo	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	powerzoo|4DX2153D|||F40P6|32/40|35/44|4DX2153D|VIEWDETAIL»
+IB2200016981#1	ra	30		229→229	gordon-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	gordon-power|Y4102D|||GDYD44|32|40|352|44|Y4102D|1800|396|11|4L102×118|3875|167×78×115|220×89×128
+IB2200030282#0	đổi hạng	6	5	254→254	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|TD226B6D|LSA442VS45||RDL9460|944/118|104/130|TD226B6D|LSA442VS45|2200×800×1500|2900×1080×1650|1250|1850
+IB2200030282#0	đổi hạng	7	6	251→251	wintpower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	wintpower|1006TAG1A|UCI274D||WTL125|90/114|100/125|1006TAG1A|UCI274D|TALA44E|WT274D|3000X1100X1500|2250X900X1370
+IB2200030282#0	đổi hạng	8	7	243→243	dingbo	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	dingbo|YC6B155LD20|TFW2904A||XG90GF|90/1125|99/12375|YC6B155LD20|TFW2904A|2350X950X1400|1200
+IB2200030282#0	đổi hạng	9	8	242→242	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|WP6CD132E200|MPH904||CCFJ90W|90|113|WP6CD132E200|120|6|105*130|675|1500|IMOII|MPH904|2250*1035*1400|1450
+IB2200030282#0	đổi hạng	10	9	235→235	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|6BTA59GM100|MPH904||CCFJ90C|90|1125|6BTA59GM100|100|6|102*120|59|164|202|1500|MPH904|2000*850*1550|1000
+IB2200030282#0	đổi hạng	11	10	234→234	yongcai-elecmama	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	yongcai-elecmama|1006TAG1A|ELECMAMA274D||YCM90LO|124|99|113|90|LOVOL|1006TAG1A|108|6|28L/H|ELECMAMA274D|96KW
+IB2200030282#0	đổi hạng	12	11	234→234	yongcai-elecmama	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	yongcai-elecmama|6BTA59GM100|UCM274E||CCFJ90JWDC|90|113|DCEC|6BTA59GM100|100KW|6|2245|MPH904|UCM274E
+IB2200030282#0	đổi hạng	13	12	223→223	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|1006TAG|JET274D1||P140|140|112|125|100|1006TAG|L6|ELECTRIC|599|100X127|JET274D1
+IB2200030282#0	đổi hạng	14	13	223→223	wintpower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	wintpower|WD129D11|LSA442S7||WTW138E|138|110KW|125|100KW|WD129D11|LSA442S7|UCI274D|WT274S100N
+IB2200030282#0	đổi hạng	15	14	223→223	yongcai-elecmama	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	yongcai-elecmama|1006TAG|ELECMAMA274D||YCM100LO|138|110|125|100|LOVOL|1006TAG|121|6|28L/H|ELECMAMA274D|96KW
+IB2200030282#0	đổi hạng	16	15	223→223	yongcai-elecmama	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	yongcai-elecmama|6CT83GM115|UCM274E||CCFJ100JWDC|100|125|DCEC|6CT83GM115|115KW|6|2494|MPH1004|UCM274E
+IB2200030282#0	đổi hạng	17	16	223→223	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|6CT83GM115|MPH1004||CCFJ100C|100|125|6CT83GM115|115|6|114*135|83|276|202|1500|MPH1004|2100*850*1400|1350
+IB2200030282#0	đổi hạng	18	17	221→221	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|R6105AZLDS|BW274D||BW1375S|100|125|110|138|R6105AZLDS|121|BW274D
+IB2200030282#0	đổi hạng	19	18	220→220	fdk-energy	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	fdk-energy|QSB5930|UCI274D||CD125N/H1CONTACT|125KVA/100KW|113KVA/90KW|QSB5930|CUMMINS(CHINADONGFENG)|STAMFORDUCI274D|CLI
+IB2200030282#0	đổi hạng	21	19	220→220	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|LR6A3LD||MODEL:EPS120YTA3S|1200KVA|3PHASE|50HZ|POWER(KVA)|1200|ENGINEMODEL|LR6A3LD|PHASE|3PHASE|FREQUENCY(
+IB2200030282#0	đổi hạng	22	20	215→215	koten-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	koten-power|6RT80132D|||KR125D5|100|125|110|138|6RT80132D|
+IB2200030282#0	đổi hạng	23	21	209→209	sanq-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sanq-power|NEF67SM1S500|UCI274E||SQFP138|110/138|100/125|NEF67SM1S500|UCI274E|6L|67
+IB2200030282#0	đổi hạng	24	22	208→208	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|4RT110D|BW274D||BW12375S|90|113|99|124|4RT110D|110|BW274D
+IB2200030282#0	đổi hạng	25	23	207→207	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|YC6B165LC22|MPH1004||CCFJ100Y|100|125|YC6B165LC22|120|6|108*125|6871|175:1|205|1500|MPH1004|2100*750*1200|1420
+IB2200030282#0	đổi hạng	26	24	205→205	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|CA6DF217DYFD10W|BW274D||BFA138|100|125|110|138|CA6DF217DYFD10W|125|BW274D|2350*950*1580|3100*1040*1420
+IB2200030282#0	đổi hạng	27	25	204→204	koten-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	koten-power|CA6DF2D16D|||KF120D6|96|120|106|132|CA6DF2D16D|
+IB2200030282#0	đổi hạng	28	26	204→204	minsun-motor	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	minsun-motor|CA6DF2D16D|SYA274C||GFF120|120|96|CA6DF2D16D|SYA274C
+IB2200030282#0	đổi hạng	29	27	203→203	victory-generator	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	victory-generator|BF6L913CD|||VD100F|50|90|1125|100|125|BF6L913CD|221|ELECTRONIC|TURBOCHARGED|102*125|6128
+IB2200030282#0	đổi hạng	30	28	203→203	sunny-weifang	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sunny-weifang|6105ZLD|TFW904||DB90GF|90/1125|6105ZLD|TFW904|2400*780*1240|1600
+IB2200030282#0	vào		29	199→199	acepow-fuan	RANK31+:dòng đã có (hạng >30) lên top do dòng khác rời / điểm đổi	acepow-fuan|CA6DF217DYFD10W|UC274DS||APF100|100|125|110|1375|UC274DS|100|110|CA6DF217DYFD10W
+IB2200030282#0	vào		30	195→195	victory-generator	RANK31+:dòng đã có (hạng >30) lên top do dòng khác rời / điểm đổi	victory-generator|R6105ZLD|||V100T|50|90|1125|100|125|R6105ZLD|<=231|<=163|2350*800*1270|1350|2800*1150*1610|1500
+IB2200030282#0	ra	5		255→	jet-power	LOST:dòng mất	jet-power|R6105IZLD|JET274D1||GF138|138|110|125|100|R6105IZLD|L6|MECHANICAL|71|105×135|JET274D1
+IB2200030282#0	ra	20		220→	kaichen-jiangsu	LOST:dòng mất	kaichen-jiangsu|R6105IZLD|||96|120|1056|132|120KVA|RICARDO|R6105IZLD|KAICHEN|KCI120|MECHANICAL|SILENTTYPE|2700*1100*1700
+IB2200046063#0	vào		25	→95	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403A15G1(CHINA)|LTP164S10||LANDTOPPERKINSSERIES|MODEL|LTP14P
+IB2200046063#0	đổi hạng	25	26	91→91	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|2105D||MODEL:EPS125RCA3S|12KVA|3PHASE|50HZ|POWER(KVA)|12|ENGINEMODEL|2105D|PHASE|3PHASE|FREQUENCY(HZ)|50HZ
+IB2200046063#0	đổi hạng	26	27	86→86	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|YN27GB1||MODEL:EPS13YNA3S|125KVA|3PHASE|50HZ|POWER(KVA)|125|ENGINEMODEL|YN27GB1|PHASE|3PHASE|FREQUENCY(HZ)
+IB2200046063#0	đổi hạng	27	28	77→77	kubota-japan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kubota-japan|D1005|||MODEL|UNIT|J112|FREQUENCY|HZ|50|STANDBYOUTPUT|KVA(KW)|132(132)|PRIMEOUTPUT|KVA(KW)|120(120)|VOLTAGE
+IB2200046063#0	đổi hạng	28	29	71→71	zc-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	zc-power|1100F(E)||||SPECIFICATION|ZC5S|ZC65S|ZC10S|RATEDPOWER|50KW/625KVA|65KW/81KVA|100KW/125KVA|MAXPOWER|55KW|70KW|10
+IB2200046063#0	đổi hạng	29	30	61→61	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EVG1S818||LP311EVG1S81813215122149612106132ECUSTAGEVCHANGEABLE$3,900
+IB2200046063#0	ra	30		49→49	world-power-fuzhou	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	world-power-fuzhou|403D15G1|||WDPGP13|10|13|11|14|403D15G1|3|M|
+IB2200046063#1	vào		25	→108	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403A15G2(CHINA)|LTP164S12||LANDTOPPERKINSSERIES|MODEL|LTP17P
+IB2200046063#1	đổi hạng	25	26	96→96	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|2110D||MODEL:EPS18RCA3S|18KVA|3PHASE|50HZ|POWER(KVA)|18|ENGINEMODEL|2110D|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|
+IB2200046063#1	đổi hạng	26	27	94→94	sr-genset	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sr-genset|4AW|SAL164D2||50|400|12|15|132|165|SRGENSET|4AW|SRGENSET|SAL164D2|PDF
+IB2200046063#1	đổi hạng	27	28	94→94	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|3M18G0/5|||VR155S5|15|12|15|12|RAYWIN|3M18G0/5|[EN][RU][ES][PT]
+IB2200046063#1	đổi hạng	28	29	94→94	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|2105D||MODEL:EPS15RCA3S|15KVA|3PHASE|50HZ|POWER(KVA)|15|ENGINEMODEL|2105D|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|
+IB2200046063#1	ra	29		94→94	elitech-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	elitech-power|YN27GB2||MODEL:EPS15YNA3S|150KVA|3PHASE|50HZ|POWER(KVA)|150|ENGINEMODEL|YN27GB2|PHASE|3PHASE|FREQUENCY(HZ)
+IB2200052056#0	vào		18	→113	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403D11G(CHINA)|LTP164S7||LANDTOPPERKINSSERIES|MODEL|LTP10P
+IB2200052056#0	đổi hạng	18	19	100→100	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|TR2||TR2|TR2G1500FBI118KVAPRP50HZTR2G1500FSFBSAE4|118KVAPRP50HZ
+IB2200052056#0	đổi hạng	19	20	99→99	caterpillar	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	caterpillar|C1.1||9585DE95E3C1.1R96/EUSTAGEIIIAEQUIVALENT
+IB2200052056#0	đổi hạng	20	21	99→99	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|3D11G3/A|||VR95S5|9|7|9|7|RAYWIN|3D11G3/A|[EN][RU][ES][PT]
+IB2200052056#0	đổi hạng	21	22	99→99	kubota-japan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kubota-japan|D1703|||MODEL|UNIT|SQ1120|FREQUENCY|HZ|50|STANDBYOUTPUT|KVA(KW)|118(118)|PRIMEOUTPUT|KVA(KW)|112(112)|VOLTA
+IB2200052056#0	đổi hạng	22	23	87→87	xingguang-jiangsu	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	xingguang-jiangsu|ZS195|STC8||XG8GF|8/10|ZS195|STC8|1140×780×995|480
+IB2200052056#0	đổi hạng	23	24	87→87	mahindra-powerol	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	mahindra-powerol|M2155G1||DGMODELM10DRMB15DR
+IB2200052056#0	đổi hạng	24	25	87→87	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|3M18G4/5||MODEL:EPS103VR|10KVA|3PHASE|50HZ|POWER(KVA)|10|ENGINEMODEL|3M18G4/5|PHASE|3PHASE|FREQUENCY(HZ)|5
+IB2200052056#0	đổi hạng	25	26	67→67	world-power-fuzhou	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	world-power-fuzhou|403D11G1|||WDPGP9|7|9|8|10|403D11G1|3|M|
+IB2200052056#0	đổi hạng	26	27	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EVG1S515||LP311EVG1S5151112101118108811ECUSTAGEVCHANGEABLE$3,900
+IB2200052056#0	đổi hạng	27	28	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EG1||LP311EG111121011180108811132151221359612106132ECUSTAGEIIICHANGEABLE$3,241
+IB2200052056#0	đổi hạng	28	29	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|SA315G2||SA315G21011931038109111213211312510120106132ELECTRICSTAGEIICHANGEABLE$2,248
+IB2200052056#0	ra	29		37→37	long-gen	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	long-gen|385D|WHI164B||LGXL11|8|10|9|11|385D|WHI164B|1450*650*1100|400|1600*800*1100|600|DOWNLOAD
+IB2200060818#0	đổi hạng	20	19	204→204	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|R6105BZCD|UC274C||82|90|103|113|RICARDO|R6105BZCD|92|UC274C
+IB2200060818#0	đổi hạng	21	20	200→200	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|4RT110D|BW274D||BW12375S|90|113|99|124|4RT110D|110|BW274D
+IB2200060818#0	đổi hạng	22	21	195→195	victory-generator	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	victory-generator|BF6L913CD|||VD100F|50|90|1125|100|125|BF6L913CD|221|ELECTRONIC|TURBOCHARGED|102*125|6128
+IB2200060818#0	đổi hạng	23	22	195→195	sunny-weifang	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sunny-weifang|6105ZLD|TFW904||DB90GF|90/1125|6105ZLD|TFW904|2400*780*1240|1600
+IB2200060818#0	đổi hạng	24	23	194→194	yongcai-elecmama	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	yongcai-elecmama|WP6CD132E200|||CCFJ90JWWC|90|113|WEICHAI|WP6CD132E200|120KW|6|18|MPH904|SBHW4D90
+IB2200060818#0	đổi hạng	25	24	187→187	victory-generator	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	victory-generator|R6105ZLD|||V100T|50|90|1125|100|125|R6105ZLD|<=231|<=163|2350*800*1270|1350|2800*1150*1610|1500
+IB2200060818#0	đổi hạng	26	25	184→184	victory-generator	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	victory-generator|1006TG2A|||V100L|60|92|115|100|125|1006TG2A|205|6|100|127|161|277|2620*770*1570|1580
+IB2200060818#0	đổi hạng	27	26	182→182	sr-genset	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sr-genset|NEF45TE2PA100|UCI274C||113|91|103|82|NEF45TE2PA100|FPT|UCI274C|TALA44D|/
+IB2200060818#0	đổi hạng	28	27	181→181	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|R6105ZDS||MODEL:EPS110KFA3S|110KVA|3PHASE|50HZ|POWER(KVA)|110|ENGINEMODEL|R6105ZDS|PHASE|3PHASE|FREQUENCY(
+IB2200060818#0	đổi hạng	29	28	181→181	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|R6105AZD||MODEL:EPS110RCA3S|110KVA|3PHASE|50HZ|POWER(KVA)|110|ENGINEMODEL|R6105AZD|PHASE|3PHASE|FREQUENCY(
+IB2200060818#0	đổi hạng	30	29	179→179	victory-generator	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	victory-generator|BF6L913D|||VD100F|60|90|1125|100|125|BF6L913D|228|ELECTRONIC|TURBOCHARGED|102*125|6128
+IB2200060818#0	vào		30	179→179	gordon-power	RANK31+:dòng đã có (hạng >30) lên top do dòng khác rời / điểm đổi	gordon-power|R6105AZD|||GDW125|90|1125|100|125|R6105AZD|1800|110|2987|6105×135|701|199×100×135|270×102×152
+IB2200060818#0	ra	19		211→	kaichen-jiangsu	LOST:dòng mất	kaichen-jiangsu|R6105IZLD|||96|120|1056|132|120KVA|RICARDO|R6105IZLD|KAICHEN|KCI120|MECHANICAL|SILENTTYPE|2700*1100*1700
+IB2200064629#0	vào		12	→450	bobig-power	NEW:dòng NCC khác mới	bobig-power|4Z30G11|BW184FS||BSD275S|20|25|22|28|4Z30G11|27|BW184FS
+IB2200064629#0	vào		13	→450	bobig-power	NEW:dòng NCC khác mới	bobig-power|4Z30G21|BW184FS||BSD275S|20|25|22|28|4Z30G21|27|BW184FS
+IB2200064629#0	đổi hạng	12	14	444→444	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|4DW9235D|JET184F/22KW||XC28|28|22|25|20|4DW9235D/26KW|L4|MECH|254|90×100|JET184F/22KW|1450*650*1050|650|2000*9
+IB2200064629#0	đổi hạng	13	15	443→443	wintpower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	wintpower|JE493DB04|PI144D||WTIS22|16/20|18/22|JE493DB04|PI144D
+IB2200064629#0	đổi hạng	14	16	437→437	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|JE493DB04|JET184D/16KW||IS22|22|176|20|16|JE493DB04/21KW|L4|MECHANICAL|2771|93×102|JET184D/16KW
+IB2200064629#0	đổi hạng	15	17	429→429	wintpower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	wintpower|N490D|WT184G18||WTQ22|16/20|176/22|N490D|WT184G18
+IB2200064629#0	đổi hạng	16	18	426→426	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|Y490DP|BC184ES||APYD19|50HZ|19|209|24|26|BC184ES|Y490DP|24KW/1500RPM
+IB2200064629#0	đổi hạng	17	19	420→420	sunny-weifang	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sunny-weifang|495D|STC20||DB20GF|20/25|495D|STC20|1600*590*1350|800
+IB2200064629#0	vào		26	→404	koten-power	NEW:dòng NCC khác mới	koten-power|4Z30G11|||MODEL|KS25D5|KS25D6|FREQUENCY|50HZ|60HZ|PHASE|3PH|3PH|VOLTAGE|230/400V|127/220V|PRIMEPOWER|20KW/25
+IB2200064629#0	đổi hạng	26	27	404→404	sr-genset	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sr-genset|4Z27G12|SA18420||24|22|22|20|4Z27G12|MECH|SA18420|1510*900*980|1900*900*1100
+IB2200064629#0	vào		28	→404	voltgent	NEW:dòng NCC khác mới	voltgent|4Z30G21|||VSC2755E|275|22|25|20|SDEC|4Z30G21|[EN][RU][ES][PT]
+IB2200064629#0	đổi hạng	27	29	404→404	hosem-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	hosem-power|4BT39G2|||POWERRANGE|15KW125KW|ENGINEMODEL|4BT39G2|FREQUENCY|50HZ|VOLTAGE|230V/400V|STANDBYOUTPUT|22KW|PRIME
+IB2200064629#0	đổi hạng	28	30	404→404	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|K4100D|||UH25GF|20|25|K4100D|
+IB2200064629#0	ra	18		419→419	bobig-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	bobig-power|4DW9129DYFD10W|BW184ES||BFA22|16|20|18|22|4DW9129DYFD10W|21|BW184ES|1400*610*1160|1900*850*1000
+IB2200064629#0	ra	19		418→418	bobig-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	bobig-power|JE493DB03|BW184E||BJL275S|20|25|22|28|SILENT|60|JE493DB03|28|BW184E|S0L2G1|TALA40G|2000*850*1050
+IB2200064629#0	ra	29		397→397	voltgent	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	voltgent|BFM3G3|||VDE225|22|18|20|16|DEUTZ|BFM3G3|[EN][RU][ES][PT]
+IB2200064629#0	ra	30		396→396	victory-generator	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	victory-generator|4DW9138D|||V22XC|60|20|25|22|275|4DW9138D|4|NATURAL|DIRECTINJECTION|2545|90*100|≤5|≤243|1950*900*1150
+IB2200073825#0	vào		22	245→269	bobig-power	SCORE:động cơ / đầu phát có tờ landtop	bobig-power|4ZTAA41G31|BW224G||BSD88S|64|80|70|88|4ZTAA41G31|74|BW224G
+IB2200073825#0	đổi hạng	22	23	269→269	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|SC4H115D2|JET224G||SD88|88|70|80|64|SC4H115D2|L4|ELECTRIC|43|105X124|JET224G
+IB2200073825#0	vào		24	245→269	jet-power	SCORE:động cơ / đầu phát có tờ landtop	jet-power|4ZTAA41G31|JET224G||SD88|88|70|80|64|4ZTAA41G31|4L|105×118|41|192|JET224G
+IB2200073825#0	đổi hạng	23	25	264→264	longkai-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	longkai-power|6BT59G1|LK274C||POWERYOURFUTURE|6BT59G1|CUMMINSGENERATOR|PRIMEPOWER:|75KW/9375KVAGENERATORWILLBEREADYTORUN
+IB2200073825#0	đổi hạng	24	26	263→263	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|CA4DF212D|UC224G||GENSETMODEL|APX15|APX50|APX60|APX85|PRIMEOUTPUT(KVA/KW)|15/12|50/40|60/48|85/68|STANDBYOUT
+IB2200073825#0	đổi hạng	25	27	263→263	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|CA4DF212D|224G||UX85GF|68|85|CA4DF212D|84|4|110*125|475|17|224G|2100×900×1400|1300
+IB2200073825#0	đổi hạng	27	28	256→256	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|D1146|LSA442VS3||RDL72|72/90|79/99|D1146|LSA442VS3|2200×820×1370|2900×1080×1600|1300|2800
+IB2200073825#0	đổi hạng	28	29	255→255	gb-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	gb-power|1104CE44TAG1|UCI224G|STANDARDFEATURES|MODEL|GBP80|STANDBYPOWER(50HZ)|704KW/88KVA|PRIMEPOWER(50HZ)|64KW/80KVA|EN
+IB2200073825#0	đổi hạng	29	30	252→252	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|LR4M3LD|UC274C||APYT75|50|3|75|83|94|103|UC274C|LR4M3LD
+IB2200073825#0	ra	26		256→256	jet-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	jet-power|WP41D100E200|JET224G1||WP100|100|80|90|72|WP41D100E200|4L|MECHANICAL|105×130|45|16|JET224G1
+IB2200073825#0	ra	30		252→252	dingbo	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	dingbo|1104C44TAG1|MP754||XG75GF|75/9375|83/10375|1104C44TAG1|MP754|1950X750X1250|1250
+IB2200095862#0	vào		25	245→269	bobig-power	SCORE:động cơ / đầu phát có tờ landtop	bobig-power|4ZTAA41G31|BW224G||BSD88S|64|80|70|88|4ZTAA41G31|74|BW224G
+IB2200095862#0	vào		26	245→269	jet-power	SCORE:động cơ / đầu phát có tờ landtop	jet-power|4ZTAA41G31|JET224G||SD88|88|70|80|64|4ZTAA41G31|4L|105×118|41|192|JET224G
+IB2200095862#0	đổi hạng	25	27	263→263	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|CA4DF212D|UC224G||GENSETMODEL|APX15|APX50|APX60|APX85|PRIMEOUTPUT(KVA/KW)|15/12|50/40|60/48|85/68|STANDBYOUT
+IB2200095862#0	đổi hạng	26	28	263→263	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|CA4DF212D|224G||UX85GF|68|85|CA4DF212D|84|4|110*125|475|17|224G|2100×900×1400|1300
+IB2200095862#0	đổi hạng	27	29	256→256	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|WP41D100E200|JET224G1||WP100|100|80|90|72|WP41D100E200|4L|MECHANICAL|105×130|45|16|JET224G1
+IB2200095862#0	đổi hạng	28	30	256→256	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|D1146|LSA442VS3||RDL72|72/90|79/99|D1146|LSA442VS3|2200×820×1370|2900×1080×1600|1300|2800
+IB2200095862#0	ra	29		255→255	gb-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	gb-power|1104CE44TAG1|UCI224G|STANDARDFEATURES|MODEL|GBP80|STANDBYPOWER(50HZ)|704KW/88KVA|PRIMEPOWER(50HZ)|64KW/80KVA|EN
+IB2200095862#0	ra	30		252→252	acepow-fuan	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	acepow-fuan|LR4M3LD|UC274C||APYT75|50|3|75|83|94|103|UC274C|LR4M3LD
+IB2200106999#0	vào		8	1165→1183	landtop-fuzhou	SCORE:landtop điểm đổi (thêm khoá thông số từ tờ)	landtop-fuzhou|R6105AZLD|LTP274S100||LTP138R|138|110|125|100|MECHANICAL|R6105AZLD|LTP274S100
+IB2200106999#0	đổi hạng	28	27	255→255	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|1106A70TG1|UCI274ES||UP125GF|100|125|1106A70TG1|PERKINS|118|6L|105×135|701|234|UCI274ES|2240X960X1315|1030
+IB2200106999#0	đổi hạng	29	28	254→254	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|TD226B6D|LSA442VS45||RDL9460|944/118|104/130|TD226B6D|LSA442VS45|2200×800×1500|2900×1080×1650|1250|1850
+IB2200106999#0	đổi hạng	30	29	243→243	dingbo	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	dingbo|YC6B155LD20|TFW2904A||XG90GF|90/1125|99/12375|YC6B155LD20|TFW2904A|2350X950X1400|1200
+IB2200106999#0	vào		30	242→242	uleengen	RANK31+:dòng đã có (hạng >30) lên top do dòng khác rời / điểm đổi	uleengen|WP6CD132E200|MPH904||CCFJ90W|90|113|WP6CD132E200|120|6|105*130|675|1500|IMOII|MPH904|2250*1035*1400|1450
+IB2200106999#0	ra	8		1175→1175	jianghao-genset	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	jianghao-genset|R6105AZLD|||JHW100GF|100|125|180|R6105AZLD|6|105*115|36|238|2300*800*1500|1500|CLICK
+IB2200106999#0	ra	27		255→	jet-power	LOST:dòng mất	jet-power|R6105IZLD|JET274D1||GF138|138|110|125|100|R6105IZLD|L6|MECHANICAL|71|105×135|JET274D1
+IB2300018261#0	vào		29	249→265	bobig-power	SCORE:động cơ / đầu phát có tờ landtop	bobig-power|WP12D353E200|BW314DS||BWC344S|250|313|WP12D353E200|288|BW314DS
+IB2300018261#0	đổi hạng	29	30	265→265	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|WP12D317E200|BW314DS||BWC344|250|313|275|344|WP12D317E200|288|BW314DS|3100*1050*2100|3900*1400*1950
+IB2300018261#0	ra	30		265→265	rise-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	rise-power|P126TI|LSA462L9||RDL25060|250/313|275/344|P126TI|LSA462L9|2900×1050×1550|3900×1300×1850|2200|4200
+IB2300030889#0	vào		19	→137	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|1104C44TAG2(CHINA)|LTP274S80||LANDTOPPERKINSSERIES|MODEL|LTP110P
+IB2300030889#0	đổi hạng	19	20	131→131	bdadl-shanghai	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bdadl-shanghai|TAD551GE|||BDAV80|80/100|沃尔沃遍达|TAD551GE(欧三)|4|476|13|≤195|2200*760*1400|1150
+IB2300030889#0	đổi hạng	20	21	115→115	changchai	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	changchai|4H11V16|DAC274C||机组参数|额定功率(KVA)|30|40|50|63|75|100|备用功率(KVA)|33|44|55|70|82|110|额定功率((KW)|25|32|40|50|60|80|备用
+IB2300030889#0	đổi hạng	21	22	105→105	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|4D36TIG00/5|||VR1005S5|100|80|100|80|RAYWIN|4D36TIG00/5|[EN][RU][ES][PT]
+IB2300030889#0	đổi hạng	22	23	105→105	aksa-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	aksa-power|A4CRX46TI||400/2318801108000100159
+IB2300030889#0	đổi hạng	23	24	105→105	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|4D36TIG00/5||MODEL:EPS1003VR|100KVA|3PHASE|50HZ|POWER(KVA)|100|ENGINEMODEL|4D36TIG00/5|PHASE|3PHASE|FREQUE
+IB2300030889#0	đổi hạng	24	25	105→105	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|YN4E150||MODEL:EPS100YNA3S|1000KVA|3PHASE|50HZ|POWER(KVA)|1000|ENGINEMODEL|YN4E150|PHASE|3PHASE|FREQUENCY(
+IB2300030889#0	đổi hạng	25	26	105→105	mahindra-powerol	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	mahindra-powerol|H4485G2|||GENSETRATING(KVA)|100KVA|125KVA|160KVA
+IB2300030889#0	đổi hạng	26	27	92→92	fdk-energy	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	fdk-energy|M6M165D|||O125H1CONTACT|125KVA/100KW|113KVA/90KW|M6M165D|OMDL1004|OMD4800|CLICKHERE
+IB2300030889#0	đổi hạng	27	28	86→86	sr-genset	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sr-genset|4FWZL1|SAL274C2||50|400|95|11875|1045|130625|SRGENSET|4FWZL1|SRGENSET|SAL274C2|PDF
+IB2300030889#0	ra	28		85→85	elitech-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	elitech-power|YN4EL190||MODEL:EPS120YNA3S|1200KVA|3PHASE|50HZ|POWER(KVA)|1200|ENGINEMODEL|YN4EL190|PHASE|3PHASE|FREQUENC
+IB2300035759#0	vào		18	→113	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403D11G(CHINA)|LTP164S7||LANDTOPPERKINSSERIES|MODEL|LTP10P
+IB2300035759#0	đổi hạng	18	19	99→99	caterpillar	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	caterpillar|C1.1||9585DE95E3C1.1R96/EUSTAGEIIIAEQUIVALENT
+IB2300035759#0	đổi hạng	19	20	99→99	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|3D11G3/A|||VR95S5|9|7|9|7|RAYWIN|3D11G3/A|[EN][RU][ES][PT]
+IB2300035759#0	đổi hạng	20	21	99→99	kubota-japan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kubota-japan|D1703|||MODEL|UNIT|SQ1120|FREQUENCY|HZ|50|STANDBYOUTPUT|KVA(KW)|118(118)|PRIMEOUTPUT|KVA(KW)|112(112)|VOLTA
+IB2300035759#0	đổi hạng	21	22	87→87	xingguang-jiangsu	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	xingguang-jiangsu|ZS195|STC8||XG8GF|8/10|ZS195|STC8|1140×780×995|480
+IB2300035759#0	đổi hạng	22	23	87→87	mahindra-powerol	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	mahindra-powerol|M2155G1||DGMODELM10DRMB15DR
+IB2300035759#0	đổi hạng	23	24	87→87	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|3M18G4/5||MODEL:EPS103VR|10KVA|3PHASE|50HZ|POWER(KVA)|10|ENGINEMODEL|3M18G4/5|PHASE|3PHASE|FREQUENCY(HZ)|5
+IB2300035759#0	đổi hạng	24	25	67→67	world-power-fuzhou	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	world-power-fuzhou|403D11G1|||WDPGP9|7|9|8|10|403D11G1|3|M|
+IB2300035759#0	đổi hạng	25	26	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EVG1S515||LP311EVG1S5151112101118108811ECUSTAGEVCHANGEABLE$3,900
+IB2300035759#0	đổi hạng	26	27	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EG1||LP311EG111121011180108811132151221359612106132ECUSTAGEIIICHANGEABLE$3,241
+IB2300035759#0	đổi hạng	27	28	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|SA315G2||SA315G21011931038109111213211312510120106132ELECTRICSTAGEIICHANGEABLE$2,248
+IB2300035759#0	đổi hạng	28	29	37→37	long-gen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	long-gen|385D|WHI164B||LGXL11|8|10|9|11|385D|WHI164B|1450*650*1100|400|1600*800*1100|600|DOWNLOAD
+IB2300035759#0	ra	29		37→37	zhengdian-zhengzhou	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	zhengdian-zhengzhou|1100|STC84||CCFJ8XX|8/10|144|1100|STC84|1100×480×1000|325
+IB2300048778#0	vào		27	93→167	landtop-fuzhou	SCORE:landtop điểm đổi (thêm khoá thông số từ tờ)	landtop-fuzhou|ZH490D|LTP164S10||LTP14R|14|11|13|10|MECHANICAL|ZH490D|LTP164S10
+IB2300048778#0	đổi hạng	27	28	160→160	comappower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	comappower|V1505E2BG|||COM12K|12KVA|99KW|113KVA|9KW|V1505E2BG|4|COM12K
+IB2300048778#0	đổi hạng	28	29	159→159	mecca-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	mecca-power|4DW8123D|||MC14F|14|11|13|10|4DW8123D|CN|28|4|2270|M/E|1680*650*1030|508
+IB2300048778#0	đổi hạng	29	30	155→155	ettes-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	ettes-power|403D11G★|||EP12|9|11|10|12|403D11G★|TBA|3L|TBA|1300*690*1320|280|
+IB2300048778#0	ra	30		153→153	powerzoo	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	powerzoo|V1505E2BG|||K12P5|96/12|106/132|V1505E2BG|VIEWDETAIL»
+IB2300067330#0	vào		25	→95	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403A15G1(CHINA)|LTP164S10||LANDTOPPERKINSSERIES|MODEL|LTP14P
+IB2300067330#0	đổi hạng	25	26	91→91	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|2105D||MODEL:EPS125RCA3S|12KVA|3PHASE|50HZ|POWER(KVA)|12|ENGINEMODEL|2105D|PHASE|3PHASE|FREQUENCY(HZ)|50HZ
+IB2300067330#0	đổi hạng	26	27	86→86	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|YN27GB1||MODEL:EPS13YNA3S|125KVA|3PHASE|50HZ|POWER(KVA)|125|ENGINEMODEL|YN27GB1|PHASE|3PHASE|FREQUENCY(HZ)
+IB2300067330#0	đổi hạng	27	28	77→77	kubota-japan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kubota-japan|D1005|||MODEL|UNIT|J112|FREQUENCY|HZ|50|STANDBYOUTPUT|KVA(KW)|132(132)|PRIMEOUTPUT|KVA(KW)|120(120)|VOLTAGE
+IB2300067330#0	đổi hạng	28	29	71→71	zc-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	zc-power|1100F(E)||||SPECIFICATION|ZC5S|ZC65S|ZC10S|RATEDPOWER|50KW/625KVA|65KW/81KVA|100KW/125KVA|MAXPOWER|55KW|70KW|10
+IB2300067330#0	đổi hạng	29	30	61→61	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EVG1S818||LP311EVG1S81813215122149612106132ECUSTAGEVCHANGEABLE$3,900
+IB2300067330#0	ra	30		49→49	world-power-fuzhou	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	world-power-fuzhou|403D15G1|||WDPGP13|10|13|11|14|403D15G1|3|M|
+IB2300083611#0	vào		20	→129	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|1104A44TG1(CHINA)|LTP224S52||LANDTOPPERKINSSERIES|MODEL|LTP72P
+IB2300083611#0	đổi hạng	20	21	128→128	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|4V33|SLW60||RXL56|56/70|62/77|4V33|SLW60|1680×610×1010|790
+IB2300083611#0	đổi hạng	21	22	114→114	perkins-wuxi	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	perkins-wuxi|1104A44TG|||TYPICALELECTRICALOUTPUT|65100KVA(5280KWE)65100KVA(5280KWE)
+IB2300083611#0	đổi hạng	22	23	111→111	bdadl-shanghai	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bdadl-shanghai|DB58|||BDA50GF|50|625|韩国斗山|DB58|6|102*118|5785|215|2000×730×1150|900
+IB2300083611#0	đổi hạng	23	24	109→109	changchai	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	changchai|4G33V16|DAC224E||机组参数|额定功率(KVA)|30|40|50|63|75|100|备用功率(KVA)|33|44|55|70|82|110|额定功率((KW)|25|32|40|50|60|80|备用
+IB2300083611#0	đổi hạng	24	25	105→105	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|4105ZD||MODEL:EPS60RCA3S|60KVA|3PHASE|50HZ|POWER(KVA)|60|ENGINEMODEL|4105ZD|PHASE|3PHASE|FREQUENCY(HZ)|50H
+IB2300083611#0	đổi hạng	25	26	105→105	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|4D30TIG01/5||MODEL:EPS603VR|60KVA|3PHASE|50HZ|POWER(KVA)|60|ENGINEMODEL|4D30TIG01/5|PHASE|3PHASE|FREQUENCY
+IB2300083611#0	đổi hạng	26	27	103→103	bdadl-shanghai	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bdadl-shanghai|YCD4J22D|||BDAY50|50/625|玉柴动力|YCD4J22D|4|433|13|≤215|1800*700*1250|700
+IB2300083611#0	đổi hạng	27	28	101→101	sr-genset	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sr-genset|4BMZ1|SAL224E2||50|400|50|625|55|6875|SRGENSET|4BMZ1|SRGENSET|SAL224E2|PDF
+IB2300083611#0	đổi hạng	28	29	101→101	xingguang-jiangsu	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	xingguang-jiangsu|4105ZD|STC50||XG50GF|50/625|4105ZD|STC50|1800×700×1500|1000
+IB2300083611#0	đổi hạng	29	30	100→100	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|4D36TIG03/5||MODEL:EPS633VR|63KVA|3PHASE|50HZ|POWER(KVA)|63|ENGINEMODEL|4D36TIG03/5|PHASE|3PHASE|FREQUENCY
+IB2300083611#0	ra	30		97→97	voltgent	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	voltgent|4D36TIG03/5|||VR655S5|65|52|65|52|RAYWIN|4D36TIG03/5|[EN][RU][ES][PT]
+IB2300089150#0	vào		16	194→218	eastern-lion-fuan	SCORE:động cơ / đầu phát có tờ landtop	eastern-lion-fuan|ZH4105ZD|EL224D||GF/GFSHC56|40|50|44|56|ZH4105ZD|52|EL224D|40|RUIFEN6120|DETAIL
+IB2300089150#0	đổi hạng	16	17	218→218	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|CATC4.4|LC1514N||DE55E2|50|40|55|44|CATC4.4|LC1514N|4|44|<172|8|126|1925*1120*1361|916
+IB2300089150#0	đổi hạng	17	18	218→218	rcg-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rcg-power|4HTAA43G31|WR224D||RSC50D5S|50KVA/40KW|55KVA/44KW|4HTAA43G31|WR224D|PDF
+IB2300089150#0	đổi hạng	18	19	218→218	longkai-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	longkai-power|N4105ZDS|||LG40KF|55|44|50|40|N4105ZDS|OP1700*750*1150|AT2288*950*1280|
+IB2300089150#0	đổi hạng	19	20	218→218	victory-generator	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	victory-generator|WP4D66E200|||V45F|50|40|50|45|56|WP4D66E200|225|4|105|120|416|1025|168|24V|1950X1000X1450|1020
+IB2300089150#0	đổi hạng	20	21	218→218	dingbo	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	dingbo|YC4D75D34|TFW2404A||XG40GF|40/50|44/55|YC4D75D34|TFW2404A|1850X760X1300|900
+IB2300089150#0	vào		22	194→218	minsun-motor	SCORE:động cơ / đầu phát có tờ landtop	minsun-motor|ZH4105ZD|SYA224D||GFR50|50|40|ZH4105ZD|SYA224D
+IB2300089150#0	đổi hạng	21	23	218→218	minsun-motor	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	minsun-motor|1104A44TG1|SYA224D||GFP50|50|40|1104A44TG1|SYA224D
+IB2300089150#0	đổi hạng	22	24	218→218	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|F6L912|224D||UD50GF|40|50|F6L912|48|6|100*120|5655|98|224D|2250×800×1350|1150
+IB2300089150#0	đổi hạng	23	25	218→218	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|K4102ZD|224D||UH50GF|40|50|K4102ZD|224D
+IB2300089150#0	đổi hạng	24	26	213→213	powerzoo	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	powerzoo|YC4D65D20|||Y45P6|36/45|40/50|YC4D65D20|VIEWDETAIL»
+IB2300089150#0	đổi hạng	25	27	211→211	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|N4100ZDS42|BW224C||BW495S|36|45|40|50|N4100ZDS42|42|BW224C
+IB2300089150#0	đổi hạng	26	28	207→207	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|4DX2365DYFD10W|UC224D||APF38|38|475|418|5225|UC224D|40|44|4DX2365DYFD10W
+IB2300089150#0	đổi hạng	27	29	203→203	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|R4105CD|UC224D||37|41|46|51|RICARDO|R4105CD|42|UC224D
+IB2300089150#0	đổi hạng	28	30	203→203	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|K4102ZCD|UC224D||37|41|46|51|RICARDO|K4102ZCD|44|UC224D
+IB2300089150#0	ra	29		202→202	kaichen-jiangsu	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	kaichen-jiangsu|R4105ZD|||40|50|44|55|50KVA|RICARDO|R4105ZD|KAICHEN|KCI50|MECHANICAL|SILENTTYPE|2400*1000*1500|1250|60AH
+IB2300089150#0	ra	30		202→202	kaihua-genset	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	kaihua-genset|YC4D65D20|||KH40GF|55|50|YC4D65D20|1810*780*1120|740
+IB2300089882#0	đổi hạng	26	25	113→113	jianghao-genset	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jianghao-genset|K4100ZD|||JHW40GF|40|50|72|K4100ZD|4|100*115|36|238|1800*720*1200|750|CLICK
+IB2300089882#0	đổi hạng	27	26	105→105	sr-genset	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sr-genset|4BMZ|SAL224C1||50|400|40|50|44|55|SRGENSET|4BMZ|SRGENSET|SAL224C1|PDF
+IB2300089882#0	đổi hạng	28	27	105→105	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|4F24TIG12||MODEL:EPS503VR|50KVA|3PHASE|50HZ|POWER(KVA)|50|ENGINEMODEL|4F24TIG12|PHASE|3PHASE|FREQUENCY(HZ)
+IB2300089882#0	đổi hạng	29	28	105→105	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|4105ZD||MODEL:EPS50RCA3S|50KVA|3PHASE|50HZ|POWER(KVA)|50|ENGINEMODEL|4105ZD|PHASE|3PHASE|FREQUENCY(HZ)|50H
+IB2300089882#0	đổi hạng	30	29	93→93	fdk-energy	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	fdk-energy|M4M075D|||O63H1CONTACT|63KVA/50KW|56KVA/45KW|M4M075D|OMDL504|OMD4800|CLICKHERE
+IB2300089882#0	vào		30	93→93	voltgent	RANK31+:dòng đã có (hạng >30) lên top do dòng khác rời / điểm đổi	voltgent|4D30TIG01/5|||VR565S5|56|45|56|45|RAYWIN|4D30TIG01/5|[EN][RU][ES][PT]
+IB2300089882#0	ra	25		113→	bauer-generator	LOST:dòng mất	bauer-generator|ZH4102ZD||DAUERLEISTUNG[KW/KVA/PS]40/50/54,39
+IB2300133361#0	vào		18	→113	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403D11G(CHINA)|LTP164S7||LANDTOPPERKINSSERIES|MODEL|LTP10P
+IB2300133361#0	đổi hạng	18	19	100→100	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|TR2||TR2|TR2G1500FBI118KVAPRP50HZTR2G1500FSFBSAE4|118KVAPRP50HZ
+IB2300133361#0	đổi hạng	19	20	99→99	caterpillar	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	caterpillar|C1.1||9585DE95E3C1.1R96/EUSTAGEIIIAEQUIVALENT
+IB2300133361#0	đổi hạng	20	21	99→99	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|3D11G3/A|||VR95S5|9|7|9|7|RAYWIN|3D11G3/A|[EN][RU][ES][PT]
+IB2300133361#0	đổi hạng	21	22	99→99	kubota-japan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kubota-japan|D1703|||MODEL|UNIT|SQ1120|FREQUENCY|HZ|50|STANDBYOUTPUT|KVA(KW)|118(118)|PRIMEOUTPUT|KVA(KW)|112(112)|VOLTA
+IB2300133361#0	đổi hạng	22	23	87→87	xingguang-jiangsu	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	xingguang-jiangsu|ZS195|STC8||XG8GF|8/10|ZS195|STC8|1140×780×995|480
+IB2300133361#0	đổi hạng	23	24	87→87	mahindra-powerol	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	mahindra-powerol|M2155G1||DGMODELM10DRMB15DR
+IB2300133361#0	đổi hạng	24	25	87→87	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|3M18G4/5||MODEL:EPS103VR|10KVA|3PHASE|50HZ|POWER(KVA)|10|ENGINEMODEL|3M18G4/5|PHASE|3PHASE|FREQUENCY(HZ)|5
+IB2300133361#0	đổi hạng	25	26	67→67	world-power-fuzhou	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	world-power-fuzhou|403D11G1|||WDPGP9|7|9|8|10|403D11G1|3|M|
+IB2300133361#0	đổi hạng	26	27	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EVG1S515||LP311EVG1S5151112101118108811ECUSTAGEVCHANGEABLE$3,900
+IB2300133361#0	đổi hạng	27	28	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EG1||LP311EG111121011180108811132151221359612106132ECUSTAGEIIICHANGEABLE$3,241
+IB2300133361#0	đổi hạng	28	29	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|SA315G2||SA315G21011931038109111213211312510120106132ELECTRICSTAGEIICHANGEABLE$2,248
+IB2300133361#0	ra	29		37→37	long-gen	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	long-gen|385D|WHI164B||LGXL11|8|10|9|11|385D|WHI164B|1450*650*1100|400|1600*800*1100|600|DOWNLOAD
+IB2300135189#0	vào		28	86→142	eastern-lion-fuan	SCORE:động cơ / đầu phát có tờ landtop	eastern-lion-fuan|ZH4105D|EL184H||GF/GFSHC42|30|38|33|42|ZH4105D|36|EL184H|30|RUIFEN6120|DETAIL
+IB2300135189#0	ra	28		139→139	yto	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	yto|Y4102D|||GDYD30|24KW/30KVA|26KW/33KVA|Y4102D|2000*900*1150
+IB2300165112#0	vào		19	→137	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|1104C44TAG2(CHINA)|LTP274S80||LANDTOPPERKINSSERIES|MODEL|LTP110P
+IB2300165112#0	đổi hạng	19	20	131→131	bdadl-shanghai	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bdadl-shanghai|TAD551GE|||BDAV80|80/100|沃尔沃遍达|TAD551GE(欧三)|4|476|13|≤195|2200*760*1400|1150
+IB2300165112#0	đổi hạng	20	21	115→115	changchai	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	changchai|4H11V16|DAC274C||机组参数|额定功率(KVA)|30|40|50|63|75|100|备用功率(KVA)|33|44|55|70|82|110|额定功率((KW)|25|32|40|50|60|80|备用
+IB2300165112#0	đổi hạng	21	22	105→105	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|4D36TIG00/5|||VR1005S5|100|80|100|80|RAYWIN|4D36TIG00/5|[EN][RU][ES][PT]
+IB2300165112#0	đổi hạng	22	23	105→105	aksa-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	aksa-power|A4CRX46TI||400/2318801108000100159
+IB2300165112#0	đổi hạng	23	24	105→105	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|4D36TIG00/5||MODEL:EPS1003VR|100KVA|3PHASE|50HZ|POWER(KVA)|100|ENGINEMODEL|4D36TIG00/5|PHASE|3PHASE|FREQUE
+IB2300165112#0	đổi hạng	24	25	105→105	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|YN4E150||MODEL:EPS100YNA3S|1000KVA|3PHASE|50HZ|POWER(KVA)|1000|ENGINEMODEL|YN4E150|PHASE|3PHASE|FREQUENCY(
+IB2300165112#0	đổi hạng	25	26	105→105	mahindra-powerol	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	mahindra-powerol|H4485G2|||GENSETRATING(KVA)|100KVA|125KVA|160KVA
+IB2300165112#0	đổi hạng	26	27	92→92	fdk-energy	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	fdk-energy|M6M165D|||O125H1CONTACT|125KVA/100KW|113KVA/90KW|M6M165D|OMDL1004|OMD4800|CLICKHERE
+IB2300165112#0	đổi hạng	27	28	86→86	sr-genset	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sr-genset|4FWZL1|SAL274C2||50|400|95|11875|1045|130625|SRGENSET|4FWZL1|SRGENSET|SAL274C2|PDF
+IB2300165112#0	ra	28		85→85	elitech-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	elitech-power|YN4EL190||MODEL:EPS120YNA3S|1200KVA|3PHASE|50HZ|POWER(KVA)|1200|ENGINEMODEL|YN4EL190|PHASE|3PHASE|FREQUENC
+IB2300198424#0	vào		23	197→229	elitech-power	SCORE:động cơ / đầu phát có tờ landtop	elitech-power|ZH4105ZLD|||EPS60RKA3|RICARDO|40KVA|40KVA|ZH4105ZLD|50HZ|3PHASE|DOWNLOADPDF|EPS60RKA3RICARDO40KVADIESELGEN
+IB2300198424#0	đổi hạng	23	24	229→229	yongcai-elecmama	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	yongcai-elecmama|1004G|ELECMAMA184J||YCM32LO|44|35|40|32|LOVOL|1004G|40|4|69L/H|ELECMAMA184J|32KW
+IB2300198424#0	đổi hạng	24	25	229→229	wintpower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	wintpower|Y4102ZD|||WTYD44|44/35|40/32|124|Y4102ZD|4L|M|41|2300X950X1230|1090|1800X850X1130|890
+IB2300198424#0	vào		26	197→229	kaichen-jiangsu	SCORE:động cơ / đầu phát có tờ landtop	kaichen-jiangsu|ZH4105ZLD|||32|40|352|44|40KVA|RICARDO|ZH4105ZLD|KAICHEN|KCI40|MECHANICAL|SILENTTYPE|2200*950*1400|1120|
+IB2300198424#0	đổi hạng	25	27	229→229	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|4DX2153D|||VF445|44|352|40|32|FAWDE|4DX2153D|[EN][RU][ES][PT]
+IB2300198424#0	đổi hạng	26	28	229→229	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|YC4D60D21|||EPS40YCA3B|YUCHAI|40KVA|44KVA|YC4D60D21|50HZ|3PHASE|DOWNLOADPDF|EPS40YCA3BYUCHAI40KVADIESELGEN
+IB2300198424#0	đổi hạng	27	29	229→229	kaichen-jiangsu	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kaichen-jiangsu|YC4D60D25|||KCY40GF|32|40|35|44|YC4D60D25|
+IB2300198424#0	đổi hạng	28	30	229→229	longkai-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	longkai-power|Y4102D|||LG32YD|44|35|40|32|Y4102D|OP1700*750*1100|AT2288*950*1280|
+IB2300198424#0	ra	29		229→229	powerzoo	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	powerzoo|4DX2153D|||F40P6|32/40|35/44|4DX2153D|VIEWDETAIL»
+IB2300198424#0	ra	30		229→229	koten-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	koten-power|Y4102D|||KY40D6|32|40|35|44|Y4102D|
+IB2300213223#0	vào		27	93→167	landtop-fuzhou	SCORE:landtop điểm đổi (thêm khoá thông số từ tờ)	landtop-fuzhou|ZH490D|LTP164S10||LTP14R|14|11|13|10|MECHANICAL|ZH490D|LTP164S10
+IB2300213223#0	đổi hạng	27	28	160→160	comappower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	comappower|V1505E2BG|||COM12K|12KVA|99KW|113KVA|9KW|V1505E2BG|4|COM12K
+IB2300213223#0	đổi hạng	28	29	159→159	mecca-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	mecca-power|4DW8123D|||MC14F|14|11|13|10|4DW8123D|CN|28|4|2270|M/E|1680*650*1030|508
+IB2300213223#0	đổi hạng	29	30	155→155	ettes-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	ettes-power|403D11G★|||EP12|9|11|10|12|403D11G★|TBA|3L|TBA|1300*690*1320|280|
+IB2300213223#0	ra	30		153→153	powerzoo	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	powerzoo|V1505E2BG|||K12P5|96/12|106/132|V1505E2BG|VIEWDETAIL»
+IB2300239791#0	đổi hạng	22	21	105→105	sr-genset	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sr-genset|4BMZ|SAL224C1||50|400|40|50|44|55|SRGENSET|4BMZ|SRGENSET|SAL224C1|PDF
+IB2300239791#0	đổi hạng	23	22	105→105	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|4F24TIG12||MODEL:EPS503VR|50KVA|3PHASE|50HZ|POWER(KVA)|50|ENGINEMODEL|4F24TIG12|PHASE|3PHASE|FREQUENCY(HZ)
+IB2300239791#0	đổi hạng	24	23	105→105	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|4105ZD||MODEL:EPS50RCA3S|50KVA|3PHASE|50HZ|POWER(KVA)|50|ENGINEMODEL|4105ZD|PHASE|3PHASE|FREQUENCY(HZ)|50H
+IB2300239791#0	đổi hạng	25	24	93→93	fdk-energy	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	fdk-energy|M4M075D|||O63H1CONTACT|63KVA/50KW|56KVA/45KW|M4M075D|OMDL504|OMD4800|CLICKHERE
+IB2300239791#0	đổi hạng	26	25	93→93	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|4D30TIG01/5|||VR565S5|56|45|56|45|RAYWIN|4D30TIG01/5|[EN][RU][ES][PT]
+IB2300239791#0	vào		26	63→81	landtop-fuzhou	SCORE:landtop điểm đổi (thêm khoá thông số từ tờ)	landtop-fuzhou|4DX2265DHMS60W|LTP224S40||LTP55FW|55|44|50|40|4DX2265DHMS60W|FORTRUSTELECTRONIC|LTP224S40
+IB2300239791#0	ra	21		113→	bauer-generator	LOST:dòng mất	bauer-generator|ZH4102ZD||DAUERLEISTUNG[KW/KVA/PS]40/50/54,39
+IB2300254910#0	vào		24	119→193	landtop-fuzhou	SCORE:landtop điểm đổi (thêm khoá thông số từ tờ)	landtop-fuzhou|ZH490D|LTP164S10||LTP14R|14|11|13|10|MECHANICAL|ZH490D|LTP164S10
+IB2300254910#0	đổi hạng	24	25	193→193	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|4DW8123DYFD10W|BC164D||APF12|12|15|132|165|BC164D|128|1408|4DW8123DYFD10W
+IB2300254910#0	đổi hạng	25	26	189→189	gordon-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	gordon-power|Y480BD|||GDW14|10|125|11|1375|Y480BD|1500|14|362|480×90|181|130×78×96|180×89×110
+IB2300254910#0	đổi hạng	26	27	185→185	wintpower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	wintpower|4YT2320D|||WTR17|17/13|15/12|≤247|4YT2320D|4|85|90|204|MECHINICAL|2000*950*1450|680
+IB2300254910#0	đổi hạng	27	28	185→185	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|YD480G|164D||UY15GFS|12|15|YD480G|14|4|80*90|1809|28|164D|1950X900X1300|720
+IB2300254910#0	đổi hạng	28	29	181→181	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|YND485G|BC164D||GENSETMODEL|APY10|APY15|APY20|APY25|APY30|RATEDPOWER(KW/KVA)|8/10|12/15|15/20|20/25|24/30|MA
+IB2300254910#0	đổi hạng	29	30	177→177	minsun-motor	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	minsun-motor|JE493DB04|SYA164D||GFI15|15|12|JE493DB04|SYA164D
+IB2300254910#0	ra	30		173→173	superwatt-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	superwatt-power|V1505BG|||SK14|10/125|11/1375|V1505BG|1550X730X1170|1915X900X1235
+IB2300255495#0	vào		18	99→155	landtop-fuzhou	SCORE:landtop điểm đổi (thêm khoá thông số từ tờ)	landtop-fuzhou|ZH490D|LTP164S10||LTP14R|14|11|13|10|MECHANICAL|ZH490D|LTP164S10
+IB2300255495#0	đổi hạng	18	19	154→154	superwatt-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	superwatt-power|V1505BG|||SK14|10/125|11/1375|V1505BG|1550X730X1170|1915X900X1235
+IB2300255495#0	đổi hạng	19	20	151→151	powerzoo	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	powerzoo|3TNV82ABGGE|||Y12P6|96/12|106/132|3TNV82ABGGE|VIEWDETAIL»
+IB2300255495#0	đổi hạng	20	21	151→151	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|3TNV88FUGGE|||VYM145S5|14|11|12|10|YANMAR|3TNV88FUGGE|[EN][RU][ES][PT]
+IB2300255495#0	đổi hạng	21	22	146→146	powerzoo	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	powerzoo|33TNV88GGE|||Y12P5|10/125|11/138|33TNV88GGE|VIEWDETAIL»
+IB2300255495#0	đổi hạng	22	23	146→146	minsun-motor	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	minsun-motor|403A15G|SYA164C||GFP125|125|10|403A15G|SYA164C
+IB2300255495#0	đổi hạng	23	24	146→146	xingguang-jiangsu	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	xingguang-jiangsu|ZS1100|STC10||XG10GF|10/125|ZS1100|STC10|1140×780×995|480
+IB2300255495#0	đổi hạng	24	25	141→141	ettes-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	ettes-power|403A15G1★|||EP15|10|13|11|15|403A15G1★|TBA|3L|TBA|1250*500*1100|350|
+IB2300255495#0	đổi hạng	25	26	141→141	eastern-lion-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	eastern-lion-fuan|K4100DS|EL164C||GF/GFSKF10|10|13|11|14|K4100DS|301|EL164C|108KW|RUIFEN6120|DETAIL
+IB2300255495#0	đổi hạng	26	27	141→141	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|D4AF||MODEL:EPS13HYA3S|13KVA|3PHASE|50HZ|POWER(KVA)|13|ENGINEMODEL|D4AF|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FU
+IB2300255495#0	đổi hạng	27	28	132→132	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|3TNV88GGHWC|||VYM166|16|13|14|11|YANMAR|3TNV88GGHWC|
+IB2300255495#0	đổi hạng	28	29	130→130	long-gen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	long-gen|NC485BD|WHI164C||LGXL14|10|14|12|15|NC485BD|WHI164C|1500*650*1100|430|1750*850*1200|630|DOWNLOAD
+IB2300255495#0	đổi hạng	29	30	128→128	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|YD490D17|JET164C||UK15Y|15|12|14|108|YD490D17|L4|MECHANICAL|255|90×100|JET164C
+IB2300255495#0	ra	30		120→120	mecca-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	mecca-power|3TNV82ABGGE|||MC12Y|12|10|11|88|3TNV82ABGGE|JP|372|3L/NA|1331|E/T3|1350*620*1280|360
+IB2300266461#0	vào		13	190→222	elitech-power	SCORE:động cơ / đầu phát có tờ landtop	elitech-power|ZH4105ZLD|||EPS55RKA3|RICARDO|43KVA|45KVA|ZH4105ZLD|50HZ|3PHASE|DOWNLOADPDF|EPS55RKA3RICARDO43KVADIESELGEN
+IB2300266461#0	đổi hạng	13	14	222→222	comappower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	comappower|Y4105D|||COM47|47KVA|38KW|43KVA|34KW|Y4105D|4|COM47
+IB2300266461#0	đổi hạng	14	15	222→222	yongcai-elecmama	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	yongcai-elecmama|1004G|ELECMAMA224C||YCM34LO|47|37|43|34|LOVOL|1004G|40|4|69L/H|ELECMAMA224C|34KW
+IB2300266461#0	đổi hạng	15	16	219→219	longkai-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	longkai-power|Y4105D|||LG35YD|50|40|44|35|Y4105D|OP1700*750*1100|AT2288*950*1280|
+IB2300266461#0	đổi hạng	16	17	219→219	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|Y4105ZLD||MODEL:EPS44YDA3S|44KVA|3PHASE|50HZ|POWER(KVA)|44|ENGINEMODEL|Y4105ZLD|PHASE|3PHASE|FREQUENCY(HZ)
+IB2300266461#0	đổi hạng	17	18	216→216	comappower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	comappower|Y4102ZD|||COM50|50KVA|40KW|45KVA|36KW|Y4102ZD|4|COM50
+IB2300266461#0	đổi hạng	18	19	216→216	penlucky	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	penlucky|4B39G2|S0L2N1||PLC4060|50|45|4B39G2|S0L2N1|1760*760*1380|2290*1060*1680|VIEW
+IB2300266461#0	đổi hạng	19	20	216→216	kaihua-genset	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kaihua-genset|YC4D60D25|||KH36GF|50|45|YC4D60D25|1810*780*1120|740
+IB2300266461#0	ra	20		216→216	elitech-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	elitech-power|LR4B5D||MODEL:EPS45YTA3S|450KVA|3PHASE|50HZ|POWER(KVA)|450|ENGINEMODEL|LR4B5D|PHASE|3PHASE|FREQUENCY(HZ)|5
+IB2300285618#0	vào		30	248→264	uleengen	SCORE:động cơ / đầu phát có tờ landtop	uleengen|WP12D353E200|HCI444FS1||UW375GF|300|375|WP12D353E200|321|6L|126×155|11596|701|HCI444FS1|3100X1200X1600|3000
+IB2300285618#0	ra	30		263→263	acepow-fuan	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	acepow-fuan|YM6S9LD|HC434E||APYT280|60|3|280|308|350|385|HC434E|YM6S9LD
+IB2300319854#0	vào		26	→130	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|1104A44TG2(CHINA)|LTP224S64||LANDTOPPERKINSSERIES|MODEL|LTP88P
+IB2300319854#0	đổi hạng	26	27	123→123	perkins-wuxi	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	perkins-wuxi|1104C44TAG|||PRIME|8041014KVA8041014KVA
+IB2300319854#0	đổi hạng	27	28	121→121	aosif	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	aosif|B39CS4GT1|||AC75|75/60|75/60|B39CS4GT1|177|4L|39|
+IB2300319854#0	đổi hạng	28	29	121→121	aosif	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	aosif|B59CS4GT3|||AC83|75/60|83/66|B59CS4GT3|215|6L|59|
+IB2300319854#0	đổi hạng	29	30	118→118	runda-fujian	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	runda-fujian|YN48GBZ|||MYN88|64|80|704|88|YN48GBZ|
+IB2300319854#0	ra	30		105→105	mahindra-powerol	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	mahindra-powerol|41035GMC2|||50HZPRIME|RATING(KVA)|75KVA
+IB2300370623#0	vào		24	→429	voltgent	NEW:dòng NCC khác mới	voltgent|4Z30G21|||VSC336E|33|264|30|24|SDEC|4Z30G21|[EN][RU][ES][PT]
+IB2300370623#0	đổi hạng	24	25	429→429	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|F4L912|184G||UD30GF|24|30|F4L912|32|4|100*120|377|62|184G|1900×800×1150|900
+IB2300370623#0	đổi hạng	25	26	429→429	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|4B39G1||MODEL:EPS30CUA3S|30KVA|3PHASE|50HZ/60HZ|POWER(KVA)|30|ENGINEMODEL|4B39G1|PHASE|3PHASE|FREQUENCY(HZ
+IB2300370623#0	vào		27	→429	elitech-power	NEW:dòng NCC khác mới	elitech-power|4Z30G11||MODEL:EPS30SDA3S|300KVA|3PHASE|50HZ|POWER(KVA)|300|ENGINEMODEL|4Z30G11|PHASE|3PHASE|FREQUENCY(HZ)
+IB2300370623#0	đổi hạng	26	28	426→426	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|N4100DS30|BC184G||APW25|3|50|25|28|31|34|BC184G|25|28|N4100DS30
+IB2300370623#0	đổi hạng	27	29	421→421	victory-generator	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	victory-generator|F4L912D|||VD26F|50|24|30|26|33|F4L912D|228|MECHANICAL|NATURALLY|100*120|377
+IB2300370623#0	đổi hạng	28	30	421→421	victory-generator	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	victory-generator|4DW9138D|||V26XC|60|24|30|26|325|4DW9138D|4|NATURAL|DIRECTINJECTION|2545|90*100|≤5|≤243|1950*900*1150
+IB2300370623#0	ra	29		421→421	voltgent	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	voltgent|4DW9138D|||VF336|33|26|30|24|FAWDE|4DW9138D|[EN][RU][ES][PT]
+IB2300370623#0	ra	30		413→413	byc-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	byc-power|YCV25T45G20|184GS||BYYC33|24|30|27|33|YCV25T45G20|1500|30|184GS|24
+IB2400026437#0	vào		21	261→277	fdk-energy	SCORE:động cơ / đầu phát có tờ landtop	fdk-energy|WP12D353E200|NIANFENGNF314E||W413H1CONTACT|413KVA/330KW|375KVA/300KW|WP12D353E200|WEICHAI(CHINA)|NIANFENGNF31
+IB2400026437#0	ra	21		277→277	fdk-energy	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	fdk-energy|YC6MJ500LD21|NIANFENGNF314G||Y413V3H1CONTACT|413KVA/330KW|375KVA/300KW|YC6MJ500LD21|YUCHAI(CHINA)|NIANFENGNF3
+IB2400043707#0	vào		17	→137	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|1104A44TG1(CHINA)|LTP224S52||LANDTOPPERKINSSERIES|MODEL|LTP72P
+IB2400043707#0	đổi hạng	17	18	137→137	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|4V33|SLW60||RXL56|56/70|62/77|4V33|SLW60|1680×610×1010|790
+IB2400043707#0	đổi hạng	18	19	124→124	bdadl-shanghai	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bdadl-shanghai|QSB39G3|||BDAC60|60/75|东风康明斯|QSB39G3(国三)|4|392|11|≤195|1800*800*1300|700
+IB2400043707#0	đổi hạng	19	20	124→124	sime-darby-elco-foshan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sime-darby-elco-foshan|1103A33TG1||4575KVA(3660KWE)
+IB2400043707#0	đổi hạng	20	21	124→124	bdadl-shanghai	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bdadl-shanghai|YC4D105D34|||BDAY60|60/75|玉柴机器股份|YC4D105D34(国三)|4|4214|11|≤195|1900*820*1250|850
+IB2400043707#0	đổi hạng	21	22	124→124	bdadl-shanghai	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bdadl-shanghai|4HTAA43G32|||BDAS60|60/75|上柴股份|4HTAA43G32|4|43|12|≤195|1900*820*1250|850
+IB2400043707#0	đổi hạng	22	23	122→122	perkins-wuxi	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	perkins-wuxi|1104A44TG|||TYPICALELECTRICALOUTPUT|65100KVA(5280KWE)65100KVA(5280KWE)
+IB2400043707#0	đổi hạng	23	24	106→106	aosif	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	aosif|B39CS4GT1|||AC75|75/60|75/60|B39CS4GT1|177|4L|39|
+IB2400043707#0	đổi hạng	24	25	106→106	aosif	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	aosif|B59CS4GT3|||AC83|75/60|83/66|B59CS4GT3|215|6L|59|
+IB2400043707#0	đổi hạng	25	26	105→105	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|4D36TIG03/5|||VR655S5|65|52|65|52|RAYWIN|4D36TIG03/5|[EN][RU][ES][PT]
+IB2400043707#0	đổi hạng	26	27	101→101	eastern-lion-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	eastern-lion-fuan|4100ZD|EL224F||GF/GFSHC81|58|73|64|81|4100ZD|75|EL224F|58|RUIFEN6120|DETAIL
+IB2400043707#0	đổi hạng	27	28	97→97	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|4D36TIG03/5||MODEL:EPS703VR|70KVA|3PHASE|50HZ|POWER(KVA)|70|ENGINEMODEL|4D36TIG03/5|PHASE|3PHASE|FREQUENCY
+IB2400043707#0	đổi hạng	28	29	90→90	mahindra-powerol	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	mahindra-powerol|41035GMC2|||50HZPRIME|RATING(KVA)|75KVA
+IB2400043707#0	đổi hạng	29	30	90→90	sr-genset	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sr-genset|4BMZL|SAL224H4||50|400|60|75|66|825|SRGENSET|4BMZL|SRGENSET|SAL224H4|PDF
+IB2400043707#0	ra	30		75→75	changsong-weifang	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	changsong-weifang|changsong-weifang|T4236|||52GF|52/65|T4236|2070*1000*1280|944
+IB2400044943#0	vào		18	→113	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403D11G(CHINA)|LTP164S7||LANDTOPPERKINSSERIES|MODEL|LTP10P
+IB2400044943#0	đổi hạng	18	19	99→99	caterpillar	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	caterpillar|C1.1||9585DE95E3C1.1R96/EUSTAGEIIIAEQUIVALENT
+IB2400044943#0	đổi hạng	19	20	99→99	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|3D11G3/A|||VR95S5|9|7|9|7|RAYWIN|3D11G3/A|[EN][RU][ES][PT]
+IB2400044943#0	đổi hạng	20	21	99→99	kubota-japan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kubota-japan|D1703|||MODEL|UNIT|SQ1120|FREQUENCY|HZ|50|STANDBYOUTPUT|KVA(KW)|118(118)|PRIMEOUTPUT|KVA(KW)|112(112)|VOLTA
+IB2400044943#0	đổi hạng	21	22	87→87	xingguang-jiangsu	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	xingguang-jiangsu|ZS195|STC8||XG8GF|8/10|ZS195|STC8|1140×780×995|480
+IB2400044943#0	đổi hạng	22	23	87→87	mahindra-powerol	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	mahindra-powerol|M2155G1||DGMODELM10DRMB15DR
+IB2400044943#0	đổi hạng	23	24	87→87	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|3M18G4/5||MODEL:EPS103VR|10KVA|3PHASE|50HZ|POWER(KVA)|10|ENGINEMODEL|3M18G4/5|PHASE|3PHASE|FREQUENCY(HZ)|5
+IB2400044943#0	đổi hạng	24	25	67→67	world-power-fuzhou	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	world-power-fuzhou|403D11G1|||WDPGP9|7|9|8|10|403D11G1|3|M|
+IB2400044943#0	đổi hạng	25	26	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EVG1S515||LP311EVG1S5151112101118108811ECUSTAGEVCHANGEABLE$3,900
+IB2400044943#0	đổi hạng	26	27	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EG1||LP311EG111121011180108811132151221359612106132ECUSTAGEIIICHANGEABLE$3,241
+IB2400044943#0	đổi hạng	27	28	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|SA315G2||SA315G21011931038109111213211312510120106132ELECTRICSTAGEIICHANGEABLE$2,248
+IB2400044943#0	đổi hạng	28	29	37→37	long-gen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	long-gen|385D|WHI164B||LGXL11|8|10|9|11|385D|WHI164B|1450*650*1100|400|1600*800*1100|600|DOWNLOAD
+IB2400044943#0	ra	29		37→37	zhengdian-zhengzhou	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	zhengdian-zhengzhou|1100|STC84||CCFJ8XX|8/10|144|1100|STC84|1100×480×1000|325
+IB2400063033#0	vào		17	→106	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403D11G(CHINA)|LTP164S7||LANDTOPPERKINSSERIES|MODEL|LTP10P
+IB2400063033#0	đổi hạng	17	18	93→93	caterpillar	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	caterpillar|C1.1||9585DE95E3C1.1R96/EUSTAGEIIIAEQUIVALENT
+IB2400063033#0	đổi hạng	18	19	92→92	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|3D11G3/A|||VR95S5|9|7|9|7|RAYWIN|3D11G3/A|[EN][RU][ES][PT]
+IB2400063033#0	đổi hạng	19	20	91→91	kubota-japan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kubota-japan|D1703|||MODEL|UNIT|SQ1120|FREQUENCY|HZ|50|STANDBYOUTPUT|KVA(KW)|118(118)|PRIMEOUTPUT|KVA(KW)|112(112)|VOLTA
+IB2400063033#0	đổi hạng	20	21	89→89	zc-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	zc-power|192F(E)||||SPECIFICATION|ZC5S|ZC65S|ZC10S|RATEDPOWER|50KW/625KVA|65KW/81KVA|100KW/125KVA|MAXPOWER|55KW|70KW|105
+IB2400063033#0	đổi hạng	21	22	80→80	xingguang-jiangsu	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	xingguang-jiangsu|ZS195|STC8||XG8GF|8/10|ZS195|STC8|1140×780×995|480
+IB2400063033#0	đổi hạng	22	23	80→80	mahindra-powerol	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	mahindra-powerol|M2155G1||DGMODELM10DRMB15DR
+IB2400063033#0	đổi hạng	23	24	80→80	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|3M18G4/5||MODEL:EPS103VR|10KVA|3PHASE|50HZ|POWER(KVA)|10|ENGINEMODEL|3M18G4/5|PHASE|3PHASE|FREQUENCY(HZ)|5
+IB2400063033#0	đổi hạng	24	25	60→60	world-power-fuzhou	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	world-power-fuzhou|403D11G1|||WDPGP9|7|9|8|10|403D11G1|3|M|
+IB2400063033#0	đổi hạng	25	26	50→50	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EVG1S515||LP311EVG1S5151112101118108811ECUSTAGEVCHANGEABLE$3,900
+IB2400063033#0	đổi hạng	26	27	50→50	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EG1||LP311EG111121011180108811132151221359612106132ECUSTAGEIIICHANGEABLE$3,241
+IB2400063033#0	đổi hạng	27	28	50→50	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|SA315G2||SA315G21011931038109111213211312510120106132ELECTRICSTAGEIICHANGEABLE$2,248
+IB2400063033#0	đổi hạng	28	29	30→30	long-gen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	long-gen|385D|WHI164B||LGXL11|8|10|9|11|385D|WHI164B|1450*650*1100|400|1600*800*1100|600|DOWNLOAD
+IB2400063033#0	ra	29		30→30	zhengdian-zhengzhou	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	zhengdian-zhengzhou|1100|STC84||CCFJ8XX|8/10|144|1100|STC84|1100×480×1000|325
+IB2400095756#0	vào		29	249→265	bobig-power	SCORE:động cơ / đầu phát có tờ landtop	bobig-power|WP12D353E200|BW314DS||BWC344S|250|313|WP12D353E200|288|BW314DS
+IB2400095756#0	đổi hạng	29	30	265→265	dingbo	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	dingbo|YC6MK420D30|TFW22504A||XG250GF|250/3125|275/34375|YC6MK420D30|TFW22504A|3000X1200X1655|3000
+IB2400095756#0	ra	30		265→265	rise-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	rise-power|P126TI|LSA462L9||RDL25060|250/313|275/344|P126TI|LSA462L9|2900×1050×1550|3900×1300×1850|2200|4200
+IB2400099464#0	vào		10	→81	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403D11G(CHINA)|LTP164S7||LANDTOPPERKINSSERIES|MODEL|LTP10P
+IB2400099464#0	đổi hạng	10	11	68→68	caterpillar	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	caterpillar|C1.1||9585DE95E3C1.1R96/EUSTAGEIIIAEQUIVALENT
+IB2400099464#0	đổi hạng	11	12	67→67	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|3D11G3/A|||VR95S5|9|7|9|7|RAYWIN|3D11G3/A|[EN][RU][ES][PT]
+IB2400099464#0	đổi hạng	12	13	65→65	zc-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	zc-power|192F(E)||||SPECIFICATION|ZC5S|ZC65S|ZC10S|RATEDPOWER|50KW/625KVA|65KW/81KVA|100KW/125KVA|MAXPOWER|55KW|70KW|105
+IB2400099464#0	đổi hạng	13	14	35→35	world-power-fuzhou	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	world-power-fuzhou|403D11G1|||WDPGP9|7|9|8|10|403D11G1|3|M|
+IB2400099464#0	đổi hạng	14	15	10→10	keypower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	keypower|L3E||FUELCONSL/H(100%):FREQUENCY:50HZMODEL:KPMB7PPRIMEPOWER(KW/KVA):54/68STANDBYPOWER(KW/KVA):6/75FUELCONS100%(
+IB2400099464#0	đổi hạng	15	16	7→7	lees-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lees-power|YD380DJP191|||LSY8S|8|7|8|7|YD380DJP191|PDF
+IB2400099464#0	đổi hạng	16	17	3→3	cameo-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	cameo-power|CP195FE|||VOLTAGE(V)|230/400|230/400|230/400|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|5|65|7|MAXIMUMPOWER
+IB2400099464#0	đổi hạng	17	18	-11→-11	cameo-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	cameo-power|CP198FE|||VOLTAGE(V)|230/400|230/400|230/400|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|65|7|8|MAXIMUMPOWER
+IB2400099464#0	đổi hạng	18	19	-16→-16	cgm-italia	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	cgm-italia|3TNV80FNGB|||V8,5Y||85|68|94|75|3TNV80FNGB|M|5|3|109/81|22|55|B20|355|1400X700X1400|C20|445|1580X735X1105|68|
+IB2400099464#0	đổi hạng	19	20	-23→-23	lees-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lees-power|YD380DJP192|||LSY10S6|10|9|10|9|YD380DJP192|PDF
+IB2400099464#0	đổi hạng	20	21	-23→-23	lees-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lees-power|YD385DJP193|||LSY10S|10|9|10|9|YD385DJP193|PDF
+IB2400099464#0	đổi hạng	21	22	240→240	wintpower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	wintpower|D905|PI044D||WTKU8|5/63|6/75|D905|PI044D|TALA40C|WT164A|1700X850X1050|1250X750X1000
+IB2400099464#0	đổi hạng	22	23	238→238	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|D1105|BW164A||BK8|6/8|7/8|D1105|8|BW164A|1750×850×1030
+IB2400099464#0	đổi hạng	23	24	236→236	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|D1105|JET164A||K9D5|90|72|81|65|D1105|T2|247|3|MECHANICAL|1123|78×784|JET164A|1200*650*1000|350|1800*850*1100|
+IB2400099464#0	đổi hạng	24	25	235→235	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|YD380D|BC164B||APYD7|50HZ|7|77|88|96|BC164B|YD380D|10KW/1500RPM
+IB2400099464#0	đổi hạng	25	26	234→234	sanq-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sanq-power|403D11G|PI044E||SQP10|8/10|7/9|403D11G|PI044E|WUXI|450|896|1500X650X1225|2200X1033X1304
+IB2400099464#0	đổi hạng	26	27	222→222	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|3TNV76GGE|BW164A||BYN825S|6|8|7|8|3TNV76GGE|9|BW164A|1400*610*1130|1750*850*1030
+IB2400099464#0	đổi hạng	27	28	219→219	wintpower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	wintpower|3TNV76GGE|PI044D||WTYM11|6/80|7/90|3TNV76GGE|PI044D|TALA40C|WT164A|1700X850X1050|1250X750X1000
+IB2400099464#0	đổi hạng	28	29	213→213	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|D905E2BGCHN1|JET164A1/55KW||K7|75|6|7|55|D905E2BGCHN1/67KW|3|NATURALLYASPIRATED|0898|72×736|JET164A1/55KW|1200
+IB2400099464#0	đổi hạng	29	30	198→198	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|CATC1.1|LC1114B||DE95E3|85|68|95|76|CATC1.1|LC1114B|3|11|<29|49|52|1400*620*996|301
+IB2400099464#0	ra	30		195→195	wintpower	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	wintpower|3TNM68GGE|PI044D||WTYM9|6/80|7/90|3TNM68GGE|PI044D|TALA40C|WT164A|1700X850X1050|1250X750X1000
+IB2400103308#0	vào		18	→113	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403D11G(CHINA)|LTP164S7||LANDTOPPERKINSSERIES|MODEL|LTP10P
+IB2400103308#0	đổi hạng	18	19	100→100	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|TR2||TR2|TR2G1500FBI118KVAPRP50HZTR2G1500FSFBSAE4|118KVAPRP50HZ
+IB2400103308#0	đổi hạng	19	20	99→99	caterpillar	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	caterpillar|C1.1||9585DE95E3C1.1R96/EUSTAGEIIIAEQUIVALENT
+IB2400103308#0	đổi hạng	20	21	99→99	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|3D11G3/A|||VR95S5|9|7|9|7|RAYWIN|3D11G3/A|[EN][RU][ES][PT]
+IB2400103308#0	đổi hạng	21	22	99→99	kubota-japan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kubota-japan|D1703|||MODEL|UNIT|SQ1120|FREQUENCY|HZ|50|STANDBYOUTPUT|KVA(KW)|118(118)|PRIMEOUTPUT|KVA(KW)|112(112)|VOLTA
+IB2400103308#0	đổi hạng	22	23	87→87	xingguang-jiangsu	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	xingguang-jiangsu|ZS195|STC8||XG8GF|8/10|ZS195|STC8|1140×780×995|480
+IB2400103308#0	đổi hạng	23	24	87→87	mahindra-powerol	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	mahindra-powerol|M2155G1||DGMODELM10DRMB15DR
+IB2400103308#0	đổi hạng	24	25	87→87	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|3M18G4/5||MODEL:EPS103VR|10KVA|3PHASE|50HZ|POWER(KVA)|10|ENGINEMODEL|3M18G4/5|PHASE|3PHASE|FREQUENCY(HZ)|5
+IB2400103308#0	đổi hạng	25	26	67→67	world-power-fuzhou	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	world-power-fuzhou|403D11G1|||WDPGP9|7|9|8|10|403D11G1|3|M|
+IB2400103308#0	đổi hạng	26	27	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EVG1S515||LP311EVG1S5151112101118108811ECUSTAGEVCHANGEABLE$3,900
+IB2400103308#0	đổi hạng	27	28	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EG1||LP311EG111121011180108811132151221359612106132ECUSTAGEIIICHANGEABLE$3,241
+IB2400103308#0	đổi hạng	28	29	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|SA315G2||SA315G21011931038109111213211312510120106132ELECTRICSTAGEIICHANGEABLE$2,248
+IB2400103308#0	ra	29		37→37	long-gen	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	long-gen|385D|WHI164B||LGXL11|8|10|9|11|385D|WHI164B|1450*650*1100|400|1600*800*1100|600|DOWNLOAD
+IB2400111794#0	vào		18	→113	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403D11G(CHINA)|LTP164S7||LANDTOPPERKINSSERIES|MODEL|LTP10P
+IB2400111794#0	đổi hạng	18	19	100→100	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|TR2||TR2|TR2G1500FBI118KVAPRP50HZTR2G1500FSFBSAE4|118KVAPRP50HZ
+IB2400111794#0	đổi hạng	19	20	99→99	caterpillar	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	caterpillar|C1.1||9585DE95E3C1.1R96/EUSTAGEIIIAEQUIVALENT
+IB2400111794#0	đổi hạng	20	21	99→99	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|3D11G3/A|||VR95S5|9|7|9|7|RAYWIN|3D11G3/A|[EN][RU][ES][PT]
+IB2400111794#0	đổi hạng	21	22	99→99	kubota-japan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kubota-japan|D1703|||MODEL|UNIT|SQ1120|FREQUENCY|HZ|50|STANDBYOUTPUT|KVA(KW)|118(118)|PRIMEOUTPUT|KVA(KW)|112(112)|VOLTA
+IB2400111794#0	đổi hạng	22	23	87→87	xingguang-jiangsu	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	xingguang-jiangsu|ZS195|STC8||XG8GF|8/10|ZS195|STC8|1140×780×995|480
+IB2400111794#0	đổi hạng	23	24	87→87	mahindra-powerol	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	mahindra-powerol|M2155G1||DGMODELM10DRMB15DR
+IB2400111794#0	đổi hạng	24	25	87→87	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|3M18G4/5||MODEL:EPS103VR|10KVA|3PHASE|50HZ|POWER(KVA)|10|ENGINEMODEL|3M18G4/5|PHASE|3PHASE|FREQUENCY(HZ)|5
+IB2400111794#0	đổi hạng	25	26	67→67	world-power-fuzhou	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	world-power-fuzhou|403D11G1|||WDPGP9|7|9|8|10|403D11G1|3|M|
+IB2400111794#0	đổi hạng	26	27	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EVG1S515||LP311EVG1S5151112101118108811ECUSTAGEVCHANGEABLE$3,900
+IB2400111794#0	đổi hạng	27	28	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EG1||LP311EG111121011180108811132151221359612106132ECUSTAGEIIICHANGEABLE$3,241
+IB2400111794#0	đổi hạng	28	29	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|SA315G2||SA315G21011931038109111213211312510120106132ELECTRICSTAGEIICHANGEABLE$2,248
+IB2400111794#0	ra	29		37→37	long-gen	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	long-gen|385D|WHI164B||LGXL11|8|10|9|11|385D|WHI164B|1450*650*1100|400|1600*800*1100|600|DOWNLOAD
+IB2400129388#0	vào		29	249→265	bobig-power	SCORE:động cơ / đầu phát có tờ landtop	bobig-power|WP12D353E200|BW314DS||BWC344S|250|313|WP12D353E200|288|BW314DS
+IB2400129388#0	đổi hạng	29	30	265→265	dingbo	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	dingbo|YC6MK420D30|TFW22504A||XG250GF|250/3125|275/34375|YC6MK420D30|TFW22504A|3000X1200X1655|3000
+IB2400129388#0	ra	30		265→265	rise-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	rise-power|P126TI|LSA462L9||RDL25060|250/313|275/344|P126TI|LSA462L9|2900×1050×1550|3900×1300×1850|2200|4200
+IB2400152304#0	vào		12	→442	bobig-power	NEW:dòng NCC khác mới	bobig-power|4Z30G11|BW184FS||BSD275S|20|25|22|28|4Z30G11|27|BW184FS
+IB2400152304#0	đổi hạng	12	13	438→438	yongcai-elecmama	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	yongcai-elecmama|QC490D|ELECMAMA184E||YCM16QC50|22|18|20|16|QUANCHAI|QC490D|2022|ELECMAMA184E|18KW
+IB2400152304#0	đổi hạng	13	14	436→436	wintpower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	wintpower|JE493DB04|PI144D||WTIS22|16/20|18/22|JE493DB04|PI144D
+IB2400152304#0	đổi hạng	14	15	430→430	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|JE493DB04|JET184D/16KW||IS22|22|176|20|16|JE493DB04/21KW|L4|MECHANICAL|2771|93×102|JET184D/16KW
+IB2400152304#0	đổi hạng	15	16	426→426	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|N4100DS30|BC164E||APW15|3|50|15|17|19|21|BC164E|15|17|N4100DS30
+IB2400152304#0	đổi hạng	16	17	426→426	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|Y485BD|BC164E||APW15|3|50|15|17|19|21|BC164E|15|17|Y485BD
+IB2400152304#0	ra	17		423→423	bobig-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	bobig-power|4YT2330D|BW184E||BW2475S|18|23|20|25|4YT2330D|30|BW184E
+IB2400153322#0	vào		17	→106	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403D11G(CHINA)|LTP164S7||LANDTOPPERKINSSERIES|MODEL|LTP10P
+IB2400153322#0	đổi hạng	17	18	93→93	caterpillar	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	caterpillar|C1.1||9585DE95E3C1.1R96/EUSTAGEIIIAEQUIVALENT
+IB2400153322#0	đổi hạng	18	19	92→92	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|3D11G3/A|||VR95S5|9|7|9|7|RAYWIN|3D11G3/A|[EN][RU][ES][PT]
+IB2400153322#0	đổi hạng	19	20	91→91	kubota-japan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kubota-japan|D1703|||MODEL|UNIT|SQ1120|FREQUENCY|HZ|50|STANDBYOUTPUT|KVA(KW)|118(118)|PRIMEOUTPUT|KVA(KW)|112(112)|VOLTA
+IB2400153322#0	đổi hạng	20	21	89→89	zc-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	zc-power|192F(E)||||SPECIFICATION|ZC5S|ZC65S|ZC10S|RATEDPOWER|50KW/625KVA|65KW/81KVA|100KW/125KVA|MAXPOWER|55KW|70KW|105
+IB2400153322#0	đổi hạng	21	22	80→80	xingguang-jiangsu	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	xingguang-jiangsu|ZS195|STC8||XG8GF|8/10|ZS195|STC8|1140×780×995|480
+IB2400153322#0	đổi hạng	22	23	80→80	mahindra-powerol	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	mahindra-powerol|M2155G1||DGMODELM10DRMB15DR
+IB2400153322#0	đổi hạng	23	24	80→80	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|3M18G4/5||MODEL:EPS103VR|10KVA|3PHASE|50HZ|POWER(KVA)|10|ENGINEMODEL|3M18G4/5|PHASE|3PHASE|FREQUENCY(HZ)|5
+IB2400153322#0	đổi hạng	24	25	60→60	world-power-fuzhou	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	world-power-fuzhou|403D11G1|||WDPGP9|7|9|8|10|403D11G1|3|M|
+IB2400153322#0	đổi hạng	25	26	50→50	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EVG1S515||LP311EVG1S5151112101118108811ECUSTAGEVCHANGEABLE$3,900
+IB2400153322#0	đổi hạng	26	27	50→50	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EG1||LP311EG111121011180108811132151221359612106132ECUSTAGEIIICHANGEABLE$3,241
+IB2400153322#0	đổi hạng	27	28	50→50	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|SA315G2||SA315G21011931038109111213211312510120106132ELECTRICSTAGEIICHANGEABLE$2,248
+IB2400153322#0	đổi hạng	28	29	30→30	long-gen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	long-gen|385D|WHI164B||LGXL11|8|10|9|11|385D|WHI164B|1450*650*1100|400|1600*800*1100|600|DOWNLOAD
+IB2400153322#0	ra	29		30→30	zhengdian-zhengzhou	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	zhengdian-zhengzhou|1100|STC84||CCFJ8XX|8/10|144|1100|STC84|1100×480×1000|325
+IB2400182235#0	vào		24	95→151	landtop-fuzhou	SCORE:landtop điểm đổi (thêm khoá thông số từ tờ)	landtop-fuzhou|ZH490D|LTP164S128||LTP18R|18|14|16|128|MECHANICAL|ZH490D|LTP164S128
+IB2400182235#0	đổi hạng	24	25	137→137	ettes-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	ettes-power|403D15G★|||EP18|13|16|14|18|403D15G★|TBA|3L|TBA|1300*690*1320|350|
+IB2400182235#0	đổi hạng	25	26	137→137	longkai-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	longkai-power|SP173ND|||LG13DS/I|18|14|16|13|SP173ND|OP1500*750*1050|AT2008*900*1130|
+IB2400182235#0	đổi hạng	26	27	137→137	longkai-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	longkai-power|SP173NC|||LG13DS/I|18|14|16|13|SP173NC|OP1500*750*1050|AT2008*900*1130|
+IB2400182235#0	đổi hạng	27	28	133→133	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|YD490D17|JET164D||UK18Y|18|14|16|128|YD490D17|L4|MECHANICAL|255|90×100|JET164D
+IB2400182235#0	đổi hạng	28	29	127→127	landtop-fuzhou	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	landtop-fuzhou|4YT2320D|LTP164S128||LTP18KF|18|14|16|128|MECHANICAL|4YT2320D|LTP164S128
+IB2400182235#0	đổi hạng	29	30	125→125	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|4TNV88BIGE|||VYM205S5|20|16|175|14|YANMAR|4TNV88BIGE|[EN][RU][ES][PT]
+IB2400182235#0	ra	30		123→123	xingguang-jiangsu	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	xingguang-jiangsu|YND490D|||XG18S|184|168|STARLIGHT|YND490D|PDF
+IB2400186078#1	vào		14	→111	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403A15G1(CHINA)|LTP164S10||LANDTOPPERKINSSERIES|MODEL|LTP14P
+IB2400186078#1	vào		15	→94	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403A15G2(CHINA)|LTP164S12||LANDTOPPERKINSSERIES|MODEL|LTP17P
+IB2400186078#1	đổi hạng	14	16	91→91	kubota-japan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kubota-japan|D1005|||MODEL|UNIT|J112|FREQUENCY|HZ|50|STANDBYOUTPUT|KVA(KW)|132(132)|PRIMEOUTPUT|KVA(KW)|120(120)|VOLTAGE
+IB2400186078#1	đổi hạng	15	17	80→80	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|3M18G0/5|||VR155S5|15|12|15|12|RAYWIN|3M18G0/5|[EN][RU][ES][PT]
+IB2400186078#1	đổi hạng	16	18	80→80	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|3M18G0/5||MODEL:EPS153VR|15KVA|3PHASE|50HZ|POWER(KVA)|15|ENGINEMODEL|3M18G0/5|PHASE|3PHASE|FREQUENCY(HZ)|5
+IB2400186078#1	đổi hạng	17	19	75→75	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EVG1S818||LP311EVG1S81813215122149612106132ECUSTAGEVCHANGEABLE$3,900
+IB2400186078#1	đổi hạng	18	20	65→65	world-power-fuzhou	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	world-power-fuzhou|403D15G1|||WDPGP13|10|13|11|14|403D15G1|3|M|
+IB2400186078#1	đổi hạng	19	21	58→58	kubota-japan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kubota-japan|V1305|||MODEL|UNIT|J116|FREQUENCY|HZ|50|STANDBYOUTPUT|KVA(KW)|176(176)|PRIMEOUTPUT|KVA(KW)|160(160)|VOLTAGE
+IB2400186078#1	đổi hạng	20	22	48→48	world-power-fuzhou	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	world-power-fuzhou|403D15G2|||WDPGP15|12|15|13|17|403D15G2|3|M|
+IB2400186078#1	đổi hạng	21	23	42→42	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|SA423G1||SA423G1161815316913161418202219321316201822ELECTRICSTAGEIICHANGEABLE$2,420
+IB2400186078#1	đổi hạng	22	24	35→35	kangwo-guangdong	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kangwo-guangdong|403AG1|||GKW10GF|10|125|18|403AG1|3|84*90|149|248|1250*700*1100|350|获取
+IB2400186078#1	đổi hạng	23	25	7→7	cgm-italia	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	cgm-italia|3TNV88FUGB|||V13Y||13|104|143|114|3TNV88FUGB|M|5|3|168/125|3|100|B20|435|1650X700X1400|C30|610|1800X885X1335|
+IB2400186078#1	đổi hạng	24	26	406→406	keypower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	keypower|S4L2||FUELCONSL/H(100%):FREQUENCY:50HZMODEL:KPMB14PPRIMEPOWER(KW/KVA):112/14STANDBYPOWER(KW/KVA):123/154FUELCON
+IB2400186078#1	đổi hạng	25	27	398→398	depco-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	depco-power|S4L2||ITEMNO:DPKDM16FREQUENCY(HZ):50PHASE:3VOLTAGE(V):380ENGINE:MITSUBISHIENGINEMODEL:S4L2PRP(KW):12PRP(KVA)
+IB2400186078#1	đổi hạng	26	28	398→398	geko-gemmingen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	geko-gemmingen|S4L2||ELEKTRLEISTUNG3~(KVA):15
+IB2400186078#1	đổi hạng	27	29	378→378	tecnogen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	tecnogen|S4L2SD|||MI17MSX*|148|135|188|17|S4L2SD|M|4|1758|137|162|28|34|N|AUS731017|ACP7320|65|75|150|80|125|560
+IB2400186078#1	đổi hạng	28	30	265→265	gb-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	gb-power|403D15G|PI044F|STANDARDFEATURES|MODEL|GBP15|STANDBYPOWER(50HZ)|11KW/14KVA|PRIMEPOWER(50HZ)|10KW/125KVA|ENGINE|P
+IB2400186078#1	ra	29		257→257	jet-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	jet-power|D1703|JET164C||K15D5|150|120|125|100|D1703|T2|233|3|MECHANICAL|1647|87×925|JET164C|1400*750*1050|450|1800*850*
+IB2400186078#1	ra	30		253→253	wintpower	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	wintpower|D1703|PI044G||WTKU14|104/130|114/143|D1703|PI044G|TALA40C|WT164C|1850X850X1050|1400X750X1000
+IB2400299108#0	đổi hạng	29	16	113→169	bauer-generator	SCORE:động cơ / đầu phát có tờ landtop	bauer-generator|ZH4102ZD||DAUERLEISTUNG[KW/KVA/PS]40/50/54,39
+IB2400299108#0	đổi hạng	16	17	168→168	depco-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	depco-power|A4K41ZD|DPC224E/TALA42H/S1L2Y1|ITEMNO:DPKDX60FREQUENCY(HZ):50PHASE:3VOLTAGE(V):380ENGINE:XINCHAIENGINEMODEL:
+IB2400299108#0	đổi hạng	17	18	165→165	eastern-lion-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	eastern-lion-fuan|YN38GBZ|EL224D||GF/GFSYN40I|40|50|44|56|YN38GBZ|50KW/1500|EL224D|40KW|RUIFEN6120|DETAIL
+IB2400299108#0	đổi hạng	18	19	165→165	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|YN38GBZ||MODEL:EPS50YNA3S|500KVA|3PHASE|50HZ|POWER(KVA)|500|ENGINEMODEL|YN38GBZ|PHASE|3PHASE|FREQUENCY(HZ)
+IB2400299108#0	đổi hạng	19	20	163→163	long-gen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	long-gen|4D35ZD|WHI224D||LGXL55|40|50|44|55|4D35ZD|WHI224D|1900*800*1400|800|2500*950*1510|1100|DOWNLOAD
+IB2400299108#0	đổi hạng	20	21	161→161	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|YD4105D60|JET224D||UK55R|55|44|50|40|YD4105D60|L4|MECHANICAL|42|105×120|JET224D
+IB2400299108#0	đổi hạng	21	22	150→150	ade-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	ade-power|4BTAA33G15|||STANDBYPOWER(ESP)RATING|61KVA/488KW|PRIMEPOWER(PRP)RATING|54KVA/432KW|ENGINE|CUMMINS4BTAA33G15|EN
+IB2400299108#0	đổi hạng	22	23	145→145	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|4K43ZD|SLW40||RXL40|40/50|44/55|4K43ZD|SLW40|1650×600×1000|750
+IB2400299108#0	đổi hạng	23	24	145→145	eastern-lion-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	eastern-lion-fuan|YN48GBZ|EL224E||GF/GFSYN48|48|60|53|67|YN48GBZ|60KW/1500|EL224E|48KW|RUIFEN6120|DETAIL
+IB2400299108#0	đổi hạng	24	25	145→145	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|YN48GBZ||MODEL:EPS60YNA3S|600KVA|3PHASE|50HZ|POWER(KVA)|600|ENGINEMODEL|YN48GBZ|PHASE|3PHASE|FREQUENCY(HZ)
+IB2400299108#0	đổi hạng	25	26	133→133	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|4K43ZD|SLW50||RXL45|45/56|50/62|4K43ZD|SLW50|1650×600×1000|760
+IB2400299108#0	đổi hạng	26	27	125→125	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|CA4DF109D|UC224E||GENSETMODEL|APX15|APX50|APX60|APX85|PRIMEOUTPUT(KVA/KW)|15/12|50/40|60/48|85/68|STANDBYOUT
+IB2400299108#0	đổi hạng	27	28	115→115	changchai	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	changchai|4G33TCL|DAC224D||机组参数|额定功率(KVA)|30|40|50|63|75|100|备用功率(KVA)|33|44|55|70|82|110|额定功率((KW)|25|32|40|50|60|80|备用
+IB2400299108#0	đổi hạng	28	29	113→113	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|4BTAA39|||PRIMEOUTPUT(KW/KVA)|40/50|STANDBYOUTPUT(KW/KVA)|44/55|RATEDVOLTAGE(V)|220/380,230/400;ETC|FREQUENC
+IB2400299108#1	vào		29	→129	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|1104A44TG1(CHINA)|LTP224S52||LANDTOPPERKINSSERIES|MODEL|LTP72P
+IB2400299108#1	đổi hạng	29	30	128→128	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|4V33|SLW60||RXL56|56/70|62/77|4V33|SLW60|1680×610×1010|790
+IB2400299108#1	ra	30		116→116	aosif	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	aosif|B39CS4GT2|||AC69I|63/50|69/55|B39CS4GT2|172|4L|39|
+IB2400302943#0	vào		28	255→271	uleengen	SCORE:động cơ / đầu phát có tờ landtop	uleengen|WP12D353E200|HCI444FS1||UW375GF|300|375|WP12D353E200|321|6L|126×155|11596|701|HCI444FS1|3100X1200X1600|3000
+IB2400302943#0	đổi hạng	28	29	269→269	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|YM6S9LD|HC434E||APYT280|60|3|280|308|350|385|HC434E|YM6S9LD
+IB2400302943#0	đổi hạng	29	30	269→269	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|6ETAA118G21|BK314ES||BSD385S|280|350|308|385|6ETAA118G21|307|BK314ES
+IB2400302943#0	ra	30		269→269	bobig-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	bobig-power|SC12E460D2|BK314ES||BSD385S|280|350|308|385|SC12E460D2|307|BK314ES
+IB2400303471#0	đổi hạng	18	16	268→268	longkai-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	longkai-power|6M11G160/6|LSA443L10||LG120BD|132|165|120|150|6M11G160/6|LK274F/S|LSA443L10|OP2400*950*1510|AT3288*1130*18
+IB2400303471#0	đổi hạng	19	17	267→267	sanq-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sanq-power|1106A70TAG3|UCI274G||SQP200|160/200|144/180|1106A70TAG3|UCI274G|WUXI|1796|2904|2900×900×1536|3600×1333×2040
+IB2400303471#0	đổi hạng	20	18	260→260	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|WP6D167E200|UC274F||130|163|UC274F|WP6D167E200|152|167|1500|T2
+IB2400303471#0	đổi hạng	21	19	256→256	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|WP6D167E200|JET274G||WP188|188|150|170|136|WP6D167E200|6L|ELECTRONIC|105*130|675|367|JET274G
+IB2400303471#0	đổi hạng	22	20	249→249	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|YC6A245LD20|274F||UY180GF|144|180|YC6A245LD20|YUCHAI|165|6|108*132|7255|34|274F|2400X970X1500|2100
+IB2400303471#0	vào		21	245→245	uleengen	RANK31+:dòng đã có (hạng >30) lên top do dòng khác rời / điểm đổi	uleengen|WP6CD152E200|MPH1204||CCFJ120W|120|150|WP6CD152E200|138|6|105*130|675|1500|IMOII|MPH1204|2250*1035*1400|1450
+IB2400303471#0	đổi hạng	23	22	245→245	byc-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	byc-power|YCB69TAA205G20|274FS||BYYC165|120|150|132|165|YCB69TAA205G20|1500|136|274FS|120
+IB2400303471#0	đổi hạng	24	23	245→245	fdk-energy	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	fdk-energy|YC4A205D32|NIANFENGNFL274D||Y165V1H2(60HZ)CONTACT|165KVA/132KW|150KVA/120KW|YC4A205D32|YUCHAI(CHINA)|NIANFENG
+IB2400303471#0	đổi hạng	25	24	239→239	rcg-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rcg-power|TAD731GE|UCI274F||RV150D5/S|150KVA/120KW|165KVA/132KW|沃尔沃&TAD731GE|斯坦福&UCI274F|PDF
+IB2400303471#0	đổi hạng	26	25	239→239	rcg-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rcg-power|TAD751GE|UCI274F||RV150D5/S|150KVA/120KW|165KVA/132KW|沃尔沃&TAD751GE|斯坦福&UCI274F|PDF
+IB2400303471#0	đổi hạng	27	26	238→238	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|P086TII|JET274F/128KW||DS175|175|140|160|128|P086TII/149KW|L6|ELECTRIC|8071|111×139|JET274F/128KW|2800*950*160
+IB2400303471#0	đổi hạng	28	27	237→237	yongcai-elecmama	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	yongcai-elecmama|6CTA83GM155|UCM274G||CCFJ120JWDC|120|150|DCEC|6CTA83GM155|155KW|6|2993|MPH1204|UCM274G
+IB2400303471#0	đổi hạng	29	28	235→235	wintpower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	wintpower|WD150D15|LSA442M95||WTW170E|170|136KW|153|120KW|WD150D15|LSA442M95|UCI274F|WT274S120N
+IB2400303471#0	đổi hạng	30	29	229→229	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|CATC7.1|LC3114J||DE165E0|150|120|165|132|CATC7.1|LC3114J|6|7|<351|165|21|2500*1120*1528|1631
+IB2400303471#0	vào		30	229→229	bobig-power	RANK31+:dòng đã có (hạng >30) lên top do dòng khác rời / điểm đổi	bobig-power|R6105BZLDS|BW274E||BW165S|120|150|132|165|R6105BZLDS|132|BW274E
+IB2400303471#0	ra	16		269→	bobig-power	LOST:dòng mất	bobig-power|R6105IZLD|BW274E||BWT165|120|150|132|165|R6105IZLD|132|BW274E|2340*720*1500|3050*1040*1400
+IB2400303471#0	ra	17		269→	uleengen	LOST:dòng mất	uleengen|R6105IZLD|274E||UH150GF|120|150|R6105IZLD|274E
+IB2400325367#0	đổi hạng	17	16	245→245	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|WP4CD100E200|MPH644||CCFJ64W|64|80|WP4CD100E200|90|4|105*130|45|1500|IMOII|MPH644|1800*961*1212|1100
+IB2400325367#0	đổi hạng	19	17	237→237	byc-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	byc-power|YCA48T110G20|224GS||BYYC88|64|80|70|88|YCA48T110G20|1500|77|224GS|64
+IB2400325367#0	đổi hạng	20	18	229→229	rcg-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rcg-power|4HTAA43G33|WR224G||RSC80D5S|80KVA/64KW|88KVA/70KW|4HTAA43G33|WR224G|PDF
+IB2400325367#0	đổi hạng	21	19	229→229	longkai-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	longkai-power|QSB39G3|||LG64C|88|70|80|64|QSB39G3|OP1850*800*1290|AT2538*1000*1550|DOWNLOAD
+IB2400325367#0	đổi hạng	22	20	229→229	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|CATC4.4|LC3114D||DE88E0|80|64|88|704|CATC4.4|LC3114D|4|44|<198|8|13|1925*1120*1361|1071
+IB2400325367#0	vào		21	→229	elitech-power	NEW:dòng NCC khác mới	elitech-power|4Z30G11|||EPS30SDA3|SDEC|80KVA|88KVA|4Z30G11|50HZ|3PHASE|DOWNLOADPDF|EPS30SDA3SDEC30KVADIESELGENERATORSPEC
+IB2400325367#0	đổi hạng	23	22	229→229	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|QSB39G37|||VC885S3|88|70|80|64|CUMMINS|QSB39G37|[EN][RU][ES][PT]
+IB2400325367#0	đổi hạng	24	23	229→229	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|YC4D105D34||MODEL:EPS80YCA3S|80KVA|3PHASE|50HZ|POWER(KVA)|80|ENGINEMODEL|YC4D105D34|PHASE|3PHASE|FREQUENCY
+IB2400325367#0	đổi hạng	25	24	229→229	minsun-motor	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	minsun-motor|1104A44TG1|SYA224F||GFP64|64|80|1104A44TG1|SYA224F
+IB2400325367#0	đổi hạng	26	25	224→224	longkai-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	longkai-power|4BTA39G2|||LG67C|92|74|84|67|4BTA39G2|OP1850*800*1290|AT2538*1000*1450|
+IB2400325367#0	đổi hạng	27	26	223→223	sr-genset	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sr-genset|1104DE44TAG1|UCI224G||88|70|80|64|1104DE44TAG1EU|PERKINS|UCI224G|TALA44C|/
+IB2400325367#0	đổi hạng	28	27	215→215	victory-generator	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	victory-generator|WP4D100E200|||V75F|50|68|85|75|93|WP4D100E200|227|6|105|120|625|1025|168|24V|1950X1000X1450|1200
+IB2400325367#0	đổi hạng	29	28	213→213	kaichen-jiangsu	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kaichen-jiangsu|4HT43G23|||KCS80GF|64|80|70|88|4HT43G23|
+IB2400325367#0	đổi hạng	30	29	212→212	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|6BG1Z1|UC274C||API75|75|9375|825|103125|UC274C|80|88|6BG1Z1
+IB2400325367#0	vào		30	211→211	jet-power	RANK31+:dòng đã có (hạng >30) lên top do dòng khác rời / điểm đổi	jet-power|R4110AZLD|JET224G||GF96|96|77|88|70|R4110AZLD|L4|MECHANICAL|513|110×135|JET224G
+IB2400325367#0	ra	16		245→	bobig-power	LOST:dòng mất	bobig-power|4ZTAA41G31|BW224G||BSD88S|64|80|70|88|4ZTAA41G31|74|BW224G
+IB2400325367#0	ra	18		245→	jet-power	LOST:dòng mất	jet-power|4ZTAA41G31|JET224G||SD88|88|70|80|64|4ZTAA41G31|4L|105×118|41|192|JET224G
+IB2400355977#0	vào		10	→90	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403D11G(CHINA)|LTP164S7||LANDTOPPERKINSSERIES|MODEL|LTP10P
+IB2400355977#0	đổi hạng	10	11	78→78	caterpillar	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	caterpillar|C1.1||9585DE95E3C1.1R96/EUSTAGEIIIAEQUIVALENT
+IB2400355977#0	đổi hạng	11	12	76→76	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|3D11G3/A|||VR95S5|9|7|9|7|RAYWIN|3D11G3/A|[EN][RU][ES][PT]
+IB2400355977#0	đổi hạng	12	13	74→74	zc-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	zc-power|192F(E)||||SPECIFICATION|ZC5S|ZC65S|ZC10S|RATEDPOWER|50KW/625KVA|65KW/81KVA|100KW/125KVA|MAXPOWER|55KW|70KW|105
+IB2400355977#0	đổi hạng	13	14	44→44	world-power-fuzhou	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	world-power-fuzhou|403D11G1|||WDPGP9|7|9|8|10|403D11G1|3|M|
+IB2400355977#0	đổi hạng	14	15	15→15	lees-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lees-power|YD380DJP191|||LSY8S|8|7|8|7|YD380DJP191|PDF
+IB2400355977#0	đổi hạng	15	16	11→11	cameo-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	cameo-power|CP195FE|||VOLTAGE(V)|230/400|230/400|230/400|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|5|65|7|MAXIMUMPOWER
+IB2400355977#0	đổi hạng	16	17	-2→-2	cameo-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	cameo-power|CP198FE|||VOLTAGE(V)|230/400|230/400|230/400|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|65|7|8|MAXIMUMPOWER
+IB2400355977#0	đổi hạng	17	18	-6→-6	cgm-italia	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	cgm-italia|3TNV80FNGB|||V8,5Y||85|68|94|75|3TNV80FNGB|M|5|3|109/81|22|55|B20|355|1400X700X1400|C20|445|1580X735X1105|68|
+IB2400355977#0	đổi hạng	18	19	-14→-14	lees-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lees-power|YD380DJP192|||LSY10S6|10|9|10|9|YD380DJP192|PDF
+IB2400355977#0	đổi hạng	19	20	-14→-14	lees-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lees-power|YD385DJP193|||LSY10S|10|9|10|9|YD385DJP193|PDF
+IB2400355977#0	đổi hạng	20	21	247→247	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|D1105|BW164A||BK8|6/8|7/8|D1105|8|BW164A|1750×850×1030
+IB2400355977#0	đổi hạng	21	22	245→245	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|D1105|JET164A||K9D5|90|72|81|65|D1105|T2|247|3|MECHANICAL|1123|78×784|JET164A|1200*650*1000|350|1800*850*1100|
+IB2400355977#0	đổi hạng	22	23	244→244	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|YD380D|BC164B||APYD7|50HZ|7|77|88|96|BC164B|YD380D|10KW/1500RPM
+IB2400355977#0	đổi hạng	23	24	243→243	sanq-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sanq-power|403D11G|PI044E||SQP10|8/10|7/9|403D11G|PI044E|WUXI|450|896|1500X650X1225|2200X1033X1304
+IB2400355977#0	đổi hạng	24	25	237→237	wintpower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	wintpower|D905|PI044D||WTKU8|6/75|66/83|D905|PI044D|TALA40C|WT164A|1700X850X1050|1250X750X1000
+IB2400355977#0	đổi hạng	25	26	231→231	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|3TNV76GGE|BW164A||BYN825S|6|8|7|8|3TNV76GGE|9|BW164A|1400*610*1130|1750*850*1030
+IB2400355977#0	đổi hạng	26	27	228→228	wintpower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	wintpower|3TNV76GGE|PI044D||WTYM11|6/80|7/90|3TNV76GGE|PI044D|TALA40C|WT164A|1700X850X1050|1250X750X1000
+IB2400355977#0	đổi hạng	27	28	221→221	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|D905E2BGCHN1|JET164A1/55KW||K7|75|6|7|55|D905E2BGCHN1/67KW|3|NATURALLYASPIRATED|0898|72×736|JET164A1/55KW|1200
+IB2400355977#0	đổi hạng	28	29	208→208	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|CATC1.1|LC1114B||DE95E3|85|68|95|76|CATC1.1|LC1114B|3|11|<29|49|52|1400*620*996|301
+IB2400355977#0	đổi hạng	29	30	204→204	wintpower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	wintpower|3TNM68GGE|PI044D||WTYM9|6/80|7/90|3TNM68GGE|PI044D|TALA40C|WT164A|1700X850X1050|1250X750X1000
+IB2400355977#0	ra	30		200→200	jet-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	jet-power|D1105E2BGCHN1|JET164A/68KW||K9|9|75|85|68|D1105E2BGCHN1/84KW|3|NATURALLYASPIRATED|1123|78X784|JET164A/68KW|120
+IB2400426562#0	vào		10	→81	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403D11G(CHINA)|LTP164S7||LANDTOPPERKINSSERIES|MODEL|LTP10P
+IB2400426562#0	đổi hạng	10	11	68→68	caterpillar	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	caterpillar|C1.1||9585DE95E3C1.1R96/EUSTAGEIIIAEQUIVALENT
+IB2400426562#0	đổi hạng	11	12	67→67	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|3D11G3/A|||VR95S5|9|7|9|7|RAYWIN|3D11G3/A|[EN][RU][ES][PT]
+IB2400426562#0	đổi hạng	12	13	65→65	zc-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	zc-power|192F(E)||||SPECIFICATION|ZC5S|ZC65S|ZC10S|RATEDPOWER|50KW/625KVA|65KW/81KVA|100KW/125KVA|MAXPOWER|55KW|70KW|105
+IB2400426562#0	đổi hạng	13	14	35→35	world-power-fuzhou	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	world-power-fuzhou|403D11G1|||WDPGP9|7|9|8|10|403D11G1|3|M|
+IB2400426562#0	đổi hạng	14	15	10→10	keypower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	keypower|L3E||FUELCONSL/H(100%):FREQUENCY:50HZMODEL:KPMB7PPRIMEPOWER(KW/KVA):54/68STANDBYPOWER(KW/KVA):6/75FUELCONS100%(
+IB2400426562#0	đổi hạng	15	16	7→7	lees-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lees-power|YD380DJP191|||LSY8S|8|7|8|7|YD380DJP191|PDF
+IB2400426562#0	đổi hạng	16	17	3→3	cameo-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	cameo-power|CP195FE|||VOLTAGE(V)|230/400|230/400|230/400|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|5|65|7|MAXIMUMPOWER
+IB2400426562#0	đổi hạng	17	18	-11→-11	cameo-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	cameo-power|CP198FE|||VOLTAGE(V)|230/400|230/400|230/400|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|65|7|8|MAXIMUMPOWER
+IB2400426562#0	đổi hạng	18	19	-16→-16	cgm-italia	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	cgm-italia|3TNV80FNGB|||V8,5Y||85|68|94|75|3TNV80FNGB|M|5|3|109/81|22|55|B20|355|1400X700X1400|C20|445|1580X735X1105|68|
+IB2400426562#0	đổi hạng	19	20	-23→-23	lees-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lees-power|YD380DJP192|||LSY10S6|10|9|10|9|YD380DJP192|PDF
+IB2400426562#0	đổi hạng	20	21	-23→-23	lees-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lees-power|YD385DJP193|||LSY10S|10|9|10|9|YD385DJP193|PDF
+IB2400426562#0	đổi hạng	21	22	240→240	wintpower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	wintpower|D905|PI044D||WTKU8|5/63|6/75|D905|PI044D|TALA40C|WT164A|1700X850X1050|1250X750X1000
+IB2400426562#0	đổi hạng	22	23	238→238	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|D1105|BW164A||BK8|6/8|7/8|D1105|8|BW164A|1750×850×1030
+IB2400426562#0	đổi hạng	23	24	236→236	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|D1105|JET164A||K9D5|90|72|81|65|D1105|T2|247|3|MECHANICAL|1123|78×784|JET164A|1200*650*1000|350|1800*850*1100|
+IB2400426562#0	đổi hạng	24	25	235→235	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|YD380D|BC164B||APYD7|50HZ|7|77|88|96|BC164B|YD380D|10KW/1500RPM
+IB2400426562#0	đổi hạng	25	26	234→234	sanq-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sanq-power|403D11G|PI044E||SQP10|8/10|7/9|403D11G|PI044E|WUXI|450|896|1500X650X1225|2200X1033X1304
+IB2400426562#0	đổi hạng	26	27	222→222	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|3TNV76GGE|BW164A||BYN825S|6|8|7|8|3TNV76GGE|9|BW164A|1400*610*1130|1750*850*1030
+IB2400426562#0	đổi hạng	27	28	219→219	wintpower	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	wintpower|3TNV76GGE|PI044D||WTYM11|6/80|7/90|3TNV76GGE|PI044D|TALA40C|WT164A|1700X850X1050|1250X750X1000
+IB2400426562#0	đổi hạng	28	29	213→213	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|D905E2BGCHN1|JET164A1/55KW||K7|75|6|7|55|D905E2BGCHN1/67KW|3|NATURALLYASPIRATED|0898|72×736|JET164A1/55KW|1200
+IB2400426562#0	đổi hạng	29	30	198→198	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|CATC1.1|LC1114B||DE95E3|85|68|95|76|CATC1.1|LC1114B|3|11|<29|49|52|1400*620*996|301
+IB2400426562#0	ra	30		195→195	wintpower	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	wintpower|3TNM68GGE|PI044D||WTYM9|6/80|7/90|3TNM68GGE|PI044D|TALA40C|WT164A|1700X850X1050|1250X750X1000
+IB2400428936#0	vào		25	245→269	bobig-power	SCORE:động cơ / đầu phát có tờ landtop	bobig-power|4ZTAA41G31|BW224G||BSD88S|64|80|70|88|4ZTAA41G31|74|BW224G
+IB2400428936#0	vào		26	245→269	jet-power	SCORE:động cơ / đầu phát có tờ landtop	jet-power|4ZTAA41G31|JET224G||SD88|88|70|80|64|4ZTAA41G31|4L|105×118|41|192|JET224G
+IB2400428936#0	đổi hạng	25	27	263→263	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|CA4DF212D|UC224G||GENSETMODEL|APX15|APX50|APX60|APX85|PRIMEOUTPUT(KVA/KW)|15/12|50/40|60/48|85/68|STANDBYOUT
+IB2400428936#0	đổi hạng	26	28	263→263	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|CA4DF212D|224G||UX85GF|68|85|CA4DF212D|84|4|110*125|475|17|224G|2100×900×1400|1300
+IB2400428936#0	đổi hạng	27	29	256→256	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|WP41D100E200|JET224G1||WP100|100|80|90|72|WP41D100E200|4L|MECHANICAL|105×130|45|16|JET224G1
+IB2400428936#0	đổi hạng	28	30	256→256	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|D1146|LSA442VS3||RDL72|72/90|79/99|D1146|LSA442VS3|2200×820×1370|2900×1080×1600|1300|2800
+IB2400428936#0	ra	29		255→255	gb-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	gb-power|1104CE44TAG1|UCI224G|STANDARDFEATURES|MODEL|GBP80|STANDBYPOWER(50HZ)|704KW/88KVA|PRIMEPOWER(50HZ)|64KW/80KVA|EN
+IB2400428936#0	ra	30		252→252	acepow-fuan	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	acepow-fuan|LR4M3LD|UC274C||APYT75|50|3|75|83|94|103|UC274C|LR4M3LD
+IB2400438227#0	vào		25	245→269	bobig-power	SCORE:động cơ / đầu phát có tờ landtop	bobig-power|4ZTAA41G31|BW224G||BSD88S|64|80|70|88|4ZTAA41G31|74|BW224G
+IB2400438227#0	vào		26	245→269	jet-power	SCORE:động cơ / đầu phát có tờ landtop	jet-power|4ZTAA41G31|JET224G||SD88|88|70|80|64|4ZTAA41G31|4L|105×118|41|192|JET224G
+IB2400438227#0	đổi hạng	25	27	263→263	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|CA4DF212D|UC224G||GENSETMODEL|APX15|APX50|APX60|APX85|PRIMEOUTPUT(KVA/KW)|15/12|50/40|60/48|85/68|STANDBYOUT
+IB2400438227#0	đổi hạng	26	28	263→263	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|CA4DF212D|224G||UX85GF|68|85|CA4DF212D|84|4|110*125|475|17|224G|2100×900×1400|1300
+IB2400438227#0	đổi hạng	27	29	256→256	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|WP41D100E200|JET224G1||WP100|100|80|90|72|WP41D100E200|4L|MECHANICAL|105×130|45|16|JET224G1
+IB2400438227#0	đổi hạng	28	30	256→256	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|D1146|LSA442VS3||RDL72|72/90|79/99|D1146|LSA442VS3|2200×820×1370|2900×1080×1600|1300|2800
+IB2400438227#0	ra	29		255→255	gb-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	gb-power|1104CE44TAG1|UCI224G|STANDARDFEATURES|MODEL|GBP80|STANDBYPOWER(50HZ)|704KW/88KVA|PRIMEPOWER(50HZ)|64KW/80KVA|EN
+IB2400438227#0	ra	30		252→252	acepow-fuan	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	acepow-fuan|LR4M3LD|UC274C||APYT75|50|3|75|83|94|103|UC274C|LR4M3LD
+IB2400487645#0	vào		14	→106	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403D11G(CHINA)|LTP164S7||LANDTOPPERKINSSERIES|MODEL|LTP10P
+IB2400487645#0	đổi hạng	14	15	93→93	caterpillar	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	caterpillar|C1.1||9585DE95E3C1.1R96/EUSTAGEIIIAEQUIVALENT
+IB2400487645#0	đổi hạng	15	16	92→92	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|3D11G3/A|||VR95S5|9|7|9|7|RAYWIN|3D11G3/A|[EN][RU][ES][PT]
+IB2400487645#0	đổi hạng	16	17	91→91	kubota-japan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kubota-japan|D1703|||MODEL|UNIT|SQ1120|FREQUENCY|HZ|50|STANDBYOUTPUT|KVA(KW)|118(118)|PRIMEOUTPUT|KVA(KW)|112(112)|VOLTA
+IB2400487645#0	đổi hạng	17	18	89→89	zc-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	zc-power|192F(E)||||SPECIFICATION|ZC5S|ZC65S|ZC10S|RATEDPOWER|50KW/625KVA|65KW/81KVA|100KW/125KVA|MAXPOWER|55KW|70KW|105
+IB2400487645#0	đổi hạng	18	19	80→80	xingguang-jiangsu	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	xingguang-jiangsu|ZS195|STC8||XG8GF|8/10|ZS195|STC8|1140×780×995|480
+IB2400487645#0	đổi hạng	19	20	80→80	mahindra-powerol	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	mahindra-powerol|M2155G1||DGMODELM10DRMB15DR
+IB2400487645#0	đổi hạng	20	21	80→80	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|3M18G4/5||MODEL:EPS103VR|10KVA|3PHASE|50HZ|POWER(KVA)|10|ENGINEMODEL|3M18G4/5|PHASE|3PHASE|FREQUENCY(HZ)|5
+IB2400487645#0	đổi hạng	21	22	60→60	world-power-fuzhou	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	world-power-fuzhou|403D11G1|||WDPGP9|7|9|8|10|403D11G1|3|M|
+IB2400487645#0	đổi hạng	22	23	50→50	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EVG1S515||LP311EVG1S5151112101118108811ECUSTAGEVCHANGEABLE$3,900
+IB2400487645#0	đổi hạng	23	24	50→50	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EG1||LP311EG111121011180108811132151221359612106132ECUSTAGEIIICHANGEABLE$3,241
+IB2400487645#0	đổi hạng	24	25	50→50	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|SA315G2||SA315G21011931038109111213211312510120106132ELECTRICSTAGEIICHANGEABLE$2,248
+IB2400487645#0	đổi hạng	25	26	31→31	kubota-japan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kubota-japan|D722|||MODEL|UNIT|GL9000|FREQUENCY|HZ|50|STANDBYOUTPUT|KVA(KW)|88(88)|PRIMEOUTPUT|KVA(KW)|80(80)|VOLTAGESIN
+IB2400487645#0	đổi hạng	26	27	30→30	long-gen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	long-gen|385D|WHI164B||LGXL11|8|10|9|11|385D|WHI164B|1450*650*1100|400|1600*800*1100|600|DOWNLOAD
+IB2400487645#0	đổi hạng	27	28	30→30	zhengdian-zhengzhou	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	zhengdian-zhengzhou|1100|STC84||CCFJ8XX|8/10|144|1100|STC84|1100×480×1000|325
+IB2400487645#0	đổi hạng	28	29	13→13	cameo-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	cameo-power|CP198FE|||VOLTAGE(V)|230/400|230/400|230/400|RATEDFREQUENCY(HZ)|50|50|50|RATEDPOWER(KVA)|65|7|8|MAXIMUMPOWER
+IB2400487645#0	đổi hạng	29	30	9→9	cgm-italia	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	cgm-italia|3TNV80FNGB|||V8,5Y||85|68|94|75|3TNV80FNGB|M|5|3|109/81|22|55|B20|355|1400X700X1400|C20|445|1580X735X1105|68|
+IB2400487645#0	ra	30		6→6	xinzhengfa	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	xinzhengfa|S195M|||ZF8GF|8|10|S195M|STC8|1200×650×900|350
+IB2400489361#0	vào		29	248→264	uleengen	SCORE:động cơ / đầu phát có tờ landtop	uleengen|WP12D353E200|HCI444FS1||UW375GF|300|375|WP12D353E200|321|6L|126×155|11596|701|HCI444FS1|3100X1200X1600|3000
+IB2400489361#0	đổi hạng	29	30	263→263	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|YM6S9LD|HC434E||APYT280|60|3|280|308|350|385|HC434E|YM6S9LD
+IB2400489361#0	ra	30		263→263	bobig-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	bobig-power|6ETAA118G21|BK314ES||BSD385S|280|350|308|385|6ETAA118G21|307|BK314ES
+IB2400495088#0	vào		28	249→265	bobig-power	SCORE:động cơ / đầu phát có tờ landtop	bobig-power|WP12D353E200|BW314DS||BWC344S|250|313|WP12D353E200|288|BW314DS
+IB2400495088#0	đổi hạng	28	29	265→265	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|WP12D317E200|BW314DS||BWC344|250|313|275|344|WP12D317E200|288|BW314DS|3100*1050*2100|3900*1400*1950
+IB2400495088#0	đổi hạng	29	30	265→265	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|P126TI|LSA462L9||RDL25060|250/313|275/344|P126TI|LSA462L9|2900×1050×1550|3900×1300×1850|2200|4200
+IB2400495088#0	ra	30		265→265	bobig-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	bobig-power|6ETAA118G21|BW314DS||BSD344|250|313|275|344|6ETAA118G21|307|BW314DS|3100*1050*2100|4200*1400*2120
+IB2400519662#0	vào		25	245→269	bobig-power	SCORE:động cơ / đầu phát có tờ landtop	bobig-power|4ZTAA41G31|BW224G||BSD88S|64|80|70|88|4ZTAA41G31|74|BW224G
+IB2400519662#0	vào		26	245→269	jet-power	SCORE:động cơ / đầu phát có tờ landtop	jet-power|4ZTAA41G31|JET224G||SD88|88|70|80|64|4ZTAA41G31|4L|105×118|41|192|JET224G
+IB2400519662#0	đổi hạng	25	27	263→263	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|CA4DF212D|UC224G||GENSETMODEL|APX15|APX50|APX60|APX85|PRIMEOUTPUT(KVA/KW)|15/12|50/40|60/48|85/68|STANDBYOUT
+IB2400519662#0	đổi hạng	26	28	263→263	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|CA4DF212D|224G||UX85GF|68|85|CA4DF212D|84|4|110*125|475|17|224G|2100×900×1400|1300
+IB2400519662#0	đổi hạng	27	29	256→256	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|WP41D100E200|JET224G1||WP100|100|80|90|72|WP41D100E200|4L|MECHANICAL|105×130|45|16|JET224G1
+IB2400519662#0	đổi hạng	28	30	256→256	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|D1146|LSA442VS3||RDL72|72/90|79/99|D1146|LSA442VS3|2200×820×1370|2900×1080×1600|1300|2800
+IB2400519662#0	ra	29		255→255	gb-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	gb-power|1104CE44TAG1|UCI224G|STANDARDFEATURES|MODEL|GBP80|STANDBYPOWER(50HZ)|704KW/88KVA|PRIMEPOWER(50HZ)|64KW/80KVA|EN
+IB2400519662#0	ra	30		252→252	acepow-fuan	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	acepow-fuan|LR4M3LD|UC274C||APYT75|50|3|75|83|94|103|UC274C|LR4M3LD
+IB2400545050#0	vào		29	449→465	bobig-power	SCORE:động cơ / đầu phát có tờ landtop	bobig-power|WP12D353E200|BW314DS||BWC344S|250|313|WP12D353E200|288|BW314DS
+IB2400545050#0	đổi hạng	29	30	465→465	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|WP12D317E200|BW314DS||BWC344|250|313|275|344|WP12D317E200|288|BW314DS|3100*1050*2100|3900*1400*1950
+IB2400545050#0	ra	30		465→465	bobig-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	bobig-power|6ETAA118G21|BW314DS||BSD344|250|313|275|344|6ETAA118G21|307|BW314DS|3100*1050*2100|4200*1400*2120
+IB2400551129#0	vào		25	245→269	bobig-power	SCORE:động cơ / đầu phát có tờ landtop	bobig-power|4ZTAA41G31|BW224G||BSD88S|64|80|70|88|4ZTAA41G31|74|BW224G
+IB2400551129#0	vào		26	245→269	jet-power	SCORE:động cơ / đầu phát có tờ landtop	jet-power|4ZTAA41G31|JET224G||SD88|88|70|80|64|4ZTAA41G31|4L|105×118|41|192|JET224G
+IB2400551129#0	đổi hạng	25	27	263→263	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|CA4DF212D|UC224G||GENSETMODEL|APX15|APX50|APX60|APX85|PRIMEOUTPUT(KVA/KW)|15/12|50/40|60/48|85/68|STANDBYOUT
+IB2400551129#0	đổi hạng	26	28	263→263	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|CA4DF212D|224G||UX85GF|68|85|CA4DF212D|84|4|110*125|475|17|224G|2100×900×1400|1300
+IB2400551129#0	đổi hạng	27	29	256→256	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|WP41D100E200|JET224G1||WP100|100|80|90|72|WP41D100E200|4L|MECHANICAL|105×130|45|16|JET224G1
+IB2400551129#0	đổi hạng	28	30	256→256	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|D1146|LSA442VS3||RDL72|72/90|79/99|D1146|LSA442VS3|2200×820×1370|2900×1080×1600|1300|2800
+IB2400551129#0	ra	29		255→255	gb-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	gb-power|1104CE44TAG1|UCI224G|STANDARDFEATURES|MODEL|GBP80|STANDBYPOWER(50HZ)|704KW/88KVA|PRIMEPOWER(50HZ)|64KW/80KVA|EN
+IB2400551129#0	ra	30		252→252	acepow-fuan	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	acepow-fuan|LR4M3LD|UC274C||APYT75|50|3|75|83|94|103|UC274C|LR4M3LD
+IB2400606080#0	đổi hạng	30	16	113→169	bauer-generator	SCORE:động cơ / đầu phát có tờ landtop	bauer-generator|ZH4102ZD||DAUERLEISTUNG[KW/KVA/PS]40/50/54,39
+IB2400606080#0	đổi hạng	16	17	168→168	depco-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	depco-power|A4K41ZD|DPC224E/TALA42H/S1L2Y1|ITEMNO:DPKDX60FREQUENCY(HZ):50PHASE:3VOLTAGE(V):380ENGINE:XINCHAIENGINEMODEL:
+IB2400606080#0	đổi hạng	17	18	165→165	eastern-lion-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	eastern-lion-fuan|YN38GBZ|EL224D||GF/GFSYN40I|40|50|44|56|YN38GBZ|50KW/1500|EL224D|40KW|RUIFEN6120|DETAIL
+IB2400606080#0	đổi hạng	18	19	165→165	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|YN38GBZ||MODEL:EPS50YNA3S|500KVA|3PHASE|50HZ|POWER(KVA)|500|ENGINEMODEL|YN38GBZ|PHASE|3PHASE|FREQUENCY(HZ)
+IB2400606080#0	đổi hạng	19	20	163→163	long-gen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	long-gen|4D35ZD|WHI224D||LGXL55|40|50|44|55|4D35ZD|WHI224D|1900*800*1400|800|2500*950*1510|1100|DOWNLOAD
+IB2400606080#0	đổi hạng	20	21	161→161	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|YD4105D60|JET224D||UK55R|55|44|50|40|YD4105D60|L4|MECHANICAL|42|105×120|JET224D
+IB2400606080#0	đổi hạng	21	22	150→150	ade-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	ade-power|4BTAA33G15|||STANDBYPOWER(ESP)RATING|61KVA/488KW|PRIMEPOWER(PRP)RATING|54KVA/432KW|ENGINE|CUMMINS4BTAA33G15|EN
+IB2400606080#0	đổi hạng	22	23	145→145	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|4K43ZD|SLW40||RXL40|40/50|44/55|4K43ZD|SLW40|1650×600×1000|750
+IB2400606080#0	đổi hạng	23	24	145→145	eastern-lion-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	eastern-lion-fuan|YN48GBZ|EL224E||GF/GFSYN48|48|60|53|67|YN48GBZ|60KW/1500|EL224E|48KW|RUIFEN6120|DETAIL
+IB2400606080#0	đổi hạng	24	25	145→145	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|YN48GBZ||MODEL:EPS60YNA3S|600KVA|3PHASE|50HZ|POWER(KVA)|600|ENGINEMODEL|YN48GBZ|PHASE|3PHASE|FREQUENCY(HZ)
+IB2400606080#0	đổi hạng	25	26	133→133	rise-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rise-power|4K43ZD|SLW50||RXL45|45/56|50/62|4K43ZD|SLW50|1650×600×1000|760
+IB2400606080#0	đổi hạng	26	27	125→125	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|CA4DF109D|UC224E||GENSETMODEL|APX15|APX50|APX60|APX85|PRIMEOUTPUT(KVA/KW)|15/12|50/40|60/48|85/68|STANDBYOUT
+IB2400606080#0	đổi hạng	27	28	122→122	weichai-heavy-machinery	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	weichai-heavy-machinery|WP23D53E210|||WPG55*1|1500|55/44|50/40|WP23D53E210|4|89×92|ELECTRONICCONTROL|NONROADEMISSIONEXEM
+IB2400606080#0	đổi hạng	28	29	115→115	changchai	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	changchai|4G33TCL|DAC224D||机组参数|额定功率(KVA)|30|40|50|63|75|100|备用功率(KVA)|33|44|55|70|82|110|额定功率((KW)|25|32|40|50|60|80|备用
+IB2400606080#0	đổi hạng	29	30	113→113	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|4BTAA39|||PRIMEOUTPUT(KW/KVA)|40/50|STANDBYOUTPUT(KW/KVA)|44/55|RATEDVOLTAGE(V)|220/380,230/400;ETC|FREQUENC
+IB2500076938#0	vào		18	→113	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403D11G(CHINA)|LTP164S7||LANDTOPPERKINSSERIES|MODEL|LTP10P
+IB2500076938#0	đổi hạng	18	19	100→100	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|TR2||TR2|TR2G1500FBI118KVAPRP50HZTR2G1500FSFBSAE4|118KVAPRP50HZ
+IB2500076938#0	đổi hạng	19	20	99→99	caterpillar	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	caterpillar|C1.1||9585DE95E3C1.1R96/EUSTAGEIIIAEQUIVALENT
+IB2500076938#0	đổi hạng	20	21	99→99	voltgent	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	voltgent|3D11G3/A|||VR95S5|9|7|9|7|RAYWIN|3D11G3/A|[EN][RU][ES][PT]
+IB2500076938#0	đổi hạng	21	22	99→99	kubota-japan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	kubota-japan|D1703|||MODEL|UNIT|SQ1120|FREQUENCY|HZ|50|STANDBYOUTPUT|KVA(KW)|118(118)|PRIMEOUTPUT|KVA(KW)|112(112)|VOLTA
+IB2500076938#0	đổi hạng	22	23	87→87	xingguang-jiangsu	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	xingguang-jiangsu|ZS195|STC8||XG8GF|8/10|ZS195|STC8|1140×780×995|480
+IB2500076938#0	đổi hạng	23	24	87→87	mahindra-powerol	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	mahindra-powerol|M2155G1||DGMODELM10DRMB15DR
+IB2500076938#0	đổi hạng	24	25	87→87	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|3M18G4/5||MODEL:EPS103VR|10KVA|3PHASE|50HZ|POWER(KVA)|10|ENGINEMODEL|3M18G4/5|PHASE|3PHASE|FREQUENCY(HZ)|5
+IB2500076938#0	đổi hạng	25	26	67→67	world-power-fuzhou	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	world-power-fuzhou|403D11G1|||WDPGP9|7|9|8|10|403D11G1|3|M|
+IB2500076938#0	đổi hạng	26	27	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EVG1S515||LP311EVG1S5151112101118108811ECUSTAGEVCHANGEABLE$3,900
+IB2500076938#0	đổi hạng	27	28	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|LP311EG1||LP311EG111121011180108811132151221359612106132ECUSTAGEIIICHANGEABLE$3,241
+IB2500076938#0	đổi hạng	28	29	57→57	lister-petter	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	lister-petter|SA315G2||SA315G21011931038109111213211312510120106132ELECTRICSTAGEIICHANGEABLE$2,248
+IB2500076938#0	ra	29		37→37	long-gen	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	long-gen|385D|WHI164B||LGXL11|8|10|9|11|385D|WHI164B|1450*650*1100|400|1600*800*1100|600|DOWNLOAD
+IB2500140418#0	vào		27	→115	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|403A15G1(CHINA)|LTP164S10||LANDTOPPERKINSSERIES|MODEL|LTP14P
+IB2500140418#0	đổi hạng	27	28	105→105	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|YN27GB1||MODEL:EPS13YNA3S|125KVA|3PHASE|50HZ|POWER(KVA)|125|ENGINEMODEL|YN27GB1|PHASE|3PHASE|FREQUENCY(HZ)
+IB2500140418#0	đổi hạng	28	29	102→102	weichai-heavy-machinery	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	weichai-heavy-machinery|WP23D20E200|||WPG17*1|1500|17/14|15/12|WP23D20E200|4|89×92|ELECTRONICGOVERNOR|NONROADEMISSIONEXE
+IB2500140418#0	ra	29		90→90	zc-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	zc-power|1100F(E)||||SPECIFICATION|ZC5S|ZC65S|ZC10S|RATEDPOWER|50KW/625KVA|65KW/81KVA|100KW/125KVA|MAXPOWER|55KW|70KW|10
+IB2500187868#0	đổi hạng	30	20	242→266	bobig-power	SCORE:động cơ / đầu phát có tờ landtop	bobig-power|4ZTAA41G31|BW224G||BSD88S|64|80|70|88|4ZTAA41G31|74|BW224G
+IB2500187868#0	đổi hạng	20	21	266→266	sanq-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sanq-power|QSB5G3|UCI224G||SQIC90|72/90|66/82|QSB5G3|USA|UCI224G|175|1150|1978|1500×830×1250|3200×1133×1766
+IB2500187868#0	vào		22	242→266	jet-power	SCORE:động cơ / đầu phát có tờ landtop	jet-power|4ZTAA41G31|JET224G||SD88|88|70|80|64|4ZTAA41G31|4L|105×118|41|192|JET224G
+IB2500187868#0	đổi hạng	21	23	260→260	acepow-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	acepow-fuan|CA4DF212D|UC224G||GENSETMODEL|APX15|APX50|APX60|APX85|PRIMEOUTPUT(KVA/KW)|15/12|50/40|60/48|85/68|STANDBYOUT
+IB2500187868#0	đổi hạng	22	24	260→260	uleengen	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	uleengen|CA4DF212D|224G||UX85GF|68|85|CA4DF212D|84|4|110*125|475|17|224G|2100×900×1400|1300
+IB2500187868#0	đổi hạng	23	25	254→254	sanq-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sanq-power|QSB5G4|UCI274C||SQIC100|80/100|73/91|QSB5G4|USA|UCI274C|193|1272|1997|2200×955×1490|3200×1133×1766
+IB2500187868#0	đổi hạng	24	26	254→254	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|WP41D100E200|JET224G1||WP100|100|80|90|72|WP41D100E200|4L|MECHANICAL|105×130|45|16|JET224G1
+IB2500187868#0	đổi hạng	25	27	252→252	gb-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	gb-power|1104CE44TAG1|UCI224G|STANDARDFEATURES|MODEL|GBP80|STANDBYPOWER(50HZ)|704KW/88KVA|PRIMEPOWER(50HZ)|64KW/80KVA|EN
+IB2500187868#0	đổi hạng	26	28	247→247	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|4HT43G23|BW224G||BSD91|66|83|73|91|4HT43G23|78|BW224G|2200*800*1390|2650*970*1250
+IB2500187868#0	đổi hạng	27	29	244→244	rcg-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	rcg-power|4M10G4D3/5|UCI224G||RWB80D5S(STAGE3)|80KVA/64KW|88KVA/70KW|4M10G4D3/5|UCI224G|PDF
+IB2500187868#0	đổi hạng	28	30	244→244	penlucky	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	penlucky|WP41D80E201|TALA44C||PLW88/B1|88|80|WP41D80E201|TALA44C|1930*860*1218|2440*1060*1680|VIEW
+IB2500187868#0	ra	29		244→244	penlucky	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	penlucky|QSB39G3|UCI224G1||PLC90Q|90|80|QSB39G3|UCI224G1|1760*760*1380|2810*1140*1830|VIEW
+IB2500327119#2	vào		23	→129	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|1106A70TG1(CHINA)|LTP274S108||LANDTOPPERKINSSERIES|MODEL|LTP149P
+IB2500327119#2	đổi hạng	23	24	125→125	sunny-weifang	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sunny-weifang|6105IZLD|TFW1204||DB120GF|120/150|6105IZLD|TFW1204|2600*780*1240|1800
+IB2500327119#2	đổi hạng	24	25	121→121	aosif	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	aosif|B59CS4GT1|||AC125II|125/100|125/100|B59CS4GT1|288|6L|59|
+IB2500327119#2	đổi hạng	25	26	119→119	fg-wilson	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	fg-wilson|1106DE70TAG2|||MINIMUMRATING|150KVA/120KW150KVA/120KW
+IB2500327119#2	đổi hạng	26	27	115→115	cummins-china-investment	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	cummins-china-investment|6BTAA59G15||C150D5B1501201381106BTAA59G15UCI274EPC12•
+IB2500327119#2	đổi hạng	27	28	114→114	perkins-wuxi	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	perkins-wuxi|1106A70TG|||TYPICALELECTRICALOUTPUT|135169KVA(108135KWE)135169KVA(108135KWE)
+IB2500327119#2	đổi hạng	28	29	109→109	eastern-lion-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	eastern-lion-fuan|KP8D220D2|EL274F||GFS167K|120|150|133|167|KP8D220D2|171|EL274F|128|MEBAY6120|DETAIL
+IB2500327119#2	ra	29		107→107	taihai-taizhou	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	taihai-taizhou|WD129D11|||TH100GF|125|100|WD129D11|6|135/150|129|198|2650×900×1400|2000
+IB2500597081#0	vào		5	245→269	bobig-power	SCORE:động cơ / đầu phát có tờ landtop	bobig-power|4ZTAA41G31|BW224G||BSD88S|64|80|70|88|4ZTAA41G31|74|BW224G
+IB2500597081#0	đổi hạng	5	6	269→269	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|SC4H115D2|JET224G||SD88|88|70|80|64|SC4H115D2|L4|ELECTRIC|43|105X124|JET224G
+IB2500597081#0	vào		7	245→269	jet-power	SCORE:động cơ / đầu phát có tờ landtop	jet-power|4ZTAA41G31|JET224G||SD88|88|70|80|64|4ZTAA41G31|4L|105×118|41|192|JET224G
+IB2500597081#0	đổi hạng	7	8	269→269	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|1104A44TG2|BW274C||BP88|64|80|70|88|1104A44TG2MADEINCHINA|64|BW274C|1850*700*1200|2500*930*1250
+IB2500597081#0	đổi hạng	8	9	259→259	jet-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	jet-power|CA4DF212D|JET224G/68KW||XC96|96|77|88|70|CA4DF212D/84KW|L4|MECH|475|110×125|JET224G/68KW|2450*850*1100|1180|28
+IB2500597081#0	ra	6		269→269	bobig-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	bobig-power|SC4H115D2|BW224G||BSD88|64|80|70|88|SC4H115D2|78|BW224G|1900*760*1320|2500*980*1350
+IB2500597081#0	ra	9		256→256	jet-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	jet-power|WP41D100E200|JET224G1||WP100|100|80|90|72|WP41D100E200|4L|MECHANICAL|105×130|45|16|JET224G1
+IB2500597081#1	vào		8	249→265	bobig-power	SCORE:động cơ / đầu phát có tờ landtop	bobig-power|WP12D353E200|BW314DS||BWC344S|250|313|WP12D353E200|288|BW314DS
+IB2500597081#1	đổi hạng	8	9	265→265	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|WP12D317E200|BW314DS||BWC344|250|313|275|344|WP12D317E200|288|BW314DS|3100*1050*2100|3900*1400*1950
+IB2500597081#1	đổi hạng	9	10	265→265	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|6ETAA118G21|BW314DS||BSD344|250|313|275|344|6ETAA118G21|307|BW314DS|3100*1050*2100|4200*1400*2120
+IB2500597081#1	ra	10		265→265	bobig-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	bobig-power|BF6M1015CLAG3A|BW314DS||BHD344|250|313|275|344|BF6M1015CLAG3A|282|BW314DS|3100*1050*2100|3900*1400*1950
+IB2600164177#0	vào		23	→129	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|1106A70TG1(CHINA)|LTP274S108||LANDTOPPERKINSSERIES|MODEL|LTP149P
+IB2600164177#0	đổi hạng	23	24	125→125	sunny-weifang	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	sunny-weifang|6105IZLD|TFW1204||DB120GF|120/150|6105IZLD|TFW1204|2600*780*1240|1800
+IB2600164177#0	đổi hạng	24	25	121→121	aosif	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	aosif|B59CS4GT1|||AC125II|125/100|125/100|B59CS4GT1|288|6L|59|
+IB2600164177#0	đổi hạng	25	26	119→119	fg-wilson	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	fg-wilson|1106DE70TAG2|||MINIMUMRATING|150KVA/120KW150KVA/120KW
+IB2600164177#0	đổi hạng	26	27	115→115	cummins-china-investment	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	cummins-china-investment|6BTAA59G15||C150D5B1501201381106BTAA59G15UCI274EPC12•
+IB2600164177#0	đổi hạng	27	28	114→114	perkins-wuxi	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	perkins-wuxi|1106A70TG|||TYPICALELECTRICALOUTPUT|135169KVA(108135KWE)135169KVA(108135KWE)
+IB2600164177#0	đổi hạng	28	29	109→109	eastern-lion-fuan	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	eastern-lion-fuan|KP8D220D2|EL274F||GFS167K|120|150|133|167|KP8D220D2|171|EL274F|128|MEBAY6120|DETAIL
+IB2600164177#0	ra	29		107→107	taihai-taizhou	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	taihai-taizhou|WD129D11|||TH100GF|125|100|WD129D11|6|135/150|129|198|2650×900×1400|2000
+IB2600194231#0	vào		20	→124	landtop-fuzhou	NEW:dòng landtop mới (bản ghi tờ)	landtop-fuzhou|1106A70TG1(CHINA)|LTP274S108||LANDTOPPERKINSSERIES|MODEL|LTP149P
+IB2600194231#0	đổi hạng	20	21	122→122	john-deere-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	john-deere-power|4045HFG82||50(1500)76112102150831231111658892709912085997731216510781134
+IB2600194231#0	đổi hạng	21	22	117→117	aosif	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	aosif|B59CS4GT1|||AC125II|125/100|125/100|B59CS4GT1|288|6L|59|
+IB2600194231#0	đổi hạng	22	23	110→110	cummins-china-investment	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	cummins-china-investment|6BTAA59G15||C150D5B1501201381106BTAA59G15UCI274EPC12•
+IB2600194231#0	đổi hạng	23	24	109→109	perkins-wuxi	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	perkins-wuxi|1106A70TG|||TYPICALELECTRICALOUTPUT|135169KVA(108135KWE)135169KVA(108135KWE)
+IB2600194231#0	đổi hạng	24	25	105→105	elitech-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	elitech-power|YN4EL190||MODEL:EPS120YNA3S|1200KVA|3PHASE|50HZ|POWER(KVA)|1200|ENGINEMODEL|YN4EL190|PHASE|3PHASE|FREQUENC
+IB2600194231#0	đổi hạng	25	26	103→103	taihai-taizhou	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	taihai-taizhou|WD129D11|||TH100GF|125|100|WD129D11|6|135/150|129|198|2650×900×1400|2000
+IB2600194231#0	đổi hạng	26	27	103→103	vantek-jiangsu	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	vantek-jiangsu|WD129D11|||TPD100GF|125|100|WD129D11|6|135/150|198|2650×900×1400|2000
+IB2600194231#0	đổi hạng	27	28	101→101	superwatt-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	superwatt-power|6TAA59G2|||SC138|100/125|110/1375|6TAA59G2|2400X950X1500|2900X1100X1955|1700
+IB2600194231#0	đổi hạng	28	29	100→100	denyo	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	denyo|SAA6D107E1C||(KVA)STANDBY110138138165220242220242
+IB2600194231#0	đổi hạng	29	30	90→90	fdk-energy	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	fdk-energy|M6M198D|||O150H1CONTACT|150KVA/120KW|138KVA/110KW|M6M198D|OMDL1204|OMD4800|CLICKHERE
+IB2600194231#0	ra	30		88→88	eastern-lion-fuan	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	eastern-lion-fuan|6105IZLD|EL274E||GF/GFSHC156|112|140|124|156|6105IZLD|132|EL274E|112|RUIFEN6120|DETAIL
+IB2600448676#0	vào		8	249→265	bobig-power	SCORE:động cơ / đầu phát có tờ landtop	bobig-power|WP12D353E200|BW314DS||BWC344S|250|313|WP12D353E200|288|BW314DS
+IB2600448676#0	đổi hạng	8	9	265→265	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|WP12D317E200|BW314DS||BWC344|250|313|275|344|WP12D317E200|288|BW314DS|3100*1050*2100|3900*1400*1950
+IB2600448676#0	đổi hạng	9	10	265→265	bobig-power	RANK:điểm không đổi, đổi hạng do dòng khác vào / ra phía trên	bobig-power|6ETAA118G21|BW314DS||BSD344|250|313|275|344|6ETAA118G21|307|BW314DS|3100*1050*2100|4200*1400*2120
+IB2600448676#0	ra	10		265→265	bobig-power	OUT:điểm không đổi, bị đẩy khỏi hạng 30 / trần chọn	bobig-power|BF6M1015CLAG3A|BW314DS||BHD344|250|313|275|344|BF6M1015CLAG3A|282|BW314DS|3100*1050*2100|3900*1400*1950
