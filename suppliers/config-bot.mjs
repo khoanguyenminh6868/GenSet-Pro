@@ -4378,10 +4378,11 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     const onLine = (sup.get(src.supplierId)?.controllers || []).filter((x) => norm(x.line) === norm(src.line) && (src.n == null || (x.src || []).includes(Number(src.n))));
     const mk = CM.ctlKey(ctlModelOf(c.controller)), entry = onLine.find((x) => x.model && CM.ctlKey(x.model) === mk) || onLine[0];
     const rows = (c.suppliers || []).filter((x) => x.supplierId === src.supplierId && x.n != null);
-    if (!entry?.model || !rows.length) return { offer: false, kind: "general", supplierId: src.supplierId, model: entry?.model || c.controller.model };
+    const named = entry?.model && CM.ctlKey(entry.model) === mk ? entry.model : c.controller.model;
+    if (!entry?.model || !rows.length) return { offer: false, kind: "general", supplierId: src.supplierId, model: named };
     const ks = rows.map((s) => offerIdx().classify({ supplierId: s.supplierId, n: s.n, line: s.line, engineKey: CAT.keyOf(c.engine?.model || ""), genset: c.genset?.model || "" }, entry).kind);
     const kind = ks.find(CO.isOffer) || (ks.includes("other") ? "other" : "general");
-    return { offer: CO.isOffer(kind), kind, supplierId: src.supplierId, model: entry.model };
+    return { offer: CO.isOffer(kind), kind, supplierId: src.supplierId, model: named };
   };
   // ten-bdk-dung-may (Khoa 13/12/2026 quyết 1, every configuration: the agent's, composed, ctlTwin): the main name is the model
   // its maker's datasheet proves. The model written ("DSE7320", "Deepsea 7320") with a datasheet of its own keeps it (DSE4520,
@@ -4396,7 +4397,10 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     const by = p.src?.kind === "controller" && p.src.supplierId ? [p.src.supplierId]
       : [...new Set([...(c.suppliers || []).filter((s) => s.ctlAs || s.hasController).map((s) => s.supplierId), ...(p.offeredMain?.by || []), ...(p.usedBy?.by || [])])].slice(0, 3);
     let doc = null, gen = false;
+    // "MK2" / "MK3" written for MKII / MKIII (longkai-power "DSE6120MK3"): the same generation written otherwise.
+    const alias = key.replace(/MK2$/, "MKII").replace(/MK3$/, "MKIII");
     if ((facts.get(`controller:${key}`) || []).length) doc = ctlDocName(key);
+    else if (alias !== key && (facts.get(`controller:${alias}`) || []).length) doc = ctlDocName(alias);
     else {
       const docs = [...new Set([...facts.keys()].filter((k) => k.startsWith("controller:") && k !== `controller:${key}` && facts.get(k).length && GENERATION.some((g) => g(key, k.slice(11)))).map((k) => k.slice(11)))].sort();
       if (docs.length === 1) { doc = ctlDocName(docs[0]); gen = true; }
