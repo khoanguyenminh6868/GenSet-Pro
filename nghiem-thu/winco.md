@@ -1,6 +1,6 @@
 # Nghiệm thu: nạp tờ thông số tổ máy Winco (13/12/2026)
 
-Nhánh `pdf/winco`, gốc `b712e3fa`. PR nháp, chưa merge.
+Nhánh `pdf/winco`, SHA cuối `73d3562f` (đã gộp main), PR nháp #1609, chưa merge. Danh sách model: `winco-model.tsv` cạnh tệp này.
 
 - Đã nạp 68 / 70 tờ SP-…, nguồn n1013–1080 (URL PDF wincogen.com trong `danh-sach.tsv`, ngày truy cập 2026-12-13).
 - Hai tờ không nạp: SP-300 W3000H/D và SP-284 W10000VE-03/B, trùng URL với n1002 và n1003 đang có; chữ hai bản giống hệt nhau.
@@ -14,7 +14,11 @@ Nhánh `pdf/winco`, gốc `b712e3fa`. PR nháp, chưa merge.
 
 Kiểm:
 
-KIEM_TAI_DAY
+- CI trên `73d3562f` xanh: verify 0 lỗi; `quality --check` không chỉ số nào xấu đi; test suppliers 3.014 ca (3.012 đạt, 0 hỏng, 2 bỏ qua), spec-norm 251 / 251, web và server đạt.
+- spec-diff với main: 0 đổi, 0 mất, 362 bản ghi thêm (đều của winco), tổ máy thuần thêm 6, đảo vai 0 → 0.
+- `tab-to-may-so`: 0 lệch ở cả 10 mục, 48.238 dòng. Chạy trên `da20096a`, chưa chạy lại sau commit cuối (commit đó chỉ bỏ nhiên liệu ở bản ghi đầu phát).
+- Top 30: CHỈ ĐO MỘT PHẦN, 11 / 992 gói (12 lượt) có ở cả hai bên; top 30 đổi 0 lượt, 2 lượt đổi ngoài top 30 (mục 5). Phép đủ 992 gói chưa chạy, để người soát chạy trên cloud.
+- Giá trị: 9.625 lượt so với chữ PDF, 9.481 khớp tự động, 144 soát tay, không thấy số sai; so mắt 17 tờ với ảnh.
 
 Câu cần Khoa quyết: xem mục 1.
 
@@ -25,6 +29,7 @@ Câu cần Khoa quyết: xem mục 1.
 3. Tờ EC22000VE chỉ in tên -03/B và -03/C nhưng có ba dòng 3 pha. Tên -04/B, -17/B, -18/B lấy theo trang sản phẩm của hãng (cột model trong `danh-sach.tsv`), không in trên tờ. Giữ hay bỏ ba tên này?
 4. Các số tờ tự mâu thuẫn ở mục 2 đang để trống. Có muốn hỏi lại hãng không?
 5. Bảng winco cũ đang đọc sai từ trước: n1004, 1005, 1008, 1010, 1011 lấy tên tổ máy ("PPG28", "DE23", "DE4040", "DE50") làm mã động cơ; n103 lấy "19,000 Max". PR này không sửa. Có sửa không?
+6. 29 máy xách tay / công nghiệp nhỏ (Honda GX, Vanguard, Kohler…) và DR600B4: tờ không in loại nhiên liệu nên để trống. Gợi ý cấu hình coi dòng không ghi nhiên liệu là diesel, nên máy động cơ Honda GX / Vanguard có thể lọt vào gói diesel 60 Hz hoặc gói không nêu tần số. Có muốn khai nhiên liệu cho các tên này bằng danh sách tường minh không?
 
 ## 2. Tờ tự mâu thuẫn
 
@@ -67,3 +72,17 @@ Số sai để trống, không sửa thay; dòng gốc vẫn lưu.
 ## 4. So mắt ảnh render
 
 17 tờ: SP-159, 203, 209, 211, 233, 239, 258, 271, 274, 298, 302, 312, 315, 326, 334, 336, G535. Mỗi tờ xem trang có bảng công suất hoặc trang động cơ (SP-258 và G535 xem cả hai trang đầu), không xem mọi trang của mọi tờ. Không thấy số nào khác chữ đã đọc.
+
+## 5. Kiểm bổ sung sau khi mở PR
+
+- CI lượt đầu (`da20096a`) đỏ một ca do PR: bất biến "một khoá đầu phát không vừa diesel vừa khí" của `fuel-p1-p2.test.mjs`. UCI224F1L (n1056), UCI274F (n1057), UCDI274K (n1058) có trên tờ diesel, và cũng có trên máy khí (winco n1040, n1060, rise-power n122). Sửa ở `73d3562f` bằng danh sách tường minh `WINCO_ALT_NO_FUEL`: bản ghi đầu phát của ba tờ đó không ghi nhiên liệu, bản ghi động cơ vẫn diesel. Không nới test; thêm một ca test.
+- Top 30, đo một phần. Gốc là cây `b712e3fa`, nhánh là `f9f31483` cộng bản sửa trên (trước khi gộp main). Đã dừng theo yêu cầu điều phối. Hai lượt đổi:
+
+| Gói | Đổi | Nguyên nhân |
+|---|---|---|
+| IB2200004914 | 2 dòng NEF67TE2PV (sr-genset, cgm-italia) rời danh sách ứng viên | code đọc HSMT ra trần dung tích 5,89 L; trước đó không nguồn nào ghi dung tích động cơ này, nay tờ DR175F4 ghi 6.7L nên bị loại |
+| IB2200005800 | kachai-hangzhou 6ETAA118G21 + S4L1D-D: điểm 170 → 188 | tờ GRP310P4 thêm thông số đầu phát S4L1D-D (AVR, cách điện, IP, ổ đỡ, bước quấn, THD…), mỗi khoá cộng 3 điểm; +18 khớp 6 khoá, chưa liệt kê từng khoá |
+
+Người soát nên để ý: cả hai kiểu đổi sẽ lặp lại ở các gói khác, vì tờ Winco là nguồn mới cho động cơ và đầu phát mà nhiều NCC khác cũng chào.
+
+- `winco-model.tsv`: 104 tên, 128 dòng (mỗi bộ công suất một dòng). Nhiên liệu: 32 diesel, 12 khí, 60 để trống vì bộ đọc chưa gắn (30 PTO không có động cơ, 29 xách tay / công nghiệp nhỏ, DR600B4).
