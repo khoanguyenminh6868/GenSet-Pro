@@ -299,6 +299,26 @@
     if (vals.some((a) => vals.some((b) => !roundCompat(a, b)))) return false;
     return !vals.some((v) => roundCompat(v, exact));
   }
+  // Tỉ số nén theo MỌI dạng yêu cầu (Khoa 13/12/2026: "nếu không thỏa yêu cầu tỉ số nén phải đánh là không đạt"), bước chấm của
+  // Gợi ý cấu hình. `req` = { kind: "exact", x } | { kind: "min", lo, strict } | { kind: "max", hi, strict } | { kind: "band", lo, hi }
+  // (comprReqOf của suppliers/config-bot.mjs). Số nguồn bằng ngưỡng đến độ làm tròn (roundCompat) là ĐÚNG ngưỡng: đạt với ≥ / ≤ /
+  // khoảng, chưa rõ với > / < (số làm tròn có thể che phần lẻ). true = thoả, false = không thoả, null = không so được.
+  const comprSame = (a, b) => a === b || roundCompat(a, b);
+  function comprFit(x, req) {
+    if (x == null || !req) return null;
+    if (req.kind === "exact") return comprSame(x, req.x);
+    if (req.kind === "min") return comprSame(x, req.lo) ? (req.strict ? null : true) : x > req.lo;
+    if (req.kind === "max") return comprSame(x, req.hi) ? (req.strict ? null : true) : x < req.hi;
+    if (req.kind === "band") return comprSame(x, req.lo) || comprSame(x, req.hi) || (x > req.lo && x < req.hi);
+    return null;
+  }
+  // Mọi số nguồn của động cơ (`xs`, null = nguồn ghi mà không đọc được số): "not_met" khi MỌI số ngoài yêu cầu, "met" khi mọi số
+  // thoả, "unclear" khi có số thoả và số không (hoặc số không so được), "none" khi không nguồn nào ghi.
+  function comprVerdictOf(xs, req) {
+    if (!xs.length) return "none";
+    const fit = xs.map((x) => comprFit(x, req));
+    return fit.every((f) => f === false) ? "not_met" : fit.every((f) => f === true) ? "met" : "unclear";
+  }
   // Lá phiếu từ doc bản chuẩn (đường bản chuẩn của Gợi ý): `items` = mục của một trường (cylinders / displacement /
   // compression, đã bỏ giá trị một nguồn), `read(it)` → số | null (cùng bộ lọc của cylOf / dispOf / comprOf), `keep(id)` = NCC
   // được bỏ phiếu ở lượt này (nhóm xuất xứ). Mỗi id của mục là một fact { supplierId, geo }; cờ hình học `geoBad` / `geoOk` và
@@ -794,6 +814,6 @@
 
   const api = { GROUPS, FIG_GROUPS, figOf, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, windingMeets, CTL_SECTIONS, CTL_FIELDS, PROT_CANON, PROT_SIDE, PROT_SUBS, IO_KINDS, protCanonOf, protCanonAll, ctlOf, groupOf,
     READERS, WEB_READERS, STAMP_ID, stampCheck,
-    BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
+    BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, comprFit, comprVerdictOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
   root.GenbidSpecStd = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);
