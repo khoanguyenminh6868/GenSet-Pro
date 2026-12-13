@@ -48,6 +48,8 @@ const NAMING = {
 // names none (voltgent's "6aa8fb1be0be3.pdf", kaihua's "20250830094639252.pdf") leaves the check to the sheet's own text.
 const compact = (x) => String(x).toUpperCase().replace(/\.PDF$/, "").replace(/[^A-Z0-9]/g, "");
 const byFile = (file) => ({ group: file, variant: "", byText: true, fits: (g) => /^\d+\.pdf$|^[0-9a-f]{12,}\.pdf$/i.test(file) || compact(file).startsWith(compact(g)) });
+NAMING["voltgent"] = byFile;
+NAMING["pauway-tianjin"] = byFile;
 NAMING["kaihua-genset"] = byFile;
 // superwatt-swt (PDF đợt 1b): "0a8aa03cf53d-SV770-EN-TWD1645GE.pdf", "…-332kW-60HZ-diesel-generator-SCM415X-6ZTAA13-G3-…":
 // one word of the name (between "-") is the set the sheet prints; a name with no such word ("…-SC250-…" for a sheet

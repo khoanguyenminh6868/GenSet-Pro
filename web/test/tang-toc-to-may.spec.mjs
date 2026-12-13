@@ -93,8 +93,8 @@ for (const mobile of [false, true]) {
       test.setTimeout(180000);
       await open(page);
       const fc = TM.facetsOf(ROWS);
-      const sel = { gsSup: ["", ...fc.suppliers.map((x) => x[0])], gsMake: ["", fc.makes[0][0], "—"], gsFreq: ["", "50", "60"], gsRating: ["", "prime", "standby"] };
-      const key = { gsSup: "sup", gsMake: "make", gsFreq: "freq", gsRating: "rating" };
+      const sel = { gsSup: ["", ...fc.suppliers.map((x) => x[0])], gsMake: ["", fc.makes[0][0], "—"], gsAlt: ["", ...fc.alts.map((x) => x[0])], gsCtl: ["", ...fc.ctls.map((x) => x[0])], gsFreq: ["", "50", "60"], gsRating: ["", "prime", "standby"] };
+      const key = { gsSup: "sup", gsMake: "make", gsAlt: "alt", gsCtl: "ctl", gsFreq: "freq", gsRating: "rating" };
       let f = { ...F0 };
       for (const sort of ["power", "model", "sup"]) {
         await page.locator("#gsSort").selectOption(sort);
