@@ -433,15 +433,17 @@ test("ten-bdk-dung-may: NCC khác của lượt không còn là bên chào; NCC 
     { model: "DSE4520 MKII", kind: "amf", met: 1, total: 1, step: 45, modules: [], unclear: [] },
     { model: "DSE7320", kind: "amf", met: 1, total: 1, step: 73, modules: [], unclear: [] }], pick: null }]]) };
   const facts = new Map([["controller:DSE4520MKII", [{ supplierId: "dse", n: 1001, line: "x" }]], ["controller:DSE7320", [{ supplierId: "dse", n: 1016, line: "x" }]]]);
-  const sup = [{ id: "a", controllers: [] }, { id: "genmac", controllers: [{ brand: "Deep Sea", model: "DSE7320", line: "Deep Sea DSE7320", src: [9] }] }, { id: "dse", role: "controller_maker" }];
+  // genmac: DSE7320 trên dòng E9 (chào cho E9), DSE4520 MKII trong câu chung (thu-tu-bdk-ghep: "có dùng" chỉ ghi cho ĐÚNG bộ được chọn).
+  const sup = [{ id: "a", controllers: [] }, { id: "genmac", controllers: [{ brand: "Deep Sea", model: "DSE7320", line: "Deep Sea DSE7320", src: [9] }, { brand: "Deep Sea", model: "DSE4520 MKII", line: "We use DSE4520 MKII controllers", src: [3] }] }, { id: "dse", role: "controller_maker" }];
   const e9row = row("E9", "Y", "genmac", 9);
   e9row.u.line = "| E9 | 9 | Deep Sea DSE7320 |";
   const r = composeConfigs({ rows: [row("E1", "X", "a", 1), e9row], need: NEED, makerList: MAKER, ctlRows: ctl, suppliers: sup, facts });
   const e1 = r.configs.find((c) => c.engine.model === "E1");
   assert.deepEqual(e1.controller.src, { kind: "maker", supplierId: "dse", n: 1001 });
   assert.equal(e1.controller.askBy, undefined);
-  assert.match(e1.composedWhy.controller, /NCC genmac có dùng DSE7320, chưa rõ cho máy này, cần hỏi/);
-  assert.ok(e1.gaps.some((x) => /NCC genmac có dùng DSE7320, chưa rõ cho máy này/.test(x)));
+  assert.match(e1.composedWhy.controller, /NCC genmac có dùng DSE4520 MKII, chưa rõ cho máy này, cần hỏi/);
+  assert.doesNotMatch(e1.composedWhy.controller, /có dùng DSE7320/);
+  assert.ok(e1.gaps.some((x) => /NCC genmac có dùng DSE4520 MKII, chưa rõ cho máy này/.test(x)));
   const e9 = r.configs.find((c) => c.engine.model === "E9");
   assert.equal(e9.controller.src.supplierId, "genmac"); assert.equal(e9.controller.askBy, undefined);
   // Bộ NCC khác (không có dòng E1) chào đúng bộ thấp nhất: trước được chọn kèm askBy, nay tờ hãng.
@@ -474,7 +476,10 @@ test("ten-bdk-dung-may (thay PR 4 R3): hãng do NCC của động cơ ghi trên 
   const e1 = r.configs.find((c) => c.engine.model === "E1");
   assert.equal(e1.controller.model, "InteliLite 4 AMF20");
   assert.equal(e1.controller.src.kind, "maker");
-  assert.match(e1.composedWhy.controller, /NCC genmac có dùng DSE7320, chưa rõ cho máy này, cần hỏi$/);
+  // Câu chung của genmac (DSE7320) không phải bộ được chọn: không ghi. NCC a chào InteliNano NT cho máy này: ghi kèm lý do không chọn.
+  assert.doesNotMatch(e1.composedWhy.controller, /có dùng/);
+  assert.match(e1.composedWhy.controller, /NCC a chào InteliNano NT cho máy này \(không chọn: không có datasheet hãng để chấm\)$/);
+  assert.ok(e1.gaps.some((x) => x === "Bộ điều khiển: NCC a chào InteliNano NT cho máy này (không chọn: không có datasheet hãng để chấm); code chọn InteliLite 4 AMF20."));
   assert.doesNotMatch(e1.composedWhy.controller, /bậc cao hơn/);
 });
 
