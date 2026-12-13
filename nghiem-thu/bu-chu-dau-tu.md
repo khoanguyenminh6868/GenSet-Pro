@@ -15,7 +15,7 @@ So từng gói sau mỗi lần ghi: 0 gói mất dữ liệu. 243 gói thêm ch�
 
 ## Luật tên tệp: PR #1594 (bản sửa theo soat-1594)
 
-- https://github.com/khoanguyenminh6868/GenSet-Pro/pull/1594, commit `cb3413fb6e79e510cdf706becc455f59c126cf5a`, nhánh `fix/hist-ten-tep`.
+- https://github.com/khoanguyenminh6868/GenSet-Pro/pull/1594, commit `9016354ee75fdc02a94205459ead820fdcb8a734`, nhánh `fix/hist-ten-tep`.
 - Bảng tên tệp trước / sau của mọi gói ở `genbid-work\bu-cdt\so-ten.tsv` trên máy KhoaMiniPC (không đưa lên git).
 
 **Tên tệp, 1.600 danh sách tên thật** (1.549 gói trong bộ `hsmt` trên web + 51 gói liệt kê trên trang):
@@ -44,6 +44,17 @@ So từng gói sau mỗi lần ghi: 0 gói mất dữ liệu. 243 gói thêm ch�
 **Cái giá của việc bỏ "C5", "Phần 2", "TCKT" trơn:** trong 95 gói không chọn được tệp, khoảng 30 gói có tệp mang đúng các tên này (11 gói "Phần 2", 13 gói "C5…", 7 gói "TCKT"). Các gói đó đã có chữ từ đường khác; gói mới kiểu này sẽ để trống.
 
 `node --test bot/test/*.test.mjs`: 327 đạt, 0 lỗi, 1 bỏ qua. Test mới dùng tên trong `soat-1594.tsv`, kịch bản A–F, K và chữ tự viết theo kiểu các gói đã đo (không chép HSMT).
+
+### Sửa theo soát lần 2 (R1)
+
+- Số của thiết bị phụ (tủ rack, quạt, đèn, camera, bơm nhiên liệu, tủ điện, mô tơ, tản nhiệt, tải thử) không thành công suất. Dòng không nhắc máy phát và không có nhãn "công suất": chỉ nhận số kVA, ô chỉ có số ngay sau nhãn, hoặc công suất động cơ theo vòng/phút.
+- Số có nhãn công suất hoặc nằm trên dòng máy phát đứng đầu `kvas`, vì web lấy số đầu làm công suất gói.
+- Nhận thêm "tổ / bộ / thiết bị phát điện", "generating set", "máy nổ". Số và đơn vị bị ngắt dòng ("500" | "KVA") được nối lại.
+- Đo lại 155 + 19 gói so với `cb3413fb`: 165 gói y hệt. Bỏ: 4 kW tủ rack (IB2300270603), 0,5 kW (IB2300245556, IB2300245748). Thêm số thật: IB2500386455 (55, 60 kVA, 51, 56 kW). 5 gói chỉ đổi thứ tự. Không gói nào mất công suất của máy phát.
+- Ba gói lẫn số lẻ: ở cả ba, số lẻ vốn đứng SAU công suất chính. Còn lại 6,4 kVA / kW (mức tải thử 75 %) ở IB2300245556 và IB2300245748, cũng đứng sau.
+- 43 ca của người soát (`soat-1594-gen-ca.mjs`): 41 đúng. Hai ca còn lại ra trống, không ra số sai: "Nguồn điện dự phòng diesel" và công suất đứng trước dòng tên máy.
+- 11 gói ra trống công suất, đã xem từng gói: số bị bỏ là của máy biến áp / thiết bị trạm (IB2600203764, IB2600433407, IB2500530402, IB2400306559, IB2500344109), bơm, quạt, trạm biến áp (IB2300027073), máy hàn (IB2500412991), load bank (IB2600443105), điện trở (IB2200074313), mức công suất trong công thức nhiên liệu (IB2400550289, IB2400548089).
+- Gói có tệp Chương V: 1.330 gói, vẫn 0 đổi. Gói thật lớn nhất (5 MB chữ) chạy hết 1,1 giây.
 
 ## 43 gói còn thiếu chữ
 

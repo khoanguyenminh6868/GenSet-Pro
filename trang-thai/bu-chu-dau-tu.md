@@ -17,3 +17,4 @@
 - #1594: đang sửa theo soat-1594 (chốt nội dung, siết tên, tệp nén), chưa đẩy; chờ tải chữ thật của 19 gói (chỉ đọc) để đo lần cuối.
 - 13/12 ~10:50: #1594 đầu nhánh mới cb3413fb6e79e510cdf706becc455f59c126cf5a: chốt nội dung, siết tên, tệp nén có Chương V giữ như cũ; 1.330 gói có Chương V 0 đổi; test 327 đạt. Chờ soát lại. IB2400014966: "Phần 2.pdf" không có yêu cầu máy phát → sau merge thì bỏ config sai.
 - Chủ đầu tư: đang chạy tiếp 442 mã với ngưỡng mới (cá nhân 5 %, chưa rõ 10 %, tính gộp); 311 doc đã ghi, 15 mã chưa rõ ghi ở bu-cdt\chua-ro.txt trên máy.
+- 13/12 ~11:20: #1594 đầu nhánh mới 9016354ee75fdc02a94205459ead820fdcb8a734: sửa R1 + tên khác của máy phát; 155 + 19 gói đo lại, 1.330 gói có Chương V 0 đổi; test 330 đạt. Chờ soát lại. Nguyên văn quanh 11 gói trống: bu-cdt\11-goi-trong.txt (trên máy, không đưa lên git).
