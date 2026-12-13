@@ -61,7 +61,8 @@ export const REQ_CODES = [
   R("speed", "Tốc độ quay", "engine", "core", /t[ốo]c\s*đ[ộo]\s*(quay|đ[ịi]nh\s*m[ứu]c|v[òo]ng)|v[òo]ng\s*(quay|tua|\/\s*ph[úu]t)|\brpm\b|\b1500\s*(v|r)/i),
   // "Lưu lượng / nhiệt độ khí thải" is the exhaust flow (code exhaust), not the emission standard (IB2600581977, 2026-11-12).
   R("emission", "Tiêu chuẩn khí thải", "engine", "core", /(?<!(l[ưư]u\s*l[ưư][ợo]ng|nhi[ệe]t\s*đ[ộo])\s*)kh[íi]\s*th[ảa]i|emission|\bTier\s*\d|\bStage\s*[IV]|Euro\s*[0-9IV]|\bEPA\b/i),
-  R("compression", "Tỷ số nén", "engine", "core", /t[ỉỷ]\s*s[ốo]\s*n[ée]n|compression\s*ratio/i),
+  // "Tỷ lệ nén" là cùng tỉ số (doc-nen-xuat-xu 13/12/2026, IB2300116009 / IB2400027592 / IB2300255495; comprLines đọc cùng nhãn).
+  R("compression", "Tỷ số nén", "engine", "core", /t[ỉỷ]\s*(?:s[ốo]|l[ệe])\s*n[ée]n|compression\s*ratio/i),
   R("fuel_system", "Hệ thống nhiên liệu (phun)", "engine", "core", /(h[ệe]\s*th[ốo]ng\s*)?phun\s*(nhi[êe]n\s*li[ệe]u|d[ầa]u|đi[ệe]n\s*t[ửu]|tr[ựu]c\s*ti[ếe]p)|common\s*rail|fuel\s*(injection|system)|b[ơo]m\s*cao\s*[áa]p|\bECU\b|\bEFI\b/i),
   R("air_filter", "Lọc gió, lọc dầu, lọc nhiên liệu", "engine", "option", /l[ọo]c\s*(gi[óo]|kh[íi]|d[ầa]u|nh[ớo]t|nhi[êe]n\s*li[ệe]u)|air\s*(filter|cleaner)|oil\s*filter|fuel\s*filter/i),
   // ---- alternator ----
