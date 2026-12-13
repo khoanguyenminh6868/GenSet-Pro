@@ -48,6 +48,8 @@ const NAMING = {
 // names none (voltgent's "6aa8fb1be0be3.pdf", kaihua's "20250830094639252.pdf") leaves the check to the sheet's own text.
 const compact = (x) => String(x).toUpperCase().replace(/\.PDF$/, "").replace(/[^A-Z0-9]/g, "");
 const byFile = (file) => ({ group: file, variant: "", byText: true, fits: (g) => /^\d+\.pdf$|^[0-9a-f]{12,}\.pdf$/i.test(file) || compact(file).startsWith(compact(g)) });
+// aurora-generators (pdf-edge, 13/12/2026): "agi28p-e_specifications.pdf" prints "AGi28P".
+NAMING["aurora-generators"] = byFile;
 NAMING["kaihua-genset"] = byFile;
 // PDF đợt 1a: landtop names most sheets with 10 random letters ("3ZTm3PBjcf.pdf"), some with the set ("LTP10P.pdf").
 NAMING["landtop-fuzhou"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(g) || (/^[A-Za-z0-9]{10}\.pdf$/.test(file) && !/^LTP/i.test(file)) }; };
