@@ -3962,6 +3962,25 @@
     ["vadj", "Voltage adjust range", null, null, 1], ["vreg", "Voltage regulation NL-FL", null, null, 1], ["insul", "Insulation grade", null, null, 1],
     ["ip", "Protection grade", null, null, 1],
   ];
+  // Figures of a keypower OCR sheet NOT taken, case by case (điều phối 13/12/2026 theo soát #1621 mục 8 / mục 4, chờ Khoa chốt; test
+  // `keypower-voltgent.test.mjs`): the sheet's value is at odds with every other source of the same engine (or, n1179, with itself),
+  // so it is left out until the sheet image is looked at. The sheet's own line stays in the rows and in sources/keypower; only the
+  // record goes without the figure, and only while the stored line is still that line word for word (a sheet read again lapses).
+  // Key: source number → spec key ("power.standby": the set's standby level) → the line + why. Other cells of these sheets: kept.
+  const KP_SPEC_SKIP = {
+    1341: { compr: { line: "| Compression ratio | 14.6:1", why: "nguồn mâu thuẫn: DP222CA tờ keypower 14.6:1, depco-power #2093 / #2175 15.0:1, lees-power #1197 15:1" } },
+    1349: { compr: { line: "| Compression ratio | 17.5:1", why: "nguồn mâu thuẫn: YC4D60-D25 tờ keypower 17.5:1, shanhua #1006 / #1009 17.0:1" } },
+    1096: { compr: { line: "| Compression ratio | 15:1", why: "nguồn mâu thuẫn: 16M33D1530E310 tờ keypower 15:1, longkai-power #1153 13.9:1" } },
+    1100: { compr: { line: "| Compression ratio | 15:1", why: "nguồn mâu thuẫn: 20M33D2020E310 tờ keypower 15:1, longkai-power #1158 13.9:1" } },
+    1384: { disp: { line: "| Displacement | 6.87 L", why: "nguồn mâu thuẫn: YC6B210L-D20 tờ keypower 6.87 L, jianghao-genset #107 / waeta-fujian #108 7.25" } },
+    1226: {
+      cyl: { line: "| Number of cylinders | 16", why: "nguồn mâu thuẫn: 20M33G2000/6 tờ keypower 16 xi lanh, kaihua-genset #1044 / voltgent #1418 / weichai-power #110 / yanan-power #106 20" },
+      disp: { line: "| Displacement | 52.3 L", why: "nguồn mâu thuẫn: 20M33G2000/6 tờ keypower 52.3 L (hình học 16 xi lanh), kaihua-genset #1044 / voltgent #1418 65.4 L" },
+      bore: { line: "| Bore x Stroke | 150 x 185 mm", why: "đi cùng số xi lanh / dung tích 16 xi lanh của tờ cho mã 20M33 (tờ có thể in hình học của máy khác)" },
+    },
+    1138: { bore: { line: "| Bore x Stroke | 105x 115mm", why: "nguồn mâu thuẫn: 4ZTAA4.1-G21 tờ keypower 105×115, genlitec / jet-power / landtop-fuzhou / pauway-tianjin / voltgent / yunding-jiangsu 105×118" } },
+    1179: { "power.standby": { line: "| Power | kW/kVA | 750/938 | 750/938", why: "tờ in standby = prime 750/938, trang máy 830/1038: chờ soát ảnh" } },
+  };
   // The line of a row: "| label | unit | v…" (unit rows) or "| label | v…", exactly `cols` values.
   const kpOcrLine = (r, vals) => `| ${[r[1], ...(r[2] ? [r[2]] : []), ...vals].join(" | ")}`;
   SHEET_FORMATS.push({ supplierId: "keypower", format: "keypowerOCR", parts: true, title: /^Datasheet: KP[A-Z]*-\S+$/ });
@@ -5184,8 +5203,17 @@
       note(o.rows.indexOf(o.line), "bỏ thông số theo tờ", `${d.keys.join(", ")}: ${d.khoa}, ${d.why}`);
       specs = specs.filter((sp) => !d.keys.includes(sp.key));
     }
-    const power = o.power && o.power.prime && o.power.standby && o.power.prime.kW > o.power.standby.kW ? null : o.power;
-    if (o.power && !power) note(null, "prime lớn hơn standby: để trống cả hai", title);
+    // KP_SPEC_SKIP (keypower OCR sheets): the listed figure is left out only while the stored rows still hold that very line.
+    let oPower = o.power;
+    const kpSkip = x.format === "keypowerOCR" ? KP_SPEC_SKIP[t.n] || {} : {};
+    for (const [k, e] of Object.entries(kpSkip)) {
+      if (!(t.rows || []).includes(e.line)) continue;
+      note((t.rows || []).indexOf(e.line), `tờ trong danh sách SHEET_FORMATS: ngoại lệ KP_SPEC_SKIP (${e.why})`, `${k}: ${e.line}`);
+      if (k.startsWith("power.")) { const lvl = k.slice(6); if (oPower && oPower[lvl]) { const { [lvl]: gone, ...rest } = oPower; oPower = Object.keys(rest).length ? rest : null; } }
+      else specs = specs.filter((sp) => sp.key !== k);
+    }
+    const power = oPower && oPower.prime && oPower.standby && oPower.prime.kW > oPower.standby.kW ? null : oPower;
+    if (oPower && !power) note(null, "prime lớn hơn standby: để trống cả hai", title);
     // The record's line is the sheet's GENSET row: mergeRepeats folds records of one supplier with the same model and line,
     // and two sheets with the same engine (cgm 275CU and 300CU, both QSG12-G2) have the same engine row.
     // parts formats (PDF đợt 1): the sheet's head line naming the set ("| 型号：PWC1000 | 400V丨50Hz丨1500RPM"), as unique.
@@ -5272,7 +5300,9 @@
     const vm = String(rec.model || "").match(/(?:^|[^\d])(8|10|12|16|18|20)V/i);
     if (cyl && vm && fig(cyl) !== +vm[1]) drop(cyl, `mã động cơ ${rec.model} ghi ${vm[1]} xi lanh`);
     const bm = bore && String(bore.value).match(/(\d+(?:\.\d+)?)\s*[×xX*]\s*(\d+(?:\.\d+)?)/), c2 = one("cyl")[0];
-    if (c2 && bm && disp && /l/i.test(String(disp.value)) && !/cc|ml/i.test(String(disp.value))) {
+    // The unit may be in the value ("2.5 L") or in a cell of its own (`unitCell`: voltgentIR "Displacement (L) | 2.5", soát #1618).
+    const dU = disp ? `${disp.value} ${disp.unitCell || ""}` : "";
+    if (c2 && bm && disp && /l/i.test(dU) && !/cc|ml/i.test(dU)) {
       const L = fig(c2) * Math.PI / 4 * (+bm[1]) ** 2 * (+bm[2]) / 1e6, d = fig(disp);
       if (Math.abs(L / d - 1) > 0.05) for (const sp of [c2, bore, disp]) drop(sp, `${fig(c2)} × π/4 × ${bm[1]}² × ${bm[2]} = ${L.toFixed(2)} L ≠ ${d} L`);
     }
