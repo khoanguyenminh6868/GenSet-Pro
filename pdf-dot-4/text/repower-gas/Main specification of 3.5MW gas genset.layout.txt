@@ -1,0 +1,204 @@
+3500 Kw, 60 Hz Gas Genset Technical
+              Specification
+
+           Tianjin Sinogas Repower Energy Co., Ltd
+                               09.2019
+
+                                                       1 / 7
+Section1. Genset
+
+1.1 Genset brief introduction
+
+3500kW natural gas generating sets (3500GF-T) are powered by model 16V26/32T gas engine
+produced by our company.
+
+This 3500kW genset have the features of accurate voltage regulating, good dynamic performance,
+less voltage waveform distortion, high efficiency, compact structure, easy to maintain, low speed,
+good reliability, long life operation and cost-effective.
+
+1.2 Genset technical parameters
+
+Model of genset                                       3500GF-T
+Model of engine                                       16V26/32T
+Coupling method                                   Flexible coupling
+Rated speed                                           900 (r/min)
+Rated power                                     3500/4375 (kw/kva)
+Rated voltage                                      6300/11000 (v)
+Rated frequency
+Rated power factor                                      60 (hz)
+Voltage regulation                                    0.8 lagging
+Supply connecting                                     Automatic
+Governor                                            3 phase 3wire
+Control model                              HEINZMANN(GERMANY)
+Starting method
+Cooling method                          Remote electric control, Hand control
+Overall dimension
+L×B×H                                        Pneumatic starting motor
+Net weight                       Water cooling system with upstanding radiator
+
+                                              9400×2900×3700 (mm)
+
+                                                      70000 (kg)
+
+                                 2 / 7
+Section2. Gas engine
+
+2.1 Engine brief introduction
+
+The 26/32 series natural gas engine provided by our company is heavy duty designed, four-stroke
+cycle, stationary type, water cooled and of the manufacturer‘s qualified design for continuous
+operation required. The 26/32 series natural gas engine is exhaust turbine, 16-cylinders, V-type
+engine.
+The crankshaft, flywheel, piston connecting rod and other related reciprocating parts are balanced
+and the engines provide counterweights to ensure minimum practical unbalanced forces and
+moments.
+The engines assembly includes parts, accessories and auxiliary equipment required for installation
+and satisfactory operation, under specified operating conditions. All designed and constructed of
+materials are suitable for the service requirements and arrangements could minimize fire hazards
+and vibration damage.
+The 26/32 series natural gas engine features high power density, high efficiency, light weight,
+compact structure, long overhaul period, and maintenance-friendly design. The engine adopts
+multi-point injection technology, and the combustion organization method is injected into the
+main combustion chamber after being ignited by the pre-chamber gas to increase the ignition
+energy, and the Miller cycle and air-fuel ratio are precisely controlled to achieve lean combustion.
+
+                                                                               3 / 7
+Through the mechanical check valve, the pre-chamber inlet air is controlled and the check valve
+opening pressure is 130 mbar. With the new engine control system, the engine's air-fuel ratio
+control, knock detection and misfire detection, and engine operating parameter detection and
+safety are achieved, and could meet HSE requirements.
+
+2.2 Technical parameters of gas engine
+
+Model of engine                                               16V26/32T
+Rated Power
+Rated Speed                                                    3780 (kw)
+No. and layout of cylinders
+                                                              900 (r/min)
+Type
+                                                         16-cylinder, V-type
+Type of combustion
+Brand of turbocharger                     Four stroke, water cooled, turbocharged and
+Gas inlet pressure                     after-cooled, pre-combustion chamber, spark plug
+Heat rate                            ignition, mix before compressor, multi-point injection
+Specific oil consumption
+Thermal efficiency                                             Lean burn
+                                                                  ABB
+Type of lube-oil
+                                                               4~6 (bar)
+Oil sump capacity                              <8500kj/kwh (about 0.23 nm3/kwh)
+Idle speed
+                                                             ≤0.5 (g/kwh)
+                                                                  44%
+
+                                             KCN 7805 (sulfur content<=200mg/m3)
+                                            KCN 7810 (sulfur content <=460mg/m3)
+
+                                                                1760 (L)
+                                                              400 (r/min)
+
+Bore                                                     260 (mm)
+Stroke                                                   320 (mm)
+BMEP                                                     16.5 (bar)
+Total displacement                                        272 (L)
+Noise                                                     115 (db)
+Exhaust temperature(before turbine)                      ≤620 (℃)
+Direction of rotation                   Counter-clockwise(facing to flywheel)
+Emission                                           0.5@5%O2 (g/nm3)
+Lubrication method                          Pressure and splash lubrication
+Overhauling                                             ≥40000 (h)
+Manufacturer                            CNPC Jichai Power Company Limited
+
+According to the standard of GB/T 6072 (idt ISO 3046), The standard environment conditions are:
+atmospheric pressure: 100kPa, relative humidity: 30%, ambient temperature: 25 degrees Celsius, low heat
+value of gas: 36MJ/Nm3, max. load,. Otherwise, the engine power shall be corrected through conversion.
+
+                                        4 / 7
+Section3. Alternator
+
+3.1 Alternator brief introduction
+
+Our generator use JFG series high voltage alternator，the alternator conform to applicable
+IEC 60034-1 requirements, GB755 standards.
+
+JFG series generator has degree of protection IP23 and adopts IMB20 installation type.
+
+The generator comprises the main machine（revolving-field machine with cylindrical rotor
+and damper windings）,exciter(revolving armature machine)and excitation equipment. The
+excitation system mainly adopts currently the world’s most advanced DECS100 or
+UNITROL 1000 digital automatic voltage regulator which is produced by BASLER
+company or Switzerland ABB company, By using the permanent-magnet auxiliary exciter
+system, the main generator, the permanent-magnet auxiliary exciter and digital automatic
+voltage regulator perfectly matched that constitutes the high quality and
+excellent-performance generator.
+
+3.2 Technical parameters of alternator                                                        JFG series
+                                                                                      (SIEMENS Technology)
+ Main technical parameter
+ Type
+
+                                                                               5 / 7
+Rated power                                                  3500/4375 (kw/kva)
+Rated voltage                                                   6300/11000 (v)
+Rated frequency                                                      50 (hz)
+Power factor                                                     0.8 (lagging)
+Excitation model                                                   Brushless
+Wiring method
+Number of pole                                            3 wire, 3 phase, star type
+Rated speed                                                             8
+Voltage regulator
+Excitation mode                                                   900 (r/min)
+Insulation class                                             ABB, Unitrol series
+Protection class                                         Brushless excitation, PMG
+Cooling
+Duty                                                                Class F
+Bearing type, No.                                                     IP23
+Installation method
+Moment of inertia                                             Fan cooling(IC01)
+Efficiency                                                  Continuous work(S1)
+Machine weight                                             Rolling bearing, 2 Pcs
+
+Winding temperature measurement                                      IM B3
+                                                                  360 (kg.m2)
+Bearing temperature measurement
+Anti-condensation heater                                              97%
+Main performance index                                            12100 (kg)
+Stable voltage regulating rate                PT100, 2 units per phase, one use and one
+Instantaneous voltage regulating rate
+Waveform distortion rate                                            standby
+Over load                                        PT100, 1 unit for front and rear bearing
+Unbalance load
+Over current multiple                                       AC220V/315W, 1 pc
+Ability of maintain short-circuit current
+                                                            Single running: ±1%
+                                                          Parallel running: ±2.5%
+
+                                                               -15%~+20% UN
+                                                                     ＜2%
+
+                                             1 hour operation time at 110% rated power (6
+                                                               hours as a cycle)
+                                                                       0.2
+                                                               1.5IN, 2 minutes
+
+                                             The excitation system can provide continuous
+                                           current of two times of rated current, duration 5s,
+
+                                           6 / 7
+Short circuit calculation parameters           the alternator must be unloaded.
+Direct-axis synchronous reactance
+Quadrature-axis synchronous reactance                        Xd=2.52
+Direct-axis transient reactance                              Xq=2.50
+Direct-axis subtransient reactance                         Xd’=0.187
+Quadrature-axis subtransient reactance                     Xd’’=0.094
+Negative sequence reactance                                Xq’’=0.113
+Zero sequence reactance                                     X2=0.103
+Stator winding resistance                                   X0=0.052
+Direct current component time constant                      r1=0.009
+Transient component time constant                           Ta=0.036s
+Subtransient current time constant                         Td’=0.148s
+Short circuit ratio                                        Td’’=0.003s
+                                                            KC=0.45
+
+                                        7 / 7
+
