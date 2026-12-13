@@ -604,7 +604,8 @@
   // gần bằng số genlitec ở m³/min) → spec mang `unitDoubt`, spec-norm để "chưa đọc được: đơn vị nghi sai ở nguồn" (không số, không quy đổi);
   // chữ nguồn giữ nguyên văn. Ô m³/min, m³/s đọc như thường.
   const HEADING_KEYS = [
-    { supplierId: "westinpower", from: 1001, to: 1150, heading: "Air intake", label: /^engine\s*air\s*flow$/i, key: "intakeAir", khoa: "Khoa 12/12/2026 (sua-3-nhan-thong-so câu 2)",
+    // (to 1151: PDF đợt 1a 13/12/2026 added n1151 TB44L, the same sheet template, "Air intake" over "| Engine air flow | 2.22m³/min")
+    { supplierId: "westinpower", from: 1001, to: 1151, heading: "Air intake", label: /^engine\s*air\s*flow$/i, key: "intakeAir", khoa: "Khoa 12/12/2026 (sua-3-nhan-thong-so câu 2)",
       doubt: { value: /^\s*\d+(?:[.,]\d+)?\s*l\s*\/\s*min\.?\s*$/i, khoa: "Khoa 12/12/2026 (sua-3-nhan-thong-so lượt 2 câu 2)", why: "westinpower ghi 'L/min' cho khí nạp: số cỡ m³/min của cùng động cơ ở NCC khác, đơn vị nghi sai ở nguồn" } },
   ];
   // Spec của bản ghi khớp `doubt` của HEADING_KEYS → thêm `unitDoubt` (chỉ đúng nhãn + khoá + dạng ô; đổi chữ nguồn thì đọc như thường).
@@ -4266,7 +4267,8 @@
       ["alternator", "poles", /^Pole$/], ["alternator", "bearing", /^Bearing$/], ["alternator", "excit", /^Exciter type$/],
       ["alternator", "insul", /^lnsulation : class , temperature rise$/], ["alternator", "ip", /^Degree of protection$/], ["alternator", "avr", /^AVR model$/],
       ["alternator", "altitude", /^Altitude$/], ["alternator", "pitch", /^Winding Pitch$/], ["alternator", "wires", /^Winding Leads$/],
-    ].map(([part, key, label]) => ({ part, key, label }));
+    ].map(([part, key, label]) => ({ part, key, label, ...(key === "intakeAir" ? { value: /\d[^|]*[a-z³]/i } : {}) }));
+    // (intakeAir: a figure with its unit; the cut cell "1." over "1.5m3/s" is not read, sua-3-nhan-thong-so câu 2)
     const setFuel = o.specs.some((sp) => sp.key === "fuel");
     o.specs.push(...sheetLabels(L, D, S, keep, o.notes).filter((sp) => !(setFuel && sp.key === "fuel")));
     // The set page's "| Rated rotation speed | r/min | 1500" against the engine page's speed: two figures → neither (TP880L n1064

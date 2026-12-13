@@ -78,7 +78,7 @@ test("câu 1 (âm): bảng KHÔNG có dòng 'Alternator fan air flow' giữ airf
 
 test("câu 2: westinpower 'Engine air flow' dưới đề mục 'Air intake' → intakeAir; mọi n của ngoại lệ có đề mục đó ngay trên trong tệp nguồn", () => {
   const s = sup("westinpower");
-  const rule = { from: 1001, to: 1150 };
+  const rule = { from: 1001, to: 1151 }; // (n1151 TB44L: PDF đợt 1a 13/12/2026, cùng mẫu tờ)
   let seen = 0;
   for (const f of fs.readdirSync(path.join(ROOT, "suppliers", "sources", "westinpower"))) {
     const n = Number(f.replace(/\.md$/, ""));
@@ -91,7 +91,7 @@ test("câu 2: westinpower 'Engine air flow' dưới đề mục 'Air intake' →
       seen++;
     }
   }
-  assert.equal(seen, 150);
+  assert.equal(seen, 151);
   // Bảng nhãn (n1001) và bảng dọc (n1117).
   assert.ok(specsOf(s, 1001).some((x) => x.kind === "engine" && x.key === "intakeAir" && x.label === "Engine air flow" && x.value === "175L/min"));
   assert.ok(specsOf(s, 1117).some((x) => x.kind === "engine" && x.key === "intakeAir" && x.value === "13.2L/min"));
@@ -106,7 +106,7 @@ test("câu 2: westinpower 'Engine air flow' dưới đề mục 'Air intake' →
   assert.equal(r.raw.value, "175L/min");
   // Âm: ô m³/min, m³/s của westinpower đọc như thường.
   const m3 = CAT.fromSupplier(s).flatMap((o) => o.specs).filter((x) => x.key === "intakeAir" && /m\s*[3³]/i.test(x.value));
-  assert.equal(m3.length, 62);
+  assert.equal(m3.length, 63); // (+1: n1151 TB44L "2.22m³/min", PDF đợt 1a 13/12/2026)
   for (const x of m3) assert.ok(!x.unitDoubt, x.value);
   const r3 = SN.normalizeRecord({ specs: [{ key: "intakeAir", label: "Engine air flow", value: "2.6 m3/s" }] })[0];
   assert.equal(r3.num, 2.6);
