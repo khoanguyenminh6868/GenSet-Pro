@@ -1,0 +1,542 @@
+重庆康明斯发动机                                      发动机型号         曲线编号 日期
+      性能曲线
+                                                 MTAA11-G3  C-0237A 2008.07
+
+                                           CPL代号 数据单号           排放水平
+
+                                           CQ223 C-0237A
+排量： 10.8                    缸数： 6                 燃油系统： PT
+缸径： 125mm  [661 in.3]       转速： 1500r/min 特征编号： D353009GX03
+冲程： 147mm  [4.92 in.]       吸气方式： 增压，空空中冷
+           [5.79 in.]
+
+           备用功率                  常用功率                       持续功率
+
+kW               HP         kW             HP          kW         HP
+
+310              415        282            378         210        282
+
+                                      发动机功率 HP
+
+                         0  100       200  300    400
+
+                   60
+
+                 g/h
+                 k 40
+                 量
+                 耗
+                 消
+                 油
+                 燃
+
+                   20
+
+                      0
+
+                         0       100       200    300
+
+                            发动机功率 kW (1500r/min)
+
+           工况                         功率          燃油消耗量
+
+           备用100%           HP             kW         kg/h
+           常用100%                                     59.6
+                            415            310        52.1
+                  75%                                 38.2
+                  50%       378            282        23.5
+                  25%                                 11.7
+                  10%       284            212         5.0
+
+           持续100%           189            141         40
+
+                            95             71
+
+                            37             28
+
+                            282            210
+
+所有数据基于：
+--发动机带燃油系统、水泵、机油泵、空滤器和消声器运转时获得的；但不包括交流发电机、空压机、风扇、 选用
+设备和被驱动的部件。
+--发动机运转使用符合ASTM D975标准的2#柴油。
+--ISO 3046，第1部分，标准参考条件 :大气压力100kPa(29.5in.Hg)、进气 温度 25°C (77°F) 、 相对湿度30% 。
+数据的偏差范围为+/-5%。
+
+                                                            批准：
+G 驱发动机功率标定指导说明
+
+      此指导说明是为了确保发电驱动用发动机在装配发电机组时的正
+确应用。发电驱动用发动机不能用于变速直流发电机组。
+
+备用功率标定                     常用功率标定
+可用于在失去主电源的情况下提供紧           可用于向商业用电场合提供电能。常用功
+急备用电源。在此功率上没有超载能           率应用必须采用于以下两种情形之一：
+力。在任何情况下发动机都不允许以
+备用功率与市电并网。                   不限时运行常用功率
+
+         此标定只适用于有可靠市电          常用功率可每年不限时地进行变负载的
+         之处。采用备用功率标定的发         应用。每个 250 小时运行时间内，可变负
+         动机平均负载不超过 80%备        载平均值不超过 70%常用功率。
+         用工况效率，且每年运行时间         每年 100%常用功率下的运行时间不超过
+         不超过 200 小时。这包括每年      500 小时。
+         在备用功率下运行时间低于          每 12 小时允许 1 小时超负荷 10%运行。每
+         25 小时。除了确实失去市电        年总的超负荷 10%运行时间不超过 25 小
+         的情况外，不应使用备用标          时。
+         定。与供电方发生的协议停电
+         不被认为是紧急情况。          有限时间运行常用功率
+
+持续功率标定                         常用功率可在有限时间内用于不变负载
+用于每年不限时的按100%负荷恒定运             应用。适用于协议停电的地区，如电力短
+行的供应公用电力的场合。本功率不               缺。发动机每年可以以不超过常用功率并
+能获得超负荷运行能力。                    网发电750小时。但是用户应该明白，任
+                               何发动机会因为这样高的连续负载而寿
+                               命减少。任何超过每年750小时的运行，
+                               不应按常用功率运行而应该以持续功率
+                               运行。
+
+参考标准：
+     BS-5514 及 DIN-6271，基于 ISO-3046。
+
+温度、海拔高度修正：
+     发动机可在以下条件运行：
+           1800RPM 在 5000 英尺以下(1525m）、104℉(40℃)以下不需
+           进行修正。
+           1500RPM 在 5000 英尺以下(1525m）、104℉(40℃)以下不需
+           进行修正。
+
+超过这些条件，按高度每上升 1000 英尺(300m)功率减少 4%、温度
+每上升 10℉降低 1%(每上升 11℃下降 2%)计算。
+   重庆康明斯发动机有限公司 发动机型号: MTAA11-G3发动机数据单                          数据单编号: C-0237A
+                                                               性能曲线编号: C-0237A
+      特征编号: D353009GX03                                        参考外形图号: 4915163
+        CPL 号: CQ223
+      常用功率: 282kW/1500r/min@50Hz                                  发布日期: 2008.07
+      备用功率: 310kW/1500r/min@50Hz                                 排放水平:
+整机数据
+                                                               六缸、直列、四冲程 ...
+型式                                                             增压，空空中冷
+进气方式                                                                                         .. .
+缸径×冲程 - mm×mm (in.×in.)
+排量 - L (in.3)                                                  125×147 ( 4.92 .×...5. .79 )
+压缩比
+发火顺序                                                             10.8       ..( 661. )
+发动机干重
+--包括飞轮和发电机，但不包括其它电气零件 - kg (lb.)                                 15.0:1     ..
+发动机湿重
+--仅发动机 - kg (lb.)                                              1-5-3-6-2-4
+旋转部件转动惯量 - 配备FW2141飞轮 - kgm2 (lb.ft.2)
+发动机重心距缸体前端 - mm (in.)                                            934        (2059)
+发动机重心在曲轴中心线之上 - mm (in.)
+                                                                 971        (2141) .
+发动机安装
+                                                                 2.63       ( 62.4 )
+允许的最大缸体后端面处弯矩 - Nm (lb.ft.)
+                                                                 450        ( 17.7 )
+排气系统
+                                                                 190        ( 7.5 )
+允许的最大排气背压 - kPa (in.Hg)
+                                                                 1356       ( 1000 )
+进气系统
+                                                                 10         ( 3.0 )
+允许的最大进气阻力
+--滤清器脏时 - kPa (in. H2O)                                          6.2        ( 25 )
+--轻型干净滤芯时 - kPa (in. H2O)
+--重型干净滤芯时 - kPa (in. H2O)                                        2.5        ( 10 )
+
+空空中冷                                                             3.7        ( 15 )
+
+设计的环境参数                                                          55         (131)
+　最大进气管温度 - °C (°F)
+　增压器出口到进气管之间的压差 - kPa                                            16.7
+　可以接受的进气管直径 - mm
+                                                                 100
+冷却系统
+                                                                   9.5           (2.5)
+冷却液容量 - 单机 - L (U.S. gal)                                          N/A
+        - 带散热器 - L (U.S. gal)                                      41            ( 6 )
+                                                                   34            ( 5 )
+发动机外部最大允许冷却液阻力-1800rpm - kPa (PSI)                                14.0          ( 46 )
+                                                                 82 - 94    ( 180 - 202 )
+                                           -1500rpm - kPa (PSI)    50            ( 7 )
+                                                                   104         ( 220 )
+最大冷却水静压(高于曲轴中心线以上) -m (ft.)                                        100         ( 212 )
+标准节温器温度调节范围 - °C (°F)
+允许的最小压力盖压力 -kPa (PSI)                                               69        ( 10 )
+散热器上水室允许的最高温度-备用用途 - °C (°F)                                   207 - 345    ( 30 - 50 )
+
+                    -持续用途 - °C (°F)                                121        ( 250 )
+                                                               26.5 / 34.0   ( 7 / 9 )
+润滑系统                                                                          ( 9.7 )
+                                                                  36.7
+机油压力 @ 怠速 - kPa (PSI)
+      @ 额定转速 - kPa (PSI)
+
+允许的最高机油温度 - °C (°F)
+机油盘容量 低位/高位 - L (U.S. gal.)
+系统总容量（带LF9009组合式机油滤清器） - L (U.S. gal.)
+机油盘(OP2152)允许倾角 前仰 45°
+                       后仰                           42°
+                       燃油泵侧仰角
+                       排气侧仰角                        45°
+
+                                                    40°
+
+燃油系统
+喷油系统型式                                              直喷式康明斯PT系统
+PT燃油泵进油管路最大允许阻力
+-- 干净燃油滤清器 - kPa (in.Hg)                            13.5     ( 4.0 )
+-- 脏燃油滤清器 - kPa (in.Hg)
+回油管路最大阻力                                            27.1     ( 8.0 )
+
+-- 带单向阀 - kPa (in.Hg)                               22.0     ( 6.5 )
+-- 不带单向阀 - kPa (in.Hg)
+                                                    8.5      ( 2.5 )
+
+电气系统
+标准起动机(重型、正极啮合） -伏(volt)                         ..  24
+标准蓄电池充电系统，负极接地 -安培(ampere)
+起动回路允许最大电阻 - ohm                                    35
+
+最小建议蓄电池容量                                           0.002
+
+           - 大于10°C（50°F）-CCA         ...           600 .
+           - 0°C-10°C（32°F-50°F）-CCA
+           - -18°C-0°C（0°F-32°F）-CCA       ...      640      .
+
+                                           ...      900      .
+
+启动系统
+无辅助冷启动装置时要求的最低平均启动转速 -r/min                         15.0.
+性能数据
+所有数据基于：
+--发动机带燃油系统、水泵、机油泵、空滤器和消声器运转时获得的；但不包括交流发电机、空
+压机、风扇、 选用设备和被驱动的部件。
+--发动机运转使用符合ASTM D975标准的2#柴油。
+--ISO 3046，第1部分，标准参考条件 :大气压力100kPa(29.5in.Hg)、进气 温度 25°C (77°F) 、
+相对湿度30% 。
+
+稳态调速率 -%                                            +/-0.25
+
+发动机转速 - r/min                         备用功率               常用功率
+                                         1500               1500
+发动机怠速 - r/min                          675-700              1500
+                                                             282
+总输出功率 - kW                                310                 22
+机械损失功率 - kW                                22                3.8
+冷却水流量 - L/s                               3.8
+                                                             365
+带干式排气管发动机参数                               395                580
+                                          595                850
+进气流量 - L/s                                950                 40
+排气温度 - °C                                  43                 83
+排气流量 - L/s                                 95                234
+辐射散热量 - kW                                270
+冷却水散热量 - kW
+排气散热量 - kW
+
+                                           发动机型号: MTAA11-G3
+                                            数据单号: C-0237A
+                                               日期: 2008.07
+
+重庆康明斯发动机有限公司                               中国，重庆， 400031
+
+更改记录
+C-0237A 2012.07.20 数据单格式更改
+                                                            Engine Model         Curve No. Date
+
+CHONGQING CUMMINS ENGINE                                    MTAA11-G3            C-0237A 2008.07
+
+                   PERFORMANCE CURVE                   CPL Code Data Sheet         Emission Level
+
+                                                       CQ223 C-0237A
+
+Displacement: 14L       [855 in.3]      Cylinders: 6              Fuel System: PT
+
+Bore: 125mm             [5.50 in.]           Speed: 1500r/min Cfg. Number: D353009GX03
+
+Stroke: 152mm           [6.00in.]       Aspiration: Turbocharged and Charged Air Cooled
+
+                   Standby Power             Prime Power                    Continuous Power
+
+                   kW   HP              kW             HP                   kW     HP
+
+                   310  415             282            378                  210    282
+
+                                        Engine Output Power (HP)
+
+                                    0   100       200  300        400
+
+                          60
+                        h)
+                        g/
+                        (k
+                        on
+                        ti 40
+                        mp
+                        su
+                        on
+                        C
+                        el
+                        Fu 20
+
+                        0
+
+                                    0        100       200        300
+
+                                        Engine Output Power (kW) 1500r/min
+
+                                             Output Power              Fuel
+                                                                  Consumption
+                                        HP             kW
+                                                                        kg/h
+                        Standby100%     415            310             59.6
+                          Prime100%                                    52.1
+                                   75%  378            282             38.2
+                                   50%                                 23.5
+                                   25%  284            212             11.7
+                                   10%                                  5.0
+                          Cont.100%     189            141
+                                                                         40
+                                        95             71
+
+                                        37             28
+
+                                        282            210
+
+All data is based on :
+ --Engine Operating with fuel system, water pump, lubricating oil pump, air cleaner and exhaust silencer; not
+
+included are battery charging alternator, fan, optional equipment and driven components.
+ --Engine operating with fuel corresponding to grade No.2-D per ASTM D975.
+ --ISO 3046, Part1, Standard Reference Conditions of : Barometric Pressure:100kPa(29.5in.Hg); Air Temperature:
+
+25°C (77°F) ; Relative Humidity: 30% .
+Tolerance is certified within 5%.
+
+                                                                  CHIEF ENGINERR：
+              POWER RATING APPLICATION GUIDELINES
+                                           FOR
+
+                        GENERATOR DRIVE ENGINES
+
+These guidelines have been formulated to ensure proper application of generator drive engines
+in A.C. generator set installations. Generator drive engines are not designed for and shall not be
+used in variable speed D.C. generator set applications.
+
+STANDBY POWER RATING is applicable                 PRIME POWER RATING is applicable for sup-
+for supplying emergency power for the              plying electric power in lieu of commercially
+duration of the utility power outage. No           purchased power. Prime Power applications
+overload capability is available for this          must be in the form of one of the following two
+rating. Under no condition is an engine            categories:
+allowed to operate in parallel with the
+public utility at the Standby Power rating.            UNLIMITED TIME RUNNING PRIME POWER
+
+           This rating should be applied where         Prime Power is available for an unlimited number of
+           reliable utility power is available. A      hours per year in a variable load application. Variable
+           standby rated engine should be              load should not exceed a 70% average of the Prime
+           sized for a maximum of an 80%               Power rating during any operating period of 250
+           average load factor and 200 hours           hours.
+           of operation per year. This includes
+           less than 25 hours per year at the          The total operating time at 100% Prime Power shall
+           Standby Power rating. Standby               not exceed 500 hours per year.
+           ratings should never be applied
+           except in true emergency power              A 10% overload capability is available for a period of
+           outages. Negotiated power outages           1 hour within a 12 hour period of operation. Total
+           contracted with a utility company           operating time at the 10% overload power shall not
+           are not considered an emergency.            exceed 25 hours per year.
+
+CONTINUOUS POWER RATING is applicable                  LIMITED TIME RUNNING PRIME POWER
+for supplying utility power at a constant
+100% load for an unlimited number of hours             Prime Power is available for a limited number of
+per year. No overload capability is available          hours in a non-variable load application. It is intended
+for this rating.                                       for use in situations where power outages are
+                                                       contracted, such as in utility power curtailment.
+                                                       Engines may be operated in parallel to the public
+                                                       utility up to 750 hours per year at power levels never
+                                                       to exceed the Prime Power rating. The customer
+                                                       should be aware, however, that the life of any engine
+                                                       will be reduced by this constant high load operation.
+                                                       Any operation exceeding 750 hours per year at the
+                                                       Prime Power rating should use the Continuous Power
+                                                       rating.
+
+Reference Standards:
+       BS-5514 and DIN-6271 standards are based on ISO-3046.
+
+Operation At Elevated Temperature And Altitude:
+       The engine may be operated at:
+
+              1800 RPM up to 5000 ft. (1525 m) and 104 oF (40 oC) without
+              power deration.
+
+              1500 RPM up to 5000 ft. (1525 m) and 104 oF (40 oC) without
+              power deration.
+
+       For sustained operation above these conditions, derate by 4% per 1,000 ft.
+       (300 m), and 1% per 10 oF (2% per 11 oC).
+              Chongqing Cummins Engine Co. Ltd.
+
+                                  Engine Data Sheet                     DATA SHEET: C-237A
+
+              MODEL: MTAA11-G3
+
+CONFIGURATION NO.: D353009GX03                        PERFORMANCE CURVE: C-237A
+
+      CPL NUMBER: CQ223                         INSTALLATION DIAGRAM: 4915163
+
+      PRIME POWER 282kW/1500r/min@50Hz                                  DATE: 2008.07
+
+STANDBY POWER: 310kW/1500r/min@50Hz                       EMISSION LEVEL:
+
+GENERAL ENGINE DATA
+
+Type                                                                    6-Cylinder;In-line;4-Cycle
+
+Aspiration                                               Turbocharged and Charged Air Cooled
+
+Bore x Stroke - in.×in. (mm×mm)                                         4.92 ×5.79 ( 125 × 147 )
+
+Displacement - in.3(L)                                                  661          ( 10.8 )
+Compression Ratio
+                                                                        15.0:1
+
+Firing Order                                                            1-5-3-6-2-4
+
+Dry Weight
+
+--Including Flywheel and Generator
+
+Excluding other Electrial Component - lb. (kg)                          2059         ( 934 )
+
+Wet Weight
+
+--Engine Only - lb. (kg)                                                2141         ( 971 )
+
+Moment of Inertia of Rotating Components
+
+ - With FW2141 flywheel - lb.ft.2 (kgm2)                              62.4         ( 2.63 )
+Center of Gravity from Front Face of Block - in.(mm)
+                                                                        17.7         ( 450 )
+
+Center of Gravity Above Crankshaft Centerline - in.(mm)                 7.5          ( 190 )
+
+ENGINE MOUNTING                                                         1000         ( 1356 )
+
+Maximum Allowable Bending Moment at Rear Face of Block - lb.ft. (Nm)
+
+EXHAUST SYSTEM                                                          3.0          ( 10 )
+Maximum Allowable Back Pressure - in.Hg (kPa)
+
+AIR INDUCTION SYSTEM                                                    25           (6.2)
+Maximum Allowable Intake Air Restriction - in. H2O (kPa)
+ --with Dirty Filter Element                                            10           (2.5)
+ --with Normal Duty Air Cleaner and Clean Filter Element
+ --with Heavy Duty Air Cleaner and Clean Filter Element                 15           (3.7)
+
+CHARGE AIR COOLING                                                      55           (131)
+Design Parameters for Ambients
+                                                                        16.7
+　Max. Inlet Manifold Temperature - °C (°F)
+　Max. △P between Turbocharger Outlet and Intake Manifold - kPa          100
+　Intake Pipe Size Allowable - mm
+                                                                        2.5 ..       (9.5)
+COOLING SYSTEM                                                          N/A
+Coolant Capacity - Engine Only - U.S. gal (L)
+                                                                             6          (41)
+                        - With Radiator - U.S. gal (L)                       5          (34)
+Maximum Coolant Friction Head External to Engine                            46        ( 14.0 )
+                                                                        180 - 202    ( 82 - 94 )
+                                                  -1800rpm - PSI (kPa)       7          ( 50 )
+                                                  -1500rpm - PSI (kPa)  220/212      (104/100)
+Maximum Static Head of Coolant Above Engine Crank Centerline -ft. (m)
+Standard Thermostat (Modulating) Range - °F (°C)
+Minimum Allowable Pressure Cap -PSI (kPa)
+Maximum Top Tank Temperature -for Standby/Prime °F (°C)
+
+LUBRICATION SYSTEM                                                       10               ( 69 )
+Oil Pressure @ Idle Speed - PSI (kPa)                                   30-50        ( 207 - 345 )
+                                                                        250
+                @ Governed Speed - PSI (kPa)                             7 / 9           ( 121 )
+Maximum Allowable Oil Temperature - °F (°C)                              9.7         ( 26.5 / 34.0 )
+Oil Pan Capacity with OP2152 - Low / High - U.S. gal. (L)
+Total System Capacity(with LF9009 Combine Filter) - U.S. gal. (L)                        ( 36.7 )
+Angularity of OP2152 OIL PAN
+
+                 Rear Down                                         45°
+
+                 Front Down                                        42°
+
+                 Exhaust Side Down                                 45°
+
+                 Fuel Pump Side Down                               40°
+
+FUEL SYSTEM                                                      Direct Injection Cummins PT
+Type Injection System
+Maximum Allowable Restriction to Fuel Pump                         4.0             ( 13.5 )
+ -- With Clean Fuel Filter - in.Hg (kPa)
+ -- With Dirty Fuel Filter - in.Hg (kPa)                           8.0             ( 27.1 )
+Maximum Allowable Head on Injector Return Line
+ -- With Check Valve - in.Hg (kPa)                                 6.5             ( 22.0 )
+ -- Without Check Valve - in.Hg (kPa)
+                                                                   2.5             (8.5)
+
+ELECTRICAL SYSTEM                                                    24                    ..
+                                                                     35
+Standard Cranking Motor (Heavy Duty , Positive Engagement） - volt  0.002            .
+                                                                                   .
+Standard Battery Charging System , Negative Ground - ampere         600            .
+                                                                    640
+Maximum Allowable Resistance of Cranking Circuit - ohm              900                ...
+
+Minimum Recommended Battery Capacity                               150
+- 50°F（10°C）and Above-CCA
+- 32°F-50°F（0°C-10°C）-CCA                                   ...
+
+- 0°F-32°F（-18°C-0°C）-CCA                                   ...
+
+                                                            ...
+
+CRANKING SYSTEM
+
+-- Minimum Cranking Speed Required for Unaided Cold Start -r/min
+
+PERFORMANCE DATA
+All data is based on :
+ --Engine Operating with fuel system,water pump,lubricating oil pump,air cleaner and exhaust
+silencer;not included are battery charging alternator,fan and driven components.
+ --Engine operating with fuel corresponding to grade No.2-D per ASTM D975.
+ --ISO 3046, Part1, Standard Reference Conditions of : Barometric
+Pressure:100kPa(29.5in.Hg); Air Temperature: 25°C (77°F) ; Relative Humidity: 30% .
+
+Steady State Stability Band at any Constant Load -%                +/-0.25
+
+Governed Engine Speed -rpm                      Standby Power      Prime Power
+Engine Idle Speed -rpm                                  1500             1500
+Gross Engine Power Output - kW
+Friction Horsepower - kW                              675-700          675-700
+Engine Water Flow - L/s                                  310              282
+Engine Data with Dry Type Exhaust Manifold                22               22
+Intake Air Flow - L/s                                     3.8              3.8
+Exhaust Gas Temperature - °C
+                                                     395                    365
+Exhaust Gas Flow - L/s
+                                                     595                    580
+Heat Rejection to Ambient - kW
+Heat Rejection to Coolant - kW                       950                    850
+Heat Rejection to Exhaust - kW
+                                                        43                  40
+
+                                                        95                  83
+
+                                                     270                    234
+
+                                                        Engine Model: MTAA11-G3
+                                                           Data Sheet: C-237A
+                                                                    Date: 2008.07
+
+CHONGQING CUMMINS ENGINE CO. LTD. CHONGQING, CHINA, 400031
+
+Change Log
+C-236A 2012.07.20 Modified datasheet format
+

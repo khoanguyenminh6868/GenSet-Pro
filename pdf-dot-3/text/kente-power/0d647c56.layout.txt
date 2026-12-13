@@ -1,0 +1,648 @@
+                 重庆康明斯发动机                        发动机型号                                                            曲线编号 日期
+                       性能曲线
+                                                   NTA855-G1B                                                     C-0819A 2007-1-25
+
+                                              CPL代号 数据单号                                                              排放水平
+
+排量： 14L                 [855 in.3]                       3524                                      C-0819A
+缸径： 140mm               [5.50 in.]
+冲程： 152mm               [6.00in.]      缸数： 6                                                      燃油系统： PT
+                                       转速： 1500 r/min                                             特征编号： D093517DX02
+                                    吸气方式： 增压，中冷
+
+                 备用功率                         常用功率                                                           持续功率
+
+            kW               HP          kW         HP                                                 kW              HP
+
+            321              430         284        380
+
+                      发动机功率 HP                                                                               发动机功率 HP
+
+         0  100         200  300    400                  0                                        100        200  300      400
+   300                                              80
+
+   280
+
+   h 60                                       g/h
+/kW·260                                       k
+g                                                量
+   耗                                              耗40
+ 比油                                           消
+ 油240                                         燃   油
+燃
+
+                                                                                           20
+   220
+
+   200                                              0
+         0
+                 100         200    300                                                        0       100        200      300
+
+                      发动机功率 kW                                                                              发动机功率 kW
+
+            工况                      功率                                                         燃油消耗量              燃油消耗率
+
+            备用100%           HP          kW         kg/h                                               L/h          g/kW-h
+            常用100%                                                                                                   208.7
+                             430         321  67.0                                                     80.7          208.8
+                   75%                                                                                               211.7
+                   50%       380         284  59.3                                                     71.4          223.2
+                   25%                                                                                               257.7
+                   10%       285         213  45.1                                                     54.3          285.2
+
+                             190         142  31.7                                                     38.2
+
+                             95          71   18.3                                                     22.0
+
+                             38          28         8.1                                                9.8
+
+所有数据基于：
+--发动机带燃油系统、水泵、机油泵、空滤器和消声器运转时获得的；但不包括交流发电机、空压机、风扇、 选用
+设备和被驱动的部件。
+--发动机运转使用符合ASTM D975标准的2#柴油。
+--ISO 3046，第1部分，标准参考条件 :大气压力100kPa(29.5in.Hg)、进气温度 25°C (77°F) 、 相对湿度30% 。
+
+数据发放状态：                                                                                                           批准：
+数据公差：+/-5%
+G 驱发动机功率标定指导说明
+
+      此指导说明是为了确保发电驱动用发动机在装配发电机组时的正
+确应用。发电驱动用发动机不能用于变速直流发电机组。
+
+备用功率标定                     常用功率标定
+可用于在失去主电源的情况下提供紧           可用于向商业用电场合提供电能。常用功
+急备用电源。在此功率上没有超载能           率应用必须采用于以下两种情形之一：
+力。在任何情况下发动机都不允许以
+备用功率与市电并网。                   不限时运行常用功率
+
+         此标定只适用于有可靠市电          常用功率可每年不限时地进行变负载的
+         之处。采用备用功率标定的发         应用。每个 250 小时运行时间内，可变负
+         动机平均负载不超过 80%备        载平均值不超过 70%常用功率。
+         用工况效率，且每年运行时间         每年 100%常用功率下的运行时间不超过
+         不超过 200 小时。这包括每年      500 小时。
+         在备用功率下运行时间低于          每 12 小时允许 1 小时超负荷 10%运行。每
+         25 小时。除了确实失去市电        年总的超负荷 10%运行时间不超过 25 小
+         的情况外，不应使用备用标          时。
+         定。与供电方发生的协议停电
+         不被认为是紧急情况。          有限时间运行常用功率
+
+持续功率标定                         常用功率可在有限时间内用于不变负载
+用于每年不限时的按100%负荷恒定运             应用。适用于协议停电的地区，如电力短
+行的供应公用电力的场合。本功率不               缺。发动机每年可以以不超过常用功率并
+能获得超负荷运行能力。                    网发电750小时。但是用户应该明白，任
+                               何发动机会因为这样高的连续负载而寿
+                               命减少。任何超过每年750小时的运行，
+                               不应按常用功率运行而应该以持续功率
+                               运行。
+
+参考标准：
+     BS-5514 及 DIN-6271，基于 ISO-3046。
+
+温度、海拔高度修正：
+     发动机可在以下条件运行：
+           1800RPM 在 5000 英尺以下(1525m）、104℉(40℃)以下不需
+           进行修正。
+           1500RPM 在 5000 英尺以下(1525m）、104℉(40℃)以下不需
+           进行修正。
+
+超过这些条件，按高度每上升 1000 英尺(300m)功率减少 4%、温度
+每上升 10℉降低 1%(每上升 11℃下降 2%)计算。
+        重庆康明斯发动机有限公司 发动机数据单               数据单编号: C-0819A
+                                         性能曲线编号: C-0819A
+     发动机型号: NTA855-G1B                   参考外形图号: 4915105
+      特征编号: D093517DX02
+        CPL 号: 3524                            日期: 2007/1/25
+      常用功率: 284 kW (380 HP) at 1500 r/min  排放水平:
+      备用功率: 321 kW (430 HP) at 1500 r/min
+整机数据                                     四冲程、直列、六缸 ...               .. .
+                                         增压，中冷
+型式                                                                   .
+进气方式                                      140×152 ( 5.5 × 6...0.. )  .
+缸径×冲程 - mm×mm (in.×in.)                                              .
+排量 - L (in.3)                              14         ( .8.55 ) .    .
+压缩比
+发火顺序                                       14.0:1     ..
+发动机干重
+--风冷型发动机 - kg (lb.)                      1-5-3-6-2-4
+--水冷型发动机 - kg (lb.)
+发动机湿重                                      1300       ( 2870 )
+--风冷型发动机 - kg (lb.)                        1410       ( 3095 )
+--水冷型发动机 - kg (lb.)
+旋转部件转动惯量 - 配备FW1109飞轮 - kgm2 (lb.ft.2)   1350       ( 2970 )
+发动机重心距飞轮壳后端 - mm (in.)                     1510       ( 3320 )
+发动机重心在曲轴中心线之上 - mm (in.)                   4.99       ( 118.5 )
+                                           704        ( 27.7 )
+发动机安装                                      140         ( 5.5 )
+
+允许的最大缸体后端面处弯矩 - Nm (lb.ft.)              1356       ( 1000 )
+
+排气系统                                       10         ( 3.0 )
+
+允许的最大排气背压 - kPa (in.Hg)                    127        ( 5.0 )
+允许的标准排气管直径 - mm (in.)
+                                           3.7        ( 15 )
+进气系统
+                                           6.2        ( 25 )
+允许的最大进气阻力
+--新滤芯 - kPa (in. H2O)                      53         ( 25 )
+--旧滤芯 - kPa (in. H2O)
+允许的最小容纳灰尘能力 - g/L/s( g/CFM )               17         ( 30 )
+允许的最大进气温升ΔT - °C (°F)
+                                           20.8           ( 5.5 )
+冷却系统                                       60.6          ( 16.0 )
+                                           49.2           ( 13 )
+冷却液容量 - 单机 - L (U.S. gal)                    41
+       - 带散热器 - L (U.S. gal)                276            ( 6 )
+       - 带热交换器 - L (U.S. gal)              14.0           ( 40 )
+                                          82 - 94         ( 46 )
+发动机外部最大允许冷却液阻力 - kPa (PSI)                 48.2       ( 180 - 202 )
+最大冷却水压力(除压力盖) kPa (PSI)                                   ( 7.0 )
+最大冷却水静压(高于曲轴中心线以上) -m (ft.)                  96          ( 205 )
+标准节温器温度调节范围 - °C (°F)                    104 / 100    ( 220 / 212 )
+允许的最小压力盖压力 -kPa (PSI)                                    ( 160 )
+冷却水最高温度 - °C (°F)                            71
+可允许的顶部水箱最高温度 - 备用功率 / 额定功率 - °C (°F)          5           ( 1.1 )
+推荐的顶部水箱最低温度 - °C (°F)                       4.2           ( 79 )
+冷却水最小膨胀空间占系统容积 - %                            5
+最小补水量 - L (U.S. gal)
+冷却水流量 - L/s(GPM)                           864        ( 34 )
+风冷型发动机
+推荐的标准风扇直径 - mm (in.)                       1.2
+风扇速比
+标准风扇转速 - r/min                                        1800
+标准风扇功率 - kW (HP)
+标准风扇风量 - m3/s (CFM)                                   14.2         ( 19 )
+
+水冷型发动机                                                11.8         ( 25003 )
+
+生水*流量 - L/s (GPM)                                     3.25         ( 51.5 )
+生水泵最大吸程 - m (ft.)
+生水泵最大扬程 - m (ft.)                                     2.8          ( 9.4 )
+
+生水泵功率 - kW (HP)                                       9.7          ( 32.8 )
+
+发动机进水口处生水的最高压力 -kPa (PSI)                             2.0          ( 2.7 )
+
+生水泵进水口最大阻力 - kPa (in.Hg)                              103          ( 15 )
+
+最小生水管径 - mm (in.)                                     34           ( 10 )
+
+                                                      51           ( 2 )
+
+润滑系统                                                  103 最小 ( 15 ) 最小
+
+机油压力 @ 怠速 - kPa (PSI)
+      @ 额定转速 - kPa (PSI)                              241 - 345 ( 35 - 50 )
+允许的最高机油温度 - °C (°F)
+机油流量 - L/s (GPM)                                      121          ( 250 )
+
+机油盘容量 低位/高位 - L (U.S. gal.)                           2.2          ( 34.9 )
+
+系统总容量 - L (U.S. gal.)                                 28.4 / 36.0 ( 7.5 / 9.5 )
+
+机油盘允许倾角 - 前倾/后倾/侧倾                                    38.6         ( 10.2 )
+
+                                                      38°/38°/38°
+
+燃油系统                                                  直喷式康明斯 PT系统
+喷油系统型式
+PT燃油泵进油管路最大允许阻力
+-- 新燃油滤清器 - kPa (in.Hg)                               13.5         ( 4.0 )
+-- 旧燃油滤清器 - kPa (in.Hg)
+回油管路最大阻力                                              27.1         ( 8.0 )
+
+-- 带单向阀 - kPa (in.Hg)                                 22.0         ( 6.5 )
+-- 不带单向阀 - kPa (in.Hg)
+最小燃油供油管直径 - mm (in.)                                  8.5          ( 2.5 )
+
+最小燃油回油管直径 - mm (in.)                                  16           ( 0.625 )
+
+燃油泵最大供油量 - L/h (U.S.gal/h)                            13           ( 0.5 )
+
+燃油压力 - kPa (PSI)                                      305          ( 81 )
+
+最大允许进油温度 °C (°F)                                      1141         ( 165 )
+
+                                                      71           ( 160 )
+
+电气系统
+最小建议蓄电池容量 ( 24V )
+-- 仅发动机(不带负荷) - 冷起动电流 - CCA              ...          900
+                  - 储备容量 - 最小
+-- 发动机带负荷 - 冷起动电流 - CCA        ...                    3.20
+
+                  - 储备容量 - 最小       ...               900
+
+起动回路允许最大电阻 - ohm                              ..      320
+
+标准起动机(重型、正极啮合） -伏(volt)                               0.002
+
+标准蓄电池充电系统，负极接地 -安培(ampere)                        ..  24
+
+                                                      35
+
+性能数据
+发动机怠速 - r/min                                         575 - 650
+发动机最高空车转速 - r/min
+最大超速能力 - r/min                                        1800
+
+无辅助装置冷起动要求的最低曲轴转速 - r/min                             2700
+
+无辅助装置冷起动要求的最小扭矩 - Nm (lb.ft.)                       150
+
+                                                      509          ( 375 )
+估计在备用工况距离1m距离的声功率噪音(不包括排气噪音) -1500r/min -dBA 不适用
+所有数据基于：
+--发动机带燃油系统、水泵、机油泵、空滤器和消声器运转时获得的；但不包括交流发电机、
+空压机、风扇、 选用设备和被驱动的部件。
+--发动机运转使用符合ASTM D975标准的2#柴油。
+--ISO 3046，第1部分，标准参考条件 :大气压力100kPa(29.5in.Hg)、进气温度 25°C (77°F)
+、 相对湿度30% 。
+--本数据单包括风冷(散热器/风扇)和水冷(热交换器/海水泵)两种机型数据。
+-- * 生水(Raw Water)：即发动机外循环水，使用海水时即为海水。
+
+发动机转速 - r/min                常用功率                   备用功率
+总输出功率 - kW (HP)                 50Hz                   50Hz
+扭矩 Nm (lb.ft.)
+平均有效压力 - kPa (PSI)             1500                  1500
+活塞速度 - m/s (ft./min)
+机械损失功率 - kW (HP)         284         (380)     321             (430)
+进气流量 - L/s (CFM)
+燃油消耗量 - L/h (U.S.gal/h)  1808        (1333)    2044        (1507)
+排气温度(涡轮后) - °C (°F)
+排气流量(涡轮后) - L/s (CFM)    1623        (235)     1834            (266)
+空燃比
+辐射散热量 - kW (BTU)         7.62        (1500)    7.62        (1500)
+冷却水散热量 - kW (BTU)
+排气散热量 - kW (BTU)         22              (30)  22              (30)
+
+                         375         (795)     418             (885)
+
+                         68              (18)  77          (20.4)
+
+                         485         (905)     499             (930)
+
+                         980         (2067)    1090        (2301)
+
+                               26.1 : 1              25.7 : 1
+
+                         34          (1960)    39          (2220)
+
+                         206   (11740)         234         (13320)
+
+                         172         (9780)    195         (11100)
+
+                               发动机型号: NTA855-G1B
+                                数据单号: C-0819A
+
+                                   日期: 2007/1/25
+
+重庆康明斯发动机有限公司                   中国，重庆， 400031
+                                                                            Engine Model          Curve No. Date
+
+            CHONGQING CUMMINS ENGINE                                        NTA855-G1B            C-0819A 2007-1-25
+
+                        PERFORMANCE CURVE                   CPL Code Data Sheet                        Emission Level
+
+                                                                3524              C-0819A
+
+Displacement: 14L            [855 in.3]           Cylinders: 6                    Fuel System: PT
+
+   Bore: 140mm               [5.50 in.]                Speed: 1500 r/min Cfg. Number: D093517DX02
+
+Stroke: 152mm                [6.00in.]            Aspiration: Turbocharged & Aftercooled
+
+                   Standby Power                       Prime Power                Continuous Power
+
+                   kW             HP                   kW               HP             kW              HP
+
+                   321            430                  284              380
+
+                        Engine Output Power (HP)                                  Engine Output Power (HP)
+
+         0         100       200  300             400                        0    100        200   300       400
+   300                                                                  80
+
+   280                                                                  h)60
+
+h)                                                                  (kg/
+
+  ·
+  kW260                                                             on
+g/                                                                ti
+  (                                                              p
+  te                                                             um40
+Ra                                                                      ns
+                                                                 Co
+l240ue                                                           el
+
+  F                                                             u       F
+
+                                                                        20
+
+   220
+
+   200                                                                      0
+         0
+                        100       200             300                          0       100        200        300
+
+                   Engine Output Power (kW)                                       Engine Output Power (kW)
+
+                                  Output Power                          Fuel Consumption          Fuel Rate
+                                                                                                   g/kW-h
+                                  HP                   kW               kg/h           L/h          208.7
+                                                                                                    208.8
+            Standby100%           430                  321      67.0                   80.7         211.7
+              Prime100%                                                                             223.2
+                       75%        380                  284      59.3                   71.4         257.7
+                       50%                                                                          285.2
+                       25%        285                  213      45.1                   54.3
+                       10%
+                                  190                  142      31.7                   38.2
+
+                                  95                   71       18.3                   22.0
+
+                                  38                   28               8.1            9.8
+
+All data is based on :
+
+--Engine Operating with fuel system, water pump, lubricating oil pump, air cleaner and exhaust silencer, fan, and
+
+optional driven components.
+
+--Engine operating with fuel corresponding to grade No.2-D per ASTM D975.
+
+--ISO 3046, Part1, Standard Reference Conditions of : Barometric Pressure:100kPa(29.5in.Hg); Air
+
+Temperature: 25°C (77°F) ; Relative Humidity: 30% .                               CHIEF ENGINEER：
+
+STAUS FOR CURVES AND DATA：
+TOLERANCE：+/-5%
+              POWER RATING APPLICATION GUIDELINES
+                                           FOR
+
+                        GENERATOR DRIVE ENGINES
+
+These guidelines have been formulated to ensure proper application of generator drive engines
+in A.C. generator set installations. Generator drive engines are not designed for and shall not be
+used in variable speed D.C. generator set applications.
+
+STANDBY POWER RATING is applicable                 PRIME POWER RATING is applicable for sup-
+for supplying emergency power for the              plying electric power in lieu of commercially
+duration of the utility power outage. No           purchased power. Prime Power applications
+overload capability is available for this          must be in the form of one of the following two
+rating. Under no condition is an engine            categories:
+allowed to operate in parallel with the
+public utility at the Standby Power rating.            UNLIMITED TIME RUNNING PRIME POWER
+
+           This rating should be applied where         Prime Power is available for an unlimited number of
+           reliable utility power is available. A      hours per year in a variable load application. Variable
+           standby rated engine should be              load should not exceed a 70% average of the Prime
+           sized for a maximum of an 80%               Power rating during any operating period of 250
+           average load factor and 200 hours           hours.
+           of operation per year. This includes
+           less than 25 hours per year at the          The total operating time at 100% Prime Power shall
+           Standby Power rating. Standby               not exceed 500 hours per year.
+           ratings should never be applied
+           except in true emergency power              A 10% overload capability is available for a period of
+           outages. Negotiated power outages           1 hour within a 12 hour period of operation. Total
+           contracted with a utility company           operating time at the 10% overload power shall not
+           are not considered an emergency.            exceed 25 hours per year.
+
+CONTINUOUS POWER RATING is applicable                  LIMITED TIME RUNNING PRIME POWER
+for supplying utility power at a constant
+100% load for an unlimited number of hours             Prime Power is available for a limited number of
+per year. No overload capability is available          hours in a non-variable load application. It is intended
+for this rating.                                       for use in situations where power outages are
+                                                       contracted, such as in utility power curtailment.
+                                                       Engines may be operated in parallel to the public
+                                                       utility up to 750 hours per year at power levels never
+                                                       to exceed the Prime Power rating. The customer
+                                                       should be aware, however, that the life of any engine
+                                                       will be reduced by this constant high load operation.
+                                                       Any operation exceeding 750 hours per year at the
+                                                       Prime Power rating should use the Continuous Power
+                                                       rating.
+
+Reference Standards:
+       BS-5514 and DIN-6271 standards are based on ISO-3046.
+
+Operation At Elevated Temperature And Altitude:
+       The engine may be operated at:
+
+              1800 RPM up to 5000 ft. (1525 m) and 104 oF (40 oC) without
+              power deration.
+
+              1500 RPM up to 5000 ft. (1525 m) and 104 oF (40 oC) without
+              power deration.
+
+       For sustained operation above these conditions, derate by 4% per 1,000 ft.
+       (300 m), and 1% per 10 oF (2% per 11 oC).
+Chongqing Cummins Engine Co. Ltd.
+
+                  Engine Data Sheet
+
+MODEL: NTA855-G1B                                      DATA SHEET: C-0819A
+
+CONFIGURATION NO.: D093517DX02                 PERFORMANCE CURVE: C-0819A
+
+CPL NUMBER: 3524                               INSTALLATION DIAGRAM: 4915105
+
+PRIME POWER 380 HP (284 kW) at 1500 r/min                                           DATE: 2007/1/25
+
+STANDBY POWER: 430 HP (321 kW) at 1500 r/min                                        REVISION:
+
+GENERAL ENGINE DATA                                                                 4-Cycle;In-line;6-Cylinder
+
+Type                                                                                Turbocharged,Aftercooled
+Aspiration
+                                                                                    5.5 ×6 ( 140 × 152 )
+Bore x Stroke - in.×in. (mm×mm)
+                                                                                    855          ( 14 )
+Displacement - in.3(L)
+Compression Ratio                                                                   14.0:1
+Firing Order
+                                                                                    1-5-3-6-2-4
+
+Dry Weight                                                                          2870         ( 1300 )
+ --Fan to Flywheel Engine - lb. (kg)                                                3095         ( 1410 )
+ --Heat Exchanger Cooled Engine - lb. (kg)
+                                                                                    2970         ( 1350 )
+Wet Weight                                                                          3320         ( 1510 )
+ --Fan to Flywheel Engine - lb. (kg)                                                118.5        ( 4.99 )
+ --Heat Exchanger Cooled Engine - lb. (kg)                                          27.7         ( 704 )
+                                                                                     5.5         ( 140 )
+Moment of Inertia of Rotating Components - With FW1109 flywheel - lb.ft.2 (kgm2)
+
+Center of Gravity from Rear Face of Flywheel Housing - in.(mm)
+Center of Gravity Above Crankshaft Centerline - in.(mm)
+
+ENGINE MOUNTING                                                                     1000         ( 1356 )
+
+Maximum Allowable Bending Moment at Rear Face of Block - lb.ft. (Nm)
+
+EXHAUST SYSTEM                                                                      3.0          ( 10 )
+Maximum Allowable Back Pressure - in.Hg (kPa)
+Standard Exhaust Pipe Diameter - in. (mm)                                           5.0          ( 127 )
+
+AIR INDUCTION SYSTEM                                                                15           ( 3.74 )
+
+Maximum Allowable Intake Air Restriction                                            25           ( 6.22 )
+
+ --With Clean Filter Element - in. H2O (kPa)                                        25           ( 53 )
+ --With Dirty Filter Element - in. H2O (kPa)
+Minimum Dirt Holding Capacity - g/CFM ( g/L/s )                                     30           ( 17 )
+Maximum Allowable Intake Air Temperature ∆T - °F (°C)
+
+COOLING SYSTEM                                                                      5.5 .. ( 20.8 )
+Coolant Capacity - Engine Only - U.S. gal (L)
+                                                                                    16.0         ( 60.6 )
+                   - With Radiator - U.S. gal (L)
+                   - With Heat Exchanger - U.S. gal (L)                             13.0         ( 49.2 )
+Maximum Coolant Friction Head External to Engine - PSI (kPa)
+Maximum Coolant Pressure (exclusive of Pressure Cap) - PSI (kPa)                    6            ( 41 )
+Maximum Static Head of Coolant Above Engine Crank Centerline -ft. (m)
+Standard Thermostat (Modulating) Range - °F (°C)                                    40           ( 276 )
+Minimum Allowable Pressure Cap -PSI (kPa)
+Maximum Coolant Temperature - °F (°C)                                               46           ( 14.0 )
+
+Maximum Allowable Top Tank Temperature for Standby / Prime Power - °F (°C)          180 - 202 ( 82 - 94 )
+
+Minimum Recommended Top Tank Temperature - °F (°C)                                  7.0          ( 48.2 )
+Minimum Coolant Expansion Space - % of System Capacity
+Minimum Coolant Makeup Capacity - U.S. gal (L)                                      205          ( 96 )
+Engine Water Flow - GPM (L/s)
+                                                                                    220 / 212 ( 104 / 100 )
+Fan to Flywheel Engine
+                                                                                    160          ( 71 )
+Recommended Standard Fan Diameter - in. (mm)
+Fan to Crankshaft Ratio                                                             5
+
+                                                                                    1.1          .. ( 4.2 )
+
+                                                                                    79           ( 5 )
+
+                                                                                    34           ( 864 )
+
+                                                                                    1.2
+Fan Speed - r/min                                                 1800         ( 14.2 )
+Fan Power - HP (kW)                                               19.0         ( 11.8 )
+Standard Fan Air Flow - CFM (m3/s)                                25003
+Heat Exchanger Cooled Engine
+
+Raw Water Flow - GPM (L/s)                                        51.5         ( 3.25 )
+Maximum Raw Water Pump Initial Suction Lift - ft. (m)              9.4         ( 2.8 )
+Maximum Raw Water Pump Initial Discharge Lift - ft. (m)           32.8         ( 9.7 )
+Raw Water Pump Power - HP (kW)                                    2.7            ( 2 )
+Maximum Raw Water Pressure at Engine Outlet -PSI (kPa)             15          ( 103 )
+Maximum Inlet Restriction at Raw Water Pump - in.Hg (kPa)          10           ( 34 )
+Minimum Raw Water Pipe Size - in. (mm)                              2           ( 51 )
+
+LUBRICATION SYSTEM                                                15 Min ( 103 ) Min
+Oil Pressure @ Idle Speed - PSI (kPa)
+                                                                  35-50 ( 241 - 345 )
+                 @ Governed Speed - PSI (kPa)
+Maximum Allowable Oil Temperature - °F (°C)                       250          ( 121 )
+Oil Flow - GPM (L/s)
+Oil Pan Capacity - Low / High - U.S. gal. (L)                     34.9         ( 2.2 )
+Total System Capacity - U.S. gal. (L)
+Angularity of Oil Pan - Front Down/Front Up/Side to Side          7.5 / 9.5 ( 28.4 / 36.0 )
+
+                                                                  10.2         ( 38.6 )
+
+                                                                  38°/38°/38°
+
+FUEL SYSTEM                                                Direct Injection Cummins PT
+Type Injection System
+Maximum Allowable Restriction to Fuel Pump                        4.0          ( 13.5 )
+
+ -- With Clean Fuel Filter - in.Hg (kPa)                          8.0          ( 27.1 )
+ -- With Dirty Fuel Filter - in.Hg (kPa)
+Maximum Allowable Head on Injector Return Line                     6.5         ( 22.0 )
+ -- With Check Valve - in.Hg (kPa)                                 2.5          ( 8.5 )
+ -- Without Check Valve - in.Hg (kPa)                             0.625         ( 16 )
+Minimum Fuel Supply Line Size - in. (mm)                           0.5          ( 13 )
+Minimum Fuel Return Line Size - in. (mm)                            81         ( 305 )
+Maximum Fuel Pump Supply - U.S.gal/h (L)                           165         ( 1141 )
+Fuel Rail Pressure - PSI (kPa)                                     160          ( 71 )
+Maximum Fuel Temperature °F (°C)
+
+ELECTRICAL SYSTEM
+
+Minimum Recommended Battery Capacity ( 24V )
+
+-- Cold Soak (No Load) - CCA                    ...               900
+
+- Minimum Reserved Capacity - CCA                                 32..0.
+
+-- Cold Soak (With Load) - CCA                  ...               900
+
+- Minimum Reserved Capacity - CCA                                 320...
+
+Maximum Allowable Resistance of Cranking Circuit - ohm            0.002
+Standard Cranking Motor (Heavy Duty , Positive Engagement） - volt 24
+                                                                                             ..
+
+Standard Battery Charging System , Negative Ground - ampere       35
+
+PERFORMANCE DATA                                                  575 - 650    ( 509 )
+Idle Speed - r/min                                                  1800
+Maximum No-Load Governed Speed - r/min                              2700
+Maximum over Speed Capability - r/min                                150
+Minimum Crankshaft Rotation for unaided Cold Start - r/min           375
+Minimum Torque for unaided Cold Start - lb.ft. (Nm)                N/A
+
+Exhaust Sound Pressure at 1m from Exhaust Outlet -1500r/min -dBA
+All data is based on :
+ --Engine Operating with fuel system, water pump, lubricating oil pump, air cleaner and
+
+exhaust silencer, fan, and optional driven components.
+ --Engine operating with fuel corresponding to grade No.2-D per ASTM D975.
+ --ISO 3046, Part1, Standard Reference Conditions of : Barometric
+
+Pressure:100kPa(29.5in.Hg); Air Temperature: 25°C (77°F) ; Relative Humidity: 30% .
+ --This Data Sheet includes both air-cooled (Fan/Radiator) & raw water cooled
+
+(Heatexchanger/Raw Water Pump) type engine.
+N.A. - Data is Not Available
+N/A - Not Applicable to this Engine
+TBD - To Be Determined
+
+                                                   Prime Power            Standby Power
+
+                                                          50Hz                   50Hz
+
+Governed Engine Speed - r/min                             1500                   1500
+Gross Engine Power Output - HP (kW)
+Torque lb.ft. (Nm)                               380          (284)     430              (321)
+Brake Mean Effective Pressure - PSI (kPa)
+Piston Speed - ft./min (m/s)                       1333         (1808)    1507         (2044)
+Friction Horsepower - HP (kW)
+Intake Air Flow - CFM (L/s)                        235          (1623)    266          (1834)
+Fuel Consumption - U.S.gal/h (L/h)
+Exhaust Gas Temperature (After Turbine) - °F (°C)  1500         (7.62)    1500         (7.62)
+
+Exhaust Gas Flow (After Turbine) - CFM (L/s)       30              (22)   30               (22)
+
+Air to Fuel Ratio                                  795          (375)     885              (418)
+
+Heat Radiation - BTU (kW)                          18.0            (68 )  20.4             (77 )
+Heat Rejection to Coolant - BTU (kW)
+Heat Rejection to Ambient - BTU (kW)               905          ( 485 )   930          ( 499 )
+
+                                                   2067         (980)     2301         (1090)
+
+                                                         26.1 : 1                25.7 : 1
+
+                                                   1960            (34)   2220             (39)
+
+                                                   11740        (206)     13320            (234)
+
+                                                   9780         (172)     11100            (195)
+
+                                                          Engine Model: NTA855-G1B
+                                                             Data Sheet: C-0819A
+                                                                      Date: 2007/1/25
+
+CHONGQING CUMMINS ENGINE CO. LTD.CHONGQING, CHINA, 400031
+

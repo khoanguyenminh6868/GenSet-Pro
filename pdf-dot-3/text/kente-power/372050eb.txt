@@ -1,0 +1,280 @@
+HCCII44334FS/4/4444F4F- STe-cThneicchalnDicaatal DShaetaetSheet
+HHCIC4I3443F4SF//444444FFS
+SPECIFICATIONS & OPTIONS
+| STANDARDS | WINDINGS & ELECTRICAL PERFORMANCE
+| Newage Stamford industrial generators meet the | All generator stators are wound to 2/3 pitch. This
+| requirements of BS EN 60034 and the relevant section | eliminates triplen (3rd, 9th, 15th …) harmonics on the
+| of other international standards such as BS5000, VDE | voltage waveform and is found to be the optimum
+| 0530, NEMA MG1-32, IEC34, CSA C22.2-100, AS1359. | design for trouble-free supply of non-linear loads. The
+| Other standards and certifications can be considered on | 2/3 pitch design avoids excessive neutral currents
+| request. | sometimes seen with higher winding pitches, when in
+parallel with the mains. A fully connected damper
+| VOLTAGE REGULATORS | winding reduces oscillations during paralleling. This
+winding, with the 2/3 pitch and carefully selected pole
+| AS440 AVR - STANDARD | and tooth designs, ensures very low waveform
+| With this self-excited system the main stator provides | distortion.
+power via the Automatic Voltage Regulator (AVR) to the
+| exciter stator. The high efficiency semi-conductors of | TERMINALS & TERMINAL BOX
+| the AVR ensure positive build-up from initial low levels | Standard generators are 3-phase reconnectable with 12
+| of residual voltage. | ends brought out to the terminals, which are mounted
+| The exciter rotor output is fed to the main rotor through | on a cover at the non-drive end of the generator. A
+| a three-phase full-wave bridge rectifier. The rectifier is | sheet steel terminal box contains the AVR and provides
+| protected by a surge suppressor against surges | ample space for the customers' wiring and gland
+| caused, for example, by short circuit or out-of-phase | arrangements.
+It has removable panels for easy
+| paralleling. | access.
+The AS440 will support a range of electronic
+| accessories, including a 'droop' Current Transformer | SHAFT & KEYS
+| (CT) to permit parallel operation with other ac | All generator rotors are dynamically balanced to better
+| generators. | than BS6861:Part 1 Grade 2.5 for minimum vibration in
+operation. Two bearing generators are balanced with a
+| MX341 AVR | half key.
+This sophisticated AVR is incorporated into the
+| Stamford Permanent Magnet Generator (PMG) control | INSULATION/IMPREGNATION
+| system. | The insulation system is class 'H'.
+| The PMG provides power via the AVR to the main | All wound components are impregnated with materials
+| exciter, giving a source of constant excitation power | and processes designed specifically to provide the high
+| independent of generator output. The main exciter | build required for static windings and the high
+| output is then fed to the main rotor, through a full wave | mechanical strength required for rotating components.
+bridge, protected by a surge suppressor. The AVR has
+| in-built protection against sustained over-excitation, | QUALITY ASSURANCE
+| caused by internal or external faults. This de-excites | Generators
+| are | manufactured
+| using | production
+| the machine after a minimum of 5 seconds. | procedures having a quality assurance level to BS EN
+| An engine relief load acceptance feature can enable full | ISO 9001.
+load to be applied to the generator in a single step.
+| If three-phase sensing is required with the PMG system | The stated voltage regulation may not be maintained in
+| the MX321 AVR must be used. | the presence of certain radio transmitted signals. Any
+| We recommend three-phase sensing for applications | change in performance will fall within the limits of
+| with greatly unbalanced or highly non-linear loads. | Criteria 'B' of EN 61000-6-2:2001. At no time will the
+steady-state voltage regulation exceed 2%.
+MX321 AVR
+The most sophisticated of all our AVRs combines all the
+features of the MX341 with, additionally, three-phase
+rms sensing, for improved regulation and performance.
+Over voltage protection is built-in and short circuit
+| current level adjustments is an optional facility. | NB Continuous development of our products entitles us
+to change specification details without notice, therefore
+they must not be regarded as binding.
+Front cover drawing typical of product range.
+2
+HCI434FS/444FS
+WIDNING 311
+| CONTROL SYSTEM | SEPARATELY EXCITED BY P.M.G
+| A.V.R | MX321 | MX341
+| VOLTAGE REGULATION | ± 0.5% | ±1.0% | With 4% ENGINE
+GOVERNING
+| SUSTAINED SHORT CIRCUIT | REFER TO SHORT CIRCUIT DECREMENT
+| CURVES (page | 7)
+| CONTROL SYSTEM | SELF EXCITED
+| A.V.R | AS440
+| VOLTAGE REGULATION | ± 1.0% | With 4% ENGINE GOVERNING
+| SUSTAINED SHORT CIRCUIT | WILL NOT SUSTAIN A SHORT CIRCUIT CURRENT
+| INSULAITON SYSTEM | CLASS H
+| PROTECTION | IP23
+| RATED POWER FACTOR | 0.8
+| STATOR WINDING | DOUBLE LAYER LAP
+| WINDING PITCH | TWO THIRDS
+| WINDING LEADS | 12
+| STATOR WDG. RESISTANCE | 0.009
+| Ohms | PER PHASE AT 22℃ SERIES STAR
+CONNECTED
+| ROTOR WDG. RESISTANCE | 1.19 Ohms at 22℃
+| EXCITER STATOR RESISTANCE | 18 Ohms at 22℃
+| EXCITER ROTOR RESISTANCE | 0.068 Ohms PER PHASE AT 22℃
+| R.F.I SUPPRESSION | BS | EN 61000-6-2 & BS EN 61000-6-4,VDE 0875G,VDE 0875N. refer to factory for
+others
+| WAVEFORM DISTORTION | NO LOAD < 1.5%；NON-DISTORTING BALANCED LINEAR LOAD < 5.0%
+| MAXIMUN OVERSPEED | 2250 Rev/Min
+| BEARING DRIVE END | BALL.6317 (ISO)
+| BEARING NON-DRIVE END | BALL.6314 (ISO)
+| 1 BEARING | 2 BEARING
+| WEIGHT COMP.GENERATOR | 1060 Kg | 1060 Kg
+| WEIGHT WOUND STATOR | 482 Kg | 482 Kg
+| WEIGHT WOUND ROTOR | 417 Kg | 396 Kg
+| WR^2 INERTIA | 4.9869kgm2 | 4.7881 kgm2
+| SHIPPING WEIGHTS in a crate | 1130 Kg | 1130 Kg
+| PACKING CRATE SIZE | 155X 87 X107 (cm) | 155X 87 X107 (cm)
+| 50Hz | 60Hz
+| TELEPHONE INTERFERENCE | THF < 2% | TIF < 50
+| COOLING AIR | 0.8 m3/sec 1700cfm | 0.99 m3/sec 2100cfm
+| VOLTAGE SERIES STAR | 380/220 | 400/231 | 415/240 | 440/254 | 416/240 | 440/254 | 460/266 | 480/277
+| VOLTAGE PARALLEL STAR | 190/110 | 200/115 | 208/120 | 220/127 | 208/120 | 220/127 | 230/133 | 240/138
+| VOLTAGE SERIES STAR | 220/110 | 230/115 | 240/120 | 254/127 | 240/120 | 254/127 | 230/133 | 277/138
+| KVA BASE RATING FOR REACTANCE | 380 | 380 | 380
+| - | 444 | 456
+| - | 475
+VALUES
+| Xd DIR.AXIS SYNCHRONOUS | 2.86 | 2.49 | 2.39
+| - | 3.39 | 3.10
+| - | 2.73
+| X'd DIR.AXIS TRANSIENT | 0.19 | 0.17 | 0.16
+| - | 0.20 | 0.19
+| - | 0.16
+| X"d DIR.AXIS SUB-TRANSIENT | 0.13 | 0.12 | 0.11
+| - | 0.15 | 0.14
+| - | 0.11
+| Xq QUAD.AXIS REACTABCE | 2.45 | 2.21 | 2.05
+| - | 2.85 | 2.60
+| - | 2.29
+| X"q QUAD.AXIS SUB-REACTABCE | 0.34 | 0.30 | 0.29
+| - | 0.40 | 0.36
+| - | 0.32
+| XL LEAKAGE REACTANCE | 0.07 | 0.06 | 0.06
+| - | 0.08 | 0.08
+| - | 0.07
+| X2 NEGATICE SEQUENCE | 0.23 | 0.21 | 0.19
+| - | 0.27 | 0.25
+| - | 0.22
+| X0 ZERO SEQUENCE | 0.10 | 0.09 | 0.08
+| - | 0.10 | 0.09
+| - | 0.08
+| REACTANCES ARE SATUREATED | VALUES
+| ARE | PER
+| UNIT AT RATING | AND
+| VOLTAGE | INDICATED
+| T'd TRANSIENT TIME CONST. | 0.08 s
+| T"d SUB-TRANS TIME CONST. | 0.019 s
+| T'do O.C.FIELD TIME CONST. | 1.7 s
+| Ta ARMATURE TIME CONST. | 0.018 s
+| SHORT CIRCUIT RATIO | 1/Xd
+3
+HCI434FS/444FS
+380kVA
+380kVA
+380kVA
+HCI434FS/444FS
+444kVA
+456kVA
+475kVA
+HCI434FS/444FS
+Winding 311
+| Locked Rotor Motor Starting | Curve
+50
+Hz
+| MX | SX
+| 380V 400V 415V | 380V | 400V | 415V
+| 30 | 30
+| P 25 | P25
+| I | I
+| D | D
+| E | E
+| G | G
+| TA 20 | TA20
+| L | L
+| O | O
+| V | V
+| T | T
+| N | N
+| IE 15 | IE15
+| S | S
+| N | N
+| A | A
+| R | R
+| T | T
+| T 10 | T10
+| N | N
+| E | E
+| C | C
+| R | R
+| E | E
+| P5 | P5
+| 0 | 0
+| 0 | 200 | 400 | 600 | 800 | 1000 | 1200 | 1400 | 0 | 100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900 | 1000
+| LOCKED | ROTOR kVA
+LOCKED ROTOR kVA
+60
+Hz
+| MX | SX
+| 30 | 416V | 440V | 480V | 416V | 440V | 480V
+30
+| P25 | P25
+| I | I
+| D | D
+| E | E
+| G | G
+| TA20 | TA20
+| L | L
+| O | O
+| V | V
+| T | T
+| N | N
+| IE15 | IE15
+| S | S
+| N | N
+| A | A
+| R | R
+| T | T
+| T10 | T10
+| N | N
+| E | E
+| C | C
+| R | R
+| E | E
+| P | P5
+5
+| 0 | 0
+| 0 | 200 | 400 | 600 | 800 | 1000 | 1200 | 1400 | 0 | 200 | 400 | 600 | 800 | 1000 | 1200
+| LOCKED | ROTOR kVA
+| LOCKED ROTOR | kVA
+6
+5
+HCI434FS
+| Three-phase | Short
+| Circuit Decrement Curve. No-load Excitation at Rated | Speed
+Based on star (wye) connection.
+50
+Hz
+10000
+SYMMETRICAL
+ASYMMETRICAL
+| CURRENT (Amps) | 1000
+100
+| 0.001 | 0.01 | 0.1 | 1 | 10
+TIME (secs)
+| Sustained | Short Circuit = 1600 Amps
+60
+Hz
+Sustained Short Circuit = 1800 Amps
+Note 1
+| Curves are drawn for Star (Wye) connected | Note 2
+| machines. For other connection the following | The following multiplication
+| factor should be used to | convert the
+| multipliers should be applied to current values | curve values for the various
+types of short circuit :
+as shown :
+| Parallel Star = Curve current value X 2 | 3-phase | 2-phase L-L | 1-phase L-N
+| Series Delta = Curve current value X 1.732 | Instantaneous | x 1.00 | x 0.87 | x 1.30
+| Minimum | x 1.00 | x 1.80 | x 3.20
+| Sustained | x 1.00 | x 1.50 | x 2.50
+| Max. sustained | duration | 10 sec. | 5 sec. | 2 sec.
+| All other | times
+are unchanged
+7
+6
+HCI434FS/444FS
+HCI434F/444F
+Winding 311 / 0.8 Power Factor
+RATINGS
+| Class - Temp Rise | Cont. F - | 105/40°C | Cont. H - 125/40°C
+| Standby | - | 150/40°C
+| Standby | - | 163/27°C
+| 50 | Series Star (V) | 380 | 400 | 415 | 440 | 380 | 400 | 415 | 440 | 380 | 400 | 415 | 440 | 380 | 400 | 415 | 440
+| Hz | Parallel Star (V) | 190 | 200 | 208 | 220 | 190 | 200 | 208 | 220 | 190 | 200 | 208 | 220 | 190 | 200 | 208 | 220
+| Series Delta (V) | 220 | 230 | 240 | 254 | 220 | 230 | 240 | 254 | 220 | 230 | 240 | 254 | 220 | 230 | 240 | 254
+| kVA | N3/A70 | N3/7A0 | 3N7/A0 | N37\A0 | 3480 0 | 34800 0 | 34800 | N4\0A0 | 394015 394030 | 349300 | N4\3A0 | 404425 440540 | 440440 | N4\4A0
+| kW | N2/9A6 | N2/9A6 | N2/9A6 | N29\A6 | 33024 0 | 33024 0 | 33024 0 | N3\2A0 | 313232 313244 | 33142 4 | N3\4A4 | 323340 332630 | 33253 2 | N3\5A2
+| Efficiency (%) | N9/3A.5 | N9/3A.8 | N9/3A.9 | N9\4A.0 | 9933.4.2 9933..74 | 9933..86 | 9N3\.A8 | 9932.1.9 9933.2.0 | 9933.5.2 | 9N3\A.5 | 9932.2.8 9932.6.8 | 9933.6.1 | 9N3\A.4
+| kW Input | N3/A17 | N3/1A6 | N3/1A5 | N31\A5 | 33245 3 | 33244 3 | 33244 2 | N3\4A1 | 3357 33570 | 33649 | N3\6A8 | 343766 | 334858 | 334758 | N37\A7
+| 60 | Series Star (V) | 416 | 440 | 460 | 480 | 416 | 440 | 460 | 480 | 416 | 440 | 460 | 480 | 416 | 440 | 460 | 480
+| Hz | Parallel Star (V) | 208 | 220 | 230 | 240 | 208 | 220 | 230 | 240 | 208 | 220 | 230 | 240 | 208 | 220 | 230 | 240
+| Series Delta (V) | 240 | 254 | 266 | 277 | 240 | 254 | 266 | 277 | 240 | 254 | 266 | 277 | 240 | 254 | 266 | 277
+| kVA | N4/A20 | N4/4A5 | 4N6/A5 | N46\A5 | 44454 5 | 44586 0 | N50/A0 | 457050 | 474585 | 485315 | N5/3A5 | 550305 | 485800 | 55030 0 | N5/5A0 | 551590
+| kW | N3/3A6 | N3/5A6 | N3/7A2 | N37\A2 | 33565 4 | 363584 | N4/A00 | 348000 | 383088 | 384612 | N4/A28 | 440208 | 3940 0 | 404024 | N/4A40 | 414540
+| Efficiency (%) | N9/3A.7 | N9/3A.8 | N93/A.8 | 9N4\A.0 | 9933.5.4 | 9933.6.4 | N9/3A.5 | 9933.9.7 | 9933.1.1 | 9933.3.1 | N9/3A.1 | 9933..44 | 9932.0.9 | 939.21.9 | N9/A3.0 | 9933.4.2
+| kW Input | N3/A59 | N3/8A0 | N3/9A7 | N39\A6 | 33890 0 | 34910 1 | N4/2A8 | 440257 | 404817 | 4144 3 | N4/A60 | 442588 | 414931 | 44350 6 | N4/A73 | 444742
+DIMENSIONS
+Barnack Road • Stamford • Lincolnshire • PE9 2NB
+Tel: 00 44 (0)1780 484000 • Fax: 00 44 (0)1780 484100
+| © 2006 | TD_HCI4F.GB_10.06_04_GB

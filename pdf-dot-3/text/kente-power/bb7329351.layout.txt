@@ -1,0 +1,226 @@
+Dongfeng Cummins
+        Techical
+
+       Operations
+
+        ENGINE MODEL： 6BTAA5.9-G2
+CURVE & DATASHEET： FR9266-03
+
+                                                                 REV 00 15APR2009
+              Generator Engine Performance Data       Basic Engine Model:        FR9266-03@1500 RPM&1800RPM
+
+              DONGFENG CUMMINS ENGINE Co.,LTD         6BTAA5.9-G2
+
+                     Xiangfan, Hubei Province, China  FR9266-03              Configuration        CPL Code        Revision
+                           http://www.dcec.com.cn                            D403076GX03          CPL: 0425       2009-4-15
+
+Compression Ratio:         17.3:1                     Aspiration:            Turbocharged and Charge Air Cooled
+Bore:                      102 mm                     Displacement:          5.9 L
+Storke:                    120 mm                     No. of Cylinders:      6
+Governor Regulation:       ≤3%                        Fuel System:           BYC PB/GAC 24V
+
+All data is based on the engine operating with fuel system, water pump, and 10 in H2O (2.488 kPa) inlet air restriction with 5.98 in
+(152mm) inner diameter, and with 2.01 in Hg (7 kPa) exhaust restriction with 4.02 in (102 mm) inner diameter; not included are
+alternator, fan, optional equipment and driven components. Coolant flows and heat rejection data based on coolants as 50% ethylene
+glycol/50% water. All data is subject to change without notice.
+
+Engine Speed          Standby Power  Prime Power               Continuous Power
+      RPM
+      1500            kW   HP        kW               HP       kW                HP
+      1800
+                      130  174       120              161      96                129
+
+                      145  194       132              177      TBD               TBD
+
+Engine Performance Data @ 1500 RPM                           Litre/hour
+
+OUTPUT POWER               FUEL CONSUMPTION           36.0
+
+%   kW                HP   g/kW.h    L/h                                         1500RPM
+
+                                                      30.0                   (FR92871 & FR92944)
+
+STANDBY POWER
+
+100 130               174  216       34               24.0
+
+PRIME POWER                                           18.0
+
+100 120               161  208       30
+
+75  90                121  207       23               12.0
+
+50  60                80   214       16               6.0
+
+25  30                40   252       9
+
+CONTINUOUS POWER                                      0.0
+                                                            0
+100 56                75   208       24                                  20      40       60      80  100         120  140
+
+                                                                                 Engine Power Output - kW
+
+Engine Performance Data @ 1800 RPM                           Litre/hour
+
+                                                      40.0
+
+OUTPUT POWER               FUEL CONSUMPTION                                      1800RPM
+
+%   kW                HP   g/kW.h    L/h              32.0               (FR92871 & FR92944)
+
+STANDBY POWER
+
+100 145               194  215       38               24.0
+
+PRIME POWER
+
+100 132               177  211       34               16.0
+
+75  99                133  212       25
+
+50  66                88   223       18               8.0
+
+25  33                44   264       11               0.0
+                                                            0
+CONTINUOUS POWER                                                             30       60          90         120       150
+
+TBD TBD               TBD  TBD       TBD                                         Engine Power Output - kW
+
+Curves shown above represent gross engine performance capabilities obtained and corrected in accordance with GB/T18297
+conditions of 100kPa (29.61 in. Hg) barometric pressure [80 m (263 ft.) altitude], 25°C (77°F) inlet air temperature, and 1 kPa (0.30
+in. Hg) water vapor pressure with No.0 diesel fuel. The engine may be operated without changing the fuel setting up to 2200 m (
+7218ft.) altitude.
+                                                                    FR9266-03 (Continued)                                 Page: 2
+
+GENERAL ENGINE DATA
+
+Approximate Engine Weight (wet)……………………………………………………-kg                                                       411
+
+Mass Moment of Inertia of Rotating Components (No Flywheel)…………………-kg·m2 0.25
+
+Center of Gravity from Front Face of Block…………………………………………-mm                                                391
+
+Center of Gravity above Crankshaft Centerline…………………………………… -mm                                              140
+
+Fire Order……………………………………………………………………………………………1-5-3-6-2-4
+
+ENGINE MOUNTING                                                                                              1356
+
+               Maximum (Static) Bending Moment at Rear Face of Block………………………-N.m
+
+EXHAUST SYSTEM
+
+Maximum Back Pressure………………………………………………………………-kPa                                                            10
+
+AIR INTAKE SYSTEM
+
+Maximum Intake Air Restriction with Heavy Duty Air Cleaner
+
+— Dirty Element……….…………………………………….…………………-kPa                                                                6
+
+— Clean Element……….…………………………….……………………… -kPa                                                                4
+
+Minimum Dirt Holding Capacity with Heavy Duty Air Cleaner……………………-g/cfm 53
+
+Maximum Temperature Rise from Ambient to the Inlet of the Turbocharger……-℃                                   17
+
+Recommended intake piping size (inner diameter)……………….……………… -mm                                             76
+
+CHARGE AIR COOLING SYSTEM
+
+Maximum Temp. Rise Between Engine Air Intake and Intake Manifold    -℃                                       25
+
+Maximum Air Pressure Drop from Turbo Air outlet to Intake Manifold
+
+— 1500RPM……………………………………………………………………-kPa                                                                      8.5
+
+— 1800RPM……….…………………………….………………………………-kPa                                                                    13.5
+
+Maximum Intake Manifold Temperature Differential (Ambient to IMT) (IMTD)…-℃                                  50
+
+Maximum Intake Manifold Temperature for engine protection (Warning Thresh-℃                                  93
+
+LUBRICATION SYSTEM                                                                                           207
+                                                                                                             345
+               Minimum Engine Oil Pressure for Engine Protection Devices:                                    121
+                                                                                                             14.2 - 12.3
+                             -Idle Speed…………………………………………………………………-kPa                                        16.4
+
+                             -Governed Speed…………………………………………………………-kPa                                       40
+               Maximum Oil Temperature……………….……………….………………………… -℃                                            40
+               Oil Capacity with OP 9006 Oil Pan : High - Low.…………..…..……………………-litre                        40
+               Minimum Required Lube System Capacity - Sump plus Filters…….……………-litre
+               Angularity of Standard Oil Pan: (Values stated are for intermittent operation only):
+
+                      — Front Down……………………………………………………………………- º
+                      — Front Up………………………………………………………………………- º
+                      — Side to Side……………………………………………………………………- º
+
+FUEL SYSTEM
+
+Type Injection System…………………………………………………………………………… BYC PB Direct Injection
+
+Maximum Restriction at Lift Pump………...…………………………………………-kPa                                                   13.6
+
+Maximum Allowable Head on Injector Return Line (Consisting of Friction Head and Static Head)
+
+                   ...…………………………………………………………………-kPa                                                          67.7
+
+Total Drain Flow (constant for all loads)…………..…………………………………-litre/hr 30
+
+COOLING SYSTEM                                                                                               10
+                                                                                                             35
+               Coolant Capacity - Engine Only………………………………………………………-litre                                     28
+               Maximum Coolant Friction Head External to Engine…-1800 rpm……………… -kPa                         14
+                                                                                                             82 - 95
+                                                                                       -1500 rpm……………… -kPa  69
+               Maximum Static Head of Coolant Above Engine Crank Centerline…………….…-m                         104 / 100
+               Standard Thermostat (Modulating) Range………………………………….………-℃
+               Minimum Pressure Cap……………………………………………………………… -kPa
+               Maximum Top Tank Temperature for Standby / Prime Power…………….....……-℃
+                                                                           FR9266-03 (Continued) Page: 3
+
+ELECTRICAL SYSTEM                                                                      12V        24V
+                                                                                       63         40
+               Cranking Motor (Heavy Duty, Positive Engagement)……………………-volt           0.00075    0.002
+               Battery Charging System, Negative Ground………………………………-ampere
+               Maximum Allowable Resistance of Cranking Circuit…………………… -ohm           800        400
+               Minimum Recommended Battery Capacity
+
+                    • Cold Soak @ 10 °F (-12 °C) and Above……………………………-0°F CCA
+
+Fuel Rating Option used for these Data: FR9266-03                STANDBY POWER              PRIME POWER
+
+Governed Engine Speed………………………………-rpm                            1800      1500             1800         1500
+Engine Idle Speed………………………………………-rpm
+Gross Engine Power Output……………………………-kW                          750 - 850 750 - 850   750 - 850 750 - 850
+Piston Speed.......…………………………………….…-m/s
+Friction Horsepower……………………………………-kW                             145       130              132          120
+Engine Water Flow to Engine:……………………..… -litre/sec.
+Intake Air Flow……………………………………………-litre/sec.                      7.2       6                7.2          6
+Exhaust Gas Flow………………………………………-litre/sec.
+Exhaust Gas Temperature…………………..…………-℃                           16.4      12.7             16.4         12.7
+Air to Fuel Ratio…………………………………………-air:fuel
+Radiated Heat to Ambient…………..…………………-kW                         2.4       2.0              2.4          2.0
+Heat Rejection to Coolant……………..………………-kW
+Heat Rejection to Exhaust……………..………………-kW                        142       120              135          114
+
+                                                                 401       328              369          295
+
+                                                                 570       540              540          500
+
+                                                                 21.0 : 1  20.0 : 1    22.5 : 1          21.5 : 1
+
+                                                                 20        18               18           16
+
+                                                                 71        66               63           59
+
+                                                                 112       94               96           82
+
+ALL DATA CERTIFIED WITHIN 5%
+
+TBD = To Be Decided  N/A = Not Applicable                        N.A. = Not Available
+
+All data is subject to change without notice, sorry for inform.
+Dongfeng Cummins Engine Co., Ltd.
+

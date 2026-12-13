@@ -1,0 +1,103 @@
+                                    HCI534FS/544FS
+
+                                               WIDNING 311
+
+CONTROL SYSTEM               SEPARATELY EXCITED BY P.M.G
+A.V.R
+VOLTAGE REGULATION           MX321   MX341
+SUSTAINED SHORT CIRCUIT
+                             ± 0.5%  ±1.0% With 4% ENGINE GOVERNING
+
+                             REFER TO SHORT CIRCUIT DECREMENT CURVES (page 7)
+
+CONTROL SYSTEM               SELF EXCITED
+A.V.R                           AS440
+VOLTAGE REGULATION              ± 1.0% With 4% ENGINE GOVERNING
+SUSTAINED SHORT CIRCUIT
+                             SERIES 4 CONTROL DOES NOT SUSTAIN A SHORT CIRCUIT CURRENT
+
+INSULAITON SYSTEM                                            CLASS H
+
+PROTECTION                                                   IP23
+
+RATED POWER FACTOR                                           0.8
+
+STATOR WINDING                                            DOUBLE LAYER LAP
+
+WINDING PITCH                                             TWO THIRDS
+
+WINDING LEADS                                                                         12
+STATOR WDG. RESISTANCE
+ROTOR WDG. RESISTANCE               0.0037 Ohms PER PHASE AT 22℃ SERIES STAR CONNECTED
+EXCITER STATOR RESISTANCE                           2.16 Ohms at 22℃
+EXCITER ROTOR RESISTANCE                             17 Ohms at 22℃
+R.F.I SUPPRESSION
+WAVEFORM DISTORTION                            0.092 Ohms PER PHASE AT 22℃
+MAXIMUN OVERSPEED
+                             BS EN 61000-6-2 & BS EN 61000-6-4,VDE 0875G,VDE 0875N. refer to factory for others
+
+                                 NO LOAD < 1.5%；NON-DISTORTING BALANCED LINEAR LOAD < 5.0%
+
+                                                                               2250 Rev/Min
+
+BEARING DRIVE END                                         BALL.6220 (ISO)
+
+BEARING NON-DRIVE END                                     BALL.6314 (ISO)
+
+                                     1 BEARING                                 2 BEARING
+
+WEIGHT COMP.GENERATOR                1685 Kg                                          1694 Kg
+
+WEIGHT WOUND STATOR                         805 Kg                                    805 Kg
+
+WEIGHT WOUND ROTOR                      684 Kg                                    655 Kg
+WR^2 INERTIA                         10.033 kgm2                               9.7551 kgm2
+
+SHIPPING WEIGHTS in a crate          1775 Kg                                          1780 Kg
+
+PACKING CRATE SIZE                   166X 87 X124 (cm)                         166X 87 X124 (cm)
+
+                                            50Hz                                        60Hz
+
+TELEPHONE INTERFERENCE                       THF < 2%                                   TIF < 50
+COOLING AIR                          1.035m3/sec 2202cfm                       1.312m3/sec 2780cfm
+
+VOLTAGE SERIES STAR          380/220 400/231 415/240 440/254 416/240 440/254 460/266 480/277
+
+VOLTAGE PARALLEL STAR        190/110 200/115 208/120 220/127 208/120 220/127 230/133 240/138
+
+VOLTAGE SERIES STAR          220/110 230/115 240/120 254/127 240/120 254/127 230/133 277/138
+
+KVA BASE RATING FOR REACTANCE 625 625 625 - 700 725 - 775
+VALUES
+
+Xd DIR.AXIS SYNCHRONOUS      2.705   2.444        2.267   -          3.159     2.928           -    2.630
+
+X'd DIR.AXIS TRANSIENT       0.149   0.131        0.121   -          0.152     0.140           -    0.122
+
+X"d DIR.AXIS SUB-TRANSIENT   0.103   0.093        0.084   -          0.104     0.094           -    0.085
+
+Xq QUAD.AXIS REACTABCE       2.257   2.043        1.894   -          2.523     2.339           -    2.095
+
+X"q QUAD.AXIS SUB-REACTABCE  0.233   0.215        0.196   -          0.294     0.271           -    0.244
+
+XL LEAKAGE REACTANCE         0.047   0.037        0.037   -          0.047     0.047           -    0.038
+
+X2 NEGATICE SEQUENCE         0.168   0.149        0.140   -          0.199     0.187           -    0.169
+
+X0 ZERO SEQUENCE             0.075   0.075        0.065   -          0.085     0.075           -    0.075
+
+REACTANCES ARE SATUREATED                   VALUES ARE PER UNIT AT RATING AND VOLTAGE INDICATED
+
+T'd TRANSIENT TIME CONST.                                    0.08 s
+
+T"d SUB-TRANS TIME CONST.                                    0.012 s
+
+T'do O.C.FIELD TIME CONST.                                   2.5 s
+
+Ta ARMATURE TIME CONST.                                      0.019 s
+
+SHORT CIRCUIT RATIO                                          1/Xd
+
+                                                    3
+

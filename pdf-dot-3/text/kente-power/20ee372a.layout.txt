@@ -1,0 +1,320 @@
+PI734ES - Winding 312
+ Technical Data Sheet
+           PI734ES
+
+SPECIFICATIONS & OPTIONS
+
+STANDARDS                                                            TERMINALS & TERMINAL BOX
+Stamford industrial generators meet the requirements of BS           Standard generators feature a main stator with 6 ends
+EN 60034 and the relevant sections of other national and             brought out to the terminals, which are mounted on the
+international standards such as BS5000, VDE 0530, NEMA               frame at the non-drive end of the generator. A sheet steel
+MG1-32, IEC60034, CSA C22.2-100, AS1359.                             terminal box contains the AVR and provides ample space
+Other standards and certifications can be considered on              for the customers' wiring and gland arrangements. It has
+request.                                                             removable panels for easy access.
+
+DESCRIPTION                                                          SHAFT & KEYS
+The STAMFORD PI range of synchronous ac generators are               All generator rotors are dynamically balanced to better than
+brushless with a rotating field. They are separately excited by      BS6861:Part 1 Grade 2.5 for minimum vibration in
+the STAMFORD Permanent Magnet Generator (PMG). This is               operation. Two bearing generators are balanced with a
+a shaft mounted, high frequency, pilot exciter which provides        half key.
+a constant supply of clean power via the Automatic Voltage
+Regulator (AVR) to the main exciter. The main exciter output         INSULATION/IMPREGNATION
+is fed to the main rotor, through a full wave bridge rectifier,      The insulation system is class 'H', and meets the
+protected by surge suppression.                                      requirements of UL1446.
+                                                                     All wound components are impregnated with materials and
+VOLTAGE REGULATORS                                                   processes designed specifically to provide the high build
+The PI range generators, complete with a PMG, are available          required for static windings and the high mechanical
+with one of two AVRs. Each AVR has soft start voltage build          strength required for rotating components.
+up and built in protection against sustained over-excitation,
+which will de-excite the generator after a minimum of 8              QUALITY ASSURANCE
+seconds.                                                             Generators are manufactured using production procedures
+Underspeed protection (UFRO) is also provided on both                having a quality assurance level to
+AVRs. The UFRO will reduce the generator output voltage              BS EN ISO 9001.
+proportional to the speed of the generator below a pre-
+settable level.                                                      NOTE ON REGULATION
+                                                                     The stated voltage regulation may not be maintained in the
+The MX341 AVR is two phase sensed with a voltage                     presence of certain radio transmitted signals. Any change
+                                                                     in performance will fall within the limits of Criteria 'B' of EN
+regulation of ± 1 %. (see the note on regulation).                   61000-6-2:2001. At no time will the steady-state voltage
+                                                                     regulation exceed 2%.
+The MX321 AVR is 3 phase rms sensed with a voltage
+regulation of 0.5% rms (see the note on regulation). The             DE RATES
+UFRO circuit has adjustable slope and dwell for controlled           All values tabulated on page 8 are subject to the following
+recovery from step loads. An over voltage protection circuit         reductions
+will shutdown the output device of the AVR, it can also trip an
+optional excitation circuit breaker if required. As an option,       5% when air inlet filters are fitted.
+short circuit current limiting is available with the addition of     10% when IP44 Filters are fitted.
+current transformers.                                                3% for every 500 metres by which the operating altitude
+                                                                     exceeds 1000 metres above mean sea level.
+Both the MX341 and the MX321 need a generator mounted
+current transformer to provide quadrature droop                      3% for every 5°C by which the operational ambient
+characteristics for load sharing during parallel operation.          temperature exceeds 40°C.
+Provision is also made for the connection of the STAMFORD
+power factor controller, for embedded applications, and a            Note: Requirement for operating in an ambient temperature
+remote voltage trimmer.
+                                                                     exceeding 60°C must be referred to the factory.
+WINDINGS & ELECTRICAL PERFORMANCE
+All generator stators are wound to 2/3 pitch. This eliminates        Note: Continuous development of our products entitles us to
+triplen (3rd, 9th, 15th ) harmonics on the voltage waveform          change specification details without notice, therefore they must not
+and is found to be the optimum design for trouble-free supply        be regarded as binding.
+of non-linear loads. The 2/3 pitch design avoids excessive
+neutral currents sometimes seen with higher winding pitches.         Front cover drawing is typical of the product range.
+A fully connected damper winding reduces oscillations during
+paralleling. This winding, with the 2/3 pitch and carefully
+selected pole and tooth designs, ensures very low levels of
+voltage waveform distortion.
+
+                                                                  2
+                                                   PI734ES
+
+                                             WINDING 312
+
+CONTROL SYSTEM                 SEPARATELY EXCITED BY P.M.G.
+A.V.R.
+VOLTAGE REGULATION             MX341         MX321
+SUSTAINED SHORT CIRCUIT
+                                      ± 1 %  ± 0.5 % With 4% ENGINE GOVERNING
+
+                               REFER TO SHORT CIRCUIT DECREMENT CURVES (page 7)
+
+INSULATION SYSTEM                                                  CLASS H
+
+PROTECTION                                                               IP23
+
+RATED POWER FACTOR                                                          0.8
+
+STATOR WINDING                                                     DOUBLE LAYER LAP
+
+WINDING PITCH                                                      TWO THIRDS
+
+WINDING LEADS                                                               6
+
+MAIN STATOR RESISTANCE                             0.0010 Ohms PER PHASE AT 22°C STAR CONNECTED
+
+MAIN ROTOR RESISTANCE                                              2.17 Ohms at 22°C
+
+EXCITER STATOR RESISTANCE                                          17.5 Ohms at 22°C
+
+EXCITER ROTOR RESISTANCE                                       0.063 Ohms PER PHASE AT 22°C
+
+R.F.I. SUPPRESSION                    BS EN 61000-6-2 & BS EN 61000-6-4,VDE 0875G, VDE 0875N. refer to factory for others
+
+WAVEFORM DISTORTION                          NO LOAD < 1.5% NON-DISTORTING BALANCED LINEAR LOAD < 5.0%
+
+MAXIMUM OVERSPEED                                                  2250 Rev/Min
+
+BEARING DRIVE END                                                  BALL. 6228 C3
+
+BEARING NON-DRIVE END                                              BALL. 6319 C3
+
+                                             1 BEARING                                       2 BEARING
+
+WEIGHT COMP. GENERATOR                             3556 kg                                   3506 kg
+
+WEIGHT WOUND STATOR                                1747 kg                                   1747 kg
+
+WEIGHT WOUND ROTOR                             1494 kg                                          1432 kg
+WR² INERTIA                                  45.49 kgm2                                      44.4891 kgm2
+
+SHIPPING WEIGHTS in a crate                        3629kg                                          3575kg
+
+PACKING CRATE SIZE                           216 x 105 x 154(cm)                          216 x 105 x 154(cm)
+
+                                                    50 Hz                                          60 Hz
+
+TELEPHONE INTERFERENCE                       THF<2%                                                TIF<50
+
+COOLING AIR                                  2.69 m³/sec 5700 cfm                         3.45 m³/sec 7300 cfm
+
+VOLTAGE STAR                   380/220       400/231  415/240      440/254       416/240  440/254         460/266  480/277
+kVA BASE RATING FOR REACTANCE    1730          1775     1775         1740          1940     2070            2115     2155
+VALUES                           2.98          2.76     2.57         2.24          3.60     3.22            3.21     3.27
+Xd DIR. AXIS SYNCHRONOUS
+
+X'd DIR. AXIS TRANSIENT               0.19   0.17           0.15   0.13          0.22        0.19          0.19    0.20
+
+X''d DIR. AXIS SUBTRANSIENT           0.13   0.12           0.11   0.10          0.16        0.14          0.14    0.15
+
+Xq QUAD. AXIS REACTANCE               1.91   1.77           1.65   1.44          2.32        2.07          2.06    2.10
+
+X''q QUAD. AXIS SUBTRANSIENT          0.27   0.25           0.23   0.20          0.33        0.29          0.29    0.30
+
+XL LEAKAGE REACTANCE                  0.04   0.04           0.03   0.03          0.04        0.03          0.03    0.03
+X2 NEGATIVE SEQUENCE
+X0 ZERO SEQUENCE                      0.19   0.17           0.16   0.14          0.23        0.20          0.20    0.20
+
+                                      0.02   0.02           0.02   0.01          0.03        0.03          0.03    0.03
+
+            REACTANCES ARE SATURATED                  VALUES ARE PER UNIT AT RATING AND VOLTAGE INDICATED
+T'd TRANSIENT TIME CONST.                                                            0.149s
+T''d SUB-TRANSTIME CONST.                                                             0.02s
+T'do O.C. FIELD TIME CONST.                                                           2.46s
+Ta ARMATURE TIME CONST.                                                               0.02s
+SHORT CIRCUIT RATIO                                                                    1/Xd
+
+                                                            3
+50                  PI734ES
+Hz
+                     Winding 312
+
+    THREE PHASE EFFICIENCY CURVES
+
+    4
+60                  PI734ES
+Hz
+                     Winding 312
+
+    THREE PHASE EFFICIENCY CURVES
+
+    5
+                                                           PI734ES
+
+                                                             Winding 312
+
+                                             Locked Rotor Motor Starting Curve
+
+                                    50                            346V           380V  400V 415V 440V
+
+                                30 Hz
+
+                                25
+
+.
+
+                                20
+
+PER CENT TRANSIENT VOLTAGE DIP  15
+
+                                10
+
+                                5
+
+                                0
+
+                                    0   500  1000  1500  2000     2500     3000        3500  4000       4500
+
+                                                         LOCKED ROTOR kVA
+
+                                    60                   380V              416V  440V        460V 480V
+
+                                30 Hz
+
+                                25
+
+.
+
+                                20
+
+PER CENT TRANSIENT VOLTAGE DIP  15
+
+                                10
+
+                                5
+
+                                0
+
+                                    0   500  1000 1500 2000 2500 3000 3500 4000 4500 5000
+
+                                                         LOCKED ROTOR kVA
+
+                                                               6
+                                                      PI734ES
+
+Three-phase Short Circuit Decrement Curve. No-load Excitation at Rated Speed
+                                 Based on star (wye) connection.
+
+50       100000
+Hz
+
+                                                                                            SYMMETRICAL
+                                                                                            ASYMMETRICAL
+
+         CURRENT (Am ps)  10000
+
+                          1000
+
+                          0.001               0.01               0.1           1                          10
+
+                                                              TIME (secs)
+
+         Sustained Short Circuit = 6,150 Amps
+
+60       100000
+Hz
+
+                                                                                            SYMMETRICAL
+                                                                                            ASYMMETRICAL
+
+         CURRENT (Am ps)  10000
+
+                          1000
+
+                          0.001               0.01            0.1              1                          10
+                                                      TIME (secs)
+
+         Sustained Short Circuit = 7,300 Amps
+
+Note 1                                                Note 2
+
+The following multiplication factors should be        The following multiplication factor should be used to convert the
+
+used to adjust the values from curve between          values calculated in accordance with NOTE 1 to those applicable to
+
+time 0.001 seconds and the minimum current            the various types of short circuit :
+
+point in respect of nominal operating voltage :
+
+        50Hz                            60Hz                                                3-phase 2-phase L-L   1-phase L-N
+                                                                                                                      x 1.30
+Voltage                   Factor  Voltage     Factor  Instantaneous                         x 1.00        x 0.87      x 3.20
+                                                                                                                      x 2.50
+380v                      x 1.00  416v        x 1.00  Minimum                               x 1.00        x 1.80      2 sec.
+
+400v                      x 1.05  440v        x 1.06  Sustained                             x 1.00        x 1.50
+
+415v                      x 1.09  460v        x 1.10  Max. sustained duration               10 sec.       5 sec.
+
+440v                      x 1.16  480v        x 1.15                       All other times are unchanged
+
+The sustained current value is constant irrespective  Note 3
+                                                      Curves are drawn for Star (Wye) connected machines.
+of voltage level
+
+                                                      7
+                                 PI734ES
+
+                     Winding 312 / 0.8 Power Factor
+
+                                    RATINGS
+
+          Frequency        50Hz                                60Hz
+Class - Temp Rise
+                     Cont. H - 125/40°C                   Cont. H - 125/40°C
+
+Star (V) 380 400 415 440                             416 440 460 480
+                                                     1940 2070 2115 2155
+            kVA 1730 1775 1775 1740                  1656 1768 1804 1840
+              kW 1384 1420 1420 1392                 95.8 95.9 95.9 95.9
+Efficiency (%) 95.9 95.9 96.1 96.2                   1729 1844 1881 1919
+      kW Input 1443 1481 1478 1447
+
+                                         DIMENSIONS
+
+                                         8
+                                Head Office Address:
+
+                      Barnack Road, Stamford
+                       Lincolnshire, PE9 2NB
+
+                           United Kingdom
+                     Tel: +44 (0) 1780 484000
+                     Fax: +44 (0) 1780 484100
+          www.cumminsgeneratortechnologies.com
+
+       Copyright 2010, Cummins Generator Technologies Ltd, All Rights Reserved
+Stamford and AvK are registered trade marks of Cummins Generator Technologies Ltd
+
+      Cummins and the Cummins logo are registered trade marks of Cummins Inc.
+
+                                                                                                                  PI7ES-312-TD-EN-A
+

@@ -1,0 +1,147 @@
+| Engine Model | Curve No.
+Date
+| CHONGQING CUMMINS ENGINE | QSNT-G | FR11390 | 2014.09
+| PERFORMANCE CURVE | CPL Code Data Sheet
+Emission Level
+| 4691 | stage 3
+| Displacement: | 14L | [855 in.3]
+| Cylinders: | 6
+Fuel System: PT
+| Bore: | 140mm | [5.50 in.]
+| Speed: | 1500r/min | Cfg. Number: D093677GX03
+| Stroke: | 152mm | [6.00in.]
+| Aspiration: | Turbocharged and Charged Air Cooled
+| Standby Power | Prime
+| Power | Continuous Power
+| kW | HP
+| kW | HP
+| kW | HP
+| 392 | 525 | 358 | 480 | 291 | 390
+| Engine | Output
+Power (HP)
+| 0 | 100 | 200 | 300 | 400
+100
+80
+g/h)
+(k
+| tion | 60
+sump
+| Con | 40
+Fuel
+20
+0
+| 0 | 75 | 149 | 224 | 298 | 373 | 447
+| Engine | Output
+| Power | (kW) 1500r/min
+| Output | Power
+Fuel
+Consumption
+| HP | kW
+kg/h
+| Standby100% | 525 | 392 | 81.3
+| Prime100% | 480 | 358 | 70.5
+| 75% | 360 | 269 | 52.3
+| 50% | 240 | 179 | 35.8
+| 25% | 120 | 90 | 20.0
+| 10% | 48 | 36 | 10.9
+| Cont.100% | 390 | 291 | 56.9
+All data is based on :
+--Engine Operating with fuel system, water pump, lubricating oil pump, air cleaner and exhaust silencer; not
+included are battery charging alternator, fan, optional equipment and driven components.
+--Engine operating with fuel corresponding to grade No.2-D per ASTM D975.
+--ISO 3046, Part1, Standard Reference Conditions of : Barometric Pressure:100kPa(29.5in.Hg); Air Temperature:
+25°C (77°F) ; Relative Humidity: 30% .
+Tolerance is certified within 5%.
+CHIEF ENGINERR：
+Chongqing Cummins Engine Co. Ltd.
+Engine Data Sheet
+| MODEL: QSNT-G | DATA SHEET: FR11390
+| CONFIGURATION NO.: D093677GX03 | PERFORMANCE CURVE:
+| CPL NUMBER: 4691 | INSTALLATION DIAGRAM:
+| PRIME POWER 358kW(480HP)/1500r/min@50Hz | DATE: 2016.6.27
+STANDBY POWER: 392kW(525HP)/1500r/min@50HzEMISSION LEVEL: stage 3
+GENERAL ENGINE DATA
+Type……………………………………………………………………………6…-C…yli…nder;In-line;4-Cycle
+Aspiration ………………………………………………………T…ur…bocharged and Charge Air Cooled
+Bore x Stroke - in.×in. (mm×mm)………………………………………………5….5…×6……( 1…4…0 × 152 )
+Displacement - in.3(L)………………………………………………………………8…55…………( 14 )
+Compression Ratio …………………………………………………………………16….3…:1………
+Firing Order ………………………………………………………………………1-…5-…3-6…-2…-4……
+Dry Weight
+--Including Flywheel and Generator
+Excluding other Electrial Component - lb. (kg)………………………………3…2…19………(…14…60…)……………………
+Wet Weight
+--Engine Only - lb. (kg)……………………………………………………………3…33…0 ………( 1510 )
+Moment of Inertia of Rotating Components
+- With FW2141 flywheel - lb.·ft.2 (kg·m2)…………………………………………62….4…… ( 4.99 )
+| Center of Gravity from Front Face of Block - in.(mm) …………………………1…7.7 | ( 575.7 )
+Center of Gravity Above Crankshaft Centerline - in.(mm) ………………………7.…5 ………(…164.6 )
+ENGINE MOUNTING
+| Maximum Allowable Bending Moment at Rear Face of Block - lb.·ft. (N·m)……………1…00…0… | ( 1356 )
+EXHAUST SYSTEM
+Maximum Allowable Back Pressure - in.Hg (kPa)………………………………3….0…………(…10 )
+AIR INDUCTION SYSTEM
+Maximum Allowable Intake Air Restriction - in. H2O (kPa)
+| --with Dirty Filter Element……………………………………………………… 25 | (6.2)
+--with Heavy Duty Air Cleaner and Clean Filter Element………………………1…5 …………(3….7…) …………
+COOLING SYSTEM
+Coolant Capacity - Engine Only - U.S. gal (L)……………………………………3.…4 ..………(…21…)…
+- With Radiator - U.S. gal (L)…………………………………N…/A……………
+Maximum Coolant Friction Head External to Engin-PeSI (kPa)……………………5……………(3…4)……
+Maximum Static Head of Coolant Above Engine Crank Centerline -ft. (m) ………………46……… ( 14.0 )
+Standard Thermostat (Modulating) Range - °F (°C) …………………………18…0…- 2…0…2 …(…82…- 94 )
+Minimum Allowable Pressure Cap -PSI (kPa)……………………………………7……………( …69…) …………
+Maximum Top Tank Temperature -for Standby/Prime °F (°C)………………2…20…/2…12……(1…04…/1…00…) ………………
+LUBRICATION SYSTEM
+Oil Pressure @ Idle Speed - PSI (kPa)……………………………………………1…5 …………( 1…03 )
+@ Governed Speed - PSI (kPa)……………………………………3…0-…50……(…24…1-345 )
+Maximum Allowable Oil Temperature - °F (°C)…………………………………2…50…………(…121 )
+Oil Pan Capacity with OP2152 - Low / High - U.S. gal. (L)………………………7 …/ 9……(…2…8.4…/3…6.0…)………
+Total System Capacity(with LF9009 Combine Filter) - U.S. gal. (L)……………9.…7 ………(…3…8.6…)…………………………
+Angularity of OP2152 OIL PAN
+Rear Down……………………………………………38…° ………………………………
+Front Down……………………………………………38…° ………………………………
+Exhaust Side Down…………………………………3…8°…………………………………………
+Fuel Pump Side Down………………………………38…° …………………………………………
+FUEL SYSTEM
+| Type Injection System………………………………………………………………… | CELECT
+Maximum Allowable Restriction to Fuel Pump
+-- With Clean Fuel Filter - in.Hg (kPa)……………………………………………4….0………(…1…3.5 )
+-- With Dirty Fuel Filter - in.Hg (kPa)………………………………………………8.0…………(…27….1…)
+Maximum Allowable Head on Injector Return Line
+-- With Check Valve - in.Hg (kPa)…………………………………………………6.…5 ………(…22….0 )
+-- Maximum fuel inlet temperature -°F (°C)……………………………………1…60….0…………(7…1)…………
+ELECTRICAL SYSTEM
+Standard Cranking Motor (Heavy Duty , Positive Engagement） - volt…………24…………………..……………
+Standard Battery Charging System , Negative Ground - ampere………………3…5 ………………………………
+Maximum Allowable Resistance of Cranking Circuit - ohm……………………0….00…2………………………………………
+Minimum Battery Capacity-cold soak at -18deg C (0 deg F) or above
+--Engine only-cold cranking ampress: (CCA)…………...………………………9…00….………………………………………
+--Engine only-reserve capacity: (RC)…………...…………………………….…3…20…………………………………………
+CRANKING SYSTEM (Cold Starting Capablity)
+-- Minimum Cranking Speed for Unaided Cold Start -r/min……………………15…0…...……………………………………
+PERFORMANCE DATA
+All data is based on :
+--Engine Operating with fuel system,water pump,lubricating oil pump,air cleaner and exhaust
+silencer;not included are battery charging alternator,fan and driven components.
+--Engine operating with fuel corresponding to grade No.2-D per ASTM D975.
+--ISO 3046, Part1, Standard Reference Conditions of : Barometric
+Pressure:100kPa(29.5in.Hg); Air Temperature: 25°C (77°F) ; Relative Humidity: 30% .
+Steady State Stability Band at any Constant Load -%…………………………+…/-0….2…5 ………………………………………
+| Standby Power | Prime Power
+Governed Engine Speed -rpm ………………………………1…50…0………………………15…00………
+Engine Idle Speed -rpm ……………………………………7…00…-8…00……………………70…0-…800
+| Gross Engine Power Output - kW …………………………… 392 | 358
+Engine Water Flow - L/s …………………………………………5 …………………………5…
+Engine Data with Dry Type Exhaust Manifold
+| Intake Air Flow - L/s ……………………………………… | 499 | 430
+| Exhaust Gas Temperature - °C……………………………………51…8 ……………… | 510
+| Exhaust Gas Flow - kg/h……………………………………………22…0…5 …… | 1899
+| Heat Rejection to Ambient - kW……………………………………20…… | 18
+| Heat Rejection to Coolant - kW……………………………………11…4 | 127
+| Heat Rejection to Exhaust - kW…………………………………3…2…4 | 293
+Engine Model: QSNT-G
+Data Sheet: FR11390
+Date: 2016.6.27
+CHONGQING CUMMINS ENGINE CO. LTD.CHONGQING, CHINA, 400031
+Change Log

@@ -1,0 +1,367 @@
+Dongfeng Cummins
+Technical Operations
+
+                Engine Model：6ZTAA13-G2
+             Curve and Datasheet：FR20349
+
+                                                                                                   Rev00 2012.6
+                  Generator Engine Performance Data       Engine Model Curve Number CPL Code
+
+                  Dongfeng Cummins Engine Co.,Ltd         6ZTAA13-G2                               FR20349  3715
+                  Xiangfan, Hubei Province, China
+Compression Ratio: 17:1                              Engine Configuration: D0C3006GX03
+Cylinders: 6                                              Fuel System: BYC PD/GAC
+                  Bore: 130 mm                            Aspiration: Turbocharged & Charge Air Cooled
+                  Stroke: 163 mm                     Governor Regulation: ≤3%
+Displacement: 13.0 L                                Emission Certification: MEP STAGE II
+
+Engine Ratings*:  Standby Power                      bhp  Prime Power                                   Continuous Power
+                  bhp                kWm                               kWm                         bhp      kWm
+ Engine Speed     557                415             523               390                         470      350
+     r/min        557                415             523               390                         470      350
+     1500
+     1800
+
+* All ratings refer to AEB26.02.
+
+Engine Fuel Consumption @1500 r/min                                                 1500 r/min
+OUTPUT POWER                      FUEL CONSUMPTION
+                                                              l/h
+% bhp kWm Ib/bhp.h g/kWm.h gal/h l/h
+                                                          140
+Standby Power                                             120          90           180 270 360 450
+  100 557 415 0.319 194 363 95.8                          100
+
+Prime Power                                                80
+  100 523 390 0.316 192 338 89.1                           60
+  75 393 293 0.308 187 247 65.1                            40
+  50 262 195 0.306 186 164 43.2                            20
+  25 131 98 0.334 203 89 23.6
+                                                             0
+Continuous Power
+  100 470 350 0.311 189 298 78.8                                 0
+
+                                                                                                   kWm
+
+Engine Fuel Consumption @1800 r/min                                                 1800 r/min
+OUTPUT POWER                      FUEL CONSUMPTION
+                                                              l/h
+% bhp kWm Ib/bhp.h g/kWm.h gal/h l/h
+                                                          150
+Standby Power                             391 103.3       130          90           180 270 360 450
+  100 557 415 0.344 209                   362 95.6        110
+                                          260 68.6
+Prime Power                               172 45.3         90
+  100 523 390 0.339 206                   97 25.7          70
+  75 393 293 0.324 197                    316 83.3         50
+  50 262 195 0.321 195                                     30
+  25 131 98 0.363 221                                      10
+
+Continuous Power                                                 0
+  100 470 350 0.329 200
+                                                                                                   kWm
+
+Curves shown above represent gross engine performance capabilities obtained and corrected in accordance with GB/T18297
+
+conditions of 29.61 in Hg (100 kPa) barometric pressure [263 ft (80 m) altitude], 77 deg F (25 deg C) inlet air temperature, and
+
+                                  0.30 in Hg (1 kPa) water vapor pressure with No. 2 diesel fuel.
+
+All data obtained is based on the engine operating, under the test conditions of 14.9 in H2O (3.7kPa) inlet air restriction and
+
+2.95 in Hg (10 kPa) exhaust restriction,not included are alternator, fan, optional equipment and driven components.
+
+                                  The engine may be operated up to4500 m altitude.                                        1
+                            Generator Engine Performance Data         Engine Model Curve Number CPL Code
+
+                              Dongfeng Cummins Engine Co.,Ltd         6ZTAA13-G2  FR20349                      3715
+                                Xiangfan, Hubei Province, China
+                                                                              Power Derate Curves @1800 r/min
+                      Power Derate Curves @1500 r/min
+                                                                                       Standby Power
+                               Standby Power
+) 40%                                                            ) 50%
+(%35%                      1000 2000 3000 4000 5000              (%45%
+er                                                               er 40%
+  w30%                                   Altitude(m)             ow35%
+  o                                                              P 30%
+  P 25%                                                          ted 25%
+  ted 20%                                                        Ra 20%
+  afR15%                                                         of 15%
+                                                                 ate 10%
+   oat        10%                                                er 5%
+   e                                                             D 0%
+      er 5%
+      D 0%
+
+                   0                                                       0  1000 2000 3000 4000 5000
+
+                                                                                  Altitude(m)
+
+      ) 40%                  Prime Power                           ) 45%             Prime Power
+      (%35%                                                        (%40%
+      er              1000 2000 3000 4000 5000                     er 35%     1000 2000 3000 4000 5000
+        w30%                                                       ow30%
+        o                            Altitude(m)                   P                         Altitude(m)
+        P 25%                                                      ed 25%
+        ted 20%
+        a                                                        at 20%
+         fR15%                                                     fR15%
+         o                                                         o
+         eat  10%                                                  te 10%
+
+      er 5%                                                      ra   5%
+      D 0%                                                       D 0%e
+
+                   0                                                       0
+
+   ) 30%                  Continuous Power                       ) 35%             Continuous Power
+   (%                                                            r(%30%
+   r 25%              1000 2000 3000 4000 5000                   e            1000 2000 3000 4000 5000
+   e                                                             ow25%
+   ow20%                             Altitude(m)                 P                           Altitude(m)
+   P                                                             d 20%
+   ted 15%                                                       te
+   a                                                             a 15%
+   fR10%                                                         R
+   o                                                             of 10%
+   ate 5%                                                        te
+   er                                                            ra 5%
+   D 0%                                                          e
+                                                                 D 0%
+            0
+                                                                          0
+
+                      Engine tested under the ISA conditions of 50 deg C charge temperature, 3.7kPa inlet air restriction  2
+
+                      and 10 kPa exhaust restriction.
+          Generator Engine Performance Data               Engine Model              Curve Number    CPL Code
+                                                          6ZTAA13-G2                  FR20349         3715
+            Dongfeng Cummins Engine Co.,Ltd
+              Xiangfan, Hubei Province, China                       Four cycle; Inline; 6 Cylinder
+
+GENERAL ENGINE DATA                                                 Turbocharged Charge Air Cooled
+
+Type:                                                                               17:1
+Aspiration:
+Compression Ratio:                                                                  1-5-3-6-2-4
+Fire Order:
+Bore x Stroke:                                                          - mm 130 x 163
+Displacement:
+Low Idle Speed:                                                         - L         13.0
+Maximum altitude for continuous operation:
+Approximate Engine Weight - Dry:                                        - r/min 800 -1000
+Approximate Engine Weight - Wet:
+Center of Gravity from front face of block:                             - m         4500
+Center of Gravity above crankshaft centerline:
+Rotation inertia of Complete Engine (without flywheel):   .             - kg 1200
+
+                                                                        - kg 1265                   ...  .. ..
+
+                                                                        - mm 519
+
+                                                                        - mm 201
+                                                                        - kg.m2 1.48
+
+ENGINE MOUNTING                                                         - N.m       1356
+                                                                        - N.m       21
+Maximum static mounting surface bending moment                          - kg        1500
+Rear face of block:
+Maximum static bending moment of FAN:
+Maximum allowable weight on Engine Support:
+
+AIR INDUCTION SYSTEM
+
+Whole air intake pipe size (recommendatory):                            - mm 200
+
+Charge air cooler pipe size normally acceptable (recommendatory):       - mm 110
+
+Maximum temperature rise between ambient air and engine air inlet:      - ℃ 11.1
+Maximum Temp. Rise Between Engine Air Intake and Intake Manifold:       - ℃ 30
+
+Maximum Intake Manifold Temperature (unable to result in power loss at sea level):
+
+Maximum Intake Manifold Temperature :                                   - ℃ 60*
+                                                                        - ℃ 85
+
+Maximum intake air restriction (heavy duty air cleaner):
+
+clean filter:                                                           - kPa 3.2
+
+dirty filter:                                                           - kPa 6.2
+
+Maximum allowable pressure drop across charge air cooler and OEM CAC
+
+piping (CACDP):                                                         - kPa 13
+
+EXHAUST SYSTEM                                                          - kPa 13
+                                                                        - N.m 27
+Max. back pressure imposed by complete exhaust system:                  - mm 130
+Maximum allowable static bending moment at exhaust outlet flange:
+Exhaust pipe size normally acceptable (recommendatory):
+
+*When excess the temperature.the durablity/reliability/performance of the engine maybe impaired.
+                                                                                                                                                       3
+Generator Engine Performance Data                           Engine Model      Curve Number             CPL Code
+                                                            6ZTAA13-G2          FR20349                  3715
+ Dongfeng Cummins Engine Co.,Ltd
+  Xiangfan, Hubei Province, China
+
+LUBRICATION SYSTEM                                                            - kPa    82.7
+                                                                              - kPa    207 - 276
+Oil pressure @ idle - minimum:                                                - L      45.42
+Typical oil pressure range - warm engine:                                     - L/min  7.57
+Total system capacity (standard pan):
+Maximum lube oil flow to all accessories:
+
+COOLING SYSTEM                                                                - L      23.1
+
+Coolant Capacity (Engine Only):                                               - ℃ 82
+Engine coolant circuit thermostat opening temperature:                        - ℃ 94
+Engine coolant circuit thermostat fully open temperature:                     - ℃ 102
+Maximum coolant temperature - engine out:                                     - ℃ 71
+Minimum operating block coolant temperature:
+Maximum coolant pressure(exclusive of pressure cap; closed thermostat         - kPa 407
+at maximum no load speed):
+Minimum pressure cap rating at sea level:                                     - kPa 103
+Maximum Coolant Friction Head External to Engine:
+Maximum deaeration time:                                                      - kPa 75
+Minimum fill rate (low level alarm required for most engines):
+Maximum coolant expansion space (% total system capacity):                    - min 25
+Minimum coolant expansion space (% total system capacity):
+                                                                              - L/min 19
+
+                                                                              - %      10
+
+                                                                              - %      6
+
+FUEL SYSTEM                                                                   - kPa 20.3
+
+Maximum allowable restriction @ OEM point with maximum fuel flow:             - kPa 33.9
+Maximum fuel drain restriction (total head) before (or without) check valve:
+Minimum fuel tank venting requirement:                                        - L/s 0.2
+Maximum fuel inlet temperature:
+Maximum design fuel flow:                                                     - ℃ 71
+
+                                                                              - kg/h 162
+
+ELECTRICAL SYSTEM                                                             - V      24
+
+System voltage:                                                               - CCA 900
+Minimum battery capacity-cold soak at -18 C (0 F) or above                    - min 270
+
+  Engine only cold cranking amperes:
+  Engine only reserve capacity:
+
+COLD START CAPABILITY                                                          - ℃ -15
+                                                                               - ℃ -35
+Minimum ambient temperature for unaided cold start:
+Minimum ambient temperature for aided cold start (Intake Air Heater):           1500 r/min 1800 r/min
+                                                                       - g/kW.h 5.700 4.919
+Exhaust Emissions Data                                                 - g/kW.h 0.252 0.350
+                                                                       - g/kW.h 0.717 0.711
+Gaseous Emissions per GB 20891-2007：                                   - g/kW.h 0.172 0.192
+
+  - Weight-Specific Nox:
+  - Weight-Specific HC:
+  - Weight-Specific CO:
+  - Weight-Specific Particulates:
+
+                                                                                                       4
+Generator Engine Performance Data                        Engine Model         Curve Number           CPL Code
+                                                         6ZTAA13-G2             FR20349                3715
+ Dongfeng Cummins Engine Co.,Ltd
+  Xiangfan, Hubei Province, China
+
+Performance Data
+
+All data is based on:  Engine operating with fuel system, water pump, lubricating oil pump and air
+
+                       cleaner; not included are alternator, fan, and optional equipment and driven
+
+                       components.
+
+                       • GB18297 Engine test code - Performance
+
+Test Condition:        • Barometric Pressure : 100 kPa (29.53 in Hg)
+
+                       • Air Temperature: 25 °C (77 °F)
+
+                       • Altitude: 80 m (263 ft)
+
+                       • Relative Humidity: 50%
+
+Steady State Stability Band at any constant load (+/-):                   5%
+
+                                    r/min                Standby Power        Prime Power
+                                    kWm
+Engine Speed                        N.m                  1500 1800            1500 1800
+Gross Engine PowerOutput            kPa
+Torque:                             m/s                  415          415     390   390
+Brake Mean EffectivePressure        kW
+Piston Speed                        L/min                2642 2202            2483 2069
+Friction Horsepower                 kg/h
+Coolant Flow                                             2554 2128            2400 2000
+Fuel Consumption
+                                                         8.15         9.78    8.15  9.78
+
+                                                         31           45      31    45
+
+                                                         366          438     366   438
+
+                                                         80.5         86.7    74.9  80.3
+
+Engine Data                         m3/min               29.2         39.0    33.1  38.2
+Intake Air Flow                     ℃
+Exhaust Gas Temp - DryStack         kg/min.              668          646     641   607
+Exhaust Gas Flow                    kW
+Air to Fuel ratio                   kW                   30.6         40.4    34.3  39.5
+Heat Rejection to Ambient           kW
+Heat Rejection to JacketCoolant     kW                   24.3         25.1    25.0  26.3
+Heat Rejection to Exhaust
+Heat Rejection to Fuel*                                  67           67      63    63
+
+                                                         166          167     158   158
+
+                                                         359          359     337   337
+
+                                                         5             5      5     5
+
+ATA CAC                             kW                   92           107     84    106
+Heat Rejection to Aftercooler       kPa
+TurbochargerCompressor Outlet       kg/min.              283          271     266   260
+Charge Air Flow                     ℃
+TurbochargerCompressor Outlet                            34.5         39.0    33.1  38.2
+
+                                                         212          214     209   209
+
+*This is the maxiumum heat rejection, not specified to the load listed.
+
+TBD = To Be Decided
+N/A = Not Applicable
+
+All data is subject to change without notice, sorry for inform.
+Dongfeng Cummins Engine Co., Ltd.
+
+                                                                                                     5
+Generator Engine Performance Data  Engine Model  Curve Number  CPL Code
+                                   6ZTAA13-G2      FR20349       3715
+ Dongfeng Cummins Engine Co.,Ltd
+  Xiangfan, Hubei Province, China
+
+                                                               6
+Generator Engine Performance Data       Engine Model  Curve Number  CPL Code
+                                        6ZTAA13-G2      FR20349       3715
+ Dongfeng Cummins Engine Co.,Ltd
+  Xiangfan, Hubei Province, China
+
+Dongfeng Cummins Engine Co.,Ltd
+Automobile Industry Development Zone, Xiangfan, Hubei Province
+
+China 441004
+
+Tel: 86-710-3399100
+Fax: 86-710-3392893
+
+                                   End                              7
+
