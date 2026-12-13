@@ -4097,6 +4097,9 @@
   const WINCO_NAME = /^(?:DR|DE|RP|GRP|PSS|W|WL|EC|DP)\d+[A-Z0-9]*(?:-(?:XX|\d\d))?(?:\/[A-Z0-9])?$/;
   const WINCO_CODE = { "03": ["120/240 1"], "04": ["120/208 3"], 17: ["120/240 3", "132/230 3"], 18: ["277/480 3"], 21: ["346/600 3"] };
   const WINCO_PAGE_SETS = { "EC22000VE-03/B": ["EC22000VE-04/B", "EC22000VE-17/B", "EC22000VE-18/B"] };
+  // Three alternators Winco writes on a diesel sheet whose code is also on gas sets (winco n1040 / n1060, rise-power n122): the fuel is the
+  // set's, not the alternator's, so the ALTERNATOR record of these sheets says none (as FUEL_A_SKIP); the engine record of the same set keeps "diesel".
+  const WINCO_ALT_NO_FUEL = { 1056: "UCI224F1L", 1057: "UCI274F", 1058: "UCDI274K" };
   const WINCO_RATING = /^(?:(?:SWITCHABLE|DEDICATED) )?(?:(\d*[A-Z]*\d*PTO\S*-\d+) )?(\d{3}\/\d{3})V? ([13])-?PH(?: \d+-LEAD)?(\(1\))?(?: ([01]\.\d))? (\d{1,3},\d{3}(?: .*)?)$/;
   SHEET_FORMATS.push({ supplierId: "winco", format: "winco", multi: true, title: /^Datasheet: [A-Z0-9]*\d[A-Z0-9/-]*(, [A-Z0-9]*\d[A-Z0-9/-]*)*$/ });
   SHEET_PICK.winco = (lines) => {
@@ -4293,7 +4296,11 @@
         lines: { header: t.header || [], rows: t.rows || [] }, ...(encSpecs.length ? { encSpecs } : {}) };
       if (gensetOnly) { const { genset, sheetSet, lines, ...b } = base; out.push({ ...b, kind: "genset", model: genset, makes: [], specs: gsOf(gen, "genset") }); continue; }
       if (o.engine) out.push({ ...base, kind: "engine", model: o.engine, makes: makes.map((m) => ({ ...m })), other: alt ? alt.model : null, specs: gsOf(gen, "engine") });
-      if (alt) out.push({ ...base, kind: "alternator", model: alt.model, makes: am.map((m) => ({ ...m })), other: o.engine || null, specs: gsOf([...gen, ...o.altSpecs], "alternator") });
+      if (alt) {
+        const a = { ...base, kind: "alternator", model: alt.model, makes: am.map((m) => ({ ...m })), other: o.engine || null, specs: gsOf([...gen, ...o.altSpecs], "alternator") };
+        if (WINCO_ALT_NO_FUEL[t.n] === alt.model) { delete a.fuel; delete a.fuelFrom; delete a.fuelWhy; }
+        out.push(a);
+      }
     }
     return out;
   }

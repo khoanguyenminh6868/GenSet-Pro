@@ -136,3 +136,13 @@ test("bộ điều khiển chỉ theo dòng \"… CONTROLLER\" của tờ, khôn
   const all = new Set([...recs, ...sets].map((o) => val(o, "controller")).filter(Boolean));
   assert.deepEqual([...all].sort(), ["BASLER DGC 2020HD", "DSE 3110", "DSE 7310", "DSE 7310 MKII", "DSE7320 MKII"]);
 });
+
+test("đầu phát dùng cho cả máy diesel lẫn máy khí (UCI224F1L, UCI274F, UCDI274K): bản ghi đầu phát ở tờ diesel không ghi nhiên liệu, động cơ vẫn diesel", () => {
+  for (const [set, code] of [["RP50F4", "UCI224F1L"], ["RP130F4", "UCI274F"], ["RP210F4", "UCDI274K"]]) {
+    const r = recs.filter((o) => o.genset === set), a = r.filter((o) => o.kind === "alternator"), e = r.filter((o) => o.kind === "engine");
+    assert.ok(a.length >= 3 && e.length >= 3, set);
+    for (const o of a) { assert.equal(o.model, code); assert.equal(o.fuel, undefined, set); }
+    for (const o of e) assert.equal(o.fuel, "diesel", set);
+  }
+  assert.ok(recs.some((o) => o.genset === "RP415F4" && o.kind === "alternator" && o.fuel === "diesel"));
+});
