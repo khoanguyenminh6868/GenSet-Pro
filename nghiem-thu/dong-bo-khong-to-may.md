@@ -1,5 +1,32 @@
 # Đồng bộ thương hiệu: câu không nêu hãng tổ máy — Khoa quyết 13/12/2026 ~06:05
 
+**Kết luận (lần 2, sửa soát #1591 KHÔNG ĐẠT).** PR NHÁP #1591, nhánh `claude/dong-bo-khong-to-may`, đầu `d8e419e1af51407515ea05b3fa7cb9a12e7bbded`. Đã gộp #1569 `9035218d` (gồm main mới nhất và #1580). CI xanh cả ba (`suppliers`, `server`, `web`). Không merge.
+- **Sửa B (lỗi chính của soát):** `brandSyncOf().of` không còn chỉ theo câu đồng bộ đầu tiên. `setMakerRow` xét MỌI dòng của chữ, và lấy mức chặt nhất (genset > unclear > parts). Một dòng bộ phận nêu hãng tổ máy làm cả chữ thành "genset", và `rows` dẫn cả câu đồng bộ lẫn dòng đó, nên lý do trên màn trích đủ hai dòng. Ví dụ các dòng: "Động cơ: Cùng thương hiệu với hãng sản xuất tổ máy", "Hãng sản xuất động cơ là hãng sản xuất tổ máy phát điện", "Cùng nhà sản xuất tổ máy", "đồng bộ theo hãng sản xuất tổ máy", "nhãn hiệu cùng với nhãn hiệu tổ máy". Gói nhiều phần / nhiều cỡ: chỉ dòng cùng tổ máy (`SYNC_UNIT`), hoặc dòng không thuộc tổ máy nào, mới được tính.
+  - Dòng phải nêu bộ phận: trên chính dòng, trên nhãn dòng trên, hoặc ở tiêu đề ngắn trong 20 dòng trên (bảng HSMT "Đầu phát" / "3 Nhãn hiệu | … | Đạt"). Không biết bộ phận nào thì "parts" thành "unclear" (IB2200026268: chữ lô mất nhãn).
+  - Không tính: "Nhà thầu là hãng sản xuất tổ máy / đại lý", website hãng tổ máy, vỏ / tủ / ATS, "không cần cùng", tiêu chí chấm điểm, cách của câu chọn.
+- **Phân loại toàn kho** (cùng 2.969 chữ như lần 1, trước gộp #1580): 44 chữ đổi, gồm 23 parts→genset và 21 unclear→genset. Đọc tay cả 44, đều có dòng bộ phận nêu hãng tổ máy (P3). Sau gộp #1580: parts 97, genset 137, unclear 45. Ba ca soát nêu (IB2400164837, IB2400440257, IB2500390999 HSMT) nay đều "genset".
+- **Top 30 trước gộp** (do-gop; gốc = #1591 cũ đã gộp main `cb7d0986`; nhánh = bản sửa; cùng bidhist 12/12 22:46Z, cùng `cn`; 1.127 lượt, 0 lỗi): **23 lượt đổi, đúng 23 lượt nhóm B của soát (19 gói)**. Hạng 1 của cả 23 trở về đúng hạng 1 của #1569 (yongcai-elecmama, kubota-japan, ade-power, wintpower, comappower, lister-petter). 60 lượt nhóm A không đổi. Điểm dòng chung: 0 khác.
+- **Top 30 cuối** (#1569 `9035218d` ↔ #1591 `d8e419e1`; cùng bidhist, cùng `cn`; 1.127 lượt, 0 lỗi mỗi bên): 1.066 y hệt, **61 lượt đổi (55 đổi hạng 1)**, điểm dòng chung 0 khác.
+  - 60 lượt = trọn nhóm A của soát (đúng ý Khoa).
+  - 1 lượt mới là IB2400564384 ("Động cơ: … Đồng bộ với thương hiệu đầu phát điện", chữ này đọc được nhờ #1580, không dòng nào nêu hãng tổ máy). Hạng 1 mới: sunkings 6ZTAA13G4, "cần xác nhận: chưa rõ hãng của đầu phát (đã rõ: động cơ Cummins)".
+  - Nhóm B: 0 lượt.
+  - Hạng 1 mới của 61 lượt (chạy lại `candidates`): 11 "đạt", 50 "cần xác nhận", 0 trái câu HSMT (P4).
+- **Test:** `node --test` trong `suppliers/`: 2.987 test, 2.985 qua, 0 lỗi. Test mới trong `dong-bo-khong-to-may.test.mjs` (19 dòng nhóm B, bảng HSMT có tiêu đề, 6 dòng không được tính, dòng không rõ bộ phận, cỡ khác) đỏ trên `cb7d0986`.
+- **CI `web` đỏ (N5 của soát):** hết đỏ sau khi gộp main (#1589 sửa test bộ chọn Xuất xứ): `cb7d0986`, `ca6a8025`, `d8e419e1` xanh.
+- **Nhóm C KHÔNG đổi** ("lắp ráp tổng thành", "cùng một hãng thiết kế, sản xuất, lắp ráp", "Đồng bộ nhà sản xuất"…): soát đề xuất "unclear". Nhưng IB2400299108 ("… cùng một hãng sản xuất, lắp ráp tổng thành") là gói mẫu "chỉ bộ phận" Khoa đưa, nên tôi không tự đổi. Thêm vào câu hỏi 1 dưới đây.
+- **Nhóm D** (HSMT ↔ lô xếp khác nhau): giữ. Bot và do-gop dùng chữ nào thì theo chữ đó.
+- **#1569:** gộp origin/main mới nhất (`9035218d`). Xung đột chỉ ở `suppliers/CLAUDE.md`, giữ dòng của cả hai bên. CI xanh, `mergeable_state` clean. Lỗi của tôi: đã đẩy `301ecab0` (gộp main) lúc 02:53, trước khi đọc tin "không đẩy thêm".
+- **Bẫy** ghi ở `suppliers/CLAUDE.md` (mục "Đồng bộ chỉ bộ phận").
+
+**Câu cần Khoa quyết** (thêm vào 3 câu của lần 1, bên dưới)
+1. Câu "… cùng một hãng sản xuất, lắp ráp tổng thành" / "cùng một hãng thiết kế, sản xuất, lắp ráp" (IB2400299108 ×3, IB2300147913 lô, IB2500056085, IB2400448320 lô): soát đề xuất "chưa rõ" (hãng lắp cả tổ máy). Hiện đọc là "chỉ bộ phận", theo mẫu Khoa đưa. Khoa chọn bên nào?
+
+## Tệp (lần 2)
+`dong-bo-khong-to-may.tsv`: P3 là 44 chữ đổi phân loại (câu đồng bộ, dòng nêu hãng tổ máy ≤ 200 ký tự). P4 là 61 lượt top 30 đổi (nhóm, hạng 1 cũ / mới, lý do đồng bộ của hạng 1 mới). Script (`of2.mjs`, `cmp.mjs`, `explain.mjs`, `p34.mjs`) ở scratchpad phiên, không commit.
+
+---
+# Lần 1 (đầu `35765854`, trước soát #1591)
+
 **Kết luận.** PR NHÁP #1591 (nhánh `claude/dong-bo-khong-to-may`, đầu `35765854ace682f3f937a8b309545586d216202b`), đặt trên #1569 (cùng vùng `syncCheck`; base của PR là nhánh #1569). Không merge.
 - Khoa: "Không yêu cầu về hãng tổ máy thì xưởng TQ vẫn ok". `brandSyncOf` nay ghi `of`:
   - `parts` (câu chỉ đòi các bộ phận cùng hãng với nhau): `syncCheck` chỉ so họ hãng các bộ phận — cùng hãng → đạt (kể cả xưởng TQ), đã rõ khác hãng → trái, chưa rõ → "cần xác nhận". Lý do trên màn và chữ yêu cầu nói đúng ("cùng một hãng (HSMT không đòi hãng tổ máy)"); agent được dặn.
