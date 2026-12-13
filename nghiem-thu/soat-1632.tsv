@@ -1,0 +1,21 @@
+model	động cơ	kết quả	chi tiết
+e80F	N45TE1P	khớp	dòng 158
+e100F	N45TE2P	khớp	dòng 161
+v10P	403J-11G	khớp	dòng 201
+v20P	404J-22G	khớp	dòng 204
+30B	4M6G6D0/S	khớp	dòng 258
+900B	8M33G1000/5	khớp	dòng 353
+1000B	8M33G1100/5	khớp	dòng 362
+v280HY	DP086CDV	khớp	dòng 509
+1140CU	KTA38-G9	khớp	dòng 600
+2000CU	KTA50-G25	khớp	dòng 613
+2500CU	QKS60G23	khớp	dòng 616
+3000CU	QSK78-G36	khớp	dòng 622
+v225B	6M13G6D5/S	LƯU Ý	6 ô model xuất hiện 2 lần ở dòng 23,272
+v225B	6M13G6D5/S	khớp	chỉ dòng model; dòng sau: 
+
+căn cứ sửa mã (ô catalog trừ tên + động cơ ↔ dòng web n101)	e80F	17/17 trùng
+	e100F	17/17 trùng
+	30B	16/17 trùng (lệch: tiêu hao ¾ 7,1; web không ghi)
+	900B (KHÔNG sửa)	16/17 trùng (lệch: tiêu hao ¾ 143,7; chỉ khác mã động cơ)
+	1000B (KHÔNG sửa)	14/17 trùng (lệch: tiêu hao 154, kg 7.220 ↔ 7020, 8.890 ↔ 8690)
