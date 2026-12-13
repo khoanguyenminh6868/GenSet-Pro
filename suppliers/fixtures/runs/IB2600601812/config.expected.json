@@ -20,7 +20,7 @@
    "rank": 1,
    "engine": "Cummins 6BT5.9-G2",
    "alternator": "EL 274C",
-   "controller": "SmartGen Smartgen 6120",
+   "controller": "SmartGen HGM6120N",
    "named": "equivalent",
    "suppliers": [
     "eastern-lion-fuan:108",
@@ -46,7 +46,7 @@
    "rank": 2,
    "engine": "Perkins 1104C-44TAG2",
    "alternator": "Stamford UCI274C",
-   "controller": "Deep Sea DSE7320",
+   "controller": "Deep Sea DSE7320 MKII",
    "named": "equivalent",
    "suppliers": [
     "jet-power:129",
@@ -72,7 +72,7 @@
    "rank": 3,
    "engine": "Yuchai YC4A140L-D25",
    "alternator": "NIANFENG NF274C",
-   "controller": "Deep Sea DSE7320",
+   "controller": "Deep Sea DSE7320 MKII",
    "named": "equivalent",
    "suppliers": [
     "fdk-energy:108",
@@ -98,7 +98,7 @@
    "rank": 4,
    "engine": "SDEC 4HTAA4.3-G34",
    "alternator": "NIANFENG NF274C",
-   "controller": "Deep Sea DSE7320",
+   "controller": "Deep Sea DSE7320 MKII",
    "named": "equivalent",
    "suppliers": [
     "fdk-energy:108",
@@ -119,7 +119,7 @@
    "rank": 5,
    "engine": "Volvo Penta TAD551GE",
    "alternator": "Stamford UCI274C",
-   "controller": "Deep Sea DSE7320",
+   "controller": "Deep Sea DSE7320 MKII",
    "named": "equivalent",
    "suppliers": [
     "jet-power:132",
@@ -139,7 +139,7 @@
    "rank": 6,
    "engine": "Yuchai YC4D140-D31",
    "alternator": "NIANFENG NF274C",
-   "controller": "Deep Sea DSE7320",
+   "controller": "Deep Sea DSE7320 MKII",
    "named": "equivalent",
    "suppliers": [
     "fdk-energy:108",

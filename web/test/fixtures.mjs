@@ -64,6 +64,11 @@ export async function openApp(page, hash = "") {
 // tên của một gói. Khớp không phân biệt hoa thường, đúng cả chuỗi.
 export const invRe = (name) => new RegExp("^\\s*" + String(name).trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\s*$", "iu");
 export const invAt = (page, name) => expect(page.locator("#invName")).toHaveText(invRe(name));
+// Điện thoại: ô tìm và bộ lọc của Nhà cung cấp / Thông số cấu hình gập sẵn (Khoa 13/12/2026); mở ra nếu đang gập. Máy tính: không có nút.
+export async function openFilter(page) {
+  const tg = page.locator("#mdl .filttg");
+  if (await tg.isVisible() && (await tg.getAttribute("aria-expanded")) === "false") await tg.click();
+}
 // Các lần ghi DB giả có đường dẫn bắt đầu bằng prefix.
 export const writesOf = (page, prefix) => page.evaluate((p) => window.__gb.writes.filter((w) => w.path.startsWith(p)), prefix);
 // Các yêu cầu gửi bot (genbidApi("/api/webreq", { coll, items })) của một collection.

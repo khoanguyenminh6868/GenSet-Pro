@@ -367,23 +367,28 @@
       const make = kind && env.makeOf ? env.makeOf(kind, key) : "";
       return `<div class="tmval">${x.head ? `${esc(x.head)}: ` : ""}${val}${make ? ` <span class="muted small">(${esc(make)})</span>` : ""}${x.notes.length ? ` <span class="muted small">(${esc(x.notes.join("; "))})</span>` : ""}${srcHtml(x.src)}</div>`;
     };
-    // Trường không có giá trị: tên trường + NO_VALUE ngay trong khối (PR 2 to-may-tach-dong-co: thấy được ngay, không gập).
-    let empty = 0;
+    // Trường không có giá trị gom vào mục gập ở cuối khối (Khoa 13/12/2026, thay "không gập" của PR 2 to-may-tach-dong-co); mục
+    // mà mọi trường đều trống thì không vẽ. Riêng ô động cơ của cấu hình không mã giữ tại chỗ vì nó nói lý do.
+    const none = [];
+    let noEng = 0;
     const secs = SECTIONS.map(([title, ids]) => {
       const dl = ids.map((fid) => {
         const xs = itemsOf(fid, fields[fid], env);
         // Cấu hình gom dòng không có mã động cơ (env.noEngine): ô động cơ ghi đúng lý do, không "nguồn không ghi".
-        if (!xs.length) { empty++; return emptyRow(fid, FIELD[fid].vi, "data-tmf", fid === "engine_model" && env.noEngine ? NO_ENGINE_TEXT : NO_VALUE); }
+        if (!xs.length && fid === "engine_model" && env.noEngine) { noEng = 1; return emptyRow(fid, FIELD[fid].vi, "data-tmf", NO_ENGINE_TEXT); }
+        if (!xs.length) { none.push(emptyRow(fid, FIELD[fid].vi)); return ""; }
         return `<dt data-tmf="${fid}">${esc(FIELD[fid].vi)}</dt><dd data-tmf="${fid}">${xs.map((x) => line(fid, x)).join("")}</dd>`;
       }).join("");
-      return `<h4>${esc(title)}</h4><dl class="kv tmkv">${dl}</dl>`;
+      return dl ? `<h4>${esc(title)}</h4><dl class="kv tmkv">${dl}</dl>` : "";
     }).join("");
-    return `<div class="small muted tmcount">${FIELDS.length - empty} / ${FIELDS.length} trường có giá trị; trường còn lại ghi "${NO_VALUE}".</div>` + secs;
+    return `<div class="small muted tmcount">${FIELDS.length - none.length - noEng} / ${FIELDS.length} trường có giá trị.</div>` + secs + emptyFold(none);
   }
   // Trường không có giá trị trong bản chuẩn: chữ cố định, không đoán lý do (nguồn không ghi hoặc bộ đọc chưa đọc được).
   // "Chưa có số" (điều phối 12/12/2026, câu 4 của báo cáo): trống có thể do bộ đọc chưa đọc được, không chỉ do nguồn không ghi.
   const NO_VALUE = "Chưa có số";
   const emptyRow = (fid, vi, attr = "data-tmf", text = NO_VALUE) => `<dt ${attr}="${fid}" class="tmnone">${esc(vi)}</dt><dd ${attr}="${fid}" class="tmnone"><span class="muted" title="Bản chuẩn không có giá trị cho trường này: nguồn không ghi, hoặc bộ đọc chưa đọc được">${esc(text)}</span></dd>`;
+
+  const emptyFold = (rows) => (rows.length ? `<details class="tmempty"><summary>${NO_VALUE}: ${rows.length} trường</summary><dl class="kv tmkv">${rows.join("")}</dl></details>` : "");
 
   // ---------- Thông số chuẩn của động cơ / đầu phát / BĐK lắp kèm (PR 2 to-may-tach-dong-co, Khoa 12/12/2026) ----------
   // Doc `engine:<khoá>` / `alternator:<khoá>` / `controller:<khoá>` của bản chuẩn (api/specstd.js ?part=&key=): số của MODEL bộ phận,
@@ -442,16 +447,16 @@
       ...(typeof it.suppliers === "number" && it.suppliers > 0 ? [`${it.suppliers} NCC ghi`] : []), ...(it.origin === "one-source" ? ["giá trị một nguồn internet, cần xác nhận"] : [])];
     return { head, text, notes };
   }
-  // Khối thông số chuẩn của MỘT bộ phận: mọi trường của bộ trường, trường trống ghi NO_VALUE. doc null = bản chuẩn không có model này.
+  // Khối thông số chuẩn của MỘT bộ phận: mọi trường của bộ trường, trường trống nằm trong mục gập ở cuối. doc null = bản chuẩn không có model này.
   function partHtml(part, doc, env = {}) {
-    const fields = doc?.fields || {};
+    const fields = doc?.fields || {}, none = [];
     const rows = PART_FIELDS[part].map((f) => {
       const xs = (fields[f.id] || []).map((it) => partItem(part, f.id, it, env));
-      if (!xs.length) return emptyRow(f.id, f.vi, "data-tmp");
+      if (!xs.length) { none.push(emptyRow(f.id, f.vi, "data-tmp")); return ""; }
       return `<dt data-tmp="${f.id}">${esc(f.vi)}</dt><dd data-tmp="${f.id}">${xs.map((x) => `<div class="tmval">${x.head ? `${esc(x.head)}: ` : ""}<b>${esc(x.text)}</b>${x.notes.length ? ` <span class="muted small">(${esc(x.notes.join("; "))})</span>` : ""}</div>`).join("")}</dd>`;
     }).join("");
     const n = PART_FIELDS[part].filter((f) => (fields[f.id] || []).length).length;
-    return `<div class="small muted tmcount">${n} / ${PART_FIELDS[part].length} trường có giá trị; trường còn lại ghi "${NO_VALUE}".</div><dl class="kv tmkv tmpart" data-tmpart="${part}">${rows}</dl>`;
+    return `<div class="small muted tmcount">${n} / ${PART_FIELDS[part].length} trường có giá trị.</div>${rows ? `<dl class="kv tmkv tmpart" data-tmpart="${part}">${rows}</dl>` : ""}${emptyFold(none)}`;
   }
   // Tiêu đề khối: nói rõ đây là số của model bộ phận (mọi NCC + tờ hãng), không phải số NCC ghi cho tổ máy.
   const partTitle = (part, model, make) => `Thông số ${PART_VI[part]} ${make ? `${make} ` : ""}${model}`;
