@@ -21,3 +21,6 @@ Commit dữ liệu suppliers: `-c user.name=khoanguyenminh6868 -c user.email=...
 - Cách 1: (1) `git merge <squash>~1`; (2) `git merge -s ours <squash>`; (3) `git merge origin/main` nếu main đi tiếp; (4) kiểm `git diff <đầu PR gốc> <đầu nhánh cũ>` và `git diff origin/main HEAD` (lọc +/-, sort, md5sum GIỐNG); (5) push, `gh pr edit N --base main`, chờ CI rồi squash. Chỉ đúng khi nhánh chồng chứa bản cuối của PR gốc.
 - Cách 2: gộp nhánh PR trước vào nhánh sau một lần; sau squash PR trước, xung đột lại ở đúng đoạn đó → `git checkout --ours <tệp>`, kiểm `git diff <commit trước> HEAD --stat` rỗng.
 - Đẩy từ HEAD rời thì fetch bằng `+refs/heads/X:refs/remotes/origin/X`. Việc gộp / giải xung đột GIAO phiên con.
+- Nhiều PR cùng sửa một tệp hạ tầng (`web/catalog.js`, `sheet-datasheets.mjs`): giao tác giả gộp thành MỘT PR, đừng xếp hàng merge lần lượt.
+  **Why:** 13/12/2026 bốn PR PDF đợt 1b phải gộp main bốn lần vì mỗi PR vào main lại làm các PR kia xung đột.
+- Checkout chính chỉ fetch `main`: `refs/remotes/origin/*` khác đã cũ. Muốn biết nhánh thật (dọn nhánh, so SHA) dùng `git ls-remote --heads origin`.

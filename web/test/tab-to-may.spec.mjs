@@ -127,7 +127,7 @@ test("hồ sơ NCC: mục Tổ máy cùng bảng với tab, bảng không ghi m�
   await row.locator(".hlname").click();
   await expect(page.locator("#catBody h3")).toHaveText("SC688");
   await expect(page.locator('dd[data-tmf="power"]')).toContainText("Dự phòng (standby): 688 kVA / 550 kW");
-  await page.locator("#catToSup").click();
+  await page.locator("#mback [data-navback]").click();
   await expect(page.locator("#supModels:not([data-id])")).toBeVisible({ timeout: 60000 });
 });
 
