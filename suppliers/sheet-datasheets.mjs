@@ -16,6 +16,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { pdfText, datasheetLinks } from "./crawl-datasheets.mjs";
 
@@ -71,7 +72,13 @@ NAMING["sanq-power"] = (file) => ({ group: file, variant: "", byText: true,
 // PDF đợt 1a: landtop names most sheets with 10 random letters ("3ZTm3PBjcf.pdf"), some with the set ("LTP10P.pdf").
 NAMING["landtop-fuzhou"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(g) || (/^[A-Za-z0-9]{10}\.pdf$/.test(file) && !/^LTP/i.test(file)) }; };
 NAMING["voltgent"] = byFile;
+// PDF đợt 1a (tiếp): fdk-energy names a sheet by the set without the "FDK-" the sheet prints ("CG250-H1-QSL9-G2.pdf" → "FDK-CG250/H1").
+NAMING["fdk-energy"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(String(g).replace(/^FDK-/, "")) }; };
+NAMING["westinpower"] = byFile; // PDF đợt 1a (tiếp): "TP2500T.pdf", "TP1100(127 220V)/TP1100LS.pdf" name the set
 NAMING["pauway-tianjin"] = byFile;
+// PDF đợt 1a (đọc lại longkai-power): "LG55SC-aidlo….pdf", "LG1000C+2-aidlr….pdf", "LG120CQSB无参数资料.xls2-….pdf",
+// "LG100WP-60HZ-….pdf" begin with the set the sheet prints.
+NAMING["longkai-power"] = byFile;
 // PDF đợt 2: long-gen "CATALOGUE-GENSET-LGFS-187.pdf" names the set (byFile); mecca "MC110YT+Generator+Set+Technical+Data-….pdf" too.
 // uleengen names a power and an engine make ("100KVA-Cummins-diesel-generator-specification.pdf"), never the set: the sheet's own
 // text names it (the reader's "| GENERATOR | UC100GFS"). `fits` gets the set and the engine only: it checks the file name's shape;
@@ -94,6 +101,12 @@ NAMING["powerzoo"] = (file) => {
     return !/\d/.test(rest) || rest === az(engine || "");
   } };
 };
+// PDF đợt 4: mpmc-powertech "MCL1000S1OSSCKTA38G5LY404EDSE4520.pdf", "MC1150(S)-2(QSK38-G5) specification.pdf": the name's
+// letters and digits begin with the set's ("MCL1000(S)-1" → MCL1000S1).
+NAMING["mpmc-powertech"] = byFile;
+// gfe-power "500kVA_GFE550CSC_Tech_Data_Sheet.pdf", "18kVA_GFE20BSC-1.pdf": one "_" word of the name is the set the sheet prints.
+NAMING["gfe-power"] = (file) => ({ group: file, variant: "", byText: true,
+  fits: (g) => { const n = file.replace(/\.pdf$/i, "").toUpperCase(), G = String(g).toUpperCase(); return n.split("_").some((w) => w === G) || n.startsWith(G + "-GFE-") || n.startsWith(G + "_"); } });
 // winco (`multi`: one sheet, several sets; điều phối 13/12/2026 "nạp cả model chưa có trên web"): the file name "SP-258_DR100F4.pdf" must name
 // one of the sets the sheet prints, by their letters and figures ("DR100"); a name of a size only ("SP-203_30PTOC4.pdf") likewise.
 // Not checked against the sheet's whole name: SP-260_DR600F4.pdf prints DR600V4 (the Volvo set), the printed name is kept.
@@ -184,15 +197,33 @@ function webFit(sets, o) {
 
 // The sheets `fit` (each { l, d: { url, text }, o }) of ONE set + engine: when there are two or more and their text is the same
 // character for character, { keep, dups } (keep = the one whose URL already has an n in `oldN`, else the first); else null.
-export function sameTextPick(fit, oldN = new Map()) {
-  if (fit.length < 2 || !fit.every((c) => c.d.text === fit[0].d.text)) return null;
-  const keep = fit.find((c) => oldN.has(c.d.url)) || fit[0];
-  return { keep, dups: fit.filter((c) => c !== keep) };
+// SAME_TEXT_IGNORE: explicit pairs only (supplier + set + engine), the exact lines a copy adds that are not figures; the texts
+// are compared without those lines, and the copy WITHOUT them is kept. Not a rule: any other difference still keeps both out.
+export const SAME_TEXT_IGNORE = [
+  // powerzoo P1250P5 (4012-46TWG2A): two sheets on the micyjz CDN, one with a contact footer under three pages; every figure the
+  // same (Khoa chốt 13/12/2026 qua điều phối: nạp một bản).
+  { supplierId: "powerzoo", genset: "P1250P5", engine: "4012-46TWG2A", lines: ["| www.powerzoos.com | E-mail: info@powerzoos.com", "Tel: +86 13358296663"],
+    why: "hai tờ chỉ khác dòng liên hệ ở chân trang (Khoa chốt 13/12/2026)" },
+];
+export function sameTextPick(fit, oldN = new Map(), supplierId = "") {
+  if (fit.length < 2) return null;
+  const x = SAME_TEXT_IGNORE.find((e) => e.supplierId === supplierId && fit.every((c) => c.o.genset === e.genset && c.o.engine === e.engine));
+  const bare = (t) => (x ? t.split("\n").filter((l) => !x.lines.includes(l.trim())).join("\n") : t);
+  if (!fit.every((c) => bare(c.d.text) === bare(fit[0].d.text))) return null;
+  const plain = x && fit.filter((c) => bare(c.d.text) === c.d.text);
+  const keep = (plain && plain.length === 1 && plain[0]) || fit.find((c) => oldN.has(c.d.url)) || fit[0];
+  return { keep, dups: fit.filter((c) => c !== keep), ...(x ? { ignore: x } : {}) };
 }
 
 export async function sheetText(url, cacheDir) {
   const file = decodeURIComponent(new URL(url).pathname.split("/").pop());
-  const cached = cacheDir && path.join(cacheDir, file.replace(/\.pdf$/i, "") + ".txt");
+  // PDF đợt 1a: the download branch names a text "<file>__<first 8 hex of sha1(URL)>.txt" (two links of one file name are two
+  // sheets: fdk-energy 2021 ↔ 2026 uploads, westinpower one name per voltage, longkai one file on two CDN hosts); that name
+  // first, then "<file>.txt".
+  const base = cacheDir && path.join(cacheDir, file.replace(/\.pdf$/i, ""));
+  const byUrl = base && `${base}__${createHash("sha1").update(url).digest("hex").slice(0, 8)}.txt`;
+  if (byUrl && fs.existsSync(byUrl)) return { url, text: fs.readFileSync(byUrl, "utf8") };
+  const cached = base && base + ".txt";
   if (cached && fs.existsSync(cached)) return { url, text: fs.readFileSync(cached, "utf8") };
   const r = await fetch(url, { headers: { "User-Agent": UA }, redirect: "follow", signal: AbortSignal.timeout(60000) });
   if (!r.ok) throw new Error("HTTP " + r.status);
@@ -239,7 +270,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   // replaced too, whatever its title.
   const reading = new Set(links.map((l) => l.url));
   const fmts = (C.SHEET_FORMATS || []).filter((x) => x.supplierId === id);
-  const keepOld = (t) => !fmts.some((f) => f.title.test(String(t.title || "").trim())) && !(fmt.parts && reading.has(t.url));
+  // (`owns`, PDF đợt 1a westinpower: an earlier table of the same title made by another reader stays unless its URL is read now.)
+  const keepOld = (t) => !fmts.some((f) => f.title.test(String(t.title || "").trim()) && (!f.owns || f.owns(t))) && !(fmt.parts && reading.has(t.url));
   const kept = old.filter(keepOld);
   const oldSheets = new Set(old.filter((t) => !keepOld(t)).map((t) => t.n));
   const keptN = new Set(kept.map((t) => t.n));
@@ -249,12 +281,18 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   // byText: read every sheet first, then keep a sheet only when it is the ONE sheet of its set + engine that fits the web
   // (kaihua names many engine options with one set name, "HC-150GF" with 1106A-70TG1 and TAD732GE: one sheet each).
   if (fmt.parts) {
-    const sets = webSets(id, (t) => !keepOld(t) || reading.has(t.url));
+    // (cn/ tables carry no url: an old sheet table replaced now is known by its n, PDF đợt 1a fdk-energy / longkai "Datasheet: Download")
+    const sets = webSets(id, (t) => !keepOld(t) || reading.has(t.url) || oldSheets.has(t.n));
     const cand = new Map();
-    log.notOnWeb = []; log.webDiff = []; log.ambiguous = []; log.reread = [];
+    log.notOnWeb = []; log.webDiff = []; log.ambiguous = []; log.reread = []; log.sameFile = [];
+    // Two links of the SAME file (longkai: one PDF on two CDN hosts, n1062 / n1064 LG84C) are one sheet: the first link read keeps it,
+    // the other is not a second candidate of the set (two candidates of one set + engine would keep neither).
+    const textOf = new Map();
     for (const [, ls] of groups) for (const l of ls) {
       let d; try { d = await sheetText(l.url, opt("--text-cache")); } catch (e) { log.failed.push(`${l.url}\t${e.message}`); continue; }
       log.read++;
+      if (textOf.has(d.text)) { log.sameFile.push(`${l.url}\t${textOf.get(d.text)}`); continue; }
+      textOf.set(d.text, l.url);
       const o = C.sheetPick(id, d.text.split("\n"));
       if (!o || !o.genset || !o.engine || o.rows.length < 3) { log.noSheet.push(l.url); continue; }
       if (!l.fits(o.genset, o.engine, o)) { log.wrongName.push(`${l.url}\t${o.genset}`); continue; }
@@ -278,9 +316,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       // re-upload: powerzoo, sanq, superwatt; Khoa duyệt 13/12/2026, nghiem-thu/pdf-dot-1b-tiep.md câu 2, pdf-dot-1b.md câu 3):
       // the same sheet, one is taken (the one whose URL already has an n, else the first link). A text that differs in any
       // character stays out as before ("đúng một tờ").
-      const same = sameTextPick(fit, oldN);
+      const same = sameTextPick(fit, oldN, id);
       if (same) {
-        for (const c of same.dups) log.sameText.push(`${c.l.url}\t${c.o.genset}\t${c.o.engine}\tchữ giống hệt ${same.keep.l.url}`);
+        for (const c of same.dups) log.sameText.push(`${c.l.url}\t${c.o.genset}\t${c.o.engine}\tchữ giống hệt ${same.keep.l.url}${same.ignore ? ` (SAME_TEXT_IGNORE: ${same.ignore.why})` : ""}`);
         fit = [same.keep];
       }
       if (fit.length !== 1) {
