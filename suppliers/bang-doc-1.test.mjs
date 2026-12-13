@@ -25,8 +25,12 @@ test("sunkings n116: model tổ máy, động cơ sau tên hãng, prime / standb
   assert.ok(o.lines && !o.line, "bản ghi bảng nhãn mang lines, không line");
 });
 
-test("westinpower n1117: đơn vị ở ô riêng (kVA/kw), mã động cơ dưới tiêu đề ENGINE, dấu － đọc qua NFKC", () => {
-  const o = recs("westinpower", 1117).find(V);
+// (PDF đợt 1a 13/12/2026: cn/ nay giữ bảng tờ westinpower đọc lại bằng westinpowerT; bảng cũ ở fixtures/westinpower-to-cu.json)
+const OLD_W = JSON.parse(fs.readFileSync(path.join(ROOT, "fixtures", "westinpower-to-cu.json"), "utf8")).specTables;
+const oldW = (n, notes) => C.fromSupplier({ ...cn("westinpower"), specTables: OLD_W.filter((t) => t.n === n) }, notes).filter((o) => o.n === n);
+
+test("westinpower n1117 (bảng tờ cũ): đơn vị ở ô riêng (kVA/kw), mã động cơ dưới tiêu đề ENGINE, dấu － đọc qua NFKC", () => {
+  const o = oldW(1117).find(V);
   assert.equal(o.genset, "TP220T");
   assert.equal(o.model, "1106A-70TAG4");
   assert.deepEqual(o.power, { prime: { kVA: 200, kW: 160 }, standby: { kVA: 220, kW: 176 } });

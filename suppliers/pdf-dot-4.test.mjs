@@ -56,6 +56,19 @@ test("mâu thuẫn nguồn: ô nén / dung tích / nòng trong danh sách drop b
   assert.ok(g && !g.specs.some((s) => ["disp", "bore"].includes(s.key)));
 });
 
+test("soát #1646: bỏ ô nén QSK19-G14 / QSK19-G13 / QSL8.9-G2; n1353 standby tự mâu thuẫn không đọc", () => {
+  const R = C.fromSupplier(cn("mpmc-powertech")).filter((x) => x.kind === "engine");
+  for (const [g, e] of [["MCL450(S)-1", "QSK19-G14"], ["MCL500(S)-1", "QSK19-G13"], ["MCL200(S)-1", "QSL8.9-G2"]]) {
+    const r = R.filter((x) => x.genset === g && x.model === e);
+    assert.ok(r.length && r.every((x) => !x.specs.some((s) => s.key === "compr") && x.specs.some((s) => s.key === "disp")), g);
+  }
+  const p = (n) => R.find((x) => x.n === n).power;
+  assert.deepEqual(p(1353), { prime: { kVA: 500, kW: 400 } });
+  assert.deepEqual(p(1352).standby, { kVA: 562.5, kW: 450 });
+  const bad = (cn("mpmc-powertech").specTables || []).filter((t) => C.isSheetNo(+t.n) && (C.sheetPick("mpmc-powertech", t.rows || []) || { notes: [] }).notes.some((n) => n[1] === "power.standby"));
+  assert.deepEqual(bad.map((t) => t.n), [1353]);
+});
+
 test("bộ đọc đợt 4 không nhận tờ của NCC khác", () => {
   for (const f of fs.readdirSync(path.join(ROOT, "cn")).filter((x) => x.endsWith(".json"))) {
     const id = f.replace(/\.json$/, "");
