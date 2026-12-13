@@ -43,22 +43,30 @@ test.describe("gói có tệp HSMT, bot đang chạy", () => {
     await expect(page.locator("#dbody [data-botwarn]")).toBeHidden();
   });
 
-  test("Gợi ý cấu hình: bộ chọn Xuất xứ không có G20, nằm một dòng trên điện thoại (Khoa 13/12/2026)", async ({ page }) => {
-    await page.setViewportSize({ width: 360, height: 800 });
+  // Khoa 13/12/2026: đủ 5 lựa chọn trên một dòng, các nút không sát nhau. Đo với phông của máy chạy test rồi với DejaVu Sans (rộng hơn
+  // nhiều phông điện thoại): luôn một dòng, không tràn; khoảng cách tối thiểu chỉ đòi theo phông rộng nên máy nào cũng như nhau.
+  for (const [width, min] of [[360, 4], [390, 8], [420, 12]]) test(`Gợi ý cấu hình: bộ chọn Xuất xứ một dòng, cách đều trên điện thoại (${width}px)`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 800 });
     await openApp(page, "#goi/" + RICH);
     await openTab(page, "config");
-    const row = page.locator('#dbody .radios[aria-label="Xuất xứ động cơ"]'), labels = row.locator("label");
-    await expect(labels).toHaveText(["Tất cả", "T.Quốc", "G7", "Khác"]);
-    // Đo cả khi phông rộng hơn (máy CI, điện thoại khác phông): chữ giãn thêm 0,5 px mỗi ký tự vẫn phải một dòng.
-    for (const ls of ["0px", "0.5px"]) {
-      await row.evaluate((el, v) => { el.style.letterSpacing = v; }, ls);
-      const tops = await labels.evaluateAll((l) => l.map((x) => Math.round(x.getBoundingClientRect().top)));
-      expect(new Set(tops).size, `${ls}: ${tops.join(", ")}`).toBe(1);
-    }
-    const title = await row.locator("b").boundingBox(), last = await labels.last().boundingBox();
-    expect(title.y + title.height).toBeGreaterThan(last.y); // tiêu đề cùng dòng với các lựa chọn
-    expect(last.x + last.width).toBeLessThanOrEqual(360);
+    const row = page.locator('#dbody .radios[aria-label="Xuất xứ động cơ"]');
+    await expect(row.locator("label")).toHaveText(["Tất cả", "T.Quốc", "G7", "G20", "Khác"]);
     await row.screenshot({ path: test.info().outputPath("xuat-xu.png") });
+    for (const wide of [false, true]) {
+      const m = await row.evaluate(async (el, w) => {
+        if (w) {
+          const f = new FontFace("Rong", "url(/_blob/d78c7a10de9ee116b25dd1b64dd27321)");
+          document.fonts.add(await f.load());
+          el.style.fontFamily = "Rong";
+        }
+        const r = [...el.children].map((x) => x.getBoundingClientRect());
+        return { mid: r.map((x) => Math.round(x.top + x.height / 2)), gaps: r.slice(1).map((x, i) => Math.round(x.left - r[i].right)), over: el.scrollWidth - el.clientWidth, w: el.clientWidth };
+      }, wide);
+      const say = `${wide ? "DejaVu" : "phông máy"}: ${JSON.stringify(m)}`;
+      expect(Math.max(...m.mid) - Math.min(...m.mid), say).toBeLessThanOrEqual(2);
+      expect(Math.min(...m.gaps), say).toBeGreaterThanOrEqual(min);
+      expect(m.over, say).toBeLessThanOrEqual(0);
+    }
   });
 
   test("Gợi ý cấu hình: chọn xuất xứ G7 + yêu cầu khác → configreq có origin, extra", async ({ page }) => {

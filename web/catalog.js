@@ -1806,6 +1806,11 @@
     // engine maker's own datasheet. `header: ""`: the saved tables have no header line (điều phối 21/11/2026, nhien-lieu-tieu-de-1.md).
     { supplierId: "mwm", ns: [1007, 1008], from: "D", fuel: "gas", header: "", why: 'datasheet hãng MWM "TCG 3016 V16" ghi "Natural gas applications 50 Hz" và "a minimum methane number of MN 80 for natural gas" (n1008: "天然气应用 50 Hz"; From: mwm.net/en/gas-engines-gensets/gas-engine-tcg-3016/, tệp nguồn lưu 1007.md / 1008.md)' },
     { supplierId: "zc-power", ns: [109], part: "genset", fuel: "gasoline", why: 'tên trang "Gasoline Generators | Factory-Direct Prices | ZC Power"' },
+    // kingway-power n117 KGD250B (quyet-13-12-ncc, Khoa duyệt 13/12/2026 câu 5; replaces the 20–22/11 decision "để trống"): the page's own
+    // "| Engine Specifications" block of the set (SC9D340D2) writes "| Fuel | Biogas" (sources/kingway-power/117.md line 83); the saved
+    // table does not carry that line, the URL is under ".../gas-generagtor-set/biogas-generator-set/". Level B: the page's own table.
+    // `header: ""`: the saved table has no header line.
+    { supplierId: "kingway-power", ns: [117], from: "B", fuel: "gas", header: "", why: 'bảng "Engine Specifications" của chính trang ghi "| Fuel | Biogas" (tệp nguồn lưu 117.md dòng 83; URL mục biogas-generator-set)' },
   ];
   // Tables whose own label says diesel (level A) but whose engine code is written by ANOTHER supplier for a gas set
   // (nghiem-thu/nhien-lieu.md mục 3; Khoa 01/12/2026: để TRỐNG, no majority, no supplier preferred): yingtai-jiangsu n114
@@ -2335,6 +2340,13 @@
   const CTL_GENSET_TABLES = [
     { supplierId: "honny-dongguan", n: [101, 102, 103], header: "| 机组 型号 | 备用 容量 (kVA) | 常用 容量 (kVA) | 备用 功率 (kW) | 常用 功率 (kW) | 燃油 消耗 (L) | 额定 电流 (A) | 发动机 型号 | 备用 功率 (kW) | 常用 功率 (kW) | 缸数 | 缸径 | 行程 | 排量 (A) | 压缩比 | 发电机 型号 | 机组尺寸(mm) | 重量" },
   ];
+  // Suppliers whose role changed while their saved tables were read under the old one (quyet-13-12-ncc, Khoa duyệt 13/12/2026: mwm
+  // genset_oem → engine_maker, its products are gas engines / modules): the layout rules of an engine maker's table ("no genset label →
+  // the first code cell of every row is an engine", "an alternator title → not read") would read the footnote marks / labels of mwm's
+  // multilingual datasheets as 104 engines ("P5)", "R+5)", "60 Hz", "Elektrische Leistung7)"…). The table layout stays read as before;
+  // every other use of the role (own brand as maker, config-bot) follows the new role. An explicit list, not a rule.
+  const LAYOUT_ROLE = { mwm: "genset_oem" };
+  const layoutRole = (s) => LAYOUT_ROLE[s?.id] || s?.role;
   // A row whose genset power is far above every figure other suppliers give for the same engine (soat-1539 L3, điều phối
   // 12/12/2026): the record keeps the source's words and figures (tab Tổ máy shows them), but is flagged `powerDoubt` ("cần xác
   // nhận"): row-flags gives it the reason `doubt` (level "drop": out of Gợi ý cấu hình until Khoa allows the row, shown under
@@ -2344,10 +2356,19 @@
     const tw = (genset, kw, engine, others) => ({ supplierId: "taylor-power", n: 102, genset,
       line: `| ${genset} kW: ${kw} Engine: Volvo, ${engine}, Turbocharged Inline 6 Cylinder Download Spec | ${genset} | ${kw} | Volvo, ${engine}, Turbocharged Inline 6 Cylinder | Download`,
       khoa: "điều phối 12/12/2026 (soat-1539 L3)", why: `[taylor-power n102] tổ máy ${genset} ghi ${kw} kW trên Volvo ${engine}; NCC khác ghi ${engine} ${others}: cần xác nhận (nguồn không ghi tần số, không ghi số động cơ)` });
+    // TM25 / TM50 / TM80 (quyet-13-12-ncc, Khoa duyệt 13/12/2026 câu 6): the set's kW is above every figure other suppliers give for the
+    // same engine (maybe the 60 Hz rating; the page writes no frequency): "cần xác nhận" like TM704 / TM1000 / TM1250, until a taylor
+    // spec sheet with the frequency is read.
+    const tk = (genset, kw, make, engine, kind, others) => ({ supplierId: "taylor-power", n: 102, genset,
+      line: `| ${genset} kW: ${kw} Engine: ${make}, ${engine}, ${kind} Download Spec | ${genset} | ${kw} | ${make}, ${engine}, ${kind} | Download`,
+      khoa: "Khoa 13/12/2026 (quyet-13-12-ncc)", why: `[taylor-power n102] tổ máy ${genset} ghi ${kw} kW trên ${make} ${engine}; NCC khác ghi ${engine} ${others}: cần xác nhận (nguồn không ghi tần số, có thể là mức 60 Hz)` });
     return [
       tw("TM704", 704, "TWD1683GE", "528–616 kW"),
       tw("TM1000", 1000, "TWD1672GE", "504–555 kW"),
       tw("TM1250", 1250, "TWD1683GE", "528–616 kW"),
+      tk("TM25", 25, "Isuzu", "4LE2T", "Turbocharged V-8, 4-Cycle", "20–22 kW"),
+      tk("TM50", 50, "Kohler", "KDI2504TCR", "Turbocharged Inline 4 Cylinder", "32–40 kW"),
+      tk("TM80", 80, "Kohler", "KDI3404TCR", "Turbocharged Inline 4 Cylinder", "47,2–52,8 kW"),
     ];
   })();
   function powerDoubts(s, list) {
@@ -2588,7 +2609,7 @@
       // dong-nghi-sai (Khoa 01/12/2026, Q9 luật G; shengdong-dongying n101 "1FC6系列、JFG系列三相交流同步发电机"): an engine maker's table whose
       // title names an alternator (发电机 / alternator) and says nothing of an engine / set (柴油机 / 发动机 / engine / 机组 / genset)
       // is the maker's alternator list: its first cell is an alternator, not an engine, so no record is read from it.
-      if (s.role === "engine_maker" && /发电机|alternator/i.test(titleHead) && !/柴油机|发动机|engine|机组|genset|generator\s*set/i.test(`${titleHead} ${headerText}`)) {
+      if (layoutRole(s) === "engine_maker" && /发电机|alternator/i.test(titleHead) && !/柴油机|发动机|engine|机组|genset|generator\s*set/i.test(`${titleHead} ${headerText}`)) {
         note(t, ti, null, "bảng đầu phát của hãng động cơ: không đọc như động cơ", titleHead); return;
       }
       const makesFor = (kind, rowText, brandCell, model = "") => {
@@ -2663,7 +2684,7 @@
         const spans = COLUMN_SPAN.filter((x) => x.supplierId === s.id && x.n === t.n);
         const headKeys = HEADING_KEYS.filter((x) => x.supplierId === s.id && t.n >= x.from && t.n <= x.to);
         const altFanRow = t.rows.some((l) => ALT_FAN_AIR.test(String(l || "").replace(/^\|\s*/, "").split(/[:：|]/)[0].trim())) || PLAIN_COOL_AIR_TABLES.some((x) => x.supplierId === s.id && x.n.includes(t.n));
-        for (const block of blocks) for (const c of fromLabelTable(block, { note: (reason, detail) => note(t, ti, null, reason, detail), merged, spans, headKeys, altFanRow, bareModel: starts.length >= 2 && blocks.length > 1, engineModel: !sec && s.role === "engine_maker" && !block.some((l) => /^(engine|alternator|发动机|柴油机|发电机)\s*(model|type|ref\.?|型号)|^power\s*model|动力型号|^(diesel\s*)?engine$|^(发动机|柴油机)$|^(generator|alternator)$|power factor|excitation|voltage regulat|发电机/i.test(cellsOf(l)[0] || "")) })) {
+        for (const block of blocks) for (const c of fromLabelTable(block, { note: (reason, detail) => note(t, ti, null, reason, detail), merged, spans, headKeys, altFanRow, bareModel: starts.length >= 2 && blocks.length > 1, engineModel: !sec && layoutRole(s) === "engine_maker" && !block.some((l) => /^(engine|alternator|发动机|柴油机|发电机)\s*(model|type|ref\.?|型号)|^power\s*model|动力型号|^(diesel\s*)?engine$|^(发动机|柴油机)$|^(generator|alternator)$|power factor|excitation|voltage regulat|发电机/i.test(cellsOf(l)[0] || "")) })) {
           const power = c.prime || c.standby || c.rated ? { ...(c.prime ? { prime: c.prime } : {}), ...(c.standby ? { standby: c.standby } : {}), ...(c.rated ? { rated: c.rated } : {}) } : null;
           const rowText = [c.genset, c.engine, c.alternator].filter(Boolean).join(" ");
           // The alternator's "Model" of a section sheet repeating the genset's ("型号 | 30GF" under 发电机参数, chenxing): no alternator.
@@ -2701,12 +2722,12 @@
         }
         return;
       }
-      const hasEngineCol = ENGINE_LBL.test(headerText) || hEng.length > 0 || (s.role === "engine_maker" && !GENSET_LBL.test(headerText + " " + title));
+      const hasEngineCol = ENGINE_LBL.test(headerText) || hEng.length > 0 || (layoutRole(s) === "engine_maker" && !GENSET_LBL.test(headerText + " " + title));
       const hasAltCol = ALT_LBL.test(headerText) || hAlt.length > 0;
       const ownAlt = hasAltCol && /alternator\s*model/i.test(headerText) ? OWN_ALT.find((x) => x.supplierId === s.id && x.n.includes(+t.n))?.code || null : null;
       const own = (c) => !!ownAlt && ownAlt.test(String(c).trim());
       // An engine maker's own engine table: the first cell of each row is the engine.
-      const engineTable = s.role === "engine_maker" && !GENSET_LBL.test(headerText) && !/genset|generator set|机组/i.test(cellsOf(t.header?.[0] || "")[0] || "");
+      const engineTable = layoutRole(s) === "engine_maker" && !GENSET_LBL.test(headerText) && !/genset|generator set|机组/i.test(cellsOf(t.header?.[0] || "")[0] || "");
       const altFirst = (t.header || []).map(cellsOf).some((h) => {
         const a = h.map((x, i) => (altTitle(x) && !GENSET_LBL.test(x) ? i : -1)).filter((i) => i >= 0), e = h.map((x, i) => (engTitle(x) ? i : -1)).filter((i) => i >= 0);
         return a.length === 1 && e.length === 1 && a[0] < e[0] && a[0] > h.findIndex((x) => x);
@@ -2806,7 +2827,7 @@
         // one, "| Model | 1 5 GF | Model | F3L912D |"): which code is which part is not known from a row (chat-luong-3 LROW).
         if (cells.some((c) => /^(型号|model|机组型号|type)$/i.test(c))) { note(t, ti, ri, "dòng là cặp nhãn | giá trị", line); return; }
         const rowText = raw.join(" ");
-        const freq = tailHz || freqIn(rowText) || tFreq;
+        const freq = tailHz || freqIn(rowText) || (captionBoth(s, t0, line) ? freqIn(headerText + " " + title) : tFreq);
         let gi = -1, ei = -1, ai = -1;
         if (engineTable) ei = codes[0];
         else {
@@ -3015,9 +3036,10 @@
   // added. `engine` / `alt`: the cell under the source's "Engine Model" / "Alternator Model" title (cellsOf of the row); only
   // that cell is read as the part, and only when it is a code. The outputs of such a table are read by its titles only.
   const HEADER_LINES = [
-    ...[["KDGC22S", "50Hz 3 phases+4 wires, 400/230V, pf 0.8."], ["KDGC27S1", "60Hz 3 phases+4 wires, 220/127V, pf 0.8."]].map(([first, hz]) => ({
+    // Bản cào 12/12/2026 (PR dữ liệu 4 NCC) ghi dòng mô tả 60 Hz là "generator set s" (dòng 168 của 137.md), chép nguyên văn.
+    ...[["KDGC22S", "sets", "50Hz 3 phases+4 wires, 400/230V, pf 0.8."], ["KDGC27S1", "set s", "60Hz 3 phases+4 wires, 220/127V, pf 0.8."]].map(([first, sets, hz]) => ({
       supplierId: "camda-generator", n: 137, header: "| Open Type | kVA | kW | kVA | kW", first, engine: 5, alt: 6,
-      add: [`| Camda diesel generator sets powered by Cummins, open type. ${hz}`, "| Genset Model | Standby power | Prime power | Engine Model | Alternator Model | Dimension L×W×H（mm) | Weight (kg)"] })),
+      add: [`| Camda diesel generator ${sets} powered by Cummins, open type. ${hz}`, "| Genset Model | Standby power | Prime power | Engine Model | Alternator Model | Dimension L×W×H（mm) | Weight (kg)"] })),
     { supplierId: "camda-generator", n: 158, header: "| Open Type | kVA | kW | kVA | kW", first: "KDGP8S", engine: 5,
       add: ["| Camda Diesel Generator Set s powered by Perkins, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8.", "| Genset Model | Standby power | Prime power | Engine Model | Dimension L×W×H（mm) | Weight (kg)"] },
     { supplierId: "camda-generator", n: 158, header: "| Open Type | kVA | kW | kVA | kW", first: "KDGP10S1", engine: 5,
@@ -3048,6 +3070,27 @@
   const TABLE_CAPTIONS = [
     ["camda-generator", 138, "| KDGC22S | 27 | 22 | 25 | 20 | 4B3.9-G2 | PI144E | 2350×1133×1516", "| | Camda diesel generator sets powered by Cummins, silent type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
     ["camda-generator", 155, "| KDGC660S | 800 | 660 | 725 | 580 | 4006-23TAG2A | LSA49.1M6 | 6058×2438×2591 | 10370", "| camda containerized Diesel Generator Set s powered by Perkins 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    // camda lượt cào 12/12/2026 (PR dữ liệu 4 NCC, quyết định điều phối 12/12 câu 4): n157 Perkins silent (bảng 50 Hz + bảng 60 Hz),
+    // n167 Yuchai open (16 bảng một dòng dưới MỘT dòng mô tả 50Hz, giữa chỉ là dòng bảng). n160 (khí Yuchai) KHÔNG có dòng mô tả Hz
+    // (chỉ "| Frequency | 50Hz / 60Hz" của trang) nên để trống.
+    ["camda-generator", 157, "| KDGP8S | 10 | 8 | 9 | 7 | 403D-11G | 2200×1033×1304 | 896", "| Camda diesel generator sets powered by Perkins, silent type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 157, "| KDGP10S1 | 12 | 10 | 11 | 9 | 403D-11G | 2200×1033×1304 | 946", "| Camda diesel generator set s powered by Perkins, silent type. 60Hz 3 phases+4 wires, 220/127V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY33S | YC4D60-D21 | 33/30 | EG180-40N2/40KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY50S | YC4D85Z-D20 | 50/45 | EG225-50N2/50KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY66S | YC4A110Z-D20 | 66/60 | EG225-60N2/60KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY88S | YC6B135Z-D20 | 88/80 | EG225-80N2/80KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY100S | YC6B155L-D21 | 100/90 | EG225-90N2/90KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY110S | YC6B180L-D20 | 110/100 | EG225-100N2/100KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY132S | YC6A200Z-D20 | 132/120 | EG280-120N/120KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY154S | YC6A230L-D20 | 154/140 | EG280-140N/140KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY165S | YC6A245L-D21 | 165/150 | EG280-160N/160KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY220S | YC6MK350L-D20 | 220/200 | EG280-200N/200KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY250S | YC6MK420L-D20 | 250/220 | EG280-230N/230KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY310S | YC6T550L-D21 | 310/280 | EG315-280N/280KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY330S | YC6T550L-D21 | 330/300 | EG315-300N/300KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY400S | YC6T600L-D22 | 400/360 | EG315-360N/360KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY440S | YC6T660L-D20 | 440/400 | EG315-400N/400KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
+    ["camda-generator", 167, "| KDGY600S | YC6TD840L-D20 | 600/550 | EG355-560N/560KW", "| | camda Diesel Generator Set s powered by Yuchai, open type. 50Hz 3 phases+4 wires, 400/230V, pf 0.8."],
     ["mecca-power", 101, "| MC22C | 22 | 17.6 | 20 | 16 | 4B3.9-G11 | CN | 5.7 | 4L | 3.9 | M", "| Powered by DCEC CUMMINS Series 50HZ 400/230 V 22-550KVA"],
     ["mecca-power", 101, "| MC28C | 28 | 22 | 25 | 20 | 4B3.9-G11 | CN | 7.1 | 4L | 3.9 | M", "| Powered by DCEC CUMMINS 60HZ 220-480 V 33-550KVA"],
     ["mecca-power", 101, "| MC66C | 66 | 53 | 60 | 48 | QSB3.9-G2 | CN | 18 | 4L | 3.9 | ECU", "| Powered by DCEC CUMMINS Series 50HZ 400/230 V 22-550KVA"],
@@ -3068,8 +3111,105 @@
     ["mecca-power", 188, "| MC41M | 41 | 33 | 37.5 | 30 | 4BTA3.9-GM47 | 47 | 12.0 | 4L | 3.9 | 1750*750*1130 | 850", "| CUMMINS Marine Series 50HZ 400/230 V 41-1100KVA"],
     ["mecca-power", 190, "| CCFJ-20 | 28 | 22 | 25 | 20 | 4BTA3.9-GM47 | 12 | 4L | 3.9 | E | 1670*850*1270 | 800", "| DCEC Cummins Marine Diesel Generator Set 50HZ 430/230V 20-132KW"],
     ["mecca-power", 190, "| CCFJ-150 | 206 | 165 | 188 | 150 | NT855-D(M) | 47 | 6L | 14 | E | 2760*1000*1790 | 2700", "| CCEC Cummins Marine Diesel Generator Set 50HZ 400/230V 150-1500KW"],
+    // web-dot-5 PR 1 (điều phối 13/12/2026, Khoa duyệt đợt 5): walter-yangzhou "| 50HZ" / "| 60 HZ" và ettes-power "| … (50Hz, 1500rpm)"
+    // là dòng một ô ngay trên tiêu đề bảng (giữa chỉ có dòng bảng). Bỏ, không đưa vào: ettes n158 "MTU Gensets List (60Hz, 1800rpm)" mà câu
+    // dưới bảng ghi "based on standard ratings of 50Hz/400V", n171 bảng EC-30B6 "(50Hz, 1500rpm)" mà câu dưới ghi "based on 60Hz, 1800rpm"
+    // (trang tự mâu thuẫn: tần số để trống); ettes n196 dòng Hz có nhiều ô (không phải chú thích của bảng).
+    ["walter-yangzhou", 101, "| WET-C2090 | 2090 | 2000 | Cummins | KTA50-G16B | 6200*2300*2550", "| 50HZ"],
+    ["walter-yangzhou", 101, "| WET-YC2063 | 2063 | 1875 | Yuchai | YC16VTD2510-D32 | 5300*2400*2600", "| 60 HZ"],
+    ["walter-yangzhou", 102, "| WET-C1100 | 1100 | 1000 | Cummins | KTA38-G5 | 4400*1800*2400", "| 50HZ"],
+    ["walter-yangzhou", 102, "| WET-CU1038 | 1038 | 938 | Cummins | KTA38-G2B | 4450*1700*2360", "| 60 HZ"],
+    ["walter-yangzhou", 103, "| WET-C500 | 500 | 450 | Cummins | KTA19-G3 | 3400*1400*1900", "| 50HZ"],
+    ["walter-yangzhou", 103, "| WET-CU525 | 525 | 500 | Cummins | QSZ13-G3 | 3100*1250*1850", "| 60 HZ"],
+    ["walter-yangzhou", 104, "| WET-C215 | 215 | 200 | Cummins | 6CTAA8.3-G2 | 2600*900*1560", "| 50HZ"],
+    ["walter-yangzhou", 104, "| WET-CU209 | 209 | 190 | Cummins | 6CTA8.3-G2 | 2500*900*1560", "| 60 HZ"],
+    ["walter-yangzhou", 105, "| WET-C30 | 30 | 27 | Cummins | 4B3.9-G2 | 1800*850*1300", "| 50HZ"],
+    ["walter-yangzhou", 105, "| WET-CU28 | 28 | 25 | Cummins | 4B3.9-G11 | 1900*800*1400", "| 60 HZ"],
+    ["walter-yangzhou", 106, "| WET-24 | 30 | 24 | 27 | 22 | 4B3.9-G2 | 1800*850*1300", "| 50HZ"],
+    ["walter-yangzhou", 106, "| WET-22 | 28 | 22 | 25 | 20 | 4B3.9-G11 | 1900*800*1400", "| 60HZ"],
+    ["walter-yangzhou", 107, "| WET-8 | 10 | 8 | 9 | 7 | 403A-11 G1 | 1350*500*1090", "| 50HZ"],
+    ["walter-yangzhou", 107, "| WET-10 | 13 | 10 | 11 | 9 | 403D-11G | 1350*500*1090", "| 60HZ"],
+    ["walter-yangzhou", 108, "| WET-23 | 28.75 | 23 | 25 | 20 | WP2.3D25E200 | 1500*750*1050", "| 50HZ"],
+    ["walter-yangzhou", 109, "| WET-23 | 28.75 | 23 | 25 | 20 | YC4V35-D20 | 1700*650*1000", "| 50HZ"],
+    ["walter-yangzhou", 109, "| WET-22 | 27.5 | 22 | 25 | 20 | YC4V35-D21 | 1400*650*1000", "| 60HZ"],
+    ["walter-yangzhou", 110, "| WET-16 | 20 | 16 | 18.75 | 15 | 4Z2.3-G11 |", "| 50Hz"],
+    ["walter-yangzhou", 110, "| WET-22 | 27.5 | 22 | 25 | 20 | 4Z2.3-G21 | 1800*820*1247", "| 60Hz"],
+    ["walter-yangzhou", 111, "| WET-70 | 87.5 | 70 | 85 | 68 | TAD530GE | 2200*800*1500", "| 50HZ"],
+    ["walter-yangzhou", 112, "| WET-550 | 687.5 | 550 | 625 | 500 | S6R2-PTA-C | 3600*1600*2300", "| 50HZ"],
+    ["walter-yangzhou", 113, "| WET-6 | 8 | 6 | 7 | 5 | SP103NA | 1500*750*1030", "| 50HZ"],
+    ["walter-yangzhou", 113, "| WET-8 | 10 | 8 | 9 | 7 | SP103NE | 1500*750*1050", "| 60HZ"],
+    ["walter-yangzhou", 114, "| CCFJ40YW | 40 | 50 | 50/400 | 4BTA3.9-GM47 | 47/1500 | 4 | 102*102 | 3.9 | 10.02 | 1810*730*1280 | 1000", "| 50HZ"],
+    ["walter-yangzhou", 115, "| CCFJ24JW | 24 | 30 | 50/400 | D226B-3CD | 30/1500 | 3 | 105*120 | 3.117 | 5.52 | 1580*1200*1180 | 1130", "| 50HZ"],
+    ["walter-yangzhou", 115, "| CCFJ24JW | 24 | 30 | 60/440 | D226B-3CD1 | 40/1800 | 3 | 105*120 | 3.117 | 5.52 | 1580*1200*1180 | 1130", "| 60HZ"],
+    ["walter-yangzhou", 115, "| CCFJ350JW | 350 | 437.5 | 50/400 | 6M26CD447E200 | 406/1500 | 6 | 150*150 | 15.9 | 69 | 3500*1500*1800 | 4000", "| 50HZ"],
+    ["walter-yangzhou", 116, "| CCFJ50JW | 50 | 62.5 | 60/480 | 4BTA3.9-GM65 | 65/1800 | 4 | 102*102 | 3.9 | 12.53 | 1740*850*1270 | 850", "| 60HZ"],
+    ["walter-yangzhou", 116, "| CCFJ30JW | 30 | 37.5 | 50/400 | 4BTA3.9-GM47 | 47/1500 | 4 | 102*102 | 3.9 | 6.39 | 1650*850*1270 | 760", "| 50HZ"],
+    ["walter-yangzhou", 116, "| CCFJ40JW | 40 | 50 | 50/400 | B3.9CMII64G | 47/1500 | 4 | 102*102 | 3.9 | 8.8 | 1750*850*1350 | 950", "| 50HZ"],
+    ["walter-yangzhou", 116, "| CCFJ150JW | 150 | 187.5 | 50/400 | NT855-DM | 180/1500 | 6 | 140*152 | 14 | 28.65 | 300*1050*1650 | 2600", "| 50HZ"],
+    ["walter-yangzhou", 2002, "| WET-220 | 275 | 220 | 250 | 200 | YC6MK350L-D20 | 2900*1100*1600", "| 50HZ"],
+    ["walter-yangzhou", 2003, "| WET-200 | 250 | 200 | 237.5 | 190 | WP10D238E200 | 2850*1040*1580", "| 50HZ"],
+    ["ettes-power", 101, "| EM-66B5 | 66 | 93 | E0834LE322 | 80 | 4.L | 4.6 | 36.5% | 45.0% | 81.5% |", "| MAN Biogas Engine Generator & CHP (50Hz, 1500rpm)"],
+    ["ettes-power", 101, "| EM-66B6 | 66 | 93 | E0834LE322 | 80 | 4.L | 4.6 | 36.5% | 45.0% | 81.5% |", "| MAN Biogas Cogeneration & CHP (60Hz, 1800rpm)"],
+    ["ettes-power", 102, "| EJ-300N5 | 300 | 375 | JC15DT | 350 | 6.L | 15 | 37.2 % | 46.5 % | 83.1 % |", "| CNPC Series Natural Gas Engine Generators & CHPs (50Hz, 1000rpm)"],
+    ["ettes-power", 102, "| EJ-300N6 | 300 | 375 | JC15DT | 350 | 6.L | 15 | 37.2 % | 46.5 % | 83.1 % |", "| CNPC Series Natural Gas Engine Generations & CHPs (60Hz, 1200rpm)"],
+    ["ettes-power", 103, "| ※TCG-400N5 | 400 | 404 | TCG3016V08 CG132-8 | 436 | 8.V | 17.5 | 43.1% | 43.6% | 86.7% |", "| MWM Natural Gas Generations & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 103, "| TCG-400N6 | 400 | 427 | TCG3016V8 CG132-8 | 436 | 8.V | 17.5 | 42.1% | 45.0% | 87.1% |", "| MWM Natural Gas Generating Sets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 104, "| ☆EM-35N5 | 35 | / | E0834E312 | 37 | 4.L | 4.6 | 32.0% | / | / |", "| MAN Natural Gas Generators & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 104, "| EM-50N6 | 50 | 79 | E0834E302 | 62 | 4.L | 4.6 | 34.0% | 49.0% | 83.0% |", "| MAN Natural Gas Generating Sets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 105, "| EC-30N5 | 30 | 45 | 4BT3.9-G | 45 | 4.L | 3.9 | 32.5 % | 48.7 % | 81.2 % |", "| Cummins Natural Gas Generators & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 105, "| EC-30N6 | 30 | 45 | 4BT3.9-G | 45 | 4.L | 3.9 | 32.5 % | 48.7 % | 81.2 % |", "| Cummins Natural Gas Generators & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 143, "| ET-300 | 220 | 275 | 240 | 300 | 6R1600G10F | 274 | 6.L | TBA | 3120*1180*1800 | 2950 |", "| Models List of MTU Gensets ( 50Hz, 1500rpm)"],
+    ["ettes-power", 143, "| ET-880 | 640 | 800 | 704 | 880 | 12V2000G45 | 780 | 12.V | TBA | 3971*1848*2150 | 5080 |", "| Models List of MTU Gensets (60Hz, 1800rpm)"],
+    ["ettes-power", 144, "| EC-22 | 18 | 20 | 20 | 22 | 4B3.9-G11 | 22/30 | 4.L | 3.9 | 1820*760*1280 | 850 |", "| Models List of Cummins Diesel Gensets (50Hz, 1500rpm)"],
+    ["ettes-power", 144, "| EC-30 | 22 | 28 | 24 | 30 | 4B3.9-G | 30/40 | 4.L | 3.9 | 1820*760*1280 | 876 |", "| Cummins Gensets List (60Hz, 1800rpm)"],
+    ["ettes-power", 145, "| EC-40M5 | 40 | 50 | 4BTA3.9-GM47 | 47/63 | 4.L | 3.9 | 1670x850x1270 | 800 |", "| Models List of Cummins Marine Gensets (50Hz, 1500rpm)"],
+    ["ettes-power", 145, "| EC-40M6 | 40 | 50 | 4BTA3.9-GM65 | 65/87 | 4.L | 3.9 | 1670x850x1270 | 700 |", "| Models List of Cummins Marine Gensets (60Hz, 1800rpm)"],
+    ["ettes-power", 146, "| EP-10 | 7 | 9 | 8 | 10 | 403A-11G1★ | TBA | 3.L | TBA | 1150*500*1100 | 280 |", "| Perinks Gensets List (50Hz, 1500rpm)"],
+    ["ettes-power", 146, "| EP-12 | 9 | 11 | 10 | 12 | 403D-11G ★ | TBA | 3.L | TBA | 1300*690*1320 | 280 |", "| Perinks Gensets List (60Hz, 1800rpm)"],
+    ["ettes-power", 147, "| EC-28 | 20 | 25 | 22 | 28 | 4B3.9-G | 27/36 | 4.L | 3.9 | 1820*760*1280 | 876 |", "| Models List of Cummins Diesel Gensets (50Hz, 1500rpm)"],
+    ["ettes-power", 147, "| EC-30 | 22 | 28 | 24 | 30 | 4B3.9-G | 30/40 | 4.L | 3.9 | 1820*760*1280 | 876 |", "| Cummins Gensets List (60Hz, 1800rpm)"],
+    ["ettes-power", 148, "| EH-130M5 | 130 | 163 | TBD234V6 | 186/249 | 6.V | 10.8 | 2300x1122x1800 | 3000 |", "| Deutz Gensets List (50Hz, 1500rpm)"],
+    ["ettes-power", 148, "| EH-180M6 | 180 | 225 | TBD234V6 | 222/297 | 6.V | 10.8 | 2300x1122x1800 | 3000 |", "| Deutz Gensets List (60Hz, 1800rpm)"],
+    ["ettes-power", 159, "| ES-750 | 546 | 682 | 600 | 750 | S6R2-PTA-C | 635 | 6.L | TBA | 3560*1420*2050 | 5150 |", "| Models List of Mitsubishi Gensets (50Hz, 1500rpm)"],
+    ["ettes-power", 159, "| ES-600 | 435 | 544 | 480 | 600 | S6A3-PTA-S | TBA | 6.L | TBA | 3560*1420*2050 | 4885 |", "| Models List of Mitsubishi Gensets (60Hz, 1800rpm)"],
+    ["ettes-power", 160, "| EC-40M5 | 40 | 50 | 4BTA3.9-GM47 | 47/63 | 4.L | 3.9 | 1670x850x1270 | 800 |", "| Models List of Cummins Marine Gensets (50Hz, 1500rpm)"],
+    ["ettes-power", 160, "| EC-40M6 | 40 | 50 | 4BTA3.9-GM65 | 65/87 | 4.L | 3.9 | 1670x850x1270 | 700 |", "| Models List of Cummins Marine Gensets (60Hz, 1800rpm)"],
+    ["ettes-power", 164, "| EP-12 | 9 | 11 | 10 | 12 | 403D-11G ★ | TBA | 3.L | TBA | 1300*690*1320 | 280 |", "| Models List of Perinks Gensets (60Hz, 1800rpm)"],
+    ["ettes-power", 171, "| EC-30B5 | 30 | 45 | 4BTA3.9-G | 37 | 4.L | 3.9 | 32.5 % | 48.4 % | 80.9 % |", "| Cummins Biogas Generation & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 172, "| EJ-500B5 | 500 | 649 | G12V190ZLT | 550 | 12.V | 71 | 36.2 % | 47.0 % | 83.2 % |", "| CNPC Series Biogas Generating Sets & CHPs (50Hz, 1000rpm)"],
+    ["ettes-power", 172, "| EJ-500B6 | 500 | 649 | G12V190ZLT | 550 | 12.V | 71 | 36.2 % | 47.0 % | 83.2 % |", "| CNPC Series Biogas Gensets & CHPs (60Hz, 1200rpm)"],
+    ["ettes-power", 173, "| ※TCG -400B5 | 400 | 394 | TCG3016V 8CG132-8 | 436 | 8.V | 17.5 | 42.8% | 42.2% | 85.0% |", "| MWM Series Biogas Power Cogenerations (50Hz, 1500rpm)"],
+    ["ettes-power", 173, "| ※ TCG-400B6 | 400 | 414 | TCG3016V8 CG132-8 | 436 | 8.V | 17.5 | 42.8% | 42.2% | 85.0% |", "| MWM Series Biogas Gensets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 176, "| EC-30N5 | 30 | 45 | 4BTA3.9-G | 45 | 4.L | 3.9 | 32.5% | 48.7% | 81.2% | TBA", "| Models List of Cummins Natural Gas Gensets & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 176, "| EC-30N6 | 30 | 45 | 4BTA3.9-G | 45 | 4.L | 3.9 | 32.5% | 48.7% | 81.2% |", "| Models List of Cummins Natural Gas Gensets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 176, "| EJ-300N5 | 300 | 375 | JC15DT | 350 | 6.L | 15 | 37.2% | 46.5% | 83.1% |", "| Models List of CNPC Natural Gas Gensets & CHPs (50Hz, 1000rpm)"],
+    ["ettes-power", 176, "| EJ-300N6 | 300 | 375 | JC15DT | 350 | 6.L | 15 | 37.2% | 46.5% | 83.1% |", "| Models List of CNPC Natural Gas Gensets & CHPs (60Hz, 1200rpm)"],
+    ["ettes-power", 176, "| ☆EM-35N5 | 35 | / | E0834E312 | 37 | 4.L | 4.6 | 32.0% | / | / | TBA |", "| MAN Natural Gas Gensets & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 176, "| EM-50N6 | 50 | 79 | E0834E302 | 62 | 4.L | 4.6 | 34.0% | 49.0% | 83.0% | TBA", "| MAN Natural Gas Gensets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 176, "| ※EW-400N5 | 400 | 404 | TCG3016V08/ CG132-8 | 436 | 8.V | 17.5 | 43.1% | 43.6% | 86.7% | TBA", "| MWM Natural Gas Gensets & CHP (50Hz, 1500rpm)"],
+    ["ettes-power", 176, "| ※EW-400N6 | 400 | 427 | TCG3016V08/ CG132-V8 | 436 | 8.V | 17.5 | 42.1% | 45.0% | 87.1% | TBA", "| MWM Natural Gas Gensets & CHP (60Hz, 1800rpm)"],
+    ["ettes-power", 178, "| EC-24B5 | 24 | 35 | 4BTA3.9-G | 37 | 4.L | 3.9 | 32.4% | 48.3% | 80.7% |", "| Model List of Cummins Biogas Gensets & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 178, "| EC-24B6 | 24 | 35 | 4BTA3.9-G | 37 | 4.L | 3.9 | 32.4% | 48.3% | 80.7% |", "| Model List of Cummins Biogas Gensets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 178, "| EM-66B5 | 66 | 93 | E0834LE302 | 68 | 4.L | 4.6 | 36.5% | 45.0% | 81.5% |", "| Models List of MAN Biogas Gensets & CHPs (50Hz, 1500rpm)"],
+    ["ettes-power", 178, "| EM-66B6 | 66 | 93 | E0834LE302 | 68 | 4.L | 4.6 | 36.5% | 45.0% | 81.5% |", "| Models List of MAN Biogas Gensets & CHPs (60Hz, 1800rpm)"],
+    ["ettes-power", 178, "| ※ EW-400B5 | 400 | 394 | TCG3016V8/CG132-8 | 436 | 8.V | 17.5 | 42.8% | 42.2% | 85.0% |", "| Models List of MWM Biogas Gensets & CHP (50Hz, 1500rpm)"],
+    ["ettes-power", 178, "| ※ EW-400B6 | 400 | 414 | TCG3016V8/CG132-8 | 436 | 8.V | 17.5 | 42.8% | 42.2% | 85.0% |", "| Models List of MWM Biogas Gensets & CHP (60Hz, 1800rpm)"],
+    ["ettes-power", 186, "| EM-420M5 | 420 | 525 | 5L 16/24 | 450/603 | 5.L | 24.0 | 4151x1390x2354 | 9500 |", "| Models List of MAN HFO/Diesel Marine Gensets (50Hz, 1000rpm)"],
+    ["ettes-power", 186, "| EM-470M5 | 470 | 588 | 5L 16/24 | 500/670 | 5.L | 24.0 | 4151x1390x2354 | 9500 |", "| Models List of MAN HFO/Dieses Marine Gensets (60Hz, 1200 rpm & 900rpm)"],
   ];
   const captionOf = (s, t) => { const r0 = String(t.rows?.[0] ?? "").trim(); const x = TABLE_CAPTIONS.find((e) => e[0] === s.id && e[1] === +t.n && e[2] === r0); return x ? x[3] : ""; };
+  // A row written word for word in a table captioned 50 Hz AND in a table captioned 60 Hz of the same page (walter-yangzhou n102 / n106 /
+  // n107 "| WET-P1375 | 1375 | 1250 | Perkins | 4012-46TWG2A | …", ettes-power n143 / n186; web-dot-5 PR 1): the page says both, so the
+  // caption gives that row no frequency (it stays as the header / title say, here none) instead of two records at 50 and 60 Hz.
+  // Only the suppliers listed (CAPTION_BOTH_IDS): mecca-power n151 writes "Dual Frequency Engine" over both tables, its rows stay as before.
+  const CAPTION_BOTH_IDS = ["walter-yangzhou", "ettes-power"];
+  const captionBoth = (s, t, line) => {
+    if (!CAPTION_BOTH_IDS.includes(s.id)) return false;
+    const hz = (c) => (/\b50\s*hz\b/i.test(c) ? 50 : /\b60\s*hz\b/i.test(c) ? 60 : null);
+    const mine = hz(captionOf(s, t)), row = String(line ?? "").trim();
+    if (mine == null) return false;
+    return (s.specTables || []).some((u) => u !== t && +u.n === +t.n && (u.rows || []).some((r) => String(r).trim() === row) && hz(captionOf(s, u)) === 110 - mine);
+  };
   // mecca-power records still without a frequency (mecca-freq-532, Khoa 25/11/2026: "tìm cùng mã trong hệ thống / internet, có thì lấy tần số, không
   // có thì để trống"). An explicit list "n|genset|[prime kVA, kW, standby kVA, kW]|Hz": the SAME code with the SAME power appears in other mecca
   // records whose frequency is stated (catalog page named "(50Hz)" / "(60Hz)", or a TABLE_CAPTIONS line) and all of them give ONE frequency. Evidence
@@ -4370,13 +4510,17 @@
   // (yihua-fujian n106, 2 rows "Rated Output 80KW", voltage series equal to Stamford's UCI274C-311 sheet): one code with its 80 kW level,
   // written two ways (Khoa 24/11/2026, trung-ma-28.md nhóm 4). Joined with each other only, NOT to the bare "UCI274C" (150+ uses by 37
   // suppliers; the maker's sheet gives no kW). The other "(nnKW)" cells of jinlongteng (UCI224E(48KW), UCI274D(96KW), ...) are not touched.
+  // KH420-14 (pingchang-yangzhou n140, quyet-13-12-ncc, Khoa duyệt 13/12/2026 câu 2): the pages n139 ("KH420-1-4") and n140 ("KH420-14")
+  // write the same alternator word for word otherwise (备用功率 420 kW, 230/400 V, the same set PC-Y400), and the supplier's summary
+  // tables n101 / n102 write "KH420-1-4" on both rows: one alternator KH420-1-4. No other supplier writes "KH420-14" (cn/ 13/12/2026).
   const ALT_CELL_LIST = ["ECP 28-M/4C=ECP28 M4C", "UCI274C(80KW)=UCI274C-80KW",
-    "ECO40-2L/4 C=ECO40 2L4C", "ECO40-2S/4 C=ECO40 2S4C", "ECO40-3S/4 C=ECO40 3S4C", "ECO40-VL/4 C=ECO40 VL4C", "ECP 28-2S/4C=ECP28.2S4C", "ECP32-2S/4C=ECP32 2S4 C"];
+    "ECO40-2L/4 C=ECO40 2L4C", "ECO40-2S/4 C=ECO40 2S4C", "ECO40-3S/4 C=ECO40 3S4C", "ECO40-VL/4 C=ECO40 VL4C", "ECP 28-2S/4C=ECP28.2S4C", "ECP32-2S/4C=ECP32 2S4 C",
+    "KH420-14=KH420-1-4"];
   // Cells of ALT_CELL_LIST whose code also replaces an engine record's `other` (splitEngineCells): the six B1 groups only.
   const ALT_OTHER_CELLS = ["ECO40-2L/4 C", "ECO40-2S/4 C", "ECO40-3S/4 C", "ECO40-VL/4 C", "ECP 28-2S/4C", "ECP32-2S/4C"];
   // The same for ONE supplier's tables only ("supplierId:n:cell"): jinlongteng-fujian n101's 4 rows "UCI274C(80KW)" (JDC105, JDC110,
   // JDC103, JDC94) find the alternator UCI274C-80KW (Khoa 30/11/2026 22:20Z "ok", dung-tich-cot-nham). Not a rule: no other cell.
-  const ALT_OTHER_SUP_CELLS = ["jinlongteng-fujian:101:UCI274C(80KW)"];
+  const ALT_OTHER_SUP_CELLS = ["jinlongteng-fujian:101:UCI274C(80KW)", "pingchang-yangzhou:140:KH420-14"];
   // The genset code of a row written two ways inside one supplier (gop-trung-ma, Khoa 24/11/2026, trung-ma-28.md nhóm 21): kaihua-genset
   // n111 r40 "KH*2000GF" (the only "*" of that table, between KH-1800GF and KH-2200GF; 2750/2500 kVA/kW as in the 5 tables that write "KH-2000GF").
   // "supplierId:cell=code"; the field `genset` of the row's records only. KH-2000GF2 (n109) is another code and stays apart.
@@ -4871,10 +5015,18 @@
       "| KH-364GF | 360 | 288 | 455 | 364 | OC16 071A 02-83 | 5200*2100*2390 | 5300",
       "| KH-316GF | 349 | 279 | 395 | 316 | OC16 071A 02-91 | 5200*2100*2390 | 5300"].map((line) => (
       { supplierId: "kaihua-genset", n: 114, genset: line.split("|")[1].trim(), line, act: "nopower", khoa: "Khoa 19/11/2026", why: "nguồn ghi Standby nhỏ hơn Prime (hai mức tự mâu thuẫn): để trống công suất, không ghép theo độ lớn" })),
+    // kaihua n122 HC-65GF-60 (quyet-13-12-ncc, Khoa duyệt 13/12/2026, trinh-khoa-sang-13-12 câu 1): the row repeats HC-34GF-60's figures
+    // word for word (38 / 35 kVA, 1103A-33G, S1L2-J1, same dimensions) between the 57 and 82 kVA rows: the page's power is very likely
+    // copied. Power left empty, the source's words kept (engine / alternator / dimensions stay as read). Not a guess at the real figure.
+    { supplierId: "kaihua-genset", n: 122, genset: "HC-65GF-60", line: "| HC-65GF-60 | 38 | 35 | 1103A-33G | S1L2-J1 | 1760*760*1380 | 2290*1060*1680 | Download", act: "nopower", khoa: "Khoa 13/12/2026", why: "[kaihua n122] dòng HC-65GF-60 chép y số của HC-34GF-60 (38 / 35 kVA, 1103A-33G), nằm giữa máy 57 và 82 kVA: công suất web rất có thể sai, để trống" },
     // huatai-yangzhou n111 700/800/850GF ("140/165", the engine's bore / stroke under the output title, catalog-b nopower
     // 19/11/2026): the whole table now takes the set's power from its name (NAMED_POWER, Khoa 20/11/2026).
     // mpmc MS530-2: "Standby Power: 553kVA/530kW" under "Prime Power: 602kVA" and the label table's "663kVA / 530kW".
     { supplierId: "mpmc-powertech", n: 114, genset: "MS530-2", line: "Standby Power: 553kVA/530kW", act: "drop", khoa: "Khoa 19/11/2026", why: "nguồn tự mâu thuẫn (standby 553 kVA và 663 kVA, nhỏ hơn prime 602 kVA): bỏ dòng" },
+    // elitech n174 (trang chủ, lượt cào 12/12/2026): ô động cơ "Baudouin 12M26" là TÊN HỌ động cơ, không phải mã; đọc thành khoá "12M26" thì
+    // fact của tờ họ Baudouin (12 xi lanh, dung tích…) gắn vào khoá đó thay cho mã thật (12M26G2D0/S…), soát top 30 IB2400208175#0. Bỏ
+    // bản ghi của dòng (chữ nguồn giữ nguyên trong cn/ và sources/); test du-lieu-4-ncc kiểm mã thật của họ 12M26 còn đủ.
+    { supplierId: "elitech-power", n: 174, genset: "EPS1100WC-3S", line: "| EPS1100WC-3S | Baudouin 12M26 | 1000 | 800 | 1100 | 880 | Stage II | Stamford | DSE | 50/60 | 3 | Link", act: "drop", khoa: "Khoa 12/12/2026 (PR dữ liệu 4 NCC, qua điều phối)", why: "\"Baudouin 12M26\" là tên họ động cơ, không phải mã động cơ: bỏ khoá động cơ của dòng, giữ chữ nguồn" },
     // `dropspec` (catalog-b2): the row stays, only the listed spec keys of the row are left out (the source gets ONE figure
     // wrong; the rest of the row is read as before). Not a rule: no other row changes.
     // Weight: 1,440 kg on a 1,600 kW set and 5,500 kg on a 20 kW set (the same page's 4B3.9-G2 row of the 20 kW set says 600 kg).

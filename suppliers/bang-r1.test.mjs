@@ -143,7 +143,7 @@ test("ngoại lệ kaihua n114: 4 dòng OC16 giữ bản ghi, công suất để
     assert.equal(by(g)[0].power, null, g);
     assert.match(by(g)[0].model, /^OC16 071A 02-\d\d$/);
   }
-  assert.equal(notes.filter((x) => x.reason === "ngoại lệ theo dòng").length, 4);
+  assert.equal(notes.filter((x) => x.reason === "ngoại lệ theo dòng" && x.n === 114).length, 4); // n122 HC-65GF-60: quyet-13-12-ncc
   assert.deepEqual(by("KH-512GF")[0].power, { standby: { kVA: 706, kW: 565 }, prime: { kVA: 640, kW: 512 } });
   assert.deepEqual(by("KH-200GF")[0].power, { rated: { kVA: 250, kW: 200 } }); // như 82587105 ("None" ở cột Standby)
 });
