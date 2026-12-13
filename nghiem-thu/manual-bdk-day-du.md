@@ -1,18 +1,18 @@
 # manual-bdk-day-du: phần trích manual bộ điều khiển (13/12/2026)
 
 ## Kết luận
-- Ba PR nháp, chồng nhau, chưa merge: #1598 (DSE7410 / 7420 MKII) → #1599 (7 sổ tay MKII / MKIII, 3110, 8680) → @@PR3@@ (13 sổ tay từ lô Khoa chép sang 13/12). Chỉ thêm dữ liệu, không PDF, không ảnh, không trọn bộ manual.
+- Ba PR nháp, chồng nhau, chưa merge: #1598 (DSE7410 / 7420 MKII) → #1599 (7 sổ tay MKII / MKIII, 3110, 8680) → #1602 (13 sổ tay từ lô Khoa chép sang 13/12). Chỉ thêm dữ liệu, không PDF, không ảnh, không trọn bộ manual.
 - DSE7420 MKII: chức năng HSMT IB2600603983 tìm được dòng chứng minh 16/27 → 27/27; DSE7410 MKII 14/27 → 26/27; DSE8620 MKII 19/27 → 27/27.
 - Mọi bản trích so lại với chữ PDF: 0 dòng sai.
-- 11 sổ tay chỉ trích ra ngoài git, chưa nạp (mục "Đã trích, chưa nạp"): 8 quyển chờ #1584, 3 quyển không rõ đời.
-- Còn thiếu: 6110 / 6120 MKII và 44xx MKII (hai quyển trong lô là tiếng Tây Ban Nha), 8710 (quyển này không có chương cảnh báo), và manual ComAp (trang hãng đòi đăng nhập).
+- 12 sổ tay chỉ trích ra ngoài git, chưa nạp (bảng ở mục "Manual còn thiếu"): 9 quyển chờ #1584 (có DSE6110 / 6120 MKII bản tiếng Anh), 3 quyển không rõ đời.
+- Còn thiếu: 44xx MKII (quyển trong lô là tiếng Tây Ban Nha), 8710 (quyển này không có chương cảnh báo), và manual ComAp (trang hãng đòi đăng nhập).
 
 ## Kiểm
 | | PR 1 | PR 2 | PR 3 |
 |---|---|---|---|
-| verify | 0 lỗi | 0 lỗi | @@V3@@ |
-| quality --check | không xấu đi | không xấu đi | @@Q3@@ |
-| Test suppliers | CI đạt (trọn bộ) | CI đạt (trọn bộ) | @@T3@@ |
+| verify | 0 lỗi | 0 lỗi | 0 lỗi |
+| quality --check | không xấu đi | không xấu đi | không xấu đi |
+| Test suppliers | CI đạt (trọn bộ) | CI đạt (trọn bộ) | 15 tệp test BĐK đạt trên máy; trọn bộ xem CI của #1602 |
 | Bộ thấp nhất đủ (1.428 gói có chữ HSMT, 264 gói nêu chức năng truyền thông, chỉ so model Deep Sea) | 0 gói đổi | 0 gói đổi; 174 dòng đổi tên DSE4510 → DSE4510 MKII, điểm giữ nguyên | 0 gói, 0 dòng đổi |
 | Top 30 (`do-gop.mjs`) | CHƯA ĐO; theo mã không đổi | **CHƯA ĐO, cần đo trước khi merge**: DSE4510 MKII từ không có thành có tờ | CHƯA ĐO; theo mã không đổi |
 
@@ -88,6 +88,7 @@ Phần trích bỏ: lỗi của mô-đun mở rộng và bộ sạc DSENet, ch�
 | Bản trích | Sổ tay | Vì sao chưa nạp |
 |---|---|---|
 | DSE6110-6120 | 057-095 ISSUE 3.5 | model chưa có tờ trong repo, chờ #1584 (suppliers/CLAUDE.md dòng 97); 25 NCC, 10 gói HSMT nhắc DSE6120 |
+| DSE6110-6120-MKII | 057-236 ISSUE 2 (tiếng Anh) | như trên; khi nạp: DSE6120 MKII 0 → 21/27, DSE6110 MKII 0 → 20/27; 5 NCC, 1 gói HSMT nhắc DSE6120 MKII |
 | DSE72xx-73xx | 057-074 ISSUE 15 | như trên (7310 / 7320 đời cũ: 43 NCC nhắc DSE7320); quyển chung nên 7210 / 7220 cũng để lại |
 | DSE7110-7120 | 057-113 ISSUE 3 | như trên |
 | DSEG8600, DSEG8900, DSEG8660, DSEG7300, DSEG7400 | 057-323, 343, 325, 389, 394 | model chưa có tờ; 0 NCC, 0 gói HSMT nhắc |
@@ -95,7 +96,7 @@ Phần trích bỏ: lỗi của mô-đun mở rộng và bộ sạc DSENet, ch�
 | DSE44xx-057-111 | 057-111 ISSUE 4 | quyển tự ghi "Mk2", không rõ đời |
 | DSE7510-MK1 | 057-088 ISSUE 11 | quyển ghi "MK1", tờ trong repo ghi DSE7510 trơn |
 
-**Deep Sea, còn thiếu tệp:** DSE6110 / 6120 MKII bản tiếng Anh (điều phối đang tìm); DSE44xx MKII (tệp trong lô cũng là tiếng Tây Ban Nha); DSE7120 MKII (1 NCC nhắc); DSE6610 / 6620; DSE7450; DSE7570. DSE8710: có quyển 057-124 nhưng không có chương cảnh báo / đo lường đánh số nên không trích.
+**Deep Sea, còn thiếu tệp:** DSE44xx MKII (tệp trong lô là tiếng Tây Ban Nha, cần bản tiếng Anh); DSE7120 MKII (1 NCC nhắc); DSE6610 / 6620; DSE7450; DSE7570. DSE8710: có quyển 057-124 nhưng không có chương cảnh báo / đo lường đánh số nên không trích.
 
 **ComAp, trang hãng đòi đăng nhập** (401, đã dừng), tiền tố `https://www.comap-control.com/productfile/`:
 
