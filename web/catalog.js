@@ -6773,6 +6773,19 @@
     {"supplierId": "green-power-generators", "n": 108, "genset": "GP630 A/H", "line": "| GP630 A/H | O | 567 | 627 | DP180LA | E | 10 | 94.2 | 320 | 3400 | 1400 | 2100 | 3970 | | | |", "act": "dropspec", "keys": ["cyl"], "khoa": "Khoa 08/12/2026 (điều phối, đo top 30 #1343)", "why": "[green-power n108 GP630 A/H] mã động cơ theo tờ riêng là DP158CC; xi lanh / dung tích của bảng tổng là của mã khác (DP180LA) và tờ DP158CC đã bị bỏ hai số này: để trống"},
     {"supplierId": "green-power-generators", "n": 108, "genset": "GP700 A/H", "line": "| GP700 A/H | O | 640 | 710 | DP180LB | E | 10 | 103.8 | 320 | 3400 | 1400 | 2100 | 4000 | | | |", "act": "dropspec", "keys": ["cyl"], "khoa": "Khoa 08/12/2026 (điều phối, đo top 30 #1343)", "why": "[green-power n108 GP700 A/H] mã động cơ theo tờ riêng là DP158CD; xi lanh / dung tích của bảng tổng là của mã khác (DP180LB) và tờ DP158CD đã bị bỏ hai số này: để trống"}
   ];
+  // cgm-italia catalog 2026 (n5001, catalog-cgm.mjs): mã động cơ in sai so với dòng web n101 của CÙNG tổ máy (Khoa 13/12/2026 qua điều
+  // phối, #1632: "Ngoại lệ sửa cho đúng"; test `catalog-cgm.test.mjs`). Căn cứ kiểm được: cùng model, cùng công suất prime / stand-by
+  // kVA / kW, mọi ô số liệu khác (M/E, cấp khí thải, tiêu hao ¾ tải, bồn, mã / kg / kích thước bản trần và bản vỏ, dB(A), tủ) trùng dòng
+  // web (e80F, e100F 17 ô; 30B 16 ô, web không ghi tiêu hao). Mã đúng là mã của dòng web; chữ in gốc giữ trong rows / sources/cgm-italia/5001.md.
+  // Nhờ vậy dòng catalog vào đúng cấu hình của dòng web, không thành cấu hình thứ hai. 2500CU "QKS60G23" KHÔNG sửa (Khoa 13/12/2026:
+  // giữ như in, đánh dấu nghi in sai: 17 NCC khác ghi "QSK60-G23" cho tổ 2500 / 2000 prime, 2750 / 2200 stand-by như 2500CU; "QKS" không NCC
+  // nào khác ghi; cgm không có dòng web / tờ 2500CU).
+  const CGM_CATALOG_SUA = [
+    ["e80F", "| e80F | 80 | 64 | 88 | 70,4 | N45TE1P | E | 3A | 15,1 | 120 | B100 | 1.135 | 2100x1000x1800 | C100 | 1.390 | 2300x1085x1670 | 69 | QM100 | QA100", "N45TE1P", "N45TE1P.S550", "FPT N45TE1P.S550"],
+    ["e100F", "| e100F | 100 | 80 | 110 | 88 | N45TE2P | E | 3A | 18,8 | 120 | B100 | 1.155 | 2100x1000x1800 | C100 | 1.410 | 2300x1085x1670 | 69 | QM100 | QA100", "N45TE2P", "NEF45TE2P.S550", "FPT NEF45TE2P.S550"],
+    ["30B", "| 30B | 30 | 24 | 33 | 26,4 | 4M6G6D0/S | E | 0 | 7,1 | 100 | B50 | 610 | 1650x850x1600 | C30 | 785 | 1800x885x1335 | 69 | QM45 | QA60", "4M6G6D0/S", "4M06G6D0/S", "4M06G6D0/S"],
+  ].map(([genset, line, from, to, web]) => ({ supplierId: "cgm-italia", n: 5001, genset, line, act: "setmodel", from, to, khoa: "Khoa 13/12/2026 (qua điều phối, #1632)",
+    why: `[cgm-italia n5001 ${genset}] catalog 2026 in "${from}"; dòng web n101 cùng tổ máy ghi "${web}", cùng công suất và mọi ô số liệu: mã theo dòng web` }));
   // longkai tờ hai cột (soát #1542 N4, điều phối 12/12/2026): since #1542 the engine's "| Prime power | KW | N" no longer gives the set's kW,
   // so these sheets keep only the set's "Rated prime power | kva". Each sheet's own heading line "| <make> Generator | Prime Power: xKW/yKVA"
   // gives the set's kW, word for word. An explicit list (n + set + the line), not a rule: only sheets whose line is written exactly so, its kVA
@@ -6901,7 +6914,7 @@
   ].map(([n, genset, line, kW, kVA]) => ({ supplierId: "longkai-power", n, genset, line, act: "headkw", level: "prime", kW, kVA, khoa: "điều phối 12/12/2026 (soát #1542 N4)",
     why: `[longkai-power n${n} ${genset}] dòng tiêu đề tờ "${line}": kW tổ máy ${kW} theo dòng đó (kVA ${kVA} trùng bảng, kW trùng số trong tên)` }));
   function rowExceptions(s, list, note) {
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...LONGKAI_HEAD_KW].filter((x) => x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...CGM_CATALOG_SUA, ...LONGKAI_HEAD_KW].filter((x) =>x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {

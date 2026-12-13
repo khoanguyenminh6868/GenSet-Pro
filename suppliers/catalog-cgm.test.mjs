@@ -80,4 +80,13 @@ test("bản ghi n5001: số dấu phẩy đọc đúng, ô đúng cột", () => 
   // "1.135" kg (dấu chấm hàng nghìn) không đọc thành 1,135 kg: khối lượng không ra bản ghi.
   assert.ok(out.every((o) => !(o.specs || []).some((s) => s.key === "weight")));
   assert.equal(by.get("v225B").model, "6M13G6D5/S");
+  // Mã in sai sửa theo dòng web cùng tổ máy (CGM_CATALOG_SUA, Khoa 13/12/2026); chữ in gốc vẫn ở dòng.
+  for (const [g, printed, web] of [["e80F", "N45TE1P", "N45TE1P.S550"], ["e100F", "N45TE2P", "NEF45TE2P.S550"], ["30B", "4M6G6D0/S", "4M06G6D0/S"]]) {
+    assert.equal(by.get(g).model, web, g);
+    assert.ok(by.get(g).line.includes(` ${printed} `), g);
+    const w = C.fromSupplier(rec).find((o) => o.n === 101 && o.genset === g && o.kind === "engine");
+    assert.equal(C.keyOf(w.model), C.keyOf(web), g);
+  }
+  // "QKS60G23" giữ như in (nghi in sai, không sửa).
+  assert.equal(by.get("2500CU").model, "QKS60G23");
 });
