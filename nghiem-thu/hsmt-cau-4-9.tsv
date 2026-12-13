@@ -1,0 +1,125 @@
+
+# A. brandSyncOf đổi — PR mục 1–4
+nguồn	gói	trước	sau	đọc của lô cùng gói	câu trích sau	đoạn đọc sau
+HSMT	IB2400218348	3/3 engine+alternator+controller	không	không	(động cơ, đầu phát, bảng điều khiển) cùng một hãng sản xuất. Hoặc	sản xuất máy phát điện và các hãng sản xuất các bộ phận chính của máy phát điện (động cơ, đầu phát, bảng điều khiển) cùng một hãng sản xuất
+HSMT	IB2500177769	3/3 engine+alternator+controller	3/3 engine+alternator+controller (chỉ đổi câu trích)	3/3 engine+alternator+controller	bảo hành bởi một nhà sản xuất duy nhất nhằm đảm	Tổ máy phát điện bao gồm: Động cơ, đầu phát, bảng điều khiển ... phải được thiết kế, sản xuất và bảo hành bởi một nhà sản xuất duy nhất nhằm đảm bảo độ ổn định, tin cậy của hệ thống
+HSMT	IB2500394492	2/2 alternator+controller	3/3 engine+alternator+controller	3/3 engine+alternator+controller	cùng một nhãn hiệu	+ Tổ máy phát điện đồng bộ bao gồm động cơ, đầu phát điện, bảng điều khiển, vỏ chống ồn cùng một nhãn hiệu + Nhà sản xuất tổ máy có các chứng nhận ISO9001, ISO14001, ISO 45001 + Kích thước tổ máy phát điện cả vỏ chống ồn
+HSMT	IB2500448140	không	3/3 engine+alternator+controller	3/3 engine+alternator+controller	bởi một nhà sản xuất duy nhất nhằm	Tổ máy phát điện bao gồm: Động cơ, đầu phát, bảng điều khiển ... phải được thiết kế, sản xuất và bảo hành bởi một nhà sản xuất duy nhất nhằm đảm bảo độ ồn định, tin cậy của hệ thống
+HSMT	IB2600194231	không	3/3 engine+alternator+controller	3/3 engine+alternator+controller	1 | Ching loại: bởi một hãng duy nhất.	+ Tổ máy phát điện phải có động cơ, đầu phát và bộ dieu khiên được sản xuat và bảo hành 1 | Ching loại: bởi một hãng duy nhất
+HSMT	IB2600253287	2/2 alternator+controller	3/3 engine+alternator+controller	3/3 engine+alternator+controller	xuất bởi cùng một nhà sản xuất và có xác nhận, cam	- Các thành phân chính của tô máy phát điện (động cơ, đầu phát điện, bộ điều khiển) được thiết kế, sản xuất bởi cùng một nhà sản xuất và có xác nhận, cam 3 |Tính đồng bộ của tổ máy phát điện kết của oa sản xuất hoặc đơn vị được ủy quyền về nội dung này
+HSMT	IB2600327799	không	3/3 engine+alternator+controller	3/3 engine+alternator+controller	Tính đồng bộ	Máy phát điện, động cơ, đầu phát, bảng điều khiển, vỏ chống ồn cùng Tính đồng bộ một thương hiệu, cùng một hãng sản xuất Xuất xứ G7
+
+# B. originOfHsmt / partOriginOfHsmt đổi — PR mục 1–4
+nguồn	gói	trước	sau	bộ phận (thương hiệu/nơi)	câu trích trước	câu trích sau
+HSMT	IB2300018261	g7 genset origin	không	engine:- alternator:- controller:-	G7	
+HSMT	IB2300062472	g7 parts origin	không	engine:- alternator:- controller:-	nhóm G7, OECD	
+HSMT	IB2300067330	g7 parts origin	không	engine:- alternator:- controller:-	Thương hiệu bảng Thuộc các hãng các nước G7 hoặc Không	
+HSMT	IB2300191244	g7 parts origin	không	engine:- alternator:- controller:-	3 Xuất xứ: G7	
+HSMT	IB2500553750	không	g7 parts origin	engine:brand alternator:brand controller:origin		- Động cơ yêu cầu thương hiệu G7, xuất xứ Asian
+lô	IB2300249535	không	g7 genset origin	engine:origin alternator:origin controller:-		Xuất xứ hãng sản xuất máy phát điện: Hãng sản xuất thuộc các nước khối G7 hoặc tương đương; máy do hãng các nước G7 sản xuất, lắp ráp tại các nước G7 hoặc tại các nước không thuộc G7
+lô	IB2300369012	không	g7eu genset origin	engine:origin alternator:- controller:origin		Tổ máy 1000 kVA: Xuất xứ: Xuất xứ các thành phần chính (động cơ diesel, máy phát, bộ điều khiển, ACB): EU/G7; container 20 feet DNV 2.7-1 xuất xứ châu Á
+lô	IB2500084609	không	g7 parts origin	engine:brand alternator:brand controller:-		Phần I - Máy 15kVA/16.5kVA 3 pha: Động cơ - hãng, thương hiệu, xuất xứ: Chọn hãng động cơ phù hợp công suất, ưu tiên Kubota, Yanmar, Perkin…; thương hiệu G7; xuất xứ khối các nước ASEAN
+lô	IB2500211376	không	g7 parts origin	engine:brand alternator:brand controller:-		Máy 15kVA/16.5kVA 3 pha (mục I): Động cơ - hãng, thương hiệu, xuất xứ: Chọn hãng phù hợp công suất, ưu tiên Kubota, Yanmar, Perkin…; thương hiệu G7; xuất xứ khối các nước ASEAN
+lô	IB2500386628	không	g7 parts origin	engine:origin alternator:origin controller:-		Tổ máy phát điện diesel hàng hải (hạng mục 1): Động cơ - Model, nhà sản xuất, xuất xứ: Model C18 hoặc tương đương; nhà sản xuất chính hãng; xuất xứ G7.
+lô	IB2500553750	không	g7 parts origin	engine:brand alternator:brand controller:origin		Máy phát điện 200 kVA: Động cơ (thương hiệu, xuất xứ): Động cơ thương hiệu G7, xuất xứ Asian
+
+# C. Lượt theo cỡ / phần đổi (lô) — PR mục 1–4
+gói	lượt trước	lượt sau
+IB2300249535	một cỡ: không; đồng bộ không	một cỡ: g7 genset origin; đồng bộ không
+IB2300369012	một cỡ: không; đồng bộ 2/2 engine+controller	một cỡ: g7eu genset origin; đồng bộ 2/2 engine+controller
+IB2400592848	một cỡ: g20 parts origin; đồng bộ 2/2 engine+alternator	8,5 kVA – Phần A: g7 parts origin; đồng bộ không | 8,5 kVA – Phần B: g20 parts origin; đồng bộ 2/2 engine+alternator
+IB2500084609	một cỡ: không; đồng bộ không	một cỡ: g7 parts origin; đồng bộ không
+IB2500211376	một cỡ: không; đồng bộ không	một cỡ: g7 parts origin; đồng bộ không
+IB2500386628	một cỡ: không; đồng bộ không	một cỡ: g7 parts origin; đồng bộ không
+IB2500553750	một cỡ: không; đồng bộ không	một cỡ: g7 parts origin; đồng bộ không
+
+# F. brandSyncOf đổi — PR mục 5 (PDF hai cột)
+nguồn	gói	trước	sau	đọc của lô cùng gói	câu trích sau	đoạn đọc sau
+HSMT	IB2200021336	không	3/3 engine+alternator+controller	3/3 engine+alternator+controller	ATS yêu cầu cùng một hãng sản xuất để	I Máy phát điện 120KVA Máy phát điện mới 100% 1 Tổ máy Máy phát điện mới 100%, nhập khẩu nguyên chiếc, động cơ, đầu phát, bảng điều khiển và tủ tự động chuyển nguồn ATS yêu cầu cùng một hãng sản xuất để đảm bảo tính đồng bộ nguyên chiếc, động cơ, đầu phát, bảng điều khiển và tủ t
+HSMT	IB2200069368	không	2/2 alternator+controller	2/2 alternator+controller	Đầu phát của máy phát điện đồng bộ thương hiệu với thương	. Yêu cầu chung Đầu phát của máy phát điện đồng bộ thương hiệu với thương hiệu của tổ máy phát điện hiệu của tổ máy phát điện 2 ‖ D Yêu cầu về hệ thống điều khiển 1 Yêu cầu chung Bảng điều khiển của máy phát điện đồng bộ cùng thương hiệu với thương hiệu của tổ máy phát điện Là th
+HSMT	IB2300089882	2/2 engine+alternator	3/3 engine+alternator+controller	3/3 engine+alternator+controller	A Tổ máy phát điện thống điều khiển được lắp ráp hoàn thiện đồng bộ bởi một	TT Mô tả Nội dung yêu cầu đáp ứng A Tổ máy phát điện Máy phát điện diesel, bao gồm động cơ, đầu phát và hệ thống điều khiển được lắp ráp hoàn thiện đồng bộ bởi một nhà sản xuất
+HSMT	IB2300119452	không	3/3 engine+alternator+controller	3/3 engine+alternator+controller	ráp đồng bộ từ một nhà sản xuất máy	- phát hiện có của Công ty Các bộ phận của tổ máy phát điện: Động cơ diezel, đầu phát điện, bộ điều khiển, bộ tăng áp động cơ, bộ lọc gió vào động cơ... phải được thiết kế, sản xuất và lắp ráp đồng bộ từ một nhà sản xuất máy phát điện Máy phát mới phải đảm bảo tính tương thích và
+HSMT	IB2300239791	không	2/2 engine+alternator	2/2 engine+alternator	Tính đồng bộ được sản xuất bởi một hãng hoặc một	Toàn bộ tổ máy, động cơ, đầu phát đều Tính đồng bộ được sản xuất bởi một hãng hoặc một Không đề xuất hoặc đề xuất không phù hợp yêu cầu không phù hợp yêu cầu thương hiệu
+HSMT	IB2400164837	3/3 engine+alternator+controller	3/3 engine+alternator+controller (chỉ đổi câu trích)	3/3 engine+alternator+controller	nguồn ATS yêu cầu cùng một hãng sản xuất	I Máy phát điện dự phòng Máy phát điện mới 100% 1 Tổ máy Máy phát điện bao gồm động cơ, đầu phát, bảng điều khiển và tủ tự động chuyển nguồn ATS yêu cầu cùng một hãng sản xuất để đảm bảo tính đồng bộ (toàn bộ thông số cung cấp rõ ràng trong hồ sơ chào thầu bằng catalog hay tài li
+HSMT	IB2400367420	không	3/3 engine+alternator+controller	3/3 engine+alternator+controller	- Tính đồng bộ thương hiệu kế, sản xuất và lắp ráp bởi một nhà sản xuất duy nhất	- Tính đồng bộ thương hiệu Tổ máy phát điện phải là loại đồng bộ với động cơ dầu diesel, đầu phát điện và bộ điều khiển tích hợp được thiết kế, sản xuất và lắp ráp bởi một nhà sản xuất duy nhất nhằm đảm bảo tính đồng bộ và chất lượng, tổ máy lắp ráp OEM sẽ không được
+HSMT	IB2400375383	không	3/3 engine+alternator+controller	-	thiết kế, sản xuất và lắp ráp cùng	- Tính đồng bộ Tổ máy phát điện phải là loại đồng bộ với động cơ dầu Diesel, đầu phát điện và bộ điều khiển tích hợp được thiết kế, sản xuất và lắp ráp cùng một nhà sản xuất nhằm đảm bảo tính đồng bộ và chất lượng
+HSMT	IB2400440257	3/3 engine+alternator+controller	3/3 engine+alternator+controller (chỉ đổi câu trích)	3/3 engine+alternator+controller	Máy phát điện bao gồm động cơ, đầu phát, bảng điều khiển và tủ tự động chuyển nguồn ATS yêu cầu cùng một hãng sản xuất để đảm bảo tính đồng bộ (toàn bộ thông số cung cấp rõ ràng trong hồ sơ chào thầu bằng catalog và link tham chiếu website của nhà sản xuất)	Tổ máy Máy phát điện bao gồm động cơ, đầu phát, bảng điều khiển và tủ tự động chuyển nguồn ATS yêu cầu cùng một hãng sản xuất để đảm bảo tính đồng bộ (toàn bộ thông số cung cấp rõ ràng trong hồ sơ chào thầu bằng catalog và link tham chiếu website của nhà sản xuất) 2 Số lượng 01 m
+HSMT	IB2400448320	không	3/3 engine+alternator+controller	3/3 engine+alternator+controller	thiết kế, sản xuất và lắp ráp cùng	- Tính đồng bộ Tổ máy phát điện phải là loại đồng bộ với động cơ dầu Diesel, đầu phát điện và bộ điều khiển tích hợp được thiết kế, sản xuất và lắp ráp cùng một nhà sản xuất nhằm đảm bảo tính đồng bộ và chất lượng
+HSMT	IB2400496799	2/2 engine+alternator	3/3 engine+alternator+controller	3/3 engine+alternator+controller	8 Tính đồng bộ khiển do cùng 01 thương hiệu và lắp	Tổ máy phát Diesel là loại đồng bộ: 8 Tính đồng bộ 9 Yêu cầu vận hành 10 Xuất xứ bao gồm động cơ, đầu phát, bảng điều khiển do cùng 01 thương hiệu và lắp ráp đồng bộ tại nhà máy chính hãng của nhà sản xuất máy phát điện Máy có chế độ tự động vận hành và thủ công, chế độ dừng khẩn
+HSMT	IB2400564384	không	2/2 engine+alternator	2/2 engine+alternator	Đồng bộ với thương hiệu đầu phát điện,	2 Yêu cầu đối với động cơ Hãng sản xuất, 2.1 model, xuất xứ: Đồng bộ với thương hiệu đầu phát điện, đảm bảo máy hoạt động với độ tin cậy cao nhất
+HSMT	IB2500039578	không	3/3 engine+alternator+controller	3/3 engine+alternator+controller	và lắp ráp đồng bộ từ một nhà sản xuất.	G1-32, AS 1359, CSA C22.2, UL, CE hoặc tương đương Các bộ phận của tổ máy phát điện: động cơ diesel, đầu phát điện, bộ điều khiển, bộ tăng áp động cơ, bộ lọc gió vào động cơ, … được thiết kế, sản xuất và lắp ráp đồng bộ từ một nhà sản xuất
+HSMT	IB2500068145	2/2 alternator+controller	3/3 engine+alternator+controller	3/3 engine+alternator+controller	Tổ máy phát điện đồng bộ cùng	theo thông số kỹ thuật bên dưới I TỔ MÁY PHÁT ĐIỆN Tổ máy phát điện đồng bộ cùng một nhà sản xuất bao gồm động cơ, đầu phát, bộ điều khiển, Pô Tổ máy thoát khói được sản xuất đồng bộ bởi nhà sản xuất máy phát điện
+HSMT	IB2500177769	3/3 engine+alternator+controller	3/3 engine+alternator+controller (chỉ đổi câu trích)	3/3 engine+alternator+controller	bảo hành bởi một nhà sản xuất duy nhất nhằm đảm	. Mới 100%, có CO & CQ, bảng kiểm tra tải của nhà máy Tổ máy phát điện bao gồm: Động cơ, đầu phát, bảng điều khiển ... phải được thiết kế, sản xuất và bảo hành bởi một nhà sản xuất duy nhất nhằm đảm bảo độ ổn định, tin cậy của hệ thống
+HSMT	IB2500271735	không	3/3 engine+alternator+controller	3/3 engine+alternator+controller	bộ do cùng một hãng sản	Bình dầu theo máy >=350 lít Chế độ vận hành Tính đồng bộ của hàng hóa Catalogue Vận hành tự động (auto) hoặc điều khiển bằng tay (manual) Tổ máy phát gồm (Động cơ, đầu phát, điều khiển) đồng bộ do cùng một hãng sản xuất Catalogue tổ máy được đóng dấu của nhà sản xuất, nếu là tiến
+HSMT	IB2500314001	không	2/2 engine+alternator	2/2 engine+alternator	3 Nhãn hiệu Nhãn hiệu cùng với nhãn hiệu tổ máy	đạt 3 Nhãn hiệu Nhãn hiệu cùng với nhãn hiệu tổ máy Năm sản xuất 2025 trở lại đây 4 Đạt 5 Loại động cơ Diesel 4 kỳ, làm mát bằng nước Đạt Tốc độ vòng quay 6 1.500 vòng/phút ±5% Đạt định mức Không đạt Không đạt Không đạt đạt ‖ III Yêu cầu đối với đầu phát điện 1 Hãng sản xuất Nhà 
+HSMT	IB2500390999	không	2/2 engine+alternator	2/2 engine+alternator	Nhãn hiệu Nhãn hiệu cùng với nhãn hiệu đầu phát Đạt	II Yêu cầu đối với động cơ Hãng sản xuất Nhà thầu cung cấp thông tin Đạt Xuất xứ Nhà thầu cung cấp thông tin Đạt Nhãn hiệu Nhãn hiệu cùng với nhãn hiệu đầu phát Đạt Năm sản xuất Từ tháng 11/2024 trở về sau Đạt Loại động cơ Diesel 4 kỳ, làm mát bằng nước Đạt Không đạt Không đạt Kh
+HSMT	IB2600325773	không	3/3 engine+alternator+controller	-	bộ, khung đế do cùng một thương	- Yêu cầu chung + Tính đồng bộ Động cơ Diesel, đầu phát điện, bộ điều khiển đồng bộ, khung đế do cùng một thương hiệu sản xuất đầu phát điện, bộ điều khiển đồng bộ, khung đế do cùng một thương
+HSMT	IB2600327799	không	3/3 engine+alternator+controller	3/3 engine+alternator+controller	bảng điều khiển, vỏ chống ồn cùng	Dung tích bình nhiên liệu ≥400 Lít Tính đồng bộ Máy phát điện, động cơ, đầu phát, bảng điều khiển, vỏ chống ồn cùng một thương hiệu, cùng một hãng sản xuất bảng điều khiển, vỏ chống ồn cùng một thương hiệu, cùng một hãng sản
+lô	IB2200026268	không	3/3 engine+alternator+controller	-	Máy phát điện mới 100%, nhập khẩu nguyên chiếc, động cơ, đầu phát, bảng điều khiển và tủ tự động chuyển nguồn ATS yêu cầu cùng một hãng sản xuất để đảm bảo tính đồng bộ	. Máy phát điện mới 100%, nhập khẩu nguyên chiếc, động cơ, đầu phát, bảng điều khiển và tủ tự động chuyển nguồn ATS yêu cầu cùng một hãng sản xuất để đảm bảo tính đồng bộ Số lượng Công suất Hệ số công suất
+lô	IB2400564384	không	2/2 engine+alternator	-	Máy 500 kVA: Động cơ - Hãng sản xuất, model, xuất xứ: Đồng bộ với thương hiệu đầu phát điện, đảm bảo máy hoạt động với độ tin cậy cao nhất	Máy 500 kVA: Động cơ - Hãng sản xuất, model, xuất xứ: Đồng bộ với thương hiệu đầu phát điện, đảm bảo máy hoạt động với độ tin cậy cao nhất
+
+# D. Top 30 lô — PR mục 1–4
+lượt	kiểu	dòng vào	dòng ra	hạng 1 trước	hạng 1 sau
+IB2300249535#0	đổi	4	30	wintpower|3TNM68GGE|PI044D||WTYM6|4/5|5/6|3TNM68GGE|PI044D|TALA40C|WT164A|1700X850X1050|12	aj-power|403D11G|MA1114B||AJ10|50HZ|SINGLEPHASE|1500|66|73||403D11GDERATE|MA1114B|AJ10EMIS
+IB2300369012#0	đổi	27	29	shanhua|4008TAG2|S6L1DE41||STANDBYPOWER(50HZ)备用功率|880KW/1100KVA|PRIMEPOWER(50HZ)�	genmac|12M26G1100/5||ZEUSG1000BO1100100012M26G1100/51500DIESEL1231804003QTVA73204100210020
+IB2400592848#0	đổi	0	10	depco-power|S4L2||11	depco-power|S4L2||11
+IB2400592848#1	chỉ nhánh				kaihua-genset|403D11G|S0L1H1||HC10GF|10|9|403D11G|S0L1H1|1300*690*1320|1710*880*1350|DOWNL
+IB2500084609#0	đổi	8	8	wintpower|D1703|PI044F||WTKU17|12/150|13/165|D1703|PI044F|TALA40D|WT164C|1850X850X1050|140	wintpower|D1703|PI044F||WTKU17|12/150|13/165|D1703|PI044F|TALA40D|WT164C|1850X850X1050|140
+IB2500386628#0	đổi	13	13	rise-power|CATC18|LC7024F||C18|600|480|660|528|CATC18|LC7024F|6|1813|<135|38|82|3910*1461*	rise-power|CATC18|LC7024F||C18|600|480|660|528|CATC18|LC7024F|6|1813|<135|38|82|3910*1461*
+IB2500553750#0	đổi	23	23	uleengen|WP10D200E200|UCI274H||UW200GF|160|200|WP10D200E200|182|6L|126×130|9726|374|UCI27	fdk-energy|NT855GA|UCDI274J|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DAT
+# tổng: {"luot":1127,"same":1120,"doi":7,"hang1":3,"diemKhac":27,"errA":0,"errB":0}
+
+# E. Top 30 chữ HSMT thật — PR mục 1–4
+lượt	kiểu	dòng vào	dòng ra	hạng 1 trước	hạng 1 sau
+IB2300018261#0	đổi	30	30	genmac|1506AE88TAG5||EXPERTG300PO3303001506AE88TAG51500DIESEL6880090019QTVA732030001260194	kaihua-genset|6M16G350/5|TALA46F||HCBD330|330|300|6M16G350/5|TALA46F||3890*1460*2150|DOWNL
+IB2300062472#0	đổi	19	0	voltgent|3TNV80FNGGE|||VYM105S5|10|8|9|7|YANMAR|3TNV80FNGGE|[EN][RU][ES][PT]	rise-power|3N17D|SLW88||RXL8|8/10|9/11|3N17D|SLW88|1400×550×900|580
+IB2300067330#0	đổi	13	7	ade-power|4M06G2D0/S|||STANDBYPOWER(ESP)RATING|12KVA/96KW|PRIMEPOWER(PRP)RATING|11KVA/88KW	ade-power|4M06G2D0/S|||STANDBYPOWER(ESP)RATING|12KVA/96KW|PRIMEPOWER(PRP)RATING|11KVA/88KW
+IB2300191244#0	đổi	16	16	camda-generator|6LTAA89G2|UCDI274K||KDGC220SL|275|220|250|200|6LTAA89G2|UCDI274K|3600×133	fdk-energy|6LTAA89G2|UCDI274K||CD275V1/H1CONTACT|275KVA/220KW|250KVA/200KW|6LTAA89G2|CUMMI
+IB2400218348#0	đổi	6	6	fdk-energy|4B39G12|S1L2J1||CD33/H1CONTACT|33KVA/26KW|30KVA/24KW|4B39G12|CUMMINS(CHINADONGF	fdk-energy|1103A33G|S0L2P1||P33/H1CONTACT|33KVA/26KW|30KVA/24KW|1103A33G|PERKINSCHINA|STAM
+IB2400218348#1	đổi	5	5	fdk-energy|6LTAA89G2|UCDI274K||CD275V1/H1CONTACT|275KVA/220KW|250KVA/200KW|6LTAA89G2|CUMMI	fdk-energy|6LTAA89G2|UCDI274K||CD275V1/H1CONTACT|275KVA/220KW|250KVA/200KW|6LTAA89G2|CUMMI
+IB2400592848#0	đổi	10	25	depco-power|S4L2||11	depco-power|S4L2||11
+IB2400592848#1	chỉ nhánh				depco-power|S4L2||11
+IB2500448140#0	đổi	7	7	koten-power|6ZTAA13G2|HCI544C||KC425D5|340|425|374|4675|6ZTAA13G2|HCI544C	koten-power|6ZTAA13G2|HCI544C||KC425D5|340|425|374|4675|6ZTAA13G2|HCI544C
+IB2500553750#0	đổi	23	23	uleengen|WP10D200E200|UCI274H||UW200GF|160|200|WP10D200E200|182|6L|126×130|9726|374|UCI27	fdk-energy|NT855GA|UCDI274J|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DAT
+IB2600194231#0	đổi	3	3	sanq-power|NEF45TM3S500|UCI274D||SQFP132|106/132|96/120|NEF45TM3S500|UCI274D|4L|45	sanq-power|NEF45TM3S500|UCI274D||SQFP132|106/132|96/120|NEF45TM3S500|UCI274D|4L|45
+IB2600327799#2	đổi	2	1	genmac|6M16G350/5||EXPERTG300BO3503206M16G350/51500DIESEL6900090017QTVA7320300013002200392	genmac|6M16G350/5||EXPERTG300BO3503206M16G350/51500DIESEL6900090017QTVA7320300013002200392
+# tổng: {"luot":36,"same":24,"doi":12,"hang1":5,"diemKhac":4,"errA":0,"errB":0}
+
+# G. Top 30 lô — PR mục 5
+lượt	kiểu	dòng vào	dòng ra	hạng 1 trước	hạng 1 sau
+IB2200026268#0	đổi	2	0	wintpower|3TNM68GGE|PI044D||WTYM6|4/5|5/6|3TNM68GGE|PI044D|TALA40C|WT164A|1700X850X1050|12	wintpower|3TNM68GGE|PI044D||WTYM6|4/5|5/6|3TNM68GGE|PI044D|TALA40C|WT164A|1700X850X1050|12
+IB2200026268#1	đổi	6	6	kaihua-genset|1103A33G|S0L2P1||HC34GF|33|30|1103A33G|S0L2P1|1760*760*1380|2290*1060*1680|D	kaihua-genset|1103A33G|S0L2P1||HC34GF|33|30|1103A33G|S0L2P1|1760*760*1380|2290*1060*1680|D
+IB2400564384#0	đổi	5	5	sunkings|6ZTAA13G4|DC24V||MODELNUMBER:|SHX500|ENGINEMODEL|6ZTAA13G4|BORE×STROKE|159MMX159	sunkings|6ZTAA13G4|DC24V||MODELNUMBER:|SHX500|ENGINEMODEL|6ZTAA13G4|BORE×STROKE|159MMX159
+# tổng: {"luot":1126,"same":1123,"doi":3,"hang1":0,"diemKhac":0,"errA":0,"errB":0}
+
+# H. Top 30 chữ HSMT thật — PR mục 5
+lượt	kiểu	dòng vào	dòng ra	hạng 1 trước	hạng 1 sau
+IB2200021336#0	đổi	3	3	stone-power|6BTAA59G2|UCI274E||SC125E5|110|100|138|125|6BTAA59G2|UCI274E|MP1044|WHI274ES	stone-power|6BTAA59G2|UCI274E||SC125E5|110|100|138|125|6BTAA59G2|UCI274E|MP1044|WHI274ES
+IB2200069368#0	đổi	4	4	sanq-power|NEF45TM3S500|UCI274D||SQFP132|106/132|96/120|NEF45TM3S500|UCI274D|4L|45	sanq-power|NEF45TM3S500|UCI274D||SQFP132|106/132|96/120|NEF45TM3S500|UCI274D|4L|45
+IB2300119452#0	đổi	6	6	fdk-energy|QSK60G23|S7L1DJ41||CG2750EV1H1CONTACT|2750KVA/2200KW|2500KVA/2000KW|QSK60G23|CU	fdk-energy|QSK60G23|S7L1DJ41||CG2750EV1H1CONTACT|2750KVA/2200KW|2500KVA/2000KW|QSK60G23|CU
+IB2300239791#0	đổi	5	5	sanq-power|NEF45AM2S500|UCI224D||SQFP55|44/55|40/50|NEF45AM2S500|UCI224D|4L|45	sanq-power|NEF45AM2S500|UCI224D||SQFP55|44/55|40/50|NEF45AM2S500|UCI224D|4L|45
+IB2400448320#0	đổi	6	6	sanq-power|1106A70TAG2|UCI274F||SQP160|132/165|120/150|1106A70TAG2|UCI274F|WUXI|1760|2864|	sanq-power|1106A70TAG2|UCI274F||SQP160|132/165|120/150|1106A70TAG2|UCI274F|WUXI|1760|2864|
+IB2400448320#1	đổi	7	7	gb-power|1606AE93TAG5|HCI444D|STANDARDFEATURES|MODEL|GBP300|STANDBYPOWER(50HZ)|264KW/330KV	gb-power|1606AE93TAG5|HCI444D|STANDARDFEATURES|MODEL|GBP300|STANDBYPOWER(50HZ)|264KW/330KV
+IB2400564384#0	đổi	8	8	fdk-energy|WP13D490E310|NIANFENGNF354D||W550H1CONTACT|550KVA/440KW|500KVA/400KW|WP13D490E3	camda-generator|KTA19G4|HCI544D||KDGC440S|550|440|500|400|KTA19G4|HCI544D|3350×1280×1934
+IB2500271735#0	đổi	9	9	fdk-energy|6CTAA83G2|UCI274H||CD220V1/H1CONTACT|220KVA/176KW|200KVA/160KW|6CTAA83G2|CUMMIN	fdk-energy|6CTAA83G2|UCI274H||CD220V1/H1CONTACT|220KVA/176KW|200KVA/160KW|6CTAA83G2|CUMMIN
+IB2600327799#2	đổi	2	1	genmac|6M16G350/5||EXPERTG300BO3503206M16G350/51500DIESEL6900090017QTVA7320300013002200392	genmac|6M16G350/5||EXPERTG300BO3503206M16G350/51500DIESEL6900090017QTVA7320300013002200392
+# tổng: {"luot":42,"same":33,"doi":9,"hang1":1,"diemKhac":0,"errA":0,"errB":0}
+
+# M1. Top 30 so với main 3d78af17 — #1569
+lượt	kiểu	dòng vào	dòng ra	hạng 1 trước	hạng 1 sau
+IB2300249535#0	đổi	4	30	bobig-power|D905|BW164A||BK7|5/6|6/7|D905|7|BW164A|1750×850×1030	aj-power|403D11G|MA1114B||AJ10|50HZ|SINGLEPHASE|1500|66|73||403D11GDERATE|MA1114B|AJ10EMIS
+IB2300369012#0	đổi	27	29	yongcai-elecmama|KTA38G5|LVI634E||YCM800CC|1100|880|1000|800|CCEC|KTA38G5|880970|12|ELECTR	lister-petter|LP625EG10||LP625EG1088096884593380010008761095////////ECUSTAGEIII/$70,581
+IB2400592848#0	đổi	1	10	ade-power|X25G2|S0L1P1||STANDBYPOWER(ESP)RATING|13KVA/13KW|PRIMEPOWER(PRP)RATING|118KVA/11	depco-power|S4L2||11
+IB2400592848#1	chỉ nhánh				comappower|403D11G|||COM12PE|12KVA|10KW|11KVA|9KW|403D11G|3|COM12PE
+IB2500084609#0	đổi	4	4	wintpower|D1703|PI044F||WTKU17|12/150|13/165|D1703|PI044F|TALA40D|WT164C|1850X850X1050|140	wintpower|D1703|PI044F||WTKU17|12/150|13/165|D1703|PI044F|TALA40D|WT164C|1850X850X1050|140
+IB2500386628#0	đổi	13	13	rise-power|CATC18|LC7024F||C18|600|480|660|528|CATC18|LC7024F|6|1813|<135|38|82|3910*1461*	rise-power|CATC18|LC7024F||C18|600|480|660|528|CATC18|LC7024F|6|1813|<135|38|82|3910*1461*
+IB2500553750#0	đổi	24	24	uleengen|WP10D200E200|UCI274H||UW200GF|160|200|WP10D200E200|182|6L|126×130|9726|374|UCI27	fdk-energy|NT855GA|UCDI274J|CUMMINSMODEL:NT855GAGENERALFEATURES:|FDKDIESELGENERATORSET|DAT
+# tổng: {"luot":1127,"same":1120,"doi":7,"hang1":4,"diemKhac":27,"errA":0,"errB":0}
+
+# M2. Top 30 so với main 3d78af17 — #1580
+lượt	kiểu	dòng vào	dòng ra	hạng 1 trước	hạng 1 sau
+IB2200026268#0	đổi	2	0	wintpower|3TNM68GGE|PI044D||WTYM6|4/5|5/6|3TNM68GGE|PI044D|TALA40C|WT164A|1700X850X1050|12	xinzhengfa|S175M|||ZF3GF|3|375|S175M|STC3|1100×600×750|300
+IB2200026268#1	đổi	29	29	kaihua-genset|1103A33G|S0L2P1||HC34GF|33|30|1103A33G|S0L2P1|1760*760*1380|2290*1060*1680|D	yongcai-elecmama|Y4100D|ELECMAMA184G||YCM24YD50|33|26|30|24|YANGDONG|Y4100D|30|ELECMAMA184
+IB2400564384#0	đổi	27	27	sunkings|6ZTAA13G4|DC24V||MODELNUMBER:|SHX500|ENGINEMODEL|6ZTAA13G4|BORE×STROKE|159MMX159	yongcai-elecmama|QSZ13G3|HCI544C||YCM400DC|550|440|500|400|DCEC|QSZ13G3|450470|101L/H|ELEC
+# tổng: {"luot":1126,"same":1123,"doi":3,"hang1":3,"diemKhac":0,"errA":0,"errB":0}
+
