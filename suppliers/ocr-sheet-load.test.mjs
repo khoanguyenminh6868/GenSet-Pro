@@ -1,0 +1,76 @@
+// keypower OCR sheets → cn/ (keypower-pr-du-lieu, điều phối 13/12/2026): the reader's frame is the OCR frame, the loader takes
+// only sheets the gate kept whose model + engine + Hz are the page's, and every stored line is a line of the sheet's source file.
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { sheetLines, decide, webRow } from "./ocr-sheet-load.mjs";
+const here = path.dirname(fileURLToPath(import.meta.url));
+const C = globalThis.GenbidCatalog;
+
+test("KP_OCR_ROWS là bản sao các hàng của khung tờ keypower (khoá, nhãn, đơn vị, số cột, thứ tự)", () => {
+  const tpl = JSON.parse(fs.readFileSync(path.join(here, "sheet-templates", "keypower.json"), "utf8"));
+  const rows = tpl.blocks.flatMap((b) => b.rows.map((r) => [r.key, r.label, r.unit ?? null, r.cols?.length ?? b.cols.length])).filter((r) => r[0] !== "model");
+  assert.deepEqual(C.KP_OCR_ROWS.map((r) => [r[0], r[1], r[2], r[4]]), rows);
+});
+
+const LINES = ["| GENERATOR MODEL | KP-C25P", "| Power | kW/kVA | 20/25 | 22/27.5", "| Rated speed | r.p.m. | 1500", "| Frequency | Hz | 50",
+  "| Power factor | Cosφ | 0.8", "| DIMENSION | OPEN TYPE | SILENT TYPE", "| Dry weight | kg | 950 | -", "| Fuel tank | L | 100 | 100",
+  "| ENGINE | Cummins®", "| Engine model | 4B3.9-G1", "| Compression ratio | 17.3:1", "| Prime power/Speed | 24/1500 (kW/rpm)",
+  "| Standby power/Speed | 27/1500 (kW /rpm)", "| Speed stability (%) | ≤5%", "| Power factor | 0.8"];
+
+test("bộ đọc keypowerOCR: model, công suất hai mức, Hz, động cơ, hãng, bản trần / vỏ, đơn vị công suất động cơ ở unitCell", () => {
+  const o = C.sheetPick("keypower", LINES);
+  assert.equal(o.genset, "KP-C25P");
+  assert.deepEqual(o.power, { prime: { kW: 20, kVA: 25 }, standby: { kW: 22, kVA: 27.5 } });
+  assert.equal(o.freq, 50); assert.equal(o.engine, "4B3.9-G1"); assert.equal(o.brand, "Cummins®");
+  const sp = (k) => o.specs.filter((x) => x.key === k);
+  assert.deepEqual(sp("engPower").map((x) => [x.label, x.value, x.unitCell]), [["Prime power/Speed", "24/1500", "(kW/rpm)"], ["Standby power/Speed", "27/1500", "(kW /rpm)"]]);
+  assert.deepEqual(sp("weight").map((x) => [x.value, x.build]), [["950", "open"]]);
+  assert.deepEqual(o.encSpecs.map((x) => [x.key, x.value, x.build]), [["tank", "100", "enclosed"]]);
+  assert.deepEqual(sp("pf").map((x) => x.value), ["0.8"]); // "Power factor | Cosφ" của tổ máy, không phải hàng đầu phát
+  assert.equal(sp("speed")[0].unitCell, "r.p.m.");
+  assert.ok(!o.rows.includes("| Speed stability (%) | ≤5%")); // không đọc: không là ổn định tần số
+  for (const l of o.rows) assert.ok(LINES.includes(l));
+});
+
+test("bộ đọc: hàng hai cột khi DIMENSION không ghi OPEN TYPE | SILENT TYPE thì không đọc", () => {
+  const o = C.sheetPick("keypower", LINES.map((l) => (l.startsWith("| DIMENSION") ? "| DIMENSION | SILENT TYPE | OPEN TYPE" : l)));
+  assert.ok(!o.specs.some((x) => x.key === "weight" || x.key === "tank"));
+});
+
+const sheet = (keep, extra = {}) => ({ judge: { keep, drop: {}, eye: [], ...extra }, sheet: { fields: { engine: keep.engine ?? ["X"], engineMake: ["Cummins®"] } } });
+const web = webRow(["Frequency: 50Hz", "Model: KP-C25P", "Prime Power (kW/kVA): 20/25", "Engine Model: 4B3.9-G1"]);
+
+test("bộ nạp: chỉ tờ cùng model + động cơ + Hz với trang máy, tờ in mã", () => {
+  const k = { model: ["KP-C25P"], engine: ["4B3.9-G1"], hz: ["50"] };
+  assert.equal(decide(sheet(k), web).ok, true);
+  assert.match(decide(sheet({ ...k, engine: undefined }), web).why, /mã động cơ/);
+  assert.match(decide(sheet({ ...k, model: [null] }), web).why, /model/);
+  assert.match(decide(sheet({ ...k, hz: ["60"] }), web).why, /tần số/);
+  assert.match(decide(sheet({ ...k, engine: ["4B3.9-G2"] }), web).why, /động cơ tờ/);
+  assert.match(decide(sheet(k, { reject: "tờ ghi model khác" }), web).why, /cổng kiểm loại/);
+});
+
+test("bộ nạp: dòng theo khung, cột không nhận ghi '-', hãng như tờ in", () => {
+  const s = sheet({ model: ["KP-C25P"], engine: ["4B3.9-G1"], engineMake: ["CUMMINS"], weight: ["950", null] });
+  assert.deepEqual(sheetLines(s), ["| GENERATOR MODEL | KP-C25P", "| Dry weight | kg | 950 | -", "| ENGINE | Cummins®", "| Engine model | 4B3.9-G1"]);
+});
+
+test("dữ liệu: mỗi tờ OCR một bảng, mọi dòng bảng có trong tệp nguồn, đọc ra đúng một bản ghi động cơ của tờ", () => {
+  const s = JSON.parse(fs.readFileSync(path.join(here, "cn", "keypower.json"), "utf8"));
+  const sheets = s.specTables.filter((t) => C.isSheetNo(t.n));
+  assert.ok(sheets.length > 0);
+  const froms = new Set();
+  for (const t of sheets) {
+    const src = s.sources.find((x) => x.n === t.n), md = fs.readFileSync(path.join(here, src.file), "utf8").split("\n");
+    const from = md.find((l) => l.startsWith("From: "));
+    assert.ok(from && !froms.has(from), `${t.n}: trang máy ghi hai tờ`); froms.add(from);
+    for (const l of t.rows) assert.ok(md.includes(l), `${t.n}: ${l}`);
+    assert.equal(t.title, `Datasheet: ${C.cellsOf(t.rows[0]).pop()}`);
+  }
+  const recs = C.fromSupplier(s).filter((r) => C.isSheetNo(r.n));
+  assert.equal(recs.length, sheets.length);
+  assert.ok(recs.every((r) => r.kind === "engine" && r.sheetParts && r.freq));
+});
