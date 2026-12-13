@@ -2748,6 +2748,13 @@ export const powerAgree = (p, q) => {
 // rows: đã xếp theo rowOrder. → Set các dòng rời danh sách chọn; dòng giữ nhận `sameSet` (mảng { u, a, other, power, specs }).
 // tierOf(r): nhóm xếp của dòng (`tier` của candidates: 0 trước, số lớn xếp sau); mặc định: mọi dòng cùng nhóm.
 const freqAgree = (x, y) => x == null || y == null || x === y;
+// westinpower-tan-so (Khoa duyệt 14/12/2026; chỉ westinpower): tờ khác tần số hoặc điện áp là cấu hình riêng (TP1100TS 60 Hz
+// 220/127 V n1080 ↔ 380/220 V n1083 cùng tên, cùng động cơ). Hai dòng tờ của westinpower (n 1001–1999: tờ đọc bằng mẫu và bảng tờ
+// cũ) chỉ là một tổ máy khi CẢ HAI ghi cùng tần số + điện áp của dòng đầu tờ (`setVolt`, catalog.js setVoltKey); một bên không
+// ghi (bảng tờ cũ n1118 TP220TS: link 50 Hz mà chữ tờ 60 Hz 277/480 V, dòng bảng không ghi điện áp) thì không gộp. Dòng bảng web
+// (n < 1000) như cũ.
+export const setCfgOf = (u) => (u.supplierId === "westinpower" && CAT.setVoltKey(u.freq, u.setVolt)) || null;
+const cfgAgree = (x, y) => x.u.supplierId !== "westinpower" || !(CAT.isSheetNo(x.u.n) && CAT.isSheetNo(y.u.n)) || (!!setCfgOf(x.u) && setCfgOf(x.u) === setCfgOf(y.u));
 // Tên tổ máy của bảng web có hậu tố 60 Hz ĐỨNG SAU số cỡ (soát #1653, điều phối 13/12/2026): "<số><chữ>[- / cách]60",
 // "<số><- / cách>60" hoặc "<số>-6" (PWY900-60, HC34GF60, PWC275D-60, PWY110D-60, P13.5-6). Số cỡ kết thúc bằng 60 KHÔNG phải 60 Hz:
 // PWP60, HC-60, P160, GF-360, KP-6 không khớp. Mẫu điều phối đề xuất /\d(?:(?:[A-Za-z]+|[-/ ])60|-6)$/ bỏ sót "<số><chữ>-60" (quét
@@ -2769,7 +2776,7 @@ export function oneSetRows(rows, tierOf = () => 0, is60 = (r) => !!r.silent60) {
     const keptBare = new Set();
     for (const w of list) {
       if (gone.has(w) || altPartOf(w) || keptBare.has(choiceKey(w))) continue;
-      const p = list.find((x) => x !== w && !gone.has(x) && altPartOf(x) && !!x.u.sheetParts !== !!w.u.sheetParts && freqAgree(w.u.freq, x.u.freq) && powerAgree(w.u.power, x.u.power) && powerAgree(x.u.power, w.u.power));
+      const p = list.find((x) => x !== w && !gone.has(x) && altPartOf(x) && !!x.u.sheetParts !== !!w.u.sheetParts && freqAgree(w.u.freq, x.u.freq) && cfgAgree(w, x) && powerAgree(w.u.power, x.u.power) && powerAgree(x.u.power, w.u.power));
       if (!p) continue;
       const [keep, drop] = w.score > p.score || (w.score === p.score && idx.get(w) < idx.get(p)) ? [w, p] : [p, w];
       if (tierOf(keep) < tierOf(drop)) continue;
@@ -3675,7 +3682,8 @@ export function catalogMd(cat, cap, hints, opts = {}) {
     const { e, u, a } = r, s = sup.get(u.supplierId), fillA = a ? null : (r.sameSet || []).find((x) => x.a || x.other) || null;
     shown.add(u.supplierId);
     if (u.header?.length) headers.set(`${u.supplierId} n ${u.n}\u0000${u.table ?? ""}`, u.header.join(" "));
-    out.push(`### ${i + 1}. ${u.genset || (r.why.some((w) => w.startsWith("tổ máy đúng model")) && u.title ? `bảng "${u.title}" (tổ máy HSMT nêu)` : "(không ghi model tổ máy)")} — động cơ ${e.model}${e.make ? ` (hãng ${e.make}, theo ${[...new Set(e.makes.map((m) => m.via))].join(", ")})` : e.makeConflict ? ` (chưa rõ hãng: nguồn ghi khác nhau ${e.makeConflict.map((x) => x.name).join(" / ")})` : " (nguồn không ghi hãng)"}, đầu phát ${a ? `${a.model}${r.altAsk ? ` (CẦN XÁC NHẬN HÃNG: NCC ghi ${r.altAsk}; không ghi make cho đầu phát của dòng này)` : a.make ? ` (${a.make})` : ""}` : fillA ? `${fillA.a ? `${fillA.a.model}${fillA.a.make ? ` (${fillA.a.make})` : ""}` : fillA.other} (theo dòng cùng tổ máy, ${fillA.u.supplierId} n ${fillA.u.n})` : u.other || "không ghi"}`,
+    // westinpower-tan-so: hai cấu hình cùng tên khác tần số / điện áp (TP1100TS 60 Hz 220/127 V ↔ 380/220 V) phân biệt ngay ở tiêu đề.
+    out.push(`### ${i + 1}. ${u.genset && setCfgOf(u) ? `${u.genset} (tờ: ${u.freq} Hz, ${u.setVolt})` : u.genset || (r.why.some((w) => w.startsWith("tổ máy đúng model")) && u.title ? `bảng "${u.title}" (tổ máy HSMT nêu)` : "(không ghi model tổ máy)")} — động cơ ${e.model}${e.make ? ` (hãng ${e.make}, theo ${[...new Set(e.makes.map((m) => m.via))].join(", ")})` : e.makeConflict ? ` (chưa rõ hãng: nguồn ghi khác nhau ${e.makeConflict.map((x) => x.name).join(" / ")})` : " (nguồn không ghi hãng)"}, đầu phát ${a ? `${a.model}${r.altAsk ? ` (CẦN XÁC NHẬN HÃNG: NCC ghi ${r.altAsk}; không ghi make cho đầu phát của dòng này)` : a.make ? ` (${a.make})` : ""}` : fillA ? `${fillA.a ? `${fillA.a.model}${fillA.a.make ? ` (${fillA.a.make})` : ""}` : fillA.other} (theo dòng cùng tổ máy, ${fillA.u.supplierId} n ${fillA.u.n})` : u.other || "không ghi"}`,
       `- supplierId: ${u.supplierId}, n: ${u.n}${s ? `, quốc gia: ${s.country || "?"}, độ tin cậy: ${s.confidence}, vai trò: ${s.role}` : ""}`, rowText(u));
     // Một tổ máy một chỗ (oneSetRows): dòng cùng tổ máy của NCC đã gộp vào dòng này; phần bổ sung trích từ ĐÚNG dòng đó.
     for (const x of r.sameSet || []) {
