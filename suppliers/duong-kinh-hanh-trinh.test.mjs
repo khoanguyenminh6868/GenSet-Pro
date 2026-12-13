@@ -85,8 +85,16 @@ test("ca âm, dòng thật: không ghép khi số cột hai dòng khác nhau, ha
   assert.deepEqual(one(recs("yangdong", 109).find((x) => x.model === "YD380")), { key: "bore", label: "Bore(mm)", value: "80" });
   // koten n1028: "| Bore | 150mm" rồi dòng khác, "| Stroke | 185mm" ở xa → như cũ
   assert.equal(one(recs("koten-power", 1028).find((x) => x.kind === "engine")).value, "150mm");
-  // hosem n1001 (PDF hai cột xen): "| Bore (mm) | 160.00" / "| Model | 4016TAG1A" / "| Stroke (mm) | 190.00" → như cũ
-  assert.equal(one(recs("hosem-power", 1001).find((x) => x.kind === "engine")).value, "160.00");
+  // hosem n1001 (PDF hai cột xen): "| Bore (mm) | 160.00" / "| Model | 4016TAG1A" / "| Stroke (mm) | 190.00" → không ghép.
+  // Từ PDF đợt 1b tờ này đọc bằng SHEET_FORMATS "hosemA", bộ đọc không lấy đường kính đứng một mình (không có ô "lỗ × hành
+  // trình"): không có spec `bore` nào, và chắc chắn không có "160 × 190" ghép.
+  assert.ok(fs.readFileSync(new URL("./sources/hosem-power/1001.md", import.meta.url), "utf8").includes("| Bore (mm) | 160.00"));
+  assert.deepEqual(bores(recs("hosem-power", 1001).find((x) => x.kind === "engine")), []);
+  // Dựng (soát #1571 / #1572 T2): ba dòng của tờ A-P2000 đưa thẳng vào bộ đọc chung — đường kính và hành trình cách nhau một
+  // dòng thì không ghép (đường kính như cũ); liền nhau thì ghép (ca đối chứng).
+  const vertical = (rows) => ({ id: "thu-dkht", country: "CN", status: "partial", names: { en: "Thu" }, specTables: [{ n: 101, title: "thử", header: [], rows }] });
+  assert.deepEqual(bores(recs(vertical(["| Bore (mm) | 160.00", "| Engine Model | 4016TAG1A", "| Stroke (mm) | 190.00"]), 101).find((x) => x.kind === "engine")).map((x) => x.value), ["160.00"]);
+  assert.deepEqual(bores(recs(vertical(["| Engine Model | 4016TAG1A", "| Bore (mm) | 160.00", "| Stroke (mm) | 190.00"]), 101).find((x) => x.kind === "engine")).map((x) => x.value), ["160.00 × 190.00"]);
   // gtl n105: "Intake Stroke (mm)" là kỳ nạp, không phải hành trình piston (nghi thì không đọc) → như cũ
   assert.ok(hasLine("gtl-power", 105, "| Intake Stroke (mm) | 100 | 103"));
   assert.deepEqual(recs("gtl-power", 105).filter((x) => x.kind === "engine").map((x) => one(x).value), ["84", "87"]);

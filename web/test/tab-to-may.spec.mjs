@@ -5,7 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { test, expect, SEED, openApp } from "./fixtures.mjs";
+import { test, expect, SEED, openApp, openFilter } from "./fixtures.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.join(HERE, "..", "..");
 const IDS = ["awt-aiweite", "biao-xiamen", "superwatt-swt"];
@@ -26,6 +26,7 @@ test.use({ patch: { colls: { supplier: EXTRA }, specstdGenset: GENSET } });
 const listReady = (page) => expect(page.locator("#catList tr[data-catitem]").first()).toBeVisible({ timeout: 60000 });
 // key = khoá model (gensetKeyOf); ô tìm gõ đúng tên model trên danh sách.
 const openRow = async (page, sid, key, wait = true) => {
+  await openFilter(page);
   const r = ROWS.find((x) => x.id === `${sid}|${key}`);
   await page.locator("#gsSup").selectOption(sid);
   await page.locator("#gsQ").fill(r.model);
@@ -38,8 +39,8 @@ async function allShown(page, sid, key) {
   let n = 0;
   for (const f of TM.FIELDS) {
     const xs = TM.itemsOf(f.id, m.fields[f.id], { supName: (x) => x, country: (x) => x });
-    // Trường trống: tên trường + "Chưa có số" thấy ngay (to-may-tach-dong-co PR 2).
-    if (!xs.length) { await expect(page.locator(`dd[data-tmf="${f.id}"]`)).toHaveText("Chưa có số"); await expect(page.locator(`dd[data-tmf="${f.id}"]`)).toBeVisible(); continue; }
+    // Trường trống: gom trong mục gập cuối khối, gập sẵn (Khoa 13/12/2026).
+    if (!xs.length) { await expect(page.locator(`dd[data-tmf="${f.id}"]`)).toHaveText("Chưa có số"); await expect(page.locator(`details.tmempty:not([open]) dd[data-tmf="${f.id}"]`)).toBeHidden(); continue; }
     const dd = page.locator(`dd[data-tmf="${f.id}"]`);
     await expect(dd.locator(".tmval")).toHaveCount(xs.length);
     const text = await dd.innerText();
@@ -78,7 +79,7 @@ test("tab Tổ máy: danh sách mọi NCC, lọc, chi tiết đủ thông số c
   await expect(page.locator('dd[data-tmf="power"]')).toContainText("Liên tục (prime):");
   expect(await page.locator("#catBody .tmkv .tmsrc").count()).toBeGreaterThan(0);
   await expect(page.locator("#catBody .tmcount").first()).toContainText("trường có giá trị");
-  await expect(page.locator("#catBody details.tmempty")).toHaveCount(0);
+  await expect(page.locator("#catBody details.tmempty")).toHaveCount(1); // trường trống gom một mục gập (Khoa 13/12/2026)
   expect(await page.evaluate(() => window.__gb.specstdGenset)).toEqual([{ sid: "awt-aiweite", key: "AWTP379" }]);
   await shot(page, "tab-to-may-chi-tiet-may-tinh.png");
   // Không câu trích nguồn trên màn chi tiết (SHOW_SRC): chỉ số nguồn [n].
@@ -127,7 +128,7 @@ test("hồ sơ NCC: mục Tổ máy cùng bảng với tab, bảng không ghi m�
   await row.locator(".hlname").click();
   await expect(page.locator("#catBody h3")).toHaveText("SC688");
   await expect(page.locator('dd[data-tmf="power"]')).toContainText("Dự phòng (standby): 688 kVA / 550 kW");
-  await page.locator("#catToSup").click();
+  await page.locator("#mback [data-navback]").click();
   await expect(page.locator("#supModels:not([data-id])")).toBeVisible({ timeout: 60000 });
 });
 
@@ -214,6 +215,7 @@ for (const [name, width] of [["máy tính", 1272], ["điện thoại", 375]]) te
   await page.setViewportSize({ width, height: 812 });
   await page.goto("/#to-may");
   await listReady(page);
+  await openFilter(page);
   const box = async (sel) => { const b = await page.locator(sel).boundingBox(); return { l: Math.round(b.x), r: Math.round(b.x + b.width), t: Math.round(b.y), h: Math.round(b.height) }; };
   const [q, sup, make, alt, ctl, freq, pow, sort] = [await box("#gsQ"), await box("#gsSup"), await box("#gsMake"), await box("#gsAlt"), await box("#gsCtl"), await box("#gsFreq"), await box(".gspow"), await box("#gsSort")];
   expect([pow.l, pow.r]).toEqual([q.l, q.r]);
