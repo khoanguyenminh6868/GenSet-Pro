@@ -54,11 +54,12 @@ test("traknus trong repo: 104 bản ghi có công suất; dấu phẩy thập ph
   assert.equal(notes.filter((x) => /không khớp một tổ máy/.test(x.reason)).length, 2);
 });
 
-test("fg-wilson: đường kính × hành trình từ hai dòng mm (inch trong ngoặc không đọc), dung tích phần lít", () => {
+test("fg-wilson: đường kính × hành trình từ hai dòng mm (inch trong ngoặc không đọc); dung tích tròn một chữ số để trống", () => {
   const r = recsOf("fg-wilson").recs.find((x) => x.n === 101);
   assert.equal(r.genset, "P7.5-1S");
   assert.deepEqual(spec(r, "bore"), ["77 × 81 mm"]);
-  assert.deepEqual(spec(r, "disp"), ["1.1l"]);
+  // soát #1606 A (điều phối 13/12/2026): "1.1l (69 cu. in)" không đọc, bản ghi giữ
+  assert.deepEqual(spec(r, "disp"), []);
   // tờ thiếu dòng Bore (n102): không đọc nửa cặp
   const r2 = recsOf("fg-wilson").recs.find((x) => x.n === 102);
   assert.deepEqual(spec(r2, "bore"), []);
@@ -68,11 +69,22 @@ test("fg-wilson n2001+: ô ghi lặp hai lần ('1.1l (69 cu. in) 1.1l (69 cu. i
   for (const r of recsOf("fg-wilson").recs.filter((x) => x.n >= 2001)) assert.deepEqual(r.specs, []);
 });
 
-test("stephill: bồn dầu / độ ồn / khối lượng nguyên văn, cả 'MGW 1755 KG'", () => {
-  const recs = recsOf("stephill").recs;
-  const a = recs.find((x) => x.n === 101), b = recs.find((x) => x.n === 103);
+test("stephill: bồn dầu / độ ồn / khối lượng nguyên văn; ô 'MGW …' (chưa có basis) không đọc", () => {
+  const { recs, notes } = recsOf("stephill");
+  const a = recs.find((x) => x.n === 101), b = recs.find((x) => x.n === 103), c = recs.find((x) => x.n === 2005);
   assert.deepEqual([spec(a, "tank"), spec(a, "noise"), spec(a, "weight")], [["280.0 Litres"], ["67dBA @ 7 metres"], ["1300 KG"]]);
-  assert.deepEqual(spec(b, "weight"), ["MGW 1755 KG"]);
+  assert.deepEqual([spec(b, "weight"), spec(c, "weight")], [[], []]);
+  assert.deepEqual(spec(b, "tank"), ["350 Litres"]);
+  assert.equal(notes.filter((x) => /không đúng dạng thông số/.test(x.reason) && /MGW/.test(x.detail)).length, 2);
+});
+
+test("fg-wilson: mọi dung tích tròn một chữ số để trống (note), dòng gốc giữ; 5016-E61TRG3 không mang '61.1l'", () => {
+  const { recs, notes } = recsOf("fg-wilson");
+  assert.equal(recs.filter((x) => spec(x, "disp").length).length, 0);
+  assert.equal(notes.filter((x) => /tròn một chữ số/.test(x.reason)).length, 79);
+  const e = recs.filter((x) => /5016A?C?-?E61TRG3/.test(x.model));
+  assert.ok(e.length >= 3);
+  for (const x of e) { assert.deepEqual(spec(x, "disp"), []); assert.deepEqual(spec(x, "bore"), ["160 × 190 mm"]); }
 });
 
 test("kigerpower: hai kiểu tờ (nhãn có đơn vị / ô có đơn vị)", () => {

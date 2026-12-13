@@ -4394,18 +4394,21 @@
   // cell that does not ("MGW 1755 KG", a value written twice "1.1l (69 cu. in) 1.1l (69 cu. in)") is left out, with a note.
   // `boreStroke`: a bore line and a stroke line, each "<mm> mm (<in> in)" ("77 mm (3 in)"): one bore × stroke "77 × 81 mm" from the
   // two mm figures as written (the inch figure in brackets is the same length, not read; joinedCells keeps both cells).
-  // `alsoOk`: a cell the maker writes with its own word before the figure, kept word for word ("MGW 1755 KG", stephill; the key's
-  // SPEC check wants the figure first).
   // `litreFirst`: a displacement "1.1l (69 cu. in)": the litre figure as written ("1.1l"); the cubic inches in brackets not read.
+  // `litreRound`: a litre figure written with one decimal or none ("61.1l", "7.0l") is left empty (note): soát #1606 A, điều phối
+  // 13/12/2026: the strict displacement rule of candidates takes it as the exact figure, and "61.1" < HSMT "≥ 61.123 L" dropped the
+  // right engine 5016-E61TRG3. The genset's record stays; the general displacement rule is NOT changed. All 79 fg-wilson cells
+  // today have one decimal, so fg-wilson gives no displacement.
+  // "MGW 1755 KG" (stephill: maximum gross weight, no basis for spec-norm) is left out, as every cell the SPEC check refuses.
   // Base of the list: nghiem-thu/edge-17-ncc.md "Bộ đọc chưa lấy được" (nhánh dieu-phoi). Other labels of these sheets (speed, voltage,
   // dimensions, oil, compression...) are not on the list: not read here.
   const LABEL_SPEC_SHEETS = [
     { supplierId: "fg-wilson", n: [101, 182], model: { header: /^Product Specifications for (.+)$/ },
-      labels: { Displacement: "disp" }, litreFirst: ["Displacement"], boreStroke: ["Bore", "Stroke"] },
+      labels: { Displacement: "disp" }, litreFirst: ["Displacement"], litreRound: true, boreStroke: ["Bore", "Stroke"] },
     { supplierId: "stephill", n: [101, 114], model: { header: /^(.+)$/ },
-      labels: { "FUEL TANK:": "tank", "NOISE LEVEL:": "noise", "WEIGHT:": "weight" }, alsoOk: { "WEIGHT:": /^MGW\s+\d+(?:\.\d+)?\s*KG$/ } },
+      labels: { "FUEL TANK:": "tank", "NOISE LEVEL:": "noise", "WEIGHT:": "weight" } },
     { supplierId: "stephill", n: [2004, 2007], model: { title: /^(.+)$/ },
-      labels: { "FUEL TANK:": "tank", "NOISE LEVEL:": "noise", "WEIGHT:": "weight" }, alsoOk: { "WEIGHT:": /^MGW\s+\d+(?:\.\d+)?\s*KG$/ } },
+      labels: { "FUEL TANK:": "tank", "NOISE LEVEL:": "noise", "WEIGHT:": "weight" } },
     { supplierId: "kigerpower", n: [101, 120], model: { label: "Model" },
       labels: { "Displacement (cc)": "disp", Displacement: "disp", "Fuel Tank Capacity (L)": "tank", "Fuel Tank": "tank", "Net Weight (kg)": "weight", "Gross Weight": "weight", "Noise Level (at 7m)": "noise" } },
     { supplierId: "kigerpower", n: [2001, 2011], model: { label: "Model" },
@@ -4429,7 +4432,8 @@
         let key = e.labels[label], v = value, joinedCells = null;
         if (!key) continue;
         if (e.litreFirst?.includes(label)) { const m = value.match(/^(\d+(?:\.\d+)?l)\s*\(\s*\d+(?:\.\d+)?\s*cu\.?\s*in\.?\s*\)$/i); if (m) { v = m[1]; joinedCells = [value]; } }
-        if (!SPEC[key].ok.test(v) && !e.alsoOk?.[label]?.test(v)) { say("ô không đúng dạng thông số (LABEL_SPEC_SHEETS): không đọc", `${label} ${value}`); continue; }
+        if (e.litreRound && key === "disp" && /^\d+(?:\.\d)?l$/i.test(v)) { say("dung tích ghi tròn một chữ số (LABEL_SPEC_SHEETS): để trống", `${label} ${value}`); continue; }
+        if (!SPEC[key].ok.test(v)) { say("ô không đúng dạng thông số (LABEL_SPEC_SHEETS): không đọc", `${label} ${value}`); continue; }
         specs.push({ key, label, value: v, ...(joinedCells ? { joinedCells } : {}) });
       }
       if (e.boreStroke) {
