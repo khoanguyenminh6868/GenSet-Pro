@@ -124,6 +124,12 @@ NAMING["gfe-power"] = (file) => ({ group: file, variant: "", byText: true,
 // one of the sets the sheet prints, by their letters and figures ("DR100"); a name of a size only ("SP-203_30PTOC4.pdf") likewise.
 // Not checked against the sheet's whole name: SP-260_DR600F4.pdf prints DR600V4 (the Volvo set), the printed name is kept.
 NAMING["winco"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => g.split(", ").some((x) => compact(file).includes(compact(x.match(/^(?:\d+[A-Z]+|[A-Z]+\d+)/)[0]))) });
+// PDF đợt 4d: powerco "Data-Sheet-PCS65P-PCS100P.pdf", "Data-Sheet-PCS135-PCS200P.pdf", "Data-Sheet-PCS225P-PCS250P-1206.pdf": the
+// figures of the first and the last set the sheet prints (its power table, in order).
+NAMING["powerco-systems"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => {
+  const m = file.match(/^Data-Sheet-PCS(\d+)P?-PCS(\d+)P(?:-\d+)?\.pdf$/), s = g.split(", ").map((x) => x.match(/^PCS(\d+)P$/)?.[1]);
+  return !!m && s.length >= 2 && s[0] === m[1] && s[s.length - 1] === m[2];
+} });
 // PDF đợt 4b: biao-xiamen names its sheets by upload time or a number ("20260122144157_94417.pdf", "12.pdf"), never the set: the
 // sheet's own text names it.
 NAMING["biao-xiamen"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^\d+(_\d+)?\.pdf$/i.test(file) });
