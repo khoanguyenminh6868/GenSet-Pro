@@ -4446,7 +4446,16 @@
   // Not read: "Total Harmonic content" (no load written: the standard has no-load and linear-load THD apart), short circuit and
   // reactance tables (columns by voltage), BMEP, heat, weights of the engine alone, "Battery Charger Amps" (the sheet does not say whose: the
   // engine's alternator or a mains charger).
-  SHEET_FORMATS.push({ supplierId: "fg-wilson", format: "fgWilson", parts: true, title: /^Datasheet: PE?\d\S*( \(High Voltage\))?$/,
+  // `drop` (điều phối 13/12/2026 theo hoan-tat-3-pr câu a, chờ Khoa chốt): a compression ratio of a sheet that DIFFERS from every
+  // other source of the same engine and lets ruled-out rows back into the suggestions (186 rows, 6 runs) is left out, no figure
+  // written; the sheet's line stays in rows / sources. Word for word: the set, the engine, the sheet's line, the other sources.
+  const FGW_COMPR_DROP = [
+    [1030, "P90-3S", "1104C-44TAG2", "| Compression Ratio | 18.3:1", "18.23 / 18.2 (23 nguồn của 16 NCC, vd depco-power #2431, fdk-energy #1086, voltgent #1171, westinpower #1147)"],
+    [1032, "P110-3", "1104C-44TAG2", "| Compression Ratio | 18.3:1", "18.23 / 18.2 (23 nguồn của 16 NCC, vd depco-power #2431, fdk-energy #1086, voltgent #1171, westinpower #1147)"],
+    [1065, "P2500-1P", "4016-61TRG3X", "| Compression Ratio | 13.0:1", "12.8:1 (pauway-tianjin #1247)"],
+  ].map(([n, genset, engine, line, others]) => ({ genset, engine, keys: ["compr"], khoa: "điều phối 13/12/2026 (hoan-tat-3-pr câu a)",
+    why: `[fg-wilson n${n}] tờ ghi "${line}"; nguồn khác ghi ${others}: hai nguồn khác nhau, bỏ ô nén của tờ, không ghi số thay` }));
+  SHEET_FORMATS.push({ supplierId: "fg-wilson", format: "fgWilson", parts: true, title: /^Datasheet: PE?\d\S*( \(High Voltage\))?$/, drop: FGW_COMPR_DROP,
     shape: { vreg: /^\+\/- \d+(\.\d+)?$/, excit: /^MAUX \(auxiliary\)$/, pf: /^(1|0\.\d+)$/, cyl: /^\d{1,2} (VEE|60deg Vee)$/, voltage: /^\d+\.\d+kV$/ } });
   SHEET_PICK.fgWilson = (lines) => {
     const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };

@@ -102,6 +102,24 @@ test("kích thước số thập phân chỉ cho fg-wilson: tờ NCC khác giữ
   }
 });
 
+test("ô nén mâu thuẫn mọi nguồn khác (điều phối 13/12/2026, hoan-tat-3-pr câu a): bỏ ở đúng 3 tờ, dòng tờ giữ; ô khác + tờ khác giữ", () => {
+  const gone = { 1030: ["P90-3S", "1104C-44TAG2", "| Compression Ratio | 18.3:1"], 1032: ["P110-3", "1104C-44TAG2", "| Compression Ratio | 18.3:1"], 1065: ["P2500-1P", "4016-61TRG3X", "| Compression Ratio | 13.0:1"] };
+  const notes = [], all = C.fromSupplier(S, notes);
+  for (const [n, [genset, engine, line]] of Object.entries(gone)) {
+    const t = sheets.find((x) => x.n === +n), o = C.sheetPick("fg-wilson", t.rows);
+    assert.equal(o.genset, genset, `n${n}`);
+    assert.equal(o.engine, engine, `n${n}`);
+    assert.ok(t.rows.includes(line), `n${n}: dòng tờ giữ`);
+    assert.equal(o.specs.find((x) => x.key === "compr").value, line.split(" | ").pop(), `n${n}: bộ đọc vẫn đọc`);
+    const e = all.filter((r) => r.n === +n && r.kind === "engine");
+    assert.ok(e.length >= 1);
+    for (const r of e) { assert.equal(val(r, "compr"), undefined, `n${n}`); assert.ok(val(r, "bore"), `n${n}: giữ bore`); }
+    assert.ok(notes.some((q) => q.n === +n && /hoan-tat-3-pr câu a/.test(q.detail || "")), `n${n}: note`);
+  }
+  // 5016 13.8:1 (một nguồn, điều phối: giữ)
+  for (const n of [1076, 1077, 1078]) assert.equal(val(all.find((r) => r.n === n && r.kind === "engine"), "compr"), "13.8:1", `n${n}`);
+});
+
 test("không nạp: P40-4S (động cơ khác web), P26-3S (web không có bản ghi), P400-3 (tờ tiếng Tây Ban Nha), P500-3 (tờ in P500-3_SA)", () => {
   for (const g of ["P40-4S", "P26-3S", "P400-3", "P500-3", "P500-3_SA"]) assert.ok(!sheets.some((t) => t.title === `Datasheet: ${g}`), g);
 });
