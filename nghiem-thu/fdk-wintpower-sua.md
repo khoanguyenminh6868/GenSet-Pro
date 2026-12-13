@@ -1,6 +1,6 @@
 # Sửa #1619 (fdk-energy) và #1620 (wintpower) theo soát độc lập (13/12/2026)
 
-**KẾT LUẬN: XONG cả hai, CI xanh, PR vẫn NHÁP (không merge).** #1619 `pdf-dot-1a/fdk-tiep` = `a18b42bd4157974ccdab14a35ee7283785ddc706`; #1620 `pdf-dot-1a/wintpower` = `9456184f` (đủ SHA ở mục 6). Cả hai đã gộp origin/main `5c185722`.
+**KẾT LUẬN: XONG cả hai, CI xanh, PR vẫn NHÁP (không merge).** #1619 `pdf-dot-1a/fdk-tiep` = `a18b42bd4157974ccdab14a35ee7283785ddc706`; #1620 `pdf-dot-1a/wintpower` = `9456184feb1f3d4ff39b0db5b15c8565a105a44a` (đủ SHA ở mục 6). Cả hai đã gộp origin/main `5c185722`.
 Gốc đo = main `5c185722`; bidhist tải 13/12/2026 09:36 UTC (990 gói / 1.129 lượt), dùng chung cho mọi lượt đo. Không lấy mẫu.
 **Số chính:**
 - #1619: Nianfeng giữ "NIANFENG NF…" ở 158 / 158 bản ghi đầu phát tờ → bản chuẩn 10.714 → 10.714 doc (0 thêm, 0 mất; trước sửa +38 doc song song). Bỏ ô nén 11 tờ mâu thuẫn nguồn khác. Hãng Cummins từ "Engine Manufacturer" ở 9 tờ; n1043 có tần số 50.
@@ -114,7 +114,7 @@ Mọi dòng top 30 đổi (TSV `top30`): #1619 2.037 dòng — RỜI: đẩy ra 
 ## 6. SHA, CI, gộp
 
 - #1619 `pdf-dot-1a/fdk-tiep`: `a18b42bd4157974ccdab14a35ee7283785ddc706` (cb819dae Nianfeng / hãng / tần số, f4276838 gộp main, a18b42bd bỏ nén + test + ghi chú). CI: suppliers, spec-diff, web, server xanh.
-- #1620 `pdf-dot-1a/wintpower`: `9456184f` (d30f4d66 gộp main, 9456184f hình học + nén + test + ghi chú). CI xanh.
+- #1620 `pdf-dot-1a/wintpower`: `9456184feb1f3d4ff39b0db5b15c8565a105a44a` (d30f4d66 gộp main, 9456184f hình học + nén + test + ghi chú). CI xanh.
 - Gộp main: #1619 xung đột `suppliers/CLAUDE.md` (dòng fdk ↔ dòng "PDF đợt 1b" chèn cạnh nhau) + `quality-baseline.json` (lấy bản main, theo quyết định 2). #1620 xung đột `web/catalog.js` (khối wintpower ↔ khối aurora của #1605 chèn cùng chỗ) + `suppliers/CLAUDE.md`: giữ cả hai bên.
 - **Cách gộp cho #1620 khi #1619 vào main trước** (đã gộp thử a18b42bd + 9456184f): xung đột đúng 2 tệp — `suppliers/sheet-datasheets.mjs` (`NAMING["fdk-energy"]` ↔ `NAMING["wintpower"]` sau `NAMING["voltgent"]`) và `suppliers/CLAUDE.md` (dòng "PDF đợt 1a tiếp, fdk-energy" ↔ "…, wintpower"): giữ cả hai khối, chỉ bỏ dấu `<<<<<<< ======= >>>>>>>`; `web/catalog.js` và `quality-baseline.json` tự gộp. Cây gộp: `node --check` ổn; test fdk + wintpower + buoc-4-h 30 / 30; verify 0 lỗi; quality --check qua, compr 81.
 
