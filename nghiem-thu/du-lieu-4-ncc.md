@@ -11,7 +11,7 @@
 **Số đo** (mọi bản ghi fromSupplier 440 NCC, khoá URL + vai + tổ máy; không lấy mẫu): 73.417 → 73.529; y hệt 73.355, đổi 32, thêm 138, mất 26, chỉ đổi n 4.
 Model mất: CHỈ 2 — EPS125IZA-3S (đúng quyết định) và **EPS1100WC-3S** (hệ quả mục 3, xem câu 1). 238 / 238 bản ghi thêm / đổi có dòng nguyên văn
 trong `sources/` và số nằm trong dòng đó. verify 0 lỗi · test 2.951, 2.949 qua, 0 hỏng, 2 bỏ qua · spec-diff `--gate` đạt, đảo vai 0 → 0 ·
-tab-to-may-so 0 lệch (9 nhóm) · quality `--check` đạt, KHÔNG sinh lại mốc. CI #1567 tại 72a3bb69: web hỏng 1 test giao diện của #1564 (xem chi tiết).
+tab-to-may-so 0 lệch (9 nhóm) · quality `--check` đạt, KHÔNG sinh lại mốc. CI #1567 tại a52a5517: suppliers / spec-diff / server xanh; web hỏng 1 test của #1564 (hỏng cả ở nhánh khác, xem chi tiết).
 **Top 30** (`do-gop`, 1.116 lượt, cùng bidhist 22:15:08Z, main 4554e698 ↔ nhánh): 1.109 y hệt, 0 chỉ đổi thứ tự, 7 đổi tập: camda 4 (cùng tổ máy
 KDGP…S, dòng đại diện sang bảng vỏ giảm âm n157 mới), elitech 1 (EPS125IZA-3S ra, dòng kế lấp), cgm 2 (bỏ khoá 12M26: IB2400208175#0 cgm
 12M26G2D0/S ra như trước #1504; IB2300080302#0 12M26G2D0/S 75 → 99 điểm, 12M33G1250/5 vào hạng 24, cgm KTA38G14 98 ra). Mọi dòng: `.tsv`.
@@ -35,7 +35,7 @@ KDGP…S, dòng đại diện sang bảng vỏ giảm âm n157 mới), elitech 1
   LẠI toàn bộ (bản ghi, test, spec-diff, tab, quality, verify, top 30 hai bên): danh sách bản ghi đổi y hệt cả ba; top 30 cùng 7 lượt đổi tập.
 - CI #1567 tại 72a3bb69 (trước khi gộp 4554e698): suppliers / spec-diff / server xanh; web hỏng `requests.spec.mjs` "bộ chọn Xuất xứ không có
   G20, nằm một dòng trên điện thoại" — test của #1564 (main), CI chạy trên PR gộp với main lúc đó; PR này không đụng `web/index.html` hay
-  `web/test/`. Sau khi gộp 4554e698 (có #1564) CI chạy lại: xem trạng thái.
+  `web/test/`. Sau khi gộp 4554e698 (có #1564) vẫn hỏng đúng test đó; cùng giờ test-web hỏng ở pdf-cau-8/pr2, pdf-cau-8/chung, pdf-dot-1a/landtop, claude/quyet-13-12-so-lieu, pdf-dot-1b/hosem, web-dot-5/… → lỗi của main, việc riêng.
 
 ### Bẫy gặp (đã ghi cách xử lý trong PR)
 - `specs/camda-generator.json` của main giữ 28 bảng trùng cũ mang số n KHÔNG có tệp nguồn (n143–154, 159–174; bản trùng nguyên bảng, merge-specs
