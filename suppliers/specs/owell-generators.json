@@ -150,5 +150,338 @@
    "| Max. output (kW) | 6.5 | 7",
    "| Continuous work (hr) | 5.3 | 4.9"
   ]
+ },
+ {
+  "n": 110,
+  "url": "https://www.owellgenerators.com/owell-baudouin-500kw-plantas-a-gas/",
+  "title": "Generadores a Gas 500kW de Alta Eficiencia - OWELL Generators",
+  "header": [
+   "| Parámetro | Configuración 50Hz | Configuración 60Hz"
+  ],
+  "rows": [
+   "| Potencia Principal | 550 kWe | 550 kWe",
+   "| Velocidad | 1500 RPM | 1800 RPM",
+   "| Voltaje | 220-400V (Personalizable hasta 3.3kV-11kV) | 220-400V (Personalizable hasta 3.3kV-11kV)",
+   "| Combustible | Gas Natural / Biogás | Gas Natural / Biogás",
+   "| Cumplimiento de Emisiones | Etapa IIIA | Etapa IIIA"
+  ]
+ },
+ {
+  "n": 111,
+  "url": "https://www.owellgenerators.com/generador-diesel-portatil-7kw-tipo-abierto/",
+  "title": "Generador Diésel Portátil 7kW Tipo Abierto - OWELL Generators",
+  "header": [],
+  "rows": [
+   "| GENERADOR | Frecuencia (Hz) | 50 | 60",
+   "| Potencia nominal (kW) | 6.5 | 7.0",
+   "| Potencia máxima (kW) | 7.0 | 7.5",
+   "| Autonomía continua (h) | 4.9 | 4.5"
+  ]
+ },
+ {
+  "n": 112,
+  "url": "https://www.owellgenerators.com/generador-diesel-portatil-6-5kw-tipo-abierto/",
+  "title": "Generador Diésel Portátil 6.5kW Tipo Abierto - OWELL Generators",
+  "header": [],
+  "rows": [
+   "| GENERADOR | Frecuencia (Hz) | 50 | 60",
+   "| Potencia nominal (kW) | 6.0 | 6.5",
+   "| Potencia máxima (kW) | 6.5 | 7.0",
+   "| Autonomía continua (h) | 5.3 | 4.9"
+  ]
+ },
+ {
+  "n": 113,
+  "url": "https://www.owellgenerators.com/generador-diesel-portatil-6kw-tipo-abierto/",
+  "title": "Generador Diésel Portátil 6kW Tipo Abierto - OWELL Generators",
+  "header": [],
+  "rows": [
+   "| GENERADOR | Frecuencia (Hz) | 50 | 60",
+   "| Potencia nominal (kW) | 5.5 | 6.0",
+   "| Potencia máxima (kW) | 6.0 | 6.5",
+   "| Autonomía continua (h) | 5.6 | 5.1"
+  ]
+ },
+ {
+  "n": 114,
+  "url": "https://www.owellgenerators.com/portable-6kw-open-type-generator/",
+  "title": "Portable 6kW Open type Diesel Generator - OWELL Generators",
+  "header": [],
+  "rows": [
+   "| GENERATOR | Frequency(Hz) | 50 | 60",
+   "| Rated output (kW) | 5.5 | 6.0",
+   "| Max. output (kW) | 6.0 | 6.5",
+   "| Continuous work (hr) | 5.6 | 5.1"
+  ]
+ },
+ {
+  "n": 115,
+  "url": "https://www.owellgenerators.com/baudouin-500kw-custom-gas-biogas-generator/",
+  "title": "Custom Baudouin 500kW NG & Biogas Generator - OWELL Generators",
+  "header": [
+   "| | Parameter | 50Hz Configuration | 60Hz Configuration"
+  ],
+  "rows": [
+   "| Prime Power | 550 kWe | 550 kWe",
+   "| Speed | 1500 RPM | 1800 RPM",
+   "| Voltage | 220-400V Base (Customizable to 3.3kV-11kV) |",
+   "| Fuel Compatibility | Natural Gas / Biogas | Natural Gas / Biogas",
+   "| Emission Compliance | Stage IIIA | Stage IIIA"
+  ]
+ },
+ {
+  "n": 116,
+  "url": "https://www.owellgenerators.com/generador-diesel-portatil-5kw-tipo-abierto/",
+  "title": "Generador Diésel Portátil 5kW Tipo Abierto - OWELL Generators",
+  "header": [],
+  "rows": [
+   "| GENERADOR | Frecuencia (Hz) | 50 | 60",
+   "| Potencia nominal (kW) | 4.6 | 5.0",
+   "| Potencia máxima (kW) | 5.0 | 5.5",
+   "| Autonomía continua (h) | 6.8 | 6.2"
+  ]
+ },
+ {
+  "n": 117,
+  "url": "https://www.owellgenerators.com/portable-5kw-open-type-generator/",
+  "title": "Portable 5kW Open type Diesel Generator - OWELL Generators",
+  "header": [],
+  "rows": [
+   "| GENERATOR | Frequency(Hz) | 50 | 60",
+   "| Rated output (kW) | 4.6 | 5.0",
+   "| Max. output (kW) | 5.0 | 5.5",
+   "| Continuous work (hr) | 6.8 | 6.2"
+  ]
+ },
+ {
+  "n": 118,
+  "url": "https://www.owellgenerators.com/generador-diesel-portatil-3kw-tipo-abierto/",
+  "title": "Generador Diésel Portátil 3kW Tipo Abierto - OWELL Generators",
+  "header": [],
+  "rows": [
+   "| GENERADOR | Frecuencia (Hz) | 50 | 60",
+   "| Potencia nominal (kW) | 2.8 | 3.0",
+   "| Potencia máxima (kW) | 3.0 | 3.3",
+   "| Autonomía continua (h) | 10.8 | 10.1"
+  ]
+ },
+ {
+  "n": 119,
+  "url": "https://www.owellgenerators.com/portable-3kw-open-type-generator/",
+  "title": "Portable 3kW Open type Diesel Generator - OWELL Generators",
+  "header": [],
+  "rows": [
+   "| GENERATOR | Frequency(Hz) | 50 | 60",
+   "| Rated output (kW) | 2.8 | 3.0",
+   "| Max. output (kW) | 3.0 | 3.3",
+   "| Continuous work (hr) | 10.8 | 10.1"
+  ]
+ },
+ {
+  "n": 120,
+  "url": "https://www.owellgenerators.com/generador-diesel-portatil-2kw-tipo-abierto/",
+  "title": "Generador Diésel Portátil 2kW Tipo Abierto - OWELL Generators",
+  "header": [],
+  "rows": [
+   "| GENERADOR | Frecuencia (Hz) | 50 | 60",
+   "| Potencia nominal (kW) | 1.8 | 2.0",
+   "| Potencia máxima (kW) | 2.0 | 2.2",
+   "| Autonomía continua (h) | 16.8 | 15.1"
+  ]
+ },
+ {
+  "n": 121,
+  "url": "https://www.owellgenerators.com/portable-2kw-open-type-generator/",
+  "title": "Portable 2kW Open type Diesel Generator - OWELL Generators",
+  "header": [],
+  "rows": [
+   "| GENERATOR | Frequency(Hz) | 50 | 60",
+   "| Rated output (kW) | 1.8 | 2.0",
+   "| Max. output (kW) | 2.0 | 2.2",
+   "| Continuous work (hr) | 16.8 | 15.1"
+  ]
+ },
+ {
+  "n": 122,
+  "url": "https://www.owellgenerators.com/generador-diesel-silencioso-portatil-7kw/",
+  "title": "Generador Diésel Silencioso 7kW Portátil - OWELL Generators",
+  "header": [],
+  "rows": [
+   "| GENERADOR | Frecuencia (Hz) | 50 | 60",
+   "| Potencia nominal / máxima (kW) | 7.0/7.5 | 7.5/8.0",
+   "| Potencia nominal / máxima (kVA) | 8.8/9.4 | 9.4/10.0",
+   "| Trabajo continuo (h) | 5.7 | 5.4",
+   "| DIMENSIONES | Dimensiones (L × A × H) (mm) | 940×560 x740 | 890×560 x780",
+   "| Peso bruto (kg) | 165 | 167",
+   "| 20GP/40HQ | 72/144 | 72/150"
+  ]
+ },
+ {
+  "n": 123,
+  "url": "https://www.owellgenerators.com/generador-diesel-silencioso-portatil-6-5kw-7kw/",
+  "title": "Generador Diésel Silencioso 6.5kW, 7kW Portátil - OWELL Generators",
+  "header": [],
+  "rows": [
+   "| GENERADOR | Frecuencia (Hz) | 50 | 60",
+   "| Potencia nominal / máxima (kW) | 6.5/7.0 | 7.0/7.5",
+   "| Potencia nominal / máxima (kVA) | 8.1/8.8 | 8.8/9.4",
+   "| Trabajo continuo (h) | 6.0 | 5.7",
+   "| DIMENSIONES | Dimensiones (L × A × H) (mm) | 940×560 x740 | 890×560 x780",
+   "| Peso bruto (kg) | 163 | 165",
+   "| 20GP/40HQ | 72/144 | 72/151"
+  ]
+ },
+ {
+  "n": 124,
+  "url": "https://www.owellgenerators.com/generador-diesel-silencioso-portatil-6kw/",
+  "title": "Generador Diésel Silencioso 6kW Portátil - OWELL Generators",
+  "header": [],
+  "rows": [
+   "| GENERADOR | Frecuencia (Hz) | 50 | 60",
+   "| Potencia nominal / máxima (kW) | 5.5/6.0 | 6.0/6.5",
+   "| Potencia nominal / máxima (kVA) | 6.9/7.5 | 7.5/8.1",
+   "| Trabajo continuo (h) | 7.0 | 6.5",
+   "| DIMENSIONES | Dimensiones (L × A × H) (mm) | 940×560 x740 | 890×560 x780",
+   "| Peso bruto (kg) | 158 | 160",
+   "| 20GP/40HQ | 72/144 | 72/156"
+  ]
+ },
+ {
+  "n": 125,
+  "url": "https://www.owellgenerators.com/portable-6kw-silent-diesel-generator/",
+  "title": "Portable 6kW Silent Diesel Generator - OWELL Generators",
+  "header": [],
+  "rows": [
+   "| GENERATOR | Freguency (Hz) | 50 | 60",
+   "| Rated/Max output(kW) | 5.5/6.0 | 6.0/6.5",
+   "| Rated/Max output(kVA) | 6.9/7.5 | 7.5/8.1",
+   "| Continuous work(hr) | 7.0 | 6.5",
+   "| DIMENSIONS | Dimension (LxW*H)(mm) | 940×560 x740 | 890×560 x780",
+   "| Gross Weight(kg) | 160 | 162",
+   "| 20GP/40HQ | 72/144 | 72/154"
+  ]
+ },
+ {
+  "n": 126,
+  "url": "https://www.owellgenerators.com/generador-diesel-silencioso-portatil-5kw/",
+  "title": "Generador Diésel Silencioso 5kW Portátil - OWELL Generators",
+  "header": [],
+  "rows": [
+   "| GENERADOR | Frecuencia (Hz) | 50 | 60",
+   "| Potencia nominal / máxima (kW) | 4.6/5.0 | 5.0/5.5",
+   "| Potencia nominal / máxima (kVA) | 5.8/6.3 | 6.3/6.9",
+   "| Trabajo continuo (h) | 8.5 | 7.5",
+   "| DIMENSIONES | Dimensiones (L × A × H) (mm) | 940×560 x740 | 890×560 x780",
+   "| Peso bruto (kg) | 158 | 160",
+   "| 20GP/40HQ | 72/144 | 72/156"
+  ]
+ },
+ {
+  "n": 127,
+  "url": "https://www.owellgenerators.com/portable-5kw-silent-generator/",
+  "title": "Portable 5kW Silent Diesel Generator - OWELL Generators",
+  "header": [],
+  "rows": [
+   "| GENERATOR | Freguency (Hz) | 50 | 60",
+   "| Rated/Max output(kW) | 4.6/5.0 | 5.0/5.5",
+   "| Rated/Max output(kVA) | 5.8/6.3 | 6.3/6.9",
+   "| Continuous work(hr) | 8.5 | 7.5",
+   "| DIMENSIONS | Dimension (LxW*H)(mm) | 940×560 x740 | 890×560 x780",
+   "| Gross Weight(kg) | 158 | 160",
+   "| 20GP/40HQ | 72/144 | 72/156"
+  ]
+ },
+ {
+  "n": 128,
+  "url": "https://www.owellgenerators.com/jichai-g12v190-gas-engine-parts/",
+  "title": "JICHAI G12V190 & 12V190 Gas Engine Parts | OWELL Industries",
+  "header": [
+   "| Engine Model | Rated Power | Rated Speed | Reference Application"
+  ],
+  "rows": [
+   "| 12V190ZDT-2 | 550 kW | 1000 rpm | Earlier 12V190 natural gas configuration",
+   "| G12V190ZLDT-2 | 550 kW | 1000 rpm | 500GF-T3 and other 50 Hz applications",
+   "| G12V190ZLDT-1 | 640 kW | 1200 rpm | 500GF-T4 and other 60 Hz applications"
+  ]
+ },
+ {
+  "n": 129,
+  "url": "https://www.owellgenerators.com/1500kva-baudouin-gas-generator-set-tailored-for-your-needs/",
+  "title": "1500KVA Baudouin Gas Generator Set - OWELL Generators",
+  "header": [],
+  "rows": [
+   "| Alternator | Stamford S7L1D-C42 (1240KW, dual bearing; 50Hz) | Skid-Mounted",
+   "| Cooling Radiator | 50℃ Copper, Horizontal electromagnetic fan radiator | Delivery With Genset",
+   "| Model | OW-SW1650NFK",
+   "| Rated Power for Gas Generator Set (KW/KVA) | 1200/1500",
+   "| Continuous Power for Gas Generator Unit (KW/KVA) | 1100/1375",
+   "| Rated Voltage(V) | 400/230",
+   "| Rated Current | 2165",
+   "| Frequency | 50",
+   "| Rated Speed | 1500",
+   "| Power Factor | 0.8(lag)",
+   "| Starting mode | DC24V Battery Starting",
+   "| Engine Model | Baudouin 16M33D1280NG10",
+   "| Continuous Power | 1280/1600",
+   "| Rated Speed(rpm) | 1500",
+   "| Displacement | 52.3L",
+   "| Cylinder diameter * stroke | 150mm×185mm",
+   "| Starting mode | 24V battery starts",
+   "| Alternator brand | Stamford S7L1D-C42",
+   "| Rated Power (KW/KVA) | 1240/1550",
+   "| Voltage(V) | 400/230",
+   "| Rated frequency(Hz) | 50"
+  ]
+ },
+ {
+  "n": 130,
+  "url": "https://www.owellgenerators.com/scania-euro-v-diesel-generators-by-owell/",
+  "title": "Unleashing Superior Performance: SCANIA Euro V Diesel Generators by OWELL – OWELL Generators",
+  "header": [
+   "| 9L-Engine-Series | | | | |",
+   "| Engine-Model | Ref.Code | 1,500-rpm-(50-Hz)",
+   "| Prime-Power | Standby-Power",
+   "| kW | kWe | kVA | kW | kVA"
+  ],
+  "rows": [
+   "| DC09-320A | 02-61 | 223 | 200 | 250 | – | –",
+   "| DC09-320A | 02-62 | 244 | 219 | 275 | – | –",
+   "| DC09-320A | 02-63 | 265 | 241 | 300 | – | –",
+   "| DC09-320A | 02-64 | 289 | 263 | 330 | – | –",
+   "| | | | | | |"
+  ]
+ },
+ {
+  "n": 130,
+  "url": "https://www.owellgenerators.com/scania-euro-v-diesel-generators-by-owell/",
+  "title": "Unleashing Superior Performance: SCANIA Euro V Diesel Generators by OWELL – OWELL Generators",
+  "header": [
+   "| 13L-Engine-Series | | | | |",
+   "| Engine-Model | Ref.Code | 1,500-rpm-(50-Hz)",
+   "| Prime-Power | Standby-Power",
+   "| kW | kWe | kVA | kW | kVA"
+  ],
+  "rows": [
+   "| DC13-320A | 02-61 | 311 | 280 | 350 | – | –",
+   "| DC13-320A | 02-62 | 354 | 320 | 400 | – | –",
+   "| DC13-320A | 02-63 | 397 | 360 | 450 | – | –",
+   "| | | | | | |"
+  ]
+ },
+ {
+  "n": 130,
+  "url": "https://www.owellgenerators.com/scania-euro-v-diesel-generators-by-owell/",
+  "title": "Unleashing Superior Performance: SCANIA Euro V Diesel Generators by OWELL – OWELL Generators",
+  "header": [
+   "| 16L-Engine-Series | | | | |",
+   "| Engine-Model | Ref.Code | 1,500-rpm-(50-Hz)",
+   "| Prime-Power | Standby-Power",
+   "| kW | kWe | kVA | kW | kVA"
+  ],
+  "rows": [
+   "| DC16-320A | 02-61 | 398 | 360 | 450 | – | –",
+   "| DC16-320A | 02-62 | 439 | 400 | 500 | – | –",
+   "| DC16-320A | 02-63 | 481 | 440 | 550 | – | –"
+  ]
  }
 ]
