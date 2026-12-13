@@ -16,3 +16,7 @@ Chưa trả lời. Câu nào Khoa duyệt thì ghi vào sổ / bộ nhớ rồi 
 12. landtop: kích thước ghi ba ô rời D×R×C. Đề xuất: chưa ghép.
 13. sanq: luật 2–60 kg/kVA bỏ khối lượng máy rất nhỏ. Đề xuất: giữ tới khi soát chung đợt 1.
 14. Các câu khác ở cuối `pdf-cau-8.md`, `ncc-0-model-tiep.md` (Q2, Q3), `hsmt-cau-4-9.md`, `soat-1562-1563.md` (mtu theo nhiệt độ).
+15. Bot đọc cả tệp tên "Chương III", "YCKT", "HSYC" (gói chào giá mới đang sót chữ yêu cầu). Đề xuất: có. Đã hỏi Khoa ~08:15.
+16. Manual ComAp: 71 / 72 tệp đòi đăng nhập. Nhờ Khoa tải InteliLite 4 AMF25 / AMF20 / AMF8 / AMF9 trước. SmartGen đã đủ, thiếu HGM6110 / HGM6120 không đuôi: giữ "cần xác nhận đời".
+17. Gợi ý: luật chia chỗ theo model cùng hãng để dòng điểm thấp (không bao giờ vào top) chặn dòng điểm cao hơn cùng hãng. Đề xuất: chỉ tính model còn dòng với tới top, PR riêng có đo top 30.
+18. `dong-bo-khong-to-may.md` câu 1–3 (64 câu mơ hồ giữ như cũ).
