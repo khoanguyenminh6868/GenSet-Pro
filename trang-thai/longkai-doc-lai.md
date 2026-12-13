@@ -4,4 +4,4 @@
 - Đầu mới: test suppliers 3.188 đạt / 0 lỗi / 2 bỏ qua; spec-diff khác 0 (chỉ longkai 315 / 326); verify 0; quality --check qua.
 - Câu 2 (5 tờ chỉ kVA), 4 (4 tờ đầu ≠ thân giữ bảng cũ): giữ như đề xuất; câu 3 (LG160C hai dòng): #1637 xử lý.
 - 160 tờ đọc lại; kiểm chữ 9.969 mục 0 lệch; 15 ngoại lệ theo n giữ kết quả. Báo cáo: `nghiem-thu/longkai-doc-lai.md` + `.tsv` (số đo top 30 đủ ở b053d2ad).
-- Câu chờ Khoa: không. Bị chặn: không.
+- Câu chờ Khoa: không. Bị chặn: tin báo về điều phối (send_message) bị từ chối quyền (elevated_session_untrusted_device): không gửi được, điều phối đọc tệp này.
