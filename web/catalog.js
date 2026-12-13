@@ -4257,6 +4257,8 @@
         const put = (sp) => (build === "open" ? o.specs : (o.encSpecs = o.encSpecs || [])).push({ ...sp, build });
         put({ key: "weight", label: "Dry Weight", value: c[5], unitCell: "kg" });
         put({ key: "tank", label: "Fuel Tank Capacity", value: c[6], unitCell: "L" });
+        // the build as the "Constructure" column writes it (genset_type, PDF câu 8 PR 2: the sheet's own words)
+        o.specs.push({ key: "gsType", label: "Constructure", value: c[1] });
         o.notes.push(["kích thước ghi ba ô Dim A / B / C: không đọc", "dims", `${build} ${c.slice(2, 5).join(" | ")}`]);
       }
     }

@@ -65,6 +65,7 @@ test("VR9-5-S5: công suất, động cơ, nhãn có đơn vị (unitCell), kh�
   assert.ok(src(1552).includes("| VR9-5-S5 | Silent set | 1900 | 950 | 1250 | 780 | 50"));
   assert.deepEqual([enc(e, "weight"), enc(e, "tank").value], [undefined, "50"]);
   assert.equal(sp(e, "dims"), undefined, "kích thước ba ô A / B / C: không đọc");
+  assert.deepEqual(e.specs.filter((x) => x.key === "gsType").map((x) => x.value), ["Open set", "Silent set"], "loại máy: chữ cột Constructure");
   assert.equal(sp(e, "battery"), undefined, "ắc quy: \"60\" không giữ được Ah của nhãn");
 });
 
