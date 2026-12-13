@@ -78,8 +78,13 @@ for (const mobile of [false, true]) {
       test.setTimeout(120000);
       await open(page);
       const first = ROWS.length && expected(F0, "power", await supNames(page))[0];
-      await page.locator("#gsQ").pressSequentially("kcc", { delay: 5 });
-      await page.locator(`#catList tr[data-catitem="${first.id}"] .hlname`).click(); // dòng của danh sách cũ, trước hẹn
+      // Gõ + bấm dòng của danh sách cũ trong CÙNG một tác vụ của trang: luôn trước hẹn GS_TYPE_WAIT (150 ms). Bấm bằng Playwright
+      // qua từng lệnh thì máy chậm vẽ lại danh sách trước, dòng mất, test hỏng oan (13/12/2026: 8 / 24 lần).
+      await page.evaluate((id) => {
+        const q = document.querySelector("#gsQ"), row = document.querySelector(`#catList tr[data-catitem="${id}"] .hlname`);
+        for (const v of ["k", "kc", "kcc"]) { q.value = v; q.dispatchEvent(new Event("input", { bubbles: true })); }
+        row.click();
+      }, first.id);
       await expect(page.locator("#catBack")).toBeVisible();
       await page.waitForTimeout(500);
       await expect(page.locator("#catBack")).toBeVisible();
