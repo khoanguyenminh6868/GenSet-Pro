@@ -8519,8 +8519,20 @@
     [1034, "LG200C", "| SDEC Generator | Prime Power: 200KW/250KVA", 200, 250],
   ].map(([n, genset, line, kW, kVA]) => ({ supplierId: "longkai-power", n, genset, line, act: "headkw", level: "prime", kW, kVA, khoa: "điều phối 12/12/2026 (soát #1542 N4)",
     why: `[longkai-power n${n} ${genset}] dòng tiêu đề tờ "${line}": kW tổ máy ${kW} theo dòng đó (kVA ${kVA} trùng bảng, kW trùng số trong tên)` }));
+  // deman-bang-du (Khoa duyệt 14/12/2026 brief "không suy ra"): catalog 30kW-200kW (n5001) mục "Deutz" in cả mã Weichai WP4D / WP6D;
+  // bảng cũ một dòng n2051–2056 KHÔNG ghi hãng cho 6 dòng này (productLines engineMakes rỗng). Bảng đủ cột đọc hãng từ tên trang
+  // "Deutz": bỏ RIÊNG hãng "tên trang" của 6 dòng, giữ như bảng cũ, không đoán hãng khác (chờ Khoa, deman-bang-du câu 2).
+  const DEMAN_BANG_DU = [
+    ["DM-50GF", "| DM-50GF | 62.5 | 50 | WP4D66E200 | 4 | 105/130 | 26.4 | 1950×750×1650 | 950"],
+    ["DM-64GF", "| DM-64GF | 80 | 64 | WP4D100E200 | 4 | 105/130 | 30.3 | 2230×840×1700 | 1210"],
+    ["DM-80GF", "| DM-80GF | 100 | 80 | WP4D100E200 | 4 | 105/130 | 30.3 | 2230×840×1700 | 1210"],
+    ["DM-90GF", "| DM-90GF | 112.5 | 90 | WP4D108E200 | 4 | 105/130 | 30.3 | 2230×840×1700 | 1210"],
+    ["DM-100GF", "| DM-100GF | 125 | 100 | WP6D132E200 | 6 | 105/130 | 31.5 | 2300×840×1740 | 1350"],
+    ["DM-120GF", "| DM-120GF | 150 | 120 | WP6D152E200 | 6 | 105/130 | 32.4 | 2300×840×1740 | 1450"],
+  ].map(([genset, line]) => ({ supplierId: "deman-power", n: 5001, genset, line, act: "dropmake", via: "tên trang", khoa: "deman-bang-du 14/12/2026 (giữ như bảng cũ, chờ Khoa câu 2)",
+    why: `[deman-power n5001 ${genset}] mã Weichai ${line.split("|")[3].trim()} trong mục "Deutz" của catalog: bảng cũ không ghi hãng, bỏ hãng "tên trang" Deutz của dòng, không đoán hãng` }));
   function rowExceptions(s, list, note) {
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...CGM_CATALOG_SUA, ...LONGKAI_HEAD_KW].filter((x) =>x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...CGM_CATALOG_SUA, ...LONGKAI_HEAD_KW, ...DEMAN_BANG_DU].filter((x) =>x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {
