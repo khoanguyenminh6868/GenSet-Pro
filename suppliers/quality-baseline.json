@@ -10,17 +10,17 @@
  },
  "keys": {
   "fuel": {
-   "n": 20437,
+   "n": 20597,
    "valuePct": 100,
    "missingPct": {
-    "load": 52.3,
-    "unit": 5.2,
+    "load": 51.9,
+    "unit": 5.1,
     "number": 0,
     "ambiguous": 0.1
    }
   },
   "fuel75": {
-   "n": 5203,
+   "n": 5216,
    "valuePct": 100,
    "missingPct": {
     "unit": 3.1,
@@ -55,17 +55,17 @@
    }
   },
   "weight": {
-   "n": 27946,
+   "n": 27959,
    "valuePct": 100,
    "missingPct": {
     "basis": 81.6,
-    "enclosure": 72.9,
+    "enclosure": 72.8,
     "ambiguous": 0.2,
     "unit": 3.7
    }
   },
   "disp": {
-   "n": 18085,
+   "n": 18142,
    "valuePct": 99.3,
    "missingPct": {
     "number": 0.7,
@@ -82,7 +82,7 @@
    }
   },
   "cyl": {
-   "n": 21396,
+   "n": 21409,
    "valuePct": 100,
    "missingPct": {
     "layout": 72.1,
@@ -95,39 +95,39 @@
    "missingPct": {}
   },
   "speed": {
-   "n": 7998,
+   "n": 8009,
    "valuePct": 100,
    "missingPct": {
     "unit": 3.6
    }
   },
   "voltage": {
-   "n": 11412,
+   "n": 11559,
    "valuePct": 100,
    "missingPct": {
-    "unit": 8.7
+    "unit": 8.6
    }
   },
   "phase": {
-   "n": 9906,
+   "n": 10053,
    "valuePct": 100,
    "missingPct": {}
   },
   "pf": {
-   "n": 7630,
+   "n": 7789,
    "valuePct": 100,
    "missingPct": {
     "ambiguous": 0.3
    }
   },
   "tank": {
-   "n": 4665,
-   "valuePct": 80,
+   "n": 4823,
+   "valuePct": 80.6,
    "missingPct": {
-    "enclosure": 52.5,
+    "enclosure": 53.8,
     "ambiguous": 0,
-    "unit": 3.7,
-    "value": 20
+    "unit": 3.5,
+    "value": 19.4
    }
   },
   "engPower": {
@@ -190,24 +190,24 @@
    "missingPct": {}
   },
   "exhTemp": {
-   "n": 2680,
+   "n": 2693,
    "valuePct": 100,
    "missingPct": {}
   },
   "exhFlow": {
-   "n": 2601,
+   "n": 2614,
    "valuePct": 100,
    "missingPct": {
     "unit": 0.2
    }
   },
   "backPress": {
-   "n": 2394,
+   "n": 2407,
    "valuePct": 100,
    "missingPct": {}
   },
   "intakeAir": {
-   "n": 2548,
+   "n": 2561,
    "valuePct": 98.9,
    "missingPct": {
     "unit": 0.1,
@@ -238,10 +238,10 @@
   }
  },
  "power": {
-  "n": 61597,
+  "n": 61689,
   "missingPct": {
    "rating": 13.1,
-   "freq": 56.7,
+   "freq": 56.6,
    "value": 9.2
   }
  },
