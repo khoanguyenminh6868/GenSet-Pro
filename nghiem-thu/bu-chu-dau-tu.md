@@ -1,6 +1,6 @@
 # Chạy bù màn Chủ đầu tư (12–13/12/2026, máy KhoaMiniPC)
 
-**Trạng thái:** lịch sử thầu và chữ yêu cầu xong. Thông tin chủ đầu tư đang chạy. Luật tên tệp: PR nháp #1594, chờ soát.
+**Trạng thái:** lịch sử thầu và chữ yêu cầu xong. Thông tin chủ đầu tư ĐÃ DỪNG giữa chừng (một đơn vị bị tính nhầm là cá nhân). Luật tên tệp: PR nháp #1594, chờ soát.
 
 | | Trước | Sau |
 |---|---|---|
@@ -36,7 +36,9 @@ So từng gói sau mỗi lần ghi: 0 gói mất dữ liệu. 243 gói thêm ch�
 
 Nhờ bản vá giải nén (#1556): IB2500075505, IB2600343070 từ trống thành có chữ; IB2300263053, IB2400142415 có thêm chữ.
 
-## Thông tin chủ đầu tư (đang chạy từ 07:55 ngày 13/12)
+## Thông tin chủ đầu tư: ĐÃ DỪNG sáng 13/12, theo điều kiện dừng của task
 
-- 768 mã. Sau 3 lượt: còn 517 mã, 0 lỗi, 0 không có trên muasamcong.
-- 12 mã không lưu, log ghi "cá nhân". Hai lượt đầu (8 mã): cả 8 là **chưa rõ loại hình** vì trang không ghi loại giấy tờ lẫn loại hình; chưa có mã nào được xác định là cá nhân. Lượt 3 chưa xem từng dòng.
+- Đã ghi 239 / 768 doc trên web. So với bản sao trước: mất 0, đổi 0. 0 lỗi trang, không bị chặn.
+- 12 mã không lưu: 11 mã chưa rõ loại hình (idTypes và businessType đều null), **1 đơn vị bị tính nhầm là cá nhân**.
+- Giá trị gây nhầm: idTypes = ",TAX_CODE" (thừa dấu phẩy), businessType = NON_BUSINESS_UNIT. `investorIsIndividual` so đúng bằng "TAX_CODE" nên coi là giấy tờ cá nhân. Chưa gặp cá nhân thật nào.
+- Cần sửa: tách idTypes theo dấu phẩy, bỏ phần rỗng; mọi phần đều là TAX_CODE thì là đơn vị; có phần khác thì vẫn không lưu. Sau khi sửa, gỡ dấu "bỏ qua" của mã này rồi chạy tiếp phần còn lại (khoảng 2,5 giờ).

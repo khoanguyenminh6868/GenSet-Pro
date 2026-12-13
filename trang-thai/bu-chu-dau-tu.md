@@ -10,3 +10,4 @@
 - 2026-12-13 (giờ VN, sáng): luật tên tệp "Chương III / YCKT / HSYC" đã vào PR nháp #1594, commit 99857e2c; đo khô 51 gói: 24 nay có tệp, 18/19 gói đã có chữ chọn như cũ, 145 gói khác 0 đổi; test 317 đạt. Chờ soát độc lập. Chưa chép sang genbid-hsmt.
 - SAI CẦN SỬA: IB2400014966 trên web có công suất máy thi công (luật tạm đọc nhầm Chương III); đọc lại sau khi lượt chủ đầu tư xong. Số đúng: 1.423 có chữ, 44 thiếu.
 - Chủ đầu tư: sau 3 lượt còn 517/768 mã, 0 lỗi. Báo cáo: nghiem-thu/bu-chu-dau-tu.md.
+- 13/12 sáng: lượt chủ đầu tư ĐÃ DỪNG theo điều kiện của task: 1 đơn vị (idTypes ",TAX_CODE", NON_BUSINESS_UNIT) bị tính nhầm là cá nhân. Đã ghi 239/768 doc, mất 0, đổi 0. Chờ điều phối: sửa luật idTypes rồi chạy tiếp. Phiên này không còn dùng genbid-hsmt.
