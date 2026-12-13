@@ -23,7 +23,9 @@ test("mỗi dòng TABLE_CAPTIONS có nguyên văn trong tệp nguồn, đứng l
     const hits = src.map((l, i) => (l === first ? i : -1)).filter((i) => i >= 0);
     assert.ok(hits.length >= 1, `${id} n${n}: dòng đầu của bảng không có trong nguồn`);
     // At least one place in the source where the first row is under this caption with only table lines between.
-    const ok = hits.some((i) => { let j = i - 1; while (j >= 0 && src[j].startsWith("|") && src[j] !== line) j--; return j >= 0 && src[j] === line; });
+    // The walk stops at any other line that writes "Hz" (soát #1568: minsun n111 "| … QUOTATION (0Hz)" heads the second GF-P30 table; the
+    // walk used to go past it to the "(50Hz)" caption of the table above).
+    const ok = hits.some((i) => { let j = i - 1; while (j >= 0 && src[j].startsWith("|") && src[j] !== line && !/hz/i.test(src[j])) j--; return j >= 0 && src[j] === line; });
     assert.ok(ok, `${id} n${n}: ${line}`);
     assert.ok(HZ.test(line), line);
     const s = load(id);
@@ -31,9 +33,15 @@ test("mỗi dòng TABLE_CAPTIONS có nguyên văn trong tệp nguồn, đứng l
   }
 });
 
-test("camda: bảng 50 Hz của n138 / n155 có freq 50, bảng 60 Hz giữ 60; không còn bản ghi freq null", () => {
+test("camda: bảng 50 Hz của n138 / n155 có freq 50, bảng 60 Hz giữ 60; freq null chỉ còn ở n160 (khí Yuchai, trang ghi '50Hz / 60Hz')", () => {
   const rs = recs("camda-generator");
-  assert.equal(rs.filter((r) => r.freq == null).length, 0);
+  // n160 (lượt cào 12/12/2026): bảng khí không có dòng mô tả Hz, trang chỉ ghi "| Frequency | 50Hz / 60Hz" → không đoán.
+  assert.deepEqual([...new Set(rs.filter((r) => r.freq == null).map((r) => r.n))], [160]);
+  assert.ok(fs.readFileSync(path.join(ROOT, "sources", "camda-generator", "160.md"), "utf8").includes("| Frequency | 50Hz / 60Hz"));
+  const g = (n, m) => [...new Set(rs.filter((r) => r.n === n && r.genset === m).map((r) => r.freq))];
+  assert.deepEqual(g(157, "KDGP8S"), [50]);
+  assert.deepEqual(g(157, "KDGP10S1"), [60]);
+  assert.deepEqual(g(167, "KDGY600S"), [50]);
   const f = (n, g) => [...new Set(rs.filter((r) => r.n === n && r.genset === g).map((r) => r.freq))];
   assert.deepEqual(f(138, "KDGC22S"), [50]);
   assert.deepEqual(f(138, "KDGC27S1"), [60]);
