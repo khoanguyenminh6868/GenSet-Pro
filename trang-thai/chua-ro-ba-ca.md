@@ -5,4 +5,4 @@
 - Top 30 `do-gop`: nền ↔ PR giống hệt từng byte. Test suppliers 3.156 qua / 0 đỏ / 2 bỏ qua; verify 0 lỗi.
 - Báo cáo: `nghiem-thu/chua-ro-ba-ca.md` + `.tsv`.
 - Chờ Khoa: (1) 609805, check hãng đầu phát Leroy-Somer vẫn chưa rõ theo luật cũ (đề xuất: giữ); (2) 595853 không có BĐK nào, chỉ `gaps` nhắc DSE7320, nên vẫn bị bỏ (đề xuất: giữ đúng câu chữ).
-- Không đăng lại lượt cũ lên web. Không bị chặn việc gì.
+- Không đăng lại lượt cũ lên web. Bị chặn: send_message về điều phối (session_011tAj4PjqoKhorAt48WnvbA) bị từ chối (elevated_session_untrusted_device), nên tôi báo qua tệp này.
