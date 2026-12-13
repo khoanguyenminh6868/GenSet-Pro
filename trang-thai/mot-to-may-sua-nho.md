@@ -5,4 +5,4 @@
 - Đo đủ 1.129 lượt: top 30 0 lượt đổi, điểm không đổi; 240 lượt có cặp gộp đổi (+277 / −57).
 - Báo cáo: `nghiem-thu/mot-to-may-sua-nho.md` (+ `.tsv`).
 - Chờ điều phối: điều kiện Hz chỉ áp cho khác nhau ở 60 Hz, không cho câu đồng bộ (lệch brief có chủ ý, áp cho mọi nhóm mất 195 gộp đúng).
-- Bị chặn: không.
+- Bị chặn: gửi tin báo về phiên điều phối bị từ chối (`elevated_session_untrusted_device`), không lách; điều phối đọc tệp này.
