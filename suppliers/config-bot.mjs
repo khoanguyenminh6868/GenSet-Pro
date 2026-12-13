@@ -8723,6 +8723,8 @@ export function droppedText(result) {
   if (!d.length) return "";
   const head = `ĐÃ BỎ ${d.length} CẤU HÌNH KHÔNG ĐẠT yêu cầu bắt buộc (không vào danh sách gợi ý):\n${d.map((x) => `- ${x.name}: ${x.fails.map(failText).join("; ")}`).join("\n")}`;
   if ((result.configs || []).length) return `${head}\nCòn ${result.configs.length} cấu hình đạt. Còn chỗ trong 8 thì thêm ứng viên khác của catalog.md đạt các yêu cầu trên.`;
+  // Soát #1634 E1: đã tìm trên mạng (một cấu hình internet nằm trong danh sách bỏ) mà vẫn trượt → dừng, không bảo bước 4 lần nữa.
+  if (d.some((x) => x.web)) return `${head}\nKHÔNG CÒN CẤU HÌNH NÀO ĐẠT, KỂ CẢ CẤU HÌNH ĐÃ TÌM TRÊN INTERNET: DỪNG, không tìm thêm trên mạng (bước 4 chỉ một lần). Giữ result.json như vậy; code ghi message nêu yêu cầu làm trượt.`;
   return `${head}\nKHÔNG CÒN CẤU HÌNH NÀO ĐẠT: thử trước các ứng viên khác trong catalog.md (động cơ / đầu phát / bộ điều khiển đạt đúng các yêu cầu đã làm trượt), chạy lại check; vẫn không có thì làm bước 4: WebSearch MỘT cấu hình thoả tỉ số nén và mọi yêu cầu bắt buộc mà nguồn ghi.`;
 }
 function rankConfigsOf(result) {
@@ -10025,7 +10027,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === SCRIPT) {
     if (uncovered?.length) console.log(`\nCÓ THỂ SÓT YÊU CẦU — ${uncovered.length} dòng thông số của phân tích chưa có yêu cầu nào nói tới (đọc HSMT: là yêu cầu về tổ máy / động cơ / đầu phát / bộ điều khiển thì thêm vào requirements và checks, không phải thì bỏ qua):\n${uncovered.join("\n")}`);
     if (result.brandSync) {
       const st = { met: "đạt", not_met: "KHÔNG ĐẠT", unclear: "chưa rõ" }, lines = (result.configs || []).map((c) => { const x = c.checks.find((x) => x.item === SYNC_ITEM); return `#${c.rank} ${st[x?.status] || "?"}: ${x?.offered || ""}. ${x?.note || ""}`; });
-      console.log(`\nĐỒNG BỘ THƯƠNG HIỆU (code kiểm):\n${lines.join("\n")}${lines.some((l) => / đạt:/.test(l)) ? "" : "\nKhông cấu hình nào đạt: làm bước 4 (tìm tổ máy chính hãng trên internet)."}`);
+      console.log(`\nĐỒNG BỘ THƯƠNG HIỆU (code kiểm):\n${lines.join("\n")}${lines.some((l) => / đạt:/.test(l)) || !lines.length ? "" : "\nKhông cấu hình nào đạt: làm bước 4 (tìm tổ máy chính hãng trên internet)."}`);
     }
     // Cấu hình không đạt yêu cầu bắt buộc bị bỏ (dropNotMet, Khoa 13/12/2026): agent thay bằng ứng viên khác, hết thì bước 4.
     const dropped = droppedText(result);

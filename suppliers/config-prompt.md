@@ -142,7 +142,9 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    already `unclear` by the rules below. Use the places freed for other candidates of catalog.md that meet those
    requirements. When the check command says "KHÔNG CÒN CẤU HÌNH NÀO ĐẠT": try the other candidates of catalog.md first
    (an engine / alternator / controller meeting exactly the requirements that failed) and run check again; when none is
-   left, do step 4 (internet) for ONE configuration. What matters most (Khoa, 2026-11-02): the engine and the controller, then the alternator and the genset
+   left, do step 4 (internet) for ONE configuration. Step 4 is done once: when the check command says "KỂ CẢ CẤU HÌNH ĐÃ
+   TÌM TRÊN INTERNET: DỪNG" (the internet configuration failed too), stop; do not search again. The code's message names
+   the requirements that failed. What matters most (Khoa, 2026-11-02): the engine and the controller, then the alternator and the genset
    as a whole, then the `option` requirements. Prefer an
    engine and an alternator that appear together in the same genset row (a real configuration a manufacturer sells).
    Alternator from its maker's datasheet (Khoa 2026-11-20: "miễn sao đạt yêu cầu của hsmt thì cứ gợi ý"): catalog.md

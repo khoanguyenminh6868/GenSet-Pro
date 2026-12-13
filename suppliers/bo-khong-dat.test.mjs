@@ -116,6 +116,16 @@ test("lệnh check: lời cho agent khi còn / hết cấu hình đạt", () => 
   assert.equal(droppedText({ configs: [] }), "");
 });
 
+test("soát #1634 E1: cấu hình internet cũng bị bỏ → lệnh check bảo DỪNG, không bảo bước 4 lần nữa", () => {
+  const web = cfg("W1", [nm("Tỷ số nén")], { engine: { model: "W1", make: "Perkins", src: { kind: "internet" } } });
+  const r = { requirements: reqs, configs: [cfg("A1", [nm("Tỷ số nén")]), web] };
+  rankConfigs(r);
+  const t = droppedText(r);
+  assert.match(t, /KỂ CẢ CẤU HÌNH ĐÃ TÌM TRÊN INTERNET: DỪNG, không tìm thêm trên mạng/);
+  assert.doesNotMatch(t, /làm bước 4/);
+  assert.match(r.message, DROP_MSG);
+});
+
 test("noteDropped không ghi lý do 'trùng / vượt trần' cho cấu hình bỏ vì không đạt", () => {
   const a = cfg("A1", [nm("Tỷ số nén")]), b = cfg("B2", [met("Tỷ số nén")]);
   const given = [a, b].map((c, i) => ({ rank: i + 1, key: cfgKey(c), name: cfgName(c) }));
