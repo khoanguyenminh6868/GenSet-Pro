@@ -7,3 +7,6 @@
 - Lỗi `historyRound` xoá config của PR 1497: đã sửa trong main 95f0688b (điều phối báo).
 - `--full` trang 12–40: XONG, 49 gói cũ chưa có kết quả đều đã kiểm, 0 gói có thêm kết quả, 0 mất dữ liệu.
 - Thiếu chữ nay còn 43 (trước 286); gói có chữ 1.424 (trước 1.181). Phần tệp tên "Chương III / YCKT / HSYC" đọc xong bằng script tạm; luật tên tệp trong repo chưa sửa. Để lại: IB2400533238 (xây bảo tàng, hàng trăm trang scan), IB2500093380 (scan, quá 12 phút).
+- 2026-12-13 (giờ VN, sáng): luật tên tệp "Chương III / YCKT / HSYC" đã vào PR nháp #1594, commit 99857e2c; đo khô 51 gói: 24 nay có tệp, 18/19 gói đã có chữ chọn như cũ, 145 gói khác 0 đổi; test 317 đạt. Chờ soát độc lập. Chưa chép sang genbid-hsmt.
+- SAI CẦN SỬA: IB2400014966 trên web có công suất máy thi công (luật tạm đọc nhầm Chương III); đọc lại sau khi lượt chủ đầu tư xong. Số đúng: 1.423 có chữ, 44 thiếu.
+- Chủ đầu tư: sau 3 lượt còn 517/768 mã, 0 lỗi. Báo cáo: nghiem-thu/bu-chu-dau-tu.md.
