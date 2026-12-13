@@ -682,12 +682,13 @@
       return r.json();
     });
   };
-  // One page of the spec standard docs changed since `cursor` (api/specstd.js ?sync=genset|part; to-may-hien-ngay): { rows, more,
-  // cursor }. The page keeps them in IndexedDB "genbid-specstd" (wiped with the other stores when sign-in fails / sign-out).
+  // One page of the engine / alternator / controller docs changed after `cursor` (api/specstd.js ?sync=part; to-may-hien-ngay):
+  // { rows, more, cursor: { since, after } }. The page keeps them in IndexedDB "genbid-specstd" (wiped with the other stores when sign-in fails / sign-out).
   window.genbidSpecStdSync = async (kind, cursor) => {
     await ready;
     const { data: { session } } = await sb.auth.getSession();
-    const q = `sync=${encodeURIComponent(kind)}${cursor?.since ? `&since=${encodeURIComponent(cursor.since)}&skip=${Number(cursor.skip) || 0}` : ""}`;
+    // Con trỏ keyset (updated_at, id của doc cuối đã nhận).
+    const q = `sync=${encodeURIComponent(kind)}${cursor?.since ? `&since=${encodeURIComponent(cursor.since)}${cursor.after ? `&after=${encodeURIComponent(cursor.after)}` : ""}` : ""}`;
     return specStdTimed(`specstd sync ${kind}`, async (signal) => {
       const r = await fetch(`/api/specstd?${q}`, { headers: { Authorization: `Bearer ${session?.access_token || ""}` }, signal });
       if (!r.ok) throw { message: `specstd sync ${kind}: HTTP ${r.status}`, status: r.status };

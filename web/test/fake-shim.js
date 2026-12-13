@@ -164,24 +164,23 @@
     const d = g?.[`${part}:${key}`];
     return d ? clone(d) : null;
   };
-  // Đồng bộ bản chuẩn về máy (api/specstd.js ?sync=genset|part, to-may-hien-ngay): patch.specstdSync = { genset: [{ id, hash, at, doc }],
-  // part: [...] } (như API trả từng dòng; thứ tự at rồi id), mỗi lượt patch.specstdSyncPage dòng (mặc định 50), con trỏ như API
-  // (since = at của dòng cuối, skip = số dòng cùng at đã nhận). "fail" = lỗi HTTP (patch.specstdFailStatus), "hang" = treo, hàm
-  // (kind, cursor) → lượt tuỳ ý. Không đặt: lỗi 404 (trang đi đường tải từng model như trước). Mọi lần gọi vào gb.specstdSync.
+  // Đồng bộ doc bộ phận về máy (api/specstd.js ?sync=part, to-may-hien-ngay): patch.specstdSync = { part: [{ id, hash, at, doc }] }
+  // — như DB: MỖI doc MỘT dòng (ghi lại = đổi at). Lọc + sắp + con trỏ keyset (at, id) như API; mỗi lượt patch.specstdSyncPage dòng
+  // (mặc định 50). "fail" = lỗi HTTP (patch.specstdFailStatus), hàm (kind, cursor) → lượt tuỳ ý. Không đặt: lỗi 404 (trang đi đường
+  // tải từng doc như trước). Mọi lần gọi vào gb.specstdSync.
   window.genbidSpecStdSync = async (kind, cursor) => {
     await slow();
     await seeded;
     (gb.specstdSync ||= []).push({ kind, cursor: cursor ? { ...cursor } : null });
     const s = patch.specstdSync;
-    if (s === "hang" || patch.specstdSyncHang) return hung(`specstd sync ${kind}`);
     if (typeof s === "function") return clone(await s(kind, cursor));
     if (!s || s === "fail") { const status = s === "fail" ? patch.specstdFailStatus || 500 : 404; throw { message: `specstd sync ${kind}: HTTP ${status}`, status }; }
-    const all = (s[kind] || []).filter((r) => !cursor?.since || r.at >= cursor.since);
-    const skip = cursor?.since ? Number(cursor.skip) || 0 : 0, n = patch.specstdSyncPage || 50;
-    const rows = all.slice(skip, skip + n);
-    if (!rows.length) return { rows: [], more: false, cursor: cursor || { since: null, skip: 0 } };
-    const t = rows[rows.length - 1].at, same = rows.filter((r) => r.at === t).length;
-    return clone({ rows, more: skip + n < all.length, cursor: { since: t, skip: (t === cursor?.since ? skip : 0) + same } });
+    const cmp = (a, b) => (a.at < b.at ? -1 : a.at > b.at ? 1 : a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
+    const all = [...(s[kind] || [])].sort(cmp).filter((r) => !cursor?.since || r.at > cursor.since || (r.at === cursor.since && r.id > cursor.after));
+    const n = patch.specstdSyncPage || 50, rows = all.slice(0, n);
+    if (!rows.length) return { rows: [], more: false, cursor: cursor || null };
+    const last = rows[rows.length - 1];
+    return clone({ rows, more: all.length > n, cursor: { since: last.at, after: last.id } });
   };
   // Dấu phiên bản (api/specstd.js ?meta=1 | head): patch.specstdMeta = object (hoặc null = chưa có dấu, "fail" = API lỗi).
   // Không đặt: dấu "done" khớp mọi NCC đang có trong DB giả và mã đọc mặc định (một tệp, cùng băm ở hai phía).

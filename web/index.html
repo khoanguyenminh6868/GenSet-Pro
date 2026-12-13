@@ -4726,16 +4726,18 @@ const gsRedraw = (id) => {
   });
 };
 
-// ---------- Bản chuẩn của tab Tổ máy giữ trên máy (to-may-hien-ngay, điều phối 13/12/2026) ----------
+// ---------- Bản chuẩn của tab Tổ máy giữ trên máy (to-may-hien-ngay, điều phối 13/12/2026; sửa soát #1633) ----------
 // Khoa: "mỗi lần vào từng tổ máy thì phải tải lại data mất vài giây". IndexedDB "genbid-specstd" (xoá cùng các kho khác khi
-// đăng xuất / không còn quyền: shim.js local.wipe): store "doc" = id spec_std → { hash, doc } (doc tổ máy của một NCC: mọi model,
-// cắt như ?part=genset&key=; doc động cơ / đầu phát / BĐK như ?part=&key=), store "meta" "sync" = { at, cur }: `at` = dấu
-// phiên bản (meta.at) mà kho đã có ĐỦ doc của nó, `cur` = con trỏ ?sync của từng loại (lần sau chỉ tải doc đổi sau con trỏ).
-// Kho chỉ dùng khi `at` = dấu đang đọc (gsCache.at): doc trong kho đúng là doc của dấu đó nên mọi phép kiểm giữ nguyên (gsStdCheck /
-// gsPartCheck: NCC vừa sửa trên web, khác mã đọc, đang đăng). Chưa đủ (lần đầu, đang đồng bộ, đồng bộ lỗi, dấu mới) → tải từng
-// model như trước (song song).
+// đăng xuất / không còn quyền: shim.js local.wipe). Store "doc":
+//   - doc động cơ / đầu phát / BĐK "<part>:<khoá>" → { hash, doc } (như ?part=&key=), ĐỒNG BỘ NỀN qua ?sync=part (chỉ doc đổi,
+//     con trỏ keyset updated_at + id: soát #1633 lỗi 1); dùng khi kho đủ cho đúng dấu đang đọc (gsCache.at = meta.at).
+//   - doc TỔ MÁY KHÔNG đồng bộ nền (79 % byte, soát #1633 lỗi 3): tải từng model khi mở (song song với dấu + bộ phận), rồi nhớ
+//     "genset:<NCC>|<khoá>" → { at: meta.at, hash, doc }; dùng lại khi `at` = dấu đang đọc (lượt đăng mới → tải lại khi mở).
+// Store "meta" "sync-v2" = { at, cur }: `at` = dấu mà doc bộ phận đã ĐỦ, `cur` = con trỏ ?sync.
+// Mở từ kho vẫn đọc lại phần đầu của dấu ở nền (gsHeadOf, nhớ 60 s; soát #1633 lỗi 2): lượt đăng mới / đang đăng → "moved", vẽ lại
+// với câu "đang đăng" như đường tải, không để số bản cũ như số đúng. Mọi phép kiểm khác giữ nguyên (gsStdCheck / gsPartCheck).
 const gsStore = (() => {
-  let open = null;
+  let open = null, dead = false;
   // Kho thiếu store (một trang khác / công cụ mở tên này trước mà không tạo store): mở lại ở phiên bản kế để tạo.
   const openAt = (v, res) => {
     try {
@@ -4744,13 +4746,14 @@ const gsStore = (() => {
       r.onsuccess = () => {
         const d = r.result;
         if (!d.objectStoreNames.contains("doc") || !d.objectStoreNames.contains("meta")) { const nv = d.version + 1; d.close(); return v ? res(null) : openAt(nv, res); }
-        d.onversionchange = () => { d.close(); open = null; gsCache = { at: null }; };
+        // Tab khác xoá kho (đăng xuất): đóng và KHÔNG mở lại trong trang này (soát #1633 lỗi 6: đồng bộ đang chạy không được tạo lại kho).
+        d.onversionchange = () => { d.close(); dead = true; open = null; gsCache = { at: null }; };
         res(d);
       };
       r.onerror = r.onblocked = () => res(null);
     } catch { res(null); }
   };
-  const db = () => (open ||= new Promise((res) => openAt(0, res)));
+  const db = () => (dead ? Promise.resolve(null) : (open ||= new Promise((res) => openAt(0, res))));
   // → kết quả (null khi không có), undefined khi kho hỏng / không mở được.
   const tx = (store, mode, f) => db().then((d) => (d ? new Promise((res) => {
     try {
@@ -4762,7 +4765,6 @@ const gsStore = (() => {
     } catch { res(undefined); }
   }) : undefined));
   return {
-    get: (id) => tx("doc", "readonly", (s) => s.get(id)),
     // Nhiều doc trong MỘT giao dịch → { id: bản ghi | null } (undefined khi kho hỏng).
     getMany: (ids) => db().then((d) => (d ? new Promise((res) => {
       try {
@@ -4772,52 +4774,48 @@ const gsStore = (() => {
         t.onerror = t.onabort = () => res(undefined);
       } catch { res(undefined); }
     }) : undefined)),
-    // Doc tổ máy của một NCC lưu MỖI MODEL một bản ghi "genset:<NCC>|<khoá model>" (mở một tổ máy chỉ đọc model đó: doc cả NCC tới
-    // ~1,5 MB, đọc + chép cấu trúc mất hàng chục ms); doc mới của NCC thay HẾT các model cũ của nó.
-    put: (rows) => tx("doc", "readwrite", (s) => {
-      for (const r of rows) {
-        const live = r.doc && r.hash !== "gone";
-        if (r.id.startsWith("genset:")) {
-          const pre = r.id + "|";
-          s.delete(IDBKeyRange.bound(pre, pre + "\uffff"));
-          if (live) for (const [k, m] of Object.entries(r.doc.models || {})) s.put({ hash: r.hash, doc: m }, pre + k);
-        } else if (live) s.put({ hash: r.hash, doc: r.doc }, r.id);
-        else s.delete(r.id);
-      }
-    }),
-    state: () => tx("meta", "readonly", (s) => s.get("sync")),
-    setState: (v) => tx("meta", "readwrite", (s) => s.put(v, "sync")),
-    drop: () => { gsCache = { at: null }; open = null; try { indexedDB.deleteDatabase("genbid-specstd"); } catch {} },
+    // Dòng ?sync: doc → ghi, gone → xoá.
+    put: (rows) => tx("doc", "readwrite", (s) => { for (const r of rows) if (r.doc && r.hash !== "gone") s.put({ hash: r.hash, doc: r.doc }, r.id); else s.delete(r.id); }),
+    putOne: (id, v) => tx("doc", "readwrite", (s) => s.put(v, id)),
+    state: () => tx("meta", "readonly", (s) => s.get("sync-v2")),
+    setState: (v) => tx("meta", "readwrite", (s) => s.put(v, "sync-v2")),
+    drop: () => { gsCache = { at: null }; dead = true; open = null; try { indexedDB.deleteDatabase("genbid-specstd"); } catch {} },
   };
 })();
 let gsCache = { at: null }, gsSyncRun = null;
-// Đồng bộ nền khi vào tab (một lượt mỗi trang): không chặn danh sách. Kho chỉ được coi là đủ khi dấu "done" trước khi đồng bộ và
-// đọc lại phần đầu sau khi xong vẫn là đúng dấu đó (không có lượt đăng nào chen giữa); không thì lần sau đi tiếp từ con trỏ.
-// localStorage "genbid:specsync" = "0": tắt đồng bộ trên máy này (egress Supabase), tab Tổ máy tải từng model như trước.
+// Lúc rảnh (máy yếu không giật khi gõ / cuộn; soát #1633 lỗi 4): requestIdleCallback, không có thì một nhịp hẹn giờ.
+const gsIdle = () => new Promise((res) => { try { if (window.requestIdleCallback) return requestIdleCallback(() => res(), { timeout: 400 }); } catch {} setTimeout(res, 16); });
+const GS_PUT_CHUNK = 60;
+// Đồng bộ nền doc bộ phận khi vào tab (một lượt mỗi trang, bắt đầu lúc rảnh sau khi danh sách vẽ): mỗi lượt ?sync ≤ 300 doc, ghi kho
+// từng phần GS_PUT_CHUNK doc, mỗi phần chờ lúc rảnh. Kho chỉ được coi là đủ khi dấu "done" trước khi đồng bộ và đọc lại phần đầu sau
+// khi xong vẫn là đúng dấu đó (không có lượt đăng nào chen giữa); không thì lần sau đi tiếp từ con trỏ (keyset: đọc lại an toàn).
+// localStorage "genbid:specsync" = "0": tắt đồng bộ trên máy này (egress Supabase), tab Tổ máy tải từng doc như trước.
 const gsSyncOn = () => { try { return localStorage.getItem("genbid:specsync") !== "0"; } catch { return true; } };
 function gsSync() {
   if (gsSyncRun || !window.genbidSpecStdSync || !window.GenbidSpecStd || !specStdOn() || !gsSyncOn() || typeof indexedDB === "undefined") return gsSyncRun;
   gsSyncRun = (async () => {
+    await gsIdle();
     let meta, readers;
     try { [meta, readers] = await gsStampOf(); } catch { gsStamp = null; return; }
     if (!meta || meta.state !== "done" || !meta.at) return;
     const st = await gsStore.state();
     if (st === undefined) return;
     if (st?.at === meta.at) { gsCache = { at: meta.at, meta, readers }; return; }
-    const cur = { ...(st?.cur || {}) };
+    let cur = st?.cur || null;
     try {
       if ((await gsStore.setState({ at: null, cur })) === undefined) return;
-      await Promise.all(["genset", "part"].map(async (kind) => {
-        for (;;) {
-          const p = await window.genbidSpecStdSync(kind, cur[kind] || null);
-          if (!p || !Array.isArray(p.rows)) throw { message: "sync body" };
-          if (p.rows.length && (await gsStore.put(p.rows)) === undefined) throw { message: "idb" };
-          cur[kind] = p.cursor || cur[kind] || null;
-          if ((await gsStore.setState({ at: null, cur })) === undefined) throw { message: "idb" };
-          if (!p.more || !p.rows.length) break;
+      for (;;) {
+        const p = await window.genbidSpecStdSync("part", cur);
+        if (!p || !Array.isArray(p.rows)) throw { message: "sync body" };
+        for (let i = 0; i < p.rows.length; i += GS_PUT_CHUNK) {
+          await gsIdle();
+          if ((await gsStore.put(p.rows.slice(i, i + GS_PUT_CHUNK))) === undefined) throw { message: "idb" };
         }
-      }));
-      const head = await window.genbidSpecStdMeta(true);
+        cur = p.cursor || cur;
+        if ((await gsStore.setState({ at: null, cur })) === undefined) throw { message: "idb" };
+        if (!p.more || !p.rows.length) break;
+      }
+      const head = await gsHeadOf(true);
       const ok = !!head && head.at === meta.at && head.state === "done";
       await gsStore.setState({ at: ok ? meta.at : null, cur });
       if (ok) gsCache = { at: meta.at, meta, readers };
@@ -4828,11 +4826,24 @@ function gsSync() {
   })();
   return gsSyncRun;
 }
-// Đọc một doc của kho khi kho đủ cho dấu đang dùng: → Promise<{ hash, doc } | null> | null (không dùng kho).
+// Phần đầu của dấu (state, at): đọc lại khi mở chi tiết, nhớ GS_HEAD_MS. gsHeadNow = lần đọc gần nhất (null = chưa đọc / lỗi).
+const GS_HEAD_MS = 60000;
+let gsHeadP = null, gsHeadT = 0, gsHeadNow = null;
+function gsHeadOf(force = false) {
+  if (!window.genbidSpecStdMeta) return Promise.resolve(null);
+  if (!force && gsHeadP && Date.now() - gsHeadT < GS_HEAD_MS) return gsHeadP;
+  gsHeadT = Date.now();
+  gsHeadP = window.genbidSpecStdMeta(true).then((h) => { gsHeadNow = h || null; return gsHeadNow; }, () => { gsHeadP = null; return null; });
+  return gsHeadP;
+}
+// Dấu đang dùng đã cũ (lượt đăng mới / đang đăng) theo lần đọc phần đầu gần nhất: như `moved` của đường tải.
+const gsHeadMoved = (x) => !!(x?.meta && gsHeadNow && (gsHeadNow.at !== x.meta.at || gsHeadNow.state !== x.meta.state));
+// Đọc kho cho chi tiết: → Promise<bản ghi | null | undefined>. Doc bộ phận chỉ khi kho đủ cho dấu đang dùng; doc tổ máy luôn thử
+// (bên gọi kiểm `at` của bản ghi). Đọc chung một giao dịch ở gsWarmRow.
 const gsMem = new Map();
 function gsCached(id) {
-  if (!gsCache.at) return null;
-  if (!gsMem.has(id)) gsMem.set(id, gsStore.get(id).then((x) => (x === undefined ? undefined : x), () => undefined));
+  if (!id.startsWith("genset:") && !gsCache.at) return null;
+  if (!gsMem.has(id)) { const all = gsStore.getMany([id]); gsMem.set(id, all.then((x) => (x === undefined ? undefined : x[id] ?? null), () => undefined)); }
   return gsMem.get(id);
 }
 function gsStdOf(r) {
@@ -4841,27 +4852,31 @@ function gsStdOf(r) {
   const m = gsStd.get(r.id);
   if (m && !(m instanceof Promise)) return m;
   if (m) return { st: "loading", quiet: m.quiet };
-  const hit = gsCached(`genset:${r.sid}|${r.key}`);
+  const kid = `genset:${r.sid}|${r.key}`, hit = typeof indexedDB !== "undefined" && gsSyncOn() ? gsCached(kid) : null;
   const run = (async () => {
-    // Kho trên máy đủ cho dấu đang dùng: 0 yêu cầu mạng (dấu đã đọc lúc vào tab).
-    if (hit) {
-      const x = await hit;
-      if (x !== undefined) {
-        const md = x?.doc;
-        const doc = md ? { id: `genset:${r.sid}`, hash: x.hash, key: r.key, model: md.model ?? null, fields: md.fields || {}, via: "cache" } : null;
-        gsStd.set(r.id, { st: doc ? "ok" : "none", doc, meta: gsCache.meta, readers: gsCache.readers, moved: false });
-        return gsRedraw(r.id);
-      }
-    }
-    // Dấu và doc tải SONG SONG (trước đây nối tiếp), rồi đọc lại phần đầu của dấu (lượt đăng chen giữa → "đang đăng").
     let step = "stamp";
     const stampP = gsStampOf().then((v) => v, (e) => { throw { e, step: "stamp" }; });
+    // Doc tổ máy đã mở trước đây, lưu dưới đúng dấu đang đọc: 0 yêu cầu (dấu đã đọc lúc vào tab), phần đầu của dấu đọc lại ở nền.
+    if (hit) {
+      const [x, sv] = await Promise.all([hit, stampP.then((v) => v, () => null)]);
+      if (x && sv && sv[0] && x.at === sv[0].at && sv[0].state === "done") {
+        gsStd.set(r.id, { st: x.doc ? "ok" : "none", doc: x.doc, meta: sv[0], readers: sv[1], moved: false, via: "cache" });
+        gsHeadOf().then(() => { if (gsHeadMoved(gsStd.get(r.id))) gsRedraw(r.id); });
+        return gsRedraw(r.id);
+      }
+      // Không có trong kho / bản cũ của dấu khác: tải, và hiện vòng chờ như thường.
+      run.quiet = false;
+      gsRedraw(r.id);
+    }
+    // Dấu và doc tải SONG SONG (trước đây nối tiếp), rồi đọc lại phần đầu của dấu (lượt đăng chen giữa → "đang đăng").
     const docP = window.genbidSpecStdGenset(r.sid, r.key).then((v) => v, (e) => { throw { e, step: "load" }; });
     try {
       const [[meta, readers], doc] = await Promise.all([stampP, docP]);
-      const head = meta ? await window.genbidSpecStdMeta(true) : null;
+      const head = meta ? await gsHeadOf(true) : null;
       const moved = !!meta && Object.prototype.toString.call(meta) === "[object Object]" && (!head || head.at !== meta.at || head.state !== meta.state);
       gsStd.set(r.id, { st: doc ? "ok" : "none", doc, meta, readers, moved });
+      // Nhớ doc của model này dưới dấu đã kiểm (không ghi khi đang đăng / dấu đổi giữa chừng).
+      if (!moved && meta?.state === "done" && meta.at && typeof indexedDB !== "undefined" && gsSyncOn()) { gsStore.putOne(kid, { at: meta.at, hash: doc?.hash ?? null, doc: doc || null }); gsMem.delete(kid); }
     } catch (x) {
       const e = x && x.step ? x.e : x;
       step = x && x.step ? x.step : "stamp";
@@ -4878,10 +4893,10 @@ function gsStdOf(r) {
 function gsWarmRow(r) {
   if (!r) return;
   gsSync();
-  // Kho đủ: đọc chung một lượt mọi doc chi tiết cần (doc tổ máy của model + bộ phận + mọi khoá có thể là doc BĐK).
-  if (gsCache.at) {
+  if (typeof indexedDB !== "undefined" && gsSyncOn()) {
+    // Đọc chung MỘT giao dịch mọi bản ghi kho chi tiết cần (doc tổ máy của model; bộ phận + mọi khoá có thể là doc BĐK khi kho đủ).
     const ctl = r.controllers.flatMap((c) => (c.models || []).flatMap((m) => window.GenbidToMay.ctlCands(m, gsCtlKeys()).map((k) => `controller:${k}`)));
-    const ids = [...new Set([`genset:${r.sid}|${r.key}`, ...gsPartsOf(r).map((p) => `${p.part}:${p.key}`), ...ctl])].filter((id) => !gsMem.has(id));
+    const ids = [`genset:${r.sid}|${r.key}`, ...(gsCache.at ? [...gsPartsOf(r).map((p) => `${p.part}:${p.key}`), ...ctl] : [])].filter((id, i, a) => a.indexOf(id) === i && !gsMem.has(id));
     if (ids.length) {
       const all = gsStore.getMany(ids).then((x) => x, () => undefined);
       for (const id of ids) gsMem.set(id, all.then((x) => (x === undefined ? undefined : x[id] ?? null)));
@@ -4894,7 +4909,7 @@ function gsWarmRow(r) {
 }
 // Bản chuẩn của model dùng được không: dấu khớp NCC của model + mã đọc, không đang đăng. { ok } | { why: câu }.
 function gsStdCheck(x, r) {
-  if (x.moved) return { why: SPEC_STD_WHY.writing };
+  if (x.moved || gsHeadMoved(x)) return { why: SPEC_STD_WHY.writing };
   const s = state.supplier?.[r.sid];
   const c = window.GenbidSpecStd.stampCheck(x.meta, { suppliers: s ? [{ id: s.id, u: docStamp.get(s) }] : [], readers: x.readers });
   return c.ok ? { ok: true } : { why: c.reason === "suppliers" ? "Nhà cung cấp này vừa sửa trên web, bản chuẩn chưa tính tới." : SPEC_STD_WHY[c.reason] || c.reason };
@@ -4963,7 +4978,7 @@ function gsPartStdOf(part, key, openId) {
   return { st: "loading", quiet: !!hit };
 }
 function gsPartCheck(x, doc) {
-  if (x.moved) return { why: SPEC_STD_WHY.writing };
+  if (x.moved || gsHeadMoved(x)) return { why: SPEC_STD_WHY.writing };
   const sups = (doc.suppliers || []).map((id) => state.supplier?.[id]).filter(Boolean).map((s) => ({ id: s.id, u: docStamp.get(s) }));
   const c = window.GenbidSpecStd.stampCheck(x.meta, { suppliers: sups, readers: x.readers });
   return c.ok ? { ok: true } : { why: c.reason === "suppliers" ? "Có nhà cung cấp của model này vừa sửa trên web, bản chuẩn chưa tính tới." : SPEC_STD_WHY[c.reason] || c.reason };
