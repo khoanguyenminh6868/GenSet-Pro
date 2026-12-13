@@ -1,0 +1,402 @@
+muc	n / lượt	tổ máy / dòng	khoá	tờ / cũ	bản ghi / mới	ghi chú
+doc-lai-doc-lap:CHU-Y-CAT-TEN-KHAC	1001	PCS13P/engine:403A-15G1 50Hz	CHU-Y-CAT-TEN-KHAC	PCS12P	PCS13P	tên cột bảng động cơ ≠ tên tổ máy bảng công suất; khớp theo mã động cơ
+doc-lai-doc-lap:KHONG-DOC-engC	1001	PCS15P/engine:403A-15G2 60Hz	KHONG-DOC-engC	16	(trống)	thiếu
+doc-lai-doc-lap:KHONG-DOC-engS	1001	PCS15P/engine:403A-15G2 60Hz	KHONG-DOC-engS	18	(trống)	thiếu
+doc-lai-doc-lap:SO-DAU-PHAT	1001	PCS13P 50Hz	SO-DAU-PHAT	3	0	
+doc-lai-doc-lap:CONG-SUAT-prime	1002	PCS30P/engine:1103A-33G 60Hz	CONG-SUAT-prime	[24,27]	[null,null]	
+doc-lai-doc-lap:CONG-SUAT-prime	1002	PCS30P/alternator:ECP28-VL 60Hz	CONG-SUAT-prime	[24,27]	[null,null]	
+doc-lai-doc-lap:CONG-SUAT-prime	1002	PCS30P/alternator:S0L2-P 60Hz	CONG-SUAT-prime	[24,27]	[null,null]	
+doc-lai-doc-lap:CONG-SUAT-prime	1002	PCS30P/alternator:TAL042C 60Hz	CONG-SUAT-prime	[24,27]	[null,null]	
+doc-lai-doc-lap:KHONG-DOC-cyl	1002	PCS60P/engine:1103A-33TG2 50Hz	KHONG-DOC-cyl	4 In line	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-cyl	1002	PCS60P/engine:1103A-33TG2 60Hz	KHONG-DOC-cyl	4 In line	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-compr	1004	PCS135P/engine:1106A-70TG1 50Hz	KHONG-DOC-compr	18:2:1	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-compr	1004	PCS150P/engine:1106A-70TAG2 50Hz	KHONG-DOC-compr	18:2:1	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-compr	1004	PCS150P/engine:1106A-70TAG2 60Hz	KHONG-DOC-compr	18:2:1	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-engC	1004	PCS150P/engine:1106A-70TAG2 60Hz	KHONG-DOC-engC	147	(trống)	thiếu
+doc-lai-doc-lap:KHONG-DOC-engS	1004	PCS150P/engine:1106A-70TAG2 60Hz	KHONG-DOC-engS	164	(trống)	thiếu
+doc-lai-doc-lap:KHONG-DOC-fuel	1004	PCS150P/engine:1106A-70TAG2 60Hz	KHONG-DOC-fuel	38.2	(trống)	thiếu
+doc-lai-doc-lap:KHONG-DOC-fuel75	1004	PCS150P/engine:1106A-70TAG2 60Hz	KHONG-DOC-fuel75	29.1	(trống)	thiếu
+doc-lai-doc-lap:KHONG-DOC-fuel50	1004	PCS150P/engine:1106A-70TAG2 60Hz	KHONG-DOC-fuel50	19.1	(trống)	thiếu
+doc-lai-doc-lap:KHONG-DOC-compr	1004	PCS180P/engine:1106A-70TAG3 50Hz	KHONG-DOC-compr	18:2:1	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-compr	1004	PCS180P/engine:1106A-70TAG3 60Hz	KHONG-DOC-compr	18:2:1	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-engC	1004	PCS180P/engine:1106A-70TAG3 60Hz	KHONG-DOC-engC	173	(trống)	thiếu
+doc-lai-doc-lap:KHONG-DOC-engS	1004	PCS180P/engine:1106A-70TAG3 60Hz	KHONG-DOC-engS	192	(trống)	thiếu
+doc-lai-doc-lap:KHONG-DOC-compr	1004	PCS200P/engine:1106A-70TAG4 50Hz	KHONG-DOC-compr	18:2:1	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-compr	1005	PCS225P/engine:1206A-E70TTAG2 50Hz	KHONG-DOC-compr	15:8:1	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-compr	1005	PCS225P/engine:1206A-E70TTAG2 60Hz	KHONG-DOC-compr	15:8:1	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-compr	1005	PCS250P/engine:1206A-E70TTAG3 50Hz	KHONG-DOC-compr	15:8:1	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-compr	1005	PCS250P/engine:1206A-E70TTAG3 60Hz	KHONG-DOC-compr	15:8:1	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-compr	1006	PCS225P/engine:1506A-E88TAG2 50Hz	KHONG-DOC-compr	16:1:1	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-compr	1006	PCS225P/engine:1506A-E88TAG2 60Hz	KHONG-DOC-compr	16:1:1	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-compr	1006	PCS250P/engine:1506A-E88TAG3 50Hz	KHONG-DOC-compr	16:1:1	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-compr	1006	PCS250P/engine:1506A-E88TAG3 60Hz	KHONG-DOC-compr	16:1:1	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-compr	1006	PCS275P/engine:1506A-E88TAG4 50Hz	KHONG-DOC-compr	16:1:1	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-compr	1006	PCS275P/engine:1506A-E88TAG4 60Hz	KHONG-DOC-compr	16:1:1	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-compr	1006	PCS300P/engine:1506A-E88TAG5 50Hz	KHONG-DOC-compr	16:1:1	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-compr	1006	PCS300P/engine:1506A-E88TAG5 60Hz	KHONG-DOC-compr	16:1:1	(trống)	thiếu (không sai)
+doc-lai-doc-lap:KHONG-DOC-fuel	1007	PCS350P/engine:2206A-E13TAG2 60Hz	KHONG-DOC-fuel	88	(trống)	thiếu
+doc-lai-doc-lap:KHONG-DOC-fuel75	1007	PCS350P/engine:2206A-E13TAG2 60Hz	KHONG-DOC-fuel75	81	(trống)	thiếu
+doc-lai-doc-lap:KHONG-DOC-fuel50	1007	PCS350P/engine:2206A-E13TAG2 60Hz	KHONG-DOC-fuel50	62	(trống)	thiếu
+doc-lai-doc-lap:KHONG-DOC-fuel	1007	PCS400P/engine:2206A-E13TAG3 60Hz	KHONG-DOC-fuel	88	(trống)	thiếu
+doc-lai-doc-lap:KHONG-DOC-fuel75	1007	PCS400P/engine:2206A-E13TAG3 60Hz	KHONG-DOC-fuel75	81	(trống)	thiếu
+doc-lai-doc-lap:KHONG-DOC-fuel50	1007	PCS400P/engine:2206A-E13TAG3 60Hz	KHONG-DOC-fuel50	62	(trống)	thiếu
+doc-lai-doc-lap:KHONG-DOC-engC	1011	PCS1000P/engine:4008TAG2A 60Hz	KHONG-DOC-engC	842	(trống)	thiếu
+doc-lai-doc-lap:KHONG-DOC-engS	1011	PCS1000P/engine:4008TAG2A 60Hz	KHONG-DOC-engS	948	(trống)	thiếu
+doc-lai-doc-lap:THIEU-BAN-GHI-DONG-CO	1011	PCS910P 60Hz	THIEU-BAN-GHI-DONG-CO	1	0	tờ có công suất tần số này
+doc-lai-doc-lap:MODEL-DONG-CO	1013	PCS1860P/engine:4016-61TRG1 50Hz	MODEL-DONG-CO	4016-61 TRG1	4016-61TRG1	
+doc-lai-doc-lap:KHONG-DOC-engS	1013	PCS1860P/engine:4016-61TRG1 50Hz	KHONG-DOC-engS	1684	(trống)	thiếu
+doc-lai-doc-lap:A-other	1013	PCS1860P/alternator:ECO46-1L 50Hz	A-other	4016-61 TRG1	4016-61TRG1	
+doc-lai-doc-lap:A-other	1013	PCS1860P/alternator:S7L1D-F 50Hz	A-other	4016-61 TRG1	4016-61TRG1	
+doc-lai-doc-lap:A-other	1013	PCS1860P/alternator:LSA52.3S5 50Hz	A-other	4016-61 TRG1	4016-61TRG1	
+doc-lai-doc-lap:MODEL-DONG-CO	1013	PCS2000P/engine:4016-61TRG2 50Hz	MODEL-DONG-CO	4016-61 TRG2	4016-61TRG2	
+doc-lai-doc-lap:KHONG-DOC-engS	1013	PCS2000P/engine:4016-61TRG2 50Hz	KHONG-DOC-engS	1895	(trống)	thiếu
+doc-lai-doc-lap:A-other	1013	PCS2000P/alternator:ECO46-1L 50Hz	A-other	4016-61 TRG2	4016-61TRG2	
+doc-lai-doc-lap:A-other	1013	PCS2000P/alternator:S7L1D-G 50Hz	A-other	4016-61 TRG2	4016-61TRG2	
+doc-lai-doc-lap:A-other	1013	PCS2000P/alternator:LSA52.3S6 50Hz	A-other	4016-61 TRG2	4016-61TRG2	
+doc-lai-doc-lap:MODEL-DONG-CO	1013	PCS2250P/engine:4016-61TRG3 50Hz	MODEL-DONG-CO	4016-61 TRG3	4016-61TRG3	
+doc-lai-doc-lap:KHONG-DOC-engS	1013	PCS2250P/engine:4016-61TRG3 50Hz	KHONG-DOC-engS	2083	(trống)	thiếu
+doc-lai-doc-lap:A-other	1013	PCS2250P/alternator:ECO46-1.5L 50Hz	A-other	4016-61 TRG3	4016-61TRG3	
+doc-lai-doc-lap:A-other	1013	PCS2250P/alternator:S7L1D-H 50Hz	A-other	4016-61 TRG3	4016-61TRG3	
+doc-lai-doc-lap:A-other	1013	PCS2250P/alternator:LSA52.3L9 50Hz	A-other	4016-61 TRG3	4016-61TRG3	
+doc-lai-doc-lap:GENSET-KHONG-CO-TRONG-BANG-CONG-SUAT	1013	PCS2500P/engine:4016-61TRG3X 50Hz	GENSET-KHONG-CO-TRONG-BANG-CONG-SUAT			
+doc-lai-doc-lap:GENSET-KHONG-CO-TRONG-BANG-CONG-SUAT	1013	PCS2500P/alternator:ECO46-2L 50Hz	GENSET-KHONG-CO-TRONG-BANG-CONG-SUAT			
+doc-lai-doc-lap:GENSET-KHONG-CO-TRONG-BANG-CONG-SUAT	1013	PCS2500P/alternator:S7L1D-J 50Hz	GENSET-KHONG-CO-TRONG-BANG-CONG-SUAT			
+doc-lai-doc-lap:GENSET-KHONG-CO-TRONG-BANG-CONG-SUAT	1013	PCS2500P/alternator:LSA52.3L12 50Hz	GENSET-KHONG-CO-TRONG-BANG-CONG-SUAT			
+o-cu-mat	2002→1001	PCS12P	Newage Stamford	S0L1-P	(không có bản ghi đầu phát cùng tổ máy + hãng + mã)	
+o-cu-mat	2002→1001	PCS12P	Leroy Somer	TAL040D	(không có bản ghi đầu phát cùng tổ máy + hãng + mã)	
+o-cu-mat	2003→1002	PCS30P PRIME 60Hz	cũ 24/27	mới (không)	PCS30P (PRIME)                              1103A-33G                           30       24                       24        27	
+o-cu-mat	2011→1011	PCS910P PRIME 60Hz	cũ 884/707	mới (không)	PCS910P (PRIME)                     4008TAG1A                                   910      728                      884   707	
+o-cu-mat	2011→1011	PCS910P STANDBY 60Hz	cũ 875/700	mới (không)	PCS910P (STANDBY)                   4008TAG1A                                   1000     800                      875   700	
+mau-thuan-nguon:co-khac	1001	PCS8P 403A-11G1	cyl	3 In line	3[19:aoke-yangzhou,comappower,fdk-energy] ; 4[1:huipu-power]	
+mau-thuan-nguon:co-khac	1001	PCS13P 403A-15G1	cyl	3 In line	3[24:agg-power,aoke-yangzhou,cgm-italia] ; 4[1:huipu-power]	
+mau-thuan-nguon:co-khac	1001	PCS15P 403A-15G2	cyl	3 In line	3[29:aoke-yangzhou,cgm-italia,comappower] ; 4[1:huipu-power]	
+mau-thuan-nguon:co-khac	1001	PCS20P 404A-22G1	compr	23.3:1	23[1:voltgent] ; 23.3[8:depco-power,fdk-energy,genlitec]	
+mau-thuan-nguon:co-khac	1004	PCS150P 1106A-70TAG2	disp	7 Litre	7[2:genlitec,voltgent] ; 7.01[13:agg-power,cgm-italia,fdk-energy] ; 6.6[1:zhengchi-power]	
+mau-thuan-nguon:co-khac	1004	PCS180P 1106A-70TAG3	disp	7 Litre	7[2:genlitec,voltgent] ; 7.01[13:agg-power,cgm-italia,fdk-energy] ; 6.6[1:zhengchi-power]	
+mau-thuan-nguon:co-khac	1004	PCS200P 1106A-70TAG4	disp	7 Litre	7[3:genlitec,gfe-power,voltgent] ; 7.01[13:agg-power,cgm-italia,comappower] ; 9.7[1:zhengchi-power]	
+mau-thuan-nguon:mot-minh	1009	PCS600P 2806A-E18TAG1	cyl	6 In line		
+mau-thuan-nguon:co-khac	1009	PCS650P 2806A-E18TAG2	compr	14.5:1	16[1:voltgent] ; 14.5[10:fdk-energy,gb-power,kaihua-genset]	
+mau-thuan-nguon:co-khac	1009	PCS650P 2806A-E18TAG2	disp	18.1 Litre	18[1:voltgent] ; 18.1[5:cgm-italia,genlitec,powerpack] ; 18.13[7:fdk-energy,green-power-generators,kaihua-genset]	
+mau-thuan-nguon:co-khac	1009	PCS700P 2806A-E18TTAG4	disp	18.1 Litre	18[1:voltgent] ; 18.1[5:agg-power,cgm-italia,genlitec]	
+mau-thuan-nguon:mau-thuan-het	1010	PCS745P 4006-23TAG2A	disp	22.9 Litre	23[2:genlitec,voltgent] ; 22.92[7:agg-power,fdk-energy,gb-power] ; 22.921[5:genlitec,keypower,pauway-tianjin]	
+mau-thuan-nguon:co-khac	1010	PCS800P 4006-23TAG3A	disp	22.9 Litre	23[2:kaihua-genset,voltgent] ; 22.92[6:agg-power,fdk-energy,genlitec] ; 22.921[8:cgm-italia,green-power-generators,mpmc-powertech] ; 22.9[1:genlitec]	
+mau-thuan-nguon:co-khac	1011	PCS1000P 4008TAG2A	disp	30.6 Litre	31[1:voltgent] ; 30.561[8:cgm-italia,comappower,green-power-generators] ; 30.56[1:genlitec] ; 30.5[1:westinpower] ; 30.6[1:zhengchi-power]	
+mau-thuan-nguon:co-khac	1011	PCS1125P 4008-30TAG3	disp	30.6 Litre	30.561[9:agg-power,cgm-italia,fdk-energy] ; 30.6[1:genlitec] ; 30.56[1:kaihua-genset] ; 30.5[2:sanq-power,voltgent]	
+mau-thuan-nguon:co-khac	1012	PCS1250P 4012-46TWG2A	compr	13.6:1	13[9:fdk-energy,genlitec,kaihua-genset] ; 13.1[1:depco-power] ; 13.6[3:gb-power,genlitec,weiman-fujian] ; 12.8[1:powerpack]	
+mau-thuan-nguon:co-khac	1012	PCS1250P 4012-46TWG2A	disp	45.8 Litre	45[1:voltgent] ; 46[2:kaihua-genset,voltgent] ; 45.842[8:cgm-italia,gb-power,genlitec] ; 45.84[4:fdk-energy,keypower,powerpack] ; 45.8[2:genlitec,zhengchi-power] ; 45.482[1:sanq-power]	
+mau-thuan-nguon:mau-thuan-het	1012	PCS1250P 4012-46TWG2A	cyl	60° 12 VEE	12[41:aoke-yangzhou,bdadl-shanghai,cgm-italia]	
+mau-thuan-nguon:co-khac	1012	PCS1350P 4012-46TWG3A	compr	13.6:1	13[3:agg-power,fdk-energy,mpmc-powertech] ; 13.6[2:sanq-power,weiman-fujian]	
+mau-thuan-nguon:mau-thuan-het	1012	PCS1350P 4012-46TWG3A	disp	45.8 Litre	45.482[2:agg-power,sanq-power] ; 45.842[4:cgm-italia,green-power-generators,mpmc-powertech] ; 45.84[1:fdk-energy]	
+mau-thuan-nguon:mau-thuan-het	1012	PCS1350P 4012-46TWG3A	cyl	60° 12 VEE	12[24:agg-power,aoke-yangzhou,cgm-italia]	
+mau-thuan-nguon:co-khac	1012	PCS1500P 4012-46TAG2A	compr	13.6:1	13[9:agg-power,fdk-energy,kaihua-genset] ; 13.1[1:depco-power] ; 13.6[4:gb-power,genlitec,sanq-power] ; 12.8[1:powerpack]	
+mau-thuan-nguon:co-khac	1012	PCS1500P 4012-46TAG2A	disp	45.8 Litre	46[2:kaihua-genset,voltgent] ; 45.842[10:agg-power,cgm-italia,gb-power] ; 45.84[4:fdk-energy,keypower,powerpack] ; 45.8[2:huali-shandong,zhengchi-power]	
+mau-thuan-nguon:mau-thuan-het	1012	PCS1500P 4012-46TAG2A	cyl	60° 12 VEE	12[43:agg-power,aoke-yangzhou,bdadl-shanghai]	
+mau-thuan-nguon:co-khac	1012	PCS1700P 4012-46TAG3A	compr	13.6:1	13[9:agg-power,fdk-energy,kaihua-genset] ; 13.1[1:depco-power] ; 13.6[3:gb-power,genlitec,weiman-fujian] ; 12.8[2:pauway-tianjin,powerpack]	
+mau-thuan-nguon:co-khac	1012	PCS1700P 4012-46TAG3A	disp	45.8 Litre	46[2:kaihua-genset,voltgent] ; 45.842[10:agg-power,cgm-italia,gb-power] ; 45.84[5:fdk-energy,keypower,pauway-tianjin] ; 45.8[2:genlitec,zhengchi-power]	
+mau-thuan-nguon:mau-thuan-het	1012	PCS1700P 4012-46TAG3A	cyl	60° 12 VEE	12[41:agg-power,aoke-yangzhou,bdadl-shanghai]	
+mau-thuan-nguon:co-khac	1013	PCS1860P 4016-61TRG1	compr	13.6:1	13[2:pauway-tianjin,powerpack] ; 13.6[2:sanq-power,weiman-fujian]	
+mau-thuan-nguon:mau-thuan-het	1013	PCS1860P 4016-61TRG1	cyl	60° 16 VEE	16[8:kangwo-guangdong,pauway-tianjin,powerpack]	
+mau-thuan-nguon:co-khac	1013	PCS2000P 4016-61TRG2	compr	13.6:1	13[4:mpmc-powertech,pauway-tianjin,powerpack] ; 13.6[1:weiman-fujian]	
+mau-thuan-nguon:mau-thuan-het	1013	PCS2000P 4016-61TRG2	cyl	60° 16 VEE	16[13:comappower,jlmech-wuhan,kangwo-guangdong]	
+mau-thuan-nguon:co-khac	1013	PCS2250P 4016-61TRG3	compr	13.6:1	13[10:agg-power,fdk-energy,genlitec] ; 13.6[2:gb-power,weiman-fujian]	
+mau-thuan-nguon:co-khac	1013	PCS2250P 4016-61TRG3	disp	61.1 Litre	61[1:voltgent] ; 61.123[14:agg-power,cgm-italia,comappower] ; 61.1[1:genlitec] ; 61.2[1:zhengchi-power]	
+mau-thuan-nguon:mau-thuan-het	1013	PCS2250P 4016-61TRG3	cyl	60° 16 VEE	12[1:aoke-yangzhou] ; 16[40:agg-power,aoke-yangzhou,bdadl-shanghai]	
+mau-thuan-nguon:mau-thuan-het	1013	PCS2500P 4016-61TRG3X	cyl	60° 16 VEE	16[2:green-power-generators,pauway-tianjin]	
+loai-moi	IB2200038691#0	voltgent|2806AE18TAG1|||P6053|550|440|605|484|2806AE18TAG1|FG33A450|FG100	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2200038691#0	genlitec|2806AE18TAG1|FG33A450||GENSETMODEL|FGWILSONP6053|PRIMEPOWER|550KVA/440KW|STANDBYPOWER|605KVA/484KW|FREQUENCY|50HZ|ENGINE|PERKINS2806AE18TAG1|ALTERNATOR|FGWILSONFG33A450|FUELTANKCAPACITY|1132LITRES|ENGINEMODEL|PERKINS2806AE18TAG1|BOREXSTROKE|145X183MM|DISPLACEMENT|181L|VOLTAGE|24V	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2200038691#0	genlitec|2806AE18TAG1|FG33A450||GENSETMODEL|FGWILSONP6053|PRIMEPOWER|550KVA/440KW|STANDBYPOWER|605KVA/484KW|FREQUENCY|50HZ|ENGINE|PERKINS2806AE18TAG1|ALTERNATOR|FGWILSONFG33A450|FUELTANKCAPACITY|1132LITERS|ENGINEMODEL|PERKINS2806AE18TAG1|BOREXSTROKE|145X183MM|DISPLACEMENT|181L|VOLTAGE|24V	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2200083057#0	voltgent|2806AE18TAG1|||P6053|550|440|605|484|2806AE18TAG1|FG33A450|FG100	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2200083057#0	genlitec|2806AE18TAG1|FG33A450||GENSETMODEL|FGWILSONP6053|PRIMEPOWER|550KVA/440KW|STANDBYPOWER|605KVA/484KW|FREQUENCY|50HZ|ENGINE|PERKINS2806AE18TAG1|ALTERNATOR|FGWILSONFG33A450|FUELTANKCAPACITY|1132LITRES|ENGINEMODEL|PERKINS2806AE18TAG1|BOREXSTROKE|145X183MM|DISPLACEMENT|181L|VOLTAGE|24V	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2200083057#0	genlitec|2806AE18TAG1|FG33A450||GENSETMODEL|FGWILSONP6053|PRIMEPOWER|550KVA/440KW|STANDBYPOWER|605KVA/484KW|FREQUENCY|50HZ|ENGINE|PERKINS2806AE18TAG1|ALTERNATOR|FGWILSONFG33A450|FUELTANKCAPACITY|1132LITERS|ENGINEMODEL|PERKINS2806AE18TAG1|BOREXSTROKE|145X183MM|DISPLACEMENT|181L|VOLTAGE|24V	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2200083057#0	fg-wilson|2806AE18TAG1|||MINIMUMRATING|550KVA/440KW	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2200101576#0	fg-wilson|2806AE18TAG1|||MINIMUMRATING|550KVA/440KW	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2200101576#0	voltgent|2806AE18TAG1|||P6053|550|440|605|484|2806AE18TAG1|FG33A450|FG100	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2200101576#0	genlitec|2806AE18TAG1|FG33A450||GENSETMODEL|FGWILSONP6053|PRIMEPOWER|550KVA/440KW|STANDBYPOWER|605KVA/484KW|FREQUENCY|50HZ|ENGINE|PERKINS2806AE18TAG1|ALTERNATOR|FGWILSONFG33A450|FUELTANKCAPACITY|1132LITRES|ENGINEMODEL|PERKINS2806AE18TAG1|BOREXSTROKE|145X183MM|DISPLACEMENT|181L|VOLTAGE|24V	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2200101576#0	genlitec|2806AE18TAG1|FG33A450||GENSETMODEL|FGWILSONP6053|PRIMEPOWER|550KVA/440KW|STANDBYPOWER|605KVA/484KW|FREQUENCY|50HZ|ENGINE|PERKINS2806AE18TAG1|ALTERNATOR|FGWILSONFG33A450|FUELTANKCAPACITY|1132LITERS|ENGINEMODEL|PERKINS2806AE18TAG1|BOREXSTROKE|145X183MM|DISPLACEMENT|181L|VOLTAGE|24V	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2200101576#0	genlitec|2806AE18TAG1||||FGWILSONP6053|440KW/550KVA|484KW/605KVA|2806AE18TAG1|1074L/H|VIEWMODELS	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2200101576#0	excel-power-ningde|2806AE18TAG1|||EPPE600|480|600|528|660|2806AE18TAG1|11108|3350*1540*2020|5000*1800*2530|	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2300031444#0	voltgent|2806AE18TAG1|||P6053|550|440|605|484|2806AE18TAG1|FG33A450|FG100	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2300031444#0	genlitec|2806AE18TAG1|FG33A450||GENSETMODEL|FGWILSONP6053|PRIMEPOWER|550KVA/440KW|STANDBYPOWER|605KVA/484KW|FREQUENCY|50HZ|ENGINE|PERKINS2806AE18TAG1|ALTERNATOR|FGWILSONFG33A450|FUELTANKCAPACITY|1132LITRES|ENGINEMODEL|PERKINS2806AE18TAG1|BOREXSTROKE|145X183MM|DISPLACEMENT|181L|VOLTAGE|24V	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2300031444#0	genlitec|2806AE18TAG1|FG33A450||GENSETMODEL|FGWILSONP6053|PRIMEPOWER|550KVA/440KW|STANDBYPOWER|605KVA/484KW|FREQUENCY|50HZ|ENGINE|PERKINS2806AE18TAG1|ALTERNATOR|FGWILSONFG33A450|FUELTANKCAPACITY|1132LITERS|ENGINEMODEL|PERKINS2806AE18TAG1|BOREXSTROKE|145X183MM|DISPLACEMENT|181L|VOLTAGE|24V	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2300092659#0	voltgent|2806AE18TAG1|||P6053|550|440|605|484|2806AE18TAG1|FG33A450|FG100	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2300092659#0	genlitec|2806AE18TAG1|FG33A450||GENSETMODEL|FGWILSONP6053|PRIMEPOWER|550KVA/440KW|STANDBYPOWER|605KVA/484KW|FREQUENCY|50HZ|ENGINE|PERKINS2806AE18TAG1|ALTERNATOR|FGWILSONFG33A450|FUELTANKCAPACITY|1132LITRES|ENGINEMODEL|PERKINS2806AE18TAG1|BOREXSTROKE|145X183MM|DISPLACEMENT|181L|VOLTAGE|24V	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2300092659#0	genlitec|2806AE18TAG1|FG33A450||GENSETMODEL|FGWILSONP6053|PRIMEPOWER|550KVA/440KW|STANDBYPOWER|605KVA/484KW|FREQUENCY|50HZ|ENGINE|PERKINS2806AE18TAG1|ALTERNATOR|FGWILSONFG33A450|FUELTANKCAPACITY|1132LITERS|ENGINEMODEL|PERKINS2806AE18TAG1|BOREXSTROKE|145X183MM|DISPLACEMENT|181L|VOLTAGE|24V	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2300217672#0	voltgent|2806AE18TAG1|||P6053|550|440|605|484|2806AE18TAG1|FG33A450|FG100	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2300217672#0	genlitec|2806AE18TAG1|FG33A450||GENSETMODEL|FGWILSONP6053|PRIMEPOWER|550KVA/440KW|STANDBYPOWER|605KVA/484KW|FREQUENCY|50HZ|ENGINE|PERKINS2806AE18TAG1|ALTERNATOR|FGWILSONFG33A450|FUELTANKCAPACITY|1132LITRES|ENGINEMODEL|PERKINS2806AE18TAG1|BOREXSTROKE|145X183MM|DISPLACEMENT|181L|VOLTAGE|24V	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2300217672#0	genlitec|2806AE18TAG1|FG33A450||GENSETMODEL|FGWILSONP6053|PRIMEPOWER|550KVA/440KW|STANDBYPOWER|605KVA/484KW|FREQUENCY|50HZ|ENGINE|PERKINS2806AE18TAG1|ALTERNATOR|FGWILSONFG33A450|FUELTANKCAPACITY|1132LITERS|ENGINEMODEL|PERKINS2806AE18TAG1|BOREXSTROKE|145X183MM|DISPLACEMENT|181L|VOLTAGE|24V	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2300217672#0	genlitec|2806AE18TAG1||||FGWILSONP6053|440KW/550KVA|484KW/605KVA|2806AE18TAG1|1074L/H|VIEWMODELS	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2300217672#0	excel-power-ningde|2806AE18TAG1|||EPPE600|480|600|528|660|2806AE18TAG1|11108|3350*1540*2020|5000*1800*2530|	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2400453053#0	fg-wilson|2806AE18TAG1|||MINIMUMRATING|550KVA/440KW	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2500159012#0	fg-wilson|2806AE18TAG1|||MINIMUMRATING|550KVA/440KW	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2500249932#0	voltgent|2806AE18TAG1|||P6053|550|440|605|484|2806AE18TAG1|FG33A450|FG100	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2500249932#0	genlitec|2806AE18TAG1|FG33A450||GENSETMODEL|FGWILSONP6053|PRIMEPOWER|550KVA/440KW|STANDBYPOWER|605KVA/484KW|FREQUENCY|50HZ|ENGINE|PERKINS2806AE18TAG1|ALTERNATOR|FGWILSONFG33A450|FUELTANKCAPACITY|1132LITRES|ENGINEMODEL|PERKINS2806AE18TAG1|BOREXSTROKE|145X183MM|DISPLACEMENT|181L|VOLTAGE|24V	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2500249932#0	genlitec|2806AE18TAG1|FG33A450||GENSETMODEL|FGWILSONP6053|PRIMEPOWER|550KVA/440KW|STANDBYPOWER|605KVA/484KW|FREQUENCY|50HZ|ENGINE|PERKINS2806AE18TAG1|ALTERNATOR|FGWILSONFG33A450|FUELTANKCAPACITY|1132LITERS|ENGINEMODEL|PERKINS2806AE18TAG1|BOREXSTROKE|145X183MM|DISPLACEMENT|181L|VOLTAGE|24V	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2500249932#0	genlitec|2806AE18TAG1||||FGWILSONP6053|440KW/550KVA|484KW/605KVA|2806AE18TAG1|1074L/H|VIEWMODELS	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2500249932#0	excel-power-ningde|2806AE18TAG1|||EPPE600|480|600|528|660|2806AE18TAG1|11108|3350*1540*2020|5000*1800*2530|	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2500261097#0	voltgent|2806AE18TAG1|||P6053|550|440|605|484|2806AE18TAG1|FG33A450|FG100	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2500261097#0	genlitec|2806AE18TAG1|FG33A450||GENSETMODEL|FGWILSONP6053|PRIMEPOWER|550KVA/440KW|STANDBYPOWER|605KVA/484KW|FREQUENCY|50HZ|ENGINE|PERKINS2806AE18TAG1|ALTERNATOR|FGWILSONFG33A450|FUELTANKCAPACITY|1132LITRES|ENGINEMODEL|PERKINS2806AE18TAG1|BOREXSTROKE|145X183MM|DISPLACEMENT|181L|VOLTAGE|24V	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2500261097#0	genlitec|2806AE18TAG1|FG33A450||GENSETMODEL|FGWILSONP6053|PRIMEPOWER|550KVA/440KW|STANDBYPOWER|605KVA/484KW|FREQUENCY|50HZ|ENGINE|PERKINS2806AE18TAG1|ALTERNATOR|FGWILSONFG33A450|FUELTANKCAPACITY|1132LITERS|ENGINEMODEL|PERKINS2806AE18TAG1|BOREXSTROKE|145X183MM|DISPLACEMENT|181L|VOLTAGE|24V	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2500261097#0	genlitec|2806AE18TAG1||||FGWILSONP6053|440KW/550KVA|484KW/605KVA|2806AE18TAG1|1074L/H|VIEWMODELS	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2500261097#0	excel-power-ningde|2806AE18TAG1|||EPPE600|480|600|528|660|2806AE18TAG1|11108|3350*1540*2020|5000*1800*2530|	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2500474803#0	voltgent|2806AE18TAG1|||P6053|550|440|605|484|2806AE18TAG1|FG33A450|FG100	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2500474803#0	genlitec|2806AE18TAG1|FG33A450||GENSETMODEL|FGWILSONP6053|PRIMEPOWER|550KVA/440KW|STANDBYPOWER|605KVA/484KW|FREQUENCY|50HZ|ENGINE|PERKINS2806AE18TAG1|ALTERNATOR|FGWILSONFG33A450|FUELTANKCAPACITY|1132LITRES|ENGINEMODEL|PERKINS2806AE18TAG1|BOREXSTROKE|145X183MM|DISPLACEMENT|181L|VOLTAGE|24V	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+loai-moi	IB2500474803#0	genlitec|2806AE18TAG1|FG33A450||GENSETMODEL|FGWILSONP6053|PRIMEPOWER|550KVA/440KW|STANDBYPOWER|605KVA/484KW|FREQUENCY|50HZ|ENGINE|PERKINS2806AE18TAG1|ALTERNATOR|FGWILSONFG33A450|FUELTANKCAPACITY|1132LITERS|ENGINEMODEL|PERKINS2806AE18TAG1|BOREXSTROKE|145X183MM|DISPLACEMENT|181L|VOLTAGE|24V	compr 14.5:1 + cyl 6 In line (2806A-E18TAG1, một nguồn: tờ powerco n1009)			phản thực: bỏ hai ô → 0 dòng loại mới
+top30:vao	IB2200019427#0	powerco-systems|2806AE18TAG2|||PCS650P(PRIME)|2806AE18TAG2|650|520|625|500	->		229	dòng tờ powerco-systems mới vào
+top30:ra	IB2200019427#0	allam-power|2806AE18TAG2|||RATEDOUTPUT||KVA|650|RATINGCLASSIFICATION|PRP	5->	229		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2200019427#0	2 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2200101576#0	scania-engines|DC13506A||GROSSPOWER500500KVA	->		75	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2200101576#0	fg-wilson|2806AE18TAG1|||MINIMUMRATING|550KVA/440KW	29->	81		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2200101576#0	1 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2300027073#3	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		199	dòng tờ powerco-systems mới vào
+top30:ra	IB2300027073#3	lister-petter|TR2||TR2|TR2G1500FBI118KVAPRP50HZTR2G1500FSFBSAE4|118KVAPRP50HZ	22->	121		ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:doi-hang	IB2300027073#3	19 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:doi-diem	IB2300046166#3	fg-wilson|2806AE18TAG1|||MINIMUMRATING|550KVA/440KW	30->30	91	123	điểm khoá động cơ / đầu phát đổi vì số của tờ
+top30:vao	IB2300080302#0	powerco-systems|4008TAG2A|||PCS1000P(PRIME)|4008TAG2A|1000|800|1000|800	->		229	dòng tờ powerco-systems mới vào
+top30:vao	IB2300080302#0	powerco-systems|400830TAG3|||PCS1125P(PRIME)|400830TAG3|1125|900	->		216	dòng tờ powerco-systems mới vào
+top30:vao	IB2300080302#0	elcos|12M33G1250/5||GEBD1250/1125SS12501125BAUDOUIN12M33G1250/5W50°STAGE0E650X240X2821144210006762000	->		216	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:vao	IB2300080302#0	green-power-generators|12M33G1250/5|||GP1260|A/B|GP1260SM/B	->		126	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2300080302#0	elcos|16V2000G26F||GMVMT1100/1000BF11061005MTU16V2000G26FW50°STAGE0E450X200X2157646NOTANK	5->	229		ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2300080302#0	welland-power|4008TAG2A|TAL049E||53WP1100A01|1100|3|50|PERKINS|4008TAG2A|NONE|TROP|LEROYSOMER|TAL049E|VIEW	11->	194		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2300080302#0	green-power-generators|400830TAG3|||GP1260|A/P|GP1260SM/P	20->	126		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2300080302#0	cgm-italia|12M33G1250/5|||1150B||1150|920|1265|1012|12M33G1250/5|E|0|12|12708/948|0|B1700|10290|5000X2100X2600|C1500|16500|7800X2500X4000|70|QM3000|QA3000	26->	124		ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:doi-hang	IB2300080302#0	14 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2300194512#0	powerco-systems|2806AE18TTAG5|||PCS750P(PRIME)|2806AE18TTAG5|750|600|820|656	->		229	dòng tờ powerco-systems mới vào
+top30:ra	IB2300194512#0	generatordieselchina|2806AE18TTAG5|||RP750D5/S|660/825|600/750|2806AE18TTAG5|1130/1507|DETAILS→	20->	214		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2300194512#0	9 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2300217672#0	comappower|10V1600G10S|||COM563MTU|563KVA|450KW|520KVA|416KW|10V1600G10S/G70S|10|COM563MTU	->		161	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2300217672#0	voltgent|2806AE18TAG1|||P6053|550|440|605|484|2806AE18TAG1|FG33A450|FG100	21->	171		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2300217672#0	9 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2300369012#0	powerco-systems|4008TAG2A|||PCS1000P(PRIME)|4008TAG2A|1000|800|1000|800	->		229	dòng tờ powerco-systems mới vào
+top30:vao	IB2300369012#0	powerco-systems|400830TAG3|||PCS1125P(PRIME)|400830TAG3|1125|900	->		216	dòng tờ powerco-systems mới vào
+top30:vao	IB2300369012#0	elcos|12M33G1250/5||GEBD1250/1125SS12501125BAUDOUIN12M33G1250/5W50°STAGE0E650X240X2821144210006762000	->		216	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:vao	IB2300369012#0	green-power-generators|12M33G1250/5|||GP1260|A/B|GP1260SM/B	->		126	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2300369012#0	elcos|16V2000G26F||GMVMT1100/1000BF11061005MTU16V2000G26FW50°STAGE0E450X200X2157646NOTANK	5->	229		ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2300369012#0	welland-power|4008TAG2A|TAL049E||53WP1100A01|1100|3|50|PERKINS|4008TAG2A|NONE|TROP|LEROYSOMER|TAL049E|VIEW	11->	194		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2300369012#0	green-power-generators|400830TAG3|||GP1260|A/P|GP1260SM/P	20->	126		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2300369012#0	cgm-italia|12M33G1250/5|||1150B||1150|920|1265|1012|12M33G1250/5|E|0|12|12708/948|0|B1700|10290|5000X2100X2600|C1500|16500|7800X2500X4000|70|QM3000|QA3000	26->	124		ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:doi-hang	IB2300369012#0	14 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2400058723#0	powerco-systems|2806AE18TAG2|||PCS650P(PRIME)|2806AE18TAG2|650|520|625|500	->		226	dòng tờ powerco-systems mới vào
+top30:vao	IB2400058723#0	genmac|6M33G825/5||EXPERTG750BO8257506M33G825/51500DIESEL619609008QTVA73203800132022005900	->		210	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2400058723#0	genmac|2806AE18TAG2||EXPERTG650PO7206702806AE18TAG21500DIESEL6181309009QTVA73203500153622754680	9->	223		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2400058723#0	green-power-generators|TWD1683GE|||GP730A/VSV|GP730S/VSV	23->	134		ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:doi-hang	IB2400058723#0	17 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2400058723#1	powerco-systems|400623TAG3A|||PCS800P(PRIME)|400623TAG3A|800|640|844|675	->		229	dòng tờ powerco-systems mới vào
+top30:vao	IB2400058723#1	agg-power|4008TAG1A||900/720	->		126	NCC khác cùng động cơ / đầu phát có thêm số của tờ (điểm khoá, trần)
+top30:ra	IB2400058723#1	genmac|400623TAG3A||ZEUSG800PO860800400623TAG3A1500DIESEL6229004003QTVA73204000210021006230	4->	229		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2400058723#1	powerco-systems|4008TAG1A||PCS910P(PRIME)4008TAG1A910728884707	10->	215		dòng bảng cũ / tờ powerco-systems ra
+top30:doi-hang	IB2400058723#1	10 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2400073944#0	powerco-systems|2806AE18TTAG5|||PCS750P(PRIME)|2806AE18TTAG5|750|600|820|656	->		229	dòng tờ powerco-systems mới vào
+top30:vao	IB2400073944#0	powerco-systems|400623TAG3A|||PCS800P(PRIME)|400623TAG3A|800|640|844|675	->		222	dòng tờ powerco-systems mới vào
+top30:vao	IB2400073944#0	elcos|12M26G900/5||GEBD900/810SS900880810800BAUDOUIN12M26G900/5W50°STAGE0E570X225X26291329007731250	->		221	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:vao	IB2400073944#0	cgm-italia|400623TA2A|||750P||750|600|825|660|2806AE18TTAG5|E|0|6|866/646|118|400|B750|5630|3450X1550X2300|C800|7680|5450X2200X2650|70|QM1000|QA1000	->		99	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2400073944#0	elcos|400623TAG3A||GEPK880/800SS880940800845PERKINS400623TAG3AW40°STAGE0E570X225X26283449007731250	8->	222		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2400073944#0	coelmo|2806AE18TTAG5||POTENZAPRP(KVA)750POTENZAPRP(KW)600	15->	139		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2400073944#0	cgm-italia|12M26G900/5|||800B||800|640|880|704|6M31G900/5|E|0|8|937/699|400|B800|6970|4100X2010X2400|C800|8640|5450X2200X2650|70|QM1000|QA1000	26->	132		ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2400073944#0	tecnogen|QSK23G3|||CU901TSX|880|800|1000|910|QSK23G3|E|6|23100|682|776|111|125,7|T|AUS7310|ACP7320|75|1300|555|220|230|9400	27->	132		ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:doi-hang	IB2400073944#0	22 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2400127023#0	powerco-systems|403A11G1|||PCS8P(PRIME)|403A11G1|9|72	->		223	dòng tờ powerco-systems mới vào
+top30:ra	IB2400127023#0	powerco-systems|403A11G1||PCS8P(PRIME)403A11G1972N/AN/A	5->	223		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2400333602#0	scania-engines|DC13505A||GROSSPOWER350350KVA	->		130	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2400333602#0	powerco-systems|2206AE13TAG2||PCS350P(PRIME)2206AE13TAG2350280400320	9->	220		dòng bảng cũ / tờ powerco-systems ra
+top30:doi-hang	IB2400333602#0	15 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2400362865#0	powerco-systems|1106A70TG1|||PCS135P(PRIME)|1106A70TG1|135|108	->		229	dòng tờ powerco-systems mới vào
+top30:ra	IB2400362865#0	powerco-systems|1106A70TG1||PCS135P(PRIME)1106A70TG1135108N/AN/A	5->	229		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2400365165#0	powerco-systems|403A11G1|||PCS8P(PRIME)|403A11G1|9|72	->		204	dòng tờ powerco-systems mới vào
+top30:ra	IB2400365165#0	powerco-systems|403A11G1||PCS8P(PRIME)403A11G1972N/AN/A	5->	204		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2400367398#0	powerco-systems|1506AE88TAG3|||PCS250P(PRIME)|1506AE88TAG3|250|200|290|230	->		429	dòng tờ powerco-systems mới vào
+top30:vao	IB2400367398#0	powerco-systems|1506AE88TAG4|||PCS275P(PRIME)|1506AE88TAG4|275|220|315|250	->		411	dòng tờ powerco-systems mới vào
+top30:ra	IB2400367398#0	welland-power|1506AE88TAG3|UCDI274K1||53WP0275B00|275|3|50|PERKINS|1506AE88TAG3|NONE|TROP|STAMFORD|UCDI274K1|VIEW	25->	197		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2400367398#0	agg-power|6LTAA89G2||250/200	30->	139		ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:doi-hang	IB2400367398#0	23 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2400444280#0	allam-power|2206AE13TAG2|||RATEDOUTPUT||KVA|350|RATINGCLASSIFICATION|PRP	->		220	NCC khác cùng động cơ / đầu phát có thêm số của tờ (điểm khoá, trần)
+top30:ra	IB2400444280#0	powerco-systems|2206AE13TAG2||PCS350P(PRIME)2206AE13TAG2350280400320	6->	220		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2400453053#0	welland-power|KTA19G4|S5L1DD41||53WC0550B00|565|3|50|CUMMINS|KTA19G4|NONE|TROP|STAMFORD|S5L1DD41|VIEW	->		194	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:vao	IB2400453053#0	cgm-italia|6M21G6D5/S|||V500B||500|400|550|440|6M21G6D5/S|E|5|6|5845/436|400|B400|3390|2950X1550X2100|C500|5140|4850X1820X2550|69|QM500|QA500	->		75	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2400453053#0	powerco-systems|2806AE18TAG1||PCS600P(PRIME)2806AE18TAG1600480625500	10->	161		dòng bảng cũ / tờ powerco-systems ra
+top30:ra	IB2400453053#0	fg-wilson|2806AE18TAG1|||MINIMUMRATING|550KVA/440KW	23->	81		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2400453053#0	10 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2400457172#0	powerco-systems|403A11G1|||PCS8P(PRIME)|403A11G1|9|72	->		223	dòng tờ powerco-systems mới vào
+top30:ra	IB2400457172#0	powerco-systems|403A11G1||PCS8P(PRIME)403A11G1972N/AN/A	16->	223		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2400496799#0	powerco-systems|1206AE70TTAG2|||PCS225P(PRIME)|1206AE70TTAG2|225|180|235|188	->		216	dòng tờ powerco-systems mới vào
+top30:vao	IB2400496799#0	powerco-systems|1506AE88TAG2|||PCS225P(PRIME)|1506AE88TAG2|225|180|250|200	->		216	dòng tờ powerco-systems mới vào
+top30:ra	IB2400496799#0	powerco-systems|1206AE70TTAG2||PCS225P(PRIME)1206AE70TTAG2225180235188	19->	216		dòng bảng cũ / tờ powerco-systems ra
+top30:ra	IB2400496799#0	powerco-systems|1506AE88TAG2||PCS225P(PRIME)1506AE88TAG2225180250200	20->	216		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2400496799#1	powerco-systems|1506AE88TAG3|||PCS250P(PRIME)|1506AE88TAG3|250|200|290|230	->		229	dòng tờ powerco-systems mới vào
+top30:vao	IB2400496799#1	powerco-systems|1506AE88TAG4|||PCS275P(PRIME)|1506AE88TAG4|275|220|315|250	->		211	dòng tờ powerco-systems mới vào
+top30:ra	IB2400496799#1	allam-power|1506AE88TAG3|||RATEDOUTPUT||KVA|250|RATINGCLASSIFICATION|PRP	16->	229		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2400496799#1	cps-generators|1506AE88TAG4||AP275S275KVA3PHCANOPIEDDIESELGENERATORPOWEREDBYPERKINS1506AE88TAG4	24->	211		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:vao	IB2400514819#0	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144	->		204	dòng tờ powerco-systems mới vào
+top30:ra	IB2400514819#0	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423	17->	204		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2400514819#0	1 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2400542354#0	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		225	dòng tờ powerco-systems mới vào
+top30:ra	IB2400542354#0	agg-power|403A15G1||P15D5INDUSTRIALRANGEPOWEREDBYPERKINS	19->	135		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2400542354#0	14 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2400577020#0	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		190	dòng tờ powerco-systems mới vào
+top30:doi-hang	IB2400577020#0	15 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2400577020#1	powerco-systems|1206AE70TTAG2|||PCS225P(PRIME)|1206AE70TTAG2|225|180|235|188	->		216	dòng tờ powerco-systems mới vào
+top30:vao	IB2400577020#1	powerco-systems|1506AE88TAG2|||PCS225P(PRIME)|1506AE88TAG2|225|180|250|200	->		216	dòng tờ powerco-systems mới vào
+top30:ra	IB2400577020#1	powerco-systems|1206AE70TTAG2||PCS225P(PRIME)1206AE70TTAG2225180235188	10->	216		dòng bảng cũ / tờ powerco-systems ra
+top30:ra	IB2400577020#1	powerco-systems|1506AE88TAG2||PCS225P(PRIME)1506AE88TAG2225180250200	11->	216		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2500017038#0	powerco-systems|1506AE88TAG2|||PCS225P(PRIME)|1506AE88TAG2|225|180|250|200	->		216	dòng tờ powerco-systems mới vào
+top30:ra	IB2500017038#0	powerco-systems|1506AE88TAG2||PCS225P(PRIME)1506AE88TAG2225180250200	13->	216		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2500039578#0	powerco-systems|2806AE18TAG2|||PCS650P(PRIME)|2806AE18TAG2|650|520|625|500	->		211	dòng tờ powerco-systems mới vào
+top30:vao	IB2500039578#0	powerco-systems|2806AE18TAG1|||PCS600P(PRIME)|2806AE18TAG1|600|480|625|500	->		204	dòng tờ powerco-systems mới vào
+top30:ra	IB2500039578#0	allam-power|2806AE18TAG2|||RATEDOUTPUT||KVA|650|RATINGCLASSIFICATION|PRP	24->	211		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500039578#0	powerco-systems|2806AE18TAG1||PCS600P(PRIME)2806AE18TAG1600480625500	27->	172		dòng bảng cũ / tờ powerco-systems ra
+top30:doi-diem	IB2500039578#0	fg-wilson|2806AE18TAG1|||MINIMUMRATING|550KVA/440KW	4->2	91	123	điểm khoá động cơ / đầu phát đổi vì số của tờ
+top30:doi-hang	IB2500039578#0	6 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500118275#0	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		221	dòng tờ powerco-systems mới vào
+top30:vao	IB2500118275#0	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144	->		204	dòng tờ powerco-systems mới vào
+top30:ra	IB2500118275#0	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423	8->	204		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500118275#0	welland-power|403A15G1|S0L2G1||53WP0015A00|14|3|50|PERKINS|403A15G1|NONE|TROP|STAMFORD|S0L2G1|VIEW	10->	191		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2500118275#0	4 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500118283#0	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		221	dòng tờ powerco-systems mới vào
+top30:vao	IB2500118283#0	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144	->		204	dòng tờ powerco-systems mới vào
+top30:ra	IB2500118283#0	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423	8->	204		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500118283#0	agg-power|403A15G1||P15D5INDUSTRIALRANGEPOWEREDBYPERKINS	20->	131		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2500118283#0	14 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500118294#0	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		221	dòng tờ powerco-systems mới vào
+top30:vao	IB2500118294#0	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144	->		204	dòng tờ powerco-systems mới vào
+top30:ra	IB2500118294#0	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423	8->	204		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500118294#0	welland-power|403A15G1|S0L2G1||53WP0015A00|14|3|50|PERKINS|403A15G1|NONE|TROP|STAMFORD|S0L2G1|VIEW	10->	191		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2500118294#0	4 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500159012#0	powerco-systems|2506AE15TAG2|||PCS500P(PRIME)|2506AE15TAG2|500|400|500|400	->		229	dòng tờ powerco-systems mới vào
+top30:vao	IB2500159012#0	genmac|6M33G660/5||EXPERTG600BO6606006M33G660/51500DIESEL6196090010QTVA73203800132022005700	->		209	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2500159012#0	genmac|2506AE15TAG2||EXPERTG500PO5205002506AE15TAG21500DIESEL61500090012QTVA73203550126022004050	6->	229		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500159012#0	cps-generators|DC13072A||AS500S500KVA3PHCANOPIEDDIESELGENERATORWITHSCANIAENGINEDC13072A0214	18->	165		ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:doi-hang	IB2500159012#0	8 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500167533#0	powerco-systems|1206AE70TTAG2|||PCS225P(PRIME)|1206AE70TTAG2|225|180|235|188	->		216	dòng tờ powerco-systems mới vào
+top30:vao	IB2500167533#0	powerco-systems|1506AE88TAG2|||PCS225P(PRIME)|1506AE88TAG2|225|180|250|200	->		216	dòng tờ powerco-systems mới vào
+top30:ra	IB2500167533#0	powerco-systems|1206AE70TTAG2||PCS225P(PRIME)1206AE70TTAG2225180235188	10->	216		dòng bảng cũ / tờ powerco-systems ra
+top30:ra	IB2500167533#0	powerco-systems|1506AE88TAG2||PCS225P(PRIME)1506AE88TAG2225180250200	11->	216		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2500198459#0	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144	->		204	dòng tờ powerco-systems mới vào
+top30:ra	IB2500198459#0	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423	18->	204		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2500198459#0	1 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500280002#0	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		211	dòng tờ powerco-systems mới vào
+top30:vao	IB2500280002#0	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144	->		193	dòng tờ powerco-systems mới vào
+top30:vao	IB2500280002#0	elcos|3TNV88||GEYA017\015TLC17191517YANMAR3TNV88W50°STAGE3AM195X90X1808756002315725	->		177	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2500280002#0	genmac|403A15G1||DUPLEXG13PO1413403A15G11500DIESEL3149610035QFIAG450014006601360423	23->	211		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500280002#0	elcos|403A15G2||GEPK017/015SS17191517PERKINS403A15G2W50°STAGE0M175X90X140667110365820	24->	193		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500280002#0	denyo|V2203K3A||130/150KVA	30->	147		ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:doi-hang	IB2500280002#0	5 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500280002#1	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144	->		229	dòng tờ powerco-systems mới vào
+top30:ra	IB2500280002#1	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423	22->	229		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2500280002#1	1 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500314001#0	powerco-systems|403A11G1|||PCS8P(PRIME)|403A11G1|9|72	->		223	dòng tờ powerco-systems mới vào
+top30:ra	IB2500314001#0	powerco-systems|403A11G1||PCS8P(PRIME)403A11G1972N/AN/A	17->	223		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2500323621#0	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		221	dòng tờ powerco-systems mới vào
+top30:vao	IB2500323621#0	welland-power|403A15G2|TAL042A||51WP0017A01|14|1|50|PERKINS|403A15G2|NONE|TROP|LEROYSOMER|TAL042A|VIEW	->		182	NCC khác cùng động cơ / đầu phát có thêm số của tờ (điểm khoá, trần)
+top30:ra	IB2500323621#0	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423	5->	204		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500323621#0	fg-wilson|404A22G1|||MINIMUMRATING|15KVA/15KW	21->	114		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2500323621#0	14 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500376934#0	powerco-systems|403A11G1|||PCS8P(PRIME)|403A11G1|9|72	->		223	dòng tờ powerco-systems mới vào
+top30:ra	IB2500376934#0	powerco-systems|403A11G1||PCS8P(PRIME)403A11G1972N/AN/A	5->	223		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2500390999#0	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		225	dòng tờ powerco-systems mới vào
+top30:vao	IB2500390999#0	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144	->		209	dòng tờ powerco-systems mới vào
+top30:vao	IB2500390999#0	elcos|3TNV88F||GEYAS5017/015SS17171515YANMAR3TNV88FW50°STAGE5M175X90X140630110435820	->		169	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2500390999#0	elcos|403A15G2||GEPK017/015SS17191517PERKINS403A15G2W50°STAGE0M175X90X140667110365820	18->	209		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500390999#0	agg-power|403A15G1||P15D5INDUSTRIALRANGEPOWEREDBYPERKINS	29->	135		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500390999#0	tecnogen|403D15G|||PK15MSX**|14,3|13|17|15,5|403D15G|M|3|1496|12|14,4|2,6|3,0|N|AUS731017|ACP7320|65|75|150|80|125|585	30->	135		ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:doi-hang	IB2500390999#0	13 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500400828#0	powerco-systems|4008TAG2A|||PCS1000P(PRIME)|4008TAG2A|1000|800|1000|800	->		229	dòng tờ powerco-systems mới vào
+top30:vao	IB2500400828#0	powerco-systems|400830TAG3|||PCS1125P(PRIME)|400830TAG3|1125|900	->		216	dòng tờ powerco-systems mới vào
+top30:vao	IB2500400828#0	green-power-generators|12M33G1250/5|||GP1260|A/B|GP1260SM/B	->		126	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2500400828#0	welland-power|4008TAG2A|S6L1DE41||53WP1100A00|1123|3|50|PERKINS|4008TAG2A|NONE|TROP|STAMFORD|S6L1DE41|VIEW	17->	195		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500400828#0	green-power-generators|400830TAG3|||GP1260|A/P|GP1260SM/P	24->	126		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500400828#0	cgm-italia|12M33G1250/5|||1150B||1150|920|1265|1012|12M33G1250/5|E|0|12|12708/948|0|B1700|10290|5000X2100X2600|C1500|16500|7800X2500X4000|70|QM3000|QA3000	27->	124		ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:doi-hang	IB2500400828#0	15 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500415487#0	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		225	dòng tờ powerco-systems mới vào
+top30:vao	IB2500415487#0	welland-power|403A15G2|TAL042A||51WP0017A01|14|1|50|PERKINS|403A15G2|NONE|TROP|LEROYSOMER|TAL042A|VIEW	->		186	NCC khác cùng động cơ / đầu phát có thêm số của tờ (điểm khoá, trần)
+top30:vao	IB2500415487#0	elcos|3TNV88F||GEYAS5017/015SS17171515YANMAR3TNV88FW50°STAGE5M175X90X140630110435820	->		169	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2500415487#0	elcos|403A15G2||GEPK017/015SS17191517PERKINS403A15G2W50°STAGE0M175X90X140667110365820	5->	209		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500415487#0	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423	6->	209		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500415487#0	fg-wilson|404A22G1|||MINIMUMRATING|15KVA/15KW	19->	119		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2500415487#0	13 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500415487#1	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144	->		229	dòng tờ powerco-systems mới vào
+top30:ra	IB2500415487#1	elcos|403A15G2||GEPK017/015SS17191517PERKINS403A15G2W50°STAGE0M175X90X140667110365820	5->	229		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:vao	IB2500419471#0	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		221	dòng tờ powerco-systems mới vào
+top30:ra	IB2500419471#0	agg-power|403A15G1||P15D5INDUSTRIALRANGEPOWEREDBYPERKINS	22->	131		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2500419471#0	17 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500460613#1	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		199	dòng tờ powerco-systems mới vào
+top30:ra	IB2500460613#1	lister-petter|TR2||TR2|TR2G1500FBI118KVAPRP50HZTR2G1500FSFBSAE4|118KVAPRP50HZ	22->	121		ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:doi-hang	IB2500460613#1	19 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500480924#0	powerco-systems|403A11G1|||PCS8P(PRIME)|403A11G1|9|72	->		223	dòng tờ powerco-systems mới vào
+top30:ra	IB2500480924#0	powerco-systems|403A11G1||PCS8P(PRIME)403A11G1972N/AN/A	5->	223		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2500483608#0	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		225	dòng tờ powerco-systems mới vào
+top30:vao	IB2500483608#0	welland-power|403A15G2|TAL042A||51WP0017A01|14|1|50|PERKINS|403A15G2|NONE|TROP|LEROYSOMER|TAL042A|VIEW	->		186	NCC khác cùng động cơ / đầu phát có thêm số của tờ (điểm khoá, trần)
+top30:ra	IB2500483608#0	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423	5->	209		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500483608#0	fg-wilson|404A22G1|||MINIMUMRATING|15KVA/15KW	19->	119		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2500483608#0	12 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500498271#0	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144	->		229	dòng tờ powerco-systems mới vào
+top30:vao	IB2500498271#0	genmac|KDI1903M||DUPLEXG21KOE32119KDI1903M1500DIESEL3164910029QFIAG450014006601360464	->		162	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2500498271#0	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423	12->	229		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500498271#0	stephill|4TNV88B|||OUTPUT:|210KVA/169KW	30->	125		ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:doi-hang	IB2500498271#0	6 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500498331#0	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		221	dòng tờ powerco-systems mới vào
+top30:vao	IB2500498331#0	welland-power|403A15G2|TAL042A||51WP0017A01|14|1|50|PERKINS|403A15G2|NONE|TROP|LEROYSOMER|TAL042A|VIEW	->		182	NCC khác cùng động cơ / đầu phát có thêm số của tờ (điểm khoá, trần)
+top30:ra	IB2500498331#0	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423	5->	204		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500498331#0	fg-wilson|404A22G1|||MINIMUMRATING|15KVA/15KW	21->	114		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2500498331#0	14 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500500319#0	powerco-systems|403A11G1|||PCS8P(PRIME)|403A11G1|9|72	->		223	dòng tờ powerco-systems mới vào
+top30:ra	IB2500500319#0	powerco-systems|403A11G1||PCS8P(PRIME)403A11G1972N/AN/A	5->	223		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2500500319#1	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		221	dòng tờ powerco-systems mới vào
+top30:vao	IB2500500319#1	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144	->		204	dòng tờ powerco-systems mới vào
+top30:ra	IB2500500319#1	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423	9->	204		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500500319#1	agg-power|403A15G1||P15D5INDUSTRIALRANGEPOWEREDBYPERKINS	22->	131		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2500500319#1	16 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500531255#1	powerco-systems|1104A44TG2|||PCS80P(PRIME)|1104A44TG2|80|64|90|72	->		215	dòng tờ powerco-systems mới vào
+top30:vao	IB2500531255#1	elcos|N45TE1F||GEAI3A088/080SS8880FPTN45TE1FW50°STAGE3AE260X110X16815032501666125	->		159	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2500531255#1	elcos|1104A44TG2||GEPK088/080SS881008090PERKINS1104A44TG2W50°STAGE0M260X110X16815272501866125	6->	215		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2500531255#1	20 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500536474#0	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		225	dòng tờ powerco-systems mới vào
+top30:vao	IB2500536474#0	welland-power|403A15G2|TAL042A||51WP0017A01|14|1|50|PERKINS|403A15G2|NONE|TROP|LEROYSOMER|TAL042A|VIEW	->		186	NCC khác cùng động cơ / đầu phát có thêm số của tờ (điểm khoá, trần)
+top30:vao	IB2500536474#0	elcos|3TNV88F||GEYAS5017/015SS17171515YANMAR3TNV88FW50°STAGE5M175X90X140630110435820	->		169	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2500536474#0	elcos|403A15G2||GEPK017/015SS17191517PERKINS403A15G2W50°STAGE0M175X90X140667110365820	5->	209		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500536474#0	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423	6->	209		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500536474#0	fg-wilson|404A22G1|||MINIMUMRATING|15KVA/15KW	19->	119		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2500536474#0	13 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500598824#0	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		721	dòng tờ powerco-systems mới vào
+top30:vao	IB2500598824#0	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144	->		704	dòng tờ powerco-systems mới vào
+top30:ra	IB2500598824#0	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423	6->	704		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500598824#0	agg-power|403A15G1||P15D5INDUSTRIALRANGEPOWEREDBYPERKINS	18->	431		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2500598824#0	14 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2500598824#1	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144	->		729	dòng tờ powerco-systems mới vào
+top30:vao	IB2500598824#1	genmac|4TNV88BGMF||DUPLEXG20YOE320184TNV88BGMF1500DIESEL4219010028QFIAG450014006601360459	->		645	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2500598824#1	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423	6->	729		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2500598824#1	fg-wilson|404D22G1|||MINIMUMRATING|165KVA/132KW	30->	381		ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:doi-hang	IB2500598824#1	16 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2600027651#1	powerco-systems|1104A44TG1|||PCS65P(PRIME)|1104A44TG1|65|52|74|592	->		721	dòng tờ powerco-systems mới vào
+top30:ra	IB2600027651#1	powerco-systems|1104A44TG1||PCS65P(PRIME)1104A44TG1655274592	4->	721		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2600075436#1	powerco-systems|1506AE88TAG2|||PCS225P(PRIME)|1506AE88TAG2|225|180|250|200	->		216	dòng tờ powerco-systems mới vào
+top30:ra	IB2600075436#1	powerco-systems|1506AE88TAG2||PCS225P(PRIME)1506AE88TAG2225180250200	13->	216		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2600112737#1	powerco-systems|1506AE88TAG2|||PCS225P(PRIME)|1506AE88TAG2|225|180|250|200	->		216	dòng tờ powerco-systems mới vào
+top30:ra	IB2600112737#1	powerco-systems|1506AE88TAG2||PCS225P(PRIME)1506AE88TAG2225180250200	13->	216		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2600260970#0	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		225	dòng tờ powerco-systems mới vào
+top30:vao	IB2600260970#0	welland-power|403A15G2|TAL042A||51WP0017A01|14|1|50|PERKINS|403A15G2|NONE|TROP|LEROYSOMER|TAL042A|VIEW	->		186	NCC khác cùng động cơ / đầu phát có thêm số của tờ (điểm khoá, trần)
+top30:ra	IB2600260970#0	genmac|403A15G2||DUPLEXG15PO1715403A15G21500DIESEL3149610032QFIAG450014006601360423	5->	209		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2600260970#0	fg-wilson|404A22G1|||MINIMUMRATING|15KVA/15KW	19->	119		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2600260970#0	12 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2600280799#0	powerco-systems|403A11G1|||PCS8P(PRIME)|403A11G1|9|72	->		223	dòng tờ powerco-systems mới vào
+top30:ra	IB2600280799#0	powerco-systems|403A11G1||PCS8P(PRIME)403A11G1972N/AN/A	5->	223		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2600307179#0	powerco-systems|403A11G1|||PCS8P(PRIME)|403A11G1|9|72	->		223	dòng tờ powerco-systems mới vào
+top30:ra	IB2600307179#0	powerco-systems|403A11G1||PCS8P(PRIME)403A11G1972N/AN/A	5->	223		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2600307179#1	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		199	dòng tờ powerco-systems mới vào
+top30:ra	IB2600307179#1	welland-power|403A15G1|S1L2J1||51WP0015A00|13|1|50|PERKINS|403A15G1|NONE|TROP|STAMFORD|S1L2J1|VIEW	9->	179		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2600307179#1	4 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2600327799#1	powerco-systems|1506AE88TAG2|||PCS225P(PRIME)|1506AE88TAG2|225|180|250|200	->		216	dòng tờ powerco-systems mới vào
+top30:ra	IB2600327799#1	powerco-systems|1506AE88TAG2||PCS225P(PRIME)1506AE88TAG2225180250200	13->	216		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2600327799#2	allam-power|2206AE13TAG2|||RATEDOUTPUT||KVA|350|RATINGCLASSIFICATION|PRP	->		212	NCC khác cùng động cơ / đầu phát có thêm số của tờ (điểm khoá, trần)
+top30:ra	IB2600327799#2	powerco-systems|2206AE13TAG2||PCS350P(PRIME)2206AE13TAG2350280400320	13->	212		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2600395994#0	powerco-systems|400623TAG3A|||PCS800P(PRIME)|400623TAG3A|800|640|844|675	->		229	dòng tờ powerco-systems mới vào
+top30:vao	IB2600395994#0	powerco-systems|4008TAG1A|||PCS910P(PRIME)|4008TAG1A|910|728|884|707	->		215	dòng tờ powerco-systems mới vào
+top30:ra	IB2600395994#0	elcos|400623TAG3A||GEPK880/800SS880940800845PERKINS400623TAG3AW40°STAGE0E570X225X26283449007731250	7->	229		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2600395994#0	powerco-systems|4008TAG1A||PCS910P(PRIME)4008TAG1A910728884707	13->	215		dòng bảng cũ / tờ powerco-systems ra
+top30:vao	IB2600477305#0	powerco-systems|403A15G1|||PCS13P(PRIME)|403A15G1|13|104	->		225	dòng tờ powerco-systems mới vào
+top30:vao	IB2600477305#0	welland-power|403A15G2|TAL042A||51WP0017A01|14|1|50|PERKINS|403A15G2|NONE|TROP|LEROYSOMER|TAL042A|VIEW	->		186	NCC khác cùng động cơ / đầu phát có thêm số của tờ (điểm khoá, trần)
+top30:ra	IB2600477305#0	welland-power|403A15G2|S1L2J1||51WP0017A00|15|1|50|PERKINS|403A15G2|NONE|TROP|STAMFORD|S1L2J1|VIEW	8->	188		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2600477305#0	fg-wilson|404A22G1|||MINIMUMRATING|15KVA/15KW	19->	119		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:doi-hang	IB2600477305#0	16 dòng đổi hạng, cùng điểm	->			kèm dòng vào / ra
+top30:vao	IB2600477305#1	powerco-systems|403A15G2|||PCS15P(PRIME)|403A15G2|15|12|18|144	->		229	dòng tờ powerco-systems mới vào
+top30:vao	IB2600477305#1	elcos|404J22G||GEPKS5021/020SS21272024PERKINS404J22GW50°STAGE5M175X90X140737110286032	->		196	ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
+top30:ra	IB2600477305#1	elcos|403A15G2||GEPK017/015SS17191517PERKINS403A15G2W50°STAGE0M175X90X140667110365820	5->	229		NCC khác cùng động cơ / đầu phát bị đẩy ra (điểm khoá động cơ, trần mỗi động cơ)
+top30:ra	IB2600477305#1	stephill|V2203|||OUTPUT:|190KVA/152KW	10->	194		ranh top 30: lượt có dòng của tờ / động cơ của tờ vào-ra
