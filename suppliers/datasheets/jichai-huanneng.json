@@ -1,0 +1,66 @@
+[
+ {
+  "n": 1001,
+  "url": "https://m.jichaipower.com/Content/upload/pdf/201910914/1.pdf?rnd=366",
+  "title": "Datasheet: 200GF",
+  "from": "https://m.jichaipower.com/Content/upload/pdf/201910914/1.pdf?rnd=366",
+  "header": [],
+  "rows": [
+   "| 1. Main technical specification of | natural gas gensets",
+   "| Model of generating sets | 200GF",
+   "| Rated power factor | 0.8",
+   "| Model of engine | T12 | CH4 Requirement | ≥70%",
+   "| Rated power KVA | 250 | H2S Requirement | ≤15ppm",
+   "| Rated voltage | V | 400/230",
+   "| Rated frequency | Hz | 50",
+   "| Starting method | 24V DC starter",
+   "| Net weight | kg | 2500",
+   "3. Main technical data of engine",
+   "| Total displacement | 12L",
+   "| Compression ratio | 12:1"
+  ]
+ },
+ {
+  "n": 1002,
+  "url": "https://m.jichaipower.com/Content/upload/pdf/201910914/Technical-data.pdf?rnd=504",
+  "title": "Datasheet: 1000GF9-Z",
+  "from": "https://m.jichaipower.com/Content/upload/pdf/201910914/Technical-data.pdf?rnd=504",
+  "header": [],
+  "rows": [
+   "JICHAI 1000kW",
+   "HIGH POWER BIOGAS GENERATOR SET",
+   "| Generator model | 1000GF9-Z",
+   "| Rated power(kW) | 1000",
+   "| Rated frequency(Hz) | 50",
+   "| Compression ratio | 11:1",
+   "| Rated power factor | 0.8(Lag)",
+   "★Technical specification of engine",
+   "| Name | H16V190ZLZ-2",
+   "| No. of cylinder | 16",
+   "| Total displacement(L) | 97.53",
+   "| Total weight of genset | 8700 kg"
+  ]
+ },
+ {
+  "n": 1003,
+  "url": "https://m.jichaipower.com/Content/upload/pdf/202010914/natural-gas-generator.pdf?rnd=563",
+  "title": "Datasheet: 1200GF-T",
+  "from": "https://m.jichaipower.com/Content/upload/pdf/202010914/natural-gas-generator.pdf?rnd=563",
+  "header": [],
+  "rows": [
+   "1500KVA(1200KW) GAS GENERATOR",
+   "MAIN SPECIFICATIONS OF GAS GENERATOR SET",
+   "| Model | 1200GF-T",
+   "| Gas Engine Model | H16V190ZLT-2",
+   "| Rated | power | 1200kW/1500KVA",
+   "| Rated | frequency | 50Hz",
+   "| Power factor | 0.8 Lagging",
+   "| Dimension (mm) | 6583x2180x2540mm",
+   "| Net Weight (kg) | 24000",
+   "MAIN SPECIFICATIONS OF GAS ENGINE",
+   "| Model | H16V190ZLT-2",
+   "| Rated power | 1320kW (1650KVA)",
+   "| Number and layout of cylinders | 16-cylinders, V-type, 60 included angle"
+  ]
+ }
+]
