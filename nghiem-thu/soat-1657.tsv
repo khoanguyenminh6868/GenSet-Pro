@@ -1,0 +1,516 @@
+nhom-67	#HEADER	kind	genset	engine	n_ban	tac_gia	kiem_doc_lap	chi_tiet
+nhom-67	gfe-nap-mot	GFE60CSC	4BTA3.9G2	3(3 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE22CSC	4B3.9-G11	3(3 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE35CSC-1	4BT3.9-G1	3(3 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE65CSC-1	6BT5.9-G1	2(2 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE33CSC	4B3.9-G12	3(3 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE55CSC	4BTA3.9G2	3(3 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE66CSC	4BTA3.9-G11	3(3 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE88CSC	4BTA3.9-G11	3(3 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE110CSC	6BT5.9-G1	3(3 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE132CSC	6BTA5.9-G2	3(3 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE275CSC	6LTAA8.9-G3	3(3 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE425CSC	6ZTAA13-G3	3(3 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE550CSC	QSZ13-G10	3(3 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE650CSC	QSK19-G6	2(2 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE715CSC	QSK19-G4	3(3 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE770CSC	KTA38-GA	2(2 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE825CSC	KTA38-G2	3(3 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE880CSC	KTA38-G2B	2(2 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE1100CSC	KTA38-G5	3(3 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE1375CSC	KTA50-G3	2(2 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE1650CSC	KTA50-GS8	3(3 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE2000CSC	KTA50-G16A	2(2 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE2200CSC	QSK50-G17	2(2 đọc)	nạp một	giống	
+nhom-67	gfe-nap-mot	GFE3000BSC	16M55G3000/5	2(2 đọc)	nạp một	giống	
+nhom-67	gfe-khac-so	GFE20BSC-1	4M06G25/5	2(2 đọc)	không nạp	KHÁC	specs: oil=11.5
+nhom-67	gfe-khac-so	GFE220CSC	6CTAA8.3-G2	3(3 đọc)	không nạp	KHÁC	specs: altitude=1000, excit=≤, altitude=≤1000, excit=Shunt, oil=23.8
+nhom-67	gfe-khac-so	GFE88PLC	1104A-44TG2	2(2 đọc)	không nạp	KHÁC	alt:  ≠ ["TAL-A44-C","Leroy Somer",[]] ; specs: oil=8, tank=215, altitude=≤1000, excit=Shunt, insul=H, ip=IP23, tank=280, vreg=±1 %
+nhom-67	gfe-khac-so	GFE88BSC	4M10G88/5	2(2 đọc)	không nạp	KHÁC	specs: oil=13
+nhom-67	gfe-khac-so	GFE18CSC-1	4B3.9-G11	3(3 đọc)	không nạp	KHÁC	alt: ["S0L2-K1","Stamford",[]] ≠ ["S0L2-K1","Stamford",[]] ≠ ["PI144E","Stamford",[]]
+nhom-67	gfe-khac-so	GFE22CSC-1	4B3.9-G1	4(4 đọc)	không nạp	KHÁC	specs: tank=80
+nhom-67	gfe-khac-so	GFE165CSC	6BTAA5.9-G12	3(3 đọc)	không nạp	KHÁC	specs: fuel50=17, fuel75=25.5, fuel=34, tank=310, fuel50=15.5, fuel75=23.25, fuel=38, tank=450
+nhom-67	gfe-khac-so	GFE350CSC	6LTAA9.5-G1	4(4 đọc)	không nạp	KHÁC	specs: tank=485, tank=560
+nhom-67	gfe-khac-so	GFE29BSC-1	4M06G35/5	2(2 đọc)	không nạp	KHÁC	specs: oil=11.5
+nhom-67	gfe-khac-so	GFE35BSC-1	4M06G44/5	3(3 đọc)	không nạp	KHÁC	specs: tank=80, oil=11.5, tank=75
+nhom-67	gfe-khac-so	GFE25BSC	4M06G25/5	2(2 đọc)	không nạp	KHÁC	specs: oil=11.5
+nhom-67	gfe-khac-so	GFE35BSC	4M06G35/5	2(2 đọc)	không nạp	KHÁC	specs: oil=11.5
+nhom-67	gfe-khac-so	GFE44BSC	4M06G44/5	2(2 đọc)	không nạp	KHÁC	specs: oil=11.5
+nhom-67	gfe-khac-so	GFE55BSC	4M06G55/5	2(2 đọc)	không nạp	KHÁC	specs: oil=11.5
+nhom-67	gfe-khac-so	GFE66BSC	4M10G70/5	2(2 đọc)	không nạp	KHÁC	specs: oil=11.5
+nhom-67	gfe-khac-so	GFE110BSC	4M10G110/5	2(2 đọc)	không nạp	KHÁC	specs: oil=13
+nhom-67	gfe-khac-so	GFE150BSC	6M11G150/5	2(2 đọc)	không nạp	KHÁC	specs: oil=13
+nhom-67	gfe-khac-so	GFE165BSC	6BTAA5.9-G12	2(2 đọc)	không nạp	KHÁC	specs: oil=19
+nhom-67	gfe-khac-so	GFE220BSC	6M16G220/5	2(2 đọc)	không nạp	KHÁC	specs: oil=30
+nhom-67	gfe-khac-so	GFE250BSC	6M16G250/5	3(3 đọc)	không nạp	KHÁC	specs: oil=30
+nhom-67	gfe-khac-so	GFE275BSC	6M16G275/5	3(3 đọc)	không nạp	KHÁC	specs: tank=490, oil=30, tank=320
+nhom-67	gfe-khac-so	GFE300BSC	6M16G300/5	2(2 đọc)	không nạp	KHÁC	specs: oil=30
+nhom-67	gfe-khac-so	GFE350BSC	6M16G350/5	3(3 đọc)	không nạp	KHÁC	specs: oil=30
+nhom-67	gfe-khac-so	GFE440BSC	6M21G440/5	2(2 đọc)	không nạp	KHÁC	specs: oil=40
+nhom-67	gfe-khac-so	GFE500BSC	6M21G500/5	2(2 đọc)	không nạp	KHÁC	specs: oil=40
+nhom-67	gfe-khac-so	GFE550BSC	6M21G550/5	2(2 đọc)	không nạp	KHÁC	specs: oil=40
+nhom-67	gfe-khac-so	GFE660BSC	6M33G660/5	3(3 đọc)	không nạp	KHÁC	specs: oil=64
+nhom-67	gfe-khac-so	GFE715BSC	6M33G715/5	2(2 đọc)	không nạp	KHÁC	specs: oil=64
+nhom-67	gfe-khac-so	GFE825BSC	6M33G825/5	2(2 đọc)	không nạp	KHÁC	specs: oil=64
+nhom-67	gfe-khac-so	GFE880BSC	8M33G900/5	2(2 đọc)	không nạp	KHÁC	specs: oil=110
+nhom-67	gfe-khac-so	GFE990BSC	8M33G1000/5	2(2 đọc)	không nạp	KHÁC	specs: oil=110
+nhom-67	gfe-khac-so	GFE1100BSC	8M33G1100/5	2(2 đọc)	không nạp	KHÁC	specs: oil=110
+nhom-67	gfe-khac-so	GFE1250BSC	12M33G1250/5	2(2 đọc)	không nạp	KHÁC	specs: oil=160
+nhom-67	gfe-khac-so	GFE1375BSC	12M33G1400/5	2(2 đọc)	không nạp	KHÁC	specs: oil=160
+nhom-67	gfe-khac-so	GFE1500BSC	12M33G1500/5	2(2 đọc)	không nạp	KHÁC	specs: oil=160
+nhom-67	gfe-khac-so	GFE1650BSC	12M33G1650/5	2(2 đọc)	không nạp	KHÁC	specs: oil=160
+nhom-67	gfe-khac-so	GFE1900BSC	12M33G1900/5	2(2 đọc)	không nạp	KHÁC	specs: oil=175
+nhom-67	gfe-khac-so	GFE2062BSC	12M33G2000/5	2(2 đọc)	không nạp	KHÁC	specs: oil=175
+nhom-67	gfe-khac-so	GFE2200BSC	16M33G2250/5	2(2 đọc)	không nạp	KHÁC	specs: oil=175
+nhom-67	gfe-khac-so	GFE2500BSC	16M33G2500/5	2(2 đọc)	không nạp	KHÁC	specs: oil=240
+nhom-67	gfe-khac-so	GFE550CSC	QSZ13-G3	3(3 đọc)	không nạp	KHÁC	specs: oil=45.42
+nhom-67	gfe-khac-so	GFE33PLC	1103A-33G	2(2 đọc)	không nạp	KHÁC	power: {"prime":{"kW":24,"kVA":30},"standby":{"kW":36.4,"kVA":33}} ≠ {"prime":{"kW":24,"kVA":30},"standby":{"kW":26.4,"kVA":33}} ; alt: ["TAL-A42-C","Leroy Somer",[]] ≠ ["TAL042C","Leroy Somer",[]] ; specs: tank=140, oil=8.3, tank=85L
+nhom-67	gfe-khac-so	GFE110PLC	1104C-44TAG2	2(2 đọc)	không nạp	KHÁC	power: {"prime":{"kW":80,"kVA":100},"standby":{"kW":88,"kVA":110}} ≠ {"prime":{"kW":81.4,"kVA":101.4},"standby":{"kW":89.6,"kVA":111.9}} ; alt: ["TAL044D","Leroy Somer",[]] ≠ ["TAL-A44-D","Leroy Somer",[]] ; specs: asp=Turbocharged, disp=4.41 L, fuel50=11.8, tank=107, asp=Turbocharged, air to air, disp=4.41, fuel50=11.2, tank=280
+to-da-nap	#HEADER	n	url	genset	engine	n_ban_cung_to_may+dong_co	cung_so	moi_vao_PR
+to-da-nap	1002	GFE3000BSC.pdf?v=1773247693	GFE3000BSC	16M55G3000/5	3	cùng	cũ
+to-da-nap	1005	GFE2200CSC_new1.pdf?v=1773158486	GFE2200CSC	QSK50-G17	1	cùng	cũ
+to-da-nap	1006	GFE2000CSC_new1.pdf?v=1773158493	GFE2000CSC	KTA50-G16A	2	cùng	cũ
+to-da-nap	1010	GFE2750BSC.pdf?v=1773247693	GFE2750BSC	12M55G2750/5	1	cùng	cũ
+to-da-nap	1023	GFE385PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-	GFE385PLC	2206C-E13TAG2L	1	cùng	cũ
+to-da-nap	1043	GFE10PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-S	GFE10PLC	403D-11G	1	cùng	cũ
+to-da-nap	1044	GFE88PSC.pdf?v=1777462472	GFE88PSC	1104A-44TG2	1	cùng	cũ
+to-da-nap	1045	GFE275PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-	GFE275PLC	1206A-E70TTAG3	1	cùng	cũ
+to-da-nap	1046	GFE275PSC.pdf?v=1777462472	GFE275PSC	1206A-E70TTAG3	1	cùng	cũ
+to-da-nap	1047	GFE17PSC.pdf?v=1777462472	GFE17PSC	403A-15G2	1	cùng	cũ
+to-da-nap	1048	GFE330PSC.pdf?v=1777462472	GFE330PSC	1506A-E88TAG5	1	cùng	cũ
+to-da-nap	1049	GFE330PLC_80e324c0-5a49-4d79-8f79-661a79d56f1c.pdf?v=1691504	GFE330PLC	1506A-E88TAG5	0	cùng	cũ
+to-da-nap	1050	GFE22PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-S	GFE22PLC	404A-22G1	1	cùng	cũ
+to-da-nap	1051	GFE385PSC.pdf?v=1777462472	GFE385PSC	2206C-E13TAG2	1	cùng	cũ
+to-da-nap	1052	GFE385PLC.pdf?v=1691504727	GFE385PLC	2206A-E13TAG2	1	cùng	cũ
+to-da-nap	1053	GFE22PSC.pdf?v=1777462472	GFE22PSC	404A-22G1	1	cùng	cũ
+to-da-nap	1054	GFE22PLC_e475a509-bafa-4dc9-871f-37c581f60db1.pdf?v=16915047	GFE22PLC	404A-22G	0	cùng	cũ
+to-da-nap	1055	GFE495PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-	GFE495PLC	2506C-E15TAG1L	1	cùng	cũ
+to-da-nap	1056	GFE440PSC.pdf?v=1777462472	GFE440PSC	2206C-E13TAG3	1	cùng	cũ
+to-da-nap	1057	GFE440PLC.pdf?v=1691504728	GFE440PLC	2206A-E13TAG3	1	cùng	cũ
+to-da-nap	1058	GFE550PSC.pdf?v=1777462472	GFE550PSC	2506C-E15TAG2	1	cùng	cũ
+to-da-nap	1059	GFE33PSC.pdf?v=1777462472	GFE33PSC	1103A-33G	1	cùng	cũ
+to-da-nap	1060	GFE660PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-	GFE660PLC	2806C-E18TAG1A	1	cùng	cũ
+to-da-nap	1061	GFE660PSC.pdf?v=1777462472	GFE660PSC	2806C-E18TAG1A	1	cùng	cũ
+to-da-nap	1062	GFE660PLC_bdad293a-8e78-4577-a85b-b88069ed77ab.pdf?v=1691504	GFE660PLC	2806A-E18TAG1A	1	cùng	cũ
+to-da-nap	1063	GFE50PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-S	GFE50PLC	1103A-33TG1	1	cùng	cũ
+to-da-nap	1064	GFE50PSC.pdf?v=1777462472	GFE50PSC	1103A-33G	1	cùng	cũ
+to-da-nap	1065	GFE66PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-S	GFE66PLC	1103A-33TG2	1	cùng	cũ
+to-da-nap	1066	GFE66PSC.pdf?v=1777462472	GFE66PSC	1103A-33TG2	1	cùng	cũ
+to-da-nap	1067	GFE110PSC.pdf?v=1777462472	GFE110PSC	1104C-44TAG2	1	cùng	cũ
+to-da-nap	1068	GFE150PSC.pdf?v=1777462472	GFE150PSC	1106A70TAG2	1	cùng	cũ
+to-da-nap	1069	GFE150PLC_cfd32e34-5f9d-4860-939e-9c5df43acc0b.pdf?v=1691504	GFE150PLC	1106A-70TG1	0	cùng	cũ
+to-da-nap	1070	GFE165PLC-GFE-Power-Products-Diesel-Generator-Perkins-Leroy-	GFE165PLC	1106A-70TAG2	1	cùng	cũ
+to-da-nap	1071	GFE165PSC.pdf?v=1777462472	GFE165PSC	1106A-70TAG2	1	cùng	cũ
+to-da-nap	1072	GFE220PSC.pdf?v=1777462472	GFE220PSC	1106A-70TAG4	1	cùng	cũ
+to-da-nap	1073	GFE650CSC_new.pdf?v=1773151080	GFE650CSC	QSK19-G6	2	cùng	MỚI
+to-da-nap	1074	GFE60CSC_1b7ea2de-6dc7-4ce5-98f1-f331bb3cd57f.pdf?v=17447304	GFE60CSC	4BTA3.9G2	3	cùng	MỚI
+to-da-nap	1075	GFE22CSC_datasheet.pdf?v=1760435050	GFE22CSC	4B3.9-G11	3	cùng	MỚI
+to-da-nap	1076	GFE35CSC-1_new.pdf?v=1773151102	GFE35CSC-1	4BT3.9-G1	3	cùng	MỚI
+to-da-nap	1077	GFE65CSC-1.pdf?v=1778855038	GFE65CSC-1	6BT5.9-G1	2	cùng	MỚI
+to-da-nap	1078	GFE33CSC_new.pdf?v=1773151142	GFE33CSC	4B3.9-G12	2	cùng	MỚI
+to-da-nap	1079	GFE55CSC_new.pdf?v=1773151206	GFE55CSC	4BTA3.9G2	3	cùng	MỚI
+to-da-nap	1080	GFE66CSC_new.pdf?v=1773151119	GFE66CSC	4BTA3.9-G11	3	cùng	MỚI
+to-da-nap	1081	GFE88CSC_new.pdf?v=1773151135	GFE88CSC	4BTA3.9-G11	2	cùng	MỚI
+to-da-nap	1082	GFE110CSC_new.pdf?v=1773151162	GFE110CSC	6BT5.9-G1	2	cùng	MỚI
+to-da-nap	1083	GFE132CSC_new.pdf?v=1773151212	GFE132CSC	6BTA5.9-G2	3	cùng	MỚI
+to-da-nap	1084	GFE275CSC_new.pdf?v=1773151302	GFE275CSC	6LTAA8.9-G3	3	cùng	MỚI
+to-da-nap	1085	GFE425CSC_new.pdf?v=1773151198	GFE425CSC	6ZTAA13-G3	3	cùng	MỚI
+to-da-nap	1086	GFE550CSC_new.pdf?v=1773158535	GFE550CSC	QSZ13-G10	2	cùng	MỚI
+to-da-nap	1087	GFE715CSC_new.pdf?v=1773158568	GFE715CSC	QSK19-G4	2	cùng	MỚI
+to-da-nap	1088	GFE770CSC_new.pdf?v=1773158554	GFE770CSC	KTA38-GA	2	cùng	MỚI
+to-da-nap	1089	GFE825CSC_new.pdf?v=1773158587	GFE825CSC	KTA38-G2	3	cùng	MỚI
+to-da-nap	1090	GFE880CSC_new.pdf?v=1773158611	GFE880CSC	KTA38-G2B	2	cùng	MỚI
+to-da-nap	1091	GFE1100CSC_new.pdf?v=1773151232	GFE1100CSC	KTA38-G5	3	cùng	MỚI
+to-da-nap	1092	GFE1375CSC_new.pdf?v=1773151274	GFE1375CSC	KTA50-G3	2	cùng	MỚI
+to-da-nap	1093	GFE1650CSC_new.pdf?v=1773151282	GFE1650CSC	KTA50-GS8	3	cùng	MỚI
+so-cu-mat-thay-doi-3-to-cu	#HEADER	url	n_cu	n_moi	loai	khoa	cu	moi
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE3000BSC.pdf?v=1773247693	1002	1002	MẤT	phase	3-phase/4-pole	
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE3000BSC.pdf?v=1773247693	1002	1002	MẤT	altPhase	3-phase/4-pole	
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE3000BSC.pdf?v=1773247693	1002	1002	MẤT	pf	cosφ=0.8	
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE3000BSC.pdf?v=1773247693	1002	1002	THÊM	disp		87.5l
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE3000BSC.pdf?v=1773247693	1002	1002	THÊM	freq		50
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE3000BSC.pdf?v=1773247693	1002	1002	THÊM	ip		ip23
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE3000BSC.pdf?v=1773247693	1002	1002	THÊM	altitude		≤1000
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2200CSC_new1.pdf?v=1773158486	1005	1005	MẤT	fuel75	0	
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2200CSC_new1.pdf?v=1773158486	1005	1005	MẤT	fuel50	0	
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2200CSC_new1.pdf?v=1773158486	1005	1005	MẤT	phase	3-phase/4-pole	
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2200CSC_new1.pdf?v=1773158486	1005	1005	MẤT	altPhase	3-phase/4-pole	
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2200CSC_new1.pdf?v=1773158486	1005	1005	MẤT	pf	cosφ=0.8	
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2200CSC_new1.pdf?v=1773158486	1005	1005	THÊM	disp		49.8l
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2200CSC_new1.pdf?v=1773158486	1005	1005	THÊM	oil		181
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2200CSC_new1.pdf?v=1773158486	1005	1005	THÊM	POWER.prime		2000kva/1600kw
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2200CSC_new1.pdf?v=1773158486	1005	1005	THÊM	POWER.standby		2200kva/1760kw
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2200CSC_new1.pdf?v=1773158486	1005	1005	THÊM	freq		50
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2200CSC_new1.pdf?v=1773158486	1005	1005	THÊM	ip		ip23
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2200CSC_new1.pdf?v=1773158486	1005	1005	THÊM	altitude		≤1000
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2000CSC_new1.pdf?v=1773158493	1006	1006	MẤT	phase	3-phase/4-pole	
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2000CSC_new1.pdf?v=1773158493	1006	1006	MẤT	altPhase	3-phase/4-pole	
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2000CSC_new1.pdf?v=1773158493	1006	1006	MẤT	pf	cosφ=0.8	
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2000CSC_new1.pdf?v=1773158493	1006	1006	THÊM	fuel		395
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2000CSC_new1.pdf?v=1773158493	1006	1006	THÊM	disp		50.3l
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2000CSC_new1.pdf?v=1773158493	1006	1006	THÊM	oil		234
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2000CSC_new1.pdf?v=1773158493	1006	1006	THÊM	POWER.prime		1875kva/1500kw
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2000CSC_new1.pdf?v=1773158493	1006	1006	THÊM	POWER.standby		2000kva/1600kw
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2000CSC_new1.pdf?v=1773158493	1006	1006	THÊM	freq		50
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2000CSC_new1.pdf?v=1773158493	1006	1006	THÊM	ip		ip23
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE2000CSC_new1.pdf?v=1773158493	1006	1006	THÊM	altitude		≤1000
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE650CSC_new.pdf?v=1773151080		1073	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE60CSC_1b7ea2de-6dc7-4ce5-98f1-f331bb3cd57f.pdf?v=1744730484		1074	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE22CSC_datasheet.pdf?v=1760435050		1075	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE35CSC-1_new.pdf?v=1773151102		1076	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE65CSC-1.pdf?v=1778855038		1077	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE33CSC_new.pdf?v=1773151142		1078	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE55CSC_new.pdf?v=1773151206		1079	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE66CSC_new.pdf?v=1773151119		1080	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE88CSC_new.pdf?v=1773151135		1081	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE110CSC_new.pdf?v=1773151162		1082	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE132CSC_new.pdf?v=1773151212		1083	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE275CSC_new.pdf?v=1773151302		1084	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE425CSC_new.pdf?v=1773151198		1085	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE550CSC_new.pdf?v=1773158535		1086	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE715CSC_new.pdf?v=1773158568		1087	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE770CSC_new.pdf?v=1773158554		1088	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE825CSC_new.pdf?v=1773158587		1089	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE880CSC_new.pdf?v=1773158611		1090	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1100CSC_new.pdf?v=1773151232		1091	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1375CSC_new.pdf?v=1773151274		1092	CHỈ MỚI			
+so-cu-mat-thay-doi-3-to-cu	https://cdn.shopify.com/s/files/1/0531/1715/7528/files/GFE1650CSC_new.pdf?v=1773151282		1093	CHỈ MỚI			
+top30-doi	#HEADER	luot	loai	ly_do	diem	dong	ghi_chu
+top30-doi	IB2200028736#0	vào	đầu phát có bản ghi đổi	280	kaihua-genset|401246TAG2A|S7L1DC41||HC1650|1650|1500|UK401246TAG2A|S7L1DC41|5000*2200*2850|ISO20'FTHQ|DOWNLOAD	điểm cuối gốc 262 → nhánh 262
+top30-doi	IB2200028736#0	vào	lấp chỗ (dòng khác ra)	262	bobig-power|KTA50G9|BW454B||BC1650S|1200|1500|1320|1650|KTA50G9|1380|BW454B|5600*2150*2550|6100*2250*3050	điểm cuối gốc 262 → nhánh 262
+top30-doi	IB2200028736#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	280	jet-power|401246TAG2A|PI734C||P1650|1650|1320|1500|1200|401246TAG2A|12V|160X190MM|45842|310|PI734C|5350*2200*2450|10230|12192*2435*2896|18230	điểm cuối gốc 262 → nhánh 262
+top30-doi	IB2200028736#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	270	kaihua-genset|12V4000G23|PI734D1||MODEL:HC1360GF|400V|1500RPM|50HZ	điểm cuối gốc 262 → nhánh 262
+top30-doi	IB2200059725#1	vào	đầu phát có bản ghi đổi	580	uleengen|4016TAG2A|S7L1DG41||UP2000GF|1600|2000|4016TAG2A|PERKINS|1766|16V|160×190|6112|373|S7L1DG41|6800X2780X3500|12000	điểm cuối gốc 529 → nhánh 529
+top30-doi	IB2200059725#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	578	kaihua-genset|4016TAG2A|PI734F1||MODEL:HC2250GF|400V|1500RPM|50HZ	điểm cuối gốc 529 → nhánh 529
+top30-doi	IB2200093814#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2200105676#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2300013484#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2300025731#0	vào	đầu phát có bản ghi đổi	483	long-gen|TAD1353GE|S4L1DF4||LGVS501|364|455|400|501|TAD1353GE|S4L1DF4|LSA473S4|DOWNLOAD	điểm cuối gốc 473 → nhánh 478
+top30-doi	IB2300025731#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	473	xingguang-jiangsu|TAD1641GE|||XG420GF|420|525|380|475|TAD1641GE|PDF	điểm cuối gốc 473 → nhánh 478
+top30-doi	IB2300031541#0	vào	động cơ + đầu phát có bản ghi đổi	536	sr-genset|2506CE15TAG1L|S4L1DF4||550|440|500|400|2506CE15TAG1L|ECM|S4L1DF4|TALA473A|SA314432|3750*1350*2100|5060*1920*2500	điểm cuối gốc 527 → nhánh 529
+top30-doi	IB2300031541#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	527	rise-power|2506AE15TAG3|||RPM410|512|410|575|460|2506AE15TAG3|6L|152|<97|62|3500*1540*1850|3400|4700*1580*2200|5100	điểm cuối gốc 527 → nhánh 529
+top30-doi	IB2300046166#3	vào	dòng NCC đổi (bản ghi đổi)	280	gfe-power|QSK19G6|S5L1DE4|GFE650CSC	điểm cuối gốc 91 → nhánh 91
+top30-doi	IB2300046166#3	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	273	camda-generator|KTAA19G6A|HCI544FS||KDGC550S|688|550|625|500|KTAA19G6A|HCI544FS|3525×1550×2032|4220	điểm cuối gốc 91 → nhánh 91
+top30-doi	IB2300065310#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2300080302#0	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|KTA38G5|S6L1DE4|GFE1100CSC	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300080302#0	vào	lấp chỗ (dòng khác ra)	229	elcos|QST30G4||GMVCU1100/1000BF1100125610001146CUMMINSQST30G4W50°STAGE0E420X200X2357305NOTANK	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300080302#0	vào	lấp chỗ (dòng khác ra)	194	welland-power|12M26G1100/5|TAL049E||53WB1100A01|1100|3|50|BAUDOUIN|12M26G1100/5|NONE|TROP|LEROYSOMER|TAL049E|VIEW	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300080302#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	227	elcos|12M26G1100/5||GEBD1120/1020SS1120125010201138BAUDOUIN12M26G1100/5W50°STAGE0E570X225X26293359006761600	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300080302#0	ra	động cơ có bản ghi đổi	196	welland-power|KTA38G5|S6L1DE41||53WC1100A00|1113|3|50|CUMMINS|KTA38G5|NONE|TROP|STAMFORD|S6L1DE41|VIEW	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300080302#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	139	agg-power|QST30G4||1000/800	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300092659#0	vào	đầu phát có bản ghi đổi	241	sr-genset|TAD1650GE|S4L1DF4||564|451|513|410|TAD1650GE|ELEC|S4L1DF4|TALA473A|SA314432|3250*1350*1800|4260*1450*2100	điểm cuối gốc 227 → nhánh 229
+top30-doi	IB2300092659#0	vào	động cơ + đầu phát có bản ghi đổi	236	sr-genset|2506CE15TAG1L|S4L1DF4||550|440|500|400|2506CE15TAG1L|ECM|S4L1DF4|TALA473A|SA314432|3750*1350*2100|5060*1920*2500	điểm cuối gốc 227 → nhánh 229
+top30-doi	IB2300092659#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	227	jet-power|TAD1642GEB|ECO402L4C||V650T2|650|520|591|473|TAD1642GEB|L6|EMS|1612|144*165|119|STAGEII|ECO402L4C	điểm cuối gốc 227 → nhánh 229
+top30-doi	IB2300092659#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	227	acepow-fuan|6M33D572E310|HC534E||APW470|470|588|520|650|HC534E|480|528|6M33D572E310|520	điểm cuối gốc 227 → nhánh 229
+top30-doi	IB2300135189#0	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|4B39G12|S0L2P1|GFE33CSC	điểm cuối gốc 83 → nhánh 83
+top30-doi	IB2300135189#0	ra	động cơ có bản ghi đổi	274	longkai-power|4B39G12|LK184G||POWERYOURFUTURE|4B39G12|CUMMINSGENERATOR|PRIMEPOWER:|25KW/3125KVAGENERATORWILLBEREADYTORUN:“PEACEOF|MODEL|LG25CALTERNATOR|RATEDPRIMEPOWER|KV	điểm cuối gốc 83 → nhánh 83
+top30-doi	IB2300192935#1	vào	đầu phát có bản ghi đổi	287	kaihua-genset|401246TAG2A|S7L1DC41||HC1650|1650|1500|UK401246TAG2A|S7L1DC41|5000*2200*2850|ISO20'FTHQ|DOWNLOAD	điểm cuối gốc 287 → nhánh 287
+top30-doi	IB2300192935#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	287	camda-generator|401246TAG2A|LSA502L8||KDGC1320S|1650|1320|1500|1200|401246TAG2A|LSA502L8|12192×2438×2896|18435	điểm cuối gốc 287 → nhánh 287
+top30-doi	IB2300194512#0	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|KTA38G2|S5L1DH4|GFE825CSC	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300194512#0	ra	đầu phát có bản ghi đổi	247	rcg-power|VTA28G6|S5L1DH4||RC750D5S|750KVA/600KW|825KVA/660KW|VTA28G6|S5L1DH4|PDF	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300233670#0	vào	lấp chỗ (dòng khác ra)	175	rise-power|3516BHD|||3516B|2275|1820|2500|2000|3516BHD|N/A|16|7808|<5015|401|382|6359*2286*2342|16910	điểm cuối gốc 130 → nhánh 130
+top30-doi	IB2300233670#0	ra	đầu phát có bản ghi đổi	285	kaihua-genset|401661TRG2|S7L1DF41||HC2250GF(WA)|2250|2050|401661TRG2|S7L1DF41|5400*2650*2650|ISO40'FTHQ|DOWNLOAD	điểm cuối gốc 130 → nhánh 130
+top30-doi	IB2300248981#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2300252125#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2300260615#1	đổi chỗ			KHÁC điểm	
+top30-doi	IB2300280677#1	vào	đầu phát có bản ghi đổi	580	uleengen|4016TAG2A|S7L1DG41||UP2000GF|1600|2000|4016TAG2A|PERKINS|1766|16V|160×190|6112|373|S7L1DG41|6800X2780X3500|12000	điểm cuối gốc 529 → nhánh 529
+top30-doi	IB2300280677#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	578	kaihua-genset|4016TAG2A|PI734F1||MODEL:HC2250GF|400V|1500RPM|50HZ	điểm cuối gốc 529 → nhánh 529
+top30-doi	IB2300343208#0	vào	động cơ + đầu phát có bản ghi đổi	487	fdk-energy|QSK50G17|S7L1DG41||CC2200N/H1CONTACT|2200KVA/1760KW|2000KVA/1600KW|QSK50G17|CUMMINS(CCECCHINA)|STAMFORDS7L1DG41|CLICKHERE|	điểm cuối gốc 413 → nhánh 413
+top30-doi	IB2300343208#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	487	fdk-energy|QSK60G4|PI734F||GENSETMODEL|FDKCG2250/H1	điểm cuối gốc 413 → nhánh 413
+top30-doi	IB2300369012#0	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|KTA38G5|S6L1DE4|GFE1100CSC	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300369012#0	vào	lấp chỗ (dòng khác ra)	229	elcos|QST30G4||GMVCU1100/1000BF1100125610001146CUMMINSQST30G4W50°STAGE0E420X200X2357305NOTANK	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300369012#0	vào	lấp chỗ (dòng khác ra)	194	welland-power|12M26G1100/5|TAL049E||53WB1100A01|1100|3|50|BAUDOUIN|12M26G1100/5|NONE|TROP|LEROYSOMER|TAL049E|VIEW	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300369012#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	227	elcos|12M26G1100/5||GEBD1120/1020SS1120125010201138BAUDOUIN12M26G1100/5W50°STAGE0E570X225X26293359006761600	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300369012#0	ra	động cơ có bản ghi đổi	196	welland-power|KTA38G5|S6L1DE41||53WC1100A00|1113|3|50|CUMMINS|KTA38G5|NONE|TROP|STAMFORD|S6L1DE41|VIEW	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2300369012#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	139	agg-power|QST30G4||1000/800	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2400073944#0	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|KTA38G2|S5L1DH4|GFE825CSC	điểm cuối gốc 65 → nhánh 65
+top30-doi	IB2400073944#0	vào	dòng NCC đổi (bản ghi đổi)	280	gfe-power|KTA38G2B|S6L1DC4|GFE880CSC	điểm cuối gốc 65 → nhánh 65
+top30-doi	IB2400073944#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	132	cgm-italia|12M26G900/5|||800B||800|640|880|704|6M31G900/5|E|0|8|937/699|400|B800|6970|4100X2010X2400|C800|8640|5450X2200X2650|70|QM1000|QA1000	điểm cuối gốc 65 → nhánh 65
+top30-doi	IB2400073944#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	132	tecnogen|QSK23G3|||CU901TSX|880|800|1000|910|QSK23G3|E|6|23100|682|776|111|125,7|T|AUS7310|ACP7320|75|1300|555|220|230|9400	điểm cuối gốc 65 → nhánh 65
+top30-doi	IB2400085846#0	vào	đầu phát có bản ghi đổi	287	kaihua-genset|401246TAG2A|S7L1DC41||HC1650|1650|1500|UK401246TAG2A|S7L1DC41|5000*2200*2850|ISO20'FTHQ|DOWNLOAD	điểm cuối gốc 229 → nhánh 229
+top30-doi	IB2400085846#0	vào	lấp chỗ (dòng khác ra)	274	sanq-power|401246TAG3A|PI734E||SQP1875|1500/1875|1360/1700|401246TAG3A|PI734E|UK/INDIA|11200|19200|4800×2200×2477|12192×2438×2896	điểm cuối gốc 229 → nhánh 229
+top30-doi	IB2400085846#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	287	jet-power|401246TAG2A|PI734C||P1650|1650|1320|1500|1200|401246TAG2A|12V|160X190MM|45842|310|PI734C|5350*2200*2450|10230|12192*2435*2896|18230	điểm cuối gốc 229 → nhánh 229
+top30-doi	IB2400085846#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	274	kaihua-genset|401246TAG3A|S7L1DD41||HC1800GF|18125|1650|UK401246TAG3A|S7L1DD41|5100*2200*2850|ISO20'FTHQ|DOWNLOAD	điểm cuối gốc 229 → nhánh 229
+top30-doi	IB2400120387#0	vào	dòng NCC đổi (bản ghi đổi)	487	gfe-power|4BTA39G11|S1L2Y1|GFE66CSC	điểm cuối gốc 83 → nhánh 83
+top30-doi	IB2400120387#0	ra	động cơ có bản ghi đổi	470	stone-power|4BTA39G11|UCI224E||SC70E6|62|56|78|70|4BTA39G11|UCI224E|MP484|WHI224E	điểm cuối gốc 83 → nhánh 83
+top30-doi	IB2400122841#0	vào	đầu phát có bản ghi đổi	267	kaihua-genset|401246TAG2A|S7L1DC41||HC1650|1650|1500|UK401246TAG2A|S7L1DC41|5000*2200*2850|ISO20'FTHQ|DOWNLOAD	điểm cuối gốc 229 → nhánh 229
+top30-doi	IB2400122841#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	267	jet-power|401246TAG2A|PI734C||P1650|1650|1320|1500|1200|401246TAG2A|12V|160X190MM|45842|310|PI734C|5350*2200*2450|10230|12192*2435*2896|18230	điểm cuối gốc 229 → nhánh 229
+top30-doi	IB2400229394#0	vào	dòng NCC đổi (bản ghi đổi)	270	gfe-power|KTA50G16A|S7L1DF41|GFE2000CSC	điểm cuối gốc 84 → nhánh 84
+top30-doi	IB2400299108#0	vào	dòng NCC đổi (bản ghi đổi)	267	gfe-power|4BTA39G11|S1L2Y1|GFE66CSC	điểm cuối gốc 139 → nhánh 139
+top30-doi	IB2400299108#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	229	elitech-power|1104A44TG1|||EPS50PA3|PERKINS|50KVA|55KVA|1104A44TG1|50HZ|3PHASE|DOWNLOADPDF|EPS50PA3PERKINS50KVADIESELGENERATORSPECS	điểm cuối gốc 139 → nhánh 139
+top30-doi	IB2400299108#1	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|4BTA39G11|S1L2Y1|GFE66CSC	điểm cuối gốc 83 → nhánh 83
+top30-doi	IB2400299108#1	ra	động cơ có bản ghi đổi	270	stone-power|4BTA39G11|UCI224E||SC70E6|62|56|78|70|4BTA39G11|UCI224E|MP484|WHI224E	điểm cuối gốc 83 → nhánh 83
+top30-doi	IB2400299108#2	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|6BT59G1|UCI274C|GFE110CSC	điểm cuối gốc 161 → nhánh 161
+top30-doi	IB2400299108#2	ra	động cơ + đầu phát có bản ghi đổi	287	stone-power|6BT59G1|UCI274C||SC100M5|88|80|110|100|6BT59G1|UCI274C|MP804|WHI274C	điểm cuối gốc 161 → nhánh 161
+top30-doi	IB2400367398#0	vào	dòng NCC đổi (bản ghi đổi)	429	gfe-power|6LTAA89G3||GFE275CSC	điểm cuối gốc 139 → nhánh 139
+top30-doi	IB2400367398#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	139	agg-power|6LTAA89G2||250/200	điểm cuối gốc 139 → nhánh 139
+top30-doi	IB2400433961#1	đổi chỗ			KHÁC điểm	
+top30-doi	IB2400475109#0	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|KTA38G5|S6L1DE4|GFE1100CSC	điểm cuối gốc 61 → nhánh 61
+top30-doi	IB2400475109#0	ra	động cơ có bản ghi đổi	287	hosem-power|KTA38G5|ASF404E||AC1100|400/230V|50HZ|1/8	điểm cuối gốc 61 → nhánh 61
+top30-doi	IB2400482562#0	vào	dòng NCC đổi (bản ghi đổi)	257	gfe-power|4B39G12|S0L2P1|GFE33CSC	điểm cuối gốc 40 → nhánh 40
+top30-doi	IB2400482562#0	vào	lấp chỗ (dòng khác ra)	85	green-power-generators|X33G1|||GP33A/C|GP33S/C	điểm cuối gốc 40 → nhánh 40
+top30-doi	IB2400482562#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	159	welland-power|4M06G4D0/S|TAL042A||53WB0025A01|26|3|50|BAUDOUIN|4M06G4D0/S|NONE|TROP|LEROYSOMER|TAL042A|VIEW	điểm cuối gốc 40 → nhánh 40
+top30-doi	IB2400482562#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	77	green-power-generators|4M06G6D0/S|||GP33A/B|GP33S/B	điểm cuối gốc 40 → nhánh 40
+top30-doi	IB2400494037#0	vào	dòng NCC đổi (bản ghi đổi)	269	gfe-power|4B39G11|S0L2G1|GFE22CSC	điểm cuối gốc 139 → nhánh 139
+top30-doi	IB2400494037#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	139	fg-wilson|404D22G|||MINIMUMRATING|20KVA/16KW	điểm cuối gốc 139 → nhánh 139
+top30-doi	IB2400494037#1	vào	dòng NCC đổi (bản ghi đổi)	284	gfe-power|4BTA39G2|S1L2R1|GFE55CSC	điểm cuối gốc 87 → nhánh 91
+top30-doi	IB2400494037#1	vào	dòng NCC đổi (bản ghi đổi)	277	gfe-power|4BTA39G2|S1L2Y1|GFE60CSC	điểm cuối gốc 87 → nhánh 91
+top30-doi	IB2400494037#1	vào	dòng NCC đổi (bản ghi đổi)	267	gfe-power|4BTA39G11|S1L2Y1|GFE66CSC	điểm cuối gốc 87 → nhánh 91
+top30-doi	IB2400494037#1	vào	động cơ có bản ghi đổi	209	elcos|1103A33TG2||GEPK067/061SS66756069PERKINS1103A33TG2W50°STAGE0M220X110X16512992502565100	điểm cuối gốc 87 → nhánh 91
+top30-doi	IB2400494037#1	ra	dòng NCC đổi (bản ghi đổi)	267	gfe-power|1103A33TG2|TALA42F|GFE66PLC	điểm cuối gốc 87 → nhánh 91
+top30-doi	IB2400494037#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	161	elcos|N45SM1A||GEAI066/060SS66736066FPTN45SM1AW50°STAGE2M220X110X16512782502665100	điểm cuối gốc 87 → nhánh 91
+top30-doi	IB2400494037#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	87	cgm-italia|4BTAA33G13|||60CU||60|48|66|528|4BTAA33G13|E|0|4|71/53|11|120|B100|860|2100X1000X1800|C100|1115|2300X1085X1670|69|QM100|QA100	điểm cuối gốc 87 → nhánh 91
+top30-doi	IB2400494037#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	87	green-power-generators|4M10G2D0/S|||GP66A/B|GP|66S/B	điểm cuối gốc 87 → nhánh 91
+top30-doi	IB2400496799#1	vào	dòng NCC đổi (bản ghi đổi)	229	gfe-power|6LTAA89G3||GFE275CSC	điểm cuối gốc 165 → nhánh 171
+top30-doi	IB2400496799#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	165	genmac|1206AE70TAG3||DIAMONDG250PS2752501206AE70TAG31500DIESEL6880050012QTVA73204270135023703060	điểm cuối gốc 165 → nhánh 171
+top30-doi	IB2400561834#0	vào	dòng NCC đổi (bản ghi đổi)	269	gfe-power|4B39G11|S0L2G1|GFE22CSC	điểm cuối gốc 70 → nhánh 70
+top30-doi	IB2400561834#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	139	green-power-generators|404J22G|||GP22A/PSV|GP22S/PSV	điểm cuối gốc 70 → nhánh 70
+top30-doi	IB2400564384#0	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|QSZ13G10|S5L1DC4|GFE550CSC	điểm cuối gốc 139 → nhánh 139
+top30-doi	IB2400564384#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	284	stone-power|KTA19G3|HCI544C||SC513E6|451|410|563|513|KTA19G3|HCI544C|MP3204A|WHI5C	điểm cuối gốc 139 → nhánh 139
+top30-doi	IB2500001551#0	vào	dòng NCC đổi (bản ghi đổi)	267	gfe-power|4B39G12|S0L2P1|GFE33CSC	điểm cuối gốc 43 → nhánh 43
+top30-doi	IB2500039578#0	vào	dòng NCC đổi (bản ghi đổi)	580	gfe-power|QSK19G6|S5L1DE4|GFE650CSC	điểm cuối gốc 158 → nhánh 172
+top30-doi	IB2500039578#0	vào	dòng NCC đổi (bản ghi đổi)	569	gfe-power|QSK19G4|S5L1DF4|GFE715CSC	điểm cuối gốc 158 → nhánh 172
+top30-doi	IB2500039578#0	vào	động cơ có bản ghi đổi	220	elcos|2806AE18TAG1A||GEPK660/600SS660680600625PERKINS2806AE18TAG1AW50°STAGE0E470X180X2506006115013721000	điểm cuối gốc 158 → nhánh 172
+top30-doi	IB2500039578#0	ra	dòng NCC đổi (bản ghi đổi)	275	gfe-power|2806AE18TAG1A|TAL047E|GFE660PLC	điểm cuối gốc 158 → nhánh 172
+top30-doi	IB2500039578#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	158	welland-power|8M21G660/5|HCI544E1||53WB0660A00|650|3|50|BAUDOUIN|8M21G660/5|NONE|TROP|STAMFORD|HCI544E1|VIEW	điểm cuối gốc 158 → nhánh 172
+top30-doi	IB2500039578#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	158	welland-power|8M21G660/5|S5L1DE41||53WB0660A01|649|3|50|BAUDOUIN|8M21G660/5|NONE|TROP|STAMFORD|S5L1DE41|VIEW	điểm cuối gốc 158 → nhánh 172
+top30-doi	IB2500056085#0	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|QSZ13G10|S5L1DC4|GFE550CSC	điểm cuối gốc 139 → nhánh 139
+top30-doi	IB2500056085#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	284	stone-power|KTA19G3|HCI544C||SC513E6|451|410|563|513|KTA19G3|HCI544C|MP3204A|WHI5C	điểm cuối gốc 139 → nhánh 139
+top30-doi	IB2500065864#0	vào	đầu phát có bản ghi đổi	287	kaihua-genset|401246TAG2A|S7L1DC41||HC1650|1650|1500|UK401246TAG2A|S7L1DC41|5000*2200*2850|ISO20'FTHQ|DOWNLOAD	điểm cuối gốc 279 → nhánh 279
+top30-doi	IB2500065864#0	vào	đầu phát có bản ghi đổi	287	fdk-energy|QSK38G31|S7L1DC41||CC1650N1/H1CONTACT|1650KVA/1320KW|1500KVA/1200KW|QSK38G31|CUMMINS(CCECCHINA)|STAMFORDS7L1DC41|CLICKHERE|	điểm cuối gốc 279 → nhánh 279
+top30-doi	IB2500065864#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	287	camda-generator|401246TAG2A|LSA502L8||KDGC1320S|1650|1320|1500|1200|401246TAG2A|LSA502L8|12192×2438×2896|18435	điểm cuối gốc 279 → nhánh 279
+top30-doi	IB2500065864#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	284	fdk-energy|YC12VTD2000D30|NIANFENGNF454C||Y1650V2H1CONTACT|1650KVA/1320KW|1500KVA/1200KW|YC12VTD2000D30|YUCHAI(CHINA)|NIANFENGNF454C|CLICKHERE|DOWNLOAD	điểm cuối gốc 279 → nhánh 279
+top30-doi	IB2500068145#0	vào	dòng NCC đổi (bản ghi đổi)	286	gfe-power|KTA50G16A|S7L1DF41|GFE2000CSC	điểm cuối gốc 129 → nhánh 131
+top30-doi	IB2500068145#0	vào	dòng NCC đổi (bản ghi đổi)	279	gfe-power|QSK50G17|S7L1DG41|GFE2200CSC	điểm cuối gốc 129 → nhánh 131
+top30-doi	IB2500068145#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	131	cgm-italia|4016TAG2A|||2000P||2000|1600|2200|1760|4016TAG2A|E|0|16|22989/1715|316|0|B2500|14640|5800X2250X2600|CT40HC|22350|12192X2438X2591|70|QM3000|QA3000	điểm cuối gốc 129 → nhánh 131
+top30-doi	IB2500068145#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	129	green-power-generators|QSK60G4|||GP2200|A/C|GP2200SM/C	điểm cuối gốc 129 → nhánh 131
+top30-doi	IB2500068327#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2500159012#0	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|QSZ13G10|S5L1DC4|GFE550CSC	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2500159012#0	vào	lấp chỗ (dòng khác ra)	191	welland-power|KTA19G4|TAL0473C||53WC0550B01|550|3|50|CUMMINS|KTA19G4|NONE|TROP|LEROYSOMER|TAL0473C|VIEW	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2500159012#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	155	welland-power|6M21G8D0/S|HCI544D1||53WB0550B01|559|3|50|BAUDOUIN|6M21G8D0/S|NONE|TROP|STAMFORD|HCI544D1|VIEW	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2500159012#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	139	green-power-generators|M15G8|||GP560A/C|GP560S/C	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2500173287#0	vào	đầu phát có bản ghi đổi	727	sr-genset|TAD1344GEB|S4L1DF4||450|360|410|328|TAD1344GEB|ELEC|S4L1DF4|TALA473A|SAC4350|3250*1350*1800|4260*1450*2100	điểm cuối gốc 675 → nhánh 675
+top30-doi	IB2500173287#0	vào	lấp chỗ (dòng khác ra)	682	mingbang-mbkl|TAD1343GE|||10|MBV300|375|300|413|330|TAD1343GE|4|44|105*127|699|4000×1800×2300	điểm cuối gốc 675 → nhánh 675
+top30-doi	IB2500173287#0	ra	đầu phát có bản ghi đổi	725	sr-genset|TAD1343GE|S4L1DE4||457|365|415|332|TAD1343GE|ELEC|S4L1DE4|TALA46H|SA314336|3250*1350*1800|4260*1450*2100	điểm cuối gốc 675 → nhánh 675
+top30-doi	IB2500173287#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	675	world-power-fuzhou|TAD1344GE|||WDPGV400|320|400|352|440|TAD1344GE|6|E|	điểm cuối gốc 675 → nhánh 675
+top30-doi	IB2500173287#1	đổi chỗ			KHÁC điểm	
+top30-doi	IB2500249901#0	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|KTA38G5|S6L1DE4|GFE1100CSC	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2500249901#0	ra	động cơ có bản ghi đổi	194	welland-power|KTA38G5|TAL049E||53WC1100A01|1100|3|50|CUMMINS|KTA38G5|NONE|TROP|LEROYSOMER|TAL049E|VIEW	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2500249901#1	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|QSK50G17|S7L1DG41|GFE2200CSC	điểm cuối gốc 13 → nhánh 13
+top30-doi	IB2500249901#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	138	tecnogen|QSK60G4|||CU2250TV|2230|2030|||QSK60G4|E|16|60200|1695||270,6||T|AUS7310|ACP7320|2200|600|254|335|15500	điểm cuối gốc 13 → nhánh 13
+top30-doi	IB2500280002#1	vào	dòng NCC đổi (bản ghi đổi)	254	gfe-power|4B39G11|S0L2G1|GFE22CSC	điểm cuối gốc 194 → nhánh 196
+top30-doi	IB2500280002#1	vào	động cơ có bản ghi đổi	196	genmac|404A22G1||DUPLEXG20PO2220404A22G11500DIESEL4221610025QFIAG450014006601360480	điểm cuối gốc 194 → nhánh 196
+top30-doi	IB2500280002#1	ra	dòng NCC đổi (bản ghi đổi)	252	gfe-power|404A22G1|TALA40C|GFE22PLC	điểm cuối gốc 194 → nhánh 196
+top30-doi	IB2500280002#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	194	stephill|V2203|||OUTPUT:|190KVA/152KW	điểm cuối gốc 194 → nhánh 196
+top30-doi	IB2500281552#0	vào	đầu phát có bản ghi đổi	287	kaihua-genset|401246TAG2A|S7L1DC41||HC1650|1650|1500|UK401246TAG2A|S7L1DC41|5000*2200*2850|ISO20'FTHQ|DOWNLOAD	điểm cuối gốc 182 → nhánh 181
+top30-doi	IB2500281552#0	vào	đầu phát có bản ghi đổi	287	fdk-energy|S12RPTAA2C|S7L1DC41||M1650/H1CONTACT|1650KVA/1320KW|1500KVA/1200KW|S12RPTAA2C|MITSUBISHI(SMESHANGHAI)|STAMFORDS7L1DC41|CLICKHERE|DOWNLOAD	điểm cuối gốc 182 → nhánh 181
+top30-doi	IB2500281552#0	vào	lấp chỗ (dòng khác ra)	227	aosif|QSK38G31|||AC1675|1523/1218|1675/1340|QSK38G31|324|12V|377|	điểm cuối gốc 182 → nhánh 181
+top30-doi	IB2500281552#0	vào	lấp chỗ (dòng khác ra)	181	aosif|S12RPTA3C|||ASM1625|1500/1200|1625/1300|S12RPTA3C|N/A|12V|49|	điểm cuối gốc 182 → nhánh 181
+top30-doi	IB2500281552#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	287	jet-power|401246TAG2A|PI734C||P1650|1650|1320|1500|1200|401246TAG2A|12V|160X190MM|45842|310|PI734C|5350*2200*2450|10230|12192*2435*2896|18230	điểm cuối gốc 182 → nhánh 181
+top30-doi	IB2500281552#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	287	camda-generator|401246TAG2A|LSA502L8||KDGC1320S|1650|1320|1500|1200|401246TAG2A|LSA502L8|12192×2438×2896|18435	điểm cuối gốc 182 → nhánh 181
+top30-doi	IB2500281552#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	287	acepow-fuan|S12RPTAA2C|PI734D||1200|1500|MITSUBISHI|S12RPTAA2C|1277|1404|PI734D	điểm cuối gốc 182 → nhánh 181
+top30-doi	IB2500281552#0	ra	đầu phát có bản ghi đổi	284	fdk-energy|QSK38G31|S7L1DC41||CC1650N1/H1CONTACT|1650KVA/1320KW|1500KVA/1200KW|QSK38G31|CUMMINS(CCECCHINA)|STAMFORDS7L1DC41|CLICKHERE|	điểm cuối gốc 182 → nhánh 181
+top30-doi	IB2500327119#1	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|6BT59G1|UCI274C|GFE110CSC	điểm cuối gốc 161 → nhánh 161
+top30-doi	IB2500327119#1	ra	động cơ + đầu phát có bản ghi đổi	287	stone-power|6BT59G1|UCI274C||SC100M5|88|80|110|100|6BT59G1|UCI274C|MP804|WHI274C	điểm cuối gốc 161 → nhánh 161
+top30-doi	IB2500344830#0	vào	đầu phát có bản ghi đổi	287	kaihua-genset|401246TAG2A|S7L1DC41||HC1650|1650|1500|UK401246TAG2A|S7L1DC41|5000*2200*2850|ISO20'FTHQ|DOWNLOAD	điểm cuối gốc 277 → nhánh 277
+top30-doi	IB2500344830#0	vào	đầu phát có bản ghi đổi	287	fdk-energy|QSK38G31|S7L1DC41||CC1650N1/H1CONTACT|1650KVA/1320KW|1500KVA/1200KW|QSK38G31|CUMMINS(CCECCHINA)|STAMFORDS7L1DC41|CLICKHERE|	điểm cuối gốc 277 → nhánh 277
+top30-doi	IB2500344830#0	vào	lấp chỗ (dòng khác ra)	277	sanq-power|QSK50G7|PI734E||SQIC1825|1460/1825|1320/1650|QSK50G7|UK|PI734E|3498|9775|20627|4783×2066×2233|12192×2438×2896	điểm cuối gốc 277 → nhánh 277
+top30-doi	IB2500344830#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	287	camda-generator|401246TAG2A|LSA502L8||KDGC1320S|1650|1320|1500|1200|401246TAG2A|LSA502L8|12192×2438×2896|18435	điểm cuối gốc 277 → nhánh 277
+top30-doi	IB2500344830#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	284	fdk-energy|YC12VTD2000D30|NIANFENGNF454C||Y1650V2H1CONTACT|1650KVA/1320KW|1500KVA/1200KW|YC12VTD2000D30|YUCHAI(CHINA)|NIANFENGNF454C|CLICKHERE|DOWNLOAD	điểm cuối gốc 277 → nhánh 277
+top30-doi	IB2500344830#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	277	kaihua-genset|16M33G4D3/5|PI734D1||MODEL:HCBD1800|400V|1500RPM|50HZ	điểm cuối gốc 277 → nhánh 277
+top30-doi	IB2500360458#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2500394492#1	đổi chỗ			KHÁC điểm	
+top30-doi	IB2500400828#0	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|KTA38G5|S6L1DE4|GFE1100CSC	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2500400828#0	ra	động cơ có bản ghi đổi	196	welland-power|KTA38G5|S6L1DE41||53WC1100A00|1113|3|50|CUMMINS|KTA38G5|NONE|TROP|STAMFORD|S6L1DE41|VIEW	điểm cuối gốc 75 → nhánh 75
+top30-doi	IB2500422009#0	vào	dòng NCC đổi (bản ghi đổi)	284	gfe-power|4BTA39G2|S1L2R1|GFE55CSC	điểm cuối gốc 119 → nhánh 123
+top30-doi	IB2500422009#0	vào	dòng NCC đổi (bản ghi đổi)	277	gfe-power|4BTA39G2|S1L2Y1|GFE60CSC	điểm cuối gốc 119 → nhánh 123
+top30-doi	IB2500422009#0	vào	dòng NCC đổi (bản ghi đổi)	267	gfe-power|4BTA39G11|S1L2Y1|GFE66CSC	điểm cuối gốc 119 → nhánh 123
+top30-doi	IB2500422009#0	vào	động cơ có bản ghi đổi	264	energy-gruppi|1103A33TG2|PRO18LG/4|EY60P	điểm cuối gốc 119 → nhánh 123
+top30-doi	IB2500422009#0	ra	dòng NCC đổi (bản ghi đổi)	267	gfe-power|1103A33TG2|TALA42F|GFE66PLC	điểm cuối gốc 119 → nhánh 123
+top30-doi	IB2500422009#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	123	powerpack|4TNV106GGEA|||400V,50HZ|50KVA/40KW|55KVA/44KW|ENGINETECHNICALDATA|MAKE||YANMAR|MODEL||4TNV106GGEA|NOOFCYLINDERS||4|CYLINDERCONFIGURATION||INLINE|DISPLACEMENT|LT	điểm cuối gốc 119 → nhánh 123
+top30-doi	IB2500422009#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	123	powerpack|4M10G10D0/S|||400V,50HZ|50KVA/40KW|55KVA/44KW|ENGINETECHNICALDATA|MAKE||BAUDOUIN|MODEL||4M10G10D0/S|NOOFCYLINDERS||4|CYLINDERCONFIGURATION||INLINE|DISPLACEMENT|	điểm cuối gốc 119 → nhánh 123
+top30-doi	IB2500422009#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	119	aj-power|904JE36TAG3|||AJ66|50HZ|THREEPHASE|1500|600|660||904JE36TAG3|MA2114E|AJ66RENTAL	điểm cuối gốc 119 → nhánh 123
+top30-doi	IB2500464050#0	vào	động cơ + đầu phát có bản ghi đổi	287	kaihua-genset|KTA38G2|S5L1DH4||MODEL:HC600GF|400V|1500RPM|50HZ	điểm cuối gốc 225 → nhánh 230
+top30-doi	IB2500464050#0	vào	động cơ có bản ghi đổi	287	sanq-power|KTA38G2|LVI634B||SQC825|660/825|600/750|KTA38G2|LVI634B|167|7000|12200|4200×1805×2383|6058×2438×2896	điểm cuối gốc 225 → nhánh 230
+top30-doi	IB2500464050#0	vào	động cơ có bản ghi đổi	287	yongcai-elecmama|KTA38G2|LVI634B||YCM600CC|825|660|750|600|CCEC|KTA38G2|664731|12|ELECTRONIC|LVI634B|600KW	điểm cuối gốc 225 → nhánh 230
+top30-doi	IB2500464050#0	vào	động cơ + đầu phát có bản ghi đổi	280	kaihua-genset|KTA38G2B|S6L1DC4||MODEL:HC640GF|400V|1500RPM|50HZ	điểm cuối gốc 225 → nhánh 230
+top30-doi	IB2500464050#0	vào	động cơ có bản ghi đổi	280	camda-generator|KTA38G2B|HCI634H||KDGC704S|880|704|800|640|KTA38G2B|HCI634H|4200×1805×2383|7140	điểm cuối gốc 225 → nhánh 230
+top30-doi	IB2500464050#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	229	haitai-weifang|YC6C1020LD20|||HTD600GF|750|600|825|660|YC6C1020LD20|4000X1500X2100|7000	điểm cuối gốc 225 → nhánh 230
+top30-doi	IB2500464050#0	ra	đầu phát có bản ghi đổi	227	rcg-power|12M26G1000/5|S6L1DD4||RWB900D5S(STAGE2)|900KVA/720KW|990KVA/792KW|12M26G1000/5|S6L1DD4|PDF	điểm cuối gốc 225 → nhánh 230
+top30-doi	IB2500464050#0	ra	đầu phát có bản ghi đổi	227	rcg-power|S12A2PTA2|S6L1DD4||RJM900D5S|900KVA/720KW|1000KVA/800KW|S12A2PTA2|S6L1DD4|PDF	điểm cuối gốc 225 → nhánh 230
+top30-doi	IB2500464050#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	226	comappower|S12A2PTA|||COM853SL|853KVA|682KW|775KVA|620KW|S12A2PTA|JAPAN|12|COM853SL	điểm cuối gốc 225 → nhánh 230
+top30-doi	IB2500464050#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	225	acepow-fuan|12M33D902E310|LV634C||APW720|720|900|800|1000|LV634C|728|801|12M33D902E310|820	điểm cuối gốc 225 → nhánh 230
+top30-doi	IB2500472394#0	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|4B39G12|S0L2P1|GFE33CSC	điểm cuối gốc 50 → nhánh 66
+top30-doi	IB2500472394#0	vào	lấp chỗ (dòng khác ra)	121	cgm-italia|KDI1903TCR|||V33KH||33|264|363|29|KOHLERKDI1903TCR|E|5|3|413/308|63|120|B100|785|2100X1000X1800|C100|1040|2300X1085X1670|68|QM100APV33V45|QA100A	điểm cuối gốc 50 → nhánh 66
+top30-doi	IB2500472394#0	vào	lấp chỗ (dòng khác ra)	66	green-power-generators|4BTAA33G16|||GP44A/CT|GP44S/CT	điểm cuối gốc 50 → nhánh 66
+top30-doi	IB2500472394#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	219	elcos|4TNV98CIYE||GEYAS5037/033SS3733YANMAR4TNV98CIYEW50°STAGE5E190X90X1509261106350	điểm cuối gốc 50 → nhánh 66
+top30-doi	IB2500472394#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	91	green-power-generators|KDI2504TM40|||GP33A/KT|GP33SH/KT|GP33S/KT	điểm cuối gốc 50 → nhánh 66
+top30-doi	IB2500472394#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	50	lister-petter|LP322EVG1S848||LP322EVG1S848364034038303753341ECUSTAGEVCHANGEABLE$10,964	điểm cuối gốc 50 → nhánh 66
+top30-doi	IB2500472655#0	vào	dòng NCC đổi (bản ghi đổi)	284	gfe-power|4BTA39G2|S1L2R1|GFE55CSC	điểm cuối gốc 71 → nhánh 71
+top30-doi	IB2500472655#0	vào	dòng NCC đổi (bản ghi đổi)	277	gfe-power|4BTA39G2|S1L2Y1|GFE60CSC	điểm cuối gốc 71 → nhánh 71
+top30-doi	IB2500472655#0	vào	động cơ có bản ghi đổi	264	energy-gruppi|1103A33TG2|PRO18LG/4|EY60P	điểm cuối gốc 71 → nhánh 71
+top30-doi	IB2500472655#0	vào	dòng NCC đổi (bản ghi đổi)	213	gfe-power|6BT59G1||GFE65CSC1	điểm cuối gốc 71 → nhánh 71
+top30-doi	IB2500472655#0	ra	dòng NCC đổi (bản ghi đổi)	267	gfe-power|1103A33TG2|TALA42F|GFE66PLC	điểm cuối gốc 71 → nhánh 71
+top30-doi	IB2500472655#0	ra	động cơ có bản ghi đổi	139	fg-wilson|1103A33TG2|||MINIMUMRATING|50KVA/40KW	điểm cuối gốc 71 → nhánh 71
+top30-doi	IB2500472655#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	119	aj-power|904JE36TAG3|||AJ66|50HZ|THREEPHASE|1500|600|660||904JE36TAG3|MA2114E|AJ66RENTAL	điểm cuối gốc 71 → nhánh 71
+top30-doi	IB2500472655#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	87	cgm-italia|4BTAA33G13|||60CU||60|48|66|528|4BTAA33G13|E|0|4|71/53|11|120|B100|860|2100X1000X1800|C100|1115|2300X1085X1670|69|QM100|QA100	điểm cuối gốc 71 → nhánh 71
+top30-doi	IB2500474803#0	vào	đầu phát có bản ghi đổi	241	sr-genset|TAD1650GE|S4L1DF4||564|451|513|410|TAD1650GE|ELEC|S4L1DF4|TALA473A|SA314432|3250*1350*1800|4260*1450*2100	điểm cuối gốc 219 → nhánh 219
+top30-doi	IB2500474803#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	226	comappower|TAD1650GE|||COM568V|568KVA|454KW|516KVA|413KW|TAD1650GE|6|COM568V	điểm cuối gốc 219 → nhánh 219
+top30-doi	IB2500498271#0	vào	dòng NCC đổi (bản ghi đổi)	254	gfe-power|4B39G11|S0L2G1|GFE22CSC	điểm cuối gốc 124 → nhánh 125
+top30-doi	IB2500498271#0	vào	động cơ có bản ghi đổi	196	allam-power|404A22G1|||RATEDOUTPUT||KVA|20|RATINGCLASSIFICATION|PRP	điểm cuối gốc 124 → nhánh 125
+top30-doi	IB2500498271#0	ra	dòng NCC đổi (bản ghi đổi)	252	gfe-power|404A22G1|TALA40C|GFE22PLC	điểm cuối gốc 124 → nhánh 125
+top30-doi	IB2500498271#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	124	hgi-generators|D1703|||OUTPUTPOWER|128KW(160KVA)	điểm cuối gốc 124 → nhánh 125
+top30-doi	IB2500512614#0	vào	dòng NCC đổi (bản ghi đổi)	251	gfe-power|4B39G12|S0L2P1|GFE33CSC	điểm cuối gốc 48 → nhánh 48
+top30-doi	IB2500512614#0	vào	lấp chỗ (dòng khác ra)	101	green-power-generators|X25G2|||GP30A/C|GP30S/C	điểm cuối gốc 48 → nhánh 48
+top30-doi	IB2500512614#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	77	cgm-italia|KDI2504M|||E25KH||25|20|275|22|KOHLERKDI2504M|M|3A|4|302/225|44|55|B20|530|1400X700X1400|C20|620|1580X735X1105|68|QM45|QA60	điểm cuối gốc 48 → nhánh 48
+top30-doi	IB2500512614#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	55	green-power-generators|R24MSNS0131A01|||GP33A/I|GP33S/I	điểm cuối gốc 48 → nhánh 48
+top30-doi	IB2500531255#1	vào	dòng NCC đổi (bản ghi đổi)	273	gfe-power|4BTA39G11|UCI224G|GFE88CSC	điểm cuối gốc 56 → nhánh 56
+top30-doi	IB2500573995#0	vào	dòng NCC đổi (bản ghi đổi)	284	gfe-power|4BTA39G2|S1L2R1|GFE55CSC	điểm cuối gốc 123 → nhánh 123
+top30-doi	IB2500573995#0	vào	dòng NCC đổi (bản ghi đổi)	277	gfe-power|4BTA39G2|S1L2Y1|GFE60CSC	điểm cuối gốc 123 → nhánh 123
+top30-doi	IB2500573995#0	vào	dòng NCC đổi (bản ghi đổi)	267	gfe-power|4BTA39G11|S1L2Y1|GFE66CSC	điểm cuối gốc 123 → nhánh 123
+top30-doi	IB2500573995#0	vào	động cơ có bản ghi đổi	264	energy-gruppi|1103A33TG2|PRO18LG/4|EY60P	điểm cuối gốc 123 → nhánh 123
+top30-doi	IB2500573995#0	ra	dòng NCC đổi (bản ghi đổi)	267	gfe-power|1103A33TG2|TALA42F|GFE66PLC	điểm cuối gốc 123 → nhánh 123
+top30-doi	IB2500573995#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	123	green-power-generators|R38MSNS0155A02|||GP55A/I|GP55S/I	điểm cuối gốc 123 → nhánh 123
+top30-doi	IB2500573995#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	123	powerpack|4TNV106GGEA|||400V,50HZ|50KVA/40KW|55KVA/44KW|ENGINETECHNICALDATA|MAKE||YANMAR|MODEL||4TNV106GGEA|NOOFCYLINDERS||4|CYLINDERCONFIGURATION||INLINE|DISPLACEMENT|LT	điểm cuối gốc 123 → nhánh 123
+top30-doi	IB2500573995#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	123	powerpack|4M10G10D0/S|||400V,50HZ|50KVA/40KW|55KVA/44KW|ENGINETECHNICALDATA|MAKE||BAUDOUIN|MODEL||4M10G10D0/S|NOOFCYLINDERS||4|CYLINDERCONFIGURATION||INLINE|DISPLACEMENT|	điểm cuối gốc 123 → nhánh 123
+top30-doi	IB2500598824#2	vào	dòng NCC đổi (bản ghi đổi)	487	gfe-power|4B39G12|S0L2P1|GFE33CSC	điểm cuối gốc 383 → nhánh 391
+top30-doi	IB2500598824#2	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	383	fg-wilson|1103D33G3|||MINIMUMRATING|30KVA/24KW	điểm cuối gốc 383 → nhánh 391
+top30-doi	IB2500600028#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2600027562#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2600027651#0	vào	dòng NCC đổi (bản ghi đổi)	469	gfe-power|4B39G11|S0L2G1|GFE22CSC	điểm cuối gốc 391 → nhánh 391
+top30-doi	IB2600027651#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	391	tecnogen|S4Q2SD|||MI23TSX*|22|20|28|258|S4Q2SD|M|4|2505|195|228|4|5|N|AUS731015|ACP7320|65|80|170|77|125|570	điểm cuối gốc 391 → nhánh 391
+top30-doi	IB2600027651#1	vào	dòng NCC đổi (bản ghi đổi)	487	gfe-power|4BTA39G11|S1L2Y1|GFE66CSC	điểm cuối gốc 134 → nhánh 139
+top30-doi	IB2600027651#1	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	134	cgm-italia|4M10G2D3/5|||E63B||63|504|69|552|4M10G2D3/5|E|3A|4|751/56|120|B100|1147|2100X1000X1800|C100|1402|2300X1085X1670|69|QM100|QA100	điểm cuối gốc 134 → nhánh 139
+top30-doi	IB2600075436#0	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|6BT59G1|UCI274C|GFE110CSC	điểm cuối gốc 91 → nhánh 91
+top30-doi	IB2600075436#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	91	tecnogen|NEF45TE2F|||IV112TSX**|110|100|||NEF45TE2F|E|4|4500|89||157||T|AUS7310|ACP7320|68|185|258|113|164|1650	điểm cuối gốc 91 → nhánh 91
+top30-doi	IB2600083151#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2600112737#0	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|6BT59G1|UCI274C|GFE110CSC	điểm cuối gốc 91 → nhánh 91
+top30-doi	IB2600112737#0	vào	dòng NCC đổi (bản ghi đổi)	267	gfe-power|6BTA59G2|UCI274D|GFE132CSC	điểm cuối gốc 91 → nhánh 91
+top30-doi	IB2600112737#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	91	cgm-italia|N45TM2A|||100F||100|80|110|88|FPTN45TM2A|M|2|4|1173/875|155|120|B100|1155|2100X1000X1800|C100|1410|2300X1085X1670|69|QM100|QA100	điểm cuối gốc 91 → nhánh 91
+top30-doi	IB2600112737#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	91	tecnogen|NEF45TE2F|||IV112TSX**|110|100|||NEF45TE2F|E|4|4500|89||157||T|AUS7310|ACP7320|68|185|258|113|164|1650	điểm cuối gốc 91 → nhánh 91
+top30-doi	IB2600192365#0	đổi chỗ			KHÁC điểm	
+top30-doi	IB2600252436#0	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|QSZ13G10|S5L1DC4|GFE550CSC	điểm cuối gốc 139 → nhánh 139
+top30-doi	IB2600252436#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	284	stone-power|KTA19G3|HCI544C||SC513E6|451|410|563|513|KTA19G3|HCI544C|MP3204A|WHI5C	điểm cuối gốc 139 → nhánh 139
+top30-doi	IB2600282153#0	vào	đầu phát có bản ghi đổi	287	kaihua-genset|401246TAG2A|S7L1DC41||HC1650|1650|1500|UK401246TAG2A|S7L1DC41|5000*2200*2850|ISO20'FTHQ|DOWNLOAD	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2600282153#0	vào	lấp chỗ (dòng khác ra)	274	koten-power|401246TAG3A|PI734E||KP1700D5|1360|1700|1500|1875|401246TAG3A|PI734E	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2600282153#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	287	jet-power|401246TAG2A|PI734C||P1650|1650|1320|1500|1200|401246TAG2A|12V|160X190MM|45842|310|PI734C|5350*2200*2450|10230|12192*2435*2896|18230	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2600282153#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	277	kaihua-genset|16M33G4D3/5|PI734D1||MODEL:HCBD1800|400V|1500RPM|50HZ	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2600308125#0	vào	dòng NCC đổi (bản ghi đổi)	273	gfe-power|6ZTAA13G3|S4L1DF4|GFE425CSC	điểm cuối gốc 61 → nhánh 61
+top30-doi	IB2600321165#0	vào	đầu phát có bản ghi đổi	280	kaihua-genset|401246TAG2A|S7L1DC41||HC1650|1650|1500|UK401246TAG2A|S7L1DC41|5000*2200*2850|ISO20'FTHQ|DOWNLOAD	điểm cuối gốc 262 → nhánh 262
+top30-doi	IB2600321165#0	vào	lấp chỗ (dòng khác ra)	262	bobig-power|KTA50G9|BW454B||BC1650S|1200|1500|1320|1650|KTA50G9|1380|BW454B|5600*2150*2550|6100*2250*3050	điểm cuối gốc 262 → nhánh 262
+top30-doi	IB2600321165#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	280	jet-power|401246TAG2A|PI734C||P1650|1650|1320|1500|1200|401246TAG2A|12V|160X190MM|45842|310|PI734C|5350*2200*2450|10230|12192*2435*2896|18230	điểm cuối gốc 262 → nhánh 262
+top30-doi	IB2600321165#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	270	kaihua-genset|12V4000G23|PI734D1||MODEL:HC1360GF|400V|1500RPM|50HZ	điểm cuối gốc 262 → nhánh 262
+top30-doi	IB2600327799#0	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|6BT59G1|UCI274C|GFE110CSC	điểm cuối gốc 107 → nhánh 115
+top30-doi	IB2600327799#0	vào	dòng NCC đổi (bản ghi đổi)	267	gfe-power|6BTA59G2|UCI274D|GFE132CSC	điểm cuối gốc 107 → nhánh 115
+top30-doi	IB2600327799#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	107	cgm-italia|4M10G6D0/S|||100B||100|80|110|88|4M10G6D0/S|E|0|4|1233/92|120|B100|1270|2100X1000X1800|C100|1525|2300X1085X1670|69|QM100|QA100	điểm cuối gốc 107 → nhánh 115
+top30-doi	IB2600327799#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	107	green-power-generators|6BTA59G5|||GP110A/C|GP110	điểm cuối gốc 107 → nhánh 115
+top30-doi	IB2600395994#0	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|KTA38G2B|S6L1DC4|GFE880CSC	điểm cuối gốc 62 → nhánh 62
+top30-doi	IB2600395994#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	191	welland-power|12M26G900/5|S6L1DD41||53WB0900A00|907|3|50|BAUDOUIN|12M26G900/5|NONE|TROP|STAMFORD|S6L1DD41|VIEW	điểm cuối gốc 62 → nhánh 62
+top30-doi	IB2600443105#1	đổi chỗ			KHÁC điểm	
+top30-doi	IB2600472762#0	vào	dòng NCC đổi (bản ghi đổi)	287	gfe-power|KTA38G2|S5L1DH4|GFE825CSC	điểm cuối gốc 65 → nhánh 65
+top30-doi	IB2600472762#0	vào	dòng NCC đổi (bản ghi đổi)	280	gfe-power|KTA38G2B|S6L1DC4|GFE880CSC	điểm cuối gốc 65 → nhánh 65
+top30-doi	IB2600477305#1	vào	dòng NCC đổi (bản ghi đổi)	236	gfe-power|4B39G11|S0L2G1|GFE22CSC	điểm cuối gốc 35 → nhánh 35
+top30-doi	IB2600477305#1	ra	dòng NCC đổi (bản ghi đổi)	236	gfe-power|404A22G1|S0L2G1|GFE22PSC	điểm cuối gốc 35 → nhánh 35
+top30-doi	IB2600511162#0	vào	đầu phát có bản ghi đổi	287	kaihua-genset|401246TAG2A|S7L1DC41||HC1650|1650|1500|UK401246TAG2A|S7L1DC41|5000*2200*2850|ISO20'FTHQ|DOWNLOAD	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2600511162#0	vào	lấp chỗ (dòng khác ra)	274	koten-power|401246TAG3A|PI734E||KP1700D5|1360|1700|1500|1875|401246TAG3A|PI734E	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2600511162#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	287	jet-power|401246TAG2A|PI734C||P1650|1650|1320|1500|1200|401246TAG2A|12V|160X190MM|45842|310|PI734C|5350*2200*2450|10230|12192*2435*2896|18230	điểm cuối gốc 269 → nhánh 269
+top30-doi	IB2600511162#0	ra	bị đẩy ra khỏi top 30 (chỗ cho dòng mới / dòng đổi vào)	277	kaihua-genset|16M33G4D3/5|PI734D1||MODEL:HCBD1800|400V|1500RPM|50HZ	điểm cuối gốc 269 → nhánh 269
+nen-dung-tich-xi-lanh	#HEADER	engine	key	sup	n	gia_tri_moi	cu(base)	nguon_khac(NCC:giá trị)	so_nguon_khac	khac_het
+nen-dung-tich-xi-lanh	4012TAG2A	cyl	gfe-power	1012	12 cyl / 60°V	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	8M33G10005	cyl	gfe-power	1014	8 cyl / At Vee	(bản ghi mới)	depco-power:8 ; kaihua-genset:8 cylinders in V ; voltgent:8-V ; waeta-fujian:8 L ; weichai-heavy-machinery:8 ; weichai-power:8	6	
+nen-dung-tich-xi-lanh	8M33G11005	cyl	gfe-power	1018	8 cyl / At Vee	(bản ghi mới)	voltgent:8-V ; waeta-fujian:12 V ; weichai-heavy-machinery:8 ; weichai-power:8	4	có NCC khác lệch
+nen-dung-tich-xi-lanh	QSK19G6	cyl	gfe-power	1020	6 cyl / vertical in-line	(bản ghi mới)	comappower:6 ; longkai-power:V 12 ; mpmc-powertech:6 & Inline ; suneco-linyi:6 ; yanan-power:6	5	có NCC khác lệch
+nen-dung-tich-xi-lanh	GFE350E	cyl	gfe-power	1022	6 cyl / vertical in-line	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	6M16G3005	cyl	gfe-power	1027	6 cyl / vertical in-line	(bản ghi mới)	green-power-generators:6 ; green-power-generators:6 ; waeta-fujian:6 L	3	
+nen-dung-tich-xi-lanh	6M16G2755	cyl	gfe-power	1028	6 cyl / vertical in-line	(bản ghi mới)	comappower:6 ; depco-power:6 ; kaihua-genset:6 cylinders in line ; powerzoo:6 ; voltgent:6-L ; waeta-fujian:6 L ; yanan-power:6	7	
+nen-dung-tich-xi-lanh	6M16G2505	cyl	gfe-power	1032	6 cyl / vertical in-line	(bản ghi mới)	comappower:6 ; depco-power:6 ; powerzoo:6 ; voltgent:6-L ; waeta-fujian:6 L ; yanan-power:6	6	
+nen-dung-tich-xi-lanh	GFE124E	cyl	gfe-power	1035	4 cyl / vertical in-line	(bản ghi mới)		0	
+nen-dung-tich-xi-lanh	4M06G555	cyl	gfe-power	1038	4 cyl / in-line	(bản ghi mới)	comappower:4 ; depco-power:4 ; powerzoo:4 ; voltgent:4-L ; waeta-fujian:4 L ; yanan-power:4	6	
+nen-dung-tich-xi-lanh	4M06G445	cyl	gfe-power	1041	4 cyl / in-line	(bản ghi mới)	comappower:4 ; depco-power:4 ; powerzoo:4 ; voltgent:4-L ; waeta-fujian:4 L ; yanan-power:4	6	
+nen-dung-tich-xi-lanh	12M55G27505	cyl	gfe-power	1010	12 cyl / At Vee	(bản ghi mới)	green-power-generators:12 ; green-power-generators:12 ; keypower:12 ; powerpack:12 ; powerzoo:12 ; voltgent:12-V ; weichai-power:12 ; yanan-power:12	8	
+nen-dung-tich-xi-lanh	12M55G27505	disp	gfe-power	1010	65.65L	(bản ghi mới)	green-power-generators:65650 cc ; keypower:65.65 L ; powerpack:65,65 L ; powerzoo:65.65 L ; voltgent:65.65 L	5	
+nen-dung-tich-xi-lanh	2206CE13TAG2L	disp	gfe-power	1023	12.5	(bản ghi mới)	yunding-jiangsu:12.5	1	
+nen-dung-tich-xi-lanh	403D11G	disp	gfe-power	1043	1.131L	(bản ghi mới)	aoke-yangzhou:1.1 ; depco-power:1.131 ; gb-power:1.131L ; genlitec:1.131L ; genlitec:1.131 ; hanyang-weifang:1.131 ; hosem-power:1.496 ; jianghao-genset:1.1 ; kaihua-genset:1.131L ; kaihua-genset:1.13	30	có NCC khác lệch
+nen-dung-tich-xi-lanh	1104A44TG2	cyl	gfe-power	1044	4 cyl / vertical in-line	(bản ghi mới)	agg-power:4 L ; aoke-yangzhou:4 ; aoke-yangzhou:4 ; aoke-yangzhou:4 ; bdadl-shanghai:4 ; cgm-italia:4 ; comappower:4 ; depco-power:4 ; fdk-energy:4 ; fukangsi-yangzhou:4 ; genlitec:4 ; genlitec:4 ; ge	46	
+nen-dung-tich-xi-lanh	1104A44TG2	disp	gfe-power	1044	4.4 L	(bản ghi mới)	agestar:4.4 ; agestar:4.4 ; agg-power:4.4 L ; aoke-yangzhou:4.4 ; aoke-yangzhou:4.4 ; aoke-yangzhou:4.4 ; bdadl-shanghai:4.4 ; cgm-italia:4410 cc ; depco-power:4.4 ; fdk-energy:4.4L ; frs-shenyang:4.4	48	
+nen-dung-tich-xi-lanh	1206AE70TTAG3	disp	gfe-power	1045	7.01	(bản ghi mới)	cgm-italia:7010 cc ; depco-power:7.01 ; frs-shenyang:7.01 ; genlitec:7.01L ; green-power-generators:7010 cc ; hanyang-weifang:7 ; jiuan-power:7.01L ; jiuan-power:7.01L ; kaihua-genset:7.01L ; kangwo-g	22	
+nen-dung-tich-xi-lanh	1206AE70TTAG3	cyl	gfe-power	1046	6 cyl / vertical in-line	(bản ghi mới)	cgm-italia:6 ; depco-power:6 ; genlitec:6 ; green-power-generators:6 ; green-power-generators:6 ; jiuan-power:6 Inline ; jiuan-power:6 ; jiuan-power:6 Inline ; jiuan-power:6 ; jiuan-power:6 ; kaihua-g	23	
+nen-dung-tich-xi-lanh	1206AE70TTAG3	disp	gfe-power	1046	7.01L	(bản ghi mới)	cgm-italia:7010 cc ; depco-power:7.01 ; frs-shenyang:7.01 ; genlitec:7.01L ; green-power-generators:7010 cc ; hanyang-weifang:7 ; jiuan-power:7.01L ; jiuan-power:7.01L ; kaihua-genset:7.01L ; kangwo-g	22	
+nen-dung-tich-xi-lanh	403A15G2	cyl	gfe-power	1047	3 cyl / vertical in-line	(bản ghi mới)	aoke-yangzhou:3 ; cgm-italia:3 ; comappower:3 ; fdk-energy:3 ; genlitec:3 ; green-power-generators:3 ; green-power-generators:3 ; honto-power:3 ; huipu-power:4 ; jianghao-genset:3 ; jinjia-power:3 ; k	36	có NCC khác lệch
+nen-dung-tich-xi-lanh	403A15G2	disp	gfe-power	1047	1.5L	(bản ghi mới)	agestar:1.496 ; agestar:1.496 ; aoke-yangzhou:1.5 ; cgm-italia:1496 cc ; depco-power:1.496 ; fdk-energy:1.496L ; genlitec:1.496L ; genlitec:1.496L ; green-power-generators:1496 cc ; hanyang-weifang:1.	35	có NCC khác lệch
+nen-dung-tich-xi-lanh	1506AE88TAG5	cyl	gfe-power	1048	6 cyl / vertical in-line	(bản ghi mới)	aoke-yangzhou:6 ; aoke-yangzhou:6 ; cgm-italia:6 ; comappower:6 ; comappower:6 ; depco-power:6 ; fdk-energy:6 ; fdk-energy:6 ; fukangsi-yangzhou:6 ; genlitec:6 ; honto-power:6 ; huipu-power:6 ; jiangh	34	
+nen-dung-tich-xi-lanh	1506AE88TAG5	disp	gfe-power	1048	8.8 L	(bản ghi mới)	aoke-yangzhou:8.8 ; aoke-yangzhou:8.8 ; cgm-italia:8800 cc ; comappower:8.8L ; depco-power:8.8 ; fdk-energy:8.8L ; fdk-energy:8.8L ; fukangsi-yangzhou:8.8 ; genlitec:8.8L ; genlitec:8.8L ; huipu-power	40	có NCC khác lệch
+nen-dung-tich-xi-lanh	1506AE88TAG5	disp	gfe-power	1049	8.8	(bản ghi mới)	aoke-yangzhou:8.8 ; aoke-yangzhou:8.8 ; cgm-italia:8800 cc ; comappower:8.8L ; depco-power:8.8 ; fdk-energy:8.8L ; fdk-energy:8.8L ; fukangsi-yangzhou:8.8 ; genlitec:8.8L ; genlitec:8.8L ; huipu-power	40	có NCC khác lệch
+nen-dung-tich-xi-lanh	404A22G1	disp	gfe-power	1050	2.216	(bản ghi mới)	agestar:2.216 ; agestar:2.216 ; aoke-yangzhou:2.2 ; aoke-yangzhou:2.2 ; aoke-yangzhou:2.2 ; cgm-italia:2216 cc ; comappower:2.216L ; depco-power:2.216 ; fdk-energy:2.216L ; frs-shenyang:2.216 ; genlit	31	
+nen-dung-tich-xi-lanh	2206CE13TAG2	cyl	gfe-power	1051	6 cyl / vertical in-line	(bản ghi mới)	aoke-yangzhou:6 ; aoke-yangzhou:6 ; bdadl-shanghai:6 ; comappower:6 ; comappower:6 ; depco-power:6 ; depco-power:6 ; depco-power:6 ; fdk-energy:6 ; fdk-energy:6 ; fukangsi-yangzhou:6 ; genlitec:6 ; ge	45	
+nen-dung-tich-xi-lanh	2206CE13TAG2	disp	gfe-power	1051	12.5 L	(bản ghi mới)	aoke-yangzhou:12.5 ; aoke-yangzhou:14 ; bdadl-shanghai:12.5 ; depco-power:12.5 ; depco-power:12.5 ; depco-power:12.5 ; fdk-energy:12.5 L ; fdk-energy:12.5 L ; frs-shenyang:12.5 ; fukangsi-yangzhou:12.	44	có NCC khác lệch
+nen-dung-tich-xi-lanh	404A22G1	cyl	gfe-power	1053	4 cyl / Vertical in-line	(bản ghi mới)	aoke-yangzhou:4 ; aoke-yangzhou:4 ; aoke-yangzhou:4 ; cgm-italia:4 ; comappower:4 ; depco-power:4 ; fdk-energy:4 ; green-power-generators:4 ; green-power-generators:4 ; honto-power:4 ; jianghao-genset	27	
+nen-dung-tich-xi-lanh	404A22G1	disp	gfe-power	1053	2.2L	(bản ghi mới)	agestar:2.216 ; agestar:2.216 ; aoke-yangzhou:2.2 ; aoke-yangzhou:2.2 ; aoke-yangzhou:2.2 ; cgm-italia:2216 cc ; comappower:2.216L ; depco-power:2.216 ; fdk-energy:2.216L ; frs-shenyang:2.216 ; genlit	31	
+nen-dung-tich-xi-lanh	404A22G	disp	gfe-power	1054	2.216	(bản ghi mới)	depco-power:2.216 ; gb-power:2.216L	2	
+nen-dung-tich-xi-lanh	2506CE15TAG1L	disp	gfe-power	1055	15.2	(bản ghi mới)	yunding-jiangsu:15.2	1	
+nen-dung-tich-xi-lanh	2206CE13TAG3	cyl	gfe-power	1056	6 cyl / vertical in-line	(bản ghi mới)	aoke-yangzhou:6 ; bdadl-shanghai:6 ; comappower:6 ; comappower:6 ; depco-power:6 ; depco-power:6 ; fdk-energy:6 ; fukangsi-yangzhou:6 ; genlitec:6 ; honto-power:6 ; huipu-power:6 ; jianghao-genset:6 ;	35	
+nen-dung-tich-xi-lanh	2206CE13TAG3	disp	gfe-power	1056	12.5 L	(bản ghi mới)	agg-power:12.5 L ; aoke-yangzhou:14 ; bdadl-shanghai:12.5 ; depco-power:12.5 ; depco-power:12.5 ; fdk-energy:12.5 L ; frs-shenyang:12.5 ; fukangsi-yangzhou:12.5 ; genlitec:12.5L ; hanyang-weifang:12.5	35	có NCC khác lệch
+nen-dung-tich-xi-lanh	2206AE13TAG3	disp	gfe-power	1057	12.5	(bản ghi mới)	agestar:12.5 ; agestar:12.5 ; cgm-italia:12500 cc ; gb-power:12.5L ; genlitec:12.5L ; green-power-generators:12500 cc ; legapower:12.5 ; powerpack:12,5 L ; taihai-taizhou:12.5 ; taihai-taizhou:12.5 ; 	11	
+nen-dung-tich-xi-lanh	2506CE15TAG2	cyl	gfe-power	1058	6 cyl / vertical in-line	(bản ghi mới)	aoke-yangzhou:6 ; bdadl-shanghai:6 ; comappower:6 ; comappower:6 ; depco-power:6 ; fdk-energy:6 ; fukangsi-yangzhou:6 ; genlitec:6 ; honto-power:6 ; huali-shandong:6-cylinder, vertical in-line ; huipu	38	
+nen-dung-tich-xi-lanh	2506CE15TAG2	disp	gfe-power	1058	15L	(bản ghi mới)	agestar:15 ; agestar:15 ; agg-power:15 L ; aoke-yangzhou:15.2 ; bdadl-shanghai:15 ; comappower:15.2L ; depco-power:15 ; fdk-energy:15L ; frs-shenyang:15 ; fukangsi-yangzhou:15 ; genlitec:15.2L ; hanya	41	
+nen-dung-tich-xi-lanh	2806CE18TAG1A	disp	gfe-power	1060	18.1	(bản ghi mới)	agg-power:18.13 L ; bdadl-shanghai:18 ; depco-power:18.13 ; fdk-energy:18.13L ; fukangsi-yangzhou:18.1 ; genlitec:18.1L ; genlitec:18.1L ; hanyang-weifang:18.1 ; huipu-power:18.1 ; jet-power:18.1 ; ji	36	
+nen-dung-tich-xi-lanh	2806CE18TAG1A	cyl	gfe-power	1061	6 cyl / vertical in-line	(bản ghi mới)	bdadl-shanghai:6 ; comappower:6 ; depco-power:6 ; fdk-energy:6 ; fukangsi-yangzhou:6 ; genlitec:6 ; genlitec:6 ; honto-power:6 ; huipu-power:6 ; jianghao-genset:6 ; jinjia-power:6 ; jiuan-power:6 ; jl	33	
+nen-dung-tich-xi-lanh	2806CE18TAG1A	disp	gfe-power	1061	18.13L	(bản ghi mới)	agg-power:18.13 L ; bdadl-shanghai:18 ; depco-power:18.13 ; fdk-energy:18.13L ; fukangsi-yangzhou:18.1 ; genlitec:18.1L ; genlitec:18.1L ; hanyang-weifang:18.1 ; huipu-power:18.1 ; jet-power:18.1 ; ji	36	
+nen-dung-tich-xi-lanh	2806AE18TAG1A	disp	gfe-power	1062	18.1	(bản ghi mới)	agestar:18.1 ; agestar:18.1 ; cgm-italia:18100 cc ; gb-power:18.1L ; green-power-generators:18130 cc ; green-power-generators:18130 ; legapower:18.1 ; legapower:18.13 ; mingbang-mbkl:18.1 ; powerpack:	15	
+nen-dung-tich-xi-lanh	1103A33TG1	disp	gfe-power	1063	3.3	(bản ghi mới)	agestar:3.3 ; agestar:3.3 ; aoke-yangzhou:3.3 ; aoke-yangzhou:3.3 ; cgm-italia:3300 cc ; comappower:3.3L ; depco-power:3.3 ; fdk-energy:3.3L ; frs-shenyang:3.3 ; fukangsi-yangzhou:3.3 ; gb-power:3.3L 	58	
+nen-dung-tich-xi-lanh	1103A33G	cyl	gfe-power	1064	3 cyl / in-line	(bản ghi mới)	aoke-yangzhou:3 ; aoke-yangzhou:3 ; cgm-italia:3 ; comappower:3 ; comappower:3 ; depco-power:3 ; depco-power:3 ; fdk-energy:3 ; fukangsi-yangzhou:3 ; genlitec:3 ; genlitec:3 ; green-power-generators:3	49	
+nen-dung-tich-xi-lanh	1103A33G	disp	gfe-power	1064	3.3L	(bản ghi mới)	agestar:3.3 ; agestar:3.3 ; aoke-yangzhou:3.3 ; aoke-yangzhou:3.3 ; cgm-italia:3300 cc ; depco-power:3.3 ; fdk-energy:3.3L ; frs-shenyang:3.3 ; fukangsi-yangzhou:3.3 ; gb-power:3.3L ; genlitec:3.3L ; 	52	
+nen-dung-tich-xi-lanh	1103A33TG2	disp	gfe-power	1065	3.3	(bản ghi mới)	agestar:3.3 ; agestar:3.3 ; agg-power:3.3 L ; aoke-yangzhou:3.3 ; cgm-italia:3300 cc ; depco-power:3.3 ; endress-stromerzeuger:3300 ; fdk-energy:3.3L ; frs-shenyang:3.3 ; fukangsi-yangzhou:3.3 ; gb-po	52	
+nen-dung-tich-xi-lanh	1103A33TG2	cyl	gfe-power	1066	3 cyl / vertical in-line	(bản ghi mới)	agg-power:3 L ; aoke-yangzhou:3 ; cgm-italia:3 ; comappower:3 ; comappower:3 ; depco-power:3 ; fdk-energy:3 ; fukangsi-yangzhou:3 ; genlitec:3 ; genlitec:3 ; genlitec:3 ; green-power-generators:3 ; gr	48	
+nen-dung-tich-xi-lanh	1103A33TG2	disp	gfe-power	1066	3.3	(bản ghi mới)	agestar:3.3 ; agestar:3.3 ; agg-power:3.3 L ; aoke-yangzhou:3.3 ; cgm-italia:3300 cc ; depco-power:3.3 ; endress-stromerzeuger:3300 ; fdk-energy:3.3L ; frs-shenyang:3.3 ; fukangsi-yangzhou:3.3 ; gb-po	52	
+nen-dung-tich-xi-lanh	1106A70TAG2	cyl	gfe-power	1068	6 cyl / vertical in-line	(bản ghi mới)	agg-power:6 L ; aoke-yangzhou:6 ; bdadl-shanghai:6 ; cgm-italia:6 ; comappower:6 ; depco-power:6 ; depco-power:6 ; depco-power:6 ; depco-power:6 ; fdk-energy:6 ; fukangsi-yangzhou:6 ; genlitec:6 ; gen	51	
+nen-dung-tich-xi-lanh	1106A70TG1	disp	gfe-power	1069	7.01 L	(bản ghi mới)	agestar:7.01 ; agestar:7.01 ; agg-power:7.01 L ; aoke-yangzhou:7.01 ; aoke-yangzhou:7.01 ; bdadl-shanghai:6.6 ; cgm-italia:7010 cc ; depco-power:7.01 ; depco-power:7.01 ; fdk-energy:7.01L ; frs-shenya	50	có NCC khác lệch
+nen-dung-tich-xi-lanh	1106A70TAG2	disp	gfe-power	1070	7.01	(bản ghi mới)	agg-power:7.01 L ; aoke-yangzhou:6.6 ; bdadl-shanghai:7.01 ; cgm-italia:7010 cc ; depco-power:7.01 ; depco-power:7.01 ; depco-power:7.01 ; depco-power:7.01 ; fdk-energy:7.01L ; frs-shenyang:7.01 ; fuk	55	có NCC khác lệch
+nen-dung-tich-xi-lanh	1106A70TAG2	cyl	gfe-power	1071	6 cyl / vertical in-line	(bản ghi mới)	agg-power:6 L ; aoke-yangzhou:6 ; bdadl-shanghai:6 ; cgm-italia:6 ; comappower:6 ; depco-power:6 ; depco-power:6 ; depco-power:6 ; depco-power:6 ; fdk-energy:6 ; fukangsi-yangzhou:6 ; genlitec:6 ; gen	51	
+nen-dung-tich-xi-lanh	1106A70TAG2	disp	gfe-power	1071	7.01 L	(bản ghi mới)	agg-power:7.01 L ; aoke-yangzhou:6.6 ; bdadl-shanghai:7.01 ; cgm-italia:7010 cc ; depco-power:7.01 ; depco-power:7.01 ; depco-power:7.01 ; depco-power:7.01 ; fdk-energy:7.01L ; frs-shenyang:7.01 ; fuk	55	có NCC khác lệch
+nen-dung-tich-xi-lanh	1106A70TAG4	cyl	gfe-power	1072	6 cyl / vertical in-line	(bản ghi mới)	agg-power:6 L ; aoke-yangzhou:6 ; bdadl-shanghai:6 ; bdadl-shanghai:6 ; cgm-italia:6 ; comappower:6 ; fdk-energy:6 ; fukangsi-yangzhou:6 ; genlitec:6 ; genlitec:6 ; green-power-generators:6 ; green-po	38	
+nen-dung-tich-xi-lanh	1106A70TAG4	disp	gfe-power	1072	7.0 L	(bản ghi mới)	agg-power:7.01 L ; aoke-yangzhou:9.7 ; bdadl-shanghai:7.01 ; bdadl-shanghai:7.01 ; cgm-italia:7010 cc ; comappower:7.01L ; fdk-energy:7.01L ; frs-shenyang:7.01 ; fukangsi-yangzhou:7.01 ; genlitec:7L ;	43	có NCC khác lệch
+nen-dung-tich-xi-lanh	16M55G30005	cyl	gfe-power	1002	16 cyl / At Vee	(bản ghi mới)	powerzoo:16 ; voltgent:16-V ; yanan-power:16	3	
+nen-dung-tich-xi-lanh	16M55G30005	disp	gfe-power	1002	87.5L	(bản ghi mới)	powerzoo:87.5 L ; voltgent:87.5 L	2	
+nen-dung-tich-xi-lanh	QSK50G17	cyl	gfe-power	1005	16 cyl / 60°V	(bản ghi mới)	aosif:16 ; keypower:16 ; powerzoo:16	3	
+nen-dung-tich-xi-lanh	QSK50G17	disp	gfe-power	1005	49.8 L	(bản ghi mới)	aosif:49.8 ; aosif:49.8L ; keypower:49.8 L ; powerzoo:49.8 L	4	
+nen-dung-tich-xi-lanh	KTA50G16A	cyl	gfe-power	1006	16 cyl / 60°V	(bản ghi mới)	bdadl-shanghai:12 ; jinjia-power:16 ; jinlongteng-fujian:16 ; pauway-tianjin:16 ; voltgent:16-V ; voltgent:12-V ; yanan-power:16	7	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50G16A	disp	gfe-power	1006	50.3L	(bản ghi mới)	aosif:50.3 ; bdadl-shanghai:50 ; jinjia-power:50 ; jinlongteng-fujian:50.3 ; pauway-tianjin:50L ; tellhow-power:50 ; voltgent:50 L ; voltgent:37.7 L	8	có NCC khác lệch
+nen-dung-tich-xi-lanh	QSK19G6	cyl	gfe-power	1073	6 cyl / vertical in-line	(bản ghi mới)	comappower:6 ; longkai-power:V 12 ; mpmc-powertech:6 & Inline ; suneco-linyi:6 ; yanan-power:6	5	có NCC khác lệch
+nen-dung-tich-xi-lanh	QSK19G6	disp	gfe-power	1073	18.9L	(bản ghi mới)	aosif:19 ; mpmc-powertech:18.9 L	2	
+nen-dung-tich-xi-lanh	4BTA39G2	cyl	gfe-power	1074	4 cyl / vertical in-line	(bản ghi mới)	aoke-yangzhou:4 ; aoke-yangzhou:4 ; aosif:4 ; aosif:4 ; bdadl-shanghai:4 ; bdadl-shanghai:4 ; bdadl-shanghai:6 ; comappower:4 ; comappower:4 ; comappower:4 ; comappower:4 ; depco-power:4 ; depco-power	86	có NCC khác lệch
+nen-dung-tich-xi-lanh	4BTA39G2	disp	gfe-power	1074	3.9 L	(bản ghi mới)	acepow-fuan:4.92 ; aoke-yangzhou:3.9 ; aoke-yangzhou:3.9 ; aosif:3.9 ; aosif:3.9 ; aosif:3.9 ; aosif:3.9 ; aosif:3.9L ; aosif:3.9L ; bdadl-shanghai:3.92 ; bdadl-shanghai:3.92 ; bdadl-shanghai:3.92 ; c	84	có NCC khác lệch
+nen-dung-tich-xi-lanh	4B39G11	cyl	gfe-power	1075	4 cyl / vertical in-line	(bản ghi mới)	aosif:4 ; genlitec:4 ; genlitec:4 ; genlitec:4 ; hanyang-weifang:4 ; jinjia-power:4 ; jinlongteng-fujian:4 ; landtop-fuzhou:4 ; liangzi-yangzhou:4 ; longkai-power:4 in line ; mpmc-powertech:4 & Inline	21	
+nen-dung-tich-xi-lanh	4B39G11	disp	gfe-power	1075	3.9 L	(bản ghi mới)	aosif:3.9 ; aosif:3.9 ; aosif:3.9L ; genlitec:3.9L ; genlitec:3.9L ; genlitec:3.9 L ; hanyang-weifang:3.9 ; jinjia-power:3.9 ; jinlongteng-fujian:3.9 ; landtop-fuzhou:3.9 ; liangzi-yangzhou:3.9 ; ming	22	
+nen-dung-tich-xi-lanh	4BT39G1	cyl	gfe-power	1076	4 cyl / vertical in-line	(bản ghi mới)	aoke-yangzhou:4 ; aoke-yangzhou:4 ; aosif:4 ; bdadl-shanghai:4 ; comappower:4 ; depco-power:4 ; fukangsi-yangzhou:4 ; hanyang-weifang:4 ; jinlongteng-fujian:4 ; kanpor-fuan:4 ; kanpor-fuan:4 ; landtop	33	
+nen-dung-tich-xi-lanh	4BT39G1	disp	gfe-power	1076	3.9 L	(bản ghi mới)	aoke-yangzhou:3.9 ; aoke-yangzhou:3.9 ; aosif:3.9 ; aosif:3.9L ; bdadl-shanghai:3.92 ; depco-power:3.9 ; fukangsi-yangzhou:3.92 ; hanyang-weifang:3.9 ; jinlongteng-fujian:3.9 ; kanpor-fuan:3.9 ; kanpo	30	
+nen-dung-tich-xi-lanh	6BT59G1	cyl	gfe-power	1077	6 cyl / vertical in-line	(bản ghi mới)	aoke-yangzhou:6 ; aosif:6 ; bdadl-shanghai:6 ; comappower:6 ; depco-power:6 ; depco-power:6 ; fukangsi-yangzhou:6 ; hanyang-weifang:6 ; jinlongteng-fujian:6 ; landtop-fuzhou:6 ; longkai-power:6 in lin	28	
+nen-dung-tich-xi-lanh	6BT59G1	disp	gfe-power	1077	5.9 L	(bản ghi mới)	aoke-yangzhou:5.9 ; aosif:5.9 ; aosif:5.9L ; bdadl-shanghai:5.88 ; depco-power:5.9 ; depco-power:5.9 ; fukangsi-yangzhou:5.88 ; hanyang-weifang:5.9 ; jinlongteng-fujian:5.9 ; landtop-fuzhou:5.9 ; lian	23	
+nen-dung-tich-xi-lanh	4B39G12	cyl	gfe-power	1078	4 cyl / vertical in-line	(bản ghi mới)	aosif:4 ; genlitec:4 ; hanyang-weifang:4 ; jinlongteng-fujian:4 ; landtop-fuzhou:4 ; longkai-power:4 in line ; mpmc-powertech:4 & Inline ; mpmc-powertech:4 & Inline ; pauway-tianjin:4 ; pauway-tianjin	21	
+nen-dung-tich-xi-lanh	4B39G12	disp	gfe-power	1078	3.9 L	(bản ghi mới)	aosif:3.9 ; aosif:3.9 ; aosif:3.9L ; astra-fuan:3.9L ; comappower:3.9L ; genlitec:3.9L ; genlitec:3.9L ; hanyang-weifang:3.9 ; jinlongteng-fujian:3.9 ; landtop-fuzhou:3.9 ; mpmc-powertech:3.9 L ; mpmc	21	
+nen-dung-tich-xi-lanh	4BTA39G2	cyl	gfe-power	1079	4 cyl / vertical in-line	(bản ghi mới)	aoke-yangzhou:4 ; aoke-yangzhou:4 ; aosif:4 ; aosif:4 ; bdadl-shanghai:4 ; bdadl-shanghai:4 ; bdadl-shanghai:6 ; comappower:4 ; comappower:4 ; comappower:4 ; comappower:4 ; depco-power:4 ; depco-power	86	có NCC khác lệch
+nen-dung-tich-xi-lanh	4BTA39G2	disp	gfe-power	1079	3.9 L	(bản ghi mới)	acepow-fuan:4.92 ; aoke-yangzhou:3.9 ; aoke-yangzhou:3.9 ; aosif:3.9 ; aosif:3.9 ; aosif:3.9 ; aosif:3.9 ; aosif:3.9L ; aosif:3.9L ; bdadl-shanghai:3.92 ; bdadl-shanghai:3.92 ; bdadl-shanghai:3.92 ; c	84	có NCC khác lệch
+nen-dung-tich-xi-lanh	4BTA39G11	cyl	gfe-power	1080	4 cyl / vertical in-line	(bản ghi mới)	aosif:4 ; comappower:4 ; comappower:4 ; depco-power:4 ; depco-power:4 ; genlitec:4 ; genlitec:4 ; hanyang-weifang:4 ; jianghao-genset:4 ; jinjia-power:4 ; jinlongteng-fujian:4 ; kaihua-genset:4 in lin	44	
+nen-dung-tich-xi-lanh	4BTA39G11	disp	gfe-power	1080	3.9 L	(bản ghi mới)	aosif:3.9 ; aosif:3.9 ; aosif:3.9L ; depco-power:3.9 ; depco-power:3.9 ; genlitec:3.9L ; genlitec:3.9 L ; genlitec:3.9L ; hanyang-weifang:3.9 ; jianghao-genset:3.9 ; jinjia-power:3.9 ; jinlongteng-fuj	48	
+nen-dung-tich-xi-lanh	4BTA39G11	cyl	gfe-power	1081	4 cyl / vertical in-line	(bản ghi mới)	aosif:4 ; comappower:4 ; comappower:4 ; depco-power:4 ; depco-power:4 ; genlitec:4 ; genlitec:4 ; hanyang-weifang:4 ; jianghao-genset:4 ; jinjia-power:4 ; jinlongteng-fujian:4 ; kaihua-genset:4 in lin	44	
+nen-dung-tich-xi-lanh	4BTA39G11	disp	gfe-power	1081	3.9 L	(bản ghi mới)	aosif:3.9 ; aosif:3.9 ; aosif:3.9L ; depco-power:3.9 ; depco-power:3.9 ; genlitec:3.9L ; genlitec:3.9 L ; genlitec:3.9L ; hanyang-weifang:3.9 ; jianghao-genset:3.9 ; jinjia-power:3.9 ; jinlongteng-fuj	48	
+nen-dung-tich-xi-lanh	6BT59G1	cyl	gfe-power	1082	6 cyl / vertical in-line	(bản ghi mới)	aoke-yangzhou:6 ; aosif:6 ; bdadl-shanghai:6 ; comappower:6 ; depco-power:6 ; depco-power:6 ; fukangsi-yangzhou:6 ; hanyang-weifang:6 ; jinlongteng-fujian:6 ; landtop-fuzhou:6 ; longkai-power:6 in lin	28	
+nen-dung-tich-xi-lanh	6BT59G1	disp	gfe-power	1082	5.9 L	(bản ghi mới)	aoke-yangzhou:5.9 ; aosif:5.9 ; aosif:5.9L ; bdadl-shanghai:5.88 ; depco-power:5.9 ; depco-power:5.9 ; fukangsi-yangzhou:5.88 ; hanyang-weifang:5.9 ; jinlongteng-fujian:5.9 ; landtop-fuzhou:5.9 ; lian	23	
+nen-dung-tich-xi-lanh	6BTA59G2	cyl	gfe-power	1083	6 cyl / vertical in-line	(bản ghi mới)	aoke-yangzhou:6 ; aoke-yangzhou:6 ; aosif:6 ; aosif:6 ; bdadl-shanghai:6 ; bdadl-shanghai:6 ; comappower:6 ; comappower:6 ; depco-power:6 ; depco-power:6 ; depco-power:6 ; fdk-energy:6 ; fukangsi-yang	55	
+nen-dung-tich-xi-lanh	6BTA59G2	disp	gfe-power	1083	5.9 L	(bản ghi mới)	agestar:5.9 ; agestar:5.9 ; aoke-yangzhou:5.9 ; aoke-yangzhou:5.9 ; aosif:5.9 ; aosif:5.9 ; aosif:5.9 ; aosif:5.9L ; aosif:5.9L ; bdadl-shanghai:5.88 ; bdadl-shanghai:5.88 ; depco-power:5.9 ; depco-po	59	
+nen-dung-tich-xi-lanh	6LTAA89G3	cyl	gfe-power	1084	6 cyl / vertical in-line	(bản ghi mới)	aosif:6 ; bdadl-shanghai:6 ; bdadl-shanghai:6 ; comappower:6 ; comappower:6 ; depco-power:6 ; depco-power:6 ; depco-power:6 ; fukangsi-yangzhou:6 ; hanyang-weifang:6 ; jianghao-genset:6 ; jinjia-power	38	
+nen-dung-tich-xi-lanh	6LTAA89G3	disp	gfe-power	1084	8.9 L	(bản ghi mới)	aosif:8.9 ; aosif:8.9 ; aosif:8.9L ; bdadl-shanghai:8.9 ; bdadl-shanghai:9.9 ; depco-power:8.9 ; depco-power:8.9 ; depco-power:8.9 ; fukangsi-yangzhou:8.9 ; hanyang-weifang:8.9 ; jianghao-genset:8.9 ;	34	có NCC khác lệch
+nen-dung-tich-xi-lanh	QSZ13G10	cyl	gfe-power	1086	6 cyl / vertical in-line	(bản ghi mới)	aosif:6 ; bdadl-shanghai:6 ; comappower:6 ; genlitec:6 ; hanyang-weifang:6 ; jiuan-power:6 ; longkai-power:6 in line ; mpmc-powertech:6 & Inline ; pauway-tianjin:6 ; powerzoo:6 ; shanhua:6 ; suneco-li	16	
+nen-dung-tich-xi-lanh	QSZ13G10	disp	gfe-power	1086	13 L	(bản ghi mới)	aosif:13 ; aosif:13.0L ; bdadl-shanghai:13 ; genlitec:13L ; hanyang-weifang:13 ; mecca-power:13.0 ; mpmc-powertech:13 L ; pauway-tianjin:13L ; powerzoo:13 L ; waeta-fujian:13 ; yunding-jiangsu:13	11	
+nen-dung-tich-xi-lanh	QSK19G4	cyl	gfe-power	1087	6 cyl / vertical in-line	(bản ghi mới)	aosif:6 ; comappower:6 ; comappower:6 ; depco-power:6 ; fdk-energy:6 ; fukangsi-yangzhou:6 ; genlitec:6 ; jinjia-power:6 ; jinjia-power:6 ; longkai-power:V 12 ; mpmc-powertech:6 & Inline ; mpmc-powert	25	có NCC khác lệch
+nen-dung-tich-xi-lanh	QSK19G4	disp	gfe-power	1087	18.9 L	(bản ghi mới)	aosif:19 ; aosif:19 ; aosif:19 ; aosif:19 ; aosif:18.9L ; depco-power:18.9 ; frs-shenyang:19 ; fukangsi-yangzhou:18.9 ; genlitec:19L ; jinjia-power:19 ; jinjia-power:19 ; mpmc-powertech:18.9 L ; mpmc-	21	
+nen-dung-tich-xi-lanh	KTA38GA	cyl	gfe-power	1088	12 cyl / vertical in-line	(bản ghi mới)	bdadl-shanghai:12 ; fukangsi-yangzhou:12 ; kanpor-fuan:12 ; liangzi-yangzhou:12 L ; mingbang-mbkl:12 ; pengpai-yangzhou:12 ; pengpai-yangzhou:12 ; sunkings:12 ; xingguang-jiangsu:12 ; yanan-power:12	10	
+nen-dung-tich-xi-lanh	KTA38GA	disp	gfe-power	1088	38L	(bản ghi mới)	bdadl-shanghai:38 ; fukangsi-yangzhou:38 ; jinlongteng-fujian:37.8 ; kanpor-fuan:37.8 ; legapower:38 ; legapower:38 ; liangzi-yangzhou:38 ; mingbang-mbkl:37.8 ; pengpai-yangzhou:38 ; pengpai-yangzhou:	11	
+nen-dung-tich-xi-lanh	KTA38G2	cyl	gfe-power	1089	12 cyl / vertical in-line	(bản ghi mới)	aoke-yangzhou:12 ; aoke-yangzhou:12 ; bdadl-shanghai:12 ; bdadl-shanghai:6 ; comappower:12 ; comappower:12 ; depco-power:12 ; depco-power:12 ; fdk-energy:12 ; fukangsi-yangzhou:12 ; genlitec:V-12 ; ge	51	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA38G2	disp	gfe-power	1089	38L	(bản ghi mới)	agestar:37.8 ; agestar:37.8 ; aoke-yangzhou:37.8 ; aoke-yangzhou:37.8 ; aosif:38 ; aosif:38 ; bdadl-shanghai:38 ; bdadl-shanghai:38 ; depco-power:38 ; depco-power:38 ; frs-shenyang:38 ; fukangsi-yangz	51	
+nen-dung-tich-xi-lanh	KTA38G2B	cyl	gfe-power	1090	12 cyl / vertical in-line	(bản ghi mới)	aoke-yangzhou:12 ; aoke-yangzhou:12 ; bdadl-shanghai:12 ; bdadl-shanghai:6 ; comappower:12 ; comappower:12 ; depco-power:12 ; fdk-energy:12 ; fukangsi-yangzhou:12 ; genlitec:12-V ; hosem-power:12 Cyli	48	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA38G2B	disp	gfe-power	1090	38L	(bản ghi mới)	agestar:37.8 ; agestar:37.8 ; aoke-yangzhou:37.8 ; aoke-yangzhou:38 ; aosif:38 ; aosif:38 ; bdadl-shanghai:38 ; bdadl-shanghai:38 ; depco-power:38 ; frs-shenyang:38 ; fukangsi-yangzhou:38 ; genlitec:3	44	
+nen-dung-tich-xi-lanh	KTA50G3	cyl	gfe-power	1092	16 cyl / 60°V	(bản ghi mới)	aoke-yangzhou:16 ; aoke-yangzhou:16 ; bdadl-shanghai:16 ; bdadl-shanghai:10 ; cgm-italia:16 ; comappower:16 ; comappower:12 ; depco-power:V16 ; fdk-energy:16 ; fdk-energy:16 ; fukangsi-yangzhou:16 ; g	63	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50G3	disp	gfe-power	1092	50.3L	(bản ghi mới)	agestar:50.3 ; agestar:50.3 ; aoke-yangzhou:50.3 ; aoke-yangzhou:50.3 ; aosif:50.3 ; aosif:50.3 ; aosif:50 ; bdadl-shanghai:50 ; bdadl-shanghai:50 ; cgm-italia:50300 cc ; comappower:50.3L ; depco-powe	63	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50GS8	cyl	gfe-power	1093	16 cyl / 60°V	(bản ghi mới)	aoke-yangzhou:16 ; aoke-yangzhou:16 ; aosif:16 ; bdadl-shanghai:16 ; comappower:16 ; depco-power:V16 ; fdk-energy:16 ; fdk-energy:16 ; fukangsi-yangzhou:16 ; genlitec:16-V ; green-power-generators:16 	43	có NCC khác lệch
+nen-dung-tich-xi-lanh	KTA50GS8	disp	gfe-power	1093	50.3L	(bản ghi mới)	agestar:50.3 ; agestar:50.3 ; aoke-yangzhou:37.8 ; aoke-yangzhou:50.3 ; aosif:50.3 ; aosif:50 ; aosif:50L ; bdadl-shanghai:50 ; comappower:50.3L ; depco-power:50 ; frs-shenyang:50 ; fukangsi-yangzhou:	43	có NCC khác lệch
