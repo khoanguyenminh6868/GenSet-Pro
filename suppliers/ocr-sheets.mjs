@@ -434,6 +434,8 @@ export function judge(sheet, web, template = "keypower") {
   // phải trùng từng ký tự (chỉ bỏ dấu cách, không phân biệt hoa thường), không thì bỏ, web của chính máy bù.
   const exact = (a, b) => String(a).replace(/\s+/g, "").toUpperCase() === String(b).replace(/\s+/g, "").toUpperCase();
   for (const k of ["model", "engine"]) if (keep[k] && same(one(k), web[k]) && !exact(one(k), web[k])) no(k, `chỉ khớp web khi bỏ dấu câu ("${one(k)}" ↔ "${web[k]}"): để trống, web bù`);
+  // Mã động cơ chỉ khác hoa / thường mà mã web không có chữ thường: lưu viết hoa (lượt 5–6 giai đoạn 2: p749 "12v4000G24S", ảnh in "12V…").
+  if (keep.engine?.[0] && /[a-z]/.test(keep.engine[0]) && web.engine && !/[a-z]/.test(web.engine) && exact(keep.engine[0], web.engine)) keep.engine = [keep.engine[0].toUpperCase()];
   // Trường định danh khác web (không phải công suất): bỏ, chờ nhìn ảnh. Lượt 12/12 có ô đủ phiếu mà đọc sai ("DC09" → "DCOS",
   // "D905" → "DS05", "4Z2.3-G11" → "472.3G11"), nên không nhận chữ tờ khi web của chính máy ghi khác. Công suất khác web
   // thì giữ theo PDF (Khoa 12/12/2026) nhưng đánh dấu `eye` để nhìn ảnh xác nhận trước khi dùng.
