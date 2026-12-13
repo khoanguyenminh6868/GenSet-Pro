@@ -81,10 +81,18 @@ test("tờ long-gen / uleengen / mecca: tên tổ máy = tên in trên tờ, s�
   assert.equal(mc.model, "LR4M3L-D"); assert.equal(mc.other, "MC80");
   assert.ok(!mc.specs.some((s) => s.key === "compr")); // "17:01" không đúng dạng tỉ số nén
   const uc = recsOf("uleengen").filter((o) => o.genset === "UC100GFS");
-  assert.deepEqual(uc.map((o) => `${o.kind} ${o.model} ${o.makes.map((m) => m.name).join("")}`), ["engine 6BT5.9-G2 Cummins", "alternator 274C Stamford"]);
-  // "Stamford technology alternator …": không phải hãng Stamford, không gán hãng
+  assert.deepEqual(uc.map((o) => `${o.kind} ${o.model} ${o.makes.map((m) => m.name).join("")}`), ["engine 6BT5.9-G2 Cummins", "alternator 274C "]);
+  // "Stamford technology alternator …" (một dòng, hay "| STAMFORD" + "| TECHNOLOGY ALTERNATOR/ | 274C" hai dòng như UC100GFS):
+  // không phải hãng Stamford, không gán hãng (soát #1626, 13/12/2026)
+  assert.deepEqual(uc.find((o) => o.kind === "alternator").makes, []);
   const uy = recsOf("uleengen").find((o) => o.genset === "UY200GFS" && o.kind === "alternator");
   assert.equal(uy.model, "274K"); assert.deepEqual(uy.makes, []);
+  // Ô nén "17.5:1" của n1007 (YC6MK350L-D20) trái 16.8:1 của 5 NCC khác: bỏ theo `drop`; dòng vẫn trong rows. JE493DB-03 18.2:1 giữ.
+  const ye = recsOf("uleengen").find((o) => o.genset === "UY200GFS" && o.kind === "engine");
+  assert.equal(ye.model, "YC6MK350L-D20"); assert.ok(!ye.specs.some((s) => s.key === "compr"));
+  assert.ok(ye.lines.rows.includes("| Compression Ratio | 17.5:1"));
+  const je = recsOf("uleengen").find((o) => o.genset === "UI25GF/S" && o.kind === "engine");
+  assert.equal(je.specs.find((s) => s.key === "compr").value, "18.2:1");
 });
 
 test("tờ uleengen: công suất và hãng động cơ của tên tệp là của tờ", () => {

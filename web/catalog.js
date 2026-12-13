@@ -5026,9 +5026,15 @@
   // 6BT5.9-G2" (make, then the code: "Yuchai YC6MK350L-D20", "Perkins /1104C-44TAG2"); ALTERNATOR SPECIFICATION "| Manufacture
   // /Type | Leroy Somer TAL-A42-G" / "| 184G" / "| STAMFORD" + "| TECHNOLOGY ALTERNATOR/ | 274C": the alternator model is the
   // code of that line (or of the next line, under a make alone); a make is the alternator's only when the cell is that make alone
-  // ("Stamford technology alternator …" is a Stamford-type alternator, not a Stamford: no make). Sizes "Open frame type (L W H):" +
+  // ("Stamford technology alternator …" is a Stamford-type alternator, not a Stamford: no make; the same words over two lines,
+  // "| STAMFORD" + "| TECHNOLOGY ALTERNATOR/ | 274C" (UC100GFS), likewise no make: soát #1626, 13/12/2026). Sizes "Open frame type (L W H):" +
   // "Overall Size: 2350x950x1600mm" + "Weight: 1350 kgs" (and "Silent type …"): read only in that exact shape.
-  SHEET_FORMATS.push({ supplierId: "uleengen", format: "uleenGF", parts: true, title: /^Datasheet: U[A-Z]+\d+\S*$/, shape: { speed: /^\d{4}rpm$/ } });
+  // `drop` (điều phối 13/12/2026 theo soát #1626 mục 2a, chờ Khoa chốt; cách của #1609): n1007 UY200GFS "| Compression Ratio | 17.5:1"
+  // trái 16.8:1 của 5 NCC khác cho cùng mã YC6MK350L-D20 → nguồn mâu thuẫn, không nạp ô nén của tờ (dòng vẫn ở rows / sources) cho tới
+  // khi có tờ hãng Yuchai. JE493DB-03 18.2:1 (UI25GF/S, một nguồn, không mâu thuẫn): GIỮ.
+  SHEET_FORMATS.push({ supplierId: "uleengen", format: "uleenGF", parts: true, title: /^Datasheet: U[A-Z]+\d+\S*$/, shape: { speed: /^\d{4}rpm$/ },
+    drop: [{ genset: "UY200GFS", engine: "YC6MK350L-D20", keys: ["compr"], line: "| Compression Ratio | 17.5:1", khoa: "điều phối 13/12/2026 (soát #1626, chờ Khoa)",
+      why: "[uleengen n1007 UY200GFS] tờ ghi 17.5:1; chenxing-weifang / fdk-energy / huali-shandong / pauway-tianjin / shanhua ghi 16.8:1 cho YC6MK350L-D20: nguồn mâu thuẫn, bỏ ô nén của tờ, không ghi số thay" }] });
   SHEET_PICK.uleenGF = (lines) => {
     const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
     // (the first line as one cell or two: "| SHANDONG | ULEEN GENERATOR")
@@ -5054,7 +5060,7 @@
       const CODE_ = /^[A-Z0-9][A-Z0-9.\-]*\d[A-Z0-9.\-]*$/i, MAKE = /^(STAMFORD|Leroy Somer)$/i;
       const last = ac.cells[ac.cells.length - 1], words = last.split(/\s+/), tail = words[words.length - 1];
       const nx = L[ac.i + 1] && L[ac.i + 1].startsWith("|") ? cellsOf(L[ac.i + 1]) : [];
-      if (ac.cells.length === 2 && MAKE.test(last) && nx.length === 2 && /^TECHNOLOGY ALTERNATOR\/$/.test(nx[0]) && CODE_.test(nx[1])) { o.alt = { model: nx[1], brand: last, specs: [] }; keep(ac.i); keep(ac.i + 1); }
+      if (ac.cells.length === 2 && MAKE.test(last) && nx.length === 2 && /^TECHNOLOGY ALTERNATOR\/$/.test(nx[0]) && CODE_.test(nx[1])) { o.alt = { model: nx[1], brand: "", specs: [] }; keep(ac.i); keep(ac.i + 1); }
       else if (CODE_.test(tail) && (words.length === 1 ? ac.cells.length === 2 || ac.cells.length === 3 : MAKE.test(words.slice(0, -1).join(" ")) && ac.cells.length === 2)) {
         o.alt = { model: tail, brand: ac.cells.length === 2 && words.length > 1 ? words.slice(0, -1).join(" ") : "", specs: [] }; keep(ac.i);
       } else o.notes.push(["dòng đầu phát khác mẫu", "alternator", L[ac.i]]);
