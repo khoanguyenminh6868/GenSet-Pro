@@ -139,7 +139,9 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    it from the list (Tìm NCC and internet ones too) and the check command prints "ĐÃ BỎ N CẤU HÌNH KHÔNG ĐẠT" with the
    requirement each one failed. `unclear` / `confirm`, and a `not_met` on an `option` requirement only, stay. Never turn a
    `not_met` into `unclear` to keep a configuration: a `not_met` resting on one source or on sources that disagree is
-   already `unclear` by the rules below. Use the places freed for other candidates of catalog.md that meet those
+   already `unclear` by the rules below (the code does it for the compression ratio and, Khoa 2026-12-13, for the
+   governor: sources of the engine giving mechanical AND electronic → `unclear`; every source against the HSMT stays
+   `not_met`). Use the places freed for other candidates of catalog.md that meet those
    requirements. When the check command says "KHÔNG CÒN CẤU HÌNH NÀO ĐẠT": try the other candidates of catalog.md first
    (an engine / alternator / controller meeting exactly the requirements that failed) and run check again; when none is
    left, do step 4 (internet) for ONE configuration. Step 4 is done once: when the check command says "KỂ CẢ CẤU HÌNH ĐÃ
@@ -298,6 +300,9 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    A version the code adds only takes a free place of the 8: it never pushes out a configuration you wrote. With no place
    left, it is named on your configuration's line instead. Only suppliers inside this run's origin group count.   When the HSMT asks for a controller, a configuration with no `controller` counts as `not_met` on the controller
    (the code adds that check, Khoa 2026-11-02): give each configuration the controller its row or its supplier offers.
+   A configuration that names its controller (its model, or only its make when the source names no model) but has no
+   datasheet / source of it in the system is `unclear` on that check, not `not_met` (Khoa 2026-12-13): write the controller
+   as the source names it; only a configuration that says nothing of its controller is dropped for it.
    "Đồng bộ thương hiệu" (Khoa 2026-11-06): when input.md has that section, the HSMT wants at least N of the engine,
    alternator and controller made by the genset's own maker. The code adds that requirement and writes its check in
    every configuration from the makes (do not write it yourself; give each part's `make` when a source states it): a set
@@ -316,6 +321,10 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    equivalent. Still suggest equivalents as usual: the code labels each configuration (named model, named make,
    equivalent), puts the named one first and warns when the HSMT allows no equivalent; do not label them yourself, and do
    not write `not_met` on the make / model check of an equivalent only for being another make (leave it `unclear`).
+   An alternator model the HSMT names (code `alt_model`, e.g. "Model: TAL-A44-J"; Khoa 2026-12-13): a configuration with
+   another alternator model is `unclear` on that check, with the note that the supplier must show it is equivalent, even
+   when the HSMT writes no "hoặc tương đương" (the code turns a `not_met` there into `unclear`). The alternator's figures
+   (power, insulation...) and a make / origin the HSMT asks of the alternator are checked as before.
    A supplier whose record says `brandLicensed: true` only CARRIES the brand (a company licensed to sell it, not the maker;
    Khoa 2026-11-13, e.g. GRV Power Products for Hyundai): its configuration is still the named make / model and ranks
    as before, but the code turns the make check ("hãng sản xuất tổ máy") into `confirm` ("thương hiệu Hyundai do <pháp nhân>
