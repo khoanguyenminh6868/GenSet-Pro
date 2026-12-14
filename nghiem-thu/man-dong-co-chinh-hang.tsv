@@ -23404,10 +23404,10 @@ YC6TC900D31	YC6TC900-D31	backPress	ban-chuan			10 kPa — nguồn không ghi m�
 2110D	2110D	cyl	ban-chuan	2	ricardo-weifang			0	
 2110D	2110D	engPower	ban-chuan	18 kWm ; 24 HP	ricardo-weifang	20 kWm		1	
 2V92	2V92	bore	cu			92 × 75		1	
-2V92	2V92	disp	ban-chuan	0,997 L	cameo-power	0,996 L ; 0,997 L		2	
+2V92	2V92	disp	ban-chuan			0,997 L ; 0,996 L		3	
 2V92	2V92	cyl	ban-chuan			2		1	
 2V92	2V92	oil	cu			2.75		1	
-2V92	2V92	start	cu	Recoil/Electric ; Electric	cameo-power			0	
+2V92	2V92	start	cu			Recoil/Electric ; Electric		1	
 2V92	2V92	speed	cu			3000 3600		1	
 3Z11G41	3Z1.1-G41	bore	cu			78×78mm ; 78*78.4		2	
 3Z11G41	3Z1.1-G41	disp	ban-chuan			1,1 L		2	
@@ -24311,26 +24311,26 @@ CA4DF214DYFD10W	CA4DF2-14D-YFD10W	gov	cu			FORTRUST Electronic		1
 CA6DF21DYFD10W	CA6DF-21D-YFD10W	gov	cu			FORTRUST Electronic		1	
 CA6DF218DYFD10W	CA6DF2-18D-YFD10W	gov	cu			Mechanical		1	
 CA6DF2D16DYFD10W	CA6DF2D-16D-YFD10W	gov	cu			Mechanical		1	
-CM6D12F25030	CM6D12F.250 30	bore	cu	128X153	hanma-tech	128X153		2	
-CM6D12F25030	CM6D12F.250 30	cyl	ban-chuan	6	hanma-tech	6		2	
-CM6D12F25030	CM6D12F.250 30	emission	cu	国Ⅲ	hanma-tech	国Ⅲ		2	
-CM6D12F25030	CM6D12F.250 30	oil	cu	30	hanma-tech	30		2	
-CM6D18F29030	CM6D18F.290 30	bore	cu	118X150	hanma-tech	118X150		2	
-CM6D18F29030	CM6D18F.290 30	cyl	ban-chuan	6	hanma-tech	6		2	
-CM6D18F29030	CM6D18F.290 30	emission	cu	国Ⅲ	hanma-tech	国Ⅲ		2	
-CM6D18F29030	CM6D18F.290 30	oil	cu	34.5	hanma-tech	34.5		2	
-CM6D28F30030	CM6D28F.300 30	bore	cu	128X153	hanma-tech	128X153		2	
-CM6D28F30030	CM6D28F.300 30	cyl	ban-chuan	6	hanma-tech	6		2	
-CM6D28F30030	CM6D28F.300 30	emission	cu	国Ⅲ	hanma-tech	国Ⅲ		2	
-CM6D28F30030	CM6D28F.300 30	oil	cu	34.5	hanma-tech	34.5		2	
-CM6D28F35030	CM6D28F.350 30	bore	cu	128X153	hanma-tech	128X153		2	
-CM6D28F35030	CM6D28F.350 30	cyl	ban-chuan	6	hanma-tech	6		2	
-CM6D28F35030	CM6D28F.350 30	emission	cu	国Ⅲ	hanma-tech	国Ⅲ		2	
-CM6D28F35030	CM6D28F.350 30	oil	cu	41.6	hanma-tech	41.6		2	
-CM6D30F40830	CM6D30F.408 30	bore	cu	130X161	hanma-tech	130X161		2	
-CM6D30F40830	CM6D30F.408 30	cyl	ban-chuan	6	hanma-tech	6		2	
-CM6D30F40830	CM6D30F.408 30	emission	cu	国Ⅲ	hanma-tech	国Ⅲ		2	
-CM6D30F40830	CM6D30F.408 30	oil	cu	41	hanma-tech	41		2	
+CM6D12F25030	CM6D12F.250 30	bore	cu			128X153		3	
+CM6D12F25030	CM6D12F.250 30	cyl	ban-chuan			6		3	
+CM6D12F25030	CM6D12F.250 30	emission	cu			国Ⅲ		3	
+CM6D12F25030	CM6D12F.250 30	oil	cu			30		3	
+CM6D18F29030	CM6D18F.290 30	bore	cu			118X150		3	
+CM6D18F29030	CM6D18F.290 30	cyl	ban-chuan			6		3	
+CM6D18F29030	CM6D18F.290 30	emission	cu			国Ⅲ		3	
+CM6D18F29030	CM6D18F.290 30	oil	cu			34.5		3	
+CM6D28F30030	CM6D28F.300 30	bore	cu			128X153		3	
+CM6D28F30030	CM6D28F.300 30	cyl	ban-chuan			6		3	
+CM6D28F30030	CM6D28F.300 30	emission	cu			国Ⅲ		3	
+CM6D28F30030	CM6D28F.300 30	oil	cu			34.5		3	
+CM6D28F35030	CM6D28F.350 30	bore	cu			128X153		3	
+CM6D28F35030	CM6D28F.350 30	cyl	ban-chuan			6		3	
+CM6D28F35030	CM6D28F.350 30	emission	cu			国Ⅲ		3	
+CM6D28F35030	CM6D28F.350 30	oil	cu			41.6		3	
+CM6D30F40830	CM6D30F.408 30	bore	cu			130X161		3	
+CM6D30F40830	CM6D30F.408 30	cyl	ban-chuan			6		3	
+CM6D30F40830	CM6D30F.408 30	emission	cu			国Ⅲ		3	
+CM6D30F40830	CM6D30F.408 30	oil	cu			41		3	
 CURSOR87TE3F	CURSOR87 TE3F	disp	ban-chuan			8,7 L		1	
 CURSOR87TE3F	CURSOR87 TE3F	cyl	ban-chuan			6		1	
 CURSOR87TE3F	CURSOR87 TE3F	engPower	ban-chuan			230 kWm		1	
@@ -27418,8 +27418,8 @@ CATC9	CAT C9	disp	ban-chuan			8,8 L		1
 CATC9	CAT C9	cyl	ban-chuan			6		1	
 CATC9	CAT C9	coolant	cu			36		1	
 CATC9	CAT C9	oil	cu			39		1	
-CP195FE	CP195FE	disp	ban-chuan	0,531 L	cameo-power			0	
-CP195FE	CP195FE	start	cu	Recoil/Electric ; Electric Start with battery	cameo-power			0	
+CP195FE	CP195FE	disp	ban-chuan			0,531 L		1	
+CP195FE	CP195FE	start	cu			Recoil/Electric ; Electric Start with battery		1	
 D2676	D2676	disp	ban-chuan	12,4 L	man-engines			0	
 D2676	D2676	cyl	ban-chuan	6	man-engines			0	
 KG1100F	KG1100F	disp	ban-chuan			0,66 L		1	
@@ -27496,10 +27496,10 @@ CATC7.1	CAT C7.1	disp	ban-chuan			7 L		1
 CATC7.1	CAT C7.1	cyl	ban-chuan			6		1	
 CATC7.1	CAT C7.1	coolant	cu			21 ; 27		1	
 CATC7.1	CAT C7.1	oil	cu			16.5		1	
-CP188FE	CP188FE	disp	ban-chuan	0,456 L	cameo-power			0	
-CP188FE	CP188FE	start	cu	Recoil/Electric ; Electric Start with battery	cameo-power			0	
-CP192FE	CP192FE	disp	ban-chuan	0,499 L	cameo-power			0	
-CP192FE	CP192FE	start	cu	Recoil/Electric ; Electric Start with battery	cameo-power			0	
+CP188FE	CP188FE	disp	ban-chuan			0,456 L		1	
+CP188FE	CP188FE	start	cu			Recoil/Electric ; Electric Start with battery		1	
+CP192FE	CP192FE	disp	ban-chuan			0,499 L		1	
+CP192FE	CP192FE	start	cu			Recoil/Electric ; Electric Start with battery		1	
 CRX1000	CRX1000	bore	cu			90 mm x 78.5 mm		1	
 CRX1000	CRX1000	disp	ban-chuan			0,999 L		1	
 CRX1000	CRX1000	cyl	ban-chuan			2		1	
@@ -28097,12 +28097,12 @@ CHD620L6	CHD620L6	engPower	ban-chuan			650 kWm ; 690 kWm ; 871 HP ; 925 HP		1
 CHD622V16	CHD622V16	engPower	ban-chuan			2240 kWm ; 2320 kWm ; 3002 HP ; 3109 HP		1	
 CHD622V20	CHD622V20	engPower	ban-chuan			2700 kWm ; 2800 kWm ; 3618 HP ; 3752 HP		1	
 CHD622V20CR	CHD622V20CR	engPower	ban-chuan			3000 kWm ; 3200 kWm ; 4020 HP ; 4200 HP		1	
-CP1103FE	CP1103FE	bore	cu	103*88	cameo-power			0	
-CP1103FE	CP1103FE	disp	ban-chuan	0,733 L	cameo-power			0	
-CP1103FE	CP1103FE	compr	ban-chuan	20 : 1	cameo-power			0	
-CP1103FE	CP1103FE	start	cu	Electric Start with battery ; Electric start	cameo-power			0	
-CP1103FE	CP1103FE	speed	cu	3000/3600	cameo-power			0	
-CP188F	CP188F	disp	ban-chuan	0,456 L	cameo-power			0	
+CP1103FE	CP1103FE	bore	cu			103*88		1	
+CP1103FE	CP1103FE	disp	ban-chuan			0,733 L		1	
+CP1103FE	CP1103FE	compr	ban-chuan			20 : 1		1	
+CP1103FE	CP1103FE	start	cu			Electric Start with battery ; Electric start		1	
+CP1103FE	CP1103FE	speed	cu			3000/3600		1	
+CP188F	CP188F	disp	ban-chuan			0,456 L		1	
 D1105E4BG1SAE2	D1105-E4BG1-SAE-2	bore	cu			78 x 78.4 mm		1	
 D1105E4BG1SAE2	D1105-E4BG1-SAE-2	disp	ban-chuan			1,123 L		1	
 D1105E4BG1SAE2	D1105-E4BG1-SAE-2	cyl	ban-chuan			3		1	
@@ -29277,14 +29277,14 @@ ZS195M	ZS195M	speed	ban-chuan			2000 rpm		1
 2206CE14TAG3	2206C-E14TAG3	cyl	ban-chuan			6		1	
 2506AE13TAG6	2506A-E13TAG6	disp	ban-chuan			12,5 L		1	
 2506AE13TAG6	2506A-E13TAG6	cyl	ban-chuan			6 ; bố trí thẳng hàng		1	
-292FE	292FE	disp	ban-chuan	0,997 L	cameo-power			0	
-292FE	292FE	compr	ban-chuan	20 : 1	cameo-power			0	
-292FE	292FE	start	cu	Electric start	cameo-power			0	
-292FE	292FE	speed	cu	3000/3600	cameo-power			0	
-294FE	294FE	disp	ban-chuan	1,069 L	cameo-power			0	
-294FE	294FE	compr	ban-chuan	20 : 1	cameo-power			0	
-294FE	294FE	start	cu	Electric start	cameo-power			0	
-294FE	294FE	speed	cu	3000/3600	cameo-power			0	
+292FE	292FE	disp	ban-chuan			0,997 L		1	
+292FE	292FE	compr	ban-chuan			20 : 1		1	
+292FE	292FE	start	cu			Electric start		1	
+292FE	292FE	speed	cu			3000/3600		1	
+294FE	294FE	disp	ban-chuan			1,069 L		1	
+294FE	294FE	compr	ban-chuan			20 : 1		1	
+294FE	294FE	start	cu			Electric start		1	
+294FE	294FE	speed	cu			3000/3600		1	
 295D	295D	bore	cu	95*115	ricardo-weifang			0	
 295D	295D	cyl	ban-chuan	2	ricardo-weifang			0	
 295D	295D	engPower	ban-chuan	13,5 kWm ; 18,4 HP	ricardo-weifang			0	
@@ -29300,18 +29300,18 @@ ZS195M	ZS195M	speed	ban-chuan			2000 rpm		1
 2V100	2V100	oil	cu			4		1	
 2V100	2V100	speed	cu			3000 3600		1	
 2V80FD	2V80FD	disp	ban-chuan			0,764 L		1	
-2V88B	2V88B	disp	ban-chuan	0,87 L	cameo-power			0	
-2V88B	2V88B	compr	ban-chuan	20 : 1	cameo-power			0	
-2V88B	2V88B	start	cu	Electric start	cameo-power			0	
-2V88B	2V88B	speed	cu	3000/3600	cameo-power			0	
+2V88B	2V88B	disp	ban-chuan			0,87 L		1	
+2V88B	2V88B	compr	ban-chuan			20 : 1		1	
+2V88B	2V88B	start	cu			Electric start		1	
+2V88B	2V88B	speed	cu			3000/3600		1	
 2V92F	2V92F	disp	ban-chuan			0,93 L		1	
 2V92F	2V92F	engPower	ban-chuan			14 kWm		1	
 2V92F	2V92F	speed	ban-chuan			3000 rpm		1	
 2V95F	2V95F	disp	ban-chuan			1,247 L		1	
-2V98FE	2V98FE	disp	ban-chuan	1,326 L	cameo-power			0	
-2V98FE	2V98FE	compr	ban-chuan	20 : 1	cameo-power			0	
-2V98FE	2V98FE	start	cu	Electric start	cameo-power			0	
-2V98FE	2V98FE	speed	cu	3000/3600	cameo-power			0	
+2V98FE	2V98FE	disp	ban-chuan			1,326 L		1	
+2V98FE	2V98FE	compr	ban-chuan			20 : 1		1	
+2V98FE	2V98FE	start	cu			Electric start		1	
+2V98FE	2V98FE	speed	cu			3000/3600		1	
 3029HFG80	3029HFG80	disp	ban-chuan			2,9 L		1	
 3029HFG80	3029HFG80	cyl	ban-chuan			3		1	
 3029HFG80	3029HFG80	engPower	ban-chuan			36,5 kWm ; 39,4 kWm		1	
@@ -30285,21 +30285,21 @@ COMLER6G373	COMLER6G37.3	speed	ban-chuan			1500 rpm		1
 COMLER6G38	COMLER6G38	speed	ban-chuan			1500 rpm		1	
 COMLER6G39D	COMLER6G39D	speed	ban-chuan			1500 rpm		1	
 COMLERG311D	COMLERG311D	speed	ban-chuan			1500 rpm		1	
-CP1105FE	CP1105FE	disp	ban-chuan	0,762 L	cameo-power			0	
-CP1105FE	CP1105FE	start	cu	Electric	cameo-power			0	
-CP190F	CP190F	disp	ban-chuan	0,42 L	cameo-power			0	
-CP190F	CP190F	oil	cu	1.1	cameo-power			0	
-CP190F	CP190F	start	cu	Electric	cameo-power			0	
-CP192F	CP192F	disp	ban-chuan	0,499 L	cameo-power			0	
-CP195F	CP195F	disp	ban-chuan	0,531 L	cameo-power			0	
-CP198FE	CP198FE	disp	ban-chuan	0,633 L	cameo-power			0	
-CP198FE	CP198FE	start	cu	Electric	cameo-power			0	
-CP460	CP460	disp	ban-chuan	0,46 L	cameo-power			0	
-CP460	CP460	oil	cu	1.1	cameo-power			0	
-CP460	CP460	start	cu	Electric	cameo-power			0	
-CP690	CP690	disp	ban-chuan	0,69 L	cameo-power			0	
-CP690	CP690	oil	cu	1.65	cameo-power			0	
-CP690	CP690	start	cu	Electric	cameo-power			0	
+CP1105FE	CP1105FE	disp	ban-chuan			0,762 L		1	
+CP1105FE	CP1105FE	start	cu			Electric		1	
+CP190F	CP190F	disp	ban-chuan			0,42 L		1	
+CP190F	CP190F	oil	cu			1.1		1	
+CP190F	CP190F	start	cu			Electric		1	
+CP192F	CP192F	disp	ban-chuan			0,499 L		1	
+CP195F	CP195F	disp	ban-chuan			0,531 L		1	
+CP198FE	CP198FE	disp	ban-chuan			0,633 L		1	
+CP198FE	CP198FE	start	cu			Electric		1	
+CP460	CP460	disp	ban-chuan			0,46 L		1	
+CP460	CP460	oil	cu			1.1		1	
+CP460	CP460	start	cu			Electric		1	
+CP690	CP690	disp	ban-chuan			0,69 L		1	
+CP690	CP690	oil	cu			1.65		1	
+CP690	CP690	start	cu			Electric		1	
 CURSOR13TE1F	CURSOR13TE1F	disp	ban-chuan			12,88 L		1	
 CURSOR13TE1F	CURSOR13TE1F	cyl	ban-chuan			6		1	
 CURSOR13TE1F	CURSOR13TE1F	engPower	ban-chuan			296 kWm		1	
