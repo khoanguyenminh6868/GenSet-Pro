@@ -42,6 +42,17 @@ cụ thể; mọi điều dưới đây luôn có hiệu lực, brief nói khác
 - Thứ chưa có (màn hình, API, bảng, quy trình) thì nói rõ là phải làm mới, không viết như đã có.
 - Đọc `CLAUDE.md`, `suppliers/CLAUDE.md`, `web/CLAUDE.md` trước khi sửa. Bẫy mới phát hiện ghi vào tệp CLAUDE.md của thư mục đó.
 
+## Phiên soát độc lập (Khoa duyệt cách soát này 14/12/2026)
+- LUÔN tự làm: so MỌI giá trị mới với chữ nguồn bằng script tự viết (không dùng script của tác giả); so trước ↔ sau theo nội
+  dung để bắt dữ liệu mất / đổi ngoài ý muốn.
+- Test tự động: KHÔNG chạy lại phép kiểm nào CI đã chạy và xanh trên ĐÚNG SHA đầu nhánh. Job `skipped` hay không có trong danh
+  sách check là CHƯA chạy. Phép kiểm CI không chạy (vd. `tab-to-may-so`) thì chạy một lần; `quality --check` chỉ chặn PR sửa bộ
+  đọc, PR dữ liệu thì đọc cảnh báo trong log CI.
+- Top 30: đo lại KHI PR đụng cách chọn máy (`candidates`, `modelFacts`, `ctl-req`, `config-bot.mjs`…) HOẶC số đo của tác giả
+  đã cũ (PR đổi mã / dữ liệu sau khi đo, hay main vừa nhận PR đụng cách chọn máy). Còn lại: dùng TSV của tác giả, tự đếm và xem
+  HẾT mọi dòng vào / ra, đối chiếu với dữ liệu đổi; dòng nào không giải thích được thì đo lại.
+- Báo cáo ghi rõ SHA đã soát, phép nào lấy từ CI (link lượt chạy), phép nào lấy từ tác giả, phép nào tự chạy.
+
 ## Báo cáo và trạng thái
 - Báo cáo ghi ở `nghiem-thu/<tên>.md` trên nhánh `dieu-phoi` (commit + push nhánh đó). 30 DÒNG ĐẦU là tóm tắt cố định: kết
   luận, số liệu chính, PR, câu cần Khoa quyết kèm đề xuất. Chi tiết ở phần sau; danh sách dài để ở tệp `.tsv` cùng tên.
