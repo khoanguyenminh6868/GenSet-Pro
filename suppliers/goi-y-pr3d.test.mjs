@@ -22,7 +22,9 @@ test("PR 3d: altFillOf — dòng không ghi đầu phát nhận danh sách đầ
   assert.equal(typeof B.altFillOf, "function", "chưa có altFillOf");
   const top = [row("a", 1, "E1", null), row("b", 2, "E2", "OWN1"), row("c", 3, "E3", "OWN2"), row("d", 4, "E4", "LOW1")];
   const f = B.altFillOf({ top, rows: top, need: NEED, makerList: [MAKER], RT });
-  assert.deepEqual(f.targets, [{ rank: 1, supplierId: "a", n: 1, genset: "G-a1", engine: "E1" }]);
+  // ghep-dau-phat-theo-dong: mỗi dòng mang mức kVA của nó và danh sách riêng (dòng mẫu không ghi công suất → mức HSMT).
+  assert.deepEqual(f.targets.map(({ rank, supplierId, n, genset, engine, need }) => ({ rank, supplierId, n, genset, engine, need })), [{ rank: 1, supplierId: "a", n: 1, genset: "G-a1", engine: "E1", need: 80 }]);
+  assert.deepEqual(f.targets[0].cands, f.cands.map((c) => c.model));
   // LOW1 (tờ hãng 50 < 80) không vào; OWN2 (90) trước OWN1 (120); tờ hãng sau cùng.
   assert.deepEqual(f.cands.map((c) => c.model), ["OWN2", "OWN1", "TAL 044 B"]);
   assert.deepEqual(f.cands[0].src, { kind: "catalog", supplierId: "c", n: 3, line: "| G | E3 | OWN2 |" });
@@ -37,9 +39,12 @@ test("PR 3d: altFillOf — dòng không ghi đầu phát nhận danh sách đầ
   assert.deepEqual(B.altFillOf({ top: four, rows: four, need: NEED, makerList: [MAKER], RT: RT4 }).cands.map((c) => c.model), ["OWN2", "OWN3", "TAL 044 B"]);
   // Không có tờ hãng: cả 3 chỗ cho NCC chào.
   assert.deepEqual(B.altFillOf({ top: four, rows: four, need: NEED, makerList: [], RT: RT4 }).cands.map((c) => c.model), ["OWN2", "OWN3", "OWN1"]);
-  assert.match(B.altFillMd(g), /tối đa 2, ít nhất một chỗ cho datasheet hãng khi có \(có 3, bỏ 1\)/);
-  // Không có dòng nào không ghi đầu phát → null (catalog.md không thêm mục).
-  assert.equal(B.altFillOf({ top: top.slice(1), rows: top, need: NEED, makerList: [MAKER], RT }), null);
+  assert.match(B.altFillMd(g), /tối đa 2 mỗi dòng, ít nhất một chỗ cho datasheet hãng khi có \(có 3, bỏ 1\)/);
+  // Không có dòng nào không ghi đầu phát (cả ngoài 30 dòng) → null (catalog.md không thêm mục). ghep-dau-phat-theo-dong: dòng ngoài
+  // 30 dòng thiếu đầu phát → không target nhưng có danh sách chung.
+  assert.equal(B.altFillOf({ top: top.slice(1), rows: top.slice(1), need: NEED, makerList: [MAKER], RT }), null);
+  const out = B.altFillOf({ top: top.slice(1), rows: top, need: NEED, makerList: [MAKER], RT });
+  assert.deepEqual(out.targets, []); assert.deepEqual(out.general, ["OWN2", "OWN1", "TAL 044 B"]);
 });
 
 test("PR 3d: altFillOf — hãng / xuất xứ HSMT đòi, 1 pha, không đọc được mức → bỏ / để trống kèm lý do", () => {
@@ -119,7 +124,7 @@ test("PR 3d: altFillMd — mục catalog.md có dòng không ghi đầu phát, j
   const top = [row("a", 1, "E1", null), row("b", 2, "E2", "OWN1")];
   const md = B.altFillMd(B.altFillOf({ top, rows: top, need: NEED, makerList: [MAKER], RT }));
   assert.match(md, /^## Đầu phát ghép cho dòng NCC không ghi đầu phát .* — 2 ứng viên/);
-  assert.match(md, /Dòng ứng viên không ghi đầu phát: #1 G-a1 \/ E1 \(a \[1\]\)\./);
+  assert.match(md, /- #1 G-a1 \/ E1 \(a \[1\]\) — cần ≥ 80 kVA \(dòng không ghi công suất, theo mức HSMT\): Đ1 OWN1, Đ2 TAL 044 B/);
   assert.match(md, /### Đ1: OWN1 \(Stamford\)/);
   assert.match(md, /"src":\{"kind":"catalog","supplierId":"b","n":2/);
   const none = B.altFillMd(B.altFillOf({ top, rows: top, need: { ...NEED, makes: ["Mecc Alte"] }, makerList: [], RT }));
