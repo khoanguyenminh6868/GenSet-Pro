@@ -48,6 +48,24 @@ test("LCD / màn hình: LCD as a word", () => {
   for (const line of ["SOLCDATA table", "ALCDE"]) assert.ok(!en.test(line), line);
 });
 
+// comap-tach-doi (manual-comap.md "Bộ đọc chưa nhận" mục 3, 4): chữ ComAp mà bộ đọc chưa nhận; chữ mới không bắt dòng không nói chức năng.
+test("ComAp: chữ ComAp của từng chức năng, và chữ gần giống không bắt", () => {
+  const yes = { "ngắn mạch": ["Ishort", "Generator short current protection"], "nhiệt độ nước": ["Water temp"], "nhật ký": ["Detailed history log with up to 350 records", "Event-based and fully configurable history for fast and easy", "Event driven History up to 4 000 records"],
+    "giờ chạy": ["Run hours", "Engine run-hours counter"], "dòng điện": ["| 3 ph Gen current | 5 A"], "RS485": ["RS 485", "RS-485"], "RS232": ["RS 232"], "màn hình LCD": ["| Type | Build-in monochromatic 3.2\"", "Build-in colour TFT 5\""],
+    "chế độ hoạt động": ["OFF-MAN-AUT", "MAN / AUTO"], "sạc": ["ChrgAlternFail"] };
+  for (const [vi, lines] of Object.entries(yes)) for (const l of lines) assert.ok(wordOf(vi)[1].test(l), `${vi}: ${l}`);
+  const no = { "nhật ký": ["Version history", "| History |"], "màn hình LCD": ["| InteliVision | 5.2 | 5\" TFT external display with 800x480 px resolution.", "| StarterKit | 5.2 colour display.", "12.1\" Color Display Unit"],
+    "chế độ hoạt động": ["MANAGEMENT AUTOMATIC"], "sạc": ["Charging current 5 A"] };
+  for (const [vi, lines] of Object.entries(no)) for (const l of lines) assert.ok(!wordOf(vi)[1].test(l), `${vi}: ${l}`);
+});
+
+test("ctlLineFor: dòng phủ định không là dòng của chức năng", async () => {
+  const { ctlLineFor } = await import("./config-bot.mjs");
+  const list = [{ line: "| RS232 | not supported" }, { line: "| RS232 | Direct / Modbus" }];
+  assert.equal(ctlLineFor(list, [wordOf("RS232")[1]]).line, "| RS232 | Direct / Modbus");
+  assert.equal(ctlLineFor([{ line: "RS232 interface is unsupported" }], [wordOf("RS232")[1]]), null);
+});
+
 test("the Vietnamese side of the six branches reads an HSMT sentence", () => {
   assert.ok(wordOf("Hiển thị điện áp máy phát"));
   assert.ok(wordOf("Đo dòng điện ba pha"));

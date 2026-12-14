@@ -43,3 +43,29 @@ test.describe("bộ điều khiển: tra đời ở màn Danh mục", () => {
     await expect(d2.locator("details.ctlfold").nth(1)).toContainText("RS485");
   });
 });
+
+// comap-tach-doi (Khoa duyệt 14/12/2026): AMF25 không ghi đời là một trong ba đời ComAp khác chức năng; chỉ một đời có số vẫn liệt kê
+// (không hiện số như của model), ô tóm tắt không chọn đời. "InteliGen NTC" trơn: hai bản GC / BaseBox, liệt kê.
+const COMAP = { controller: [
+  row("INTELILITE4AMF25", { usb: [it(true)], rs485: [it(true)] }),
+  row("INTELIGENNTCGC", { usb: [it(true)] }),
+  row("INTELIGENNTCBASEBOX", { rs485: [it(true)] }),
+] };
+test.describe("bộ điều khiển ComAp: không chọn đời", () => {
+  test.use({ patch: { specstd: COMAP } });
+  test("AMF25: liệt kê đời có datasheet kèm câu ba đời", async ({ page }) => {
+    test.setTimeout(120000);
+    await page.goto("/#bo-dieu-khien");
+    await ready(page);
+    const cell = page.locator('#catBody tr[data-catitem="AMF25"] td').nth(3);
+    if (await cell.count()) await expect(cell).not.toContainText("Cổng giao tiếp");
+    await page.locator('#catBody [data-catitem="AMF25"]').first().click();
+    const dd = detail(page);
+    await expect(dd).toContainText("ComAp có 3 đời AMF25 khác chức năng (InteliLite AMF25 (SW 1.9, không có số 4); InteliLite 4 AMF25; InteliLite NT AMF25)");
+    await expect(dd).toContainText("không lấy số của đời khác");
+    await expect(dd.locator("details.ctlfold > summary")).toHaveText([/Số của datasheet INTELILITE4AMF25/]);
+    await expect(dd.locator("details.ctlfold[open]")).toHaveCount(0);
+    if (process.env.SHOT_DIR) await page.screenshot({ path: `${process.env.SHOT_DIR}/danh-muc-amf25.png`, fullPage: false });
+    // "InteliGen NTC" trơn (hai bản GC / BaseBox): danh mục của fixture không có mục này; ctlDocsOf kiểm ở suppliers/comap-keys.test.mjs.
+  });
+});
