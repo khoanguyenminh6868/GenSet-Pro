@@ -300,59 +300,6 @@
   ]
  },
  {
-  "n": 120,
-  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=aa5ea8c4b0dc46c3a2b9cbaa3d3436b2&columnId=b0d13137068d4ad183827e27233392e5",
-  "title": "200 kVA-275 kVA Standard Land-based Generator Set Series-Weichai Power official website",
-  "header": [
-   "| Genset Model | Rated speed (rpm) | Standby Power (kVA/kW) | Prime Power (kVA/kW) | Baudouin Engine Model | Cylinders | Bore × Stroke (mm) | Governing System | Emission standard"
-  ],
-  "rows": [
-   "| WPG220L8 | 1500 | 220/176 | 200/160 | 6M12G4D3/5 | 6 | 108×136 | Electronic control | Stage IIIA",
-   "| WPG250L8 | 1500 | 250/200 | 225/180 | 6M12G6D3/5 | 6 | 108×136 | Electronic control | Stage IIIA",
-   "| WPG275L8 | 1500 | 275/220 | 250/200 | 6M12G8D3/5 | 6 | 108×136 | Electronic control | Stage IIIA"
-  ]
- },
- {
-  "n": 121,
-  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=20dd39b3911943e1b3af6bac122661f6&columnId=b0d13137068d4ad183827e27233392e5",
-  "title": "125 kVA-165 kVA Standard Land-based Generator Set Series-Weichai Power official website",
-  "header": [
-   "| Genset Model | Rated speed (rpm) | Standby Power (kVA/kW) | Prime Power (kVA/kW) | Baudouin Engine Model | Cylinders | Bore × Stroke (mm) | Governing System | Emission standard"
-  ],
-  "rows": [
-   "| WPG138L1 | 1500 | 138/110 | 125/100 | 4M12G2D3/5 | 4 | 108×125 | Electronic control | Stage III",
-   "| WPG165L1 | 1500 | 165/132 | 150/120 | 4M12G4D3/5 | 4 | 108×125 | Electronic control | Stage III"
-  ]
- },
- {
-  "n": 122,
-  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=91a5e5bab9244eef852771be075b95fa&columnId=b0d13137068d4ad183827e27233392e5",
-  "title": "63 kVA-110 kVA Standard Land-based Generator Set Series-Weichai Power official website",
-  "header": [
-   "| Genset Model | Rated speed (rpm) | Standby Power (kVA/kW) | Prime Power (kVA/kW) | Baudouin Engine Model | Cylinders | Bore × Stroke (mm) | Governing System | Emission standard"
-  ],
-  "rows": [
-   "| WPG70L1 | 1500 | 70/55 | 63/50 | 4M10G2D3/5 | 4 | 105×118 | Electronic control | Stage IIIA",
-   "| WPG88L1 | 1500 | 88/70 | 80/64 | 4M10G4D3/5 | 4 | 105×118 | Electronic control | Stage IIIA",
-   "| WPG110L1 | 1500 | 110/88 | 100/80 | 4M10G6D3/5 | 4 | 105×118 | Electronic control | Stage IIIA"
-  ]
- },
- {
-  "n": 123,
-  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=9dc36179d2b442fb972764db7e66ba15&columnId=b0d13137068d4ad183827e27233392e5",
-  "title": "15 kVA-41 kVA Standard Land-based Generator Set Series-Weichai Power official website",
-  "header": [
-   "| Genset Model | Rated speed (rpm) | Standby Power (kVA/kW) | Prime Power (kVA/kW) | Baudouin Engine Model | Cylinders | Bore × Stroke (mm) | Governing System | Emission standard"
-  ],
-  "rows": [
-   "| WPG17L1 | 1500 | 17/14 | 15/12 | 4M08G2D3/5 | 4 | 98×105 | Electronic control | Stage IIIA",
-   "| WPG22L1 | 1500 | 22/18 | 20/16 | 4M08G4D3/5 | 4 | 98×105 | Electronic control | Stage IIIA",
-   "| WPG28L1 | 1500 | 28/22 | 25/20 | 4M08G6D3/5 | 4 | 98×105 | Electronic control | Stage IIIA",
-   "| WPG33L1 | 1500 | 33/26 | 30/24 | 4M08G8D3/5 | 4 | 98×105 | Electronic control | Stage IIIA",
-   "| WPG41L1 | 1500 | 41/33 | 38/30 | 4M08G10D3/5 | 4 | 98×105 | Electronic control | Stage IIIA"
-  ]
- },
- {
   "n": 124,
   "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=05593d57f3134537b2d395bca30cea09&columnId=b0d13137068d4ad183827e27233392e5",
   "title": "400 kVA – 550 kVA Standard Land-based Generator Set Series-Weichai Power official website",
@@ -501,6 +448,544 @@
    "| WPG600*76 | 1800 | 750/600 | 681/545 | 6M31G600/6 | 6 | 149×177 | Electronic control | Non-Road Emission Exempt",
    "| WPG660*76 | 1800 | 825/660 | 750/600 | 6M31G660/6 | 6 | 149×177 | Electronic control | Non-Road Emission Exempt",
    "| WPG800*76 | 1800 | 1000/800 | / | 6M31G800/6^ | 6 | 149×177 | Electronic control | Non-Road Emission Exempt"
+  ]
+ },
+ {
+  "n": 142,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=468b1632dfd04c6d9309b67f698fea1a&columnId=225fa9b2857b4f0cb27d5a67801ccbb5",
+  "title": "4M06 Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Technical route"
+  ],
+  "rows": [
+   "| 4M06G20/5 | 2.3 | 2 | 18/1500 | 20/1500 | 12 | 14 | Electronic Speed Regulation",
+   "| 4M06G25/5 | 2.3 | 2 | 23/1500 | 25/1500 | 16 | 18 | Electronic Speed Regulation",
+   "| 4M06G35/5 | 2.3 | 2 | 30/1500 | 33/1500 | 24 | 26 | Electronic Speed Regulation",
+   "| 4M06G44/5 | 2.3 | 2 | 36/1500 | 40/1500 | 30 | 33 | Electronic Speed Regulation",
+   "| 4M06G50/5 | 2.3 | 2 | 44/1500 | 48/1500 | 36 | 40 | Electronic Speed Regulation",
+   "| 4M06G55/5 | 2.3 | 2 | 48/1500 | 53/1500 | 40 | 44 | Electronically controlled high-pressure common rail",
+   "| 4M06G20/6 | 2.3 | 2 | 23/1800 | 25/1800 | 18 | 20 | Electronic Speed Regulation",
+   "| 4M06G25/6 | 2.3 | 2 | 27/1800 | 30/1800 | 20 | 24 | Electronic Speed Regulation",
+   "| 4M06G33/6 | 2.3 | 2 | 37/1800 | 41/1800 | 30 | 33 | Electronic Speed Regulation",
+   "| 4M06G41/6 | 2.3 | 2 | 43/1800 | 47/1800 | 35 | 40 | Electronic Speed Regulation",
+   "| 4M06G50/6 | 2.3 | 2 | 53/1800 | 58/1800 | 40 | 50 | Electronic Speed Regulation",
+   "| 4M06G55/6 | 2.3 | 2 | 58/1800 | 63/1800 | 50 | 55 | Electronically controlled high-pressure common rail"
+  ]
+ },
+ {
+  "n": 143,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=ba50de106c5448b8ad0ace98d7357fb8&columnId=25f67092ea4f42bf8f8360824b4b4022",
+  "title": "6M33 Series Industrial Engine-Weichai Power official website",
+  "header": [
+   "| Model | Displacement (L) | Rated power/speed (kW/rpm) | Peak torque/speed (N·m/rpm) | Governing System | Emission standard"
+  ],
+  "rows": [
+   "| 6M33V1D0 | 19.6 | 565/1800 | 3200/1300-1700 | Mechanical governor | Zero emission",
+   "| 6M33V2D0 | 19.6 | 565/1900 | 3400/1300-1600 | Electronic control | Zero emission",
+   "| 6M33V2D0 | 19.6 | 565/1900 | 3418/1500 | Electronic control | Zero emission",
+   "| 6M33V4D0 | 19.6 | 670/1900 | 3920/1300 | Electronic control | Zero emission"
+  ]
+ },
+ {
+  "n": 145,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=f59b5b3a85164363a317c20905497e69&columnId=225fa9b2857b4f0cb27d5a67801ccbb5",
+  "title": "4M08 Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Technical route"
+  ],
+  "rows": [
+   "| 4M08G2D3/5 | 3.17 | 2 | 18/1500 | 20/1500 | 14 | 16 | Electronically controlled high-pressure common rail",
+   "| 4M08G4D3/5 | 3.17 | 2 | 25/1500 | 27.5/1500 | 16 | 18 | Electronically controlled high-pressure common rail",
+   "| 4M08G8D3/5 | 3.17 | 2 | 33/1500 | 36/1500 | 24 | 30 | Electronically controlled high-pressure common rail",
+   "| 4M08G10D3/5 | 3.17 | 2 | 36.8/1500 | 44/1500 | 30 | 36 | Electronically controlled high-pressure common rail"
+  ]
+ },
+ {
+  "n": 145,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=f59b5b3a85164363a317c20905497e69&columnId=225fa9b2857b4f0cb27d5a67801ccbb5",
+  "title": "4M08 Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Technical route"
+  ],
+  "rows": [
+   "| 4M08G1D4/5 | 3.17 | 2 | 18/1500 | 20/1500 | 14 | 16 | Electronically controlled high-pressure common rail",
+   "| 4M08G3D4/5 | 3.17 | 2 | 25/1500 | 27.5/1500 | 16 | 18 | Electronically controlled high-pressure common rail",
+   "| 4M08G5D4/5 | 3.17 | 2 | 30/1500 | 33/1500 | 20 | 24 | Electronically controlled high-pressure common rail",
+   "| 4M08G7D4/5 | 3.17 | 2 | 33/1500 | 36/1500 | 24 | 30 | Electronically controlled high-pressure common rail",
+   "| 4M08G9D4/5 | 3.17 | 2 | 36.8/1500 | 44/1500 | 30 | 36 | Electronically controlled high-pressure common rail"
+  ]
+ },
+ {
+  "n": 145,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=f59b5b3a85164363a317c20905497e69&columnId=225fa9b2857b4f0cb27d5a67801ccbb5",
+  "title": "4M08 Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Technical route"
+  ],
+  "rows": [
+   "| 4M08G2D3/5 | 3.17 | 2 | 18/1500 | 20/1500 | 14 | 16 | Electronically controlled high-pressure common rail",
+   "| 4M08G4D3/5 | 3.17 | 2 | 25/1500 | 27.5/1500 | 16 | 18 | Electronically controlled high-pressure common rail",
+   "| 4M08G8D3/5 | 3.17 | 2 | 33/1500 | 36/1500 | 24 | 30 | Electronically controlled high-pressure common rail",
+   "| 4M08G10D3/5 | 3.17 | 2 | 36.8/1500 | 44/1500 | 30 | 36 | Electronically controlled high-pressure common rail",
+   "| 4M08G2D3/6 | 3.17 | 2 | 21/1800 | 23/1800 | 14 | 16 | Electronically controlled high-pressure common rail",
+   "| 4M08G4D3/6 | 3.17 | 2 | 30/1800 | 33/1800 | 20 | 24 | Electronically controlled high-pressure common rail",
+   "| 4M08G6D3/6 | 3.17 | 2 | 36.9/1800 | 41/1800 | 30 | 33 | Electronically controlled high-pressure common rail"
+  ]
+ },
+ {
+  "n": 146,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=edf6a968f56947b583bb7fb4ff0bf655&columnId=25f67092ea4f42bf8f8360824b4b4022",
+  "title": "6M21 Series Industrial Engine-Weichai Power official website",
+  "header": [
+   "| Model | Displacement (L) | Rated power/speed (kW/rpm) | Peak torque/speed (N·m/rpm) | Governing System | Emission standard"
+  ],
+  "rows": [
+   "| 6M21V4D0 | 12.54 | 350/1800 | 2154/1500 | Mechanical governor | Zero emission",
+   "| 6M21V2D0 | 12.54 | 370/2200 | 2000/1400-1600 | Mechanical governor | Zero emission",
+   "| 6M21V6D0 | 12.54 | 405/2200 | 2203/1400 | Electronic control | Zero emission"
+  ]
+ },
+ {
+  "n": 149,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=ae289f2b305c40a486af5b1f4c1c45d6&columnId=225fa9b2857b4f0cb27d5a67801ccbb5",
+  "title": "4M12 Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Technical route"
+  ],
+  "rows": [
+   "| 4M12G1D3/5 | 4.58 | 4 | 110/1500 | 120/1500 | 90 | 100 | Electronically controlled high-pressure common rail",
+   "| 4M12G2D3/5 | 4.58 | 4 | 125/1500 | 138/1500 | 100 | 120 | Electronically controlled high-pressure common rail",
+   "| 4M12G4D3/5 | 4.58 | 4 | 135/1500 | 148/1500 | 120 | 132 | Electronically controlled high-pressure common rail"
+  ]
+ },
+ {
+  "n": 149,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=ae289f2b305c40a486af5b1f4c1c45d6&columnId=225fa9b2857b4f0cb27d5a67801ccbb5",
+  "title": "4M12 Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Technical route"
+  ],
+  "rows": [
+   "| 4M12G1D4/5 | 4.58 | 4 | 106/1500 | 117/1500 | 90 | 100 | Electronically controlled high-pressure common rail",
+   "| 4M12G3D4/5 | 4.58 | 4 | 115/1500 | 125/1500 | 100 | 110 | Electronically controlled high-pressure common rail",
+   "| 4M12G5D4/5 | 4.58 | 4 | 125/1500 | 138/1500 | 110 | 120 | Electronically controlled high-pressure common rail",
+   "| 4M12G7D4/5 | 4.58 | 4 | 129/1500 | 148/1500 | 120 | 132 | Electronically controlled high-pressure common rail"
+  ]
+ },
+ {
+  "n": 149,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=ae289f2b305c40a486af5b1f4c1c45d6&columnId=225fa9b2857b4f0cb27d5a67801ccbb5",
+  "title": "4M12 Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Technical route"
+  ],
+  "rows": [
+   "| 4M12G1D3/5 | 4.58 | 4 | 110/1500 | 120/1500 | 90 | 100 | Electronically controlled high-pressure common rail",
+   "| 4M12G2D3/5 | 4.58 | 4 | 125/1500 | 138/1500 | 100 | 120 | Electronically controlled high-pressure common rail",
+   "| 4M12G4D3/5 | 4.58 | 4 | 135/1500 | 148/1500 | 120 | 132 | Electronically controlled high-pressure common rail",
+   "| 4M12G2D3/6 | 4.58 | 4 | 132 | 145 | 120 | 130 | Electronically controlled high-pressure common rail"
+  ]
+ },
+ {
+  "n": 150,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=ab41015f6e6740918426a9dd3de91926&columnId=225fa9b2857b4f0cb27d5a67801ccbb5",
+  "title": "4M12 EU Stage V Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Technical route"
+  ],
+  "rows": [
+   "| 4M12G2D5/S | 4.58 | 4 | 123/1500 | 135/1500 | 100 | 110 | Electronically controlled high-pressure common rail",
+   "| 4M12G2D5/S | 4.58 | 4 | 126/1800 | 140/1800 | 110 | 120 | Electronically controlled high-pressure common rail"
+  ]
+ },
+ {
+  "n": 153,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=a91103d024814c9bb01435262c3c596e&columnId=225fa9b2857b4f0cb27d5a67801ccbb5",
+  "title": "4M09 Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Technical route"
+  ],
+  "rows": [
+   "| 4M09G1D4/5 | 3.58 | 4 | 50/1500 | 55/1500 | 40 | 44 | Electronically controlled high-pressure common rail",
+   "| 4M09G3D4/5 | 3.58 | 4 | 60/1500 | 66/1500 | 50 | 55 | Electronically controlled high-pressure common rail",
+   "| 4M09G5D4/5 | 3.58 | 4 | 80/1500 | 88/1500 | 64 | 70 | Electronically controlled high-pressure common rail",
+   "| 4M09G7D4/5 | 3.58 | 4 | 96/1500 | 105/1500 | 80 | 88 | Electronically controlled high-pressure common rail"
+  ]
+ },
+ {
+  "n": 154,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=a4867b46b16f466fa66101d20d0d5a47&columnId=25f67092ea4f42bf8f8360824b4b4022",
+  "title": "6M16 Series Industrial Engine-Weichai Power official website",
+  "header": [
+   "| Model | Displacement (L) | Rated power/speed (kW/rpm) | Peak torque/speed (N·m/rpm) | Governing System | Emission standard"
+  ],
+  "rows": [
+   "| 6M16V4D0 | 9.726 | 190/2200 | 1225/1300-1500 | Mechanical governor | Zero emission",
+   "| 6M16V6D0 | 9.726 | 240/1800 | 1489/1400 | Mechanical governor | Zero emission",
+   "| 6M16V2D0 | 9.726 | 255/2200 | 1380/1400-1500 | Mechanical governor | Zero emission"
+  ]
+ },
+ {
+  "n": 155,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=954a59e159484b11951574ef068e634d&columnId=225fa9b2857b4f0cb27d5a67801ccbb5",
+  "title": "6M11 Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Technical route"
+  ],
+  "rows": [
+   "| 6M11G150/5 | 6.75 | 2 | 128/1500 | 140/1500 | 100 | 120 | Electronic Speed Regulation",
+   "| 6M11G165/5 | 6.75 | 2 | 138/1500 | 152/1500 | 120 | 132 | Electronic Speed Regulation",
+   "| 6M11G110/6 | 6.75 | 2 | 120/1800 | 132/1800 | 100 | 110 | Electronic Speed Regulation",
+   "| 6M11G135/6 | 6.75 | 2 | 144/1800 | 158/1800 | 120 | 132 | Electronic Speed Regulation",
+   "| 6M11G160/6 | 6.75 | 2 | 163/1800 | 180/1800 | 145 | 150 | Electronic Speed Regulation",
+   "| 6M11G176/6 | 6.75 | 2 | 182/1800 | 200/1800 | 160 | 180 | Electronic Speed Regulation"
+  ]
+ },
+ {
+  "n": 158,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=089a3740b4864e2980887d9d4cb95b7e&columnId=225fa9b2857b4f0cb27d5a67801ccbb5",
+  "title": "4M10 Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Technical route"
+  ],
+  "rows": [
+   "| 4M10G70/5 | 4.087 | 2 | 60 | 66 | 50 | 55 | Electronic Speed Regulation",
+   "| 4M10G88/5 | 4.087 | 2 | 72 | 80 | 64 | 70 | Electronic Speed Regulation",
+   "| 4M10G110/5 | 4.087 | 2 | 96 | 106 | 80 | 88 | Electronic Speed Regulation",
+   "| 4M10G66/6 | 4.087 | 2 | 72 | 80 | 60 | 66 | Electronic Speed Regulation",
+   "| 4M10G83/6 | 4.087 | 2 | 85 | 95 | 75 | 83 | Electronic Speed Regulation",
+   "| 4M10G100/6 | 4.087 | 2 | 105 | 115 | 90 | 100 | Electronic Speed Regulation"
+  ]
+ },
+ {
+  "n": 158,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=089a3740b4864e2980887d9d4cb95b7e&columnId=225fa9b2857b4f0cb27d5a67801ccbb5",
+  "title": "4M10 Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Technical route"
+  ],
+  "rows": [
+   "| 4M10G2D3/5 | 4.087 | 2 | 60/1500 | 66/1500 | 50 | 55 | Electronically controlled high-pressure common rail",
+   "| 4M10G4D3/5 | 4.087 | 2 | 74.5/1500 | 84/1500 | 64 | 70 | Electronically controlled high-pressure common rail",
+   "| 4M10G6D3/5 | 4.087 | 2 | 96/1500 | 105/1500 | 80 | 88 | Electronically controlled high-pressure common rail"
+  ]
+ },
+ {
+  "n": 158,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=089a3740b4864e2980887d9d4cb95b7e&columnId=225fa9b2857b4f0cb27d5a67801ccbb5",
+  "title": "4M10 Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Technical route"
+  ],
+  "rows": [
+   "| 4M10G2D3/5 | 4.087 | 2 | 60/1500 | 66/1500 | 50 | 55 | Electronically controlled high-pressure common rail",
+   "| 4M10G4D3/5 | 4.087 | 2 | 74.5/1500 | 84/1500 | 64 | 70 | Electronically controlled high-pressure common rail",
+   "| 4M10G6D3/5 | 4.087 | 2 | 96/1500 | 105/1500 | 80 | 88 | Electronically controlled high-pressure common rail",
+   "| 4M10G2D3/6 | 4.087 | 2 | 72/1800 | 80/1800 | 60 | 66 | Electronically controlled high-pressure common rail",
+   "| 4M10G4D3/6 | 4.087 | 2 | 85/1800 | 95/1800 | 75 | 83 | Electronically controlled high-pressure common rail",
+   "| 4M10G6D3/6 | 4.087 | 2 | 105/1800 | 115/1800 | 90 | 100 | Electronically controlled high-pressure common rail"
+  ]
+ },
+ {
+  "n": 159,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=c2c709bb30444079a7a271b4efd849ae&columnId=25f67092ea4f42bf8f8360824b4b4022",
+  "title": "6M11 Series Industrial Engine-Weichai Power official website",
+  "header": [
+   "| Model | Displacement (L) | Rated power/speed (kW/rpm) | Peak torque/speed (N·m/rpm) | Governing System | Emission standard"
+  ],
+  "rows": [
+   "| 6M11V2D0 | 6.75 | 150/2200 | 800/1400-1500 | Mechanical governor | Zero emission",
+   "| 6M11V4D0 | 6.75 | 180/2200 | 900/1400 | Mechanical governor | Zero emission"
+  ]
+ },
+ {
+  "n": 161,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=6a02b3a865f9410b8dd4b09e1be45dd9&columnId=225fa9b2857b4f0cb27d5a67801ccbb5",
+  "title": "6M12 Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Technical route"
+  ],
+  "rows": [
+   "| 6M12G2D3/5 | 7.47 | 4 | 168/1500 | 185/1500 | 150 | 160 | Electronically controlled high-pressure common rail",
+   "| 6M12G6D3/5 | 7.47 | 4 | 218/1500 | 240/1500 | 180 | 200 | Electronically controlled high-pressure common rail",
+   "| 6M12G8D3/5 | 7.47 | 4 | 235/1500 | 264/1500 | 200 | 220 | Electronically controlled high-pressure common rail"
+  ]
+ },
+ {
+  "n": 161,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=6a02b3a865f9410b8dd4b09e1be45dd9&columnId=225fa9b2857b4f0cb27d5a67801ccbb5",
+  "title": "6M12 Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Technical route"
+  ],
+  "rows": [
+   "| 6M12G1D4/5 | 7.47 | 4 | 168/1500 | 185/1500 | 150 | 160 | Electronically controlled high-pressure common rail",
+   "| 6M12G3D4/5 | 7.47 | 4 | 218/1500 | 240/1500 | 180 | 200 | Electronically controlled high-pressure common rail",
+   "| 6M12G5D4/5 | 7.47 | 4 | 235/1500 | 264/1500 | 200 | 220 | Electronically controlled high-pressure common rail"
+  ]
+ },
+ {
+  "n": 161,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=6a02b3a865f9410b8dd4b09e1be45dd9&columnId=225fa9b2857b4f0cb27d5a67801ccbb5",
+  "title": "6M12 Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Technical route"
+  ],
+  "rows": [
+   "| 6M12G2D3/5 | 7.47 | 4 | 168/1500 | 185/1500 | 150 | 160 | Electronically controlled high-pressure common rail",
+   "| 6M12G6D3/5 | 7.47 | 4 | 218/1500 | 240/1500 | 180 | 200 | Electronically controlled high-pressure common rail",
+   "| 6M12G8D3/5 | 7.47 | 4 | 235/1500 | 264/1500 | 200 | 220 | Electronically controlled high-pressure common rail",
+   "| 6M12G4D3/6 | 7.47 | 4 | 144/1800 | 158/1800 | 120 | 132 | Electronically controlled high-pressure common rail",
+   "| 6M12G6D3/6 | 7.47 | 4 | 164/1800 | 180/1800 | 145 | 160 | Electronically controlled high-pressure common rail"
+  ]
+ },
+ {
+  "n": 171,
+  "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/power-generation/baudouin/diesel/2026091415490994090/index.html",
+  "title": "6M13 EU Stage V Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Technical route"
+  ],
+  "rows": [
+   "| 6M13G2D5/S | 7.8 | 4 | 168/1500 | 185/1500 | 145 | 160 | Electronically controlled high-pressure common rail",
+   "| 6M13G2D5/S | 7.8 | 4 | 182/1800 | 200/1800 | 150 | 165 | Electronically controlled high-pressure common rail",
+   "| 6M13G4D5/S | 7.8 | 4 | 196/1500 | 216/1500 | 160 | 180 | Electronically controlled high-pressure common rail",
+   "| 6M13G4D5/S | 7.8 | 4 | 216/1800 | 238/1800 | 180 | 200 | Electronically controlled high-pressure common rail",
+   "| 6M13G6D5/S | 7.8 | 4 | 218/1500 | 240/1500 | 180 | 200 | Electronically controlled high-pressure common rail",
+   "| 6M13G6D5/S | 7.8 | 4 | 225/1800 | 248/1800 | 190 | 215 | Electronically controlled high-pressure common rail",
+   "| 6M13G8D5/S | 7.8 | 4 | 235/1500 | 264/1500 | 200 | 220 | Electronically controlled high-pressure common rail",
+   "| 6M13G8D5/S | 7.8 | 4 | 235/1800 | 259/1800 | 200 | 220 | Electronically controlled high-pressure common rail"
+  ]
+ },
+ {
+  "n": 173,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=b9fe2603405b400e990099cf0cc8caa4&columnId=37793eb1239346eb9e53975ef0c68202",
+  "title": "4M07NG Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Fuel"
+  ],
+  "rows": [
+   "| 4M07G0N0/5 | 2.97 | 2 | 20/1500 | / | 16 | / | Natural gas",
+   "| 4M07G2N0/5 | 2.97 | 2 | 20/1500 | / | 24 | / | Natural gas"
+  ]
+ },
+ {
+  "n": 174,
+  "url": "https://en.weichaipower.com/eportal/ui?pageId=c1ba1ab9217240e791deec19e8d9ac06&articleKey=3f6fabd10f664da0b517994af399761f&columnId=25f67092ea4f42bf8f8360824b4b4022",
+  "title": "4M11 Series Industrial Engine-Weichai Power official website",
+  "header": [
+   "| Model | Displacement (L) | Rated power/speed (kW/rpm) | Peak torque/speed (N·m/rpm) | Governing System | Emission standard"
+  ],
+  "rows": [
+   "| 4M11V2D0 | 4.5 | 60/2200 | 325/1300-1700 | Mechanical governor | Zero emission",
+   "| 4M11V4D0 | 4.5 | 100/2200 | 540/1300-1700 | Mechanical governor | Zero emission",
+   "| 4M11V6D0 | 4.5 | 118/2300 | 600/1600-1800 | Mechanical governor | Zero emission"
+  ]
+ },
+ {
+  "n": 183,
+  "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/power-generation/baudouin/gas/2026091415483259993/index.html",
+  "title": "6M21NG Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Fuel"
+  ],
+  "rows": [
+   "| 6M21G4N0/5 | 12.54 | 4 | 245/1500 | 288/1500 | 205 | 250 | Natural gas",
+   "| 6M21G4N0/6 | 12.54 | 4 | 245/1800 | 288/1800 | 205 | 250 | Natural gas"
+  ]
+ },
+ {
+  "n": 189,
+  "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/power-generation/baudouin/gas/2026091415483311051/index.html",
+  "title": "4M11NG Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Fuel"
+  ],
+  "rows": [
+   "| 4M11G4N0/5 | 4.52 | 2 | 60/1500 | 70/1500 | 50 | 60 | Natural gas",
+   "| 4M11G4N0/6 | 4.52 | 2 | 60/1800 | 70/1800 | 50 | 60 | Natural gas"
+  ]
+ },
+ {
+  "n": 194,
+  "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/power-generation/baudouin/gas/2026091415483260209/index.html",
+  "title": "6M33 Gas Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Fuel"
+  ],
+  "rows": [
+   "| 6M33G6B0/5 | 19.6 | 4 | 450/1500 | / | 400 | / | Biogas",
+   "| 6M33G6N0/5 | 19.6 | 4 | 450/1500 | / | 400 | / | Natural gas",
+   "| 6M33G6N0/6 | 19.6 | 4 | 480/1800 | / | 400 | / | Natural gas"
+  ]
+ },
+ {
+  "n": 199,
+  "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/power-generation/baudouin/gas/2026091415483312872/index.html",
+  "title": "6M11NG Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Fuel"
+  ],
+  "rows": [
+   "| 6M11G4N0/5 | 6.75 | 2 | 102/1500 | 120/1500 | 80 | 100 | Natural gas",
+   "| 6M11G4N0/6 | 6.75 | 2 | 102/1800 | 120/1800 | 80 | 100 | Natural gas"
+  ]
+ },
+ {
+  "n": 203,
+  "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/power-generation/baudouin/gas/2026091415483227594/index.html",
+  "title": "12M26NG Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Fuel"
+  ],
+  "rows": [
+   "| 12M26G2N0/5 | 31.8 | 4 | 550/1500 | / | 500 | / | Natural gas",
+   "| 12M26G2N0/6 | 31.8 | 4 | 600/1800 | / | 550 | / | Natural gas"
+  ]
+ },
+ {
+  "n": 207,
+  "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/power-generation/baudouin/gas/2026091415483335024/index.html",
+  "title": "6M16NG Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Fuel"
+  ],
+  "rows": [
+   "| 6M16G4N0/5 | 9.73 | 2 | 155/1500 | 182/1500 | 205 | 250 | Natural gas",
+   "| 6M16G4N0/6 | 9.73 | 2 | 184/1800 | 216/1800 | 145 | 180 | Natural gas"
+  ]
+ },
+ {
+  "n": 211,
+  "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/power-generation/baudouin/gas/2026091415483245069/index.html",
+  "title": "12M33 Gas Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Fuel"
+  ],
+  "rows": [
+   "| 12M33G10B0/5 | 39.2 | 4 | 880/1500 | / | 800 | / | Biogas",
+   "| 12M33G10N0/5 | 39.2 | 4 | 900/1500 | / | 800 | / | Natural gas",
+   "| 12M33G14B0/6 | 39.2 | 4 | 960/1800 | / | 850 | / | Biogas",
+   "| 12M33G14N0/6 | 39.2 | 4 | 960/1800 | / | 850 | / | Natural gas"
+  ]
+ },
+ {
+  "n": 214,
+  "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/industrial-power/2026091415494186526/index.html",
+  "title": "16M33 Series Industrial Engine-Weichai Power official website",
+  "header": [
+   "| Model | Displacement (L) | Rated power/speed (kW/rpm) | Peak torque/speed (N·m/rpm) | Governing System | Emission standard"
+  ],
+  "rows": [
+   "| 16M33V0D0 | 52.3 | 1492/1900 | 8049/1600 | Electronic control | Zero emission",
+   "| 16M33V2D0 | 52.3 | 1715/1900 | 10000/1600 | Electronic control | Zero emission",
+   "| 16M33V4D0 | 52.3 | 1866/1900 | 10500/1600 | Electronic control | Zero emission"
+  ]
+ },
+ {
+  "n": 216,
+  "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/power-generation/baudouin/gas/2026091415483191656/index.html",
+  "title": "16M33 Gas Series Power Generation Engine-Weichai Power official website",
+  "header": [
+   "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Fuel"
+  ],
+  "rows": [
+   "| 16M33G6B0/5 | 52.3 | 4 | 1150/1500 | / | 1000 | / | Biogas",
+   "| 16M33G6N0/5 | 52.3 | 4 | 1280/1500 | / | 1100 | / | Natural gas",
+   "| 16M33G6A0/5 | 52.3 | 4 | 1280/1500 | / | 1100 | / | Associated gas",
+   "| 16M33G4A0/5 | 52.3 | 4 | 1150/1500 | / | 1000 | / | Associated gas",
+   "| 16M33G6N0/6 | 52.3 | 4 | 1280/1800 | / | 1100 | / | Natural gas",
+   "| 16M33G6B0/6 | 52.3 | 4 | 1150/1800 | / | 1000 | / | Biogas"
+  ]
+ },
+ {
+  "n": 220,
+  "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/industrial-power/2026091415494139979/index.html",
+  "title": "12M33 Series Industrial Engine-Weichai Power official website",
+  "header": [
+   "| Model | Displacement (L) | Rated power/speed (kW/rpm) | Peak torque/speed (N·m/rpm) | Governing System | Emission standard"
+  ],
+  "rows": [
+   "| 12M33V2D0 | 39.2 | 1000/1500 | 8000/1150 | Electronic control | Zero emission",
+   "| 12M33V0D0 | 39.2 | 900/1900 | 5150/1400 | Electronic control | Zero emission",
+   "| 12M33V4D0 | 39.2 | 1007/1900 | 6166/1400 | Electronic control | Zero emission",
+   "| 12M33V6D0 | 39.2 | 1194/1900 | 6533/1600 | Electronic control | Zero emission"
+  ]
+ },
+ {
+  "n": 222,
+  "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/industrial-power/2026091415494139849/index.html",
+  "title": "8M33 Series Industrial Engine-Weichai Power official website",
+  "header": [
+   "| Model | Displacement (L) | Rated power/speed (kW/rpm) | Peak torque/speed (N·m/rpm) | Governing System | Emission standard"
+  ],
+  "rows": [
+   "| 8M33V2D0 | 26.14 | 785/1900 | 4802/1400 | Electronic control | Zero emission",
+   "| 8M33V4D0 | 26.14 | 900/1900 | 5150/1400 | Electronic control | Zero emission"
+  ]
+ },
+ {
+  "n": 233,
+  "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/generator-set/diesel/non-road/2026091513560481531/index.html",
+  "title": "63 kVA-125 kVA Standard Land-based Generator Set Series-Weichai Power official website",
+  "header": [
+   "| Rated speed (rpm) | Standby Power (kVA/kW) | Prime Power (kVA/kW) | Weichai Engine Model | Cylinders | Bore × Stroke (mm) | Governing System | Emission standard"
+  ],
+  "rows": [
+   "| 1500 | 70/55 | 63/50 | WP4.1D66E200 | 4 | 105×118 | Electronic Governor | Non-Road Emission Exempt",
+   "| 1500 | 88/70 | 80/64 | WP4.1D80E200 | 4 | 105×118 | Electronic Governor | Non-Road Emission Exempt",
+   "| 1500 | 110/88 | 100/80 | WP4.1D100E200 | 4 | 105×118 | Electronic Governor | Non-Road Emission Exempt",
+   "| 1800 | 82/66 | 75/60 | WP4.1D80E201 | 4 | 105×118 | Electronic Governor | Non-Road Emission Exempt",
+   "| 1800 | 100/80 | 93/74 | WP4.1D95E201 | 4 | 105×118 | Electronic Governor | Non-Road Emission Exempt",
+   "| 1800 | 125/100 | 113/90 | WP4.1D115E201 | 4 | 105×118 | Electronic Governor | Non-Road Emission Exempt"
+  ]
+ },
+ {
+  "n": 241,
+  "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/generator-set/gas/2026091513563089576/index.html",
+  "title": "75 kVA Standard Land-based Generator Set-Weichai Power official website",
+  "header": [
+   "| Genset Model | Engine Model | Displacement (L) | Speed (rpm) | Continuous Power (kVA/kW) | Prime Power (kVA/kW)"
+  ],
+  "rows": [
+   "| PG75*9NG | WP4D77E300NG | 4.5 | 1500 | 60/50 | 75/60",
+   "| PG60*96NG | WP4D77E301NG | 4.5 | 1800 | 60/50 | 75/60"
+  ]
+ },
+ {
+  "n": 243,
+  "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/generator-set/gas/2026091513562921387/index.html",
+  "title": "125 kVA – 150 kVA Standard Land-based Generator Set-Weichai Power official website",
+  "header": [
+   "| Genset Model | Engine Model | Displacement (L) | Speed (rpm) | Continuous Power (kVA/kW) | Prime Power (kVA/kW)"
+  ],
+  "rows": [
+   "| PG125*9NG | WP6D132E300NG | 6.75 | 1500 | 100/80 | 125/100",
+   "| PG100*96NG | WP6D132E301NG | 6.75 | 1800 | 125/100 | 150/125"
+  ]
+ },
+ {
+  "n": 245,
+  "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/generator-set/gas/2026091513562942215/index.html",
+  "title": "180 kVA – 225 kVA Standard Land-based Generator Set-Weichai Power official website",
+  "header": [
+   "| Genset Model | Engine Model | Displacement (L) | Speed (rpm) | Continuous Power (kVA/kW) | Prime Power (kVA/kW)"
+  ],
+  "rows": [
+   "| PG188*8NG | WP10D200E300NG | 9.7 | 1500 | 150/120 | 180/150",
+   "| PG180*86NG | WP10D238E301NG | 9.7 | 1800 | 180/145 | 225/180"
+  ]
+ },
+ {
+  "n": 247,
+  "url": "https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/generator-set/gas/2026091513562985520/index.html",
+  "title": "310 kVA Standard Land-based Generator Set-Weichai Power official website",
+  "header": [
+   "| Genset Model | Engine Model | Displacement (L) | Speed (rpm) | Continuous Power (kVA/kW) | Prime Power (kVA/kW)"
+  ],
+  "rows": [
+   "| PG312*8NG | WP13D317E300NG | 12.54 | 1500 | 250/200 | 310/250",
+   "| PG250*86NG | WP13D317E301NG | 12.54 | 1500 | 250/200 | 310/250"
   ]
  }
 ]
