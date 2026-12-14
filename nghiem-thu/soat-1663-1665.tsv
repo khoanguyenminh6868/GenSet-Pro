@@ -1,0 +1,485 @@
+pr	ncc	n	tieu_de	dong_co	tan_so	standby_kVA/kW	prime_kVA/kW	ket_qua_soat	ghi_chu
+a1	koten-power	1002	Datasheet: KDY-150/S	LR6B3L-D	50	165/132	150/120	khop	speed: undefined ≠ 1800 rpm
+a1	koten-power	1003	Datasheet: KDY-160/S	LR6B3L-D	60	176/141	160/128	khop	
+a1	koten-power	1005	Datasheet: KDY-60/S	YT4B2Z-D	50	66/53	60/48	khop	speed: undefined ≠ 1800 rpm
+a1	koten-power	1006	Datasheet: KDY-68/S	YT4B2Z-D	60	74/59	68/54	khop	pf: standby kW/kVA=0.755
+a1	koten-power	1009	Datasheet: KDY-70/S	LR4B3Z-D				khop	freq-hdr: đầu tờ 50Hz ≠ dòng công suất 60/1800 ; freq: tờ 50 ≠ null ; speed: undefined ≠ 1800 rpm
+a1	koten-power	1011	Datasheet: KDY-50/S	LR4B5-D	50	55/44	50/40	khop	
+a1	koten-power	1012	Datasheet: KDY-55/S	LR4B5-D	60	61/48	55/44	khop	speed: undefined ≠ 1800 rpm
+a1	koten-power	1014	Datasheet: KDY-38/S	YT3A2Z-D	50	41/33	38/30	khop	
+a1	koten-power	1015	Datasheet: KDY-40/S	YT3A2Z-D	60	44/35	40/32	khop	
+a1	koten-power	1017	Datasheet: KDY-30/S	YT3B2-D	50	33/26	30/24	khop	speed: undefined ≠ 1800 rpm
+a1	koten-power	1018	Datasheet: KDY-38/S	YT3B2-D	60	41/33	38/30	khop	
+a1	koten-power	1020	Datasheet: KDY-125/S	LR4M3L-D88	50	138/110	125/100	khop	
+a1	koten-power	1021	Datasheet: KDY-138/S	LR4M3L-D88	60	151/121	138/110	khop	
+a1	koten-power	1026	Datasheet: KDY-80/S	LR4A3L-D	50	88/70	80/64	khop	
+a1	koten-power	1027	Datasheet: KDY-85/S	LR4A3L-D	60	94/75	85/68	khop	
+a1	koten-power	1029	Datasheet: KDY-175/S	LR6M3L-D	50	193/154	175/140	khop	
+a1	koten-power	1030	Datasheet: KDY-180/S	LR6M3L-D	60	198/158	180/144	khop	
+a1	koten-power	1031	Datasheet: KDY-200/S	YM6H4L-D	50	220/176	200/160	khop	
+a1	koten-power	1032	Datasheet: KDY-225/S	YM6H4L-D	60	248/198	225/180	khop	
+a1	koten-power	1033	Datasheet: KDY-225/S	YM6H4LF-D	50	248/198	225/180	khop	
+a1	koten-power	1034	Datasheet: KDY-245/S	YM6H4LF-D	60	270/216	245/196	khop	
+a1	koten-power	1035	Datasheet: KDY-250/S	YM6S4L-D	50	275/220	250/200	khop	
+a1	koten-power	1036	Datasheet: KDY-275/S	YM6S4L-D	60	303/242	275/220	khop	
+a1	koten-power	1037	Datasheet: KDY-275/S	YM6S4LF-D	50	303/242	275/220	khop	
+a1	koten-power	1038	Datasheet: KDY-300/S	YM6S4LF-D	60	330/264	300/240	khop	
+a1	koten-power	1039	Datasheet: KDY-350/S	YM6S9L-DB	50	385/308	350/280	khop	
+a1	koten-power	1040	Datasheet: KDY-375/S	YM6S9L-DB	60	413/330	375/300	khop	
+a1	koten-power	1041	Datasheet: KDY-313/S	YM6S9L-D	50	344/275	313/250	khop	
+a1	koten-power	1042	Datasheet: KDY-350/S	YM6S9L-D	60	385/308	350/280	khop	
+a1	koten-power	1043	Datasheet: KDY-375/S	YM6S9LF-D	50	413/330	375/300	khop	
+a1	koten-power	1044	Datasheet: KDY-400/S	YM6S9LF-D	60	440/352	400/320	khop	
+a1	koten-power	1045	Datasheet: KDY-400/S	YM6S9LF-DA	50	440/352	400/320	khop	
+a1	koten-power	1046	Datasheet: KDF-313/S	CA6DM2J-39D	50	344/275	313/250	khop	
+a1	koten-power	1047	Datasheet: KDF-340/S	CA6DM2J-42D	60	374/299	340/272	khop	
+a1	koten-power	1048	Datasheet: KDY-415/S	YM6S9LF-DA	60	457/365	415/332	khop	
+a1	kente-power	1001	Datasheet: KT-Y15	YD480D	50	15/12		khop	
+a1	kente-power	1002	Datasheet: KT-Y25	YSD490D	50	25/20		khop	speed: undefined ≠ 1800 rpm
+a1	kente-power	1003	Datasheet: KT-Y35	Y4102D	50	35/28		khop	
+a1	kente-power	1004	Datasheet: KT-Y45	Y4102ZLD	50	45/36		khop	
+a1	kente-power	1005	Datasheet: KT-Y50	Y4102ZLD	50	50/40		khop	speed: undefined ≠ 1800 rpm
+a1	kente-power	1006	Datasheet: KT-Y60	Y4105ZLD	50	60/48		khop	pf: standby kW/kVA=0.755
+a1	teksan	1001	Datasheet: TJ30-RPE	1103A-33G	50	33/26	30/24	khop	
+a1	teksan	1002	Datasheet: TJT4F36HD	D18	60	40/32	36/28	khop	speed: undefined ≠ 1800 rpm
+a1	teksan	1003	Datasheet: TJ45-RPE	1103A-33TG1	50	50/40	45/36	khop	
+a1	teksan	1004	Datasheet: TJ45S5-RH	D24	50	50/40	45/36	khop	
+a1	teksan	1005	Datasheet: TJT4F49HD	D24	60	54/43	49/39	khop	speed: undefined ≠ 1800 rpm
+a1	teksan	1006	Datasheet: TJ53S5-RH	DM02VP	50	53/40		khop	pf: standby kW/kVA=0.755
+a1	teksan	1007	Datasheet: TJ59S5-RJ	3029HP530	50			khop	
+a1	teksan	1008	Datasheet: TJT4F65JD	4045HFG04_68	60	73/57	66/52	khop	speed: undefined ≠ 1800 rpm
+a1	teksan	1009	Datasheet: TJT4F78JD	4045HFG04_80	60	86/68	78/62	khop	freq-hdr: đầu tờ 50Hz ≠ dòng công suất 60/1800 ; freq: tờ 50 ≠ null ; speed: undefined ≠ 1800 rpm
+a1	teksan	1010	Datasheet: TJ80-RPE	1104A-44TG2	50	88/70	80/64	khop	
+a1	teksan	1011	Datasheet: TJ87S5-RH	DM03VP	50			khop	
+a1	teksan	1012	Datasheet: TJT4F92HD	D34	60	102/81	92/73	khop	speed: undefined ≠ 1800 rpm
+a1	teksan	1013	Datasheet: TJT4F97JD	4045HFG04_99	60	107/85	97/77	khop	speed: undefined ≠ 1800 rpm
+a1	teksan	1014	Datasheet: TJ100-RPE	1104C-44TAG2	50	110/88	100/80	khop	
+a1	teksan	1015	Datasheet: TJ100S5-RJ	4045HP551	50	110/88	100/80	khop	
+a1	teksan	1016	Datasheet: TJ124S5-RP	1204J E44TTAG2	50			khop	
+a1	teksan	1017	Datasheet: TJT4F128JD	4045HFG06_128	60	141/112	128/102	khop	speed: undefined ≠ 1800 rpm
+a1	teksan	1018	Datasheet: TJ150-RPE	1106A-70TAG2	50	165/132	150/120	khop	
+a2	lees-power	1166	Datasheet: LSV380S3-6	TAD1341GE	60	380/304	345/276	khop	
+a2	lees-power	1167	Datasheet: LSV440S3-6	TAD1342GE	60	440/352	400/320	khop	
+a2	lees-power	1201	Datasheet: LSDS335S3	DP086CE	50	335/268	305/244	khop	
+a2	lees-power	1202	Datasheet: LSDS580S3	DP158LD	50	583/466	530/424	khop	
+a2	lees-power	1203	Datasheet: LSDS630S3	DP158CC	50	632/506	575/460	khop	
+a2	lees-power	1204	Datasheet: LSDS705S3	DP158CD	50	705/564	641/513	khop	
+a2	lees-power	1205	Datasheet: LSDS830S3	DP222LC	50	828/662	753/602	khop	
+a2	lees-power	1206	Datasheet: LSDS350S3-6	DP086CD	60	350/280	318/255	khop	
+a2	lees-power	1207	Datasheet: LSDS385S3-6	DP086CE	60	385/308	350/280	khop	
+a2	lees-power	1208	Datasheet: LSDS700S3-6	DP158CC	60	700/560	636/509	khop	
+a2	lees-power	1209	Datasheet: LSY8S	YD380D-JP191	50	8/8	7/7	khop	pf: standby kW/kVA=1.000 (8/8) ; pf: prime kW/kVA=1.000 (7/7) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1210	Datasheet: LSY10S	YD385D-JP193	50	10/10	9/9	khop	pf: standby kW/kVA=1.000 (10/10) ; pf: prime kW/kVA=1.000 (9/9) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1211	Datasheet: LSY11S3	YD380D-JP191	50	11/9	10/8	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1212	Datasheet: LSY12S	YD480D-JP195	50	12/12	11/11	khop	pf: standby kW/kVA=1.000 (12/12) ; pf: prime kW/kVA=1.000 (11/11) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1213	Datasheet: LSY12S3	YD385D-JP193	50	12/10	11/9	khop	pf: standby kW/kVA=0.833 (10/12) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1214	Datasheet: LSY15S	YND485D-JP197	50	15/15	14/14	khop	pf: standby kW/kVA=1.000 (15/15) ; pf: prime kW/kVA=1.000 (14/14) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1215	Datasheet: LSY15S3	YD480D-JP195	50	15/12	14/11	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1216	Datasheet: LSY18S	YND490D-JP199	50	18/18	17/17	khop	pf: standby kW/kVA=1.000 (18/18) ; pf: prime kW/kVA=1.000 (17/17) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1217	Datasheet: LSY18S3	YND485D-JP197	50	18/14	16/13	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1218	Datasheet: LSY22S	Y495D-JP200	50	22/22	20/20	khop	pf: standby kW/kVA=1.000 (22/22) ; pf: prime kW/kVA=1.000 (20/20) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1219	Datasheet: LSY23S3	YND490D-JP199	50	23/18	21/17	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1220	Datasheet: LSY25S	Y4100D-JP202	50	25/25	22/22	khop	pf: standby kW/kVA=1.000 (25/25) ; pf: prime kW/kVA=1.000 (22/22) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1221	Datasheet: LSY30S3	Y495D-JP200	50	30/24	27/22	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1222	Datasheet: LSY33S3	Y4100D-JP202	50	33/26	30/24	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1223	Datasheet: LSY41S3	Y4105D-JP204	50	41/33	38/30	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1224	Datasheet: LSY55S3	Y4102ZLD-J206	50	55/44	50/40	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1225	Datasheet: LSY60S3	Y4105ZLD-J208	50	60/48	55/44	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1226	Datasheet: LSY70S3	YD4EZLD-J210	50	70/56	64/51	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1227	Datasheet: LSY88S3	Y4110ZLD-J212	50	88/70	80/64	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1228	Datasheet: LSSC11S3	3Z1.1-G42	50	11/9	10/8	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1229	Datasheet: LSSC14S3	3ZT1.1-G42	50	14/11	13/10	khop	pf: prime kW/kVA=0.769 (10/13) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1230	Datasheet: LSSC17S3	4Z2.3-G21	50	17/13	15/12	khop	pf: standby kW/kVA=0.765 (13/17) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1231	Datasheet: LSSC23S3	4Z2.7-G21	50	23/18	20/16	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1232	Datasheet: LSSC28S3	4Z3.0-G21	50	28/22	25/20	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1233	Datasheet: LSSC34S3	4Z3.2-G21	50	34/27	31/25	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1234	Datasheet: LSSC69S3	4ZT4.1-G21	50	69/55	63/50	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1235	Datasheet: LSSC75S3	4ZTAA4.1-G21	50	75/60	68/55	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1236	Datasheet: LSSC83S3	4ZTAA4.1-G22	50	83/66	75/60	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1237	Datasheet: LSSC88S3	4HT4.3-G23	50	88/70	80/64	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1238	Datasheet: LSSC125S3	4HTAA4.3-G23	50	125/100	114/91	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1239	Datasheet: LSSC140S3	4HTAA4.3-G22	50	138/110	125/100	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1240	Datasheet: LSSC150S3	6HTAA6.5-G21	50	150/120	136/109	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1241	Datasheet: LSSC165S3	6HTAA6.5-G22	50	165/132	150/120	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1242	Datasheet: LSSC200S3	6HTAA6.5-G23	50	198/158	180/144	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1243	Datasheet: LSSC220S3	6DTAA8.9-G21	50	225/180	205/164	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1244	Datasheet: LSSC250S3	6DTAA8.9-G24	50	250/200	227/182	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1245	Datasheet: LSSC275S3	6DTAA8.9-G23	50	275/220	250/200	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1246	Datasheet: LSY10S-6	YD380D-JP192	60	10/10	9/9	khop	pf: standby kW/kVA=1.000 (10/10) ; pf: prime kW/kVA=1.000 (9/9) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1247	Datasheet: LSY11S-6	YD385D-JP194	60	11/11	10/10	khop	pf: standby kW/kVA=1.000 (11/11) ; pf: prime kW/kVA=1.000 (10/10) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1248	Datasheet: LSY14S-6	YD480D-JP196	60	14/14	13/13	khop	pf: standby kW/kVA=1.000 (14/14) ; pf: prime kW/kVA=1.000 (13/13) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1249	Datasheet: LSY18S-6	YND485D-JP198	60	18/18	16/16	khop	pf: standby kW/kVA=1.000 (18/18) ; pf: prime kW/kVA=1.000 (16/16) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1250	Datasheet: LSY22S-6	YND490D-FP228	60	22/22	20/20	khop	pf: standby kW/kVA=1.000 (22/22) ; pf: prime kW/kVA=1.000 (20/20) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1251	Datasheet: LSY26S-6	Y495D-JP201	60	26/26	24/24	khop	pf: standby kW/kVA=1.000 (26/26) ; pf: prime kW/kVA=1.000 (24/24) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1252	Datasheet: LSY31S-6	Y4100D-JP203	60	31/31	28/28	khop	pf: standby kW/kVA=1.000 (31/31) ; pf: prime kW/kVA=1.000 (28/28) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1253	Datasheet: LSY39S-6	Y4105D-JP205	60	39/39	35/35	CAN-XEM	make Perkins cho dong co Yangdong (to in Manufacturer PERKINS, Powered by LEES) ; pf: standby kW/kVA=1.000 (39/39) ; pf: prime kW/kVA=1.000 (35/35)
+a2	lees-power	1254	Datasheet: LSY46S-6	Y4102ZLD-J207	60	46/46	42/42	khop	pf: standby kW/kVA=1.000 (46/46) ; pf: prime kW/kVA=1.000 (42/42) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1255	Datasheet: LSY52S-6	Y4105ZLD-J209	60	52/52	47/47	khop	pf: standby kW/kVA=1.000 (52/52) ; pf: prime kW/kVA=1.000 (47/47) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1256	Datasheet: LSY60S-6	YD4EZLD-J211	60	60/60	55/55	khop	pf: standby kW/kVA=1.000 (60/60) ; pf: prime kW/kVA=1.000 (55/55) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1257	Datasheet: LSY77S-6	Y4110ZLD-F210	60	77/77	70/70	khop	pf: standby kW/kVA=1.000 (77/77) ; pf: prime kW/kVA=1.000 (70/70) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1258	Datasheet: LSY13S3-6	YD380D-JP192	60	13/11	12/10	khop	pf: standby kW/kVA=0.846 (11/13) ; pf: prime kW/kVA=0.833 (10/12) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1259	Datasheet: LSY14S3-6	YD385D-JP194	60	14/11	13/10	khop	pf: prime kW/kVA=0.769 (10/13) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1260	Datasheet: LSY18S3-6	YD480D-JP196	60	18/14	16/13	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1261	Datasheet: LSY21S3-6	YND485D-JP198	60	20/17	19/15	khop	pf: standby kW/kVA=0.850 (17/20) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1262	Datasheet: LSY28S3-6	YND490D-FP228	60	28/22	25/20	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1263	Datasheet: LSY33S3-6	Y495D-JP201	60	33/26	30/24	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1264	Datasheet: LSY39S3-6	Y4100D-JP203	60	39/31	35/28	CAN-XEM	make Perkins cho dong co Yangdong (to in Manufacturer PERKINS, Powered by LEES)
+a2	lees-power	1265	Datasheet: LSY49S3-6	Y4105D-JP205	60	49/39	44/35	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1266	Datasheet: LSY58S3-6	Y4102ZLD-J207	60	57/46	52/42	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1267	Datasheet: LSY65S3-6	Y4105ZLD-J209	60	65/52	59/47	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1268	Datasheet: LSY76S3-6	YD4EZLD-J211	60	75/60	69/55	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1269	Datasheet: LSY97S3-6	Y4110ZLD-F210	60	97/78	88/71	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1270	Datasheet: LSSC13S3-6	3Z1.1-G42	60	13/10	12/10	khop	power-order: standby 13/10 không lớn hơn prime 12/10 ; pf: standby kW/kVA=0.769 (10/13) ; pf: prime kW/kVA=0.833 (10/12) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1271	Datasheet: LSSC17S3-6	3ZT1.1-G42	60	17/13	15/12	khop	pf: standby kW/kVA=0.765 (13/17) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1272	Datasheet: LSSC23S3-6	4Z2.3-G21	60	23/18	20/16	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1273	Datasheet: LSSC28S3-6	4Z2.7-G21	60	28/22	25/20	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1274	Datasheet: LSSC33S3-6	4Z3.0-G21	60	33/26	30/24	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1275	Datasheet: LSSC44S3-6	4Z3.2-G21	60	44/35	40/32	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1276	Datasheet: LSSC48S3-6	4ZT3.2-G21	60	48/38	44/35	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1277	Datasheet: LSSC70S3-6	4ZT3.5-G21	60	69/55	63/50	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1278	Datasheet: LSSC88S3-6	4ZTAA4.1-G21	60	88/70	80/64	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1279	Datasheet: LSSC100S3-6	4HT4.3-G23	60	100/80	91/73	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1280	Datasheet: LSSC125S3-6	4HTAA4.3-G21	60	125/100	114/91	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1281	Datasheet: LSSC140S3-6	4HTAA4.3-G22	60	138/110	125/100	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1282	Datasheet: LSSC165S3-6	6HTAA6.5-G21	60	165/132	150/120	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1283	Datasheet: LSSC175S3-6	6HTAA6.5-G22	60	175/140	159/127	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1284	Datasheet: LSSC225S3-6	6HTAA6.5-G23	60	225/180	205/164	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1285	Datasheet: LSSC250S3-6	6DTAA8.9-G21	60	250/200	227/182	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1286	Datasheet: LSSC270S3-6	6DTAA8.9-G24	60	275/220	250/200	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1287	Datasheet: LSSC300S3-6	6DTAA8.9-G23	60	300/240	273/218	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1288	Datasheet: LSSC110S3	4ZTAA4.1-G32	50	113/90	102/82	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1289	Datasheet: LSSC340S3	6ETAA11.8-G22	50	340/272	309/247	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1290	Datasheet: LSSC375S3	6ETAA11.8-G21	50	375/300	341/273	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1291	Datasheet: LSSC410S3	6ETAA12.8-G22	50	412/330	375/300	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1292	Datasheet: LSSC440S3	6ETAA12.8-G21	50	440/352	400/320	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1293	Datasheet: LSSC500S3	6ETAA12.8-G31	50	500/400	455/364	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1294	Datasheet: LSSC550S3	6ETAA12.8-G310	50	550/440	500/400	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1295	Datasheet: LSSC560S3	6KTAA25-G36	50	563/450	511/409	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1296	Datasheet: LSSC690S3	6KTAA25-G34	50	688/550	625/500	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1297	Datasheet: LSSC750S3	6KTAA25-G33	50	750/600	682/545	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1298	Datasheet: LSSC825S3	6KTAA25-G32	50	825/660	750/600	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1299	Datasheet: LSSC880S3	6KTAA25-G31	50	900/720	818/655	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1300	Datasheet: LSSC1000S3	6KTAA25-G320	50	1000/800	909/727	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1301	Datasheet: LSYC1000S3	YC6TH1220-D31	50	1000/800	909/727	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1302	Datasheet: LSYC1125S3	YC6TH1320-D31	50	1125/900	1023/818	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1303	Datasheet: LSYC1250S3	YC6C1520-D31	50	1250/1000	1136/909	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1304	Datasheet: LSYC1375S3	YC6C1660-D31	50	1375/1100	1250/1000	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1305	Datasheet: LSYC1500S3	YC12VTD1830-D31	50	1500/1200	1364/1091	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1306	Datasheet: LSYC1625S3	YC12VTD2000-D30	50	1625/1300	1477/1182	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1307	Datasheet: LSYC1690S3	YC12VC2070-D31	50	1687/1350	1534/1227	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1308	Datasheet: LSYC1875S3	YC12VC2270-D31	50	1875/1500	1705/1364	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1309	Datasheet: LSYC2065S3	YC12VC2510-D31	50	2062/1650	1875/1500	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1310	Datasheet: LSYC2250S3	YC12VC2700-D31	50	2250/1800	2045/1636	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1311	Datasheet: LSYC2500S3	YC12VC3000-D30	50	2500/2000	2273/1818	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1312	Datasheet: LSYC2750S3	YC16VC3300-D31	50	2750/2200	2500/2000	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1313	Datasheet: LSYC3000S3	YC16VC3600-D31	50	3000/2400	2727/2182	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1314	Datasheet: LSYC3250S3	YC16VC4000-D31	50	3250/2600	2955/2364	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1315	Datasheet: LSYC3500S3	YC16VC4200-D30	50	3500/2800	3182/2545	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1316	Datasheet: LSYC3750S3	YC16VC4500-D30	50	3750/3000	3409/2727	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1317	Datasheet: LSYC4125S3	YC16VC4900-D30	50	4125/3300	3750/3000	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1318	Datasheet: LSSC375S3-6	6ETAA11.8-G21	60	375/300	341/273	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1319	Datasheet: LSSC410S3-6	6ETAA12.8-G22	60	412/330	375/300	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1320	Datasheet: LSSC550S3-6	6ETAA12.8-G310.1	60	550/440	500/400	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1321	Datasheet: LSYC1125S3-6	YC6TH1350-D33	60	1125/900	1023/818	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1322	Datasheet: LSYC1250S3-6	YC12VTD1500-D32	60	1250/1000	1136/909	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1323	Datasheet: LSYC1375S3-6	YC12VTD1680-D32	60	1375/1100	1250/1000	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1324	Datasheet: LSYC1500S3-6	YC12VTD1860-D32	60	1500/1200	1364/1091	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1325	Datasheet: LSYC1625S3-6	YC12VTD2070-D32	60	1625/1300	1477/1182	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1326	Datasheet: LSYC1875S3-6	YC16VTD2270-D32	60	1875/1500	1705/1364	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1327	Datasheet: LSYC2060S3-6	YC16VTD2510-D32	60	2062/1650	1875/1500	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1328	Datasheet: LSYC2250S3-6	YC16VTD2700-D32	60	2250/1800	2045/1636	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1329	Datasheet: LSYC3250S3-6	YC16VC4000-D31	60	3250/2600	2955/2364	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1330	Datasheet: LSYC3500S3-6	YC16VC4200-D30	60	3500/2800	3182/2545	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1331	Datasheet: LSYC4125S3-6	YC16VC4900-D30	60	4125/3300	3750/3000	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1332	Datasheet: LSYC4500S3-6	YC16VTF5400-D32	60	4500/3600	4091/3273	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1333	Datasheet: LSC1675S3	KTA50-GS8	50	1675/1340	1500/1200	khop	
+a2	lees-power	1334	Datasheet: LSP1250S3	4008-30TAG3	50	1250/1000	1125/900	khop	
+a2	lees-power	1335	Datasheet: LSP1400S3	4012-46TWG2A	50	1400/1120	1250/1000	khop	
+a2	lees-power	1336	Datasheet: LSP1650S3	4012-46TAG2A	50	1650/1320	1500/1200	khop	
+a2	lees-power	1337	Datasheet: LSP1875S3	4012-46TAG3A	50	1875/1500	1705/1364	khop	
+a2	lees-power	1338	Datasheet: LSP2000S3	4016TAG1A	50	2000/1600	1850/1480	khop	
+a2	lees-power	1339	Datasheet: LSP2250S3	4016TAG2A	50	2250/1800	2000/1600	khop	
+a2	lees-power	1340	Datasheet: LSP2500S3	4016-61TRG3	50	2475/1980	2250/1800	khop	
+a2	lees-power	1341	Datasheet: LSC100S3	6BT5.9-G1	50	100/80	91/73	khop	
+a2	lees-power	1342	Datasheet: LSC110S3	6BT5.9-G2	50	110/88	100/80	khop	
+a2	lees-power	1343	Datasheet: LSC200S3	6CTA8.3-G2	50	200/160	182/145	khop	
+a2	lees-power	1344	Datasheet: LSC275S3	6LTAA8.9-G3	50	275/220	250/200	khop	
+a2	lees-power	1345	Datasheet: LSC40S3-6	4B3.9-G12	60	38/30	35/28	khop	
+a2	lees-power	1346	Datasheet: LSC230S3-6	6CTAA8.3-G2	60	230/184	209/167	khop	
+a2	lees-power	1347	Datasheet: LSC275S3-6	6CTAA8.3-G9	60			khop	khong doc cong suat (to bo lo hoac to tu mau thuan)
+a2	lees-power	1348	Datasheet: LSC285S3-6	6LTAA8.9-G2	60	285/228	259/207	khop	
+a2	lees-power	1349	Datasheet: LSP625S3-6	2506C-E15TAG3	60	625/500	568/455	khop	
+a2	lees-power	1350	Datasheet: LSM506S3	10V1600G10F	50	506/405	460/368	khop	
+a2	lees-power	1351	Datasheet: LSM550S3	10V1600G20F	50	550/440	500/400	khop	
+a2	lees-power	1352	Datasheet: LSM660S3	12V1600G10F	50	660/528	600/480	khop	
+a2	lees-power	1353	Datasheet: LSM732S3	12V1600G20F	50	732/585	665/532	khop	
+a2	lees-power	1354	Datasheet: LSIM940S3	12V1600G11F	50	940/752	855/684	khop	
+a2	lees-power	1355	Datasheet: LSV275S3	TAD841GE	50	275/220	250/200	khop	
+a2	lees-power	1356	Datasheet: LSV330S3	TAD842GE	50	330/264	300/240	khop	
+a2	lees-power	1357	Datasheet: LSV350S3	TAD843GE	50	350/280	318/255	khop	
+a2	lees-power	1358	Datasheet: LSV385S3	TAD1342GE-B	50	385/308	350/280	khop	
+a2	lees-power	1359	Datasheet: LSV415S3	TAD1343GE-B	50	415/332	377/302	khop	
+a2	lees-power	1360	Datasheet: LSV450S3	TAD1344GE-B	50	450/360	409/327	khop	
+a2	lees-power	1361	Datasheet: LSV505S3	TAD1345GE-B	50	500/400	455/364	khop	
+a2	lees-power	1362	Datasheet: LSV550S3	TAD1346GE	50	550/440	500/400	khop	
+a2	lees-power	1363	Datasheet: LSV650S3	TAD1642GE-B	50	650/520	591/473	khop	
+a2	lees-power	1364	Datasheet: LSV715S3	TWD1644GE	50	715/572	650/520	khop	
+a2	lees-power	1365	Datasheet: LSV833S3	TWD1744GE	50	833/666	757/606	khop	
+a2	lees-power	1366	Datasheet: LSV280S3-6	TAD841GE	60	278/222	253/202	khop	
+a2	lees-power	1367	Datasheet: LSV330S3-6	TAD842GE	60	330/264	300/240	khop	
+a2	lees-power	1368	Datasheet: LSV350S3-6	TAD843GE	60	350/280	318/255	khop	
+a2	lees-power	1369	Datasheet: LSV380S3-6	TAD1341GE-B	60	380/304	345/276	khop	
+a2	lees-power	1370	Datasheet: LSV440S3-6	TAD1342GE-B	60	440/352	400/320	khop	
+a2	lees-power	1371	Datasheet: LSV455S3-6	TAD1343GE-B	60	455/364	414/331	khop	
+a2	lees-power	1372	Datasheet: LSV500S3-6	TAD1344GE-B	60	500/400	455/364	khop	
+a2	lees-power	1373	Datasheet: LSV510S3-6	TAD1345GE-B	60	510/408	464/371	khop	
+a2	lees-power	1374	Datasheet: LSV630S3-6	TAD1641GE-B	60	630/504	573/458	khop	
+a2	lees-power	1375	Datasheet: LSV700S3-6	TAD1642GE-B	60	700/560	636/509	khop	
+a2	lees-power	1376	Datasheet: LSV881S3-6	TWD1744GE	60	881/705	801/641	khop	
+a2	lees-power	1377	Datasheet: LSP385S3	2206C-E13TAG2	50	385/308	350/280	khop	
+a2	lees-power	1378	Datasheet: LSP450S3	2206C-E13TAG3	50	450/360	400/320	khop	
+a2	lees-power	1379	Datasheet: LSP500S3	2506C-E15TAG1	50	500/400	450/360	khop	
+a2	lees-power	1380	Datasheet: LSP550S3	2506C-E15TAG2	50	550/440	500/400	khop	
+a2	lees-power	1381	Datasheet: LSP660S3	2806C-E18TAG1A	50	660/528	600/480	khop	
+a2	lees-power	1382	Datasheet: LSP715S3	2806A-E18TAG2	50	715/572	650/520	khop	
+a2	lees-power	1383	Datasheet: LSP880S3	4006-23TAG3A	50	880/704	800/640	khop	
+a2	lees-power	1384	Datasheet: LSDS825S3-6	DP222LA	60	825/660	750/600	khop	
+a2	lees-power	1385	Datasheet: LSDS880S3-6	DP222LB	60	880/704	800/640	khop	
+a2	lees-power	1386	Datasheet: LSC1375S3	QSK38-G5	50	1375/1100	1250/1000	khop	
+a2	lees-power	1387	Datasheet: LSC1675S3	KTA50-G8	50	1650/1320	1375/1100	khop	
+a2	lees-power	1388	Datasheet: LSIC1100S3-1	QST30-G4	50	1100/880	1000/800	khop	
+a2	lees-power	1389	Datasheet: LSIC1100S3	KTA38-G5	50	1100/880	1000/800	khop	
+a2	lees-power	1390	Datasheet: LSIC1410S3	KTA50-G3	50	1410/1128	1282/1025	khop	
+a2	lees-power	1391	Datasheet: LSIC1650S3	QSK50-G4	50	1650/1320	1500/1200	khop	
+a2	lees-power	1392	Datasheet: LSIC1825S3	QSK50-G7	50	1825/1460	1659/1327	khop	
+a2	lees-power	1393	Datasheet: LSIC2000S3	QSK60-G3	50	2000/1600	1818/1455	khop	
+a2	lees-power	1394	Datasheet: LSIC2250S3	QSK60-G4	50	2250/1800	2045/1636	khop	
+a2	lees-power	1395	Datasheet: LSIC1565S3-6	QSK50-G2	60	1565/1252	1423/1138	khop	
+a2	lees-power	1396	Datasheet: LSIC2500S3-6E	QSK50-G24	60	2500/2000	2273/1818	khop	
+a2	lees-power	1397	Datasheet: LSP10S3-E	403D-11G	50	10/8	9/7	khop	
+a2	lees-power	1398	Datasheet: LSP14S3	403A-15G1	50	14/11	13/10	khop	pf: prime kW/kVA=0.769 (10/13)
+a2	lees-power	1399	Datasheet: LSP22S3	404A-22G1	50	22/18	20/16	khop	
+a2	lees-power	1400	Datasheet: LSP30S3-E	404D-22TG	50	30/24	27/22	khop	
+a2	lees-power	1401	Datasheet: LSP275S3	1206A-E70TTAG3	50	275/220	250/200	khop	
+a2	lees-power	1402	Datasheet: LSP17S3-6	403D-15G	60	17/14	16/13	khop	
+a2	lees-power	1403	Datasheet: LSP70S3-6	1104D-44TG1	60			khop	khong doc cong suat (to bo lo hoac to tu mau thuan)
+a2	lees-power	1404	Datasheet: LSP75S3-6	1103A-33TG2	60	75/60	68/55	khop	
+a2	lees-power	1405	Datasheet: LSP84S3-6	1104A-44TG1	60	84/67	76/61	khop	
+a2	lees-power	1406	Datasheet: LSP100S3-6	1104A-44TG2	60	100/80	91/73	khop	
+a2	lees-power	1407	Datasheet: LSP170S3-6	1106A-70TG1	60	169/135	154/123	khop	
+a2	lees-power	1408	Datasheet: LSP250S3-6	1106D-E70TAG5	60	250/200	227/182	khop	
+a2	lees-power	1409	Datasheet: LSIM1000S3	12V1600G21F	50	1000/800	909/727	khop	
+a2	lees-power	1410	Datasheet: LSIM1125S3	12V1600G31F	50	1125/900	1023/818	khop	
+a2	lees-power	1411	Datasheet: LSM1375S3	18V2000G26F	50	1375/1100	1250/1000	khop	
+a2	lees-power	1412	Datasheet: LSM1500S3	12V4000G23RF	50	1500/1200	1364/1091	khop	
+a2	lees-power	1413	Datasheet: LSM1800S3	12V4000G23F	50	1800/1440	1636/1309	khop	
+a2	lees-power	1414	Datasheet: LSM2000S3	12V4000G63F	50	2000/1600	1818/1455	khop	
+a2	lees-power	1415	Datasheet: LSM2250S3	16V4000G23F	50	2255/1804	2050/1640	khop	
+a2	lees-power	1416	Datasheet: LSM2500S3	16V4000G63F	50	2500/2000	2273/1818	khop	
+a2	lees-power	1417	Datasheet: LSM2750S3	20V4000G23F	50	2750/2200	2500/2000	khop	
+a2	lees-power	1418	Datasheet: LSM3025S3	20V4000G63F	50	3025/2420	2750/2200	khop	
+a2	lees-power	1419	Datasheet: LSM3300S3	20V4000G63LF	50	3300/2640	3000/2400	khop	
+a2	lees-power	1420	Datasheet: LSM1925S3-6	12V4000G43S	60	1925/1540	1750/1400	khop	
+a2	lees-power	1421	Datasheet: LSM2200S3-6	12V4000G83S	60	2200/1760	2000/1600	khop	
+a2	lees-power	1422	Datasheet: LSM2550S3-6	16V4000G43S	60	2550/2040	2318/1855	khop	
+a2	lees-power	1423	Datasheet: LSM2890S3-6	16V4000G83S	60	2890/2312	2627/2102	khop	
+a2	lees-power	1424	Datasheet: LSM3160S3-6	20V4000G43S	60	3160/2528	2873/2298	khop	
+a2	lees-power	1425	Datasheet: LSM3850S3-6	20V4000G83LS	60	3850/3080	3500/2800	khop	
+a2	lees-power	1426	Datasheet: LSC250S3-6	6CTAA8.3-G2	60	250/200	230/184	khop	
+a2	lees-power	1427	Datasheet: LSC310S3	NTA855-G1A	50	312/250	284/227	khop	
+a2	lees-power	1428	Datasheet: LSC375S3	NTA855-G2A	50	375/300	341/273	khop	
+a2	lees-power	1429	Datasheet: LSC410S3	KTA19-G2	50	412/330	375/300	khop	
+a2	lees-power	1430	Datasheet: LSC475S3	6ZTAA13-G2	50	475/380	432/345	khop	
+a2	lees-power	1431	Datasheet: LSC500S3-1	QSZ13-G5	50	500/400	455/364	khop	
+a2	lees-power	1432	Datasheet: LSC550DS3-1	QSZ13-G10	50	550/440	500/400	khop	
+a2	lees-power	1433	Datasheet: LSC650S3	KTAA19-G6	50	650/520	591/473	khop	
+a2	lees-power	1434	Datasheet: LSC680S3	KTAA19-G6A	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan)
+a2	lees-power	1435	Datasheet: LSIC550S3	QSX15G8	50	550/440	500/400	khop	
+a2	lees-power	1436	Datasheet: LSIC700S3	VTA28G5	50	700/560	636/509	khop	
+a2	lees-power	1437	Datasheet: LSIC825S3	VTA28-G6	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan)
+a2	lees-power	1438	Datasheet: LSIC880S3	QSK23-G3	50	880/704	800/640	khop	
+a2	lees-power	1439	Datasheet: LSC460S3-6	QSG12-G3	60	463/370	421/337	khop	
+a2	lees-power	1440	Datasheet: LSC520S3-6	QSG12-G4	60	523/418	475/380	khop	
+a2	lees-power	1441	Datasheet: LSC525S3-6	QSZ13-G5	60	525/420	477/382	khop	
+a2	lees-power	1442	Datasheet: LSC690S3-6	KTAA19-G5	60	688/550	625/500	khop	
+a2	lees-power	1443	Datasheet: LSC720S3-6	QSK19-G4	60	720/576	655/524	khop	
+a2	lees-power	1444	Datasheet: LSC750S3-6E	QSK19-G5	60	750/600	682/545	khop	
+a2	lees-power	1445	Datasheet: LSC800S3-6	QSK19-G8	60	800/640	727/582	khop	
+a2	lees-power	1446	Datasheet: LSC850S3-6	KT38-G	60	850/680	773/618	khop	
+a2	lees-power	1447	Datasheet: LSIC750S3-6	VTA28G5	60	750/600	682/545	khop	
+a2	lees-power	1448	Datasheet: LSSM750S3	S6R2-PTA-C	50	750/600	660/528	khop	brand: tờ "SME" ≠ makes ""
+a2	lees-power	1449	Datasheet: LSSM825S3	S6R2-PTAA-C	50	825/660	750/600	khop	brand: tờ "SME" ≠ makes ""
+a2	lees-power	1450	Datasheet: LSSM1375S3	S12R-PTA-C	50	1375/1100	1250/1000	khop	brand: tờ "SME" ≠ makes ""
+a2	lees-power	1451	Datasheet: LSSM1500S3	S12R-PTA2-C	50	1500/1200	1375/1100	khop	brand: tờ "SME" ≠ makes ""
+a2	lees-power	1452	Datasheet: LSSM1650S3	S12R-PTAA2-C	50	1650/1320	1500/1200	khop	brand: tờ "SME" ≠ makes ""
+a2	lees-power	1453	Datasheet: LSSM1915S3	S16R-PTA-C	50	1915/1532	1740/1392	khop	brand: tờ "SME" ≠ makes ""
+a2	lees-power	1454	Datasheet: LSSM2000S3	S16R-PTA2-C	50	2000/1600	1875/1500	khop	brand: tờ "SME" ≠ makes ""
+a2	lees-power	1455	Datasheet: LSSM2250S3	S16R-PTAA2-C	50	2250/1800	2000/1600	khop	brand: tờ "SME" ≠ makes ""
+a2	lees-power	1456	Datasheet: LSSM2500S3	S16R2-PTAW-C	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan) ; brand: tờ "SME" ≠ makes "" ; geom-sheet: (chỉ ghi chú: tờ tự lệch hình học 65.37 vs 79.9; nòng 170,180 xy 16)
+a2	lees-power	1457	Datasheet: LSSC55S3	4ZT3.5-G21	50	55/44	50/40	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1458	Datasheet: LSSC350S3	6ETAA10.4-G22	50	350/280	318/255	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1459	Datasheet: LSSC625S3	6KTAA25-G35	50	625/500	568/455	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1460	Datasheet: LSSC72S3-6	4HT4.3-G22	60	75/60	68/55	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1461	Datasheet: LSSC350S3-6	6ETAA10.4-G21	60	350/280	318/255	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1462	Datasheet: LSSC625S3-6	6KTAA25-G311	60	625/500	568/455	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1463	Datasheet: LSC70S3-E	QSB3.9-G2	50	70/56	60/48	khop	
+a2	lees-power	1464	Datasheet: LSC90S3-E	QSB3.9-G3	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan) ; power: tờ {"standby":{"kVA":90,"kW":72},"prime":{"kVA":80,"kW":64}} ≠ bản ghi {}
+a2	lees-power	1465	Datasheet: LSP14S3-E	404D-22G	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan) ; power: tờ {"standby":{"kVA":13.75,"kW":10},"prime":{"kVA":12.5,"kW":11}} ≠ bản ghi {} ; power-order: standby 13.75/10 không lớn hơn prime 12.5/11 ; pf: standby kW/kVA=0.727 (10/13.75) ; pf: prime kW/kVA=0.880 (11/12.5)
+a2	lees-power	1466	Datasheet: LSP22S3-E	404D-22G	50	22/17.6	20/16	khop	
+a2	lees-power	1467	Datasheet: LSP88S3-E	1104D-44TG2	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan)
+a2	lees-power	1468	Datasheet: LSC28S3-6	4B3.9-G11	60	28/22	25/20	khop	
+a2	lees-power	1469	Datasheet: LSC38S3-6	4B3.9-G12	60	38/30	35/28	khop	
+a2	lees-power	1470	Datasheet: LSP85S3-6	1104A-44TG1	60	85/68	78/62	khop	
+a2	lees-power	1471	Datasheet: LSIC3000S3	QSK78-G9	50	3000/2400	2750/2200	khop	
+a2	lees-power	1472	Datasheet: LSP1500S3	4012-46TWG3A	50	1500/1200	1350/1080	khop	
+a2	lees-power	1473	Datasheet: LSM1100S3	16V2000G65	50	1100/880	1000/800	khop	
+a2	lees-power	1474	Datasheet: LSM1250S3	18V2000G65	50	1250/1000	1100/880	khop	
+a2	lees-power	1475	Datasheet: LSM2780S3	20V4000G23	50	2780/2224	2500/2000	khop	
+a2	lees-power	1476	Datasheet: LSM3050S3	20V4000G63	50	3050/2440	2750/2200	khop	
+a2	lees-power	1477	Datasheet: LSIM1375S3	18V2000G26F	50	1375/1100	1237/990	khop	geom-sheet: (chỉ ghi chú: tờ tự lệch hình học 27.19 vs 40; nòng 136,156 xy 12)
+a2	lees-power	1478	Datasheet: LSIM1500S3	12V4000G14RF	50	1500/1200	1350/1080	khop	
+a2	lees-power	1479	Datasheet: LSIM1800S3	12V4000G14F	50	1800/1440	1610/1288	khop	
+a2	lees-power	1480	Datasheet: LSIM2000S3	12V4000G24F	50	2000/1600	1800/1440	khop	
+a2	lees-power	1481	Datasheet: LSIM2250S3	16V4000G14F	50	2250/1800	2050/1640	khop	
+a2	lees-power	1482	Datasheet: LSIM2500S3	16V4000G24F	50	2500/2000	2250/1800	khop	
+a2	lees-power	1483	Datasheet: LSIM2750S3	20V4000G14F	50	2780/2224	2500/2000	khop	
+a2	lees-power	1484	Datasheet: LSIM3080S3	20V4000G24F	50	3050/2440	2750/2200	khop	
+a2	lees-power	1485	Datasheet: LSIM3300S3	20V4000G34F	50	3300/2640	3000/2400	khop	
+a2	lees-power	1486	Datasheet: LSIM3575S3	20V4000G44F	50	3575/2860	3250/2600	khop	
+a2	lees-power	1487	Datasheet: LSC2000S3-6	QSK50-G6	60	2000/1600	1820/1456	khop	
+a2	lees-power	1488	Datasheet: LSIC2125S3-6	QSK60-G5	60	2125/1700	1938/1550	khop	
+a2	lees-power	1489	Datasheet: LSIC3125S3-6	QSK78-G8	60	3125/2500	2920/2336	khop	
+a2	lees-power	1490	Datasheet: LSM1020S3-6	12V2000G85	60	1020/816	930/744	khop	
+a2	lees-power	1491	Datasheet: LSM1160S3-6	16V2000G45	60	1160/928	1000/800	khop	
+a2	lees-power	1492	Datasheet: LSM1280S3-6	16V2000G85	60	1280/1024	1160/928	khop	
+a2	lees-power	1493	Datasheet: LSM1965S3-6	12V4000G43	60	1965/1572	1730/1384	khop	
+a2	lees-power	1494	Datasheet: LSM2175S3-6	12V4000G83	60	2175/1740	1975/1580	khop	
+a2	lees-power	1495	Datasheet: LSM2615S3-6	16V4000G43	60	2615/2092	2315/1852	khop	
+a2	lees-power	1496	Datasheet: LSM3140S3-6	20V4000G43	60	3140/2512	2850/2280	khop	
+a2	lees-power	1497	Datasheet: LSM3450S3-6	20V4000G83	60	3450/2760	3140/2512	khop	
+a2	lees-power	1498	Datasheet: LSM4000S3-6	20V4000G83L	60	4000/3200	3465/2772	khop	
+a2	lees-power	1499	Datasheet: LSIM1925S3-6	12V4000G14S	60	1925/1540	1750/1400	khop	
+a2	lees-power	1500	Datasheet: LSIM2200S3-6	12V4000G24S	60	2200/1760	2000/1600	khop	
+a2	lees-power	1501	Datasheet: LSIM2550S3-6	16V4000G14S	60	2550/2040	2315/1852	khop	
+a2	lees-power	1502	Datasheet: LSIM2890S3-6	16V4000G24S	60	2890/2312	2625/2100	khop	
+a2	lees-power	1503	Datasheet: LSIM3160S3-6	20V4000G14S	60	3160/2528	2875/2300	khop	
+a2	lees-power	1504	Datasheet: LSIM3520S3-6	20V4000G24S	60	3520/2816	3200/2560	khop	
+a2	lees-power	1505	Datasheet: LSIM3850S3-6	20V4000G44S	60	3850/3080	3500/2800	khop	
+a2	lees-power	1506	Datasheet: LSC305S3	NTA855-G1A	50	305/244	275/220	khop	
+a2	lees-power	1507	Datasheet: LSC385S3	NTA855-G2A	50	385/308	350/280	khop	
+a2	lees-power	1508	Datasheet: LSC400S3-E	QSZ13-G6	50	400/320	360/288	khop	
+a2	lees-power	1509	Datasheet: LSC450S3-E	QSZ13-G7	50	450/360	400/320	khop	
+a2	lees-power	1510	Datasheet: LSC500S3	QSZ13-G3	50	500/400	475/380	khop	
+a2	lees-power	1511	Datasheet: LSC688S3	KTAA19-G6A	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan)
+a2	lees-power	1512	Datasheet: LSP450S3-E	2206D-E13TAG3	50	450/360	400/320	khop	
+a2	lees-power	1513	Datasheet: LSP550S3-E	2506D-E15TAG2	50	550/440	500/400	khop	
+a2	lees-power	1514	Datasheet: LSP825S3	4006-23TAG2A	50	825/660	750/600	khop	
+a2	lees-power	1515	Datasheet: LSDS310S3	P126TI	50	310/246.4	272/217.6	khop	
+a2	lees-power	1516	Datasheet: LSDS583S3	DP158LD	50	583/466	529/423	khop	
+a2	lees-power	1517	Datasheet: LSDS632S3	DP180LA	50	632/506	573/459	khop	
+a2	lees-power	1518	Datasheet: LSDS828S3	DP222LC	50	828/663	751/601	khop	
+a2	lees-power	1519	Datasheet: LSV655S3	TAD1642GE	50	655/524	595/476	khop	
+a2	lees-power	1520	Datasheet: LSV400S3-E	TAD1352GE	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan) ; power: tờ {"standby":{"kVA":400,"kW":320},"prime":{"kVA":365,"kW":325}} ≠ bản ghi {} ; power-order: standby 400/320 không lớn hơn prime 365/325 ; pf: prime kW/kVA=0.890 (325/365)
+a2	lees-power	1521	Datasheet: LSV420S3-E	TAD1354GE	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan) ; power: tờ {"standby":{"kVA":420,"kW":336},"prime":{"kVA":380,"kW":325}} ≠ bản ghi {} ; pf: prime kW/kVA=0.855 (325/380)
+a2	lees-power	1522	Datasheet: LSV460S3-E	TAD1355GE	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan) ; power: tờ {"standby":{"kVA":460,"kW":368},"prime":{"kVA":390,"kW":354}} ≠ bản ghi {} ; pf: prime kW/kVA=0.908 (354/390)
+a2	lees-power	1523	Datasheet: LSV550S3-E	TAD1651GE	50	550/440	500/400	khop	
+a2	lees-power	1524	Datasheet: LSV660S3-E	TWD1652GE	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan)
+a2	lees-power	1525	Datasheet: LSM715S3	12V1600G20F	50	715/572	650/520	khop	
+a2	lees-power	1526	Datasheet: LSM880S3	12V2000G65	50	880/704	800/640	khop	
+a2	lees-power	1527	Datasheet: LSM1000S3	16V2000G25	50	1000/800	900/720	khop	
+a2	lees-power	1528	Datasheet: LSIM500S3	10V1600G10F	50	500/400	450/360	khop	
+a2	lees-power	1529	Datasheet: LSIM550S3	10V1600G20F	50	550/440	500/400	khop	
+a2	lees-power	1530	Datasheet: LSIM650S3	12V1600G10F	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan) ; power: tờ {"standby":{"kVA":650,"kW":520},"prime":{"kVA":650,"kW":520}} ≠ bản ghi {} ; power-order: standby 650/520 không lớn hơn prime 650/520 ; geom-sheet: (chỉ ghi chú: tờ tự lệch hình học 28.06 vs 17.5; nòng 122,150 xy 16)
+a2	lees-power	1531	Datasheet: LSY300S3	YM6S4LF-D	50	300/240	275/220	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1532	Datasheet: LSY360S3	YM6S9L-D	50	360/288	325/260	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1533	Datasheet: LSY412S3	YM6S9LF-D	50	400/320	360/288	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1534	Datasheet: LSC688S3-6	QSK19-G4	60	688/550	625/500	khop	
+a2	lees-power	1535	Datasheet: LSP395S3-6	1706A-E93TAG1	60	395/316	357/285.6	khop	
+a2	lees-power	1536	Datasheet: LSP626S3-6	2506C-E15TAG3	60	626/501	569/455	khop	
+a2	lees-power	1537	Datasheet: LSM900S3-6	12V2000G45	60	900/717	815/652	khop	
+a2	lees-power	1538	Datasheet: LSY312S3-6	YM6S4LF-D	60	312.5/250	287.5/230	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1539	Datasheet: LSY350S3-6	YM6S9L-D119EE	60	350/280	318/254	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1540	Datasheet: LSY385S3-6	YM6S9L-D119BEE	60	385/308	350/280	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1541	Datasheet: LSY400S3-6	YM6S9LF-D119EF	60	400/320	360/288	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1542	Datasheet: LSY440S3-6	YM6S9LF-D	60	440/352	400/320	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1543	Datasheet: LSC1675S3-1	KTA50-GS8	50	1650/1320	1475/1180	khop	
+a2	lees-power	1544	Datasheet: LSC1875S3	KTA50-G15A	50	1875/1500	1675/1340	khop	
+a2	lees-power	1545	Datasheet: LSC2000S3	KTA50-G16A	50	2000/1600	1875/1500	khop	
+a2	lees-power	1546	Datasheet: LSC110S3-E	QSB5.9-G2	50	110/88	100/80	khop	
+a2	lees-power	1547	Datasheet: LSC140S3-E	QSB5.9-G3	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan) ; power: tờ {"standby":{"kVA":140,"kW":112},"prime":{"kVA":125,"kW":120}} ≠ bản ghi {} ; power-order: standby 140/112 không lớn hơn prime 125/120 ; pf: prime kW/kVA=0.960 (120/125)
+a2	lees-power	1548	Datasheet: LSC165S3-E	QSB6.7-G3	50	165/132	150/120	khop	geom-sheet: (chỉ ghi chú: tờ tự lệch hình học 5.88 vs 6.7; nòng 102,120 xy 6)
+a2	lees-power	1549	Datasheet: LSC200S3-E	QSB6.7-G4	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan) ; geom-sheet: (chỉ ghi chú: tờ tự lệch hình học 5.88 vs 6.7; nòng 102,120 xy 6)
+a2	lees-power	1550	Datasheet: LSC220S3-E	QSL8.9-G2	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan)
+a2	lees-power	1551	Datasheet: LSC250S3-E	QSL8.9-G3	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan)
+a2	lees-power	1552	Datasheet: LSC275S3-E	QSL8.9-G4	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan)
+a2	lees-power	1553	Datasheet: LSP110S3-E	1104D-E44TAG2	50	110/88	100/80	khop	
+a2	lees-power	1554	Datasheet: LSP155S3-E	1106D-E70TG2	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan) ; power: tờ {"standby":{"kVA":148,"kW":108},"prime":{"kVA":135,"kW":118.4}} ≠ bản ghi {} ; power-order: standby 148/108 không lớn hơn prime 135/118.4 ; pf: standby kW/kVA=0.730 (108/148) ; pf: prime kW/kVA=0.877 (118.4/135)
+a2	lees-power	1555	Datasheet: LSP170S3-E	1106D-E70TAG3	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan) ; power: tờ {"standby":{"kVA":165,"kW":120},"prime":{"kVA":150,"kW":132}} ≠ bản ghi {} ; power-order: standby 165/120 không lớn hơn prime 150/132 ; pf: standby kW/kVA=0.727 (120/165) ; pf: prime kW/kVA=0.880 (132/150)
+a2	lees-power	1556	Datasheet: LSP200S3-E	1106D-E70TAG4	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan)
+a2	lees-power	1557	Datasheet: LSP250S3	1206A-E70TTAG2	50	250/200	230/184	khop	
+a2	lees-power	1558	Datasheet: LSP250S3-E	1206D-E70TTAG2	50	250/200	230/184	khop	
+a2	lees-power	1559	Datasheet: LSP275S3-E	1206D-E70TTAG2	50	275/220	250/200	khop	
+a2	lees-power	1560	Datasheet: LSV165S3	TAD731GE	50	165/132	150/120	khop	
+a2	lees-power	1561	Datasheet: LSV205S3	TAD732GE	50	205/164	185/148	khop	
+a2	lees-power	1562	Datasheet: LSV225S3	TAD733GE	50	225/180	200/160	khop	
+a2	lees-power	1563	Datasheet: LSV165S3-E	TAD751GE	50	165/132	150/120	khop	
+a2	lees-power	1564	Datasheet: LSV200S3-E	TAD752GE	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan) ; power: tờ {"standby":{"kVA":200,"kW":160},"prime":{"kVA":185,"kW":162}} ≠ bản ghi {} ; power-order: standby 200/160 không lớn hơn prime 185/162 ; pf: prime kW/kVA=0.876 (162/185)
+a2	lees-power	1565	Datasheet: LSV225S3-E	TAD753GE	50	225/180	200/160	khop	
+a2	lees-power	1566	Datasheet: LSY110S3	LR4M3L-D	50	110/88	100/80	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1567	Datasheet: LSY165S3	LR6M3L-D	50	165/132	150/120	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1568	Datasheet: LSY220S3	YM6H4L-D	50	220/176	200/160	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1569	Datasheet: LSY275S3	YM6S4L-D	50	275/220	250/200	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1570	Datasheet: LSC300S3-6	6LTAA8.9-G2	60	300/228	273/208	khop	pf: standby kW/kVA=0.760 (228/300) ; pf: prime kW/kVA=0.762 (208/273)
+a2	lees-power	1571	Datasheet: LSP105S3-6	1104A-44TG2	60	105/82	93/74	khop	
+a2	lees-power	1572	Datasheet: LSDS250S3-6	P086TI	60	250/200	225/180	khop	geom-sheet: (chỉ ghi chú: tờ tự lệch hình học 3.41 vs 8.07; nòng 98,113 xy 4)
+a2	lees-power	1573	Datasheet: LSV175S3-6	TAD731GE	60	175/140	158/126	khop	
+a2	lees-power	1574	Datasheet: LSV190S3-6	TAD751GE	60	190/152	175/140	khop	
+a2	lees-power	1575	Datasheet: LSV225S3-6E	TAD752GE	60	225/180	205/164	khop	
+a2	lees-power	1576	Datasheet: LSV230S3-6	TAD732GE	60	230/184	210/168	khop	
+a2	lees-power	1577	Datasheet: LSV250S3-6	TAD733GE	60	250/200	221/177	khop	
+a2	lees-power	1578	Datasheet: LSV255S3-6E	TAD753GE	60	255/204	225/180	khop	
+a2	lees-power	1579	Datasheet: LSV275S3-6	TAD734GE	60	275/220	250/200	khop	
+a2	lees-power	1580	Datasheet: LSV285S3-6E	TAD754GE	60	285/228	250/200	khop	
+a2	lees-power	1581	Datasheet: LSY125S3-6	LR4M3L-D	60	125/100	110/88	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1582	Datasheet: LSY165S3-6	LR6M3L-D	60	165/132	150/120	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1583	Datasheet: LSY220S3-6	YM6H4L-D	60	220/176	200/160	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1584	Datasheet: LSY250S3-6	YM6H4LF-D	60	250/200	220/176	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1585	Datasheet: LSY275S3-6	YM6S4L-D	60	275/220	250/200	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1586	Datasheet: LSC110S3-E	QSB3.9-G39	50	110/88	100/80	khop	
+a2	lees-power	1587	Datasheet: LSSC450S3-6	6ETAA12.8-G22	60	450/360	409/327	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1588	Datasheet: LSP10S3-E	403D-15G	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan) ; power: tờ {"standby":{"kVA":10,"kW":7.2},"prime":{"kVA":9,"kW":8}} ≠ bản ghi {} ; power-order: standby 10/7.2 không lớn hơn prime 9/8 ; pf: standby kW/kVA=0.720 (7.2/10) ; pf: prime kW/kVA=0.889 (8/9)
+a2	lees-power	1589	Datasheet: LSY8S	YD380D	50	7.9/7.9	7.2/7.2	khop	pf: standby kW/kVA=1.000 (7.9/7.9) ; pf: prime kW/kVA=1.000 (7.2/7.2) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1590	Datasheet: LSY10S	YD385D	50	9.5/9.5	8.6/8.6	khop	pf: standby kW/kVA=1.000 (9.5/9.5) ; pf: prime kW/kVA=1.000 (8.6/8.6) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1591	Datasheet: LSY12S	YD480D	50	12.3/12.3	11.2/11.2	khop	pf: standby kW/kVA=1.000 (12.3/12.3) ; pf: prime kW/kVA=1.000 (11.2/11.2) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1592	Datasheet: LSY15S	YND485D	50	15/15	13.6/13.6	khop	pf: standby kW/kVA=1.000 (15/15) ; pf: prime kW/kVA=1.000 (13.6/13.6) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1593	Datasheet: LSY18S	YND490D	50	18.4/18.4	16.8/16.8	khop	pf: standby kW/kVA=1.000 (18.4/18.4) ; pf: prime kW/kVA=1.000 (16.8/16.8) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1594	Datasheet: LSY22S	Y495D	50	22/22	20/20	khop	pf: standby kW/kVA=1.000 (22/22) ; pf: prime kW/kVA=1.000 (20/20) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1595	Datasheet: LSY25S	Y4100D	50	24.6/24.6	22.4/22.4	khop	pf: standby kW/kVA=1.000 (24.6/24.6) ; pf: prime kW/kVA=1.000 (22.4/22.4) ; brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1596	Datasheet: LSY11S3	YD380D	50	11/8.8	10/8	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1597	Datasheet: LSY12S3	YD385D	50	12.1/9.7	11/8.8	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1598	Datasheet: LSY15S3	YD480D	50	14.9/11.9	13.5/10.8	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1599	Datasheet: LSY18S3	YND485D	50	17.6/14.1	16/12.8	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1600	Datasheet: LSY23S3	YND490D	50	23.1/18.5	21/16.8	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1601	Datasheet: LSY33S3	Y4100D	50	33/26.4	30/24	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1602	Datasheet: LSY41S3	Y4105D	50	41.3/33	37.5/30	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1603	Datasheet: LSY55S3	Y4102ZLD	50	55/44	50/40	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1604	Datasheet: LSY60S3	Y4105ZLD	50	60/48	55/44	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1605	Datasheet: LSY70S3	YD4EZLD	50	70/56	63/50.4	khop	brand: tờ "LEES" ≠ makes ""
+a2	lees-power	1606	Datasheet: LSY88S3	Y4110ZLD	50	88/70.4	80/64	khop	brand: tờ "LEES" ≠ makes "" ; geom-sheet: (chỉ ghi chú: tờ tự lệch hình học 4.49 vs 4.3; nòng 110,118 xy 4)
+a2	lees-power	1607	Datasheet: LSP1100S3	4008TAG2	50	1100/880	1000/800	khop	
+a2	lees-power	1608	Datasheet: LSM1800S3	12V4000G23	50	1800/1440	1610/1288	khop	
+a2	lees-power	1609	Datasheet: LSM2250S3	16V4000G23	50	2250/1800	2050/1640	khop	
+a2	lees-power	1610	Datasheet: LSC30S3-6	4B3.9-G1	60	28/22	25/20	khop	
+a2	lees-power	1611	Datasheet: LSV375S3-6E	TAD843GE	60	380/304	345/276	CAN-XEM	to ghi TAD843GE nhung so dong co (12.78L,131x158,18.1:1,380/304 kVA) cua TAD1341GE
+a2	lees-power	1612	Datasheet: LSC500S3-1	KTA19-G3	50	500/400	450/360	khop	
+a2	lees-power	1613	Datasheet: LSV350S3	TAD1341GE	50	350/280	318/254	khop	
+a2	lees-power	1614	Datasheet: LSC850S3-6	KTA38-G	60	850/680	765/612	khop	
+a2	lees-power	1615	Datasheet: LSDS385S3-6	P126TI-II	60	385/308	344/275	khop	
+a2	lees-power	1616	Datasheet: LSDS700S3-6	DP180LA	60	700/560	630/504	khop	
+a2	lees-power	1617	Datasheet: LSDS750S3-6	DP180LB	60	750/600	679/543	khop	
+a2	lees-power	1618	Datasheet: LSC100S3	4BTA3.9-G13	50			khop	khong doc cong suat (to bo lo hoac to tu mau thuan) ; power: tờ {"standby":{"kVA":100,"kW":80},"prime":{"kVA":90,"kW":72}} ≠ bản ghi {}
+a2	lees-power	1619	Datasheet: LSC110S3	6BT5.9-G1	50	110/88	100/80	khop	
+a2	lees-power	1620	Datasheet: LSC275S3	6LTAA8.9-G2	50	275/220	250/200	khop	
+a2	lees-power	1621	Datasheet: LSV275S3	TAD734GE	50	275/220	250/200	khop	
+a2	lees-power	1622	Datasheet: LSP250S3-6	1206A-E70TTAG1	60	250/200	225/180	khop	
+a2	lees-power	1623	Datasheet: LSIC2500S3-6	QSK60-G7	60	2500/2000	2281/1825	khop	
