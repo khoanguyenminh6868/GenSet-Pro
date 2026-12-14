@@ -214,6 +214,8 @@
       for (const v of g.values || []) {
         if (top && !top.has(v.n)) continue;
         if (Number.isFinite(v.n)) add(ns, v.n);
+        // Ô hai tốc độ / khoảng của bản chuẩn (`nums`, dong-co-chuan-hoa-43): mỗi số nguồn ghi là một giá trị, như đường cũ (`oldNums`).
+        for (const x of v.nums || []) if (Number.isFinite(x)) add(ns, x);
         for (const m of v.members || []) if (Number.isFinite(m.n)) add(ns, m.n);
       }
       ns.sort((a, b) => a - b);

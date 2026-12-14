@@ -3265,7 +3265,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // Tỉ số nén ≥ / > / ≤ / < / khoảng (phương án đo 13/12/2026, chờ điều phối quyết): cùng mức trừ 600 khi MỌI số nguồn ghi
       // (bản chuẩn khi có, không thì fact của động cơ) ngoài yêu cầu (STD.comprVerdictOf "not_met", cùng hàm của bước chấm); số
       // không đọc được, có số thoả, không nguồn → giữ.
-      let comprMet = false, specFail = false;
+      let comprMet = false, specFail = false, specBasis = null;
       if (hints.comprReq) {
         const sdQ = sx?.compr && !COMPR_SAME.has(e.key) ? stdAll("compr").all.map(([, x]) => x) : null;
         // Fact: số chữ số lẻ như nguồn viết (comprDecs); bản chuẩn gộp "17" / "17.0" làm một mục nên tính từ số (nghiêng về giữ dòng).
@@ -3280,8 +3280,10 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // Sáu mục thông số chuẩn (diem-thong-so-chuan, Khoa 14/12/2026 "Làm hết đi"; spec-wants.mjs): đạt +20..+40, mọi nguồn không đạt -300
       // (dòng ở lại, không loại), không nguồn / nguồn khác nhau 0 và "cần xác nhận". Độ ồn không chấm.
       if (specPointsOn() && hints.wants) {
-        const sp = SW.scoreRow(hints.wants, rf, a ? af : null);
+        const sp = SW.scoreRow(hints.wants, rf, a ? af : null, { model: e.key, own: u.supplierId ? [{ supplierId: u.supplierId, n: [u.n, ...(u.also || []).map((x) => x.n)], ...(u.line ? { line: u.line } : {}) }] : [] });
         score += sp.score;
+        // Căn cứ giữ để truy lại (điều tốc điện tử theo hệ nhiên liệu common rail / EUI / EUP, dieu-toc-doc-dung): không in lên màn hình.
+        if (sp.basis) specBasis = sp.basis;
         if (Object.values(sp.marks).includes("not_met")) specFail = true;
         const ask = sp.why.find((w) => w.startsWith("cần xác nhận: "));
         why.push(...sp.why.filter((w) => w !== ask));
@@ -3296,7 +3298,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const cnPlant = !placed && !madeOut && (origin === "g7" || origin === "g7eu") ? chinaPlantInRow(e, u) : null;
       if (cnPlant) { score -= 600; ruled.push("made"); why.push(`NCC ghi động cơ sản xuất tại Trung Quốc («${cnPlant.cell}»), HSMT đòi ${GROUP_NAME[origin]}`); }
       if (ruled.length && !isNamed) { dropped.push({ e, u, ruled, why, src: srcOf, ...(NORM ? { normSkip } : {}) }); continue; }
-      rows.push({ e, u, a, score, why, comprMet: comprMet && !specFail, clean: !specFail && !specAsk.length, offers, rowCtrl, ctlAll, ctlUsed, named: isNamed, maker, ruled, fuelOver, fuelNoLoad, ...(silent60 ? { silent60 } : {}), ...(syncOff ? { syncOff } : {}), ...(hzV?.ask ? { freqAsk: hzV.kind } : {}), ...(altAsk ? { altAsk } : {}), ...(Object.keys(made).length ? { made } : {}), ...(NORM ? { normSkip } : {}) });
+      rows.push({ e, u, a, score, why, ...(specBasis ? { specBasis } : {}), comprMet: comprMet && !specFail, clean: !specFail && !specAsk.length, offers, rowCtrl, ctlAll, ctlUsed, named: isNamed, maker, ruled, fuelOver, fuelNoLoad, ...(silent60 ? { silent60 } : {}), ...(syncOff ? { syncOff } : {}), ...(hzV?.ask ? { freqAsk: hzV.kind } : {}), ...(altAsk ? { altAsk } : {}), ...(Object.keys(made).length ? { made } : {}), ...(NORM ? { normSkip } : {}) });
     }
   }
   // The prime output (standby ÷ 1.1 when only that is given), in steps of 5% above the HSMT's size; a row below the
@@ -3806,7 +3808,7 @@ export function catalogMd(cat, cap, hints, opts = {}) {
   });
   if (opts.makerMd) out.push(opts.makerMd, "");
   // PR 3d (cờ GENBID_COMPOSED, prep truyền opts.compose): đầu phát ghép cho dòng ứng viên không ghi đầu phát.
-  const altFill = opts.compose ? altFillOf({ top, rows: all, phase: hints.phase || null, need: opts.compose.need, makerList: opts.compose.makerList, RT: opts.compose.RT, sourcesDir: opts.compose.sourcesDir }) : null;
+  const altFill = opts.compose ? altFillOf({ top, rows: all, phase: hints.phase || null, need: opts.compose.need, makerList: opts.compose.makerList, makerAt: opts.compose.makerAt || null, RT: opts.compose.RT, sourcesDir: opts.compose.sourcesDir }) : null;
   if (altFill) out.push(altFillMd(altFill), "");
   // Every figure of the models above, from any supplier's row or datasheet, with the factSrc to quote.
   out.push("## Thông số theo model (dùng cho mọi cấu hình có model đó; ghi factSrc như dưới)", "");
@@ -4315,7 +4317,7 @@ export async function prep(key, dir, reqData = {}, given = null, multi = null, i
   // nhất → cỡ 30 kVA đòi đầu phát ≥ 500 kVA. Mức kVA của lượt nhiều cỡ chỉ lấy từ `cap` của cỡ đó.
   const altMakers = makerAltOn() ? makerAltsOf(use, altReqsOf(a?.technicalSpecs, multi), { cap, hsmtText: text }) : null;
   // Cấu hình ghép (cờ GENBID_COMPOSED, mặc định tắt): cần mức đầu phát HSMT (altMakers.need), định mức tờ hãng của mọi NCC (kiểm C).
-  const compose = composedOn() && altMakers?.need ? { need: altMakers.need, makerList: altMakers.list || [], RT: sourceRatings(use), engineUses: new Map((full.engines || []).map((e) => [e.key, e.uses || []])), ctlNeed: ctlNeedOf(altReqsOf(a?.technicalSpecs, multi)), sync } : null;
+  const compose = composedOn() && altMakers?.need ? { need: altMakers.need, makerList: altMakers.list || [], makerAt: makerAltsAt(use, altMakers.need), RT: sourceRatings(use), engineUses: new Map((full.engines || []).map((e) => [e.key, e.uses || []])), ctlNeed: ctlNeedOf(altReqsOf(a?.technicalSpecs, multi)), sync } : null;
   const { md, ctlMd, shown, top, ctlLookup, composed, altFill } = catalogMd(cat, cap, hints, { suppliers: use, origin, cn, focus: reqData.focus || null, sync, hsmtText: text, blocked, makerMd: altMakers?.md || "", ...(facts ? { facts } : {}), ...(std ? { std } : {}), ...(compose ? { compose } : {}) });
   fs.rmSync(path.join(dir, "composed.json"), { force: true });
   if (composed?.configs.length) fs.writeFileSync(path.join(dir, "composed.json"), JSON.stringify(composed.configs.map(({ composedWhy, ...c }) => c), null, 1), "utf8");
@@ -5739,7 +5741,13 @@ export const droppedWhy = (result, c) => DROP_WHY.get(result)?.get(cfgKey(c)) ||
 export const scoreWords = (s) => `${s[0] + s[1]} không đạt, ${s[3] + s[4]} chưa rõ${s[5] + s[6] ? ` (tuỳ chọn: ${s[5]} không đạt, ${s[6]} chưa rõ)` : ""}${s[2] ? ", NCC chưa xác minh" : ""}`;
 export function noteDropped(given, result, problems = []) {
   const left = new Set((result.configs || []).map(cfgKey));
-  const gone = given.filter((g) => !left.has(g.key));
+  // sua-1697 mục 5: the code placed / took off the alternator of a row naming none (altAuto, makerAltFix): the same configuration by
+  // genset + engine, whatever alternator the agent wrote.
+  const ge = (k) => String(k || "").split("|").slice(0, 2).join("|");
+  // One given configuration per such configuration (two of the agent's with one genset + engine, one dropped: still said).
+  const altBy = new Map();
+  for (const c of result.configs || []) if (c.alternator?.altFill || (c.gaps || []).some((g) => /^Đầu phát ghép: code (thử \d+ ứng viên|gỡ )/.test(g))) altBy.set(ge(cfgKey(c)), (altBy.get(ge(cfgKey(c))) || 0) + (left.has(cfgKey(c)) && given.some((g) => g.key === cfgKey(c)) ? 0 : 1));
+  const gone = given.filter((g) => { if (left.has(g.key)) return false; const n = altBy.get(ge(g.key)) || 0; if (n) { altBy.set(ge(g.key), n - 1); return false; } return true; });
   if (!gone.length) return;
   const n = (result.configs || []).length;
   const why = (g) => {
@@ -6938,6 +6946,15 @@ export function makerAltsOf(suppliers, reqs, { cap = null, hsmtText = "", source
   const need = altNeedOf(reqs, { cap, hsmtText }), list = makerAlts(makers, sourceRatings(makers, sourcesDir), need, { sourcesDir });
   return { need, list, md: makerAltMd(list, need) };
 }
+// ghep-dau-phat-theo-dong: the makers' list at another kVA (a row of alt-fill whose own power is above the HSMT's), same makers / rules.
+export function makerAltsAt(suppliers, need, { sourcesDir } = {}) {
+  let makers = null, RTm = null;
+  return (kva) => {
+    makers ||= usableSuppliers(suppliers).filter((s) => MAKER_ALT_MAKE[s.id] && s.role === "alternator_maker");
+    RTm ||= sourceRatings(makers, sourcesDir);
+    return makerAlts(makers, RTm, { ...need, kva }, { sourcesDir });
+  };
+}
 // ---------- Cấu hình ghép dựng ở prep (goi-y-8-cau-hinh, Khoa duyệt 08/12/2026; PR 1) ----------
 // Cờ GENBID_COMPOSED: MẶC ĐỊNH BẬT (Khoa 09/12/2026 "bật cờ GENBID_COMPOSED đi", như GENBID_STD_ENGINE / STD_CTL):
 // chỉ "0" là tắt (tắt khẩn cấp, đặt ở CẢ máy Windows và Vercel), không đặt / giá trị khác = bật.
@@ -6956,15 +6973,19 @@ export function lowCtlNote(c, t) {
 }
 // An alternator against its maker's sheet (kiểm C): "ok" / "below" at the continuous column of the HSMT's voltage and
 // frequency (the site's derating when the HSMT gives one and the maker's sources have the factor), "unknown" with no sheet.
-export function altFit(RT, need, model, sourcesDir) {
+// `strict` (sua-1697 mục 2, Khoa 14/12/2026 "dòng ghi 40 kVA thì đầu phát từ 40 kVA trở lên"): an alternator composed onto a row that
+// names none must give at least the kVA needed, no 0,5 kVA tolerance; every other use keeps the tolerance.
+// Strict also takes the SMALLEST figure at the HSMT's voltages (as makerAlts' `kva`): TAL 042 E 39,5 kVA at 380 V / 40 kVA at 400 V is
+// 39,5 for "380/220V – 400/230V" (soát #1697).
+export function altFit(RT, need, model, sourcesDir, { strict = false } = {}) {
   const col = need?.kva && model ? contKva(ratingsFor(RT.alt, model), need) : null;
   if (!col) return { state: "unknown" };
   const dr = need.site && col.top ? makerDerate(col.top, need.site, sourcesDir) : null;
-  const max = dr?.f ? col.max * dr.f : col.max;
+  const fig = strict ? col.min : col.max, max = dr?.f ? fig * dr.f : fig;
   // "ok" proves it meets: only at a voltage the HSMT names (soát #1362 L4: HCI634G "800 kVA" at 440 / 660 V for an HSMT of 380 / 400 V).
   // contKva falls back to every voltage of the sheet when none is the HSMT's: right for "below" (makerAltFix), not for "ok".
   const atHsmtV = !need.volts?.length || col.volts.some((v) => need.volts.includes(v));
-  const state = max < need.kva - 0.5 ? "below" : atHsmtV ? "ok" : "unknown";
+  const state = max < need.kva - (strict ? 1e-9 : 0.5) ? "below" : atHsmtV ? "ok" : "unknown";
   // `derateMissing`: the site is above the column and the maker's sources give no factor (TAL-A at 45 °C): the column's figure is
   // used for "ok", the point is left unproven for altSheetGate.
   return { state, col, max: Number(max.toFixed(1)), ...(dr?.f ? { derate: dr.f } : {}), ...(dr && !dr.f ? { derateMissing: dr.missing } : {}) };
@@ -7038,6 +7059,21 @@ export const altGateOf = (RT, need) => (model, f) => altSheetGate(RT, need, mode
 // dòng không ghi đầu phát: yêu cầu là của HSMT, không của dòng). Không ứng viên → `why` (lý do để trống).
 export const ALT_FILL_MAX = 3;
 export const ALT_FILL_LABEL = "Đầu phát ghép, NCC chưa ghi trên dòng chào";
+const altDerMd = (f, d) => (d ? `, ${figVi(d, 1)} kVA sau suy giảm theo hiện trường HSMT (hệ số ${f} của hãng)` : "");
+// sua-1697 mục 1–2: a candidate of alt-fill.json (or the alternator it put) against a row's kVA, ≥ with no tolerance. A maker's sheet
+// (makerAlts: the HSMT's frequency, phase and voltages already) by its own figure, the smallest at the HSMT's voltages after the site's
+// derating; an offered one by altFit on its maker's sheet (frequency, phase, the HSMT's voltage). { state, max }.
+export function altCandFit(RT, need, m, sourcesDir) {
+  if (m?.fromMaker && m.sheet) { const v = m.sheet.derated ?? m.sheet.kva ?? m.kva; return { state: v >= need.kva - 1e-9 ? "ok" : "below", max: v, maker: true }; }
+  return altFit(RT, need, m?.model, sourcesDir, { strict: true });
+}
+// A maker's-sheet alternator of makerAlts as a candidate of alt-fill.json (altFillOf), or of check's own search (altAuto `more`).
+export function altMakerCand(m) {
+  const der = m.derated != null ? { derated: m.derated, derate: m.derate?.f } : {};
+  return { model: m.model, make: m.make, src: { kind: "maker", supplierId: m.supplierId, n: m.n, url: m.url, lines: m.lines }, fromMaker: true, kva: m.kva, rating: m.label, options: m.options,
+    sheet: { supplierId: m.supplierId, n: m.n, label: m.label, kva: m.kva, ...der, lines: m.lines || [] },
+    why: `theo datasheet hãng ${m.make} (${m.supplierId} [${m.n}]): ${fmt(m.kva)} kVA ở cột ${m.label}${altDerMd(der.derate, der.derated)}${m.unknown?.length ? `; tờ không ghi: ${m.unknown.join(", ")}` : ""}` };
+}
 // Hãng / xuất xứ HSMT đòi, cho đầu phát NCC chào (makerAlts tự lọc phần tờ hãng): hãng HSMT nêu không kèm "tương đương" → phải đúng hãng;
 // nhóm xuất xứ → nơi mặc định của hãng (CAT.madeIn) phải trong nhóm; không biết hãng / nơi → không nhận (không chứng minh được).
 export function altFillMakeOk(make, model, need) {
@@ -7049,16 +7085,18 @@ export function altFillMakeOk(make, model, need) {
   }
   return { ok: true };
 }
-export function altFillOf({ top = [], rows = [], need = null, makerList = [], RT = { alt: new Map() }, sourcesDir, phase = null, max = ALT_FILL_MAX } = {}) {
+export function altFillOf({ top = [], rows = [], need = null, makerList = [], makerAt = null, RT = { alt: new Map() }, sourcesDir, phase = null, max = ALT_FILL_MAX } = {}) {
   const targets = (top || []).map((r, i) => ({ r, i })).filter(({ r }) => r.e?.key && r.u && !r.a?.model && !(r.sameSet || []).some((x) => x.a))
-    .map(({ r, i }) => ({ rank: i + 1, supplierId: r.u.supplierId, n: r.u.n, genset: r.u.genset || "", engine: r.e.model }));
-  if (!targets.length) return null;
-  const none = (why) => ({ targets, cands: [], why, max });
+    .map(({ r, i }) => ({ rank: i + 1, supplierId: r.u.supplierId, n: r.u.n, genset: r.u.genset || "", engine: r.e.model, key: altRowKey(r.u, r.e.model), u: r.u }));
+  // ghep-dau-phat-theo-dong (Khoa 14/12/2026): rows outside the 30 the agent may take get the run's general list too, so a run whose 30
+  // rows all name an alternator still has one (no targets: only that list).
+  if (!targets.length && !(rows || []).some((r) => r.e?.key && r.u && !r.a?.model)) return null;
+  const none = (why) => ({ targets: targets.map(({ u, ...t }) => t), cands: [], why, max });
   if (!need?.kva || !need.hz) return none(`code không đọc được ${!need?.kva ? "mức kVA" : "tần số"} đầu phát của HSMT, không chứng minh được đầu phát nào đạt`);
   if (phase === 1) return none("HSMT đòi 1 pha; code chỉ đọc định mức 3 pha của tờ hãng đầu phát");
   const fit = (m) => altFit(RT, need, m, sourcesDir), ok = (rows || []).filter((r) => !r.ruled?.length && r.score >= 0 && r.e?.key && r.u?.line);
   // Soát #1430 L1: `sheet.kva` / câu "ở cột" là số IN trên tờ; số sau suy giảm theo hiện trường HSMT (hệ số của hãng) ghi riêng.
-  const derMd = (f, d) => (d ? `, ${figVi(d, 1)} kVA sau suy giảm theo hiện trường HSMT (hệ số ${f} của hãng)` : "");
+  const derMd = altDerMd;
   const offered = [], seen = new Set(), off = [];
   for (const p of altPoolOf(ok, fit, altGateOf(RT, need), off)) {
     const r = p.r, chk = altFillMakeOk(r.a.make || "", r.a.model, need);
@@ -7069,39 +7107,70 @@ export function altFillOf({ top = [], rows = [], need = null, makerList = [], RT
       sheet: { supplierId: p.f.col.top.supplierId, n: p.f.col.top.n, label: p.f.col.label, kva: p.f.col.max, ...der, lines: p.f.col.lines || [] },
       why: `NCC ${r.u.supplierId} chào trên dòng động cơ ${r.e.model}; tờ hãng ${p.f.col.top.supplierId} [${p.f.col.top.n}]: ${fmt(p.f.col.max)} kVA ở cột ${p.f.col.label}${derMd(der.derate, der.derated)} ≥ ${fmt(need.kva)} kVA${p.unknown.length ? `; tờ không ghi: ${p.unknown.join(", ")}` : ""}` } });
   }
-  const sheets = [];
-  for (const m of makerList || []) {
+  // `makerAt(kva)` (prep): the makers' list at a row's own kVA (makerAlts keeps ≤ 130 % of the kVA it is given, MAKER_OVER).
+  const toSheets = (ml) => { const out = [], got = new Set(seen); for (const m of ml || []) {
     const k = CAT.keyOf(m.model);
-    if (seen.has(k)) continue;
-    seen.add(k);
-    const der = m.derated != null ? { derated: m.derated, derate: m.derate?.f } : {};
-    sheets.push({ u: m.unknown?.length || 0, c: { model: m.model, make: m.make, src: { kind: "maker", supplierId: m.supplierId, n: m.n, url: m.url, lines: m.lines }, fromMaker: true, kva: m.kva, rating: m.label, options: m.options,
-      sheet: { supplierId: m.supplierId, n: m.n, label: m.label, kva: m.kva, ...der, lines: m.lines || [] },
-      why: `theo datasheet hãng ${m.make} (${m.supplierId} [${m.n}]): ${fmt(m.kva)} kVA ở cột ${m.label}${derMd(der.derate, der.derated)}${m.unknown?.length ? `; tờ không ghi: ${m.unknown.join(", ")}` : ""}` } });
-  }
+    if (got.has(k)) continue;
+    got.add(k);
+    out.push({ u: m.unknown?.length || 0, c: altMakerCand(m) });
+  } return out; };
+  const sheets = toSheets(makerList), memo = new Map();
+  const sheetsAt = (kva) => (kva <= need.kva + 1e-9 || !makerAt ? sheets : memo.get(kva) || memo.set(kva, toSheets(makerAt(kva))).get(kva));
   // Soát #1430 (điều phối 09/12/2026): dành ít nhất MỘT chỗ cho ứng viên tờ hãng khi có (makerAlts đã lọc thêm cách điện, kích từ, ±%,
   // ngắn mạch, xuất xứ theo nơi; ứng viên NCC chào thì chưa). Thứ tự giữ: NCC chào trước, tờ hãng sau.
   // IB2600603983 (Khoa 11/12/2026): ứng viên NCC chào qua cùng điều kiện tờ (altSheetGate, trong altPoolOf); trong các chỗ đã chọn,
   // ứng viên chứng minh đủ mọi điểm đứng trước ứng viên còn điểm tờ không ghi (sort ổn định: cùng số điểm thì giữ thứ tự trên).
-  const all = offered.length + sheets.length, nOff = Math.min(offered.length, sheets.length ? max - 1 : max);
-  const cands = [...offered.slice(0, nOff), ...sheets.slice(0, max - nOff)].sort((a, b) => a.u - b.u).map((x) => x.c);
-  return { targets, cands, total: all, max, ...(all ? {} : { why: `không đầu phát nào được tờ hãng chứng minh đạt ${fmt(need.kva)} kVA, ${need.hz} Hz, 3 pha${need.volts?.length ? `, ${need.volts.join(" / ")} V` : ""}${need.makes?.length ? `, hãng ${need.makes.join(" / ")}${need.equivalent ? " hoặc tương đương" : ""}` : ""}${need.origin ? `, xuất xứ ${need.origin.grp}` : ""}${off.length ? ` (bỏ: ${off.slice(0, 4).join("; ")})` : ""}` }) };
+  const all = offered.length + sheets.length;
+  // ghep-dau-phat-theo-dong (Khoa 14/12/2026 qua điều phối): one list PER ROW at its own kVA, max(HSMT, rowKvaNeed: the row's prime;
+  // no prime → its largest kVA; kW only of a three-phase set → kW / cosφ), the same order and slots as before (offered first, at least
+  // one maker's sheet, fewest unproven points first), each ≥ its kVA with no tolerance (sua-1697 mục 2). `general`: the list
+  // at the HSMT's kVA, for a row outside the 30 (check tries it at that row's own kVA).
+  // sua-1697 mục 2: every list, the HSMT's level too, at ≥ the kVA needed (strict, no 0,5 kVA tolerance).
+  // A maker's sheet (makerAlts): its own figure at the HSMT's voltages (the smallest of them, after the site's derating); an offered one: altFit.
+  const at = (kva) => (x) => altCandFit(RT, { ...need, kva }, x.c, sourcesDir).state === "ok";
+  const pick = (kva) => {
+    const o = offered.filter(at(kva)), s = sheetsAt(kva).filter(at(kva)), nOff = Math.min(o.length, s.length ? max - 1 : max);
+    return [...o.slice(0, nOff), ...s.slice(0, max - nOff)].sort((a, b) => a.u - b.u).map((x) => x.c);
+  };
+  const general = pick(need.kva), out = [], rowsOf = new Map();
+  // One entry per alternator and source (the makers' list at another kVA is built anew: same model, other object).
+  const idOf = (c) => [CAT.keyOf(c.model), c.src?.kind, c.src?.supplierId, c.src?.n].join("|"), byId = new Map();
+  const add = (c0, key, i) => { const id = idOf(c0); if (!byId.has(id)) { byId.set(id, c0); out.push(c0); } const c = byId.get(id); if (key) (rowsOf.get(c) || rowsOf.set(c, {}).get(c))[key] = i; };
+  const tg = targets.map(({ u, ...t }) => {
+    // A row writing no power at all (out of candidates' band in a real run): the HSMT's kVA, as before.
+    const k = rowKvaNeed(u, { phase }) || { kva: need.kva, why: "dòng không ghi công suất, theo mức HSMT" };
+    if (k.skip) return { ...t, need: need.kva, cands: [], why: k.skip };
+    const kva = Math.max(need.kva, k.kva), list = pick(kva);
+    list.forEach((c, i) => add(c, t.key, i));
+    return { ...t, need: kva, kvaWhy: k.why, ...(k.conv ? { conv: k.conv } : {}), cands: list.map((c) => c.model),
+      ...(list.length ? {} : { why: `không đầu phát nào được tờ hãng chứng minh đạt ${fmt(kva)} kVA (${k.why})` }) };
+  });
+  for (const c of general) add(c, null);
+  const cands = out.map((c) => (rowsOf.get(c) ? { ...c, rows: rowsOf.get(c) } : c));
+  return { targets: tg, cands, general: general.map((c) => c.model), kva: need.kva, total: all, max, ...(all ? {} : { why: `không đầu phát nào được tờ hãng chứng minh đạt ${fmt(need.kva)} kVA, ${need.hz} Hz, 3 pha${need.volts?.length ? `, ${need.volts.join(" / ")} V` : ""}${need.makes?.length ? `, hãng ${need.makes.join(" / ")}${need.equivalent ? " hoặc tương đương" : ""}` : ""}${need.origin ? `, xuất xứ ${need.origin.grp}` : ""}${off.length ? ` (bỏ: ${off.slice(0, 4).join("; ")})` : ""}` }) };
 }
 // catalog.md: mục đầu phát ghép (PR 3d). Chỉ khi có dòng ứng viên không ghi đầu phát.
 export function altFillMd(fill) {
-  if (!fill?.targets?.length) return "";
-  const rows = fill.targets.map((t) => `#${t.rank} ${t.genset || "(không ghi model tổ máy)"} / ${t.engine} (${t.supplierId} [${t.n}])`).join("; ");
-  const out = [`## Đầu phát ghép cho dòng NCC không ghi đầu phát (code chọn theo tờ hãng, NCC chưa ghi trên dòng chào) — ${fill.cands.length} ứng viên`, "",
-    `Dòng ứng viên không ghi đầu phát: ${rows}.`];
-  if (!fill.cands.length) { out.push(`Không có ứng viên: ${fill.why}. Cấu hình từ các dòng này để trống \`alternator\`.`, ""); return out.join("\n"); }
-  out.push(`Code chọn đầu phát đạt yêu cầu HSMT (3 pha, đúng tần số, đủ kVA ở cột liên tục của tờ hãng tại điện áp HSMT, đúng hãng / xuất xứ khi HSMT đòi), cùng nguồn và thứ tự như cấu hình ghép: đầu phát NCC khác chào có tờ hãng chứng minh đạt (kVA nhỏ nhất trước), rồi datasheet hãng; tối đa ${fill.max}, ít nhất một chỗ cho datasheet hãng khi có${fill.total > fill.cands.length ? ` (có ${fill.total}, bỏ ${fill.total - fill.cands.length})` : ""}.`,
-    "- Cấu hình NCC lấy từ một dòng trên: đặt `alternator` = MỘT ứng viên dưới (chép nguyên json), chọn ứng viên đầu tiên đạt mọi yêu cầu đầu phát khi chấm; chấm MỌI yêu cầu đầu phát trên tờ hãng / dòng nguồn của chính ứng viên (sourceQuote nguyên văn), như mọi cấu hình.",
+  if (!fill?.targets?.length && !fill?.cands?.length) return "";
+  const D = new Map((fill.cands || []).map((c, i) => [c.model, `Đ${i + 1}`]));
+  const out = [`## Đầu phát ghép cho dòng NCC không ghi đầu phát (code chọn theo tờ hãng, NCC chưa ghi trên dòng chào) — ${fill.cands.length} ứng viên`, ""];
+  if (!fill.cands.length) {
+    out.push(`Dòng ứng viên không ghi đầu phát: ${fill.targets.map((t) => `#${t.rank} ${t.genset || "(không ghi model tổ máy)"} / ${t.engine} (${t.supplierId} [${t.n}])`).join("; ")}.`,
+      `Không có ứng viên: ${fill.why}. Cấu hình từ các dòng này để trống \`alternator\`.`, "");
+    return out.join("\n");
+  }
+  // ghep-dau-phat-theo-dong (Khoa 14/12/2026): each row its own candidates, enough for ITS power; rows outside the 30 the general list.
+  out.push(`Mỗi dòng dưới có danh sách RIÊNG, đủ công suất cho chính dòng đó (mức = số lớn hơn giữa ${fill.kva ? `${fmt(fill.kva)} kVA của HSMT` : "mức HSMT"} và công suất của dòng):`);
+  for (const t of fill.targets || []) out.push(`- #${t.rank} ${t.genset || "(không ghi model tổ máy)"} / ${t.engine} (${t.supplierId} [${t.n}]) — cần ≥ ${fmt(t.need)} kVA${t.kvaWhy ? ` (${t.kvaWhy})` : ""}: ${t.cands?.length ? t.cands.map((m) => `${D.get(m)} ${m}`).join(", ") : `không có ứng viên (${t.why}), để trống \`alternator\``}`);
+  if (fill.general?.length) out.push(`- Dòng khác không ghi đầu phát (ngoài 30 dòng trên): danh sách chung ${fill.general.map((m) => `${D.get(m)} ${m}`).join(", ")} (đủ mức HSMT); chỉ dùng ứng viên mà tờ hãng đủ công suất của CHÍNH dòng đó (dòng chỉ ghi kW: quy đổi theo cosφ 0,8 hoặc cosφ dòng ghi, máy 3 pha), không có thì để trống (code kiểm lại khi check).`);
+  out.push("", `Code chọn đầu phát đạt yêu cầu HSMT (3 pha, đúng tần số, đủ kVA ở cột liên tục của tờ hãng tại điện áp HSMT, đúng hãng / xuất xứ khi HSMT đòi), cùng nguồn và thứ tự như cấu hình ghép: đầu phát NCC khác chào có tờ hãng chứng minh đạt (kVA nhỏ nhất trước), rồi datasheet hãng; tối đa ${fill.max} mỗi dòng, ít nhất một chỗ cho datasheet hãng khi có${fill.total > fill.cands.length ? ` (có ${fill.total}, bỏ ${fill.total - fill.cands.length})` : ""}.`,
+    "- Cấu hình NCC lấy từ một dòng trên: đặt `alternator` = MỘT ứng viên GHI CHO ĐÚNG DÒNG ĐÓ (chép nguyên json), chọn ứng viên đầu tiên đạt mọi yêu cầu đầu phát khi chấm; chấm MỌI yêu cầu đầu phát trên tờ hãng / dòng nguồn của chính ứng viên (sourceQuote nguyên văn), như mọi cấu hình.",
     `- Không ghi như NCC chào: \`summary\` / \`why\` / \`gaps\` nói "${ALT_FILL_LABEL}". Code tự gắn nhãn và gap hỏi NCC.`,
-    "- Không ứng viên nào đạt khi chấm → để trống `alternator` và ghi lý do trong `gaps`.", "");
+    "- Không ứng viên nào đạt khi chấm → để trống `alternator` và ghi lý do trong `gaps` (để trống thì code thử lại các ứng viên của dòng khi check).", "");
   for (const [i, c] of fill.cands.entries()) {
     out.push(`### Đ${i + 1}: ${c.model}${c.make ? ` (${c.make})` : ""} — ${c.why}`);
     if (c.sheet.lines?.length) out.push(`- dòng tờ hãng ${c.sheet.supplierId} [${c.sheet.n}]: ${c.sheet.lines.join(" ; ")}`);
-    const { why, sheet, ...json } = c;
+    const { why, sheet, rows, ...json } = c;
     out.push("```json", JSON.stringify(json), "```", "");
   }
   return out.join("\n");
@@ -7109,9 +7178,11 @@ export function altFillMd(fill) {
 export const ALT_FILL_PROMPT = `
 
 ## Alternator for a supplier row that names none (code picked; Khoa 2026-12-09)
-catalog.md has a section "Đầu phát ghép cho dòng NCC không ghi đầu phát": the candidate rows that name no alternator and up to
-three alternators the code found meet the HSMT on their maker's sheet. For a configuration you take from one of those rows, set
-\`alternator\` to ONE of them (copy its json exactly), the first that meets every alternator requirement when you check it, and
+catalog.md has a section "Đầu phát ghép cho dòng NCC không ghi đầu phát": the candidate rows that name no alternator, each with
+its OWN list of up to three alternators whose maker's sheet proves enough kVA for THAT row (the larger of the HSMT's kVA and the
+row's own power), and a general list for a row outside the 30 (use only one whose sheet gives that row's own power). For a
+configuration you take from one of those rows, set \`alternator\` to ONE of the candidates listed for that row (copy its json
+exactly), the first that meets every alternator requirement when you check it, and
 check EVERY alternator requirement on that alternator's own sheet / source rows like any configuration. This overrides "keep the
 alternator the supplier's row names" for these rows only. It is not offered by the row's supplier: \`summary\`, \`why\` and \`gaps\`
 say "đầu phát ghép, NCC chưa ghi trên dòng chào". None meets → leave \`alternator\` empty and say why in \`gaps\`.
@@ -7393,11 +7464,14 @@ const MAKER_GAP = /^Đầu phát .* chọn theo datasheet hãng/;
 // Gắn: `label` ALT_FILL_LABEL, `altFill` { kind, supplierId, n, line?, sheet } (trường mới cho web, tương đương `rowFill` của PR 3c),
 // gap hỏi NCC; check đầu phát của agent giữ nguyên (agent đã chấm trên tờ / dòng của chính đầu phát này). true khi gắn / giữ.
 const ALTFILL_GAP = /^Đầu phát .* ghép theo .*dòng chào của cấu hình không ghi đầu phát/;
+// The entry of alt-fill.json the configuration's alternator is (model + kind of source + supplier), else null.
+const altFillFind = (p, list) => (p?.model && Array.isArray(list) ? list.find((x) => CAT.keyOf(x.model) === CAT.keyOf(p.model) && (x.src?.kind === "maker") === (p.src?.kind === "maker" || !!p.fromMaker) && (!p.src?.supplierId || p.src.supplierId === x.src?.supplierId)) || null : null);
+// altFillPut would keep / put it: in the list, or (a saved result run again without the list) already marked.
+export const altFillTakes = (c, list) => !!c.alternator?.model && (!!altFillFind(c.alternator, list) || (list === undefined && !!c.alternator.altFill));
 export function altFillPut(c, list) {
   const p = c.alternator;
   if (!p?.model) return false;
-  const k = CAT.keyOf(p.model);
-  const m = Array.isArray(list) ? list.find((x) => CAT.keyOf(x.model) === k && (x.src?.kind === "maker") === (p.src?.kind === "maker" || !!p.fromMaker) && (!p.src?.supplierId || p.src.supplierId === x.src?.supplierId)) : null;
+  const m = altFillFind(p, list);
   if (!m && !(list === undefined && p.altFill)) return false;
   if (m) {
     c.alternator = { ...p, model: m.model, ...(m.make ? { make: m.make } : {}), src: m.src, ...(m.fromMaker ? { fromMaker: true, kva: m.kva, rating: m.rating, options: m.options } : {}),
@@ -7419,16 +7493,47 @@ export function altFillPut(c, list) {
 // `altFill.checksWas`, thay bằng check "chưa rõ" mới để các hàm chấm code chấm lại trên đầu phát mới. Chạy lại với alt-fill.json: gỡ rồi
 // chọn lại (lũy đẳng); chạy lại không tệp (kết quả lưu): giữ như altFillPut.
 export const ALT_AUTO_RULE = "dau-phat-ghep";
-const ALT_AUTO_NONE = /^Đầu phát ghép: code thử \d+ ứng viên/;
+const ALT_AUTO_NONE = /^Đầu phát ghép: code thử \d+ ứng viên/, ALT_CONV_GAP = /^Đầu phát ghép: dòng chào (chỉ ghi kW|ghi [\d.,]+ kVA, không nói prime hay standby|không ghi công suất)/;
+// sua-1697 mục 1: an alternator the agent put on a row naming none, below that row's kVA, taken off (kept so a re-run says it again).
+const ALT_PICK_OFF = /^Đầu phát ghép: code gỡ /;
+// A row of alt-fill.json's `rows` (altFillOf): supplier, n, engine, genset model.
+export const altRowKey = (u, engine) => [u?.supplierId || "", Number(u?.n), CAT.keyOf(engine || ""), CAT.keyOf(u?.genset || "")].join("|");
 // The genset row's kVA an alternator of this configuration must give: the prime kVA; no prime → the largest kVA the row writes at any
 // rating (standby / no rating: the strictest reading, no rating assumed). null: the row writes no kVA.
-export function rowKvaNeed(u) {
+// ghep-dau-phat-theo-dong (Khoa 14/12/2026 qua điều phối): a row writing kW only, of a three-phase set → kVA = kW / cosφ (web/conversions.js
+// kva_from_kw), cosφ the row's own (`pf` spec) else 0,8, ONLY to choose an alternator: `conv` says so, nothing is written to the supplier's
+// data or shown as offered. A one-phase row (rowPhaseOf, or `phase` 1: the HSMT's) is not converted: `{ skip }`.
+const ROW_LVL_VI = { prime: "liên tục", standby: "dự phòng", rated: "không ghi mức" };
+export function rowKvaNeed(u, { phase = null } = {}) {
   const p = u?.power || {};
   if (p.prime?.kVA > 0) return { kva: p.prime.kVA, why: `công suất liên tục của dòng ${fmt(p.prime.kVA)} kVA` };
   const all = Object.entries(p).filter(([, v]) => v?.kVA > 0);
-  if (!all.length) return null;
-  const [lvl, v] = all.reduce((a, b) => (b[1].kVA > a[1].kVA ? b : a));
-  return { kva: v.kVA, why: `dòng không ghi công suất liên tục, lấy số lớn nhất dòng ghi ${fmt(v.kVA)} kVA (${{ standby: "dự phòng", rated: "không ghi mức" }[lvl] || lvl})` };
+  if (all.length) {
+    const [lvl, v] = all.reduce((a, b) => (b[1].kVA > a[1].kVA ? b : a));
+    return { kva: v.kVA, ...(lvl === "rated" ? { rated: true } : {}), why: `dòng không ghi công suất liên tục, lấy số lớn nhất dòng ghi ${fmt(v.kVA)} kVA (${ROW_LVL_VI[lvl] || lvl})` };
+  }
+  const kws = Object.entries(p).filter(([, v]) => v?.kW > 0);
+  if (!kws.length) return null;
+  if (phase === 1 || rowPhaseOf(u)?.phase === 1) return { skip: "dòng chỉ ghi kW, máy 1 pha: không quy đổi sang kVA" };
+  const [lvl, v] = p.prime?.kW > 0 ? ["prime", p.prime] : kws.reduce((a, b) => (b[1].kW > a[1].kW ? b : a));
+  const rowPf = (u.specs || []).filter((s) => s.key === "pf").map((s) => Number(String(s.value).replace(",", ".").match(/0\.\d+|^1$/)?.[0])).find((x) => x > 0 && x <= 1);
+  // sua-1697 mục 3 (Khoa duyệt kW / 0,8): the row's own cosφ only when ≤ 0,8 (a larger one gives a smaller kVA); above → 0,8.
+  const own = rowPf && rowPf <= 0.8 ? rowPf : null, pf = own || 0.8, kva = Number(CONV.compute({ formula: "kva_from_kw", inputs: [{ name: "P_kW", value: v.kW }, { name: "pf", value: pf }] }).value.toFixed(1));
+  return { kva, conv: { kW: v.kW, pf, fromRow: !!own }, why: `dòng chỉ ghi ${fmt(v.kW)} kW (${ROW_LVL_VI[lvl] || lvl}), quy đổi theo cosφ ${String(pf).replace(".", ",")}${own ? " của dòng" : rowPf ? ` (dòng ghi cosφ ${String(rowPf).replace(".", ",")} > 0,8, dùng 0,8)` : ""} = ${fmt(kva)} kVA, chỉ để chọn đầu phát` };
+}
+// The kVA an alternator composed onto row `u` must give: rowKvaNeed, a row writing no power at all → the HSMT's (`noPow`: gap asks the
+// supplier, sua-1697 mục 4). null without the HSMT's kVA and the row's.
+export function altRowNeed(u, need) {
+  const k = rowKvaNeed(u, { phase: need?.phase });
+  if (k) return k;
+  return need?.kva ? { kva: need.kva, noPow: true, why: "dòng không ghi công suất, theo mức HSMT" } : null;
+}
+// The gaps of how the row's kVA was read (rated / converted kW / none written), before altFillPut's own gap (same order on a re-run).
+export function altRowGaps(c, k) {
+  c.gaps = (c.gaps || []).filter((g) => !ALT_CONV_GAP.test(g));
+  if (k?.rated) c.gaps.push(`Đầu phát ghép: dòng chào ghi ${fmt(k.kva)} kVA, không nói prime hay standby; code chọn đầu phát từ ${fmt(k.kva)} kVA: cần NCC xác nhận mức công suất.`);
+  if (k?.conv) c.gaps.push(`Đầu phát ghép: dòng chào chỉ ghi kW, code quy đổi theo cosφ ${String(k.conv.pf).replace(".", ",")}${k.conv.fromRow ? " của dòng" : ""} (${fmt(k.conv.kW)} kW → ${fmt(k.kva)} kVA) chỉ để chọn đầu phát, không phải số NCC chào: cần NCC xác nhận công suất kVA.`);
+  if (k?.noPow) c.gaps.push(`Đầu phát ghép: dòng chào không ghi công suất, code chọn theo mức HSMT (${fmt(k.kva)} kVA): cần NCC xác nhận.`);
 }
 // Undo an auto-fill of an earlier check run (before choosing afresh): the agent's alternator checks come back, the code's go.
 export function altAutoUndo(c) {
@@ -7438,24 +7543,35 @@ export function altAutoUndo(c) {
   const was = new Map((f.checksWas || []).map((x) => [norm(x.item), x])), back = new Set();
   c.checks = (c.checks || []).flatMap((x) => { if (x.part !== "alternator") return [x]; const k = norm(x.item), w = was.get(k); if (!w || back.has(k)) return []; back.add(k); return [structuredClone(w)]; });
   for (const [k, w] of was) if (!back.has(k)) c.checks.push(structuredClone(w));
-  c.gaps = (c.gaps || []).filter((g) => !ALTFILL_GAP.test(g) && !ALT_AUTO_NONE.test(g));
+  c.gaps = (c.gaps || []).filter((g) => !ALTFILL_GAP.test(g) && !ALT_AUTO_NONE.test(g) && !ALT_CONV_GAP.test(g));
   c.alternator = null;
   return true;
 }
 // `list`: alt-fill.json; `u`: the configuration's row; `try_(t, need)`: the alternator not_met items of `t` (a copy with the alternator
 // placed) scored by check's own rules; `fam`: the engine's family under a brand sync that asks the alternator, else null.
-export function altAuto(c, list, { u, need, reqs = [], RT, sourcesDir, try_ = null, fam = null } = {}) {
-  const k = rowKvaNeed(u), none = (why) => { c.gaps = [...(c.gaps || []).filter((g) => !ALT_AUTO_NONE.test(g)), `Đầu phát ghép: code thử ${list.length} ứng viên của lượt, không ghép: ${why}.`]; return false; };
+// `more(need)` (sua-1697 mục 6): the makers' sheets at this row's own kVA (makerAlts at check, altMakerCand), tried after the run's
+// list, so a row outside the 30 has an alternator enough for ITSELF without another row of the 30 needing as much.
+export function altAuto(c, list, { u, need, reqs = [], RT, sourcesDir, try_ = null, fam = null, more = null } = {}) {
+  let tried = list.length;
+  const k = altRowNeed(u, need), none = (why) => { c.gaps = [...(c.gaps || []).filter((g) => !ALT_AUTO_NONE.test(g)), `Đầu phát ghép: code thử ${tried} ứng viên của lượt, không ghép: ${why}.`]; return false; };
   if (!need?.kva || !need.hz) return none(`code không đọc được ${!need?.kva ? "mức kVA" : "tần số"} đầu phát của HSMT`);
-  if (!k) return none("dòng chào không ghi công suất kVA nên code không tính được đầu phát phải đủ bao nhiêu (không đoán hệ số công suất)");
+  if (k?.skip) return none(k.skip);
+  if (!k) return none("dòng chào không ghi công suất nên code không tính được đầu phát phải đủ bao nhiêu");
   const needC = { ...need, kva: Math.max(need.kva, k.kva) }, off = [];
-  for (const m of list) {
-    const f = altFit(RT, needC, m.model, sourcesDir);
+  // ghep-dau-phat-theo-dong: the row's own list (alt-fill.json `rows`, in its order) first, then the rest of the run's list, then (sua-1697
+  // mục 6) the makers' sheets at the row's kVA not in the list.
+  const key = altRowKey(u, c.engine?.model), own = list.filter((m) => m.rows && key in m.rows).sort((a, b) => a.rows[key] - b.rows[key]);
+  const order = [...own, ...list.filter((x) => !own.includes(x))], inList = new Set(order.map((m) => CAT.keyOf(m.model)));
+  const extra = (more ? more(needC) : []).filter((m) => !inList.has(CAT.keyOf(m.model)) && inList.add(CAT.keyOf(m.model)));
+  tried += extra.length;
+  for (const m of [...order, ...extra]) {
+    // sua-1697 mục 2: ≥ the row's kVA, no tolerance.
+    const f = altCandFit(RT, needC, m, sourcesDir);
     if (f.state !== "ok") { off.push(`${m.model} ${f.state === "below" ? `tờ hãng ${fmt(f.max)} kVA (cột liên tục) < ${fmt(needC.kva)} kVA cần` : `tờ hãng không chứng minh đủ ${fmt(needC.kva)} kVA tại điện áp HSMT`}`); continue; }
     if (fam && familyOf(m.make) !== fam) { off.push(`${m.model} hãng ${m.make || "không rõ"}, HSMT đòi đồng bộ thương hiệu đầu phát với động cơ (${fam})`); continue; }
     const t = structuredClone(c), was = (c.checks || []).filter((x) => x.part === "alternator");
     t.alternator = { model: m.model, ...(m.make ? { make: m.make } : {}), src: m.src, ...(m.fromMaker ? { fromMaker: true, kva: m.kva, rating: m.rating, options: m.options } : {}),
-      altFill: { kind: m.src.kind, supplierId: m.src.supplierId, n: m.src.n, ...(m.src.line ? { line: m.src.line } : {}), sheet: m.sheet, byCode: true, kva: needC.kva, checksWas: structuredClone(was) }, label: ALT_FILL_LABEL };
+      altFill: { kind: m.src.kind, supplierId: m.src.supplierId, n: m.src.n, ...(m.src.line ? { line: m.src.line } : {}), sheet: m.sheet, byCode: true, kva: needC.kva, ...(k.conv ? { conv: k.conv } : {}), checksWas: structuredClone(was) }, label: ALT_FILL_LABEL };
     const fresh = (x) => ({ item: x.item, requirement: x.requirement || "", hsmtQuote: x.hsmtQuote || "", part: "alternator", level: x.level === "option" ? "option" : "core", status: "unclear",
       offered: `${m.model} (đầu phát ghép, chưa có nguồn cho điểm này)`, byCode: true, altAuto: true, note: "Code ghi: đầu phát ghép do code chọn (dòng chào không ghi đầu phát); điểm tờ hãng không ghi cần NCC xác nhận." });
     t.checks = (c.checks || []).map((x) => (x.part === "alternator" ? fresh(x) : x));
@@ -7472,6 +7588,9 @@ export function altAuto(c, list, { u, need, reqs = [], RT, sourcesDir, try_ = nu
     if (bad.length) { off.push(`${m.model} không đạt khi chấm: ${bad.join(", ")}`); continue; }
     Object.assign(c, { alternator: t.alternator, checks: t.checks });
     c.gaps = (c.gaps || []).filter((g) => !ALT_AUTO_NONE.test(g));
+    // Soát #1690 (điều phối 14/12/2026): a row writing "40 kVA" with no rating is said so. Before altFillPut, which puts its own gap last
+    // (a saved result run again keeps the same order).
+    altRowGaps(c, k);
     altFillPut(c, undefined);
     return true;
   }
@@ -7534,7 +7653,26 @@ export function makerAltFix(result, { suppliers = [], RT, built, rowOf = () => n
     // đầu phát agent chọn theo tờ hãng bị trả về đầu phát dòng ghi, code không tự thêm / thay.
     if (one) {
       // PR 3d: dòng không ghi đầu phát + agent đặt một đầu phát ghép của prep (alt-fill.json) → giữ, nhãn + gap hỏi NCC.
-      if (noAltRow && p?.model && altFillPut(c, altFill)) continue;
+      // sua-1697 mục 1 (soát #1697): the agent's pick goes through altFit at THIS row's kVA (max HSMT, rowKvaNeed), ≥ with no tolerance,
+      // the HSMT's frequency / phase / voltage, like the code's own pick; below → taken off, altAuto chooses again (none → empty + why).
+      const fam = syncAlt ? familyOf(c.engine?.make, recMake(c.engine?.model), c.engine?.model) : null;
+      const more = (n) => (on ? makerAlts(suppliers, RT, n, { all: true, sourcesDir, engineFamily: fam }).map(altMakerCand) : []);
+      if (noAltRow && p?.model && altFillTakes(c, altFill)) {
+        const k = altRowNeed(u || su, need), kv = k && !k.skip ? Math.max(need.kva || 0, k.kva) : need.kva;
+        const entry = altFillFind(p, altFill) || { ...p, sheet: p.altFill?.sheet };
+        const f = k && !k.skip && need.kva && need.hz ? altCandFit(RT, { ...need, kva: kv }, entry, sourcesDir) : null;
+        if (f?.state === "ok") { altRowGaps(c, k); altFillPut(c, altFill); continue; }
+        const why = !k ? "code không đọc được mức kVA của HSMT lẫn của dòng" : k.skip ? k.skip : !need.hz ? "code không đọc được tần số HSMT"
+          : f.state === "below" ? `tờ hãng ${fmt(f.max)} kVA (cột liên tục) < ${fmt(kv)} kVA cần (${k.why})`
+          : `tờ hãng không chứng minh đủ ${fmt(kv)} kVA, ${need.hz} Hz, ${need.phase === 1 ? 1 : 3} pha tại điện áp HSMT (${k.why})`;
+        problems.push(`#${c.rank} đầu phát ghép ${p.model}: ${why}; code gỡ và chọn lại`);
+        c.gaps = [...(c.gaps || []).filter((g) => !ALT_PICK_OFF.test(g)), `Đầu phát ghép: code gỡ ${p.model} agent chọn cho dòng không ghi đầu phát: ${why}.`];
+        c.alternator = null;
+        if (!altAuto(c, Array.isArray(altFill) ? altFill : [], { u: u || su, need, reqs, RT, sourcesDir, try_: altTry, fam, more })) {
+          c.checks = (c.checks || []).map((x) => (x.part === "alternator" ? { ...x, status: "unclear", offered: "", byCode: true, note: `Code ghi: đã gỡ đầu phát ${p.model} (không đủ công suất của dòng), cấu hình để trống đầu phát.` } : x));
+        }
+        continue;
+      }
       if (p?.src?.kind === "maker") {
         problems.push(`#${c.rank} đầu phát ${p.model} (datasheet hãng): đầu phát theo tờ hãng chỉ ở cấu hình ghép, cấu hình NCC giữ đầu phát dòng ghi${rowAlt ? ` (${rowAlt.model})` : " (dòng không ghi)"}`);
         c.alternator = rowAlt ? { model: rowAlt.model, ...(rowAlt.make ? { make: rowAlt.make } : {}), src: c.genset?.src || c.engine?.src } : null;
@@ -7543,7 +7681,7 @@ export function makerAltFix(result, { suppliers = [], RT, built, rowOf = () => n
       // ghep-dau-phat-bo-trong: the row names no alternator and the agent left it empty (or put one not in the list) → the code places
       // the first candidate of the run's list that meets this configuration's kVA and every alternator requirement.
       if (noAltRow && !c.alternator?.model && Array.isArray(altFill) && altFill.length) {
-        altAuto(c, altFill, { u: u || su, need, reqs, RT, sourcesDir, try_: altTry, fam: syncAlt ? familyOf(c.engine?.make, recMake(c.engine?.model), c.engine?.model) : null });
+        altAuto(c, altFill, { u: u || su, need, reqs, RT, sourcesDir, try_: altTry, fam, more });
         continue;
       }
       // Soát #1381 N4: đầu phát khôi phục từ `was` của lượt trước giữ chữ agent viết ("TAL-A42-E"); cùng khoá với đầu phát dòng ghi thì
@@ -8611,26 +8749,85 @@ export function altModelChecks(c, reqs) {
 }
 // ---------- Bộ điều tốc: nguồn mâu thuẫn cơ ↔ điện tử = chưa rõ (Khoa 13/12/2026, chua-ro-ba-ca ca 2) ----------
 // The governor an HSMT asks ("e" điện tử / electronic, "m" cơ khí / mechanical, null: both or neither) and the one a value
-// states (the same, null: both, neither). One reading for makerSheetChecks (SHEET_CMP.governor) and govChecks.
-export function govWant(req) { const t = String(req || ""), el = /đi[ệe]n\s*t[ửu]|electr/i, me = /c[ơo]\s*kh[íi]|mechan/i; return el.test(t) && !me.test(t) ? "e" : me.test(t) && !el.test(t) ? "m" : null; }
-export function govKind(v) { const t = String(v || ""), ve = /electr|\bECU\b|电子|电喷/i, vm = /mechan|机械/i; return ve.test(t) && !vm.test(t) ? "e" : vm.test(t) && !ve.test(t) ? "m" : null; }
+// states (the same, null: both, neither). One reading for makerSheetChecks (SHEET_CMP.governor), govChecks AND the candidates' points
+// (spec-wants.mjs: one function since dieu-toc-doc-dung, Khoa 14/12/2026: GAC / 电控 / ECU are electronic on both sides).
+export const govWant = SW.govWant, govKind = SW.govKind;
 const GOV_VI = { e: "điện tử", m: "cơ khí" };
-// A governor check "không đạt" (the agent's, or another rule's that is not the maker's sheet) of an engine whose sources (every
-// supplier row and sheet naming it: factsOf engine, key "gov") give BOTH kinds: "chưa rõ", naming each source, as the rule of
-// sources that disagree does for the compression ratio (comprChecks). Every source of the other kind than the HSMT asks (or one
-// kind only): left as it is. A check by the maker's sheet (makerSheetChecks "to-hang"), by version or by parts: left as it is.
+// The suppliers of a configuration (its parts' catalog rows, its supplier lines): the ones whose own pages may tell the build it delivers.
+const ownSuppliers = (c) => new Set([...["engine", "alternator", "genset"].map((p) => c[p]?.src?.kind === "catalog" ? c[p].src.supplierId : null), ...(c.suppliers || []).map((s) => s.supplierId)].filter(Boolean));
+// The rows of a configuration (its parts' catalog rows, its supplier lines; a line without a source number: every page of that
+// supplier): SW.govStateOf `own`, "the row itself writes the other kind than the maker's sheet" (G2, Khoa 14/12/2026).
+const rowOf = (x) => ({ supplierId: x.supplierId, n: x.n, ...(x.line ? { line: x.line } : {}) });
+const ownRows = (c) => [...["engine", "alternator", "genset"].map((p) => c[p]?.src?.kind === "catalog" && c[p].src.supplierId ? rowOf(c[p].src) : null),
+  ...(c.suppliers || []).map((s) => !s.supplierId ? null : s.n != null ? rowOf(s) : s.supplierId)].filter(Boolean);
+const govSrc = (f) => `${String(f.value).trim()} (${f.supplierId}${f.n != null ? ` [${f.n}]` : ""})`;
+export const GOV_BOTH_MARK = "có thể cấp, cần xác nhận khi đặt hàng (Khoa 14/12/2026)";
+// The governor check of an engine by its sources (factsOf engine; SW.govStateOf reads the kind, the explicit exceptions included):
+//   - Perkins 1103A / 1104A of SW.GOV_MAKER_LINES ("m-opt-e", G1) and a maker's sheet of this very model stating one kind where other
+//     sources state the other ("sheet", G2) (Khoa 14/12/2026): by the sheet, `rule: "gov-to-hang"`, whatever the agent wrote; electronic
+//     asked of the G1 engines, or a supplier of this configuration writing the other kind: "confirm" (order).
+//   - sources of BOTH kinds (the agent's / another rule's "không đạt"): "chưa rõ", naming each source, as the rule of sources that
+//     disagree does for the compression ratio (comprChecks) (chua-ro-ba-ca, Khoa 13/12/2026). A mechanical cell of an engine whose
+//     fuel system is common rail / EUI / EUP is such a disagreement too (dieu-toc-doc-dung, Khoa 14/12/2026).
+//   - a supplier writing both kinds itself (state "both", G5): "confirm" (order), whatever the agent wrote: not a disagreement, never
+//     dropped, 0 point (Khoa 14/12/2026).
+//   - no governor cell, fuel system common rail / EUI / EUP of this very model: electronic like a cell saying so (met / not met by the
+//     HSMT), only where the check is "unclear" or missing; the fuel rows are kept in `govFuel` (trace), the note does not say "inferred".
+// Every source of the other kind than the HSMT asks (or one kind only): left as it is. A check by the maker's sheet (makerSheetChecks
+// "to-hang"), by version or by parts: left as it is.
 export function govChecks(c, reqs, facts = []) {
   for (const r of reqs || []) {
     if (codeOf(r) !== "governor" || (r.part && r.part !== "engine") || !c.engine?.model) continue;
     const want = govWant(r.requirement) || govWant(r.quote);
     const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item));
-    if (!want || !x || x.status !== "not_met" || x.rule === "to-hang" || x.version || x.parts?.length) continue;
-    const list = (facts || []).filter((f) => f.key === "gov").map((f) => ({ k: govKind(f.value), value: String(f.value).trim(), supplierId: f.supplierId, n: f.n, line: f.line }));
-    const kinds = new Set(list.map((f) => f.k).filter(Boolean));
-    if (!(kinds.has("e") && kinds.has("m"))) continue;
-    const each = list.filter((f) => f.k).map((f) => `${f.value} (${f.supplierId}${f.n != null ? ` [${f.n}]` : ""})`).join("; ");
-    Object.assign(x, { status: "unclear", conflict: true, govConflict: list.filter((f) => f.k).map((f) => ({ kind: f.k, supplierId: f.supplierId, n: f.n, line: f.line })),
-      note: [x.note, `Code ghi: HSMT yêu cầu điều tốc ${GOV_VI[want]}; các nguồn của động cơ ${c.engine.model} ghi khác nhau (cơ khí ↔ điện tử): ${each}; chưa rõ, cần nhà cung cấp xác nhận bản giao (Khoa 13/12/2026).`].filter(Boolean).join(" ") });
+    if (!want || (x && (x.rule === "to-hang" || x.version || x.parts?.length))) continue;
+    const gs = SW.govStateOf(facts, { model: c.engine.model, own: ownRows(c) }), model = c.engine.model;
+    const lvl = r.level === "option" ? "option" : "core", head = { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", part: "engine", level: lvl };
+    // Perkins tiêu chuẩn cơ khí, tuỳ chọn điện tử (G1) và tờ hãng đúng mã (G2), Khoa 14/12/2026: theo tờ hãng, ghi đè check của agent.
+    if (gs.state === "m-opt-e" || gs.state === "sheet") {
+      const f = gs.state === "sheet" ? gs.sheet : gs.maker, at = `${f.supplierId} [${f.n}]`;
+      const ask = gs.state === "m-opt-e" ? want === "e" : !!gs.ownOther;
+      const note = gs.state === "m-opt-e"
+        ? `Code ghi: tờ thông số hãng (${at}) ghi điều tốc điện tử ở mục tuỳ chọn ("${f.line}"): tiêu chuẩn cơ khí, tuỳ chọn điện tử; HSMT yêu cầu điều tốc ${GOV_VI[want]}${want === "e" ? `: ${GOV_BOTH_MARK}` : "."}`
+        : `Code ghi: các nguồn ghi khác nhau; theo tờ thông số hãng (${at}: điều tốc ${GOV_VI[gs.kind]}); trang nhà lắp ráp ${gs.others.join(", ")} ghi khác.${gs.ownOther ? ` Nhà cung cấp ${gs.ownOther.join(", ")} trong cấu hình ghi kiểu kia: ${GOV_BOTH_MARK}` : ""}`;
+      const status = ask ? "confirm" : (gs.state === "m-opt-e" ? "m" : gs.kind) === want ? "met" : "not_met";
+      if (x) { delete x.conflict; delete x.govConflict; delete x.govBoth; delete x.confirm; }
+      putCheck(c, x, { ...head, offered: gs.state === "m-opt-e" ? "Cơ khí (tuỳ chọn điện tử)" : GOV_VI[gs.kind][0].toUpperCase() + GOV_VI[gs.kind].slice(1), sourceQuote: f.line,
+        factSrc: { supplierId: f.supplierId, n: f.n, line: f.line }, status, ...(ask ? { confirm: "order" } : {}), byCode: true, rule: "gov-to-hang", govSheet: { state: gs.state, ...(gs.others ? { others: gs.others } : {}), ...(gs.ownOther ? { ownOther: gs.ownOther } : {}) }, note });
+      continue;
+    }
+    // Dòng chào của cấu hình tự ghi rõ MỘT loại, NCC đó ghi một loại ở mọi trang của mã (C3, Khoa 15/12/2026): theo dòng, ghi đè agent.
+    if (gs.state === "row") {
+      const f = gs.rows[0], status = gs.kind === want ? "met" : "not_met";
+      if (x) { delete x.conflict; delete x.govConflict; delete x.govBoth; delete x.confirm; }
+      putCheck(c, x, { ...head, offered: GOV_VI[gs.kind][0].toUpperCase() + GOV_VI[gs.kind].slice(1), sourceQuote: f.line, factSrc: { supplierId: f.supplierId, n: f.n, line: f.line },
+        status, byCode: true, rule: "gov-dong-chao", govRow: { both: gs.both, rows: gs.rows.map((g) => ({ supplierId: g.supplierId, n: g.n, line: g.line })) },
+        note: `Code ghi: nhà cung cấp ${gs.both.join(", ")} ghi động cơ ${model} có cả hai kiểu điều tốc; dòng chào của cấu hình (${govSrc(f)}) ghi điều tốc ${GOV_VI[gs.kind]}; HSMT yêu cầu điều tốc ${GOV_VI[want]}.` });
+      continue;
+    }
+    if (gs.state === "both") {
+      const own = gs.list.filter((g) => gs.both.includes(g.f.supplierId) && g.kind), why = `Code ghi: nhà cung cấp ${gs.both.join(", ")} ghi động cơ ${model} có cả hai kiểu điều tốc (cơ khí và điện tử): ${own.map((g) => govSrc(g.f)).join("; ")}; HSMT yêu cầu điều tốc ${GOV_VI[want]}: ${GOV_BOTH_MARK}`;
+      const base = { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", part: "engine", level: r.level === "option" ? "option" : "core" };
+      if (!x) { c.checks = [...(c.checks || []), { ...base, offered: own.map((g) => String(g.f.value).trim()).join(" / "), status: "confirm", confirm: "order", byCode: true, govBoth: gs.both, note: why }]; continue; }
+      delete x.conflict; delete x.govConflict;
+      x.was = x.was || x.status;
+      Object.assign(x, { status: "confirm", confirm: "order", govBoth: gs.both });
+      if (!String(x.note || "").includes(why)) x.note = [x.note, why].filter(Boolean).join(" ");
+      continue;
+    }
+    if (gs.state === "e" && gs.fuel) {
+      if (x && x.status !== "unclear") continue;
+      const f = gs.fuel[0];
+      putCheck(c, x, { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: GOV_VI.e[0].toUpperCase() + GOV_VI.e.slice(1), sourceQuote: f.line, factSrc: { supplierId: f.supplierId, n: f.n, line: f.line },
+        part: "engine", level: r.level === "option" ? "option" : "core", status: want === "e" ? "met" : "not_met", byCode: true, rule: "gov-fuel",
+        govFuel: gs.fuel.map((g) => ({ supplierId: g.supplierId, n: g.n, line: g.line, value: g.value })),
+        note: `Code ghi: điều tốc của động cơ ${model} là điện tử (${f.supplierId} [${f.n}]); HSMT yêu cầu điều tốc ${GOV_VI[want]}.` });
+      continue;
+    }
+    if (gs.state !== "conflict" || !x || x.status !== "not_met") continue;
+    const list = gs.list.filter((g) => g.kind && g.kind !== "both"), each = [...list.map((g) => govSrc(g.f)), ...(gs.fuel || []).map((f) => `hệ nhiên liệu ${govSrc(f)}`)].join("; ");
+    Object.assign(x, { status: "unclear", conflict: true, govConflict: [...list.map((g) => ({ kind: g.kind, supplierId: g.f.supplierId, n: g.f.n, line: g.f.line })), ...(gs.fuel || []).map((f) => ({ kind: "fuel", supplierId: f.supplierId, n: f.n, line: f.line }))],
+      note: [x.note, `Code ghi: HSMT yêu cầu điều tốc ${GOV_VI[want]}; các nguồn của động cơ ${model} ghi khác nhau (cơ khí ↔ điện tử): ${each}; chưa rõ, cần nhà cung cấp xác nhận bản giao (Khoa 13/12/2026).`].filter(Boolean).join(" ") });
   }
   return c;
 }
@@ -8641,7 +8838,8 @@ export function makerSheetChecks(c, reqs, facts = {}, { hsmtCompr = null } = {})
     if (!key || (r.byCode && !r.comprAuto) || (r.part && r.part !== part) || !c[part]?.model) continue;
     const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item));
     if (x && (x.status !== "unclear" || x.version || x.parts?.length)) continue;
-    const list = (facts[part] || []).filter((f) => f.key === key);
+    // Governor: the cells SW.GOV_EXCEPTIONS drops are left out (dieu-toc-doc-dung, Khoa 14/12/2026).
+    const list = key === "gov" ? SW.govRead(facts[part]).map((g) => g.f) : (facts[part] || []).filter((f) => f.key === key);
     // Two values differ as factConflicts reads them (`disagree`: a class letter, a ratio x:1 by x); an insulation value
     // with more words than the class ("CLASS H, 125 °C rise") by its letter.
     const differ = (a, b) => (r.code === "alt_insulation" ? SHEET_CLASS(a) !== SHEET_CLASS(b) : norm(a) !== norm(b) && disagree(a, b));
@@ -8663,7 +8861,7 @@ export function makerSheetChecks(c, reqs, facts = {}, { hsmtCompr = null } = {})
     // A supplier of this very configuration (its rows' src, or among its suppliers) is one that writes otherwise: what it
     // delivers may be that other build (acepow-fuan offers WP10D320E200 both "Mechanically" and "Electronic"), so the
     // maker's sheet does not decide (điều phối 2026-11-11). Kept "unclear", with why.
-    const own = new Set([...["engine", "alternator", "genset"].map((p) => c[p]?.src?.kind === "catalog" ? c[p].src.supplierId : null), ...(c.suppliers || []).map((s) => s.supplierId)].filter(Boolean));
+    const own = ownSuppliers(c);
     const mine = [...new Set(others.map((g) => g.supplierId).filter((id) => own.has(id)))];
     if (mine.length) {
       const why = `Code ghi: tờ thông số hãng (${sheets[0].supplierId} [${sheets[0].n}]) ghi khác nguồn của chính nhà cung cấp ${mine.join(", ")} trong cấu hình; nhà cung cấp có thể giao bản khác nên chưa theo tờ hãng, cần xác nhận.`;

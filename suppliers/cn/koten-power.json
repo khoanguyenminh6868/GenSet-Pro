@@ -111,166 +111,6 @@
       "file": "sources/koten-power/2.md"
     },
     {
-      "n": 4001,
-      "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(5).pdf",
-      "accessedAt": "2026-11-04",
-      "tier": "A",
-      "quote": [
-        "| KC30D5 | 24 | 30 | 26 | 33 | 4B3.9-G12 |"
-      ],
-      "file": "sources/koten-power/4001.md"
-    },
-    {
-      "n": 4002,
-      "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(5).pdf",
-      "accessedAt": "2026-11-04",
-      "tier": "A",
-      "quote": [
-        "| KC30D6 | 24 | 30 | 26 | 33 | 4B3.9-G2 |"
-      ],
-      "file": "sources/koten-power/4002.md"
-    },
-    {
-      "n": 4003,
-      "url": "https://img.35cloud.cn/30012/50HZ%20Weichai%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
-      "accessedAt": "2026-11-04",
-      "tier": "A",
-      "quote": [
-        "| KW50D5 | 40 | 50 | 44 | 55 | WP2.3D48E200 |"
-      ],
-      "file": "sources/koten-power/4003.md"
-    },
-    {
-      "n": 4004,
-      "url": "https://img.35cloud.cn/30012/60HZ%20Weichai%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
-      "accessedAt": "2026-11-04",
-      "tier": "A",
-      "quote": [
-        "| KW38D6 | 30 | 38 | 33 | 41 | WP2.3D41E201 |"
-      ],
-      "file": "sources/koten-power/4004.md"
-    },
-    {
-      "n": 4005,
-      "url": "https://img.35cloud.cn/30012/50HZ%20Baudouin%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
-      "accessedAt": "2026-11-04",
-      "tier": "A",
-      "quote": [
-        "| KB30DS | 24 | 30 | 26 | 33 | 4M06G35/5 |"
-      ],
-      "file": "sources/koten-power/4005.md"
-    },
-    {
-      "n": 4006,
-      "url": "https://img.35cloud.cn/30012/60HZ%20Baudouin%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
-      "accessedAt": "2026-11-04",
-      "tier": "A",
-      "quote": [
-        "| KB45D6 | 36 | 45 | 40 | 50 | 4M06G41/6 |"
-      ],
-      "file": "sources/koten-power/4006.md"
-    },
-    {
-      "n": 4007,
-      "url": "https://img.35cloud.cn/30012/50HZ%20SDEC%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
-      "accessedAt": "2026-11-04",
-      "tier": "A",
-      "quote": [
-        "| KS69D5 | 55 | 69 | 61 | 76 | 4ZTAA4.1-G21 |"
-      ],
-      "file": "sources/koten-power/4007.md"
-    },
-    {
-      "n": 4008,
-      "url": "https://img.35cloud.cn/30012/60HZ%20SDEC%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
-      "accessedAt": "2026-11-04",
-      "tier": "A",
-      "quote": [
-        "| KS125D6 | 100 | 125 | 110 | 138 | 4HTAA4.3-G22 |"
-      ],
-      "file": "sources/koten-power/4008.md"
-    },
-    {
-      "n": 4009,
-      "url": "https://img.35cloud.cn/30012/50HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(8).pdf",
-      "accessedAt": "2026-11-04",
-      "tier": "A",
-      "quote": [
-        "| KR20D5 | 16 | 20 | 18 | 22 | 4YT23-20D |"
-      ],
-      "file": "sources/koten-power/4009.md"
-    },
-    {
-      "n": 4010,
-      "url": "https://img.35cloud.cn/30012/60HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(11).pdf",
-      "accessedAt": "2026-11-04",
-      "tier": "A",
-      "quote": [
-        "| KR23D6 | 18 | 23 | 20 | 25 | 4YT23-20D |"
-      ],
-      "file": "sources/koten-power/4010.md"
-    },
-    {
-      "n": 4011,
-      "url": "https://img.35cloud.cn/30012/50HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(8).pdf",
-      "accessedAt": "2026-11-04",
-      "tier": "A",
-      "quote": [
-        "| KY13D5 | 10 | 13 | 11 | 14 | YD480D |"
-      ],
-      "file": "sources/koten-power/4011.md"
-    },
-    {
-      "n": 4012,
-      "url": "https://img.35cloud.cn/30012/60HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(8).pdf",
-      "accessedAt": "2026-11-04",
-      "tier": "A",
-      "quote": [
-        "| KY16D6 | 13 | 16 | 14 | 18 | YD480D |"
-      ],
-      "file": "sources/koten-power/4012.md"
-    },
-    {
-      "n": 4013,
-      "url": "https://img.35cloud.cn/30012/50HZ%20-%20Denyo%20Type%20Fawde%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
-      "accessedAt": "2026-11-04",
-      "tier": "A",
-      "quote": [
-        "| KF20D5 | 16 | 20 | 18 | 22 | 4DW91-29D |"
-      ],
-      "file": "sources/koten-power/4013.md"
-    },
-    {
-      "n": 4014,
-      "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(5).pdf",
-      "accessedAt": "2026-11-04",
-      "tier": "A",
-      "quote": [
-        "| KP13D5 | 10 | 13 | 11 | 14 | 403A-15G1 |"
-      ],
-      "file": "sources/koten-power/4014.md"
-    },
-    {
-      "n": 4015,
-      "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(5).pdf",
-      "accessedAt": "2026-11-04",
-      "tier": "A",
-      "quote": [
-        "| KP25D6 | 20 | 25 | 22 | 28 | 404D-22G |"
-      ],
-      "file": "sources/koten-power/4015.md"
-    },
-    {
-      "n": 5001,
-      "url": "https://github.com/khoanguyenminh6868/GenSet-Pro/releases/download/datasheets-upload/koten-catalog-2025.pdf",
-      "accessedAt": "2026-11-12",
-      "tier": "A",
-      "quote": [
-        "| KF70D5 | 56 | 70 | 62 | 77 | 4110/125Z-09D |"
-      ],
-      "file": "sources/koten-power/5001.md"
-    },
-    {
       "n": 101,
       "url": "https://www.kotenpower.com/product/40kva-cummins-seires-diesel-generator-silent-type",
       "accessedAt": "2026-12-12",
@@ -2422,49 +2262,6 @@
       "file": "sources/koten-power/1001.md"
     },
     {
-      "n": 1008,
-      "url": "https://img.35cloud.cn/30012/50HZ%20YTO%2065KVA%20Diesel%20Generator%20Set%20Specification.pdf",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Koten | Power | 50Hz"
-      ],
-      "file": "sources/koten-power/1008.md"
-    },
-    {
-      "n": 1023,
-      "url": "https://img.35cloud.cn/30012/50HZ%20YTO%20100KVA%20Diesel%20Generator%20Set%20Specification.pdf",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Koten | Power | 50Hz"
-      ],
-      "file": "sources/koten-power/1023.md"
-    },
-    {
-      "n": 1024,
-      "url": "https://img.35cloud.cn/30012/60HZ%20YTO%20100KVA%20Diesel%20Generator%20Set%20Specification.pdf",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Koten | Power | 60Hz"
-      ],
-      "file": "sources/koten-power/1024.md"
-    },
-    {
-      "n": 1028,
-      "url": "https://github.com/khoanguyenminh6868/GenSet-Pro/releases/download/datasheets-upload/koten-kb700d5-700kva-datasheet.pdf",
-      "accessedAt": "2026-11-20",
-      "tier": "A",
-      "quote": [
-        "| Genset Model | KB700D5",
-        "| Engine Model | Baudouin 6M33G825/5",
-        "| Engine model | 6M33G8D3/5",
-        "From: PDF do Khoa cung cấp 20/11/2026 (tờ tổ máy KB700D5 50 Hz của Koten, đặt trên release datasheets-upload)"
-      ],
-      "file": "sources/koten-power/1028.md"
-    },
-    {
       "n": 1002,
       "url": "https://img.35cloud.cn/30012/50HZ%20YTO%20150KVA%20Diesel%20Generator%20Set%20Specification.pdf",
       "accessedAt": "2026-12-13",
@@ -2503,6 +2300,16 @@
         "| Koten | Power | 60Hz"
       ],
       "file": "sources/koten-power/1006.md"
+    },
+    {
+      "n": 1008,
+      "url": "https://img.35cloud.cn/30012/50HZ%20YTO%2065KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Koten | Power | 50Hz"
+      ],
+      "file": "sources/koten-power/1008.md"
     },
     {
       "n": 1009,
@@ -2595,6 +2402,26 @@
       "file": "sources/koten-power/1021.md"
     },
     {
+      "n": 1023,
+      "url": "https://img.35cloud.cn/30012/50HZ%20YTO%20100KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Koten | Power | 50Hz"
+      ],
+      "file": "sources/koten-power/1023.md"
+    },
+    {
+      "n": 1024,
+      "url": "https://img.35cloud.cn/30012/60HZ%20YTO%20100KVA%20Diesel%20Generator%20Set%20Specification.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Koten | Power | 60Hz"
+      ],
+      "file": "sources/koten-power/1024.md"
+    },
+    {
       "n": 1026,
       "url": "https://img.35cloud.cn/30012/50HZ%20YTO%2080KVA%20Diesel%20Generator%20Set%20Specification.pdf",
       "accessedAt": "2026-12-13",
@@ -2613,6 +2440,19 @@
         "| Koten | Power | 60Hz"
       ],
       "file": "sources/koten-power/1027.md"
+    },
+    {
+      "n": 1028,
+      "url": "https://github.com/khoanguyenminh6868/GenSet-Pro/releases/download/datasheets-upload/koten-kb700d5-700kva-datasheet.pdf",
+      "accessedAt": "2026-11-20",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | KB700D5",
+        "| Engine Model | Baudouin 6M33G825/5",
+        "| Engine model | 6M33G8D3/5",
+        "From: PDF do Khoa cung cấp 20/11/2026 (tờ tổ máy KB700D5 50 Hz của Koten, đặt trên release datasheets-upload)"
+      ],
+      "file": "sources/koten-power/1028.md"
     },
     {
       "n": 1029,
@@ -2813,6 +2653,256 @@
         "| Koten | Power | 60Hz"
       ],
       "file": "sources/koten-power/1048.md"
+    },
+    {
+      "n": 4001,
+      "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(5).pdf",
+      "accessedAt": "2026-11-04",
+      "tier": "A",
+      "quote": [
+        "| KC30D5 | 24 | 30 | 26 | 33 | 4B3.9-G12 |"
+      ],
+      "file": "sources/koten-power/4001.md"
+    },
+    {
+      "n": 4002,
+      "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(5).pdf",
+      "accessedAt": "2026-11-04",
+      "tier": "A",
+      "quote": [
+        "| KC30D6 | 24 | 30 | 26 | 33 | 4B3.9-G2 |"
+      ],
+      "file": "sources/koten-power/4002.md"
+    },
+    {
+      "n": 4003,
+      "url": "https://img.35cloud.cn/30012/50HZ%20Weichai%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+      "accessedAt": "2026-11-04",
+      "tier": "A",
+      "quote": [
+        "| KW50D5 | 40 | 50 | 44 | 55 | WP2.3D48E200 |"
+      ],
+      "file": "sources/koten-power/4003.md"
+    },
+    {
+      "n": 4004,
+      "url": "https://img.35cloud.cn/30012/60HZ%20Weichai%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+      "accessedAt": "2026-11-04",
+      "tier": "A",
+      "quote": [
+        "| KW38D6 | 30 | 38 | 33 | 41 | WP2.3D41E201 |"
+      ],
+      "file": "sources/koten-power/4004.md"
+    },
+    {
+      "n": 4005,
+      "url": "https://img.35cloud.cn/30012/50HZ%20Baudouin%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+      "accessedAt": "2026-11-04",
+      "tier": "A",
+      "quote": [
+        "| KB30DS | 24 | 30 | 26 | 33 | 4M06G35/5 |"
+      ],
+      "file": "sources/koten-power/4005.md"
+    },
+    {
+      "n": 4006,
+      "url": "https://img.35cloud.cn/30012/60HZ%20Baudouin%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+      "accessedAt": "2026-11-04",
+      "tier": "A",
+      "quote": [
+        "| KB45D6 | 36 | 45 | 40 | 50 | 4M06G41/6 |"
+      ],
+      "file": "sources/koten-power/4006.md"
+    },
+    {
+      "n": 4007,
+      "url": "https://img.35cloud.cn/30012/50HZ%20SDEC%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+      "accessedAt": "2026-11-04",
+      "tier": "A",
+      "quote": [
+        "| KS69D5 | 55 | 69 | 61 | 76 | 4ZTAA4.1-G21 |"
+      ],
+      "file": "sources/koten-power/4007.md"
+    },
+    {
+      "n": 4008,
+      "url": "https://img.35cloud.cn/30012/60HZ%20SDEC%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+      "accessedAt": "2026-11-04",
+      "tier": "A",
+      "quote": [
+        "| KS125D6 | 100 | 125 | 110 | 138 | 4HTAA4.3-G22 |"
+      ],
+      "file": "sources/koten-power/4008.md"
+    },
+    {
+      "n": 4009,
+      "url": "https://img.35cloud.cn/30012/50HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(8).pdf",
+      "accessedAt": "2026-11-04",
+      "tier": "A",
+      "quote": [
+        "| KR20D5 | 16 | 20 | 18 | 22 | 4YT23-20D |"
+      ],
+      "file": "sources/koten-power/4009.md"
+    },
+    {
+      "n": 4010,
+      "url": "https://img.35cloud.cn/30012/60HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(11).pdf",
+      "accessedAt": "2026-11-04",
+      "tier": "A",
+      "quote": [
+        "| KR23D6 | 18 | 23 | 20 | 25 | 4YT23-20D |"
+      ],
+      "file": "sources/koten-power/4010.md"
+    },
+    {
+      "n": 4011,
+      "url": "https://img.35cloud.cn/30012/50HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(8).pdf",
+      "accessedAt": "2026-11-04",
+      "tier": "A",
+      "quote": [
+        "| KY13D5 | 10 | 13 | 11 | 14 | YD480D |"
+      ],
+      "file": "sources/koten-power/4011.md"
+    },
+    {
+      "n": 4012,
+      "url": "https://img.35cloud.cn/30012/60HZ%20Yangdong%20Series%20Silent%20Diesel%20Generator%20Set(8).pdf",
+      "accessedAt": "2026-11-04",
+      "tier": "A",
+      "quote": [
+        "| KY16D6 | 13 | 16 | 14 | 18 | YD480D |"
+      ],
+      "file": "sources/koten-power/4012.md"
+    },
+    {
+      "n": 4013,
+      "url": "https://img.35cloud.cn/30012/50HZ%20-%20Denyo%20Type%20Fawde%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+      "accessedAt": "2026-11-04",
+      "tier": "A",
+      "quote": [
+        "| KF20D5 | 16 | 20 | 18 | 22 | 4DW91-29D |"
+      ],
+      "file": "sources/koten-power/4013.md"
+    },
+    {
+      "n": 4014,
+      "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(5).pdf",
+      "accessedAt": "2026-11-04",
+      "tier": "A",
+      "quote": [
+        "| KP13D5 | 10 | 13 | 11 | 14 | 403A-15G1 |"
+      ],
+      "file": "sources/koten-power/4014.md"
+    },
+    {
+      "n": 4015,
+      "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set(5).pdf",
+      "accessedAt": "2026-11-04",
+      "tier": "A",
+      "quote": [
+        "| KP25D6 | 20 | 25 | 22 | 28 | 404D-22G |"
+      ],
+      "file": "sources/koten-power/4015.md"
+    },
+    {
+      "n": 4016,
+      "url": "https://img.35cloud.cn/30012/50HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(3).pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| KC313D5 | 250 | 313 | 280 | 350 | 6LTAA9.5-G1 | 6 | 9.5 | Electronic |"
+      ],
+      "file": "sources/koten-power/4016.md"
+    },
+    {
+      "n": 4017,
+      "url": "https://img.35cloud.cn/30012/50HZ%20SDEC%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| KS80D5 | 64 | 80 | 70 | 88 | 4HT4.3-G23 | 4 | | Electronic |"
+      ],
+      "file": "sources/koten-power/4017.md"
+    },
+    {
+      "n": 4018,
+      "url": "https://img.35cloud.cn/30012/50HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| KP28D5 | 22 | 28 | 24 | 30 | 404D-22TG | 4 | 2.216 | |"
+      ],
+      "file": "sources/koten-power/4018.md"
+    },
+    {
+      "n": 4019,
+      "url": "https://img.35cloud.cn/30012/60HZ%20SDEC%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| KS75D6 | 60 | 75 | 66 | 83 | 4ZTAA4.1-G21 | 4 | | Electronic |"
+      ],
+      "file": "sources/koten-power/4019.md"
+    },
+    {
+      "n": 4020,
+      "url": "https://img.35cloud.cn/30012/60HZ%20Cummins%20Series%20Silent%20Diesel%20Generator%20Set(3).pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| KC320D6 | 256 | 320 | 280 | 350 | 6LTAA9.5-G1 | 6 | | Electronic |"
+      ],
+      "file": "sources/koten-power/4020.md"
+    },
+    {
+      "n": 4021,
+      "url": "https://img.35cloud.cn/30012/60HZ%20Kofo%20Series%20Silent%20Diesel%20Generator%20Set(10).pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| KR50D6 | 40 | 50 | 44 | 55 | N4100ZDS-42 | | | |"
+      ],
+      "file": "sources/koten-power/4021.md"
+    },
+    {
+      "n": 4022,
+      "url": "https://img.35cloud.cn/30012/60HZ%20Perkins%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| KP30D6 | 24 | 30 | 26 | 33 | 404D-22TG | 4 | 2.216 | |"
+      ],
+      "file": "sources/koten-power/4022.md"
+    },
+    {
+      "n": 4023,
+      "url": "https://img.35cloud.cn/30012/50HZ%20Baudouin%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| KB900D5 | 720 | 900 | 792 | 990 | 8M33G1000/5 | V8 | 26.14 | Electronic |"
+      ],
+      "file": "sources/koten-power/4023.md"
+    },
+    {
+      "n": 4024,
+      "url": "https://img.35cloud.cn/30012/KF20D6%20Data%20Sheet.pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| KF20D6 | 16 | 20 | 17.6 | 22 | 4DW81-28D | 4 | 2.27 | Mechanical |"
+      ],
+      "file": "sources/koten-power/4024.md"
+    },
+    {
+      "n": 5001,
+      "url": "https://github.com/khoanguyenminh6868/GenSet-Pro/releases/download/datasheets-upload/koten-catalog-2025.pdf",
+      "accessedAt": "2026-11-12",
+      "tier": "A",
+      "quote": [
+        "| KF70D5 | 56 | 70 | 62 | 77 | 4110/125Z-09D |"
+      ],
+      "file": "sources/koten-power/5001.md"
     }
   ],
   "confidence": "medium",
@@ -7212,158 +7302,158 @@
       "n": 4003,
       "title": "400V / 50Hz 3 PHASE the field of diesel generator sets to provide diesel generator",
       "header": [
-        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Alternator"
+        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Alternator | Cylinders | Displacement (L) | Governor |"
       ],
       "rows": [
-        "| KW50D5 | 40 | 50 | 44 | 55 | WP2.3D48E200 |",
-        "| KW60D5 | 48 | 60 | 53 | 66 | WP4.1D66E200 |",
-        "| KW80D5 | 64 | 80 | 70 | 88 | WP4.1D80E200 |",
-        "| KW100D5 | 80 | 100 | 88 | 110 | WP4.1D100E200 |",
-        "| KW125D5 | 100 | 125 | 110 | 138 | WP6D132E200 |",
-        "| KW150D5 | 120 | 150 | 132 | 165 | WP6D152E200 |",
-        "| KW200D5 | 160 | 200 | 176 | 220 | WP10D200E200 |",
-        "| KW225D5 | 180 | 225 | 200 | 250 | WP10D238E200 |",
-        "| KW250D5 | 200 | 250 | 220 | 275 | WP10D264E200 |",
-        "| KW400D5 | 320 | 400 | 360 | 450 | WP13D385E200 |",
-        "| KW440D5 | 352 | 440 | 400 | 500 | WP13D440E310 |",
-        "| KWS500D5 | 400 | 500 | 440 | 550 | WP13D490E310 |",
-        "| KW625D5 | 500 | 625 | 550 | 688 | 6M33D633E200 |",
-        "| KW750D5 | 600 | 750 | 660 | 825 | 6M33D725E310 |",
-        "| KW800D5 | 640 | 800 | 704 | 880 | 8M33D800E200 |",
-        "| KW900D5 | 720 | 900 | 792 | 990 | 8M33D890E200 |",
-        "| KW1000D5 | 800 | 1000 | 880 | 1100 | 8M33D975E310 |",
-        "| KW1125D5 | 900 | 1125 | 990 | 1238 | 12M33D1108E200 |",
-        "| KW1250D5 | 1000 | 1250 | 1100 | 1375 | 12M33D1210E200 |"
+        "| KW50D5 | 40 | 50 | 44 | 55 | WP2.3D48E200 | | 4 | | Electronic |",
+        "| KW60D5 | 48 | 60 | 53 | 66 | WP4.1D66E200 | | | | |",
+        "| KW80D5 | 64 | 80 | 70 | 88 | WP4.1D80E200 | | 4 | | Electronic |",
+        "| KW100D5 | 80 | 100 | 88 | 110 | WP4.1D100E200 | | 4 | | Electronic |",
+        "| KW125D5 | 100 | 125 | 110 | 138 | WP6D132E200 | | 6 | 6.75 | Electronic |",
+        "| KW150D5 | 120 | 150 | 132 | 165 | WP6D152E200 | | 6 | 6.75 | Electronic |",
+        "| KW200D5 | 160 | 200 | 176 | 220 | WP10D200E200 | | 6 | 9.7 | Electronic |",
+        "| KW225D5 | 180 | 225 | 200 | 250 | WP10D238E200 | | 6 | | Electronic |",
+        "| KW250D5 | 200 | 250 | 220 | 275 | WP10D264E200 | | 6 | 9.72 | Electronic |",
+        "| KW400D5 | 320 | 400 | 360 | 450 | WP13D385E200 | | 6 | 12.54 | Electronic |",
+        "| KW440D5 | 352 | 440 | 400 | 500 | WP13D440E310 | | 6 | 12.54 | Electronic |",
+        "| KWS500D5 | 400 | 500 | 440 | 550 | WP13D490E310 | | | | |",
+        "| KW625D5 | 500 | 625 | 550 | 688 | 6M33D633E200 | | 6 | 19.6 | Electronic |",
+        "| KW750D5 | 600 | 750 | 660 | 825 | 6M33D725E310 | | 6 | 19.6 | Electronic |",
+        "| KW800D5 | 640 | 800 | 704 | 880 | 8M33D800E200 | | | | |",
+        "| KW900D5 | 720 | 900 | 792 | 990 | 8M33D890E200 | | V8 | 26.14 | Electronic |",
+        "| KW1000D5 | 800 | 1000 | 880 | 1100 | 8M33D975E310 | | V8 | 26.14 | |",
+        "| KW1125D5 | 900 | 1125 | 990 | 1238 | 12M33D1108E200 | | V12 | 39.2 | Electronic |",
+        "| KW1250D5 | 1000 | 1250 | 1100 | 1375 | 12M33D1210E200 | | V12 | 39.2 | Electronic |"
       ]
     },
     {
       "n": 4004,
       "title": "220V / 60Hz 3 PHASE the field of diesel generator sets to provide diesel generator",
       "header": [
-        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Alternator"
+        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Alternator | Cylinders | Displacement (L) | Governor |"
       ],
       "rows": [
-        "| KW38D6 | 30 | 38 | 33 | 41 | WP2.3D41E201 |",
-        "| KW45D6 | 36 | 45 | 37 | 46 | WP2.3D47E201 |",
-        "| KW63D6 | 50 | 63 | 55 | 69 | WP4.1D80E201 |",
-        "| KW90D6 | 72 | 90 | 80 | 100 | WP4.1D95E201 |",
-        "| KW113D6 | 90 | 113 | 100 | 125 | WP4.1D115E201 |",
-        "| KW125D6 | 100 | 125 | 110 | 138 | WP6D132E201 |",
-        "| KW150D6 | 120 | 150 | 132 | 165 | WP6D158E201 |",
-        "| KW200D6 | 160 | 200 | 176 | 220 | WP10D200E201 |",
-        "| KW250D6 | 200 | 250 | 220 | 275 | WP10D264E201 |",
-        "| KW350D6 | 280 | 350 | 308 | 385 | WP10D360E201 |",
-        "| KW400D6 | 320 | 400 | 360 | 450 | WP13D385E201 |",
-        "| KWA450D6 | 360 | 450 | 400 | 500 | WP13D460E311 |",
-        "| KW500D6 | 400 | 500 | 440 | 550 | WP13D510E311 |",
-        "| KW600D6 | 480 | 600 | 528 | 660 | 6M33D633E201 |",
-        "| KW688D6 | 550 | 688 | 605 | 756 | 6M33D670E201 |",
-        "| KW750D6 | 600 | 750 | 660 | 825 | 6M33D740E311 |",
-        "| KW800D6 | 640 | 800 | 704 | 880 | 8M33D800E200 |"
+        "| KW38D6 | 30 | 38 | 33 | 41 | WP2.3D41E201 | | | | |",
+        "| KW45D6 | 36 | 45 | 37 | 46 | WP2.3D47E201 | | | | Electronic |",
+        "| KW63D6 | 50 | 63 | 55 | 69 | WP4.1D80E201 | | 4 | | Electronic |",
+        "| KW90D6 | 72 | 90 | 80 | 100 | WP4.1D95E201 | | | | |",
+        "| KW113D6 | 90 | 113 | 100 | 125 | WP4.1D115E201 | | 4 | | Electronic |",
+        "| KW125D6 | 100 | 125 | 110 | 138 | WP6D132E201 | | 6 | 6.75 | Electronic |",
+        "| KW150D6 | 120 | 150 | 132 | 165 | WP6D158E201 | | 6 | 6.75 | Electronic |",
+        "| KW200D6 | 160 | 200 | 176 | 220 | WP10D200E201 | | 6 | | Electronic |",
+        "| KW250D6 | 200 | 250 | 220 | 275 | WP10D264E201 | | 6 | 9.72 | Electronic |",
+        "| KW350D6 | 280 | 350 | 308 | 385 | WP10D360E201 | | 6 | | Electronic |",
+        "| KW400D6 | 320 | 400 | 360 | 450 | WP13D385E201 | | | | |",
+        "| KWA450D6 | 360 | 450 | 400 | 500 | WP13D460E311 | | | | |",
+        "| KW500D6 | 400 | 500 | 440 | 550 | WP13D510E311 | | | | |",
+        "| KW600D6 | 480 | 600 | 528 | 660 | 6M33D633E201 | | | | |",
+        "| KW688D6 | 550 | 688 | 605 | 756 | 6M33D670E201 | | | | |",
+        "| KW750D6 | 600 | 750 | 660 | 825 | 6M33D740E311 | | 6 | 19.6 | Electronic |",
+        "| KW800D6 | 640 | 800 | 704 | 880 | 8M33D800E200 | | | | |"
       ]
     },
     {
       "n": 4005,
       "title": "® Genset Color",
       "header": [
-        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Alternator"
+        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Alternator | Cylinders | Displacement (L) | Governor |"
       ],
       "rows": [
-        "| KB30DS | 24 | 30 | 26 | 33 | 4M06G35/5 |",
-        "| KB60DS | 48 | 60 | 53 | 66 | 4M10G70/5 |",
-        "| KB135D5 | 108 | 135 | 120 | 150 | 6M11G150/5 |",
-        "| KB150D5 | 120 | 150 | 132 | 165 | 6M11G165/5 |",
-        "| KB200D5 | 160 | 200 | 176 | 220 | 6M16G220/5 |",
-        "| KB250D5 | 200 | 250 | 220 | 275 | 6M16G275/5 |",
-        "| KB320D5 | 256 | 320 | 280 | 350 | 6M16G350/5 |",
-        "| KB375D5 | 300 | 375 | 330 | 413 | 6M21G400/5 |",
-        "| KB450D5 | 360 | 450 | 400 | 500 | 6M21G500/5 |",
-        "| KB500D5 | 400 | 500 | 440 | 550 | 6M21G550/5 |",
-        "| KB650D5 | 520 | 650 | 572 | 715 | 6M33G715/5 |",
-        "| KB750D5 | 600 | 750 | 660 | 825 | 6M33G825/5 |",
-        "| KB1125D5 | 900 | 1125 | 990 | 1238 | 12M33G1250/5 |",
-        "| KB1250D5 | 1000 | 1250 | 1100 | 1375 | 12M33G1400/5 |",
-        "| KB1375D5 | 1100 | 1375 | 1210 | 1513 | 12M33G1500/5 |",
-        "| KB1500D5 | 1200 | 1500 | 1320 | 1650 | 12M33G1650/5 |"
+        "| KB30DS | 24 | 30 | 26 | 33 | 4M06G35/5 | | | | |",
+        "| KB60DS | 48 | 60 | 53 | 66 | 4M10G70/5 | | | | |",
+        "| KB135D5 | 108 | 135 | 120 | 150 | 6M11G150/5 | | 6 | 6.75 | Electronic |",
+        "| KB150D5 | 120 | 150 | 132 | 165 | 6M11G165/5 | | 6 | 6.75 | Electronic |",
+        "| KB200D5 | 160 | 200 | 176 | 220 | 6M16G220/5 | | 6 | 9.72 | Electronic |",
+        "| KB250D5 | 200 | 250 | 220 | 275 | 6M16G275/5 | | 6 | 9.72 | Electronic |",
+        "| KB320D5 | 256 | 320 | 280 | 350 | 6M16G350/5 | | 6 | 9.72 | Electronic |",
+        "| KB375D5 | 300 | 375 | 330 | 413 | 6M21G400/5 | | 6 | 12.54 | Electronic |",
+        "| KB450D5 | 360 | 450 | 400 | 500 | 6M21G500/5 | | 6 | 12.54 | ECU |",
+        "| KB500D5 | 400 | 500 | 440 | 550 | 6M21G550/5 | | 6 | 12.54 | ECU |",
+        "| KB650D5 | 520 | 650 | 572 | 715 | 6M33G715/5 | | 6 | 19.6 | Electronic |",
+        "| KB750D5 | 600 | 750 | 660 | 825 | 6M33G825/5 | | 6 | 19.6 | ECU |",
+        "| KB1125D5 | 900 | 1125 | 990 | 1238 | 12M33G1250/5 | | V12 | 39.2 | Electronic |",
+        "| KB1250D5 | 1000 | 1250 | 1100 | 1375 | 12M33G1400/5 | | V12 | 39.2 | Electronic |",
+        "| KB1375D5 | 1100 | 1375 | 1210 | 1513 | 12M33G1500/5 | | V12 | 39.2 | Electronic |",
+        "| KB1500D5 | 1200 | 1500 | 1320 | 1650 | 12M33G1650/5 | | V12 | 39.2 | Electronic |"
       ]
     },
     {
       "n": 4006,
       "title": "® Genset Color",
       "header": [
-        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Alternator"
+        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Alternator | Cylinders | Displacement (L) | Governor |"
       ],
       "rows": [
-        "| KB45D6 | 36 | 45 | 40 | 50 | 4M06G41/6 |",
-        "| KB53D6 | 42 | 53 | 46 | 58 | 4M06G50/6 |",
-        "| KB75D6 | 60 | 75 | 66 | 83 | 4M10G66/6 |",
-        "| KB113D6 | 90 | 113 | 100 | 125 | 4M10G105/6 |",
-        "| KB125D6 | 100 | 125 | 110 | 138 | 6M11G110/6 |",
-        "| KB150D6 | 120 | 150 | 132 | 165 | 6M11G135/6 |",
-        "| KB200D6 | 160 | 200 | 176 | 220 | 6M11G176/6 |",
-        "| KB250D6 | 200 | 250 | 220 | 275 | 6M16G220/6 |",
-        "| KB350D6 | 280 | 350 | 308 | 385 | 6M16G308/6 |",
-        "| KB375D6 | 300 | 375 | 330 | 413 | 6M21G330/6 |",
-        "| KB438D6 | 350 | 438 | 384 | 480 | 6M21G390/6 |",
-        "| KB450D6 | 360 | 450 | 400 | 500 | 6M21G400/6 |",
-        "| KB500D6 | 400 | 500 | 440 | 550 | 6M21G460/6 |",
-        "| KB650D6 | 520 | 650 | 572 | 715 | 6M33G575/6 |",
-        "| KB688D6 | 550 | 688 | 605 | 756 | 6M33G600/6 |",
-        "| KB750D6 | 600 | 750 | 660 | 825 | 6M33G660/6 |",
-        "| KB875D6 | 700 | 875 | 770 | 963 | 8M33G770/6 |",
-        "| KB900D6 | 720 | 900 | 792 | 990 | 8M33G800/6 |",
-        "| KB1000D6 | 800 | 1000 | 880 | 1100 | 8M33G900/6 |",
-        "| KB1250D6 | 1000 | 1250 | 1100 | 1375 | 12M33G1100/6 |",
-        "| KB1365D6 | 1092 | 1365 | 1200 | 1500 | 12M33G1200/6 |",
-        "| KB1470D6 | 1176 | 1470 | 1300 | 1625 | 12M33G1300/6 |"
+        "| KB45D6 | 36 | 45 | 40 | 50 | 4M06G41/6 | | 4 | | Electronic |",
+        "| KB53D6 | 42 | 53 | 46 | 58 | 4M06G50/6 | | 4 | | Electronic |",
+        "| KB75D6 | 60 | 75 | 66 | 83 | 4M10G66/6 | | | | |",
+        "| KB113D6 | 90 | 113 | 100 | 125 | 4M10G105/6 | | | | |",
+        "| KB125D6 | 100 | 125 | 110 | 138 | 6M11G110/6 | | 6 | 6.75 | Electronic |",
+        "| KB150D6 | 120 | 150 | 132 | 165 | 6M11G135/6 | | 6 | 6.75 | Electronic |",
+        "| KB200D6 | 160 | 200 | 176 | 220 | 6M11G176/6 | | 6 | | Electronic |",
+        "| KB250D6 | 200 | 250 | 220 | 275 | 6M16G220/6 | | 6 | 9.72 | Electronic |",
+        "| KB350D6 | 280 | 350 | 308 | 385 | 6M16G308/6 | | 6 | 9.72 | Electronic |",
+        "| KB375D6 | 300 | 375 | 330 | 413 | 6M21G330/6 | | 6 | 12.54 | Electronic |",
+        "| KB438D6 | 350 | 438 | 384 | 480 | 6M21G390/6 | | 6 | 12.54 | Electronic |",
+        "| KB450D6 | 360 | 450 | 400 | 500 | 6M21G400/6 | | 6 | 12.54 | ECU |",
+        "| KB500D6 | 400 | 500 | 440 | 550 | 6M21G460/6 | | 6 | 12.54 | ECU |",
+        "| KB650D6 | 520 | 650 | 572 | 715 | 6M33G575/6 | | 6 | 19.6 | Electronic |",
+        "| KB688D6 | 550 | 688 | 605 | 756 | 6M33G600/6 | | 6 | 19.6 | Electronic |",
+        "| KB750D6 | 600 | 750 | 660 | 825 | 6M33G660/6 | | 6 | 19.6 | ECU |",
+        "| KB875D6 | 700 | 875 | 770 | 963 | 8M33G770/6 | | | | |",
+        "| KB900D6 | 720 | 900 | 792 | 990 | 8M33G800/6 | | V8 | 26.14 | Electronic |",
+        "| KB1000D6 | 800 | 1000 | 880 | 1100 | 8M33G900/6 | | V8 | | ECU |",
+        "| KB1250D6 | 1000 | 1250 | 1100 | 1375 | 12M33G1100/6 | | V12 | 39.2 | Electronic |",
+        "| KB1365D6 | 1092 | 1365 | 1200 | 1500 | 12M33G1200/6 | | V12 | 39.2 | Electronic |",
+        "| KB1470D6 | 1176 | 1470 | 1300 | 1625 | 12M33G1300/6 | | V12 | 39.2 | Electronic |"
       ]
     },
     {
       "n": 4007,
       "title": "and generator sets.",
       "header": [
-        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Alternator"
+        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Alternator | Cylinders | Displacement (L) | Governor |"
       ],
       "rows": [
-        "| KS69D5 | 55 | 69 | 61 | 76 | 4ZTAA4.1-G21 |",
-        "| KS75D5 | 60 | 75 | 66 | 83 | 4ZTAA4.1-G31 |",
-        "| KS125D5 | 100 | 125 | 110 | 138 | 4HTAA4.3-G22 |",
-        "| KS150D5 | 120 | 150 | 132 | 165 | 6HTAA6.5-G22 |",
-        "| KS180D5 | 144 | 180 | 160 | 200 | 6HTAA6.5-G23 |",
-        "| KS200D5 | 160 | 200 | 176 | 220 | 6DTAA8.9-G21 |",
-        "| KS225D5 | 180 | 225 | 200 | 250 | 6DTAA8.9-G24 |",
-        "| KS250D5 | 200 | 250 | 220 | 275 | 6DTAA8.9-G23 |",
-        "| KS350D5 | 280 | 350 | 308 | 385 | 6ETAA11.8-G21 |",
-        "| KS375D5 | 300 | 375 | 330 | 413 | 6ETAA12.8-G22 |",
-        "| KS400D5 | 320 | 400 | 360 | 450 | 6ETAA12.8-G21 |",
-        "| KS450D5 | 360 | 450 | 400 | 500 | 6ETAA12.8-G31 |",
-        "| KS500D5 | 400 | 500 | 440 | 550 | 6ETAA12.8-G310 |",
-        "| KS550D5 | 440 | 550 | 484 | 605 | 6KTAA25-G310 |",
-        "| KS625D5 | 500 | 625 | 550 | 688 | 6KTAA25-G39 |",
-        "| KS675D5 | 540 | 675 | 594 | 743 | 6KTAA25-G38 |",
-        "| KS750D5 | 600 | 750 | 660 | 825 | 6KTAA25-G32 |",
-        "| KS800D5 | 640 | 800 | 704 | 880 | 6KTAA25-G31 |",
-        "| KS900D5 | 720 | 900 | 792 | 990 | 6KTAA25-G320 |",
-        "| KS1250D5 | 1000 | 1250 | 1100 | 1375 | 6WTAA35-G311 |"
+        "| KS69D5 | 55 | 69 | 61 | 76 | 4ZTAA4.1-G21 | | 4 | 4.1 | Electronic |",
+        "| KS75D5 | 60 | 75 | 66 | 83 | 4ZTAA4.1-G31 | | 4 | 4.1 | ECU |",
+        "| KS125D5 | 100 | 125 | 110 | 138 | 4HTAA4.3-G22 | | 4 | | Electronic |",
+        "| KS150D5 | 120 | 150 | 132 | 165 | 6HTAA6.5-G22 | | 6 | 6.5 | Electronic |",
+        "| KS180D5 | 144 | 180 | 160 | 200 | 6HTAA6.5-G23 | | 6 | 6.5 | Electronic |",
+        "| KS200D5 | 160 | 200 | 176 | 220 | 6DTAA8.9-G21 | | 6 | | Electronic |",
+        "| KS225D5 | 180 | 225 | 200 | 250 | 6DTAA8.9-G24 | | 6 | | Electronic |",
+        "| KS250D5 | 200 | 250 | 220 | 275 | 6DTAA8.9-G23 | | 6 | | Electronic |",
+        "| KS350D5 | 280 | 350 | 308 | 385 | 6ETAA11.8-G21 | | 6 | 11.8 | Electronic |",
+        "| KS375D5 | 300 | 375 | 330 | 413 | 6ETAA12.8-G22 | | 6 | 12.8 | Electronic |",
+        "| KS400D5 | 320 | 400 | 360 | 450 | 6ETAA12.8-G21 | | 6 | 12.8 | Electronic |",
+        "| KS450D5 | 360 | 450 | 400 | 500 | 6ETAA12.8-G31 | | 6 | | ECU |",
+        "| KS500D5 | 400 | 500 | 440 | 550 | 6ETAA12.8-G310 | | 6 | 12.8 | ECU |",
+        "| KS550D5 | 440 | 550 | 484 | 605 | 6KTAA25-G310 | | 6 | | ECU |",
+        "| KS625D5 | 500 | 625 | 550 | 688 | 6KTAA25-G39 | | 6 | 25.2 | ECU |",
+        "| KS675D5 | 540 | 675 | 594 | 743 | 6KTAA25-G38 | | 6 | 25.2 | ECU |",
+        "| KS750D5 | 600 | 750 | 660 | 825 | 6KTAA25-G32 | | 6 | 25.2 | ECU |",
+        "| KS800D5 | 640 | 800 | 704 | 880 | 6KTAA25-G31 | | 6 | 25.2 | ECU |",
+        "| KS900D5 | 720 | 900 | 792 | 990 | 6KTAA25-G320 | | 6 | 25.2 | ECU |",
+        "| KS1250D5 | 1000 | 1250 | 1100 | 1375 | 6WTAA35-G311 | | 6 | 35.1 | ECU |"
       ]
     },
     {
       "n": 4008,
       "title": "and generator sets.",
       "header": [
-        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Alternator"
+        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Alternator | Cylinders | Displacement (L) | Governor |"
       ],
       "rows": [
-        "| KS125D6 | 100 | 125 | 110 | 138 | 4HTAA4.3-G22 |",
-        "| KS160D6 | 128 | 160 | 141 | 176 | 6HTAA6.5-G22 |",
-        "| KS225D6 | 180 | 225 | 200 | 250 | 6DTAA8.9-G21 |",
-        "| KS250D6 | 200 | 250 | 220 | 275 | 6DTAA8.9-G24 |",
-        "| KS275D6 | 220 | 275 | 242 | 303 | 6DTAA8.9-G23 |",
-        "| KS400D6 | 320 | 400 | 360 | 450 | 6ETAA12.8-G21 |",
-        "| KS438D6 | 350 | 438 | 384 | 480 | 6ETAA12.8-G32 |",
-        "| KS550D6 | 440 | 550 | 484 | 605 | 6KTAA25-G311 |",
-        "| KS600D6 | 480 | 600 | 528 | 660 | 6KTAA25-G310 |",
-        "| KS700D6 | 560 | 700 | 616 | 770 | 6KTAA25-G39 |"
+        "| KS125D6 | 100 | 125 | 110 | 138 | 4HTAA4.3-G22 | | 4 | | Electronic |",
+        "| KS160D6 | 128 | 160 | 141 | 176 | 6HTAA6.5-G22 | | | | |",
+        "| KS225D6 | 180 | 225 | 200 | 250 | 6DTAA8.9-G21 | | 6 | | Electronic |",
+        "| KS250D6 | 200 | 250 | 220 | 275 | 6DTAA8.9-G24 | | 6 | | Electronic |",
+        "| KS275D6 | 220 | 275 | 242 | 303 | 6DTAA8.9-G23 | | 6 | | Electronic |",
+        "| KS400D6 | 320 | 400 | 360 | 450 | 6ETAA12.8-G21 | | | | |",
+        "| KS438D6 | 350 | 438 | 384 | 480 | 6ETAA12.8-G32 | | | | |",
+        "| KS550D6 | 440 | 550 | 484 | 605 | 6KTAA25-G311 | | 6 | 25.2 | ECU |",
+        "| KS600D6 | 480 | 600 | 528 | 660 | 6KTAA25-G310 | | 6 | | ECU |",
+        "| KS700D6 | 560 | 700 | 616 | 770 | 6KTAA25-G39 | | 6 | 25.2 | ECU |"
       ]
     },
     {
@@ -7453,15 +7543,15 @@
       "n": 4013,
       "title": "® Genset Color",
       "header": [
-        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Alternator"
+        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Alternator | Cylinders | Displacement (L) | Governor |"
       ],
       "rows": [
-        "| KF20D5 | 16 | 20 | 18 | 22 | 4DW91-29D |",
-        "| KF25D5 | 20 | 25 | 22 | 28 | 4DW92-35D |",
-        "| KF30D5 | 24 | 30 | 26 | 33 | 4DW92-39D |",
-        "| KF40D5 | 32 | 40 | 35 | 44 | 4DX21-53D |",
-        "| KF50D5 | 40 | 50 | 44 | 55 | 4DX22-65D |",
-        "| KF60D5 | 48 | 60 | 53 | 66 | 4DX23-78D |"
+        "| KF20D5 | 16 | 20 | 18 | 22 | 4DW91-29D | | 4 | | Mechanical |",
+        "| KF25D5 | 20 | 25 | 22 | 28 | 4DW92-35D | | 4 | | Mechanical |",
+        "| KF30D5 | 24 | 30 | 26 | 33 | 4DW92-39D | | 4 | 2.54 | Electronic |",
+        "| KF40D5 | 32 | 40 | 35 | 44 | 4DX21-53D | | 4 | 3.86 | |",
+        "| KF50D5 | 40 | 50 | 44 | 55 | 4DX22-65D | | 4 | 3.86 | Electronic |",
+        "| KF60D5 | 48 | 60 | 53 | 66 | 4DX23-78D | | 4 | | Electronic |"
       ]
     },
     {
@@ -7511,6 +7601,122 @@
         "| KP200D6 | 160 | 200 | 176 | 220 | 1106A-70TAG3 | 274G",
         "| KP225D6 | 180 | 225 | 200 | 250 | 1206A-E70TTAG1 | 274G",
         "| KP245D6 | 196 | 245 | 216 | 270 | 1206A-E70TTAG2 |"
+      ]
+    },
+    {
+      "n": 4016,
+      "title": "50HZ Cummins Series Silent Diesel Generator Set(3) (OCR)",
+      "header": [
+        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Cylinders | Displacement (L) | Governor |"
+      ],
+      "rows": [
+        "| KC313D5 | 250 | 313 | 280 | 350 | 6LTAA9.5-G1 | 6 | 9.5 | Electronic |",
+        "| KC375D5 | 300 | 375 | 320 | 400 | KTA19-G2 | 6 | | Electronic |"
+      ]
+    },
+    {
+      "n": 4017,
+      "title": "50HZ SDEC Series Silent Diesel Generator Set (OCR)",
+      "header": [
+        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Cylinders | Displacement (L) | Governor |"
+      ],
+      "rows": [
+        "| KS80D5 | 64 | 80 | 70 | 88 | 4HT4.3-G23 | 4 | | Electronic |",
+        "| KS1125D5 | 900 | 1125 | 990 | 1238 | 6WTAA35-G310 | 6 | 35.1 | ECU |"
+      ]
+    },
+    {
+      "n": 4018,
+      "title": "50HZ Perkins Series Silent Diesel Generator Set (OCR)",
+      "header": [
+        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Cylinders | Displacement (L) | Governor |"
+      ],
+      "rows": [
+        "| KP28D5 | 22 | 28 | 24 | 30 | 404D-22TG | 4 | 2.216 | |",
+        "| KP60D5 | 48 | 60 | 53 | 66 | 1103A-33TG2 | 3 | | Mechanical |",
+        "| KP65D5 | 52 | 65 | 58 | 72 | 1104A-44TG1 | 4 | | |",
+        "| KP45D5 | 36 | 45 | 40 | 50 | 1103A-33TG1 | 3 | | Mechanical |",
+        "| KP300D5 | 240 | 300 | 264 | 330 | 1706A-E93TAG1 | 6 | 9.29 | ECU |",
+        "| KP450D5 | 360 | 450 | 400 | 500 | 2506C-E15TAG1 | 6 | | ECU |",
+        "| KP500D5 | 400 | 500 | 440 | 550 | 2506C-E15TAG2 | 6 | | ECU |",
+        "| KP800D5 | 640 | 800 | 704 | 880 | 4006-23TAG3A | 6 | 22.921 | Electronic |",
+        "| KP1025D5 | 820 | 1025 | 900 | 1125 | 4008TAG2A | 8 | 30.561 | Electronic |"
+      ]
+    },
+    {
+      "n": 4019,
+      "title": "60HZ SDEC Series Silent Diesel Generator Set (OCR)",
+      "header": [
+        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Cylinders | Displacement (L) | Governor |"
+      ],
+      "rows": [
+        "| KS75D6 | 60 | 75 | 66 | 83 | 4ZTAA4.1-G21 | 4 | | Electronic |",
+        "| KS350D6 | 280 | 350 | 308 | 385 | 6ETAA11.8-G21 | 6 | | Electronic |"
+      ]
+    },
+    {
+      "n": 4020,
+      "title": "60HZ Cummins Series Silent Diesel Generator Set(3) (OCR)",
+      "header": [
+        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Cylinders | Displacement (L) | Governor |"
+      ],
+      "rows": [
+        "| KC320D6 | 256 | 320 | 280 | 350 | 6LTAA9.5-G1 | 6 | | Electronic |",
+        "| KC450D6 | 360 | 450 | 396 | 495 | QSZ13-G7 | 6 | 13 | ECU |",
+        "| KC475D6 | 380 | 475 | 418 | 523 | QSZ13-G5 | 6 | 13 | ECU |",
+        "| KC588D6 | 470 | 588 | 550 | 688 | KTAA19-G5 | 6 | | Electronic |",
+        "| KC1200D6 | 960 | 1200 | 1056 | 1320 | QSK38-G5 | 12 | | ECU |"
+      ]
+    },
+    {
+      "n": 4021,
+      "title": "60HZ Kofo Series Silent Diesel Generator Set(10) (OCR)",
+      "header": [
+        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Cylinders | Displacement (L) | Governor |"
+      ],
+      "rows": [
+        "| KR50D6 | 40 | 50 | 44 | 55 | N4100ZDS-42 | | | |"
+      ]
+    },
+    {
+      "n": 4022,
+      "title": "60HZ Perkins Series Silent Diesel Generator Set (OCR)",
+      "header": [
+        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Cylinders | Displacement (L) | Governor |"
+      ],
+      "rows": [
+        "| KP30D6 | 24 | 30 | 26 | 33 | 404D-22TG | 4 | 2.216 | |",
+        "| KP54D6 | 43 | 54 | 48 | 60 | 1103A-33TG1 | 3 | 3.3 | Mechanical |",
+        "| KDP-500 | 400 | 500 | 440 | 550 | 2506C-E15TAG1 | 6 | | ECU |",
+        "| KDP-750 | 600 | 750 | 660 | 825 | 4006-23TAG2A | 6 | 22.91 | Electronic |",
+        "| KDP-850 | 680 | 850 | 748 | 935 | 4006-23TAG3A | 6 | 22.91 | Electronic |",
+        "| KDP-1000 | 800 | 1000 | 880 | 1100 | 4008TAG2 | 8 | 30.561 | Electronic |",
+        "| KDP-1250 | 1000 | 1250 | 1100 | 1375 | 4012-46TWG2A | 12 | 45.842 | Electronic |",
+        "| KDP-1500 | 1200 | 1500 | 1320 | 1650 | 4012-46TAG2A | 12 | 45.842 | Electronic |",
+        "| KDP-1700 | 1360 | 1700 | 1500 | 1875 | 4012-46TAG3A | 12 | 45.842 | Electronic |",
+        "| KDP-290 | 232 | 290 | 256 | 320 | 1506A-E88TAG3 | 6 | 8.8 | Electronic |",
+        "| KDP-400 | 320 | 400 | 352 | 440 | 2206C-E13TAG2 | 6 | | ECU |"
+      ]
+    },
+    {
+      "n": 4023,
+      "title": "50HZ Baudouin Series Silent Diesel Generator Set (OCR)",
+      "header": [
+        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Cylinders | Displacement (L) | Governor |"
+      ],
+      "rows": [
+        "| KB900D5 | 720 | 900 | 792 | 990 | 8M33G1000/5 | V8 | 26.14 | Electronic |",
+        "| KB1000D5 | 800 | 1000 | 880 | 1100 | 8M33G1100/5 | V8 | 26.14 | ECU |"
+      ]
+    },
+    {
+      "n": 4024,
+      "title": "KF20D6 Data Sheet 60Hz (OCR)",
+      "header": [
+        "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Cylinders | Displacement (L) | Governor |"
+      ],
+      "rows": [
+        "| KF20D6 | 16 | 20 | 17.6 | 22 | 4DW81-28D | 4 | 2.27 | Mechanical |"
       ]
     },
     {
