@@ -1,5 +1,7 @@
-- 2026-12-14T18:08Z (phiên koten-ocr-2, tiếp nhận từ pdf-dot-3b).
-- Bước 1 XONG — PR #1686 nhánh `pdf-dot-3/b`, SHA cuối **f83124086495e4a70de6baa799e2937460dbedb6** (gộp main 4ba7e1f1; gỡ xung đột `suppliers/CLAUDE.md` giữ cả hai dòng; trả thứ tự bảng koten như main, 9 bảng mới sau n4015). ĐÃ NGỪNG đẩy #1686; chờ điều phối merge.
-- Chứng minh: 293 / 293 bảng theo (n, thứ tự) giống hệt 840f96eb, mọi khoá khác của koten giống hệt; NCC khác + mọi tệp ngoài koten giống main; verify 0 lỗi; test koten 3 / 3; tab-to-may-so 0 lệch; CI xanh (suppliers https://github.com/khoanguyenminh6868/GenSet-Pro/actions/runs/49352537013 , server https://github.com/khoanguyenminh6868/GenSet-Pro/actions/runs/49352537069 ).
-- Bước 2 ĐANG LÀM — PR nháp #1719 `feat/koten-ocr-2` (base `pdf-dot-3/b`), đầu nhánh 527050d7: mục 1 (124 dòng thêm ô), mục 2 (3 mã, ROW_EXCEPTIONS), mục 3 (11 dòng). Đang đo top 30, chờ CI.
-- Báo cáo: `nghiem-thu/koten-ocr-2.md` (chưa có). Câu hỏi: `cau-hoi/koten-ocr-2.md`.
+- 2026-12-14T18:25Z (phiên koten-ocr-2, tiếp nhận từ pdf-dot-3b).
+- Bước 1 XONG — #1686 đã merge (3a6ff4e4); SHA cuối tôi đẩy f83124086495e4a70de6baa799e2937460dbedb6, CI xanh.
+- Bước 2 — PR nháp #1719 `feat/koten-ocr-2`, base main, SHA chốt **79ffa7578…** (`79ffa757`, gộp main 3be7163e, gồm #1697). NGỪNG ĐẨY để soát.
+- Gộp: koten = bản nhánh; diff main ↔ 79ffa757 = 22 tệp, 21 tệp giống hệt 527050d7 từng byte, `suppliers/CLAUDE.md` = main + đúng 1 dòng bẫy koten-ocr-2.
+- Đã kiểm: verify 0 lỗi; test koten 7/7 + sua-1697 / ghep-dau-phat-theo-dong qua; tab-to-may-so 0 lệch (49.605); spec-diff (527050d7) xanh, 0 mất, đảo vai 0.
+- Top 30: số đo cũ (f8312408 ↔ 527050d7) đã DỪNG giữa chừng vì #1697 đổi `config-bot.mjs` (cách ghép đầu phát → điểm / tập top 30 của main đổi, số cũ không so được với main mới). Đang đo lại main 3be7163e ↔ 79ffa757, cùng bidhist 18:08Z (990 gói). Chờ kết quả + CI 79ffa757.
+- Báo cáo `nghiem-thu/koten-ocr-2.md` (đang hoàn tất), câu hỏi `cau-hoi/koten-ocr-2.md` (3 câu, không chặn).
