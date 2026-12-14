@@ -21,11 +21,11 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 | PR | Việc | Phiên | Bước kế |
 |---|---|---|---|
 | #1698 | điều tốc | session_011tAj4PzMgH9SX7EtMbDbzB (chờ #1696 merge để áp 2806C = điện tử) | 959747bd chốt, top 30 xong, đang soát (soat-1698) |
-| #1696 | 87 tờ Perkins | local_09edfc80 | 5c05463f (gộp main 3be7163e), đang đo lại top 30 trên máy → soát |
+| #1696 | 87 tờ Perkins | local_09edfc80 (đã dừng đo trên máy) | 5c05463f, phiên cloud "Soát #1696 + đo top 30" (soat-1696); ĐẠT thì merge rồi nhắn …PzMgH làm 2806C điện tử |
 | #1719 | koten OCR 2 | session_011tAj4MnqKw8tiPK8Nj199i (trang-thai/koten-ocr-2.md) | base đã đổi sang main, đang gộp main + đo top 30 → soát |
 | #1666 / #1667 | web đợt 6, 28 NCC | session_011tAj4Sbcn7EVdjb8hK3WNe (trang-thai/web-dot-6-lan-3.md) | soát lần 2 KHÔNG ĐẠT (9 nhãn mức, máy tàu); đang sửa; Khoa đáp 15/12: huayuan giữ n120 bỏ n119 + n121; 8 trang Industrial Engine weichai-power GIỮ làm động cơ của hãng; bỏ 6 ô bore; rồi đo top 30 MỘT lần → soát; xong nhắn phiên …SXvn7 đo #1701 |
 | #1692 / #1693 | công suất 10 dòng; sửa nhỏ | …N7C8p | đã nhắn gộp main sau #1686 + chốt SHA (trang-thai/sua-nho-1412-b.md) → soát |
-| #1695 | ComAp PR 2 | session_011tAj4MyZWBbAr9z7TbDpfY | ad7d3179 soát ĐẠT; phần thêm (luật mô-đun, 635ac14f) đang đo nền, CHƯA soát → soát phần thêm rồi merge; C1 / C2 soat-1695 chờ Khoa |
+| #1695 | ComAp PR 2 | session_011tAj4MyZWBbAr9z7TbDpfY | ad7d3179 soát ĐẠT; phần sau (mô-đun, AMF20) b184824a tác giả đang đo lại → soát phần thêm rồi merge |
 
 **Phiên không PR:** dieu-toc-hai-loai (…PX6bU, điều tra); ds-perkins-fawde (phiên trên máy, Chrome của Khoa).
 
@@ -33,7 +33,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 **Khoa đã duyệt 14/12 tối, đang làm:**
 - 6 câu nhỏ + 5 dòng công suất + 5 trang depco → session_011tAj4N7C8ppiYSYjMYfS2p (PR A #1692, PR B chưa có), trang-thai/sua-nho-1412-b.md
-- Chia chỗ bước 2 #1703 (cefe212b) : Khoa duyệt 15/12 kèm điều kiện máy đạt tỉ số nén không nhường máy chưa đạt; …ScGDd đang sửa → soát
+- Chia chỗ bước 2 #1703: 9aaa192b XONG kèm điều kiện nén, tác giả đã đóng, đang soát (soat-1703) → ĐẠT thì merge
 - Động cơ: #1709 (19297c7c) + #1710 (c8e0e318) đang soát session_011tAj4NJeTTQJcsaV4Bw3iL (soat-1709-1710); merge #1709 rồi #1710; #1721 (4acb7ccb: ô lọc, 189 dòng tờ hãng, tab Tổ máy) XONG, soát sau khi #1710 đạt; số hãng còn thiếu (công suất, nước làm mát; ca 1103A-33TG1): phiên "Số của hãng còn thiếu" (trang-thai/so-hang-con-thieu.md), PR chồng #1721
 - Gói IB2600626251 "Gần đạt nhất" + xếp máy mã gốc không đạt xuống sau: Khoa 14/12 TẠM BỎ QUA, không hỏi lại tới khi Khoa nhắc
 - agy lô 5 chạy từ 14/12 20:49 (một lô một lúc: script giết mọi agy khi quá giờ). XONG lô 5 → chạy LÔ 6 `genbid-work\agy\datasheet-lo6` (191 dòng: 13 động cơ Cummins / Weichai cần điều tốc, 103 Perkins, 75 FAWDE) bằng cùng lệnh Invoke-AgyRetry.ps1
