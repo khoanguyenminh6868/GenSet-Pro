@@ -6376,6 +6376,10 @@
     { genset: "LSC110S3-E", engine: "QSB3.9-G39", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), soát #1665 (điều phối 14/12/2026)", why: "[lees n1586] tờ compr 17.3:1 ↔ 18: aosif (NCC duy nhất khác ghi, lệch 3,9 %): mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSY18S", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1593] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSY23S3", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1600] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    // a3 (Khoa duyệt 14/12/2026): tờ SAME_READ / tờ thay bảng tờ cũ, cùng luật.
+    { genset: "LSYC3000S3-6", engine: "YC16VTF3750-D32", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), a3 14/12/2026", why: "[lees n1627] tờ compr 16.3:1 ↔ 16.5: pauway-tianjin: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSY22S-6", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), a3 14/12/2026", why: "[lees n1633] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSY28S3-6", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), a3 14/12/2026", why: "[lees n1645] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
   ];
   SHEET_FORMATS.push({ supplierId: "lees-power", format: "leesLS", parts: true, title: /^Datasheet: LS[A-Z]*\d+[A-Z0-9]*(-[0-9A-Z]+)?$/, drop: LEES_DROP });
   SHEET_PICK.leesLS = (lines) => {

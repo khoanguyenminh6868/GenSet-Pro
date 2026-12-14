@@ -178,7 +178,21 @@ const ORDER = ["ST", "LE", "LI", "MC", ""];
 // PDF đợt 4c (Khoa duyệt 13/12/2026): suppliers whose several sheets of one set + engine ("_new", "_unbranded_datasheet",
 // "Updated_Fuel_Lines" of gfe-power) are read as one when the reading is the same (see the `parts` loop). The comparison is of every
 // figure (power, frequency, engine make + code, alternator, controller, each spec's key, build, value and unit), not of labels.
-const SAME_READ = new Set(["gfe-power"]);
+// lees-power (PDF đợt 3 phần A, a3, Khoa duyệt 14/12/2026): 103 sets whose 2–3 links (the CDN posts a sheet again) differ in text.
+const SAME_READ = new Set(["gfe-power", "lees-power"]);
+// PDF đợt 3 phần A, a3 (Khoa duyệt 14/12/2026): a set + engine taken now that an older sheet table of ANOTHER link already has
+// (lees-power "Datasheet: PDF" of crawl-datasheets, read before the sheet reader: mostly the power only, "LSV350S3-E rated 254")
+// replaces that table only when the set, the engine and the frequency are the same; the old table's frequency is its record's,
+// else the one "| Hz | 50" (or "| Frequency | Hz | 60", maybe followed by a cell of the column the old page interleaves:
+// "| Frequency | Hz | 60 | ØThe generator set complies with ISO 8528-5") its own saved text prints, one value only. Any of the
+// three not the same, or not known:
+// the old table stays and the sheet is not taken (luật một tờ). Sheets of another frequency / engine are never merged.
+const REPLACE_OLD = { "lees-power": /^Datasheet: PDF$/ };
+export function oldSheetFreq(text) {
+  const hz = new Set();
+  for (const l of String(text).split("\n")) { const m = l.match(/^\|\s*(?:Frequency\s*\|\s*)?Hz\s*\|\s*(50|60)\s*(?:\|.*)?$/); if (m) hz.add(+m[1]); }
+  return hz.size === 1 ? [...hz][0] : null;
+}
 const spOf = (s) => `${s.key}|${s.build || ""}|${s.value}|${s.unitCell || ""}`;
 const readParts = (o) => ({
   power: JSON.stringify(o.power ?? null), freq: String(o.freq ?? ""), brand: String(o.brand ?? ""), engine: String(o.engine),
@@ -429,6 +443,28 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       if (fit.length !== 1) {
         for (const c of cs) (c.why === "model chưa có trên web" ? log.notOnWeb : !c.take ? log.webDiff : log.ambiguous).push(`${c.l.url}\t${c.o.genset}\t${c.o.engine}\t${!c.take ? c.why : `${fit.length} tờ cùng model + động cơ nhận được${c.why ? ` (${c.why})` : ""}`}`);
         continue;
+      }
+      if (REPLACE_OLD[id]) {
+        const { o, d } = fit[0], gk = C.gensetKeyOf(o.genset), ek = C.keyOf(o.engine);
+        const recsOf = (t) => (sets.get(gk) || []).filter((x) => x.n === t.n && x.kind === "engine");
+        const olds = kept.filter((t) => REPLACE_OLD[id].test(String(t.title || "").trim()) && t.url !== d.url && recsOf(t).some((x) => C.keyOf(x.model) === ek));
+        const bad = [];
+        for (const t of olds) {
+          const rs = recsOf(t), src = path.join(ROOT, "sources", id, `${t.n}.md`);
+          const f = rs.length === 1 ? rs[0].freq ?? (fs.existsSync(src) ? oldSheetFreq(fs.readFileSync(src, "utf8")) : null) : null;
+          if (rs.length !== 1) bad.push(`n${t.n}: ${rs.length} bản ghi động cơ cùng tổ máy`);
+          else if (f == null || o.freq == null || +f !== +o.freq) bad.push(`n${t.n}: tần số cũ ${f ?? "?"} ↔ tờ ${o.freq ?? "?"}`);
+        }
+        if (bad.length) {
+          (log.keepOld = log.keepOld || []).push(`${d.url}\t${o.genset}\t${o.engine}\tgiữ bảng tờ cũ (${bad.join("; ")})`);
+          continue;
+        }
+        // (one old n may be two tables: lees n1160 "Datasheet: PDF" page 1 + its derate-curve rows)
+        for (const t of olds) {
+          kept.splice(kept.indexOf(t), 1); keptN.delete(t.n);
+          if (!oldSheets.has(t.n)) (log.replacedOld = log.replacedOld || []).push(`${t.n}\t${t.url}\t${d.url}\t${o.genset}\t${o.engine}\t${o.freq}`);
+          oldSheets.add(t.n);
+        }
       }
       for (const c of cs) if (c !== fit[0]) log.sameSet.push(`${c.l.url}\t${c.o.genset}\t${c.why}`);
       const { l, d, o, kind, why } = fit[0];
