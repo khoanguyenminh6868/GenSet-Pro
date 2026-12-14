@@ -49,6 +49,7 @@ import { readOneSource, oneSourcePick, COND_COLS as ONE_COND_COLS } from "./one-
 import * as SE from "./std-engine.mjs";
 import * as SC from "./std-ctl.mjs";
 import * as CO from "./ctl-offer.mjs";
+import * as SW from "./spec-wants.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SCRIPT = fileURLToPath(import.meta.url);
@@ -1855,11 +1856,16 @@ export function oemBanOf(text) {
   }
   return null;
 }
+// Dòng nói về thiết bị đóng cắt / tủ điện, hoặc kể hãng thiết bị điện (Schneider, Clipsal…): tên hãng trên dòng đó không tính.
+export const SWITCHGEAR_LINE = /(?<![\p{L}\d])(?:M?CCB|ACB|MCB|RCCB|RCBO|ELCB|ATS|CB)(?![\p{L}\d])|aptomat|[áa]t\s*t[ôo]\s*m[áa]t|c[ầa]u\s*dao|c[ôo]ng\s*t[ắa]c\s*t[ơo]|contactor|kh[ởo]i\s*đ[ộo]ng\s*t[ừu]|t[ủu]\s*(?:đi[ệe]n|ATS|ph[âa]n\s*ph[ốo]i|chuy[ểe]n\s*đ[ổo]i)|Schneider|Clipsal|Legrand|Chint|Hager|Socomec|circuit\s*breaker|switchgear/iu;
 export function hintsOf(text, extra = "", sizing = null) {
   // A run of one part of a size (partSizesOf): the part's own text.
   if (sizing?.size?.part) ({ text, sizing } = runTextOf(text, sizing));
   const t =`${technicalPart(text)}\n${String(extra ?? "").normalize("NFC")}`;
-  const names = (list) => list.filter(([re]) => re.test(t)).map(([, n]) => n);
+  // Hãng nêu ở dòng thiết bị đóng cắt / tủ điện ("MCCB … tương đương các hãng: Mitsubishi, Schneider, Clipsal, LS", IB2600626251;
+  // diem-hsmt-2, Khoa 14/12/2026) không phải hãng động cơ / đầu phát: bỏ các dòng đó khi tìm tên hãng.
+  const tMake = t.split("\n").filter((l) => !SWITCHGEAR_LINE.test(l)).join("\n");
+  const names = (list) => list.filter(([re]) => re.test(tMake)).map(([, n]) => n);
   const ctrl = CAT.CONTROLLERS.filter((c) => c.word.test(t)).map((c) => c.brand);
   for (const c of CAT.controllersIn(t)) if (!ctrl.includes(c.brand)) ctrl.push(c.brand);
   const sized = sizing?.sizes?.length > 1 ? minsForSize(technicalPart(text), sizing.size, sizing.sizes, extra) : null;
@@ -1876,7 +1882,9 @@ export function hintsOf(text, extra = "", sizing = null) {
   // Tỉ số nén ≥ / ≤ / khoảng cho bước chọn ứng viên (phương án đo, chờ điều phối quyết): yêu cầu code đọc của lượt (comprReqOfRun);
   // số trơ giữ luật cũ (compr / comprExact).
   const cq = comprReqOfRun(text, sizing).req;
-  return { ...(cq && cq.kind !== "exact" ? { comprReq: cq } : {}), engineMakes, trait, altMakes: names(CAT.ALT_BRANDS), ctrlMakes: ctrl, ctrlModels: CAT.controllersIn(t).filter((c) => c.model).map((c) => CAT.keyOf(c.model)),
+  // Yêu cầu điều tốc / cách điện / IP / kích từ / tăng áp / dao động điện áp cho điểm bước chọn ứng viên (diem-thong-so-chuan, spec-wants.mjs).
+  const wants = SW.wantsOf(technicalPart(text));
+  return { ...(cq && cq.kind !== "exact" ? { comprReq: cq } : {}), ...(Object.keys(wants).length ? { wants } : {}), engineMakes, trait, altMakes: names(CAT.ALT_BRANDS), ctrlMakes: ctrl, ctrlModels: CAT.controllersIn(t).filter((c) => c.model).map((c) => CAT.keyOf(c.model)),
     freq: freqOfHsmt(t), ...(freqSilentOf(t) ? { freqSilent: true } : {}), ...(oemBan ? { oemBan } : {}), phase: phaseOf(t), cylLayout: cylLayoutOf(t), fuel: fuelOfHsmt(technicalPart(text)).fuel, madeRule: partOriginOfHsmt(text), ...squashTokens(t), ...engineMins(t), ...comprOf(t), ...(sized ? { multiSize: true, ...sized.mins } : {}), ...(sized?.note ? { sizeNote: sized.note } : {}) };
 }
 // The engine minimums the HSMT states ("Dung tích xy lanh ≥ 11,05 L", "Tối thiểu 06 xi lanh"), one value each: a tender
@@ -2748,6 +2756,13 @@ export const powerAgree = (p, q) => {
 // rows: đã xếp theo rowOrder. → Set các dòng rời danh sách chọn; dòng giữ nhận `sameSet` (mảng { u, a, other, power, specs }).
 // tierOf(r): nhóm xếp của dòng (`tier` của candidates: 0 trước, số lớn xếp sau); mặc định: mọi dòng cùng nhóm.
 const freqAgree = (x, y) => x == null || y == null || x === y;
+// westinpower-tan-so (Khoa duyệt 14/12/2026; chỉ westinpower): tờ khác tần số hoặc điện áp là cấu hình riêng (TP1100TS 60 Hz
+// 220/127 V n1080 ↔ 380/220 V n1083 cùng tên, cùng động cơ). Hai dòng tờ của westinpower (n 1001–1999: tờ đọc bằng mẫu và bảng tờ
+// cũ) chỉ là một tổ máy khi CẢ HAI ghi cùng tần số + điện áp của dòng đầu tờ (`setVolt`, catalog.js setVoltKey); một bên không
+// ghi (bảng tờ cũ n1118 TP220TS: link 50 Hz mà chữ tờ 60 Hz 277/480 V, dòng bảng không ghi điện áp) thì không gộp. Dòng bảng web
+// (n < 1000) như cũ.
+export const setCfgOf = (u) => (u.supplierId === "westinpower" && CAT.setVoltKey(u.freq, u.setVolt)) || null;
+const cfgAgree = (x, y) => x.u.supplierId !== "westinpower" || !(CAT.isSheetNo(x.u.n) && CAT.isSheetNo(y.u.n)) || (!!setCfgOf(x.u) && setCfgOf(x.u) === setCfgOf(y.u));
 // Tên tổ máy của bảng web có hậu tố 60 Hz ĐỨNG SAU số cỡ (soát #1653, điều phối 13/12/2026): "<số><chữ>[- / cách]60",
 // "<số><- / cách>60" hoặc "<số>-6" (PWY900-60, HC34GF60, PWC275D-60, PWY110D-60, P13.5-6). Số cỡ kết thúc bằng 60 KHÔNG phải 60 Hz:
 // PWP60, HC-60, P160, GF-360, KP-6 không khớp. Mẫu điều phối đề xuất /\d(?:(?:[A-Za-z]+|[-/ ])60|-6)$/ bỏ sót "<số><chữ>-60" (quét
@@ -2769,7 +2784,7 @@ export function oneSetRows(rows, tierOf = () => 0, is60 = (r) => !!r.silent60) {
     const keptBare = new Set();
     for (const w of list) {
       if (gone.has(w) || altPartOf(w) || keptBare.has(choiceKey(w))) continue;
-      const p = list.find((x) => x !== w && !gone.has(x) && altPartOf(x) && !!x.u.sheetParts !== !!w.u.sheetParts && freqAgree(w.u.freq, x.u.freq) && powerAgree(w.u.power, x.u.power) && powerAgree(x.u.power, w.u.power));
+      const p = list.find((x) => x !== w && !gone.has(x) && altPartOf(x) && !!x.u.sheetParts !== !!w.u.sheetParts && freqAgree(w.u.freq, x.u.freq) && cfgAgree(w, x) && powerAgree(w.u.power, x.u.power) && powerAgree(x.u.power, w.u.power));
       if (!p) continue;
       const [keep, drop] = w.score > p.score || (w.score === p.score && idx.get(w) < idx.get(p)) ? [w, p] : [p, w];
       if (tierOf(keep) < tierOf(drop)) continue;
@@ -2916,6 +2931,8 @@ function twinFacts(e, ef, facts) {
   const own = new Set([...ef, ...e.uses.flatMap((u) => u.specs || [])].map((f) => f.key));
   return twin.filter((f) => TWIN_KEYS.has(f.key) && !own.has(f.key));
 }
+// Điểm thông số chuẩn ở bước chọn ứng viên (diem-thong-so-chuan, Khoa 14/12/2026): mặc định BẬT, GENBID_SPEC_POINTS=0 tắt (so trước / sau).
+export const specPointsOn = () => process.env.GENBID_SPEC_POINTS !== "0";
 export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", cn = new Set(), facts = modelFacts(cat, suppliers), focus = null, max = 30, sync = null, keep = null, makeCap = MAKE_CAP, patches = true, blocked = null, pinTop = PIN_TOP, std = null } = {}) {
   // std: Map khoá động cơ → SE.engineStd (mục của doc bản chuẩn; chỉ khi cờ GENBID_STD_ENGINE BẬT — mặc định, "0" = tắt —, prep / do-gop
   // truyền). null = đường cũ. Cờ bật: SỐ + `ids` + cờ K2 từ doc, luật loại y như đường cũ (web/spec-std.js; K1, Khoa 01/12/2026).
@@ -2975,7 +2992,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const offers = [...rowCtrl, ...ctlCls.filter((x) => CO.isOffer(x.kind)).map((x) => x.entry)], ctlUsed = ctlCls.filter((x) => !CO.isOffer(x.kind)).map((x) => x.entry);
       const ctlAll = [...rowCtrl, ...(s?.controllers || [])];
       const ctrlNamed = ctlAll.some((c) => hints.ctrlModels.includes(CAT.keyOf(c.model || "")) || hints.ctrlMakes.includes(c.brand));
-      const why = [];
+      const why = [], specAsk = [];
       let score = 0;
       const isNamed = named(hints, e.model) || gNamed;
       if (gNamed) { score += 2000; why.push("tổ máy đúng model HSMT nêu đích danh"); }
@@ -3237,17 +3254,40 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
         const off = sdC ? null : comprOff([...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])], hints.compr);
         if (offStd) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${offStd.join(" / ")} (bản chuẩn), HSMT ghi ${hints.compr}:1`); }
         if (off) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(off.map((f) => String(f.value).trim()))].join(" / ")}, HSMT ghi ${hints.compr}:1`); }
+        // Điểm cộng (diem-thong-so-chuan): mọi số nguồn khớp số HSMT ghi (cùng thước làm tròn comprFit) → +60; không nguồn → cần xác nhận.
+        if (specPointsOn() && !offStd && !off) {
+          const xs = sdC || [...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])].filter((f) => f.key === "compr").map((f) => comprFig(f.value));
+          const v = STD.comprVerdictOf(xs, { kind: "exact", x: hints.compr });
+          if (v === "met") { score += SW.POINTS.compression; why.push(`tỉ số nén ${[...new Set(xs)].join(" / ")} khớp HSMT ${hints.compr}:1`); }
+          else specAsk.push(v === "none" ? "tỉ số nén" : "tỉ số nén (nguồn ghi khác nhau)");
+        }
       }
       // Tỉ số nén ≥ / > / ≤ / < / khoảng (phương án đo 13/12/2026, chờ điều phối quyết): cùng mức trừ 600 khi MỌI số nguồn ghi
       // (bản chuẩn khi có, không thì fact của động cơ) ngoài yêu cầu (STD.comprVerdictOf "not_met", cùng hàm của bước chấm); số
       // không đọc được, có số thoả, không nguồn → giữ.
+      let comprMet = false, specFail = false;
       if (hints.comprReq) {
         const sdQ = sx?.compr && !COMPR_SAME.has(e.key) ? stdAll("compr").all.map(([, x]) => x) : null;
         // Fact: số chữ số lẻ như nguồn viết (comprDecs); bản chuẩn gộp "17" / "17.0" làm một mục nên tính từ số (nghiêng về giữ dòng).
         const fq = sdQ ? null : [...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])].filter((f) => f.key === "compr");
         const xs = sdQ || fq.map((f) => comprFig(f.value));
-        if (STD.comprVerdictOf(xs, hints.comprReq, fq ? fq.map((f) => comprDecs(f.value)) : null) === "not_met") { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(xs)].join(" / ")}${sdQ ? " (bản chuẩn)" : ""}, HSMT yêu cầu ${comprReqText(hints.comprReq)}`); }
+        const cv = STD.comprVerdictOf(xs, hints.comprReq, fq ? fq.map((f) => comprDecs(f.value)) : null);
+        if (cv === "not_met") { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(xs)].join(" / ")}${sdQ ? " (bản chuẩn)" : ""}, HSMT yêu cầu ${comprReqText(hints.comprReq)}`); }
+        // Điểm cộng (diem-thong-so-chuan, Khoa 14/12/2026): mọi số nguồn thoả → +60; số thoả lẫn số không / không nguồn → cần xác nhận.
+        else if (specPointsOn() && cv === "met") { comprMet = true; score += SW.POINTS.compression; why.push(`tỉ số nén ${[...new Set(xs)].join(" / ")}${sdQ ? " (bản chuẩn)" : ""} đạt HSMT ${comprReqText(hints.comprReq)}`); }
+        else if (specPointsOn()) specAsk.push(cv === "none" ? "tỉ số nén" : "tỉ số nén (nguồn ghi khác nhau)");
       }
+      // Sáu mục thông số chuẩn (diem-thong-so-chuan, Khoa 14/12/2026 "Làm hết đi"; spec-wants.mjs): đạt +20..+40, mọi nguồn không đạt -300
+      // (dòng ở lại, không loại), không nguồn / nguồn khác nhau 0 và "cần xác nhận". Độ ồn không chấm.
+      if (specPointsOn() && hints.wants) {
+        const sp = SW.scoreRow(hints.wants, rf, a ? af : null);
+        score += sp.score;
+        if (Object.values(sp.marks).includes("not_met")) specFail = true;
+        const ask = sp.why.find((w) => w.startsWith("cần xác nhận: "));
+        why.push(...sp.why.filter((w) => w !== ask));
+        if (ask) specAsk.push(ask.slice("cần xác nhận: ".length));
+      }
+      if (specAsk.length) why.push(`cần xác nhận: ${specAsk.join(", ")}`);
       // NCC tự ghi nước sản xuất ngay trước mã động cơ ("India 4006-23TAG2A", kaihua n122; Khoa 21/11/2026): nước ngoài nhóm
       // HSMT đòi thì loại. Không ghi thì không suy ra. Đọc từ ô của CHÍNH dòng, không từ khoá: khoá có thể gộp về mã gốc.
       const placed = GROUP_ORIGIN.has(origin) && !madeOut ? placeInRow(e, u) : null;
@@ -3256,7 +3296,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const cnPlant = !placed && !madeOut && (origin === "g7" || origin === "g7eu") ? chinaPlantInRow(e, u) : null;
       if (cnPlant) { score -= 600; ruled.push("made"); why.push(`NCC ghi động cơ sản xuất tại Trung Quốc («${cnPlant.cell}»), HSMT đòi ${GROUP_NAME[origin]}`); }
       if (ruled.length && !isNamed) { dropped.push({ e, u, ruled, why, src: srcOf, ...(NORM ? { normSkip } : {}) }); continue; }
-      rows.push({ e, u, a, score, why, offers, rowCtrl, ctlAll, ctlUsed, named: isNamed, maker, ruled, fuelOver, fuelNoLoad, ...(silent60 ? { silent60 } : {}), ...(syncOff ? { syncOff } : {}), ...(hzV?.ask ? { freqAsk: hzV.kind } : {}), ...(altAsk ? { altAsk } : {}), ...(Object.keys(made).length ? { made } : {}), ...(NORM ? { normSkip } : {}) });
+      rows.push({ e, u, a, score, why, comprMet: comprMet && !specFail, clean: !specFail && !specAsk.length, offers, rowCtrl, ctlAll, ctlUsed, named: isNamed, maker, ruled, fuelOver, fuelNoLoad, ...(silent60 ? { silent60 } : {}), ...(syncOff ? { syncOff } : {}), ...(hzV?.ask ? { freqAsk: hzV.kind } : {}), ...(altAsk ? { altAsk } : {}), ...(Object.keys(made).length ? { made } : {}), ...(NORM ? { normSkip } : {}) });
     }
   }
   // The prime output (standby ÷ 1.1 when only that is given), in steps of 5% above the HSMT's size; a row below the
@@ -3279,7 +3319,10 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
   // `late` (máy 60 Hz khi HSMT không nêu tần số) đứng đầu MỌI lần xếp, kể cả các lần xếp theo `gap` trước và hạng ghim của luật B.
   // Trái câu đồng bộ thương hiệu / cấm OEM (`syncOff`, yêu cầu chính) xếp sau cả máy 60 Hz.
   const tier = (r) => (r.syncOff ? 2 : 0) + (r.silent60 ? 1 : 0), late = (x, y) => tier(x) - tier(y);
-  const rowOrder = (x, y) => late(x, y) || y.score - x.score || gap(x) - gap(y) || hashOf(x) - hashOf(y) || cmpStr(choiceKey(x), choiceKey(y)) || cmpStr(String(x.u.other || ""), String(y.u.other || ""));
+  // HSMT ghi tỉ số nén ≥ / ≤ / khoảng (diem-hsmt-2, Khoa 14/12/2026 "ok làm cả 3"): dòng có số đạt mà không trượt mục thông số chuẩn
+  // nào (và dòng HSMT nêu đích danh) đứng trên dòng chưa rõ số, ở mọi lần xếp theo rowOrder. Cờ GENBID_SPEC_POINTS=0 tắt.
+  const comprTier = (r) => (hints.comprReq && specPointsOn() && !r.comprMet && !r.named ? 1 : 0);
+  const rowOrder = (x, y) => late(x, y) || comprTier(x) - comprTier(y) || y.score - x.score || gap(x) - gap(y) || hashOf(x) - hashOf(y) || cmpStr(choiceKey(x), choiceKey(y)) || cmpStr(String(x.u.other || ""), String(y.u.other || ""));
   rows.sort(rowOrder);
   // Một tổ máy một chỗ (oneSetRows): dòng rời chỉ ra khỏi danh sách chọn; `all` vẫn đủ mọi dòng như trước.
   const all = rows.slice(), gone = oneSetRows(rows, tier);
@@ -3668,14 +3711,17 @@ export function catalogMd(cat, cap, hints, opts = {}) {
     return `  bảng nhiều model theo cột (${u.model} là cột thứ ${off} từ phải; sourceQuote là nguyên dòng, src.line là dòng "${rows[cells.indexOf(at)]}"): ${rows.map((r, i) => `${r} → ${cell(cells[i])}`).join(" ; ")}`;
   };
   const out = [`# Danh mục trong hệ thống${cap ? ` (tổ máy ${cap.value} ${cap.unit}, từ ${bandOf(cap).text})` : ""}${hints.freq ? `, ${hints.freq} Hz` : ""} — code đã xếp sẵn`, "",
-    "Thứ tự ưu tiên khi xếp: model động cơ / hãng động cơ HSMT nêu, bộ điều khiển HSMT nêu, động cơ có nhiều thông số có nguồn, rồi mới tới đầu phát; công suất càng sát càng tốt.", "",
+    "Thứ tự ưu tiên khi xếp: model động cơ / hãng động cơ HSMT nêu, bộ điều khiển HSMT nêu, động cơ có nhiều thông số có nguồn, rồi mới tới đầu phát; công suất càng sát càng tốt.",
+    ...(datHetOn() && specPointsOn() && (hints.comprReq || hints.wants) && top.length && !top.some((r) => r.clean) ? ["KHÔNG DÒNG ỨNG VIÊN NÀO ĐẠT ĐỦ các mục thông số code đối chiếu (mỗi dòng có mục \"HSMT yêu cầu khác\" hay \"cần xác nhận\" ở \"lý do xếp\"): chọn dòng ít mục nhất, ghi mỗi mục bắt buộc chưa chắc là `unclear` với lý do, không đổi thành `met` khi nguồn không ghi; code ghi một câu ở notes chỉ tới Tìm NCC / tìm trên internet."] : []),
+    ...(hints.comprReq && specPointsOn() ? [`HSMT ghi tỉ số nén ${comprReqText(hints.comprReq)}: dòng có số đạt mà không trượt mục nào ở \"lý do xếp\" được xếp trước dòng chưa rõ số. \"lý do xếp\" ghi từng mục đạt / HSMT yêu cầu khác / cần xác nhận.`] : []), "",
     ...(hints.sizeNote ? [hints.sizeNote, ""] : []),
     `## Ứng viên (${top.length} dòng tổ máy, tốt nhất trước)`, ""];
   top.forEach((r, i) => {
     const { e, u, a } = r, s = sup.get(u.supplierId), fillA = a ? null : (r.sameSet || []).find((x) => x.a || x.other) || null;
     shown.add(u.supplierId);
     if (u.header?.length) headers.set(`${u.supplierId} n ${u.n}\u0000${u.table ?? ""}`, u.header.join(" "));
-    out.push(`### ${i + 1}. ${u.genset || (r.why.some((w) => w.startsWith("tổ máy đúng model")) && u.title ? `bảng "${u.title}" (tổ máy HSMT nêu)` : "(không ghi model tổ máy)")} — động cơ ${e.model}${e.make ? ` (hãng ${e.make}, theo ${[...new Set(e.makes.map((m) => m.via))].join(", ")})` : e.makeConflict ? ` (chưa rõ hãng: nguồn ghi khác nhau ${e.makeConflict.map((x) => x.name).join(" / ")})` : " (nguồn không ghi hãng)"}, đầu phát ${a ? `${a.model}${r.altAsk ? ` (CẦN XÁC NHẬN HÃNG: NCC ghi ${r.altAsk}; không ghi make cho đầu phát của dòng này)` : a.make ? ` (${a.make})` : ""}` : fillA ? `${fillA.a ? `${fillA.a.model}${fillA.a.make ? ` (${fillA.a.make})` : ""}` : fillA.other} (theo dòng cùng tổ máy, ${fillA.u.supplierId} n ${fillA.u.n})` : u.other || "không ghi"}`,
+    // westinpower-tan-so: hai cấu hình cùng tên khác tần số / điện áp (TP1100TS 60 Hz 220/127 V ↔ 380/220 V) phân biệt ngay ở tiêu đề.
+    out.push(`### ${i + 1}. ${u.genset && setCfgOf(u) ? `${u.genset} (tờ: ${u.freq} Hz, ${u.setVolt})` : u.genset || (r.why.some((w) => w.startsWith("tổ máy đúng model")) && u.title ? `bảng "${u.title}" (tổ máy HSMT nêu)` : "(không ghi model tổ máy)")} — động cơ ${e.model}${e.make ? ` (hãng ${e.make}, theo ${[...new Set(e.makes.map((m) => m.via))].join(", ")})` : e.makeConflict ? ` (chưa rõ hãng: nguồn ghi khác nhau ${e.makeConflict.map((x) => x.name).join(" / ")})` : " (nguồn không ghi hãng)"}, đầu phát ${a ? `${a.model}${r.altAsk ? ` (CẦN XÁC NHẬN HÃNG: NCC ghi ${r.altAsk}; không ghi make cho đầu phát của dòng này)` : a.make ? ` (${a.make})` : ""}` : fillA ? `${fillA.a ? `${fillA.a.model}${fillA.a.make ? ` (${fillA.a.make})` : ""}` : fillA.other} (theo dòng cùng tổ máy, ${fillA.u.supplierId} n ${fillA.u.n})` : u.other || "không ghi"}`,
       `- supplierId: ${u.supplierId}, n: ${u.n}${s ? `, quốc gia: ${s.country || "?"}, độ tin cậy: ${s.confidence}, vai trò: ${s.role}` : ""}`, rowText(u));
     // Một tổ máy một chỗ (oneSetRows): dòng cùng tổ máy của NCC đã gộp vào dòng này; phần bổ sung trích từ ĐÚNG dòng đó.
     for (const x of r.sameSet || []) {
@@ -8970,6 +9016,7 @@ function variantRule(list, dropped = () => {}) {
 }
 export function rankConfigs(result) {
   const out = rankConfigsOf(result);
+  openNotes(result);
   // A configuration dropped here takes its marks with it.
   if ((result.notes || []).some((n) => MARK_NOTE.test(n))) syncMarkNote(result);
   return out;
@@ -9019,6 +9066,45 @@ export function dropNotMet(result) {
   for (const d of all) for (const it of new Set(d.fails.map((f) => f.item.split(":")[0]))) by.set(it, (by.get(it) || 0) + 1);
   const top = [...by].sort((a, b) => b[1] - a[1]).map(([it, n]) => `${it} (${n}/${all.length} cấu hình)`);
   result.message = `Không còn cấu hình nào đạt mọi yêu cầu bắt buộc: đã bỏ ${all.length} cấu hình không đạt; yêu cầu làm trượt: ${top.join(", ")}.`;
+}
+// Chọn cấu hình đạt hết (ai-chon-dat-het, Khoa 14/12/2026 "làm 2,3"; test `ai-chon-dat-het.test.mjs`): mục bắt buộc (không
+// "option") còn "cần xác nhận" của từng cấu hình, đếm như scoreOf (chưa rõ, met chưa kiểm, BĐK chức năng tuỳ chọn, số của NCC
+// khác; "confirm" chứng từ thì không), và yêu cầu bắt buộc chưa có check. (2) Mỗi cấu hình có các mục đó: một dòng gaps
+// OPEN_GAP nêu tên từng mục. (3) Không cấu hình nào sạch: một câu notes OPEN_NOTE nói rõ, chỉ tới Tìm NCC / tìm trên internet.
+// Chạy lại được (rankConfigs gọi nhiều lần): dòng cũ của code bỏ trước khi ghi. Cờ GENBID_DAT_HET ("0" tắt).
+export const datHetOn = () => process.env.GENBID_DAT_HET !== "0";
+export const OPEN_GAP = /^Cần xác nhận \(yêu cầu bắt buộc\): /, OPEN_NOTE = /^Chưa có cấu hình nào chắc chắn đạt mọi yêu cầu bắt buộc/;
+export function openItemsOf(c, reqs = []) {
+  const out = [], seen = new Set(), byItem = new Map(reqs.map((r) => [norm(r.item), r]));
+  for (const x of c.checks || []) {
+    seen.add(norm(x.item));
+    if ((x.level || byItem.get(norm(x.item))?.level) === "option") continue;
+    const ps = x.parts?.length ? x.parts.map((q) => ({ ...q, unverified: q.unverified || x.unverified })) : [x];
+    const open = ps.filter((p) => p.status !== "not_met" && (p.status !== "confirm" || p.ctlOption || p.stdOther) && (p.status !== "met" || p.unverified));
+    if (!open.length) continue;
+    out.push(x.parts?.length && open.length < ps.length ? `${x.item} (${open.map((p) => p.item).join(", ")})` : x.item);
+  }
+  for (const r of reqs) if (r.level !== "option" && !seen.has(norm(r.item)) && !confirmKindOf(r)) out.push(r.item);
+  return [...new Set(out)];
+}
+export function openNotes(result) {
+  const reqs = result.requirements || [], cs = result.configs || [];
+  for (const c of cs) if (c.gaps?.some((g) => OPEN_GAP.test(g))) c.gaps = c.gaps.filter((g) => !OPEN_GAP.test(g));
+  if (result.notes?.some((n) => OPEN_NOTE.test(n))) result.notes = result.notes.filter((n) => !OPEN_NOTE.test(n));
+  if (!datHetOn() || !cs.length) return result;
+  const open = cs.map((c) => openItemsOf(c, reqs));
+  cs.forEach((c, i) => { if (open[i].length) c.gaps = [...(c.gaps || []), `Cần xác nhận (yêu cầu bắt buộc): ${open[i].join("; ")}.`]; });
+  if (open.every((o) => o.length)) {
+    const best = open.reduce((m, o, i) => (o.length < open[m].length ? i : m), 0);
+    // Câu đầu của notes: người xem đọc nó trước các ghi chú khác.
+    result.notes = [`Chưa có cấu hình nào chắc chắn đạt mọi yêu cầu bắt buộc: cấu hình ít mục nhất (#${cs[best].rank ?? best + 1} ${cfgName(cs[best])}) còn ${open[best].length} mục cần xác nhận (${open[best].slice(0, 4).join("; ")}${open[best].length > 4 ? "; …" : ""}). Bấm Tìm NCC trên cấu hình để hỏi thêm nhà cung cấp, hoặc gợi ý lại để tìm trên internet.`, ...(result.notes || [])];
+  }
+  return result;
+}
+// Lời cho agent khi mọi cấu hình còn lại đều có mục bắt buộc cần xác nhận (config-prompt.md bước 2).
+export function openText(result) {
+  if (!datHetOn() || !(result.configs || []).length || !(result.notes || []).some((n) => OPEN_NOTE.test(n))) return "";
+  return "CHƯA CÓ CẤU HÌNH NÀO ĐẠT HẾT mọi yêu cầu bắt buộc (mỗi cấu hình còn mục cần xác nhận, code ghi ở gaps và notes). Thử trước các ứng viên khác của catalog.md đạt đúng các mục đó (\"lý do xếp\" ghi đạt), chạy lại check; không có thì giữ danh sách như vậy, không đổi `unclear` thành `met` khi nguồn không ghi.";
 }
 // Lời của lệnh check cho agent (config-prompt.md bước 2 / bước 4): cấu hình đã bỏ và, khi không còn cấu hình đạt, việc phải làm.
 export function droppedText(result) {
@@ -10355,6 +10441,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === SCRIPT) {
     // Cấu hình không đạt yêu cầu bắt buộc bị bỏ (dropNotMet, Khoa 13/12/2026): agent thay bằng ứng viên khác, hết thì bước 4.
     const dropped = droppedText(result);
     if (dropped) console.log(`\n${dropped}`);
+    const openT = openText(result);
+    if (openT) console.log(`\n${openT}`);
   } else if (cmd === "spec-prep") {
     const id = arg("id"), out = arg("out") || path.join(os.tmpdir(), "genbid-spec", id);
     await specPrep(id, out, (await allDocs("supplier")).map((d) => d.data));

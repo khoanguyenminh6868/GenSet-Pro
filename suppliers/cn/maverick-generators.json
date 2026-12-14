@@ -409,6 +409,8 @@
       "title": "Datasheet: AGF-66S",
       "header": [],
       "rows": [
+        "| Prime | Standby",
+        "| • Complete protection functions and safety labels | AGF-69/S | 60 | 48 | 66 | 53",
         "| Silent type (Soundproof) | AGF-66S | 400 | 90",
         "| Engine Brand | FAWDE",
         "| Engine Make & Model: | 4DX23-78D",
@@ -426,7 +428,9 @@
         "| Bore×Stroke(mm) | 102 x 118",
         "| Compression ratio | 17.0: 1",
         "| Alternator manufacturer/Brand | WERNA",
-        "| Alternator model | WR224E16"
+        "| Alternator model | WR224E16",
+        "| Alternator prime power (KW) | 48",
+        "| Alternator prime power (KVA) | 60"
       ]
     },
     {
