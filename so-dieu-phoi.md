@@ -47,6 +47,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 - koten OCR 2: …ScJxJ, sau #1686 (koten-ocr-2)
 - Nạp 87 tờ Perkins: phiên trên máy local_09edfc80-d7bf-42c9-b66d-789e9f44c327 (trang-thai/perkins-87.md)
 - Keypower: #1706 (+204 tờ) và #1707 (+27 tờ + 3 cấu hình riêng, chứa #1706) đang đo top 30 → soát; 22 tờ cùng máy khác tên Khoa duyệt 15/12 nạp vào model trang: PR riêng chồng #1707 (trang-thai/keypower-207.md)
+- Khoa duyệt 15/12 00:30 (25 câu): phiên "Gợi ý: hãng G7 đọc đúng + điện áp" (trang-thai/g7-dien-ap.md, 2 PR); phiên "Sửa dữ liệu NCC 15/12" (trang-thai/sua-ncc-1512.md, PR A / B / C; mục lees LSSM2500S3 chờ #1705 merge); supermaly 61 trang + hãng máy liên quan ở …SXvn7 (PR chồng #1701; #1701 đo top 30 SAU khi #1666 / #1667 merge). Chờ Khoa: cau-hoi/anh-to-goc-1512.md (T1, T2), web-dot-6 W3
 - Chưa giao: catalogue genmac / saonon / tide / senci / bobig
 
 **Bẫy vừa gặp:** điều phối đề xuất "trừ điểm chưa rõ để máy trượt một mục lên trên" mà quên luật Khoa 13/12 (cấu hình KHÔNG ĐẠT bị bỏ khỏi danh sách, `dropNotMet`): máy đó lên đầu ứng viên rồi bị bỏ, danh sách còn tệ hơn.
