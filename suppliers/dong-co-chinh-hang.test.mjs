@@ -80,9 +80,10 @@ test("makerSplit: mục có cờ tách id hãng / id NCC (cùng số ở cả ha
   // Phần hãng chỉ có HP (tờ hãng ghi HP, NCC ghi kWm): groupOf với `part` vẫn ra số.
   const pw = { power_kwm: [{ value: { kwm: 80, rpm: 1500, rating: "prime" }, suppliers: 1, ids: ["a"] }], power_hp: [{ value: { hp: 110, rpm: 1500, rating: null }, suppliers: 1, ids: ["h"], maker: true }] };
   const ps = S.makerSplit(pw, ["power_kwm", "power_hp"], mk);
-  assert.equal(S.groupOf("power", ps.mk), null);
+  // dong-co-chuan-hoa-43 (14/12/2026): powerOf nhận phần chỉ có HP cả khi không `part` (model chỉ HP hiện bản chuẩn).
+  assert.deepEqual(S.groupOf("power", ps.mk).values.map((v) => v.label), ["110 HP"]);
   assert.deepEqual(S.groupOf("power", ps.mk, String, null, { part: true }).values.map((v) => v.label), ["110 HP"]);
-  assert.deepEqual(S.groupOf("power", ps.ncc, String, null, { part: true }).values.map((v) => v.label), ["80 kWm"]);
+  assert.deepEqual(S.groupOf("power", ps.ncc, String, null, { part: true }).values.map((v) => v.label), ["80 kW"]); // nguồn không ghi chữ kWm → "kW" (man-dong-co-2 việc 2)
 });
 
 test("makerSplitOld: giá trị catalog có NCC hãng → bên hãng (chỉ id hãng), id còn lại → bên NCC; giữ số dòng, nhãn", () => {

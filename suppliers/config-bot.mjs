@@ -3269,7 +3269,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // Tỉ số nén ≥ / > / ≤ / < / khoảng (phương án đo 13/12/2026, chờ điều phối quyết): cùng mức trừ 600 khi MỌI số nguồn ghi
       // (bản chuẩn khi có, không thì fact của động cơ) ngoài yêu cầu (STD.comprVerdictOf "not_met", cùng hàm của bước chấm); số
       // không đọc được, có số thoả, không nguồn → giữ.
-      let comprMet = false, specFail = false;
+      let comprMet = false, specFail = false, specBasis = null;
       if (hints.comprReq) {
         const sdQ = sx?.compr && !COMPR_SAME.has(e.key) ? stdAll("compr").all.map(([, x]) => x) : null;
         // Fact: số chữ số lẻ như nguồn viết (comprDecs); bản chuẩn gộp "17" / "17.0" làm một mục nên tính từ số (nghiêng về giữ dòng).
@@ -3284,8 +3284,10 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // Sáu mục thông số chuẩn (diem-thong-so-chuan, Khoa 14/12/2026 "Làm hết đi"; spec-wants.mjs): đạt +20..+40, mọi nguồn không đạt -300
       // (dòng ở lại, không loại), không nguồn / nguồn khác nhau 0 và "cần xác nhận". Độ ồn không chấm.
       if (specPointsOn() && hints.wants) {
-        const sp = SW.scoreRow(hints.wants, rf, a ? af : null);
+        const sp = SW.scoreRow(hints.wants, rf, a ? af : null, { model: e.key, own: u.supplierId ? [{ supplierId: u.supplierId, n: [u.n, ...(u.also || []).map((x) => x.n)], ...(u.line ? { line: u.line } : {}) }] : [] });
         score += sp.score;
+        // Căn cứ giữ để truy lại (điều tốc điện tử theo hệ nhiên liệu common rail / EUI / EUP, dieu-toc-doc-dung): không in lên màn hình.
+        if (sp.basis) specBasis = sp.basis;
         if (Object.values(sp.marks).includes("not_met")) specFail = true;
         const ask = sp.why.find((w) => w.startsWith("cần xác nhận: "));
         why.push(...sp.why.filter((w) => w !== ask));
@@ -3300,7 +3302,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const cnPlant = !placed && !madeOut && (origin === "g7" || origin === "g7eu") ? chinaPlantInRow(e, u) : null;
       if (cnPlant) { score -= 600; ruled.push("made"); why.push(`NCC ghi động cơ sản xuất tại Trung Quốc («${cnPlant.cell}»), HSMT đòi ${GROUP_NAME[origin]}`); }
       if (ruled.length && !isNamed) { dropped.push({ e, u, ruled, why, src: srcOf, ...(NORM ? { normSkip } : {}) }); continue; }
-      rows.push({ e, u, a, score, why, comprMet: comprMet && !specFail, clean: !specFail && !specAsk.length, offers, rowCtrl, ctlAll, ctlUsed, named: isNamed, maker, ruled, fuelOver, fuelNoLoad, ...(silent60 ? { silent60 } : {}), ...(syncOff ? { syncOff } : {}), ...(hzV?.ask ? { freqAsk: hzV.kind } : {}), ...(altAsk ? { altAsk } : {}), ...(Object.keys(made).length ? { made } : {}), ...(NORM ? { normSkip } : {}) });
+      rows.push({ e, u, a, score, why, ...(specBasis ? { specBasis } : {}), comprMet: comprMet && !specFail, clean: !specFail && !specAsk.length, offers, rowCtrl, ctlAll, ctlUsed, named: isNamed, maker, ruled, fuelOver, fuelNoLoad, ...(silent60 ? { silent60 } : {}), ...(syncOff ? { syncOff } : {}), ...(hzV?.ask ? { freqAsk: hzV.kind } : {}), ...(altAsk ? { altAsk } : {}), ...(Object.keys(made).length ? { made } : {}), ...(NORM ? { normSkip } : {}) });
     }
   }
   // The prime output (standby ÷ 1.1 when only that is given), in steps of 5% above the HSMT's size; a row below the
@@ -8751,26 +8753,85 @@ export function altModelChecks(c, reqs) {
 }
 // ---------- Bộ điều tốc: nguồn mâu thuẫn cơ ↔ điện tử = chưa rõ (Khoa 13/12/2026, chua-ro-ba-ca ca 2) ----------
 // The governor an HSMT asks ("e" điện tử / electronic, "m" cơ khí / mechanical, null: both or neither) and the one a value
-// states (the same, null: both, neither). One reading for makerSheetChecks (SHEET_CMP.governor) and govChecks.
-export function govWant(req) { const t = String(req || ""), el = /đi[ệe]n\s*t[ửu]|electr/i, me = /c[ơo]\s*kh[íi]|mechan/i; return el.test(t) && !me.test(t) ? "e" : me.test(t) && !el.test(t) ? "m" : null; }
-export function govKind(v) { const t = String(v || ""), ve = /electr|\bECU\b|电子|电喷/i, vm = /mechan|机械/i; return ve.test(t) && !vm.test(t) ? "e" : vm.test(t) && !ve.test(t) ? "m" : null; }
+// states (the same, null: both, neither). One reading for makerSheetChecks (SHEET_CMP.governor), govChecks AND the candidates' points
+// (spec-wants.mjs: one function since dieu-toc-doc-dung, Khoa 14/12/2026: GAC / 电控 / ECU are electronic on both sides).
+export const govWant = SW.govWant, govKind = SW.govKind;
 const GOV_VI = { e: "điện tử", m: "cơ khí" };
-// A governor check "không đạt" (the agent's, or another rule's that is not the maker's sheet) of an engine whose sources (every
-// supplier row and sheet naming it: factsOf engine, key "gov") give BOTH kinds: "chưa rõ", naming each source, as the rule of
-// sources that disagree does for the compression ratio (comprChecks). Every source of the other kind than the HSMT asks (or one
-// kind only): left as it is. A check by the maker's sheet (makerSheetChecks "to-hang"), by version or by parts: left as it is.
+// The suppliers of a configuration (its parts' catalog rows, its supplier lines): the ones whose own pages may tell the build it delivers.
+const ownSuppliers = (c) => new Set([...["engine", "alternator", "genset"].map((p) => c[p]?.src?.kind === "catalog" ? c[p].src.supplierId : null), ...(c.suppliers || []).map((s) => s.supplierId)].filter(Boolean));
+// The rows of a configuration (its parts' catalog rows, its supplier lines; a line without a source number: every page of that
+// supplier): SW.govStateOf `own`, "the row itself writes the other kind than the maker's sheet" (G2, Khoa 14/12/2026).
+const rowOf = (x) => ({ supplierId: x.supplierId, n: x.n, ...(x.line ? { line: x.line } : {}) });
+const ownRows = (c) => [...["engine", "alternator", "genset"].map((p) => c[p]?.src?.kind === "catalog" && c[p].src.supplierId ? rowOf(c[p].src) : null),
+  ...(c.suppliers || []).map((s) => !s.supplierId ? null : s.n != null ? rowOf(s) : s.supplierId)].filter(Boolean);
+const govSrc = (f) => `${String(f.value).trim()} (${f.supplierId}${f.n != null ? ` [${f.n}]` : ""})`;
+export const GOV_BOTH_MARK = "có thể cấp, cần xác nhận khi đặt hàng (Khoa 14/12/2026)";
+// The governor check of an engine by its sources (factsOf engine; SW.govStateOf reads the kind, the explicit exceptions included):
+//   - Perkins 1103A / 1104A of SW.GOV_MAKER_LINES ("m-opt-e", G1) and a maker's sheet of this very model stating one kind where other
+//     sources state the other ("sheet", G2) (Khoa 14/12/2026): by the sheet, `rule: "gov-to-hang"`, whatever the agent wrote; electronic
+//     asked of the G1 engines, or a supplier of this configuration writing the other kind: "confirm" (order).
+//   - sources of BOTH kinds (the agent's / another rule's "không đạt"): "chưa rõ", naming each source, as the rule of sources that
+//     disagree does for the compression ratio (comprChecks) (chua-ro-ba-ca, Khoa 13/12/2026). A mechanical cell of an engine whose
+//     fuel system is common rail / EUI / EUP is such a disagreement too (dieu-toc-doc-dung, Khoa 14/12/2026).
+//   - a supplier writing both kinds itself (state "both", G5): "confirm" (order), whatever the agent wrote: not a disagreement, never
+//     dropped, 0 point (Khoa 14/12/2026).
+//   - no governor cell, fuel system common rail / EUI / EUP of this very model: electronic like a cell saying so (met / not met by the
+//     HSMT), only where the check is "unclear" or missing; the fuel rows are kept in `govFuel` (trace), the note does not say "inferred".
+// Every source of the other kind than the HSMT asks (or one kind only): left as it is. A check by the maker's sheet (makerSheetChecks
+// "to-hang"), by version or by parts: left as it is.
 export function govChecks(c, reqs, facts = []) {
   for (const r of reqs || []) {
     if (codeOf(r) !== "governor" || (r.part && r.part !== "engine") || !c.engine?.model) continue;
     const want = govWant(r.requirement) || govWant(r.quote);
     const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item));
-    if (!want || !x || x.status !== "not_met" || x.rule === "to-hang" || x.version || x.parts?.length) continue;
-    const list = (facts || []).filter((f) => f.key === "gov").map((f) => ({ k: govKind(f.value), value: String(f.value).trim(), supplierId: f.supplierId, n: f.n, line: f.line }));
-    const kinds = new Set(list.map((f) => f.k).filter(Boolean));
-    if (!(kinds.has("e") && kinds.has("m"))) continue;
-    const each = list.filter((f) => f.k).map((f) => `${f.value} (${f.supplierId}${f.n != null ? ` [${f.n}]` : ""})`).join("; ");
-    Object.assign(x, { status: "unclear", conflict: true, govConflict: list.filter((f) => f.k).map((f) => ({ kind: f.k, supplierId: f.supplierId, n: f.n, line: f.line })),
-      note: [x.note, `Code ghi: HSMT yêu cầu điều tốc ${GOV_VI[want]}; các nguồn của động cơ ${c.engine.model} ghi khác nhau (cơ khí ↔ điện tử): ${each}; chưa rõ, cần nhà cung cấp xác nhận bản giao (Khoa 13/12/2026).`].filter(Boolean).join(" ") });
+    if (!want || (x && (x.rule === "to-hang" || x.version || x.parts?.length))) continue;
+    const gs = SW.govStateOf(facts, { model: c.engine.model, own: ownRows(c) }), model = c.engine.model;
+    const lvl = r.level === "option" ? "option" : "core", head = { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", part: "engine", level: lvl };
+    // Perkins tiêu chuẩn cơ khí, tuỳ chọn điện tử (G1) và tờ hãng đúng mã (G2), Khoa 14/12/2026: theo tờ hãng, ghi đè check của agent.
+    if (gs.state === "m-opt-e" || gs.state === "sheet") {
+      const f = gs.state === "sheet" ? gs.sheet : gs.maker, at = `${f.supplierId} [${f.n}]`;
+      const ask = gs.state === "m-opt-e" ? want === "e" : !!gs.ownOther;
+      const note = gs.state === "m-opt-e"
+        ? `Code ghi: tờ thông số hãng (${at}) ghi điều tốc điện tử ở mục tuỳ chọn ("${f.line}"): tiêu chuẩn cơ khí, tuỳ chọn điện tử; HSMT yêu cầu điều tốc ${GOV_VI[want]}${want === "e" ? `: ${GOV_BOTH_MARK}` : "."}`
+        : `Code ghi: các nguồn ghi khác nhau; theo tờ thông số hãng (${at}: điều tốc ${GOV_VI[gs.kind]}); trang nhà lắp ráp ${gs.others.join(", ")} ghi khác.${gs.ownOther ? ` Nhà cung cấp ${gs.ownOther.join(", ")} trong cấu hình ghi kiểu kia: ${GOV_BOTH_MARK}` : ""}`;
+      const status = ask ? "confirm" : (gs.state === "m-opt-e" ? "m" : gs.kind) === want ? "met" : "not_met";
+      if (x) { delete x.conflict; delete x.govConflict; delete x.govBoth; delete x.confirm; }
+      putCheck(c, x, { ...head, offered: gs.state === "m-opt-e" ? "Cơ khí (tuỳ chọn điện tử)" : GOV_VI[gs.kind][0].toUpperCase() + GOV_VI[gs.kind].slice(1), sourceQuote: f.line,
+        factSrc: { supplierId: f.supplierId, n: f.n, line: f.line }, status, ...(ask ? { confirm: "order" } : {}), byCode: true, rule: "gov-to-hang", govSheet: { state: gs.state, ...(gs.others ? { others: gs.others } : {}), ...(gs.ownOther ? { ownOther: gs.ownOther } : {}) }, note });
+      continue;
+    }
+    // Dòng chào của cấu hình tự ghi rõ MỘT loại, NCC đó ghi một loại ở mọi trang của mã (C3, Khoa 15/12/2026): theo dòng, ghi đè agent.
+    if (gs.state === "row") {
+      const f = gs.rows[0], status = gs.kind === want ? "met" : "not_met";
+      if (x) { delete x.conflict; delete x.govConflict; delete x.govBoth; delete x.confirm; }
+      putCheck(c, x, { ...head, offered: GOV_VI[gs.kind][0].toUpperCase() + GOV_VI[gs.kind].slice(1), sourceQuote: f.line, factSrc: { supplierId: f.supplierId, n: f.n, line: f.line },
+        status, byCode: true, rule: "gov-dong-chao", govRow: { both: gs.both, rows: gs.rows.map((g) => ({ supplierId: g.supplierId, n: g.n, line: g.line })) },
+        note: `Code ghi: nhà cung cấp ${gs.both.join(", ")} ghi động cơ ${model} có cả hai kiểu điều tốc; dòng chào của cấu hình (${govSrc(f)}) ghi điều tốc ${GOV_VI[gs.kind]}; HSMT yêu cầu điều tốc ${GOV_VI[want]}.` });
+      continue;
+    }
+    if (gs.state === "both") {
+      const own = gs.list.filter((g) => gs.both.includes(g.f.supplierId) && g.kind), why = `Code ghi: nhà cung cấp ${gs.both.join(", ")} ghi động cơ ${model} có cả hai kiểu điều tốc (cơ khí và điện tử): ${own.map((g) => govSrc(g.f)).join("; ")}; HSMT yêu cầu điều tốc ${GOV_VI[want]}: ${GOV_BOTH_MARK}`;
+      const base = { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", part: "engine", level: r.level === "option" ? "option" : "core" };
+      if (!x) { c.checks = [...(c.checks || []), { ...base, offered: own.map((g) => String(g.f.value).trim()).join(" / "), status: "confirm", confirm: "order", byCode: true, govBoth: gs.both, note: why }]; continue; }
+      delete x.conflict; delete x.govConflict;
+      x.was = x.was || x.status;
+      Object.assign(x, { status: "confirm", confirm: "order", govBoth: gs.both });
+      if (!String(x.note || "").includes(why)) x.note = [x.note, why].filter(Boolean).join(" ");
+      continue;
+    }
+    if (gs.state === "e" && gs.fuel) {
+      if (x && x.status !== "unclear") continue;
+      const f = gs.fuel[0];
+      putCheck(c, x, { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: GOV_VI.e[0].toUpperCase() + GOV_VI.e.slice(1), sourceQuote: f.line, factSrc: { supplierId: f.supplierId, n: f.n, line: f.line },
+        part: "engine", level: r.level === "option" ? "option" : "core", status: want === "e" ? "met" : "not_met", byCode: true, rule: "gov-fuel",
+        govFuel: gs.fuel.map((g) => ({ supplierId: g.supplierId, n: g.n, line: g.line, value: g.value })),
+        note: `Code ghi: điều tốc của động cơ ${model} là điện tử (${f.supplierId} [${f.n}]); HSMT yêu cầu điều tốc ${GOV_VI[want]}.` });
+      continue;
+    }
+    if (gs.state !== "conflict" || !x || x.status !== "not_met") continue;
+    const list = gs.list.filter((g) => g.kind && g.kind !== "both"), each = [...list.map((g) => govSrc(g.f)), ...(gs.fuel || []).map((f) => `hệ nhiên liệu ${govSrc(f)}`)].join("; ");
+    Object.assign(x, { status: "unclear", conflict: true, govConflict: [...list.map((g) => ({ kind: g.kind, supplierId: g.f.supplierId, n: g.f.n, line: g.f.line })), ...(gs.fuel || []).map((f) => ({ kind: "fuel", supplierId: f.supplierId, n: f.n, line: f.line }))],
+      note: [x.note, `Code ghi: HSMT yêu cầu điều tốc ${GOV_VI[want]}; các nguồn của động cơ ${model} ghi khác nhau (cơ khí ↔ điện tử): ${each}; chưa rõ, cần nhà cung cấp xác nhận bản giao (Khoa 13/12/2026).`].filter(Boolean).join(" ") });
   }
   return c;
 }
@@ -8781,7 +8842,8 @@ export function makerSheetChecks(c, reqs, facts = {}, { hsmtCompr = null } = {})
     if (!key || (r.byCode && !r.comprAuto) || (r.part && r.part !== part) || !c[part]?.model) continue;
     const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item));
     if (x && (x.status !== "unclear" || x.version || x.parts?.length)) continue;
-    const list = (facts[part] || []).filter((f) => f.key === key);
+    // Governor: the cells SW.GOV_EXCEPTIONS drops are left out (dieu-toc-doc-dung, Khoa 14/12/2026).
+    const list = key === "gov" ? SW.govRead(facts[part]).map((g) => g.f) : (facts[part] || []).filter((f) => f.key === key);
     // Two values differ as factConflicts reads them (`disagree`: a class letter, a ratio x:1 by x); an insulation value
     // with more words than the class ("CLASS H, 125 °C rise") by its letter.
     const differ = (a, b) => (r.code === "alt_insulation" ? SHEET_CLASS(a) !== SHEET_CLASS(b) : norm(a) !== norm(b) && disagree(a, b));
@@ -8803,7 +8865,7 @@ export function makerSheetChecks(c, reqs, facts = {}, { hsmtCompr = null } = {})
     // A supplier of this very configuration (its rows' src, or among its suppliers) is one that writes otherwise: what it
     // delivers may be that other build (acepow-fuan offers WP10D320E200 both "Mechanically" and "Electronic"), so the
     // maker's sheet does not decide (điều phối 2026-11-11). Kept "unclear", with why.
-    const own = new Set([...["engine", "alternator", "genset"].map((p) => c[p]?.src?.kind === "catalog" ? c[p].src.supplierId : null), ...(c.suppliers || []).map((s) => s.supplierId)].filter(Boolean));
+    const own = ownSuppliers(c);
     const mine = [...new Set(others.map((g) => g.supplierId).filter((id) => own.has(id)))];
     if (mine.length) {
       const why = `Code ghi: tờ thông số hãng (${sheets[0].supplierId} [${sheets[0].n}]) ghi khác nguồn của chính nhà cung cấp ${mine.join(", ")} trong cấu hình; nhà cung cấp có thể giao bản khác nên chưa theo tờ hãng, cần xác nhận.`;

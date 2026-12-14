@@ -462,6 +462,44 @@ export function dotPairsOf(sp) {
   if (!dotted(sp.value)) return undefined;
   return pairsIn(sp.label, NFKC(sp.value).replace(new RegExp(DOT_GAP.source, "g"), "$1.$2"), 1);
 }
+// (d) Ô "HP / tốc độ" (dong-co-chuan-hoa-43, Khoa 14/12/2026 "cặp công suất / tốc độ đọc thành số + rpm; HP giữ HP"): yangdong n109
+//     "| Rated power (HP) | 75/3000 | …" — spec-norm không đọc (nhãn chỉ nêu HP, ô hai số: `ambiguous`, không số). Bản chuẩn đọc số
+//     đầu là HP nguồn ghi, số sau là tốc độ CHỈ khi cùng luật spec-norm đã dùng cho ô "18kw/1500" (`kwSpeed`): nhãn nêu HP / PS và
+//     không nêu kW / tốc độ, ô đúng "a/b", b là một tốc độ chuẩn (1000 / 1200 / 1500 / 1800 / 3000 / 3600) và b > 3a (không mức
+//     công suất nào gấp 3 lần mức kia). Chỉ bản chuẩn (power_hp, không quy đổi); catalog / modelFacts (Gợi ý cấu hình) không đổi.
+const STD_SPEEDS = [1000, 1200, 1500, 1800, 3000, 3600];
+export function hpSpeedOf(sp, n) {
+  if (!n || sp.key !== "engPower" || n.num != null || (n.unit !== "hp" && n.unit !== "PS") || !(n.missing || []).includes("ambiguous")) return null;
+  const label = NFKC(sp.label ?? "");
+  if (!/\b(?:hp|bhp|ps)\b/i.test(label) || /kw|rpm|r\/min|speed|转速/i.test(label)) return null;
+  const m = NFKC(sp.value).match(/^\s*(\d+(?:\.\d+)?)\s*\/\s*(\d{4})\s*$/);
+  if (!m) return null;
+  const a = Number(m[1]), b = Number(m[2]);
+  if (!(a > 0 && STD_SPEEDS.includes(b) && b > 3 * a)) return null;
+  return { ...n, num: a, cond: { ...(n.cond || {}), rpm: b }, missing: (n.missing || []).filter((x) => x !== "ambiguous" && x !== "speed") };
+}
+// (e) Ô dính số (dong-co-chuan-hoa-43, Khoa 14/12/2026: "ô dính số sửa bằng ngoại lệ tường minh, chỉ khi chính trang nguồn chứng
+//     minh"): fdk-energy in mất dấu "/" của cặp "kW / tốc độ". Mỗi ca: NCC + n + nhãn + ô nguyên văn, ô đọc lại, và các dòng của CHÍNH
+//     tệp nguồn chứng minh (nhãn ghi "(KW/RPM)", dòng standby cùng tờ ghi "…/1500", tờ ghi tốc độ định mức 1500 rpm): ô = số kW +
+//     "1500". Tách khác (961/500, 9615/00) trái tốc độ tờ ghi. Chỉ bản chuẩn; `raw` vẫn là ô nguồn. Dòng nguồn đổi → hết hiệu lực
+//     (ô về nguyên văn, xem powerOf của web/spec-std.js).
+export const POWER_CELL_FIX = [
+  { s: "fdk-energy", n: 1007, model: "6BT5.9G2", label: "Prime power / Speed (KW/RPM)", cell: "961500", to: "96/1500",
+    proof: ["| Prime power / Speed (KW/RPM) | 961500", "| Standby power/ Speed (KW/RPM) | 106/1500", "| Output Frequency / Rated speed | 50Hz/1500rpm", "| Rated speed | 1500 rpm"] },
+  { s: "fdk-energy", n: 1274, model: "8M33D975E310", label: "Prime power / Speed (KW/RPM)", cell: "8901500", to: "890/1500",
+    proof: ["| Prime power / Speed (KW/RPM) | 8901500", "| Standby power/ Speed (KW/RPM) | 975/1500", "| Output Frequency / Rated speed | 50Hz/1500rpm", "| Rated speed | 1500 rpm"] },
+];
+// → chữ ô đã sửa của một ca POWER_CELL_FIX còn đúng nguồn; null nếu không phải ca nào / nguồn không còn đủ dòng chứng minh.
+export function powerCellFixOf(supplierId, n, sp) {
+  if (sp.key !== "engPower") return null;
+  const e = POWER_CELL_FIX.find((x) => x.s === supplierId && x.n === n && x.label === NFKC(sp.label ?? "") && x.cell === NFKC(sp.value ?? ""));
+  const L = e && linesOfSource(supplierId, n);
+  return L && e.proof.every((l) => L.filter((x) => x === l).length === 1) ? e.to : null;
+}
+// Ô / nhãn công suất động cơ ghi đúng chữ "kWm" ("kWm", "KWM", "kW m", "kW(m)"; man-dong-co-2 C1): flywheel / mechanical / bkW không
+// tính (nguồn ghi chữ khác, đơn vị in vẫn là chữ "kW" nguồn ghi).
+const KWM_WRITTEN = /kw\s*\(?\s*m\b\)?|kwm(?![a-z])/i;
+export const kwmWritten = (sp) => KWM_WRITTEN.test(NFKC(`${sp.label ?? ""} | ${sp.value ?? ""}`));
 // The extra engine power items of one reading, each { r, n } (n: the reading that gives the figure, for the audit).
 function extraPower(f, n, sp, r, dot) {
   const need = (m, nn) => { if (f.cond?.includes("rating") && !nn?.cond?.rating && !nn?.cond?.ratings && !m.includes("rating")) m.push("rating"); return m; };
@@ -491,6 +529,12 @@ function addSpecs(bag, part, u0, rows, audit, ctx, geo = undefined) {
   for (const n of norm) { const k = `${n.key} ${n.raw.label} ${n.raw.value}`; if (!nOf.has(k)) nOf.set(k, n); }
   for (const sp of u.specs || []) {
     let n = nOf.get(`${sp.key} ${sp.label ?? ""} ${sp.value ?? ""}`) || null;
+    // dong-co-chuan-hoa-43: ô dính số theo ngoại lệ tường minh (đọc lại ô đã sửa, `raw` vẫn là ô nguồn), rồi ô "HP / tốc độ".
+    const cellFix = part === "engine" ? powerCellFixOf(u.supplierId, u.n, sp) : null;
+    const pre = [];
+    if (cellFix) { const n2 = SN.normalizeRecord({ ...u, specs: [{ ...sp, value: cellFix }] }, rows)[0]; if (n2 && n2.num != null) { n = { ...n2, raw: n ? n.raw : n2.raw }; pre.push("ngoai-le-o-dinh-so"); } }
+    const hps = part === "engine" && !cellFix ? hpSpeedOf(sp, n) : null;
+    if (hps) { n = hps; pre.push("hp-toc-do"); }
     let f = fieldFor(part, sp, n);
     if (!f) { if (byKey[part][sp.key]) audit?.({ part, ...ctx, u, sp, n, drop: "load-khac" }); continue; }
     const coolOnly = part === "engine" && f.id === "aspiration" && !n && CHARGE_COOL_ONLY.test(NFKC(sp.value));
@@ -528,6 +572,7 @@ function addSpecs(bag, part, u0, rows, audit, ctx, geo = undefined) {
     const r = cut ? { value: cut.value, unit: null, cond: null, missing: [], rules: ["ghep-dong-ke"], joined: cut.joined, joinedLines: cut.joined }
       : valueOf(f, n, sp, f.type === "enum" && !n ? nextCellOf(u.line, sp.value) : null);
     if (coolOnly) extra = [...extra, "nap-khi-chi-lam-mat"];
+    extra = [...pre, ...extra];
     if (extra.length) r.rules = [...(r.rules || []), ...extra];
     // A cell of the excitation system that also says brushless: a second value, in its own field; raw is the source text of both.
     // Same for a cell of the alternator TYPE that affirms brushless (Khoa 25/11/2026): the type stays as written, brushless is added.
@@ -562,11 +607,16 @@ function addSpecs(bag, part, u0, rows, audit, ctx, geo = undefined) {
     if (sp.joinedCells && !sp.fixed) r.rawJoined = true;
     if (f.cond?.includes("rating") && !n?.cond?.rating && !n?.cond?.ratings && !r.missing.includes("rating")) r.missing.push("rating");
     if (!n) for (const c of f.cond || []) if (!r.missing.includes(c)) r.missing.push(c);
+    // Đơn vị như nguồn ghi (man-dong-co-2 C1, Khoa 14/12/2026 "nguồn sao ghi vậy"): mục kW của ô / nhãn ghi CHỮ "kWm" lưu
+    // unit "kWm"; còn lại giữ "kW". Hai đơn vị là hai mục (khoá Bag có đơn vị): cùng số khác đơn vị không gộp số NCC.
+    const kwm = part === "engine" && f.id === "power_kwm" && kwmWritten(sp);
+    if (kwm && r.unit === "kW") { r.unit = "kWm"; r.rules = [...(r.rules || []), "nguon-ghi-kwm"]; }
     if (!dot) {
       bag.add(f.id, r, srcOf(u), GEO_FIELDS.has(f.id) ? geo : undefined);
       audit?.({ part, ...ctx, u, sp, n, fid: f.id, value: r.value, rules: r.rules, joined: r.joined });
     }
     if (part === "engine" && f.id === "power_kwm") for (const x of extraPower(f, n, sp, r, dot)) {
+      if (kwm && x.r.unit === "kW") x.r = { ...x.r, unit: "kWm", rules: [...(x.r.rules || []), "nguon-ghi-kwm"] };
       bag.add(f.id, x.r, srcOf(u));
       audit?.({ part, ...ctx, u, sp, n: x.n, fid: f.id, value: x.r.value, rules: x.r.rules, extra: true });
     }
