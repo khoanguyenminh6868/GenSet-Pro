@@ -38,6 +38,29 @@ test("khởi động: điện 12 / 24 V chỉ khi chữ ghi điện áp; khí n�
   for (const [t, want] of Object.entries(cases)) assert.deepEqual(L.startOf(t), want, t);
 });
 
+test("nạp khí (Khoa 14/12/2026): ba giá trị của bản chuẩn theo chữ nguồn; nêu cả hai, chỉ ghi làm mát khí nạp, ô cắt cụt là Khác", () => {
+  const cases = { Turbocharged: ["turbo"], "涡轮增压": ["turbo"], "Turbo-charged": ["turbo"], "Exhaust gas turbocharging": ["turbo"], "water cooled, Turbo": ["turbo"],
+    "Turbocharged&No-Intercooling": ["turbo"], "Supercharged non-intercooled": ["turbo"],
+    "Turbocharged & Aftercooled": ["turbo_aftercooled"], "增压中冷": ["turbo_aftercooled"], "Turbo charged A2A": ["turbo_aftercooled"], "Turbo, CAC": ["turbo_aftercooled"],
+    "Turbocharged, water/air": ["turbo_aftercooled"], "Turbocharged & Air charge cooled": ["turbo_aftercooled"], "涡轮增压，空空中冷": ["turbo_aftercooled"],
+    "Turbo charging & turbocharged air cooling": ["turbo_aftercooled"], TTA: ["turbo_aftercooled"], LTA: ["turbo_aftercooled"],
+    Natural: ["natural"], "Naturally aspirated": ["natural"], "自然吸气": ["natural"], "Air natural aspirated": ["natural"],
+    "Turbocharged and": ["khac"], "Turbocharged with": ["khac"], "Turbo,": ["khac"], "Turbocharged and Air": ["khac"], "Turbocharged and Low": ["khac"],
+    Aftercooled: ["khac"], "Natural Turbocharged & Aftercooled": ["khac"], "Air natural cooled": ["khac"] };
+  for (const [t, want] of Object.entries(cases)) assert.deepEqual(L.aspOf(t), want, t);
+  // Giá trị chính đếm theo nhóm đã xếp (như bản chuẩn): NCC khác nhau mỗi nhóm, nhiều nhất thắng, bằng thì cả hai; ô Khác chỉ khi
+  // không ô nào đọc được.
+  const v = (value, ids) => ({ label: "Aspiration", value, suppliers: ids, rows: ids.length });
+  assert.deepEqual(L.keysOf(eng({ asp: [v("Turbocharged", ["a", "b", "c"]), v("Naturally aspirated", ["d"])] })).asp, ["turbo"]);
+  assert.deepEqual(L.keysOf(eng({ asp: [v("Turbocharged", ["a", "b"]), v("增压中冷", ["a", "c"]), v("Turbocharged & Aftercooled", ["d"])] })).asp, ["turbo_aftercooled"]);
+  assert.deepEqual(L.keysOf(eng({ asp: [v("Turbocharged", ["a", "b"]), v("增压中冷", ["c", "d"])] })).asp, ["turbo", "turbo_aftercooled"]);
+  assert.deepEqual(L.keysOf(eng({ asp: [v("Turbocharged and", ["a", "b", "c"]), v("Turbocharged", ["d"])] })).asp, ["turbo"]);
+  assert.deepEqual(L.keysOf(eng({ asp: [v("Turbocharged and", ["a"])] })).asp, ["khac"]);
+  assert.equal(L.labelOf("asp", "turbo_aftercooled"), "Tăng áp, làm mát khí nạp");
+  const fc = L.facets([{ asp: ["natural"] }, { asp: ["turbo"] }, {}]);
+  assert.deepEqual([fc.asp, fc.none.asp], [[["natural", 1], ["turbo", 1]], 1]);
+});
+
 test("khí thải: theo thang nguồn ghi (spec-norm), không quy đổi; mức không kèm thang là nhóm riêng", () => {
   const e = (value, label = "Emission") => L.emisOf({ label, value });
   assert.deepEqual(e("T3"), ["?tier|3"]);
@@ -113,7 +136,7 @@ test("bố trí đọc riêng khỏi số xi lanh (soát #1668): giá trị chí
 
 test("matches: VÀ giữa các ô, BẤT KỲ giá trị trong một ô; chưa ghi; khoảng tỉ số nén", () => {
   const k = { compr: [16.5, 18], cyl: [6], speed: [1500, 1800], gov: ["elec"] };
-  const f = (o) => ({ comprFrom: "", comprTo: "", comprNone: "", cyl: "", lay: "", emis: "", gov: "", cool: "", start: "", speed: "", ...o });
+  const f = (o) => ({ comprFrom: "", comprTo: "", comprNone: "", cyl: "", lay: "", emis: "", gov: "", cool: "", start: "", speed: "", asp: "", ...o });
   assert.equal(L.matches(k, f({})), true);
   assert.equal(L.matches(k, f({ speed: "1800" })), true);
   assert.equal(L.matches(k, f({ speed: "3000" })), false);

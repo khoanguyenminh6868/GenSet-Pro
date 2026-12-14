@@ -47,6 +47,16 @@ const gov = (s) => { s = nf(s); const o = []; if (/\becu\b|\becm\b|\bems\s*\d?\b
 const cool = (s) => { s = nf(s).replace(/\b(?:air|water|oil)[\s-]*(?:to|[-/])[\s-]*(?:air|water)[\s-]*(?:charge[\s-]*)?(?:inter|after)[\s-]*cool\w*/gi, " "); if (/air\s*[-/]\s*water|water\s*[-/]\s*air|\bto\s+air\b|\bair\s+to\b/i.test(s)) return ["khac"]; const o = []; if (/water|liquid|radiator|wasser|水冷|循环水|冷却水/i.test(s)) o.push("water"); if (/air[\s-]*cool|风冷|luftgek/i.test(s)) o.push("air"); return o.length ? o : ["khac"]; };
 const start = (s) => { s = nf(s); const o = [], a = /(?<![\d.])12\s*(v\b|vdc\b|volts?\b|\/\s*24\s*v)|dc\s*12\s*v/i.test(s), b = /(?<![\d.])24\s*(v\b|vdc\b|volts?\b)|dc\s*24\s*v|12\s*v?\s*\/\s*24\s*v/i.test(s);
   if (a) o.push("e12"); if (b) o.push("e24"); if (!a && !b && /electr|电|battery|starter|\bmotor\b|key\s*start/i.test(s.replace(/\b(?:air|pneumatic)[\s-]*(?:start(?:er|ing)?(?:[\s-]*motor)?|motor(?:[\s-]*start(?:er|ing)?)?)\b/gi, " "))) o.push("e"); if (/air[\s-]*(?:start|motor)|pneumatic|气动|压缩空气/i.test(s)) o.push("air"); if (/recoil|manual|hand\s*start|手/i.test(s)) o.push("recoil"); return o.length ? o : ["khac"]; };
+// Nạp khí (Khoa 14/12/2026): viết lại riêng. Tăng áp = chữ turbo / 增压 / supercharg hoặc mã TA·TAA·LTA·TTA·TCA; kèm chữ làm mát khí nạp
+// = turbo_aftercooled; tự nhiên = natural; nêu cả hai, chỉ ghi làm mát khí nạp, hay ô cắt cụt (đuôi and / & / with / dấu phẩy…) = khac.
+const asp = (s) => {
+  const r0 = nf(s), r = r0.replace(/\b(no|non)[\s-]*(inter|after)[\s-]*cool\w*/gi, " ").trim(), neg = r !== r0.trim();
+  const code = /\b(LTA|TTA|TAA|TA|T\s*C\s*A)\b/.test(r), tb = code || /turbo|增压|super[\s-]*charg/i.test(r), na = /natur(?!al[\s-]*cool)|自然|\bNA\b|non[\s-]*turbo/i.test(r);
+  if (tb === na) return ["khac"];
+  if (na) return ["natural"];
+  if (code || /(inter|after|iner)[\s-]*coo|charg\w*[\s-]*air[\s-]*cool|charge[\s-]*cool|air[\s-]*(to|-|\/)[\s-]*(air|water)|water[\s-]*(-|\/)[\s-]*air|\bA2[AW]\b|\bCAC\b|low[\s-]*temperat|中冷|后冷/i.test(r)) return ["turbo_aftercooled"];
+  return !neg && /(\band|&|﹠|\bwith|,|，|、|\bair|\bcharge|\blow|\bto|-)\s*$/i.test(r) ? ["khac"] : ["turbo"];
+};
 const speeds = (s) => [...nf(s).replace(/\d+\s*hz/gi, " ").replace(/\(.*?\)/g, " ").matchAll(/(?<![\d.,])\d{3,4}(?![\d.,])/g)].map((m) => Number(m[0])).filter((n) => n >= 300 && n <= 6000);
 // `any`: luật cũ (bản đầu #1668: mọi giá trị) để đếm model đổi kết quả; mặc định luật giá trị chính (điều phối 14/12/2026): xi lanh,
 // tỉ số nén chỉ giá trị in đậm = values[0] + giá trị ngang số NCC (đường cũ), std.top (bản chuẩn); bố trí nhiều NCC nhất cả hai đường.
@@ -65,6 +75,14 @@ function indep(e, any = false) {
       if (r?.cond?.exempt) { add("emis", "exempt"); any = true; }
       for (const x of r?.enum || []) { add("emis", `${x.scale || (/tier|^t\s*\d/i.test(x.text) ? "?tier" : /stage/i.test(x.text) ? "?stage" : "?")}|${x.level}`); any = true; }
       if (!any) add("emis", "khac"); }
+  }
+  // Nạp khí: NCC khác nhau mỗi nhóm đã xếp, nhóm nhiều NCC nhất (bằng thì cả); khac chỉ khi không ô nào đọc được; luật cũ = mọi nhóm.
+  const ga = (e.specs || []).find((g) => g.key === "asp");
+  if (ga) {
+    const by = {};
+    for (const v of ga.values) for (const x of asp(String(v.value))) { (by[x] ||= new Set()); v.suppliers.forEach((y) => by[x].add(y)); }
+    const ks = Object.keys(by).filter((x) => any || x !== "khac" || Object.keys(by).length === 1), best = Math.max(...ks.map((x) => by[x].size));
+    for (const x of ks) if (any || by[x].size === best) add("asp", x);
   }
   // Bố trí: đọc RIÊNG khỏi số xi lanh, trên MỌI giá trị (soát #1668, Khoa 14/12/2026): bố trí nhiều NCC nhất (NCC khác nhau đếm
   // một lần), bằng thì cả hai; luật cũ (`any`) = mọi bố trí.
@@ -94,7 +112,7 @@ const mine = built.engines.map((e) => indep(e));
 const old = built.engines.map((e) => indep(e, true));
 
 // ---------- So ----------
-const F0 = { comprFrom: "", comprTo: "", comprNone: "", cyl: "", lay: "", emis: "", gov: "", cool: "", start: "", speed: "" };
+const F0 = { comprFrom: "", comprTo: "", comprNone: "", cyl: "", lay: "", emis: "", gov: "", cool: "", start: "", speed: "", asp: "" };
 const bad = [], table = [];
 for (const s of L.SEL) {
   const vals = new Set(["none"]);
@@ -128,11 +146,28 @@ for (const r of table) console.log(`${r.field}\t${r.label}\t${r.models}`);
 // Model đổi kết quả do luật giá trị chính (so với khớp bất kỳ giá trị): theo trường, và theo từng giá trị (model rời khỏi giá trị đó).
 const same = (a, b) => JSON.stringify([...(a || [])].map(String).sort()) === JSON.stringify([...(b || [])].map(String).sort());
 const changed = {};
-for (const f of ["cyl", "lay", "compr"]) {
+for (const f of ["cyl", "lay", "compr", "asp"]) {
   const idx = old.map((k, i) => (same(k[f], mine[i][f]) ? -1 : i)).filter((i) => i >= 0), lost = {};
   for (const i of idx) for (const x of old[i][f] || []) if (!(mine[i][f] || []).map(String).includes(String(x))) lost[x] = (lost[x] || 0) + 1;
   changed[f] = { models: idx.length, lost, examples: idx.slice(0, 8).map((i) => `${built.engines[i].key} ${JSON.stringify(old[i][f])}→${JSON.stringify(mine[i][f] || [])}`) };
   console.log(`đổi do luật giá trị chính, ${f}: ${idx.length} model; giá trị mất: ${JSON.stringify(lost)}`);
+}
+// Nạp khí: trang đọc chữ nguồn (bản chuẩn không tải nạp khí lên trang); đối chiếu với trường `aspiration` của bản chuẩn (giá trị
+// nhiều NCC nhất, ô cắt cụt đã ghép dòng sau): cùng giá trị / trang Khác mà bản chuẩn có số / trang có mà bản chuẩn không / khác nhau.
+if (std.size) {
+  const cmp = { same: 0, pageOther: 0, pageOnly: 0, stdOnly: 0, differ: 0, neither: 0 }, ex = [];
+  built.engines.forEach((e, i) => {
+    const a = ((std.get(e.key) || {}).aspiration || []).filter((x) => ["natural", "turbo", "turbo_aftercooled"].includes(x.value)), top = Math.max(0, ...a.map((x) => x.suppliers || 0));
+    const sv = [...new Set(a.filter((x) => (x.suppliers || 0) === top).map((x) => x.value))].sort(), pv = [...(page[i].asp || [])].map(String).sort();
+    const pk = pv.filter((x) => x !== "khac");
+    if (!sv.length && !pv.length) cmp.neither++;
+    else if (!sv.length) cmp.pageOnly++;
+    else if (!pv.length) cmp.stdOnly++;
+    else if (pv.join() === sv.join()) cmp.same++;
+    else if (!pk.length) cmp.pageOther++;
+    else { cmp.differ++; if (ex.length < 12) ex.push(`${e.key} trang ${pv} / bản chuẩn ${sv}`); }
+  });
+  console.log(`nạp khí so bản chuẩn: ${JSON.stringify(cmp)}`); for (const x of ex) console.log("  " + x);
 }
 const anyChanged = old.filter((k, i) => ["cyl", "lay", "compr"].some((f) => !same(k[f], mine[i][f]))).length;
 console.log(`đổi do luật giá trị chính, ít nhất một trong ba ô: ${anyChanged} model`);
