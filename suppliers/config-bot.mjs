@@ -45,6 +45,7 @@ import * as ET from "./engine-traits.mjs";
 import { variantFamily } from "./engine-variant.mjs";
 import * as CM from "./ctl-module.mjs";
 import * as CR from "./ctl-req.mjs";
+import * as CMAN from "./ctl-manual.mjs";
 import { readOneSource, oneSourcePick, COND_COLS as ONE_COND_COLS } from "./one-source-rules.mjs";
 import * as SE from "./std-engine.mjs";
 import * as SC from "./std-ctl.mjs";
@@ -4057,11 +4058,12 @@ export function ctlFuncsNamed(hsmtText) {
 export const ctlProofOf = (list, named) => ({ total: named.length, unclear: named.filter((w) => !ctlLineFor(list, [w.en])).map((w) => w.label) });
 // The rows of lowestCtlMd: { names, need, byMake: Map(make → { rows, pick }) } or null (no function named, no datasheet).
 // Mỗi dòng có `fn` (ctlProofOf): cấu hình ghép chọn bộ chứng minh nhiều chức năng HSMT nhất (composeConfigs).
+const manualModsOf = (r) => r?.manualModules?.length || 0;
 export function lowestCtlRows(models, facts, suppliers, hsmtText, kinds) {
   const names = hsmtCommNames(hsmtText);
   if (!names.length || !models.length) return null;
   const need = ctlKindNeed(hsmtText), named = ctlFuncsNamed(hsmtText);
-  const modFacts = CM.moduleFacts(suppliers), byMake = new Map();
+  const modFacts = CM.moduleFacts(suppliers), byMake = new Map(), manIdx = CMAN.manualIndex(suppliers);
   for (const m of models) {
     const all = factsFor(facts, "controller", m), x = CAT.controllersIn(m).find((y) => y.model);
     if (!all.length || !x) continue;
@@ -4078,7 +4080,8 @@ export function lowestCtlRows(models, facts, suppliers, hsmtText, kinds) {
       const kind = CM.kindOf(kinds, sheet) || CM.kindOf(kinds, m);
       if (need === "sync" ? kind !== "sync" : need === "amf" ? kind && kind !== "amf" : false) continue;
       const keys = new Set([CAT.keyOf(m), ...list.map((f) => CAT.keyOf(f.sheetModel || ""))].filter(Boolean));
-      const bp = CM.bestPair(names, list, CM.compatModules(list, keys, modFacts, ctlKeys), modFacts);
+      // Kết luận manual của đúng tờ (comap-manual-ket-luan): có sẵn → đạt; cần mô-đun / không có / cần xác nhận → dòng datasheet không đủ.
+      const bp = CM.bestPair(names, list, CM.compatModules(list, keys, modFacts, ctlKeys), modFacts, CMAN.manualPairOf(manIdx.get(CAT.keyOf(sheet))));
       const make = x.brand || "?", rows = byMake.get(make) || [];
       if (!rows.some((r) => CAT.keyOf(r.model) === CAT.keyOf(sheet))) rows.push({ model: sheet, kind, step: CM.ctlRank(sheet, kind, need), ...bp, fn: ctlProofOf(list, named) });
       byMake.set(make, rows);
@@ -4088,7 +4091,8 @@ export function lowestCtlRows(models, facts, suppliers, hsmtText, kinds) {
   const out = new Map();
   for (const [make, rows] of byMake) {
     const best = Math.max(...rows.map((r) => r.met)), step = (r) => (r.step == null ? Infinity : r.step);
-    out.set(make, { rows, pick: rows.filter((r) => r.met === best).sort((a, b) => step(a) - step(b))[0] });
+    // Bộ có sẵn cổng trên thân trước bộ cần thêm mô-đun theo manual khi các mục khác ngang nhau (comap-mo-dun, Khoa 14/12/2026).
+    out.set(make, { rows, pick: rows.filter((r) => r.met === best).sort((a, b) => step(a) - step(b) || manualModsOf(a) - manualModsOf(b))[0] });
   }
   return { names, need, byMake: out };
 }
@@ -4805,7 +4809,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
   };
   // Bộ điều khiển + mô-đun truyền thông (bdk-mo-dun PR 2, Khoa 20/11/2026; ctl-module.mjs): the modules' facts, and the modules
   // a controller (its facts) may take.
-  const modFacts = CM.moduleFacts(suppliers), ctlOptRows = CM.optionRows(suppliers);
+  const modFacts = CM.moduleFacts(suppliers), ctlOptRows = CM.optionRows(suppliers), manIdx = CMAN.manualIndex(suppliers);
   const compatOf =(model, list) => CM.compatModules(list, new Set([CAT.keyOf(model || ""), ...list.map((f) => CAT.keyOf(f.sheetModel || ""))].filter(Boolean)), modFacts, ctlKeys);
   // Q1 (Khoa 20/11/2026: "Ok cho khuyến nghị"): the other controllers of the same make that the configuration's controller
   // line offers ("Deepsea DSE7320, DSE7420, DSE6120..."), each with a datasheet, scored with its best modules by code on the
@@ -4885,7 +4889,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       // One model once, whichever way it came first (DSE7320 on the line and DSE7320 MKII of the maker's datasheet).
       if (seen.has(`sheet:${CAT.keyOf(model)}`)) return;
       seen.add(`sheet:${CAT.keyOf(model)}`);
-      const bp = CM.bestPair(names, list, compatOf(x.model, list), modFacts);
+      // Kết luận manual của đúng tờ (soát #1695 (b)): phương án khác chấm cùng luật với bộ chính và bộ thấp nhất đủ.
+      const bp = CM.bestPair(names, list, compatOf(x.model, list), modFacts, CMAN.manualPairOf(manIdx.get(CAT.keyOf(model))));
       // ten-bdk-dung-may: a supplier's sentence not for this machine (how.used) is no offer: "có dùng, chưa rõ cho máy này".
       out.push({ model, ...(how.used ? { notOffered: true, usedBy: how.used, label: CO.generalNote(how.used, x.model) } : how.notOffered ? { notOffered: true, label: CM.CTL_ALT_LABEL } : { offeredAs: x.model, ...(how.by ? { offeredBy: how.by } : {}) }), make: x.brand,
         kind: CM.kindOf(ctlKinds, model), step: ctlRankOf(model), ...bp, parts: undefined });
@@ -4908,7 +4913,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       const x = CAT.controllersIn(sm).find((y) => same(y) && CAT.keyOf(y.model) === k.slice(11)) || CAT.controllersIn(sm).find(same);
       if (x) tryAlt(x, { notOffered: true });
     }
-    const mainPair = mainList.length ? CM.bestPair(names, mainList, compatOf(ctlModelOf(c.controller), mainList), modFacts) : null;
+    const mainPair = mainList.length ? CM.bestPair(names, mainList, compatOf(ctlModelOf(c.controller), mainList), modFacts, CMAN.manualPairOf(manIdx.get(main))) : null;
     return { out, mainPair };
   };
   // Q1 + bdk-amf: "Phương án khác đạt tương đương", best 2: those meeting ≥ the main pair − 1 (and ≥ 1), AMF only when the HSMT
@@ -5570,6 +5575,9 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       ctlAlternatives(c, result.requirements || []);
       // A function the controller's manual lists as optional / configuration-dependent: "confirm" with the manual's line (bdk-manual-2).
       CM.ctlOptions(c.checks.filter((y) => y.group && y.part === "controller"), ctlF, ctlOptRows);
+      // Kết luận đọc manual của ĐÚNG model (ctl-manual.mjs, comap-manual-ket-luan): chưa rõ → đạt / không đạt / cần xác nhận; đạt mà manual
+      // ghi cần mô-đun / không có → cần xác nhận (manual trái datasheet). Tên trơn / không đời không có khoá manual.
+      CMAN.manualChecks(c.checks.filter((y) => y.part === "controller" && !isTraitCtlItem(y)), manIdx.get(CAT.keyOf(ctlModelOf(c.controller))), { stash: CM.stash, ctl: c.controller, modFacts });
     } else if (c.controller) { delete c.controller.modules; delete c.controller.alternatives; delete c.controller.altLine; }
     if (groups.size) c.checks = c.checks.flatMap((x) => {
       if (!x.group) return [x];
@@ -5908,8 +5916,9 @@ export function scoreOf(c, reqs = []) {
     // A function the manual lists as optional (ctlOption) still counts as unclear: whether this unit has it is the open point.
     // Số của NCC KHÁC cùng model (stdOther, #1339 "theo NCC khác, cần xác nhận") cũng tính như chưa rõ (Khoa 08/12/2026): nguồn của chính cấu hình chưa ghi.
     for (const p of x.parts?.length ? x.parts.map((q) => ({ ...q, unverified: q.unverified || x.unverified })) : [x]) {
-      // ComAp ghi không đời (ctlGen, comap-tach-doi): "cần xác nhận đời" cũng tính như chưa rõ.
-      if (p.status === "not_met") n[g][0]++; else if ((p.status !== "confirm" || p.ctlOption || p.stdOther || p.ctlGen) && (p.status !== "met" || p.unverified)) n[g][1]++;
+      // ComAp ghi không đời (ctlGen, comap-tach-doi): "cần xác nhận đời" cũng tính như chưa rõ. Manual ghi cần mô-đun / dongle / tuỳ cấu hình
+      // hay trái datasheet (ctlManual.open, comap-manual-ket-luan): cũng như chưa rõ.
+      if (p.status === "not_met") n[g][0]++; else if ((p.status !== "confirm" || p.ctlOption || p.stdOther || p.ctlGen || p.ctlManual?.open) && (p.status !== "met" || p.unverified)) n[g][1]++;
     }
   }
   for (const r of reqs) if (!seen.has(norm(r.item)) && !confirmKindOf(r)) n[groupOf(r)][1] += r.parts?.length || 1;
@@ -7321,7 +7330,7 @@ export function composeConfigs({ rows = [], top = [], RT = { alt: new Map() }, n
     const offerOf = (c) => { for (const exact of [true, false]) for (const id of ids) { const hit = offersOn(id).find((x) => matchOf(x.entry, c, exact)); if (hit) return { c, id, o: hit.entry, row: hit.row, gen: !exact }; } return null; };
     const offerAt = new Map(pool.map((r) => [r, offerOf(r)]));
     const syncRank = (r) => (kindNeed !== "sync" && r.kind === "sync" ? 1 : 0), unc = (r) => r.fn?.unclear.length || 0, offRank = (r) => (offerAt.get(r) ? 0 : 1);
-    const ordered = [...pool].sort((a, b) => famRank(a) - famRank(b) || syncRank(a) - syncRank(b) || unc(a) - unc(b) || offRank(a) - offRank(b) || mkRank(a.make) - mkRank(b.make) || cmpStr(String(a.make || "").toLowerCase(), String(b.make || "").toLowerCase()) || step(a) - step(b) || kindRank(a) - kindRank(b) || isPick(a) - isPick(b) || cmpStr(a.model, b.model));
+    const ordered = [...pool].sort((a, b) => famRank(a) - famRank(b) || syncRank(a) - syncRank(b) || unc(a) - unc(b) || offRank(a) - offRank(b) || mkRank(a.make) - mkRank(b.make) || cmpStr(String(a.make || "").toLowerCase(), String(b.make || "").toLowerCase()) || step(a) - step(b) || manualModsOf(a) - manualModsOf(b) || kindRank(a) - kindRank(b) || isPick(a) - isPick(b) || cmpStr(a.model, b.model));
     let controller = null, ctlBy = null, ctlWhy = "", ctlGap = "", genGap = "";
     // PR 3 (bỏ bản sao "BĐK NCC chào"): (1) bộ NCC có dòng của động cơ này chào CHO MÁY NÀY; (2) còn lại tờ hãng, `composedWhy` ghi NCC
     // nào có dùng bộ đó trong câu không cho máy này (tầng "NCC khác của lượt chào" + `askBy` của PR 3b bỏ: ten-bdk-dung-may, Khoa 13/12/2026).
@@ -9479,7 +9488,7 @@ export function openItemsOf(c, reqs = []) {
     seen.add(norm(x.item));
     if ((x.level || byItem.get(norm(x.item))?.level) === "option") continue;
     const ps = x.parts?.length ? x.parts.map((q) => ({ ...q, unverified: q.unverified || x.unverified })) : [x];
-    const open = ps.filter((p) => p.status !== "not_met" && (p.status !== "confirm" || p.ctlOption || p.stdOther || p.ctlGen) && (p.status !== "met" || p.unverified));
+    const open = ps.filter((p) => p.status !== "not_met" && (p.status !== "confirm" || p.ctlOption || p.stdOther || p.ctlGen || p.ctlManual?.open) && (p.status !== "met" || p.unverified));
     if (!open.length) continue;
     out.push(x.parts?.length && open.length < ps.length ? `${x.item} (${open.map((p) => p.item).join(", ")})` : x.item);
   }
