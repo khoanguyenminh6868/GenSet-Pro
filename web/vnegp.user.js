@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GenBid VNeGP
 // @description  Tải tệp muasamcong trên iPhone, không cần VNeGP Client Agent
-// @version      1.0.0
+// @version      1.0.1
 // @match        https://muasamcong.mof.gov.vn/*
 // @run-at       document-start
 // @inject-into  page
@@ -180,14 +180,11 @@ window.__vnegpList = () => (async () => await (async () => {
   if (/recaptcha|xác minh|captcha/i.test(document.body.innerText.slice(0, 3000)) && !document.querySelector("#view-detail")) return { notifyNo, error: "muasamcong yêu cầu xác minh" };
   // Trang tải dữ liệu sau khi mở: chờ tới khi có khung chi tiết (tối đa 20 giây).
   for (let i = 0; i < 40 && !document.querySelector('a[href="#file-tender-invitation"]'); i++) await sleep(500);
-  // File trong tab "Hồ sơ mời thầu" chỉ có sau khi mở tab đó.
-  if (!document.getElementsByClassName("file-download-all").length) {
-    const tab = document.querySelector('a[href="#file-tender-invitation"]');
-    if (tab) {
-      tab.click();
-      for (let i = 0; i < 20 && !document.getElementsByClassName("file-download-all").length; i++) await sleep(300);
-    }
-  }
+  // Trang chỉ tải danh sách tệp HSMT (lcnt_tbmt_hsmt) khi tab "Hồ sơ mời thầu" được mở: LUÔN mở tab. Đừng dựa vào "đã có nút tải":
+  // tab Thông tin chung cũng có nút (quyết định phê duyệt), thấy nó rồi không mở tab thì thiếu tệp mãi (IB2600617747, 15/12/2026).
+  const tab = document.querySelector('a[href="#file-tender-invitation"]');
+  if (tab && !tab.classList?.contains("active")) tab.click();
+  for (let i = 0; tab && i < 33 && !document.querySelector("#file-tender-invitation .file-download-all"); i++) await sleep(300);
   const read = () => {
     const files = new Map();
     for (const el of document.getElementsByClassName("file-download-all")) {
@@ -231,8 +228,7 @@ window.__vnegpList = () => (async () => await (async () => {
     }
     return files;
   };
-  // Trang nạp tệp nhiều đợt: đọc ngay khi nút tải đầu tiên vừa hiện thì thiếu mà không báo (IB2600617747, 15/12/2026: 1/3 lần đọc ra
-  // 3 tệp, 1,5 giây sau mới đủ 4, sót bản vẽ máy phát). Đọc lại mỗi 1,5 giây tới khi ba lần liền cùng số tệp, tối đa 10 lần.
+  // Mở tab xong danh sách còn về dần. Đọc lại mỗi 1,5 giây tới khi ba lần liền cùng số tệp, tối đa 10 lần.
   let files = read();
   for (let i = 1, same = 1; i < 10 && same < 3; i++) {
     await sleep(1500);
