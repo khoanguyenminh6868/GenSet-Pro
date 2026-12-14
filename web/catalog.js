@@ -9060,6 +9060,14 @@
     // số pha của TỔ MÁY (`phase`) giữ (trường của phần khác, tờ đầu phát không nói về tổ máy). Test `to-hang-n1-n3.test.mjs`.
     { supplierId: "gfe-power", n: 1038, genset: "GFE55BSC", line: "| Phase / Poles | 3-Phase / 4-Pole", act: "dropspec", keys: ["altPhase"], khoa: "Khoa 07/12/2026 (luật tờ hãng; điều phối 08/12/2026, soát #1361 N2)",
       why: "[gfe-power n1038 S1L2-R1] tờ hãng S1L2-R1 (stamford-avk-china n1085; gfe-power n1040 \"Single Phase Efficiency Curves\") là đầu phát MỘT pha, trang tổ máy ghi 3-Phase: bỏ riêng số pha của đầu phát, không ghi số thay" },
+    // koten-ocr-2 mục 2 (Khoa duyệt 14/12/2026 qua điều phối, đã nhìn ảnh trang; test `koten-ocr-2.test.mjs`): lượt OCR cũ (ocr-specs
+    // 2026-11-04) đọc "5" thành "S" ở ba mã tổ máy; tờ in KB30D5 / KB60D5 (50HZ Baudouin, n4005) và KP180D5 (50HZ Perkins, n4014), 3 lượt
+    // OCR mới (pdf-dot-3/ocr) đọc đúng cùng 4 số công suất + mã động cơ. Chữ bảng giữ nguyên như nguồn lưu; chỉ đổi tên tổ máy của bản ghi.
+    ...[[4005, "KB30DS", "KB30D5", "| KB30DS | 24 | 30 | 26 | 33 | 4M06G35/5 | | | | |"],
+      [4005, "KB60DS", "KB60D5", "| KB60DS | 48 | 60 | 53 | 66 | 4M10G70/5 | | 4 | | Electronic |"],
+      [4014, "KP180DS5", "KP180D5", "| KP180DS5 | 144 | 180 | 160 | 200 | 1106A-70TAG3 | 274G | 6 | 7.01 | Mechanical |"]].map(([n, from, to, line]) => ({
+      supplierId: "koten-power", n, genset: from, line, act: "setgenset", from, to: [to], khoa: "Khoa 14/12/2026 (koten-ocr-2 mục 2, qua điều phối)",
+      why: `[koten-power n${n}] mã tổ máy OCR cũ đọc sai "${from}" (S thay 5): ảnh trang và 3 lượt OCR mới in ${to}` })),
   ];
   // dong-nghi-sai (chủ dự án quyết 01/12/2026, báo cáo `dieu-phoi\nghiem-thu\dong-nghi-sai.md` + `.tsv`, Q2 / Q4 / Q6 / Q7 / Q8;
   // test `suppliers/dong-nghi-sai.test.mjs`, báo cáo `sua-dong-nghi-sai.md`): block of its own, applied after ROW_EXCEPTIONS and
@@ -9397,8 +9405,19 @@
     ["DM-120GF", "| DM-120GF | 150 | 120 | WP6D152E200 | 6 | 105/130 | 32.4 | 2300×840×1740 | 1450"],
   ].map(([genset, line]) => ({ supplierId: "deman-power", n: 5001, genset, line, act: "dropmake", via: "tên trang", khoa: "deman-bang-du 14/12/2026 (giữ như bảng cũ, chờ Khoa câu 2)",
     why: `[deman-power n5001 ${genset}] mã Weichai ${line.split("|")[3].trim()} trong mục "Deutz" của catalog: bảng cũ không ghi hãng, bỏ hãng "tên trang" Deutz của dòng, không đoán hãng` }));
+  // keypower-22 việc A (Khoa duyệt 15/12/2026, qua điều phối): trang keypower có TIÊU ĐỀ ghi đúng tên máy mà ô "Model:" trong thân
+  // trang gõ sai. Tên tổ máy của bảng trang lấy theo tiêu đề, NGOẠI LỆ TƯỜNG MINH từng trang (n + ô Model nguyên văn + tiêu đề nguyên
+  // văn); bảng nguồn giữ ô Model gốc. Chỉ khi tiêu đề + công suất tiêu đề + tờ PDF (nếu có) cùng khớp tên mới (quét mọi trang:
+  // nghiem-thu/keypower-22.md nhánh dieu-phoi). suppliers/ocr-sheet-load.mjs dùng chung danh sách này (model trang để so tờ).
+  const KP_TEN_TRANG_KHOA = "Khoa 15/12/2026 (keypower-22: tên trang theo tiêu đề)";
+  const KP_TEN_TRANG_SAI = [
+    [718, "KP-W375P", "KP-W400P", "KP-W400P 50Hz 320kW 400kVA Weichai Engine WP13D405E200 Diesel Generator", "p223: tiêu đề + 320 kW / 400 kVA + tờ PDF (n1817, hai người đọc) ghi KP-W400P; ô Model ghi KP-W375P"],
+    [10006, "KPX-C494P", "KPX-C394P", "KPX-C394P 60Hz 315kW 394kVA cummins engine NTA855-G3 diesel generator", "p524: tiêu đề + 315 kW / 394 kVA + tờ PDF (hai người đọc) ghi KPX-C394P; ô Model ghi KPX-C494P"],
+    [395, "KP-H900P", "KP-H913P", "KP-H913P 50Hz 730kW 912.5kVA Hyundai Engine DP222CC Diesel Generator", "p497: tiêu đề + 730 kW / 912.5 kVA + tờ PDF (hai người đọc) ghi KP-H913P; ô Model ghi KP-H900P. Cấu hình DP222CC, khác trang p500 KP-H913P DP222CCK"],
+    [528, "KPH625P", "KP-H625P", "KP-H625P 50Hz 500kW 625kVA Hyundai Engine DP180LB Diesel Generator", "p492: tiêu đề + 500 kW / 625 kVA + tờ PDF (OCR, chưa vào cổng) ghi KP-H625P; ô Model thiếu gạch nối (KPH625P)"],
+  ].map(([n, from, to, title, why]) => ({ supplierId: "keypower", n, genset: from, line: `Model: ${from}`, pageTitle: title, act: "setgenset", from, to: [to], khoa: KP_TEN_TRANG_KHOA, why: `[keypower n${n}] ${why}: tên theo tiêu đề trang` }));
   function rowExceptions(s, list, note) {
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...CGM_CATALOG_SUA, ...LONGKAI_HEAD_KW, ...DEMAN_BANG_DU, ...CONG_SUAT_GHI_SAI].filter((x) =>x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...CGM_CATALOG_SUA, ...LONGKAI_HEAD_KW, ...DEMAN_BANG_DU, ...CONG_SUAT_GHI_SAI, ...KP_TEN_TRANG_SAI].filter((x) =>x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {
@@ -9406,7 +9425,8 @@
       // Every entry that matches is applied, in list order (gia-tri-sai 24/11/2026: a row may need a second figure dropped,
       // e.g. the LZ1750 rows' weight (19/11) and fuel (24/11)); `drop` ends the row.
       const gset = o.kind === "genset" ? o.model : o.genset;
-      const xs = ex.filter((x) => x.n === o.n && (x.genset ? gset && keyOf(gset) === keyOf(x.genset) : o.kind === "engine" && keyOf(o.model) === keyOf(x.model)) && lines.includes(x.line.trim()));
+      // `pageTitle` (KP_TEN_TRANG_SAI): chỉ khi tiêu đề bảng còn y nguyên văn (nguồn đổi → đọc như cũ).
+      const xs = ex.filter((x) => x.n === o.n && (!x.pageTitle || o.title === x.pageTitle) && (x.genset ? gset && keyOf(gset) === keyOf(x.genset) : o.kind === "engine" && keyOf(o.model) === keyOf(x.model)) && lines.includes(x.line.trim()));
       if (!xs.length) { out.push(o); continue; }
       // `setgenset` may give several records (one per genset name); each later entry applies to every one of them.
       let cur = [o];
@@ -12288,7 +12308,7 @@
 
   // fuelOf(table, url, line?): { fuel, from, why } or null (the rule of the section "Fuel of a table and of its rows").
   const fuelOf = (t, url, line = null) => fuelFrom(fuelSigns(t, url), line);
-  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, HEADER_VOLTS, V_LISTED_SHEETS, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, gensetKeyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, COLUMN_FIRST, V_SECOND_ENGINE, sheetPick, setVoltKey, SHEET_FORMATS, makerAcrossFacts, isPageNo, isSheetNo, KP_OCR_ROWS, kpOcrLine };
+  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, HEADER_VOLTS, V_LISTED_SHEETS, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, gensetKeyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, COLUMN_FIRST, V_SECOND_ENGINE, sheetPick, setVoltKey, SHEET_FORMATS, makerAcrossFacts, isPageNo, isSheetNo, KP_OCR_ROWS, kpOcrLine, KP_TEN_TRANG_SAI: KP_TEN_TRANG_SAI.map(({ n, from, to, pageTitle, khoa, why }) => ({ n, from, to: to[0], title: pageTitle, khoa, why })) };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GenbidCatalog = api;
 })(typeof window !== "undefined" ? window : globalThis);

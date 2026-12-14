@@ -225,6 +225,73 @@
     return out || k;
   }
 
+  // ---------- Số của HÃNG (man-dong-co-3, Khoa duyệt 14/12/2026) ----------
+  // Chi tiết động cơ in đậm SỐ CỦA HÃNG khi có (catEngOwnHtml, tách bằng makerSplit / makerSplitOld của spec-std.js); ô lọc theo đúng
+  // số đó: nhóm nào có số hãng thì khoá của trường đó = MỌI số hãng (chi tiết in đậm hết), bố trí = layOf / layouts của phần hãng;
+  // nhóm không có số hãng, hoặc không tách được (thiếu ids, tách làm mất một chữ đang hiện: chi tiết cũng hiện như cũ) → khoá như cũ.
+  // `makers` = Set id NCC hãng của doc (null / rỗng = chưa biết hoặc không có NCC hãng → không đổi gì).
+  const GK = { cyl: "cyl", compr: "compr", speed: "speed", emission: "emis", gov: "gov", cooling: "cool", start: "start", asp: "asp" };
+  const stdShown = (c) => (c ? [...c.values.flatMap((v) => (v.written ? v.written.map((w) => w.label) : [v.label])), ...(c.layouts || []).map((l) => `bố trí ${l.vi}`)] : []);
+  // Khoá của một nhóm đường cũ từ một tập giá trị catalog (mọi giá trị, không lọc giá trị chính).
+  function oldKeys(key, vals) {
+    const k = {}, put = (f, x) => add((k[f] ||= []), x);
+    if (key === "compr" || key === "speed") for (const v of vals) { const ns = oldNums(key, v); if (ns.length) ns.forEach((n) => put(key, n)); else put(key, OTHER); }
+    else if (key === "cyl") { for (const v of vals) { const ns = oldNums("cyl", v); if (ns.length) ns.forEach((n) => put("cyl", n)); else put("cyl", OTHER); } layOf(vals).forEach((x) => put("lay", x)); }
+    else if (key === "emission") for (const v of vals) emisOf(v).forEach((x) => put("emis", x));
+    else if (key === "gov") for (const v of vals) govOf(v.value).forEach((x) => put("gov", x));
+    else if (key === "cooling") for (const v of vals) coolOf(v.value).forEach((x) => put("cool", x));
+    else if (key === "start") for (const v of vals) startOf(v.value).forEach((x) => put("start", x));
+    else if (key === "asp") aspMain(vals).forEach((x) => put("asp", x));
+    return k;
+  }
+  // Khoá của một nhóm bản chuẩn (kết quả groupOf) lấy MỌI giá trị (`nums` của ô hai tốc độ, `members` khi gộp làm tròn).
+  function stdKeys(key, c) {
+    const k = {}, ns = [];
+    for (const v of c.values || []) { if (Number.isFinite(v.n)) add(ns, v.n); for (const x of v.nums || []) if (Number.isFinite(x)) add(ns, x); for (const m of v.members || []) if (Number.isFinite(m.n)) add(ns, m.n); }
+    if (ns.length) k[key] = ns.sort((a, b) => a - b);
+    if (key === "cyl") { const ls = []; for (const l of c.layouts || []) if (LAY[l.value]) add(ls, LAY[l.value]); if (ls.length) k.lay = ls; }
+    return k;
+  }
+  // → khoá đã thay theo số hãng (object mới) hoặc `k` nguyên vẹn. `groups` = catGroups(e) (nhóm bản chuẩn có std / sname / fields).
+  // `more` = { keys: Set khoá danh mục có số hãng (`makerKeys`), sheet: { trường: [{ value, unit, ids }] } } của lượt ?makers=1:
+  // nhóm đường cũ mà giá trị catalog không có NCC hãng nhưng tờ hãng có ghi (dòng "tờ của hãng có ghi" — chi tiết nay hiện số của
+  // tờ) → khoá theo chữ của tờ (cùng bộ đọc govOf / coolOf / startOf / aspOf). Khí thải không có ở `sheet`: giữ như cũ.
+  const SHEET_FIELD = { gov: "governor", cooling: "cooling", start: "starting", asp: "aspiration" };
+  function withMakers(k, groups, makers, more = null) {
+    const S = root.GenbidSpecStd;
+    if (!S || !makers || !makers.size) return k;
+    let out = null;
+    for (const g of groups || []) {
+      if (!g || !GK[g.key] || g.scope === "genset") continue;
+      let mk = null;
+      if (!g.std) {
+        const sp = S.makerSplitOld(g.values, makers);
+        if (sp.mk.length) mk = oldKeys(g.key, sp.mk);
+        else if (SHEET_FIELD[g.key] && more && more.keys && more.keys.has(g.key) && more.sheet) {
+          const vals = (more.sheet[SHEET_FIELD[g.key]] || []).map((it) => ({ value: `${it.value}${it.unit ? ` ${it.unit}` : ""}`, label: "", suppliers: (it.ids || []).filter((id) => makers.has(id)) })).filter((v) => v.suppliers.length);
+          if (vals.length) mk = oldKeys(g.key, vals);
+        }
+      } else {
+        const def = S.GROUPS[g.sname], sp = def && S.makerSplit(g.fields, def.fields, makers);
+        if (!sp || !Object.keys(sp.mk).length) continue;
+        const mg = S.groupOf(g.sname, sp.mk, String, null, { part: true }), ng = Object.keys(sp.ncc).length ? S.groupOf(g.sname, sp.ncc, String, g.unread, { part: true }) : null;
+        // Cùng chốt của chi tiết (catEngSplit): tách làm mất một chữ đang hiện thì chi tiết hiện như cũ → khoá như cũ. So bằng nhãn số
+        // String (không theo dấu phẩy của trang): cùng một tập số nên kết quả như nhau.
+        const before = stdShown(S.groupOf(g.sname, g.fields, String, g.unread)), after = new Set([...stdShown(mg), ...stdShown(ng)]);
+        if (!mg || !before.every((t) => after.has(t))) continue;
+        mk = stdKeys(g.key, mg);
+      }
+      if (!mk) continue;
+      const f = GK[g.key];
+      out ||= { ...k };
+      if ((mk[f] || []).length) out[f] = mk[f]; else delete out[f];
+      // Bố trí là một thông số riêng (soát #1668): hãng không ghi bố trí thì bố trí giữ như cũ (không có số hãng → như cũ).
+      if (g.key === "cyl" && (mk.lay || []).length) out.lay = mk.lay;
+    }
+    if (out) for (const f of ["compr", "cyl", "speed"]) if (out[f]) out[f] = [...out[f]].sort((a, b) => (a === OTHER) - (b === OTHER) || a - b);
+    return out || k;
+  }
+
   // ---------- Lọc ----------
   // f: { comprFrom, comprTo, comprNone (true = "Chưa ghi"), cyl, lay, emis, gov, cool, start, speed, asp } ("" = không lọc; "none" =
   // chưa ghi; số / id khác = có giá trị đó). Một model nhiều nguồn ghi khác nhau: khớp khi BẤT KỲ giá trị nào khớp.
@@ -300,5 +367,5 @@
     return String(id);
   }
 
-  root.GenbidLocDongCo = { FIELDS, SEL, OTHER, NONE, govOf, coolOf, startOf, aspOf, emisOf, emisLabel, keysOf, withStd, matches, on, facets, labelOf, numIn };
+  root.GenbidLocDongCo = { FIELDS, SEL, OTHER, NONE, govOf, coolOf, startOf, aspOf, emisOf, emisLabel, keysOf, withStd, withMakers, matches, on, facets, labelOf, numIn };
 })(typeof window !== "undefined" ? window : globalThis);

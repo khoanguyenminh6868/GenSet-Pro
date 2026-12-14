@@ -476,10 +476,13 @@
       head = v.rating ? RATING[v.rating] || v.rating : ""; delete cond.rating;
       text = `${range2(fig)}${unit}`;
       if (v.rpm != null && cond.rpm == null) notes.push(`${num(v.rpm)} v/p`);
+      // Tờ hãng ghi tần số / gross-net của công suất (so-hang-con-thieu, cond.hz / cond.output): chữ như màn Thông số động cơ.
+      if (cond.hz != null) { notes.push(`${num(cond.hz)} Hz`); delete cond.hz; }
+      if (cond.output === "gross" || cond.output === "net") { notes.push(`công suất ${cond.output}`); delete cond.output; }
       if (v.figure != null && v.kwm == null) notes.push("nguồn không ghi kW hay HP");
     } else if (fid === "power_hp" && v && typeof v === "object") {
       head = v.rating ? RATING[v.rating] || v.rating : ""; delete cond.rating;
-      text = `${range2(v.hp)} HP`;
+      text = `${range2(v.hp)} ${/^bhp$/i.test(String(it.unit || "")) ? "bhp" : "HP"}`; // "bhp" như nguồn ghi (so-hang-con-thieu)
       if (v.rpm != null && cond.rpm == null) notes.push(`${num(v.rpm)} v/p`);
     } else if (fid === "ratings" && v && typeof v === "object") {
       head = [v.voltage != null ? `${num(v.voltage)} V` : "", v.hz != null ? `${num(v.hz)} Hz` : "", v.phases != null ? `${num(v.phases)} pha` : ""].filter(Boolean).join(" · ");
@@ -569,6 +572,79 @@
   }
   const extra = { SHEET_LIMIT, sheetOf, sheetLines, sheetHtml, findRow };
 
+  // ---------- man-dong-co-3 (Khoa duyệt 14/12/2026): phần động cơ của chi tiết Tổ máy tách số của hãng / số NCC ----------
+  // CÙNG cách với mục "Thông số động cơ" của Danh mục (catEngOwnHtml): "chính hãng" = cờ `maker` của mục + id NCC hãng của doc
+  // (`makers`, lượt ?makers=1 của bản chuẩn); tách bằng GenbidSpecStd.makerSplit (hàm có sẵn, không luật thứ hai). Mỗi trường: số hãng
+  // in đậm + "(số của hãng <tên>)"; không có thì "Không có thông tin chính thức từ hãng"; MỌI số NCC (cả trùng số hãng) + giá trị một
+  // nguồn trong khối gập sẵn "Số liệu từ Nhà Cung Cấp: N giá trị · M NCC". Cả doc không có số hãng → một câu + MỘT khối gập.
+  // Trường định danh (hãng, model, nước thương hiệu, nơi sản xuất) không phải số NCC ghi cho thông số: hiện như cũ, không tách.
+  // makers = null (lượt makers chưa tải / lỗi / rỗng, mục có cờ thiếu `ids` = kho trên máy cũ): KHÔNG tách, hiện như partHtml + câu
+  // "Chưa tách được…" (chốt soát #1704: không nói "không có thông tin chính thức" khi chưa biết NCC hãng).
+  const MK_NONE = "Không có thông tin chính thức từ hãng";
+  const MK_NOSPLIT = "Chưa tách được số của hãng khỏi số nhà cung cấp (bản chuẩn chưa dùng được ở đây): dưới đây là mọi số nguồn ghi.";
+  const ID_FIELDS = new Set(["brand", "model", "brand_country", "made_in"]);
+  const nccFold = (sum, body) => `<details class="ctlfold nccfold"><summary><span class="chev" aria-hidden="true">▸</span>Số liệu từ Nhà Cung Cấp: ${esc(sum)}</summary><div class="ctlfoldb">${body}</div></details>`;
+  const nccSum = (n, ids, one) => [`${n} giá trị`, ids ? `${ids} NCC` : "", one ? `${one} giá trị một nguồn internet` : ""].filter(Boolean).join(" · ");
+  const valHtml = (x, cls = "") => `<div class="tmval${cls}">${x.head ? `${esc(x.head)}: ` : ""}<b>${esc(x.text)}</b>${x.notes.length ? ` <span class="muted small">(${esc(x.notes.join("; "))})</span>` : ""}</div>`;
+  // → { mk: [mục], ncc: [mục] } theo từng trường, hoặc null (không tách được).
+  function partSplit(doc, makers) {
+    const S = root.GenbidSpecStd, fields = doc?.fields || {};
+    if (!S || !makers || !makers.size) return null;
+    const names = PART_FIELDS.engine.map((f) => f.id).filter((id) => !ID_FIELDS.has(id));
+    return S.makerSplit(fields, names, makers);
+  }
+  // Khoá danh mục (catalog.js) của từng trường động cơ: BẢN SAO `key` của spec-fields.json parts.engine + MAKER_KEY_EXTRA của
+  // spec-standard.mjs (power_hp → engPower, cyl_layout → cyl), tức đúng cách bản chuẩn ghi `makerKeys` (test so).
+  const ENGINE_CAT_KEY = { power_kwm: "engPower", power_hp: "engPower", cylinders: "cyl", cyl_layout: "cyl", bore_stroke: "bore", displacement: "disp", compression: "compr", engine_type: "engType", aspiration: "asp", charge_cooling: "aircool", governor: "gov", fuel_system: "fuelsys", cooling: "cooling", starting: "start", electrical_vdc: "elecv", coolant_capacity: "coolant", oil_capacity: "oil", speed: "speed", emission: "emission", exhaust_temp: "exhTemp", exhaust_flow: "exhFlow", exhaust_back_pressure: "backPress", intake_air_flow: "intakeAir", cooling_air_flow: "coolAir", starter_power: "starterKw", charging_current: "chargeA", ambient: "engAmbient" };
+  // Số của TỜ HÃNG cho một nhóm danh mục (catKey) của Danh mục mà màn chưa hiện được (dòng "Tờ của hãng có ghi mục này…", man-dong-co-3):
+  // mục có cờ của các trường cùng khoá, tách bằng makerSplit, chữ như partItem. → [{ html }] (mỗi số một dòng in đậm) | null (không tách được).
+  function partSheetVals(doc, catKey, makers, env = {}) {
+    const S = root.GenbidSpecStd, ids = Object.keys(ENGINE_CAT_KEY).filter((f) => ENGINE_CAT_KEY[f] === catKey);
+    if (!S || !makers || !makers.size || !ids.length) return null;
+    const sp = S.makerSplit(doc?.fields || {}, ids, makers);
+    if (!sp) return null;
+    const name = env.makerName || ((xs) => xs.join(", "));
+    return ids.flatMap((f) => (sp.mk[f] || []).filter((it) => it && typeof it === "object").map((it) => {
+      const { suppliers, ...rest } = it, x = partItem("engine", f, rest, env), vi = PART_FIELDS.engine.find((y) => y.id === f)?.vi;
+      x.notes = [`số của hãng ${name(it.ids || [])}`, ...(ids.length > 1 && vi ? [vi] : []), ...x.notes];
+      return { label: `${x.head ? `${x.head}: ` : ""}${x.text}`, note: x.notes.join("; ") };
+    }));
+  }
+  function partEngineHtml(doc, makers, env = {}) {
+    const sp = makers ? partSplit(doc, makers) : null;
+    if (!sp) return `<div class="muted small tmmknosplit">${esc(MK_NOSPLIT)}</div>` + partHtml("engine", doc, env);
+    const fields = doc?.fields || {}, none = [], name = env.makerName || ((ids) => ids.join(", "));
+    const items = (o, id) => (o[id] || []).filter((it) => it && typeof it === "object");
+    const anyMk = PART_FIELDS.engine.some((f) => items(sp.mk, f.id).length);
+    const idRows = [], rows = [];
+    let nAll = 0, oneAll = 0;
+    const idsAll = new Set();
+    for (const f of PART_FIELDS.engine) {
+      if (ID_FIELDS.has(f.id)) {
+        const xs = (fields[f.id] || []).map((it) => partItem("engine", f.id, it, env));
+        if (!xs.length) none.push(emptyRow(f.id, f.vi, "data-tmp")); else idRows.push(`<dt data-tmp="${f.id}">${esc(f.vi)}</dt><dd data-tmp="${f.id}">${xs.map((x) => valHtml(x)).join("")}</dd>`);
+        continue;
+      }
+      const mk = items(sp.mk, f.id), ncc = items(sp.ncc, f.id);
+      if (!mk.length && !ncc.length) { none.push(emptyRow(f.id, f.vi, "data-tmp")); continue; }
+      // Mục hãng: số NCC của mục là số NCC HÃNG, không in "N NCC ghi" (thay bằng "số của hãng <tên>").
+      const own = mk.map((it) => { const { suppliers, ...rest } = it, x = partItem("engine", f.id, rest, env); x.notes = [`số của hãng ${name(it.ids || [])}`, ...x.notes]; return valHtml(x, " mkval"); }).join("");
+      const ids = new Set(ncc.filter((it) => it.origin !== "one-source").flatMap((it) => it.ids || [])), one = ncc.filter((it) => it.origin === "one-source").length;
+      const body = ncc.map((it) => valHtml(partItem("engine", f.id, it, env))).join("");
+      nAll += ncc.length; oneAll += one; ids.forEach((x) => idsAll.add(x));
+      rows.push({ f, own, body, n: ncc.length, ids: ids.size, one });
+    }
+    const n = PART_FIELDS.engine.filter((f) => (fields[f.id] || []).length).length;
+    const count = `<div class="small muted tmcount">${n} / ${PART_FIELDS.engine.length} trường có giá trị.</div>`;
+    const dl = (html) => (html ? `<dl class="kv kvd tmkv tmpart" data-tmpart="engine">${html}</dl>` : "");
+    const head = (f) => `<dt data-tmp="${f.id}">${esc(f.vi)}</dt>`;
+    if (!anyMk) {
+      const fold = rows.length ? nccFold(`${rows.length} thông số · ${nccSum(nAll, idsAll.size, oneAll)}`, dl(rows.map((r) => head(r.f) + `<dd data-tmp="${r.f.id}">${r.body}</dd>`).join(""))) : "";
+      return count + dl(idRows.join("")) + `<div class="note mkno">${esc(MK_NONE)} cho động cơ này: mọi số dưới đây do nhà cung cấp ghi.</div>` + fold + emptyFold(none);
+    }
+    return count + dl(idRows.join("") + rows.map((r) => head(r.f) + `<dd data-tmp="${r.f.id}">${r.own || `<div class="muted small mkno">${esc(MK_NONE)}</div>`}${r.n ? nccFold(nccSum(r.n, r.ids, r.one), r.body) : ""}</dd>`).join("")) + emptyFold(none);
+  }
+
   // Số giá trị bản chuẩn mà chi tiết vẽ (mỗi mục một dòng): suppliers/tab-to-may-so.mjs so với số mục của doc trên mọi model.
   const shownCount = (std) => FIELDS.reduce((a, f) => a + itemsOf(f.id, std?.fields?.[f.id]).length, 0);
 
@@ -578,4 +654,5 @@
   Object.assign(api, extra); // ba-viec-man-hinh: dòng riêng, không sửa dòng `api` (nhánh khác cũng sửa dòng đó)
   Object.assign(api, { lister }); // tang-toc-to-may: dòng riêng như trên
   Object.assign(api, { ctlOf, ctlCands, ctlPick }); // to-may-bdk: dòng riêng như trên
+  Object.assign(api, { MK_NONE, MK_NOSPLIT, ENGINE_CAT_KEY, partSplit, partEngineHtml, partSheetVals }); // man-dong-co-3: dòng riêng như trên
 })(typeof window !== "undefined" ? window : globalThis);
