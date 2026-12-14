@@ -5380,9 +5380,10 @@ function renderCatList() {
     ${raw(list.length > shown.length ? h`<button class="btn" id="catMore">Xem thêm (${list.length - shown.length} model)</button>` : "")}`
     : h`<div class="note">Không có model nào khớp bộ lọc.${raw(Number(catView.power) > 0 ? " Lọc công suất: tổ máy có công suất từ mức cần đến cao hơn 35%, cùng đơn vị (không quy đổi kW ↔ kVA)." : "")}</div>`);
 }
-// Giá trị đường cũ (catalog) của một nhóm: chữ đậm + cột, số NCC, số dòng; tối đa 8 giá trị.
-const catOldValuesHtml = (g, values) => values.slice(0, 8).map((v) => h`<div><b>${catSpecText(v, g.key)}</b> <span class="muted small">(cột "${v.label}" · ${v.suppliers.length} nhà cung cấp${v.rows != null ? `, ${v.rows} dòng` : ""})</span></div>`).join("")
-  + (values.length > 8 ? h`<div class="muted small">… và ${values.length - 8} giá trị khác (xem các dòng bảng bên dưới)</div>` : "");
+// Giá trị đường cũ (catalog) của một nhóm: chữ đậm + cột, số NCC, số dòng; tối đa 8 giá trị, `all` = mọi giá trị (khối gập "Số liệu
+// từ Nhà Cung Cấp" của Thông số động cơ: điều phối 14/12/2026 "hiện đủ mọi giá trị, không cắt ở 8").
+const catOldValuesHtml = (g, values, all = false) => (all ? values : values.slice(0, 8)).map((v) => h`<div><b>${catSpecText(v, g.key)}</b> <span class="muted small">(cột "${v.label}" · ${v.suppliers.length} nhà cung cấp${v.rows != null ? `, ${v.rows} dòng` : ""})</span></div>`).join("")
+  + (!all && values.length > 8 ? h`<div class="muted small">… và ${values.length - 8} giá trị khác (xem các dòng bảng bên dưới)</div>` : "");
 const catGroupRowHtml = (g) => (g.std ? h`<dt class="${g.std.rows || g.std.sections ? "rt" : ""}">${g.vi}${raw(catStdTag())}</dt><dd class="${g.std.rows || g.std.sections ? "rt" : ""}">${raw(catStdGroupHtml(g))}</dd>`
   : h`<dt>${g.vi}</dt><dd>${raw(catOldValuesHtml(g, g.values))}</dd>`);
 // ---- Thông số động cơ: số của hãng ↔ số nhà cung cấp (man-dong-co-chinh-hang, Khoa 14/12/2026) ----
@@ -5411,7 +5412,7 @@ function catEngSplit(g, mk) {
   if (!g.std) {
     const sp = S.makerSplitOld(g.values, mk), ids = new Set(sp.ncc.flatMap((v) => v.suppliers));
     return { mk: sp.mk.map((v) => ({ label: catSpecText(v, g.key), note: `cột "${v.label}"` })), maker: catMkName(sp.mk.flatMap((v) => v.suppliers)),
-      nccHtml: catOldValuesHtml(g, sp.ncc.map((v) => (v.suppliers.length === g.values.find((x) => x.value === v.value)?.suppliers.length ? v : { ...v, rows: null }))), n: sp.ncc.length, ids, one: 0 };
+      nccHtml: catOldValuesHtml(g, sp.ncc.map((v) => (v.suppliers.length === g.values.find((x) => x.value === v.value)?.suppliers.length ? v : { ...v, rows: null })), true), n: sp.ncc.length, ids, one: 0 };
   }
   const def = S.GROUPS[g.sname], sp = def && S.makerSplit(g.fields, def.fields, mk);
   if (!sp) return null;
