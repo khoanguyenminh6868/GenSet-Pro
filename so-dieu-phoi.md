@@ -33,11 +33,15 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 **Khoa đã duyệt 14/12 tối, đang làm:**
 - 6 câu nhỏ + 5 dòng công suất + 5 trang depco → session_011tAj4N7C8ppiYSYjMYfS2p (PR A #1692, PR B chưa có), trang-thai/sua-nho-1412-b.md
 - #1685 chia chỗ: đang soát session_011tAj4NQQjLzUs6Ub9ZxgMC → ĐẠT thì merge, RỒI mở PR riêng cho dòng cùng NCC + cùng model chờ
-- agy lô 5 chạy từ 14/12 20:49; Perkins 127 + FAWDE 75 để riêng (nghiem-thu/agy-lo5-perkins-fawde-de-rieng.tsv), so với nghiem-thu/datasheet-perkins-fawde.tsv rồi mới chạy lại phần thiếu
+- agy lô 5 chạy từ 14/12 20:49 (một lô một lúc: script giết mọi agy khi quá giờ). XONG lô 5 → chạy LÔ 6 `genbid-work\agy\datasheet-lo6` (191 dòng: 13 động cơ Cummins / Weichai cần điều tốc, 103 Perkins, 75 FAWDE) bằng cùng lệnh Invoke-AgyRetry.ps1
 - Kiểm + nạp tờ agy còn lại: phiên trên máy local_d71be0bf-3b27-4e26-bc8c-23ddaf45733c, trang-thai/agy-nap-con-lai.md
 - lees Mitsubishi 9 máy bù công suất từ leaflet: PR riêng, chưa giao (sau #1680, #1688)
-- ComAp PR 2 (nạp kết luận manual): phiên mới, chưa giao, bàn giao ở cuối nghiem-thu/comap-nap-manual.md
-- Chưa giao: nạp 87 tờ Perkins (genbid-work\datasheet-hang\dong-co\perkins-com); catalogue genmac / saonon / tide / senci / bobig
+- ComAp PR 2: session_011tAj4P5VDFenu3N1PYkAa1 (trang-thai/comap-pr2.md)
+- Điều tốc áp luật: session_011tAj4QF1zPsH2MLKJdkwNN (trang-thai/dieu-toc-doc-dung.md); G1 / G2 chờ Khoa
+- Ghép đầu phát theo từng dòng + quy đổi kW: …QQitM, PR sau #1690 (ghep-dau-phat-2)
+- koten OCR 2: …ScJxJ, sau #1686 (koten-ocr-2)
+- Nạp 87 tờ Perkins: phiên trên máy local_09edfc80-d7bf-42c9-b66d-789e9f44c327 (trang-thai/perkins-87.md)
+- Chưa giao: catalogue genmac / saonon / tide / senci / bobig
 
 **Bẫy vừa gặp:** điều phối đề xuất "trừ điểm chưa rõ để máy trượt một mục lên trên" mà quên luật Khoa 13/12 (cấu hình KHÔNG ĐẠT bị bỏ khỏi danh sách, `dropNotMet`): máy đó lên đầu ứng viên rồi bị bỏ, danh sách còn tệ hơn.
 
