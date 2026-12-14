@@ -19,8 +19,8 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 | PR | Việc | Phiên | Bước kế |
 |---|---|---|---|
 | lees a5 | 14 tờ công suất | …PECbd | #1688 đã merge, đã nhắn làm a5 (trang-thai/lees-a5.md) |
-| #1697 | ghép đầu phát theo dòng | …QQitM (xong) | đang soát session_011tAj4QUGxLhjLiAS5ivMb4 |
-| #1698 | điều tốc | session mới (dieu-toc-52) | G1 / G2 ĐÃ XONG ở 41ffdfe3; điều tra 38 mã ghi cả hai loại → soát |
+| #1697 | ghép đầu phát theo dòng | …QQitM | soát b27a97a0 KHÔNG ĐẠT (AI tự đặt đầu phát không kiểm kVA): đã trả sửa + 4 điểm nhỏ → soát lại phần sửa |
+| #1698 | điều tốc | session_011tAj4PzMgH9SX7EtMbDbzB | c1d64555; C1 (2806C), C3 (luật theo dòng chào), C4 (tìm tờ hãng) chờ Khoa; C2 WP4.1D66E200 điều phối duyệt |
 | #1696 | 87 tờ Perkins | local_09edfc80 | CI đỏ freq-maker-one, đã nhắn sửa → soát |
 | #1686 | OCR koten 35 dòng | tác giả đã đóng (context 64 %) | 840f96eb, đang soát session_011tAj4RRSKpWZq68QfRo4Eb; xung đột suppliers/CLAUDE.md phải gộp tay trước khi merge; rồi PHIÊN MỚI làm koten-ocr-2 (nghiem-thu/koten-ocr-2-ban-giao.md) |
 | #1666 / #1667 | web đợt 6, 28 NCC | …N1FwZ | soát KHÔNG ĐẠT, đã trả tác giả bỏ nhóm A–G + đo lại; Khoa duyệt bỏ 22 ô (đã nhắn); merge #1666 trước rồi ĐỔI BASE #1667 sang main |

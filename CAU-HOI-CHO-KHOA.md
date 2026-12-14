@@ -2,20 +2,10 @@
 
 Tệp do `cong-cu/cau-hoi.mjs` gộp từ `cau-hoi/*.md`, đừng sửa tay.
 
-## Chưa hỏi Khoa (38)
-- cau-cu-1312 · C5 | không chặn | westinpower-tan-so.md câu 1–2: hai điện áp cùng đầu phát chung một chỗ, hay giữ dòng 127/220 V dù HSMT dùng 380/220 V | xem báo cáo
-- cau-cu-1312 · C6 | không chặn | soat-1663-1665.md câu 3: đổi tiêu đề 17 bảng thay thế | xem báo cáo
-- cau-cu-1312 · C7 | không chặn | soat-1641.md (a): winco n1003 Vanguard 3564 xăng; Honda GC160 để trống nhiên liệu | xem báo cáo
-- cau-cu-1312 · C8 | không chặn | soat-1609-lan-2.md / winco-sua.md: bỏ ô nén n1021 / n1027 / n1028 | xem báo cáo
-- cau-cu-1312 · C9 | không chặn | hoan-tat-3-pr.md (c)(d): fg-wilson tên đôi "P1250-1M / P1250-1"; wintpower n103 8 tờ lệch bảng cũ | xem báo cáo
-- cau-cu-1312 · C10 | không chặn | powerco.md: PCS13P ↔ PCS12P; 1103A-33TG2 "4 In line" | xem báo cáo
-- cau-cu-1312 · C11 | không chặn | pdf-cgm-italia.md câu 3–4: 2500CU "QKS60G23"; 900B / 1000B khác web | xem báo cáo
-- cau-cu-1312 · C12 | không chặn | pdf-dot-4b.md câu 2–4, pdf-dot-2.md câu 1–4, pdf-edge.md câu 1–5, pdf-dot-4.md câu 1, 3 | xem báo cáo
-- cau-cu-1312 · C13 | không chặn | chua-ro-ba-ca.md: 609805 nhận hãng đầu phát từ mã (UC274F = Stamford); 595853 BĐK ghi ở gaps | xem báo cáo
-- cau-cu-1312 · C14 | không chặn | hsmt-cau-4-9.md, soat-1569-1580.md, xuat-xu-theo-ve.md: IB2500287209, IB2300062472, IB2300249535 | xem báo cáo
-- cau-cu-1312 · C15 | không chặn | longkai-doc-lai.md câu 2–4, no-nho-bo-doc.md câu 1–5 | xem báo cáo
-- cau-cu-1312 · C16 | không chặn | to-may-tai-san.md câu 2–3: "DSE7320 / EMCP4.4"; RUIFEN6120 / FG100 | xem báo cáo
-- cau-cu-1312 · C17 | không chặn | web-dot-5-tiep.md, cao-lai-15-ncc-2.md (2), keypower-voltgent.md (2) | xem báo cáo
+## Chưa hỏi Khoa (0)
+- (không có)
+
+## Đã hỏi, chờ Khoa đáp (20)
 - cau-cu-loc · C1 | không chặn | Tờ uleengen chỉ ghi đầu phát là "Stamford technology … 274K" (cũng 184G, 274C): có tạo bản ghi đầu phát "274K" không hãng không? Hiện main đang tạo (đã bỏ hãng Stamford): điểm khoảng 168 / 96 / 111 dòng của NCC khác cùng mã 274K / 184G / 274C tăng +12 / +12 / +6 vì mượn số tờ này; không tạo thì mất phần cộng đó, nhưng khỏi gán số cho mã khung trơn mà nhiều xưởng dùng | đề xuất: không tạo (sửa nhỏ `uleenGF`, đo lại top 30)
 - cau-cu-loc · C2 | không chặn | Gói IB2300249535 ghi "hãng G7, máy do hãng G7 sản xuất, lắp ráp tại nước G7 hoặc ngoài G7": coi là THƯƠNG HIỆU G7 (lắp ở đâu cũng được) hay NƠI SẢN XUẤT G7? Nay code đọc "nơi sản xuất" nên bobig D905 lắp ngoài G7 bị loại khỏi top 30, aj-power 403D11G đứng hạng 1; đọc "thương hiệu" thì D905 quay lại. Cùng vấn đề ở IB2500287209 (cho chọn một trong 4 tổ hợp mà code vẫn bắt động cơ G7): nên bỏ lọc cho câu dạng "chọn một" không | đề xuất: IB2300249535 đọc là thương hiệu; IB2500287209 bỏ lọc động cơ G7 cho câu chọn; làm PR riêng, đo top 30
 - cau-cu-loc · C3 | không chặn | Máy westinpower có hai bản điện áp (vd TP1100TS đầu phát S6L1D-D41: tờ 127/220 V dòng 2887 A, tờ 220/380 V dòng 1641 A; ngoài ra TP220TS, TSO165ZS) bị gộp làm MỘT chỗ ở bước chọn và MỘT mục ở tab Tổ máy (hiện cả hai số kèm nguồn). Bằng điểm thì giữ dòng 127/220 V dù HSMT Việt Nam thường dùng 380/220 V. Có làm PR riêng để chấm theo điện áp HSMT / tách chỗ theo tần số + điện áp không? Không làm thì thỉnh thoảng hiện tờ lệch điện áp (tiêu đề đã ghi điện áp); top 30 không đổi (1.129/1.129 lượt) | đề xuất: làm PR riêng chấm theo điện áp HSMT; tab Tổ máy giữ một mục như nay
@@ -34,20 +24,8 @@ Tệp do `cong-cu/cau-hoi.mjs` gộp từ `cau-hoi/*.md`, đừng sửa tay.
 - cau-cu-loc · C16 | không chặn | Gói IB2300062472: HSMT ghi dòng "Hãng sản xuất:" của động cơ cách dòng G7 tới 3 dòng nên code chưa đọc, nay gói không lọc gì nên máy Trung Quốc lọt vào danh sách. Cho nới cửa sổ nhãn lên 3 dòng không? Nới thì phải đo lại trên 1.552 chữ HSMT vì có thể kéo nhầm dòng bộ phận khác | đề xuất: làm riêng, đo trước khi merge, ưu tiên thấp (1 gói)
 - cau-cu-loc · C17 | không chặn | Hai gói điều phối đã tự giữ theo đề xuất mà chưa hỏi Khoa: 609805 (HSMT đòi đầu phát "Leroy Somer - Pháp", NCC chỉ ghi mã UC274F, BW-274E; hiện giữ "chưa rõ" cho 2 cấu hình APC-120, BC165, nếu suy hãng từ mã thành Stamford / Bobig thì có thể về 0 cấu hình) và 595853 (cấu hình duy nhất Cummins DPK-DC-550 chưa có BĐK, DSE7320 MKII chỉ ghi ở `gaps` nên bị bỏ, gói về 0 cho tới khi chạy lại Gợi ý). Đồng ý giữ như vậy không? | đề xuất: giữ như nay (không suy hãng từ mã; BĐK ở `gaps` không tính)
 - dieu-toc-52 · C1 | chặn: #1698 (phần 2806C) | 2806C-E18TAG1A: tờ Perkins perkins[1020] (bản PR #1696) không có chữ "governor", chỉ ghi "Mechanically operated unit fuel injectors with electronic control" và "Engine ECM, engine mounted ü" (tiêu chuẩn); có coi đây là tờ hãng ghi điều tốc điện tử (như câu MEUI của 2206A / 2506A anh đã duyệt) để xếp mã này theo tờ hãng (HSMT điện tử +40, cơ khí −300; dòng NCC ghi ngược tờ cần xác nhận) không? | Đồng ý, áp sau khi #1696 merge.
-- dieu-toc-52 · C2 | không chặn | WP4.1D66E200: trang hãng weichai-power[115] (en.weichaipower.com) ghi "WP4.1D66E200 | 4 | 105×118 | Electronic Governor" nhưng bảng cột dọc chưa đọc thành ô tờ hãng; thêm câu tường minh này vào danh sách tờ hãng (G2) để mã này theo tờ (điện tử) thay vì "NCC ghi cả hai"? | Đồng ý (một mục tường minh, kèm test nguyên văn).
 - dieu-toc-52 · C3 | không chặn | Luật "dòng chào tự ghi rõ một loại thì dùng loại của chính dòng; dòng hai chữ / không ghi / ngược tờ hãng mới cần xác nhận" (đo thử: 31 / 38 mã, 332 dòng giải được; top 30 đổi 46 gói, 22 dòng −300): áp không, và áp cho mọi NCC hay chỉ NCC không tự mâu thuẫn? | Áp, nhưng CHỈ cho NCC ghi một loại ở mọi trang của mã (bỏ 26 cặp NCC mỗi trang một loại, chưa biết bán hai bản hay chép nhầm); acepow-fuan n104 (hai dòng mỗi dòng một loại) được áp.
 - dieu-toc-52 · C4 | không chặn | Mạng môi trường cloud chặn mọi host hãng (perkins.com, scene7.com, cummins.com, mart.cummins.com, weichaipower.com, fawde.com, ytocorp.com, sdeciepower.com, deutz.com, dbg.co.th) nên không đọc được tờ nguyên văn cho 37 mã; mở các host này cho một phiên tìm tờ không? | Mở cho một phiên, đọc trước 4 dấu vết: 4BTAA3.3-G14 (mart.cummins.com 0064174.pdf), Deutz "1013 The genset engine", trang SDEC Z-series (4Z3.0-G12), DCEC 4BT3.9-G2.
-- soat-1697 · C1 | không chặn | Dung sai 0,5 kVA của luật ghép (`altFit`): đầu phát có tờ hãng NHỎ HƠN mức cần tới 0,5 kVA vẫn được ghép (TAL 042 E 39,5 kVA cho dòng cần 40 kVA, 75 / 426 cặp ở IB2600626251). Khoa duyệt "dòng ghi 40 kVA thì đầu phát từ 40 kVA trở lên": có muốn chặt đúng ≥ mức cho đầu phát ghép theo dòng không? | Chặt (≥ mức, không dung sai) cho đầu phát ghép theo dòng; luật makerAlts / altFit của phần khác giữ nguyên. Nếu chặt thì TAL 042 E không còn cho dòng 40 kVA, LSA 42.3 S5 (40 kVA) lên thay.
-- soat-1697 · C2 | không chặn | Dòng chỉ ghi kW mà có cosφ riêng bằng 1 (hoặc > 0,8) thì mức cần = kW / cosφ, nhỏ hơn kW / 0,8 mà Khoa duyệt (44 kW, cosφ 1 → 44 kVA thay vì 55 kVA): giữ cosφ riêng hay luôn dùng 0,8 khi chọn đầu phát? | Chỉ nhận cosφ riêng khi nhỏ hơn hoặc bằng 0,8 (không bao giờ nhẹ hơn mức kW / 0,8 đã duyệt); cosφ 1 bỏ qua.
-- soat-1697 · C3 | không chặn | Dòng không ghi công suất nào (kể cả kW): code tự điền đầu phát theo mức HSMT và không có gap nói "dòng không ghi công suất" (#1690 từng từ chối). Giữ không? | Giữ việc điền theo mức HSMT nhưng thêm gap "dòng chào không ghi công suất, code chọn theo mức HSMT: cần NCC xác nhận"; hai gói hôm nay chưa có dòng như vậy.
-- soat-1697 · C4 | không chặn | Khi code tự điền đầu phát, tóm tắt và ghi chú hiện câu sai "Code đã bỏ cấu hình <X> agent đề xuất ... danh sách còn 8 cấu hình" cho cấu hình vẫn còn trong danh sách (4TNV98 từ #1690, thêm DP024CAP ở #1697; `noteDropped` so `cfgKey` có cả đầu phát). Sửa trong PR #1697 hay PR riêng? | PR riêng nhỏ: `noteDropped` so theo tổ máy + động cơ (bỏ đầu phát khỏi khoá khi cấu hình đã được code điền đầu phát); không chặn #1697.
 
-## Đã hỏi, chờ Khoa đáp (0)
+## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (0)
 - (không có)
-
-## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (5)
-- nghiem-thu/cau-cu-loc.md
-- nghiem-thu/dieu-toc-52.md
-- nghiem-thu/soat-1697.md
-- trang-thai/dieu-toc-52.md
-- trang-thai/soat-1697.md
