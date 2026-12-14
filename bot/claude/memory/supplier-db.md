@@ -61,3 +61,4 @@ CSDL ở `suppliers/cn/<id>.json` (cả nước ngoài, `country` ghi nước th
 
 Liên quan [[config-suggest]], [[quy-tac-luong]].
 - Tờ chính hãng (agy, perkins.com) là DÒNG RIÊNG trong hồ sơ hãng, KHÔNG sửa dòng NCC; Perkins trái số theo perkins.com (Khoa 14/12/2026).
+- Khoa 15/12/2026: trang động cơ công nghiệp của chính hãng (weichai-power "Industrial Engine") GIỮ làm động cơ của hãng, không thành tổ máy, đừng đề xuất bỏ. Tờ ghi tên máy khác trang: máy khác thật thì nạp thành máy mới (KP-D70P); trang sai tên thì sửa theo tiêu đề. Tờ chỉ ghi kVA hoặc in đảo kW (lees LSP88S3-E / LSP200S3-E): chỉ giữ kVA.
