@@ -11,9 +11,9 @@ Luật ghi sổ:
 
 Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (15/12/2026 03:55 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
+## TRẠNG THÁI HIỆN TẠI (15/12/2026 04:42 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
 
-**Merged 15/12:** #1698 điều tốc (e14ace35), #1710 (88f5b2da), #1707 Keypower 234 tờ (55b90194), #1697 đầu phát ghép (3be7163e), #1686 koten OCR (3a6ff4e4), #1705 lees a5, #1704 màn Động cơ.
+**Merged 15/12:** #1703 chia chỗ (6ccabbc6), #1695 ComAp (167a019c), #1716 G7 (872e1a12), #1698 điều tốc (e14ace35), #1710 (88f5b2da), #1707 Keypower 234 tờ (55b90194), #1697 đầu phát ghép (3be7163e), #1686 koten OCR (3a6ff4e4), #1705 lees a5, #1704 màn Động cơ.
 
 **Merged 14/12:** #1688 lees a4, #1685 chia chỗ, #1699 Keypower 85 tờ sót (nay 575 tờ), #1684 ComAp tách đời, #1690 ghép đầu phát, #1680 lees a3, #1665 lees 425 tờ, #1679 công suất (a9ad4fde), #1689 bộ nhớ, #1664 deman, #1662 westinpower, #1661 sửa nhỏ, #1663 PDF koten / kente / teksan, #1681 cách soát mới, #1669 / #1682 bộ nhớ. Phiên Khoa tự mở merge #1668, #1670–#1678, #1683.
 
@@ -23,11 +23,11 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 | (không PR) | 2806C = điện tử | session_011tAj4PzMgH9SX7EtMbDbzB | chờ #1696 merge rồi nhắn làm |
 | #1696 | 87 tờ Perkins | session_011tAj4SAfr2R4hjyDWmfAoi (trang-thai/perkins-87-sua.md) | soát KHÔNG ĐẠT 5c05463f (dữ liệu đúng; 33 dòng 1104D-44TG2 mở oan): đang sửa "tờ hãng thắng ở nén / dung tích" + đo lại → soát phần sửa → merge |
 | #1719 / #1712 | koten OCR 2 (79ffa757); Keypower 24 tờ (3bc8eb94) | tác giả đã đóng | đang soát session_011tAj4Qz2Mxxu9BSFArnc3U (soat-1719-1712) |
-| #1666 / #1667 | web đợt 6 (121cefe7 / fef3cbbe) | tác giả đã đóng | soát lần 3 session_011tAj4Rsykx3EgbUuYKbGAa (soat-1666-1667-lan-3); ĐẠT: merge #1666, đổi base #1667 sang main, rồi nhắn …SXvn7 đo #1701 |
+| #1666 / #1667 | web đợt 6 | session_011tAj4Sbcn7EVdjb8hK3WNe (mở lại) | soát lần 3 chỉ còn lỗi hãng tecgen / sunkings; đang sửa + đo lại → soát phần sửa; ĐẠT: merge #1666, đổi base #1667 sang main, rồi nhắn …SXvn7 đo #1701 |
 | #1692 / #1693 / #1714 / #1715 | công suất 10 dòng; sửa nhỏ; 416 V + tên đôi; comappower | tác giả #1692 / #1693: …N7C8p | đang soát session_011tAj4RNpp7scppW4wErzSi (soat-sua-ncc-1512) |
-| #1695 / #1716 / #1717 | ComAp mô-đun (b184824a); G7 (415405bb); điện áp (b00085ea, mức điểm chờ Khoa C3 / C4) | tác giả đã đóng | đang soát session_011tAj4RKC3BKTW2U6pxuhfn (soat-1695-1716-1717) |
+| #1717 | điện áp (P = 5, 380 / 400 / 415, 1 pha chờ Khoa) | session_011tAj4RbfyZ1zSn61ggKEN2 (trang-thai/dien-ap-sua.md) | soát KHÔNG ĐẠT (D1–D3), đang sửa → soát lại |
 | #1713 + PR D | lees 2 tờ chỉ kVA, 4 tờ fg-wilson; voltgent ±1, phẩy thập phân | session_011tAj4NvwmEeYFG84W293Qx (trang-thai/sua-ncc-1512.md) | đang làm → soát |
-| #1721 / #1725 | màn Động cơ; số hãng còn thiếu (chồng #1721) | session_011tAj4Q4yjrNeDT1CGcjfRw | đang gộp main vào #1721 rồi #1725 → soát |
+| #1721 / #1725 | màn Động cơ (fe4d81e0); số hãng còn thiếu (39245e4c, chồng #1721) | tác giả session_011tAj4Q4yjrNeDT1CGcjfRw | đang soát session_011tAj4NbWiJ9rJZvdgkdEiA (soat-1721-1725) |
 | #1723 | agy phần A | local_d71be0bf (đã nhắn sửa CI: winding.test 4803 ≠ 4568) | CI xanh → soát. Phần B, C cần PHIÊN MỚI trên máy, cwd wt-agy-nap (15/12 03:05 app từ chối vì Khoa đang dùng Remote Control: thử lại sau). C1–C7 Khoa ĐÃ đáp 14/12: theo đề xuất; riêng C5 Deutz + C7 MTU thêm tờ hãng thành dòng riêng, dòng NCC giữ nguyên |
 
 **Phiên không PR:** dieu-toc-hai-loai (…PX6bU, điều tra); ds-perkins-fawde (phiên trên máy, Chrome của Khoa).
@@ -36,7 +36,6 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 **Khoa đã duyệt 14/12 tối, đang làm:**
 - 6 câu nhỏ + 5 dòng công suất + 5 trang depco → session_011tAj4N7C8ppiYSYjMYfS2p (PR A #1692, PR B chưa có), trang-thai/sua-nho-1412-b.md
-- Chia chỗ bước 2 #1703: 9aaa192b XONG kèm điều kiện nén, tác giả đã đóng, đang soát (soat-1703) → ĐẠT thì merge
 - Động cơ: #1710 (chứa #1709) đã merge 15/12 02:15 (kiểm Supplier publish đăng lại bản chuẩn); #1721 (ô lọc, 189 dòng tờ hãng, tab Tổ máy) đã đổi base sang main, cần gộp main + soát (soat-1721); số hãng còn thiếu (công suất, nước làm mát; ca 1103A-33TG1) + chữ bhp + ghi chú bot kWm: session_011tAj4Q4yjrNeDT1CGcjfRw (trang-thai/so-hang-con-thieu.md), PR chồng #1721
 - Gói IB2600626251 "Gần đạt nhất" + xếp máy mã gốc không đạt xuống sau: Khoa 14/12 TẠM BỎ QUA, không hỏi lại tới khi Khoa nhắc
 - agy lô 5 chạy từ 14/12 20:49 (một lô một lúc: script giết mọi agy khi quá giờ). XONG lô 5 → chạy LÔ 6 `genbid-work\agy\datasheet-lo6` (191 dòng: 13 động cơ Cummins / Weichai cần điều tốc, 103 Perkins, 75 FAWDE) bằng cùng lệnh Invoke-AgyRetry.ps1
