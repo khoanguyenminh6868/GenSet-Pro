@@ -44,7 +44,8 @@ test("lees: standby = prime (LSIM650S3 650 / 520 cả hai) → không đọc cô
 });
 
 test("soát #1665: n1253 / n1264 không mang hãng Perkins cho mã Yangdong; LSV375S3-6E (TAD843GE, số của TAD1341GE) không nạp", () => {
-  const recs = C.fromSupplier(S).filter((o) => o.kind === "engine" && ["LSY39S-6", "LSY39S3-6"].includes(o.genset) && sheets.some((t) => t.n === o.n));
+  // (a3: LSY39S3-6 còn tờ n1636 Y4100D thay bảng tờ cũ — không phải tờ của ngoại lệ)
+  const recs = C.fromSupplier(S).filter((o) => o.kind === "engine" && ["LSY39S-6|Y4105D-JP205", "LSY39S3-6|Y4100D-JP203"].includes(`${o.genset}|${o.model}`) && sheets.some((t) => t.n === o.n));
   assert.equal(recs.length, 2);
   for (const o of recs) assert.ok(!(o.makes || []).some((m) => /perkins/i.test(m.name)), `n${o.n} ${JSON.stringify(o.makes)}`);
   assert.ok(!sheets.some((t) => t.title === "Datasheet: LSV375S3-6E"));
