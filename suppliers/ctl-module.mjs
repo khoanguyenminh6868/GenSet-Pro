@@ -399,10 +399,15 @@ export function commModules(c, parts = [], ctlFacts = [], compat = [], modFacts 
 export function pairScore(names = [], ctlFacts = [], mods = [], manual = null) {
   const res = names.map((n) => {
     const e = commEval(n, ctlFacts, mods), mv = manual ? manual(n) : null, viaMods = [...new Set(e.per.filter((p) => p.by === "module").map((p) => p.m.model))];
-    let met = !!(e.subs.length && e.per.every((p) => p.by));
-    if (mv === "yes") met = true;
-    else if (mv && met && !(mv === "module" && viaMods.length)) met = false;
-    return { item: n, status: met ? "met" : "unclear", modules: met && mv !== "yes" ? viaMods : [], ...(mv ? { manual: mv } : {}) };
+    let met = !!(e.subs.length && e.per.every((p) => p.by)), used = viaMods;
+    if (mv === "yes") { met = true; used = []; }
+    else if (mv === "module") {
+      // Manual: chức năng chỉ có qua mô-đun → chỉ mô-đun của cặp được tính (dòng datasheet của bộ không đủ), theo luật mô-đun (Q2).
+      const m = commEval(n, [], mods);
+      met = !!(m.subs.length && m.per.every((p) => p.by));
+      used = met ? [...new Set(m.per.map((p) => p.m.model))] : [];
+    } else if (mv) met = false;
+    return { item: n, status: met ? "met" : "unclear", modules: met ? used : [], ...(mv ? { manual: mv } : {}) };
   });
   return { met: res.filter((r) => r.status === "met").length, total: res.length, unclear: res.filter((r) => r.status !== "met").map((r) => r.item), parts: res,
     modules: [...new Set(res.flatMap((r) => r.modules))] };

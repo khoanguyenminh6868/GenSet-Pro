@@ -93,4 +93,11 @@ test("bộ thấp nhất đủ (pairScore): kết luận manual thay dòng datas
   assert.equal(CM.pairScore(["RS485"], facts, [], CMAN.manualPairOf(doc("INTELILITE4AMF20"))).met, 0); // cần mô-đun
   assert.equal(CM.pairScore(["RS485"], [], [], CMAN.manualPairOf(doc("INTELILITE4AMF25"))).met, 1); // có sẵn
   assert.deepEqual(CM.pairScore(["RS485"], facts, [], null), CM.pairScore(["RS485"], facts));
+  // Cần mô-đun: dòng của bộ không đủ, mô-đun của cặp có chức năng thì đạt qua mô-đun.
+  const sms = [{ supplierId: "comap", n: 1, line: "SMS messages" }], mod = { m: CM.COMM_MODULES.find((m) => m.key === "CM24GGPS"), facts: [{ supplierId: "comap", n: 2, line: "CM2-4G-GPS | GSM / 4G modem, SMS", own: true }] };
+  const man = CMAN.manualPairOf(doc("INTELILITE4AMF25"));
+  assert.equal(CMAN.partVerdict(doc("INTELILITE4AMF25"), "GSM/SMS").v, "module");
+  assert.equal(CM.pairScore(["GSM/SMS"], sms, [], man).met, 0);
+  const s = CM.pairScore(["GSM/SMS"], sms, [mod], man);
+  assert.equal(s.met, 1); assert.deepEqual(s.modules, ["CM2-4G-GPS"]);
 });
