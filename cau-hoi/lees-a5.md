@@ -1,0 +1,4 @@
+# lees-a5 (PR #1705, báo cáo nghiem-thu/lees-a5.md)
+- [ ] C1 | không chặn | LSSM2500S3 (n1456) prime: chữ thô lưu ở sources chỉ có "| Power | kW | 1800", thiếu kVA; bản chữ -layout cùng tờ (nhánh pdf-dot-3/tai) in "2250" cạnh "Prime kVA … 1800" (2250 × 0,8 = 1800); leaflet lees đã soát ảnh thì phiên này không có. Nạp prime 2250 / 1800 bằng ngoại lệ tường minh ghi nguồn riêng (layout / leaflet)? | có, PR nhỏ riêng: ngoại lệ một tờ, câu trích từ bản -layout, khi điều phối đưa đường dẫn leaflet đã soát
+- [ ] C2 | không chặn | LSP70S3-6 (n1403) in standby 71 kVA / 57 kW (0,8 ✓) nhưng tên máy ghi 70: nhận standby 71 / 57? | không (theo điều kiện "kVA standby khớp số trong mã"); giữ trống
+- [ ] C3 | không chặn | LSP88S3-E (n1467) và LSP200S3-E (n1556): dòng "| Standby | 64" / "| Standby | 144" là 0,8 × kVA PRIME, kW standby đứng sau (70.4 / 160) — ghép lại theo tỉ lệ 0,8? | không (ghép theo tỉ lệ là suy ra, không đọc theo thứ tự trang); giữ trống
