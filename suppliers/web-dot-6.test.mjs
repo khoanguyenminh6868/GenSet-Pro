@@ -24,6 +24,7 @@ const CASES = [
   ["tecgen-fujian", 142, "WP10CD238E200", "cyl", "4"],
   ["tecgen-fujian", 272, "F4L912", "disp", "3.77L"],
   ["jinlongteng-fujian", 111, "4008-30TAG3", "compr", "13.6:1"],
+  ["chenxing-weifang", 171, "SC4H160D2", "compr", "17:1"],
 ];
 
 test("WEB_DOT6_DROPSPEC: ô mâu thuẫn bị bỏ, bản ghi và các ô khác của dòng giữ; giá trị có nguyên văn trong tệp nguồn", () => {
@@ -42,7 +43,7 @@ test("WEB_DOT6_DROPSPEC: ô mâu thuẫn bị bỏ, bản ghi và các ô khác 
 });
 
 test("WEB_DOT6_DROPSPEC chỉ đụng đúng bản ghi trong danh sách: bản ghi khác của hai NCC giữ ô cùng khoá", () => {
-  for (const id of ["tecgen-fujian", "jinlongteng-fujian"]) {
+  for (const id of ["tecgen-fujian", "jinlongteng-fujian", "chenxing-weifang"]) {
     const listed = new Set(CASES.filter((c) => c[0] === id).map((c) => `${c[1]}|${K(c[2])}`));
     const others = C.fromSupplier(cn(id)).filter((o) => o.kind === "engine" && !listed.has(`${o.n}|${K(o.model)}`));
     assert.ok(others.some((o) => (o.specs || []).some((x) => ["compr", "disp", "cyl"].includes(x.key))), `${id}: bản ghi khác mất hết ô nén / dung tích / xi lanh`);
