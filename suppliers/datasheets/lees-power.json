@@ -11243,6 +11243,8 @@
   "header": [],
   "rows": [
    "| MODEL: | LSC275S3-6",
+   "| Standby | kVA | 275",
+   "| kW | 220",
    "| Power | Frequency",
    "| Hz | 60",
    "| Voltage | V | 127/220 , 255/440,",
@@ -13424,6 +13426,8 @@
   "header": [],
   "rows": [
    "| MODEL: | LSC680S3",
+   "| Standby | kVA | 680",
+   "| kW | 544",
    "| Power | Frequency",
    "| Hz | 50",
    "| Pf.0.8 | Voltage",
@@ -13489,6 +13493,8 @@
   "header": [],
   "rows": [
    "| MODEL: | LSIC825S3",
+   "| Standby | kVA | 825",
+   "| kW | 660",
    "| Power | Frequency",
    "| Hz | 50",
    "| Pf.0.8 | Voltage",
@@ -14007,6 +14013,8 @@
   "header": [],
   "rows": [
    "| MODEL | LSSM2500S3",
+   "| kVA | 2500",
+   "| Standby | kW | 2000",
    "| Pf.0.8 | Frequency",
    "| Hz | 50",
    "| Voltage | V | 230/400 | ØThe generator set complies with ISO 8528-5, Class G3",
@@ -15939,6 +15947,8 @@
   "header": [],
   "rows": [
    "| MODEL | LSC688S3",
+   "| kVA | 688",
+   "| Standby | kW | 550",
    "| Pf.0.8 | Frequency",
    "| Hz | 50",
    "| Voltage | V | 230/400 | ØThe generator set complies with ISO 8528-5, Class G3",
@@ -16399,6 +16409,10 @@
   "header": [],
   "rows": [
    "| MODEL | LSV660S3-E",
+   "| kVA | 660",
+   "| Standby | 528",
+   "| kVA | 600",
+   "| Power | Prime | 480 | ØThe 50Hz generator set offers a AUS 2012 listing and CE 2015",
    "| Frequency | Hz | 50 | ØThe generator set complies with ISO 8528-5, Class G3",
    "| Voltage | V | 230/400",
    "| Rated speed | rpm | 1500 | ØThe 50Hz generator set engine is certified by the Environmental",
@@ -17275,6 +17289,10 @@
   "header": [],
   "rows": [
    "| MODEL | LSC200S3-E",
+   "| kVA | 200",
+   "| Standby | 160",
+   "| kVA | 180",
+   "| Power | Prime | 144",
    "| Frequency | Hz | 50",
    "| Voltage | V | 230/400 | ØThe generator set complies with ISO 8528-5, Class G3",
    "| Rated speed | rpm | 1500",
@@ -17309,6 +17327,10 @@
   "header": [],
   "rows": [
    "| MODEL | LSC220S3-E",
+   "| kVA | 220",
+   "| Standby | 176",
+   "| kVA | 200",
+   "| Power | Prime | 160",
    "| Frequency | Hz | 50",
    "| Voltage | V | 230/400 | ØThe generator set complies with ISO 8528-5, Class G3",
    "| Rated speed | rpm | 1500",
@@ -17343,6 +17365,10 @@
   "header": [],
   "rows": [
    "| MODEL | LSC250S3-E",
+   "| kVA | 250",
+   "| Standby | 200",
+   "| kVA | 225",
+   "| Power | Prime | 180",
    "| Frequency | Hz | 50",
    "| Voltage | V | 230/400 | ØThe generator set complies with ISO 8528-5, Class G3",
    "| Rated speed | rpm | 1500",
@@ -17377,6 +17403,10 @@
   "header": [],
   "rows": [
    "| MODEL | LSC275S3-E",
+   "| kVA | 275",
+   "| Standby | 220",
+   "| kVA | 250",
+   "| Power | Prime | 200",
    "| Frequency | Hz | 50",
    "| Voltage | V | 230/400 | ØThe generator set complies with ISO 8528-5, Class G3",
    "| Rated speed | rpm | 1500",
