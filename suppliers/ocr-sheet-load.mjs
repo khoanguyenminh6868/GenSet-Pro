@@ -62,8 +62,12 @@ export function eyeCells(file) {
     if (!/^p\d+$/.test(e.id) || !["model", "engine"].includes(e.field) || !e.value) throw new Error(`ô soát mắt lạ: ${JSON.stringify(e)}`);
     // 0 / O (the keypower sheets print both with one glyph): only with the rule Khoa approved 13/12/2026 (two readers equal AND the
     // keypower page's own code, checked in main); keypower only.
-    if (/[0O]/.test(e.value) && !(e.rule && /^0\/O/.test(e.rule))) throw new Error(`ô soát mắt có 0 / O mà không theo luật 0/O: ${JSON.stringify(e)}`);
+    if (/[0O]/.test(e.value) && !(e.rule && /0\/O/.test(e.rule))) throw new Error(`ô soát mắt có 0 / O mà không theo luật 0/O: ${JSON.stringify(e)}`);
+    // I hoa / l thường (keypower-207, Khoa duyệt 14/12/2026): cùng điều kiện như 0 / O (hai người trùng + mã trang từng ký tự).
+    if (/[Il]/.test(e.value) && !(e.rule && /I\/l/.test(e.rule))) throw new Error(`ô soát mắt có I / l mà không theo luật I/l: ${JSON.stringify(e)}`);
     if (e.reader1 !== e.value || e.reader2 !== e.value) throw new Error(`ô soát mắt: hai người đọc khác: ${JSON.stringify(e)}`);
+    // Ngoại lệ tường minh MỘT tờ (`exception`: mã trang coi là cùng mã, ngày Khoa duyệt): không nới luật chung.
+    if (e.exception && !(e.exception.page && /Khoa .*\d{2}\/\d{2}\/\d{4}/.test(e.exception.approved || ""))) throw new Error(`ngoại lệ soát mắt thiếu mã trang / ngày Khoa duyệt: ${JSON.stringify(e)}`);
     if (!m.has(e.id)) m.set(e.id, []);
     m.get(e.id).push(e);
   }
@@ -82,13 +86,16 @@ export function applyEye(sheet, cells) {
   return done;
 }
 
-export function decide(sheet, web) {
+// `exc`: ngoại lệ tường minh của chính tờ này ({ engine: { sheet, page } }, từ ô soát mắt có `exception`): mã tờ `sheet` coi là
+// mã trang `page` chỉ khi cả hai đúng từng ký tự (p799 "6KTAA25-G321" ↔ "6KTAA25-G32.1", Khoa 14/12/2026).
+export function decide(sheet, web, exc = {}) {
   const k = sheet.judge.keep;
+  const eq = (f) => same(k[f][0], web[f]) || (exc[f] != null && exc[f].sheet === k[f][0] && exc[f].page === web[f]);
   if (sheet.judge.reject) return { why: `cổng kiểm loại: ${sheet.judge.reject}` };
   if (!k.model?.[0]) return { why: `tờ không đọc được model (${sheet.judge.drop?.model || "trống"})` };
   if (!same(k.model[0], web.model)) return { why: `model tờ "${k.model[0]}" ≠ trang "${web.model}"` };
   if (!k.engine?.[0]) return { why: `tờ không có mã động cơ đã nhận (${sheet.judge.drop?.engine || "trống"}; tờ đọc "${sheet.sheet.fields.engine?.[0] ?? ""}", trang "${web.engine}")` };
-  if (!same(k.engine[0], web.engine)) return { why: `động cơ tờ "${k.engine[0]}" ≠ trang "${web.engine}"` };
+  if (!eq("engine")) return { why: `động cơ tờ "${k.engine[0]}" ≠ trang "${web.engine}"` };
   if (!k.hz?.[0]) return { why: `tờ không có tần số đã nhận (${sheet.judge.drop?.hz || "trống"})` };
   if (String(k.hz[0]) !== String(web.hz)) return { why: `tần số tờ ${k.hz[0]} ≠ trang ${web.hz}` };
   return { ok: true };
@@ -119,11 +126,12 @@ function main() {
     n = oldN.get(sheet.pdf) ?? next;
     const row = (res, why) => report.push([pid, run, res === "nạp" ? n : "", res, why, k.model?.[0] ?? "", k.engine?.[0] ?? "", k.hz?.[0] ?? "", (k.power || []).map((x) => x ?? "-").join(" · "), web ? `${web.prime ?? "-"} · ${web.standby ?? "-"}` : ""]);
     if (!web) { row("không nạp", "không có bảng trang máy của trang này trong cn/"); continue; }
-    const d = decide(sheet, web);
+    const exc = Object.fromEntries((eyeOf.get(pid) || []).filter((e) => e.exception && eyed.includes(e.field)).map((e) => [e.field, { sheet: e.value, page: e.exception.page }]));
+    const d = decide(sheet, web, exc);
     if (!d.ok) { row("không nạp", d.why); continue; }
-    // Luật 0/O (chỉ keypower): the eye cell must be the page's code character for character (not only `same`).
-    const oBad = (eyeOf.get(pid) || []).filter((e) => eyed.includes(e.field) && /[0O]/.test(e.value) && e.value !== web[e.field]);
-    if (oBad.length) { row("không nạp", `ô soát mắt 0/O không khớp trang từng ký tự: ${oBad.map((e) => `${e.field} "${e.value}" ↔ "${web[e.field]}"`).join(", ")}`); continue; }
+    // Luật 0/O và I/l (chỉ keypower): the eye cell must be the page's code character for character (not only `same`).
+    const oBad = (eyeOf.get(pid) || []).filter((e) => eyed.includes(e.field) && /[0OIl]/.test(e.value) && e.value !== web[e.field]);
+    if (oBad.length) { row("không nạp", `ô soát mắt 0/O hoặc I/l không khớp trang từng ký tự: ${oBad.map((e) => `${e.field} "${e.value}" ↔ "${web[e.field]}"`).join(", ")}`); continue; }
     const lines = sheetLines(sheet), title = `Datasheet: ${k.model[0]}`;
     const o = C.sheetPick(id, lines);
     if (!o || o.genset !== k.model[0]) throw new Error(`${pid}: bộ đọc không đọc được tờ`);
@@ -131,7 +139,8 @@ function main() {
     const eyeNote = eyed.length ? `ô soát mắt ảnh: ${eyed.join(", ")}` : "";
     row("nạp", [eye, eyeNote].filter(Boolean).join("; "));
     const accessed = String(sheet.readAt || "").slice(0, 10);
-    const eyeMd = eyed.length ? ` Ô ${eyed.join(", ")}: cổng không nhận, SOÁT MẮT ảnh cắt của tờ (hai người đọc độc lập trùng từng ký tự, ${EYE_DATE}; danh sách suppliers/ocr-eye-${id}.json).` : "";
+    const excMd = Object.entries(exc).map(([f, x]) => ` NGOẠI LỆ ô ${f}: tờ in "${x.sheet}", trang "${x.page}", coi là cùng mã chỉ cho tờ này (${(eyeOf.get(pid) || []).find((e) => e.field === f).exception.approved}).`).join("");
+    const eyeMd = eyed.length ? ` Ô ${eyed.join(", ")}: cổng không nhận, SOÁT MẮT ảnh cắt của tờ (hai người đọc độc lập trùng từng ký tự, ${[...new Set((eyeOf.get(pid) || []).filter((e) => eyed.includes(e.field)).map((e) => e.date ?? EYE_DATE))].join(", ")}; danh sách suppliers/ocr-eye-${id}.json).${excMd}` : "";
     const md = [`URL: ${sheet.pdf}`, `Accessed: ${accessed}`, `From: ${sheet.url}`, "", `OCR tờ PDF ${id} (ảnh, không có lớp chữ): 6 lượt OCR bỏ phiếu, cổng kiểm nhận (lượt ${run}); chỉ ô cổng kiểm nhận. Dòng: nhãn | đơn vị (theo khung tờ sheet-templates/${id}.json) | giá trị in trên tờ (cột 2: bản vỏ SILENT TYPE; "-" = ô không nhận). PDF sha256 ${sheet.pdfSha256}.${eyeMd}`, "", ...lines, ""].join("\n");
     sources.push({ n, url: sheet.pdf, accessedAt: accessed, tier: "A", quote: [lines[0]], file: `sources/${id}/${n}.md`, _md: md });
     tables.push({ n, title, header: [], rows: o.rows });

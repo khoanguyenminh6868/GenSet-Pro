@@ -3,9 +3,10 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { sheetLines, decide, webRow, applyEye } from "./ocr-sheet-load.mjs";
+import { sheetLines, decide, webRow, applyEye, eyeCells } from "./ocr-sheet-load.mjs";
 const here = path.dirname(fileURLToPath(import.meta.url));
 const C = globalThis.GenbidCatalog;
 
@@ -83,19 +84,41 @@ test("soát mắt (ocr-eye-keypower.json): chỉ điền ô cổng để trống
   assert.deepEqual(applyEye(s, undefined), []);
 });
 
-test("dữ liệu soát mắt: mỗi ô có hai người đọc trùng từng ký tự; ô 0 / O chỉ theo luật 0/O (Khoa 13/12/2026) và khớp trang từng ký tự; tờ nạp nhờ ô soát mắt ghi rõ trong tệp nguồn, số n sau 1389", () => {
+test("ngoại lệ tường minh một tờ (keypower-207 việc 2, Khoa 14/12/2026): mã tờ coi là mã trang chỉ khi cả hai đúng từng ký tự", () => {
+  const w = { ...web, engine: "6KTAA25-G32.1" }, k = { model: ["KP-C25P"], engine: ["6KTAA25-G321"], hz: ["50"] };
+  assert.match(decide(sheet(k), w).why, /động cơ tờ/); // luật chung: dấu chấm vẫn là khác
+  assert.equal(decide(sheet(k), w, { engine: { sheet: "6KTAA25-G321", page: "6KTAA25-G32.1" } }).ok, true);
+  assert.match(decide(sheet({ ...k, engine: ["6KTAA25-G322"] }), w, { engine: { sheet: "6KTAA25-G321", page: "6KTAA25-G32.1" } }).why, /động cơ tờ/);
+  assert.match(decide(sheet(k), { ...w, engine: "6KTAA25-G32" }, { engine: { sheet: "6KTAA25-G321", page: "6KTAA25-G32.1" } }).why, /động cơ tờ/);
+});
+
+test("luật I/l (Khoa 14/12/2026, như 0/O): ô có I / l phải mang rule I/l; ngoại lệ phải có mã trang + ngày Khoa duyệt", () => {
+  const tmp = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "eye-")), "e.json");
+  const run = (cells) => { fs.writeFileSync(tmp, JSON.stringify({ cells })); return eyeCells(tmp); };
+  const c = { id: "p1", field: "model", value: "KP-I25P", reader1: "KP-I25P", reader2: "KP-I25P" };
+  assert.throws(() => run([c]), /I \/ l/);
+  assert.equal(run([{ ...c, rule: "I/l cùng điều kiện 0/O, Khoa 14/12/2026" }]).get("p1").length, 1);
+  const e = { id: "p2", field: "engine", value: "6KTAA25-G321", reader1: "6KTAA25-G321", reader2: "6KTAA25-G321" };
+  assert.throws(() => run([{ ...e, exception: { page: "6KTAA25-G32.1" } }]), /ngoại lệ/);
+  assert.equal(run([{ ...e, exception: { page: "6KTAA25-G32.1", approved: "Khoa 14/12/2026" } }]).get("p2").length, 1);
+});
+
+test("dữ liệu soát mắt: mỗi ô có hai người đọc trùng từng ký tự; ô 0 / O chỉ theo luật 0/O (Khoa 13/12/2026), ô I / l theo luật I/l (Khoa 14/12/2026), cả hai khớp trang từng ký tự; ngoại lệ p799; tờ nạp nhờ ô soát mắt ghi rõ trong tệp nguồn, số n sau 1389", () => {
   const eye = JSON.parse(fs.readFileSync(path.join(here, "ocr-eye-keypower.json"), "utf8"));
   const s = JSON.parse(fs.readFileSync(path.join(here, "cn", "keypower.json"), "utf8"));
-  assert.equal(eye.cells.length, 196);
+  assert.equal(eye.cells.length, 400); // 196 + 204 (keypower-207: 203 tờ + p799)
   for (const e of eye.cells) {
     assert.equal(e.reader1, e.value); assert.equal(e.reader2, e.value);
-    if (/[0O]/.test(e.value)) assert.match(e.rule || "", /^0\/O/, `${e.id}: ${e.value}`);
+    if (/[0O]/.test(e.value)) assert.match(e.rule || "", /0\/O/, `${e.id}: ${e.value}`);
+    if (/[Il]/.test(e.value)) assert.match(e.rule || "", /I\/l/, `${e.id}: ${e.value}`);
     assert.match(e.crop, new RegExp(`^${e.field}-c1-p\\d+-x\\d+-y\\d+\\.png$`));
   }
-  assert.equal(eye.cells.filter((e) => e.rule).length, 86);
+  assert.equal(eye.cells.filter((e) => e.rule).length, 225);
+  assert.equal(eye.cells.filter((e) => /I\/l/.test(e.rule || "")).length, 4);
+  assert.deepEqual(eye.cells.filter((e) => e.exception).map((e) => [e.id, e.value, e.exception.page]), [["p799", "6KTAA25-G321", "6KTAA25-G32.1"]]);
   const eyed = s.sources.filter((x) => C.isSheetNo(x.n) && /SOÁT MẮT/.test(fs.readFileSync(path.join(here, x.file), "utf8")));
-  assert.equal(eyed.length, 186);
-  assert.ok(eyed.every((x) => x.n >= 1390 && x.n <= 1575));
+  assert.equal(eyed.length, 390);
+  assert.ok(eyed.every((x) => x.n >= 1390 && x.n <= 1779));
   // Ô 0/O của tờ đã nạp = mã trang máy từng ký tự (dòng "Model:" / "Engine Model:" của bảng trang).
   const page = new Map(s.sources.filter((x) => !C.isSheetNo(x.n)).map((x) => [String(x.url).match(/_(p\d+)\.html$/)?.[1], s.specTables.find((t) => t.n === x.n)]));
   const loaded = new Set(eyed.map((x) => String(fs.readFileSync(path.join(here, x.file), "utf8").match(/^From: .*_(p\d+)\.html$/m)?.[1])));
