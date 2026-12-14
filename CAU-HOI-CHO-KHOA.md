@@ -17,7 +17,8 @@ Tệp do `cong-cu/cau-hoi.mjs` gộp từ `cau-hoi/*.md`, đừng sửa tay.
 - cau-cu-1312 · C16 | không chặn | to-may-tai-san.md câu 2–3: "DSE7320 / EMCP4.4"; RUIFEN6120 / FG100 | xem báo cáo
 - cau-cu-1312 · C17 | không chặn | web-dot-5-tiep.md, cao-lai-15-ncc-2.md (2), keypower-voltgent.md (2) | xem báo cáo
 
-## Đã hỏi, chờ Khoa đáp (1)
+## Đã hỏi, chờ Khoa đáp (2)
+- comap-pr2 · C1 | chặn: #1695 | Manual ComAp ghi RS232, SNMP, Modbus TCP, BMS (InteliLite 4, InteliGen4 200, InteliGen 500 / 500 G2) chỉ có qua mô-đun cắm của hãng (CM-RS232-485, CM3-Ethernet). Luật Q2 (20/11/2026) chỉ cho RS232 / RS485 / USB / BMS / Modbus / SNMP / CAN lấy từ chính bộ điều khiển, nên nay các bộ này "chưa rõ" ở những chức năng đó và "bộ thấp nhất đủ" ComAp đổi sang bộ chưa có manual (InteliSys Gas, InteliNano AMF5) ở 33 / 264 gói. Có cho mô-đun cắm cùng hãng mà manual nêu làm đạt các cổng này (kèm ghi chú như Ethernet) không? | Đề xuất: cho đạt qua mô-đun khi manual của chính bộ nêu tên mô-đun, ghi "RS232 nằm trên mô-đun CM-RS232-485, không trên bộ điều khiển" như Ethernet; bộ không có manual giữ luật cũ.
 - man-dong-co-chinh-hang · C3 | không chặn | Ô lọc tab Động cơ (xi lanh, tỉ số nén) lọc theo "giá trị chính" = số nhiều NCC nhất, còn chi tiết nay in đậm số của hãng. Hai chỗ có thể khác nhau (hãng 6, nhiều NCC ghi 4). Đổi ô lọc theo số hãng khi có không? | Đề xuất: không đổi trong PR này; nếu muốn thì PR riêng: số hãng (nếu có) là giá trị chính của ô lọc, đo lại `loc-dong-co-so.mjs`.
 
 ## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (0)
