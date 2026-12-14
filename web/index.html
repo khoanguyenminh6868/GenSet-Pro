@@ -4350,6 +4350,16 @@ let catView = { kind: "engine", q: "", make: "", brand: "", made: "", power: "",
 const catRange = (r, u) => (r ? (r[0] === r[1] ? `${fmtNum(r[0])} ${u}` : `${fmtNum(r[0])}–${fmtNum(r[1])} ${u}`) : "");
 const catSrcUrl = (sid, n) => state.supplier?.[sid]?.sources?.find((x) => x.n === n)?.url || "";
 const catPow = (p) => [p.kVA != null ? fmtNum(p.kVA) + " kVA" : "", p.kW != null ? fmtNum(p.kW) + " kW" : ""].filter(Boolean).join(" / ");
+// cong-suat-ghi-sai (Khoa 14/12/2026): ô công suất của dòng sửa / bỏ trống theo ngoại lệ `fixpower` (catalog.js CONG_SUAT_GHI_SAI).
+// Chỉ ghi mức + đơn vị đã đổi, KHÔNG in số / câu của nguồn (SHOW_SRC).
+function catPowFixedHtml(u) {
+  const fx = u.powerFixed || [];
+  if (!fx.length) return "";
+  const cells = (list) => [...new Set(list.map((f) => `${(CAT_RATING[f.level] || f.level).toLowerCase()} ${f.unit}`))].join(", ");
+  const fixed = fx.filter((f) => f.to != null), gone = fx.filter((f) => f.to == null);
+  const text = [fixed.length ? `đã sửa: ${cells(fixed)}` : "", gone.length ? `bỏ trống: ${cells(gone)}` : ""].filter(Boolean).join("; ");
+  return h`<div class="small"><span class="chip mut catfixed" title="Trang nhà cung cấp ghi sai công suất ở dòng này; số hiện là số đã sửa theo ngoại lệ Khoa duyệt 14/12/2026">Công suất ${text}</span></div>`;
+}
 const CAT_VIA_RANK = { "dòng bảng": 3, "tiêu đề cột": 2, "hãng sản xuất": 2, "tên trang": 1 };
 const catVia = (e) => e.makes.filter((m) => e.make.split(" / ").includes(m.name)).sort((a, b) => (CAT_VIA_RANK[b.via] || 0) - (CAT_VIA_RANK[a.via] || 0))[0]?.via || "";
 // Thông số khác (web/catalog.js: nhãn và giá trị chép nguyên văn từ dòng bảng). Giá trị chỉ có số thì ghép đơn vị
@@ -5111,7 +5121,7 @@ function gsRowsHtml(r) {
   const st = (f) => { const d = rowOkOf(r.sid, f.key); return d === "ok" ? '<span class="chip ok">Đã cho dùng</span>' : d === "drop" ? '<span class="chip bad">Đã bỏ hẳn</span>' : f.drop ? '<span class="chip bad">Bị loại khỏi gợi ý</span>' : '<span class="chip mut">Chỉ cảnh báo</span>'; };
   return h`<h4>Các dòng bảng ghi tổ máy này (${r.uses.length})</h4><div class="tablewrap"><table class="suptable supcards"><thead><tr><th>Dòng nguyên văn</th><th>Công suất trong dòng</th><th>Nguồn</th></tr></thead><tbody>${raw(r.uses.map((u) => { const f = flagOf(u); return h`<tr>
       <td data-l="Dòng" class="small" style="white-space:normal;overflow-wrap:anywhere">${raw(u.line ? h`<code>${u.line}</code>${raw(u.header?.length ? h`<div class="muted small">Tiêu đề bảng: ${u.header.join(" ")}</div>` : "")}` : gsSheetCell(r, u))}${raw(f ? h`<div class="small"><span class="chip warn">Dòng nghi sai</span> ${raw(st(f))} <a href="#" data-supopen="${r.sid}">Xem ở hồ sơ nhà cung cấp</a></div>` : "")}</td>
-      <td data-l="Công suất" class="small">${raw(Object.entries(u.power || {}).map(([k, p]) => h`<div>${CAT_RATING[k] || k}: <b>${catPow(p)}</b></div>`).join("") || "—")}</td>
+      <td data-l="Công suất" class="small">${raw(Object.entries(u.power || {}).map(([k, p]) => h`<div>${CAT_RATING[k] || k}: <b>${catPow(p)}</b></div>`).join("") || "—")}${raw(catPowFixedHtml(u))}</td>
       <td data-l="Nguồn" class="small">${raw(src(u))}</td></tr>`; }).join(""))}</tbody></table></div>`;
 }
 // Thông số chuẩn của động cơ / đầu phát / BĐK lắp kèm (to-may-tach-dong-co PR 2, Khoa 12/12/2026): MỘT doc mỗi bộ phận
@@ -5400,7 +5410,7 @@ function catDetailHtml(e) {
     ${raw(Object.entries(bySup).map(([sid, us]) => h`<details class="supspec" ${Object.keys(bySup).length <= 3 ? "open" : ""}><summary><b>${supName(state.supplier?.[sid]) || sid}</b> · ${us.length} dòng <button class="btn sm" data-supopen="${sid}" style="margin-left:6px">Hồ sơ nhà cung cấp</button></summary>
       <div class="tablewrap"><table class="suptable supcards catrows"><colgroup><col class="c-gs"><col class="c-pw"><col class="c-sp"><col></colgroup><thead><tr><th>Tổ máy</th><th>Công suất tổ máy</th><th>Thông số trong dòng</th><th>Dòng nguyên văn</th></tr></thead><tbody>${raw(us.map((u) => h`<tr>
         <td data-l="Tổ máy">${u.genset || "—"}</td>
-        <td data-l="Công suất" class="small">${raw(Object.entries(u.power || {}).map(([r, p]) => h`<div>${CAT_RATING[r]}: <b>${catPow(p)}</b></div>`).join("") || "—")}</td>
+        <td data-l="Công suất" class="small">${raw(Object.entries(u.power || {}).map(([r, p]) => h`<div>${CAT_RATING[r]}: <b>${catPow(p)}</b></div>`).join("") || "—")}${raw(catPowFixedHtml(u))}</td>
         <td data-l="Thông số" class="small">${raw(rowSpecs(u))}</td>
         <td data-l="Dòng" class="small" style="white-space:normal;overflow-wrap:anywhere">${raw(u.line ? h`<code>${u.line}</code>${raw(u.header?.length ? h`<div class="muted small">Tiêu đề bảng: ${u.header.join(" ")}</div>` : "")}` : h`<span class="muted">Bảng thông số một model (${u.title})</span>`)}<div class="catsrc">${raw(src(u))}</div></td></tr>`).join(""))}</tbody></table></div></details>`).join(""))}
     <div class="muted small">Cách đọc công suất: trong mỗi dòng, cặp số có tỉ lệ 1,15–1,35 là kVA / kW (hệ số 0,8); hai cặp thì cặp lớn là dự phòng, cặp nhỏ là liên tục. Luôn đối chiếu với dòng nguyên văn và trang nguồn.</div>`;
@@ -5421,13 +5431,15 @@ const CFG_SRC = { catalog: "Danh mục trong hệ thống", internet: "Tìm trê
 // (`wholeNotes` của suppliers/config-bot.mjs). Kết quả cũ / cờ tắt không có ghi chú đó: không chip loại, không dòng "Lệch HSMT".
 const CFG_WHOLE_NOTE = /^Danh sách \d+ cấu hình: \d+ NCC chào trọn bộ/, CFG_NO_WHOLE_NOTE = /^Không có model NCC nào đạt mọi yêu cầu bắt buộc/;
 const cfgComposedRun = (r) => (r?.notes || []).some((n) => CFG_WHOLE_NOTE.test(n));
-// Loại cấu hình: "whole" đúng khi `wholeSupplier` của config-bot.mjs đúng (bản sao, web không import config-bot; test
-// suppliers/cfg-kind-web.test.mjs so hai bản). Thứ tự như `wholeNotes`: ghép (code ghép / bộ phận tài liệu hãng) → internet (S6) → thiếu.
+// Loại cấu hình: BẢN SAO `cfgKindOf` của config-bot.mjs (web không import config-bot; test suppliers/cfg-kind-web.test.mjs so hai bản,
+// "whole" ⇔ `wholeSupplier`). ghep-dau-phat-bo-trong (điều phối 14/12/2026): thiếu bộ phận → "lack" (chỉ chip "Thiếu …", không "Cấu hình
+// ghép"), trừ cấu hình internet; đủ bộ phận: ghép (code ghép / bộ phận tài liệu hãng / đầu phát ghép / BĐK `used`) → internet (S6) → trọn bộ.
 const CFG_PARTS3 = ["engine", "alternator", "controller"];
 function cfgKind(c) {
-  if (c.composed || CFG_PARTS3.some((p) => c[p]?.fromMaker || c[p]?.src?.kind === "maker" || c[p]?.altFill || c[p]?.used)) return "composed";
-  if (["engine", "alternator", "genset", "controller"].some((p) => c[p]?.src?.kind === "internet")) return "internet";
-  return CFG_PARTS3.every((p) => !!c[p]?.model) ? "whole" : "lack";
+  const web = ["engine", "alternator", "genset", "controller"].some((p) => c[p]?.src?.kind === "internet");
+  if (CFG_PARTS3.some((p) => !c[p]?.model)) return web ? "internet" : "lack";
+  if (c.composed || CFG_PARTS3.some((p) => c[p].fromMaker || c[p].src?.kind === "maker" || c[p].altFill || c[p].used)) return "composed";
+  return web ? "internet" : "whole";
 }
 const CFG_KIND_CHIP = { whole: ["NCC chào trọn bộ", "ok", "Động cơ, đầu phát, bộ điều khiển đều do nhà cung cấp trong hệ thống chào"],
   composed: ["Cấu hình ghép", "warn", "Chưa NCC nào chào trọn bộ: code ghép, hoặc có bộ phận theo tài liệu hãng; cần NCC xác nhận lắp ghép"],

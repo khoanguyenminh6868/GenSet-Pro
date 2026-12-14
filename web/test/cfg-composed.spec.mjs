@@ -117,3 +117,36 @@ test.describe("đầu phát ghép (altFill)", () => {
     await expect(cards.nth(2).locator(".cfgaltfill, .cfgaltsrc")).toHaveCount(0);
   });
 });
+
+// ghep-dau-phat-bo-trong (điều phối 14/12/2026, IB2600626251 #6 / #7): cấu hình còn thiếu đầu phát / BĐK chỉ mang chip "Thiếu …", không
+// "Cấu hình ghép", dù BĐK theo tài liệu hãng (dòng BĐK theo tài liệu hãng vẫn hiện) hay BĐK NCC dùng chưa rõ cho máy này (`used`);
+// cấu hình ghép code dựng mà chưa có BĐK cũng vậy. Kết quả cũ đã lưu (chỉ thiếu bộ phận, không trường mới) hiện như vậy luôn.
+test.describe("thiếu bộ phận không mang chip Cấu hình ghép", () => {
+  const [c0, c1] = cm.result.configs;
+  const cat = (model, supplierId = "ncc-a") => ({ model, src: { kind: "catalog", supplierId, n: 1, line: model } });
+  const CTL_LABEL = "Bộ điều khiển chọn theo tài liệu hãng, NCC chưa chào";
+  const makerCtl = { ...c0, rank: 1, engine: cat("4TNV98"), alternator: null,
+    controller: { model: "DSE7320 MKII", make: "Deep Sea", src: { kind: "maker", supplierId: "deep-sea-electronics", n: 1001 }, fromMaker: true, label: CTL_LABEL } };
+  const usedCtl = { ...c1, rank: 2, engine: cat("DP024CAP"), alternator: null,
+    controller: { model: "DSE7320 MKII", make: "Deep Sea", src: { kind: "controller", supplierId: "ncc-a", n: 1067, line: "| Control module | Deepsea 7320" }, used: { by: "ncc-a", kind: "other", label: "NCC ncc-a có dùng DSE7320, chưa rõ cho máy này, cần hỏi" } } };
+  const composedNoCtl = { ...c1, rank: 3, composed: true, composedId: "G1", engine: cat("E-GHEP"), alternator: { model: "A-HANG", src: { kind: "maker", supplierId: "leroy", n: 1001 }, fromMaker: true }, controller: undefined };
+  const doc = { ...cm, result: { ...cm.result, notes: ["Danh sách 3 cấu hình: 0 NCC chào trọn bộ, 0 cấu hình ghép (code ghép, hoặc có bộ phận theo tài liệu hãng), 3 cấu hình thiếu đầu phát / bộ điều khiển."], configs: [makerCtl, usedCtl, composedNoCtl] } };
+  test.use({ patch: { colls: { configmatch: { [RICH]: doc } } } });
+
+  test("chỉ chip Thiếu …, không Cấu hình ghép; dòng BĐK theo tài liệu hãng giữ", async ({ page }) => {
+    await openApp(page, "#goi/" + RICH);
+    await openTab(page, "config");
+    const cards = page.locator("#dbody .cfgcard");
+    await expect(cards).toHaveCount(3);
+    for (const i of [0, 1, 2]) await cards.nth(i).evaluate((d) => { d.open = true; });
+    await expect(cards.nth(0).locator("summary .cfgkind")).toHaveText("Thiếu đầu phát");
+    await expect(cards.nth(1).locator("summary .cfgkind")).toHaveText("Thiếu đầu phát");
+    await expect(cards.nth(2).locator("summary .cfgkind")).toHaveText("Thiếu bộ điều khiển");
+    await expect(page.locator("#dbody summary .cfgkind", { hasText: "Cấu hình ghép" })).toHaveCount(0);
+    await expect(page.locator("#dbody summary .cfgmiss")).toHaveCount(0);
+    const ctlRow = cards.nth(0).locator(".cfgblk", { hasText: "Bộ điều khiển:" }).first();
+    await expect(ctlRow).toContainText("Tài liệu hãng");
+    await expect(ctlRow).toContainText("NCC chưa chào");
+    await expect(cards.nth(1).locator(".cfgused")).toHaveText("NCC có dùng, chưa rõ cho máy này");
+  });
+});

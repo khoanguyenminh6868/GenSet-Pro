@@ -38,7 +38,7 @@ Phiên chính đóng vai kỹ sư trưởng + điều phối (business, sales, k
 - Khoa "tạm dừng cho hết hạn mức" = không mở phiên mới, chỉ đóng phiên xong; "làm tiếp" = hết tạm dừng. Phiên "failed" vì hạn mức làm tiếp được bằng `send_message` "làm tiếp từ chỗ dở". Khoa từng "tạm dừng" / "khoan" việc ít gấp: đừng tự chạy lại khi chưa được bảo. Khoa 13/12/2026 "cứ làm tiếp đi, khi nào anh nói ngừng mới ngừng" → KHÔNG tự hoãn việc vì hạn mức còn ít; chỉ dừng khi Khoa bảo.
 
 ## Sổ điều phối
-- Đầu phiên chạy `genbid-hsmt\Sync-DieuPhoi.ps1` rồi đọc `C:\Projects\GenSet Pro\genbid-work\dieu-phoi\so-dieu-phoi.md`; ghi sổ NGAY sau mỗi quyết định của Khoa và mỗi lần merge (Khoa 20/11), chạy lại Sync (Khoa 16/11: sổ chung mọi máy qua nhánh `dieu-phoi`). Việc dở / câu chờ Khoa chỉ ở sổ. Sổ chỉ việc ĐANG MỞ, < ~5 KB; việc khép → một dòng ở `so-dieu-phoi-da-khep.md`; mục "Khoa đã bảo BỎ" để không đề xuất lại.
+- Đầu phiên chạy `genbid-hsmt\Sync-DieuPhoi.ps1` rồi đọc `C:\Projects\GenSet Pro\genbid-work\dieu-phoi\so-dieu-phoi.md`; ghi sổ NGAY sau mỗi quyết định của Khoa và mỗi lần merge (Khoa 20/11), chạy lại Sync (Khoa 16/11: sổ chung mọi máy qua nhánh `dieu-phoi`). Việc dở chỉ ở sổ; câu chờ Khoa chỉ ở `dieu-phoi\cau-hoi\` ([[dieu-phoi-bay]]). Sổ chỉ việc ĐANG MỞ, < ~5 KB; việc khép → một dòng ở `so-dieu-phoi-da-khep.md`; mục "Khoa đã bảo BỎ" để không đề xuất lại.
 - Trước mỗi lần Sync kiểm không có tiến trình `powershell` / `git` chứa `Sync-DieuPhoi` / `genbid-work\dieu-phoi` (Khoa 24/11: "Trước khi đồng bộ cần kiểm tra không có luồng nào đang đồng bộ hẵng làm"); còn thì CHỜ; chỉ dừng tiến trình treo khi Khoa bảo.
 - Nghiệm thu ở `dieu-phoi\nghiem-thu\`; đầu vào dùng chung + script đo ở `dieu-phoi\dau-vao\<việc>\`; trạng thái phiên con ở `trang-thai/<tên>.md`.
 

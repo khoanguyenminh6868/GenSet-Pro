@@ -83,16 +83,21 @@ test("soát mắt (ocr-eye-keypower.json): chỉ điền ô cổng để trống
   assert.deepEqual(applyEye(s, undefined), []);
 });
 
-test("dữ liệu soát mắt: mỗi ô có hai người đọc trùng từng ký tự, không có 0 / O; tờ nạp nhờ ô soát mắt ghi rõ trong tệp nguồn, số n sau 1389", () => {
+test("dữ liệu soát mắt: mỗi ô có hai người đọc trùng từng ký tự; ô 0 / O chỉ theo luật 0/O (Khoa 13/12/2026) và khớp trang từng ký tự; tờ nạp nhờ ô soát mắt ghi rõ trong tệp nguồn, số n sau 1389", () => {
   const eye = JSON.parse(fs.readFileSync(path.join(here, "ocr-eye-keypower.json"), "utf8"));
-  assert.ok(eye.cells.length > 0);
+  const s = JSON.parse(fs.readFileSync(path.join(here, "cn", "keypower.json"), "utf8"));
+  assert.equal(eye.cells.length, 196);
   for (const e of eye.cells) {
     assert.equal(e.reader1, e.value); assert.equal(e.reader2, e.value);
-    assert.ok(!/[0O]/.test(e.value), `${e.id}: ${e.value}`);
+    if (/[0O]/.test(e.value)) assert.match(e.rule || "", /^0\/O/, `${e.id}: ${e.value}`);
     assert.match(e.crop, new RegExp(`^${e.field}-c1-p\\d+-x\\d+-y\\d+\\.png$`));
   }
-  const s = JSON.parse(fs.readFileSync(path.join(here, "cn", "keypower.json"), "utf8"));
+  assert.equal(eye.cells.filter((e) => e.rule).length, 86);
   const eyed = s.sources.filter((x) => C.isSheetNo(x.n) && /SOÁT MẮT/.test(fs.readFileSync(path.join(here, x.file), "utf8")));
-  assert.equal(eyed.length, 101);
-  assert.ok(eyed.every((x) => x.n >= 1390 && x.n <= 1490));
+  assert.equal(eyed.length, 186);
+  assert.ok(eyed.every((x) => x.n >= 1390 && x.n <= 1575));
+  // Ô 0/O của tờ đã nạp = mã trang máy từng ký tự (dòng "Model:" / "Engine Model:" của bảng trang).
+  const page = new Map(s.sources.filter((x) => !C.isSheetNo(x.n)).map((x) => [String(x.url).match(/_(p\d+)\.html$/)?.[1], s.specTables.find((t) => t.n === x.n)]));
+  const loaded = new Set(eyed.map((x) => String(fs.readFileSync(path.join(here, x.file), "utf8").match(/^From: .*_(p\d+)\.html$/m)?.[1])));
+  for (const e of eye.cells.filter((e) => e.rule && loaded.has(e.id))) assert.equal(webRow(page.get(e.id).rows)[e.field], e.value, `${e.id} ${e.field}`);
 });
