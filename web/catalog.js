@@ -9444,8 +9444,6 @@
     // #1667 (p2)
     ["conductorjasa", 127, "BJPS-200-WP 6M16G220/5", null, null, "| BJPS-200-WP 6M16G220/5 | 6M16G220/5 | 200 | 275", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
     ["conductorjasa", 127, "BJPS-18-WP 6M21G500/5", null, null, "| BJPS-18-WP 6M21G500/5 | 6M21G500/5 | 18 | 20", "nopower", null, "D: công suất 18 / 20 cho động cơ 6M21G500/5 (lệch > 1,6 lần công suất mọi NCC khác ghi cho mã này)"],
-    ["ronsun-power", 151, null, "Series-120D", null, "Engine Model: Series-120D", "drop", null, "B: \"Series-…\" là tên dòng máy, không phải mã động cơ"],
-    ["ronsun-power", 155, null, "Series-300", null, "Engine Model: Series-300", "drop", null, "B: \"Series-…\" là tên dòng máy, không phải mã động cơ"],
     ...[[117, "HY 15GF", "| HY 15GF | 15 | 16.5 | 395D | 20 | 258"], [117, "HY 20GF", "| HY 20GF | 20 | 22 | 495D | 26.5 | 258"], [117, "HY 24GF", "| HY 24GF | 24 | 26.5 | K4100D | 30.1 | 258"],
       [117, "HY 30GF", "| HY 30GF | 30 | 33 | K4100ZD | 40.2 | 251"], [117, "HY 40GF", "| HY 40GF | 40 | 44 | R4105D | 42 | 231"], [117, "HY 50GF", "| HY 50GF | 50 | 55 | R4105ZD | 56 | 231"],
       [117, "HY 75GF", "| HY 75GF | 75 | 82.5 | R6105AZD | 90 | 224"], [117, "HY 100GF", "| HY 100GF | 100 | 110 | R6105AZLD | 110 | 218"], [117, "HY 120GF", "| HY 120GF | 120 | 130 | R6105IZLD | 132 | 218"],
