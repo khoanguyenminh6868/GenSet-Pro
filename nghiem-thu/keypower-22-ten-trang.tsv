@@ -1,0 +1,8 @@
+pid	n	tiêu đề	tên tiêu đề	ô Model	Hz tiêu đề	Hz	kW/kVA tiêu đề	prime trang	động cơ tiêu đề có?	động cơ trang	tờ OCR model (phiếu)	ô soát mắt model	khớp
+p1146	140	KPG-H313P 50Hz Gas Generator	KPG-H313P		50	50	-/-		không	HMT13F.408 30			công suất KHÁC
+p1147	241	KPG-C500P 50HZ Cummins Engine K19N-G4 Gas Generator	KPG-C500P		50	50	-/-		có	K19N-G4			công suất KHÁC
+p497	395	KP-H913P 50Hz 730kW 912.5kVA Hyundai Engine DP222CC Diesel Generator	KP-H913P	KP-H900P	50	50	730/912.5	730/912.5	có	DP222CC	["KP-H913P"]	KP-H913P(alias→KP-H900P)	công suất khớp
+p492	528	KP-H625P 50Hz 500kW 625kVA Hyundai Engine DP180LB Diesel Generator	KP-H625P	KPH625P	50	50	500/625	500/625	có	DP180LB	["KP-H625P"]		công suất khớp
+p223	718	KP-W400P 50Hz 320kW 400kVA Weichai Engine WP13D405E200 Diesel Generator	KP-W400P	KP-W375P	50	50	320/400	320/400	có	WP13D405E200	["KP-W400P"]	KP-W400P(alias→KP-W375P)	công suất khớp
+p524	10006	KPX-C394P 60Hz 315kW 394kVA cummins engine NTA855-G3 diesel generator	KPX-C394P	KPX-C494P	60	60	315/394	315/394	có	NTA855-G3	["KPX-C394P"]	KPX-C394P(alias→KPX-C494P)	công suất khớp
+p1113	10070	KPX-YC69P 60Hz 55kW 69kVA YUCHAI engine YC4D100Z-D20 diesel generator	KPX-YC69P	KPX-YC55P	60	60	55/69	55/69	có	YC4D100Z-D20	["KPX-YCE69P"]		công suất khớp
