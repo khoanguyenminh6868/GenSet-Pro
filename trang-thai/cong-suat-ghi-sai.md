@@ -1,7 +1,7 @@
-# cong-suat-ghi-sai (phiên con) — cập nhật 2026-12-14 11:35 UTC
-- Đang làm: đo top 30 do-gop gốc (main bb7a0276) ↔ nhánh (ab221c4c, đã gộp main theo tin điều phối), 2 lượt song song, ~100 phút.
-- Xong: ngoại lệ `fixpower` 65 ô sửa + 55 ô bỏ trống (CONG_SUAT_GHI_SAI, web/catalog.js), dấu đã sửa ở tab Tổ máy / bảng dòng nguồn / API bản chuẩn.
-- PR #1679 (nháp), nhánh `fix/cong-suat-ghi-sai`, đầu nhánh ab221c4c. CI lượt trước (2d95e6bd) xanh; spec-diff: 58 bản ghi đổi, chỉ power, 3 NCC.
-- Kiểm: test suppliers 3.318 / 0 lỗi, web unit 322, api 238, Playwright 106 (bộ liên quan), verify 0 lỗi, quality --check đạt, tab-to-may-so 0 lệch.
-- Báo cáo: nghiem-thu/cong-suat-ghi-sai.md + .tsv (viết xong sau khi có top 30).
-- Chờ Khoa: không. Bị chặn: không.
+# cong-suat-ghi-sai (phiên con) — cập nhật 2026-12-14 13:25 UTC
+- XONG: 65 ô sửa + 55 ô bỏ trống bằng ngoại lệ `fixpower` (CONG_SUAT_GHI_SAI, web/catalog.js); dấu "đã sửa" ở tab Tổ máy, bảng dòng nguồn, API bản chuẩn.
+- PR #1679 (nháp, không merge), nhánh `fix/cong-suat-ghi-sai`, đầu nhánh bea136e6 (đã gộp main f5262d4a), CI 6/6 xanh, không xung đột.
+- spec-diff: 58 bản ghi đổi, chỉ power, 3 NCC, 0 mất / thêm. verify 0 lỗi, quality --check đạt, tab-to-may-so 0 lệch, test suppliers 3.318 / 0 lỗi.
+- Top 30 (bb7a0276 ↔ PR, 1.129 lượt): 37 lượt đổi, 37 / 37 do dòng elitech EPS…SDA-3 đã sửa vào / ra.
+- Báo cáo: nghiem-thu/cong-suat-ghi-sai.md + .tsv (120 ô) + cong-suat-ghi-sai-top30.tsv.
+- Chờ Khoa: kiểm thêm 5 dòng sai rõ chưa sửa (depco n2548 / n2632 / n2013, genlitec n523, repower n1001), đề xuất ở báo cáo. Bị chặn: không.
