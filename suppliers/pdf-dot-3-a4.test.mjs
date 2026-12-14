@@ -39,8 +39,8 @@ test("readContains / containsPick: chứa trọn khi mọi ô chung trùng số 
   assert.equal(containsPick([big, { ...small, power: { standby: { kVA: 56, kW: 44 } } }]), -1);
 });
 
-test("lees a4: 475 tờ leesLS = 468 + 7 tổ máy một bản chứa trọn bản kia (n1666–1672)", () => {
-  assert.equal(sheets.length, 475);
+test("lees a4: 474 tờ leesLS = 467 (a3 sau soát #1665) + 7 tổ máy một bản chứa trọn bản kia (n1666–1672)", () => {
+  assert.equal(sheets.length, 474);
   const seven = ["LSC55S3", "LSP16S3", "LSC170S3", "LSC715S3", "LSP110S3", "LSP150S3", "LSP165S3"];
   assert.deepEqual(seven.map((g) => +one(g).n).sort(), [1666, 1667, 1668, 1669, 1670, 1671, 1672]);
   const a = one("LSC55S3");
