@@ -20,7 +20,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 |---|---|---|---|
 | #1688 a4 | lees 7 tổ máy + 2.581 ô | …PECbd | base main, đang soát session_011tAj4S6wrfRso8waev7hKs; rồi a5 (14 tờ công suất) |
 | #1697 | ghép đầu phát theo dòng | …QQitM (xong) | đang soát session_011tAj4QUGxLhjLiAS5ivMb4 |
-| #1698 | điều tốc | …QF1zP | chờ Khoa đáp C1 (luật chung) + tác giả đo lại → soát |
+| #1698 | điều tốc | session mới (dieu-toc-52) | thêm G1 / G2 theo tờ hãng + điều tra 52 mã ghi cả hai loại → soát |
 | #1696 | 87 tờ Perkins | local_09edfc80 | CI đỏ freq-maker-one, đã nhắn sửa → soát |
 | #1686 | OCR koten 35 dòng | …ScJxJ | 552dbb72, chờ tác giả chốt SHA → soát; rồi koten-ocr-2 |
 | #1666 / #1667 | web đợt 6, 28 NCC | …N1FwZ | soát KHÔNG ĐẠT, đã trả tác giả bỏ nhóm A–G + đo lại; 22 ô chờ Khoa; merge #1666 trước rồi ĐỔI BASE #1667 sang main |
@@ -39,7 +39,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 - Kiểm + nạp tờ agy còn lại: phiên trên máy local_d71be0bf-3b27-4e26-bc8c-23ddaf45733c, trang-thai/agy-nap-con-lai.md
 - lees Mitsubishi bù công suất: KHÔNG còn việc (8 / 9 máy đã có số từ tờ chữ #1665), chỉ còn LSSM2500S3 chờ Khoa
 - ComAp PR 2: session_011tAj4P5VDFenu3N1PYkAa1 (trang-thai/comap-pr2.md)
-- Điều tốc áp luật (cả G1, G2, Khoa duyệt): session_011tAj4QF1zPsH2MLKJdkwNN (trang-thai/dieu-toc-doc-dung.md)
+- Điều tốc #1698 + 52 mã: phiên "Điều tốc: theo tờ hãng…" (trang-thai/dieu-toc-52.md); Khoa CHƯA chốt luật chung "cả hai loại", chờ kết quả điều tra
 - Bộ đọc mới 6 NCC đổi bố cục: session_011tAj4SXvn7UruaCyvVg2cD (web-dot-6-bo-cuc)
 - Ghép đầu phát theo từng dòng + quy đổi kW: …QQitM, PR sau #1690 (ghep-dau-phat-2)
 - koten OCR 2: …ScJxJ, sau #1686 (koten-ocr-2)
