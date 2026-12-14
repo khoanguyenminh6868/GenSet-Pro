@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 06095eca-d5c4-4f42-83aa-ebb5625cbc0d
-  modified: 2026-12-14T11:17:20.448Z
+  modified: 2026-12-14T13:25:27.645Z
 ---
 
 Tách từ [[orchestrator-delegate-by-model]] ngày 07/12/2026 (phần em quan sát, không phải lời Khoa trừ chỗ ghi rõ). Bẫy git / merge chuỗi PR: [[git-workflow]].
@@ -39,7 +39,9 @@ Tách từ [[orchestrator-delegate-by-model]] ngày 07/12/2026 (phần em quan s
 - Phiên con bị chặn force-push sau rebase sẽ đẩy nhánh mới: so nội dung rồi xoá nhánh thừa.
 
 ## Sổ, bot, kiểm tra trước khi báo Khoa
-- Mọi "Câu cần Khoa quyết" trong báo cáo phiên con, hay phiên `need_input`, phải trình Khoa trong tin báo kế tiếp; câu kỹ thuật em tự quyết thì cũng phải nói đã quyết gì (12/12 Khoa phải hỏi vì em tự trả lời và xếp 3 câu vào "việc sau" mà không báo).
+- Mọi "Câu cần Khoa quyết" trong báo cáo phiên con, hay phiên `need_input`, phải trình Khoa trong tin báo kế tiếp; câu kỹ thuật em tự quyết thì cũng phải nói đã quyết gì (12/12 Khoa phải hỏi vì em tự trả lời và xếp 3 câu vào "việc sau" mà không báo; 14/12 lại sót 6 câu "không chặn"). Phiên con báo XONG → đọc mục câu chờ Khoa của chính báo cáo đó và hỏi ngay trong tin ấy, kể cả câu nhỏ; MỘT nơi (14/12): phiên con ghi câu ở `dieu-phoi\cau-hoi\<phiên>.md`; điều phối chạy `node cong-cu/cau-hoi.mjs` trong `genbid-work\dieu-phoi` sau MỖI lần sync và trước MỖI tin báo Khoa, còn "CHƯA HỎI" / "CHƯA XÉT" thì hỏi ngay (hỏi xong đổi `[ ]` → `[h]`, Khoa đáp → `[x]`; đọc xong báo cáo → `--da-doc <tệp>`). Giao brief cho phiên con phải nhắc tệp này.
+- Trước khi đề xuất đổi luật Gợi ý, đọc mục "Xếp hạng" của [[config-suggest]]: 14/12 đề xuất trừ điểm máy "chưa rõ" mà quên luật 13/12 (không đạt = bỏ khỏi danh sách), phải rút lại.
+- Nhiều PR đã soát đạt cùng lúc: CI một lần trên PR thử bản gộp rồi merge cả loạt (`genbid-work\gop-pr\hang-gop.sh`, 14/12: Khoa hỏi "sao lâu thế"; xếp từng PR mất 16–25 phút mỗi cái).
 - Lời Khoa có hai cách hiểu (12/12 "1 tháng cập nhật 1 lần") → nói lại cách hiểu trong MỘT câu trước khi giao phiên; em đã giao sai phạm vi, phải đính chính phiên, sổ, bộ nhớ.
 - Test `suppliers/spec-readers.test.mjs` trên máy Khoa chạy > 10 phút: sửa nhỏ thì đẩy luôn cho CI kiểm, đừng chờ test máy rồi mới đẩy.
 - Phiên con kết luận "bị chặn" / "không làm được" → xem log và việc khác cùng giờ trước khi báo Khoa (12/12 báo sai "Keypower chặn GitHub Actions": cùng giờ OCR vẫn tải được, chạy lại đọc 5.000 trang). Trước khi xin Khoa tạo môi trường cloud mới: thử GitHub Actions.
