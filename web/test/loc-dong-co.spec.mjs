@@ -49,7 +49,7 @@ async function expectOf(page, std = STD) {
         if (g.key === "gov") gov(t).forEach((x) => add("gov", x));
         if (g.key === "cooling") cool(t).forEach((x) => add("cool", x));
         if (g.key === "start") start(t).forEach((x) => add("start", x));
-        if (g.key === "compr") { const m = nf(t).match(/(\d+(?:\.\d+)?)\s*:\s*1\b/) || nf(t).match(/^\s*(\d+(?:\.\d+)?)\s*$/); if (m && +m[1] >= 4 && +m[1] <= 30) add("compr", +m[1]); else add("compr", "khac"); }
+        if (g.key === "compr") { const m = nf(t).match(/(\d+(?:[.,]\d+)?)\s*:\s*1\b/) || nf(t).match(/^\s*(\d+(?:[.,]\d+)?)\s*$/), n = m && +m[1].replace(",", "."); /* dấu phẩy thập phân "17,5 : 1" */ if (m && n >= 4 && n <= 30) add("compr", n); else add("compr", "khac"); }
         if (g.key === "cyl") { const m = nf(t).replace(/\d{2,3}\s*°/g, " ").match(/\d{1,2}/); if (m) add("cyl", +m[0]); else add("cyl", "khac"); }
         if (g.key === "speed") { const ns = nums(t, 300, 6000); if (ns.length) ns.forEach((n) => add("speed", n)); else add("speed", "khac"); }
         if (g.key === "emission") { const r = SN.normalize({ key: "emission", label: v.label, value: v.value }); let any = false;
