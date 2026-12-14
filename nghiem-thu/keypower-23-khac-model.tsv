@@ -1,0 +1,1312 @@
+tờ	trang	model trang	model tờ	động cơ trang	động cơ tờ (OCR)	trường	cột	giá trị tờ	phiếu	chắc (cổng)	đọc ảnh 14/12 (hai người trùng)	(a) model trang	(a) nguồn	(b) model tờ	(b) nguồn	(c) cùng động cơ	(c) nguồn
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	power	1	N.A.	N.A.×6	"tờ ghi ""N.A."": để trống như N/A"		web: N.A.		360/450 | 360/450 | 360/450 | 360/450	p31 n1002, p43 (cổng nhận, chưa nạp), trang p43 n902, trang p31 n975		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	power	2	360/450	360/450×6	có		web: 360/450 | 360/450	trang p41 n947	400/500 | 400/500 | 400/500 | 400/500	p31 n1002, p43 (cổng nhận, chưa nạp), trang p43 n902, trang p31 n975		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	rpm	1	1500	1500×6	có				1500 | 1500	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	volt	1	380~415	380~415×5 380-415×1	có				380~415 | 380~415	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	hz	1	50	50×6	có		web: 50 | 50	trang p41 n947	50 | 50 | 50 | 50	p31 n1002, p43 (cổng nhận, chưa nạp), trang p43 n902, trang p31 n975		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	phase	1	3-PH	3-PH×6	có				3-PH | 3-PH	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	pf	1	0.8	0.8×6	có				0.8 | 0.8	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	fuel	1	89	89×6	có		web: 89 | 89	trang p41 n947	93.2 | 97 | 97 | 93.2	p31 n1002, p43 (cổng nhận, chưa nạp), trang p43 n902, trang p31 n975		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	battAh	1	120	120×6	có				120 | 120	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	battN	1	2	2×6	có				2 | 2	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	auxV	1	24V	24V×3 24v×2 24Vv×1	có				24V | 24V	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	chargeA	1	35	35×6	chưa đủ dữ liệu đặt khoảng hợp lý (2 tờ đã soát có ô này, cần ≥ 5): để trống							
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	length	1	3280	3280×6	có				3050 | 3210	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	length	2	4220	4220×6	có				4632 | 4906	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	width	1	1270	1270×6	có				1400	p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	width	2	1420	1420×6	có				1600	p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	height	1	1885	1885×6	có				1900 | 2180	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	height	2	1970	1970×5 1870×1	có				2250 | 2245	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	weight	1	3150	3150×6	có				3600 | 3850	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	weight	2	4300	4300×6	có				4550 | 5370	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	tank	1	700	700×6	có				750 | 780	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	tank	2	700	700×6	có				750 | 780	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	engineMake	1	Cummins®	Cummins®×6	có				CUMMINS | CUMMINS	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	engine	1		NTAAB55-G7A×3 NTAABS5-G7A×2 NTAA855-G7A×1	"không đủ phiếu: ""NTAAB55-G7A"" ""NTAABS5-G7A"" ""NTAA855-G7A"""	NTAA855-G7A	web: NTAA855-G7A | NTAA855-G7A	trang p41 n947	QSZ13-G5 | KTA19-G3 | KTA19-G3 | QSZ13-G5	p31 n1002, p43 (cổng nhận, chưa nạp), trang p43 n902, trang p31 n975		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	cyl	1	6	6×4 5]×1 §×1	có				6 | 6	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	layout	1	Vertical in-line	Verticalin-line×6	có				Vertical in-line | Vertical in-line	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	cycle	1	Four stroke	Fourstroke×6	có				Four stroke | Four stroke	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	asp	1	Turbocharged, Air-Air Cooled	Turbocharged,Air-AirCooled×6	có				Turbocharged, Aftercooled	p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	bore	1	140 x 152 mm	140x152mm×6	có				130 x 163 mm | 159 x 159 mm	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	disp	1	14 L	14L×6	có				13 L | 18.9L	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	compr	1	14.0:1	14.0:1×5 14.0.1×1	có				13.9:1	p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	engPrime	1		N.A.(kW/rpm)×5 N.A.(kW/rpm]×1	"không đủ phiếu: ""N.A. (kW /rpm)"" ""N.A. (kW/rpm)"" ""N.A. (kW/rpm]"""				411/1500 (kW /rpm) | 403/1500 (kW /rpm)	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	engStandby	1	407/1500 (kW/rpm)	407/1500(kW/rpm)×6	có				470/1500 (kW /rpm) | 448/1500 (kW /rpm)	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	gov	1	Electronic	Electronic×6	có				Electronic | Electronic	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có				40°C tropical radiator | 40°C tropical radiator	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có				50°C tropical radiator | 50°C tropical radiator	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	oil	1	38.6L	38.6L×6	có				75.33 L | 50 L	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	coolant	1	60.6 L	60.6L×6	có				23.1L | 66 L	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	speedStab	1	≤3%	<3%×6	có				≤1% | ≤3%	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	start	1	Electrical	Electrical×6	có				Electrical | Electrical	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	exhTemp	1	473°C	473°C×6	có				523°C | 532°C	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	exhFlow	1	1240 L/S	1240L/S×6	có				1489 L/S	p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	backP	1	10 kPa	10kPa×6	có				13 kPa | 10 kPa	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	intake	1	549 L/S	549L/S×6	có				533 L/S	p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	fuelEsp	1	98 L/H	98L/H×6	có				107.1 L/H | 107 L/H	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	fuel100	1	89 L/H	89L/H×6	có				93.2 L/H | 97 L/H	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	fuel75	1	67.8 L/H	67.8L/H×6	có				69.9 L/H | 73 L/H	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	fuel50	1	47.5 L/H	47.5L/H×6	có				49 L/H | 51 L/H	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	excit	1	Brushless, self-excited	Brushless,self-excited×6	có				Brushless, self-excited | Brushless, self-excited	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	altPf	1	0.8	0.8×5 08×1	có				0.8 | 0.8	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	vadj	1	≥5%	25%×6	có				≥5% | ≥5%	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có				≤±1.0% | ≤±1.0%	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	insul	1	H	H×6	có				H | H	p31 n1002, p43 (cổng nhận, chưa nạp)		
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	power	1		TBD×6	tờ ghi TBD		web: N.A.					
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	power	2	520/650	520/650×6	có		web: 520/650 | 520/650	trang p47 n416				
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	rpm	1	1500	1500×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	volt	1	380~415	380~415×5 380-415×1	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	hz	1	50	50×6	có		web: 50 | 50	trang p47 n416				
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	phase	1	3-PH	3-PH×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	pf	1	0.8	0.8×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	fuel	1	137	137×6	có		web: 137 | 137	trang p47 n416				
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	battAh	1	120	120×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	battN	1	2	2×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	auxV	1	24V	24V×3 24v×2 24Vv×1	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	chargeA	1	35	35×6	chưa đủ dữ liệu đặt khoảng hợp lý (2 tờ đã soát có ô này, cần ≥ 5): để trống							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	length	1	3310	3310×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	length	2	5000	5000×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	width	1	1375	1375×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	width	2	1820	1820×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	height	1	2230	2230×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	height	2	2500	2500×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	weight	1	3860	3860×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	weight	2	5550	5550×5 55650×1	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	tank	1	1000	1000×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	tank	2	1000	1000×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	engineMake	1	Cummins®	Cummins®×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	engine	1	KTA19-G8	KTA19-G8×5 KTA19G8×1	có	KTA19-G8	web: KTA19-G8 | KTA19-G8	trang p47 n416				
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	cyl	1	6	6×4 5]×1 §×1	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	layout	1	Vertical in-line	Verticalin-line×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	cycle	1	Four stroke	Fourstroke×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	asp	1	Turbocharged, Aftercooled	Turbocharged,Aftercooled×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	bore	1	159 x 159 mm	159x159mm×5 158x159mm×1	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	disp	1	18.9L	18.9L×5 188L×1	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	compr	1	13.9:1	13.9:1×5 13.91×1	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	engPrime	1		TBD/1500(kW/rpm)×6	"không đủ phiếu: ""TBD/1500 (kW /rpm)"" ""TBD/1500 (kW/rpm)"""							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	engStandby	1		TBD/1500(kW/rpm)×6	"không đủ phiếu: ""TBD/1500 (kW /rpm)"" ""TBD/1500 (kW/rpm)"""							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	gov	1	Electronic	Electronic×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	oil	1		TBDL×6	"không đủ phiếu: ""TBD L"""							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	coolant	1		TBDL×6	"không đủ phiếu: ""TBD L"""							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	speedStab	1	≤3%	<3%×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	start	1	Electrical	Electrical×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	exhTemp	1	571°C	571°C×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	exhFlow	1	1975 L/S	1975L/S×4 1975/5×1 1975L/8×1	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	backP	1	10 kPa	10kPa×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	intake	1	772 L/S	772L/S×4 772L/8×1 7721/5×1	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	fuelEsp	1	137 L/H	137L/H×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	fuel100	1		TBDL/H×6	"không đủ phiếu: ""TBD L/H"""							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	fuel75	1	101 L/H	101L/H×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	excit	1	Brushless, self-excited	Brushless,self-excited×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	altPf	1	0.8	0.8×5 08×1	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	vadj	1	≥5%	25%×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	insul	1	H	H×6	có							
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	power	1		TBD×6	tờ ghi TBD		web: N.A.				480/600 | 480/600	p49 n1399, trang p49 n772
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	power	2	550/687	550/687×6	có		web: 550/687 | 550/687 | 550/687	trang p50 n665, trang p51 n10055			520/650 | 520/650	p49 n1399, trang p49 n772
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	rpm	1	1500	1500×6	có						1500	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	volt	1	380~415	380~415×5 380-415×1	có						380~415	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	hz	1	50	50×6	có		web: 50 | 50 | 50	trang p50 n665, trang p51 n10055			50 | 50	p49 n1399, trang p49 n772
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	phase	1	3-PH	3-PH×6	có						3-PH	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	pf	1	0.8	0.8×6	có						0.8	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	fuel	1	127.8	127.8×6	có		web: 127.8 | 127.8 | 127.8	trang p50 n665, trang p51 n10055			127.8 | 127.8	p49 n1399, trang p49 n772
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	battAh	1	120	120×6	có						120	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	battN	1	2	2×6	có						2	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	auxV	1	24V	24V×3 24v×2 24Vv×1	có						24V	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	chargeA	1	35	35×6	chưa đủ dữ liệu đặt khoảng hợp lý (2 tờ đã soát có ô này, cần ≥ 5): để trống							
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	length	1	3715	3715×6	có						3310	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	length	2	5000	5000×6	có						5012	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	width	1	1455	1455×6	có						1375	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	width	2	1820	1820×6	có						1600	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	height	1	2285	2285×6	có						2230	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	height	2	2500	2500×6	có						2503	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	weight	1	4530	4530×6	có						3860	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	weight	2	6100	6100×5 8100×1	có						5520	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	tank	1	1000	1000×6	có						1000	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	tank	2	1000	1000×6	có						1000	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	engineMake	1	Cummins®	Cummins®×6	có						CUMMINS	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	engine	1	KTAA19-GBA	KTAA19-GBA×5 KTAA13-GBA×1	"khác trang web (""KTAA19-GBA"" ↔ ""KTAA19-G6A""), cần nhìn ảnh"	KTAA19-G6A	web: KTAA19-G6A | KTAA19-G6A | KTAA19-G7	trang p50 n665, trang p51 n10055			KTAA19-G6A | KTAA19-G6A	p49 n1399, trang p49 n772
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	cyl	1	6	6×4 5]×1 §×1	có						6	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	layout	1	Vertical in-line	Verticalin-line×6	có						Vertical in-line	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	cycle	1	Four stroke	Fourstroke×6	có						Four stroke	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	asp	1	Turbocharged, Air-Air Cooled	Turbocharged,Air-AirCooled×6	có						Turbocharged, Air-Air Cooled	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	bore	1	159 x 159 mm	159x159mm×5 158x159mm×1	có						159 x 159 mm	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	disp	1	18.9L	18.9L×5 188L×1	có						18.9L	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	compr	1	13.0:1	13.0:1×5 13.01×1	có						13.0:1	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	engPrime	1		TBD/1500(kW/rpm)×6	"không đủ phiếu: ""TBD/1500 (kW /rpm)"" ""TBD/1500 (kW/rpm)"""							
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	engStandby	1		610/1500(kW/rpm)×4 6810/1500(kW/rpm)×2	"không đủ phiếu: ""6810/1500 (kW /rpm)"" ""6810/1500 (kW/rpm)"" ""610/1500 (kW/rpm)"""	610/1500 (kW/rpm)						
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	gov	1	Electronic	Electronic×6	có						Electronic	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có						40°C tropical radiator	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có						50°C tropical radiator	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	oil	1	50 L	50L×6	có						50 L	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	coolant	1		TBDL×6	"không đủ phiếu: ""TBD L"""							
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	speedStab	1	≤3%	<3%×6	có						≤3%	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	start	1	Electrical	Electrical×6	có						Electrical	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	exhTemp	1	584°C	584°C×6	có						584°C	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	exhFlow	1	2054 L/S	2054L/S×6	có						2054 L/S	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	backP	1	10 kPa	10kPa×6	có						10 kPa	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	intake	1	750 L/S	750L/S×5 750L/8×1	có						750 L/S	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	fuelEsp	1	149.5 L/H	149.5L/H×6	có						149.5 L/H	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	fuel100	1	127.8 L/H	127.8L/H×6	có						127.8 L/H	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	fuel75	1	95.2 L/H	95.2L/H×5 85.2L/H×1	có						95.2 L/H	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	fuel50	1	63.9 L/H	63.9L/H×5 83.9L/H×1	có						63.9 L/H	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	excit	1	Brushless, self-excited	Brushless,self-excited×6	có						Brushless, self-excited	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	altPf	1	0.8	0.8×5 08×1	có						0.8	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	vadj	1	≥5%	25%×6	có						≥5%	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có						≤±1.0%	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	insul	1	H	H×6	có						H	p49 n1399
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	power	1		TBD×6	tờ ghi TBD		web: N.A.					
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	power	2	550/687	550/687×6	có		web: 550/687 | 550/687 | 550/687	trang p50 n665, trang p51 n10055				
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	rpm	1	1500	1500×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	volt	1	380~415	380~415×5 380-415×1	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	hz	1	50	50×6	có		web: 50 | 50 | 50	trang p50 n665, trang p51 n10055				
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	phase	1	3-PH	3-PH×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	pf	1	0.8	0.8×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	fuel	1	127.8	127.8×6	có		web: 127.8 | 127.8 | 127.8	trang p50 n665, trang p51 n10055				
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	battAh	1	120	120×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	battN	1	2	2×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	auxV	1	24V	24V×3 24v×2 24Vv×1	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	chargeA	1	35	35×6	chưa đủ dữ liệu đặt khoảng hợp lý (2 tờ đã soát có ô này, cần ≥ 5): để trống							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	length	1	3715	3715×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	length	2	5000	5000×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	width	1	1455	1455×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	width	2	1820	1820×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	height	1	2285	2285×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	height	2	2500	2500×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	weight	1	4550	4550×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	weight	2	6200	6200×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	tank	1	1000	1000×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	tank	2	1000	1000×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	engineMake	1	Cummins®	Cummins®×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	engine	1	KTAA19-G7	KTAA19-G7×6	có	KTAA19-G7	web: KTAA19-G7 | KTAA19-G6A | KTAA19-G7	trang p50 n665, trang p51 n10055				
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	cyl	1	6	6×4 5]×1 §×1	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	layout	1	Vertical in-line	Verticalin-line×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	cycle	1	Four stroke	Fourstroke×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	asp	1	Turbocharged, Air-Air Cooled	Turbocharged,Air-AirCooled×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	bore	1	159 x 159 mm	159x159mm×5 158x159mm×1	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	disp	1	18.9L	18.9L×5 188L×1	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	compr	1	13.0:1	13.0:1×5 13.01×1	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	engPrime	1		TBD/1500(kW/rpm)×6	"không đủ phiếu: ""TBD/1500 (kW /rpm)"" ""TBD/1500 (kW/rpm)"""							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	engStandby	1		610/1500(kW/rpm)×4 6810/1500(kW/rpm)×2	"không đủ phiếu: ""6810/1500 (kW /rpm)"" ""6810/1500 (kW/rpm)"" ""610/1500 (kW/rpm)"""	610/1500 (kW/rpm)						
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	gov	1	Electronic	Electronic×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	oil	1	50 L	50L×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	coolant	1		TBDL×6	"không đủ phiếu: ""TBD L"""							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	speedStab	1	≤3%	<3%×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	start	1	Electrical	Electrical×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	exhTemp	1	584°C	584°C×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	exhFlow	1	2054 L/S	2054L/S×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	backP	1	10 kPa	10kPa×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	intake	1	750 L/S	750L/S×5 750L/8×1	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	fuelEsp	1	149.5 L/H	149.5L/H×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	fuel100	1	127.8 L/H	127.8L/H×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	fuel75	1	95.2 L/H	95.2L/H×5 85.2L/H×1	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	fuel50	1	63.9 L/H	63.9L/H×5 83.9L/H×1	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	excit	1	Brushless, self-excited	Brushless,self-excited×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	altPf	1	0.8	0.8×5 08×1	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	vadj	1	≥5%	25%×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	insul	1	H	H×6	có							
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	power	1		TBD×6	tờ ghi TBD		web: N.A.		1000/ 1250 | 1000/1250	p60 n1491, trang p60 n274		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	power	2	1000/ 1250	1000/1250×5 1000/1260×1	có		web: 1000/1250 | 1000/1250	trang p59 n10082	1100/ 1375 | 1100/1375	p60 n1491, trang p60 n274	1100/1375	p538 (cổng nhận, chưa nạp)
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	rpm	1	1500	1500×6	có				1500	p60 n1491	1800	p538 (cổng nhận, chưa nạp)
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	volt	1	380~415	380~415×5 380-415×1	có				380~415	p60 n1491	400	p538 (cổng nhận, chưa nạp)
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	hz	1	50	50×6	có		web: 50 | 50	trang p59 n10082	50 | 50	p60 n1491, trang p60 n274	60	p538 (cổng nhận, chưa nạp)
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	phase	1	3-PH	3-PH×6	có				3-PH	p60 n1491	3-PH	p538 (cổng nhận, chưa nạp)
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	pf	1	0.8	0.8×6	có				0.8	p60 n1491	0.8	p538 (cổng nhận, chưa nạp)
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	fuel	1	256	256×6	có		web: 256 | 256	trang p59 n10082	254 | 254	p60 n1491, trang p60 n274	243	p538 (cổng nhận, chưa nạp)
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	battAh	1	120	120×6	có				120	p60 n1491	120	p538 (cổng nhận, chưa nạp)
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	battN	1	4	4×6	có				4	p60 n1491	4	p538 (cổng nhận, chưa nạp)
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	auxV	1	24V	24V×3 24v×2 24Vv×1	có				24V	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	chargeA	1	35	35×6	chưa đủ dữ liệu đặt khoảng hợp lý (2 tờ đã soát có ô này, cần ≥ 5): để trống							
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	length	1	4340	4340×6	có				4960	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	length	2	5816	5816×6	có				6058	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	width	1	2030	2030×6	có				2060	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	width	2	2230	2230×6	có				2438	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	height	1	2165	2165×5 2185×1	có				2250	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	height	2	2498	2498×5 2488×1	có				2591	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	weight	1	7450	7450×6	có				10390	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	weight	2	8150	8150×6	có				12400	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	tank	1		TBD×6	tờ ghi TBD							
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	tank	2		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	engineMake	1	Cummins®	Cummins®×6	có				CUMMINS	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	engine	1		KTA38-G9×3 KTA38-GS×2 KTA38-G3×1	"không đủ phiếu: ""KTA38-GS"" ""KTA38-G9"" ""KTA38-G3"""	KTA38-G9	web: KTA38-G9 | KTA38-G9	trang p59 n10082	KTA50-G3 | KTA50-G3	p60 n1491, trang p60 n274		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	cyl	1	12	12×6	có				16	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	layout	1	60° V	60°V×6	có				60° V	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	cycle	1	Four stroke	Fourstroke×6	có				Four stroke	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	asp	1	Turbocharged, aftercooled	Turbocharged,aftercooled×6	có				Turbocharged, Aftercooled	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	bore	1	159 x 159 mm	159x159mm×5 158x159mm×1	có				159 x 159 mm	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	disp	1	37.8L	37.8L×6	có				50.3 L	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	compr	1	14.5:1	14.5:1×5 14.5.1×1	có				13.9:1	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	engPrime	1		NA/1500(kW/rpm)×4 NA/1500(kW,/rpm)×1 NA/1500(KW,/rpm)×1	"không đủ phiếu: ""NA/1500 (kW ,/rpm)"" ""NA/1500 (kW /rpm)"" ""NA/ 1500 (KW,/rpm)"" ""NA/1500 (kW/rpm)"""				1097/1500 (kW/rpm)	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	engStandby	1	1089/1500 (kW /rpm)	1089/1500(kW/rpm)×5 1089/1500(kW/rpm]×1	có				1227/1500 (kW /rpm)	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	gov	1	Electronic	Electronic×6	có				Electronic	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có				40°C tropical radiator	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có				50°C tropical radiator	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	oil	1	114 L	114L×6	có				177 L	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	coolant	1	229 L	229L×6	có							
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	speedStab	1	≤3%	<3%×6	có				≤3%	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	start	1	Electrical	Electrical×6	có				Electrical	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	fuelEsp	1	256 L/H	256L/H×6	có				282 L/H	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	fuel100	1	256 L/H	256L/H×6	có				254 L/H	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	fuel75	1	196 L/H	196L/H×6	có				195 L/H	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	fuel50	1	137 L/H	137L/H×6	có				138 L/H	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	excit	1	Brushless, self-excited	Brushless,self-excited×6	có				Brushless, self-excited	p60 n1491	Brushless, self-excited	p538 (cổng nhận, chưa nạp)
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	altPf	1	0.8	0.8×5 08×1	có				0.8	p60 n1491	0.8	p538 (cổng nhận, chưa nạp)
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	vadj	1	≥5%	25%×6	có				≥5%	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có				≤±1.0%	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	insul	1	H	H×6	có				H	p60 n1491		
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	power	1	2690/ 3363	2690/3363×5 2680/3363×1	có		web: 2690/3363 | 2690/3363	trang p80 n712	2200/ 2750 | 2200/2750	p79 n1027, trang p79 n471		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	power	2	3010/ 3763	3010/3763×6	có		web: 3010/3763 | 3010/3763	trang p80 n712	2400/ 3000 | 2400/3000	p79 n1027, trang p79 n471		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	rpm	1	1500	1500×6	có				1500	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	volt	1	380~415	380~415×5 380-415×1	có				380~415	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	hz	1	50	50×6	có		web: 50 | 50	trang p80 n712	50 | 50	p79 n1027, trang p79 n471		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	phase	1	3-PH	3-PH×6	có				3-PH	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	pf	1	0.8	0.8×6	có				0.8	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	fuel	1		645×4 845×2	"không đủ phiếu: ""845"" ""645"""	645	web: 645 | 645	trang p80 n712	528 | 528	p79 n1027, trang p79 n471		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	battAh	1	120	120×6	có				120	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	battN	1	4	4×6	có				4	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	auxV	1	24V	24V×3 24v×2 24Vv×1	có				24V	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	chargeA	1	55	55×6	chưa đủ dữ liệu đặt khoảng hợp lý (2 tờ đã soát có ô này, cần ≥ 5): để trống							
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	length	1	6850	6850×6	có				6745	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	length	2	12192	12192×6	có				12192	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	width	1	2400	2400×6	có							
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	width	2	2438	2438×6	có							
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	height	1	3400	3400×6	có				3330	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	height	2	2896	2896×5 2886×1	có				2896	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	weight	1	25000	25000×6	có				18850	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	weight	2	28800	28800×6	có				24580	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	tank	1		TBD×5 T8D×1	chỉ đọc được một cột: TBD | 2000							
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	tank	2	2000	2000×6	không							
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	engineMake	1	Cummins®	Cummins®×5 Cummins’×1	có				CUMMINS	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	engine	1	QSK95-G4	QSK95-G4×6	có	QSK95-G4	web: QSK95-G4 | QSK95-G4	trang p80 n712	QSK78-G9 | QSK78-G9	p79 n1027, trang p79 n471		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	cyl	1	16	16×5 18×1	có				18	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	layout	1		Vv×3 \Y×2 \%×1	"ô có 1 nét chữ, chữ đọc ""Vv"" cần 2"							
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	cycle	1	Four stroke	Fourstroke×6	có				Four stroke	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	asp	1			mực chạm mép dưới của ô (ô bị cắt)							
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	bore	1	190 x 210 mm	190x210mm×6	có				170 x 190 mm	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	disp	1	95.3L	95.3L×6	có				77.6L	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	compr	1	15.5:1	15.5:1×5 15.5.1×1	có				15.5:1	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	engPrime	1	2883/1500 (kW /rpm)	2883/1500(kW/rpm)×5 2883/1500(KW/rpm)×1	có				2304/1500 (kW /rpm)	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	engStandby	1	3245/1500 (kW /rpm)	3245/1500(kW/rpm)×5 3245/1500(KW/rpm)×1	có				2539/1500 (kW /rpm)	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có				40°C tropical radiator	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có				50°C tropical radiator	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	oil	1	647L	647L×3 B847L×2 B47L×1	có				466L	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	speedStab	1	≤1%	<1%×6	có				≤1%	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	start	1	Electrical	Electrical×6	có				Electrical	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	exhFlow	1	8572 L/S	8572L/S×6	có				6924 L/S	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	intake	1	3904 L/S	3904L/S×6	có				3105 L/S	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	fuelEsp	1	731 L/H	731L/H×6	có				569 L/H	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	fuel100	1		645L/H×4 845L/H×2	"không đủ phiếu: ""845 L/H"" ""645 L/H"" ""645L/H"""	645 L/H			528 L/H	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	fuel75	1	483 L/H	483L/H×6	có							
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	fuel50	1	333L/H	333L/H×6	có				291L/H	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	excit	1	Brushless, self-excited	Brushless,self-excited×6	có				Brushless, self-excited	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	altPf	1	0.8	0.8×5 08×1	có				0.8	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	vadj	1	≥5%	25%×6	có				≥5%	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có				≤±1.0%	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	insul	1	H	H×6	có				H	p79 n1027		
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	power	1	48/60	48/60×6	có		web: 58/72.5 | 58/72.5	trang p178 n806			67/84	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	power	2	52/65	52/65×6	có		web: 64/80 | 64/80	trang p178 n806			74/92	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	rpm	1	1500	1500×6	có						1800	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	volt	1	380~415	380~415×5 380-415×1	có						220-480	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	hz	1	50	50×6	có		web: 50 | 50	trang p178 n806			60	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	phase	1	3-PH	3-PH×6	có						3-PH	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	pf	1	0.8	0.8×6	có						0.8	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	fuel	1	18.1	18.1×6	có		web: 18.1 | 18.1	trang p178 n806			20	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	startKw	1	6	6×4 §]×1 B×1	có						6	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	battAh	1	80	80×6	có						80	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	battN	1	2	2×6	có						2	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	auxV	1	24V	24Vv×2 24V×2 24v×2	có						24V	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	length	1	2100	2100×6	có						2100	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	length	2	2450	2450×6	có						2450	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	width	1	1040	1040×6	bản có vỏ nhỏ hơn bản trần	1040						
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	width	2	960	960×6	không	960						
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	height	1	1560	1560×5 1580×1	có						1560	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	height	2	1200	1200×6	có						1200	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	weight	1		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	weight	2		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	tank	1		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	tank	2		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	engineMake	1	DEUTZ®	DEUTZ®×6	có						DEUTZ	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	engine	1	BF4M2012C G1	BF4M2012CG1×4 BFAM2012CG1×1 BF4AM2012CG1×1	có	BF4M2012C G1	web: BF4M2012C G1 | BF4M2012C G1	trang p178 n806			BF4M2012C G1	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	cyl	1	4	4×6	thiếu một trong ba số nên không kiểm được							
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	layout	1	Vertical in-line	Verticalin-line×5 Verticalinine×1	có						Vertical in-line	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	cycle	1	Four stroke	Fourstroke×6	có						Four stroke	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	asp	1	Turbocharged	Turbocharged×6	có						Turbocharged	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	bore	1	101*126 mm	101*126mm×5 101*1268mm×1	thiếu một trong ba số nên không kiểm được							
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	disp	1		4.04L×4 404L×2	"không đủ phiếu: ""4.04 L"" ""404L"" ""404 L"""	4.04 L						
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	compr	1	19:1	19:1×5 18:1×1	có						19:1	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	engPrime	1	71/1500 (kW /rpm)	71/1500(kW/rpm)×5 71/1500(KW/rpm)×1	có						79/1800 (kW /rpm)	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	engStandby	1	74.9/1500 (kW /rpm)	74.9/1500(kW/rpm)×6	có						88/1800 (kW/rpm)	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	gov	1	ECU	ECU×6	có						Electronic	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có						40°C tropical radiator	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có						50°C tropical radiator	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	oil	1		85L×4 8.5L×2	"không đủ phiếu: ""85L"" ""8.5L"""							
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	coolant	1	6L	BL×4 6L×2	có						6L	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	speedStab	1		<+5%×3 <x5%×2 <#5%×1	"phần sau ký hiệu có 6 nét chữ, chữ đọc: ""<x5%"" ""<#5%"" ""<+5%"""							
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	start	1	Electrical	Electrical×6	có						Electrical	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	exhTemp	1		600°C×4 800°C×2	"không đủ phiếu: ""800°C"" ""600°C"""						540°C	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	exhFlow	1	829 m3/h	829m3/h×6	có						1071 m3/h	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	backP	1	30 mbar	30mbar×6	có						30 mbar	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	intake	1	267.4 m3/h	267.4m3/h×6	có						335 m3/h	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	fuelEsp	1		TBD×6	tờ ghi TBD							
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	fuel100	1	18.1 L/H	18.1L/H×6	có						20 L/H	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	fuel75	1	13.3 L/H	13.3L/H×6	có						14.8 L/H	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	fuel50	1		8.9L/H×4 89L/H×2	"không đủ phiếu: ""8.9 L/H"" ""8.9L/H"" ""89 L/H"""	8.9 L/H					10.1 L/H	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	excit	1	Brushless, self-excited	Brushless,self-excited×6	có						Brushless, self-excited	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	altPf	1	0.8	0.8×5 08×1	có						0.8	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	vadj	1	≥5%	25%×6	có						≥5%	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có						≤±1.0%	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	insul	1	H	H×6	có						H	p834 n1310
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	power	1	90/112	90/112×5 80/112×1	có		web: 90/112 | 90/112	trang p181 n610	80/100 | 80/100	p180 (cổng nhận, chưa nạp), trang p180 n623	100/125	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	power	2	96/120	96/120×6	có		web: 96/120 | 96/120	trang p181 n610	88/110 | 88/110	p180 (cổng nhận, chưa nạp), trang p180 n623	110/138	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	rpm	1	1500	1500×6	có				1500	p180 (cổng nhận, chưa nạp)	1800	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	volt	1	380~415	380~415×5 380-415×1	có				380~415	p180 (cổng nhận, chưa nạp)	220-480	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	hz	1	50	50×6	có		web: 50 | 50	trang p181 n610	50 | 50	p180 (cổng nhận, chưa nạp), trang p180 n623	60	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	phase	1	3-PH	3-PH×6	có				3-PH	p180 (cổng nhận, chưa nạp)	3-PH	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	pf	1	0.8	0.8×6	có				0.8	p180 (cổng nhận, chưa nạp)	0.8	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	fuel	1	26.1	26.1×6	có		web: 26.1 | 26.1	trang p181 n610	24.2 | 24.2	p180 (cổng nhận, chưa nạp), trang p180 n623	29.1	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	startKw	1	6	6×4 §]×1 B×1	có				6	p180 (cổng nhận, chưa nạp)	6	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	battAh	1	80	80×6	có				80	p180 (cổng nhận, chưa nạp)	80	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	battN	1	2	2×6	có				2	p180 (cổng nhận, chưa nạp)	2	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	auxV	1	24V	24Vv×2 24V×2 24v×2	có				24V	p180 (cổng nhận, chưa nạp)	24V	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	length	1	2200	2200×6	có				2200	p180 (cổng nhận, chưa nạp)	2200	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	length	2	2900	2900×6	có				2900	p180 (cổng nhận, chưa nạp)	2900	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	width	1	1040	1040×6	có				1040	p180 (cổng nhận, chưa nạp)	1040	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	width	2	1100	1100×6	có				1100	p180 (cổng nhận, chưa nạp)	1100	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	height	1	1560	1560×5 1580×1	có				1560	p180 (cổng nhận, chưa nạp)	1560	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	height	2	1620	1620×6	có				1620	p180 (cổng nhận, chưa nạp)	1620	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	weight	1		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	weight	2		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	tank	1		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	tank	2		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	engineMake	1	DEUTZ®	DEUTZ®×6	có				DEUTZ	p180 (cổng nhận, chưa nạp)	DEUTZ	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	engine	1		BF4M1013ECG2×3 BF4AM1013ECG2×2 BFAM1013ECG2×1	"không đủ phiếu: ""BF4M1013EC G2"" ""BFAM1013EC G2"" ""BF4AM1013EC G2"""	BF4M1013EC G2	web: BF4M1013EC G2 | BF4M1013EC G2	trang p181 n610	BF4M1013EC G1	trang p180 n623		
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	cyl	1	4	4×6	có				4	p180 (cổng nhận, chưa nạp)	4	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	layout	1	Vertical in-line	Verticalin-line×5 Verticalinine×1	có				Vertical in-line	p180 (cổng nhận, chưa nạp)	Vertical in-line	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	cycle	1	Four stroke	Fourstroke×6	có				Four stroke	p180 (cổng nhận, chưa nạp)	Four stroke	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	asp	1	Turbocharged	Turbocharged×6	có				Turbocharged	p180 (cổng nhận, chưa nạp)	Turbocharged	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	bore	1	108*130 mm	108*130mm×6	có				108*130 mm	p180 (cổng nhận, chưa nạp)	108*130 mm	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	disp	1	4.76 L	4.76L×4 4.786L×1 476L×1	có				4.76 L	p180 (cổng nhận, chưa nạp)	4.76 L	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	compr	1	19:1	19:1×5 18:1×1	có				19:1	p180 (cổng nhận, chưa nạp)	19:1	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	engPrime	1	105/1500 (kW /rpm)	105/1500(kW/rpm)×5 105/1500(KW/rpm)×1	có				97/1500 (kW/rpm)	p180 (cổng nhận, chưa nạp)	115/1800 (kW/rpm)	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	engStandby	1		1186/1500(KW/rpm)×2 116/1500(kW/rpm)×2 116/500(KW/rpm)×1 1116/1500(kW/rpm)×1	"không đủ phiếu: ""1186/1500 (KW /rpm)"" ""116/500 (KW /rpm)"" ""116/1500 (kW /rpm)"" ""1116/1500 (kW /rpm)"""	116/1500 (kW/rpm)			102/1500 (kW/rpm)	p180 (cổng nhận, chưa nạp)	125/1800 (kW/rpm)	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	gov	1	ECU	ECU×6	có				ECU	p180 (cổng nhận, chưa nạp)	Electronic	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có				40°C tropical radiator	p180 (cổng nhận, chưa nạp)	40°C tropical radiator	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có				50°C tropical radiator	p180 (cổng nhận, chưa nạp)	50°C tropical radiator	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	oil	1	11L	11L×3 ML×2 1ML×1	có				11L	p180 (cổng nhận, chưa nạp)	11L	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	coolant	1	7.4L	7.4L×3 74×1 74L×1 741L×1	có				7.4L	p180 (cổng nhận, chưa nạp)	7.4L	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	speedStab	1		<+5%×3 <x5%×2 <#5%×1	"phần sau ký hiệu có 6 nét chữ, chữ đọc: ""<x5%"" ""<#5%"" ""<+5%"""							
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	start	1	Electrical	Electrical×6	có				Electrical	p180 (cổng nhận, chưa nạp)	Electrical	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	exhTemp	1	560°C	560°C×6	có				560°C	p180 (cổng nhận, chưa nạp)	520°C	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	exhFlow	1	1225 m3/h	1225m3/h×6	có				1102 m3/h	p180 (cổng nhận, chưa nạp)	1456 m3/h	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	backP	1	30 mbar	30mbar×6	có				30 mbar	p180 (cổng nhận, chưa nạp)	30 mbar	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	intake	1	433 m3/h	433m3/h×6	có				365 m3/h	p180 (cổng nhận, chưa nạp)	514 m3/h	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	fuelEsp	1		TBD×6	tờ ghi TBD							
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	fuel100	1	26.1 L/H	26.1L/H×6	có				24.2 L/H	p180 (cổng nhận, chưa nạp)	29.1 L/H	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	fuel75	1	19.3 L/H	19.3L/H×6	có				18 L/H	p180 (cổng nhận, chưa nạp)	21.5 L/H	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	fuel50	1	12.9 L/H	12.9L/H×5 128L/H×1	có				12.2 L/H	p180 (cổng nhận, chưa nạp)	14.7 L/H	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	excit	1	Brushless, self-excited	Brushless,self-excited×6	có				Brushless, self-excited	p180 (cổng nhận, chưa nạp)	Brushless, self-excited	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	altPf	1	0.8	0.8×5 08×1	có				0.8	p180 (cổng nhận, chưa nạp)	0.8	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	vadj	1	≥5%	25%×6	có				≥5%	p180 (cổng nhận, chưa nạp)	≥5%	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có				≤±1.0%	p180 (cổng nhận, chưa nạp)	≤±1.0%	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	insul	1	H	H×6	có				H	p180 (cổng nhận, chưa nạp)	H	p837 (cổng nhận, chưa nạp)
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	power	1	320/400	320/400×6	có		web: 320/400 | 300/375 | 320/400 | 300/375	p222 n1089, trang p223 n718, trang p222 n759				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	power	2	350/437.5	350/437.5×6	có		web: 350/437.5 | 320/400 | 350/437.5 | 320/400	p222 n1089, trang p223 n718, trang p222 n759				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	rpm	1	1500	1500×6	có		1500	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	volt	1	380~415	380~415×5 380-415×1	có		380~415	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	hz	1	50	50×6	có		web: 50 | 50 | 50 | 50	p222 n1089, trang p223 n718, trang p222 n759				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	phase	1	3-PH	3-PH×6	có		3-PH	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	pf	1	0.8	0.8×6	có		0.8	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	fuel	1	85.6	85.6×6	có		web: 85.6 | 82.6 | 85.6 | 82.6	p222 n1089, trang p223 n718, trang p222 n759				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	startKw	1	8.5	8.5×6	có		8.5	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	battAh	1	120	120×6	có		120	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	battN	1	2	2×6	có		2	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	auxV	1	24V	24v×3 24Vv×2 24V×1	có		24V	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	length	1	2990	2990×6	có		2990	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	length	2	4212	4212×6	có		4212	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	width	1	1300	1300×6	có		1300	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	width	2	1500	1500×6	có		1500	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	height	1	1709	1709×6	có		1709	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	height	2	2236	2236×6	có		2236	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	weight	1	2634	2634×6	có							
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	weight	2	3812	3812×6	có							
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	tank	1		NA×6	tờ ghi NA							
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	tank	2	650	650×5 850×1	có		650	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	engineMake	1	Weichai®	Weichai®×6	có		WEICHAI	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	engine	1	WP 13D405E200	WP13D405E200×6	có	WP13D405E200	web: WP13D405E200 | WP13D385E200 | WP13D405E200 | WP13D385E200	p222 n1089, trang p223 n718, trang p222 n759				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	cyl	1	6	6×5 5]×1	có		6	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	layout	1		In-line×3 Inline×2 In-ine×1	"không đủ phiếu: ""In-line"" ""In-ine"" ""Inline"""							
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	cycle	1	Four stroke	Fourstroke×6	có		Four stroke	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	asp	1	Turbocharged and aftercooled	Turbochargedandaftercooled×6	có		Turbocharged and aftercooled	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	bore	1	127x165 mm	127x165mm×5 127x185mm×1	có		127x165 mm	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	disp	1	12.54 L	12.54L×6	có		12.54 L	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	compr	1		16:01×6	"tờ in ""16:01"" (lỗi in tỉ số nén): để trống"							
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	engPrime	1	368/1500 (kW /rpm)	368/1500(kW/rpm)×4 368/1500(KW/rpm]×1 368/1500(KW/rpm)×1	có		350/1500 (kW /rpm)	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	engStandby	1	405/1500 (kW /rpm)	405/1500(kW/rpm)×4 405/1500(KW/rpm)×1 405,/1500(kW/rpm)×1	có		385/1500 (kW /rpm)	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	gov	1	Electronic	Electronic×6	có		Electronic	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có		40°C tropical radiator	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có		50°C tropical radiator	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	oil	1	36 L	36L×6	có		36 L	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	coolant	1	25L	25L×4 251.×1 251×1	có		25L	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	speedStab	1	≤5%	<5%×6	có		≤5%	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	start	1	Electrical	Electrical×6	có		Electrical	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	exhTemp	1	580°C	580°C×6	có		740°C	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	exhFlow	1		1845kg/h×6	"không đủ phiếu: ""1845 kg/h"""							
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	backP	1	7.5 kPa	7.5kPa×6	có		7.5 kPa	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	intake	1		1899kg/h×5 1898kg/h×1	"không đủ phiếu: ""1899 kg/h"" ""1898 kg/h"""							
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	fuelEsp	1	93.8 L/H	93.8L/H×6	có		90.1 L/H	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	fuel100	1	85.6 L/H	85.6L/H×6	có		82.6 L/H	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	fuel75	1	62.7 L/H	62.7L/H×6	có		60 L/H	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	fuel50	1	42.6 L/H	42.6L/H×4 42.8L/H×1 426L/H×1	có		40.3 L/H	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	excit	1	Brushless, self-excited	Brushless,self-excited×6	có		Brushless, self-excited	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	altPf	1	0.8	0.8×5 08×1	có		0.8	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	vadj	1	≥5%	25%×6	có		≥5%	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có		≤±1.0%	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	insul	1	H	H×6	có		H	p222 n1089				
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	power	1	120/150	120/150×6	có		web: 120/150 | 120/150	trang p403 n460	100/125 | 100/125	p402 n1432, trang p402 n473		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	power	2	132/165	132/165×6	có		web: 132/165 | 132/165	trang p403 n460	110/138 | 110/138	p402 n1432, trang p402 n473		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	rpm	1	1500	1500×6	có				1500	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	volt	1	380~415	380~415×5 380-415×1	có				380~415	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	hz	1	50	50×6	có		web: 50 | 50	trang p403 n460	50 | 50	p402 n1432, trang p402 n473		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	phase	1	3-PH	3-PH×6	có				3-PH	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	pf	1	0.8	0.8×6	có				0.8	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	fuel	1	34.4	34.4×6	có		web: 34.4 | 34.4	trang p403 n460	30.7 | 30.7	p402 n1432, trang p402 n473		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	startKw	1	6	6×3 §]×1 B×1 §×1	có				6	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	battAh	1	120	120×6	có				120	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	battN	1	2	2×6	có				2	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	auxV	1	24V	24v×3 24Vv×2 24V×1	có				24V	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	length	1	2360	2360×6	có				2350	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	length	2	3200	3200×6	có				3180	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	width	1	920	920×6	có				920	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	width	2	1130	1130×6	có				1130	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	height	1	1400	1400×6	chỉ đọc được một cột: 1400 | 1850							
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	height	2		1650×4 1850×2	"không đủ phiếu: ""1850"" ""1650"""	1650						
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	weight	1		1600×4 1800×2	chỉ đọc được một cột: 1800 | 1830	1600			1470	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	weight	2	1830	1830×6	không				1750	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	tank	1	300	300×6	có				230	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	tank	2	300	300×6	có				230	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	engineMake	1	FAWDE®	FAWDE®×6	có				FAWDE	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	engine	1	CABDF2-19D	CABDF2-19D×6	"mã đọc ""CABDF2-19D"" chỉ khác web ""CA6DF2-19D"" ở chữ dễ lẫn (6 / 8 / B, G / GB): coi như chưa đọc được"	CA6DF2-19D	web: CA6DF2-19D | CA6DF2-19D	trang p403 n460	CA6DF2-17D | CA6DF2-17D	p402 n1432, trang p402 n473		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	cyl	1	6	6×5 5]×1	có				6	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	layout	1	Vertical in-line	Verticalin-line×5 Verticalinine×1	có				Vertical in-line	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	cycle	1	Four stroke	Fourstroke×6	có				Four stroke	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	asp	1		TC×6	"không đủ phiếu: ""TC"""							
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	bore	1	110 * 125 mm	110*125mm×6	có				110 * 125 mm	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	disp	1	7.13 L	7.13L×4 7131L×1 7.3L×1	có				7.13 L	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	compr	1	17.5:1	17.5:1×3 17.5.1×3	có							
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	engPrime	1	140/1500 (kW/rpm)	140/1500(kW/rpm)×6	có				125 /1500 (kW /rpm)	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	engStandby	1	154/1500 (kW/rpm)	154/1500(kW/rpm)×6	có				138 /1500 (kW /rpm)	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	gov	1		E×6	"không đủ phiếu: ""E"""							
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có				40°C tropical radiator	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có				50°C tropical radiator	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	oil	1	24 L	24L×6	có				24 L	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	coolant	1	10L	10L×6	có							
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	speedStab	1	≤3%	<3%×6	có				≤3%	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	start	1	Electrical	Electrical×6	có				Electrical	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	exhTemp	1	470°C	470°C×6	có				460°C	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	exhFlow	1	425 L/S	425L/S×3 4251/8×1 4251/5×1 4251/85×1	có				373.33 L/S	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	backP	1		6.3kPa×4 8.3kPa×2	"không đủ phiếu: ""8.3 kPa"" ""6.3 kPa"""							
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	intake	1	176.67 L/S	176.67L/S×5 1786.67L/S×1	có				151.67 L/S	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	fuelEsp	1	37.504 L/H	37.504L/H×6	có				33.445 L/H	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	fuel100	1	33.765 L/H	33.765L/H×6	33.765 L/h không hợp 34.4 L/h ở 100 %	33.765 L/H						
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	fuel75	1	25.324 L/H	25.324L/H×6	có				22.721 L/H	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	fuel50	1	17.706 L/H	17.706L/H×5 17.7086L/H×1	có				15.882 L/H	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	excit	1	Brushless, self-excited	Brushless,self-excited×6	có				Brushless, self-excited	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	altPf	1	0.8	0.8×5 08×1	có				0.8	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	vadj	1	≥5%	25%×6	có				≥5%	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có				≤±1.0%	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	insul	1	H	H×6	có				H	p402 n1432		
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	power	1	36/45	36/45×6	có		web: 36/45 | 36/45	trang p440 n10007	32/40 | 32/40	p439 (cổng nhận, chưa nạp), trang p439 n996		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	power	2	40/50	40/50×6	có		web: 40/50 | 40/50	trang p440 n10007	35/44 | 35/44	p439 (cổng nhận, chưa nạp), trang p439 n996		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	rpm	1	1500	1500×6	có				1500	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	volt	1	380~415	380~415×5 380-415×1	có				380~415	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	hz	1	50	50×6	có		web: 50 | 50	trang p440 n10007	50 | 50	p439 (cổng nhận, chưa nạp), trang p439 n996		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	phase	1	3-PH	3-PH×6	có				3-PH	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	pf	1	0.8	0.8×6	có				0.8	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	fuel	1	10.7	10.7×6	có		web: 10.7 | 10.7	trang p440 n10007	9.3 | 9.3	p439 (cổng nhận, chưa nạp), trang p439 n996		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	startKw	1	3.7	3.7×5 37×1	có				3	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	battAh	1	80	80×6	có				80	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	battN	1	1	1×6	có				1	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	auxV	1	12V	12V×2 12v×2 ev×1 12Vv×1	có				12V	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	length	1		1650×4 1850×2	chỉ đọc được một cột: 1850 | 2100	1650						
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	length	2	2100	2100×6	không							
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	width	1	650	650×5 850×1	có				650	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	width	2	860	860×6	có				860	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	height	1	1030	1030×6	có				1030	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	height	2	1100	1100×6	có				1100	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	weight	1	645	645×5 845×1	có							
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	weight	2	765	765×6	có							
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	tank	1	100	100×6	có				100	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	tank	2	80	80×6	có				80	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	engineMake	1	Baudouin®	Baudouin®×6	có				BAUDOUIN	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	engine	1		4MOBG50/5×3 4M0BG50/5×2 4M06G50/5×1	"không đủ phiếu: ""4MOBG50/5"" ""4M06G50/5"" ""4M0BG50/5"""	4M06G50/5	web: 4M06G50/5 | 4M06G50/5	trang p440 n10007	4M06G44/5	trang p439 n996		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	cyl	1	4	4×6	có				4	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	layout	1	In line	Inline×6	có				In line	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	cycle	1	Four stroke	Fourstroke×6	có				Four stroke	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	asp	1	Turbocharged and Aftercooled	TurbochargedandAftercooled×6	có				Turbocharged	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	bore	1	89 x 92 mm	89x92mm×5 89x82mm×1	có				89 x 92 mm	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	disp	1	2.3L	2.3L×6	có				2.3L	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	compr	1	17.5:1	17.5:1×3 17.51×1 17.5.1×1 17.57×1	có				17.5:1	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	engPrime	1	44/1500 (kW /rpm)	44/1500(kW/rpm)×5 44/1500(kW,/rpm)×1	có				36/1500 (kW /rpm)	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	engStandby	1	48/1500 (kW /rpm)	48/1500(kW/rpm)×5 48/1300(kW/rpm)×1	có				40/1500 (kW /rpm)	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	gov	1	Electronic	Electronic×6	có				Electronic	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có				40°C tropical radiator	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có				50°C tropical radiator	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	oil	1	9.5L	9.5L×5 85.×1	có							
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	coolant	1	5L	5L×4 5×1 BL×1	có				5L	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	speedStab	1	≤5%	<5%×6	có				≤5%	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	start	1	Electrical	Electrical×6	có				Electrical	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	exhTemp	1	700°C	700°C×6	có				700°C	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	exhFlow	1	8.82 m3/min	8.82m3/min×6	có				7.26 m3/min	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	backP	1	80 mBar	80mBar×6	có				80 mBar	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	intake	1	2.6 m3/min	2.6m3/min×6	có							
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	fuelEsp	1	11.8 L/H	11.8L/H×6	có							
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	fuel100	1	10.7 L/H	10.7L/H×6	có				9.3 L/H	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	fuel75	1	7.8L/H	7.8L/H×6	có				6.8 L/H	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	fuel50	1		54L/H×3 5.4L/H×3	"không đủ phiếu: ""54L/H"" ""5.4 L/H"" ""5.4L/H"""	5.4 L/H						
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	excit	1	Brushless, self-excited	Brushless,self-excited×6	có				Brushless, self-excited	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	altPf	1	0.8	0.8×5 08×1	có				0.8	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	vadj	1	≥5%	25%×6	có				≥5%	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có				≤±1.0%	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	insul	1	H	H×6	có				H	p439 (cổng nhận, chưa nạp)		
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	power	1	320/400	320/400×6	có		web: 320/400 | 320/400	trang p452 n351	300/375 | 300/375	p451 (cổng nhận, chưa nạp), trang p451 n435		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	power	2	352/440	352/440×6	có		web: 352/440 | 352/440	trang p452 n351	320/400 | 320/400	p451 (cổng nhận, chưa nạp), trang p451 n435		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	rpm	1	1500	1500×6	có				1500	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	volt	1	380~415	380~415×5 380-415×1	có				380~415	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	hz	1	50	50×6	có		web: 50 | 50	trang p452 n351	50 | 50	p451 (cổng nhận, chưa nạp), trang p451 n435		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	phase	1	3-PH	3-PH×6	có				3-PH	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	pf	1	0.8	0.8×6	có				0.8	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	fuel	1	85	85×6	có		web: 85 | 85	trang p452 n351	82.1 | 82.1	p451 (cổng nhận, chưa nạp), trang p451 n435		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	startKw	1		54×3 5.4×3	"không đủ phiếu: ""54"" ""5.4"""				7.5	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	battAh	1	120	120×6	có				120	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	battN	1	2	2×6	có				2	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	auxV	1	24V	24v×3 24Vv×2 24V×1	có				24V	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	length	1	2990	2990×6	có				2990	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	length	2	4212	4212×6	có				4212	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	width	1	1300	1300×6	có				1300	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	width	2	1500	1500×6	có				1500	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	height	1	1790	1790×6	có				1790	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	height	2	2236	2236×6	có				2236	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	weight	1	2634	2634×6	có							
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	weight	2	3812	3812×6	có							
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	tank	1		NA×6	tờ ghi NA							
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	tank	2	650	650×5 850×1	có				650	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	engineMake	1	Baudouin®	Baudouin®×6	có				BAUDOUIN	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	engine	1		BM21G440/5×2 6M21G440/5×2 B6M21G440/5×2	"không đủ phiếu: ""BM21G440/5"" ""6M21G440/5"" ""B6M21G440/5"""	6M21G440/5	web: 6M21G440/5 | 6M21G440/5	trang p452 n351	6M21G400/5	trang p451 n435		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	cyl	1	6	6×3 5]×1 8×1 §×1	có				6	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	layout	1	In line	Inline×6	có				In line	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	cycle	1	Four stroke	Fourstroke×6	có				Four stroke	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	asp	1	Turbocharged and Aftercooled	TurbochargedandAftercooled×6	có				Turbocharged and Aftercooled	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	bore	1	127 x 165 mm	127x165mm×5 127x185mm×1	có				127 x 165 mm	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	disp	1	12.54 L	12.54L×6	có				12.54 L	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	compr	1		16:01×5 18:01×1	"tờ in ""16:01"" (lỗi in tỉ số nén): để trống"							
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	engPrime	1	368/1500 (kW /rpm)	368/1500(kW/rpm)×6	có				350/1500 (kW /rpm)	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	engStandby	1	405/1500 (kW /rpm)	405/1500(kW/rpm)×5 405,/1500(kW/rpm)×1	có				385/1500 (kW/rpm)	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	gov	1	Electronic	Electronic×6	có				Electronic	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có				40°C tropical radiator	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có				50°C tropical radiator	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	oil	1	30L	30L×6	có				34 L	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	coolant	1	25L	25L×4 a25L×1 251L×1	có				25L	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	speedStab	1	≤5%	<5%×6	có				≤5%	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	start	1	Electrical	Electrical×6	có				Electrical	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	exhTemp	1	740°C	740°C×6	có				740°C	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	exhFlow	1	63 m3/min	63m3/min×4 63m/min×1 B63m3/min×1	có				60 m3/min	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	backP	1	120 mBar	120mBar×6	có				120 mBar	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	intake	1	25 m3/min	25m3/min×5 2bm3/min×1	có				22,2 m3/min	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	fuelEsp	1	94.9 L/H	94.9L/H×6	có				91.3 L/H	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	fuel100	1	85 L/H	85L/H×6	có				82.1 L/H	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	fuel75	1	63.5 L/H	63.5L/H×5 83.5L/H×1	có				60.7 L/H	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	fuel50	1	43.1 L/H	43.1L/H×6	có				41 L/H	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	excit	1	Brushless, self-excited	Brushless,self-excited×6	có				Brushless, self-excited	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	altPf	1	0.8	0.8×5 08×1	có				0.8	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	vadj	1	≥5%	25%×6	có				≥5%	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có				≤±1.0%	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	insul	1	H	H×6	có				H	p451 (cổng nhận, chưa nạp)		
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	power	1	730/912.5	730/912.5×5 730/812.5×1	có		web: 730/912.5 | 730/912.5	trang p497 n395	730/912.5	trang p500 n437	800/1000	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	power	2	800/1000	800/1000×4 800,/1000×2	có		web: 800/1000 | 800/1000	trang p497 n395	800/1000	trang p500 n437	880/1100	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	rpm	1	1500	1500×6	có						1800	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	volt	1	380~415	380~415×5 380-415×1	có						380~415	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	hz	1	50	50×6	có		web: 50 | 50	trang p497 n395	50	trang p500 n437	60	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	phase	1	3-PH	3-PH×6	có						3-PH	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	pf	1	0.8	0.8×6	có						0.8	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	fuel	1	190	190×5 180×1	có		web: 190 | 190	trang p497 n395	212	trang p500 n437	216	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	startKw	1	7	7×6	có						7	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	battAh	1	100	100×6	có							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	battN	1	4	4×6	có						4	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	auxV	1	24V	24v×3 24Vv×2 24V×1	có						24V	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	length	1		TBD×5 8D×1	"không đủ phiếu: ""TBD"" ""8D"""							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	length	2		TBD×5 8D×1	"không đủ phiếu: ""TBD"" ""8D"""							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	width	1		TBD×5 8D×1	"không đủ phiếu: ""TBD"" ""8D"""							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	width	2		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	height	1		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	height	2		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	weight	1		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	weight	2		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	tank	1		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	tank	2		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	engineMake	1	HYUNDAI®	HYUNDAI®×5 HYUNDAI×1	có						HYUNDAI	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	engine	1	DP222CC	DP222CC×6	có	DP222CC	web: DP222CC | DP222CC	trang p497 n395	DP222CCK	trang p500 n437	DP222CC	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	cyl	1	12	12×6	thiếu một trong ba số nên không kiểm được							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	layout	1	V-type	V-type×6	có							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	cycle	1	Four stroke	Fourstroke×6	có						Four stroke	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	asp	1			mực chạm mép dưới của ô (ô bị cắt)							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	bore	1		128*142×6	"không đủ phiếu: ""128*142"""	128*142						
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	disp	1	21.927 L	21.927L×6	thiếu một trong ba số nên không kiểm được							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	compr	1	14.6:1	14.6:1×4 14.8:1×1 14.8:×1	có						14.6:1	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	engPrime	1	790/1500 (kW /rpm)	790/1500(kW/rpm)×4 7907/1500(KW/rpm)×1 7980/1500(kW/rpm)×1	có							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	engStandby	1	875/1500 (kW /rpm)	875/1500(kW/rpm)×6	có							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	gov	1	ECU	ECU×6	có							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có						40°C tropical radiator	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có						50°C tropical radiator	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	oil	1	75L	75L×6	có						75L	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	coolant	1	66 L	66L×5 B6L×1	có						66 L	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	speedStab	1	≤5%	<5%×6	có						≤5%	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	start	1	Electrical	Electrical×6	có						Electrical	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	exhTemp	1		530×6	"không đủ phiếu: ""530"""							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	exhFlow	1	134 m3/min	134m3/min×6	có						134 m3/min	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	backP	1	5.9 kPa	5.9kPa×5 5.8kPa×1	có						5.9 kPa	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	intake	1	48 m3/min	48m3/min×6	có						48 m3/min	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	fuelEsp	1	212 L/H	212L/H×6	có						241 L/H	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	fuel100	1		190L/H×4 180L/H×2	"không đủ phiếu: ""190 L/H"" ""180 L/H"""	190 L/H					216 L/H	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	fuel75	1	147 L/H	147L/H×6	có						167 L/H	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	fuel50	1	102 L/H	102L/H×6	có						117 L/H	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	excit	1	Brushless, self-excited	Brushless,self-excited×6	có						Brushless, self-excited	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	altPf	1	0.8	0.8×5 08×1	có						0.8	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	vadj	1	≥5%	25%×6	có							
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có						≤±1.0%	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	insul	1	H	H×6	có						H	p1013 n1343
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	power	1	315/394	315/394×6	có		web: 315/394 | 315/394	trang p524 n10006				
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	power	2	344/430	344/430×6	có		web: 345/430 | 345/430	trang p524 n10006				
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	rpm	1	1800	1800×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	volt	1	220~480	220~480×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	hz	1	60	60×5 B60×1	có		web: 60 | 60	trang p524 n10006				
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	phase	1	3-PH	3-PH×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	pf	1	0.8	0.8×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	fuel	1	75	75×6	có		web: 75 | 75	trang p524 n10006				
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	battAh	1	120	120×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	battN	1	2	2×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	auxV	1	24V	24V×3 24v×2 24Vv×1	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	chargeA	1	35	35×6	chưa đủ dữ liệu đặt khoảng hợp lý (2 tờ đã soát có ô này, cần ≥ 5): để trống							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	length	1	3000	3000×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	length	2	4220	4220×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	width	1	1150	1150×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	width	2	1420	1420×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	height	1	1940	1940×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	height	2	1970	1970×5 1870×1	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	weight	1	2855	2855×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	weight	2	4350	4350×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	tank	1		600×4 800×2	"không đủ phiếu: ""800"" ""600"""	600						
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	tank	2		600×4 800×2	"không đủ phiếu: ""800"" ""600"""	600						
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	engineMake	1	Cummins®	Cummins®×5 Cummins’×1	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	engine	1		NTA855-G3×3 NTAB55-G3×2 NTAB855-G3×1	"không đủ phiếu: ""NTA855-G3"" ""NTAB855-G3"" ""NTAB55-G3"""	NTA855-G3	web: NTA855-G3 | NTA855-G3	trang p524 n10006				
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	cyl	1	6	6×4 5]×1 B×1	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	layout	1	Vertical in-line	Verticalin-line×4 Verticalinine×1 Verticalinline×1	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	cycle	1	Four stroke	Fourstroke×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	asp	1	Turbocharged, aftercooled	Turbocharged,aftercooled×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	bore	1	140 x 152 mm	140x152mm×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	disp	1	14 L	14L×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	compr	1	14.0:1	14.0:1×5 14.0:×1	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	engPrime	1	358/1800 (kW/rpm)	358/1800(kW/rpm)×5 358/1800(KW/rpm)×1	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	engStandby	1	399/1800 (kW/rpm)	399/1800(kW/rpm)×3 399,/1800(kW/rpm)×1 3939/1800(kW/rpm)×1 388/1800(kW/rpm)×1	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	gov	1	Electronic	Electronic×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	oil	1		38.6L×4 386L×2	"không đủ phiếu: ""386 L"" ""38.6 L"" ""386L"""							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	coolant	1	49.2 L	49.2L×5 49.21L×1	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	speedStab	1	≤3%	<3%×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	start	1	Electrical	Electrical×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	exhTemp	1	527°C	527°C×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	exhFlow	1	1506 L/S	1506L/S×5 1606L/S×1	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	backP	1	10 kPa	10kPa×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	intake	1	543 L/S	543L/S×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	fuelEsp	1	96 L/H	96L/H×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	fuel100	1	87 L/H	87L/H×6	87 L/h không hợp 75 L/h ở 100 %	87 L/H						
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	fuel75	1	66 L/H	66L/H×5 86L/H×1	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	fuel50	1	47 L/H	47L/H×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	excit	1	Brushless, self-excited	Brushless,self-excited×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	altPf	1	0.8	0.8×5 08×1	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	vadj	1	≥5%	25%×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	insul	1	H	H×6	có							
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	power	1		TBD×6	tờ ghi TBD		web: N.A				480/600	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	power	2		600/750×4 800/750×2	"không đủ phiếu: ""800/750"" ""600/750"""	600/750	web: 600/750 | 600/750	trang p531 n763			520/650	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	rpm	1	1800	1800×6	có						1500	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	volt	1	220~480	220~480×6	có						380~415	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	hz	1	60	60×5 B60×1	có		web: 60 | 60	trang p531 n763			50	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	phase	1	3-PH	3-PH×6	có						3-PH	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	pf	1	0.8	0.8×6	có						0.8	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	fuel	1	140	140×6	có		web: 140 | 140	trang p531 n763			127.8	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	battAh	1	120	120×6	có						120	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	battN	1	2	2×6	có						2	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	auxV	1	24V	24V×3 24v×2 24Vv×1	có						24V	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	chargeA	1	35	35×6	chưa đủ dữ liệu đặt khoảng hợp lý (2 tờ đã soát có ô này, cần ≥ 5): để trống							
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	length	1	3310	3310×6	có						3310	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	length	2	5012	5012×6	có						5012	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	width	1	1375	1375×6	có						1375	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	width	2	1600	1600×5 1800×1	có						1600	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	height	1	2230	2230×6	có						2230	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	height	2	2503	2503×6	có						2503	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	weight	1	3860	3860×6	có						3860	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	weight	2	5520	5520×6	có						5520	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	tank	1	1000	1000×6	có						1000	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	tank	2	1000	1000×6	có						1000	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	engineMake	1	Cummins®	Cummins®×5 Cummins’×1	có						CUMMINS	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	engine	1	KTAA19-GBA	KTAA19-GBA×5 KTAA1S-GBA×1	"khác trang web (""KTAA19-GBA"" ↔ ""KTAA19-G6A""), cần nhìn ảnh"	KTAA19-G6A	web: KTAA19-G6A | KTAA19-G6A	trang p531 n763			KTAA19-G6A	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	cyl	1	6	6×4 5]×1 B×1	có						6	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	layout	1	Vertical in-line	Verticalin-line×4 Verticalinine×1 Verticalinline×1	có						Vertical in-line	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	cycle	1	Four stroke	Fourstroke×6	có						Four stroke	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	asp	1	Turbocharged, Air-Air Cooled	Turbocharged,Air-AirCooled×6	có						Turbocharged, Air-Air Cooled	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	bore	1	159 x 159 mm	159x159mm×6	có						159 x 159 mm	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	disp	1	18.9 L	18.9L×3 189L×1 188L×1 1891L×1	có						18.9L	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	compr	1	13.0:1	13.0:1×5 13.0:×1	có						13.0:1	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	engPrime	1		TBD/1800(kW/rpm)×5 TBD/1800(KW/rpm)×1	"không đủ phiếu: ""TBD/1800 (kW /rpm)"" ""TBD/1800 (KW /rpm)"""							
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	engStandby	1		664,/1800(KW/rpm)×2 6864/1800(kW/rpm)×1 8664/1800(kW/rpm)×1 664,/1800(kW/rpm)×1 664/1800(kW/rpm)×1	"không đủ phiếu: ""664 ,/1800 (KW /rpm)"" ""6864/1800 (kW /rpm)"" ""664,/1800 (KW /rpm)"" ""8664/1800 (kW /rpm)"" ""664,/1800 (kW/rpm)"" ""664/1800 (kW /rpm)"""	664/1800 (kW/rpm)						
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	gov	1	Electronic	Electronic×6	có						Electronic	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có						40°C tropical radiator	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có						50°C tropical radiator	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	oil	1	50 L	50L×6	có						50 L	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	coolant	1		TBDL×6	"không đủ phiếu: ""TBD L"""							
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	speedStab	1	≤3%	<3%×6	có						≤3%	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	start	1	Electrical	Electrical×6	có						Electrical	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	exhTemp	1		670°C×4 870°C×2	"không đủ phiếu: ""870°C"" ""670°C"""						584°C	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	exhFlow	1	2093 L/S	2093L/S×6	có						2054 L/S	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	backP	1	10 kPa	10kPa×6	có						10 kPa	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	intake	1	768 L/S	768L/S×6	có						750 L/S	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	fuelEsp	1	161.2 L/H	161.2L/H×5 181.2L/H×1	có						149.5 L/H	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	fuel100	1	140 L/H	140L/H×6	có						127.8 L/H	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	fuel75	1		106.5L/H×4 108.5L/H×2	"không đủ phiếu: ""108.5 L/H"" ""106.5 L/H"""	106.5 L/H					95.2 L/H	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	fuel50	1	73.3 L/H	73.3L/H×6	có						63.9 L/H	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	excit	1	Brushless, self-excited	Brushless,self-excited×6	có						Brushless, self-excited	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	altPf	1	0.8	0.8×5 08×1	có						0.8	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	vadj	1	≥5%	25%×6	có						≥5%	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có						≤±1.0%	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	insul	1	H	H×6	có						H	p49 n1399
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	power	1	N.A	N.A×6	"tờ ghi ""N.A"": để trống như N/A"		web: N.A					
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	power	2	380/475	380/475×6	có		web: 380/475 | 380/475	trang p679 n795				
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	rpm	1	1800	1800×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	volt	1	220~480	220~480×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	hz	1	60	60×5 B60×1	có		web: 60 | 60	trang p679 n795				
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	phase	1	3-PH	3-PH×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	pf	1	0.8	0.8×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	fuel	1		N/A×6	tờ ghi N/A		web: N.A | N.A	trang p679 n795				
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	startKw	1		5.4×4 54×2	"không đủ phiếu: ""54"" ""5.4"""							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	battAh	1	120	120×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	battN	1	2	2×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	auxV	1	24V	24v×3 24Vv×2 24V×1	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	length	1	2990	2990×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	length	2	4212	4212×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	width	1	1300	1300×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	width	2	1500	1500×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	height	1	1709	1709×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	height	2	2236	2236×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	weight	1	2634	2634×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	weight	2	3812	3812×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	tank	1		N/A×6	tờ ghi N/A							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	tank	2	650	650×5 850×1	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	engineMake	1	Weichai®	Weichai®×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	engine	1	WP13D440E311	WP13D440E311×5 \WP13D440E311×1	có	WP13D440E311	web: WP13D440E311 | WP13D440E311	trang p679 n795				
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	cyl	1	6	6×4 5]×1 B×1	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	layout	1	In-line	In-line×5 In-fine×1	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	cycle	1	Four stroke	Fourstroke×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	asp	1	Turbocharged and aftercooled	Turbochargedandaftercooled×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	bore	1	127x165 mm	127x165mm×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	disp	1	12.54 L	12.54L×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	compr	1		16:01×6	"tờ in ""16:01"" (lỗi in tỉ số nén): để trống"							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	engPrime	1		NA/1800(kW/rpm)×4 NA/1800(KW/rpm)×1 NA/1800(KW,/rpm)×1	"không đủ phiếu: ""NA/1800 (kW /rpm)"" ""NA/1800 (KW /rpm)"" ""NA/1800 (kW/rpm)"" ""NA/ 1800 (KW,/rpm)"""							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	engStandby	1	440/1800 (kW/rpm)	440/1800(kW/rpm)×3 440,/1800(kW/rpm)×1 4407/1800(kW/rpm)×1 440/1800(KW/rpm)×1	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	gov	1	Electronic	Electronic×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	oil	1	36 L	36L×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	coolant	1	25L	25L×4 e5L×1 251L×1	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	speedStab	1	≤5%	<5%×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	start	1	Electrical	Electrical×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	exhTemp	1	700°C	700°C×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	exhFlow	1		1869kg/h×5 1889kg/h×1	"không đủ phiếu: ""1889 kg/h"" ""1869 kg/h"""							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	backP	1	7.5 kPa	7.5kPa×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	intake	1		1794kg/h×6	"không đủ phiếu: ""1794 kg/h"""							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	fuelEsp	1		N/A×6	tờ ghi N/A							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	fuel100	1		N/A×6	tờ ghi N/A							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	fuel75	1		N/A×6	tờ ghi N/A							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	fuel50	1		N/A×6	tờ ghi N/A							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	excit	1	Brushless, self-excited	Brushless,self-excited×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	altPf	1	0.8	0.8×5 08×1	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	vadj	1	≥5%	25%×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	insul	1	H	H×6	có							
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	power	1	N.A	N.A×6	"tờ ghi ""N.A"": để trống như N/A"		web: N.A					
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	power	2	420/525	420/525×6	có		web: 420/525 | 420/525	trang p680 n786			440/550	trang p681 n768
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	rpm	1	1800	1800×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	volt	1	220~480	220~480×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	hz	1	60	60×6	có		web: 60 | 60	trang p680 n786			60	trang p681 n768
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	phase	1	3-PH	3-PH×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	pf	1	0.8	0.8×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	fuel	1	110	110×6	có		web: 110 | 110	trang p680 n786			110	trang p681 n768
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	startKw	1		5.4×4 54×2	"không đủ phiếu: ""54"" ""5.4"""							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	battAh	1	120	120×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	battN	1	2	2×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	auxV	1	24V	24v×3 24Vv×2 24V×1	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	length	1	2990	2990×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	length	2	4212	4212×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	width	1	1300	1300×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	width	2	1500	1500×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	height	1	1709	1709×5 1708×1	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	height	2	2236	2236×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	weight	1	2700	2700×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	weight	2	3878	3878×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	tank	1		N/A×6	tờ ghi N/A							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	tank	2	650	650×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	engineMake	1	Weichai®	Weichai®×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	engine	1	WP13D510E311	WP13D510E311×6	có	WP13D510E311	web: WP13D510E311 | WP13D510E311	trang p680 n786			WP13D510E311	trang p681 n768
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	cyl	1	6	6×5 B×1	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	layout	1	In-line	In-line×5 In-fine×1	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	cycle	1	Four stroke	Fourstroke×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	asp	1	Turbocharged and aftercooled	Turbochargedandaftercooled×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	bore	1	127x165 mm	127x165mm×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	disp	1	12.54 L	12.54L×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	compr	1		15:01×6	"tờ in ""15:01"" (lỗi in tỉ số nén): để trống"							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	engPrime	1	450/1800 (kW/rpm)	450/1800(kW/rpm)×4 450/1800(KW/rpm)×1 4507/1800(kW/rpm)×1	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	engStandby	1		510/1800(kW/rpm)×3 5110/1800(kW/rpm)×2 5510/1800(kW/rpm)×1	"không đủ phiếu: ""5110/1800 (kW /rpm)"" ""510/1800 (kW /rpm)"" ""5110/1800 (kW/rpm)"" ""510/1800 (kW/rpm)"" ""5510/1800 (kW/rpm)"""	510/1800 (kW/rpm)						
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	gov	1	ECU	ECU×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	oil	1	30 L	30L×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	coolant	1		25L×3 251L×2 e5L×1	"không đủ phiếu: ""25L"" ""251L"" ""e5L"" ""25 L"""							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	speedStab	1	≤3%	<3%×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	start	1	Electrical	Electrical×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	exhTemp	1	740°C	740°C×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	exhFlow	1		2703kg/h×6	"không đủ phiếu: ""2703 kg/h"""							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	backP	1	12kPa	12kPa×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	intake	1		2503kg/h×6	"không đủ phiếu: ""2503 kg/h"""							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	fuelEsp	1	129.1 L/H	129.1L/H×5 128.1L/H×1	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	fuel100	1	110 L/H	110L/H×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	fuel75	1	77.8 L/H	77.8L/H×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	fuel50	1	53.7 L/H	53.7L/H×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	excit	1	Brushless, self-excited	Brushless,self-excited×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	altPf	1	0.8	0.8×5 08×1	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	vadj	1	≥5%	25%×5 =5%×1	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	insul	1	H	H×6	có							
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	power	1	N.A	N.A×6	"tờ ghi ""N.A"": để trống như N/A"		web: N.A					
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	power	2	440/550	440/550×6	có		web: 440/550 | 440/550	trang p681 n768			420/525	trang p680 n786
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	rpm	1	1800	1800×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	volt	1	220~480	220~480×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	hz	1	60	60×6	có		web: 60 | 60	trang p681 n768			60	trang p680 n786
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	phase	1	3-PH	3-PH×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	pf	1	0.8	0.8×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	fuel	1	110	110×6	có		web: 110 | 110	trang p681 n768			110	trang p680 n786
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	startKw	1		5.4×4 54×2	"không đủ phiếu: ""54"" ""5.4"""							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	battAh	1	120	120×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	battN	1	2	2×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	auxV	1	24V	24v×3 24Vv×2 24V×1	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	length	1	2990	2990×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	length	2	4212	4212×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	width	1	1300	1300×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	width	2	1500	1500×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	height	1	1709	1709×5 1708×1	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	height	2	2236	2236×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	weight	1	2700	2700×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	weight	2	3878	3878×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	tank	1		N/A×6	tờ ghi N/A							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	tank	2	650	650×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	engineMake	1	Weichai®	Weichai®×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	engine	1	WP13D510E311	WP13D510E311×6	có	WP13D510E311	web: WP13D510E311 | WP13D510E311	trang p681 n768			WP13D510E311	trang p680 n786
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	cyl	1	6	6×5 B×1	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	layout	1	In-line	In-line×5 In-fine×1	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	cycle	1	Four stroke	Fourstroke×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	asp	1	Turbocharged and aftercooled	Turbochargedandaftercooled×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	bore	1	127x165 mm	127x165mm×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	disp	1	12.54 L	12.54L×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	compr	1		15:01×6	"tờ in ""15:01"" (lỗi in tỉ số nén): để trống"							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	engPrime	1	450/1800 (kW /rpm)	450/1800(kW/rpm)×4 450/1800(KW/rpm)×1 4507/1800(kW/rpm)×1	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	engStandby	1		510/1800(kW/rpm)×3 5110/1800(kW/rpm)×2 5510/1800(kW/rpm)×1	"không đủ phiếu: ""5110/1800 (kW /rpm)"" ""510/1800 (kW /rpm)"" ""5110/1800 (kW/rpm)"" ""510/1800 (kW/rpm)"" ""5510/1800 (kW/rpm)"""	510/1800 (kW/rpm)						
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	gov	1	ECU	ECU×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	oil	1	30 L	30L×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	coolant	1		25L×3 251L×2 e5L×1	"không đủ phiếu: ""25L"" ""251L"" ""e5L"" ""25 L"""							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	speedStab	1	≤3%	<3%×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	start	1	Electrical	Electrical×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	exhTemp	1	740°C	740°C×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	exhFlow	1		2703kg/h×6	"không đủ phiếu: ""2703 kg/h"""							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	backP	1	12kPa	12kPa×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	intake	1		2503kg/h×6	"không đủ phiếu: ""2503 kg/h"""							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	fuelEsp	1	129.1 L/H	129.1L/H×5 128.1L/H×1	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	fuel100	1	110 L/H	110L/H×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	fuel75	1	77.8 L/H	77.8L/H×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	fuel50	1	53.7 L/H	53.7L/H×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	excit	1	Brushless, self-excited	Brushless,self-excited×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	altPf	1	0.8	0.8×5 08×1	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	vadj	1	≥5%	25%×5 =5%×1	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	insul	1	H	H×6	có							
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	power	1	N.A	N.A×6	"tờ ghi ""N.A"": để trống như N/A"		web: N.A				500/625 | 500/625	p682 (cổng nhận, chưa nạp), trang p682 n729
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	power	2	576/720	576/720×6	có		web: 576/720 | 576/720	trang p683 n633			550/687.5 | 550/687.5	p682 (cổng nhận, chưa nạp), trang p682 n729
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	rpm	1	1800	1800×6	có						1800	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	volt	1	220~480	220~480×6	có						220~480	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	hz	1	60	60×5 B60×1	có		web: 60 | 60	trang p683 n633			60 | 60	p682 (cổng nhận, chưa nạp), trang p682 n729
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	phase	1	3-PH	3-PH×6	có						3-PH	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	pf	1	0.8	0.8×6	có						0.8	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	fuel	1	151.7	151.7×4 161.7×1 181.7×1	có		web: 151.7 | 151.7	trang p683 n633			151.7 | 151.7	p682 (cổng nhận, chưa nạp), trang p682 n729
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	startKw	1	8.5	8.5×6	có						8.5	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	battAh	1	80	80×6	có						80	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	battN	1	4	4×6	có						4	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	auxV	1	24V	24v×3 24Vv×2 24V×1	có						24V	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	length	1	3550	3550×6	có						3550	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	length	2	5482	5482×6	có						5482	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	width	1		1602×4 1802×2	chỉ đọc được một cột: 1802 | 1830	1602						
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	width	2	1830	1830×6	không							
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	height	1	2205	2205×6	có						2205	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	height	2	2500	2500×6	có						2500	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	weight	1	4377	4377×6	có						4328	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	weight	2	6366	6366×6	có						6286	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	tank	1		N/A×6	tờ ghi N/A							
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	tank	2	740	740×6	có						740	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	engineMake	1	Weichai®	Weichai®×6	có						WEICHAI	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	engine	1		B6M33D670E201×2 BM33D670E201×2 6M33D670E201×2	"không đủ phiếu: ""B6M33D670E201"" ""BM33D670E201"" ""6M33D670E201"""	6M33D670E201	web: 6M33D670E201 | 6M33D670E201	trang p683 n633			6M33D670E201	trang p682 n729
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	cyl	1	6	6×4 5]×1 B×1	thiếu một trong ba số nên không kiểm được							
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	layout	1	In-line	In-line×5 In-fine×1	có						In-line	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	cycle	1	Four stroke	Fourstroke×6	có						Four stroke	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	asp	1	Turbocharging and intercooling	Turbochargingandintercooling×6	có						Turbocharging and intercooling	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	bore	1	150x185 mm	150x185mm×6	thiếu một trong ba số nên không kiểm được							
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	disp	1		196L×3 19.6L×2 198L×1	"không đủ phiếu: ""196 L"" ""198L"" ""196L"" ""19.6 L"""	19.6 L						
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	compr	1	15:1	15:1×6	có							
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	engPrime	1	610/1800 (kW/rpm)	610/1800(kW/rpm)×4 6810/1800(kW/rpm)×1 8610/1800(kW/rpm)×1	có						610/1800 (kW/rpm)	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	engStandby	1	670/1800 (kW/rpm)	670/1800(kW/rpm)×4 670,/1800(kW/rpm)×1 6870/1800(kW/rpm)×1	có						670/1800 (kW/rpm)	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	gov	1	Electronic	Electronic×6	có						Electronic	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có						40°C tropical radiator	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có						50°C tropical radiator	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	oil	1	61L	B1L×3 61L×3	có						61L	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	coolant	1	43.93 L	43.93L×6	có						43.93 L	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	speedStab	1	≤3%	<3%×6	có						≤5%	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	start	1	Electrical	Electrical×6	có						Electrical	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	exhTemp	1	750°C	750°C×6	có						750°C	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	exhFlow	1		3486kg/h×6	"không đủ phiếu: ""3486 kg/h"""							
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	backP	1	7.5 kPa	7.5kPa×6	có						7.5 kPa	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	intake	1		3359kg/h×6	"không đủ phiếu: ""3359 kg/h"""							
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	fuelEsp	1	168.9 L/H	168.9L/H×6	có						168.9 L/H	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	fuel100	1		151.7L/H×4 161.7L/H×2	"không đủ phiếu: ""161.7 L/H"" ""151.7 L/H"""	151.7 L/H						
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	fuel75	1	110 L/H	110L/H×6	có						110 L/H	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	fuel50	1	75.2 L/H	75.2L/H×5 75.2LH×1	có						75.2 L/H	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	excit	1	Brushless, self-excited	Brushless,self-excited×6	có						Brushless, self-excited	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	altPf	1	0.8	0.8×5 08×1	có						0.8	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	vadj	1	≥5%	25%×6	có						≥5%	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có						≤±1.0%	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	insul	1	H	H×6	có						H	p682 (cổng nhận, chưa nạp)
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	power	1	56/70	56/70×5 86/70×1	có		web: 56/70 | 56/70	trang p779 n993	50/62.5 | 50/62.5	p778 (cổng nhận, chưa nạp), trang p778 n983	48/60	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	power	2	60/75	60/75×5 80/75×1	có		web: 60/75 | 60/75	trang p779 n993	55/68.75 | 55/69	p778 (cổng nhận, chưa nạp), trang p778 n983	52/65	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	rpm	1	1800	1800×6	có				1800	p778 (cổng nhận, chưa nạp)	1500	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	volt	1	230-400	230-400×6	có				230-400	p778 (cổng nhận, chưa nạp)	380~415	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	hz	1	60	60×5 B60×1	có		web: 60 | 60	trang p779 n993	60 | 60	p778 (cổng nhận, chưa nạp), trang p778 n983	50	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	phase	1	3-PH	3-PH×6	có				3-PH	p778 (cổng nhận, chưa nạp)	3-PH	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	pf	1	0.8	0.8×6	có				0.8	p778 (cổng nhận, chưa nạp)	0.8	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	fuel	1	17	17×6	có		web: 17 | 17	trang p779 n993	15.8 | 15.8	p778 (cổng nhận, chưa nạp), trang p778 n983	15.1	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	startKw	1	4.5	4.5×5 45×1	có				4.5	p778 (cổng nhận, chưa nạp)	4.5	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	battAh	1	120	120×6	có				120	p778 (cổng nhận, chưa nạp)	120	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	battN	1	2	2×6	có				2	p778 (cổng nhận, chưa nạp)	2	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	auxV	1	24V	24v×3 24Vv×2 24V×1	có				24V	p778 (cổng nhận, chưa nạp)	12V	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	length	1	1900	1900×6	có				1900	p778 (cổng nhận, chưa nạp)	1840	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	length	2	2250	2250×6	có				2250	p778 (cổng nhận, chưa nạp)	2200	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	width	1	860	860×6	có				860	p778 (cổng nhận, chưa nạp)	750	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	width	2	960	960×6	có				960	p778 (cổng nhận, chưa nạp)	960	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	height	1	1350	1350×6	có				1350	p778 (cổng nhận, chưa nạp)	1415	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	height	2	1200	1200×6	có				1200	p778 (cổng nhận, chưa nạp)	1200	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	weight	1	890	890×5 830×1	có				890	p778 (cổng nhận, chưa nạp)	790	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	weight	2	1070	1070×6	có				1070	p778 (cổng nhận, chưa nạp)	990	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	tank	1	50	50×6	"cột 1: ""50"" ngoài khoảng hợp lý 68.9–378 L ở 56 kW (soát #1483 C2): để trống, không sửa số"	50					150	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	tank	2	100	100×6	không						100	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	engineMake	1	SDEC®	SDEC®×5 SDEC’×1	có				SDEC	p778 (cổng nhận, chưa nạp)	SDEC	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	engine	1		4HT4.3G22×3 4HT4.3-G22×2 4HT4.3622×1	"không đủ phiếu: ""4HT4.3-G22"" ""4HT4.3G22"" ""4HT4.3622"""	4HT4.3-G22	web: 4HT4.3-G22 | 4HT4.3-G22	trang p779 n993	4HT4.3-G21	trang p778 n983		
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	cyl	1	4	4×6	thiếu một trong ba số nên không kiểm được							
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	layout	1	Vertical in-line	Verticalin-line×5 Verticalinine×1	có				Vertical in-line	p778 (cổng nhận, chưa nạp)	Vertical in-line	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	cycle	1	Four stroke	Fourstroke×6	có				Four stroke	p778 (cổng nhận, chưa nạp)	Four stroke	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	asp	1		TC×6	"không đủ phiếu: ""TC"""							
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	bore	1	105 x 124 mm	105x124mm×6	thiếu một trong ba số nên không kiểm được							
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	disp	1		4.3L×4 43L×2	"không đủ phiếu: ""4.3L"" ""43L"""	4.3 L						
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	compr	1	17.3:1	17.3:1×3 17.31×1 17.3:×1 1731×1	có				17.3:1	p778 (cổng nhận, chưa nạp)	17.3:1	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	engPrime	1	67/1800 (kW/rpm)	67/1800(kW/rpm)×3 67/1800(KW/rpm)×3	có				62/1800 (kW/rpm)	p778 (cổng nhận, chưa nạp)	62/1500 (kW/rpm)	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	engStandby	1	74/1800 (kW/rpm)	74/1800(kW/rpm)×6	có				68/1800 (kW /rpm)	p778 (cổng nhận, chưa nạp)	68/1500 (kW/rpm)	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	gov	1		E×6	"không đủ phiếu: ""E"""							
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có				40°C tropical radiator	p778 (cổng nhận, chưa nạp)	40°C tropical radiator	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có				50°C tropical radiator	p778 (cổng nhận, chưa nạp)	50°C tropical radiator	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	oil	1	13L	13L×6	có				13L	p778 (cổng nhận, chưa nạp)	13L	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	coolant	1	6.8L	6.8L×5 B.8L×1	có				6.8L	p778 (cổng nhận, chưa nạp)	6.8L	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	speedStab	1	≤3%	<3%×6	có						≤3%	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	start	1	Electrical	Electrical×6	có				Electrical	p778 (cổng nhận, chưa nạp)	Electrical	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	exhTemp	1		600°C×4 800°C×2	"không đủ phiếu: ""800°C"" ""600°C"""						460°C	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	exhFlow	1	245 L/S	245L/S×4 2451/8×2	có				235 L/S	p778 (cổng nhận, chưa nạp)	191.67 L/S	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	backP	1	8 kPa	8kPa×6	có				8 kPa	p778 (cổng nhận, chưa nạp)	8kPa	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	intake	1	103.33 L/S	103.33L/S×6	có				100 L/S	p778 (cổng nhận, chưa nạp)	66.67 L/S	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	fuelEsp	1	18.9 L/H	18.9L/H×5 188L/H×1	có				17.3 L/H	p778 (cổng nhận, chưa nạp)		
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	fuel100	1		17.0L/H×3 170L/H×2 177.0L/H×1	"không đủ phiếu: ""17.0 L/H"" ""17.0L/H"" ""170L/H"" ""177.0L/H"""	17.0 L/H			15.8 L/H	p778 (cổng nhận, chưa nạp)	15.1 L/H	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	fuel75	1		13.0L/H×4 130L/H×2	"không đủ phiếu: ""13.0 L/H"" ""13.0L/H"" ""130L/H"""	13.0 L/H			12.3 L/H	p778 (cổng nhận, chưa nạp)	11.8 L/H	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	fuel50	1	9.1 L/H	9.1L/H×6	có				8.8 L/H	p778 (cổng nhận, chưa nạp)	8.1 L/H	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	excit	1	Brushless, self-excited	Brushless,self-excited×6	có				Brushless, self-excited	p778 (cổng nhận, chưa nạp)	Brushless, self-excited	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	altPf	1	0.8	0.8×5 08×1	có				0.8	p778 (cổng nhận, chưa nạp)	0.8	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	vadj	1	≥5%	25%×6	có				≥5%	p778 (cổng nhận, chưa nạp)	≥5%	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có				≤±1.0%	p778 (cổng nhận, chưa nạp)	≤±1.0%	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	insul	1	H	H×6	có				H	p778 (cổng nhận, chưa nạp)	H	p350 (cổng nhận, chưa nạp)
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	power	1	290/262.5	290/262.5×6	"kW / kVA lệch hệ số 0,8 quá 2 %: ""290/262.5"" (0,8 × 262.5 = 210 kW): để trống, không lấy số web / cột kia, soát ảnh"	290/262.5	web: 290/362.5 | 290/362.5	trang p846 n266	280/350 | 280/350	p845 (cổng nhận, chưa nạp), trang p845 n369		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	power	2	320/400	320/400×6	có		web: 320/400 | 320/400	trang p846 n266	300/375 | 300/375	p845 (cổng nhận, chưa nạp), trang p845 n369		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	rpm	1	1800	1800×6	có				1800	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	volt	1	220-480	220-480×6	có				220-480	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	hz	1	60	60×5 B60×1	có		web: 60 | 60	trang p846 n266	60 | 60	p845 (cổng nhận, chưa nạp), trang p845 n369		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	phase	1	3-PH	3-PH×6	có				3-PH	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	pf	1	0.8	0.8×6	có				0.8	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	fuel	1	74.73	74.73×6	có		web: 74.73 | 74.73	trang p846 n266	71.46	trang p845 n369		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	startKw	1	9	9×5 g×1	có				9	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	battAh	1	100	100×6	có				100	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	battN	1	2	2×6	có				2	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	auxV	1	24V	24Vv×2 24V×2 24v×2	có				24V	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	length	1	2800	2800×6	có				2800	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	length	2	3610	3610×6	có				3610	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	width	1	1400	1400×6	bản có vỏ nhỏ hơn bản trần	1400						
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	width	2	1200	1200×6	không	1200						
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	height	1	2200	2200×6	có				2200	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	height	2	1870	1870×6	có				1870	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	weight	1		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	weight	2		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	tank	1		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	tank	2		TBD×5 T8D×1	"không đủ phiếu: ""TBD"" ""T8D"""							
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	engineMake	1	DEUTZ®	DEUTZ®×6	có				DEUTZ	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	engine	1		BF6M1015CP-LAG1B×2 BFEM1015CP-LAG1B×2 BFEM1015CP-LAGB×1 BF6M1015CPLAG1B×1	"không đủ phiếu: ""BF6M1015CP-LA G1B"" ""BFEM1015CP-LA GB"" ""BF6M1015CPLA G1B"" ""BFEM1015CP-LA G1B"""	BF6M1015CP-LA G1B	web: BF6M1015CP-LA G1B | BF6M1015CP-LA G1B	trang p846 n266	BF6M1015C-LA G3B	trang p845 n369		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	cyl	1	6	6×4 5]×1 B×1	thiếu một trong ba số nên không kiểm được							
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	layout	1	V-form 90° angle	V-form90°angle×5 V-form80°angle×1	có				V-form 90° angle	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	cycle	1	Four stroke	Fourstroke×6	có				Four stroke	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	asp	1	Turbocharged	Turbocharged×6	có				Turbocharged	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	bore	1	132*145 mm	132*145mm×6	thiếu một trong ba số nên không kiểm được							
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	disp	1		11.906L×4 11.806L×2	"không đủ phiếu: ""11.806 L"" ""11.906 L"""	11.906 L						
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	compr	1	16.5:1	16.5:1×3 18.51×1 16.5:×1 16.5.1×1	có				16.5:1	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	engPrime	1	320/1800 (kW/rpm)	320/1800(kW/rpm)×5 320/1800(KW/rpm]×1	có				306/1800 (kW/rpm)	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	engStandby	1	351/1800 (kW/rpm)	351/1800(kW/rpm)×3 351,/1800(KW/rpm)×1 351/1800(KW/rpm)×1 3511/1800(kW/rpm)×1	có				341/1800 (kW /rpm)	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	gov	1	M/E	M/E×6	có				M/E	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có				40°C tropical radiator	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có				50°C tropical radiator	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	oil	1	38L	38L×6	có				38L	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	coolant	1	17 L	17L×6	có				17 L	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	speedStab	1		<+5%×3 <x5%×2 <#5%×1	"phần sau ký hiệu có 6 nét chữ, chữ đọc: ""<x5%"" ""<#5%"" ""<+5%"""							
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	start	1	Electrical	Electrical×6	có				Electrical	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	exhTemp	1	490°C	490°C×5 480°C×1	có							
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	exhFlow	1		2080kg/h×6	"không đủ phiếu: ""2080 kg/h"""							
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	backP	1	50 mbar	50mbar×5 90mbar×1	có				50 mbar	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	intake	1		1709m3/h×4 1708m3/h×2	"không đủ phiếu: ""1709 m3/h"" ""1708 m3/h"""				1786 m3/h	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	fuelEsp	1		TBD×6	tờ ghi TBD							
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	fuel100	1	74.73 L/H	74.73L/H×6	có							
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	fuel75	1		TBD×6	tờ ghi TBD							
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	fuel50	1		TBD×6	tờ ghi TBD							
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	excit	1	Brushless, self-excited	Brushless,self-excited×6	có				Brushless, self-excited	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	altPf	1	0.8	0.8×5 08×1	có				0.8	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	vadj	1	≥5%	25%×6	có				≥5%	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có				≤±1.0%	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	insul	1	H	H×6	có				H	p845 (cổng nhận, chưa nạp)		
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	power	1	2200/ 2750	2200/2750×6	có		web: 2200/2750 | 2200/2750	trang p1107 n10043	2000/ 2500 | 2000/2500	p1106 n1373, trang p1106 n10040		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	power	2	2400/ 3000	2400/3000×6	có		web: 2400/3000 | 2400/3000	trang p1107 n10043	2200/ 2750 | 2200/2750	p1106 n1373, trang p1106 n10040		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	rpm	1	1500	1500×6	có				1500	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	volt	1	380~415	380~415×6	có				380~415	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	hz	1	50	50×6	có		web: 50 | 50	trang p1107 n10043	50 | 50	p1106 n1373, trang p1106 n10040		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	phase	1	3-PH	3-PH×6	có				3-PH	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	pf	1	0.8	0.8×6	có				0.8	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	fuel	1	594.4	594.4×6	có		web: 594.4 | 594.4	trang p1107 n10043	543.2 | 543.2	p1106 n1373, trang p1106 n10040		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	startKw	1	11	11×5 (i×1	có				11	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	battAh	1	100	100×6	có				100	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	battN	1	8	8×6	có				8	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	auxV	1	24V	24Vv×2 24V×2 24v×2	có				24V	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	length	1	6800	6800×6	có				5415	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	length	2	14192	14192×6	có				14192	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	width	1	2200	2200×6	có							
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	width	2	2438	2438×6	có							
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	height	1	2700	2700×6	chỉ đọc được một cột: 2700 | 2590							
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	height	2		2590×3 2580×2 25980×1	"không đủ phiếu: ""2590"" ""2580"" ""25980"""	2590						
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	weight	1		NA×6	tờ ghi NA							
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	weight	2		NA×6	tờ ghi NA							
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	tank	1		NA×6	tờ ghi NA							
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	tank	2		NA×6	tờ ghi NA							
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	engineMake	1		YUCHAI®×4 YUCHAI°×2	"không đủ phiếu: ""YUCHAI®"" ""YUCHAI°"""							
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	engine	1	YC16VC3600-D31	YC16VC3600-D31×6	có	YC16VC3600-D31	web: YC16VC3600-D31 | YC16VC3600-D31	trang p1107 n10043	YC16VC3300-D31 | YC16VC3300-D31	p1106 n1373, trang p1106 n10040		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	cyl	1	16	16×6	có				16	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	layout	1	Vertical, V-type	Vertical,V-type×6	có				Vertical, V-type	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	cycle	1	4 stroke	4stroke×6	có				4 stroke	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	asp	1	Turbocharged, air-air intercooled	Turbocharged,air-airintercooled×6	có				Turbocharged, air-air intercooled	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	bore	1	200*210mm	200*210mm×6	có				200*210mm	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	disp	1	105.56L	105.56L×6	có				105.56L	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	compr	1	13.5:1	13.5:1×4 13.5.1×2	có				13.5:1	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	engPrime	1	2405/1500 (kW /rpm)	2405/1500(kW/rpm)×5 2405/1500(KW/rpm)×1	có				2205/1500 (kW/rpm)	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	engStandby	1	2646/1500 (kW /rpm)	2646/1500(kW/rpm)×5 2646/1500(KW/rpm)×1	có				2426/1500 (kW/rpm)	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	gov	1	ECU	ECU×6	có				ECU	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có				40°C tropical radiator	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có				50°C tropical radiator	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	oil	1	520 L	520L×6	có				520L	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	coolant	1	850 L	850L×6	có				830L	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	speedStab	1	≤3%	<3%×6	có				≤3%	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	start	1	Electrical	Electrical×6	có				Electrical	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	exhTemp	1	550°C	550°C×6	có				550°C	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	exhFlow	1	506 m3/min	506m3/min×5 508m3/min×1	có				463 m3/min	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	backP	1	10 kPa	10kPa×6	có				10 kPa	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	intake	1	220 m3/min	220m3/min×6	có				206 m3/min	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	fuelEsp	1	681.6 L/H	681.6L/H×6	có				620.3 L/H	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	fuel100	1	594.4 L/H	594.4L/H×6	có				543.2 L/H	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	fuel75	1		416.4L/H×4 418.4L/H×2	"không đủ phiếu: ""418.4 L/H"" ""416.4 L/H"""	416.4 L/H			401.1 L/H	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	fuel50	1	294.7 L/H	294.7L/H×6	có				277.0L/H	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	excit	1	Brushless, self-excited	Brushless,self-excited×6	có				Brushless, self-excited	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	altPf	1	0.8	0.8×5 08×1	có				0.8	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	vadj	1	≥5%	25%×6	có				≥5%	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có				≤±1.0%	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	insul	1	H	H×6	có				H	p1106 n1373		
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	power	1	55/69	55/69×5 85/69×1	có		web: 55/69 | 44/55 | 44/55 | 55/69	p1112 n1377, trang p1112 n10066, trang p1113 n10070				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	power	2	60/75	60/75×5 80/75×1	có		web: 60/75 | 48/60 | 48/60 | 60/75	p1112 n1377, trang p1112 n10066, trang p1113 n10070				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	rpm	1	1800	1800×6	có		1800	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	volt	1	220~480	220~480×6	có		220~480	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	hz	1	60	60×5 B60×1	có		web: 60 | 60 | 60 | 60	p1112 n1377, trang p1112 n10066, trang p1113 n10070				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	phase	1	3-PH	3-PH×6	có		3-PH	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	pf	1	0.8	0.8×6	có		0.8	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	fuel	1	16.8	16.8×5 186.8×1	có		web: 16.8 | 14.4 | 14.4 | 16.8	p1112 n1377, trang p1112 n10066, trang p1113 n10070				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	startKw	1		5/3.7×6	"không đủ phiếu: ""5/3.7"""							
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	battAh	1	60	60×4 B80×1 80×1	có		60	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	battN	1	2	2×6	có		2	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	auxV	1		24V/12V×2 24v/12v×2 24v/12V×1 24v/1aVv×1	"không đủ phiếu: ""24V/12V"" ""24v/12v"" ""24v/12V"" ""24v/1aVv"""							
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	length	1	1850	1850×6	có		1700	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	length	2	2440	2440×6	có		2120	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	width	1	860	860×6	có		880	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	width	2	950	950×6	có		880	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	height	1	1150	1150×6	có		1050	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	height	2	1150	1150×6	có		1150	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	weight	1	900	900×6	có		800	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	weight	2	1110	1110×6	có		900	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	tank	1	130	130×6	có		80	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	tank	2	130	130×6	có		80	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	engineMake	1	YUCHAI®	YUCHAI®×5 YUCHAI°×1	có		YUCHAI	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	engine	1	YC4D80Z-D20	YC4D80Z-D20×6	"khác trang web (""YC4D80Z-D20"" ↔ ""YC4D100Z-D20""), cần nhìn ảnh"	YC4D80Z-D20	web: YC4D100Z-D20 | YC4D80Z-D20 | YC4D80Z-D20 | YC4D100Z-D20	p1112 n1377, trang p1112 n10066, trang p1113 n10070				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	cyl	1	4	4×6	thiếu một trong ba số nên không kiểm được							
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	layout	1	Vertical, In-Line	Vertical,In-Line×6	có		Vertical, In-Line	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	cycle	1	4 stroke	4stroke×6	có		4 stroke	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	asp	1	Turbocharged	Turbocharged×6	có		Turbocharged	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	bore	1	108* 115mm	108*115mm×6	thiếu một trong ba số nên không kiểm được							
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	disp	1		4214L×4 4.214L×2	"không đủ phiếu: ""4.214 L"" ""4214 L"""	4.214 L						
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	compr	1	17.5:1	17.5:1×2 17.5:×2 17.5.1×1 17.571×1	có		17.5:1	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	engPrime	1	55/1800 (kW/rpm)	55/1800(kW/rpm)×4 55/1800(KW/rpm)×2	có		55/1800 (kW/rpm)	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	engStandby	1	60.5/1800 (kW/rpm)	60.5/1800(kW/rpm)×5 80.5/1800(KW/rpm)×1	có		60.5 /1800 (kW /rpm)	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	gov	1		E×6	"không đủ phiếu: ""E"""							
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có		40°C tropical radiator	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có		50°C tropical radiator	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	oil	1	13L	13L×6	có		13L	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	coolant	1	30L	30L×6	có		22 L	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	speedStab	1	≤3%	<3%×6	có		≤3%	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	start	1	Electrical	Electrical×6	có		Electrical	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	exhTemp	1	550°C	550°C×6	có		550°C	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	exhFlow	1	10.7 m3/min	10.7m3/min×5 10.7m/min×1	có		11.6 m3/min	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	backP	1	10 kPa	10kPa×6	có		10 kPa	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	intake	1	6.2 m3/min	6.2m3/min×5 6.2mé/min×1	có		6.7 m3/min	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	fuelEsp	1	18.5 L/H	18.5L/H×6	có		15.9 L/H	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	fuel100	1	16.8 L/H	16.8L/H×4 186.8L/H×1 18.8L/H×1	có		14.4 L/H	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	fuel75	1	13.1 L/H	13.1L/H×6	có		11.2 L/H	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	fuel50	1	9.0L/H	9.0L/H×4 8.0L/H×1 90L/H×1	có		8.1 L/H	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	excit	1	Brushless, self-excited	Brushless,self-excited×6	có		Brushless, self-excited	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	altPf	1	0.8	0.8×5 08×1	có		0.8	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	vadj	1	≥5%	25%×6	có		≥5%	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có		≤±1.0%	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	insul	1	H	H×6	có		H	p1112 n1377				
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	power	1		8900/1125×2 900/1125×2 800/1125×1 9900/1125×1	"không đủ phiếu: ""8900/1125"" ""800/1125"" ""900/1125"" ""9900/1125"""	900/1125	web: 900/1125 | 900/1125	trang p1139 n317	1000/ 1250 | 1000/1250	p1140 n1385, trang p1140 n10048		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	power	2	1000/ 1250	1000/1250×6	có		web: 1000/1250 | 1000/1250	trang p1139 n317	1100/ 1375 | 1100/1375	p1140 n1385, trang p1140 n10048		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	rpm	1	1800	1800×6	có				1800	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	volt	1	220~480	220~480×6	có				220~480	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	hz	1	60	60×5 B60×1	có		web: 60 | 60	trang p1139 n317	60 | 60	p1140 n1385, trang p1140 n10048		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	phase	1	3-PH	3-PH×6	có				3-PH	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	pf	1	0.8	0.8×6	có				0.8	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	fuel	1	241.0	241.0×6	có		web: 241 | 241	trang p1139 n317	267.7 | 267.7	p1140 n1385, trang p1140 n10048		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	startKw	1	8.5	8.5×6	có				8.5	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	battAh	1	120	120×6	có				120	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	battN	1	4	4×6	có				4	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	auxV	1	24V	24Vv×2 24V×2 24v×2	có				24V	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	length	1	4600	4600×5 4800×1	có				4600	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	length	2	6096	6096×5 8096×1	có				6096	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	width	1	2050	2050×6	có				2150	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	width	2	2438	2438×6	có				2438	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	height	1	2200	2200×6	có				2200	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	height	2	2591	2591×6	có				2591	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	weight	1	7500	7500×6	có				7378	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	weight	2	11400	11400×6	có				11800	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	tank	1		N/A×6	tờ ghi N/A							
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	tank	2		N/A×6	tờ ghi N/A							
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	engineMake	1	YUCHAI®	YUCHAI®×5 YUCHAI°×1	có				YUCHAI	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	engine	1	YC12VTD1500-D32	YC12VTD1500-D32×5 YC12VTD1500:032×1	có	YC12VTD1500-D32	web: YC12VTD1500-D32 | YC12VTD1500-D32	trang p1139 n317	YC12VTD1680-D32 | YC12VTD1680-D32	p1140 n1385, trang p1140 n10048		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	cyl	1	12	12×6	có				12	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	layout	1	V, 90°	V,90°×3 Vv,90°×1 V,80°×1 Vv,80°×1	có				V, 90°	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	cycle	1	4 stroke	4stroke×6	có				4 stroke	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	asp	1	Turbocharged, water-air intercooled	Turbocharged,water-airintercooled×6	có				Turbocharged, water-air intercooled	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	bore	1	152* 180mm	152*180mm×6	có				152* 180mm	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	disp	1	39.2L	39.2L×6	có				39.2L	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	compr	1	14:1	14:1×6	có				14:1	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	engPrime	1	1000/1800 (kW/rpm)	1000/1800(kW/rpm)×4 1000/1800(KW/rpm)×2	có				1120/1800 (kW/rpm)	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	engStandby	1	1100/1800 (kW /rpm)	1100/1800(kW/rpm)×5 1100/1800(KW/rpm)×1	có				1232/1800 (kW /rpm)	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	gov	1	ECU	ECU×6	có				ECU	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	coolOpen	1	40°C tropical radiator	40°Ctropicalradiator×6	có				40°C tropical radiator	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	coolSilent	1	50°C tropical radiator	50°Ctropicalradiator×6	có				50°C tropical radiator	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	oil	1	215L	215L×6	có				215L	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	coolant	1	467 L	467L×6	có				467 L	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	speedStab	1	≤3%	<3%×6	có				≤3%	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	start	1	Electrical	Electrical×6	có				Electrical	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	exhTemp	1	550°C	550°C×6	có				550°C	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	exhFlow	1	228 m3/min	228m3/min×6	có				248 m3/min	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	backP	1	10 kPa	10kPa×6	có				10 kPa	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	intake	1	88 m3/min	88m3/min×6	có				95 m3/min	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	fuelEsp	1	264.3 L/H	264.3L/H×6	có				298.7 L/H	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	fuel100	1	241.0 L/H	241.0L/H×5 2410L/H×1	có				267.7 L/H	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	fuel75	1	183.0 L/H	183.0L/H×6	có				202.7 L/H	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	fuel50	1	129.2 L/H	129.2L/H×6	có				141.8 L/H	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	excit	1	Brushless, self-excited	Brushless,self-excited×6	có				Brushless, self-excited	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	altPf	1	0.8	0.8×5 08×1	có				0.8	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	vadj	1	≥5%	25%×6	có				≥5%	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	vreg	1	≤±1.0%	<+1.0%×3 <x1.0%×1 <£1.0%×1 <z1.0%×1	có				≤±1.0%	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	insul	1	H	H×6	có				H	p1140 n1385		
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	ip	1		P23×6	"không đủ phiếu: ""P23"""							
+p1107	p1107	KP-YC2750P	KP-YC2500P	YC16VC3600-D31	YC16VC3600-D31	model	1	KP-YC2500P			KP-YC2500P						
+p1113	p1113	KPX-YC55P	KPX-YCE69P	YC4D100Z-D20	YC4D80Z-D20	model	1	KPX-YCE69P			KPX-YC69P						
+p1139	p1139	KPX-YC1125P	KPX-YC1250P	YC12VTD1500-D32	YC12VTD1500-D32	model	1	KPX-YC1250P			KPX-YC1250P						
+p178	p178	KP-D73P	KP-D70P	BF4M2012C G1	BF4M2012C G1	model	1	KP-D70P			KP-D70P						
+p181	p181	KP-D112P	KP-D100P	BF4M1013EC G2	BF4M1013ECG2	model	1	KP-D100P			KP-D100P						
+p223	p223	KP-W375P	KP-W400P	WP13D405E200	WP 13D405E200	model	1	KP-W400P			KP-W400P						
+p403	p403	KP-150P	KP-125P	CA6DF2-19D	CABDF2-19D	model	1	KP-125P			KP-125P						
+p41	p41	KP-C450S	KP-C450P	NTAA855-G7A	NTAAB55-G7A	model	1	KP-C450P			KP-C450P						
+p440	p440	KP-B45P	KP-B40P	4M06G50/5	4MOBG50/5	model	1	KP-B40P			KP-B40P						
+p452	p452	KP-B400P	KP-B375P	6M21G440/5	BM21G440/5	model	1	KP-B375P			KP-B375P						
+p47	p47	KP-C650S	KP-C650P	KTA19-G8	KTA19-G8	model	1	KP-C650P			KP-C650P						
+p497	p497	KP-H900P	KP-H913P	DP222CC	DP222CC	model	1	KP-H913P			KP-H913P						
+p50	p50	KP-C687S	KP-C687P	KTAA19-G6A	KTAA19-GBA	model	1	KP-C687P			KP-C687P						
+p51	p51	KP-C687S	KP-C687P	KTAA19-G7	KTAA19-G7	model	1	KP-C687P			KP-C687P						
+p524	p524	KPX-C494P	KPX-C394P	NTA855-G3	NTA855-G3	model	1	KPX-C394P			KPX-C394P						
+p531	p531	KPX-C750S	KPX-C750P	KTAA19-G6A	KTAA19-GBA	model	1	KPX-C750P			KPX-C750P						
+p59	p59	KP-C1250S	KP-C1250P	KTA38-G9	KTA38-G9	model	1	KP-C1250P			KP-C1250P						
+p679	p679	KPX-W475S	KPX-W475P	WP13D440E311	WP13D440E311	model	1	KPX-W475P			KPX-W475P						
+p680	p680	KPX-W525S	KPX-W525P	WP13D510E311	WP13D510E311	model	1	KPX-W525P			KPX-W525P						
+p681	p681	KPX-W550S	KPX-W550P	WP13D510E311	WP13D510E311	model	1	KPX-W550P			KPX-W550P						
+p683	p683	KPX-W720S	KPX-W720P	6M33D670E201	B6M33D670E201	model	1	KPX-W720P			KPX-W720P						
+p779	p779	KPX-S70P	KPX-S63P	4HT4.3-G22	4HT4.3G22	model	1	KPX-S63P			KPX-S63P						
+p80	p80	KP-C3363P	KP-C2750P	QSK95-G4	QSK95-G4	model	1	KP-C2750P			KP-C2750P						
+p846	p846	KPX-D363P	KPX-D350P	BF6M1015CP-LA G1B	BF6M1015CP-LAG1B	model	1	KPX-D350P			KPX-D350P						
