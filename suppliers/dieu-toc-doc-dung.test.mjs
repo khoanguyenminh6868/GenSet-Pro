@@ -318,11 +318,17 @@ test("câu tờ hãng tường minh có nguyên văn trong sources", async () =>
   for (const x of SW.GOV_MAKER_LINES) {
     const t = fs.readFileSync(new URL(`./sources/${x.supplierId}/${x.n}.md`, import.meta.url), "utf8");
     assert.ok(t.includes(x.line), `${x.supplierId}[${x.n}] ${x.line}`);
-    assert.ok(t.includes(x.model), `${x.supplierId}[${x.n}] ${x.model}`);
+    assert.ok(t.includes(x.cell || x.model), `${x.supplierId}[${x.n}] ${x.model}`);
+    if (x.cell) assert.ok(x.line.includes(x.cell));
     if (x.head) assert.ok(t.includes(x.head));
     if (C?.keyOf) assert.equal(SW.govKeyOf(x.model), C.keyOf(x.model));
   }
-  assert.equal(SW.GOV_MAKER_LINES.length, 10);
+  assert.equal(SW.GOV_MAKER_LINES.length, 11);
+  // 4Z3.0-G12 (trang SDEC, Khoa 15/12/2026): cơ khí; 4Z3.0-G11 / -G21 không áp (chỉ đúng mã Khoa duyệt).
+  const z = [gov("genlitec", 1259, "Electronic"), gov("genlitec", 1044, "Mechanical"), gov("voltgent", 1, "Mechanical")];
+  assert.deepEqual([SW.govStateOf(z, { model: "4Z3.0-G12" }).state, SW.govStateOf(z, { model: "4Z3.0-G12" }).kind], ["sheet", "m"]);
+  assert.equal(SW.scoreRow({ governor: "e" }, z, null, { model: "4Z3.0-G12", own: [{ supplierId: "genlitec", n: [1259] }] }).score, 0, "dòng ghi ngược tờ");
+  for (const m of ["4Z3.0-G11", "4Z3.0-G21"]) assert.notEqual(SW.govStateOf(z, { model: m }).state, "sheet", m);
   // 4BTAA3.3-G14 (tờ Cummins, điều phối 15/12/2026): cơ khí ở hai bước, chỉ đúng mã.
   const g14 = [gov("ade-power", 2055, "Electronic"), gov("ade-power", 2054, "Mechanical"), gov("younes-bros", 1, "Mechanical")];
   assert.equal(SW.govStateOf(g14, { model: "4BTAA3.3-G14" }).state, "sheet");

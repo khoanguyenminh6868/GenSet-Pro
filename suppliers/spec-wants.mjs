@@ -71,6 +71,9 @@ export const GOV_MAKER_LINES = [
   // Tờ Cummins "Specification Sheet 4BTAA3.3-G14 EU Stage IIIA" (mart.cummins.com 0064174.pdf tr.1; điều phối 15/12/2026, nghiem-thu/to-hang-4-dong-co.md).
   // Chỉ đúng mã này, không cho mã cùng họ (4BTAA3.3-G13, 4BT3.9-…).
   { supplierId: "cummins-engines", n: 1009, model: "4BTAA3.3-G14", kind: "m", head: "Specification Sheet", line: "Bosch Fuel Injection Pump--Best in class mechanical governing regulation with RSV governor.", khoa: "điều phối 15/12/2026 (dieu-toc-52)" },
+  // Trang SDEC Z-series (sdeciepower.com, Khoa duyệt 15/12/2026): hàng "Mechanical Frequency (Single Frequency)" có ô "4Z3.0-G11-G12" (G21 ở
+  // hàng "Electronic Frequency (Dual Frequency)"). Đọc từ cách xếp bảng, trang không có câu riêng cho G12. Chỉ đúng mã 4Z3.0-G12.
+  { supplierId: "sdec", n: 2013, model: "4Z3.0-G12", cell: "4Z3.0-G11-G12", kind: "m", head: "Mechanical Frequency (Single Frequency)", line: "| Mechanical Frequency (Single Frequency) | 4Z3.0-G11-G12", khoa: "Khoa 15/12/2026 (theo cách xếp bảng)" },
   ...[[1031, "1103A-33G"], [1032, "1103A-33TG1"], [1034, "1103A-33TG2"], [1037, "1104A-44TG1"], [1033, "1104A-44TG2"]].map(([n, model]) => ({ supplierId: "perkins", n, model, kind: "m-opt-e", head: "Optional equipment", line: "Woodward electronic governor (LCG2)" })),
 ].map((x) => ({ ...x, khoa: x.khoa || "Khoa 14/12/2026" }));
 // Khoá mã như CAT.keyOf (bỏ dấu cách / gạch / chấm / gạch chéo, viết hoa); dấu khác ("★" chú thích của ettes-power) giữ: không gộp mã gần giống.
