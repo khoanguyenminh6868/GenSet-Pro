@@ -1,0 +1,15 @@
+process.env.GENBID_STD_ENGINE = "0"; process.env.GENBID_STD_CTL = "0";
+import { pathToFileURL } from "node:url"; import path from "node:path";
+const B = await import(pathToFileURL(path.join(process.argv[2], "suppliers/config-bot.mjs")).href);
+const mkRow=(i)=>({e:{key:"E1",model:"E1"},u:{supplierId:"s",n:i,line:"| G | E1 |",genset:"G"+i,power:{prime:{kVA:43}},freq:50},a:{},score:0});
+const need1=B.altNeedOf(B.altReqsOf([{item:"Công suất đầu phát",requirement:"≥ 40 kVA"},{item:"Tần số",requirement:"50 Hz"},{item:"Điện áp",requirement:"380/220V"}]),{hsmtText:"Máy phát điện 1 pha 220V 50Hz"});
+const needS=B.altNeedOf(B.altReqsOf([{item:"Công suất đầu phát",requirement:"≥ 40 kVA"},{item:"Tần số",requirement:"50 Hz"},{item:"Điện áp",requirement:"380/220V"},{item:"Nhãn hiệu đầu phát",requirement:"Stamford (không chấp nhận tương đương)"}]),{hsmtText:"3 pha"});
+console.log("phase1 need", need1.phase, "makes", needS.makes, needS.equivalent);
+const rt=(model,kva)=>[380,400].map(volt=>({part:"alternator",hz:50,duty:"Cont.",phase:3,rise:"H 125/40 °C",volt,kVA:kva,lines:["|"],supplierId:"mk",n:1,model,url:"u"}));
+const RT={alt:new Map([["X",rt("X 43",43)]]),attr:new Map()};
+const r1=B.altFillOf({top:[mkRow(1)],rows:[mkRow(1)],need:need1,makerList:[],RT,phase:1});
+console.log("1 pha:", JSON.stringify(r1).slice(0,300));
+const r2=B.altFillOf({top:[mkRow(1)],rows:[mkRow(1)],need:{...needS,makes:["Stamford"],equivalent:false},makerList:[],RT});
+console.log("hãng đòi, không ứng viên:", JSON.stringify(r2).slice(0,300));
+const r3=B.altFillOf({top:[mkRow(1)],rows:[mkRow(1)],need:needS,makerList:[],RT});
+console.log("không ứng viên:", JSON.stringify(r3).slice(0,300));
