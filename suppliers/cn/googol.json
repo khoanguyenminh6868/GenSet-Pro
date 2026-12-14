@@ -343,46 +343,6 @@
       "file": "sources/googol/124.md"
     },
     {
-      "n": 125,
-      "url": "http://www.googol-power.com/en/products/111.html",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Model | Standby (kW / kVA) | Prime ( kW / kVA ) | Engine (Output Power) | Alternator | Dimension (L×W×H mm) | Weight (kg)"
-      ],
-      "file": "sources/googol/125.md"
-    },
-    {
-      "n": 126,
-      "url": "http://www.googol-power.com/en/products/112.html",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Model | Standby (kW / kVA) | Prime ( kW / kVA ) | Engine (Output Power) | Alternator | Dimension (L×W×H mm) | Weight (kg)"
-      ],
-      "file": "sources/googol/126.md"
-    },
-    {
-      "n": 127,
-      "url": "http://www.googol-power.com/en/products/114.html",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Model | Standby (kW / kVA) | Prime ( kW / kVA ) | Engine (Output Power) | Alternator | Dimension (L×W×H mm) | Weight (kg)"
-      ],
-      "file": "sources/googol/127.md"
-    },
-    {
-      "n": 128,
-      "url": "http://www.googol-power.com/en/products/115.html",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Model | Standby (kW / kVA) | Prime ( kW / kVA ) | Engine (Output Power) | Alternator | Dimension (L×W×H mm) | Weight (kg)"
-      ],
-      "file": "sources/googol/128.md"
-    },
-    {
       "n": 129,
       "url": "http://www.googol-power.com/en/products/79.html",
       "accessedAt": "2026-12-13",
@@ -391,16 +351,6 @@
         "| | Model OUTPUT | QTA8V-EG1230D | QTA10V-EG1670D | QTA12VEG1960D | QTA16V-EG2220D | QTA16V-EG2440D"
       ],
       "file": "sources/googol/129.md"
-    },
-    {
-      "n": 130,
-      "url": "http://www.googol-power.com/en/products/76.html",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| | Model OUTPUT | FPG550E-40A | FPG688E-40A | FPG775E-40A | FPG880E-40A"
-      ],
-      "file": "sources/googol/130.md"
     },
     {
       "n": 131,
@@ -685,54 +635,6 @@
       ]
     },
     {
-      "n": 125,
-      "title": "GPDG688E-775E & GPDG688E-775E生产厂家 &价格 &工厂 - Chongqing Googol Engine-Tech. Co.,Ltd.",
-      "header": [
-        "| Model | Standby (kW / kVA) | Prime ( kW / kVA ) | Engine (Output Power) | Alternator | Dimension (L×W×H mm) | Weight (kg)",
-        "| Model | Standby ( kW ) | Prime ( kW ) | No.of Cylinders"
-      ],
-      "rows": [
-        "| GPDG688E | 550/688 | 500/625 | PTAA10V-EG620C | 620 | 570 | V10 | GP625-4P | 3400×1400×2100 | 3800",
-        "| GPDG775E | 620/775 | 560/700 | PTAA10V-EG690C | 690 | 625 | V10 | GP700-4P | 3500×1400×2200 | 3880"
-      ]
-    },
-    {
-      "n": 126,
-      "title": "GPDG825E-880E & GPDG825E-880E生产厂家 &价格 &工厂 - Chongqing Googol Engine-Tech. Co.,Ltd.",
-      "header": [
-        "| Model | Standby (kW / kVA) | Prime ( kW / kVA ) | Engine (Output Power) | Alternator | Dimension (L×W×H mm) | Weight (kg)",
-        "| Model | Standby ( kW ) | Prime ( kW ) | No.of Cylinders"
-      ],
-      "rows": [
-        "| GPDG825E | 660/825 | 600/750 | PTAA12V-EG750C | 750 | 680 | V12 | GP750-4P | 3700×1800×2200 | 4500",
-        "| GPDG880E | 704/880 | 640/800 | PTAA12V-EG815C | 815 | 720 | V12 | GP800-4P | 3800×1800×2200 | 4580"
-      ]
-    },
-    {
-      "n": 127,
-      "title": "GPDG1250E-1375E & GPDG1250E-1375E生产厂家 &价格 &工厂 - Chongqing Googol Engine-Tech. Co.,Ltd.",
-      "header": [
-        "| Model | Standby (kW / kVA) | Prime ( kW / kVA ) | Engine (Output Power) | Alternator | Dimension (L×W×H mm) | Weight (kg)",
-        "| Model | Standby ( kW ) | Prime ( kW ) | No.of Cylinders"
-      ],
-      "rows": [
-        "| GPDG1250E | 1000/1250 | 900/1125 | PTAA20V-EG1120C | 1120 | 1020 | V20 | GP1125-4P | 4700×2400×2800 | 7850",
-        "| GPDG1375E | 1100/1375 | 1000/1250 | PTAA20V-EG1225C | 1225 | 1115 | V20 | GP1250-4P | 4700×2400×2800 | 7880"
-      ]
-    },
-    {
-      "n": 128,
-      "title": "GPDG1650E-1875E & GPDG1650E-1875E生产厂家 &价格 &工厂 - Chongqing Googol Engine-Tech. Co.,Ltd.",
-      "header": [
-        "| Model | Standby (kW / kVA) | Prime ( kW / kVA ) | Engine (Output Power) | Alternator | Dimension (L×W×H mm) | Weight (kg)",
-        "| Model | Standby ( kW ) | Prime ( kW ) | No.of Cylinders"
-      ],
-      "rows": [
-        "| GPDG1650E | 1320/1650 | 1200/1500 | QTA10V-EG1490C | 1490 | 1345 | V10 | GP1500-4P | 5200×2200×2850 | 10100",
-        "| GPDG1875E | 1500/1875 | 1350/1688 | QTA10V-EG1670C | 1670 | 1520 | V10 | GP1688-4P | 5200×2200×2850 | 10330"
-      ]
-    },
-    {
       "n": 129,
       "title": "DATA CENTER & DATA CENTER生产厂家 &价格 &工厂 - Chongqing Googol Engine-Tech. Co.,Ltd.",
       "header": [
@@ -755,35 +657,6 @@
         "| Displacement [L] | 86 | 107.5 | 107.5 | 107.5 | 107.5",
         "| Dimensions (WxHxL)[m] | 1.46x1.82x3.60 | 1.46x1.82x411 | 1.46x1.82x411 | 1.46x1.82x411 | 1.46x1.82x4.11",
         "| Weight [kg] | 6200 | 7200 | 7200 | 7200 | 7200"
-      ]
-    },
-    {
-      "n": 130,
-      "title": "F-Series 400v & F-Series 400v生产厂家 &价格 &工厂 - Chongqing Googol Engine-Tech. Co.,Ltd.",
-      "header": [
-        "| | Model OUTPUT | FPG550E-40A | FPG688E-40A | FPG775E-40A | FPG880E-40A",
-        "| Voltage [V] | 400"
-      ],
-      "rows": [
-        "| Rated Current[A] | 722 | 902 | 1010 | 1155",
-        "| Standby Power(TP)[kVA] | 550 | 688 | 775 | 880",
-        "| Standby Power(LTP) [kW] | 440 | 550 | 620 | 704",
-        "| Prime Power(PRP) [kVA] | 500 | 625 | 700 | 800",
-        "| Prime Power(PRP) [kW] | 400 | 500 | 560 | 640",
-        "| Continuous Power(COP)[kVA] | 375 | 440 | 500 | 625",
-        "| Continuous Power(COP)[kW] | 300 | 352 | 400 | 500",
-        "| Fuel Consumption @ Standby Power [g/kWh] | 204.2 | 200.2 | 202.8 | 200.8",
-        "| Dimensions (WxHxL)[m] | 1.15x1.60x3.30 | 1.45x2.10x3.20 | 1.45x2.10x3.30 | 1.80x2.15x3.70",
-        "| Rated Current[A] | 1443 | 1624 | 1804 | 2435",
-        "| Standby Power(TP)[kVA] | 1100 | 1250 | 1400 | 1875",
-        "| Standby Power(LTP) [kW] | 880 | 1000 | 1100 | 1500",
-        "| Prime Power(PRP) [kVA] | 1000 | 1125 | 1250 | 1688",
-        "| Prime Power(PRP) [kW] | 800 | 900 | 1000 | 1350",
-        "| Continuous Power(COP)[kVA] | 750 | 800 | 1125 | 1265",
-        "| Continuous Power(COP)[kW] | 600 | 640 | 900 | 1012",
-        "| Fuel Consumption @ Standby Power [g/kWh] | 204.1 | 197.5 | 196.54 | 197.5",
-        "| Dimensions (WxHxL)[m] | 2.14x2.24x4.15 | 2.1 4x2.34x4.45 | 2.20x2.55x4.70 | 2.20x3.00x5.05",
-        "| Weight [kg] | 6600 | 6750 | 7350 | 11000"
       ]
     },
     {

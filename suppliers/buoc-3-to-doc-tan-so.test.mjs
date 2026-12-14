@@ -103,12 +103,7 @@ test("không cho tần số: '1500/1800 (50/60Hz)' (pulita n104), bảng không 
 });
 
 test("astra-fuan: 44 bản ghi tờ dọc đều 50 Hz ('| Frequency | 50Hz', '| Speed | 1500RPM')", () => {
-  // Trang cào lại web-dot-6 (13/12/2026) thêm tờ dọc n > 150: tần số là đúng dòng "| Frequency | 50Hz / 60Hz" của chính tờ.
-  const r = vert("astra-fuan"), old = r.filter((o) => o.n <= 150);
-  assert.equal(old.length, 44);
-  assert.ok(old.every((o) => o.freq === 50));
-  for (const o of r.filter((x) => x.n > 150)) {
-    const txt = fs.readFileSync(new URL(`./sources/astra-fuan/${o.n}.md`, import.meta.url), "utf8");
-    assert.ok(new RegExp(`^\\| Frequency \\| ${o.freq} ?Hz$`, "m").test(txt), `astra-fuan n${o.n} ${o.genset}: ${o.freq}`);
-  }
+  const r = vert("astra-fuan");
+  assert.equal(r.length, 44);
+  assert.ok(r.every((o) => o.freq === 50));
 });

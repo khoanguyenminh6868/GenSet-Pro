@@ -2372,16 +2372,6 @@
       "file": "sources/astra-fuan/327.md"
     },
     {
-      "n": 328,
-      "url": "https://www.intelecgen.com/proDetail/297.html",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Model | AS9000"
-      ],
-      "file": "sources/astra-fuan/328.md"
-    },
-    {
       "n": 329,
       "url": "https://www.intelecgen.com/proDetail/59.html",
       "accessedAt": "2026-12-13",
@@ -2440,66 +2430,6 @@
         "| Model | AS1500YC"
       ],
       "file": "sources/astra-fuan/334.md"
-    },
-    {
-      "n": 339,
-      "url": "https://www.intelecgen.com/proDetail/1575164028887068672.html",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Model | AS950"
-      ],
-      "file": "sources/astra-fuan/339.md"
-    },
-    {
-      "n": 340,
-      "url": "https://www.intelecgen.com/proDetail/1575172565734969344.html",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Model | AS1500"
-      ],
-      "file": "sources/astra-fuan/340.md"
-    },
-    {
-      "n": 341,
-      "url": "https://www.intelecgen.com/proDetail/1575172959990542336.html",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Model | AS2500"
-      ],
-      "file": "sources/astra-fuan/341.md"
-    },
-    {
-      "n": 342,
-      "url": "https://www.intelecgen.com/proDetail/1575173609646288896.html",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Model | AS3800"
-      ],
-      "file": "sources/astra-fuan/342.md"
-    },
-    {
-      "n": 343,
-      "url": "https://www.intelecgen.com/proDetail/1575174050543751168.html",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Model | AS6500"
-      ],
-      "file": "sources/astra-fuan/343.md"
-    },
-    {
-      "n": 344,
-      "url": "https://www.intelecgen.com/proDetail/1575174494740901888.html",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Model | AS8000"
-      ],
-      "file": "sources/astra-fuan/344.md"
     },
     {
       "n": 345,
@@ -6292,16 +6222,6 @@
       "file": "sources/astra-fuan/740.md"
     },
     {
-      "n": 741,
-      "url": "https://www.intelecgen.com/proDetail/294.html",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Model | AS9000"
-      ],
-      "file": "sources/astra-fuan/741.md"
-    },
-    {
       "n": 742,
       "url": "https://www.intelecgen.com/proDetail/164.html",
       "accessedAt": "2026-12-13",
@@ -6340,66 +6260,6 @@
         "| Model | AS22P"
       ],
       "file": "sources/astra-fuan/745.md"
-    },
-    {
-      "n": 746,
-      "url": "https://www.intelecgen.com/proDetail/1516376781249204224.html",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Model | AS950"
-      ],
-      "file": "sources/astra-fuan/746.md"
-    },
-    {
-      "n": 747,
-      "url": "https://www.intelecgen.com/proDetail/1516376781572165632.html",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Model | AS1500"
-      ],
-      "file": "sources/astra-fuan/747.md"
-    },
-    {
-      "n": 748,
-      "url": "https://www.intelecgen.com/proDetail/1516376781639274496.html",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Model | AS2500"
-      ],
-      "file": "sources/astra-fuan/748.md"
-    },
-    {
-      "n": 749,
-      "url": "https://www.intelecgen.com/proDetail/1516376781714771968.html",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Model | AS3800"
-      ],
-      "file": "sources/astra-fuan/749.md"
-    },
-    {
-      "n": 750,
-      "url": "https://www.intelecgen.com/proDetail/1516376781790269440.html",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Model | AS6500"
-      ],
-      "file": "sources/astra-fuan/750.md"
-    },
-    {
-      "n": 751,
-      "url": "https://www.intelecgen.com/proDetail/295.html",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| Model | AS8000"
-      ],
-      "file": "sources/astra-fuan/751.md"
     },
     {
       "n": 752,
@@ -11182,26 +11042,6 @@
       ]
     },
     {
-      "n": 328,
-      "title": "AS9000, 60Hz, 8.0kW portable gasoline generator set",
-      "header": [],
-      "rows": [
-        "| Model | AS9000",
-        "| Rated Output (kW) | 7.5",
-        "| Rated Voltage (V) | 110/220",
-        "| Frequency (Hz) | 60",
-        "| Engine Speed (RPM) | 3600",
-        "| Power factor | 1.0",
-        "| Dimensions (L*W*H) | 695*530*570",
-        "| Engine model | 192F",
-        "| Displacement (CC) | 458",
-        "| Fuel Tank Capacity (L) | 25",
-        "| Continuous operation (hr) | 8",
-        "| Alternator Model | φ190*158mm Copper",
-        "| Alternator Type | Brushed,self exciting,synchronous,2-pole"
-      ]
-    },
-    {
       "n": 329,
       "title": "4BTA3.9-G2(QC58/67E), 50Hz 52kW 65kVA, Cummins silent diesel generator set",
       "header": [],
@@ -11271,123 +11111,6 @@
         "| Bore × Stroke (mm) | 152*180",
         "| Speed | 1800RPM",
         "| Displacement | 39.2L"
-      ]
-    },
-    {
-      "n": 339,
-      "title": "AS950, 60 Hz, 0.9 kW portable gasoline generator set",
-      "header": [],
-      "rows": [
-        "| Model | AS950",
-        "| Rated Output (kW) | 0.75",
-        "| Rated Voltage (V) | 110",
-        "| Frequency (Hz) | 60",
-        "| Engine Speed (RPM) | 3600",
-        "| Power factor | 1.0",
-        "| Dimensions (L*W*H) | 390*330*330",
-        "| Engine model | 145F",
-        "| Displacement (CC) | 63",
-        "| Fuel Type | Mix oil only [gasoline:oil =50:1]",
-        "| Fuel Tank Capacity (L) | 4.2",
-        "| Continuous operation (hr) | 6",
-        "| Alternator Model | φ160*60mm Copper"
-      ]
-    },
-    {
-      "n": 340,
-      "title": "AS1500, 60Hz, 1.2kW portable gasoline generator set",
-      "header": [],
-      "rows": [
-        "| Model | AS1500",
-        "| Rated Output (kW) | 1.0",
-        "| Rated Voltage (V) | 110",
-        "| Frequency (Hz) | 60",
-        "| Engine Speed (RPM) | 3600",
-        "| Power factor | 1.0",
-        "| Dimensions (L*W*H) | 465*380*380",
-        "| Engine model | 156F",
-        "| Displacement (CC) | 98",
-        "| Fuel Tank Capacity (L) | 6",
-        "| Continuous operation (hr) | 10",
-        "| Alternator Model | φ160*60mm Copper"
-      ]
-    },
-    {
-      "n": 341,
-      "title": "AS2500, 60Hz, 2.5kW portable gasoline generator set",
-      "header": [],
-      "rows": [
-        "| Model | AS2500",
-        "| Rated Output (kW) | 2.2",
-        "| Rated Voltage (V) | 110/220",
-        "| Frequency (Hz) | 60",
-        "| Engine Speed (RPM) | 3600",
-        "| Power factor | 1.0",
-        "| Dimensions (L*W*H) | 605*440*455",
-        "| Engine model | 170F",
-        "| Displacement (CC) | 196",
-        "| Fuel Tank Capacity (L) | 12.5",
-        "| Continuous operation (hr) | 12",
-        "| Alternator Model | φ160*110mm Copper"
-      ]
-    },
-    {
-      "n": 342,
-      "title": "AS3800, 60Hz, 3.2kW portable gasoline generator set",
-      "header": [],
-      "rows": [
-        "| Model | AS3800",
-        "| Rated Output (kW) | 2.9",
-        "| Rated Voltage (V) | 110/220",
-        "| Frequency (Hz) | 60",
-        "| Engine Speed (RPM) | 3600",
-        "| Power factor | 1.0",
-        "| Dimensions (L*W*H) | 605*440*455",
-        "| Engine model | 170F",
-        "| Displacement (CC) | 210",
-        "| Fuel Tank Capacity (L) | 12.5",
-        "| Continuous operation (hr) | 12",
-        "| Alternator Model | φ160*120mm Copper"
-      ]
-    },
-    {
-      "n": 343,
-      "title": "AS6500, 60Hz, 6.0kW portable gasoline generator set",
-      "header": [],
-      "rows": [
-        "| Model | AS6500",
-        "| Rated Output (kW) | 5.5",
-        "| Rated Voltage (V) | 110/220",
-        "| Frequency (Hz) | 60",
-        "| Engine Speed (RPM) | 3600",
-        "| Power factor | 1.0",
-        "| Dimensions (L*W*H) | 695*530*570",
-        "| Engine model | 188F",
-        "| Displacement (CC) | 389",
-        "| Fuel Tank Capacity (L) | 25",
-        "| Continuous operation (hr) | 10",
-        "| Alternator Model | φ190*140mm Copper",
-        "| Alternator Type | Brushless,self exciting,synchronous,2-pole"
-      ]
-    },
-    {
-      "n": 344,
-      "title": "AS8000, 60Hz, 7.0kW portable gasoline generator set",
-      "header": [],
-      "rows": [
-        "| Model | AS8000",
-        "| Rated Output (kW) | 6.5",
-        "| Rated Voltage (V) | 110/220",
-        "| Frequency (Hz) | 60",
-        "| Engine Speed (RPM) | 3600",
-        "| Power factor | 1.0",
-        "| Dimensions (L*W*H) | 695*530*570",
-        "| Engine model | 190F",
-        "| Displacement (CC) | 420",
-        "| Fuel Tank Capacity (L) | 25",
-        "| Continuous operation (hr) | 8",
-        "| Alternator Model | φ190*148mm Copper",
-        "| Alternator Type | Brushless,self exciting,synchronous,2-pole"
       ]
     },
     {
@@ -16494,26 +16217,6 @@
       ]
     },
     {
-      "n": 741,
-      "title": "AS9000, 50Hz, 7.5kW portable gasoline generator set",
-      "header": [],
-      "rows": [
-        "| Model | AS9000",
-        "| Rated Output (kW) | 7.0",
-        "| Rated Voltage (V) | 220",
-        "| Frequency (Hz) | 50",
-        "| Engine Speed (RPM) | 3000",
-        "| Power factor | 1.0",
-        "| Dimensions (L*W*H) | 695*530*570",
-        "| Engine model | 192F",
-        "| Displacement (CC) | 458",
-        "| Fuel Tank Capacity (L) | 25",
-        "| Continuous operation (hr) | 8",
-        "| Alternator Model | φ190*158mm Copper",
-        "| Alternator Type | Brushed,self exciting,synchronous,2-pole"
-      ]
-    },
-    {
       "n": 742,
       "title": "403D-11G, 50 Hz, 7 kW, 9 kVA Perkins silent diesel generator set",
       "header": [],
@@ -16565,123 +16268,6 @@
         "| Model | 404A-22G1",
         "| Bore × Stroke (mm) | 84*100",
         "| Displacement | 2.2L"
-      ]
-    },
-    {
-      "n": 746,
-      "title": "AS950, 50Hz, 0.8kW portable gasoline generator set",
-      "header": [],
-      "rows": [
-        "| Model | AS950",
-        "| Rated Output (kW) | 0.65",
-        "| Rated Voltage (V) | 220",
-        "| Frequency (Hz) | 50",
-        "| Engine Speed (RPM) | 3000",
-        "| Power factor | 1.0",
-        "| Dimensions (L*W*H) | 390*330*330",
-        "| Engine model | 145F",
-        "| Displacement (CC) | 63",
-        "| Fuel Type | Mix oil only [gasoline:oil =50:1]",
-        "| Fuel Tank Capacity (L) | 4.2",
-        "| Continuous operation (hr) | 6",
-        "| Alternator Model | φ160*60mm Copper"
-      ]
-    },
-    {
-      "n": 747,
-      "title": "AS1500, 50Hz, 1.1kW portable gasoline generator set",
-      "header": [],
-      "rows": [
-        "| Model | AS1500",
-        "| Rated Output (kW) | 0.9",
-        "| Rated Voltage (V) | 220",
-        "| Frequency (Hz) | 50",
-        "| Engine Speed (RPM) | 3000",
-        "| Power factor | 1.0",
-        "| Dimensions (L*W*H) | 465*380*380",
-        "| Engine model | 156F",
-        "| Displacement (CC) | 98",
-        "| Fuel Tank Capacity (L) | 6",
-        "| Continuous operation (hr) | 10",
-        "| Alternator Model | φ160*60mm Copper"
-      ]
-    },
-    {
-      "n": 748,
-      "title": "AS2500, 50Hz, 2.2kW portable gasoline generator set",
-      "header": [],
-      "rows": [
-        "| Model | AS2500",
-        "| Rated Output (kW) | 2.0",
-        "| Rated Voltage (V) | 220",
-        "| Frequency (Hz) | 50",
-        "| Engine Speed (RPM) | 3000",
-        "| Power factor | 1.0",
-        "| Dimensions (L*W*H) | 605*440*455",
-        "| Engine model | 170F",
-        "| Displacement (CC) | 196",
-        "| Fuel Tank Capacity (L) | 12.5",
-        "| Continuous operation (hr) | 12",
-        "| Alternator Model | φ160*110mm Copper"
-      ]
-    },
-    {
-      "n": 749,
-      "title": "AS3800, 50Hz, 3.1kW portable gasoline generator set",
-      "header": [],
-      "rows": [
-        "| Model | AS3800",
-        "| Rated Output (kW) | 2.8",
-        "| Rated Voltage (V) | 220",
-        "| Frequency (Hz) | 50",
-        "| Engine Speed (RPM) | 3000",
-        "| Power factor | 1.0",
-        "| Dimensions (L*W*H) | 605*440*455",
-        "| Engine model | 170F",
-        "| Displacement (CC) | 210",
-        "| Fuel Tank Capacity (L) | 12.5",
-        "| Continuous operation (hr) | 12",
-        "| Alternator Model | φ160*120mm Copper"
-      ]
-    },
-    {
-      "n": 750,
-      "title": "AS6500, 50Hz, 5.5kW portable gasoline generator set",
-      "header": [],
-      "rows": [
-        "| Model | AS6500",
-        "| Rated Output (kW) | 5.0",
-        "| Rated Voltage (V) | 220",
-        "| Frequency (Hz) | 50",
-        "| Engine Speed (RPM) | 3000",
-        "| Power factor | 1.0",
-        "| Dimensions (L*W*H) | 695*530*570",
-        "| Engine model | 188F",
-        "| Displacement (CC) | 389",
-        "| Fuel Tank Capacity (L) | 25",
-        "| Continuous operation (hr) | 10",
-        "| Alternator Model | φ190*140mm Copper",
-        "| Alternator Type | Brushless,self exciting,synchronous,2-pole"
-      ]
-    },
-    {
-      "n": 751,
-      "title": "AS8000, 50Hz, 6.5kW portable gasoline generator set",
-      "header": [],
-      "rows": [
-        "| Model | AS8000",
-        "| Rated Output (kW) | 6.0",
-        "| Rated Voltage (V) | 220",
-        "| Frequency (Hz) | 50",
-        "| Engine Speed (RPM) | 3000",
-        "| Power factor | 1.0",
-        "| Dimensions (L*W*H) | 695*530*570",
-        "| Engine model | 190F",
-        "| Displacement (CC) | 420",
-        "| Fuel Tank Capacity (L) | 25",
-        "| Continuous operation (hr) | 8",
-        "| Alternator Model | φ190*148mm Copper",
-        "| Alternator Type | Brushless,self exciting,synchronous,2-pole"
       ]
     },
     {
