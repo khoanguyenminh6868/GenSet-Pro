@@ -40,7 +40,13 @@ test("rowKvaNeed: prime của dòng; không ghi prime → số kVA lớn nhất 
   assert.equal(B.rowKvaNeed(YM).kva, 40);
   assert.match(B.rowKvaNeed(YM).why, /không ghi công suất liên tục, lấy số lớn nhất dòng ghi 40 kVA \(không ghi mức\)/);
   assert.equal(B.rowKvaNeed({ power: { standby: { kVA: 46, kW: 37 } } }).kva, 46);
-  assert.equal(B.rowKvaNeed({ power: { prime: { kW: 34 } } }), null);
+  // ghep-dau-phat-theo-dong (Khoa 14/12/2026): chỉ kW, máy 3 pha → kW / 0,8 (hoặc cosφ dòng ghi), chỉ để chọn đầu phát; 1 pha → không quy đổi.
+  assert.deepEqual(B.rowKvaNeed({ power: { prime: { kW: 34 } } }).kva, 42.5);
+  assert.deepEqual(B.rowKvaNeed({ power: { prime: { kW: 34 } } }).conv, { kW: 34, pf: 0.8, fromRow: false });
+  assert.match(B.rowKvaNeed({ power: { prime: { kW: 34 } } }).why, /quy đổi theo cosφ 0,8 = 42,5 kVA, chỉ để chọn đầu phát/);
+  assert.equal(B.rowKvaNeed({ power: { prime: { kW: 36 } }, specs: [{ key: "pf", value: "0.9" }] }).kva, 40);
+  assert.match(B.rowKvaNeed({ power: { prime: { kW: 34 } } }, { phase: 1 }).skip, /máy 1 pha: không quy đổi/);
+  assert.match(B.rowKvaNeed({ genset: "X-1P", power: { prime: { kW: 34 } } }).skip, /máy 1 pha/);
   assert.equal(B.rowKvaNeed({}), null);
 });
 
@@ -114,12 +120,18 @@ test("không đè đầu phát dòng ghi / agent chọn; dòng chỉ ghi kW → 
   r2.configs[0].alternator = { model: "S1L2-K1", make: "Stamford", src: { ...r2.configs[0].engine.src } };
   withOn(() => B.makerAltFix(r2, { RT, built: b2, rowOf: (s) => (rowOf(s) ? named : null), sheetUseOf, cap: CAP, problems: [], altFill: [...LIST, S1] }));
   assert.equal(r2.configs[0].alternator.model, "S1L2-K1"); assert.ok(!r2.configs[0].alternator.altFill);
-  // Dòng chỉ ghi kW: không chọn, gap nói rõ.
+  // Dòng chỉ ghi kW (34 kW): quy đổi 42,5 kVA theo cosφ 0,8 chỉ để chọn → ứng viên 40 kVA không đủ, S1L2-K1 45 kVA; gap nêu quy đổi.
   const kw = { ...DP, power: { prime: { kW: 34 } } };
   const r3 = result();
   withOn(() => B.makerAltFix(r3, { RT, built, rowOf: (s) => (rowOf(s) ? kw : null), sheetUseOf, cap: CAP, problems: [], altFill: [...LIST, S1] }));
-  assert.equal(r3.configs[0].alternator, null);
-  assert.match(r3.configs[0].gaps.find((g) => /^Đầu phát ghép:/.test(g)), /không ghi công suất kVA .*không đoán/);
+  assert.equal(r3.configs[0].alternator?.model, "S1L2-K1");
+  assert.deepEqual(r3.configs[0].alternator.altFill.conv, { kW: 34, pf: 0.8, fromRow: false });
+  assert.ok(r3.configs[0].gaps.some((g) => /^Đầu phát ghép: dòng chào chỉ ghi kW, code quy đổi theo cosφ 0,8 \(34 kW → 42,5 kVA\) chỉ để chọn đầu phát, không phải số NCC chào/.test(g)), r3.configs[0].gaps.join(" / "));
+  // Máy 1 pha (tên model đuôi -1P): không quy đổi, giữ trống.
+  const kw1 = { ...kw, genset: "AD46-1P" }, r5 = result();
+  withOn(() => B.makerAltFix(r5, { RT, built, rowOf: (s) => (rowOf(s) ? kw1 : null), sheetUseOf, cap: CAP, problems: [], altFill: [...LIST, S1] }));
+  assert.equal(r5.configs[0].alternator, null);
+  assert.match(r5.configs[0].gaps.find((g) => /^Đầu phát ghép:/.test(g)), /máy 1 pha: không quy đổi/);
   // Đồng bộ thương hiệu có đầu phát: Leroy-Somer không cùng họ Yanmar → bỏ cả ba.
   const r4 = result();
   fix(r4, LIST, { sync: { parts: ["engine", "alternator"], need: 2 } });
