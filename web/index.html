@@ -4400,7 +4400,7 @@ function specStdOf(part) {
     // Động cơ: thêm một lượt nhỏ lấy NCC hãng của từng doc (`makers`, man-dong-co-chinh-hang); lỗi như lỗi một nhóm.
     const mkLoad = part === "engine" && window.genbidSpecStdMakers ? window.genbidSpecStdMakers(part) : null;
     const [lists, mkRows] = await Promise.all([Promise.all(loads.map((g) => window.genbidSpecStd(part, g.fields, g.has, !!g.ids))), mkLoad]);
-    if (mkRows) specStdMk[part] = new Map(mkRows.map((r) => [r.key, { ids: new Set(r.makers || []), keys: new Set(r.makerKeys || []) }]));
+    if (mkRows) specStdMk[part] = specStdMkMap(mkRows);
     fetched = true;
     const head = meta ? await stamp(() => window.genbidSpecStdMeta(true)) : null;
     const m = new Map();
@@ -4423,8 +4423,9 @@ function specStdOf(part) {
 const specStdErr = {};
 const specStdHttp = {};
 // part → Map khoá model → { ids: Set id NCC hãng, keys: Set khoá danh mục có số của hãng } (`makers` / `makerKeys` của doc bản
-// chuẩn; chỉ động cơ). Model không có trong Map: không NCC hãng.
+// chuẩn; chỉ động cơ), `sheet` = mục có cờ của bốn trường ô lọc đọc theo chữ (man-dong-co-3). Model không có trong Map: không NCC hãng.
 const specStdMk = {};
+const specStdMkMap = (rows) => new Map((rows || []).map((r) => [r.key, { ids: new Set(r.makers || []), keys: new Set(r.makerKeys || []), sheet: r.sheet || null }]));
 // Dấu của lần tải mỗi phần: { meta, readers, moved }. Kiểm theo luật CHUNG GenbidSpecStd.stampCheck (bot dùng cùng luật) với
 // NCC trang đang có (supAll + updated_at, như catSig): NCC đổi sau lần đăng bản chuẩn (Tìm NCC ghi lên web, lượt đăng dở), mã
 // đọc web/* khác mã đã dựng bản chuẩn, dấu đang "writing" / chưa có → KHÔNG dùng bản chuẩn cho cả màn (không trộn hai đường).
@@ -4699,12 +4700,15 @@ async function catLkMake(cat) {
 }
 const catLkReady = (cat) => catLkState.cat === cat;
 const catLkOn = () => !!window.GenbidLocDongCo && catLkReady(catalog()) && !catLkState.off;
+// Số của HÃNG (man-dong-co-3, Khoa 14/12/2026): khi chi tiết in đậm số hãng (catMakersOf có NCC hãng, tách được) thì ô lọc theo số đó
+// (withMakers), cùng luật tách với chi tiết; chưa biết NCC hãng thì như cũ.
 function catLkOf(e) {
-  const g = catGroups(e), m = catLkMemo.get(e);
-  if (m && m.g === g) return m.k;
+  const g = catGroups(e), mk = catMakersOf(e), m = catLkMemo.get(e);
+  if (m && m.g === g && m.mk === mk?.ids) return m.k;
   const base = catLkState.pre ? e.lk || {} : catLkState.map?.get(e) || {};
-  const k = window.GenbidLocDongCo.withStd(base, g);
-  catLkMemo.set(e, { g, k });
+  const L = window.GenbidLocDongCo, s = L.withStd(base, g);
+  const k = mk && L.withMakers ? L.withMakers(s, g, mk.ids, mk) : s;
+  catLkMemo.set(e, { g, mk: mk?.ids, k });
   return k;
 }
 const LK_SEL = [["catCyl", "cyl", "Xi lanh"], ["catLay", "lay", "Bố trí xi lanh", "Bố trí"], ["catEmis", "emis", "Khí thải"], ["catSpeed", "speed", "Tốc độ quay", "Tốc độ"],
@@ -4907,7 +4911,10 @@ const gsRedraw = (id) => {
 //     con trỏ keyset updated_at + id: soát #1633 lỗi 1); dùng khi kho đủ cho đúng dấu đang đọc (gsCache.at = meta.at).
 //   - doc TỔ MÁY KHÔNG đồng bộ nền (79 % byte, soát #1633 lỗi 3): tải từng model khi mở (song song với dấu + bộ phận), rồi nhớ
 //     "genset:<NCC>|<khoá>" → { at: meta.at, hash, doc }; dùng lại khi `at` = dấu đang đọc (lượt đăng mới → tải lại khi mở).
-// Store "meta" "sync-v2" = { at, cur }: `at` = dấu mà doc bộ phận đã ĐỦ, `cur` = con trỏ ?sync.
+// Store "meta" GS_SYNC_KEY = { at, cur }: `at` = dấu mà doc bộ phận đã ĐỦ, `cur` = con trỏ ?sync. "sync-v3" (man-dong-co-3,
+// 14/12/2026): doc động cơ của API nay mang `ids` + `maker`; doc cũ trong kho thiếu chúng mà không đổi băm (?sync không gửi lại),
+// nên đổi khoá = đồng bộ lại từ đầu một lần mỗi máy (~20 MB egress Supabase → Vercel). Đổi cách cắt doc của API thì đổi khoá này.
+const GS_SYNC_KEY = "sync-v3";
 // Mở từ kho vẫn đọc lại phần đầu của dấu ở nền (gsHeadOf, nhớ 60 s; soát #1633 lỗi 2): lượt đăng mới / đang đăng → "moved", vẽ lại
 // với câu "đang đăng" như đường tải, không để số bản cũ như số đúng. Mọi phép kiểm khác giữ nguyên (gsStdCheck / gsPartCheck).
 const GS_IDB_MS = 1500;
@@ -4958,8 +4965,8 @@ const gsStore = (() => {
     // Dòng ?sync: doc → ghi, gone → xoá.
     put: (rows) => tx("doc", "readwrite", (s) => { for (const r of rows) if (r.doc && r.hash !== "gone") s.put({ hash: r.hash, doc: r.doc }, r.id); else s.delete(r.id); }),
     putOne: (id, v) => tx("doc", "readwrite", (s) => s.put(v, id)),
-    state: () => tx("meta", "readonly", (s) => s.get("sync-v2")),
-    setState: (v) => tx("meta", "readwrite", (s) => s.put(v, "sync-v2")),
+    state: () => tx("meta", "readonly", (s) => s.get(GS_SYNC_KEY)),
+    setState: (v) => tx("meta", "readwrite", (s) => s.put(v, GS_SYNC_KEY)),
     drop: () => { gsCache = { at: null }; dead = true; open = null; try { indexedDB.deleteDatabase("genbid-specstd"); } catch {} },
   };
 })();
@@ -5085,6 +5092,7 @@ function gsWarmRow(r) {
   }
   gsStdOf(r);
   for (const p of gsPartsOf(r)) gsPartStdOf(p.part, p.key, r.id);
+  if (r.engines.length) gsMakersOf(r.id); // NCC hãng của động cơ (man-dong-co-3), cùng lúc với doc
   const keys = gsCtlKeys();
   for (const c of r.controllers) for (const m of c.models || []) for (const k of window.GenbidToMay.ctlCands(m, keys)) gsPartStdOf("controller", k, r.id); // cùng khoá với gsCtlModelHtml
 }
@@ -5157,6 +5165,18 @@ function gsPartStdOf(part, key, openId) {
   run.quiet = !!hit;
   gsPartStd.set(id, run);
   return { st: "loading", quiet: !!hit };
+}
+// NCC hãng của từng doc động cơ cho chi tiết Tổ máy (man-dong-co-3): CÙNG lượt ?makers=1 của màn Thông số động cơ (specStdMk.engine
+// nếu màn đó đã tải, không thì tải một lần mỗi trang, ~70 KB). → Map khoá → { ids, keys } | "loading" | null (lỗi / rỗng = chưa biết
+// NCC hãng: chốt soát #1704, KHÔNG coi danh sách rỗng là "không có hãng").
+let gsMk = null;
+function gsMakersOf(openId) {
+  if (specStdMk.engine instanceof Map && specStdMk.engine.size) return specStdMk.engine;
+  if (!window.genbidSpecStdMakers) return null;
+  if (gsMk instanceof Map) return gsMk.size ? gsMk : null;
+  if (gsMk === "error") return null;
+  if (!gsMk) gsMk = window.genbidSpecStdMakers("engine").then((rows) => { gsMk = specStdMkMap(rows); }, () => { gsMk = "error"; }).then(() => gsRedraw(openId));
+  return "loading";
 }
 function gsPartCheck(x, doc) {
   if (x.moved || gsHeadMoved(x)) return { why: SPEC_STD_WHY.writing };
@@ -5237,8 +5257,11 @@ function gsPartsHtml(r, x) {
     if (y.st === "off") return head + h`<div class="note">Bản chuẩn đang tắt trên máy này.</div>`;
     if (y.st === "none") return head + h`<div class="note">Bản chuẩn chưa có model ${TM.PART_VI[p.part]} này.</div>`;
     if (y.st === "error") return head + h`<div class="note">${y.why === "timeout" ? `Tải bản chuẩn quá ${Math.round((Number(window.GENBID_SPECSTD_TIMEOUT_MS) || 30000) / 1000)} giây chưa xong.` : `Không tải được bản chuẩn từ máy chủ${y.status ? ` (máy chủ trả ${y.status})` : ""}.`} Tải lại trang để thử lại.</div>`;
-    const c = gsPartCheck(x, y.doc);
-    return head + (c.ok ? TM.partHtml(p.part, y.doc, { country: (k) => SUP_COUNTRY[k] || k }) : h`<div class="note">${c.why} Thông số chuẩn của ${TM.PART_VI[p.part]} chưa hiện được; tải lại trang để kiểm lại.</div>`);
+    const c = gsPartCheck(x, y.doc), env = { country: (k) => SUP_COUNTRY[k] || k, makerName: catMkName };
+    if (!c.ok) return head + h`<div class="note">${c.why} Thông số chuẩn của ${TM.PART_VI[p.part]} chưa hiện được; tải lại trang để kiểm lại.</div>`;
+    // Động cơ: tách số của hãng / số NCC như màn Thông số động cơ (man-dong-co-3); NCC hãng chưa biết thì partEngineHtml hiện như cũ.
+    if (p.part === "engine") { const mk = gsMakersOf(r.id); return head + (mk === "loading" ? h`<div class="loading small">${raw(progress("Đang tải thông số chuẩn..."))}</div>` : TM.partEngineHtml(y.doc, mk ? mk.get(p.key)?.ids || new Set() : null, env)); }
+    return head + TM.partHtml(p.part, y.doc, env);
   }).join("") + gsCtlHtml(r, x);
 }
 function gsDetailHtml(r) {
@@ -5397,9 +5420,12 @@ const catGroupRowHtml = (g) => (g.std ? h`<dt class="${g.std.rows || g.std.secti
 // hiện (catEngSplit null) cũng hiện như trước.
 const CAT_MK_NONE = "Không có thông tin chính thức từ hãng";
 function catMakersOf(e) {
-  if (e.kind !== "engine" || !(specStdOf("engine") instanceof Map) || !specStdCheck("engine")?.ok || !(specStdMk.engine instanceof Map)) return null;
-  return specStdMk.engine.get(e.key) || { ids: new Set(), keys: new Set() };
+  // Chốt an toàn (soát #1704): danh sách NCC hãng rỗng (đăng bản chuẩn hỏng mà dấu vẫn "done", API cũ trả []) = CHƯA biết NCC hãng,
+  // coi như chưa tách; không nói "Không có thông tin chính thức từ hãng" cho mọi động cơ.
+  if (e.kind !== "engine" || !(specStdOf("engine") instanceof Map) || !specStdCheck("engine")?.ok || !(specStdMk.engine instanceof Map) || !specStdMk.engine.size) return null;
+  return specStdMk.engine.get(e.key) || CAT_MK_EMPTY;
 }
+const CAT_MK_EMPTY = Object.freeze({ ids: new Set(), keys: new Set(), sheet: null }); // một object chung: memo khoá lọc (catLkOf) so theo danh tính
 // Tờ hãng có ghi nhóm này (`makerKeys`) mà màn không hiện được số của tờ (trường chưa chuyển sang bản chuẩn, hay số tờ không
 // đọc được như số lít): nói đúng điều đó, KHÔNG nói "không có thông tin chính thức".
 const CAT_MK_HIDDEN = "Tờ của hãng có ghi mục này nhưng màn chưa hiện được số của tờ (mục chưa chuyển sang bản chuẩn)";
@@ -5429,10 +5455,28 @@ function catEngSplit(g, mk) {
   const nv = ng ? ng.values.map((v) => ({ ...v, value: v.label })) : [];
   return { mk: mkVals, maker: catMkName(items(sp.mk).flatMap((it) => it.ids || [])), nccHtml: ng ? catStdGroupHtml({ ...g, std: ng, values: nv }) : "", n: nv.length, ids, one: nv.filter((v) => v.oneSource).length };
 }
+// Số của tờ hãng cho các dòng "tờ hãng có ghi": → (catKey) → [{ label, note }] | null, hoặc null khi doc động cơ chưa dùng được
+// (đang tải: vẽ lại màn khi về; lỗi / không có / khác dấu: null). Dấu kiểm riêng các NCC của doc (gsPartCheck), như tab Tổ máy.
+const catMkWait = new WeakSet();
+function catMkSheetVals(e, ids) {
+  const TM = window.GenbidToMay, x = specStdStamp.engine;
+  if (!TM?.partSheetVals || !x) return null;
+  const y = gsPartStdOf("engine", e.key, null);
+  if (y.st === "loading") { const p = gsPartStd.get(`engine:${e.key}`); if (p instanceof Promise && !catMkWait.has(p)) { catMkWait.add(p); p.then(() => catStdRedraw("engine")); } return null; }
+  if (y.st !== "ok" || !gsPartCheck(x, y.doc).ok) return null;
+  return (k) => TM.partSheetVals(y.doc, k, ids, { country: (c) => SUP_COUNTRY[c] || c, makerName: catMkName });
+}
 function catEngOwnHtml(e, gs) {
   const title = h`<h4>Thông số động cơ</h4>`, mk = catMakersOf(e);
   if (!mk) return title + h`<div class="muted small">Chưa tách được số của hãng khỏi số nhà cung cấp (bản chuẩn chưa dùng được trên màn này): dưới đây là mọi số nguồn ghi.</div><dl class="kv kvd">${raw(gs.map(catGroupRowHtml).join(""))}</dl>`;
   const rows = gs.map((g) => ({ g, s: catEngSplit(g, mk.ids) })).map((r) => ({ ...r, hidden: !!r.s && !r.s.mk.length && mk.keys.has(r.g.key) }));
+  // Dòng "tờ hãng có ghi mà màn chưa hiện" (man-dong-co-3, Khoa 14/12/2026): hiện SỐ CỦA TỜ, đọc từ doc động cơ của bản chuẩn (?part=
+  // engine&key=, cùng doc tab Tổ máy dùng; tải khi mở chi tiết) qua GenbidToMay.partSheetVals (makerSplit, chữ như tab Tổ máy).
+  // Doc chưa về / lỗi / khác dấu / không tách được: giữ câu CAT_MK_HIDDEN như trước.
+  if (rows.some((r) => r.hidden)) {
+    const sv = catMkSheetVals(e, mk.ids);
+    if (sv) for (const r of rows) if (r.hidden) { const vs = sv(r.g.key); if (vs && vs.length) r.s = { ...r.s, mk: vs, maker: "" }; r.hidden = !(vs && vs.length); }
+  }
   const dt = (g) => h`<dt>${g.vi}${raw(g.std ? catStdTag() : "")}</dt>`;
   const asIs = (g) => h`<dd>${raw(g.std ? catStdGroupHtml(g) : catOldValuesHtml(g, g.values))}<div class="muted small">Chưa tách được số của hãng ở dòng này: trên là mọi số nguồn ghi.</div></dd>`;
   if (!rows.some((r) => r.s?.mk.length || r.hidden)) {
@@ -5442,7 +5486,8 @@ function catEngOwnHtml(e, gs) {
   }
   return title + h`<dl class="kv kvd">${raw(rows.map(({ g, s, hidden }) => {
     if (!s) return dt(g) + asIs(g);
-    const own = s.mk.length ? s.mk.map((v) => h`<div class="mkval"><b>${v.label}</b> <span class="muted small">(số của hãng ${s.maker}${v.note ? `; ${v.note}` : ""})</span></div>`).join("")
+    // `maker` rỗng: số của tờ (partSheetVals) đã ghi "số của hãng …" trong `note`.
+    const own = s.mk.length ? s.mk.map((v) => h`<div class="mkval${s.maker ? "" : " mksheet"}"><b>${v.label}</b> <span class="muted small">(${s.maker ? `số của hãng ${s.maker}${v.note ? `; ${v.note}` : ""}` : v.note})</span></div>`).join("")
       : h`<div class="muted small ${hidden ? "mkhid" : "mkno"}">${hidden ? CAT_MK_HIDDEN : CAT_MK_NONE}</div>`;
     return dt(g) + h`<dd>${raw(own + (s.n ? catNccFold(catNccSum(s.n, s.ids.size, s.one), s.nccHtml) : ""))}</dd>`;
   }).join(""))}</dl>`;
