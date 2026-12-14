@@ -3605,6 +3605,40 @@ export function stdOtherRelease(x) {
   delete x.stdOther;
   const n = String(x.note ?? "").replace(STD_OTHER_RE, "").trim(); delete x.note; if (n) x.note = n;
 }
+// ---------- ComAp ghi không đời (comap-tach-doi, Khoa duyệt 14/12/2026, nghiem-thu/manual-comap.md câu 6) ----------
+// "AMF25" / "InteliLite AMF25" (và AMF20) là một trong nhiều đời khác chức năng (STD.ctlManyGen: InteliLite SW 1.9, InteliLite 4,
+// InteliLite NT). factsFor vẫn đưa dòng datasheet các đời kèm `version` (agent đọc được, như DSE7320 → MKII), nhưng KHÔNG chấm bằng số
+// của đời khác: mọi check chức năng BĐK đạt / không đạt (có factSrc / version / ctlStd / câu trích) → "cần xác nhận" (confirm, order)
+// với `ctlGen` (scoreOf tính như chưa rõ, như ctlOption) và `genHold` giữ kết quả cũ (ctlGenRelease trả lại khi check chạy lại: lũy
+// đẳng). Check hãng / model HSMT nêu đích danh không đổi (không phụ thuộc đời).
+const CTL_GEN_RE = /\s*Code ghi: ComAp có \d+ đời [^]*?không chấm bằng datasheet của đời khác\./g;
+export function ctlGenRelease(y) {
+  if (!y?.genHold) return;
+  y.status = y.genHold; delete y.genHold; delete y.ctlGen; delete y.confirm;
+  const n = String(y.note ?? "").replace(CTL_GEN_RE, "").trim(); delete y.note; if (n) y.note = n;
+}
+function ctlGenHold(y, sentence) {
+  if (y.status !== "met" && y.status !== "not_met") return false;
+  if (!(y.factSrc || y.version || y.ctlStd || y.sourceQuote)) return false;
+  const was = y.status, note = [String(y.note || "").replace(CTL_GEN_RE, "").trim(), sentence].filter(Boolean).join(" ");
+  delete y.confirm; delete y.genHold; delete y.ctlGen; delete y.note;
+  y.status = "confirm"; y.confirm = "order"; y.genHold = was; y.ctlGen = true; y.note = note;
+  return true;
+}
+export function ctlGenChecks(c) {
+  const written = c?.controller?.model ? ctlModelOf(c.controller) : "", many = written && STD.ctlManyGen(CAT.keyOf(written));
+  if (!many) return c;
+  const sentence = `Code ghi: ComAp có ${many.length} đời ${written} khác chức năng (${many.join("; ")}); nhà cung cấp không ghi đời nên cần xác nhận đời, không chấm bằng datasheet của đời khác.`;
+  let held = false;
+  for (const x of c.checks || []) {
+    if (x.part !== "controller" || isTraitCtlItem(x)) continue;
+    if (x.parts?.length) { if (x.parts.map((p) => ctlGenHold(p, sentence)).some(Boolean)) { groupStatus(x); held = true; } }
+    else if (ctlGenHold(x, sentence)) held = true;
+  }
+  const gap = `Xác nhận đời bộ điều khiển ComAp ${written}: ${many.join(", ")}.`;
+  if (held && !(c.gaps || []).includes(gap)) c.gaps = [...(c.gaps || []), gap];
+  return c;
+}
 const STD_UNIT_VI = { rpm: "v/p" };
 function stdOtherFmt(it) {
   const v = it.value;
@@ -3962,7 +3996,7 @@ export function lowestCtlMd(models, facts, suppliers, hsmtText, kinds) {
 // Ethernet / GSM / SNMP / BMS) bỏ ra: lowestCtlRows chấm nó cùng mô-đun (met / total), bộ ghép phải đủ trước.
 // Hoà đồng bộ chỉ khi HSMT đòi hoà (ctlKindNeed "sync"): không thì chữ "đồng bộ" là của "đồng bộ thương hiệu" (IB2600603983), và bộ
 // hoà không được thắng nhờ nó.
-const CTL_COMM_WORD = /RS-\?4|RS-\?2|modbus|USB|ethernet|GSM|SNMP|BMS/, CTL_SYNC_WORD = /synchron/;
+const CTL_COMM_WORD = /RS(?:-\?|\[\\s-\]\?)[42]|modbus|USB|ethernet|GSM|SNMP|BMS/, CTL_SYNC_WORD = /synchron/;
 export function ctlFuncsNamed(hsmtText) {
   const tech = (technicalPart(hsmtText || "") || String(hsmtText || "")).split("\n"), sync = ctlKindNeed(hsmtText) === "sync";
   return CTL_WORDS.filter(([, en]) => !CTL_COMM_WORD.test(en.source) && (sync || !CTL_SYNC_WORD.test(en.source))).flatMap(([vi, en]) => { const l = tech.find((y) => vi.test(y)); return l ? [{ en, label: l.match(vi)[0].toLowerCase() }] : []; });
@@ -3978,15 +4012,26 @@ export function lowestCtlRows(models, facts, suppliers, hsmtText, kinds) {
   const need = ctlKindNeed(hsmtText), named = ctlFuncsNamed(hsmtText);
   const modFacts = CM.moduleFacts(suppliers), byMake = new Map();
   for (const m of models) {
-    const list = factsFor(facts, "controller", m), x = CAT.controllersIn(m).find((y) => y.model);
-    if (!list.length || !x) continue;
-    const sheet = list.find((f) => f.version)?.version || m, kind = CM.kindOf(kinds, sheet) || CM.kindOf(kinds, m);
-    if (need === "sync" ? kind !== "sync" : need === "amf" ? kind && kind !== "amf" : false) continue;
-    const keys = new Set([CAT.keyOf(m), ...list.map((f) => CAT.keyOf(f.sheetModel || ""))].filter(Boolean));
-    const bp = CM.bestPair(names, list, CM.compatModules(list, keys, modFacts, ctlKeys), modFacts);
-    const make = x.brand || "?", rows = byMake.get(make) || [];
-    if (!rows.some((r) => CAT.keyOf(r.model) === CAT.keyOf(sheet))) rows.push({ model: sheet, kind, step: CM.ctlRank(sheet, kind, need), ...bp, fn: ctlProofOf(list, named) });
-    byMake.set(make, rows);
+    const all = factsFor(facts, "controller", m), x = CAT.controllersIn(m).find((y) => y.model);
+    if (!all.length || !x) continue;
+    // Mỗi tờ một dòng (comap-tach-doi, soát đo 14/12/2026): tên trơn ("InteliGen", "DSE6120") lấy dòng của NHIỀU đời; trước đây cả
+    // danh sách được chấm dưới tên tờ đầu tiên (trộn đời: "InteliGen NT" mang màn hình của InteliGen 500 G2).
+    // CHỈ ComAp (điều phối 14/12/2026: PR ComAp không đổi bộ chọn của hãng khác). Hãng khác giữ cách cũ (cả danh sách dưới tên tờ
+    // đời đầu): HGM9510 trơn vẫn chấm dòng của HGM9510 + HGM9510N dưới tên HGM9510N — lỗi cùng loại, việc riêng (nghiem-thu/comap-nap-manual.md).
+    const bySheet = new Map();
+    if (x.brand === "ComAp") for (const f of all) { const s = f.version || m; if (!bySheet.has(s)) bySheet.set(s, []); bySheet.get(s).push(f); }
+    else bySheet.set(all.find((f) => f.version)?.version || m, all);
+    // Tờ đời (version) trước tờ của chính tên trơn: bằng điểm thì bộ chọn giữ tên main vẫn chọn (tên tờ đời đầu, HGM9510 → HGM9510N;
+    // điều phối 14/12/2026: PR ComAp không đổi bộ chọn của hãng khác).
+    for (const [sheet, list] of [...bySheet].sort((a, b) => (a[0] === m) - (b[0] === m))) {
+      const kind = CM.kindOf(kinds, sheet) || CM.kindOf(kinds, m);
+      if (need === "sync" ? kind !== "sync" : need === "amf" ? kind && kind !== "amf" : false) continue;
+      const keys = new Set([CAT.keyOf(m), ...list.map((f) => CAT.keyOf(f.sheetModel || ""))].filter(Boolean));
+      const bp = CM.bestPair(names, list, CM.compatModules(list, keys, modFacts, ctlKeys), modFacts);
+      const make = x.brand || "?", rows = byMake.get(make) || [];
+      if (!rows.some((r) => CAT.keyOf(r.model) === CAT.keyOf(sheet))) rows.push({ model: sheet, kind, step: CM.ctlRank(sheet, kind, need), ...bp, fn: ctlProofOf(list, named) });
+      byMake.set(make, rows);
+    }
   }
   if (!byMake.size) return null;
   const out = new Map();
@@ -4466,19 +4511,21 @@ const ITEM_KEYS = [
 const CTL_WORDS = [
   [/quá áp|điện áp cao/i, /over\s?-?voltage|high voltage/i], [/thấp áp|điện áp thấp|sụt áp/i, /under\s?-?voltage|low voltage/i],
   [/tần số (cao|thấp)|quá tần|thấp tần/i, /(over|under)\s?-?frequency|(high|low) frequency/i], [/quá tải|quá dòng/i, /overload|over\s?-?current|over\s?-?power/i],
-  [/ngắn mạch/i, /short\s?-?circuit/i], [/áp (suất|lực) (dầu|nhớt)/i, /oil pressure/i], [/nhiệt độ (nước|làm mát|động cơ)/i, /coolant temp|engine temp|high temp/i],
+  // comap-tach-doi (manual-comap.md "Bộ đọc chưa nhận" mục 3): chữ ComAp "Ishort" / "short current", "water temp", "history", "run hours",
+  // "Charging alternator" viết tắt "Chrg…", "3 ph Gen current", "RS 485" có cách, màn hình "monochromatic" / "TFT", chế độ "OFF-MAN-AUT".
+  [/ngắn mạch/i, /short\s?-?circuit|\bIshort\b|short\s?-?current/i], [/áp (suất|lực) (dầu|nhớt)/i, /oil pressure/i], [/nhiệt độ (nước|làm mát|động cơ)/i, /coolant temp|engine temp|high temp|water temp/i],
   [/quá tốc|vượt tốc/i, /over\s?-?speed/i], [/thấp tốc|dưới tốc/i, /under\s?-?speed/i], [/khởi động (không|thất bại)|lỗi khởi động/i, /fail(ed|ure)? to start|start fail/i],
-  [/dừng khẩn/i, /emergency stop/i], [/ắc ?quy|accu|bình điện/i, /battery (voltage|under|over|low|high)|plant supply|(low|high) battery/i], [/sạc/i, /charg(e|ing)\s*(alternator\s*)?(fail|alarm|warning|fault)|D\+\s*(fail|fault)/i],
-  [/nhật ký|lịch sử|event log|sự kiện/i, /event log|events/i], [/giờ (chạy|máy|vận hành)|đếm giờ/i, /engine hours|hours run|running hours|run time|hour meter/i],
+  [/dừng khẩn/i, /emergency stop/i], [/ắc ?quy|accu|bình điện/i, /battery (voltage|under|over|low|high)|plant supply|(low|high) battery/i], [/sạc/i, /charg(e|ing)\s*(alternator\s*)?(fail|alarm|warning|fault)|D\+\s*(fail|fault)|\bchrg\w*/i],
+  [/nhật ký|lịch sử|event log|sự kiện/i, /event log|events|\bhistory\s+logs?\b|\bevent[\s-]*(?:based|driven)\b[^.]{0,40}\bhistory\b|\bhistory\b[^.]{0,30}\brecords\b/i], [/giờ (chạy|máy|vận hành)|đếm giờ/i, /engine hours|hours run|running hours|run time|hour meter|\brun\s?-?hours?\b/i],
   [/hệ số công suất|\bPF\b|cos/i, /power factor|\bpf\b/i], [/công suất|\bkW\b|\bkVA\b/i, /\bkW\b|\bkVA\b|\bkvar\b/i],
-  [/điện áp/i, /voltage (measurement|range|sensing)|(generator|mains|bus|phase).{0,20}voltage|\bVs?(L-?L|L-?N|ph-?ph|ph-?n)\b/i], [/dòng điện/i, /current (measurement|sensing|range)|\bCT\b|(generator|phase|load).{0,15}current/i], [/tần số|\bHz\b/i, /frequency/i],
-  [/RS-?485/i, /RS-?485/i], [/RS-?232/i, /RS-?232/i], [/modbus/i, /modbus/i], [/USB/i, /USB/i], [/ethernet|TCP|mạng LAN/i, /ethernet|TCP/i],
+  [/điện áp/i, /voltage (measurement|range|sensing)|(generator|mains|bus|phase).{0,20}voltage|\bVs?(L-?L|L-?N|ph-?ph|ph-?n)\b/i], [/dòng điện/i, /current (measurement|sensing|range)|\bCT\b|(generator|phase|load).{0,15}current|\b(?:3\s?-?ph|gen)\b.{0,15}current/i], [/tần số|\bHz\b/i, /frequency/i],
+  [/RS-?485/i, /RS[\s-]?485/i], [/RS-?232/i, /RS[\s-]?232/i], [/modbus/i, /modbus/i], [/USB/i, /USB/i], [/ethernet|TCP|mạng LAN/i, /ethernet|TCP/i],
   [/CAN|J1939|ECU/i, /J1939|CAN/i], [/GSM|SMS|GPRS/i, /GSM|SMS|GPRS/i], [/SNMP/i, /SNMP/i],
   // BMS (bdk-mo-dun PR 3, Khoa Q3 20/11/2026): a line that says BMS, or the protocols a BMS reads it by (NCC to confirm).
   [/\bBMS\b|building management|quản lý tòa nhà/i, /\bBMS\b|building management|modbus|bacnet|snmp/i],
   [/AMF|mất (điện )?lưới|ATS/i, /AMF|mains (\(utility\) )?fail|automatic mains/i], [/tự (động )?khởi động|auto start|(khởi động|start|dừng|stop) từ xa/i, /auto start|remote start/i],
-  [/mật khẩu|password|PIN/i, /password|PIN\b|security/i], [/LCD|màn hình/i, /\bLCD\b|graphic display|display (size|type|resolution)/i], [/hòa đồng bộ|song song|paralle|đồng bộ/i, /synchron|load ?shar|parallel/i],
-  [/(mức|thấp) nhiên liệu|nhiên liệu (thấp|mức)/i, /fuel level|low fuel/i], [/chế độ (hoạt động|vận hành|làm việc|điều khiển)|auto\s*\/\s*manual|manual\s*\/\s*auto|start\s*\/\s*stop/i, /\bmanual\b|\bauto\b mode|stop\/reset/i],
+  [/mật khẩu|password|PIN/i, /password|PIN\b|security/i], [/LCD|màn hình/i, /\bLCD\b|graphic display|display (size|type|resolution)|^(?!.*(?:external|InteliVision|display unit|starter\s?kit)).*(?:monochrom|\bTFT\b|colou?r display)/i], [/hòa đồng bộ|song song|paralle|đồng bộ/i, /synchron|load ?shar|parallel/i],
+  [/(mức|thấp) nhiên liệu|nhiên liệu (thấp|mức)/i, /fuel level|low fuel/i], [/chế độ (hoạt động|vận hành|làm việc|điều khiển)|auto\s*\/\s*manual|manual\s*\/\s*auto|start\s*\/\s*stop/i, /\bmanual\b|\bauto\b mode|stop\/reset|\bOFF\b.{0,6}\bMAN\b|\bMAN\b.{0,6}\bAUTO?\b/i],
 ];
 // The measured quantities (a controller measures them; a protection or another function that names one is about more).
 const CTL_MEASURE = new Set(CTL_WORDS.filter(([re]) => ["điện áp", "dòng điện", "tần số", "công suất", "hệ số công suất"].some((w) => re.test(w))));
@@ -4486,8 +4533,11 @@ const CTL_MEASURE = new Set(CTL_WORDS.filter(([re]) => ["điện áp", "dòng đ
 const CTL_OWN = /BS EN|IEC 600|Operating Current|Continuous Voltage|Cranking|Standby Current|Humidity|Vibration|Shock|RTC|Temperature Range|Cut[- ]?out|Dimensions/i;
 // The first datasheet line of a controller (its facts) that one of `words` (English regexes of CTL_WORDS) matches, in the
 // order of `words`: what check's hint names for an "unclear" controller function, and ctlLookupMd lists before the run.
+// A line that says the function is NOT there ("RS232 not supported", manual InteliGen 1000; manual-comap.md "Bộ đọc chưa nhận" mục 4)
+// proves nothing: before, it was named as the line of that function.
+const CTL_NEG = /\bnot\s+(?:supported|available)\b|\bunsupported\b/i;
 export const ctlLineFor = (list, words) => {
-  const lines = (list || []).filter((f) => f.line.length <= 240 && !CTL_OWN.test(f.line));
+  const lines = (list || []).filter((f) => f.line.length <= 240 && !CTL_OWN.test(f.line) && !CTL_NEG.test(f.line));
   return words.map((en) => lines.find((f) => en.test(f.line))).find(Boolean) || null;
 };
 // ctl-lookup.md (2026-11-12, token-do.md: one run grepped controllers.md 11 times, one function after another): for each
@@ -4617,7 +4667,9 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     // BĐK ghi không đời / tên tắt ("DSE7320", "AMF25"): doc của đời / tên đầy đủ theo GENERATION (như factsFor), CHỈ khi đúng một doc;
     // mọi kết quả là "cần xác nhận đời", không hạ "đạt" của agent (luật `version`; Khoa 07/12/2026 câu 9, phiên IB2600601829).
     // Doc đúng khoá mà không có trường nào để chấm (DSE7320 trơn chỉ có hãng / model) cũng coi như không có.
-    const own = CR.hasStdData(ctlStd.get(key)), gens = own ? [] : [...ctlStd.keys()].filter((k) => GENERATION.some((g) => g(key, k)) && CR.hasStdData(ctlStd.get(k)));
+    // ComAp AMF25 / AMF20 không ghi đời (STD.ctlManyGen, comap-tach-doi): không lấy doc của đời nào (kể cả khi chỉ một đời có doc).
+    const many = !!STD.ctlManyGen(key);
+    const own = !many && CR.hasStdData(ctlStd.get(key)), gens = own || many ? [] : [...ctlStd.keys()].filter((k) => GENERATION.some((g) => g(key, k)) && CR.hasStdData(ctlStd.get(k)));
     const docKey = own ? key : gens.length === 1 ? gens[0] : null, fields = docKey ? ctlStd.get(docKey) : null, other = docKey && docKey !== key;
     if (other && x.status !== "unclear") return;
     const code = reqs.get(norm(x.group ? x.group.item : x.item))?.code || x.code;
@@ -4751,6 +4803,9 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     let doc = null, gen = false;
     // "MK2" / "MK3" written for MKII / MKIII (longkai-power "DSE6120MK3"): the same generation written otherwise.
     const alias = key.replace(/MK2$/, "MKII").replace(/MK3$/, "MKIII");
+    // ComAp AMF25 / AMF20 không ghi đời (comap-tach-doi, STD.ctlManyGen): không đặt tên theo datasheet đời nào, kể cả khi chỉ một đời có.
+    const many = STD.ctlManyGen(key);
+    if (many) { p.docNote = `ComAp có ${many.length} đời ${p.model} khác chức năng (${many.join("; ")}): cần hỏi NCC đời của ${p.model}, không chấm bằng datasheet của đời khác.`; return; }
     if ((facts.get(`controller:${key}`) || []).length) doc = ctlDocName(key);
     else if (alias !== key && (facts.get(`controller:${alias}`) || []).length) doc = ctlDocName(alias);
     else {
@@ -5308,6 +5363,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       oneSourceRelease(x);
       // Số của NCC khác (stdOtherChecks) do lượt check trước ghi: gỡ, chấm lại từ đầu.
       stdOtherRelease(x);
+      // "Cần xác nhận đời" ComAp (ctlGenChecks) do lượt check trước ghi: trả lại kết quả cũ, chấm lại từ đầu.
+      ctlGenRelease(x);
       // "confirm" is the code's (confirmChecks below), never the agent's: one written by the agent, or by an earlier check
       // of this result, is "unclear" again until confirmChecks decides.
       if (x.status === "confirm") { x.status = "unclear"; delete x.confirm; if (x.licensed) { delete x.licensed; delete x.licensedNote; delete x.ask; } }
@@ -5580,6 +5637,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     oneSourceChecks(c);
     // Sau cùng: check động cơ còn "chưa rõ" mà bản chuẩn có số của NCC khác cùng model (cham-so-ncc-khac, Khoa 07/12/2026).
     stdOtherChecks(c, result.requirements || [], stdOther || result.stdOther || null);
+    // Sau cùng: ComAp AMF25 / AMF20 không ghi đời → mọi đạt / không đạt về chức năng BĐK là "cần xác nhận đời" (comap-tach-doi).
+    ctlGenChecks(c);
     // R247: check lũy đẳng: không thêm lại câu đã có.
     const NO_SUP_GAP = "Chưa có nhà cung cấp nào trong hệ thống có dòng bảng chào đúng cấu hình này.";
     if (!c.suppliers.length && !(c.gaps || []).includes(NO_SUP_GAP)) c.gaps = [...(c.gaps || []), NO_SUP_GAP];
@@ -5780,7 +5839,8 @@ export function scoreOf(c, reqs = []) {
     // A function the manual lists as optional (ctlOption) still counts as unclear: whether this unit has it is the open point.
     // Số của NCC KHÁC cùng model (stdOther, #1339 "theo NCC khác, cần xác nhận") cũng tính như chưa rõ (Khoa 08/12/2026): nguồn của chính cấu hình chưa ghi.
     for (const p of x.parts?.length ? x.parts.map((q) => ({ ...q, unverified: q.unverified || x.unverified })) : [x]) {
-      if (p.status === "not_met") n[g][0]++; else if ((p.status !== "confirm" || p.ctlOption || p.stdOther) && (p.status !== "met" || p.unverified)) n[g][1]++;
+      // ComAp ghi không đời (ctlGen, comap-tach-doi): "cần xác nhận đời" cũng tính như chưa rõ.
+      if (p.status === "not_met") n[g][0]++; else if ((p.status !== "confirm" || p.ctlOption || p.stdOther || p.ctlGen) && (p.status !== "met" || p.unverified)) n[g][1]++;
     }
   }
   for (const r of reqs) if (!seen.has(norm(r.item)) && !confirmKindOf(r)) n[groupOf(r)][1] += r.parts?.length || 1;
@@ -9080,7 +9140,7 @@ export function openItemsOf(c, reqs = []) {
     seen.add(norm(x.item));
     if ((x.level || byItem.get(norm(x.item))?.level) === "option") continue;
     const ps = x.parts?.length ? x.parts.map((q) => ({ ...q, unverified: q.unverified || x.unverified })) : [x];
-    const open = ps.filter((p) => p.status !== "not_met" && (p.status !== "confirm" || p.ctlOption || p.stdOther) && (p.status !== "met" || p.unverified));
+    const open = ps.filter((p) => p.status !== "not_met" && (p.status !== "confirm" || p.ctlOption || p.stdOther || p.ctlGen) && (p.status !== "met" || p.unverified));
     if (!open.length) continue;
     out.push(x.parts?.length && open.length < ps.length ? `${x.item} (${open.map((p) => p.item).join(", ")})` : x.item);
   }

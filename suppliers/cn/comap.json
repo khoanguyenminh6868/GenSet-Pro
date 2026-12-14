@@ -38,17 +38,6 @@
   ],
   "sources": [
     {
-      "n": 6001,
-      "url": "https://na.comap-control.com/about/introduction-to-comap-controllers/",
-      "accessedAt": "2026-11-17",
-      "tier": "A",
-      "quote": [
-        "All our hardware is designed at our headquarters in Prague, Czech Republic"
-      ],
-      "file": "sources/comap/6001.md",
-      "official": true
-    },
-    {
       "n": 1001,
       "url": "https://www.comap-control.com/productfile/c9c14257-3e60-49ea-8ed7-6f4a8bd3eee7",
       "accessedAt": "2026-11-02",
@@ -257,6 +246,17 @@
         "InteliGen 500"
       ],
       "file": "sources/comap/1022.md"
+    },
+    {
+      "n": 6001,
+      "url": "https://na.comap-control.com/about/introduction-to-comap-controllers/",
+      "accessedAt": "2026-11-17",
+      "tier": "A",
+      "quote": [
+        "All our hardware is designed at our headquarters in Prague, Czech Republic"
+      ],
+      "file": "sources/comap/6001.md",
+      "official": true
     }
   ],
   "strengths": [],
@@ -1023,7 +1023,7 @@
     },
     {
       "n": 1005,
-      "title": "Datasheet: | | InteliGen NTC Datasheet | | Related HW ver: 2.0 | | Related SW ver: 3.3.0 | | Date of issue: 6/13/2023",
+      "title": "Datasheet: InteliGen NTC GC",
       "header": [],
       "rows": [
         "InteliGenNTC",
@@ -1425,7 +1425,7 @@
     },
     {
       "n": 1007,
-      "title": "Datasheet: InteliGen NTC",
+      "title": "Datasheet: InteliGen NTC BaseBox",
       "header": [],
       "rows": [
         "InteliGen NTC",
@@ -4046,6 +4046,106 @@
   "controllers": [
     {
       "brand": "ComAp",
+      "model": "InteliDrive",
+      "text": "InteliDrive",
+      "line": "InteliDrive",
+      "src": [
+        1020
+      ]
+    },
+    {
+      "brand": "ComAp",
+      "model": "InteliGen",
+      "text": "InteliGen",
+      "line": "| ② | InteliGen-NT-BaseBox",
+      "src": [
+        1006
+      ]
+    },
+    {
+      "brand": "ComAp",
+      "model": "InteliGen 1000",
+      "text": "InteliGen 1000",
+      "line": "InteliGen 1000",
+      "src": [
+        1013
+      ]
+    },
+    {
+      "brand": "ComAp",
+      "model": "InteliGen 500",
+      "text": "InteliGen 500",
+      "line": "InteliGen 500",
+      "src": [
+        1022
+      ]
+    },
+    {
+      "brand": "ComAp",
+      "model": "InteliGen 500 G2",
+      "text": "InteliGen 500 G2",
+      "line": "InteliGen 500 G2",
+      "src": [
+        1008
+      ]
+    },
+    {
+      "brand": "ComAp",
+      "model": "InteliGen NT",
+      "text": "InteliGen NT",
+      "line": "InteliGen NT",
+      "src": [
+        1004,
+        1006
+      ]
+    },
+    {
+      "brand": "ComAp",
+      "model": "InteliGen NTC",
+      "text": "InteliGenNTC",
+      "line": "InteliGenNTC",
+      "src": [
+        1005
+      ]
+    },
+    {
+      "brand": "ComAp",
+      "model": "InteliGen NTC BaseBox",
+      "text": "InteliGen NTC BaseBox",
+      "line": "InteliGen NTC BaseBox",
+      "src": [
+        1007
+      ]
+    },
+    {
+      "brand": "ComAp",
+      "model": "InteliGen NTC GC",
+      "text": "IG-NTC GC",
+      "line": "Order code: IG-NTC GC",
+      "src": [
+        1005
+      ]
+    },
+    {
+      "brand": "ComAp",
+      "model": "InteliGen4 200",
+      "text": "InteliGen4 200",
+      "line": "InteliGen4 200",
+      "src": [
+        1009
+      ]
+    },
+    {
+      "brand": "ComAp",
+      "model": "InteliLite",
+      "text": "InteliLite",
+      "line": "Optional plug-in card to enable InteliLite the RS232",
+      "src": [
+        1016
+      ]
+    },
+    {
+      "brand": "ComAp",
       "model": "InteliLite 4",
       "text": "InteliLite 4",
       "line": "InteliLite 4",
@@ -4075,88 +4175,6 @@
     },
     {
       "brand": "ComAp",
-      "model": "InteliLite 4 MRS16",
-      "text": "InteliLite 4 MRS 16",
-      "line": "InteliLite 4 MRS 16",
-      "src": [
-        1003
-      ]
-    },
-    {
-      "brand": "ComAp",
-      "model": "InteliDrive",
-      "text": "InteliDrive",
-      "line": "InteliDrive",
-      "src": [
-        1020
-      ]
-    },
-    {
-      "brand": "ComAp",
-      "model": "InteliGen",
-      "text": "InteliGen",
-      "line": "| ② | InteliGen-NT-BaseBox",
-      "src": [
-        1006
-      ]
-    },
-    {
-      "brand": "ComAp",
-      "model": "InteliGen 1000",
-      "text": "InteliGen 1000",
-      "line": "InteliGen 1000",
-      "src": [
-        1013
-      ]
-    },
-    {
-      "brand": "ComAp",
-      "model": "InteliGen 4",
-      "text": "InteliGen4",
-      "line": "InteliGen4 200",
-      "src": [
-        1009
-      ]
-    },
-    {
-      "brand": "ComAp",
-      "model": "InteliGen 500",
-      "text": "InteliGen 500",
-      "line": "InteliGen 500 G2",
-      "src": [
-        1008
-      ]
-    },
-    {
-      "brand": "ComAp",
-      "model": "InteliGen NT",
-      "text": "InteliGen NT",
-      "line": "InteliGen NT",
-      "src": [
-        1004,
-        1006
-      ]
-    },
-    {
-      "brand": "ComAp",
-      "model": "InteliGen NTC",
-      "text": "InteliGenNTC",
-      "line": "InteliGenNTC",
-      "src": [
-        1005
-      ]
-    },
-    {
-      "brand": "ComAp",
-      "model": "InteliLite",
-      "text": "InteliLite",
-      "line": "Optional plug-in card to enable InteliLite the RS232",
-      "src": [
-        1016
-      ]
-    },
-    {
-      "brand": "ComAp",
       "model": "InteliLite 4 AMF8",
       "text": "InteliLite 4 AMF 8",
       "line": "InteliLite 4 AMF 8",
@@ -4171,6 +4189,15 @@
       "line": "InteliLite 4 AMF 9",
       "src": [
         1012
+      ]
+    },
+    {
+      "brand": "ComAp",
+      "model": "InteliLite 4 MRS16",
+      "text": "InteliLite 4 MRS 16",
+      "line": "InteliLite 4 MRS 16",
+      "src": [
+        1003
       ]
     },
     {
