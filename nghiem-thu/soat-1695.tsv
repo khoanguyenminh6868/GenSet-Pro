@@ -1,0 +1,451 @@
+phan	khoa_hoac_goi	muc	gia_tri_1	gia_tri_2	ghi_chu
+khoa-model	InteliLite 4 AMF25	keyOf=MANUAL_KEYS	INTELILITE4AMF25	OK	InteliLite 4 AMF25 Global Guide 2.0.0; tiền tố id InteliLite4-AMF25
+khoa-model	InteliLite 4 AMF20	keyOf=MANUAL_KEYS	INTELILITE4AMF20	OK	InteliLite 4 AMF20 Global Guide 2.0.0; tiền tố id InteliLite4-AMF20
+khoa-model	InteliLite 4 AMF8	keyOf=MANUAL_KEYS	INTELILITE4AMF8	OK	InteliLite 4 AMF8 Global Guide 2.0.0; tiền tố id InteliLite4-AMF8
+khoa-model	InteliLite 4 AMF9	keyOf=MANUAL_KEYS	INTELILITE4AMF9	OK	InteliLite 4 AMF9 Global Guide 2.0.0; tiền tố id InteliLite4-AMF9
+khoa-model	InteliLite 4 MRS16	keyOf=MANUAL_KEYS	INTELILITE4MRS16	OK	InteliLite 4 MRS16 Global Guide 2.0.0; tiền tố id InteliLite4-MRS16
+khoa-model	InteliLite AMF25 (SW 1.9)	keyOf=MANUAL_KEYS	INTELILITEAMF25(SW19)	SAI(INTELILITEAMF25SW19)	InteliLite AMF25 Global Guide 1.9.0; tiền tố id InteliLite-AMF25
+khoa-model	InteliLite AMF20 (SW 1.9)	keyOf=MANUAL_KEYS	INTELILITEAMF20(SW19)	SAI(INTELILITEAMF20SW19)	InteliLite AMF20 Global Guide 1.9.0; tiền tố id InteliLite-AMF20
+khoa-model	InteliGen 200	keyOf=MANUAL_KEYS	INTELIGEN200	OK	InteliGen 200 Global Guide 1.5.0; tiền tố id InteliGen200
+khoa-model	InteliGen4 200	keyOf=MANUAL_KEYS	INTELIGEN4200	OK	InteliGen4 200 Global Guide 2.2.0; tiền tố id InteliGen4-200
+khoa-model	InteliGen 500	keyOf=MANUAL_KEYS	INTELIGEN500	OK	InteliGen 500 Global Guide 1.6.0; tiền tố id InteliGen500
+khoa-model	InteliGen 500 G2	keyOf=MANUAL_KEYS	INTELIGEN500G2	OK	InteliGen 500 G2 Global Guide 2.5.0; tiền tố id InteliGen500-G2
+khoa-model	InteliGen 1000	keyOf=MANUAL_KEYS	INTELIGEN1000	OK	InteliGen 1000 Global Guide 4.1.0; tiền tố id InteliGen1000
+khoa-model	InteliGen NTC GC	keyOf=MANUAL_KEYS	INTELIGENNTCGC	OK	InteliGen NTC GC Global Guide 5.1.0; tiền tố id IG-NTC-GC
+khoa-model	InteliGen NTC BaseBox	keyOf=MANUAL_KEYS	INTELIGENNTCBASEBOX	OK	InteliGen NTC BaseBox Global Guide 5.1.0; tiền tố id IG-NTC-BB
+khoa-model	InteliLite NT AMF25	keyOf=MANUAL_KEYS	INTELILITENTAMF25	OK	InteliLite NT AMF Reference Guide 2.2; tiền tố id IL-NT-AMF25
+khoa-model	InteliLite NT AMF20	keyOf=MANUAL_KEYS	INTELILITENTAMF20	OK	InteliLite NT AMF Reference Guide 2.2; tiền tố id IL-NT-AMF20
+ten-tra-khoa	AMF25	keyOf	AMF25	không nhận manual	
+ten-tra-khoa	AMF20	keyOf	AMF20	không nhận manual	
+ten-tra-khoa	InteliLite AMF25	keyOf	INTELILITEAMF25	không nhận manual	
+ten-tra-khoa	InteliLite AMF20	keyOf	INTELILITEAMF20	không nhận manual	
+ten-tra-khoa	InteliLite 4 AMF25	keyOf	INTELILITE4AMF25	nhận manual	
+ten-tra-khoa	InteliLite4 AMF25	keyOf	INTELILITE4AMF25	nhận manual	
+ten-tra-khoa	InteliLite IL-4 AMF25	keyOf	INTELILITEIL4AMF25	không nhận manual	
+ten-tra-khoa	InteliLite NT AMF25	keyOf	INTELILITENTAMF25	nhận manual	
+ten-tra-khoa	InteliLite NT AMF 25	keyOf	INTELILITENTAMF25	nhận manual	
+ten-tra-khoa	InteliLite 4	keyOf	INTELILITE4	không nhận manual	
+ten-tra-khoa	InteliLite	keyOf	INTELILITE	không nhận manual	
+ten-tra-khoa	InteliGen NTC	keyOf	INTELIGENNTC	không nhận manual	
+ten-tra-khoa	InteliGen NTC GC	keyOf	INTELIGENNTCGC	nhận manual	
+ten-tra-khoa	IG-NTC GC	keyOf	IGNTCGC	không nhận manual	
+ten-tra-khoa	IG-NTC-GC	keyOf	IGNTCGC	không nhận manual	
+ten-tra-khoa	IG-NTC-BB	keyOf	IGNTCBB	không nhận manual	
+ten-tra-khoa	IG-NTC	keyOf	IGNTC	không nhận manual	
+ten-tra-khoa	InteliGen NT	keyOf	INTELIGENNT	không nhận manual	
+ten-tra-khoa	InteliGen NT GC	keyOf	INTELIGENNTGC	không nhận manual	
+ten-tra-khoa	InteliGen NT BaseBox	keyOf	INTELIGENNTBASEBOX	không nhận manual	
+ten-tra-khoa	InteliGen NTC BaseBox	keyOf	INTELIGENNTCBASEBOX	nhận manual	
+ten-tra-khoa	InteliGen 500	keyOf	INTELIGEN500	nhận manual	
+ten-tra-khoa	InteliGen 500 G2	keyOf	INTELIGEN500G2	nhận manual	
+ten-tra-khoa	InteliGen500	keyOf	INTELIGEN500	nhận manual	
+ten-tra-khoa	InteliGen 500 G2 	keyOf	INTELIGEN500G2	nhận manual	
+ten-tra-khoa	InteliGen4	keyOf	INTELIGEN4	không nhận manual	
+ten-tra-khoa	InteliGen4 200	keyOf	INTELIGEN4200	nhận manual	
+ten-tra-khoa	InteliGen 200	keyOf	INTELIGEN200	nhận manual	
+ten-tra-khoa	IG200	keyOf	IG200	không nhận manual	
+ten-tra-khoa	InteliGen 1000	keyOf	INTELIGEN1000	nhận manual	
+ten-tra-khoa	InteliGen1000	keyOf	INTELIGEN1000	nhận manual	
+ten-tra-khoa	InteliGen	keyOf	INTELIGEN	không nhận manual	
+ten-tra-khoa	IL-NT AMF25	keyOf	ILNTAMF25	không nhận manual	
+ten-tra-khoa	IL NT AMF 20	keyOf	ILNTAMF20	không nhận manual	
+ten-tra-khoa	InteliLite AMF25 SW 1.9	keyOf	INTELILITEAMF25SW19	không nhận manual	
+ten-tra-khoa	InteliLite AMF25 (SW 1.9)	keyOf	INTELILITEAMF25(SW19)	nhận manual	
+ten-tra-khoa	InteliLite 4 MRS16	keyOf	INTELILITE4MRS16	nhận manual	
+ten-tra-khoa	InteliLite MRS16	keyOf	INTELILITEMRS16	không nhận manual	
+ten-tra-khoa	MRS16	keyOf	MRS16	không nhận manual	
+ten-tra-khoa	InteliLite 4 AMF8	keyOf	INTELILITE4AMF8	nhận manual	
+ten-tra-khoa	InteliLite 4 AMF9	keyOf	INTELILITE4AMF9	nhận manual	
+ten-tra-khoa	InteliLite AMF8	keyOf	INTELILITEAMF8	không nhận manual	
+ten-tra-khoa	InteliLite AMF9	keyOf	INTELILITEAMF9	không nhận manual	
+ten-tra-khoa	InteliSys Gas	keyOf	INTELISYSGAS	không nhận manual	
+ten-tra-khoa	InteliNano AMF5	keyOf	INTELINANOAMF5	không nhận manual	
+ban-chuan-them	controller:INTELIGEN1000	protections	Chạm đất	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	protections	Dừng khẩn	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	protections	Ắc quy cạn	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	protections	Mất tín hiệu đo tốc độ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	protections	Khởi động không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	protections	Máy cắt máy phát đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	protections	Quá áp phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	protections	Quá tần số phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	protections	Thấp tần số phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	protections	Đến hạn bảo dưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	alarms	Lỗi bộ sạc ắc quy	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	alarms	Điện áp ắc quy cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	alarms	Điện áp ắc quy thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	alarms	Máy cắt lưới đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	alarms	Dừng máy không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	alarms	Sai thứ tự pha phía lưới / thanh cái	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	alarms	Sai thứ tự pha máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	alarms	Tần số đổi quá nhanh (ROCOF)	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	alarms	Nhảy pha khi chạy song song lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	auto_start_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	dead_bus	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	event_log	1000	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	load_demand	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	mains_failure	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	modbus_rtu	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	modbus_tcp	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	remote_start	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN1000	scheduler	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	protections	Quá tần số phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	protections	Thấp tần số phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	protections	Nhiệt độ nước làm mát cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	protections	Dừng khẩn	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	protections	Mức nhiên liệu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	protections	Máy cắt máy phát đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	protections	Lỗi máy phát sạc gắn động cơ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	protections	Quá áp phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	protections	Thấp áp phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	protections	Đến hạn bảo dưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	protections	Áp suất dầu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	protections	Mất tín hiệu đo tốc độ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	protections	Khởi động không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	alarms	Lỗi bộ sạc ắc quy	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	alarms	Điện áp ắc quy cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	alarms	Điện áp ắc quy thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	alarms	Sai thứ tự pha phía lưới / thanh cái	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	alarms	Sai thứ tự pha máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	alarms	Quá áp máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	alarms	Thấp áp máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	alarms	Quá tần số máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	alarms	Thấp tần số máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	alarms	Đến hạn bảo dưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	alarms	Máy cắt lưới đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	alarms	Quá tải	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	alarms	Tần số đổi quá nhanh (ROCOF)	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	alarms	Dừng máy không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	alarms	Nhảy pha khi chạy song song lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	alarms	Nhiệt độ nước làm mát cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	alarms	Nhiệt độ nước làm mát thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	alarms	Mức nhiên liệu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	alarms	Áp suất dầu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	auto_start_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	dead_bus	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	emergency_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	load_demand	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	load_sharing	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	mains_failure	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	remote_start	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN4200	scheduler	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	protections	Hỏng máy cắt	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	protections	Quá áp nguồn phụ / ắc quy	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	protections	Điện áp ắc quy thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	protections	Quá tần số phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	protections	Thấp tần số phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	protections	Máy cắt trung tính đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	protections	Đến hạn bảo dưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	protections	Dừng khẩn	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	protections	Mất tín hiệu đo tốc độ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	protections	Khởi động không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	alarms	Sai thứ tự pha phía lưới / thanh cái	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	alarms	Sai thứ tự pha máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	alarms	Lỗi bộ sạc ắc quy	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	alarms	Điện áp ắc quy ngoài ngưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	alarms	Điện áp ắc quy ngoài ngưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	alarms	Quá áp máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	alarms	Thấp áp máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	alarms	Quá tần số máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	alarms	Thấp tần số máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	alarms	Áp suất dầu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	alarms	Quá tải	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	alarms	Tần số đổi quá nhanh (ROCOF)	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	alarms	Nhảy pha khi chạy song song lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	alarms	Nhiệt độ nước làm mát thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	alarms	Đến hạn bảo dưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	alarms	Máy cắt lưới đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	alarms	Dừng máy không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	auto_start_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	dead_bus	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	emergency_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	load_demand	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	mains_failure	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	remote_start	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500	scheduler	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	protections	Quá tần số phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	protections	Thấp tần số phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	protections	Nhiệt độ nước làm mát cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	protections	Dừng khẩn	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	protections	Mức nhiên liệu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	protections	Máy cắt máy phát đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	protections	Lỗi máy phát sạc gắn động cơ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	protections	Quá áp phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	protections	Thấp áp phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	protections	Đến hạn bảo dưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	protections	Áp suất dầu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	protections	Mất tín hiệu đo tốc độ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	protections	Khởi động không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	alarms	Lỗi bộ sạc ắc quy	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	alarms	Điện áp ắc quy cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	alarms	Điện áp ắc quy thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	alarms	Sai thứ tự pha phía lưới / thanh cái	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	alarms	Nhiệt độ nước làm mát cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	alarms	Nhiệt độ nước làm mát thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	alarms	Mức nhiên liệu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	alarms	Sai thứ tự pha máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	alarms	Quá áp máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	alarms	Thấp áp máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	alarms	Quá tần số máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	alarms	Thấp tần số máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	alarms	Đến hạn bảo dưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	alarms	Máy cắt lưới đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	alarms	Áp suất dầu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	alarms	Quá tải	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	alarms	Tần số đổi quá nhanh (ROCOF)	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	alarms	Dừng máy không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	alarms	Nhảy pha khi chạy song song lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	auto_start_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	dead_bus	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	emergency_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	load_demand	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	load_sharing	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	mains_failure	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	remote_start	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGEN500G2	scheduler	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCBASEBOX	protections	Thấp dòng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCBASEBOX	protections	Sai thứ tự pha máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCBASEBOX	protections	Mức nhiên liệu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCBASEBOX	protections	Nhảy pha khi chạy song song lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCBASEBOX	protections	Máy cắt trung tính đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCBASEBOX	protections	Ắc quy cạn	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCBASEBOX	protections	Áp suất dầu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCBASEBOX	alarms	Lỗi máy phát sạc gắn động cơ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCBASEBOX	alarms	Khởi động không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCBASEBOX	alarms	Dừng máy không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCBASEBOX	alarms	Mất tín hiệu đo tốc độ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCBASEBOX	alarms	Điện áp ắc quy thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCBASEBOX	auto_start_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCBASEBOX	emergency_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCBASEBOX	mains_failure	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCBASEBOX	modbus_rtu	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCBASEBOX	remote_start	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCBASEBOX	rs232	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCBASEBOX	scheduler	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	protections	Lệch áp các pha	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	protections	Sai thứ tự pha máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	protections	Chạm đất	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	protections	Mức nhiên liệu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	protections	Quá tốc độ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	protections	Thấp tốc độ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	protections	Máy cắt trung tính đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	protections	Ắc quy cạn	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	protections	Áp suất dầu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	alarms	Lỗi máy phát sạc gắn động cơ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	alarms	Khởi động không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	alarms	Dừng máy không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	alarms	Mất tín hiệu đo tốc độ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	alarms	Điện áp ắc quy thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	auto_start_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	emergency_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	mains_failure	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	modbus_rtu	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	remote_start	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	scheduler	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELIGENNTCGC	synchronising	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	protections	Lệch áp các pha	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	protections	Quá tần số phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	protections	Thấp tần số phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	protections	Dừng khẩn	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	protections	Lỗi máy phát sạc gắn động cơ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	protections	Mất tín hiệu đo tốc độ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	protections	Khởi động không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	protections	Máy cắt máy phát đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	protections	Áp suất dầu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	protections	Nhiệt độ nước làm mát cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	protections	Mức nhiên liệu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	protections	Quá áp phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	protections	Thấp áp phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	protections	Đến hạn bảo dưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	alarms	Nhiệt độ nước làm mát cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	alarms	Nhiệt độ nước làm mát thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	alarms	Mức nhiên liệu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	alarms	Lỗi máy phát sạc gắn động cơ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	alarms	Dừng máy không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	alarms	Đến hạn bảo dưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	alarms	Máy cắt lưới đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	alarms	Quá áp máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	alarms	Thấp áp máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	alarms	Quá tần số máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	alarms	Thấp tần số máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	alarms	Quá tải	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	alarms	Điện áp ắc quy cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	alarms	Điện áp ắc quy thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	alarms	Sai thứ tự pha máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	alarms	Sai thứ tự pha phía lưới / thanh cái	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	alarms	Áp suất dầu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	auto_start_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	emergency_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF20	remote_start	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	protections	Quá áp máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	protections	Quá tần số phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	protections	Thấp tần số phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	protections	Dừng khẩn	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	protections	Lỗi máy phát sạc gắn động cơ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	protections	Mất tín hiệu đo tốc độ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	protections	Khởi động không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	protections	Máy cắt máy phát đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	protections	Áp suất dầu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	protections	Nhiệt độ nước làm mát cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	protections	Mức nhiên liệu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	protections	Quá áp phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	protections	Thấp áp phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	protections	Đến hạn bảo dưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	alarms	Nhiệt độ nước làm mát cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	alarms	Nhiệt độ nước làm mát thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	alarms	Mức nhiên liệu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	alarms	Lỗi máy phát sạc gắn động cơ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	alarms	Dừng máy không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	alarms	Đến hạn bảo dưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	alarms	Máy cắt lưới đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	alarms	Quá áp máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	alarms	Thấp áp máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	alarms	Quá tần số máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	alarms	Thấp tần số máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	alarms	Quá tải	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	alarms	Điện áp ắc quy cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	alarms	Điện áp ắc quy thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	alarms	Sai thứ tự pha máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	alarms	Sai thứ tự pha phía lưới / thanh cái	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	alarms	Áp suất dầu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	auto_start_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	emergency_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	modbus_rtu	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF25	remote_start	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	protections	Quá tần số phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	protections	Thấp tần số phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	protections	Dừng khẩn	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	protections	Lỗi máy phát sạc gắn động cơ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	protections	Mất tín hiệu đo tốc độ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	protections	Khởi động không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	protections	Máy cắt máy phát đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	protections	Áp suất dầu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	protections	Nhiệt độ nước làm mát cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	protections	Mức nhiên liệu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	protections	Quá áp phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	protections	Thấp áp phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	protections	Đến hạn bảo dưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	alarms	Nhiệt độ nước làm mát cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	alarms	Nhiệt độ nước làm mát thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	alarms	Mức nhiên liệu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	alarms	Lỗi máy phát sạc gắn động cơ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	alarms	Dừng máy không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	alarms	Đến hạn bảo dưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	alarms	Máy cắt lưới đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	alarms	Quá áp máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	alarms	Thấp áp máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	alarms	Quá tải	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	alarms	Điện áp ắc quy cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	alarms	Điện áp ắc quy thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	alarms	Sai thứ tự pha máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	alarms	Sai thứ tự pha phía lưới / thanh cái	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	alarms	Áp suất dầu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	auto_start_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	emergency_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF8	remote_start	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	protections	Quá tần số phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	protections	Thấp tần số phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	protections	Dừng khẩn	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	protections	Lỗi máy phát sạc gắn động cơ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	protections	Mất tín hiệu đo tốc độ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	protections	Khởi động không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	protections	Máy cắt máy phát đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	protections	Áp suất dầu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	protections	Nhiệt độ nước làm mát cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	protections	Mức nhiên liệu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	protections	Quá áp phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	protections	Thấp áp phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	protections	Đến hạn bảo dưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	alarms	Nhiệt độ nước làm mát cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	alarms	Nhiệt độ nước làm mát thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	alarms	Mức nhiên liệu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	alarms	Lỗi máy phát sạc gắn động cơ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	alarms	Dừng máy không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	alarms	Đến hạn bảo dưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	alarms	Máy cắt lưới đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	alarms	Quá áp máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	alarms	Thấp áp máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	alarms	Quá tần số máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	alarms	Thấp tần số máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	alarms	Quá tải	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	alarms	Điện áp ắc quy cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	alarms	Điện áp ắc quy thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	alarms	Sai thứ tự pha máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	alarms	Sai thứ tự pha phía lưới / thanh cái	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	alarms	Áp suất dầu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	auto_start_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	emergency_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4AMF9	remote_start	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	protections	Lệch áp các pha	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	protections	Dừng khẩn	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	protections	Lỗi máy phát sạc gắn động cơ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	protections	Mất tín hiệu đo tốc độ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	protections	Khởi động không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	protections	Máy cắt máy phát đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	protections	Áp suất dầu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	protections	Nhiệt độ nước làm mát cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	protections	Mức nhiên liệu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	protections	Đến hạn bảo dưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	alarms	Nhiệt độ nước làm mát cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	alarms	Nhiệt độ nước làm mát thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	alarms	Mức nhiên liệu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	alarms	Lỗi máy phát sạc gắn động cơ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	alarms	Dừng máy không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	alarms	Đến hạn bảo dưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	alarms	Quá áp máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	alarms	Thấp áp máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	alarms	Quá tần số máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	alarms	Thấp tần số máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	alarms	Quá tải	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	alarms	Điện áp ắc quy cao	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	alarms	Điện áp ắc quy thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	alarms	Sai thứ tự pha máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	alarms	Áp suất dầu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	emergency_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	modbus_rtu	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITE4MRS16	remote_start	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	alarms	Điện áp ắc quy ngoài ngưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	alarms	Điện áp ắc quy ngoài ngưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	alarms	Lỗi máy phát sạc gắn động cơ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	alarms	Dừng máy không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	alarms	Sai thứ tự pha máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	alarms	Sai thứ tự pha phía lưới / thanh cái	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	alarms	Đến hạn bảo dưỡng	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	auto_start_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	emergency_stop	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	mains_failure	true	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	protections	Quá áp máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	protections	Thấp áp máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	protections	Lệch áp các pha	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	protections	Quá tần số máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	protections	Thấp tần số máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	protections	Lệch dòng các pha	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	protections	Quá tải	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	protections	Sai thứ tự pha máy phát	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	protections	Mức nhiên liệu thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	protections	Ắc quy cạn	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	protections	Khởi động không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	protections	Quá tốc độ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	protections	Thấp tốc độ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	protections	Quá áp phía lưới	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	protections	Tần số phía lưới cao hoặc thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	protections	Tần số phía lưới cao hoặc thấp	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	protections	Dừng khẩn	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	protections	Máy cắt máy phát đóng / mở không thành	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	protections	Mất tín hiệu đo tốc độ	đúng model + đúng dòng manual	
+ban-chuan-them	controller:INTELILITENTAMF20	remote_start	true	đúng model + đúng dòng manual	
+bo-doi-ad7d3179	IB2200093814	bộ cũ → bộ mới	InteliGen NTC BaseBox → InteliGen NTC GC	cũ: luật cũ 4/4, luật mới 4/4; mới: luật mới 4/4	bậc 3→3; chức năng khác chưa rõ 11→10
+bo-doi-ad7d3179	IB2300013484	bộ cũ → bộ mới	InteliGen NTC BaseBox → InteliGen NTC GC	cũ: luật cũ 4/4, luật mới 4/4; mới: luật mới 4/4	bậc 3→3; chức năng khác chưa rõ 11→11
+bo-doi-ad7d3179	IB2300286234	bộ cũ → bộ mới	InteliGen NTC BaseBox → InteliGen NTC GC	cũ: luật cũ 3/3, luật mới 3/3; mới: luật mới 3/3	bậc 3→3; chức năng khác chưa rõ 3→4
+bo-doi-ad7d3179	IB2300343208	bộ cũ → bộ mới	InteliGen NTC BaseBox → InteliGen NTC GC	cũ: luật cũ 5/5, luật mới 5/5; mới: luật mới 5/5	bậc 3→3; chức năng khác chưa rõ 12→12
+bo-doi-ad7d3179	IB2400027592	bộ cũ → bộ mới	InteliGen NTC BaseBox → InteliGen NTC GC	cũ: luật cũ 5/5, luật mới 5/5; mới: luật mới 5/5	bậc 3→3; chức năng khác chưa rõ 10→9
+bo-doi-ad7d3179	IB2500381511	bộ cũ → bộ mới	InteliGen NTC BaseBox → InteliGen NTC GC	cũ: luật cũ 4/4, luật mới 4/4; mới: luật mới 4/4	bậc 3→3; chức năng khác chưa rõ 8→8
+bo-doi-ad7d3179	IB2600041928	bộ cũ → bộ mới	InteliGen NTC BaseBox → InteliGen NTC GC	cũ: luật cũ 1/1, luật mới 1/1; mới: luật mới 1/1	bậc 3→3; chức năng khác chưa rõ 1→1
+mo-dun-doi-ad7d3179	IB2300077135	bộ + mô-đun cũ → mới	InteliLite 4 MRS16 → InteliLite 4 MRS16 + CM3-Ethernet	luật mới: 3/3 bậc2 fnChưaRõ6	HSMT nêu Ethernet,RS485,CAN
+mo-dun-doi-ad7d3179	IB2300349583	bộ + mô-đun cũ → mới	InteliLite 4 AMF25 → InteliLite 4 AMF25 + CM2-4G-GPS	luật mới: 3/3 bậc2 fnChưaRõ8	HSMT nêu GSM/SMS,RS485,Modbus
+mo-dun-doi-ad7d3179	IB2500140418	bộ + mô-đun cũ → mới	InteliLite 4 AMF25 → InteliLite 4 AMF25 + CM2-4G-GPS	luật mới: 3/3 bậc2 fnChưaRõ9	HSMT nêu GSM/SMS,RS485,USB
+mo-dun-doi-ad7d3179	IB2500460613	bộ + mô-đun cũ → mới	InteliLite 4 AMF25 + CM2-4G-GPS → InteliLite 4 AMF25 + CM2-4G-GPS + CM3-Ethernet	luật mới: 5/5 bậc2 fnChưaRõ3 +CM2-4G-GPS	HSMT nêu 4G,Ethernet,RS485,USB,Modbus
+mo-dun-doi-ad7d3179	IB2600027651	bộ + mô-đun cũ → mới	InteliLite 4 AMF25 → InteliLite 4 AMF25 + CM3-Ethernet	luật mới: 4/4 bậc2 fnChưaRõ7	HSMT nêu Ethernet,RS485,Modbus,SNMP
+mo-dun-doi-ad7d3179	IB2600307179	bộ + mô-đun cũ → mới	InteliLite 4 AMF25 + CM2-4G-GPS → InteliLite 4 AMF25 + CM2-4G-GPS + CM3-Ethernet	luật mới: 6/6 bậc2 fnChưaRõ7 +CM2-4G-GPS	HSMT nêu 4G,Internet,Ethernet,RS485,USB,Modbus
+c1-do	A: luật hiện tại ad7d3179 (mô-đun không làm đạt)	ComAp, 264 gói nêu truyền thông, so main e7ffb411	33	6	hãng khác 0 gói đổi
+c1-do	B giả lập: kết luận cần mô-đun = đạt (không đòi mô-đun trong cặp)	ComAp, 264 gói nêu truyền thông, so main e7ffb411	7	10	hãng khác 0 gói đổi
+c1-do	đầu nhánh MỚI 41394d7d (C1 thật, chưa soát)	ComAp, 264 gói nêu truyền thông, so main e7ffb411	10	29	hãng khác 0 gói đổi
