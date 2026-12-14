@@ -278,7 +278,28 @@ test("câu tờ hãng tường minh có nguyên văn trong sources", async () =>
     if (x.head) assert.ok(t.includes(x.head));
     if (C?.keyOf) assert.equal(SW.govKeyOf(x.model), C.keyOf(x.model));
   }
-  assert.equal(SW.GOV_MAKER_LINES.length, 8);
+  assert.equal(SW.GOV_MAKER_LINES.length, 9);
+  // WP4.1D66E200 (dieu-toc-52 C2): bảng cột dọc, ô điều tốc là ô thứ 3 sau ô mã trong CÙNG bản ghi (mã | xi lanh | lỗ × hành trình | điều tốc).
+  const w = fs.readFileSync(new URL("./sources/weichai-power/115.md", import.meta.url), "utf8").split("\n").map((l) => l.trim()).filter((l) => l && l !== "|");
+  const i = w.indexOf("WP4.1D66E200"), h = w.indexOf("Governing System"), m = w.indexOf("Weichai Engine Model");
+  assert.ok(i > 0 && h - m === 3, "tiêu đề: mã, xi lanh, lỗ × hành trình, điều tốc");
+  assert.deepEqual(w.slice(i, i + 4), ["WP4.1D66E200", "4", "105×118", "Electronic Governor"]);
+});
+
+test("WP4.1D66E200 theo trang hãng weichai-power[115] (dieu-toc-52 C2): điện tử ở hai bước; NCC của dòng ghi cơ khí → cần xác nhận", () => {
+  const lM = "| APW-60 | 50 | 63 | X | WP4.1D66E200 | T2 | Mechanically", lE = "| APW-60 | 50 | 63 | X | WP4.1D66E200 | T2 | Electronic";
+  const f = [{ ...gov("acepow-fuan", 104, "Mechanically"), line: lM }, { ...gov("acepow-fuan", 104, "Electronic"), line: lE }, gov("sanq-power", 1, "Electronic")];
+  const s = SW.govStateOf(f, { model: "WP4.1D66E200" });
+  assert.equal(s.state, "sheet");
+  assert.equal(s.kind, "e");
+  assert.equal(s.sheet.supplierId, "weichai-power");
+  const sc = (want, line) => SW.scoreRow({ governor: want }, f, null, { model: "WP4.1D66E200", own: [{ supplierId: "acepow-fuan", n: [104], line }] }).score;
+  assert.deepEqual([sc("e", lE), sc("m", lE), sc("e", lM)], [SW.POINTS.governor, SW.FAIL, 0]);
+  const c = { ...cfg("WP4.1D66E200", [chk("not_met")]), suppliers: [{ supplierId: "sanq-power", n: 1 }] };
+  govChecks(c, [govReq()], f);
+  assert.equal(c.checks[0].status, "met");
+  assert.equal(c.checks[0].rule, "gov-to-hang");
+  assert.equal(SW.govStateOf(f, { model: "WP4.1D80E200" }).state, "both", "mã khác cùng trang: không thêm");
 });
 
 test("(3) ca âm: ngoại lệ chỉ đúng NCC + số nguồn + giá trị; chữ MEUI ở chỗ khác vẫn là hai kiểu", () => {

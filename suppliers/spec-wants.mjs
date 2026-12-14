@@ -65,8 +65,11 @@ export const GOV_MAKER_LINES = [
   { supplierId: "perkins", n: 102, model: "404D-22G", kind: "m", line: "Mechanically governed cassette type fuel injection pump" },
   { supplierId: "perkins", n: 103, model: "404D-22TG", kind: "e", line: "Electronically governed cassette type fuel injection pump" },
   { supplierId: "perkins", n: 2009, model: "403D-11G", kind: "m", line: "Mechanically governed cassette type fuel injection pump" },
+  // Trang Weichai bảng cột dọc (một ô một dòng: "Governing System" … "WP4.1D66E200" … "Electronic Governor"), bộ đọc không ra fact `sheet`
+  // (dieu-toc-52 C2, điều phối giao 14/12/2026). Chỉ đúng mã này; các mã khác cùng trang không thêm.
+  { supplierId: "weichai-power", n: 115, model: "WP4.1D66E200", kind: "e", head: "Governing System", line: "Electronic Governor", khoa: "điều phối 14/12/2026 (dieu-toc-52 C2)" },
   ...[[1031, "1103A-33G"], [1032, "1103A-33TG1"], [1034, "1103A-33TG2"], [1037, "1104A-44TG1"], [1033, "1104A-44TG2"]].map(([n, model]) => ({ supplierId: "perkins", n, model, kind: "m-opt-e", head: "Optional equipment", line: "Woodward electronic governor (LCG2)" })),
-].map((x) => ({ ...x, khoa: "Khoa 14/12/2026" }));
+].map((x) => ({ ...x, khoa: x.khoa || "Khoa 14/12/2026" }));
 // Khoá mã như CAT.keyOf (bỏ dấu cách / gạch / chấm / gạch chéo, viết hoa); dấu khác ("★" chú thích của ettes-power) giữ: không gộp mã gần giống.
 export const govKeyOf = (m) => String(m ?? "").normalize("NFKC").toUpperCase().replace(/[\s\-.\/_]/g, "");
 // Một fact thuộc dòng chào trong `own` không: mục { supplierId, n } (n: số hay mảng số nguồn) = CHÍNH dòng đó (cùng NCC + số nguồn;
