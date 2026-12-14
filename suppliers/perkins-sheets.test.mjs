@@ -73,6 +73,15 @@ test("modelFacts: tờ đúng một mã là tờ hãng (sheet) của mã đó", 
   }
 });
 
+test("modelFacts: dòng y hệt ở bảng chung cả họ không làm mất cờ tờ hãng của bảng riêng", () => {
+  const C = globalThis.GenbidCatalog, sup = [cn, { id: "x", name: "X", role: "genset_oem", sources: [{ n: 101, url: "https://x" }], specTables: [{ n: 101, title: "Perkins diesel generator", header: ["| Genset | Prime kVA | Prime kW | Engine Model | Compression ratio"],
+    rows: ["| X2250 | 2250 | 1800 | 4016-61TRG3 | 13.6:1", "| X150 | 150 | 120 | 1106D-E70TAG3 | 17:1"] }] }];
+  const facts = modelFacts(C.build(sup), sup);
+  for (const [k, v] of [["401661TRG3", "13:1"], ["1106DE70TAG3", "16.8:1"]]) {
+    const own = (facts.get(`engine:${k}`) || []).filter((f) => f.supplierId === "perkins" && f.key === "compr");
+    assert.deepEqual(own.map((f) => [f.value, !!f.sheet]), [[v, true]], k);
+  }
+});
 test("2206D-E13TAG3 có tờ cả hai tốc độ: không còn 'chỉ một tần số'", () => {
   assert.equal(makerOneHz({ key: "2206DE13TAG3" }), null);
   assert.ok(rowsOf("2206D-E13TAG3").some((r) => /1500 rpm/.test(r)) && rowsOf("2206D-E13TAG3").some((r) => /1800 rpm/.test(r)));

@@ -1359,7 +1359,10 @@ export const STD_ONLY_KEYS = new Set(CAT.NEW_KEYS || []);
 export function modelFacts(cat, suppliers = [], { stdKeys = false } = {}) {
   suppliers = usableSuppliers(suppliers);
   const facts = new Map(), single = new Map(), roleOf = new Map((suppliers || []).map((s) => [s?.id, s?.role])), rowsMap = normRowsOf(suppliers);
-  const add = (k, f) => { if (!stdKeys && STD_ONLY_KEYS.has(f.key)) return; const out = facts.get(k) || []; if (!out.some((g) => g.key === f.key && g.supplierId === f.supplierId && g.line === f.line)) out.push(f); facts.set(k, out); };
+  const add = (k, f) => { if (!stdKeys && STD_ONLY_KEYS.has(f.key)) return; const out = facts.get(k) || []; const i = out.findIndex((g) => g.key === f.key && g.supplierId === f.supplierId && g.line === f.line);
+    // Cùng dòng ở bảng chung cả họ ("4016-61TRG") rồi ở bảng riêng của mã ("4016-61TRG3"): giữ bản tờ riêng, kẻo mất cờ `sheet` (perkins-87).
+    if (i < 0) out.push(f); else if (f.sheet && !out[i].sheet) out[i] = f;
+    facts.set(k, out); };
   const partKeys = new Set([...(cat.engines || []), ...(cat.alternators || [])].map((e) => e.key)), engineOf = new Map((cat.engines || []).map((e) => [e.key, e]));
   const addMakerConst = (s, t, model) => {
     const e = engineOf.get(model);
