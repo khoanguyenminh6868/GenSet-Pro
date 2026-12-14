@@ -6343,6 +6343,124 @@
     o.rows = rows();
     return o;
   };
+  // PDF đợt 3 phần A, lees-power (Khoa duyệt 13/12/2026; test `pdf-dot-3-a1.test.mjs`, chữ ở nhánh `pdf-dot-3/tai`; CDN ldycdn,
+  // "LSC110S3-aidnl….pdf"). Two page-1 layouts: "| MODEL | LSC110S3" (power cells interleaved with the "Standard Features" column:
+  // "| kVA | 110", "| Standby | kW | 88", "| Prime | kVA | 100", "| Power | kW | 80 | Ø…") and "| MODEL: | LSV280S3-6" ("| Standby
+  // | kVA | 278" + "| kW | 222" + "| Prime | kVA | 253" + "| kW | 202"): the four "kVA / kW" cells in page order, standby before prime
+  // (both words printed, standby first), each pair one level. "| Frequency | Hz | 60" / "| Pf.0.8 | Frequency" + "| Hz | 50" and
+  // "| Rated speed | rpm | 1500" must agree. Engine: "| Engine Brand | CUMMINS" + "| Engine Model | 6BT5.9-G1" (the "Cummins engine
+  // Model: 6BT5.9-G1" line, when there, the same code), or the dotted "| Manufacturer……VOLVO | …" + "| Model……TAD841GE | …" of the
+  // newer layout. Engine page figures by their labels (bore × stroke cell, displacement / oil with the unit cell "L", fuel
+  // "| Fuel | Consumption | 100% load" + "| L/H | 21.7"). Not read: the alternator and controller (no model printed), the voltage list,
+  // the derate curves, the size table (one row per build, columns not tied to a build in the text).
+  // Cells contradicting EVERY other supplier for the same engine (compression ratio, displacement, bore × stroke; luật brief đợt 3,
+  // Khoa duyệt 13/12/2026): only that cell is left out, no figure mended; the sheet line stays in rows. A rounding of the others'
+  // figure within 1 % is not a contradiction and is kept (soát #1665, điều phối 14/12/2026: LSIM1375S3 bore 136 ↔ 135, LSC250S3-E /
+  // LSC275S3-E 144.6 / 144.7 ↔ 144.5, LSM1020S3-6 / LSM900S3-6 23.8 ↔ 23.88, "40" ↔ 40.2, "38" ↔ 37.8); a cell against the ONLY other
+  // supplier writing that engine is a contradiction like any other (n1512, n1586); a figure no other supplier writes is kept
+  // (nghiem-thu/pdf-dot-3a.tsv, loại "mot-nguon").
+  // Explicit exceptions (soát #1665, điều phối 14/12/2026), by set + engine, while the sheet's own line is still the one quoted:
+  // LEES_NO_MAKE — the dotted "Manufacturer……PERKINS" over a Yangdong code (Y4105D-JP205, Y4100D-JP203; 110 records of other
+  // suppliers write Yangdong, none Perkins): the make cell is left out, no make given instead. LEES_SKIP — the sheet contradicts
+  // itself (LSV375S3-6E prints TAD843GE with the figures of TAD1341GE: 12.78 L, 131×158, 18.1:1): no record.
+  const LEES_NO_MAKE = [
+    { genset: "LSY39S-6", engine: "Y4105D-JP205", line: "| Manufacturer…………………………………PERKINS | Fuel consumption" },
+    { genset: "LSY39S3-6", engine: "Y4100D-JP203", line: "| Manufacturer…………………………………PERKINS | Fuel consumption" },
+  ];
+  const LEES_SKIP = [{ genset: "LSV375S3-6E", engine: "TAD843GE", why: "tờ ghi TAD843GE mà số động cơ (12.78 L, 131×158, 18.1:1) là của TAD1341GE: tờ tự mâu thuẫn, không nạp" }];
+  const LEES_DROP = [
+    { genset: "LSM715S3", engine: "12V1600G20F", keys: ["bore","disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1525] tờ bore 130*150 ↔ 122x130: aoke-yangzhou / zhengchi-power; 122x150: frs-shenyang / jianghao-genset; disp 23.88 ↔ 21.0: aoke-yangzhou / frs-shenyang / green-power-generators / haifeng-taizhou / jinjia-power / taihai-taizhou / zhengchi-power: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSSC750S3", engine: "6KTAA25-G33", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1297] tờ compr 14.5:1 ↔ 16: depco-power: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSYC1000S3", engine: "YC6TH1220-D31", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1301] tờ compr 1.71:1 ↔ 14: fdk-energy / pauway-tianjin / powerzoo: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSYC1125S3", engine: "YC6TH1320-D31", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1302] tờ compr 1.71:1 ↔ 14: fdk-energy / pauway-tianjin / powerzoo: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSYC1500S3", engine: "YC12VTD1830-D31", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1305] tờ compr 1.71:1 ↔ 14: pauway-tianjin: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSYC1625S3", engine: "YC12VTD2000-D30", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1306] tờ compr 1.71:1 ↔ 14: fdk-energy / keypower / mpmc-powertech / pauway-tianjin / powerzoo: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSP1250S3", engine: "4008-30TAG3", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1334] tờ compr 13.6:1 ↔ 13: agg-power / fdk-energy / kaihua-genset / mpmc-powertech / pauway-tianjin / powerpack / powerzoo / sanq-power; 13.1: depco-power / voltgent / weiman-fujian: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSC275S3-6", engine: "6CTAA8.3-G9", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1347] tờ compr 17.3:1 ↔ 16.7: aosif / longkai-power / pauway-tianjin / voltgent; 18: jinlongteng-fujian: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSP88S3-E", engine: "1104D-44TG2", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1467] tờ compr 17.25:1 ↔ 19.3: mpmc-powertech / pauway-tianjin: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSIC3000S3", engine: "QSK78-G9", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1471] tờ compr 13.3:1 ↔ 15.5: aosif / fdk-energy / keypower / powerzoo / yingtai-jiangsu: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSP550S3-E", engine: "2506D-E15TAG2", keys: ["compr","disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1513] tờ compr 16:1 ↔ 17: mpmc-powertech / pauway-tianjin; disp 15 ↔ 15.2: hanyang-weifang / kangwo-guangdong / mpmc-powertech / pauway-tianjin / tecnogen: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSP110S3-E", engine: "1104D-E44TAG2", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1553] tờ compr 18.23:1 ↔ 16.7: pauway-tianjin: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSP170S3-E", engine: "1106D-E70TAG3", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1555] tờ compr 18.2:1 ↔ 16.8: pauway-tianjin: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSP200S3-E", engine: "1106D-E70TAG4", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1556] tờ compr 16:1 ↔ 16.8: mpmc-powertech / pauway-tianjin: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSDS250S3-6", engine: "P086TI", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1572] tờ compr 17.3:1 ↔ 16.4: aosif / depco-power / mpmc-powertech / powerzoo: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSC850S3-6", engine: "KTA38-G", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1614] tờ compr 14.5:1 ↔ 15.5: depco-power; 9.5: huayuan-weifang: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSIC2500S3-6", engine: "QSK60-G7", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1623] tờ compr 16.2:1 ↔ 14.5: fdk-energy / powerzoo: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSSC350S3", engine: "6ETAA10.4-G22", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1458] tờ disp 10.4L ↔ 8.8: depco-power: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSSC350S3-6", engine: "6ETAA10.4-G21", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1461] tờ disp 10.8L ↔ 8.8: depco-power: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSIM650S3", engine: "12V1600G10F", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1530] tờ disp 17.5 ↔ 21.0: aoke-yangzhou / frs-shenyang / green-power-generators / haifeng-taizhou / jinjia-power / taihai-taizhou / zhengchi-power: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSP450S3-E", engine: "2206D-E13TAG3", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), soát #1665 (điều phối 14/12/2026)", why: "[lees n1512] tờ compr 16.3:1 ↔ 15.8: pauway-tianjin (NCC duy nhất khác ghi, lệch 3,2 %): mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSC110S3-E", engine: "QSB3.9-G39", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), soát #1665 (điều phối 14/12/2026)", why: "[lees n1586] tờ compr 17.3:1 ↔ 18: aosif (NCC duy nhất khác ghi, lệch 3,9 %): mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSY18S", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1593] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSY23S3", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1600] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    // a3 (Khoa duyệt 14/12/2026): tờ SAME_READ / tờ thay bảng tờ cũ, cùng luật.
+    { genset: "LSYC3000S3-6", engine: "YC16VTF3750-D32", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), a3 14/12/2026", why: "[lees n1627] tờ compr 16.3:1 ↔ 16.5: pauway-tianjin: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSY22S-6", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), a3 14/12/2026", why: "[lees n1633] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSY28S3-6", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), a3 14/12/2026", why: "[lees n1645] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+  ];
+  SHEET_FORMATS.push({ supplierId: "lees-power", format: "leesLS", parts: true, title: /^Datasheet: LS[A-Z]*\d+[A-Z0-9]*(-[0-9A-Z]+)?$/, drop: LEES_DROP });
+  SHEET_PICK.leesLS = (lines) => {
+    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    const c = (i) => (L[i] && L[i].startsWith("|") ? cellsOf(L[i]) : []);
+    const hm = (L[0] || "").match(/^\| MODEL:? \| (LS[A-Z]*\d+[A-Z0-9]*(?:-[0-9A-Z]+)?)$/);
+    if (!hm) return null;
+    keep(0);
+    o.genset = hm[1]; o.setLine = L[0]; o.line = L[0];
+    // the power cells: within the first 50 lines, before the frequency line
+    const fi = L.findIndex((l, i) => i < 50 && (/^\| Frequency \| Hz \| (50|60)( \||$)/.test(l) || (/^\| Hz \| (50|60)$/.test(l) && /\| Frequency$/.test(L[i - 1] || ""))));
+    if (fi < 0) { o.notes.push(["không thấy dòng tần số", "freq", ""]); o.rows = rows(); return o; }
+    const pairs = [], words = [];
+    for (let i = 1; i < fi; i++) {
+      const q = c(i);
+      q.forEach((x, k) => { if ((x === "kVA" || x === "kW") && /^\d+(\.\d+)?$/.test(q[k + 1] || "")) pairs.push({ u: x, v: +q[k + 1], i }); });
+      for (const w of ["Standby", "Prime"]) if (q.includes(w) || q.some((x) => x === `${w} Power`)) words.push({ w, i });
+    }
+    const sbW = words.find((x) => x.w === "Standby"), prW = words.find((x) => x.w === "Prime");
+    // (standby must be above prime: LSIM650S3 prints 650 / 520 for both, which level is wrong is not said → neither)
+    if (pairs.length === 4 && pairs.map((p) => p.u).join() === "kVA,kW,kVA,kW" && sbW && prW && sbW.i < prW.i && pairs[0].v > pairs[2].v) {
+      o.power = { standby: { kVA: pairs[0].v, kW: pairs[1].v }, prime: { kVA: pairs[2].v, kW: pairs[3].v } };
+      new Set([...pairs.map((p) => p.i), sbW.i, prW.i]).forEach(keep);
+    } else o.notes.push(["ô công suất khác mẫu", "power", pairs.map((p) => `${p.u} ${p.v}`).join(", ")]);
+    const hz = +(L[fi].match(/\| (50|60)(?: \||$)/) || [])[1];
+    const rs = L.findIndex((l, i) => i < 60 && /^\| Rated speed \| rpm \| (1500|1800)( \||$)/.test(l));
+    const rpm = rs >= 0 ? +L[rs].match(/(1500|1800)/)[1] : null;
+    if (rpm && (rpm === 1500) === (hz === 50)) { o.freq = hz; keep(fi); if (/^\| Hz/.test(L[fi])) keep(fi - 1); keep(rs); }
+    else o.notes.push(["tần số và tốc độ không khớp / thiếu", "freq", `${hz} / ${rpm}`]);
+    const one = (re) => { const x = L.map((l, i) => [l.match(re), i]).filter(([m]) => m); return x.length === 1 ? { m: x[0][0], i: x[0][1] } : x.length ? "many" : null; };
+    const CODE_ = "([0-9A-Z][0-9A-Z.\\-/]*\\d[0-9A-Z.\\-/]*)";
+    const eb = one(/^\| Engine Brand \| ([A-Za-z][A-Za-z ]*)$/), em = one(new RegExp(`^\\| Engine Model \\| ${CODE_}$`));
+    const db = one(/^\| Manufacturer[.…]+([A-Z][A-Z ]*[A-Z]) \| /), dm = one(new RegExp(`^\\| Model[.…]+${CODE_} \\| `));
+    const head = one(new RegExp(`^[A-Za-z]+ engine Model: ${CODE_}$`));
+    if (em && em !== "many" && eb && eb !== "many" && !db && !dm && (!head || (head !== "many" && head.m[1] === em.m[1]))) {
+      o.brand = eb.m[1]; o.engine = em.m[1]; keep(eb.i); keep(em.i); if (head) keep(head.i);
+    } else if (dm && dm !== "many" && db && db !== "many" && !em) { o.brand = db.m[1]; o.engine = dm.m[1]; keep(db.i); keep(dm.i); }
+    else o.notes.push(["dòng động cơ khác mẫu / hai mã", "engine", [eb, em, db, dm].map((x) => (x && x !== "many" ? L[x.i] : String(x))).join(" / ")]);
+    // two codes in one cell ("QSK60-G6/G7"; Baudouin's "/5" stays one code): no engine, as mpmc's "S6R2-PTA/S6R2-PTA-C"
+    if (o.engine && /\/[A-Z]+\d/.test(o.engine)) { o.notes.push(["một ô ghi hai mã động cơ", "engine", o.engine]); delete o.engine; delete o.brand; }
+    if (LEES_NO_MAKE.some((x) => x.genset === o.genset && x.engine === o.engine && L.includes(x.line))) { o.notes.push(["ngoại lệ LEES_NO_MAKE: hãng tờ ghi trái mã động cơ, không gán hãng", "make", o.brand]); delete o.brand; }
+    const skip = LEES_SKIP.find((x) => x.genset === o.genset && x.engine === o.engine);
+    if (skip) { o.notes.push(["ngoại lệ LEES_SKIP", "genset", skip.why]); o.genset = null; o.rows = rows(); return o; }
+    const D = [
+      ["cyl", /^\| (Cylinder No\.& Configuration) \| (\d{1,2} cylinder[^|]*)$/], ["bore", /^\| (Bore x Stroke) \| mm \| (\d+(?:\.\d+)?\*\d+(?:\.\d+)?)$/, "mm"],
+      ["disp", /^\| (Displacement) \| L \| (\d+(?:\.\d+)?)$/, "L"], ["disp", /^(Displacement)[.…]+(\d+(?:\.\d+)?L)$/],
+      ["compr", /^\| (Compression Ratio) \| (\d+(?:\.\d+)?:1)$/], ["compr", /^\| (Compression ratio)[.…]+(\d+(?:\.\d+)?:1) \| /],
+      ["oil", /^\| (Lube Oil Capacity) \| L \| (\d+(?:\.\d+)?)$/, "L"],
+      ["fuel", /^\| (At 100% of power rating)[.…]+(\d+(?:\.\d+)?) \(L\/h\)$/, "L/h", 1],
+    ];
+    for (const [key, re, unit, cell] of D) {
+      if (o.specs.some((sp) => sp.key === key)) continue;
+      const x = L.map((l, i) => [cell ? (c(i)[cell] != null ? `| ${c(i)[cell]}` : "") : l, i]).map(([l, i]) => [l.match(re), i]).filter(([m]) => m);
+      if (x.length === 1) { keep(x[0][1]); o.specs.push({ key, label: x[0][0][1], value: x[0][0][2], ...(unit ? { unitCell: unit } : {}) }); }
+      else if (x.length > 1) o.notes.push(["một nhãn nhiều dòng: không đọc", key, x.map(([m]) => m[2]).join(" / ")]);
+    }
+    for (const [key, pct] of [["fuel", "100"], ["fuel75", "75"], ["fuel50", "50"]]) {
+      if (o.specs.some((sp) => sp.key === key)) continue;
+      const x = L.map((l, i) => i).filter((i) => L[i] === `| Fuel | Consumption | ${pct}% load` && /^\| L\/H \| \d+(\.\d+)?$/.test(L[i + 1] || ""));
+      if (x.length === 1) { keep(x[0]); keep(x[0] + 1); o.specs.push({ key, label: `Fuel Consumption ${pct}% load`, value: c(x[0] + 1)[1], unitCell: "L/H" }); }
+    }
+    o.rows = rows();
+    return o;
+  };
   // long-gen "CATALOGUE-GENSET-…" (2 sheets): "JIANGSU LONGEN POWER TECHNOLOGY CO., | LTD." then "| Set | LGFS-187 | 50Hz" (or
   // "| Diesel | Generating Set | LGXL-17 | 50Hz"); "| General Features | Prime power | 120kW/150kVA", "| Standby power | …";
   // "| ● Engine | NEF67TM4.S500", "| ● Alternator | UCI274F", "| ● Controller | LGHGM6120NC"; numbered "Engine Specifications" /
@@ -9130,13 +9248,241 @@
     ["chenxing-weifang", 171, "100GF", "SC4H160D2", "| 输出电流 | 180A | 压缩比 | 17:1 | 输出电流 | 180A", "compr", "depco-power, genlitec, landtop-fuzhou, longkai-power, pauway-tianjin: 16"],
     ["tecgen-fujian", 721, "TG44RSD6", "MN4100ZDS-42", "| Displacement | 4.15L", "disp", "waeta-fujian: 3.61"],
     ["jinlongteng-fujian", 111, "JPE1238", "4008-30TAG3", "| JPE1238 | 900 | 1125 | 990 | 1238 | 4008-30TAG3 | 947 | 1055 | 206 | 244 | 8×160×190 | 153 | 162 | 30.5 | 13.6:1 | JLT634F | S6L1D-F4 | 6200*2200*2550 | 11200 | 4700*2000*2500 | 7700", "compr", "agg-power, fdk-energy, kaihua-genset, mpmc-powertech, pauway-tianjin: 13; depco-power 13.1"],
-  ].map(([supplierId, n, genset, model, line, key, others]) => ({ supplierId, n, ...(genset ? { genset } : { model }), line, act: "dropspec", keys: [key], khoa: "điều phối 13/12/2026 (brief web-dot-6, Khoa duyệt 12–13/12)",
-    why: `[${supplierId} n${n} ${model}] ô ${key} mâu thuẫn mọi nguồn khác (${others}) và làm đổi loại ứng viên ở top 30: bỏ riêng ô này` }))
+    // Soát #1666 (điều phối 14/12/2026, mục E): mâu thuẫn mọi nguồn, chữ của trang lệch 10 lần (cùng bảng dòng khác ghi 39.2).
+    ["huipu-power", 108, "HP-S240", "SC13G355D2", "| HP-S240 | 200 | 240 | SC13G355D2 | 6 | 135*150 | 1288 | 56.7 | 148 | 33 | 3156*1230*1647 | 2850", "disp", "24 NCC khác: 12.88 / 12.9", "soát #1666 E"],
+    ["jlmech-wuhan", 139, "JL-1100GF", "12M33D1240E310", "| JL-1100GF | 1100 | 1375 | 1980 | 12M33D1240E310 | 12 | 150*185 | 392 | 146 | 200 | 4800*2000*2350 | 9300", "disp", "17 NCC khác: 39.2", "soát #1666 E"],
+    // Khoa duyệt 14/12/2026 câu C2 (cau-hoi/soat-1666-1667.md): bỏ cả ô mâu thuẫn mọi nguồn khác không đổi top 30 (so mọi NCC khác của cây
+    // sau khi đã bỏ nhóm A–G; ô chỉ một nguồn ghi giữ).
+    ["tecgen-fujian", 145, "TG25YC", "YCD4V12D-35", "| Model Number | TG25YC", "disp", "liangzi-yangzhou: 3.259", "Khoa duyệt 14/12 câu C2"],
+    ["tecgen-fujian", 151, "TG14AYS", "3TNV88-GGE", "| Displacement | 1.88 L", "disp", "comappower, genlitec, jet-power: 1.642; voltgent: 1.6", "Khoa duyệt 14/12 câu C2"],
+    ["tecgen-fujian", 229, "TG23QCS", "N490D", "| Displacement(L) | 2.544", "disp", "bdadl-shanghai, fukangsi-yangzhou: 4.33", "Khoa duyệt 14/12 câu C2"],
+    ["tecgen-fujian", 257, "TG165YCSD6", "YC6B210L-D20", "| Model Number | TG165YCSD6", "disp", "jianghao-genset, waeta-fujian: 7.25; mpmc-powertech, powerzoo: 6.87", "Khoa duyệt 14/12 câu C2"],
+    ["tecgen-fujian", 345, "TG110YCS", "YC4A140L-D25", "| Displacement (L) | 4.214", "disp", "fdk-energy, keypower, powerzoo +1 NCC: 4.75; hanyang-weifang, waeta-fujian: 4.84", "Khoa duyệt 14/12 câu C2"],
+    ["tecgen-fujian", 380, "TG28SDS", "4Z3.0-G11", "| Displacement (L) | 3.61", "disp", "genlitec, koten-power, landtop-fuzhou +6 NCC: 3", "Khoa duyệt 14/12 câu C2"],
+    ["tecgen-fujian", 479, "TG254WCS", "WP10D238E200", "| Displacement (L) | 6.75", "disp", "aosif, astra-fuan, fukangsi-yangzhou: 9.7; bdadl-shanghai, depco-power, fdk-energy +11 NCC: 9.726; haifeng-taizhou, waeta-fujian: 9.73; huipu-power: 9.72", "Khoa duyệt 14/12 câu C2"],
+    ["tecgen-fujian", 511, "TG165YCS", "YC6B205L-D20", "| Model Number | TG165YCS", "disp", "astra-fuan, liangzi-yangzhou, waeta-fujian: 7.25; bdadl-shanghai, fdk-energy, fukangsi-yangzhou +8 NCC: 6.87; frs-shenyang, mpmc-powertech: 6.871", "Khoa duyệt 14/12 câu C2"],
+    ["tecgen-fujian", 528, "TG21JIS", "JE493DB-04", "| Engine Datails | 21kW, Natural Inatke, 4 Cylinder, 2.585L Displacement | Alternator Model | Stamford S0L2-G1", "disp", "jet-power, powerzoo, waeta-fujian: 2.771; wintpower: 2.8", "Khoa duyệt 14/12 câu C2"],
+    ["tecgen-fujian", 558, "TG550CS", "QSZ13-G10", "| Displacement (L) | 25.8", "disp", "aosif, bdadl-shanghai, genlitec +9 NCC: 13", "Khoa duyệt 14/12 câu C2"],
+    ["tecgen-fujian", 587, "TG25YC", "YCD4V12D-35", "| Model Number | TG25YC", "disp", "liangzi-yangzhou: 3.259", "Khoa duyệt 14/12 câu C2"],
+    ["tecgen-fujian", 651, "TG1238C", "KTA38-G9", "| TG1238C | 1125 | 900 | 1238 | 990 | KTA38-G9 | 1089 | 16V | Electrical | TGI404S900 | 251.0 | 4490x2060x2165 | ISO 20GP", "cyl", "aoke-yangzhou, aosif, bdadl-shanghai +40 NCC: 12", "Khoa duyệt 14/12 câu C2"],
+    ["tecgen-fujian", 660, "TG440SDS", "SC13E550D2", "| Controller | Smartgen HGM6120N | Genset Output | Standby 352kW", "disp", "fdk-energy, genlitec, pauway-tianjin +2 NCC: 12.8; genlitec: 12.82", "Khoa duyệt 14/12 câu C2"],
+    ["tecgen-fujian", 662, "TG44NS", "ZH4105D", "| Displacement (L) | 3.76", "disp", "landtop-fuzhou: 4.15", "Khoa duyệt 14/12 câu C2"],
+    ["tecgen-fujian", 697, "TG66C", "4BTA3.9-G2", "| Displacement (L) | 3.3", "disp", "acepow-fuan: 4.92; aoke-yangzhou, aosif, comappower +24 NCC: 3.9; bdadl-shanghai, fukangsi-yangzhou, liangzi-yangzhou +2 NCC: 3.92", "Khoa duyệt 14/12 câu C2"],
+    ["tecgen-fujian", 742, "TG47NS", "ZH4105D", "| Displacement (L) | 3.76", "disp", "landtop-fuzhou: 4.15", "Khoa duyệt 14/12 câu C2"],
+    ["tecgen-fujian", 804, "TG99PSD6", "1106A-70TG1", "| Cylinder | 4 | Engine Brand | Perkins (Wuxi)", "cyl", "agg-power, aoke-yangzhou, bdadl-shanghai +40 NCC: 6", "Khoa duyệt 14/12 câu C2"],
+    ["sunkings", 316, "SPF358", "1706A-E93TAG2", "| Displacement | 8.8L", "disp", "depco-power, jet-power, jiuan-power +2 NCC: 9.29; genlitec, jinlongteng-fujian, waeta-fujian: 9.3", "Khoa duyệt 14/12 câu C2"],
+    ["jlmech-wuhan", 110, "JL-220GF", "TAD1351GE", "| JL-220GF | 220 | 275 | 396 | TAD1351GE | 6 | 108*130 | 7.15 | 204 | 2600*1100*1530 | 1950", "disp", "bdadl-shanghai, frs-shenyang, fukangsi-yangzhou +9 NCC: 12.78", "Khoa duyệt 14/12 câu C2"],
+    // #1667 (p2)
+    ["pulita-energy", 105, "PLC-1000GF", "H16V190ZLT-2", "| Displacement (L) | 71.4 | 52.5", "disp", "jichai: 97.53", "Khoa duyệt 14/12 câu C2"],
+    ["chenxing-weifang", 166, "75GF", "SC4H115D2", "| 输出电流 | 135A | 压缩比 | 17:1 | 输出电流 | 135A", "compr", "depco-power, fdk-energy, landtop-fuzhou +2 NCC: 17.3", "Khoa duyệt 14/12 câu C2"],
+  ].map(([supplierId, n, genset, model, line, key, others, via]) => ({ supplierId, n, ...(genset ? { genset } : { model }), line, act: "dropspec", keys: [key], khoa: via ? "điều phối 14/12/2026 (soát #1666 / #1667)" : "điều phối 13/12/2026 (brief web-dot-6, Khoa duyệt 12–13/12)",
+    why: `[${supplierId} n${n} ${model}] ô ${key} mâu thuẫn mọi nguồn khác (${others})${via ? ` (${via})` : " và làm đổi loại ứng viên ở top 30"}: bỏ riêng ô này` }))
     // web-dot-6-bo-cuc (brief điều phối 14/12/2026, cùng cách bỏ riêng ở trên): bộ đọc hai cặp nhãn của supermaly đọc được tỉ số nén
     // DP126LB "15.75:1" của n203 (trang SN400GFK chép y số của trang SC13G420D2); 5 NCC khác ghi 17.2:1 và ô này làm đổi top 30 ở 7 lượt.
     // Dòng là hàng ĐÃ TÁCH (bản ghi giữ hàng tách); hàng nguồn nguyên văn "| Power: 408.75KVA | Compression ratio：15.75:1".
     .concat([{ supplierId: "supermaly", n: 203, genset: "SN400GFK", line: "| Compression ratio：15.75:1", act: "dropspec", keys: ["compr"], khoa: "điều phối 14/12/2026 (brief web-dot-6-bo-cuc)",
       why: "[supermaly n203 DP126LB] ô compr 15.75:1 mâu thuẫn mọi nguồn khác (aosif, depco-power, keypower, mpmc-powertech, powerzoo: 17.2:1; powerpack 17,2 : 1) và làm đổi loại ứng viên ở top 30: bỏ riêng ô này" }]);
+  // Soát #1666 / #1667 (điều phối 14/12/2026, nghiem-thu/soat-1666-1667.md nhánh dieu-phoi; test suppliers/web-dot-6.test.mjs): bản ghi của trang
+  // cào lại mà bộ đọc chung đọc LỆCH (không sửa bộ đọc chung): `drop` mã động cơ / đầu phát là chữ rác, mã đầu phát / bộ điều khiển / tên dòng đọc
+  // thành động cơ (B, C, G); `nopower` công suất trộn hai sản phẩm / hai ô (D: standby < prime, tỉ số > 1,25, kVA / kW lệch); `setlevel` nhãn mức
+  // trang viết lạ (F: "Standy Power" = standby, "主要功率" = prime) đọc thành `rated`: chuyển đúng mức, giá trị giữ. Mỗi mục: [NCC, n, tổ máy | null,
+  // mã | null, vai (khi khớp theo mã, null = động cơ), dòng nguyên văn, act, tham số, lý do]. Trang không còn dòng đúng: bỏ cả trang ở phần nạp.
+  const WEB_DOT6_SOAT = [
+    ["power-hf", 123, null, "PHF6D", null, "| PHF6D | R6105ZD1-1(T1) | 84 | 92.4 | 1500 | 增压 | 机械调速 | 发电机组", "drop", null, "G: tên dòng / ô lệch đọc thành mã động cơ (mã thật ở cột khác cùng dòng)"],
+    ["power-hf", 127, null, "PHF6113D", null, "| PHF6113D | R6113ZLD | 155 | 162 | 1500 | 增压中冷 | 机械调速 | 发电", "drop", null, "G: tên dòng / ô lệch đọc thành mã động cơ (mã thật ở cột khác cùng dòng)"],
+    ["tecgen-fujian", 139, "TG34RTS", null, null, "Engine Brands: Powered by Weifang Ricardo ZH4102D 4-cylinder water cooled engine", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 161, null, "TGI354S400", null, "| Engine Model | D15 | Alternator Model | TGI354S400", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 169, null, "Brushless TGI184S30", null, "| Engine Model | Quanchai QC490D | Alternator | Brushless TGI184S30", "drop", null, "B: mã động cơ là chữ rác"],
+    ["tecgen-fujian", 174, null, "TGI184S25", null, "| Engine Model | N4100DS-30 | Alternator Model | TGI184S25", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 178, null, "Stamford S1L2-N1", null, "| Engine Model | 4M06G44/5 | Alternator Model | Stamford S1L2-N1", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 204, null, "TGI164S12", null, "| Engine Model | SDEC 4Z2.3-G11 | Alternator Model | TGI164S12", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 214, null, "DATAKOM DKG-507", null, "| Alternator Model | HCI 444FS | Controller | DATAKOM DKG-507", "drop", null, "B: mã bộ điều khiển đọc thành động cơ"],
+    ["tecgen-fujian", 215, null, "TGI404S800", null, "| Engine Model | 6KTAA25-G321 | Alternator Model | TGI404S800", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 217, null, "TGI224S40", null, "| Engine Model | Y4105ZLD | Alternator Model | TGI224S40", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 249, null, "TGI184S32", null, "| Engine | Y4102D | Alternator | TGI184S32", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 250, null, "1500rpm/min", null, "| Noise Level | 68dB(A) | Rated Speed | 1500rpm/min", "drop", null, "B: mã động cơ là chữ rác"],
+    ["tecgen-fujian", 253, null, "25kW Prime", null, "| Engine Model | Ricardo ZH493D | Engine Output | 25kW Prime", "drop", null, "B: mã động cơ là chữ rác"],
+    ["tecgen-fujian", 290, null, "TGI184S24", null, "| Engine Model | JE493DB-01 | Alternator | TGI184S24", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 352, null, "KTA50-G15X", null, "| Engine Model: | Cummins KTA50-G15X", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 353, "TG28SDSD6", null, null, "| Engine Brand | SDEC | Engine Model | 4Z2.7-G12", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 353, "TG28SDSD6", null, null, "| Alternator Model | TGI184S16", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 365, null, "TGI224S45", null, "| Engine Model | BF4L913 | Alternator Model | TGI224S45", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 393, null, "TGI184S20", null, "| Engine Model | BFM3 G1 | Alternator Model | TGI184S20", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 413, null, "KTA50-G15X", null, "| Engine Model: | Cummins KTA50-G15X", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 435, null, "TGI184S30", null, "| Engine Model | WP2.3D41E201 | Alternator Model | TGI184S30", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 437, "TG28SDSD6", null, null, "| Engine Model | 4Z2.7-G21 | Alternator Model | TGI184S16", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 437, null, "TGI184S16", null, "| Engine Model | 4Z2.7-G21 | Alternator Model | TGI184S16", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 438, null, "DEIF SGC-420", null, "| Genset Standby Output | 165kW / 206kVA | Control System | DEIF SGC-420", "drop", null, "B: mã bộ điều khiển đọc thành động cơ"],
+    ["tecgen-fujian", 450, null, "TGI274S134", null, "| Engine Model | BF6M1013EC G1 | Alternator Model | TGI274S134", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 452, null, "Stamford SOL2-M1", null, "| Engine Model | 4M06G25/5 | Generator Model | Stamford SOL2-M1", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 464, null, "TGI224S35", null, "| Engine Model | WP2.3D47E201 | Alternator Model | TGI224S35", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 476, null, "72db(A)", null, "| Voltage | 240 / 415V | Noise Level (7m) | 72db(A)", "drop", null, "B: mã động cơ là chữ rác"],
+    ["tecgen-fujian", 480, null, "DATAKOM DKG-507", null, "| Alternator Model | MP-40-4 | Controller | DATAKOM DKG-507", "drop", null, "B: mã bộ điều khiển đọc thành động cơ"],
+    ["tecgen-fujian", 521, null, "TGI454S1200", null, "| Engine Model | KTA50-G8E | Alternator Model | TGI454S1200", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 579, null, "DATAKOM DKG-507", null, "| Alternator Model | TAL-A42-F | Controller | DATAKOM DKG-507", "drop", null, "B: mã bộ điều khiển đọc thành động cơ"],
+    ["tecgen-fujian", 592, null, "Tecgen TGI184S20", null, "| Engine Model | WP2.3D30E201 | Alternator | Tecgen TGI184S20", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 627, null, "1-2 Years", null, "| Power Prime Output | 16kW | Warranty | 1-2 Years", "drop", null, "B: mã động cơ là chữ rác"],
+    ["tecgen-fujian", 642, null, "TGI184S24", null, "| Engine Model | 4Z3.0-G12 | Alternator Model | TGI184S24", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 643, null, "12M26D1012E201", null, "| Engine Model: | 12M26D1012E201", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 655, "TG76PSD6", null, null, "| Engine Model | 1103A-33TG2 | Origin | India", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 655, "TG76PSD6", null, null, "| Alternator Model | TGI224S55", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 657, "TG275CS", null, null, "| Engine Model | 6LTAA8.9-G2", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 657, "TG275CS", null, null, "| Alternator Model | TGI274S200", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 678, null, "TGI274S160", null, "| Engine Model | 6CTAA8.3-G2 | Alternator Model | TGI274S160", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 702, null, "TGI274S160", null, "| Engine Model | 1106A-70TAG3 | Aternator Model | TGI274S160", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 704, null, "TGI224S64", null, "| Engine Model | 4BTA3.9-G11 | Alternator Model | TGI224S64", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 707, null, "YC6MJ500L-D21", null, "| Engine Model: | Yuchai YC6MJ500L-D21", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 708, null, "TGI274S80", null, "| Engine Model | 1104C-44TAG2 | Alternator Model | TGI274S80", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 715, null, "TGI224S40", null, "| Engine Model | 4BT3.9-G2 | Alternator Model | TGI224S40", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 740, null, "KTA50-G15X", null, "| Engine Model: | Cummins KTA50-G15X", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 758, null, "TGI184S32", null, "| Engine Model | YC4D60-D25 | Alternator Model | TGI184S32", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 761, null, "WP13D440E310", null, "| Engine Model: | WP13D440E310", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 763, null, "TGI184S15", null, "| TG21R | 19 | 15 | 21 | 17 | 22 | 4L | Mechanical | TGI184S15 | 3.7 | 1300x750x960 | 1950x910x1170", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 763, null, "TGI184S18", null, "| TG25R | 23 | 18 | 25 | 20 | 22 | 4L | Mechanical | TGI184S18 | 4.4 | 1300x750x960 | 1950x910x1170", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 763, null, "TGI184S25", null, "| TG34R | 31 | 25 | 34 | 28 | 33 | 4L | Mechanical | TGI184S25 | 6.4 | 1650x750x1050 | 2200x950x1220", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 763, null, "TGI184S32", null, "| TG44R | 40 | 32 | 44 | 35 | 42 | 4L | Mechanical | TGI184S32 | 8.5 | 1650x750x1050 | 2200x950x1220", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 763, null, "TGI224S34", null, "| TG47R | 43 | 34 | 47 | 37 | 42 | 4L | Mechanical | TGI224S34 | 9.1 | 1650x750x1050 | 2300x1000x1250", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 763, null, "TGI224S34", null, "| TG47R | 43 | 34 | 47 | 37 | 46 | 4L | Mechanical | TGI224S34 | 9.1 | 1800x800x1150 | 2300x1000x1250", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 763, null, "TGI224S50", null, "| TG69R | 63 | 50 | 69 | 55 | 62 | 4L | Mechanical | TGI224S50 | 12.4 | 1800x800x1150 | 2400x1000x1250", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 763, null, "TGI274S80", null, "| TG110R | 100 | 80 | 110 | 88 | 97 | 4L | Mechanical | TGI274S80 | 18.4 | 2100x900x1350 | 2650x1100x1430", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 763, null, "TGI274S120", null, "| TG165R | 150 | 120 | 165 | 132 | 145 | 6L | Mechanical | TGI274S120 | 27.7 | 2300x900x1400 | 3100x1100x1700", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 763, null, "TGI274S150", null, "| TG206R | 188 | 150 | 206 | 165 | 194 | 6L | Electrical | TGI274S150 | 32.3 | 2400x1000x1400 | 3200x1130x1750", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 763, null, "TGI274S160", null, "| TG220R | 200 | 160 | 220 | 176 | 194 | 6L | Electrical | TGI274S160 | 34.4 | 2400x1000x1400 | 3200x1130x1750", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 763, null, "TGI274S200", null, "| TG275R | 250 | 200 | 275 | 220 | 254 | 6L | Electrical | TGI274S200 | 42 | 2600x1050x1450 | 3800x1200x2000", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 786, null, "TGI224S72", null, "| Engine Model | 4BTA3.9G11 | Alternator Model | TGI224S72", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 829, null, "JE493DB-04", null, "| Engine Model: | JE493DB-04", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 833, null, "R6105ZD", null, "| Engine Model: | R6105ZD", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 833, null, "TGI274S75", "alternator", "| Alternator: | TGI274S75", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 838, "TGWC-15M", null, null, "| Engine Model | WP2.3CD25E200", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 838, "TGWC-15M", null, null, "| Alternator Model | TGM-10-4", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 845, "TG165WCS", null, null, "| Engine Model | WP6D152E200", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 851, null, "1-3 Years", null, "| Voltage | 220-690V | Warranty | 1-3 Years", "drop", null, "B: mã động cơ là chữ rác"],
+    ["tecgen-fujian", 852, null, "6BTA5.9-G2", null, "| Engine Model: | 6BTA5.9-G2", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 875, null, "4M06G50/5", null, "| Engine Model: | 4M06G50/5", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 878, null, "TGI224S40", null, "| Engine Model | N4105ZDS | Alternator Model | TGI224S40", "drop", null, "C: mã đầu phát đọc thành động cơ"],
+    ["tecgen-fujian", 899, null, "KTA50-G15X", null, "| Engine Model: | Cummins KTA50-G15X", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["sunkings", 220, "10-80KW (12.5-100KVA)", null, null, "| 10-80KW (12.5-100KVA) | 80-200KW (100-250KVA) | 200-600KW (250-750KVA)", "drop", null, "B: dòng dải công suất (\"80-200KW (100-250KVA)\") đọc thành tổ máy / động cơ / đầu phát"],
+    ["sunkings", 220, "600-1000KW (750-1250KVA)", null, null, "| 600-1000KW (750-1250KVA) | 1000-1600KW (1250-2000KVA) | 1600-3000KW (2000-3750KVA)", "drop", null, "B: dòng dải công suất (\"80-200KW (100-250KVA)\") đọc thành tổ máy / động cơ / đầu phát"],
+    ["sunkings", 230, null, "24V, electric", null, "| 2.7 | start-up method | 24V, electric", "drop", null, "B: mã động cơ là chữ rác"],
+    ["sunkings", 230, null, "254A/hr", null, "| 2.15 | Battery capacity | 254A/hr", "drop", null, "B: mã động cơ là chữ rác"],
+    ["sunkings", 230, null, "10663m3/h", null, "| 2.20 | Exhaust gas flow - full load prime | 10663m3/h", "drop", null, "B: mã động cơ là chữ rác"],
+    ["sunkings", 230, null, "76mmHg", null, "| 2.21 | Exhaust gas back pressure max | 76mmHg", "drop", null, "B: mã động cơ là chữ rác"],
+    ["sunkings", 230, null, "4104m3/h", null, "| 2.24 | Air intake - engine - full load prime | 4104m3/h", "drop", null, "B: mã động cơ là chữ rác"],
+    ["jlmech-wuhan", 123, null, "9D0", null, "| JL-900GF | 9D0 | 1125 | 1620 | KTA38-G9 | 12 | 159*159 | 38 | 135 | 208 | 4450*1800*2350 | 8200", "drop", null, "G: tên dòng / ô lệch đọc thành mã động cơ (mã thật ở cột khác cùng dòng)"],
+    ["sunkings", 320, null, "60Hz, 1800rpm", "alternator", "| Frequency | 60Hz, 1800rpm", "drop", null, "B: mã đầu phát là chữ rác (\"60Hz, 1800rpm\")"],
+    ["superwatt-power", 144, "SP825HV11", null, null, "| SP825HV11 | 600/750 | 660/825 | 4006-23TAG2A | 6.3/6/6/10/10.5/11kV | 4800X1450X2100 | 7500", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 144, "SP900HV11", null, null, "| SP900HV11 | 640/800 | 720/900 | 4006-23TAG3A | 6.3/6/6/10/10.5/11kV | 4800X1540X2200 | 8000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 144, "SP1100HV11", null, null, "| SP1100HV11 | 800/1000 | 880/1100 | 4008TAG2A | 6.3/6/6/10/10.5/11kV | 5200X1540X2200 | 9000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 144, "SP1375HV11", null, null, "| SP1375HV11 | 1000/1250 | 1100/1375 | 4012-46TWG2A | 6.3/6/6/10/10.5/11kV | 5600X1870X2350 | 11000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 144, "SP1650HV11", null, null, "| SP1650HV11 | 1200/1500 | 1320/1650 | 4012-46TAG2A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 11500", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 144, "SP1875HV11", null, null, "| SP1875HV11 | 1350/1688 | 1500/1875 | 4012-46TAG3A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 12500", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 144, "SP2200HV11", null, null, "| SP2200HV11 | 1600/2000 | 1760/2200 | 4016TAG2A | 6.3/6/6/10/10.5/11kV | 6800x2100x2700 | 15000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 144, "SP2500HV11", null, null, "| SP2500HV11 | 1800/2250 | 2000/2500 | 4106-61TRG3 | 6.3/6/6/10/10.5/11kV | 7200x2300x3000 | 18000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 145, "SP250", null, null, "| SP250 | 180/225 | 200/250 | 1506A-E88TAG2 | 2800X1050X1500 | 3900x1150x2150 | 2500", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 145, "SP275", null, null, "| SP275 | 200/250 | 220/275 | 1506A-E88TAG3 | 2800X1050X1500 | 3900x1150x2150 | 2600", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 145, "SP330", null, null, "| SP330 | 240/300 | 264/330 | 1506A-E88TAG5 | 2800X1050X1500 | 3900x1150x2150 | 2800", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 145, "SP400", null, null, "| SP400 | 280/350 | 320/400 | 2206C-E13TAG2 | 3200X1200X1800 | 4500x1350x2280 | 4200", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 145, "SP450", null, null, "| SP450 | 320/400 | 360/450 | 2206C-E13TAG3 | 3200X1200X1800 | 4500x1350x2280 | 4350", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 145, "SP500", null, null, "| SP500 | 360/450 | 400/500 | 2506C-E15TAG1 | 3500X1300X1900 | 5200x1450x2280 | 4800", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 145, "SP550", null, null, "| SP550 | 400/500 | 440/550 | 2506C-E15TAG2 | 3500X1300X1900 | 5200x1450x2280 | 5400", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 145, "SP650", null, null, "| SP650 | 480/600 | 520/650 | 2806C-E18TAG1A | 3600X1450X2100 | 5200x1450x2280 | 5400", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 145, "SP700", null, null, "| SP700 | 520/650 | 560/700 | 2806A-E18TAG2 | 3700X1450X2100 | 5200x1450x2280 | 5400", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 145, "SP825", null, null, "| SP825 | 600/750 | 660/825 | 4006-23TAG2A | 3700X1450X2100 | 20FT Container | 5400", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 145, "SP900", null, null, "| SP900 | 640/800 | 720/900 | 4006-23TAG3A | 4300X1540X2200 | 20FT Container | 5600", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 145, "SP1100", null, null, "| SP1100 | 800/1000 | 880/1100 | 4008TAG2A | 4300X1540X2200 | 20FT Container | 5600", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 145, "SP1375", null, null, "| SP1375 | 1000/1250 | 1100/1375 | 4012-46TWG2A | 4800X1870X2350 | 40HQ Container | 7550", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 145, "SP1650", null, null, "| SP1650 | 1200/1500 | 1320/1650 | 4012-46TAG2A | 5230X1870X2510 | 40HQ Container | 9185", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 145, "SP1875", null, null, "| SP1875 | 1350/1688 | 1500/1875 | 4012-46TAG3A | 5230X1870X2510 | 40HQ Container | 10400", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 145, "SP2200", null, null, "| SP2200 | 1600/2000 | 1760/2200 | 4016TAG2A | 5500x2100x2700 | 40HQ Container | 11200", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 145, "SP2500", null, null, "| SP2500 | 1800/2250 | 2000/2500 | 4106-61TRG3 | 6020x2300x3000 | 40HQ Container | 15500", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 149, "SP23", null, null, "| SP23 | 16/20 | 18/22.5 | 404A-22G1 | 1600x830x1300 | 2150x900x1250 | 950", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 149, "SP30", null, null, "| SP30 | 22/27.5 | 24/30 | 404D-22TG | 1600x830x1300 | 2150x900x1250 | 950", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 149, "SP73", null, null, "| SP73 | 52/65 | 58/72.5 | 1104A-44TG1 | 2000x900x1400 | 2300x1030x1875 | 1200", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 149, "SP88", null, null, "| SP88 | 64/80 | 70/87.5 | 1104A-44TG2 | 2000x900x1400 | 2300x1030x1875 | 1250", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 149, "SP100", null, null, "| SP100 | 72/90 | 80/100 | 1104C-44TAG2 | 2200x900x1400 | 2900x1030x1955 | 1300", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 149, "SP110", null, null, "| SP110 | 80/100 | 88/110 | 1104C-44TAG2 | 2200x900x1400 | 2900x1030x1955 | 1400", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 149, "SP150", null, null, "| SP150 | 108/135 | 120/150 | 1106A-70TG1 | 2400X1000X1500 | 3400x1100x1955 | 1500", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 149, "SP165", null, null, "| SP165 | 120/150 | 132/165 | 1106A-70TAG2 | 2400X1000X1500 | 3400x1100x1955 | 1650", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 149, "SP200", null, null, "| SP200 | 144/180 | 160/200 | 1106A-70TAG3 | 2400X1000X1500 | 3400x1100x1955 | 1800", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 149, "SP220", null, null, "| SP220 | 160/200 | 176/220 | 1106A-70TAG4 | 2600X1000X1500 | 3400x1100x1955 | 2000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 187, "SP825HV10.5", null, null, "| SP825HV10.5 | 600/750 | 660/825 | 4006-23TAG2A | 6.3/6/6/10/10.5/11kV | 4800X1450X2100 | 7500", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 187, "SP900HV10.5", null, null, "| SP900HV10.5 | 640/800 | 720/900 | 4006-23TAG3A | 6.3/6/6/10/10.5/11kV | 4800X1540X2200 | 8000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 187, "SP1100HV10.5", null, null, "| SP1100HV10.5 | 800/1000 | 880/1100 | 4008TAG2A | 6.3/6/6/10/10.5/11kV | 5200X1540X2200 | 9000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 187, "SP1375HV10.5", null, null, "| SP1375HV10.5 | 1000/1250 | 1100/1375 | 4012-46TWG2A | 6.3/6/6/10/10.5/11kV | 5600X1870X2350 | 11000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 187, "SP1650HV10.5", null, null, "| SP1650HV10.5 | 1200/1500 | 1320/1650 | 4012-46TAG2A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 11500", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 187, "SP1875HV10.5", null, null, "| SP1875HV10.5 | 1350/1688 | 1500/1875 | 4012-46TAG3A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 12500", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 187, "SP2200HV10.5", null, null, "| SP2200HV10.5 | 1600/2000 | 1760/2200 | 4016TAG2A | 6.3/6/6/10/10.5/11kV | 6800x2100x2700 | 15000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 187, "SP2500HV10.5", null, null, "| SP2500HV10.5 | 1800/2250 | 2000/2500 | 4106-61TRG3 | 6.3/6/6/10/10.5/11kV | 7200x2300x3000 | 18000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 199, "SP825HV10", null, null, "| SP825HV10 | 600/750 | 660/825 | 4006-23TAG2A | 6.3/6/6/10/10.5/11kV | 4800X1450X2100 | 7500", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 199, "SP900HV10", null, null, "| SP900HV10 | 640/800 | 720/900 | 4006-23TAG3A | 6.3/6/6/10/10.5/11kV | 4800X1540X2200 | 8000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 199, "SP1100HV10", null, null, "| SP1100HV10 | 800/1000 | 880/1100 | 4008TAG2A | 6.3/6/6/10/10.5/11kV | 5200X1540X2200 | 9000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 199, "SP1375HV10", null, null, "| SP1375HV10 | 1000/1250 | 1100/1375 | 4012-46TWG2A | 6.3/6/6/10/10.5/11kV | 5600X1870X2350 | 11000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 199, "SP1650HV10", null, null, "| SP1650HV10 | 1200/1500 | 1320/1650 | 4012-46TAG2A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 11500", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 199, "SP1875HV10", null, null, "| SP1875HV10 | 1350/1688 | 1500/1875 | 4012-46TAG3A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 12500", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 199, "SP2200HV10", null, null, "| SP2200HV10 | 1600/2000 | 1760/2200 | 4016TAG2A | 6.3/6/6/10/10.5/11kV | 6800x2100x2700 | 15000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 199, "SP2500HV10", null, null, "| SP2500HV10 | 1800/2250 | 2000/2500 | 4106-61TRG3 | 6.3/6/6/10/10.5/11kV | 7200x2300x3000 | 18000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 211, "SP825HV6.6", null, null, "| SP825HV6.6 | 600/750 | 660/825 | 4006-23TAG2A | 6.3/6/6/10/10.5/11kV | 4800X1450X2100 | 7500", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 211, "SP900HV6.6", null, null, "| SP900HV6.6 | 640/800 | 720/900 | 4006-23TAG3A | 6.3/6/6/10/10.5/11kV | 4800X1540X2200 | 8000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 211, "SP1100HV6.6", null, null, "| SP1100HV6.6 | 800/1000 | 880/1100 | 4008TAG2A | 6.3/6/6/10/10.5/11kV | 5200X1540X2200 | 9000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 211, "SP1375HV6.6", null, null, "| SP1375HV6.6 | 1000/1250 | 1100/1375 | 4012-46TWG2A | 6.3/6/6/10/10.5/11kV | 5600X1870X2350 | 11000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 211, "SP1650HV6.6", null, null, "| SP1650HV6.6 | 1200/1500 | 1320/1650 | 4012-46TAG2A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 11500", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 211, "SP1875HV6.6", null, null, "| SP1875HV6.6 | 1350/1688 | 1500/1875 | 4012-46TAG3A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 12500", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 211, "SP2200HV6.6", null, null, "| SP2200HV6.6 | 1600/2000 | 1760/2200 | 4016TAG2A | 6.3/6/6/10/10.5/11kV | 6800x2100x2700 | 15000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 211, "SP2500HV6.6", null, null, "| SP2500HV6.6 | 1800/2250 | 2000/2500 | 4106-61TRG3 | 6.3/6/6/10/10.5/11kV | 7200x2300x3000 | 18000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 223, "SP825HV6.3", null, null, "| SP825HV6.3 | 600/750 | 660/825 | 4006-23TAG2A | 6.3/6/6/10/10.5/11kV | 4800X1450X2100 | 7500", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 223, "SP900HV6.3", null, null, "| SP900HV6.3 | 640/800 | 720/900 | 4006-23TAG3A | 6.3/6/6/10/10.5/11kV | 4800X1540X2200 | 8000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 223, "SP1100HV6.3", null, null, "| SP1100HV6.3 | 800/1000 | 880/1100 | 4008TAG2A | 6.3/6/6/10/10.5/11kV | 5200X1540X2200 | 9000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 223, "SP1375HV6.3", null, null, "| SP1375HV6.3 | 1000/1250 | 1100/1375 | 4012-46TWG2A | 6.3/6/6/10/10.5/11kV | 5600X1870X2350 | 11000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 223, "SP1650HV6.3", null, null, "| SP1650HV6.3 | 1200/1500 | 1320/1650 | 4012-46TAG2A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 11500", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 223, "SP1875HV6.3", null, null, "| SP1875HV6.3 | 1350/1688 | 1500/1875 | 4012-46TAG3A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 12500", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 223, "SP2200HV6.3", null, null, "| SP2200HV6.3 | 1600/2000 | 1760/2200 | 4016TAG2A | 6.3/6/6/10/10.5/11kV | 6800x2100x2700 | 15000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["superwatt-power", 223, "SP2500HV6.3", null, null, "| SP2500HV6.3 | 1800/2250 | 2000/2500 | 4106-61TRG3 | 6.3/6/6/10/10.5/11kV | 7200x2300x3000 | 18000", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["tecgen-fujian", 568, "TG22SDD6", null, null, "| Engine Model | 4Z2.3-G12 | 4Z2.7-G12", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["tecgen-fujian", 568, "TG22SDD6", null, null, "| Alternator Model | TGI184S16 | TGI184S16", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["tecgen-fujian", 568, "TG22SDSD6", null, null, "| Engine Model | 4Z2.3-G12 | 4Z2.7-G12", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["tecgen-fujian", 568, "TG22SDSD6", null, null, "| Alternator Model | TGI184S16 | TGI184S16", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
+    ["tecgen-fujian", 496, null, "DEIF SGC420", "alternator", "| Alternator Model | TGI274S72 | Controller | DEIF SGC420", "drop", null, "B: mã bộ điều khiển đọc thành đầu phát"],
+    ["tecgen-fujian", 574, null, "DEIF SGC-420", "alternator", "| Alternator Type | Brushless, Single Bearing, 3P/4W | Controller | DEIF SGC-420", "drop", null, "B: mã bộ điều khiển đọc thành đầu phát"],
+    // D (tự quét lại): trang "Buy … manufacturer" của tecgen ghép công suất của sản phẩm khác vào động cơ của trang — lệch > 1,6 lần trung vị
+    // công suất mà ≥ 2 NCC khác ghi cho cùng mã động cơ (so độ lớn, không ghi số nào ra dữ liệu): bỏ công suất, giữ bản ghi.
+    ...[[244, "N490D", "| Engine Model: | N490D"], [307, "N490D", "| Engine Model: | N490D"], [311, "JE493DB-04", "| Engine Model: | JE493DB-04"],
+      [321, "YC6MJ500L-D21", "| Engine Model: | Yuchai YC6MJ500L-D21"], [340, "4BG1-Z", "| Engine Model: | 4BG1-Z"], [457, "12M26D1012E201", "| Engine Model: | 12M26D1012E201"],
+      [469, "QC490D", "| Engine Model: | QC490D"], [474, "WP2.3D58E201", "| Engine Model: | WP2.3D58E201"], [518, "KTA50-G15X", "| Engine Model: | Cummins KTA50-G15X"],
+      [602, "R6105ZD", "| Engine Model: | R6105ZD"], [602, "TGI274S75", "| Alternator: | TGI274S75", "alternator"], [617, "WP13D440E310", "| Engine Model: | WP13D440E310"],
+      [638, "WP13D440E310", "| Engine Model: | WP13D440E310"], [661, "KTA50-G15X", "| Engine Model: | Cummins KTA50-G15X"], [689, "KTA50-G15X", "| Engine Model: | Cummins KTA50-G15X"],
+      [691, "6BTA5.9-G2", "| Engine Model: | 6BTA5.9-G2"], [734, "4M06G50/5", "| Engine Model: | 4M06G50/5"], [753, "6BTA5.9-G2", "| Engine Model: | 6BTA5.9-G2"],
+      [778, "KTA50-G15X", "| Engine Model: | Cummins KTA50-G15X"], [787, "KTA50-G15X", "| Engine Model: | Cummins KTA50-G15X"], [788, "4M06G50/5", "| Engine Model: | 4M06G50/5"],
+      [789, "4M06G50/5", "| Engine Model: | 4M06G50/5"], [795, "R6105ZD", "| Engine Model: | R6105ZD"], [795, "TGI274S75", "| Alternator: | TGI274S75", "alternator"],
+      [797, "YC6MJ500L-D21", "| Engine Model: | Yuchai YC6MJ500L-D21"], [806, "6BTA5.9-G2", "| Engine Model: | 6BTA5.9-G2"], [811, "12M26D1012E201", "| Engine Model: | 12M26D1012E201"],
+      [826, "R6105AZD", "| Engine Model: | R6105AZD"], [832, "KTA50-G15X", "| Engine Model: | Cummins KTA50-G15X"], [846, "JE493DB-04", "| Engine Model: | JE493DB-04"],
+      [861, "WP13D440E310", "| Engine Model: | WP13D440E310"], [876, "12M26D1012E201", "| Engine Model: | 12M26D1012E201"],
+    ].map(([n, model, line, kind]) => ["tecgen-fujian", n, null, model, kind || null, line, "nopower", null, "D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)"]),
+    ["tecgen-fujian", 426, "TG28SDS", null, null, "| Engine Model: | 4BG1-Z", "nopower", null, "D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)"],
+    // Dòng trùng nguyên văn ở trang khác (gộp vào bản ghi trang trước, lộ ra khi trang trước đã bỏ).
+    ["sunkings", 226, "10-80KW (12.5-100KVA)", null, null, "| 10-80KW (12.5-100KVA) | 80-200KW (100-250KVA) | 200-600KW (250-750KVA)", "drop", null, "B: dòng dải công suất (\"80-200KW (100-250KVA)\") đọc thành tổ máy / động cơ / đầu phát"],
+    ["sunkings", 226, "600-1000KW (750-1250KVA)", null, null, "| 600-1000KW (750-1250KVA) | 1000-1600KW (1250-2000KVA) | 1600-3000KW (2000-3750KVA)", "drop", null, "B: dòng dải công suất (\"80-200KW (100-250KVA)\") đọc thành tổ máy / động cơ / đầu phát"],
+    ["sunkings", 227, "10-80KW (12.5-100KVA)", null, null, "| 10-80KW (12.5-100KVA) | 80-200KW (100-250KVA) | 200-600KW (250-750KVA)", "drop", null, "B: dòng dải công suất (\"80-200KW (100-250KVA)\") đọc thành tổ máy / động cơ / đầu phát"],
+    ["sunkings", 227, "600-1000KW (750-1250KVA)", null, null, "| 600-1000KW (750-1250KVA) | 1000-1600KW (1250-2000KVA) | 1600-3000KW (2000-3750KVA)", "drop", null, "B: dòng dải công suất (\"80-200KW (100-250KVA)\") đọc thành tổ máy / động cơ / đầu phát"],
+    // #1667 (p2)
+    ["conductorjasa", 127, "BJPS-200-WP 6M16G220/5", null, null, "| BJPS-200-WP 6M16G220/5 | 6M16G220/5 | 200 | 275", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["conductorjasa", 127, "BJPS-18-WP 6M21G500/5", null, null, "| BJPS-18-WP 6M21G500/5 | 6M21G500/5 | 18 | 20", "nopower", null, "D: công suất 18 / 20 cho động cơ 6M21G500/5 (lệch > 1,6 lần công suất mọi NCC khác ghi cho mã này)"],
+    ...[[117, "HY 15GF", "| HY 15GF | 15 | 16.5 | 395D | 20 | 258"], [117, "HY 20GF", "| HY 20GF | 20 | 22 | 495D | 26.5 | 258"], [117, "HY 24GF", "| HY 24GF | 24 | 26.5 | K4100D | 30.1 | 258"],
+      [117, "HY 30GF", "| HY 30GF | 30 | 33 | K4100ZD | 40.2 | 251"], [117, "HY 40GF", "| HY 40GF | 40 | 44 | R4105D | 42 | 231"], [117, "HY 50GF", "| HY 50GF | 50 | 55 | R4105ZD | 56 | 231"],
+      [117, "HY 75GF", "| HY 75GF | 75 | 82.5 | R6105AZD | 90 | 224"], [117, "HY 100GF", "| HY 100GF | 100 | 110 | R6105AZLD | 110 | 218"], [117, "HY 120GF", "| HY 120GF | 120 | 130 | R6105IZLD | 132 | 218"],
+      [117, "HY 150GF", "| HY 150GF | 150 | 165 | R6113ZLD | 178 | 232"], [117, "HY 180GF", "| HY 180GF | 180 | 198 | 6126ZLD3 | 200 | 210"], [117, "HY 200GF", "| HY 200GF | 200 | 220 | 6126ZLD4 | 220 | 210"],
+      [117, "HY 250S", "| HY 250S | 250 | 275 | G128ZLD1 | 260 | 210"], [117, "HY 300S", "| HY 300S | 300 | 330 | 12V135AZD | 330 | 210"], [117, "HY 350S", "| HY 350S | 350 | 385 | 12V135AZLD | 372 | 210"],
+      [117, "HY 400S", "| HY 400S | 400 | 440 | 12V135BZLD | 445 | 210"], [117, "HY 450S", "| HY 450S | 450 | 495 | 12V135BZLD-2 | 505 | 210"], [117, "HY 500S", "| HY 500S | 500 | 550 | 12V135BZLD-1 | 555 | 210"],
+      [119, "HY 15GF", "| HY 15GF | 15 | 16.5 | 495D | 25.5 | 258"], [119, "HY 200GF", "| HY 200GF | 200 | 220 | 6126ZLD4 | 223 | 210"],
+      [121, "HY 500J", "| HY 500J | 500 | 550 | 6190ZLD | 540 | 205"], [121, "HY 550J", "| HY 550J | 550 | 605 | Z8V190 | 588 | 205"], [121, "HY 700J", "| HY 700J | 700 | 770 | 8190ZLC | 720 | 205"],
+      [121, "HY 800J", "| HY 800J | 800 | 880 | Z12V190D | 882 | 209"], [121, "HY 900J", "| HY 900J | 900 | 990 | Z12V190BD7 | 992 | 209"], [121, "HY 1000J", "| HY 1000J | 1000 | 1100 | A12V190ZL | 1200 | 209"],
+      [121, "HY 1500J", "| HY 1500J | 1500 | 1650 | H12V190ZL | 1740 | 209"], [121, "HY 2000J", "| HY 2000J | 2000 | 2200 | H16V190ZL | 2400 | 209"],
+    ].map(([n, genset, line]) => ["huayuan-weifang", n, genset, null, null, line, "setlevel", { from: "rated", to: "prime" }, "F: cột \"主要功率\" (= 主用 / prime) đọc thành mức rated; cột 备用功率 là standby"]),
+    ...[["MP-320GF", "| MP-320GF | 462 | 370 | NA | NA | NTAA855-G7A | HCI444F | 3400x1280x1800 | 3050"], ["MP-480GF", "| MP-480GF | 660 | 528 | NA | NA | KTA19-G8 | HCI544E | 3550x1550x2100 | 4400"],
+      ["MP-500GF", "| MP-500GF | 688 | 550 | NA | NA | KTAA19-G6A | HCI544F | 3550x1550x2100 | 4400"], ["MP-900GF", "| MP-900GF | 1265 | 1012 | NA | NA | KTA38-G9 | HCI634K | 4500x2100x2500 | 7500"],
+    ].map(([genset, line]) => ["meao-jiangsu", 104, genset, null, null, line, "setlevel", { from: "rated", to: "standby" }, "F: số ở cột \"备用功率\" (standby), cột 主用功率 ghi NA: đọc thành mức rated"]),
+    ["jlmech-wuhan", 135, null, "9D0", null, "| JL-900GF | 9D0 | 1125 | 1620 | KTA38-G9 | 12 | 159*159 | 38 | 135 | 208 | 4450*1800*2350 | 8200", "drop", null, "G: tên dòng / ô lệch đọc thành mã động cơ (mã thật ở cột khác cùng dòng)"],
+  ].map(([supplierId, n, genset, model, kind, line, act, arg, why]) => ({ supplierId, n, ...(genset ? { genset } : { model, ...(kind ? { kind } : {}) }), line, act, ...(arg || {}),
+    khoa: "điều phối 14/12/2026 (soát #1666 / #1667)", why: `[${supplierId} n${n} ${genset || model}] ${why}` }));
   // cong-suat-ghi-sai (Khoa duyệt 14/12/2026 "ok, làm như đề xuất"; test suppliers/cong-suat-ghi-sai.test.mjs, báo cáo
   // nghiem-thu/cong-suat-ghi-sai.md + .tsv nhánh dieu-phoi): công suất tổ máy mà trang NCC ghi sai. Act `fixpower`: danh sách
   // TƯỜNG MINH từng dòng (NCC + n + tổ máy + dòng nguồn nguyên văn, như fixspec / dropspec), mỗi ô một mục `{ level, unit, from, to,
@@ -9247,7 +9593,7 @@
   ].map(([genset, line]) => ({ supplierId: "deman-power", n: 5001, genset, line, act: "dropmake", via: "tên trang", khoa: "deman-bang-du 14/12/2026 (giữ như bảng cũ, chờ Khoa câu 2)",
     why: `[deman-power n5001 ${genset}] mã Weichai ${line.split("|")[3].trim()} trong mục "Deutz" của catalog: bảng cũ không ghi hãng, bỏ hãng "tên trang" Deutz của dòng, không đoán hãng` }));
   function rowExceptions(s, list, note) {
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...CGM_CATALOG_SUA, ...LONGKAI_HEAD_KW, ...DEMAN_BANG_DU, ...CONG_SUAT_GHI_SAI, ...WEB_DOT6_DROPSPEC].filter((x) =>x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...CGM_CATALOG_SUA, ...LONGKAI_HEAD_KW, ...DEMAN_BANG_DU, ...CONG_SUAT_GHI_SAI, ...WEB_DOT6_DROPSPEC, ...WEB_DOT6_SOAT].filter((x) =>x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {
@@ -9255,7 +9601,8 @@
       // Every entry that matches is applied, in list order (gia-tri-sai 24/11/2026: a row may need a second figure dropped,
       // e.g. the LZ1750 rows' weight (19/11) and fuel (24/11)); `drop` ends the row.
       const gset = o.kind === "genset" ? o.model : o.genset;
-      const xs = ex.filter((x) => x.n === o.n && (x.genset ? gset && keyOf(gset) === keyOf(x.genset) : o.kind === "engine" && keyOf(o.model) === keyOf(x.model)) && lines.includes(x.line.trim()));
+      // `kind` (WEB_DOT6_SOAT): an entry keyed by code matches that role (default: engine), e.g. a junk alternator code with no genset.
+      const xs = ex.filter((x) => x.n === o.n && (x.genset ? gset && keyOf(gset) === keyOf(x.genset) : o.kind === (x.kind || "engine") && keyOf(o.model) === keyOf(x.model)) && lines.includes(x.line.trim()));
       if (!xs.length) { out.push(o); continue; }
       // `setgenset` may give several records (one per genset name); each later entry applies to every one of them.
       let cur = [o];
@@ -9273,6 +9620,13 @@
     {
       if (x.act === "drop") return null;
       if (x.act === "nopower") return { ...o, power: null };
+      // `setlevel` (WEB_DOT6_SOAT F): the figures read under rating `from` belong to rating `to` (a label the reader does not know, e.g.
+      // "Standy Power"); only when the record has `from` and not `to` (the source changed → kept as read).
+      if (x.act === "setlevel") {
+        if (!o.power?.[x.from] || o.power[x.to]) return o;
+        const { [x.from]: lv, ...rest } = o.power;
+        return { ...o, power: { ...rest, [x.to]: lv } };
+      }
       // `setfreq` (cao-lai-15-ncc-2, điều phối 12/12/2026): trang tự mâu thuẫn tần số (tên trang ↔ dòng "Frequency" của chính bảng),
       // tần số theo DÒNG của bảng; chỉ khi bản ghi đọc ra tần số `from` (nguồn đổi → giữ như đọc).
       if (x.act === "setfreq") return o.freq === x.from ? { ...o, freq: x.freq } : o;
@@ -11143,8 +11497,13 @@
     { brand: "ComAp", word: /\bcomap\b/i, models: [
       // "InteliSys Gas" is a model of its own (bdk-ds-4: its datasheet is ComAp's). InteliDrive DCU (Marine / Industrial) is an ENGINE
       // controller, not a genset one: no model of its own, so its datasheet is attached to no model (điều phối 22/11/2026).
+      // comap-tach-doi (Khoa duyệt 14/12/2026, nghiem-thu/manual-comap.md câu 7): InteliGen 500 G2, InteliGen4 200, InteliGen NTC GC và
+      // InteliGen NTC BaseBox là sản phẩm riêng, mỗi cái một khoá; trước đây đọc thành InteliGen 500 / InteliGen 4 / InteliGen NTC (chung
+      // khoá với đời / bản khác). Đứng TRƯỚC luật chung: khoá chung là phần đầu của khoá riêng nên controllersIn bỏ qua nó (found).
+      [/\bInteli\s?Gen[\s-]?(?:(500)[\s-]?(G2)|(4)[\s-]?(200)|(NTC)[\s-]?(GC|Base[\s-]?Box|BB))(?![\w])/gi, (m) => (m[1] ? "InteliGen 500 G2" : m[3] ? "InteliGen4 200" : /^GC$/i.test(m[6]) ? "InteliGen NTC GC" : "InteliGen NTC BaseBox")],
       [/\bInteli\s?(Lite|Gen|Sys|Compact|Drive|Mains|Nano)\s?(NTC|NT|4|500|1000|200|Gas\b)?\s?(?:(?:IL-?NT\s?)?(AMF|MRS)\s?-?(\d{1,2}))?(?![\w])/gi, (m) => ["Inteli" + m[1].replace(/^./, (c) => c.toUpperCase()), m[2] ? (/^(NTC|NT|\d+)$/i.test(m[2]) ? m[2].toUpperCase() : m[2][0].toUpperCase() + m[2].slice(1).toLowerCase()) : "", m[3] ? up(m[3]) + m[4] : ""].filter(Boolean).join(" ")],
-      // ComAp order codes of InteliGen NT / NTC (IG-NT GC, IG-NTC-BB...).
+      // ComAp order codes of InteliGen NT / NTC (IG-NT GC, IG-NTC-BB...). IG-NTC GC / IG-NTC-BB: the two NTC products (comap-tach-doi).
+      [/\bIG-?NTC[\s-]?(GC|BB)(?![\w])/gi, (m) => (/^GC$/i.test(m[1]) ? "InteliGen NTC GC" : "InteliGen NTC BaseBox")],
       [/\bIG-?(NTC?)(?![\w])/gi, (m) => `InteliGen ${m[1].toUpperCase()}`],
       [/\bIL-?NT\s?(AMF|MRS)\s?-?(\d{1,2})(?![\w])/gi, (m) => `InteliLite NT ${up(m[1])}${m[2]}`],
       [/\b(AMF|MRS)\s?-?(20|25|9|8|10|11|15|16|18|19|5)(?![\w])/gi, (m) => `${up(m[1])}${m[2]}`, true]] },

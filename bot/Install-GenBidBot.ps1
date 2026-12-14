@@ -102,6 +102,8 @@ if ((ConvertTo-Json $s -Depth 20) -notmatch 'Test-GenBidBotGit') {
     $s.hooks | Add-Member -Force Stop (@($s.hooks.Stop | Where-Object { $_ }) + $hook)
     [IO.File]::WriteAllText($sf, (ConvertTo-Json $s -Depth 20), (New-Object Text.UTF8Encoding $false))
 }
+# Hook PreCompact (chạy nền): đẩy sổ điều phối lên GitHub ngay trước khi phiên GenSet compact.
+& powershell.exe -NoProfile -ExecutionPolicy Bypass -File (Join-Path $Kit 'PreCompact-DieuPhoi.ps1') -Register -Root $Root
 $missing.Add('Skill /hsmt trên claude.ai: Settings > Skills > Upload bot\claude\skills\hsmt\SKILL.md (không làm bằng script được)')
 
 Step "Cờ chuẩn hoá số nguồn (GENBID_SPEC_NORM=1)"

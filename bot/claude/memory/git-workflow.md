@@ -26,3 +26,4 @@ Commit dữ liệu suppliers: `-c user.name=khoanguyenminh6868 -c user.email=...
   **Why:** 13/12/2026 bốn PR PDF đợt 1b phải gộp main bốn lần vì mỗi PR vào main lại làm các PR kia xung đột.
 - Checkout chính chỉ fetch `main`: `refs/remotes/origin/*` khác đã cũ. Muốn biết nhánh thật (dọn nhánh, so SHA) dùng `git ls-remote --heads origin`.
 - `git worktree remove` báo "Permission denied" = một lệnh nền còn đứng trong thư mục đó: `cd` ra checkout chính TRƯỚC khi chạy lệnh nền; kẹt rồi thì chờ lệnh nền xong mới xoá (13/12/2026).
+- **PR chồng: kiểm base TRƯỚC khi merge** (14/12/2026: #1647, 85 tờ Keypower, merge vào nhánh phụ `data/keypower-soat-mat` sau khi #1644 đã vào main; GitHub ghi MERGED mà main thiếu dữ liệu, gần một ngày sau mới thấy). `gh pr view N --json baseRefName` phải là `main`, không thì `gh pr edit N --base main` trước; sau merge kiểm `git merge-base --is-ancestor <mergeCommit> origin/main`, "state MERGED" chưa đủ.

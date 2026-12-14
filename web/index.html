@@ -4498,10 +4498,11 @@ function catCtlGenStd(e, std, name) {
   const one = (k) => { const r = std.get(k); return { key: k, model: String(r.model || k), std: S.groupOf(name, r.fields, fmtNum, r.unread) }; };
   const gens = res.keys.map(one);
   if (!res.gen) return gens[0].std;
-  const kind = res.keys.every((k) => /MK(II|III)$/.test(k)) ? "đời" : "biến thể";
+  const kind = res.many || res.keys.every((k) => /MK(II|III)$/.test(k)) ? "đời" : "biến thể";
   const asked = String(e.model || e.key);
-  if (gens.length === 1) return { ...gens[0].std, gen: { kind, asked, key: gens[0].key, model: gens[0].model } };
-  return { values: [], sections: [], gens, kind, asked };
+  // ComAp nhiều đời khác chức năng (res.many, comap-tach-doi): liệt kê kể cả khi chỉ một đời có datasheet, không hiện số như của model.
+  if (gens.length === 1 && !res.many) return { ...gens[0].std, gen: { kind, asked, key: gens[0].key, model: gens[0].model } };
+  return { values: [], sections: [], gens, kind, asked, ...(res.many ? { many: res.many } : {}) };
 }
 function catGroups(e) {
   const std = specStdOf(e.kind), S = window.GenbidSpecStd;
@@ -4583,8 +4584,12 @@ function catStdCtlHtml(g) {
 }
 // Câu "datasheet của đời nào" (cùng chữ tab Tổ máy, gsCtlModelHtml) và danh sách nhiều đời (gập sẵn, không chọn) của catCtlGenStd.
 const catCtlGenNote = (x) => h`<div class="note">Nhà cung cấp ghi ${x.asked}, không ghi ${x.kind}: số dưới đây là số của datasheet ${x.model}, cần hỏi lại NCC ${x.kind} bộ điều khiển.</div>`;
+// ComAp có nhiều đời khác chức năng mà NCC không ghi đời (comap-tach-doi): câu nêu đủ các đời, kể cả đời chưa có datasheet.
+const ctlManyNote = (asked, many) => `ComAp có ${many.length} đời ${asked} khác chức năng (${many.join("; ")}); nhà cung cấp ghi ${asked}, không ghi đời: cần hỏi lại NCC đời nào, không lấy số của đời khác.`;
 function catCtlGensHtml(g) {
   const c = g.std;
+  if (c.many) return h`<div class="note">${ctlManyNote(c.asked, c.many)} Hệ thống có datasheet của ${c.gens.map((x) => x.model).join(", ")}: bấm để xem số của đời đó.</div>`
+    + c.gens.map((x) => h`<details class="ctlfold"><summary><span class="chev" aria-hidden="true">▸</span>Số của datasheet ${x.model}</summary><div class="ctlfoldb"><div class="small"><a href="#" data-catopen="controller" data-catkey="${x.key}">Xem trang bộ điều khiển</a></div>${raw(catStdCtlHtml({ std: x.std }))}</div></details>`).join("");
   return h`<div class="note">Nhà cung cấp ghi ${c.asked}, không ghi ${c.kind}; hệ thống có datasheet của ${c.gens.length} ${c.kind} (${c.gens.map((x) => x.model).join(", ")}): cần hỏi lại NCC ${c.kind} nào. Bấm một ${c.kind} để xem số của ${c.kind} đó.</div>`
     + c.gens.map((x) => h`<details class="ctlfold"><summary><span class="chev" aria-hidden="true">▸</span>Số của datasheet ${x.model}</summary><div class="ctlfoldb"><div class="small"><a href="#" data-catopen="controller" data-catkey="${x.key}">Xem trang bộ điều khiển</a></div>${raw(catStdCtlHtml({ std: x.std }))}</div></details>`).join("");
 }
@@ -5187,6 +5192,9 @@ function gsCtlModelHtml(r, x, c, m) {
   if (!res.keys.length) return m.suffix ? noSuffix() : h`<div class="note">${name} (nguồn ghi "${c.text}"): chưa có datasheet trong hệ thống.${raw(gsCtlKeys().includes(m.key) ? h` ${raw(link(m.key, "Xem trang bộ điều khiển"))}` : "")}</div>`;
   const kind = res.kind || "đời";
   const other = res.noData.length ? ` Hệ thống còn ${res.noData.map(nm).join(", ")} nhưng chưa có số.` : "";
+  // ComAp nhiều đời khác chức năng (res.many, comap-tach-doi): liệt kê kể cả khi chỉ một đời có datasheet.
+  if (res.many) return h`<div class="note">Nguồn ghi "${c.text}". ${ctlManyNote(`${m.model}`, res.many)} Hệ thống có datasheet của ${res.keys.map(nm).join(", ")}: bấm để xem số của đời đó.</div>`
+    + res.keys.map((k) => h`<details class="ctlfold"><summary><span class="chev" aria-hidden="true">▸</span>Datasheet của ${m.brand} ${nm(k)}</summary><div class="ctlfoldb"><div class="small">${raw(link(k, "Xem trang bộ điều khiển"))}</div>${raw(body(k))}</div></details>`).join("");
   if (res.keys.length === 1) {
     const k = res.keys[0];
     return h`<div class="small"><b>Datasheet của ${m.brand} ${nm(k)}</b>${raw(read)} · ${raw(link(k, "Xem trang bộ điều khiển"))}</div>${raw(res.gen ? h`<div class="note">Nhà cung cấp ghi "${c.text}", không ghi ${kind}: số dưới đây là của ${kind} ${nm(k)} (${kind} có datasheet hãng trong hệ thống), cần hỏi lại NCC ${kind} bộ điều khiển.${other}</div>` : "")}${raw(body(k))}`;
@@ -5423,13 +5431,15 @@ const CFG_SRC = { catalog: "Danh mục trong hệ thống", internet: "Tìm trê
 // (`wholeNotes` của suppliers/config-bot.mjs). Kết quả cũ / cờ tắt không có ghi chú đó: không chip loại, không dòng "Lệch HSMT".
 const CFG_WHOLE_NOTE = /^Danh sách \d+ cấu hình: \d+ NCC chào trọn bộ/, CFG_NO_WHOLE_NOTE = /^Không có model NCC nào đạt mọi yêu cầu bắt buộc/;
 const cfgComposedRun = (r) => (r?.notes || []).some((n) => CFG_WHOLE_NOTE.test(n));
-// Loại cấu hình: "whole" đúng khi `wholeSupplier` của config-bot.mjs đúng (bản sao, web không import config-bot; test
-// suppliers/cfg-kind-web.test.mjs so hai bản). Thứ tự như `wholeNotes`: ghép (code ghép / bộ phận tài liệu hãng) → internet (S6) → thiếu.
+// Loại cấu hình: BẢN SAO `cfgKindOf` của config-bot.mjs (web không import config-bot; test suppliers/cfg-kind-web.test.mjs so hai bản,
+// "whole" ⇔ `wholeSupplier`). ghep-dau-phat-bo-trong (điều phối 14/12/2026): thiếu bộ phận → "lack" (chỉ chip "Thiếu …", không "Cấu hình
+// ghép"), trừ cấu hình internet; đủ bộ phận: ghép (code ghép / bộ phận tài liệu hãng / đầu phát ghép / BĐK `used`) → internet (S6) → trọn bộ.
 const CFG_PARTS3 = ["engine", "alternator", "controller"];
 function cfgKind(c) {
-  if (c.composed || CFG_PARTS3.some((p) => c[p]?.fromMaker || c[p]?.src?.kind === "maker" || c[p]?.altFill || c[p]?.used)) return "composed";
-  if (["engine", "alternator", "genset", "controller"].some((p) => c[p]?.src?.kind === "internet")) return "internet";
-  return CFG_PARTS3.every((p) => !!c[p]?.model) ? "whole" : "lack";
+  const web = ["engine", "alternator", "genset", "controller"].some((p) => c[p]?.src?.kind === "internet");
+  if (CFG_PARTS3.some((p) => !c[p]?.model)) return web ? "internet" : "lack";
+  if (c.composed || CFG_PARTS3.some((p) => c[p].fromMaker || c[p].src?.kind === "maker" || c[p].altFill || c[p].used)) return "composed";
+  return web ? "internet" : "whole";
 }
 const CFG_KIND_CHIP = { whole: ["NCC chào trọn bộ", "ok", "Động cơ, đầu phát, bộ điều khiển đều do nhà cung cấp trong hệ thống chào"],
   composed: ["Cấu hình ghép", "warn", "Chưa NCC nào chào trọn bộ: code ghép, hoặc có bộ phận theo tài liệu hãng; cần NCC xác nhận lắp ghép"],
