@@ -136,13 +136,13 @@ export default function App() {
         <Sheet title="Tệp đã tải" open={sheet === "saved"} onClose={() => setSheet(null)}>
           <FlatList
             data={saved} keyExtractor={(f) => f.uri}
-            ListHeaderComponent={jobs.map((j) => (
+            ListHeaderComponent={<View>{jobs.map((j) => ( /* phải là MỘT phần tử: đưa mảng vào đây là app văng */
               <View key={j.id} style={s.item}>
                 <Text style={s.name}>{j.name}</Text>
                 <Text style={j.error ? s.err : s.sub}>{j.error || `Đang tải ${j.done ? mb(j.done) : ""}${j.total > 0 ? ` / ${mb(j.total)}` : ""}`}</Text>
                 {j.error ? <View style={s.acts}><Btn label="Bỏ dòng này" onPress={() => setJobs((a) => a.filter((x) => x.id !== j.id))} /></View> : null}
               </View>
-            ))}
+            ))}</View>}
             ListEmptyComponent={jobs.length ? null : <Text style={s.note}>Chưa tải tệp nào.</Text>}
             renderItem={({ item }) => (
               <View style={s.item}>
