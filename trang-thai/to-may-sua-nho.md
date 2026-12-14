@@ -6,4 +6,4 @@
 - Top 30: 55 lượt đổi; mở loại 4 = đúng 4 dòng maverick AGF-66S; loại mới 0; 0 chưa giải thích.
 - Báo cáo: `nghiem-thu/to-may-sua-nho.md` + `.tsv`.
 - Chờ Khoa (không chặn): genlitec n1041 "80 x100" — đề xuất SHEET_BORE_ONLY như n1010.
-- Bị chặn: không.
+- Bị chặn: tin báo send_message về phiên điều phối bị từ chối (phiên trên máy Khoa, phiên cloud này không được nhắn sang); không lách — điều phối đọc tệp này.
