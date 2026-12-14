@@ -188,7 +188,9 @@
   const FIG_GROUPS = [["exhTemp", "engine", "exhaust_temp"], ["exhFlow", "engine", "exhaust_flow"], ["backPress", "engine", "exhaust_back_pressure"],
     ["intakeAir", "engine", "intake_air_flow"], ["coolAir", "engine", "cooling_air_flow"], ["starterKw", "engine", "starter_power"],
     ["chargeA", "engine", "charging_current"], ["vAdjust", "alternator", "voltage_adjust_range"]];
-  for (const [catKey, part, fid] of FIG_GROUPS) GROUPS[catKey] = { part, fields: [fid], has: fid, catKey, fig: fid };
+  // `ids` cho mọi nhóm động cơ (man-dong-co-chinh-hang, Khoa 14/12/2026): tách số của hãng khỏi số NCC cần id NCC từng mục.
+  for (const [catKey, part, fid] of FIG_GROUPS) GROUPS[catKey] = { part, fields: [fid], has: fid, catKey, fig: fid, ...(part === "engine" ? { ids: true } : {}) };
+  GROUPS.cyl.ids = true;
   const LAYOUT_VI = { inline: "thẳng hàng", V: "chữ V" };
   const hasOwn = (o, k) => typeof k === "string" && Object.prototype.hasOwnProperty.call(o, k);
   const isOne = (it) => it && it.origin === "one-source";
@@ -573,7 +575,8 @@
   // mục đó hiện chữ nguồn nguyên văn (`rawValue`), các số khác vẫn hiện; mục không có chữ nguồn thì null (cả model giữ đường cũ, như
   // trước). Model chỉ có HP (`power_hp`, không `power_kwm`: winco "Horsepower", tờ ghi HP) cũng hiện, đúng HP nguồn ghi; nhóm tải cả
   // doc có `power_hp` (`more` của GROUPS.power).
-  function powerOf(fields) {
+  // `part` (một PHẦN đã tách bằng makerSplit, man-dong-co-chinh-hang): giữ chữ ký; luật trên đã nhận phần chỉ có HP nên không cần nữa.
+  function powerOf(fields, opts = {}) {
     const has = (k) => Array.isArray(fields && fields[k]) && fields[k].length;
     if (!has("power_kwm") && !has("power_hp")) return null;
     const entries = powerEntries(fields), raws = [];
@@ -862,13 +865,47 @@
   // Nhóm gộp làm tròn: nhãn của mỗi giá trị và của các cách nguồn ghi.
   const labelled = (c, label, text, num) => c && { ...c, values: c.values.map((v) => ({ ...v, label: label(v.n, num), ...(v.members ? { written: v.members.map((m) => ({ label: label(m.n, num), suppliers: m.suppliers })) } : {}) })), text: text(c, num) };
 
+  // ---------- Số của hãng ↔ số nhà cung cấp (man-dong-co-chinh-hang, Khoa 14/12/2026) ----------
+  // "Chính hãng" = định nghĩa SẴN CÓ của bản chuẩn: cờ `maker` của mục (spec-standard.mjs isPartMaker: NCC vai engine_maker, model
+  // chưa rõ hãng hoặc hãng của model là hãng của NCC; tờ "Datasheet:" NCC tổ máy lưu lại không tính; nguồn MAKER_EXCLUDE không
+  // tính) và `makers` của doc (id các NCC hãng đó). Trang không tự suy NCC nào là hãng.
+  // makerSplit: các trường `names` của một dòng bản chuẩn → { mk, ncc } (cùng dạng `fields`, đưa thẳng vào groupOf). Mục có cờ:
+  // phần hãng = `ids` ∩ makers, phần NCC = `ids` còn lại (cùng số ghi bởi cả hãng lẫn NCC thì có ở CẢ hai bên); mục không cờ (kể
+  // cả giá trị một nguồn internet) chỉ ở phần NCC. Mục có cờ mà thiếu `ids` → null (không tách được, trang giữ cách hiện cũ).
+  function makerSplit(fields, names, makers) {
+    const mk = {}, ncc = {}, put = (o, f, it) => (o[f] ||= []).push(it);
+    for (const f of names) for (const it of Array.isArray(fields && fields[f]) ? fields[f] : []) {
+      if (!it || typeof it !== "object" || !it.maker) { put(ncc, f, it); continue; }
+      if (!Array.isArray(it.ids)) return null;
+      const own = it.ids.filter((id) => makers.has(id)), rest = it.ids.filter((id) => !makers.has(id));
+      if (!own.length) { put(ncc, f, it); continue; }
+      const { maker, ...plain } = it;
+      put(mk, f, { ...plain, ids: own, suppliers: own.length });
+      if (rest.length) put(ncc, f, { ...plain, ids: rest, suppliers: rest.length });
+    }
+    return { mk, ncc };
+  }
+  // Đường cũ (giá trị catalog `{ value, label, rows, suppliers: [id] }`, không có cờ): giá trị có NCC hãng → phần hãng (chỉ các id
+  // hãng), phần NCC = các id còn lại. Nguồn MAKER_EXCLUDE không tách được ở đây (giá trị catalog không mang số nguồn): NCC hãng có
+  // nguồn khác của model được tính là hãng ở mọi giá trị nó ghi.
+  function makerSplitOld(values, makers) {
+    const mk = [], ncc = [];
+    for (const v of Array.isArray(values) ? values : []) {
+      const ids = Array.isArray(v && v.suppliers) ? v.suppliers : [], own = ids.filter((id) => makers.has(id)), rest = ids.filter((id) => !makers.has(id));
+      if (own.length) mk.push({ ...v, suppliers: own });
+      if (rest.length || !own.length) ncc.push({ ...v, suppliers: rest });
+    }
+    return { mk, ncc };
+  }
+
   // Một nhóm của một doc → null | { values (mỗi giá trị kèm `label` để hiện, `written` = các cách nguồn ghi khi gộp), top,
   // text, layouts?, note? }. `unread` = khoá `unread` của dòng bản chuẩn (chỉ nhóm dung tích dùng).
-  function groupOf(name, fields, num = String, unread = null) {
+  // `opts.part`: `fields` là một phần đã tách (makerSplit), xem powerOf.
+  function groupOf(name, fields, num = String, unread = null, opts = {}) {
     if (name === "cyl") { const c = cylOf(fields); return c && { ...c, values: c.values.map((v) => ({ ...v, label: String(v.n) })), text: cylText(c) }; }
     if (name === "compr") return labelled(comprOf(fields), comprLabel, comprText, num);
     if (name === "speed") { const c = speedOf(fields); return c && { ...c, values: c.values.map((v) => ({ ...v, label: v.label || speedLabel(v.n) })), text: speedText(c) }; }
-    if (name === "power") return powerOf(fields);
+    if (name === "power") return powerOf(fields, { part: !!opts.part });
     if (name === "ratings") return ratingsOf(fields);
     if (name === "ctl") return ctlOf(fields);
     if (GROUPS[name] && GROUPS[name].fig) return figOf(fields && fields[GROUPS[name].fig], num);
@@ -916,7 +953,7 @@
     return out;
   }
 
-  const api = { GROUPS, FIG_GROUPS, figOf, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, windingMeets, CTL_SECTIONS, CTL_FIELDS, PROT_CANON, PROT_SIDE, PROT_SUBS, IO_KINDS, protCanonOf, protCanonAll, ctlOf, groupOf,
+  const api = { GROUPS, FIG_GROUPS, figOf, makerSplit, makerSplitOld, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, windingMeets, CTL_SECTIONS, CTL_FIELDS, PROT_CANON, PROT_SIDE, PROT_SUBS, IO_KINDS, protCanonOf, protCanonAll, ctlOf, groupOf,
     READERS, WEB_READERS, STAMP_ID, stampCheck,
     BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, comprFit, comprVerdictOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
   // to-may-bdk: dòng riêng (không sửa dòng `api`, nhánh khác cũng sửa dòng đó).
