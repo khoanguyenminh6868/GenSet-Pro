@@ -22,8 +22,5 @@ Tệp do `cong-cu/cau-hoi.mjs` gộp từ `cau-hoi/*.md`, đừng sửa tay.
 - goi-y-626251 · C1 | không chặn | Mục "Gần đạt nhất" khi không cấu hình nào chắc đạt | có
 - goi-y-626251 · C2 | không chặn | Trong nhóm "chưa rõ", máy có mã gốc không đạt xuống sau kèm cảnh báo | có
 
-## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (4)
-- nghiem-thu/soat-1684.md
-- nghiem-thu/soat-1690.md
-- trang-thai/agy-nap-con-lai.md
-- trang-thai/soat-1684-1690.md
+## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (0)
+- (không có)

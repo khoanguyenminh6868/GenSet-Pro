@@ -13,18 +13,17 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 ## TRẠNG THÁI HIỆN TẠI (14/12/2026 21:00 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
 
-**Merged 14/12:** #1665 lees 425 tờ, #1679 công suất (a9ad4fde), #1689 bộ nhớ, #1664 deman, #1662 westinpower, #1661 sửa nhỏ, #1663 PDF koten / kente / teksan, #1681 cách soát mới, #1669 / #1682 bộ nhớ. Phiên Khoa tự mở merge #1668, #1670–#1678, #1683.
+**Merged 14/12:** #1684 ComAp tách đời, #1690 ghép đầu phát, #1680 lees a3, #1665 lees 425 tờ, #1679 công suất (a9ad4fde), #1689 bộ nhớ, #1664 deman, #1662 westinpower, #1661 sửa nhỏ, #1663 PDF koten / kente / teksan, #1681 cách soát mới, #1669 / #1682 bộ nhớ. Phiên Khoa tự mở merge #1668, #1670–#1678, #1683.
 
 **PR đang mở**
 | PR | Việc | Phiên | Bước kế |
 |---|---|---|---|
-| #1680 a3 | lees 40 bảng cũ + 3 tổ máy | …QcnB3 | soát ĐẠT ở e52daa57; merge sau #1665 (so patch vì đã gộp a2) |
-| #1688 a4 | lees 7 tổ máy + đọc thêm 2.581 ô | …PECbd (xong) | 61396467, đang soát (soat-1688.md); merge sau #1680 |
-| #1684 | ComAp tách đời | …Qdmx2 | 1d310669, đang soát (soat-1684.md); PR 2 chờ 3 câu |
-| #1685 | luật chia chỗ | …Rrjr3 | XONG, trình Khoa số đo, chưa soát |
-| #1686 | OCR koten 35 dòng | …ScJxJ | chờ test / top 30 → soát; đổi base sang main |
-| #1666 / #1667 | web đợt 6, 28 NCC | …N1FwZ | chờ đo lại trên main mới → soát |
-| #1690 | ghép đầu phát khi AI bỏ trống | …QQitM (xong) | 8f62d5e0, đang soát (soat-1690.md); 4 câu chờ Khoa |
+| #1688 a4 | lees 7 tổ máy + 2.581 ô | …PECbd | base main, đang soát session_011tAj4S6wrfRso8waev7hKs; rồi a5 (14 tờ công suất) |
+| #1685 | luật chia chỗ | …Rrjr3 | Khoa duyệt, đang soát …NQQjL → ĐẠT thì merge |
+| #1686 | OCR koten 35 dòng | …ScJxJ | 552dbb72, chờ tác giả chốt SHA → soát; rồi koten-ocr-2 |
+| #1666 / #1667 | web đợt 6, 28 NCC | …N1FwZ (xong) | Khoa duyệt, đang soát session_011tAj4QnPNnz21x5KKpj6gx |
+| #1692 / #1693 | công suất 10 dòng; sửa nhỏ | …N7C8p | tác giả đang sửa → soát |
+| #1695 | ComAp PR 2 | …P5VDF | gộp main → soát |
 
 **Phiên không PR:** dieu-toc-hai-loai (…PX6bU, điều tra); ds-perkins-fawde (phiên trên máy, Chrome của Khoa).
 
@@ -37,7 +36,8 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 - Kiểm + nạp tờ agy còn lại: phiên trên máy local_d71be0bf-3b27-4e26-bc8c-23ddaf45733c, trang-thai/agy-nap-con-lai.md
 - lees Mitsubishi bù công suất: KHÔNG còn việc (8 / 9 máy đã có số từ tờ chữ #1665), chỉ còn LSSM2500S3 chờ Khoa
 - ComAp PR 2: session_011tAj4P5VDFenu3N1PYkAa1 (trang-thai/comap-pr2.md)
-- Điều tốc áp luật: session_011tAj4QF1zPsH2MLKJdkwNN (trang-thai/dieu-toc-doc-dung.md); G1 / G2 chờ Khoa
+- Điều tốc áp luật (cả G1, G2, Khoa duyệt): session_011tAj4QF1zPsH2MLKJdkwNN (trang-thai/dieu-toc-doc-dung.md)
+- Bộ đọc mới 6 NCC đổi bố cục: session_011tAj4SXvn7UruaCyvVg2cD (web-dot-6-bo-cuc)
 - Ghép đầu phát theo từng dòng + quy đổi kW: …QQitM, PR sau #1690 (ghep-dau-phat-2)
 - koten OCR 2: …ScJxJ, sau #1686 (koten-ocr-2)
 - Nạp 87 tờ Perkins: phiên trên máy local_09edfc80-d7bf-42c9-b66d-789e9f44c327 (trang-thai/perkins-87.md)
