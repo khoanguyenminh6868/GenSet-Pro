@@ -92,7 +92,9 @@ const srcSlim = (s) => (s && typeof s === "object" ? Object.fromEntries(["n", "t
 export function gensetModelOf(x, m, key, via) {
   if (!x || !m || typeof m !== "object" || !m.fields || typeof m.fields !== "object") return null;
   const fields = {};
-  for (const [f, items] of Object.entries(m.fields)) if (Array.isArray(items)) fields[f] = items.map((it) => { const o = slim(it); const s = srcSlim(it?.src); if (o && typeof o === "object" && s) o.src = s; return o; });
+  // cong-suat-ghi-sai (Khoa 14/12/2026): mục công suất sửa theo ngoại lệ `fixpower` giữ dấu `fixed` CHỈ với `khoa` (không số nguồn
+  // `cells`: trang chỉ cần biết là đã sửa, SHOW_SRC).
+  for (const [f, items] of Object.entries(m.fields)) if (Array.isArray(items)) fields[f] = items.map((it) => { const o = slim(it); const s = srcSlim(it?.src); if (o && typeof o === "object" && s) o.src = s; if (o && typeof o === "object" && it?.fixed) o.fixed = { khoa: it.fixed.khoa ?? null }; return o; });
   return { id: x.id, hash: x.hash, key, model: m.model ?? null, fields, via };
 }
 async function gensetOf(req, res, q) {

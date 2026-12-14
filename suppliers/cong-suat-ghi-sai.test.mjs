@@ -10,6 +10,7 @@ import { fileURLToPath } from "node:url";
 import { standardOf } from "./spec-standard.mjs";
 import { flagRows } from "./row-flags.mjs";
 import "../web/to-may.js";
+import { gensetModelOf } from "../web/api/specstd.js";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const C = globalThis.GenbidCatalog, TM = globalThis.GenbidToMay;
@@ -108,7 +109,11 @@ test("bản chuẩn + tab Tổ máy: số đã sửa, mang dấu, raw là ô ngu
   assert.equal(r8.powerFixed, true);
   assert.match(TM.listHtml([r8], {}), /công suất đã sửa/);
   assert.equal(rows.find((r) => r.sid === "elitech-power" && r.model === "EPS625SDA-3").powerFixed, undefined);
-  const html = TM.detailHtml(r8, model("elitech-power", "EPS8SDA-3"), {});
+  // API (gensetModelOf) giữ dấu `fixed` chỉ với `khoa`, không số nguồn.
+  const api = gensetModelOf({ id: "genset:elitech-power", hash: "h" }, model("elitech-power", "EPS8SDA-3"), "EPS8SDA3", "model");
+  assert.deepEqual(api.fields.power[0].fixed, { khoa: "Khoa 14/12/2026 (cong-suat-ghi-sai)" });
+  assert.equal(api.fields.power[0].raw, undefined);
+  const html = TM.detailHtml(r8, api, {});
   assert.match(html, /đã sửa theo ngoại lệ, Khoa duyệt 14\/12\/2026/);
   assert.doesNotMatch(html.replace(/<code>[\s\S]*?<\/code>/g, ""), /20 kVA/, "không in số cũ của nguồn");
 });
