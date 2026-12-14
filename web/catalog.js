@@ -9400,7 +9400,13 @@
     // 24/11/2026 để trống cả công suất, mục này chạy SAU nó; ô trống → `from: null`, chỉ điền khi ô còn trống).
     ...[[2548, "DPK-DW-55", "| Prime output | 30kW/38kVA | Standby output | 33kW/41kVA", [30, 38, 33, 41], [40, 50, 44, 55]],
       [2632, "DPK-DB-35", "| Prime output | 18kW/23kVA | Standby output | 20kW/25kVA", [18, 23, 20, 25], [26, 32, 28, 35]],
-      [2013, "DPK-DYM-44", "| Prime output | 32kW/40kVA | Standby output | 35kW/344kVA", [null, null, null, null], [32, 40, 35, 44]]].map(([n, genset, line, from, to]) => {
+      [2013, "DPK-DYM-44", "| Prime output | 32kW/40kVA | Standby output | 35kW/344kVA", [null, null, null, null], [32, 40, 35, 44]],
+      // Khoa duyệt thêm 14/12/2026 (điều phối, nghiem-thu/soat-1679.md mục 5): bảng chép số của máy nhỏ hơn, phần đầu trùng tên máy (ESP kVA).
+      [2253, "DPK-DM-550", "| Prime output | 362kW/450kVA | Standby output | 396kW/495kVA", [362, 450, 396, 495], [400, 500, 440, 550]],
+      [2518, "DPK-DP-275", "| Prime output | 180kW/225kVA | Standby output | 200kW/250kVA", [180, 225, 200, 250], [200, 250, 220, 275]],
+      [2611, "DPK-DP-88", "| Prime output | 52kW/65kVA | Standby output | 57kW/72kVA", [52, 65, 57, 72], [64, 80, 70, 88]],
+      [2612, "DPK-DP-88", "| Prime output | 52kW/65kVA | Standby output | 57kW/72kVA", [52, 65, 57, 72], [64, 80, 70, 88]],
+      [2614, "DPK-DP-66", "| Prime output | 36kW/45kVA | Standby output | 40kW/50kVA", [36, 45, 40, 50], [48, 60, 53, 66]]].map(([n, genset, line, from, to]) => {
       const src = `suppliers/sources/depco-power/${n}.md phần đầu trang "PRP (kW): ${to[0]}", "PRP (kVA): ${to[1]}", "ESP (kW): ${to[2]}", "ESP (kVA): ${to[3]}"`;
       const why = "phần đầu chính trang (Item NO. " + genset + ") ghi số khác bảng; lấy phần đầu";
       return { supplierId: "depco-power", n, genset, line, act: "fixpower", khoa: "Khoa 14/12/2026 (cong-suat-5-dong)",

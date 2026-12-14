@@ -18,8 +18,11 @@ const src = (id, n) => fs.readFileSync(path.join(ROOT, "sources", id, `${n}.md`)
 const recs = (s, n) => C.fromSupplier(s).filter((r) => r.n === n);
 const edit = (s, n, from, to) => { for (const t of s.specTables) if (t.n === n) t.rows = t.rows.map((x) => (x === from ? to : x)); return s; };
 
-test("depco n2548 / n2632 / n2013: công suất theo phần đầu chính trang (cả bản ghi đầu phát cùng dòng)", () => {
-  const want = { 2548: ["DPK-DW-55", [40, 50, 44, 55], 2], 2632: ["DPK-DB-35", [26, 32, 28, 35], 2], 2013: ["DPK-DYM-44", [32, 40, 35, 44], 1] };
+test("depco n2548 / n2632 / n2013 / n2253 / n2518 / n2611 / n2612 / n2614: công suất theo phần đầu chính trang (cả bản ghi đầu phát cùng dòng)", () => {
+  const want = { 2548: ["DPK-DW-55", [40, 50, 44, 55], 2], 2632: ["DPK-DB-35", [26, 32, 28, 35], 2], 2013: ["DPK-DYM-44", [32, 40, 35, 44], 1],
+    // Khoa duyệt thêm 14/12/2026 (soat-1679 mục 5): bảng chép số máy nhỏ hơn
+    2253: ["DPK-DM-550", [400, 500, 440, 550], 1], 2518: ["DPK-DP-275", [200, 250, 220, 275], 1], 2611: ["DPK-DP-88", [64, 80, 70, 88], 2],
+    2612: ["DPK-DP-88", [64, 80, 70, 88], 2], 2614: ["DPK-DP-66", [48, 60, 53, 66], 2] };
   const s = sup("depco-power");
   for (const [n, [genset, [pk, pa, sk, sa], kinds]] of Object.entries(want)) {
     const rs = recs(s, +n).filter((r) => r.genset === genset);
