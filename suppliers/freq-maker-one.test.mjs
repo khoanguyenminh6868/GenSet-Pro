@@ -34,9 +34,13 @@ test("danh sách khớp tờ nguồn: số nguồn có trong hồ sơ perkins v�
     const rpm = one.hz === 50 ? "1500" : "1800", other = one.hz === 50 ? "1800" : "1500";
     const tables = cn.specTables.filter((t) => t.n === one.n);
     assert.ok(tables.length, `${key}: nguồn ${one.n}`);
-    const rows = tables.flatMap((t) => t.rows).filter((r) => r.split("|")[1].replace(/[^A-Za-z0-9]/g, "").toUpperCase() === key);
+    // Bảng "Datasheet: <mã> — Perkins" mở bằng dòng tên mã trơn (không có "|"): không phải dòng bảng.
+    const rows = tables.flatMap((t) => t.rows).filter((r) => r.startsWith("|")).filter((r) => r.split("|")[1].replace(/[^A-Za-z0-9]/g, "").toUpperCase() === key);
     const cells = (r) => r.split("|").map((c) => c.trim());
     assert.ok(rows.some((r) => cells(r).includes(rpm)), `${key}: có dòng ${rpm} v/p`);
     assert.ok(!rows.some((r) => cells(r).includes(other)), `${key}: không có dòng ${other} v/p`);
+    // Bảng riêng của mã (tờ perkins.com) ghi tốc độ trong nhãn "…, 1500 rpm": xét mọi tờ của mã, không chỉ tờ của danh sách.
+    const own = cn.specTables.filter((t) => t.title.replace(/^Datasheet: | — Perkins$/g, "").replace(/[^A-Za-z0-9]/g, "").toUpperCase() === key);
+    assert.ok(!own.flatMap((t) => t.rows).some((r) => r.includes(`${other} rpm`)), `${key}: bảng riêng không có ${other} rpm`);
   }
 });
