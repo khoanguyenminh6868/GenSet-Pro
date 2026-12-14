@@ -1,7 +1,8 @@
 # Bộ lọc động cơ (loc-dong-co) — báo cáo nghiệm thu
 
 **Kết luận:** xong. Tab Động cơ của Danh mục có 7 ô lọc mới (tỉ số nén từ – đến + "chưa ghi", xi lanh + bố trí, khí thải, tốc độ quay, điều tốc, làm mát, khởi động), kết hợp VÀ với các ô cũ, lưới như tab Tổ máy, "Xoá lọc", số bộ lọc đúng.
-**PR nháp:** #1668 `feat/loc-dong-co` (commit 174cbabc). Không merge. `catalog.js` không đổi.
+**PR nháp:** #1668 `feat/loc-dong-co`, SHA cuối **08da8858** (lượt 2 sau soát ảnh). Không merge. `catalog.js` không đổi.
+**Luật khớp (lượt 2, điều phối 14/12/2026):** xi lanh, bố trí, tỉ số nén lọc theo GIÁ TRỊ CHÍNH = giá trị danh sách / chi tiết in đậm (bằng số nguồn thì cả hai; số model cạnh lựa chọn đếm theo giá trị chính); tốc độ, khí thải, điều tốc, làm mát, khởi động khớp bất kỳ giá trị. Lọc 6 xi lanh không còn ra 4BTA3.9-G2 (in đậm 4 / 40 NCC, một nguồn ghi 6); lọc 4 ra. **220 model đổi kết quả** do luật mới: xi lanh 84, bố trí 59, tỉ số nén 110.
 **Nguồn giá trị** = thứ chi tiết động cơ hiện: bản chuẩn có (catGroups) thì xi lanh / tỉ số nén / tốc độ theo bản chuẩn, không thì chữ danh mục. Số + thang khí thải đọc bằng `spec-norm.js` (không chép luật); điều tốc / làm mát / khởi động theo chữ nguồn, chữ không xếp được → "Khác".
 **Cách làm không tải thêm nhiều byte:** khoá lọc dựng sẵn trong `catalog-worker.js` cùng danh mục (`e.lk`, băm loc-dong-co.js + spec-norm.js); trang dùng khi băm khớp, lệch / không có worker thì tự tính (test: kết quả y hệt).
 
@@ -12,9 +13,9 @@
 - Lọc một ô (CPU ÷4, trung vị, đồng bộ): ô cũ 29 / 36 / 56 ms (main 30 / 33 / 49); ô mới 35–44 ms.
 - Byte: loc-dong-co.js 13,3 KB (4,9 KB gzip) mỗi trang; worker nạp spec-norm.js 65 KB (23 KB gzip, trang vốn tải tệp này khi kiểm dấu bản chuẩn); danh mục lưu IndexedDB +234 KB / 192 MB (+0,12 %). keysOf 6.934 model: 89 ms (Node).
 - Đổi `catalog-worker.js` → khoá danh mục đổi → mọi máy dựng lại danh mục MỘT lần sau deploy (như mọi lần sửa worker).
-- Test: node `web/test/loc-dong-co.test.mjs` 8 ca; Playwright `loc-dong-co.spec.mjs` 6 ca (mọi giá trị từng ô ↔ tính lại, khoảng + chưa ghi, kết hợp, Xoá lọc, đổi tab / quay lại, worker ↔ trang tự tính, không worker, điện thoại 375). Playwright toàn bộ cục bộ 415 xanh; 7 đỏ ở file-transfer / lam-ro / web3 (tải tệp / PDF): 5 ca đỏ y hệt trên origin/main trong container, 2 ca chập chờn (chạy riêng xanh).
+- Test: node `web/test/loc-dong-co.test.mjs` 9 ca; Playwright `loc-dong-co.spec.mjs` 6 ca (ca 4BTA3.9-G2: lọc 6 / chữ V / tỉ số nén 16–16,9 không ra, lọc 4 / thẳng hàng / 17–17,5 ra; mọi giá trị từng ô ↔ tính lại, khoảng + chưa ghi, kết hợp, Xoá lọc, đổi tab / quay lại, worker ↔ trang tự tính, không worker, điện thoại 375). Playwright toàn bộ cục bộ 415 xanh; 7 đỏ ở file-transfer / lam-ro / web3 (tải tệp / PDF): 5 ca đỏ y hệt trên origin/main trong container, 2 ca chập chờn (chạy riêng xanh).
 
-**Câu cần Khoa quyết (đã làm theo đề xuất, đổi được):**
+**Ba câu dưới: điều phối chốt giữ như đề xuất (14/12/2026).**
 1. Ô khởi động chỉ ghi điện áp ("24V", "DC24V", "24 V": 165 lượt model) → "Điện 24 V". Đề xuất: giữ (hệ khởi động có điện áp là khởi động điện).
 2. Điều tốc "Electrical" / "Electric" (634 lượt model) gộp với "Electronic" vào "Điện tử". Đề xuất: giữ (cùng nghĩa, không phải ECU).
 3. Bộ đọc khí thải của spec-norm (dùng lại, không sửa): "TIER IV FINAL" (5) ra EPA Tier 4 (mất Final), "U.S. EPA T4i" ra EPA Tier 4, "国二 T2" ra China 2 (T2 theo thang của cùng ô). Đề xuất: việc riêng sửa spec-norm (đổi bản chuẩn, phải đăng lại) — chưa làm.
@@ -87,10 +88,16 @@ Ghi chú: "Gas/Electric start" (1) → chỉ Điện (chữ "Gas" không xếp �
 | Ô nhiều mức (mỗi mức một nhóm) | 11 | 91 | Non-emission/EPA Tier II (22); TIER 2/ CHINA STAGE3 (20); TIER 3/ STAGE 3A/ CHINA STAGE3 (20) |
 | Khác | 1 | 1 | CHINA STAGE (không mức) |
 
-## 2. Số model mỗi giá trị trên ô (toàn danh mục, có bản chuẩn)
+## 2. Số model mỗi giá trị trên ô (toàn danh mục, có bản chuẩn; luật giá trị chính cho xi lanh / bố trí / tỉ số nén)
 
-- Xi lanh: 1 (11), 2 (18), 3 (128), 4 (835), 5 (12), 6 (1.448), 8 (142), 10 (40), 12 (582), 16 (284), 18 (16), 20 (88); chưa ghi 3.437.
-- Bố trí: thẳng hàng 1.204, chữ V 536; chưa ghi 5.260 (bố trí là trường riêng của bản chuẩn, không ghép với số).
+- Xi lanh: 1 (11), 2 (18), 3 (127), 4 (821), 5 (12), 6 (1.427), 8 (136), 10 (34), 12 (552), 16 (274), 18 (16), 20 (87); chưa ghi 3.437. (Lượt 1, khớp bất kỳ: 4 = 835, 6 = 1.448, 12 = 582, 16 = 284.)
+- Bố trí: thẳng hàng 1.154, chữ V 527; chưa ghi 5.260 (bố trí là trường riêng của bản chuẩn, không ghép với số; giá trị chính = bố trí nhiều NCC nhất).
+
+### 2b. Model đổi kết quả do luật giá trị chính (so lượt 1: khớp bất kỳ giá trị)
+- Tổng 220 model (ít nhất một trong ba ô).
+- Xi lanh 84 model; giá trị không còn khớp: 3 (1), 4 (14), 6 (21), 8 (6), 10 (6), 12 (30), 16 (10), 20 (1). Ví dụ: 4BTA39G2 [4, 6] → [4]; KTA50G3 [16, 12, 10] → [16]; KTA38G2 [12, 6] → [12]; 401661TRG3 [16, 12] → [16].
+- Bố trí 59 model: thẳng hàng mất 50, chữ V mất 9. Ví dụ KTA50G3 / KTA38G2 [V, thẳng hàng] → [V].
+- Tỉ số nén 110 model (số nguồn ghi ít hơn giá trị chính không còn vào khoảng). Ví dụ: 4BTA39G2 [17,3; 16,5; 17,5; 18] → [17,3]; 6LTAA89G2 [16,6; 16; 16,5; 17; 18] → [16,6]; 401246TWG2A [13,1; 13; 13,6; 12,8] → [13,1; 13] (13 / 13,1 chỉ khác độ làm tròn: cùng giá trị).
 - Tốc độ: 1500 (1.574), 1800 (833), 3000 (73), 3600 (60), 1000 (17), 1200 (10), 1450 (2), 2000 (5), 2200 (34), 2350 (1); chưa ghi 4.805.
 - Khí thải: China 2 (404), Tier 3 không rõ thang (279), Tier 2 không rõ thang (239), China 3 (174), Stage V không rõ thang (106), Miễn (84), Stage IIIA không rõ thang (83), EPA Tier 2 (53), Stage II không rõ thang (48), EPA Tier 4 Final (44), EU Stage II (30), EPA Tier 3 (26), EU Stage V (17), IMO II (14), China 4 (11), EPA Tier 4 (7), EU Stage III (6), Tier 4 không rõ thang (4), Tier 1 / Stage III không rõ thang (2 / 2), Euro III (1), Khác (1); chưa ghi 5.780.
 - Điều tốc: Điện tử 1.212, ECU 549, Cơ khí 377, Khác 12; chưa ghi 5.212.
@@ -105,5 +112,5 @@ Ghi chú: "Gas/Electric start" (1) → chỉ Điện (chữ "Gas" không xếp �
 - Bẫy mới ghi vào `web/CLAUDE.md` (mục "Bảy ô lọc tab Động cơ").
 
 ## 4. Ảnh (dữ liệu thật, bản chuẩn dựng tại chỗ)
-- `loc-dong-co/may-tinh-1-mo.png` mở tab; `may-tinh-2-loc.png` tỉ số nén 16–18 + 6 xi lanh + 1500 + điện tử (245 model); `may-tinh-3-khi-thai.png` thêm EPA Tier 3 (2 model).
+- `loc-dong-co/may-tinh-1-mo.png` mở tab; `may-tinh-2-loc.png` (lượt 2) 6 xi lanh + tỉ số nén 16–18: 448 model, 60 dòng đầu đều in đậm "Số xi lanh: 6"; `may-tinh-3-khi-thai.png` (lượt 2) thêm EPA Tier 3.
 - `loc-dong-co/dien-thoai-1-gap.png` (375 px, gập sẵn), `dien-thoai-2-mo.png` (mở, hai ô đang lọc, "2 bộ lọc · 174 model"), `dien-thoai-3-o-loc.png`.
