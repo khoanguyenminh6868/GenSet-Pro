@@ -38,8 +38,9 @@ const STD = { engine: [
 const ready = (page) => expect(page.locator("#catBody [data-catitem]").first()).toBeVisible({ timeout: 60000 });
 const cell = (page, key) => page.locator(`#catBody tr[data-catitem="${key}"] td[data-l="Thông số"]`);
 const calls = (page) => page.evaluate(() => window.__gb.specstd || []);
-// Số lượt tải nhóm của phần động cơ: 5 nhóm cũ + 7 trường Khoa duyệt 12/12/2026 (them-truong-chuan, FIG_GROUPS của web/spec-std.js).
-const N_ENG = 12;
+// Số lượt tải nhóm của phần động cơ: 5 nhóm cũ + 7 trường Khoa duyệt 12/12/2026 (them-truong-chuan, FIG_GROUPS của web/spec-std.js)
+// + lượt `power_hp` của nhóm công suất (`more`, dong-co-chuan-hoa-43).
+const N_ENG = 13;
 
 test.describe("có bản chuẩn", () => {
   test.use({ patch: { specstd: STD } });
@@ -55,6 +56,8 @@ test.describe("có bản chuẩn", () => {
     // Mỗi nhóm một lượt tải, chỉ trường của nhóm, chỉ doc có trường đó.
     // Chỉ nhóm gộp giá trị (tỉ số nén, dung tích) xin danh sách NCC (`sup`).
     expect(await calls(page)).toEqual([{ part: "engine", fields: ["cylinders", "cyl_layout"], has: "cylinders" }, { part: "engine", fields: ["compression"], has: "compression", sup: true }, { part: "engine", fields: ["displacement"], has: "displacement", sup: true }, { part: "engine", fields: ["speed"], has: "speed", sup: true }, { part: "engine", fields: ["power_kwm", "power_hp"], has: "power_kwm", sup: true },
+      // dong-co-chuan-hoa-43: thêm một lượt `power_hp` cho model chỉ có HP.
+      { part: "engine", fields: ["power_hp"], has: "power_hp", sup: true },
       // Trường Khoa duyệt 12/12/2026 (them-truong-chuan): mỗi trường một lượt, không `sup`.
       ...["exhaust_temp", "exhaust_flow", "exhaust_back_pressure", "intake_air_flow", "cooling_air_flow", "starter_power", "charging_current"].map((f) => ({ part: "engine", fields: [f], has: f }))]);
     await expect(cell(page, "4BT39G2")).toContainText("Tốc độ quay: 1500 rpm (+1)");

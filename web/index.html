@@ -4395,7 +4395,9 @@ function specStdOf(part) {
     const stamp = async (fn) => { try { return await fn(); } catch (e) { specStdErr[part] = e && e.timeout ? "timeout" : "stamp"; throw e; } };
     const meta = window.genbidSpecStdMeta ? await stamp(() => window.genbidSpecStdMeta(false)) : null;
     const readers = window.genbidReaderHashes ? await stamp(() => window.genbidReaderHashes(S.WEB_READERS)) : null;
-    const lists = await Promise.all(groups.map((g) => window.genbidSpecStd(part, g.fields, g.has, !!g.ids)));
+    // `more` của nhóm (công suất: thêm lượt `power_hp` cho model chỉ có HP, dong-co-chuan-hoa-43): mỗi mục một lượt tải nữa, gộp theo model.
+    const loads = groups.flatMap((g) => [{ fields: g.fields, has: g.has, ids: g.ids }, ...(g.more || []).map((x) => ({ ...x, ids: g.ids }))]);
+    const lists = await Promise.all(loads.map((g) => window.genbidSpecStd(part, g.fields, g.has, !!g.ids)));
     fetched = true;
     const head = meta ? await stamp(() => window.genbidSpecStdMeta(true)) : null;
     const m = new Map();

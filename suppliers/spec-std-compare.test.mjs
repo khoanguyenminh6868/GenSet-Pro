@@ -244,14 +244,19 @@ test("speedOf: số 300–6000, mục thiếu đơn vị vẫn tính, gộp theo
   assert.equal(S.speedOf(sp(["3000,3600", ["e"]])), null, "chỉ có chữ hai tốc độ: model giữ đường cũ");
   // Ca trộn (soát #1304): có số đơn VÀ ô hai tốc độ (chuỗi hoặc mảng) → null cho cả model, không hiện số đơn một mình.
   assert.equal(S.speedOf(sp([3000, ["a"]], ["3000 3600", ["b"]])), null, "186FA: 3000 + chuỗi");
-  assert.equal(S.speedOf(sp([1500, ["a"]], [[1500, 1800], ["b"]])), null, "mảng hai tốc độ");
+  // dong-co-chuan-hoa-43 (Khoa 14/12/2026): mảng hai tốc độ là MỘT giá trị "1500 / 1800 rpm" (không vào top), số đơn vẫn hiện.
+  // Chuỗi không đọc được mà không có chữ nguồn (`raw`) vẫn null (dòng trên / dưới); có `raw` thì hiện nguyên văn (test riêng).
+  const two = S.groupOf("speed", sp([1500, ["a"]], [[1500, 1800], ["b"]]));
+  assert.deepEqual(two.values.map((v) => [v.label, v.suppliers, v.nums || null]), [["1500 rpm", 1, null], ["1500 / 1800 rpm", 1, [1500, 1800]]], "mảng hai tốc độ");
+  assert.deepEqual(two.top, [1500]);
+  assert.equal(S.groupOf("speed", sp(["3000-3600", ["b"]])).text, "3000–3600 rpm", "khoảng của bản chuẩn: chỉ có giá trị này thì chữ tóm tắt là nó");
   assert.equal(S.speedOf(sp([1500, ["a"]], ["1500/1800rpm", ["b"]])), null, "S16R-PTA2-C");
   assert.equal(S.groupOf("speed", sp([3000, ["a"]], ["3000~3600", ["b"]])), null);
   const tie = S.groupOf("speed", sp([1500, ["a"]], [1800, ["b"]]));
   assert.equal(tie.text, "1500 rpm / 1800 rpm", "bằng phiếu giữ cả hai");
   assert.deepEqual(tie.values.map((v) => v.label), ["1500 rpm", "1800 rpm"]);
   assert.deepEqual(S.GROUPS.speed, { part: "engine", fields: ["speed"], has: "speed", catKey: "speed", ids: true });
-  assert.deepEqual(S.GROUPS.power, { part: "engine", fields: ["power_kwm", "power_hp"], has: "power_kwm", catKey: "engPower", ids: true });
+  assert.deepEqual(S.GROUPS.power, { part: "engine", fields: ["power_kwm", "power_hp"], has: "power_kwm", more: [{ fields: ["power_hp"], has: "power_hp" }], catKey: "engPower", ids: true });
 });
 
 test("oldSpeedNum: một số → số; ô hai tốc độ / khoảng → MẢNG mọi số 300–6000; không có số → null", () => {
@@ -304,7 +309,8 @@ test("powerOf: mỗi số một giá trị kèm điều kiện; HP giữ số ng
   assert.deepEqual(v396.conds.map((x) => [x.label, x.suppliers]), [["1500 rpm", 1], ["liên tục (prime), 1500 rpm", 1]], "giá trị có điều kiện tốc độ hiện kèm tốc độ");
   assert.deepEqual(c.top, []);
   assert.equal(S.groupOf("power", f).values.length, 8, "groupOf nối nhóm");
-  assert.equal(S.powerOf({ power_hp: [pit({ rating: null, rpm: null, hp: 20 }, ["a"])] }), null, "chỉ có power_hp: không có `has` → đường cũ");
+  // dong-co-chuan-hoa-43: chỉ có power_hp (winco "Horsepower", yangdong "Rated power (HP)") → hiện HP đúng số nguồn ghi.
+  assert.deepEqual(S.powerOf({ power_hp: [pit({ rating: null, rpm: null, hp: 20 }, ["a"])] }).values.map((v) => v.label), ["20 HP"], "chỉ có power_hp");
 });
 
 test("powerOf: ô cặp kW / tốc độ — mục `options` cả ô bỏ trùng, mục kW mang cond.hp không làm HP hiện hai lần (#1307)", () => {

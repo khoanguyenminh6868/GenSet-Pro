@@ -14,8 +14,9 @@ const STD = { engine: [
 const ready = (page) => expect(page.locator("#catBody [data-catitem]").first()).toBeVisible({ timeout: 60000 });
 const cell = (page, key) => page.locator(`#catBody tr[data-catitem="${key}"] td[data-l="Thông số"]`);
 const calls = (page) => page.evaluate(() => window.__gb.specstd || []);
-// Số lượt tải nhóm của phần động cơ: 5 nhóm cũ + 7 trường Khoa duyệt 12/12/2026 (them-truong-chuan, FIG_GROUPS của web/spec-std.js).
-const N_ENG = 12;
+// Số lượt tải nhóm của phần động cơ: 5 nhóm cũ + 7 trường Khoa duyệt 12/12/2026 (them-truong-chuan, FIG_GROUPS của web/spec-std.js)
+// + lượt `power_hp` của nhóm công suất (`more`, dong-co-chuan-hoa-43).
+const N_ENG = 13;
 const OLD_NOTE = "màn hiện số từ bảng của nhà cung cấp";
 const LOAD_NOTE = "Không tải được bản chuẩn từ máy chủ";
 const STAMP_NOTE = "Không đọc được dấu phiên bản của bản chuẩn";
