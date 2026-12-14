@@ -1,1 +1,0 @@
-- [h] C5 | không chặn | Deutz F3L912 / F4L912 / F6L912: tờ chính hãng Deutz ghi 102×132 mm, 3,2 / 4,3 / 6,5 L; NCC ghi 100×120 mm, 2,828 / 4,086 / 5,655 L | theo tờ hãng ở bước chấm, số NCC giữ nguyên

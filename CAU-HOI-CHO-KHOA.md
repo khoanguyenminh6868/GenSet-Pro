@@ -17,10 +17,9 @@ Tệp do `cong-cu/cau-hoi.mjs` gộp từ `cau-hoi/*.md`, đừng sửa tay.
 - cau-cu-1312 · C16 | không chặn | to-may-tai-san.md câu 2–3: "DSE7320 / EMCP4.4"; RUIFEN6120 / FG100 | xem báo cáo
 - cau-cu-1312 · C17 | không chặn | web-dot-5-tiep.md, cao-lai-15-ncc-2.md (2), keypower-voltgent.md (2) | xem báo cáo
 
-## Đã hỏi, chờ Khoa đáp (3)
-- agy-nap-con-lai · C5 | không chặn | Deutz F3L912 / F4L912 / F6L912: tờ chính hãng Deutz ghi 102×132 mm, 3,2 / 4,3 / 6,5 L; NCC ghi 100×120 mm, 2,828 / 4,086 / 5,655 L | theo tờ hãng ở bước chấm, số NCC giữ nguyên
+## Đã hỏi, chờ Khoa đáp (2)
 - goi-y-626251 · C1 | không chặn | Mục "Gần đạt nhất" khi không cấu hình nào chắc đạt | có
 - goi-y-626251 · C2 | không chặn | Trong nhóm "chưa rõ", máy có mã gốc không đạt xuống sau kèm cảnh báo | có
 
-## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (0)
-- (không có)
+## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (1)
+- trang-thai/lees-ban-trung.md
