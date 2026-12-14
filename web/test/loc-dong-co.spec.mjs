@@ -1,12 +1,12 @@
-// Bảy ô lọc tab Động cơ (loc-dong-co, Khoa 14/12/2026; web/loc-dong-co.js): tỉ số nén từ – đến, xi lanh + bố trí, khí thải theo
-// thang nguồn ghi, điều tốc, làm mát, khởi động, tốc độ quay. Giá trị = thứ chi tiết động cơ hiện (bản chuẩn có thì theo bản chuẩn).
+// Các ô lọc tab Động cơ (loc-dong-co, Khoa 14/12/2026; web/loc-dong-co.js): tỉ số nén từ – đến, xi lanh + bố trí, khí thải theo
+// thang nguồn ghi, điều tốc, làm mát, khởi động, tốc độ quay, nạp khí. Giá trị = thứ chi tiết động cơ hiện (bản chuẩn có thì theo bản chuẩn).
 // Đối chiếu: với MỌI giá trị của mọi ô, danh sách lọc = danh sách tính lại trong ca từ chữ nguồn (e.specs) bằng bộ đọc viết riêng ở
 // đây (`expectOf`, không gọi GenbidLocDongCo), số bản chuẩn đọc thẳng từ doc giả.
 import { test, expect, openFilter } from "./fixtures.mjs";
 
 const ready = (page) => expect(page.locator("#catBody [data-catitem]").first()).toBeVisible({ timeout: 60000 });
 const count = async (page) => Number((await page.locator("#catCount").textContent()).match(/\d+/)[0]);
-const SELS = { catCyl: "cyl", catLay: "lay", catEmis: "emis", catSpeed: "speed", catGov: "gov", catCool: "cool", catStart: "start" };
+const SELS = { catCyl: "cyl", catLay: "lay", catEmis: "emis", catSpeed: "speed", catGov: "gov", catCool: "cool", catStart: "start", catAsp: "asp" };
 // Danh sách khoá model đang hiện: bấm "Xem thêm" tới hết rồi đọc các dòng bảng.
 async function shownKeys(page) {
   while (await page.locator("#catMore").count()) await page.locator("#catMore").click();
@@ -38,6 +38,12 @@ async function expectOf(page, std = STD) {
     const cool = (t) => { t = nf(t).replace(/\b(?:air|water|oil)[\s-]*(?:to|[-/])[\s-]*(?:air|water)[\s-]*(?:charge[\s-]*)?(?:inter|after)[\s-]*cool\w*/gi, " "); if (/air\s*[-/]\s*water|water\s*[-/]\s*air|\bto\s+air\b|\bair\s+to\b/i.test(t)) return ["khac"]; const o = []; if (/water|liquid|radiator|wasser|水冷|循环水|冷却水/i.test(t)) o.push("water"); if (/air[\s-]*cool|风冷|luftgek/i.test(t)) o.push("air"); return o.length ? o : ["khac"]; };
     const start = (t) => { t = nf(t); const o = [], a = /(?<![\d.])12\s*(v\b|vdc\b|volts?\b|\/\s*24\s*v)|dc\s*12\s*v/i.test(t), b = /(?<![\d.])24\s*(v\b|vdc\b|volts?\b)|dc\s*24\s*v|12\s*v?\s*\/\s*24\s*v/i.test(t);
       if (a) o.push("e12"); if (b) o.push("e24"); if (!a && !b && /electr|电|battery|starter|\bmotor\b|key\s*start/i.test(t.replace(/\b(?:air|pneumatic)[\s-]*(?:start(?:er|ing)?(?:[\s-]*motor)?|motor(?:[\s-]*start(?:er|ing)?)?)\b/gi, " "))) o.push("e"); if (/air[\s-]*(?:start|motor)|pneumatic|气动|压缩空气/i.test(t)) o.push("air"); if (/recoil|manual|hand\s*start|手/i.test(t)) o.push("recoil"); return o.length ? o : ["khac"]; };
+    // Nạp khí (Khoa 14/12/2026): tăng áp / tăng áp + làm mát khí nạp / tự nhiên; nêu cả hai, chỉ ghi làm mát khí nạp, ô cắt cụt = khac.
+    const asp = (t) => { const r0 = nf(t), r = r0.replace(/\b(no|non)[\s-]*(inter|after)[\s-]*cool\w*/gi, " ").trim(), neg = r !== r0.trim();
+      const code = /\b(LTA|TTA|TAA|TA|T\s*C\s*A)\b/.test(r), tb = code || /turbo|增压|super[\s-]*charg/i.test(r), na = /natur(?!al[\s-]*cool)|自然|\bNA\b|non[\s-]*turbo/i.test(r);
+      if (tb === na) return ["khac"]; if (na) return ["natural"];
+      if (code || /(inter|after|iner)[\s-]*coo|charg\w*[\s-]*air[\s-]*cool|charge[\s-]*cool|chargecool|air[\s-]*(to|-|\/)[\s-]*(air|water)|water[\s-]*(-|\/)[\s-]*air|\bA2[AW]\b|\bCAC\b|low[\s-]*temperat|中冷|后冷/i.test(r)) return ["turbo_aftercooled"];
+      return !neg && /(\band|&|﹠|\bwith|,|，|、|\bair|\bcharge|\blow|\bto|-)\s*$/i.test(r) ? ["khac"] : ["turbo"]; };
     const nums = (t, lo, hi) => [...nf(t).replace(/\d+\s*hz/gi, " ").matchAll(/\d+(?:\.\d+)?/g)].map((m) => Number(m[0])).filter((n) => n >= lo && n <= hi);
     const out = {};
     const C = window.GenbidCatalog, S = window.GenbidSpecStd, docs = new Map((std?.engine || []).map((d) => [d.key, d.fields]));
@@ -56,6 +62,14 @@ async function expectOf(page, std = STD) {
           if (r?.cond?.exempt) { add("emis", "exempt"); any = true; }
           for (const x of r?.enum || []) { add("emis", `${x.scale || (/tier|^t\s*\d/i.test(x.text) ? "?tier" : /stage/i.test(x.text) ? "?stage" : "?")}|${x.level}`); any = true; }
           if (!any) add("emis", "khac"); }
+      }
+      // Nạp khí: NCC khác nhau mỗi nhóm đã xếp, nhóm nhiều NCC nhất (bằng thì cả); khac chỉ khi không ô nào đọc được.
+      const ga = (e.specs || []).find((g) => g.key === "asp");
+      if (ga) {
+        const by = {};
+        for (const v of ga.values) for (const x of asp(String(v.value))) { (by[x] ||= new Set()); v.suppliers.forEach((y) => by[x].add(y)); }
+        const ks = Object.keys(by).filter((x) => x !== "khac" || Object.keys(by).length === 1), best = Math.max(...ks.map((x) => by[x].size));
+        for (const x of ks) if (by[x].size === best) add("asp", x);
       }
       // Bố trí: riêng khỏi số xi lanh, trên MỌI giá trị: bố trí nhiều NCC nhất (NCC khác nhau đếm một lần), bằng thì cả hai.
       const gc = (e.specs || []).find((g) => g.key === "cyl");
@@ -245,7 +259,7 @@ test("máy tính 1280: bộ lọc tab Động cơ gọn trong 3 dòng, đủ m�
   await page.selectOption("#catCool", "water"); // hiện nút Xoá lọc
   await expect(page.locator("#catClear")).toBeVisible();
   const boxes = await page.locator("#catBody .lkfilt > *").evaluateAll((xs) => xs.filter((x) => x.offsetParent).map((x) => { const r = x.getBoundingClientRect(); return { mid: Math.round(r.top + r.height / 2), left: r.left, right: r.right }; }));
-  expect(boxes.length).toBe(17); // ô tìm, hãng, thương hiệu, nơi SX, tổ máy cần, tần số, thông số, sắp xếp, tỉ số nén, 7 ô mới, dòng đếm
+  expect(boxes.length).toBe(18); // ô tìm, hãng, thương hiệu, nơi SX, tổ máy cần, tần số, thông số, sắp xếp, tỉ số nén, 8 ô mới, dòng đếm
   // lưới align-items:center: dòng "N model / Xoá lọc" thấp hơn ô lọc nên mép trên lệch, so tâm dọc của ô.
   const mids = boxes.map((b) => b.mid).sort((a, b) => a - b);
   expect(mids.filter((m, i) => i === 0 || m - mids[i - 1] > 4).length).toBe(3);
