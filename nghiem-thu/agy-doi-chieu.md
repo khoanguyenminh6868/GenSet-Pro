@@ -1,7 +1,7 @@
 # Đối chiếu 528 model / 210 tài liệu agy tìm được (14/12/2026)
 
 **Kết luận: thiếu thật 144 / 528 model, trong đó 125 làm được ngay, 19 chờ anh trả lời.** Thêm 94 model có trong brochure nhiều model, cần viết bộ đọc.
-So với `main` 14/12 và PR #1665, #1666, #1667, #1680, #1686, #1688. Chưa nạp gì.
+So với `main` 14/12 và PR #1665, #1666, #1667, #1680, #1686, #1688. Phần A (đầu phát) đã ở PR nháp #1723.
 
 | Nhóm | Đầu phát | Động cơ | BĐK | Tổng |
 |---|---:|---:|---:|---:|
