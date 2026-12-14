@@ -223,6 +223,31 @@ test("(5) tờ hãng đúng mã ghi một kiểu, NCC trái nhau (G2): theo tờ
   assert.equal(SW.govStateOf(p, { model: "404D-22G" }).sheet.makerLine, true);
 });
 
+test("(5) G2 theo CHÍNH dòng chào (NCC + số nguồn): dòng ghi đúng tờ theo tờ, dòng ghi ngược tờ cần xác nhận, dòng khác của cùng NCC không kéo theo", () => {
+  // Cùng NCC hai trang: n201 ghi điện tử (đúng tờ), n202 ghi cơ khí (ngược tờ).
+  const wp = [{ ...gov("weichai-power", 113, "Electronic Governor"), sheet: true }, gov("x-gen", 201, "Electronic"), gov("x-gen", 202, "Mechanical")];
+  assert.equal(SW.govStateOf(wp, { model: "WP10D200E200" }).state, "sheet");
+  assert.equal(SW.scoreRow({ governor: "e" }, wp, null, { own: [{ supplierId: "x-gen", n: [201] }] }).score, SW.POINTS.governor, "dòng n201 ghi đúng tờ");
+  assert.equal(SW.scoreRow({ governor: "m" }, wp, null, { own: [{ supplierId: "x-gen", n: [201] }] }).score, SW.FAIL);
+  const r202 = SW.scoreRow({ governor: "e" }, wp, null, { own: [{ supplierId: "x-gen", n: [202] }] });
+  assert.equal(r202.score, 0, "dòng n202 ghi ngược tờ");
+  assert.ok(r202.why.includes("cần xác nhận: điều tốc (NCC của dòng ghi khác tờ hãng)"));
+  assert.equal(SW.scoreRow({ governor: "e" }, wp, null, { own: [{ supplierId: "x-gen", n: [203, 202] }] }).score, 0, "số nguồn phụ (also) của dòng");
+  assert.equal(SW.scoreRow({ governor: "e" }, wp, null, { own: [{ supplierId: "x-gen", n: [999] }] }).score, SW.POINTS.governor, "dòng không có ô điều tốc: theo tờ");
+  assert.equal(SW.scoreRow({ governor: "e" }, wp, null, { own: ["x-gen"] }).score, 0, "mục chuỗi (không số nguồn) = mọi trang của NCC");
+  // Bước chấm: dòng của cấu hình (engine.src, suppliers[] có n).
+  const c1 = { ...cfg("WP10D200E200", [chk("not_met")]), suppliers: [{ supplierId: "x-gen", n: 201 }] };
+  govChecks(c1, [govReq()], wp);
+  assert.equal(c1.checks[0].status, "met");
+  const c2 = { ...cfg("WP10D200E200", [chk("met")]), suppliers: [{ supplierId: "x-gen", n: 202 }] };
+  govChecks(c2, [govReq()], wp);
+  assert.equal(c2.checks[0].status, "confirm");
+  assert.deepEqual(c2.checks[0].govSheet.ownOther, ["x-gen"]);
+  const c3 = { ...cfg("WP10D200E200", [chk("met")]), engine: { model: "WP10D200E200", src: { kind: "catalog", supplierId: "x-gen", n: 202 } } };
+  govChecks(c3, [govReq()], wp);
+  assert.equal(c3.checks[0].status, "confirm", "dòng động cơ của cấu hình");
+});
+
 test("(5) ca âm: tờ hãng trái nhau, mọi nguồn cùng kiểu tờ, không tờ hãng, tờ của mã khác → luật thường", () => {
   const two = [{ ...gov("m1", 1, "Electronic"), sheet: true }, { ...gov("m2", 2, "Mechanical"), sheet: true }, gov("a", 3, "Mechanical")];
   assert.equal(SW.govStateOf(two).state, "conflict");

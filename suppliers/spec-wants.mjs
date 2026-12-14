@@ -69,11 +69,16 @@ export const GOV_MAKER_LINES = [
 ].map((x) => ({ ...x, khoa: "Khoa 14/12/2026" }));
 // Khoá mã như CAT.keyOf (bỏ dấu cách / gạch / chấm / gạch chéo, viết hoa); dấu khác ("★" chú thích của ettes-power) giữ: không gộp mã gần giống.
 export const govKeyOf = (m) => String(m ?? "").normalize("NFKC").toUpperCase().replace(/[\s\-.\/_]/g, "");
+// Một fact thuộc dòng chào trong `own` không: mục { supplierId, n } (n: số hay mảng số nguồn) = CHÍNH dòng đó (cùng NCC + số nguồn;
+// Khoa 14/12/2026 G2: "riêng dòng chào mà chính dòng đó ghi ngược tờ hãng thì cần xác nhận", dòng khác của cùng NCC không kéo theo);
+// mục chuỗi (mã NCC, dòng không có số nguồn) = mọi trang của NCC đó.
+const ownHas = (own, f) => (own || []).some((o) => typeof o === "string" ? o === f.supplierId
+  : o?.supplierId === f.supplierId && (o.n == null ? true : [].concat(o.n).some((n) => n != null && Number(n) === Number(f.n))));
 // Trạng thái điều tốc của một động cơ theo mọi fact của ĐÚNG mã (facts: fact động cơ của modelFacts; model: mã / khoá động cơ cho
-// GOV_MAKER_LINES; own: NCC của dòng đang chào / của cấu hình). Thứ tự luật ở MỘT chỗ:
+// GOV_MAKER_LINES; own: dòng đang chào / dòng của cấu hình, xem ownHas). Thứ tự luật ở MỘT chỗ:
 //   m-opt-e  Perkins G1 (GOV_MAKER_LINES): HSMT cơ khí đạt, điện tử "cần xác nhận khi đặt hàng";
 //   sheet    tờ hãng đúng mã (fact `sheet`, hay câu GOV_MAKER_LINES) ghi MỘT kiểu, nguồn khác ghi kiểu kia (G2): theo tờ hãng (`kind`);
-//            NCC trong `own` ghi kiểu kia → `ownOther` (cần xác nhận, như makerSheetChecks);
+//            chính dòng trong `own` ghi kiểu kia → `ownOther` (mã NCC; cần xác nhận);
 //   both     một NCC ghi cả hai kiểu (một ô hai chữ, hay hai dòng / hai trang của cùng NCC trái nhau; nhóm G5): "cần xác nhận", không mâu thuẫn;
 //   conflict các NCC ghi khác nhau, hoặc chỉ có ô cơ khí mà hệ nhiên liệu của mã là common rail / EUI / EUP: "chưa rõ";
 //   e / m    mọi ô đọc được một kiểu;
@@ -92,7 +97,7 @@ export function govStateOf(facts, { model = null, own = [] } = {}) {
   if (sheets.length && sk.size === 1 && !sk.has("both")) {
     const kind = [...sk][0], others = kinds.filter((g) => !g.f.sheet && g.kind !== kind);
     if (others.length) {
-      const ownIds = new Set(own || []), ownOther = [...new Set(others.map((g) => g.f.supplierId).filter((id) => ownIds.has(id)))];
+      const ownOther = [...new Set(others.filter((g) => ownHas(own, g.f)).map((g) => g.f.supplierId))];
       return { state: "sheet", kind, sheet: sheets[0].f, others: [...new Set(others.map((g) => g.f.supplierId))], ...(ownOther.length ? { ownOther } : {}), list };
     }
   }
@@ -197,7 +202,7 @@ export function wantText(kind, want) {
   return "";
 }
 // Một dòng ứng viên: facts của động cơ (ef) và đầu phát (af, null khi dòng không có đầu phát đọc được) → { score, why[], marks{} }.
-// opts.model: khoá / mã động cơ của dòng, opts.own: NCC của dòng (điều tốc: tờ hãng đúng mã, câu tờ hãng tường minh).
+// opts.model: khoá / mã động cơ của dòng, opts.own: dòng ([{ supplierId, n }], xem ownHas; điều tốc: tờ hãng đúng mã).
 export function scoreRow(wants, ef, af, { model = null, own = [] } = {}) {
   let score = 0;
   const why = [], ask = [], marks = {}, basis = {};

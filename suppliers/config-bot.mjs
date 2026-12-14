@@ -3280,7 +3280,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // Sáu mục thông số chuẩn (diem-thong-so-chuan, Khoa 14/12/2026 "Làm hết đi"; spec-wants.mjs): đạt +20..+40, mọi nguồn không đạt -300
       // (dòng ở lại, không loại), không nguồn / nguồn khác nhau 0 và "cần xác nhận". Độ ồn không chấm.
       if (specPointsOn() && hints.wants) {
-        const sp = SW.scoreRow(hints.wants, rf, a ? af : null, { model: e.key, own: [u.supplierId].filter(Boolean) });
+        const sp = SW.scoreRow(hints.wants, rf, a ? af : null, { model: e.key, own: u.supplierId ? [{ supplierId: u.supplierId, n: [u.n, ...(u.also || []).map((x) => x.n)] }] : [] });
         score += sp.score;
         // Căn cứ giữ để truy lại (điều tốc điện tử theo hệ nhiên liệu common rail / EUI / EUP, dieu-toc-doc-dung): không in lên màn hình.
         if (sp.basis) specBasis = sp.basis;
@@ -8619,6 +8619,10 @@ export const govWant = SW.govWant, govKind = SW.govKind;
 const GOV_VI = { e: "điện tử", m: "cơ khí" };
 // The suppliers of a configuration (its parts' catalog rows, its supplier lines): the ones whose own pages may tell the build it delivers.
 const ownSuppliers = (c) => new Set([...["engine", "alternator", "genset"].map((p) => c[p]?.src?.kind === "catalog" ? c[p].src.supplierId : null), ...(c.suppliers || []).map((s) => s.supplierId)].filter(Boolean));
+// The rows of a configuration (its parts' catalog rows, its supplier lines; a line without a source number: every page of that
+// supplier): SW.govStateOf `own`, "the row itself writes the other kind than the maker's sheet" (G2, Khoa 14/12/2026).
+const ownRows = (c) => [...["engine", "alternator", "genset"].map((p) => c[p]?.src?.kind === "catalog" && c[p].src.supplierId ? { supplierId: c[p].src.supplierId, n: c[p].src.n } : null),
+  ...(c.suppliers || []).map((s) => !s.supplierId ? null : s.n != null ? { supplierId: s.supplierId, n: s.n } : s.supplierId)].filter(Boolean);
 const govSrc = (f) => `${String(f.value).trim()} (${f.supplierId}${f.n != null ? ` [${f.n}]` : ""})`;
 export const GOV_BOTH_MARK = "có thể cấp, cần xác nhận khi đặt hàng (Khoa 14/12/2026)";
 // The governor check of an engine by its sources (factsOf engine; SW.govStateOf reads the kind, the explicit exceptions included):
@@ -8640,7 +8644,7 @@ export function govChecks(c, reqs, facts = []) {
     const want = govWant(r.requirement) || govWant(r.quote);
     const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item));
     if (!want || (x && (x.rule === "to-hang" || x.version || x.parts?.length))) continue;
-    const gs = SW.govStateOf(facts, { model: c.engine.model, own: [...ownSuppliers(c)] }), model = c.engine.model;
+    const gs = SW.govStateOf(facts, { model: c.engine.model, own: ownRows(c) }), model = c.engine.model;
     const lvl = r.level === "option" ? "option" : "core", head = { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", part: "engine", level: lvl };
     // Perkins tiêu chuẩn cơ khí, tuỳ chọn điện tử (G1) và tờ hãng đúng mã (G2), Khoa 14/12/2026: theo tờ hãng, ghi đè check của agent.
     if (gs.state === "m-opt-e" || gs.state === "sheet") {
