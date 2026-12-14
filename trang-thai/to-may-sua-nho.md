@@ -1,9 +1,9 @@
-# to-may-sua-nho — 14/12/2026 ~00:40 UTC
-- XONG cả 4 việc: PR nháp #1661 `fix/to-may-sua-nho-1412`, đầu `f06b4c05` (đã gộp main 9a15066a = #1656). CI xanh. Không merge.
-- (1) longkai bỏ bore n1082 / n1074; (2) gfe đọc pha / số cực / pf 56 tờ (+ S1L2-R1 không altPhase); (3) genlitec: nguyên nhân là luật hình học, không phải
-  "nhãn một lần" → SHEET_BORE_ONLY n1010 / n1012; (4) fdk 9 tờ: chỉ datasheets/ đồng bộ (cn/ đã có), danh mục không đổi.
-- spec-diff: 112 bản ghi, 322 ô, chỉ gfe / genlitec / longkai; verify 0 lỗi; quality đạt; tab-to-may-so 0 lệch; test suppliers 3.298 / 0 hỏng; web/test 322.
-- Top 30: 54 lượt đổi, mở loại 0, loại mới 0, 0 chưa giải thích.
+# to-may-sua-nho — 14/12/2026 ~02:30 UTC
+- XONG cả 6 việc (4 của brief + 2 điều phối thêm 14/12): PR nháp #1661 `fix/to-may-sua-nho-1412`, đầu `46fcd46c` (gộp main 4dbfe175). CI xanh. Không merge.
+- (1) longkai bỏ bore n1082 / n1074; (2) gfe pha / số cực / pf 56 tờ (S1L2-R1 không altPhase); (3) genlitec: nguyên nhân luật hình học → SHEET_BORE_ONLY
+  n1010 / n1012; (4) fdk 9 tờ: chỉ datasheets/ (cn/ đã có); (5) maverick AGF-66S chỉ prime 60 / 48; (6) mpmc why "Khoa duyệt bỏ 14/12/2026".
+- spec-diff chỉ 4 NCC (gfe 108, maverick 2, genlitec 2, longkai 2); verify 0 lỗi; quality đạt; tab-to-may-so 0 lệch; suppliers 3.317 / 0 hỏng; web/test 322.
+- Top 30: 55 lượt đổi; mở loại 4 = đúng 4 dòng maverick AGF-66S; loại mới 0; 0 chưa giải thích.
 - Báo cáo: `nghiem-thu/to-may-sua-nho.md` + `.tsv`.
-- Chờ Khoa (không chặn): genlitec n1041 "80 x100" bỏ cả xi lanh / dung tích như n1010 trước sửa — đề xuất thêm SHEET_BORE_ONLY.
+- Chờ Khoa (không chặn): genlitec n1041 "80 x100" — đề xuất SHEET_BORE_ONLY như n1010.
 - Bị chặn: không.

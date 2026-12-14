@@ -321,6 +321,8 @@ spec-diff	gfe-power	1093	S7L1D-C41	poles	thêm	4	∅	4
 spec-diff	gfe-power	1093	S7L1D-C41	pf	thêm	Cos Φ = 0.8	∅	0.8
 spec-diff	longkai-power	1074	QSL8.9-G2	bore	bỏ	114*135	114×135 mm	∅
 spec-diff	longkai-power	1082	NTA855-G2	bore	bỏ	125*147	125×147 mm	∅
+spec-diff	maverick-generators	1004	engine 4DX23-78D AGF-66S	power	đổi	| • Complete protection functions and safety labels | AGF-69/S | 60 | 48 | 66 | 53	∅	prime 60 kVA / 48 kW (standby không nạp); spec-diff ghi MẤT + THÊM do dòng của bản ghi 0 → 2, mọi spec giữ nguyên
+spec-diff	maverick-generators	1004	alternator WR224E16 AGF-66S	power	đổi	| • Complete protection functions and safety labels | AGF-69/S | 60 | 48 | 66 | 53	∅	prime 60 kVA / 48 kW (standby không nạp); spec-diff ghi MẤT + THÊM do dòng của bản ghi 0 → 2, mọi spec giữ nguyên
 genlitec-bang-cu	genlitec	1001	alternator S274G120 GPC150S5	compr,cyl,disp	mất ở #1648	elecv,cyl,asp,cooling,gov,bore,compr,speed,disp,avr		đúng: số động cơ chuyển sang bản ghi động cơ (bộ đọc cũ gán chéo vai); bản ghi động cơ cùng tờ có số
 genlitec-bang-cu	genlitec	1002	alternator S184G20 GPC25S5	compr,cyl,disp	mất ở #1648	elecv,cyl,asp,cooling,gov,bore,compr,speed,disp,avr		đúng: số động cơ chuyển sang bản ghi động cơ (bộ đọc cũ gán chéo vai); bản ghi động cơ cùng tờ có số
 genlitec-bang-cu	genlitec	1002	engine 4B3.9-G2 GPC25S5	compr	mất ở #1648	elecv,compr,insul,excit,avr		giữ bỏ: drop Khoa 13/12/2026 (tờ 17.5:1 ↔ 18 / 17.3 / 16.5 của ≥ 10 NCC); chữ tờ "| Compression ratio | 17.5:1"
@@ -346,6 +348,7 @@ fdk-9-to	fdk-energy	1324		rows datasheets/	+ "| Engine Manufacturer | Cummins"	c
 fdk-9-to	fdk-energy	1327		rows datasheets/	+ "| Engine Manufacturer | Cummins"	chữ sources/ = pdf-dot-1/tai-1a (từng ký tự)		cn/ đã có từ trước: danh mục không đổi (spec-diff fdk 0)
 fdk-9-to	fdk-energy	1328		rows datasheets/	+ "| Engine Manufacturer | Cummins"	chữ sources/ = pdf-dot-1/tai-1a (từng ký tự)		cn/ đã có từ trước: danh mục không đổi (spec-diff fdk 0)
 fdk-9-to	fdk-energy	1332		rows datasheets/	+ "| Engine Manufacturer | Cummins"	chữ sources/ = pdf-dot-1/tai-1a (từng ký tự)		cn/ đã có từ trước: danh mục không đổi (spec-diff fdk 0)
+mpmc-chu-thich	mpmc-powertech	1144	MCL200(S)-1 QSL8.9-G2	compr	why: "chờ Khoa" → "Khoa duyệt bỏ 14/12/2026"	| Compression ratio | 17.73:1 (không đọc, như trước)		hành vi không đổi
 top30	IB2200005800#0	ĐỔI ĐIỂM	rcg-power|DP126CA|S4L1DE4	542	545	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
 top30	IB2200005800#0	ĐỔI ĐIỂM	rcg-power|DP126LB|S4L1DE4	535	538	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
 top30	IB2200005800#0	ĐỔI HẠNG	rcg-power|DP126LB|TALA46H	6	7	đổi hạng: lượt có dòng đổi vì bản ghi đổi
@@ -751,7 +754,27 @@ top30	IB2400265203#0	ĐỔI HẠNG	jet-power|Y4105ZLD|JET224D/40KW	27	28	đổi 
 top30	IB2400265203#0	ĐỔI HẠNG	jet-power|WP41D66E200|JET224D	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
 top30	IB2400265203#0	ĐỔI HẠNG	acepow-fuan|LR4B5D|UC224D	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
 top30	IB2400299108#0	RA	wintpower|4BTA39G2|WT224D	287	287	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2400299108#0	RA	sanq-power|S38G7|UCI224E	235	235	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
 top30	IB2400299108#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400299108#0	VÀO	maverick-generators|4DX2378D|WR224E16		249	dòng có bản ghi đổi (gfe / genlitec / longkai)
+top30	IB2400299108#0	ĐỔI HẠNG	dingbo|1103A33TG2|MP484	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400299108#0	ĐỔI HẠNG	ade-power|4BTAA33G14|UCI224D	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400299108#0	ĐỔI HẠNG	yongcai-elecmama|4DX2265DHMS20W|ELECMAMA224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400299108#0	ĐỔI HẠNG	uleengen|JE493ZLDC02|184J	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400299108#0	ĐỔI HẠNG	yongcai-elecmama|1003TG|ELECMAMA224D	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400299108#1	RA	mpmc-powertech|QSB39G2|LYG224DV02	247	247	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2400299108#1	VÀO	maverick-generators|4DX2378D|WR224E16		269	dòng có bản ghi đổi (gfe / genlitec / longkai)
+top30	IB2400299108#1	ĐỔI HẠNG	fdk-energy|QSB39G35|S1L2Y1	13	14	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400299108#1	ĐỔI HẠNG	dingbo|YC4D90D34|TFW2504A	14	15	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400299108#1	ĐỔI HẠNG	dingbo|SC4H95D2|1FC22214	15	16	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400299108#1	ĐỔI HẠNG	acepow-fuan|YD4EZLD|UC224E	16	17	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400299108#1	ĐỔI HẠNG	yongcai-elecmama|Y4105ZLD|ELECMAMA224F	17	18	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400299108#1	ĐỔI HẠNG	tecgen-fujian|YD4EZLD|TG224S50	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400299108#1	ĐỔI HẠNG	acepow-fuan|YT4B2ZD|UC224E	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400299108#1	ĐỔI HẠNG	acepow-fuan|4DX2378DHMS20W|UC224E	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400299108#1	ĐỔI HẠNG	yongcai-elecmama|4DX2378DHMS20W|ELECMAMA224E	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400299108#1	ĐỔI HẠNG	sanq-power|S38G7|UCI224E	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400299108#1	ĐỔI HẠNG	mpmc-powertech|1104D44TG2|LYG224DV02	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
 top30	IB2400337082#0	RA	sanq-power|4BTA39G2|UCI224D	567	567	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
 top30	IB2400337082#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	564	567	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
 top30	IB2400337082#0	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
@@ -787,7 +810,15 @@ top30	IB2400587900#0	ĐỔI HẠNG	uleengen|4BTA39GM47|MPH404	27	28	đổi hạn
 top30	IB2400587900#0	ĐỔI HẠNG	yongcai-elecmama|4BTA39GM47|UCM224E	28	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
 top30	IB2400587900#0	ĐỔI HẠNG	penlucky|YC4D80D34|TALA42F	29	30	đổi hạng: lượt có dòng đổi vì bản ghi đổi
 top30	IB2400606080#0	RA	wintpower|4BTA39G2|WT224D	287	287	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
+top30	IB2400606080#0	RA	elitech-power|BFM3C|	229	229	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
 top30	IB2400606080#0	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
+top30	IB2400606080#0	VÀO	maverick-generators|4DX2378D|WR224E16		249	dòng có bản ghi đổi (gfe / genlitec / longkai)
+top30	IB2400606080#0	ĐỔI HẠNG	dingbo|1103A33TG2|MP484	18	19	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400606080#0	ĐỔI HẠNG	ade-power|4BTAA33G14|UCI224D	19	20	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400606080#0	ĐỔI HẠNG	yongcai-elecmama|4DX2265DHMS20W|ELECMAMA224D	20	21	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400606080#0	ĐỔI HẠNG	uleengen|JE493ZLDC02|184J	21	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400606080#0	ĐỔI HẠNG	yongcai-elecmama|1003TG|ELECMAMA224D	22	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2400606080#0	ĐỔI HẠNG	sanq-power|S38G7|UCI224E	23	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
 top30	IB2500031588#1	RA	jet-power|4ZT35G21|JET224D	269	269	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
 top30	IB2500031588#1	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
 top30	IB2500031588#1	ĐỔI HẠNG	wintpower|4TNV106GGE|UCI224D	5	6	đổi hạng: lượt có dòng đổi vì bản ghi đổi
@@ -820,13 +851,13 @@ top30	IB2500039578#0	RA	elcos|2806AE18TAG1A|	220	220	đẩy / lấp chỗ: lư�
 top30	IB2500039578#0	VÀO	gfe-power|2806AE18TAG1A|TAL047E	275	278	dòng có bản ghi đổi (gfe / genlitec / longkai)
 top30	IB2500039578#0	VÀO	welland-power|8M21G660/5|HCI544E1	158	158	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
 top30	IB2500039578#0	ĐỔI ĐIỂM	gfe-power|2806CE18TAG1A|TALA47E	277	280	dòng có bản ghi đổi (gfe / genlitec / longkai)
-top30	IB2500039578#0	ĐỔI HẠNG	genmac|6M33G715/5|	23	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
-top30	IB2500039578#0	ĐỔI HẠNG	elcos|6M33G715/5|	24	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
-top30	IB2500039578#0	ĐỔI HẠNG	elcos|2806AE18TAG2|	25	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
-top30	IB2500039578#0	ĐỔI HẠNG	allam-power|2806AE18TAG2|	26	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
-top30	IB2500039578#0	ĐỔI HẠNG	interpower-international|6M33G715/5|	27	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
-top30	IB2500039578#0	ĐỔI HẠNG	elcos|8M21G660/5|	28	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
-top30	IB2500039578#0	ĐỔI HẠNG	powerco-systems|2806AE18TAG1|	29	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500039578#0	ĐỔI HẠNG	powerco-systems|2806AE18TAG1|	23	22	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500039578#0	ĐỔI HẠNG	powerco-systems|2806AE18TAG2|	24	23	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500039578#0	ĐỔI HẠNG	genmac|6M33G715/5|	25	24	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500039578#0	ĐỔI HẠNG	elcos|6M33G715/5|	26	25	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500039578#0	ĐỔI HẠNG	elcos|2806AE18TAG2|	27	26	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500039578#0	ĐỔI HẠNG	interpower-international|6M33G715/5|	28	27	đổi hạng: lượt có dòng đổi vì bản ghi đổi
+top30	IB2500039578#0	ĐỔI HẠNG	elcos|8M21G660/5|	29	28	đổi hạng: lượt có dòng đổi vì bản ghi đổi
 top30	IB2500039578#0	ĐỔI HẠNG	genmac|CURSOR16TE1W|	30	29	đổi hạng: lượt có dòng đổi vì bản ghi đổi
 top30	IB2500062950#1	RA	jet-power|4ZT35G21|JET224D	269	269	đẩy / lấp chỗ: lượt có dòng đổi điểm vì bản ghi đổi
 top30	IB2500062950#1	VÀO	fdk-energy|4BTA39G2|S1L2R1	284	287	dòng NCC khác có động cơ / đầu phát của bản ghi đổi (bản chuẩn)
