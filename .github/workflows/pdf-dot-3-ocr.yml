@@ -49,6 +49,9 @@ jobs:
         env:
           OMP_THREAD_LIMIT: '1'
         run: node ocr/ocr.mjs --delay 2500 --min 200
+      - name: Lượt D (koten)
+        timeout-minutes: 60
+        run: node ocr/extra.mjs koten-power
       - name: Ảnh soát (chỉ log)
         run: node ocr/show.mjs
       - name: Ghi chữ về nhánh
