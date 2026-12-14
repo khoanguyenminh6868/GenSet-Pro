@@ -33,7 +33,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 **Khoa đã duyệt 14/12 tối, đang làm:**
 - 6 câu nhỏ + 5 dòng công suất + 5 trang depco → session_011tAj4N7C8ppiYSYjMYfS2p (PR A #1692, PR B chưa có), trang-thai/sua-nho-1412-b.md
-- Chia chỗ bước 2 (cùng NCC + cùng model chờ): session_011tAj4ScGDdcLM9nhgbEhfR (trang-thai/chia-cho-cung-ncc.md)
+- Chia chỗ bước 2 #1703 (cefe212b) XONG, chờ Khoa: điều phối đề xuất thêm điều kiện máy đạt tỉ số nén không nhường máy chưa đạt → sửa rồi soát
 - Màn Động cơ #1704: …Phacv chỉ làm nốt C2 rồi dừng (context 59 %), soát session_011tAj4NuZv1pagssxpqxRmR trên SHA mới
 - Động cơ 5 việc (43 máy đường cũ, đơn vị như nguồn, ô lọc theo hãng, trường tờ hãng, tab Tổ máy): session_011tAj4QPR1MJyuR3jgmgnn1 (trang-thai/man-dong-co-2.md)
 - Gói IB2600626251 "Gần đạt nhất" + xếp máy mã gốc không đạt xuống sau: Khoa 14/12 TẠM BỎ QUA, không hỏi lại tới khi Khoa nhắc
@@ -46,7 +46,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 - Ghép đầu phát theo từng dòng + quy đổi kW: …QQitM, PR sau #1690 (ghep-dau-phat-2)
 - koten OCR 2: …ScJxJ, sau #1686 (koten-ocr-2)
 - Nạp 87 tờ Perkins: phiên trên máy local_09edfc80-d7bf-42c9-b66d-789e9f44c327 (trang-thai/perkins-87.md)
-- Keypower (Khoa duyệt 14/12 23:10): nạp 207 tờ + KPX-S750P ngoại lệ, cứu 27 tờ, 4 tờ cấu hình riêng, so 23 tờ model khác trang (Khoa chờ kết quả so) → trang-thai/keypower-207.md
+- Keypower: #1706 (+204 tờ) và #1707 (+27 tờ + 3 cấu hình riêng, chứa #1706) đang đo top 30 → soát; 22 tờ cùng máy khác tên chờ Khoa (trang-thai/keypower-207.md)
 - Chưa giao: catalogue genmac / saonon / tide / senci / bobig
 
 **Bẫy vừa gặp:** điều phối đề xuất "trừ điểm chưa rõ để máy trượt một mục lên trên" mà quên luật Khoa 13/12 (cấu hình KHÔNG ĐẠT bị bỏ khỏi danh sách, `dropNotMet`): máy đó lên đầu ứng viên rồi bị bỏ, danh sách còn tệ hơn.
