@@ -12255,10 +12255,33 @@
     if (!m) return isCode(String(c || "").trim()) ? [String(c).trim()] : [];
     return isCode(m[1]) ? [m[1], ...(!/[\s/,，、]/.test(m[2]) && isCode(m[2]) ? [m[2]] : [])] : [];
   };
+  // (C) DEUTZ "| Engine type | F3L 912 | F4L 912 | F6L 912" (deutz-ag n1001, tờ FL 912 for generator sets, soát mắt từng ô 15/12/2026): mỗi model
+  // HAI ô hệ mét | hệ Anh ("| Prime Power (PRP)3) | kW | hp | 27.5 |36.9 | 37.0 |49.6 | …"), dòng "50 Hz / 1500 min-1" cho tốc độ các dòng
+  // dưới, dung tích tách hai dòng ("| Displacement | l | cu" rồi "| in | 3.2 |197 | …"). Chỉ PRP ra công suất; COP và LTP không là prime / standby.
+  const deutzAcross = (t, names) => {
+    const out = [], n = names.length, rows = t.rows || [];
+    let rpm = null;
+    rows.forEach((line, i) => {
+      const hm = line.trim().match(/^(50|60) Hz \/ (1500|1800) min-1$/);
+      if (hm) { rpm = Number(hm[2]); return; }
+      const c = cellsOf(line), put = (key, label, vals, more) => vals.forEach((v, col) => out.push({ model: names[col], key, label, value: v, line, col, ...(more ? more(v) : {}) }));
+      const pairs = (lead) => (c.length === lead + 2 * n ? names.map((_, k) => c[lead + 2 * k]) : null);
+      const num = (l) => l && l.every((v) => /^\d+(?:\.\d+)?$/.test(v));
+      if (/^No\. of cylinders$/.test(c[0]) && c.length === n + 1 && num(c.slice(1))) put("cyl", c[0], c.slice(1));
+      const bore = /^Bore\/stroke$/.test(c[0]) && c[1] === "mm" && pairs(3);
+      if (bore && bore.every((v) => /^\d+\/\d+$/.test(v))) put("bore", "Bore/stroke (mm)", bore.map((v) => v.replace("/", " x ")));
+      const disp = c[0] === "in" && rows[i - 1]?.trim() === "| Displacement | l | cu" && pairs(1);
+      if (num(disp)) put("disp", "Displacement (l)", disp);
+      const prp = rpm && /^Prime Power \(PRP\)3\)$/.test(c[0]) && c[1] === "kW" && pairs(3);
+      if (num(prp)) put("engPower", `Prime Power (PRP) kW, ${rpm} min-1`, prp, (v) => ({ rating: "prime", kW: Number(v), rpm }));
+    });
+    return out;
+  };
   function makerAcrossFacts(s, t) {
     if (s?.role !== "engine_maker" || !t?.header?.length) return [];
     const head = t.header.map(cellsOf), out = [];
     const h0 = head[0];
+    if (s.id === "deutz-ag" && /^Engine type$/.test(h0[0] || "") && h0.length >= 3 && h0.slice(1).every((c) => /^F\dL \d{3}$/.test(c))) return deutzAcross(t, h0.slice(1));
     // (A) ngang
     if (/^model$/i.test(h0[0] || "") && h0.length >= 3) {
       const n = h0.length - 1;
