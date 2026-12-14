@@ -3,5 +3,5 @@
 - PR #1704 (nháp, base main), nhánh `feat/man-dong-co-chinh-hang`, SHA CUỐI 6b5c42f83c257c6cc77596e13251c76e24e1e47d. CI 5/5 xanh trên SHA này (web, suppliers, api, server, Vercel). Không merge.
 - Đo sau C2: 6.952 động cơ, 607 có số hãng, 6.341 không; 33.063 dòng, mất 0, không tách 0; top 30 không đổi (config-bot không đọc `makers`).
 - Báo cáo `nghiem-thu/man-dong-co-chinh-hang.md` (+ .tsv, -c2.tsv, -kwm.tsv, -don-vi.tsv, ảnh). Sau merge: đăng lại bản chuẩn.
-- C1, C4, C5 (Khoa duyệt) CHƯA làm: context phiên quá 45 % → bàn giao `nghiem-thu/man-dong-co-chinh-hang-ban-giao.md`, CẦN PHIÊN MỚI.
+- C1, C4, C5 (Khoa duyệt) CHƯA làm: context phiên quá 45 % → bàn giao `nghiem-thu/man-dong-co-ban-giao.md`, CẦN PHIÊN MỚI.
 - Câu chờ Khoa: C3 (ô lọc theo số hãng) còn mở. Bị chặn: không gửi được tin cho điều phối (phiên điều phối chạy trên máy Khoa, phiên cloud này không có quyền) — chỉ ghi tệp.

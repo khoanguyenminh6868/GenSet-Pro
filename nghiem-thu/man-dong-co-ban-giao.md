@@ -1,4 +1,4 @@
-# Bàn giao — man-dong-co-chinh-hang (cần phiên mới cho C1, C4, C5)
+# Bàn giao — màn Thông số động cơ (C1, C3, C4, C5 cho phiên mới)
 
 Phiên con dừng sau C2 vì context đã quá 45 % (PHIEN-CON.md). Điều phối (14/12/2026) giao thứ tự: C2 trong #1704 → CI xanh → C1, C4, C5
 mỗi việc một PR nháp base main.
@@ -29,6 +29,19 @@ mỗi việc một PR nháp base main.
    đồng bộ `gsStore`, `?sync=part`; kho trên máy phải tự lấy lại doc khi khoá đổi — doc đổi băm là đủ, sync keyset theo updated_at), rồi
    tách số hãng / "Số liệu từ Nhà Cung Cấp" cùng cách (dùng lại `makerSplit` / `makerSplitOld` của spec-std.js và câu chữ của
    `catEngOwnHtml`). Đo egress doc bộ phận trước → sau. Test `web/test/to-may-*.spec.mjs`, `tab-to-may-so.mjs`.
+
+4. **C3 ô lọc (Khoa CHƯA quyết, không làm khi chưa có quyết định)**: `web/loc-dong-co.js` `withStd(k, groups)` / `keysOf` / `layOf` lấy
+   "giá trị chính" = `std.top` (nhiều NCC nhất) hoặc `values[0]` + giá trị ngang số NCC; chi tiết nay in đậm số của hãng. Nếu Khoa chọn
+   "số hãng là giá trị chính": `withStd` cần `makers` (`specStdMk` của index.html) + `makerSplit`; worker dựng `e.lk` không có bản chuẩn
+   (`catLkPrep` so băm) → phải tính lại trên trang khi bản chuẩn về; sửa cả bộ đọc riêng `suppliers/loc-dong-co-so.mjs` và `expectOf` của
+   `web/test/loc-dong-co.spec.mjs` (cố ý không gọi GenbidLocDongCo), đo lại toàn bộ.
+
+## Script đo (nhánh dieu-phoi `dau-vao/man-dong-co-chinh-hang/`, chạy từ gốc repo)
+- `dump.mjs <repo> <out.json>`: CAT.build + standardOf mọi NCC (~2 phút) → engines (specs, uses) + doc động cơ + vai NCC.
+- `do.mjs <repo> <json> <out.tsv>`: tách số hãng / NCC như màn trên mọi động cơ (có / không / tờ hãng chưa hiện, không tách, mất, lệch NCC).
+- `docdiff.mjs <main.json> <nhanh.json>`: doc y nhau khi bỏ `makers` / `makerKeys`, byte thêm.
+- `dumpkw.mjs` + `kwan.mjs` / `kwboth.mjs`: mục công suất ↔ kW tổ máy cùng dòng; đơn vị A/B/C/H cả hai đường (C1).
+- `unk.mjs`: model chưa rõ hãng đang in đậm + nguồn (C2).
 
 ## Bẫy mới (đã ghi web/CLAUDE.md mục "Thông số động cơ")
 - Tách số hãng làm theo DỮ LIỆU (chia `fields` rồi gọi lại `groupOf`), `groupOf(…, { part: true })` cho phần chỉ có HP.

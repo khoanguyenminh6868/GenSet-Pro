@@ -1,0 +1,12 @@
+import fs from "node:fs"; import path from "node:path"; import { pathToFileURL } from "node:url";
+const ROOT = process.argv[2];
+await import(pathToFileURL(path.join(ROOT, "web", "spec-std.js")).href);
+const { standardOf } = await import(pathToFileURL(path.join(ROOT, "suppliers", "spec-standard.mjs")).href);
+const CAT = globalThis.GenbidCatalog;
+const dir = path.join(ROOT, "suppliers", "cn");
+const list = fs.readdirSync(dir).filter((f) => f.endsWith(".json")).sort().map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"))).filter((s) => s && s.status !== "incomplete");
+const t0 = Date.now();
+const built = CAT.build(list);
+const docs = standardOf(list, { built }).filter((d) => d.part === "engine");
+console.error("ms", Date.now() - t0, docs.length);
+fs.writeFileSync(process.argv[3], JSON.stringify({ engines: built.engines.map((e) => ({ key: e.key, model: e.model, makes: e.makes, specs: e.specs, uses: e.uses.map((u) => ({ supplierId: u.supplierId, n: u.n })) })), docs, roles: Object.fromEntries(list.map((s) => [s.id, s.role])) }));
