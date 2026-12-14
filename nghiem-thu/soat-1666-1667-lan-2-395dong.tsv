@@ -1,0 +1,396 @@
+loai	ncc	n	vai	model	trang_thai_o_p2
+D	power-hf	123	engine	PHF6D	OK hết
+B	sunkings	220	engine	80-200KW (100-250KVA)	OK hết
+B	sunkings	220	engine	1000-1600KW (1250-2000KVA)	OK hết
+B	sunkings	230	engine	24V, electric	OK hết
+B	sunkings	230	engine	254A/hr	OK hết
+B	sunkings	230	engine	10663m3/h	OK hết
+B	sunkings	230	engine	76mmHg	OK hết
+B	sunkings	230	engine	4104m3/h	OK hết
+B	sunkings	320	alternator	60Hz, 1800rpm	OK hết
+C	tecgen-fujian	161	engine	TGI354S400	OK hết
+C	tecgen-fujian	174	engine	TGI184S25	OK hết
+C	tecgen-fujian	178	engine	Stamford S1L2-N1	OK hết
+C	tecgen-fujian	204	engine	TGI164S12	OK hết
+C	tecgen-fujian	215	engine	TGI404S800	OK hết
+C	tecgen-fujian	217	engine	TGI224S40	OK hết
+C	tecgen-fujian	249	engine	TGI184S32	OK hết
+B	tecgen-fujian	250	engine	1500rpm/min	OK hết
+B	tecgen-fujian	253	engine	25kW Prime	OK hết
+C	tecgen-fujian	290	engine	TGI184S24	OK hết
+C	tecgen-fujian	365	engine	TGI224S45	OK hết
+C	tecgen-fujian	393	engine	TGI184S20	OK hết
+C	tecgen-fujian	435	engine	TGI184S30	OK hết
+C	tecgen-fujian	437	engine	TGI184S16	OK hết
+C	tecgen-fujian	450	engine	TGI274S134	OK hết
+C	tecgen-fujian	452	engine	Stamford SOL2-M1	OK hết
+C	tecgen-fujian	464	engine	TGI224S35	OK hết
+B	tecgen-fujian	476	engine	72db(A)	OK hết
+C	tecgen-fujian	521	engine	TGI454S1200	OK hết
+B	tecgen-fujian	627	engine	1-2 Years	OK hết
+C	tecgen-fujian	642	engine	TGI184S24	OK hết
+C	tecgen-fujian	678	engine	TGI274S160	OK hết
+C	tecgen-fujian	702	engine	TGI274S160	OK hết
+C	tecgen-fujian	704	engine	TGI224S64	OK hết
+C	tecgen-fujian	708	engine	TGI274S80	OK hết
+C	tecgen-fujian	715	engine	TGI224S40	OK hết
+C	tecgen-fujian	758	engine	TGI184S32	OK hết
+C	tecgen-fujian	763	engine	TGI184S15	OK hết
+C	tecgen-fujian	763	engine	TGI184S18	OK hết
+C	tecgen-fujian	763	engine	TGI184S25	OK hết
+C	tecgen-fujian	763	engine	TGI184S32	OK hết
+C	tecgen-fujian	763	engine	TGI224S34	OK hết
+C	tecgen-fujian	763	engine	TGI224S34	OK hết
+C	tecgen-fujian	763	engine	TGI224S50	OK hết
+C	tecgen-fujian	763	engine	TGI274S80	OK hết
+C	tecgen-fujian	763	engine	TGI274S120	OK hết
+C	tecgen-fujian	763	engine	TGI274S150	OK hết
+C	tecgen-fujian	763	engine	TGI274S160	OK hết
+C	tecgen-fujian	763	engine	TGI274S200	OK hết
+C	tecgen-fujian	786	engine	TGI224S72	OK hết
+B	tecgen-fujian	851	engine	1-3 Years	OK hết
+C	tecgen-fujian	878	engine	TGI224S40	OK hết
+A	weichai-heavy-machinery	301	engine	CQFJ30J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	301	engine	CQFJ40J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	301	engine	CQFJ50J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	301	engine	CQFJ50J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	301	engine	CQFJ64J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	301	engine	CQFJ75J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	301	engine	CQFJ90J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	301	engine	CQFJ100J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	301	engine	CQFJ150J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	301	engine	CQFJ200J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	301	engine	CQFJ200J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	301	engine	CQFJ250J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	301	engine	CQFJ300J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	301	engine	CQFJ350J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	301	engine	CQFJ400J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	301	engine	CQFJ400J-W	OK trang bỏ hẳn
+A	weichai-heavy-machinery	301	engine	CQFJ450J-W	OK trang bỏ hẳn
+A	weichai-heavy-machinery	301	engine	CQFJ550J-W	OK trang bỏ hẳn
+A	weichai-heavy-machinery	301	engine	CQFJ650J-W	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ12J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ16J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ20J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ24J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ30J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ20J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ30J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ30J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ40J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ50J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ64J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ16J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ20J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ24J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ20J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ24J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ30J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ64J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ75J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ90J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ40J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ50J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ64J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ75J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ40J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ50J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ64J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ75J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ90J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ100J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ120J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ90J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ100J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ120J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ150J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ180J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ200J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ150J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ180J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ200J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ150J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ180J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ200J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ150J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ180J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ200J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ250J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ250J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ300J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ300J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ250J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ300J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ300J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ350J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ300J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ350J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ250J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ300J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ350J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ300J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ350J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ350J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ400J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ450J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ400J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ450J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ360J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ400J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ450J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ360J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ400J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ450J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ500J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ350J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ400J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ450J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ500J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ500J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ500J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ600J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ630J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ700J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ800J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ900J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ600J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ700J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ800J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ900J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ700J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ800J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ900J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ600J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1000J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1100J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1200J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1300J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1200J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1400J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1400J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1500J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1600J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1700J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1800J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ2000J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1500J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1800J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ2000J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ2200J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ2500J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ2700J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ2200J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ2700J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ250J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ300J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ300J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ250J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ350J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ400J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ300J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ400J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ400J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ400J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ450J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ500J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ450J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ550J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ600J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ500J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ600J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ850J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ700J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ800J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1000J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1200J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1300J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1000J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ500J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ600J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ700J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ550J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ600J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ700J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ700J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ800J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ900J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1000J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1100J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ600J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ700J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ800J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ900J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1000J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ900J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1000J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1100J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1200J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1300J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1400J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ900J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1000J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1100J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1200J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1300J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1300J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1600J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1100J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1500J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1600J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1800J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ2000J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ2200J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1600J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ2000J-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1930-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ2120-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ2330-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ1930-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ2120-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ2580-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ2850-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ3000-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ2580-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ2850-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ2880-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ3840-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	312	engine	CCFJ4300-WM#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	316	engine	CCFJ24J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	316	engine	CCFJ150J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	316	engine	CCFJ300J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	316	engine	CCFJ150J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	316	engine	CCFJ300J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	316	engine	CCFJ350J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	316	engine	CCFJ400J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	316	engine	CCFJ450J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	316	engine	CCFJ500J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	316	engine	CCFJ350J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	316	engine	CCFJ400J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	316	engine	CCFJ450J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	316	engine	CCFJ500J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	316	engine	CCFJ350J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	316	engine	CCFJ400J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	316	engine	CCFJ350J-W#	OK trang bỏ hẳn
+A	weichai-heavy-machinery	316	engine	CCFJ400J-W#	OK trang bỏ hẳn
+E	sunkings	417	alternator	SHX750	còn bản ghi; power=prime:600kW/750kVA standby:760kW/950kVA
+E	tecgen-fujian	352	engine	KTA50-G15X	còn bản ghi; power=∅
+E	tecgen-fujian	353	engine	4Z2.7-G12	còn bản ghi; power=∅
+E	tecgen-fujian	353	alternator	TGI184S16	còn bản ghi; power=∅
+E	tecgen-fujian	413	engine	KTA50-G15X	còn bản ghi; power=∅
+E	tecgen-fujian	437	engine	4Z2.7-G21	còn bản ghi; power=∅
+E	tecgen-fujian	437	alternator	TGI184S16	còn bản ghi; power=∅
+E	tecgen-fujian	643	engine	12M26D1012E201	còn bản ghi; power=∅
+E	tecgen-fujian	655	engine	1103A-33TG2	còn bản ghi; power=∅
+E	tecgen-fujian	655	alternator	TGI224S55	còn bản ghi; power=∅
+E	tecgen-fujian	657	engine	6LTAA8.9-G2	còn bản ghi; power=∅
+E	tecgen-fujian	657	alternator	TGI274S200	còn bản ghi; power=∅
+E	tecgen-fujian	707	engine	YC6MJ500L-D21	còn bản ghi; power=∅
+E	tecgen-fujian	740	engine	KTA50-G15X	còn bản ghi; power=∅
+E	tecgen-fujian	761	engine	WP13D440E310	còn bản ghi; power=∅
+E	tecgen-fujian	829	engine	JE493DB-04	còn bản ghi; power=∅
+E	tecgen-fujian	833	engine	R6105ZD	còn bản ghi; power=∅
+E	tecgen-fujian	833	alternator	TGI274S75	còn bản ghi; power=∅
+E	tecgen-fujian	838	engine	WP2.3CD25E200	còn bản ghi; power=∅
+E	tecgen-fujian	838	alternator	TGM-10-4	còn bản ghi; power=∅
+E	tecgen-fujian	845	engine	WP6D152E200	còn bản ghi; power=∅
+E	tecgen-fujian	852	engine	6BTA5.9-G2	còn bản ghi; power=∅
+E	tecgen-fujian	875	engine	4M06G50/5	còn bản ghi; power=∅
+E	tecgen-fujian	899	engine	KTA50-G15X	còn bản ghi; power=∅
+E	conductorjasa	127	engine	6M16G220/5	còn bản ghi; power=∅
+F	huipu-power	108	engine	SC13G355D2	disp=[]
+F	jlmech-wuhan	139	engine	12M33D1240E310	disp=[]
+G	superwatt-power	144	engine	4006-23TAG2A	prime:600kW/750kVA standby:660kW/825kVA
+G	superwatt-power	144	engine	4006-23TAG3A	prime:640kW/800kVA standby:720kW/900kVA
+G	superwatt-power	144	engine	4008TAG2A	prime:800kW/1000kVA standby:880kW/1100kVA
+G	superwatt-power	144	engine	4012-46TWG2A	prime:1000kW/1250kVA standby:1100kW/1375kVA
+G	superwatt-power	144	engine	4012-46TAG2A	prime:1200kW/1500kVA standby:1320kW/1650kVA
+G	superwatt-power	144	engine	4012-46TAG3A	prime:1350kW/1688kVA standby:1500kW/1875kVA
+G	superwatt-power	144	engine	4016TAG2A	prime:1600kW/2000kVA standby:1760kW/2200kVA
+G	superwatt-power	144	engine	4106-61TRG3	prime:1800kW/2250kVA standby:2000kW/2500kVA
+G	superwatt-power	145	engine	1506A-E88TAG2	prime:180kW/225kVA standby:200kW/250kVA
+G	superwatt-power	145	engine	1506A-E88TAG3	prime:200kW/250kVA standby:220kW/275kVA
+G	superwatt-power	145	engine	1506A-E88TAG5	prime:240kW/300kVA standby:264kW/330kVA
+G	superwatt-power	145	engine	2206C-E13TAG2	prime:280kW/350kVA standby:320kW/400kVA
+G	superwatt-power	145	engine	2206C-E13TAG3	prime:320kW/400kVA standby:360kW/450kVA
+G	superwatt-power	145	engine	2506C-E15TAG1	prime:360kW/450kVA standby:400kW/500kVA
+G	superwatt-power	145	engine	2506C-E15TAG2	prime:400kW/500kVA standby:440kW/550kVA
+G	superwatt-power	145	engine	2806C-E18TAG1A	prime:480kW/600kVA standby:520kW/650kVA
+G	superwatt-power	145	engine	2806A-E18TAG2	prime:520kW/650kVA standby:560kW/700kVA
+G	superwatt-power	145	engine	4006-23TAG2A	prime:600kW/750kVA standby:660kW/825kVA
+G	superwatt-power	145	engine	4006-23TAG3A	prime:640kW/800kVA standby:720kW/900kVA
+G	superwatt-power	145	engine	4008TAG2A	prime:800kW/1000kVA standby:880kW/1100kVA
+G	superwatt-power	145	engine	4012-46TWG2A	prime:1000kW/1250kVA standby:1100kW/1375kVA
+G	superwatt-power	145	engine	4012-46TAG2A	prime:1200kW/1500kVA standby:1320kW/1650kVA
+G	superwatt-power	145	engine	4012-46TAG3A	prime:1350kW/1688kVA standby:1500kW/1875kVA
+G	superwatt-power	145	engine	4016TAG2A	prime:1600kW/2000kVA standby:1760kW/2200kVA
+G	superwatt-power	145	engine	4106-61TRG3	prime:1800kW/2250kVA standby:2000kW/2500kVA
+G	superwatt-power	149	engine	404A-22G1	prime:16kW/20kVA standby:18kW/22.5kVA
+G	superwatt-power	149	engine	404D-22TG	prime:22kW/27.5kVA standby:24kW/30kVA
+G	superwatt-power	149	engine	1104A-44TG1	prime:52kW/65kVA standby:58kW/72.5kVA
+G	superwatt-power	149	engine	1104A-44TG2	prime:64kW/80kVA standby:70kW/87.5kVA
+G	superwatt-power	149	engine	1104C-44TAG2	prime:72kW/90kVA standby:80kW/100kVA
+G	superwatt-power	149	engine	1104C-44TAG2	prime:80kW/100kVA standby:88kW/110kVA
+G	superwatt-power	149	engine	1106A-70TG1	prime:108kW/135kVA standby:120kW/150kVA
+G	superwatt-power	149	engine	1106A-70TAG2	prime:120kW/150kVA standby:132kW/165kVA
+G	superwatt-power	149	engine	1106A-70TAG3	prime:144kW/180kVA standby:160kW/200kVA
+G	superwatt-power	149	engine	1106A-70TAG4	prime:160kW/200kVA standby:176kW/220kVA
+G	superwatt-power	187	engine	4006-23TAG2A	prime:600kW/750kVA standby:660kW/825kVA
+G	superwatt-power	187	engine	4006-23TAG3A	prime:640kW/800kVA standby:720kW/900kVA
+G	superwatt-power	187	engine	4008TAG2A	prime:800kW/1000kVA standby:880kW/1100kVA
+G	superwatt-power	187	engine	4012-46TWG2A	prime:1000kW/1250kVA standby:1100kW/1375kVA
+G	superwatt-power	187	engine	4012-46TAG2A	prime:1200kW/1500kVA standby:1320kW/1650kVA
+G	superwatt-power	187	engine	4012-46TAG3A	prime:1350kW/1688kVA standby:1500kW/1875kVA
+G	superwatt-power	187	engine	4016TAG2A	prime:1600kW/2000kVA standby:1760kW/2200kVA
+G	superwatt-power	187	engine	4106-61TRG3	prime:1800kW/2250kVA standby:2000kW/2500kVA
+G	superwatt-power	199	engine	4006-23TAG2A	prime:600kW/750kVA standby:660kW/825kVA
+G	superwatt-power	199	engine	4006-23TAG3A	prime:640kW/800kVA standby:720kW/900kVA
+G	superwatt-power	199	engine	4008TAG2A	prime:800kW/1000kVA standby:880kW/1100kVA
+G	superwatt-power	199	engine	4012-46TWG2A	prime:1000kW/1250kVA standby:1100kW/1375kVA
+G	superwatt-power	199	engine	4012-46TAG2A	prime:1200kW/1500kVA standby:1320kW/1650kVA
+G	superwatt-power	199	engine	4012-46TAG3A	prime:1350kW/1688kVA standby:1500kW/1875kVA
+G	superwatt-power	199	engine	4016TAG2A	prime:1600kW/2000kVA standby:1760kW/2200kVA
+G	superwatt-power	199	engine	4106-61TRG3	prime:1800kW/2250kVA standby:2000kW/2500kVA
+G	superwatt-power	211	engine	4006-23TAG2A	prime:600kW/750kVA standby:660kW/825kVA
+G	superwatt-power	211	engine	4006-23TAG3A	prime:640kW/800kVA standby:720kW/900kVA
+G	superwatt-power	211	engine	4008TAG2A	prime:800kW/1000kVA standby:880kW/1100kVA
+G	superwatt-power	211	engine	4012-46TWG2A	prime:1000kW/1250kVA standby:1100kW/1375kVA
+G	superwatt-power	211	engine	4012-46TAG2A	prime:1200kW/1500kVA standby:1320kW/1650kVA
+G	superwatt-power	211	engine	4012-46TAG3A	prime:1350kW/1688kVA standby:1500kW/1875kVA
+G	superwatt-power	211	engine	4016TAG2A	prime:1600kW/2000kVA standby:1760kW/2200kVA
+G	superwatt-power	211	engine	4106-61TRG3	prime:1800kW/2250kVA standby:2000kW/2500kVA
+G	superwatt-power	223	engine	4006-23TAG2A	prime:600kW/750kVA standby:660kW/825kVA
+G	superwatt-power	223	engine	4006-23TAG3A	prime:640kW/800kVA standby:720kW/900kVA
+G	superwatt-power	223	engine	4008TAG2A	prime:800kW/1000kVA standby:880kW/1100kVA
+G	superwatt-power	223	engine	4012-46TWG2A	prime:1000kW/1250kVA standby:1100kW/1375kVA
+G	superwatt-power	223	engine	4012-46TAG2A	prime:1200kW/1500kVA standby:1320kW/1650kVA
+G	superwatt-power	223	engine	4012-46TAG3A	prime:1350kW/1688kVA standby:1500kW/1875kVA
+G	superwatt-power	223	engine	4016TAG2A	prime:1600kW/2000kVA standby:1760kW/2200kVA
+G	superwatt-power	223	engine	4106-61TRG3	prime:1800kW/2250kVA standby:2000kW/2500kVA
+G	huayuan-weifang	117	engine	395D	standby:16.5kW/·kVA prime:15kW/·kVA
+G	huayuan-weifang	117	engine	495D	standby:22kW/·kVA prime:20kW/·kVA
+G	huayuan-weifang	117	engine	K4100D	standby:26.5kW/·kVA prime:24kW/·kVA
+G	huayuan-weifang	117	engine	K4100ZD	standby:33kW/·kVA prime:30kW/·kVA
+G	huayuan-weifang	117	engine	R4105D	standby:44kW/·kVA prime:40kW/·kVA
+G	huayuan-weifang	117	engine	R4105ZD	standby:55kW/·kVA prime:50kW/·kVA
+G	huayuan-weifang	117	engine	R6105AZD	standby:82.5kW/·kVA prime:75kW/·kVA
+G	huayuan-weifang	117	engine	R6105AZLD	standby:110kW/·kVA prime:100kW/·kVA
+G	huayuan-weifang	117	engine	R6105IZLD	standby:130kW/·kVA prime:120kW/·kVA
+G	huayuan-weifang	117	engine	R6113ZLD	standby:165kW/·kVA prime:150kW/·kVA
+G	huayuan-weifang	117	engine	6126ZLD3	standby:198kW/·kVA prime:180kW/·kVA
+G	huayuan-weifang	117	engine	6126ZLD4	standby:220kW/·kVA prime:200kW/·kVA
+G	huayuan-weifang	117	engine	G128ZLD1	standby:275kW/·kVA prime:250kW/·kVA
+G	huayuan-weifang	117	engine	12V135AZD	standby:330kW/·kVA prime:300kW/·kVA
+G	huayuan-weifang	117	engine	12V135AZLD	standby:385kW/·kVA prime:350kW/·kVA
+G	huayuan-weifang	117	engine	12V135BZLD	standby:440kW/·kVA prime:400kW/·kVA
+G	huayuan-weifang	117	engine	12V135BZLD-2	standby:495kW/·kVA prime:450kW/·kVA
+G	huayuan-weifang	117	engine	12V135BZLD-1	standby:550kW/·kVA prime:500kW/·kVA
+G	huayuan-weifang	119	engine	495D	standby:16.5kW/·kVA prime:15kW/·kVA
+G	huayuan-weifang	119	engine	6126ZLD4	standby:220kW/·kVA prime:200kW/·kVA
+G	huayuan-weifang	121	engine	6190ZLD	standby:550kW/·kVA prime:500kW/·kVA
+G	huayuan-weifang	121	engine	Z8V190	standby:605kW/·kVA prime:550kW/·kVA
+G	huayuan-weifang	121	engine	8190ZLC	standby:770kW/·kVA prime:700kW/·kVA
+G	huayuan-weifang	121	engine	Z12V190D	standby:880kW/·kVA prime:800kW/·kVA
+G	huayuan-weifang	121	engine	Z12V190BD7	standby:990kW/·kVA prime:900kW/·kVA
+G	huayuan-weifang	121	engine	A12V190ZL	standby:1100kW/·kVA prime:1000kW/·kVA
+G	huayuan-weifang	121	engine	H12V190ZL	standby:1650kW/·kVA prime:1500kW/·kVA
+G	huayuan-weifang	121	engine	H16V190ZL	standby:2200kW/·kVA prime:2000kW/·kVA
