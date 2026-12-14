@@ -12,6 +12,8 @@ Luật đúng brief: (1) tờ hãng đúng mã có số → phiếu NCC KHÁC tr
 - Đáng xem: 4012-46TAG2A / TAG3A / TWG2A / TWG3A tờ [1022]/[1099] 12,8:1 thắng 13 × 10–11 NCC và 13,6 × 4–5 (528 dòng loại ở HSMT 13,5 / 14:1); 1106A-70TAG2 tờ [1007] 18,2 thắng 16 × 8 NCC (có fg-wilson) — đúng luật Khoa chốt, số tờ đã soát #1696 (ô nén 1106A-70 là ô tác giả tách cột, chưa ai xem PDF: câu C2).
 **Câu cần Khoa:** C1 (chặn #1696 một phần): IB2300089882#0 18,0:1 ↔ tờ 18,2 — đề xuất A giữ cách so có sẵn (đóng, như main). C2 (không chặn): xem PDF ô nén 1106A-70 [1007] trước khi merge. Không gửi được tin cho phiên điều phối (bị từ chối quyền liên phiên, không lách).
 
+**"Provisional" (Khoa 15/12/2026 qua điều phối: vẫn dùng, ghi rõ số tạm):** ghi chú sẵn có ĐÃ có ở cả 4 tờ — tệp nguồn `suppliers/sources/perkins/1060.md` (5008A-E30TAG, dòng 170), `1061.md` (5006A-E23TAG, dòng 167), `1116.md` (5006AC-E23TAG, dòng 164), `1117.md` (5008AC-E30TAG, dòng 170), mục "Theo từng mã" do `perkins-sheets.mjs` ghi: "Tờ có dấu chìm "Provisional" (số tạm của hãng)." (cờ `provisional` của GROUP). KHÔNG hiện trên màn: web không vẽ chữ tệp nguồn (`SHOW_SRC = false`, mục Nguồn chỉ link); bảng `specTables` (tiêu đề "Datasheet: <mã> — Perkins") và mục nguồn không có trường ghi chú; màn Thông số / Gợi ý hiện số như số chính thức. Không thêm trường, không đổi tiêu đề bảng (tiêu đề là chỗ `modelFacts` đọc mã + cờ `sheet`; đổi là đổi dữ liệu Gợi ý, phải đo lại). Muốn hiện trên màn thì cần việc mới (trường / nhãn), chờ Khoa. SHA không đổi vì việc này.
+
 ---
 ## Chi tiết
 
