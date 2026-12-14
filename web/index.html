@@ -460,6 +460,9 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
 @media (max-width:640px){.filtrows>.gsfilt{flex:1 1 100%;grid-template-columns:repeat(2,minmax(0,1fr))}.gsfilt>#gsQ,.gsfilt>#catQ,.gsfilt>.gspow{grid-column:1/-1}.gsfilt>input,.gsfilt>select,.gspow{height:40px}.gsfilt>select{padding:6px 8px}.gsfilt>.gspow{order:1}.gsinfo{grid-column:1/-1;order:2}.filttg+.filtrows .gsinfo:has(:is(#gsClear,#catClear)[hidden]){display:none}}
 /* Bộ lọc tab Động cơ (loc-dong-co, Khoa 14/12/2026): cùng lưới .gsfilt; ô tỉ số nén "từ – đến" + ô "chưa ghi" trong một khung .gspow. */
 .gsfilt>select[id^="cat"]{max-width:none!important}.lkcompr .lkdash{flex:none;color:var(--muted)}.lkcompr input[type=number]:disabled{opacity:.45}
+/* Ba dòng (Khoa 14/12/2026 "chỉ còn 3 dòng"): khung lọc rộng ≥ 900 px thì 7 cột; ô tìm, Tổ máy cần, Tỉ số nén rộng 2 cột; dòng "N model / Xoá lọc" vào 2 ô trống cuối dòng 3. Hẹp hơn giữ 4 cột, điện thoại 2 cột như cũ. */
+.filtrows:has(>.lkfilt){container-type:inline-size}
+@container (min-width:900px){.gsfilt.lkfilt{grid-template-columns:repeat(7,minmax(0,1fr))}.lkfilt>#catQ,.lkfilt>.gspow{grid-column:span 2}.lkfilt>.gsinfo{grid-column:span 2}}
 /* Tờ riêng của một tổ máy trong chi tiết Tổ máy (ba-viec-man-hinh, Khoa 12/12/2026): nhãn | giá trị nguyên văn, tờ dài gập phần sau. */
 .tmsheetkv{display:grid;grid-template-columns:minmax(90px,38%) minmax(0,1fr);gap:2px 10px;margin:4px 0}.tmsheetkv dt{color:var(--dim);overflow-wrap:anywhere}.tmsheetkv dd{margin:0;overflow-wrap:anywhere}.tmsheetkv .tmsheetfull{grid-column:1/-1}.tmsheetkv .tmsheethead{font-weight:600}
 :is(.tmsheetmore,.tmempty)>summary{cursor:pointer;color:var(--violet);min-height:28px;display:flex;align-items:center}
@@ -4776,7 +4779,7 @@ function renderCatalog() {
   // Tab Động cơ (loc-dong-co, Khoa 14/12/2026): lưới như tab Tổ máy (.gsfilt), thêm bảy ô lọc và nút "Xoá lọc"; tab khác giữ hai hàng cũ.
   const lk = catView.kind === "engine" && catLkOn();
   const filt = lk
-    ? h`<div class="gsfilt">
+    ? h`<div class="gsfilt lkfilt">
       <input type="search" id="catQ" placeholder="Tìm model, hãng, model tổ máy..." aria-label="Tìm động cơ" value="${f.q}">
       ${raw(selMake + selBrand + selMade)}
       <div class="gspow" id="catPowerBox" role="group" aria-label="Tổ máy cần" title="Lấy model có tổ máy công suất từ số cần đến cao hơn 35%">
