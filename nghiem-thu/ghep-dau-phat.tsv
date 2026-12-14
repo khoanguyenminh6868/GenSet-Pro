@@ -1,0 +1,17 @@
+gói	hạng_trước	hạng_sau	động_cơ	ncc	n	đầu_phát_trước	đầu_phát_sau	code_ghép	chip_trước	chip_sau	ghi_chú
+IB2600626251	1	1	4DX21-53D-HMS20W	acepow-fuan	139	BC184J	BC184J		Cấu hình ghép	Cấu hình ghép	
+IB2600626251	2	2	4DX21-53D-HMS20W	landtop-fuzhou	120	LTP184S-32	LTP184S-32		Cấu hình ghép	Cấu hình ghép	
+IB2600626251	3	3	YCD4V22D-55	kaihua-genset	111	TAL 042 E	TAL 042 E		Cấu hình ghép	Cấu hình ghép	
+IB2600626251	4	4	QC4102D	landtop-fuzhou	118	LTP184S-32	LTP184S-32		Cấu hình ghép	Cấu hình ghép	
+IB2600626251	5	5	QC4105D	elitech-power	1001	TAL 042 E	TAL 042 E		Cấu hình ghép	Cấu hình ghép	
+IB2600626251	6	6	DP024CAP	aosif	104				Cấu hình ghép + Thiếu đầu phát	Thiếu đầu phát	Đầu phát ghép: code thử 3 ứng viên của lượt, không ghép: TAL 042 E tờ hãng 40 kVA (cột liên tục) < 43 kVA cần; LSA 42.3 S5 tờ hãng 40 kVA (cột liên tục) < 43 kVA cần; PI144J tờ hãng 40 kVA (cột liên tục) < 43 kVA cần (công suất liên tục của dòng 43 kVA, HSMT 40 kVA).
+IB2600626251	7	7	4TNV98	elitech-power	10576		TAL 042 E	có	Cấu hình ghép + Thiếu đầu phát	Cấu hình ghép	
+IB2600626251	8	8	Y4110D	bobig-power	424	BW-224C	BW-224C		Cấu hình ghép	Cấu hình ghép	
+IB2600603983	1	1	6M31G825/5	voltgent	110	LSA 49.3 M8	LSA 49.3 M8		Cấu hình ghép	Cấu hình ghép	
+IB2600603983	2	2	2806A-E18TTAG4	generatordieselchina	125	LSA 49.3 M8	LSA 49.3 M8		Cấu hình ghép	Cấu hình ghép	
+IB2600603983	3	3	6M31G900/5	voltgent	110	LSA 49.3 M8	LSA 49.3 M8		Cấu hình ghép	Cấu hình ghép	
+IB2600603983	4	4	V20 TE2	legapower	109	LSA 49.3 M8	LSA 49.3 M8		Cấu hình ghép	Cấu hình ghép	
+IB2600603983	5	5	S6R2-PTAA-C	fdk-energy	1117	LSA 49.3 M8	LSA 49.3 M8		Cấu hình ghép	Cấu hình ghép	
+IB2600603983	6	6	VAT28-G6	penlucky	102	LSA 49.3 M8	LSA 49.3 M8		Cấu hình ghép	Cấu hình ghép	
+IB2600603983	7	7	12V2000G63	rise-power	118	LSA 49.3 M8	LSA 49.3 M8		Cấu hình ghép	Cấu hình ghép	
+IB2600603983	8	8	TWD1645GE-B	walter-yangzhou	111	LSA 49.3 M8	LSA 49.3 M8		Cấu hình ghép	Cấu hình ghép	
