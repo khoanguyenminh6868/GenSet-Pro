@@ -67,8 +67,13 @@ test("ca ngược: số của CHÍNH NCC của dòng trái tờ và khớp HSMT 
   const r = run([sheet, ...base], "Tỷ số nén: 19,3:1");
   assert.deepEqual(kept(r), ["ncc-a", "ncc-b"]);
   assert.deepEqual(out(r, "compr"), ["ncc-c"]);
-  // Cả tờ lẫn số của chính dòng khác HSMT → loại (không còn "mâu thuẫn → giữ").
-  assert.deepEqual(out(run([sheet, ...base], "Tỷ số nén: 17:1"), "compr"), ["ncc-a", "ncc-b", "ncc-c"]);
+  // Cả tờ lẫn số của chính dòng khác HSMT → loại (không còn "mâu thuẫn → giữ"); lý do nói rõ.
+  const r17 = run([sheet, ...base], "Tỷ số nén: 17:1");
+  assert.deepEqual(out(r17, "compr"), ["ncc-a", "ncc-b", "ncc-c"]);
+  assert.match(r17.dropped.find((d) => d.u.supplierId === "ncc-a").why.join(" | "), /tỉ số nén 18\.2:1 \/ 19\.3:1, HSMT ghi 17:1 \(theo tờ hãng đúng mã, số NCC khác trái tờ không tính, ncc-a ghi khác tờ: tờ lẫn số của ncc-a đều khác HSMT\)/);
+  // Chỉ chính NCC trái tờ (không NCC khác): lý do vẫn nói (lees-power TAD1344GE-B 18,5 ↔ tờ Volvo Penta 18,1, HSMT 16,5:1).
+  const solo = run([sheet, sup("ncc-a", [row("a-1", "19.3:1")])], "Tỷ số nén: 17:1");
+  assert.match(solo.dropped[0].why.join(" | "), /\(theo tờ hãng đúng mã, ncc-a ghi khác tờ: tờ lẫn số của ncc-a đều khác HSMT\)/);
 });
 
 test("không tờ hãng / nhiều tờ hãng khác số: giữ cách cũ (mâu thuẫn → giữ dòng)", () => {

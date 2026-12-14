@@ -3074,8 +3074,8 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const stdMaj = (d, key) => STD.voteOf(d.all, key, { geo: geoVoteOn() ? d.geo : null, voter: d.voter, tally: CAT.tally });
       // Tờ hãng đúng mã thắng số NCC khác (tỉ số nén, dung tích; STD.sheetKeep, soát #1696). Phiếu tờ: fact `sheet` (đường cũ) hoặc
       // phiếu bản chuẩn của NCC có tờ đó mà số khớp số tờ đến độ làm tròn (bản chuẩn không ghi mục nào là của tờ). `sheetUsed`: khoá
-      // mà luật đã bỏ phiếu NCC khác (ghi vào lý do).
-      const sheetUsed = new Set();
+      // mà luật đã bỏ phiếu NCC khác hoặc chính NCC của dòng ghi khác tờ (`split`) → kết quả sheetKeep, ghi vào lý do (bySheet).
+      const sheetUsed = new Map();
       const ownVote = (f) => (f.supplierId ?? u.supplierId) === u.supplierId;
       const sheetSide = (all, fs, key, read, tag = key) => {
         const sf = fs.filter((f) => f.sheet && f.key === key);
@@ -3084,10 +3084,14 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
         if (sv.some((x) => typeof x !== "number" || !Number.isFinite(x))) return null;
         const isSheet = ([f, x]) => (f.sheet ? sf.includes(f) : ids.has(f.supplierId) && typeof x === "number" && sv.some((v) => STD.roundCompat(x, v)));
         const r = STD.sheetKeep(all, isSheet, ownVote);
-        if (r?.dropped) sheetUsed.add(tag);
+        if (r && (r.dropped || r.split)) sheetUsed.set(tag, r);
         return r;
       };
-      const bySheet = (k) => (sheetUsed.has(k) ? " (theo tờ hãng đúng mã, số NCC khác trái tờ không tính)" : "");
+      const bySheet = (k) => {
+        const r = sheetUsed.get(k);
+        if (!r) return "";
+        return ` (theo tờ hãng đúng mã${r.dropped ? ", số NCC khác trái tờ không tính" : ""}${r.split ? `, ${u.supplierId} ghi khác tờ: tờ lẫn số của ${u.supplierId} đều khác HSMT` : ""})`;
+      };
       const below = (key, min, read) => {
         if (sx && (key === "cyl" ? sx.cyl : key === "disp" ? sx.disp : null)) {
           let d = stdAll(key);
