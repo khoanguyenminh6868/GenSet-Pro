@@ -3,10 +3,10 @@
 // không cộng không trừ; 380 ↔ 400 ↔ 415 V cùng mức (≤ 10 %, như currentChecks); điện áp của tổ máy / đầu phát, không của động cơ.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { candidates, hintsOf, voltNeedOf, rowVoltsOf, voltFitOf, voltChecks, scoreOf, voltPoints } from "./config-bot.mjs";
+import { candidates, hintsOf, voltNeedOf, rowVoltsOf, voltFitOf, voltChecks, scoreOf, voltPoints, rowPhaseOf, sizesOf, runsOf, capacity } from "./config-bot.mjs";
 
 const C = globalThis.GenbidCatalog;
-const fit = (need, u) => voltFitOf(need, rowVoltsOf(u))?.fit ?? null;
+const fit = (need, u) => voltFitOf(need, rowVoltsOf(u), rowPhaseOf(u)?.phase ?? null)?.fit ?? null;
 const V380 = { phase: 3, volts: [380] }, V220 = { phase: 1, volts: [220] };
 
 test("voltNeedOf: điện áp của tổ máy, không của ắc quy / ổn định / ATS / cáp", () => {
@@ -40,6 +40,80 @@ test("rowVoltsOf + voltFitOf: hai bản điện áp của một tổ máy westin
   // Một pha: điện áp pha
   assert.equal(fit(V220, { specs: [{ key: "voltage", value: "230V" }] }), "match");
   assert.equal(fit(V220, { specs: [{ key: "voltage", value: "120V" }] }), "off");
+});
+
+// Soát #1717 D1 (đề xuất chờ Khoa, cau-hoi/soat-1695-1716-1717.md C2): HSMT một pha, dòng chỉ ghi điện áp của HỆ ba pha không khớp, trừ khi
+// chính dòng có căn cứ một pha; không rõ pha → không so (0 điểm).
+test("D1: HSMT một pha — hệ ba pha '400/230 V' chỉ khớp khi dòng có căn cứ một pha", () => {
+  const v = (value, extra = {}) => ({ specs: [{ key: "voltage", value }], ...extra });
+  for (const s of ["400/230V", "415/240V", "220/380V", "127/220V", "230V/400V", "380-415V", "400/230 V, 50 Hz"]) assert.equal(fit(V220, v(s)), null, s);
+  // Ô ghi một mình điện áp một pha / dải một pha: khớp như cũ (không cần căn cứ pha)
+  for (const s of ["230V", "220V", "240V", "220-240V", "220~240 V", "230V; 400/230V"]) assert.equal(fit(V220, v(s)), "match", s);
+  assert.equal(fit(V220, v("110V")), "off");
+  // Dòng có căn cứ một pha (tiêu đề bảng "Single phase"): hệ "400/230" so qua điện áp pha như cũ
+  const one = { header: ["| Model | Single phase |"] };
+  assert.equal(rowPhaseOf(v("400/230V", one))?.phase, 1);
+  assert.equal(fit(V220, v("400/230V", one)), "match");
+  assert.equal(fit(V220, v("127/220V", one)), "match");
+  // Căn cứ ba pha: không so qua điện áp pha (pha lệch đã bị luật số pha trừ −600)
+  assert.equal(fit(V220, v("400/230V", { header: ["| Model | 3 Phase |"] })), null);
+  // Ca ngược: HSMT ba pha không đổi — "400/230" khớp 380 V dù dòng có / không có căn cứ pha
+  assert.equal(fit(V380, v("400/230V")), "match");
+  assert.equal(fit(V380, v("400/230V", one)), "match");
+  assert.equal(fit(V380, v("230V")), null);
+});
+
+test("D1: candidates — gói một pha không cộng cho dòng chỉ ghi hệ ba pha", () => {
+  const rows = [sup("he3", ["| a-1 | 10 | 8 | 3TNV88 | S0L1 | 400/230V |"]), sup("mot", ["| b-1 | 10 | 8 | 3TNV88 | S0L1 | 230V |"]), sup("trong", ["| c-1 | 10 | 8 | 3TNV88 | S0L1 | - |"])];
+  const go = (t) => candidates(C.build(rows), { value: 10, unit: "kVA" }, free(t), { suppliers: rows });
+  const r = go("Điện áp: 220V, 1 pha"), base = go("Máy 1 pha");
+  assert.equal(r.all.length, 3);
+  assert.equal(scoreOfId(r, "he3"), scoreOfId(base, "he3"));                  // không cộng, không trừ
+  assert.equal(scoreOfId(r, "mot") - scoreOfId(base, "mot"), voltPoints());   // "230V" một mình vẫn khớp
+  assert.equal(scoreOfId(r, "trong"), scoreOfId(base, "trong"));
+  assert.ok(!r.all.find((x) => x.u.supplierId === "he3").why.some((w) => /khớp HSMT|lệch HSMT/.test(w)));
+});
+
+// Soát #1717 D2: gói nhiều cỡ — điện áp cần theo pha cuối và chữ của hạng mục, không theo cả gói.
+test("D2: hạng mục một pha của gói nhiều cỡ không nhận điện áp ba pha của hạng mục khác", () => {
+  const text = ["Chương V. Yêu cầu kỹ thuật",
+    "Mục 1 - Máy phát điện 15 kVA 1 pha: Công suất liên tục ≥ 15 kVA; Điện áp 240V, 1 pha; tần số 50Hz",
+    "Mục 2 - Máy phát điện 100 kVA 3 pha: Công suất liên tục ≥ 100 kVA; Điện áp 416/240V, 3 pha; tần số 50Hz"].join("\n");
+  const name = "Mua máy phát điện", runs = runsOf(sizesOf(["15 kVA, 100 kVA", name], name, text), text, () => capacity([name]));
+  const by = Object.fromEntries(runs.map((r) => [r.cap.value, hintsOf(text, "", r.sizing)]));
+  assert.equal(by[15].phase, 1);
+  assert.deepEqual([by[15].volt?.phase, by[15].volt?.volts], [1, [240]]);     // trước: 3 pha 416 V
+  assert.equal(by[100].phase, 3);
+  assert.deepEqual([by[100].volt?.phase, by[100].volt?.volts], [3, [416]]);   // ca ngược: hạng mục ba pha giữ
+  // Hạng mục không gắn điện áp nào của chính nó, dòng điện áp thuộc hạng mục khác: không nhận
+  const t2 = ["Chương V. Yêu cầu kỹ thuật", "Mục 1 - Máy phát điện 2500 kVA: Công suất liên tục ≥ 2500 kVA; Điện áp 6300V, 3 pha",
+    "Mục 2 - Máy phát điện 750 kVA: Công suất liên tục ≥ 750 kVA; 3 pha"].join("\n");
+  const r2 = runsOf(sizesOf(["2500 kVA, 750 kVA", name], name, t2), t2, () => capacity([name]));
+  const h750 = hintsOf(t2, "", r2.find((r) => r.cap.value === 750).sizing), h2500 = hintsOf(t2, "", r2.find((r) => r.cap.value === 2500).sizing);
+  assert.equal(h750.volt, undefined);
+  assert.deepEqual(h2500.volt?.volts, [6300]);
+  // Gói một cỡ: như cũ (chữ cả gói, pha cả gói)
+  assert.deepEqual(hintsOf("Chương V. Yêu cầu kỹ thuật\nĐiện áp: 230V, 1 pha").volt?.volts, [230]);
+});
+
+// Soát #1717 D3: dòng điện áp của thiết bị khác không là điện áp tổ máy.
+test("D3: không đọc điện áp từ MCCB / cầu dao / tủ trung thế / chuyển tần số / tụ bù / điện áp vào, thứ cấp, lưới, điều khiển", () => {
+  for (const t of ["Thiết bị đóng cắt bảo vệ (MCCB): điện áp 220Vac hoặc 230Vac", "MCCB 200A: Điện áp định mức: 415V", "ACB có điện áp làm việc định mức 690V AC",
+    "Cầu dao đảo chiều 150A: tần số 50Hz, điện áp 660V", "Tủ trung thế 7,2kV: điện áp định mức ≥ 7,2kV", "Máy cắt 6kV: điện áp làm việc ≥6,3kV",
+    "Bộ chuyển tần số 50Hz sang 400Hz: Điện áp vào 3 pha 380 V", "Biến tần: điện áp 380V", "Lắp đặt hệ thống tụ bù; cấp điện áp 0,4kV",
+    "Điện áp đầu vào: 230-400V ± 15 V", "Điện áp vào: 220V/50Hz", "Input voltage: 400VAC", "Điện áp thứ cấp: 0,4kV", "Điện áp sơ cấp: 22kV",
+    "Đo đếm hiển thị điện áp lưới 1 pha, 3 pha (0-600V)", "Điện áp điều khiển: 220VAC", "Control voltage: 230V", "Điện áp cuộn coil: 220VAC",
+    "Thí nghiệm tụ điện, điện áp định mức ≤ 1000V", "Thử điện áp xoay chiều tăng cao 2,4kV (4Uo) trong 04 giờ", "Điện áp: 3x160 tới 690 V"])
+    for (const ph of [3, 1]) assert.equal(voltNeedOf(t, ph), null, `${ph}p ${t}`);
+  // Ca ngược: dòng của tổ máy vẫn đọc — kể cả cột "CB" (cơ bản) của bảng tiêu chí, "điện áp trung thế 6,3 kV", "Điện áp ra"
+  assert.deepEqual(voltNeedOf("4 Cấp điện áp 220/380 V - 230/400 V CB Kiểm tra tài liệu của hãng", 3)?.volts, [380, 400]);
+  assert.deepEqual(voltNeedOf("Máy phát điện 2500 kVA: Điện áp ra 6.3kV; hệ số công suất ≥0.8", 3)?.volts, [6300]);
+  assert.deepEqual(voltNeedOf("Đầu phát: điện áp trung thế 6,3 kV, 3 pha", 3)?.volts, [6300]);
+  assert.deepEqual(voltNeedOf("Máy phát điện 100KVA: Điện áp 230/400VAC, 3 pha - 4 dây; tần số 50Hz.", 3)?.volts, [400]);
+  // Dòng thiết bị khác từng làm hai mức xung đột (null); nay bỏ nên còn điện áp tổ máy
+  assert.deepEqual(voltNeedOf("Máy phát điện 100KVA: Điện áp 230/400VAC, 3 pha\nCầu dao đảo chiều 150A: điện áp 660V", 3)?.volts, [400]);
+  // Gói chỉ có điện áp từ dòng MCCB: không có điện áp cần
+  assert.equal(hintsOf("Chương V. Yêu cầu kỹ thuật\nThiết bị đóng cắt bảo vệ (MCCB): điện áp 1 pha 220/230Vac, 3 pha 380/400Vac\nMáy phát 3 pha 50 kVA").volt, undefined);
 });
 
 // candidates: hai NCC cùng động cơ / đầu phát, một ghi 380/220 V, một 127/220 V, một không ghi.
