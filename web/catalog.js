@@ -9060,6 +9060,14 @@
     // số pha của TỔ MÁY (`phase`) giữ (trường của phần khác, tờ đầu phát không nói về tổ máy). Test `to-hang-n1-n3.test.mjs`.
     { supplierId: "gfe-power", n: 1038, genset: "GFE55BSC", line: "| Phase / Poles | 3-Phase / 4-Pole", act: "dropspec", keys: ["altPhase"], khoa: "Khoa 07/12/2026 (luật tờ hãng; điều phối 08/12/2026, soát #1361 N2)",
       why: "[gfe-power n1038 S1L2-R1] tờ hãng S1L2-R1 (stamford-avk-china n1085; gfe-power n1040 \"Single Phase Efficiency Curves\") là đầu phát MỘT pha, trang tổ máy ghi 3-Phase: bỏ riêng số pha của đầu phát, không ghi số thay" },
+    // koten-ocr-2 mục 2 (Khoa duyệt 14/12/2026 qua điều phối, đã nhìn ảnh trang; test `koten-ocr-2.test.mjs`): lượt OCR cũ (ocr-specs
+    // 2026-11-04) đọc "5" thành "S" ở ba mã tổ máy; tờ in KB30D5 / KB60D5 (50HZ Baudouin, n4005) và KP180D5 (50HZ Perkins, n4014), 3 lượt
+    // OCR mới (pdf-dot-3/ocr) đọc đúng cùng 4 số công suất + mã động cơ. Chữ bảng giữ nguyên như nguồn lưu; chỉ đổi tên tổ máy của bản ghi.
+    ...[[4005, "KB30DS", "KB30D5", "| KB30DS | 24 | 30 | 26 | 33 | 4M06G35/5 | | | | |"],
+      [4005, "KB60DS", "KB60D5", "| KB60DS | 48 | 60 | 53 | 66 | 4M10G70/5 | | 4 | | Electronic |"],
+      [4014, "KP180DS5", "KP180D5", "| KP180DS5 | 144 | 180 | 160 | 200 | 1106A-70TAG3 | 274G | 6 | 7.01 | Mechanical |"]].map(([n, from, to, line]) => ({
+      supplierId: "koten-power", n, genset: from, line, act: "setgenset", from, to: [to], khoa: "Khoa 14/12/2026 (koten-ocr-2 mục 2, qua điều phối)",
+      why: `[koten-power n${n}] mã tổ máy OCR cũ đọc sai "${from}" (S thay 5): ảnh trang và 3 lượt OCR mới in ${to}` })),
   ];
   // dong-nghi-sai (chủ dự án quyết 01/12/2026, báo cáo `dieu-phoi\nghiem-thu\dong-nghi-sai.md` + `.tsv`, Q2 / Q4 / Q6 / Q7 / Q8;
   // test `suppliers/dong-nghi-sai.test.mjs`, báo cáo `sua-dong-nghi-sai.md`): block of its own, applied after ROW_EXCEPTIONS and
