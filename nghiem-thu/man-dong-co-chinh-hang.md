@@ -25,9 +25,18 @@ chuẩn tải mỗi lần mở trang).
   cả bộ 430/435 — 5 ca tải tệp (file-transfer ×3, lam-ro:67, web3:62) lỗi y như vậy trên origin/main trong container (môi trường).
 - Ảnh: `nghiem-thu/man-dong-co-chinh-hang/` (máy tính 1366 + điện thoại 375; đủ số hãng / một phần / không có), dữ liệu thử fake-shim.
 
-**Điều tra kWm (chỉ báo, không đổi):** màn in "kWm" cho mọi mục `kwm`. 6.157 mục / 1.977 động cơ; nguồn chỉ ghi "kW" (ô + nhãn cột
-không có kWm / flywheel): 5.788 mục / 1.893 động cơ (hãng 114, NCC 1.835); bằng đúng kW điện của chính dòng tổ máy: 268 mục / 217 động
-cơ (hãng 3, NCC 217). Danh sách: `man-dong-co-chinh-hang-kwm.tsv`. → C1.
+**Điều tra đơn vị (chỉ báo, không đổi; cả hai đường theo điều phối 14/12/2026):** A = nguồn ghi rõ kWm / flywheel / mechanical,
+B = nguồn ghi "kW" (ô hoặc nhãn cột công suất động cơ), C = không ghi đơn vị, H = HP / PS. Bản chuẩn (in "kWm" cho cả A, B): A 590 mục /
+232 động cơ, B 5.545 / 1.872, C 76 / 62, H 250 / 134; đường cũ khi có bản chuẩn (43 động cơ): B 20, C 1, H 44; cả màn về đường cũ (in
+chữ ô): A 640 / 242, B 4.486 / 1.716, C 977 / 494, H 49 / 45. Mục B bằng đúng kW điện của chính dòng tổ máy: 268 mục / 217 động cơ
+(hãng 3, NCC 217). Danh sách: `man-dong-co-chinh-hang-kwm.tsv` (bản chuẩn, so kW tổ máy), `man-dong-co-chinh-hang-don-vi.tsv` (cả hai
+đường, kèm mức + tốc độ). → C1 (mẫu ghi thống nhất).
+
+**Bổ sung theo điều phối 14/12/2026 (đầu nhánh df197fa9):** cách hiện mới áp cho CẢ nhóm đường cũ lẫn bản chuẩn khi biết NCC hãng (đã
+có từ 9ca41efb, `makerSplitOld`); khối gập hiện đủ mọi giá trị đường cũ, không cắt ở 8. Khi chưa biết NCC hãng (bản chuẩn lỗi / khác
+dấu — cả màn đường cũ) thì không tách được (không có dữ liệu hãng), màn hiện như trước kèm câu "Chưa tách được…". Ảnh màn Khoa gửi
+("1097 (cột Engine power/kw · 7 nhà cung cấp, 8 dòng)") là ca này hoặc model có ô khoảng chuỗi cũ trong bản chuẩn đã đăng.
+CI `api` đỏ ở 9ca41efb (`requests.test.mjs` kind=specstd chưa biết `maker` đi cùng `sup=1`): đã sửa, api 239/239.
 
 **Câu cần Khoa quyết** (`cau-hoi/man-dong-co-chinh-hang.md`, không câu nào chặn PR): C1 chữ "kWm" (đề xuất: in đơn vị như nguồn ghi);
 C2 giữ "model chưa rõ hãng" là chính hãng (đề xuất giữ); C3 ô lọc theo số hãng (đề xuất PR riêng); C4 chuyển trường đường cũ sang bản
