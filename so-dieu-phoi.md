@@ -11,21 +11,23 @@ Luật ghi sổ:
 
 Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (15/12/2026 01:25 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
+## TRẠNG THÁI HIỆN TẠI (15/12/2026 03:10 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
 
-**Merged 15/12:** #1707 Keypower 234 tờ (55b90194, chứa #1706; #1706 đóng), #1697 đầu phát ghép (3be7163e), #1686 koten OCR (3a6ff4e4), #1705 lees a5, #1704 màn Động cơ (bản chuẩn đã đăng, 614 doc có số hãng).
+**Merged 15/12:** #1698 điều tốc (e14ace35), #1710 (88f5b2da), #1707 Keypower 234 tờ (55b90194), #1697 đầu phát ghép (3be7163e), #1686 koten OCR (3a6ff4e4), #1705 lees a5, #1704 màn Động cơ.
 
 **Merged 14/12:** #1688 lees a4, #1685 chia chỗ, #1699 Keypower 85 tờ sót (nay 575 tờ), #1684 ComAp tách đời, #1690 ghép đầu phát, #1680 lees a3, #1665 lees 425 tờ, #1679 công suất (a9ad4fde), #1689 bộ nhớ, #1664 deman, #1662 westinpower, #1661 sửa nhỏ, #1663 PDF koten / kente / teksan, #1681 cách soát mới, #1669 / #1682 bộ nhớ. Phiên Khoa tự mở merge #1668, #1670–#1678, #1683.
 
 **PR đang mở**
 | PR | Việc | Phiên | Bước kế |
 |---|---|---|---|
-| #1698 | điều tốc | session_011tAj4PzMgH9SX7EtMbDbzB (chờ #1696 merge để áp 2806C = điện tử) | 959747bd chốt, top 30 xong, đang soát (soat-1698) |
+| (không PR) | 2806C = điện tử | session_011tAj4PzMgH9SX7EtMbDbzB | chờ #1696 merge rồi nhắn làm |
 | #1696 | 87 tờ Perkins | local_09edfc80 (đã dừng đo trên máy) | 5c05463f, phiên cloud "Soát #1696 + đo top 30" (soat-1696); ĐẠT thì merge rồi nhắn …PzMgH làm 2806C điện tử |
-| #1719 | koten OCR 2 | session_011tAj4MnqKw8tiPK8Nj199i (trang-thai/koten-ocr-2.md) | base đã đổi sang main, đang gộp main + đo top 30 → soát |
-| #1666 / #1667 | web đợt 6, 28 NCC | session_011tAj4Sbcn7EVdjb8hK3WNe (trang-thai/web-dot-6-lan-3.md) | soát lần 2 KHÔNG ĐẠT (9 nhãn mức, máy tàu); đang sửa; Khoa đáp 15/12: huayuan giữ n120 bỏ n119 + n121; 8 trang Industrial Engine weichai-power GIỮ làm động cơ của hãng; bỏ 6 ô bore; rồi đo top 30 MỘT lần → soát; xong nhắn phiên …SXvn7 đo #1701 |
+| #1719 / #1712 | koten OCR 2 (79ffa757); Keypower 24 tờ (3bc8eb94) | tác giả đã đóng | đang soát session_011tAj4Qz2Mxxu9BSFArnc3U (soat-1719-1712) |
+| #1666 / #1667 | web đợt 6 (121cefe7 / fef3cbbe) | tác giả đã đóng | soát lần 3 session_011tAj4Rsykx3EgbUuYKbGAa (soat-1666-1667-lan-3); ĐẠT: merge #1666, đổi base #1667 sang main, rồi nhắn …SXvn7 đo #1701 |
 | #1692 / #1693 | công suất 10 dòng; sửa nhỏ | …N7C8p | đã nhắn gộp main sau #1686 + chốt SHA (trang-thai/sua-nho-1412-b.md) → soát |
-| #1695 | ComAp PR 2 | session_011tAj4MyZWBbAr9z7TbDpfY | ad7d3179 soát ĐẠT; phần sau (mô-đun, AMF20) b184824a tác giả đang đo lại → soát phần thêm rồi merge |
+| #1695 / #1716 / #1717 | ComAp mô-đun (b184824a); G7 (415405bb); điện áp (b00085ea, mức điểm chờ Khoa C3 / C4) | tác giả đã đóng | đang soát session_011tAj4RKC3BKTW2U6pxuhfn (soat-1695-1716-1717) |
+| #1713 / #1714 / #1715 | sửa dữ liệu NCC 15/12 | session_011tAj4PovrsveNoq2JtQSQw | đang đo, chờ chốt SHA |
+| #1723 | agy phần A | local_d71be0bf (đã nhắn sửa CI: winding.test 4803 ≠ 4568) | CI xanh → soát. Phần B, C cần PHIÊN MỚI trên máy, cwd wt-agy-nap (15/12 03:05 app từ chối vì Khoa đang dùng Remote Control: thử lại sau). C1–C7 Khoa ĐÃ đáp 14/12: theo đề xuất; riêng C5 Deutz + C7 MTU thêm tờ hãng thành dòng riêng, dòng NCC giữ nguyên |
 
 **Phiên không PR:** dieu-toc-hai-loai (…PX6bU, điều tra); ds-perkins-fawde (phiên trên máy, Chrome của Khoa).
 
@@ -37,14 +39,12 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 - Động cơ: #1710 (chứa #1709) đã merge 15/12 02:15 (kiểm Supplier publish đăng lại bản chuẩn); #1721 (ô lọc, 189 dòng tờ hãng, tab Tổ máy) đã đổi base sang main, cần gộp main + soát (soat-1721); số hãng còn thiếu (công suất, nước làm mát; ca 1103A-33TG1) + chữ bhp + ghi chú bot kWm: session_011tAj4Q4yjrNeDT1CGcjfRw (trang-thai/so-hang-con-thieu.md), PR chồng #1721
 - Gói IB2600626251 "Gần đạt nhất" + xếp máy mã gốc không đạt xuống sau: Khoa 14/12 TẠM BỎ QUA, không hỏi lại tới khi Khoa nhắc
 - agy lô 5 chạy từ 14/12 20:49 (một lô một lúc: script giết mọi agy khi quá giờ). XONG lô 5 → chạy LÔ 6 `genbid-work\agy\datasheet-lo6` (191 dòng: 13 động cơ Cummins / Weichai cần điều tốc, 103 Perkins, 75 FAWDE) bằng cùng lệnh Invoke-AgyRetry.ps1
-- Kiểm + nạp tờ agy còn lại: phiên trên máy local_d71be0bf-3b27-4e26-bc8c-23ddaf45733c, trang-thai/agy-nap-con-lai.md
 - lees Mitsubishi bù công suất: KHÔNG còn việc (8 / 9 máy đã có số từ tờ chữ #1665), chỉ còn LSSM2500S3 chờ Khoa
 - Lọc 13 nhóm câu cũ: session_011tAj4QTJuiFPCnFtWcXqsK → cau-hoi/cau-cu-loc.md
 - Điều tốc #1698 + 52 mã: phiên "Điều tốc: theo tờ hãng…" (trang-thai/dieu-toc-52.md); Khoa CHƯA chốt luật chung "cả hai loại", chờ kết quả điều tra
 - Bộ đọc mới 6 NCC đổi bố cục: session_011tAj4SXvn7UruaCyvVg2cD (web-dot-6-bo-cuc)
 - Ghép đầu phát theo từng dòng + quy đổi kW: …QQitM, PR sau #1690 (ghep-dau-phat-2)
 - Nạp 87 tờ Perkins: phiên trên máy local_09edfc80-d7bf-42c9-b66d-789e9f44c327 (trang-thai/perkins-87.md)
-- Keypower: #1707 đã merge, 13 dòng NCC khác bị loại là ĐÚNG; #1712 (22 tờ + 3 trang sai tên + KP-D70P + p840 / p841 + siết lại `^0\/O`): session_011tAj4MpZkhZzKe9GV1ofDj (trang-thai/keypower-22.md)
 - Khoa duyệt 15/12 00:30 (25 câu): phiên "Gợi ý: hãng G7 đọc đúng + điện áp" (trang-thai/g7-dien-ap.md, 2 PR); phiên "Sửa dữ liệu NCC 15/12" (trang-thai/sua-ncc-1512.md, PR A / B / C; mục lees LSSM2500S3 chờ #1705 merge); supermaly 61 trang + hãng máy liên quan ở …SXvn7 (PR chồng #1701; #1701 đo top 30 SAU khi #1666 / #1667 merge). Chờ Khoa: cau-hoi/anh-to-goc-1512.md (T1, T2), web-dot-6 W3
 - Khoa duyệt 15/12 00:45 (10 câu): lees 2 tờ chỉ kVA, fg-wilson P400-3 + P500-3_SA riêng (chữ 4 tờ ở nghiem-thu/fgw-4-to), PR D voltgent nén 16,8±1 + phẩy thập phân powerpack / himoinsa → phiên sua-ncc-1512; 4Z3.0-G12 + 4BTAA3.3-G14 cơ khí → #1698; AMF20 quá dòng = cần xác nhận → #1695; #1709 giữ cách tách 96/1500, 890/1500; 55 dung tích không đơn vị giữ nguyên văn; nhãn "Standy" chưa đổi bộ đọc chung.
 - Chưa giao: catalogue genmac / saonon / tide / senci / bobig
