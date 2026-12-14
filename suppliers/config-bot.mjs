@@ -6629,7 +6629,13 @@ const SAME_SHEET_KEY = new Map(SAME_SHEET.flatMap(([a, b]) => [[CAT.keyOf(a), CA
 const MECC_SAME = [
   ["ECO38-1LC", "ECO38 1L4 C"], ["ECO38-1SC", "ECO38 1S4 C"], ["ECO38-2LC", "ECO38 2L4 C"], ["ECO38-2MC", "ECO38 2M4 C"], ["ECO38-2SC", "ECO38 2S4 C"],
 ];
-const MECC_SHEET_KEY = new Map(MECC_SAME.map(([a, b]) => [CAT.keyOf(a), CAT.keyOf(b)]));
+// Khoa 14/12/2026 (cau-hoi agy-nap-con-lai C2, replaces "ECO40 / ECO43 / ECO46 not merged" above for these names only): the name without
+// "/4" is the maker's "…/4", on the maker's old 4-pole sheets (ECO40_4, ECO43N_4pole, ECO46_4.pdf: "4 POLE"). Exactly these names.
+const MECC_OLD = ["ECO40-1S", "ECO40-2S", "ECO40-3S", "ECO40-1.5L", "ECO40-2L", "ECO40-VL", "ECO43-2LN", "ECO43-VL", "ECO46-1S", "ECO46-2S", "ECO46-1L", "ECO46-1.5L", "ECO46-2L"].map((m) => [m, `${m}/4`]);
+// Khoa 14/12/2026 (C3): the Stamford dealer Generator Solutions names S5L1D-G41 on the page of sheet "S5L1D G4 … W311" and UCI224C1 on
+// the page of "ESUCI224C 311". Catalog → sheet only, these two.
+const DEALER_SAME = [["S5L1D-G41", "S5L1D-G4"], ["UCI224C1", "UCI224C"]];
+const MECC_SHEET_KEY = new Map([...MECC_SAME, ...MECC_OLD, ...DEALER_SAME].map(([a, b]) => [CAT.keyOf(a), CAT.keyOf(b)]));
 // Supplier names that hold the maker's code plus something of the supplier's own (Khoa 08/12/2026, agy-nap-con-lai): a power note
 // at the end ("LSA47.2M7/400KW", "S4L1S-F4(320KW)", "UCI274C-80KW") → the code before it; "DPC<number><letters>/<maker code>"
 // (depco-power, "DPC404F/TAL-A49-E") → the part after "/". Exactly two parts: three ("DPC224G/UCI224G/ TAL-A44-C") name two makers'

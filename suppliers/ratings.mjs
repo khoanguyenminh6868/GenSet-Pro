@@ -858,7 +858,35 @@ export function firstallRatings(text) {
 
 export const sheetRatings = (text) => [...kwiseRatings(text), ...shangyanRatings(text), ...linzRatings(text), ...firstallRatings(text)];
 
-export const ratingsOf = (text) =>[...stamfordRatings(text), ...stamfordBookRatings(text), ...lsRatings(text), ...cumminsRatings(text), ...meccRatings(text), ...sheetRatings(text)];
+// ---------- Mecc Alte, tờ bản cũ "03 / 14 ECO 40 … 4 POLE" (ECO40_4.pdf, ECO43N_4pole.pdf, ECO46_4.pdf; agy-nap-con-lai C2, 15/12/2026) ----------
+// "INDUSTRIAL RATINGS", ambient 40 °C, "| 50 Hz | CL. H ( ∆T= 125 °C) | CL. F ( ∆T= 105", "| Parallel Star | YY | 380 | 400 | 415 | IP45 | 380
+// | 400 | 415", rồi mỗi model một dòng 10 số: 3 số cấp H, 1 số IP45, 3 số cấp F, 3 hiệu suất. Chỉ đọc kVA cấp H / F theo điện áp sao song
+// song. Không đọc: cột IP45 (cấp bảo vệ khác), hiệu suất (theo tải 2/4, 3/4, 4/4), bảng STANDBY (tờ không ghi điện áp), kW (tờ không ghi).
+const MO_MODEL = /^ECO\d{2}-(?:\d(?:\.\d)?)?(?:SN|LN|VL|S|L)\/4$/;
+export function meccOldRatings(text) {
+  const L = String(text).split("\n"), out = [], pole = L.find((l) => /MECCALTE spa\b.*\|\s*4 POLE\s*$/.test(l));
+  if (!pole) return out;
+  let hz = null, head = [], volts = null;
+  for (const l of L) {
+    const hm = l.match(/^\|\s*(50|60) Hz\s*\|\s*CL\./);
+    if (hm) { hz = Number(hm[1]); head = [l]; volts = null; continue; }
+    if (/^STANDBY RATING/.test(l.trim())) break;
+    if (!hz) continue;
+    const c = cells(l);
+    if (/^Parallel Star/.test(c[0] || "")) {
+      const t = l.match(/YY\s*\|\s*(\d{3})\s*\|\s*(\d{3})\s*\|\s*(\d{3})\s*\|\s*IP45\s*\|\s*(\d{3})\s*\|\s*(\d{3})\s*\|\s*(\d{3})\b/);
+      volts = t && t.slice(1, 4).join() === t.slice(4, 7).join() ? t.slice(1, 4).map(Number) : null;
+      if (volts) head = [head[0], l];
+      continue;
+    }
+    if (!volts || !MO_MODEL.test(c[0] || "") || c.length !== 11 || !c.slice(1).every((x) => /^\d+(,\d+)?$/.test(x))) continue;
+    for (const [at, rise, cls] of [[1, "125/40°C", "H"], [5, "105/40°C", "F"]]) volts.forEach((v, i) => out.push({ part: "alternator", model: c[0], hz, duty: "Cont.", rise, cls, phase: 3, volt: v,
+      conn: "Parallel Star YY", kVA: num(c[at + i]), kW: null, eff: null, pf: 0.8, lines: [pole, ...head, l] }));
+  }
+  return out;
+}
+
+export const ratingsOf = (text) =>[...stamfordRatings(text), ...stamfordBookRatings(text), ...lsRatings(text), ...cumminsRatings(text), ...meccRatings(text), ...meccOldRatings(text), ...sheetRatings(text)];
 
 // ---------- Số cực / tốc độ của tờ đầu phát (so-cuc-dau-phat, điều phối 08/12/2026; đặc tả Gợi ý 3b.2) ----------
 // Chỉ đọc chữ tờ ghi, không suy số cực từ tốc độ hay ngược lại. CHỈ bản chuẩn gọi (spec-standard.mjs speedPolesOf), KHÔNG

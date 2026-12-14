@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { stamfordRatings, stamfordBookRatings, lsRatings, cumminsRatings } from "./ratings.mjs";
+import { stamfordRatings, stamfordBookRatings, lsRatings, cumminsRatings, meccOldRatings } from "./ratings.mjs";
 import { altColumns, sourceRatings, comboChecks, ratingsFor } from "./config-bot.mjs";
 
 // Lines as the saved Stamford UCI274C sheet has them (sources/stamford-avk-china/1002.md): the 50 Hz block runs each
@@ -207,4 +207,16 @@ test("Ratings Book: dòng \"P80 LVSI804R\" là model LVSI804R (stamford-avk-chin
   const r = stamfordBookRatings(fs.readFileSync(new URL("./sources/stamford-avk-china/2001.md", import.meta.url), "utf8")).filter((x) => /804/.test(x.model));
   assert.deepEqual([...new Set(r.map((x) => x.model))].sort(), ["LVSI804R", "LVSI804S", "LVSI804T", "LVSI804W", "LVSI804X", "LVSI804Y"]);
   for (const x of r) assert.ok(x.lines.at(-1).startsWith("P80 " + x.model) && x.lines.at(-1).includes(String(x.kVA)), x.lines.at(-1));
+});
+
+test("Mecc Alte tờ cũ 4 cực (mecc-alte n1019–1021): kVA cấp H / F theo điện áp, không đọc cột IP45; tên thiếu \"/4\" và hai tên đại lý nối một chiều (Khoa 14/12)", () => {
+  const read = (n) => meccOldRatings(fs.readFileSync(new URL(`./sources/mecc-alte/${n}.md`, import.meta.url), "utf8"));
+  assert.deepEqual([1019, 1020, 1021].map((n) => read(n).length), [84, 60, 72]);
+  const at = (l, model, hz, volt) => l.filter((x) => x.model === model && x.hz === hz && x.volt === volt).map((x) => [x.cls, x.kVA]);
+  assert.deepEqual(at(read(1020), "ECO43-VL/4", 50, 415), [["H", 1330], ["F", 1210]]);
+  assert.deepEqual(at(read(1021), "ECO46-2L/4", 60, 440), [["H", 2840], ["F", 2550]]);
+  assert.equal(meccOldRatings(fs.readFileSync(new URL("./sources/mecc-alte/1021.md", import.meta.url), "utf8").replace("| 4 POLE", "| 6 POLE")).length, 0);
+  const only = (k) => new Map([[k, [{ model: k }]]]);
+  for (const [a, b] of [["ECO40-1S", "ECO401S/4"], ["ECO 40-1.5L", "ECO4015L/4"], ["ECO46-2L", "ECO462L/4"], ["S5L1D-G41", "S5L1DG4"], ["S5L1D-G41(560KW)", "S5L1DG4"], ["UCI 224C1", "UCI224C"]]) assert.equal(ratingsFor(only(b), a).length, 1, a);
+  for (const [a, b] of [["ECO43-1S", "ECO431SN/4"], ["ECO46-VL", "ECO462L/4"], ["ECO40-1S/4", "ECO401S"], ["S5L1D-G4", "S5L1DG41"], ["UCI224E1", "UCI224E"], ["S5L1D-H41", "S5L1DH4"]]) assert.equal(ratingsFor(only(b), a).length, 0, a);
 });

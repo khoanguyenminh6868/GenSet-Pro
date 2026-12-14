@@ -11,7 +11,7 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { sourceRatings, modelFacts, isEngineMakerOf, geoRows, engineDispVoters, rowsMapOf, titleModelKeys, RATED_KEY, ratingsFor, makerCodeOf } from "./config-bot.mjs";
+import { sourceRatings, modelFacts, isEngineMakerOf, geoRows, engineDispVoters, rowsMapOf, titleModelKeys, RATED_KEY, ratingsFor } from "./config-bot.mjs";
 import { ONE_SOURCE_FILE, readOneSource, oneSourcePick } from "./one-source-rules.mjs";
 import { controllerFeatures, ctlFeatureFields } from "./controllers-features.mjs";
 import { manualIndex, manualFields } from "./ctl-manual.mjs";
@@ -1010,8 +1010,8 @@ export function standardOf(suppliers, opts = {}) {
   const ctl = opts.ctlFeatures ?? controllerFeatures(list);
   // Kết luận đọc manual BĐK (ctl-manual.mjs, comap-manual-ket-luan): SAU datasheet, chỉ thêm vào chỗ datasheet chưa ghi, khoá đúng model.
   const manual = manualIndex(list);
-  // Tên NCC có mã hãng kèm chú thích công suất / mã NCC ("LSA47.2M7/400KW", "DPC404F/TAL-A49-E"): cùng tờ như Gợi ý (makerCodeOf của config-bot).
-  const altOf = (map, e) => map.get(e.key) || (makerCodeOf(e.model) ? ratingsFor(map, e.model) : undefined);
+  // Tên NCC viết khác khoá của tờ ("LSA47.2M7/400KW", "DPC404F/TAL-A49-E", "ECO40-2L" ↔ "ECO40-2L/4"): cùng tờ như Gợi ý (ratingsFor).
+  const altOf = (map, e) => map.get(e.key) || ratingsFor(map, e.model);
   for (const [part, entries] of [["engine", built.engines], ["alternator", built.alternators], ["controller", built.controllers]]) {
     for (const e of entries) {
       const bag = new Bag({ withIds: true, excl: makerExcl(part) });
