@@ -1,0 +1,90 @@
+name: mobile
+
+# App điện thoại (mobile/): test, build APK + IPA chưa ký, mở thử trên máy ảo. Chỉ chạy trên PR đụng mobile/ hoặc bấm tay.
+# macOS tính phút gấp 10 khi repo private: lúc đó bản iOS chỉ chạy khi bấm tay.
+on:
+  pull_request:
+    paths:
+      - "mobile/**"
+      - "bot/genbid-hsmt/files-extract.js"
+      - ".github/workflows/mobile.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: mobile
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - run: npx expo prebuild --platform android --no-install
+      - run: ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a,x86_64 --no-daemon -q
+        working-directory: mobile/android
+      - run: cp android/app/build/outputs/apk/release/app-release.apk GenBid-VNeGP.apk
+      - uses: actions/upload-artifact@v4
+        with: { name: android, path: mobile/GenBid-VNeGP.apk, if-no-files-found: error }
+      - name: Mở app trên máy ảo
+        shell: bash {0}
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          SDK=$ANDROID_HOME; IMG="system-images;android-35;google_apis;x86_64"
+          yes | $SDK/cmdline-tools/latest/bin/sdkmanager --install "$IMG" emulator platform-tools > /dev/null
+          echo no | $SDK/cmdline-tools/latest/bin/avdmanager create avd -n t -k "$IMG" -d pixel_7
+          nohup $SDK/emulator/emulator -avd t -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -memory 4096 > emu.log 2>&1 &
+          A=$SDK/platform-tools/adb
+          timeout 400 $A wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'
+          $A install GenBid-VNeGP.apk
+          mkdir -p shots; python3 test/android_e2e.py $A; RC=$?; $A logcat -d > shots/logcat.txt
+          [ $RC = 0 ] || exit $RC
+          ! grep -A12 "FATAL EXCEPTION" shots/logcat.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: android-shots, path: mobile/shots }
+
+  ios:
+    if: github.event_name == 'workflow_dispatch' || !github.event.repository.private
+    runs-on: macos-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --no-audit --no-fund
+      - run: npx expo prebuild --platform ios
+      - name: Build cho iPhone (chưa ký)
+        run: |
+          WS=$(ls -d ios/*.xcworkspace); SC=$(basename "$WS" .xcworkspace)
+          xcodebuild -workspace "$WS" -scheme "$SC" -configuration Release -sdk iphoneos -destination generic/platform=iOS -derivedDataPath dd CODE_SIGNING_ALLOWED=NO -quiet
+          mkdir Payload && cp -R dd/Build/Products/Release-iphoneos/*.app Payload/ && zip -qry GenBid-VNeGP-unsigned.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with: { name: ios, path: mobile/GenBid-VNeGP-unsigned.ipa, if-no-files-found: error }
+      - name: Mở app trên máy ảo
+        run: |
+          WS=$(ls -d ios/*.xcworkspace); SC=$(basename "$WS" .xcworkspace)
+          xcodebuild -workspace "$WS" -scheme "$SC" -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath dd CODE_SIGNING_ALLOWED=NO ONLY_ACTIVE_ARCH=YES ARCHS=arm64 -quiet
+          ID=$(xcrun simctl list devices available | grep -E 'iPhone' | head -1 | grep -oE '[0-9A-F-]{36}')
+          xcrun simctl boot "$ID"; xcrun simctl bootstatus "$ID"
+          xcrun simctl install "$ID" dd/Build/Products/Release-iphonesimulator/*.app
+          xcrun simctl launch "$ID" store.power247.vnegp
+          sleep 60; mkdir -p shots; xcrun simctl io "$ID" screenshot shots/ios.png
+          xcrun simctl spawn "$ID" launchctl list | grep store.power247.vnegp
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: ios-shots, path: mobile/shots }
