@@ -8,7 +8,7 @@
 // vreg). Độ ồn KHÔNG chấm (Khoa: "khoan hãy tính điểm độ ồn").
 export const POINTS = { governor: 40, compression: 60, insulation: 30, ip: 20, excitation: 30, aspiration: 20, avr: 30 };
 export const FAIL = -300;
-export const LABEL = { governor: "điều tốc", compression: "tỉ số nén", insulation: "cấp cách điện", ip: "cấp bảo vệ IP", excitation: "kích từ", aspiration: "tăng áp", avr: "dao động điện áp" };
+export const LABEL = { governor: "điều tốc", compression: "tỉ số nén", insulation: "cấp cách điện", ip: "cấp bảo vệ IP", excitation: "kích từ", aspiration: "nạp khí", avr: "dao động điện áp" };
 export const FACT_KEY = { governor: "gov", aspiration: "asp", insulation: "insul", ip: "ip", excitation: "excit", avr: "vreg" };
 export const PART = { governor: "engine", aspiration: "engine", insulation: "alternator", ip: "alternator", excitation: "alternator", avr: "alternator" };
 
@@ -36,7 +36,11 @@ export function excWantOf(l) {
   if (/ho[ặa]c[^.;]{0,30}(?:t[ựu]\s*k[íi]ch|shunt|self)|(?:t[ựu]\s*k[íi]ch\s*t[ừu]|shunt|self[\s-]*excit)[^.;]{0,15}ho[ặa]c/i.test(l)) return null;
   return [...(pmg ? ["pmg"] : []), ...(arep ? ["arep"] : [])];
 }
-export function aspWantOf(l) { return /t[ăa]ng\s*[áa]p|turbo/i.test(l) && !/t[ựu]\s*nhi[êe]n|natural/i.test(l) ? "turbo" : null; }
+// "Tăng áp" / "turbo" → turbo; "hút khí tự nhiên" / "naturally aspirated" → na (diem-hsmt-2, IB2600626251); câu nêu cả hai → không xét.
+export function aspWantOf(l) {
+  const t = /t[ăa]ng\s*[áa]p|turbo/i.test(l), n = /t[ựu]\s*nhi[êe]n|natural/i.test(l);
+  return t && n ? null : t ? "turbo" : n ? "na" : null;
+}
 // Dao động / sai số điện áp xác lập "±1%", "≤ ±0,5%": số phần trăm lớn nhất cho phép. Câu nói cả tần số, quá độ / tức thời: không xét.
 export function avrWantOf(l) {
   if (/t[ầa]n\s*s[ốo]|frequen|qu[áa]\s*đ[ộo]|t[ứu]c\s*th[ờo]i|transient|instant|s[ụu]t\s*[áa]p|>\s*±/i.test(l)) return null;
@@ -101,7 +105,7 @@ export function wantText(kind, want) {
   if (kind === "insulation") return `cấp ${want.cls}`;
   if (kind === "ip") return `IP${want}`;
   if (kind === "excitation") return want.map((x) => x.toUpperCase()).join(" / ");
-  if (kind === "aspiration") return "tăng áp";
+  if (kind === "aspiration") return want === "na" ? "hút khí tự nhiên" : "tăng áp";
   if (kind === "avr") return `±${want}%`;
   return "";
 }

@@ -31,7 +31,10 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
     the engine origin asked for), each exactly as on the supplier's website with `supplierId` / `n` / `line`, the
     figures read from it, the controllers named in the row or offered by that supplier, and why it ranks there.
     The code ranks the engine model / make and the controller the HSMT names first, then engines with more sourced
-    figures, then the alternator.
+    figures, then the alternator. When the HSMT gives a compression ratio as ≥ / ≤ / a range, a row whose sourced ratio
+    meets it and that fails no other item of its "lý do xếp" comes before every row whose ratio is unknown (Khoa
+    2026-12-14). "lý do xếp" marks governor, aspiration, compression, insulation, IP, excitation and voltage regulation
+    as met ("đạt HSMT …"), failed ("…, HSMT yêu cầu …") or "cần xác nhận"; prefer rows with no failed item.
   - "Thông số theo model": every figure of each engine and alternator above, from ANY supplier's row or datasheet that
     names that model, each with its `factSrc`. A figure marked ⚠ is given differently by its sources.
     A line starting `[MỘT NGUỒN INTERNET, bậc N, không phải tờ hãng]` is a figure the maker's own documents in the system
