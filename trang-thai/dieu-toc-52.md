@@ -6,3 +6,4 @@
 - PHẦN 2 XONG (16:42 UTC): `nghiem-thu/dieu-toc-52.md` + `.tsv`. 38 mã: chỉ WP4.1D66E200 đọc được loại từ trang hãng (điện tử, weichai-power[115]); 37 chưa rõ.
 - Bị chặn: mạng môi trường cloud chặn host hãng (perkins.com, scene7.com, cummins.com, mart.cummins.com, weichaipower.com, fawde.com, ytocorp.com, sdeciepower.com, deutz.com…): không mở được tờ, chỉ tóm tắt WebSearch. Không lách.
 - Câu chờ Khoa: `cau-hoi/dieu-toc-52.md` (C1–C4).
+- Không gửi được tin về điều phối (send_message bị từ chối: phiên cloud không được nhắn phiên trên máy Khoa); điều phối đọc tệp này.
