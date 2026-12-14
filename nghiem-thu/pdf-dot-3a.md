@@ -6,7 +6,7 @@
 - Đã có tờ trong cn/ trước đợt: lees 198 bảng "Datasheet: PDF" (crawl chung), koten 20 (19 bảng crawl chung 0 bản ghi + 1 "Series … List"), lister-petter 17 (hãng động cơ). Bảng Tìm NCC n2001+: genmac 154, saonon 78, tide 38, senci 22, yingtai 10, lister 76 — không có URL nào trùng tờ đọc ở đợt này nên không thay bảng nào.
 - PR nháp **#1663** `pdf-dot-3/a1` SHA 7258f172, base main 439cdcc2: **koten 35 tờ** (`kotenKD`), **kente 6** (`kentKT` = mẫu R của wintpower, hàm `wintpowerR` nhận đầu tờ / ô đầu phát / kiểm thêm), **teksan 18** (`teksanTJ`, tờ cho thuê tiếng Thổ). Kiểm: test 3.294 đạt / 0 lỗi, verify 0, spec-diff 0 đổi (NCC khác 0 đổi; theo nội dung koten 0 mất / 35 thêm), quality qua, tab-to-may-so 0 lệch, mọi giá trị có nguyên văn trong chữ tờ (980 giá trị, 0 thiếu).
 - PR nháp **#1665** `pdf-dot-3/a2` SHA 89412dd8, **base `pdf-dot-3/a1`** (chồng): **lees 425 tờ** (`leesLS`): 247 khớp web, 139 model mới, 38 cấu hình riêng, 1 hai động cơ. Không nạp: 103 tổ máy có ≥ 2 bản khác chữ (204 link), 40 tổ máy đã có bảng tờ cũ ở URL khác (giữ bảng cũ), 124 tờ không đọc được, 14 tên lệch. `LEES_DROP` 31 ô trái MỌI NCC khác (nén 17, dung tích 10, nòng 4); một nguồn giữ 60 ô. Kiểm: test 3.298 đạt, verify 0, spec-diff 0 đảo vai (theo nội dung lees 0 mất / 423 thêm / 2 đổi), quality qua (nén mâu thuẫn 83 → 81), tab 0 lệch, 4.636 giá trị 0 thiếu.
-- Top 30 (do-gop tuần tự, cùng bidhist 990 gói / 1.129 lượt): xem mục 3 (điền khi đo xong).
+- Top 30 (do-gop, cùng bidhist 990 gói / 1.129 lượt): a1 ↔ main **24 lượt đổi** (8 chỉ đổi chỗ), 20 dòng vào / 20 ra, **0 chưa giải thích**; a2 ↔ a1 **101 lượt đổi** (29 chỉ đổi chỗ), 120 vào / 124 ra, **0 chưa giải thích** (mục 3). CI xanh cả hai PR sau khi gộp main (a1 5824b640, a2 44d33e9f).
 - Chưa đọc (bàn giao / phần sau): catalogue nhiều model genmac (69 tờ chữ, đã có 154 bảng Tìm NCC), saonon (38), tide (selector 50/60 Hz), senci, bobig (3 tờ một model); baifa chỉ có tờ Stamford (hãng đầu phát) → 0 tờ nạp; keliang (vai alternator_maker), lister-petter / yto (engine_maker): không nạp theo luật; rcg / slong / yingtai / sunny: chỉ tờ ảnh (OCR).
 
 **Câu cần Khoa quyết (kèm đề xuất)**
@@ -34,7 +34,9 @@
 - a2: spec-diff (a1 ↔ a2): 79.923 → 80.346, "10 đổi / 51 mất / 474 thêm" theo vị trí; recdiff: 0 mất, 423 thêm, 2 đổi (n1166 LSV380S3-6, n1167 LSV440S3-6: bảng cũ cùng URL đọc "rated 287 / 345 kW", nay standby / prime; ô cũ mất voltage "208/120; 220/127; 416/240;" và speed "1800"). Danh sách ô `drop` / một nguồn: `.tsv` (loại `o-drop`, `o-mot-nguon-giu`, `o-giu-lam-tron`).
 
 ## 3. Top 30
-(đang đo)
+Đo trên code + cn của từng commit đo (gốc main 439cdcc2 → a1 7258f172 → a2 89412dd8; sau đó chỉ gộp main, không đổi dữ liệu của 4 NCC), `topcmp2.mjs` xếp nguyên nhân từng dòng, danh sách `pdf-dot-3a-top30-a1.tsv` / `-a2.tsv`.
+- a1: đầu phát có bản ghi mới vào 15 (KT164C… của kente), dòng tờ mới vào 2 (koten KDY-60/S thay dòng web cùng động cơ YT4B2Z-D ra 2), dòng NCC của chính đợt ra 5 (kente KT2W17 bị dòng tờ KT-Y cùng NCC đẩy, trần mỗi NCC / động cơ), ranh top 30 vào 3 / ra 13.
+- a2: động cơ có bản ghi mới (tờ lees) vào 87 / ra 53, ranh top 30 vào 33 / ra 71. Động cơ hay gặp: YD380D-JP191 12, QSB5.9-G2 11, QSL8.9-G2 10, YD385D 8, TAD1344GE-B / TAD1345GE-B 8; NCC: lees 39 dòng, fdk-energy 26, jet-power 18, rcg 16, longkai 12, bobig 12.
 
 ## 4. Cách làm (để lặp lại)
 - Script tạm (không commit vào nhánh mã): bản sao của `nghiem-thu/pdf-dot-4-script/` (mkcache, from, ins, check, recdiff có tham số ref, dump) + `ocrq.mjs` (hàng đợi OCR từ `_index.tsv` cột 8–9), `overlap.mjs` (tổ máy có cả tờ mới lẫn bảng cũ), `conf.mjs` (ô nén / dung tích / xi lanh / nòng so MỌI NCC khác), `mktsv.mjs`.
