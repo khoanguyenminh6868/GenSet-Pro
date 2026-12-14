@@ -41,6 +41,8 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 - Ghép đầu phát theo từng dòng + quy đổi kW: …QQitM, PR sau #1690 (ghep-dau-phat-2)
 - koten OCR 2: …ScJxJ, sau #1686 (koten-ocr-2)
 - Nạp 87 tờ Perkins: phiên trên máy local_09edfc80-d7bf-42c9-b66d-789e9f44c327 (trang-thai/perkins-87.md)
+- Keypower 85 tờ sót (#1647 merge nhầm nhánh phụ): #1699 tự merge khi CI xanh, kiểm commit nằm trong main
+- Keypower thống kê 233 tờ chưa nạp: phiên cloud, trang-thai/keypower-233.md
 - Chưa giao: catalogue genmac / saonon / tide / senci / bobig
 
 **Bẫy vừa gặp:** điều phối đề xuất "trừ điểm chưa rõ để máy trượt một mục lên trên" mà quên luật Khoa 13/12 (cấu hình KHÔNG ĐẠT bị bỏ khỏi danh sách, `dropNotMet`): máy đó lên đầu ứng viên rồi bị bỏ, danh sách còn tệ hơn.
