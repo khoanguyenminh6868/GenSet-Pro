@@ -1,0 +1,100 @@
+doc	truong	id_nguon_co_co	makers_cua_doc	so	cond	moi_hay_cu
+engine:12M33G14N0/6	power_kwm	baudouin	weichai-power	{"rating":"prime","rpm":1800,"kwm":960}	{"rating":"prime","rpm":1800,"hz":60,"output":"gross"}	MOI (ext)
+engine:292FE	compression	cameo-power	(rong)	20	null	cu
+engine:292FE	displacement	cameo-power	(rong)	0.997	null	cu
+engine:292FE	speed	cameo-power	(rong)	[3000,3600]	null	cu
+engine:292FE	starting	cameo-power	(rong)	"Electric start"	null	cu
+engine:294FE	compression	cameo-power	(rong)	20	null	cu
+engine:294FE	displacement	cameo-power	(rong)	1.069	null	cu
+engine:294FE	speed	cameo-power	(rong)	[3000,3600]	null	cu
+engine:294FE	starting	cameo-power	(rong)	"Electric start"	null	cu
+engine:2V88B	compression	cameo-power	(rong)	20	null	cu
+engine:2V88B	displacement	cameo-power	(rong)	0.87	null	cu
+engine:2V88B	speed	cameo-power	(rong)	[3000,3600]	null	cu
+engine:2V88B	starting	cameo-power	(rong)	"Electric start"	null	cu
+engine:2V92	displacement	cameo-power,kigerpower	(rong)	0.997	null	cu
+engine:2V92	starting	cameo-power	(rong)	"Electric"	null	cu
+engine:2V92	starting	cameo-power	(rong)	"Recoil/Electric"	null	cu
+engine:2V98FE	compression	cameo-power	(rong)	20	null	cu
+engine:2V98FE	displacement	cameo-power	(rong)	1.326	null	cu
+engine:2V98FE	speed	cameo-power	(rong)	[3000,3600]	null	cu
+engine:2V98FE	starting	cameo-power	(rong)	"Electric start"	null	cu
+engine:CM6D12F25030	bore_stroke	hanma-tech,senci,senci-jiangsu	(rong)	"128 × 153"	null	cu
+engine:CM6D12F25030	cylinders	hanma-tech,senci,senci-jiangsu	(rong)	6	null	cu
+engine:CM6D12F25030	emission	hanma-tech,senci,senci-jiangsu	(rong)	[{"scale":"CN","level":"3"}]	null	cu
+engine:CM6D12F25030	oil_capacity	hanma-tech,senci,senci-jiangsu	(rong)	30	null	cu
+engine:CM6D18F29030	bore_stroke	hanma-tech,senci,senci-jiangsu	(rong)	"118 × 150"	null	cu
+engine:CM6D18F29030	cylinders	hanma-tech,senci,senci-jiangsu	(rong)	6	null	cu
+engine:CM6D18F29030	emission	hanma-tech,senci,senci-jiangsu	(rong)	[{"scale":"CN","level":"3"}]	null	cu
+engine:CM6D18F29030	oil_capacity	hanma-tech,senci,senci-jiangsu	(rong)	34.5	null	cu
+engine:CM6D28F30030	bore_stroke	hanma-tech,senci,senci-jiangsu	(rong)	"128 × 153"	null	cu
+engine:CM6D28F30030	cylinders	hanma-tech,senci,senci-jiangsu	(rong)	6	null	cu
+engine:CM6D28F30030	emission	hanma-tech,senci,senci-jiangsu	(rong)	[{"scale":"CN","level":"3"}]	null	cu
+engine:CM6D28F30030	oil_capacity	hanma-tech,senci,senci-jiangsu	(rong)	34.5	null	cu
+engine:CM6D28F35030	bore_stroke	hanma-tech,senci,senci-jiangsu	(rong)	"128 × 153"	null	cu
+engine:CM6D28F35030	cylinders	hanma-tech,senci,senci-jiangsu	(rong)	6	null	cu
+engine:CM6D28F35030	emission	hanma-tech,senci,senci-jiangsu	(rong)	[{"scale":"CN","level":"3"}]	null	cu
+engine:CM6D28F35030	oil_capacity	hanma-tech,senci,senci-jiangsu	(rong)	41.6	null	cu
+engine:CM6D30F40830	bore_stroke	hanma-tech,senci,senci-jiangsu	(rong)	"130 × 161"	null	cu
+engine:CM6D30F40830	cylinders	hanma-tech,senci,senci-jiangsu	(rong)	6	null	cu
+engine:CM6D30F40830	emission	hanma-tech,senci,senci-jiangsu	(rong)	[{"scale":"CN","level":"3"}]	null	cu
+engine:CM6D30F40830	oil_capacity	hanma-tech,senci,senci-jiangsu	(rong)	41	null	cu
+engine:CP1103FE	bore_stroke	cameo-power	(rong)	"103 × 88"	null	cu
+engine:CP1103FE	compression	cameo-power	(rong)	20	null	cu
+engine:CP1103FE	displacement	cameo-power	(rong)	0.733	null	cu
+engine:CP1103FE	speed	cameo-power	(rong)	[3000,3600]	null	cu
+engine:CP1103FE	starting	cameo-power	(rong)	"Electric Start with battery"	null	cu
+engine:CP1103FE	starting	cameo-power	(rong)	"Electric start"	null	cu
+engine:CP1105FE	displacement	cameo-power	(rong)	0.762	null	cu
+engine:CP1105FE	starting	cameo-power	(rong)	"Electric"	null	cu
+engine:CP188F	displacement	cameo-power	(rong)	0.456	null	cu
+engine:CP188FE	displacement	cameo-power	(rong)	0.456	null	cu
+engine:CP188FE	starting	cameo-power	(rong)	"Electric Start with battery"	null	cu
+engine:CP188FE	starting	cameo-power	(rong)	"Recoil/Electric"	null	cu
+engine:CP190F	displacement	cameo-power	(rong)	0.42	null	cu
+engine:CP190F	oil_capacity	cameo-power	(rong)	1.1	null	cu
+engine:CP190F	starting	cameo-power	(rong)	"Electric"	null	cu
+engine:CP192F	displacement	cameo-power	(rong)	0.499	null	cu
+engine:CP192FE	displacement	cameo-power	(rong)	0.499	null	cu
+engine:CP192FE	starting	cameo-power	(rong)	"Electric Start with battery"	null	cu
+engine:CP192FE	starting	cameo-power	(rong)	"Recoil/Electric"	null	cu
+engine:CP195F	displacement	cameo-power	(rong)	0.531	null	cu
+engine:CP195FE	displacement	cameo-power	(rong)	0.531	null	cu
+engine:CP195FE	starting	cameo-power	(rong)	"Electric Start with battery"	null	cu
+engine:CP195FE	starting	cameo-power	(rong)	"Recoil/Electric"	null	cu
+engine:CP198FE	displacement	cameo-power	(rong)	0.633	null	cu
+engine:CP198FE	starting	cameo-power	(rong)	"Electric"	null	cu
+engine:CP460	displacement	cameo-power	(rong)	0.46	null	cu
+engine:CP460	oil_capacity	cameo-power	(rong)	1.1	null	cu
+engine:CP460	starting	cameo-power	(rong)	"Electric"	null	cu
+engine:CP690	displacement	cameo-power	(rong)	0.69	null	cu
+engine:CP690	oil_capacity	cameo-power	(rong)	1.65	null	cu
+engine:CP690	starting	cameo-power	(rong)	"Electric"	null	cu
+engine:S12UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"prime","rpm":900,"kwm":2182}	{"rating":"prime","rpm":900}	MOI (ext)
+engine:S12UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"standby","rpm":900,"kwm":2255}	{"rating":"standby","rpm":900}	MOI (ext)
+engine:S12UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"prime","rpm":1000,"kwm":2429}	{"rating":"prime","rpm":1000}	MOI (ext)
+engine:S12UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"standby","rpm":1000,"kwm":2518}	{"rating":"standby","rpm":1000}	MOI (ext)
+engine:S12UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"prime","rpm":1200,"kwm":2576}	{"rating":"prime","rpm":1200}	MOI (ext)
+engine:S12UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"standby","rpm":1200,"kwm":2703}	{"rating":"standby","rpm":1200}	MOI (ext)
+engine:S16UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"prime","rpm":900,"kwm":2910}	{"rating":"prime","rpm":900}	MOI (ext)
+engine:S16UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"standby","rpm":900,"kwm":3007}	{"rating":"standby","rpm":900}	MOI (ext)
+engine:S16UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"prime","rpm":1000,"kwm":3238}	{"rating":"prime","rpm":1000}	MOI (ext)
+engine:S16UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"standby","rpm":1000,"kwm":3357}	{"rating":"standby","rpm":1000}	MOI (ext)
+engine:S16UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"prime","rpm":1200,"kwm":3434}	{"rating":"prime","rpm":1200}	MOI (ext)
+engine:S16UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"standby","rpm":1200,"kwm":3604}	{"rating":"standby","rpm":1200}	MOI (ext)
+engine:S6U2PTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"prime","rpm":900,"kwm":1194}	{"rating":"prime","rpm":900}	MOI (ext)
+engine:S6U2PTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"standby","rpm":900,"kwm":1256}	{"rating":"standby","rpm":900}	MOI (ext)
+engine:S6U2PTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"prime","rpm":1000,"kwm":1306}	{"rating":"prime","rpm":1000}	MOI (ext)
+engine:S6U2PTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"standby","rpm":1000,"kwm":1395}	{"rating":"standby","rpm":1000}	MOI (ext)
+engine:S6UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"prime","rpm":900,"kwm":1091}	{"rating":"prime","rpm":900}	MOI (ext)
+engine:S6UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"standby","rpm":900,"kwm":1128}	{"rating":"standby","rpm":900}	MOI (ext)
+engine:S6UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"prime","rpm":1000,"kwm":1214}	{"rating":"prime","rpm":1000}	MOI (ext)
+engine:S6UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"standby","rpm":1000,"kwm":1259}	{"rating":"standby","rpm":1000}	MOI (ext)
+engine:S6UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"prime","rpm":1200,"kwm":1288}	{"rating":"prime","rpm":1200}	MOI (ext)
+engine:S6UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"standby","rpm":1200,"kwm":1351}	{"rating":"standby","rpm":1200}	MOI (ext)
+engine:S8UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"prime","rpm":900,"kwm":1455}	{"rating":"prime","rpm":900}	MOI (ext)
+engine:S8UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"standby","rpm":900,"kwm":1503}	{"rating":"standby","rpm":900}	MOI (ext)
+engine:S8UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"prime","rpm":1000,"kwm":1619}	{"rating":"prime","rpm":1000}	MOI (ext)
+engine:S8UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"standby","rpm":1000,"kwm":1678}	{"rating":"standby","rpm":1000}	MOI (ext)
+engine:S8UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"prime","rpm":1200,"kwm":1717}	{"rating":"prime","rpm":1200}	MOI (ext)
+engine:S8UPTA	power_kwm	mitsubishi-engines	(rong)	{"rating":"standby","rpm":1200,"kwm":1802}	{"rating":"standby","rpm":1200}	MOI (ext)

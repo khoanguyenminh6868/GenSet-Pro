@@ -1,0 +1,13 @@
+import fs from "node:fs";import path from "node:path";import crypto from "node:crypto";import { pathToFileURL } from "node:url";
+const root = path.resolve(process.argv[2]);
+for (const f of ["conversions.js", "catalog.js", "spec-norm.js", "spec-std.js"]) await import(pathToFileURL(path.join(root, "web", f)).href);
+const CB = await import(pathToFileURL(path.join(root, "suppliers/config-bot.mjs")).href);
+const CAT = globalThis.GenbidCatalog;
+const dir = path.join(root, "suppliers/cn");
+const list = fs.readdirSync(dir).filter((f) => f.endsWith(".json")).sort().map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"))).filter((s) => s && s.status !== "incomplete");
+const built = CAT.build(list);
+const h = (x) => crypto.createHash("sha256").update(JSON.stringify(x)).digest("hex").slice(0, 16);
+const mf = CB.modelFacts(built, list, {});
+const mf2 = CB.modelFacts(built, list, { stdKeys: true });
+const ser = (m) => m instanceof Map ? [...m.entries()] : m;
+console.log(process.argv[2], "modelFacts", h(ser(mf)), "stdKeys", h(ser(mf2)), Array.isArray(ser(mf))?ser(mf).length:Object.keys(mf).length);
