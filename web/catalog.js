@@ -256,7 +256,8 @@
   ].join("|"), "i");
   const N = /\d/, TXT = /[a-z一-鿿]{3}/i, BY = /\d\s*[*×xX/]\s*\d/;
   // A fuel figure: "35L/h", "199g/KW.h", "0.191", "31,5".
-  const FUEL_OK = /^[≤<~≈]?\s*\d[\d.,\s/~-]*\s*(l\s*\/\s*h(r|our)?|l\s*\/\s*jam|lph|g\/kw\.?h|g\/\(kw\.?h\)|g\/kwh|kg\/kw\w*[·.-]?h\w*|l|g|kg\/h|m³\/h|m3\/h|nm3\/h|nm³\/h|litres?\/h(our)?|gal\/h)?\s*$/i, NOT_FUEL = /lub|oil\s*consum|air\s*consum|fan|run(ning)?\s*(time|hours?)/i;
+  const FUEL_OK = /^[≤<~≈]?\s*\d[\d.,\s/~-]*\s*(l\s*\/\s*h(r|our)?|l\s*\/\s*jam|lph|g\/kw\.?h|g\/\(kw\.?h\)|g\/kwh|kg\/kw\w*[·.-]?h\w*|l|g|kg\/h|m³\/h|m3\/h|nm3\/h|nm³\/h|litres?\/h(our)?|gal\/h)?\s*$/i, NOT_FUEL = /lub|oil\s*consum|air\s*consum|fan|run(ning)?\s*(time|hours?)|noise|sound\s*(level|pressure)|噪音|噪声|độ ồn/i;
+  // ^ "Noise Level @75% Load @7m" (mpmc-powertech) is the noise at that load, not a consumption (do-on-chuan, Khoa 14/12/2026).
   // `fuel` is the consumption at 100% load: a label naming another load (25%, 70%, 110%, 1/4, "25/50/75/100%") is not it.
   // 75% and 50% are the keys above.
   const OTHER_LOAD = /(?<![\d.])(?!(?:100|75|50)(?![\d.])\s*%)\d{1,3}(?:\.\d+)?\s*%|(?<![\d.])1\s*\/\s*4(?!\d)|¼|25\s*\/\s*50/;
@@ -532,6 +533,9 @@
     // Genset power is read on its own (powersIn); an engine's own output is kept here.
     // "Oil capacity" / "Coolant capacity" are volumes of the engine (keys oil / coolant), not a rating; a heater, cooler or pump
     // of them, or a kW / kVA figure, stays a power label.
+    // The engine's own noise ("Engine Noise @1m 100% Load", "Diesel engine noise (Acoustic power level)") is not the set's, nor a
+    // power or a consumption (do-on-chuan, 14/12/2026): no key.
+    if (/noise|噪/i.test(L) && /engine|发动机|柴油机/i.test(L)) return null;
     const volume = /capacity/i.test(L) && /oil|lub|coolant|cooling\s*water|water\s*(tank|capacity)|机油|润滑油/i.test(L) && !/heater|cooler|pump|heat|power|output|rating|功率|\bkw|kva/i.test(L);
     // "Battery capacity" (Ah) is the battery's, not a rating (buoc-4-h), as "Short circuit capacity" is the alternator's (PR C).
     if (!volume && /power|output|capacity|rating|功率/i.test(L) && !/short\s*-?\s*circuit|短路|batter(y|ies)|蓄电池|电瓶|^\s*operating\s*temp/i.test(L) && !/(engine|gross).*(power|output)|kw\s*\/\s*rpm|kw\/hp|max(imum)?\s*power\s*\(\s*with\s*fan|(?<![a-z0-9-])(?:hp|bhp|ps|cv)(?![a-z0-9-])|马力|power\s*factor|功率因数|tank|fuel|consum|油耗|\d\s*%\s*(load|prime|prp|功率|负载|\(?\s*of)/i.test(L)) return null;
@@ -661,8 +665,11 @@
   // Khoá mới (NEW_SPECS): dạng ô đã chặt (số + đơn vị), "35A" / "24V, 35A" của dòng sạc trông như mã.
   // gio-scfm-teksan (Khoa duyệt 12/12/2026): alternator `airflow` "2,839 scfm" (hipower "Alternator fan air flow") is a figure + unit,
   // not a code. Only scfm: other flow units of `airflow` read as before (isCode drops "2,839 cfm" / "m3/h": not this PR).
+  // do-on-chuan (Khoa 14/12/2026 "thêm độ ồn vào datasheet chuẩn"): a noise figure with its unit joined ("95dB(A)", "103.06±5dB(A)",
+  // mpmc-powertech / vpower-hk) is a figure + unit, not a code. Only a cell that starts with the figure and writes dB.
+  const NOISE_FIG = /^[≤<＜~≈]?\s*\d{2,3}(?:[.,]\d+)?\s*(?:±\s*\d+(?:[.,]\d+)?\s*)?d\s*b\s*(?:\(\s*a\s*\)|a)?(?![a-z])/i;
   const SCFM_FIG = /^\d{1,3}(?:,\d{3})*(?:\.\d+)?\s*scfm$/i;
-  const specFits = (key, v) => SPEC[key].ok.test(v) && !(isCode(v) && !/^(asp|gov|emission|engType|excit|controller|cyl|breaker|battery)$/.test(key) && !NEW_KEYS.has(key) && !(key === "airflow" && SCFM_FIG.test(String(v).trim())));
+  const specFits = (key, v) => SPEC[key].ok.test(v) && !(isCode(v) && !/^(asp|gov|emission|engType|excit|controller|cyl|breaker|battery)$/.test(key) && !NEW_KEYS.has(key) && !(key === "airflow" && SCFM_FIG.test(String(v).trim())) && !(key === "noise" && NOISE_FIG.test(String(v).trim())));
   // Dung tích hai đơn vị theo đúng thứ tự của nhãn (soát #1365 N2): "9.3 (567.5)" dưới "Displacement, litres (in3)" / "… L (cu in)".
   // → số lít NGUỒN GHI (số đầu), null khi nhãn không nêu lít rồi inch khối. Không quy đổi; giá trị lưu vẫn là cả ô (spec-norm đọc số).
   const dispTwo = (label, v) => (/(?<![a-z])(?:l|lit(?:re|er)s?)\s*\(\s*(?:cu\.?\s*in\.?|in\s*[3³])\s*\)/i.test(String(label))
