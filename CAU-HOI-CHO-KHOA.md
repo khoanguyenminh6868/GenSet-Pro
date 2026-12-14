@@ -36,7 +36,7 @@ Tệp do `cong-cu/cau-hoi.mjs` gộp từ `cau-hoi/*.md`, đừng sửa tay.
 - goi-y-626251 · C2 | không chặn | Trong nhóm "chưa rõ", máy có mã gốc không đạt xuống sau kèm cảnh báo | có
 - pdf-dot-3b · C1 | không chặn | Thay bảng OCR cũ bằng bảng mới khi mọi ô cũ được đọc lại giống hệt (132 dòng) | đồng ý
 - pdf-dot-3b · C2 | không chặn | Sửa mã đọc sai KB30DS → KB30D5, KB60DS → KB60D5, KP180DS5 → KP180D5 | đồng ý
-- pdf-dot-3b · C3 | không chặn | 18 dòng kW lệch 0,8 × kVA dù 3 lượt đọc cùng số: nạp như tờ in hay bỏ | xem tin 14/12
+- pdf-dot-3b · C3 | không chặn | 18 dòng tờ in làm tròn kW lệch nhẹ 0,8 × kVA (KB18D5 15 / 18...), 3 lượt đọc + soát ảnh cùng số: nạp như tờ in | nạp (đổi đề xuất 14/12)
 - pdf-dot-3b · C4 | không chặn | 16 tờ đơn KF / KI và catalogue lệch nhau 5 ca: chưa thay | giữ catalogue
 - web-dot-6 · C1 | chặn: #1666, #1667 | 28 NCC nhỏ thêm khoảng 3.028 model tổ máy mới, làm 731 + 185 lượt đổi top 30: nhận cả hai PR khi soát đạt | đồng ý
 - web-dot-6 · C2 | chặn: #1666, #1667 | Số chỉ một NCC ghi (chenxing nén K4100D 19:1..., tecgen dung tích) làm 109 dòng NCC khác rời top 30: giữ hay bỏ | giữ
