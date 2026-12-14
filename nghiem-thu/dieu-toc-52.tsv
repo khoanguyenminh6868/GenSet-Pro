@@ -1,4 +1,4 @@
-# Phần 1: bảng 38 mã "NCC ghi cả hai" + 5 G1 + 11 G2 (gồm 2 G2 ngoài 52): loại đọc được, căn cứ, dòng chào (b). Mã sau = c1d64555
+# Phần 1: bảng 38 mã "NCC ghi cả hai" + 5 G1 + 11 G2 (gồm 2 G2 ngoài 52): loại đọc được, căn cứ, dòng chào (b). Mã sau = 959747bd
 ma	nhom_luat_nhanh	loai_doc_duoc	can_cu_nguyen_van	con_xac_nhan	dong_chao	dong_1_loai(e/m)	dong_hai_chu	dong_khong_ghi	ncc_ghi_hai_loai_vi_sao
 1103A-33G	m-opt-e	m-opt-e	perkins[1031] mục "Optional equipment": "Woodward electronic governor (LCG2)"	HSMT điện tử: cần xác nhận khi đặt hàng; cơ khí: đạt	230	22 (5/17)	1	207	gfe-power: trang-khac-nhau(e: n1059; m: n1064) | sanq-power: o-hai-chu(n1049 "Electronic/mechanical")
 1103A-33TG1	m-opt-e	m-opt-e	perkins[1032] "Optional equipment" / "Woodward electronic governor (LCG2)"	như trên	249	21 (5/16)	2	226	kaihua-genset: trang-khac-nhau(e: n1083; m: n1051) | sanq-power: o-hai-chu(n1050 "Electronic/mechanical") | westinpower: o-hai-chu(n1141 "Electronic/mechanical")
@@ -13,7 +13,7 @@ ma	nhom_luat_nhanh	loai_doc_duoc	can_cu_nguyen_van	con_xac_nhan	dong_chao	dong_1
 4BT3.9-G1	both	chưa rõ	không có tờ hãng / NPP chính thức ghi điều tốc đúng mã (repo: không; web: host hãng bị chính sách mạng của môi trường chặn (DNS), chỉ có đoạn tóm tắt WebSearch, không trích được)	có	154	17 (1/16)	1	136	longkai-power: o-hai-chu(n1051 "Mechanical/Electrical")
 404D-22G	sheet	m	perkins[102] "Mechanically governed cassette type fuel injection pump"	như trên	175	15 (1/14)	1	159	pauway-tianjin: o-hai-chu(n1194 "Electronic/Mechanical") | sanq-power: trang-khac-nhau(e: n1007; m: n1047)
 403D-11G	sheet	m	perkins[2009] "Mechanically governed cassette type fuel injection pump"	không (theo tờ); dòng ghi ngược tờ: cần xác nhận	166	19 (1/18)	0	147	sanq-power: trang-khac-nhau(e: n1002; m: n1044)
-2806C-E18TAG1A	both	chưa rõ	perkins[1020] bản PR #1696: "Mechanically operated unit fuel injectors with electronic control"; "| Engine ECM, engine mounted | ü | ü | ü | ü"; không có chữ governor / governing	có — câu hỏi C1	113	17 (17/0)	1	95	fdk-energy: o-hai-chu(n1100 "Electric/Mechanical")
+2806C-E18TAG1A	both	chưa rõ	perkins[1020] bản PR #1696: "Mechanically operated unit fuel injectors with electronic control"; "| Engine ECM, engine mounted | ü | ü | ü | ü"; không có chữ governor / governing	có — C1 Khoa đồng ý 15/12: điện tử, áp SAU khi #1696 merge (bước riêng)	113	17 (17/0)	1	95	fdk-energy: o-hai-chu(n1100 "Electric/Mechanical")
 404D-22TG	sheet	e	perkins[103] "Electronically governed cassette type fuel injection pump"	như trên	130	11 (5/6)	2	117	keypower: trang-khac-nhau(e: n1033; m: n1193) | pauway-tianjin: o-hai-chu(n1195 "Electronic/mechanical") | powerzoo: trang-khac-nhau(e: n1576; m: n1509) | sanq-power: o-hai-chu(n1048 "Electronic/mechanical")
 6BT5.9-G1	both	chưa rõ	không có tờ hãng / NPP chính thức ghi điều tốc đúng mã (repo: không; web: host hãng bị chính sách mạng của môi trường chặn (DNS), chỉ có đoạn tóm tắt WebSearch, không trích được)	có	101	13 (2/11)	0	88	gfe-power: trang-khac-nhau(e: n1077; m: n1082)
 4B3.9-G11	both	chưa rõ	không có tờ hãng / NPP chính thức ghi điều tốc đúng mã (repo: không; web: host hãng bị chính sách mạng của môi trường chặn (DNS), chỉ có đoạn tóm tắt WebSearch, không trích được)	có	104	11 (3/8)	1	92	longkai-power: o-hai-chu(n1047 "Mechanical/Electrical") | pauway-tianjin: trang-khac-nhau(e: n1123; m: n1049)
@@ -22,7 +22,7 @@ WP6D152E200	sheet	e	weichai-power (fact sheet) "Electronic Governor"	như trên	
 WP6D132E200	sheet	e	weichai-power (fact sheet) "Electronic Governor" (điều tra dieu-toc-hai-loai G2)	như trên	77	12 (9/3)	0	65	acepow-fuan: cung-trang-hai-loai(n104)
 WP10D264E200	sheet	e	weichai-power (fact sheet) "Electronic Governor"	như trên	76	11 (9/2)	0	65	acepow-fuan: cung-trang-hai-loai(n104)
 WP10D200E200	sheet	e	weichai-power[113] "Electronic Governor"	như trên	74	12 (10/2)	0	62	acepow-fuan: cung-trang-hai-loai(n104)
-WP4.1D66E200	both	e	weichai-power[115] en.weichaipower.com (bảng 63–125 kVA) cột "Governing System": "WP4.1D66E200 | 4 | 105×118 | Electronic Governor" (bảng cột dọc, chưa thành fact `sheet`)	đọc được nếu thêm câu tường minh (C2)	73	11 (7/4)	0	62	acepow-fuan: cung-trang-hai-loai(n104)
+WP4.1D66E200	both	e (đã áp, GOV_MAKER_LINES)	weichai-power[115] en.weichaipower.com (bảng 63–125 kVA) cột "Governing System": "WP4.1D66E200 | 4 | 105×118 | Electronic Governor"	không (theo tờ); dòng ghi ngược tờ: cần xác nhận	73	11 (7/4)	0	62	acepow-fuan: cung-trang-hai-loai(n104)
 WP10D320E200	sheet	e	weichai-power (fact sheet) "Electronic Governor"	như trên	70	10 (9/1)	0	60	acepow-fuan: cung-trang-hai-loai(n104)
 WP2.3D33E200	both	chưa rõ	không có tờ hãng / NPP chính thức ghi điều tốc đúng mã (repo: không; web: host hãng bị chính sách mạng của môi trường chặn (DNS), chỉ có đoạn tóm tắt WebSearch, không trích được)	có	68	12 (8/4)	0	56	acepow-fuan: cung-trang-hai-loai(n104)
 WP2.3D48E200	both	chưa rõ	không có tờ hãng / NPP chính thức ghi điều tốc đúng mã (repo: không; web: host hãng bị chính sách mạng của môi trường chặn (DNS), chỉ có đoạn tóm tắt WebSearch, không trích được)	có	69	11 (9/2)	0	58	acepow-fuan: cung-trang-hai-loai(n104)
@@ -43,9 +43,9 @@ WP4D100E200	both	chưa rõ	không có tờ hãng / NPP chính thức ghi điều
 LR4M3L-D	both	chưa rõ	yto[102] dòng "| LR4M3L-D | 110×125 | 4.75 | 93 | 1800 | 230 | Turbocharged and Intercooled" không có ô kiểu; "electronic governor" chỉ ở ô của LR4B5-D (LR6 6 xi lanh cùng nhóm nên ô không chung cả series)	có	35	7 (6/1)	0	28	depco-power: trang-khac-nhau(e: n2048; m: n2068)
 4DW91-38D	both	chưa rõ	không có tờ hãng / NPP chính thức ghi điều tốc đúng mã (repo: không; web: host hãng bị chính sách mạng của môi trường chặn (DNS), chỉ có đoạn tóm tắt WebSearch, không trích được)	có	28	7 (1/6)	0	21	voltgent: trang-khac-nhau(e: n1530; m: n1529)
 4DW81-28D	both	chưa rõ	không có tờ hãng / NPP chính thức ghi điều tốc đúng mã (repo: không; web: host hãng bị chính sách mạng của môi trường chặn (DNS), chỉ có đoạn tóm tắt WebSearch, không trích được)	có	22	5 (1/4)	0	17	voltgent: trang-khac-nhau(e: n1528; m: n1527)
-4Z3.0-G12	both	chưa rõ	sdeciepower.com Z-series: theo tóm tắt WebSearch dòng G12 "m-FIP" (bơm cơ), G21 "e-gov" — m-FIP là bơm, không phải điều tốc; trang không mở được	có	19	6 (1/5)	0	13	genlitec: trang-khac-nhau(e: n1259; m: n1044)
+4Z3.0-G12	both	m (đã áp, Khoa 15/12, theo cách xếp bảng)	sdec[2013] = sdeciepower.com Z-series: "| Mechanical Frequency (Single Frequency) | 4Z3.0-G11-G12" (G21 ở hàng "Electronic Frequency (Dual Frequency)"); trang không có câu riêng cho G12	không (theo tờ); dòng ghi ngược tờ: cần xác nhận	19	6 (1/5)	0	13	genlitec: trang-khac-nhau(e: n1259; m: n1044)
 X3.3-G1	both	chưa rõ	không có tờ hãng / NPP chính thức ghi điều tốc đúng mã (repo: không; web: host hãng bị chính sách mạng của môi trường chặn (DNS), chỉ có đoạn tóm tắt WebSearch, không trích được)	có	15	2 (1/1)	0	13	ade-power: trang-khac-nhau(e: n2202; m: n2030)
-4BTAA3.3-G14	both	chưa rõ (nghiêng m)	WebSearch tóm tắt tờ Cummins G-Drive (mart.cummins.com 0064174.pdf?) "mechanical governing with RSV governor" — KHÔNG mở được PDF, không phải nguyên văn	có (mở PDF khi được phép host)	7	3 (1/2)	0	4	ade-power: trang-khac-nhau(e: n2055; m: n2054)
+4BTAA3.3-G14	both	m (đã áp, GOV_MAKER_LINES)	cummins-engines[1009] = mart.cummins.com 0064174.pdf tr.1 "Specification Sheet 4BTAA3.3-G14 EU Stage IIIA": "Bosch Fuel Injection Pump--Best in class mechanical governing regulation with RSV governor." (phiên máy Khoa đọc 15/12)	không (theo tờ); dòng ghi ngược tờ: cần xác nhận	7	3 (1/2)	0	4	ade-power: trang-khac-nhau(e: n2055; m: n2054)
 A498BD	both	chưa rõ	không có tờ hãng / NPP chính thức ghi điều tốc đúng mã (repo: không; web: host hãng bị chính sách mạng của môi trường chặn (DNS), chỉ có đoạn tóm tắt WebSearch, không trích được)	có	8	0 (0/0)	1	7	depco-power: o-hai-chu(n2167 "Mechanical/ Electrical")
 C490BD	both	chưa rõ	không có tờ hãng / NPP chính thức ghi điều tốc đúng mã (repo: không; web: host hãng bị chính sách mạng của môi trường chặn (DNS), chỉ có đoạn tóm tắt WebSearch, không trích được)	có	6	0 (0/0)	1	5	depco-power: o-hai-chu(n2170 "Mechanical/ Electrical")
 NC485BD	both	chưa rõ	không có tờ hãng / NPP chính thức ghi điều tốc đúng mã (repo: không; web: host hãng bị chính sách mạng của môi trường chặn (DNS), chỉ có đoạn tóm tắt WebSearch, không trích được)	có	6	0 (0/0)	1	5	depco-power: o-hai-chu(n2172 "Mechanical/ Electrical")
@@ -55,8 +55,10 @@ A495BD	both	chưa rõ	không có tờ hãng / NPP chính thức ghi điều tố
 A4K41ZD	both	chưa rõ	không có tờ hãng / NPP chính thức ghi điều tốc đúng mã (repo: không; web: host hãng bị chính sách mạng của môi trường chặn (DNS), chỉ có đoạn tóm tắt WebSearch, không trích được)	có	3	0 (0/0)	1	2	depco-power: o-hai-chu(n2164 "Mechanical/ Electrical")
 A498BZD	both	chưa rõ	không có tờ hãng / NPP chính thức ghi điều tốc đúng mã (repo: không; web: host hãng bị chính sách mạng của môi trường chặn (DNS), chỉ có đoạn tóm tắt WebSearch, không trích được)	có	2	0 (0/0)	1	1	depco-power: o-hai-chu(n2572 "Mechanical/ Electrical")
 
-# Phần 2: top 30 main e7ffb411 ↔ c1d64555 (PR #1698), mọi dòng vào / ra / đổi điểm
+# Phần 2: top 30 main 4ba7e1f1 ↔ #1698 959747bd (G1/G2 + theo chính dòng + WP4.1D66E200 + 4BTAA3.3-G14 + 4Z3.0-G12 + C3), mọi dòng vào / ra / đổi điểm
 luot	loai	dong	diem_truoc	diem_sau	dong_co	giai_thich
+IB2200021336#0	ra	bdadl-shanghai|1106A70TG1|||BDAP110|110/137|珀金斯|1106A70TG1|6|66|16|≤211|2410*930*1650|1550	125	125	1106A70TG1	động cơ đổi luật (1106A70TG1)
+IB2200021336#0	vao	younes-bros|1106A70TG1|||FULLYINTEGRATEDGENERATORSETS|YBP1351106A70TG1	111	151	1106A70TG1	động cơ đổi luật (1106A70TG1)
 IB2200032133#0	doi-diem	landtop-fuzhou|WP13D490E310|LTP354S400||LANDTOPWEICHAISERIES|MODEL|LTP550W	277	317	WP13D490E310	động cơ đổi luật (WP13D490E310)
 IB2200032133#0	doi-diem	weichai-heavy-machinery|WP13D490E310|||WPG550*8|1500|550/440|500/400|WP13D490E310|6|127×165|ELECTRONICCONTROL|NONROADEMISSIONEXEMPT	174	214	WP13D490E310	động cơ đổi luật (WP13D490E310)
 IB2200043097#0	ra	elitech-power|404D22G||MODEL:EPS125PKA3S|13KVA|1PHASE,3PHASE|50HZ,60HZ|POWER(KVA)|13|ENGINEMODEL|404D22G|PHASE|1PHASE,3PHASE|FREQUENCY(HZ)|50HZ,60HZ|FUELTANKCAP	281	-19	404D22G	động cơ đổi luật (404D22G)
@@ -64,6 +66,17 @@ IB2200043097#0	vao	sanq-power|3TNV84TGGE|PI044G||SQY165|132/165|12/15|3TNV84TGGE
 IB2200046063#0	ra	comappower|V1505E2BG|||COM12K|12KVA|99KW|113KVA|9KW|V1505E2BG|4|COM12K	261	261	V1505E2BG	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2200046063#0	vao	comappower|403D11G|||COM12PE|12KVA|10KW|11KVA|9KW|403D11G|3|COM12PE	224	264	403D11G	động cơ đổi luật (403D11G)
 IB2200046063#1	doi-diem	fg-wilson|404D22G|||MINIMUMRATING|15KVA/15KW15KVA/15KW	188	228	404D22G	động cơ đổi luật (404D22G)
+IB2200065469#0	ra	sanq-power|6BT59G2|UCI274C||SQC110|88/110|80/100|6BT59G2|UCI274C|229|1272|2059|2200×830×1278|3200×1133×1766	407	407	6BT59G2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2200065469#0	ra	uleengen|CA6DF2D14D|274C||UX100GF|80|100|CA6DF2D14D|96|6|110*115|655|20|274C|2600×1000×1600|1600	387	387	CA6DF2D14D	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2200065469#0	ra	yongcai-elecmama|6BT59G1|UCI274C||YCM80DC|110|88|100|80|DCEC|6BT59G1|8692|217L/H|MECHANICAL|UCI274C|80KW	367	67	6BT59G1	động cơ đổi luật (6BT59G1)
+IB2200065469#0	doi-diem	westinpower|1104C44TAG2|UCI274C||MODEL|TP110T	367	407	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2200065469#0	ra	tecgen-fujian|1104C44TAG2|UCI274C||MODELNUMBER|TGP110S|GENSETMODEL|TG110PS|PRIMEPOWER|100KVA/80KW|STANDBYPOWER|110KVA/88KW|RATEDVOLTAGE(V)|380|RATEDFREQUENCY(HZ	367	367	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2200065469#0	ra	sanq-power|1104C44TAG2|UCI274C||SQP110|88/110|80/100|1104C44TAG2|UCI274C|WUXI|1190|1750|2240×850×1320|2700×1133×1666	367	367	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2200065469#0	vao	sanq-power|1104C44TAG2|UCI274C|MODEL:SQP110(S)	367	407	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2200065469#0	vao	uleengen|1104C44TAG2|274C||GENERATOR|UP100GFS	367	407	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2200065469#0	vao	stone-power|6BT59G1|UCI274C||SC100M5|88|80|110|100|6BT59G1|UCI274C|MP804|WHI274C	367	367	6BT59G1	động cơ đổi luật (6BT59G1)
+IB2200065469#0	vao	longkai-power|6BT59G296KW|LK274D||MODEL|LG84C	366	366	6BT59G296KW	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2200065469#0	vao	stone-power|6BTA59G2|UCI274D||SC113E5|100|90|125|113|6BTA59G2|UCI274D|MP904|WHI274D	364	364	6BTA59G2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2200067367#0	ra	uleengen|WP10D200E200|UCI274H||UW200GF|160|200|WP10D200E200|182|6L|126×130|9726|374|UCI274H|2800X1000X1500|1800	357	57	WP10D200E200	động cơ đổi luật (WP10D200E200)
 IB2200067367#0	ra	fdk-energy|WP10D200E200|NIANFENGNF274H||W220H1CONTACT|220KVA/176KW|200KVA/160KW|WP10D200E200|WEICHAI(CHINA)|NIANFENGNF274H|CLICKHERE|DOWNLOAD	354	54	WP10D200E200	động cơ đổi luật (WP10D200E200)
 IB2200067367#0	ra	uleengen|WP10D238E200|UCDI274J||UW225GF|180|225|WP10D238E200|216|6L|126×130|9726|421|UCDI274J|2800X1000X1500|1950	344	44	WP10D238E200	động cơ đổi luật (WP10D238E200)
@@ -76,10 +89,12 @@ IB2200067367#0	vao	rise-power|CATC9|LC5014H||C9|230|184|250|200|CATC9|LC5014H|6|
 IB2200067367#0	vao	elitech-power|R6110ZLDS||MODEL:EPS200KFA3SA|200KVA|3PHASE|50HZ|POWER(KVA)|200|ENGINEMODEL|R6110ZLDS|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTE	213	213	R6110ZLDS	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2200067367#0	vao	kente-power|R6110ZLDS|KT274G||KT2W222|160/200|R6110ZLDS|187|KT274G	213	213	R6110ZLDS	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2200067367#0	vao	jet-power|R6126ZLD|JET274J||GF250|250|200|225|180|R6126ZLD|L6|MECHANICAL|9726|126×130|JET274J	208	208	R6126ZLD	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2200069185#0	ra	hosem-power|1106A70TAG2|TALA44J||AP165|400/230V|50HZ|1/8	527	227	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
 IB2200069185#0	ra	fdk-energy|WP6D152E200|NIANFENGNF274FS||W165H1CONTACT|165KVA/132KW|150KVA/120KW|WP6D152E200|WEICHAI(CHINA)|NIANFENGNF274FS|CLICKHERE|DOWNLOAD	524	224	WP6D152E200	động cơ đổi luật (WP6D152E200)
 IB2200069185#0	ra	longkai-power|WP6D152E200|LK274F/S||MODEL|LG120WP	521	221	WP6D152E200	động cơ đổi luật (WP6D152E200)
 IB2200069185#0	ra	uleengen|WP6D152E200|UCI274E||UW150GF|120|150|WP6D152E200|138|6L|105×130|675|281|UCI274E|2550X950X1500|1300	507	207	WP6D152E200	động cơ đổi luật (WP6D152E200)
 IB2200069185#0	ra	jet-power|R6110ZLD|JET274F||GF165|165|132|150|120|R6110ZLD|L6|MECHANICAL|7697|110×135|JET274F	437	437	R6110ZLD	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2200069185#0	vao	westinpower|1106A70TAG2|UCI274F||MODEL|TP165T	507	547	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
 IB2200069185#0	vao	jet-power|WP6D152E200|JET274F||WP165|165|132|150|120|WP6D152E200|6L|MECHANICAL|105×130|675|30|JET274F	489	489	WP6D152E200	động cơ đổi luật (WP6D152E200)
 IB2200069185#0	vao	uleengen|6CTA83GM155|MPH1204||CCFJ120C|120|150|6CTA83GM155|155|6|114*135|83|276|202|1500|MPH1204|2100*850*1400|1350	437	437	6CTA83GM155	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2200069185#0	vao	wintpower|WD150D15|LSA442M95||WTW170E|170|136KW|153|120KW|WD150D15|LSA442M95|UCI274F|WT274S120N	435	435	WD150D15	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
@@ -98,6 +113,7 @@ IB2200104478#0	ra	jet-power|WP6D132E200|JET274D1||WP138|1375|110|125|100|WP6D132
 IB2200104478#0	doi-diem	jet-power|WP6D132E200|JET274DM||WP150|150|120|125|100|WP6D132E200|6L|ELECTRONIC|105*130|675|289|JET274DM	349	389	WP6D132E200	động cơ đổi luật (WP6D132E200)
 IB2200104478#0	doi-diem	acepow-fuan|WP6D132E200|UC274DS||100|125|UC274DS|WP6D132E200|120|132|1500|T2	349	389	WP6D132E200	động cơ đổi luật (WP6D132E200)
 IB2200104478#0	vao	fdk-energy|WP6D132E200|NIANFENGNFS274D||W138H1CONTACT|138KVA/110KW|125KVA/100KW|WP6D132E200|WEICHAI(CHINA)|NIANFENGNFS274D|CLICKHERE|DOWNLOAD	349	389	WP6D132E200	động cơ đổi luật (WP6D132E200)
+IB2200106999#0	doi-diem	gb-power|1106A70TG1|UCI274E|STANDARDFEATURES|MODEL|GBP130|STANDBYPOWER(50HZ)|114KW/143KVA|PRIMEPOWER(50HZ)|104KW/130KVA|ENGINE|PERKINS1106A70TG1|ALTERNATOR|STAM	299	339	1106A70TG1	động cơ đổi luật (1106A70TG1)
 IB2300002060#0	ra	fdk-energy|6DTAA89G33|NIANFENGNF274K||SC275V1H1CONTACT|275KVA/220KW|250KVA/200KW|6DTAA89G33|SHANGCHAI(CHINA)|NIANFENGNF274K|CLICKHERE|DOWNLOAD	404	404	6DTAA89G33	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300002060#0	vao	fdk-energy|WP10D264E200|NIANFENGNF274K||W275H1CONTACT|275KVA/220KW|250KVA/200KW|WP10D264E200|WEICHAI(CHINA)|NIANFENGNF274K|CLICKHERE|DOWNLOAD	364	404	WP10D264E200	động cơ đổi luật (WP10D264E200)
 IB2300002060#1	ra	fdk-energy|12GTAA27G34|NIANFENGNF354D||SC563V3H1CONTACT|563KVA/450KW|500KVA/400KW|12GTAA27G34|SHANGCHAI(CHINA)|NIANFENGNF354D|CLICKHERE|DOWNLOAD	404	404	12GTAA27G34	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
@@ -113,6 +129,13 @@ IB2300002060#1	vao	rcg-power|6M21G8D3/5|S5L1DC4||RWB500D5S(STAGE3)|500KVA/400KW|
 IB2300002060#1	vao	rcg-power|6M21G500/5|S5L1DC4||RWB500D5S(STAGE2)|500KVA/400KW|550KVA/440KW|6M21G500/5|S5L1DC4|PDF	367	367	6M21G500/5	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300013484#0	ra	acepow-fuan|S16RPTAC|PI734E||1360|1700|MITSUBISHI|S16RPTAC|1450|1590|PI734E	424	424	S16RPTAC	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300013484#0	vao	sanq-power|QSK50G7|PI734E||SQIC1825|1460/1825|1320/1650|QSK50G7|UK|PI734E|3498|9775|20627|4783×2066×2233|12192×2438×2896	387	427	QSK50G7	động cơ đổi luật (QSK50G7)
+IB2300022380#0	doi-diem	uleengen|WP41D66E200|S1L2Y1||UW63GF|50|63|WP41D66E200|60|4L|105×118|409|117|S1L2Y1|1900X750X1400|850	533	573	WP41D66E200	động cơ đổi luật (WP41D66E200)
+IB2300022380#0	doi-diem	fdk-energy|WP41D66E200|NIANFENGNF224F||W69H1CONTACT|69KVA/55KW|63KVA/50KW|WP41D66E200|WEICHAI(CHINA)|NIANFENGNF224F|CLICKHERE|DOWNLOAD	530	570	WP41D66E200	động cơ đổi luật (WP41D66E200)
+IB2300022380#0	ra	bobig-power|BF4M2012|BW224E||BDD66|48|60|53|66|BF4M2012|54|BW224E|2000*710*1320|2500*930*1200	469	469	BF4M2012	động cơ đổi luật (BF4M2012)
+IB2300022380#0	doi-diem	bobig-power|WP41D66E200|BW224E||BWC69|50|63|55|69|WP41D66E200|60|BW224E|1820*780*1200|2500*970*1200	465	505	WP41D66E200	động cơ đổi luật (WP41D66E200)
+IB2300022380#0	vao	voltgent|BF4M2012|||WWWVOLTGENTCOM|VDE665|01	429	469	BF4M2012	động cơ đổi luật (BF4M2012)
+IB2300030889#0	doi-diem	uleengen|1104C44TAG2|274C||GENERATOR|UP100GFS	367	407	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2300030889#0	doi-diem	mecca-power|LR4M3LD|MC80||GENSETMODEL|MC110YT	274	314	LR4M3LD	động cơ đổi luật (LR4M3LD)
 IB2300051402#0	ra	longkai-power|6M16G275/5|LSA463S5||LG200BD|220|275|200|250|6M16G275/5|LK274K|LSA463S5|OP2850*1050*1620|AT3958*1280*2150|	407	407	6M16G275/5	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300051402#0	ra	westinpower|YC6MK350D30|SMF270J||MODEL|TY275Z	347	347	YC6MK350D30	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300051402#0	ra	wintpower|6126A260DE|WT314G220||GENSETMODELNO|WTR300	342	342	6126A260DE	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
@@ -134,12 +157,16 @@ IB2300077135#0	vao	voltgent|16M33G2000/5|||VB20005|2000|1600|1850|1480|BAUDOUIN|
 IB2300077135#0	vao	aosif|16M33D1785E311|||AW2063|1875/1500|2063/1650|16M33D1785E311|3905|16V|523|	332	332	16M33D1785E311	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300088957#0	ra	fdk-energy|6DTAA89G33|NIANFENGNF274K||SC275V1H1CONTACT|275KVA/220KW|250KVA/200KW|6DTAA89G33|SHANGCHAI(CHINA)|NIANFENGNF274K|CLICKHERE|DOWNLOAD	434	434	6DTAA89G33	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300088957#0	vao	fdk-energy|WP10D264E200|NIANFENGNF274K||W275H1CONTACT|275KVA/220KW|250KVA/200KW|WP10D264E200|WEICHAI(CHINA)|NIANFENGNF274K|CLICKHERE|DOWNLOAD	394	434	WP10D264E200	động cơ đổi luật (WP10D264E200)
+IB2300089882#0	ra	ade-power|4BTAA33G14|UCI224D||STANDBYPOWER(ESP)RATING|55KVA/44KW|PRIMEPOWER(PRP)RATING|50KVA/40KW|ENGINE|CUMMINS4BTAA33G14|ENGINEGOVERNOR|MECHANICAL|ENGINESPEED	298	-2	4BTAA33G14	động cơ đổi luật (4BTAA33G14)
+IB2300089882#0	ra	yongcai-elecmama|4BTA39GM47|UCM224E||CCFJ40JWDC|40|50|DCEC|4BTA39GM47|47KW|4|1002|MPH404|UCM224E	237	237	4BTA39GM47	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300089882#0	vao	yongcai-elecmama|4JR3AD1|||YCM40QC|55|44|50|40|4JR3AD1|ELECMAMA224D|1900|800|1200|790	197	197	4JR3AD1	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300089882#0	vao	fdk-energy|M4M075D|||O63H1CONTACT|63KVA/50KW|56KVA/45KW|M4M075D|OMDL504|OMD4800|CLICKHERE	93	93	M4M075D	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300092659#0	doi-diem	kaihua-genset|2806CE18TAG1A|HCI544E1||HC660GF|660|600|2806CE18TAG1A|HCI544E1|3600*1400*2100|5030*1860*2550|DOWNLOAD	377	337	2806CE18TAG1A	động cơ đổi luật (2806CE18TAG1A)
 IB2300092659#0	doi-diem	bobig-power|2806CE18TAG1A|BWC5F||BP605|440|550|484|605|2806CE18TAG1AMADEINUSA|473|BWC5F|3600*1500*2460|4500*1810*2360	319	279	2806CE18TAG1A	động cơ đổi luật (2806CE18TAG1A)
 IB2300092659#0	doi-diem	penlucky|WP13D490E310|TALA473C||PLW550/B83|550|500|WP13D490E310|TALA473C|3200*1345*1885|4630*1660*2250|VIEW	317	357	WP13D490E310	động cơ đổi luật (WP13D490E310)
 IB2300092659#0	doi-diem	bobig-power|WP13D490E310|BW354D||BWC550|400|500|440|550|WP13D490E310|440|BW354D|3600*1500*2460|4500*1810*2360	289	329	WP13D490E310	động cơ đổi luật (WP13D490E310)
+IB2300092659#0	ra	sr-genset|6KTAA25G311|SA354480||550|495|500|450|6KTAA25G311|EUP|SA354480|3500*1400*1850|4400*1400*2100	289	289	6KTAA25G311	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300092659#0	doi-diem	fdk-energy|WP13D490E310|NIANFENGNFS5D||W550H1CONTACT|550KVA/440KW|500KVA/400KW|WP13D490E310|WEICHAI(CHINA)|NIANFENGNFS5D|CLICKHERE|DOWNLOAD	289	329	WP13D490E310	động cơ đổi luật (WP13D490E310)
-IB2300092659#0	ra	pauway-tianjin|2806CE18TAG1A|TALA473E||型号:PWP650|400V丨50HZ丨1500RPM	289	249	2806CE18TAG1A	động cơ đổi luật (2806CE18TAG1A)
 IB2300092659#0	ra	sr-genset|6KTAA25G310|SA354540||605|550|550|500|6KTAA25G310|EUP|SA354540|3500*1400*1850|4400*1400*2100	279	279	6KTAA25G310	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300092659#0	vao	comappower|S6RPTA|||COM651SL|651KVA|521KW|593KVA|474KW|S6RPTA|JAPAN|6|COM651SL	270	270	S6RPTA	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300092659#0	vao	sr-genset|6KTAA25G39|SA354576||660|616|600|560|6KTAA25G39|EUP|SA354576|4200*1781*2200|5300*2000*2514	269	269	6KTAA25G39	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
@@ -149,8 +176,17 @@ IB2300162912#0	ra	westinpower|12M26G1000/5|S6L1DD41||MODEL|TB1000T	377	377	12M26
 IB2300162912#0	ra	stone-power|KT38G|HCI544FS||SC775E6|682|620|853|775|KT38G|HCI544FS|MX5604|WHI5F	374	374	KT38G	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300162912#0	vao	voltgent|2806AE18TTAG5|LL7224L||P8501|770|616|850|680|2806AE18TTAG5|LL7224L|FG100	354	394	2806AE18TTAG5	động cơ đổi luật (2806AE18TTAG5)
 IB2300162912#0	vao	yongcai-elecmama|KTA38G2|LVI634B||YCM600CC|825|660|750|600|CCEC|KTA38G2|664731|12|ELECTRONIC|LVI634B|600KW	377	377	KTA38G2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300163186#2	ra	koten-power|1104C44TAG2|274C||KP100D5|80|100|88|110|1104C44TAG2|274C	417	417	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2300163186#2	ra	kaihua-genset|1104C44TAG2|UCI274C1||HC110GF|110|100|1104C44TAG2|UCI274C1|2150*900*1550|2810*1140*1830|DOWNLOAD	417	417	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2300163186#2	doi-diem	uleengen|1104C44TAG2|274C||GENERATOR|UP100GFS	417	457	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2300163186#2	ra	bobig-power|BF4M1013ECG1|BW274C||BDD110|80|100|88|110|BF4M1013ECG1|97|BW274C|2200*800*1500|2930*1040*1400	349	349	BF4M1013ECG1	động cơ đổi luật (BF4M1013ECG1)
+IB2300163186#2	ra	landtop-fuzhou|BF4M1013ECG1|LTP274S80||LTP110DE|110|88|100|80|BF4M1013ECG1|LTP274S80	327	327	BF4M1013ECG1	động cơ đổi luật (BF4M1013ECG1)
 IB2300163186#2	doi-diem	haitai-weifang|WP6D132E200|||HTD91GF|125|100|114|91|WP6D132E200|6L|MECHANICAL|105×130|675|225|FARADAY	295	335	WP6D132E200	động cơ đổi luật (WP6D132E200)
 IB2300163186#2	doi-diem	elitech-power|WP6D132E200||MODEL:EPS120WCA3S|120KVA|3PHASE|50HZ|POWER(KVA)|120|ENGINEMODEL|WP6D132E200|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|E	289	329	WP6D132E200	động cơ đổi luật (WP6D132E200)
+IB2300163186#2	vao	kaihua-genset|1104C44TAG2|UCI274C1||MODEL:HC110GF|400V|1500RPM|50HZ	417	457	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2300163186#2	vao	westinpower|1104C44TAG2|UCI274C||MODEL|TP110T	397	437	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2300163186#2	vao	voltgent|BF4M1013ECG1|||WWWVOLTGENTCOM|VDE1105|01	309	349	BF4M1013ECG1	động cơ đổi luật (BF4M1013ECG1)
+IB2300163186#2	vao	powerzoo|BF4M1013ECG1|||GENERATORMODEL|D100P5	309	349	BF4M1013ECG1	động cơ đổi luật (BF4M1013ECG1)
 IB2300163186#3	doi-diem	uleengen|WP10D200E200|UCI274H||UW200GF|160|200|WP10D200E200|182|6L|126×130|9726|374|UCI274H|2800X1000X1500|1800	357	397	WP10D200E200	động cơ đổi luật (WP10D200E200)
 IB2300163186#3	doi-diem	fdk-energy|WP10D200E200|NIANFENGNF274H||W220H1CONTACT|220KVA/176KW|200KVA/160KW|WP10D200E200|WEICHAI(CHINA)|NIANFENGNF274H|CLICKHERE|DOWNLOAD	354	394	WP10D200E200	động cơ đổi luật (WP10D200E200)
 IB2300163186#3	doi-diem	longkai-power|WP10D200E200|LK274H||MODEL|LG160WP	351	391	WP10D200E200	động cơ đổi luật (WP10D200E200)
@@ -171,10 +207,14 @@ IB2300163844#1	doi-diem	kaihua-genset|1103A33G|S0L2P1||HC34GF|33|30|1103A33G|S0L
 IB2300163844#1	ra	sr-genset|4TNV98GGE|TALA42C||4004|3201|364|291|4TNV98GGE|MECH|TALA42C|SA18430|S0L2P1|1910*730*1170|2200*880*1100	396	396	4TNV98GGE	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300163844#1	ra	yongcai-elecmama|Y4100D|ELECMAMA184G||YCM24YD50|33|26|30|24|YANGDONG|Y4100D|30|ELECMAMA184G|25KW	389	389	Y4100D	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300163844#1	ra	jet-power|Y4102D|JET184G/25KW||YD35|35|28|31|25|Y4102D/33KW|L4|MECHANICAL|3857|102×118|JET184G/25KW|1800*800*1100|800|2200*1000*1150|1030	386	386	Y4102D	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300163844#1	ra	jet-power|V3300T|JET184H||K38D5|375|300|350|280|V3300T|T2|236|4|MECHANICAL|3318|98×110|JET184H|1800*750*1050|700|2200*950*1150|930	344	344	V3300T	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300163844#1	vao	bobig-power|4TNV98GGE|BW184G||BYN33S|24|30|26|33|4TNV98GGE|29|BW184G|1550*610*1220|2100*850*1070	415	415	4TNV98GGE	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300163844#1	vao	tecgen-fujian|Y4102ZD|TG184S32||TG45YD|45|36|40|32|Y4102ZD|TG184S32	356	356	Y4102ZD	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300163844#1	vao	koten-power|Y495D|||KY30D6|24|30|26|33|Y495D|	349	349	Y495D	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
-IB2300163844#1	vao	jet-power|4TNV98TGGE|PI144J/40KVA||YN42|413|33|375|30|4TNV98TGGE/377KW|4|MECHANICAL|3319|98X110|PI144J/40KVA|1800X800X1200|650|2200X900X1200|930	344	344	4TNV98TGGE	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300163844#1	vao	powerzoo|4Z30G12|||S30P6|24/30|264/33|4Z30G12|VIEWDETAIL»	309	349	4Z30G12	động cơ đổi luật (4Z30G12)
+IB2300163844#1	vao	voltgent|4Z30G12|||VSC336|33|264|30|24|SDEC|4Z30G12|[EN][RU][ES][PT]	309	349	4Z30G12	động cơ đổi luật (4Z30G12)
+IB2300165112#0	doi-diem	uleengen|1104C44TAG2|274C||GENERATOR|UP100GFS	367	407	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2300165112#0	doi-diem	mecca-power|LR4M3LD|MC80||GENSETMODEL|MC110YT	274	314	LR4M3LD	động cơ đổi luật (LR4M3LD)
 IB2300214975#0	doi-diem	fdk-energy|WP10D320E200|NIANFENGNF314E||W344H1CONTACT|344KVA/275KW|313KVA/250KW|WP10D320E200|WEICHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	440	480	WP10D320E200	động cơ đổi luật (WP10D320E200)
 IB2300214975#0	doi-diem	longkai-power|WP10D320E200|LK444E||MODEL|LG250WP	407	447	WP10D320E200	động cơ đổi luật (WP10D320E200)
 IB2300214975#0	doi-diem	penlucky|WP10D320E200|TALA46F||PLW344/B8|344|3127|WP10D320E200|TALA46F|2980*1170*1780|4090*1460*2150|VIEW	403	443	WP10D320E200	động cơ đổi luật (WP10D320E200)
@@ -198,7 +238,9 @@ IB2300236743#0	ra	pauway-tianjin|403D15GL|||PWP14|104/13|1144/14|403D15GL|VIEWPD
 IB2300236743#0	vao	sr-genset|403A11G1|S0L1H1||11|88|10|8|403A11G1|MECH|S0L1H1|TALA40C|SA1648|1400*690*1000|1860*810*1152	249	249	403A11G1	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300238745#0	ra	fdk-energy|6DTAA89G33|NIANFENGNF274K||SC275V1H1CONTACT|275KVA/220KW|250KVA/200KW|6DTAA89G33|SHANGCHAI(CHINA)|NIANFENGNF274K|CLICKHERE|DOWNLOAD	404	404	6DTAA89G33	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300238745#0	vao	fdk-energy|WP10D264E200|NIANFENGNF274K||W275H1CONTACT|275KVA/220KW|250KVA/200KW|WP10D264E200|WEICHAI(CHINA)|NIANFENGNF274K|CLICKHERE|DOWNLOAD	364	404	WP10D264E200	động cơ đổi luật (WP10D264E200)
+IB2300243355#0	ra	yongcai-elecmama|6BT59G1|UCI274C||YCM80DC|110|88|100|80|DCEC|6BT59G1|8692|217L/H|MECHANICAL|UCI274C|80KW	317	17	6BT59G1	động cơ đổi luật (6BT59G1)
 IB2300243355#0	ra	bobig-power|R6105ZLDS|BW274C||BW110S|80|100|88|110|R6105ZLDS|100|BW274C	253	253	R6105ZLDS	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300243355#0	vao	stone-power|6BT59G1|UCI274C||SC100M5|88|80|110|100|6BT59G1|UCI274C|MP804|WHI274C	317	317	6BT59G1	động cơ đổi luật (6BT59G1)
 IB2300243355#0	vao	haitai-weifang|WP6D132E200|||HTD91GF|125|100|114|91|WP6D132E200|6L|MECHANICAL|105×130|675|225|FARADAY	215	255	WP6D132E200	động cơ đổi luật (WP6D132E200)
 IB2300243355#1	ra	uleengen|YC6T600LD22|TCU318D||UY450GF|360|450|YC6T600LD22|YUCHAI|401|6L|145×165|1635|84|TCU318D|3400X1450X1970|3900	347	347	YC6T600LD22	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300243355#1	vao	uleengen|WP13D490E310|S5L1DC41||UW500GF|400|500|WP13D490E310|450|6L|127×165|1254|935|S5L1DC41|3500×1500×1800|4000	326	366	WP13D490E310	động cơ đổi luật (WP13D490E310)
@@ -206,8 +248,9 @@ IB2300253227#0	ra	haitai-weifang|R6105ZD|KHI80H4||HTR80GF|80|100|R6105ZD|90|6L|1
 IB2300253227#0	ra	baifa-power|TAD580VE|UCI274C1||BFV110V|107|100|VOLVOPENTA|TAD580VE|ECU|UCI274C1|141|STAGEV|FRANCE|45MONTHS|●	239	239	TAD580VE	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300253227#0	vao	haitai-weifang|WP6D132E200|||HTD91GF|125|100|114|91|WP6D132E200|6L|MECHANICAL|105×130|675|225|FARADAY	235	275	WP6D132E200	động cơ đổi luật (WP6D132E200)
 IB2300253227#0	vao	elitech-power|WP6D132E200||MODEL:EPS120WCA3S|120KVA|3PHASE|50HZ|POWER(KVA)|120|ENGINEMODEL|WP6D132E200|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|E	229	269	WP6D132E200	động cơ đổi luật (WP6D132E200)
-IB2300253227#1	ra	longkai-power|6M11G165/5|LSA443L10||LG120BD|132|165|120|150|6M11G165/5|LK274F/S|LSA443L10|OP2400*950*1510|AT3288*1130*1850|	394	394	6M11G165/5	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300253227#1	ra	fdk-energy|YC6A205D30|NIANFENGNF274FS||Y165V1H1CONTACT|165KVA/132KW|150KVA/120KW|YC6A205D30|YUCHAI(CHINA)|NIANFENGNF274FS|CLICKHERE|DOWNLOAD	394	394	YC6A205D30	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300253227#1	ra	longkai-power|SC7H230D2|LK274G||MODEL|LG136SC	378	378	SC7H230D2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300253227#1	doi-diem	hosem-power|1106A70TAG2|TALA44J||AP165|400/230V|50HZ|1/8	357	397	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
 IB2300253227#1	ra	penlucky|QSB67G4|UCI274G1||PLC200Q|200|180|QSB67G4|UCI274G1|2500*960*1850|3590*1150*2050|VIEW	337	337	QSB67G4	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300253227#1	vao	fdk-energy|WP6D152E200|NIANFENGNF274FS||W165H1CONTACT|165KVA/132KW|150KVA/120KW|WP6D152E200|WEICHAI(CHINA)|NIANFENGNF274FS|CLICKHERE|DOWNLOAD	354	394	WP6D152E200	động cơ đổi luật (WP6D152E200)
 IB2300253227#1	vao	longkai-power|WP6D152E200|LK274F/S||MODEL|LG120WP	351	391	WP6D152E200	động cơ đổi luật (WP6D152E200)
@@ -217,8 +260,26 @@ IB2300260615#0	ra	bobig-power|BF8M1015CPLAG2|BW354D||BHD550|400|500|440|550|BF8M
 IB2300260615#0	vao	uleengen|WP13D490E310|S5L1DC41||UW500GF|400|500|WP13D490E310|450|6L|127×165|1254|935|S5L1DC41|3500×1500×1800|4000	307	347	WP13D490E310	động cơ đổi luật (WP13D490E310)
 IB2300260615#0	vao	fdk-energy|WP13D490E310|NIANFENGNF354D||W550H1CONTACT|550KVA/440KW|500KVA/400KW|WP13D490E310|WEICHAI(CHINA)|NIANFENGNF354D|CLICKHERE|DOWNLOAD	304	344	WP13D490E310	động cơ đổi luật (WP13D490E310)
 IB2300265021#0	doi-diem	stone-power|4BT39G2|PI144H||SC40E6|35|32|44|40|4BT39G2|PI144H|MP244|WHI184H	407	367	4BT39G2	động cơ đổi luật (4BT39G2)
-IB2300265021#0	doi-diem	stone-power|4BT39G2|PI144J||SC40E5|35|32|44|40|4BT39G2|PI144J|GM324|WHI224C	377	337	4BT39G2	động cơ đổi luật (4BT39G2)
-IB2300265021#0	doi-diem	sanq-power|4BT39G2|PI144J||SQC45|35/44|32/40|4BT39G2|PI144J|94|830|1420|1800×730×1290|2350×1133×1516	377	337	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2300265021#0	ra	stone-power|4BT39G2|PI144J||SC40E5|35|32|44|40|4BT39G2|PI144J|GM324|WHI224C	377	337	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2300265021#0	ra	sanq-power|4BT39G2|PI144J||SQC45|35/44|32/40|4BT39G2|PI144J|94|830|1420|1800×730×1290|2350×1133×1516	377	337	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2300265021#0	ra	fdk-energy|WP23D48E200|NIANFENGNF224D||W50H1CONTACT|50KVA/40KW|45KVA/36KW|WP23D48E200|WEICHAI(CHINA)|NIANFENGNF224D|CLICKHERE|DOWNLOAD	351	351	WP23D48E200	động cơ đổi luật (WP23D48E200)
+IB2300265021#0	doi-diem	longkai-power|WP23D48E200|LK224D||MODEL|LG40WP	318	358	WP23D48E200	động cơ đổi luật (WP23D48E200)
+IB2300265021#0	vao	fdk-energy|WP23D48E200|NIANFENGNF224D||GENSETMODEL|FDKW50/H1	351	391	WP23D48E200	động cơ đổi luật (WP23D48E200)
+IB2300265021#0	vao	sanq-power|4BT39G2|PI144J|MODEL:SQC45(S)	377	377	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2300265021#0	vao	mpmc-powertech|4BT39G2|LYG184JV02|MODEL:MCL40(S)1	367	367	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2300273061#0	ra	sanq-power|6BT59G2|UCI274C||SQC110|88/110|80/100|6BT59G2|UCI274C|229|1272|2059|2200×830×1278|3200×1133×1766	407	407	6BT59G2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300273061#0	ra	uleengen|CA6DF2D14D|274C||UX100GF|80|100|CA6DF2D14D|96|6|110*115|655|20|274C|2600×1000×1600|1600	387	387	CA6DF2D14D	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300273061#0	ra	yongcai-elecmama|6BT59G1|UCI274C||YCM80DC|110|88|100|80|DCEC|6BT59G1|8692|217L/H|MECHANICAL|UCI274C|80KW	367	67	6BT59G1	động cơ đổi luật (6BT59G1)
+IB2300273061#0	doi-diem	westinpower|1104C44TAG2|UCI274C||MODEL|TP110T	367	407	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2300273061#0	ra	tecgen-fujian|1104C44TAG2|UCI274C||MODELNUMBER|TGP110S|GENSETMODEL|TG110PS|PRIMEPOWER|100KVA/80KW|STANDBYPOWER|110KVA/88KW|RATEDVOLTAGE(V)|380|RATEDFREQUENCY(HZ	367	367	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2300273061#0	ra	sanq-power|1104C44TAG2|UCI274C||SQP110|88/110|80/100|1104C44TAG2|UCI274C|WUXI|1190|1750|2240×850×1320|2700×1133×1666	367	367	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2300273061#0	ra	rcg-power|4BTA39G13|TALA44D||RDC100D5S|100KVA/80KW|110KVA/88KW|4BTA39G13|TALA44D|PDF	367	367	4BTA39G13	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300273061#0	vao	sanq-power|1104C44TAG2|UCI274C|MODEL:SQP110(S)	367	407	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2300273061#0	vao	uleengen|1104C44TAG2|274C||GENERATOR|UP100GFS	367	407	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2300273061#0	vao	penlucky|YC4A140D30|TALA44D||PLY115|1125|100|YC4A140D30|TALA44D|3850*1680*2100|5530*1860*2550|VIEW	367	367	YC4A140D30	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300273061#0	vao	stone-power|6BT59G1|UCI274C||SC100M5|88|80|110|100|6BT59G1|UCI274C|MP804|WHI274C	367	367	6BT59G1	động cơ đổi luật (6BT59G1)
+IB2300273061#0	vao	longkai-power|6BT59G296KW|LK274D||MODEL|LG84C	366	366	6BT59G296KW	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300273061#0	vao	stone-power|6BTA59G2|UCI274D||SC113E5|100|90|125|113|6BTA59G2|UCI274D|MP904|WHI274D	364	364	6BTA59G2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300273061#2	ra	fdk-energy|6DTAA89G33|NIANFENGNF274K||SC275V1H1CONTACT|275KVA/220KW|250KVA/200KW|6DTAA89G33|SHANGCHAI(CHINA)|NIANFENGNF274K|CLICKHERE|DOWNLOAD	404	404	6DTAA89G33	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300273061#2	vao	fdk-energy|WP10D264E200|NIANFENGNF274K||W275H1CONTACT|275KVA/220KW|250KVA/200KW|WP10D264E200|WEICHAI(CHINA)|NIANFENGNF274K|CLICKHERE|DOWNLOAD	364	404	WP10D264E200	động cơ đổi luật (WP10D264E200)
 IB2300274793#0	ra	fdk-energy|6DTAA89G33|NIANFENGNF274K||SC275V1H1CONTACT|275KVA/220KW|250KVA/200KW|6DTAA89G33|SHANGCHAI(CHINA)|NIANFENGNF274K|CLICKHERE|DOWNLOAD	404	404	6DTAA89G33	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
@@ -249,18 +310,19 @@ IB2300356962#0	ra	sanq-power|403D11G|PI044E||SQP10|8/10|7/9|403D11G|PI044E|WUXI|
 IB2300356962#0	ra	kaihua-genset|403D11G|S0L1H1||HC10GF|10|9|403D11G|S0L1H1|1300*690*1320|1710*880*1350|DOWNLOAD	269	-31	403D11G	động cơ đổi luật (403D11G)
 IB2300356962#0	vao	sanq-power|403D11G|PI044E|MODEL:SQP10(S)	272	272	403D11G	động cơ đổi luật (403D11G)
 IB2300356962#0	vao	powerzoo|403A15G1|||P13P5|10/125|11/14|403A15G1|VIEWDETAIL»	190	190	403A15G1	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
-IB2300356962#1	doi-diem	kaihua-genset|4BT39G2|S1L2N1||MODEL:HC40GF2|440V|1800RPM|60HZ	357	317	4BT39G2	động cơ đổi luật (4BT39G2)
 IB2300356962#1	doi-diem	kaihua-genset|4BT39G2|S1L2N|MODEL:45KVAKH36GF	357	317	4BT39G2	động cơ đổi luật (4BT39G2)
-IB2300356962#1	doi-diem	fdk-energy|4BT39G2|S1L2N1||CD50H2(60HZ)CONTACT|50KVA/40KW|45KVA/36KW|4BT39G2|CUMMINS(CHINADONGFENG)|STAMFORDS1L2N1|CLICKHERE|	357	317	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2300356962#1	ra	fdk-energy|4BT39G2|S1L2N1||CD50H2(60HZ)CONTACT|50KVA/40KW|45KVA/36KW|4BT39G2|CUMMINS(CHINADONGFENG)|STAMFORDS1L2N1|CLICKHERE|	357	317	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2300356962#1	ra	bobig-power|WP23D48E200|BW224C||BWC50|36|45|40|50|WP23D48E200|44|BW224C|1600*620*1150|2200*880*1150	305	305	WP23D48E200	động cơ đổi luật (WP23D48E200)
+IB2300356962#1	vao	fdk-energy|WP23D48E200|NIANFENGNF224D||GENSETMODEL|FDKW50/H1	314	354	WP23D48E200	động cơ đổi luật (WP23D48E200)
+IB2300356962#1	vao	mpmc-powertech|4BT39G2|LYG184HV02|MODEL:MCL40(S)2	317	317	4BT39G2	động cơ đổi luật (4BT39G2)
 IB2300360864#0	ra	sr-genset|1104D44TG2|S1L2Y1||66|53|60|48|1104D44TG2EU|PERKINS|S1L2Y1|TALA42H|/	337	297	1104D44TG2	động cơ đổi luật (1104D44TG2)
-IB2300360864#0	vao	kachai-hangzhou|BFM3C|S1L2R1||SDD40D|50|55|40|44|BFM3C||K224C|S1L2R1|1890*880*1100|800|2280*950*1252|1100	317	317	BFM3C	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300360864#0	vao	jet-power|WP41D66E200|JET224D||WP55|55|44|50|40|WP41D66E200|4L|ELECTRONIC|105*118|41|13|JET224D	289	329	WP41D66E200	động cơ đổi luật (WP41D66E200)
 IB2300364915#0	doi-diem	landtop-fuzhou|WP13D490E310|LTP354S400||LANDTOPWEICHAISERIES|MODEL|LTP550W	267	307	WP13D490E310	động cơ đổi luật (WP13D490E310)
 IB2300364915#0	doi-diem	weichai-heavy-machinery|WP13D490E310|||WPG550*8|1500|550/440|500/400|WP13D490E310|6|127×165|ELECTRONICCONTROL|NONROADEMISSIONEXEMPT	174	214	WP13D490E310	động cơ đổi luật (WP13D490E310)
 IB2300370623#0	doi-diem	camda-generator|4BT39G2|PI144H||KDGC35S|40|32|35|28|4BT39G2|PI144H|1800×730×1290|830	560	520	4BT39G2	động cơ đổi luật (4BT39G2)
 IB2300370623#0	doi-diem	stone-power|4BT39G2|PI144J||SC38E5|33|30|41|38|4BT39G2|PI144J|GM304|WHI184H	550	510	4BT39G2	động cơ đổi luật (4BT39G2)
-IB2300370623#0	doi-diem	fdk-energy|4BT39G2|S1L2K1||GENSETMODEL|FDKCD40/H1	550	510	4BT39G2	động cơ đổi luật (4BT39G2)
-IB2300370623#0	ra	acepow-fuan|4DW9239DHMS20W|BC184G||APF24|24|30|264|33|BC184G|25|275|4DW9239DHMS20W	477	477	4DW9239DHMS20W	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
-IB2300370623#0	vao	jet-power|4DX2145D|JET184G/25KW||XC33|33|264|30|24|4DX2145D/33KW|L4|MECH|386|102×118|JET184G/25KW|1800*760*1050|720|2200*950*1250|1070	529	529	4DX2145D	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300370623#0	ra	victory-generator|4DW9239D|||V26XC|50|24|30|26|325|4DW9239D|4|NATURAL|DIRECTINJECTION|2545|90*100|≤5|≤243|2050*900*1150	529	529	4DW9239D	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300370623#0	vao	uleengen|4DW9342D|184G||UX30GF|24|30|4DW9342D|31|4|90*100|254|59|184G|1400×700×1100|700	472	472	4DW9342D	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300371456#0	ra	gb-power|403D11G|PI044E|STANDARDFEATURES|MODEL|GBP10|STANDBYPOWER(50HZ)|88KW/11KVA|PRIMEPOWER(50HZ)|8KW/10KVA|ENGINE|PERKINS403D11G|ALTERNATOR|STAMFORDPI044E|GE	272	-28	403D11G	động cơ đổi luật (403D11G)
 IB2300371456#0	ra	hosem-power|403D11G|PI044E||MODEL|AP12H|STANDBYPOWER|KVA|12|PRIMEPOWER|KVA|11|FREQUENCY|HZ|60|OUTPUTVOLTAGE|V|240|DIMENSIONFOROPENTYPE|MM|1565X730X1200|WEIGHTFO	262	-38	403D11G	động cơ đổi luật (403D11G)
 IB2300371456#0	ra	sanq-power|403D11G|PI044E||SQP126|10/12|88/11|403D11G|PI044E|WUXI|436|946|1500×650×1225|2200×1033×1306|	262	-38	403D11G	động cơ đổi luật (403D11G)
@@ -284,7 +346,14 @@ IB2400078716#0	doi-diem	sanq-power|1103A33TG2|UCI224F||SQP65|52/65|48/60|1103A33
 IB2400078716#0	doi-diem	fdk-energy|1103A33TG2|S1L2Y1||GENSETMODEL|FDKP65/H1	307	347	1103A33TG2	động cơ đổi luật (1103A33TG2)
 IB2400078716#0	doi-diem	uleengen|1104A44TG1|S1L2Y1||UP60GF|48|60|1104A44TG1|PERKINS|58|4L|105×127|44|112|S1L2Y1|1580X810X1166|780	307	347	1104A44TG1	động cơ đổi luật (1104A44TG1)
 IB2400078716#0	doi-diem	kaihua-genset|1104A44TG1|S1L2Y1||HC68GF|687|625|1104A44TG1|S1L2Y1|1760*760*1380|2440*1060*1680|DOWNLOAD	303	343	1104A44TG1	động cơ đổi luật (1104A44TG1)
+IB2400078716#0	doi-diem	yongcai-elecmama|6BT59G1|UCI224F||YCM50DC|69|55|63|50|DCEC|6BT59G1|8692|217L/H|MECHANICAL|UCI224F|58KW	302	342	6BT59G1	động cơ đổi luật (6BT59G1)
+IB2400078716#0	ra	uleengen|WP41D66E200|S1L2Y1||UW63GF|50|63|WP41D66E200|60|4L|105×118|409|117|S1L2Y1|1900X750X1400|850	302	2	WP41D66E200	động cơ đổi luật (WP41D66E200)
+IB2400078716#0	ra	huali-shandong|WP41D66E200|HLF50||PRIMEPOWER|50KW/625KVA|STANDBYPOWER|55KW/6875KVA|RATEDVOLTAGE|400/230V|RATEDCURRENT|90A|PHASES|3|RATEDPOWERFACTOR|08WEICHAIENG	300	0	WP41D66E200	động cơ đổi luật (WP41D66E200)
+IB2400078716#0	ra	fdk-energy|WP41D66E200|NIANFENGNF224F||W69H1CONTACT|69KVA/55KW|63KVA/50KW|WP41D66E200|WEICHAI(CHINA)|NIANFENGNF224F|CLICKHERE|DOWNLOAD	299	-1	WP41D66E200	động cơ đổi luật (WP41D66E200)
 IB2400078716#0	doi-diem	fdk-energy|1104A44TG1|UCI224F||P73/H1CONTACT|73KVA/58KW|65KVA/52KW|1104A44TG1|PERKINSCHINA|STAMFORDUCI224F|CLICKHERE|DOWNLOAD	299	339	1104A44TG1	động cơ đổi luật (1104A44TG1)
+IB2400078716#0	vao	jet-power|WP41D66E200|JET224E||WP70|69|55|625|50|WP41D66E200|4L|MECHANICAL|105×130|45|125|JET224E	285	285	WP41D66E200	động cơ đổi luật (WP41D66E200)
+IB2400078716#0	vao	longkai-power|YT4B2ZD|||LG50YTO|70|55|63|50|YT4B2ZD|OP1900*800*1250|AT2688*1080*1450|	284	284	YT4B2ZD	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400078716#0	vao	uleengen|F6L912T|224E||UD60GF|48|60|F6L912T|61|6|100*120|5655|118|224E|2250×800×1350|1200	275	275	F6L912T	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400101681#0	ra	longkai-power|6M16G275/5|LSA463S5||LG200BD|220|275|200|250|6M16G275/5|LK274K|LSA463S5|OP2850*1050*1620|AT3958*1280*2150|	407	407	6M16G275/5	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400101681#0	ra	westinpower|YC6MK350D30|SMF270J||MODEL|TY275Z	347	347	YC6MK350D30	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400101681#0	ra	wintpower|6126A260DE|WT314G220||GENSETMODELNO|WTR300	342	342	6126A260DE	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
@@ -303,10 +372,12 @@ IB2400133175#0	vao	minsun-motor|403A15G|SYA164C||GFP125|125|10|403A15G|SYA164C	1
 IB2400133175#0	vao	xingguang-jiangsu|ZS1100|STC10||XG10GF|10/125|ZS1100|STC10|1140×780×995|480	161	161	ZS1100	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400180911#0	ra	elitech-power|404D22G||MODEL:EPS125PKA3S|13KVA|1PHASE,3PHASE|50HZ,60HZ|POWER(KVA)|13|ENGINEMODEL|404D22G|PHASE|1PHASE,3PHASE|FREQUENCY(HZ)|50HZ,60HZ|FUELTANKCAP	281	-19	404D22G	động cơ đổi luật (404D22G)
 IB2400180911#0	vao	elitech-power|4Z29G430||MODEL:EPS165SDA3S|165KVA|3PHASE|50HZ|POWER(KVA)|165|ENGINEMODEL|4Z29G430|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTENDE	243	243	4Z29G430	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
-IB2400201825#0	ra	kaihua-genset|2806CE18TAG1A|S5L1DE41||MODEL:HC660GF|400V|1500RPM|50HZ	407	367	2806CE18TAG1A	động cơ đổi luật (2806CE18TAG1A)
 IB2400201825#0	ra	jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825	407	367	2806CE18TAG1A	động cơ đổi luật (2806CE18TAG1A)
-IB2400201825#0	vao	kaihua-genset|6M33D633E200|S5L1DE41||HCBD700|700|635|6M33D633E200|S5L1DE41|3650*1638*2050|5530*1860*2550|DOWNLOAD	401	401	6M33D633E200	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400201825#0	ra	camda-generator|KTA19G8|HCI544E||KDGC528S|660|528|600|480|KTA19G8|HCI544E|3350×1280×1934|4150	407	407	KTA19G8	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400201825#0	ra	sanq-power|S6R2PTAC|HCI544F||SQM750|750/600|650/520|S6R2PTAC|HCI544F|139|4750|6500|3750X1410X2200|5030X1860X2550	399	399	S6R2PTAC	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400201825#0	vao	sanq-power|2806CE18TAG1A|HCI544E|MODEL:SQP660(S)	407	407	2806CE18TAG1A	động cơ đổi luật (2806CE18TAG1A)
 IB2400201825#0	vao	uleengen|KTAA19G6|HCI544FS||UC625GF|500|625|KTAA19G6|CUMMINS|518|6L|159×159|189|116|HCI544FS|3500X1420X2220|5500	373	373	KTAA19G6	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400201825#0	vao	dingbo|QSK19G4|HCI544F1||XG520GF|520/650|572/715|QSK19G4|HCI544F1|3600X1550X2200|4580	369	369	QSK19G4	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400232269#0	ra	gb-power|403D11G|PI044E|STANDARDFEATURES|MODEL|GBP10|STANDBYPOWER(50HZ)|88KW/11KVA|PRIMEPOWER(50HZ)|8KW/10KVA|ENGINE|PERKINS403D11G|ALTERNATOR|STAMFORDPI044E|GE	332	32	403D11G	động cơ đổi luật (403D11G)
 IB2400232269#0	ra	hosem-power|403D11G|PI044E||MODEL|AP12H|STANDBYPOWER|KVA|12|PRIMEPOWER|KVA|11|FREQUENCY|HZ|60|OUTPUTVOLTAGE|V|240|DIMENSIONFOROPENTYPE|MM|1565X730X1200|WEIGHTFO	322	22	403D11G	động cơ đổi luật (403D11G)
 IB2400232269#0	ra	sanq-power|403D11G|PI044E||SQP126|10/12|88/11|403D11G|PI044E|WUXI|436|946|1500×650×1225|2200×1033×1306|	322	22	403D11G	động cơ đổi luật (403D11G)
@@ -334,19 +405,24 @@ IB2400298819#0	vao	stone-power|NT855GA|UCD274K||SC250E5#|220|200|275|250|NT855GA
 IB2400298819#0	vao	yongcai-elecmama|NTA855G1A|HCI444D||YCM220CC|303|242|275|220|CCEC|NTA855G1A|261291|6|ELECTRONIC|HCI444D|240KW	367	367	NTA855G1A	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400298819#0	vao	eastern-lion-fuan|NTA855G1|EL314C||GF/GFSC200|200|250|222|278|NTA855G1|240|EL314C|200KW|SMARTGEN6120|DETAIL	289	289	NTA855G1	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400303471#0	doi-diem	fdk-energy|WP6D152E200|NIANFENGNF274FS||W165H1CONTACT|165KVA/132KW|150KVA/120KW|WP6D152E200|WEICHAI(CHINA)|NIANFENGNF274FS|CLICKHERE|DOWNLOAD	364	404	WP6D152E200	động cơ đổi luật (WP6D152E200)
+IB2400303471#0	ra	fdk-energy|1106A70TAG2|UCI274F||P165/H1CONTACT|165KVA/132KW|150KVA/120KW|1106A70TAG2|PERKINSCHINA|STAMFORDUCI274F|CLICKHERE|DOWNLOAD	347	347	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
 IB2400303471#0	doi-diem	uleengen|WP6D152E200|UCI274E||UW150GF|120|150|WP6D152E200|138|6L|105×130|675|281|UCI274E|2550X950X1500|1300	347	387	WP6D152E200	động cơ đổi luật (WP6D152E200)
 IB2400303471#0	doi-diem	penlucky|WP6D152E200|TALA44J||PLW165/B9|165|150|WP6D152E200|TALA44J|2475*860*1451|3230*1170*1800|VIEW	327	367	WP6D152E200	động cơ đổi luật (WP6D152E200)
+IB2400303471#0	vao	fdk-energy|1106A70TAG2|UCI274F||GENSETMODEL|FDKP165/H1	347	387	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
 IB2400311120#0	ra	xingguang-jiangsu|403D11G|||XG13S36|13|12|PERKINS|403D11G|PDF	249	-51	403D11G	động cơ đổi luật (403D11G)
 IB2400311120#0	ra	jianghao-genset|403D11G|||JHP10GF|125|10|403D11G|3|77*81|11|49|248|1200*700*1100|300	245	-55	403D11G	động cơ đổi luật (403D11G)
 IB2400311120#0	vao	minsun-motor|403A15G|SYA164C||GFP125|125|10|403A15G|SYA164C	161	161	403A15G	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400311120#0	vao	xingguang-jiangsu|ZS1100|STC10||XG10GF|10/125|ZS1100|STC10|1140×780×995|480	161	161	ZS1100	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
-IB2400311120#1	doi-diem	fdk-energy|4BT39G2|S1L2K1||GENSETMODEL|FDKCD40/H1	350	310	4BT39G2	động cơ đổi luật (4BT39G2)
-IB2400311120#1	doi-diem	dingbo|4BT39G2|PI144J1||XG30GF|30/375|33/4125|4BT39G2|PI144J1|1750X760X1300|800	284	244	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2400311120#1	ra	dingbo|4BT39G2|PI144J1||XG30GF|30/375|33/4125|4BT39G2|PI144J1|1750X760X1300|800	284	244	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2400311120#1	vao	yongcai-elecmama|4BT39G2|PI144J||YCM30DC|41|33|38|30|DCEC|4BT39G2|3640|93L/H|ELECTRONIC|PI144J|32KW	282	282	4BT39G2	động cơ đổi luật (4BT39G2)
 IB2400325367#0	doi-diem	acepow-fuan|BF4M2012CG2|UC274C||HPDD75|75|94|83|103|UC274C|BF4M2012CG2	312	272	BF4M2012CG2	động cơ đổi luật (BF4M2012CG2)
 IB2400325367#0	ra	kachai-hangzhou|BF4M2012CG2|UCI274C||SDD75D|94|103|75|83|BF4M2012CG2||K274A|UCI274C|2050*880*1100|1250|2500*950*1400|1750	299	259	BF4M2012CG2	động cơ đổi luật (BF4M2012CG2)
 IB2400325367#0	ra	powerzoo|BF4M2012CG2|||D85P5|68/85|72/90|BF4M2012CG2|VIEWDETAIL»	283	243	BF4M2012CG2	động cơ đổi luật (BF4M2012CG2)
 IB2400325367#0	vao	sr-genset|SA22470|TALA44C||875|70|80|64|SP344CC|ECM|TALA44C|SA22470|UCI224G|2268*1094*1576|3151*1142*1714	263	263	SA22470	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400325367#0	vao	sr-genset|SA22477|TALA44C||88|803|80|73|SP344CC|ECM|TALA44C|SA22477|UCI224F|2268*1094*1576|3151*1142*1714	263	263	SA22477	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400362865#0	doi-diem	gfe-power|1106A70TG1|TAL044H|GFE150PLC	357	397	1106A70TG1	động cơ đổi luật (1106A70TG1)
+IB2400362865#0	doi-diem	fg-wilson|1106A70TG1|FGL30080|P150550HZ	267	307	1106A70TG1	động cơ đổi luật (1106A70TG1)
+IB2400362865#0	doi-diem	fg-wilson|1106A70TAG2|FGL30100|P165550HZ	256	296	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
 IB2400365165#0	doi-diem	gfe-power|403D11G|TALA40C|GFE10PLC	282	-18	403D11G	động cơ đổi luật (403D11G)
 IB2400365165#0	doi-diem	fg-wilson|403D11G|FGL10020|P954(SKID)	229	-71	403D11G	động cơ đổi luật (403D11G)
 IB2400365165#0	doi-diem	genmac|403D11G||DUPLEXG10POE3109403D11G1500DIESEL3113010047QFIAG450014006601360358	204	-96	403D11G	động cơ đổi luật (403D11G)
@@ -363,18 +439,25 @@ IB2400371783#0	doi-diem	weichai-heavy-machinery|WP10D320E200|||WPG350*8|1500|350
 IB2400371783#0	doi-diem	weichai-power|WP10D320E200|||WPG350*8|1500|350/280|320/250|WP10D320E200|6|126×130|ELECTRONICGOVERNOR|NONROADEMISSIONEXEMPT	227	267	WP10D320E200	động cơ đổi luật (WP10D320E200)
 IB2400371783#0	doi-diem	bdadl-shanghai|WP10D264E200|||BDAW250|250/3125|潍柴动力|WP10D264E200|6|9726|22|≤202|2900*850*1720|2500	215	255	WP10D264E200	động cơ đổi luật (WP10D264E200)
 IB2400389666#0	ra	fdk-energy|SC13G420D2|NIANFENGNF314E||GENSETMODEL|FDKSC344V2/H1	360	360	SC13G420D2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400389666#0	ra	longkai-power|6M21G400/5|LSA463L11||LG280BD|308|385|280|350|6M21G400/5|LK444FS|LSA463L11|OP3350*1150*1800|AT4188*1400*2220|	350	350	6M21G400/5	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400389666#0	ra	wintpower|YC6MJ480LD20|WT444E||WTYC375|280/350|300/375|YC6MJ480LD20|WT444E|3050X1050X1750|3800X1500X2000	347	347	YC6MJ480LD20	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400389666#0	vao	fdk-energy|WP10D320E200|NIANFENGNF314E||W344H1CONTACT|344KVA/275KW|313KVA/250KW|WP10D320E200|WEICHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD	320	360	WP10D320E200	động cơ đổi luật (WP10D320E200)
 IB2400389666#0	vao	longkai-power|WP10D320E200|LK444E||MODEL|LG250WP	317	357	WP10D320E200	động cơ đổi luật (WP10D320E200)
+IB2400389666#0	vao	longkai-power|WP12D317E200|LK444D||MODEL|LG250WP	317	357	WP12D317E200	động cơ đổi luật (WP12D317E200)
 IB2400429887#0	ra	kaihua-genset|6R1600G10F|||KH224GF|308|246|280|224|6R1600G10F|3000X1335X1880|2795	209	209	6R1600G10F	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400429887#0	doi-diem	wintpower|S6BPTA2|||WTMEE315|315/252|288/230|66|S6BPTA2|6L|1288|24|291|ELEC|3180*1350*1770|2858	198	238	S6BPTA2	động cơ đổi luật (S6BPTA2)
 IB2400429887#0	ra	victory-generator|6R1600G70F|||V240M|50|220|275|240|300|6R1600G70F|52|6L|3000*1450*1815|2760|4350*1500*2260|4870	179	179	6R1600G70F	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400429887#0	vao	comappower|S6BPTA2|||COM325SL|325KVA|260KW|295KVA|236KW|S6BPTA2|JAPAN|6|COM325SL	195	235	S6BPTA2	động cơ đổi luật (S6BPTA2)
 IB2400429887#0	vao	suneco-linyi|S6BPTA2|ECO325SL||ECO325SL|325KVA|260KW|295KVA|236KW|S6BPTA2|JAPAN|6|ECO325SL	130	170	S6BPTA2	động cơ đổi luật (S6BPTA2)
-IB2400433961#0	ra	kaihua-genset|2806CE18TAG1A|S5L1DE41||MODEL:HC660GF|400V|1500RPM|50HZ	427	387	2806CE18TAG1A	động cơ đổi luật (2806CE18TAG1A)
 IB2400433961#0	doi-diem	jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825	427	387	2806CE18TAG1A	động cơ đổi luật (2806CE18TAG1A)
-IB2400433961#0	doi-diem	sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200	427	387	2806CE18TAG1A	động cơ đổi luật (2806CE18TAG1A)
-IB2400433961#0	vao	kaihua-genset|6M33D633E200|S5L1DE41||HCBD700|700|635|6M33D633E200|S5L1DE41|3650*1638*2050|5530*1860*2550|DOWNLOAD	421	421	6M33D633E200	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400433961#0	ra	sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200	427	387	2806CE18TAG1A	động cơ đổi luật (2806CE18TAG1A)
+IB2400433961#0	vao	sanq-power|2806CE18TAG1A|HCI544E|MODEL:SQP660(S)	427	427	2806CE18TAG1A	động cơ đổi luật (2806CE18TAG1A)
+IB2400438227#1	ra	uleengen|CA6DF2D14D|274C||UX100GF|80|100|CA6DF2D14D|96|6|110*115|655|20|274C|2600×1000×1600|1600	373	373	CA6DF2D14D	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400438227#1	ra	koten-power|1104C44TAG2|274C||KP100D5|80|100|88|110|1104C44TAG2|274C	353	353	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2400438227#1	ra	kaihua-genset|1104C44TAG2|UCI274C1||HC110GF|110|100|1104C44TAG2|UCI274C1|2150*900*1550|2810*1140*1830|DOWNLOAD	353	353	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2400438227#1	vao	kaihua-genset|1104C44TAG2|UCI274C1||MODEL:HC110GF|400V|1500RPM|50HZ	353	393	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2400438227#1	vao	uleengen|1104C44TAG2|274C||GENERATOR|UP100GFS	353	393	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2400438227#1	vao	westinpower|1104C44TAG2|UCI274C||MODEL|TP110T	333	373	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
 IB2400439995#0	ra	comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	279	239	2806CE18TAG1A	động cơ đổi luật (2806CE18TAG1A)
 IB2400439995#0	ra	yongcai-elecmama|NTA855DM|UCM434D||CCFJ200JWCC|200|250|CCEC|NTA855DM|240KW|6|4839|MPH2004|UCM434D	237	237	NTA855DM	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400439995#0	ra	uleengen|NTA855DM|MPH2004||CCFJ200C|200|250|NTA855DM|240|6|140*152|14|386|202|1500|MPH2004|2800*1020*1750|2700	237	237	NTA855DM	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
@@ -387,21 +470,42 @@ IB2400440994#0	ra	elitech-power|JE493DB04|||EPS22IA3|ISUZU|22KVA|25KVA|JE493DB04
 IB2400440994#0	vao	fdk-energy|1103A33G|S0L2P1||GENSETMODEL|FDKP33/H1	271	311	1103A33G	động cơ đổi luật (1103A33G)
 IB2400440994#0	vao	westinpower|1103A33G|S0L2P1||MODEL|TP33T	271	311	1103A33G	động cơ đổi luật (1103A33G)
 IB2400440994#0	vao	kaihua-genset|1103A33G|S0L2P1||HC34GF|33|30|1103A33G|S0L2P1|1760*760*1380|2290*1060*1680|DOWNLOAD	271	311	1103A33G	động cơ đổi luật (1103A33G)
+IB2400448320#0	ra	fg-wilson|1106A70TAG2|FGL30100|P165550HZ	277	-23	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
 IB2400448320#0	doi-diem	weichai-heavy-machinery|WP6D152E200|||WPG165*9|1500|165/132|150/120|WP6D152E200|6|105×130|ELECTRONICGOVERNOR|NONROADEMISSIONEXEMPT	154	194	WP6D152E200	động cơ đổi luật (WP6D152E200)
 IB2400448320#0	doi-diem	weichai-power|WP6D152E200|||WPG165*9|1500|165/132|150/120|WP6D152E200|6|105×130|ELECTRONICGOVERNOR|NONROADEMISSIONEXEMPT	154	194	WP6D152E200	động cơ đổi luật (WP6D152E200)
 IB2400448320#0	doi-diem	bdadl-shanghai|WP6D152E200|||BDAW120|120/150|潍柴动力|WP6D152E200|6|675|18|≤218|2500*900*1600|1600	139	179	WP6D152E200	động cơ đổi luật (WP6D152E200)
+IB2400448320#0	ra	bdadl-shanghai|1106A70TAG2|||BDAP120|120/150|珀金斯|1106A70TAG2|6|701|16|≤215|2410*930*1650|1550	139	139	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
+IB2400448320#0	vao	younes-bros|1106A70TAG2|||FULLYINTEGRATEDGENERATORSETS|YBP1501106A70TAG2	124	164	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
+IB2400448320#0	vao	fg-wilson|1106A70TAG2|||MINIMUMRATING|150KVA/120KW	139	139	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
 IB2400453359#0	ra	xingguang-jiangsu|403D11G|||XG13S36|13|12|PERKINS|403D11G|PDF	249	-51	403D11G	động cơ đổi luật (403D11G)
 IB2400453359#0	ra	jianghao-genset|403D11G|||JHP10GF|125|10|403D11G|3|77*81|11|49|248|1200*700*1100|300	245	-55	403D11G	động cơ đổi luật (403D11G)
 IB2400453359#0	vao	minsun-motor|403A15G|SYA164C||GFP125|125|10|403A15G|SYA164C	161	161	403A15G	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400453359#0	vao	xingguang-jiangsu|ZS1100|STC10||XG10GF|10/125|ZS1100|STC10|1140×780×995|480	161	161	ZS1100	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400459339#0	ra	yongcai-elecmama|6BT59G1|UCI224F||YCM50DC|69|55|63|50|DCEC|6BT59G1|8692|217L/H|MECHANICAL|UCI224F|58KW	337	37	6BT59G1	động cơ đổi luật (6BT59G1)
+IB2400459339#0	vao	longkai-power|4HT43G21|||LG50SD|70|55|63|50|4HT43G21|OP1850*800*1180|AT2538*1000*1450|	269	269	4HT43G21	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400459339#1	ra	longkai-power|6BT59G1|LK274C||MODEL|LG80C	331	31	6BT59G1	động cơ đổi luật (6BT59G1)
+IB2400459339#1	ra	rcg-power|6BTA59G2|TALA44E||RDC113D5S|113KVA/90KW|124KVA/99KW|6BTA59G2|TALA44E|PDF	317	317	6BTA59G2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400459339#1	ra	yongcai-elecmama|6BT59G1|UCI274C||YCM80DC|110|88|100|80|DCEC|6BT59G1|8692|217L/H|MECHANICAL|UCI274C|80KW	310	10	6BT59G1	động cơ đổi luật (6BT59G1)
+IB2400459339#1	ra	fdk-energy|YC4D140D31|NIANFENGNFS224H||Y113V2H1CONTACT|113KVA/90KW|100KVA/80KW|YC4D140D31|YUCHAI(CHINA)|NIANFENGNFS224H|CLICKHERE|DOWNLOAD	302	302	YC4D140D31	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400459339#1	vao	fdk-energy|6BTA59G2|UCI274D||CD125/H1CONTACT|125KVA/100KW|113KVA/90KW|6BTA59G2|CUMMINS(CHINADONGFENG)|STAMFORDUCI274D|CLICKHERE|DOWNLOAD	357	357	6BTA59G2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400459339#1	vao	sanq-power|6BT59G1|UCI274C||SQC110|88/110|80/100|6BT59G1|UCI274C|229|1272|2059|2200×830×1278|3200×1133×1766	310	310	6BT59G1	động cơ đổi luật (6BT59G1)
+IB2400459339#1	vao	stone-power|6BT59G1|UCI274C||SC100M5|88|80|110|100|6BT59G1|UCI274C|MP804|WHI274C	310	310	6BT59G1	động cơ đổi luật (6BT59G1)
+IB2400459339#1	vao	mecca-power|LR4M3LD|MC80||GENSETMODEL|MC110YT	267	307	LR4M3LD	động cơ đổi luật (LR4M3LD)
 IB2400484488#0	ra	bdadl-shanghai|SC13G420D2|||BDAS250|250/3125|上柴股份|SC13G420D2|6|1288|33|≤206|3150*1230*1670|2600	195	195	SC13G420D2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400484488#0	ra	lister-petter|LP612G3||LP612G3307338297328280350308385307338297328280350308385ELECTRICSTAGEIISWITCHABLE$15,906	182	182	LP612G3	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400484488#0	doi-diem	weichai-heavy-machinery|WP10D320E200|||WPG350*8|1500|350/280|320/250|WP10D320E200|6|126×130|ELECTRONICGOVERNOR|NONROADEMISSIONEXEMPT	167	207	WP10D320E200	động cơ đổi luật (WP10D320E200)
 IB2400484488#0	vao	weichai-power|WP10D320E200|||WPG350*8|1500|350/280|320/250|WP10D320E200|6|126×130|ELECTRONICGOVERNOR|NONROADEMISSIONEXEMPT	167	207	WP10D320E200	động cơ đổi luật (WP10D320E200)
 IB2400484488#0	vao	bdadl-shanghai|WP10D264E200|||BDAW250|250/3125|潍柴动力|WP10D264E200|6|9726|22|≤202|2900*850*1720|2500	155	195	WP10D264E200	động cơ đổi luật (WP10D264E200)
-IB2400487460#1	doi-diem	kaihua-genset|4BT39G2|S1L2K|MODEL:40KVAKH32GF	347	307	4BT39G2	động cơ đổi luật (4BT39G2)
-IB2400487460#1	doi-diem	stone-power|4BT39G2|PI144J||SC40E5|35|32|44|40|4BT39G2|PI144J|GM324|WHI224C	347	307	4BT39G2	động cơ đổi luật (4BT39G2)
-IB2400487460#1	doi-diem	stone-power|4BT39G2|PI144H||SC40E6|35|32|44|40|4BT39G2|PI144H|MP244|WHI184H	347	307	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2400487460#1	ra	kaihua-genset|4BT39G2|S1L2K|MODEL:40KVAKH32GF	347	307	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2400487460#1	ra	stone-power|4BT39G2|PI144J||SC40E5|35|32|44|40|4BT39G2|PI144J|GM324|WHI224C	347	307	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2400487460#1	ra	stone-power|4BT39G2|PI144H||SC40E6|35|32|44|40|4BT39G2|PI144H|MP244|WHI184H	347	307	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2400487460#1	ra	longkai-power|4M06G50/6|LSA423M8||LG36BD|396|495|36|45|4M06G50/6|LK224D|LSA423M8|OP1850*800*1100|AT2288*950*1280|	328	328	4M06G50/6	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400487460#1	ra	rcg-power|4M06G50/5|TALA42F||RWB45D5S(STAGE2)|45KVA/36KW|50KVA/40KW|4M06G50/5|TALA42F|PDF	294	294	4M06G50/5	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400487460#1	vao	sanq-power|4BT39G2|PI144J|MODEL:SQC45(S)	347	347	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2400487460#1	vao	sanq-power|4BT39G2|PI144H|MODEL:SQC456(S)	342	342	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2400487460#1	vao	wintpower|4BT39G2|LSA423S5||WTC44|40|44|32|36|4BT39G2|LSA423S5	341	341	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2400487460#1	vao	fdk-energy|WP23D48E200|NIANFENGNF224D||GENSETMODEL|FDKW50/H1	291	331	WP23D48E200	động cơ đổi luật (WP23D48E200)
+IB2400487460#1	vao	longkai-power|WP23D48E200|LK224D||MODEL|LG40WP	288	328	WP23D48E200	động cơ đổi luật (WP23D48E200)
 IB2400491226#0	doi-diem	longkai-power|WP10D200E200|LK274H||MODEL|LG160WP	301	341	WP10D200E200	động cơ đổi luật (WP10D200E200)
 IB2400491226#0	ra	powerzoo|YC6A275D30||MODEL:YC200P5PRIMEPOWER(KW/KVA):160/200STANDBYPOWER(KW/KVA):176/220ENGINE:YC6A275D30FREQUENCY:50HZFUELCONS100%(L/H):471ENGINEMODEL:YC6A275D	289	289	YC6A275D30	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400491226#0	ra	elitech-power|YC6MK285LD20|||EPS200YCA3|YUCHAI|200KVA|220KVA|YC6MK285LD20|50HZ|3PHASE|DOWNLOADPDF|EPS200YCA3YUCHAI200KVADIESELGENERATORSPECS	289	289	YC6MK285LD20	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
@@ -410,16 +514,32 @@ IB2400491226#0	doi-diem	weichai-heavy-machinery|WP10D200E200|||WPG220*8|1500|220
 IB2400491226#0	vao	longkai-power|WP10D238E200|LK274J||MODEL|LG180WP	286	326	WP10D238E200	động cơ đổi luật (WP10D238E200)
 IB2400491226#0	vao	acepow-fuan|WP10D238E200|UC274J||180|225|UC274J|WP10D238E200|216|238|1500|T2	276	316	WP10D238E200	động cơ đổi luật (WP10D238E200)
 IB2400491226#0	vao	powerzoo|WP10D200E200||MODEL:W200P5PRIMEPOWER(KW/KVA):160/200STANDBYPOWER(KW/KVA):176/220ENGINE:WP10D200E200FREQUENCY:50HZFUELCONS100%(L/H):423ENGINEMODEL:WP10D	249	289	WP10D200E200	động cơ đổi luật (WP10D200E200)
+IB2400494037#0	doi-diem	gfe-power|4B39G11|S0L2G1|GFE22CSC	349	49	4B39G11	động cơ đổi luật (4B39G11)
 IB2400494037#0	ra	genmac|404D22G||DUPLEXG20POE32220404D22G1500DIESEL4221610025QFIAG450014006601360474	309	9	404D22G	động cơ đổi luật (404D22G)
 IB2400494037#0	vao	green-power-generators|404J22G|||GP22A/PSV|GP22S/PSV	219	219	404J22G	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400496799#0	doi-diem	lister-petter|LP665EG4||LP665EG4186205177196160200176220186205177196160200176220ECUSTAGEIIISWITCHABLE$11,949	159	199	LP665EG4	động cơ đổi luật (LP665EG4)
 IB2400513782#0	doi-diem	elitech-power|404D22G||MODEL:EPS125PKA3S|13KVA|1PHASE,3PHASE|50HZ,60HZ|POWER(KVA)|13|ENGINEMODEL|404D22G|PHASE|1PHASE,3PHASE|FREQUENCY(HZ)|50HZ,60HZ|FUELTANKCAP	285	-15	404D22G	động cơ đổi luật (404D22G)
 IB2400558775#0	ra	fdk-energy|YC6A205D30|NIANFENGNF274FS||Y165V1H1CONTACT|165KVA/132KW|150KVA/120KW|YC6A205D30|YUCHAI(CHINA)|NIANFENGNF274FS|CLICKHERE|DOWNLOAD	604	604	YC6A205D30	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400558775#0	doi-diem	hosem-power|1106A70TAG2|TALA44J||AP165|400/230V|50HZ|1/8	567	607	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
 IB2400558775#0	ra	longkai-power|SC7H220D2|LK274F||MODEL|LG128SC	564	564	SC7H220D2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400558775#0	ra	sanq-power|1106A70TAG2|UCI274F||SQP160|132/165|120/150|1106A70TAG2|UCI274F|WUXI|1760|2864|2900×900×1536|3600×1333×2040	547	547	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
 IB2400558775#0	vao	fdk-energy|WP6D152E200|NIANFENGNF274FS||W165H1CONTACT|165KVA/132KW|150KVA/120KW|WP6D152E200|WEICHAI(CHINA)|NIANFENGNF274FS|CLICKHERE|DOWNLOAD	564	604	WP6D152E200	động cơ đổi luật (WP6D152E200)
 IB2400558775#0	vao	uleengen|WP6D152E200|UCI274E||UW150GF|120|150|WP6D152E200|138|6L|105×130|675|281|UCI274E|2550X950X1500|1300	547	587	WP6D152E200	động cơ đổi luật (WP6D152E200)
 IB2400558775#0	vao	longkai-power|WP6D152E200|LK274F/S||MODEL|LG120WP	531	571	WP6D152E200	động cơ đổi luật (WP6D152E200)
+IB2400560854#0	ra	yongcai-elecmama|6BT59G1|UCI274C||YCM80DC|110|88|100|80|DCEC|6BT59G1|8692|217L/H|MECHANICAL|UCI274C|80KW	337	37	6BT59G1	động cơ đổi luật (6BT59G1)
+IB2400560854#0	doi-diem	westinpower|1104C44TAG2|UCI274C||MODEL|TP110T	337	377	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2400560854#0	ra	tecgen-fujian|1104C44TAG2|UCI274C||MODELNUMBER|TGP110S|GENSETMODEL|TG110PS|PRIMEPOWER|100KVA/80KW|STANDBYPOWER|110KVA/88KW|RATEDVOLTAGE(V)|380|RATEDFREQUENCY(HZ	337	337	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2400560854#0	ra	sanq-power|1104C44TAG2|UCI274C||SQP110|88/110|80/100|1104C44TAG2|UCI274C|WUXI|1190|1750|2240×850×1320|2700×1133×1666	337	337	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2400560854#0	vao	sanq-power|1104C44TAG2|UCI274C|MODEL:SQP110(S)	337	377	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2400560854#0	vao	kaihua-genset|1104C44TAG2|UCI274C1||MODEL:HC110GF|400V|1500RPM|50HZ	337	377	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2400560854#0	vao	sanq-power|6BT59G1|UCI274C||SQC110|88/110|80/100|6BT59G1|UCI274C|229|1272|2059|2200×830×1278|3200×1133×1766	337	337	6BT59G1	động cơ đổi luật (6BT59G1)
+IB2400562787#0	ra	penlucky|WP41D66E200|TALA42H||PLW685/B1|685|623|WP41D66E200|TALA42H|1930*860*1218|2440*1060*1680|VIEW	414	114	WP41D66E200	động cơ đổi luật (WP41D66E200)
+IB2400562787#0	ra	fdk-energy|WP41D66E200|NIANFENGNF224F||W69H1CONTACT|69KVA/55KW|63KVA/50KW|WP41D66E200|WEICHAI(CHINA)|NIANFENGNF224F|CLICKHERE|DOWNLOAD	369	69	WP41D66E200	động cơ đổi luật (WP41D66E200)
+IB2400562787#0	ra	uleengen|WP41D66E200|S1L2Y1||UW63GF|50|63|WP41D66E200|60|4L|105×118|409|117|S1L2Y1|1900X750X1400|850	342	42	WP41D66E200	động cơ đổi luật (WP41D66E200)
+IB2400562787#0	doi-diem	baifa-power|4BTAA33G14|S1L2Y||BFC66QT3|66|60|CUMMINS|4BTAA33G14||S1L2Y|STAGE3A|INDIA	244	284	4BTAA33G14	động cơ đổi luật (4BTAA33G14)
+IB2400562787#0	vao	jet-power|WP41D66E200|JET224E||WP70|69|55|625|50|WP41D66E200|4L|MECHANICAL|105×130|45|125|JET224E	275	275	WP41D66E200	động cơ đổi luật (WP41D66E200)
+IB2400562787#0	vao	uleengen|WP41D66E200|||GENERATOR|UW50GF	235	235	WP41D66E200	động cơ đổi luật (WP41D66E200)
+IB2400562787#0	vao	depco-power|A4K41ZD|DPC224E/TALA42H/S1L2Y1|ITEMNO:DPKDX60FREQUENCY(HZ):50PHASE:3VOLTAGE(V):380ENGINE:XINCHAIENGINEMODEL:A4K41ZDPRP(KW):44PRP(KVA):55ESP(KW):48ES	228	228	A4K41ZD	động cơ đổi luật (A4K41ZD)
 IB2400563426#0	ra	rcg-power|403D11G|TALA40C||RP9D5S|9KVA/7KW|10KVA/8KW|403D11G|TALA40C|PDF	351	51	403D11G	động cơ đổi luật (403D11G)
 IB2400563426#0	ra	sanq-power|403D11G|PI044E||SQP10|8/10|7/9|403D11G|PI044E|WUXI|450|896|1500X650X1225|2200X1033X1304	346	46	403D11G	động cơ đổi luật (403D11G)
 IB2400563426#0	ra	gb-power|403D11G|PI044E|STANDARDFEATURES|MODEL|GBP10|STANDBYPOWER(50HZ)|88KW/11KVA|PRIMEPOWER(50HZ)|8KW/10KVA|ENGINE|PERKINS403D11G|ALTERNATOR|STAMFORDPI044E|GE	334	34	403D11G	động cơ đổi luật (403D11G)
@@ -430,12 +550,12 @@ IB2400564384#0	ra	bobig-power|2806CE18TAG1A|BWC5F||BP605|440|550|484|605|2806CE1
 IB2400564384#0	doi-diem	weichai-heavy-machinery|WP13D490E310|||WPG550*8|1500|550/440|500/400|WP13D490E310|6|127×165|ELECTRONICCONTROL|NONROADEMISSIONEXEMPT	174	214	WP13D490E310	động cơ đổi luật (WP13D490E310)
 IB2400564384#0	doi-diem	fg-wilson|2506AE15TAG2|||MINIMUMRATING|500KVA/400KW500KVA/400KW	159	199	2506AE15TAG2	động cơ đổi luật (2506AE15TAG2)
 IB2400564384#0	vao	koten-power|6M21G550/5|||KB500D5|400|500|440|550|6M21G550/5|	289	289	6M21G550/5	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
-IB2400577658#0	ra	stone-power|6BTAA59G12|UCI274F||SC150E5|132|120|165|150|6BTAA59G12|UCI274F|MP1204|WHI274F	368	368	6BTAA59G12	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400577658#0	ra	westinpower|1106A70TAG2|UCI274F||MODEL|TP165T	328	28	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
 IB2400577658#0	doi-diem	uleengen|WP6D152E200|UCI274E||UW150GF|120|150|WP6D152E200|138|6L|105×130|675|281|UCI274E|2550X950X1500|1300	328	368	WP6D152E200	động cơ đổi luật (WP6D152E200)
 IB2400577658#0	ra	fdk-energy|YC6A205D30|NIANFENGNFS274FS||Y165V1H1CONTACT|165KVA/132KW|150KVA/120KW|YC6A205D30|YUCHAI(CHINA)|NIANFENGNFS274FS|CLICKHERE|DOWNLOAD	320	320	YC6A205D30	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
-IB2400577658#0	vao	fdk-energy|QSB67G3|UCI274F||CD165EV2/H1CONTACT|165KVA/132KW|150KVA/120KW|QSB67G3|CUMMINS(CHINADONGFENG)|STAMFORDUCI274F|CLICKHERE|	368	368	QSB67G3	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400577658#0	vao	fdk-energy|1106A70TAG2|UCI274F||GENSETMODEL|FDKP165/H1	328	368	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
 IB2400577658#0	vao	jet-power|WP6D152E200|JET274F||WP165|165|132|150|120|WP6D152E200|6L|ELECTRONIC|105*130|675|333|JET274F	280	320	WP6D152E200	động cơ đổi luật (WP6D152E200)
-IB2400606080#0	ra	victory-generator|4BT39G2|||V44C|60|40|50|44|55|4BT39G2|11|39|4L|ELECTRONIC|1725*950*1500|930|2250*1080*1255|1150	289	249	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2400606080#0	ra	ade-power|4BTAA33G14|UCI224D||STANDBYPOWER(ESP)RATING|55KVA/44KW|PRIMEPOWER(PRP)RATING|50KVA/40KW|ENGINE|CUMMINS4BTAA33G14|ENGINEGOVERNOR|MECHANICAL|ENGINESPEED	298	-2	4BTAA33G14	động cơ đổi luật (4BTAA33G14)
 IB2400606080#0	vao	kaihua-genset|YC4D80D34|||KH40GF|55|50|YC4D80D34|1800*750*1140|760	289	289	YC4D80D34	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2500001551#0	doi-diem	aurora-generators|404D22TG|NPE32VL4C|MODELAGI28P	-89	-389	404D22TG	động cơ đổi luật (404D22TG)
 IB2500001551#0	doi-diem	aurora-generators|404D22TG||MODELAGI25PE	-125	-425	404D22TG	động cơ đổi luật (404D22TG)
@@ -444,7 +564,6 @@ IB2500008885#0	doi-diem	cps-generators|2806AE18TTAG5||AP770S770KVA3PHCANOPIEDDIE
 IB2500008885#0	ra	kaihua-genset|2806CE18TAG1A|||KH500GF|715|572|650|500|2806CE18TAG1A|3960×1532X2100|4453	289	249	2806CE18TAG1A	động cơ đổi luật (2806CE18TAG1A)
 IB2500008885#0	vao	generatordieselchina|2806AE18TTAG5|||RP750D5/S|660/825|600/750|2806AE18TTAG5|1130/1507|DETAILS→	279	319	2806AE18TTAG5	động cơ đổi luật (2806AE18TTAG5)
 IB2500039578#0	doi-diem	lister-petter|LP625EG3||LP625EG35726295506075106385566956226840600662560700612765ECUSTAGEIIICHANGEABLE$42,956	143	183	LP625EG3	động cơ đổi luật (LP625EG3)
-IB2500039578#0	doi-diem	gfe-power|2806CE18TAG1A|S5L1DE4|GFE660PSC	418	378	2806CE18TAG1A	động cơ đổi luật (2806CE18TAG1A)
 IB2500042107#0	ra	fdk-energy|12GTAA27G34|NIANFENGNF354D||SC563V3H1CONTACT|563KVA/450KW|500KVA/400KW|12GTAA27G34|SHANGCHAI(CHINA)|NIANFENGNF354D|CLICKHERE|DOWNLOAD	354	354	12GTAA27G34	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2500042107#0	ra	penlucky|YC6K660D30|TALA473C||PLY550|550|500|YC6K660D30|TALA473C|3286*1367*1711|4300*1594*2250|VIEW	317	317	YC6K660D30	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2500042107#0	doi-diem	uleengen|WP13D490E310|S5L1DC41||UW500GF|400|500|WP13D490E310|450|6L|127×165|1254|935|S5L1DC41|3500×1500×1800|4000	317	357	WP13D490E310	động cơ đổi luật (WP13D490E310)
@@ -470,8 +589,10 @@ IB2500177769#0	vao	bdadl-shanghai|6ZTAA13G3|||BDAC300|300/375|东风康明斯|6Z
 IB2500206907#0	ra	comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	279	239	2806CE18TAG1A	động cơ đổi luật (2806CE18TAG1A)
 IB2500206907#0	vao	sr-genset|1506AE88TAG3L|UCDI274J||319|2552|290|232|1506AE88TAG3L|ECM|UCDI274J|TALA46C|SA274240|3000*1300*1680|3940*1300*2050	279	279	1506AE88TAG3L	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2500222084#0	doi-diem	stone-power|4BT39G2|PI144J||SC40E5|35|32|44|40|4BT39G2|PI144J|GM324|WHI224C	397	357	4BT39G2	động cơ đổi luật (4BT39G2)
-IB2500222084#0	doi-diem	stone-power|4BT39G2|PI144H||SC40E6|35|32|44|40|4BT39G2|PI144H|MP244|WHI184H	397	357	4BT39G2	động cơ đổi luật (4BT39G2)
-IB2500222084#0	doi-diem	sanq-power|4BT39G2|PI144J||SQC45|35/44|32/40|4BT39G2|PI144J|94|830|1420|1800×730×1290|2350×1133×1516	397	357	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2500222084#0	ra	stone-power|4BT39G2|PI144H||SC40E6|35|32|44|40|4BT39G2|PI144H|MP244|WHI184H	397	357	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2500222084#0	ra	sanq-power|4BT39G2|PI144J||SQC45|35/44|32/40|4BT39G2|PI144J|94|830|1420|1800×730×1290|2350×1133×1516	397	357	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2500222084#0	vao	sanq-power|4BT39G2|PI144J|MODEL:SQC45(S)	397	397	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2500222084#0	vao	wintpower|4BT39G2|LSA423S5||WTC44|40|44|32|36|4BT39G2|LSA423S5	391	391	4BT39G2	động cơ đổi luật (4BT39G2)
 IB2500249932#0	ra	fdk-energy|12GTAA27G34|NIANFENGNF354D||SC563V3H1CONTACT|563KVA/450KW|500KVA/400KW|12GTAA27G34|SHANGCHAI(CHINA)|NIANFENGNF354D|CLICKHERE|DOWNLOAD	454	454	12GTAA27G34	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2500249932#0	ra	penlucky|YC6K660D30|TALA473C||PLY550|550|500|YC6K660D30|TALA473C|3286*1367*1711|4300*1594*2250|VIEW	417	417	YC6K660D30	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2500249932#0	vao	uleengen|WP13D490E310|S5L1DC41||UW500GF|400|500|WP13D490E310|450|6L|127×165|1254|935|S5L1DC41|3500×1500×1800|4000	417	457	WP13D490E310	động cơ đổi luật (WP13D490E310)
@@ -496,8 +617,12 @@ IB2500385135#0	ra	bobig-power|D1703|BW164C||BK14|10/13|11/14|D1703|13|BW164C|180
 IB2500385135#0	vao	sr-genset|403D11G|S0L1H1||121|99|11|9|403D11GCOMMODITY|MECH|S0L1H1|TALA40C|SA164106|1400*690*1000|1860*810*1152	272	312	403D11G	động cơ đổi luật (403D11G)
 IB2500385135#1	doi-diem	sanq-power|404D22G|PI144D||SQP22|18/22|16/20|404D22G|PI144D|WUXI|610|1070|1500×650×1225|2200×1033×1304	317	357	404D22G	động cơ đổi luật (404D22G)
 IB2500385135#1	doi-diem	kaihua-genset|404D22G|S0L2G1||MODEL:HC22GF|400V|1500RPM|50HZ	317	357	404D22G	động cơ đổi luật (404D22G)
+IB2500385135#1	ra	longkai-power|WP23D25E200|LK184E||MODEL|LG18WP	298	-2	WP23D25E200	động cơ đổi luật (WP23D25E200)
+IB2500385135#1	ra	tecgen-fujian|Y490D|TG184S18||TG25YD|25|20|23|18|Y490D|TG184S18	294	294	Y490D	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2500385135#1	ra	gb-power|404D22TG|PI144E||MODEL|GBP25|STANDBYPOWER(50HZ)|22KW/275KVA|PRIMEPOWER(50HZ)|20KW/25KVA|ENGINE|PERKINS404D22TG|ALTERNATOR|STAMFORDPI144E|GENERATOR|SET|	292	292	404D22TG	động cơ đổi luật (404D22TG)
 IB2500385135#1	vao	rcg-power|404D22G|TALA40F||RP20D5S|20KVA/16KW|22KVA/18KW|404D22G|TALA40F|PDF	277	317	404D22G	động cơ đổi luật (404D22G)
+IB2500385135#1	vao	mpmc-powertech|4B39G11|LYG184EV02|MODEL:MCL20(S)1	277	317	4B39G11	động cơ đổi luật (4B39G11)
+IB2500385135#1	vao	jet-power|WP23D25E200|JET184D||WP22|22|176|20|16|WP23D25E200|4L|MECHANICAL|90×100|25|4|JET184D	269	309	WP23D25E200	động cơ đổi luật (WP23D25E200)
 IB2500403535#0	ra	sanq-power|403D11G|PI044E||SQP10|8/10|7/9|403D11G|PI044E|WUXI|450|896|1500X650X1225|2200X1033X1304	286	-14	403D11G	động cơ đổi luật (403D11G)
 IB2500403535#0	ra	gb-power|403D11G|PI044E|STANDARDFEATURES|MODEL|GBP10|STANDBYPOWER(50HZ)|88KW/11KVA|PRIMEPOWER(50HZ)|8KW/10KVA|ENGINE|PERKINS403D11G|ALTERNATOR|STAMFORDPI044E|GE	274	-26	403D11G	động cơ đổi luật (403D11G)
 IB2500403535#0	vao	sanq-power|403D11G|PI044E|MODEL:SQP10(S)	286	286	403D11G	động cơ đổi luật (403D11G)
@@ -506,6 +631,8 @@ IB2500403535#1	ra	elitech-power|404D22G||MODEL:EPS125PKA3S|13KVA|1PHASE,3PHASE|5
 IB2500403535#1	vao	sunny-weifang|ZS1100|STC10||DB10GF|10/125|ZS1100|STC10|1140*780*995|480	201	201	ZS1100	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2500410768#1	doi-diem	haitai-weifang|WP6D132E200|||HTD91GF|125|100|114|91|WP6D132E200|6L|MECHANICAL|105×130|675|225|FARADAY	295	335	WP6D132E200	động cơ đổi luật (WP6D132E200)
 IB2500410768#1	doi-diem	elitech-power|WP6D132E200||MODEL:EPS120WCA3S|120KVA|3PHASE|50HZ|POWER(KVA)|120|ENGINEMODEL|WP6D132E200|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|E	289	329	WP6D132E200	động cơ đổi luật (WP6D132E200)
+IB2500410768#1	ra	yongcai-elecmama|6BT59G1|UCI274C||YCM80DC|110|88|100|80|DCEC|6BT59G1|8692|217L/H|MECHANICAL|UCI274C|80KW	337	37	6BT59G1	động cơ đổi luật (6BT59G1)
+IB2500410768#1	vao	stone-power|6BT59G1|UCI274C||SC100M5|88|80|110|100|6BT59G1|UCI274C|MP804|WHI274C	337	337	6BT59G1	động cơ đổi luật (6BT59G1)
 IB2500410768#2	doi-diem	uleengen|WP10D200E200|UCI274H||UW200GF|160|200|WP10D200E200|182|6L|126×130|9726|374|UCI274H|2800X1000X1500|1800	417	457	WP10D200E200	động cơ đổi luật (WP10D200E200)
 IB2500410768#2	doi-diem	fdk-energy|WP10D200E200|NIANFENGNF274H||W220H1CONTACT|220KVA/176KW|200KVA/160KW|WP10D200E200|WEICHAI(CHINA)|NIANFENGNF274H|CLICKHERE|DOWNLOAD	414	454	WP10D200E200	động cơ đổi luật (WP10D200E200)
 IB2500410768#2	doi-diem	longkai-power|WP10D200E200|LK274H||MODEL|LG160WP	411	451	WP10D200E200	động cơ đổi luật (WP10D200E200)
@@ -534,6 +661,13 @@ IB2500514971#0	ra	genmac|404D22G||DUPLEXG20POE32220404D22G1500DIESEL4221610025QF
 IB2500514971#0	ra	aj-power|404D22G|MA1114E||AJ22|50HZ|THREEPHASE|1500|200|220||404D22GDERATE|MA1114E|AJ22EMISSIONOPTIMISEDTHREEPHASE50HZ	161	-139	404D22G	động cơ đổi luật (404D22G)
 IB2500514971#0	vao	genmac|4TNV88BIECS||DUPLEXG20YOE320184TNV88BIECS1500DIESEL4219010026QFIAG450014006601360459	167	167	4TNV88BIECS	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2500514971#0	vao	cgm-italia|4M06G4D0/S|||23B||23|184|253|202|4M06G4D0/S|E|0|4|295/22|100|B50|585|1650X850X1600|C30|760|1800X885X1335|69|QM45|QA60	112	112	4M06G4D0/S	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2500533266#0	ra	camda-generator|6BTA59G2|UCI274D||KDGC100S|125|100|114|91|6BTA59G2|UCI274D|2200×830×1325|1297	473	473	6BTA59G2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2500533266#0	doi-diem	westinpower|1104C44TAG2|UCI274C||MODEL|TP110T	447	487	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2500533266#0	ra	tecgen-fujian|1104C44TAG2|UCI274C||MODELNUMBER|TGP110S|GENSETMODEL|TG110PS|PRIMEPOWER|100KVA/80KW|STANDBYPOWER|110KVA/88KW|RATEDVOLTAGE(V)|380|RATEDFREQUENCY(HZ	447	447	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2500533266#0	ra	sanq-power|1104C44TAG2|UCI274C||SQP110|88/110|80/100|1104C44TAG2|UCI274C|WUXI|1190|1750|2240×850×1320|2700×1133×1666	447	447	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2500533266#0	vao	sanq-power|1104C44TAG2|UCI274C|MODEL:SQP110(S)	447	487	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2500533266#0	vao	kaihua-genset|1104C44TAG2|UCI274C1||MODEL:HC110GF|400V|1500RPM|50HZ	447	487	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2500533266#0	vao	pauway-tianjin|1104DE44TAG2|TALA44D||型号:PWP110A|400V丨50HZ丨1500RPM	397	397	1104DE44TAG2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2500533266#1	ra	rise-power|CATC9|LC5014H||C9|250|200|275|220|CATC9|LC5014H|6|88|<57|39|36|3300*1100*1771|2426	229	229	CATC9	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2500533266#1	vao	wintpower|S6BPTA2|||WTMEE315|315/252|288/230|66|S6BPTA2|6L|1288|24|291|ELEC|3180*1350*1770|2858	198	238	S6BPTA2	động cơ đổi luật (S6BPTA2)
 IB2500536474#0	ra	aj-power|404D22G|MA1114F||AJ22|50HZ|SINGLEPHASE|1500|151|166||404D22GDERATE|MA1114F|AJ22EMISSIONOPTIMISEDSINGLEPHASE50HZ	218	-82	404D22G	động cơ đổi luật (404D22G)
@@ -543,12 +677,27 @@ IB2500536474#0	vao	welland-power|403A15G2|S1L2J1||51WP0017A00|15|1|50|PERKINS|40
 IB2600020985#0	doi-diem	tecnogen|1104D44TG2|||PK73TSX**|66|60|75|67|1104D44TG3/G2|M|4|4400|54|59,3|10,2|12,1|T|AUS7310|ACP7320|67|185|230|113|158|1300	239	199	1104D44TG2	động cơ đổi luật (1104D44TG2)
 IB2600072892#0	ra	comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	279	239	2806CE18TAG1A	động cơ đổi luật (2806CE18TAG1A)
 IB2600072892#0	vao	sr-genset|1506AE88TAG3L|UCDI274J||319|2552|290|232|1506AE88TAG3L|ECM|UCDI274J|TALA46C|SA274240|3000*1300*1680|3940*1300*2050	279	279	1506AE88TAG3L	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2600075436#0	doi-diem	fg-wilson|1104C44TAG2|FGL30040|P1103	297	337	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2600075436#0	ra	gfe-power|1104C44TAG2|UCI274C|GFE110PSC	367	67	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2600075436#0	vao	welland-power|1104C44TAG2|UCI274C1||53WP0110A00|110|3|50|PERKINS|1104C44TAG2|NONE|TROP|STAMFORD|UCI274C1|VIEW	267	267	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
 IB2600092758#0	doi-diem	tecnogen|1104D44TG2|||PK73TSX**|66|60|75|67|1104D44TG3/G2|M|4|4400|54|59,3|10,2|12,1|T|AUS7310|ACP7320|67|185|230|113|158|1300	219	179	1104D44TG2	động cơ đổi luật (1104D44TG2)
+IB2600112737#0	doi-diem	fg-wilson|1104C44TAG2|FGL30040|P1103	297	337	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2600112737#0	ra	gfe-power|1104C44TAG2|UCI274C|GFE110PSC	367	67	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2600112737#0	vao	welland-power|1104C44TAG2|UCI274C1||53WP0110A00|110|3|50|PERKINS|1104C44TAG2|NONE|TROP|STAMFORD|UCI274C1|VIEW	267	267	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
 IB2600194231#0	ra	bdadl-shanghai|4HTAA43G35|||BDAS100|100/125|上柴股份|4HTAA43G35(国三)|4|43|12|≤192|2060*930*1190|1100	195	195	4HTAA43G35	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2600194231#0	doi-diem	weichai-heavy-machinery|WP6D132E200|||WPG138*9|1500|1375/110|125/100|WP6D132E200|6|105×130|ELECTRONICGOVERNOR|NONROADEMISSIONEXEMPT	170	210	WP6D132E200	động cơ đổi luật (WP6D132E200)
 IB2600194231#0	doi-diem	weichai-power|WP6D132E200|||WPG138*9|1500|1375/110|125/100|WP6D132E200|6|105×130|ELECTRONICGOVERNOR|NONROADEMISSIONEXEMPT	170	210	WP6D132E200	động cơ đổi luật (WP6D132E200)
+IB2600194231#0	doi-diem	younes-bros|1106A70TG1|||FULLYINTEGRATEDGENERATORSETS|YBP1351106A70TG1	131	171	1106A70TG1	động cơ đổi luật (1106A70TG1)
 IB2600194231#0	vao	bdadl-shanghai|WP6D132E200|||BDAW100|100/125|潍柴动力|WP6D132E200|6|675|18|≤218|2400*850*1400|1400	155	195	WP6D132E200	động cơ đổi luật (WP6D132E200)
+IB2600219527#0	doi-diem	kaihua-genset|1104C44TAG2|UCI274C1||MODEL:HC110GF|400V|1500RPM|50HZ	350	390	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2600219527#0	ra	yongcai-elecmama|6BT59G1|UCI274C||YCM80DC|110|88|100|80|DCEC|6BT59G1|8692|217L/H|MECHANICAL|UCI274C|80KW	330	30	6BT59G1	động cơ đổi luật (6BT59G1)
+IB2600219527#0	doi-diem	westinpower|1104C44TAG2|UCI274C||MODEL|TP110T	330	370	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2600219527#0	ra	tecgen-fujian|1104C44TAG2|UCI274C||MODELNUMBER|TGP110S|GENSETMODEL|TG110PS|PRIMEPOWER|100KVA/80KW|STANDBYPOWER|110KVA/88KW|RATEDVOLTAGE(V)|380|RATEDFREQUENCY(HZ	330	330	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
 IB2600219527#0	ra	acepow-fuan|BF4M2012CG2|UC274C||HPDD75|75|94|83|103|UC274C|BF4M2012CG2	328	288	BF4M2012CG2	động cơ đổi luật (BF4M2012CG2)
+IB2600219527#0	ra	fdk-energy|4HTAA43G34|NIANFENGNFS224H||SC110V1H1CONTACT|110KVA/88KW|100KVA/80KW|4HTAA43G34|SHANGCHAI(CHINA)|NIANFENGNFS224H|CLICKHERE|DOWNLOAD	322	322	4HTAA43G34	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2600219527#0	vao	fdk-energy|4BTA39G13|UCI274C||CD103V1/H1CONTACT|103KVA/82KW|94KVA/75KW|4BTA39G13|CUMMINS(CHINADONGFENG)|STAMFORDUCI274C|CLICKHERE|	377	377	4BTA39G13	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2600219527#0	vao	sanq-power|1104C44TAG2|UCI274C|MODEL:SQP110(S)	330	370	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2600219527#0	vao	mecca-power|LR4M3LD|MC80||GENSETMODEL|MC110YT	287	327	LR4M3LD	động cơ đổi luật (LR4M3LD)
 IB2600219527#0	vao	bobig-power|SC4H160D2|BW274C||BSD110|80|100|88|110|SC4H160D2|105|BW274C|2000*850*1580|2750*1100*1430	322	322	SC4H160D2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2600219527#1	ra	jet-power|TAD754GE|UCDI274K||V275|275|220|250|200|TAD754GE|6/INLINE|108×130MM|715|ELECTRONIC|180:1|UCDI274K	358	358	TAD754GE	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2600219527#1	doi-diem	uleengen|WP10D238E200|UCDI274J||UW225GF|180|225|WP10D238E200|216|6L|126×130|9726|421|UCDI274J|2800X1000X1500|1950	357	397	WP10D238E200	động cơ đổi luật (WP10D238E200)
@@ -559,6 +708,9 @@ IB2600219527#1	vao	jet-power|WP10D238E200|JET274J||WP250|250|200|225|180|WP10D23
 IB2600313010#0	doi-diem	weichai-heavy-machinery|WP10D200E200|||WPG220*8|1500|220/176|200/160|WP10D200E200|6|126×130|ELECTRONICGOVERNOR|NONROADEMISSIONEXEMPT	160	200	WP10D200E200	động cơ đổi luật (WP10D200E200)
 IB2600313010#0	doi-diem	weichai-power|WP10D200E200|||WPG220*8|1500|220/176|200/160|WP10D200E200|6|126×130|ELECTRONICGOVERNOR|NONROADEMISSIONEXEMPT	160	200	WP10D200E200	động cơ đổi luật (WP10D200E200)
 IB2600313010#0	doi-diem	lister-petter|LP665EG4||LP665EG4186205177196160200176220186205177196160200176220ECUSTAGEIIISWITCHABLE$11,949	145	185	LP665EG4	động cơ đổi luật (LP665EG4)
+IB2600327799#0	doi-diem	fg-wilson|1104C44TAG2|FGL30040|P1103	297	337	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2600327799#0	ra	gfe-power|1104C44TAG2|UCI274C|GFE110PSC	367	67	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
+IB2600327799#0	vao	welland-power|1104C44TAG2|UCI274C1||53WP0110A00|110|3|50|PERKINS|1104C44TAG2|NONE|TROP|STAMFORD|UCI274C1|VIEW	267	267	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
 IB2600347583#0	ra	kaihua-genset|12V2000G65|S5L1DH4||MODEL:HC640GF|400V|1500RPM|50HZ	397	397	12V2000G65	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2600347583#0	ra	yongcai-elecmama|KTA38G2|LVI634B||YCM600CC|825|660|750|600|CCEC|KTA38G2|664731|12|ELECTRONIC|LVI634B|600KW	377	377	KTA38G2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2600347583#0	vao	kaihua-genset|6M33G8D3/5|S5L1DH41||HCBD825|825|750|6M33G8D3/5(6M33G825/5)|S5L1DH41|4000*2100*2080|5530*1860*2550|DOWNLOAD	397	397	6M33G8D3/5	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
@@ -568,14 +720,16 @@ IB2600470479#0	vao	baifa-power|TAD851GE|UCDI274K1||BFV275T3|275|250|VOLVO|TAD851
 IB2600477305#0	doi-diem	aj-power|404D22G|MA1114F||AJ22|50HZ|SINGLEPHASE|1500|151|166||404D22GDERATE|MA1114F|AJ22EMISSIONOPTIMISEDSINGLEPHASE50HZ	218	-82	404D22G	động cơ đổi luật (404D22G)
 IB2600477305#0	ra	fg-wilson|404D22G|||MINIMUMRATING|15KVA/15KW15KVA/15KW	179	-121	404D22G	động cơ đổi luật (404D22G)
 IB2600477305#0	vao	welland-power|403A15G2|TAL042A||51WP0017A01|14|1|50|PERKINS|403A15G2|NONE|TROP|LEROYSOMER|TAL042A|VIEW	-54	-54	403A15G2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2600477305#1	ra	gfe-power|4B39G11|S0L2G1|GFE22CSC	236	-64	4B39G11	động cơ đổi luật (4B39G11)
 IB2600477305#1	ra	aj-power|404D22G|MA1114F||AJ22|50HZ|SINGLEPHASE|1500|151|166||404D22GDERATE|MA1114F|AJ22EMISSIONOPTIMISEDSINGLEPHASE50HZ	178	-122	404D22G	động cơ đổi luật (404D22G)
 IB2600477305#1	ra	fg-wilson|404D22G|||MINIMUMRATING|15KVA/15KW15KVA/15KW	139	-161	404D22G	động cơ đổi luật (404D22G)
 IB2600477305#1	vao	genmac|4TNV88BIECS||DUPLEXG20YOE320184TNV88BIECS1500DIESEL4219010026QFIAG450014006601360459	153	153	4TNV88BIECS	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2600477305#1	vao	genmac|4TNV88BGMF||DUPLEXG20YOE320184TNV88BGMF1500DIESEL4219010028QFIAG450014006601360459	145	145	4TNV88BGMF	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2600477305#1	vao	stephill|4TNV88B|||OUTPUT:|210KVA/169KW	125	125	4TNV88B	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2600490077#0	ra	bdadl-shanghai|YC6A230LD20|||BDAY150|150/1875|玉柴机器股份|YC6A230LD20|6|752|22|≤206|2500*900*1650|1500	245	245	YC6A230LD20	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2600490077#0	vao	bdadl-shanghai|WP10D200E200|||BDAW150|150/1875|潍柴动力|WP10D200E200|6|972|20|≤218|2500*950*1650|1600	205	245	WP10D200E200	động cơ đổi luật (WP10D200E200)
 
-# Phần 3: đo thử luật 'dòng tự ghi rõ một loại' (không đẩy mã): c1d64555 ↔ c1d64555 + SIM_ROW, mọi dòng đổi
+# Phần 3: riêng C3 (+ 4BTAA3.3-G14, 4Z3.0-G12): d588a461 (trước C3) ↔ b8e03f91; mọi dòng đổi
 luot	loai	dong	diem_truoc	diem_sau	dong_co	giai_thich
 IB2200021336#0	ra	bdadl-shanghai|1106A70TG1|||BDAP110|110/137|珀金斯|1106A70TG1|6|66|16|≤211|2410*930*1650|1550	125	125	1106A70TG1	động cơ đổi luật (1106A70TG1)
 IB2200021336#0	vao	younes-bros|1106A70TG1|||FULLYINTEGRATEDGENERATORSETS|YBP1351106A70TG1	111	151	1106A70TG1	động cơ đổi luật (1106A70TG1)
@@ -590,23 +744,17 @@ IB2200065469#0	vao	uleengen|1104C44TAG2|274C||GENERATOR|UP100GFS	367	407	1104C44
 IB2200065469#0	vao	stone-power|6BT59G1|UCI274C||SC100M5|88|80|110|100|6BT59G1|UCI274C|MP804|WHI274C	367	367	6BT59G1	động cơ đổi luật (6BT59G1)
 IB2200065469#0	vao	longkai-power|6BT59G296KW|LK274D||MODEL|LG84C	366	366	6BT59G296KW	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2200065469#0	vao	stone-power|6BTA59G2|UCI274D||SC113E5|100|90|125|113|6BTA59G2|UCI274D|MP904|WHI274D	364	364	6BTA59G2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
-IB2200069185#0	ra	kaihua-genset|1106A70TAG2|UCI274F1||HC165GF|165|150|1106A70TAG2|UCI274F1|2410*930*1650|3250*1170*1800|DOWNLOAD	527	527	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
 IB2200069185#0	ra	hosem-power|1106A70TAG2|TALA44J||AP165|400/230V|50HZ|1/8	527	227	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
-IB2200069185#0	vao	kaihua-genset|1106A70TAG2|UCI274F1||MODEL:HC165GF|400V|1500RPM|50HZ	527	567	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
 IB2200069185#0	vao	westinpower|1106A70TAG2|UCI274F||MODEL|TP165T	507	547	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
 IB2200106999#0	doi-diem	gb-power|1106A70TG1|UCI274E|STANDARDFEATURES|MODEL|GBP130|STANDBYPOWER(50HZ)|114KW/143KVA|PRIMEPOWER(50HZ)|104KW/130KVA|ENGINE|PERKINS1106A70TG1|ALTERNATOR|STAM	299	339	1106A70TG1	động cơ đổi luật (1106A70TG1)
-IB2300022380#0	ra	fdk-energy|WP41D66E200|NIANFENGNF224F||W69H1CONTACT|69KVA/55KW|63KVA/50KW|WP41D66E200|WEICHAI(CHINA)|NIANFENGNF224F|CLICKHERE|DOWNLOAD	530	530	WP41D66E200	động cơ đổi luật (WP41D66E200)
 IB2300022380#0	ra	bobig-power|BF4M2012|BW224E||BDD66|48|60|53|66|BF4M2012|54|BW224E|2000*710*1320|2500*930*1200	469	469	BF4M2012	động cơ đổi luật (BF4M2012)
-IB2300022380#0	ra	bobig-power|WP41D66E200|BW224E||BWC69|50|63|55|69|WP41D66E200|60|BW224E|1820*780*1200|2500*970*1200	465	465	WP41D66E200	động cơ đổi luật (WP41D66E200)
-IB2300022380#0	ra	acepow-fuan|1006NG|UC224E||MODELNUMBER:|APL60G|SPEED:|1500RPMOR1800RPM|TYPE:|GASENGINEGENERATORPLUSALTERNATORPOWERRANGE:10KWTO1200KW|GENSETMODEL|APL60G|RATEDPOW	417	417	1006NG	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
-IB2300022380#0	vao	fdk-energy|WP41D66E200|NIANFENGNF224F||GENSETMODEL|FDKW69/H1	530	570	WP41D66E200	động cơ đổi luật (WP41D66E200)
-IB2300022380#0	vao	acepow-fuan|WP41D66E200|UC224E||APW50|50|55|UC224E|WP41D66E200|60|75|3#115128|T2|ELECTRONIC	465	505	WP41D66E200	động cơ đổi luật (WP41D66E200)
 IB2300022380#0	vao	voltgent|BF4M2012|||WWWVOLTGENTCOM|VDE665|01	429	469	BF4M2012	động cơ đổi luật (BF4M2012)
-IB2300022380#0	vao	mecca-power|YC4D105D34|||MC75YC|55|69|60|75|YC4D105D34|	414	414	YC4D105D34	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300030889#0	doi-diem	uleengen|1104C44TAG2|274C||GENERATOR|UP100GFS	367	407	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
 IB2300030889#0	doi-diem	mecca-power|LR4M3LD|MC80||GENSETMODEL|MC110YT	274	314	LR4M3LD	động cơ đổi luật (LR4M3LD)
-IB2300064290#0	ra	sanq-power|QSB7G4|UCI274G||SQIC200|160/200|144/180|QSB7G4|USA|UCI274G|382|1560|2888|2656×1100×1658|3200×1133×1766	328	328	QSB7G4	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
-IB2300064290#0	vao	sanq-power|1106A70TAG3|UCI274G|MODEL:SQP200(S)	324	364	1106A70TAG3	động cơ đổi luật (1106A70TAG3)
+IB2300089882#0	ra	ade-power|4BTAA33G14|UCI224D||STANDBYPOWER(ESP)RATING|55KVA/44KW|PRIMEPOWER(PRP)RATING|50KVA/40KW|ENGINE|CUMMINS4BTAA33G14|ENGINEGOVERNOR|MECHANICAL|ENGINESPEED	298	-2	4BTAA33G14	động cơ đổi luật (4BTAA33G14)
+IB2300089882#0	ra	yongcai-elecmama|4BTA39GM47|UCM224E||CCFJ40JWDC|40|50|DCEC|4BTA39GM47|47KW|4|1002|MPH404|UCM224E	237	237	4BTA39GM47	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300089882#0	vao	yongcai-elecmama|4JR3AD1|||YCM40QC|55|44|50|40|4JR3AD1|ELECMAMA224D|1900|800|1200|790	197	197	4JR3AD1	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300089882#0	vao	fdk-energy|M4M075D|||O63H1CONTACT|63KVA/50KW|56KVA/45KW|M4M075D|OMDL504|OMD4800|CLICKHERE	93	93	M4M075D	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300092659#0	ra	sr-genset|6KTAA25G311|SA354480||550|495|500|450|6KTAA25G311|EUP|SA354480|3500*1400*1850|4400*1400*2100	289	289	6KTAA25G311	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300092659#0	vao	pauway-tianjin|2806CE18TAG1A|TALA473E||型号:PWP650|400V丨50HZ丨1500RPM	249	289	2806CE18TAG1A	động cơ đổi luật (2806CE18TAG1A)
 IB2300163186#2	ra	koten-power|1104C44TAG2|274C||KP100D5|80|100|88|110|1104C44TAG2|274C	417	417	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
@@ -618,21 +766,17 @@ IB2300163186#2	vao	kaihua-genset|1104C44TAG2|UCI274C1||MODEL:HC110GF|400V|1500RP
 IB2300163186#2	vao	westinpower|1104C44TAG2|UCI274C||MODEL|TP110T	397	437	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
 IB2300163186#2	vao	voltgent|BF4M1013ECG1|||WWWVOLTGENTCOM|VDE1105|01	309	349	BF4M1013ECG1	động cơ đổi luật (BF4M1013ECG1)
 IB2300163186#2	vao	powerzoo|BF4M1013ECG1|||GENERATORMODEL|D100P5	309	349	BF4M1013ECG1	động cơ đổi luật (BF4M1013ECG1)
+IB2300163844#1	ra	jet-power|V3300T|JET184H||K38D5|375|300|350|280|V3300T|T2|236|4|MECHANICAL|3318|98×110|JET184H|1800*750*1050|700|2200*950*1150|930	344	344	V3300T	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300163844#1	ra	jet-power|4TNV98TGGE|PI144J/40KVA||YN42|413|33|375|30|4TNV98TGGE/377KW|4|MECHANICAL|3319|98X110|PI144J/40KVA|1800X800X1200|650|2200X900X1200|930	344	344	4TNV98TGGE	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
-IB2300163844#1	vao	powerzoo|4Z30G12|||GENERATORMODEL|S30P6	309	349	4Z30G12	động cơ đổi luật (4Z30G12)
+IB2300163844#1	vao	powerzoo|4Z30G12|||S30P6|24/30|264/33|4Z30G12|VIEWDETAIL»	309	349	4Z30G12	động cơ đổi luật (4Z30G12)
+IB2300163844#1	vao	voltgent|4Z30G12|||VSC336|33|264|30|24|SDEC|4Z30G12|[EN][RU][ES][PT]	309	349	4Z30G12	động cơ đổi luật (4Z30G12)
 IB2300165112#0	doi-diem	uleengen|1104C44TAG2|274C||GENERATOR|UP100GFS	367	407	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
 IB2300165112#0	doi-diem	mecca-power|LR4M3LD|MC80||GENSETMODEL|MC110YT	274	314	LR4M3LD	động cơ đổi luật (LR4M3LD)
-IB2300231276#0	ra	sanq-power|QSB7G4|UCI274G||SQIC200|160/200|144/180|QSB7G4|USA|UCI274G|382|1560|2888|2656×1100×1658|3200×1133×1766	341	341	QSB7G4	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
-IB2300231276#0	vao	sanq-power|1106A70TAG3|UCI274G|MODEL:SQP200(S)	317	357	1106A70TAG3	động cơ đổi luật (1106A70TAG3)
 IB2300243355#0	ra	yongcai-elecmama|6BT59G1|UCI274C||YCM80DC|110|88|100|80|DCEC|6BT59G1|8692|217L/H|MECHANICAL|UCI274C|80KW	317	17	6BT59G1	động cơ đổi luật (6BT59G1)
 IB2300243355#0	vao	stone-power|6BT59G1|UCI274C||SC100M5|88|80|110|100|6BT59G1|UCI274C|MP804|WHI274C	317	317	6BT59G1	động cơ đổi luật (6BT59G1)
 IB2300253227#1	ra	longkai-power|SC7H230D2|LK274G||MODEL|LG136SC	378	378	SC7H230D2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300253227#1	doi-diem	hosem-power|1106A70TAG2|TALA44J||AP165|400/230V|50HZ|1/8	357	397	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
-IB2300253227#1	ra	penlucky|YC6A245D30|TALA44K||PLY190|1875|175|YC6A245D30|TALA44K|2550*950*15550|3300*1400*1700|VIEW	340	340	YC6A245D30	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
-IB2300253227#1	ra	sanq-power|1106A70TAG2|UCI274F||SQP160|132/165|120/150|1106A70TAG2|UCI274F|WUXI|1760|2864|2900×900×1536|3600×1333×2040	337	337	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
 IB2300253227#1	vao	longkai-power|6M11G165/5|LSA443L10||LG120BD|132|165|120|150|6M11G165/5|LK274F/S|LSA443L10|OP2400*950*1510|AT3288*1130*1850|	394	394	6M11G165/5	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
-IB2300253227#1	vao	sanq-power|1106A70TAG2|UCI274F|MODEL:SQP160(S)	337	377	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
-IB2300253227#1	vao	sanq-power|1106A70TAG3|UCI274G|MODEL:SQP200(S)	317	357	1106A70TAG3	động cơ đổi luật (1106A70TAG3)
 IB2300265021#0	ra	fdk-energy|WP23D48E200|NIANFENGNF224D||W50H1CONTACT|50KVA/40KW|45KVA/36KW|WP23D48E200|WEICHAI(CHINA)|NIANFENGNF224D|CLICKHERE|DOWNLOAD	351	351	WP23D48E200	động cơ đổi luật (WP23D48E200)
 IB2300265021#0	ra	stone-power|4BT39G2|PI144J||SC40E5|35|32|44|40|4BT39G2|PI144J|GM324|WHI224C	337	337	4BT39G2	động cơ đổi luật (4BT39G2)
 IB2300265021#0	ra	sanq-power|4BT39G2|PI144J||SQC45|35/44|32/40|4BT39G2|PI144J|94|830|1420|1800×730×1290|2350×1133×1516	337	337	4BT39G2	động cơ đổi luật (4BT39G2)
@@ -653,19 +797,17 @@ IB2300273061#0	vao	penlucky|YC4A140D30|TALA44D||PLY115|1125|100|YC4A140D30|TALA4
 IB2300273061#0	vao	stone-power|6BT59G1|UCI274C||SC100M5|88|80|110|100|6BT59G1|UCI274C|MP804|WHI274C	367	367	6BT59G1	động cơ đổi luật (6BT59G1)
 IB2300273061#0	vao	longkai-power|6BT59G296KW|LK274D||MODEL|LG84C	366	366	6BT59G296KW	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300273061#0	vao	stone-power|6BTA59G2|UCI274D||SC113E5|100|90|125|113|6BTA59G2|UCI274D|MP904|WHI274D	364	364	6BTA59G2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
-IB2300273061#1	ra	sanq-power|1106A70TAG3|UCI274G||SQP200|160/200|144/180|1106A70TAG3|UCI274G|WUXI|1796|2904|2900×900×1536|3600×1333×2040	354	354	1106A70TAG3	động cơ đổi luật (1106A70TAG3)
-IB2300273061#1	vao	sanq-power|1106A70TAG3|UCI274G|MODEL:SQP200(S)	354	394	1106A70TAG3	động cơ đổi luật (1106A70TAG3)
 IB2300356962#1	doi-diem	kaihua-genset|4BT39G2|S1L2N1||MODEL:HC40GF2|440V|1800RPM|60HZ	317	357	4BT39G2	động cơ đổi luật (4BT39G2)
 IB2300356962#1	ra	fdk-energy|4BT39G2|S1L2N1||CD50H2(60HZ)CONTACT|50KVA/40KW|45KVA/36KW|4BT39G2|CUMMINS(CHINADONGFENG)|STAMFORDS1L2N1|CLICKHERE|	317	317	4BT39G2	động cơ đổi luật (4BT39G2)
 IB2300356962#1	ra	bobig-power|WP23D48E200|BW224C||BWC50|36|45|40|50|WP23D48E200|44|BW224C|1600*620*1150|2200*880*1150	305	305	WP23D48E200	động cơ đổi luật (WP23D48E200)
 IB2300356962#1	vao	fdk-energy|WP23D48E200|NIANFENGNF224D||GENSETMODEL|FDKW50/H1	314	354	WP23D48E200	động cơ đổi luật (WP23D48E200)
 IB2300356962#1	vao	mpmc-powertech|4BT39G2|LYG184HV02|MODEL:MCL40(S)2	277	317	4BT39G2	động cơ đổi luật (4BT39G2)
+IB2300370623#0	ra	victory-generator|4DW9239D|||V26XC|50|24|30|26|325|4DW9239D|4|NATURAL|DIRECTINJECTION|2545|90*100|≤5|≤243|2050*900*1150	529	529	4DW9239D	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300370623#0	ra	jet-power|4DX2145D|JET184G/25KW||XC33|33|264|30|24|4DX2145D/33KW|L4|MECH|386|102×118|JET184G/25KW|1800*760*1050|720|2200*950*1250|1070	529	529	4DX2145D	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2300370623#0	doi-diem	fdk-energy|4BT39G2|S1L2K1||GENSETMODEL|FDKCD40/H1	510	550	4BT39G2	động cơ đổi luật (4BT39G2)
-IB2300370623#0	ra	voltgent|4DW9138D|||VF336|33|26|30|24|FAWDE|4DW9138D|[EN][RU][ES][PT]	489	489	4DW9138D	động cơ đổi luật (4DW9138D)
-IB2300370623#0	vao	voltgent|4DX2153D|||WWWVOLTGENTCOM|VF445|01	456	496	4DX2153D	động cơ đổi luật (4DX2153D)
+IB2300370623#0	vao	acepow-fuan|4DW9239DHMS20W|BC184G||APF24|24|30|264|33|BC184G|25|275|4DW9239DHMS20W	477	477	4DW9239DHMS20W	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2300370623#0	vao	uleengen|4DW9342D|184G||UX30GF|24|30|4DW9342D|31|4|90*100|254|59|184G|1400×700×1100|700	472	472	4DW9342D	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400078716#0	doi-diem	yongcai-elecmama|6BT59G1|UCI224F||YCM50DC|69|55|63|50|DCEC|6BT59G1|8692|217L/H|MECHANICAL|UCI224F|58KW	302	342	6BT59G1	động cơ đổi luật (6BT59G1)
-IB2400078716#0	ra	fdk-energy|WP41D66E200|NIANFENGNF224F||W69H1CONTACT|69KVA/55KW|63KVA/50KW|WP41D66E200|WEICHAI(CHINA)|NIANFENGNF224F|CLICKHERE|DOWNLOAD	299	299	WP41D66E200	động cơ đổi luật (WP41D66E200)
-IB2400078716#0	vao	jet-power|WP41D66E200|JET224E||WP70|69|55|625|50|WP41D66E200|4L|MECHANICAL|105×130|45|125|JET224E	285	325	WP41D66E200	động cơ đổi luật (WP41D66E200)
 IB2400201825#0	ra	camda-generator|KTA19G8|HCI544E||KDGC528S|660|528|600|480|KTA19G8|HCI544E|3350×1280×1934|4150	407	407	KTA19G8	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400201825#0	ra	kaihua-genset|6M33D633E200|S5L1DE41||HCBD700|700|635|6M33D633E200|S5L1DE41|3650*1638*2050|5530*1860*2550|DOWNLOAD	401	401	6M33D633E200	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400201825#0	ra	sanq-power|S6R2PTAC|HCI544F||SQM750|750/600|650/520|S6R2PTAC|HCI544F|139|4750|6500|3750X1410X2200|5030X1860X2550	399	399	S6R2PTAC	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
@@ -678,7 +820,6 @@ IB2400311120#1	doi-diem	fdk-energy|4BT39G2|S1L2K1||GENSETMODEL|FDKCD40/H1	310	35
 IB2400311120#1	ra	dingbo|4BT39G2|PI144J1||XG30GF|30/375|33/4125|4BT39G2|PI144J1|1750X760X1300|800	244	244	4BT39G2	động cơ đổi luật (4BT39G2)
 IB2400311120#1	vao	yongcai-elecmama|4BT39G2|PI144J||YCM30DC|41|33|38|30|DCEC|4BT39G2|3640|93L/H|ELECTRONIC|PI144J|32KW	242	282	4BT39G2	động cơ đổi luật (4BT39G2)
 IB2400362865#0	doi-diem	gfe-power|1106A70TG1|TAL044H|GFE150PLC	357	397	1106A70TG1	động cơ đổi luật (1106A70TG1)
-IB2400362865#0	doi-diem	gfe-power|1106A70TAG2|TALA44J|GFE165PLC	346	386	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
 IB2400362865#0	doi-diem	fg-wilson|1106A70TG1|FGL30080|P150550HZ	267	307	1106A70TG1	động cơ đổi luật (1106A70TG1)
 IB2400362865#0	doi-diem	fg-wilson|1106A70TAG2|FGL30100|P165550HZ	256	296	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
 IB2400389666#0	ra	longkai-power|6M21G400/5|LSA463L11||LG280BD|308|385|280|350|6M21G400/5|LK444FS|LSA463L11|OP3350*1150*1800|AT4188*1400*2220|	350	350	6M21G400/5	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
@@ -718,13 +859,7 @@ IB2400487460#1	vao	wintpower|4BT39G2|LSA423S5||WTC44|40|44|32|36|4BT39G2|LSA423S
 IB2400487460#1	vao	fdk-energy|WP23D48E200|NIANFENGNF224D||GENSETMODEL|FDKW50/H1	291	331	WP23D48E200	động cơ đổi luật (WP23D48E200)
 IB2400487460#1	vao	longkai-power|WP23D48E200|LK224D||MODEL|LG40WP	288	328	WP23D48E200	động cơ đổi luật (WP23D48E200)
 IB2400494037#0	doi-diem	gfe-power|4B39G11|S0L2G1|GFE22CSC	349	49	4B39G11	động cơ đổi luật (4B39G11)
-IB2400494037#0	ra	ade-power|X33G1|S0L2P1||STANDBYPOWER(ESP)RATING|283KVA/283KW|PRIMEPOWER(PRP)RATING|257KVA/257KW|ENGINE|CUMMINSX33G1|ENGINEGOVERNOR|MECHANICAL|ENGINESPEED|1500RP	265	-35	X33G1	động cơ đổi luật (X33G1)
-IB2400494037#0	vao	lance-power|4B39G11||KVA2223385063100	284	284	4B39G11	động cơ đổi luật (4B39G11)
 IB2400558775#0	doi-diem	hosem-power|1106A70TAG2|TALA44J||AP165|400/230V|50HZ|1/8	567	607	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
-IB2400558775#0	ra	sanq-power|QSB7G4|UCI274G||SQIC200|160/200|144/180|QSB7G4|USA|UCI274G|382|1560|2888|2656×1100×1658|3200×1133×1766	551	551	QSB7G4	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
-IB2400558775#0	ra	penlucky|YC6A245D30|TALA44K||PLY190|1875|175|YC6A245D30|TALA44K|2550*950*15550|3300*1400*1700|VIEW	550	550	YC6A245D30	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
-IB2400558775#0	vao	sanq-power|1106A70TAG2|UCI274F|MODEL:SQP160(S)	547	587	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
-IB2400558775#0	vao	sanq-power|1106A70TAG3|UCI274G|MODEL:SQP200(S)	527	567	1106A70TAG3	động cơ đổi luật (1106A70TAG3)
 IB2400560854#0	ra	yongcai-elecmama|6BT59G1|UCI274C||YCM80DC|110|88|100|80|DCEC|6BT59G1|8692|217L/H|MECHANICAL|UCI274C|80KW	337	37	6BT59G1	động cơ đổi luật (6BT59G1)
 IB2400560854#0	doi-diem	westinpower|1104C44TAG2|UCI274C||MODEL|TP110T	337	377	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
 IB2400560854#0	ra	tecgen-fujian|1104C44TAG2|UCI274C||MODELNUMBER|TGP110S|GENSETMODEL|TG110PS|PRIMEPOWER|100KVA/80KW|STANDBYPOWER|110KVA/88KW|RATEDVOLTAGE(V)|380|RATEDFREQUENCY(HZ	337	337	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
@@ -732,13 +867,12 @@ IB2400560854#0	ra	sanq-power|1104C44TAG2|UCI274C||SQP110|88/110|80/100|1104C44TA
 IB2400560854#0	vao	sanq-power|1104C44TAG2|UCI274C|MODEL:SQP110(S)	337	377	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
 IB2400560854#0	vao	kaihua-genset|1104C44TAG2|UCI274C1||MODEL:HC110GF|400V|1500RPM|50HZ	337	377	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
 IB2400560854#0	vao	sanq-power|6BT59G1|UCI274C||SQC110|88/110|80/100|6BT59G1|UCI274C|229|1272|2059|2200×830×1278|3200×1133×1766	337	337	6BT59G1	động cơ đổi luật (6BT59G1)
+IB2400562787#0	doi-diem	baifa-power|4BTAA33G14|S1L2Y||BFC66QT3|66|60|CUMMINS|4BTAA33G14||S1L2Y|STAGE3A|INDIA	244	284	4BTAA33G14	động cơ đổi luật (4BTAA33G14)
 IB2400577658#0	ra	fdk-energy|QSB67G3|UCI274F||CD165EV2/H1CONTACT|165KVA/132KW|150KVA/120KW|QSB67G3|CUMMINS(CHINADONGFENG)|STAMFORDUCI274F|CLICKHERE|	368	368	QSB67G3	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400577658#0	ra	westinpower|1106A70TAG2|UCI274F||MODEL|TP165T	328	28	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
 IB2400577658#0	vao	stone-power|6BTAA59G12|UCI274F||SC150E5|132|120|165|150|6BTAA59G12|UCI274F|MP1204|WHI274F	368	368	6BTAA59G12	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2400577658#0	vao	fdk-energy|1106A70TAG2|UCI274F||GENSETMODEL|FDKP165/H1	328	368	1106A70TAG2	động cơ đổi luật (1106A70TAG2)
-IB2400602840#0	ra	sr-genset|1106DE70TAG4|UCI274G||198|158|180|144|1106DE70TAG4EU|PERKINS|UCI274G|TALA44L|/	324	324	1106DE70TAG4	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
-IB2400602840#0	vao	sanq-power|1106A70TAG3|UCI274G|MODEL:SQP200(S)	324	364	1106A70TAG3	động cơ đổi luật (1106A70TAG3)
-IB2400606080#0	ra	kaihua-genset|YC4D80D34|||KH40GF|55|50|YC4D80D34|1800*750*1140|760	289	289	YC4D80D34	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
+IB2400606080#0	ra	ade-power|4BTAA33G14|UCI224D||STANDBYPOWER(ESP)RATING|55KVA/44KW|PRIMEPOWER(PRP)RATING|50KVA/40KW|ENGINE|CUMMINS4BTAA33G14|ENGINEGOVERNOR|MECHANICAL|ENGINESPEED	298	-2	4BTAA33G14	động cơ đổi luật (4BTAA33G14)
 IB2400606080#0	vao	victory-generator|4BT39G2|||V44C|60|40|50|44|55|4BT39G2|11|39|4L|ELECTRONIC|1725*950*1500|930|2250*1080*1255|1150	249	289	4BT39G2	động cơ đổi luật (4BT39G2)
 IB2500039578#0	doi-diem	gfe-power|2806CE18TAG1A|S5L1DE4|GFE660PSC	378	418	2806CE18TAG1A	động cơ đổi luật (2806CE18TAG1A)
 IB2500222084#0	ra	stone-power|4BT39G2|PI144H||SC40E6|35|32|44|40|4BT39G2|PI144H|MP244|WHI184H	357	357	4BT39G2	động cơ đổi luật (4BT39G2)
@@ -760,14 +894,10 @@ IB2500533266#0	vao	kaihua-genset|1104C44TAG2|UCI274C1||MODEL:HC110GF|400V|1500RP
 IB2500533266#0	vao	pauway-tianjin|1104DE44TAG2|TALA44D||型号:PWP110A|400V丨50HZ丨1500RPM	397	397	1104DE44TAG2	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2600075436#0	doi-diem	fg-wilson|1104C44TAG2|FGL30040|P1103	297	337	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
 IB2600075436#0	ra	gfe-power|1104C44TAG2|UCI274C|GFE110PSC	367	67	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
-IB2600075436#0	ra	gfe-power|6BT59G1|UCI274C|GFE110CSC	367	67	6BT59G1	động cơ đổi luật (6BT59G1)
 IB2600075436#0	vao	welland-power|1104C44TAG2|UCI274C1||53WP0110A00|110|3|50|PERKINS|1104C44TAG2|NONE|TROP|STAMFORD|UCI274C1|VIEW	267	267	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
-IB2600075436#0	vao	tecnogen|NEF45TM2A|||IV111TSX*|110|100|121|110|NEF45TM2A|M|4|4500|87|97|148|173|T|AUS7310|ACP7320|68|185|258|113|164|1650	99	99	NEF45TM2A	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2600112737#0	doi-diem	fg-wilson|1104C44TAG2|FGL30040|P1103	297	337	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
 IB2600112737#0	ra	gfe-power|1104C44TAG2|UCI274C|GFE110PSC	367	67	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
-IB2600112737#0	ra	gfe-power|6BT59G1|UCI274C|GFE110CSC	367	67	6BT59G1	động cơ đổi luật (6BT59G1)
 IB2600112737#0	vao	welland-power|1104C44TAG2|UCI274C1||53WP0110A00|110|3|50|PERKINS|1104C44TAG2|NONE|TROP|STAMFORD|UCI274C1|VIEW	267	267	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
-IB2600112737#0	vao	mase-generators|NEF45TM2A||•POTENZATRIFASE(EMERGENZA):110KVA400V•FATTOREDIPOTENZA:COSФ0,8	99	99	NEF45TM2A	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2600194231#0	doi-diem	younes-bros|1106A70TG1|||FULLYINTEGRATEDGENERATORSETS|YBP1351106A70TG1	131	171	1106A70TG1	động cơ đổi luật (1106A70TG1)
 IB2600219527#0	doi-diem	kaihua-genset|1104C44TAG2|UCI274C1||MODEL:HC110GF|400V|1500RPM|50HZ	350	390	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
 IB2600219527#0	ra	yongcai-elecmama|6BT59G1|UCI274C||YCM80DC|110|88|100|80|DCEC|6BT59G1|8692|217L/H|MECHANICAL|UCI274C|80KW	330	30	6BT59G1	động cơ đổi luật (6BT59G1)
@@ -779,597 +909,306 @@ IB2600219527#0	vao	sanq-power|1104C44TAG2|UCI274C|MODEL:SQP110(S)	330	370	1104C4
 IB2600219527#0	vao	mecca-power|LR4M3LD|MC80||GENSETMODEL|MC110YT	287	327	LR4M3LD	động cơ đổi luật (LR4M3LD)
 IB2600327799#0	doi-diem	fg-wilson|1104C44TAG2|FGL30040|P1103	297	337	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
 IB2600327799#0	ra	gfe-power|1104C44TAG2|UCI274C|GFE110PSC	367	67	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
-IB2600327799#0	ra	gfe-power|6BT59G1|UCI274C|GFE110CSC	367	67	6BT59G1	động cơ đổi luật (6BT59G1)
 IB2600327799#0	vao	welland-power|1104C44TAG2|UCI274C1||53WP0110A00|110|3|50|PERKINS|1104C44TAG2|NONE|TROP|STAMFORD|UCI274C1|VIEW	267	267	1104C44TAG2	động cơ đổi luật (1104C44TAG2)
-IB2600327799#0	vao	cgm-italia|4M10G6D0/S|||100B||100|80|110|88|4M10G6D0/S|E|0|4|1233/92|120|B100|1270|2100X1000X1800|C100|1525|2300X1085X1670|69|QM100|QA100	147	147	4M10G6D0/S	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 IB2600477305#1	ra	gfe-power|4B39G11|S0L2G1|GFE22CSC	236	-64	4B39G11	động cơ đổi luật (4B39G11)
 IB2600477305#1	vao	stephill|4TNV88B|||OUTPUT:|210KVA/169KW	125	125	4TNV88B	điểm không đổi; vào / ra do dòng của động cơ đổi luật cùng lượt
 
-# Phần 4: dòng chào có ô điều tốc của chính dòng (38 mã both + G1 + G2)
-model	ncc	n	kieu_chinh_dong
-1103A-33G	ade-power	2136	m
-1103A-33G	depco-power	2437	m
-1103A-33G	depco-power	2616	m
-1103A-33G	fdk-energy	1081	e
-1103A-33G	gb-power	1005	e
-1103A-33G	genlitec	1115	m
-1103A-33G	genlitec	1183	m
-1103A-33G	gfe-power	1059	e
-1103A-33G	gfe-power	1064	m
-1103A-33G	kaihua-genset	1050	m
-1103A-33G	kaihua-genset	1082	m
-1103A-33G	keypower	1194	m
-1103A-33G	mpmc-powertech	1079	m
-1103A-33G	mpmc-powertech	1248	m
-1103A-33G	pauway-tianjin	1196	m
-1103A-33G	powerpack	196	m
-1103A-33G	powerzoo	1521	m
-1103A-33G	sanq-power	1008	e
-1103A-33G	sanq-power	1049	hai-chu
-1103A-33G	voltgent	1166	m
-1103A-33G	voltgent	1201	m
-1103A-33G	westinpower	1138	m
-1103A-33G	younes-bros	1023	e
-1103A-33TG1	ade-power	2007	m
-1103A-33TG1	agg-power	1033	m
-1103A-33TG1	depco-power	2436	m
-1103A-33TG1	fdk-energy	1082	e
-1103A-33TG1	fg-wilson	1019	m
-1103A-33TG1	fg-wilson	1020	m
-1103A-33TG1	gb-power	1006	e
-1103A-33TG1	genlitec	1015	m
-1103A-33TG1	genlitec	1159	m
-1103A-33TG1	genlitec	1196	m
-1103A-33TG1	gfe-power	1063	m
-1103A-33TG1	kaihua-genset	1051	m
-1103A-33TG1	kaihua-genset	1083	e
-1103A-33TG1	mpmc-powertech	1098	m
-1103A-33TG1	mpmc-powertech	1256	m
-1103A-33TG1	pauway-tianjin	1197	m
-1103A-33TG1	powerpack	200	m
-1103A-33TG1	sanq-power	1009	e
-1103A-33TG1	sanq-power	1050	hai-chu
-1103A-33TG1	voltgent	1167	m
-1103A-33TG1	voltgent	1202	m
-1103A-33TG1	westinpower	1141	hai-chu
-1103A-33TG1	younes-bros	1027	e
-1103A-33TG2	ade-power	2050	m
-1103A-33TG2	agg-power	1009	m
-1103A-33TG2	depco-power	2435	m
-1103A-33TG2	fdk-energy	1083	e
-1103A-33TG2	fg-wilson	1022	m
-1103A-33TG2	fg-wilson	1023	m
-1103A-33TG2	fg-wilson	1026	m
-1103A-33TG2	gb-power	1009	e
-1103A-33TG2	genlitec	1017	m
-1103A-33TG2	genlitec	1060	m
-1103A-33TG2	genlitec	1200	m
-1103A-33TG2	gfe-power	1065	m
-1103A-33TG2	gfe-power	1066	m
-1103A-33TG2	kaihua-genset	1254	e
-1103A-33TG2	kaihua-genset	1255	e
-1103A-33TG2	keypower	1196	m
-1103A-33TG2	mpmc-powertech	1116	m
-1103A-33TG2	mpmc-powertech	1276	m
-1103A-33TG2	pauway-tianjin	1199	m
-1103A-33TG2	powerpack	203	m
-1103A-33TG2	powerzoo	1534	m
-1103A-33TG2	sanq-power	1010	e
-1103A-33TG2	sanq-power	1051	m
-1103A-33TG2	voltgent	1168	m
-1103A-33TG2	voltgent	1203	m
-1103A-33TG2	westinpower	1144	m
-1103A-33TG2	younes-bros	1030	e
-1104C-44TAG2	ade-power	2057	e
-1104C-44TAG2	agg-power	1015	e
-1104C-44TAG2	depco-power	2431	e
-1104C-44TAG2	fdk-energy	1086	e
-1104C-44TAG2	fg-wilson	1030	e
-1104C-44TAG2	fg-wilson	1032	e
-1104C-44TAG2	genlitec	1016	e
-1104C-44TAG2	genlitec	1120	m
-1104C-44TAG2	genlitec	1207	m
-1104C-44TAG2	gfe-power	1067	m
-1104C-44TAG2	kaihua-genset	1055	e
-1104C-44TAG2	kaihua-genset	1085	e
-1104C-44TAG2	keypower	1036	e
-1104C-44TAG2	keypower	1198	e
-1104C-44TAG2	legapower	107	e
-1104C-44TAG2	legapower	107	e
-1104C-44TAG2	mpmc-powertech	1067	e
-1104C-44TAG2	mpmc-powertech	1314	e
-1104C-44TAG2	pauway-tianjin	1202	e
-1104C-44TAG2	powerpack	178	e
-1104C-44TAG2	powerzoo	1045	e
-1104C-44TAG2	powerzoo	1146	e
-1104C-44TAG2	sanq-power	1014	e
-1104C-44TAG2	sanq-power	1055	e
-1104C-44TAG2	uleengen	1002	e
-1104C-44TAG2	voltgent	1171	e
-1104C-44TAG2	voltgent	1206	m
-1104C-44TAG2	westinpower	1147	e
-1104C-44TAG2	younes-bros	1032	e
-1104A-44TG2	ade-power	2053	m
-1104A-44TG2	agg-power	1012	m
-1104A-44TG2	depco-power	2432	m
-1104A-44TG2	fg-wilson	1028	m
-1104A-44TG2	genlitec	1014	m
-1104A-44TG2	genlitec	1062	m
-1104A-44TG2	gfe-power	1044	m
-1104A-44TG2	kaihua-genset	1054	e
-1104A-44TG2	kaihua-genset	1084	e
-1104A-44TG2	legapower	107	e
-1104A-44TG2	legapower	107	e
-1104A-44TG2	mpmc-powertech	1161	m
-1104A-44TG2	pauway-tianjin	1201	hai-chu
-1104A-44TG2	powerpack	208	m
-1104A-44TG2	sanq-power	1012	e
-1104A-44TG2	sanq-power	1053	hai-chu
-1104A-44TG2	voltgent	1170	m
-1104A-44TG2	voltgent	1205	m
-1104A-44TG2	younes-bros	1031	e
-1106A-70TAG2	ade-power	2193	m
-1106A-70TAG2	agg-power	1019	m
-1106A-70TAG2	depco-power	2429	m
-1106A-70TAG2	depco-power	2521	e
-1106A-70TAG2	fdk-energy	1088	e
-1106A-70TAG2	fg-wilson	1035	m
-1106A-70TAG2	genlitec	1020	m
-1106A-70TAG2	genlitec	1036	m
-1106A-70TAG2	genlitec	1134	e
-1106A-70TAG2	gfe-power	1068	e
-1106A-70TAG2	gfe-power	1070	m
-1106A-70TAG2	gfe-power	1071	m
-1106A-70TAG2	hosem-power	1007	e
-1106A-70TAG2	kaihua-genset	1057	m
-1106A-70TAG2	kaihua-genset	1088	e
-1106A-70TAG2	legapower	107	e
-1106A-70TAG2	legapower	107	e
-1106A-70TAG2	mpmc-powertech	1127	m
-1106A-70TAG2	mpmc-powertech	1326	m
-1106A-70TAG2	pauway-tianjin	1207	m
-1106A-70TAG2	powerpack	185	e
-1106A-70TAG2	sanq-power	1016	e
-1106A-70TAG2	sanq-power	1057	m
-1106A-70TAG2	voltgent	1173	m
-1106A-70TAG2	voltgent	1208	m
-1106A-70TAG2	westinpower	1114	m
-1106A-70TAG2	younes-bros	1034	e
-4BT3.9-G2	agestar	104	e
-4BT3.9-G2	aosif	1008	e
-4BT3.9-G2	depco-power	2482	e
-4BT3.9-G2	fdk-energy	1002	e
-4BT3.9-G2	genlitec	1032	e
-4BT3.9-G2	genlitec	1170	e
-4BT3.9-G2	kaihua-genset	1197	e
-4BT3.9-G2	kaihua-genset	1221	e
-4BT3.9-G2	keypower	1391	e
-4BT3.9-G2	landtop-fuzhou	1069	e
-4BT3.9-G2	legapower	101	e
-4BT3.9-G2	legapower	101	e
-4BT3.9-G2	legapower	101	e
-4BT3.9-G2	legapower	105	e
-4BT3.9-G2	legapower	105	e
-4BT3.9-G2	longkai-power	1052	hai-chu
-4BT3.9-G2	mpmc-powertech	1069	e
-4BT3.9-G2	mpmc-powertech	1204	e
-4BT3.9-G2	pauway-tianjin	1054	e
-4BT3.9-G2	pauway-tianjin	1126	e
-4BT3.9-G2	powerzoo	1019	e
-4BT3.9-G2	powerzoo	1722	e
-4BT3.9-G2	sanq-power	1076	e
-4BT3.9-G2	sanq-power	1078	e
-4BT3.9-G2	sanq-power	1080	e
-4BT3.9-G2	sanq-power	1136	e
-4BT3.9-G2	sanq-power	1137	e
-4BT3.9-G2	victory-generator	110	e
-4BT3.9-G2	victory-generator	110	e
-4BT3.9-G2	voltgent	1094	e
-4BT3.9-G2	voltgent	1127	e
-4BT3.9-G2	wintpower	1016	e
-4BT3.9-G2	yongcai-elecmama	306	e
-4BT3.9-G2	yongcai-elecmama	306	e
-1106A-70TAG3	ade-power	2034	m
-1106A-70TAG3	agg-power	1022	m
-1106A-70TAG3	depco-power	2428	m
-1106A-70TAG3	fg-wilson	1037	m
-1106A-70TAG3	genlitec	1021	m
-1106A-70TAG3	genlitec	1065	m
-1106A-70TAG3	genlitec	1068	m
-1106A-70TAG3	kaihua-genset	1058	m
-1106A-70TAG3	kaihua-genset	1089	e
-1106A-70TAG3	mpmc-powertech	1149	m
-1106A-70TAG3	mpmc-powertech	1332	m
-1106A-70TAG3	pauway-tianjin	1209	e
-1106A-70TAG3	powerpack	188	e
-1106A-70TAG3	sanq-power	1017	e
-1106A-70TAG3	sanq-power	1058	m
-1106A-70TAG3	voltgent	1174	m
-1106A-70TAG3	voltgent	1209	m
-1106A-70TAG3	westinpower	1118	m
-1106A-70TAG3	westinpower	1125	m
-1104A-44TG1	ade-power	2051	m
-1104A-44TG1	agg-power	1011	m
-1104A-44TG1	depco-power	2434	m
-1104A-44TG1	gb-power	1010	e
-1104A-44TG1	genlitec	1117	m
-1104A-44TG1	genlitec	1203	m
-1104A-44TG1	kaihua-genset	1052	m
-1104A-44TG1	kaihua-genset	1053	m
-1104A-44TG1	keypower	1197	m
-1104A-44TG1	legapower	107	e
-1104A-44TG1	mpmc-powertech	1142	m
-1104A-44TG1	mpmc-powertech	1303	m
-1104A-44TG1	pauway-tianjin	1200	hai-chu
-1104A-44TG1	powerpack	206	m
-1104A-44TG1	powerzoo	1542	m
-1104A-44TG1	sanq-power	1011	e
-1104A-44TG1	sanq-power	1052	hai-chu
-1104A-44TG1	voltgent	1169	m
-1104A-44TG1	voltgent	1204	m
-1106A-70TG1	ade-power	2008	m
-1106A-70TG1	agg-power	1016	m
-1106A-70TG1	depco-power	2430	m
-1106A-70TG1	fdk-energy	1087	hai-chu
-1106A-70TG1	fg-wilson	1034	m
-1106A-70TG1	gb-power	1014	e
-1106A-70TG1	genlitec	1019	m
-1106A-70TG1	genlitec	1031	m
-1106A-70TG1	genlitec	1088	m
-1106A-70TG1	gfe-power	1069	m
-1106A-70TG1	kaihua-genset	1056	m
-1106A-70TG1	kaihua-genset	1086	e
-1106A-70TG1	kaihua-genset	1087	e
-1106A-70TG1	legapower	107	e
-1106A-70TG1	legapower	107	e
-1106A-70TG1	legapower	107	e
-1106A-70TG1	legapower	107	e
-1106A-70TG1	mpmc-powertech	1086	m
-1106A-70TG1	mpmc-powertech	1320	m
-1106A-70TG1	pauway-tianjin	1205	m
-1106A-70TG1	powerpack	183	e
-1106A-70TG1	sanq-power	1015	m
-1106A-70TG1	sanq-power	1056	m
-1106A-70TG1	voltgent	1172	m
-1106A-70TG1	voltgent	1207	m
-1106A-70TG1	younes-bros	1033	e
-4BT3.9-G1	agestar	104	m
-4BT3.9-G1	aosif	1007	m
-4BT3.9-G1	depco-power	2647	m
-4BT3.9-G1	gfe-power	1076	m
-4BT3.9-G1	keypower	1390	m
-4BT3.9-G1	landtop-fuzhou	1068	m
-4BT3.9-G1	longkai-power	1051	hai-chu
-4BT3.9-G1	mpmc-powertech	1068	m
-4BT3.9-G1	pauway-tianjin	1053	m
-4BT3.9-G1	powerzoo	1001	m
-4BT3.9-G1	sanq-power	1075	m
-4BT3.9-G1	sanq-power	1077	m
-4BT3.9-G1	sanq-power	1079	m
-4BT3.9-G1	sanq-power	1135	m
-4BT3.9-G1	superwatt-swt	1029	e
-4BT3.9-G1	voltgent	1093	m
-4BT3.9-G1	yongcai-elecmama	306	m
-4BT3.9-G1	yongcai-elecmama	306	m
-404D-22G	depco-power	2439	m
-404D-22G	fg-wilson	1013	m
-404D-22G	fg-wilson	1013	m
-404D-22G	genlitec	1114	m
-404D-22G	kaihua-genset	1080	m
-404D-22G	kaihua-genset	1252	m
-404D-22G	keypower	1032	m
-404D-22G	keypower	1192	m
-404D-22G	mpmc-powertech	1060	m
-404D-22G	pauway-tianjin	1194	hai-chu
-404D-22G	powerzoo	1478	m
-404D-22G	powerzoo	1570	m
-404D-22G	sanq-power	1007	e
-404D-22G	sanq-power	1047	m
-404D-22G	voltgent	1200	m
-404D-22G	westinpower	1133	m
-403D-11G	ade-power	2186	m
-403D-11G	depco-power	2441	m
-403D-11G	fg-wilson	1002	m
-403D-11G	fg-wilson	1002	m
-403D-11G	fg-wilson	1004	m
-403D-11G	fg-wilson	1004	m
-403D-11G	gb-power	1001	m
-403D-11G	genlitec	1007	m
-403D-11G	gfe-power	1043	m
-403D-11G	kaihua-genset	1048	m
-403D-11G	kaihua-genset	1077	m
-403D-11G	mpmc-powertech	1003	m
-403D-11G	pauway-tianjin	1191	m
-403D-11G	powerzoo	1002	m
-403D-11G	powerzoo	1190	m
-403D-11G	sanq-power	1002	e
-403D-11G	sanq-power	1044	m
-403D-11G	voltgent	1197	m
-403D-11G	voltgent	1538	m
-2806C-E18TAG1A	depco-power	2450	e
-2806C-E18TAG1A	fdk-energy	1100	hai-chu
-2806C-E18TAG1A	genlitec	1076	e
-2806C-E18TAG1A	genlitec	1173	e
-2806C-E18TAG1A	gfe-power	1060	e
-2806C-E18TAG1A	gfe-power	1061	e
-2806C-E18TAG1A	kaihua-genset	1065	e
-2806C-E18TAG1A	keypower	1533	e
-2806C-E18TAG1A	legapower	107	e
-2806C-E18TAG1A	mpmc-powertech	1272	e
-2806C-E18TAG1A	mpmc-powertech	1363	e
-2806C-E18TAG1A	pauway-tianjin	1231	e
-2806C-E18TAG1A	powerzoo	1400	e
-2806C-E18TAG1A	powerzoo	1458	e
-2806C-E18TAG1A	sanq-power	1028	e
-2806C-E18TAG1A	sanq-power	1066	e
-2806C-E18TAG1A	voltgent	1182	e
-2806C-E18TAG1A	westinpower	1092	e
-404D-22TG	gb-power	1004	m
-404D-22TG	genlitec	1055	m
-404D-22TG	genlitec	1157	m
-404D-22TG	kaihua-genset	1081	m
-404D-22TG	keypower	1033	e
-404D-22TG	keypower	1193	m
-404D-22TG	nenjo-generator	119	e
-404D-22TG	nenjo-generator	119	e
-404D-22TG	pauway-tianjin	1195	hai-chu
-404D-22TG	powerzoo	1509	m
-404D-22TG	powerzoo	1576	e
-404D-22TG	sanq-power	1048	hai-chu
-404D-22TG	sanq-power	1177	e
-6BT5.9-G1	aosif	1014	m
-6BT5.9-G1	depco-power	2539	m
-6BT5.9-G1	gfe-power	1077	e
-6BT5.9-G1	gfe-power	1082	m
-6BT5.9-G1	landtop-fuzhou	1072	m
-6BT5.9-G1	longkai-power	1061	m
-6BT5.9-G1	mpmc-powertech	1021	m
-6BT5.9-G1	pauway-tianjin	1057	e
-6BT5.9-G1	sanq-power	1086	m
-6BT5.9-G1	sanq-power	1142	m
-6BT5.9-G1	yongcai-elecmama	306	m
-6BT5.9-G1	yongcai-elecmama	306	m
-6BT5.9-G1	yongcai-elecmama	306	m
-4B3.9-G11	aosif	1001	m
-4B3.9-G11	genlitec	1029	e
-4B3.9-G11	genlitec	1030	e
-4B3.9-G11	gfe-power	1075	m
-4B3.9-G11	landtop-fuzhou	1064	m
-4B3.9-G11	longkai-power	1047	hai-chu
-4B3.9-G11	mpmc-powertech	1005	m
-4B3.9-G11	mpmc-powertech	1151	m
-4B3.9-G11	pauway-tianjin	1049	m
-4B3.9-G11	pauway-tianjin	1123	e
-4B3.9-G11	victory-generator	110	m
-4B3.9-G11	victory-generator	110	m
-WP10D238E200	acepow-fuan	104	m
-WP10D238E200	acepow-fuan	104	e
-WP10D238E200	depco-power	2085	e
-WP10D238E200	fdk-energy	1262	e
-WP10D238E200	jet-power	135	m
-WP10D238E200	keypower	1085	e
-WP10D238E200	landtop-fuzhou	104	e
-WP10D238E200	landtop-fuzhou	1056	e
-WP10D238E200	longkai-power	1134	e
-WP10D238E200	weichai-heavy-machinery	108	e
-WP10D238E200	weichai-power	113	e
-WP6D152E200	acepow-fuan	104	m
-WP6D152E200	acepow-fuan	104	e
-WP6D152E200	depco-power	2088	e
-WP6D152E200	fdk-energy	1260	e
-WP6D152E200	jet-power	135	m
-WP6D152E200	landtop-fuzhou	104	e
-WP6D152E200	landtop-fuzhou	1054	e
-WP6D152E200	longkai-power	1131	e
-WP6D152E200	powerzoo	1049	e
-WP6D152E200	weichai-heavy-machinery	109	e
-WP6D152E200	weichai-power	114	e
-WP6D132E200	acepow-fuan	104	m
-WP6D132E200	acepow-fuan	104	e
-WP6D132E200	depco-power	2089	e
-WP6D132E200	fdk-energy	1259	e
-WP6D132E200	jet-power	135	m
-WP6D132E200	jet-power	135	m
-WP6D132E200	landtop-fuzhou	104	e
-WP6D132E200	landtop-fuzhou	1053	e
-WP6D132E200	longkai-power	1130	e
-WP6D132E200	powerzoo	1084	e
-WP6D132E200	weichai-heavy-machinery	109	e
-WP6D132E200	weichai-power	114	e
-WP10D264E200	acepow-fuan	104	m
-WP10D264E200	acepow-fuan	104	e
-WP10D264E200	depco-power	2084	e
-WP10D264E200	fdk-energy	1263	e
-WP10D264E200	jet-power	135	m
-WP10D264E200	keypower	1086	e
-WP10D264E200	landtop-fuzhou	104	e
-WP10D264E200	landtop-fuzhou	1057	e
-WP10D264E200	longkai-power	1135	e
-WP10D264E200	weichai-heavy-machinery	108	e
-WP10D264E200	weichai-power	113	e
-WP10D200E200	acepow-fuan	104	m
-WP10D200E200	acepow-fuan	104	e
-WP10D200E200	depco-power	2086	e
-WP10D200E200	fdk-energy	1261	e
-WP10D200E200	jet-power	135	m
-WP10D200E200	keypower	1084	e
-WP10D200E200	landtop-fuzhou	104	e
-WP10D200E200	landtop-fuzhou	1055	e
-WP10D200E200	longkai-power	1133	e
-WP10D200E200	powerzoo	1385	e
-WP10D200E200	weichai-heavy-machinery	108	e
-WP10D200E200	weichai-power	113	e
-WP4.1D66E200	acepow-fuan	104	m
-WP4.1D66E200	acepow-fuan	104	e
-WP4.1D66E200	depco-power	2547	e
-WP4.1D66E200	fdk-energy	1256	e
-WP4.1D66E200	jet-power	135	m
-WP4.1D66E200	jet-power	135	m
-WP4.1D66E200	landtop-fuzhou	104	e
-WP4.1D66E200	landtop-fuzhou	1050	e
-WP4.1D66E200	longkai-power	1127	e
-WP4.1D66E200	powerzoo	1606	e
-WP4.1D66E200	uleengen	1003	m
-WP10D320E200	acepow-fuan	104	m
-WP10D320E200	acepow-fuan	104	e
-WP10D320E200	depco-power	2083	e
-WP10D320E200	fdk-energy	1264	e
-WP10D320E200	keypower	1087	e
-WP10D320E200	landtop-fuzhou	104	e
-WP10D320E200	landtop-fuzhou	1058	e
-WP10D320E200	longkai-power	1136	e
-WP10D320E200	weichai-heavy-machinery	108	e
-WP10D320E200	weichai-power	113	e
-WP2.3D33E200	acepow-fuan	104	m
-WP2.3D33E200	acepow-fuan	104	e
-WP2.3D33E200	depco-power	2550	e
-WP2.3D33E200	fdk-energy	1253	e
-WP2.3D33E200	jet-power	135	m
-WP2.3D33E200	jet-power	135	m
-WP2.3D33E200	keypower	1078	e
-WP2.3D33E200	landtop-fuzhou	104	e
-WP2.3D33E200	longkai-power	1124	m
-WP2.3D33E200	powerzoo	1364	e
-WP2.3D33E200	weichai-heavy-machinery	114	e
-WP2.3D33E200	weichai-heavy-machinery	114	e
-WP2.3D48E200	acepow-fuan	104	m
-WP2.3D48E200	acepow-fuan	104	e
-WP2.3D48E200	depco-power	2548	e
-WP2.3D48E200	fdk-energy	1255	e
-WP2.3D48E200	jet-power	135	m
-WP2.3D48E200	keypower	1079	e
-WP2.3D48E200	landtop-fuzhou	104	e
-WP2.3D48E200	landtop-fuzhou	1049	e
-WP2.3D48E200	longkai-power	1126	e
-WP2.3D48E200	powerzoo	1555	e
-WP2.3D48E200	weichai-heavy-machinery	114	e
-WP2.3D25E200	acepow-fuan	104	m
-WP2.3D25E200	acepow-fuan	104	e
-WP2.3D25E200	depco-power	2551	e
-WP2.3D25E200	fdk-energy	1252	e
-WP2.3D25E200	jet-power	135	m
-WP2.3D25E200	keypower	1076	e
-WP2.3D25E200	keypower	1077	e
-WP2.3D25E200	landtop-fuzhou	104	e
-WP2.3D25E200	landtop-fuzhou	1047	e
-WP2.3D25E200	longkai-power	1123	e
-WP2.3D25E200	powerzoo	1005	e
-WP2.3D25E200	powerzoo	1025	e
-WP2.3D25E200	weichai-heavy-machinery	114	e
-WP2.3D40E200	acepow-fuan	104	m
-WP2.3D40E200	acepow-fuan	104	e
-WP2.3D40E200	depco-power	2549	e
-WP2.3D40E200	fdk-energy	1254	e
-WP2.3D40E200	jet-power	135	m
-WP2.3D40E200	landtop-fuzhou	104	e
-WP2.3D40E200	landtop-fuzhou	1048	e
-WP2.3D40E200	longkai-power	1125	hai-chu
-WP2.3D40E200	powerzoo	1480	e
-BF4M2012	depco-power	2347	e
-BF4M2012	depco-power	2598	m
-BF4M2012	gb-power	1036	m
-BF4M2012	powerzoo	1423	e
-BF4M2012	powerzoo	1507	e
-BF4M2012	voltgent	1309	e
-BF4M2012	voltgent	1328	e
-WP13D490E310	depco-power	2078	e
-WP13D490E310	fdk-energy	1268	e
-WP13D490E310	genlitec	1248	e
-WP13D490E310	landtop-fuzhou	104	e
-WP13D490E310	longkai-power	1141	m
-WP13D490E310	powerzoo	1115	e
-WP13D490E310	weichai-heavy-machinery	107	e
-WP13D490E310	weichai-power	112	e
-WP12D317E200	acepow-fuan	104	m
-WP12D317E200	acepow-fuan	104	e
-WP12D317E200	depco-power	2082	e
-WP12D317E200	jet-power	135	m
-WP12D317E200	longkai-power	1137	e
-BF4M2012C-G1	depco-power	2346	e
-BF4M2012C-G1	depco-power	2597	m
-BF4M2012C-G1	keypower	1310	e
-BF4M2012C-G1	powerzoo	1453	e
-BF4M2012C-G1	powerzoo	1513	e
-BF4M2012C-G1	voltgent	1310	e
-BF4M2012C-G1	voltgent	1329	e
-4DW81-23D	depco-power	2589	m
-4DW81-23D	voltgent	1517	m
-4DW81-23D	voltgent	1518	e
-4DW91-29D	depco-power	2588	m
-4DW91-29D	keypower	1151	m
-4DW91-29D	voltgent	1519	m
-4DW91-29D	voltgent	1520	e
-BF4M2012C-G2	depco-power	2345	e
-BF4M2012C-G2	genlitec	453	hai-chu
-BF4M2012C-G2	powerzoo	1462	e
-BF4M2012C-G2	powerzoo	1518	e
-BF4M2012C-G2	voltgent	1311	e
-BF4M2012C-G2	voltgent	1330	e
-BF6M1013EC-G1	depco-power	2341	e
-BF6M1013EC-G1	depco-power	2373	m
-BF6M1013EC-G1	powerzoo	1094	e
-BF6M1013EC-G1	voltgent	1315	e
-BF6M1013EC-G1	voltgent	1334	e
-BF4M1013EC-G1	depco-power	2344	e
-BF4M1013EC-G1	depco-power	2375	m
-BF4M1013EC-G1	powerzoo	1468	e
-BF4M1013EC-G1	powerzoo	1524	e
-BF4M1013EC-G1	voltgent	1312	e
-BF4M1013EC-G1	voltgent	1331	e
-WP4D100E200	acepow-fuan	104	m
-WP4D100E200	acepow-fuan	104	e
-1104D-44TG2	mpmc-powertech	1117	e
-1104D-44TG2	nenjo-generator	119	e
-1104D-44TG2	pauway-tianjin	1198	hai-chu
-4DX21-53D	depco-power	2313	m
-4DX21-53D	depco-power	2585	e
-4DX21-53D	keypower	1300	m
-4DX21-53D	keypower	1301	m
-4DX21-53D	maverick-generators	1002	e
-4DX21-53D	powerzoo	1410	m
-4DX21-53D	powerzoo	1419	m
-4DX21-53D	voltgent	1524	e
-4DX21-53D	voltgent	1531	m
-4DX21-53D	voltgent	1532	m
-LR4M3L-D	acepow-fuan	130	e
-LR4M3L-D	acepow-fuan	130	e
-LR4M3L-D	acepow-fuan	132	e
-LR4M3L-D	acepow-fuan	132	e
-LR4M3L-D	depco-power	2048	e
-LR4M3L-D	depco-power	2068	m
-LR4M3L-D	mecca-power	1001	e
-4DW91-38D	depco-power	2315	m
-4DW91-38D	keypower	1297	m
-4DW91-38D	keypower	1298	m
-4DW91-38D	powerzoo	1439	m
-4DW91-38D	powerzoo	1449	m
-4DW91-38D	voltgent	1529	m
-4DW91-38D	voltgent	1530	e
-4DW81-28D	depco-power	2317	m
-4DW81-28D	keypower	1296	m
-4DW81-28D	powerzoo	1352	m
-4DW81-28D	voltgent	1527	m
-4DW81-28D	voltgent	1528	e
-4Z3.0-G12	genlitec	1044	m
-4Z3.0-G12	genlitec	1259	e
-4Z3.0-G12	landtop-fuzhou	121	m
-4Z3.0-G12	nenjo-generator	154	m
-4Z3.0-G12	powerzoo	1630	m
-4Z3.0-G12	voltgent	1476	m
-X3.3-G1	ade-power	2030	m
-X3.3-G1	ade-power	2202	e
-4BTAA3.3-G14	ade-power	2054	m
-4BTAA3.3-G14	ade-power	2055	e
-4BTAA3.3-G14	younes-bros	1028	m
-A498BD	depco-power	2167	hai-chu
-C490BD	depco-power	2170	hai-chu
-NC485BD	depco-power	2172	hai-chu
-4D35ZD	depco-power	2165	hai-chu
-BF6L913CD	huachai-deutz	122	m
-BF6L913CD	victory-generator	125	e
-BF6L913CD	victory-generator	125	e
-BF6L913CD	victory-generator	125	e
-BF6L913CD	victory-generator	125	e
-A495BD	depco-power	2169	hai-chu
-A4K41ZD	depco-power	2164	hai-chu
-A498BZD	depco-power	2572	hai-chu
+# Phần 4: C3 theo mã (35 mã còn 'cả hai' ở 959747bd): số dòng theo chính dòng (điện tử / cơ khí), vẫn cả hai, NCC được áp
+ma	row_e	row_m	van_both	ncc_ap
+1104C-44TAG2	23	1	198	ade-power:1 agg-power:1 depco-power:1 fdk-energy:1 fg-wilson:2 gfe-power:1 kaihua-genset:2 keypower:2 legapower:2 mpmc-powertech:2 pauway-tianjin:1 powerpack:1 powerzoo:2 sanq-power:2 uleengen:1 westinpower:1 younes-bros:1
+1106A-70TAG2	6	9	187	ade-power:1 agg-power:1 fdk-energy:1 fg-wilson:1 hosem-power:1 legapower:2 mpmc-powertech:2 pauway-tianjin:1 powerpack:1 voltgent:2 westinpower:1 younes-bros:1
+4BT3.9-G2	33	0	188	agestar:1 aosif:1 depco-power:1 fdk-energy:1 genlitec:2 kaihua-genset:2 keypower:1 landtop-fuzhou:1 legapower:5 mpmc-powertech:2 pauway-tianjin:2 powerzoo:2 sanq-power:5 victory-generator:2 voltgent:2 wintpower:1 yongcai-elecmama:2
+1106A-70TAG3	2	13	182	ade-power:1 agg-power:1 depco-power:1 fg-wilson:1 genlitec:3 mpmc-powertech:2 pauway-tianjin:1 powerpack:1 voltgent:2 westinpower:2
+1106A-70TG1	7	15	170	ade-power:1 agg-power:1 depco-power:1 fg-wilson:1 gb-power:1 genlitec:3 gfe-power:1 legapower:4 mpmc-powertech:2 pauway-tianjin:1 powerpack:1 sanq-power:2 voltgent:2 younes-bros:1
+4BT3.9-G1	1	16	137	agestar:1 aosif:1 depco-power:1 gfe-power:1 keypower:1 landtop-fuzhou:1 mpmc-powertech:1 pauway-tianjin:1 powerzoo:1 sanq-power:4 superwatt-swt:1 voltgent:1 yongcai-elecmama:2
+2806C-E18TAG1A	17	0	96	depco-power:1 genlitec:2 gfe-power:2 kaihua-genset:1 keypower:1 legapower:1 mpmc-powertech:2 pauway-tianjin:1 powerzoo:2 sanq-power:2 voltgent:1 westinpower:1
+6BT5.9-G1	1	10	90	aosif:1 depco-power:1 landtop-fuzhou:1 longkai-power:1 mpmc-powertech:1 pauway-tianjin:1 sanq-power:2 yongcai-elecmama:3
+4B3.9-G11	2	7	95	aosif:1 genlitec:2 gfe-power:1 landtop-fuzhou:1 mpmc-powertech:2 victory-generator:2
+WP2.3D33E200	8	4	56	acepow-fuan:2 depco-power:1 fdk-energy:1 jet-power:2 keypower:1 landtop-fuzhou:1 longkai-power:1 powerzoo:1 weichai-heavy-machinery:2
+WP2.3D48E200	9	2	58	acepow-fuan:2 depco-power:1 fdk-energy:1 jet-power:1 keypower:1 landtop-fuzhou:2 longkai-power:1 powerzoo:1 weichai-heavy-machinery:1
+WP2.3D25E200	11	2	61	acepow-fuan:2 depco-power:1 fdk-energy:1 jet-power:1 keypower:2 landtop-fuzhou:2 longkai-power:1 powerzoo:2 weichai-heavy-machinery:1
+WP2.3D40E200	6	2	50	acepow-fuan:2 depco-power:1 fdk-energy:1 jet-power:1 landtop-fuzhou:2 powerzoo:1
+BF4M2012	4	1	75	gb-power:1 powerzoo:2 voltgent:2
+WP12D317E200	3	2	25	acepow-fuan:2 depco-power:1 jet-power:1 longkai-power:1
+BF4M2012C-G1	5	0	47	keypower:1 powerzoo:2 voltgent:2
+4DW81-23D	0	1	32	depco-power:1
+4DW91-29D	0	2	29	depco-power:1 keypower:1
+BF4M2012C-G2	5	0	40	depco-power:1 powerzoo:2 voltgent:2
+BF6M1013EC-G1	3	0	39	powerzoo:1 voltgent:2
+BF4M1013EC-G1	4	0	40	powerzoo:2 voltgent:2
+WP4D100E200	1	1	31	acepow-fuan:2
+1104D-44TG2	2	0	20	mpmc-powertech:1 nenjo-generator:1
+4DX21-53D	1	4	29	keypower:2 maverick-generators:1 powerzoo:2
+LR4M3L-D	5	0	30	acepow-fuan:4 mecca-power:1
+4DW91-38D	0	5	23	depco-power:1 keypower:2 powerzoo:2
+4DW81-28D	0	3	19	depco-power:1 keypower:1 powerzoo:1
+X3.3-G1	0	0	15	
+A498BD	0	0	8	
+C490BD	0	0	6	
+NC485BD	0	0	6	
+4D35ZD	0	0	5	
+A495BD	0	0	3	
+A4K41ZD	0	0	3	
+A498BZD	0	0	2	
+
+# Phần 5: C3 mọi dòng chào được áp
+ma	ncc	n	trang_thai_dong	loai	dong
+1104C-44TAG2	ade-power	2057	row	e	
+1104C-44TAG2	agg-power	1015	row	e	P110D5 Industrial Range Powered By PERKINS
+1104C-44TAG2	depco-power	2431	row	e	
+1104C-44TAG2	fdk-energy	1086	row	e	| Genset Model | FDK-P110/H1
+1104C-44TAG2	fg-wilson	1030	row	e	P90-3S
+1104C-44TAG2	fg-wilson	1032	row	e	P110-3
+1104C-44TAG2	gfe-power	1067	row	m	GFE110PSC
+1104C-44TAG2	kaihua-genset	1055	row	e	| MODEL: HC-110GF | 400V | 1500rpm | 50Hz
+1104C-44TAG2	kaihua-genset	1085	row	e	| MODEL: HC-110GF-60 | 440V | 1800rpm | 60Hz
+1104C-44TAG2	keypower	1036	row	e	| GENERATOR MODEL | KP-P100P
+1104C-44TAG2	keypower	1198	row	e	| GENERATOR MODEL | KPX-P112P
+1104C-44TAG2	legapower	107	row	e	| LG110P | 110 | 100 | 22.6 | 1104C-44TAG2 | 4L | Electronic | 4.41 | LG110P 1104C-44TAG2.pdf
+1104C-44TAG2	legapower	107	row	e	| LG125P | 125 | 115 | 26.9 | 1104C-44TAG2 | 4L | Electronic | 4.4 | LG125P 1104C-44TAG2.pdf
+1104C-44TAG2	mpmc-powertech	1067	row	e	Model: MPL100(S)-1
+1104C-44TAG2	mpmc-powertech	1314	row	e	Model: MPL100(S)-2
+1104C-44TAG2	pauway-tianjin	1202	row	e	| 型号：PWP110 | 400V丨50Hz丨1500RPM
+1104C-44TAG2	powerpack	178	row	e	
+1104C-44TAG2	powerzoo	1045	row	e	| GENERATOR MODEL | P100P5
+1104C-44TAG2	powerzoo	1146	row	e	| GENERATOR MODEL | P112P6
+1104C-44TAG2	sanq-power	1014	row	e	Model ：SQP110（S）
+1104C-44TAG2	sanq-power	1055	row	e	Model ：SQP127-6（S）
+1104C-44TAG2	uleengen	1002	row	e	| GENERATOR | UP100GFS
+1104C-44TAG2	westinpower	1147	row	e	| Model | TP110T
+1104C-44TAG2	younes-bros	1032	row	e	| FULLY INTEGRATED GENERATOR SETS | YBP100 – 1104C-44TAG2
+1106A-70TAG2	ade-power	2193	row	m	
+1106A-70TAG2	agg-power	1019	row	m	P165D5 Industrial Range Powered By PERKINS
+1106A-70TAG2	fdk-energy	1088	row	e	| Genset Model | FDK-P165/H1
+1106A-70TAG2	fg-wilson	1035	row	m	P165-5_50Hz
+1106A-70TAG2	hosem-power	1007	row	e	| A-P165 | 400/230V | 50Hz | 1/8
+1106A-70TAG2	legapower	107	row	e	| LG165P | 165 | 150 | 33.4 | 1106A-70TAG2 | 6L | Electronic | 7.01 | LG165P 1106A-70TAG2.pdf
+1106A-70TAG2	legapower	107	row	e	| LG185P | 185 | 168 | 45.8 | 1106A-70TAG2 | 6L | Electronic | 7.01 |
+1106A-70TAG2	mpmc-powertech	1127	row	m	Model: MPL150(S)-1
+1106A-70TAG2	mpmc-powertech	1326	row	m	Model: MPL150(S)-2
+1106A-70TAG2	pauway-tianjin	1207	row	m	| 型号：PWP165 | 400V丨50Hz丨1500RPM
+1106A-70TAG2	powerpack	185	row	e	
+1106A-70TAG2	voltgent	1173	row	m	| www.voltgent.com | VP165-5 | · 01
+1106A-70TAG2	voltgent	1208	row	m	| www.voltgent.com | VP180-6 | · 01
+1106A-70TAG2	westinpower	1114	row	m	| Model | TP165T
+1106A-70TAG2	younes-bros	1034	row	e	| FULLY INTEGRATED GENERATOR SETS | YBP150 – 1106A-70TAG2
+4BT3.9-G2	agestar	104	row	e	| GC-44(S) | 44 | 35 | 40 | 32 | 4BT3.9-G2 | 9.5 | Electrical | 3.9 | ASG184H | 2250*1000*1250 | 1330
+4BT3.9-G2	aosif	1008	row	e	
+4BT3.9-G2	depco-power	2482	row	e	
+4BT3.9-G2	fdk-energy	1002	row	e	| Genset Model | FDK-CD40/H1
+4BT3.9-G2	genlitec	1032	row	e	| Model | GPC50S6 | GPC50D6
+4BT3.9-G2	genlitec	1170	row	e	| Model | GPC40S5 | GPC40D5
+4BT3.9-G2	kaihua-genset	1197	row	e	| MODEL: H C -32GF | 400V | 1500rpm | 5 | 0Hz
+4BT3.9-G2	kaihua-genset	1221	row	e	| MODEL: HC-40GF2 | 440V | 1800rpm | 60Hz
+4BT3.9-G2	keypower	1391	row	e	| GENERATOR MODEL | KP-C40P
+4BT3.9-G2	landtop-fuzhou	1069	row	e	| LANDTOP-CUMMINS series | Model | LTP44C
+4BT3.9-G2	legapower	101	row	e	| LG44C | 44 | 40 | 9.3 | 4BT3.9G2 | 4L | Electronic | 3.9 |
+4BT3.9-G2	legapower	101	row	e	| LG45C | 45 | 41 | 10.7 | 4BT3.9-G2 | 4L | Electronic | 3.9 |
+4BT3.9-G2	legapower	101	row	e	| LG55C | 55 | 50 | 10.7 | 4BT3.9G2 | 4L | Electronic | 3.9 |
+4BT3.9-G2	legapower	105	row	e	| LG44C | 44 | 40 | 9.3 | 4BT3.9G2 | 4L | Electronic | 3.9 | LG44C 4BT3.9-G2 PI144J.pdf
+4BT3.9-G2	legapower	105	row	e	| LG55C | 55 | 50 | 10.7 | 4BT3.9G2 | 4L | Electronic | 3.9 | LG35C 4B3.9-G12 PI144F.pdf
+4BT3.9-G2	mpmc-powertech	1069	row	e	Model: MCL40(S)-1
+4BT3.9-G2	mpmc-powertech	1204	row	e	Model: MCL40(S)-2
+4BT3.9-G2	pauway-tianjin	1054	row	e	| 型号：PWC40D | 400V丨50Hz丨1500RPM
+4BT3.9-G2	pauway-tianjin	1126	row	e	| 型号：PWC50-60 | 440V丨60Hz丨1800RPM
+4BT3.9-G2	powerzoo	1019	row	e	| GENERATOR MODEL | C40P5
+4BT3.9-G2	powerzoo	1722	row	e	| GENERATOR MODEL | C45P6
+4BT3.9-G2	sanq-power	1076	row	e	Model ：SQC33（S）
+4BT3.9-G2	sanq-power	1078	row	e	Model ：SQC40（S）
+4BT3.9-G2	sanq-power	1080	row	e	Model ：SQC45（S）
+4BT3.9-G2	sanq-power	1136	row	e	Model ：SQC40-6（S）
+4BT3.9-G2	sanq-power	1137	row	e	Model ：SQC45-6（S）
+4BT3.9-G2	victory-generator	110	row	e	| V36C | 60 | 32.8 | 41 | 36 | 45 | 4BT3.9-G2 | 9 | 3.9 | 4L | electronic | 1725*950*1500 | 930 | 2250*1080*1255 | 1150
+4BT3.9-G2	victory-generator	110	row	e	| V44C | 60 | 40 | 50 | 44 | 55 | 4BT3.9-G2 | 11 | 3.9 | 4L | electronic | 1725*950*1500 | 930 | 2250*1080*1255 | 1150
+4BT3.9-G2	voltgent	1094	row	e	| www.voltgent.com | VC44-5A | · 01
+4BT3.9-G2	voltgent	1127	row	e	| www.voltgent.com | VC55-6 | · 01
+4BT3.9-G2	wintpower	1016	row	e	| WT-C44 | 40 | 44 | 32 | 36 | 4BT3.9-G2 | LSA42.3 S5
+4BT3.9-G2	yongcai-elecmama	306	row	e	| YCM24DC | 33 | 26.4 | 30 | 24 | DCEC | 4BT3.9-G2 | 36-40 | 9.3 L/h | Electronic | PI144G | 24kw
+4BT3.9-G2	yongcai-elecmama	306	row	e	| YCM30DC | 41 | 33 | 38 | 30 | DCEC | 4BT3.9-G2 | 36-40 | 9.3 L/h | Electronic | PI144J | 32kw
+1106A-70TAG3	ade-power	2034	row	m	
+1106A-70TAG3	agg-power	1022	row	m	P200D5 Industrial Range Powered By PERKINS
+1106A-70TAG3	depco-power	2428	row	m	
+1106A-70TAG3	fg-wilson	1037	row	m	P200-3_50Hz
+1106A-70TAG3	genlitec	1021	row	m	
+1106A-70TAG3	genlitec	1065	row	m	| Model | GPP200S6 | GPP200D6
+1106A-70TAG3	genlitec	1068	row	m	| Model | GPP180S5 | GPP180D5
+1106A-70TAG3	mpmc-powertech	1149	row	m	Model: MPL180(S)-1
+1106A-70TAG3	mpmc-powertech	1332	row	m	Model: MPL175(S)-2
+1106A-70TAG3	pauway-tianjin	1209	row	e	| 型号：PWP198 | 400V丨50Hz丨1500RPM
+1106A-70TAG3	powerpack	188	row	e	
+1106A-70TAG3	voltgent	1174	row	m	| www.voltgent.com | VP200-5 | · 01
+1106A-70TAG3	voltgent	1209	row	m	| www.voltgent.com | VP220-6 | · 01
+1106A-70TAG3	westinpower	1118	row	m	
+1106A-70TAG3	westinpower	1125	row	m	| Model | TP220TS
+1106A-70TG1	ade-power	2008	row	m	
+1106A-70TG1	agg-power	1016	row	m	P150D5 Industrial Range Powered By PERKINS
+1106A-70TG1	depco-power	2430	row	m	
+1106A-70TG1	fg-wilson	1034	row	m	P150-5_50Hz
+1106A-70TG1	gb-power	1014	row	e	
+1106A-70TG1	genlitec	1019	row	m	
+1106A-70TG1	genlitec	1031	row	m	| Model | GPP150S6 | GPP150D6
+1106A-70TG1	genlitec	1088	row	m	| Model | GPP135S5 | GPP135D5
+1106A-70TG1	gfe-power	1069	row	m	GFE150PLC
+1106A-70TG1	legapower	107	row	e	| LG138P | 138 | 125 | 30.3 | 1106A-70TG1 | 6L | Electronic | 7.01 | LG138P 1106A-70TG1.pdf
+1106A-70TG1	legapower	107	row	e	| LG150P | 150 | 135 | 30.3 | 1106A-70TG1 | 6L | Electronic | 7.01 | LG150P 1106A-70TG1.pdf
+1106A-70TG1	legapower	107	row	e	| LG150P | 150 | 138 | 35.2 | 1106A-70TG1 | 6L | Electronic | 7.01 | LG150P 1106A-70TG1.pdf
+1106A-70TG1	legapower	107	row	e	| LG165P | 165 | 150 | 35.2 | 1106A-70TG1 | 6L | Electronic | 7.01 | LG165P 1106A-70TG1.pdf
+1106A-70TG1	mpmc-powertech	1086	row	m	Model: MPL135(S)-1
+1106A-70TG1	mpmc-powertech	1320	row	m	Model: MPL135(S)-2
+1106A-70TG1	pauway-tianjin	1205	row	m	| 型号：PWP149 | 400V丨50Hz丨1500RPM
+1106A-70TG1	powerpack	183	row	e	
+1106A-70TG1	sanq-power	1015	row	m	Model ：SQP150（S）
+1106A-70TG1	sanq-power	1056	row	m	Model ：SQP165-6（S）
+1106A-70TG1	voltgent	1172	row	m	| www.voltgent.com | VP150-5 | · 01
+1106A-70TG1	voltgent	1207	row	m	| www.voltgent.com | VP167-6 | · 01
+1106A-70TG1	younes-bros	1033	row	e	| FULLY INTEGRATED GENERATOR SETS | YBP135 – 1106A-70TG1
+4BT3.9-G1	agestar	104	row	m	| GC-44(S) | 44 | 35 | 40 | 32 | 4BT3.9-G1 | 9.5 | Mechanical | 3.9 | ASG184H | 2250*1000*1250 | 1330
+4BT3.9-G1	aosif	1007	row	m	
+4BT3.9-G1	depco-power	2647	row	m	
+4BT3.9-G1	gfe-power	1076	row	m	GFE35CSC-1
+4BT3.9-G1	keypower	1390	row	m	| GENERATOR MODEL | KP-C40P
+4BT3.9-G1	landtop-fuzhou	1068	row	m	| LANDTOP-CUMMINS series | Model | LTP44C
+4BT3.9-G1	mpmc-powertech	1068	row	m	Model: MCL40(S)-1
+4BT3.9-G1	pauway-tianjin	1053	row	m	| 型号：PWC40 | 400V丨50Hz丨1500RPM
+4BT3.9-G1	powerzoo	1001	row	m	| GENERATOR MODEL | C40P5
+4BT3.9-G1	sanq-power	1075	row	m	Model ：SQC33（S）
+4BT3.9-G1	sanq-power	1077	row	m	Model ：SQC40（S）
+4BT3.9-G1	sanq-power	1079	row	m	Model ：SQC45（S）
+4BT3.9-G1	sanq-power	1135	row	m	Model ：SQC40-6（S）
+4BT3.9-G1	superwatt-swt	1029	row	e	| of | genset | Model：SCM43
+4BT3.9-G1	voltgent	1093	row	m	| www.voltgent.com | VC44-5 | · 01
+4BT3.9-G1	yongcai-elecmama	306	row	m	| YCM24DC | 33 | 26.4 | 30 | 24 | DCEC | 4BT3.9-G1 | 36-40 | 10 L/h | Mechanical | PI144G | 24kw
+4BT3.9-G1	yongcai-elecmama	306	row	m	| YCM30DC | 41 | 33 | 38 | 30 | DCEC | 4BT3.9-G1 | 36-40 | 10 L/h | Mechanical | PI144J | 32kw
+2806C-E18TAG1A	depco-power	2450	row	e	
+2806C-E18TAG1A	genlitec	1076	row	e	| Model | GPP625S6 | GPP625D6
+2806C-E18TAG1A	genlitec	1173	row	e	| Model | GPP600S5 | GPP600D5
+2806C-E18TAG1A	gfe-power	1060	row	e	GFE660PLC
+2806C-E18TAG1A	gfe-power	1061	row	e	GFE660PSC
+2806C-E18TAG1A	kaihua-genset	1065	row	e	| MODEL: HC-660GF | 400V | 1500rpm | 50Hz
+2806C-E18TAG1A	keypower	1533	row	e	| GENERATOR MODEL | KPX-P625P
+2806C-E18TAG1A	legapower	107	row	e	| LG660P | 660 | 600 | 129 | 2806C-E18TAG1A | 6L | ECU | 18.1 | LG660P 2806C-E18TAG1A.pdf
+2806C-E18TAG1A	mpmc-powertech	1272	row	e	Model: MPL600(S)-1
+2806C-E18TAG1A	mpmc-powertech	1363	row	e	Model: MPL550(S)-2
+2806C-E18TAG1A	pauway-tianjin	1231	row	e	| 型号：PWP650 | 400V丨50Hz丨1500RPM
+2806C-E18TAG1A	powerzoo	1400	row	e	| GENERATOR MODEL | P625P6
+2806C-E18TAG1A	powerzoo	1458	row	e	| GENERATOR MODEL | P590P5
+2806C-E18TAG1A	sanq-power	1028	row	e	Model ：SQP660（S）
+2806C-E18TAG1A	sanq-power	1066	row	e	Model ：SQP688-6（S）
+2806C-E18TAG1A	voltgent	1182	row	e	| www.voltgent.com | VP660-5 | · 01
+2806C-E18TAG1A	westinpower	1092	row	e	| Model | TP660T
+6BT5.9-G1	aosif	1014	row	m	
+6BT5.9-G1	depco-power	2539	row	m	
+6BT5.9-G1	landtop-fuzhou	1072	row	m	| LANDTOP-CUMMINS series | Model | LTP103C
+6BT5.9-G1	longkai-power	1061	row	m	| Model | LG80C
+6BT5.9-G1	mpmc-powertech	1021	row	m	Model: MCL100(S)-1
+6BT5.9-G1	pauway-tianjin	1057	row	e	| 型号：PWC103 | 400V丨50Hz丨1500RPM
+6BT5.9-G1	sanq-power	1086	row	m	Model ：SQC110（S）
+6BT5.9-G1	sanq-power	1142	row	m	Model ：SQC125-6（S）
+6BT5.9-G1	yongcai-elecmama	306	row	m	| YCM50DC | 69 | 55 | 63 | 50 | DCEC | 6BT5.9-G1 | 86-92 | 21.7 L/h | Mechanical | UCI224F | 58kw
+6BT5.9-G1	yongcai-elecmama	306	row	m	| YCM68DC | 94 | 74.8 | 85 | 68 | DCEC | 6BT5.9-G1 | 86-92 | 21.7 L/h | Mechanical | UCI224G | 68kw
+6BT5.9-G1	yongcai-elecmama	306	row	m	| YCM80DC | 110 | 88 | 100 | 80 | DCEC | 6BT5.9-G1 | 86-92 | 21.7 L/h | Mechanical | UCI274C | 80kw
+4B3.9-G11	aosif	1001	row	m	
+4B3.9-G11	genlitec	1029	row	e	| Model | GPC25S6 | GPC25D6
+4B3.9-G11	genlitec	1030	row	e	| Model | GPC20S5 | GPC20D5
+4B3.9-G11	gfe-power	1075	row	m	GFE22CSC
+4B3.9-G11	landtop-fuzhou	1064	row	m	| LANDTOP-CUMMINS series | Model | LTP23C
+4B3.9-G11	mpmc-powertech	1005	row	m	Model: MCL20(S)-1
+4B3.9-G11	mpmc-powertech	1151	row	m	Model: MCL22(S)-2
+4B3.9-G11	victory-generator	110	row	m	| V18C | 50 | 16 | 20 | 18 | 22 | 4B3.9-G11 | 5.7 | 3.9 | 4L | mechanical | 1750*970*1500 | 930 | 2250*1080*1255 | 1150
+4B3.9-G11	victory-generator	110	row	m	| V20C | 60 | 18 | 22.5 | 20 | 25 | 4B3.9-G11 | 5 | 3.9 | 4L | mechanical | 1725*950*1500 | 930 | 2250*1080*1255 | 1150
+WP2.3D33E200	acepow-fuan	104	row	m	| APW-24 | 24 | 27 | BC184G | WP2.3D33E200 | 30 | 38 | 4#7.5-104 | T2 | Mechanically
+WP2.3D33E200	acepow-fuan	104	row	e	| APW-24 | 24 | 27 | BC184G | WP2.3D33E200 | 30 | 38 | 4#7.5-104 | T2 | Electronic
+WP2.3D33E200	depco-power	2550	row	e	
+WP2.3D33E200	fdk-energy	1253	row	e	| Genset Model | FDK-W33/H1
+WP2.3D33E200	jet-power	135	row	m	| WP-28 | 27.5 | 22 | 25 | 20 | WP2.3D33E200 | 4L | Mechanical | 102×118 | 2.5 | 5 | JET184FS
+WP2.3D33E200	jet-power	135	row	m	| WP-33 | 33 | 26.4 | 30 | 24 | WP2.3D33E200 | 4L | Mechanical | 102×118 | 2.5 | 6 | JET184G
+WP2.3D33E200	keypower	1078	row	e	| GENERATOR MODEL | KP-W30P
+WP2.3D33E200	landtop-fuzhou	104	row	e	| LTP36W | 36 | 29 | 33 | 26 | Electronic | T2 | WP2.3D33E200 | LTP184-26
+WP2.3D33E200	longkai-power	1124	row	m	| Model | LG24WP
+WP2.3D33E200	powerzoo	1364	row	e	| GENERATOR MODEL | W30P5
+WP2.3D33E200	weichai-heavy-machinery	114	row	e	| WPG28*1 | 1500 | 28/22 | 25/20 | WP2.3D33E200 | 4 | 89×92 | Electronic Governor | Non-Road Emission Exempt
+WP2.3D33E200	weichai-heavy-machinery	114	row	e	| WPG33*1 | 1500 | 33/26 | 30/24 | WP2.3D33E200 | 4 | 89×92 | Electronic Governor | Non-Road Emission Exempt
+WP2.3D48E200	acepow-fuan	104	row	m	| APW-36 | 36 | 40 | UC224D | WP2.3D48E200 | 44 | 55 | 4#7.5-104 | T2 | Mechanically
+WP2.3D48E200	acepow-fuan	104	row	e	| APW-36 | 36 | 40 | UC224D | WP2.3D48E200 | 44 | 55 | 4#7.5-104 | T2 | Electronic
+WP2.3D48E200	depco-power	2548	row	e	
+WP2.3D48E200	fdk-energy	1255	row	e	| Genset Model | FDK-W50/H1
+WP2.3D48E200	jet-power	135	row	m	| WP-50 | 50 | 40 | 45 | 36 | WP2.3D48E200 | 4L | Mechanical | 105×125 | 2.5 | 8.5 | JET224C
+WP2.3D48E200	keypower	1079	row	e	| GENERATOR MODEL | KP-W50P
+WP2.3D48E200	landtop-fuzhou	104	row	e	| LTP50W | 50 | 40 | 45 | 36 | Electronic | T2 | WP2.3D48E200 | LTP224-36
+WP2.3D48E200	landtop-fuzhou	1049	row	e	| LANDTOP-WEICHAI series | Model | LTP50W
+WP2.3D48E200	longkai-power	1126	row	e	| Model | LG40WP
+WP2.3D48E200	powerzoo	1555	row	e	| GENERATOR MODEL | W50P5
+WP2.3D48E200	weichai-heavy-machinery	114	row	e	| WPG41*1 | 1500 | 41/33 | 38/30 | WP2.3D48E200 | 4 | 89×92 | Electronic Governor | Non-Road Emission Exempt
+WP2.3D25E200	acepow-fuan	104	row	m	| APW-18 | 18 | 20 | BC184E | WP2.3D25E200 | 23 | 29 | 4#7.5-104 | T2 | Mechanically
+WP2.3D25E200	acepow-fuan	104	row	e	| APW-18 | 18 | 20 | BC184E | WP2.3D25E200 | 23 | 29 | 4#7.5-104 | T2 | Electronic
+WP2.3D25E200	depco-power	2551	row	e	
+WP2.3D25E200	fdk-energy	1252	row	e	| Genset Model | FDK-W25/H1
+WP2.3D25E200	jet-power	135	row	m	| WP-22 | 22 | 17.6 | 20 | 16 | WP2.3D25E200 | 4L | Mechanical | 90×100 | 2.5 | 4 | JET184D
+WP2.3D25E200	keypower	1076	row	e	| GENERATOR MODEL | KP-W20P
+WP2.3D25E200	keypower	1077	row	e	| GENERATOR MODEL | KP-W23P
+WP2.3D25E200	landtop-fuzhou	104	row	e	| LTP25W | 25 | 20 | 23 | 18 | Electronic | T2 | WP2.3D25E200 | LTP184-18
+WP2.3D25E200	landtop-fuzhou	1047	row	e	| LANDTOP-WEICHAI series | Model | LTP25W
+WP2.3D25E200	longkai-power	1123	row	e	| Model | LG18WP
+WP2.3D25E200	powerzoo	1005	row	e	| GENERATOR MODEL | W20P5
+WP2.3D25E200	powerzoo	1025	row	e	| GENERATOR MODEL | W23P5
+WP2.3D25E200	weichai-heavy-machinery	114	row	e	| WPG22*1 | 1500 | 22/18 | 20/16 | WP2.3D25E200 | 4 | 89×92 | Electronic Governor | Non-Road Emission Exempt
+WP2.3D40E200	acepow-fuan	104	row	m	| APW-30 | 30 | 33 | BC184H | WP2.3D40E200 | 36 | 45 | 4#7.5-104 | T2 | Mechanically
+WP2.3D40E200	acepow-fuan	104	row	e	| APW-30 | 30 | 33 | BC184H | WP2.3D40E200 | 36 | 45 | 4#7.5-104 | T2 | Electronic
+WP2.3D40E200	depco-power	2549	row	e	
+WP2.3D40E200	fdk-energy	1254	row	e	| Genset Model | FDK-W41/H1
+WP2.3D40E200	jet-power	135	row	m	| WP-41 | 41 | 33 | 37.5 | 30 | WP2.3D40E200 | 4L | Mechanical | 105×125 | 2.5 | 7.5 | JET184H
+WP2.3D40E200	landtop-fuzhou	104	row	e	| LTP41W | 41 | 33 | 38 | 30 | Electronic | T2 | WP2.3D40E200 | LTP184-30
+WP2.3D40E200	landtop-fuzhou	1048	row	e	| LANDTOP-WEICHAI series | Model | LTP41W
+WP2.3D40E200	powerzoo	1480	row	e	| GENERATOR MODEL | W38P5
+BF4M2012	gb-power	1036	row	m	
+BF4M2012	powerzoo	1423	row	e	| GENERATOR MODEL | D60P5
+BF4M2012	powerzoo	1507	row	e	| GENERATOR MODEL | D65P6
+BF4M2012	voltgent	1309	row	e	| www.voltgent.com | VDE66-5 | · 01
+BF4M2012	voltgent	1328	row	e	| www.voltgent.com | VDE75-6 | · 01
+WP12D317E200	acepow-fuan	104	row	m	| APW-250 | 250 | 275 | HC434DS | WP12D317E200 | 288 | 360 | 1#11.5/14-136 | T2 | Mechanically
+WP12D317E200	acepow-fuan	104	row	e	| APW-250 | 250 | 275 | HC434DS | WP12D317E200 | 288 | 360 | 1#11.5/14-136 | T2 | Electronic
+WP12D317E200	depco-power	2082	row	e	
+WP12D317E200	jet-power	135	row	m	| WP-344 | 344 | 275 | 313 | 250 | WP12D317E200 | 6L | Mechanical | 126×155 | 11.596 | 68.7 | JET444E
+WP12D317E200	longkai-power	1137	row	e	| Model | LG250WP
+BF4M2012C-G1	keypower	1310	row	e	| GENERATOR MODEL | KPX-D84P
+BF4M2012C-G1	powerzoo	1453	row	e	| GENERATOR MODEL | D73P5
+BF4M2012C-G1	powerzoo	1513	row	e	| GENERATOR MODEL | D84P6
+BF4M2012C-G1	voltgent	1310	row	e	| www.voltgent.com | VDE88-5 | · 01
+BF4M2012C-G1	voltgent	1329	row	e	| www.voltgent.com | VDE90-6 | · 01
+4DW81-23D	depco-power	2589	row	m	
+4DW91-29D	depco-power	2588	row	m	
+4DW91-29D	keypower	1151	row	m	| GENERATOR MODEL | KP-20P
+BF4M2012C-G2	depco-power	2345	row	e	
+BF4M2012C-G2	powerzoo	1462	row	e	| GENERATOR MODEL | D85P5
+BF4M2012C-G2	powerzoo	1518	row	e	| GENERATOR MODEL | D100P6
+BF4M2012C-G2	voltgent	1311	row	e	| www.voltgent.com | VDE100-5 | · 01
+BF4M2012C-G2	voltgent	1330	row	e	| www.voltgent.com | VDE110-6 | · 01
+BF6M1013EC-G1	powerzoo	1094	row	e	| GENERATOR MODEL | D160P5
+BF6M1013EC-G1	voltgent	1315	row	e	| www.voltgent.com | VDE165-5 | · 01
+BF6M1013EC-G1	voltgent	1334	row	e	| www.voltgent.com | VDE180-6 | · 01
+BF4M1013EC-G1	powerzoo	1468	row	e	| GENERATOR MODEL | D100P5
+BF4M1013EC-G1	powerzoo	1524	row	e	| GENERATOR MODEL | D115P6
+BF4M1013EC-G1	voltgent	1312	row	e	| www.voltgent.com | VDE110-5 | · 01
+BF4M1013EC-G1	voltgent	1331	row	e	| www.voltgent.com | VDE120-6 | · 01
+WP4D100E200	acepow-fuan	104	row	m	| APW-80 | 80 | 88 | UC274C | WP4D100E200 | 90 | 113 | 3#11.5 | T2 | Mechanically
+WP4D100E200	acepow-fuan	104	row	e	| APW-80 | 80 | 88 | UC274C | WP4D100E200 | 90 | 113 | 3#11.5 | T2 | Electronic
+1104D-44TG2	mpmc-powertech	1117	row	e	Model: MPL60(S)-1
+1104D-44TG2	nenjo-generator	119	row	e	| HJ48P | 帕金斯 PERKINS | 1104D-44TG2 | 48.0 | 60.0 | 64.0 | Y | electric | Stage IIIA
+4DX21-53D	keypower	1300	row	m	| GENERATOR MODEL | KPX-F38P
+4DX21-53D	keypower	1301	row	m	| GENERATOR MODEL | KPX-F40P
+4DX21-53D	maverick-generators	1002	row	e	| Silent type (Soundproof) | AGF-44S | 400 | 57.6
+4DX21-53D	powerzoo	1410	row	m	| GENERATOR MODEL | F40P6
+4DX21-53D	powerzoo	1419	row	m	| GENERATOR MODEL | F38P6
+LR4M3L-D	acepow-fuan	130	row	e	| 50 | 94 | 103 | LR4M3L-D | 86 | 95 | Electronic | UC274C
+LR4M3L-D	acepow-fuan	130	row	e	| 60 | 94 | 103 | LR4M3L-D | 90 | 98 | Electronic | UC224G
+LR4M3L-D	acepow-fuan	132	row	e	| 75 | 83 | 94 | 103 | LR4M3L-D | 86 | 95 | Electric | 110x125
+LR4M3L-D	acepow-fuan	132	row	e	| 75 | 83 | 94 | 103 | LR4M3L-D | 90 | 98 | Electric | 110x125
+LR4M3L-D	mecca-power	1001	row	e	| Genset Model | MC110YT
+4DW91-38D	depco-power	2315	row	m	
+4DW91-38D	keypower	1297	row	m	| GENERATOR MODEL | KPX-F24P
+4DW91-38D	keypower	1298	row	m	| GENERATOR MODEL | KPX-F28P
+4DW91-38D	powerzoo	1439	row	m	| GENERATOR MODEL | F28P6
+4DW91-38D	powerzoo	1449	row	m	| GENERATOR MODEL | F24P6
+4DW81-28D	depco-power	2317	row	m	
+4DW81-28D	keypower	1296	row	m	| GENERATOR MODEL | KPX-F20P
+4DW81-28D	powerzoo	1352	row	m	| GENERATOR MODEL | F20P6
