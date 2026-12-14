@@ -81,6 +81,14 @@ test("supermaly cn/: n200–n205 ra tổ máy chính của trang cũ n101–n106
   assert.deepEqual([noise(101), noise(200)], ["100dB（A）", undefined]);
 });
 
+test("supermaly n203: ô nén DP126LB 15.75:1 (mâu thuẫn 17.2:1 của 5 NCC, đổi top 30) bỏ riêng; ô khác giữ", () => {
+  assert.ok(SRC("supermaly", 203).includes("| Power: 408.75KVA | Compression ratio：15.75:1"));
+  const e = C.fromSupplier(J("./cn/supermaly.json")).find((x) => x.n === 203 && x.genset === "SN400GFK" && x.kind === "engine");
+  assert.equal(e.model, "DP126LB");
+  assert.ok(!e.specs.some((x) => x.key === "compr"));
+  assert.equal(e.specs.find((x) => x.key === "disp").value, "11L");
+});
+
 test("weichai-heavy-machinery n334 / n335: bản mới thẳng cột, mã động cơ là ô cột 发动机型号", () => {
   const s = J("./cn/weichai-heavy-machinery.json"), recs = C.fromSupplier(s);
   const e = recs.filter((x) => x.n === 334 && x.kind === "engine").map((x) => [x.genset, x.model]);

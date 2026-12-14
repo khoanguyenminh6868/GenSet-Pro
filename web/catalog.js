@@ -9131,7 +9131,12 @@
     ["tecgen-fujian", 721, "TG44RSD6", "MN4100ZDS-42", "| Displacement | 4.15L", "disp", "waeta-fujian: 3.61"],
     ["jinlongteng-fujian", 111, "JPE1238", "4008-30TAG3", "| JPE1238 | 900 | 1125 | 990 | 1238 | 4008-30TAG3 | 947 | 1055 | 206 | 244 | 8×160×190 | 153 | 162 | 30.5 | 13.6:1 | JLT634F | S6L1D-F4 | 6200*2200*2550 | 11200 | 4700*2000*2500 | 7700", "compr", "agg-power, fdk-energy, kaihua-genset, mpmc-powertech, pauway-tianjin: 13; depco-power 13.1"],
   ].map(([supplierId, n, genset, model, line, key, others]) => ({ supplierId, n, ...(genset ? { genset } : { model }), line, act: "dropspec", keys: [key], khoa: "điều phối 13/12/2026 (brief web-dot-6, Khoa duyệt 12–13/12)",
-    why: `[${supplierId} n${n} ${model}] ô ${key} mâu thuẫn mọi nguồn khác (${others}) và làm đổi loại ứng viên ở top 30: bỏ riêng ô này` }));
+    why: `[${supplierId} n${n} ${model}] ô ${key} mâu thuẫn mọi nguồn khác (${others}) và làm đổi loại ứng viên ở top 30: bỏ riêng ô này` }))
+    // web-dot-6-bo-cuc (brief điều phối 14/12/2026, cùng cách bỏ riêng ở trên): bộ đọc hai cặp nhãn của supermaly đọc được tỉ số nén
+    // DP126LB "15.75:1" của n203 (trang SN400GFK chép y số của trang SC13G420D2); 5 NCC khác ghi 17.2:1 và ô này làm đổi top 30 ở 7 lượt.
+    // Dòng là hàng ĐÃ TÁCH (bản ghi giữ hàng tách); hàng nguồn nguyên văn "| Power: 408.75KVA | Compression ratio：15.75:1".
+    .concat([{ supplierId: "supermaly", n: 203, genset: "SN400GFK", line: "| Compression ratio：15.75:1", act: "dropspec", keys: ["compr"], khoa: "điều phối 14/12/2026 (brief web-dot-6-bo-cuc)",
+      why: "[supermaly n203 DP126LB] ô compr 15.75:1 mâu thuẫn mọi nguồn khác (aosif, depco-power, keypower, mpmc-powertech, powerzoo: 17.2:1; powerpack 17,2 : 1) và làm đổi loại ứng viên ở top 30: bỏ riêng ô này" }]);
   // cong-suat-ghi-sai (Khoa duyệt 14/12/2026 "ok, làm như đề xuất"; test suppliers/cong-suat-ghi-sai.test.mjs, báo cáo
   // nghiem-thu/cong-suat-ghi-sai.md + .tsv nhánh dieu-phoi): công suất tổ máy mà trang NCC ghi sai. Act `fixpower`: danh sách
   // TƯỜNG MINH từng dòng (NCC + n + tổ máy + dòng nguồn nguyên văn, như fixspec / dropspec), mỗi ô một mục `{ level, unit, from, to,
