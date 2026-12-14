@@ -1,7 +1,7 @@
 # sua-nho-1412-b — 2 PR nháp: công suất 5 dòng (PR A) + 6 việc nhỏ (PR B) (Khoa duyệt 14/12/2026)
 
 **Kết luận:** XONG cả hai, nháp, KHÔNG merge. Mọi giá trị đổi đều là ngoại lệ tường minh hoặc một chỗ sửa bộ đọc đã so trên MỌI bản ghi.
-- **PR A #1692** `fix/cong-suat-5-dong` (base = main; đã gộp main 4ba7e1f1), đầu nhánh 46c14895. depco n2548 / n2632 / n2013 + genlitec n523:
+- **PR A #1692** `fix/cong-suat-5-dong` (base = main), đầu nhánh 34375bd6 (gộp main ae8f32d2). depco n2548 / n2632 / n2013 + genlitec n523:
   `fixpower` theo phần đầu / câu mở đầu trang; repower-gas n1001: sửa bộ đọc nhãn; + 5 trang depco Khoa duyệt thêm (soat-1679 mục 5):
   n2253 / n2518 / n2611 / n2612 / n2614 (đọc lại cả 5 nguồn: khớp). Tổng 16 bản ghi đổi, chỉ `power`.
 - **PR B #1693** `fix/sua-nho-1412-b` từ main a9ad4fde, đã gộp main ae8f32d2 (gồm #1686), đầu nhánh 4cdc7e2d; nội dung so main y như trước.
