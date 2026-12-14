@@ -12,7 +12,7 @@ on:
     paths: ['suppliers/cn/**', 'suppliers/row-flags.mjs', 'suppliers/row-flags-lib.mjs', 'suppliers/spec-diff.mjs', 'web/catalog.js', 'web/spec-norm.js', 'web/conversions.js', 'web/spec-std.js', 'suppliers/supplier-family.mjs',
             'suppliers/spec-standard.mjs', 'suppliers/spec-fields.json', 'suppliers/ratings.mjs', 'suppliers/brochure-ratings.mjs', 'suppliers/config-bot.mjs', 'suppliers/ctl-module.mjs', 'suppliers/ctl-variants.mjs',
             'suppliers/controllers-features.mjs', 'suppliers/controllers-features-loai.json', 'suppliers/one-source.json', 'suppliers/one-source-rules.mjs',
-            'suppliers/verify.mjs']
+            'suppliers/verify.mjs', 'suppliers/ctl-manual.mjs', 'suppliers/ctl-req.mjs']
 
 concurrency:
   group: supplier-publish
