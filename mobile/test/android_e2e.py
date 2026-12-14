@@ -8,7 +8,9 @@ URL = (f"https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id={P}
        "&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=KHAC&bidMode=1_MTHS&notifyNo=IB2600617747&planNo=PL2600378055&pno=undefined&step=tbmt"
        "&isInternet=1&caseKHKQ=undefined&bidForm=DTRR")
 
-def sh(*a): return subprocess.run([ADB, *a], capture_output=True).stdout
+def sh(*a):
+    try: return subprocess.run([ADB, *a], capture_output=True, timeout=60).stdout
+    except subprocess.TimeoutExpired: return b""
 def shot(n): open(f"shots/{n}.png", "wb").write(sh("exec-out", "screencap", "-p"))
 def ui():
     sh("shell", "uiautomator", "dump", "/sdcard/u.xml")
