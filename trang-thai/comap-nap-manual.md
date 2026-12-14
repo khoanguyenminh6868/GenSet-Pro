@@ -1,6 +1,6 @@
 # comap-nap-manual (phiên cloud session_011tAj4Qdmx2NTMmxQ3Z3Af4)
 - 2026-12-14 13:55 UTC: PR 1 sửa theo điều phối XONG, mở soát được. PR 2 chưa bắt đầu mã: bàn giao phiên mới (context phiên này quá 45 %).
-- PR 1 #1684 (nháp) `fix/comap-tach-doi`, đầu nhánh 1d310669 (đã gộp main 8ecd1221, không xung đột). CI 8d1ee391 xanh; 1d310669 đang chạy.
+- PR 1 #1684 (nháp) `fix/comap-tach-doi`, đầu nhánh 1d310669 (đã gộp main 8ecd1221, không xung đột). CI 1d310669 xanh (suppliers, web, spec-diff, server), không xung đột.
 - Sửa (b): tách tờ trong lowestCtlRows chỉ cho ComAp; test giữ HGM9510N. Đo lại main 8ecd1221 ↔ 1d310669: Deep Sea 0, SmartGen 0 gói đổi; ComAp 16 đổi bộ, 2 đổi mô-đun, 177 đổi chức năng chưa rõ.
 - Top 30: đo trên main e905f0d4 ↔ c584f073, giống từng byte (candidates không đọc phần đổi); chưa đo lại sau gộp.
 - Báo cáo: nghiem-thu/comap-nap-manual.md (+ .tsv). Bàn giao PR 2 ở cuối tệp đó, đã ghi 6 điểm điều phối chốt.

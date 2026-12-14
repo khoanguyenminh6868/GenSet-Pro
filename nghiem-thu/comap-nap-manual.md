@@ -9,7 +9,7 @@
 ## Số liệu chính (main e905f0d4 ↔ PR 1)
 | Phép | Kết quả |
 |---|---|
-| CI c584f073, c230af48, 8d1ee391 (verify, trọn bộ test suppliers, quality, web, spec-diff) | xanh; 1d310669 đang chạy |
+| CI c584f073, c230af48, 8d1ee391 (verify, trọn bộ test suppliers, quality, web, spec-diff) | xanh, cả 1d310669 |
 | verify / quality --check (tự chạy) | 438 bản ghi 0 lỗi / không chỉ số nào xấu đi |
 | Bản chuẩn BĐK, mọi giá trị | chỉ khoá ComAp đổi; 131/132 giá trị cũ chuyển nguyên sang khoá mới, 1 là tên model; 51 giá trị mới (tờ 1022, 1007 trước bị che) |
 | Top 30 do-gop (990 gói, 1.129 lượt) | giống từng byte, 0 lượt lỗi |
