@@ -1,4 +1,4 @@
-# web-dot-6 (phiên con, đợt 6 = NCC nhỏ chỉ có trang web) — XONG 2026-12-14T15:20Z
+# web-dot-6 (phiên con, đợt 6 = NCC nhỏ chỉ có trang web) — XONG 2026-12-14T15:02Z
 - 58 NCC đã cào (Actions `thu-cao/dot6-g1..g11`); 28 NCC có dữ liệu mới: +5.049 bản ghi, +11.329 ô bắt buộc, 0 mất / đổi.
 - PR nháp, CI xanh: **#1666** `web-dot-6/p1` đầu 18b91b9a, **#1667** `web-dot-6/p2` (base = p1) đầu 1d9b29ce; cả hai đã gộp main a9ad4fde.
   Merge #1666 trước. spec-diff 0 mất, đảo vai 0; verify / tab-to-may-so / quality / test đạt.
