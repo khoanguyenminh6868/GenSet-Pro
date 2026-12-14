@@ -1,0 +1,1 @@
+- [ ] C1 | chặn: không chặn | Trang hãng SDEC xếp 4Z3.0-G12 vào hàng "Mechanical Frequency" (G21 vào hàng "Electronic") nhưng không có câu nào ghi riêng loại điều tốc của G12: tính là cơ khí theo tờ hãng không? | Đề xuất: đồng ý, ghi rõ là đọc từ cách xếp bảng
