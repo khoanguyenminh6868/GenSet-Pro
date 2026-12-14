@@ -76,6 +76,23 @@
         }
       }
     },
+    "manualFindings": {
+      "type": "array",
+      "description": "Kết luận đọc manual BĐK của hãng (comap-manual-ket-luan, điều phối 14/12/2026): lời kết luận của mình bằng tiếng Việt + tên manual + trang, KHÔNG câu nguyên văn của hãng (repo công khai). ctl-manual.mjs đọc; verify.mjs kiểm riêng (checkManualFindings)",
+      "items": {
+        "type": "object",
+        "required": ["model", "manual", "sw", "rows"],
+        "additionalProperties": false,
+        "properties": {
+          "model": { "type": "string" },
+          "manual": { "type": "string" },
+          "sw": { "type": "string" },
+          "rows": { "type": "array", "items": { "type": "object", "required": ["id", "muc", "chuc_nang", "trang_thai"], "additionalProperties": false,
+            "properties": { "id": { "type": "string" }, "muc": { "type": "string" }, "chuc_nang": { "type": "string" }, "hsmt": { "type": "string" }, "ansi": { "type": "string" }, "tu_khoa": { "type": "string" },
+              "trang_thai": { "enum": ["có sẵn", "cần mô-đun", "tuỳ cấu hình", "không thấy trong manual", "không có", "cần dongle"] }, "mo_dun": { "type": "string" }, "so_lieu": { "type": "string" }, "ghi_chu": { "type": "string" }, "trang": { "type": "string" } } } }
+        }
+      }
+    },
     "manufacturingNote": { "type": "string", "description": "Chưa xác nhận được nơi sản xuất và vì sao (ghi tình trạng tra cứu, không phải dữ kiện về hãng)" },
     "exportMarkets": { "type": "array", "items": { "type": "string" } },
     "missing": { "type": "array", "items": { "type": "string" } },

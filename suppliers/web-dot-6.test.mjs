@@ -156,6 +156,23 @@ test("Khoa 15/12 câu C3: 6 ô đường kính × hành trình chắc sai bị b
   }
 });
 
+test("Soát lần 3 M: hãng từ tên trang danh sách tecgen bỏ (M1), n689 bản ghi máy tàu ghép nhầm bỏ (M2), sunkings tên trang trái mã bỏ hãng (M3)", () => {
+  const t = recsOf("tecgen-fujian"), s = recsOf("sunkings");
+  for (const [n, m] of [[638, "WP13D440E310"], [734, "4M06G50/5"], [691, "6BTA5.9-G2"], [311, "JE493DB-04"], [788, "JE493DB-04"], [876, "12M26D1012E201"]]) {
+    const rs = t.filter((o) => o.n === n && o.kind === "engine" && o.model === m);
+    assert.ok(rs.length > 0, `tecgen n${n} ${m}: mất bản ghi`);
+    for (const o of rs) assert.ok(!(o.makes || []).some((x) => x.via === "tên trang"), `tecgen n${n} ${m}: còn hãng tên trang`);
+  }
+  assert.ok(!t.some((o) => o.n === 689 && o.kind === "engine" && o.model === "KTA50-G15X"), "tecgen n689 KTA50-G15X còn");
+  for (const [n, m] of [[188, "KT38-GA"], [277, "20V4000G23"], [324, "4016-61TRG3"]]) {
+    const o = s.find((x) => x.n === n && x.kind === "engine" && x.model === m);
+    assert.ok(o, `sunkings n${n} ${m}: mất bản ghi`);
+    assert.deepEqual(o.makes || [], [], `sunkings n${n} ${m}: còn hãng`);
+  }
+  // Trang sản phẩm riêng (sale-…) giữ hãng theo tên trang: tecgen n101 6BTA5.9-G2 ("… 90kw Cummins Diesel Generators …").
+  assert.ok(t.some((o) => o.n === 101 && o.model === "6BTA5.9-G2" && (o.makes || []).some((x) => x.via === "tên trang" && x.name === "Cummins")), "tecgen n101 mất hãng tên trang");
+});
+
 test("Soát lần 2 H: trang tổ máy tàu power-hf n132, tecgen n142 / n838 bỏ cả trang (như weichai-hm n301 / n312 / n316)", () => {
   for (const [id, n] of [["power-hf", 132], ["tecgen-fujian", 142], ["tecgen-fujian", 838]]) {
     assert.ok(!recsOf(id).some((o) => o.n === n), `${id} n${n}: còn bản ghi`);

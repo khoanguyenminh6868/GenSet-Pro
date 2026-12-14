@@ -20,7 +20,7 @@ test("M5: ô cặp '11/1500 13/1800' chỉ là bản trùng khi MỌI cặp có 
   // Đủ cặp, đúng tốc độ: ô cả cặp là bản trùng, bỏ khi hiện → màn có hai số.
   const ok = { power_kwm: [cell, kw(11, ["c"], { rpm: 1500 }), kw(13, ["c"], { rpm: 1800 })] };
   assert.equal(S.powerSkipped(ok).length, 0);
-  assert.deepEqual(labels(S.powerOf(ok)), ["11 kWm", "13 kWm"]);
+  assert.deepEqual(labels(S.powerOf(ok)), ["11 kW", "13 kW"]);
   // Cùng số nhưng KHÁC tốc độ (mục riêng ghi 13 @1500, ô cặp ghi 13 @1800): chưa có mục nào cho cặp 13/1800 → không phải bản trùng,
   // model giữ đường cũ cả model (powerOf null) thay vì hiện hai số và làm mất tốc độ 1800.
   const wrongRpm = { power_kwm: [cell, kw(11, ["c"], { rpm: 1500 }), kw(13, ["c"], { rpm: 1500 })] };
@@ -49,11 +49,11 @@ test("M9: HP chỉ hiện từ mục power_hp; `cond.hp` của mục kW KHÔNG t
   // Mục kW mang cond.hp (ô "kW/Hp" của bản chuẩn #1307) nhưng KHÔNG có mục power_hp: màn chỉ có dòng kWm.
   const onlyKw = { power_kwm: [{ ...kw(100, ["a"]), cond: { hp: 134 } }] };
   const c = S.powerOf(onlyKw);
-  assert.deepEqual(labels(c), ["100 kWm"], "không có dòng HP từ cond.hp");
+  assert.deepEqual(labels(c), ["100 kW"], "không có dòng HP từ cond.hp");
   // Có cả mục power_hp của NCC khác: dòng HP chỉ tính NCC ghi ở mục power_hp (không cộng NCC của mục kW).
   const both = { power_kwm: [{ ...kw(100, ["a", "b"]), cond: { hp: 134 } }], power_hp: [hp(134, ["a"])] };
   const d = S.powerOf(both);
-  assert.deepEqual(labels(d), ["100 kWm", "134 HP"]);
+  assert.deepEqual(labels(d), ["100 kW", "134 HP"]);
   const hpVal = d.values.find((v) => v.col === "hp");
   assert.deepEqual(hpVal.ids, ["a"], "HP: chỉ NCC của mục power_hp, không thêm b từ mục kW");
   assert.equal(hpVal.suppliers, 1);
