@@ -1,5 +1,5 @@
 {
- "note": "Ô tờ keypower cổng OCR không nhận, soát mắt ảnh cắt (workflow sheets-power-crops, lượt 49104356111-1, nhánh tạm tmp/keypower-crops-power-49104356111-1; ảnh không lưu trong repo). Hai người đọc độc lập, trùng từng ký tự; ô có ký tự 0 / O (kiểu chữ tờ in hai chữ cùng nét) hoặc ký tự không rõ KHÔNG có trong danh sách. Không suy từ trang web. 13/12/2026, điều phối (keypower-voltgent phần 2). Ô có 0 / O (kiểu chữ tờ in cùng nét) chỉ nhận khi có `rule` 0/O: Khoa duyệt 13/12/2026 (qua điều phối), ĐỦ hai điều kiện: hai người đọc trùng từng ký tự VÀ khớp trang máy keypower; chỉ Keypower. 14/12/2026 (keypower-207 việc 2 + 3, Khoa duyệt): +ô động cơ của 203 tờ cổng nhận, ảnh lượt 49332243948-1 (nhánh tạm tmp/keypower-crops-power-49332243948-1), hai người đọc độc lập trùng từng ký tự; ô có I hoa / l thường nhận theo luật I/l (cùng điều kiện 0/O, chỉ Keypower); `run` / `date` của từng ô; p799 ngoại lệ tường minh `exception`. 14/12/2026 (keypower-207 việc 4, Khoa duyệt): +ô model / động cơ của 27 tờ cổng loại vì đọc sai ô model (ảnh lượt 49332675218-1, nhánh tạm tmp/keypower-crops-power-49332675218-1; hai người đọc trùng): ô model thay chữ OCR rồi chạy lại cổng; +3 ô động cơ cấu hình riêng `config` (p410 p489 p496, soát #1644; p395 không: cấu hình KP-30P@4DX21-45D đã có tờ n1313, tờ p395 chỉ thêm bồn 80 L ↔ 90 L).",
+ "note": "Ô tờ keypower cổng OCR không nhận, soát mắt ảnh cắt (workflow sheets-power-crops, lượt 49104356111-1, nhánh tạm tmp/keypower-crops-power-49104356111-1; ảnh không lưu trong repo). Hai người đọc độc lập, trùng từng ký tự; ô có ký tự 0 / O (kiểu chữ tờ in hai chữ cùng nét) hoặc ký tự không rõ KHÔNG có trong danh sách. Không suy từ trang web. 13/12/2026, điều phối (keypower-voltgent phần 2). Ô có 0 / O (kiểu chữ tờ in cùng nét) chỉ nhận khi có `rule` 0/O: Khoa duyệt 13/12/2026 (qua điều phối), ĐỦ hai điều kiện: hai người đọc trùng từng ký tự VÀ khớp trang máy keypower; chỉ Keypower. 14/12/2026 (keypower-207 việc 2 + 3, Khoa duyệt): +ô động cơ của 203 tờ cổng nhận, ảnh lượt 49332243948-1 (nhánh tạm tmp/keypower-crops-power-49332243948-1), hai người đọc độc lập trùng từng ký tự; ô có I hoa / l thường nhận theo luật I/l (cùng điều kiện 0/O, chỉ Keypower); `run` / `date` của từng ô; p799 ngoại lệ tường minh `exception`. 14/12/2026 (keypower-207 việc 4, Khoa duyệt): +ô model / động cơ của 27 tờ cổng loại vì đọc sai ô model (ảnh lượt 49332675218-1, nhánh tạm tmp/keypower-crops-power-49332675218-1; hai người đọc trùng): ô model thay chữ OCR rồi chạy lại cổng; +3 ô động cơ cấu hình riêng `config` (p410 p489 p496, soát #1644; p395 không: cấu hình KP-30P@4DX21-45D đã có tờ n1313, tờ p395 chỉ thêm bồn 80 L ↔ 90 L). 15/12/2026 (keypower-22, Khoa duyệt qua điều phối): +ô model (tên in trên tờ, `alias` → model trang) + ô động cơ của 22 tờ cùng máy khác tên (keypower-23-khac-model.md).",
  "run": "49104356111-1",
  "cells": [
   {
@@ -4460,6 +4460,558 @@
    "date": "13/12/2026",
    "config": {
     "approved": "Khoa 13/12/2026 (cấu hình riêng <model>@<động cơ>), mã duyệt 14/12/2026 (keypower-207 việc 4)"
+   }
+  },
+  {
+   "id": "p41",
+   "field": "engine",
+   "value": "NTAA855-G7A",
+   "reader1": "NTAA855-G7A",
+   "reader2": "NTAA855-G7A",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026"
+  },
+  {
+   "id": "p41",
+   "field": "model",
+   "value": "KP-C450P",
+   "reader1": "KP-C450P",
+   "reader2": "KP-C450P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: tên in trên tờ, chỉ ghi dấu vết (alias)",
+   "alias": {
+    "page": "KP-C450S",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p47",
+   "field": "engine",
+   "value": "KTA19-G8",
+   "reader1": "KTA19-G8",
+   "reader2": "KTA19-G8",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026"
+  },
+  {
+   "id": "p47",
+   "field": "model",
+   "value": "KP-C650P",
+   "reader1": "KP-C650P",
+   "reader2": "KP-C650P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: tên in trên tờ, chỉ ghi dấu vết (alias)",
+   "alias": {
+    "page": "KP-C650S",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p50",
+   "field": "engine",
+   "value": "KTAA19-G6A",
+   "reader1": "KTAA19-G6A",
+   "reader2": "KTAA19-G6A",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026"
+  },
+  {
+   "id": "p50",
+   "field": "model",
+   "value": "KP-C687P",
+   "reader1": "KP-C687P",
+   "reader2": "KP-C687P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "alias": {
+    "page": "KP-C687S",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p51",
+   "field": "engine",
+   "value": "KTAA19-G7",
+   "reader1": "KTAA19-G7",
+   "reader2": "KTAA19-G7",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026"
+  },
+  {
+   "id": "p51",
+   "field": "model",
+   "value": "KP-C687P",
+   "reader1": "KP-C687P",
+   "reader2": "KP-C687P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "alias": {
+    "page": "KP-C687S",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p59",
+   "field": "engine",
+   "value": "KTA38-G9",
+   "reader1": "KTA38-G9",
+   "reader2": "KTA38-G9",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026"
+  },
+  {
+   "id": "p59",
+   "field": "model",
+   "value": "KP-C1250P",
+   "reader1": "KP-C1250P",
+   "reader2": "KP-C1250P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: tên in trên tờ, chỉ ghi dấu vết (alias)",
+   "alias": {
+    "page": "KP-C1250S",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p80",
+   "field": "engine",
+   "value": "QSK95-G4",
+   "reader1": "QSK95-G4",
+   "reader2": "QSK95-G4",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026"
+  },
+  {
+   "id": "p80",
+   "field": "model",
+   "value": "KP-C2750P",
+   "reader1": "KP-C2750P",
+   "reader2": "KP-C2750P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: tên in trên tờ, chỉ ghi dấu vết (alias)",
+   "alias": {
+    "page": "KP-C3363P",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p181",
+   "field": "engine",
+   "value": "BF4M1013EC G2",
+   "reader1": "BF4M1013EC G2",
+   "reader2": "BF4M1013EC G2",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: hai người đọc trùng + khớp trang (chỉ Keypower)"
+  },
+  {
+   "id": "p181",
+   "field": "model",
+   "value": "KP-D100P",
+   "reader1": "KP-D100P",
+   "reader2": "KP-D100P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: tên in trên tờ, chỉ ghi dấu vết (alias)",
+   "alias": {
+    "page": "KP-D112P",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p223",
+   "field": "engine",
+   "value": "WP13D405E200",
+   "reader1": "WP13D405E200",
+   "reader2": "WP13D405E200",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: hai người đọc trùng + khớp trang (chỉ Keypower)"
+  },
+  {
+   "id": "p223",
+   "field": "model",
+   "value": "KP-W400P",
+   "reader1": "KP-W400P",
+   "reader2": "KP-W400P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: tên in trên tờ, chỉ ghi dấu vết (alias)",
+   "alias": {
+    "page": "KP-W375P",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p403",
+   "field": "engine",
+   "value": "CA6DF2-19D",
+   "reader1": "CA6DF2-19D",
+   "reader2": "CA6DF2-19D",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026"
+  },
+  {
+   "id": "p403",
+   "field": "model",
+   "value": "KP-125P",
+   "reader1": "KP-125P",
+   "reader2": "KP-125P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "alias": {
+    "page": "KP-150P",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p440",
+   "field": "engine",
+   "value": "4M06G50/5",
+   "reader1": "4M06G50/5",
+   "reader2": "4M06G50/5",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: hai người đọc trùng + khớp trang (chỉ Keypower)"
+  },
+  {
+   "id": "p440",
+   "field": "model",
+   "value": "KP-B40P",
+   "reader1": "KP-B40P",
+   "reader2": "KP-B40P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: tên in trên tờ, chỉ ghi dấu vết (alias)",
+   "alias": {
+    "page": "KP-B45P",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p452",
+   "field": "engine",
+   "value": "6M21G440/5",
+   "reader1": "6M21G440/5",
+   "reader2": "6M21G440/5",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: hai người đọc trùng + khớp trang (chỉ Keypower)"
+  },
+  {
+   "id": "p452",
+   "field": "model",
+   "value": "KP-B375P",
+   "reader1": "KP-B375P",
+   "reader2": "KP-B375P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "alias": {
+    "page": "KP-B400P",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p497",
+   "field": "engine",
+   "value": "DP222CC",
+   "reader1": "DP222CC",
+   "reader2": "DP222CC",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026"
+  },
+  {
+   "id": "p497",
+   "field": "model",
+   "value": "KP-H913P",
+   "reader1": "KP-H913P",
+   "reader2": "KP-H913P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "alias": {
+    "page": "KP-H900P",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p524",
+   "field": "engine",
+   "value": "NTA855-G3",
+   "reader1": "NTA855-G3",
+   "reader2": "NTA855-G3",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026"
+  },
+  {
+   "id": "p524",
+   "field": "model",
+   "value": "KPX-C394P",
+   "reader1": "KPX-C394P",
+   "reader2": "KPX-C394P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "alias": {
+    "page": "KPX-C494P",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p531",
+   "field": "engine",
+   "value": "KTAA19-G6A",
+   "reader1": "KTAA19-G6A",
+   "reader2": "KTAA19-G6A",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026"
+  },
+  {
+   "id": "p531",
+   "field": "model",
+   "value": "KPX-C750P",
+   "reader1": "KPX-C750P",
+   "reader2": "KPX-C750P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: tên in trên tờ, chỉ ghi dấu vết (alias)",
+   "alias": {
+    "page": "KPX-C750S",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p679",
+   "field": "engine",
+   "value": "WP13D440E311",
+   "reader1": "WP13D440E311",
+   "reader2": "WP13D440E311",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: hai người đọc trùng + khớp trang (chỉ Keypower)"
+  },
+  {
+   "id": "p679",
+   "field": "model",
+   "value": "KPX-W475P",
+   "reader1": "KPX-W475P",
+   "reader2": "KPX-W475P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "alias": {
+    "page": "KPX-W475S",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p680",
+   "field": "engine",
+   "value": "WP13D510E311",
+   "reader1": "WP13D510E311",
+   "reader2": "WP13D510E311",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: hai người đọc trùng + khớp trang (chỉ Keypower)"
+  },
+  {
+   "id": "p680",
+   "field": "model",
+   "value": "KPX-W525P",
+   "reader1": "KPX-W525P",
+   "reader2": "KPX-W525P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "alias": {
+    "page": "KPX-W525S",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p681",
+   "field": "engine",
+   "value": "WP13D510E311",
+   "reader1": "WP13D510E311",
+   "reader2": "WP13D510E311",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: hai người đọc trùng + khớp trang (chỉ Keypower)"
+  },
+  {
+   "id": "p681",
+   "field": "model",
+   "value": "KPX-W550P",
+   "reader1": "KPX-W550P",
+   "reader2": "KPX-W550P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: tên in trên tờ, chỉ ghi dấu vết (alias)",
+   "alias": {
+    "page": "KPX-W550S",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p683",
+   "field": "engine",
+   "value": "6M33D670E201",
+   "reader1": "6M33D670E201",
+   "reader2": "6M33D670E201",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: hai người đọc trùng + khớp trang (chỉ Keypower)"
+  },
+  {
+   "id": "p683",
+   "field": "model",
+   "value": "KPX-W720P",
+   "reader1": "KPX-W720P",
+   "reader2": "KPX-W720P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: tên in trên tờ, chỉ ghi dấu vết (alias)",
+   "alias": {
+    "page": "KPX-W720S",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p779",
+   "field": "engine",
+   "value": "4HT4.3-G22",
+   "reader1": "4HT4.3-G22",
+   "reader2": "4HT4.3-G22",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026"
+  },
+  {
+   "id": "p779",
+   "field": "model",
+   "value": "KPX-S63P",
+   "reader1": "KPX-S63P",
+   "reader2": "KPX-S63P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "alias": {
+    "page": "KPX-S70P",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p846",
+   "field": "engine",
+   "value": "BF6M1015CP-LA G1B",
+   "reader1": "BF6M1015CP-LA G1B",
+   "reader2": "BF6M1015CP-LA G1B",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: hai người đọc trùng + khớp trang (chỉ Keypower)"
+  },
+  {
+   "id": "p846",
+   "field": "model",
+   "value": "KPX-D350P",
+   "reader1": "KPX-D350P",
+   "reader2": "KPX-D350P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: tên in trên tờ, chỉ ghi dấu vết (alias)",
+   "alias": {
+    "page": "KPX-D363P",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p1107",
+   "field": "engine",
+   "value": "YC16VC3600-D31",
+   "reader1": "YC16VC3600-D31",
+   "reader2": "YC16VC3600-D31",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: hai người đọc trùng + khớp trang (chỉ Keypower)"
+  },
+  {
+   "id": "p1107",
+   "field": "model",
+   "value": "KP-YC2500P",
+   "reader1": "KP-YC2500P",
+   "reader2": "KP-YC2500P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: tên in trên tờ, chỉ ghi dấu vết (alias)",
+   "alias": {
+    "page": "KP-YC2750P",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
+   }
+  },
+  {
+   "id": "p1139",
+   "field": "engine",
+   "value": "YC12VTD1500-D32",
+   "reader1": "YC12VTD1500-D32",
+   "reader2": "YC12VTD1500-D32",
+   "crop": "engine-c1-p2-x83-y569.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: hai người đọc trùng + khớp trang (chỉ Keypower)"
+  },
+  {
+   "id": "p1139",
+   "field": "model",
+   "value": "KPX-YC1250P",
+   "reader1": "KPX-YC1250P",
+   "reader2": "KPX-YC1250P",
+   "crop": "model-c1-p1-x1270-y380.png",
+   "run": "49332675218-1",
+   "date": "14/12/2026",
+   "rule": "0/O cùng nét, Khoa 13/12/2026: tên in trên tờ, chỉ ghi dấu vết (alias)",
+   "alias": {
+    "page": "KPX-YC1125P",
+    "approved": "Khoa 15/12/2026 (keypower-22: tờ cùng máy, khác tên; qua điều phối)"
    }
   }
  ]

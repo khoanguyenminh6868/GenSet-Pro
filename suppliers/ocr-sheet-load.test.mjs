@@ -106,21 +106,23 @@ test("luật I/l (Khoa 14/12/2026, như 0/O): ô có I / l phải mang rule I/l;
 test("dữ liệu soát mắt: mỗi ô có hai người đọc trùng từng ký tự; ô 0 / O chỉ theo luật 0/O (Khoa 13/12/2026), ô I / l theo luật I/l (Khoa 14/12/2026), cả hai khớp trang từng ký tự; ngoại lệ p799; tờ nạp nhờ ô soát mắt ghi rõ trong tệp nguồn, số n sau 1389", () => {
   const eye = JSON.parse(fs.readFileSync(path.join(here, "ocr-eye-keypower.json"), "utf8"));
   const s = JSON.parse(fs.readFileSync(path.join(here, "cn", "keypower.json"), "utf8"));
-  assert.equal(eye.cells.length, 457); // 196 + 204 (keypower-207: 203 tờ + p799) + 57 (việc 4: 27 tờ cứu × model / động cơ + 3 cấu hình riêng)
+  assert.equal(eye.cells.length, 501); // + 44 (keypower-22: 22 tờ × tên in trên tờ / động cơ) // 196 + 204 (keypower-207: 203 tờ + p799) + 57 (việc 4: 27 tờ cứu × model / động cơ + 3 cấu hình riêng)
   for (const e of eye.cells) {
     assert.equal(e.reader1, e.value); assert.equal(e.reader2, e.value);
     if (/[0O]/.test(e.value)) assert.match(e.rule || "", /0\/O/, `${e.id}: ${e.value}`);
     if (/[Il]/.test(e.value)) assert.match(e.rule || "", /I\/l/, `${e.id}: ${e.value}`);
     assert.match(e.crop, new RegExp(`^${e.field}-c1-p\\d+-x\\d+-y\\d+\\.png$`));
   }
-  assert.equal(eye.cells.filter((e) => e.rule).length, 268);
+  assert.equal(eye.cells.filter((e) => e.rule).length, 292);
   assert.equal(eye.cells.filter((e) => /I\/l/.test(e.rule || "")).length, 5);
   assert.deepEqual(eye.cells.filter((e) => e.exception).map((e) => [e.id, e.value, e.exception.page]), [["p799", "6KTAA25-G321", "6KTAA25-G32.1"]]);
   const eyed = s.sources.filter((x) => C.isSheetNo(x.n) && /SOÁT MẮT/.test(fs.readFileSync(path.join(here, x.file), "utf8")));
-  assert.equal(eyed.length, 420); // + 30 tờ việc 4 (27 tờ cứu, 3 cấu hình riêng)
-  assert.ok(eyed.every((x) => x.n >= 1390 && x.n <= 1809));
+  assert.equal(eyed.length, 432); // + 12 tờ keypower-22 có ô động cơ soát mắt // + 30 tờ việc 4 (27 tờ cứu, 3 cấu hình riêng)
+  assert.ok(eyed.every((x) => x.n >= 1390 && x.n <= 1831));
   // Ô 0/O của tờ đã nạp = mã trang máy từng ký tự (dòng "Model:" / "Engine Model:" của bảng trang).
   const page = new Map(s.sources.filter((x) => !C.isSheetNo(x.n)).map((x) => [String(x.url).match(/_(p\d+)\.html$/)?.[1], s.specTables.find((t) => t.n === x.n)]));
   const loaded = new Set(eyed.map((x) => String(fs.readFileSync(path.join(here, x.file), "utf8").match(/^From: .*_(p\d+)\.html$/m)?.[1])));
-  for (const e of eye.cells.filter((e) => e.rule && loaded.has(e.id))) assert.equal(webRow(page.get(e.id).rows)[e.field], e.value, `${e.id} ${e.field}`);
+  // Ô `alias` (tên in trên tờ, keypower-22) không so trang: tờ nạp vào model trang `alias.page`.
+  for (const e of eye.cells.filter((e) => e.alias)) assert.equal(webRow(page.get(e.id).rows).model, e.alias.page, `${e.id} alias`);
+  for (const e of eye.cells.filter((e) => e.rule && !e.alias && loaded.has(e.id))) assert.equal(webRow(page.get(e.id).rows)[e.field], e.value, `${e.id} ${e.field}`);
 });

@@ -69,6 +69,7 @@ export function eyeCells(file) {
     if (e.reader1 !== e.value || e.reader2 !== e.value) throw new Error(`ô soát mắt: hai người đọc khác: ${JSON.stringify(e)}`);
     // Ngoại lệ tường minh MỘT tờ (`exception`: mã trang coi là cùng mã, ngày Khoa duyệt): không nới luật chung.
     // Cấu hình riêng (Khoa 13/12/2026, keypower-207 việc 4): ô động cơ tờ in khác trang, nạp như tờ in → `<model>@<động cơ>`.
+    if (e.alias && !(e.field === "model" && e.alias.page && /Khoa .*\d{2}\/\d{2}\/\d{4}/.test(e.alias.approved || ""))) throw new Error(`ô model alias thiếu model trang / ngày Khoa duyệt: ${JSON.stringify(e)}`);
     if (e.config && !(e.field === "engine" && /Khoa .*\d{2}\/\d{2}\/\d{4}/.test(e.config.approved || ""))) throw new Error(`cấu hình riêng soát mắt thiếu ngày Khoa duyệt / không phải ô động cơ: ${JSON.stringify(e)}`);
     if (e.exception && !(e.exception.page && /Khoa .*\d{2}\/\d{2}\/\d{4}/.test(e.exception.approved || ""))) throw new Error(`ngoại lệ soát mắt thiếu mã trang / ngày Khoa duyệt: ${JSON.stringify(e)}`);
     if (!m.has(e.id)) m.set(e.id, []);
@@ -104,13 +105,25 @@ export function rescuedIds(dir, eyeOf) {
 export function rescue(sheet, cells, web) {
   const m = (cells || []).find((e) => e.field === "model");
   if (!m) return { why: "cổng kiểm loại, không có ô model soát mắt" };
-  if (!web || m.value !== web.model) return { why: `ô model soát mắt "${m.value}" ≠ model trang "${web?.model ?? ""}" từng ký tự: không cứu` };
+  // `alias` (keypower-22, Khoa duyệt 15/12/2026): tờ in tên KHÁC trang mà công suất + động cơ + Hz là của trang → nạp vào model
+  // TRANG, chỉ cho tờ có ô này (tên in trên tờ giữ ở tệp nguồn). Ô công suất tờ khác trang thì bỏ (không đè số đang có).
+  const alias = m.alias && m.alias.page === web?.model ? m.alias : null;
+  if (m.alias && !alias) return { why: `ô model alias "${m.value}" → "${m.alias.page}" ≠ model trang "${web?.model ?? ""}": không cứu` };
+  if (!web || (!alias && m.value !== web.model)) return { why: `ô model soát mắt "${m.value}" ≠ model trang "${web?.model ?? ""}" từng ký tự: không cứu` };
   const was = sheet.sheet.fields.model?.[0] ?? null, bad = { ...sheet.sheet.bad };
   delete bad.model;
-  sheet.sheet = { ...sheet.sheet, fields: { ...sheet.sheet.fields, model: [m.value] }, bad };
+  sheet.sheet = { ...sheet.sheet, fields: { ...sheet.sheet.fields, model: [alias ? web.model : m.value] }, bad };
   sheet.judge = judge(sheet.sheet, sheet.web, "keypower");
   if (sheet.judge.reject) return { why: `ô model soát mắt, chạy lại cổng vẫn loại: ${sheet.judge.reject}` };
-  return { was };
+  const dropped = [];
+  if (alias) for (const o of sheet.judge.off || []) {
+    const i = o.key === "prime" ? 0 : o.key === "standby" ? 1 : -1, k = sheet.judge.keep.power;
+    if (i < 0 || !k || k[i] == null) continue;
+    dropped.push(`${o.key} "${k[i]}" ↔ trang "${o.web}"`); k[i] = null;
+    if (k.every((x) => x == null)) delete sheet.judge.keep.power;
+  }
+  if (alias) sheet.judge.eye = (sheet.judge.eye || []).filter((x) => x !== "prime" && x !== "standby");
+  return { was, alias: alias ? m.value : null, dropped };
 }
 
 // `exc`: ngoại lệ tường minh của chính tờ này ({ engine: { sheet, page } }, từ ô soát mắt có `exception`): mã tờ `sheet` coi là
@@ -161,19 +174,20 @@ function main() {
     if (!d.ok) { row("không nạp", d.why); continue; }
     // Luật 0/O và I/l (chỉ keypower): the eye cell must be the page's code character for character (not only `same`); a
     // config cell (engine ≠ page by definition) with 0 / O or I / l is therefore never loaded (Khoa 14/12/2026: p280 p568 p269 p729).
-    const oBad = (eyeOf.get(pid) || []).filter((e) => (eyed.includes(e.field) || (res && e.field === "model")) && /[0OIl]/.test(e.value) && e.value !== web[e.field]);
+    const oBad = (eyeOf.get(pid) || []).filter((e) => (eyed.includes(e.field) || (res && e.field === "model" && !e.alias)) && /[0OIl]/.test(e.value) && e.value !== web[e.field]);
     if (oBad.length) { row("không nạp", `ô soát mắt 0/O hoặc I/l không khớp trang từng ký tự: ${oBad.map((e) => `${e.field} "${e.value}" ↔ "${web[e.field]}"`).join(", ")}`); continue; }
     const lines = sheetLines(sheet), title = `Datasheet: ${k.model[0]}`;
     const o = C.sheetPick(id, lines);
     if (!o || o.genset !== k.model[0]) throw new Error(`${pid}: bộ đọc không đọc được tờ`);
     const eye = (sheet.judge.eye || []).length ? `công suất tờ khác trang (${sheet.judge.eye.join(", ")}): giữ cả hai` : "";
-    const eyeNote = [res && "cứu tờ cổng loại: ô model soát mắt, chạy lại cổng", exc.engine?.config && `cấu hình riêng @${exc.engine.sheet}`, eyed.length && `ô soát mắt ảnh: ${eyed.join(", ")}`].filter(Boolean).join("; ");
+    const eyeNote = [res && "cứu tờ cổng loại: ô model soát mắt, chạy lại cổng", res?.alias && `tờ in tên "${res.alias}", nạp vào model trang (Khoa 15/12/2026)`, res?.dropped?.length && `bỏ ô công suất tờ khác trang: ${res.dropped.join(", ")}`, exc.engine?.config && `cấu hình riêng @${exc.engine.sheet}`, eyed.length && `ô soát mắt ảnh: ${eyed.join(", ")}`].filter(Boolean).join("; ");
     row("nạp", [eye, eyeNote].filter(Boolean).join("; "));
     const accessed = String(sheet.readAt || "").slice(0, 10);
     const cellOf = (f) => (eyeOf.get(pid) || []).find((e) => e.field === f);
     const excMd = Object.entries(exc).map(([f, x]) => x.config ? ` CẤU HÌNH RIÊNG: tờ in động cơ "${x.sheet}", trang "${web[f]}" → tờ nạp như tờ in (cấu hình <model>@<động cơ> của tab Tổ máy / bản chuẩn, ${cellOf(f).config.approved}).`
       : ` NGOẠI LỆ ô ${f}: tờ in "${x.sheet}", trang "${x.page}", coi là cùng mã chỉ cho tờ này (${cellOf(f).exception.approved}).`).join("")
-      + (res ? ` Cổng loại tờ vì đọc sai ô model ("${res.was ?? ""}"); ô model SOÁT MẮT ảnh cắt (hai người đọc trùng, = trang từng ký tự, ${cellOf("model").date ?? EYE_DATE}) thay chữ OCR rồi chạy lại cổng cho các ô khác (keypower-207 việc 4).` : "");
+      + (res?.alias ? ` TÊN TRÊN TỜ: tờ in "${res.alias}" (hai người đọc trùng), trang là "${web.model}"; công suất + động cơ + Hz của tờ là của trang → nạp vào model trang, NGOẠI LỆ TƯỜNG MINH chỉ tờ này (${cellOf("model").alias.approved}); ô công suất tờ khác trang bỏ${res.dropped.length ? ` (${res.dropped.join(", ")})` : " (không có)"}.`
+        : res ? ` Cổng loại tờ vì đọc sai ô model ("${res.was ?? ""}"); ô model SOÁT MẮT ảnh cắt (hai người đọc trùng, = trang từng ký tự, ${cellOf("model").date ?? EYE_DATE}) thay chữ OCR rồi chạy lại cổng cho các ô khác (keypower-207 việc 4).` : "");
     const eyeMd = !eyed.length ? excMd : ` Ô ${eyed.join(", ")}: cổng không nhận, SOÁT MẮT ảnh cắt của tờ (hai người đọc độc lập trùng từng ký tự, ${[...new Set((eyeOf.get(pid) || []).filter((e) => eyed.includes(e.field)).map((e) => e.date ?? EYE_DATE))].join(", ")}; danh sách suppliers/ocr-eye-${id}.json).${excMd}`;
     const md = [`URL: ${sheet.pdf}`, `Accessed: ${accessed}`, `From: ${sheet.url}`, "", `OCR tờ PDF ${id} (ảnh, không có lớp chữ): 6 lượt OCR bỏ phiếu, cổng kiểm nhận (lượt ${run}); chỉ ô cổng kiểm nhận. Dòng: nhãn | đơn vị (theo khung tờ sheet-templates/${id}.json) | giá trị in trên tờ (cột 2: bản vỏ SILENT TYPE; "-" = ô không nhận). PDF sha256 ${sheet.pdfSha256}.${eyeMd}`, "", ...lines, ""].join("\n");
     sources.push({ n, url: sheet.pdf, accessedAt: accessed, tier: "A", quote: [lines[0]], file: `sources/${id}/${n}.md`, _md: md });
