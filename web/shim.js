@@ -649,6 +649,22 @@
       if (rows.length < 1000) return out;
     }
   };
+  // NCC hãng của từng doc động cơ (api/specstd.js ?part=engine&makers=1; man-dong-co-chinh-hang): [{ id, key, makers }], chỉ doc
+  // có NCC hãng, trang 1000 dòng như genbidSpecStd; ném { message, status? } như nó.
+  window.genbidSpecStdMakers = async (part) => {
+    await ready;
+    const { data: { session } } = await sb.auth.getSession();
+    const out = [];
+    for (let from = 0; ; from += 1000) {
+      const rows = await specStdTimed(`specstd makers ${part}`, async (signal) => {
+        const r = await fetch(`/api/specstd?part=${encodeURIComponent(part)}&makers=1&from=${from}`, { headers: { Authorization: `Bearer ${session?.access_token || ""}` }, signal });
+        if (!r.ok) throw { message: `specstd makers ${part}: HTTP ${r.status}`, status: r.status };
+        return r.json();
+      });
+      out.push(...rows);
+      if (rows.length < 1000) return out;
+    }
+  };
   // Hạn chờ của MỖI yêu cầu tải bản chuẩn (một trang của một nhóm, một lần đọc dấu, một tệp mã đọc), KHÔNG của cả lượt tải (một
   // nhóm có nhiều trang tuần tự). Quá hạn: huỷ yêu cầu và ném { message, timeout: true } (màn Thông số giữ số đọc tại chỗ và nói
   // đúng lý do). Hằng số đặt ở window để test rút ngắn được; chỉ ba hàm tải bản chuẩn dưới đây dùng, các đường tải khác không đụng.
