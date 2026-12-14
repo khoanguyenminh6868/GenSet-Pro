@@ -5,4 +5,5 @@
 - Tờ leesLS 425 → 468. Test 3.327 / 0 lỗi, verify 0, spec-diff chỉ lees, quality qua, tab 0 lệch, 4.552 giá trị 0 thiếu nguyên văn.
 - Top 30 (cả hai bên gộp main): 21 / 1.129 lượt đổi, 0 chưa giải thích (YND490D).
 - Báo cáo `nghiem-thu/lees-ban-trung.md` + `.tsv` + `-top30.tsv`; script `nghiem-thu/pdf-dot-3-script/`.
+- Bị chặn: send_message về phiên điều phối bị từ chối (phiên cloud không được nhắn vào phiên chạy trên máy Khoa) → báo qua tệp này.
 - Chờ Khoa (3 câu, kèm đề xuất): 19 tổ máy một bản chứa trọn bản kia; 35 model hai tờ khác đuôi mã động cơ; mở rộng leesLS đọc voltage / speed / tiêu hao.
