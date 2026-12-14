@@ -34,7 +34,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 **Khoa đã duyệt 14/12 tối, đang làm:**
 - 6 câu nhỏ + 5 dòng công suất + 5 trang depco → session_011tAj4N7C8ppiYSYjMYfS2p (PR A #1692, PR B chưa có), trang-thai/sua-nho-1412-b.md
 - Chia chỗ bước 2 #1703: 9aaa192b XONG kèm điều kiện nén, tác giả đã đóng, đang soát (soat-1703) → ĐẠT thì merge
-- Động cơ: #1709 (19297c7c) + #1710 (c8e0e318) đang soát session_011tAj4NJeTTQJcsaV4Bw3iL (soat-1709-1710); merge #1709 rồi #1710; #1721 (4acb7ccb: ô lọc, 189 dòng tờ hãng, tab Tổ máy) XONG, soát sau khi #1710 đạt; số hãng còn thiếu (công suất, nước làm mát; ca 1103A-33TG1): phiên "Số của hãng còn thiếu" (trang-thai/so-hang-con-thieu.md), PR chồng #1721
+- Động cơ: #1710 (chứa #1709) đã merge 15/12 02:15 (kiểm Supplier publish đăng lại bản chuẩn); #1721 (ô lọc, 189 dòng tờ hãng, tab Tổ máy) đã đổi base sang main, cần gộp main + soát (soat-1721); số hãng còn thiếu (công suất, nước làm mát; ca 1103A-33TG1) + chữ bhp + ghi chú bot kWm: session_011tAj4Q4yjrNeDT1CGcjfRw (trang-thai/so-hang-con-thieu.md), PR chồng #1721
 - Gói IB2600626251 "Gần đạt nhất" + xếp máy mã gốc không đạt xuống sau: Khoa 14/12 TẠM BỎ QUA, không hỏi lại tới khi Khoa nhắc
 - agy lô 5 chạy từ 14/12 20:49 (một lô một lúc: script giết mọi agy khi quá giờ). XONG lô 5 → chạy LÔ 6 `genbid-work\agy\datasheet-lo6` (191 dòng: 13 động cơ Cummins / Weichai cần điều tốc, 103 Perkins, 75 FAWDE) bằng cùng lệnh Invoke-AgyRetry.ps1
 - Kiểm + nạp tờ agy còn lại: phiên trên máy local_d71be0bf-3b27-4e26-bc8c-23ddaf45733c, trang-thai/agy-nap-con-lai.md
