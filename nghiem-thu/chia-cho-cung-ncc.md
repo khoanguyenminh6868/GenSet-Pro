@@ -1,5 +1,32 @@
-# Dòng lặp cùng NCC + cùng động cơ chờ NCC khác (chia-cho-cung-ncc, 14/12/2026)
+# Dòng lặp cùng NCC + cùng động cơ chờ NCC khác (chia-cho-cung-ncc, lần 2 — 14/12/2026)
 
+**Kết luận lần 2:** đã làm điều kiện Khoa duyệt 15/12: máy đạt tỉ số nén KHÔNG nhường chỗ vì luật dòng lặp. PR nháp **#1703**, đầu nhánh **9aaa192b** (gộp main 9e28380b), CI xanh (suppliers run 49345369072, server run 49345369025). Đo lại main 9e28380b ↔ 9aaa192b: **không lượt nào giảm số máy đạt nén**; hạng 1–5, số dòng, trần đều không xấu đi. Chưa merge, chờ soát độc lập trên 9aaa192b.
+
+| Khoa cần biết | main 9e28380b → 9aaa192b |
+|---|---|
+| Lượt đổi top 30 (do-gop, 1.129 lượt, 0 lỗi, bidhist 14/12 15:49Z) | **177 lượt**, 265 dòng ra / 266 dòng vào |
+| Hạng 1–5 | không đổi ở lượt nào |
+| Số dòng mỗi lượt | không lượt nào ít hơn; 1 lượt thêm 1 dòng (IB2400617546#0 22 → 23) |
+| Trần NCC > 4 / động cơ > 3 | 0 → 0 |
+| Trần hãng > 10 | 1 → 1: cùng lượt IB2400238834#0, SDEC 11 cả hai bên (lượt lấp `free`, như trước) |
+| Máy đạt tỉ số nén (`comprMet`) trên lượt đổi | **729 → 730**; lượt giảm: **0** (IB2500410768#2 17 → 18) |
+| Dòng dư cùng NCC + cùng động cơ | 918 → 723 (lượt có dư 593 → 480) |
+| NCC / model / hãng TB (mọi lượt) | 14,36 → 14,42 · 18,19 → 18,20 · 7,96 → 7,96 |
+| Điểm TB dòng vào / ra | 269,5 / 285,3 (vào < ra ở 187 / 265 cặp, có chủ ý: NCC khác của model thường điểm thấp hơn) |
+| Điểm TB cả 30 dòng | 296,14 → 296,02; lượt đổi TB −0,80 / lượt |
+
+**Điều kiện mới** (`candidates`): gói đòi tỉ số nén ≥ / ≤ / khoảng (`hints.comprReq`, cờ điểm thông số bật — đúng điều kiện của `comprTier`) mà lượt có dòng lặp phải chờ → chọn lại CẢ lượt không có luật dòng lặp; bản đó nhiều dòng `comprMet` hơn thì lấy bản đó. Dùng cờ `comprMet` của bước chấm, không chấm lần hai. Bản không có luật dòng lặp chính là luật của main, nên số máy đạt không bao giờ thấp hơn main.
+- Xét ở **35 / 219** lượt đòi nén (lượt có dòng lặp phải chờ); đổi kết quả ở **2** lượt: IB2300094137#0 (đạt 16 → 18) và IB2500533266#0 (20 → 21), nay top 30 GIỐNG HỆT main. Danh sách 35 lượt: `chia-cho-cung-ncc-nen.tsv`.
+- **C2** (luật B 3 chỗ một hãng G7 / G20, chưa đổi): điều kiện mới chạm đúng hai lượt trên — cả hai là ca `MAKE_ROWS` Baudouin của lần 1 (mục 4). 33 lượt còn lại được xét nhưng giữ bản có luật (số đạt bằng nhau).
+- So từng lượt `pick` KHÔNG đủ: dò ngẫu nhiên 400 bộ dữ liệu nhỏ, bản so theo từng `pick` vẫn mất máy đạt ở 4 / 400 bộ (chỗ nhường ở lượt 3 chỗ một hãng làm máy đạt mất chỗ ở lượt lấp chung sau); bản so cả lượt: 0 / 400. Ca đó vào test.
+- Test: `chia-cho-cung-ncc.test.mjs` 8 ca (thêm: ca lỗi cũ — gói đòi nén, cefe212b ĐỎ, 9aaa192b xanh; và gói không đòi nén thì luật dòng lặp vẫn áp). `cand-ab` + `chia-cho-model` xanh.
+- Mọi dòng đổi: `chia-cho-cung-ncc.tsv` (531 dòng, cột `nguyen_nhan`): ra 196 dòng lặp chờ NCC khác + 69 dây chuyền; vào 178 NCC khác của model có dòng lặp ra + 54 NCC mới của model đã có trong top + 34 dây chuyền. 175 lượt còn lại đổi y như lần 1 (main 9e28380b không đổi top 30 so với 77982116 trên bidhist này: cùng số liệu mọi lượt).
+- Chưa đo 6 gói kiểm chuẩn (không có trong bidhist).
+- Câu hỏi: không có câu mới.
+
+---
+
+## Lần 1 (đầu nhánh cefe212b, base 77982116 — đã thay bằng lần 2)
 **Kết luận:** đã sửa, PR nháp **#1703** (nhánh `fix/chia-cho-cung-ncc`, đầu nhánh `cefe212b`, base main `77982116`), CI xanh. Luật chạy đúng ý: số dòng dư cùng NCC + cùng động cơ giảm 21 %, số NCC tăng nhẹ, hạng 1–5 / trần / số dòng giữ nguyên. Đổi lại, các dòng vào có điểm thấp hơn dòng ra mà chúng thay (thấp hơn ở 191 / 270 cặp, TB −18 điểm; điều này là có chủ ý, vì NCC khác của model thường điểm thấp hơn) và có 3 lượt đổi số máy đạt tỉ số nén (−2 dòng thực). Không thấy danh sách tệ đi rõ. **Đề xuất: merge.**
 
 | Khoa cần biết | main 77982116 → nhánh |
