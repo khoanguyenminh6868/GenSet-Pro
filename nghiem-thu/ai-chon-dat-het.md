@@ -1,4 +1,4 @@
-# ai-chon-dat-het (PR #1672, nháp)
+# ai-chon-dat-het (PR #1672, đã merge 14/12/2026, squash 37f107d5)
 
 Khoa 14/12/2026: "merge đi. làm 2,3" (mục 2 và 3 phía AI của nghiem-thu/diem-hsmt-2.md; mục 1 không làm).
 
