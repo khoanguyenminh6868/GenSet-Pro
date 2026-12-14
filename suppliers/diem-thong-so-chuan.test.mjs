@@ -107,3 +107,32 @@ test("độ ồn: nhãn có mức tải là độ ồn, không là tiêu hao; ô
   const u = C.build([s]).engines.flatMap((e) => e.uses)[0];
   assert.ok(u.specs.some((f) => f.key === "noise" && f.value === "95dB(A)"), JSON.stringify(u.specs));
 });
+
+// diem-hsmt-2 (Khoa 14/12/2026 "ok làm cả 3"; IB2600626251).
+test("hãng ở dòng thiết bị đóng cắt / tủ điện không là hãng động cơ", () => {
+  const h = hintsOf("Chương V. Yêu cầu kỹ thuật\nCB bảo vệ điện áp đầu ra: MCCB 3 pha, chất lượng tương đương sản phẩm của các hãng: Mitsubishi, Schneider, Clipsal, LS");
+  assert.ok(!h.engineMakes.includes("Mitsubishi"), h.engineMakes.join());
+  const pdf = hintsOf("Chương V. Yêu cầu kỹ thuật\n                               phẩm của các hãng: Mitsubishi, Schneider,");
+  assert.ok(!pdf.engineMakes.includes("Mitsubishi"));
+  assert.ok(hintsOf("Chương V. Yêu cầu kỹ thuật\nĐộng cơ: Mitsubishi hoặc tương đương").engineMakes.includes("Mitsubishi"));
+});
+test("hút khí tự nhiên: đọc thành na, nguồn tăng áp không đạt", () => {
+  assert.equal(SW.wantsOf("8 Hệ thống nạp khí Hút khí tự nhiên").aspiration, "na");
+  assert.equal(SW.wantsOf("Nạp khí: tăng áp hoặc hút khí tự nhiên").aspiration, undefined);
+  assert.equal(SW.fitOf("aspiration", "na", "Turbocharged and intercooled"), false);
+  assert.equal(SW.fitOf("aspiration", "na", "Natural"), true);
+  assert.equal(SW.wantText("aspiration", "na"), "hút khí tự nhiên");
+});
+test("tỉ số nén ≥: dòng có số đạt (không trượt mục nào) đứng trên dòng chưa rõ số dù điểm thấp hơn", () => {
+  const T = "| Model | Prime kVA | Prime kW | Engine | Alternator | Compression ratio | Governor |";
+  const l3 = [
+    { id: "nen-dat", country: "CN", confidence: "high", specTables: [{ n: 101, title: "Gensets", header: [T], rows: ["| a-1 | 750 | 600 | 6M33G825/5 | S5L1D-H41 | 19.5:1 | - |"] }] },
+    { id: "chua-ro", country: "CN", confidence: "high", specTables: [{ n: 101, title: "Gensets", header: [T], rows: ["| b-1 | 750 | 600 | QSK23-G2 | S5L1D-H41 | - | Electronic |"] }] },
+    { id: "nen-dat-co-khi", country: "CN", confidence: "high", specTables: [{ n: 101, title: "Gensets", header: [T], rows: ["| c-1 | 750 | 600 | S6R2-PTAA | S5L1D-H41 | 20:1 | Mechanical |"] }] },
+  ];
+  const h = free("Tỉ số nén | ≥ 19:1\nĐộng cơ: Kiểu điều tốc | Điện tử");
+  const go = (flag) => { process.env.GENBID_SPEC_POINTS = flag; try { return candidates(C.build(l3), { value: 700, unit: "kVA" }, h, { suppliers: l3 }).top.map((x) => x.u.supplierId); } finally { delete process.env.GENBID_SPEC_POINTS; } };
+  const on = go("1");
+  assert.equal(on[0], "nen-dat");
+  assert.ok(on.indexOf("chua-ro") < on.indexOf("nen-dat-co-khi"), on.join());
+});
