@@ -433,7 +433,7 @@
         if (!xs.length) { none.push(emptyRow(fid, FIELD[fid].vi)); return ""; }
         return `<dt data-tmf="${fid}">${esc(FIELD[fid].vi)}</dt><dd data-tmf="${fid}">${xs.map((x) => line(fid, x)).join("")}</dd>`;
       }).join("");
-      return dl ? `<h4>${esc(title)}</h4><dl class="kv tmkv">${dl}</dl>` : "";
+      return dl ? `<h4>${esc(title)}</h4><dl class="kv kvd tmkv">${dl}</dl>` : "";
     }).join("");
     return `<div class="small muted tmcount">${FIELDS.length - none.length - noEng} / ${FIELDS.length} trường có giá trị.</div>` + secs + emptyFold(none);
   }
@@ -442,7 +442,7 @@
   const NO_VALUE = "Chưa có số";
   const emptyRow = (fid, vi, attr = "data-tmf", text = NO_VALUE) => `<dt ${attr}="${fid}" class="tmnone">${esc(vi)}</dt><dd ${attr}="${fid}" class="tmnone"><span class="muted" title="Bản chuẩn không có giá trị cho trường này: nguồn không ghi, hoặc bộ đọc chưa đọc được">${esc(text)}</span></dd>`;
 
-  const emptyFold = (rows) => (rows.length ? `<details class="tmempty"><summary>${NO_VALUE}: ${rows.length} trường</summary><dl class="kv tmkv">${rows.join("")}</dl></details>` : "");
+  const emptyFold = (rows) => (rows.length ? `<details class="tmempty"><summary>${NO_VALUE}: ${rows.length} trường</summary><dl class="kv kvd tmkv">${rows.join("")}</dl></details>` : "");
 
   // ---------- Thông số chuẩn của động cơ / đầu phát / BĐK lắp kèm (PR 2 to-may-tach-dong-co, Khoa 12/12/2026) ----------
   // Doc `engine:<khoá>` / `alternator:<khoá>` / `controller:<khoá>` của bản chuẩn (api/specstd.js ?part=&key=): số của MODEL bộ phận,
@@ -510,7 +510,7 @@
       return `<dt data-tmp="${f.id}">${esc(f.vi)}</dt><dd data-tmp="${f.id}">${xs.map((x) => `<div class="tmval">${x.head ? `${esc(x.head)}: ` : ""}<b>${esc(x.text)}</b>${x.notes.length ? ` <span class="muted small">(${esc(x.notes.join("; "))})</span>` : ""}</div>`).join("")}</dd>`;
     }).join("");
     const n = PART_FIELDS[part].filter((f) => (fields[f.id] || []).length).length;
-    return `<div class="small muted tmcount">${n} / ${PART_FIELDS[part].length} trường có giá trị.</div>${rows ? `<dl class="kv tmkv tmpart" data-tmpart="${part}">${rows}</dl>` : ""}${emptyFold(none)}`;
+    return `<div class="small muted tmcount">${n} / ${PART_FIELDS[part].length} trường có giá trị.</div>${rows ? `<dl class="kv kvd tmkv tmpart" data-tmpart="${part}">${rows}</dl>` : ""}${emptyFold(none)}`;
   }
   // Tiêu đề khối: nói rõ đây là số của model bộ phận (mọi NCC + tờ hãng), không phải số NCC ghi cho tổ máy.
   const partTitle = (part, model, make) => `Thông số ${PART_VI[part]} ${make ? `${make} ` : ""}${model}`;
