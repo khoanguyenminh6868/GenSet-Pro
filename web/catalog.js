@@ -9421,6 +9421,21 @@
     ["tecgen-fujian", 568, "TG22SDSD6", null, null, "| Alternator Model | TGI184S16 | TGI184S16", "setlevel", {"from": "rated", "to": "standby"}, "F: cột \"Standy Power\" (trang viết sai chính tả Standby) đọc thành mức rated"],
     ["tecgen-fujian", 496, null, "DEIF SGC420", "alternator", "| Alternator Model | TGI274S72 | Controller | DEIF SGC420", "drop", null, "B: mã bộ điều khiển đọc thành đầu phát"],
     ["tecgen-fujian", 574, null, "DEIF SGC-420", "alternator", "| Alternator Type | Brushless, Single Bearing, 3P/4W | Controller | DEIF SGC-420", "drop", null, "B: mã bộ điều khiển đọc thành đầu phát"],
+    // D (tự quét lại): trang "Buy … manufacturer" của tecgen ghép công suất của sản phẩm khác vào động cơ của trang — lệch > 1,6 lần trung vị
+    // công suất mà ≥ 2 NCC khác ghi cho cùng mã động cơ (so độ lớn, không ghi số nào ra dữ liệu): bỏ công suất, giữ bản ghi.
+    ...[[244, "N490D", "| Engine Model: | N490D"], [307, "N490D", "| Engine Model: | N490D"], [311, "JE493DB-04", "| Engine Model: | JE493DB-04"],
+      [321, "YC6MJ500L-D21", "| Engine Model: | Yuchai YC6MJ500L-D21"], [340, "4BG1-Z", "| Engine Model: | 4BG1-Z"], [457, "12M26D1012E201", "| Engine Model: | 12M26D1012E201"],
+      [469, "QC490D", "| Engine Model: | QC490D"], [474, "WP2.3D58E201", "| Engine Model: | WP2.3D58E201"], [518, "KTA50-G15X", "| Engine Model: | Cummins KTA50-G15X"],
+      [602, "R6105ZD", "| Engine Model: | R6105ZD"], [602, "TGI274S75", "| Alternator: | TGI274S75", "alternator"], [617, "WP13D440E310", "| Engine Model: | WP13D440E310"],
+      [638, "WP13D440E310", "| Engine Model: | WP13D440E310"], [661, "KTA50-G15X", "| Engine Model: | Cummins KTA50-G15X"], [689, "KTA50-G15X", "| Engine Model: | Cummins KTA50-G15X"],
+      [691, "6BTA5.9-G2", "| Engine Model: | 6BTA5.9-G2"], [734, "4M06G50/5", "| Engine Model: | 4M06G50/5"], [753, "6BTA5.9-G2", "| Engine Model: | 6BTA5.9-G2"],
+      [778, "KTA50-G15X", "| Engine Model: | Cummins KTA50-G15X"], [787, "KTA50-G15X", "| Engine Model: | Cummins KTA50-G15X"], [788, "4M06G50/5", "| Engine Model: | 4M06G50/5"],
+      [789, "4M06G50/5", "| Engine Model: | 4M06G50/5"], [795, "R6105ZD", "| Engine Model: | R6105ZD"], [795, "TGI274S75", "| Alternator: | TGI274S75", "alternator"],
+      [797, "YC6MJ500L-D21", "| Engine Model: | Yuchai YC6MJ500L-D21"], [806, "6BTA5.9-G2", "| Engine Model: | 6BTA5.9-G2"], [811, "12M26D1012E201", "| Engine Model: | 12M26D1012E201"],
+      [826, "R6105AZD", "| Engine Model: | R6105AZD"], [832, "KTA50-G15X", "| Engine Model: | Cummins KTA50-G15X"], [846, "JE493DB-04", "| Engine Model: | JE493DB-04"],
+      [861, "WP13D440E310", "| Engine Model: | WP13D440E310"], [876, "12M26D1012E201", "| Engine Model: | 12M26D1012E201"],
+    ].map(([n, model, line, kind]) => ["tecgen-fujian", n, null, model, kind || null, line, "nopower", null, "D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)"]),
+    ["tecgen-fujian", 426, "TG28SDS", null, null, "| Engine Model: | 4BG1-Z", "nopower", null, "D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)"],
     // Dòng trùng nguyên văn ở trang khác (gộp vào bản ghi trang trước, lộ ra khi trang trước đã bỏ).
     ["sunkings", 226, "10-80KW (12.5-100KVA)", null, null, "| 10-80KW (12.5-100KVA) | 80-200KW (100-250KVA) | 200-600KW (250-750KVA)", "drop", null, "B: dòng dải công suất (\"80-200KW (100-250KVA)\") đọc thành tổ máy / động cơ / đầu phát"],
     ["sunkings", 226, "600-1000KW (750-1250KVA)", null, null, "| 600-1000KW (750-1250KVA) | 1000-1600KW (1250-2000KVA) | 1600-3000KW (2000-3750KVA)", "drop", null, "B: dòng dải công suất (\"80-200KW (100-250KVA)\") đọc thành tổ máy / động cơ / đầu phát"],
