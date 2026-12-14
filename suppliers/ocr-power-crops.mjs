@@ -19,8 +19,9 @@ if (!TEMPLATES[NCC] || !dir || !out) { console.error("cần --ncc <ncc có khung
 const ROWS = arg("rows", "power").split(/[\s,]+/).filter(Boolean);
 const only = arg("ids") ? new Set(arg("ids").split(/[\s,]+/).filter(Boolean)) : null;
 
-// Tờ cần cắt: đã nhận, có ô công suất đã cắt.
-const acceptedWithPower = (rec) => !!(rec?.sheet && rec.judge && !rec.judge.reject && rec.pdf && ROWS.some((k) => (rec.sheet.boxes?.[k] ?? []).some(Boolean)));
+// Tờ cần cắt: đã nhận (hoặc cổng loại mà nêu tên trong `--ids`: soát mắt ô model của tờ cổng loại oan, keypower-207 việc 4,
+// Khoa duyệt 14/12/2026), có ô đã cắt của một hàng nêu.
+const acceptedWithPower = (rec) => !!(rec?.sheet && rec.judge && (!rec.judge.reject || only?.has(rec.id)) && rec.pdf && ROWS.some((k) => (rec.sheet.boxes?.[k] ?? []).some(Boolean)));
 const recs = fs.readdirSync(dir).filter((f) => /^p\d+\.json$/.test(f)).map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")))
   .filter((r) => acceptedWithPower(r) && (!only || only.has(r.id))).sort((a, b) => Number(a.id.slice(1)) - Number(b.id.slice(1))).slice(0, max);
 

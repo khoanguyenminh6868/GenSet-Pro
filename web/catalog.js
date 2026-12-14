@@ -9330,6 +9330,13 @@
     ["tecgen-fujian", 804, "TG99PSD6", "1106A-70TG1", "| Cylinder | 4 | Engine Brand | Perkins (Wuxi)", "cyl", "agg-power, aoke-yangzhou, bdadl-shanghai +40 NCC: 6", "Khoa duyệt 14/12 câu C2"],
     ["sunkings", 316, "SPF358", "1706A-E93TAG2", "| Displacement | 8.8L", "disp", "depco-power, jet-power, jiuan-power +2 NCC: 9.29; genlitec, jinlongteng-fujian, waeta-fujian: 9.3", "Khoa duyệt 14/12 câu C2"],
     ["tecgen-fujian", 242, "TG25YDSD6", "YND490D", "| Displacement | 2.54L", "disp", "bobig-power: 2.42; waeta-fujian: 2.41; wintpower: 2.417", "Khoa duyệt 15/12 câu W1"],
+    // Khoa duyệt 15/12/2026 câu C3 (cau-hoi/soat-1666-1667-lan-2.md): 6 ô đường kính × hành trình chắc sai; 37 ô lệch ít giữ.
+    ["huipu-power", 107, "HP-M1100", "18V2000G26F", "| HP-M1100 | 1000 | 1100 | 18V2000G26F | 12 | 165*1920 | 48.7 | 253.7 | 467 | 260 | 4562*2200*2515 | 8775", "bore", "kangwo-guangdong: 165*190; 4 NCC: 135 × 156", "Khoa duyệt 15/12 câu C3"],
+    ["huipu-power", 108, "HP-S400", "SC25G610D2", "| HP-S400 | 360 | 400 | SC25G610D2 | 12 | 135*750 | 25.8 | 97.8 | 210 | 65 | 3533*1400*1992 | 4300", "bore", "21 NCC: 135 × 150", "Khoa duyệt 15/12 câu C3"],
+    ["jlmech-wuhan", 110, "JL-220GF", "TAD1351GE", "| JL-220GF | 220 | 275 | 396 | TAD1351GE | 6 | 108*130 | 7.15 | 204 | 2600*1100*1530 | 1950", "bore", "8 NCC: 131 × 158", "Khoa duyệt 15/12 câu C3"],
+    ["tecgen-fujian", 479, "TG254WCS", "WP10D238E200", "| Bore of Stroke (mm) | 105 x 130", "bore", "21 NCC: 126 × 130", "Khoa duyệt 15/12 câu C3"],
+    ["tecgen-fujian", 263, "TG440CSD6", "QSNT-G3", "| Bore of Stroke (mm) | 114 x 135", "bore", "14 NCC: 140 × 152", "Khoa duyệt 15/12 câu C3"],
+    ["tecgen-fujian", 157, null, "BFM3C", "| Bore×Stroke (mm×mm) | 108x130", "bore", "4 NCC: 98 × 105", "Khoa duyệt 15/12 câu C3"],
     ["jlmech-wuhan", 110, "JL-220GF", "TAD1351GE", "| JL-220GF | 220 | 275 | 396 | TAD1351GE | 6 | 108*130 | 7.15 | 204 | 2600*1100*1530 | 1950", "disp", "bdadl-shanghai, frs-shenyang, fukangsi-yangzhou +9 NCC: 12.78", "Khoa duyệt 14/12 câu C2"],
     // #1667 (p2)
     ["pulita-energy", 105, "PLC-1000GF", "H16V190ZLT-2", "| Displacement (L) | 71.4 | 52.5", "disp", "jichai: 97.53", "Khoa duyệt 14/12 câu C2"],
