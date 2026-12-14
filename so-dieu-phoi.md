@@ -19,7 +19,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 | PR | Việc | Phiên | Bước kế |
 |---|---|---|---|
 | #1680 a3 | lees 40 bảng cũ + 3 tổ máy | …QcnB3 | soát ĐẠT ở e52daa57; merge sau #1665 (so patch vì đã gộp a2) |
-| #1688 a4 | lees 19 tổ máy + mở rộng leesLS | …PECbd | đang làm |
+| #1688 a4 | lees 7 tổ máy + đọc thêm 2.581 ô | …PECbd (xong) | 61396467, đang soát (soat-1688.md); merge sau #1680 |
 | #1684 | ComAp tách đời | …Qdmx2 | 1d310669, đang soát (soat-1684.md); PR 2 chờ 3 câu |
 | #1685 | luật chia chỗ | …Rrjr3 | XONG, trình Khoa số đo, chưa soát |
 | #1686 | OCR koten 35 dòng | …ScJxJ | chờ test / top 30 → soát; đổi base sang main |
@@ -35,7 +35,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 - #1685 chia chỗ: đang soát session_011tAj4NQQjLzUs6Ub9ZxgMC → ĐẠT thì merge, RỒI mở PR riêng cho dòng cùng NCC + cùng model chờ
 - agy lô 5 chạy từ 14/12 20:49 (một lô một lúc: script giết mọi agy khi quá giờ). XONG lô 5 → chạy LÔ 6 `genbid-work\agy\datasheet-lo6` (191 dòng: 13 động cơ Cummins / Weichai cần điều tốc, 103 Perkins, 75 FAWDE) bằng cùng lệnh Invoke-AgyRetry.ps1
 - Kiểm + nạp tờ agy còn lại: phiên trên máy local_d71be0bf-3b27-4e26-bc8c-23ddaf45733c, trang-thai/agy-nap-con-lai.md
-- lees Mitsubishi 9 máy bù công suất từ leaflet: PR riêng, chưa giao (sau #1680, #1688)
+- lees Mitsubishi bù công suất: KHÔNG còn việc (8 / 9 máy đã có số từ tờ chữ #1665), chỉ còn LSSM2500S3 chờ Khoa
 - ComAp PR 2: session_011tAj4P5VDFenu3N1PYkAa1 (trang-thai/comap-pr2.md)
 - Điều tốc áp luật: session_011tAj4QF1zPsH2MLKJdkwNN (trang-thai/dieu-toc-doc-dung.md); G1 / G2 chờ Khoa
 - Ghép đầu phát theo từng dòng + quy đổi kW: …QQitM, PR sau #1690 (ghep-dau-phat-2)
