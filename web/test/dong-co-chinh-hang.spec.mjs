@@ -73,9 +73,10 @@ test("đủ số hãng: mọi dòng in đậm số của hãng kèm tên hãng; 
   await expect(cmp.locator("details.nccfold .ctlfoldb")).toContainText("16 : 1 (1 nhà cung cấp)");
   // Công suất: điều kiện của số hãng giữ; số standby chỉ NCC ghi nằm trong khối gập kèm điều kiện.
   const pw = dd(page, "Công suất động cơ");
-  await expect(pw.locator(".mkval")).toContainText("103 kWm");
+  // Đơn vị như nguồn ghi (man-dong-co-2 việc 2): mục `unit: "kW"` không cờ kWm → "kW".
+  await expect(pw.locator(".mkval")).toContainText("103 kW (");
   await expect(pw.locator(".mkval")).toContainText("điều kiện: liên tục (prime), 1500 rpm");
-  await expect(pw.locator("details.nccfold .ctlfoldb")).toContainText("113 kWm (1 nhà cung cấp; điều kiện nguồn ghi: dự phòng (standby), 1500 rpm (1))");
+  await expect(pw.locator("details.nccfold .ctlfoldb")).toContainText("113 kW (1 nhà cung cấp; điều kiện nguồn ghi: dự phòng (standby), 1500 rpm (1))");
   // Nhóm đường cũ (đường kính × hành trình): giá trị catalog của NCC hãng in đậm.
   await expect(dd(page, "Đường kính").locator(".mkval")).toContainText("số của hãng FUJIAN TECGEN POWER CO., LTD.");
   await shot(page, "du-so-hang-may-tinh");

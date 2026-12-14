@@ -83,7 +83,7 @@ test("makerSplit: mục có cờ tách id hãng / id NCC (cùng số ở cả ha
   // dong-co-chuan-hoa-43 (14/12/2026): powerOf nhận phần chỉ có HP cả khi không `part` (model chỉ HP hiện bản chuẩn).
   assert.deepEqual(S.groupOf("power", ps.mk).values.map((v) => v.label), ["110 HP"]);
   assert.deepEqual(S.groupOf("power", ps.mk, String, null, { part: true }).values.map((v) => v.label), ["110 HP"]);
-  assert.deepEqual(S.groupOf("power", ps.ncc, String, null, { part: true }).values.map((v) => v.label), ["80 kWm"]);
+  assert.deepEqual(S.groupOf("power", ps.ncc, String, null, { part: true }).values.map((v) => v.label), ["80 kW"]); // nguồn không ghi chữ kWm → "kW" (man-dong-co-2 việc 2)
 });
 
 test("makerSplitOld: giá trị catalog có NCC hãng → bên hãng (chỉ id hãng), id còn lại → bên NCC; giữ số dòng, nhãn", () => {
