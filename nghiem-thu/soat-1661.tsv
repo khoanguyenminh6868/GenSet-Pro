@@ -1,0 +1,483 @@
+muc	chi_tiet...
+o-doi-vs-chu-to	fdk-energy	1088	P165/H1	1106A-70TAG2	engine	s.compr	6:1		(ô bị bỏ)
+o-doi-vs-chu-to	genlitec	1010	GSC15S5-II	4Z2.3-G21	engine	s.cyl		4	có
+o-doi-vs-chu-to	genlitec	1010	GSC15S5-II	4Z2.3-G21	engine	s.disp		2.3	có
+o-doi-vs-chu-to	genlitec	1012	GSC15S5-I	4Z2.3-G11	engine	s.cyl		4	có
+o-doi-vs-chu-to	genlitec	1012	GSC15S5-I	4Z2.3-G11	engine	s.disp		2.3	có
+o-doi-vs-chu-to	gfe-power	1010	GFE2750BSC	12M55G2750/5	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1010	GFE2750BSC	12M55G2750/5	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1010	GFE2750BSC	S7L1D-J41	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1010	GFE2750BSC	S7L1D-J41	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1010	GFE2750BSC	S7L1D-J41	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1010	GFE2750BSC	S7L1D-J41	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1023	GFE385PLC	2206C-E13TAG2L	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1023	GFE385PLC	2206C-E13TAG2L	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1023	GFE385PLC	TAL-A46-H	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1023	GFE385PLC	TAL-A46-H	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1023	GFE385PLC	TAL-A46-H	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1023	GFE385PLC	TAL-A46-H	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1043	GFE10PLC	403D-11G	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1043	GFE10PLC	403D-11G	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1043	GFE10PLC	TAL-A40-C	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1043	GFE10PLC	TAL-A40-C	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1043	GFE10PLC	TAL-A40-C	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1043	GFE10PLC	TAL-A40-C	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1044	GFE88PSC	1104A-44TG2	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1044	GFE88PSC	1104A-44TG2	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1044	GFE88PSC	UCI224G	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1044	GFE88PSC	UCI224G	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1044	GFE88PSC	UCI224G	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1044	GFE88PSC	UCI224G	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1045	GFE275PLC	1206A-E70TTAG3	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1045	GFE275PLC	1206A-E70TTAG3	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1045	GFE275PLC	TAL-A46-D	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1045	GFE275PLC	TAL-A46-D	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1045	GFE275PLC	TAL-A46-D	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1045	GFE275PLC	TAL-A46-D	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1046	GFE275PSC	1206A-E70TTAG3	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1046	GFE275PSC	1206A-E70TTAG3	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1046	GFE275PSC	S4L1S-C4	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1046	GFE275PSC	S4L1S-C4	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1046	GFE275PSC	S4L1S-C4	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1046	GFE275PSC	S4L1S-C4	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1047	GFE17PSC	403A-15G2	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1047	GFE17PSC	403A-15G2	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1047	GFE17PSC	S0L1-P1	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1047	GFE17PSC	S0L1-P1	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1047	GFE17PSC	S0L1-P1	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1047	GFE17PSC	S0L1-P1	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1048	GFE330PSC	1506A-E88TAG5	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1048	GFE330PSC	1506A-E88TAG5	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1048	GFE330PSC	S4L1D-D4	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1048	GFE330PSC	S4L1D-D4	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1048	GFE330PSC	S4L1D-D4	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1048	GFE330PSC	S4L1D-D4	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1049	GFE330PLC	1506A-E88TAG5	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1049	GFE330PLC	1506A-E88TAG5	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1049	GFE330PLC	TAL046F	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1049	GFE330PLC	TAL046F	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1049	GFE330PLC	TAL046F	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1049	GFE330PLC	TAL046F	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1050	GFE22PLC	404A-22G1	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1050	GFE22PLC	404A-22G1	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1050	GFE22PLC	TAL-A40-C	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1050	GFE22PLC	TAL-A40-C	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1050	GFE22PLC	TAL-A40-C	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1050	GFE22PLC	TAL-A40-C	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1051	GFE385PSC	2206C-E13TAG2	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1051	GFE385PSC	2206C-E13TAG2	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1051	GFE385PSC	S4L1D-E4	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1051	GFE385PSC	S4L1D-E4	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1051	GFE385PSC	S4L1D-E4	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1051	GFE385PSC	S4L1D-E4	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1052	GFE385PLC	2206A-E13TAG2	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1052	GFE385PLC	2206A-E13TAG2	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1052	GFE385PLC	TAL046H	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1052	GFE385PLC	TAL046H	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1052	GFE385PLC	TAL046H	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1052	GFE385PLC	TAL046H	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1053	GFE22PSC	404A-22G1	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1053	GFE22PSC	404A-22G1	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1053	GFE22PSC	S0L2-G1	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1053	GFE22PSC	S0L2-G1	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1053	GFE22PSC	S0L2-G1	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1053	GFE22PSC	S0L2-G1	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1054	GFE22PLC	404A-22G	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1054	GFE22PLC	404A-22G	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1054	GFE22PLC	TAL040F	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1054	GFE22PLC	TAL040F	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1054	GFE22PLC	TAL040F	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1054	GFE22PLC	TAL040F	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1055	GFE495PLC	2506C-E15TAG1L	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1055	GFE495PLC	2506C-E15TAG1L	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1055	GFE495PLC	TAL-A47-B	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1055	GFE495PLC	TAL-A47-B	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1055	GFE495PLC	TAL-A47-B	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1055	GFE495PLC	TAL-A47-B	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1056	GFE440PSC	2206C-E13TAG3	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1056	GFE440PSC	2206C-E13TAG3	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1056	GFE440PSC	S4L1S-F4	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1056	GFE440PSC	S4L1S-F4	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1056	GFE440PSC	S4L1S-F4	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1056	GFE440PSC	S4L1S-F4	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1057	GFE440PLC	2206A-E13TAG3	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1057	GFE440PLC	2206A-E13TAG3	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1057	GFE440PLC	TAL-047A	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1057	GFE440PLC	TAL-047A	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1057	GFE440PLC	TAL-047A	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1057	GFE440PLC	TAL-047A	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1058	GFE550PSC	2506C-E15TAG2	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1058	GFE550PSC	2506C-E15TAG2	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1058	GFE550PSC	S5L1D-C4	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1058	GFE550PSC	S5L1D-C4	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1058	GFE550PSC	S5L1D-C4	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1058	GFE550PSC	S5L1D-C4	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1059	GFE33PSC	1103A-33G	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1059	GFE33PSC	1103A-33G	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1059	GFE33PSC	S0L2-P1	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1059	GFE33PSC	S0L2-P1	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1059	GFE33PSC	S0L2-P1	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1059	GFE33PSC	S0L2-P1	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1060	GFE660PLC	2806C-E18TAG1A	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1060	GFE660PLC	2806C-E18TAG1A	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1060	GFE660PLC	TAL-A47-E	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1060	GFE660PLC	TAL-A47-E	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1060	GFE660PLC	TAL-A47-E	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1060	GFE660PLC	TAL-A47-E	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1061	GFE660PSC	2806C-E18TAG1A	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1061	GFE660PSC	2806C-E18TAG1A	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1061	GFE660PSC	S5L1D-E4	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1061	GFE660PSC	S5L1D-E4	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1061	GFE660PSC	S5L1D-E4	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1061	GFE660PSC	S5L1D-E4	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1062	GFE660PLC	2806A-E18TAG1A	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1062	GFE660PLC	2806A-E18TAG1A	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1062	GFE660PLC	TAL047E	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1062	GFE660PLC	TAL047E	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1062	GFE660PLC	TAL047E	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1062	GFE660PLC	TAL047E	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1063	GFE50PLC	1103A-33TG1	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1063	GFE50PLC	1103A-33TG1	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1063	GFE50PLC	TAL-A42-F	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1063	GFE50PLC	TAL-A42-F	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1063	GFE50PLC	TAL-A42-F	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1063	GFE50PLC	TAL-A42-F	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1064	GFE50PSC	1103A-33G	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1064	GFE50PSC	1103A-33G	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1064	GFE50PSC	S1L2-R1	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1064	GFE50PSC	S1L2-R1	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1064	GFE50PSC	S1L2-R1	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1065	GFE66PLC	1103A-33TG2	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1065	GFE66PLC	1103A-33TG2	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1065	GFE66PLC	TAL-A42-F	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1065	GFE66PLC	TAL-A42-F	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1065	GFE66PLC	TAL-A42-F	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1065	GFE66PLC	TAL-A42-F	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1066	GFE66PSC	1103A-33TG2	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1066	GFE66PSC	1103A-33TG2	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1066	GFE66PSC	S1L2-Y1	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1066	GFE66PSC	S1L2-Y1	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1066	GFE66PSC	S1L2-Y1	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1066	GFE66PSC	S1L2-Y1	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1067	GFE110PSC	1104C-44TAG2	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1067	GFE110PSC	1104C-44TAG2	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1067	GFE110PSC	UCI274C	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1067	GFE110PSC	UCI274C	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1067	GFE110PSC	UCI274C	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1067	GFE110PSC	UCI274C	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1068	GFE150PSC	1106A70TAG2	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1068	GFE150PSC	1106A70TAG2	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1069	GFE150PLC	1106A-70TG1	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1069	GFE150PLC	1106A-70TG1	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1069	GFE150PLC	TAL044-H	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1069	GFE150PLC	TAL044-H	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1069	GFE150PLC	TAL044-H	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1069	GFE150PLC	TAL044-H	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1070	GFE165PLC	1106A-70TAG2	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1070	GFE165PLC	1106A-70TAG2	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1070	GFE165PLC	TAL-A44-J	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1070	GFE165PLC	TAL-A44-J	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1070	GFE165PLC	TAL-A44-J	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1070	GFE165PLC	TAL-A44-J	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1071	GFE165PSC	1106A-70TAG2	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1071	GFE165PSC	1106A-70TAG2	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1072	GFE220PSC	1106A-70TAG4	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1072	GFE220PSC	1106A-70TAG4	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1072	GFE220PSC	UCI274H	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1072	GFE220PSC	UCI274H	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1072	GFE220PSC	UCI274H	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1072	GFE220PSC	UCI274H	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1002	GFE3000BSC	16M55G3000/5	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1002	GFE3000BSC	16M55G3000/5	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1002	GFE3000BSC	P80LVSI804S	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1002	GFE3000BSC	P80LVSI804S	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1002	GFE3000BSC	P80LVSI804S	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1002	GFE3000BSC	P80LVSI804S	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1005	GFE2200CSC	QSK50-G17	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1005	GFE2200CSC	QSK50-G17	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1005	GFE2200CSC	S7L1D-G41	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1005	GFE2200CSC	S7L1D-G41	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1005	GFE2200CSC	S7L1D-G41	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1005	GFE2200CSC	S7L1D-G41	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1006	GFE2000CSC	KTA50-G16A	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1006	GFE2000CSC	KTA50-G16A	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1006	GFE2000CSC	S7L1D-F41	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1006	GFE2000CSC	S7L1D-F41	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1006	GFE2000CSC	S7L1D-F41	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1006	GFE2000CSC	S7L1D-F41	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1073	GFE650CSC	QSK19-G6	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1073	GFE650CSC	QSK19-G6	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1073	GFE650CSC	S5L1D-E4	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1073	GFE650CSC	S5L1D-E4	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1073	GFE650CSC	S5L1D-E4	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1073	GFE650CSC	S5L1D-E4	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1074	GFE60CSC	4BTA3.9G2	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1074	GFE60CSC	4BTA3.9G2	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1074	GFE60CSC	S1L2-Y1	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1074	GFE60CSC	S1L2-Y1	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1074	GFE60CSC	S1L2-Y1	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1074	GFE60CSC	S1L2-Y1	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1075	GFE22CSC	4B3.9-G11	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1075	GFE22CSC	4B3.9-G11	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1075	GFE22CSC	S0L2-G1	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1075	GFE22CSC	S0L2-G1	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1075	GFE22CSC	S0L2-G1	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1075	GFE22CSC	S0L2-G1	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1076	GFE35CSC-1	4BT3.9-G1	engine	s.phase		1-Phase	có
+o-doi-vs-chu-to	gfe-power	1076	GFE35CSC-1	UCI224D	alternator	s.phase		1-Phase	có
+o-doi-vs-chu-to	gfe-power	1076	GFE35CSC-1	UCI224D	alternator	s.altPhase		1-Phase	có
+o-doi-vs-chu-to	gfe-power	1076	GFE35CSC-1	UCI224D	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1077	GFE65CSC-1	6BT5.9-G1	engine	s.phase		1-Phase	có
+o-doi-vs-chu-to	gfe-power	1077	GFE65CSC-1	6BT5.9-G1	engine	s.pf		Cos Φ = 1	có
+o-doi-vs-chu-to	gfe-power	1078	GFE33CSC	4B3.9-G12	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1078	GFE33CSC	4B3.9-G12	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1078	GFE33CSC	S0L2-P1	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1078	GFE33CSC	S0L2-P1	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1078	GFE33CSC	S0L2-P1	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1078	GFE33CSC	S0L2-P1	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1079	GFE55CSC	4BTA3.9G2	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1079	GFE55CSC	4BTA3.9G2	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1079	GFE55CSC	S1L2-R1	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1079	GFE55CSC	S1L2-R1	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1079	GFE55CSC	S1L2-R1	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1080	GFE66CSC	4BTA3.9-G11	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1080	GFE66CSC	4BTA3.9-G11	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1080	GFE66CSC	S1L2-Y1	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1080	GFE66CSC	S1L2-Y1	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1080	GFE66CSC	S1L2-Y1	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1080	GFE66CSC	S1L2-Y1	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1081	GFE88CSC	4BTA3.9-G11	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1081	GFE88CSC	4BTA3.9-G11	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1081	GFE88CSC	UCI224G	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1081	GFE88CSC	UCI224G	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1081	GFE88CSC	UCI224G	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1081	GFE88CSC	UCI224G	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1082	GFE110CSC	6BT5.9-G1	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1082	GFE110CSC	6BT5.9-G1	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1082	GFE110CSC	UCI274C	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1082	GFE110CSC	UCI274C	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1082	GFE110CSC	UCI274C	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1082	GFE110CSC	UCI274C	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1083	GFE132CSC	6BTA5.9-G2	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1083	GFE132CSC	6BTA5.9-G2	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1083	GFE132CSC	UCI274D	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1083	GFE132CSC	UCI274D	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1083	GFE132CSC	UCI274D	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1083	GFE132CSC	UCI274D	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1084	GFE275CSC	6LTAA8.9-G3	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1084	GFE275CSC	6LTAA8.9-G3	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1085	GFE425CSC	6ZTAA13-G3	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1085	GFE425CSC	6ZTAA13-G3	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1085	GFE425CSC	S4L1D-F4	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1085	GFE425CSC	S4L1D-F4	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1085	GFE425CSC	S4L1D-F4	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1085	GFE425CSC	S4L1D-F4	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1086	GFE550CSC	QSZ13-G10	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1086	GFE550CSC	QSZ13-G10	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1086	GFE550CSC	S5L1D-C4	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1086	GFE550CSC	S5L1D-C4	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1086	GFE550CSC	S5L1D-C4	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1086	GFE550CSC	S5L1D-C4	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1087	GFE715CSC	QSK19-G4	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1087	GFE715CSC	QSK19-G4	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1087	GFE715CSC	S5L1D-F4	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1087	GFE715CSC	S5L1D-F4	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1087	GFE715CSC	S5L1D-F4	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1087	GFE715CSC	S5L1D-F4	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1088	GFE770CSC	KTA38-GA	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1088	GFE770CSC	KTA38-GA	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1088	GFE770CSC	S5L1D-G4	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1088	GFE770CSC	S5L1D-G4	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1088	GFE770CSC	S5L1D-G4	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1088	GFE770CSC	S5L1D-G4	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1089	GFE825CSC	KTA38-G2	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1089	GFE825CSC	KTA38-G2	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1089	GFE825CSC	S5L1D-H4	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1089	GFE825CSC	S5L1D-H4	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1089	GFE825CSC	S5L1D-H4	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1089	GFE825CSC	S5L1D-H4	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1090	GFE880CSC	KTA38-G2B	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1090	GFE880CSC	KTA38-G2B	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1090	GFE880CSC	S6L1D-C4	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1090	GFE880CSC	S6L1D-C4	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1090	GFE880CSC	S6L1D-C4	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1090	GFE880CSC	S6L1D-C4	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1091	GFE1100CSC	KTA38-G5	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1091	GFE1100CSC	KTA38-G5	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1091	GFE1100CSC	S6L1D-E4	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1091	GFE1100CSC	S6L1D-E4	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1091	GFE1100CSC	S6L1D-E4	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1091	GFE1100CSC	S6L1D-E4	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1092	GFE1375CSC	KTA50-G3	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1092	GFE1375CSC	KTA50-G3	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1092	GFE1375CSC	S6L1D-G4	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1092	GFE1375CSC	S6L1D-G4	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1092	GFE1375CSC	S6L1D-G4	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1092	GFE1375CSC	S6L1D-G4	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1093	GFE1650CSC	KTA50-GS8	engine	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1093	GFE1650CSC	KTA50-GS8	engine	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	gfe-power	1093	GFE1650CSC	S7L1D-C41	alternator	s.phase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1093	GFE1650CSC	S7L1D-C41	alternator	s.altPhase		3-Phase	có
+o-doi-vs-chu-to	gfe-power	1093	GFE1650CSC	S7L1D-C41	alternator	s.poles		4	có
+o-doi-vs-chu-to	gfe-power	1093	GFE1650CSC	S7L1D-C41	alternator	s.pf		Cos Φ = 0.8	có
+o-doi-vs-chu-to	longkai-power	1074	LG160C	QSL8.9-G2	engine	s.bore	114*135		(ô bị bỏ)
+o-doi-vs-chu-to	longkai-power	1082	LG250C	NTA855-G2	engine	s.bore	125*147		(ô bị bỏ)
+o-doi-vs-chu-to	maverick-generators	1004	AGF-66S	4DX23-78D	engine	(bản ghi mới)		| Silent type (Soundproof) | AGF-66S | 400 | 90	có
+o-doi-vs-chu-to	maverick-generators	1004	AGF-66S	WR224E16	alternator	(bản ghi mới)		| Silent type (Soundproof) | AGF-66S | 400 | 90	có
+o-doi-vs-chu-to	maverick-generators	1004	AGF-66S	4DX23-78D	engine	(bản ghi mất)	| Silent type (Soundproof) | AGF-66S | 400 | 90		
+o-doi-vs-chu-to	maverick-generators	1004	AGF-66S	WR224E16	alternator	(bản ghi mất)	| Silent type (Soundproof) | AGF-66S | 400 | 90		
+top30	IB2200005800#0	doi-diem	rcg-power|DP126CA|S4L1DE4||RHD325D5S|325KVA/260KW|358KVA/286KW|DP126CA|S4L1DE4|PDF	rcg-power	542→545	
+top30	IB2200005800#0	doi-diem	rcg-power|DP126LB|S4L1DE4||RHD350D5S|350KVA/280KW|385KVA/308KW|DP126LB|S4L1DE4|PDF	rcg-power	535→538	
+top30	IB2200029720#0	ra	wintpower|4BTA39G2|WT224D||WTC55|50|55|40|44|4BTA39G2|WT224D	wintpower	287	
+top30	IB2200029720#0	ra	bobig-power|4ZT35G21|BW224D||BSD55S|40|50|44|55|4ZT35G21|49|BW224D	bobig-power	275	
+top30	IB2200029720#0	vao	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	287	
+top30	IB2200029720#0	vao	wintpower|4TNV98TGGE|PI144K||WTYM55|40/50|44/55|4TNV98TGGE|PI144K|TALA42G|WT224C|2150X930X1150|1650X800X1080	wintpower	284	
+top30	IB2200029720#0	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	284→287	
+top30	IB2200040782#0	ra	stone-power|4BTA39G2|PI144K||SC50E6|44|40|55|50|4BTA39G2|PI144K|MP304|WHI224C	stone-power	1334	
+top30	IB2200040782#0	ra	bobig-power|4ZT35G21|BW224D||BSD55S|40|50|44|55|4ZT35G21|49|BW224D	bobig-power	295	
+top30	IB2200040782#0	vao	uleengen|4BTA39G2|S1L2R1||UC50GF|40|50|4BTA39G2|CUMMINS|50|4L|102×120|39|93|S1L2R1|2000X750X1300|800	uleengen	1337	
+top30	IB2200040782#0	vao	rcg-power|4M06G55/5|S1L2R1||RWB50D5S(STAGE2)|50KVA/40KW|55KVA/44KW|4M06G55/5|S1L2R1|PDF	rcg-power	297	
+top30	IB2200040782#0	doi-diem	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	1334→1337	
+top30	IB2200040782#0	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	334→337	
+top30	IB2200043601#0	ra	hosem-power|BF4M2012|UCI224E||MODEL|ADE66|STANDBYPOWER|KVA|66|PRIMEPOWER|KVA|60|FREQUENCY|HZ|50|OUTPUTVOLTAGE|V|400/230|DIMENSIONFOROPENTYPE|MM|1950X820X1250|WEIGHTFOROPENTYPE|KG|1020|DIMENSIONFORSOUNDPROOF|MM|2300X900X1250|WEIGHTFORSOUNDPROF|KG|1520|ENGINEMODEL|BF4M2012|BORE|MM|101|DISPLACEMENT|L|104|COOLINGWATERCAPACITY|L|159|STARTINGVOLTAGE|V|12|ENGINEMAXOUTPUTPOWER|KW|58|ALTERNATORMODEL|UCI224E|FREQUENCY|HZ|50HZ|PROTECTIONGRADE|IP23	hosem-power	267	
+top30	IB2200043601#0	vao	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	287	
+top30	IB2200043601#0	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	284→287	
+top30	IB2300025731#0	doi-diem	rcg-power|TAD1355GE|S4L1DF4||RV400D5/S|400KVA/320KW|450KVA/360KW|沃尔沃&TAD1355GE|斯坦福&S4L1DF4|PDF	rcg-power	544→547	
+top30	IB2300025731#0	doi-diem	rcg-power|TAD1344GEB|S4L1DF4||RV400D5/S|400KVA/320KW|450KVA/360KW|沃尔沃&TAD1344GEB|斯坦福&S4L1DF4|PDF	rcg-power	544→547	
+top30	IB2300025731#0	doi-diem	sr-genset|TAD1344GEB|S4L1DF4||450|360|410|328|TAD1344GEB|ELEC|S4L1DF4|TALA473A|SAC4350|3250*1350*1800|4260*1450*2100	sr-genset	544→547	
+top30	IB2300025731#0	doi-diem	sr-genset|TAD1343GE|S4L1DE4||457|365|415|332|TAD1343GE|ELEC|S4L1DE4|TALA46H|SA314336|3250*1350*1800|4260*1450*2100	sr-genset	543→546	
+top30	IB2300025731#0	doi-diem	sr-genset|TAD1344GE|S4L1DE4||506|405|460|368|TAD1344GE|ELEC|S4L1DE4|TALA46H|SA314384|3250*1350*1800|4260*1450*2100	sr-genset	532→535	
+top30	IB2300025731#0	doi-diem	long-gen|TAD1343GEB|S4L1DF4||LGVS451|328|410|361|451|TAD1343GEB|S4L1DF4|LSA473S4|DOWNLOAD	long-gen	494→497	
+top30	IB2300025731#0	doi-diem	long-gen|TAD1353GE|S4L1DF4||LGVS501|364|455|400|501|TAD1353GE|S4L1DF4|LSA473S4|DOWNLOAD	long-gen	483→486	
+top30	IB2300027083#0	ra	wintpower|4BTA39G2|WT224D||WTC55|50|55|40|44|4BTA39G2|WT224D	wintpower	537	
+top30	IB2300027083#0	ra	sr-genset|1103A33TG2|TALA42H||50|400|48|60|53|66|PERKINS|1103A33TG2|NIDEC|TALA42H	sr-genset	477	
+top30	IB2300027083#0	vao	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	537	
+top30	IB2300027083#0	vao	wintpower|4TNV98TGGE|PI144K||WTYM55|40/50|44/55|4TNV98TGGE|PI144K|TALA42G|WT224C|2150X930X1150|1650X800X1080	wintpower	534	
+top30	IB2300027083#0	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	534→537	
+top30	IB2300031541#0	doi-diem	sr-genset|2506CE15TAG1L|S4L1DF4||550|440|500|400|2506CE15TAG1L|ECM|S4L1DF4|TALA473A|SA314432|3750*1350*2100|5060*1920*2500	sr-genset	576→579	
+top30	IB2300056149#0	ra	longkai-power|6M26D484E200|LK544C||MODEL|LG400WP	longkai-power	281	
+top30	IB2300056149#0	vao	wintpower|KTAA19G6A|TALA47E||WTC575|525|575|420|460|KTAA19G6A|TALA47E	wintpower	282	
+top30	IB2300087393#0	doi-diem	sr-genset|NTA855G3|S4L1DE4||440|352|400|320|NTA855G3|ELEC|S4L1DE4|TALA46G|SA314336|3600*1400*2150|4700*1630*2400	sr-genset	354→357	
+top30	IB2300117998#0	ra	jet-power|4ZT35G21|JET224D||SD55|55|44|50|40|4ZT35G21|4L|98×115|35|210|JET224D	jet-power	269	
+top30	IB2300117998#0	vao	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	287	
+top30	IB2300117998#0	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	284→287	
+top30	IB2300127113#0	ra	rcg-power|P158LE|TALA473A||RHD400D5S|400KVA/320KW|440KVA/352KW|P158LE|TALA473A|PDF	rcg-power	333	
+top30	IB2300127113#0	vao	rcg-power|P158LE|S4L1DF4||RHD400D5S|400KVA/320KW|440KVA/352KW|P158LE|S4L1DF4|PDF	rcg-power	333	
+top30	IB2300134577#0	ra	wintpower|4DX2265D|UCI224D||WTFA60|40/50|44/55|4DX2265D|UCI224D|TALA42G|WT224G40	wintpower	307	
+top30	IB2300134577#0	ra	rcg-power|4M06G55/5|TALA42G||RWB50D5S(STAGE2)|50KVA/40KW|55KVA/44KW|4M06G55/5|TALA42G|PDF	rcg-power	297	
+top30	IB2300134577#0	ra	sr-genset|4TNV106GGE|TALA42F||5863|4686|533|426|4TNV106GGE|MECH|TALA42F|SA22441|S1L2N1|1995*950*1240|2500*950*1500	sr-genset	290	
+top30	IB2300134577#0	ra	uleengen|Y4102ZLD|224D||UY50GFS|40|50|Y4102ZLD|48|4|102*118|3875|93|224D|2300X950X1300|890	uleengen	275	
+top30	IB2300134577#0	vao	wintpower|4TNV106GGE|UCI224D||WTYM55|40/50|44/55|4TNV106GGE|UCI224D|TALA42G|WT224D|2300X930X1230|1850X850X1130	wintpower	307	
+top30	IB2300134577#0	vao	rcg-power|4M06G55/5|S1L2R1||RWB50D5S(STAGE2)|50KVA/40KW|55KVA/44KW|4M06G55/5|S1L2R1|PDF	rcg-power	297	
+top30	IB2300134577#0	vao	uleengen|4DX2265D|224D||UX50GF|40|50|4DX2265D|48|4|102*118|386|98|224D|1800×760×1150|900	uleengen	275	
+top30	IB2300134577#0	vao	acepow-fuan|WP23D48E200|UC224D||APD50|3|40|50|DEUTZ|WP23D48E200|44|UC224D	acepow-fuan	269	
+top30	IB2300134577#0	doi-diem	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	334→337	
+top30	IB2300134577#0	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	334→337	
+top30	IB2300159650#0	doi-diem	rcg-power|DP126CA|S4L1DE4||RHD325D5S|325KVA/260KW|358KVA/286KW|DP126CA|S4L1DE4|PDF	rcg-power	526→529	
+top30	IB2300194791#0	ra	longkai-power|6M26D484E200|LK544C||MODEL|LG400WP	longkai-power	281	
+top30	IB2300194791#0	vao	wintpower|KTAA19G6A|TALA47E||WTC575|525|575|420|460|KTAA19G6A|TALA47E	wintpower	282	
+top30	IB2300252125#0	doi-diem	sr-genset|2206DE13TAG3L|S4L1DF4||440|352|400|320|2206DE13TAG3L|PERKINS|S4L1DF4|TALA473A|/	sr-genset	460→463	
+top30	IB2300252701#0	ra	longkai-power|6M26D484E200|LK544C||MODEL|LG400WP	longkai-power	281	
+top30	IB2300252701#0	vao	wintpower|KTAA19G6A|TALA47E||WTC575|525|575|420|460|KTAA19G6A|TALA47E	wintpower	282	
+top30	IB2300305484#0	doi-diem	sr-genset|NTA855G3|S4L1DE4||440|352|400|320|NTA855G3|ELEC|S4L1DE4|TALA46G|SA314336|3600*1400*2150|4700*1630*2400	sr-genset	334→337	
+top30	IB2300305484#0	doi-diem	sr-genset|2206CE13TAG2L|S4L1DE4||440|352|400|320|2206CE13TAG2L|ECM|S4L1DE4|TALA46G|SA314336|3490*1330*2050|4260*1462*2150	sr-genset	326→329	
+top30	IB2300327096#0	ra	wintpower|4BTA39G2|WT224D||WTC55|50|55|40|44|4BTA39G2|WT224D	wintpower	287	
+top30	IB2300327096#0	ra	sanq-power|NEF45AM2S500|UCI224D||SQFP55|44/55|40/50|NEF45AM2S500|UCI224D|4L|45	sanq-power	271	
+top30	IB2300327096#0	vao	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	287	
+top30	IB2300327096#0	vao	wintpower|4TNV98TGGE|PI144K||WTYM55|40/50|44/55|4TNV98TGGE|PI144K|TALA42G|WT224C|2150X930X1150|1650X800X1080	wintpower	284	
+top30	IB2300327096#0	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	284→287	
+top30	IB2300360864#0	ra	rcg-power|4M06G55/5|TALA42G||RWB50D5S(STAGE2)|50KVA/40KW|55KVA/44KW|4M06G55/5|TALA42G|PDF	rcg-power	387	
+top30	IB2300360864#0	vao	rcg-power|4M06G55/5|S1L2R1||RWB50D5S(STAGE2)|50KVA/40KW|55KVA/44KW|4M06G55/5|S1L2R1|PDF	rcg-power	387	
+top30	IB2300360864#0	doi-diem	uleengen|4BTA39G2|S1L2R1||UC50GF|40|50|4BTA39G2|CUMMINS|50|4L|102×120|39|93|S1L2R1|2000X750X1300|800	uleengen	424→427	
+top30	IB2300360864#0	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	384→387	
+top30	IB2300363458#1	ra	acepow-fuan|LR4B5D|UC224D||APYT40|50|3|40|44|50|55|UC224D|LR4B5D	acepow-fuan	269	
+top30	IB2300363458#1	vao	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	287	
+top30	IB2300363458#1	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	284→287	
+top30	IB2400011202#0	ra	sanq-power|4BTA39G2|UCI224D||SQC55|44/55|40/50|4BTA39G2|UCI224D|117|926|1530|1900×783×1257|2350×1133×1516	sanq-power	897	
+top30	IB2400011202#0	ra	baifa-power|4BTAA33G14|S1L2Y||BFC66QT3|66|60|CUMMINS|4BTAA33G14||S1L2Y|STAGE3A|INDIA	baifa-power	563	
+top30	IB2400011202#0	vao	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	897	
+top30	IB2400011202#0	vao	sanq-power|NEF45AM2S500|UCI224D||SQFP55|44/55|40/50|NEF45AM2S500|UCI224D|4L|45	sanq-power	581	
+top30	IB2400011202#0	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	594→597	
+top30	IB2400030247#0	ra	jet-power|4ZT35G21|JET224D||SD55|55|44|50|40|4ZT35G21|4L|98×115|35|210|JET224D	jet-power	269	
+top30	IB2400030247#0	vao	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	287	
+top30	IB2400030247#0	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	284→287	
+top30	IB2400032584#0	ra	jet-power|4DX2365D|JET224D/40KW||XC55|55|44|50|40|4DX2365D/48KW|L4|MECH|386|102×118|JET224D/40KW|1800*760*1050|860|2200*950*1250|1210	jet-power	269	
+top30	IB2400032584#0	vao	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	307	
+top30	IB2400032584#0	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	304→307	
+top30	IB2400062394#0	ra	wintpower|4DX2265D|UCI224D||WTFA60|40/50|44/55|4DX2265D|UCI224D|TALA42G|WT224G40	wintpower	307	
+top30	IB2400062394#0	ra	rcg-power|4M06G55/5|TALA42G||RWB50D5S(STAGE2)|50KVA/40KW|55KVA/44KW|4M06G55/5|TALA42G|PDF	rcg-power	297	
+top30	IB2400062394#0	ra	sr-genset|4TNV106GGE|TALA42F||5863|4686|533|426|4TNV106GGE|MECH|TALA42F|SA22441|S1L2N1|1995*950*1240|2500*950*1500	sr-genset	290	
+top30	IB2400062394#0	ra	uleengen|Y4102ZLD|224D||UY50GFS|40|50|Y4102ZLD|48|4|102*118|3875|93|224D|2300X950X1300|890	uleengen	275	
+top30	IB2400062394#0	vao	wintpower|4TNV106GGE|UCI224D||WTYM55|40/50|44/55|4TNV106GGE|UCI224D|TALA42G|WT224D|2300X930X1230|1850X850X1130	wintpower	307	
+top30	IB2400062394#0	vao	rcg-power|4M06G55/5|S1L2R1||RWB50D5S(STAGE2)|50KVA/40KW|55KVA/44KW|4M06G55/5|S1L2R1|PDF	rcg-power	297	
+top30	IB2400062394#0	vao	uleengen|4DX2265D|224D||UX50GF|40|50|4DX2265D|48|4|102*118|386|98|224D|1800×760×1150|900	uleengen	275	
+top30	IB2400062394#0	vao	acepow-fuan|WP23D48E200|UC224D||APD50|3|40|50|DEUTZ|WP23D48E200|44|UC224D	acepow-fuan	269	
+top30	IB2400062394#0	doi-diem	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	334→337	
+top30	IB2400062394#0	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	334→337	
+top30	IB2400185291#0	doi-diem	sr-genset|NTA855G3|S4L1DE4||440|352|400|320|NTA855G3|ELEC|S4L1DE4|TALA46G|SA314336|3600*1400*2150|4700*1630*2400	sr-genset	334→337	
+top30	IB2400185291#0	doi-diem	sr-genset|2206CE13TAG2L|S4L1DE4||440|352|400|320|2206CE13TAG2L|ECM|S4L1DE4|TALA46G|SA314336|3490*1330*2050|4260*1462*2150	sr-genset	326→329	
+top30	IB2400233711#0	ra	sanq-power|4BTA39G2|UCI224D||SQC55|44/55|40/50|4BTA39G2|UCI224D|117|926|1530|1900×783×1257|2350×1133×1516	sanq-power	567	
+top30	IB2400233711#0	vao	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	567	
+top30	IB2400233711#0	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	564→567	
+top30	IB2400234459#0	ra	jet-power|4ZT35G21|JET224D||SD55|55|44|50|40|4ZT35G21|4L|98×115|35|210|JET224D	jet-power	269	
+top30	IB2400234459#0	vao	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	287	
+top30	IB2400234459#0	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	284→287	
+top30	IB2400258097#0	ra	mpmc-powertech|QSZ13G7|LYG314EV02|MODEL:MCL400(S)1	mpmc-powertech	547	
+top30	IB2400258097#0	vao	sr-genset|NTA855G3|S4L1DE4||440|352|400|320|NTA855G3|ELEC|S4L1DE4|TALA46G|SA314336|3600*1400*2150|4700*1630*2400	sr-genset	547	
+top30	IB2400265203#0	ra	wintpower|4DX2265D|UCI224D||WTFA60|40/50|44/55|4DX2265D|UCI224D|TALA42G|WT224G40	wintpower	307	
+top30	IB2400265203#0	ra	rcg-power|4M06G55/5|TALA42G||RWB50D5S(STAGE2)|50KVA/40KW|55KVA/44KW|4M06G55/5|TALA42G|PDF	rcg-power	297	
+top30	IB2400265203#0	ra	sr-genset|4TNV106GGE|TALA42F||5863|4686|533|426|4TNV106GGE|MECH|TALA42F|SA22441|S1L2N1|1995*950*1240|2500*950*1500	sr-genset	290	
+top30	IB2400265203#0	vao	wintpower|4TNV106GGE|UCI224D||WTYM55|40/50|44/55|4TNV106GGE|UCI224D|TALA42G|WT224D|2300X930X1230|1850X850X1130	wintpower	307	
+top30	IB2400265203#0	vao	rcg-power|4M06G55/5|S1L2R1||RWB50D5S(STAGE2)|50KVA/40KW|55KVA/44KW|4M06G55/5|S1L2R1|PDF	rcg-power	297	
+top30	IB2400265203#0	vao	uleengen|4DX2265D|224D||UX50GF|40|50|4DX2265D|48|4|102*118|386|98|224D|1800×760×1150|900	uleengen	275	
+top30	IB2400265203#0	doi-diem	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	334→337	
+top30	IB2400265203#0	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	334→337	
+top30	IB2400299108#0	ra	wintpower|4BTA39G2|WT224D||WTC55|50|55|40|44|4BTA39G2|WT224D	wintpower	337	
+top30	IB2400299108#0	ra	landtop-fuzhou|4ZT35G21|LTP224S40||LTP55SD|55|44|50|40|ELECTRONIC|G2|4ZT35G21|LTP224S40	landtop-fuzhou	247	
+top30	IB2400299108#0	vao	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	337	
+top30	IB2400299108#0	vao	maverick-generators|4DX2378D|WR224E16||SILENTTYPE(SOUNDPROOF)|AGF66S|400|90	maverick-generators	249	
+top30	IB2400299108#1	ra	genlitec|4ZT41G21|S224G48||MODEL|GSC60S5|GSC60D5	genlitec	244	
+top30	IB2400299108#1	vao	maverick-generators|4DX2378D|WR224E16||SILENTTYPE(SOUNDPROOF)|AGF66S|400|90	maverick-generators	269	
+top30	IB2400337082#0	ra	sanq-power|4BTA39G2|UCI224D||SQC55|44/55|40/50|4BTA39G2|UCI224D|117|926|1530|1900×783×1257|2350×1133×1516	sanq-power	567	
+top30	IB2400337082#0	vao	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	567	
+top30	IB2400337082#0	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	564→567	
+top30	IB2400362865#0	doi-diem	gfe-power|1106A70TG1|TAL044H|GFE150PLC	gfe-power	354→357	
+top30	IB2400367398#0	doi-diem	gfe-power|1206AE70TTAG3|S4L1SC4|GFE275PSC	gfe-power	534→537	
+top30	IB2400494037#1	doi-diem	gfe-power|4BTA39G2|S1L2R1|GFE55CSC	gfe-power	24→27	
+top30	IB2400587900#0	doi-diem	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	364→367	
+top30	IB2500031588#1	ra	jet-power|4ZT35G21|JET224D||SD55|55|44|50|40|4ZT35G21|4L|98×115|35|210|JET224D	jet-power	269	
+top30	IB2500031588#1	vao	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	287	
+top30	IB2500031588#1	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	284→287	
+top30	IB2500062950#1	ra	jet-power|4ZT35G21|JET224D||SD55|55|44|50|40|4ZT35G21|4L|98×115|35|210|JET224D	jet-power	269	
+top30	IB2500062950#1	vao	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	287	
+top30	IB2500062950#1	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	284→287	
+top30	IB2500173287#0	doi-diem	sr-genset|TAD1342GEB|S4L1DE4||385|308|350|280|TAD1342GEB|ELEC|S4L1DE4|TALA46H|SAC4280|3250*1350*1800|4260*1450*2100	sr-genset	744→747	
+top30	IB2500173287#0	doi-diem	sr-genset|TAD1343GEB|S4L1DF4||415|332|377|302|TAD1343GEB|ELEC|S4L1DF4|TALA473A|SAC4300|3250*1350*1800|4260*1450*2100	sr-genset	736→739	
+top30	IB2500173287#0	doi-diem	sr-genset|TAD1342GE|S4L1DE4||440|352|400|320|TAD1342GE|ELEC|S4L1DE4|TALA46G|SA314336|3250*1350*1800|4260*1450*2100	sr-genset	730→733	
+top30	IB2500173287#0	doi-diem	sr-genset|TAD1344GEB|S4L1DF4||450|360|410|328|TAD1344GEB|ELEC|S4L1DF4|TALA473A|SAC4350|3250*1350*1800|4260*1450*2100	sr-genset	727→730	
+top30	IB2500173287#1	doi-diem	sr-genset|TAD1650GE|S4L1DF4||564|451|513|410|TAD1650GE|ELEC|S4L1DF4|TALA473A|SA314432|3250*1350*1800|4260*1450*2100	sr-genset	741→744	
+top30	IB2500198727#0	ra	jet-power|4ZT35G21|JET224D||SD55|55|44|50|40|4ZT35G21|4L|98×115|35|210|JET224D	jet-power	269	
+top30	IB2500198727#0	vao	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	287	
+top30	IB2500198727#0	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	284→287	
+top30	IB2500257276#0	ra	rcg-power|P158LE|TALA473A||RHD400D5S|400KVA/320KW|440KVA/352KW|P158LE|TALA473A|PDF	rcg-power	247	
+top30	IB2500257276#0	ra	long-gen|CURSOR13TE3AS551|S4L1DE41||LGFS450|320|400|360|450|CURSOR13TE3AS551|S4L1DE41|WHI4FS|DOWNLOAD	long-gen	197	
+top30	IB2500257276#0	vao	rcg-power|P158LE|S4L1DF4||RHD400D5S|400KVA/320KW|440KVA/352KW|P158LE|S4L1DF4|PDF	rcg-power	247	
+top30	IB2500257276#0	vao	sr-genset|CURSOR13TE2F|S4L1DF4||449|359|406|325|CURSOR13TE2F|FPT|S4L1DF4|TALA473A|/	sr-genset	198	
+top30	IB2500257276#0	doi-diem	sr-genset|2206CE13TAG2L|S4L1DE4||440|352|400|320|2206CE13TAG2L|ECM|S4L1DE4|TALA46G|SA314336|3490*1330*2050|4260*1462*2150	sr-genset	236→239	
+top30	IB2500422009#0	doi-diem	gfe-power|4BTA39G2|S1L2R1|GFE55CSC	gfe-power	284→287	
+top30	IB2500472655#0	doi-diem	gfe-power|4BTA39G2|S1L2R1|GFE55CSC	gfe-power	314→317	
+top30	IB2500474803#0	doi-diem	sr-genset|TAD1650GE|S4L1DF4||564|451|513|410|TAD1650GE|ELEC|S4L1DF4|TALA473A|SA314432|3250*1350*1800|4260*1450*2100	sr-genset	291→294	
+top30	IB2500474803#0	doi-diem	sr-genset|2506CE15TAG1L|S4L1DF4||550|440|500|400|2506CE15TAG1L|ECM|S4L1DF4|TALA473A|SA314432|3750*1350*2100|5060*1920*2500	sr-genset	286→289	
+top30	IB2500503506#0	ra	sr-genset|6ZTAA13G3|S4L1DD4||425|340|3875|310|6ZTAA13G3|ELEC|S4L1DD4|TALA46G|SA314312|3600*1400*2150|4700*1630*2400	sr-genset	385	
+top30	IB2500503506#0	vao	sr-genset|6ZTAA13G3|S4L1DF4||425|340|3875|310|6ZTAA13G3|ELEC|S4L1DF4|TALA473A|SAC4320|3600*1400*2150|4700*1630*2400	sr-genset	385	
+top30	IB2500503506#0	doi-diem	sr-genset|2206CE13TAG2L|S4L1DE4||440|352|400|320|2206CE13TAG2L|ECM|S4L1DE4|TALA46G|SA314336|3490*1330*2050|4260*1462*2150	sr-genset	371→374	
+top30	IB2500503506#0	doi-diem	long-gen|6ZTAA13G3|S4L1DE4||LGCS425|310|388|340|425|6ZTAA13G3|S4L1DE4|WHI4E|2900*1150*1765|2600|4100*1600*2480|4100|DOWNLOAD	long-gen	332→335	
+top30	IB2500573995#0	doi-diem	gfe-power|4BTA39G2|S1L2R1|GFE55CSC	gfe-power	304→307	
+top30	IB2600308125#0	doi-diem	gfe-power|6ZTAA13G3|S4L1DF4|GFE425CSC	gfe-power	373→376	
+top30	IB2600341462#1	ra	jet-power|4ZT35G21|JET224D||SD55|55|44|50|40|4ZT35G21|4L|98×115|35|210|JET224D	jet-power	269	
+top30	IB2600341462#1	vao	fdk-energy|4BTA39G2|S1L2R1||CD56/H1CONTACT|56KVA/45KW|50KVA/40KW|4BTA39G2(QC50/60E)|CUMMINS(CHINADONGFENG)|STAMFORDS1L2R1|CLICKHERE|	fdk-energy	287	
+top30	IB2600341462#1	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	284→287	
+top30	IB2600478079#0	doi-diem	sr-genset|NTA855G3|S4L1DE4||440|352|400|320|NTA855G3|ELEC|S4L1DE4|TALA46G|SA314336|3600*1400*2150|4700*1630*2400	sr-genset	324→327	
+top30	IB2600478079#0	doi-diem	sr-genset|2206CE13TAG2L|S4L1DE4||440|352|400|320|2206CE13TAG2L|ECM|S4L1DE4|TALA46G|SA314336|3490*1330*2050|4260*1462*2150	sr-genset	316→319	
+top30	IB2600478079#0	doi-diem	sr-genset|CURSOR13TE2F|S4L1DF4||449|359|406|325|CURSOR13TE2F|FPT|S4L1DF4|TALA473A|/	sr-genset	275→278	
+top30	IB2600490227#1	doi-diem	uleengen|WP23D48E200|S1L2R1||UW50GF|40|50|WP23D48E200|44|4L|89×92|23|94|S1L2R1|1650X700X1350|750	uleengen	304→307	
