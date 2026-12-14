@@ -1,0 +1,55 @@
+phep	c1	c2	c3	c4	c5	c6	c7
+doi-bo-chon	# cột: goi | chon_main | met/total/fnChuaRo main | chon_PR | met/total/fnChuaRo PR | dong_NT_trong_PR (met/total/fnChuaRo)					
+doi-bo-chon	IB2200093814	InteliGen NT	4/4/6	InteliGen NTC BaseBox	4/4/11	3/4/10	
+doi-bo-chon	IB2300013484	InteliGen NT	4/4/6	InteliGen NTC BaseBox	4/4/11	3/4/10	
+doi-bo-chon	IB2300286234	InteliGen NT	3/3/2	InteliGen NTC BaseBox	3/3/3	2/3/3	
+doi-bo-chon	IB2300343208	InteliGen NT	5/5/7	InteliGen NTC BaseBox	5/5/12	4/5/11	
+doi-bo-chon	IB2400027592	InteliGen NT	5/5/7	InteliGen NTC BaseBox	5/5/10	4/5/9	
+doi-bo-chon	IB2400113937	InteliGen NT	5/5/5	InteliGen NTC BaseBox	5/5/6	3/5/6	
+doi-bo-chon	IB2400115378	InteliGen NT	2/2/1	InteliGen NTC BaseBox	2/2/3	1/2/3	
+doi-bo-chon	IB2400440994	InteliGen NT	6/6/9	InteliGen NTC BaseBox	6/6/13	4/6/12	
+doi-bo-chon	IB2400482148	InteliGen NT	6/6/8	InteliGen NTC BaseBox	6/6/12	4/6/11	
+doi-bo-chon	IB2400482562	InteliGen NT	6/6/7	InteliGen NTC BaseBox	6/6/11	4/6/10	
+doi-bo-chon	IB2400537621	InteliGen NT	6/6/7	InteliGen NTC BaseBox	6/6/11	4/6/10	
+doi-bo-chon	IB2500001240	InteliGen NT	4/4/2	InteliGen 500 G2	4/4/1	2/4/4	
+doi-bo-chon	IB2500235727	InteliGen NT	6/6/8	InteliGen NTC BaseBox	6/6/12	4/6/11	
+doi-bo-chon	IB2500381511	InteliGen NT	4/4/7	InteliGen NTC BaseBox	4/4/8	3/4/7	
+doi-bo-chon	IB2600041928	InteliGen NT	1/1/1	InteliGen NTC BaseBox	1/1/1	0/1/1	
+doi-bo-chon	IB2600192365	InteliGen NT	3/3/7	InteliGen 500 G2	3/3/8	1/3/12	
+dong-goi-y-hang-khac	# cột: hãng | model | chức năng (chữ tiếng Việt của CTL_WORDS, chỉ số) | dòng main | dòng PR					
+dong-goi-y-hang-khac	SmartGen	HGM6110	6:nhiệt độ (nước|làm mát|động cơ	of low oil pressure, high temperature, under speed, failed to charge and Aux. input (be configured)	data (such as water temperature, oil pressure, speed and fuel consumption, etc.) but also can		
+dong-goi-y-hang-khac	SmartGen	HGM6120N	6:nhiệt độ (nước|làm mát|động cơ	of low oil pressure, high temperature, under speed, failed to charge and Aux. input (be configured)	data (such as water temperature, oil pressure, speed and fuel consumption, etc.) but also can		
+dong-goi-y-hang-khac	SmartGen	HGM6120	6:nhiệt độ (nước|làm mát|động cơ	of low oil pressure, high temperature, under speed, failed to charge and Aux. input (be configured)	data (such as water temperature, oil pressure, speed and fuel consumption, etc.) but also can		
+dong-goi-y-hang-khac	Deep Sea	DSE3110	14:giờ (chạy|máy|vận hành)|đếm gi	Engine Hours Run	frequency, voltage and engine run hours and also displays the warning and shutdown status.		
+dong-goi-y-hang-khac	SmartGen	HGM9510	6:nhiệt độ (nước|làm mát|động cơ	|  | Metal fixing clips enable perfect in high temperature environment;	frequently-used data (such as water temperature, oil pressure, engine speed, fuel consumption and		
+dong-goi-y-hang-khac	SmartGen	HGM6110N	6:nhiệt độ (nước|làm mát|động cơ	of low oil pressure, high temperature, under speed, failed to charge and Aux. input (be configured)	data (such as water temperature, oil pressure, speed and fuel consumption, etc.) but also can		
+dong-goi-y-hang-khac	SmartGen	HGM6120CAN	6:nhiệt độ (nước|làm mát|động cơ	of low oil pressure, high temperature, under speed, failed to charge and Aux. input (be configured)	data (such as water temperature, oil pressure, speed and fuel consumption, etc.) but also can		
+dong-goi-y-hang-khac	Datakom	DKG-309	18:dòng điện	Connect the generator current transformer	Gen current phase L1		
+dong-goi-y-hang-khac	SmartGen	HGM6110NC	6:nhiệt độ (nước|làm mát|động cơ	of low oil pressure, high temperature, under speed, failed to charge and Aux. input (be configured)	data (such as water temperature, oil pressure, speed and fuel consumption, etc.) but also can		
+dong-goi-y-hang-khac	SmartGen	HGM7210	6:nhiệt độ (nước|làm mát|động cơ	| ♦ | Metal fixing clips enable perfect in high temperature environment;	frequently-used data (such as water temperature, oil pressure, speed, fuel consumption and so on)		
+dong-goi-y-hang-khac	SmartGen	HGM9320	6:nhiệt độ (nước|làm mát|động cơ	| ♦ | Metal fixing clips enable perfect in high temperature environment;	monitoring frequently-used data (such as water temperature, oil pressure, speed, fuel		
+dong-goi-y-hang-khac	SmartGen	HGM9510N	6:nhiệt độ (nước|làm mát|động cơ	| — | Metal fixing clips employed to fix the controller and make it perform better under high temperature	monitor frequently-used data (such as water temperature, oil pressure, engine speed, fuel consumption		
+dong-goi-y-hang-khac	SmartGen	HGM9530	6:nhiệt độ (nước|làm mát|động cơ	|  | Metal fixing clips enable perfect in high temperature environment；	monitoring frequently-used data (such as water temperature, oil pressure, engine speed, fuel		
+dong-goi-y-hang-khac	Datakom	DKG-307	18:dòng điện	Connect the generator current transformer	Gen current phase L1		
+dong-goi-y-hang-khac	Deep Sea	DSE5510	18:dòng điện	Generator earth current	| GEN | CURRENT		
+dong-goi-y-hang-khac	Deep Sea	DSE8680	32:LCD|màn hình	In the event of an alarm the LCD will jump to the alarms page, and scroll through all active warnings and shut	| • | Optically bonded 10.1” colour display for harsh environments.		
+dong-goi-y-hang-khac	Deep Sea	DSE8920	32:LCD|màn hình	| • LCD alarm indication | •	| readable colour TFT display | •		
+dong-goi-y-hang-khac	SICES	DST4602Evolution	32:LCD|màn hình	| >> | Four ARROW keys for LCD display selection mode, window selection,	The enhanced and large 7” graphic colour display with TFT technology, is a user-friendly interface, conceived		
+dong-goi-y-hang-khac	SICES	GC400	13:nhật ký|lịch sử|event log|sự k	| 9.1.5 | Communication and events............................................................................	| 8.6.6 | History logs (H.xx).................................................................................		
+dong-goi-y-hang-khac	SICES	GC400	20:RS-?485	| 5.18.2 | Serial port 2 RS485 (JO) – Not available for GC315.............................................93	| Controller | USB | RS232 | RS485		
+dong-goi-y-hang-khac	SICES	GC400	21:RS-?232	| 5.18.1 | Serial port 1 RS232 (JA) – Not available for GC315.............................................92	| Controller | USB | RS232 | RS485		
+dong-goi-y-hang-khac	SICES	GC400	24:ethernet|TCP|mạng LAN	| 5.18.4 | Ethernet (JS) – Not available on GC315, GC315Linkand GC400Link.......................95	| Ethernet | Internal		
+dong-goi-y-hang-khac	SICES	GC600	32:LCD|màn hình	| >> | (Auto mode, Standby, AMF active, LCD Lamp Saving	A large full colour display makes these controllers suitable for a wide range of applications while presenting		
+dong-goi-y-hang-khac	SmartGen	HGM6110CAN	6:nhiệt độ (nước|làm mát|động cơ	of low oil pressure, high temperature, under speed, failed to charge and Aux. input (be configured)	data (such as water temperature, oil pressure, speed and fuel consumption, etc.) but also can		
+dong-goi-y-hang-khac	SmartGen	HGM6120NC	6:nhiệt độ (nước|làm mát|động cơ	of low oil pressure, high temperature, under speed, failed to charge and Aux. input (be configured)	data (such as water temperature, oil pressure, speed and fuel consumption, etc.) but also can		
+dong-goi-y-hang-khac	SmartGen	HGM7110	6:nhiệt độ (nước|làm mát|động cơ	disconnect and accelerate to high speed running. If high temperature, low oil pressure, over speed and	water temperature, under speed, and charge failure alarms are disabled. As soon as this delay is over,		
+dong-goi-y-hang-khac	SmartGen	HGM7110N	6:nhiệt độ (nước|làm mát|động cơ	disconnect and accelerate to high speed running. If high temperature, low oil pressure, over speed and	water temperature, under speed, and charge failure alarms are disabled. As soon as this delay is over,		
+dong-goi-y-hang-khac	SmartGen	HGM7120N	6:nhiệt độ (nước|làm mát|động cơ	disconnect and accelerate to high speed running automatically. If high temperature, low oil pressure,	water temperature, under speed, and charge failure alarms are disabled. As soon as this delay is over,		
+dong-goi-y-hang-khac	SmartGen	HGM7210CAN	6:nhiệt độ (nước|làm mát|động cơ	| ♦ | Metal fixing clips enable perfect in high temperature environment;	frequently-used data (such as water temperature, oil pressure, speed, fuel consumption and so on)		
+dong-goi-y-hang-khac	SmartGen	HGM7220	6:nhiệt độ (nước|làm mát|động cơ	| ♦ | Metal fixing clips enable perfect in high temperature environment;	frequently-used data (such as water temperature, oil pressure, speed, fuel consumption and so on)		
+dong-goi-y-hang-khac	SmartGen	HGM7220CAN	6:nhiệt độ (nước|làm mát|động cơ	| ♦ | Metal fixing clips enable perfect in high temperature environment;	frequently-used data (such as water temperature, oil pressure, speed, fuel consumption and so on)		
+dong-goi-y-hang-khac	SmartGen	HGM9310	6:nhiệt độ (nước|làm mát|động cơ	| ♦ | Metal fixing clips enable perfect in high temperature environment;	monitoring frequently-used data (such as water temperature, oil pressure, speed, fuel		
+dong-goi-y-hang-khac	SmartGen	HGM9520	6:nhiệt độ (nước|làm mát|động cơ	|  | Metal fixing clips enable perfect in high temperature environment；	monitoring frequently-used data (such as water temperature, oil pressure, speed, fuel		
+dong-goi-y-hang-khac	SmartGen	HGM9530N	6:nhiệt độ (nước|làm mát|động cơ	| — | Metal fixing clips employed to fix the controller and make it perform better under high temperature	monitor frequently-used data (such as water temperature, oil pressure, engine speed, fuel consumption		
+dong-goi-y-hang-khac	SmartGen	HGM9610	6:nhiệt độ (nước|làm mát|động cơ	| ♦ | Metal fixing clips enable perfect performance in high temperature environment;	frequently-used data (such as water temperature, oil pressure, speed, fuel consumption and so on)		
+dong-goi-y-hang-khac	SmartGen	HGM9620	6:nhiệt độ (nước|làm mát|động cơ	| ♦ | Metal fixing clips enable perfect performance in high temperature environment;	frequently-used data (such as water temperature, oil pressure, speed, fuel consumption and so on)		
