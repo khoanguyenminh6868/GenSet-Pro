@@ -18,8 +18,71 @@ const linesOf = (text) => String(text || "").normalize("NFC").split(/\n+/).map((
 // Một yêu cầu mỗi mục: các dòng ghi cùng một yêu cầu thì lấy; ghi khác nhau (gói nhiều cỡ, hai câu trái nhau) thì bỏ (null).
 const one = (list) => { const s = [...new Set(list.filter((x) => x != null).map((x) => JSON.stringify(x)))]; return s.length === 1 ? JSON.parse(s[0]) : null; };
 
+// ---------- Bộ điều tốc: MỘT cách đọc cho bước chọn (scoreRow) và bước chấm (config-bot govChecks, SHEET_CMP.governor) ----------
+// dieu-toc-doc-dung (Khoa duyệt 14/12/2026; điều tra nghiem-thu/dieu-toc-hai-loai.md nhánh dieu-phoi). Trước đây có hai bản: config-bot
+// không nhận GAC / 电控 ở giá trị nguồn, không nhận ECU ở chữ HSMT; spec-wants nhận. Nay một cặp chữ cho cả chữ HSMT lẫn giá trị nguồn:
+// điện tử = "điện tử" / electr… / ECU / GAC / 电子 / 电喷 / 电控; cơ khí = "cơ khí" / mechan… / 机械. Ghi cả hai → null (govBoth đọc riêng).
+const GOV_E = /đi[ệe]n\s*t[ửu]|electr|\bECU\b|\bGAC\b|电子|电喷|电控/i, GOV_M = /c[ơo]\s*kh[íi]|mechan|机械/i;
+export function govKind(v) { const t = String(v ?? ""), e = GOV_E.test(t), m = GOV_M.test(t); return e && !m ? "e" : m && !e ? "m" : null; }
+export const govWant = govKind;
+export const govWantOf = govKind;
+// Một ô ghi CẢ HAI kiểu ("Electronic/Mechanical", "机械/电子式", "Mechanical Governor Speed Droop …; Electronic Governor Speed Droop …").
+export const govBoth = (v) => { const t = String(v ?? ""); return GOV_E.test(t) && GOV_M.test(t); };
+// Ngoại lệ TƯỜNG MINH (Khoa duyệt 14/12/2026, điều tra dieu-toc-hai-loai mục 2 G3 / G4), khoá NCC + số nguồn + giá trị nguyên văn, KHÔNG
+// là luật: `drop` bỏ ô (trang tự mâu thuẫn / lệch hàng), `kind` đọc ô theo kiểu ghi ở đây. Chỉ đổi cách đọc kiểu điều tốc ở hai bước;
+// bản ghi NCC, bản chuẩn, màn hình danh mục giữ nguyên chữ nguồn.
+export const GOV_EXCEPTIONS = [
+  ...[[2255, "| Governor | Mechanical | Displacement(L) | 14.6"], [2256, "| Governor | Mechanical | Displacement(L) | 12.88"], [2257, "| Governor | Mechanical | Displacement(L) | 12.88"]].map(([n, line]) => ({ supplierId: "depco-power", n, value: "Mechanical", line, drop: true,
+    why: "trang mẫu depco tự mâu thuẫn: đầu trang \"Governor: Electrical\", bảng chi tiết \"| Governor | Mechanical |\"" })),
+  ...[202, 207].map((n) => ({ supplierId: "powerpack", n, value: "Mechanic", line: "| Governing Type | | Mechanic", drop: true,
+    why: "lệch hàng: \"| Governing Type | | Mechanic\" ngay trên \"| Cooling Method | | Electronic\"" })),
+  ...[[1038, "2206A-E13TAG2"], [1039, "2206A-E13TAG3"], [1041, "2506A-E15TAG2"]].map(([n, model]) => ({ supplierId: "younes-bros", n, model, value: "Mechanically actuated electronically controlled", kind: "e",
+    why: "câu kim phun MEUI của tờ Perkins (perkins [1043] \"Mechanically actuated electronically controlled unit fuel injectors with full authority electronic control\"), không phải kiểu điều tốc" })),
+].map((x) => ({ ...x, khoa: "Khoa 14/12/2026" }));
+const govException = (f) => GOV_EXCEPTIONS.find((x) => x.supplierId === f.supplierId && x.n === Number(f.n) && String(f.value ?? "").normalize("NFC").trim() === x.value) || null;
+// Fact `gov` của một động cơ sau ngoại lệ: [{ f, kind: "e" | "m" | "both" | null, exception? }] (ô bị bỏ không có mặt).
+export function govRead(facts) {
+  const out = [];
+  for (const f of facts || []) {
+    if (f?.key !== "gov") continue;
+    const x = govException(f);
+    if (x?.drop) continue;
+    out.push({ f, kind: x?.kind || (govBoth(f.value) ? "both" : govKind(f.value)), ...(x ? { exception: x } : {}) });
+  }
+  return out;
+}
+// Hệ nhiên liệu điều khiển điện tử (common rail / EUI / EUP; điều tra mục 4: Volvo Penta, Baudouin, Perkins 2206A / 2506A). "Electronic
+// Fuel Injection", HPI, PT, bơm cơ / bơm thẳng hàng KHÔNG thuộc nhóm này. Ô của nhãn điều tốc mà chữ là hệ nhiên liệu (FUEL_TEXT, như
+// FUEL_SYSTEM_TEXT của bản chuẩn) cũng là chữ hệ nhiên liệu, không phải ô điều tốc.
+const FUEL_EL = /common\s*-?\s*rail|\bHPCR\b|\bMCRS\b|\bXPI\b|共轨|\b[MH]?EUI\b|\bEUP\b|electr\w*[\s-]*(?:controlled\s+)?unit\s*-?\s*(?:pump|injector)|电控单体泵/i;
+const FUEL_MECH = /mechan|机械|in-?\s*line\s*pump|pump-line-nozzle|\bPT\b|monoblock|rotary|distributor/i;
+const FUEL_TEXT = /common\s*-?\s*rail|unit\s*-?\s*pump|high\s*-?\s*pressure\s*common/i;
+const fuelFacts = (facts) => (facts || []).filter((f) => f?.key === "fuelsys" || (f?.key === "gov" && FUEL_TEXT.test(String(f.value ?? ""))));
+// Trạng thái điều tốc của một động cơ theo mọi fact của ĐÚNG mã (facts: fact động cơ của modelFacts). Thứ tự luật ở MỘT chỗ:
+//   both     một NCC ghi cả hai kiểu (một ô hai chữ, hay hai dòng / hai trang của cùng NCC trái nhau; nhóm G5): "cần xác nhận", không mâu thuẫn;
+//   conflict các NCC ghi khác nhau, hoặc chỉ có ô cơ khí mà hệ nhiên liệu của mã là common rail / EUI / EUP: "chưa rõ";
+//   e / m    mọi ô đọc được một kiểu;
+//   e + fuel không ô điều tốc nào (trừ ô chữ hệ nhiên liệu) mà hệ nhiên liệu của mã là common rail / EUI / EUP, không nguồn hệ nhiên liệu
+//            nào ghi bơm cơ: điện tử như ô ghi điện tử; căn cứ ở `fuel` (dữ liệu kiểm, không in "suy ra" lên màn hình — Khoa 14/12/2026);
+//   none     không ô nào.
+// CHƯA duyệt (thêm khi Khoa duyệt, ĐẦU hàm, trước "both"; bước chấm vẫn giữ luật makerSheetChecks "NCC của chính cấu hình ghi kiểu kia
+// thì không theo tờ hãng" → khi đó rơi về "both" / "conflict" như nay): tờ hãng đúng mã khi các NCC trái nhau (G2: fact `sheet` một kiểu →
+// trạng thái "e" / "m" + `sheet`), Perkins 1103A / 1104A "cơ khí, tuỳ chọn điện tử" (G1: danh sách tường minh câu tờ hãng → trạng thái
+// "m-opt-e": HSMT cơ khí đạt, điện tử "cần xác nhận"). Mỗi trạng thái mới chỉ cần thêm một nhánh ở scoreRow và govChecks.
+export function govStateOf(facts) {
+  const list = govRead(facts), kinds = list.filter((g) => g.kind), bySup = new Map();
+  for (const g of kinds) { const s = bySup.get(g.f.supplierId) || new Set(); for (const k of g.kind === "both" ? ["e", "m"] : [g.kind]) s.add(k); bySup.set(g.f.supplierId, s); }
+  const both = [...bySup].filter(([, s]) => s.size > 1).map(([id]) => id);
+  if (both.length) return { state: "both", both, list };
+  const ks = new Set(kinds.map((g) => g.kind)), fuel = fuelFacts(facts), el = fuel.filter((f) => FUEL_EL.test(String(f.value ?? ""))), mech = fuel.filter((f) => FUEL_MECH.test(String(f.value ?? "")));
+  if (ks.has("e") && ks.has("m")) return { state: "conflict", list };
+  if (ks.has("m") && el.length) return { state: "conflict", fuel: el, list };
+  if (ks.size) return { state: [...ks][0], list };
+  if (el.length && !mech.length && list.every((g) => FUEL_TEXT.test(String(g.f.value ?? "")))) return { state: "e", fuel: el, list };
+  return { state: "none", list };
+}
+
 // ---------- Yêu cầu HSMT ----------
-export function govWantOf(l) { const el = /đi[ệe]n\s*t[ửu]|electr|\bECU\b/i, me = /c[ơo]\s*kh[íi]|mechan/i; return el.test(l) && !me.test(l) ? "e" : me.test(l) && !el.test(l) ? "m" : null; }
 export function insWantOf(l) {
   const ls = [...l.matchAll(/(?:class|c[ấa]p|lo[ạa]i)\s*(?:c[áa]ch\s*đi[ệe]n\s*)?(?:nema\s*)?(?:class\s*)?(?:≥\s*)?(?:c[ấa]p\s*)?([BFHC])(?![\p{L}\d])/giu)].filter((m) => /[BFHC]/.test(m[1])).map((m) => m[1]);
   if (!ls.length || new Set(ls).size > 1) return null;
@@ -66,7 +129,6 @@ export function wantsOf(text) {
 }
 
 // ---------- Giá trị nguồn ----------
-const govKind = (v) => { const t = String(v || ""), ve = /electr|\bECU\b|\bGAC\b|电子|电喷|电控/i, vm = /mechan|机械/i; return ve.test(t) && !vm.test(t) ? "e" : vm.test(t) && !ve.test(t) ? "m" : null; };
 const insClass = (v) => { const ls = [...String(v || "").replace(/class/gi, " ").matchAll(/(?:^|[^A-Za-z])([BFHC])(?![A-Za-z])/g)].map((m) => m[1].toUpperCase()); const s = new Set(ls); return s.size === 1 ? ls[0] : null; };
 const ipOf = (v) => { const ms = [...String(v || "").matchAll(/IP\s?(\d)(\d)/gi)].map((m) => `${m[1]}${m[2]}`); return new Set(ms).size === 1 ? ms[0] : null; };
 // Các kiểu kích từ nguồn ghi (một tờ có thể ghi "AREP / PMG": hai tuỳ chọn); "Brushless" / 无刷励磁 không nói kiểu nào → rỗng.
@@ -112,19 +174,26 @@ export function wantText(kind, want) {
 // Một dòng ứng viên: facts của động cơ (ef) và đầu phát (af, null khi dòng không có đầu phát đọc được) → { score, why[], marks{} }.
 export function scoreRow(wants, ef, af) {
   let score = 0;
-  const why = [], ask = [], marks = {};
+  const why = [], ask = [], marks = {}, basis = {};
   for (const [kind, want] of Object.entries(wants || {})) {
     if (!(kind in FACT_KEY)) continue;
     const facts = PART[kind] === "engine" ? ef : af;
     if (!facts) continue;
-    const list = facts.filter((f) => f.key === FACT_KEY[kind]);
-    const v = verdictOf(list.map((f) => fitOf(kind, want, f.value)));
-    marks[kind] = v;
-    const vals = [...new Set(list.map((f) => String(f.value).trim()))].slice(0, 3).join(" / ");
+    let list = facts.filter((f) => f.key === FACT_KEY[kind]), fits = null, gs = null;
+    // Điều tốc (dieu-toc-doc-dung): ngoại lệ tường minh, NCC ghi cả hai kiểu, hệ nhiên liệu common rail / EUI / EUP (govStateOf).
+    if (kind === "governor") {
+      gs = govStateOf(facts);
+      list = gs.list.map((g) => g.f);
+      fits = gs.state === "both" || (gs.state === "conflict" && gs.fuel) ? null : gs.fuel ? [want === "e"] : gs.list.map((g) => (g.kind ? g.kind === want : null));
+    }
+    const v = gs?.state === "both" ? "both" : fits === null && gs ? "unclear" : verdictOf(fits || list.map((f) => fitOf(kind, want, f.value)));
+    marks[kind] = v === "both" ? "unclear" : v;
+    if (gs?.state === "e" && gs.fuel) basis[kind] = { fuel: gs.fuel.map((f) => ({ supplierId: f.supplierId, n: f.n, line: f.line, value: f.value })) };
+    const vals = gs?.fuel && gs.state === "e" ? wantText(kind, "e") : [...new Set(list.map((f) => String(f.value).trim()))].slice(0, 3).join(" / ");
     if (v === "met") { score += POINTS[kind]; why.push(`${LABEL[kind]} ${vals} đạt HSMT ${wantText(kind, want)}`); }
     else if (v === "not_met") { score += FAIL; why.push(`${LABEL[kind]} ${vals}, HSMT yêu cầu ${wantText(kind, want)}`); }
-    else ask.push(v === "none" ? LABEL[kind] : `${LABEL[kind]} (nguồn ghi khác nhau)`);
+    else ask.push(v === "none" ? LABEL[kind] : v === "both" ? `${LABEL[kind]} (NCC ghi cả hai kiểu)` : `${LABEL[kind]} (nguồn ghi khác nhau)`);
   }
   if (ask.length) why.push(`cần xác nhận: ${ask.join(", ")}`);
-  return { score, why, marks };
+  return { score, why, marks, ...(Object.keys(basis).length ? { basis } : {}) };
 }
