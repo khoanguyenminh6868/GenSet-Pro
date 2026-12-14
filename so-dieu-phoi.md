@@ -31,13 +31,13 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 **Phiên không PR:** dieu-toc-hai-loai (…PX6bU, điều tra); ds-perkins-fawde (phiên trên máy, Chrome của Khoa).
 
 **Chờ Khoa trả lời (hỏi lại nếu chưa có câu đáp)**
-1. 6 câu nhỏ: genlitec n1041 chỉ bỏ ô nòng; westinpower n1118 bỏ; deman 9 dòng tách (ghép lại); deman 6 mã WP4D / WP6D để trống hãng; deman 4 dòng sai đơn vị bỏ; koten 3 tờ khác tần số nạp riêng.
-2. #1685 chia chỗ: merge không; dòng cùng NCC + cùng model làm PR riêng không.
-3. IB2600626251: đề xuất trừ điểm "chưa rõ" ĐÃ RÚT, xem dòng dưới; thay bằng mục "Gần đạt nhất" + xếp "chưa rõ" theo khả năng đạt.
-4. Chạy lại agy lô 5 (2.130 dòng còn, bỏ 127 Perkins + 75 FAWDE).
+1. (ĐÃ DUYỆT 14/12 21h: làm 1, 3, 4, 5, 6 — 6 câu nhỏ + 5 dòng công suất → session_011tAj4N7C8ppiYSYjMYfS2p, trang-thai/sua-nho-1412-b.md)
+2. (ĐÃ DUYỆT: #1685 đang soát session_011tAj4NQQjLzUs6Ub9ZxgMC → ĐẠT thì merge, RỒI mở PR riêng cho dòng cùng NCC + cùng model chờ)
+3. CÒN MỞ: IB2600626251, Khoa chưa duyệt (A) mục "Gần đạt nhất", (B) xếp "chưa rõ" theo mã gốc. Không làm khi chưa có lời.
+4. (ĐÃ DUYỆT) agy lô 5 chạy lại 14/12 20:50, 1.928 dòng. Perkins 127 + FAWDE 75 để riêng: genbid-work\agy\datasheet-lo5\DE-RIENG-perkins-fawde.txt và nghiem-thu/agy-lo5-perkins-fawde-de-rieng.tsv → phiên Chrome xong thì so, model nào còn thiếu mới chạy agy. Tờ agy các lô trước CHƯA vào hệ thống: nghiem-thu/agy-chua-nap-1412.tsv, chờ Khoa cho nạp.
 5. Bước chấm nhận GAC / 电控 là điện tử; common rail + ô điều tốc trống = điện tử (chờ báo cáo dieu-toc-hai-loai).
-6. Công suất 5 dòng sai rõ chưa sửa (depco n2548 / n2632 / n2013, genlitec n523 sửa; repower-gas n1001 sửa bộ đọc), xem nghiem-thu/cong-suat-ghi-sai.md.
-7. Có rà 38 báo cáo 13–14/12 tìm câu chưa hỏi không (~30 nghìn token).
+6. (ĐÃ DUYỆT, gộp vào câu 1)
+7. (ĐÃ DUYỆT) đang rà 38 báo cáo bằng agent trên máy.
 
 **Bẫy vừa gặp:** điều phối đề xuất "trừ điểm chưa rõ để máy trượt một mục lên trên" mà quên luật Khoa 13/12 (cấu hình KHÔNG ĐẠT bị bỏ khỏi danh sách, `dropNotMet`): máy đó lên đầu ứng viên rồi bị bỏ, danh sách còn tệ hơn.
 
