@@ -6381,6 +6381,23 @@
     { genset: "LSY22S-6", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), a3 14/12/2026", why: "[lees n1633] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSY28S3-6", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), a3 14/12/2026", why: "[lees n1645] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
   ];
+  // a5 (Khoa đồng ý qua điều phối 14/12/2026: tờ có đủ kVA và kW, chỉ lệch dòng): the power lines of 10 sheets whose cells the
+  // four-pair reading above does not take, word for word, [line, figure] for kVA then kW of each level. The prime level is left out
+  // where the sheet prints no prime figure ("| Prime | kVA" + "| kW | /", "| kW | N/A"; LSSM2500S3 prints the prime kW 1800 but
+  // no kVA). NOT read (listed, nghiem-thu/lees-a5.md): LSP70S3-6 n1403 (71 kVA, the name says 70), LSP88S3-E n1467 / LSP200S3-E n1556
+  // (the standby line holds 64 / 144 = 0.8 × the PRIME kVA: cells out of order), LSIM650S3 n1530 (650 / 520 for both levels).
+  const LEES_POWER = {
+    "LSC275S3-6": { n: 1347, levels: { standby: [["| Standby | kVA | 275", 275], ["| kW | 220", 220]] } },
+    "LSC680S3": { n: 1434, levels: { standby: [["| Standby | kVA | 680", 680], ["| kW | 544", 544]] } },
+    "LSIC825S3": { n: 1437, levels: { standby: [["| Standby | kVA | 825", 825], ["| kW | 660", 660]] } },
+    "LSSM2500S3": { n: 1456, levels: { standby: [["| kVA | 2500", 2500], ["| Standby | kW | 2000", 2000]] } },
+    "LSC688S3": { n: 1511, levels: { standby: [["| kVA | 688", 688], ["| Standby | kW | 550", 550]] } },
+    "LSV660S3-E": { n: 1524, levels: { standby: [["| kVA | 660", 660], ["| Standby | 528", 528]], prime: [["| kVA | 600", 600], ["| Power | Prime | 480 | ØThe 50Hz generator set offers a AUS 2012 listing and CE 2015", 480]] } },
+    "LSC200S3-E": { n: 1549, levels: { standby: [["| kVA | 200", 200], ["| Standby | 160", 160]], prime: [["| kVA | 180", 180], ["| Power | Prime | 144", 144]] } },
+    "LSC220S3-E": { n: 1550, levels: { standby: [["| kVA | 220", 220], ["| Standby | 176", 176]], prime: [["| kVA | 200", 200], ["| Power | Prime | 160", 160]] } },
+    "LSC250S3-E": { n: 1551, levels: { standby: [["| kVA | 250", 250], ["| Standby | 200", 200]], prime: [["| kVA | 225", 225], ["| Power | Prime | 180", 180]] } },
+    "LSC275S3-E": { n: 1552, levels: { standby: [["| kVA | 275", 275], ["| Standby | 220", 220]], prime: [["| kVA | 250", 250], ["| Power | Prime | 200", 200]] } },
+  };
   SHEET_FORMATS.push({ supplierId: "lees-power", format: "leesLS", parts: true, title: /^Datasheet: LS[A-Z]*\d+[A-Z0-9]*(-[0-9A-Z]+)?$/, drop: LEES_DROP, altOnEngine: true });
   SHEET_PICK.leesLS = (lines) => {
     const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
@@ -6409,6 +6426,20 @@
     if (pairs.length === 4 && pairs.map((p) => p.u).join() === "kVA,kW,kVA,kW" && sbW && prW && sbW.i < prW.i && pairs[0].v > pairs[2].v) {
       o.power = { standby: { kVA: pairs[0].v, kW: pairs[1].v }, prime: { kVA: pairs[2].v, kW: pairs[3].v } };
       new Set([...pairs.map((p) => p.i), ...pairs.filter((p) => p.also).map((p) => p.also), sbW.i, prW.i]).forEach(keep);
+    } else if (LEES_POWER[o.genset]) {
+      // a5: the sheet's own lines, listed per set (LEES_POWER); each level only when both lines stand once in the head block, the
+      // figure is the listed one, kW = 0.8 × kVA (1 %), the standby kVA is the set name's figure and above the prime kVA.
+      const lv = {}, used = {};
+      for (const [level, pair] of Object.entries(LEES_POWER[o.genset].levels)) {
+        const at = pair.map(([line, v]) => { const x = L.map((l, i) => i).filter((i) => i > 0 && i < fi && L[i] === line); return x.length === 1 && c(x[0]).includes(String(v)) ? x[0] : -1; });
+        const [kVA, kW] = pair.map(([, v]) => v);
+        if (at.some((i) => i < 0) || Math.abs(kW - 0.8 * kVA) > 0.01 * kW) { o.notes.push(["LEES_POWER: dòng / số không khớp", "power", `${level} ${pair.map(([l]) => l).join(" ¦ ")}`]); continue; }
+        lv[level] = { kVA, kW }; used[level] = at;
+      }
+      const named = +(o.genset.match(/^LS[A-Z]*(\d+)/) || [])[1];
+      if (lv.standby && lv.standby.kVA !== named) { o.notes.push(["LEES_POWER: kVA standby khác số trong tên máy", "power", `${lv.standby.kVA} / ${o.genset}`]); delete lv.standby; }
+      if (lv.prime && (!lv.standby || lv.prime.kVA >= lv.standby.kVA)) { o.notes.push(["LEES_POWER: prime không nhỏ hơn standby", "power", o.genset]); delete lv.prime; }
+      if (Object.keys(lv).length) { o.power = lv; Object.keys(lv).forEach((level) => used[level].forEach(keep)); }
     } else o.notes.push(["ô công suất khác mẫu", "power", pairs.map((p) => `${p.u} ${p.v}`).join(", ")]);
     const hz = +(L[fi].match(/\| (50|60)(?: \||$)/) || [])[1];
     const rs = L.findIndex((l, i) => i < 60 && /^\| Rated speed \| rpm \| (1500|1800)( \||$)/.test(l));
@@ -9268,7 +9299,6 @@
     ["tecgen-fujian", 159, null, "QSK19-G13", "| Compression Ratio | 13.9:1 | 15:1", "compr", "longkai-power: 17"],
     ["tecgen-fujian", 470, null, "YND490D", "| Displacement (L) | 2.156 | 2.54", "disp", "bobig-power 2.42, lees-power 2.54, waeta-fujian 2.41, wintpower 2.417"],
     ["tecgen-fujian", 336, "TG18QCSD6", "QC480D", "| Displacement (L) | 1.357", "disp", "yongcai-elecmama: 1.809"],
-    ["tecgen-fujian", 142, "TG275WCM", "WP10CD238E200", "| Cylinder No. | 4", "cyl", "fengfa-taizhou, kangwo-guangdong, yongcai-elecmama: 6"],
     ["tecgen-fujian", 272, "TG34B", "F4L912", "| Displacement | 3.77L", "disp", "kanpor-fuan: 4.086"],
     ["tecgen-fujian", 573, null, "SC7H250D2", "| Compression Ratio | 17.3:1 | 17:1", "compr", "depco-power, fdk-energy, genlitec, longkai-power, pauway-tianjin: 16"],
     ["tecgen-fujian", 695, null, "YC4A180L-D20", "| Compression Ratio | 17:1 | 18:1", "compr", "keypower, mpmc-powertech, pauway-tianjin, powerzoo: 17.5"],
@@ -9377,8 +9407,6 @@
     ["tecgen-fujian", 829, null, "JE493DB-04", null, "| Engine Model: | JE493DB-04", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
     ["tecgen-fujian", 833, null, "R6105ZD", null, "| Engine Model: | R6105ZD", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
     ["tecgen-fujian", 833, null, "TGI274S75", "alternator", "| Alternator: | TGI274S75", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
-    ["tecgen-fujian", 838, "TGWC-15M", null, null, "| Engine Model | WP2.3CD25E200", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
-    ["tecgen-fujian", 838, "TGWC-15M", null, null, "| Alternator Model | TGM-10-4", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
     ["tecgen-fujian", 845, "TG165WCS", null, null, "| Engine Model | WP6D152E200", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
     ["tecgen-fujian", 851, null, "1-3 Years", null, "| Voltage | 220-690V | Warranty | 1-3 Years", "drop", null, "B: mã động cơ là chữ rác"],
     ["tecgen-fujian", 852, null, "6BTA5.9-G2", null, "| Engine Model: | 6BTA5.9-G2", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
@@ -9505,6 +9533,15 @@
       ["MP-500GF", "| MP-500GF | 688 | 550 | NA | NA | KTAA19-G6A | HCI544F | 3550x1550x2100 | 4400"], ["MP-900GF", "| MP-900GF | 1265 | 1012 | NA | NA | KTA38-G9 | HCI634K | 4500x2100x2500 | 7500"],
     ].map(([genset, line]) => ["meao-jiangsu", 104, genset, null, null, line, "setlevel", { from: "rated", to: "standby" }, "F: số ở cột \"备用功率\" (standby), cột 主用功率 ghi NA: đọc thành mức rated"]),
     ["jlmech-wuhan", 135, null, "9D0", null, "| JL-900GF | 9D0 | 1125 | 1620 | KTA38-G9 | 12 | 159*159 | 38 | 135 | 208 | 4450*1800*2350 | 8200", "drop", null, "G: tên dòng / ô lệch đọc thành mã động cơ (mã thật ở cột khác cùng dòng)"],
+    // J (soát lần 2, điều phối 14/12/2026): giá trị đúng cột nhưng nhãn mức sai. sunkings n216 / n248: tiêu đề "STANDBY POWER | | PRIME POWER",
+    // cặp cột PRIME (kVA | kW) đọc thành rated (cặp STANDBY của dòng là số trộn, không đọc); n296: tiêu đề "Standby Power | Prime Power",
+    // ô Standby "1238kva/990kw" đọc thành rated. tecgen n546 / n611 / n639: dòng "Standby Output" / "Genset Output Standby" đọc thành rated.
+    ["sunkings", 216, "SCLF1719", null, null, "| SCLF1719 | 715 | 1375 | 1563 | 1250 | KTA50-G9 | SK-1250-L | HGM6110", "setlevel", {"from": "rated", "to": "prime"}, "J: cặp cột PRIME POWER đọc thành mức rated"],
+    ["sunkings", 248, "SHX-825", null, null, "| SHX-825 | 330 | 660 | 750 | 600 | YC6TD1000-D30 | FLD634B | HGM6110", "setlevel", {"from": "rated", "to": "prime"}, "J: cặp cột PRIME POWER đọc thành mức rated"],
+    ["sunkings", 296, "SPF1238", null, null, "| SPF1238 | 1238kva/990kw | 1125kva/900w | Perkins | 4008-30TAG3 | Farrand | FLD634F", "setlevel", {"from": "rated", "to": "standby"}, "J: cột Standby Power đọc thành mức rated"],
+    ["tecgen-fujian", 546, null, "12M26D792E200", null, "| Standby Output | 715kW / 894kVA | Engine Model | Weichai 12M26D792E200", "setlevel", {"from": "rated", "to": "standby"}, "J: dòng \"Standby Output\" đọc thành mức rated"],
+    ["tecgen-fujian", 611, null, "1104A-44TG1", null, "| Genset Output Standby | 57kW / 72kVA | Engine Model | Perkins 1104A-44TG1", "setlevel", {"from": "rated", "to": "standby"}, "J: dòng \"Genset Output Standby\" đọc thành mức rated"],
+    ["tecgen-fujian", 639, null, "404A-22G1", null, "| Genset Output Standby | 18kW / 22kVA | Engine Model | 404A-22G1", "setlevel", {"from": "rated", "to": "standby"}, "J: dòng \"Genset Output Standby\" đọc thành mức rated"],
   ].map(([supplierId, n, genset, model, kind, line, act, arg, why]) => ({ supplierId, n, ...(genset ? { genset } : { model, ...(kind ? { kind } : {}) }), line, act, ...(arg || {}),
     khoa: "điều phối 14/12/2026 (soát #1666 / #1667)", why: `[${supplierId} n${n} ${genset || model}] ${why}` }));
   // cong-suat-ghi-sai (Khoa duyệt 14/12/2026 "ok, làm như đề xuất"; test suppliers/cong-suat-ghi-sai.test.mjs, báo cáo
