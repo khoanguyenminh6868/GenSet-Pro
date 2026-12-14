@@ -1,0 +1,5 @@
+- 2026-12-14T18:08Z (phiên koten-ocr-2, tiếp nhận từ pdf-dot-3b).
+- Bước 1 XONG — PR #1686 nhánh `pdf-dot-3/b`, SHA cuối **f83124086495e4a70de6baa799e2937460dbedb6** (gộp main 4ba7e1f1; gỡ xung đột `suppliers/CLAUDE.md` giữ cả hai dòng; trả thứ tự bảng koten như main, 9 bảng mới sau n4015). ĐÃ NGỪNG đẩy #1686; chờ điều phối merge.
+- Chứng minh: 293 / 293 bảng theo (n, thứ tự) giống hệt 840f96eb, mọi khoá khác của koten giống hệt; NCC khác + mọi tệp ngoài koten giống main; verify 0 lỗi; test koten 3 / 3; tab-to-may-so 0 lệch; CI xanh (suppliers https://github.com/khoanguyenminh6868/GenSet-Pro/actions/runs/49352537013 , server https://github.com/khoanguyenminh6868/GenSet-Pro/actions/runs/49352537069 ).
+- Bước 2 ĐANG LÀM — PR nháp #1719 `feat/koten-ocr-2` (base `pdf-dot-3/b`), đầu nhánh 527050d7: mục 1 (124 dòng thêm ô), mục 2 (3 mã, ROW_EXCEPTIONS), mục 3 (11 dòng). Đang đo top 30, chờ CI.
+- Báo cáo: `nghiem-thu/koten-ocr-2.md` (chưa có). Câu hỏi: `cau-hoi/koten-ocr-2.md`.
