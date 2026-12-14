@@ -5431,13 +5431,15 @@ const CFG_SRC = { catalog: "Danh mục trong hệ thống", internet: "Tìm trê
 // (`wholeNotes` của suppliers/config-bot.mjs). Kết quả cũ / cờ tắt không có ghi chú đó: không chip loại, không dòng "Lệch HSMT".
 const CFG_WHOLE_NOTE = /^Danh sách \d+ cấu hình: \d+ NCC chào trọn bộ/, CFG_NO_WHOLE_NOTE = /^Không có model NCC nào đạt mọi yêu cầu bắt buộc/;
 const cfgComposedRun = (r) => (r?.notes || []).some((n) => CFG_WHOLE_NOTE.test(n));
-// Loại cấu hình: "whole" đúng khi `wholeSupplier` của config-bot.mjs đúng (bản sao, web không import config-bot; test
-// suppliers/cfg-kind-web.test.mjs so hai bản). Thứ tự như `wholeNotes`: ghép (code ghép / bộ phận tài liệu hãng) → internet (S6) → thiếu.
+// Loại cấu hình: BẢN SAO `cfgKindOf` của config-bot.mjs (web không import config-bot; test suppliers/cfg-kind-web.test.mjs so hai bản,
+// "whole" ⇔ `wholeSupplier`). ghep-dau-phat-bo-trong (điều phối 14/12/2026): thiếu bộ phận → "lack" (chỉ chip "Thiếu …", không "Cấu hình
+// ghép"), trừ cấu hình internet; đủ bộ phận: ghép (code ghép / bộ phận tài liệu hãng / đầu phát ghép / BĐK `used`) → internet (S6) → trọn bộ.
 const CFG_PARTS3 = ["engine", "alternator", "controller"];
 function cfgKind(c) {
-  if (c.composed || CFG_PARTS3.some((p) => c[p]?.fromMaker || c[p]?.src?.kind === "maker" || c[p]?.altFill || c[p]?.used)) return "composed";
-  if (["engine", "alternator", "genset", "controller"].some((p) => c[p]?.src?.kind === "internet")) return "internet";
-  return CFG_PARTS3.every((p) => !!c[p]?.model) ? "whole" : "lack";
+  const web = ["engine", "alternator", "genset", "controller"].some((p) => c[p]?.src?.kind === "internet");
+  if (CFG_PARTS3.some((p) => !c[p]?.model)) return web ? "internet" : "lack";
+  if (c.composed || CFG_PARTS3.some((p) => c[p].fromMaker || c[p].src?.kind === "maker" || c[p].altFill || c[p].used)) return "composed";
+  return web ? "internet" : "whole";
 }
 const CFG_KIND_CHIP = { whole: ["NCC chào trọn bộ", "ok", "Động cơ, đầu phát, bộ điều khiển đều do nhà cung cấp trong hệ thống chào"],
   composed: ["Cấu hình ghép", "warn", "Chưa NCC nào chào trọn bộ: code ghép, hoặc có bộ phận theo tài liệu hãng; cần NCC xác nhận lắp ghép"],

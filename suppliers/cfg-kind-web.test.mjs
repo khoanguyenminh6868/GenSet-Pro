@@ -6,7 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
 import { fileURLToPath } from "node:url";
-import { wholeSupplier } from "./config-bot.mjs";
+import { wholeSupplier, cfgKindOf } from "./config-bot.mjs";
 
 const HTML = fs.readFileSync(path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "web", "index.html"), "utf8");
 // Nguyên văn khai báo trong index.html: hàm tới dòng "}", const một dòng.
@@ -45,11 +45,26 @@ test("cfgKind (web) 'whole' ⇔ wholeSupplier (config-bot) trên mọi tổ hợ
   assert.ok(n > 1000 && whole > 0, `${n} ca, ${whole} trọn bộ`);
 });
 
-test("cfgKind: ghép trước internet trước thiếu (như wholeNotes)", () => {
+// ghep-dau-phat-bo-trong (điều phối 14/12/2026): web và wholeNotes (cfgKindOf) cùng MỘT loại trên mọi tổ hợp, kẻo ghi chú "Danh sách N cấu
+// hình: … ghép … thiếu" đếm khác chip (IB2600626251: ghi chú 5 ghép / 3 thiếu, chip 7 "Cấu hình ghép").
+test("cfgKind (web) = cfgKindOf (config-bot) trên mọi tổ hợp bộ phận / nguồn", () => {
+  const seen = new Set();
+  for (const c of cases()) { const k = cfgKindOf(c); seen.add(k); assert.equal(ctx.cfgKind(c), k, JSON.stringify(c)); }
+  assert.deepEqual([...seen].sort(), ["composed", "internet", "lack", "whole"]);
+});
+
+test("cfgKind: thiếu bộ phận → thiếu (không 'Cấu hình ghép'); đủ: ghép trước internet trước trọn bộ", () => {
   const p = (model, src = SRC.catalog) => ({ model, src });
   assert.equal(ctx.cfgKind({ engine: p("E"), alternator: p("A"), controller: p("C") }), "whole");
-  assert.equal(ctx.cfgKind({ composed: true, engine: p("E"), alternator: p("A") }), "composed");
+  // Cấu hình ghép code dựng mà chưa có BĐK, cấu hình NCC có BĐK theo tài liệu hãng mà chưa có đầu phát (IB2600626251 #7): thiếu.
+  assert.equal(ctx.cfgKind({ composed: true, engine: p("E"), alternator: p("A") }), "lack");
+  assert.equal(ctx.cfgKind({ engine: p("E"), controller: { ...p("C", SRC.maker), fromMaker: true } }), "lack");
+  // BĐK NCC có dùng, chưa rõ cho máy này (`used`), không đầu phát (IB2600626251 #6): thiếu.
+  assert.equal(ctx.cfgKind({ engine: p("E"), controller: { ...p("C", SRC.controller), used: { by: "a", kind: "other" } } }), "lack");
+  assert.equal(ctx.cfgKind({ composed: true, engine: p("E"), alternator: p("A"), controller: p("C") }), "composed");
+  assert.equal(ctx.cfgKind({ engine: p("E"), alternator: { ...p("A"), altFill: { kind: "catalog" } }, controller: p("C") }), "composed");
   assert.equal(ctx.cfgKind({ engine: p("E", SRC.internet), alternator: { ...p("A", SRC.maker), fromMaker: true }, controller: p("C") }), "composed");
   assert.equal(ctx.cfgKind({ engine: p("E", SRC.internet), alternator: p("A", SRC.internet) }), "internet");
+  assert.equal(ctx.cfgKind({ engine: p("E", SRC.internet), alternator: { ...p("A", SRC.maker), fromMaker: true } }), "internet");
   assert.equal(ctx.cfgKind({ engine: p("E"), controller: p("C") }), "lack");
 });
