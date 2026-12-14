@@ -22,9 +22,16 @@ import { protClause, splitClauses, srcIds, ID_VI } from "./ctl-req.mjs";
 export { MANUAL_STATUSES, MANUAL_KEYS, checkManualFindings } from "./verify.mjs";
 import { MANUAL_KEYS } from "./verify.mjs";
 
+// Khoá tra: `CAT.keyOf` giữ ngoặc ("InteliLite AMF25 (SW 1.9)" → "INTELILITEAMF25(SW19)") mà MANUAL_KEYS không có ngoặc (soát #1695 (a)):
+// get / has bỏ ngoặc trước khi tra. Không khoá nào của MANUAL_KEYS có ngoặc, nên tên không đời vẫn không nhận kết luận.
+export const manualKeyOf = (k) => String(k ?? "").replace(/[()]/g, "");
+class ManualIndex extends Map {
+  get(k) { return super.get(manualKeyOf(k)); }
+  has(k) { return super.has(manualKeyOf(k)); }
+}
 // Mọi mục manual của các hồ sơ hãng BĐK → Map khoá → { model, manual, sw, supplierId, rows }.
 export function manualIndex(suppliers = []) {
-  const out = new Map();
+  const out = new ManualIndex();
   for (const s of suppliers || []) {
     if (s?.role !== "controller_maker" || !Array.isArray(s.manualFindings)) continue;
     for (const g of s.manualFindings) { const key = MANUAL_KEYS.get(g.model); if (key && Array.isArray(g.rows)) out.set(key, { ...g, key, supplierId: s.id }); }

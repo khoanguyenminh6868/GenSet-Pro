@@ -4855,7 +4855,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       // One model once, whichever way it came first (DSE7320 on the line and DSE7320 MKII of the maker's datasheet).
       if (seen.has(`sheet:${CAT.keyOf(model)}`)) return;
       seen.add(`sheet:${CAT.keyOf(model)}`);
-      const bp = CM.bestPair(names, list, compatOf(x.model, list), modFacts);
+      // Kết luận manual của đúng tờ (soát #1695 (b)): phương án khác chấm cùng luật với bộ chính và bộ thấp nhất đủ.
+      const bp = CM.bestPair(names, list, compatOf(x.model, list), modFacts, CMAN.manualPairOf(manIdx.get(CAT.keyOf(model))));
       // ten-bdk-dung-may: a supplier's sentence not for this machine (how.used) is no offer: "có dùng, chưa rõ cho máy này".
       out.push({ model, ...(how.used ? { notOffered: true, usedBy: how.used, label: CO.generalNote(how.used, x.model) } : how.notOffered ? { notOffered: true, label: CM.CTL_ALT_LABEL } : { offeredAs: x.model, ...(how.by ? { offeredBy: how.by } : {}) }), make: x.brand,
         kind: CM.kindOf(ctlKinds, model), step: ctlRankOf(model), ...bp, parts: undefined });
@@ -4878,7 +4879,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       const x = CAT.controllersIn(sm).find((y) => same(y) && CAT.keyOf(y.model) === k.slice(11)) || CAT.controllersIn(sm).find(same);
       if (x) tryAlt(x, { notOffered: true });
     }
-    const mainPair = mainList.length ? CM.bestPair(names, mainList, compatOf(ctlModelOf(c.controller), mainList), modFacts) : null;
+    const mainPair = mainList.length ? CM.bestPair(names, mainList, compatOf(ctlModelOf(c.controller), mainList), modFacts, CMAN.manualPairOf(manIdx.get(main))) : null;
     return { out, mainPair };
   };
   // Q1 + bdk-amf: "Phương án khác đạt tương đương", best 2: those meeting ≥ the main pair − 1 (and ≥ 1), AMF only when the HSMT

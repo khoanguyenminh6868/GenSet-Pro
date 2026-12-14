@@ -35,7 +35,8 @@ export const numbersIn = (s) => {
 // Kết luận đọc manual BĐK (comap-manual-ket-luan, điều phối 14/12/2026): lời kết luận của mình + tên manual + trang, không câu
 // nguyên văn của hãng (repo công khai). Đặt ở đây (không import): bot chép riêng tệp này vào thư mục `_check`.
 export const MANUAL_STATUSES = ["có sẵn", "cần mô-đun", "tuỳ cấu hình", "không thấy trong manual", "không có", "cần dongle"];
-// Model của manual → khoá BĐK (CAT.keyOf của tên đầy đủ; SW 1.9 là khoá riêng, không trùng "InteliLite AMF25" của NCC).
+// Model của manual → khoá BĐK (CAT.keyOf của tên đầy đủ, BỎ NGOẶC: "InteliLite AMF25 (SW 1.9)" → keyOf "INTELILITEAMF25(SW19)", tra
+// bằng manualKeyOf của ctl-manual.mjs; SW 1.9 là khoá riêng, không trùng "InteliLite AMF25" của NCC).
 export const MANUAL_KEYS = new Map([
   ["InteliLite 4 AMF25", "INTELILITE4AMF25"], ["InteliLite 4 AMF20", "INTELILITE4AMF20"], ["InteliLite 4 AMF8", "INTELILITE4AMF8"],
   ["InteliLite 4 AMF9", "INTELILITE4AMF9"], ["InteliLite 4 MRS16", "INTELILITE4MRS16"],

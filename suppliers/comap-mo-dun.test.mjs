@@ -110,6 +110,22 @@ test("âm: bộ không có manual (doc null) → y nguyên; hãng khác không c
   assert.equal(idx.get("DSE7320MKII"), undefined);
 });
 
+test("soát #1695 (a): khoá SW 1.9 tra được bằng CAT.keyOf của tên đầy đủ (giữ ngoặc); tên không đời vẫn không", () => {
+  assert.equal(idx.get("INTELILITEAMF25(SW19)")?.model, "InteliLite AMF25 (SW 1.9)");
+  assert.ok(idx.has("INTELILITEAMF20(SW19)"));
+  assert.equal(idx.get("INTELILITEAMF25SW19")?.model, "InteliLite AMF25 (SW 1.9)");
+  for (const k of ["INTELILITEAMF25", "AMF25", "INTELILITE4"]) assert.ok(!idx.has(k), k);
+  assert.equal(idx.size, 16);
+});
+
+test("soát #1695 (c): không có kết luận manual → pairScore ghi mô-đun như main (cả phần chưa đạt)", () => {
+  const g4 = { m: MOD("CM24GGPS"), facts: [{ supplierId: "x", n: 2, line: "CM2-4G-GPS | GSM / 4G modem, SMS", own: true }] };
+  const s = CM.pairScore(["4G, RS485"], [], [g4]);
+  assert.equal(s.parts[0].status, "unclear");
+  assert.deepEqual(s.parts[0].modules, ["CM2-4G-GPS"]); // bản main: mọi mô-đun có dòng
+  assert.deepEqual(s.modules, ["CM2-4G-GPS"]);
+});
+
 test("bộ thấp nhất đủ: cặp có mô-đun manual nêu thì đạt; bestPair tự thêm mô-đun manual nêu; ≥ 2 mô-đun thì chưa rõ", () => {
   const man = CMAN.manualPairOf(doc("INTELILITE4AMF25"));
   const rs = { m: MOD("CMRS232485"), facts: [] }, g4 = { m: MOD("CM24GGPS"), facts: [{ supplierId: "comap", n: 2, line: "CM2-4G-GPS | GSM / 4G modem, SMS", own: true }] };

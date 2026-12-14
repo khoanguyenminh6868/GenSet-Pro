@@ -417,7 +417,8 @@ export function pairScore(names = [], ctlFacts = [], mods = [], manual = null) {
       met = !!(m.subs.length && m.per.every((p) => p.by));
       used = met ? [...new Set(m.per.map((p) => p.m.model))] : [];
     } else if (mv) met = false;
-    return { item: n, status: met ? "met" : "unclear", modules: met ? used : [], ...(mv ? { manual: mv } : {}), ...(byManual.length ? { byManual } : {}), ...(slot ? { slot: true } : {}) };
+    // Không có kết luận manual: `modules` như trước PR (mọi mô-đun của cặp có dòng, kể cả phần chưa đạt; soát #1695 (c)).
+    return { item: n, status: met ? "met" : "unclear", modules: mv ? (met ? used : []) : viaMods, ...(mv ? { manual: mv } : {}), ...(byManual.length ? { byManual } : {}), ...(slot ? { slot: true } : {}) };
   });
   const byManual = [...new Set(res.flatMap((r) => r.byManual || []))];
   return { met: res.filter((r) => r.status === "met").length, total: res.length, unclear: res.filter((r) => r.status !== "met").map((r) => r.item), parts: res,
