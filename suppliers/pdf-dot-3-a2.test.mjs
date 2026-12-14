@@ -17,8 +17,8 @@ const sheets = S.specTables.filter((t) => C.isSheetNo(+t.n) && fmt.title.test(t.
 const body = (n) => { const t = fs.readFileSync(path.join(ROOT, "sources", "lees-power", `${n}.md`), "utf8").split("\n"); return t.slice(t.indexOf("") + 1); };
 const pick = (g) => C.sheetPick("lees-power", sheets.find((t) => t.title === `Datasheet: ${g}`).rows);
 
-test("lees: 468 tờ (a3); đọc lại từ rows ra đúng tên + y rows, mọi dòng rows là dòng của chữ tờ", () => {
-  assert.equal(sheets.length, 468);
+test("lees: 475 tờ (a4); đọc lại từ rows ra đúng tên + y rows, mọi dòng rows là dòng của chữ tờ", () => {
+  assert.equal(sheets.length, 475);
   for (const t of sheets) {
     const o = C.sheetPick("lees-power", t.rows);
     assert.equal(t.title, `Datasheet: ${o.genset}`, `n${t.n}`);
@@ -35,7 +35,8 @@ test("lees mẫu cũ (ô công suất đan cột) và mẫu mới (dòng chấm 
   const b = pick("LSV280S3-6");
   assert.deepEqual(b.power, { standby: { kVA: 278, kW: 222 }, prime: { kVA: 253, kW: 202 } });
   assert.deepEqual([b.freq, b.brand, b.engine], [60, "VOLVO", "TAD841GE"]);
-  assert.deepEqual(b.specs.map((s) => [s.key, s.value]), [["disp", "7.7L"], ["compr", "17.5:1"], ["fuel", "60.2"]]);
+  // (a4: + tiêu hao 75 / 50 %, điện áp, tốc độ)
+  assert.deepEqual(b.specs.map((s) => [s.key, s.value]), [["disp", "7.7L"], ["compr", "17.5:1"], ["fuel", "60.2"], ["fuel75", "45.8"], ["fuel50", "32.5"], ["voltage", "127/220V;255/440V"], ["speed", "1800"]]);
 });
 
 test("lees: standby = prime (LSIM650S3 650 / 520 cả hai) → không đọc công suất; ô hai mã động cơ không dựng động cơ", () => {
