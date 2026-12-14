@@ -44,7 +44,8 @@ test("rowKvaNeed: prime của dòng; không ghi prime → số kVA lớn nhất 
   assert.deepEqual(B.rowKvaNeed({ power: { prime: { kW: 34 } } }).kva, 42.5);
   assert.deepEqual(B.rowKvaNeed({ power: { prime: { kW: 34 } } }).conv, { kW: 34, pf: 0.8, fromRow: false });
   assert.match(B.rowKvaNeed({ power: { prime: { kW: 34 } } }).why, /quy đổi theo cosφ 0,8 = 42,5 kVA, chỉ để chọn đầu phát/);
-  assert.equal(B.rowKvaNeed({ power: { prime: { kW: 36 } }, specs: [{ key: "pf", value: "0.9" }] }).kva, 40);
+  // sua-1697 mục 3 (Khoa duyệt kW / 0,8): cosφ dòng 0,9 > 0,8 → dùng 0,8 (36 / 0,8 = 45), không phải 36 / 0,9 = 40.
+  assert.equal(B.rowKvaNeed({ power: { prime: { kW: 36 } }, specs: [{ key: "pf", value: "0.9" }] }).kva, 45);
   assert.match(B.rowKvaNeed({ power: { prime: { kW: 34 } } }, { phase: 1 }).skip, /máy 1 pha: không quy đổi/);
   assert.match(B.rowKvaNeed({ genset: "X-1P", power: { prime: { kW: 34 } } }).skip, /máy 1 pha/);
   assert.equal(B.rowKvaNeed({}), null);
@@ -57,7 +58,8 @@ test("IB2600626251 #6 DP024CAP (prime 43 kVA): ba ứng viên 39,5–40 kVA đ�
   assert.equal(c.alternator, null);
   const g = c.gaps.find((x) => /^Đầu phát ghép: code thử 3 ứng viên/.test(x));
   assert.ok(g, c.gaps.join(" / "));
-  for (const m of ["TAL 042 E", "LSA 42.3 S5", "PI144J"]) assert.match(g, new RegExp(`${m.replace(/\./g, "\\.")} tờ hãng 40 kVA \\(cột liên tục\\) < 43 kVA cần`));
+  // sua-1697 mục 2: số nhỏ nhất ở điện áp HSMT (TAL 042 E 39,5 kVA ở 380 V).
+  for (const [m, v] of [["TAL 042 E", "39,5"], ["LSA 42.3 S5", "40"], ["PI144J", "40"]]) assert.match(g, new RegExp(`${m.replace(/\./g, "\\.")} tờ hãng ${v} kVA \\(cột liên tục\\) < 43 kVA cần`));
   assert.match(g, /công suất liên tục của dòng 43 kVA, HSMT 40 kVA/);
   // Check của agent giữ nguyên (không đầu phát nào được ghép).
   assert.deepEqual(c.checks.filter((x) => x.part === "alternator"), agentAlt());
@@ -75,21 +77,21 @@ test("IB2600626251 #6 DP024CAP (prime 43 kVA): ba ứng viên 39,5–40 kVA đ�
   assert.ok(!d.gaps.some((x) => /^Đầu phát ghép: code thử/.test(x)));
 });
 
-test("IB2600626251 #7 4TNV98 (tờ một model, 40 kVA không ghi mức): ghép TAL 042 E — nhãn, altFill, gap hỏi NCC, check đầu phát chấm lại, không NCC trọn bộ", () => {
+test("IB2600626251 #7 4TNV98 (tờ một model, 40 kVA không ghi mức): TAL 042 E 39,5 kVA < 40 bị bỏ (sua-1697 mục 2), ghép LSA 42.3 S5 — nhãn, altFill, gap hỏi NCC, check đầu phát chấm lại, không NCC trọn bộ", () => {
   const r = result();
   fix(r, LIST);
   const c = r.configs[1];
-  assert.equal(c.alternator?.model, "TAL 042 E");
+  assert.equal(c.alternator?.model, "LSA 42.3 S5");
   assert.equal(c.alternator.fromMaker, true);
   assert.equal(c.alternator.label, "Đầu phát ghép, NCC chưa ghi trên dòng chào");
-  assert.deepEqual({ kind: c.alternator.altFill.kind, supplierId: c.alternator.altFill.supplierId, n: c.alternator.altFill.n, byCode: c.alternator.altFill.byCode }, { kind: "maker", supplierId: "leroy-somer-fuzhou", n: 1016, byCode: true });
+  assert.deepEqual({ kind: c.alternator.altFill.kind, supplierId: c.alternator.altFill.supplierId, n: c.alternator.altFill.n, byCode: c.alternator.altFill.byCode }, { kind: "maker", supplierId: "leroy-somer-fuzhou", n: 1008, byCode: true });
   assert.deepEqual(c.alternator.altFill.checksWas, agentAlt());
   // Check đầu phát của agent (viết cho "không có đầu phát") thay bằng check chưa rõ mới, để các hàm chấm của check chấm lại.
   const alt = c.checks.filter((x) => x.part === "alternator");
   assert.equal(alt.length, 2);
-  assert.ok(alt.every((x) => x.status === "unclear" && x.altAuto && /TAL 042 E/.test(x.offered)));
+  assert.ok(alt.every((x) => x.status === "unclear" && x.altAuto && /LSA 42\.3 S5/.test(x.offered)));
   assert.ok(c.checks.some((x) => x.item === "Công suất" && x.part === "genset"));
-  assert.ok(c.gaps.some((g) => /^Đầu phát TAL 042 E ghép theo datasheet hãng leroy-somer-fuzhou \[1016\]; .*động cơ 4TNV98\./.test(g)), c.gaps.join(" / "));
+  assert.ok(c.gaps.some((g) => /^Đầu phát LSA 42\.3 S5 ghép theo datasheet hãng leroy-somer-fuzhou \[1008\]; .*động cơ 4TNV98\./.test(g)), c.gaps.join(" / "));
   assert.equal(B.wholeSupplier({ ...c, controller: { model: "DSE7320 MKII", src: { kind: "catalog" } } }), false);
   assert.equal(B.cfgKindOf(c), "composed");
   // Soát #1690: dòng ghi 40 kVA không nói mức → gap nói rõ (một lần, lũy đẳng qua các lần chạy lại ở test lũy đẳng).
@@ -101,14 +103,15 @@ test("IB2600626251 #7 4TNV98 (tờ một model, 40 kVA không ghi mức): ghép 
 test("chấm thử: ứng viên có 'không đạt' khi chấm → thử ứng viên kế; không ứng viên nào → giữ trống + lý do", () => {
   const seen = [];
   const r = result();
-  fix(r, LIST, { altTry: (t) => { seen.push(t.alternator.model); return t.alternator.model === "TAL 042 E" ? ["Cấp cách điện"] : []; } });
-  assert.equal(r.configs[1].alternator?.model, "LSA 42.3 S5");
-  assert.deepEqual(seen, ["TAL 042 E", "LSA 42.3 S5"]);
+  fix(r, LIST, { altTry: (t) => { seen.push(t.alternator.model); return t.alternator.model === "LSA 42.3 S5" ? ["Cấp cách điện"] : []; } });
+  assert.equal(r.configs[1].alternator?.model, "PI144J");
+  // TAL 042 E (39,5 kVA < 40) không tới bước chấm thử.
+  assert.deepEqual(seen, ["LSA 42.3 S5", "PI144J"]);
   // Bản chấm thử là bản sao: check của cấu hình không mang kết quả chấm thử.
   const r2 = result();
   fix(r2, LIST, { altTry: () => ["Cấp cách điện"] });
   assert.equal(r2.configs[1].alternator, null);
-  assert.match(r2.configs[1].gaps.find((g) => /^Đầu phát ghép:/.test(g)), /TAL 042 E không đạt khi chấm: Cấp cách điện; LSA 42\.3 S5 không đạt khi chấm: Cấp cách điện; PI144J không đạt khi chấm: Cấp cách điện/);
+  assert.match(r2.configs[1].gaps.find((g) => /^Đầu phát ghép:/.test(g)), /TAL 042 E tờ hãng 39,5 kVA \(cột liên tục\) < 40 kVA cần; LSA 42\.3 S5 không đạt khi chấm: Cấp cách điện; PI144J không đạt khi chấm: Cấp cách điện/);
 });
 
 test("không đè đầu phát dòng ghi / agent chọn; dòng chỉ ghi kW → không đoán; đồng bộ thương hiệu đầu phát → cùng họ động cơ", () => {
