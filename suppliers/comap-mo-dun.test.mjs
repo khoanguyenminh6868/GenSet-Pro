@@ -36,6 +36,17 @@ test("dương: RS232 của InteliLite 4 AMF25 cần CM-RS232-485 → đạt qua 
   assert.equal(JSON.stringify({ parts, ctl }), before);
 });
 
+test("dương: bảng câu hỏi NCC (rfqOf) hỏi NCC chào kèm mô-đun manual nêu", async () => {
+  const { rfqOf } = await import("./config-bot.mjs");
+  const c = { engine: { model: "4BTA3.9-G2", make: "Cummins" }, controller: { model: "InteliLite 4 AMF25", make: "ComAp" }, checks: [mk("Cổng RS232")] };
+  run(c.checks, "INTELILITE4AMF25", c.controller);
+  const q = rfqOf(c).find((x) => /^Mô-đun CM-RS232-485/.test(x.item));
+  assert.ok(q, "có dòng hỏi mô-đun");
+  assert.equal(q.item, "Mô-đun CM-RS232-485, mã đặt hàng CM223248XBX");
+  assert.equal(q.requirement, "cho RS232");
+  assert.match(q.ask, /cấp được mô-đun CM-RS232-485 \(ComAp\), mã đặt hàng CM223248XBX lắp kèm bộ điều khiển InteliLite 4 AMF25/);
+});
+
 test("dương: RS485 + BMS của AMF20 dùng chung MỘT mô-đun CM-RS232-485 (BMS 'CM-RS232-485 hoặc CM3-Ethernet')", () => {
   const parts = [mk("Cổng RS485"), mk("Kết nối BMS")], ctl = run(parts, "INTELILITE4AMF20");
   assert.deepEqual(parts.map((x) => x.status), ["met", "met"]);
