@@ -1,6 +1,12 @@
 # so-hang-con-thieu — số của hãng mà màn Thông số động cơ chưa in đậm (Perkins 1103A-33TG1 và mọi NCC hãng động cơ)
 
-**Kết luận:** PR nháp **#1725** `feat/so-hang-con-thieu` (chồng #1721), đầu **f969e646**. Không merge. 1103A-33TG1 nay in đậm công suất cơ 41 / 46 kWm (50 Hz),
+**Lượt 2 (điều phối 19:11): đầu #1725 = 39245e4c, CI XANH (suppliers, web, api, server, spec-diff)** — gộp #1721 sau khi #1721 gộp main (fe4d81e0, xem trang-thai/man-dong-co-3.md) + hai sửa: mã lực in "bhp" như
+nguồn (403D-15G "Gross bhp" n1027; quét toàn dữ liệu: chỉ 4 ô bhp được đọc, đều của bảng này), và `stdOtherFmt` (config-bot) in đơn vị kW / kWm của mục — chỉ chữ ghi
+chú: trạng thái chấm do `stdOtherCmp` quyết, không đọc chữ này (test giữ "unclear"), candidates không gọi nó → điểm và top 30 không đổi. Thêm: cột "Gross / Net kWm" với
+mức "Prime Power / Standby Power" (Perkins ElectropaK). Đo lại trên nền mới (fe4d81e0 ↔ 39245e4c): 1.840 số mới, kiểm hết 0 lỗi; bot 6.953 / 6.953 0 khác; 11.132 doc:
+0 mất ngoài 4 mục 403D-15G đổi đơn vị hp → bhp (cùng số), 1.717 mục mới, 127 mục cũ thêm id; màn 1.607 → 991; mục đã in đậm 554 / 1.742 (tsv lượt 2 thay tệp cũ).
+Test lượt 2: suppliers 3.461 + spec-standard 15/15 (một kiểm bất biến đơn vị nay nhận "bhp"), api 239, static + spec-norm + loc-dong-co 277, Playwright 119/119.
+**Kết luận lượt 1:** PR nháp **#1725** `feat/so-hang-con-thieu` (chồng #1721), đầu **f969e646**. Không merge. 1103A-33TG1 nay in đậm công suất cơ 41 / 46 kWm (50 Hz),
 49 / 54 kWm (60 Hz), tốc độ 1500 / 1800 rpm, nước làm mát 10.2 litres — "số của hãng Perkins", không còn "Không có thông tin chính thức" ở ba mục đó.
 **Nguyên nhân 1103A-33TG1:** (a) nước làm mát + tốc độ: `modelFacts` (Gợi ý) bỏ hẳn khoá `coolant` / `speed` (`ROW_ONLY` của config-bot: số đi theo dòng
 tổ máy), mà tờ hãng của bản chuẩn chỉ đọc qua `modelFacts` → "| Total coolant capacity | 10.2 litres" của n1032 không bao giờ vào; (b) công suất:
@@ -30,7 +36,7 @@ là dòng catalog; tốc độ ROW_ONLY Gợi ý không đọc từ tờ). confi
 **Test / CI:** suppliers 3.425/3.425, api 239/239, spec-norm + loc-dong-co 262/262, static 15/15, Playwright liên quan 108/108, verify.mjs 0 lỗi; CI f969e646
 XANH: suppliers, web, api, server, spec-diff (Supabase Preview bỏ qua). **Ảnh** (dữ liệu thật: 438 NCC + bản chuẩn sau sửa, tỉ lệ 2): `so-hang-con-thieu/1103A33TG1-1366.png`, `-375.png`.
 **Câu hỏi:** `cau-hoi/so-hang-con-thieu.md` (C1–C3, không chặn).
-**Ghi chú quy trình:** một lần `sed -i` sửa một dòng `std-engine.mjs` (gọi `noExt` bỏ đối số) và heredoc ghi hai dòng CLAUDE.md (PHIEN-CON cấm): đã kiểm lại, trong f969e646.
+**Ghi chú quy trình:** một lần `sed -i` sửa một dòng `std-engine.mjs` (gọi `noExt` bỏ đối số) và heredoc ghi hai dòng CLAUDE.md (PHIEN-CON cấm): đã kiểm lại, trong f969e646. Lượt 2: một lần python thay chuỗi ở `spec-std.js` / `to-may.js` (hàm `hpUnitOf`, chữ "bhp") và heredoc thêm test — đã kiểm lại, trong 39245e4c.
 
 ---
 

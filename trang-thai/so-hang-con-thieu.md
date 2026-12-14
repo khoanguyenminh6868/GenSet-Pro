@@ -1,8 +1,7 @@
 # so-hang-con-thieu — trạng thái
-- 2026-12-14 20:30 UTC: XONG bước 1–3. PR nháp #1725 `feat/so-hang-con-thieu` (chồng #1721), đầu f969e646. Không merge.
-- 1103A-33TG1: công suất 41/46 kWm (50 Hz), 49/54 kWm (60 Hz), tốc độ 1500/1800 rpm, nước làm mát 10.2 litres in đậm "số của hãng".
-- Thống kê: 1.742 mục / 811 động cơ hãng có ghi mà chưa in đậm → sửa 554 mục (1.748 số mới, kiểm hết 0 lỗi), 1.188 để lại có liệt kê.
-- Trước ↔ sau 11.131 doc: 0 mất. Gợi ý cấu hình: bản chuẩn bot thấy 0 khác / 6.952 động cơ (không cần top 30).
-- Test: Node 8/8 mới, suppliers 3.425, api 239, Playwright 108; CI f969e646 XANH (suppliers, web, api, server, spec-diff).
-- Báo cáo: nghiem-thu/so-hang-con-thieu.md (+ .tsv, -so-moi.tsv, -truoc-sau.tsv, ảnh so-hang-con-thieu/).
-- Câu hỏi: cau-hoi/so-hang-con-thieu.md (C1–C3, không chặn). Không việc bị chặn.
+- 2026-12-14 ~22:30 UTC: XONG lượt 2 (tin điều phối 19:11). PR nháp #1725 `feat/so-hang-con-thieu`, đầu **39245e4c**; CI XANH (suppliers, web, api, server, spec-diff). Không merge.
+- #1721 đã gộp main → đầu fe4d81e0, CI xanh, mergeable clean; NGỪNG đẩy (trang-thai/man-dong-co-3.md). #1725 gộp fe4d81e0.
+- Hai sửa thêm: mã lực in "bhp" như nguồn (403D-15G; chỉ 4 ô bhp trong toàn dữ liệu); stdOtherFmt in đơn vị của mục (chỉ chữ ghi chú, điểm / top 30 không đổi).
+- 1103A-33TG1: công suất 41/46 kWm (50 Hz), 49/54 kWm (60 Hz), tốc độ 1500/1800 rpm, nước làm mát 10.2 litres in đậm.
+- Nền mới: 1.840 số mới kiểm hết 0 lỗi; Gợi ý 0 khác / 6.953; 0 mất (ngoài 4 mục hp → bhp cùng số); màn 1.607 → 991; 554 / 1.742 mục đã in đậm.
+- Báo cáo nghiem-thu/so-hang-con-thieu.md (+ 3 tsv lượt 2, ảnh). Câu hỏi cau-hoi/so-hang-con-thieu.md C1–C3 (không chặn). Không việc bị chặn.
