@@ -26,7 +26,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 | #1686 | OCR koten 35 dòng | tác giả đã đóng (context 64 %) | 840f96eb, đang soát session_011tAj4RRSKpWZq68QfRo4Eb; xung đột suppliers/CLAUDE.md phải gộp tay trước khi merge; rồi PHIÊN MỚI làm koten-ocr-2 (nghiem-thu/koten-ocr-2-ban-giao.md) |
 | #1666 / #1667 | web đợt 6, 28 NCC | …N1FwZ | soát KHÔNG ĐẠT, đã trả tác giả bỏ nhóm A–G + đo lại; Khoa duyệt bỏ 22 ô (đã nhắn); merge #1666 trước rồi ĐỔI BASE #1667 sang main |
 | #1692 / #1693 | công suất 10 dòng; sửa nhỏ | …N7C8p | tác giả đang sửa → soát |
-| #1695 | ComAp PR 2 | session_011tAj4MyZWBbAr9z7TbDpfY | thêm luật cổng qua mô-đun (Khoa duyệt C1); soát ad7d3179 đang chạy …VxVry, SHA mới phải soát phần thêm |
+| #1695 | ComAp PR 2 | session_011tAj4MyZWBbAr9z7TbDpfY | ad7d3179 soát ĐẠT; phần thêm (luật mô-đun, 635ac14f) đang đo nền, CHƯA soát → soát phần thêm rồi merge; C1 / C2 soat-1695 chờ Khoa |
 
 **Phiên không PR:** dieu-toc-hai-loai (…PX6bU, điều tra); ds-perkins-fawde (phiên trên máy, Chrome của Khoa).
 
