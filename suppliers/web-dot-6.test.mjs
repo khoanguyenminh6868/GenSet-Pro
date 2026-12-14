@@ -21,7 +21,6 @@ const CASES = [
   ["tecgen-fujian", 159, "QSK19-G13", "compr", "15:1"],
   ["tecgen-fujian", 470, "YND490D", "disp", "2.156"],
   ["tecgen-fujian", 336, "QC480D", "disp", "1.357"],
-  ["tecgen-fujian", 142, "WP10CD238E200", "cyl", "4"],
   ["tecgen-fujian", 272, "F4L912", "disp", "3.77L"],
   ["tecgen-fujian", 573, "SC7H250D2", "compr", "17.3:1"],
   ["tecgen-fujian", 695, "YC4A180L-D20", "compr", "17:1"],
@@ -101,6 +100,30 @@ test("WEB_DOT6_SOAT F: cột \"Standy Power\" là standby (giá trị giữ), kh
   assert.ok(!s.some((o) => o.power?.rated), "superwatt còn mức rated");
   const o = s.find((x) => x.n === 144 && x.genset === "SP825HV11" && x.kind === "engine");
   assert.deepEqual(o.power, { prime: { kVA: 750, kW: 600 }, standby: { kVA: 825, kW: 660 } });
+});
+
+test("WEB_DOT6_SOAT J (soát lần 2): nhãn mức sai chuyển đúng mức, giá trị kW / kVA giữ", () => {
+  const sk = recsOf("sunkings"), tg = recsOf("tecgen-fujian");
+  const cases = [
+    [sk, 216, "SCLF1719", null, { prime: { kVA: 1563, kW: 1250 } }],
+    [sk, 248, "SHX-825", null, { prime: { kVA: 750, kW: 600 } }],
+    [sk, 296, "SPF1238", null, { standby: { kVA: 1238, kW: 990 } }],
+    [tg, 546, null, "12M26D792E200", { standby: { kVA: 894, kW: 715 } }],
+    [tg, 611, null, "1104A-44TG1", { standby: { kVA: 72, kW: 57 } }],
+    [tg, 639, null, "404A-22G1", { standby: { kVA: 22, kW: 18 } }],
+  ];
+  for (const [rs, n, g, m, want] of cases) {
+    const hit = rs.filter((o) => o.n === n && (g ? o.genset === g : o.kind === "engine" && o.model === m));
+    assert.equal(hit.length, g ? 2 : 1, `n${n} ${g || m}: số bản ghi`);
+    for (const o of hit) assert.deepEqual(o.power, want, `n${n} ${g || m} ${o.kind}`);
+  }
+});
+
+test("Soát lần 2 H: trang tổ máy tàu power-hf n132, tecgen n142 / n838 bỏ cả trang (như weichai-hm n301 / n312 / n316)", () => {
+  for (const [id, n] of [["power-hf", 132], ["tecgen-fujian", 142], ["tecgen-fujian", 838]]) {
+    assert.ok(!recsOf(id).some((o) => o.n === n), `${id} n${n}: còn bản ghi`);
+    assert.ok(!fs.existsSync(path.join(ROOT, "sources", id, `${n}.md`)), `${id} n${n}: còn tệp nguồn`);
+  }
 });
 
 test("WEB_DOT6_DROPSPEC chỉ đụng đúng bản ghi trong danh sách: bản ghi khác của hai NCC giữ ô cùng khoá", () => {

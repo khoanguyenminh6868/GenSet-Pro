@@ -9268,7 +9268,6 @@
     ["tecgen-fujian", 159, null, "QSK19-G13", "| Compression Ratio | 13.9:1 | 15:1", "compr", "longkai-power: 17"],
     ["tecgen-fujian", 470, null, "YND490D", "| Displacement (L) | 2.156 | 2.54", "disp", "bobig-power 2.42, lees-power 2.54, waeta-fujian 2.41, wintpower 2.417"],
     ["tecgen-fujian", 336, "TG18QCSD6", "QC480D", "| Displacement (L) | 1.357", "disp", "yongcai-elecmama: 1.809"],
-    ["tecgen-fujian", 142, "TG275WCM", "WP10CD238E200", "| Cylinder No. | 4", "cyl", "fengfa-taizhou, kangwo-guangdong, yongcai-elecmama: 6"],
     ["tecgen-fujian", 272, "TG34B", "F4L912", "| Displacement | 3.77L", "disp", "kanpor-fuan: 4.086"],
     ["tecgen-fujian", 573, null, "SC7H250D2", "| Compression Ratio | 17.3:1 | 17:1", "compr", "depco-power, fdk-energy, genlitec, longkai-power, pauway-tianjin: 16"],
     ["tecgen-fujian", 695, null, "YC4A180L-D20", "| Compression Ratio | 17:1 | 18:1", "compr", "keypower, mpmc-powertech, pauway-tianjin, powerzoo: 17.5"],
@@ -9373,8 +9372,6 @@
     ["tecgen-fujian", 829, null, "JE493DB-04", null, "| Engine Model: | JE493DB-04", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
     ["tecgen-fujian", 833, null, "R6105ZD", null, "| Engine Model: | R6105ZD", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
     ["tecgen-fujian", 833, null, "TGI274S75", "alternator", "| Alternator: | TGI274S75", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
-    ["tecgen-fujian", 838, "TGWC-15M", null, null, "| Engine Model | WP2.3CD25E200", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
-    ["tecgen-fujian", 838, "TGWC-15M", null, null, "| Alternator Model | TGM-10-4", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
     ["tecgen-fujian", 845, "TG165WCS", null, null, "| Engine Model | WP6D152E200", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
     ["tecgen-fujian", 851, null, "1-3 Years", null, "| Voltage | 220-690V | Warranty | 1-3 Years", "drop", null, "B: mã động cơ là chữ rác"],
     ["tecgen-fujian", 852, null, "6BTA5.9-G2", null, "| Engine Model: | 6BTA5.9-G2", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
@@ -9484,6 +9481,15 @@
     ["sunkings", 227, "10-80KW (12.5-100KVA)", null, null, "| 10-80KW (12.5-100KVA) | 80-200KW (100-250KVA) | 200-600KW (250-750KVA)", "drop", null, "B: dòng dải công suất (\"80-200KW (100-250KVA)\") đọc thành tổ máy / động cơ / đầu phát"],
     ["sunkings", 227, "600-1000KW (750-1250KVA)", null, null, "| 600-1000KW (750-1250KVA) | 1000-1600KW (1250-2000KVA) | 1600-3000KW (2000-3750KVA)", "drop", null, "B: dòng dải công suất (\"80-200KW (100-250KVA)\") đọc thành tổ máy / động cơ / đầu phát"],
     ["jlmech-wuhan", 135, null, "9D0", null, "| JL-900GF | 9D0 | 1125 | 1620 | KTA38-G9 | 12 | 159*159 | 38 | 135 | 208 | 4450*1800*2350 | 8200", "drop", null, "G: tên dòng / ô lệch đọc thành mã động cơ (mã thật ở cột khác cùng dòng)"],
+    // J (soát lần 2, điều phối 14/12/2026): giá trị đúng cột nhưng nhãn mức sai. sunkings n216 / n248: tiêu đề "STANDBY POWER | | PRIME POWER",
+    // cặp cột PRIME (kVA | kW) đọc thành rated (cặp STANDBY của dòng là số trộn, không đọc); n296: tiêu đề "Standby Power | Prime Power",
+    // ô Standby "1238kva/990kw" đọc thành rated. tecgen n546 / n611 / n639: dòng "Standby Output" / "Genset Output Standby" đọc thành rated.
+    ["sunkings", 216, "SCLF1719", null, null, "| SCLF1719 | 715 | 1375 | 1563 | 1250 | KTA50-G9 | SK-1250-L | HGM6110", "setlevel", {"from": "rated", "to": "prime"}, "J: cặp cột PRIME POWER đọc thành mức rated"],
+    ["sunkings", 248, "SHX-825", null, null, "| SHX-825 | 330 | 660 | 750 | 600 | YC6TD1000-D30 | FLD634B | HGM6110", "setlevel", {"from": "rated", "to": "prime"}, "J: cặp cột PRIME POWER đọc thành mức rated"],
+    ["sunkings", 296, "SPF1238", null, null, "| SPF1238 | 1238kva/990kw | 1125kva/900w | Perkins | 4008-30TAG3 | Farrand | FLD634F", "setlevel", {"from": "rated", "to": "standby"}, "J: cột Standby Power đọc thành mức rated"],
+    ["tecgen-fujian", 546, null, "12M26D792E200", null, "| Standby Output | 715kW / 894kVA | Engine Model | Weichai 12M26D792E200", "setlevel", {"from": "rated", "to": "standby"}, "J: dòng \"Standby Output\" đọc thành mức rated"],
+    ["tecgen-fujian", 611, null, "1104A-44TG1", null, "| Genset Output Standby | 57kW / 72kVA | Engine Model | Perkins 1104A-44TG1", "setlevel", {"from": "rated", "to": "standby"}, "J: dòng \"Genset Output Standby\" đọc thành mức rated"],
+    ["tecgen-fujian", 639, null, "404A-22G1", null, "| Genset Output Standby | 18kW / 22kVA | Engine Model | 404A-22G1", "setlevel", {"from": "rated", "to": "standby"}, "J: dòng \"Genset Output Standby\" đọc thành mức rated"],
   ].map(([supplierId, n, genset, model, kind, line, act, arg, why]) => ({ supplierId, n, ...(genset ? { genset } : { model, ...(kind ? { kind } : {}) }), line, act, ...(arg || {}),
     khoa: "điều phối 14/12/2026 (soát #1666 / #1667)", why: `[${supplierId} n${n} ${genset || model}] ${why}` }));
   // cong-suat-ghi-sai (Khoa duyệt 14/12/2026 "ok, làm như đề xuất"; test suppliers/cong-suat-ghi-sai.test.mjs, báo cáo
