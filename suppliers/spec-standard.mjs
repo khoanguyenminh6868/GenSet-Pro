@@ -496,6 +496,10 @@ export function powerCellFixOf(supplierId, n, sp) {
   const L = e && linesOfSource(supplierId, n);
   return L && e.proof.every((l) => L.filter((x) => x === l).length === 1) ? e.to : null;
 }
+// Ô / nhãn công suất động cơ ghi đúng chữ "kWm" ("kWm", "KWM", "kW m", "kW(m)"; man-dong-co-2 C1): flywheel / mechanical / bkW không
+// tính (nguồn ghi chữ khác, đơn vị in vẫn là chữ "kW" nguồn ghi).
+const KWM_WRITTEN = /kw\s*\(?\s*m\b\)?|kwm(?![a-z])/i;
+export const kwmWritten = (sp) => KWM_WRITTEN.test(NFKC(`${sp.label ?? ""} | ${sp.value ?? ""}`));
 // The extra engine power items of one reading, each { r, n } (n: the reading that gives the figure, for the audit).
 function extraPower(f, n, sp, r, dot) {
   const need = (m, nn) => { if (f.cond?.includes("rating") && !nn?.cond?.rating && !nn?.cond?.ratings && !m.includes("rating")) m.push("rating"); return m; };
@@ -603,11 +607,16 @@ function addSpecs(bag, part, u0, rows, audit, ctx, geo = undefined) {
     if (sp.joinedCells && !sp.fixed) r.rawJoined = true;
     if (f.cond?.includes("rating") && !n?.cond?.rating && !n?.cond?.ratings && !r.missing.includes("rating")) r.missing.push("rating");
     if (!n) for (const c of f.cond || []) if (!r.missing.includes(c)) r.missing.push(c);
+    // Đơn vị như nguồn ghi (man-dong-co-2 C1, Khoa 14/12/2026 "nguồn sao ghi vậy"): mục kW của ô / nhãn ghi CHỮ "kWm" lưu
+    // unit "kWm"; còn lại giữ "kW". Hai đơn vị là hai mục (khoá Bag có đơn vị): cùng số khác đơn vị không gộp số NCC.
+    const kwm = part === "engine" && f.id === "power_kwm" && kwmWritten(sp);
+    if (kwm && r.unit === "kW") { r.unit = "kWm"; r.rules = [...(r.rules || []), "nguon-ghi-kwm"]; }
     if (!dot) {
       bag.add(f.id, r, srcOf(u), GEO_FIELDS.has(f.id) ? geo : undefined);
       audit?.({ part, ...ctx, u, sp, n, fid: f.id, value: r.value, rules: r.rules, joined: r.joined });
     }
     if (part === "engine" && f.id === "power_kwm") for (const x of extraPower(f, n, sp, r, dot)) {
+      if (kwm && x.r.unit === "kW") x.r = { ...x.r, unit: "kWm", rules: [...(x.r.rules || []), "nguon-ghi-kwm"] };
       bag.add(f.id, x.r, srcOf(u));
       audit?.({ part, ...ctx, u, sp, n: x.n, fid: f.id, value: x.r.value, rules: x.r.rules, extra: true });
     }

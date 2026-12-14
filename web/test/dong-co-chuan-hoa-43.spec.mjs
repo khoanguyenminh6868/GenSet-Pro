@@ -57,7 +57,7 @@ for (const [vp, tag] of [[null, "may-tinh"], [{ width: 375, height: 812 }, "dien
       await openEng(page, "4BT39G2");
       const p = dd(page, "Công suất động cơ");
       await expect(page.locator("#catBody dt", { hasText: "Công suất động cơ" }).first()).toContainText("bản chuẩn");
-      await expect(p).toContainText("106 kWm");
+      await expect(p).toContainText("106 kW");
       await expect(p).toContainText("618-680 (nguồn ghi như vậy, chưa đọc được số)");
       await shot(page, `mot-o-nguyen-van-${tag}`);
     });

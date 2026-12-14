@@ -19,7 +19,7 @@ test("powerOf: mục không đọc được có chữ nguồn → chỉ mục đ
   const ok = it({ rating: "standby", rpm: 1500, kwm: 106 }, ["fdk-energy"], { unit: "kW" });
   const bad = it({ rating: "prime", rpm: null, kwm: 961500 }, ["fdk-energy"], { unit: "kW", raw: "961500" });
   const c = S.groupOf("power", { power_kwm: [ok, bad] });
-  assert.deepEqual(c.values.map((v) => [v.label, v.suppliers]), [["106 kWm", 1], ["961500 (nguồn ghi như vậy, chưa đọc được số)", 1]]);
+  assert.deepEqual(c.values.map((v) => [v.label, v.suppliers]), [["106 kW", 1], ["961500 (nguồn ghi như vậy, chưa đọc được số)", 1]]);
   assert.equal(c.values[1].col, "raw");
   const { raw, ...noRaw } = bad;
   assert.equal(S.groupOf("power", { power_kwm: [ok, noRaw] }), null, "không có chữ nguồn: không có gì để hiện nguyên văn");

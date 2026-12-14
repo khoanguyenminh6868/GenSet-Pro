@@ -302,7 +302,7 @@ test("powerOf: mỗi số một giá trị kèm điều kiện; HP giữ số ng
     it({ rating: null, rpm: null, kwm: [4.9, 5.4] }, ["e"], { cond: { ratings: ["prime", "standby"] } }), it({ rating: null, rpm: null, kwm: [185.8, 204.2] }, ["f"], { missing: ["ambiguous"] }),
   ], power_hp: [it({ rating: null, rpm: 1500, hp: 552 }, ["h"]), it({ rating: null, rpm: null, hp: 396 }, ["i"])] };
   const c = S.powerOf(f);
-  assert.deepEqual(c.values.map((v) => v.label), ["4,9 kWm", "5,4 kWm", "185,8 / 204,2 kWm (nguồn ghi hai số, chưa rõ loại)", "396 kWm", "434 kWm", "396 HP", "552 HP", "507 (nguồn không ghi đơn vị)"],
+  assert.deepEqual(c.values.map((v) => v.label), ["4,9 kW", "5,4 kW", "185,8 / 204,2 kW (nguồn ghi hai số, chưa rõ loại)", "396 kW", "434 kW", "396 HP", "552 HP", "507 (nguồn không ghi đơn vị)"],
     "396 kWm và 396 HP là hai giá trị (HP không quy đổi), cả hai hiện");
   const v396 = c.values.find((v) => v.n === 396 && v.col === "kwm");
   assert.equal(v396.suppliers, 2);
@@ -324,7 +324,7 @@ test("powerOf: ô cặp kW / tốc độ — mục `options` cả ô bỏ trùng
   ], power_hp: [it({ rating: null, rpm: 1500, hp: 20 }, ["b"], { cond: { rpm: 1500 } })] };
   assert.deepEqual(S.powerSkipped(f), [], "options đã có đủ hai cặp → là bản trùng, không phải mục bỏ");
   const c = S.powerOf(f);
-  assert.deepEqual(c.values.map((v) => v.label), ["11 kWm", "13 kWm", "15 kWm", "20 HP"]);
+  assert.deepEqual(c.values.map((v) => v.label), ["11 kW", "13 kW", "15 kW", "20 HP"]);
   assert.equal(c.values.filter((v) => v.col === "hp").length, 1, "HP hiện một lần");
   assert.deepEqual(c.values.find((v) => v.n === 13).conds.map((x) => x.label), ["1800 rpm"]);
   // Một cặp không có mục riêng (cả ô không tách được) thì mục options KHÔNG là bản trùng → model giữ đường cũ.
@@ -365,11 +365,11 @@ test("powerOf: ô khoảng { min, max } (ban-chuan-khoang) hiện đúng như ng
     it({ rating: null, rpm: null, kwm: [618, 680] }, ["e"], { missing: ["ambiguous"] })] };
   assert.deepEqual(S.powerSkipped(f), []);
   const c = S.powerOf(f);
-  assert.deepEqual(c.values.map((v) => v.label).sort(), ["396 kWm", "618 / 680 kWm (nguồn ghi hai số, chưa rõ loại)", "618-680 kWm", "75-118 kWm"].sort(), "nhãn");
-  assert.ok(c.values.some((v) => v.label === "618-680 kWm" && v.range === true && v.suppliers === 2), "618-680 một giá trị, hai NCC");
-  assert.ok(c.values.some((v) => v.label === "618 / 680 kWm (nguồn ghi hai số, chưa rõ loại)" && !v.range), "ô hai số không lẫn với ô khoảng");
-  assert.deepEqual(c.values.find((v) => v.label === "75-118 kWm").conds.map((x) => x.label), ["liên tục (prime), 3000 rpm"]);
-  assert.equal(S.powerText(c).includes("618-680 kWm"), true);
+  assert.deepEqual(c.values.map((v) => v.label).sort(), ["396 kW", "618 / 680 kW (nguồn ghi hai số, chưa rõ loại)", "618-680 kW", "75-118 kW"].sort(), "nhãn");
+  assert.ok(c.values.some((v) => v.label === "618-680 kW" && v.range === true && v.suppliers === 2), "618-680 một giá trị, hai NCC");
+  assert.ok(c.values.some((v) => v.label === "618 / 680 kW (nguồn ghi hai số, chưa rõ loại)" && !v.range), "ô hai số không lẫn với ô khoảng");
+  assert.deepEqual(c.values.find((v) => v.label === "75-118 kW").conds.map((x) => x.label), ["liên tục (prime), 3000 rpm"]);
+  assert.equal(S.powerText(c).includes("618-680 kW"), true);
   for (const bad of [{ min: 680, max: 618 }, { min: 618, max: 618 }, { min: 0, max: 5 }, { min: "a", max: 9 }]) assert.equal(S.powerOf({ power_kwm: [it({ rating: null, rpm: null, kwm: bad }, ["x"])] }), null, JSON.stringify(bad));
   // Bộ đọc cũ đọc hai đầu: model hiện cả hai đầu → khớp, không mất.
   const old = { values: [{ value: "396", label: "" }, { value: "618-680", label: "" }] };
