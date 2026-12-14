@@ -4395,9 +4395,11 @@ function specStdOf(part) {
     const stamp = async (fn) => { try { return await fn(); } catch (e) { specStdErr[part] = e && e.timeout ? "timeout" : "stamp"; throw e; } };
     const meta = window.genbidSpecStdMeta ? await stamp(() => window.genbidSpecStdMeta(false)) : null;
     const readers = window.genbidReaderHashes ? await stamp(() => window.genbidReaderHashes(S.WEB_READERS)) : null;
+    // `more` của nhóm (công suất: thêm lượt `power_hp` cho model chỉ có HP, dong-co-chuan-hoa-43): mỗi mục một lượt tải nữa, gộp theo model.
+    const loads = groups.flatMap((g) => [{ fields: g.fields, has: g.has, ids: g.ids }, ...(g.more || []).map((x) => ({ ...x, ids: g.ids }))]);
     // Động cơ: thêm một lượt nhỏ lấy NCC hãng của từng doc (`makers`, man-dong-co-chinh-hang); lỗi như lỗi một nhóm.
     const mkLoad = part === "engine" && window.genbidSpecStdMakers ? window.genbidSpecStdMakers(part) : null;
-    const [lists, mkRows] = await Promise.all([Promise.all(groups.map((g) => window.genbidSpecStd(part, g.fields, g.has, !!g.ids))), mkLoad]);
+    const [lists, mkRows] = await Promise.all([Promise.all(loads.map((g) => window.genbidSpecStd(part, g.fields, g.has, !!g.ids))), mkLoad]);
     if (mkRows) specStdMk[part] = new Map(mkRows.map((r) => [r.key, { ids: new Set(r.makers || []), keys: new Set(r.makerKeys || []) }]));
     fetched = true;
     const head = meta ? await stamp(() => window.genbidSpecStdMeta(true)) : null;
