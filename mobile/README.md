@@ -13,6 +13,12 @@ Workflow `mobile` (chạy trên PR đụng `mobile/`, hoặc bấm Run workflow)
 - Android: cài thẳng tệp .apk. Ký bằng khoá debug có sẵn của mẫu React Native (khoá công khai): chỉ để tự cài, không lên Play Store.
 - iOS: Apple bắt ký trước khi cài. Ký bằng Apple ID thường (Sideloadly / AltStore, phải làm lại mỗi 7 ngày) hoặc tài khoản Apple Developer trả phí (TestFlight).
 
+## iPhone không cần ký: bản Safari
+`web/vnegp.user.js` (sinh từ `page/safari.js` + `page/bridge.js`) chạy trong Safari qua tiện ích miễn phí Userscripts (App Store), không cài app nên không phải ký:
+1. Cài Userscripts. Cài đặt → Ứng dụng → Safari → Phần mở rộng → Userscripts: bật, cho phép với muasamcong.mof.gov.vn.
+2. Mở https://genset-pro-web.vercel.app/vnegp.user.js bằng Safari → nút tiện ích cạnh thanh địa chỉ → Userscripts → bấm dòng mời cài.
+3. Mở gói thầu trên muasamcong: bấm nút tải của trang, hoặc nút vàng "Tệp của gói". Tệp nằm ở mục Tải về của Safari.
+
 ## Sửa mã
 Node ≥ 20.19.4. `npm ci`, `npm run gen` (sau khi sửa `page/bridge.js` hoặc `bot/genbid-hsmt/files-extract.js`), `npm test`.
 Mã chạy trong trang phải là chuỗi ở `src/generated.js`, đừng dùng `hàm.toString()` (Hermes bản phát hành trả `[bytecode]`).

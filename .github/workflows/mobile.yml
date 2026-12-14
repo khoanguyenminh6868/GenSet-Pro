@@ -7,6 +7,7 @@ on:
     paths:
       - "mobile/**"
       - "bot/genbid-hsmt/files-extract.js"
+      - "web/vnegp.user.js"
       - ".github/workflows/mobile.yml"
   workflow_dispatch:
 

@@ -1,11 +1,11 @@
-import { BRIDGE_SRC, FILES_EXTRACT } from "./generated.js";
+import { BRIDGE_SRC, LIST_SRC } from "./generated.js";
 
 export const BRIDGE = BRIDGE_SRC + ";true;";
 
-// Đọc danh sách tệp của gói đang mở: FILES_EXTRACT là nguyên văn bot/genbid-hsmt/files-extract.js (npm run gen).
+// Đọc danh sách tệp của gói đang mở: LIST_SRC = page/stable.js + bot/genbid-hsmt/files-extract.js (npm run gen).
 export const LIST = `(async () => {
   const post = (m) => window.ReactNativeWebView.postMessage(JSON.stringify(m));
-  try { const r = ${FILES_EXTRACT.slice(FILES_EXTRACT.indexOf("await (async"))}; post({ type: "list", ...r }); }
+  try { const r = await ${LIST_SRC}; post({ type: "list", ...r }); }
   catch (e) { post({ type: "list", files: [], error: String((e && e.message) || e) }); }
 })();true;`;
 

@@ -51,6 +51,7 @@
   function takeLink(a) {
     const href = a.href || "";
     if (href === EMPTY) return true;
+    if (window.__vnegpSafari) return false; // page/safari.js: Safari tự tải blob:
     if (!a.hasAttribute("download") || !blobs.has(href)) return false;
     const b = blobs.get(href), name = a.getAttribute("download") || "tai-lieu";
     if (b.size > 40 * 1024 * 1024) { post({ type: "error", name, message: "Tệp trang tạo ra quá lớn (trên 40 MB)" }); return true; }

@@ -4,7 +4,7 @@ import fs from "node:fs";
 import vm from "node:vm";
 import { BRIDGE, LIST, getScript } from "../src/injected.js";
 import { SHARE, nameFromHeader, safeName, tenderOfLink } from "../src/names.js";
-import { render } from "../scripts/gen.mjs";
+import { render, renderSafari } from "../scripts/gen.mjs";
 
 const ID = "bc202301-9fb0-401d-b0bf-9b7fc98b6234";
 const LINK = "https://muasamcong.mof.gov.vn/api/unau/edocproxy/file/share/2604b0147d0c605f3e9d316610e1fffb84d72b12b6dfe2fe6c695fd7091ed57d";
@@ -71,6 +71,8 @@ test("tên tệp và link", () => {
 });
 test("src/generated.js còn mới (cũ thì chạy npm run gen); script chèn đúng cú pháp", () => {
   assert.equal(fs.readFileSync(new URL("../src/generated.js", import.meta.url), "utf8").replace(/\r\n/g, "\n"), render());
+  const safari = fs.readFileSync(new URL("../../web/vnegp.user.js", import.meta.url), "utf8").replace(/\r\n/g, "\n");
+  assert.equal(safari, renderSafari()); new vm.Script(safari);
   new vm.Script(LIST); new vm.Script(getScript({ id: ID, name: `a"b'\n.pdf` }));
   assert.ok(fs.existsSync(new URL("../assets/icon.png", import.meta.url)));
 });
@@ -79,4 +81,10 @@ test("link mở app: chỉ nhận trang muasamcong", () => {
   assert.equal(tenderOfLink("genbidvnegp://goi?url=" + encodeURIComponent(u)), u);
   for (const x of ["https://evil.com/", "https://muasamcong.mof.gov.vn.evil.com/", "javascript:alert(1)"]) assert.equal(tenderOfLink("genbidvnegp://goi?url=" + encodeURIComponent(x)), null);
   assert.equal(tenderOfLink(null), null);
+});
+test("danh sách tệp: đọc lại tới khi đủ, không lấy bản thiếu lúc trang đang nạp", async () => {
+  const stable = vm.runInThisContext("(" + fs.readFileSync(new URL("../page/stable.js", import.meta.url), "utf8") + ")");
+  const run = async (counts) => { let i = 0; const r = await stable(async () => ({ files: Array(counts[Math.min(i++, counts.length - 1)]).fill({}) }), async () => {}); return [r.files.length, i]; };
+  assert.deepEqual(await run([3, 4]), [4, 4]); assert.deepEqual(await run([4]), [4, 3]);
+  assert.deepEqual(await run([4, 2, 4]), [4, 4]); assert.deepEqual(await run([0]), [0, 1]);
 });
