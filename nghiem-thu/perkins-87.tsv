@@ -1,0 +1,207 @@
+ma	truong	to_perkins_com	nguon_n	gia_tri_khac	so_ncc	ncc_khac (toi da 6)	so_ncc_khop
+1506A-E88TAG1	công suất prime	180 net @1500	1003	218 kW (Engine power/kw Prime)	1	weiman-fujian	
+1506A-E88TAG1	công suất standby	198 net @1500	1003	239 kW (Engine power/kw Standby)	1	weiman-fujian	
+1506A-E88TAG2	dung tích	8.8 (537)	1003	8.7	1	huipu-power	15
+1506A-E88TAG2	nòng × hành trình	112 x 149 (4.4 x 5.9)	1003	116.6*135.9	1	huipu-power	14
+1506A-E88TAG3	tỉ số nén	16.1:1	1003	16:1	1	voltgent	9
+1506A-E88TAG3	dung tích	8.8 (537)	1003	8.7	1	huipu-power	18
+1506A-E88TAG3	nòng × hành trình	112 x 149 (4.4 x 5.9)	1003	116.6*135.9	1	huipu-power	15
+1506A-E88TAG4	dung tích	8.8 (537)	1003	7.01	1	huipu-power	10
+1506A-E88TAG4	nòng × hành trình	112 x 149 (4.4 x 5.9)	1003	105*135	1	huipu-power	9
+1506A-E88TAG5	tỉ số nén	16.1:1	1003	16:1	1	voltgent	9
+1506A-E88TAG5	dung tích	8.8 (537)	1003	7.01	1	huipu-power	26
+1506A-E88TAG5	nòng × hành trình	112 x 149 (4.4 x 5.9)	1003	105*135	1	huipu-power	22
+1706A-E93TAG1	tỉ số nén	16.5:1	1004	15.8:1	1	depco-power	5
+1706A-E93TAG1	công suất prime	267 net @1500	1004	325.8 kW (Prime Engine Power)	1	genlitec	
+1104C-44TAG2	dung tích	4.41 (269)	1005	12.6	1	liangzi-yangzhou	39
+1104C-44TAG2	nòng × hành trình	105 x 127 (4.1 x 5.0)	1005	100×127	1	honto-power	29
+1104C-44TAG2	nòng × hành trình	105 x 127 (4.1 x 5.0)	1005	100*127	1	jianghao-genset	29
+1104D-44TG2	tỉ số nén	18.2:1	1006	19.3 ：1	1	mpmc-powertech	0
+1104D-44TG2	tỉ số nén	18.2:1	1006	19.3:1	1	pauway-tianjin	0
+1106A-70TG1	tỉ số nén	18.2:1	1007	17:1	1	gb-power	15
+1106A-70TG1	dung tích	7.01 (428)	1007	6.6	2	bdadl-shanghai pengpai-yangzhou	31
+1106A-70TG1	dung tích	7.01 (428)	1007	5.65	1	jinjia-power	31
+1106A-70TG1	dung tích	7.01 (428)	1007	12.6	1	liangzi-yangzhou	31
+1106A-70TG1	nòng × hành trình	105 x 135 (4.13 x 5.31)	1007	100×127(MM)	1	gb-power	27
+1106A-70TG1	nòng × hành trình	105 x 135 (4.13 x 5.31)	1007	100×120	1	honto-power	27
+1106A-70TG1	nòng × hành trình	105 x 135 (4.13 x 5.31)	1007	100*120	1	jianghao-genset	27
+1106A-70TG1	nòng × hành trình	105 x 135 (4.13 x 5.31)	1007	103 × 135 mm	1	voltgent	27
+1106A-70TAG2	tỉ số nén	18.2:1	1007	16.0:1	4	depco-power fg-wilson genlitec shanhua	9
+1106A-70TAG2	tỉ số nén	18.2:1	1007	16:1	3	genlitec voltgent weiman-fujian	9
+1106A-70TAG2	tỉ số nén	18.2:1	1007	16.0 : 1	1	hosem-power	9
+1106A-70TAG2	tỉ số nén	18.2:1	1007	16 : 1	1	powerpack	9
+1106A-70TAG2	tỉ số nén	18.2:1	1007	17 : 1	1	westinpower	9
+1106A-70TAG2	dung tích	7.01 (428)	1007	6.6	1	aoke-yangzhou	35
+1106A-70TAG2	dung tích	7.01 (428)	1007	6.6L	1	zhengchi-power	35
+1106A-70TAG2	nòng × hành trình	105 x 135 (4.13 x 5.31)	1007	100×127	1	aoke-yangzhou	27
+1106A-70TAG2	nòng × hành trình	105 x 135 (4.13 x 5.31)	1007	103 × 135 mm	1	voltgent	27
+1106A-70TAG2	nòng × hành trình	105 x 135 (4.13 x 5.31)	1007	100*127	1	zhengchi-power	27
+1106A-70TAG3	tỉ số nén	16:1	1007	16.5:1	2	depco-power sanq-power	13
+1106A-70TAG3	tỉ số nén	16:1	1007	16.8：1	1	pauway-tianjin	13
+1106A-70TAG3	dung tích	7.01 (428)	1007	6.6	1	aoke-yangzhou	34
+1106A-70TAG3	dung tích	7.01 (428)	1007	6.6L	1	zhengchi-power	34
+1106A-70TAG3	nòng × hành trình	105 x 135 (4.13 x 5.31)	1007	100×127	1	aoke-yangzhou	27
+1106A-70TAG3	nòng × hành trình	105 x 135 (4.13 x 5.31)	1007	103 × 135 mm	1	voltgent	27
+1106A-70TAG3	nòng × hành trình	105 x 135 (4.13 x 5.31)	1007	100*127	1	zhengchi-power	27
+1106A-70TAG4	dung tích	7.01 (428)	1007	9.7	1	aoke-yangzhou	35
+1106A-70TAG4	dung tích	7.01 (428)	1007	9.7L	1	zhengchi-power	35
+1106A-70TAG4	nòng × hành trình	105 x 135 (4.13 x 5.31)	1007	116×136	1	aoke-yangzhou	27
+1106A-70TAG4	nòng × hành trình	105 x 135 (4.13 x 5.31)	1007	103 × 135 mm	1	voltgent	27
+1106A-70TAG4	nòng × hành trình	105 x 135 (4.13 x 5.31)	1007	116*136	1	zhengchi-power	27
+2506C-E15TAG1	dung tích	15.2 litres	1014	15	11	agestar aoke-yangzhou depco-power frs-shenyang fukangsi-yangzhou hanyang-weifang	10	chỉ khác làm tròn
+2506C-E15TAG1	dung tích	15.2 litres	1014	15 L	3	agg-power mpmc-powertech voltgent	10	chỉ khác làm tròn
+2506C-E15TAG1	dung tích	15.2 litres	1014	15L	6	fdk-energy kaihua-genset pauway-tianjin sanq-power westinpower zhengchi-power	10	chỉ khác làm tròn
+2506C-E15TAG1	dung tích	15.2 litres	1014	15.0	1	mingbang-mbkl	10	chỉ khác làm tròn
+2506C-E15TAG1	dung tích	15.2 litres	1014	15.0 L	1	powerzoo	10	chỉ khác làm tròn
+2506C-E15TAG1	dung tích	15.2 litres	1014	15000	1	tecnogen	10	chỉ khác làm tròn
+2806C-E18TAG1A	tỉ số nén	14.5:1	1020	16:1	1	voltgent	13
+4012-46TAG2A	tỉ số nén	12.8:1	1022	13 : 1	2	agg-power westinpower	1
+4012-46TAG2A	tỉ số nén	12.8:1	1022	13.1:1	1	depco-power	1
+4012-46TAG2A	tỉ số nén	12.8:1	1022	13:1	8	fdk-energy kaihua-genset keypower lees-power pauway-tianjin powerzoo	1
+4012-46TAG2A	tỉ số nén	12.8:1	1022	13.0:1	1	fg-wilson	1
+4012-46TAG2A	tỉ số nén	12.8:1	1022	13.6:1	5	gb-power genlitec powerco-systems sanq-power weiman-fujian	1
+4012-46TAG2A	tỉ số nén	12.8:1	1022	13:1 nominal	1	powerzoo	1
+4012-46TAG2A	tỉ số nén	12.8:1	1022	13.0: 1	1	westinpower	1
+4012-46TAG2A	nòng × hành trình	160 x 190 (6.3 x 7.5)	1022	160×169	1	aoke-yangzhou	29
+4012-46TAG2A	nòng × hành trình	160 x 190 (6.3 x 7.5)	1022	160*169	1	zhengchi-power	29
+4012-46TAG3A	tỉ số nén	12.8:1	1022	13 : 1	2	agg-power mpmc-powertech	2
+4012-46TAG3A	tỉ số nén	12.8:1	1022	13.1:1	1	depco-power	2
+4012-46TAG3A	tỉ số nén	12.8:1	1022	13:1	8	fdk-energy kaihua-genset keypower lees-power pauway-tianjin powerzoo	2
+4012-46TAG3A	tỉ số nén	12.8:1	1022	13.0:1	1	fg-wilson	2
+4012-46TAG3A	tỉ số nén	12.8:1	1022	13.6:1	4	gb-power genlitec powerco-systems weiman-fujian	2
+4012-46TAG3A	nòng × hành trình	160 x 190 (6.3 x 7.5)	1022	160×169	1	aoke-yangzhou	28
+4012-46TAG3A	nòng × hành trình	160 x 190 (6.3 x 7.5)	1022	160*169	1	zhengchi-power	28
+4012-46TAG3A	công suất prime	1440 net @1500 ; 1440 net @1800	1022	1500 kW (Engine Power - Prime)	1	genlitec	
+403A-11G1	dung tích	1.131 litres	1023	1.1	2	aoke-yangzhou rise-power	13	chỉ khác làm tròn
+403A-11G1	dung tích	1.131 litres	1023	2.2	1	huipu-power	13
+403A-11G1	dung tích	1.131 litres	1023	1.1 Litre	1	powerco-systems	13	chỉ khác làm tròn
+403A-11G1	dung tích	1.131 litres	1023	1.1L	1	zhengchi-power	13	chỉ khác làm tròn
+403A-11G1	nòng × hành trình	77 x 81 mm	1023	77×87	1	honto-power	14
+403A-11G1	nòng × hành trình	77 x 81 mm	1023	84*100	1	huipu-power	14
+403A-11G1	nòng × hành trình	77 x 81 mm	1023	77*87	1	jianghao-genset	14
+403A-11G1	công suất prime	8.4 net @1500	1023	8 kW (Engine power/kw Prime)	1	weiman-fujian	
+403A-15G1	dung tích	1.496 litres	1024	1.131	1	hanyang-weifang	20
+403A-15G1	dung tích	1.496 litres	1024	2.2	1	huipu-power	20
+403A-15G1	nòng × hành trình	84 x 90 mm	1024	77*81	1	hanyang-weifang	16
+403A-15G1	nòng × hành trình	84 x 90 mm	1024	84*100	1	huipu-power	16
+404A-22G1	tỉ số nén	23.3:1	1028	23:1	1	voltgent	10
+4016-61TRG1	tỉ số nén	13:1	1046	13.6:1	3	powerco-systems sanq-power weiman-fujian	3
+4016-61TRG2	tỉ số nén	13:1	1046	13.6:1	2	powerco-systems weiman-fujian	5
+4016-61TRG3	tỉ số nén	13:1	1046	13.6:1	3	gb-power powerco-systems weiman-fujian	12
+4016-61TRG3	tỉ số nén	13:1	1046	13.1	1	kaihua-genset	12
+4016-61TRG3	nòng × hành trình	160 x 190 (6.3 x 7.5)	1046	160×169	1	aoke-yangzhou	27
+4016-61TRG3	nòng × hành trình	160 x 190 (6.3 x 7.5)	1046	160*169	1	zhengchi-power	27
+4016-61TRG3	công suất prime	1875 net @1500	1046	1975 kW (Engine Power - Prime)	1	genlitec	
+2506D-E15TAG2	tỉ số nén	16:1	1069	17.0:1	1	fg-wilson	0
+2506D-E15TAG2	tỉ số nén	16:1	1069	17 ：1	1	mpmc-powertech	0
+2506D-E15TAG2	tỉ số nén	16:1	1069	17:1	1	pauway-tianjin	0
+1103A-33G	nòng × hành trình	105 x 127 (4.1 x 5.0)	1070	105*128	1	kangwo-guangdong	30
+1104A-44TG1	công suất prime	58.4 net @1500 ; 68.6 net @1800	1071	70.7 kW (Prime Engine Power)	1	genlitec	
+2206C-E13TAG2	dung tích	12.5 (762.8)	1083	14	1	aoke-yangzhou	27
+2206C-E13TAG2	dung tích	12.5 (762.8)	1083	51.4	1	liangzi-yangzhou	27
+2206C-E13TAG2	dung tích	12.5 (762.8)	1083	13	1	rise-power	27	chỉ khác làm tròn
+2206C-E13TAG2	dung tích	12.5 (762.8)	1083	14L	1	zhengchi-power	27
+2206C-E13TAG2	nòng × hành trình	130 x 157 (5.1 x 6.1)	1083	137×165	1	aoke-yangzhou	22
+2206C-E13TAG2	nòng × hành trình	130 x 157 (5.1 x 6.1)	1083	137*165	1	zhengchi-power	22
+2206C-E13TAG3	dung tích	12.5 (762.8)	1083	14	1	aoke-yangzhou	28
+2206C-E13TAG3	dung tích	12.5 (762.8)	1083	13	1	rise-power	28	chỉ khác làm tròn
+2206C-E13TAG3	dung tích	12.5 (762.8)	1083	14L	1	zhengchi-power	28
+2206C-E13TAG3	nòng × hành trình	130 x 157 (5.1 x 6.1)	1083	137×165	1	aoke-yangzhou	24
+2206C-E13TAG3	nòng × hành trình	130 x 157 (5.1 x 6.1)	1083	137*165	1	zhengchi-power	24
+2206D-E13TAG3	tỉ số nén	16.3:1	1084	15.8:1	1	pauway-tianjin	1
+2206D-E13TAG3	nòng × hành trình	130 x 157 (5.1 x 6.1)	1084	145*183	1	hanyang-weifang	6
+2506C-E15TAG2	dung tích	15.2 litres	1087	15	11	agestar bdadl-shanghai depco-power frs-shenyang fukangsi-yangzhou hanyang-weifang	13	chỉ khác làm tròn
+2506C-E15TAG2	dung tích	15.2 litres	1087	15 L	3	agg-power mpmc-powertech voltgent	13	chỉ khác làm tròn
+2506C-E15TAG2	dung tích	15.2 litres	1087	15L	6	fdk-energy gfe-power kaihua-genset pauway-tianjin sanq-power westinpower	13	chỉ khác làm tròn
+2506C-E15TAG2	dung tích	15.2 litres	1087	15.0	1	mingbang-mbkl	13	chỉ khác làm tròn
+2506C-E15TAG2	dung tích	15.2 litres	1087	15.0 L	1	powerzoo	13	chỉ khác làm tròn
+2506C-E15TAG2	dung tích	15.2 litres	1087	15000	1	tecnogen	13	chỉ khác làm tròn
+2806A-E18TAG2	tỉ số nén	14.5:1	1090	16:1	1	voltgent	13
+4006-23TAG2A	nòng × hành trình	160 x 190 mm	1093	160×169	1	aoke-yangzhou	26
+4006-23TAG2A	nòng × hành trình	160 x 190 mm	1093	160*169	1	zhengchi-power	26
+4006-23TAG3A	nòng × hành trình	160 x 190 mm	1095	160×168	1	aoke-yangzhou	29
+4006-23TAG3A	nòng × hành trình	160 x 190 mm	1095	160*168	1	zhengchi-power	29
+4008-30TAG1	tỉ số nén	12.8:1	1098	13 : 1	1	powerpack	0
+4008-30TAG2	tỉ số nén	12.8:1	1098	13 : 1	1	powerpack	0
+4008-30TAG3	tỉ số nén	12.8:1	1098	13 : 1	2	agg-power powerpack	0
+4008-30TAG3	tỉ số nén	12.8:1	1098	13.1:1	3	depco-power voltgent weiman-fujian	0
+4008-30TAG3	tỉ số nén	12.8:1	1098	13:1	5	fdk-energy kaihua-genset pauway-tianjin powerco-systems sanq-power	0
+4008-30TAG3	tỉ số nén	12.8:1	1098	13.0:1	1	fg-wilson	0
+4008-30TAG3	tỉ số nén	12.8:1	1098	13 ：1	1	mpmc-powertech	0
+4008-30TAG3	tỉ số nén	12.8:1	1098	13:1 nominal	1	powerzoo	0
+4008-30TAG3	dung tích	30.561 (1856)	1098	30.0	1	waeta-fujian	21
+4008-30TAG3	công suất prime	947 net @1500	1098	997 kW (Engine Power - Prime)	1	genlitec	
+4012-46TWG2A	tỉ số nén	12.8:1	1099	13.1:1	1	depco-power	1
+4012-46TWG2A	tỉ số nén	12.8:1	1099	13:1	8	fdk-energy genlitec kaihua-genset keypower pauway-tianjin powerzoo	1
+4012-46TWG2A	tỉ số nén	12.8:1	1099	13.0:1	1	fg-wilson	1
+4012-46TWG2A	tỉ số nén	12.8:1	1099	13.6:1	5	gb-power genlitec lees-power powerco-systems weiman-fujian	1
+4012-46TWG2A	tỉ số nén	12.8:1	1099	13:1 nominal	1	powerzoo	1
+4012-46TWG2A	tỉ số nén	12.8:1	1099	13.0: 1	1	westinpower	1
+4012-46TWG2A	tỉ số nén	12.8:1	1099	13 : 1	1	westinpower	1
+4012-46TWG2A	dung tích	45.8 (2797)	1099	45 L	1	voltgent	39
+4012-46TWG2A	nòng × hành trình	160 x 190 (6.3 x 7.5)	1099	160×169	1	aoke-yangzhou	28
+4012-46TWG2A	nòng × hành trình	160 x 190 (6.3 x 7.5)	1099	160*169	1	zhengchi-power	28
+4012-46TWG3A	tỉ số nén	12.8:1	1099	13 : 1	2	agg-power mpmc-powertech	0
+4012-46TWG3A	tỉ số nén	12.8:1	1099	13:1	1	fdk-energy	0
+4012-46TWG3A	tỉ số nén	12.8:1	1099	13.0:1	1	fg-wilson	0
+4012-46TWG3A	tỉ số nén	12.8:1	1099	13.6:1	4	lees-power powerco-systems sanq-power weiman-fujian	0
+4016TAG1A	tỉ số nén	13.6:1	1100	13.1:1	1	depco-power	12
+4016TAG1A	dung tích	61.1 (3722)	1100	45.842L	1	gb-power	33
+4016TAG1A	nòng × hành trình	160 x 190 (6.3 x 7.5)	1100	160×169	1	aoke-yangzhou	26
+4016TAG1A	nòng × hành trình	160 x 190 (6.3 x 7.5)	1100	160*169	1	zhengchi-power	26
+4016TAG1A	công suất prime	1537 net @1500	1100	1588 kW (Engine Power - Prime)	1	genlitec	
+4016TAG2A	nòng × hành trình	160 x 190 (6.3 x 7.5)	1100	160×169	1	aoke-yangzhou	28
+4016TAG2A	nòng × hành trình	160 x 190 (6.3 x 7.5)	1100	160*169	1	zhengchi-power	28
+403A-15G2	dung tích	1.496 litres	1102	1.131	1	hanyang-weifang	24
+403A-15G2	dung tích	1.496 litres	1102	2.2	1	huipu-power	24
+403A-15G2	nòng × hành trình	84 x 90 mm	1102	77*81	1	hanyang-weifang	23
+403A-15G2	nòng × hành trình	84 x 90 mm	1102	84*100	1	huipu-power	23
+403D-11G	tỉ số nén	23:1	1106	22.5:1	1	powerzoo	11
+403D-11G	dung tích	1.131 litres	1106	1.1	6	aoke-yangzhou jianghao-genset mingbang-mbkl rise-power waeta-fujian wintpower	15	chỉ khác làm tròn
+403D-11G	dung tích	1.131 litres	1106	1.496	1	hosem-power	15
+403D-11G	dung tích	1.131 litres	1106	1.1 L	1	voltgent	15	chỉ khác làm tròn
+403D-11G	dung tích	1.131 litres	1106	1.1L	1	zhengchi-power	15	chỉ khác làm tròn
+403D-11G	công suất standby	9.3 net @1500 ; 11.4 net @1800	1106	11 kW (Engine power/kw Standby)	1	weiman-fujian	
+403D-15G	dung tích	1.496 litres	1108	2.2	1	hanyang-weifang	22
+403D-15G	nòng × hành trình	84 x 90 mm	1108	74*100	1	hanyang-weifang	20
+404D-22G	nòng × hành trình	84 x 100 mm	1110	74*100	1	hanyang-weifang	23
+404D-22TG	nòng × hành trình	84 x 100 mm	1113	74*100	1	hanyang-weifang	12
+1206A-E70TTAG1	công suất net standby 1500	195.2	1008	| 1206A-E70TTAG1 | 202 | 224 | 180 | 225 | 200 | 250	1	perkins [5001] Power Selector	
+1206A-E70TTAG2	công suất net prime 1500	195.2	1009	| 1206A-E70TTAG2 | 202 | 224 | 180 | 225 | 200 | 250	1	perkins [5001] Power Selector	
+1206A-E70TTAG2	công suất net standby 1500	217.1	1009	| 1206A-E70TTAG2 | 202 | 224 | 180 | 225 | 200 | 250	1	perkins [5001] Power Selector	
+2806C-E18TAG1A	công suất net prime 1800	543	1020	| 2806C-E18TAG1A | 514 | 565 | 473 | 591 | 520 | 650	1	perkins [5001] Power Selector	
+2806C-E18TAG3	công suất net prime 1500	522	1020	| 2806C-E18TAG3 | 592 | 652 | 545 | 681 | 600 | 750 ## | 2806C-E18TAG3 | 592 | 652 | 545 | 681 | 600 | 750	1	perkins [5001] Power Selector	
+2806C-E18TAG3	công suất net standby 1500	565	1020	| 2806C-E18TAG3 | 592 | 652 | 545 | 681 | 600 | 750 ## | 2806C-E18TAG3 | 592 | 652 | 545 | 681 | 600 | 750	1	perkins [5001] Power Selector	
+403A-11G1	công suất net prime 1500	8.4	1023	| 403A-11G1 | 8 | 9 | 7 | 9 | 8 | 10	1	perkins [5001] Power Selector	
+403A-11G1	công suất net standby 1500	9.2	1023	| 403A-11G1 | 8 | 9 | 7 | 9 | 8 | 10	1	perkins [5001] Power Selector	
+404A-22G1	công suất net prime 1500	18.4	1028	| 404A-22G1 | 18 | 20 | 16 | 20 | 18 | 22	1	perkins [5001] Power Selector	
+4016-61TRG1	công suất net standby 1500	1684	1046	| 4016-61TRG1 | 1179 | 1558 | 1648 | 1120 | 1400 | 1480 | 1850 | 1600 | 2000	1	perkins [5001] Power Selector	
+403J-07G	công suất net prime 1500	5.4	1057	| 403J-07G | 5 | 6 | 5 | 6 | 5 | 6	1	perkins [5001] Power Selector	
+403J-11G	công suất net prime 1500	8.4	1057	| 403J-11G | 8 | 9 | 7 | 9 | 8 | 10	1	perkins [5001] Power Selector	
+403J-11G	công suất net standby 1500	9.3	1057	| 403J-11G | 8 | 9 | 7 | 9 | 8 | 10	1	perkins [5001] Power Selector	
+403F-15G	công suất net prime 1800	12.4	1057	| 403F-15G | 12 | 14 | 11 | 14 | 12 | 15	1	perkins [5001] Power Selector	
+904J-E36TAG3	công suất net prime 1800	46	1063	| 904J-E36TAG3 | 53 | 58 | 48 | 60 | 53 | 66	1	perkins [5001] Power Selector	
+904J-E36TAG3	công suất net standby 1800	51	1063	| 904J-E36TAG3 | 53 | 58 | 48 | 60 | 53 | 66	1	perkins [5001] Power Selector	
+1206J-E70TTAG4	công suất net prime 1800	208	1079	| 1206J-E70TTAG4 | 200 | 222 | 180 | 225 | 200 | 250	1	perkins [5001] Power Selector	
+2206A-E13TAG5	công suất net prime 1500	305	1082	| 2206A-E13TAG5 | 349 | 381 | 320 | 400 | 350 | 438	1	perkins [5001] Power Selector	
+2206A-E13TAG6	công suất net prime 1500	305	1082	| 2206A-E13TAG6 | 381 | 435 | 350 | 438 | 400 | 500	1	perkins [5001] Power Selector	
+2206C-E13TAG2	công suất net standby 1800	381	1083	| 2206C-E13TAG2 | 305 | 349 | 280 | 350 | 320 | 400	1	perkins [5001] Power Selector	
+2206C-E13TAG3	công suất net standby 1800	381	1083	| 2206C-E13TAG3 | 349 | 392 | 320 | 400 | 360 | 450	1	perkins [5001] Power Selector	
+2206D-E13TAG3	công suất net standby 1500	392	1085	| 2206D-E13TAG3 | 381 | 435 | 350 | 438 | 400 | 500 ## | 2206D-E13TAG3 | 381 | 435 | 350 | 438 | 400 | 500	1	perkins [5001] Power Selector	
+2806A-E18TAG1A	công suất net prime 1800	543	1090	| 2806A-E18TAG1A | 522 | 574 | 480 | 600 | 528 | 660	1	perkins [5001] Power Selector	
+2806A-E18TAG2	công suất net prime 1800	543	1090	| 2806A-E18TAG2 | 565 | 609 | 520 | 650 | 560 | 700	1	perkins [5001] Power Selector	
+2806A-E18TAG3	công suất net prime 1500	522	1090	| 2806A-E18TAG3 | 592 | 652 | 545 | 681 | 600 | 750	1	perkins [5001] Power Selector	
+2806A-E18TAG3	công suất net standby 1500	565	1090	| 2806A-E18TAG3 | 592 | 652 | 545 | 681 | 600 | 750	1	perkins [5001] Power Selector	
+2806A-E18TTAG4	công suất net prime 1800	675	1090	| 2806A-E18TTAG4 | 595 | 657 | 565 | 706 | 624 | 780	1	perkins [5001] Power Selector	
+2806A-E18TTAG4	công suất net standby 1800	748	1090	| 2806A-E18TTAG4 | 595 | 657 | 565 | 706 | 624 | 780	1	perkins [5001] Power Selector	
+2806A-E18TTAG5	công suất net standby 1800	748	1090	| 2806A-E18TTAG5 | 648 | 714 | 616 | 770 | 680 | 850	1	perkins [5001] Power Selector	
+403A-15G2	công suất net standby 1800	18	1103	| 403A-15G2 | 14 | 15 | 12 | 15 | 13 | 16	1	perkins [5001] Power Selector	
+403D-11G	công suất net prime 1500	8.4	1106	| 403D-11G | 8 | 9 | 7 | 9 | 8 | 10 ## | 403D-11G | 10 | 11 | 9 | 11 | 10 | 12 ## | 403D-11G | 10 | 11 | 9 | 11 | 10 | 12	1	perkins [5001] Power Selector	
+403D-11G	công suất net standby 1500	9.3	1106	| 403D-11G | 8 | 9 | 7 | 9 | 8 | 10 ## | 403D-11G | 10 | 11 | 9 | 11 | 10 | 12 ## | 403D-11G | 10 | 11 | 9 | 11 | 10 | 12	1	perkins [5001] Power Selector	
+403D-11G	công suất net prime 1800	10.3	1107	| 403D-11G | 8 | 9 | 7 | 9 | 8 | 10 ## | 403D-11G | 10 | 11 | 9 | 11 | 10 | 12 ## | 403D-11G | 10 | 11 | 9 | 11 | 10 | 12	1	perkins [5001] Power Selector	
+403D-11G	công suất net standby 1800	11.4	1107	| 403D-11G | 8 | 9 | 7 | 9 | 8 | 10 ## | 403D-11G | 10 | 11 | 9 | 11 | 10 | 12 ## | 403D-11G | 10 | 11 | 9 | 11 | 10 | 12	1	perkins [5001] Power Selector	
+403D-15G	công suất net prime 1500	12.0	1108	| 403D-15G | 14 | 16 | 13 | 16 | 14 | 18 ## | 403D-15G | 14 | 16 | 13 | 16 | 14 | 18	1	perkins [5001] Power Selector	
+403D-15G	công suất net prime 1800	14.4	1109	| 403D-15G | 14 | 16 | 13 | 16 | 14 | 18 ## | 403D-15G | 14 | 16 | 13 | 16 | 14 | 18	1	perkins [5001] Power Selector	
+404D-22G	công suất net prime 1500	18.4	1110	| 404D-22G | 18 | 20 | 16 | 20 | 18 | 22 ## | 404D-22G | 22 | 24 | 19 | 24 | 21 | 27 ## | 404D-22G | 22 | 24 | 19 | 24 | 21 | 27	1	perkins [5001] Power Selector	
+404D-22TG	công suất net prime 1500	24.9	1113	| 404D-22TG | 30 | 33 | 26 | 33 | 29 | 36 ## | 404D-22TG | 30 | 33 | 26 | 33 | 29 | 36	1	perkins [5001] Power Selector	
+404D-22TG	công suất net standby 1500	27.4	1113	| 404D-22TG | 30 | 33 | 26 | 33 | 29 | 36 ## | 404D-22TG | 30 | 33 | 26 | 33 | 29 | 36	1	perkins [5001] Power Selector

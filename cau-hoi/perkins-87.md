@@ -1,0 +1,1 @@
+- [ ] C1 | không chặn | Tờ 5006A, 5006AC, 5008A, 5008AC của perkins.com có dấu chìm "Provisional" (số tạm của hãng). Có dùng số các tờ này không? | Vẫn dùng: là tờ hãng đang đăng, chưa có bản khác
