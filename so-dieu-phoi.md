@@ -13,12 +13,13 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 ## TRẠNG THÁI HIỆN TẠI (15/12/2026 00:15 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
 
+**Merged 15/12:** #1705 lees a5 (9f043921), #1704 màn Động cơ (4ba7e1f1; Supplier publish tự đăng lại bản chuẩn, phải kiểm).
+
 **Merged 14/12:** #1688 lees a4, #1685 chia chỗ, #1699 Keypower 85 tờ sót (nay 575 tờ), #1684 ComAp tách đời, #1690 ghép đầu phát, #1680 lees a3, #1665 lees 425 tờ, #1679 công suất (a9ad4fde), #1689 bộ nhớ, #1664 deman, #1662 westinpower, #1661 sửa nhỏ, #1663 PDF koten / kente / teksan, #1681 cách soát mới, #1669 / #1682 bộ nhớ. Phiên Khoa tự mở merge #1668, #1670–#1678, #1683.
 
 **PR đang mở**
 | PR | Việc | Phiên | Bước kế |
 |---|---|---|---|
-| #1705 lees a5 | 10 tờ công suất | …PECbd (xong) | 698b40d9, CI xanh, đang soát session_011tAj4RuDR886xC7sR5ysw5 |
 | #1697 | ghép đầu phát theo dòng | phiên "Sửa #1697 theo soát" (trang-thai/ghep-dau-phat-sua.md) | soát b27a97a0 KHÔNG ĐẠT, đang sửa 6 mục → soát lại phần sửa |
 | #1698 | điều tốc | session_011tAj4PzMgH9SX7EtMbDbzB | 1929f154 (đã thêm WP4.1D66E200); Khoa duyệt 15/12: C3 (dòng chào ghi rõ một loại thì dùng loại đó, chỉ NCC ghi một loại ở mọi trang) đang làm trong PR này → soát; C1 2806C = điện tử làm SAU khi #1696 merge (nhớ nhắn); C4 tìm tờ 4 động cơ: phiên trên máy local_0ad6f5c5 (trang-thai/to-hang-4-dong-co.md) |
 | #1696 | 87 tờ Perkins | local_09edfc80 | CI đỏ freq-maker-one, đã nhắn sửa → soát |
@@ -34,8 +35,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 **Khoa đã duyệt 14/12 tối, đang làm:**
 - 6 câu nhỏ + 5 dòng công suất + 5 trang depco → session_011tAj4N7C8ppiYSYjMYfS2p (PR A #1692, PR B chưa có), trang-thai/sua-nho-1412-b.md
 - Chia chỗ bước 2 #1703 (cefe212b) : Khoa duyệt 15/12 kèm điều kiện máy đạt tỉ số nén không nhường máy chưa đạt; …ScGDd đang sửa → soát
-- Màn Động cơ #1704: …Phacv chỉ làm nốt C2 rồi dừng (context 59 %), soát session_011tAj4NuZv1pagssxpqxRmR trên SHA mới
-- Động cơ 5 việc (43 máy đường cũ, đơn vị như nguồn, ô lọc theo hãng, trường tờ hãng, tab Tổ máy): session_011tAj4QPR1MJyuR3jgmgnn1 (trang-thai/man-dong-co-2.md)
+- Động cơ: #1709 (43 máy) + #1710 (đơn vị như nguồn) phải gộp main sau #1704 rồi soát; ô lọc / 189 dòng / tab Tổ máy: phiên "Động cơ: gộp main vào #1709 / #1710" (trang-thai/man-dong-co-3.md)
 - Gói IB2600626251 "Gần đạt nhất" + xếp máy mã gốc không đạt xuống sau: Khoa 14/12 TẠM BỎ QUA, không hỏi lại tới khi Khoa nhắc
 - agy lô 5 chạy từ 14/12 20:49 (một lô một lúc: script giết mọi agy khi quá giờ). XONG lô 5 → chạy LÔ 6 `genbid-work\agy\datasheet-lo6` (191 dòng: 13 động cơ Cummins / Weichai cần điều tốc, 103 Perkins, 75 FAWDE) bằng cùng lệnh Invoke-AgyRetry.ps1
 - Kiểm + nạp tờ agy còn lại: phiên trên máy local_d71be0bf-3b27-4e26-bc8c-23ddaf45733c, trang-thai/agy-nap-con-lai.md
