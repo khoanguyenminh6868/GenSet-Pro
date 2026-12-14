@@ -3330,7 +3330,9 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
   // Chọn dòng hai lần khi luật B bật (Khoa 20/11/2026, đo cloud: B đẩy cả dòng hạng 1 cũ khỏi 30 dòng): `choose(false)` là
   // xếp hạng cũ; `choose(true, 5 dòng đầu của nó)` giữ 5 dòng đó ở hạng 1–5 (vẫn tính vào trần mỗi động cơ / NCC / hãng),
   // luật B chỉ chia các chỗ từ hạng 6. Thân `choose` không thụt lề thêm để diff gọn.
-  const choose = (ruleB, pinned = []) => {
+  // `dupOn`: luật dòng lặp (chia-cho-cung-ncc); `dupHeld` = có dòng lặp đã phải chờ ở lượt này.
+  const choose = (ruleB, pinned = [], dupOn = true) => {
+  let dupHeld = false;
   const perEngine = new Map(), perSupplier = new Map(), seen = new Set(), out = [], engSups = new Map();
   const add = (m, k) => m.set(k, (m.get(k) || 0) + 1);
   // The ceiling per make: not when the HSMT names an engine make or model; a make "A / B" counts for A, a row of no make
@@ -3351,6 +3353,12 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       for (const r of list) { if (out.length >= n) break; if (open(r, exempt, free)) take(r, exempt); }
       return;
     }
+    if (dupOn) dupHeld = walk(n, list, exempt, free) || dupHeld;
+    else walk(n, list, exempt, free);
+  };
+  // Một lượt luật B; trả true khi có dòng lặp đã phải chờ (`dupOn`).
+  const walk = (n, list, exempt, free) => {
+    let held = false;
     while (out.length < n) {
       const avail = list.filter((r) => open(r, exempt, free)), least = new Map();
       // Một model chưa đủ B_MIN_SUPPLIERS NCC nhận ngay dòng của NCC MỚI (dòng thứ hai của cùng NCC vẫn chờ như trên).
@@ -3381,10 +3389,13 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
         else if (r.score > 0 && c > 0 && !other.has(r.e.key) && i - waitAhead() - (dupSeen.get(r.e.key) || 0) < room) other.add(r.e.key);
         if (!fresh(r)) w[c] = (w[c] || 0) + 1;
       });
-      const r = avail.find((x) => !realMake(x.e) || fresh(x) || ((perEngine.get(x.e.key) || 0) <= (least.get(makeOf(x)) ?? Infinity) && !(dup(x) && other.has(x.e.key))));
+      const waits = (x) => dupOn && dup(x) && other.has(x.e.key);
+      const r = avail.find((x) => !realMake(x.e) || fresh(x) || ((perEngine.get(x.e.key) || 0) <= (least.get(makeOf(x)) ?? Infinity) && !waits(x)));
       if (!r) break;
+      if (!held && dupOn) held = avail.some((x) => x !== r && avail.indexOf(x) < avail.indexOf(r) && realMake(x.e) && waits(x) && (perEngine.get(x.e.key) || 0) <= (least.get(makeOf(x)) ?? Infinity));
       take(r, exempt);
     }
+    return held;
   };
   // The prime output (standby ÷ 1.1 when only that is given), in steps of 5% above the HSMT's size; a row below the
   // size, or that gives neither, last.
@@ -3459,10 +3470,22 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
   }
   const pin = new Map(pinned.map((r, i) => [r, i]));
   out.sort((x, y) => late(x, y) || (pin.get(x) ?? pinTop) - (pin.get(y) ?? pinTop) || rowOrder(x, y));
+  out.dupHeld = dupHeld;
   return out;
   };
   const old = choose(false);
-  return { top: ruleB ? choose(true, old.slice(0, pinTop)) : old, all, dropped };
+  if (!ruleB) return { top: old, all, dropped };
+  let top = choose(true, old.slice(0, pinTop));
+  // Máy đạt tỉ số nén không nhường chỗ vì luật dòng lặp (Khoa duyệt #1703 15/12/2026, qua điều phối): HSMT ghi tỉ số nén ≥ / ≤ /
+  // khoảng (`comprTier` có tác dụng) mà lượt có dòng lặp phải chờ thì chọn lại cả lượt KHÔNG có luật dòng lặp; bản đó nhiều dòng
+  // đạt (`comprMet`, cùng cờ của bước chấm, không chấm lần hai) hơn thì lấy bản đó. So cả lượt chứ không từng lượt `pick`: chỗ
+  // dòng lặp nhường ở lượt 3 chỗ một hãng có thể làm máy đạt mất chỗ ở lượt lấp sau (dò dữ liệu nhỏ, 14/12/2026).
+  if (top.dupHeld && hints.comprReq && specPointsOn()) {
+    const plain = choose(true, old.slice(0, pinTop), false), met = (l) => l.filter((r) => r.comprMet).length;
+    if (met(plain) > met(top)) top = plain;
+  }
+  delete top.dupHeld;
+  return { top, all, dropped };
 }
 // The rows of the configurations a result chose (candidates `keep`): supplierId + engine key of each supplier and of
 // the engine's catalog source.
