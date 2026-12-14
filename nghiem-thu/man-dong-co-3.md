@@ -19,7 +19,7 @@ server). Bước 2 XONG (chờ CI): PR nháp **#1721** `feat/man-dong-co-3` (ch�
 - Egress: doc động cơ API giữ `ids` + `maker` → tổng 6,41 → 8,39 MB (+1,98 MB); mở một chi tiết trung vị 513 → 571 byte, p95 2,96 → 4,31 KB.
   Kho máy đổi khoá `sync-v3`: **mỗi máy đồng bộ lại ~20 MB một lần**. `?makers=1` thêm `sheet` (4 trường, chỉ mục có cờ).
 **Test:** mới Node 7/7 (`suppliers/man-dong-co-3.test.mjs`), Playwright 4/4 (`web/test/man-dong-co-3.spec.mjs`); tự chạy API 239/239, Node liên quan
-xanh, Playwright spec-std / dong-co / man-dong-co / loc-dong-co / to-may / tab-to-may / chi-tiet-dong-co 129/129 + 43/43. CI #1721: đang chạy.
+xanh, Playwright spec-std / dong-co / man-dong-co / loc-dong-co / to-may / tab-to-may / chi-tiet-dong-co 129/129 + 43/43. CI #1721 trên 4acb7ccb: web, api, server, suppliers xanh.
 **Ảnh (dữ liệu thật: 438 NCC + 6.952 doc standardOf qua fake-shim, tỉ lệ 2):** `man-dong-co-3/` — lọc tỉ số nén 16, chi tiết 2506D-E15TAG2,
 tờ hãng 1103A-33G, tab Tổ máy AJ33 (AJ Power, Perkins 1103A-33G), mỗi ảnh máy tính 1366 + điện thoại 375.
 **Câu hỏi:** `cau-hoi/man-dong-co-3.md` (C1–C3, không câu nào chặn).
