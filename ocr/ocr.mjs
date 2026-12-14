@@ -42,10 +42,14 @@ async function allowed(u) {
         }
       }
       log.push(["robots", origin, r.status, dis.join(" ")]);
+      // Lượt 1 (14/12/2026): robots.txt của images.yybcdn.com (rcg-power) trả 403 → coi như máy chủ từ chối, dừng NCC đó.
+      if ([401, 403, 406, 429].includes(r.status)) dis = ["REFUSED:" + r.status];
     } catch (e) { log.push(["robots", origin, "loi:" + (e.cause?.code || e.message), ""]); }
     robots.set(origin, dis);
     await sleep(DELAY);
   }
+  const refused = robots.get(origin).find((d) => d.startsWith("REFUSED:"));
+  if (refused) return refused;
   return !robots.get(origin).some((d) => decodeURIComponent(pathname).startsWith(d) || pathname.startsWith(d));
 }
 const TLS = /CERT|TLS|SSL|ERR_TLS|UNABLE_TO_VERIFY|SELF_SIGNED|EPROTO/i;
@@ -56,7 +60,9 @@ for (const q of queue) {
   if (fs.existsSync(file)) { q.file = file; q.http = "cache"; continue; }
   if (/(^|\.)baifapower\.cn$/i.test(new URL(q.url).hostname)) { q.http = "bo:baifapower"; continue; } // Khoa chốt bỏ (403)
   if (stopped.has(q.ncc)) { q.http = "dung:" + stopped.get(q.ncc); continue; }
-  if (!(await allowed(q.url))) { q.http = "robots"; continue; }
+  const ok = await allowed(q.url);
+  if (typeof ok === "string") { q.http = "robots-" + ok; stopped.set(q.ncc, ok); console.log(`robots.txt ${ok} ${q.url}: DỪNG ${q.ncc}`); continue; }
+  if (!ok) { q.http = "robots"; continue; }
   let r, buf;
   try {
     r = await fetch(q.url, { headers: { "User-Agent": UA }, redirect: "follow", signal: AbortSignal.timeout(180000) });
@@ -84,64 +90,82 @@ fs.mkdirSync("ocr/out", { recursive: true });
 fs.writeFileSync("ocr/out/_tai.tsv", queue.map((q) => [q.ncc, q.url, q.http || "", q.bytes || "", q.got || (q.http === "cache" ? q.sha : ""), q.shaDiff ? "sha-khac" : ""].join("\t") + "\n").join("") +
   log.map((l) => l.join("\t") + "\n").join(""));
 
-// 2. OCR mọi trang, song song theo số lõi.
+if (args.includes("--download-only")) process.exit(0);
+
+// 2. OCR mọi trang, song song theo số lõi. Lượt 1 (14/12/2026) chạy 5 giờ không xong 1 tờ: 4 tesseract cùng lúc mỗi cái
+// 4 luồng OpenMP tranh nhau, và trang brochure khổ lớn (bobig 5032 × 3438 điểm ở 300 dpi). Nay: OMP_THREAD_LIMIT=1 (workflow),
+// dpi theo khổ trang (cạnh dài ≤ 3600 điểm ở A, ≤ 5400 ở B, B luôn ≥ 1,3 × dpi A), mỗi lệnh ≤ 15 phút, ghi meta từng tệp
+// ngay khi xong (chạy lại thì tiếp), hết --min phút thì thôi nhận trang mới. koten trước.
+const MIN = +opt("--min", 200), t0 = Date.now();
+const env = { ...process.env, OMP_THREAD_LIMIT: "1" };
 const jobs = [];
-for (const q of queue) {
+const order = (q) => (q.ncc === "koten-power" ? 0 : 1);
+for (const q of [...queue].sort((a, b) => order(a) - order(b) || a.pages - b.pages)) {
   if (!q.file) continue;
   const sha = q.shaDiff ? q.got : q.sha;
   const dir = path.join("ocr/out", q.ncc, sha.slice(0, 12));
   if (fs.existsSync(path.join(dir, "meta.json"))) continue;
   fs.mkdirSync(dir, { recursive: true });
-  const info = execFileSync("pdfinfo", [q.file]).toString();
+  const info = execFileSync("pdfinfo", ["-f", "1", "-l", "999", q.file]).toString();
   const pages = +((info.match(/^Pages:\s+(\d+)/m) || [])[1] || 0);
-  q.dir = dir; q.nPages = pages; q.pageMeta = [];
+  q.dir = dir; q.nPages = pages; q.pageMeta = []; q.left = pages; q.size = [];
+  for (const m of info.matchAll(/^Page\s+(\d+) size:\s+([\d.]+) x ([\d.]+)/gm)) q.size[+m[1]] = Math.max(+m[2], +m[3]);
   for (let p = 1; p <= pages; p++) jobs.push({ q, p });
 }
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "ocr-"));
+const T = 15 * 60 * 1000;
+function writeMeta(q) {
+  fs.writeFileSync(path.join(q.dir, "meta.json"), JSON.stringify({ ncc: q.ncc, url: q.url, sha256: q.shaDiff ? q.got : q.sha, shaQueue: q.sha,
+    shaDiff: !!q.shaDiff, bytes: q.bytes || null, pages: q.nPages, tesseract: execFileSync("tesseract", ["--version"]).toString().split("\n")[0],
+    passes: { A: "dpi A (≤ 300, cạnh dài ≤ 3600), gray, --psm 6, eng", B: "dpi B (≤ 450, cạnh dài ≤ 5400, ≥ 1,3 × A), gray, --psm 4, eng",
+      C: CHI.has(q.ncc) ? "ảnh A, --psm 6, chi_sim+eng" : null },
+    pageMeta: q.pageMeta }, null, 1));
+  console.log(`XONG ${q.ncc} ${q.dir} ${q.nPages} trang (${((Date.now() - t0) / 60000).toFixed(1)} phút)`);
+}
 async function page({ q, p }) {
   const base = path.join(tmp, `${q.dir.replace(/\W/g, "_")}-${p}`);
-  const meta = { page: p };
-  for (const [pass, dpi] of [["A", 300], ["B", 450]]) {
-    await run("pdftoppm", ["-r", String(dpi), "-gray", "-png", "-f", String(p), "-l", String(p), "-singlefile", q.file, `${base}-${pass}`]);
+  const pt = q.size[p] || 842;
+  const dA = Math.min(300, Math.floor((3600 * 72) / pt)), dB = Math.max(Math.round(dA * 1.3), Math.min(450, Math.floor((5400 * 72) / pt)));
+  const meta = { page: p, dpi: { A: dA, B: dB } };
+  for (const [pass, dpi] of [["A", dA], ["B", dB]]) {
+    await run("pdftoppm", ["-r", String(dpi), "-gray", "-png", "-f", String(p), "-l", String(p), "-singlefile", q.file, `${base}-${pass}`], { timeout: T });
   }
   // OSD trên ảnh A: xoay khi tesseract chắc (confidence ≥ 2).
   let rot = 0;
   try {
-    const { stdout } = await run("tesseract", [`${base}-A.png`, "-", "--psm", "0"], { maxBuffer: 1 << 24 });
+    const { stdout } = await run("tesseract", [`${base}-A.png`, "-", "--psm", "0"], { maxBuffer: 1 << 24, env, timeout: T });
     const r = +((stdout.match(/Rotate:\s+(\d+)/) || [])[1] || 0), c = +((stdout.match(/Orientation confidence:\s+([\d.]+)/) || [])[1] || 0);
     meta.osd = { rotate: r, conf: c };
     if (r && c >= 2) rot = r;
   } catch (e) { meta.osd = { err: String(e.message).slice(0, 80) }; }
   for (const pass of ["A", "B"]) {
-    if (rot) await run("convert", [`${base}-${pass}.png`, "-rotate", String(rot), `${base}-${pass}.png`]);
+    if (rot) await run("convert", [`${base}-${pass}.png`, "-rotate", String(rot), `${base}-${pass}.png`], { timeout: T });
     const id = execFileSync("identify", ["-format", "%w %h", `${base}-${pass}.png`]).toString().split(" ").map(Number);
     meta[pass] = { w: id[0], h: id[1] };
   }
   meta.rotated = rot;
   const out = (s) => path.join(q.dir, `p${p}.${s}`);
   const tess = async (img, psm, lang, o) =>
-    run("tesseract", [img, o, "--psm", String(psm), "-l", lang, "-c", "preserve_interword_spaces=1", "txt", "tsv"], { maxBuffer: 1 << 26 });
+    run("tesseract", [img, o, "--psm", String(psm), "-l", lang, "-c", "preserve_interword_spaces=1", "txt", "tsv"], { maxBuffer: 1 << 26, env, timeout: T });
+  const s0 = Date.now();
   await tess(`${base}-A.png`, 6, "eng", out("A"));
   await tess(`${base}-B.png`, 4, "eng", out("B"));
   if (CHI.has(q.ncc)) await tess(`${base}-A.png`, 6, "chi_sim+eng", out("C"));
+  meta.sec = Math.round((Date.now() - s0) / 1000);
   fs.rmSync(`${base}-A.png`, { force: true });
   fs.rmSync(`${base}-B.png`, { force: true });
   q.pageMeta[p - 1] = meta;
 }
 let next = 0, done = 0;
 const N = Math.max(1, os.cpus().length);
+console.log(`${jobs.length} trang, ${N} lõi`);
 await Promise.all(Array.from({ length: N }, async () => {
   while (next < jobs.length) {
+    if ((Date.now() - t0) / 60000 > MIN) { console.log(`hết ${MIN} phút: dừng, chạy lại để tiếp`); break; }
     const j = jobs[next++];
     try { await page(j); } catch (e) { j.q.pageMeta[j.p - 1] = { page: j.p, err: String(e.message).slice(0, 200) }; }
-    if (++done % 20 === 0) console.log(`${done}/${jobs.length} trang`);
+    console.log(`${++done}/${jobs.length} ${j.q.ncc} p${j.p} ${j.q.pageMeta[j.p - 1]?.sec ?? "loi"} s`);
+    if (--j.q.left === 0) writeMeta(j.q);
   }
 }));
-for (const q of queue) {
-  if (!q.dir) continue;
-  fs.writeFileSync(path.join(q.dir, "meta.json"), JSON.stringify({ ncc: q.ncc, url: q.url, sha256: q.shaDiff ? q.got : q.sha, shaQueue: q.sha,
-    shaDiff: !!q.shaDiff, bytes: q.bytes || null, pages: q.nPages, tesseract: execFileSync("tesseract", ["--version"]).toString().split("\n")[0],
-    passes: { A: "300 dpi gray, --psm 6, eng", B: "450 dpi gray, --psm 4, eng", C: CHI.has(q.ncc) ? "300 dpi gray, --psm 6, chi_sim+eng" : null },
-    pageMeta: q.pageMeta }, null, 1));
-}
-console.log(`xong: ${jobs.length} trang, ${queue.filter((q) => q.file).length}/${queue.length} tệp`);
+console.log(`xong lượt: ${done}/${jobs.length} trang`);
