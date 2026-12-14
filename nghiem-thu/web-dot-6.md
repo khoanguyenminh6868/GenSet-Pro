@@ -10,6 +10,7 @@ GitHub Actions; **28 NCC có dữ liệu mới**, 30 NCC không có gì mới. K
 |---|---|---|---|---|---|
 | #1666 `web-dot-6/p1` | 14 nhiều ô thiếu nhất | +3.674 | +7.880 | 731 lượt đổi tập, mọi dòng có lý do | xanh |
 | #1667 `web-dot-6/p2` (base = p1) | 14 còn lại | +1.375, +45 trường | +3.449 | 185 lượt (so p1), mọi dòng có lý do | xanh |
+| Cả hai ↔ main a9ad4fde (số cuối) | 28 | +5.049 | +11.329 | 806 lượt, không ca loại mới | — |
 
 - Mỗi PR: spec-diff 0 mất, đảo vai 0 → 0; verify 0 lỗi; tab-to-may-so 0 lệch; quality --check đạt (p1 sinh lại baseline: engPower thiếu đơn vị
   2,2 → 9,1 % vì ô nguồn "Engine MAX Power | 11" không ghi kW, không đoán); test suppliers 0 lỗi; kiểm chữ 43.104 giá trị, 0 lỗi thật.
@@ -75,7 +76,11 @@ Báo cáo đủ ở phần dưới; bảng mỗi NCC một dòng: `web-dot-6.tsv
   (cùng dòng, vào lại ở khoá mới).
 - p2 đo trên đầu 0bd037bf (chưa có ô n721), so với p1 cũng chưa có ô đó — hai bên cùng điều kiện.
 - Main sau e451e866 thêm #1664 (deman), #1689 (bộ nhớ), #1663 (PDF đợt 3 a1), #1679 (fixpower): đã gộp vào cả hai PR (không xung đột dữ liệu;
-  catalog.js gộp tay, giữ cả hai). Lượt đo cuối p1+p2 (1d9b29ce) ↔ main a9ad4fde: đang chạy (14/12 14:20Z).
+  catalog.js gộp tay, giữ cả hai). 
+- **Số cuối (main mới nhất, hai bên cùng main)**: p1+p2 (1d9b29ce) ↔ main a9ad4fde: **806 lượt đổi tập** / 1.129 (+8 chỉ đổi thứ tự).
+  Vào: 1.874 dòng mới của PR, 284 lấp chỗ, 293 điểm đổi. Ra: 2.209 bị đẩy, 111 rời danh sách + 36 điểm âm (bị luật loại), 30 điểm đổi khác.
+  0 dòng "nay qua lọc"; 1 dòng "không có bản ghi mới" = ronsun SERIES300 đổi khoá (`&ge;` → `≥`, cùng dòng). Mọi động cơ gây loại đều đã có
+  trong hai lượt trên (không ca mới). Từng dòng: phần `#1666+#1667` của `web-dot-6-top30.tsv`.
 
 ## Trang bỏ (không thêm) — tóm tắt, đủ ở `.tsv`
 
