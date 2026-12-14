@@ -33,9 +33,11 @@ test("AGF-33S: tên ở dòng Silent type, công suất prime / standby, động
   assert.equal(o.freq, 50);
 });
 
-test("AGF-66S: dòng công suất ghi AGF-69/S → không đọc công suất; AGF-82S bỏ ô nén mâu thuẫn", () => {
+// (Khoa duyệt 14/12/2026, to-may-sua-nho việc 5: the exception MAVERICK_PRIME_ONLY reads the prime figures, which the alternator block
+// of the same sheet confirms; the standby stays unread. Test `to-may-sua-nho.test.mjs`.)
+test("AGF-66S: dòng công suất ghi AGF-69/S → chỉ prime 60 / 48 (ngoại lệ MAVERICK_PRIME_ONLY); AGF-82S bỏ ô nén mâu thuẫn", () => {
   const o = C.sheetPick("maverick-generators", sheets.find((t) => t.title === "Datasheet: AGF-66S").rows);
-  assert.equal(o.power, undefined);
+  assert.deepEqual(o.power, { prime: { kVA: 60, kW: 48 } });
   const r = C.fromSupplier(cn).find((x) => x.genset === "AGF-82S" && x.kind === "engine");
   assert.ok(r && !r.specs.some((s) => s.key === "compr"));
 });
