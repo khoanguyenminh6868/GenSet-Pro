@@ -95,6 +95,18 @@ test("giá trị chính (soát ảnh #1668): xi lanh / bố trí / tỉ số né
   assert.deepEqual([s.cyl, s.lay, s.compr, s.speed], [[4], ["L"], [17.3], [1500, 1800]]);
 });
 
+test("bố trí đọc riêng khỏi số xi lanh (soát #1668): giá trị chính \"16\" không ghi bố trí vẫn ra V của nguồn khác", () => {
+  const v = (value, ids) => ({ label: "x", value, suppliers: ids, rows: ids.length });
+  // KTA50-G3 thật: "16" (30 NCC), "16V" (8), "12" (6), "16 L" (1): số xi lanh = 16, bố trí = V.
+  const k = L.keysOf(eng({ cyl: [v("16", ["a", "b", "c"]), v("16V", ["d", "e"]), v("12", ["f"]), v("16 L", ["g"])] }));
+  assert.deepEqual([k.cyl, k.lay], [[16], ["V"]]);
+  // Bằng phiếu thì cả hai; một NCC ghi hai lần cùng bố trí chỉ đếm một lần.
+  assert.deepEqual(L.keysOf(eng({ cyl: [v("6", ["a"]), v("6L", ["b"]), v("V6", ["c"])] })).lay.sort(), ["L", "V"]);
+  assert.deepEqual(L.keysOf(eng({ cyl: [v("6L", ["a"]), v("6 in line", ["a"]), v("V6", ["b", "c"])] })).lay, ["V"]);
+  // Không nguồn nào ghi bố trí: không có khoá.
+  assert.equal(L.keysOf(eng({ cyl: [v("6", ["a"])] })).lay, undefined);
+});
+
 test("matches: VÀ giữa các ô, BẤT KỲ giá trị trong một ô; chưa ghi; khoảng tỉ số nén", () => {
   const k = { compr: [16.5, 18], cyl: [6], speed: [1500, 1800], gov: ["elec"] };
   const f = (o) => ({ comprFrom: "", comprTo: "", comprNone: "", cyl: "", lay: "", emis: "", gov: "", cool: "", start: "", speed: "", ...o });

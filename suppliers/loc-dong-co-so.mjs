@@ -49,7 +49,7 @@ const start = (s) => { s = nf(s); const o = [], a = /(?<![\d.])12\s*(v\b|vdc\b|v
   if (a) o.push("e12"); if (b) o.push("e24"); if (!a && !b && /electr|电|battery|starter|\bmotor\b|key\s*start/i.test(s)) o.push("e"); if (/air\s*start|pneumatic|气动|压缩空气/i.test(s)) o.push("air"); if (/recoil|manual|hand\s*start|手/i.test(s)) o.push("recoil"); return o.length ? o : ["khac"]; };
 const speeds = (s) => [...nf(s).replace(/\d+\s*hz/gi, " ").replace(/\(.*?\)/g, " ").matchAll(/(?<![\d.,])\d{3,4}(?![\d.,])/g)].map((m) => Number(m[0])).filter((n) => n >= 300 && n <= 6000);
 // `any`: luật cũ (bản đầu #1668: mọi giá trị) để đếm model đổi kết quả; mặc định luật giá trị chính (điều phối 14/12/2026): xi lanh,
-// bố trí, tỉ số nén chỉ giá trị in đậm = values[0] + giá trị ngang số NCC (đường cũ), std.top + bố trí nhiều NCC nhất (bản chuẩn).
+// tỉ số nén chỉ giá trị in đậm = values[0] + giá trị ngang số NCC (đường cũ), std.top (bản chuẩn); bố trí nhiều NCC nhất cả hai đường.
 function indep(e, any = false) {
   const k = {}, add = (f, x) => { (k[f] ||= []); if (!k[f].includes(x)) k[f].push(x); };
   const main = (g) => (any || !["cyl", "compr"].includes(g.key) ? g.values : g.values.filter((v) => v.suppliers.length === g.values[0].suppliers.length));
@@ -59,13 +59,21 @@ function indep(e, any = false) {
     if (g.key === "cooling") cool(s).forEach((x) => add("cool", x));
     if (g.key === "start") start(s).forEach((x) => add("start", x));
     if (g.key === "compr") { const m = nf(s).match(/(\d+(?:\.\d+)?)\s*:\s*1\b/) || nf(s).match(/^\s*(\d+(?:\.\d+)?)\s*$/); if (m && +m[1] >= 4 && +m[1] <= 30) add("compr", +m[1]); else add("compr", "khac"); }
-    if (g.key === "cyl") { const m = nf(s).replace(/\d{2,3}\s*°/g, " ").match(/\d{1,2}/); if (m && +m[0] >= 1) add("cyl", +m[0]); else add("cyl", "khac");
-      if (/\bv\b|\dv\b|v\d|\bv-?type|\bvee\b|°\s*v|v型|-v\b/i.test(nf(s))) add("lay", "V"); else if (/\bl\b|\dl\b|l\d|\bl-|-l\b|in\s*-?\s*line|直列|vertical/i.test(nf(s))) add("lay", "L"); }
+    if (g.key === "cyl") { const m = nf(s).replace(/\d{2,3}\s*°/g, " ").match(/\d{1,2}/); if (m && +m[0] >= 1) add("cyl", +m[0]); else add("cyl", "khac"); }
     if (g.key === "speed") { const ns = speeds(s); if (ns.length) ns.forEach((n) => add("speed", n)); else add("speed", "khac"); }
     if (g.key === "emission") { const r = SN.normalize({ key: "emission", label: v.label, value: v.value }); let any = false;
       if (r?.cond?.exempt) { add("emis", "exempt"); any = true; }
       for (const x of r?.enum || []) { add("emis", `${x.scale || (/tier|^t\s*\d/i.test(x.text) ? "?tier" : /stage/i.test(x.text) ? "?stage" : "?")}|${x.level}`); any = true; }
       if (!any) add("emis", "khac"); }
+  }
+  // Bố trí: đọc RIÊNG khỏi số xi lanh, trên MỌI giá trị (soát #1668, Khoa 14/12/2026): bố trí nhiều NCC nhất (NCC khác nhau đếm
+  // một lần), bằng thì cả hai; luật cũ (`any`) = mọi bố trí.
+  const gc = (e.specs || []).find((g) => g.key === "cyl");
+  if (gc) {
+    const by = { V: new Set(), L: new Set() };
+    for (const v of gc.values) { const t = nf(String(v.value)), l = /\bv\b|\dv\b|v\d|\bv-?type|\bvee\b|°\s*v|v型|-v\b/i.test(t) ? "V" : /\bl\b|\dl\b|l\d|\bl-|-l\b|in\s*-?\s*line|直列|vertical/i.test(t) ? "L" : null; if (l) v.suppliers.forEach((x) => by[l].add(x)); }
+    const best = Math.max(by.V.size, by.L.size);
+    for (const l of ["L", "V"]) if (by[l].size && (any || by[l].size === best)) add("lay", l);
   }
   const f = std.get(e.key);
   if (f) for (const name of ["cyl", "compr", "speed"]) {

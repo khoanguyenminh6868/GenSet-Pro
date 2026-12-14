@@ -4625,6 +4625,7 @@ const catLkNorm = () => (window.GenbidSpecNorm ? Promise.resolve() : (catLkNorm.
   document.head.appendChild(s);
 })));
 let catLkPending = null;
+const LK_HASH_WAIT = 5000, LK_NORM_WAIT = 20000;
 function catLkPrep(cat) {
   if (catLkPending?.cat !== cat) catLkPending = { cat, p: catLkMake(cat).catch(() => { catLkState = { cat, off: true }; }) };
   return catLkPending.p;
@@ -4633,9 +4634,12 @@ async function catLkMake(cat) {
   if (catLkState.cat === cat) return;
   const L = window.GenbidLocDongCo;
   if (!L) { catLkState = { cat, off: true }; return; }
-  const code = await (catLkHash ||= Promise.all([catLkSha("/loc-dong-co.js"), catLkSha("/spec-norm.js")]).then((h) => h.join(" "), () => (catLkHash = null)));
+  // Hạn giờ (soát #1668, Khoa 14/12/2026): băm chưa về sau LK_HASH_WAIT thì tự tính như băm lệch; spec-norm.js chưa nạp được sau
+  // LK_NORM_WAIT thì tắt bảy ô (danh mục vẫn mở), không để tab Động cơ quay "Đang mở danh mục..." mãi.
+  const code = await Promise.race([(catLkHash ||= Promise.all([catLkSha("/loc-dong-co.js"), catLkSha("/spec-norm.js")]).then((h) => h.join(" "), () => (catLkHash = null))),
+    new Promise((r) => setTimeout(() => r(null), LK_HASH_WAIT))]);
   if (code && cat.lkCode === code) { catLkState = { cat, pre: true }; catLkMemo = new WeakMap(); return; }
-  try { await catLkNorm(); } catch { catLkState = { cat, off: true }; return; }
+  try { await Promise.race([catLkNorm(), new Promise((_, rej) => setTimeout(() => rej(new Error("spec-norm.js timeout")), LK_NORM_WAIT))]); } catch { catLkState = { cat, off: true }; return; }
   const map = new WeakMap();
   for (const e of cat.engines) map.set(e, L.keysOf(e));
   catLkState = { cat, map };

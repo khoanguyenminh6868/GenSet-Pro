@@ -6,8 +6,8 @@
 //   `withStd(k, groups)` thay xi lanh / tỉ số nén / tốc độ bằng số của bản chuẩn khi chi tiết hiện nhóm bản chuẩn.
 // - Số và thang khí thải đọc bằng web/spec-norm.js (GenbidSpecNorm; không viết luật thứ hai). Điều tốc / làm mát / khởi động: chỉ
 //   theo CHỮ nguồn (bảng xếp nhóm ở nghiem-thu/loc-dong-co.md); không suy từ mã động cơ, không đoán; chữ không xếp được = "khac".
-// - Xi lanh / bố trí / tỉ số nén chỉ lấy GIÁ TRỊ CHÍNH (giá trị in đậm, bằng phiếu thì cả hai; điều phối 14/12/2026); trường khác lấy
-//   mọi giá trị nguồn ghi (`matches`: khớp khi BẤT KỲ giá trị nào khớp).
+// - Xi lanh / tỉ số nén chỉ lấy GIÁ TRỊ CHÍNH (giá trị in đậm, bằng phiếu thì cả hai; điều phối 14/12/2026); bố trí = bố trí nhiều
+//   NCC nhất trong mọi giá trị có ghi bố trí (`layOf`); trường khác lấy mọi giá trị nguồn ghi (`matches`: khớp khi BẤT KỲ giá trị nào khớp).
 // - Thang khí thải không quy đổi lẫn nhau; mức không kèm EPA / EU / China là nhóm riêng "… (không rõ thang)" (luật Khoa 14/11).
 (function (root) {
   "use strict";
@@ -116,6 +116,23 @@
   const nSup = (v) => (Array.isArray(v.suppliers) ? v.suppliers.length : Number(v.suppliers) || 0);
   const mainOf = (vals) => (vals.length ? vals.filter((v) => nSup(v) === nSup(vals[0])) : vals);
   const MAIN_KEYS = new Set(["cyl", "compr"]);
+  // Bố trí xi lanh đọc RIÊNG khỏi số xi lanh (soát #1668, Khoa 14/12/2026): giá trị chính của số xi lanh thường là "16" không ghi
+  // bố trí, còn "16V" của nguồn khác mới ghi; lấy theo values[0] thì mất bố trí (1.045 / 1.670 model khi chưa có bản chuẩn). Luật
+  // như bản chuẩn (withStd / topLayouts): trong MỌI giá trị có ghi bố trí, bố trí có nhiều NCC nhất (NCC khác nhau đếm một lần),
+  // bằng thì cả hai.
+  function layOf(vals) {
+    const by = new Map();
+    for (const v of vals) {
+      const lay = norm("cyl", v)?.cond?.layout;
+      if (lay !== "L" && lay !== "V") continue;
+      const s = by.get(lay) || { ids: new Set(), n: 0 };
+      if (Array.isArray(v.suppliers)) v.suppliers.forEach((x) => s.ids.add(x)); else s.n += Number(v.suppliers) || 0;
+      by.set(lay, s);
+    }
+    const cnt = [...by].map(([l, s]) => [l, s.ids.size + s.n]);
+    const best = Math.max(0, ...cnt.map(([, n]) => n));
+    return cnt.filter(([, n]) => n === best).map(([l]) => l);
+  }
   // Khoá lọc của một model theo e.specs (chữ nguyên văn của danh mục).
   function keysOf(e) {
     const k = {};
@@ -123,11 +140,9 @@
     for (const g of (e && e.specs) || []) {
       const vals = MAIN_KEYS.has(g.key) ? mainOf(g.values || []) : g.values || [];
       if (g.key === "compr" || g.key === "speed") for (const v of vals) { const ns = oldNums(g.key, v); if (ns.length) ns.forEach((n) => put(g.key, n)); else put(g.key, OTHER); }
-      else if (g.key === "cyl") for (const v of vals) {
-        const ns = oldNums("cyl", v);
-        if (ns.length) ns.forEach((n) => put("cyl", n)); else put("cyl", OTHER);
-        const lay = norm("cyl", v)?.cond?.layout;
-        if (lay === "L" || lay === "V") put("lay", lay);
+      else if (g.key === "cyl") {
+        for (const v of vals) { const ns = oldNums("cyl", v); if (ns.length) ns.forEach((n) => put("cyl", n)); else put("cyl", OTHER); }
+        layOf(g.values || []).forEach((x) => put("lay", x));
       }
       else if (g.key === "emission") for (const v of vals) emisOf(v).forEach((x) => put("emis", x));
       else if (g.key === "gov") for (const v of vals) govOf(v.value).forEach((x) => put("gov", x));
