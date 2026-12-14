@@ -11,17 +11,19 @@ Luật ghi sổ:
 
 Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (14/12/2026 21:00 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
+## TRẠNG THÁI HIỆN TẠI (14/12/2026 22:55 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
 
-**Merged 14/12:** #1699 Keypower 85 tờ sót (nay 575 tờ), #1684 ComAp tách đời, #1690 ghép đầu phát, #1680 lees a3, #1665 lees 425 tờ, #1679 công suất (a9ad4fde), #1689 bộ nhớ, #1664 deman, #1662 westinpower, #1661 sửa nhỏ, #1663 PDF koten / kente / teksan, #1681 cách soát mới, #1669 / #1682 bộ nhớ. Phiên Khoa tự mở merge #1668, #1670–#1678, #1683.
+**Merged 14/12:** #1685 chia chỗ, #1699 Keypower 85 tờ sót (nay 575 tờ), #1684 ComAp tách đời, #1690 ghép đầu phát, #1680 lees a3, #1665 lees 425 tờ, #1679 công suất (a9ad4fde), #1689 bộ nhớ, #1664 deman, #1662 westinpower, #1661 sửa nhỏ, #1663 PDF koten / kente / teksan, #1681 cách soát mới, #1669 / #1682 bộ nhớ. Phiên Khoa tự mở merge #1668, #1670–#1678, #1683.
 
 **PR đang mở**
 | PR | Việc | Phiên | Bước kế |
 |---|---|---|---|
 | #1688 a4 | lees 7 tổ máy + 2.581 ô | …PECbd | base main, đang soát session_011tAj4S6wrfRso8waev7hKs; rồi a5 (14 tờ công suất) |
-| #1685 | luật chia chỗ | …Rrjr3 | Khoa duyệt, đang soát …NQQjL → ĐẠT thì merge |
+| #1697 | ghép đầu phát theo dòng | …QQitM (xong) | đang soát session_011tAj4QUGxLhjLiAS5ivMb4 |
+| #1698 | điều tốc | …QF1zP | chờ Khoa đáp C1 (luật chung) + tác giả đo lại → soát |
+| #1696 | 87 tờ Perkins | local_09edfc80 | CI đỏ freq-maker-one, đã nhắn sửa → soát |
 | #1686 | OCR koten 35 dòng | …ScJxJ | 552dbb72, chờ tác giả chốt SHA → soát; rồi koten-ocr-2 |
-| #1666 / #1667 | web đợt 6, 28 NCC | …N1FwZ (xong) | Khoa duyệt, đang soát session_011tAj4QnPNnz21x5KKpj6gx |
+| #1666 / #1667 | web đợt 6, 28 NCC | …N1FwZ | soát KHÔNG ĐẠT, đã trả tác giả bỏ nhóm A–G + đo lại; 22 ô chờ Khoa; merge #1666 trước rồi ĐỔI BASE #1667 sang main |
 | #1692 / #1693 | công suất 10 dòng; sửa nhỏ | …N7C8p | tác giả đang sửa → soát |
 | #1695 | ComAp PR 2 | …P5VDF | gộp main → soát |
 
@@ -31,7 +33,8 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 **Khoa đã duyệt 14/12 tối, đang làm:**
 - 6 câu nhỏ + 5 dòng công suất + 5 trang depco → session_011tAj4N7C8ppiYSYjMYfS2p (PR A #1692, PR B chưa có), trang-thai/sua-nho-1412-b.md
-- #1685 chia chỗ: đang soát session_011tAj4NQQjLzUs6Ub9ZxgMC → ĐẠT thì merge, RỒI mở PR riêng cho dòng cùng NCC + cùng model chờ
+- Chia chỗ bước 2 (cùng NCC + cùng model chờ): session_011tAj4ScGDdcLM9nhgbEhfR (trang-thai/chia-cho-cung-ncc.md)
+- Màn Thông số động cơ tách số chính hãng / "Số liệu từ Nhà Cung Cấp" (Khoa 14/12 22:45): session_011tAj4PhacvoxLoSpFWvdyM (trang-thai/man-dong-co-chinh-hang.md)
 - agy lô 5 chạy từ 14/12 20:49 (một lô một lúc: script giết mọi agy khi quá giờ). XONG lô 5 → chạy LÔ 6 `genbid-work\agy\datasheet-lo6` (191 dòng: 13 động cơ Cummins / Weichai cần điều tốc, 103 Perkins, 75 FAWDE) bằng cùng lệnh Invoke-AgyRetry.ps1
 - Kiểm + nạp tờ agy còn lại: phiên trên máy local_d71be0bf-3b27-4e26-bc8c-23ddaf45733c, trang-thai/agy-nap-con-lai.md
 - lees Mitsubishi bù công suất: KHÔNG còn việc (8 / 9 máy đã có số từ tờ chữ #1665), chỉ còn LSSM2500S3 chờ Khoa
