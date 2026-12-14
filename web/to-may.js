@@ -476,6 +476,9 @@
       head = v.rating ? RATING[v.rating] || v.rating : ""; delete cond.rating;
       text = `${range2(fig)}${unit}`;
       if (v.rpm != null && cond.rpm == null) notes.push(`${num(v.rpm)} v/p`);
+      // Tờ hãng ghi tần số / gross-net của công suất (so-hang-con-thieu, cond.hz / cond.output): chữ như màn Thông số động cơ.
+      if (cond.hz != null) { notes.push(`${num(cond.hz)} Hz`); delete cond.hz; }
+      if (cond.output === "gross" || cond.output === "net") { notes.push(`công suất ${cond.output}`); delete cond.output; }
       if (v.figure != null && v.kwm == null) notes.push("nguồn không ghi kW hay HP");
     } else if (fid === "power_hp" && v && typeof v === "object") {
       head = v.rating ? RATING[v.rating] || v.rating : ""; delete cond.rating;

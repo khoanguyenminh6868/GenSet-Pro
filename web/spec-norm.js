@@ -431,7 +431,9 @@
     const L = nf(spec.label), V = nf(spec.value), H = ctx.hUnit || "";
     // "kWm @ rpm 50Hz Standby | 1,240 @ 1500" (hd-hyundai-infracore): a power and a speed under one title.
     if (/\bkw/i.test(L)) return miss(r, "kind");
-    r.unit = RPM.test(V) || RPM.test(L) || RPM.test(H) ? "rpm" : null;
+    // "| Engine Speed | 1500 rev/min | 1800 rev/min" (tờ Perkins, so-hang-con-thieu): "rev/min" là rpm như ở overspeed.
+    const REV = /rev\.?\s*\/\s*min/i;
+    r.unit = [V, L, H].some((x) => RPM.test(x) || REV.test(x)) ? "rpm" : null;
     if (!r.unit) miss(r, "unit");
     // "1500rpm(50Hz)/1800rpm(60Hz)": the frequency figures are not speeds.
     const pairs = [...V.matchAll(/(\d{3,4})\s*(?:rpm|r\/min)?\s*\(\s*(50|60)\s*hz\s*\)/gi)];

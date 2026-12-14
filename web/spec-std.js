@@ -536,7 +536,9 @@
       const col = POWER_COLS.find((c) => hasOwn(v, c));
       if (!col) continue;
       const x = v[col], rpm = typeof v.rpm === "number" && Number.isFinite(v.rpm) && v.rpm > 0 ? v.rpm : null, rating = (r) => (typeof r === "string" && hasOwn(RATING_VI, r) ? r : null);
-      const base = { col, rpm, unit: typeof it.unit === "string" ? it.unit : null, oneSource: isOne(it), ...supOf(it) };
+      // Tần số / gross-net (so-hang-con-thieu): chỉ mục tờ hãng ghi (cond.hz, cond.output); mục khác không có hai khoá này.
+      const c = it.cond && typeof it.cond === "object" ? it.cond : {}, hz = c.hz === 50 || c.hz === 60 ? c.hz : null, basis = c.output === "gross" || c.output === "net" ? c.output : null;
+      const base = { col, rpm, hz, basis, unit: typeof it.unit === "string" ? it.unit : null, oneSource: isOne(it), ...supOf(it) };
       if (powerOk(x)) out.push({ ...base, nums: [x], rating: rating(v.rating) });
       // Ô khoảng ("618-680"): hai đầu { min, max } (ban-chuan-khoang), hiện đúng như nguồn; chuỗi cũ "618-680" không đọc ở đây (skipped).
       else if (x && typeof x === "object" && !Array.isArray(x) && powerOk(x.min) && powerOk(x.max) && x.min < x.max) out.push({ ...base, nums: [x.min, x.max], range: true, rating: rating(v.rating) });
@@ -563,7 +565,7 @@
     }
     return out;
   }
-  const powerCond = (e) => [e.rating ? RATING_VI[e.rating] : "", e.rpm ? `${e.rpm} rpm` : ""].filter(Boolean).join(", ");
+  const powerCond = (e) => [e.rating ? RATING_VI[e.rating] : "", e.rpm ? `${e.rpm} rpm` : "", e.hz ? `${e.hz} Hz` : "", e.basis ? `công suất ${e.basis}` : ""].filter(Boolean).join(", ");
   const powerLabel = (e) => {
     const n = e.range ? e.nums.map(vnum).join("-") : e.nums.map(vnum).join(" / ");
     // Đơn vị như nguồn ghi (man-dong-co-2 C1, Khoa 14/12/2026): mục bản chuẩn unit "kWm" (nguồn ghi chữ kWm) → "kWm", "kW" → "kW";
