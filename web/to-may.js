@@ -191,6 +191,8 @@
       r.uses.push(u); // dòng nguồn của tổ máy (chi tiết: "Các dòng bảng ghi tổ máy này"); không chép
 
       for (const [rating, p] of Object.entries(u.power || {})) pushUniq(r.power, { rating, kva: p.kVA ?? null, kw: p.kW ?? null, hz: u.freq ?? null }, (y) => `${y.rating} ${y.kva} ${y.kw} ${y.hz}`);
+      // cong-suat-ghi-sai (Khoa 14/12/2026): dòng nguồn có ô công suất sửa / bỏ trống theo ngoại lệ `fixpower` → dấu "đã sửa" ở cột Công suất.
+      if (u.powerFixed?.length) r.powerFixed = true;
       if (u.freq != null && !r.freq.includes(u.freq)) r.freq.push(u.freq);
       for (const x of u.specs || []) if (x.key === "controller") { const t = NFKC(x.value); if (t && !r.controllers.some((y) => joinKey(y.text) === joinKey(t))) r.controllers.push(ctlOf(t)); }
       role(r, e, u);
@@ -308,6 +310,10 @@
     };
     return list;
   }
+  // Dấu công suất đã sửa theo ngoại lệ tường minh (cong-suat-ghi-sai, Khoa 14/12/2026): không in số / câu của nguồn (SHOW_SRC).
+  const FIXED_TEXT = "công suất đã sửa";
+  const FIXED_TIP = "Trang nhà cung cấp ghi sai công suất ở dòng này; số hiện là số đã sửa (hoặc ô đã bỏ trống) theo ngoại lệ Khoa duyệt 14/12/2026";
+  const FIXED_NOTE = "đã sửa theo ngoại lệ, Khoa duyệt 14/12/2026";
   // Công suất của một dòng danh sách: mỗi mức một dòng "Liên tục (prime): 180 kVA / 145 kW" (nhiều số: khoảng nhỏ–lớn mỗi đơn vị).
   const range = (vs, u) => { const v = vs.filter((x) => x != null); if (!v.length) return ""; const a = Math.min(...v), b = Math.max(...v); return a === b ? `${num(a)} ${u}` : `${num(a)}–${num(b)} ${u}`; };
   function powerLines(power) {
@@ -333,7 +339,7 @@
       const engCell = r.noEngine ? `<div class="muted" title="${esc(NO_ENGINE_TIP)}">${esc(NO_ENGINE_TEXT)}</div>${r.engineMakes.length ? `<div class="small">${esc(r.engineMakes.join(", "))}</div>` : ""}` : eng;
       return `<tr class="tmrow" ${open}><td><b class="hlname">${esc(r.model)}</b>${r.noCode ? '<div><span class="chip mut" title="Bảng của nhà cung cấp ghi tổ máy mà không ghi mã động cơ: chỉ để xem, Gợi ý cấu hình chưa dùng">bảng không ghi mã động cơ</span></div>' : ""}</td>`
         + (showSup ? `<td data-l="Nhà cung cấp" class="small">${esc(env.supName ? env.supName(r.sid) : r.sid)}</td>` : "")
-        + `<td data-l="Công suất" class="small">${pw.length ? pw.map((x) => `<div>${esc(x.label)}: <b>${esc(x.text)}</b></div>`).join("") : '<span class="muted">bảng không ghi công suất</span>'}</td>`
+        + `<td data-l="Công suất" class="small">${pw.length ? pw.map((x) => `<div>${esc(x.label)}: <b>${esc(x.text)}</b></div>`).join("") : '<span class="muted">bảng không ghi công suất</span>'}${r.powerFixed ? `<div><span class="chip mut tmfixed" title="${esc(FIXED_TIP)}">${esc(FIXED_TEXT)}</span></div>` : ""}</td>`
         + `<td data-l="Tần số" class="small">${r.freq.length ? esc(r.freq.map((x) => `${x} Hz`).join(", ")) : "—"}</td>`
         + `<td data-l="Động cơ" class="small">${engCell}</td>`
         + `<td data-l="Đầu phát" class="small">${r.alternators.length ? r.alternators.map((m) => `<div>${m.make ? `${esc(m.make)} ` : ""}<b>${esc(m.model)}</b></div>`).join("") : '<span class="muted">—</span>'}</td>`
@@ -392,6 +398,7 @@
         ...condText(Object.fromEntries(Object.entries(cond).filter(([k]) => !(ENC_FIELDS.has(fid) && k === "enclosure")))),
         ...(it.missing || []).filter((m) => !(ENC_FIELDS.has(fid) && m === "enclosure")).map((m) => MISSING[m] || `thiếu: ${m}`),
         ...(it.origin === "one-source" ? ["giá trị một nguồn internet, cần xác nhận"] : []),
+        ...(fid === "power" && it.fixed ? [FIXED_NOTE] : []),
       ];
       const rank = fid === "power" ? RATING_ORDER.indexOf(it.value?.rating) : ENC_FIELDS.has(fid) ? (cond.enclosure === "open" ? 0 : cond.enclosure === "enclosed" ? 1 : 2) : 0;
       return { head, text, notes, src: it.src || null, value: it.value, rank: rank < 0 ? 9 : rank, i };
