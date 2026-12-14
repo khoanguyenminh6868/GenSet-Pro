@@ -14,6 +14,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { sourceRatings, modelFacts, isEngineMakerOf, geoRows, engineDispVoters, rowsMapOf, titleModelKeys, RATED_KEY } from "./config-bot.mjs";
 import { ONE_SOURCE_FILE, readOneSource, oneSourcePick } from "./one-source-rules.mjs";
 import { controllerFeatures, ctlFeatureFields } from "./controllers-features.mjs";
+import { manualIndex, manualFields } from "./ctl-manual.mjs";
 import { norm } from "./verify.mjs";
 import { hzSpeeds, sheetPoles, rowPoles } from "./ratings.mjs";
 
@@ -1159,6 +1160,8 @@ export function standardOf(suppliers, opts = {}) {
   if (opts.oneSourceReport) Object.assign(opts.oneSourceReport, { records: Array.isArray(oneRecords) ? oneRecords.length : 0, used: one.keep.length, docs: oneByDoc.size, skipped: one.skipped });
   // Chức năng bộ điều khiển từ datasheet hãng của chính model (controllers-features.mjs, PR G): chỉ vào trường chưa có giá trị.
   const ctl = opts.ctlFeatures ?? controllerFeatures(list);
+  // Kết luận đọc manual BĐK (ctl-manual.mjs, comap-manual-ket-luan): SAU datasheet, chỉ thêm vào chỗ datasheet chưa ghi, khoá đúng model.
+  const manual = manualIndex(list);
   for (const [part, entries] of [["engine", built.engines], ["alternator", built.alternators], ["controller", built.controllers]]) {
     for (const e of entries) {
       const bag = new Bag({ withIds: true, excl: makerExcl(part) });
@@ -1179,6 +1182,7 @@ export function standardOf(suppliers, opts = {}) {
       if (part === "engine") moveEnginePower(fields);
       if (part === "engine") markCopies(fields, () => engineDispVoters(e, factsOf().get(`engine:${e.key}`) || [], byId, rowsMap()));
       if (part === "controller" && ctl.byModel.has(e.key)) fields = ctlFeatureFields(fields, ctl.byModel.get(e.key));
+      if (part === "controller" && manual.has(e.key)) fields = manualFields(fields, manual.get(e.key));
       const makers = new Set();
       markMaker(fields, part, e, byId, makers);
       if (oneByDoc.has(`${part}:${e.key}`)) fields = addOneSource(fields, oneByDoc.get(`${part}:${e.key}`));
