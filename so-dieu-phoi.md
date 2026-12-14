@@ -20,8 +20,8 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 |---|---|---|---|
 | #1665 a2 | lees 425 tờ | …Q4Jp5 | soát KHÔNG ĐẠT (hãng n1253 / n1264, n1611, LEES_DROP); đã giao sửa → điều phối đọc diff → merge |
 | #1680 a3 | lees 40 bảng cũ + 3 tổ máy | …QcnB3 | soát ĐẠT ở e52daa57; merge sau #1665 (so patch vì đã gộp a2) |
-| a4 (chưa có số) | lees 19 tổ máy + mở rộng leesLS | …PECbd | đang làm |
-| #1679 | công suất 65 sửa / 55 trống | …NB9zx | chờ top 30 → mở soát |
+| #1688 a4 | lees 19 tổ máy + mở rộng leesLS | …PECbd | đang làm |
+| #1679 | công suất 65 sửa / 55 trống | …NB9zx (xong) | top 30 XONG; đang soát: session_011tAj4QQFrCCrQy5YMzbp7j → nghiem-thu/soat-1679.md |
 | #1684 | ComAp tách đời | …Qdmx2 | trả sửa HGM9510N; rồi PR 2 nạp manual-comap-ket-luan.json |
 | #1685 | luật chia chỗ | …Rrjr3 | XONG, trình Khoa số đo, chưa soát |
 | #1686 | OCR koten 35 dòng | …ScJxJ | chờ test / top 30 → soát; đổi base sang main |
@@ -36,7 +36,8 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 3. IB2600626251: đề xuất trừ điểm "chưa rõ" ĐÃ RÚT, xem dòng dưới; thay bằng mục "Gần đạt nhất" + xếp "chưa rõ" theo khả năng đạt.
 4. Chạy lại agy lô 5 (2.130 dòng còn, bỏ 127 Perkins + 75 FAWDE).
 5. Bước chấm nhận GAC / 电控 là điện tử; common rail + ô điều tốc trống = điện tử (chờ báo cáo dieu-toc-hai-loai).
-6. Có rà 38 báo cáo 13–14/12 tìm câu chưa hỏi không (~30 nghìn token).
+6. Công suất 5 dòng sai rõ chưa sửa (depco n2548 / n2632 / n2013, genlitec n523 sửa; repower-gas n1001 sửa bộ đọc), xem nghiem-thu/cong-suat-ghi-sai.md.
+7. Có rà 38 báo cáo 13–14/12 tìm câu chưa hỏi không (~30 nghìn token).
 
 **Bẫy vừa gặp:** điều phối đề xuất "trừ điểm chưa rõ để máy trượt một mục lên trên" mà quên luật Khoa 13/12 (cấu hình KHÔNG ĐẠT bị bỏ khỏi danh sách, `dropNotMet`): máy đó lên đầu ứng viên rồi bị bỏ, danh sách còn tệ hơn.
 
