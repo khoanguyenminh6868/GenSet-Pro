@@ -4,6 +4,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { checkManualFindings } from "./ctl-manual.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const ROLES = new Set(["genset_oem", "engine_maker", "alternator_maker", "controller_maker", "distributor", "other"]);
@@ -106,6 +107,9 @@ export function checkRecord(rec, file) {
     }
   }
   if (rec.manufacturingNote != null && !String(rec.manufacturingNote).trim()) err("manufacturingNote: rỗng");
+  // Kết luận đọc manual BĐK (comap-manual-ket-luan, điều phối 14/12/2026): nhánh riêng — lời kết luận của mình + tên manual + trang,
+  // không câu nguyên văn (repo công khai), trạng thái trong danh sách đóng. Luật trích nguyên văn của mọi nguồn khác giữ nguyên.
+  for (const m of checkManualFindings(rec)) err(m);
   for (const [i, p] of (rec.productLines || []).entries()) {
     const where = `productLines[${i}] ${p.series || ""}`;
     if (!KINDS.has(p.kind)) err(`${where}: kind ${p.kind}`);

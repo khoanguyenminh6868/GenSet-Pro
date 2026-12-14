@@ -309,10 +309,10 @@ export function stash(x) { if (!x.codeWas) x.codeWas = Object.fromEntries(CODE_F
 export function commRestore(x) {
   if (x?.codeWas) {
     for (const k of CODE_FIELDS) { if (x.codeWas[k] == null) delete x[k]; else x[k] = x.codeWas[k]; }
-    if (x.ctlStd) delete x.confirm;
+    if (x.ctlStd || x.ctlManual) delete x.confirm;
     if (x.codeWas.unverifiedWas) x.unverified = true;
   }
-  for (const k of ["codeWas", "viaModule", "wordsMissing", "alsoQuotes", "bmsVia", "moduleNote", "ctlOption", "ctlStd"]) delete x?.[k];
+  for (const k of ["codeWas", "viaModule", "wordsMissing", "alsoQuotes", "bmsVia", "moduleNote", "ctlOption", "ctlStd", "ctlManual"]) delete x?.[k];
 }
 
 // Chức năng manual ghi là TUỲ CHỌN / tuỳ cấu hình (bdk-manual-2, Khoa 21/11/2026: chỉ chấm đạt phần có sẵn, tuỳ chọn → "cần
@@ -394,17 +394,25 @@ export function commModules(c, parts = [], ctlFacts = [], compat = [], modFacts 
 }
 // A pair scored by code alone (Q1): every ctl_comm part name → "met" when each function it names is shown (controller or a
 // module of the pair), else "unclear" (a datasheet that does not say a function is no proof it lacks it: never "not_met").
-export function pairScore(names = [], ctlFacts = [], mods = []) {
-  const res = names.map((n) => { const e = commEval(n, ctlFacts, mods); return { item: n, status: e.subs.length && e.per.every((p) => p.by) ? "met" : "unclear", modules: [...new Set(e.per.filter((p) => p.by === "module").map((p) => p.m.model))] }; });
+// `manual` (ctl-manual.mjs manualPairOf, comap-manual-ket-luan): tên phần → kết luận manual của đúng tờ (yes / module / confirm / no / null):
+// yes → đạt; module → chỉ đạt qua mô-đun của cặp; confirm / no → dòng datasheet không đủ (chưa rõ). null / không truyền: như trước.
+export function pairScore(names = [], ctlFacts = [], mods = [], manual = null) {
+  const res = names.map((n) => {
+    const e = commEval(n, ctlFacts, mods), mv = manual ? manual(n) : null, viaMods = [...new Set(e.per.filter((p) => p.by === "module").map((p) => p.m.model))];
+    let met = !!(e.subs.length && e.per.every((p) => p.by));
+    if (mv === "yes") met = true;
+    else if (mv && met && !(mv === "module" && viaMods.length)) met = false;
+    return { item: n, status: met ? "met" : "unclear", modules: met && mv !== "yes" ? viaMods : [], ...(mv ? { manual: mv } : {}) };
+  });
   return { met: res.filter((r) => r.status === "met").length, total: res.length, unclear: res.filter((r) => r.status !== "met").map((r) => r.item), parts: res,
     modules: [...new Set(res.flatMap((r) => r.modules))] };
 }
 // The best pair of one controller: its compatible modules added one at a time (at most 2) while they turn a part met.
-export function bestPair(names = [], ctlFacts = [], compat = [], modFacts = new Map()) {
+export function bestPair(names = [], ctlFacts = [], compat = [], modFacts = new Map(), manual = null) {
   const cands = compat.map(({ m }) => ({ m, facts: modFacts.get(m.key) || [] })).filter((x) => x.facts.length), chosen = [];
-  let cur = pairScore(names, ctlFacts, chosen);
+  let cur = pairScore(names, ctlFacts, chosen, manual);
   for (let i = 0; i < 2; i++) {
-    const best = cands.filter((x) => !chosen.includes(x)).map((x) => ({ x, s: pairScore(names, ctlFacts, [...chosen, x]) })).filter((y) => y.s.met > cur.met).sort((a, b) => b.s.met - a.s.met)[0];
+    const best = cands.filter((x) => !chosen.includes(x)).map((x) => ({ x, s: pairScore(names, ctlFacts, [...chosen, x], manual) })).filter((y) => y.s.met > cur.met).sort((a, b) => b.s.met - a.s.met)[0];
     if (!best) break;
     chosen.push(best.x); cur = best.s;
   }

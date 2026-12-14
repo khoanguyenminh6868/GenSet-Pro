@@ -45,6 +45,7 @@ import * as ET from "./engine-traits.mjs";
 import { variantFamily } from "./engine-variant.mjs";
 import * as CM from "./ctl-module.mjs";
 import * as CR from "./ctl-req.mjs";
+import * as CMAN from "./ctl-manual.mjs";
 import { readOneSource, oneSourcePick, COND_COLS as ONE_COND_COLS } from "./one-source-rules.mjs";
 import * as SE from "./std-engine.mjs";
 import * as SC from "./std-ctl.mjs";
@@ -4010,7 +4011,7 @@ export function lowestCtlRows(models, facts, suppliers, hsmtText, kinds) {
   const names = hsmtCommNames(hsmtText);
   if (!names.length || !models.length) return null;
   const need = ctlKindNeed(hsmtText), named = ctlFuncsNamed(hsmtText);
-  const modFacts = CM.moduleFacts(suppliers), byMake = new Map();
+  const modFacts = CM.moduleFacts(suppliers), byMake = new Map(), manIdx = CMAN.manualIndex(suppliers);
   for (const m of models) {
     const all = factsFor(facts, "controller", m), x = CAT.controllersIn(m).find((y) => y.model);
     if (!all.length || !x) continue;
@@ -4027,7 +4028,8 @@ export function lowestCtlRows(models, facts, suppliers, hsmtText, kinds) {
       const kind = CM.kindOf(kinds, sheet) || CM.kindOf(kinds, m);
       if (need === "sync" ? kind !== "sync" : need === "amf" ? kind && kind !== "amf" : false) continue;
       const keys = new Set([CAT.keyOf(m), ...list.map((f) => CAT.keyOf(f.sheetModel || ""))].filter(Boolean));
-      const bp = CM.bestPair(names, list, CM.compatModules(list, keys, modFacts, ctlKeys), modFacts);
+      // Kết luận manual của đúng tờ (comap-manual-ket-luan): có sẵn → đạt; cần mô-đun / không có / cần xác nhận → dòng datasheet không đủ.
+      const bp = CM.bestPair(names, list, CM.compatModules(list, keys, modFacts, ctlKeys), modFacts, CMAN.manualPairOf(manIdx.get(CAT.keyOf(sheet))));
       const make = x.brand || "?", rows = byMake.get(make) || [];
       if (!rows.some((r) => CAT.keyOf(r.model) === CAT.keyOf(sheet))) rows.push({ model: sheet, kind, step: CM.ctlRank(sheet, kind, need), ...bp, fn: ctlProofOf(list, named) });
       byMake.set(make, rows);
@@ -4754,7 +4756,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
   };
   // Bộ điều khiển + mô-đun truyền thông (bdk-mo-dun PR 2, Khoa 20/11/2026; ctl-module.mjs): the modules' facts, and the modules
   // a controller (its facts) may take.
-  const modFacts = CM.moduleFacts(suppliers), ctlOptRows = CM.optionRows(suppliers);
+  const modFacts = CM.moduleFacts(suppliers), ctlOptRows = CM.optionRows(suppliers), manIdx = CMAN.manualIndex(suppliers);
   const compatOf =(model, list) => CM.compatModules(list, new Set([CAT.keyOf(model || ""), ...list.map((f) => CAT.keyOf(f.sheetModel || ""))].filter(Boolean)), modFacts, ctlKeys);
   // Q1 (Khoa 20/11/2026: "Ok cho khuyến nghị"): the other controllers of the same make that the configuration's controller
   // line offers ("Deepsea DSE7320, DSE7420, DSE6120..."), each with a datasheet, scored with its best modules by code on the
@@ -5507,6 +5509,9 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       ctlAlternatives(c, result.requirements || []);
       // A function the controller's manual lists as optional / configuration-dependent: "confirm" with the manual's line (bdk-manual-2).
       CM.ctlOptions(c.checks.filter((y) => y.group && y.part === "controller"), ctlF, ctlOptRows);
+      // Kết luận đọc manual của ĐÚNG model (ctl-manual.mjs, comap-manual-ket-luan): chưa rõ → đạt / không đạt / cần xác nhận; đạt mà manual
+      // ghi cần mô-đun / không có → cần xác nhận (manual trái datasheet). Tên trơn / không đời không có khoá manual.
+      CMAN.manualChecks(c.checks.filter((y) => y.part === "controller" && !isTraitCtlItem(y)), manIdx.get(CAT.keyOf(ctlModelOf(c.controller))), { stash: CM.stash });
     } else if (c.controller) { delete c.controller.modules; delete c.controller.alternatives; delete c.controller.altLine; }
     if (groups.size) c.checks = c.checks.flatMap((x) => {
       if (!x.group) return [x];
@@ -5839,8 +5844,9 @@ export function scoreOf(c, reqs = []) {
     // A function the manual lists as optional (ctlOption) still counts as unclear: whether this unit has it is the open point.
     // Số của NCC KHÁC cùng model (stdOther, #1339 "theo NCC khác, cần xác nhận") cũng tính như chưa rõ (Khoa 08/12/2026): nguồn của chính cấu hình chưa ghi.
     for (const p of x.parts?.length ? x.parts.map((q) => ({ ...q, unverified: q.unverified || x.unverified })) : [x]) {
-      // ComAp ghi không đời (ctlGen, comap-tach-doi): "cần xác nhận đời" cũng tính như chưa rõ.
-      if (p.status === "not_met") n[g][0]++; else if ((p.status !== "confirm" || p.ctlOption || p.stdOther || p.ctlGen) && (p.status !== "met" || p.unverified)) n[g][1]++;
+      // ComAp ghi không đời (ctlGen, comap-tach-doi): "cần xác nhận đời" cũng tính như chưa rõ. Manual ghi cần mô-đun / dongle / tuỳ cấu hình
+      // hay trái datasheet (ctlManual.open, comap-manual-ket-luan): cũng như chưa rõ.
+      if (p.status === "not_met") n[g][0]++; else if ((p.status !== "confirm" || p.ctlOption || p.stdOther || p.ctlGen || p.ctlManual?.open) && (p.status !== "met" || p.unverified)) n[g][1]++;
     }
   }
   for (const r of reqs) if (!seen.has(norm(r.item)) && !confirmKindOf(r)) n[groupOf(r)][1] += r.parts?.length || 1;
@@ -9140,7 +9146,7 @@ export function openItemsOf(c, reqs = []) {
     seen.add(norm(x.item));
     if ((x.level || byItem.get(norm(x.item))?.level) === "option") continue;
     const ps = x.parts?.length ? x.parts.map((q) => ({ ...q, unverified: q.unverified || x.unverified })) : [x];
-    const open = ps.filter((p) => p.status !== "not_met" && (p.status !== "confirm" || p.ctlOption || p.stdOther || p.ctlGen) && (p.status !== "met" || p.unverified));
+    const open = ps.filter((p) => p.status !== "not_met" && (p.status !== "confirm" || p.ctlOption || p.stdOther || p.ctlGen || p.ctlManual?.open) && (p.status !== "met" || p.unverified));
     if (!open.length) continue;
     out.push(x.parts?.length && open.length < ps.length ? `${x.item} (${open.map((p) => p.item).join(", ")})` : x.item);
   }
