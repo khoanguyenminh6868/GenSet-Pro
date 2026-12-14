@@ -45,6 +45,10 @@ test("altFillOf: mỗi dòng một danh sách đủ công suất của CHÍNH d�
   assert.match(md, /cần ≥ 55 kVA \(dòng chỉ ghi 44 kW \(liên tục\), quy đổi theo cosφ 0,8 = 55 kVA, chỉ để chọn đầu phát\)/);
   assert.match(md, /Dòng khác không ghi đầu phát \(ngoài 30 dòng trên\): danh sách chung/);
   assert.doesNotMatch(md, /"rows"/);
+  // Hai dòng trên mức HSMT (43, 44 kVA) cùng nhận M50 dựng lại từ makerAt: alt-fill.json chỉ một mục M50, `rows` ghi cả hai dòng.
+  const E44 = row("e", 5, "E44", null, { prime: { kVA: 44 } }), h = fill([DP, E44, ...OFF]);
+  assert.equal(new Set(h.cands.map((c) => c.model)).size, h.cands.length, h.cands.map((c) => c.model).join(", "));
+  assert.deepEqual(Object.keys(h.cands.find((c) => c.model === "M50").rows).length, 2);
 });
 
 test("altFillOf: dòng 1 pha chỉ ghi kW → không quy đổi, không ứng viên; dòng ngoài 30 dòng → danh sách chung", () => {

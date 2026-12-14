@@ -7030,7 +7030,9 @@ export function altFillOf({ top = [], rows = [], need = null, makerList = [], ma
     return [...o.slice(0, nOff), ...s.slice(0, max - nOff)].sort((a, b) => a.u - b.u).map((x) => x.c);
   };
   const general = pick(need.kva), out = [], rowsOf = new Map();
-  const add = (c, key, i) => { if (!out.includes(c)) out.push(c); if (key) (rowsOf.get(c) || rowsOf.set(c, {}).get(c))[key] = i; };
+  // One entry per alternator and source (the makers' list at another kVA is built anew: same model, other object).
+  const idOf = (c) => [CAT.keyOf(c.model), c.src?.kind, c.src?.supplierId, c.src?.n].join("|"), byId = new Map();
+  const add = (c0, key, i) => { const id = idOf(c0); if (!byId.has(id)) { byId.set(id, c0); out.push(c0); } const c = byId.get(id); if (key) (rowsOf.get(c) || rowsOf.set(c, {}).get(c))[key] = i; };
   const tg = targets.map(({ u, ...t }) => {
     // A row writing no power at all (out of candidates' band in a real run): the HSMT's kVA, as before.
     const k = rowKvaNeed(u, { phase }) || { kva: need.kva, why: "dòng không ghi công suất, theo mức HSMT" };
