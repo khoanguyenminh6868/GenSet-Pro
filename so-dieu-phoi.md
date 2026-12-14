@@ -24,9 +24,8 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 |---|---|---|---|
 | (không PR) | 2806C = điện tử | session_011tAj4PzMgH9SX7EtMbDbzB | chờ #1696 merge rồi nhắn làm |
 | #1696 | 87 tờ Perkins | session_011tAj4SAfr2R4hjyDWmfAoi (trang-thai/perkins-87-sua.md) | soát KHÔNG ĐẠT 5c05463f (dữ liệu đúng; 33 dòng 1104D-44TG2 mở oan): đang sửa "tờ hãng thắng ở nén / dung tích" + đo lại → soát phần sửa → merge |
-| #1666 / #1667 | web đợt 6 | session_011tAj4Sbcn7EVdjb8hK3WNe (mở lại) | soát lần 3 chỉ còn lỗi hãng tecgen / sunkings; đang sửa + đo lại → soát phần sửa; ĐẠT: merge #1666, đổi base #1667 sang main, rồi nhắn …SXvn7 đo #1701 |
+| #1666 / #1667 / #1717 | web đợt 6 (56c26f54 / beb702c0); điện áp (893bfebd) | xong | đang soát lại (soat-1666-1667-1717-sua); ĐẠT: merge #1666, đổi base #1667 sang main, merge, rồi nhắn …SXvn7 đo #1701 |
 | #1692 / #1693 / #1714 / #1715 | công suất 10 dòng; sửa nhỏ; 416 V + tên đôi; comappower | tác giả #1692 / #1693: …N7C8p | đang soát session_011tAj4RNpp7scppW4wErzSi (soat-sua-ncc-1512) |
-| #1717 | điện áp | session_011tAj4RbfyZ1zSn61ggKEN2 (trang-thai/dien-ap-sua.md) | Khoa 15/12 đồng ý P = 5, 380 / 400 / 415, 1 pha 0 điểm; đang đo → soát lại |
 | #1713 / #1726 | lees, fg-wilson, genesal… (07bb6239); voltgent, powerpack (d00477c3) | xong, đã đóng | đang soát (soat-1713-1726) |
 | (chưa có PR) | ô lọc công suất động cơ + khí thải (không ô nào mất chữ) | session_011tAj4ScUNVBWeZXDi2djnT (loc-dong-co-cs) | đang làm → soát |
 | (chưa có PR) | số hãng tiếp: Perkins, Mitsubishi, 1.188 mục, nước làm mát | session_011tAj4P6Ct8yaLK9VWNDpLo (so-hang-tiep) | đang làm → soát |
