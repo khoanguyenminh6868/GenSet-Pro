@@ -1,0 +1,38 @@
+{
+ "ncc": "koten-power",
+ "url": "https://img.35cloud.cn/30012/KI20D5%20Data%20Sheet.pdf",
+ "sha256": "b50dabe8181bb9ec70da92d44cdd645b96422f4687c0b9f7d38eb4e54149683f",
+ "shaQueue": "b50dabe8181bb9ec70da92d44cdd645b96422f4687c0b9f7d38eb4e54149683f",
+ "shaDiff": false,
+ "bytes": null,
+ "pages": 1,
+ "tesseract": "tesseract 5.5.0",
+ "passes": {
+  "A": "dpi A (≤ 300, cạnh dài ≤ 3600), gray, --psm 6, eng",
+  "B": "dpi B (≤ 450, cạnh dài ≤ 5400, ≥ 1,3 × A), gray, --psm 4, eng",
+  "C": null
+ },
+ "pageMeta": [
+  {
+   "page": 1,
+   "dpi": {
+    "A": 300,
+    "B": 450
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 11.9
+   },
+   "A": {
+    "w": 2481,
+    "h": 3508
+   },
+   "B": {
+    "w": 3721,
+    "h": 5262
+   },
+   "rotated": 0,
+   "sec": 6
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+© Residential Energy Storage
+
+   Features
+
+© Rated voltage: 3P/N/PE220-240V/380-415V                                                               ——
+© Flexible capacity expansion 5-60kwh
+
+e Optimized self-generation and self-consumption
+
+Se
+© Support for up to 12 units in parallel
+e Integrated design of energy storage and inversion
+e Lithium iron phosphate battery cell with high safety and a long service life                                    ——S——oo>SE
+. Stacked design for easy installation and separate maintenance                                                ————
+
+> INTELLIGENT ENERGY STORAGE SYSTEMS                                                                  “tutaomene
+© Protection class: Ip55
+© System operation efficiency: 95%                                                                                .
+
+   Features
+
+This product integrates a power conversion system (PCS), batteries, a battery management system (BMS), thermal
+
+management, power distribution, and fire protection, adopts single-serial design, and enables zero damage of
+
+parallel connection. Meanwhile, harmonic governance, reactive compensation, and three-phase imbalance   Application Scenarios
+governance are integrated to realize peak-load shifting and peak load and frequency modulation. Multiple cabinets
+
+can be directly connected in parallel to expand the capacity of the energy storage system and allow plug-and-play.
+
+A Liquid- or Air-Cooled Energy Storage System can be Selected
+e The air-cooled system has battery clusters, modules, and all cells connected in parallel with air
+supply design. The temperature difference is 3°C
+
+e The liquid-cooled system integrates cooling, multistage piping, and the parallel connection of the
+same type of runner. The temperature difference is less than 3°C
+
+e The three-layer BMS architecture, consisting of general, master, and slave control, is compatible
+with multiple mainstream communication protocols
+
+  Product Advantages
+
+» Multiple measures for fire prevention: 2+2 fire prevention and control and suppression measures, module- and box-level
+fire protection, as well as gas fire protection and water fire protection
+
+Safe and Reliable              » Voltage tolerance up to DC5,000V, no breakdown, a multilayer disconnection protection mechanism, and thermorunaway
+requirements stricter than the standards of Underwriters Laboratories Inc.
+
+°
+» Support for LVRT/HVRT and strong adaptability to power grid
+» Active and passive islanding detection
+
+» Three- or two-level topology available and maximum efficiency > 98%
+
+» Fast power response, +100% charge/discharge conversion < 25ms, and faster dispatch                                                                                             Peak-valley Arbitrage                                                                     Standby Power Supply
+> Support for 1.1-times long-term overload and 1.2-times short-term overload                                                                          Peak-valley arbitrage is achieved by charging when the                   Emergency power supply is available to ensure the
+.                          » Off-grid voltage/frequency (V/F) output, virtual synchronous generators (VSGs), and black start                                                                       electricity price is low and generating when the                      uninterrupted operation of vital loads.
+Intelligent and              >» Support for multiple charging and discharging modes, such as constant voltage, constant current, constant AC power,                                                  electricity price is high to reduce the cost of electricity.
+Efficient                            and constant DC power
+°                                          » Advanced neutral point offset technology, effectively reducing DC ripple voltage
+» Fault recording/waveform reading and analysis as well as fast fault location
+» Integration of communication ports, such as RS485, Ethernet, Ethernet for control automation technology (EtherCAT),
+and controller area network (CAN)                                                                                                                               Off-grid Operation                                                               Portable Power Supply
+-                                  The product integrates PV power generation, energy                The product is suitable for outdoor or indoor use and
+                                                                                                  storage, and charging, and adopts distributed PV power                   provides off-grid power supply for emergency relief,
+» Integrated design, low deployment requirements, and ready to use                                                                                      generation  to ensure the stable  electricity  supply to                    medical rescue, outdoor operation, or outing.
+» PCS and battery (air-cooled) water-cooled, high power and energy density, and a small area                                                                                 users,  including car charging piles and users in remote
+Economic              » This product is composed of standardized building block-like modules, which can be connected on demand, easily                                         areas.
+fe.                                                  maintained, and added to expand the system capacity
+\        » Multiple units can be connected in parallel at will
+
+17 | Wanon                                                                                                                                                                                                                                                    Wanon | 18

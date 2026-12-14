@@ -1,0 +1,75 @@
+7° TEKSAN
+
+TJ 10000 HD-PE
+MAXIMUM LOAD                                                                                                                             10.000 W
+Average Load                                                                                                                                  6.000 W
+Optimized Load Range                                                                                                                    6.000 - 10.000 W
+Nominal Output Voltage                                                                                                                        48 VDC
+AC Output Power (optional)                                                                                                                   250 - 9.000 VA
+ENGINE
+Make                                                                                                                                                        Perkins
+Model                                                                                                                                                                  1103A-33TG
+Output Power at 1800rpm                                                                                                                     32,2 kW
+Cooling Type                                                                                                                                     Water
+Operating Speed                                                                                                                            1300-2000 rpm
+Fuel                                                                                                                                                           Diesel
+Standard Maintenance Interval                                                                                                           500 hours
+Increased Maintenance Interval (opt.)                                                                                                     1.000 hours
+ALTERNATOR
+Technology                                                                                                                             Brushless Synchronous
+Model                                                                                                                                          TAL042 C
+Output Power at 1800rpm                                                                                                                      30 kW
+BATTERY
+Technology                                                                                                                                                  Li-lon
+Type                                                                                                                                                        LiFePO4
+Nominal Capacity                                                                                                                              1.600 Ah
+Rated Voltage                                                                                                                                    48 V
+DoD (Depth of Discharge)                                                                                                                        80%
+Cycle Life (25 °C@80%DoD)                                                                                                                    5.000
+Maintenance Requirement                                                                                                                       No
+Running Temperature (°C)                                                                                                                   -15 to 45/-10 to 55
+SIZE
+LFP
+Weight                                                                                                                                                       2800
+Dimensions (WxLxH)                                                                                                                                                            1607x2800x2160
+EXPECTED PERFORMANCE VALUES (LOAD)                                                6,0 kW                                                                                      10,0 kW
+Battery Discharge Time (hours)                                                                   9                                                                                               54
+Battery Charge Time (hours)                                                                     44                                                                                              48
+Battery Cycle per Day                                                                           1,79                                                                                             2,36
+Expected Battery Life (years)                                                                     7                                                                                               5/1
+Genset Running Hours per Day (hours)                                                          8,6                                                                                             11,4
+Fuel Consumption per Day (liters)                                                               51,2                                                                                             81,9
+Fuel Transfer Period (days)                                                                                19                                                                                                           12
+HYBRID + SOLAR SYSTEM
+Recommeded Solar Power (kWp)                                                                                                               25,6
+Number of Solar Panels (pcs)                                                                                                                                    64
+Genset Running Hours per Day (hours)                                                          54                                                                                              8,2
+Fuel Consumption per Day (liters)                                                              31,1                                                                                             53,9
+Fuel Transfer Period (days)                                                                             32                                                                                                       18
+Solar Energy Rate (%)                                                                            51,1                                                                                              37
+Expected Battery Life (years)                                                                    98                                                                                              6,8
+Standard Features
+
+DC Power Distribution                                                                                             Communication Interface                             RS232/ RS485
+
+Critical loads (BLVD)                         3x63A, 2x32A, 2x16A                                     System Operating Temp. Range                     0°C/+45°C
+
+Non-critical loads (LLVD)                    1x63A, 2x32A, 2x16A                                     Remote Monitoring/Control                         2G/3G/4G/Ethernet
+Internal Fuel Tank                                   800 litres                                                        Location Tracking                                        GPS
+
+Optional Features
+230V AC Output                                                         250VA- 6.000VA                                                Solar Energy Kit -1 (panel, MPPT charger, fusebox)
+Residual Current Protection                                   For 230V AC circuit                                                                                     6,4 kWp optimized for TJ3000
+Auto-Transfer Switch                                        Auto-Transfer Board                                                                            12,8 kWp optimized for TJ6000
+Free Contacts for External Signals                        8 Inputs / Outputs                                                                                  25,6 kWp optimized for TJ10000
+Increased Operating Temp. Range                            -20°C /+55°C                                                   Solar Energy Kit -2 (panel, MPPT charger, fusebox)
+Load Priority Selection                                        Critical / Non-critical                                                                               Can be optimized acc. to the project req.
+Increased Maintenance Interval                           1.000 hours                                               IP Protection Class                 Can be optimized acc. to the project req.
+External Fuel Tank                                              up to 5000 liters                                          Super Silent Cabinet               Can be optimized acc. to the project req.
+External Battery Capacity                                    up to 2000Ah                                              Dust Filters                           Can be optimized acc. to the project location
+Multiple User Support                                        Power measurement per user                         Improved Security                 Can be optimized acc. to the project location
++90444 8576
+www.teksan.com
+
+info@teksan.com
+

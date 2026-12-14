@@ -1,0 +1,58 @@
+© AC Energy Storage for Industrial and Commercial                       © Large Energy-Storage Containers
+
+purposes
+
+ cont Features
+eatures
+
+Product name:                   DC liquid- or air-cooled energy-storage containers
+OCI eh                      BEES CHESS                                                                                                                                                                           Rated energy:                   2MWh@0.5C-5.2MWh@0.5C
+Rated power:                      Support for 100kW or other external power                                                                                                                                     Rated output voltage:         900-1,500V DC
+.                     -,               -    of    0,                                                                                                                                                                                                                                                               we
+
+Rated output voltage:                380-400V AC (-15%-10%)                                                                                                                                                                                              Cell specification:                 220-320Ah.-—"
+
+.                                                                                                                                                                                                                                                               ‘Sole |            —S"            ee
+Gees ES          UI 2                                                                                                                                                                                                   Core type:                          Lithium ferro-phosphate (LFP)                                     =          p                     hal
+Cell specification:                 280AH                                                                                                                                                                                     Sheraiing aeenetr        0-50°C                                                             —         4                   Fe «=
+
+sap                                                                                                                                                                                                                                                               —           —-                »
+
+Core type:                           Lithium ferro-phosphate (LFP)                                                                                                                                                          Bechesiam ioe | AOGIPS                                                               eet | ae
+
+Thermal management mode: _Liquid- or air-cooled                                                                                                                                                   Communication method:     CAN, 485, and TCP/IP
+
+Protection level:                    Ip54                                                                                                                                                                                            Thermal management mode: Liquid- or air-cooled
+Safety class:                       B                                                                                                                                                                                    Protection level:                Ip54
+Access method:                    3P3W/3P4W                                                                                                                                                                              Functional safety:              Class B
+
+Maximum system efficiency: 91%
+  Application Scenarios
+  Application Scenarios                                                                                                                            Power Supply Side Energy Storage
+
+System Frequency Modulation                                  Smooth Output
+The frequency modulation response of the energy        New-energy generation has the characteristics of
+
+randomness, intermittency, and fluctuation. Energy-
+
+.                                                                                                                                           storage system is in milliseconds, which can reduce the                        5              y
+Peak-valley Arbitrage                                                                                                                           impact of load fluctuations on the grid and improve grid            storage devices can promise smooth and controllable
+output, upon electricity storage, and meet the
+
+Peak-valley arbitrage is achieved by charging when the electricity price is low and generating when the electricity price is high                                              stability.                                                                 requirements of grid connection.
+to reduce the cost of electricity.
+
+Peak-load Shifting                                                     Reduce Wind and Solar Energy Curtailment
+The contradiction of electricity consumption is alleviated             The electricity of solar and wind power plants is stored
+
+Dynamic Capacity Expansion                                                                                                                     during the peak. The utilization of transmission and             in the peak period and transmitted to other periods for
+Industrial users can store energy in the low load and discharge in the peak load to reduce the overall load and achieve dynamic                                                  distribution lines is reinforced, and the pressure of the                grid connection to strengthen energy utilization.
+capacity expansion and cost reduction.                                                                                                                                                    grid is reduced.
+(3)   Intraday Peak Regulation
+Standby Power Supply                                                                                                            This product charges when the electricity price is low
+(3)   Emergency power supply is available to ensure the uninterrupted operation of vital loads.                                                                                             and generates power when the electricity price is high in
+
+order to reduce the start and stop of thermal power
+generating units and enhance efficiency.
+
+19 | Wanon                                                                                                                                                                                                                                                           Wanon |20

@@ -1,0 +1,27 @@
+\ 7/TEKSAN
+and Control from
+Any Device Via Internet
+L100
+Battery Pack
+—f                             3                  Mac
+=_                  Inverter
+\                                                             Hybrid Control Device
+4
+How It Works
+m@ The main power supply is the central grid.
+m@ Incase of any grid outage, the load is powered from batteries for up to 8 hours.
+@ If the grid outage continues for more than 8 hours, the diesel generator starts up automatically and continues
+to supply the load. While the generator supplies the load, it charges the storage batteries at the same time.
+m@ When the grid power comes back, the generator stops and automatically transfers the load to the grid.
+m@ Batteries are fully charged with the grid.
+m@ Grid-generator changeover operates trouble-free and does not cause fluctuation.
+UNSTABLE GRID AREAS
+fAverageload =| KW
+[Maximum Permanentload | KW ||
+[BatteryCapacity | SAN |S 800—“ss|_ Sto (#=| S800
+jocPower Kw |
+fFulTank tS c—“$ C| Ss |S t00T
+.          jocPower wt HE
+S,
+‘
+oe

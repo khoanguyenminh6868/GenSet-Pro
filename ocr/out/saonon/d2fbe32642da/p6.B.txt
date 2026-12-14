@@ -1,0 +1,78 @@
+A grid-connected micro-grid is a mode that interconnects with the external grid and exchanges electricity. When the
+external grid fails, the micro-grid can quickly switch to the off-grid mode to ensure the stability of power supply.
+
+The grid-connected micro-grid can convert DC current produced by wind turbines and PVs into AC current with the                                  Residential energy storage refers to energy storage systems for home users.
+
+same voltage amplitude, frequency, and phase as those of the main grid, and interconnect with the main grid. The                                     Residential energy storage system is usually installed in combination with a PV system to provide electricity to home
+flexibility of this power generation system lies in that when renewable energy is abundant, the micro-grid system                                 users. During the day, PV-generated power is first supplied to meet the local load, while the surplus energy is stored
+supplies power to the AC load while sending surplus electricity to the main grid to obtain profits. When renewable                                 in the battery. Additional surplus energy, if any, can be selectively supplied to the grid. During the night, the battery
+energy is insufficient, electricity can be obtained from the main grid to power the load.                                                                             discharges to meet the local load, when the PV system cannot generate power.
+
+GRID-CONNECTED
+
+oa) Communications
+=                                                               Current
+CMS
+i]
+
+Zeo<Iy                                                                                                             |
+TS     a
+
+P<                                                               T                                          T                                              r                                      T
+
+ba                                  |                         I                         |                       |
+
+.~
+
+Grids
+
+|                                                     |
+[ll          L          | [et          L
+Energy Converter                          PV inverter                            Controller                       Energy Converter
+
+Loads
+
+ay
+[a
+
+Wind Turbines                      Solar Panels                                    Gensets           Energy Storage Battery
+
+PVs supply electricity for the electrical                                 The energy storage battery supplies electricity
+devices and energy storage batteries                                 to the electrical devices through the inverter
+
+Low Cost and Reliable Power Supply
+
+A micro-grid is connected to the main grid, and when its power generation is insufficient, it can obtain power from the main
+
+grid, so the system does not need to be equipped with energy storage devices, which can reduce the system cost and
+
+ensure the reliability of power supply.
+
+Environmental Protection
+
+a       The use of renewable energy to generate electricity neither consumes carbon fossil resources, nor generates greenhouse
+
+gases or pollutants.
+
+Reduce the Pressure of the Main Grid and Maintaining the Stability of the Main Grid                                                                          Be Clean and Environmentally Friendly and Stable Power Supply
+
+A micro-grid system distributed in multiple outlets can provide local users with electricity and share part of the burden of                                   wh      Residential energy storage solutions features a higher proportion of green electricity consumption, which can reduce
+
+electricity supply, thus regulating the peak load of the main grid and relieving the transmission and distribution burden of                                                  electricity expenses and ensure the stability of power supply for users in extreme weather conditions.
+
+the main grid.
+
+Electricity Independence                                                                                                   Flexible and Efficient        .                    7                  7            a
+Regardless of the battery charge status, a grid-connected micro-grid system requires no energy storage devices and                                                 Energy storage systems can dynamically absorb and store electricity from and supply electricity to the generation side or
+
+supplies power to and obtains power from the main grid anytime.                                                                                                                   the grid to change the synchronization of electricity production, transmission, and use, thus turning the real-time balanced
+rigid" power system more "flexible" and effectively improving power quality and efficiency.
+
+Electrochemical energy storage routes are adopted for ES systems, which boast flexible installation scale, a mature
+
+Grid-connected micro-grid systems are widely applied in all kinds of buildings, urban communities, or places with                                           industry chain, and easy mass production, promotion, installation, operation, and maintenance.
+
+(Q)     Easy to Install and Convenient to Operate and Maintain
+abundant renewable energy, such as deserts and coastal areas.
+
+09| Wanon                                                                                                                                                                                                                                     Wanon | 10

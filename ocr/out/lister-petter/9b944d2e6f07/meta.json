@@ -1,0 +1,59 @@
+{
+ "ncc": "lister-petter",
+ "url": "https://listerpetter.com/wp-content/uploads/2025/10/G-Drive-Engine-Jupiter-Range-Guide1.pdf",
+ "sha256": "9b944d2e6f07401deb404bf708add7972512b3a0a9206221094d89654f8a3454",
+ "shaQueue": "9b944d2e6f07401deb404bf708add7972512b3a0a9206221094d89654f8a3454",
+ "shaDiff": false,
+ "bytes": null,
+ "pages": 2,
+ "tesseract": "tesseract 5.5.0",
+ "passes": {
+  "A": "dpi A (≤ 300, cạnh dài ≤ 3600), gray, --psm 6, eng",
+  "B": "dpi B (≤ 450, cạnh dài ≤ 5400, ≥ 1,3 × A), gray, --psm 4, eng",
+  "C": null
+ },
+ "pageMeta": [
+  {
+   "page": 1,
+   "dpi": {
+    "A": 69,
+    "B": 104
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 4.64
+   },
+   "A": {
+    "w": 3566,
+    "h": 2420
+   },
+   "B": {
+    "w": 5375,
+    "h": 3647
+   },
+   "rotated": 0,
+   "sec": 4
+  },
+  {
+   "page": 2,
+   "dpi": {
+    "A": 69,
+    "B": 104
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 8.46
+   },
+   "A": {
+    "w": 3566,
+    "h": 2420
+   },
+   "B": {
+    "w": 5375,
+    "h": 3647
+   },
+   "rotated": 0,
+   "sec": 9
+  }
+ ]
+}

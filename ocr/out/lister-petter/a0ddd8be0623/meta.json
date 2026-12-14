@@ -1,0 +1,59 @@
+{
+ "ncc": "lister-petter",
+ "url": "https://listerpetter.com/wp-content/uploads/2025/10/Petrol-Genset-catalogue-2024.9.pdf",
+ "sha256": "a0ddd8be0623354523b24a77814763685c442deab6b3c888e1bf9163b60a840f",
+ "shaQueue": "a0ddd8be0623354523b24a77814763685c442deab6b3c888e1bf9163b60a840f",
+ "shaDiff": false,
+ "bytes": null,
+ "pages": 2,
+ "tesseract": "tesseract 5.5.0",
+ "passes": {
+  "A": "dpi A (≤ 300, cạnh dài ≤ 3600), gray, --psm 6, eng",
+  "B": "dpi B (≤ 450, cạnh dài ≤ 5400, ≥ 1,3 × A), gray, --psm 4, eng",
+  "C": null
+ },
+ "pageMeta": [
+  {
+   "page": 1,
+   "dpi": {
+    "A": 36,
+    "B": 54
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 2.21
+   },
+   "A": {
+    "w": 3544,
+    "h": 1262
+   },
+   "B": {
+    "w": 5316,
+    "h": 1893
+   },
+   "rotated": 0,
+   "sec": 5
+  },
+  {
+   "page": 2,
+   "dpi": {
+    "A": 36,
+    "B": 54
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 4.14
+   },
+   "A": {
+    "w": 3544,
+    "h": 1262
+   },
+   "B": {
+    "w": 5316,
+    "h": 1893
+   },
+   "rotated": 0,
+   "sec": 8
+  }
+ ]
+}

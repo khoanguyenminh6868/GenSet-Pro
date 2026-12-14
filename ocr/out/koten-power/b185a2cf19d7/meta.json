@@ -1,0 +1,59 @@
+{
+ "ncc": "koten-power",
+ "url": "https://img.35cloud.cn/30012/60HZ%20SDEC%20Series%20Silent%20Diesel%20Generator%20Set.pdf",
+ "sha256": "b185a2cf19d7c7d244e75e8f7f8fbd664d208cd46cb20269f259d8d547eb317f",
+ "shaQueue": "b185a2cf19d7c7d244e75e8f7f8fbd664d208cd46cb20269f259d8d547eb317f",
+ "shaDiff": false,
+ "bytes": null,
+ "pages": 2,
+ "tesseract": "tesseract 5.5.0",
+ "passes": {
+  "A": "dpi A (≤ 300, cạnh dài ≤ 3600), gray, --psm 6, eng",
+  "B": "dpi B (≤ 450, cạnh dài ≤ 5400, ≥ 1,3 × A), gray, --psm 4, eng",
+  "C": null
+ },
+ "pageMeta": [
+  {
+   "page": 1,
+   "dpi": {
+    "A": 300,
+    "B": 450
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 11.48
+   },
+   "A": {
+    "w": 2481,
+    "h": 3508
+   },
+   "B": {
+    "w": 3721,
+    "h": 5262
+   },
+   "rotated": 0,
+   "sec": 7
+  },
+  {
+   "page": 2,
+   "dpi": {
+    "A": 300,
+    "B": 450
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 11.04
+   },
+   "A": {
+    "w": 2481,
+    "h": 3508
+   },
+   "B": {
+    "w": 3721,
+    "h": 5262
+   },
+   "rotated": 0,
+   "sec": 7
+  }
+ ]
+}

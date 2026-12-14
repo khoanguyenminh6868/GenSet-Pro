@@ -1,0 +1,42 @@
+DIESEL GENSET                                                          DIESEL GENSET
+MRG                                                                        MRG
+
+5O0Hz3Ph400VPf0.8                                                                  6O0HzZ3Ph220VPf0.8
+General Specification                                                                 Engine Specification          Alternator Model                                                                                       General Specification                                                                 Engine Specification        Alternator Model
+                                     Standby power                      Prime Power                   Cons                                                                                                                                                                                        Standby power                      Prime Power                   Cons
+Open Type            Silent Canopy                                                                                     100%                 Engine Model                        MRG                                             Open Type            Silent Canopy                                                                                     100%                 Engine Model                        MRG
+kVA              kW              kVA              kW              (Lh)                                                                                                                                                                                     WA              kW              AN              kW              (Uh)
+M2SX                     M2SXS                  2                 1.6               1.9               1.5              0.83                    SH170FBD                       MRG-S2-2                                             M2SX6                   M2SX6S                24               19               214                17              0.96                   SH170FBD                       MRG-S2-2
+M3SX                     M3SXS
+M3SX6                   M3SX6S
+M5SX                     M5SXS                  5                  4                46               3.7               1.87                    SH186FBD                      MRG-S4-2
+M5SX6                   M5SX6S                5.5               44                5                 4                 2.1                     SH186FBD                      MRG-S4-2
+M11SX                   M11SXS               11.6              9.3              10.6              8.5                 5                        SH388BD                        MRG-S10
+
+M13SX6                   M13SX6S                13.8                11                 12.5                10                 5.1                         SH280BD                          MRG-S9-2
+M12SX                   M12SXS
+
+M45SX          M45SXS
+
+M40SX6                 M40SX6S               41                33              37.5              30                9.5                     SH4100BD                       MRG-S25
+M65SX6                   M65SX6S
+M65SX                     M65SXS
+M80SX6                 M80SX6S               80                64                75                60               20.4                    SH6105BD                       MRG-S50
+M85SX                   M85SXS                85                68                80                64               26.6                   SH4108Z-T3                      MRG-S70
+M105SX6               M105SX6S
+M100SX                 M100SXS
+M1258X         M4125SXS        425        400        115        92         38           SH4108Z-T3           MRG-S100                        M180SX6        M180SX6S        180        144        165        132        41.1           SH6121ZBD            MRG-S110
+M205SX                   M205SXS                206                165                188                150                 42                        SH6121BD                         MRG-S150                                               M300SX6                 M300SX6S               300               240               275               220                 52                       SH6121ZBD                        MRG-S185
+M300SX                 M300SXS               300              240              275              220              57.2                   SH6121ZBD                     MRG-S235
+M358SX6               M358SX6S              358              286              325              260              63.8                   SH6121ZBD                     MRG-S235
+
+M450SX6                 M450SX6S
+M415SX                  M415SXS               413               330               375               300               81.3                    SH6134ZBD                       MRG-S300
+
+M515SX6                M515SX6S               515               412               469               375               81.3                     SH6134ZBD                       MRG-S320
+
+M560SX6                     M560SX6S
+M500SX                  M500SXS               500              400               450               360               91.7                    SH6134ZBD                      MRG-S360
+
+M625SX                 M625SXS              625              500              563              450             125.6                 SH61346ZBD                     MRG-S450                                          M715SX6               M715SX6S
+

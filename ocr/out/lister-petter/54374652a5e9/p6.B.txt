@@ -1,0 +1,169 @@
+Model
+
+Engine Power(kW)
+Speed(rpm)
+
+No. of cylinders
+Displacement
+
+Bore (mm)
+
+Stroke (mm)
+
+SAE
+
+Fuel system
+
+Aspiration
+
+Cooling system
+
+Heat rejection (kw)
+
+Air intake flow (m’ /h)
+Max intake air restriction
+Max exhaust back pressure
+Fan size
+
+Emissions
+
+Aftertreatment
+
+EU Stage V
+
+LP311EVi1
+
+18.5
+
+3000
+
+1.1
+
+78
+
+78.4
+
+V-6.5
+
+HPCR, ECU
+
+Natural
+
+Water cooling
+
+14.5
+
+92.6
+
+Akpa
+
+10kpa
+
+F330
+
+EU stage V
+
+LP311EVi2
+
+18.5
+
+2200
+
+‘lel
+
+78
+
+78.4
+
+V-6.5
+
+HPCR, ECU
+
+Turbo
+
+Water cooling
+
+12.7
+
+127.7
+
+Akpa
+
+10kpa
+
+F330
+
+EU stage V
+
+LP322EVi1         LP322EVi2         LP430EVi1
+44.8                  55.8                  55.8
+2400                  2400                  2200
+
+3                      3                      4
+22                    2.2                    3.0
+94                     94                     94
+107                   107                    107
+
+V-7.5                \V-7.5                V-7.5
+
+HPCR, ECU          HPCR, ECU          HPCR, ECU
+
+Turbo             Turbo & Intercooler             Turbo
+Water cooling           Water cooling          Water cooling
+31.6                         38.1                         38.3
+278.8                       322.3                       348.5
+Akpa                        Akpa                        Akpa
+10kpa          10kpa          10kpa
+F450                        F450                       F490
+EU stage V            EU stage V            EU stage V
+
+EGR+DOC+DPF EGR+tDOC+DPF EGR+DOC+DPF
+
+-~
+
+8.0
+
+6.0
+
+4.0
+
+2.0
+
+0.0
+
+BUILT ON ALEGACY FOCUSED ON THE FUTURE
+
+LP311EVi1
+
+300.0
+oe                                                                                                                                                    250.0
+200.0
+150.0
+100.0
+50.0
+3000 2900 2800 2700 2600 2500 2400 2300 2200 2100 2000 1900 1800 1700 1600 1500 1400 1300 1200 1100 1000
+—®=— Engine power (kW) =@®== Torque (N-m)       Fuel consumption (g/kwh)
+Speed (rpm)                                    Engine power (kW)                                   Torque (N-m)                                Fuel consumption (g/kwh)
+3000                                                             18.5                                                              58.9                                                                254
+2900                                                             18.2                                                              60.0                                                                251
+2800                                                             18.1                                                              61.7                                                                248
+2700                                                             17.9                                                              63.3                                                                248
+2600                                                             17.8                                                              65.4                                                                247
+2500                                                             174                                                              66.4                                                                246
+2400                                                             17.1                                                              68.0                                                                245
+2300                                                             shi/                                                              69.3                                                                244
+2200                                                             16.4                                                              71.2                                                                243
+2100                               15.6                               70.9                                241
+2000                                                             14.9                                                              71.1                                                                238
+1900                                                             14.1                                                              70.8                                                                235
+1800                                13.4                                 71.1                                  232
+1700                                                             12.6                                                              70.7                                                                230
+1600                                                             11.9                                                              71.0                                                                228
+1500                                                             11.0                                                              70.0                                                                229
+1400                                                             10.2                                                              69.6                                                                231
+1300                                                              9.3                                                               68.3                                                                232
+1200                                                              8.5                                                               67.6                                                                233
+1100                                                              76                                                               65.9                                                                239
+1000                                                              6.6                                                               63.0                                                                244
+
+08

@@ -1,0 +1,45 @@
+HYBRID GENERATORS
+
+TECHNICAL SPECIFICATIONS
+
+TJ 3000 HD                                      TJ 6000 HD                       TJ 10000 HD
+MAXIMUM LOAD                                                                           3.000 W                                                                               6.000 W                                                     10.000 W
+Average Load                                                                                   2.000 W                                                                               4,000 W                                                      6.000 W
+Optimized Load Range                                                             1.000 - 3.000 W                                                                 3.000 - 6.000 W                                       6.000 -10.000 W
+Nominal Output Voltage                                                                                                                       48 VDC
+AC Output Power (optional)                                                          250 - 3.000 VA                                                                         250 - 5.000 VA                                              250 - 9.000 VA
+ENGINE
+Make                                                                 Perkins                                Deutz                                Perkins                                Deutz                              Perkins
+Model                                                          403D-11                         F2M-2011                         404D-22                         F3M-2011                     1103A-33TG
+Output Power at 1800rm                              10,3 kW                          15,0 kW                          21,6 kW                          23,3 kW                        32,2 kW
+Cooling Type                                                                  Water                                          Oil                                          Water                                          Oil                                        Water
+Operating Speed                                                                                                                            1300-2000 rom
+Fuel                                                                                                                                                      Diesel
+Standard Maintenance Interval                                                                                               500 hours
+Increased Maintenance Interval (opt.)                                                                                    1.000 hours
+ALTERNATOR
+Technology                                              Brushless Synchronous         Permanent-lVlagnet         Brushless Synchronous         Permanent-Magnet | Brushless Synchronous
+Model                                                       TALO40 D                   PMG140K/18-90                   TALO40 F                  PMIG140K/18-180                 TALO42 C
+Output Power at 1800rm                                                    9kW                                                                    18 kW                                              30 kW
+BATTERY
+Technology                                                                                                                                     Lead Acid/Li-lon                                                                                                       Lion
+Type                                                                                                            Lead Carbon / LiFeP04                                                                        LiFePO4
+Nominal Capacity                                                      500 Ah                                   500 Ah                                  1.000 Ah                                1.000 Ah                              1.600 Ah
+Rated Voltage                                                        48V
+DoD (Depth of Discharge)                                                                                                    80%                                                                                               80%
+Cycle Life (25 °C @ 80% DoD)                                                                               3.200 / 5.000                                                                                 5.000
+Maintenance Requirement                                                                                                                      No
+Running Temperature (°C)                                                                                                             -15 to 45/-10 to 55
+SIZE
+PERKINS                              DEUTZ                             PERKINS                              DEUTZ                            PERKINS
+carson | “? | carson | YP | carsow| 4? | canson | UP    uP
+Weight                      2313     1775     2348     1810     3267     2191     3307     2231         2800
+Dimensions (WxLxH)                                                              1506x2550x2000                                                                1506x2550x2000                                       1607x2800x2160
+
+Standard Features
+
+DC Power Distribution                                                       Communication Interface           RS232/ RS485
+Critical loads (BLVD)           3x63A, 2x32A, 2x16A                System Operating Temp. Range 0°C/ +45°C
+Non-critical loads (LLVD)      1x63A, 2x32A, 2x16A                 Remote Monitoring/Control        2G/3G/4G/Ethernet
+
+Internal Fuel Tank                  800 litres                                   Location Tracking                      GPS

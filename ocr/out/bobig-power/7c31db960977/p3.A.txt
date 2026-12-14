@@ -1,0 +1,71 @@
+FA BOBIG
+Fujian Bobig Electric Machinery Co., Ltd.
+Add:No.8 Jinye Road, Tiehu Industrial Zone, Fu'an, Fujian, China
+Open Version                                                                                                                  Open Version
+Overall size:N/A
+=            Si                                                            Weight: N/A
+' ao.         Tar                                                     Fuel tank: N/A
+—     i   | 4h
+io oe ee
+Soundproof Version                                                                                                                       Soundproof Version
+v               Overall size: = 2510*1100*1450mm(L*W*H)
+       g                      a =                 }                   Weight: < 1200 kg
+           an |           =    |          7                                      Fuel tank: 130L
+i             a 1
+L
+Controller specifications:
+- Manufacturer/Model: Deepsea/DSE7320 MkII
+“ Start power supply lock: Yes
+“ Operation mode:
+- Operate by soft key on the control panel or by the starter lock in case of control panel failure.
+- Automatically start the generator when the battery voltage of the BTS station is lower than the allowable threshold; The machine operates to supply power to
+charge the battery
+of the BTS station.
+* The control panel has control buttons:
+- Stop (Stop machine)
+~ Start (start)
+- Auto (Automatic start);
+- Manual (Manual start);
+- C/O (Close/open CB or relay...);
+- Set (Confirm setting mode...)
+- Up and down keys
+* Status indicator:
+- There is an LED to display the status:
++ Control panel operating status
++ Stop mode operating status
++ Auto mode operating status
++ C/O mode operating status
++ Manual mode operating status
++ Warning status
+* Generator indicator light: Yes
+* Emergency stop button: Yes
+“ Control panel: Digital
+* Operating temperature: From 0°C to 70°C
+* Continuous power supply voltage: 8-35V
+* Protection level: IP65
+* Measurement feature displays on LCD screen the parameters of the generator:
+- Generator voltage (V)
+- Generator frequency (Hz)
+- Generator current (A)
+- Power (kW, kVA, KVAr; kWh
+- Load %
+- Phase sequence
+- BTS battery voltage
+- Power factor;
+- Engine speed;
+- Machine operating hours
+- Machine starting times
+- Battery charging voltage;
+- Battery voltage;
+- Coolant temperature;
+- Lubricating oil pressure;
+- Fuel level
+“ Measurement function displays on LCD screen the parameters of the grid when connected to ATS:
+- Grid voltage (V)
+- Grid frequency (V)
+- Phase sequence
+* Automatic shutdown protection:
+- High/low generator voltage
+- High/low generator frequency
+- High/low battery voltage
+- High/low engine speed

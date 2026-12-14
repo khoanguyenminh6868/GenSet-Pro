@@ -1,0 +1,101 @@
+{
+ "ncc": "saonon",
+ "url": "http://www.saonon.com/vancheerfile/files/2019/6/20190627020759817.pdf",
+ "sha256": "b210fa4b579fa6ffeb2e023c6214f5d857beea0146bd5e04b3fa90188b5d4008",
+ "shaQueue": "b210fa4b579fa6ffeb2e023c6214f5d857beea0146bd5e04b3fa90188b5d4008",
+ "shaDiff": false,
+ "bytes": null,
+ "pages": 4,
+ "tesseract": "tesseract 5.5.0",
+ "passes": {
+  "A": "dpi A (≤ 300, cạnh dài ≤ 3600), gray, --psm 6, eng",
+  "B": "dpi B (≤ 450, cạnh dài ≤ 5400, ≥ 1,3 × A), gray, --psm 4, eng",
+  "C": "ảnh A, --psm 6, chi_sim+eng"
+ },
+ "pageMeta": [
+  {
+   "page": 1,
+   "dpi": {
+    "A": 214,
+    "B": 321
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 2.35
+   },
+   "A": {
+    "w": 3590,
+    "h": 2452
+   },
+   "B": {
+    "w": 5384,
+    "h": 3678
+   },
+   "rotated": 0,
+   "sec": 6
+  },
+  {
+   "page": 2,
+   "dpi": {
+    "A": 214,
+    "B": 321
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 9.73
+   },
+   "A": {
+    "w": 3590,
+    "h": 2452
+   },
+   "B": {
+    "w": 5384,
+    "h": 3678
+   },
+   "rotated": 0,
+   "sec": 11
+  },
+  {
+   "page": 3,
+   "dpi": {
+    "A": 214,
+    "B": 321
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 11.09
+   },
+   "A": {
+    "w": 3590,
+    "h": 2452
+   },
+   "B": {
+    "w": 5384,
+    "h": 3678
+   },
+   "rotated": 0,
+   "sec": 13
+  },
+  {
+   "page": 4,
+   "dpi": {
+    "A": 214,
+    "B": 321
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 6.43
+   },
+   "A": {
+    "w": 3590,
+    "h": 2452
+   },
+   "B": {
+    "w": 5384,
+    "h": 3678
+   },
+   "rotated": 0,
+   "sec": 16
+  }
+ ]
+}

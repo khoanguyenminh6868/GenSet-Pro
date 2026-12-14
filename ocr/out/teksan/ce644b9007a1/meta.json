@@ -1,0 +1,59 @@
+{
+ "ncc": "teksan",
+ "url": "https://www.teksan.com/Files/tj3000hd-perkins.pdf",
+ "sha256": "ce644b9007a1de9c0a867a5f2ee88818b1ba1b2bafb5cf92a474c79bdd4ecb30",
+ "shaQueue": "ce644b9007a1de9c0a867a5f2ee88818b1ba1b2bafb5cf92a474c79bdd4ecb30",
+ "shaDiff": false,
+ "bytes": null,
+ "pages": 2,
+ "tesseract": "tesseract 5.5.0",
+ "passes": {
+  "A": "dpi A (≤ 300, cạnh dài ≤ 3600), gray, --psm 6, eng",
+  "B": "dpi B (≤ 450, cạnh dài ≤ 5400, ≥ 1,3 × A), gray, --psm 4, eng",
+  "C": null
+ },
+ "pageMeta": [
+  {
+   "page": 1,
+   "dpi": {
+    "A": 300,
+    "B": 450
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 8.82
+   },
+   "A": {
+    "w": 2481,
+    "h": 3508
+   },
+   "B": {
+    "w": 3721,
+    "h": 5262
+   },
+   "rotated": 0,
+   "sec": 4
+  },
+  {
+   "page": 2,
+   "dpi": {
+    "A": 300,
+    "B": 450
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 14.97
+   },
+   "A": {
+    "w": 2481,
+    "h": 3508
+   },
+   "B": {
+    "w": 3721,
+    "h": 5262
+   },
+   "rotated": 0,
+   "sec": 9
+  }
+ ]
+}

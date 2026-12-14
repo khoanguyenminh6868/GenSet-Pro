@@ -1,0 +1,89 @@
+hh
+
+Built on a legacy,focused on the future
+
+1500rpm                                                                                                             1800rpm
+Typical generator                                                                                     Typical generator
+Grose                            Net                               set output (50Hz)                           —                            Net                               set output (60Hz)                  1500/1 800rpm
+:                            -                                                                           P                            ;                                                                     engine spee
+Model      Emission °gine power        engine power                                                     engine power        engine power                                                       9g       p
+Prime Standby Prime Standby         Prime             Standby         Prime Standby Prime Standby         Prime             Standby
+
+kWm = kWm- kWm         kWm kWe kVA kWe kVA kWm kWm~ kWm         kWm kWe kVA’ kWe~ kVA
+
+LP311EVG1 Stage V         11            12            10           11.1           8          10          8.8         11          132          15          12.2           14          9.6         12         10.6       13.2         Switchable
+LP322EVG1 Stage V        32            35            30           33.0          25         of           28          34           36            40           34             38           30        37.5         33          AN           Switchable
+LP322EVG2 Stage V        40            44          37.5          41.5          32         40          35          44           49            54          46.5          51.5          40          50          44          55           Switchable
+LP430EVG2 Stage V        49            54          46.5          51.5          40         50          44          55           54            60          515          By/ds)          45         56           50          62           Switchable
+LP311EG1 Stage           11           12           10          11.1          8         10         8.8        11         13.2         15         12.2         13.5        9.6        12        10.6       13.2        Switchable
+L[P429EG1_ Stage           27          30          25          28.0        22        28          24         30          30          33           28           31           24        30         26         32         Switchable
+LP432EG2 Stage           55          60         52.5         57.5        40        50         44         55          60          66         57.5         63.5         50       62.5        55        68.5        Switchable
+[P435EG2 Stage           T4          81          WE         78.5        60        78         64         80          74          81         71.5         78.5         64        80         70         88         Switchable
+L[P443EG3 Stage           78           86          73           81          66        83         72         90          86          95          81            90          72        90         79         99          Switchable
+[P443EG4 Stage          95          105          89           99          80        100        88        110         105         116         99           110         90       110        100        125         Switchable
+L[P443EG5 Stage          106         TT?         100          111         90        110        100        125         120         132         114          126         100      125        110        138         Switchable
+L[P443EG6 Stage          125         140         119          134        110       138        120        150         125         140         119          134        110       138        120        150         Switchable
+LP665EG1_ Stage          128         141          119          132         110       138        120        150         136         150         127          141         120       150        132        165         Switchable
+LP665EG2 Stage          140         155         131          146        120       150        132        165        150         165         141          156         132      165        144        180         Switchable
+LP665EG3 Stage          168         185         159          176        150       188        164        205         180         198         171           189         160 200        176        220         Switchable
+LP665EG4 Stage          186         205         177          196         160       200        176        220         205         226         196          217         180 200        176        220         Switchable
+LP689EG1_ Stage          185         204         179          198        160       200        176        220         205         226         199          220         180 225        196        245         Switchable
+|[P689EG2 Stage          195         228         189          222         180       225        196        245         235         259         229          253         200 250        220        275         Switchable
+LP689EG3 Stage          230         253         224          247        200       250        220       275        255         280        249          274         220 275       240       300         Switchable
+|[P689EG4 Stage            255           280           249            274          220        275         240         300          280           308           274            302           240 300         264         330           Switchable
+LP612EG1 Stage          280         308         270          298        250       313        272        340         307         338         297          328         280 350        308        385         Switchable
+|P612EG2 Stage            307           338           297            328          280        350         308         385          340           380          330            370           300 375         328         410           Switchable
+LP612EG3 Stage            340           380           330            370          300        375         328         410          340           380          330            370           300 38375         328         A10           Switchable
+[P613EG1 Stage          360         400         345          385        320       400        352       440        401         441         386          426         360 450        384        480         Switchable
+LP613EG2 Stage          401          441         386          426        360       450        392       490           /             /             /              /             /           /            /            /                  /
+LP613EG3 Stage          450         495         435          480        400       500        435        544          /             /             /              /             /           /            /            /                  /
+LP613EG4 Stage             /             /             /              /             /           /            /            /          450         495         435          480         400 500        435        544                /
+LP625EG1_ Stage          460         506         438         484        400       500       436       545          /             /             /              /            /           /            /           /          Changeable
+LP625EG2 Stage            520           572           498            550          460        575         504         630             i                /                /                 /               /             /              /              /            Changeable
+LP625EG3 Stage          572         629         550          607        510       638       556       695          /             /             ii              /            /           /            /           /          Changeable
+LP625EG4 Stage            622           684           600            662          560        700         612         765             /                /                /                 /                /             /              /              /            Changeable
+LP625EG5_ Stage            685           754           661             730          600        750         656         820             /                /                /                 /               /             /              /              /                      /
+LP625EG6 Stage            /             /             i              /            /           /            /           /          685         754        661          730        600 750       656       820                /
+LP625EG7 Stage          728         800         704          776        660       825        720       900          /             /             /              /            /           /           ii           /                 /
+LP625EG8 _ Stage            /             /             /              /            /           /           /           /          728        800        704          776        660 825        720       900                /
+LP625EG9 Stage          820         902         785          867        720       900       788       985          /             /             /              /            /           ii           /           /                 /
+LP625EG10 Stage          880         968         845          933        800 1000       876       1095         /             /             /              /            /           /            /           /                  /
+LP625SG1 Stage          460         506         438         484        400       500       436       545        520         572        498          550        460 575       504       630         Switchable
+LP625SG2_ Stage          520         572         498          550        460       575       504       630        572         629        550          607        510 638       556       695         Switchable
+LP625SG3 Stage          572         629         550          607        510       638       556       695        622         684        600          662        560 700       612       765         Switchable
+LP625SG4_ Stage          622         684         600          662        560       700       612       765        622         684         600          662        560       700        612       765         Switchable
+1500rpm                                                                                                                                        1800rpm
+Typical generator                                                                                     Typical generator
+a                              Net                                set output (50Hz)                             Gross                              Net                                set output (60Hz)
+engine power        engine power                                                       engine power        engine power                                                      1500/1800rpm
+
+Model       Emission                                                                                                                                                                                                                                       engine speed
+
+Prime Standby Prime Standby   Prime    Standby   Prime Standby Prime Standby   Prime    Standby
+
+kWm  =kWm- kWm         kWm kWe kVA kWe kVA kWm kWm- kWm         kWm kWe kVA’ kWe~ kVA
+
+SA315G2 = Stage           10          11          9.3          10.3         8         10         8.8         11           12         13:2        11.3         12.5        9.6        12        10.6       13.2        Changeable
+SA423G1      Stage           16          18         153         16.9         13        16         14         18          20          22          19.3         PA\8}         16        20         18         22         Changeable
+SA427G1      Stage          20.5         23          19.5         21.6         17        21          19         23         24.5         27         23.5          26          20        25         22         28         Changeable
+SA430G1      Stage          24.5         27         23.5         26.0        20        25         22         28         CULE         30         26.0         28.5         22        28         24         30         Changeable
+SA432G1      Stage          30.5         34         29.0         32.5         25        31          27         34         37.5        42         35.5         40.0        30        38         33         M         Changeable
+SA432G2 Stage           39          44         36.5         41.5        32        40         35)         44          42          46         39.5         43.5         35)        44         39         48         Changeable
+SA435G1      Stage           49          54         46.5         51.4        40        50         44         55          59          65         56.5         62.5        50        63         55         69         Changeable
+SA441G1      Stage           59          65         54.0         60.9        48        60         53         66          70          77         65.0          73          60        is         66         83         Changeable
+SA441G2 Stage           64          70         59.0         66.4        53        66         58         72          76          83         71.0          79          65        81        71:5        89         Changeable
+Notes:
+
+* All ratings are rounded to the nearest whole number and are for guidance only.                                                                * Lister Petter conditions of sale apply.
+
+Please refer to the technical data sheet for accurate power.
+* All ratings data based on operation under ISO 8528-1, ISO 3046 conditions using typical fan sizes and drive ratios. Performance toleracn quoted by Lister Petter is +/-5%.
+
+* Electrical output is based on assumed alternator efficiency and is for guidance only.
+* Prime power = Power available at variable load in lieu of main power network (please refer to the engine technical data sheets for specific load factor).
+
+* kVA figures are calculated using a typical power factor of 0.8.                                                                                         An overload of 10% is per mitted for 1 hour in every 12 hours of operation.
+* Changeable engines must be requested at point of order, please consult with your local Lister Petter representa-                 * Standby power = Power available at variable load in the event of a main power network (please refer to the engine technical data sheets for specific load factor).
+
+Failure up to a maximum of 500 hours per year. No overload is permitted.
+tive.

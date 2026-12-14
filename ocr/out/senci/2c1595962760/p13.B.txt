@@ -1,0 +1,94 @@
+WELDING WORKSTATION
+SCD400 SERIES
+
+SCD400
+
+Dual Welding Handle (A&B)                                           Welder A and Welder B
+Welding Function                         Stick                TIG             GOUGING        CELLULOSE           FCAW
+No-load voltage (VRD OFF)                  76                     76                     76                     76                      0
+No-load voltage (VRD ON)                   17.5                    17.5                    7.5                    75                    N/A
+Current Range                                                            (30-250A)x2                                            14-27V
+Welding Current (A)                  200      250      200      250      200      250      200      250      200      250
+Welding Voltage (V)                  28        30        18        20 «28 = 30,ss288 80 Hs 285
+
+<        Duty Cycle (%)                        100 ©6606 100 —'sd60s—ia10sis—“‘z|; = CsC‘iSC«CGS
+
+2        V-A Curve                                                                    Drooping                                                 Flat
+
+&é        Single Welding Handle (A&B)                                                  Handle B
+Welding Type                                Stick                 TIG               GOUGING         CELLULOSE            FCAW
+No-load Voltage                                  76                      76                      76                      76                       0
+Current Range                                                               30-400A                                               14-35V
+Welding Current (A)                  310 400 310 400 310 400 310 400 310 400
+Welding Voltage (V)                 324 36 224 26 324 36 324 36 295 34
+Duty Cycle (%)                        100 §=660-S(«s100-—'—iOs—‘i‘i20Cistia000sias—“‘i‘0Sst«i
+V-A Curve                                                                     Drooping                                                Flat
+Rated Output Power                                                       20kW Max.22kW )
+Excitation Type                                                           AVR Brushless Excitation
+Frequency                                                                           50Hz
+Phase                                            Three-Phase                                    Single-Phase
+
+o        AC Output                                          AC400V/20kW                                     AC230V/6.9kW
+
+$          Model                                                   Perkins 403D-11                 Kubota V1305               XinChai3B11YD41
+
+3        Fuel                                                                                  Diesel
+Rated Output Power                                 21KW                          19kW                          25kW
+Rated Speed                                             3000r/min                      3000r/min                      3000r/min
+Alarm Type                                      Overspeed/High Water Temperature/Low Oil Pressure/Battery Level
+Cooling Method                                                               Water-Cooled
+Running Hours (H)                                                              11
+
+°        Fuel Consumption (L/h)                                                            5.0L
+
+3          Fuel Tank Capacity                                                                               55L
+
+=        Protection Class                                                                    P23
+
+=        Weight                                                                               550kg
+
+=        Product Dimensions (LxWxH)                                                  1560x720x930
+Packaging Dimensions (mm)                                           1640x800x1000
+
+WELDING WORKSTATION
+SCD500 SERIES
+
+SCD500
+Dual Welding Handle (A&B)                                                 Welder A and Welder B
+Welding Function                             Stick                   TIG               GOUGING          CELLULOSE              FCAW
+No-load voltage (VRD OFF)                    76                      76                      76                      76                       0
+No-load voltage (VRD ON)                     7.5                     7.5                     7.5                     7.5                     N/A
+Current Range                                                                       (30-300A)x2                                                    14-29V
+Welding Current (A)                        235        300        235        300        235        300        235        300        235        300
+<          Welding Voltage (V)                       29.4         32         19.4         22         29.4         32         29.4         32         25.8         29
+=          Duty Cycle (%)                               100         60         100         60         100         60         100         60         100         60
+é          V-A Curve                                                                                Drooping                                                         Flat
+Single Welding Handle (A&B)                                                    Handle B
+Welding Type                                      Stick                     TIG                 GOUGING           CELLULOSE               FCAW
+No-load Voltage                                     76                       76                       76                       76                        0
+Current Range                                                                          30-500A                                                       14-40V
+Welding Current (A)                        390        500        390        500        390        500        390        500        390        500
+Welding Voltage (V)                       35.6         40         25.6         30         35.6        40         35.6         40         33.5         39
+Duty Cycle (%)                                100         60         100         60         100         60         100         60         100         60
+V-A Curve                                                                                             Drooping                                            Flat
+Rated Output Power                                                        25kW (Max.27.5kW_)
+Excitation Type                                                           AVR Brushless Excitation
+Frequency                                                                                  50Hz/60Hz
+Phase                                                   Three-Phase                                           Single-Phase
+o         AC Output                                                  AC400V/25kW                                             AC230V/6.9kW
+a          Model                                                       Yuchai 4D24TG                   KubotaV3300 WeichaiWP2.3D33 Perkins 404D-22TG
+-         Fuel                                                                                               Diesel
+Rated Output Power                                (Maxed okW)                   (Mae SRW)        (MaxaokW)              32kW
+Rated Speed                                                                                        1500r/min
+Alarm Type                                       Overspeed/High Water Temperature/Low Oil Pressure/Battery Level
+Cooling Method                                                              Water-Cooled
+Running Hours (H)                                                                 13.7
+_        Fuel Consumption (L/h)                                                             6.2L
+s         Fuel Tank Capacity                                                                             85L
+g        Protection Class                                                                         IP23
+=         Weight                                                                                           780kg
+=]         Product Dimensions (LxWxH)                                                           16808201010
+
+Packaging Dimensions (mm)                                                1820x940x1080
+
+UO

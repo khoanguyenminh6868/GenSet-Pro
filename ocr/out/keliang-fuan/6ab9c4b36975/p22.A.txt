@@ -1,0 +1,39 @@
+CORROSION-RESISTANT
+PUMPS
+H(m)
+a A a A
+a
+| | | | Poet ft | rt rT
+20) tt
+180b:et | | | | [ory fn fp yt
+| i | _
+160-1} | | | [o-p—t tf Py A TT
+140 [Lg | | | | | pat EAE ENTE NT
+120 Dm a | | —
+a SD se
+1o-—_+_| | 1 Port et ESS
+ee ee ee ee eee
+80 A a ne ee ee ee
+Ls | | | Jf [| [ J) J F-~J) ] “FY
+69 —— TP ree
+ee
+4 a SS A I Os
+eee ee eee
+20 a a ee A se ee ee
+a a a a ee ee
+gett tt et
+0 2 4 6 8 10 12 14 16 18 20 22 24 26 28  Q(m'/h)
+20 cubic performance curves
+i    Synchronous                             Rated Rated Maximum Matching
+model   — speed Pal 10 14 15 16 18 20 22 26 28 power current current inverter
+mmin) (mim) = \™                   (KW) (A)  (A) (KW)
+YCNCDL(F)20-19/1-1.5  50/2  3600    22 21 20 20 20 19 18 15 14 1.5  2.8  3.1   1.5
+YCNCDL(F)20-38/2-3  50/2  3600    43 41 40 40 39 38 36 30 29  3  4.2  6.1   3
+YCNCDL(F)20-57/3-4  50/2  3600    65 62 61 60 59 57 54 45 43  4  8.4  9.15   4
+YCNCDL(F)20-76/4-5.5  50/2  3600    86 82 81 80 78 76 72 60 57 5.5  11.2  12:2  5.5
+YCNCDL(F)20-95/5-7.5  50/2  3600  lift 108 103 101 100 98 95 90 75 71 7.5  14  15.25  7.6
+YCNCDL(F)20-114/6-7.5 50/2   3600   (m) 429 123 122 120 117 114 108 90 89 7.5   16.8   18.3    7.6
+YCNCDL(F)20-133/7-9.2 50/2   3600      151 144 142 140 137 133 126 105 100 9.2   19.6  21.53    11
+YCNCDL(F)20-141/8-11   50/2   3600      172 164 162 160 156 152 144 120 114  11   22.4   24.4    11
+YCNCDL(F)20-171/9-13. 50/2   3600      194 185 182 180 176 171 162 135 128 13   25.2 27.45   13
+YCNCDL(F)20-190/10-15 50/2    3600       215 205 203 200 195 190 180 150 143 15   28    30.5    15

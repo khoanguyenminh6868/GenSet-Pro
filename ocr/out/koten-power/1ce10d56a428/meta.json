@@ -1,0 +1,59 @@
+{
+ "ncc": "koten-power",
+ "url": "https://img.35cloud.cn/30012/50HZ%20Air%20Cooled%20Series%20Silent%20Diesel%20Generator%20Set_5-11KW.pdf",
+ "sha256": "1ce10d56a428e590e8ac65f90ca108178e179f787242392fe8ef4f3b0075f61e",
+ "shaQueue": "1ce10d56a428e590e8ac65f90ca108178e179f787242392fe8ef4f3b0075f61e",
+ "shaDiff": false,
+ "bytes": null,
+ "pages": 2,
+ "tesseract": "tesseract 5.5.0",
+ "passes": {
+  "A": "dpi A (≤ 300, cạnh dài ≤ 3600), gray, --psm 6, eng",
+  "B": "dpi B (≤ 450, cạnh dài ≤ 5400, ≥ 1,3 × A), gray, --psm 4, eng",
+  "C": null
+ },
+ "pageMeta": [
+  {
+   "page": 1,
+   "dpi": {
+    "A": 300,
+    "B": 450
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 11.29
+   },
+   "A": {
+    "w": 2481,
+    "h": 3508
+   },
+   "B": {
+    "w": 3721,
+    "h": 5262
+   },
+   "rotated": 0,
+   "sec": 5
+  },
+  {
+   "page": 2,
+   "dpi": {
+    "A": 300,
+    "B": 450
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 5.97
+   },
+   "A": {
+    "w": 2481,
+    "h": 3508
+   },
+   "B": {
+    "w": 3721,
+    "h": 5262
+   },
+   "rotated": 0,
+   "sec": 5
+  }
+ ]
+}

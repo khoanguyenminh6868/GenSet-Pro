@@ -1,0 +1,59 @@
+{
+ "ncc": "saonon",
+ "url": "http://www.saonon.com/vancheerfile/files/2019/6/2019062702275440.pdf",
+ "sha256": "3730b56a232452b0b55708cc8615af57783d91bf7025e325f2e2d94e346103b2",
+ "shaQueue": "3730b56a232452b0b55708cc8615af57783d91bf7025e325f2e2d94e346103b2",
+ "shaDiff": false,
+ "bytes": null,
+ "pages": 2,
+ "tesseract": "tesseract 5.5.0",
+ "passes": {
+  "A": "dpi A (≤ 300, cạnh dài ≤ 3600), gray, --psm 6, eng",
+  "B": "dpi B (≤ 450, cạnh dài ≤ 5400, ≥ 1,3 × A), gray, --psm 4, eng",
+  "C": "ảnh A, --psm 6, chi_sim+eng"
+ },
+ "pageMeta": [
+  {
+   "page": 1,
+   "dpi": {
+    "A": 214,
+    "B": 321
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 7.88
+   },
+   "A": {
+    "w": 3590,
+    "h": 2452
+   },
+   "B": {
+    "w": 5384,
+    "h": 3678
+   },
+   "rotated": 0,
+   "sec": 13
+  },
+  {
+   "page": 2,
+   "dpi": {
+    "A": 214,
+    "B": 321
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 9.12
+   },
+   "A": {
+    "w": 3590,
+    "h": 2452
+   },
+   "B": {
+    "w": 5384,
+    "h": 3678
+   },
+   "rotated": 0,
+   "sec": 24
+  }
+ ]
+}

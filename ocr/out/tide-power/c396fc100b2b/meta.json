@@ -1,0 +1,206 @@
+{
+ "ncc": "tide-power",
+ "url": "https://www.tidepower.uk/wp-content/uploads/2026/04/Selector-Sheets-Spare-Parts.pdf",
+ "sha256": "c396fc100b2b8d90a1012e49f1783105ca0cd63268ddd969ddb17809aeb20425",
+ "shaQueue": "c396fc100b2b8d90a1012e49f1783105ca0cd63268ddd969ddb17809aeb20425",
+ "shaDiff": false,
+ "bytes": null,
+ "pages": 9,
+ "tesseract": "tesseract 5.5.0",
+ "passes": {
+  "A": "dpi A (≤ 300, cạnh dài ≤ 3600), gray, --psm 6, eng",
+  "B": "dpi B (≤ 450, cạnh dài ≤ 5400, ≥ 1,3 × A), gray, --psm 4, eng",
+  "C": "ảnh A, --psm 6, chi_sim+eng"
+ },
+ "pageMeta": [
+  {
+   "page": 1,
+   "dpi": {
+    "A": 69,
+    "B": 104
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 8.08
+   },
+   "A": {
+    "w": 3566,
+    "h": 2421
+   },
+   "B": {
+    "w": 5375,
+    "h": 3648
+   },
+   "rotated": 0,
+   "sec": 7
+  },
+  {
+   "page": 2,
+   "dpi": {
+    "A": 69,
+    "B": 104
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 13
+   },
+   "A": {
+    "w": 3566,
+    "h": 2421
+   },
+   "B": {
+    "w": 5375,
+    "h": 3648
+   },
+   "rotated": 0,
+   "sec": 7
+  },
+  {
+   "page": 3,
+   "dpi": {
+    "A": 69,
+    "B": 104
+   },
+   "osd": {
+    "rotate": 180,
+    "conf": 0.72
+   },
+   "A": {
+    "w": 3566,
+    "h": 2421
+   },
+   "B": {
+    "w": 5375,
+    "h": 3648
+   },
+   "rotated": 0,
+   "sec": 5
+  },
+  {
+   "page": 4,
+   "dpi": {
+    "A": 69,
+    "B": 104
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 11.37
+   },
+   "A": {
+    "w": 3566,
+    "h": 2421
+   },
+   "B": {
+    "w": 5375,
+    "h": 3648
+   },
+   "rotated": 0,
+   "sec": 14
+  },
+  {
+   "page": 5,
+   "dpi": {
+    "A": 69,
+    "B": 104
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 5.67
+   },
+   "A": {
+    "w": 3566,
+    "h": 2421
+   },
+   "B": {
+    "w": 5375,
+    "h": 3648
+   },
+   "rotated": 0,
+   "sec": 7
+  },
+  {
+   "page": 6,
+   "dpi": {
+    "A": 69,
+    "B": 104
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 9.33
+   },
+   "A": {
+    "w": 3566,
+    "h": 2421
+   },
+   "B": {
+    "w": 5375,
+    "h": 3648
+   },
+   "rotated": 0,
+   "sec": 5
+  },
+  {
+   "page": 7,
+   "dpi": {
+    "A": 69,
+    "B": 104
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 10.87
+   },
+   "A": {
+    "w": 3566,
+    "h": 2421
+   },
+   "B": {
+    "w": 5375,
+    "h": 3648
+   },
+   "rotated": 0,
+   "sec": 7
+  },
+  {
+   "page": 8,
+   "dpi": {
+    "A": 69,
+    "B": 104
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 8.72
+   },
+   "A": {
+    "w": 3566,
+    "h": 2421
+   },
+   "B": {
+    "w": 5375,
+    "h": 3648
+   },
+   "rotated": 0,
+   "sec": 7
+  },
+  {
+   "page": 9,
+   "dpi": {
+    "A": 69,
+    "B": 104
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 11.21
+   },
+   "A": {
+    "w": 3566,
+    "h": 2421
+   },
+   "B": {
+    "w": 5375,
+    "h": 3648
+   },
+   "rotated": 0,
+   "sec": 10
+  }
+ ]
+}

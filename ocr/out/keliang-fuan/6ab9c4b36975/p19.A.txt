@@ -1,0 +1,59 @@
+CORROSION-RESISTANT                                                                         CORROSION-RESISTANT
+PUMPS                                                                                            PUMPS
+H(m)
+340 [|| [ T Ty TT fT
+es ee SS RR OR GA
+390 a ee ee eee
+be _{ { ff} Pee
+ee A
+i ee en ee eee ee
+280 re a ee eS ee
+Feature                                                                                                             es eS
+7                5       F                                                                                                                                                                                                                                     260 ae ee ee eee eee
+1.This product is suitable for both land and water use.                                                                                                                                                                   A A
+2.The permanent magnet motor is inside, avoid contact with water.                                                                                                                                              240 as ee A es
+3.High efficiency, low noise, intelligent operation, easy to use and maintain.                                                             ee ee ee
+9       ’            °             ’                                                                              ae a
+Ltt ft ft ee
+a A GO a Cs
+.                                                                                                     pf ft | Peet AS
+Product Overview                                                                                                                                               a
+1.Transporting different media: tap water (non corrosive), industrial liquids, etc(Note: YCNCDL is suitable for non corrosive liquids;                                                                                                      ee ee ee ee ie
+YCNCDL (F) is suitable for mildly corrosive liquids.)                                                                                                                                                                                                       160 A
+2.Water Supply: Filtration and transportation in plants, zoned water supply in water plants, main pipeline water supply for high-rise                                                                                             140 Le] [ [ [| [ [ J tT | Peet] Tt tf
+buildings.                                                                                                               ee ee ee
+3.Industrial Boosting: cleaning systems, high-pressure washing systems, fire protection systems.                                                                                                                                      120 ee
+4.The Transport of Industrial Liquid : Cooling, boiler feed water, and condensation systems, supporting machine tools.                                                                                                                ee ee
+S.HVAC: Air conditioning systems.                                                                                                                                                                                                              10S
+80 a a A
+ee ee ee eee ee
+60 Ee ee ee ee ee ee
+Operation Condition                                                                                                                        1 Lo oe
+=
+Clean, non flammable/explosive liquid, and free of solid particles and fibers. Liquid temperature: Normal temperature type -15° C                                                                                ee eee
+to 70° C, hot water type -15° C to 120° C Ambient temperature: Maximum +40° C Altitude: Maximum 1000m.                                                         20 ee
+gut tt] t { |] | ft | [ f |] | ToT 4
+012 3 4 5 6 7 8 9 10 11 12 13 14  Q(m3/h)
+Graph Conditions
+1. All graph are based on measurements of the motor at a synchronous speed of 3600rpm.
+2. graph tolerances conform to ISO9906:2012, grade 3B.
+3. Testing is conducted with water at 20° C without air, with a kinematic viscosity of 1mm/s.                                                    8    bi       f
+4. The usage of the pump should refer to the performance range of the bold curve, which can be used across the full head range.                          cubic perrormance curves
+:      Synchronous                           Rated Rated Maximum Matching
+model        pid   speed     he   5   8   10 12 14 power current current inverter
+(rimim)    (m'ih)                     (Kw) (A) | (A) (KW)
+Model explanation                                                                               YCNCDL(F)8-16/1-0.75    40/1.5    3600           17°16 15 14 13——«(0.75    1.4    1.64   0.75
+50 YC NCDL (F) 8-102/5-5.5                                                                       YCNCDL(F)8-32/2-1.1    40/1.5    3600          33 | 32 30 29 | 26   1.1    2.7    3.3    1.5
+TL                                                                          YCNCDL(F)8-48/3-2.2     40/1.5    3600          48 47 45 44 40   2.2     4     4.9    2.2
+Power (Kw)                                                                  YCNCDL(F)8-63/4-3      40/1.5    3600           64 63 60 58 53    3     §.2    6.5     3
+Impeller Stages                                                               YCNCDL(F)8-79/5-3      40/1.5    3600           80 79 75 72 66    3     6.7    8.1     3
+YCNCDL(F)8-95/6-3.7     40/1.5    3600      '     96 | 96 | 90 | 87 | 79   3.7     8     9.2     4
+Rated Head (m)                                                               YCNCDL(F)8-127/8-4.5  40/1.5 3600     (m 129 127 120 116 106 45 ©6101 13     5.5
+Rated Flow (m°/h)                                         YCNCDL(F)8-158/10-6   40/1.5   3600       161 158 150 145 132 6   12.6 15.6   7.5
+Flow P.    C    er  tee! 304 or 316L                          YCNCDL(F)8-190/12-7.5  40/1.5   3600       193 190 180 174 158  7.5   16   19.4   7.6
+Se ee                             YCNCDL(F)8-222/14-9.2 40/15   3600       225 222 210 203 185 9.2 187 23    11
+Vertical Multi-stage Centrifugal Pump                                YCNCDL(F)8-253/16-11  40/1.5   3600       258 253 240 232 211 11   21.4   26   11
+YCNCDL(F)8-285/18-13  40/1.5   3600       290 285 270 261 238  13   24   29.2   15
+Permanent Magnet Motor
+YCNCDL(F)8-317/20-13  40/1.5   3600       322 317 300 290 264  13   26.7  32.5   15
+Dn50: Diameter (mm) / PN25: Flange Pressure                                         YCNCDL(F)8-352/22-15   40/1.5    3600          354 352 360 319 290 15    29.3   35.8    15

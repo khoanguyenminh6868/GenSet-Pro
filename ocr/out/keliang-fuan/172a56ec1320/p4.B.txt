@@ -1,0 +1,67 @@
+GASOLINE PUMP                      > a                     Keunne                  GASOLINE GENERATOR                > an              Kinane
+
+MODEL | ENGINE/POWER    40HQ
+
+KG650     1E45/450W       1800pcs
+*%KG950     1E45/650W       1750pcs
+*%KG1500| 156F/1000W
+
+MODEL | POWER/INCH| 40HQ
+
+*WP20 |5.5HP/2 inch|1035pcs
+*WP30 |6.5HP/3 inch| 888pcs
+WP40A | 7.0HP/4 inch} 500pcs
+WP40B|13HP/4 inch | 420pcs
+WP60     15HP/6 inch    186pcs    ( Gasoline Clean Pump
+
+1050pcs   ( Gasoline Generator
+
+MODEL | ENGINE/POWER | 40HQ
+
+% KG2500| KGE216/2000W | 595pcs
+
+MODEL|POWER/INCH|40HQ                       % KG3500| KGE216/2500W | 595pcs
+
+:                              * KG3800| KGE216/3000W | 595pcs
+|    |               we20c 5-5HP/2 inch |1036pes                              KG4500| KGE228/3500W | 595pcs
+{ Gasoline Chemical Pump         WP3OC | 6.5HP/3 inch |834pes               ( Gasoline Generator, KG4800| KGE320/4000W | 470pcs
+
+ KG5800|! KGE320/5000W_ | 470pcs
+
+MODEL |ENGINE/POWER| 40HQ
+
+*% KG6500E | KGE420/5000W |288pcs
+
+KG7500E | KGE420/6000W |288pcs
+
+% KG8500E | KGE460/7000W |288pcs
+
+( Gasoline Chemical Pump                  KG9500E | KGE500/8000W |288pcs
+KG9800E | KGE520/9000W |288pcs (Gasoline Generator
+
+MODEL | POWER/INCH|40HQ
+
+684pcs
+684pcs
+
+WP20S 7.0HP/2 inch
+7.0HP/3 inch
+
+WP30S
+
+MODEL  ENGINE/POWER | 40HQ
+KG12000E| 2V78/9000W | 129pcs
+
+MODEL |POWER/INCH|40HQ
+
+WP20H | 7-OHP/2 inch 1035pcs                             # KG15000E| 2V80/12000W | 129pcs
+WP30H | 7.0HP/3 inch |834pcs                            KG18000E| 2V90/15000W | 129pcs
+(Gasoline Generator KG22000E| 2V90/17000W | 129pcs
+MODEL | ENGINE/POWER| 40HQ         _
+MODEL _|POWER/INCH|40HQ                    KG6500S | KGE420/s000W |144pcs         — Be
+WP20HCI] 7.0HP/2 inch |1035pcs                     *%KG7500S | KGE420/6000W |144pcs         g C= es
+WP4OHCI] 13HP/4i                                                       pes            @ fF
+SHP/4 inch |340pes                   KG12000S| 2V80/10000W | 81pcs         a
+KG15000S| 2V90/12000W | 81pcs                w
+
+f Gasoline Cast iron Pump             KG18000S| 2V90/15000W | 81PCS ( sitent gasoline Generator

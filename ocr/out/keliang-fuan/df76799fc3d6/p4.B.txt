@@ -1,0 +1,54 @@
+ELIANG ii R                                                                                                                                                                                                                                 ELIANG #1 R
+
+POWER
+
+RANGE (9-4125KVA]                             GENSETS GENERAL INSTRUTIONS
+
+rn                                                                        1.0pen Type
+CUMMINS(CCEC) =}                         250KVA-2000KVA
+CUMMINS(DCEC) |—  20KVA-550KVA
+DEUTZ }—  20KVA-550KVA
+DONGFENG }#————                  188KVA-1L500KVA
+HYUNDAIDOOSAN  |———            63KVA-LOOOKVA
+KOFO |}— 20KVA-413KVA
+PERKINS /-                                           9KVA-2500KVA
+RICARDO }— = 20KVA-550KVA
+SDEC  }—                                          15KVA-2500KVA
+VOLVO) }|—————_ 204KVA-833KVA
+WEICHAI = }|—                                                          20KVA-4125KVA
+BAUDOUIN |—                                                                         23KVA-4125KVA
+YANGDONG }            SKVA-100KVA
+YUCHAI }—                                                         20KVA-4125KVA
+
+|            |            |            |            |           |            —
+
+200KVA 500KVA 1000KVA 1500KVA 2000KVA 3000KVA 4000KVA
+
+RATINGS DEFINITIONS
+
+Emergency Standby Power (ESP)
+
+Emergency Standby Power is the maximum power available for a varying load for the duration of a main power network failure. The average load factor over
+24 hours of operation should not exceed 70% of the engine’ s ESP power rating.
+
+Typical operational hours of the engine is 200 hours per year, with a maximum usage of 500 hours per year. This includes an annual maximum of 25 hours per
+year at the ESP power rating. No overload capability is allowed. The engine is not to be used for sustained utility paralleling applications.                                                                                  a
+Prime Rated Power (PRP)                                                                                                                  3.Silent type
+Prime Power is the maximum power available for unlimited hours of usage in a variable load application. The average load factor should not exceed 70% of
+the engine’ s PRP power rating during any 24 hour period. An overload capability of 10% is available, however, this is limited to 1 hour within every 12 hour
+period.
+
+Continuous Operating Power(COP)
+
+Continuous Operating Power is defined as begin the maximum power which the generating set is capable of delivering continuousKL while suppKLing a
+constant electrical load when operated for an unlimited number of hours per year under the agreed operating conditions with the maintenance intervals and
+procedures being carried out as prescribed by the manufacturer.Overload on this rating is not allowed.
+
+Emergency standby power(ESP)             Prime rated power(PRP)           Continuous operating power(COP)
+Duty cycle(EN60034-1)                                     S10                                                    S1                                                      S1
+Annual operating hours                         <200 hours                                 Unlimited                                  Unlimited
+Load Type                                        Variable                                         Variable                                        Constant
+Average Load                                 <70%                                     <70%                                     <100%
+Over Load                                        No                                      10% / 1 hour                                      No
+
+03                                                                                                                                                                                                                                                               04

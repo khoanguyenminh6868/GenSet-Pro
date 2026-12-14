@@ -1,0 +1,48 @@
+l |                POWER SOLUTION
+SILENT DIESEL GENERATOR                            PEE             cae                        Fi A —   1
+I                  ISU2U                     i
+400V/50Hz 3PHASE                   Q        __-~ 98  p
+e GENSET POWERDH_____—_                          iB              ca  a
+Prime Power                   30 KVA/ 24 KW                             a   a                 f            |
+Standby Power                 33 KVA/26 KW                                  i               |        ge
+Vz                                 ~ Wa |
+e GENERAL INFORMATION =§ ——___—_-                                                                         4
+Engine                            Isuzu
+Alternator                        Koten
+Controller                        Smartgen
+g      Governor                         Mechanical
+&      Frequency                        50Hz
+3      Phase                             3Ph
+3        Power factor                           0.8
+5 Fuel tank capacity               Shrs
+8       Engine start voltage             12V
+3       Noise Level                        72dBA
+2                                                                                                               CONTROLLER
+=                                                                                                                       Smartgen 6120
+8  * ENGINE
+& Brand                              ISUZU
+2       Model                             JE493ZDB-04                                                 VOLTAGE OPTIONAL
+& Fuel injection system             Direct Inject diesel                                                          220/380 V
+£ No.of cylinders                  4
+2      Bore                             93mm                                                          230 /400V
+3      Stroke                         102mm                                                     240 /415V
+£ Compression ratio             18.2:1
+ra       Displacement                   2.771L
+5 Engine speed                     1500 RPM                                                DIMENSION             SILENT
+g       Rated power                     28KW                                                   Length (L)               2200 mm
+g                                                                                                             Width (W)                 880 mm
+-                                                                                                             Height (H)                1050 mm
+D                                                                                                             Weight                    835 KG
+g
+2 © ALTERNATOR —___-                       FUEL CONSUMPTION 1500 RPM (L/HR)
+E       Brand                               Koten                                                 100% Prime power                 6.81L/hr
+$       Model                              KA-184G                                             75% Prime power                  5.11L/hr
+g        Insulation type                    Class 'H'                                               50% Prime power                   3.41L/hr
+Winding Pitch                 2/3
+Voltage regulation            +0.5
+7                                                                                Genset Optional               Quality Standards       Warranty
+%              @ Genset Color                e 1S09001:2000            e 1Year
+=                                                                           @ Engine water pre-heater       e 1S08528 BS4999
+>                                                                 e@ Daily fuel tank               e BS5514,AS1359,
+3                                                                              @ ATS                              e@ ICE34 CE Compliance
+u                                                                                 @ ComAp/Deepsea Controller

@@ -1,0 +1,59 @@
+{
+ "ncc": "genmac",
+ "url": "https://genmac.it/media/GENMAC-politica-aziendale-mod-520-1-it.pdf",
+ "sha256": "95ca3f52fc617197f6500c477bf2e21be0981c94ea9334faf7cddfe0dfee5405",
+ "shaQueue": "95ca3f52fc617197f6500c477bf2e21be0981c94ea9334faf7cddfe0dfee5405",
+ "shaDiff": false,
+ "bytes": null,
+ "pages": 2,
+ "tesseract": "tesseract 5.5.0",
+ "passes": {
+  "A": "dpi A (≤ 300, cạnh dài ≤ 3600), gray, --psm 6, eng",
+  "B": "dpi B (≤ 450, cạnh dài ≤ 5400, ≥ 1,3 × A), gray, --psm 4, eng",
+  "C": null
+ },
+ "pageMeta": [
+  {
+   "page": 1,
+   "dpi": {
+    "A": 300,
+    "B": 450
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 19.65
+   },
+   "A": {
+    "w": 2481,
+    "h": 3509
+   },
+   "B": {
+    "w": 3722,
+    "h": 5263
+   },
+   "rotated": 0,
+   "sec": 10
+  },
+  {
+   "page": 2,
+   "dpi": {
+    "A": 300,
+    "B": 450
+   },
+   "osd": {
+    "rotate": 0,
+    "conf": 20.57
+   },
+   "A": {
+    "w": 2481,
+    "h": 3509
+   },
+   "B": {
+    "w": 3722,
+    "h": 5263
+   },
+   "rotated": 0,
+   "sec": 9
+  }
+ ]
+}
