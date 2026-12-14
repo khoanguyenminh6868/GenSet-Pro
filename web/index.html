@@ -4474,6 +4474,22 @@ function catSpecOptsHtml(all) {
 // số biến mất lặng lẽ. Dấu phiên bản (Q1): khác dấu → đường cũ cho cả màn (đã làm); cùng dấu mà không có giá trị → vẫn đường
 // cũ cho model đó (để trống chờ Khoa quyết, xem nghiem-thu/buoc-5-q1.md).
 const catStdMemo = new WeakMap();
+// Bộ điều khiển của màn Danh mục (danh-muc-bdk-doi, Khoa 14/12/2026 "sửa cho màn danh mục luôn"): khoá NCC ghi không có số trong
+// bản chuẩn thì tra đời / biến thể như tab Tổ máy (GenbidSpecStd.ctlDocsOf: cách viết MKII / MKIII, rồi GENERATION): HGM6120 → HGM6120N,
+// DSE7320 → DSE7320MKII. Một đời có số → số của đời đó + `gen` (màn nói rõ datasheet của đời nào, cần hỏi lại NCC); nhiều đời → KHÔNG
+// chọn: `gens` liệt kê từng đời (values rỗng, sections rỗng). Chỉ cách viết khác (ctlAlias) thì là cùng model, không câu ghi chú.
+function catCtlGenStd(e, std, name) {
+  const S = window.GenbidSpecStd, has = (k) => !!(std.get(k) && S.groupOf(name, std.get(k).fields, fmtNum, std.get(k).unread));
+  const res = S.ctlDocsOf(e.key, [...std.keys()], has);
+  if (!res.keys.length) return null;
+  const one = (k) => { const r = std.get(k); return { key: k, model: String(r.model || k), std: S.groupOf(name, r.fields, fmtNum, r.unread) }; };
+  const gens = res.keys.map(one);
+  if (!res.gen) return gens[0].std;
+  const kind = res.keys.every((k) => /MK(II|III)$/.test(k)) ? "đời" : "biến thể";
+  const asked = String(e.model || e.key);
+  if (gens.length === 1) return { ...gens[0].std, gen: { kind, asked, key: gens[0].key, model: gens[0].model } };
+  return { values: [], sections: [], gens, kind, asked };
+}
 function catGroups(e) {
   const std = specStdOf(e.kind), S = window.GenbidSpecStd;
   if (!(std instanceof Map)) return e.specs || [];
@@ -4484,7 +4500,7 @@ function catGroups(e) {
   const order = Object.keys(window.GenbidCatalog.SPEC), row = std.get(e.key), list = (e.specs || []).slice();
   for (const [name, g] of Object.entries(S.GROUPS)) {
     if (g.part !== e.kind) continue;
-    const c = S.groupOf(name, row?.fields, fmtNum, row?.unread);
+    const c = S.groupOf(name, row?.fields, fmtNum, row?.unread) || (e.kind === "controller" && g.add ? catCtlGenStd(e, std, name) : null);
     const ng = c && { key: g.catKey, vi: g.vi || window.GenbidCatalog.SPEC[g.catKey].vi, scope: e.kind, std: c, values: c.values.map((v) => ({ ...v, value: v.label })) };
     const i = list.findIndex((x) => x.key === g.catKey);
     if (!ng) continue;
@@ -4548,8 +4564,16 @@ function catStdCtlRowHtml(r) {
   return r.key === "alarms" ? catStdCtlFold("Cảnh báo", r.values.length, body) : body;
 }
 function catStdCtlHtml(g) {
-  return g.std.sections.map((s) => h`<div class="ctlsec"><b>${s.vi}</b><dl class="kv kvd ctl">${raw(s.rows.map((r) => h`<dt>${r.label}</dt><dd>${raw(catStdCtlRowHtml(r))}</dd>`).join(""))}</dl></div>`).join("")
+  if (g.std.gens) return catCtlGensHtml(g);
+  return (g.std.gen ? catCtlGenNote(g.std.gen) : "") + g.std.sections.map((s) => h`<div class="ctlsec"><b>${s.vi}</b><dl class="kv kvd ctl">${raw(s.rows.map((r) => h`<dt>${r.label}</dt><dd>${raw(catStdCtlRowHtml(r))}</dd>`).join(""))}</dl></div>`).join("")
     + h`<div class="muted small">Chỉ hiện điều nguồn ghi (chữ nguồn, không suy ra). Mục nguồn không ghi thì không có dòng: không có nghĩa là bộ điều khiển không có chức năng đó.</div>`;
+}
+// Câu "datasheet của đời nào" (cùng chữ tab Tổ máy, gsCtlModelHtml) và danh sách nhiều đời (gập sẵn, không chọn) của catCtlGenStd.
+const catCtlGenNote = (x) => h`<div class="note">Nhà cung cấp ghi ${x.asked}, không ghi ${x.kind}: số dưới đây là số của datasheet ${x.model}, cần hỏi lại NCC ${x.kind} bộ điều khiển.</div>`;
+function catCtlGensHtml(g) {
+  const c = g.std;
+  return h`<div class="note">Nhà cung cấp ghi ${c.asked}, không ghi ${c.kind}; hệ thống có datasheet của ${c.gens.length} ${c.kind} (${c.gens.map((x) => x.model).join(", ")}): cần hỏi lại NCC ${c.kind} nào. Bấm một ${c.kind} để xem số của ${c.kind} đó.</div>`
+    + c.gens.map((x) => h`<details class="ctlfold"><summary><span class="chev" aria-hidden="true">▸</span>Số của datasheet ${x.model}</summary><div class="ctlfoldb"><div class="small"><a href="#" data-catopen="controller" data-catkey="${x.key}">Xem trang bộ điều khiển</a></div>${raw(catStdCtlHtml({ std: x.std }))}</div></details>`).join("");
 }
 function catStdGroupHtml(g) {
   if (g.std.sections) return catStdCtlHtml(g);
@@ -4579,14 +4603,14 @@ const CAT_CTL_PORTS = ["usb", "rs232", "rs485", "ethernet", "can", "modbus_rtu",
 const CAT_CTL_FNS = [["auto_start_stop", "Tự khởi động / dừng theo lưới"], ["mains_failure", "Phát hiện mất lưới (AMF)"], ["ecu_support", "ECU (J1939)"], ["synchronising", "Hoà đồng bộ"]];
 function catCtlSummary(e) {
   const g = catSpec(e, "ctlSpecs");
-  if (!g?.std?.sections) return null;
+  if (!g?.std?.sections || g.std.gens) return null; // nhiều đời (catCtlGenStd): không chọn đời nào cho ô tóm tắt
   const rows = new Map(g.std.values.map((r) => [r.key, r]));
   // Có = ít nhất một nguồn ghi true; Không = mọi nguồn ghi false; trường không có trong bản chuẩn = không in gì.
   const state = (k) => { const r = rows.get(k); if (!r) return null; return r.values.some((v) => v.text === "Có") ? "yes" : r.values.every((v) => v.text === "Không") ? "no" : null; };
   const yes = CAT_CTL_PORTS.filter((k) => state(k) === "yes").map((k) => rows.get(k).label), no = CAT_CTL_PORTS.filter((k) => state(k) === "no").map((k) => rows.get(k).label);
   const out = (yes.length || no.length ? h`<div>Cổng giao tiếp: <b>${yes.join(", ")}</b>${raw(no.length ? h`${yes.length ? "; " : ""}<span class="muted">nguồn ghi không có ${no.join(", ")}</span>` : "")}</div>` : "")
     + CAT_CTL_FNS.map(([k, t]) => (state(k) === "yes" ? h`<div>${t}: <b>Có</b></div>` : state(k) === "no" ? h`<div>${t}: <span class="muted">nguồn ghi không có</span></div>` : "")).join("");
-  return out || null;
+  return out ? out + (g.std.gen ? h`<div class="muted small">Số của datasheet ${g.std.gen.model}, NCC không ghi ${g.std.gen.kind}</div>` : "") : null;
 }
 function catCtlCell(e) {
   const s = catCtlSummary(e);
