@@ -13,20 +13,19 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 ## TRẠNG THÁI HIỆN TẠI (14/12/2026 21:00 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
 
-**Merged 14/12:** #1664 deman, #1662 westinpower, #1661 sửa nhỏ, #1663 PDF koten / kente / teksan, #1681 cách soát mới, #1669 / #1682 bộ nhớ. Phiên Khoa tự mở merge #1668, #1670–#1678, #1683.
+**Merged 14/12:** #1679 công suất (a9ad4fde), #1689 bộ nhớ, #1664 deman, #1662 westinpower, #1661 sửa nhỏ, #1663 PDF koten / kente / teksan, #1681 cách soát mới, #1669 / #1682 bộ nhớ. Phiên Khoa tự mở merge #1668, #1670–#1678, #1683.
 
 **PR đang mở**
 | PR | Việc | Phiên | Bước kế |
 |---|---|---|---|
-| #1665 a2 | lees 425 tờ | …Q4Jp5 | soát KHÔNG ĐẠT (hãng n1253 / n1264, n1611, LEES_DROP); đã giao sửa → điều phối đọc diff → merge |
+| #1665 a2 | lees 425 tờ | …Q4Jp5 (xong) | 795dc944 điều phối đọc diff ĐẠT, tự merge khi CI xanh; rồi #1680 |
 | #1680 a3 | lees 40 bảng cũ + 3 tổ máy | …QcnB3 | soát ĐẠT ở e52daa57; merge sau #1665 (so patch vì đã gộp a2) |
 | #1688 a4 | lees 19 tổ máy + mở rộng leesLS | …PECbd | đang làm |
-| #1679 | công suất 65 sửa / 55 trống | …NB9zx (xong) | top 30 XONG; đang soát: session_011tAj4QQFrCCrQy5YMzbp7j → nghiem-thu/soat-1679.md |
-| #1684 | ComAp tách đời | …Qdmx2 | trả sửa HGM9510N; rồi PR 2 nạp manual-comap-ket-luan.json |
+| #1684 | ComAp tách đời | …Qdmx2 | 1d310669, đang soát (soat-1684.md); PR 2 chờ 3 câu |
 | #1685 | luật chia chỗ | …Rrjr3 | XONG, trình Khoa số đo, chưa soát |
 | #1686 | OCR koten 35 dòng | …ScJxJ | chờ test / top 30 → soát; đổi base sang main |
 | #1666 / #1667 | web đợt 6, 28 NCC | …N1FwZ | chờ đo lại trên main mới → soát |
-| (chưa có) | ghép đầu phát khi AI bỏ trống | …QQitM | đang làm |
+| #1690 | ghép đầu phát khi AI bỏ trống | …QQitM (xong) | 8f62d5e0, đang soát (soat-1690.md); 4 câu chờ Khoa |
 
 **Phiên không PR:** dieu-toc-hai-loai (…PX6bU, điều tra); ds-perkins-fawde (phiên trên máy, Chrome của Khoa).
 
@@ -37,7 +36,8 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 4. (ĐÃ DUYỆT) agy lô 5 chạy lại 14/12 20:50, 1.928 dòng. Perkins 127 + FAWDE 75 để riêng: genbid-work\agy\datasheet-lo5\DE-RIENG-perkins-fawde.txt và nghiem-thu/agy-lo5-perkins-fawde-de-rieng.tsv → phiên Chrome xong thì so, model nào còn thiếu mới chạy agy. Tờ agy các lô trước CHƯA vào hệ thống: nghiem-thu/agy-chua-nap-1412.tsv, chờ Khoa cho nạp.
 5. Bước chấm nhận GAC / 电控 là điện tử; common rail + ô điều tốc trống = điện tử (chờ báo cáo dieu-toc-hai-loai).
 6. (ĐÃ DUYỆT, gộp vào câu 1)
-7. (ĐÃ DUYỆT) đang rà 38 báo cáo bằng agent trên máy.
+7. XONG rà câu chưa hỏi: nghiem-thu/cau-con-mo-1412.md (A 4 nhóm chặn việc, B 13 nhóm không chắc) → trình Khoa nhóm A trước.
+8. (ĐÃ DUYỆT) kiểm + nạp tờ agy còn lại: phiên trên máy local_d71be0bf-3b27-4e26-bc8c-23ddaf45733c, trang-thai/agy-nap-con-lai.md.
 
 **Bẫy vừa gặp:** điều phối đề xuất "trừ điểm chưa rõ để máy trượt một mục lên trên" mà quên luật Khoa 13/12 (cấu hình KHÔNG ĐẠT bị bỏ khỏi danh sách, `dropNotMet`): máy đó lên đầu ứng viên rồi bị bỏ, danh sách còn tệ hơn.
 
