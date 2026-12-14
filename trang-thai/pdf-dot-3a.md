@@ -1,5 +1,6 @@
 # pdf-dot-3a (PDF đợt 3, phần A: 17 NCC, tải + tách chữ + bộ đọc tờ có lớp chữ)
 - 2026-12-14 UTC: XONG. Tải trên Actions (nhánh `pdf-dot-3/tai`, run 49168369143, 17/17 job xanh): 2.509 link → 1.984 tờ. baifa dừng ở HTTP 403 (không lách).
+- 2026-12-14 14:13 UTC: **#1665 ĐÃ GỘP** vào main (795dc944). Phần A xong cả hai PR; còn lại: câu chờ Khoa ở báo cáo, nhánh tạm `pdf-dot-3/tai` (chữ) giữ cho phần B / OCR.
 - 2026-12-14 14:10 UTC: sửa 4 việc soát #1665 (điều phối): **#1665 SHA cuối 795dc944** (LEES_NO_MAKE n1253 / n1264, LEES_SKIP n1611, LEES_DROP nhất quán, báo cáo đủ 11 ô cũ mất n1166 / n1167). Test 3.354 đạt / 0 lỗi, verify 0, quality qua, tab 0 lệch, spec-diff chỉ đổi đúng các ô sửa; top 30 lượt dính: 2 đổi, 0 chưa giải thích. **CI xanh** (suppliers, web, server, spec-diff) — ngừng đẩy.
 - 2026-12-14 13:20 UTC: **#1663 ĐÃ GỘP** vào main. #1665 đã gộp main (SHA **38569aca**), base đổi sang `main`, chờ CI.
 - PR **#1663** `pdf-dot-3/a1` SHA **5824b640** (đã gộp main 4dbfe175; base main): koten 35 + kente 6 + teksan 18 tờ. CI xanh. Top 30: 24 lượt đổi, 0 chưa giải thích.
