@@ -23,7 +23,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 | #1697 | ghép đầu phát theo dòng | phiên "Sửa #1697 theo soát" (trang-thai/ghep-dau-phat-sua.md) | soát b27a97a0 KHÔNG ĐẠT, đang sửa 6 mục → soát lại phần sửa |
 | #1698 | điều tốc | session_011tAj4PzMgH9SX7EtMbDbzB | 1929f154 (đã thêm WP4.1D66E200); Khoa duyệt 15/12: C3 (dòng chào ghi rõ một loại thì dùng loại đó, chỉ NCC ghi một loại ở mọi trang) đang làm trong PR này → soát; C1 2806C = điện tử làm SAU khi #1696 merge (nhớ nhắn); C4 tìm tờ 4 động cơ: phiên trên máy local_0ad6f5c5 (trang-thai/to-hang-4-dong-co.md) |
 | #1696 | 87 tờ Perkins | local_09edfc80 | CI đỏ freq-maker-one, đã nhắn sửa → soát |
-| #1686 | OCR koten 35 dòng | tác giả đã đóng (context 64 %) | 840f96eb, đang soát session_011tAj4RRSKpWZq68QfRo4Eb; xung đột suppliers/CLAUDE.md phải gộp tay trước khi merge; rồi PHIÊN MỚI làm koten-ocr-2 (nghiem-thu/koten-ocr-2-ban-giao.md) |
+| #1686 | OCR koten 35 dòng | phiên "Koten OCR 2" (trang-thai/koten-ocr-2.md) | 840f96eb soát ĐẠT; phiên mới gộp main + trả thứ tự bảng; điều phối so nội dung rồi merge |
 | #1666 / #1667 | web đợt 6, 28 NCC | …N1FwZ | soát KHÔNG ĐẠT, đã trả tác giả bỏ nhóm A–G + đo lại; Khoa duyệt bỏ 22 ô (đã nhắn); merge #1666 trước rồi ĐỔI BASE #1667 sang main |
 | #1692 / #1693 | công suất 10 dòng; sửa nhỏ | …N7C8p | tác giả đang sửa → soát |
 | #1695 | ComAp PR 2 | session_011tAj4MyZWBbAr9z7TbDpfY | ad7d3179 soát ĐẠT; phần thêm (luật mô-đun, 635ac14f) đang đo nền, CHƯA soát → soát phần thêm rồi merge; C1 / C2 soat-1695 chờ Khoa |
@@ -44,10 +44,11 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 - Điều tốc #1698 + 52 mã: phiên "Điều tốc: theo tờ hãng…" (trang-thai/dieu-toc-52.md); Khoa CHƯA chốt luật chung "cả hai loại", chờ kết quả điều tra
 - Bộ đọc mới 6 NCC đổi bố cục: session_011tAj4SXvn7UruaCyvVg2cD (web-dot-6-bo-cuc)
 - Ghép đầu phát theo từng dòng + quy đổi kW: …QQitM, PR sau #1690 (ghep-dau-phat-2)
-- koten OCR 2: …ScJxJ, sau #1686 (koten-ocr-2)
+- koten OCR 2: làm ở phiên trên sau khi chốt SHA #1686
 - Nạp 87 tờ Perkins: phiên trên máy local_09edfc80-d7bf-42c9-b66d-789e9f44c327 (trang-thai/perkins-87.md)
 - Keypower: #1706 (+204 tờ) và #1707 (+27 tờ + 3 cấu hình riêng, chứa #1706) đang đo top 30 → soát; 22 tờ cùng máy khác tên Khoa duyệt 15/12 nạp vào model trang: PR riêng chồng #1707 (trang-thai/keypower-207.md)
 - Khoa duyệt 15/12 00:30 (25 câu): phiên "Gợi ý: hãng G7 đọc đúng + điện áp" (trang-thai/g7-dien-ap.md, 2 PR); phiên "Sửa dữ liệu NCC 15/12" (trang-thai/sua-ncc-1512.md, PR A / B / C; mục lees LSSM2500S3 chờ #1705 merge); supermaly 61 trang + hãng máy liên quan ở …SXvn7 (PR chồng #1701; #1701 đo top 30 SAU khi #1666 / #1667 merge). Chờ Khoa: cau-hoi/anh-to-goc-1512.md (T1, T2), web-dot-6 W3
+- Khoa duyệt 15/12 00:45 (10 câu): lees 2 tờ chỉ kVA, fg-wilson P400-3 + P500-3_SA riêng (chữ 4 tờ ở nghiem-thu/fgw-4-to), PR D voltgent nén 16,8±1 + phẩy thập phân powerpack / himoinsa → phiên sua-ncc-1512; 4Z3.0-G12 + 4BTAA3.3-G14 cơ khí → #1698; AMF20 quá dòng = cần xác nhận → #1695; #1709 giữ cách tách 96/1500, 890/1500; 55 dung tích không đơn vị giữ nguyên văn; nhãn "Standy" chưa đổi bộ đọc chung.
 - Chưa giao: catalogue genmac / saonon / tide / senci / bobig
 
 **Bẫy vừa gặp:** điều phối đề xuất "trừ điểm chưa rõ để máy trượt một mục lên trên" mà quên luật Khoa 13/12 (cấu hình KHÔNG ĐẠT bị bỏ khỏi danh sách, `dropNotMet`): máy đó lên đầu ứng viên rồi bị bỏ, danh sách còn tệ hơn.

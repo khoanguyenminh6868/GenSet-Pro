@@ -1,0 +1,231 @@
+P26-3SU
+
+Standard Alternator
+
+Overview
+
+Voltage, Frequency                   Prime         Standby
+                                     24.0          26.0
+                                kVA  24.0          26.0
+240 V, 50 Hz                         1
+                                     1565 (61.6)
+                                kW   860 (33.9)
+                                     1256 (49.4)
+Power Factor                         743 (1638.0)
+                                     756 (1666.7)
+Length               mm
+
+Width                mm
+
+Height               mm                                     Image for illustration purposes only
+
+Weight (Dry)         kg
+
+Weight (Wet)         kg
+
+Base Frame                           FB4
+Enclosure                            No Enclosure
+
+Ratings at 1 power factor.
+Please refer to the output ratings technical data section for specific
+generator set outputs per voltage.
+
+Ratings in accordance with ISO 8528, ISO 3046, IEC 60034, BS5000 and NEMA MG-1.22.
+Generator set pictured may include optional accessories.
+
+Prime Rating
+
+These ratings are applicable for supplying continuous electrical power (at variable load) in lieu of commercially purchased power. There is no
+limitation to the annual hours of operation and this model can supply 10% overload power for 1 hour in 12 hours.
+
+Standby Rating
+
+These ratings are applicable for supplying continuous electrical power (at variable load) in the event of a utility power failure. No overload is
+permitted on these ratings. The alternator on this model is peak continuous rated (as defined in ISO 8528-3).
+
+Standard Reference Conditions
+
+Note: Standard reference conditions 25°C (77°F) Air Inlet Temp, 100m (328 ft) A.S.L. 30% relative humidity. Fuel consumption data at full load
+with diesel fuel with specific gravity of 0.85 and conforming to BS2869. 1998, Class A2.
+FG Wilson offer a range of optional features to allow you to tailor our generator sets to meet your power needs. Options available include:
+
+     Upgrade to CE Certification
+     A wide range of Sound Attenuated Enclosures
+     A variety of generator set control and synchronising panels
+     Additional alarms and shutdowns
+     A selection of exhaust silencer noise levels
+P26-3SU
+
+For further information on all of the standard and optional features accompanying this product please contact your local Dealer or visit :
+www.fgwilson.com
+
+Ratings and Performance Data
+
+Engine Make               Hz                  Perkins
+Engine Model              rpm                 1103A-33G1
+Alternator Make           litres (US gal)     FG Wilson
+Alternator Model          litres (US gal)/hr  FGL20050
+Control Panel             litres (US gal)/hr  FG100
+Base Frame                                    FB4
+Circuit Breaker Type                          3 POLE MCCB
+Frequency                                     50
+Engine Speed                                  1500
+Fuel Tank Capacity                            71 (18.8)
+Fuel Consumption Prime                        6.8 (1.8)
+Fuel Consumption Standby                      7.4 (2.0)
+
+Engine Technical Data     mm (in)             3
+                          mm (in)             IN LINE
+  No. of Cylinders                            4 STROKE
+  Alignment               L (cu. in)          105 (4.1)
+  Cycle                   kg m² (lb/in²)      127 (5.0)
+  Bore                                        NATURALLY ASPIRATED
+  Stroke                  kg (lb)             WATER
+  Induction               kg (lb)             MECHANICAL
+  Cooling Method                              ISO 8528 G2
+  Governing Type                              19.25:1
+  Governing Class                             3.3 (201.4)
+  Compression Ratio                           1.10 (3896)
+  Displacement                                12
+  Moment of Inertia                           Negative
+  Voltage                                     65
+  Ground                                      341 (752)
+  Battery Charger Amps                        348 (767)
+  Engine Weight Dry
+  Engine Weight Wet
+P26-3SU
+
+Engine Performance Data                           rpm                            1500
+                                                  kW (hp)                        28.2 (38)
+  Engine Speed                                    kW (hp)                        31.0 (42)
+  Gross Engine Power Prime                        kPa (psi)                      684 (99.2)
+  Gross Engine Power Standby                      kPa (psi)                      752 (109.0)
+  BMEP Prime
+  BMEP Standby
+
+Fuel System
+
+Fuel Filter Type                                                Replaceable Element
+
+Recommended Fuel                                                Class A2 Diesel
+
+Fuel Consumption at                               110 % Load    100 % Load                      75 % Load  50 % Load
+                                                                                                5.1 (1.3)  3.8 (1.0)
+50 Hz Prime                     l/hr (US gal/hr)  7.4 (2.0)     6.8 (1.8)                       5.5 (1.5)  4.0 (1.1)
+
+50 Hz Standby                   l/hr (US gal/hr)  - (-)         7.4 (2.0)
+
+(Based on diesel fuel with a specific gravity of 0.84 and conforming to BS2869, class A2)
+
+Air System
+
+Air Filter Type                                   m³/min (cfm)                   Replaceable Element
+Combustion Air Flow Prime                         m³/min (cfm)                   2.20 (78)
+Combustion Air Flow Standby                       kPA                            2.20 (78)
+Max. Combustion Air Intake Restriction                                           6.50 (26.1)
+
+Cooling System
+
+Cooling System Capacity                           l (US gal)                     10.2 (2.7)
+
+Water Pump Type                                                                  Centrifugal
+
+Heat Rejected to Water & Lube Oil: Prime          kW (Btu/min)                   16.0 (910)
+
+Heat Rejected to Water & Lube Oil: Standby        kW (Btu/min)                   18.0 (1024)
+
+Heat Radiation to Room*: Prime                    kW (Btu/min)                   147.0 (286.5)
+
+Heat Radiation to Room*: Standby                  kW (Btu/min)                   8.7 (495.0)
+
+Radiator Fan Load                                 kW (hp)                        0.31 (0.42)
+
+Radiator Cooling Airflow                          m³/min (cfm)                   62.6 (2211)
+
+External Restriction to Cooling Airflow           Pa (in H2O)                    125 (0.50)
+
+*: Heat radiated from engine and alternator
+Designed to operate in ambient conditions up to 50°C (122°F).
+Contact your local FG Wilson Dealer for power ratings at specific site conditions.
+ P26-3SU                              l (US gal)    Spin-On, Full Flow
+                                      l (US gal)    8.3 (2.2)
+Lubrication System                                  7.8 (2.1)
+                                      kPa (in Hg)   API CG4 / CH4 15W-40
+  Oil Filter Type                     m³/min (cfm)  WATER
+  Total Oil Capacity                  m³/min (cfm)
+  Oil Pan Capacity                    °C (°F)       8.0 (2.400)
+  Oil Type                            °C (°F)       5.700 (201)
+  Oil Cooling Method                                5.800 (205)
+                                                    500.0 (932.0)
+Exhaust System                                      520.0 (968.0)
+
+  Maximum Allowable Back Pressure                   1
+  Exhaust Gas Flow: Prime                           H
+  Exhaust Gas Flow: Standby                         M
+  Exhaust Gas Temperature: Prime                    2/3
+  Exhaust Gas Temperature: Standby                  3
+                                                    IP23
+Alternator Physical Data                            SHUNT
+                                                    R121
+  No. of Bearings
+  Insulation Class                    rpm           2250
+  Winding Code                        %             +/- 1.0
+  Winding Pitch                                     100
+  Wires                               %             2
+  Ingress Protection Rating           %             3.5
+  Excitation System                                 EN61000-6
+  AVR Model                           kW (Btu/min)  2.7 (154.0)
+
+* dependant on voltage code selected
+
+Alternator Operating Data
+
+  Overspeed
+  Voltage Regulation: (Steady state)
+  Wave Form NEMA = TIF
+  Wave Form IEC = THF
+  Total Harmonic content LL/LN
+  Radio Interference
+  Radiant Heat: 50 Hz
+P26-3SU
+
+Alternator Performance Data
+
+Short Circuit Capacity (%)  270                              Reactances Xd  Reactances X’d             Reactances X”d
+Voltage Code                Motor Starting Capability (kVA)  1.496          0.165                      0.083
+240V                        59                               1.629          0.180                      0.090
+230V                        56                               1.780          0.196                      0.098
+220V                        54
+                                                                                                     kW
+Reactances shown are applicable to prime ratings.                                                    26.0
+*Based on 30% voltage dip at 0.9 power factor.                                                       26.0
+**With optional independent excitation system (PMG / AUX winding)                                    26.0
+
+Output Ratings
+
+                                  Prime                                                     Standby
+                                                                            kVA
+Voltage Code                kVA          kW                                 26.0
+240V                                                                        26.0
+230V                        24.0         24.0                               26.0
+220V
+                            24.0         24.0
+
+                            24.0         24.0
+Documentation
+
+Operation and maintenance manual including circuit wiring diagrams.
+
+Generator Set Standards
+
+The equipment meets the following standards: BS5000, ISO 8528, ISO 3046, IEC 60034, NEMA MG-1.22.
+
+Caterpillar (NI) Limited is the manufacturer of FG Wilson brand diesel generating sets, and our facilities manufacture products in the following
+locations:
+Brazil • China • India
+
+With headquarters in Northern Ireland, FG Wilson products are distributed through a Global Dealer Network.To contact your local Sales Office
+please visit the FG Wilson website at www.fgwilson.com.
+
+In line with our policy of continuous product development, we reserve the right to change specification without notice.
+
