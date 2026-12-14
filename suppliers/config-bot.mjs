@@ -3336,7 +3336,8 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
   const take = (r, exempt) => { if (!exempt) add(perMake, makeOf(r)); seen.add(choiceKey(r)); add(perEngine, r.e.key); add(perSupplier, r.u.supplierId); engSups.set(r.e.key, (engSups.get(r.e.key) || new Set()).add(r.u.supplierId)); out.push(r); };
   // Luật B (`models`, Khoa 20/11/2026): chỗ của một hãng động cơ chia cho các MODEL khác nhau trước. Một dòng của model đã
   // có k dòng được chọn chờ, khi hãng đó (có hãng; dòng không rõ hãng không xét) còn dòng mở (`open`) điểm > 0 của model
-  // mới có ít hơn k dòng; hết model như vậy thì tới dòng thứ hai của cùng model. Xét lại sau mỗi dòng chọn (trần mỗi NCC /
+  // mới có ít hơn k dòng mà dòng đó còn với tới danh sách (xem `room` bên dưới, 14/12/2026); hết model như vậy thì tới dòng
+  // thứ hai của cùng model. Xét lại sau mỗi dòng chọn (trần mỗi NCC /
   // mỗi động cơ / mỗi hãng có thể đóng dòng của model chưa có chỗ). Không `models`: theo thứ tự danh sách như trước.
   const pick = (list, n, { exempt = false, free = false, models = false } = {}) => {
     if (!(models && ruleB)) {
@@ -3345,9 +3346,25 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
     }
     while (out.length < n) {
       const avail = list.filter((r) => open(r, exempt, free)), least = new Map();
-      for (const r of avail) if (realMake(r.e) && r.score > 0) { const m = makeOf(r), c = perEngine.get(r.e.key) || 0; if (!least.has(m) || c < least.get(m)) least.set(m, c); }
       // Một model chưa đủ B_MIN_SUPPLIERS NCC nhận ngay dòng của NCC MỚI (dòng thứ hai của cùng NCC vẫn chờ như trên).
       const fresh = (x) => { const s = engSups.get(x.e.key); return (s?.size || 0) < B_MIN_SUPPLIERS && !s?.has(x.u.supplierId); };
+      // Chỉ chờ model CÒN VỚI TỚI danh sách (chia-cho-model, Khoa duyệt 14/12/2026 "ok sửa luật chia chỗ"): dòng tốt nhất (đầu
+      // tiên trong `list`) của model có k dòng đã chọn vẫn vào kịp các chỗ còn lại khi mọi dòng cùng hãng đứng trước nó mà phải
+      // chờ (model > k dòng, không phải NCC mới) thật sự chờ: số dòng mở đứng trước nó trừ các dòng chờ đó < số chỗ còn lại.
+      // Trước đây mọi model có dòng mở đều tính, nên một dòng điểm thấp không bao giờ vào (IB2500291421#0: Mitsubishi
+      // S6A3-PTAA 160) giữ `least` = 0 và các dòng cao hơn cùng hãng (acepow 251, rcg 229) nhường chỗ cho hãng khác.
+      // `wait` đếm theo hãng: wait[m][c] = số dòng mở đã đi qua của hãng m mà model đã có > c dòng và không phải NCC mới.
+      const room = n - out.length, wait = new Map(), seenModel = new Set();
+      avail.forEach((r, i) => {
+        if (!realMake(r.e)) return;
+        const m = makeOf(r), c = perEngine.get(r.e.key) || 0, w = wait.get(m) || wait.set(m, []).get(m);
+        if (r.score > 0 && !seenModel.has(r.e.key)) {
+          seenModel.add(r.e.key);
+          const ahead = i - w.slice(c + 1).reduce((s, x) => s + (x || 0), 0);
+          if (ahead < room && (!least.has(m) || c < least.get(m))) least.set(m, c);
+        }
+        if (!fresh(r)) w[c] = (w[c] || 0) + 1;
+      });
       const r = avail.find((x) => !realMake(x.e) || fresh(x) || (perEngine.get(x.e.key) || 0) <= (least.get(makeOf(x)) ?? Infinity));
       if (!r) break;
       take(r, exempt);
