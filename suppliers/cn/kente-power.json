@@ -458,6 +458,66 @@
         "| Modellu Genset | 50HZ PF = 0.8 400/230V 3Phase 4Wire | Mudellu di mutore | cil | Bore | Cicogna | spustamentu | guvernatore | Dimensione di tipu aperta"
       ],
       "file": "sources/kente-power/180.md"
+    },
+    {
+      "n": 1001,
+      "url": "https://www.kentepower.com/uploads/7998c71c1.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "KT SERIES YANGDONG DIESELGENERATING SETS"
+      ],
+      "file": "sources/kente-power/1001.md"
+    },
+    {
+      "n": 1002,
+      "url": "https://www.kentepower.com/uploads/341f35a01.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "KT SERIES YANGDONG DIESELGENERATING SETS"
+      ],
+      "file": "sources/kente-power/1002.md"
+    },
+    {
+      "n": 1003,
+      "url": "https://www.kentepower.com/uploads/02cc64821.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "KT SERIES YANGDONG DIESELGENERATING SETS"
+      ],
+      "file": "sources/kente-power/1003.md"
+    },
+    {
+      "n": 1004,
+      "url": "https://www.kentepower.com/uploads/f4e795ae1.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "KT SERIES YANGDONG DIESELGENERATING SETS"
+      ],
+      "file": "sources/kente-power/1004.md"
+    },
+    {
+      "n": 1005,
+      "url": "https://www.kentepower.com/uploads/bbfd63dd.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "KT SERIES YANGDONG DIESELGENERATING SETS"
+      ],
+      "file": "sources/kente-power/1005.md"
+    },
+    {
+      "n": 1006,
+      "url": "https://www.kentepower.com/uploads/f8c521a0.pdf",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "KT SERIES YANGDONG DIESELGENERATING SETS"
+      ],
+      "file": "sources/kente-power/1006.md"
     }
   ],
   "confidence": "medium",
@@ -2035,6 +2095,196 @@
         "| KT-SC688 | 688/550 | 625/500 | 141 | SC27G830D2 | 12V | 135 | 155 | 26.6 | Elec. | 3630 * 1720 * 2230 | 4553",
         "| KT-SC825 | 825/660 | 750/600 | 174.9 | SC33W990D2 | 6L | 180 | 215 | 32.8 | Elec. | 4360 * 1620 * 2140 | 6296",
         "| KT-SC950 | 950/760 | 875/700 | 210 | SC33W1150D2 | 6L | 180 | 215 | 32.8 | Elec. | 4360 * 1620 * 2140 | 6296"
+      ]
+    },
+    {
+      "n": 1001,
+      "title": "Datasheet: KT-Y15",
+      "header": [],
+      "rows": [
+        "KT SERIES YANGDONG DIESELGENERATING SETS",
+        "TECHNICAL SPECIFICATION",
+        "YANGDONG POWERED GENERATOR SETS: KT-Y15",
+        "| GENSET MODEL NO. | KT-Y15",
+        "| Rated speed / frequency | 1500 rpm / 50 Hz",
+        "| Standby output（KW/KVA） | 12/15",
+        "| Rated power factor | 0.8（lagging）",
+        "| Maximum output current(A) | 38",
+        "| Dimension(L*W*H)(mm) - open type | 1680*800*1000",
+        "| Weight(kg) | 900",
+        "| Dimension(L*W*H)(mm) - silent type | 2000*900*1150",
+        "| DIESEL ENGINE MODEL | YD480D (YANGDONG)",
+        "| Number of cylinders | 4",
+        "| Bore(mm) | 80",
+        "| Stoke(mm) | 90",
+        "| Total displacement(L) | 1.809",
+        "| Rated power(KW) | 14KW/1500RPM",
+        "| Cooling method | Forced water cooled",
+        "| Starting method | Electric",
+        "| ALTERNATOR MODEL | KT164C (Kentpower)",
+        "| Excitation | Brushless",
+        "| Insulation class | H",
+        "| Protection class | IP23",
+        "| Efficiency | 84.7%",
+        "| Steady state voltage regulation | ≤±0.5%"
+      ]
+    },
+    {
+      "n": 1002,
+      "title": "Datasheet: KT-Y25",
+      "header": [],
+      "rows": [
+        "KT SERIES YANGDONG DIESELGENERATING SETS",
+        "TECHNICAL SPECIFICATION",
+        "YANGDONG POWERED GENERATOR SETS: KT-Y25",
+        "| GENSET MODEL NO. | KT-Y25",
+        "| Rated speed / frequency | 1500 rpm / 50 Hz",
+        "| Standby output（KW/KVA） | 20/25",
+        "| Voltage, Phase and wire | 380/220V, 3 Phase and 4",
+        "| Maximum output current(A) | 38",
+        "| Dimension(L*W*H)(mm)- open type | 1794*800*1000",
+        "| Weight(kg) | 980",
+        "| DIESEL ENGINE MODEL | YSD490D (YANGDONG)",
+        "| Number of cylinders | 4",
+        "| Bore(mm) | 90",
+        "| Stoke(mm) | 100",
+        "| Total displacement(L) | 2.54",
+        "| Cooling method | Forced water cooling",
+        "| Starting method | Electric",
+        "| ALTERNATOR MODEL | KT184E (Kentpower)",
+        "| Excitation | Brushless",
+        "| Insulation class | H",
+        "| Protection class | IP23",
+        "| Efficiency | 86.9%",
+        "| Steady state voltage regulation | ≤±0.5%"
+      ]
+    },
+    {
+      "n": 1003,
+      "title": "Datasheet: KT-Y35",
+      "header": [],
+      "rows": [
+        "KT SERIES YANGDONG DIESELGENERATING SETS",
+        "TECHNICAL SPECIFICATION",
+        "YANGDONG POWERED GENERATOR SETS: KT-Y35",
+        "| GENSET MODEL NO. | KT-Y35",
+        "| Rated speed / frequency | 1500 rpm / 50 Hz",
+        "| Standby output（KW/KVA） | 28/35",
+        "| Voltage, Phase and wire | 380/220V, 3 Phase and 4",
+        "| Rated power factor | 0.8（lagging）",
+        "| Maximum output current(A) | 53",
+        "| Dimension(L*W*H)(mm) - open type | 1794*800*1000",
+        "| Weight(kg) | 980",
+        "| Dimension(L*W*H)(mm) - silent type | 2000*980*1250",
+        "| DIESEL ENGINE MODEL | Y4102D (YANGDONG)",
+        "| Number of cylinders | 4",
+        "| Bore(mm) | 102",
+        "| Stoke(mm) | 118",
+        "| Total displacement(L) | 3.857",
+        "| Cooling method | Forced water cooled",
+        "| Starting method | Electric",
+        "| ALTERNATOR MODEL | KT184G (Kentpower)",
+        "| Excitation | Brushless",
+        "| Insulation class | H",
+        "| Protection class | IP23",
+        "| Efficiency | 88.5%",
+        "| Steady state voltage regulation | ≤±0.5%"
+      ]
+    },
+    {
+      "n": 1004,
+      "title": "Datasheet: KT-Y45",
+      "header": [],
+      "rows": [
+        "KT SERIES YANGDONG DIESELGENERATING SETS",
+        "TECHNICAL SPECIFICATION",
+        "YANGDONG POWERED GENERATOR SETS: KT-Y45",
+        "| GENSET MODEL NO. | KT-Y45",
+        "| Rated speed / frequency | 1500 rpm / 50 Hz",
+        "| Standby output（KW/KVA） | 36/45",
+        "| Voltage, Phase and wire | 380/220V, 3 Phase and 4",
+        "| Rated power factor | 0.8（lagging）",
+        "| Maximum output current(A) | 68",
+        "| Dimension(L*W*H)(mm) - open type | 1794*800*1000",
+        "| Weight(kg) | 980",
+        "| Dimension(L*W*H)(mm) - silent type | 2000*980*1250",
+        "| DIESEL ENGINE MODEL | Y4102ZLD (YANGDONG)",
+        "| Number of cylinders | 4",
+        "| Bore(mm) | 102",
+        "| Stoke(mm) | 118",
+        "| Total displacement(L) | 3.875",
+        "| Cooling method | Forced water cooled",
+        "| Starting method | Electric",
+        "| ALTERNATOR MODEL | KT224C (Kentpower)",
+        "| Excitation | Brushless",
+        "| Insulation class | H",
+        "| Protection class | IP23",
+        "| Efficiency | 88.5%",
+        "| Steady state voltage regulation | ≤±0.5%"
+      ]
+    },
+    {
+      "n": 1005,
+      "title": "Datasheet: KT-Y50",
+      "header": [],
+      "rows": [
+        "KT SERIES YANGDONG DIESELGENERATING SETS",
+        "TECHNICAL SPECIFICATION",
+        "YANGDONG POWERED GENERATOR SETS: KT-Y50",
+        "| GENSET MODEL NO. | KT-Y50",
+        "| Rated speed / frequency | 1500 rpm / 50 Hz",
+        "| Standby output（KW/KVA） | 40/50",
+        "| Voltage, Phase and wire | 380/220V, 3 Phase and 4",
+        "| Rated power factor | 0.8（lagging）",
+        "| Maximum output current(A) | 76",
+        "| Dimension(L*W*H)(mm) - open type | 1794*800*1000",
+        "| Weight(kg) | 980",
+        "| Dimension(L*W*H)(mm) - silent type | 2000*980*1250",
+        "| DIESEL ENGINE MODEL | Y4102ZLD (YANGDONG)",
+        "| Number of cylinders | 4",
+        "| Bore(mm) | 102",
+        "| Stoke(mm) | 118",
+        "| Total displacement(L) | 3.875",
+        "| Cooling method | Forced water cooled",
+        "| Starting method | Electric",
+        "| ALTERNATOR MODEL | KT224D (Kentpower)",
+        "| Excitation | Brushless",
+        "| Insulation class | H",
+        "| Protection class | IP23",
+        "| Efficiency | 88.5%",
+        "| Steady state voltage regulation | ≤±0.5%"
+      ]
+    },
+    {
+      "n": 1006,
+      "title": "Datasheet: KT-Y60",
+      "header": [],
+      "rows": [
+        "KT SERIES YANGDONG DIESELGENERATING SETS",
+        "TECHNICAL SPECIFICATION",
+        "YANGDONG POWERED GENERATOR SETS: KT-Y60",
+        "| GENSET MODEL NO. | KT-Y60",
+        "| Rated speed / frequency | 1500 rpm / 50 Hz",
+        "| Standby output（KW/KVA） | 48/60",
+        "| Voltage, Phase and wire | 380/220V, 3 Phase and 4",
+        "| Rated power factor | 0.8（lagging）",
+        "| Maximum output current(A) | 91",
+        "| Dimension(L*W*H)(mm) - open type | 1794*800*1000",
+        "| Weight(kg) | 980",
+        "| Dimension(L*W*H)(mm) - silent type | 2000*980*1250",
+        "| DIESEL ENGINE MODEL | Y4105ZLD (YANGDONG)",
+        "| Number of cylinders | 4",
+        "| Bore(mm) | 105",
+        "| Stoke(mm) | 118",
+        "| Total displacement(L) | 4.1",
+        "| Cooling method | Forced water cooled",
+        "| Starting method | Electric",
+        "| ALTERNATOR MODEL | KT224E (Kentpower)",
+        "| Excitation | Brushless",
+        "| Insulation class | H",
+        "| Protection class | IP23",
+        "| Efficiency | 88.5%",
+        "| Steady state voltage regulation | ≤±0.5%"
       ]
     }
   ],
