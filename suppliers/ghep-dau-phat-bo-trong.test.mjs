@@ -92,6 +92,9 @@ test("IB2600626251 #7 4TNV98 (tờ một model, 40 kVA không ghi mức): ghép 
   assert.ok(c.gaps.some((g) => /^Đầu phát TAL 042 E ghép theo datasheet hãng leroy-somer-fuzhou \[1016\]; .*động cơ 4TNV98\./.test(g)), c.gaps.join(" / "));
   assert.equal(B.wholeSupplier({ ...c, controller: { model: "DSE7320 MKII", src: { kind: "catalog" } } }), false);
   assert.equal(B.cfgKindOf(c), "composed");
+  // Soát #1690: dòng ghi 40 kVA không nói mức → gap nói rõ (một lần, lũy đẳng qua các lần chạy lại ở test lũy đẳng).
+  assert.equal(c.gaps.filter((g) => g === "Đầu phát ghép: dòng chào ghi 40 kVA, không nói prime hay standby; code chọn đầu phát từ 40 kVA: cần NCC xác nhận mức công suất.").length, 1, c.gaps.join(" / "));
+  assert.ok(!r.configs[0].gaps.some((g) => /không nói prime hay standby/.test(g)));
   assert.equal(B.cfgKindOf(r.configs[0]), "lack");
 });
 

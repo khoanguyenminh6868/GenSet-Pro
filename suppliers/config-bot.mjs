@@ -7447,7 +7447,7 @@ export function altFillPut(c, list) {
 // `altFill.checksWas`, thay bằng check "chưa rõ" mới để các hàm chấm code chấm lại trên đầu phát mới. Chạy lại với alt-fill.json: gỡ rồi
 // chọn lại (lũy đẳng); chạy lại không tệp (kết quả lưu): giữ như altFillPut.
 export const ALT_AUTO_RULE = "dau-phat-ghep";
-const ALT_AUTO_NONE = /^Đầu phát ghép: code thử \d+ ứng viên/, ALT_CONV_GAP = /^Đầu phát ghép: dòng chào chỉ ghi kW/;
+const ALT_AUTO_NONE = /^Đầu phát ghép: code thử \d+ ứng viên/, ALT_CONV_GAP = /^Đầu phát ghép: dòng chào (chỉ ghi kW|ghi [\d.,]+ kVA, không nói prime hay standby)/;
 // A row of alt-fill.json's `rows` (altFillOf): supplier, n, engine, genset model.
 export const altRowKey = (u, engine) => [u?.supplierId || "", Number(u?.n), CAT.keyOf(engine || ""), CAT.keyOf(u?.genset || "")].join("|");
 // The genset row's kVA an alternator of this configuration must give: the prime kVA; no prime → the largest kVA the row writes at any
@@ -7462,7 +7462,7 @@ export function rowKvaNeed(u, { phase = null } = {}) {
   const all = Object.entries(p).filter(([, v]) => v?.kVA > 0);
   if (all.length) {
     const [lvl, v] = all.reduce((a, b) => (b[1].kVA > a[1].kVA ? b : a));
-    return { kva: v.kVA, why: `dòng không ghi công suất liên tục, lấy số lớn nhất dòng ghi ${fmt(v.kVA)} kVA (${ROW_LVL_VI[lvl] || lvl})` };
+    return { kva: v.kVA, ...(lvl === "rated" ? { rated: true } : {}), why: `dòng không ghi công suất liên tục, lấy số lớn nhất dòng ghi ${fmt(v.kVA)} kVA (${ROW_LVL_VI[lvl] || lvl})` };
   }
   const kws = Object.entries(p).filter(([, v]) => v?.kW > 0);
   if (!kws.length) return null;
@@ -7517,8 +7517,11 @@ export function altAuto(c, list, { u, need, reqs = [], RT, sourcesDir, try_ = nu
     if (bad.length) { off.push(`${m.model} không đạt khi chấm: ${bad.join(", ")}`); continue; }
     Object.assign(c, { alternator: t.alternator, checks: t.checks });
     c.gaps = (c.gaps || []).filter((g) => !ALT_AUTO_NONE.test(g) && !ALT_CONV_GAP.test(g));
-    altFillPut(c, undefined);
+    // Soát #1690 (điều phối 14/12/2026): a row writing "40 kVA" with no rating is said so. Before altFillPut, which puts its own gap last
+    // (a saved result run again keeps the same order).
+    if (k.rated) c.gaps.push(`Đầu phát ghép: dòng chào ghi ${fmt(k.kva)} kVA, không nói prime hay standby; code chọn đầu phát từ ${fmt(k.kva)} kVA: cần NCC xác nhận mức công suất.`);
     if (k.conv) c.gaps.push(`Đầu phát ghép: dòng chào chỉ ghi kW, code quy đổi theo cosφ ${String(k.conv.pf).replace(".", ",")}${k.conv.fromRow ? " của dòng" : ""} (${fmt(k.conv.kW)} kW → ${fmt(k.kva)} kVA) chỉ để chọn đầu phát, không phải số NCC chào: cần NCC xác nhận công suất kVA.`);
+    altFillPut(c, undefined);
     return true;
   }
   return none(`${off.join("; ")} (${k.why}, HSMT ${fmt(need.kva)} kVA)`);
