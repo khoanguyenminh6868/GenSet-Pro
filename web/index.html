@@ -324,7 +324,7 @@ table.spec1 thead{display:none}table.spec1,table.spec1 tbody,table.spec1 tr,tabl
 .kv dt{color:var(--muted)}.kv dd{margin:0;overflow-wrap:anywhere}
 /* Bảng định mức đầu phát (catStdRatingsHtml): nhãn đứng trên, bảng rộng hết hàng; ô không xuống dòng (số "33,6" không bị cắt thành "33," / "6"), bảng quá rộng thì cuộn ngang trong khung. */
 .kv dt.rt,.kv dd.rt{grid-column:1/-1}.kv dd.rt{margin-bottom:6px}.rtable th,.rtable td{white-space:nowrap}.rtable td .chip{white-space:nowrap!important;max-width:none!important;overflow-wrap:normal!important}.rtable td.num{text-align:right;font-variant-numeric:tabular-nums}.rtable th.num{text-align:right}
-/* Thông số bộ điều khiển (catStdCtlHtml): ba khối, mỗi khối một lưới nhãn / giá trị; chữ xuống dòng ở khoảng trắng, chỉ cắt giữa từ khi một từ dài hơn cả dòng. */
+/* Thông số bộ điều khiển (catStdCtlHtml): ba khối, mỗi khối một lưới nhãn / giá trị, mọi khối cùng cột nhãn `kvd` (Khoa 14/12/2026: không dùng `kvw` tự co theo nhãn dài nhất, các khối lệch nhau); chữ xuống dòng ở khoảng trắng, chỉ cắt giữa từ khi một từ dài hơn cả dòng. */
 .ctlsec{margin:6px 0 10px}.ctlsec>b{display:block;margin-bottom:4px}.kv.ctl{margin-bottom:4px}.kv.ctl dd{overflow-wrap:break-word}.ctlsub{font-size:12px;font-weight:600;color:var(--muted);margin:6px 0 2px}.ctlsub:first-child{margin-top:0}.ctlsrc{margin-left:10px}
 /* Nhóm gập của khối Bảo vệ (Tên khác, Cảnh báo): dòng bấm cao ≥ 28 px cho ngón tay ở mobile; nội dung thụt vào. */
 details.ctlfold{margin:4px 0 2px}details.ctlfold>summary{list-style:none;cursor:pointer;font-size:12px;font-weight:600;color:var(--violet);padding:5px 0;min-height:28px;box-sizing:border-box;display:flex;align-items:center;gap:6px}details.ctlfold>summary::-webkit-details-marker{display:none}details.ctlfold[open]>summary>.chev{transform:rotate(90deg)}details.ctlfold>summary>.chev{display:inline-block;transition:transform .15s}.ctlfoldb{padding-left:10px;border-left:2px solid var(--line)}
@@ -4548,7 +4548,7 @@ function catStdCtlRowHtml(r) {
   return r.key === "alarms" ? catStdCtlFold("Cảnh báo", r.values.length, body) : body;
 }
 function catStdCtlHtml(g) {
-  return g.std.sections.map((s) => h`<div class="ctlsec"><b>${s.vi}</b><dl class="kv kvw ctl">${raw(s.rows.map((r) => h`<dt>${r.label}</dt><dd>${raw(catStdCtlRowHtml(r))}</dd>`).join(""))}</dl></div>`).join("")
+  return g.std.sections.map((s) => h`<div class="ctlsec"><b>${s.vi}</b><dl class="kv kvd ctl">${raw(s.rows.map((r) => h`<dt>${r.label}</dt><dd>${raw(catStdCtlRowHtml(r))}</dd>`).join(""))}</dl></div>`).join("")
     + h`<div class="muted small">Chỉ hiện điều nguồn ghi (chữ nguồn, không suy ra). Mục nguồn không ghi thì không có dòng: không có nghĩa là bộ điều khiển không có chức năng đó.</div>`;
 }
 function catStdGroupHtml(g) {
