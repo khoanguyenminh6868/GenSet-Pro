@@ -1,12 +1,12 @@
 # Đối chiếu 528 model / 210 tài liệu agy tìm được (14/12/2026)
 
-**Kết luận: thiếu thật 146 / 528 model, trong đó 128 làm được ngay, 18 chờ anh trả lời.** Thêm 94 model có trong brochure nhiều model, cần viết bộ đọc.
+**Kết luận: thiếu thật 146 / 528 model, trong đó 127 làm được ngay, 19 chờ anh trả lời.** Thêm 94 model có trong brochure nhiều model, cần viết bộ đọc.
 So với `main` 14/12 và PR #1665, #1666, #1667, #1680, #1686, #1688. Chưa nạp gì.
 
 | Nhóm | Đầu phát | Động cơ | BĐK | Tổng |
 |---|---:|---:|---:|---:|
-| Bù được ô trống | 98 | 24 | 6 | 128 |
-| Bù được, chờ anh trả lời | 13 | 5 | 0 | 18 |
+| Bù được ô trống | 97 | 24 | 6 | 127 |
+| Bù được, chờ anh trả lời | 14 | 5 | 0 | 19 |
 | Cần bộ đọc mới | 7 | 87 | 0 | 94 |
 | Mâu thuẫn số đang có | 5 | 8 | 0 | 13 |
 | Đã có đủ | 11 | 54 | 2 | 67 |
@@ -14,7 +14,7 @@ So với `main` 14/12 và PR #1665, #1666, #1667, #1680, #1686, #1688. Chưa n�
 | Tờ không đạt | 71 | 96 | 8 | 175 |
 | Tổng | 205 | 307 | 16 | 528 |
 
-- 98 đầu phát bù được: đa số tờ ĐÃ có trên main, chỉ thiếu phép nối tên anh chốt 08/12 (`LSA47.2M7/400KW`, `DPC404F/TAL-A49-E`). Tờ mới thật chỉ vài tờ: S0L1-L1, Mecc Alte bản cũ.
+- 97 đầu phát bù được: đa số tờ ĐÃ có trên main, chỉ thiếu phép nối tên anh chốt 08/12 (`LSA47.2M7/400KW`, `DPC404F/TAL-A49-E`). Tờ mới thật chỉ vài tờ: S0L1-L1, Mecc Alte bản cũ.
 - 24 động cơ bù được: phần lớn chỉ thiếu 1–3 trường (kiểu nạp khí, công suất).
 - 175 tờ không đạt: nguồn không được dùng (weichai.com.vn, hnd-engine, sdec-engine, dbmoteurs, volspec, mtu-allison…), tên khác dạng, tờ tổ máy, tờ động cơ thuỷ, sổ tay.
 
