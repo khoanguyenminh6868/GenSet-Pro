@@ -3553,10 +3553,6 @@ o-them	LSC30S3-6	4B3.9-G1	spec.fuel75	5.6 [L/h]		n1610 60Hz; nguyên văn: | Typ
 o-them	LSC30S3-6	4B3.9-G1	spec.fuel50	4.8 [L/h]		n1610 60Hz; nguyên văn: | Displacement………………………………………3.9L | At 50% of power rating……………………………4.8 (L/h)
 o-them	LSC30S3-6	4B3.9-G1	spec.voltage	127/220 , 255/440, [V]		n1610 60Hz; nguyên văn: | Voltage | V | 127/220 , 255/440,
 o-them	LSC30S3-6	4B3.9-G1	spec.speed	1800 [rpm]		n1610 60Hz; nguyên văn: | Rated speed | rpm | 1800
-o-them	LSV375S3-6E	TAD843GE	spec.fuel75	59.2 [L/h]		n1611 60Hz; nguyên văn: | Type…………………In-line four stroke diesel engine with | At 75% of power rating……………………………..59.2(L/h)
-o-them	LSV375S3-6E	TAD843GE	spec.fuel50	41.7 [L/h]		n1611 60Hz; nguyên văn: | direct injection | At 50% of power rating…………………….…..…...41.7 (L/h)
-o-them	LSV375S3-6E	TAD843GE	spec.voltage	127/220V;255/440V [V]		n1611 60Hz; nguyên văn: | Voltage | V | 127/220V;255/440V
-o-them	LSV375S3-6E	TAD843GE	spec.speed	1800 [rpm]		n1611 60Hz; nguyên văn: | Rated speed | rpm | 1800
 o-them	LSC500S3-1	KTA19-G3	spec.voltage	230/400 [V]		n1612 50Hz; nguyên văn: | Voltage | V | 230/400 | ØThe generator set complies with ISO 8528-5, Class G3
 o-them	LSC500S3-1	KTA19-G3	spec.speed	1500 [rpm]		n1612 50Hz; nguyên văn: | Rated speed | rpm | 1500
 o-them	LSC500S3-1	KTA19-G3	spec.excit	Brushless, Permanent-Magnet,		n1612 50Hz; nguyên văn: | Exciter type | Brushless, Permanent-Magnet,
