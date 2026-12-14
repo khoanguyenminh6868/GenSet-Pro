@@ -126,6 +126,50 @@ test("(2) NCC ghi cả hai kiểu (một ô, hay hai dòng cùng NCC) → cần 
   assert.equal(r.configs[0].checks.find((y) => y.item === "Bộ điều tốc").status, "confirm");
 });
 
+test("C3 (Khoa 15/12/2026): dòng chào tự ghi rõ một loại → loại của chính dòng; chỉ NCC ghi một loại ở mọi trang (acepow-fuan n104 hai dòng được áp)", () => {
+  const K = "4BT3.9-G2", lE = "| APW-60 | 4BT3.9-G2 | Electronic", lM = "| APW-60 | 4BT3.9-G2 | Mechanically";
+  const f = [gov("longkai-power", 1052, "Mechanical/Electrical"), gov("sanq-power", 1011, "Electronic"), gov("sanq-power", 1012, "Electronic"),
+    gov("voltgent", 1530, "Electronic"), gov("voltgent", 1529, "Mechanical"), gov("gfe-power", 7, "Mechanical"),
+    { ...gov("acepow-fuan", 104, "Electronic"), line: lE }, { ...gov("acepow-fuan", 104, "Mechanically"), line: lM }];
+  const sc = (want, own) => SW.scoreRow({ governor: want }, f, null, { model: K, own: [own] });
+  assert.equal(SW.govStateOf(f, { model: K }).state, "both", "không dòng: vẫn cả hai");
+  // Áp: NCC một loại ở mọi trang (sanq-power hai trang cùng điện tử; gfe-power cơ khí), acepow-fuan mỗi dòng một loại cùng trang.
+  assert.deepEqual([sc("e", { supplierId: "sanq-power", n: [1011] }).score, sc("m", { supplierId: "sanq-power", n: [1011] }).score], [SW.POINTS.governor, SW.FAIL]);
+  assert.deepEqual([sc("m", { supplierId: "gfe-power", n: [7] }).score, sc("e", { supplierId: "gfe-power", n: [7] }).score], [SW.POINTS.governor, SW.FAIL]);
+  assert.deepEqual([sc("e", { supplierId: "acepow-fuan", n: [104], line: lE }).score, sc("e", { supplierId: "acepow-fuan", n: [104], line: lM }).score], [SW.POINTS.governor, SW.FAIL]);
+  const r = sc("e", { supplierId: "sanq-power", n: [1011] });
+  assert.ok(r.why.some((w) => /dòng chào sanq-power \[1011\]/.test(w)), r.why.join(" | "));
+  assert.deepEqual(r.basis.governor.row.map((x) => x.n), [1011]);
+  // Không áp: NCC mỗi trang một loại (voltgent), ô hai chữ (longkai), dòng không ô, acepow không có chữ dòng (hai ô cùng số nguồn).
+  for (const own of [{ supplierId: "voltgent", n: [1530] }, { supplierId: "longkai-power", n: [1052] }, { supplierId: "sanq-power", n: [999] }, { supplierId: "acepow-fuan", n: [104] }]) {
+    const x = sc("e", own);
+    assert.equal(x.score, 0, JSON.stringify(own));
+    assert.ok(x.why.includes("cần xác nhận: điều tốc (NCC ghi cả hai kiểu)"));
+  }
+  // NCC có cả ô hai chữ lẫn ô một loại ở trang khác: không áp.
+  const g = [...f, gov("longkai-power", 1060, "Electronic")];
+  assert.equal(SW.scoreRow({ governor: "e" }, g, null, { model: K, own: [{ supplierId: "longkai-power", n: [1060] }] }).score, 0);
+  // Tờ hãng thắng dòng chào: mã có tờ hãng (G2) → theo tờ dù dòng ghi một loại.
+  const t = [{ ...gov("weichai-power", 113, "Electronic Governor"), sheet: true }, ...f];
+  assert.equal(SW.scoreRow({ governor: "e" }, t, null, { model: "WP10D200E200", own: [{ supplierId: "gfe-power", n: [7] }] }).score, 0, "dòng ghi ngược tờ: cần xác nhận");
+  // Bước chấm: theo dòng của cấu hình, ghi đè agent; NCC mỗi trang một loại → confirm.
+  const c1 = { ...cfg(K, [chk("unclear")]), suppliers: [{ supplierId: "sanq-power", n: 1011 }] };
+  govChecks(c1, [govReq()], f);
+  assert.equal(c1.checks[0].status, "met");
+  assert.equal(c1.checks[0].rule, "gov-dong-chao");
+  assert.deepEqual([...c1.checks[0].govRow.both].sort(), ["acepow-fuan", "longkai-power", "voltgent"]);
+  const c2 = { ...cfg(K, [chk("met")]), suppliers: [{ supplierId: "gfe-power", n: 7 }] };
+  govChecks(c2, [govReq()], f);
+  assert.equal(c2.checks[0].status, "not_met");
+  const c3 = { ...cfg(K, [chk("met")]), suppliers: [{ supplierId: "voltgent", n: 1530 }] };
+  govChecks(c3, [govReq()], f);
+  assert.equal(c3.checks[0].status, "confirm");
+  // Hai dòng của cấu hình ghi hai loại khác nhau → không áp.
+  const c4 = { ...cfg(K, [chk("met")]), suppliers: [{ supplierId: "sanq-power", n: 1011 }, { supplierId: "gfe-power", n: 7 }] };
+  govChecks(c4, [govReq()], f);
+  assert.equal(c4.checks[0].status, "confirm");
+});
+
 test("(2) ca âm: hai NCC khác nhau trái nhau là mâu thuẫn (chưa rõ), không phải 'cả hai'; tờ hãng / bản / nhóm không đụng", () => {
   const f = [gov("a", 1, "Mechanical"), gov("b", 2, "Electronic")];
   assert.equal(SW.govStateOf(f).state, "conflict");

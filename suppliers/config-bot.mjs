@@ -8660,6 +8660,15 @@ export function govChecks(c, reqs, facts = []) {
         factSrc: { supplierId: f.supplierId, n: f.n, line: f.line }, status, ...(ask ? { confirm: "order" } : {}), byCode: true, rule: "gov-to-hang", govSheet: { state: gs.state, ...(gs.others ? { others: gs.others } : {}), ...(gs.ownOther ? { ownOther: gs.ownOther } : {}) }, note });
       continue;
     }
+    // Dòng chào của cấu hình tự ghi rõ MỘT loại, NCC đó ghi một loại ở mọi trang của mã (C3, Khoa 15/12/2026): theo dòng, ghi đè agent.
+    if (gs.state === "row") {
+      const f = gs.rows[0], status = gs.kind === want ? "met" : "not_met";
+      if (x) { delete x.conflict; delete x.govConflict; delete x.govBoth; delete x.confirm; }
+      putCheck(c, x, { ...head, offered: GOV_VI[gs.kind][0].toUpperCase() + GOV_VI[gs.kind].slice(1), sourceQuote: f.line, factSrc: { supplierId: f.supplierId, n: f.n, line: f.line },
+        status, byCode: true, rule: "gov-dong-chao", govRow: { both: gs.both, rows: gs.rows.map((g) => ({ supplierId: g.supplierId, n: g.n, line: g.line })) },
+        note: `Code ghi: nhà cung cấp ${gs.both.join(", ")} ghi động cơ ${model} có cả hai kiểu điều tốc; dòng chào của cấu hình (${govSrc(f)}) ghi điều tốc ${GOV_VI[gs.kind]}; HSMT yêu cầu điều tốc ${GOV_VI[want]}.` });
+      continue;
+    }
     if (gs.state === "both") {
       const own = gs.list.filter((g) => gs.both.includes(g.f.supplierId) && g.kind), why = `Code ghi: nhà cung cấp ${gs.both.join(", ")} ghi động cơ ${model} có cả hai kiểu điều tốc (cơ khí và điện tử): ${own.map((g) => govSrc(g.f)).join("; ")}; HSMT yêu cầu điều tốc ${GOV_VI[want]}: ${GOV_BOTH_MARK}`;
       const base = { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", part: "engine", level: r.level === "option" ? "option" : "core" };
