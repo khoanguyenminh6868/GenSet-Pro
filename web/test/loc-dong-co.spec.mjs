@@ -265,6 +265,12 @@ test("máy tính 1280: bộ lọc tab Động cơ gọn trong 3 dòng, đủ m�
   expect(mids.filter((m, i) => i === 0 || m - mids[i - 1] > 4).length).toBe(3);
   const wrap = await page.locator("#catBody .lkfilt").boundingBox();
   for (const b of boxes) { expect(b.left).toBeGreaterThanOrEqual(wrap.x - 1); expect(b.right).toBeLessThanOrEqual(wrap.x + wrap.width + 1); }
+  // Khoa 14/12 "move tốc độ quay xuống để tỉ số nén không bị cụt": Tốc độ quay cùng dòng Điều tốc, Tỉ số nén rộng 3 cột, Hệ thống nạp khí rộng 2 cột.
+  const box = (sel) => page.locator(sel).boundingBox();
+  const [speed, gov, compr, cyl, asp, start] = await Promise.all(["#catSpeed", "#catGov", "#catComprBox", "#catCyl", "#catAsp", "#catStart"].map(box));
+  expect(Math.abs((speed.y + speed.height / 2) - (gov.y + gov.height / 2))).toBeLessThanOrEqual(4);
+  expect(compr.width).toBeGreaterThan(cyl.width * 2.5);
+  expect(asp.width).toBeGreaterThan(start.width * 1.8);
   await page.screenshot({ path: test.info().outputPath("may-tinh-3-dong.png") });
 });
 

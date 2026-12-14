@@ -78,6 +78,20 @@ NAMING["wintpower"] = (file) => ({ group: file, variant: "", byText: true, fits:
 // PDF đợt 1a (tiếp): fdk-energy names a sheet by the set without the "FDK-" the sheet prints ("CG250-H1-QSL9-G2.pdf" → "FDK-CG250/H1").
 NAMING["fdk-energy"] = (file) => { const b = byFile(file); return { ...b, fits: (g) => b.fits(String(g).replace(/^FDK-/, "")) }; };
 NAMING["westinpower"] = byFile; // PDF đợt 1a (tiếp): "TP2500T.pdf", "TP1100(127 220V)/TP1100LS.pdf" name the set
+// westinpower-tan-so (Khoa duyệt 14/12/2026): a westinpower sheet of another FREQUENCY or VOLTAGE is its own configuration, so the
+// "one sheet" key of the set is set + engine + frequency + voltage, all from the sheet's own head line ("DIESEL GENERATING SET
+// 220/127V-60Hz-3Phase", catalog.js setVoltKey), never from the link. The link's folders ("60Hz/TP/TP1100(127 220V)/…") must
+// agree with the sheet: a "50Hz/" link holding a 60 Hz sheet (TP220LS, TP220ZS) is not taken (listed with the two values).
+// Only westinpower. (T / L / Z, one per set, is applied after this, within one frequency + voltage: suppliers/CLAUDE.md.)
+export const SHEET_VARIANT = { westinpower: (o) => C.setVoltKey(o.freq, o.setVolt) || "" };
+export function linkAgrees(id, url, o) {
+  if (id !== "westinpower") return null;
+  const u = decodeURIComponent(new URL(url).pathname), f = u.match(/\/(50|60)Hz\//), v = u.match(/\((\d{3}) (\d{3})V\)\//);
+  const why = [];
+  if (f && +f[1] !== o.freq) why.push(`link ${f[1]} Hz, tờ ${o.freq} Hz`);
+  if (v && C.setVoltKey(o.freq, `${v[1]}/${v[2]}V`)?.split("|")[1] !== C.setVoltKey(o.freq, o.setVolt)?.split("|")[1]) why.push(`link ${v[1]}/${v[2]} V, tờ ${o.setVolt || "không ghi"}`);
+  return why.length ? `link khác chữ tờ: ${why.join("; ")}` : null;
+}
 NAMING["pauway-tianjin"] = byFile;
 // fg-wilson (pdf-edge, 13/12/2026): the files are Caterpillar asset numbers ("CM20160905-12528-29970"), they name no set.
 NAMING["fg-wilson"] = (file) => (/^CM\d{8}-[0-9a-z]+-[0-9a-z]+$/.test(file) ? { group: file, variant: "", byText: true, fits: () => true } : null);
@@ -408,10 +422,14 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       const o = C.sheetPick(id, d.text.split("\n"));
       if (!o || !o.genset || !o.engine || o.rows.length < 3) { log.noSheet.push(l.url); continue; }
       if (!l.fits(o.genset, o.engine, o)) { log.wrongName.push(`${l.url}\t${o.genset}`); continue; }
+      const lk = linkAgrees(id, d.url, o);
+      // (westinpower "50Hz/TP/TP220/TP220LS.pdf" is the very file of "60Hz/TP/TP220(220 380V)/TP220LS.pdf": the link whose folders
+      // agree with the sheet must still be read, so a link left out here does not hold the text for `sameFile`.)
+      if (lk) { (log.linkDiff = log.linkDiff || []).push(`${l.url}\t${o.genset}\t${o.engine}\t${lk}`); if (textOf.get(d.text) === l.url) textOf.delete(d.text); continue; }
       // catalog.js reads the sheet again from the kept rows only (sheetRecords): that reading must give the same figures.
-      const sum = (x) => JSON.stringify(x && [x.genset, x.freq, x.power, x.brand, x.engine, x.alt, x.ctl && x.ctl.value, x.specs, x.encSpecs || [], ...(x.also ? [x.also] : [])]);
+      const sum = (x) => JSON.stringify(x && [x.genset, x.freq, x.setVolt, x.power, x.brand, x.engine, x.alt, x.ctl && x.ctl.value, x.specs, x.encSpecs || [], ...(x.also ? [x.also] : [])]);
       if (sum(C.sheetPick(id, o.rows)) !== sum(o)) { (log.reread = log.reread || []).push(`${l.url}\t${o.genset}`); continue; }
-      const k = C.gensetKeyOf(o.genset) + "|" + C.keyOf(o.engine);
+      const k = C.gensetKeyOf(o.genset) + "|" + C.keyOf(o.engine) + (SHEET_VARIANT[id] ? "|" + SHEET_VARIANT[id](o) : "");
       if (!cand.has(k)) cand.set(k, []);
       cand.get(k).push({ l, d, o, ...sheetTake(sets, o, d.text) });
     }
