@@ -4,7 +4,7 @@
 - Robots: perkins.com chỉ cấm `/*/search`, `/bin/` (không vào hai đường đó). fawde.com cho hết. s7d2 / caterpillar.scene7.com không có robots.txt (404); emc.perkins.com không có (trang lỗi).
 - Perkins: tải **87 PDF** vào `genbid-work\datasheet-hang\dong-co\perkins-com\` (kèm `_index.tsv`), từ 76 trang "Electric Power Generation › Diesel Engines".
 - Model Perkins ≥ 3 NCC: cần 182, **có tờ mới 119**, chỉ có tờ cũ (repo / datasheet-hang) 19, không có tờ 44. Mọi model ≥ 1 NCC (kể cả cách ghi lạ): 317, có tờ mới 131.
-- FAWDE ≥ 3 NCC: cần 82 (mọi: 154), **có tờ 0**. fawde.com/engine chỉ có động cơ xe (China V / VI, khí): 18 trang bảng, lưu chữ ở `fawde-com\`, không model máy phát nào khớp. Không gán tờ gần giống.
+- FAWDE ≥ 3 NCC: cần 82 (mọi: 154), **có tờ 0**. fawde.com/engine chỉ có động cơ xe (China V / VI, khí): 25 trang bảng (7 trang 6DL ở `l1-`…`l6-series/` lần đầu bỏ sót, bổ sung sau khi Khoa hỏi), lưu chữ ở `fawde-com\`, không model máy phát nào khớp. Không gán tờ gần giống.
 - Bị chặn: 1 link đòi đăng nhập. Link chết trên perkins.com: 6 (CDN trả 404).
 
 ## Link anh phải tự bấm (đòi đăng nhập Caterpillar)
