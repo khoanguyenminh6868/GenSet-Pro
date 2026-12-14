@@ -23,7 +23,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 | #1698 | điều tốc | session mới (dieu-toc-52) | G1 / G2 ĐÃ XONG ở 41ffdfe3; điều tra 38 mã ghi cả hai loại → soát |
 | #1696 | 87 tờ Perkins | local_09edfc80 | CI đỏ freq-maker-one, đã nhắn sửa → soát |
 | #1686 | OCR koten 35 dòng | …ScJxJ | 552dbb72, chờ tác giả chốt SHA → soát; rồi koten-ocr-2 |
-| #1666 / #1667 | web đợt 6, 28 NCC | …N1FwZ | soát KHÔNG ĐẠT, đã trả tác giả bỏ nhóm A–G + đo lại; 22 ô chờ Khoa; merge #1666 trước rồi ĐỔI BASE #1667 sang main |
+| #1666 / #1667 | web đợt 6, 28 NCC | …N1FwZ | soát KHÔNG ĐẠT, đã trả tác giả bỏ nhóm A–G + đo lại; Khoa duyệt bỏ 22 ô (đã nhắn); merge #1666 trước rồi ĐỔI BASE #1667 sang main |
 | #1692 / #1693 | công suất 10 dòng; sửa nhỏ | …N7C8p | tác giả đang sửa → soát |
 | #1695 | ComAp PR 2 | …P5VDF | gộp main → soát |
 
@@ -44,7 +44,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 - Ghép đầu phát theo từng dòng + quy đổi kW: …QQitM, PR sau #1690 (ghep-dau-phat-2)
 - koten OCR 2: …ScJxJ, sau #1686 (koten-ocr-2)
 - Nạp 87 tờ Perkins: phiên trên máy local_09edfc80-d7bf-42c9-b66d-789e9f44c327 (trang-thai/perkins-87.md)
-- Keypower 233 + 53 tờ: thống kê XONG (nghiem-thu/keypower-233.md), chờ Khoa duyệt soát mắt 207 tờ + 5 câu
+- Keypower (Khoa duyệt 14/12 23:10): nạp 207 tờ + KPX-S750P ngoại lệ, cứu 27 tờ, 4 tờ cấu hình riêng, so 23 tờ model khác trang (Khoa chờ kết quả so) → trang-thai/keypower-207.md
 - Chưa giao: catalogue genmac / saonon / tide / senci / bobig
 
 **Bẫy vừa gặp:** điều phối đề xuất "trừ điểm chưa rõ để máy trượt một mục lên trên" mà quên luật Khoa 13/12 (cấu hình KHÔNG ĐẠT bị bỏ khỏi danh sách, `dropNotMet`): máy đó lên đầu ứng viên rồi bị bỏ, danh sách còn tệ hơn.
