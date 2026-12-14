@@ -68,7 +68,8 @@ test("keypower: n987 standby theo tờ n1260, n847 prime + standby, n647 / n725 
 
 test("đếm: 65 ô sửa, 55 ô bỏ trống (mỗi dòng nguồn một lần)", () => {
   let fix = 0, drop = 0;
-  for (const id of IDS) for (const r of C.fromSupplier(sup(id))) if (r.kind === "engine") for (const f of r.powerFixed || []) f.to == null ? drop++ : fix++;
+  // Chỉ mục của việc này (cong-suat-5-dong thêm mục depco khác, đếm ở cong-suat-5-dong.test.mjs).
+  for (const id of IDS) for (const r of C.fromSupplier(sup(id))) if (r.kind === "engine") for (const f of r.powerFixed || []) if (f.khoa === "Khoa 14/12/2026 (cong-suat-ghi-sai)") f.to == null ? drop++ : fix++;
   assert.equal(fix, 65);
   assert.equal(drop, 55);
 });

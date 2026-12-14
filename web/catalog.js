@@ -1503,6 +1503,15 @@
             if (ua !== ub) merge(j, kind, { [ua === "kva" ? "kVA" : "kW"]: a, [ub === "kva" ? "kVA" : "kW"]: b });
             return;
           }
+          // "| Rated power | 500/625 kw/kva" (repower-gas n1001; cong-suat-5-dong, Khoa duyệt 14/12/2026): two figures, then their two
+          // units in the same order. Unread before, so the engine's "| Rated power | 660 kw" further down (its part heading "1.2 Gas
+          // engine" is not in the saved table) became the set's output. Only two different units, each figure its own as written.
+          const ord = String(v).match(/^(\d+(?:[.,]\d+)?)\s*\/\s*(\d+(?:[.,]\d+)?)\s*(kva|kw)\s*\/\s*(kva|kw)$/i);
+          if (ord && ord[3].toLowerCase() !== ord[4].toLowerCase()) {
+            const a = fnum(ord[1]), b = fnum(ord[2]); if (!(a > 0) || !(b > 0)) return;
+            merge(j, kind, { [ord[3].toLowerCase() === "kva" ? "kVA" : "kW"]: a, [ord[4].toLowerCase() === "kva" ? "kVA" : "kW"]: b });
+            return;
+          }
           const one = String(v).match(/^(\d+(?:[.,]\d+)?)\s*(kva|kw)?$/i);
           const lu = L.match(/\((kva|kw)\)|\b(kva|kw)\b\s*$/i) || [], unit = one?.[2] || unitCell || lu[1] || lu[2] || (L.match(/\((kva|kw)\)/i) || [])[1];
           if (one && unit) { const f = fnum(one[1]); if (f > 0) merge(j, kind, { [unit.toLowerCase() === "kva" ? "kVA" : "kW"]: f }); else note("số có dấu phẩy nghìn / thập phân không rõ", v); return; }
@@ -9019,6 +9028,27 @@
       "standby 47 / 59 thấp hơn prime 50 / 63 của chính trang: để trống standby, giữ prime", "suppliers/sources/keypower/725.md"]].map(([n, genset, line, cells, why, src]) => ({
       supplierId: "keypower", n, genset, line, act: "fixpower", khoa: CONG_SUAT_KHOA, why: `[keypower n${n} ${genset}] ${why}`,
       fixes: cells.map(([level, unit, from, to]) => ({ level, unit, from, to, why, src })) })),
+    // (4) cong-suat-5-dong (Khoa duyệt 14/12/2026, nghiem-thu/cong-suat-ghi-sai.md mục "Sai rõ"; test suppliers/cong-suat-5-dong.test.mjs).
+    // depco-power: bảng "| Prime output | … | Standby output | …" khác phần đầu chính trang "PRP (kW): / PRP (kVA): / ESP (kW): /
+    // ESP (kVA):" → lấy phần đầu, như n2257 / n2631. n2548 DPK-DW-55 (bảng 30 / 38, 33 / 41; tên máy 55 = ESP kVA), n2632 DPK-DB-35
+    // (bảng 18 / 23, 20 / 25 = bảng cũ của DPK-DB-44), n2013 DPK-DYM-44 (bảng "35kW/344kVA" gõ thừa "3": cả công suất không qua kiểm,
+    // ô trống → `from: null`, chỉ điền khi ô còn trống).
+    ...[[2548, "DPK-DW-55", "| Prime output | 30kW/38kVA | Standby output | 33kW/41kVA", [30, 38, 33, 41], [40, 50, 44, 55]],
+      [2632, "DPK-DB-35", "| Prime output | 18kW/23kVA | Standby output | 20kW/25kVA", [18, 23, 20, 25], [26, 32, 28, 35]],
+      [2013, "DPK-DYM-44", "| Prime output | 32kW/40kVA | Standby output | 35kW/344kVA", [null, null, null, null], [32, 40, 35, 44]]].map(([n, genset, line, from, to]) => {
+      const src = `suppliers/sources/depco-power/${n}.md phần đầu trang "PRP (kW): ${to[0]}", "PRP (kVA): ${to[1]}", "ESP (kW): ${to[2]}", "ESP (kVA): ${to[3]}"`;
+      const why = "phần đầu chính trang (Item NO. " + genset + ") ghi số khác bảng; lấy phần đầu";
+      return { supplierId: "depco-power", n, genset, line, act: "fixpower", khoa: "Khoa 14/12/2026 (cong-suat-5-dong)",
+        why: `[depco-power n${n} ${genset}] bảng "${line}"; phần đầu chính trang ghi PRP ${to[0]} / ${to[1]}, ESP ${to[2]} / ${to[3]}: lấy phần đầu`,
+        fixes: [["prime", "kW"], ["prime", "kVA"], ["standby", "kW"], ["standby", "kVA"]].map(([level, unit], i) => ({ level, unit, from: from[i], to: to[i], why, src })) };
+    }),
+    // genlitec n523 GPD68D6 / GPD68S6 (BF4M2012; bản ghi không có tên tổ máy: khớp theo động cơ): bảng ghi "Standby Power: 53KW/66KVA" /
+    // "Prime Power:60KW/75KVA" (prime > standby); câu mở đầu chính trang "with prime power 54KW/68KVA and standby power 60KW/75KVA" →
+    // prime 54 / 68, standby 60 / 75.
+    { supplierId: "genlitec", n: 523, model: "BF4M2012", line: "Prime Power:60KW/75KVA", act: "fixpower", khoa: "Khoa 14/12/2026 (cong-suat-5-dong)",
+      why: "[genlitec n523 GPD68D6 / GPD68S6] bảng ghi prime 60 / 75 > standby 53 / 66; câu mở đầu trang ghi prime 54KW/68KVA, standby 60KW/75KVA: lấy câu mở đầu",
+      fixes: [["prime", "kW", 60, 54], ["prime", "kVA", 75, 68], ["standby", "kW", 53, 60], ["standby", "kVA", 66, 75]].map(([level, unit, from, to]) => ({ level, unit, from, to,
+        why: "câu mở đầu chính trang ghi prime 54KW/68KVA, standby 60KW/75KVA", src: "suppliers/sources/genlitec/523.md \"… with prime power 54KW/68KVA and standby power 60KW/75KVA.\"" })) },
   ];
   // deman-bang-du (Khoa duyệt 14/12/2026 brief "không suy ra"): catalog 30kW-200kW (n5001) mục "Deutz" in cả mã Weichai WP4D / WP6D;
   // bảng cũ một dòng n2051–2056 KHÔNG ghi hãng cho 6 dòng này (productLines engineMakes rỗng). Bảng đủ cột đọc hãng từ tên trang
@@ -9082,8 +9112,10 @@
         const power = { ...(o.power || {}) }, done = [];
         for (const f of x.fixes) {
           const lv = power[f.level];
-          if (!lv || lv[f.unit] !== f.from) continue;
-          const next = { ...lv };
+          // `from: null` (cong-suat-5-dong, depco n2013): the cell is EMPTY as read (the row's figure did not pass the readers' checks);
+          // filled only while it stays empty.
+          if (f.from === null ? lv?.[f.unit] != null : !lv || lv[f.unit] !== f.from) continue;
+          const next = { ...(lv || {}) };
           if (f.to == null) delete next[f.unit]; else next[f.unit] = f.to;
           if (Object.keys(next).length) power[f.level] = next; else delete power[f.level];
           done.push({ level: f.level, unit: f.unit, from: f.from, to: f.to ?? null, why: f.why, src: f.src, khoa: x.khoa });
