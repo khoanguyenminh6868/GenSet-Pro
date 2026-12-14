@@ -8929,6 +8929,9 @@
     ["tecgen-fujian", 336, "TG18QCSD6", "QC480D", "| Displacement (L) | 1.357", "disp", "yongcai-elecmama: 1.809"],
     ["tecgen-fujian", 142, "TG275WCM", "WP10CD238E200", "| Cylinder No. | 4", "cyl", "fengfa-taizhou, kangwo-guangdong, yongcai-elecmama: 6"],
     ["tecgen-fujian", 272, "TG34B", "F4L912", "| Displacement | 3.77L", "disp", "kanpor-fuan: 4.086"],
+    ["tecgen-fujian", 573, null, "SC7H250D2", "| Compression Ratio | 17.3:1 | 17:1", "compr", "depco-power, fdk-energy, genlitec, longkai-power, pauway-tianjin: 16"],
+    ["tecgen-fujian", 695, null, "YC4A180L-D20", "| Compression Ratio | 17:1 | 18:1", "compr", "keypower, mpmc-powertech, pauway-tianjin, powerzoo: 17.5"],
+    ["tecgen-fujian", 681, "TG41YCS", "YCD4V22D-55", "| Displacement (L) | 2", "disp", "liangzi-yangzhou: 3.25"],
     ["jinlongteng-fujian", 111, "JPE1238", "4008-30TAG3", "| JPE1238 | 900 | 1125 | 990 | 1238 | 4008-30TAG3 | 947 | 1055 | 206 | 244 | 8×160×190 | 153 | 162 | 30.5 | 13.6:1 | JLT634F | S6L1D-F4 | 6200*2200*2550 | 11200 | 4700*2000*2500 | 7700", "compr", "agg-power, fdk-energy, kaihua-genset, mpmc-powertech, pauway-tianjin: 13; depco-power 13.1"],
   ].map(([supplierId, n, genset, model, line, key, others]) => ({ supplierId, n, ...(genset ? { genset } : { model }), line, act: "dropspec", keys: [key], khoa: "điều phối 13/12/2026 (brief web-dot-6, Khoa duyệt 12–13/12)",
     why: `[${supplierId} n${n} ${model}] ô ${key} mâu thuẫn mọi nguồn khác (${others}) và làm đổi loại ứng viên ở top 30: bỏ riêng ô này` }));
