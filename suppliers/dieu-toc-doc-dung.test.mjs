@@ -322,7 +322,14 @@ test("câu tờ hãng tường minh có nguyên văn trong sources", async () =>
     if (x.head) assert.ok(t.includes(x.head));
     if (C?.keyOf) assert.equal(SW.govKeyOf(x.model), C.keyOf(x.model));
   }
-  assert.equal(SW.GOV_MAKER_LINES.length, 9);
+  assert.equal(SW.GOV_MAKER_LINES.length, 10);
+  // 4BTAA3.3-G14 (tờ Cummins, điều phối 15/12/2026): cơ khí ở hai bước, chỉ đúng mã.
+  const g14 = [gov("ade-power", 2055, "Electronic"), gov("ade-power", 2054, "Mechanical"), gov("younes-bros", 1, "Mechanical")];
+  assert.equal(SW.govStateOf(g14, { model: "4BTAA3.3-G14" }).state, "sheet");
+  assert.equal(SW.govStateOf(g14, { model: "4BTAA3.3-G14" }).kind, "m");
+  assert.equal(SW.scoreRow({ governor: "m" }, g14, null, { model: "4BTAA3.3-G14", own: [{ supplierId: "younes-bros", n: [1] }] }).score, SW.POINTS.governor);
+  assert.equal(SW.scoreRow({ governor: "e" }, g14, null, { model: "4BTAA3.3-G14", own: [{ supplierId: "younes-bros", n: [1] }] }).score, SW.FAIL);
+  assert.notEqual(SW.govStateOf(g14, { model: "4BTAA3.3-G13" }).state, "sheet", "mã cùng họ: không áp");
   // WP4.1D66E200 (dieu-toc-52 C2): bảng cột dọc, ô điều tốc là ô thứ 3 sau ô mã trong CÙNG bản ghi (mã | xi lanh | lỗ × hành trình | điều tốc).
   const w = fs.readFileSync(new URL("./sources/weichai-power/115.md", import.meta.url), "utf8").split("\n").map((l) => l.trim()).filter((l) => l && l !== "|");
   const i = w.indexOf("WP4.1D66E200"), h = w.indexOf("Governing System"), m = w.indexOf("Weichai Engine Model");
