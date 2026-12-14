@@ -870,12 +870,17 @@ const makerExcl = (part) => {
   const list = MAKER_EXCLUDE.filter((x) => x.part === part);
   return list.length ? (sid, n) => list.some((x) => x.id === sid && x.n === n) : null;
 };
-export function markMaker(fields, part, e, byId) {
+// `out` (Set, tuỳ chọn): nhận id các NCC hãng đã làm một mục có cờ (chỉ nguồn không bị loại). standardOf ghi tập này thành
+// `makers` của doc động cơ (man-dong-co-chinh-hang, Khoa 14/12/2026): màn Thông số động cơ tách số của hãng khỏi số NCC, cả ở
+// nhóm đường cũ (giá trị catalog chỉ có id NCC, không có cờ).
+// Trường động cơ không có `key` ở spec-fields.json mà màn hiện chung nhóm của khoá danh mục khác (GROUPS của web/spec-std.js).
+const MAKER_KEY_EXTRA = { power_hp: "engPower", cyl_layout: "cyl" };
+export function markMaker(fields, part, e, byId, out = null) {
   const memo = new Map(), isMaker = (id) => (memo.has(id) ? memo.get(id) : memo.set(id, isPartMaker(part, e, byId.get(id))).get(id));
   for (const items of Object.values(fields)) for (const it of items) {
     const ids = it._mk ?? it.ids; // `_mk`: chỉ nguồn không bị MAKER_EXCLUDE loại (Bag có `excl`)
     delete it._mk;
-    if (ids?.some(isMaker)) it.maker = true;
+    if (ids?.some(isMaker)) { it.maker = true; if (out) for (const id of ids) if (isMaker(id)) out.add(id); }
   }
   return fields;
 }
@@ -944,9 +949,16 @@ export function standardOf(suppliers, opts = {}) {
       if (part === "engine") moveEnginePower(fields);
       if (part === "engine") markCopies(fields, () => engineDispVoters(e, factsOf().get(`engine:${e.key}`) || [], byId, rowsMap()));
       if (part === "controller" && ctl.byModel.has(e.key)) fields = ctlFeatureFields(fields, ctl.byModel.get(e.key));
-      markMaker(fields, part, e, byId);
+      const makers = new Set();
+      markMaker(fields, part, e, byId, makers);
       if (oneByDoc.has(`${part}:${e.key}`)) fields = addOneSource(fields, oneByDoc.get(`${part}:${e.key}`));
       const doc = { id: `${part}:${e.key}`, part, key: e.key, model: e.model, make: e.make || null, suppliers: [...e.suppliers].sort(), fields };
+      // `makers`: id NCC hãng (cờ `maker`) của doc ĐỘNG CƠ; `makerKeys`: khoá danh mục (catalog.js, `key` của spec-fields.json) của
+      // các trường có mục mang cờ, để màn biết tờ hãng có ghi một nhóm đường cũ mà màn chưa hiện số của tờ. Chỉ ghi khi có.
+      if (part === "engine" && makers.size) {
+        doc.makers = [...makers].sort(cmp);
+        doc.makerKeys = [...new Set(Object.entries(fields).filter(([, items]) => items.some((it) => it.maker)).map(([f]) => fieldOf.engine[f]?.key || MAKER_KEY_EXTRA[f]).filter(Boolean))].sort(cmp);
+      }
       const unread = bag.unread();
       if (unread) doc.unread = unread;
       doc.hash = hashOf(doc);

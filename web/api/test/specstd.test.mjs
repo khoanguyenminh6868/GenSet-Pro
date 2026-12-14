@@ -63,11 +63,11 @@ test("Mục chỉ giữ value / unit / cond / missing / suppliers / origin; full
   assert.deepEqual((await get({ part: "engine", fields: "compression", full: "1" })).jsonBody[0].fields.compression[0], item);
 });
 
-test("ids (Q2 bước 5) chỉ trả khi sup=1; maker chỉ full=1", async () => {
+test("ids (Q2 bước 5) và maker (man-dong-co-chinh-hang) chỉ trả khi sup=1", async () => {
   const item = { value: 18.2, suppliers: 2, ids: ["a", "b"], maker: true, raw: "18.2:1" };
   rows = [{ id: "engine:A", hash: "h", f_compression: [item] }];
   assert.deepEqual((await get({ part: "engine", fields: "compression" })).jsonBody[0].fields.compression[0], { value: 18.2, suppliers: 2 });
-  assert.deepEqual((await get({ part: "engine", fields: "compression", sup: "1" })).jsonBody[0].fields.compression[0], { value: 18.2, suppliers: 2, ids: ["a", "b"] });
+  assert.deepEqual((await get({ part: "engine", fields: "compression", sup: "1" })).jsonBody[0].fields.compression[0], { value: 18.2, suppliers: 2, ids: ["a", "b"], maker: true });
   assert.deepEqual((await get({ part: "engine", fields: "compression", full: "1" })).jsonBody[0].fields.compression[0], item);
 });
 
@@ -202,4 +202,19 @@ test("Bộ phận: part / key sai → 400 không đọc; thiếu token 401; Supa
   assert.equal((await get({ part: "engine", key: "X" })).statusCode, 502);
   db.override = async (req) => (req.u.pathname === "/rest/v1/spec_std" ? new Response("[]", { status: 200 }) : null);
   assert.deepEqual((await get({ part: "engine", fields: "cylinders", key: "X" })).jsonBody, []);
+});
+
+test("NCC hãng của doc động cơ (makers=1, man-dong-co-chinh-hang): chỉ engine, chỉ doc có makers, trang 1000 dòng; sai → 400; thiếu token 401", async () => {
+  for (const q of [{ part: "alternator", makers: "1" }, { part: "engine", makers: "2" }, { part: "engine", makers: "1", from: "100001" }]) assert.equal((await get(q)).statusCode, 400, JSON.stringify(q));
+  assert.equal((await get({ part: "engine", makers: "1" }, null)).statusCode, 401);
+  assert.equal(reads().length, 0);
+  rows = [{ id: "engine:KTA50G3", makers: ["cummins-engines"], makerKeys: ["fuelsys", "oil"] }, { id: "engine:19,000MAX", makers: ["x", 5], makerKeys: null }];
+  const r = await get({ part: "engine", makers: "1", from: "1000" });
+  assert.deepEqual(r.jsonBody, [{ id: "engine:KTA50G3", key: "KTA50G3", makers: ["cummins-engines"], makerKeys: ["fuelsys", "oil"] }, { id: "engine:19,000MAX", key: "19,000MAX", makers: ["x"], makerKeys: [] }]);
+  const c = reads().at(-1), p = new URLSearchParams(c.search);
+  assert.equal(p.get("select"), "id,makers:data->makers,makerKeys:data->makerKeys");
+  assert.equal(p.get("data->makers"), "not.is.null");
+  assert.equal(p.get("hash"), "neq.gone");
+  assert.equal(c.headers.Range, "1000-1999");
+  status = 500; assert.equal((await get({ part: "engine", makers: "1" })).statusCode, 502);
 });
