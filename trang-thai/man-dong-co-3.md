@@ -5,3 +5,4 @@
 - Lưu ý vận hành: kho máy đổi khoá sync-v3 → mỗi máy đồng bộ lại ~20 MB một lần; doc động cơ API +2 MB tổng.
 - Báo cáo `nghiem-thu/man-dong-co-3.md` (+ 3 .tsv, ảnh `man-dong-co-3/`). Câu hỏi `cau-hoi/man-dong-co-3.md` C1–C3 (không chặn).
 - Merge: #1709 → #1710 → #1721. Không bị chặn.
+- 2026-12-14 ~21:50 UTC (phiên so-hang-con-thieu tiếp nhận): gộp origin/main ae8f32d2 (#1710 squash 88f5b2da, #1698, #1711, #1724) vào #1721 → đầu **fe4d81e0**. Một xung đột `web/index.html` (dòng `specStdMk[part]`): giữ `specStdMkMap` của #1721 (thêm `sheet`). Diff #1721 ↔ main = đúng diff riêng của 4acb7ccb (cùng tệp, cùng dòng). Test: suppliers 3.452/3.452, api 239, static + spec-norm + loc-dong-co 277, Playwright liên quan 116/116. CI fe4d81e0 XANH (suppliers, web, api, server). PR mergeable "clean". NGỪNG đẩy nhánh này — chờ điều phối mở soát.
