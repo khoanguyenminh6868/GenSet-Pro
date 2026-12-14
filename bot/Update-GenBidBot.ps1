@@ -133,6 +133,13 @@ if (-not $Check) {
         Push-Location $Kit
         try { & npm ci --no-audit --no-fund; if ($LASTEXITCODE) { $notes.Add('npm ci lỗi') } } finally { Pop-Location }
     }
+    # Hook PreCompact sổ điều phối (14/12/2026): máy cài trước đó chưa có; -Register không làm gì khi đã có.
+    $pc = Join-Path $Kit 'PreCompact-DieuPhoi.ps1'
+    if (Test-Path $pc) {
+        $r = @(& powershell.exe -NoProfile -ExecutionPolicy Bypass -File $pc -Register -Root $Root 2>&1 | ForEach-Object { "$_" })
+        $r | ForEach-Object { Write-Host "  $_" }
+        if ($r -match 'Đã thêm') { $notes.Add('đã thêm hook PreCompact sổ điều phối: phiên Claude đang mở cần mở lại mới nhận') }
+    }
     if (@($updated | Where-Object { $_ -match '^claude\\|^genbid-hsmt\\Install' }).Count) {
         $notes.Add('skill/tác vụ Claude đổi: phiên Claude đang mở cần mở lại mới thấy')
     }
