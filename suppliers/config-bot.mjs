@@ -4008,9 +4008,14 @@ export function lowestCtlRows(models, facts, suppliers, hsmtText, kinds) {
     if (!all.length || !x) continue;
     // Mỗi tờ một dòng (comap-tach-doi, soát đo 14/12/2026): tên trơn ("InteliGen", "DSE6120") lấy dòng của NHIỀU đời; trước đây cả
     // danh sách được chấm dưới tên tờ đầu tiên (trộn đời: "InteliGen NT" mang màn hình của InteliGen 500 G2).
+    // CHỈ ComAp (điều phối 14/12/2026: PR ComAp không đổi bộ chọn của hãng khác). Hãng khác giữ cách cũ (cả danh sách dưới tên tờ
+    // đời đầu): HGM9510 trơn vẫn chấm dòng của HGM9510 + HGM9510N dưới tên HGM9510N — lỗi cùng loại, việc riêng (nghiem-thu/comap-nap-manual.md).
     const bySheet = new Map();
-    for (const f of all) { const s = f.version || m; if (!bySheet.has(s)) bySheet.set(s, []); bySheet.get(s).push(f); }
-    for (const [sheet, list] of bySheet) {
+    if (x.brand === "ComAp") for (const f of all) { const s = f.version || m; if (!bySheet.has(s)) bySheet.set(s, []); bySheet.get(s).push(f); }
+    else bySheet.set(all.find((f) => f.version)?.version || m, all);
+    // Tờ đời (version) trước tờ của chính tên trơn: bằng điểm thì bộ chọn giữ tên main vẫn chọn (tên tờ đời đầu, HGM9510 → HGM9510N;
+    // điều phối 14/12/2026: PR ComAp không đổi bộ chọn của hãng khác).
+    for (const [sheet, list] of [...bySheet].sort((a, b) => (a[0] === m) - (b[0] === m))) {
       const kind = CM.kindOf(kinds, sheet) || CM.kindOf(kinds, m);
       if (need === "sync" ? kind !== "sync" : need === "amf" ? kind && kind !== "amf" : false) continue;
       const keys = new Set([CAT.keyOf(m), ...list.map((f) => CAT.keyOf(f.sheetModel || ""))].filter(Boolean));

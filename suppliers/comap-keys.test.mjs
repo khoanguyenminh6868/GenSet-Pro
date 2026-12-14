@@ -141,4 +141,10 @@ test("lowestCtlRows: tên trơn nhiều đời → mỗi tờ một dòng, khôn
     const r = bare.find((x) => x.model === m), own1 = one(m);
     assert.deepEqual([r.met, r.total, r.fn], [own1.met, own1.total, own1.fn], m);
   }
+  // Hãng khác không đổi (điều phối 14/12/2026: PR ComAp không đổi bộ chọn của hãng khác): HGM9510 trơn vẫn một dòng tên HGM9510N như main.
+  const sg = [JSON.parse(fs.readFileSync(path.join(ROOT, "cn", "smartgen.json"), "utf8"))];
+  const sgFacts = bot.modelFacts({ engines: [], alternators: [] }, sg), sgKinds = CM.ctlKinds(sg, { modelsIn: bot.ctlModelsIn });
+  const L = bot.lowestCtlRows(["HGM9510"], sgFacts, sg, H, sgKinds).byMake.get("SmartGen");
+  assert.deepEqual(L.rows.map((r) => r.model), ["HGM9510N"]);
+  assert.equal(L.pick.model, "HGM9510N");
 });
