@@ -266,7 +266,8 @@ export function stamfordBookRatings(text) {
     const note = winding && advice.find((a) => a.winding === winding && a.volt === volt && a.hz === hz);
     for (let r = i + 2 + mi; r < L.length && r < i + mi + 60; r++) {
       if (/TEMPERATURE RISE|^\s*1\.\s|Ratings Book/.test(L[r])) break;
-      const m = L[r].match(/^([A-Z][A-Z0-9-]*\d[A-Z0-9-]*)\s+(?:(\d(?:,\d)*)\s+)?((?:[\d.]+|N\/A)(?:\s+(?:[\d.]+|N\/A))*)\s*$/);
+      // "P80 LVSI804R  3  2515.0 …": the range name stands before the model (the only range written so); the model is LVSI804R.
+      const m = L[r].replace(/^P80\s+(?=LVSI804)/, "").match(/^([A-Z][A-Z0-9-]*\d[A-Z0-9-]*)\s+(?:(\d(?:,\d)*)\s+)?((?:[\d.]+|N\/A)(?:\s+(?:[\d.]+|N\/A))*)\s*$/);
       if (!m) continue;
       const t = m[3].trim().split(/\s+/);
       if (t.length !== rises.length * 2) continue;

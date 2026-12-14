@@ -202,3 +202,9 @@ test("S0L1-L1 (stamford-avk-china n1090): ô tần số bị cắt \"5\" / \"6\"
   assert.equal(at(50, 440, "125/40"), undefined); // N/A
   assert.equal(stamfordRatings(text.replace("| 5 | Series Star (V) | 380", "| 5 | Series Star (V) | 390")).filter((x) => x.hz === 50).length, 0);
 });
+
+test("Ratings Book: dòng \"P80 LVSI804R\" là model LVSI804R (stamford-avk-china n2001)", () => {
+  const r = stamfordBookRatings(fs.readFileSync(new URL("./sources/stamford-avk-china/2001.md", import.meta.url), "utf8")).filter((x) => /804/.test(x.model));
+  assert.deepEqual([...new Set(r.map((x) => x.model))].sort(), ["LVSI804R", "LVSI804S", "LVSI804T", "LVSI804W", "LVSI804X", "LVSI804Y"]);
+  for (const x of r) assert.ok(x.lines.at(-1).startsWith("P80 " + x.model) && x.lines.at(-1).includes(String(x.kVA)), x.lines.at(-1));
+});
