@@ -122,6 +122,12 @@ NAMING["kente-power"] = (file) => ({ group: file, variant: "", byText: true, fit
 // teksan's rental sheets are pages ".../pdf/7077/TJ30-RPE/400/" (no file name; the set is a path segment): the set is the one the
 // sheet prints (teksanTJ), and a link naming another set is not its sheet.
 NAMING["teksan"] = (file) => ({ group: file, variant: "", byText: true, fits: () => file === "" });
+// lees-power (ldycdn CDN): "LSC100S3-6-aidnkBpoKqqRliSnqqonrljk.pdf" — the name before "-aid…" is the set the sheet prints
+// ("LSC100S3-6" is not "LSC100S3"); other names must start with the set.
+NAMING["lees-power"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => {
+  const m = file.match(/^(.+?)-aid[A-Za-z]+\.pdf$/);
+  return m ? m[1].toUpperCase() === String(g).toUpperCase() : compact(file).startsWith(compact(g));
+} });
 NAMING["uleengen"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^\d+(\.\d+)?(KVA|KW)-[A-Za-z]+-diesel-generator-(specification|silent|standby)\.pdf$/i.test(file) });
 // powerzoo (PDF đợt 1b tiếp): "B100P5+(4M10G110+5)-aidljBpiKirloSRklrkrioikn.pdf", "C40P5-4BT3.9-G1-aidpo….pdf",
 // "YC150P5（YC6B205L-D20）50Hz-aidll….pdf": the name begins with the set the sheet prints (byFile), and the engine the name
@@ -172,22 +178,68 @@ const ORDER = ["ST", "LE", "LI", "MC", ""];
 // PDF đợt 4c (Khoa duyệt 13/12/2026): suppliers whose several sheets of one set + engine ("_new", "_unbranded_datasheet",
 // "Updated_Fuel_Lines" of gfe-power) are read as one when the reading is the same (see the `parts` loop). The comparison is of every
 // figure (power, frequency, engine make + code, alternator, controller, each spec's key, build, value and unit), not of labels.
-const SAME_READ = new Set(["gfe-power"]);
+// lees-power (PDF đợt 3 phần A, a3, Khoa duyệt 14/12/2026): 103 sets whose 2–3 links (the CDN posts a sheet again) differ in text.
+const SAME_READ = new Set(["gfe-power", "lees-power"]);
+// PDF đợt 3 phần A, a3 (Khoa duyệt 14/12/2026): a set + engine taken now that an older sheet table of ANOTHER link already has
+// (lees-power "Datasheet: PDF" of crawl-datasheets, read before the sheet reader: mostly the power only, "LSV350S3-E rated 254")
+// replaces that table only when the set, the engine and the frequency are the same; the old table's frequency is its record's,
+// else the one "| Hz | 50" (or "| Frequency | Hz | 60", maybe followed by a cell of the column the old page interleaves:
+// "| Frequency | Hz | 60 | ØThe generator set complies with ISO 8528-5") its own saved text prints, one value only. Any of the
+// three not the same, or not known:
+// the old table stays and the sheet is not taken (luật một tờ). Sheets of another frequency / engine are never merged.
+const REPLACE_OLD = { "lees-power": /^Datasheet: PDF$/ };
+export function oldSheetFreq(text) {
+  const hz = new Set();
+  for (const l of String(text).split("\n")) { const m = l.match(/^\|\s*(?:Frequency\s*\|\s*)?Hz\s*\|\s*(50|60)\s*(?:\|.*)?$/); if (m) hz.add(+m[1]); }
+  return hz.size === 1 ? [...hz][0] : null;
+}
 const spOf = (s) => `${s.key}|${s.build || ""}|${s.value}|${s.unitCell || ""}`;
 const readParts = (o) => ({
   power: JSON.stringify(o.power ?? null), freq: String(o.freq ?? ""), brand: String(o.brand ?? ""), engine: String(o.engine),
   alt: o.alt ? `${o.alt.model}|${o.alt.brand || ""}|${(o.alt.specs || []).map(spOf).sort().join(";")}` : "", ctl: o.ctl ? String(o.ctl.value) : "",
-  specs: (o.specs || []).map(spOf).sort().join(";"), encSpecs: (o.encSpecs || []).map(spOf).sort().join(";"),
+  // (one spec per line: a value may hold ";", lees "208/120; 220/127; 416/240;")
+  specs: (o.specs || []).map(spOf).sort().join("\n"), encSpecs: (o.encSpecs || []).map(spOf).sort().join("\n"),
 });
 export const readSum = (o) => JSON.stringify(readParts(o));
+// PDF đợt 3 phần A, a4 (Khoa duyệt 14/12/2026 "làm 1,2,3 cho lees"; lees-power only, not gfe-power): of several sheets of one set +
+// engine whose readings differ, the one whose reading holds EVERY cell of each other one is read, when the cells they share are
+// the same figure; a cell may differ only in how its unit is written or in spaces ("7.1 L/H" ↔ "7.1 L/h", "21.927L" ↔ "21.927 L").
+// A figure that differs, a word that differs (HYUNDAI ↔ DOOSAN), or sheets that each have a cell the other has not: none is read.
+const SAME_CONTAINS = new Set(["lees-power"]);
+// one cell as compared: spaces out; a figure's trailing zeros out ("14.0:1" ↔ "14:1", the same figure); the unit (the value's
+// letters after its figure, and the unit cell) in lower case
+const cellNorm = (v, unit = "") => {
+  const s = `${v ?? ""}${unit ?? ""}`.replace(/\s+/g, "").replace(/(\d+)\.(\d*?)0+(?!\d)/g, (x, a, b) => (b ? `${a}.${b}` : a));
+  const m = s.match(/^([\d.,:*x×/]*\d)(\D.*)?$/i);
+  return m ? m[1] + (m[2] || "").toLowerCase() : s;
+};
+const cellsOfRead = (o) => {
+  const out = new Map(), put = (k, v) => { if (v != null && v !== "") out.set(k, v); };
+  for (const [lvl, p] of Object.entries(o.power || {})) for (const u of ["kVA", "kW"]) if (p && p[u] != null) put(`power.${lvl}.${u}`, String(+p[u]));
+  put("freq", o.freq != null ? String(o.freq) : ""); put("brand", String(o.brand ?? "")); put("engine", String(o.engine ?? ""));
+  if (o.alt) { put("alt", `${o.alt.model}|${o.alt.brand || ""}`); for (const s of o.alt.specs || []) put(`alt.${s.key}|${s.build || ""}`, cellNorm(s.value, s.unitCell)); }
+  put("ctl", o.ctl ? String(o.ctl.value) : "");
+  for (const s of o.specs || []) { const k = `spec.${s.key}|${s.build || ""}`; if (out.has(k)) out.set(k, `${out.get(k)}\n${cellNorm(s.value, s.unitCell)}`); else put(k, cellNorm(s.value, s.unitCell)); }
+  for (const s of o.encSpecs || []) put(`enc.${s.key}|${s.build || ""}`, cellNorm(s.value, s.unitCell));
+  return out;
+};
+// every cell of `small` is in `big` with the same value (as cellNorm compares)
+export const readContains = (big, small) => { const B = cellsOfRead(big); for (const [k, v] of cellsOfRead(small)) if (B.get(k) !== v) return false; return true; };
+// the one reading that holds every other one (several only when they hold each other: the one with the most cells, then the first)
+export function containsPick(os) {
+  const ok = os.map((o, i) => os.every((p, j) => i === j || readContains(o, p)));
+  const idx = ok.map((v, i) => (v ? i : -1)).filter((i) => i >= 0);
+  if (!idx.length) return -1;
+  return idx.reduce((a, b) => (cellsOfRead(os[b]).size > cellsOfRead(os[a]).size ? b : a));
+}
 // The fields that differ between readings, with the spec keys that differ ("specs: fuel75, weight").
 export function readDiff(os) {
   const ps = os.map(readParts), out = [];
   for (const f of Object.keys(ps[0])) {
     if (new Set(ps.map((p) => p[f])).size === 1) continue;
     if (f !== "specs" && f !== "encSpecs") { out.push(f); continue; }
-    const all = new Set(ps.flatMap((p) => p[f].split(";").filter(Boolean)));
-    const keys = [...new Set([...all].filter((x) => !ps.every((p) => p[f].split(";").includes(x))).map((x) => x.split("|")[0]))];
+    const all = new Set(ps.flatMap((p) => p[f].split("\n").filter(Boolean)));
+    const keys = [...new Set([...all].filter((x) => !ps.every((p) => p[f].split("\n").includes(x))).map((x) => x.split("|")[0]))];
     out.push(`${f}: ${keys.join(", ")}`);
   }
   return out.join("; ");
@@ -418,11 +470,38 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
           for (const c of fit) if (c !== pick) log.sameRead.push(`${c.l.url}\t${c.o.genset}\t${c.o.engine}\tcùng mọi số với ${pick.l.url}`);
           fit = [pick];
           cs = [pick, ...cs.filter((c) => !c.take)];
+        } else if (SAME_CONTAINS.has(id) && new Set(fit.map((c) => c.kind)).size === 1 && containsPick(fit.map((c) => c.o)) >= 0) {
+          const pick = fit[containsPick(fit.map((c) => c.o))];
+          for (const c of fit) if (c !== pick) (log.containsRead = log.containsRead || []).push(`${c.l.url}\t${c.o.genset}\t${c.o.engine}\tbản ${pick.l.url} chứa trọn bản này (${readDiff([pick.o, c.o])})`);
+          fit = [pick];
+          cs = [pick, ...cs.filter((c) => !c.take)];
         } else log.readDiff.push(`${fit[0].o.genset}\t${fit[0].o.engine}\t${fit.map((c) => c.l.url).join(" ")}\t${readDiff(fit.map((c) => c.o))}`);
       }
       if (fit.length !== 1) {
         for (const c of cs) (c.why === "model chưa có trên web" ? log.notOnWeb : !c.take ? log.webDiff : log.ambiguous).push(`${c.l.url}\t${c.o.genset}\t${c.o.engine}\t${!c.take ? c.why : `${fit.length} tờ cùng model + động cơ nhận được${c.why ? ` (${c.why})` : ""}`}`);
         continue;
+      }
+      if (REPLACE_OLD[id]) {
+        const { o, d } = fit[0], gk = C.gensetKeyOf(o.genset), ek = C.keyOf(o.engine);
+        const recsOf = (t) => (sets.get(gk) || []).filter((x) => x.n === t.n && x.kind === "engine");
+        const olds = kept.filter((t) => REPLACE_OLD[id].test(String(t.title || "").trim()) && t.url !== d.url && recsOf(t).some((x) => C.keyOf(x.model) === ek));
+        const bad = [];
+        for (const t of olds) {
+          const rs = recsOf(t), src = path.join(ROOT, "sources", id, `${t.n}.md`);
+          const f = rs.length === 1 ? rs[0].freq ?? (fs.existsSync(src) ? oldSheetFreq(fs.readFileSync(src, "utf8")) : null) : null;
+          if (rs.length !== 1) bad.push(`n${t.n}: ${rs.length} bản ghi động cơ cùng tổ máy`);
+          else if (f == null || o.freq == null || +f !== +o.freq) bad.push(`n${t.n}: tần số cũ ${f ?? "?"} ↔ tờ ${o.freq ?? "?"}`);
+        }
+        if (bad.length) {
+          (log.keepOld = log.keepOld || []).push(`${d.url}\t${o.genset}\t${o.engine}\tgiữ bảng tờ cũ (${bad.join("; ")})`);
+          continue;
+        }
+        // (one old n may be two tables: lees n1160 "Datasheet: PDF" page 1 + its derate-curve rows)
+        for (const t of olds) {
+          kept.splice(kept.indexOf(t), 1); keptN.delete(t.n);
+          if (!oldSheets.has(t.n)) (log.replacedOld = log.replacedOld || []).push(`${t.n}\t${t.url}\t${d.url}\t${o.genset}\t${o.engine}\t${o.freq}`);
+          oldSheets.add(t.n);
+        }
       }
       for (const c of cs) if (c !== fit[0]) log.sameSet.push(`${c.l.url}\t${c.o.genset}\t${c.why}`);
       const { l, d, o, kind, why } = fit[0];

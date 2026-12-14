@@ -98,8 +98,11 @@ test("PR 3d: không có trong danh sách / dòng đã ghi đầu phát / cờ t�
   const f = fixture();
   const other = { requirements: REQS, configs: [f.config({ model: "TAL 046 A", make: "Leroy-Somer", src: { kind: "maker", supplierId: "leroy-somer-fuzhou", n: 1004 } })] }, problems = [];
   fix(other, f, [OWN1], problems);
-  assert.equal(other.configs[0].alternator, null);
   assert.ok(problems.some((p) => /đầu phát theo tờ hãng chỉ ở cấu hình ghép/.test(p)));
+  // ghep-dau-phat-bo-trong (điều phối 14/12/2026): đầu phát agent đặt ngoài danh sách bị trả về → dòng không ghi đầu phát → code tự ghép
+  // ứng viên đầu tiên của danh sách đạt kVA của cấu hình (OWN1 120 kVA ≥ 80 kVA dòng chào), như khi agent để trống.
+  assert.equal(other.configs[0].alternator?.model, "OWN1");
+  assert.equal(other.configs[0].alternator.altFill.byCode, true);
   // Cờ tắt: makerAltFix y như trước (không nhãn ghép).
   const off = { requirements: REQS, configs: [f.config({ model: "OWN1", make: "Stamford", src: { ...OWN1.src } })] };
   fix(off, f, [OWN1], [], false);
