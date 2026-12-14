@@ -11,9 +11,9 @@ Luật ghi sổ:
 
 Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (15/12/2026 05:28 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
+## TRẠNG THÁI HIỆN TẠI (15/12/2026 06:20 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
 
-**Merged 15/12:** #1703 chia chỗ (6ccabbc6), #1695 ComAp (167a019c), #1716 G7 (872e1a12), #1698 điều tốc (e14ace35), #1710 (88f5b2da), #1707 Keypower 234 tờ (55b90194), #1697 đầu phát ghép (3be7163e), #1686 koten OCR (3a6ff4e4), #1705 lees a5, #1704 màn Động cơ.
+**Merged 15/12:** #1721 màn Động cơ (8c4579e6), #1703 chia chỗ (6ccabbc6), #1695 ComAp (167a019c), #1716 G7 (872e1a12), #1698 điều tốc (e14ace35), #1710 (88f5b2da), #1707 Keypower 234 tờ (55b90194), #1697 đầu phát ghép (3be7163e), #1686 koten OCR (3a6ff4e4), #1705 lees a5, #1704 màn Động cơ.
 
 **Merged 14/12:** #1688 lees a4, #1685 chia chỗ, #1699 Keypower 85 tờ sót (nay 575 tờ), #1684 ComAp tách đời, #1690 ghép đầu phát, #1680 lees a3, #1665 lees 425 tờ, #1679 công suất (a9ad4fde), #1689 bộ nhớ, #1664 deman, #1662 westinpower, #1661 sửa nhỏ, #1663 PDF koten / kente / teksan, #1681 cách soát mới, #1669 / #1682 bộ nhớ. Phiên Khoa tự mở merge #1668, #1670–#1678, #1683.
 
@@ -26,9 +26,9 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 | #1666 / #1667 | web đợt 6 | session_011tAj4Sbcn7EVdjb8hK3WNe (mở lại) | soát lần 3 chỉ còn lỗi hãng tecgen / sunkings; đang sửa + đo lại → soát phần sửa; ĐẠT: merge #1666, đổi base #1667 sang main, rồi nhắn …SXvn7 đo #1701 |
 | #1692 / #1693 / #1714 / #1715 | công suất 10 dòng; sửa nhỏ; 416 V + tên đôi; comappower | tác giả #1692 / #1693: …N7C8p | đang soát session_011tAj4RNpp7scppW4wErzSi (soat-sua-ncc-1512) |
 | #1717 | điện áp (P = 5, 380 / 400 / 415, 1 pha chờ Khoa) | session_011tAj4RbfyZ1zSn61ggKEN2 (trang-thai/dien-ap-sua.md) | soát KHÔNG ĐẠT (D1–D3), đang sửa → soát lại |
-| #1713 + PR D | lees 2 tờ chỉ kVA, 4 tờ fg-wilson; voltgent ±1, phẩy thập phân | session_011tAj4NvwmEeYFG84W293Qx (trang-thai/sua-ncc-1512.md) | đang làm → soát |
-| #1721 / #1725 | màn Động cơ (fe4d81e0); số hãng còn thiếu (39245e4c, chồng #1721) | tác giả session_011tAj4Q4yjrNeDT1CGcjfRw | đang soát session_011tAj4NbWiJ9rJZvdgkdEiA (soat-1721-1725) |
-| #1723 / #1727 | agy: đầu phát (84997a4b); Deutz FL912 + MTU (7b66200a) | local_d71be0bf | đang soát session_011tAj4Sb6HENEYiBv8WktDS (soat-1723-1727). Phần B còn lại + C cần PHIÊN MỚI trên máy. TAL 047 chờ Khoa C8 |
+| #1713 / #1726 | lees, fg-wilson, genesal… (07bb6239); voltgent, powerpack (d00477c3) | xong, đã đóng | đang soát (soat-1713-1726) |
+| #1725 | số hãng còn thiếu | xong | soát ĐẠT 39245e4c; điều phối gộp main thành d4ada285 (phần riêng y hệt), CI xanh thì merge. SAU ĐÓ mở phiên: Mitsubishi n7001 vào OWN_ENGINE; xi lanh / dầu / điện áp khởi động / phun của tờ Perkins n1032 và tờ cùng kiểu; gộp điều kiện trùng (soat-1721-1725 C1, C2, C5: làm, theo luật Khoa đã chốt); Lister Petter hai tốc độ giữ |
+| #1723 / #1727 | agy: đầu phát (84997a4b); Deutz FL912 + MTU (7b66200a) | local_d71be0bf | 2 lỗi chặn #1723 (tờ 1 pha nối cho S1L2-K1(32KW), DPC184J/S1L2-N1; xoá nguồn mecc-alte n1017 / n1018); đang soát session_011tAj4Sb6HENEYiBv8WktDS (soat-1723-1727). Phần B còn lại + C cần PHIÊN MỚI trên máy. TAL 047 chờ Khoa C8 |
 
 **Phiên không PR:** dieu-toc-hai-loai (…PX6bU, điều tra); ds-perkins-fawde (phiên trên máy, Chrome của Khoa).
 
