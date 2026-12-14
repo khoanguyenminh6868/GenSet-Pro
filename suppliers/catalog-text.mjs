@@ -27,9 +27,16 @@ const SHAPES = {
   num: (c) => NUM.test(c),
   numNa: (c) => NUM.test(c) || NA.test(c),
   code: (c) => /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z0-9.\-/() ]{3,}$/.test(c),
-  dims: (c) => /^\d{3,5}\s*[*xX]\s*\d{3,5}\s*[*xX]\s*\d{3,5}$/.test(c),
+  dims: (c) => /^\d{3,5}\s*[*xX×]\s*\d{3,5}\s*[*xX×]\s*\d{3,5}$/.test(c),
+  // a figure printed with its unit in the cell (deman "41kVA" / "33kW"), copied as printed
+  kva: (c) => /^\d+(\.\d+)?kVA$/.test(c),
+  kw: (c) => /^\d+(\.\d+)?kW$/.test(c),
+  // bore × stroke in one cell (deman "105/120", "100*115")
+  bs: (c) => /^\d{2,3}\s*[/*×xX]\s*\d{2,3}$/.test(c),
   any: () => true,
 };
+// The figure of a power cell (a bare figure, or one with its unit "41kVA" / "33kW"), for `fits` only.
+const figOf = (c) => { const m = String(c).match(/^(\d+(?:\.\d+)?)(kVA|kW)?$/); return m ? +m[1] : null; };
 // The figure in the model fits one of the row's kVA / kW figures (catalog-pdf.mjs keptRow `fits`: 0.85–1.15).
 const fits = (model, figs) => {
   const m = String(model).match(/\d+(\.\d+)?/);
@@ -88,6 +95,103 @@ CATALOG_TEXT["long-gen"] = [{
   ],
 }];
 
+// deman-power (deman-bang-du, Khoa duyệt 14/12/2026): three catalogs by power band (30kW-200kW, 200kW-600kW, 600kW-3000kW) and
+// seven by engine make, every table under a heading "<make>" + "50 Hz Models" / "50Hz (Tier 2) Models" … (a page without its make
+// line carries on the make of the page before: "Deman Power" + "60 Hz Models" after the Baudouin 50 Hz pages). The make is the one
+// of the heading, written in the table title (read "tên trang", as the old one-row tables n2002–2457 did). Columns as the PDF
+// titles them: "Standby Power (kVA/kW)" and "Prime Power (kVA/kW)" over two cells each ("41kVA | 33kW", copied as printed); the
+// Deutz pages "Prime Power (kVA/kW)" over two bare figures; the Ricardo pages "Prime Power" with no unit (no power read from it);
+// the "Details" column ("Contact us") is not a cell of the row. A row the PDF splits in two ("| DM250C | 250kVA | 200kW" +
+// "| / | / | 6CTAA8.3-G9 | 6") is left out and listed, as any catalog's. `known: false`: no row is left out for a row already on
+// the record (the old tables are one cell a row; each band PDF keeps all its rows, as the old tables did, even one another band
+// PDF also prints). `after: true` (the seven make PDFs): a row whose model + every code + frequency is on a row of a PDF read
+// before it (the band PDFs) is left out, "chỉ một dòng (PDF dải)"; when its other cells differ it is listed, nothing chosen.
+const DM_MODEL = /^DMS?-?\d/;
+const DM_STD = { header: "| Genset Model | Standby Power (kVA/kW) | Standby Power (kVA/kW) | Prime Power (kVA/kW) | Prime Power (kVA/kW) | Engine Model | No. of Cylinders", shape: ["model", "kva", "kw", "kva", "kw", "code", "num"], power: [1, 2, 3, 4] };
+const DM_ALT = { header: "| Genset Model | Alternator Model | Standby Power (kVA/kW) | Standby Power (kVA/kW) | Prime Power (kVA/kW) | Prime Power (kVA/kW) | Engine Model | No. of Cylinders", shape: ["model", "code", "kva", "kw", "kva", "kw", "code", "num"], power: [2, 3, 4, 5] };
+const DM_DEU = { header: "| Genset Model | Prime Power (kVA/kW) | Prime Power (kVA/kW) | Engine Model | No.of Cylinders | Bore × Stroke (mm) | Fuel Consumption (L/h) | Dimensions (L × W × H) (mm) | Weight (KG)", shape: ["model", "num", "num", "code", "num", "bs", "num", "dims", "num"], power: [1, 2] };
+const DM_RIC = { header: "| Genset Model | Prime Power | Engine Model | No.of Cylinders | Bore × Stroke (mm) | Displacement (L) | Lube Oil Capacity (L) | Fuel Consumption (g/kWh) | Dimensions (L × W × H) (mm) | Weight (KG)", shape: ["model", "num", "code", "num", "bs", "num", "num", "num", "dims", "num"], power: [1] };
+const dm = (label, freq, kind, start, nth, head) => ({ label, freq, start, nth, head: [start, ...head], ...kind });
+const DM_H = ["| Genset Model | Standby Power", "| Prime Power | Engine Model", "| No. of | Details", "| (kVA/kW) | (kVA/kW)", "Cylinders"];
+const DM_HC = ["| Genset Model | Standby Power", "| (kVA/kW) | Prime Power (kVA/kW)", "| Engine Model | No. of", "Details", "Cylinders"];
+const DM_HB = ["| Genset Model | Standby Power", "| Prime Power (kVA/kW) | Engine Model", "| No. of | Details", "| (kVA/kW) | Cylinders"];
+const DM_DEU_H = ["| Genset | Prime Power", "| No.of | Bore ×", "| Fuel | Dimensions", "Weight", "| Model | (kVA/kW)", "| Engine Model | Cylinder", "| Stroke (mm) | Consumption", "| (L × W × H) (mm) | (KG)", "Details", "(L/h)"];
+const DM_END = "| All configurations can be tailored to | meet your", DM_END2 = "| All configurations can be tailored to meet your | specific project requirements.";
+const dmFile = (file, after, sections, end) => ({ file, model: DM_MODEL, fragments: true, known: false, after, sections, end });
+CATALOG_TEXT["deman-power"] = [
+  dmFile("30kW-200kW", false, [
+    dm("Cummins 50 Hz Models", 50, DM_STD, "Cummins", 1, ["50 Hz Models", ...DM_H]),
+    dm("Cummins 60 Hz Models", 60, DM_STD, "60 Hz Models", 1, DM_H),
+    dm("Deutz", null, DM_DEU, "Deutz", 1, DM_DEU_H),
+    dm("Baudouin 50 Hz Models", 50, DM_STD, "Baudouin", 1, ["50 Hz Models", ...DM_H]),
+    dm("Baudouin 50 Hz Models II", 50, DM_STD, "50 Hz Models II", 1, DM_H),
+    dm("Baudouin 60 Hz Models", 60, DM_STD, "60 Hz Models", 2, DM_H),
+    dm("Perkins 50 Hz Models", 50, DM_STD, "Perkins", 1, ["50 Hz Models", ...DM_H]),
+    dm("Perkins 60 Hz Models", 60, DM_STD, "60 Hz Models", 3, DM_H),
+    dm("Ricardo", null, DM_RIC, "Ricardo", 1, ["| Genset | Prime", "| No.of | Bore ×", "| Displacement | Lube Oil", "| Fuel | Dimensions", "Weight", "| Model | Power", "| Engine Model | Cylinder", "| Stroke | (L)", "| Capacity | Consumption", "| (L × W × H) | (KG)", "Details", "| (mm) | (L)", "| (g/kWh) | (mm)"]),
+    dm("Yuchai 50Hz (Tier 2) Models", 50, DM_STD, "Yuchai", 1, ["50Hz (Tier 2) Models", ...DM_H]),
+    dm("Yuchai 50Hz (Tier 3) Models", 50, DM_STD, "50Hz (Tier 3) Models", 1, ["| Standby Power | Prime Power", "No. of", "| Genset Model | (kVA/kW) | (kVA/kW)", "| Engine Model | Cylinder", "Details", "s"]),
+    dm("Yuchai 60Hz (Tier 2) Models", 60, DM_STD, "60Hz (Tier 2) Models", 1, DM_H),
+    dm("Yuchai 60Hz (Tier 3) Models", 60, DM_STD, "60Hz (Tier 3) Models", 1, DM_H),
+  ], DM_END),
+  dmFile("200kW-600kW", false, [
+    dm("Cummins 50 Hz Models", 50, DM_STD, "Cummins", 1, ["50 Hz Models", ...DM_H]),
+    dm("Cummins 60 Hz Models", 60, DM_STD, "60 Hz Models", 1, DM_H),
+    dm("Deutz", null, DM_DEU, "Deutz", 1, DM_DEU_H),
+    dm("Volvo 50Hz (Tier 2) Models", 50, DM_STD, "Volvo", 1, ["50Hz (Tier 2) Models", ...DM_H]),
+    dm("Volvo 50Hz (Tier 3) Models", 50, DM_STD, "50Hz (Tier 3) Models", 1, DM_H),
+    dm("Volvo 60Hz (Tier 2) Models", 60, DM_STD, "60Hz (Tier 2) Models", 1, DM_H),
+    dm("Volvo 60Hz (Tier 3) Models", 60, DM_ALT, "| 60Hz | (Tier 3) Models", 1, ["| Genset Model | Alternator", "| Standby Power | Prime Power", "| Engine | No. of", "Details", "| Model | (kVA/kW) | (kVA/kW)", "| Model | Cylinders"]),
+    dm("Baudouin 50 Hz Models", 50, DM_STD, "Baudouin", 1, ["50 Hz Models", ...DM_H]),
+    dm("Baudouin 50 Hz Models II", 50, DM_STD, "50 Hz Models II", 1, DM_H),
+    dm("Baudouin 60 Hz Models", 60, DM_STD, "60 Hz Models", 2, DM_H),
+    dm("Perkins 50 Hz Models", 50, DM_STD, "Perkins", 1, ["50 Hz Models", ...DM_H]),
+    dm("Perkins 60 Hz Models", 60, DM_STD, "60 Hz Models", 3, DM_H),
+    dm("Yuchai 50Hz (Tier 2) Models", 50, DM_STD, "Yuchai", 1, ["50Hz (Tier 2) Models", ...DM_H]),
+    dm("Yuchai 50Hz (Tier 3) Models", 50, DM_STD, "50Hz (Tier 3) Models", 2, DM_H),
+    dm("Yuchai 60Hz (Tier 2) Models", 60, DM_STD, "60Hz (Tier 2) Models", 2, DM_H),
+    dm("Yuchai 60Hz (Tier 3) Models", 60, DM_STD, "60Hz (Tier 3) Models", 1, DM_H),
+  ], DM_END),
+  dmFile("600kW-3000kW", false, [
+    dm("Cummins 50 Hz Models", 50, DM_STD, "Cummins", 1, ["50 Hz Models", "| Genset Model | Standby Power", "| (kVA/kW) | Prime Power (kVA/kW)", "| Engine | No. of", "Details", "| Model | Cylinders"]),
+    dm("Cummins 60 Hz Models", 60, DM_STD, "60 Hz Models", 1, ["| Engine | No. of", "| Genset Model | Standby Power", "| (kVA/kW) | Prime Power (kVA/kW)", "| Model | Cylinder", "Details", "s"]),
+    dm("Baudouin 50 Hz Models", 50, DM_STD, "Baudouin", 1, ["50 Hz Models", ...DM_H]),
+    dm("Baudouin 50 Hz Models II", 50, DM_STD, "50 Hz Models II", 1, DM_H),
+    dm("Baudouin 60 Hz Models", 60, DM_STD, "60 Hz Models", 2, DM_H),
+    dm("Perkins 50 Hz Models", 50, DM_STD, "Perkins", 1, ["50 Hz Models", ...DM_H]),
+    dm("Perkins 60 Hz Models", 60, DM_STD, "60 Hz Models", 3, DM_H),
+    dm("Yuchai 50Hz (Tier 3) Models", 50, DM_STD, "Yuchai", 1, ["50Hz (Tier 3) Models", ...DM_H]),
+    dm("Yuchai 60Hz (Tier 3) Models", 60, DM_STD, "60Hz (Tier 3) Models", 1, DM_H),
+  ], DM_END),
+  dmFile("Baudouin Generator Set", true, [
+    dm("Baudouin 50 Hz Models (khối 1)", 50, DM_STD, "Baudouin 50 Hz Models", 1, DM_HB),
+    dm("Baudouin 50 Hz Models (khối 2)", 50, DM_STD, "Baudouin 50 Hz Models", 2, DM_HB),
+    dm("Baudouin 50 Hz Models II (khối 1)", 50, DM_STD, "| Baudouin 50 | Hz Models", 1, ["II", "| Genset Model | Standby Power", "| Prime Power | (kVA/kW)", "| Engine Model | No. of", "Details", "| (kVA/kW) | Cylinders"]),
+    dm("Baudouin 50 Hz Models II (khối 2)", 50, DM_STD, "| Baudouin 50 | Hz Models", 2, ["II", "| Genset Model | Standby Power", "| Prime Power | (kVA/kW)", "| Engine Model | No. of", "Details", "| (kVA/kW) | Cylinders"]),
+    dm("Baudouin 60 Hz Models (khối 1)", 60, DM_STD, "Baudouin 60 Hz Models", 1, DM_HB),
+    dm("Baudouin 60 Hz Models (khối 2)", 60, DM_STD, "Baudouin 60 Hz Models", 2, DM_HB),
+  ], DM_END2),
+  dmFile("Cummins Generator Set", true, [1, 2, 3, 4, 5].map((k) => dm(`Cummins 50 Hz Models (khối ${k})`, 50, DM_STD, "Cummins 50 Hz Models", k, DM_HC))
+    .concat([1, 2, 3].map((k) => dm(`Cummins 60 Hz Models (khối ${k})`, 60, DM_STD, "Cummins 60 Hz Models", k, DM_HC))), DM_END),
+  dmFile("Deutz Generator Set", true, [
+    dm("Deutz", null, DM_DEU, "Deutz", 1, ["| Genset | Prime Power", "| No.of | Bore × Stroke", "| Fuel | Dimensions", "Weight", "| Model | (kVA/kW)", "| Engine Model | Cylinders", "| (mm) | Consumption", "| (L × W × H) | (KG)", "Details", "| (L/h) | (mm)"]),
+  ], DM_END2),
+  dmFile("Perkins Generator Set", true, [
+    dm("Perkins 50 Hz Models", 50, DM_STD, "Perkins 50 Hz Models", 1, DM_H),
+    dm("Perkins 60 Hz Models", 60, DM_STD, "Perkins 60 Hz Models", 1, DM_H),
+  ], DM_END2),
+  dmFile("Ricardo Generator Set", true, [
+    dm("Ricardo", null, DM_RIC, "Ricardo", 1, ["| Genset | Prime", "| No.of | Bore × Stroke", "| Displacement | Lube Oil", "| Fuel | Dimensions", "Weight", "| Model | Power", "| Engine Model | Cylinders", "| (mm) | (L)", "| Capacity | Consumption", "| (L × W × H) | (KG)", "Details", "| (L) | (g/kWh)", "(mm)"]),
+  ], DM_END2),
+  dmFile("Volvo Generator Set", true, [
+    dm("Volvo 50Hz (Tier 2) Models", 50, DM_STD, "Volvo 50Hz (Tier 2) Models", 1, DM_H),
+    dm("Volvo 50Hz (Tier 3) Models", 50, DM_STD, "Volvo 50Hz (Tier 3) Models", 1, DM_H),
+    dm("Volvo 60Hz (Tier 2) Models", 60, DM_STD, "Volvo 60Hz (Tier 2) Models", 1, DM_H),
+    dm("Volvo 60Hz (Tier 3) Models", 60, DM_ALT, "Volvo 60Hz (Tier 3) Models", 1, ["| Genset | Alternator", "| Standby Power | Prime Power (kVA/kW)", "| Engine Model | No. of", "Details", "| Model | Model", "| (kVA/kW) | Cylinders"]),
+  ], "All configurations can be tailored to meet your specific project requirements."),
+  dmFile("Yuchai Generator Set", true, ["50Hz (Tier 2)", "50Hz (Tier 3)", "60Hz (Tier 2)", "60Hz (Tier 3)"].map((h) => dm(`Yuchai ${h} Models`, /^60/.test(h) ? 60 : 50, DM_STD, `| Yuchai ${h} | Models`, 1, DM_H)), DM_END2),
+];
+
 const cellsOf = (l) => String(l).trim().replace(/^\|/, "").split("|").map((c) => c.trim());
 
 // Read one catalog file: { tables: [{ title, header, rows }], dropped: [{ section, line, why }] }.
@@ -103,30 +207,66 @@ export function readCatalog(spec, text, base) {
     const at = starts[si];
     if (at < 0 || s.head.some((h, j) => (lines[at + j] || "").trim() !== h)) { missing.push(s.label); return; }
     const next = starts.filter((x) => x > at).sort((a, b) => a - b)[0] ?? lines.length;
-    const endAt = s.end ? lines.findIndex((l, i) => i > at && l.trim() === s.end) : -1;
+    const end = s.end || spec.end, endAt = end ? lines.findIndex((l, i) => i > at && l.trim() === end) : -1;
     const stop = endAt > at ? Math.min(endAt, next) : next;
     const n = s.shape.length, halves = s.twin ? 2 : 1;
     const groups = s.twin ? [{ freq: s.freq, rows: [] }, { freq: s.twin, rows: [] }] : [{ freq: s.freq, rows: [] }];
-    for (const raw of lines.slice(at + s.head.length, stop)) {
+    const body = lines.slice(at + s.head.length, stop);
+    let last = null; // the row kept last ({ g, row, line }), for `fragments`
+    for (const [bi, raw] of body.entries()) {
       const l = raw.trim();
+      // `fragments` (deman "Yuchai Generator Set": "| DM1100YC | … | YC12VTD1350-D3 | 12" + "| Contact | us" + "0", where the
+      // 600kW-3000kW PDF prints "YC12VTD1350-D30"): a line of one bare figure followed by a row (a page number is followed by
+      // the page header, never by a row) is a piece of the row kept before it: that row is left out, listed (its cells are not
+      // known whole).
+      if (spec.fragments && /^\d+$/.test(l) && last && spec.model.test(cellsOf(body.slice(bi + 1).find((x) => x.trim()) || "")[0])) {
+        const i = groups[last.g].rows.lastIndexOf(last.row);
+        if (i >= 0) { groups[last.g].rows.splice(i, 1); dropped.push({ section: s.label, line: last.line, why: `mảnh "${l}" của dòng tách xuống dòng sau: ô không biết đủ chữ` }); }
+        last = null;
+        continue;
+      }
       if (!l.startsWith("|")) { if (/\d/.test(l) && spec.model.test(l.split(/\s+/)[0] || "")) dropped.push({ section: s.label, line: l, why: "dòng không có ô" }); continue; }
       const cells = cellsOf(l);
       const hasModel = cells.some((c) => spec.model.test(c));
-      if (!hasModel) { if (cells.some((c) => /\d/.test(c))) dropped.push({ section: s.label, line: l, why: "dòng không có model (mảnh dòng tách / chữ trang)" }); continue; }
+      if (!hasModel) { if (cells.some((c) => /\d/.test(c))) { last = null; dropped.push({ section: s.label, line: l, why: "dòng không có model (mảnh dòng tách / chữ trang)" }); } continue; }
+      last = null;
       if (cells.length !== n * halves) { dropped.push({ section: s.label, line: l, why: `${cells.length} ô, tiêu đề ${n * halves} cột` }); continue; }
       for (let h = 0; h < halves; h++) {
         const part = cells.slice(h * n, (h + 1) * n);
         const bad = part.map((c, i) => (SHAPES[s.shape[i]](c, spec) ? -1 : i)).filter((i) => i >= 0);
         if (bad.length) { dropped.push({ section: s.label, line: l, why: `ô không đúng dạng cột: ${bad.map((i) => `${i + 1} "${part[i]}"`).join(", ")}` }); continue; }
-        const figs = (s.power || []).map((i) => part[i]).filter((c) => NUM.test(c)).map(Number);
+        const figs = (s.power || []).map((i) => figOf(part[i])).filter((v) => v != null);
         if (!fits(part[0], figs)) { dropped.push({ section: s.label, line: l, why: `số trong model ${part[0]} không khớp công suất ${figs.join(" / ")}` }); continue; }
         groups[h].rows.push(`| ${part.join(" | ")}`);
+        last = { g: h, row: `| ${part.join(" | ")}`, line: l };
       }
     }
-    for (const g of groups) if (g.rows.length) tables.push({ title: `${base} — ${s.label} (${g.freq}Hz)`, header: [s.header], rows: g.rows });
+    // `freq: null`: the section names no frequency (deman Deutz / Ricardo pages): none in the title either.
+    for (const g of groups) if (g.rows.length) tables.push({ title: `${base} — ${s.label}${g.freq ? ` (${g.freq}Hz)` : ""}`, header: [s.header], rows: g.rows, freq: g.freq, file: spec.file });
   });
   return { tables, dropped, missing };
 }
+
+// `after` (deman make PDFs): a row whose frequency + model + every code (cells of the code shape, not a "41kVA" / "33kW" figure)
+// is on a row of `earlier` (the rows kept from the files read before) is left out: "đã có" when every cell is the same, else
+// listed in `differ` with both rows (nothing chosen: the row read before stays). Returns the kept tables' rows in place.
+const keyCell = (c) => String(c).toUpperCase().replace(/[^A-Z0-9]/g, "");
+const rowKey = (r, freq) => { const c = cellsOf(r); return [freq, keyCell(c[0]), ...c.slice(1).filter((x) => SHAPES.code(x) && !SHAPES.kva(x) && !SHAPES.kw(x)).map(keyCell)].join("|"); };
+export function afterRows(tables, earlier, dropped, differ) {
+  for (const t of tables) {
+    t.rows = t.rows.filter((r) => {
+      const e = earlier.find((x) => x.key === rowKey(r, t.freq));
+      if (!e) return true;
+      const a = cellsOf(e.row), b = cellsOf(r);
+      const diff = b.map((c, i) => (c === a[i] ? null : `ô ${i + 1}: "${a[i] ?? ""}" (${e.file}) ↔ "${c}"`)).filter(Boolean);
+      if (a.length !== b.length) diff.push(`${a.length} ô (${e.file}) ↔ ${b.length} ô`);
+      dropped.push({ section: t.title, line: r, why: diff.length ? `đã có ở ${e.file} (cùng model + mã + tần số), số khác: ${diff.join("; ")}` : `đã có ở ${e.file} (cùng model + mã + tần số, mọi ô giống)`, before: e.row, beforeTitle: e.title });
+      if (diff.length) differ.push({ file: t.file, title: t.title, row: r, beforeFile: e.file, beforeTitle: e.title, before: e.row, diff });
+      return false;
+    });
+  }
+}
+export const keepRows = (tables, earlier) => { for (const t of tables) for (const r of t.rows) earlier.push({ key: rowKey(r, t.freq), row: r, file: t.file, title: t.title }); };
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const args = process.argv.slice(2), opt = (k) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : null; };
@@ -136,7 +276,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const index = fs.readFileSync(path.join(dir, "_index.tsv"), "utf8").split(/\r?\n/).filter(Boolean).map((l) => l.split("\t"));
   const recFile = path.join(ROOT, "cn", `${id}.json`);
   const rec = JSON.parse(fs.readFileSync(recFile, "utf8"));
-  const log = [];
+  const log = [], earlier = [];
   for (const spec of specs) {
     const row = index.find((r) => r[6] === spec.file);
     if (!row) { console.error(`${id}: không thấy ${spec.file} trong _index.tsv`); process.exit(1); }
@@ -148,14 +288,17 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     const { tables, dropped, missing } = readCatalog(spec, text, base);
     if (missing.length) { console.error(`${id}: không thấy mục ${missing.join("; ")} (dấu nhận không khớp chữ)`); process.exit(1); }
     let onWeb = 0;
+    const differ = [];
+    if (spec.after) afterRows(tables, earlier, dropped, differ);
     for (const t of tables) {
       const keep = [];
-      for (const r of t.rows) { if (known(r, have)) { onWeb++; dropped.push({ section: t.title, line: r, why: "đã có trên web (cùng model + mọi mã)" }); } else if (!keep.includes(r)) keep.push(r); else dropped.push({ section: t.title, line: r, why: "dòng lặp" }); }
+      for (const r of t.rows) { if (spec.known !== false && known(r, have)) { onWeb++; dropped.push({ section: t.title, line: r, why: "đã có trên web (cùng model + mọi mã)" }); } else if (!keep.includes(r)) keep.push(r); else dropped.push({ section: t.title, line: r, why: "dòng lặp" }); }
       t.rows = keep;
     }
     const kept = tables.filter((t) => t.rows.length), total = kept.reduce((a, t) => a + t.rows.length, 0);
     const n = old[0] ?? Math.max(FIRST - 1, ...rec.sources.map((s) => s.n).filter((x) => x >= FIRST)) + 1;
-    log.push({ id, file: spec.file, url, n, tables: kept.length, rows: total, onWeb, dropped });
+    keepRows(kept, earlier);
+    log.push({ id, file: spec.file, url, n, tables: kept.length, rows: total, onWeb, dropped, differ });
     console.log(`${id} ${spec.file}: n ${n}, ${kept.length} bảng, ${total} dòng; bỏ ${dropped.length - onWeb}, đã có trên web ${onWeb}`);
     if (dry) continue;
     for (const o of old) fs.rmSync(path.join(ROOT, "sources", id, `${o}.md`), { force: true });
