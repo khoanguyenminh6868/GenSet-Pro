@@ -6630,11 +6630,21 @@ const MECC_SAME = [
   ["ECO38-1LC", "ECO38 1L4 C"], ["ECO38-1SC", "ECO38 1S4 C"], ["ECO38-2LC", "ECO38 2L4 C"], ["ECO38-2MC", "ECO38 2M4 C"], ["ECO38-2SC", "ECO38 2S4 C"],
 ];
 const MECC_SHEET_KEY = new Map(MECC_SAME.map(([a, b]) => [CAT.keyOf(a), CAT.keyOf(b)]));
+// Supplier names that hold the maker's code plus something of the supplier's own (Khoa 08/12/2026, agy-nap-con-lai): a power note
+// at the end ("LSA47.2M7/400KW", "S4L1S-F4(320KW)", "UCI274C-80KW") → the code before it; "DPC<number><letters>/<maker code>"
+// (depco-power, "DPC404F/TAL-A49-E") → the part after "/". Exactly two parts: three ("DPC224G/UCI224G/ TAL-A44-C") name two makers'
+// alternators, so neither sheet is taken. The power itself is never read from the name; the figures are the sheet's. Returns null
+// when the name has neither shape; the code left must still be a key of the map (no near name).
+const POWER_NOTE = /^(.*\S)\s*(?:\(\s*\d+(?:\.\d+)?\s*k(?:w|va)\s*\)|[/-]\s*\d+(?:\.\d+)?\s*k(?:w|va))$/i;
+const DPC_TWO = /^DPC\d{3}[A-Z]{1,2}\s*\/\s*([^/]+)$/i;
+export const makerCodeOf = (model) => { const s = String(model ?? "").trim(), m = s.match(POWER_NOTE) || s.match(DPC_TWO); return m ? m[1].trim() : null; };
 export const ratingsFor = (map, model) => {
   if (!model || !map) return [];
   const at = (k) => map.get(k) || (SAME_SHEET_KEY.has(k) ? map.get(SAME_SHEET_KEY.get(k)) : undefined) || (MECC_SHEET_KEY.has(k) ? map.get(MECC_SHEET_KEY.get(k)) : undefined);
   const hit = at(CAT.keyOf(model));
   if (hit) return hit;
+  const code = makerCodeOf(model), own = code && at(CAT.keyOf(code));
+  if (own) return own;
   const w = String(model).trim().split(/\s+/), i = w.findIndex((x) => CAT.isCode(x));
   return i > 0 ? at(CAT.keyOf(w.slice(i).join(" "))) || [] : [];
 };

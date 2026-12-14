@@ -184,3 +184,21 @@ test("Ratings Book: frequency line written '50hz/1500rpm' (lowercase) reads like
   const bare = (rs) => rs.map(({ lines, raw, ...x }) => x);
   assert.deepEqual(bare(stamfordBookRatings(BOOK.replace("50Hz/1500rpm", "50hz/1500rpm"))), bare(stamfordBookRatings(BOOK)));
 });
+
+test("Tên NCC có mã hãng: chú thích công suất và DPC hai phần nối theo mã hãng, ba phần thì không (Khoa 08/12)", () => {
+  const map = new Map(["LSA472M7", "S4L1SF4", "UCI274C", "PI044F", "TALA49E", "S4L1SE4", "UCI224G", "TALA44C", "S4L1DD41"].map((k) => [k, [{ model: k }]]));
+  for (const [name, key] of [["LSA47.2M7/400KW", "LSA472M7"], ["S4L1S-F4(320KW)", "S4L1SF4"], ["UCI274C-80KW", "UCI274C"], ["PI044F/12.5KVA", "PI044F"],
+    ["DPC404F/TAL-A49-E", "TALA49E"], ["DPC314EL/ S4L1S-E4", "S4L1SE4"], ["S4L1D-D4(248KW)", "S4L1DD41"]]) assert.deepEqual(ratingsFor(map, name).map((x) => x.model), [key], name);
+  // Ba phần nêu hai hãng, mã còn lại không có trong bản đồ, hai phần mà phần đầu không phải DPC: không nối.
+  for (const name of ["DPC224G/UCI224G/ TAL-A44-C", "JET184H/30KW", "PI734E1 OR S7L1D-J4", "TAL-A49-E/UCI274C", "400KW"]) assert.equal(ratingsFor(map, name).length, 0, name);
+});
+
+test("S0L1-L1 (stamford-avk-china n1090): ô tần số bị cắt \"5\" / \"6\" đọc 50 / 60 Hz khi đúng bộ điện áp của tờ", () => {
+  const text = fs.readFileSync(new URL("./sources/stamford-avk-china/1090.md", import.meta.url), "utf8"), r = stamfordRatings(text);
+  const at = (hz, volt, rise) => { const x = r.find((y) => y.hz === hz && y.volt === volt && y.rise.startsWith(rise)); return x && [x.kVA, x.kW, x.eff]; };
+  assert.equal(r.length, 24);
+  assert.deepEqual(at(50, 400, "125/40"), [12.5, 10, 82.1]);
+  assert.deepEqual(at(60, 480, "125/40"), [15, 12, 83.8]);
+  assert.equal(at(50, 440, "125/40"), undefined); // N/A
+  assert.equal(stamfordRatings(text.replace("| 5 | Series Star (V) | 380", "| 5 | Series Star (V) | 390")).filter((x) => x.hz === 50).length, 0);
+});

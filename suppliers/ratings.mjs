@@ -24,6 +24,17 @@ const ST_HZ_OWN = /^\|\s*(50|60)\s*Hz\s*\|\s*Star \(V\)/;
 // (đúng ô thứ hai là "Series (V)", không phải "Series Star") rồi "| Hz | Power Factor | 0.8 | 1.0 …" (mỗi nhóm hai cột 0,8 / 1,0).
 const ST_SERIES = /^\|\s*(?:50|60)\s*\|\s*Series \(V\)/;
 const ST_VOLTS = /Series Star \(V\)|^\|\s*Star \(V\)|^\|\s*(?:50|60)\s*Hz\s*\|\s*Star \(V\)|^\|\s*(?:50|60)\s*\|\s*Series \(V\)/;
+// S0L1-L1 Winding 311 (stamford-avk-china n1090): the PDF text cuts the "0" of the rotated frequency cell ("| 5 | Series Star (V) |
+// 380 | 400 | 415 | 440 …", "| 6 | Series Star (V) | 416 | 440 | 460 | 480 …"). Read as 50 / 60 Hz only when the voltages of every
+// group are exactly the ones the same sheet lists under "50 Hz" / "60 Hz" ("Voltage Series Star | 380/220 400/231 …").
+const ST_HZ_CUT = /^\|\s*([56])\s*\|\s*Series Star \(V\)/;
+const ST_CUT_VOLTS = { 5: "380 400 415 440", 6: "416 440 460 480" };
+const cutHz = (line, volts, n) => {
+  const d = (line.match(ST_HZ_CUT) || [])[1], per = volts.length / n;
+  if (!d || !Number.isInteger(per)) return null;
+  for (let g = 0; g < n; g++) if (volts.slice(g * per, (g + 1) * per).join(" ") !== ST_CUT_VOLTS[d]) return null;
+  return Number(d) * 10;
+};
 // Heading of the ratings block: "RATINGS", "| 60Hz | RATINGS", "RATINGS AT 0.8 POWER FACTOR", and (2024 sheets, n1081 / n1085)
 // "| RATINGS AT 0.8 POWER | FACTOR" (the PDF cut the words into two cells), "RATINGS AT 0.8/1.0 POWER FACTOR".
 const ST_HEAD = /^(\|\s*(50|60)\s*Hz\s*\|\s*)?RATINGS(\s+AT\s+0\.8(?:\/1\.0)?\s+POWER\s*\|?\s*FACTOR)?\s*$|^\|\s*RATINGS\s+AT\s+0\.8\s+POWER\s*\|\s*FACTOR$/i;
@@ -177,7 +188,7 @@ export function stamfordRatings(text) {
       let vtoks = cells(L[k].slice(m.index + m[0].length)), vEnd = k;
       for (let q = k + 1; q < L.length && /^\|?\s*N\/A\b/.test(L[q].trim()); q++) { vtoks = vtoks.concat(cells(L[q]).flatMap((x) => x.split(/\s+/))); vEnd = q; }
       const volts = vtoks.map((t) => (t === "N/A" ? null : num(t)));
-      const hz = Number((`${L[k]} ${L[vEnd + 1] || ""} ${L[k - 1] || ""}`.match(/\|\s*(50|60)\s*\|/) || [])[1]) || Number((L[k].match(ST_HZ_OWN) || [])[1]) || hzHead;
+      const hz = Number((`${L[k]} ${L[vEnd + 1] || ""} ${L[k - 1] || ""}`.match(/\|\s*(50|60)\s*\|/) || [])[1]) || Number((L[k].match(ST_HZ_OWN) || [])[1]) || cutHz(L[k], volts, groups.length) || hzHead;
       // 2024 sheet with one line per rise group (dashLines; n1075): only when the one-line reading cannot split the figures.
       const G = groups.length, dv = volts.length % G && vEnd === k ? dashLines(L, k, G - 1, vtoks.length) : null;
       if (dv) { if (hz) out.push(...dashGroups(L, k, dv, { groups, vtoks, model, hz, winding, headLines })); continue; }
