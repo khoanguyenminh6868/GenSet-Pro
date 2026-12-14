@@ -147,6 +147,8 @@ test("Soát lần 3 M: hãng từ tên trang danh sách tecgen bỏ (M1), n689 b
     assert.ok(o, `sunkings n${n} ${m}: mất bản ghi`);
     assert.deepEqual(o.makes || [], [], `sunkings n${n} ${m}: còn hãng`);
   }
+  assert.deepEqual(s.find((x) => x.n === 277 && x.kind === "alternator" && x.model === "LSA52.3 L12")?.makes || [], [], "sunkings n277 LSA52.3 L12: còn hãng");
+  assert.deepEqual(t.find((x) => x.n === 763 && x.kind === "engine" && x.model === "N4100ZDS42")?.makes || [], [], "tecgen n763 N4100ZDS42: còn hãng");
   // Trang sản phẩm riêng (sale-…) giữ hãng theo tên trang: tecgen n101 6BTA5.9-G2 ("… 90kw Cummins Diesel Generators …").
   assert.ok(t.some((o) => o.n === 101 && o.model === "6BTA5.9-G2" && (o.makes || []).some((x) => x.via === "tên trang" && x.name === "Cummins")), "tecgen n101 mất hãng tên trang");
 });

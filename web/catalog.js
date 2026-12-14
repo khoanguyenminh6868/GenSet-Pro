@@ -9534,6 +9534,9 @@
     ["sunkings", 188, null, "KT38-GA", null, "| SHX-825 | 825 | 660 | 750 | 600 | KT38-GA | TAL-A49-B | DSE7320", "dropmake", { via: "tên trang" }, "M3: tên trang \"Perkins\" trái mã KT38-GA (Cummins ở mọi nguồn khác)"],
     ["sunkings", 277, null, "20V4000G23", null, "| Engine | Model | 20V4000G23", "dropmake", { via: "tên trang" }, "M3: tên trang \"Cummins\" trái mã 20V4000G23 (MTU ở mọi nguồn khác)"],
     ["sunkings", 324, null, "4016-61TRG3", null, "| Engine Model | 4016-61TRG3", "dropmake", { via: "tên trang" }, "M3: tên trang \"Cummins\" trái mã 4016-61TRG3 (Perkins ở mọi nguồn khác)"],
+    // Quét lại sau M (hãng ghi ↔ hãng của cùng mã ở mọi bản ghi main): cùng luật M3.
+    ["sunkings", 277, null, "LSA52.3 L12", "alternator", "| Alternator | Model | LSA52.3 L12", "dropmake", { via: "tên trang" }, "M3: tên trang \"Mecc Alte\" trái mã đầu phát LSA52.3 L12 (Leroy-Somer ở mọi nguồn khác)"],
+    ["tecgen-fujian", 763, "TG44R", null, null, "| TG44R | 40 | 32 | 44 | 35 | N4100ZDS42 | 46 | 4L | Mechanical | TGI184S32 | 8.5 | 1800x800x1150 | 2200x950x1220", "dropmake", { via: "tên trang" }, "M3: tên trang \"Ricardo\" trái mã N4100ZDS42 (KOFO ở mọi nguồn khác)"],
     // J (soát lần 2, điều phối 14/12/2026): giá trị đúng cột nhưng nhãn mức sai. sunkings n216 / n248: tiêu đề "STANDBY POWER | | PRIME POWER",
     // cặp cột PRIME (kVA | kW) đọc thành rated (cặp STANDBY của dòng là số trộn, không đọc); n296: tiêu đề "Standby Power | Prime Power",
     // ô Standby "1238kva/990kw" đọc thành rated. tecgen n546 / n611 / n639: dòng "Standby Output" / "Genset Output Standby" đọc thành rated.
