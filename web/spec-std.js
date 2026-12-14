@@ -736,11 +736,15 @@
     (key, k) => !!comapCore(key) && k.match(/^INTELI(?:LITE(?:4|NT)|NANO)((?:AMF|MRS)\d+)$/)?.[1] === comapCore(key),
     // SmartGen "HGM6110" written without its letter (2026-11-03: 13 suppliers write it so): the current "HGM6110N".
     (key, k) => /^HGM\d{4}$/.test(key) && k === `${key}N`,
-    // "InteliGen" written alone: every InteliGen generation with a datasheet (NT, NTC, 500, 1000...), to be confirmed.
-    (key, k) => key === "INTELIGEN" && /^INTELIGEN(NTC?|\d{1,4})$/.test(k),
+    // "InteliGen" written alone: every InteliGen generation with a datasheet (NT, NTC GC / BaseBox, 500, 500 G2, 4 200, 1000...), to be confirmed.
+    (key, k) => key === "INTELIGEN" && /^INTELIGEN(NTC?|NTCGC|NTCBASEBOX|\d{1,4}|500G2)$/.test(k),
     // bdk-ds-4 (Khoa/điều phối 22/11/2026): suppliers' short names of ComAp's own order codes ("IG-NT GC", "IG-NTC-BB", IG500, IG1000)
     // take the datasheet of that InteliGen, to be confirmed (IG200 is not mapped: InteliGen 200 and InteliGen4 200 are two products).
-    (key, k) => ({ IGNT: "INTELIGENNT", IGNTCBB: "INTELIGENNTC", IG500: "INTELIGEN500", IG1000: "INTELIGEN1000" })[key] === k,
+    (key, k) => ({ IGNT: "INTELIGENNT", IGNTCGC: "INTELIGENNTCGC", IGNTCBB: "INTELIGENNTCBASEBOX", IG500: "INTELIGEN500", IG1000: "INTELIGEN1000" })[key] === k,
+    // comap-tach-doi (Khoa duyệt 14/12/2026): "InteliGen NTC" / "IG-NTC" written without GC or BaseBox → both, to be confirmed (two
+    // products, two datasheets: not one key any more); "InteliGen4" / "InteliGen 4" without 200 → InteliGen4 200. InteliGen 500 written
+    // alone is InteliGen 500 itself, never 500 G2 (two products); InteliGen 200 is never InteliGen4 200.
+    (key, k) => (key === "INTELIGENNTC" && /^INTELIGENNTC(GC|BASEBOX)$/.test(k)) || (key === "INTELIGEN4" && k === "INTELIGEN4200"),
     // "InteliLite 4", "InteliMains", "InteliSys" written without a model: every datasheet of that family, to be confirmed.
     (key, k) => (key === "INTELILITE4" && /^INTELILITE4(AMF|MRS)\d+$/.test(k)) || (key === "INTELIMAINS" && /^INTELIMAINS(NTC?|\d{1,4})$/.test(k)) || (key === "INTELISYS" && /^INTELISYS(NTC?|GAS|\d{1,4})$/.test(k)),
   ];
@@ -749,13 +753,23 @@
   // khoá doc biết, `has(k)` = doc k có số. → { keys: [khoá doc], gen: true khi là đời NCC không ghi (cần hỏi lại) }.
   // Nhiều đời có số thì trả HẾT (bên gọi liệt kê, không tự chọn); rỗng = chưa có datasheet.
   const ctlAlias = (key) => String(key || "").replace(/MK2$/, "MKII").replace(/MK3$/, "MKIII");
+  // Tên ComAp ghi không đời mà ComAp có NHIỀU đời khác chức năng (comap-tach-doi, Khoa duyệt 14/12/2026, nghiem-thu/manual-comap.md
+  // câu 6): "AMF25" / "InteliLite AMF25" (và AMF20) là một trong InteliLite AMF25 (SW 1.9, không có số 4), InteliLite 4 AMF25,
+  // InteliLite NT AMF25. Không chọn đời nào, KỂ CẢ khi hệ thống chỉ có datasheet của một đời: "cần xác nhận đời", không chấm bằng số
+  // của đời khác (bot: ctlGenChecks của config-bot.mjs; trang: liệt kê như nhiều đời). Danh sách tường minh; khoá → tên các đời.
+  const CTL_MANY_GEN = Object.fromEntries(["AMF25", "AMF20"].flatMap((m) => {
+    const gens = [`InteliLite ${m} (SW 1.9, không có số 4)`, `InteliLite 4 ${m}`, `InteliLite NT ${m}`];
+    return [[m, gens], [`INTELILITE${m}`, gens]];
+  }));
+  const ctlManyGen = (key) => CTL_MANY_GEN[String(key || "")] || null;
   function ctlDocsOf(key, keys, has) {
     if (!key) return { keys: [], gen: false };
-    if (has(key)) return { keys: [key], gen: false };
+    const many = ctlManyGen(key);
+    if (has(key) && !many) return { keys: [key], gen: false };
     const a = ctlAlias(key);
     if (a !== key && has(a)) return { keys: [a], gen: false };
     const gens = [...new Set([...keys].filter((k) => k !== key && GENERATION.some((g) => g(key, k)) && has(k)))].sort();
-    return { keys: gens, gen: gens.length > 0 };
+    return { keys: gens, gen: gens.length > 0, ...(many ? { many } : {}) };
   }
   // Mọi khoá có thể là doc của `key` (trước khi biết doc nào có số): khoá đó, cách viết MKII / MKIII, các đời theo GENERATION.
   function ctlDocCandidates(key, keys) {
@@ -869,6 +883,6 @@
     READERS, WEB_READERS, STAMP_ID, stampCheck,
     BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, comprFit, comprVerdictOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
   // to-may-bdk: dòng riêng (không sửa dòng `api`, nhánh khác cũng sửa dòng đó).
-  Object.assign(api, { GENERATION, ctlDocsOf, ctlDocCandidates, ctlAlias });
+  Object.assign(api, { GENERATION, ctlDocsOf, ctlDocCandidates, ctlAlias, CTL_MANY_GEN, ctlManyGen });
   root.GenbidSpecStd = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);
