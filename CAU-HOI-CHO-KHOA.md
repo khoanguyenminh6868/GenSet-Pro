@@ -2,8 +2,16 @@
 
 Tệp do `cong-cu/cau-hoi.mjs` gộp từ `cau-hoi/*.md`, đừng sửa tay.
 
-## Chưa hỏi Khoa (0)
-- (không có)
+## Chưa hỏi Khoa (9)
+- g7-dien-ap · C1 | không chặn | Gói IB2300249535 nay đọc là THƯƠNG HIỆU G7 (lắp ở đâu cũng được) như Khoa duyệt, nhưng HSMT ghi "Hãng sản xuất máy phát điện thuộc các nước khối G7": hãng của TỔ MÁY phải là hãng G7. Bobig là xưởng Trung Quốc mang thương hiệu Bobig (động cơ Kubota D905), nên luật sẵn có (`brandMakers`: chỉ hãng tổ máy G7 hoặc OEM có liên kết nhà máy G7 như cat-tianjin) vẫn không cho bobig D905 vào top 30. Có muốn cho xưởng Trung Quốc dùng ĐỘNG CƠ hãng G7 vào khi HSMT đòi "hãng sản xuất máy phát điện thuộc G7" không? | đề xuất: giữ như nay (hãng tổ máy Bobig không phải hãng G7; đổi thì mọi gói đòi thương hiệu tổ máy G7 sẽ nhận xưởng Trung Quốc)
+- g7-dien-ap · C2 | không chặn | Gói IB2300062472 (HSMT + lô) ghi "Thuộc các nước nhóm G7, OECD, NICs (bắt buộc)" cho động cơ: code đọc là G7 chặt, trong khi OECD / NICs rộng hơn (Hàn Quốc, Mexico, Thổ Nhĩ Kỳ, Đài Loan, Singapore…). Có coi "G7, OECD, NICs" là nhóm mở rộng (như dòng có ASEAN / tương đương: không lọc chặt, nơi ngoài G7 trong OECD / NICs là "cần xác nhận") không? | đề xuất: coi là nhóm mở rộng, làm PR riêng nhỏ (hôm nay chỉ gói này ghi OECD / NICs), đo lại
+- g7-dien-ap · C3 | không chặn | Điện áp 380 / 400 / 415 V: code có hai cách — `currentChecks` (lệch ≤ 10 % là cùng mức, Codex R261) và `stdChecks` (chỉ "đạt" khi dòng ghi đúng các số HSMT). PR #1717 dùng cách thứ nhất ở bước chọn (máy 400/230 V cùng mức với HSMT 380/220 V, được cộng như máy 380/220 V) và giữ cách thứ hai ở bước chấm (400/230 V vẫn là "xác nhận khi đặt hàng", chỉ máy lệch > 10 % như 127/220, 440, 480 V mới "chưa rõ"). Đồng ý không? | đề xuất: đồng ý như PR
+- g7-dien-ap · C4 | không chặn | Mức điểm điện áp ở bước chọn: khớp +P, lệch −P. Đo P = 2 / 5 / 9 (nghiem-thu/g7-dien-ap.md): P = 5 đổi top 30 ở 669 / 1.129 lượt (hạng 1 đổi 200 lượt, gần hết là dòng ghi điện áp khớp thay dòng không ghi điện áp), mọi dòng đổi điểm đúng ±5; chênh khớp ↔ lệch 10 < 20 điểm của một thông số đạt nên máy khớp không vượt máy đạt thêm một yêu cầu kỹ thuật. Chọn P = 5? | đề xuất: P = 5 (đã đặt mặc định trong PR)
+- keypower-22 · C1 | không chặn (#1712) | Trang keypower p1113 (n10070): tiêu đề "KPX-YC69P 60Hz 55kW 69kVA … YC4D100Z-D20", ô "Model:" ghi KPX-YC55P (trùng tên trang p1112 KPX-YC55P 44/55 YC4D80Z-D20); tờ PDF in "KPX-YC69P" nhưng động cơ YC4D80Z-D20 ≠ trang. Có sửa tên trang thành KPX-YC69P theo tiêu đề không? | Đề xuất: sửa tên trang theo tiêu đề + công suất (thêm một dòng `KP_TEN_TRANG_SAI`), tờ p1113 vẫn KHÔNG nạp (động cơ tờ khác trang).
+- keypower-22 · C2 | không chặn (#1712) | Trang p492 (n528): ô Model "KPH625P" thiếu gạch nối, tiêu đề + 500/625 + OCR tờ (chưa qua cổng) ghi KP-H625P; đã sửa thành KP-H625P theo luật quét (khoá catalog không đổi, chỉ đổi chữ hiển thị). Giữ sửa này không? | Đề xuất: giữ.
+- koten-ocr-2 · C4 | không chặn (#1719) | Top 30: ở IB2300083611#0 và IB2400595350#0 (HSMT đòi dung tích > 4,33 L) mọi dòng động cơ N4105ZDS (wintpower, kente-power…) bị loại, vì 4 ô dung tích "4.15" tờ koten in (KR50D5 / KR60D5 / KR63D6 / KR70D6) là phiếu thứ tư → luật số đông chốt 4,15 L (NCC khác: 4.15 ×3, 4.33 ×1; 105 × 120 × 4 = 4,156 L). Chấp nhận? | Đề xuất chấp nhận (đúng tờ in, đúng luật số đông 16/11/2026); bỏ 4 ô thì hai lượt trở lại như main.
+- soat-1698 · C1 | không chặn | Câu "Governor type | mechanical speed governors" là câu mẫu dán ở 6 trang longkai (n1048 / 1049 / 1060 / 1061 / 1071 / 1124); có bỏ các ô này (thêm vào GOV_EXCEPTIONS) để dòng longkai 6BT5.9-G1 về "cần xác nhận" thay vì −300 không? | Giữ như #1698 (kết quả vẫn hợp lý: bơm Weifu A, 10 NCC khác ghi cơ khí); chỉ bỏ ô nếu Khoa muốn chặt.
+- web-dot-6-lan-3 · C5 | không chặn | Khoa 15/12 giữ 8 trang "Industrial Engine" weichai-power làm động cơ của hãng, nhưng 24 bản ghi hiện KHÔNG có số nào: bộ đọc chung bỏ cả hàng thông số vì ô "Zero emission" (cột "Emission standard") không khớp mẫu `emission` (web/catalog.js dòng 301); bỏ cột đó thì đọc ra dung tích 19.6, "565/1800" kW/rpm, bộ điều tốc. Cho sửa bộ đọc chung (nhận "Zero emission" là ô chữ / bỏ qua, so trước ↔ sau mọi bản ghi) bằng PR riêng không? Kèm nhãn ứng dụng: chưa có trường, chữ "Industrial Engine" chỉ có ở `title` của bản ghi. | Có, PR riêng sửa bộ đọc (để số tốc độ 1900 rpm ghi nguyên văn trong engPower "565/1900", không thành tốc độ máy phát); nhãn ứng dụng: chưa thêm trường, dùng `title` tới khi Khoa duyệt trường mới.
 
 ## Đã hỏi, chờ Khoa đáp (13)
 - comap-mo-dun · C1 | không chặn | ComAp: kết luận manual đã nạp không ghi số khe cắm mô-đun của InteliLite 4 / InteliGen4 200 / InteliGen 500 G2, nên cấu hình cần cùng lúc CM-RS232-485 với CM2-4G-GPS hoặc CM3-Ethernet đang tính "cần xác nhận" (10 / 264 gói nêu truyền thông vì thế chọn InteliSys Gas / InteliNano AMF5 / InteliGen 500 G2 thay InteliLite 4 AMF25). Có đọc lại manual để nạp số khe không? | Đề xuất: đọc lại phần khe cắm của các manual đã có, nạp thành kết luận (lời mình + trang), rồi cho đạt cả hai khi không vượt số khe.
@@ -20,5 +28,13 @@ Tệp do `cong-cu/cau-hoi.mjs` gộp từ `cau-hoi/*.md`, đừng sửa tay.
 - web-dot-6-supermaly-61 · C5 | không chặn | supermaly n181 / n182 (tổ máy chính SP70GFS / SP42GFS, trang ghi "Fuel Grade：(standard)0#light diesel oil"): mở bộ đọc hai cặp nhãn thì cho bản ghi đầu phát UC224E / BC184H nhiên liệu diesel, trong khi acepow-fuan n251 đọc cùng hai mã là khí (tên trang) → test bất biến fuel-p1-p2 (một khoá một nhiên liệu) đỏ. Nên: (a) để n181 / n182 chưa mở (đang làm, như #1667), (b) mở và cho bất biến miễn khoá ĐẦU PHÁT (đầu phát dùng chung tổ máy diesel và khí), hay (c) mở và bỏ riêng nhiên liệu của hai bản ghi đầu phát? | (b): bất biến chỉ có nghĩa với động cơ; đầu phát không có nhiên liệu riêng — PR riêng, đo top 30.
 - web-dot-6-supermaly-61 · C6 | không chặn | supermaly khối tổ máy liên quan không có dòng "Power：…" của tổ máy (vd. n109 / n117 "Genset Model：SN700GFS" rồi "Model: DP180LB / Power: 636.25KVA"; n128 / n176 / n185 / n188 "SP880GFS … Power: 881.25KVA") thì bộ đọc lấy công suất ĐỘNG CƠ làm công suất tổ máy (rated 636.25 / 881.25 kVA; tổ máy chính cùng tên ghi 625 kVA). Có từ trước PR này (#1667). Sửa không? | Có, việc riêng: ở supermaly, "Power:" đứng sau "Model:" động cơ là của động cơ, không làm công suất tổ máy (danh sách tường minh NCC), liệt kê mọi bản ghi đổi.
 
-## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (0)
-- (không có)
+## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (9)
+- nghiem-thu/comap-mo-dun.md
+- nghiem-thu/g7-dien-ap.md
+- nghiem-thu/keypower-22.md
+- nghiem-thu/koten-ocr-2.md
+- nghiem-thu/web-dot-6-lan-3.md
+- trang-thai/agy-nap-con-lai.md
+- trang-thai/comap-mo-dun.md
+- trang-thai/soat-1696.md
+- trang-thai/soat-1698.md
