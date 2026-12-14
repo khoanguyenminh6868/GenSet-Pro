@@ -2,8 +2,9 @@
 
 Tệp do `cong-cu/cau-hoi.mjs` gộp từ `cau-hoi/*.md`, đừng sửa tay.
 
-## Chưa hỏi Khoa (0)
-- (không có)
+## Chưa hỏi Khoa (2)
+- chia-cho-cung-ncc · C1 | chặn: #1703 | Có merge luật "dòng thứ hai cùng NCC + cùng động cơ chờ NCC khác của model còn với tới" không? Kết quả đo: 179 / 1.129 lượt đổi top 30, dòng dư cùng NCC + cùng động cơ giảm từ 918 xuống 723, NCC TB tăng 14,36 → 14,42, hạng 1–5 và số dòng giữ nguyên; dòng vào thấp hơn dòng ra TB 18 điểm, điểm TB của 30 dòng giảm 0,15; số máy đạt tỉ số nén đổi ở 3 lượt (tổng −2 dòng) | Đề xuất: merge.
+- chia-cho-cung-ncc · C2 | không chặn | Ở lượt 3 chỗ một hãng (G7 / G20), khi dòng lặp chờ thì chỗ thứ ba nhường cho model mới theo luật B có sẵn, kể cả khi model mới điểm thấp hơn nhiều (IB2500533266#0: Baudouin 4M12G1D3/5 434 đạt nén ra, 4M11G70/5 165 vào). Giữ như vậy hay sửa? | Đề xuất: giữ (đúng luật B Khoa duyệt 20/11), không sửa trong #1703.
 
 ## Đã hỏi, chờ Khoa đáp (20)
 - cau-cu-loc · C1 | không chặn | Tờ uleengen chỉ ghi đầu phát là "Stamford technology … 274K" (cũng 184G, 274C): có tạo bản ghi đầu phát "274K" không hãng không? Hiện main đang tạo (đã bỏ hãng Stamford): điểm khoảng 168 / 96 / 111 dòng của NCC khác cùng mã 274K / 184G / 274C tăng +12 / +12 / +6 vì mượn số tờ này; không tạo thì mất phần cộng đó, nhưng khỏi gán số cho mã khung trơn mà nhiều xưởng dùng | đề xuất: không tạo (sửa nhỏ `uleenGF`, đo lại top 30)
@@ -27,5 +28,8 @@ Tệp do `cong-cu/cau-hoi.mjs` gộp từ `cau-hoi/*.md`, đừng sửa tay.
 - dieu-toc-52 · C3 | không chặn | Luật "dòng chào tự ghi rõ một loại thì dùng loại của chính dòng; dòng hai chữ / không ghi / ngược tờ hãng mới cần xác nhận" (đo thử: 31 / 38 mã, 332 dòng giải được; top 30 đổi 46 gói, 22 dòng −300): áp không, và áp cho mọi NCC hay chỉ NCC không tự mâu thuẫn? | Áp, nhưng CHỈ cho NCC ghi một loại ở mọi trang của mã (bỏ 26 cặp NCC mỗi trang một loại, chưa biết bán hai bản hay chép nhầm); acepow-fuan n104 (hai dòng mỗi dòng một loại) được áp.
 - dieu-toc-52 · C4 | không chặn | Mạng môi trường cloud chặn mọi host hãng (perkins.com, scene7.com, cummins.com, mart.cummins.com, weichaipower.com, fawde.com, ytocorp.com, sdeciepower.com, deutz.com, dbg.co.th) nên không đọc được tờ nguyên văn cho 37 mã; mở các host này cho một phiên tìm tờ không? | Mở cho một phiên, đọc trước 4 dấu vết: 4BTAA3.3-G14 (mart.cummins.com 0064174.pdf), Deutz "1013 The genset engine", trang SDEC Z-series (4Z3.0-G12), DCEC 4BT3.9-G2.
 
-## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (0)
-- (không có)
+## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (4)
+- nghiem-thu/chia-cho-cung-ncc.md
+- trang-thai/chia-cho-cung-ncc.md
+- trang-thai/dieu-toc-52.md
+- trang-thai/keypower-207.md
