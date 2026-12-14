@@ -71,9 +71,12 @@ export const GOV_MAKER_LINES = [
 export const govKeyOf = (m) => String(m ?? "").normalize("NFKC").toUpperCase().replace(/[\s\-.\/_]/g, "");
 // Một fact thuộc dòng chào trong `own` không: mục { supplierId, n } (n: số hay mảng số nguồn) = CHÍNH dòng đó (cùng NCC + số nguồn;
 // Khoa 14/12/2026 G2: "riêng dòng chào mà chính dòng đó ghi ngược tờ hãng thì cần xác nhận", dòng khác của cùng NCC không kéo theo);
-// mục chuỗi (mã NCC, dòng không có số nguồn) = mọi trang của NCC đó.
-const ownHas = (own, f) => (own || []).some((o) => typeof o === "string" ? o === f.supplierId
-  : o?.supplierId === f.supplierId && (o.n == null ? true : [].concat(o.n).some((n) => n != null && Number(n) === Number(f.n))));
+// mục chuỗi (mã NCC, dòng không có số nguồn) = mọi trang của NCC đó. Bảng nhiều dòng (acepow-fuan n104: hai dòng cùng mã động cơ,
+// "| APW-18 | … | WP2.3D25E200 | … | Mechanically" và "… | Electronic"): mục có `line` thì ô nằm trên một dòng KHÁC có nhắc mã động
+// cơ (key) là ô của dòng khác, không phải của dòng này; ô trên dòng không nhắc mã (tờ một động cơ "| Governor | …") vẫn là của trang.
+const ownHas = (own, f, key = null) => (own || []).some((o) => typeof o === "string" ? o === f.supplierId
+  : o?.supplierId === f.supplierId && (o.n == null ? true : [].concat(o.n).some((n) => n != null && Number(n) === Number(f.n)))
+    && !(o.line && key && f.line && f.line !== o.line && govKeyOf(f.line).includes(key)));
 // Trạng thái điều tốc của một động cơ theo mọi fact của ĐÚNG mã (facts: fact động cơ của modelFacts; model: mã / khoá động cơ cho
 // GOV_MAKER_LINES; own: dòng đang chào / dòng của cấu hình, xem ownHas). Thứ tự luật ở MỘT chỗ:
 //   m-opt-e  Perkins G1 (GOV_MAKER_LINES): HSMT cơ khí đạt, điện tử "cần xác nhận khi đặt hàng";
@@ -97,7 +100,7 @@ export function govStateOf(facts, { model = null, own = [] } = {}) {
   if (sheets.length && sk.size === 1 && !sk.has("both")) {
     const kind = [...sk][0], others = kinds.filter((g) => !g.f.sheet && g.kind !== kind);
     if (others.length) {
-      const ownOther = [...new Set(others.filter((g) => ownHas(own, g.f)).map((g) => g.f.supplierId))];
+      const ownOther = [...new Set(others.filter((g) => ownHas(own, g.f, key)).map((g) => g.f.supplierId))];
       return { state: "sheet", kind, sheet: sheets[0].f, others: [...new Set(others.map((g) => g.f.supplierId))], ...(ownOther.length ? { ownOther } : {}), list };
     }
   }

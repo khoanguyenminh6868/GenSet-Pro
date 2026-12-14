@@ -235,6 +235,13 @@ test("(5) G2 theo CHÍNH dòng chào (NCC + số nguồn): dòng ghi đúng tờ
   assert.equal(SW.scoreRow({ governor: "e" }, wp, null, { own: [{ supplierId: "x-gen", n: [203, 202] }] }).score, 0, "số nguồn phụ (also) của dòng");
   assert.equal(SW.scoreRow({ governor: "e" }, wp, null, { own: [{ supplierId: "x-gen", n: [999] }] }).score, SW.POINTS.governor, "dòng không có ô điều tốc: theo tờ");
   assert.equal(SW.scoreRow({ governor: "e" }, wp, null, { own: ["x-gen"] }).score, 0, "mục chuỗi (không số nguồn) = mọi trang của NCC");
+  // Bảng nhiều dòng cùng số nguồn (acepow-fuan n104): ô trên dòng KHÁC có nhắc mã là của dòng khác; ô "| Governor | …" không nhắc mã vẫn của trang.
+  const lE = "| APW-18 | 18 | 20 | BC184E | WP10D200E200 | 23 | 29 | T2 | Electronic", lM = "| APW-18 | 18 | 20 | BC184E | WP10D200E200 | 23 | 29 | T2 | Mechanically";
+  const tb = [{ ...gov("weichai-power", 113, "Electronic Governor"), sheet: true }, { ...gov("acepow-fuan", 104, "Electronic"), line: lE }, { ...gov("acepow-fuan", 104, "Mechanically"), line: lM }];
+  const row = (line) => SW.scoreRow({ governor: "e" }, tb, null, { model: "WP10D200E200", own: [{ supplierId: "acepow-fuan", n: [104], line }] }).score;
+  assert.deepEqual([row(lE), row(lM)], [SW.POINTS.governor, 0], "dòng ghi Electronic theo tờ, dòng ghi Mechanically cần xác nhận");
+  assert.equal(SW.scoreRow({ governor: "e" }, tb, null, { model: "WP10D200E200", own: [{ supplierId: "acepow-fuan", n: [104] }] }).score, 0, "không có chữ dòng: mọi ô của số nguồn");
+  assert.equal(SW.scoreRow({ governor: "e" }, wp, null, { model: "WP10D200E200", own: [{ supplierId: "x-gen", n: [202], line: "| Prime | 200 kVA" }] }).score, 0, "tờ một động cơ: ô \"| Governor | …\" không nhắc mã vẫn của dòng");
   // Bước chấm: dòng của cấu hình (engine.src, suppliers[] có n).
   const c1 = { ...cfg("WP10D200E200", [chk("not_met")]), suppliers: [{ supplierId: "x-gen", n: 201 }] };
   govChecks(c1, [govReq()], wp);

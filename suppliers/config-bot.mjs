@@ -3280,7 +3280,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // Sáu mục thông số chuẩn (diem-thong-so-chuan, Khoa 14/12/2026 "Làm hết đi"; spec-wants.mjs): đạt +20..+40, mọi nguồn không đạt -300
       // (dòng ở lại, không loại), không nguồn / nguồn khác nhau 0 và "cần xác nhận". Độ ồn không chấm.
       if (specPointsOn() && hints.wants) {
-        const sp = SW.scoreRow(hints.wants, rf, a ? af : null, { model: e.key, own: u.supplierId ? [{ supplierId: u.supplierId, n: [u.n, ...(u.also || []).map((x) => x.n)] }] : [] });
+        const sp = SW.scoreRow(hints.wants, rf, a ? af : null, { model: e.key, own: u.supplierId ? [{ supplierId: u.supplierId, n: [u.n, ...(u.also || []).map((x) => x.n)], ...(u.line ? { line: u.line } : {}) }] : [] });
         score += sp.score;
         // Căn cứ giữ để truy lại (điều tốc điện tử theo hệ nhiên liệu common rail / EUI / EUP, dieu-toc-doc-dung): không in lên màn hình.
         if (sp.basis) specBasis = sp.basis;
@@ -8621,8 +8621,9 @@ const GOV_VI = { e: "điện tử", m: "cơ khí" };
 const ownSuppliers = (c) => new Set([...["engine", "alternator", "genset"].map((p) => c[p]?.src?.kind === "catalog" ? c[p].src.supplierId : null), ...(c.suppliers || []).map((s) => s.supplierId)].filter(Boolean));
 // The rows of a configuration (its parts' catalog rows, its supplier lines; a line without a source number: every page of that
 // supplier): SW.govStateOf `own`, "the row itself writes the other kind than the maker's sheet" (G2, Khoa 14/12/2026).
-const ownRows = (c) => [...["engine", "alternator", "genset"].map((p) => c[p]?.src?.kind === "catalog" && c[p].src.supplierId ? { supplierId: c[p].src.supplierId, n: c[p].src.n } : null),
-  ...(c.suppliers || []).map((s) => !s.supplierId ? null : s.n != null ? { supplierId: s.supplierId, n: s.n } : s.supplierId)].filter(Boolean);
+const rowOf = (x) => ({ supplierId: x.supplierId, n: x.n, ...(x.line ? { line: x.line } : {}) });
+const ownRows = (c) => [...["engine", "alternator", "genset"].map((p) => c[p]?.src?.kind === "catalog" && c[p].src.supplierId ? rowOf(c[p].src) : null),
+  ...(c.suppliers || []).map((s) => !s.supplierId ? null : s.n != null ? rowOf(s) : s.supplierId)].filter(Boolean);
 const govSrc = (f) => `${String(f.value).trim()} (${f.supplierId}${f.n != null ? ` [${f.n}]` : ""})`;
 export const GOV_BOTH_MARK = "có thể cấp, cần xác nhận khi đặt hàng (Khoa 14/12/2026)";
 // The governor check of an engine by its sources (factsOf engine; SW.govStateOf reads the kind, the explicit exceptions included):
