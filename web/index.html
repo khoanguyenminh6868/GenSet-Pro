@@ -5470,6 +5470,14 @@ function catEngOwnHtml(e, gs) {
   const title = h`<h4>Thông số động cơ</h4>`, mk = catMakersOf(e);
   if (!mk) return title + h`<div class="muted small">Chưa tách được số của hãng khỏi số nhà cung cấp (bản chuẩn chưa dùng được trên màn này): dưới đây là mọi số nguồn ghi.</div><dl class="kv kvd">${raw(gs.map(catGroupRowHtml).join(""))}</dl>`;
   const rows = gs.map((g) => ({ g, s: catEngSplit(g, mk.ids) })).map((r) => ({ ...r, hidden: !!r.s && !r.s.mk.length && mk.keys.has(r.g.key) }));
+  // Mục tờ hãng có ghi (`makerKeys`) mà KHÔNG nhóm nào của màn có (không NCC nào ghi: Cummins QSB7-G5 "Coolant capacity (l) | 26",
+  // so-hang-con-thieu 15/12/2026): thêm dòng của mục, hiện số của tờ như dòng "tờ hãng có ghi" — không để cả động cơ thành "Không có
+  // thông tin chính thức từ hãng". Thứ tự theo catalog.js SPEC.
+  const SPEC = window.GenbidCatalog?.SPEC || {}, order = Object.keys(SPEC);
+  for (const k of [...mk.keys].filter((k) => SPEC[k] && SPEC[k].scope === "engine" && !gs.some((g) => g.key === k))) {
+    const at = rows.findIndex((r) => order.indexOf(r.g.key) > order.indexOf(k));
+    rows.splice(at < 0 ? rows.length : at, 0, { g: { key: k, vi: SPEC[k].vi, scope: "engine", values: [] }, s: { mk: [], maker: "", nccHtml: "", n: 0, ids: new Set(), one: 0 }, hidden: true, added: true });
+  }
   // Dòng "tờ hãng có ghi mà màn chưa hiện" (man-dong-co-3, Khoa 14/12/2026): hiện SỐ CỦA TỜ, đọc từ doc động cơ của bản chuẩn (?part=
   // engine&key=, cùng doc tab Tổ máy dùng; tải khi mở chi tiết) qua GenbidToMay.partSheetVals (makerSplit, chữ như tab Tổ máy).
   // Doc chưa về / lỗi / khác dấu / không tách được: giữ câu CAT_MK_HIDDEN như trước.

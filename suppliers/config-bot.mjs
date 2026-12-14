@@ -3755,7 +3755,8 @@ const STD_UNIT_VI = { rpm: "v/p" };
 function stdOtherFmt(it) {
   const v = it.value;
   let s;
-  if (v && typeof v === "object" && !Array.isArray(v)) s = v.kwm != null ? `${v.kwm} kWm${v.rpm ? ` ở ${v.rpm} v/p` : ""}${v.rating ? ` (${v.rating})` : ""}` : v.min != null ? `${v.min}-${v.max}${it.unit ? ` ${it.unit}` : ""}` : JSON.stringify(v);
+  // Đơn vị công suất như mục bản chuẩn ghi (kW / kWm, nguồn sao ghi vậy — soát #1710), không in cứng "kWm". Chỉ chữ ghi chú.
+  if (v && typeof v === "object" && !Array.isArray(v)) s = v.kwm != null ? `${v.kwm}${it.unit ? ` ${it.unit}` : ""}${v.rpm ? ` ở ${v.rpm} v/p` : ""}${v.rating ? ` (${v.rating})` : ""}` : v.min != null ? `${v.min}-${v.max}${it.unit ? ` ${it.unit}` : ""}` : JSON.stringify(v);
   else s = `${Array.isArray(v) ? v.join(" / ") : v}${it.unit ? ` ${STD_UNIT_VI[it.unit] || it.unit}` : ""}`;
   if (it.missing?.includes("unit")) s += " (nguồn không ghi đơn vị)";
   return s;
