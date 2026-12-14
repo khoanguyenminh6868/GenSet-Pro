@@ -25,7 +25,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 | #1686 | OCR koten 35 dòng | tác giả đã đóng (context 64 %) | 840f96eb, đang soát session_011tAj4RRSKpWZq68QfRo4Eb; xung đột suppliers/CLAUDE.md phải gộp tay trước khi merge; rồi PHIÊN MỚI làm koten-ocr-2 (nghiem-thu/koten-ocr-2-ban-giao.md) |
 | #1666 / #1667 | web đợt 6, 28 NCC | …N1FwZ | soát KHÔNG ĐẠT, đã trả tác giả bỏ nhóm A–G + đo lại; Khoa duyệt bỏ 22 ô (đã nhắn); merge #1666 trước rồi ĐỔI BASE #1667 sang main |
 | #1692 / #1693 | công suất 10 dòng; sửa nhỏ | …N7C8p | tác giả đang sửa → soát |
-| #1695 | ComAp PR 2 | …P5VDF (xong) | ad7d3179, đang soát session_011tAj4RVtxVry84z5nPxhaB; C1 cổng qua mô-đun chờ Khoa |
+| #1695 | ComAp PR 2 | session_011tAj4MyZWBbAr9z7TbDpfY | thêm luật cổng qua mô-đun (Khoa duyệt C1); soát ad7d3179 đang chạy …VxVry, SHA mới phải soát phần thêm |
 
 **Phiên không PR:** dieu-toc-hai-loai (…PX6bU, điều tra); ds-perkins-fawde (phiên trên máy, Chrome của Khoa).
 
@@ -34,7 +34,8 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 **Khoa đã duyệt 14/12 tối, đang làm:**
 - 6 câu nhỏ + 5 dòng công suất + 5 trang depco → session_011tAj4N7C8ppiYSYjMYfS2p (PR A #1692, PR B chưa có), trang-thai/sua-nho-1412-b.md
 - Chia chỗ bước 2 (cùng NCC + cùng model chờ): session_011tAj4ScGDdcLM9nhgbEhfR (trang-thai/chia-cho-cung-ncc.md)
-- Màn Động cơ #1704: tác giả …Phacv sửa C2 (chỉ động cơ của chính NCC), soát session_011tAj4NuZv1pagssxpqxRmR trên SHA mới; rồi 3 PR: đơn vị ghi đúng như nguồn (C1), thêm trường tờ hãng (C4), tab Tổ máy (C5). C3 ô lọc chờ Khoa. Merge xong phải kiểm bản chuẩn đã đăng lại
+- Màn Động cơ #1704: …Phacv chỉ làm nốt C2 rồi dừng (context 59 %), soát session_011tAj4NuZv1pagssxpqxRmR trên SHA mới
+- Động cơ 5 việc (43 máy đường cũ, đơn vị như nguồn, ô lọc theo hãng, trường tờ hãng, tab Tổ máy): session_011tAj4QPR1MJyuR3jgmgnn1 (trang-thai/man-dong-co-2.md)
 - Gói IB2600626251 "Gần đạt nhất" + xếp máy mã gốc không đạt xuống sau: Khoa 14/12 TẠM BỎ QUA, không hỏi lại tới khi Khoa nhắc
 - agy lô 5 chạy từ 14/12 20:49 (một lô một lúc: script giết mọi agy khi quá giờ). XONG lô 5 → chạy LÔ 6 `genbid-work\agy\datasheet-lo6` (191 dòng: 13 động cơ Cummins / Weichai cần điều tốc, 103 Perkins, 75 FAWDE) bằng cùng lệnh Invoke-AgyRetry.ps1
 - Kiểm + nạp tờ agy còn lại: phiên trên máy local_d71be0bf-3b27-4e26-bc8c-23ddaf45733c, trang-thai/agy-nap-con-lai.md
