@@ -102,6 +102,19 @@ test("WEB_DOT6_SOAT F: cột \"Standy Power\" là standby (giá trị giữ), kh
   assert.deepEqual(o.power, { prime: { kVA: 750, kW: 600 }, standby: { kVA: 825, kW: 660 } });
 });
 
+test("soát #1667: weichai-hm n301 / n312 / n316 (tổ máy tàu) không nạp; ronsun \"Series-…\" không là động cơ; huayuan 主要功率 = prime", () => {
+  const w = recsOf("weichai-heavy-machinery");
+  assert.ok(!w.some((o) => [301, 312, 316].includes(o.n)), "weichai-hm còn bản ghi n301 / n312 / n316");
+  assert.ok(!w.some((o) => o.kind === "engine" && /#/.test(o.model)), "weichai-hm còn mã động cơ có #");
+  assert.ok(!recsOf("ronsun-power").some((o) => o.kind === "engine" && /^Series-/i.test(o.model)), "ronsun còn động cơ Series-…");
+  const h = recsOf("huayuan-weifang").find((o) => o.n === 117 && o.genset === "HY 15GF" && o.kind === "engine");
+  assert.deepEqual(h.power, { standby: { kW: 16.5 }, prime: { kW: 15 } });
+  for (const [id, n, m, key] of [["pulita-energy", 105, "H16V190ZLT-2", "disp"], ["chenxing-weifang", 166, "SC4H115D2", "compr"]]) {
+    const rs = recsOf(id).filter((o) => o.n === n && o.kind === "engine" && o.model === m);
+    assert.ok(rs.length && rs.every((o) => !(o.specs || []).some((x) => x.key === key)), `${id} n${n} ${m}: còn ${key}`);
+  }
+});
+
 test("WEB_DOT6_DROPSPEC chỉ đụng đúng bản ghi trong danh sách: bản ghi khác của hai NCC giữ ô cùng khoá", () => {
   for (const id of ["tecgen-fujian", "jinlongteng-fujian", "chenxing-weifang"]) {
     const listed = new Set(CASES.filter((c) => c[0] === id).map((c) => `${c[1]}|${K(c[2])}`));

@@ -9255,6 +9255,9 @@
     ["tecgen-fujian", 804, "TG99PSD6", "1106A-70TG1", "| Cylinder | 4 | Engine Brand | Perkins (Wuxi)", "cyl", "agg-power, aoke-yangzhou, bdadl-shanghai +40 NCC: 6", "Khoa duyệt 14/12 câu C2"],
     ["sunkings", 316, "SPF358", "1706A-E93TAG2", "| Displacement | 8.8L", "disp", "depco-power, jet-power, jiuan-power +2 NCC: 9.29; genlitec, jinlongteng-fujian, waeta-fujian: 9.3", "Khoa duyệt 14/12 câu C2"],
     ["jlmech-wuhan", 110, "JL-220GF", "TAD1351GE", "| JL-220GF | 220 | 275 | 396 | TAD1351GE | 6 | 108*130 | 7.15 | 204 | 2600*1100*1530 | 1950", "disp", "bdadl-shanghai, frs-shenyang, fukangsi-yangzhou +9 NCC: 12.78", "Khoa duyệt 14/12 câu C2"],
+    // #1667 (p2)
+    ["pulita-energy", 105, "PLC-1000GF", "H16V190ZLT-2", "| Displacement (L) | 71.4 | 52.5", "disp", "jichai: 97.53", "Khoa duyệt 14/12 câu C2"],
+    ["chenxing-weifang", 166, "75GF", "SC4H115D2", "| 输出电流 | 135A | 压缩比 | 17:1 | 输出电流 | 135A", "compr", "depco-power, fdk-energy, landtop-fuzhou +2 NCC: 17.3", "Khoa duyệt 14/12 câu C2"],
   ].map(([supplierId, n, genset, model, line, key, others, via]) => ({ supplierId, n, ...(genset ? { genset } : { model }), line, act: "dropspec", keys: [key], khoa: via ? "điều phối 14/12/2026 (soát #1666 / #1667)" : "điều phối 13/12/2026 (brief web-dot-6, Khoa duyệt 12–13/12)",
     why: `[${supplierId} n${n} ${model}] ô ${key} mâu thuẫn mọi nguồn khác (${others})${via ? ` (${via})` : " và làm đổi loại ứng viên ở top 30"}: bỏ riêng ô này` }));
   // Soát #1666 / #1667 (điều phối 14/12/2026, nghiem-thu/soat-1666-1667.md nhánh dieu-phoi; test suppliers/web-dot-6.test.mjs): bản ghi của trang
@@ -9423,6 +9426,24 @@
     ["sunkings", 226, "600-1000KW (750-1250KVA)", null, null, "| 600-1000KW (750-1250KVA) | 1000-1600KW (1250-2000KVA) | 1600-3000KW (2000-3750KVA)", "drop", null, "B: dòng dải công suất (\"80-200KW (100-250KVA)\") đọc thành tổ máy / động cơ / đầu phát"],
     ["sunkings", 227, "10-80KW (12.5-100KVA)", null, null, "| 10-80KW (12.5-100KVA) | 80-200KW (100-250KVA) | 200-600KW (250-750KVA)", "drop", null, "B: dòng dải công suất (\"80-200KW (100-250KVA)\") đọc thành tổ máy / động cơ / đầu phát"],
     ["sunkings", 227, "600-1000KW (750-1250KVA)", null, null, "| 600-1000KW (750-1250KVA) | 1000-1600KW (1250-2000KVA) | 1600-3000KW (2000-3750KVA)", "drop", null, "B: dòng dải công suất (\"80-200KW (100-250KVA)\") đọc thành tổ máy / động cơ / đầu phát"],
+    // #1667 (p2)
+    ["conductorjasa", 127, "BJPS-200-WP 6M16G220/5", null, null, "| BJPS-200-WP 6M16G220/5 | 6M16G220/5 | 200 | 275", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["ronsun-power", 151, null, "Series-120D", null, "Engine Model: Series-120D", "drop", null, "B: \"Series-…\" là tên dòng máy, không phải mã động cơ"],
+    ["ronsun-power", 155, null, "Series-300", null, "Engine Model: Series-300", "drop", null, "B: \"Series-…\" là tên dòng máy, không phải mã động cơ"],
+    ...[[117, "HY 15GF", "| HY 15GF | 15 | 16.5 | 395D | 20 | 258"], [117, "HY 20GF", "| HY 20GF | 20 | 22 | 495D | 26.5 | 258"], [117, "HY 24GF", "| HY 24GF | 24 | 26.5 | K4100D | 30.1 | 258"],
+      [117, "HY 30GF", "| HY 30GF | 30 | 33 | K4100ZD | 40.2 | 251"], [117, "HY 40GF", "| HY 40GF | 40 | 44 | R4105D | 42 | 231"], [117, "HY 50GF", "| HY 50GF | 50 | 55 | R4105ZD | 56 | 231"],
+      [117, "HY 75GF", "| HY 75GF | 75 | 82.5 | R6105AZD | 90 | 224"], [117, "HY 100GF", "| HY 100GF | 100 | 110 | R6105AZLD | 110 | 218"], [117, "HY 120GF", "| HY 120GF | 120 | 130 | R6105IZLD | 132 | 218"],
+      [117, "HY 150GF", "| HY 150GF | 150 | 165 | R6113ZLD | 178 | 232"], [117, "HY 180GF", "| HY 180GF | 180 | 198 | 6126ZLD3 | 200 | 210"], [117, "HY 200GF", "| HY 200GF | 200 | 220 | 6126ZLD4 | 220 | 210"],
+      [117, "HY 250S", "| HY 250S | 250 | 275 | G128ZLD1 | 260 | 210"], [117, "HY 300S", "| HY 300S | 300 | 330 | 12V135AZD | 330 | 210"], [117, "HY 350S", "| HY 350S | 350 | 385 | 12V135AZLD | 372 | 210"],
+      [117, "HY 400S", "| HY 400S | 400 | 440 | 12V135BZLD | 445 | 210"], [117, "HY 450S", "| HY 450S | 450 | 495 | 12V135BZLD-2 | 505 | 210"], [117, "HY 500S", "| HY 500S | 500 | 550 | 12V135BZLD-1 | 555 | 210"],
+      [119, "HY 15GF", "| HY 15GF | 15 | 16.5 | 495D | 25.5 | 258"], [119, "HY 200GF", "| HY 200GF | 200 | 220 | 6126ZLD4 | 223 | 210"],
+      [121, "HY 500J", "| HY 500J | 500 | 550 | 6190ZLD | 540 | 205"], [121, "HY 550J", "| HY 550J | 550 | 605 | Z8V190 | 588 | 205"], [121, "HY 700J", "| HY 700J | 700 | 770 | 8190ZLC | 720 | 205"],
+      [121, "HY 800J", "| HY 800J | 800 | 880 | Z12V190D | 882 | 209"], [121, "HY 900J", "| HY 900J | 900 | 990 | Z12V190BD7 | 992 | 209"], [121, "HY 1000J", "| HY 1000J | 1000 | 1100 | A12V190ZL | 1200 | 209"],
+      [121, "HY 1500J", "| HY 1500J | 1500 | 1650 | H12V190ZL | 1740 | 209"], [121, "HY 2000J", "| HY 2000J | 2000 | 2200 | H16V190ZL | 2400 | 209"],
+    ].map(([n, genset, line]) => ["huayuan-weifang", n, genset, null, null, line, "setlevel", { from: "rated", to: "prime" }, "F: cột \"主要功率\" (= 主用 / prime) đọc thành mức rated; cột 备用功率 là standby"]),
+    ...[["MP-320GF", "| MP-320GF | 462 | 370 | NA | NA | NTAA855-G7A | HCI444F | 3400x1280x1800 | 3050"], ["MP-480GF", "| MP-480GF | 660 | 528 | NA | NA | KTA19-G8 | HCI544E | 3550x1550x2100 | 4400"],
+      ["MP-500GF", "| MP-500GF | 688 | 550 | NA | NA | KTAA19-G6A | HCI544F | 3550x1550x2100 | 4400"], ["MP-900GF", "| MP-900GF | 1265 | 1012 | NA | NA | KTA38-G9 | HCI634K | 4500x2100x2500 | 7500"],
+    ].map(([genset, line]) => ["meao-jiangsu", 104, genset, null, null, line, "setlevel", { from: "rated", to: "standby" }, "F: số ở cột \"备用功率\" (standby), cột 主用功率 ghi NA: đọc thành mức rated"]),
     ["jlmech-wuhan", 135, null, "9D0", null, "| JL-900GF | 9D0 | 1125 | 1620 | KTA38-G9 | 12 | 159*159 | 38 | 135 | 208 | 4450*1800*2350 | 8200", "drop", null, "G: tên dòng / ô lệch đọc thành mã động cơ (mã thật ở cột khác cùng dòng)"],
   ].map(([supplierId, n, genset, model, kind, line, act, arg, why]) => ({ supplierId, n, ...(genset ? { genset } : { model, ...(kind ? { kind } : {}) }), line, act, ...(arg || {}),
     khoa: "điều phối 14/12/2026 (soát #1666 / #1667)", why: `[${supplierId} n${n} ${genset || model}] ${why}` }));
