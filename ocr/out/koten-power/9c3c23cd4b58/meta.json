@@ -10,7 +10,8 @@
  "passes": {
   "A": "dpi A (≤ 300, cạnh dài ≤ 3600), gray, --psm 6, eng",
   "B": "dpi B (≤ 450, cạnh dài ≤ 5400, ≥ 1,3 × A), gray, --psm 4, eng",
-  "C": null
+  "C": null,
+  "D": "400 dpi gray, --psm 6, eng (lượt thứ ba, chỉ koten-power)"
  },
  "pageMeta": [
   {
