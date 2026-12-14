@@ -1,7 +1,7 @@
-- 2026-12-14T18:25Z (phiên koten-ocr-2, tiếp nhận từ pdf-dot-3b).
+- 2026-12-14T19:30Z (phiên koten-ocr-2, tiếp nhận từ pdf-dot-3b). XONG cả hai bước.
 - Bước 1 XONG — #1686 đã merge (3a6ff4e4); SHA cuối tôi đẩy f83124086495e4a70de6baa799e2937460dbedb6, CI xanh.
-- Bước 2 — PR nháp #1719 `feat/koten-ocr-2`, base main, SHA chốt **79ffa7578…** (`79ffa757`, gộp main 3be7163e, gồm #1697). NGỪNG ĐẨY để soát.
+- Bước 2 XONG — PR nháp #1719 `feat/koten-ocr-2`, base main, SHA chốt **79ffa757d29348655b6b1fdfe810e167bffa46cf** (gộp main 3be7163e, gồm #1697). NGỪNG ĐẨY để soát; CI xanh (suppliers / web / spec-diff / server).
 - Gộp: koten = bản nhánh; diff main ↔ 79ffa757 = 22 tệp, 21 tệp giống hệt 527050d7 từng byte, `suppliers/CLAUDE.md` = main + đúng 1 dòng bẫy koten-ocr-2.
 - Đã kiểm: verify 0 lỗi; test koten 7/7 + sua-1697 / ghep-dau-phat-theo-dong qua; tab-to-may-so 0 lệch (49.605); spec-diff (527050d7) xanh, 0 mất, đảo vai 0.
-- Top 30: số đo cũ (f8312408 ↔ 527050d7) đã DỪNG giữa chừng vì #1697 đổi `config-bot.mjs` (cách ghép đầu phát → điểm / tập top 30 của main đổi, số cũ không so được với main mới). Đang đo lại main 3be7163e ↔ 79ffa757, cùng bidhist 18:08Z (990 gói). Chờ kết quả + CI 79ffa757.
-- Báo cáo `nghiem-thu/koten-ocr-2.md` (đang hoàn tất), câu hỏi `cau-hoi/koten-ocr-2.md` (3 câu, không chặn).
+- Top 30 (main 3be7163e ↔ 79ffa757, 1.129 lượt): 73 lượt đổi, 0 chưa giải thích; 71 chỉ chữ khoá dòng koten; 2 lượt N4105ZDS bị loại do số đông dung tích 4,15 L (câu C4, thử nhân quả xác nhận).
+- Báo cáo `nghiem-thu/koten-ocr-2.md` + `.tsv` + `-top30.tsv`; câu hỏi `cau-hoi/koten-ocr-2.md` (C1–C4, không chặn).
