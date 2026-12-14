@@ -6387,14 +6387,20 @@
   ];
   // a5 (Khoa đồng ý qua điều phối 14/12/2026: tờ có đủ kVA và kW, chỉ lệch dòng): the power lines of 10 sheets whose cells the
   // four-pair reading above does not take, word for word, [line, figure] for kVA then kW of each level. The prime level is left out
-  // where the sheet prints no prime figure ("| Prime | kVA" + "| kW | /", "| kW | N/A"; LSSM2500S3 prints the prime kW 1800 but
-  // no kVA). NOT read (listed, nghiem-thu/lees-a5.md): LSP70S3-6 n1403 (71 kVA, the name says 70), LSP88S3-E n1467 / LSP200S3-E n1556
+  // where the sheet prints no prime figure ("| Prime | kVA" + "| kW | /", "| kW | N/A"; LSSM2500S3's prime kVA stands on a line
+  // of its own: in by the exception below, 15/12/2026). NOT read (listed, nghiem-thu/lees-a5.md): LSP70S3-6 n1403 (71 kVA, the name says 70), LSP88S3-E n1467 / LSP200S3-E n1556
   // (the standby line holds 64 / 144 = 0.8 × the PRIME kVA: cells out of order), LSIM650S3 n1530 (650 / 520 for both levels).
   const LEES_POWER = {
     "LSC275S3-6": { n: 1347, levels: { standby: [["| Standby | kVA | 275", 275], ["| kW | 220", 220]] } },
     "LSC680S3": { n: 1434, levels: { standby: [["| Standby | kVA | 680", 680], ["| kW | 544", 544]] } },
     "LSIC825S3": { n: 1437, levels: { standby: [["| Standby | kVA | 825", 825], ["| kW | 660", 660]] } },
-    "LSSM2500S3": { n: 1456, levels: { standby: [["| kVA | 2500", 2500], ["| Standby | kW | 2000", 2000]] } },
+    // LSSM2500S3 prime 2250 kVA / 1800 kW: NGOẠI LỆ MỘT TỜ (sua-ncc-1512 mục 6, Khoa duyệt 15/12/2026; câu C1 của cau-hoi/lees-a5.md). The raw
+    // text puts the kVA figure on a line of its own ("| 2250 | ØThe generator set …") above "| Prime | kVA", the kW on "| Power | kW | 1800";
+    // the -layout text of the same sheet (branch pdf-dot-3/tai, both copies alike) prints "2250" right above "Prime kVA" (`quote`).
+    "LSSM2500S3": { n: 1456, levels: { standby: [["| kVA | 2500", 2500], ["| Standby | kW | 2000", 2000]],
+      prime: [["| 2250 | ØThe generator set and its components are prototype-tested, factory-", 2250], ["| Power | kW | 1800 | ØThe 50Hz generator set offers a AUS 2012 listing and CE 2015", 1800]] },
+      khoa: "Khoa 15/12/2026", src: "pdf-dot-3/tai: pdf-dot-3/text/lees-power/LSSM2500S3-aidnpBpoKqqRliSmjqkmmlpl__40e8398c.layout.txt",
+      quote: ["              Standby kVA                  2500", "                                  kW       2000", "                                           2250", "Power        Prime kVA                     1800"] },
     "LSC688S3": { n: 1511, levels: { standby: [["| kVA | 688", 688], ["| Standby | kW | 550", 550]] } },
     "LSV660S3-E": { n: 1524, levels: { standby: [["| kVA | 660", 660], ["| Standby | 528", 528]], prime: [["| kVA | 600", 600], ["| Power | Prime | 480 | ØThe 50Hz generator set offers a AUS 2012 listing and CE 2015", 480]] } },
     "LSC200S3-E": { n: 1549, levels: { standby: [["| kVA | 200", 200], ["| Standby | 160", 160]], prime: [["| kVA | 180", 180], ["| Power | Prime | 144", 144]] } },

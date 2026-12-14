@@ -18,7 +18,8 @@ test("lees a5: 10 tờ đọc công suất theo LEES_POWER (dòng nguyên văn)"
   const sb = (kVA, kW) => ({ standby: { kVA, kW } });
   const both = (a, b, c, d) => ({ standby: { kVA: a, kW: b }, prime: { kVA: c, kW: d } });
   const want = {
-    1347: sb(275, 220), 1434: sb(680, 544), 1437: sb(825, 660), 1456: sb(2500, 2000), 1511: sb(688, 550),
+    // n1456 LSSM2500S3: prime 2250 / 1800 nạp bằng ngoại lệ một tờ (sua-ncc-1512 mục 6, Khoa duyệt 15/12/2026; test sua-ncc-1512-a).
+    1347: sb(275, 220), 1434: sb(680, 544), 1437: sb(825, 660), 1456: both(2500, 2000, 2250, 1800), 1511: sb(688, 550),
     1524: both(660, 528, 600, 480), 1549: both(200, 160, 180, 144), 1550: both(220, 176, 200, 160), 1551: both(250, 200, 225, 180), 1552: both(275, 220, 250, 200),
   };
   for (const [n, p] of Object.entries(want)) assert.deepEqual(at(+n).power, p, `n${n}`);

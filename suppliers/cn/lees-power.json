@@ -28039,6 +28039,8 @@
         "| MODEL | LSSM2500S3",
         "| kVA | 2500",
         "| Standby | kW | 2000",
+        "| 2250 | ØThe generator set and its components are prototype-tested, factory-",
+        "| Power | kW | 1800 | ØThe 50Hz generator set offers a AUS 2012 listing and CE 2015",
         "| Pf.0.8 | Frequency",
         "| Hz | 50",
         "| Voltage | V | 230/400 | ØThe generator set complies with ISO 8528-5, Class G3",

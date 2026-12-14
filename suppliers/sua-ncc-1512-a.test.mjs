@@ -46,3 +46,21 @@ test("aoke: ô dung tích 6135AD-3 (4 L) và C7.1 (6 L) bỏ riêng, phần còn
   assert.equal(spec(one(161, "DE220E0", "C7.1"), "disp"), "7.0");
   assert.equal(notes.filter((x) => x.reason === "ngoại lệ theo dòng" && /Khoa 15\/12\/2026/.test(x.detail) && (x.n === 161 || x.n === 164)).length, 3);
 });
+
+// (6) lees-power n1456 LSSM2500S3: prime 2250 kVA / 1800 kW, ngoại lệ một tờ (Khoa duyệt 15/12/2026, câu C1 của cau-hoi/lees-a5.md).
+test("lees LSSM2500S3: prime 2250 / 1800 từ hai dòng nguyên văn của tệp nguồn, câu trích bản -layout ghi trong ngoại lệ", () => {
+  const s = sup("lees-power"), t = s.specTables.filter((x) => x.n === 1456);
+  assert.equal(t.length, 1);
+  const src = fs.readFileSync(new URL("./sources/lees-power/1456.md", import.meta.url), "utf8").split("\n");
+  for (const l of ["| 2250 | ØThe generator set and its components are prototype-tested, factory-", "| Power | kW | 1800 | ØThe 50Hz generator set offers a AUS 2012 listing and CE 2015"]) {
+    assert.ok(t[0].rows.includes(l), l); assert.ok(src.includes(l), `nguồn: ${l}`);
+  }
+  // rows là đúng sheetPick của chữ tệp nguồn (đọc lại ra y)
+  const lines = src.slice(src.findIndex((l) => l.startsWith("From:")) + 1).filter((l) => l.trim());
+  assert.deepEqual(C.sheetPick("lees-power", lines).rows, t[0].rows);
+  const r = C.fromSupplier(s).filter((o) => o.n === 1456 && o.kind === "engine");
+  assert.equal(r.length, 1);
+  assert.deepEqual(r[0].power, { standby: { kVA: 2500, kW: 2000 }, prime: { kVA: 2250, kW: 1800 } });
+  // tờ khác: không có ngoại lệ prime (dòng "| 2250" của tờ khác không nhận)
+  assert.equal(C.sheetPick("lees-power", t[0].rows.map((l) => (l.startsWith("| MODEL |") ? "| MODEL | LSSM2000S3" : l))).power?.prime, undefined);
+});
