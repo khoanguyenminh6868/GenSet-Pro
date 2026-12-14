@@ -2551,7 +2551,7 @@
   function encLayouts(s, list) {
     const mine = ENC_LAYOUTS.filter((L) => L.supplierId === s.id);
     if (!mine.length) return list;
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...CHUA_CHUAN_43, ...GP_CGM_TONG]
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...WEB_DOT6_DROPSPEC]
       .filter((x) => x.supplierId === s.id && x.keys);
     return list.map((o) => {
       const t = (s.specTables || [])[o.table];
@@ -8916,8 +8916,24 @@
     [1034, "LG200C", "| SDEC Generator | Prime Power: 200KW/250KVA", 200, 250],
   ].map(([n, genset, line, kW, kVA]) => ({ supplierId: "longkai-power", n, genset, line, act: "headkw", level: "prime", kW, kVA, khoa: "điều phối 12/12/2026 (soát #1542 N4)",
     why: `[longkai-power n${n} ${genset}] dòng tiêu đề tờ "${line}": kW tổ máy ${kW} theo dòng đó (kVA ${kVA} trùng bảng, kW trùng số trong tên)` }));
+  // web-dot-6 (brief điều phối, Khoa duyệt 12–13/12/2026 "đọc lại TẤT CẢ NCC để bù thông số"; báo cáo nghiem-thu/web-dot-6.md nhánh
+  // dieu-phoi; test suppliers/web-dot-6.test.mjs): ô tỉ số nén / dung tích / số xi lanh của trang cào lại mà MÂU THUẪN MỌI nguồn khác
+  // (≥ 1 NCC khác ghi, không NCC nào khớp) và làm đổi loại ứng viên ở top 30 (do-gop main 4dbfe175 ↔ nhánh): bỏ RIÊNG ô đó, phần còn lại
+  // của dòng giữ. [NCC, n, tổ máy | null, động cơ, dòng nguyên văn, khoá, nguồn khác ghi]. Ô một nguồn / có nguồn khớp: giữ (liệt kê ở báo cáo).
+  const WEB_DOT6_DROPSPEC = [
+    ["tecgen-fujian", 183, null, "YC6T600L-D22", "| Compression Ratio | 14:1 | 14:1", "compr", "chenxing-weifang, mpmc-powertech, powerzoo: 15"],
+    ["tecgen-fujian", 183, null, "YC6T660L-D20", "| Compression Ratio | 14:1 | 14:1", "compr", "mpmc-powertech, powerzoo: 15"],
+    ["tecgen-fujian", 695, null, "YC6B180L-D20", "| Compression Ratio | 17:1 | 18:1", "compr", "chenxing-weifang, keypower, powerzoo, shanhua: 17.5"],
+    ["tecgen-fujian", 159, null, "QSK19-G13", "| Compression Ratio | 13.9:1 | 15:1", "compr", "longkai-power: 17"],
+    ["tecgen-fujian", 470, null, "YND490D", "| Displacement (L) | 2.156 | 2.54", "disp", "bobig-power 2.42, lees-power 2.54, waeta-fujian 2.41, wintpower 2.417"],
+    ["tecgen-fujian", 336, "TG18QCSD6", "QC480D", "| Displacement (L) | 1.357", "disp", "yongcai-elecmama: 1.809"],
+    ["tecgen-fujian", 142, "TG275WCM", "WP10CD238E200", "| Cylinder No. | 4", "cyl", "fengfa-taizhou, kangwo-guangdong, yongcai-elecmama: 6"],
+    ["tecgen-fujian", 272, "TG34B", "F4L912", "| Displacement | 3.77L", "disp", "kanpor-fuan: 4.086"],
+    ["jinlongteng-fujian", 111, "JPE1238", "4008-30TAG3", "| JPE1238 | 900 | 1125 | 990 | 1238 | 4008-30TAG3 | 947 | 1055 | 206 | 244 | 8×160×190 | 153 | 162 | 30.5 | 13.6:1 | JLT634F | S6L1D-F4 | 6200*2200*2550 | 11200 | 4700*2000*2500 | 7700", "compr", "agg-power, fdk-energy, kaihua-genset, mpmc-powertech, pauway-tianjin: 13; depco-power 13.1"],
+  ].map(([supplierId, n, genset, model, line, key, others]) => ({ supplierId, n, ...(genset ? { genset } : { model }), line, act: "dropspec", keys: [key], khoa: "điều phối 13/12/2026 (brief web-dot-6, Khoa duyệt 12–13/12)",
+    why: `[${supplierId} n${n} ${model}] ô ${key} mâu thuẫn mọi nguồn khác (${others}) và làm đổi loại ứng viên ở top 30: bỏ riêng ô này` }));
   function rowExceptions(s, list, note) {
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...CGM_CATALOG_SUA, ...LONGKAI_HEAD_KW].filter((x) =>x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...CGM_CATALOG_SUA, ...LONGKAI_HEAD_KW, ...WEB_DOT6_DROPSPEC].filter((x) =>x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {

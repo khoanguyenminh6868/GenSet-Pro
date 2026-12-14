@@ -54,7 +54,7 @@
     {
       "n": 101,
       "url": "https://www.cameopower.com/diesel-generator/open-frame-diesel-generator/5-kva-diesel-generator.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | CM8000C-DE | CM15000CE | CM8000C"
@@ -64,7 +64,7 @@
     {
       "n": 102,
       "url": "https://www.cameopower.com/diesel-generator/open-frame-diesel-generator/5kva-diesel-generator.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | CM8000C-DE | CM10000C-DE | CM12000C-DE"
@@ -74,7 +74,7 @@
     {
       "n": 103,
       "url": "https://www.cameopower.com/diesel-generator/open-frame-diesel-generator/6kva-diesel-generator.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | CM10000C-DE | CM12000C-DE | CM13000C-DE"
@@ -84,7 +84,7 @@
     {
       "n": 104,
       "url": "https://www.cameopower.com/diesel-generator/open-frame-diesel-generator/5kw-diesel-generator.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | CM8000C-DE | CM10000C-DE | CM12000C-DE"
@@ -94,7 +94,7 @@
     {
       "n": 105,
       "url": "https://www.cameopower.com/diesel-generator/open-frame-diesel-generator/10kw-diesel-generator.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | CM14000C-DE | CM15000C-DE | CM12000C-DE"
@@ -104,7 +104,7 @@
     {
       "n": 106,
       "url": "https://www.cameopower.com/diesel-generator/industrial-diesel-generator/50kva-diesel-generator.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | SC-44YC | SC-55YC | SC-60YC"
@@ -114,7 +114,7 @@
     {
       "n": 107,
       "url": "https://www.cameopower.com/diesel-generator/industrial-diesel-generator/50kw-diesel-generator.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | SC-55YC | SC-60YC | SC-70YC"
@@ -124,7 +124,7 @@
     {
       "n": 108,
       "url": "https://www.cameopower.com/diesel-generator/industrial-diesel-generator/30-kva-diesel-generator.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | SC-28WC | SC-33WC | SC-44WC"
@@ -134,7 +134,7 @@
     {
       "n": 109,
       "url": "https://www.cameopower.com/diesel-generator/industrial-diesel-generator/125-kva-diesel-generator.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | SC-110YC | SC-120YC | SC-130YC"
@@ -144,7 +144,7 @@
     {
       "n": 110,
       "url": "https://www.cameopower.com/diesel-generator/industrial-diesel-generator/20kva-diesel-generator.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | SC20JS | SC14JS | SC30JS"
@@ -154,7 +154,7 @@
     {
       "n": 111,
       "url": "https://www.cameopower.com/diesel-generator/industrial-diesel-generator/20kw-diesel-generator.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | SC-C20KMS | SC-C28KMS | SC-C32KMS"
@@ -204,7 +204,7 @@
     {
       "n": 126,
       "url": "https://www.cameopower.com/diesel-generator/open-frame-diesel-generator/7-5-kva-diesel-generator.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | CP8000C/E | CP10000C/E | CP12000CE"
@@ -214,12 +214,92 @@
     {
       "n": 127,
       "url": "https://www.cameopower.com/gasoline-generator/10kw-gasoline-generator.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | CMG7000S-B | CMG9000S-B | CMG13000SDE-B"
       ],
       "file": "sources/cameo-power/127.md"
+    },
+    {
+      "n": 139,
+      "url": "https://www.cameopower.com/diesel-generator/industrial-diesel-generator/three-phase-diesel-generator.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Model | SC-220YC | SC-280YC | SC-300YC"
+      ],
+      "file": "sources/cameo-power/139.md"
+    },
+    {
+      "n": 140,
+      "url": "https://www.cameopower.com/gasoline-generator/gasoline-inverter-generator.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Model | CM13000QE | CM14000QE | CM15000QE"
+      ],
+      "file": "sources/cameo-power/140.md"
+    },
+    {
+      "n": 141,
+      "url": "https://www.cameopower.com/gasoline-generator/petrol-generator-for-home.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Model | CM3500(E) | CM4500(E) | CM2500(E)"
+      ],
+      "file": "sources/cameo-power/141.md"
+    },
+    {
+      "n": 142,
+      "url": "https://www.cameopower.com/diesel-generator/industrial-diesel-generator/3-phase-diesel-generator.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Model | SC-110SC | SC-120SC | SC-130SC"
+      ],
+      "file": "sources/cameo-power/142.md"
+    },
+    {
+      "n": 143,
+      "url": "https://www.cameopower.com/diesel-generator/open-frame-diesel-generator/diesel-generator-for-home.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Model | CM8000C-DE | CM10000C-DE | CM18000CE"
+      ],
+      "file": "sources/cameo-power/143.md"
+    },
+    {
+      "n": 144,
+      "url": "https://www.cameopower.com/gasoline-generator/gasoline-portable-generator.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Model | CM3500(E) | CM4500(E) | CK8000(E)"
+      ],
+      "file": "sources/cameo-power/144.md"
+    },
+    {
+      "n": 145,
+      "url": "https://www.cameopower.com/diesel-generator/open-frame-diesel-generator/portable-diesel-generator.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Model | CM8000C-DE | CM10000C-DE | CM8000C"
+      ],
+      "file": "sources/cameo-power/145.md"
+    },
+    {
+      "n": 147,
+      "url": "https://www.cameopower.com/gasoline-generator/gasoline-generator-for-house.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Model | CM3500(E) | CM4500(E) | CM8000(E)"
+      ],
+      "file": "sources/cameo-power/147.md"
     }
   ],
   "confidence": "medium",
@@ -567,6 +647,142 @@
         "| Package Size(mm) | 1020*555*785 | 1020*555*785 | 1217*650*933",
         "| N.W/G.W(kg) | 125/146 | 131/151 | 236/283",
         "| Loading Qty(20GP/40HQ) | 40/84 | 40/84 | 26/54"
+      ]
+    },
+    {
+      "n": 139,
+      "title": "China Best Three Phase Diesel Generator Manufacturers Suppliers Factory - Good Price",
+      "header": [
+        "| Model | SC-220YC | SC-280YC | SC-300YC"
+      ],
+      "rows": [
+        "| Rate Power(kw) (prime/standby) | 200/220 | 250/280 | 280/308",
+        "| Engine Model | YC6MK350-D30 | YC6MK420L-D20 | YC6MK450-D30",
+        "| Engine Power(kw) (prime/standby) | 235/258.5 | 281/309 | 301/331",
+        "| Number of Cylinder | 6 | 6 | 6",
+        "| Oil Capacity(L) | 28 | 28 | 28",
+        "| Fuel consumption (g/kw.h) | ≤195 | ≤195 | ≤195",
+        "| Dimension (L*W*H)(mm) | 2950*1200*1650 | 3000*1200*1655 | 3100*1200*1655",
+        "| Weight(kg) | 2600 | 3000 | 3100"
+      ]
+    },
+    {
+      "n": 140,
+      "title": "China Best Gasoline Inverter Generator Manufacturers Suppliers Factory - Good Price",
+      "header": [
+        "| Model | CM13000QE | CM14000QE | CM15000QE"
+      ],
+      "rows": [
+        "| Rated Power(kW) | 8.0 | 10.0 | 12.0",
+        "| Max. power(kW) | 9.0 | 11.0 | 13.0",
+        "| Fuel capacity(L) | 40 | 40 | 40",
+        "| Engine Model | SV460 | BS-21 | SV750",
+        "| Oil capacity(L) | 1.5 | 1.5 | 1.5",
+        "| Displacement(CC) | 459 | 627 | 744",
+        "| Noise(dB @ 7m) | ≤78 | ≤78 | ≤78",
+        "| Package Size(mm) | 995*780*1085 | 995*780*1085 | 995*780*1085",
+        "| N.W/G.W(kg) | 155/210 | 162/217 | 170/225",
+        "| Loading Qty(20GP/40HQ) | 28/60 | 28/60 | 28/60"
+      ]
+    },
+    {
+      "n": 141,
+      "title": "China Best Petrol Generator for Home Manufacturers Suppliers Factory - Good Price",
+      "header": [],
+      "rows": [
+        "| Model | CM3500(E) | CM4500(E) | CM2500(E)",
+        "| Engine | CP170F | CP170FB | CP168F",
+        "| Engine power | 7.0HP | 7.0HP | 6.5HP",
+        "| Displacement | 208cc | 208cc | 208cc",
+        "| Rated power(kw) | 2.8 | 3.3 | 2.0",
+        "| Max. power(kw) | 3.0 | 3.5 | 2.5",
+        "| Rated Voltage(V) | 230 | 230 | 230",
+        "| Tank Capacity(L) | 15 | 15 | 15",
+        "| Dimension(mm) | 607*475*495 | 607*475*495 | 607*475*495",
+        "| N.W/G.W(KG) | 48/51 | 48/51 | 45/48",
+        "| Loading QTY (20GP/40HQ) | 180/470 | 180/470 | 180/470"
+      ]
+    },
+    {
+      "n": 142,
+      "title": "3 Phase Diesel Generator - China 3 Phase Diesel Generator Manufacturers Suppliers Factory",
+      "header": [
+        "| Model | SC-110SC | SC-120SC | SC-130SC"
+      ],
+      "rows": [
+        "| Rate Power(kw) (prime/standby) | 100/110 | 110/121 | 120/132",
+        "| Engine Model | SC4H160D2 | SC4H160D2 | 4HTAA4.3-G36",
+        "| Engine Power(kw) (prime/standby) | 105/116 | 120/132 | 125/140"
+      ]
+    },
+    {
+      "n": 143,
+      "title": "China Best Diesel Generator for Home Manufacturers Suppliers Factory - Good Price",
+      "header": [
+        "| Model | CM8000C-DE | CM10000C-DE | CM18000CE"
+      ],
+      "rows": [
+        "| Voltage(V) | 230/400 | 230/400 | 230V",
+        "| Rated Power(kw) | 5 | 6.5 | 15",
+        "| Maximum Power(kw) | 5.5 | 7 | 16",
+        "| Engine | CP188FE | CP192FE | 2V95",
+        "| Displacement(CC) | 456 | 499 | 1247",
+        "| Tank Capacity(L) | 12 | 20 | 40",
+        "| Dimension(mm) | 741*537*685 | 741*537*685 | 1060*740*900",
+        "| N.W/G.W(KG) | 113/120 | 125/128 | 265/286",
+        "| Loading QTY (20GP/40HQ) | 93/192 | 93/192 | 32/66"
+      ]
+    },
+    {
+      "n": 144,
+      "title": "China Best Gasoline Portable Generator Manufacturers Suppliers Factory - Good Price",
+      "header": [],
+      "rows": [
+        "| Model | CM3500(E) | CM4500(E) | CK8000(E)",
+        "| Engine | CP170F | CP170FB | CP188F",
+        "| Engine power | 7.0HP | 7.0HP | 13.0HP",
+        "| Displacement | 208cc | 208cc | 389cc",
+        "| Rated power(kw) | 2.8 | 3.3 | 5.0",
+        "| Max. power | 3.0 | 3.5 | 5.5",
+        "| Rated Voltage(V) | 230 | 230 | 230",
+        "| Tank Capacity(L) | 15 | 15 | 15",
+        "| Dimension(mm) | 607*475*495 | 607*475*495 | 705*540*570",
+        "| N.W/G.W(KG) | 48/51 | 48/51 | 84/87",
+        "| Loading QTY (20GP/40HQ) | 180/470 | 180/470 | 136/272"
+      ]
+    },
+    {
+      "n": 145,
+      "title": "China Best Portable Diesel Generator Manufacturers Suppliers Factory - Good Price",
+      "header": [
+        "| Model | CM8000C-DE | CM10000C-DE | CM8000C"
+      ],
+      "rows": [
+        "| Voltage(V) | 230/400 | 230/400 | 230",
+        "| Rated Power(kw) | 5 | 6.5 | 5",
+        "| Maximum Power(kw) | 5.5 | 7 | 5.5",
+        "| Engine | CP188FE | CP192FE | CP188F",
+        "| Displacement(CC) | 456 | 499 | 456",
+        "| Comprehensive Operation Time(h) | 12 | 11 | 12",
+        "| N.W/G.W(KG) | 113/120 | 125/128 | 115/118"
+      ]
+    },
+    {
+      "n": 147,
+      "title": "China Best Gasoline Generator for House Manufacturers Suppliers Factory - Good Price",
+      "header": [],
+      "rows": [
+        "| Model | CM3500(E) | CM4500(E) | CM8000(E)",
+        "| Engine | CP170F | CP170FB | CP188F",
+        "| Engine power | 7.0HP | 7.0HP | 13.0HP",
+        "| Displacement | 208cc | 208cc | 389cc",
+        "| Rated power(kw) | 2.8 | 3.3 | 5.0",
+        "| Max. power | 3.0 | 3.5 | 5.5",
+        "| Rated Voltage(V) | 230 | 230 | 230",
+        "| Tank Capacity(L) | 15 | 15 | 15",
+        "| Dimension(mm) | 607*475*495 | 607*475*495 | 705*540*570",
+        "| N.W/G.W(KG) | 48/51 | 48/51 | 84/87",
+        "| Loading QTY (20GP/40HQ) | 180/470 | 180/470 | 136/272"
       ]
     }
   ]
