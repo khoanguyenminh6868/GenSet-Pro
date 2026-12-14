@@ -142,6 +142,16 @@
     if (!rows) throw { message: "Không có bản chuẩn ở server thử." };
     return clone(rows);
   };
+  // NCC hãng của từng doc động cơ (api/specstd.js ?part=engine&makers=1): lấy `makers` của dòng trong patch.specstd[part] (như
+  // API: chỉ dòng có makers). patch.specstdMakersFail = lỗi HTTP (patch.specstdFailStatus). Mọi lần gọi vào gb.specstdMakers.
+  window.genbidSpecStdMakers = async (part) => {
+    (gb.specstdMakers ||= []).push(part);
+    if (patch.specstdHang) return hung(`specstd makers ${part}`);
+    if (patch.specstdMakersFail) { const status = patch.specstdFailStatus || 500; throw { message: `specstd makers ${part}: HTTP ${status}`, status }; }
+    const rows = patch.specstd?.[part];
+    if (!rows) throw { message: "Không có bản chuẩn ở server thử." };
+    return rows.filter((r) => r && Array.isArray(r.makers) && r.makers.length).map((r) => ({ id: r.id, key: r.key, makers: clone(r.makers), makerKeys: clone(r.makerKeys || []) }));
+  };
   // Một model tổ máy (tab Tổ máy, api/specstd.js ?part=genset&sid=&key=): patch.specstdGenset = { "<NCC>": { "<khoá>": { model, fields } } }
   // (không có NCC / model → null như API); "fail" = lỗi HTTP (patch.specstdFailStatus, mặc định 500); patch.specstdGensetHang = treo.
   // Không đặt: như API lỗi. Mọi lần gọi vào gb.specstdGenset.
