@@ -122,6 +122,12 @@ NAMING["kente-power"] = (file) => ({ group: file, variant: "", byText: true, fit
 // teksan's rental sheets are pages ".../pdf/7077/TJ30-RPE/400/" (no file name; the set is a path segment): the set is the one the
 // sheet prints (teksanTJ), and a link naming another set is not its sheet.
 NAMING["teksan"] = (file) => ({ group: file, variant: "", byText: true, fits: () => file === "" });
+// lees-power (ldycdn CDN): "LSC100S3-6-aidnkBpoKqqRliSnqqonrljk.pdf" — the name before "-aid…" is the set the sheet prints
+// ("LSC100S3-6" is not "LSC100S3"); other names must start with the set.
+NAMING["lees-power"] = (file) => ({ group: file, variant: "", byText: true, fits: (g) => {
+  const m = file.match(/^(.+?)-aid[A-Za-z]+\.pdf$/);
+  return m ? m[1].toUpperCase() === String(g).toUpperCase() : compact(file).startsWith(compact(g));
+} });
 NAMING["uleengen"] = (file) => ({ group: file, variant: "", byText: true, fits: () => /^\d+(\.\d+)?(KVA|KW)-[A-Za-z]+-diesel-generator-(specification|silent|standby)\.pdf$/i.test(file) });
 // powerzoo (PDF đợt 1b tiếp): "B100P5+(4M10G110+5)-aidljBpiKirloSRklrkrioikn.pdf", "C40P5-4BT3.9-G1-aidpo….pdf",
 // "YC150P5（YC6B205L-D20）50Hz-aidll….pdf": the name begins with the set the sheet prints (byFile), and the engine the name

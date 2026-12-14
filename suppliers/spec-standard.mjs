@@ -341,7 +341,7 @@ class Bag {
       e.geo.set(src.supplierId, g);
     }
     const pos = src ? stable([src.supplierId, src.n, src.table, src.row]) : "";
-    if (src && (!e.first || pos < e.first.pos)) e.first = { pos, raw: r.raw ?? null, src, rawJoined: !!r.rawJoined, joinedLines: r.joinedLines ?? null };
+    if (src && (!e.first || pos < e.first.pos)) e.first = { pos, raw: r.raw ?? null, src, rawJoined: !!r.rawJoined, joinedLines: r.joinedLines ?? null, fixed: r.fixed ?? null };
     if (!src && !e.first) e.first = { pos: "", raw: r.raw ?? null, src: null };
     if (src?.supplierId) e.suppliers.add(src.supplierId);
     if (src?.supplierId && !(this.excl && this.excl(src.supplierId, src.n))) e.mk.add(src.supplierId);
@@ -361,6 +361,8 @@ class Bag {
         // `raw` is the cut cell; `joinedLines` the text joined from the next source lines (CUT_JOIN_LINES, K1).
         if (e.first?.joinedLines) o.joinedLines = e.first.joinedLines;
         if (e.first?.src) o.src = e.first.src;
+        // cong-suat-ghi-sai: công suất tổ máy đã sửa / bỏ trống ô theo ngoại lệ `fixpower` (`raw` là ô nguồn của số cũ).
+        if (e.first?.fixed) o.fixed = e.first.fixed;
         o.suppliers = e.suppliers.size;
         if (this.withIds && e.suppliers.size) o.ids = [...e.suppliers].sort(cmp);
         // K2 (luật hình học 24/11/2026, geoKeep): `geoBad` = NCC mà MỌI dòng góp số này tự mâu thuẫn; `geoOk` = NCC có dòng tự
@@ -1000,8 +1002,13 @@ export function standardOf(suppliers, opts = {}) {
     const { bag } = sets.get(k);
     addSpecs(bag, "genset", u, rowsOf(u), audit, { key: k });
     for (const [rating, p] of Object.entries(u.power || {})) {
-      const raw = cellWith(u.line, p.kVA) ?? cellWith(u.line, p.kW);
-      bag.add("power", { value: { rating, kva: p.kVA ?? null, kw: p.kW ?? null, hz: u.freq ?? null }, unit: null, cond: null, missing: u.freq == null ? ["hz"] : [], raw }, srcOf(u));
+      // cong-suat-ghi-sai (Khoa 14/12/2026): mức có ô sửa theo `fixpower` mang `fixed` (ô, số nguồn, số sửa, ai duyệt); `raw` là ô
+      // nguồn của số cũ, không phải số đã sửa.
+      const fx = (u.powerFixed || []).filter((f) => f.level === rating);
+      const old = (unit) => fx.find((f) => f.unit === unit)?.from ?? p[unit];
+      const raw = cellWith(u.line, old("kVA")) ?? cellWith(u.line, old("kW"));
+      const fixed = fx.length ? { cells: fx.map((f) => ({ unit: f.unit, from: f.from, to: f.to })), khoa: fx[0].khoa } : null;
+      bag.add("power", { value: { rating, kva: p.kVA ?? null, kw: p.kW ?? null, hz: u.freq ?? null }, unit: null, cond: null, missing: u.freq == null ? ["hz"] : [], raw, ...(fixed ? { fixed } : {}) }, srcOf(u));
     }
     if (u.freq != null) bag.add("frequency", { value: u.freq, unit: "Hz", cond: null, missing: [], raw: null }, srcOf(u));
     if (u.fuel) bag.add("fuel", { value: u.fuel, unit: null, cond: null, missing: [], raw: null }, srcOf(u));
