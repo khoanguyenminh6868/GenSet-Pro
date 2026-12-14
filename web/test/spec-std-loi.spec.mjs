@@ -14,14 +14,17 @@ const STD = { engine: [
 const ready = (page) => expect(page.locator("#catBody [data-catitem]").first()).toBeVisible({ timeout: 60000 });
 const cell = (page, key) => page.locator(`#catBody tr[data-catitem="${key}"] td[data-l="Thông số"]`);
 const calls = (page) => page.evaluate(() => window.__gb.specstd || []);
-// Số lượt tải nhóm của phần động cơ: 5 nhóm cũ + 7 trường Khoa duyệt 12/12/2026 (them-truong-chuan, FIG_GROUPS của web/spec-std.js).
-const N_ENG = 12;
+// Số lượt tải nhóm của phần động cơ: 5 nhóm cũ + 7 trường Khoa duyệt 12/12/2026 (them-truong-chuan, FIG_GROUPS của web/spec-std.js)
+// + lượt `power_hp` của nhóm công suất (`more`, dong-co-chuan-hoa-43).
+const N_ENG = 13;
 const OLD_NOTE = "màn hiện số từ bảng của nhà cung cấp";
 const LOAD_NOTE = "Không tải được bản chuẩn từ máy chủ";
 const STAMP_NOTE = "Không đọc được dấu phiên bản của bản chuẩn";
 
 // Đường cũ nguyên vẹn: số xi lanh nguyên văn, không số gộp "4 / 6", không bố trí, không nhãn bản chuẩn ở danh sách lẫn chi tiết.
-async function oldPath(page, { note, noNote } = {}) {
+// `fold`: bản chuẩn dùng được mà động cơ không có số nào của hãng (man-dong-co-chinh-hang): mục Thông số động cơ là một câu + một
+// khối gập "Số liệu từ Nhà Cung Cấp", mở khối rồi mới thấy dòng.
+async function oldPath(page, { note, noNote, fold } = {}) {
   await expect(cell(page, "4BT39G2")).toContainText("Số xi lanh: 4");
   await expect(cell(page, "4BT39G2")).not.toContainText("4 / 6");
   await expect(cell(page, "4BT39G2")).not.toContainText("Bố trí xi lanh");
@@ -31,6 +34,10 @@ async function oldPath(page, { note, noNote } = {}) {
   if (noNote) await expect(n).toHaveCount(0);
   else { await expect(n).toHaveCount(1); for (const t of [].concat(note)) await expect(n.first()).toContainText(t); }
   await page.locator('#catBody tr[data-catitem="4BT39G2"]').click(); // không treo: mở được chi tiết
+  if (fold) {
+    await expect(page.locator("#catBody .mkno").first()).toContainText("Không có thông tin chính thức từ hãng");
+    await page.locator("#catBody details.nccfold > summary").first().click();
+  } else await expect(page.locator("#catBody details.nccfold")).toHaveCount(0); // chưa biết NCC nào là hãng: hiện như trước
   await expect(page.locator("#catBody dt", { hasText: "Số xi lanh" })).toBeVisible();
   await expect(page.locator("#catBody dt", { hasText: "Số xi lanh" })).not.toContainText("bản chuẩn");
   await expect(page.locator("#catBody .chip", { hasText: "bản chuẩn" })).toHaveCount(0);
@@ -95,7 +102,7 @@ test.describe("bản chuẩn là mảng rỗng (dấu khớp)", () => {
     await open(page);
     await loaded(page); // đã tải xong cả ba nhóm + đọc lại dấu (không lỗi: lỗi thì có dòng lý do) rồi mới khẳng định
     expect((await calls(page)).length).toBe(N_ENG);
-    await oldPath(page, { noNote: true });
+    await oldPath(page, { noNote: true, fold: true });
   });
 });
 

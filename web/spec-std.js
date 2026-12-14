@@ -168,8 +168,9 @@
     disp: { part: "engine", fields: ["displacement"], has: "displacement", catKey: "disp", ids: true },
     speed: { part: "engine", fields: ["speed"], has: "speed", catKey: "speed", ids: true },
     // Công suất động cơ (man-thong-so-cong-suat, Khoa 01/12/2026): kWm + HP, mỗi số một giá trị kèm điều kiện (`powerOf`). `has`
-    // = power_kwm: model chỉ có power_hp (7 model) không được tải nên giữ đường cũ.
-    power: { part: "engine", fields: ["power_kwm", "power_hp"], has: "power_kwm", catKey: "engPower", ids: true },
+    // = power_kwm; `more` (dong-co-chuan-hoa-43, 14/12/2026): thêm MỘT lượt tải `power_hp` của doc có `power_hp` để model chỉ có HP
+    // (41 model) cũng ra bản chuẩn — trang gộp trường theo model nên doc có cả hai chỉ thêm phần `power_hp`.
+    power: { part: "engine", fields: ["power_kwm", "power_hp"], has: "power_kwm", more: [{ fields: ["power_hp"], has: "power_hp" }], catKey: "engPower", ids: true },
     // Định mức đầu phát theo điện áp (man-thong-so-dau-phat, Khoa duyệt 02/12/2026): nhóm ĐẦU TIÊN của phần đầu phát. `catKey` là khoá
     // ẢO (catalog.js không có khoá này): `vi` đặt tên, `add: true` = nhóm THÊM vào đầu danh sách, không thay nhóm cũ nào (số cũ của
     // đầu phát: hiệu suất, cách điện, IP… giữ nguyên, mất 0 theo cấu tạo). Không `ids`: mỗi dòng định mức là một giá trị riêng,
@@ -187,7 +188,9 @@
   const FIG_GROUPS = [["exhTemp", "engine", "exhaust_temp"], ["exhFlow", "engine", "exhaust_flow"], ["backPress", "engine", "exhaust_back_pressure"],
     ["intakeAir", "engine", "intake_air_flow"], ["coolAir", "engine", "cooling_air_flow"], ["starterKw", "engine", "starter_power"],
     ["chargeA", "engine", "charging_current"], ["vAdjust", "alternator", "voltage_adjust_range"]];
-  for (const [catKey, part, fid] of FIG_GROUPS) GROUPS[catKey] = { part, fields: [fid], has: fid, catKey, fig: fid };
+  // `ids` cho mọi nhóm động cơ (man-dong-co-chinh-hang, Khoa 14/12/2026): tách số của hãng khỏi số NCC cần id NCC từng mục.
+  for (const [catKey, part, fid] of FIG_GROUPS) GROUPS[catKey] = { part, fields: [fid], has: fid, catKey, fig: fid, ...(part === "engine" ? { ids: true } : {}) };
+  GROUPS.cyl.ids = true;
   const LAYOUT_VI = { inline: "thẳng hàng", V: "chữ V" };
   const hasOwn = (o, k) => typeof k === "string" && Object.prototype.hasOwnProperty.call(o, k);
   const isOne = (it) => it && it.origin === "one-source";
@@ -459,12 +462,37 @@
 
   // Tốc độ quay (rpm): số 300–6000 của bản chuẩn, mục thiếu đơn vị vẫn tính (trường này chỉ có đơn vị rpm). Ô ghi hai tốc độ /
   // khoảng ("3000,3600", "3000-3600" là chữ, không phải số) không hiện ở đây: model chỉ có chữ như vậy giữ đường cũ.
-  // Model có BẤT KỲ mục `speed` nào không phải số đơn (mảng / chuỗi: ô hai tốc độ "3000 3600", "1500/1800rpm") thì giữ đường cũ
-  // cho cả model (Khoa 01/12/2026: ô hai tốc độ giữ đường cũ); hiện riêng số đơn sẽ làm mất tốc độ thứ hai (soát #1304: 9 model).
-  const speedMixed = (fields) => Array.isArray(fields && fields.speed) && fields.speed.some((it) => it && typeof it.value !== "number" && it.value != null);
-  const speedOf = (fields) => (speedMixed(fields) ? null : numsOf(fields && fields.speed, (n) => n >= 300 && n <= 6000));
+  // Mục không phải số đơn (dong-co-chuan-hoa-43, Khoa 14/12/2026: "một ô không đọc được thì chỉ ô đó hiện nguyên văn, các số khác
+  // vẫn vào bản chuẩn"; thay luật 01/12/2026 "có một mục như vậy thì cả model giữ đường cũ"): ô hai tốc độ (mảng "3000 3600",
+  // "1500/1800rpm") là MỘT giá trị "1500 / 1800 rpm", ô khoảng (chuỗi "3000-3600") là "3000–3600 rpm", đúng các số nguồn ghi, không
+  // vào `top` (không phải một tốc độ). Mục khác không đọc được thì hiện chữ nguồn (`raw`) nguyên văn; không có `raw` thì null (model
+  // giữ đường cũ, như trước). Không mất số nào: mọi tốc độ nguồn ghi vẫn hiện (`nums` của giá trị nhiều số).
+  const okSpeed = (n) => typeof n === "number" && Number.isFinite(n) && n >= 300 && n <= 6000;
+  // Mục bản chuẩn không đọc được → giá trị hiện chữ nguồn nguyên văn; không có chữ nguồn → null.
+  const rawValue = (it) => (it && typeof it.raw === "string" && it.raw.trim()
+    ? { n: null, nums: [], raw: true, label: `${it.raw.trim()} (nguồn ghi như vậy, chưa đọc được số)`, oneSource: isOne(it), missing: Array.isArray(it.missing) ? it.missing.slice() : [], ...supOf(it) } : null);
+  const speedMulti = (it) => {
+    const v = it && it.value, m = typeof v === "string" && v.match(/^(\d+)-(\d+)$/);
+    const nums = Array.isArray(v) && v.length >= 2 && v.every(okSpeed) ? v.slice() : m && okSpeed(+m[1]) && okSpeed(+m[2]) && +m[1] < +m[2] ? [+m[1], +m[2]] : null;
+    return nums && { n: nums[0], nums, multi: true, label: m ? `${nums[0]}–${nums[1]} rpm` : `${nums.join(" / ")} rpm`, oneSource: isOne(it), missing: Array.isArray(it.missing) ? it.missing.slice() : [], ...supOf(it) };
+  };
+  function speedOf(fields) {
+    const list = Array.isArray(fields && fields.speed) ? fields.speed : [];
+    const odd = list.filter((it) => it && typeof it.value !== "number" && it.value != null), more = [];
+    for (const it of odd) { const x = speedMulti(it) || rawValue(it); if (!x) return null; more.push(x); }
+    const c = numsOf(list, okSpeed);
+    if (!more.length) return c;
+    const by = new Map();
+    for (const x of more) { const k = `${x.oneSource ? 1 : 0}|${x.label}`; by.set(k, [...(by.get(k) || []), x]); }
+    const extra = [...by.values()].map((xs) => ({ ...xs[0], ...joinSup(xs), unknown: xs.every((x) => x.unknown), missing: [...new Set(xs.flatMap((x) => x.missing))] }))
+      .sort((a, b) => a.oneSource - b.oneSource || !!a.raw - !!b.raw || b.suppliers - a.suppliers || (a.n ?? 0) - (b.n ?? 0) || a.label.localeCompare(b.label));
+    const base = c || { values: [], top: [], oneOnly: false };
+    const values = [...base.values.filter((v) => !v.oneSource), ...extra.filter((v) => !v.oneSource), ...base.values.filter((v) => v.oneSource), ...extra.filter((v) => v.oneSource)];
+    return { ...base, values, oneOnly: values.every((v) => v.oneSource) };
+  }
   const speedLabel = (n) => `${n} rpm`;
-  const speedText = (c) => (c ? c.top.map(speedLabel).join(" / ") : "");
+  // Chữ tóm tắt: các số `top`; model chỉ có giá trị nhiều số / nguyên văn (top rỗng) thì mọi giá trị.
+  const speedText = (c) => (c ? (c.top.length ? c.top.map(speedLabel) : c.values.map((v) => v.label || speedLabel(v.n))).join(" / ") : "");
 
   // Nhóm của FIG_GROUPS: mỗi mục bản chuẩn MỘT dòng (bản chuẩn đã gộp mục cùng số + đơn vị + điều kiện): "≤ 680 °C (dự phòng)",
   // "95–105 %", "6,8 kPa". Số là số nguồn ghi (`value` số, chuỗi khoảng "a-b", hoặc mảng hai số nguồn ghi chung một ô); dấu ≤ / ≥ / ±
@@ -508,7 +536,7 @@
       const col = POWER_COLS.find((c) => hasOwn(v, c));
       if (!col) continue;
       const x = v[col], rpm = typeof v.rpm === "number" && Number.isFinite(v.rpm) && v.rpm > 0 ? v.rpm : null, rating = (r) => (typeof r === "string" && hasOwn(RATING_VI, r) ? r : null);
-      const base = { col, rpm, oneSource: isOne(it), ...supOf(it) };
+      const base = { col, rpm, unit: typeof it.unit === "string" ? it.unit : null, oneSource: isOne(it), ...supOf(it) };
       if (powerOk(x)) out.push({ ...base, nums: [x], rating: rating(v.rating) });
       // Ô khoảng ("618-680"): hai đầu { min, max } (ban-chuan-khoang), hiện đúng như nguồn; chuỗi cũ "618-680" không đọc ở đây (skipped).
       else if (x && typeof x === "object" && !Array.isArray(x) && powerOk(x.min) && powerOk(x.max) && x.min < x.max) out.push({ ...base, nums: [x.min, x.max], range: true, rating: rating(v.rating) });
@@ -538,21 +566,28 @@
   const powerCond = (e) => [e.rating ? RATING_VI[e.rating] : "", e.rpm ? `${e.rpm} rpm` : ""].filter(Boolean).join(", ");
   const powerLabel = (e) => {
     const n = e.range ? e.nums.map(vnum).join("-") : e.nums.map(vnum).join(" / ");
-    return e.col === "hp" ? `${n} HP` : e.col === "kwm" ? `${n} kWm${e.nums.length > 1 && !e.range ? " (nguồn ghi hai số, chưa rõ loại)" : ""}` : `${n} (nguồn không ghi đơn vị)`;
+    // Đơn vị như nguồn ghi (man-dong-co-2 C1, Khoa 14/12/2026): mục bản chuẩn unit "kWm" (nguồn ghi chữ kWm) → "kWm", "kW" → "kW";
+    // HP / PS như nguồn. Không quy đổi.
+    return e.col === "hp" ? `${n} ${e.unit === "PS" ? "PS" : "HP"}` : e.col === "kwm" ? `${n} ${e.unit === "kWm" ? "kWm" : "kW"}${e.nums.length > 1 && !e.range ? " (nguồn ghi hai số, chưa rõ loại)" : ""}` : `${n} (nguồn không ghi đơn vị)`;
   };
   // → null | { values: [{ n, nums, col, label, suppliers, ids, oneSource, conds: [{ label, suppliers }] }], top: [], oneOnly: false, text }.
-  // Model có BẤT KỲ mục không hiện được (`powerSkipped`) thì giữ đường cũ cho CẢ model (Khoa 01/12/2026, như tốc độ): hiện riêng
-  // các số còn lại sẽ làm mất số của ô khoảng / ô quá hai số. Không có `power_kwm` thì null (đúng `has` của GROUPS.power).
-  function powerOf(fields) {
-    if (!(Array.isArray(fields && fields.power_kwm) && fields.power_kwm.length)) return null;
-    const entries = powerEntries(fields);
-    if (powerSkipped(fields, entries).length) return null;
+  // Mục không hiện được (`powerSkipped`; dong-co-chuan-hoa-43, Khoa 14/12/2026, thay luật 01/12/2026 "cả model giữ đường cũ"): CHỈ
+  // mục đó hiện chữ nguồn nguyên văn (`rawValue`), các số khác vẫn hiện; mục không có chữ nguồn thì null (cả model giữ đường cũ, như
+  // trước). Model chỉ có HP (`power_hp`, không `power_kwm`: winco "Horsepower", tờ ghi HP) cũng hiện, đúng HP nguồn ghi; nhóm tải cả
+  // doc có `power_hp` (`more` của GROUPS.power).
+  // `part` (một PHẦN đã tách bằng makerSplit, man-dong-co-chinh-hang): giữ chữ ký; luật trên đã nhận phần chỉ có HP nên không cần nữa.
+  function powerOf(fields, opts = {}) {
+    const has = (k) => Array.isArray(fields && fields[k]) && fields[k].length;
+    if (!has("power_kwm") && !has("power_hp")) return null;
+    const entries = powerEntries(fields), raws = [];
+    for (const { it } of powerSkipped(fields, entries)) { const x = rawValue(it); if (!x) return null; raws.push(x); }
     const by = new Map();
     for (const e of entries) {
-      const k = `${e.col}|${e.oneSource ? 1 : 0}|${e.range ? "khoang|" : ""}${e.nums.join(",")}`;
+      // Đơn vị trong khoá: cùng số mà một nguồn ghi kW, nguồn khác ghi kWm là HAI giá trị, mỗi giá trị đúng số NCC của nó.
+      const k = `${e.col}|${e.col === "kwm" ? (e.unit === "kWm" ? "kWm" : "kW") : e.col === "hp" ? (e.unit === "PS" ? "PS" : "HP") : ""}|${e.oneSource ? 1 : 0}|${e.range ? "khoang|" : ""}${e.nums.join(",")}`;
       by.set(k, [...(by.get(k) || []), e]);
     }
-    if (!by.size) return null;
+    if (!by.size && !raws.length) return null;
     const order = (a, b) => a.oneSource - b.oneSource || POWER_COLS.indexOf(a.col) - POWER_COLS.indexOf(b.col) || a.n - b.n || a.nums.length - b.nums.length;
     const values = [...by.values()].map((list) => {
       const conds = new Map();
@@ -560,7 +595,12 @@
       return { n: list[0].nums[0], nums: list[0].nums, range: !!list[0].range, col: list[0].col, oneSource: list[0].oneSource, unknown: list.every((e) => e.unknown), label: powerLabel(list[0]), ...joinSup(list),
         conds: [...conds].map(([label, es]) => ({ label, ...joinSup(es) })).sort((a, b) => a.label.localeCompare(b.label)) };
     }).sort(order);
-    return { values, top: [], oneOnly: false, text: values.map((v) => v.label).join(" / ") };
+    // Mục nguyên văn: cùng chữ thì gộp (hợp NCC), đứng sau các số đọc được (giá trị một nguồn vẫn đứng cuối).
+    const rawBy = new Map();
+    for (const x of raws) { const k = `${x.oneSource ? 1 : 0}|${x.label}`; rawBy.set(k, [...(rawBy.get(k) || []), x]); }
+    const rawVals = [...rawBy.values()].map((xs) => ({ ...xs[0], col: "raw", conds: [], ...joinSup(xs), unknown: xs.every((x) => x.unknown) })).sort((a, b) => a.oneSource - b.oneSource || a.label.localeCompare(b.label));
+    const all = [...values.filter((v) => !v.oneSource), ...rawVals.filter((v) => !v.oneSource), ...values.filter((v) => v.oneSource), ...rawVals.filter((v) => v.oneSource)];
+    return { values: all, top: [], oneOnly: false, text: all.map((v) => v.label).join(" / ") };
   }
   const powerText = (c) => (c ? c.text : "");
 
@@ -825,13 +865,47 @@
   // Nhóm gộp làm tròn: nhãn của mỗi giá trị và của các cách nguồn ghi.
   const labelled = (c, label, text, num) => c && { ...c, values: c.values.map((v) => ({ ...v, label: label(v.n, num), ...(v.members ? { written: v.members.map((m) => ({ label: label(m.n, num), suppliers: m.suppliers })) } : {}) })), text: text(c, num) };
 
+  // ---------- Số của hãng ↔ số nhà cung cấp (man-dong-co-chinh-hang, Khoa 14/12/2026) ----------
+  // "Chính hãng" = định nghĩa SẴN CÓ của bản chuẩn: cờ `maker` của mục (spec-standard.mjs isPartMaker: NCC vai engine_maker, model
+  // chưa rõ hãng hoặc hãng của model là hãng của NCC; tờ "Datasheet:" NCC tổ máy lưu lại không tính; nguồn MAKER_EXCLUDE không
+  // tính) và `makers` của doc (id các NCC hãng đó). Trang không tự suy NCC nào là hãng.
+  // makerSplit: các trường `names` của một dòng bản chuẩn → { mk, ncc } (cùng dạng `fields`, đưa thẳng vào groupOf). Mục có cờ:
+  // phần hãng = `ids` ∩ makers, phần NCC = `ids` còn lại (cùng số ghi bởi cả hãng lẫn NCC thì có ở CẢ hai bên); mục không cờ (kể
+  // cả giá trị một nguồn internet) chỉ ở phần NCC. Mục có cờ mà thiếu `ids` → null (không tách được, trang giữ cách hiện cũ).
+  function makerSplit(fields, names, makers) {
+    const mk = {}, ncc = {}, put = (o, f, it) => (o[f] ||= []).push(it);
+    for (const f of names) for (const it of Array.isArray(fields && fields[f]) ? fields[f] : []) {
+      if (!it || typeof it !== "object" || !it.maker) { put(ncc, f, it); continue; }
+      if (!Array.isArray(it.ids)) return null;
+      const own = it.ids.filter((id) => makers.has(id)), rest = it.ids.filter((id) => !makers.has(id));
+      if (!own.length) { put(ncc, f, it); continue; }
+      const { maker, ...plain } = it;
+      put(mk, f, { ...plain, ids: own, suppliers: own.length });
+      if (rest.length) put(ncc, f, { ...plain, ids: rest, suppliers: rest.length });
+    }
+    return { mk, ncc };
+  }
+  // Đường cũ (giá trị catalog `{ value, label, rows, suppliers: [id] }`, không có cờ): giá trị có NCC hãng → phần hãng (chỉ các id
+  // hãng), phần NCC = các id còn lại. Nguồn MAKER_EXCLUDE không tách được ở đây (giá trị catalog không mang số nguồn): NCC hãng có
+  // nguồn khác của model được tính là hãng ở mọi giá trị nó ghi.
+  function makerSplitOld(values, makers) {
+    const mk = [], ncc = [];
+    for (const v of Array.isArray(values) ? values : []) {
+      const ids = Array.isArray(v && v.suppliers) ? v.suppliers : [], own = ids.filter((id) => makers.has(id)), rest = ids.filter((id) => !makers.has(id));
+      if (own.length) mk.push({ ...v, suppliers: own });
+      if (rest.length || !own.length) ncc.push({ ...v, suppliers: rest });
+    }
+    return { mk, ncc };
+  }
+
   // Một nhóm của một doc → null | { values (mỗi giá trị kèm `label` để hiện, `written` = các cách nguồn ghi khi gộp), top,
   // text, layouts?, note? }. `unread` = khoá `unread` của dòng bản chuẩn (chỉ nhóm dung tích dùng).
-  function groupOf(name, fields, num = String, unread = null) {
+  // `opts.part`: `fields` là một phần đã tách (makerSplit), xem powerOf.
+  function groupOf(name, fields, num = String, unread = null, opts = {}) {
     if (name === "cyl") { const c = cylOf(fields); return c && { ...c, values: c.values.map((v) => ({ ...v, label: String(v.n) })), text: cylText(c) }; }
     if (name === "compr") return labelled(comprOf(fields), comprLabel, comprText, num);
-    if (name === "speed") { const c = speedOf(fields); return c && { ...c, values: c.values.map((v) => ({ ...v, label: speedLabel(v.n) })), text: speedText(c) }; }
-    if (name === "power") return powerOf(fields);
+    if (name === "speed") { const c = speedOf(fields); return c && { ...c, values: c.values.map((v) => ({ ...v, label: v.label || speedLabel(v.n) })), text: speedText(c) }; }
+    if (name === "power") return powerOf(fields, { part: !!opts.part });
     if (name === "ratings") return ratingsOf(fields);
     if (name === "ctl") return ctlOf(fields);
     if (GROUPS[name] && GROUPS[name].fig) return figOf(fields && fields[GROUPS[name].fig], num);
@@ -879,7 +953,7 @@
     return out;
   }
 
-  const api = { GROUPS, FIG_GROUPS, figOf, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, windingMeets, CTL_SECTIONS, CTL_FIELDS, PROT_CANON, PROT_SIDE, PROT_SUBS, IO_KINDS, protCanonOf, protCanonAll, ctlOf, groupOf,
+  const api = { GROUPS, FIG_GROUPS, figOf, makerSplit, makerSplitOld, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, windingMeets, CTL_SECTIONS, CTL_FIELDS, PROT_CANON, PROT_SIDE, PROT_SUBS, IO_KINDS, protCanonOf, protCanonAll, ctlOf, groupOf,
     READERS, WEB_READERS, STAMP_ID, stampCheck,
     BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, comprFit, comprVerdictOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
   // to-may-bdk: dòng riêng (không sửa dòng `api`, nhánh khác cũng sửa dòng đó).

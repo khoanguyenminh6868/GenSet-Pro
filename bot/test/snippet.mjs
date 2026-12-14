@@ -25,7 +25,7 @@ export async function runSnippet(file, page = {}, repl = {}) {
   const document = {
     // files-extract.js: the page's text, its tabs and the download buttons (id "<fileId>,<name>").
     body: { innerText: "" },
-    querySelector: () => ({ click() {} }),
+    querySelector: () => ({ click() { page.onClick?.(); } }),
     getElementsByClassName: () => page.downloads || [],
     querySelectorAll(sel) {
       if (sel === "[id]") return ids;
