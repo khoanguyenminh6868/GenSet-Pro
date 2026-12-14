@@ -36,6 +36,7 @@ export default function App() {
   const web = useRef(null), nextId = useRef(0), warned = useRef(false), wait = useRef(null);
   const [start, setStart] = useState(HOME);
   const [canBack, setCanBack] = useState(false);
+  const [progress, setProgress] = useState(0);
   const [sheet, setSheet] = useState(null); // "tender" | "saved"
   const [tender, setTender] = useState(null); // { loading } | { notifyNo, files, error }
   const [jobs, setJobs] = useState([]); // { id, name, done, total, error }
@@ -107,11 +108,13 @@ export default function App() {
           injectedJavaScriptBeforeContentLoaded={BRIDGE} onMessage={onMessage}
           onShouldStartLoadWithRequest={onNav} onNavigationStateChange={(n) => setCanBack(n.canGoBack)}
           setSupportMultipleWindows={false} allowsBackForwardNavigationGestures pullToRefreshEnabled
-          domStorageEnabled sharedCookiesEnabled thirdPartyCookiesEnabled startInLoadingState
+          domStorageEnabled sharedCookiesEnabled thirdPartyCookiesEnabled
+          onLoadStart={() => setProgress(0.05)} onLoadProgress={(e) => setProgress(e.nativeEvent.progress)} onLoadEnd={() => setProgress(1)}
           onContentProcessDidTerminate={() => web.current?.reload()} onRenderProcessGone={() => web.current?.reload()}
-          renderLoading={() => <View style={s.cover}><ActivityIndicator size="large" /></View>}
           renderError={() => <View style={s.cover}><Text style={s.note}>Không mở được muasamcong. Kiểm tra kết nối mạng.</Text><Btn main label="Thử lại" onPress={() => web.current?.reload()} /></View>}
         />
+        {/* muasamcong tải rất lâu: thanh mảnh, không che trang đang hiện dần. */}
+        {progress < 1 ? <View style={s.track}><View style={[s.fillBar, { width: `${Math.round(progress * 100)}%` }]} /></View> : null}
         <View style={s.bar}>
           <Btn label="‹ Lùi" disabled={!canBack} onPress={() => web.current?.goBack()} />
           <Btn label="Tải lại" onPress={() => web.current?.reload()} />
@@ -163,6 +166,7 @@ const s = StyleSheet.create({
   fill: { flex: 1, backgroundColor: "#fff" },
   cover: { ...StyleSheet.absoluteFill, backgroundColor: "#fff", alignItems: "center", justifyContent: "center", gap: 12 },
   center: { flex: 1, alignItems: "center", justifyContent: "center" },
+  track: { height: 3, backgroundColor: "#eee" }, fillBar: { height: 3, backgroundColor: "#f9b31d" },
   bar: { flexDirection: "row", gap: 6, padding: 6, borderTopWidth: StyleSheet.hairlineWidth, borderColor: "#c9c9c2", justifyContent: "space-between" },
   btn: { minHeight: 44, paddingHorizontal: 11, borderRadius: 9, borderWidth: 1, borderColor: "#d5d5ce", alignItems: "center", justifyContent: "center", backgroundColor: "#fff" },
   btnText: { fontSize: 14, fontWeight: "600", color: "#1b1b19" },

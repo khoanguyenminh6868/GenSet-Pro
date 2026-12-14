@@ -94,7 +94,7 @@ jobs:
           xcrun simctl boot "$ID"; xcrun simctl bootstatus "$ID"
           xcrun simctl install "$ID" dd/Build/Products/Release-iphonesimulator/*.app
           xcrun simctl launch "$ID" store.power247.vnegp
-          sleep 60; mkdir -p shots; xcrun simctl io "$ID" screenshot shots/ios.png
+          mkdir -p shots; for t in 1 2 3; do sleep 45; xcrun simctl io "$ID" screenshot shots/ios-$t.png; done
           xcrun simctl spawn "$ID" launchctl list | grep store.power247.vnegp
       - uses: actions/upload-artifact@v4
         if: always()

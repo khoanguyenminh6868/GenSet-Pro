@@ -173,19 +173,7 @@
 
   window.__vnegp = { get };
 })();
-window.__vnegpList = () => (async (read, wait = (ms) => new Promise((r) => setTimeout(r, ms))) => {
-  // Trang nạp tệp nhiều đợt: đọc ngay khi khung vừa hiện thì thiếu (IB2600617747, 15/12/2026: 3 tệp, 1,5 giây sau mới đủ 4, sót bản vẽ).
-  // Đọc tới khi ba lần liền cùng số tệp (cách nhau 1,5 giây), tối đa 10 lần. Không có tệp / lỗi: files-extract.js đã tự chờ 20 giây.
-  let r = await read(), same = 1;
-  for (let i = 1; i < 10 && same < 3 && r.files && r.files.length; i++) {
-    await wait(1500);
-    const n = await read(), count = (n.files || []).length;
-    if (count < r.files.length) continue; // đọc hụt: giữ bản đủ hơn
-    same = count === r.files.length ? same + 1 : 1;
-    r = n;
-  }
-  return r;
-})(async () => await (async () => {
+window.__vnegpList = () => (async () => await (async () => {
   const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const notifyNo = new URLSearchParams(location.search).get("notifyNo") || "";
@@ -200,45 +188,58 @@ window.__vnegpList = () => (async (read, wait = (ms) => new Promise((r) => setTi
       for (let i = 0; i < 20 && !document.getElementsByClassName("file-download-all").length; i++) await sleep(300);
     }
   }
-  const files = new Map();
-  for (const el of document.getElementsByClassName("file-download-all")) {
-    const i = el.id.indexOf(",");
-    const id = el.id.slice(0, i), name = el.id.slice(i + 1);
-    if (UUID.test(id)) files.set(id, name);
-  }
-  // Các file khác trang đã tải về (vd. quyết định phê duyệt HSMT): cặp xxxFileId / xxxFileName.
-  const seen = new WeakSet();
-  const walk = (o, depth) => {
-    if (!o || typeof o !== "object" || depth > 12 || seen.has(o)) return;
-    seen.add(o);
-    if (o._isVue) { walk(o.$data, depth + 1); (o.$children || []).forEach((c) => walk(c, depth + 1)); return; }
-    for (const k of Object.keys(o)) {
-      const v = o[k];
-      if (typeof v === "string") {
-        if (/fileid$/i.test(k) && UUID.test(v) && !files.has(v)) {
-          const nameKey = k.replace(/Id$/, "Name").replace(/ID$/, "Name");
-          if (typeof o[nameKey] === "string" && o[nameKey]) files.set(v, o[nameKey]);
-        } else if (/^\s*\{/.test(v) && /"fileId"/.test(v)) {
-          // A webform chapter keeps its attachments in formValue, a JSON string (Chương V: fileTech, filePaint,
-          // fileDesign, fileDesign1…; only some get a download button on the page).
-          try { forms.push(JSON.parse(v)); } catch {}
-        }
-      } else walk(v, depth + 1);
+  const read = () => {
+    const files = new Map();
+    for (const el of document.getElementsByClassName("file-download-all")) {
+      const i = el.id.indexOf(",");
+      const id = el.id.slice(0, i), name = el.id.slice(i + 1);
+      if (UUID.test(id)) files.set(id, name);
     }
+    // Các file khác trang đã tải về (vd. quyết định phê duyệt HSMT): cặp xxxFileId / xxxFileName.
+    const seen = new WeakSet();
+    const walk = (o, depth) => {
+      if (!o || typeof o !== "object" || depth > 12 || seen.has(o)) return;
+      seen.add(o);
+      if (o._isVue) { walk(o.$data, depth + 1); (o.$children || []).forEach((c) => walk(c, depth + 1)); return; }
+      for (const k of Object.keys(o)) {
+        const v = o[k];
+        if (typeof v === "string") {
+          if (/fileid$/i.test(k) && UUID.test(v) && !files.has(v)) {
+            const nameKey = k.replace(/Id$/, "Name").replace(/ID$/, "Name");
+            if (typeof o[nameKey] === "string" && o[nameKey]) files.set(v, o[nameKey]);
+          } else if (/^\s*\{/.test(v) && /"fileId"/.test(v)) {
+            // A webform chapter keeps its attachments in formValue, a JSON string (Chương V: fileTech, filePaint,
+            // fileDesign, fileDesign1…; only some get a download button on the page).
+            try { forms.push(JSON.parse(v)); } catch {}
+          }
+        } else walk(v, depth + 1);
+      }
+    };
+    const forms = [];
+    document.querySelectorAll("[id]").forEach((el) => { if (el.__vue__ && el.__vue__ === el.__vue__.$root) walk(el.__vue__, 0); });
+    // muasamcong sometimes stores fileId "id" instead of the file's id (IB2600617248, 24/11/2026: "Ban ve Khoa Lao (1).pdf",
+    // "Ban ve ha tang, CDKT, bao tri.rar"), the real ids staying in the form's sharedFiles. Those left over are given to the
+    // names without an id, in order (checked: the .rar one downloads as a RAR archive).
+    for (const f of forms) {
+      const named = Object.values(f).filter((x) => x && typeof x === "object" && typeof x.fileName === "string" && x.fileName && "fileId" in x);
+      for (const x of named) if (UUID.test(x.fileId) && !files.has(x.fileId)) files.set(x.fileId, x.fileName);
+      const shared = (Array.isArray(f.sharedFiles) ? f.sharedFiles : []).filter((id) => typeof id === "string" && UUID.test(id));
+      const known = new Set(named.filter((x) => UUID.test(x.fileId)).map((x) => x.fileId.toLowerCase()));
+      const spare = shared.filter((id) => !known.has(id.toLowerCase()) && !files.has(id));
+      const noId = named.filter((x) => !UUID.test(x.fileId));
+      noId.forEach((x, i) => { if (spare[i]) files.set(spare[i], x.fileName); });
+    }
+    return files;
   };
-  const forms = [];
-  document.querySelectorAll("[id]").forEach((el) => { if (el.__vue__ && el.__vue__ === el.__vue__.$root) walk(el.__vue__, 0); });
-  // muasamcong sometimes stores fileId "id" instead of the file's id (IB2600617248, 24/11/2026: "Ban ve Khoa Lao (1).pdf",
-  // "Ban ve ha tang, CDKT, bao tri.rar"), the real ids staying in the form's sharedFiles. Those left over are given to the
-  // names without an id, in order (checked: the .rar one downloads as a RAR archive).
-  for (const f of forms) {
-    const named = Object.values(f).filter((x) => x && typeof x === "object" && typeof x.fileName === "string" && x.fileName && "fileId" in x);
-    for (const x of named) if (UUID.test(x.fileId) && !files.has(x.fileId)) files.set(x.fileId, x.fileName);
-    const shared = (Array.isArray(f.sharedFiles) ? f.sharedFiles : []).filter((id) => typeof id === "string" && UUID.test(id));
-    const known = new Set(named.filter((x) => UUID.test(x.fileId)).map((x) => x.fileId.toLowerCase()));
-    const spare = shared.filter((id) => !known.has(id.toLowerCase()) && !files.has(id));
-    const noId = named.filter((x) => !UUID.test(x.fileId));
-    noId.forEach((x, i) => { if (spare[i]) files.set(spare[i], x.fileName); });
+  // Trang nạp tệp nhiều đợt: đọc ngay khi nút tải đầu tiên vừa hiện thì thiếu mà không báo (IB2600617747, 15/12/2026: 1/3 lần đọc ra
+  // 3 tệp, 1,5 giây sau mới đủ 4, sót bản vẽ máy phát). Đọc lại mỗi 1,5 giây tới khi ba lần liền cùng số tệp, tối đa 10 lần.
+  let files = read();
+  for (let i = 1, same = 1; i < 10 && same < 3; i++) {
+    await sleep(1500);
+    const again = read();
+    if (again.size < files.size) continue; // đọc hụt (trang đang vẽ lại): giữ bản đủ hơn
+    same = again.size === files.size ? same + 1 : 1;
+    files = again;
   }
   if (!files.size) return { notifyNo, files: [], error: "Không thấy tệp nào trên trang gói thầu." };
   // Tên trùng (thường gặp: "Chuong 5.pdf" ở hai chỗ) được đánh số để không ghi đè nhau.
@@ -252,4 +253,4 @@ window.__vnegpList = () => (async (read, wait = (ms) => new Promise((r) => setTi
     return { id, name: free };
   });
   return { notifyNo, files: out };
-})());
+})())();

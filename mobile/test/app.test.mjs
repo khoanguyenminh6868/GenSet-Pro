@@ -82,9 +82,3 @@ test("link mở app: chỉ nhận trang muasamcong", () => {
   for (const x of ["https://evil.com/", "https://muasamcong.mof.gov.vn.evil.com/", "javascript:alert(1)"]) assert.equal(tenderOfLink("genbidvnegp://goi?url=" + encodeURIComponent(x)), null);
   assert.equal(tenderOfLink(null), null);
 });
-test("danh sách tệp: đọc lại tới khi đủ, không lấy bản thiếu lúc trang đang nạp", async () => {
-  const stable = vm.runInThisContext("(" + fs.readFileSync(new URL("../page/stable.js", import.meta.url), "utf8") + ")");
-  const run = async (counts) => { let i = 0; const r = await stable(async () => ({ files: Array(counts[Math.min(i++, counts.length - 1)]).fill({}) }), async () => {}); return [r.files.length, i]; };
-  assert.deepEqual(await run([3, 4]), [4, 4]); assert.deepEqual(await run([4]), [4, 3]);
-  assert.deepEqual(await run([4, 2, 4]), [4, 4]); assert.deepEqual(await run([0]), [0, 1]);
-});

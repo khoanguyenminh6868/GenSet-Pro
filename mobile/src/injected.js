@@ -2,7 +2,7 @@ import { BRIDGE_SRC, LIST_SRC } from "./generated.js";
 
 export const BRIDGE = BRIDGE_SRC + ";true;";
 
-// Đọc danh sách tệp của gói đang mở: LIST_SRC = page/stable.js + bot/genbid-hsmt/files-extract.js (npm run gen).
+// Đọc danh sách tệp của gói đang mở: LIST_SRC = bot/genbid-hsmt/files-extract.js (npm run gen).
 export const LIST = `(async () => {
   const post = (m) => window.ReactNativeWebView.postMessage(JSON.stringify(m));
   try { const r = await ${LIST_SRC}; post({ type: "list", ...r }); }
