@@ -5,4 +5,4 @@
 - Số chính: 726 / 1.129 lượt đổi top 30, 5 dòng đầu không đổi; model TB 19,59 → 18,19, hãng 8,27 → 7,90, NCC 14,52 → 14,35.
 - Kiểm chuẩn: 603983 / 595853 / 609805 / 594596#1 không đổi; 594596#0 đổi 2 dòng, 574589 đổi 3 dòng; 604739 là gói bảo dưỡng.
 - Câu chờ Khoa: (1) merge dù đa dạng giảm (đề xuất: merge); (2) dòng cùng NCC + cùng model 464 → 914: PR riêng có đo (đề xuất).
-- Không bị chặn.
+- Bị chặn: send_message về phiên điều phối bị từ chối (elevated_session_untrusted_device: phiên cloud không được nhắn vào phiên trên máy Khoa). Không lách; điều phối đọc tệp này.
