@@ -5,7 +5,7 @@
 //   → tối đa 1000 dòng [{ id, key, hash, model, make, fields: { <trường>: [...] } }], thứ tự theo id.
 // Mỗi mục của trường chỉ giữ value / unit / cond / missing / suppliers / origin: `raw` (chữ nguồn) và `src` (vị trí dòng nguồn)
 // trang không dùng (SHOW_SRC = false), chỉ trả khi `full=1`. `ids` (id các NCC ghi giá trị, Q2 bước 5) chỉ trả khi `sup=1`
-// (nhóm gộp giá trị cần hợp NCC: tỉ số nén); `maker` (cờ tờ của hãng) trang chưa dùng: chỉ `full=1`. Bỏ ở đây chỉ bớt phần Vercel → trình duyệt; Supabase → Vercel
+// (nhóm gộp giá trị cần hợp NCC: tỉ số nén); `maker` (cờ tờ của hãng) trả cùng `sup=1` (màn Thông số động cơ, 14/12/2026). Bỏ ở đây chỉ bớt phần Vercel → trình duyệt; Supabase → Vercel
 // vẫn tải cả mục (PostgREST không cắt khoá con của phần tử mảng JSON), muốn bớt nữa phải có view riêng.
 // Không có lọc theo id: khoá model có "★", "/", "°", dấu phẩy (engine:1104A44TG1★, engine:19,000MAX) mà `in.(…)` của PostgREST
 // tách theo dấu phẩy; trang chưa cần đọc từng model.
@@ -40,7 +40,9 @@ export function queryOf(q) {
   return { part, fields, qs, range: `${from}-${from + PAGE - 1}`, full: q.full === "1", sup: q.sup === "1", vote: q.vote === "1" };
 }
 const slim = (it, keep = KEEP) => (it && typeof it === "object" && !Array.isArray(it) ? Object.fromEntries(keep.filter((k) => it[k] !== undefined).map((k) => [k, it[k]])) : it);
-const KEEP_SUP = [...KEEP, "ids"];
+// `maker` (cờ tờ của hãng, Q2 bước 5) đi cùng `ids` (man-dong-co-chinh-hang, Khoa 14/12/2026): màn Thông số động cơ tách số
+// của hãng (id NCC hãng ∩ `ids` của mục có cờ) khỏi số nhà cung cấp.
+const KEEP_SUP = [...KEEP, "ids", "maker"];
 // `vote=1` (K2 bước 5, Khoa 01/12/2026): cờ của lá phiếu Gợi ý cấu hình — `copy` (nhóm NCC chép chung bảng mẫu), `geoBad` /
 // `geoOk` (dòng tự mâu thuẫn / tự khớp hình học). Chỉ bot (Gợi ý, sau cờ GENBID_STD_ENGINE) xin; trang không dùng.
 const VOTE_KEYS = ["copy", "geoBad", "geoOk"];
@@ -51,6 +53,19 @@ export function rowOf(x, fields, full = false, sup = false, vote = false) {
   for (const f of fields) if (sup && Array.isArray(x[`u_${f}`])) (out.unread ||= {})[f] = x[`u_${f}`];
   return out;
 }
+
+// NCC hãng của từng doc động cơ (man-dong-co-chinh-hang, Khoa 14/12/2026; `makers` do spec-standard.mjs ghi từ cờ `maker`):
+// GET ?part=engine&makers=1[&from=N] → tối đa 1000 dòng [{ id, key, makers }], CHỈ doc có `makers`, thứ tự theo id. Một lượt
+// nhỏ (~640 doc) cho cả màn, kể cả model không có trường nào của các nhóm đã tải (nhóm đường cũ cũng cần biết NCC nào là hãng).
+export function makersQueryOf(q) {
+  if (q.part !== "engine") return { error: "part" };
+  const from = Math.max(0, parseInt(q.from, 10) || 0);
+  if (from > MAX_FROM) return { error: "from" };
+  return { qs: "select=id,makers:data->makers,makerKeys:data->makerKeys&part=eq.engine&hash=neq.gone&data->makers=not.is.null&order=id", range: `${from}-${from + PAGE - 1}` };
+}
+// `makerKeys`: khoá danh mục của các trường có số của hãng (màn biết tờ hãng ghi một nhóm đường cũ mà màn chưa hiện số).
+const strs = (a) => (Array.isArray(a) ? a.filter((m) => typeof m === "string") : []);
+export const makersRowOf = (x) => ({ id: x.id, key: String(x.id).slice(String(x.id).indexOf(":") + 1), makers: strs(x.makers), makerKeys: strs(x.makerKeys) });
 
 // Dấu phiên bản chung (Q1 bước 5; suppliers/spec-stamp.mjs ghi dòng meta:current): ?meta=1 → cả dấu (~50 KB: readers,
 // updated_at từng NCC), ?meta=head → chỉ { state, at, commit } để kiểm lại sau khi tải nhóm (không tải lại cả dấu).
@@ -229,6 +244,20 @@ export default async function handler(req, res) {
     if (q.error) return res.status(400).json({ error: q.error });
     if (!/^Bearer\s+\S/i.test(req.headers.authorization || "")) return res.status(401).json({ error: "token" });
     return gensetOf(req, res, q);
+  }
+  if (req.query?.makers != null) {
+    const q = req.query.makers === "1" ? makersQueryOf(req.query) : { error: "makers" };
+    if (q.error) return res.status(400).json({ error: q.error });
+    if (!/^Bearer\s+\S/i.test(req.headers.authorization || "")) return res.status(401).json({ error: "token" });
+    let r;
+    try {
+      r = await fetch(`${SB_URL}/rest/v1/spec_std?${q.qs}`, { headers: { apikey: process.env.SUPABASE_ANON_KEY, Authorization: req.headers.authorization, Range: q.range } });
+    } catch (e) { return res.status(502).json({ error: `read ${e.message}` }); }
+    if (!r.ok) return res.status(r.status === 401 ? 401 : 502).json({ error: `read ${r.status}` });
+    const rows = await r.json().catch(() => null);
+    if (!Array.isArray(rows)) return res.status(502).json({ error: "read body" });
+    res.setHeader("Cache-Control", "no-store");
+    return res.json(rows.map(makersRowOf));
   }
   if (req.query?.meta != null) {
     const qs = metaQuery(String(req.query.meta));
