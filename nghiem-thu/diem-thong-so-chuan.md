@@ -1,4 +1,4 @@
-# Chấm 7 mục thông số chuẩn ở bước chọn ứng viên + độ ồn tổ máy (PR #1670, nháp)
+# Chấm 7 mục thông số chuẩn ở bước chọn ứng viên + độ ồn tổ máy (PR #1670, ĐÃ MERGE 14/12, 8cc4f209)
 
 Khoa 14/12: "Làm hết đi. và thêm độ ồn vào datasheet chuẩn, nhưng khoan hãy tính điểm độ ồn".
 
