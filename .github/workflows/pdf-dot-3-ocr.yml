@@ -1,0 +1,52 @@
+name: PDF dot 3 OCR
+
+# PDF đợt 3 phần B (Khoa duyệt 14/12/2026): OCR 79 tờ PDF ảnh (hàng đợi nghiem-thu/pdf-dot-3-ocr.tsv nhánh dieu-phoi, bỏ tờ
+# baifapower.cn) bằng tesseract trên runner. Chỉ chữ OCR vào git; PDF chỉ ở bộ đệm actions/cache, ảnh soát chỉ in ra log.
+on:
+  push:
+    branches: ['pdf-dot-3/ocr']
+    paths: ['ocr/queue.tsv', 'ocr/*.mjs', 'ocr/show.tsv', '.github/workflows/pdf-dot-3-ocr.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pdf-dot-3-ocr
+  cancel-in-progress: false
+
+jobs:
+  ocr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: tesseract + poppler
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-eng tesseract-ocr-chi-sim tesseract-ocr-osd poppler-utils imagemagick >/dev/null
+          tesseract --version | head -3
+      - name: Bộ đệm PDF (không vào git)
+        uses: actions/cache@v4
+        with:
+          path: ~/pdfcache
+          key: pdf-dot-3-ocr-${{ hashFiles('ocr/queue.tsv') }}
+          restore-keys: pdf-dot-3-ocr-
+      - name: Tải + OCR
+        run: node ocr/ocr.mjs --delay 2500
+      - name: Ảnh soát (chỉ log)
+        run: node ocr/show.mjs
+      - name: Ghi chữ về nhánh
+        if: always()
+        run: |
+          git config user.name "genbid-pdf[bot]"
+          git config user.email "genbid-pdf@users.noreply.github.com"
+          find ocr/out -type f ! -name '*.txt' ! -name '*.tsv' ! -name '*.json' -delete || true
+          git add ocr/out
+          git diff --cached --quiet && { echo "Không có gì mới."; exit 0; }
+          git commit -q -m "PDF đợt 3B: chữ OCR [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep $((i * 9)); done
+          exit 1
