@@ -183,6 +183,11 @@ for (const theme of ["dark", "light"]) {
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
     await shot(page, `tab-to-may-danh-sach-may-tinh-${theme}.png`);
     await openRow(page, "awt-aiweite", "AWTP379");
+    // Cột nhãn hẹp như chi tiết động cơ (Khoa 14/12/2026): mọi lưới đang hiện cùng một cột nhãn ≤ 210 px, giá trị đứng sát nhãn.
+    const labels = await page.locator("#catBody dl.tmkv").evaluateAll((ds) => ds.filter((d) => d.offsetParent).map((d) => parseFloat(getComputedStyle(d).gridTemplateColumns)));
+    expect(labels.length).toBeGreaterThan(1);
+    for (const x of labels) expect(x).toBe(labels[0]);
+    expect(labels[0]).toBeLessThanOrEqual(210);
     await shot(page, `tab-to-may-chi-tiet-may-tinh-${theme}.png`);
   });
 }

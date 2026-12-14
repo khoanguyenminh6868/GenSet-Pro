@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 712171b8-1398-4e8a-b507-1e2692a83bce
-  modified: 2026-12-12T07:01:30.291Z
+  modified: 2026-12-14T11:17:20.365Z
 ---
 
 Phiên chính đóng vai kỹ sư trưởng + điều phối (business, sales, kỹ thuật): phân rã, viết brief, kiểm kết quả, quyết định. Việc thực thi giao phiên khác với model theo độ khó. Bẫy vận hành: [[dieu-phoi-bay]]. Ràng buộc chung của phiên con: `PHIEN-CON.md` gốc repo.
@@ -25,7 +25,7 @@ Phiên chính đóng vai kỹ sư trưởng + điều phối (business, sales, k
 
 ## Kiểm, merge, đóng
 - **Kiểm bắt buộc** (Khoa 10/11): phiên con KHÔNG tự merge, không tự thay tệp bot đang chạy ([[bot-ops]]); nghiệm thu gồm link PR, lệnh kiểm + đầu ra thật, số đo trước / sau, rủi ro + cách quay lui. Điều phối kiểm ĐỘC LẬP: CI, diff đúng phạm vi, chạy lại lệnh kiểm chính, đối chiếu mẫu với nguồn, kiểm luật trong bộ nhớ. Đạt mới merge ([[git-workflow]]).
-- **Soát độc lập** (luật duy nhất ở đây): PR đọc dữ liệu mới → tác tử / phiên KHÁC tác giả (Opus) soát MỌI giá trị mới trước merge; bộ kiểm của PR đọc lại bằng chính bộ đọc nên không bắt lỗi gán nhầm model / cột (25/11: #1247 báo 0 sai, soát thấy ~250 cặp sai). Soát bằng Agent trong phiên điều phối rẻ và bắt được lỗi thật. Kiểm chéo toàn bộ: [[kiem-cheo-toan-bo]].
+- **Soát độc lập** (phép nào chạy lại, phép nào lấy từ CI / tác giả: mục "Phiên soát độc lập" trong `PHIEN-CON.md`, Khoa duyệt 14/12/2026; brief soát không đòi chạy lại trọn bộ test / top 30 nữa): PR đọc dữ liệu mới → tác tử / phiên KHÁC tác giả (Opus) soát MỌI giá trị mới trước merge; bộ kiểm của PR đọc lại bằng chính bộ đọc nên không bắt lỗi gán nhầm model / cột (25/11: #1247 báo 0 sai, soát thấy ~250 cặp sai). Soát bằng Agent trong phiên điều phối rẻ và bắt được lỗi thật. Kiểm chéo toàn bộ: [[kiem-cheo-toan-bo]].
 - Thứ tự một PR đọc dữ liệu: phiên con xong → soát độc lập → sửa → KHOÁ PR → đo top 30 MỘT lần; không đo bản còn sửa. PR cùng sửa `web/catalog.js` làm theo ĐỢT ≤ 3 PR, đo GỘP một lượt, merge hết rồi mở đợt sau (Khoa 22/11 "Gộp 1095, 1096, 1097 đo 1 lần"; 30/11). Trước khi merge PR đã đo phải TỰ ĐẾM TSV của báo cáo đo.
 - PR đụng họ mã của gói Khoa đang theo dõi (IB2600603983) thì kiểm riêng gói đó trước merge (tập đo top 30 chỉ gồm gói đã có kết quả); báo "mất đáp án" thì ngừng merge vào `web/catalog.js`.
 - Khoa 21/11: PR 0 bản ghi "không hại mà lợi cho việc đọc sau thì merge, không thì đóng".
