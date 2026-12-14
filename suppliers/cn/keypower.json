@@ -16901,7 +16901,7 @@
       "accessedAt": "2026-12-12",
       "tier": "A",
       "quote": [
-        "| GENERATOR MODEL | KP-W375P"
+        "| GENERATOR MODEL | KP-W400P"
       ],
       "file": "sources/keypower/1817.md"
     },
@@ -16941,7 +16941,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "| GENERATOR MODEL | KP-H900P"
+        "| GENERATOR MODEL | KP-H913P"
       ],
       "file": "sources/keypower/1821.md"
     },
@@ -16951,7 +16951,7 @@
       "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
-        "| GENERATOR MODEL | KPX-C494P"
+        "| GENERATOR MODEL | KPX-C394P"
       ],
       "file": "sources/keypower/1822.md"
     },
@@ -17044,6 +17044,36 @@
         "| GENERATOR MODEL | KPX-YC1125P"
       ],
       "file": "sources/keypower/1831.md"
+    },
+    {
+      "n": 1832,
+      "url": "https://www.keypower.com/uploadfile/attachment/KP-D73P%EF%BC%88BF4M2012C%20G1%EF%BC%89.pdf",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| GENERATOR MODEL | KP-D70P"
+      ],
+      "file": "sources/keypower/1832.md"
+    },
+    {
+      "n": 1833,
+      "url": "https://www.keypower.com/uploadfile/attachment/KPX-D200P%EF%BC%88BF6M1013FC%20G2%EF%BC%89.pdf",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| GENERATOR MODEL | KPX-D200P"
+      ],
+      "file": "sources/keypower/1833.md"
+    },
+    {
+      "n": 1834,
+      "url": "https://www.keypower.com/uploadfile/attachment/KPX-D228P%EF%BC%88BF6M1013FC%20G3%EF%BC%89.pdf",
+      "accessedAt": "2026-12-12",
+      "tier": "A",
+      "quote": [
+        "| GENERATOR MODEL | KPX-D228P"
+      ],
+      "file": "sources/keypower/1834.md"
     },
     {
       "n": 10001,
@@ -57331,10 +57361,10 @@
     },
     {
       "n": 1817,
-      "title": "Datasheet: KP-W375P",
+      "title": "Datasheet: KP-W400P",
       "header": [],
       "rows": [
-        "| GENERATOR MODEL | KP-W375P",
+        "| GENERATOR MODEL | KP-W400P",
         "| Power | kW/kVA | 320/400 | 350/437.5",
         "| Rated speed | r.p.m. | 1500",
         "| Available voltages | V | 380~415",
@@ -57473,10 +57503,10 @@
     },
     {
       "n": 1821,
-      "title": "Datasheet: KP-H900P",
+      "title": "Datasheet: KP-H913P",
       "header": [],
       "rows": [
-        "| GENERATOR MODEL | KP-H900P",
+        "| GENERATOR MODEL | KP-H913P",
         "| Power | kW/kVA | 730/912.5 | 800/1000",
         "| Rated speed | r.p.m. | 1500",
         "| Available voltages | V | 380~415",
@@ -57503,10 +57533,10 @@
     },
     {
       "n": 1822,
-      "title": "Datasheet: KPX-C494P",
+      "title": "Datasheet: KPX-C394P",
       "header": [],
       "rows": [
-        "| GENERATOR MODEL | KPX-C494P",
+        "| GENERATOR MODEL | KPX-C394P",
         "| Power | kW/kVA | 315/394 | -",
         "| Rated speed | r.p.m. | 1800",
         "| Available voltages | V | 220~480",
@@ -57820,6 +57850,97 @@
         "| Intake air flow | 88 m3/min",
         "| Consumption @ 75% load PRP | 183.0 L/H",
         "| Consumption @ 50% load PRP | 129.2 L/H"
+      ]
+    },
+    {
+      "n": 1832,
+      "title": "Datasheet: KP-D70P",
+      "header": [],
+      "rows": [
+        "| GENERATOR MODEL | KP-D70P",
+        "| Power | kW/kVA | 48/60 | 52/65",
+        "| Rated speed | r.p.m. | 1500",
+        "| Available voltages | V | 380~415",
+        "| Frequency | Hz | 50",
+        "| Phase | 3-PH",
+        "| Power factor | Cosφ | 0.8",
+        "| Fuel cons 100% | L/H | 18.1",
+        "| Starting power | kW | 6",
+        "| ENGINE | DEUTZ®",
+        "| Engine model | BF4M2012C G1",
+        "| Aspiration | Turbocharged",
+        "| Compression ratio | 19:1",
+        "| Prime power/Speed | 71/1500 (kW /rpm)",
+        "| Standby power/Speed | 74.9/1500 (kW /rpm)",
+        "| Speed governor | ECU",
+        "| Coolant capacity (with radiator) | 6L",
+        "| Start type | Electrical",
+        "| Exhaust gas flow | 829 m3/h",
+        "| Maximum allowed back pressure | 30 mbar",
+        "| Intake air flow | 267.4 m3/h",
+        "| Consumption @ 75% load PRP | 13.3 L/H"
+      ]
+    },
+    {
+      "n": 1833,
+      "title": "Datasheet: KPX-D200P",
+      "header": [],
+      "rows": [
+        "| GENERATOR MODEL | KPX-D200P",
+        "| Power | kW/kVA | 160/200 | 176/220",
+        "| Rated speed | r.p.m. | 1800",
+        "| Available voltages | V | 220-480",
+        "| Frequency | Hz | 60",
+        "| Phase | 3-PH",
+        "| Power factor | Cosφ | 0.8",
+        "| Fuel cons 100% | L/H | 46.6",
+        "| Starting power | kW | 6",
+        "| ENGINE | DEUTZ®",
+        "| Engine model | BF6M1013FC G2",
+        "| Aspiration | Turbocharged",
+        "| Compression ratio | 19:1",
+        "| Standby power/Speed | 204/1800 (kW/rpm)",
+        "| Speed governor | Electronic",
+        "| Total lubrication system capacity | 31L",
+        "| Start type | Electrical",
+        "| Maximum exhaust temperature | 515°C",
+        "| Exhaust gas flow | 2526 m3/h",
+        "| Maximum allowed back pressure | 30 mbar",
+        "| Intake air flow | 931.4 m3/h",
+        "| Cooling air flow | 14760 m3/h",
+        "| Consumption @ 50% load PRP | 23.3 L/H"
+      ]
+    },
+    {
+      "n": 1834,
+      "title": "Datasheet: KPX-D228P",
+      "header": [],
+      "rows": [
+        "| GENERATOR MODEL | KPX-D228P",
+        "| Power | kW/kVA | 182/228 | 200/250",
+        "| Rated speed | r.p.m. | 1800",
+        "| Available voltages | V | 220-480",
+        "| Frequency | Hz | 60",
+        "| Phase | 3-PH",
+        "| Power factor | Cosφ | 0.8",
+        "| Fuel cons 100% | L/H | 53",
+        "| Starting power | kW | 6",
+        "| ENGINE | DEUTZ®",
+        "| Engine model | BF6M1013FC G3",
+        "| Aspiration | Turbocharged",
+        "| Compression ratio | 19:1",
+        "| Prime power/Speed | 204 /1800 (kW /rpm)",
+        "| Standby power/Speed | 224.9/1800 (kW /rpm)",
+        "| Speed governor | Electronic",
+        "| Total lubrication system capacity | 31L",
+        "| Start type | Electrical",
+        "| Maximum exhaust temperature | 530°C",
+        "| Exhaust gas flow | 2666 m3/h",
+        "| Maximum allowed back pressure | 30 mbar",
+        "| Intake air flow | 946 m3/h",
+        "| Cooling air flow | 14760 m3/h",
+        "| Consumption @ 75% load PRP | 38.5 L/H",
+        "| Consumption @ 50% load PRP | 25.8 L/H"
       ]
     },
     {
