@@ -1,0 +1,40 @@
+n	pid	model	cấp	số tờ in	số trang	tờ cứu(#1707)
+1596	p77	KP-C2500P	standby	2200/ 2750	2000/2750	
+1600	p104	KP-P350P	prime	280/350	278/347.3	
+1600	p104	KP-P350P	standby	320/400	306/383	
+1606	p167	KP-SN325P	standby	286/358	280/350	
+1635	p293	KP-M1650P	prime	1320/ 1650	(trang không có)	
+1676	p518	KPX-C438P	prime	350/438	(trang không có)	
+1676	p518	KPX-C438P	standby	375/469	(trang không có)	
+1681	p533	KPX-C875P	standby	768/960	770/960	
+1683	p539	KPX-C1375P	standby	1158/1448	1200/1500	
+1712	p722	KPX-Y34P	prime	27.2/34	27/34	
+1713	p723	KPX-Y34P	prime	27.2/34	27/34	
+1719	p735	KPX-Y49P	prime	39.2/49	40/50	
+1719	p735	KPX-Y49P	standby	43.2/54	44/55	
+1729	p778	KPX-S63P	standby	55/68.75	55/69	
+1734	p833	KPX-D65P	standby	58/73	(trang không có)	
+1735	p835	KPX-D100P	prime	80/100	(trang không có)	
+1735	p835	KPX-D100P	standby	88/110	(trang không có)	
+1748	p1001	KPX-H344P	standby	300/375	256/320	
+1784	p127	KP-V200P	standby	180/225	176/220	x
+1797	p455	KP-B600P	prime	480/600	528/660	x
+1797	p455	KP-B600P	standby	528/660	440/550	x
+1804	p816	KPX-F63P	standby	55/69	47/59	x
+1805	p989	KPX-SN650P	prime	520/650	420/650	x
+1806	p990	KPX-SN650P	prime	520/650	420/650	x
+1807	p991	KPX-SN650P	prime	520/650	420/650	x
+lượt	NCC	máy	động cơ	lý do loại (mới)	giá trị keypower	HSMT	kết luận
+IB2300233670#0	comappower	COM2500MTU	16V4000G84F	compr	n1638 KP-M2500S: dung tích 76.3 L, nén 16.4:1	tỉ số nén 13.9:1 (đúng bằng)	loại ĐÚNG (số thật của động cơ; nguồn duy nhất trong repo = tờ keypower)
+IB2300233670#0	yanan-power	YN2500MTU	16V4000G84F	compr	n1638 KP-M2500S: dung tích 76.3 L, nén 16.4:1	tỉ số nén 13.9:1 (đúng bằng)	loại ĐÚNG (số thật của động cơ; nguồn duy nhất trong repo = tờ keypower)
+IB2300343208#0	comappower	COM2500MTU	16V4000G84F	maxDisp	n1638 KP-M2500S: dung tích 76.3 L, nén 16.4:1	dung tích ≤ 66 L	loại ĐÚNG (số thật của động cơ; nguồn duy nhất trong repo = tờ keypower)
+IB2300343208#0	yanan-power	YN2500MTU	16V4000G84F	maxDisp	n1638 KP-M2500S: dung tích 76.3 L, nén 16.4:1	dung tích ≤ 66 L	loại ĐÚNG (số thật của động cơ; nguồn duy nhất trong repo = tờ keypower)
+IB2400433961#1	comappower	COM1705MTU	12V4000G74F	maxDisp	n1637 KP-M1800S: dung tích 57.2L, nén 16.4:1	dung tích ≤ 39.2 L	loại ĐÚNG (số thật của động cơ; nguồn duy nhất trong repo = tờ keypower)
+IB2400433961#1	comappower	COM1830MTU	12V4000G74F	maxDisp	n1637 KP-M1800S: dung tích 57.2L, nén 16.4:1	dung tích ≤ 39.2 L	loại ĐÚNG (số thật của động cơ; nguồn duy nhất trong repo = tờ keypower)
+IB2400433961#1	yanan-power	YN1705MTU	12V4000G74F	maxDisp	n1637 KP-M1800S: dung tích 57.2L, nén 16.4:1	dung tích ≤ 39.2 L	loại ĐÚNG (số thật của động cơ; nguồn duy nhất trong repo = tờ keypower)
+IB2400433961#1	yanan-power	YN1830MTU	12V4000G74F	maxDisp	n1637 KP-M1800S: dung tích 57.2L, nén 16.4:1	dung tích ≤ 39.2 L	loại ĐÚNG (số thật của động cơ; nguồn duy nhất trong repo = tờ keypower)
+IB2500281552#0	comappower	COM1705MTU	12V4000G74F	compr	n1637 KP-M1800S: dung tích 57.2L, nén 16.4:1	tỉ số nén 13.5:1 (đúng bằng)	loại ĐÚNG (số thật của động cơ; nguồn duy nhất trong repo = tờ keypower)
+IB2500281552#0	comappower	COM1830MTU	12V4000G74F	compr	n1637 KP-M1800S: dung tích 57.2L, nén 16.4:1	tỉ số nén 13.5:1 (đúng bằng)	loại ĐÚNG (số thật của động cơ; nguồn duy nhất trong repo = tờ keypower)
+IB2500281552#0	yanan-power	YN1705MTU	12V4000G74F	compr	n1637 KP-M1800S: dung tích 57.2L, nén 16.4:1	tỉ số nén 13.5:1 (đúng bằng)	loại ĐÚNG (số thật của động cơ; nguồn duy nhất trong repo = tờ keypower)
+IB2500281552#0	yanan-power	YN1830MTU	12V4000G74F	compr	n1637 KP-M1800S: dung tích 57.2L, nén 16.4:1	tỉ số nén 13.5:1 (đúng bằng)	loại ĐÚNG (số thật của động cơ; nguồn duy nhất trong repo = tờ keypower)
+IB2300163186#3	sr-genset	6DTAA8.9-G23	6DTAA89G23	disp	tờ keypower n1646/n1732: 8.82 L (6/6 phiếu); bản chuẩn 8.82 ×5 NCC (trước 4), 8.9 ×3	dung tích > 9.726 L	loại ĐÚNG về thực chất; nhưng lật vì thêm MỘT phiếu 8.82
