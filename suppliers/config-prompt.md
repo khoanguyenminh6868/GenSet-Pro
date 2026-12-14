@@ -31,7 +31,10 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
     the engine origin asked for), each exactly as on the supplier's website with `supplierId` / `n` / `line`, the
     figures read from it, the controllers named in the row or offered by that supplier, and why it ranks there.
     The code ranks the engine model / make and the controller the HSMT names first, then engines with more sourced
-    figures, then the alternator.
+    figures, then the alternator. When the HSMT gives a compression ratio as ≥ / ≤ / a range, a row whose sourced ratio
+    meets it and that fails no other item of its "lý do xếp" comes before every row whose ratio is unknown (Khoa
+    2026-12-14). "lý do xếp" marks governor, aspiration, compression, insulation, IP, excitation and voltage regulation
+    as met ("đạt HSMT …"), failed ("…, HSMT yêu cầu …") or "cần xác nhận"; prefer rows with no failed item.
   - "Thông số theo model": every figure of each engine and alternator above, from ANY supplier's row or datasheet that
     names that model, each with its `factSrc`. A figure marked ⚠ is given differently by its sources.
     A line starting `[MỘT NGUỒN INTERNET, bậc N, không phải tờ hãng]` is a figure the maker's own documents in the system
@@ -312,6 +315,15 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    Chinese assembler) fails it, and a configuration failing it is dropped (step 2). Look first for a genset of a maker that
    makes the engine and the alternator or controller itself (Cummins with Stamford / PowerCommand, Caterpillar / Perkins /
    FG Wilson, Kohler / SDMO, MTU, Mitsubishi, Denyo...) with `genset.make` set; when catalog.md has none, do step 4.
+   Rows that fail nothing first (Khoa 2026-12-14, "làm 2,3"): start from candidate rows whose "lý do xếp" has no "HSMT
+   yêu cầu khác"; take a row with one only when no row without it is left for that place, and then only when another
+   source of that model states the point met (otherwise the code drops the configuration). Never write `met` on a point
+   that "lý do xếp" marks "cần xác nhận" without a source line that states it. Every configuration you keep with an
+   `unclear` on a requirement that is not `option` names each such requirement in `gaps` (the code adds the line "Cần
+   xác nhận (yêu cầu bắt buộc): …" too; do not write that line yourself). When no configuration is `met` on every
+   requirement that is not `option`, keep the best ones as usual: the code writes one sentence in `notes` saying so and
+   pointing to Tìm NCC / the internet, and the check command prints "CHƯA CÓ CẤU HÌNH NÀO ĐẠT HẾT"; try the other
+   candidates of catalog.md for those points once, as it says, and do not write the opposite in `summary` or `notes`.
    Keep at most 8 configurations, all without a `not_met` on a requirement that is not `option` (above: the code drops
    any other), best first: a supplier that truly fits (step 3), then fewest `unclear` on the engine and the controller,
    then on the alternator and the genset, then fewest `not_met` / `unclear` on the `option` requirements, then power
