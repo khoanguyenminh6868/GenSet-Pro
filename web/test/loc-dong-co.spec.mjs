@@ -22,6 +22,11 @@ const STD = { engine: [
     speed: [{ value: 1500, unit: "rpm", suppliers: 2, ids: ["a", "b"] }, { value: 1800, unit: "rpm", suppliers: 1, ids: ["d"] }] } },
   { id: "engine:1104C44TAG2", key: "1104C44TAG2", hash: "h2", model: "1104C-44TAG2", make: "Perkins", fields: { cylinders: [{ value: 4, suppliers: 1 }],
     speed: [{ value: 1800, unit: "rpm", suppliers: 1, ids: ["a"] }, { value: "3000 3600", unit: "rpm", suppliers: 1, ids: ["b"] }] } },
+  // Ca soát ảnh #1668 (số như bản chuẩn thật): 4BTA3.9-G2 có 4 xi lanh (40 NCC), một nguồn ghi 6; tỉ số nén 17,3 (10) / 16,5 (3).
+  // Giá trị CHÍNH (danh sách in đậm) là 4 / 17,3 / thẳng hàng: lọc 6 xi lanh, chữ V, tỉ số nén 16–16,9 KHÔNG ra model này.
+  { id: "engine:4BTA39G2", key: "4BTA39G2", hash: "h3", model: "4BTA3.9-G2", make: "Cummins", fields: {
+    cylinders: [{ value: 4, suppliers: 40 }, { value: 6, suppliers: 1 }], cyl_layout: [{ value: "inline", suppliers: 12 }, { value: "V", suppliers: 1 }],
+    compression: [{ value: 17.3, suppliers: 10 }, { value: 16.5, suppliers: 3 }] } },
 ] };
 
 // Khoá lọc tính lại trong ca (bộ đọc riêng của test; khí thải đọc bằng spec-norm như màn chi tiết, nhóm theo thang + mức tại đây).
@@ -38,7 +43,8 @@ async function expectOf(page, std = STD) {
     const C = window.GenbidCatalog, S = window.GenbidSpecStd, docs = new Map((std?.engine || []).map((d) => [d.key, d.fields]));
     for (const e of C.build(Object.values(window.__gb.colls.supplier)).engines) {
       const k = {}, add = (f, x) => { (k[f] ||= []); if (!k[f].includes(x)) k[f].push(x); };
-      for (const g of e.specs || []) for (const v of g.values) {
+      // Xi lanh / tỉ số nén: chỉ giá trị chính (values[0] và giá trị ngang số NCC với nó); trường khác: mọi giá trị.
+      for (const g of e.specs || []) for (const v of ["cyl", "compr"].includes(g.key) ? g.values.filter((x) => x.suppliers.length === g.values[0].suppliers.length) : g.values) {
         const t = String(v.value);
         if (g.key === "gov") gov(t).forEach((x) => add("gov", x));
         if (g.key === "cooling") cool(t).forEach((x) => add("cool", x));
@@ -57,8 +63,13 @@ async function expectOf(page, std = STD) {
       if (f) for (const name of ["cyl", "compr", "speed"]) {
         const c = S.groupOf(name, f);
         if (!c) continue;
-        k[name] = [...new Set(c.values.flatMap((v) => [v.n, ...(v.members || []).map((m) => m.n)]))];
-        if (name === "cyl") { const ls = (c.layouts || []).map((l) => (l.value === "inline" ? "L" : "V")); if (ls.length) k.lay = ls; else delete k.lay; }
+        const vs = name === "speed" ? c.values : c.values.filter((v) => c.top.includes(v.n));
+        k[name] = [...new Set(vs.flatMap((v) => [v.n, ...(v.members || []).map((m) => m.n)]))];
+        if (name === "cyl") {
+          const lay = c.layouts || [], best = Math.max(0, ...lay.map((l) => l.suppliers));
+          const ls = lay.filter((l) => l.suppliers === best).map((l) => (l.value === "inline" ? "L" : "V"));
+          if (ls.length) k.lay = ls; else delete k.lay;
+        }
       }
       out[e.key] = k;
     }
@@ -104,8 +115,20 @@ test.describe("bản chuẩn có hai model", () => {
     expect(tried).toBeGreaterThan(10);
     // Model theo bản chuẩn: 4BT3.9G2 có trong "6 xi lanh" và "Thẳng hàng", không theo chữ nguồn "4" một mình.
     await page.selectOption("#catCyl", "6");
-    expect(await shownKeys(page)).toContain("4BT39G2");
+    expect(await shownKeys(page)).toContain("4BT39G2"); // 4 và 6 bằng phiếu: cả hai là giá trị chính
+    // Soát ảnh #1668: 4BTA3.9-G2 hiện đậm 4 (40 NCC), một nguồn ghi 6 → lọc 6 KHÔNG ra, lọc 4 ra; chữ V (1 NCC) không ra, thẳng hàng ra.
+    expect(await shownKeys(page)).not.toContain("4BTA39G2");
+    await page.selectOption("#catCyl", "4");
+    expect(await shownKeys(page)).toContain("4BTA39G2");
     await page.selectOption("#catCyl", "");
+    await page.selectOption("#catLay", "V");
+    expect(await shownKeys(page)).not.toContain("4BTA39G2");
+    await page.selectOption("#catLay", "L");
+    expect(await shownKeys(page)).toContain("4BTA39G2");
+    await page.selectOption("#catLay", "");
+    await page.fill("#catQ", "4BTA3.9-G2");
+    await expect(page.locator('#catBody tr[data-catitem="4BTA39G2"] td[data-l="Thông số"]')).toContainText("Số xi lanh: 4"); // đúng giá trị in đậm
+    await page.fill("#catQ", "");
   });
 
   test("tỉ số nén từ – đến, chưa ghi; kết hợp bằng VÀ; Xoá lọc xoá cả ô mới; số bộ lọc ở thanh Tìm kiếm / lọc", async ({ page }) => {
@@ -119,6 +142,13 @@ test.describe("bản chuẩn có hai model", () => {
     await page.fill("#catComprTo", "17.5");
     expect(await shownKeys(page)).toEqual(inRange(17, 17.5));
     expect(await shownKeys(page)).toContain("4BT39G2"); // 17,3 của bản chuẩn
+    expect(await shownKeys(page)).toContain("4BTA39G2"); // giá trị chính 17,3
+    await page.fill("#catComprFrom", "16");
+    await page.fill("#catComprTo", "16.9");
+    expect(await shownKeys(page)).not.toContain("4BTA39G2"); // 16,5 chỉ 3 NCC: không phải giá trị chính
+    expect(await shownKeys(page)).toEqual(inRange(16, 16.9));
+    await page.fill("#catComprFrom", "17");
+    await page.fill("#catComprTo", "17.5");
     await expect(page.locator("#catComprBox")).toHaveClass(/\bon\b/);
     await page.fill("#catComprTo", "");
     expect(await shownKeys(page)).toEqual(inRange(17, null));

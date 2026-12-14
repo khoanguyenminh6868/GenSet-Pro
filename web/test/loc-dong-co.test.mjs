@@ -80,6 +80,21 @@ test("withStd: nhóm bản chuẩn thay xi lanh / tỉ số nén / tốc độ (
   assert.equal(L.withStd(base, [{ key: "cyl", values: [] }]), base); // nhóm đường cũ (không std): không đổi
 });
 
+test("giá trị chính (soát ảnh #1668): xi lanh / bố trí / tỉ số nén chỉ lấy giá trị in đậm, bằng phiếu thì cả hai; tốc độ lấy mọi giá trị", () => {
+  // Đường cũ: values[0] (catalog sắp theo số NCC) + giá trị ngang số NCC.
+  const v = (value, n) => ({ label: "x", value, suppliers: Array.from({ length: n }, (_, i) => "s" + i), rows: n });
+  const k = L.keysOf(eng({ cyl: [v("4", 5), v("6", 1)], compr: [v("17.3:1", 3), v("16.5:1", 3), v("18:1", 1)], speed: [v("1500", 5), v("1800", 1)] }));
+  assert.deepEqual(k.cyl, [4]);
+  assert.deepEqual(k.compr, [16.5, 17.3]);
+  assert.deepEqual(k.speed, [1500, 1800]);
+  // Bản chuẩn: std.top; 4BTA3.9-G2 thật: 4 (40 NCC) / 6 (1), thẳng hàng 12 / V 1, tỉ số nén 17,3 (10) / 16,5 (3).
+  const fields = { cylinders: [{ value: 4, suppliers: 40 }, { value: 6, suppliers: 1 }], cyl_layout: [{ value: "inline", suppliers: 12 }, { value: "V", suppliers: 1 }],
+    compression: [{ value: 17.3, suppliers: 10 }, { value: 16.5, suppliers: 3 }], speed: [{ value: 1500, suppliers: 5 }, { value: 1800, suppliers: 1 }] };
+  const groups = ["cyl", "compr", "speed"].map((n) => { const c = S.groupOf(n, fields); return { key: n, std: c, values: c.values }; });
+  const s = L.withStd({}, groups);
+  assert.deepEqual([s.cyl, s.lay, s.compr, s.speed], [[4], ["L"], [17.3], [1500, 1800]]);
+});
+
 test("matches: VÀ giữa các ô, BẤT KỲ giá trị trong một ô; chưa ghi; khoảng tỉ số nén", () => {
   const k = { compr: [16.5, 18], cyl: [6], speed: [1500, 1800], gov: ["elec"] };
   const f = (o) => ({ comprFrom: "", comprTo: "", comprNone: "", cyl: "", lay: "", emis: "", gov: "", cool: "", start: "", speed: "", ...o });

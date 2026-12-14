@@ -48,9 +48,12 @@ const cool = (s) => { s = nf(s); if (/air\s*[-/]\s*water|water\s*[-/]\s*air|\bto
 const start = (s) => { s = nf(s); const o = [], a = /(?<![\d.])12\s*(v\b|vdc\b|volts?\b|\/\s*24\s*v)|dc\s*12\s*v/i.test(s), b = /(?<![\d.])24\s*(v\b|vdc\b|volts?\b)|dc\s*24\s*v|12\s*v?\s*\/\s*24\s*v/i.test(s);
   if (a) o.push("e12"); if (b) o.push("e24"); if (!a && !b && /electr|电|battery|starter|\bmotor\b|key\s*start/i.test(s)) o.push("e"); if (/air\s*start|pneumatic|气动|压缩空气/i.test(s)) o.push("air"); if (/recoil|manual|hand\s*start|手/i.test(s)) o.push("recoil"); return o.length ? o : ["khac"]; };
 const speeds = (s) => [...nf(s).replace(/\d+\s*hz/gi, " ").replace(/\(.*?\)/g, " ").matchAll(/(?<![\d.,])\d{3,4}(?![\d.,])/g)].map((m) => Number(m[0])).filter((n) => n >= 300 && n <= 6000);
-function indep(e) {
+// `any`: luật cũ (bản đầu #1668: mọi giá trị) để đếm model đổi kết quả; mặc định luật giá trị chính (điều phối 14/12/2026): xi lanh,
+// bố trí, tỉ số nén chỉ giá trị in đậm = values[0] + giá trị ngang số NCC (đường cũ), std.top + bố trí nhiều NCC nhất (bản chuẩn).
+function indep(e, any = false) {
   const k = {}, add = (f, x) => { (k[f] ||= []); if (!k[f].includes(x)) k[f].push(x); };
-  for (const g of e.specs || []) for (const v of g.values) {
+  const main = (g) => (any || !["cyl", "compr"].includes(g.key) ? g.values : g.values.filter((v) => v.suppliers.length === g.values[0].suppliers.length));
+  for (const g of e.specs || []) for (const v of main(g)) {
     const s = String(v.value);
     if (g.key === "gov") gov(s).forEach((x) => add("gov", x));
     if (g.key === "cooling") cool(s).forEach((x) => add("cool", x));
@@ -68,12 +71,19 @@ function indep(e) {
   if (f) for (const name of ["cyl", "compr", "speed"]) {
     const c = S.groupOf(name, f);
     if (!c) continue;
-    k[name] = [...new Set(c.values.flatMap((v) => [v.n, ...(v.members || []).map((m) => m.n)]))];
-    if (name === "cyl") { const ls = (c.layouts || []).map((l) => (l.value === "inline" ? "L" : "V")); if (ls.length) k.lay = ls; else delete k.lay; }
+    const vs = any || name === "speed" ? c.values : c.values.filter((v) => c.top.includes(v.n));
+    k[name] = [...new Set(vs.flatMap((v) => [v.n, ...(v.members || []).map((m) => m.n)]))];
+    if (name === "cyl") {
+      const lay = (c.layouts || []).filter((l) => l.value === "inline" || l.value === "V"), sup = lay.filter((l) => !l.oneSource);
+      const best = Math.max(0, ...sup.map((l) => l.suppliers));
+      const ls = (any ? lay : sup.length ? sup.filter((l) => l.suppliers === best) : lay).map((l) => (l.value === "inline" ? "L" : "V"));
+      if (ls.length) k.lay = [...new Set(ls)]; else delete k.lay;
+    }
   }
   return k;
 }
-const mine = built.engines.map(indep);
+const mine = built.engines.map((e) => indep(e));
+const old = built.engines.map((e) => indep(e, true));
 
 // ---------- So ----------
 const F0 = { comprFrom: "", comprTo: "", comprNone: "", cyl: "", lay: "", emis: "", gov: "", cool: "", start: "", speed: "" };
@@ -107,6 +117,17 @@ for (let lo = 4; lo <= 30; lo += 0.5) for (const w of [1, 2]) {
 const viaStd = Object.fromEntries(["cyl", "compr", "speed"].map((n) => [n, built.engines.filter((e) => std.get(e.key) && S.groupOf(n, std.get(e.key))).length]));
 console.log(`model theo bản chuẩn: xi lanh ${viaStd.cyl}, tỉ số nén ${viaStd.compr}, tốc độ ${viaStd.speed}`);
 for (const r of table) console.log(`${r.field}\t${r.label}\t${r.models}`);
-if (opt("--json")) fs.writeFileSync(opt("--json"), JSON.stringify({ engines: built.engines.length, std: std.size, viaStd, table, bad }, null, 1));
+// Model đổi kết quả do luật giá trị chính (so với khớp bất kỳ giá trị): theo trường, và theo từng giá trị (model rời khỏi giá trị đó).
+const same = (a, b) => JSON.stringify([...(a || [])].map(String).sort()) === JSON.stringify([...(b || [])].map(String).sort());
+const changed = {};
+for (const f of ["cyl", "lay", "compr"]) {
+  const idx = old.map((k, i) => (same(k[f], mine[i][f]) ? -1 : i)).filter((i) => i >= 0), lost = {};
+  for (const i of idx) for (const x of old[i][f] || []) if (!(mine[i][f] || []).map(String).includes(String(x))) lost[x] = (lost[x] || 0) + 1;
+  changed[f] = { models: idx.length, lost, examples: idx.slice(0, 8).map((i) => `${built.engines[i].key} ${JSON.stringify(old[i][f])}→${JSON.stringify(mine[i][f] || [])}`) };
+  console.log(`đổi do luật giá trị chính, ${f}: ${idx.length} model; giá trị mất: ${JSON.stringify(lost)}`);
+}
+const anyChanged = old.filter((k, i) => ["cyl", "lay", "compr"].some((f) => !same(k[f], mine[i][f]))).length;
+console.log(`đổi do luật giá trị chính, ít nhất một trong ba ô: ${anyChanged} model`);
+if (opt("--json")) fs.writeFileSync(opt("--json"), JSON.stringify({ engines: built.engines.length, std: std.size, viaStd, table, bad, changed, anyChanged }, null, 1));
 console.log(bad.length ? `LỆCH ${bad.length}:\n` + bad.map((b) => JSON.stringify(b)).join("\n") : "0 lệch");
 process.exit(bad.length ? 1 : 0);

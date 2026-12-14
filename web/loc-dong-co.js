@@ -6,6 +6,8 @@
 //   `withStd(k, groups)` thay xi lanh / tỉ số nén / tốc độ bằng số của bản chuẩn khi chi tiết hiện nhóm bản chuẩn.
 // - Số và thang khí thải đọc bằng web/spec-norm.js (GenbidSpecNorm; không viết luật thứ hai). Điều tốc / làm mát / khởi động: chỉ
 //   theo CHỮ nguồn (bảng xếp nhóm ở nghiem-thu/loc-dong-co.md); không suy từ mã động cơ, không đoán; chữ không xếp được = "khac".
+// - Xi lanh / bố trí / tỉ số nén chỉ lấy GIÁ TRỊ CHÍNH (giá trị in đậm, bằng phiếu thì cả hai; điều phối 14/12/2026); trường khác lấy
+//   mọi giá trị nguồn ghi (`matches`: khớp khi BẤT KỲ giá trị nào khớp).
 // - Thang khí thải không quy đổi lẫn nhau; mức không kèm EPA / EU / China là nhóm riêng "… (không rõ thang)" (luật Khoa 14/11).
 (function (root) {
   "use strict";
@@ -108,12 +110,18 @@
     return xs.filter(ok);
   }
 
+  // GIÁ TRỊ CHÍNH của một nhóm e.specs (điều phối 14/12/2026, soát ảnh #1668): giá trị danh sách in đậm = values[0] (catalog.js sắp theo
+  // số NCC rồi số dòng) cùng mọi giá trị NGANG số NCC với nó. Dùng cho hằng số của động cơ (xi lanh, bố trí, tỉ số nén); tốc độ, khí
+  // thải, điều tốc, làm mát, khởi động giữ mọi giá trị (một động cơ có nhiều phiên bản thật).
+  const nSup = (v) => (Array.isArray(v.suppliers) ? v.suppliers.length : Number(v.suppliers) || 0);
+  const mainOf = (vals) => (vals.length ? vals.filter((v) => nSup(v) === nSup(vals[0])) : vals);
+  const MAIN_KEYS = new Set(["cyl", "compr"]);
   // Khoá lọc của một model theo e.specs (chữ nguyên văn của danh mục).
   function keysOf(e) {
     const k = {};
     const put = (f, x) => add((k[f] ||= []), x);
     for (const g of (e && e.specs) || []) {
-      const vals = g.values || [];
+      const vals = MAIN_KEYS.has(g.key) ? mainOf(g.values || []) : g.values || [];
       if (g.key === "compr" || g.key === "speed") for (const v of vals) { const ns = oldNums(g.key, v); if (ns.length) ns.forEach((n) => put(g.key, n)); else put(g.key, OTHER); }
       else if (g.key === "cyl") for (const v of vals) {
         const ns = oldNums("cyl", v);
@@ -130,19 +138,29 @@
     return k;
   }
 
-  // Thay xi lanh / tỉ số nén / tốc độ bằng nhóm bản chuẩn mà chi tiết đang hiện (`groups` = catGroups(e): nhóm có `std`). Tỉ số nén
-  // gộp làm tròn: số đại diện + mọi số nguồn ghi (`members`). Bố trí xi lanh: trường riêng của bản chuẩn (`layouts`).
+  // Thay xi lanh / tỉ số nén / tốc độ bằng nhóm bản chuẩn mà chi tiết đang hiện (`groups` = catGroups(e): nhóm có `std`). Xi lanh / tỉ số
+  // nén: chỉ GIÁ TRỊ CHÍNH = `std.top` (số chi tiết / danh sách in đậm, bằng phiếu thì cả hai); tỉ số nén gộp làm tròn: số đại diện + các
+  // số nguồn ghi cùng giá trị (`members`). Tốc độ: mọi số. Bố trí xi lanh (trường riêng `layouts`): bố trí nhiều NCC nhất (bằng thì cả).
   const LAY = { inline: "L", V: "V" };
+  function topLayouts(list) {
+    const ok = list.filter((l) => LAY[l.value]), sup = ok.filter((l) => !l.oneSource), pool = sup.length ? sup : ok;
+    const best = Math.max(0, ...pool.map((l) => Number(l.suppliers) || 0));
+    return pool.filter((l) => !sup.length || (Number(l.suppliers) || 0) === best);
+  }
   function withStd(k, groups) {
     let out = null;
     for (const g of groups || []) {
       if (!g || !g.std || !["compr", "cyl", "speed"].includes(g.key)) continue;
       out ||= { ...k };
-      const ns = [];
-      for (const v of g.values || []) { if (Number.isFinite(v.n)) add(ns, v.n); for (const m of v.members || []) if (Number.isFinite(m.n)) add(ns, m.n); }
+      const ns = [], top = g.key === "speed" ? null : new Set(g.std.top || []);
+      for (const v of g.values || []) {
+        if (top && !top.has(v.n)) continue;
+        if (Number.isFinite(v.n)) add(ns, v.n);
+        for (const m of v.members || []) if (Number.isFinite(m.n)) add(ns, m.n);
+      }
       ns.sort((a, b) => a - b);
       if (ns.length) out[g.key] = ns; else delete out[g.key];
-      if (g.key === "cyl") { const ls = []; for (const l of g.std.layouts || []) if (LAY[l.value]) add(ls, LAY[l.value]); if (ls.length) out.lay = ls; else delete out.lay; }
+      if (g.key === "cyl") { const ls = []; for (const l of topLayouts(g.std.layouts || [])) add(ls, LAY[l.value]); if (ls.length) out.lay = ls; else delete out.lay; }
     }
     return out || k;
   }
