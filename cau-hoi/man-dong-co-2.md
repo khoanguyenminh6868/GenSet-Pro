@@ -1,0 +1,6 @@
+# Câu hỏi — man-dong-co-2 (việc 1 dong-co-chuan-hoa-43 → PR #1709; việc 2–5 tiếp theo)
+
+- [ ] C1 | không chặn | Dung tích 55 động cơ không ra bản chuẩn vì ô không đơn vị: honny-dongguan n101/n102 tiêu đề "排量 (A)" (46 máy), jlmech-wuhan n102/n104 tiêu đề "Displacement" không đơn vị (9 máy). Có thêm ngoại lệ đơn vị tường minh theo bảng không? | Đề xuất: không (trang không ghi L; "A" là chữ nguồn), giữ đường cũ hiện nguyên văn.
+- [ ] C2 | không chặn | Dung tích 16 động cơ powerpack ("lt | 30,561") / himoinsa ("1,642 L") không đọc vì dấu phẩy (luật 30/11/2026). Có cho ngoại lệ tường minh theo NCC khi cả tờ dùng phẩy thập phân không? | Đề xuất: PR riêng, đo tờ từng NCC + top 30 (dung tích bỏ phiếu ở Gợi ý cấu hình).
+- [ ] C3 | không chặn | Tỉ số nén voltgent "16.8±1:1" (4 động cơ 4D3x) bản chuẩn đọc ra 1. Sửa bộ đọc thành 16,8 (ghi ±1 nguyên văn)? | Đề xuất: có, PR riêng kèm đo top 30 (tỉ số nén là luật loại của Gợi ý).
+- [ ] C4 | không chặn: #1709 | Hai ngoại lệ ô dính số fdk-energy n1007 "961500" → 96/1500 kW, n1274 "8901500" → 890/1500 kW, căn cứ chính tờ (nhãn KW/RPM, dòng standby "…/1500", "Rated speed 1500 rpm"); số 96 / 890 không in riêng ở chỗ khác của tờ. Khoa xác nhận? | Đề xuất: giữ (tách duy nhất khớp tốc độ tờ ghi); không thì bỏ hai ca, ô hiện nguyên văn theo luật mới.

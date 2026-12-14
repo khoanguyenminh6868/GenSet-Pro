@@ -1,8 +1,7 @@
-# man-dong-co-chinh-hang — 2026-12-14 16:45 UTC
-- Xong: mục Thông số động cơ (Danh mục) tách số hãng (in đậm) / số NCC (khối gập "Số liệu từ Nhà Cung Cấp"), cả nhóm đường cũ lẫn bản chuẩn; khối gập đủ mọi giá trị (không cắt 8). Dữ liệu thêm `makers` / `makerKeys` doc động cơ.
-- PR #1704 (nháp, base main), nhánh `feat/man-dong-co-chinh-hang`, đầu nhánh df197fa9. Không merge. CI api đỏ ở 9ca41efb (test kind=specstd) đã sửa; chờ CI lượt mới.
-- Đo: 6.952 động cơ, 629 có số hãng, 6.319 không; 33.063 dòng, mất 0, không tách 0. Test mới 8/8 + 5/5; api 239/239; Playwright 430/435 (5 lỗi tải tệp có sẵn trên main).
-- Báo cáo `nghiem-thu/man-dong-co-chinh-hang.md` (+ .tsv, -kwm.tsv, -don-vi.tsv, ảnh `nghiem-thu/man-dong-co-chinh-hang/`).
-- Câu chờ Khoa: C1–C6 ở `cau-hoi/man-dong-co-chinh-hang.md` (không chặn; C1 = mẫu ghi đơn vị thống nhất cả hai đường).
-- Sau merge: đăng lại bản chuẩn (dấu readers).
-- Bị chặn: không.
+# man-dong-co-chinh-hang — 2026-12-14 17:20 UTC
+- Xong #1704: Thông số động cơ (Danh mục) số hãng in đậm / "Số liệu từ Nhà Cung Cấp" gập, cả đường cũ lẫn bản chuẩn; C2 Khoa (OWN_ENGINE: model chưa rõ hãng chỉ tính khi có căn cứ tự sản xuất; giữ 32, bỏ 22 = cameo 17 + hanma 5).
+- PR #1704 (nháp, base main), nhánh `feat/man-dong-co-chinh-hang`, SHA CUỐI 6b5c42f83c257c6cc77596e13251c76e24e1e47d. CI 5/5 xanh trên SHA này (web, suppliers, api, server, Vercel). Không merge.
+- Đo sau C2: 6.952 động cơ, 607 có số hãng, 6.341 không; 33.063 dòng, mất 0, không tách 0; top 30 không đổi (config-bot không đọc `makers`).
+- Báo cáo `nghiem-thu/man-dong-co-chinh-hang.md` (+ .tsv, -c2.tsv, -kwm.tsv, -don-vi.tsv, ảnh). Sau merge: đăng lại bản chuẩn.
+- C1, C4, C5 (Khoa duyệt) CHƯA làm: context phiên quá 45 % → bàn giao `nghiem-thu/man-dong-co-ban-giao.md`, CẦN PHIÊN MỚI.
+- Câu chờ Khoa: C3 (ô lọc theo số hãng) còn mở. Bị chặn: không gửi được tin cho điều phối (phiên điều phối chạy trên máy Khoa, phiên cloud này không có quyền) — chỉ ghi tệp.

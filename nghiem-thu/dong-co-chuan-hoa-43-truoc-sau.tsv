@@ -1,0 +1,90 @@
+key	model	nhom	truoc	sau	doi	so_mat	truoc_gia_tri	sau_gia_tri
+6BT59G2	6BT5.9-G2	engPower	cu	std	cu>std	1500,961500	100{5} ; 86{4} ; 92{3} ; 96{3} ; 110{3} ; 86KW{2} ; 92kW{2} ; 115{2} ; 110kW{2} ; 106{2} ; 96KW{1} ; 86/1500{1} ; 92/1500{1} ; 961500{1} ; 106/1500{1} ; 92KW/123HP{1} ; 127kW{1}	86 kWm{7} ; 92 kWm{7} ; 96 kWm{5} ; 100 kWm{5} ; 106 kWm{3} ; 110 kWm{5} ; 115 kWm{2} ; 127 kWm{1} ; 123 HP{1}
+QSZ13G3	QSZ13-G3	speed	cu	std	cu>std		1500{7} ; 1500 rpm{3} ; 1800{3} ; 1800rpm{1} ; 1500 RPM (Changeable){1} ; 1800 RPM (Changeable){1} ; 1500/1800{1}	1500 rpm{11} ; 1800 rpm{5} ; 1500 / 1800 rpm{1}
+2206CE13TAG3	2206C-E13TAG3	speed	cu	std	cu>std	50,60	1500{8} ; 1500rpm{5} ; 1800{2} ; 50 Hz / 1500 rpm, 60 Hz / 1800 rpm{1} ; 1500 RPM (Changeable){1} ; 1800rpm{1}	1500 rpm{14} ; 1800 rpm{3} ; 1500 / 1800 rpm{1}
+6ZTAA13G2	6ZTAA13-G2	speed	cu	std	cu>std		1500{6} ; 1800{3} ; 1500 RPM{2} ; 1500 rpm / 1800 rpm{1} ; 1500 RPM (Changeable){1} ; 1800 RPM (Changeable){1} ; 1800rpm{1} ; 1500r/min{1}	1500 rpm{10} ; 1800 rpm{5} ; 1500 / 1800 rpm{1}
+6LTAA95G3	6LTAA9.5-G3	speed	cu	std	cu>std		1500{7} ; 1500 rpm{4} ; 1800{4} ; 1500 / 1800 rpm{1} ; 1500 RPM (Changeable){1} ; 1800 RPM (Changeable){1}	1500 rpm{12} ; 1800 rpm{5} ; 1500 / 1800 rpm{1}
+S16RPTA2C	S16R-PTA2-C	speed	cu	std	cu>std		1500{5} ; 1500 rmp{1} ; 1500/1800rpm{1} ; 1500 RPM{1}	1500 rpm{7} ; 1500 / 1800 rpm{1}
+YC4D60D21	YC4D60-D21	speed	cu	std	cu>std	50,60	1500{2} ; 1500 RPM (50Hz) / 1800 RPM (60Hz){1} ; 1500 RPM{1}	1500 rpm{3} ; 1500 / 1800 rpm{1}
+WP4D66E200	WP4D66E200	speed	cu	std	cu>std	50,60	1500 RPM (50Hz) / 1800 RPM (60Hz){1}	1500 / 1800 rpm{1}
+4Z23G12	4Z2.3-G12	speed	cu	std	cu>std		1800{3} ; 1500/1800{1} ; 1800RPM{1}	1800 rpm{4} ; 1500 / 1800 rpm{1}
+8M33D975E310	8M33D975E310	engPower	cu	std	cu>std	8901500,1500	880{1} ; 8901500{1} ; 975/1500{1}	880 kWm{1} ; 890 kWm{1} ; 975 kWm{1}
+4JB1T	4JB1T	speed	cu	std	cu>std		1500/1800rpm{1}	1500 / 1800 rpm{1}
+618ZLD	618ZLD	speed	cu	std	cu>std		1500/1800{1}	1500 / 1800 rpm{1}
+GX630	GX 630	engPower	cu	std	cu>std		20.8{1}	20,8 HP{1}
+PHF4056ZD1	PHF4056ZD1	speed	cu	std	cu>std		1500/1800{1}	1500 / 1800 rpm{1}
+NEF67TE2PV	NEF67TE2PV	engPower	cu	std	cu>std		281{1}	281 HP{1}
+KD186FAE	KD186FAE	speed	cu	std	cu>std		3000{2} ; 3000~3600{1} ; 3600{1}	3000 rpm{2} ; 3600 rpm{1} ; 3000–3600 rpm{1}
+2V92	2V92	speed	cu	std	cu>std		3000 3600{1}	3000 / 3600 rpm{1}
+186FA	186FA	speed	cu	std	cu>std		3000{1} ; 3000 3600{1}	3000 rpm{1} ; 3000 / 3600 rpm{1}
+N45SM1X	N45 SM1X	engPower	cu	std	cu>std		79{1}	79 HP{1}
+N45SM2X	N45 SM2X	engPower	cu	std	cu>std		94{1}	94 HP{1}
+N45TM2X	N45 TM2X	engPower	cu	std	cu>std		127{1}	127 HP{1}
+C13TE3X	C13 TE3X	engPower	cu	std	cu>std		537{1}	537 HP{1}
+H16V190ZLZ2	H16V190ZLZ-2	speed	cu	std	cu>std		1000{1} ; 1000 rpm / 1500 rpm (Adjustable){1}	1000 rpm{1} ; 1000 / 1500 rpm{1}
+2V95	2V95	speed	cu	std	cu>std		3000/3600{1} ; 3000 3600{1}	3000 / 3600 rpm{2}
+F34TE1WS550	F34TE1W.S550	engPower	cu	std	cu>std		50{1}	50 HP{1}
+NEF67TM1X	NEF67 TM1X	engPower	cu	std	cu>std		201{1}	201 HP{1}
+C87TE1PV	C87TE 1PV	engPower	cu	std	cu>std		388{1} ; 442{1}	388 HP{1} ; 442 HP{1}
+TAD1644GE	TAD1644GE	engPower	cu	std	cu>std		917{1}	917 HP{1}
+VANGUARD6134	VANGUARD 6134	engPower	cu	std	cu>std		35{1} ; 40{1}	35 HP{1} ; 40 HP{1}
+F5C	F5 C	engPower	cu	std	cu>std		50{1} ; 74{1}	50 HP{1} ; 74 HP{1}
+3CE1	3CE1	engPower	cu	std	cu>std		21.1{1}	21,1 HP{1}
+4LE2NYGV01E	4LE2NYGV-01E	engPower	cu	std	cu>std		33{1}	33 HP{1}
+4LE2TAGV05	4LE2TAGV05	engPower	cu	std	cu>std		40{1}	40 HP{1}
+N45ENTZW69	N45ENTZW69	engPower	cu	std	cu>std		168{1}	168 HP{1}
+BS186FA	BS186FA	speed	cu	std	cu>std		3000/3600{1}	3000 / 3600 rpm{1}
+CRX1000	CRX1000	engPower	cu	std	cu>std		24{1}	24 HP{1}
+AIRCOOLING186FA	Air-Cooling186FA	engPower	cu	std	cu>std		9{1}	9 HP{1}
+KD188FAE	KD188FAE	speed	cu	std	cu>std		3000{1} ; 3000 3600{1}	3000 rpm{1} ; 3000 / 3600 rpm{1}
+KD2V80	KD2V80	speed	cu	std	cu>std		3000{1} ; 3000 3600{1}	3000 rpm{1} ; 3000 / 3600 rpm{1}
+N67	N67	engPower	cu	std	cu>std		299{1}	299 HP{1}
+192F	192F	speed	cu	std	cu>std		3000 3600{1}	3000 / 3600 rpm{1}
+AP292F	AP292F	speed	cu	std	cu>std		3000 3600{1}	3000 / 3600 rpm{1}
+C13ENTZW69	C13ENTZW69	engPower	cu	std	cu>std		568{1}	568 HP{1}
+CP1103FE	CP1103FE	speed	cu	std	cu>std		3000/3600{1}	3000 / 3600 rpm{1}
+DE50	DE50	engPower	cu	std	cu>std		74{1}	74 HP{1}
+GC160	GC160	engPower	cu	std	cu>std		4.6{1}	4,6 HP{1}
+IGX800	iGX800	engPower	cu	std	cu>std		24.8{1}	24,8 HP{1}
+VANGUARD61G2	VANGUARD 61G2	engPower	cu	std	cu>std		33{1} ; 40{1}	33 HP{1} ; 40 HP{1}
+1100FE	1100FE	speed	cu	std	cu>std		3000 3600{1}	3000 / 3600 rpm{1}
+12V190SERIES	12V190 Series	speed	cu	std	cu>std		1500 rpm / 1800 rpm{1}	1500 / 1800 rpm{1}
+170FE	170FE	speed	cu	std	cu>std		3000 3600{1}	3000 / 3600 rpm{1}
+178FE	178FE	speed	cu	std	cu>std		3000 3600{1}	3000 / 3600 rpm{1}
+186FAE	186FAE	speed	cu	std	cu>std		3000 3600{1}	3000 / 3600 rpm{1}
+188FA	188FA	speed	cu	std	cu>std		3000 3600{1}	3000 / 3600 rpm{1}
+188FAE	188FAE	speed	cu	std	cu>std		3000 3600{1}	3000 / 3600 rpm{1}
+192FE	192FE	speed	cu	std	cu>std		3000 3600{1}	3000 / 3600 rpm{1}
+195FE	195FE	speed	cu	std	cu>std		3000 3600{1}	3000 / 3600 rpm{1}
+292FE	292FE	speed	cu	std	cu>std		3000/3600{1}	3000 / 3600 rpm{1}
+294FE	294FE	speed	cu	std	cu>std		3000/3600{1}	3000 / 3600 rpm{1}
+2V100	2V100	speed	cu	std	cu>std		3000 3600{1}	3000 / 3600 rpm{1}
+2V88B	2V88B	speed	cu	std	cu>std		3000/3600{1}	3000 / 3600 rpm{1}
+2V98FE	2V98FE	speed	cu	std	cu>std		3000/3600{1}	3000 / 3600 rpm{1}
+BS170F	BS170F	speed	cu	std	cu>std		3000/3600{1}	3000 / 3600 rpm{1}
+BS170F	BS170F	engPower	cu	std	cu>std		5.5{1}	5,5 HP{1}
+BS178F	BS178F	speed	cu	std	cu>std		3000/3600{1}	3000 / 3600 rpm{1}
+BS186F(E)	BS186F(E)	engPower	cu	std	cu>std		10HP{1}	10 HP{1}
+BS188FA	BS188FA	speed	cu	std	cu>std		3000/3600{1}	3000 / 3600 rpm{1}
+BS192FB	BS192FB	speed	cu	std	cu>std		3000/3600{1}	3000 / 3600 rpm{1}
+BS198F	BS198F	speed	cu	std	cu>std		3000/3600{1}	3000 / 3600 rpm{1}
+DE23	DE23	engPower	cu	std	cu>std		40{1}	40 HP{1}
+DE4040	DE4040	engPower	cu	std	cu>std		74{1}	74 HP{1}
+GX390RT2XVCT2	GX390RT2X VCT2	engPower	cu	std	cu>std		11.9{1}	11,9 HP{1}
+KD2V80G	KD2V80G	speed	cu	std	cu>std		3000 3600{1}	3000 / 3600 rpm{1}
+PPG28	PPG28	engPower	cu	std	cu>std		40{1}	40 HP{1}
+SERIES120D	Series-120D	speed	cu	std	cu>std		1500 rpm / 1800 rpm{1}	1500 / 1800 rpm{1}
+SERIES300	Series-300	speed	cu	std	cu>std		1500 / 1800 rpm{1}	1500 / 1800 rpm{1}
+V12GASSERIES	V12-Gas Series	speed	cu	std	cu>std		1500 rpm / 1800 rpm{1}	1500 / 1800 rpm{1}
+VANGUARD3564	VANGUARD 3564	engPower	cu	std	cu>std		18{1}	18 HP{1}
+VANGUARD3864	VANGUARD 3864	engPower	cu	std	cu>std		23{1}	23 HP{1}
+VANGUARD3894471215E1	VANGUARD 389447-1215-E1	engPower	cu	std	cu>std		23{1}	23 HP{1}
+VANGUARD6132770120E1	VANGUARD 613277-0120-E1	engPower	cu	std	cu>std		35{1}	35 HP{1}
+X:KD170F	X: KD170F	speed	cu	std	cu>std		3000 3600{1}	3000 / 3600 rpm{1}
+Y4100	Y4100	engPower	cu	std	cu>std	3000	75/3000{1}	75 HP{1}
+Y4102	Y4102	engPower	cu	std	cu>std	3000	90/3000{1}	90 HP{1}
+YD380	YD380	engPower	cu	std	cu>std	3000	27/3000{1}	27 HP{1}
+YD385	YD385	engPower	cu	std	cu>std	3000	32/3000{1}	32 HP{1}
+YD480	YD480	engPower	cu	std	cu>std	3000	38/3000{1}	38 HP{1}
+YND485	YND485	engPower	cu	std	cu>std	3000	46/3000{1}	46 HP{1}
+YSD490	YSD490	engPower	cu	std	cu>std	3000	57/3000{1}	57 HP{1}
