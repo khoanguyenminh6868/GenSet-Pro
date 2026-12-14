@@ -13,14 +13,14 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 ## TRẠNG THÁI HIỆN TẠI (15/12/2026 00:15 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
 
-**Merged 15/12:** #1705 lees a5 (9f043921), #1704 màn Động cơ (4ba7e1f1; Supplier publish tự đăng lại bản chuẩn, phải kiểm).
+**Merged 15/12:** #1705 lees a5 (9f043921), #1704 màn Động cơ (4ba7e1f1; bản chuẩn đã đăng lại 00:43, 614 doc có số hãng).
 
 **Merged 14/12:** #1688 lees a4, #1685 chia chỗ, #1699 Keypower 85 tờ sót (nay 575 tờ), #1684 ComAp tách đời, #1690 ghép đầu phát, #1680 lees a3, #1665 lees 425 tờ, #1679 công suất (a9ad4fde), #1689 bộ nhớ, #1664 deman, #1662 westinpower, #1661 sửa nhỏ, #1663 PDF koten / kente / teksan, #1681 cách soát mới, #1669 / #1682 bộ nhớ. Phiên Khoa tự mở merge #1668, #1670–#1678, #1683.
 
 **PR đang mở**
 | PR | Việc | Phiên | Bước kế |
 |---|---|---|---|
-| #1697 | ghép đầu phát theo dòng | phiên "Sửa #1697 theo soát" (trang-thai/ghep-dau-phat-sua.md) | soát b27a97a0 KHÔNG ĐẠT, đang sửa 6 mục → soát lại phần sửa |
+| #1697 | ghép đầu phát theo dòng | tác giả đã đóng (session_011tAj4MuDJS7stTMu4LyEwd, mở lại được) | 2105531d sửa đủ 6 mục, đang soát lại (soat-1697-lan-2) → ĐẠT thì merge |
 | #1698 | điều tốc | session_011tAj4PzMgH9SX7EtMbDbzB | 1929f154 (đã thêm WP4.1D66E200); Khoa duyệt 15/12: C3 (dòng chào ghi rõ một loại thì dùng loại đó, chỉ NCC ghi một loại ở mọi trang) đang làm trong PR này → soát; C1 2806C = điện tử làm SAU khi #1696 merge (nhớ nhắn); C4 tìm tờ 4 động cơ: phiên trên máy local_0ad6f5c5 (trang-thai/to-hang-4-dong-co.md) |
 | #1696 | 87 tờ Perkins | local_09edfc80 | CI đỏ freq-maker-one, đã nhắn sửa → soát |
 | #1686 | OCR koten 35 dòng | phiên "Koten OCR 2" (trang-thai/koten-ocr-2.md) | 840f96eb soát ĐẠT; phiên mới gộp main + trả thứ tự bảng; điều phối so nội dung rồi merge |
