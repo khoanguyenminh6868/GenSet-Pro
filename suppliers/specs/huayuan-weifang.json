@@ -73,54 +73,6 @@
   ]
  },
  {
-  "n": 103,
-  "url": "http://en.wf-hy.com/product/Generator/Standard/0830/153.html",
-  "title": "Cummins marine generator set - Standard Generator Set - Weifang Huayuan Diesel Engine manufacture Co.,Ltd.",
-  "header": [
-   "| 机组型号 | 机组额定输出 | 柴油机 | 最大耗油量 | 外型尺寸及重量",
-   "| 功率(KW) | 型号 | 额定功率(KW) | 柴油 | 长 x 宽 x 高 (MM) | 净重 (KGS)"
-  ],
-  "rows": [
-   "| HY30MC | 30 | 4BTA3.9-G2M | 47 | 225 | 1820x600x960 | 960",
-   "| HY40MC | 40 | 4BTA3.9-G2M | 47 | 225 | 1820x600x960 | 1160",
-   "| HY50MC | 50 | 6BT5.9-G2M | 80 | 225 | 2380x600x960 | 1460",
-   "| HY64MC | 64 | 6BTS.9-G2M | 80 | 210 | 2380x720x1060 | 1650",
-   "| HY75MC | 75 | 6BTAA5.9-G2M | 115 | 210 | 2460x720x1160 | 1800",
-   "| HY90MC | 90 | BTAA5.9-G2M6 | 115 | 210 | 2460x720x1160 | 1860",
-   "| HY120MC | 120 | 6CTA8.3-G2M | 155 | 210 | 2460x720x1160 | 2160",
-   "| HY150MC | 150 | NTA885-G1(M) | 240 | 210 | 2760x900x1660 | 2560",
-   "| HY180MC | 180 | NTA885-Gl(M) | 240 | 210 | 2760x900x1660 | 2800",
-   "| HY20MC | 200 | NTA885-G1(M) | 240 | 210 | 2760x900x1660 | 2900",
-   "| HY250MC | 250 | NTA855-G2(M) | 284 | 210 | 2860x900x1660 | 3150",
-   "| HY300MC | 300 | KTAlg-G2(M) | 336 | 208 | 2860x900x1660 | 3150",
-   "| HY350MC | 350 | KTA19-G3(M) | 403 | 208 | 2860X900X1660 | 3360",
-   "| HY400MC | 400 | KTA19-G4(M) | 448 | 208 | 2860X900X1660 | 3460",
-   "| HY500MC | 500 | KTA38-G(M) | 560 | 218 | 3260X1100X1660 | 5100",
-   "| HY600MC | 600 | Kl-A38-G2(M) | 664 | 218 | 260X1100X1660 | 5700"
-  ]
- },
- {
-  "n": 104,
-  "url": "http://en.wf-hy.com/product/Generator/Standard/0830/152.html",
-  "title": "Marine generating set - Standard Generator Set - Weifang Huayuan Diesel Engine manufacture Co.,Ltd.",
-  "header": [
-   "| 机组型号 | 机组额定功率 KW | 柴油机 | 最大油耗 | 外形尺寸及重量",
-   "| 型号 | 额定 功率 | 长宽高 MM | 重量 KGS"
-  ],
-  "rows": [
-   "| HY40M | 40 | 4135Caf | 60 | 232.5 | 1800x900x1300 | 1600",
-   "| HY50M | 50 | 4135Caf | 60 | 232.5 | 1800x900x1300 | 1650",
-   "| HY64M | 64 | 4135ACaf | 76 | 229.8 | 2000x900x1350 | 1850",
-   "| HY75M | 75 | 6135Caf | 90 | 229.8 | 2250x900x1350 | 1980",
-   "| HY90M | 90 | 6135ACaf | 108 | 229.8 | 2250x900x1350 | 2010",
-   "| HY100M | 100 | 6135JCaf | 144 | 225.7 | 2350x900x1350 | 2050",
-   "| HY120M | 120 | G128ZCaf | 144 | 220 | 2380x900x1850 | 2150",
-   "| HY150M | 150 | G128ZLCafl | 198 | 225 | 2400x900x1850 | 2250",
-   "| HY200M | 200 | G128ZLCaf2 | 240 | 225 | 2450x900x185 | 2650",
-   "| HY250M | 250 | G128ZLCaf3 | 276 | 225 | 2550x900x1850 | 2850"
-  ]
- },
- {
   "n": 105,
   "url": "http://en.wf-hy.com/product/Generator/Automatic/0830/150.html",
   "title": "Cummings series gas generator set - Automatic Generator Set - Weifang Huayuan Diesel Engine manufacture Co.,Ltd.",
