@@ -25,8 +25,8 @@ test("oldSheetFreq: một giá trị Hz của chữ tờ cũ (có thể kèm ô 
   assert.equal(oldSheetFreq("| Rotor balancing | 125% 60 Hz, 150% 50 Hz\nØThe 50Hz generator set"), null);
 });
 
-test("lees a3: 468 tờ leesLS; 155 bảng tờ cũ 'Datasheet: PDF' còn lại; bảng cũ bị thay không còn bảng / nguồn / tệp", () => {
-  assert.equal(sheets.length, 468);
+test("lees a3: 467 tờ leesLS (424 a2 + 3 + 40); 155 bảng tờ cũ 'Datasheet: PDF' còn lại; bảng cũ bị thay không còn bảng / nguồn / tệp", () => {
+  assert.equal(sheets.length, 467);
   assert.equal(S.specTables.filter((t) => t.title === "Datasheet: PDF").length, 155);
   for (const n of [1093, 1100, 1118, 1119, 1122, 1156, 1160, 1164, 1191, 1193, 1200]) {
     assert.ok(!S.specTables.some((t) => t.n === n) && !S.sources.some((s) => s.n === n), `n${n}`);

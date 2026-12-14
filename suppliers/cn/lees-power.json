@@ -6009,16 +6009,6 @@
       "file": "sources/lees-power/1610.md"
     },
     {
-      "n": 1611,
-      "url": "https://ijrorwxhjiknlr5q.ldycdn.com/LSV375S3-6E-aidnlBpoKqqRlnSqrlrrkpij.pdf",
-      "accessedAt": "2026-12-13",
-      "tier": "A",
-      "quote": [
-        "| MODEL: | LSV375S3-6E"
-      ],
-      "file": "sources/lees-power/1611.md"
-    },
-    {
       "n": 1612,
       "url": "https://rirorwxhjiknlr5q.ldycdn.com/LSC500S3-1-aidnlBpoKqqRliSmjpkkrlpk.pdf",
       "accessedAt": "2026-12-13",
@@ -23658,24 +23648,6 @@
         "| Manufacturer…………………………………CUMMINS | Fuel consumption",
         "| Model…………………………………………4B3.9-G1 | At 100% of power rating……………………………7.1 (L/h)",
         "| Compression ratio………………………………18.0:1 | Ambient capacity of radiator……………………………50℃"
-      ]
-    },
-    {
-      "n": 1611,
-      "title": "Datasheet: LSV375S3-6E",
-      "header": [],
-      "rows": [
-        "| MODEL: | LSV375S3-6E",
-        "| Standby | kVA | 380",
-        "| kW | 304",
-        "| Prime | kVA | 345",
-        "| kW | 276",
-        "| Frequency | Hz | 60",
-        "| Rated speed | rpm | 1800",
-        "| Manufacturer…………………………………...VOLVO | Fuel consumption",
-        "| Model…………………………………………TAD843GE | At 100% of power rating…………………………....77.8 (L/h)",
-        "Displacement………………………………….....12.78L",
-        "| Compression ratio……………………………....18.1:1 | Maximum restriction of cooling air……………..N/A"
       ]
     },
     {
