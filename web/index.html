@@ -4395,7 +4395,12 @@ function specStdOf(part) {
     const stamp = async (fn) => { try { return await fn(); } catch (e) { specStdErr[part] = e && e.timeout ? "timeout" : "stamp"; throw e; } };
     const meta = window.genbidSpecStdMeta ? await stamp(() => window.genbidSpecStdMeta(false)) : null;
     const readers = window.genbidReaderHashes ? await stamp(() => window.genbidReaderHashes(S.WEB_READERS)) : null;
-    const lists = await Promise.all(groups.map((g) => window.genbidSpecStd(part, g.fields, g.has, !!g.ids)));
+    // `more` của nhóm (công suất: thêm lượt `power_hp` cho model chỉ có HP, dong-co-chuan-hoa-43): mỗi mục một lượt tải nữa, gộp theo model.
+    const loads = groups.flatMap((g) => [{ fields: g.fields, has: g.has, ids: g.ids }, ...(g.more || []).map((x) => ({ ...x, ids: g.ids }))]);
+    // Động cơ: thêm một lượt nhỏ lấy NCC hãng của từng doc (`makers`, man-dong-co-chinh-hang); lỗi như lỗi một nhóm.
+    const mkLoad = part === "engine" && window.genbidSpecStdMakers ? window.genbidSpecStdMakers(part) : null;
+    const [lists, mkRows] = await Promise.all([Promise.all(loads.map((g) => window.genbidSpecStd(part, g.fields, g.has, !!g.ids))), mkLoad]);
+    if (mkRows) specStdMk[part] = new Map(mkRows.map((r) => [r.key, { ids: new Set(r.makers || []), keys: new Set(r.makerKeys || []) }]));
     fetched = true;
     const head = meta ? await stamp(() => window.genbidSpecStdMeta(true)) : null;
     const m = new Map();
@@ -4417,6 +4422,9 @@ function specStdOf(part) {
 // (shim.js GENBID_SPECSTD_TIMEOUT_MS), "read" khi đã tải xong mà dữ liệu nhận về không đọc được (ném sau lúc tải).
 const specStdErr = {};
 const specStdHttp = {};
+// part → Map khoá model → { ids: Set id NCC hãng, keys: Set khoá danh mục có số của hãng } (`makers` / `makerKeys` của doc bản
+// chuẩn; chỉ động cơ). Model không có trong Map: không NCC hãng.
+const specStdMk = {};
 // Dấu của lần tải mỗi phần: { meta, readers, moved }. Kiểm theo luật CHUNG GenbidSpecStd.stampCheck (bot dùng cùng luật) với
 // NCC trang đang có (supAll + updated_at, như catSig): NCC đổi sau lần đăng bản chuẩn (Tìm NCC ghi lên web, lượt đăng dở), mã
 // đọc web/* khác mã đã dựng bản chuẩn, dấu đang "writing" / chưa có → KHÔNG dùng bản chuẩn cho cả màn (không trộn hai đường).
@@ -4515,7 +4523,9 @@ function catGroups(e) {
   for (const [name, g] of Object.entries(S.GROUPS)) {
     if (g.part !== e.kind) continue;
     const c = S.groupOf(name, row?.fields, fmtNum, row?.unread) || (e.kind === "controller" && g.add ? catCtlGenStd(e, std, name) : null);
-    const ng = c && { key: g.catKey, vi: g.vi || window.GenbidCatalog.SPEC[g.catKey].vi, scope: e.kind, std: c, values: c.values.map((v) => ({ ...v, value: v.label })) };
+    // `sname` / `fields` / `unread`: nhóm và các trường của dòng bản chuẩn, để màn Thông số động cơ tách số hãng / số NCC (catEngOwnHtml).
+    const ng = c && { key: g.catKey, vi: g.vi || window.GenbidCatalog.SPEC[g.catKey].vi, scope: e.kind, std: c, values: c.values.map((v) => ({ ...v, value: v.label })),
+      sname: name, fields: Object.fromEntries(g.fields.filter((f) => row?.fields?.[f]).map((f) => [f, row.fields[f]])), unread: row?.unread || null };
     const i = list.findIndex((x) => x.key === g.catKey);
     if (!ng) continue;
     // `add`: nhóm mới của bản chuẩn (khoá ảo, catalog.js không có), đứng ĐẦU danh sách; không thay nhóm cũ nào (đầu phát: định mức).
@@ -5372,13 +5382,79 @@ function renderCatList() {
     ${raw(list.length > shown.length ? h`<button class="btn" id="catMore">Xem thêm (${list.length - shown.length} model)</button>` : "")}`
     : h`<div class="note">Không có model nào khớp bộ lọc.${raw(Number(catView.power) > 0 ? " Lọc công suất: tổ máy có công suất từ mức cần đến cao hơn 35%, cùng đơn vị (không quy đổi kW ↔ kVA)." : "")}</div>`);
 }
+// Giá trị đường cũ (catalog) của một nhóm: chữ đậm + cột, số NCC, số dòng; tối đa 8 giá trị, `all` = mọi giá trị (khối gập "Số liệu
+// từ Nhà Cung Cấp" của Thông số động cơ: điều phối 14/12/2026 "hiện đủ mọi giá trị, không cắt ở 8").
+const catOldValuesHtml = (g, values, all = false) => (all ? values : values.slice(0, 8)).map((v) => h`<div><b>${catSpecText(v, g.key)}</b> <span class="muted small">(cột "${v.label}" · ${v.suppliers.length} nhà cung cấp${v.rows != null ? `, ${v.rows} dòng` : ""})</span></div>`).join("")
+  + (!all && values.length > 8 ? h`<div class="muted small">… và ${values.length - 8} giá trị khác (xem các dòng bảng bên dưới)</div>` : "");
+const catGroupRowHtml = (g) => (g.std ? h`<dt class="${g.std.rows || g.std.sections ? "rt" : ""}">${g.vi}${raw(catStdTag())}</dt><dd class="${g.std.rows || g.std.sections ? "rt" : ""}">${raw(catStdGroupHtml(g))}</dd>`
+  : h`<dt>${g.vi}</dt><dd>${raw(catOldValuesHtml(g, g.values))}</dd>`);
+// ---- Thông số động cơ: số của hãng ↔ số nhà cung cấp (man-dong-co-chinh-hang, Khoa 14/12/2026) ----
+// Mỗi dòng: số trong tờ của hãng (định nghĩa SẴN CÓ của bản chuẩn: cờ `maker` của mục + `makers` của doc, xem makerSplit ở
+// web/spec-std.js) in đậm kèm tên hãng; không có thì "Không có thông tin chính thức từ hãng"; MỌI số NCC ghi (kể cả trùng số hãng)
+// và giá trị một nguồn internet nằm trong khối gập sẵn "Số liệu từ Nhà Cung Cấp" (số giá trị · số NCC), giữ đủ chữ cũ (điều kiện,
+// ghi chú, số NCC). Cả động cơ không có số nào của hãng: một câu đầu mục + MỘT khối gập cho cả mục (gọn trên điện thoại). Chưa biết
+// NCC nào là hãng (bản chuẩn chưa tải / lỗi / khác dấu): hiện như trước kèm một câu, không đoán. Nhóm tách ra làm mất một số đang
+// hiện (catEngSplit null) cũng hiện như trước.
+const CAT_MK_NONE = "Không có thông tin chính thức từ hãng";
+function catMakersOf(e) {
+  if (e.kind !== "engine" || !(specStdOf("engine") instanceof Map) || !specStdCheck("engine")?.ok || !(specStdMk.engine instanceof Map)) return null;
+  return specStdMk.engine.get(e.key) || { ids: new Set(), keys: new Set() };
+}
+// Tờ hãng có ghi nhóm này (`makerKeys`) mà màn không hiện được số của tờ (trường chưa chuyển sang bản chuẩn, hay số tờ không
+// đọc được như số lít): nói đúng điều đó, KHÔNG nói "không có thông tin chính thức".
+const CAT_MK_HIDDEN = "Tờ của hãng có ghi mục này nhưng màn chưa hiện được số của tờ (mục chưa chuyển sang bản chuẩn)";
+const catMkName = (ids) => [...new Set(ids.map((id) => supName(state.supplier?.[id]) || id))].join(", ");
+// Các chữ một nhóm bản chuẩn đang hiện (giá trị, cách nguồn ghi khi gộp làm tròn, bố trí xi lanh): để kiểm tách không mất số nào.
+const catStdShown = (c) => (c ? [...c.values.flatMap((v) => (v.written ? v.written.map((w) => w.label) : [v.label])), ...(c.layouts || []).map((l) => `bố trí ${l.vi}`)] : []);
+const catNccFold = (sum, body) => h`<details class="ctlfold nccfold"><summary><span class="chev" aria-hidden="true">▸</span>Số liệu từ Nhà Cung Cấp: ${sum}</summary><div class="ctlfoldb">${raw(body)}</div></details>`;
+const catNccSum = (n, ids, one) => [`${n} giá trị`, ids ? `${ids} NCC` : "", one ? `${one} giá trị một nguồn internet` : ""].filter(Boolean).join(" · ");
+// Một nhóm → null (không tách được) | { mk: [{ label, note }], maker: tên hãng, nccHtml, n (số giá trị NCC), ids (Set id NCC), one }.
+function catEngSplit(g, mk) {
+  const S = window.GenbidSpecStd;
+  if (!g.std) {
+    const sp = S.makerSplitOld(g.values, mk), ids = new Set(sp.ncc.flatMap((v) => v.suppliers));
+    return { mk: sp.mk.map((v) => ({ label: catSpecText(v, g.key), note: `cột "${v.label}"` })), maker: catMkName(sp.mk.flatMap((v) => v.suppliers)),
+      nccHtml: catOldValuesHtml(g, sp.ncc.map((v) => (v.suppliers.length === g.values.find((x) => x.value === v.value)?.suppliers.length ? v : { ...v, rows: null })), true), n: sp.ncc.length, ids, one: 0 };
+  }
+  const def = S.GROUPS[g.sname], sp = def && S.makerSplit(g.fields, def.fields, mk);
+  if (!sp) return null;
+  const any = (o) => Object.keys(o).length > 0;
+  const mg = any(sp.mk) ? S.groupOf(g.sname, sp.mk, fmtNum, null, { part: true }) : null, ng = any(sp.ncc) ? S.groupOf(g.sname, sp.ncc, fmtNum, g.unread, { part: true }) : null;
+  const after = new Set([...catStdShown(mg), ...catStdShown(ng)]);
+  if (!catStdShown(g.std).every((t) => after.has(t))) return null;
+  const items = (o) => Object.values(o).flat().filter((it) => it && typeof it === "object");
+  const nccItems = items(sp.ncc), ids = new Set(nccItems.filter((it) => it.origin !== "one-source").flatMap((it) => it.ids || []));
+  const mkVals = mg ? [...mg.values.map((v) => ({ label: v.label, note: v.conds?.some((c) => c.label) ? `điều kiện: ${v.conds.map((c) => c.label).filter(Boolean).join(", ")}` : "" })),
+    ...(mg.layouts || []).map((l) => ({ label: `Bố trí xi lanh: ${l.vi}`, note: "" }))] : [];
+  const nv = ng ? ng.values.map((v) => ({ ...v, value: v.label })) : [];
+  return { mk: mkVals, maker: catMkName(items(sp.mk).flatMap((it) => it.ids || [])), nccHtml: ng ? catStdGroupHtml({ ...g, std: ng, values: nv }) : "", n: nv.length, ids, one: nv.filter((v) => v.oneSource).length };
+}
+function catEngOwnHtml(e, gs) {
+  const title = h`<h4>Thông số động cơ</h4>`, mk = catMakersOf(e);
+  if (!mk) return title + h`<div class="muted small">Chưa tách được số của hãng khỏi số nhà cung cấp (bản chuẩn chưa dùng được trên màn này): dưới đây là mọi số nguồn ghi.</div><dl class="kv kvd">${raw(gs.map(catGroupRowHtml).join(""))}</dl>`;
+  const rows = gs.map((g) => ({ g, s: catEngSplit(g, mk.ids) })).map((r) => ({ ...r, hidden: !!r.s && !r.s.mk.length && mk.keys.has(r.g.key) }));
+  const dt = (g) => h`<dt>${g.vi}${raw(g.std ? catStdTag() : "")}</dt>`;
+  const asIs = (g) => h`<dd>${raw(g.std ? catStdGroupHtml(g) : catOldValuesHtml(g, g.values))}<div class="muted small">Chưa tách được số của hãng ở dòng này: trên là mọi số nguồn ghi.</div></dd>`;
+  if (!rows.some((r) => r.s?.mk.length || r.hidden)) {
+    const n = rows.reduce((a, r) => a + (r.s ? r.s.n : r.g.values.length), 0), ids = new Set(rows.flatMap((r) => (r.s ? [...r.s.ids] : r.g.std ? [] : r.g.values.flatMap((v) => v.suppliers)))), one = rows.reduce((a, r) => a + (r.s ? r.s.one : 0), 0);
+    return title + h`<div class="note mkno">${CAT_MK_NONE} cho động cơ này: mọi số dưới đây do nhà cung cấp ghi.</div>`
+      + catNccFold(`${gs.length} thông số · ${catNccSum(n, ids.size, one)}`, h`<dl class="kv kvd">${raw(rows.map(({ g, s }) => (s ? dt(g) + h`<dd>${raw(s.nccHtml)}</dd>` : dt(g) + asIs(g))).join(""))}</dl>`);
+  }
+  return title + h`<dl class="kv kvd">${raw(rows.map(({ g, s, hidden }) => {
+    if (!s) return dt(g) + asIs(g);
+    const own = s.mk.length ? s.mk.map((v) => h`<div class="mkval"><b>${v.label}</b> <span class="muted small">(số của hãng ${s.maker}${v.note ? `; ${v.note}` : ""})</span></div>`).join("")
+      : h`<div class="muted small ${hidden ? "mkhid" : "mkno"}">${hidden ? CAT_MK_HIDDEN : CAT_MK_NONE}</div>`;
+    return dt(g) + h`<dd>${raw(own + (s.n ? catNccFold(catNccSum(s.n, s.ids.size, s.one), s.nccHtml) : ""))}</dd>`;
+  }).join(""))}</dl>`;
+}
 function catSpecsDetail(e) {
   const groups = catGroups(e);
   if (!groups.length) return h`<h4>Thông số kỹ thuật</h4><div class="muted small">Các bảng nguồn ghi model này không có thông số nào ngoài công suất.</div>`;
   const grp = (scope, title, note) => {
     const gs = groups.filter((g) => (scope === "genset" ? g.scope === "genset" : g.scope !== "genset"));
     if (!gs.length) return "";
-    return h`<h4>${title}</h4>${raw(note ? h`<div class="muted small">${note}</div>` : "")}<dl class="kv kvd">${raw(gs.map((g) => g.std ? h`<dt class="${g.std.rows || g.std.sections ? "rt" : ""}">${g.vi}${raw(catStdTag())}</dt><dd class="${g.std.rows || g.std.sections ? "rt" : ""}">${raw(catStdGroupHtml(g))}</dd>` : h`<dt>${g.vi}</dt><dd>${raw(g.values.slice(0, 8).map((v) => h`<div><b>${catSpecText(v, g.key)}</b> <span class="muted small">(cột "${v.label}" · ${v.suppliers.length} nhà cung cấp, ${v.rows} dòng)</span></div>`).join("") + (g.values.length > 8 ? h`<div class="muted small">… và ${g.values.length - 8} giá trị khác (xem các dòng bảng bên dưới)</div>` : ""))}</dd>`).join(""))}</dl>`;
+    if (scope === "own" && e.kind === "engine") return catEngOwnHtml(e, gs);
+    return h`<h4>${title}</h4>${raw(note ? h`<div class="muted small">${note}</div>` : "")}<dl class="kv kvd">${raw(gs.map(catGroupRowHtml).join(""))}</dl>`;
   };
   return grp("own", `Thông số ${CAT_KIND[e.kind].one}`, "")
     + grp("genset", "Thông số tổ máy dùng model này", "Tiêu hao nhiên liệu, độ ồn, kích thước, khối lượng... là của từng tổ máy, khác nhau theo công suất và kiểu vỏ: đối chiếu từng dòng bên dưới.");
