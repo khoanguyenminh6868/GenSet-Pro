@@ -74,11 +74,12 @@ test("candidates: khớp điện áp không vượt dòng đạt thêm một th�
   assert.ok(d > 0 && d < 20, `chênh ${d}`);
 });
 
-test("voltChecks: khớp → đạt, lệch → chưa rõ (không loại), không ghi → giữ như confirmChecks; idempotent", () => {
+test("voltChecks: lệch → chưa rõ (không loại); cùng mức / không ghi → giữ như cũ; idempotent", () => {
   const reqs = [{ item: "Điện áp", code: "voltage", requirement: "380/220V, 3 pha", quote: "Điện áp: 380/220V", part: "genset", level: "core" }];
   const mk = () => ({ checks: [{ item: "Điện áp", status: "confirm", confirm: "order", requirement: "380/220V" }] });
-  const ok = voltChecks(mk(), reqs, { line: "| a-1 | 380/220V |", specs: [{ key: "voltage", value: "380/220V" }] });
-  assert.equal(ok.checks[0].status, "met");
+  // Cùng mức (400/230 ↔ 380/220): "đạt" chỉ do stdChecks khi dòng ghi đúng số HSMT; ở đây giữ "xác nhận khi đặt hàng"
+  const ok = voltChecks(mk(), reqs, { line: "| a-1 | 400/230V |", specs: [{ key: "voltage", value: "400/230V" }] });
+  assert.deepEqual(ok, mk());
   const off = voltChecks(mk(), reqs, { line: "| b-1 | 220/127V |", specs: [{ key: "voltage", value: "220/127V" }] });
   assert.equal(off.checks[0].status, "unclear");
   assert.ok(off.checks[0].voltRule && /lệch/.test(off.checks[0].note));

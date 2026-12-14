@@ -8283,10 +8283,10 @@ export function pfChecks(c, reqs, row) {
   return c;
 }
 // Điện áp ở bước chấm (dien-ap-hsmt, Khoa duyệt 15/12/2026): điện áp chính dòng tổ máy của cấu hình ghi (rowVoltsOf) so yêu cầu điện áp
-// (code `voltage`) theo voltFitOf. Khớp → "đạt" (code ghi); lệch → "chưa rõ" (cần NCC xác nhận bản đúng điện áp), KHÔNG "không đạt" (lệch
-// không loại cấu hình), nên scoreOf xếp cấu hình lệch sau cấu hình khớp như một điểm còn mở. Chỉ check đang chưa rõ / cần xác nhận hay do
-// luật này ghi lượt trước (`voltRule`); check agent chấm đạt / không đạt giữ nguyên. Chạy SAU confirmChecks (nó đổi "chưa rõ" của yêu cầu
-// điện áp thành "xác nhận khi đặt hàng"); dòng không ghi điện áp so được thì trả lại như confirmChecks để.
+// (code `voltage`) theo voltFitOf. Lệch → "chưa rõ" (cần NCC xác nhận bản đúng điện áp), KHÔNG "không đạt" (lệch không loại cấu hình),
+// nên scoreOf xếp cấu hình lệch sau cấu hình cùng mức như một điểm còn mở; cùng mức → giữ như cũ (stdChecks / confirmChecks). Chỉ check
+// đang chưa rõ / cần xác nhận hay do luật này ghi lượt trước (`voltRule`); check agent chấm đạt / không đạt giữ nguyên. Chạy SAU
+// confirmChecks (nó đổi "chưa rõ" của yêu cầu điện áp thành "xác nhận khi đặt hàng"); dòng hết lệch thì trả lại như confirmChecks để.
 export function voltChecks(c, reqs, row) {
   for (const r of reqs || []) {
     if (r.code !== "voltage" || r.byCode || r.part === "engine" || r.part === "controller") continue;
@@ -8294,7 +8294,9 @@ export function voltChecks(c, reqs, row) {
     const t = `${r.item || "Điện áp"}: ${r.requirement || ""}\n${r.item || "Điện áp"}: ${r.quote || ""}`;
     const need = voltNeedOf(t, phaseOf(t) ?? rowPhaseOf(row)?.phase ?? null), fit = row ? voltFitOf(need, rowVoltsOf(row)) : null;
     const mine = x?.voltRule;
-    if (!fit) {
+    // Cùng mức: giữ như cũ — "đạt" chỉ khi dòng ghi đúng các số HSMT (stdChecks, 2026-11-10: 400/230 V không chứng minh 380/220 V),
+    // còn lại "xác nhận khi đặt hàng" (confirmChecks). Luật này chỉ hạ check khi điện áp dòng ghi LỆCH mức HSMT.
+    if (!fit || fit.fit === "match") {
       // Lượt trước luật này ghi, nay dòng không còn so được: như confirmChecks để cho yêu cầu không có check của nguồn.
       if (mine) {
         const k = confirmKindOf(r);
@@ -8306,8 +8308,7 @@ export function voltChecks(c, reqs, row) {
     if (x && !mine && (x.status === "met" || x.status === "not_met" || x.unverified || x.conflict)) continue;
     const src = [row.line, ...(row.header || [])].find((l) => l && fit.row.some((s) => l.includes(s.replace(/\s+/g, " ").trim()))) || row.line || "";
     const check = { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: `${fit.row.join(" / ")} (dòng tổ máy)`, sourceQuote: src, part: r.part || "genset", level: r.level || "core", byCode: true, voltRule: true,
-      ...(fit.fit === "match" ? { status: "met", note: `Code so điện áp dòng tổ máy ghi (${fit.row.join(" / ")}) với HSMT ${fit.want}: cùng mức (lệch ≤ 10 %).` }
-        : { status: "unclear", note: `Code so điện áp dòng tổ máy ghi (${fit.row.join(" / ")}) với HSMT ${fit.want}: lệch, cần nhà cung cấp xác nhận có bản đúng điện áp.` }) };
+      status: "unclear", note: `Code so điện áp dòng tổ máy ghi (${fit.row.join(" / ")}) với HSMT ${fit.want}: lệch, cần nhà cung cấp xác nhận có bản đúng điện áp.` };
     if (x) { for (const k of ["confirm", "unverified", "hint"]) delete x[k]; Object.assign(x, check); } else c.checks = [...(c.checks || []), check];
   }
   return c;
