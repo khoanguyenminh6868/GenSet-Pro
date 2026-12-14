@@ -9253,6 +9253,7 @@
     ["tecgen-fujian", 742, "TG47NS", "ZH4105D", "| Displacement (L) | 3.76", "disp", "landtop-fuzhou: 4.15", "Khoa duyệt 14/12 câu C2"],
     ["tecgen-fujian", 804, "TG99PSD6", "1106A-70TG1", "| Cylinder | 4 | Engine Brand | Perkins (Wuxi)", "cyl", "agg-power, aoke-yangzhou, bdadl-shanghai +40 NCC: 6", "Khoa duyệt 14/12 câu C2"],
     ["sunkings", 316, "SPF358", "1706A-E93TAG2", "| Displacement | 8.8L", "disp", "depco-power, jet-power, jiuan-power +2 NCC: 9.29; genlitec, jinlongteng-fujian, waeta-fujian: 9.3", "Khoa duyệt 14/12 câu C2"],
+    ["tecgen-fujian", 242, "TG25YDSD6", "YND490D", "| Displacement | 2.54L", "disp", "bobig-power: 2.42; waeta-fujian: 2.41; wintpower: 2.417", "Khoa duyệt 15/12 câu W1"],
     ["jlmech-wuhan", 110, "JL-220GF", "TAD1351GE", "| JL-220GF | 220 | 275 | 396 | TAD1351GE | 6 | 108*130 | 7.15 | 204 | 2600*1100*1530 | 1950", "disp", "bdadl-shanghai, frs-shenyang, fukangsi-yangzhou +9 NCC: 12.78", "Khoa duyệt 14/12 câu C2"],
   ].map(([supplierId, n, genset, model, line, key, others, via]) => ({ supplierId, n, ...(genset ? { genset } : { model }), line, act: "dropspec", keys: [key], khoa: via ? "điều phối 14/12/2026 (soát #1666 / #1667)" : "điều phối 13/12/2026 (brief web-dot-6, Khoa duyệt 12–13/12)",
     why: `[${supplierId} n${n} ${model}] ô ${key} mâu thuẫn mọi nguồn khác (${others})${via ? ` (${via})` : " và làm đổi loại ứng viên ở top 30"}: bỏ riêng ô này` }));
