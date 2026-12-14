@@ -187,7 +187,9 @@
   const FIG_GROUPS = [["exhTemp", "engine", "exhaust_temp"], ["exhFlow", "engine", "exhaust_flow"], ["backPress", "engine", "exhaust_back_pressure"],
     ["intakeAir", "engine", "intake_air_flow"], ["coolAir", "engine", "cooling_air_flow"], ["starterKw", "engine", "starter_power"],
     ["chargeA", "engine", "charging_current"], ["vAdjust", "alternator", "voltage_adjust_range"]];
-  for (const [catKey, part, fid] of FIG_GROUPS) GROUPS[catKey] = { part, fields: [fid], has: fid, catKey, fig: fid };
+  // `ids` cho mọi nhóm động cơ (man-dong-co-chinh-hang, Khoa 14/12/2026): tách số của hãng khỏi số NCC cần id NCC từng mục.
+  for (const [catKey, part, fid] of FIG_GROUPS) GROUPS[catKey] = { part, fields: [fid], has: fid, catKey, fig: fid, ...(part === "engine" ? { ids: true } : {}) };
+  GROUPS.cyl.ids = true;
   const LAYOUT_VI = { inline: "thẳng hàng", V: "chữ V" };
   const hasOwn = (o, k) => typeof k === "string" && Object.prototype.hasOwnProperty.call(o, k);
   const isOne = (it) => it && it.origin === "one-source";
@@ -543,8 +545,10 @@
   // → null | { values: [{ n, nums, col, label, suppliers, ids, oneSource, conds: [{ label, suppliers }] }], top: [], oneOnly: false, text }.
   // Model có BẤT KỲ mục không hiện được (`powerSkipped`) thì giữ đường cũ cho CẢ model (Khoa 01/12/2026, như tốc độ): hiện riêng
   // các số còn lại sẽ làm mất số của ô khoảng / ô quá hai số. Không có `power_kwm` thì null (đúng `has` của GROUPS.power).
-  function powerOf(fields) {
-    if (!(Array.isArray(fields && fields.power_kwm) && fields.power_kwm.length)) return null;
+  // `part: true` (một PHẦN của trường đã tách bằng makerSplit, man-dong-co-chinh-hang): phần hãng / NCC có thể chỉ có HP (tờ
+  // Perkins ghi HP, NCC ghi kWm), cả model vẫn có power_kwm nên không cần chặn ở đây.
+  function powerOf(fields, { part = false } = {}) {
+    if (!part && !(Array.isArray(fields && fields.power_kwm) && fields.power_kwm.length)) return null;
     const entries = powerEntries(fields);
     if (powerSkipped(fields, entries).length) return null;
     const by = new Map();
@@ -736,11 +740,15 @@
     (key, k) => !!comapCore(key) && k.match(/^INTELI(?:LITE(?:4|NT)|NANO)((?:AMF|MRS)\d+)$/)?.[1] === comapCore(key),
     // SmartGen "HGM6110" written without its letter (2026-11-03: 13 suppliers write it so): the current "HGM6110N".
     (key, k) => /^HGM\d{4}$/.test(key) && k === `${key}N`,
-    // "InteliGen" written alone: every InteliGen generation with a datasheet (NT, NTC, 500, 1000...), to be confirmed.
-    (key, k) => key === "INTELIGEN" && /^INTELIGEN(NTC?|\d{1,4})$/.test(k),
+    // "InteliGen" written alone: every InteliGen generation with a datasheet (NT, NTC GC / BaseBox, 500, 500 G2, 4 200, 1000...), to be confirmed.
+    (key, k) => key === "INTELIGEN" && /^INTELIGEN(NTC?|NTCGC|NTCBASEBOX|\d{1,4}|500G2)$/.test(k),
     // bdk-ds-4 (Khoa/điều phối 22/11/2026): suppliers' short names of ComAp's own order codes ("IG-NT GC", "IG-NTC-BB", IG500, IG1000)
     // take the datasheet of that InteliGen, to be confirmed (IG200 is not mapped: InteliGen 200 and InteliGen4 200 are two products).
-    (key, k) => ({ IGNT: "INTELIGENNT", IGNTCBB: "INTELIGENNTC", IG500: "INTELIGEN500", IG1000: "INTELIGEN1000" })[key] === k,
+    (key, k) => ({ IGNT: "INTELIGENNT", IGNTCGC: "INTELIGENNTCGC", IGNTCBB: "INTELIGENNTCBASEBOX", IG500: "INTELIGEN500", IG1000: "INTELIGEN1000" })[key] === k,
+    // comap-tach-doi (Khoa duyệt 14/12/2026): "InteliGen NTC" / "IG-NTC" written without GC or BaseBox → both, to be confirmed (two
+    // products, two datasheets: not one key any more); "InteliGen4" / "InteliGen 4" without 200 → InteliGen4 200. InteliGen 500 written
+    // alone is InteliGen 500 itself, never 500 G2 (two products); InteliGen 200 is never InteliGen4 200.
+    (key, k) => (key === "INTELIGENNTC" && /^INTELIGENNTC(GC|BASEBOX)$/.test(k)) || (key === "INTELIGEN4" && k === "INTELIGEN4200"),
     // "InteliLite 4", "InteliMains", "InteliSys" written without a model: every datasheet of that family, to be confirmed.
     (key, k) => (key === "INTELILITE4" && /^INTELILITE4(AMF|MRS)\d+$/.test(k)) || (key === "INTELIMAINS" && /^INTELIMAINS(NTC?|\d{1,4})$/.test(k)) || (key === "INTELISYS" && /^INTELISYS(NTC?|GAS|\d{1,4})$/.test(k)),
   ];
@@ -749,13 +757,23 @@
   // khoá doc biết, `has(k)` = doc k có số. → { keys: [khoá doc], gen: true khi là đời NCC không ghi (cần hỏi lại) }.
   // Nhiều đời có số thì trả HẾT (bên gọi liệt kê, không tự chọn); rỗng = chưa có datasheet.
   const ctlAlias = (key) => String(key || "").replace(/MK2$/, "MKII").replace(/MK3$/, "MKIII");
+  // Tên ComAp ghi không đời mà ComAp có NHIỀU đời khác chức năng (comap-tach-doi, Khoa duyệt 14/12/2026, nghiem-thu/manual-comap.md
+  // câu 6): "AMF25" / "InteliLite AMF25" (và AMF20) là một trong InteliLite AMF25 (SW 1.9, không có số 4), InteliLite 4 AMF25,
+  // InteliLite NT AMF25. Không chọn đời nào, KỂ CẢ khi hệ thống chỉ có datasheet của một đời: "cần xác nhận đời", không chấm bằng số
+  // của đời khác (bot: ctlGenChecks của config-bot.mjs; trang: liệt kê như nhiều đời). Danh sách tường minh; khoá → tên các đời.
+  const CTL_MANY_GEN = Object.fromEntries(["AMF25", "AMF20"].flatMap((m) => {
+    const gens = [`InteliLite ${m} (SW 1.9, không có số 4)`, `InteliLite 4 ${m}`, `InteliLite NT ${m}`];
+    return [[m, gens], [`INTELILITE${m}`, gens]];
+  }));
+  const ctlManyGen = (key) => CTL_MANY_GEN[String(key || "")] || null;
   function ctlDocsOf(key, keys, has) {
     if (!key) return { keys: [], gen: false };
-    if (has(key)) return { keys: [key], gen: false };
+    const many = ctlManyGen(key);
+    if (has(key) && !many) return { keys: [key], gen: false };
     const a = ctlAlias(key);
     if (a !== key && has(a)) return { keys: [a], gen: false };
     const gens = [...new Set([...keys].filter((k) => k !== key && GENERATION.some((g) => g(key, k)) && has(k)))].sort();
-    return { keys: gens, gen: gens.length > 0 };
+    return { keys: gens, gen: gens.length > 0, ...(many ? { many } : {}) };
   }
   // Mọi khoá có thể là doc của `key` (trước khi biết doc nào có số): khoá đó, cách viết MKII / MKIII, các đời theo GENERATION.
   function ctlDocCandidates(key, keys) {
@@ -811,13 +829,47 @@
   // Nhóm gộp làm tròn: nhãn của mỗi giá trị và của các cách nguồn ghi.
   const labelled = (c, label, text, num) => c && { ...c, values: c.values.map((v) => ({ ...v, label: label(v.n, num), ...(v.members ? { written: v.members.map((m) => ({ label: label(m.n, num), suppliers: m.suppliers })) } : {}) })), text: text(c, num) };
 
+  // ---------- Số của hãng ↔ số nhà cung cấp (man-dong-co-chinh-hang, Khoa 14/12/2026) ----------
+  // "Chính hãng" = định nghĩa SẴN CÓ của bản chuẩn: cờ `maker` của mục (spec-standard.mjs isPartMaker: NCC vai engine_maker, model
+  // chưa rõ hãng hoặc hãng của model là hãng của NCC; tờ "Datasheet:" NCC tổ máy lưu lại không tính; nguồn MAKER_EXCLUDE không
+  // tính) và `makers` của doc (id các NCC hãng đó). Trang không tự suy NCC nào là hãng.
+  // makerSplit: các trường `names` của một dòng bản chuẩn → { mk, ncc } (cùng dạng `fields`, đưa thẳng vào groupOf). Mục có cờ:
+  // phần hãng = `ids` ∩ makers, phần NCC = `ids` còn lại (cùng số ghi bởi cả hãng lẫn NCC thì có ở CẢ hai bên); mục không cờ (kể
+  // cả giá trị một nguồn internet) chỉ ở phần NCC. Mục có cờ mà thiếu `ids` → null (không tách được, trang giữ cách hiện cũ).
+  function makerSplit(fields, names, makers) {
+    const mk = {}, ncc = {}, put = (o, f, it) => (o[f] ||= []).push(it);
+    for (const f of names) for (const it of Array.isArray(fields && fields[f]) ? fields[f] : []) {
+      if (!it || typeof it !== "object" || !it.maker) { put(ncc, f, it); continue; }
+      if (!Array.isArray(it.ids)) return null;
+      const own = it.ids.filter((id) => makers.has(id)), rest = it.ids.filter((id) => !makers.has(id));
+      if (!own.length) { put(ncc, f, it); continue; }
+      const { maker, ...plain } = it;
+      put(mk, f, { ...plain, ids: own, suppliers: own.length });
+      if (rest.length) put(ncc, f, { ...plain, ids: rest, suppliers: rest.length });
+    }
+    return { mk, ncc };
+  }
+  // Đường cũ (giá trị catalog `{ value, label, rows, suppliers: [id] }`, không có cờ): giá trị có NCC hãng → phần hãng (chỉ các id
+  // hãng), phần NCC = các id còn lại. Nguồn MAKER_EXCLUDE không tách được ở đây (giá trị catalog không mang số nguồn): NCC hãng có
+  // nguồn khác của model được tính là hãng ở mọi giá trị nó ghi.
+  function makerSplitOld(values, makers) {
+    const mk = [], ncc = [];
+    for (const v of Array.isArray(values) ? values : []) {
+      const ids = Array.isArray(v && v.suppliers) ? v.suppliers : [], own = ids.filter((id) => makers.has(id)), rest = ids.filter((id) => !makers.has(id));
+      if (own.length) mk.push({ ...v, suppliers: own });
+      if (rest.length || !own.length) ncc.push({ ...v, suppliers: rest });
+    }
+    return { mk, ncc };
+  }
+
   // Một nhóm của một doc → null | { values (mỗi giá trị kèm `label` để hiện, `written` = các cách nguồn ghi khi gộp), top,
   // text, layouts?, note? }. `unread` = khoá `unread` của dòng bản chuẩn (chỉ nhóm dung tích dùng).
-  function groupOf(name, fields, num = String, unread = null) {
+  // `opts.part`: `fields` là một phần đã tách (makerSplit), xem powerOf.
+  function groupOf(name, fields, num = String, unread = null, opts = {}) {
     if (name === "cyl") { const c = cylOf(fields); return c && { ...c, values: c.values.map((v) => ({ ...v, label: String(v.n) })), text: cylText(c) }; }
     if (name === "compr") return labelled(comprOf(fields), comprLabel, comprText, num);
     if (name === "speed") { const c = speedOf(fields); return c && { ...c, values: c.values.map((v) => ({ ...v, label: speedLabel(v.n) })), text: speedText(c) }; }
-    if (name === "power") return powerOf(fields);
+    if (name === "power") return powerOf(fields, { part: !!opts.part });
     if (name === "ratings") return ratingsOf(fields);
     if (name === "ctl") return ctlOf(fields);
     if (GROUPS[name] && GROUPS[name].fig) return figOf(fields && fields[GROUPS[name].fig], num);
@@ -865,10 +917,10 @@
     return out;
   }
 
-  const api = { GROUPS, FIG_GROUPS, figOf, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, windingMeets, CTL_SECTIONS, CTL_FIELDS, PROT_CANON, PROT_SIDE, PROT_SUBS, IO_KINDS, protCanonOf, protCanonAll, ctlOf, groupOf,
+  const api = { GROUPS, FIG_GROUPS, figOf, makerSplit, makerSplitOld, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, windingMeets, CTL_SECTIONS, CTL_FIELDS, PROT_CANON, PROT_SIDE, PROT_SUBS, IO_KINDS, protCanonOf, protCanonAll, ctlOf, groupOf,
     READERS, WEB_READERS, STAMP_ID, stampCheck,
     BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, comprFit, comprVerdictOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
   // to-may-bdk: dòng riêng (không sửa dòng `api`, nhánh khác cũng sửa dòng đó).
-  Object.assign(api, { GENERATION, ctlDocsOf, ctlDocCandidates, ctlAlias });
+  Object.assign(api, { GENERATION, ctlDocsOf, ctlDocCandidates, ctlAlias, CTL_MANY_GEN, ctlManyGen });
   root.GenbidSpecStd = api;
 })(typeof globalThis !== "undefined" ? globalThis : this);
