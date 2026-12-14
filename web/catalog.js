@@ -3020,10 +3020,47 @@
       let f = fuelFrom(sg, o.line || `| ${o.genset || ""}`);
       if (f && f.from === "A" && fuelASkip(s.id, s.specTables[o.table])) f = null; // engine code clashing with a gas set elsewhere: empty
       f = f || fuelPage(s.id, o, s.specTables[o.table]?.header?.[0]) || (!gasSign(sg) && fuelEngine(o));
+      // winco n1003 "Spec Sheet" (VANGUARD 3564, read by ENGINE_LINES, not by the winco reader): WINCO_GASOLINE as for the other sheets.
+      if (!f && s.id === "winco" && o.kind === "engine" && wincoGasoline(s.specTables[o.table])) f = { fuel: "gasoline", from: "K", why: WINCO_GASOLINE_WHY };
       if (f) { o.fuel = f.fuel; o.fuelFrom = f.from; o.fuelWhy = f.why; }
     }
     if (notes) silentRows(s, out, notes, note);
-    return sheetConfigs(s, powerDoubts(s, titleGensets(s, meccaFreq(s, altMakeAsk(mergeRepeats(splitEngineCells(s, namedPower(s, tableDrops(s, rowExceptions(s, comboCyls(s, headingDoubts(s, headerVolts(s, columnSpecs(s, out, note), note)), note), note), note), note), note)))))), note);
+    const done = powerDoubts(s, titleGensets(s, meccaFreq(s, altMakeAsk(mergeRepeats(splitEngineCells(s, namedPower(s, tableDrops(s, rowExceptions(s, comboCyls(s, headingDoubts(s, headerVolts(s, columnSpecs(s, out, note), note)), note), note), note), note), note))))));
+    return sheetConfigs(s, fdkSetNames(s, done, note), note);
+  }
+  // fdk-energy: the sheet's set and the web row's set are ONE set (fdk-ghep-ten, Khoa duyệt 13/12/2026; nghiem-thu/pdf-dot-1a-tiep.md
+  // câu 1 nhánh dieu-phoi): the sheet prints "FDK-CG250/H1", the web table "CG250-H1 CONTACT" (catalog-a reads "CG250-H1"). A sheet
+  // record (a `parts` table, fdkFDK) takes the web row's set name when, with the "FDK-" before the sheet's name left out and every
+  // "/" read as "-" on both sides, the letters and digits are the same word for word AND the web row of that name has the sheet's
+  // engine (keyOf). Another engine, no web name, or two web names that fit: the sheet keeps its own name (noted). The sheet's name
+  // as printed stays in `sheetGenset`. A rule of this supplier only (an explicit exception), not of any other sheet.
+  const FDK_SET = (g) => String(g).replace(/^FDK-/, "").replace(/\//g, "-");
+  function fdkSetNames(s, list, note) {
+    if (s.id !== "fdk-energy") return list;
+    const parts = new Set();
+    (s.specTables || []).forEach((t, ti) => { const f = sheetFormatOf(s, t); if (f && f.parts) parts.add(ti); });
+    if (!parts.size) return list;
+    const web = new Map();
+    for (const o of list) {
+      // (web rows only: an old "Datasheet: Download" table, n1026, names its set "FDK-CG700/H1" too)
+      if (o.kind !== "engine" || !o.genset || parts.has(o.table) || /^Datasheet:/.test(String(s.specTables[o.table]?.title || ""))) continue;
+      const k = FDK_SET(o.genset);
+      if (!web.has(k)) web.set(k, new Map());
+      const m = web.get(k);
+      if (!m.has(o.genset)) m.set(o.genset, new Set());
+      m.get(o.genset).add(keyOf(o.model));
+    }
+    const name = new Map();
+    for (const o of list) {
+      if (o.kind !== "engine" || !parts.has(o.table) || !o.genset || name.has(o.table)) continue;
+      const t = s.specTables[o.table], w = web.get(FDK_SET(o.genset));
+      if (!w) continue;
+      const fit = [...w].filter(([, ks]) => ks.has(keyOf(o.model))).map(([g]) => g);
+      if (fit.length === 1) { name.set(o.table, fit[0]); note(t, o.table, o.row ?? null, "tờ fdk: cùng tổ máy với dòng web (bỏ FDK-, / là -, cùng động cơ), lấy tên web", `${o.genset} → ${fit[0]} (${o.model})`); }
+      else if (fit.length > 1) note(t, o.table, o.row ?? null, "tờ fdk: hai tên web cùng chữ, không ghép", `${o.genset}: ${fit.join(" / ")}`);
+      else note(t, o.table, o.row ?? null, "tờ fdk: tên web cùng chữ nhưng khác động cơ, không ghép", `${o.genset} ${o.model} / web ${[...w].map(([g, ks]) => `${g} ${[...ks].join("+")}`).join("; ")}`);
+    }
+    return name.size ? list.map((o) => (name.has(o.table) ? { ...o, genset: name.get(o.table), sheetGenset: o.genset } : o)) : list;
   }
   // PDF câu 8 (d), Khoa 13/12/2026: the sheet (a `parts` format of SHEET_FORMATS) of a set the web writes in ONE row with the sheet's
   // engine AND another code ("| HC-BD350 | 350 | 320 | WP10D320E200 6M16G350/5 |", "4M10G83/6 WP4.1D95E201", "6M33G8D3/5
@@ -4433,6 +4470,191 @@
     o.rows = rows();
     return o;
   };
+  // fg-wilson, the "Output Ratings / Ratings and Performance Data" sheets (Khoa duyệt tải 13/12/2026; pdf-edge): one set, its 50 Hz and /
+  // or 60 Hz ratings side by side. A figure row is "label, unit (US unit), figure (US figure)" once per frequency the sheet rates; the PDF
+  // text breaks such a row at any space ("| Total Oil Capacity: | l (US" + "| gal) | 4.9 (1.3)", "| 50 Hz Standby | l/hr (US gal/hr)" + "| - |
+  // 2.8 (0.7) | …"), so a row is matched over the line breaks from its label on (`S`) and every line it runs over is kept. The figure is the
+  // metric one as written, its unit the metric part of the unit the row writes (`unitCell`); the US figure is not read, nothing converted.
+  // Frequency: the ratings block of page 1 ("| kVA | 6.8 | 7.5" / "230 V, 50 Hz" / "| kW | 6.8 | 7.5") says which of 50 / 60 Hz the sheet
+  // rates. A row with one figure per rated frequency is read in that order; a row with fewer figures than frequencies does not say whose
+  // the figure is: not read (note). Two frequencies: the 50 Hz figures are the sheet's record, the 60 Hz ones a second record (`also`:
+  // power, engine output, air and exhaust figures; NOT fuel: the standard's fuel fields have no frequency to tell 50 from 60 Hz).
+  // The set's name: the line the sheet repeats on its pages, without its note "(Skid)" / "_50Hz" ("P26-3S_50Hz").
+  // Not read: "Total Harmonic content" (no load written: the standard has no-load and linear-load THD apart), short circuit and
+  // reactance tables (columns by voltage), BMEP, heat, weights of the engine alone, "Battery Charger Amps" (the sheet does not say whose: the
+  // engine's alternator or a mains charger).
+  // `drop` (điều phối 13/12/2026 theo hoan-tat-3-pr câu a, chờ Khoa chốt): a compression ratio of a sheet that DIFFERS from every
+  // other source of the same engine and lets ruled-out rows back into the suggestions (186 rows, 6 runs) is left out, no figure
+  // written; the sheet's line stays in rows / sources. Word for word: the set, the engine, the sheet's line, the other sources.
+  const FGW_COMPR_DROP = [
+    [1030, "P90-3S", "1104C-44TAG2", "| Compression Ratio | 18.3:1", "18.23 / 18.2 (23 nguồn của 16 NCC, vd depco-power #2431, fdk-energy #1086, voltgent #1171, westinpower #1147)"],
+    [1032, "P110-3", "1104C-44TAG2", "| Compression Ratio | 18.3:1", "18.23 / 18.2 (23 nguồn của 16 NCC, vd depco-power #2431, fdk-energy #1086, voltgent #1171, westinpower #1147)"],
+    [1065, "P2500-1P", "4016-61TRG3X", "| Compression Ratio | 13.0:1", "12.8:1 (pauway-tianjin #1247)"],
+  ].map(([n, genset, engine, line, others]) => ({ genset, engine, keys: ["compr"], khoa: "điều phối 13/12/2026 (hoan-tat-3-pr câu a)",
+    why: `[fg-wilson n${n}] tờ ghi "${line}"; nguồn khác ghi ${others}: hai nguồn khác nhau, bỏ ô nén của tờ, không ghi số thay` }));
+  SHEET_FORMATS.push({ supplierId: "fg-wilson", format: "fgWilson", parts: true, title: /^Datasheet: PE?\d\S*( \(High Voltage\))?$/, drop: FGW_COMPR_DROP,
+    shape: { vreg: /^\+\/- \d+(\.\d+)?$/, excit: /^MAUX \(auxiliary\)$/, pf: /^(1|0\.\d+)$/, cyl: /^\d{1,2} (VEE|60deg Vee)$/, voltage: /^\d+\.\d+kV$/ } });
+  SHEET_PICK.fgWilson = (lines) => {
+    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    const di = L.findIndex((l) => l === "Ratings and Performance Data");
+    if (di < 0 || !L.some((l) => /FG Wilson/.test(l))) return null;
+    const bare = (l) => l.replace(/ ?\(Skid\)$| ?_(50|60)Hz$/, ""), NAME = /^PE?\d+(\.\d+)?-\d+[A-Z]*$/;
+    const at = L.map((l, i) => (NAME.test(bare(l)) ? i : -1)).filter((i) => i >= 0);
+    if (!at.length || new Set(at.map((i) => bare(L[i]))).size !== 1) return null;
+    // "Optional Alternator (10.5kV High Voltage)" under the name: the set the maker's page names "PE2500-2 (High Voltage)"; its low-voltage
+    // sheet prints the same "PE2500-2" (the record's line is then this one, or mergeRepeats folds the two sheets).
+    const hv = L.findIndex((l) => /^(\| )?Optional Alternator \([\d.]+kV High Voltage\)$/.test(l));
+    o.genset = bare(L[at[0]]) + (hv >= 0 ? " (High Voltage)" : ""); o.setLine = L[hv >= 0 ? hv : at[0]];
+    keep(hv);
+    keep(at[0]); if (at.length > 1) keep(at[1]);
+    keep(di); keep(L.findIndex((l) => /FG Wilson/.test(l)));
+    const T = L.join("\n"), S = "[\\s|]*", starts = [];
+    L.reduce((p, l) => { starts.push(p); return p + l.length + 1; }, 0);
+    const lineAt = (p) => { let i = 0; while (i + 1 < starts.length && starts[i + 1] <= p) i++; return i; };
+    const esc = (s) => s.replace(/[.*+?^${}()|[\]\\/]/g, "\\$&").replace(/ /g, S);
+    const NUM = "\\d+(?:,\\d{3})*(?:\\.\\d+)?";
+    // A match from a line's start; the lines it runs over are kept.
+    const find = (re, from = 0) => { const r = new RegExp(`^(?:\\| )?${re}`, "gm"); r.lastIndex = from; return r.exec(T); };
+    const keepOf = (m) => { const end = m.index + m[0].replace(/[\s|]+$/, "").length - 1; for (let i = lineAt(m.index), z = lineAt(end); i <= z; i++) keep(i); };
+    const one = (re) => { const m = find(`${re}${S}$`); if (!m) return null; keepOf(m); return m[1]; };
+    // The ratings block: the level columns the head names ("Prime | Standby", P2500-1P "Prime" alone), then kVA / "<volts> V, <Hz> Hz" / kW
+    // lines, the voltage between the two or before kVA ("| 400/230V, 50 Hz | kVA | 2500" / "| kW | 2000"): as many figures as levels.
+    const hz = [], power = {}, volt = {};
+    const head = find(`Voltage, Frequency${S}(Prime|Standby)(?:${S}(Standby))?$`);
+    if (!head) return null;
+    keepOf(head);
+    const lv = [head[1], head[2]].filter(Boolean).map((x) => x.toLowerCase()), V = "([\\d./ ]+? ?k?V)(?: \\(HV\\))?, (50|60) Hz", nums = `((?: \\| ${NUM}){${lv.length}})`;
+    const block = new RegExp(`^(?:\\| kVA${nums}\\n(?:\\| )?${V}|\\| ${V} \\| kVA${nums})\\n\\| kW${nums}$`, "gm");
+    for (const m of T.slice(0, starts[di]).matchAll(block)) {
+      const f = +(m[3] || m[5]), n = (x) => x.split("|").slice(1).map((y) => +y.replace(/,/g, "")), kva = n(m[1] || m[6]), kw = n(m[7]);
+      if (hz.includes(f)) return null;
+      hz.push(f); volt[f] = (m[2] || m[4]).trim();
+      power[f] = Object.fromEntries(lv.map((k, i) => [k, { kVA: kva[i], kW: kw[i] }]));
+      keepOf(m);
+    }
+    if (!hz.length) return null;
+    hz.sort((a, b) => a - b);
+    const by = Object.fromEntries(hz.map((f) => [f, []])), main = hz[0];
+    // The columns of the sheet's figure rows: 50 | 60 Hz when its speed row writes both (then page 1 may rate 50 Hz only, "P55-3_50Hz":
+    // the 60 Hz column is not read, no rating goes with it), else the one frequency rated.
+    const sp = find(`Engine Speed(?:: RPM)?${S}rpm((?:${S}\\d{4}(?!\\d))+)`), rpm = sp ? sp[1].match(/\d{4}/g) : [];
+    const cols = rpm.join() === "1500,1800" ? [50, 60] : hz;
+    const both = (sp) => hz.forEach((f) => by[f].push({ ...sp }));
+    const pfv = one("Ratings at (\\d(?:\\.\\d+)?) power factor\\.");
+    if (pfv) both({ key: "pf", label: "Ratings at … power factor", value: pfv });
+    for (const f of hz) by[f].push({ key: "voltage", label: "Voltage, Frequency", value: volt[f] });
+    // A figure row: the figures "n (m)" after the label and its unit, in the row's order.
+    const VAL = `(${NUM}|-)${S}\\(${S}(?:${NUM}|-)${S}\\)`;
+    const figs = (label, unit, from = 0, val = VAL) => {
+      const m = find(`${esc(label)}:?${S}${unit ? esc(unit) : ""}((?:${S}${val}(?![\\d.%]|${S}Hz))+)`, from);
+      if (!m) return null;
+      return { m, v: [...m[1].matchAll(new RegExp(val, "g"))].map((x) => x[1]) };
+    };
+    const OPT = `(${NUM})(?:${S}\\(${S}(?:${NUM}|-)${S}\\))?`; // "| Length | mm | 6038" (P2500-1P writes no US figure)
+    const single = (key, label, unit, unitCell, more = {}) => {
+      const r = figs(label, unit, 0, OPT);
+      if (!r) return;
+      if (r.v.length !== 1) { o.notes.push(["dòng nhiều số: không đọc", key, r.v.join(" / ")]); return; }
+      keepOf(r.m);
+      by[main].push({ key, label, value: r.v[0], unitCell, ...more });
+    };
+    const perHz = (key, label, unit, unitCell, tag = (l) => l, from = 0, val = VAL, only = hz) => {
+      const r = figs(label, unit, from, val);
+      if (!r) return;
+      // One figure on a sheet that rates one frequency is that frequency's (checked by the position of the figure under "50 Hz | 60 Hz" on
+      // every sheet stored: pdf-edge 13/12/2026); one figure where two are rated: not known whose.
+      const C2 = r.v.length === 1 && hz.length === 1 ? hz : cols;
+      if (r.v.length !== C2.length) { o.notes.push(["số cột khác số tần số của tờ: không biết của tần số nào", key, `${label}: ${r.v.join(" / ")}`]); return; }
+      keepOf(r.m);
+      C2.forEach((f, k) => { if (r.v[k] !== "-" && hz.includes(f) && only.includes(f)) by[f].push({ key, label: tag(label, f), value: r.v[k], unitCell }); });
+    };
+    const inHz = (l, f) => `${l} (${f} Hz)`;
+    // Sizes: three rows, one value (as boreStroke joins bore and stroke).
+    const sz = ["Length", "Width", "Height"].map((w) => figs(w, "mm", 0, OPT));
+    if (sz.every((r) => r && r.v.length === 1)) { sz.forEach((r) => keepOf(r.m)); const c = sz.map((r) => r.v[0]); by[main].push({ key: "dims", label: "Length, Width, Height (L × W × H)", value: c.join(" × "), unitCell: "mm", joinedCells: c }); }
+    single("weight", "Weight (Dry)", "kg", "kg"); single("weight", "Weight (Wet)", "kg", "kg");
+    const amb = one("Designed to operate in ambient conditions (up to \\d+°C \\(\\d+°F\\))\\.");
+    if (amb) by[main].push({ key: "ambient", label: "Designed to operate in ambient conditions", value: amb });
+    const ol = L.findIndex((l) => /this model can supply 10% overload power for 1 hour in 12 hours\.$/.test(l));
+    if (ol >= 0) { keep(ol); by[main].push({ key: "overload", label: "Prime Rating", value: "10% overload power for 1 hour in 12 hours" }); }
+    const std = L.findIndex((l) => /^The equipment meets the following standards: .+\.$/.test(l));
+    if (std >= 0) { keep(std); by[main].push({ key: "standards", label: "The equipment meets the following standards", value: L[std].replace(/^.*?: /, "").replace(/\.$/, "") }); }
+    // Page 2: makes and models.
+    const cell = (label) => { const i = L.findIndex((l, k) => k > di && new RegExp(`^\\| ${esc(label)}:? \\| [^|]+$`).test(l)); return i < 0 ? null : { i, v: cellsOf(L[i])[1] }; };
+    const eb = cell("Engine Make"), em = cell("Engine Model"), ab = cell("Alternator Make"), am = cell("Alternator Model"), cp = cell("Control Panel"), cb = cell("Circuit Breaker Type");
+    if (!em) return null;
+    o.engine = em.v; o.line = L[em.i]; keep(em.i);
+    if (eb) { o.brand = eb.v; keep(eb.i); }
+    if (am) { keep(am.i); if (ab) keep(ab.i); o.alt = { model: am.v, brand: ab ? ab.v : "", specs: [] }; }
+    if (cp) { keep(cp.i); o.ctl = { label: "Control Panel", value: cp.v }; }
+    if (cb) { keep(cb.i); by[main].push({ key: "breaker", label: "Circuit Breaker Type", value: cb.v }); }
+    single("tank", "Fuel Tank Capacity", "litres (US gal)", "L");
+    const ti = L.findIndex((l) => /^\| Engine Technical \| Data$|^Engine Technical Data$/.test(l)), pi = L.findIndex((l, i) => i > ti && /^(\| )?Engine Performance\b/.test(l));
+    const word = (label) => { const i = L.findIndex((l, k) => k > ti && k < pi && new RegExp(`^\\| ${esc(label)} \\| [^|]+$`).test(l)); return i < 0 ? null : { i, v: cellsOf(L[i])[1] }; };
+    if (ti >= 0 && pi > ti) {
+      keep(ti); keep(pi);
+      const put = (key, label, w, more = {}) => { if (w) { keep(w.i); by[main].push({ key, label, value: w.v, ...more }); } };
+      const cy = word("No. of Cylinders"), al = word("Alignment");
+      if (cy && al) { keep(cy.i); keep(al.i); by[main].push({ key: "cyl", label: "No. of Cylinders, Alignment", value: `${cy.v} ${al.v}`, joinedCells: [cy.v, al.v] }); } else put("cyl", "No. of Cylinders", cy);
+      put("engType", "Cycle", word("Cycle"));
+      const b = figs("Bore", "mm (in)", starts[ti]), s = figs("Stroke", "mm (in)", starts[ti]);
+      if (b && s && b.v.length === 1 && s.v.length === 1) { keepOf(b.m); keepOf(s.m); by[main].push({ key: "bore", label: "Bore × Stroke", value: `${b.v[0]} × ${s.v[0]}`, unitCell: "mm", joinedCells: [b.v[0], s.v[0]] }); }
+      // "TURBOCHARGED AIR TO AIR CHARGE COOLED": the PDF text breaks the cell into "| AIR | TO" "| AIR | CHARGE COOLED".
+      const ind = find(`Induction${S}(NATURALLY ASPIRATED|TURBOCHARGED)((?:${S}AIR${S}TO${S}(AIR|WATER)${S}CHARGE${S}COOLED)?)${S}$`, starts[ti]);
+      if (ind) { keepOf(ind); by[main].push({ key: "asp", label: "Induction", value: ind[1] }); if (ind[2]) by[main].push({ key: "aircool", label: "Induction", value: `AIR TO ${ind[3]} CHARGE COOLED` }); }
+      put("cooling", "Cooling Method", word("Cooling Method"));
+      put("gov", "Governing Type", word("Governing Type"));
+      put("compr", "Compression Ratio", word("Compression Ratio"));
+      // "61.1 (3730)": a litre figure with one decimal is left empty, the rule `litreRounded` of LABEL_SPEC_SHEETS (soát #1604 lỗi 2:
+      // "61.1" < HSMT "≥ 61.123 L" dropped 5016-E61TRG3); bore × stroke stays.
+      const d0 = by[main].length;
+      single("disp", "Displacement", "L (cu. in)", "L");
+      const dsp = by[main][d0];
+      if (dsp && dsp.key === "disp" && litreRounded(dsp.value)) { by[main].splice(d0, 1); o.notes.push(["dung tích ghi tròn một chữ số: để trống", "disp", `${dsp.label} ${dsp.value}`]); }
+      put("elecv", "Engine Technical Data: Voltage", word("Voltage"));
+    }
+    // The speed row of each frequency, then the outputs at that speed.
+    const rpmOk = rpm.length === cols.length;
+    if (rpmOk) { keepOf(sp); cols.forEach((f, k) => by[f]?.push({ key: "speed", label: "Engine Speed", value: rpm[k], unitCell: "rpm" })); }
+    else if (rpm.length) o.notes.push(["số cột khác số tần số của tờ: không biết của tần số nào", "speed", rpm.join(" / ")]);
+    for (const lvl of ["Prime", "Standby"]) perHz("engPower", `Gross Engine Power ${lvl}`, "kW (hp)", "kW", (l, f) => `${l} (${f} Hz${rpmOk ? `, ${rpm[cols.indexOf(f)]} rpm` : ""})`);
+    // Fuel: "Fuel Consumption at | 110 % Load | 100 % Load | 75 % Load | 50 % Load", a row per frequency and level (a figure per
+    // load, "-" for none). Prime first: the first figure of a load is the one compared.
+    const fh = find(`Fuel Consumption at((?:${S}\\d{2,3}${S}%${S}Load){3,4})`);
+    if (fh) {
+      keepOf(fh);
+      const loads = fh[1].match(/\d{2,3}/g).map(Number);
+      for (const lvl of ["Prime", "Standby"]) {
+        const r = figs(`${main} Hz ${lvl}`, "l/hr (US gal/hr)", fh.index, `(${NUM}|-)(?:${S}\\(${S}(?:${NUM}|-)${S}\\))?`);
+        if (!r) continue;
+        if (r.v.length !== loads.length) { o.notes.push(["dòng tiêu hao không đủ số cột tải: không đọc", "fuel", r.v.join(" / ")]); continue; }
+        keepOf(r.m);
+        [["fuel", 100], ["fuel75", 75], ["fuel50", 50]].forEach(([key, ld]) => { const v = r.v[loads.indexOf(ld)]; if (v && v !== "-") by[main].push({ key, label: `${main} Hz ${lvl}: Fuel Consumption at ${ld} % Load`, value: v, unitCell: "l/hr" }); });
+      }
+    }
+    for (const lvl of ["Prime", "Standby"]) perHz("intakeAir", `Combustion Air Flow ${lvl}`, "m³/min (cfm)", "m³/min", inHz);
+    perHz("coolant", "Cooling System Capacity", "l (US gal)", "l", (l) => l, 0, VAL, [main]);
+    perHz("coolAir", "Radiator Cooling Airflow", "m³/min (cfm)", "m³/min", inHz);
+    single("oil", "Total Oil Capacity", "l (US gal)", "l");
+    perHz("backPress", "Maximum Allowable Back Pressure", "kPa (in Hg)", "kPa", inHz);
+    for (const lvl of ["Prime", "Standby"]) perHz("exhFlow", `Exhaust Gas Flow: ${lvl}`, "m³/min (cfm)", "m³/min", inHz);
+    for (const lvl of ["Prime", "Standby"]) perHz("exhTemp", `Exhaust Gas Temperature: ${lvl}`, "°C (°F)", "°C", inHz);
+    // The alternator's own lines, from "Alternator Physical Data" to its performance tables.
+    const a0 = L.findIndex((l) => /^\| Alternator Physical \| Data$|^Alternator Physical Data$/.test(l));
+    let a1 = L.findIndex((l, i) => i > a0 && /Alternator Performance/.test(l)); if (a1 < 0) a1 = L.length;
+    if (a0 >= 0 && o.alt) {
+      keep(a0);
+      const A = (key, label, v = /\S/, unitCell) => { const i = L.findIndex((l, k) => k > a0 && k < a1 && new RegExp(`^\\| ${esc(label)}:?(?: \\| (?:%|rpm))? \\| [^|]+$`).test(l) && v.test(cellsOf(l).pop())); if (i >= 0) { keep(i); o.alt.specs.push({ key, label, value: cellsOf(L[i]).pop(), ...(unitCell ? { unitCell } : {}) }); } };
+      A("bearing", "No. of Bearings", /^\d$/); A("insul", "Insulation Class", /^[A-Z]$/); A("pitch", "Winding Pitch", /^\d\/\d$/); A("wires", "Wires", /^\d+$/);
+      A("ip", "Ingress Protection Rating", /^IP/); A("excit", "Excitation System", /^[A-Z]/); A("avr", "AVR Model", /\d/);
+      A("overspeed", L.some((l) => /^\| Overspeed: rpm \|/.test(l)) ? "Overspeed: rpm" : "Overspeed", /^\d{4}$/, "rpm"); A("vreg", "Voltage Regulation: (Steady state)", /^\+\/- /, "%");
+      A("tif", "Wave Form NEMA = TIF", /^\d/); A("thf", "Wave Form IEC = THF", /^\d/, "%");
+    }
+    o.freq = main; o.power = power[main]; o.specs = by[main];
+    if (hz.length === 2) o.also = { freq: hz[1], power: power[hz[1]], specs: by[hz[1]] };
+    o.rows = rows();
+    return o;
+  };
   // winco (Winco, US): the maker's own spec sheets SP-nnn (70 PDFs, đọc 13/12/2026; test suppliers/winco-sheets.test.mjs). ONE sheet
   // gives SEVERAL records (`multi`: wincoRecords, not partsRecords): one per set name the sheet prints and per rating line, because a
   // sheet writes each voltage / phase its own watts ("| 120/240 1-PH | 1.0 | 90,000 | 90 | 375 | …", "| 277/480 3-PH | 0.8 | 103,500 | …"):
@@ -4483,6 +4705,9 @@
       1063: [H, M("GX160")], 1064: [H, M("GX390RT2X VCT2")], 1067: [H, M("GX630")], 1068: [H, M("GX630")], 1069: [H, M("GX630")], 1070: [H, M("iGX800")],
       1065: [B, M("VANGUARD 3864")], 1071: [B, M("VANGUARD 61G2")], 1072: [B, M("VANGUARD 6134")], 1073: [B, M("VANGUARD 6134")], 1077: [B, M("VANGUARD 61")],
       1078: [B, M("VANGUARD 6134")], 1079: [B, M("VANGUARD 61G2")], 1074: [V, M("61")], 1075: [V, M("61")],
+      // n1003 "Spec Sheet" (only an ENGINE_LINES engine record; soát #1641 câu a, Khoa duyệt 13/12/2026 "Vanguard = xăng"). Honda GC160
+      // (n1001 / n1002) is no GX / iGX: left without fuel.
+      1003: [B, M("VANGUARD 3564")],
     };
   })();
   const WINCO_GASOLINE_WHY = "QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng";
@@ -4696,6 +4921,167 @@
         const a = { ...base, kind: "alternator", model: alt.model, makes: am.map((m) => ({ ...m })), other: o.engine || null, specs: gsOf([...gen, ...o.altSpecs], "alternator") };
         if (WINCO_ALT_NO_FUEL[t.n] === alt.model) { delete a.fuel; delete a.fuelFrom; delete a.fuelWhy; }
         out.push(a);
+      }
+    }
+    return out;
+  }
+  // PDF đợt 4d, powerco-systems (Khoa duyệt 13/12/2026: the "Data-Sheet-PCS…" sheets replace the "Tìm NCC" tables n2001+ of the same
+  // URLs; test `pdf-dot-4d-powerco.test.mjs`, chữ ở nhánh `pdf-dot-4/tai`). ONE sheet, 2–4 sets in columns (`multi`, as winco, own
+  // records `powercoRecords`): one record per set × engine × frequency, each with the figures of its own column and frequency only.
+  //  - Power: "| PCS65P (PRIME) | 1104A-44TG1 | 65 | 52 | 74 | 59.2" under "| PowerCo | Perkins | 400-415 | 50hz | 480v | 60hz" (or 380-415; 50 Hz
+  //    kVA kW, 60 Hz kVA kW); a line of 4 cells with "| N/A | N/A" right under it has no 60 Hz figures. A level whose kW / kVA is no
+  //    pair (`fitPair`: PCS30P 60 Hz prime "24 | 27") or a prime over the standby of the same frequency (PCS910P 60 Hz) is left out.
+  //  - Engine block "| Generating Set Model: | PCS65P | …", "| Model: | 1104A-44TG1 | …": a line is read only when it has ONE cell a
+  //    column ("| Aspriation: | Natural" + "| Turbo charged | Turbo charged", "| Power at Flywheel: kw | 763 | 842" + "N/A": which cell
+  //    is whose is not known → not read, noted). A set takes the column of its engine code (keyOf; PCS8P–20P names the column
+  //    "PCS12P" over 403A-15G1, the power table "PCS13P"): the engine figures are the engine's. The frequency blocks open at
+  //    "| Engine Speed: | 1500rpm | …" (with "50 hz" / "60hz" above it when the sheet writes it: both must agree, 1500 ↔ 50, 1800 ↔ 60):
+  //    speed, "Maximum Continous / Standby | Power at Flywheel: kw", "Fuel Cons: L/hr" 100 / 75 / 50 % (110 % has no key; the column's
+  //    fuel of a frequency is left out when 110 ≥ 100 > 75 > 50 does not hold: PCS350P 60 Hz "87 | 88").
+  //  - Alternators "| Mecc Alte (UK) | ECP32-1L | …", "| Newage Stamford | …", "| Leroy Somer | …": the three makes are options, one
+  //    record each, only for the set whose name heads the column (no figures of the sheet are an alternator's own).
+  //  - Weight "| PCS65P | 1100 | 1840 | 740 | 1410" under "| Genset Models: | Net kg" (then L / W / H): the first cell only, for a line
+  //    naming the set exactly ("PCS12-15P", "PCS135P/140P", "PCS225/230P": none). Sizes, voltages, the controller (6120, 7320
+  //    "Standard supply above 750kVA") are not read; "18:2:1", "15:8:1", "16:1:1" are no ratio.
+  SHEET_FORMATS.push({ supplierId: "powerco-systems", format: "powercoPCS", multi: true, records: "powerco", title: /^Datasheet: PCS\d+P(?:, PCS\d+P)+$/ });
+  // Cells of a sheet that contradict every other source of the same engine (luật Khoa duyệt 13/12/2026: only that cell). Key: engine.
+  const POWERCO_DROP = {
+    "1103A-33TG2": { cyl: { cell: "4 In line", why: "[powerco 1103A-33TG2] tờ ghi 4 xi lanh, mọi nguồn khác của mã ghi 3 (và 105 x 127 × 4 = 4,4 L ≠ 3,3 L của chính tờ)" } },
+  };
+  SHEET_PICK.powercoPCS = (lines) => {
+    const all = lines.map((l) => String(l).trim());
+    const a = all.findIndex((l) => /^\| PowerCo \| \w+ \| (?:380|400)-415 \| 50hz \| 480v \| 60hz$/.test(l));
+    if (a < 0) return null;
+    const z0 = all.findIndex((l, i) => i > a && l === "ALTERNATOR MODELS");
+    if (z0 < 0) return null;
+    let z = z0;
+    while (z + 1 < all.length && /^\| (?:Mecc Alte \(UK\)|Newage Stamford|Leroy Somer) \| /.test(all[z + 1])) z++;
+    const L = all.slice(a, z + 1), notes = [], num = (x) => (/^\d+(?:\.\d+)?$/.test(x) ? +x : null);
+    const o = { rows: L, notes, ratings: [], make: cellsOf(L[0])[1] };
+    // Power table.
+    const sets = [];
+    for (let i = 1; i < L.length && !/RATING DEFINITIONS/.test(L[i]); i++) {
+      const c = cellsOf(L[i]), m = L[i].startsWith("|") && (c[0] || "").match(/^(PCS\d+P) \((PRIME|STANDBY|PRIME ONLY)\)$/);
+      if (!m) continue;
+      let f60 = c.slice(4, 6);
+      if (c.length === 4 && L[i + 1] === "| N/A | N/A") f60 = ["N/A", "N/A"];
+      else if (c.length !== 6) { notes.push(["dòng công suất không đủ ô", "power", L[i]]); continue; }
+      let s = sets.find((x) => x.genset === m[1] && keyOf(x.engine) === keyOf(c[1]));
+      if (!s) sets.push((s = { genset: m[1], engine: c[1], line: L[i], lines: {} }));
+      s.lines[m[2] === "STANDBY" ? "standby" : "prime"] = { line: L[i], 50: [c[2], c[3]], 60: f60 };
+    }
+    // Engine block: the columns, and a column line read only with one cell a column.
+    const gi = L.findIndex((l) => /^\| Generating Set Model: \| /.test(l));
+    const cols = gi < 0 ? [] : cellsOf(L[gi]).slice(1), k = cols.length;
+    const colLine = (re, from, to) => {
+      for (let i = from; i < to; i++) {
+        if (!L[i].startsWith("|") || !re.test(cellsOf(L[i])[0])) continue;
+        const c = cellsOf(L[i]);
+        if (c.length - 1 !== k) { notes.push(["dòng của bảng cột không đủ một ô mỗi cột: không đọc", c[0], L[i]]); return null; }
+        return { i, label: c[0], v: c.slice(1) };
+      }
+      return null;
+    };
+    const ai = L.indexOf("ALTERNATOR MODELS");
+    const models = gi < 0 ? null : colLine(/^Model:$/, gi, ai), makers = gi < 0 ? null : colLine(/^Engine Manufacturer:$/, gi, ai);
+    o.cols = cols; o.engines = models ? models.v : [];
+    o.makers = makers ? makers.v : [];
+    const common = cols.map(() => []);
+    if (models) {
+      const one = (key, re, shape, unit) => { const x = colLine(re, gi, ai); if (x) x.v.forEach((v, j) => { if (shape.test(v)) common[j].push({ key, label: x.label, value: v, ...(unit ? { unitCell: unit } : {}) }); else if (v !== "N/A") notes.push(["ô không đúng dạng: không đọc", key, `${cols[j]}: ${v}`]); }); };
+      one("cyl", /^Number of Cylinder:$/, /^(?:\d{1,2} In line|60° \d{1,2} VEE)$/);
+      one("disp", /^Displacement:$/, /^\d+(?:\.\d+)? Litre$/);
+      one("bore", /^Bore\/Stroke: \(mm\)$/, /^\d+ x \d+$/, "mm");
+      one("compr", /^Compression Ratio:$/, /^\d+(?:\.\d+)?:1$/);
+      one("asp", /^Aspriation:$/, /^(?:Natural|(?:Turbo charged|Twin Turbo)(?: A2[AW])?)$/);
+      one("oil", /^Lub\. Oil Capacity ltrs:$/, /^\d+(?:\.\d+)?$/);
+      one("coolant", /^Coolant capacity ltrs:$/, /^\d+(?:\.\d+)?$/);
+    }
+    // Frequency blocks.
+    const blocks = {};
+    const sp = L.map((l, i) => (/^\| Engine Speed: \| /.test(l) ? i : -1)).filter((i) => i > gi && i < ai);
+    sp.forEach((s0, b) => {
+      const end = sp[b + 1] ?? ai, x = colLine(/^Engine Speed:$/, s0, s0 + 1);
+      if (!x) return;
+      const spd = [...new Set(x.v)], hz = { "1500rpm": 50, "1800rpm": 60 }[spd[0]], head = [L[s0 - 1], L[s0 - 2]].map((l) => (l || "").match(/^(50|60) ?hz$/i)).find(Boolean);
+      if (spd.length !== 1 || !hz || (head && +head[1] !== hz)) { notes.push(["khối tần số không rõ: không đọc", "speed", L[s0]]); return; }
+      const specs = cols.map((c, j) => [{ key: "speed", label: x.label, value: x.v[j] }]);
+      for (const [lvl, head2] of [["continuous", "Maximum Continous"], ["standby", "Maximum Standby"]]) {
+        const h = L.findIndex((l, i) => i > s0 && i < end && l === head2);
+        const p = h >= 0 && /^\| Power at Flywheel: kw \| /.test(L[h + 1] || "") ? colLine(/^Power at Flywheel: kw$/, h + 1, h + 2) : null;
+        if (p) p.v.forEach((v, j) => { if (num(v) != null) specs[j].push({ key: "engPower", label: `${head2} ${p.label}`, value: v, unitCell: "kW", cond: lvl }); });
+      }
+      const fh = L.findIndex((l, i) => i > s0 && i < end && l === "Fuel Cons: L/hr");
+      if (fh >= 0) {
+        const got = cols.map(() => ({}));
+        for (const pct of ["110", "100", "75", "50"]) {
+          const r = colLine(new RegExp(`^${pct}%$`), fh + 1, end);
+          if (r) r.v.forEach((v, j) => { if (num(v) != null) got[j][pct] = num(v); });
+        }
+        got.forEach((g, j) => {
+          const seq = ["110", "100", "75", "50"].filter((p) => g[p] != null);
+          if (seq.some((p, q) => q && !(g[p] < g[seq[q - 1]]))) { notes.push(["tiêu hao trái thứ tự 110 > 100 > 75 > 50 %: không đọc", "fuel", `${cols[j]} ${hz} Hz: ${seq.map((p) => `${p}% ${g[p]}`).join(" / ")}`]); return; }
+          for (const [p, key] of [["100", "fuel"], ["75", "fuel75"], ["50", "fuel50"]]) if (g[p] != null) specs[j].push({ key, label: `Fuel Cons: L/hr ${p}%`, value: String(g[p]), unitCell: "L/hr" });
+        });
+      }
+      if (blocks[hz]) { notes.push(["hai khối cùng tần số: không đọc", "speed", L[s0]]); blocks[hz] = null; return; }
+      blocks[hz] = specs;
+    });
+    // Alternators, weights.
+    const alts = cols.map(() => []);
+    for (const [re, brand] of [[/^Mecc Alte \(UK\)$/, "Mecc Alte (UK)"], [/^Newage Stamford$/, "Newage Stamford"], [/^Leroy Somer$/, "Leroy Somer"]]) {
+      const x = colLine(re, ai, L.length);
+      if (x) x.v.forEach((v, j) => { if (/^[A-Z][A-Z0-9.-]*\d[A-Z0-9.-]*$/.test(v)) alts[j].push({ model: v, brand, line: L[x.i] }); });
+    }
+    const wi = L.findIndex((l) => l === "| Genset Models: | Net kg"), weights = {};
+    for (let i = wi + 1; wi >= 0 && i < gi; i++) { const c = cellsOf(L[i]); if (L[i].startsWith("|") && c.length === 5 && c.slice(1).every((v) => num(v) != null)) weights[c[0]] = { line: L[i], value: c[1] }; }
+    o.genset = sets.map((s) => s.genset).filter((g, i, x) => x.indexOf(g) === i).join(", ");
+    // One rating a set × frequency.
+    for (const s of sets) {
+      const j = o.engines.findIndex((e) => keyOf(e) === keyOf(s.engine)), jj = o.engines.filter((e) => keyOf(e) === keyOf(s.engine)).length;
+      if (j < 0 || jj !== 1) notes.push(["mã động cơ không có đúng một cột ở bảng động cơ: không đọc số động cơ", "engine", `${s.genset} ${s.engine}`]);
+      else if (cols[j] !== s.genset) notes.push(["tên cột bảng động cơ khác tên tổ máy: số động cơ theo mã, đầu phát không đọc", "genset", `${cols[j]} / ${s.genset} (${s.engine})`]);
+      const col = j >= 0 && jj === 1 ? j : -1, engine = col >= 0 ? o.engines[col] : s.engine, drop = POWERCO_DROP[engine] || {};
+      const own = col >= 0 ? common[col].filter((x) => !(drop[x.key] && drop[x.key].cell === x.value)) : [];
+      for (const x of col >= 0 ? common[col] : []) if (drop[x.key] && drop[x.key].cell === x.value) notes.push([`ngoại lệ POWERCO_DROP (${drop[x.key].why})`, x.key, `${s.genset}: ${x.value}`]);
+      // the sheet's own geometry: cylinders × π/4 × bore² × stroke against the displacement (5 %)
+      const g = (key) => own.find((x) => x.key === key), cy = g("cyl") && +g("cyl").value.match(/(\d{1,2}) (?:In line|VEE)/)[1], bs = g("bore") && g("bore").value.split(" x ").map(Number), dl = g("disp") && parseFloat(g("disp").value);
+      if (cy && bs && dl && Math.abs((cy * Math.PI * bs[0] ** 2 * bs[1]) / 4e6 / dl - 1) > 0.05) { notes.push(["tờ: số trái luật kiểm chéo", "cyl/bore/disp", `${s.genset}: ${cy} × ${bs.join(" × ")} ≠ ${dl} L`]); for (const key of ["cyl", "bore", "disp"]) own.splice(own.indexOf(g(key)), 1); }
+      const altCol = cols.indexOf(s.genset), w = weights[s.genset];
+      for (const hz of [50, 60]) {
+        const power = {};
+        for (const lvl of ["prime", "standby"]) {
+          const p = s.lines[lvl] && s.lines[lvl][hz], S = p && num(p[0]), W = p && num(p[1]);
+          if (S == null || W == null) continue;
+          const f = fitPair(S, W);
+          if (!f || f.kVA !== S) { notes.push(["kW / kVA không là một cặp: không đọc", lvl, `${hz} Hz ${S} / ${W}: ${s.lines[lvl].line}`]); continue; }
+          power[lvl] = { kVA: S, kW: W };
+        }
+        if (power.prime && power.standby && (power.prime.kVA > power.standby.kVA || power.prime.kW > power.standby.kW)) { notes.push(["prime lớn hơn standby: để trống cả hai", "power", `${s.genset} ${hz} Hz`]); delete power.prime; delete power.standby; }
+        if (!Object.keys(power).length) continue;
+        const blk = blocks[hz] && col >= 0 ? blocks[hz][col] : [];
+        o.ratings.push({ genset: s.genset, engine, freq: hz, line: (s.lines.prime || s.lines.standby).line, power,
+          specs: [...own, ...blk, ...(w ? [{ key: "weight", label: "Net kg", value: w.value, unitCell: "kg" }] : [])], alts: altCol >= 0 ? alts[altCol] : [], make: col >= 0 && o.makers[col] ? o.makers[col] : o.make });
+      }
+    }
+    return o;
+  };
+  // The records of one PowerCo sheet: per rating, the engine (no alternator: the sheet gives three as options) and one record for
+  // each of the three alternators of the set's column.
+  function powercoRecords(s, t, ti, o, note) {
+    const out = [], rowOf = (v) => { const i = (t.rows || []).findIndex((r) => String(v).endsWith(r) && r.startsWith("| ")); return i < 0 ? null : i; };
+    for (const [reason, key, value] of o.notes) note(rowOf(value), `tờ trong danh sách SHEET_FORMATS: ${reason}`, `${key}: ${value}`);
+    const gsOf = (list, part) => list.filter((x) => SPEC[x.key].scope === "genset" || SPEC[x.key].scope === part).map(({ cond, ...x }) => x);
+    for (const r of o.ratings) {
+      const makes = [], eb = brandIn(r.make || "", ENGINE_BRANDS);
+      if (eb.length === 1) addMake(makes, eb[0], "dòng hãng của tờ");
+      const base = { supplierId: s.id, n: t.n, table: ti, title: String(t.title || "").trim(), row: (t.rows || []).indexOf(r.line), line: r.line, header: t.header || [], genset: r.genset, sheetSet: `${r.genset} ${r.freq}`, power: r.power, freq: r.freq, lines: { header: t.header || [], rows: t.rows || [] } };
+      if (isCode(engineCode(r.engine))) out.push({ ...base, kind: "engine", model: r.engine, makes, other: null, specs: gsOf(r.specs, "engine") });
+      else note(rowOf(r.line), "tờ trong danh sách SHEET_FORMATS: không đọc được model động cơ", r.engine);
+      for (const a of r.alts) {
+        const am = [], ab = brandIn(a.brand, ALT_BRANDS);
+        if (ab.length === 1) addMake(am, ab[0], "dòng hãng của tờ");
+        out.push({ ...base, kind: "alternator", model: a.model, makes: am, other: r.engine, specs: gsOf(r.specs, "alternator") });
       }
     }
     return out;
@@ -6769,7 +7155,7 @@
     const o = SHEET_PICK[x.format](t.rows || []), title = String(t.title || "").trim();
     if (!o || !o.genset) { note(null, "tờ trong danh sách SHEET_FORMATS: không thấy dòng model tổ máy", title); return []; }
     if (title !== `Datasheet: ${o.genset}`) { note(null, "tờ trong danh sách SHEET_FORMATS: tiêu đề khác model tổ máy của tờ", `${title} / ${o.genset}`); return []; }
-    if (x.multi) return wincoRecords(s, t, ti, o, note, false);
+    if (x.multi) return x.records === "powerco" ? powercoRecords(s, t, ti, o, note) : wincoRecords(s, t, ti, o, note, false);
     // A code written with spaces ("KSD 1403 NA", "DC09 072A 0211", "BF4M 2011") is taken as written, as ENGINE_CELL_TABLES does
     // for the same supplier's summary tables (isCode is not widened): letters, digits, ". - /" and at most three spaces, a digit.
     // Not a model: a displacement ("2.4 L", "6.7LNA", "10 LT" of the PSI gas sets) or two engines ("2X TWD1683GE": a twin set,
@@ -6816,7 +7202,13 @@
     const rec = { supplierId: s.id, n: t.n, table: ti, title, row: (t.rows || []).indexOf(line), line, header: t.header || [], kind: "engine",
       model: engine, makes, genset: o.genset, power, freq: o.freq || null, other: null, specs, lines: { header: t.header || [], rows: t.rows || [] },
       ...(o.setVolt ? { setVolt: o.setVolt } : {}) };
-    return x.parts ? partsRecords(x, o, rec, note) : [rec];
+    if (!x.parts) return [rec];
+    // `also` (fg-wilson): the same sheet's figures at its second frequency, a record of its own (its row is the name's second line, so the
+    // genset doc counts both, as a set named in a 50 Hz and a 60 Hz table).
+    const second = o.also ? rec.lines.rows.indexOf(line, rec.row + 1) : -1;
+    const also = o.also && second >= 0 ? partsRecords(x, { ...o, notes: [], ctl: null, encSpecs: [], alt: o.alt && { ...o.alt, specs: [] } }, { ...rec, ...o.also, row: second }, note) : [];
+    if (o.also && second < 0) note(null, "tờ trong danh sách SHEET_FORMATS: tần số thứ hai không có dòng tên thứ hai", title);
+    return [...partsRecords(x, o, rec, note), ...also];
   }
   // westinpower-tan-so (Khoa duyệt 14/12/2026): the configuration key of a westinpower sheet, its frequency + the head line's
   // voltage as a set of numbers ("220/127V" and "127/220V" are one: "60|127/220"); null when the sheet writes none.
@@ -6851,7 +7243,7 @@
     if (o.alt && o.alt.model && !alt) note(null, "tờ trong danh sách SHEET_FORMATS: model đầu phát không đọc được", o.alt.model);
     const eng = { ...rec, power: Object.keys(power).length ? power : null, other: alt ? alt.model : null, specs: gen.filter((sp) => scoped(sp, "engine")), ...enc, sheetParts: true };
     if (!alt) return [eng];
-    const am = [], ab = brandIn(alt.brand || "", ALT_BRANDS);
+    const am = [], ab = brandIn(alt.brand || "", ALT_CELL_BRANDS);
     if (ab.length === 1) addMake(am, ab[0], "dòng hãng của tờ");
     return [eng, { ...eng, kind: "alternator", model: alt.model, makes: am, other: rec.model,
       specs: [...gen.filter((sp) => scoped(sp, "alternator")), ...(alt.specs || []).filter((sp) => scoped(sp, "alternator"))] }];
@@ -6900,7 +7292,9 @@
       if (r != null && (r < 2 || r > 60)) { if (specs.includes(sp)) drop(sp, `${r.toFixed(1)} kg/kVA`); else { o.encSpecs.splice(o.encSpecs.indexOf(sp), 1); note(null, "tờ: số trái luật kiểm chéo", `weight ${sp.value}: ${r.toFixed(1)} kg/kVA`); } }
     }
     for (const sp of [...one("dims"), ...(o.encSpecs || []).filter((x) => x.key === "dims")]) {
-      const xs = (String(sp.value).match(/\d+/g) || []).map(Number);
+      // A decimal figure counts as one figure ONLY for fg-wilson (the rule its reader came with, pdf-edge); the other sheets keep the
+      // check as before (gộp main 13/12/2026: westinpower n1001 "6010mm*2200mm*2783.5mm" of #1628 would otherwise change).
+      const xs = (String(sp.value).match(rec.supplierId === "fg-wilson" ? /\d+(?:\.\d+)?/g : /\d+/g) || []).map(Number);
       if (xs.length !== 3 || xs.some((x) => x < 300 || x > 16000)) { if (specs.includes(sp)) drop(sp, "kích thước ngoài 300–16000 mm"); else { o.encSpecs.splice(o.encSpecs.indexOf(sp), 1); note(null, "tờ: số trái luật kiểm chéo", `dims ${sp.value}`); } }
     }
     const cyl = one("cyl")[0], bore = one("bore")[0], disp = one("disp")[0];
@@ -7067,6 +7461,9 @@
   // 13/12/2026: the strict displacement rule of candidates takes it as the exact figure, and "61.1" < HSMT "≥ 61.123 L" dropped the
   // right engine 5016-E61TRG3. The genset's record stays; the general displacement rule is NOT changed. All 79 fg-wilson cells
   // today have one decimal, so fg-wilson gives no displacement.
+  // `litreRounded(fig)` is THE rule (the litre figure without its unit, "61.1", "7.0", "7"): used here and by the fg-wilson PDF sheets
+  // (SHEET_PICK.fgWilson, "61.1 (3730)" under "L (cu. in)"; soát #1604 lỗi 2): one rule, not a second one.
+  const litreRounded = (fig) => /^\d+(?:\.\d)?$/.test(String(fig ?? ""));
   // "MGW 1755 KG" (stephill: maximum gross weight, no basis for spec-norm) is left out, as every cell the SPEC check refuses.
   // Base of the list: nghiem-thu/edge-17-ncc.md "Bộ đọc chưa lấy được" (nhánh dieu-phoi). Other labels of these sheets (speed, voltage,
   // dimensions, oil, compression...) are not on the list: not read here.
@@ -7100,7 +7497,7 @@
         let key = e.labels[label], v = value, joinedCells = null;
         if (!key) continue;
         if (e.litreFirst?.includes(label)) { const m = value.match(/^(\d+(?:\.\d+)?l)\s*\(\s*\d+(?:\.\d+)?\s*cu\.?\s*in\.?\s*\)$/i); if (m) { v = m[1]; joinedCells = [value]; } }
-        if (e.litreRound && key === "disp" && /^\d+(?:\.\d)?l$/i.test(v)) { say("dung tích ghi tròn một chữ số (LABEL_SPEC_SHEETS): để trống", `${label} ${value}`); continue; }
+        if (e.litreRound && key === "disp" && litreRounded((v.match(/^(\d+(?:\.\d+)?)l$/i) || [])[1])) { say("dung tích ghi tròn một chữ số (LABEL_SPEC_SHEETS): để trống", `${label} ${value}`); continue; }
         if (!SPEC[key].ok.test(v)) { say("ô không đúng dạng thông số (LABEL_SPEC_SHEETS): không đọc", `${label} ${value}`); continue; }
         specs.push({ key, label, value: v, ...(joinedCells ? { joinedCells } : {}) });
       }
@@ -10692,7 +11089,7 @@
     if (sheets.length) out.push(...gensetSheets(s, sheets, note));
     // The sets of a `multi` sheet (winco) with neither an engine nor an alternator model.
     if (multi) tables.forEach((t, ti) => {
-      const x = sheetFormatOf(s, t), o = x?.multi ? SHEET_PICK[x.format](t.rows || []) : null;
+      const x = sheetFormatOf(s, t), o = x?.multi && !x.records ? SHEET_PICK[x.format](t.rows || []) : null;
       if (o && String(t.title || "").trim() === `Datasheet: ${o.genset}`) out.push(...wincoRecords(s, t, ti, o, note, true));
     });
     // ROW_EXCEPTIONS apply to these set rows too (gia-tri-sai 24/11/2026: googol "Weight (kg)" `unsurespec`); they match by the
