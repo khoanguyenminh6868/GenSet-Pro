@@ -117,6 +117,7 @@ const PAGE_SKIP = {
   "web/bidprice.js": "màn Giá gợi ý / giá vốn; bản chuẩn không gọi hàm nào của nó (familyOf đã tách ra suppliers/supplier-family.mjs)",
   "web/to-may.js": "tab Tổ máy (tab-to-may): chỉ vẽ doc tổ máy đã dựng và danh sách từ danh mục; không đổi nội dung bản chuẩn",
   "web/investor.js": "màn Chủ đầu tư (lịch sử thầu); không đọc thông số nhà cung cấp",
+  "web/loc-dong-co.js": "bộ lọc tab Động cơ (loc-dong-co): chỉ đọc lại chữ / số danh mục và nhóm bản chuẩn đã tải để lọc; không đổi nội dung bản chuẩn",
 };
 
 test("tệp script / worker web/index.html nạp: ở READERS hoặc ở danh sách bỏ qua có lý do", () => {
