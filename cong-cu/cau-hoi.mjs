@@ -6,7 +6,9 @@
 //
 // Mỗi phiên một tệp cau-hoi/<tên phiên>.md (tránh xung đột git), mỗi câu MỘT dòng:
 //   - [ ] C1 | chặn: #1690 | câu hỏi, đủ nghĩa khi đọc riêng | đề xuất
-// Điều phối đổi dấu: [ ] chưa hỏi → [h] đã hỏi, chờ đáp → [x] đã đáp (thêm "| Khoa 14/12: ..." ở cuối dòng).
+// Điều phối đổi dấu: [ ] chưa hỏi → [h] đã hỏi, chờ đáp → [x] đã đáp, đã giao việc.
+// Dòng [x] bị XOÁ ở lượt chạy kế (Khoa 14/12/2026: trả lời xong thì xoá); tệp hết câu thì xoá cả tệp. Câu trả lời phải nằm trong
+// brief / sổ / bộ nhớ TRƯỚC khi đổi dấu.
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
@@ -58,8 +60,22 @@ export function itemsOf(dir = DIR) {
   return { items, bad };
 }
 
+// Xoá câu đã đáp; trả về số dòng đã xoá.
+export function dropAnswered(dir = DIR) {
+  let n = 0;
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".md"))) {
+    const p = path.join(dir, f), lines = fs.readFileSync(p, "utf8").split(/\r?\n/), keep = lines.filter((l) => !/^\s*- \[x\]/i.test(l));
+    if (keep.length === lines.length) continue;
+    n += lines.length - keep.length;
+    if (keep.some((l) => /^\s*- /.test(l))) fs.writeFileSync(p, keep.join("\n"));
+    else fs.rmSync(p);
+  }
+  return n;
+}
+
 function main() {
   fs.mkdirSync(DIR, { recursive: true });
+  const gone = dropAnswered();
   const seen = fs.existsSync(SEEN) ? JSON.parse(fs.readFileSync(SEEN, "utf8")) : {};
   const reports = reportsOf(), args = process.argv.slice(2);
   const save = () => fs.writeFileSync(SEEN, JSON.stringify(Object.fromEntries(Object.entries(seen).sort(([a], [b]) => (a < b ? -1 : 1))), null, 1) + "\n");
@@ -78,7 +94,7 @@ function main() {
   fs.writeFileSync(OUT, ["# Câu hỏi chờ Khoa", "", "Tệp do `cong-cu/cau-hoi.mjs` gộp từ `cau-hoi/*.md`, đừng sửa tay.", "",
     `## Chưa hỏi Khoa (${by(" ").length})`, ...list(by(" ")), "", `## Đã hỏi, chờ Khoa đáp (${by("h").length})`, ...list(by("h")), "",
     `## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (${todo.length})`, ...(todo.length ? todo.map((r) => `- ${r.file}`) : ["- (không có)"]), ""].join("\n"));
-  console.log(`chưa hỏi ${by(" ").length} · chờ đáp ${by("h").length} · đã đáp ${by("x").length} · báo cáo chưa xét ${todo.length}`);
+  console.log(`chưa hỏi ${by(" ").length} · chờ đáp ${by("h").length} · vừa xoá ${gone} câu đã đáp · báo cáo chưa xét ${todo.length}`);
   for (const x of by(" ")) console.log(`  CHƯA HỎI ${x.file}: ${x.text.slice(0, 160)}`);
   for (const r of todo) console.log(`  CHƯA XÉT ${r.file}`);
   for (const b of bad) console.log(`  SAI MẪU ${b}`);
