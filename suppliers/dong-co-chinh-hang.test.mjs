@@ -6,7 +6,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { markMaker, isPartMaker, standardOf } from "./spec-standard.mjs";
+import { markMaker, isPartMaker, standardOf, OWN_ENGINE } from "./spec-standard.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 await import(pathToFileURL(path.join(HERE, "..", "web", "spec-std.js")).href);
@@ -35,21 +35,37 @@ test("markMaker ghi id NCC hãng vào `out` (chỉ nguồn không bị loại); 
   assert.ok(Object.values(f2).flat().every((x) => !x.maker));
 });
 
-test("standardOf: doc động cơ có NCC hãng mang `makers` + `makerKeys`; doc không có thì không có khoá (băm giữ nguyên)", () => {
-  const load = (id) => JSON.parse(fs.readFileSync(path.join(HERE, "cn", `${id}.json`), "utf8"));
-  const docs = standardOf([load("cameo-power")], { oneSource: [], ctlFeatures: { byModel: new Map() } });
-  const eng = docs.filter((d) => d.part === "engine");
-  const withMk = eng.filter((d) => d.makers);
-  assert.ok(withMk.length > 0);
-  for (const d of eng) {
-    const flagged = Object.entries(d.fields).filter(([, items]) => items.some((i) => i.maker));
-    if (!flagged.length) { assert.equal("makers" in d, false, d.id); assert.equal("makerKeys" in d, false, d.id); continue; }
-    assert.deepEqual(d.makers, ["cameo-power"], d.id);
-    assert.ok(d.makerKeys.length > 0 && d.makerKeys.every((k) => typeof k === "string"), d.id);
+const load = (id) => JSON.parse(fs.readFileSync(path.join(HERE, "cn", `${id}.json`), "utf8"));
+const std = (ids) => standardOf(ids.map(load), { oneSource: [], ctlFeatures: { byModel: new Map() } });
+
+test("OWN_ENGINE: mỗi mục có NCC vai engine_maker, câu trích nằm nguyên văn trong tệp nguồn, lý do", () => {
+  assert.ok(OWN_ENGINE.length >= 10);
+  for (const x of OWN_ENGINE) {
+    assert.equal(load(x.id).role, "engine_maker", x.id);
+    assert.ok(x.why && x.n.length, `${x.id}: thiếu lý do / số nguồn`);
+    const file = path.join(HERE, "sources", x.id, `${x.src}.md`);
+    assert.ok(fs.readFileSync(file, "utf8").includes(x.quote), `${x.id} n${x.src}: câu trích không nằm nguyên văn trong nguồn`);
   }
+});
+
+test("C2 (Khoa 14/12/2026): model chưa rõ hãng chỉ là 'số của hãng' khi có căn cứ tự sản xuất; cameo (không căn cứ) → số NCC, cờ maker giữ", () => {
+  const docs = std(["cameo-power", "yunnei-power"]);
+  const eng = docs.filter((d) => d.part === "engine");
+  // cameo: trang tổ máy không ghi hãng động cơ → không có makers, dù mục vẫn mang cờ maker (luật chung không đổi).
+  const cp = eng.find((d) => d.id === "engine:CP190F");
+  assert.ok(cp && Object.values(cp.fields).flat().some((i) => i.maker), "CP190F: cờ maker phải giữ");
+  assert.equal(cp.makers, undefined);
+  for (const d of eng.filter((d) => (d.suppliers || []).includes("cameo-power") && !d.suppliers.includes("yunnei-power"))) assert.equal(d.makers, undefined, d.id);
+  // yunnei: trang sản phẩm động cơ của chính hãng → có makers + makerKeys.
+  for (const id of ["engine:D20", "engine:YN25PLUS", "engine:D30TCIF"]) {
+    const d = eng.find((x) => x.id === id);
+    assert.deepEqual(d?.makers, ["yunnei-power"], id);
+    assert.ok(d.makerKeys.length > 0, id);
+  }
+  // Doc không có makers thì không có makerKeys; doc bộ phận khác không bao giờ có.
+  for (const d of docs) if (!d.makers) assert.equal("makerKeys" in d, false, d.id);
   // Nguồn MAKER_EXCLUDE (cameo n108 / n110: động cơ hãng khác trên trang tổ máy): không có makers.
   for (const id of ["engine:D2203", "engine:D3300", "engine:WP23D33E20"]) assert.equal(docs.find((d) => d.id === id)?.makers, undefined, id);
-  assert.ok(docs.filter((d) => d.part !== "engine").every((d) => !("makers" in d)));
 });
 
 test("makerSplit: mục có cờ tách id hãng / id NCC (cùng số ở cả hai bên); mục không cờ và giá trị một nguồn chỉ ở bên NCC; thiếu ids → null", () => {

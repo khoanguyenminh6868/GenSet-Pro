@@ -873,6 +873,28 @@ const makerExcl = (part) => {
 // `out` (Set, tuỳ chọn): nhận id các NCC hãng đã làm một mục có cờ (chỉ nguồn không bị loại). standardOf ghi tập này thành
 // `makers` của doc động cơ (man-dong-co-chinh-hang, Khoa 14/12/2026): màn Thông số động cơ tách số của hãng khỏi số NCC, cả ở
 // nhóm đường cũ (giá trị catalog chỉ có id NCC, không có cờ).
+// "Số của hãng" trên màn Thông số động cơ (`makers` của doc; Khoa 14/12/2026 C2 man-dong-co-chinh-hang): CHỈ khi động cơ là
+// động cơ của chính NCC đó. Hãng model khớp NCC (isPartMaker theo tên) → tính. Model CHƯA RÕ HÃNG mà NCC vai engine_maker ghi →
+// chỉ tính khi nguồn của NCC cho thấy đó là động cơ họ tự sản xuất: danh sách TƯỜNG MINH dưới đây (NCC + số nguồn n cho số của
+// model + tệp nguồn `src` chứa câu trích nguyên văn). Không có căn cứ (cameo-power: trang tổ máy không ghi hãng động cơ, chỉ hồ sơ
+// công ty nói làm động cơ nhỏ; hanma-tech n2001: trang của Senci jssenci.com) → số NCC. Luật RIÊNG của `makers` (chỉ màn dùng): cờ
+// `maker` của mục và isPartMaker ở chỗ khác không đổi. Test `dong-co-chinh-hang.test.mjs` kiểm câu trích trong tệp nguồn.
+export const OWN_ENGINE = [
+  { id: "weichai-power", n: [126], src: 1, quote: "The 12M33 series diesel generator set is a new generation of high power density generator sets independently developed by Weichai", why: "trang chính thức Weichai, dòng 12M33 do Weichai phát triển (12M33G14N0/6)" },
+  { id: "weichai-power", n: [125], src: 125, quote: "The 16M33NG series is a new generation of high power density engines independently developed by Weichai", why: "trang chính thức Weichai, dòng 16M33 do Weichai phát triển (16M33G4N2/6, 16M33G6N0/5, 16M33G6N0/6, 16M33G6N2/5)" },
+  { id: "ricardo-weifang", n: [101], src: 101, quote: "41KW Weifang Ricardo Engine K4100ZD_Weifang Ricardo Diesel Power", why: "trang sản phẩm động cơ của chính hãng (K4100ZD)" },
+  { id: "ricardo-weifang", n: [106], src: 106, quote: "18KW Weifang Ricardo Engine 2110D_Weifang Ricardo Diesel Power", why: "trang sản phẩm động cơ của chính hãng (2110D)" },
+  { id: "mwm", n: [1007], src: 1007, quote: "| Engine type | TCG 3016 V16", why: "tờ MWM TCG 3016 trên mwm.net (3016 V16)" },
+  { id: "mwm", n: [1008], src: 1008, quote: "| 发动机型号 | TCG 3016 V16", why: "tờ MWM TCG 3016 bản tiếng Trung trên mwm.net (3016 V16)" },
+  { id: "mwm", n: [1040], src: 1040, quote: "| Engine type | TCG 2020 | V12 K | V12 | V16 K | V16", why: "tờ MWM TCG 2020 trên mwm.net (V12 K, V12 K1)" },
+  { id: "changsong-weifang", n: [102], src: 102, quote: "R6105系列固定动力用柴油机", why: "trang sản phẩm động cơ của chính hãng trên changsongpower.com (6105AZLG)" },
+  { id: "yunnei-power", n: [102], src: 102, quote: "云内动力型号新能源动力总成（德润）_道路发动机_云南云内动力集团有限公司", why: "trang sản phẩm động cơ của chính hãng (D20, D25Pro)" },
+  { id: "yunnei-power", n: [103], src: 103, quote: "云内动力型号汽油发动机_道路发动机_云南云内动力集团有限公司", why: "trang sản phẩm động cơ của chính hãng (G16MPI, G16MPIV/G16MPIH)" },
+  { id: "yunnei-power", n: [104], src: 104, quote: "云内动力型号YN系列柴油发动机_道路发动机_云南云内动力集团有限公司", why: "trang sản phẩm động cơ của chính hãng (YN25PLUS…)" },
+  { id: "yunnei-power", n: [105, 106], src: 105, quote: "云内动力型号DEV系列柴油发动机_道路发动机_云南云内动力集团有限公司", why: "trang sản phẩm động cơ của chính hãng (D30TCIF…, D40TCIF…)" },
+  { id: "power-hf", n: [108], src: 108, quote: "R系列燃气发动机 - 燃气发动机 - 华丰动力股份有限公司--官网", why: "trang sản phẩm động cơ khí của chính hãng (PHF…)" },
+];
+const ownEngine = (id, e) => OWN_ENGINE.some((x) => x.id === id && (e.uses || []).some((u) => u.supplierId === id && x.n.includes(u.n)));
 // Trường động cơ không có `key` ở spec-fields.json mà màn hiện chung nhóm của khoá danh mục khác (GROUPS của web/spec-std.js).
 const MAKER_KEY_EXTRA = { power_hp: "engPower", cyl_layout: "cyl" };
 export function markMaker(fields, part, e, byId, out = null) {
@@ -955,9 +977,11 @@ export function standardOf(suppliers, opts = {}) {
       const doc = { id: `${part}:${e.key}`, part, key: e.key, model: e.model, make: e.make || null, suppliers: [...e.suppliers].sort(), fields };
       // `makers`: id NCC hãng (cờ `maker`) của doc ĐỘNG CƠ; `makerKeys`: khoá danh mục (catalog.js, `key` của spec-fields.json) của
       // các trường có mục mang cờ, để màn biết tờ hãng có ghi một nhóm đường cũ mà màn chưa hiện số của tờ. Chỉ ghi khi có.
+      // Model chưa rõ hãng: chỉ NCC có căn cứ tự sản xuất (OWN_ENGINE).
+      if (part === "engine" && !String(e.make || "").split(" / ").some((m) => m.trim())) for (const id of [...makers]) if (!ownEngine(id, e)) makers.delete(id);
       if (part === "engine" && makers.size) {
         doc.makers = [...makers].sort(cmp);
-        doc.makerKeys = [...new Set(Object.entries(fields).filter(([, items]) => items.some((it) => it.maker)).map(([f]) => fieldOf.engine[f]?.key || MAKER_KEY_EXTRA[f]).filter(Boolean))].sort(cmp);
+        doc.makerKeys = [...new Set(Object.entries(fields).filter(([, items]) => items.some((it) => it.maker && (it.ids || []).some((id) => makers.has(id)))).map(([f]) => fieldOf.engine[f]?.key || MAKER_KEY_EXTRA[f]).filter(Boolean))].sort(cmp);
       }
       const unread = bag.unread();
       if (unread) doc.unread = unread;
