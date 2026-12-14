@@ -3,7 +3,7 @@
 ## Kết luận
 - PR #1695 (nháp) `feat/comap-manual-ket-luan`. #1684 đã vào main (29fe627b); nhánh đã gộp main e7ffb411, base `main`, không xung đột. Đầu nhánh ad7d3179. Chưa merge.
 - Dữ liệu: `cn/comap.json` thêm `manualFindings` (16 model, 1.706 dòng, 15 quyển). Chỉ lời kết luận tiếng Việt + tên manual + trang. Không có câu nguyên văn ComAp; verify chặn khoá `quote` và cụm ≥ 5 từ Latinh.
-- Khoá đúng model. Hai khoá riêng "InteliLite AMF25 (SW 1.9)" / "InteliLite AMF20 (SW 1.9)". Tên không đời (AMF25 / AMF20, InteliGen NTC, IG-NTC GC, IG-NTC-BB, InteliGen NT) không lấy kết luận của đời nào.
+- Khoá đúng model. Hai khoá riêng "InteliLite AMF25 (SW 1.9)" / "InteliLite AMF20 (SW 1.9)". Tên không đời (AMF25 / AMF20, InteliGen NTC, IG-NTC, InteliGen NT) không lấy kết luận của đời nào. SỬA 15/12/2026 (soat-1695 C2, Khoa giữ): mã đặt hàng "IG-NTC GC" / "IG-NTC-GC" / "IG-NTC-BB" được `ctlModelOf` chuẩn hoá thành InteliGen NTC GC / NTC BaseBox nên NHẬN kết luận của đời đó (trước đây ghi nhầm là không nhận).
 - Bản chuẩn chỉ THÊM, không đè datasheet. Chấm theo quyết định Khoa 14/12 và 6 điểm điều phối chốt: có sẵn → đạt; cần mô-đun / dongle / tuỳ cấu hình / "Chưa chắc" → cần xác nhận (tính như chưa rõ); không có → không đạt; lá "đạt" mà manual trái → cần xác nhận.
 
 ## Số liệu chính (main e7ffb411 ↔ nhánh ad7d3179; lượt đầu trên gốc 1d310669 ↔ 1c2b00f5 cho cùng kết quả)
