@@ -11,16 +11,16 @@ Luật ghi sổ:
 
 Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (14/12/2026 22:55 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
+## TRẠNG THÁI HIỆN TẠI (15/12/2026 00:15 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
 
 **Merged 14/12:** #1688 lees a4, #1685 chia chỗ, #1699 Keypower 85 tờ sót (nay 575 tờ), #1684 ComAp tách đời, #1690 ghép đầu phát, #1680 lees a3, #1665 lees 425 tờ, #1679 công suất (a9ad4fde), #1689 bộ nhớ, #1664 deman, #1662 westinpower, #1661 sửa nhỏ, #1663 PDF koten / kente / teksan, #1681 cách soát mới, #1669 / #1682 bộ nhớ. Phiên Khoa tự mở merge #1668, #1670–#1678, #1683.
 
 **PR đang mở**
 | PR | Việc | Phiên | Bước kế |
 |---|---|---|---|
-| lees a5 | 14 tờ công suất | …PECbd | #1688 đã merge, đã nhắn làm a5 (trang-thai/lees-a5.md) |
+| #1705 lees a5 | 10 tờ công suất | …PECbd (xong) | 698b40d9, CI xanh, đang soát session_011tAj4RuDR886xC7sR5ysw5 |
 | #1697 | ghép đầu phát theo dòng | phiên "Sửa #1697 theo soát" (trang-thai/ghep-dau-phat-sua.md) | soát b27a97a0 KHÔNG ĐẠT, đang sửa 6 mục → soát lại phần sửa |
-| #1698 | điều tốc | session_011tAj4PzMgH9SX7EtMbDbzB | c1d64555; C1 (2806C), C3 (luật theo dòng chào), C4 (tìm tờ hãng) chờ Khoa; C2 WP4.1D66E200 điều phối duyệt |
+| #1698 | điều tốc | session_011tAj4PzMgH9SX7EtMbDbzB | 1929f154 (đã thêm WP4.1D66E200); Khoa duyệt 15/12: C3 (dòng chào ghi rõ một loại thì dùng loại đó, chỉ NCC ghi một loại ở mọi trang) đang làm trong PR này → soát; C1 2806C = điện tử làm SAU khi #1696 merge (nhớ nhắn); C4 tìm tờ 4 động cơ: phiên trên máy local_0ad6f5c5 (trang-thai/to-hang-4-dong-co.md) |
 | #1696 | 87 tờ Perkins | local_09edfc80 | CI đỏ freq-maker-one, đã nhắn sửa → soát |
 | #1686 | OCR koten 35 dòng | tác giả đã đóng (context 64 %) | 840f96eb, đang soát session_011tAj4RRSKpWZq68QfRo4Eb; xung đột suppliers/CLAUDE.md phải gộp tay trước khi merge; rồi PHIÊN MỚI làm koten-ocr-2 (nghiem-thu/koten-ocr-2-ban-giao.md) |
 | #1666 / #1667 | web đợt 6, 28 NCC | …N1FwZ | soát KHÔNG ĐẠT, đã trả tác giả bỏ nhóm A–G + đo lại; Khoa duyệt bỏ 22 ô (đã nhắn); merge #1666 trước rồi ĐỔI BASE #1667 sang main |
@@ -33,7 +33,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 **Khoa đã duyệt 14/12 tối, đang làm:**
 - 6 câu nhỏ + 5 dòng công suất + 5 trang depco → session_011tAj4N7C8ppiYSYjMYfS2p (PR A #1692, PR B chưa có), trang-thai/sua-nho-1412-b.md
-- Chia chỗ bước 2 #1703 (cefe212b) XONG, chờ Khoa: điều phối đề xuất thêm điều kiện máy đạt tỉ số nén không nhường máy chưa đạt → sửa rồi soát
+- Chia chỗ bước 2 #1703 (cefe212b) : Khoa duyệt 15/12 kèm điều kiện máy đạt tỉ số nén không nhường máy chưa đạt; …ScGDd đang sửa → soát
 - Màn Động cơ #1704: …Phacv chỉ làm nốt C2 rồi dừng (context 59 %), soát session_011tAj4NuZv1pagssxpqxRmR trên SHA mới
 - Động cơ 5 việc (43 máy đường cũ, đơn vị như nguồn, ô lọc theo hãng, trường tờ hãng, tab Tổ máy): session_011tAj4QPR1MJyuR3jgmgnn1 (trang-thai/man-dong-co-2.md)
 - Gói IB2600626251 "Gần đạt nhất" + xếp máy mã gốc không đạt xuống sau: Khoa 14/12 TẠM BỎ QUA, không hỏi lại tới khi Khoa nhắc
@@ -46,7 +46,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 - Ghép đầu phát theo từng dòng + quy đổi kW: …QQitM, PR sau #1690 (ghep-dau-phat-2)
 - koten OCR 2: …ScJxJ, sau #1686 (koten-ocr-2)
 - Nạp 87 tờ Perkins: phiên trên máy local_09edfc80-d7bf-42c9-b66d-789e9f44c327 (trang-thai/perkins-87.md)
-- Keypower: #1706 (+204 tờ) và #1707 (+27 tờ + 3 cấu hình riêng, chứa #1706) đang đo top 30 → soát; 22 tờ cùng máy khác tên chờ Khoa (trang-thai/keypower-207.md)
+- Keypower: #1706 (+204 tờ) và #1707 (+27 tờ + 3 cấu hình riêng, chứa #1706) đang đo top 30 → soát; 22 tờ cùng máy khác tên Khoa duyệt 15/12 nạp vào model trang: PR riêng chồng #1707 (trang-thai/keypower-207.md)
 - Chưa giao: catalogue genmac / saonon / tide / senci / bobig
 
 **Bẫy vừa gặp:** điều phối đề xuất "trừ điểm chưa rõ để máy trượt một mục lên trên" mà quên luật Khoa 13/12 (cấu hình KHÔNG ĐẠT bị bỏ khỏi danh sách, `dropNotMet`): máy đó lên đầu ứng viên rồi bị bỏ, danh sách còn tệ hơn.
