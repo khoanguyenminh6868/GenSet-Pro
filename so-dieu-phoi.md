@@ -23,7 +23,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 | #1698 | điều tốc | session_011tAj4PzMgH9SX7EtMbDbzB | 1929f154 (đã thêm WP4.1D66E200); Khoa duyệt 15/12: C3 (dòng chào ghi rõ một loại thì dùng loại đó, chỉ NCC ghi một loại ở mọi trang) đang làm trong PR này → soát; C1 2806C = điện tử làm SAU khi #1696 merge (nhớ nhắn); C4 tìm tờ 4 động cơ: phiên trên máy local_0ad6f5c5 (trang-thai/to-hang-4-dong-co.md) |
 | #1696 | 87 tờ Perkins | local_09edfc80 | CI đỏ freq-maker-one, đã nhắn sửa → soát |
 | #1719 | koten OCR 2 | session_011tAj4MnqKw8tiPK8Nj199i (trang-thai/koten-ocr-2.md) | base đã đổi sang main, đang gộp main + đo top 30 → soát |
-| #1666 / #1667 | web đợt 6, 28 NCC | session_011tAj4Sbcn7EVdjb8hK3WNe (trang-thai/web-dot-6-lan-3.md) | soát lần 2 KHÔNG ĐẠT (9 nhãn mức, máy tàu); đang sửa; 3 câu chờ Khoa rồi mới đo top 30 MỘT lần; xong nhắn phiên …SXvn7 đo #1701 |
+| #1666 / #1667 | web đợt 6, 28 NCC | session_011tAj4Sbcn7EVdjb8hK3WNe (trang-thai/web-dot-6-lan-3.md) | soát lần 2 KHÔNG ĐẠT (9 nhãn mức, máy tàu); đang sửa; Khoa đáp 15/12: huayuan giữ n120 bỏ n119 + n121; 8 trang Industrial Engine weichai-power GIỮ làm động cơ của hãng; bỏ 6 ô bore; rồi đo top 30 MỘT lần → soát; xong nhắn phiên …SXvn7 đo #1701 |
 | #1692 / #1693 | công suất 10 dòng; sửa nhỏ | …N7C8p | đã nhắn gộp main sau #1686 + chốt SHA (trang-thai/sua-nho-1412-b.md) → soát |
 | #1695 | ComAp PR 2 | session_011tAj4MyZWBbAr9z7TbDpfY | ad7d3179 soát ĐẠT; phần thêm (luật mô-đun, 635ac14f) đang đo nền, CHƯA soát → soát phần thêm rồi merge; C1 / C2 soat-1695 chờ Khoa |
 
