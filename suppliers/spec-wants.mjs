@@ -58,19 +58,44 @@ const FUEL_EL = /common\s*-?\s*rail|\bHPCR\b|\bMCRS\b|\bXPI\b|共轨|\b[MH]?EUI\
 const FUEL_MECH = /mechan|机械|in-?\s*line\s*pump|pump-line-nozzle|\bPT\b|monoblock|rotary|distributor/i;
 const FUEL_TEXT = /common\s*-?\s*rail|unit\s*-?\s*pump|high\s*-?\s*pressure\s*common/i;
 const fuelFacts = (facts) => (facts || []).filter((f) => f?.key === "fuelsys" || (f?.key === "gov" && FUEL_TEXT.test(String(f.value ?? ""))));
-// Trạng thái điều tốc của một động cơ theo mọi fact của ĐÚNG mã (facts: fact động cơ của modelFacts). Thứ tự luật ở MỘT chỗ:
+// Câu tờ hãng đúng mã KHÔNG thành fact `gov` (Khoa duyệt 14/12/2026, điều tra dieu-toc-hai-loai G1 / G2), danh sách TƯỜNG MINH theo số
+// nguồn; `line` có nguyên văn trong sources/<supplierId>/<n>.md (test kiểm). `kind` "m" / "e": như một ô tờ hãng; "m-opt-e": tờ ghi
+// điều tốc điện tử ở mục "Optional equipment", không ghi điều tốc tiêu chuẩn → tiêu chuẩn cơ khí, tuỳ chọn điện tử (Khoa 14/12/2026).
+export const GOV_MAKER_LINES = [
+  { supplierId: "perkins", n: 102, model: "404D-22G", kind: "m", line: "Mechanically governed cassette type fuel injection pump" },
+  { supplierId: "perkins", n: 103, model: "404D-22TG", kind: "e", line: "Electronically governed cassette type fuel injection pump" },
+  { supplierId: "perkins", n: 2009, model: "403D-11G", kind: "m", line: "Mechanically governed cassette type fuel injection pump" },
+  ...[[1031, "1103A-33G"], [1032, "1103A-33TG1"], [1034, "1103A-33TG2"], [1037, "1104A-44TG1"], [1033, "1104A-44TG2"]].map(([n, model]) => ({ supplierId: "perkins", n, model, kind: "m-opt-e", head: "Optional equipment", line: "Woodward electronic governor (LCG2)" })),
+].map((x) => ({ ...x, khoa: "Khoa 14/12/2026" }));
+// Khoá mã như CAT.keyOf (bỏ dấu cách / gạch / chấm / gạch chéo, viết hoa); dấu khác ("★" chú thích của ettes-power) giữ: không gộp mã gần giống.
+export const govKeyOf = (m) => String(m ?? "").normalize("NFKC").toUpperCase().replace(/[\s\-.\/_]/g, "");
+// Trạng thái điều tốc của một động cơ theo mọi fact của ĐÚNG mã (facts: fact động cơ của modelFacts; model: mã / khoá động cơ cho
+// GOV_MAKER_LINES; own: NCC của dòng đang chào / của cấu hình). Thứ tự luật ở MỘT chỗ:
+//   m-opt-e  Perkins G1 (GOV_MAKER_LINES): HSMT cơ khí đạt, điện tử "cần xác nhận khi đặt hàng";
+//   sheet    tờ hãng đúng mã (fact `sheet`, hay câu GOV_MAKER_LINES) ghi MỘT kiểu, nguồn khác ghi kiểu kia (G2): theo tờ hãng (`kind`);
+//            NCC trong `own` ghi kiểu kia → `ownOther` (cần xác nhận, như makerSheetChecks);
 //   both     một NCC ghi cả hai kiểu (một ô hai chữ, hay hai dòng / hai trang của cùng NCC trái nhau; nhóm G5): "cần xác nhận", không mâu thuẫn;
 //   conflict các NCC ghi khác nhau, hoặc chỉ có ô cơ khí mà hệ nhiên liệu của mã là common rail / EUI / EUP: "chưa rõ";
 //   e / m    mọi ô đọc được một kiểu;
 //   e + fuel không ô điều tốc nào (trừ ô chữ hệ nhiên liệu) mà hệ nhiên liệu của mã là common rail / EUI / EUP, không nguồn hệ nhiên liệu
 //            nào ghi bơm cơ: điện tử như ô ghi điện tử; căn cứ ở `fuel` (dữ liệu kiểm, không in "suy ra" lên màn hình — Khoa 14/12/2026);
 //   none     không ô nào.
-// CHƯA duyệt (thêm khi Khoa duyệt, ĐẦU hàm, trước "both"; bước chấm vẫn giữ luật makerSheetChecks "NCC của chính cấu hình ghi kiểu kia
-// thì không theo tờ hãng" → khi đó rơi về "both" / "conflict" như nay): tờ hãng đúng mã khi các NCC trái nhau (G2: fact `sheet` một kiểu →
-// trạng thái "e" / "m" + `sheet`), Perkins 1103A / 1104A "cơ khí, tuỳ chọn điện tử" (G1: danh sách tường minh câu tờ hãng → trạng thái
-// "m-opt-e": HSMT cơ khí đạt, điện tử "cần xác nhận"). Mỗi trạng thái mới chỉ cần thêm một nhánh ở scoreRow và govChecks.
-export function govStateOf(facts) {
+// Trạng thái mới: thêm một nhánh ở đây (đúng chỗ trong thứ tự), ở scoreRow và ở config-bot govChecks.
+export function govStateOf(facts, { model = null, own = [] } = {}) {
+  const key = model ? govKeyOf(model) : null, lines = key ? GOV_MAKER_LINES.filter((x) => govKeyOf(x.model) === key) : [];
+  const opt = lines.find((x) => x.kind === "m-opt-e");
+  if (opt) return { state: "m-opt-e", maker: opt, list: govRead(facts) };
   const list = govRead(facts), kinds = list.filter((g) => g.kind), bySup = new Map();
+  // Tờ hãng đúng mã: ô `sheet` (makerSheetChecks đọc cùng ô) + câu GOV_MAKER_LINES của mã.
+  const sheets = [...list.filter((g) => g.f.sheet && g.kind), ...lines.map((x) => ({ f: { key: "gov", value: x.line, supplierId: x.supplierId, n: x.n, line: x.line, sheet: true, makerLine: true }, kind: x.kind }))];
+  const sk = new Set(sheets.map((g) => g.kind));
+  if (sheets.length && sk.size === 1 && !sk.has("both")) {
+    const kind = [...sk][0], others = kinds.filter((g) => !g.f.sheet && g.kind !== kind);
+    if (others.length) {
+      const ownIds = new Set(own || []), ownOther = [...new Set(others.map((g) => g.f.supplierId).filter((id) => ownIds.has(id)))];
+      return { state: "sheet", kind, sheet: sheets[0].f, others: [...new Set(others.map((g) => g.f.supplierId))], ...(ownOther.length ? { ownOther } : {}), list };
+    }
+  }
   for (const g of kinds) { const s = bySup.get(g.f.supplierId) || new Set(); for (const k of g.kind === "both" ? ["e", "m"] : [g.kind]) s.add(k); bySup.set(g.f.supplierId, s); }
   const both = [...bySup].filter(([, s]) => s.size > 1).map(([id]) => id);
   if (both.length) return { state: "both", both, list };
@@ -172,27 +197,35 @@ export function wantText(kind, want) {
   return "";
 }
 // Một dòng ứng viên: facts của động cơ (ef) và đầu phát (af, null khi dòng không có đầu phát đọc được) → { score, why[], marks{} }.
-export function scoreRow(wants, ef, af) {
+// opts.model: khoá / mã động cơ của dòng, opts.own: NCC của dòng (điều tốc: tờ hãng đúng mã, câu tờ hãng tường minh).
+export function scoreRow(wants, ef, af, { model = null, own = [] } = {}) {
   let score = 0;
   const why = [], ask = [], marks = {}, basis = {};
   for (const [kind, want] of Object.entries(wants || {})) {
     if (!(kind in FACT_KEY)) continue;
     const facts = PART[kind] === "engine" ? ef : af;
     if (!facts) continue;
-    let list = facts.filter((f) => f.key === FACT_KEY[kind]), fits = null, gs = null;
-    // Điều tốc (dieu-toc-doc-dung): ngoại lệ tường minh, NCC ghi cả hai kiểu, hệ nhiên liệu common rail / EUI / EUP (govStateOf).
+    let list = facts.filter((f) => f.key === FACT_KEY[kind]), fits = null, gs = null, askText = null, vals = null;
+    // Điều tốc (dieu-toc-doc-dung): Perkins tuỳ chọn, tờ hãng đúng mã, NCC ghi cả hai kiểu, ngoại lệ tường minh, hệ nhiên liệu (govStateOf).
     if (kind === "governor") {
-      gs = govStateOf(facts);
+      gs = govStateOf(facts, { model, own });
       list = gs.list.map((g) => g.f);
-      fits = gs.state === "both" || (gs.state === "conflict" && gs.fuel) ? null : gs.fuel ? [want === "e"] : gs.list.map((g) => (g.kind ? g.kind === want : null));
+      const src = (f) => `${f.supplierId} [${f.n}]`;
+      if (gs.state === "m-opt-e") { fits = [want === "m" ? true : null]; vals = `cơ khí, tuỳ chọn điện tử (tờ hãng ${src(gs.maker)})`; askText = `${LABEL[kind]} (điện tử là tuỳ chọn, xác nhận khi đặt hàng)`; }
+      else if (gs.state === "sheet") { fits = gs.ownOther ? [null] : [gs.kind === want]; vals = `${wantText(kind, gs.kind)} (tờ hãng ${src(gs.sheet)})`; askText = `${LABEL[kind]} (NCC của dòng ghi khác tờ hãng)`; }
+      else if (gs.state === "both") { fits = [null]; askText = `${LABEL[kind]} (NCC ghi cả hai kiểu)`; }
+      else if (gs.state === "conflict" && gs.fuel) fits = [null];
+      else if (gs.fuel) { fits = [want === "e"]; vals = wantText(kind, "e"); }
+      else fits = gs.list.map((g) => (g.kind ? g.kind === want : null));
+      if (gs.state === "sheet" || gs.state === "m-opt-e") basis[kind] = { sheet: [gs.sheet || gs.maker].map((f) => ({ supplierId: f.supplierId, n: f.n, line: f.line })), ...(gs.others ? { others: gs.others } : {}) };
     }
-    const v = gs?.state === "both" ? "both" : fits === null && gs ? "unclear" : verdictOf(fits || list.map((f) => fitOf(kind, want, f.value)));
-    marks[kind] = v === "both" ? "unclear" : v;
+    const v = verdictOf(fits || list.map((f) => fitOf(kind, want, f.value)));
+    marks[kind] = v;
     if (gs?.state === "e" && gs.fuel) basis[kind] = { fuel: gs.fuel.map((f) => ({ supplierId: f.supplierId, n: f.n, line: f.line, value: f.value })) };
-    const vals = gs?.fuel && gs.state === "e" ? wantText(kind, "e") : [...new Set(list.map((f) => String(f.value).trim()))].slice(0, 3).join(" / ");
+    vals ||= [...new Set(list.map((f) => String(f.value).trim()))].slice(0, 3).join(" / ");
     if (v === "met") { score += POINTS[kind]; why.push(`${LABEL[kind]} ${vals} đạt HSMT ${wantText(kind, want)}`); }
     else if (v === "not_met") { score += FAIL; why.push(`${LABEL[kind]} ${vals}, HSMT yêu cầu ${wantText(kind, want)}`); }
-    else ask.push(v === "none" ? LABEL[kind] : v === "both" ? `${LABEL[kind]} (NCC ghi cả hai kiểu)` : `${LABEL[kind]} (nguồn ghi khác nhau)`);
+    else ask.push(v === "none" ? LABEL[kind] : askText || `${LABEL[kind]} (nguồn ghi khác nhau)`);
   }
   if (ask.length) why.push(`cần xác nhận: ${ask.join(", ")}`);
   return { score, why, marks, ...(Object.keys(basis).length ? { basis } : {}) };

@@ -3280,7 +3280,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // Sáu mục thông số chuẩn (diem-thong-so-chuan, Khoa 14/12/2026 "Làm hết đi"; spec-wants.mjs): đạt +20..+40, mọi nguồn không đạt -300
       // (dòng ở lại, không loại), không nguồn / nguồn khác nhau 0 và "cần xác nhận". Độ ồn không chấm.
       if (specPointsOn() && hints.wants) {
-        const sp = SW.scoreRow(hints.wants, rf, a ? af : null);
+        const sp = SW.scoreRow(hints.wants, rf, a ? af : null, { model: e.key, own: [u.supplierId].filter(Boolean) });
         score += sp.score;
         // Căn cứ giữ để truy lại (điều tốc điện tử theo hệ nhiên liệu common rail / EUI / EUP, dieu-toc-doc-dung): không in lên màn hình.
         if (sp.basis) specBasis = sp.basis;
@@ -8448,9 +8448,14 @@ export function altModelChecks(c, reqs) {
 // (spec-wants.mjs: one function since dieu-toc-doc-dung, Khoa 14/12/2026: GAC / 电控 / ECU are electronic on both sides).
 export const govWant = SW.govWant, govKind = SW.govKind;
 const GOV_VI = { e: "điện tử", m: "cơ khí" };
+// The suppliers of a configuration (its parts' catalog rows, its supplier lines): the ones whose own pages may tell the build it delivers.
+const ownSuppliers = (c) => new Set([...["engine", "alternator", "genset"].map((p) => c[p]?.src?.kind === "catalog" ? c[p].src.supplierId : null), ...(c.suppliers || []).map((s) => s.supplierId)].filter(Boolean));
 const govSrc = (f) => `${String(f.value).trim()} (${f.supplierId}${f.n != null ? ` [${f.n}]` : ""})`;
 export const GOV_BOTH_MARK = "có thể cấp, cần xác nhận khi đặt hàng (Khoa 14/12/2026)";
 // The governor check of an engine by its sources (factsOf engine; SW.govStateOf reads the kind, the explicit exceptions included):
+//   - Perkins 1103A / 1104A of SW.GOV_MAKER_LINES ("m-opt-e", G1) and a maker's sheet of this very model stating one kind where other
+//     sources state the other ("sheet", G2) (Khoa 14/12/2026): by the sheet, `rule: "gov-to-hang"`, whatever the agent wrote; electronic
+//     asked of the G1 engines, or a supplier of this configuration writing the other kind: "confirm" (order).
 //   - sources of BOTH kinds (the agent's / another rule's "không đạt"): "chưa rõ", naming each source, as the rule of sources that
 //     disagree does for the compression ratio (comprChecks) (chua-ro-ba-ca, Khoa 13/12/2026). A mechanical cell of an engine whose
 //     fuel system is common rail / EUI / EUP is such a disagreement too (dieu-toc-doc-dung, Khoa 14/12/2026).
@@ -8466,7 +8471,21 @@ export function govChecks(c, reqs, facts = []) {
     const want = govWant(r.requirement) || govWant(r.quote);
     const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item));
     if (!want || (x && (x.rule === "to-hang" || x.version || x.parts?.length))) continue;
-    const gs = SW.govStateOf(facts), model = c.engine.model;
+    const gs = SW.govStateOf(facts, { model: c.engine.model, own: [...ownSuppliers(c)] }), model = c.engine.model;
+    const lvl = r.level === "option" ? "option" : "core", head = { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", part: "engine", level: lvl };
+    // Perkins tiêu chuẩn cơ khí, tuỳ chọn điện tử (G1) và tờ hãng đúng mã (G2), Khoa 14/12/2026: theo tờ hãng, ghi đè check của agent.
+    if (gs.state === "m-opt-e" || gs.state === "sheet") {
+      const f = gs.state === "sheet" ? gs.sheet : gs.maker, at = `${f.supplierId} [${f.n}]`;
+      const ask = gs.state === "m-opt-e" ? want === "e" : !!gs.ownOther;
+      const note = gs.state === "m-opt-e"
+        ? `Code ghi: tờ thông số hãng (${at}) ghi điều tốc điện tử ở mục tuỳ chọn ("${f.line}"): tiêu chuẩn cơ khí, tuỳ chọn điện tử; HSMT yêu cầu điều tốc ${GOV_VI[want]}${want === "e" ? `: ${GOV_BOTH_MARK}` : "."}`
+        : `Code ghi: các nguồn ghi khác nhau; theo tờ thông số hãng (${at}: điều tốc ${GOV_VI[gs.kind]}); trang nhà lắp ráp ${gs.others.join(", ")} ghi khác.${gs.ownOther ? ` Nhà cung cấp ${gs.ownOther.join(", ")} trong cấu hình ghi kiểu kia: ${GOV_BOTH_MARK}` : ""}`;
+      const status = ask ? "confirm" : (gs.state === "m-opt-e" ? "m" : gs.kind) === want ? "met" : "not_met";
+      if (x) { delete x.conflict; delete x.govConflict; delete x.govBoth; delete x.confirm; }
+      putCheck(c, x, { ...head, offered: gs.state === "m-opt-e" ? "Cơ khí (tuỳ chọn điện tử)" : GOV_VI[gs.kind][0].toUpperCase() + GOV_VI[gs.kind].slice(1), sourceQuote: f.line,
+        factSrc: { supplierId: f.supplierId, n: f.n, line: f.line }, status, ...(ask ? { confirm: "order" } : {}), byCode: true, rule: "gov-to-hang", govSheet: { state: gs.state, ...(gs.others ? { others: gs.others } : {}), ...(gs.ownOther ? { ownOther: gs.ownOther } : {}) }, note });
+      continue;
+    }
     if (gs.state === "both") {
       const own = gs.list.filter((g) => gs.both.includes(g.f.supplierId) && g.kind), why = `Code ghi: nhà cung cấp ${gs.both.join(", ")} ghi động cơ ${model} có cả hai kiểu điều tốc (cơ khí và điện tử): ${own.map((g) => govSrc(g.f)).join("; ")}; HSMT yêu cầu điều tốc ${GOV_VI[want]}: ${GOV_BOTH_MARK}`;
       const base = { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", part: "engine", level: r.level === "option" ? "option" : "core" };
@@ -8523,7 +8542,7 @@ export function makerSheetChecks(c, reqs, facts = {}, { hsmtCompr = null } = {})
     // A supplier of this very configuration (its rows' src, or among its suppliers) is one that writes otherwise: what it
     // delivers may be that other build (acepow-fuan offers WP10D320E200 both "Mechanically" and "Electronic"), so the
     // maker's sheet does not decide (điều phối 2026-11-11). Kept "unclear", with why.
-    const own = new Set([...["engine", "alternator", "genset"].map((p) => c[p]?.src?.kind === "catalog" ? c[p].src.supplierId : null), ...(c.suppliers || []).map((s) => s.supplierId)].filter(Boolean));
+    const own = ownSuppliers(c);
     const mine = [...new Set(others.map((g) => g.supplierId).filter((id) => own.has(id)))];
     if (mine.length) {
       const why = `Code ghi: tờ thông số hãng (${sheets[0].supplierId} [${sheets[0].n}]) ghi khác nguồn của chính nhà cung cấp ${mine.join(", ")} trong cấu hình; nhà cung cấp có thể giao bản khác nên chưa theo tờ hãng, cần xác nhận.`;

@@ -169,6 +169,86 @@ test("(3) ngoại lệ tường minh: 5 trang tự mâu thuẫn bỏ ô; 3 ô yo
   assert.equal(k.checks[0].status, "unclear", "không còn nguồn nào ghi khác tờ hãng: không có gì để theo tờ hãng");
 });
 
+test("(6) Perkins 1103A / 1104A (G1): tiêu chuẩn cơ khí, tuỳ chọn điện tử — HSMT cơ khí đạt, điện tử cần xác nhận khi đặt hàng", () => {
+  const f = [gov("sanq-power", 1049, "Electronic/mechanical"), gov("depco-power", 2437, "Mechanical"), gov("younes-bros", 1023, "Electronic")];
+  for (const model of ["1103A-33G", "1103A33G", "1103A-33TG1", "1103A-33TG2", "1104A-44TG1", "1104A-44TG2"]) assert.equal(SW.govStateOf(f, { model }).state, "m-opt-e", model);
+  const m = pick(f, "m"), e = SW.scoreRow({ governor: "e" }, f, null, { model: "1104A-44TG2" });
+  assert.equal(SW.scoreRow({ governor: "m" }, f, null, { model: "1103A-33G" }).score, SW.POINTS.governor);
+  assert.equal(m.marks.governor, "unclear", "không có mã: luật cũ (NCC ghi cả hai)");
+  assert.equal(e.score, 0);
+  assert.ok(e.why.includes("cần xác nhận: điều tốc (điện tử là tuỳ chọn, xác nhận khi đặt hàng)"), e.why.join(" | "));
+  assert.deepEqual(e.basis.governor.sheet, [{ supplierId: "perkins", n: 1033, line: "Woodward electronic governor (LCG2)" }]);
+  for (const st of ["not_met", "met", "unclear", null]) {
+    const xm = judge(f, st, "m", "1103A-33TG1"), xe = judge(f, st, "e", "1103A-33TG1");
+    assert.equal(xm.status, "met", String(st));
+    assert.equal(xm.rule, "gov-to-hang");
+    assert.deepEqual(xm.factSrc, { supplierId: "perkins", n: 1032, line: "Woodward electronic governor (LCG2)" });
+    assert.equal(xe.status, "confirm");
+    assert.equal(xe.confirm, "order");
+    assert.ok(!xe.govBoth && !xe.conflict);
+  }
+  // Ca âm: mã Perkins khác (1104A-44T, 1106A-70TG1) không thuộc danh sách → luật thường.
+  assert.notEqual(SW.govStateOf(f, { model: "1104A-44T" }).state, "m-opt-e");
+  assert.notEqual(SW.govStateOf(f, { model: "1106A-70TG1" }).state, "m-opt-e");
+  assert.notEqual(SW.govStateOf(f, { model: "1104A44TG1★" }).state, "m-opt-e", "khoá có dấu chú thích là mã riêng của danh mục: không gộp");
+});
+
+test("(5) tờ hãng đúng mã ghi một kiểu, NCC trái nhau (G2): theo tờ hãng; NCC của dòng / cấu hình ghi kiểu kia → cần xác nhận", () => {
+  const wp = [{ ...gov("weichai-power", 113, "Electronic Governor"), sheet: true }, gov("acepow-fuan", 104, "Electronic"), gov("acepow-fuan", 104, "Mechanically"), gov("jet-power", 135, "Mechanical"), gov("landtop-fuzhou", 104, "Electronic")];
+  const s = SW.govStateOf(wp, { model: "WP10D200E200" });
+  assert.equal(s.state, "sheet");
+  assert.equal(s.kind, "e");
+  assert.deepEqual(s.others, ["acepow-fuan", "jet-power"]);
+  assert.equal(SW.scoreRow({ governor: "e" }, wp, null, { own: ["landtop-fuzhou"] }).score, SW.POINTS.governor);
+  assert.equal(SW.scoreRow({ governor: "m" }, wp, null, { own: ["landtop-fuzhou"] }).score, SW.FAIL);
+  const ownM = SW.scoreRow({ governor: "e" }, wp, null, { own: ["jet-power"] });
+  assert.equal(ownM.score, 0);
+  assert.ok(ownM.why.includes("cần xác nhận: điều tốc (NCC của dòng ghi khác tờ hãng)"), ownM.why.join(" | "));
+  // Bước chấm: NCC của cấu hình là nguồn của "x"; landtop ghi đúng tờ → theo tờ; jet-power ghi kiểu kia → cần xác nhận.
+  const c1 = { ...cfg("WP10D200E200", [chk("not_met")]), suppliers: [{ supplierId: "landtop-fuzhou", n: 104 }] };
+  govChecks(c1, [govReq()], wp);
+  assert.equal(c1.checks[0].status, "met");
+  assert.equal(c1.checks[0].rule, "gov-to-hang");
+  assert.match(c1.checks[0].note, /theo tờ thông số hãng \(weichai-power \[113\]: điều tốc điện tử\); trang nhà lắp ráp acepow-fuan, jet-power ghi khác\./);
+  const c2 = { ...cfg("WP10D200E200", [chk("met")]), suppliers: [{ supplierId: "jet-power", n: 135 }] };
+  govChecks(c2, [govReq()], wp);
+  assert.equal(c2.checks[0].status, "confirm");
+  assert.deepEqual(c2.checks[0].govSheet.ownOther, ["jet-power"]);
+  const c3 = { ...cfg("WP10D200E200", [chk("unclear")]), suppliers: [{ supplierId: "landtop-fuzhou", n: 104 }] };
+  govChecks(c3, [govReq("m")], wp);
+  assert.equal(c3.checks[0].status, "not_met", "tờ hãng điện tử, HSMT cơ khí");
+  // Câu tờ Perkins tường minh: 403D-11G / 404D-22G cơ khí, 404D-22TG điện tử.
+  const p = [gov("sanq-power", 1007, "Electronic"), gov("depco-power", 2439, "Mechanical")];
+  assert.deepEqual([SW.govStateOf(p, { model: "404D-22G" }).kind, SW.govStateOf(p, { model: "403D-11G" }).kind, SW.govStateOf(p, { model: "404D-22TG" }).kind], ["m", "m", "e"]);
+  assert.equal(SW.govStateOf(p, { model: "404D-22G" }).sheet.makerLine, true);
+});
+
+test("(5) ca âm: tờ hãng trái nhau, mọi nguồn cùng kiểu tờ, không tờ hãng, tờ của mã khác → luật thường", () => {
+  const two = [{ ...gov("m1", 1, "Electronic"), sheet: true }, { ...gov("m2", 2, "Mechanical"), sheet: true }, gov("a", 3, "Mechanical")];
+  assert.equal(SW.govStateOf(two).state, "conflict");
+  const same = [{ ...gov("m1", 1, "Electronic"), sheet: true }, gov("a", 3, "Electronic")];
+  assert.equal(SW.govStateOf(same).state, "e");
+  assert.equal(SW.govStateOf([gov("a", 1, "Electronic"), gov("b", 2, "Mechanical")], { model: "WP10D200E200" }).state, "conflict", "không có fact tờ hãng");
+  assert.equal(SW.govStateOf([gov("sanq-power", 1007, "Electronic"), gov("depco-power", 2439, "Mechanical")], { model: "404D-22" }).state, "conflict", "câu tờ của 404D-22G không cho mã khác");
+  // Tờ hãng thắng "NCC ghi cả hai" của nhà lắp ráp ngoài cấu hình.
+  const both = [{ ...gov("weichai-power", 114, "Electronic Governor"), sheet: true }, gov("acepow-fuan", 104, "Electronic"), gov("acepow-fuan", 104, "Mechanically")];
+  assert.equal(SW.govStateOf(both).state, "sheet");
+  assert.equal(SW.govStateOf(both, { own: ["acepow-fuan"] }).ownOther[0], "acepow-fuan");
+});
+
+test("câu tờ hãng tường minh có nguyên văn trong sources", async () => {
+  const fs = await import("node:fs");
+  const C = globalThis.GenbidCatalog;
+  for (const x of SW.GOV_MAKER_LINES) {
+    const t = fs.readFileSync(new URL(`./sources/${x.supplierId}/${x.n}.md`, import.meta.url), "utf8");
+    assert.ok(t.includes(x.line), `${x.supplierId}[${x.n}] ${x.line}`);
+    assert.ok(t.includes(x.model), `${x.supplierId}[${x.n}] ${x.model}`);
+    if (x.head) assert.ok(t.includes(x.head));
+    if (C?.keyOf) assert.equal(SW.govKeyOf(x.model), C.keyOf(x.model));
+  }
+  assert.equal(SW.GOV_MAKER_LINES.length, 8);
+});
+
 test("(3) ca âm: ngoại lệ chỉ đúng NCC + số nguồn + giá trị; chữ MEUI ở chỗ khác vẫn là hai kiểu", () => {
   assert.equal(SW.govStateOf([gov("depco-power", 2126, "Mechanical")]).state, "m", "depco số nguồn khác: giữ");
   assert.equal(SW.govStateOf([gov("depco-power", 2256, "Electrical")]).state, "e", "cùng số nguồn, giá trị khác: giữ (không bỏ)");
