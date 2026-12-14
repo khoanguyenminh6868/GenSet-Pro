@@ -1,0 +1,2718 @@
+them	1166|engine|TAD1341GE|LSV380S3-6|60	spec.fuel		73 [L/H]
+them	1166|engine|TAD1341GE|LSV380S3-6|60	spec.fuel75		55 [L/H]
+them	1166|engine|TAD1341GE|LSV380S3-6|60	spec.fuel50		38 [L/H]
+them	1166|engine|TAD1341GE|LSV380S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1166|engine|TAD1341GE|LSV380S3-6|60	spec.speed		1800 [rpm]
+them	1166|engine|TAD1341GE|LSV380S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1166|engine|TAD1341GE|LSV380S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1166|engine|TAD1341GE|LSV380S3-6|60	spec.insul		NEMA MG1, Class H
+them	1166|engine|TAD1341GE|LSV380S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1167|engine|TAD1342GE|LSV440S3-6|60	spec.fuel		88 [L/H]
+them	1167|engine|TAD1342GE|LSV440S3-6|60	spec.fuel75		66 [L/H]
+them	1167|engine|TAD1342GE|LSV440S3-6|60	spec.fuel50		45 [L/H]
+them	1167|engine|TAD1342GE|LSV440S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1167|engine|TAD1342GE|LSV440S3-6|60	spec.speed		1800 [rpm]
+them	1167|engine|TAD1342GE|LSV440S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1167|engine|TAD1342GE|LSV440S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1167|engine|TAD1342GE|LSV440S3-6|60	spec.insul		NEMA MG1, Class H
+them	1167|engine|TAD1342GE|LSV440S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1201|engine|DP086CE|LSDS335S3|50	spec.fuel75		47 [L/h]
+them	1201|engine|DP086CE|LSDS335S3|50	spec.fuel50		31.3 [L/h]
+them	1201|engine|DP086CE|LSDS335S3|50	spec.voltage		230/400 [V]
+them	1201|engine|DP086CE|LSDS335S3|50	spec.speed		1500 [rpm]
+them	1202|engine|DP158LD|LSDS580S3|50	spec.fuel75		83.4 [L/h]
+them	1202|engine|DP158LD|LSDS580S3|50	spec.fuel50		55.1 [L/h]
+them	1202|engine|DP158LD|LSDS580S3|50	spec.voltage		230/400 [V]
+them	1202|engine|DP158LD|LSDS580S3|50	spec.speed		1500 [rpm]
+mat	1203|engine|DP158CC|LSDS630S3|50	spec.fuel	123.6 [L/h]	
+them	1203|engine|DP158CC|LSDS630S3|50	spec.voltage		230/400 [V]
+them	1203|engine|DP158CC|LSDS630S3|50	spec.speed		1500 [rpm]
+them	1204|engine|DP158CD|LSDS705S3|50	spec.fuel75		103.8 [L/h]
+them	1204|engine|DP158CD|LSDS705S3|50	spec.fuel50		71.2 [L/h]
+them	1204|engine|DP158CD|LSDS705S3|50	spec.voltage		230/400 [V]
+them	1204|engine|DP158CD|LSDS705S3|50	spec.speed		1500 [rpm]
+them	1205|engine|DP222LC|LSDS830S3|50	spec.fuel75		119.1 [L/h]
+them	1205|engine|DP222LC|LSDS830S3|50	spec.fuel50		79.3 [L/h]
+them	1205|engine|DP222LC|LSDS830S3|50	spec.voltage		230/400 [V]
+them	1205|engine|DP222LC|LSDS830S3|50	spec.speed		1500 [rpm]
+them	1206|engine|DP086CD|LSDS350S3-6|60	spec.voltage		120/208V;240/416V [V]
+them	1206|engine|DP086CD|LSDS350S3-6|60	spec.speed		1800 [rpm]
+them	1207|engine|DP086CE|LSDS385S3-6|60	spec.voltage		120/208V;240/416V [V]
+them	1207|engine|DP086CE|LSDS385S3-6|60	spec.speed		1800 [rpm]
+them	1208|engine|DP158CC|LSDS700S3-6|60	spec.fuel75		106.6 [L/h]
+them	1208|engine|DP158CC|LSDS700S3-6|60	spec.fuel50		72.6 [L/h]
+them	1208|engine|DP158CC|LSDS700S3-6|60	spec.voltage		120/208V;240/416V [V]
+them	1208|engine|DP158CC|LSDS700S3-6|60	spec.speed		1800 [rpm]
+them	1209|engine|YD380D-JP191|LSY8S|50	spec.fuel		3.1 [L/h]
+them	1209|engine|YD380D-JP191|LSY8S|50	spec.fuel75		2.86 [L/h]
+them	1209|engine|YD380D-JP191|LSY8S|50	spec.voltage		230 [V]
+them	1209|engine|YD380D-JP191|LSY8S|50	spec.speed		1500 [rpm]
+them	1210|engine|YD385D-JP193|LSY10S|50	spec.fuel		3.64 [L/h]
+them	1210|engine|YD385D-JP193|LSY10S|50	spec.fuel75		3.12 [L/h]
+them	1210|engine|YD385D-JP193|LSY10S|50	spec.fuel50		2.54 [L/h]
+them	1210|engine|YD385D-JP193|LSY10S|50	spec.voltage		230 [V]
+them	1210|engine|YD385D-JP193|LSY10S|50	spec.speed		1500 [rpm]
+them	1211|engine|YD380D-JP191|LSY11S3|50	spec.fuel		3.1 [L/h]
+them	1211|engine|YD380D-JP191|LSY11S3|50	spec.fuel75		2.86 [L/h]
+them	1211|engine|YD380D-JP191|LSY11S3|50	spec.fuel50		2.23 [L/h]
+them	1211|engine|YD380D-JP191|LSY11S3|50	spec.voltage		230/400 [V]
+them	1211|engine|YD380D-JP191|LSY11S3|50	spec.speed		1500 [rpm]
+them	1212|engine|YD480D-JP195|LSY12S|50	spec.fuel		4.22 [L/h]
+them	1212|engine|YD480D-JP195|LSY12S|50	spec.fuel75		3.43 [L/h]
+them	1212|engine|YD480D-JP195|LSY12S|50	spec.fuel50		2.74 [L/h]
+them	1212|engine|YD480D-JP195|LSY12S|50	spec.voltage		230 [V]
+them	1212|engine|YD480D-JP195|LSY12S|50	spec.speed		1500 [rpm]
+them	1213|engine|YD385D-JP193|LSY12S3|50	spec.fuel		3.64 [L/h]
+them	1213|engine|YD385D-JP193|LSY12S3|50	spec.fuel75		3.12 [L/h]
+them	1213|engine|YD385D-JP193|LSY12S3|50	spec.fuel50		2.54 [L/h]
+them	1213|engine|YD385D-JP193|LSY12S3|50	spec.voltage		230/400 [V]
+them	1213|engine|YD385D-JP193|LSY12S3|50	spec.speed		1500 [rpm]
+them	1214|engine|YND485D-JP197|LSY15S|50	spec.fuel		5.2 [L/h]
+them	1214|engine|YND485D-JP197|LSY15S|50	spec.fuel75		4.36 [L/h]
+them	1214|engine|YND485D-JP197|LSY15S|50	spec.fuel50		3.46 [L/h]
+them	1214|engine|YND485D-JP197|LSY15S|50	spec.voltage		230 [V]
+them	1214|engine|YND485D-JP197|LSY15S|50	spec.speed		1500 [rpm]
+them	1215|engine|YD480D-JP195|LSY15S3|50	spec.fuel		4.22 [L/h]
+them	1215|engine|YD480D-JP195|LSY15S3|50	spec.fuel75		3.43 [L/h]
+them	1215|engine|YD480D-JP195|LSY15S3|50	spec.fuel50		2.74 [L/h]
+them	1215|engine|YD480D-JP195|LSY15S3|50	spec.voltage		230/400 [V]
+them	1215|engine|YD480D-JP195|LSY15S3|50	spec.speed		1500 [rpm]
+them	1216|engine|YND490D-JP199|LSY18S|50	spec.fuel		6.43 [L/h]
+them	1216|engine|YND490D-JP199|LSY18S|50	spec.fuel75		5.77 [L/h]
+them	1216|engine|YND490D-JP199|LSY18S|50	spec.fuel50		4.81 [L/h]
+them	1216|engine|YND490D-JP199|LSY18S|50	spec.voltage		230 [V]
+them	1216|engine|YND490D-JP199|LSY18S|50	spec.speed		1500 [rpm]
+them	1217|engine|YND485D-JP197|LSY18S3|50	spec.fuel		5.2 [L/h]
+them	1217|engine|YND485D-JP197|LSY18S3|50	spec.fuel75		4.36 [L/h]
+them	1217|engine|YND485D-JP197|LSY18S3|50	spec.fuel50		3.46 [L/h]
+them	1217|engine|YND485D-JP197|LSY18S3|50	spec.voltage		230/400 [V]
+them	1217|engine|YND485D-JP197|LSY18S3|50	spec.speed		1500 [rpm]
+them	1218|engine|Y495D-JP200|LSY22S|50	spec.fuel		6.87 [L/h]
+them	1218|engine|Y495D-JP200|LSY22S|50	spec.fuel75		6.15 [L/h]
+them	1218|engine|Y495D-JP200|LSY22S|50	spec.fuel50		5.27 [L/h]
+them	1218|engine|Y495D-JP200|LSY22S|50	spec.voltage		230 [V]
+them	1218|engine|Y495D-JP200|LSY22S|50	spec.speed		1500 [rpm]
+them	1219|engine|YND490D-JP199|LSY23S3|50	spec.fuel		6.43 [L/h]
+them	1219|engine|YND490D-JP199|LSY23S3|50	spec.fuel75		5.77 [L/h]
+them	1219|engine|YND490D-JP199|LSY23S3|50	spec.fuel50		4.81 [L/h]
+them	1219|engine|YND490D-JP199|LSY23S3|50	spec.voltage		230/400 [V]
+them	1219|engine|YND490D-JP199|LSY23S3|50	spec.speed		1500 [rpm]
+them	1220|engine|Y4100D-JP202|LSY25S|50	spec.fuel		7.29 [L/h]
+them	1220|engine|Y4100D-JP202|LSY25S|50	spec.fuel75		5.69 [L/h]
+them	1220|engine|Y4100D-JP202|LSY25S|50	spec.fuel50		4.04 [L/h]
+them	1220|engine|Y4100D-JP202|LSY25S|50	spec.voltage		230 [V]
+them	1220|engine|Y4100D-JP202|LSY25S|50	spec.speed		1500 [rpm]
+them	1221|engine|Y495D-JP200|LSY30S3|50	spec.fuel		6.87 [L/h]
+them	1221|engine|Y495D-JP200|LSY30S3|50	spec.fuel75		6.15 [L/h]
+them	1221|engine|Y495D-JP200|LSY30S3|50	spec.fuel50		5.27 [L/h]
+them	1221|engine|Y495D-JP200|LSY30S3|50	spec.voltage		230/400 [V]
+them	1221|engine|Y495D-JP200|LSY30S3|50	spec.speed		1500 [rpm]
+them	1222|engine|Y4100D-JP202|LSY33S3|50	spec.fuel		7.29 [L/h]
+them	1222|engine|Y4100D-JP202|LSY33S3|50	spec.fuel75		5.69 [L/h]
+them	1222|engine|Y4100D-JP202|LSY33S3|50	spec.fuel50		4.04 [L/h]
+them	1222|engine|Y4100D-JP202|LSY33S3|50	spec.voltage		230/400 [V]
+them	1222|engine|Y4100D-JP202|LSY33S3|50	spec.speed		1500 [rpm]
+them	1223|engine|Y4105D-JP204|LSY41S3|50	spec.fuel		8.8 [L/h]
+them	1223|engine|Y4105D-JP204|LSY41S3|50	spec.fuel75		6.75 [L/h]
+them	1223|engine|Y4105D-JP204|LSY41S3|50	spec.fuel50		5.58 [L/h]
+them	1223|engine|Y4105D-JP204|LSY41S3|50	spec.voltage		230/400 [V]
+them	1223|engine|Y4105D-JP204|LSY41S3|50	spec.speed		1500 [rpm]
+them	1224|engine|Y4102ZLD-J206|LSY55S3|50	spec.fuel		10.8 [L/h]
+them	1224|engine|Y4102ZLD-J206|LSY55S3|50	spec.fuel75		8.52 [L/h]
+them	1224|engine|Y4102ZLD-J206|LSY55S3|50	spec.fuel50		6.71 [L/h]
+them	1224|engine|Y4102ZLD-J206|LSY55S3|50	spec.voltage		230/400 [V]
+them	1224|engine|Y4102ZLD-J206|LSY55S3|50	spec.speed		1500 [rpm]
+them	1225|engine|Y4105ZLD-J208|LSY60S3|50	spec.fuel		12.1 [L/h]
+them	1225|engine|Y4105ZLD-J208|LSY60S3|50	spec.fuel75		9.71 [L/h]
+them	1225|engine|Y4105ZLD-J208|LSY60S3|50	spec.fuel50		7.57 [L/h]
+them	1225|engine|Y4105ZLD-J208|LSY60S3|50	spec.voltage		230/400 [V]
+them	1225|engine|Y4105ZLD-J208|LSY60S3|50	spec.speed		1500 [rpm]
+them	1226|engine|YD4EZLD-J210|LSY70S3|50	spec.fuel		12.3 [L/h]
+them	1226|engine|YD4EZLD-J210|LSY70S3|50	spec.fuel75		9.9 [L/h]
+them	1226|engine|YD4EZLD-J210|LSY70S3|50	spec.fuel50		7.63 [L/h]
+them	1226|engine|YD4EZLD-J210|LSY70S3|50	spec.voltage		230/400 [V]
+them	1226|engine|YD4EZLD-J210|LSY70S3|50	spec.speed		1500 [rpm]
+them	1227|engine|Y4110ZLD-J212|LSY88S3|50	spec.voltage		230/400 [V]
+them	1227|engine|Y4110ZLD-J212|LSY88S3|50	spec.speed		1500 [rpm]
+them	1228|engine|3Z1.1-G42|LSSC11S3|50	spec.fuel		3.6 [L/h]
+them	1228|engine|3Z1.1-G42|LSSC11S3|50	spec.fuel75		2.8 [L/h]
+them	1228|engine|3Z1.1-G42|LSSC11S3|50	spec.fuel50		2 [L/h]
+them	1228|engine|3Z1.1-G42|LSSC11S3|50	spec.voltage		230/400 [V]
+them	1228|engine|3Z1.1-G42|LSSC11S3|50	spec.speed		1500 [rpm]
+them	1229|engine|3ZT1.1-G42|LSSC14S3|50	spec.fuel		4.6 [L/h]
+them	1229|engine|3ZT1.1-G42|LSSC14S3|50	spec.fuel75		3.6 [L/h]
+them	1229|engine|3ZT1.1-G42|LSSC14S3|50	spec.fuel50		2.5 [L/h]
+them	1229|engine|3ZT1.1-G42|LSSC14S3|50	spec.voltage		230/400 [V]
+them	1229|engine|3ZT1.1-G42|LSSC14S3|50	spec.speed		1500 [rpm]
+them	1230|engine|4Z2.3-G21|LSSC17S3|50	spec.fuel		6.1 [L/h]
+them	1230|engine|4Z2.3-G21|LSSC17S3|50	spec.fuel75		4.8 [L/h]
+them	1230|engine|4Z2.3-G21|LSSC17S3|50	spec.fuel50		3.4 [L/h]
+them	1230|engine|4Z2.3-G21|LSSC17S3|50	spec.voltage		230/400 [V]
+them	1230|engine|4Z2.3-G21|LSSC17S3|50	spec.speed		1500 [rpm]
+them	1231|engine|4Z2.7-G21|LSSC23S3|50	spec.fuel		7.1 [L/h]
+them	1231|engine|4Z2.7-G21|LSSC23S3|50	spec.fuel75		5.5 [L/h]
+them	1231|engine|4Z2.7-G21|LSSC23S3|50	spec.fuel50		3.9 [L/h]
+them	1231|engine|4Z2.7-G21|LSSC23S3|50	spec.voltage		230/400 [V]
+them	1231|engine|4Z2.7-G21|LSSC23S3|50	spec.speed		1500 [rpm]
+them	1232|engine|4Z3.0-G21|LSSC28S3|50	spec.fuel		8.4 [L/h]
+them	1232|engine|4Z3.0-G21|LSSC28S3|50	spec.fuel75		6.3 [L/h]
+them	1232|engine|4Z3.0-G21|LSSC28S3|50	spec.fuel50		4.4 [L/h]
+them	1232|engine|4Z3.0-G21|LSSC28S3|50	spec.voltage		230/400 [V]
+them	1232|engine|4Z3.0-G21|LSSC28S3|50	spec.speed		1500 [rpm]
+them	1233|engine|4Z3.2-G21|LSSC34S3|50	spec.fuel		10.4 [L/h]
+them	1233|engine|4Z3.2-G21|LSSC34S3|50	spec.fuel75		7.9 [L/h]
+them	1233|engine|4Z3.2-G21|LSSC34S3|50	spec.fuel50		5.4 [L/h]
+them	1233|engine|4Z3.2-G21|LSSC34S3|50	spec.voltage		230/400 [V]
+them	1233|engine|4Z3.2-G21|LSSC34S3|50	spec.speed		1500 [rpm]
+them	1234|engine|4ZT4.1-G21|LSSC69S3|50	spec.fuel		19.4 [L/h]
+them	1234|engine|4ZT4.1-G21|LSSC69S3|50	spec.fuel75		14.1 [L/h]
+them	1234|engine|4ZT4.1-G21|LSSC69S3|50	spec.fuel50		10 [L/h]
+them	1234|engine|4ZT4.1-G21|LSSC69S3|50	spec.voltage		230/400 [V]
+them	1234|engine|4ZT4.1-G21|LSSC69S3|50	spec.speed		1500 [rpm]
+them	1235|engine|4ZTAA4.1-G21|LSSC75S3|50	spec.fuel		20.1 [L/h]
+them	1235|engine|4ZTAA4.1-G21|LSSC75S3|50	spec.fuel75		15.3 [L/h]
+them	1235|engine|4ZTAA4.1-G21|LSSC75S3|50	spec.fuel50		10.5 [L/h]
+them	1235|engine|4ZTAA4.1-G21|LSSC75S3|50	spec.voltage		230/400 [V]
+them	1235|engine|4ZTAA4.1-G21|LSSC75S3|50	spec.speed		1500 [rpm]
+them	1236|engine|4ZTAA4.1-G22|LSSC83S3|50	spec.fuel		20.5 [L/h]
+them	1236|engine|4ZTAA4.1-G22|LSSC83S3|50	spec.fuel75		16 [L/h]
+them	1236|engine|4ZTAA4.1-G22|LSSC83S3|50	spec.fuel50		10.9 [L/h]
+them	1236|engine|4ZTAA4.1-G22|LSSC83S3|50	spec.voltage		230/400 [V]
+them	1236|engine|4ZTAA4.1-G22|LSSC83S3|50	spec.speed		1500 [rpm]
+them	1237|engine|4HT4.3-G23|LSSC88S3|50	spec.fuel		21.6 [L/h]
+them	1237|engine|4HT4.3-G23|LSSC88S3|50	spec.fuel75		16.4 [L/h]
+them	1237|engine|4HT4.3-G23|LSSC88S3|50	spec.fuel50		11.2 [L/h]
+them	1237|engine|4HT4.3-G23|LSSC88S3|50	spec.voltage		230/400 [V]
+them	1237|engine|4HT4.3-G23|LSSC88S3|50	spec.speed		1500 [rpm]
+them	1238|engine|4HTAA4.3-G23|LSSC125S3|50	spec.fuel		28.3 [L/h]
+them	1238|engine|4HTAA4.3-G23|LSSC125S3|50	spec.fuel75		21.3 [L/h]
+them	1238|engine|4HTAA4.3-G23|LSSC125S3|50	spec.fuel50		14.4 [L/h]
+them	1238|engine|4HTAA4.3-G23|LSSC125S3|50	spec.voltage		230/400 [V]
+them	1238|engine|4HTAA4.3-G23|LSSC125S3|50	spec.speed		1500 [rpm]
+them	1239|engine|4HTAA4.3-G22|LSSC140S3|50	spec.fuel		28.3 [L/h]
+them	1239|engine|4HTAA4.3-G22|LSSC140S3|50	spec.fuel75		21.2 [L/h]
+them	1239|engine|4HTAA4.3-G22|LSSC140S3|50	spec.fuel50		14.1 [L/h]
+them	1239|engine|4HTAA4.3-G22|LSSC140S3|50	spec.voltage		230/400 [V]
+them	1239|engine|4HTAA4.3-G22|LSSC140S3|50	spec.speed		1500 [rpm]
+them	1240|engine|6HTAA6.5-G21|LSSC150S3|50	spec.fuel		30.5 [L/h]
+them	1240|engine|6HTAA6.5-G21|LSSC150S3|50	spec.fuel75		23 [L/h]
+them	1240|engine|6HTAA6.5-G21|LSSC150S3|50	spec.fuel50		16.2 [L/h]
+them	1240|engine|6HTAA6.5-G21|LSSC150S3|50	spec.voltage		230/400 [V]
+them	1240|engine|6HTAA6.5-G21|LSSC150S3|50	spec.speed		1500 [rpm]
+them	1241|engine|6HTAA6.5-G22|LSSC165S3|50	spec.fuel		33.1 [L/h]
+them	1241|engine|6HTAA6.5-G22|LSSC165S3|50	spec.fuel75		25.2 [L/h]
+them	1241|engine|6HTAA6.5-G22|LSSC165S3|50	spec.fuel50		17.6 [L/h]
+them	1241|engine|6HTAA6.5-G22|LSSC165S3|50	spec.voltage		230/400 [V]
+them	1241|engine|6HTAA6.5-G22|LSSC165S3|50	spec.speed		1500 [rpm]
+them	1242|engine|6HTAA6.5-G23|LSSC200S3|50	spec.fuel		39.7 [L/h]
+them	1242|engine|6HTAA6.5-G23|LSSC200S3|50	spec.fuel75		29.5 [L/h]
+them	1242|engine|6HTAA6.5-G23|LSSC200S3|50	spec.fuel50		20.5 [L/h]
+them	1242|engine|6HTAA6.5-G23|LSSC200S3|50	spec.voltage		230/400 [V]
+them	1242|engine|6HTAA6.5-G23|LSSC200S3|50	spec.speed		1500 [rpm]
+them	1243|engine|6DTAA8.9-G21|LSSC220S3|50	spec.fuel		44.1 [L/h]
+them	1243|engine|6DTAA8.9-G21|LSSC220S3|50	spec.fuel75		32.8 [L/h]
+them	1243|engine|6DTAA8.9-G21|LSSC220S3|50	spec.fuel50		22.8 [L/h]
+them	1243|engine|6DTAA8.9-G21|LSSC220S3|50	spec.voltage		230/400 [V]
+them	1243|engine|6DTAA8.9-G21|LSSC220S3|50	spec.speed		1500 [rpm]
+them	1244|engine|6DTAA8.9-G24|LSSC250S3|50	spec.fuel		44.1 [L/h]
+them	1244|engine|6DTAA8.9-G24|LSSC250S3|50	spec.fuel75		32.8 [L/h]
+them	1244|engine|6DTAA8.9-G24|LSSC250S3|50	spec.fuel50		22.8 [L/h]
+them	1244|engine|6DTAA8.9-G24|LSSC250S3|50	spec.voltage		230/400 [V]
+them	1244|engine|6DTAA8.9-G24|LSSC250S3|50	spec.speed		1500 [rpm]
+them	1245|engine|6DTAA8.9-G23|LSSC275S3|50	spec.fuel		55.1 [L/h]
+them	1245|engine|6DTAA8.9-G23|LSSC275S3|50	spec.fuel75		40.7 [L/h]
+them	1245|engine|6DTAA8.9-G23|LSSC275S3|50	spec.fuel50		27.7 [L/h]
+them	1245|engine|6DTAA8.9-G23|LSSC275S3|50	spec.voltage		230/400 [V]
+them	1245|engine|6DTAA8.9-G23|LSSC275S3|50	spec.speed		1500 [rpm]
+them	1246|engine|YD380D-JP192|LSY10S-6|60	spec.voltage		220V [V]
+them	1246|engine|YD380D-JP192|LSY10S-6|60	spec.speed		1800 [rpm]
+them	1247|engine|YD385D-JP194|LSY11S-6|60	spec.fuel75		3.12 [L/h]
+them	1247|engine|YD385D-JP194|LSY11S-6|60	spec.fuel50		2.54 [L/h]
+them	1247|engine|YD385D-JP194|LSY11S-6|60	spec.voltage		220V [V]
+them	1247|engine|YD385D-JP194|LSY11S-6|60	spec.speed		1800 [rpm]
+them	1248|engine|YD480D-JP196|LSY14S-6|60	spec.fuel75		3.43 [L/h]
+them	1248|engine|YD480D-JP196|LSY14S-6|60	spec.fuel50		2.74 [L/h]
+them	1248|engine|YD480D-JP196|LSY14S-6|60	spec.voltage		220V [V]
+them	1248|engine|YD480D-JP196|LSY14S-6|60	spec.speed		1800 [rpm]
+them	1249|engine|YND485D-JP198|LSY18S-6|60	spec.fuel75		4.36 [L/h]
+them	1249|engine|YND485D-JP198|LSY18S-6|60	spec.fuel50		3.46 [L/h]
+them	1249|engine|YND485D-JP198|LSY18S-6|60	spec.voltage		220V [V]
+them	1249|engine|YND485D-JP198|LSY18S-6|60	spec.speed		1800 [rpm]
+them	1250|engine|YND490D-FP228|LSY22S-6|60	spec.fuel75		5.77 [L/h]
+them	1250|engine|YND490D-FP228|LSY22S-6|60	spec.fuel50		4.81 [L/h]
+them	1250|engine|YND490D-FP228|LSY22S-6|60	spec.voltage		220V [V]
+them	1250|engine|YND490D-FP228|LSY22S-6|60	spec.speed		1800 [rpm]
+them	1251|engine|Y495D-JP201|LSY26S-6|60	spec.fuel75		6.15 [L/h]
+them	1251|engine|Y495D-JP201|LSY26S-6|60	spec.fuel50		5.27 [L/h]
+them	1251|engine|Y495D-JP201|LSY26S-6|60	spec.voltage		220V [V]
+them	1251|engine|Y495D-JP201|LSY26S-6|60	spec.speed		1800 [rpm]
+them	1252|engine|Y4100D-JP203|LSY31S-6|60	spec.fuel75		5.69 [L/h]
+them	1252|engine|Y4100D-JP203|LSY31S-6|60	spec.fuel50		4.04 [L/h]
+them	1252|engine|Y4100D-JP203|LSY31S-6|60	spec.voltage		220V [V]
+them	1252|engine|Y4100D-JP203|LSY31S-6|60	spec.speed		1800 [rpm]
+them	1253|engine|Y4105D-JP205|LSY39S-6|60	spec.voltage		220V [V]
+them	1253|engine|Y4105D-JP205|LSY39S-6|60	spec.speed		1800 [rpm]
+them	1254|engine|Y4102ZLD-J207|LSY46S-6|60	spec.fuel75		8.52 [L/h]
+them	1254|engine|Y4102ZLD-J207|LSY46S-6|60	spec.fuel50		6.71 [L/h]
+them	1254|engine|Y4102ZLD-J207|LSY46S-6|60	spec.voltage		220V [V]
+them	1254|engine|Y4102ZLD-J207|LSY46S-6|60	spec.speed		1800 [rpm]
+them	1255|engine|Y4105ZLD-J209|LSY52S-6|60	spec.fuel75		9.71 [L/h]
+them	1255|engine|Y4105ZLD-J209|LSY52S-6|60	spec.fuel50		7.57 [L/h]
+them	1255|engine|Y4105ZLD-J209|LSY52S-6|60	spec.voltage		220V [V]
+them	1255|engine|Y4105ZLD-J209|LSY52S-6|60	spec.speed		1800 [rpm]
+them	1256|engine|YD4EZLD-J211|LSY60S-6|60	spec.fuel75		9.9 [L/h]
+them	1256|engine|YD4EZLD-J211|LSY60S-6|60	spec.fuel50		7.63 [L/h]
+them	1256|engine|YD4EZLD-J211|LSY60S-6|60	spec.voltage		220V [V]
+them	1256|engine|YD4EZLD-J211|LSY60S-6|60	spec.speed		1800 [rpm]
+them	1257|engine|Y4110ZLD-F210|LSY77S-6|60	spec.voltage		220V [V]
+them	1257|engine|Y4110ZLD-F210|LSY77S-6|60	spec.speed		1800 [rpm]
+them	1258|engine|YD380D-JP192|LSY13S3-6|60	spec.voltage		440V [V]
+them	1258|engine|YD380D-JP192|LSY13S3-6|60	spec.speed		1800 [rpm]
+them	1259|engine|YD385D-JP194|LSY14S3-6|60	spec.fuel75		3.12 [L/h]
+them	1259|engine|YD385D-JP194|LSY14S3-6|60	spec.fuel50		2.54 [L/h]
+them	1259|engine|YD385D-JP194|LSY14S3-6|60	spec.voltage		440V [V]
+them	1259|engine|YD385D-JP194|LSY14S3-6|60	spec.speed		1800 [rpm]
+them	1260|engine|YD480D-JP196|LSY18S3-6|60	spec.fuel75		3.43 [L/h]
+them	1260|engine|YD480D-JP196|LSY18S3-6|60	spec.fuel50		2.74 [L/h]
+them	1260|engine|YD480D-JP196|LSY18S3-6|60	spec.voltage		440V [V]
+them	1260|engine|YD480D-JP196|LSY18S3-6|60	spec.speed		1800 [rpm]
+them	1261|engine|YND485D-JP198|LSY21S3-6|60	spec.voltage		440V [V]
+them	1261|engine|YND485D-JP198|LSY21S3-6|60	spec.speed		1800 [rpm]
+them	1262|engine|YND490D-FP228|LSY28S3-6|60	spec.fuel75		5.77 [L/h]
+them	1262|engine|YND490D-FP228|LSY28S3-6|60	spec.fuel50		4.81 [L/h]
+them	1262|engine|YND490D-FP228|LSY28S3-6|60	spec.voltage		440V [V]
+them	1262|engine|YND490D-FP228|LSY28S3-6|60	spec.speed		1800 [rpm]
+them	1263|engine|Y495D-JP201|LSY33S3-6|60	spec.fuel75		6.15 [L/h]
+them	1263|engine|Y495D-JP201|LSY33S3-6|60	spec.fuel50		5.27 [L/h]
+them	1263|engine|Y495D-JP201|LSY33S3-6|60	spec.voltage		440V [V]
+them	1263|engine|Y495D-JP201|LSY33S3-6|60	spec.speed		1800 [rpm]
+them	1264|engine|Y4100D-JP203|LSY39S3-6|60	spec.fuel75		5.69 [L/h]
+them	1264|engine|Y4100D-JP203|LSY39S3-6|60	spec.fuel50		4.04 [L/h]
+them	1264|engine|Y4100D-JP203|LSY39S3-6|60	spec.voltage		440V [V]
+them	1264|engine|Y4100D-JP203|LSY39S3-6|60	spec.speed		1800 [rpm]
+them	1265|engine|Y4105D-JP205|LSY49S3-6|60	spec.voltage		440V [V]
+them	1265|engine|Y4105D-JP205|LSY49S3-6|60	spec.speed		1800 [rpm]
+them	1266|engine|Y4102ZLD-J207|LSY58S3-6|60	spec.fuel75		8.52 [L/h]
+them	1266|engine|Y4102ZLD-J207|LSY58S3-6|60	spec.fuel50		6.71 [L/h]
+them	1266|engine|Y4102ZLD-J207|LSY58S3-6|60	spec.voltage		440V [V]
+them	1266|engine|Y4102ZLD-J207|LSY58S3-6|60	spec.speed		1800 [rpm]
+them	1267|engine|Y4105ZLD-J209|LSY65S3-6|60	spec.fuel75		9.71 [L/h]
+them	1267|engine|Y4105ZLD-J209|LSY65S3-6|60	spec.fuel50		7.57 [L/h]
+them	1267|engine|Y4105ZLD-J209|LSY65S3-6|60	spec.voltage		440V [V]
+them	1267|engine|Y4105ZLD-J209|LSY65S3-6|60	spec.speed		1800 [rpm]
+them	1268|engine|YD4EZLD-J211|LSY76S3-6|60	spec.fuel75		9.9 [L/h]
+them	1268|engine|YD4EZLD-J211|LSY76S3-6|60	spec.fuel50		7.63 [L/h]
+them	1268|engine|YD4EZLD-J211|LSY76S3-6|60	spec.voltage		440V [V]
+them	1268|engine|YD4EZLD-J211|LSY76S3-6|60	spec.speed		1800 [rpm]
+them	1269|engine|Y4110ZLD-F210|LSY97S3-6|60	spec.voltage		440V [V]
+them	1269|engine|Y4110ZLD-F210|LSY97S3-6|60	spec.speed		1800 [rpm]
+them	1270|engine|3Z1.1-G42|LSSC13S3-6|60	spec.fuel50		1.6 [L/h]
+them	1270|engine|3Z1.1-G42|LSSC13S3-6|60	spec.voltage		440V [V]
+them	1270|engine|3Z1.1-G42|LSSC13S3-6|60	spec.speed		1800 [rpm]
+them	1271|engine|3ZT1.1-G42|LSSC17S3-6|60	spec.fuel50		2.1 [L/h]
+them	1271|engine|3ZT1.1-G42|LSSC17S3-6|60	spec.voltage		440V [V]
+them	1271|engine|3ZT1.1-G42|LSSC17S3-6|60	spec.speed		1800 [rpm]
+them	1272|engine|4Z2.3-G21|LSSC23S3-6|60	spec.fuel75		4.8 [L/h]
+them	1272|engine|4Z2.3-G21|LSSC23S3-6|60	spec.fuel50		3.4 [L/h]
+them	1272|engine|4Z2.3-G21|LSSC23S3-6|60	spec.voltage		440V [V]
+them	1272|engine|4Z2.3-G21|LSSC23S3-6|60	spec.speed		1800 [rpm]
+them	1273|engine|4Z2.7-G21|LSSC28S3-6|60	spec.fuel75		5.5 [L/h]
+them	1273|engine|4Z2.7-G21|LSSC28S3-6|60	spec.fuel50		3.9 [L/h]
+them	1273|engine|4Z2.7-G21|LSSC28S3-6|60	spec.voltage		440V [V]
+them	1273|engine|4Z2.7-G21|LSSC28S3-6|60	spec.speed		1800 [rpm]
+them	1274|engine|4Z3.0-G21|LSSC33S3-6|60	spec.fuel75		6.3 [L/h]
+them	1274|engine|4Z3.0-G21|LSSC33S3-6|60	spec.fuel50		4.4 [L/h]
+them	1274|engine|4Z3.0-G21|LSSC33S3-6|60	spec.voltage		440V [V]
+them	1274|engine|4Z3.0-G21|LSSC33S3-6|60	spec.speed		1800 [rpm]
+them	1275|engine|4Z3.2-G21|LSSC44S3-6|60	spec.fuel75		7.9 [L/h]
+them	1275|engine|4Z3.2-G21|LSSC44S3-6|60	spec.fuel50		5.4 [L/h]
+them	1275|engine|4Z3.2-G21|LSSC44S3-6|60	spec.voltage		440V [V]
+them	1275|engine|4Z3.2-G21|LSSC44S3-6|60	spec.speed		1800 [rpm]
+them	1276|engine|4ZT3.2-G21|LSSC48S3-6|60	spec.fuel75		8.4 [L/h]
+them	1276|engine|4ZT3.2-G21|LSSC48S3-6|60	spec.fuel50		5.9 [L/h]
+them	1276|engine|4ZT3.2-G21|LSSC48S3-6|60	spec.voltage		440V [V]
+them	1276|engine|4ZT3.2-G21|LSSC48S3-6|60	spec.speed		1800 [rpm]
+them	1277|engine|4ZT3.5-G21|LSSC70S3-6|60	spec.fuel75		12 [L/h]
+them	1277|engine|4ZT3.5-G21|LSSC70S3-6|60	spec.fuel50		8.4 [L/h]
+them	1277|engine|4ZT3.5-G21|LSSC70S3-6|60	spec.voltage		440V [V]
+them	1277|engine|4ZT3.5-G21|LSSC70S3-6|60	spec.speed		1800 [rpm]
+them	1278|engine|4ZTAA4.1-G21|LSSC88S3-6|60	spec.fuel75		15.3 [L/h]
+them	1278|engine|4ZTAA4.1-G21|LSSC88S3-6|60	spec.fuel50		10.5 [L/h]
+them	1278|engine|4ZTAA4.1-G21|LSSC88S3-6|60	spec.voltage		440V [V]
+them	1278|engine|4ZTAA4.1-G21|LSSC88S3-6|60	spec.speed		1800 [rpm]
+them	1279|engine|4HT4.3-G23|LSSC100S3-6|60	spec.fuel75		16.4 [L/h]
+them	1279|engine|4HT4.3-G23|LSSC100S3-6|60	spec.fuel50		11.2 [L/h]
+them	1279|engine|4HT4.3-G23|LSSC100S3-6|60	spec.voltage		440V [V]
+them	1279|engine|4HT4.3-G23|LSSC100S3-6|60	spec.speed		1800 [rpm]
+them	1280|engine|4HTAA4.3-G21|LSSC125S3-6|60	spec.voltage		440V [V]
+them	1280|engine|4HTAA4.3-G21|LSSC125S3-6|60	spec.speed		1800 [rpm]
+them	1281|engine|4HTAA4.3-G22|LSSC140S3-6|60	spec.fuel75		21.3 [L/h]
+them	1281|engine|4HTAA4.3-G22|LSSC140S3-6|60	spec.fuel50		14.4 [L/h]
+them	1281|engine|4HTAA4.3-G22|LSSC140S3-6|60	spec.voltage		440V [V]
+them	1281|engine|4HTAA4.3-G22|LSSC140S3-6|60	spec.speed		1800 [rpm]
+them	1282|engine|6HTAA6.5-G21|LSSC165S3-6|60	spec.fuel75		23 [L/h]
+them	1282|engine|6HTAA6.5-G21|LSSC165S3-6|60	spec.fuel50		16.2 [L/h]
+them	1282|engine|6HTAA6.5-G21|LSSC165S3-6|60	spec.voltage		440V [V]
+them	1282|engine|6HTAA6.5-G21|LSSC165S3-6|60	spec.speed		1800 [rpm]
+them	1283|engine|6HTAA6.5-G22|LSSC175S3-6|60	spec.fuel75		25.2 [L/h]
+them	1283|engine|6HTAA6.5-G22|LSSC175S3-6|60	spec.fuel50		17.6 [L/h]
+them	1283|engine|6HTAA6.5-G22|LSSC175S3-6|60	spec.voltage		440V [V]
+them	1283|engine|6HTAA6.5-G22|LSSC175S3-6|60	spec.speed		1800 [rpm]
+them	1284|engine|6HTAA6.5-G23|LSSC225S3-6|60	spec.voltage		440 [V]
+them	1284|engine|6HTAA6.5-G23|LSSC225S3-6|60	spec.speed		1800 [rpm]
+them	1285|engine|6DTAA8.9-G21|LSSC250S3-6|60	spec.voltage		440 [V]
+them	1285|engine|6DTAA8.9-G21|LSSC250S3-6|60	spec.speed		1800 [rpm]
+them	1286|engine|6DTAA8.9-G24|LSSC270S3-6|60	spec.voltage		440 [V]
+them	1286|engine|6DTAA8.9-G24|LSSC270S3-6|60	spec.speed		1800 [rpm]
+them	1287|engine|6DTAA8.9-G23|LSSC300S3-6|60	spec.voltage		440 [V]
+them	1287|engine|6DTAA8.9-G23|LSSC300S3-6|60	spec.speed		1800 [rpm]
+them	1288|engine|4ZTAA4.1-G32|LSSC110S3|50	spec.voltage		230/400 [V]
+them	1288|engine|4ZTAA4.1-G32|LSSC110S3|50	spec.speed		1500 [rpm]
+them	1289|engine|6ETAA11.8-G22|LSSC340S3|50	spec.fuel		66.9 [L/h]
+them	1289|engine|6ETAA11.8-G22|LSSC340S3|50	spec.fuel75		49 [L/h]
+them	1289|engine|6ETAA11.8-G22|LSSC340S3|50	spec.fuel50		33.8 [L/h]
+them	1289|engine|6ETAA11.8-G22|LSSC340S3|50	spec.voltage		230/400 [V]
+them	1289|engine|6ETAA11.8-G22|LSSC340S3|50	spec.speed		1500 [rpm]
+them	1290|engine|6ETAA11.8-G21|LSSC375S3|50	spec.fuel		73.3 [L/h]
+them	1290|engine|6ETAA11.8-G21|LSSC375S3|50	spec.fuel75		53.7 [L/h]
+them	1290|engine|6ETAA11.8-G21|LSSC375S3|50	spec.fuel50		37 [L/h]
+them	1290|engine|6ETAA11.8-G21|LSSC375S3|50	spec.voltage		230/400 [V]
+them	1290|engine|6ETAA11.8-G21|LSSC375S3|50	spec.speed		1500 [rpm]
+them	1291|engine|6ETAA12.8-G22|LSSC410S3|50	spec.fuel		87.9 [L/h]
+them	1291|engine|6ETAA12.8-G22|LSSC410S3|50	spec.fuel75		59.3 [L/h]
+them	1291|engine|6ETAA12.8-G22|LSSC410S3|50	spec.fuel50		40.9 [L/h]
+them	1291|engine|6ETAA12.8-G22|LSSC410S3|50	spec.voltage		230/400 [V]
+them	1291|engine|6ETAA12.8-G22|LSSC410S3|50	spec.speed		1500 [rpm]
+them	1292|engine|6ETAA12.8-G21|LSSC440S3|50	spec.fuel		81 [L/h]
+them	1292|engine|6ETAA12.8-G21|LSSC440S3|50	spec.fuel75		64.3 [L/h]
+them	1292|engine|6ETAA12.8-G21|LSSC440S3|50	spec.fuel50		44.4 [L/h]
+them	1292|engine|6ETAA12.8-G21|LSSC440S3|50	spec.voltage		230/400 [V]
+them	1292|engine|6ETAA12.8-G21|LSSC440S3|50	spec.speed		1500 [rpm]
+them	1293|engine|6ETAA12.8-G31|LSSC500S3|50	spec.fuel		95.8 [L/h]
+them	1293|engine|6ETAA12.8-G31|LSSC500S3|50	spec.fuel75		70.1 [L/h]
+them	1293|engine|6ETAA12.8-G31|LSSC500S3|50	spec.fuel50		48.4 [L/h]
+them	1293|engine|6ETAA12.8-G31|LSSC500S3|50	spec.voltage		230/400 [V]
+them	1293|engine|6ETAA12.8-G31|LSSC500S3|50	spec.speed		1500 [rpm]
+them	1294|engine|6ETAA12.8-G310|LSSC550S3|50	spec.fuel		107.5 [L/h]
+them	1294|engine|6ETAA12.8-G310|LSSC550S3|50	spec.fuel75		78.7 [L/h]
+them	1294|engine|6ETAA12.8-G310|LSSC550S3|50	spec.fuel50		54.3 [L/h]
+them	1294|engine|6ETAA12.8-G310|LSSC550S3|50	spec.voltage		230/400 [V]
+them	1294|engine|6ETAA12.8-G310|LSSC550S3|50	spec.speed		1500 [rpm]
+them	1295|engine|6KTAA25-G36|LSSC560S3|50	spec.fuel		108.2 [L/h]
+them	1295|engine|6KTAA25-G36|LSSC560S3|50	spec.fuel75		83.3 [L/h]
+them	1295|engine|6KTAA25-G36|LSSC560S3|50	spec.fuel50		60.5 [L/h]
+them	1295|engine|6KTAA25-G36|LSSC560S3|50	spec.voltage		230/400 [V]
+them	1295|engine|6KTAA25-G36|LSSC560S3|50	spec.speed		1500 [rpm]
+them	1296|engine|6KTAA25-G34|LSSC690S3|50	spec.fuel		133.7 [L/h]
+them	1296|engine|6KTAA25-G34|LSSC690S3|50	spec.fuel75		101.4 [L/h]
+them	1296|engine|6KTAA25-G34|LSSC690S3|50	spec.fuel50		72.9 [L/h]
+them	1296|engine|6KTAA25-G34|LSSC690S3|50	spec.voltage		230/400 [V]
+them	1296|engine|6KTAA25-G34|LSSC690S3|50	spec.speed		1500 [rpm]
+them	1297|engine|6KTAA25-G33|LSSC750S3|50	spec.fuel		145.8 [L/h]
+them	1297|engine|6KTAA25-G33|LSSC750S3|50	spec.fuel75		109.4 [L/h]
+them	1297|engine|6KTAA25-G33|LSSC750S3|50	spec.fuel50		78.3 [L/h]
+them	1297|engine|6KTAA25-G33|LSSC750S3|50	spec.voltage		230/400 [V]
+them	1297|engine|6KTAA25-G33|LSSC750S3|50	spec.speed		1500 [rpm]
+them	1298|engine|6KTAA25-G32|LSSC825S3|50	spec.fuel		161.5 [L/h]
+them	1298|engine|6KTAA25-G32|LSSC825S3|50	spec.fuel75		120 [L/h]
+them	1298|engine|6KTAA25-G32|LSSC825S3|50	spec.fuel50		82 [L/h]
+them	1298|engine|6KTAA25-G32|LSSC825S3|50	spec.voltage		230/400 [V]
+them	1298|engine|6KTAA25-G32|LSSC825S3|50	spec.speed		1500 [rpm]
+them	1299|engine|6KTAA25-G31|LSSC880S3|50	spec.fuel		172.5 [L/h]
+them	1299|engine|6KTAA25-G31|LSSC880S3|50	spec.fuel75		126.9 [L/h]
+them	1299|engine|6KTAA25-G31|LSSC880S3|50	spec.fuel50		86.3 [L/h]
+them	1299|engine|6KTAA25-G31|LSSC880S3|50	spec.voltage		230/400 [V]
+them	1299|engine|6KTAA25-G31|LSSC880S3|50	spec.speed		1500 [rpm]
+them	1300|engine|6KTAA25-G320|LSSC1000S3|50	spec.fuel		197.1 [L/h]
+them	1300|engine|6KTAA25-G320|LSSC1000S3|50	spec.fuel75		148.6 [L/h]
+them	1300|engine|6KTAA25-G320|LSSC1000S3|50	spec.fuel50		101.7 [L/h]
+them	1300|engine|6KTAA25-G320|LSSC1000S3|50	spec.voltage		230/400 [V]
+them	1300|engine|6KTAA25-G320|LSSC1000S3|50	spec.speed		1500 [rpm]
+them	1301|engine|YC6TH1220-D31|LSYC1000S3|50	spec.voltage		230/400 [V]
+them	1301|engine|YC6TH1220-D31|LSYC1000S3|50	spec.speed		1500 [rpm]
+them	1302|engine|YC6TH1320-D31|LSYC1125S3|50	spec.voltage		230/400 [V]
+them	1302|engine|YC6TH1320-D31|LSYC1125S3|50	spec.speed		1500 [rpm]
+them	1303|engine|YC6C1520-D31|LSYC1250S3|50	spec.voltage		230/400 [V]
+them	1303|engine|YC6C1520-D31|LSYC1250S3|50	spec.speed		1500 [rpm]
+them	1304|engine|YC6C1660-D31|LSYC1375S3|50	spec.voltage		230/400 [V]
+them	1304|engine|YC6C1660-D31|LSYC1375S3|50	spec.speed		1500 [rpm]
+them	1305|engine|YC12VTD1830-D31|LSYC1500S3|50	spec.voltage		230/400 [V]
+them	1305|engine|YC12VTD1830-D31|LSYC1500S3|50	spec.speed		1500 [rpm]
+them	1306|engine|YC12VTD2000-D30|LSYC1625S3|50	spec.voltage		230/400 [V]
+them	1306|engine|YC12VTD2000-D30|LSYC1625S3|50	spec.speed		1500 [rpm]
+them	1307|engine|YC12VC2070-D31|LSYC1690S3|50	spec.voltage		230/400 [V]
+them	1307|engine|YC12VC2070-D31|LSYC1690S3|50	spec.speed		1500 [rpm]
+them	1308|engine|YC12VC2270-D31|LSYC1875S3|50	spec.voltage		230/400 [V]
+them	1308|engine|YC12VC2270-D31|LSYC1875S3|50	spec.speed		1500 [rpm]
+them	1309|engine|YC12VC2510-D31|LSYC2065S3|50	spec.voltage		230/400 [V]
+them	1309|engine|YC12VC2510-D31|LSYC2065S3|50	spec.speed		1500 [rpm]
+them	1310|engine|YC12VC2700-D31|LSYC2250S3|50	spec.voltage		230/400 [V]
+them	1310|engine|YC12VC2700-D31|LSYC2250S3|50	spec.speed		1500 [rpm]
+them	1311|engine|YC12VC3000-D30|LSYC2500S3|50	spec.voltage		230/400 [V]
+them	1311|engine|YC12VC3000-D30|LSYC2500S3|50	spec.speed		1500 [rpm]
+them	1312|engine|YC16VC3300-D31|LSYC2750S3|50	spec.voltage		230/400 [V]
+them	1312|engine|YC16VC3300-D31|LSYC2750S3|50	spec.speed		1500 [rpm]
+them	1313|engine|YC16VC3600-D31|LSYC3000S3|50	spec.voltage		230/400 [V]
+them	1313|engine|YC16VC3600-D31|LSYC3000S3|50	spec.speed		1500 [rpm]
+them	1314|engine|YC16VC4000-D31|LSYC3250S3|50	spec.voltage		230/400 [V]
+them	1314|engine|YC16VC4000-D31|LSYC3250S3|50	spec.speed		1500 [rpm]
+them	1315|engine|YC16VC4200-D30|LSYC3500S3|50	spec.voltage		230/400 [V]
+them	1315|engine|YC16VC4200-D30|LSYC3500S3|50	spec.speed		1500 [rpm]
+them	1316|engine|YC16VC4500-D30|LSYC3750S3|50	spec.voltage		230/400 [V]
+them	1316|engine|YC16VC4500-D30|LSYC3750S3|50	spec.speed		1500 [rpm]
+them	1317|engine|YC16VC4900-D30|LSYC4125S3|50	spec.voltage		230/400 [V]
+them	1317|engine|YC16VC4900-D30|LSYC4125S3|50	spec.speed		1500 [rpm]
+them	1318|engine|6ETAA11.8-G21|LSSC375S3-6|60	spec.fuel75		53.7 [L/h]
+them	1318|engine|6ETAA11.8-G21|LSSC375S3-6|60	spec.fuel50		37 [L/h]
+them	1318|engine|6ETAA11.8-G21|LSSC375S3-6|60	spec.voltage		440 [V]
+them	1318|engine|6ETAA11.8-G21|LSSC375S3-6|60	spec.speed		1800 [rpm]
+them	1319|engine|6ETAA12.8-G22|LSSC410S3-6|60	spec.voltage		440 [V]
+them	1319|engine|6ETAA12.8-G22|LSSC410S3-6|60	spec.speed		1800 [rpm]
+them	1320|engine|6ETAA12.8-G310.1|LSSC550S3-6|60	spec.fuel		107.5 [L/h]
+them	1320|engine|6ETAA12.8-G310.1|LSSC550S3-6|60	spec.fuel75		78.7 [L/h]
+them	1320|engine|6ETAA12.8-G310.1|LSSC550S3-6|60	spec.fuel50		54.3 [L/h]
+them	1320|engine|6ETAA12.8-G310.1|LSSC550S3-6|60	spec.voltage		440 [V]
+them	1320|engine|6ETAA12.8-G310.1|LSSC550S3-6|60	spec.speed		1800 [rpm]
+them	1321|engine|YC6TH1350-D33|LSYC1125S3-6|60	spec.voltage		440V [V]
+them	1321|engine|YC6TH1350-D33|LSYC1125S3-6|60	spec.speed		1800 [rpm]
+them	1322|engine|YC12VTD1500-D32|LSYC1250S3-6|60	spec.voltage		440V [V]
+them	1322|engine|YC12VTD1500-D32|LSYC1250S3-6|60	spec.speed		1800 [rpm]
+them	1323|engine|YC12VTD1680-D32|LSYC1375S3-6|60	spec.voltage		440V [V]
+them	1323|engine|YC12VTD1680-D32|LSYC1375S3-6|60	spec.speed		1800 [rpm]
+them	1324|engine|YC12VTD1860-D32|LSYC1500S3-6|60	spec.voltage		440V [V]
+them	1324|engine|YC12VTD1860-D32|LSYC1500S3-6|60	spec.speed		1800 [rpm]
+them	1325|engine|YC12VTD2070-D32|LSYC1625S3-6|60	spec.voltage		440V [V]
+them	1325|engine|YC12VTD2070-D32|LSYC1625S3-6|60	spec.speed		1800 [rpm]
+them	1326|engine|YC16VTD2270-D32|LSYC1875S3-6|60	spec.voltage		440V [V]
+them	1326|engine|YC16VTD2270-D32|LSYC1875S3-6|60	spec.speed		1800 [rpm]
+them	1327|engine|YC16VTD2510-D32|LSYC2060S3-6|60	spec.voltage		440V [V]
+them	1327|engine|YC16VTD2510-D32|LSYC2060S3-6|60	spec.speed		1800 [rpm]
+them	1328|engine|YC16VTD2700-D32|LSYC2250S3-6|60	spec.voltage		440V [V]
+them	1328|engine|YC16VTD2700-D32|LSYC2250S3-6|60	spec.speed		1800 [rpm]
+them	1329|engine|YC16VC4000-D31|LSYC3250S3-6|60	spec.voltage		440V [V]
+them	1329|engine|YC16VC4000-D31|LSYC3250S3-6|60	spec.speed		1800 [rpm]
+them	1330|engine|YC16VC4200-D30|LSYC3500S3-6|60	spec.voltage		440V [V]
+them	1330|engine|YC16VC4200-D30|LSYC3500S3-6|60	spec.speed		1800 [rpm]
+them	1331|engine|YC16VC4900-D30|LSYC4125S3-6|60	spec.voltage		440V [V]
+them	1331|engine|YC16VC4900-D30|LSYC4125S3-6|60	spec.speed		1800 [rpm]
+them	1332|engine|YC16VTF5400-D32|LSYC4500S3-6|60	spec.voltage		440V [V]
+them	1332|engine|YC16VTF5400-D32|LSYC4500S3-6|60	spec.speed		1800 [rpm]
+them	1333|engine|KTA50-GS8|LSC1675S3|50	spec.voltage		230/400 [V]
+them	1333|engine|KTA50-GS8|LSC1675S3|50	spec.speed		1500 [rpm]
+them	1333|engine|KTA50-GS8|LSC1675S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1333|engine|KTA50-GS8|LSC1675S3|50	spec.avr		Solid-State, Volts/Hz
+them	1333|engine|KTA50-GS8|LSC1675S3|50	spec.insul		NEMA MG1, Class H
+them	1333|engine|KTA50-GS8|LSC1675S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1334|engine|4008-30TAG3|LSP1250S3|50	spec.voltage		230/400 [V]
+them	1334|engine|4008-30TAG3|LSP1250S3|50	spec.speed		1500 [rpm]
+them	1334|engine|4008-30TAG3|LSP1250S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1334|engine|4008-30TAG3|LSP1250S3|50	spec.avr		Solid-State, Volts/Hz
+them	1334|engine|4008-30TAG3|LSP1250S3|50	spec.insul		NEMA MG1, Class H
+them	1334|engine|4008-30TAG3|LSP1250S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1335|engine|4012-46TWG2A|LSP1400S3|50	spec.voltage		230/400 [V]
+them	1335|engine|4012-46TWG2A|LSP1400S3|50	spec.speed		1500 [rpm]
+them	1335|engine|4012-46TWG2A|LSP1400S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1335|engine|4012-46TWG2A|LSP1400S3|50	spec.avr		Solid-State, Volts/Hz
+them	1335|engine|4012-46TWG2A|LSP1400S3|50	spec.insul		NEMA MG1, Class H
+them	1335|engine|4012-46TWG2A|LSP1400S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1336|engine|4012-46TAG2A|LSP1650S3|50	spec.voltage		230/400 [V]
+them	1336|engine|4012-46TAG2A|LSP1650S3|50	spec.speed		1500 [rpm]
+them	1336|engine|4012-46TAG2A|LSP1650S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1336|engine|4012-46TAG2A|LSP1650S3|50	spec.avr		Solid-State, Volts/Hz
+them	1336|engine|4012-46TAG2A|LSP1650S3|50	spec.insul		NEMA MG1, Class H
+them	1336|engine|4012-46TAG2A|LSP1650S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1337|engine|4012-46TAG3A|LSP1875S3|50	spec.voltage		230/400 [V]
+them	1337|engine|4012-46TAG3A|LSP1875S3|50	spec.speed		1500 [rpm]
+them	1337|engine|4012-46TAG3A|LSP1875S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1337|engine|4012-46TAG3A|LSP1875S3|50	spec.avr		Solid-State, Volts/Hz
+them	1337|engine|4012-46TAG3A|LSP1875S3|50	spec.insul		NEMA MG1, Class H
+them	1337|engine|4012-46TAG3A|LSP1875S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1338|engine|4016TAG1A|LSP2000S3|50	spec.voltage		230/400 [V]
+them	1338|engine|4016TAG1A|LSP2000S3|50	spec.speed		1500 [rpm]
+them	1338|engine|4016TAG1A|LSP2000S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1338|engine|4016TAG1A|LSP2000S3|50	spec.avr		Solid-State, Volts/Hz
+them	1338|engine|4016TAG1A|LSP2000S3|50	spec.insul		NEMA MG1, Class H
+them	1338|engine|4016TAG1A|LSP2000S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1339|engine|4016TAG2A|LSP2250S3|50	spec.voltage		230/400 [V]
+them	1339|engine|4016TAG2A|LSP2250S3|50	spec.speed		1500 [rpm]
+them	1339|engine|4016TAG2A|LSP2250S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1339|engine|4016TAG2A|LSP2250S3|50	spec.avr		Solid-State, Volts/Hz
+them	1339|engine|4016TAG2A|LSP2250S3|50	spec.insul		NEMA MG1, Class H
+them	1339|engine|4016TAG2A|LSP2250S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1340|engine|4016-61TRG3|LSP2500S3|50	spec.voltage		230/400 [V]
+them	1340|engine|4016-61TRG3|LSP2500S3|50	spec.speed		1500 [rpm]
+them	1340|engine|4016-61TRG3|LSP2500S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1340|engine|4016-61TRG3|LSP2500S3|50	spec.avr		Solid-State, Volts/Hz
+them	1340|engine|4016-61TRG3|LSP2500S3|50	spec.insul		NEMA MG1, Class H
+them	1340|engine|4016-61TRG3|LSP2500S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1341|engine|6BT5.9-G1|LSC100S3|50	spec.fuel75		16.3 [L/h]
+them	1341|engine|6BT5.9-G1|LSC100S3|50	spec.fuel50		11.5 [L/h]
+them	1341|engine|6BT5.9-G1|LSC100S3|50	spec.voltage		230/400 [V]
+them	1341|engine|6BT5.9-G1|LSC100S3|50	spec.speed		1500 [rpm]
+them	1342|engine|6BT5.9-G2|LSC110S3|50	spec.fuel75		18.2 [L/h]
+them	1342|engine|6BT5.9-G2|LSC110S3|50	spec.fuel50		12.5 [L/h]
+them	1342|engine|6BT5.9-G2|LSC110S3|50	spec.voltage		230/400 [V]
+them	1342|engine|6BT5.9-G2|LSC110S3|50	spec.speed		1500 [rpm]
+them	1343|engine|6CTA8.3-G2|LSC200S3|50	spec.fuel75		31 [L/h]
+them	1343|engine|6CTA8.3-G2|LSC200S3|50	spec.fuel50		21 [L/h]
+them	1343|engine|6CTA8.3-G2|LSC200S3|50	spec.voltage		230/400 [V]
+them	1343|engine|6CTA8.3-G2|LSC200S3|50	spec.speed		1500 [rpm]
+them	1344|engine|6LTAA8.9-G3|LSC275S3|50	spec.fuel75		46 [L/h]
+them	1344|engine|6LTAA8.9-G3|LSC275S3|50	spec.fuel50		31 [L/h]
+them	1344|engine|6LTAA8.9-G3|LSC275S3|50	spec.voltage		230/400 [V]
+them	1344|engine|6LTAA8.9-G3|LSC275S3|50	spec.speed		1500 [rpm]
+them	1345|engine|4B3.9-G12|LSC40S3-6|60	spec.fuel75		7.5 [L/h]
+them	1345|engine|4B3.9-G12|LSC40S3-6|60	spec.fuel50		5.5 [L/h]
+them	1345|engine|4B3.9-G12|LSC40S3-6|60	spec.voltage		127/220 , 255/440, [V]
+them	1345|engine|4B3.9-G12|LSC40S3-6|60	spec.speed		1800 [rpm]
+them	1346|engine|6CTAA8.3-G2|LSC230S3-6|60	spec.fuel75		37 [L/h]
+them	1346|engine|6CTAA8.3-G2|LSC230S3-6|60	spec.fuel50		25 [L/h]
+them	1346|engine|6CTAA8.3-G2|LSC230S3-6|60	spec.voltage		127/220 , 255/440, [V]
+them	1346|engine|6CTAA8.3-G2|LSC230S3-6|60	spec.speed		1800 [rpm]
+them	1347|engine|6CTAA8.3-G9|LSC275S3-6|60	spec.voltage		127/220 , 255/440, [V]
+them	1347|engine|6CTAA8.3-G9|LSC275S3-6|60	spec.speed		1800 [rpm]
+them	1348|engine|6LTAA8.9-G2|LSC285S3-6|60	spec.fuel75		44 [L/h]
+them	1348|engine|6LTAA8.9-G2|LSC285S3-6|60	spec.fuel50		30 [L/h]
+them	1348|engine|6LTAA8.9-G2|LSC285S3-6|60	spec.voltage		127/220 , 255/440, [V]
+them	1348|engine|6LTAA8.9-G2|LSC285S3-6|60	spec.speed		1800 [rpm]
+them	1349|engine|2506C-E15TAG3|LSP625S3-6|60	spec.fuel75		96 [L/h]
+them	1349|engine|2506C-E15TAG3|LSP625S3-6|60	spec.fuel50		77 [L/h]
+them	1349|engine|2506C-E15TAG3|LSP625S3-6|60	spec.voltage		127/220, 255/440, [V]
+them	1349|engine|2506C-E15TAG3|LSP625S3-6|60	spec.speed		1800 [rpm]
+them	1350|engine|10V1600G10F|LSM506S3|50	spec.fuel75		74.9 [L/h]
+them	1350|engine|10V1600G10F|LSM506S3|50	spec.fuel50		53.6 [L/h]
+them	1350|engine|10V1600G10F|LSM506S3|50	spec.voltage		230/400 [V]
+them	1350|engine|10V1600G10F|LSM506S3|50	spec.speed		1500 [rpm]
+them	1351|engine|10V1600G20F|LSM550S3|50	spec.voltage		230/400 [V]
+them	1351|engine|10V1600G20F|LSM550S3|50	spec.speed		1500 [rpm]
+them	1352|engine|12V1600G10F|LSM660S3|50	spec.fuel75		93.7 [L/h]
+them	1352|engine|12V1600G10F|LSM660S3|50	spec.fuel50		65 [L/h]
+them	1352|engine|12V1600G10F|LSM660S3|50	spec.voltage		230/400 [V]
+them	1352|engine|12V1600G10F|LSM660S3|50	spec.speed		1500 [rpm]
+them	1353|engine|12V1600G20F|LSM732S3|50	spec.fuel75		102 [L/h]
+them	1353|engine|12V1600G20F|LSM732S3|50	spec.fuel50		71.1 [L/h]
+them	1353|engine|12V1600G20F|LSM732S3|50	spec.voltage		230/400 [V]
+them	1353|engine|12V1600G20F|LSM732S3|50	spec.speed		1500 [rpm]
+them	1354|engine|12V1600G11F|LSIM940S3|50	spec.voltage		230/400 [V]
+them	1354|engine|12V1600G11F|LSIM940S3|50	spec.speed		1500 [rpm]
+them	1355|engine|TAD841GE|LSV275S3|50	spec.fuel75		30.3 [L/h]
+them	1355|engine|TAD841GE|LSV275S3|50	spec.fuel50		21.2 [L/h]
+them	1355|engine|TAD841GE|LSV275S3|50	spec.voltage		230/400 [V]
+them	1355|engine|TAD841GE|LSV275S3|50	spec.speed		1500 [rpm]
+them	1356|engine|TAD842GE|LSV330S3|50	spec.fuel75		35.2 [L/h]
+them	1356|engine|TAD842GE|LSV330S3|50	spec.fuel50		24.4 [L/h]
+them	1356|engine|TAD842GE|LSV330S3|50	spec.voltage		230/400 [V]
+them	1356|engine|TAD842GE|LSV330S3|50	spec.speed		1500 [rpm]
+them	1357|engine|TAD843GE|LSV350S3|50	spec.fuel75		37.4 [L/h]
+them	1357|engine|TAD843GE|LSV350S3|50	spec.fuel50		26 [L/h]
+them	1357|engine|TAD843GE|LSV350S3|50	spec.voltage		230/400 [V]
+them	1357|engine|TAD843GE|LSV350S3|50	spec.speed		1500 [rpm]
+them	1358|engine|TAD1342GE-B|LSV385S3|50	spec.fuel75		38.7 [L/h]
+them	1358|engine|TAD1342GE-B|LSV385S3|50	spec.fuel50		26.6 [L/h]
+them	1358|engine|TAD1342GE-B|LSV385S3|50	spec.voltage		230/400 [V]
+them	1358|engine|TAD1342GE-B|LSV385S3|50	spec.speed		1500 [rpm]
+them	1359|engine|TAD1343GE-B|LSV415S3|50	spec.fuel75		41.4 [L/h]
+them	1359|engine|TAD1343GE-B|LSV415S3|50	spec.fuel50		28.3 [L/h]
+them	1359|engine|TAD1343GE-B|LSV415S3|50	spec.voltage		230/400 [V]
+them	1359|engine|TAD1343GE-B|LSV415S3|50	spec.speed		1500 [rpm]
+them	1360|engine|TAD1344GE-B|LSV450S3|50	spec.fuel75		45.2 [L/h]
+them	1360|engine|TAD1344GE-B|LSV450S3|50	spec.fuel50		30.8 [L/h]
+them	1360|engine|TAD1344GE-B|LSV450S3|50	spec.voltage		230/400 [V]
+them	1360|engine|TAD1344GE-B|LSV450S3|50	spec.speed		1500 [rpm]
+them	1361|engine|TAD1345GE-B|LSV505S3|50	spec.fuel75		49.5 [L/h]
+them	1361|engine|TAD1345GE-B|LSV505S3|50	spec.fuel50		33.5 [L/h]
+them	1361|engine|TAD1345GE-B|LSV505S3|50	spec.voltage		230/400 [V]
+them	1361|engine|TAD1345GE-B|LSV505S3|50	spec.speed		1500 [rpm]
+them	1362|engine|TAD1346GE|LSV550S3|50	spec.fuel75		55.7 [L/h]
+them	1362|engine|TAD1346GE|LSV550S3|50	spec.fuel50		37.3 [L/h]
+them	1362|engine|TAD1346GE|LSV550S3|50	spec.voltage		230/400 [V]
+them	1362|engine|TAD1346GE|LSV550S3|50	spec.speed		1500 [rpm]
+them	1363|engine|TAD1642GE-B|LSV650S3|50	spec.fuel75		64.6 [L/h]
+them	1363|engine|TAD1642GE-B|LSV650S3|50	spec.fuel50		43.5 [L/h]
+them	1363|engine|TAD1642GE-B|LSV650S3|50	spec.voltage		230/400 [V]
+them	1363|engine|TAD1642GE-B|LSV650S3|50	spec.speed		1500 [rpm]
+them	1364|engine|TWD1644GE|LSV715S3|50	spec.fuel75		71.5 [L/h]
+them	1364|engine|TWD1644GE|LSV715S3|50	spec.fuel50		48.1 [L/h]
+them	1364|engine|TWD1644GE|LSV715S3|50	spec.voltage		230/400 [V]
+them	1364|engine|TWD1644GE|LSV715S3|50	spec.speed		1500 [rpm]
+them	1365|engine|TWD1744GE|LSV833S3|50	spec.fuel		154 [L/h]
+them	1365|engine|TWD1744GE|LSV833S3|50	spec.fuel75		115 [L/h]
+them	1365|engine|TWD1744GE|LSV833S3|50	spec.fuel50		78 [L/h]
+them	1365|engine|TWD1744GE|LSV833S3|50	spec.voltage		230/400 [V]
+them	1365|engine|TWD1744GE|LSV833S3|50	spec.speed		1500 [rpm]
+them	1366|engine|TAD841GE|LSV280S3-6|60	spec.fuel75		45.8 [L/h]
+them	1366|engine|TAD841GE|LSV280S3-6|60	spec.fuel50		32.5 [L/h]
+them	1366|engine|TAD841GE|LSV280S3-6|60	spec.voltage		127/220V;255/440V [V]
+them	1366|engine|TAD841GE|LSV280S3-6|60	spec.speed		1800 [rpm]
+them	1367|engine|TAD842GE|LSV330S3-6|60	spec.fuel75		51.8 [L/h]
+them	1367|engine|TAD842GE|LSV330S3-6|60	spec.fuel50		36.6 [L/h]
+them	1367|engine|TAD842GE|LSV330S3-6|60	spec.voltage		127/220V;255/440V [V]
+them	1367|engine|TAD842GE|LSV330S3-6|60	spec.speed		1800 [rpm]
+them	1368|engine|TAD843GE|LSV350S3-6|60	spec.fuel75		54.2 [L/h]
+them	1368|engine|TAD843GE|LSV350S3-6|60	spec.fuel50		37.9 [L/h]
+them	1368|engine|TAD843GE|LSV350S3-6|60	spec.voltage		127/220V;255/440V [V]
+them	1368|engine|TAD843GE|LSV350S3-6|60	spec.speed		1800 [rpm]
+them	1369|engine|TAD1341GE-B|LSV380S3-6|60	spec.fuel75		55.4 [L/h]
+them	1369|engine|TAD1341GE-B|LSV380S3-6|60	spec.fuel50		38.6 [L/h]
+them	1369|engine|TAD1341GE-B|LSV380S3-6|60	spec.voltage		127/220V;255/440V [V]
+them	1369|engine|TAD1341GE-B|LSV380S3-6|60	spec.speed		1800 [rpm]
+them	1370|engine|TAD1342GE-B|LSV440S3-6|60	spec.fuel75		65.6 [L/h]
+them	1370|engine|TAD1342GE-B|LSV440S3-6|60	spec.fuel50		45 [L/h]
+them	1370|engine|TAD1342GE-B|LSV440S3-6|60	spec.voltage		127/220V;255/440V [V]
+them	1370|engine|TAD1342GE-B|LSV440S3-6|60	spec.speed		1800 [rpm]
+them	1371|engine|TAD1343GE-B|LSV455S3-6|60	spec.fuel75		67 [L/h]
+them	1371|engine|TAD1343GE-B|LSV455S3-6|60	spec.fuel50		45.8 [L/h]
+them	1371|engine|TAD1343GE-B|LSV455S3-6|60	spec.voltage		127/220V;255/440V [V]
+them	1371|engine|TAD1343GE-B|LSV455S3-6|60	spec.speed		1800 [rpm]
+them	1372|engine|TAD1344GE-B|LSV500S3-6|60	spec.voltage		127/220V;255/440V [V]
+them	1372|engine|TAD1344GE-B|LSV500S3-6|60	spec.speed		1800 [rpm]
+them	1373|engine|TAD1345GE-B|LSV510S3-6|60	spec.voltage		127/220V;255/440V [V]
+them	1373|engine|TAD1345GE-B|LSV510S3-6|60	spec.speed		1800 [rpm]
+them	1374|engine|TAD1641GE-B|LSV630S3-6|60	spec.fuel75		93.4 [L/h]
+them	1374|engine|TAD1641GE-B|LSV630S3-6|60	spec.fuel50		63.8 [L/h]
+them	1374|engine|TAD1641GE-B|LSV630S3-6|60	spec.voltage		127/220V;255/440V [V]
+them	1374|engine|TAD1641GE-B|LSV630S3-6|60	spec.speed		1800 [rpm]
+them	1375|engine|TAD1642GE-B|LSV700S3-6|60	spec.fuel75		100.6 [L/h]
+them	1375|engine|TAD1642GE-B|LSV700S3-6|60	spec.fuel50		67.4 [L/h]
+them	1375|engine|TAD1642GE-B|LSV700S3-6|60	spec.voltage		127/220V;255/440V [V]
+them	1375|engine|TAD1642GE-B|LSV700S3-6|60	spec.speed		1800 [rpm]
+them	1376|engine|TWD1744GE|LSV881S3-6|60	spec.fuel75		115 [L/h]
+them	1376|engine|TWD1744GE|LSV881S3-6|60	spec.fuel50		78 [L/h]
+them	1376|engine|TWD1744GE|LSV881S3-6|60	spec.voltage		127/220V;255/440V [V]
+them	1376|engine|TWD1744GE|LSV881S3-6|60	spec.speed		1800 [rpm]
+them	1377|engine|2206C-E13TAG2|LSP385S3|50	spec.voltage		230/400 [V]
+them	1377|engine|2206C-E13TAG2|LSP385S3|50	spec.speed		1500 [rpm]
+them	1377|engine|2206C-E13TAG2|LSP385S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1377|engine|2206C-E13TAG2|LSP385S3|50	spec.avr		Solid-State, Volts/Hz
+them	1377|engine|2206C-E13TAG2|LSP385S3|50	spec.insul		NEMA MG1, Class H
+them	1377|engine|2206C-E13TAG2|LSP385S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1378|engine|2206C-E13TAG3|LSP450S3|50	spec.voltage		230/400 [V]
+them	1378|engine|2206C-E13TAG3|LSP450S3|50	spec.speed		1500 [rpm]
+them	1378|engine|2206C-E13TAG3|LSP450S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1378|engine|2206C-E13TAG3|LSP450S3|50	spec.avr		Solid-State, Volts/Hz
+them	1378|engine|2206C-E13TAG3|LSP450S3|50	spec.insul		NEMA MG1, Class H
+them	1378|engine|2206C-E13TAG3|LSP450S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1379|engine|2506C-E15TAG1|LSP500S3|50	spec.voltage		230/400 [V]
+them	1379|engine|2506C-E15TAG1|LSP500S3|50	spec.speed		1500 [rpm]
+them	1379|engine|2506C-E15TAG1|LSP500S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1379|engine|2506C-E15TAG1|LSP500S3|50	spec.avr		Solid-State, Volts/Hz
+them	1379|engine|2506C-E15TAG1|LSP500S3|50	spec.insul		NEMA MG1, Class H
+them	1379|engine|2506C-E15TAG1|LSP500S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1380|engine|2506C-E15TAG2|LSP550S3|50	spec.voltage		230/400 [V]
+them	1380|engine|2506C-E15TAG2|LSP550S3|50	spec.speed		1500 [rpm]
+them	1380|engine|2506C-E15TAG2|LSP550S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1380|engine|2506C-E15TAG2|LSP550S3|50	spec.avr		Solid-State, Volts/Hz
+them	1380|engine|2506C-E15TAG2|LSP550S3|50	spec.insul		NEMA MG1, Class H
+them	1380|engine|2506C-E15TAG2|LSP550S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1381|engine|2806C-E18TAG1A|LSP660S3|50	spec.voltage		230/400 [V]
+them	1381|engine|2806C-E18TAG1A|LSP660S3|50	spec.speed		1500 [rpm]
+them	1381|engine|2806C-E18TAG1A|LSP660S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1381|engine|2806C-E18TAG1A|LSP660S3|50	spec.avr		Solid-State, Volts/Hz
+them	1381|engine|2806C-E18TAG1A|LSP660S3|50	spec.insul		NEMA MG1, Class H
+them	1381|engine|2806C-E18TAG1A|LSP660S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1382|engine|2806A-E18TAG2|LSP715S3|50	spec.voltage		230/400 [V]
+them	1382|engine|2806A-E18TAG2|LSP715S3|50	spec.speed		1500 [rpm]
+them	1382|engine|2806A-E18TAG2|LSP715S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1382|engine|2806A-E18TAG2|LSP715S3|50	spec.avr		Solid-State, Volts/Hz
+them	1382|engine|2806A-E18TAG2|LSP715S3|50	spec.insul		NEMA MG1, Class H
+them	1382|engine|2806A-E18TAG2|LSP715S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1383|engine|4006-23TAG3A|LSP880S3|50	spec.voltage		230/400 [V]
+them	1383|engine|4006-23TAG3A|LSP880S3|50	spec.speed		1500 [rpm]
+them	1383|engine|4006-23TAG3A|LSP880S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1383|engine|4006-23TAG3A|LSP880S3|50	spec.avr		Solid-State, Volts/Hz
+them	1383|engine|4006-23TAG3A|LSP880S3|50	spec.insul		NEMA MG1, Class H
+them	1383|engine|4006-23TAG3A|LSP880S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1384|engine|DP222LA|LSDS825S3-6|60	spec.fuel		162 [L/H]
+them	1384|engine|DP222LA|LSDS825S3-6|60	spec.fuel75		120 [L/H]
+them	1384|engine|DP222LA|LSDS825S3-6|60	spec.fuel50		83 [L/H]
+them	1384|engine|DP222LA|LSDS825S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1384|engine|DP222LA|LSDS825S3-6|60	spec.speed		1800 [rpm]
+them	1384|engine|DP222LA|LSDS825S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1384|engine|DP222LA|LSDS825S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1384|engine|DP222LA|LSDS825S3-6|60	spec.insul		NEMA MG1, Class H
+them	1384|engine|DP222LA|LSDS825S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1385|engine|DP222LB|LSDS880S3-6|60	spec.fuel		173 [L/H]
+them	1385|engine|DP222LB|LSDS880S3-6|60	spec.fuel75		128 [L/H]
+them	1385|engine|DP222LB|LSDS880S3-6|60	spec.fuel50		87 [L/H]
+them	1385|engine|DP222LB|LSDS880S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1385|engine|DP222LB|LSDS880S3-6|60	spec.speed		1800 [rpm]
+them	1385|engine|DP222LB|LSDS880S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1385|engine|DP222LB|LSDS880S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1385|engine|DP222LB|LSDS880S3-6|60	spec.insul		NEMA MG1, Class H
+them	1385|engine|DP222LB|LSDS880S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1386|engine|QSK38-G5|LSC1375S3|50	spec.fuel		271 [L/h]
+them	1386|engine|QSK38-G5|LSC1375S3|50	spec.fuel75		204 [L/h]
+them	1386|engine|QSK38-G5|LSC1375S3|50	spec.fuel50		152 [L/h]
+them	1386|engine|QSK38-G5|LSC1375S3|50	spec.voltage		230/400 [V]
+them	1386|engine|QSK38-G5|LSC1375S3|50	spec.speed		1500 [rpm]
+them	1387|engine|KTA50-G8|LSC1675S3|50	spec.fuel		289 [L/h]
+them	1387|engine|KTA50-G8|LSC1675S3|50	spec.fuel75		222 [L/h]
+them	1387|engine|KTA50-G8|LSC1675S3|50	spec.fuel50		155 [L/h]
+them	1387|engine|KTA50-G8|LSC1675S3|50	spec.voltage		230/400 [V]
+them	1387|engine|KTA50-G8|LSC1675S3|50	spec.speed		1500 [rpm]
+them	1388|engine|QST30-G4|LSIC1100S3-1|50	spec.fuel75		151 [L/h]
+them	1388|engine|QST30-G4|LSIC1100S3-1|50	spec.fuel50		102 [L/h]
+them	1388|engine|QST30-G4|LSIC1100S3-1|50	spec.voltage		230/400 [V]
+them	1388|engine|QST30-G4|LSIC1100S3-1|50	spec.speed		1500 [rpm]
+them	1389|engine|KTA38-G5|LSIC1100S3|50	spec.fuel75		161 [L/h]
+them	1389|engine|KTA38-G5|LSIC1100S3|50	spec.fuel50		113 [L/h]
+them	1389|engine|KTA38-G5|LSIC1100S3|50	spec.voltage		230/400 [V]
+them	1389|engine|KTA38-G5|LSIC1100S3|50	spec.speed		1500 [rpm]
+them	1390|engine|KTA50-G3|LSIC1410S3|50	spec.fuel		261 [L/h]
+them	1390|engine|KTA50-G3|LSIC1410S3|50	spec.fuel75		199 [L/h]
+them	1390|engine|KTA50-G3|LSIC1410S3|50	spec.fuel50		139 [L/h]
+them	1390|engine|KTA50-G3|LSIC1410S3|50	spec.voltage		230/400 [V]
+them	1390|engine|KTA50-G3|LSIC1410S3|50	spec.speed		1500 [rpm]
+them	1391|engine|QSK50-G4|LSIC1650S3|50	spec.fuel		330 [L/h]
+them	1391|engine|QSK50-G4|LSIC1650S3|50	spec.fuel75		254 [L/h]
+them	1391|engine|QSK50-G4|LSIC1650S3|50	spec.fuel50		177 [L/h]
+them	1391|engine|QSK50-G4|LSIC1650S3|50	spec.voltage		230/400 [V]
+them	1391|engine|QSK50-G4|LSIC1650S3|50	spec.speed		1500 [rpm]
+them	1392|engine|QSK50-G7|LSIC1825S3|50	spec.fuel		341 [L/h]
+them	1392|engine|QSK50-G7|LSIC1825S3|50	spec.fuel75		265 [L/h]
+them	1392|engine|QSK50-G7|LSIC1825S3|50	spec.fuel50		190 [L/h]
+them	1392|engine|QSK50-G7|LSIC1825S3|50	spec.voltage		230/400 [V]
+them	1392|engine|QSK50-G7|LSIC1825S3|50	spec.speed		1500 [rpm]
+them	1393|engine|QSK60-G3|LSIC2000S3|50	spec.voltage		230/400 [V]
+them	1393|engine|QSK60-G3|LSIC2000S3|50	spec.speed		1500 [rpm]
+them	1394|engine|QSK60-G4|LSIC2250S3|50	spec.fuel		394 [L/h]
+them	1394|engine|QSK60-G4|LSIC2250S3|50	spec.fuel75		291 [L/h]
+them	1394|engine|QSK60-G4|LSIC2250S3|50	spec.fuel50		200 [L/h]
+them	1394|engine|QSK60-G4|LSIC2250S3|50	spec.voltage		230/400 [V]
+them	1394|engine|QSK60-G4|LSIC2250S3|50	spec.speed		1500 [rpm]
+them	1395|engine|QSK50-G2|LSIC1565S3-6|60	spec.fuel75		241 [L/h]
+them	1395|engine|QSK50-G2|LSIC1565S3-6|60	spec.fuel50		166 [L/h]
+them	1395|engine|QSK50-G2|LSIC1565S3-6|60	spec.voltage		255/440 [V]
+them	1395|engine|QSK50-G2|LSIC1565S3-6|60	spec.speed		1800 [rpm]
+them	1396|engine|QSK50-G24|LSIC2500S3-6E|60	spec.fuel75		372 [L/h]
+them	1396|engine|QSK50-G24|LSIC2500S3-6E|60	spec.fuel50		255 [L/h]
+them	1396|engine|QSK50-G24|LSIC2500S3-6E|60	spec.voltage		277/480V [V]
+them	1396|engine|QSK50-G24|LSIC2500S3-6E|60	spec.speed		1800 [rpm]
+them	1397|engine|403D-11G|LSP10S3-E|50	spec.fuel75		2 [L/h]
+them	1397|engine|403D-11G|LSP10S3-E|50	spec.fuel50		1.5 [L/h]
+them	1397|engine|403D-11G|LSP10S3-E|50	spec.voltage		230/400 [V]
+them	1397|engine|403D-11G|LSP10S3-E|50	spec.speed		1500 [rpm]
+them	1398|engine|403A-15G1|LSP14S3|50	spec.fuel75		2.79 [L/h]
+them	1398|engine|403A-15G1|LSP14S3|50	spec.fuel50		2.04 [L/h]
+them	1398|engine|403A-15G1|LSP14S3|50	spec.voltage		230/400 [V]
+them	1398|engine|403A-15G1|LSP14S3|50	spec.speed		1500 [rpm]
+them	1399|engine|404A-22G1|LSP22S3|50	spec.fuel75		4 [L/h]
+them	1399|engine|404A-22G1|LSP22S3|50	spec.fuel50		2.9 [L/h]
+them	1399|engine|404A-22G1|LSP22S3|50	spec.voltage		230/400V [V]
+them	1399|engine|404A-22G1|LSP22S3|50	spec.speed		1500 [rpm]
+them	1400|engine|404D-22TG|LSP30S3-E|50	spec.fuel75		5 [L/h]
+them	1400|engine|404D-22TG|LSP30S3-E|50	spec.fuel50		3.5 [L/h]
+them	1400|engine|404D-22TG|LSP30S3-E|50	spec.voltage		230/400V [V]
+them	1400|engine|404D-22TG|LSP30S3-E|50	spec.speed		1500 [rpm]
+them	1401|engine|1206A-E70TTAG3|LSP275S3|50	spec.fuel75		41.8 [L/h]
+them	1401|engine|1206A-E70TTAG3|LSP275S3|50	spec.fuel50		27.9 [L/h]
+them	1401|engine|1206A-E70TTAG3|LSP275S3|50	spec.voltage		230/400 [V]
+them	1401|engine|1206A-E70TTAG3|LSP275S3|50	spec.speed		1500 [rpm]
+them	1402|engine|403D-15G|LSP17S3-6|60	spec.fuel75		3.3 [L/h]
+them	1402|engine|403D-15G|LSP17S3-6|60	spec.fuel50		2.4 [L/h]
+them	1402|engine|403D-15G|LSP17S3-6|60	spec.voltage		127/220, 255/440, [V]
+them	1402|engine|403D-15G|LSP17S3-6|60	spec.speed		1800 [rpm]
+them	1403|engine|1104D-44TG1|LSP70S3-6|60	spec.fuel75		12.8 [L/h]
+them	1403|engine|1104D-44TG1|LSP70S3-6|60	spec.fuel50		9.0 [L/h]
+them	1403|engine|1104D-44TG1|LSP70S3-6|60	spec.voltage		138/240, 277/480 [V]
+them	1403|engine|1104D-44TG1|LSP70S3-6|60	spec.speed		1800 [rpm]
+them	1404|engine|1103A-33TG2|LSP75S3-6|60	spec.fuel75		12.5 [L/h]
+them	1404|engine|1103A-33TG2|LSP75S3-6|60	spec.fuel50		8.8 [L/h]
+them	1404|engine|1103A-33TG2|LSP75S3-6|60	spec.voltage		127/220, 255/440, [V]
+them	1404|engine|1103A-33TG2|LSP75S3-6|60	spec.speed		1800 [rpm]
+them	1405|engine|1104A-44TG1|LSP84S3-6|60	spec.fuel75		13.5 [L/h]
+them	1405|engine|1104A-44TG1|LSP84S3-6|60	spec.fuel50		9.7 [L/h]
+them	1405|engine|1104A-44TG1|LSP84S3-6|60	spec.voltage		127/220, 255/440, [V]
+them	1405|engine|1104A-44TG1|LSP84S3-6|60	spec.speed		1800 [rpm]
+them	1406|engine|1104A-44TG2|LSP100S3-6|60	spec.fuel75		16.9 [L/h]
+them	1406|engine|1104A-44TG2|LSP100S3-6|60	spec.fuel50		11.9 [L/h]
+them	1406|engine|1104A-44TG2|LSP100S3-6|60	spec.voltage		127/220, 255/440, [V]
+them	1406|engine|1104A-44TG2|LSP100S3-6|60	spec.speed		1800 [rpm]
+them	1407|engine|1106A-70TG1|LSP170S3-6|60	spec.fuel75		26.5 [L/h]
+them	1407|engine|1106A-70TG1|LSP170S3-6|60	spec.fuel50		18 [L/h]
+them	1407|engine|1106A-70TG1|LSP170S3-6|60	spec.voltage		127/220, 255/440, [V]
+them	1407|engine|1106A-70TG1|LSP170S3-6|60	spec.speed		1800 [rpm]
+them	1408|engine|1106D-E70TAG5|LSP250S3-6|60	spec.fuel75		43.5 [L/h]
+them	1408|engine|1106D-E70TAG5|LSP250S3-6|60	spec.fuel50		29.5 [L/h]
+them	1408|engine|1106D-E70TAG5|LSP250S3-6|60	spec.voltage		127/220, 255/440, [V]
+them	1408|engine|1106D-E70TAG5|LSP250S3-6|60	spec.speed		1800 [rpm]
+them	1409|engine|12V1600G21F|LSIM1000S3|50	spec.voltage		230/400 [V]
+them	1409|engine|12V1600G21F|LSIM1000S3|50	spec.speed		1500 [rpm]
+them	1410|engine|12V1600G31F|LSIM1125S3|50	spec.voltage		230/400 [V]
+them	1410|engine|12V1600G31F|LSIM1125S3|50	spec.speed		1500 [rpm]
+them	1411|engine|18V2000G26F|LSM1375S3|50	spec.fuel75		187.08 [L/h]
+them	1411|engine|18V2000G26F|LSM1375S3|50	spec.fuel50		129.34 [L/h]
+them	1411|engine|18V2000G26F|LSM1375S3|50	spec.voltage		230/400 [V]
+them	1411|engine|18V2000G26F|LSM1375S3|50	spec.speed		1500 [rpm]
+them	1412|engine|12V4000G23RF|LSM1500S3|50	spec.fuel75		213.6 [L/h]
+them	1412|engine|12V4000G23RF|LSM1500S3|50	spec.fuel50		151.1 [L/h]
+them	1412|engine|12V4000G23RF|LSM1500S3|50	spec.voltage		230/400 [V]
+them	1412|engine|12V4000G23RF|LSM1500S3|50	spec.speed		1500 [rpm]
+them	1413|engine|12V4000G23F|LSM1800S3|50	spec.fuel75		246 [L/h]
+them	1413|engine|12V4000G23F|LSM1800S3|50	spec.fuel50		170.8 [L/h]
+them	1413|engine|12V4000G23F|LSM1800S3|50	spec.voltage		230/400 [V]
+them	1413|engine|12V4000G23F|LSM1800S3|50	spec.speed		1500 [rpm]
+them	1414|engine|12V4000G63F|LSM2000S3|50	spec.fuel75		273.6 [L/h]
+them	1414|engine|12V4000G63F|LSM2000S3|50	spec.fuel50		189 [L/h]
+them	1414|engine|12V4000G63F|LSM2000S3|50	spec.voltage		230/400 [V]
+them	1414|engine|12V4000G63F|LSM2000S3|50	spec.speed		1500 [rpm]
+them	1415|engine|16V4000G23F|LSM2250S3|50	spec.fuel75		309 [L/h]
+them	1415|engine|16V4000G23F|LSM2250S3|50	spec.fuel50		217 [L/h]
+them	1415|engine|16V4000G23F|LSM2250S3|50	spec.voltage		230/400 [V]
+them	1415|engine|16V4000G23F|LSM2250S3|50	spec.speed		1500 [rpm]
+them	1416|engine|16V4000G63F|LSM2500S3|50	spec.fuel75		337.8 [L/h]
+them	1416|engine|16V4000G63F|LSM2500S3|50	spec.fuel50		237 [L/h]
+them	1416|engine|16V4000G63F|LSM2500S3|50	spec.voltage		230/400 [V]
+them	1416|engine|16V4000G63F|LSM2500S3|50	spec.speed		1500 [rpm]
+them	1417|engine|20V4000G23F|LSM2750S3|50	spec.fuel75		386 [L/h]
+them	1417|engine|20V4000G23F|LSM2750S3|50	spec.fuel50		278 [L/h]
+them	1417|engine|20V4000G23F|LSM2750S3|50	spec.voltage		230/400 [V]
+them	1417|engine|20V4000G23F|LSM2750S3|50	spec.speed		1500 [rpm]
+them	1418|engine|20V4000G63F|LSM3025S3|50	spec.fuel75		420 [L/h]
+them	1418|engine|20V4000G63F|LSM3025S3|50	spec.fuel50		293 [L/h]
+them	1418|engine|20V4000G63F|LSM3025S3|50	spec.voltage		230/400 [V]
+them	1418|engine|20V4000G63F|LSM3025S3|50	spec.speed		1500 [rpm]
+them	1419|engine|20V4000G63LF|LSM3300S3|50	spec.fuel75		447.5 [L/h]
+them	1419|engine|20V4000G63LF|LSM3300S3|50	spec.fuel50		310.8 [L/h]
+them	1419|engine|20V4000G63LF|LSM3300S3|50	spec.voltage		230/400 [V]
+them	1419|engine|20V4000G63LF|LSM3300S3|50	spec.speed		1500 [rpm]
+them	1420|engine|12V4000G43S|LSM1925S3-6|60	spec.fuel75		273.3 [L/h]
+them	1420|engine|12V4000G43S|LSM1925S3-6|60	spec.fuel50		194.1 [L/h]
+them	1420|engine|12V4000G43S|LSM1925S3-6|60	spec.voltage		255/440V [V]
+them	1420|engine|12V4000G43S|LSM1925S3-6|60	spec.speed		1800 [rpm]
+them	1421|engine|12V4000G83S|LSM2200S3-6|60	spec.fuel75		310.6 [L/h]
+them	1421|engine|12V4000G83S|LSM2200S3-6|60	spec.fuel50		220.7 [L/h]
+them	1421|engine|12V4000G83S|LSM2200S3-6|60	spec.voltage		255/440V [V]
+them	1421|engine|12V4000G83S|LSM2200S3-6|60	spec.speed		1800 [rpm]
+them	1422|engine|16V4000G43S|LSM2550S3-6|60	spec.fuel75		370.5 [L/h]
+them	1422|engine|16V4000G43S|LSM2550S3-6|60	spec.fuel50		261.6 [L/h]
+them	1422|engine|16V4000G43S|LSM2550S3-6|60	spec.voltage		255/440V [V]
+them	1422|engine|16V4000G43S|LSM2550S3-6|60	spec.speed		1800 [rpm]
+them	1423|engine|16V4000G83S|LSM2890S3-6|60	spec.fuel75		407.9 [L/h]
+them	1423|engine|16V4000G83S|LSM2890S3-6|60	spec.fuel50		284.3 [L/h]
+them	1423|engine|16V4000G83S|LSM2890S3-6|60	spec.voltage		255/440V [V]
+them	1423|engine|16V4000G83S|LSM2890S3-6|60	spec.speed		1800 [rpm]
+them	1424|engine|20V4000G43S|LSM3160S3-6|60	spec.fuel75		447.8 [L/h]
+them	1424|engine|20V4000G43S|LSM3160S3-6|60	spec.fuel50		318 [L/h]
+them	1424|engine|20V4000G43S|LSM3160S3-6|60	spec.voltage		255/440V [V]
+them	1424|engine|20V4000G43S|LSM3160S3-6|60	spec.speed		1800 [rpm]
+them	1425|engine|20V4000G83LS|LSM3850S3-6|60	spec.fuel75		527.7 [L/h]
+them	1425|engine|20V4000G83LS|LSM3850S3-6|60	spec.fuel50		369.9 [L/h]
+them	1425|engine|20V4000G83LS|LSM3850S3-6|60	spec.voltage		255/440V [V]
+them	1425|engine|20V4000G83LS|LSM3850S3-6|60	spec.speed		1800 [rpm]
+them	1426|engine|6CTAA8.3-G2|LSC250S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1426|engine|6CTAA8.3-G2|LSC250S3-6|60	spec.speed		1800 [rpm]
+them	1426|engine|6CTAA8.3-G2|LSC250S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1426|engine|6CTAA8.3-G2|LSC250S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1426|engine|6CTAA8.3-G2|LSC250S3-6|60	spec.insul		NEMA MG1, Class H
+them	1426|engine|6CTAA8.3-G2|LSC250S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1427|engine|NTA855-G1A|LSC310S3|50	spec.fuel75		46.1 [L/h]
+them	1427|engine|NTA855-G1A|LSC310S3|50	spec.fuel50		31.4 [L/h]
+them	1427|engine|NTA855-G1A|LSC310S3|50	spec.voltage		230/400 [V]
+them	1427|engine|NTA855-G1A|LSC310S3|50	spec.speed		1500 [rpm]
+them	1428|engine|NTA855-G2A|LSC375S3|50	spec.fuel75		54.9 [L/h]
+them	1428|engine|NTA855-G2A|LSC375S3|50	spec.fuel50		31.9 [L/h]
+them	1428|engine|NTA855-G2A|LSC375S3|50	spec.voltage		230/400 [V]
+them	1428|engine|NTA855-G2A|LSC375S3|50	spec.speed		1500 [rpm]
+them	1429|engine|KTA19-G2|LSC410S3|50	spec.fuel75		78 [L/h]
+them	1429|engine|KTA19-G2|LSC410S3|50	spec.fuel50		41 [L/h]
+them	1429|engine|KTA19-G2|LSC410S3|50	spec.voltage		230/400 [V]
+them	1429|engine|KTA19-G2|LSC410S3|50	spec.speed		1500 [rpm]
+them	1430|engine|6ZTAA13-G2|LSC475S3|50	spec.fuel75		65.1 [L/h]
+them	1430|engine|6ZTAA13-G2|LSC475S3|50	spec.fuel50		43.2 [L/h]
+them	1430|engine|6ZTAA13-G2|LSC475S3|50	spec.voltage		230/400 [V]
+them	1430|engine|6ZTAA13-G2|LSC475S3|50	spec.speed		1500 [rpm]
+them	1431|engine|QSZ13-G5|LSC500S3-1|50	spec.fuel75		69.9 [L/h]
+them	1431|engine|QSZ13-G5|LSC500S3-1|50	spec.fuel50		49 [L/h]
+them	1431|engine|QSZ13-G5|LSC500S3-1|50	spec.voltage		230/400 [V]
+them	1431|engine|QSZ13-G5|LSC500S3-1|50	spec.speed		1500 [rpm]
+them	1432|engine|QSZ13-G10|LSC550DS3-1|50	spec.fuel75		80 [L/h]
+them	1432|engine|QSZ13-G10|LSC550DS3-1|50	spec.fuel50		54 [L/h]
+them	1432|engine|QSZ13-G10|LSC550DS3-1|50	spec.voltage		230/400 [V]
+them	1432|engine|QSZ13-G10|LSC550DS3-1|50	spec.speed		1500 [rpm]
+them	1433|engine|KTAA19-G6|LSC650S3|50	spec.fuel75		100 [L/h]
+them	1433|engine|KTAA19-G6|LSC650S3|50	spec.fuel50		67.5 [L/h]
+them	1433|engine|KTAA19-G6|LSC650S3|50	spec.voltage		230/400 [V]
+them	1433|engine|KTAA19-G6|LSC650S3|50	spec.speed		1500 [rpm]
+them	1434|engine|KTAA19-G6A|LSC680S3|50	spec.voltage		230/400 [V]
+them	1434|engine|KTAA19-G6A|LSC680S3|50	spec.speed		1500 [rpm]
+them	1435|engine|QSX15G8|LSIC550S3|50	spec.fuel75		78.7 [L/h]
+them	1435|engine|QSX15G8|LSIC550S3|50	spec.fuel50		54.7 [L/h]
+them	1435|engine|QSX15G8|LSIC550S3|50	spec.voltage		230/400 [V]
+them	1435|engine|QSX15G8|LSIC550S3|50	spec.speed		1500 [rpm]
+them	1436|engine|VTA28G5|LSIC700S3|50	spec.fuel75		104 [L/h]
+them	1436|engine|VTA28G5|LSIC700S3|50	spec.fuel50		73 [L/h]
+them	1436|engine|VTA28G5|LSIC700S3|50	spec.voltage		230/400 [V]
+them	1436|engine|VTA28G5|LSIC700S3|50	spec.speed		1500 [rpm]
+them	1437|engine|VTA28-G6|LSIC825S3|50	spec.fuel75		121 [L/h]
+them	1437|engine|VTA28-G6|LSIC825S3|50	spec.fuel50		82.6 [L/h]
+them	1437|engine|VTA28-G6|LSIC825S3|50	spec.voltage		230/400 [V]
+them	1437|engine|VTA28-G6|LSIC825S3|50	spec.speed		1500 [rpm]
+them	1438|engine|QSK23-G3|LSIC880S3|50	spec.fuel75		121 [L/h]
+them	1438|engine|QSK23-G3|LSIC880S3|50	spec.fuel50		85 [L/h]
+them	1438|engine|QSK23-G3|LSIC880S3|50	spec.voltage		230/400 [V]
+them	1438|engine|QSK23-G3|LSIC880S3|50	spec.speed		1500 [rpm]
+them	1439|engine|QSG12-G3|LSC460S3-6|60	spec.voltage		127/220 , 255/440 [V]
+them	1439|engine|QSG12-G3|LSC460S3-6|60	spec.speed		1800 [rpm]
+them	1440|engine|QSG12-G4|LSC520S3-6|60	spec.voltage		138/240, 277/480 [V]
+them	1440|engine|QSG12-G4|LSC520S3-6|60	spec.speed		1800 [rpm]
+them	1441|engine|QSZ13-G5|LSC525S3-6|60	spec.fuel75		76.6 [L/h]
+them	1441|engine|QSZ13-G5|LSC525S3-6|60	spec.fuel50		51.8 [L/h]
+them	1441|engine|QSZ13-G5|LSC525S3-6|60	spec.voltage		127/220 , 255/440 [V]
+them	1441|engine|QSZ13-G5|LSC525S3-6|60	spec.speed		1800 [rpm]
+them	1442|engine|KTAA19-G5|LSC690S3-6|60	spec.voltage		127/220 , 255/440 [V]
+them	1442|engine|KTAA19-G5|LSC690S3-6|60	spec.speed		1800 [rpm]
+them	1443|engine|QSK19-G4|LSC720S3-6|60	spec.fuel75		111 [L/h]
+them	1443|engine|QSK19-G4|LSC720S3-6|60	spec.fuel50		79 [L/h]
+them	1443|engine|QSK19-G4|LSC720S3-6|60	spec.voltage		127/220 , 255/440 [V]
+them	1443|engine|QSK19-G4|LSC720S3-6|60	spec.speed		1800 [rpm]
+them	1444|engine|QSK19-G5|LSC750S3-6E|60	spec.fuel75		113 [L/h]
+them	1444|engine|QSK19-G5|LSC750S3-6E|60	spec.fuel50		81 [L/h]
+them	1444|engine|QSK19-G5|LSC750S3-6E|60	spec.voltage		127/220 , 255/440 [V]
+them	1444|engine|QSK19-G5|LSC750S3-6E|60	spec.speed		1800 [rpm]
+them	1445|engine|QSK19-G8|LSC800S3-6|60	spec.fuel75		113 [L/h]
+them	1445|engine|QSK19-G8|LSC800S3-6|60	spec.fuel50		81 [L/h]
+them	1445|engine|QSK19-G8|LSC800S3-6|60	spec.voltage		127/220 , 255/440 [V]
+them	1445|engine|QSK19-G8|LSC800S3-6|60	spec.speed		1800 [rpm]
+them	1446|engine|KT38-G|LSC850S3-6|60	spec.fuel75		120.5 [L/h]
+them	1446|engine|KT38-G|LSC850S3-6|60	spec.fuel50		85.5 [L/h]
+them	1446|engine|KT38-G|LSC850S3-6|60	spec.voltage		127/220 , 255/440 [V]
+them	1446|engine|KT38-G|LSC850S3-6|60	spec.speed		1800 [rpm]
+them	1447|engine|VTA28G5|LSIC750S3-6|60	spec.fuel75		118 [L/h]
+them	1447|engine|VTA28G5|LSIC750S3-6|60	spec.fuel50		84 [L/h]
+them	1447|engine|VTA28G5|LSIC750S3-6|60	spec.voltage		127/220V , 255/440 [V]
+them	1447|engine|VTA28G5|LSIC750S3-6|60	spec.speed		1800 [rpm]
+them	1448|engine|S6R2-PTA-C|LSSM750S3|50	spec.fuel		143 [L/H]
+them	1448|engine|S6R2-PTA-C|LSSM750S3|50	spec.fuel75		107 [L/H]
+them	1448|engine|S6R2-PTA-C|LSSM750S3|50	spec.fuel50		75 [L/H]
+them	1448|engine|S6R2-PTA-C|LSSM750S3|50	spec.voltage		230/400 [V]
+them	1448|engine|S6R2-PTA-C|LSSM750S3|50	spec.speed		1500 [rpm]
+them	1448|engine|S6R2-PTA-C|LSSM750S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1448|engine|S6R2-PTA-C|LSSM750S3|50	spec.avr		Solid-State, Volts/Hz
+them	1448|engine|S6R2-PTA-C|LSSM750S3|50	spec.insul		NEMA MG1, Class H
+them	1448|engine|S6R2-PTA-C|LSSM750S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1449|engine|S6R2-PTAA-C|LSSM825S3|50	spec.fuel		157 [L/H]
+them	1449|engine|S6R2-PTAA-C|LSSM825S3|50	spec.fuel75		119 [L/H]
+them	1449|engine|S6R2-PTAA-C|LSSM825S3|50	spec.fuel50		82 [L/H]
+them	1449|engine|S6R2-PTAA-C|LSSM825S3|50	spec.voltage		230/400 [V]
+them	1449|engine|S6R2-PTAA-C|LSSM825S3|50	spec.speed		1500 [rpm]
+them	1449|engine|S6R2-PTAA-C|LSSM825S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1449|engine|S6R2-PTAA-C|LSSM825S3|50	spec.avr		Solid-State, Volts/Hz
+them	1449|engine|S6R2-PTAA-C|LSSM825S3|50	spec.insul		NEMA MG1, Class H
+them	1449|engine|S6R2-PTAA-C|LSSM825S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1450|engine|S12R-PTA-C|LSSM1375S3|50	spec.fuel		216 [L/H]
+them	1450|engine|S12R-PTA-C|LSSM1375S3|50	spec.fuel75		169 [L/H]
+them	1450|engine|S12R-PTA-C|LSSM1375S3|50	spec.fuel50		119 [L/H]
+them	1450|engine|S12R-PTA-C|LSSM1375S3|50	spec.voltage		230/400 [V]
+them	1450|engine|S12R-PTA-C|LSSM1375S3|50	spec.speed		1500 [rpm]
+them	1450|engine|S12R-PTA-C|LSSM1375S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1450|engine|S12R-PTA-C|LSSM1375S3|50	spec.avr		Solid-State, Volts/Hz
+them	1450|engine|S12R-PTA-C|LSSM1375S3|50	spec.insul		NEMA MG1, Class H
+them	1450|engine|S12R-PTA-C|LSSM1375S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1451|engine|S12R-PTA2-C|LSSM1500S3|50	spec.fuel		290 [L/H]
+them	1451|engine|S12R-PTA2-C|LSSM1500S3|50	spec.fuel75		214 [L/H]
+them	1451|engine|S12R-PTA2-C|LSSM1500S3|50	spec.fuel50		153 [L/H]
+them	1451|engine|S12R-PTA2-C|LSSM1500S3|50	spec.voltage		230/400 [V]
+them	1451|engine|S12R-PTA2-C|LSSM1500S3|50	spec.speed		1500 [rpm]
+them	1451|engine|S12R-PTA2-C|LSSM1500S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1451|engine|S12R-PTA2-C|LSSM1500S3|50	spec.avr		Solid-State, Volts/Hz
+them	1451|engine|S12R-PTA2-C|LSSM1500S3|50	spec.insul		NEMA MG1, Class H
+them	1451|engine|S12R-PTA2-C|LSSM1500S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1452|engine|S12R-PTAA2-C|LSSM1650S3|50	spec.fuel		308 [L/H]
+them	1452|engine|S12R-PTAA2-C|LSSM1650S3|50	spec.fuel75		234 [L/H]
+them	1452|engine|S12R-PTAA2-C|LSSM1650S3|50	spec.fuel50		163 [L/H]
+them	1452|engine|S12R-PTAA2-C|LSSM1650S3|50	spec.voltage		230/400 [V]
+them	1452|engine|S12R-PTAA2-C|LSSM1650S3|50	spec.speed		1500 [rpm]
+them	1452|engine|S12R-PTAA2-C|LSSM1650S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1452|engine|S12R-PTAA2-C|LSSM1650S3|50	spec.avr		Solid-State, Volts/Hz
+them	1452|engine|S12R-PTAA2-C|LSSM1650S3|50	spec.insul		NEMA MG1, Class H
+them	1452|engine|S12R-PTAA2-C|LSSM1650S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1453|engine|S16R-PTA-C|LSSM1915S3|50	spec.fuel		348 [L/H]
+them	1453|engine|S16R-PTA-C|LSSM1915S3|50	spec.fuel75		261 [L/H]
+them	1453|engine|S16R-PTA-C|LSSM1915S3|50	spec.fuel50		186 [L/H]
+them	1453|engine|S16R-PTA-C|LSSM1915S3|50	spec.voltage		230/400 [V]
+them	1453|engine|S16R-PTA-C|LSSM1915S3|50	spec.speed		1500 [rpm]
+them	1453|engine|S16R-PTA-C|LSSM1915S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1453|engine|S16R-PTA-C|LSSM1915S3|50	spec.avr		Solid-State, Volts/Hz
+them	1453|engine|S16R-PTA-C|LSSM1915S3|50	spec.insul		NEMA MG1, Class H
+them	1453|engine|S16R-PTA-C|LSSM1915S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1454|engine|S16R-PTA2-C|LSSM2000S3|50	spec.fuel		399 [L/H]
+them	1454|engine|S16R-PTA2-C|LSSM2000S3|50	spec.fuel75		305 [L/H]
+them	1454|engine|S16R-PTA2-C|LSSM2000S3|50	spec.fuel50		216 [L/H]
+them	1454|engine|S16R-PTA2-C|LSSM2000S3|50	spec.voltage		230/400 [V]
+them	1454|engine|S16R-PTA2-C|LSSM2000S3|50	spec.speed		1500 [rpm]
+them	1454|engine|S16R-PTA2-C|LSSM2000S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1454|engine|S16R-PTA2-C|LSSM2000S3|50	spec.avr		Solid-State, Volts/Hz
+them	1454|engine|S16R-PTA2-C|LSSM2000S3|50	spec.insul		NEMA MG1, Class H
+them	1454|engine|S16R-PTA2-C|LSSM2000S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1455|engine|S16R-PTAA2-C|LSSM2250S3|50	spec.fuel		404 [L/H]
+them	1455|engine|S16R-PTAA2-C|LSSM2250S3|50	spec.fuel75		313 [L/H]
+them	1455|engine|S16R-PTAA2-C|LSSM2250S3|50	spec.fuel50		217 [L/H]
+them	1455|engine|S16R-PTAA2-C|LSSM2250S3|50	spec.voltage		230/400 [V]
+them	1455|engine|S16R-PTAA2-C|LSSM2250S3|50	spec.speed		1500 [rpm]
+them	1455|engine|S16R-PTAA2-C|LSSM2250S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1455|engine|S16R-PTAA2-C|LSSM2250S3|50	spec.avr		Solid-State, Volts/Hz
+them	1455|engine|S16R-PTAA2-C|LSSM2250S3|50	spec.insul		NEMA MG1, Class H
+them	1455|engine|S16R-PTAA2-C|LSSM2250S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1456|engine|S16R2-PTAW-C|LSSM2500S3|50	spec.fuel		478 [L/H]
+them	1456|engine|S16R2-PTAW-C|LSSM2500S3|50	spec.fuel75		362 [L/H]
+them	1456|engine|S16R2-PTAW-C|LSSM2500S3|50	spec.fuel50		242 [L/H]
+them	1456|engine|S16R2-PTAW-C|LSSM2500S3|50	spec.voltage		230/400 [V]
+them	1456|engine|S16R2-PTAW-C|LSSM2500S3|50	spec.speed		1500 [rpm]
+them	1456|engine|S16R2-PTAW-C|LSSM2500S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1456|engine|S16R2-PTAW-C|LSSM2500S3|50	spec.avr		Solid-State, Volts/Hz
+them	1456|engine|S16R2-PTAW-C|LSSM2500S3|50	spec.insul		NEMA MG1, Class H
+them	1456|engine|S16R2-PTAW-C|LSSM2500S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1457|engine|4ZT3.5-G21|LSSC55S3|50	spec.fuel		15.7 [L/h]
+them	1457|engine|4ZT3.5-G21|LSSC55S3|50	spec.fuel75		12 [L/h]
+them	1457|engine|4ZT3.5-G21|LSSC55S3|50	spec.fuel50		8.4 [L/h]
+them	1457|engine|4ZT3.5-G21|LSSC55S3|50	spec.voltage		230/400 [V]
+them	1457|engine|4ZT3.5-G21|LSSC55S3|50	spec.speed		1500 [rpm]
+them	1458|engine|6ETAA10.4-G22|LSSC350S3|50	spec.fuel		67.5 [L/h]
+them	1458|engine|6ETAA10.4-G22|LSSC350S3|50	spec.fuel75		50.4 [L/h]
+them	1458|engine|6ETAA10.4-G22|LSSC350S3|50	spec.fuel50		33.1 [L/h]
+them	1458|engine|6ETAA10.4-G22|LSSC350S3|50	spec.voltage		230/400 [V]
+them	1458|engine|6ETAA10.4-G22|LSSC350S3|50	spec.speed		1500 [rpm]
+them	1459|engine|6KTAA25-G35|LSSC625S3|50	spec.fuel		121.3 [L/h]
+them	1459|engine|6KTAA25-G35|LSSC625S3|50	spec.fuel75		92.8 [L/h]
+them	1459|engine|6KTAA25-G35|LSSC625S3|50	spec.fuel50		66.8 [L/h]
+them	1459|engine|6KTAA25-G35|LSSC625S3|50	spec.voltage		230/400 [V]
+them	1459|engine|6KTAA25-G35|LSSC625S3|50	spec.speed		1500 [rpm]
+them	1460|engine|4HT4.3-G22|LSSC72S3-6|60	spec.fuel75		13 [L/h]
+them	1460|engine|4HT4.3-G22|LSSC72S3-6|60	spec.fuel50		9.1 [L/h]
+them	1460|engine|4HT4.3-G22|LSSC72S3-6|60	spec.voltage		440V [V]
+them	1460|engine|4HT4.3-G22|LSSC72S3-6|60	spec.speed		1800 [rpm]
+them	1461|engine|6ETAA10.4-G21|LSSC350S3-6|60	spec.voltage		440 [V]
+them	1461|engine|6ETAA10.4-G21|LSSC350S3-6|60	spec.speed		1800 [rpm]
+them	1462|engine|6KTAA25-G311|LSSC625S3-6|60	spec.fuel		127 [L/h]
+them	1462|engine|6KTAA25-G311|LSSC625S3-6|60	spec.fuel75		96 [L/h]
+them	1462|engine|6KTAA25-G311|LSSC625S3-6|60	spec.fuel50		68 [L/h]
+them	1462|engine|6KTAA25-G311|LSSC625S3-6|60	spec.voltage		440 [V]
+them	1462|engine|6KTAA25-G311|LSSC625S3-6|60	spec.speed		1800 [rpm]
+them	1463|engine|QSB3.9-G2|LSC70S3-E|50	spec.voltage		230/400 [V]
+them	1463|engine|QSB3.9-G2|LSC70S3-E|50	spec.speed		1500 [rpm]
+them	1463|engine|QSB3.9-G2|LSC70S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1463|engine|QSB3.9-G2|LSC70S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1463|engine|QSB3.9-G2|LSC70S3-E|50	spec.insul		NEMA MG1, Class H
+them	1463|engine|QSB3.9-G2|LSC70S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1464|engine|QSB3.9-G3|LSC90S3-E|50	power.standby.kVA		90
+them	1464|engine|QSB3.9-G3|LSC90S3-E|50	power.standby.kW		72
+them	1464|engine|QSB3.9-G3|LSC90S3-E|50	power.prime.kVA		80
+them	1464|engine|QSB3.9-G3|LSC90S3-E|50	power.prime.kW		64
+them	1464|engine|QSB3.9-G3|LSC90S3-E|50	spec.voltage		230/400 [V]
+them	1464|engine|QSB3.9-G3|LSC90S3-E|50	spec.speed		1500 [rpm]
+them	1464|engine|QSB3.9-G3|LSC90S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1464|engine|QSB3.9-G3|LSC90S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1464|engine|QSB3.9-G3|LSC90S3-E|50	spec.insul		NEMA MG1, Class H
+them	1464|engine|QSB3.9-G3|LSC90S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1465|engine|404D-22G|LSP14S3-E|50	spec.voltage		230/400 [V]
+them	1465|engine|404D-22G|LSP14S3-E|50	spec.speed		1500 [rpm]
+them	1465|engine|404D-22G|LSP14S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1465|engine|404D-22G|LSP14S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1465|engine|404D-22G|LSP14S3-E|50	spec.insul		NEMA MG1, Class H
+them	1465|engine|404D-22G|LSP14S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1466|engine|404D-22G|LSP22S3-E|50	spec.voltage		230/400 [V]
+them	1466|engine|404D-22G|LSP22S3-E|50	spec.speed		1500 [rpm]
+them	1466|engine|404D-22G|LSP22S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1466|engine|404D-22G|LSP22S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1466|engine|404D-22G|LSP22S3-E|50	spec.insul		NEMA MG1, Class H
+them	1466|engine|404D-22G|LSP22S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1467|engine|1104D-44TG2|LSP88S3-E|50	spec.voltage		230/400 [V]
+them	1467|engine|1104D-44TG2|LSP88S3-E|50	spec.speed		1500 [rpm]
+them	1467|engine|1104D-44TG2|LSP88S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1467|engine|1104D-44TG2|LSP88S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1467|engine|1104D-44TG2|LSP88S3-E|50	spec.insul		NEMA MG1, Class H
+them	1467|engine|1104D-44TG2|LSP88S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1468|engine|4B3.9-G11|LSC28S3-6|60	spec.voltage		440/254; 480/277 [V]
+them	1468|engine|4B3.9-G11|LSC28S3-6|60	spec.speed		1800 [rpm]
+them	1468|engine|4B3.9-G11|LSC28S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1468|engine|4B3.9-G11|LSC28S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1468|engine|4B3.9-G11|LSC28S3-6|60	spec.insul		NEMA MG1, Class H
+them	1468|engine|4B3.9-G11|LSC28S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1469|engine|4B3.9-G12|LSC38S3-6|60	spec.voltage		440/254; 480/277 [V]
+them	1469|engine|4B3.9-G12|LSC38S3-6|60	spec.speed		1800 [rpm]
+them	1469|engine|4B3.9-G12|LSC38S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1469|engine|4B3.9-G12|LSC38S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1469|engine|4B3.9-G12|LSC38S3-6|60	spec.insul		NEMA MG1, Class H
+them	1469|engine|4B3.9-G12|LSC38S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1470|engine|1104A-44TG1|LSP85S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1470|engine|1104A-44TG1|LSP85S3-6|60	spec.speed		1800 [rpm]
+them	1470|engine|1104A-44TG1|LSP85S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1470|engine|1104A-44TG1|LSP85S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1470|engine|1104A-44TG1|LSP85S3-6|60	spec.insul		NEMA MG1, Class H
+them	1470|engine|1104A-44TG1|LSP85S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1471|engine|QSK78-G9|LSIC3000S3|50	spec.voltage		230/400 [V]
+them	1471|engine|QSK78-G9|LSIC3000S3|50	spec.speed		1500 [rpm]
+them	1471|engine|QSK78-G9|LSIC3000S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1471|engine|QSK78-G9|LSIC3000S3|50	spec.avr		Solid-State, Volts/Hz
+them	1471|engine|QSK78-G9|LSIC3000S3|50	spec.insul		NEMA MG1, Class H
+them	1471|engine|QSK78-G9|LSIC3000S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1472|engine|4012-46TWG3A|LSP1500S3|50	spec.voltage		230/400 [V]
+them	1472|engine|4012-46TWG3A|LSP1500S3|50	spec.speed		1500 [rpm]
+them	1472|engine|4012-46TWG3A|LSP1500S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1472|engine|4012-46TWG3A|LSP1500S3|50	spec.avr		Solid-State, Volts/Hz
+them	1472|engine|4012-46TWG3A|LSP1500S3|50	spec.insul		NEMA MG1, Class H
+them	1472|engine|4012-46TWG3A|LSP1500S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1473|engine|16V2000G65|LSM1100S3|50	spec.fuel		227.19 [L/H]
+them	1473|engine|16V2000G65|LSM1100S3|50	spec.fuel75		166.15 [L/H]
+them	1473|engine|16V2000G65|LSM1100S3|50	spec.fuel50		113.60 [L/H]
+them	1473|engine|16V2000G65|LSM1100S3|50	spec.voltage		230/400 [V]
+them	1473|engine|16V2000G65|LSM1100S3|50	spec.speed		1500 [rpm]
+them	1473|engine|16V2000G65|LSM1100S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1473|engine|16V2000G65|LSM1100S3|50	spec.avr		Solid-State, Volts/Hz
+them	1473|engine|16V2000G65|LSM1100S3|50	spec.insul		NEMA MG1, Class H
+them	1473|engine|16V2000G65|LSM1100S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1474|engine|18V2000G65|LSM1250S3|50	spec.fuel		255.27 [L/H]
+them	1474|engine|18V2000G65|LSM1250S3|50	spec.fuel75		190.50 [L/H]
+them	1474|engine|18V2000G65|LSM1250S3|50	spec.fuel50		129.54 [L/H]
+them	1474|engine|18V2000G65|LSM1250S3|50	spec.voltage		230/400 [V]
+them	1474|engine|18V2000G65|LSM1250S3|50	spec.speed		1500 [rpm]
+them	1474|engine|18V2000G65|LSM1250S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1474|engine|18V2000G65|LSM1250S3|50	spec.avr		Solid-State, Volts/Hz
+them	1474|engine|18V2000G65|LSM1250S3|50	spec.insul		NEMA MG1, Class H
+them	1474|engine|18V2000G65|LSM1250S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1475|engine|20V4000G23|LSM2780S3|50	spec.fuel		536.45 [L/H]
+them	1475|engine|20V4000G23|LSM2780S3|50	spec.fuel75		408.62 [L/H]
+them	1475|engine|20V4000G23|LSM2780S3|50	spec.fuel50		294.77 [L/H]
+them	1475|engine|20V4000G23|LSM2780S3|50	spec.voltage		230/400 [V]
+them	1475|engine|20V4000G23|LSM2780S3|50	spec.speed		1500 [rpm]
+them	1475|engine|20V4000G23|LSM2780S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1475|engine|20V4000G23|LSM2780S3|50	spec.avr		Solid-State, Volts/Hz
+them	1475|engine|20V4000G23|LSM2780S3|50	spec.insul		NEMA MG1, Class H
+them	1475|engine|20V4000G23|LSM2780S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1476|engine|20V4000G63|LSM3050S3|50	spec.fuel		583.95 [L/H]
+them	1476|engine|20V4000G63|LSM3050S3|50	spec.fuel75		444.87 [L/H]
+them	1476|engine|20V4000G63|LSM3050S3|50	spec.fuel50		310.41 [L/H]
+them	1476|engine|20V4000G63|LSM3050S3|50	spec.voltage		230/400 [V]
+them	1476|engine|20V4000G63|LSM3050S3|50	spec.speed		1500 [rpm]
+them	1476|engine|20V4000G63|LSM3050S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1476|engine|20V4000G63|LSM3050S3|50	spec.avr		Solid-State, Volts/Hz
+them	1476|engine|20V4000G63|LSM3050S3|50	spec.insul		NEMA MG1, Class H
+them	1476|engine|20V4000G63|LSM3050S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1477|engine|18V2000G26F|LSIM1375S3|50	spec.fuel		260.3 [L/H]
+them	1477|engine|18V2000G26F|LSIM1375S3|50	spec.fuel75		195.6 [L/H]
+them	1477|engine|18V2000G26F|LSIM1375S3|50	spec.fuel50		134.9 [L/H]
+them	1477|engine|18V2000G26F|LSIM1375S3|50	spec.voltage		230/400 [V]
+them	1477|engine|18V2000G26F|LSIM1375S3|50	spec.speed		1500 [rpm]
+them	1477|engine|18V2000G26F|LSIM1375S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1477|engine|18V2000G26F|LSIM1375S3|50	spec.avr		Solid-State, Volts/Hz
+them	1477|engine|18V2000G26F|LSIM1375S3|50	spec.insul		NEMA MG1, Class H
+them	1477|engine|18V2000G26F|LSIM1375S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1478|engine|12V4000G14RF|LSIM1500S3|50	spec.fuel		289.2 [L/H]
+them	1478|engine|12V4000G14RF|LSIM1500S3|50	spec.fuel75		222.5 [L/H]
+them	1478|engine|12V4000G14RF|LSIM1500S3|50	spec.fuel50		157.4 [L/H]
+them	1478|engine|12V4000G14RF|LSIM1500S3|50	spec.voltage		230/400 [V]
+them	1478|engine|12V4000G14RF|LSIM1500S3|50	spec.speed		1500 [rpm]
+them	1478|engine|12V4000G14RF|LSIM1500S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1478|engine|12V4000G14RF|LSIM1500S3|50	spec.avr		Solid-State, Volts/Hz
+them	1478|engine|12V4000G14RF|LSIM1500S3|50	spec.insul		NEMA MG1, Class H
+them	1478|engine|12V4000G14RF|LSIM1500S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1479|engine|12V4000G14F|LSIM1800S3|50	spec.fuel		340.84 [L/H]
+them	1479|engine|12V4000G14F|LSIM1800S3|50	spec.fuel75		263.75 [L/H]
+them	1479|engine|12V4000G14F|LSIM1800S3|50	spec.fuel50		183.05 [L/H]
+them	1479|engine|12V4000G14F|LSIM1800S3|50	spec.voltage		230/400 [V]
+them	1479|engine|12V4000G14F|LSIM1800S3|50	spec.speed		1500 [rpm]
+them	1479|engine|12V4000G14F|LSIM1800S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1479|engine|12V4000G14F|LSIM1800S3|50	spec.avr		Solid-State, Volts/Hz
+them	1479|engine|12V4000G14F|LSIM1800S3|50	spec.insul		NEMA MG1, Class H
+them	1479|engine|12V4000G14F|LSIM1800S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1480|engine|12V4000G24F|LSIM2000S3|50	spec.fuel		384.05 [L/H]
+them	1480|engine|12V4000G24F|LSIM2000S3|50	spec.fuel75		289.54 [L/H]
+them	1480|engine|12V4000G24F|LSIM2000S3|50	spec.fuel50		200.03 [L/H]
+them	1480|engine|12V4000G24F|LSIM2000S3|50	spec.voltage		230/400 [V]
+them	1480|engine|12V4000G24F|LSIM2000S3|50	spec.speed		1500 [rpm]
+them	1480|engine|12V4000G24F|LSIM2000S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1480|engine|12V4000G24F|LSIM2000S3|50	spec.avr		Solid-State, Volts/Hz
+them	1480|engine|12V4000G24F|LSIM2000S3|50	spec.insul		NEMA MG1, Class H
+them	1480|engine|12V4000G24F|LSIM2000S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1481|engine|16V4000G14F|LSIM2250S3|50	spec.fuel		429.29 [L/H]
+them	1481|engine|16V4000G14F|LSIM2250S3|50	spec.fuel75		327.11 [L/H]
+them	1481|engine|16V4000G14F|LSIM2250S3|50	spec.fuel50		229.49 [L/H]
+them	1481|engine|16V4000G14F|LSIM2250S3|50	spec.voltage		230/400 [V]
+them	1481|engine|16V4000G14F|LSIM2250S3|50	spec.speed		1500 [rpm]
+them	1481|engine|16V4000G14F|LSIM2250S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1481|engine|16V4000G14F|LSIM2250S3|50	spec.avr		Solid-State, Volts/Hz
+them	1481|engine|16V4000G14F|LSIM2250S3|50	spec.insul		NEMA MG1, Class H
+them	1481|engine|16V4000G14F|LSIM2250S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1482|engine|16V4000G24F|LSIM2500S3|50	spec.fuel		471.66 [L/H]
+them	1482|engine|16V4000G24F|LSIM2500S3|50	spec.fuel75		357.49 [L/H]
+them	1482|engine|16V4000G24F|LSIM2500S3|50	spec.fuel50		250.80 [L/H]
+them	1482|engine|16V4000G24F|LSIM2500S3|50	spec.voltage		230/400 [V]
+them	1482|engine|16V4000G24F|LSIM2500S3|50	spec.speed		1500 [rpm]
+them	1482|engine|16V4000G24F|LSIM2500S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1482|engine|16V4000G24F|LSIM2500S3|50	spec.avr		Solid-State, Volts/Hz
+them	1482|engine|16V4000G24F|LSIM2500S3|50	spec.insul		NEMA MG1, Class H
+them	1482|engine|16V4000G24F|LSIM2500S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1483|engine|20V4000G14F|LSIM2750S3|50	spec.fuel		536.45 [L/H]
+them	1483|engine|20V4000G14F|LSIM2750S3|50	spec.fuel75		408.62 [L/H]
+them	1483|engine|20V4000G14F|LSIM2750S3|50	spec.fuel50		294.77 [L/H]
+them	1483|engine|20V4000G14F|LSIM2750S3|50	spec.voltage		230/400 [V]
+them	1483|engine|20V4000G14F|LSIM2750S3|50	spec.speed		1500 [rpm]
+them	1483|engine|20V4000G14F|LSIM2750S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1483|engine|20V4000G14F|LSIM2750S3|50	spec.avr		Solid-State, Volts/Hz
+them	1483|engine|20V4000G14F|LSIM2750S3|50	spec.insul		NEMA MG1, Class H
+them	1483|engine|20V4000G14F|LSIM2750S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1484|engine|20V4000G24F|LSIM3080S3|50	spec.fuel		583.95 [L/H]
+them	1484|engine|20V4000G24F|LSIM3080S3|50	spec.fuel75		444.87 [L/H]
+them	1484|engine|20V4000G24F|LSIM3080S3|50	spec.fuel50		310.41 [L/H]
+them	1484|engine|20V4000G24F|LSIM3080S3|50	spec.voltage		230/400 [V]
+them	1484|engine|20V4000G24F|LSIM3080S3|50	spec.speed		1500 [rpm]
+them	1484|engine|20V4000G24F|LSIM3080S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1484|engine|20V4000G24F|LSIM3080S3|50	spec.avr		Solid-State, Volts/Hz
+them	1484|engine|20V4000G24F|LSIM3080S3|50	spec.insul		NEMA MG1, Class H
+them	1484|engine|20V4000G24F|LSIM3080S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1485|engine|20V4000G34F|LSIM3300S3|50	spec.fuel		631.55 [L/H]
+them	1485|engine|20V4000G34F|LSIM3300S3|50	spec.fuel75		473.66 [L/H]
+them	1485|engine|20V4000G34F|LSIM3300S3|50	spec.fuel50		328.93 [L/H]
+them	1485|engine|20V4000G34F|LSIM3300S3|50	spec.voltage		230/400 [V]
+them	1485|engine|20V4000G34F|LSIM3300S3|50	spec.speed		1500 [rpm]
+them	1485|engine|20V4000G34F|LSIM3300S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1485|engine|20V4000G34F|LSIM3300S3|50	spec.avr		Solid-State, Volts/Hz
+them	1485|engine|20V4000G34F|LSIM3300S3|50	spec.insul		NEMA MG1, Class H
+them	1485|engine|20V4000G34F|LSIM3300S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1486|engine|20V4000G44F|LSIM3575S3|50	spec.fuel		682.07 [L/H]
+them	1486|engine|20V4000G44F|LSIM3575S3|50	spec.fuel75		511.55 [L/H]
+them	1486|engine|20V4000G44F|LSIM3575S3|50	spec.fuel50		355.24 [L/H]
+them	1486|engine|20V4000G44F|LSIM3575S3|50	spec.voltage		230/400 [V]
+them	1486|engine|20V4000G44F|LSIM3575S3|50	spec.speed		1500 [rpm]
+them	1486|engine|20V4000G44F|LSIM3575S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1486|engine|20V4000G44F|LSIM3575S3|50	spec.avr		Solid-State, Volts/Hz
+them	1486|engine|20V4000G44F|LSIM3575S3|50	spec.insul		NEMA MG1, Class H
+them	1486|engine|20V4000G44F|LSIM3575S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1487|engine|QSK50-G6|LSC2000S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1487|engine|QSK50-G6|LSC2000S3-6|60	spec.speed		1800 [rpm]
+them	1487|engine|QSK50-G6|LSC2000S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1487|engine|QSK50-G6|LSC2000S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1487|engine|QSK50-G6|LSC2000S3-6|60	spec.insul		NEMA MG1, Class H
+them	1487|engine|QSK50-G6|LSC2000S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1488|engine|QSK60-G5|LSIC2125S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1488|engine|QSK60-G5|LSIC2125S3-6|60	spec.speed		1800 [rpm]
+them	1488|engine|QSK60-G5|LSIC2125S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1488|engine|QSK60-G5|LSIC2125S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1488|engine|QSK60-G5|LSIC2125S3-6|60	spec.insul		NEMA MG1, Class H
+them	1488|engine|QSK60-G5|LSIC2125S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1489|engine|QSK78-G8|LSIC3125S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1489|engine|QSK78-G8|LSIC3125S3-6|60	spec.speed		1800 [rpm]
+them	1489|engine|QSK78-G8|LSIC3125S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1489|engine|QSK78-G8|LSIC3125S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1489|engine|QSK78-G8|LSIC3125S3-6|60	spec.insul		NEMA MG1, Class H
+them	1489|engine|QSK78-G8|LSIC3125S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1490|engine|12V2000G85|LSM1020S3-6|60	spec.fuel		211.50 [L/H]
+them	1490|engine|12V2000G85|LSM1020S3-6|60	spec.fuel75		159.38 [L/H]
+them	1490|engine|12V2000G85|LSM1020S3-6|60	spec.fuel50		107.75 [L/H]
+them	1490|engine|12V2000G85|LSM1020S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1490|engine|12V2000G85|LSM1020S3-6|60	spec.speed		1800 [rpm]
+them	1490|engine|12V2000G85|LSM1020S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1490|engine|12V2000G85|LSM1020S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1490|engine|12V2000G85|LSM1020S3-6|60	spec.insul		NEMA MG1, Class H
+them	1490|engine|12V2000G85|LSM1020S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1491|engine|16V2000G45|LSM1160S3-6|60	spec.fuel		250.13 [L/H]
+them	1491|engine|16V2000G45|LSM1160S3-6|60	spec.fuel75		187.50 [L/H]
+them	1491|engine|16V2000G45|LSM1160S3-6|60	spec.fuel50		127.50 [L/H]
+them	1491|engine|16V2000G45|LSM1160S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1491|engine|16V2000G45|LSM1160S3-6|60	spec.speed		1800 [rpm]
+them	1491|engine|16V2000G45|LSM1160S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1491|engine|16V2000G45|LSM1160S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1491|engine|16V2000G45|LSM1160S3-6|60	spec.insul		NEMA MG1, Class H
+them	1491|engine|16V2000G45|LSM1160S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1492|engine|16V2000G85|LSM1280S3-6|60	spec.fuel		259.38 [L/H]
+them	1492|engine|16V2000G85|LSM1280S3-6|60	spec.fuel75		197.50 [L/H]
+them	1492|engine|16V2000G85|LSM1280S3-6|60	spec.fuel50		134.38 [L/H]
+them	1492|engine|16V2000G85|LSM1280S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1492|engine|16V2000G85|LSM1280S3-6|60	spec.speed		1800 [rpm]
+them	1492|engine|16V2000G85|LSM1280S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1492|engine|16V2000G85|LSM1280S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1492|engine|16V2000G85|LSM1280S3-6|60	spec.insul		NEMA MG1, Class H
+them	1492|engine|16V2000G85|LSM1280S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1493|engine|12V4000G43|LSM1965S3-6|60	spec.fuel		374.25 [L/H]
+them	1493|engine|12V4000G43|LSM1965S3-6|60	spec.fuel75		285.00 [L/H]
+them	1493|engine|12V4000G43|LSM1965S3-6|60	spec.fuel50		202.25 [L/H]
+them	1493|engine|12V4000G43|LSM1965S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1493|engine|12V4000G43|LSM1965S3-6|60	spec.speed		1800 [rpm]
+them	1493|engine|12V4000G43|LSM1965S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1493|engine|12V4000G43|LSM1965S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1493|engine|12V4000G43|LSM1965S3-6|60	spec.insul		NEMA MG1, Class H
+them	1493|engine|12V4000G43|LSM1965S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1494|engine|12V4000G83|LSM2175S3-6|60	spec.fuel		436.13 [L/H]
+them	1494|engine|12V4000G83|LSM2175S3-6|60	spec.fuel75		323.75 [L/H]
+them	1494|engine|12V4000G83|LSM2175S3-6|60	spec.fuel50		230.00 [L/H]
+them	1494|engine|12V4000G83|LSM2175S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1494|engine|12V4000G83|LSM2175S3-6|60	spec.speed		1800 [rpm]
+them	1494|engine|12V4000G83|LSM2175S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1494|engine|12V4000G83|LSM2175S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1494|engine|12V4000G83|LSM2175S3-6|60	spec.insul		NEMA MG1, Class H
+them	1494|engine|12V4000G83|LSM2175S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1495|engine|16V4000G43|LSM2615S3-6|60	spec.fuel		422.50 [L/H]
+them	1495|engine|16V4000G43|LSM2615S3-6|60	spec.fuel75		384.38 [L/H]
+them	1495|engine|16V4000G43|LSM2615S3-6|60	spec.fuel50		271.38 [L/H]
+them	1495|engine|16V4000G43|LSM2615S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1495|engine|16V4000G43|LSM2615S3-6|60	spec.speed		1800 [rpm]
+them	1495|engine|16V4000G43|LSM2615S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1495|engine|16V4000G43|LSM2615S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1495|engine|16V4000G43|LSM2615S3-6|60	spec.insul		NEMA MG1, Class H
+them	1495|engine|16V4000G43|LSM2615S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1496|engine|20V4000G43|LSM3140S3-6|60	spec.fuel		631.75 [L/H]
+them	1496|engine|20V4000G43|LSM3140S3-6|60	spec.fuel75		485.13 [L/H]
+them	1496|engine|20V4000G43|LSM3140S3-6|60	spec.fuel50		343.88 [L/H]
+them	1496|engine|20V4000G43|LSM3140S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1496|engine|20V4000G43|LSM3140S3-6|60	spec.speed		1800 [rpm]
+them	1496|engine|20V4000G43|LSM3140S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1496|engine|20V4000G43|LSM3140S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1496|engine|20V4000G43|LSM3140S3-6|60	spec.insul		NEMA MG1, Class H
+them	1496|engine|20V4000G43|LSM3140S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1497|engine|20V4000G83|LSM3450S3-6|60	spec.fuel		691.75 [L/H]
+them	1497|engine|20V4000G83|LSM3450S3-6|60	spec.fuel75		524.00 [L/H]
+them	1497|engine|20V4000G83|LSM3450S3-6|60	spec.fuel50		373.25 [L/H]
+them	1497|engine|20V4000G83|LSM3450S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1497|engine|20V4000G83|LSM3450S3-6|60	spec.speed		1800 [rpm]
+them	1497|engine|20V4000G83|LSM3450S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1497|engine|20V4000G83|LSM3450S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1497|engine|20V4000G83|LSM3450S3-6|60	spec.insul		NEMA MG1, Class H
+them	1497|engine|20V4000G83|LSM3450S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1498|engine|20V4000G83L|LSM4000S3-6|60	spec.fuel		760.00 [L/H]
+them	1498|engine|20V4000G83L|LSM4000S3-6|60	spec.fuel75		570.00 [L/H]
+them	1498|engine|20V4000G83L|LSM4000S3-6|60	spec.fuel50		404.38 [L/H]
+them	1498|engine|20V4000G83L|LSM4000S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1498|engine|20V4000G83L|LSM4000S3-6|60	spec.speed		1800 [rpm]
+them	1498|engine|20V4000G83L|LSM4000S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1498|engine|20V4000G83L|LSM4000S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1498|engine|20V4000G83L|LSM4000S3-6|60	spec.insul		NEMA MG1, Class H
+them	1498|engine|20V4000G83L|LSM4000S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1499|engine|12V4000G14S|LSIM1925S3-6|60	spec.fuel		374.25 [L/H]
+them	1499|engine|12V4000G14S|LSIM1925S3-6|60	spec.fuel75		285 [L/H]
+them	1499|engine|12V4000G14S|LSIM1925S3-6|60	spec.fuel50		202.25 [L/H]
+them	1499|engine|12V4000G14S|LSIM1925S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1499|engine|12V4000G14S|LSIM1925S3-6|60	spec.speed		1800 [rpm]
+them	1499|engine|12V4000G14S|LSIM1925S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1499|engine|12V4000G14S|LSIM1925S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1499|engine|12V4000G14S|LSIM1925S3-6|60	spec.insul		NEMA MG1, Class H
+them	1499|engine|12V4000G14S|LSIM1925S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1500|engine|12V4000G24S|LSIM2200S3-6|60	spec.fuel		436.125 [L/H]
+them	1500|engine|12V4000G24S|LSIM2200S3-6|60	spec.fuel75		323.75 [L/H]
+them	1500|engine|12V4000G24S|LSIM2200S3-6|60	spec.fuel50		230 [L/H]
+them	1500|engine|12V4000G24S|LSIM2200S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1500|engine|12V4000G24S|LSIM2200S3-6|60	spec.speed		1800 [rpm]
+them	1500|engine|12V4000G24S|LSIM2200S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1500|engine|12V4000G24S|LSIM2200S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1500|engine|12V4000G24S|LSIM2200S3-6|60	spec.insul		NEMA MG1, Class H
+them	1500|engine|12V4000G24S|LSIM2200S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1501|engine|16V4000G14S|LSIM2550S3-6|60	spec.fuel		422.5 [L/H]
+them	1501|engine|16V4000G14S|LSIM2550S3-6|60	spec.fuel75		384.375 [L/H]
+them	1501|engine|16V4000G14S|LSIM2550S3-6|60	spec.fuel50		271.375 [L/H]
+them	1501|engine|16V4000G14S|LSIM2550S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1501|engine|16V4000G14S|LSIM2550S3-6|60	spec.speed		1800 [rpm]
+them	1501|engine|16V4000G14S|LSIM2550S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1501|engine|16V4000G14S|LSIM2550S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1501|engine|16V4000G14S|LSIM2550S3-6|60	spec.insul		NEMA MG1, Class H
+them	1501|engine|16V4000G14S|LSIM2550S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1502|engine|16V4000G24S|LSIM2890S3-6|60	spec.fuel		575 [L/H]
+them	1502|engine|16V4000G24S|LSIM2890S3-6|60	spec.fuel75		351.75 [L/H]
+them	1502|engine|16V4000G24S|LSIM2890S3-6|60	spec.fuel50		297.5 [L/H]
+them	1502|engine|16V4000G24S|LSIM2890S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1502|engine|16V4000G24S|LSIM2890S3-6|60	spec.speed		1800 [rpm]
+them	1502|engine|16V4000G24S|LSIM2890S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1502|engine|16V4000G24S|LSIM2890S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1502|engine|16V4000G24S|LSIM2890S3-6|60	spec.insul		NEMA MG1, Class H
+them	1502|engine|16V4000G24S|LSIM2890S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1503|engine|20V4000G14S|LSIM3160S3-6|60	spec.fuel		631.75 [L/H]
+them	1503|engine|20V4000G14S|LSIM3160S3-6|60	spec.fuel75		485.125 [L/H]
+them	1503|engine|20V4000G14S|LSIM3160S3-6|60	spec.fuel50		343.875 [L/H]
+them	1503|engine|20V4000G14S|LSIM3160S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1503|engine|20V4000G14S|LSIM3160S3-6|60	spec.speed		1800 [rpm]
+them	1503|engine|20V4000G14S|LSIM3160S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1503|engine|20V4000G14S|LSIM3160S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1503|engine|20V4000G14S|LSIM3160S3-6|60	spec.insul		NEMA MG1, Class H
+them	1503|engine|20V4000G14S|LSIM3160S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1504|engine|20V4000G24S|LSIM3520S3-6|60	spec.fuel		691.75 [L/H]
+them	1504|engine|20V4000G24S|LSIM3520S3-6|60	spec.fuel75		524 [L/H]
+them	1504|engine|20V4000G24S|LSIM3520S3-6|60	spec.fuel50		373.25 [L/H]
+them	1504|engine|20V4000G24S|LSIM3520S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1504|engine|20V4000G24S|LSIM3520S3-6|60	spec.speed		1800 [rpm]
+them	1504|engine|20V4000G24S|LSIM3520S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1504|engine|20V4000G24S|LSIM3520S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1504|engine|20V4000G24S|LSIM3520S3-6|60	spec.insul		NEMA MG1, Class H
+them	1504|engine|20V4000G24S|LSIM3520S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1505|engine|20V4000G44S|LSIM3850S3-6|60	spec.fuel		760 [L/H]
+them	1505|engine|20V4000G44S|LSIM3850S3-6|60	spec.fuel75		570 [L/H]
+them	1505|engine|20V4000G44S|LSIM3850S3-6|60	spec.fuel50		404.375 [L/H]
+them	1505|engine|20V4000G44S|LSIM3850S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1505|engine|20V4000G44S|LSIM3850S3-6|60	spec.speed		1800 [rpm]
+them	1505|engine|20V4000G44S|LSIM3850S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1505|engine|20V4000G44S|LSIM3850S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1505|engine|20V4000G44S|LSIM3850S3-6|60	spec.insul		NEMA MG1, Class H
+them	1505|engine|20V4000G44S|LSIM3850S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1506|engine|NTA855-G1A|LSC305S3|50	spec.voltage		230/400 [V]
+them	1506|engine|NTA855-G1A|LSC305S3|50	spec.speed		1500 [rpm]
+them	1506|engine|NTA855-G1A|LSC305S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1506|engine|NTA855-G1A|LSC305S3|50	spec.avr		Solid-State, Volts/Hz
+them	1506|engine|NTA855-G1A|LSC305S3|50	spec.insul		NEMA MG1, Class H
+them	1506|engine|NTA855-G1A|LSC305S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1507|engine|NTA855-G2A|LSC385S3|50	spec.voltage		230/400 [V]
+them	1507|engine|NTA855-G2A|LSC385S3|50	spec.speed		1500 [rpm]
+them	1507|engine|NTA855-G2A|LSC385S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1507|engine|NTA855-G2A|LSC385S3|50	spec.avr		Solid-State, Volts/Hz
+them	1507|engine|NTA855-G2A|LSC385S3|50	spec.insul		NEMA MG1, Class H
+them	1507|engine|NTA855-G2A|LSC385S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1508|engine|QSZ13-G6|LSC400S3-E|50	spec.voltage		230/400 [V]
+them	1508|engine|QSZ13-G6|LSC400S3-E|50	spec.speed		1500 [rpm]
+them	1508|engine|QSZ13-G6|LSC400S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1508|engine|QSZ13-G6|LSC400S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1508|engine|QSZ13-G6|LSC400S3-E|50	spec.insul		NEMA MG1, Class H
+them	1508|engine|QSZ13-G6|LSC400S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1509|engine|QSZ13-G7|LSC450S3-E|50	spec.voltage		230/400 [V]
+them	1509|engine|QSZ13-G7|LSC450S3-E|50	spec.speed		1500 [rpm]
+them	1509|engine|QSZ13-G7|LSC450S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1509|engine|QSZ13-G7|LSC450S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1509|engine|QSZ13-G7|LSC450S3-E|50	spec.insul		NEMA MG1, Class H
+them	1509|engine|QSZ13-G7|LSC450S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1510|engine|QSZ13-G3|LSC500S3|50	spec.voltage		230/400 [V]
+them	1510|engine|QSZ13-G3|LSC500S3|50	spec.speed		1500 [rpm]
+them	1510|engine|QSZ13-G3|LSC500S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1510|engine|QSZ13-G3|LSC500S3|50	spec.avr		Solid-State, Volts/Hz
+them	1510|engine|QSZ13-G3|LSC500S3|50	spec.insul		NEMA MG1, Class H
+them	1510|engine|QSZ13-G3|LSC500S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1511|engine|KTAA19-G6A|LSC688S3|50	spec.voltage		230/400 [V]
+them	1511|engine|KTAA19-G6A|LSC688S3|50	spec.speed		1500 [rpm]
+them	1511|engine|KTAA19-G6A|LSC688S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1511|engine|KTAA19-G6A|LSC688S3|50	spec.avr		Solid-State, Volts/Hz
+them	1511|engine|KTAA19-G6A|LSC688S3|50	spec.insul		NEMA MG1, Class H
+them	1511|engine|KTAA19-G6A|LSC688S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1512|engine|2206D-E13TAG3|LSP450S3-E|50	spec.voltage		230/400 [V]
+them	1512|engine|2206D-E13TAG3|LSP450S3-E|50	spec.speed		1500 [rpm]
+them	1512|engine|2206D-E13TAG3|LSP450S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1512|engine|2206D-E13TAG3|LSP450S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1512|engine|2206D-E13TAG3|LSP450S3-E|50	spec.insul		NEMA MG1, Class H
+them	1512|engine|2206D-E13TAG3|LSP450S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1513|engine|2506D-E15TAG2|LSP550S3-E|50	spec.voltage		230/400 [V]
+them	1513|engine|2506D-E15TAG2|LSP550S3-E|50	spec.speed		1500 [rpm]
+them	1513|engine|2506D-E15TAG2|LSP550S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1513|engine|2506D-E15TAG2|LSP550S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1513|engine|2506D-E15TAG2|LSP550S3-E|50	spec.insul		NEMA MG1, Class H
+them	1513|engine|2506D-E15TAG2|LSP550S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1514|engine|4006-23TAG2A|LSP825S3|50	spec.voltage		230/400 [V]
+them	1514|engine|4006-23TAG2A|LSP825S3|50	spec.speed		1500 [rpm]
+them	1514|engine|4006-23TAG2A|LSP825S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1514|engine|4006-23TAG2A|LSP825S3|50	spec.avr		Solid-State, Volts/Hz
+them	1514|engine|4006-23TAG2A|LSP825S3|50	spec.insul		NEMA MG1, Class H
+them	1514|engine|4006-23TAG2A|LSP825S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1515|engine|P126TI|LSDS310S3|50	spec.fuel		58.1 [L/H]
+them	1515|engine|P126TI|LSDS310S3|50	spec.fuel75		43.3 [L/H]
+them	1515|engine|P126TI|LSDS310S3|50	spec.fuel50		30 [L/H]
+them	1515|engine|P126TI|LSDS310S3|50	spec.voltage		230/400 [V]
+them	1515|engine|P126TI|LSDS310S3|50	spec.speed		1500 [rpm]
+them	1515|engine|P126TI|LSDS310S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1515|engine|P126TI|LSDS310S3|50	spec.avr		Solid-State, Volts/Hz
+them	1515|engine|P126TI|LSDS310S3|50	spec.insul		NEMA MG1, Class H
+them	1515|engine|P126TI|LSDS310S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1516|engine|DP158LD|LSDS583S3|50	spec.fuel		115.1 [L/H]
+them	1516|engine|DP158LD|LSDS583S3|50	spec.fuel75		83.4 [L/H]
+them	1516|engine|DP158LD|LSDS583S3|50	spec.fuel50		55.1 [L/H]
+them	1516|engine|DP158LD|LSDS583S3|50	spec.voltage		230/400 [V]
+them	1516|engine|DP158LD|LSDS583S3|50	spec.speed		1500 [rpm]
+them	1516|engine|DP158LD|LSDS583S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1516|engine|DP158LD|LSDS583S3|50	spec.avr		Solid-State, Volts/Hz
+them	1516|engine|DP158LD|LSDS583S3|50	spec.insul		NEMA MG1, Class H
+them	1516|engine|DP158LD|LSDS583S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1517|engine|DP180LA|LSDS632S3|50	spec.fuel		123.6 [L/H]
+them	1517|engine|DP180LA|LSDS632S3|50	spec.fuel75		94.2 [L/H]
+them	1517|engine|DP180LA|LSDS632S3|50	spec.fuel50		64.8 [L/H]
+them	1517|engine|DP180LA|LSDS632S3|50	spec.voltage		230/400 [V]
+them	1517|engine|DP180LA|LSDS632S3|50	spec.speed		1500 [rpm]
+them	1517|engine|DP180LA|LSDS632S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1517|engine|DP180LA|LSDS632S3|50	spec.avr		Solid-State, Volts/Hz
+them	1517|engine|DP180LA|LSDS632S3|50	spec.insul		NEMA MG1, Class H
+them	1517|engine|DP180LA|LSDS632S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1518|engine|DP222LC|LSDS828S3|50	spec.fuel		161 [L/H]
+them	1518|engine|DP222LC|LSDS828S3|50	spec.fuel75		119.1 [L/H]
+them	1518|engine|DP222LC|LSDS828S3|50	spec.fuel50		79.3 [L/H]
+them	1518|engine|DP222LC|LSDS828S3|50	spec.voltage		230/400 [V]
+them	1518|engine|DP222LC|LSDS828S3|50	spec.speed		1500 [rpm]
+them	1518|engine|DP222LC|LSDS828S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1518|engine|DP222LC|LSDS828S3|50	spec.avr		Solid-State, Volts/Hz
+them	1518|engine|DP222LC|LSDS828S3|50	spec.insul		NEMA MG1, Class H
+them	1518|engine|DP222LC|LSDS828S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1519|engine|TAD1642GE|LSV655S3|50	spec.fuel		128 [L/H]
+them	1519|engine|TAD1642GE|LSV655S3|50	spec.fuel75		94 [L/H]
+them	1519|engine|TAD1642GE|LSV655S3|50	spec.fuel50		63 [L/H]
+them	1519|engine|TAD1642GE|LSV655S3|50	spec.voltage		230/400 [V]
+them	1519|engine|TAD1642GE|LSV655S3|50	spec.speed		1500 [rpm]
+them	1519|engine|TAD1642GE|LSV655S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1519|engine|TAD1642GE|LSV655S3|50	spec.avr		Solid-State, Volts/Hz
+them	1519|engine|TAD1642GE|LSV655S3|50	spec.insul		NEMA MG1, Class H
+them	1519|engine|TAD1642GE|LSV655S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1520|engine|TAD1352GE|LSV400S3-E|50	power.standby.kVA		400
+them	1520|engine|TAD1352GE|LSV400S3-E|50	power.standby.kW		320
+them	1520|engine|TAD1352GE|LSV400S3-E|50	power.prime.kVA		365
+them	1520|engine|TAD1352GE|LSV400S3-E|50	power.prime.kW		292
+them	1520|engine|TAD1352GE|LSV400S3-E|50	spec.fuel		81 [L/H]
+them	1520|engine|TAD1352GE|LSV400S3-E|50	spec.fuel75		63 [L/H]
+them	1520|engine|TAD1352GE|LSV400S3-E|50	spec.fuel50		44 [L/H]
+them	1520|engine|TAD1352GE|LSV400S3-E|50	spec.voltage		230/400 [V]
+them	1520|engine|TAD1352GE|LSV400S3-E|50	spec.speed		1500 [rpm]
+them	1520|engine|TAD1352GE|LSV400S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1520|engine|TAD1352GE|LSV400S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1520|engine|TAD1352GE|LSV400S3-E|50	spec.insul		NEMA MG1, Class H
+them	1520|engine|TAD1352GE|LSV400S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1521|engine|TAD1354GE|LSV420S3-E|50	power.standby.kVA		420
+them	1521|engine|TAD1354GE|LSV420S3-E|50	power.standby.kW		336
+them	1521|engine|TAD1354GE|LSV420S3-E|50	power.prime.kVA		380
+them	1521|engine|TAD1354GE|LSV420S3-E|50	power.prime.kW		304
+them	1521|engine|TAD1354GE|LSV420S3-E|50	spec.fuel		81 [L/H]
+them	1521|engine|TAD1354GE|LSV420S3-E|50	spec.fuel75		63 [L/H]
+them	1521|engine|TAD1354GE|LSV420S3-E|50	spec.fuel50		44 [L/H]
+them	1521|engine|TAD1354GE|LSV420S3-E|50	spec.voltage		230/400 [V]
+them	1521|engine|TAD1354GE|LSV420S3-E|50	spec.speed		1500 [rpm]
+them	1521|engine|TAD1354GE|LSV420S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1521|engine|TAD1354GE|LSV420S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1521|engine|TAD1354GE|LSV420S3-E|50	spec.insul		NEMA MG1, Class H
+them	1521|engine|TAD1354GE|LSV420S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1522|engine|TAD1355GE|LSV460S3-E|50	power.standby.kVA		460
+them	1522|engine|TAD1355GE|LSV460S3-E|50	power.standby.kW		368
+them	1522|engine|TAD1355GE|LSV460S3-E|50	power.prime.kVA		390
+them	1522|engine|TAD1355GE|LSV460S3-E|50	power.prime.kW		312
+them	1522|engine|TAD1355GE|LSV460S3-E|50	spec.fuel		86 [L/H]
+them	1522|engine|TAD1355GE|LSV460S3-E|50	spec.fuel75		68 [L/H]
+them	1522|engine|TAD1355GE|LSV460S3-E|50	spec.fuel50		49 [L/H]
+them	1522|engine|TAD1355GE|LSV460S3-E|50	spec.voltage		230/400 [V]
+them	1522|engine|TAD1355GE|LSV460S3-E|50	spec.speed		1500 [rpm]
+them	1522|engine|TAD1355GE|LSV460S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1522|engine|TAD1355GE|LSV460S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1522|engine|TAD1355GE|LSV460S3-E|50	spec.insul		NEMA MG1, Class H
+them	1522|engine|TAD1355GE|LSV460S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1523|engine|TAD1651GE|LSV550S3-E|50	spec.fuel		108 [L/H]
+them	1523|engine|TAD1651GE|LSV550S3-E|50	spec.fuel75		83 [L/H]
+them	1523|engine|TAD1651GE|LSV550S3-E|50	spec.fuel50		57 [L/H]
+them	1523|engine|TAD1651GE|LSV550S3-E|50	spec.voltage		230/400 [V]
+them	1523|engine|TAD1651GE|LSV550S3-E|50	spec.speed		1500 [rpm]
+them	1523|engine|TAD1651GE|LSV550S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1523|engine|TAD1651GE|LSV550S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1523|engine|TAD1651GE|LSV550S3-E|50	spec.insul		NEMA MG1, Class H
+them	1523|engine|TAD1651GE|LSV550S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1524|engine|TWD1652GE|LSV660S3-E|50	spec.fuel		132 [L/H]
+them	1524|engine|TWD1652GE|LSV660S3-E|50	spec.fuel75		100 [L/H]
+them	1524|engine|TWD1652GE|LSV660S3-E|50	spec.fuel50		66 [L/H]
+them	1524|engine|TWD1652GE|LSV660S3-E|50	spec.voltage		230/400 [V]
+them	1524|engine|TWD1652GE|LSV660S3-E|50	spec.speed		1500 [rpm]
+them	1524|engine|TWD1652GE|LSV660S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1524|engine|TWD1652GE|LSV660S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1524|engine|TWD1652GE|LSV660S3-E|50	spec.insul		NEMA MG1, Class H
+them	1524|engine|TWD1652GE|LSV660S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1525|engine|12V1600G20F|LSM715S3|50	spec.fuel		149.53 [L/H]
+them	1525|engine|12V1600G20F|LSM715S3|50	spec.fuel75		113.80 [L/H]
+them	1525|engine|12V1600G20F|LSM715S3|50	spec.fuel50		79.18 [L/H]
+them	1525|engine|12V1600G20F|LSM715S3|50	spec.voltage		230/400 [V]
+them	1525|engine|12V1600G20F|LSM715S3|50	spec.speed		1500 [rpm]
+them	1525|engine|12V1600G20F|LSM715S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1525|engine|12V1600G20F|LSM715S3|50	spec.avr		Solid-State, Volts/Hz
+them	1525|engine|12V1600G20F|LSM715S3|50	spec.insul		NEMA MG1, Class H
+them	1525|engine|12V1600G20F|LSM715S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1526|engine|12V2000G65|LSM880S3|50	spec.fuel		177.41 [L/H]
+them	1526|engine|12V2000G65|LSM880S3|50	spec.fuel75		134.38 [L/H]
+them	1526|engine|12V2000G65|LSM880S3|50	spec.fuel50		92.68 [L/H]
+them	1526|engine|12V2000G65|LSM880S3|50	spec.voltage		230/400 [V]
+them	1526|engine|12V2000G65|LSM880S3|50	spec.speed		1500 [rpm]
+them	1526|engine|12V2000G65|LSM880S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1526|engine|12V2000G65|LSM880S3|50	spec.avr		Solid-State, Volts/Hz
+them	1526|engine|12V2000G65|LSM880S3|50	spec.insul		NEMA MG1, Class H
+them	1526|engine|12V2000G65|LSM880S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1527|engine|16V2000G25|LSM1000S3|50	spec.fuel		203.68 [L/H]
+them	1527|engine|16V2000G25|LSM1000S3|50	spec.fuel75		152.76 [L/H]
+them	1527|engine|16V2000G25|LSM1000S3|50	spec.fuel50		104.41 [L/H]
+them	1527|engine|16V2000G25|LSM1000S3|50	spec.voltage		230/400 [V]
+them	1527|engine|16V2000G25|LSM1000S3|50	spec.speed		1500 [rpm]
+them	1527|engine|16V2000G25|LSM1000S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1527|engine|16V2000G25|LSM1000S3|50	spec.avr		Solid-State, Volts/Hz
+them	1527|engine|16V2000G25|LSM1000S3|50	spec.insul		NEMA MG1, Class H
+them	1527|engine|16V2000G25|LSM1000S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1528|engine|10V1600G10F|LSIM500S3|50	spec.fuel		96.6 [L/H]
+them	1528|engine|10V1600G10F|LSIM500S3|50	spec.fuel75		75.1 [L/H]
+them	1528|engine|10V1600G10F|LSIM500S3|50	spec.fuel50		55 [L/H]
+them	1528|engine|10V1600G10F|LSIM500S3|50	spec.voltage		230/400 [V]
+them	1528|engine|10V1600G10F|LSIM500S3|50	spec.speed		1500 [rpm]
+them	1528|engine|10V1600G10F|LSIM500S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1528|engine|10V1600G10F|LSIM500S3|50	spec.avr		Solid-State, Volts/Hz
+them	1528|engine|10V1600G10F|LSIM500S3|50	spec.insul		NEMA MG1, Class H
+them	1528|engine|10V1600G10F|LSIM500S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1529|engine|10V1600G20F|LSIM550S3|50	spec.fuel		110.8 [L/H]
+them	1529|engine|10V1600G20F|LSIM550S3|50	spec.fuel75		80.2 [L/H]
+them	1529|engine|10V1600G20F|LSIM550S3|50	spec.fuel50		60.2 [L/H]
+them	1529|engine|10V1600G20F|LSIM550S3|50	spec.voltage		230/400 [V]
+them	1529|engine|10V1600G20F|LSIM550S3|50	spec.speed		1500 [rpm]
+them	1529|engine|10V1600G20F|LSIM550S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1529|engine|10V1600G20F|LSIM550S3|50	spec.avr		Solid-State, Volts/Hz
+them	1529|engine|10V1600G20F|LSIM550S3|50	spec.insul		NEMA MG1, Class H
+them	1529|engine|10V1600G20F|LSIM550S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1530|engine|12V1600G10F|LSIM650S3|50	spec.fuel		125.7 [L/H]
+them	1530|engine|12V1600G10F|LSIM650S3|50	spec.fuel75		96.7 [L/H]
+them	1530|engine|12V1600G10F|LSIM650S3|50	spec.fuel50		67.4 [L/H]
+them	1530|engine|12V1600G10F|LSIM650S3|50	spec.voltage		230/400 [V]
+them	1530|engine|12V1600G10F|LSIM650S3|50	spec.speed		1500 [rpm]
+them	1530|engine|12V1600G10F|LSIM650S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1530|engine|12V1600G10F|LSIM650S3|50	spec.avr		Solid-State, Volts/Hz
+them	1530|engine|12V1600G10F|LSIM650S3|50	spec.insul		NEMA MG1, Class H
+them	1530|engine|12V1600G10F|LSIM650S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1531|engine|YM6S4LF-D|LSY300S3|50	spec.voltage		230/400 [V]
+them	1531|engine|YM6S4LF-D|LSY300S3|50	spec.speed		1500 [rpm]
+them	1531|engine|YM6S4LF-D|LSY300S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1531|engine|YM6S4LF-D|LSY300S3|50	spec.avr		Solid-State, Volts/Hz
+them	1531|engine|YM6S4LF-D|LSY300S3|50	spec.insul		NEMA MG1, Class H
+them	1531|engine|YM6S4LF-D|LSY300S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1532|engine|YM6S9L-D|LSY360S3|50	spec.voltage		230/400 [V]
+them	1532|engine|YM6S9L-D|LSY360S3|50	spec.speed		1500 [rpm]
+them	1532|engine|YM6S9L-D|LSY360S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1532|engine|YM6S9L-D|LSY360S3|50	spec.avr		Solid-State, Volts/Hz
+them	1532|engine|YM6S9L-D|LSY360S3|50	spec.insul		NEMA MG1, Class H
+them	1532|engine|YM6S9L-D|LSY360S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1533|engine|YM6S9LF-D|LSY412S3|50	spec.voltage		230/400 [V]
+them	1533|engine|YM6S9LF-D|LSY412S3|50	spec.speed		1500 [rpm]
+them	1533|engine|YM6S9LF-D|LSY412S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1533|engine|YM6S9LF-D|LSY412S3|50	spec.avr		Solid-State, Volts/Hz
+them	1533|engine|YM6S9LF-D|LSY412S3|50	spec.insul		NEMA MG1, Class H
+them	1533|engine|YM6S9LF-D|LSY412S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1534|engine|QSK19-G4|LSC688S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1534|engine|QSK19-G4|LSC688S3-6|60	spec.speed		1800 [rpm]
+them	1534|engine|QSK19-G4|LSC688S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1534|engine|QSK19-G4|LSC688S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1534|engine|QSK19-G4|LSC688S3-6|60	spec.insul		NEMA MG1, Class H
+them	1534|engine|QSK19-G4|LSC688S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1535|engine|1706A-E93TAG1|LSP395S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1535|engine|1706A-E93TAG1|LSP395S3-6|60	spec.speed		1800 [rpm]
+them	1535|engine|1706A-E93TAG1|LSP395S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1535|engine|1706A-E93TAG1|LSP395S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1535|engine|1706A-E93TAG1|LSP395S3-6|60	spec.insul		NEMA MG1, Class H
+them	1535|engine|1706A-E93TAG1|LSP395S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1536|engine|2506C-E15TAG3|LSP626S3-6|60	spec.voltage		440/254; 480/277 [V]
+them	1536|engine|2506C-E15TAG3|LSP626S3-6|60	spec.speed		1800 [rpm]
+them	1536|engine|2506C-E15TAG3|LSP626S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1536|engine|2506C-E15TAG3|LSP626S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1536|engine|2506C-E15TAG3|LSP626S3-6|60	spec.insul		NEMA MG1, Class H
+them	1536|engine|2506C-E15TAG3|LSP626S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1537|engine|12V2000G45|LSM900S3-6|60	spec.fuel		182.38 [L/H]
+them	1537|engine|12V2000G45|LSM900S3-6|60	spec.fuel75		132.25 [L/H]
+them	1537|engine|12V2000G45|LSM900S3-6|60	spec.fuel50		91.13 [L/H]
+them	1537|engine|12V2000G45|LSM900S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1537|engine|12V2000G45|LSM900S3-6|60	spec.speed		1800 [rpm]
+them	1537|engine|12V2000G45|LSM900S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1537|engine|12V2000G45|LSM900S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1537|engine|12V2000G45|LSM900S3-6|60	spec.insul		NEMA MG1, Class H
+them	1537|engine|12V2000G45|LSM900S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1538|engine|YM6S4LF-D|LSY312S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1538|engine|YM6S4LF-D|LSY312S3-6|60	spec.speed		1800 [rpm]
+them	1538|engine|YM6S4LF-D|LSY312S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1538|engine|YM6S4LF-D|LSY312S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1538|engine|YM6S4LF-D|LSY312S3-6|60	spec.insul		NEMA MG1, Class H
+them	1538|engine|YM6S4LF-D|LSY312S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1539|engine|YM6S9L-D119EE|LSY350S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1539|engine|YM6S9L-D119EE|LSY350S3-6|60	spec.speed		1800 [rpm]
+them	1539|engine|YM6S9L-D119EE|LSY350S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1539|engine|YM6S9L-D119EE|LSY350S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1539|engine|YM6S9L-D119EE|LSY350S3-6|60	spec.insul		NEMA MG1, Class H
+them	1539|engine|YM6S9L-D119EE|LSY350S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1540|engine|YM6S9L-D119BEE|LSY385S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1540|engine|YM6S9L-D119BEE|LSY385S3-6|60	spec.speed		1800 [rpm]
+them	1540|engine|YM6S9L-D119BEE|LSY385S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1540|engine|YM6S9L-D119BEE|LSY385S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1540|engine|YM6S9L-D119BEE|LSY385S3-6|60	spec.insul		NEMA MG1, Class H
+them	1540|engine|YM6S9L-D119BEE|LSY385S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1541|engine|YM6S9LF-D119EF|LSY400S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1541|engine|YM6S9LF-D119EF|LSY400S3-6|60	spec.speed		1800 [rpm]
+them	1541|engine|YM6S9LF-D119EF|LSY400S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1541|engine|YM6S9LF-D119EF|LSY400S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1541|engine|YM6S9LF-D119EF|LSY400S3-6|60	spec.insul		NEMA MG1, Class H
+them	1541|engine|YM6S9LF-D119EF|LSY400S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1542|engine|YM6S9LF-D|LSY440S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1542|engine|YM6S9LF-D|LSY440S3-6|60	spec.speed		1800 [rpm]
+them	1542|engine|YM6S9LF-D|LSY440S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1542|engine|YM6S9LF-D|LSY440S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1542|engine|YM6S9LF-D|LSY440S3-6|60	spec.insul		NEMA MG1, Class H
+them	1542|engine|YM6S9LF-D|LSY440S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1543|engine|KTA50-GS8|LSC1675S3-1|50	spec.fuel		316.9 [L/h]
+them	1543|engine|KTA50-GS8|LSC1675S3-1|50	spec.fuel75		243.4 [L/h]
+them	1543|engine|KTA50-GS8|LSC1675S3-1|50	spec.fuel50		117.9 [L/h]
+them	1543|engine|KTA50-GS8|LSC1675S3-1|50	spec.voltage		230/400 [V]
+them	1543|engine|KTA50-GS8|LSC1675S3-1|50	spec.speed		1500 [rpm]
+them	1544|engine|KTA50-G15A|LSC1875S3|50	spec.fuel		353 [L/h]
+them	1544|engine|KTA50-G15A|LSC1875S3|50	spec.fuel75		275 [L/h]
+them	1544|engine|KTA50-G15A|LSC1875S3|50	spec.fuel50		195 [L/h]
+them	1544|engine|KTA50-G15A|LSC1875S3|50	spec.voltage		230/400 [V]
+them	1544|engine|KTA50-G15A|LSC1875S3|50	spec.speed		1500 [rpm]
+them	1545|engine|KTA50-G16A|LSC2000S3|50	spec.fuel		396 [L/h]
+them	1545|engine|KTA50-G16A|LSC2000S3|50	spec.fuel75		297 [L/h]
+them	1545|engine|KTA50-G16A|LSC2000S3|50	spec.fuel50		181 [L/h]
+them	1545|engine|KTA50-G16A|LSC2000S3|50	spec.voltage		230/400 [V]
+them	1545|engine|KTA50-G16A|LSC2000S3|50	spec.speed		1500 [rpm]
+them	1546|engine|QSB5.9-G2|LSC110S3-E|50	spec.voltage		230/400 [V]
+them	1546|engine|QSB5.9-G2|LSC110S3-E|50	spec.speed		1500 [rpm]
+them	1546|engine|QSB5.9-G2|LSC110S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1546|engine|QSB5.9-G2|LSC110S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1546|engine|QSB5.9-G2|LSC110S3-E|50	spec.insul		NEMA MG1, Class H
+them	1546|engine|QSB5.9-G2|LSC110S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1547|engine|QSB5.9-G3|LSC140S3-E|50	power.standby.kVA		140
+them	1547|engine|QSB5.9-G3|LSC140S3-E|50	power.standby.kW		112
+them	1547|engine|QSB5.9-G3|LSC140S3-E|50	power.prime.kVA		125
+them	1547|engine|QSB5.9-G3|LSC140S3-E|50	power.prime.kW		100
+them	1547|engine|QSB5.9-G3|LSC140S3-E|50	spec.voltage		230/400 [V]
+them	1547|engine|QSB5.9-G3|LSC140S3-E|50	spec.speed		1500 [rpm]
+them	1547|engine|QSB5.9-G3|LSC140S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1547|engine|QSB5.9-G3|LSC140S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1547|engine|QSB5.9-G3|LSC140S3-E|50	spec.insul		NEMA MG1, Class H
+them	1547|engine|QSB5.9-G3|LSC140S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1548|engine|QSB6.7-G3|LSC165S3-E|50	spec.voltage		230/400 [V]
+them	1548|engine|QSB6.7-G3|LSC165S3-E|50	spec.speed		1500 [rpm]
+them	1548|engine|QSB6.7-G3|LSC165S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1548|engine|QSB6.7-G3|LSC165S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1548|engine|QSB6.7-G3|LSC165S3-E|50	spec.insul		NEMA MG1, Class H
+them	1548|engine|QSB6.7-G3|LSC165S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1549|engine|QSB6.7-G4|LSC200S3-E|50	spec.voltage		230/400 [V]
+them	1549|engine|QSB6.7-G4|LSC200S3-E|50	spec.speed		1500 [rpm]
+them	1549|engine|QSB6.7-G4|LSC200S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1549|engine|QSB6.7-G4|LSC200S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1549|engine|QSB6.7-G4|LSC200S3-E|50	spec.insul		NEMA MG1, Class H
+them	1549|engine|QSB6.7-G4|LSC200S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1550|engine|QSL8.9-G2|LSC220S3-E|50	spec.voltage		230/400 [V]
+them	1550|engine|QSL8.9-G2|LSC220S3-E|50	spec.speed		1500 [rpm]
+them	1550|engine|QSL8.9-G2|LSC220S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1550|engine|QSL8.9-G2|LSC220S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1550|engine|QSL8.9-G2|LSC220S3-E|50	spec.insul		NEMA MG1, Class H
+them	1550|engine|QSL8.9-G2|LSC220S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1551|engine|QSL8.9-G3|LSC250S3-E|50	spec.voltage		230/400 [V]
+them	1551|engine|QSL8.9-G3|LSC250S3-E|50	spec.speed		1500 [rpm]
+them	1551|engine|QSL8.9-G3|LSC250S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1551|engine|QSL8.9-G3|LSC250S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1551|engine|QSL8.9-G3|LSC250S3-E|50	spec.insul		NEMA MG1, Class H
+them	1551|engine|QSL8.9-G3|LSC250S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1552|engine|QSL8.9-G4|LSC275S3-E|50	spec.voltage		230/400 [V]
+them	1552|engine|QSL8.9-G4|LSC275S3-E|50	spec.speed		1500 [rpm]
+them	1552|engine|QSL8.9-G4|LSC275S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1552|engine|QSL8.9-G4|LSC275S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1552|engine|QSL8.9-G4|LSC275S3-E|50	spec.insul		NEMA MG1, Class H
+them	1552|engine|QSL8.9-G4|LSC275S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1553|engine|1104D-E44TAG2|LSP110S3-E|50	spec.voltage		230/400 [V]
+them	1553|engine|1104D-E44TAG2|LSP110S3-E|50	spec.speed		1500 [rpm]
+them	1553|engine|1104D-E44TAG2|LSP110S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1553|engine|1104D-E44TAG2|LSP110S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1553|engine|1104D-E44TAG2|LSP110S3-E|50	spec.insul		NEMA MG1, Class H
+them	1553|engine|1104D-E44TAG2|LSP110S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1554|engine|1106D-E70TG2|LSP155S3-E|50	spec.voltage		230/400 [V]
+them	1554|engine|1106D-E70TG2|LSP155S3-E|50	spec.speed		1500 [rpm]
+them	1554|engine|1106D-E70TG2|LSP155S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1554|engine|1106D-E70TG2|LSP155S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1554|engine|1106D-E70TG2|LSP155S3-E|50	spec.insul		NEMA MG1, Class H
+them	1554|engine|1106D-E70TG2|LSP155S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1555|engine|1106D-E70TAG3|LSP170S3-E|50	spec.voltage		230/400 [V]
+them	1555|engine|1106D-E70TAG3|LSP170S3-E|50	spec.speed		1500 [rpm]
+them	1555|engine|1106D-E70TAG3|LSP170S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1555|engine|1106D-E70TAG3|LSP170S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1555|engine|1106D-E70TAG3|LSP170S3-E|50	spec.insul		NEMA MG1, Class H
+them	1555|engine|1106D-E70TAG3|LSP170S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1556|engine|1106D-E70TAG4|LSP200S3-E|50	spec.voltage		230/400 [V]
+them	1556|engine|1106D-E70TAG4|LSP200S3-E|50	spec.speed		1500 [rpm]
+them	1556|engine|1106D-E70TAG4|LSP200S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1556|engine|1106D-E70TAG4|LSP200S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1556|engine|1106D-E70TAG4|LSP200S3-E|50	spec.insul		NEMA MG1, Class H
+them	1556|engine|1106D-E70TAG4|LSP200S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1557|engine|1206A-E70TTAG2|LSP250S3|50	spec.voltage		230/400 [V]
+them	1557|engine|1206A-E70TTAG2|LSP250S3|50	spec.speed		1500 [rpm]
+them	1557|engine|1206A-E70TTAG2|LSP250S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1557|engine|1206A-E70TTAG2|LSP250S3|50	spec.avr		Solid-State, Volts/Hz
+them	1557|engine|1206A-E70TTAG2|LSP250S3|50	spec.insul		NEMA MG1, Class H
+them	1557|engine|1206A-E70TTAG2|LSP250S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1558|engine|1206D-E70TTAG2|LSP250S3-E|50	spec.voltage		230/400 [V]
+them	1558|engine|1206D-E70TTAG2|LSP250S3-E|50	spec.speed		1500 [rpm]
+them	1558|engine|1206D-E70TTAG2|LSP250S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1558|engine|1206D-E70TTAG2|LSP250S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1558|engine|1206D-E70TTAG2|LSP250S3-E|50	spec.insul		NEMA MG1, Class H
+them	1558|engine|1206D-E70TTAG2|LSP250S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1559|engine|1206D-E70TTAG2|LSP275S3-E|50	spec.voltage		230/400 [V]
+them	1559|engine|1206D-E70TTAG2|LSP275S3-E|50	spec.speed		1500 [rpm]
+them	1559|engine|1206D-E70TTAG2|LSP275S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1559|engine|1206D-E70TTAG2|LSP275S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1559|engine|1206D-E70TTAG2|LSP275S3-E|50	spec.insul		NEMA MG1, Class H
+them	1559|engine|1206D-E70TTAG2|LSP275S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1560|engine|TAD731GE|LSV165S3|50	spec.fuel		36 [L/H]
+them	1560|engine|TAD731GE|LSV165S3|50	spec.fuel75		27 [L/H]
+them	1560|engine|TAD731GE|LSV165S3|50	spec.fuel50		19 [L/H]
+them	1560|engine|TAD731GE|LSV165S3|50	spec.voltage		230/400 [V]
+them	1560|engine|TAD731GE|LSV165S3|50	spec.speed		1500 [rpm]
+them	1560|engine|TAD731GE|LSV165S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1560|engine|TAD731GE|LSV165S3|50	spec.avr		Solid-State, Volts/Hz
+them	1560|engine|TAD731GE|LSV165S3|50	spec.insul		NEMA MG1, Class H
+them	1560|engine|TAD731GE|LSV165S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1561|engine|TAD732GE|LSV205S3|50	spec.fuel		44 [L/H]
+them	1561|engine|TAD732GE|LSV205S3|50	spec.fuel75		33 [L/H]
+them	1561|engine|TAD732GE|LSV205S3|50	spec.fuel50		23 [L/H]
+them	1561|engine|TAD732GE|LSV205S3|50	spec.voltage		230/400 [V]
+them	1561|engine|TAD732GE|LSV205S3|50	spec.speed		1500 [rpm]
+them	1561|engine|TAD732GE|LSV205S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1561|engine|TAD732GE|LSV205S3|50	spec.avr		Solid-State, Volts/Hz
+them	1561|engine|TAD732GE|LSV205S3|50	spec.insul		NEMA MG1, Class H
+them	1561|engine|TAD732GE|LSV205S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1562|engine|TAD733GE|LSV225S3|50	spec.fuel		48 [L/H]
+them	1562|engine|TAD733GE|LSV225S3|50	spec.fuel75		36 [L/H]
+them	1562|engine|TAD733GE|LSV225S3|50	spec.fuel50		24 [L/H]
+them	1562|engine|TAD733GE|LSV225S3|50	spec.voltage		230/400 [V]
+them	1562|engine|TAD733GE|LSV225S3|50	spec.speed		1500 [rpm]
+them	1562|engine|TAD733GE|LSV225S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1562|engine|TAD733GE|LSV225S3|50	spec.avr		Solid-State, Volts/Hz
+them	1562|engine|TAD733GE|LSV225S3|50	spec.insul		NEMA MG1, Class H
+them	1562|engine|TAD733GE|LSV225S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1563|engine|TAD751GE|LSV165S3-E|50	spec.fuel		36 [L/H]
+them	1563|engine|TAD751GE|LSV165S3-E|50	spec.fuel75		29 [L/H]
+them	1563|engine|TAD751GE|LSV165S3-E|50	spec.fuel50		21 [L/H]
+them	1563|engine|TAD751GE|LSV165S3-E|50	spec.voltage		230/400 [V]
+them	1563|engine|TAD751GE|LSV165S3-E|50	spec.speed		1500 [rpm]
+them	1563|engine|TAD751GE|LSV165S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1563|engine|TAD751GE|LSV165S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1563|engine|TAD751GE|LSV165S3-E|50	spec.insul		NEMA MG1, Class H
+them	1563|engine|TAD751GE|LSV165S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1564|engine|TAD752GE|LSV200S3-E|50	power.standby.kVA		200
+them	1564|engine|TAD752GE|LSV200S3-E|50	power.standby.kW		160
+them	1564|engine|TAD752GE|LSV200S3-E|50	power.prime.kVA		185
+them	1564|engine|TAD752GE|LSV200S3-E|50	power.prime.kW		148
+them	1564|engine|TAD752GE|LSV200S3-E|50	spec.fuel		42 [L/H]
+them	1564|engine|TAD752GE|LSV200S3-E|50	spec.fuel75		33 [L/H]
+them	1564|engine|TAD752GE|LSV200S3-E|50	spec.fuel50		23 [L/H]
+them	1564|engine|TAD752GE|LSV200S3-E|50	spec.voltage		230/400 [V]
+them	1564|engine|TAD752GE|LSV200S3-E|50	spec.speed		1500 [rpm]
+them	1564|engine|TAD752GE|LSV200S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1564|engine|TAD752GE|LSV200S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1564|engine|TAD752GE|LSV200S3-E|50	spec.insul		NEMA MG1, Class H
+them	1564|engine|TAD752GE|LSV200S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1565|engine|TAD753GE|LSV225S3-E|50	spec.fuel		45 [L/H]
+them	1565|engine|TAD753GE|LSV225S3-E|50	spec.fuel75		35 [L/H]
+them	1565|engine|TAD753GE|LSV225S3-E|50	spec.fuel50		25 [L/H]
+them	1565|engine|TAD753GE|LSV225S3-E|50	spec.voltage		230/400 [V]
+them	1565|engine|TAD753GE|LSV225S3-E|50	spec.speed		1500 [rpm]
+them	1565|engine|TAD753GE|LSV225S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1565|engine|TAD753GE|LSV225S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1565|engine|TAD753GE|LSV225S3-E|50	spec.insul		NEMA MG1, Class H
+them	1565|engine|TAD753GE|LSV225S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1566|engine|LR4M3L-D|LSY110S3|50	spec.voltage		230/400 [V]
+them	1566|engine|LR4M3L-D|LSY110S3|50	spec.speed		1500 [rpm]
+them	1566|engine|LR4M3L-D|LSY110S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1566|engine|LR4M3L-D|LSY110S3|50	spec.avr		Solid-State, Volts/Hz
+them	1566|engine|LR4M3L-D|LSY110S3|50	spec.insul		NEMA MG1, Class H
+them	1566|engine|LR4M3L-D|LSY110S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1567|engine|LR6M3L-D|LSY165S3|50	spec.voltage		230/400 [V]
+them	1567|engine|LR6M3L-D|LSY165S3|50	spec.speed		1500 [rpm]
+them	1567|engine|LR6M3L-D|LSY165S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1567|engine|LR6M3L-D|LSY165S3|50	spec.avr		Solid-State, Volts/Hz
+them	1567|engine|LR6M3L-D|LSY165S3|50	spec.insul		NEMA MG1, Class H
+them	1567|engine|LR6M3L-D|LSY165S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1568|engine|YM6H4L-D|LSY220S3|50	spec.voltage		230/400 [V]
+them	1568|engine|YM6H4L-D|LSY220S3|50	spec.speed		1500 [rpm]
+them	1568|engine|YM6H4L-D|LSY220S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1568|engine|YM6H4L-D|LSY220S3|50	spec.avr		Solid-State, Volts/Hz
+them	1568|engine|YM6H4L-D|LSY220S3|50	spec.insul		NEMA MG1, Class H
+them	1568|engine|YM6H4L-D|LSY220S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1569|engine|YM6S4L-D|LSY275S3|50	spec.voltage		230/400 [V]
+them	1569|engine|YM6S4L-D|LSY275S3|50	spec.speed		1500 [rpm]
+them	1569|engine|YM6S4L-D|LSY275S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1569|engine|YM6S4L-D|LSY275S3|50	spec.avr		Solid-State, Volts/Hz
+them	1569|engine|YM6S4L-D|LSY275S3|50	spec.insul		NEMA MG1, Class H
+them	1569|engine|YM6S4L-D|LSY275S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1570|engine|6LTAA8.9-G2|LSC300S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1570|engine|6LTAA8.9-G2|LSC300S3-6|60	spec.speed		1800 [rpm]
+them	1570|engine|6LTAA8.9-G2|LSC300S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1570|engine|6LTAA8.9-G2|LSC300S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1570|engine|6LTAA8.9-G2|LSC300S3-6|60	spec.insul		NEMA MG1, Class H
+them	1570|engine|6LTAA8.9-G2|LSC300S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1571|engine|1104A-44TG2|LSP105S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1571|engine|1104A-44TG2|LSP105S3-6|60	spec.speed		1800 [rpm]
+them	1571|engine|1104A-44TG2|LSP105S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1571|engine|1104A-44TG2|LSP105S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1571|engine|1104A-44TG2|LSP105S3-6|60	spec.insul		NEMA MG1, Class H
+them	1571|engine|1104A-44TG2|LSP105S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1572|engine|P086TI|LSDS250S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1572|engine|P086TI|LSDS250S3-6|60	spec.speed		1800 [rpm]
+them	1572|engine|P086TI|LSDS250S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1572|engine|P086TI|LSDS250S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1572|engine|P086TI|LSDS250S3-6|60	spec.insul		NEMA MG1, Class H
+them	1572|engine|P086TI|LSDS250S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1573|engine|TAD731GE|LSV175S3-6|60	spec.fuel		38 [L/H]
+them	1573|engine|TAD731GE|LSV175S3-6|60	spec.fuel75		29 [L/H]
+them	1573|engine|TAD731GE|LSV175S3-6|60	spec.fuel50		20 [L/H]
+them	1573|engine|TAD731GE|LSV175S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1573|engine|TAD731GE|LSV175S3-6|60	spec.speed		1800 [rpm]
+them	1573|engine|TAD731GE|LSV175S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1573|engine|TAD731GE|LSV175S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1573|engine|TAD731GE|LSV175S3-6|60	spec.insul		NEMA MG1, Class H
+them	1573|engine|TAD731GE|LSV175S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1574|engine|TAD751GE|LSV190S3-6|60	spec.fuel		43 [L/H]
+them	1574|engine|TAD751GE|LSV190S3-6|60	spec.fuel75		35 [L/H]
+them	1574|engine|TAD751GE|LSV190S3-6|60	spec.fuel50		25 [L/H]
+them	1574|engine|TAD751GE|LSV190S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1574|engine|TAD751GE|LSV190S3-6|60	spec.speed		1800 [rpm]
+them	1574|engine|TAD751GE|LSV190S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1574|engine|TAD751GE|LSV190S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1574|engine|TAD751GE|LSV190S3-6|60	spec.insul		NEMA MG1, Class H
+them	1574|engine|TAD751GE|LSV190S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1575|engine|TAD752GE|LSV225S3-6E|60	spec.fuel		49 [L/H]
+them	1575|engine|TAD752GE|LSV225S3-6E|60	spec.fuel75		38 [L/H]
+them	1575|engine|TAD752GE|LSV225S3-6E|60	spec.fuel50		27 [L/H]
+them	1575|engine|TAD752GE|LSV225S3-6E|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1575|engine|TAD752GE|LSV225S3-6E|60	spec.speed		1800 [rpm]
+them	1575|engine|TAD752GE|LSV225S3-6E|60	spec.excit		Brushless, Permanent-Magnet,
+them	1575|engine|TAD752GE|LSV225S3-6E|60	spec.avr		Solid-State, Volts/Hz
+them	1575|engine|TAD752GE|LSV225S3-6E|60	spec.insul		NEMA MG1, Class H
+them	1575|engine|TAD752GE|LSV225S3-6E|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1576|engine|TAD732GE|LSV230S3-6|60	spec.fuel		50 [L/H]
+them	1576|engine|TAD732GE|LSV230S3-6|60	spec.fuel75		37 [L/H]
+them	1576|engine|TAD732GE|LSV230S3-6|60	spec.fuel50		26 [L/H]
+them	1576|engine|TAD732GE|LSV230S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1576|engine|TAD732GE|LSV230S3-6|60	spec.speed		1800 [rpm]
+them	1576|engine|TAD732GE|LSV230S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1576|engine|TAD732GE|LSV230S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1576|engine|TAD732GE|LSV230S3-6|60	spec.insul		NEMA MG1, Class H
+them	1576|engine|TAD732GE|LSV230S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1577|engine|TAD733GE|LSV250S3-6|60	spec.fuel		54 [L/H]
+them	1577|engine|TAD733GE|LSV250S3-6|60	spec.fuel75		40 [L/H]
+them	1577|engine|TAD733GE|LSV250S3-6|60	spec.fuel50		27 [L/H]
+them	1577|engine|TAD733GE|LSV250S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1577|engine|TAD733GE|LSV250S3-6|60	spec.speed		1800 [rpm]
+them	1577|engine|TAD733GE|LSV250S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1577|engine|TAD733GE|LSV250S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1577|engine|TAD733GE|LSV250S3-6|60	spec.insul		NEMA MG1, Class H
+them	1577|engine|TAD733GE|LSV250S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1578|engine|TAD753GE|LSV255S3-6E|60	spec.fuel		54 [L/H]
+them	1578|engine|TAD753GE|LSV255S3-6E|60	spec.fuel75		42 [L/H]
+them	1578|engine|TAD753GE|LSV255S3-6E|60	spec.fuel50		29 [L/H]
+them	1578|engine|TAD753GE|LSV255S3-6E|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1578|engine|TAD753GE|LSV255S3-6E|60	spec.speed		1800 [rpm]
+them	1578|engine|TAD753GE|LSV255S3-6E|60	spec.excit		Brushless, Permanent-Magnet,
+them	1578|engine|TAD753GE|LSV255S3-6E|60	spec.avr		Solid-State, Volts/Hz
+them	1578|engine|TAD753GE|LSV255S3-6E|60	spec.insul		NEMA MG1, Class H
+them	1578|engine|TAD753GE|LSV255S3-6E|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1579|engine|TAD734GE|LSV275S3-6|60	spec.fuel		57 [L/H]
+them	1579|engine|TAD734GE|LSV275S3-6|60	spec.fuel75		46 [L/H]
+them	1579|engine|TAD734GE|LSV275S3-6|60	spec.fuel50		33 [L/H]
+them	1579|engine|TAD734GE|LSV275S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1579|engine|TAD734GE|LSV275S3-6|60	spec.speed		1800 [rpm]
+them	1579|engine|TAD734GE|LSV275S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1579|engine|TAD734GE|LSV275S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1579|engine|TAD734GE|LSV275S3-6|60	spec.insul		NEMA MG1, Class H
+them	1579|engine|TAD734GE|LSV275S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1580|engine|TAD754GE|LSV285S3-6E|60	spec.fuel		63 [L/H]
+them	1580|engine|TAD754GE|LSV285S3-6E|60	spec.fuel75		53 [L/H]
+them	1580|engine|TAD754GE|LSV285S3-6E|60	spec.fuel50		34 [L/H]
+them	1580|engine|TAD754GE|LSV285S3-6E|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1580|engine|TAD754GE|LSV285S3-6E|60	spec.speed		1800 [rpm]
+them	1580|engine|TAD754GE|LSV285S3-6E|60	spec.excit		Brushless, Permanent-Magnet,
+them	1580|engine|TAD754GE|LSV285S3-6E|60	spec.avr		Solid-State, Volts/Hz
+them	1580|engine|TAD754GE|LSV285S3-6E|60	spec.insul		NEMA MG1, Class H
+them	1580|engine|TAD754GE|LSV285S3-6E|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1581|engine|LR4M3L-D|LSY125S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1581|engine|LR4M3L-D|LSY125S3-6|60	spec.speed		1800 [rpm]
+them	1581|engine|LR4M3L-D|LSY125S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1581|engine|LR4M3L-D|LSY125S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1581|engine|LR4M3L-D|LSY125S3-6|60	spec.insul		NEMA MG1, Class H
+them	1581|engine|LR4M3L-D|LSY125S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1582|engine|LR6M3L-D|LSY165S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1582|engine|LR6M3L-D|LSY165S3-6|60	spec.speed		1800 [rpm]
+them	1582|engine|LR6M3L-D|LSY165S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1582|engine|LR6M3L-D|LSY165S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1582|engine|LR6M3L-D|LSY165S3-6|60	spec.insul		NEMA MG1, Class H
+them	1582|engine|LR6M3L-D|LSY165S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1583|engine|YM6H4L-D|LSY220S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1583|engine|YM6H4L-D|LSY220S3-6|60	spec.speed		1800 [rpm]
+them	1583|engine|YM6H4L-D|LSY220S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1583|engine|YM6H4L-D|LSY220S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1583|engine|YM6H4L-D|LSY220S3-6|60	spec.insul		NEMA MG1, Class H
+them	1583|engine|YM6H4L-D|LSY220S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1584|engine|YM6H4LF-D|LSY250S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1584|engine|YM6H4LF-D|LSY250S3-6|60	spec.speed		1800 [rpm]
+them	1584|engine|YM6H4LF-D|LSY250S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1584|engine|YM6H4LF-D|LSY250S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1584|engine|YM6H4LF-D|LSY250S3-6|60	spec.insul		NEMA MG1, Class H
+them	1584|engine|YM6H4LF-D|LSY250S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1585|engine|YM6S4L-D|LSY275S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1585|engine|YM6S4L-D|LSY275S3-6|60	spec.speed		1800 [rpm]
+them	1585|engine|YM6S4L-D|LSY275S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1585|engine|YM6S4L-D|LSY275S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1585|engine|YM6S4L-D|LSY275S3-6|60	spec.insul		NEMA MG1, Class H
+them	1585|engine|YM6S4L-D|LSY275S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1586|engine|QSB3.9-G39|LSC110S3-E|50	spec.fuel75		19.1 [L/h]
+them	1586|engine|QSB3.9-G39|LSC110S3-E|50	spec.fuel50		13.7 [L/h]
+them	1586|engine|QSB3.9-G39|LSC110S3-E|50	spec.voltage		230/400 [V]
+them	1586|engine|QSB3.9-G39|LSC110S3-E|50	spec.speed		1500 [rpm]
+them	1587|engine|6ETAA12.8-G22|LSSC450S3-6|60	spec.fuel		81 [L/h]
+them	1587|engine|6ETAA12.8-G22|LSSC450S3-6|60	spec.fuel75		64.3 [L/h]
+them	1587|engine|6ETAA12.8-G22|LSSC450S3-6|60	spec.fuel50		44.4 [L/h]
+them	1587|engine|6ETAA12.8-G22|LSSC450S3-6|60	spec.voltage		440 [V]
+them	1587|engine|6ETAA12.8-G22|LSSC450S3-6|60	spec.speed		1800 [rpm]
+them	1588|engine|403D-15G|LSP10S3-E|50	spec.voltage		230/400 [V]
+them	1588|engine|403D-15G|LSP10S3-E|50	spec.speed		1500 [rpm]
+them	1588|engine|403D-15G|LSP10S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1588|engine|403D-15G|LSP10S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1588|engine|403D-15G|LSP10S3-E|50	spec.insul		NEMA MG1, Class H
+them	1588|engine|403D-15G|LSP10S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1589|engine|YD380D|LSY8S|50	spec.voltage		230 [V]
+them	1589|engine|YD380D|LSY8S|50	spec.speed		1500 [rpm]
+them	1589|engine|YD380D|LSY8S|50	spec.excit		Brushless, Permanent-Magnet,
+them	1589|engine|YD380D|LSY8S|50	spec.avr		Solid-State, Volts/Hz
+them	1589|engine|YD380D|LSY8S|50	spec.insul		NEMA MG1, Class H
+them	1589|engine|YD380D|LSY8S|50	spec.vreg		Single-Phase Sensing, ±1%
+them	1590|engine|YD385D|LSY10S|50	spec.voltage		230 [V]
+them	1590|engine|YD385D|LSY10S|50	spec.speed		1500 [rpm]
+them	1590|engine|YD385D|LSY10S|50	spec.excit		Brushless, Permanent-Magnet,
+them	1590|engine|YD385D|LSY10S|50	spec.avr		Solid-State, Volts/Hz
+them	1590|engine|YD385D|LSY10S|50	spec.insul		NEMA MG1, Class H
+them	1590|engine|YD385D|LSY10S|50	spec.vreg		Single-Phase Sensing, ±1%
+them	1591|engine|YD480D|LSY12S|50	spec.voltage		230 [V]
+them	1591|engine|YD480D|LSY12S|50	spec.speed		1500 [rpm]
+them	1591|engine|YD480D|LSY12S|50	spec.excit		Brushless, Permanent-Magnet,
+them	1591|engine|YD480D|LSY12S|50	spec.avr		Solid-State, Volts/Hz
+them	1591|engine|YD480D|LSY12S|50	spec.insul		NEMA MG1, Class H
+them	1591|engine|YD480D|LSY12S|50	spec.vreg		Single-Phase Sensing, ±1%
+them	1592|engine|YND485D|LSY15S|50	spec.voltage		230 [V]
+them	1592|engine|YND485D|LSY15S|50	spec.speed		1500 [rpm]
+them	1592|engine|YND485D|LSY15S|50	spec.excit		Brushless, Permanent-Magnet,
+them	1592|engine|YND485D|LSY15S|50	spec.avr		Solid-State, Volts/Hz
+them	1592|engine|YND485D|LSY15S|50	spec.insul		NEMA MG1, Class H
+them	1592|engine|YND485D|LSY15S|50	spec.vreg		Single-Phase Sensing, ±1%
+them	1593|engine|YND490D|LSY18S|50	spec.voltage		230 [V]
+them	1593|engine|YND490D|LSY18S|50	spec.speed		1500 [rpm]
+them	1593|engine|YND490D|LSY18S|50	spec.excit		Brushless, Permanent-Magnet,
+them	1593|engine|YND490D|LSY18S|50	spec.avr		Solid-State, Volts/Hz
+them	1593|engine|YND490D|LSY18S|50	spec.insul		NEMA MG1, Class H
+them	1593|engine|YND490D|LSY18S|50	spec.vreg		Single-Phase Sensing, ±1%
+them	1594|engine|Y495D|LSY22S|50	spec.voltage		230 [V]
+them	1594|engine|Y495D|LSY22S|50	spec.speed		1500 [rpm]
+them	1594|engine|Y495D|LSY22S|50	spec.excit		Brushless, Permanent-Magnet,
+them	1594|engine|Y495D|LSY22S|50	spec.avr		Solid-State, Volts/Hz
+them	1594|engine|Y495D|LSY22S|50	spec.insul		NEMA MG1, Class H
+them	1594|engine|Y495D|LSY22S|50	spec.vreg		Single-Phase Sensing, ±1%
+them	1595|engine|Y4100D|LSY25S|50	spec.voltage		230 [V]
+them	1595|engine|Y4100D|LSY25S|50	spec.speed		1500 [rpm]
+them	1595|engine|Y4100D|LSY25S|50	spec.excit		Brushless, Permanent-Magnet,
+them	1595|engine|Y4100D|LSY25S|50	spec.avr		Solid-State, Volts/Hz
+them	1595|engine|Y4100D|LSY25S|50	spec.insul		NEMA MG1, Class H
+them	1595|engine|Y4100D|LSY25S|50	spec.vreg		Single-Phase Sensing, ±1%
+them	1596|engine|YD380D|LSY11S3|50	spec.voltage		230/400 [V]
+them	1596|engine|YD380D|LSY11S3|50	spec.speed		1500 [rpm]
+them	1596|engine|YD380D|LSY11S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1596|engine|YD380D|LSY11S3|50	spec.avr		Solid-State, Volts/Hz
+them	1596|engine|YD380D|LSY11S3|50	spec.insul		NEMA MG1, Class H
+them	1596|engine|YD380D|LSY11S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1597|engine|YD385D|LSY12S3|50	spec.voltage		230/400 [V]
+them	1597|engine|YD385D|LSY12S3|50	spec.speed		1500 [rpm]
+them	1597|engine|YD385D|LSY12S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1597|engine|YD385D|LSY12S3|50	spec.avr		Solid-State, Volts/Hz
+them	1597|engine|YD385D|LSY12S3|50	spec.insul		NEMA MG1, Class H
+them	1597|engine|YD385D|LSY12S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1598|engine|YD480D|LSY15S3|50	spec.voltage		230/400 [V]
+them	1598|engine|YD480D|LSY15S3|50	spec.speed		1500 [rpm]
+them	1598|engine|YD480D|LSY15S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1598|engine|YD480D|LSY15S3|50	spec.avr		Solid-State, Volts/Hz
+them	1598|engine|YD480D|LSY15S3|50	spec.insul		NEMA MG1, Class H
+them	1598|engine|YD480D|LSY15S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1599|engine|YND485D|LSY18S3|50	spec.voltage		230/400 [V]
+them	1599|engine|YND485D|LSY18S3|50	spec.speed		1500 [rpm]
+them	1599|engine|YND485D|LSY18S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1599|engine|YND485D|LSY18S3|50	spec.avr		Solid-State, Volts/Hz
+them	1599|engine|YND485D|LSY18S3|50	spec.insul		NEMA MG1, Class H
+them	1599|engine|YND485D|LSY18S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1600|engine|YND490D|LSY23S3|50	spec.voltage		230/400 [V]
+them	1600|engine|YND490D|LSY23S3|50	spec.speed		1500 [rpm]
+them	1600|engine|YND490D|LSY23S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1600|engine|YND490D|LSY23S3|50	spec.avr		Solid-State, Volts/Hz
+them	1600|engine|YND490D|LSY23S3|50	spec.insul		NEMA MG1, Class H
+them	1600|engine|YND490D|LSY23S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1601|engine|Y4100D|LSY33S3|50	spec.voltage		230/400 [V]
+them	1601|engine|Y4100D|LSY33S3|50	spec.speed		1500 [rpm]
+them	1601|engine|Y4100D|LSY33S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1601|engine|Y4100D|LSY33S3|50	spec.avr		Solid-State, Volts/Hz
+them	1601|engine|Y4100D|LSY33S3|50	spec.insul		NEMA MG1, Class H
+them	1601|engine|Y4100D|LSY33S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1602|engine|Y4105D|LSY41S3|50	spec.voltage		230/400 [V]
+them	1602|engine|Y4105D|LSY41S3|50	spec.speed		1500 [rpm]
+them	1602|engine|Y4105D|LSY41S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1602|engine|Y4105D|LSY41S3|50	spec.avr		Solid-State, Volts/Hz
+them	1602|engine|Y4105D|LSY41S3|50	spec.insul		NEMA MG1, Class H
+them	1602|engine|Y4105D|LSY41S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1603|engine|Y4102ZLD|LSY55S3|50	spec.voltage		230/400 [V]
+them	1603|engine|Y4102ZLD|LSY55S3|50	spec.speed		1500 [rpm]
+them	1603|engine|Y4102ZLD|LSY55S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1603|engine|Y4102ZLD|LSY55S3|50	spec.avr		Solid-State, Volts/Hz
+them	1603|engine|Y4102ZLD|LSY55S3|50	spec.insul		NEMA MG1, Class H
+them	1603|engine|Y4102ZLD|LSY55S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1604|engine|Y4105ZLD|LSY60S3|50	spec.voltage		230/400 [V]
+them	1604|engine|Y4105ZLD|LSY60S3|50	spec.speed		1500 [rpm]
+them	1604|engine|Y4105ZLD|LSY60S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1604|engine|Y4105ZLD|LSY60S3|50	spec.avr		Solid-State, Volts/Hz
+them	1604|engine|Y4105ZLD|LSY60S3|50	spec.insul		NEMA MG1, Class H
+them	1604|engine|Y4105ZLD|LSY60S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1605|engine|YD4EZLD|LSY70S3|50	spec.voltage		230/400 [V]
+them	1605|engine|YD4EZLD|LSY70S3|50	spec.speed		1500 [rpm]
+them	1605|engine|YD4EZLD|LSY70S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1605|engine|YD4EZLD|LSY70S3|50	spec.avr		Solid-State, Volts/Hz
+them	1605|engine|YD4EZLD|LSY70S3|50	spec.insul		NEMA MG1, Class H
+them	1605|engine|YD4EZLD|LSY70S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1606|engine|Y4110ZLD|LSY88S3|50	spec.voltage		230/400 [V]
+them	1606|engine|Y4110ZLD|LSY88S3|50	spec.speed		1500 [rpm]
+them	1606|engine|Y4110ZLD|LSY88S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1606|engine|Y4110ZLD|LSY88S3|50	spec.avr		Solid-State, Volts/Hz
+them	1606|engine|Y4110ZLD|LSY88S3|50	spec.insul		NEMA MG1, Class H
+them	1606|engine|Y4110ZLD|LSY88S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1607|engine|4008TAG2|LSP1100S3|50	spec.voltage		230/400 [V]
+them	1607|engine|4008TAG2|LSP1100S3|50	spec.speed		1500 [rpm]
+them	1607|engine|4008TAG2|LSP1100S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1607|engine|4008TAG2|LSP1100S3|50	spec.avr		Solid-State, Volts/Hz
+them	1607|engine|4008TAG2|LSP1100S3|50	spec.insul		NEMA MG1, Class H
+them	1607|engine|4008TAG2|LSP1100S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1608|engine|12V4000G23|LSM1800S3|50	spec.fuel		340.84 [L/H]
+them	1608|engine|12V4000G23|LSM1800S3|50	spec.fuel75		263.75 [L/H]
+them	1608|engine|12V4000G23|LSM1800S3|50	spec.fuel50		183.05 [L/H]
+them	1608|engine|12V4000G23|LSM1800S3|50	spec.voltage		230/400 [V]
+them	1608|engine|12V4000G23|LSM1800S3|50	spec.speed		1500 [rpm]
+them	1608|engine|12V4000G23|LSM1800S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1608|engine|12V4000G23|LSM1800S3|50	spec.avr		Solid-State, Volts/Hz
+them	1608|engine|12V4000G23|LSM1800S3|50	spec.insul		NEMA MG1, Class H
+them	1608|engine|12V4000G23|LSM1800S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1609|engine|16V4000G23|LSM2250S3|50	spec.fuel		429.29 [L/H]
+them	1609|engine|16V4000G23|LSM2250S3|50	spec.fuel75		327.11 [L/H]
+them	1609|engine|16V4000G23|LSM2250S3|50	spec.fuel50		229.49 [L/H]
+them	1609|engine|16V4000G23|LSM2250S3|50	spec.voltage		230/400 [V]
+them	1609|engine|16V4000G23|LSM2250S3|50	spec.speed		1500 [rpm]
+them	1609|engine|16V4000G23|LSM2250S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1609|engine|16V4000G23|LSM2250S3|50	spec.avr		Solid-State, Volts/Hz
+them	1609|engine|16V4000G23|LSM2250S3|50	spec.insul		NEMA MG1, Class H
+them	1609|engine|16V4000G23|LSM2250S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1610|engine|4B3.9-G1|LSC30S3-6|60	spec.fuel75		5.6 [L/h]
+them	1610|engine|4B3.9-G1|LSC30S3-6|60	spec.fuel50		4.8 [L/h]
+them	1610|engine|4B3.9-G1|LSC30S3-6|60	spec.voltage		127/220 , 255/440, [V]
+them	1610|engine|4B3.9-G1|LSC30S3-6|60	spec.speed		1800 [rpm]
+them	1612|engine|KTA19-G3|LSC500S3-1|50	spec.voltage		230/400 [V]
+them	1612|engine|KTA19-G3|LSC500S3-1|50	spec.speed		1500 [rpm]
+them	1612|engine|KTA19-G3|LSC500S3-1|50	spec.excit		Brushless, Permanent-Magnet,
+them	1612|engine|KTA19-G3|LSC500S3-1|50	spec.avr		Solid-State, Volts/Hz
+them	1612|engine|KTA19-G3|LSC500S3-1|50	spec.insul		NEMA MG1, Class H
+them	1612|engine|KTA19-G3|LSC500S3-1|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1613|engine|TAD1341GE|LSV350S3|50	spec.fuel		66 [L/H]
+them	1613|engine|TAD1341GE|LSV350S3|50	spec.fuel75		50 [L/H]
+them	1613|engine|TAD1341GE|LSV350S3|50	spec.fuel50		35 [L/H]
+them	1613|engine|TAD1341GE|LSV350S3|50	spec.voltage		230/400 [V]
+them	1613|engine|TAD1341GE|LSV350S3|50	spec.speed		1500 [rpm]
+them	1613|engine|TAD1341GE|LSV350S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1613|engine|TAD1341GE|LSV350S3|50	spec.avr		Solid-State, Volts/Hz
+them	1613|engine|TAD1341GE|LSV350S3|50	spec.insul		NEMA MG1, Class H
+them	1613|engine|TAD1341GE|LSV350S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1614|engine|KTA38-G|LSC850S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1614|engine|KTA38-G|LSC850S3-6|60	spec.speed		1800 [rpm]
+them	1614|engine|KTA38-G|LSC850S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1614|engine|KTA38-G|LSC850S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1614|engine|KTA38-G|LSC850S3-6|60	spec.insul		NEMA MG1, Class H
+them	1614|engine|KTA38-G|LSC850S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1615|engine|P126TI-II|LSDS385S3-6|60	spec.fuel		74 [L/H]
+them	1615|engine|P126TI-II|LSDS385S3-6|60	spec.fuel75		56 [L/H]
+them	1615|engine|P126TI-II|LSDS385S3-6|60	spec.fuel50		37 [L/H]
+them	1615|engine|P126TI-II|LSDS385S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1615|engine|P126TI-II|LSDS385S3-6|60	spec.speed		1800 [rpm]
+them	1615|engine|P126TI-II|LSDS385S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1615|engine|P126TI-II|LSDS385S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1615|engine|P126TI-II|LSDS385S3-6|60	spec.insul		NEMA MG1, Class H
+them	1615|engine|P126TI-II|LSDS385S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1616|engine|DP180LA|LSDS700S3-6|60	spec.fuel		141 [L/H]
+them	1616|engine|DP180LA|LSDS700S3-6|60	spec.fuel75		107 [L/H]
+them	1616|engine|DP180LA|LSDS700S3-6|60	spec.fuel50		73 [L/H]
+them	1616|engine|DP180LA|LSDS700S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1616|engine|DP180LA|LSDS700S3-6|60	spec.speed		1800 [rpm]
+them	1616|engine|DP180LA|LSDS700S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1616|engine|DP180LA|LSDS700S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1616|engine|DP180LA|LSDS700S3-6|60	spec.insul		NEMA MG1, Class H
+them	1616|engine|DP180LA|LSDS700S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1617|engine|DP180LB|LSDS750S3-6|60	spec.fuel		151 [L/H]
+them	1617|engine|DP180LB|LSDS750S3-6|60	spec.fuel75		114 [L/H]
+them	1617|engine|DP180LB|LSDS750S3-6|60	spec.fuel50		78 [L/H]
+them	1617|engine|DP180LB|LSDS750S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1617|engine|DP180LB|LSDS750S3-6|60	spec.speed		1800 [rpm]
+them	1617|engine|DP180LB|LSDS750S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1617|engine|DP180LB|LSDS750S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1617|engine|DP180LB|LSDS750S3-6|60	spec.insul		NEMA MG1, Class H
+them	1617|engine|DP180LB|LSDS750S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1618|engine|4BTA3.9-G13|LSC100S3|50	power.standby.kVA		100
+them	1618|engine|4BTA3.9-G13|LSC100S3|50	power.standby.kW		80
+them	1618|engine|4BTA3.9-G13|LSC100S3|50	power.prime.kVA		90
+them	1618|engine|4BTA3.9-G13|LSC100S3|50	power.prime.kW		72
+them	1618|engine|4BTA3.9-G13|LSC100S3|50	spec.voltage		230/400 [V]
+them	1618|engine|4BTA3.9-G13|LSC100S3|50	spec.speed		1500 [rpm]
+them	1618|engine|4BTA3.9-G13|LSC100S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1618|engine|4BTA3.9-G13|LSC100S3|50	spec.avr		Solid-State, Volts/Hz
+them	1618|engine|4BTA3.9-G13|LSC100S3|50	spec.insul		NEMA MG1, Class H
+them	1618|engine|4BTA3.9-G13|LSC100S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1619|engine|6BT5.9-G1|LSC110S3|50	spec.voltage		230/400 [V]
+them	1619|engine|6BT5.9-G1|LSC110S3|50	spec.speed		1500 [rpm]
+them	1619|engine|6BT5.9-G1|LSC110S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1619|engine|6BT5.9-G1|LSC110S3|50	spec.avr		Solid-State, Volts/Hz
+them	1619|engine|6BT5.9-G1|LSC110S3|50	spec.insul		NEMA MG1, Class H
+them	1619|engine|6BT5.9-G1|LSC110S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1620|engine|6LTAA8.9-G2|LSC275S3|50	spec.voltage		230/400 [V]
+them	1620|engine|6LTAA8.9-G2|LSC275S3|50	spec.speed		1500 [rpm]
+them	1620|engine|6LTAA8.9-G2|LSC275S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1620|engine|6LTAA8.9-G2|LSC275S3|50	spec.avr		Solid-State, Volts/Hz
+them	1620|engine|6LTAA8.9-G2|LSC275S3|50	spec.insul		NEMA MG1, Class H
+them	1620|engine|6LTAA8.9-G2|LSC275S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1621|engine|TAD734GE|LSV275S3|50	spec.fuel		56 [L/H]
+them	1621|engine|TAD734GE|LSV275S3|50	spec.fuel75		45 [L/H]
+them	1621|engine|TAD734GE|LSV275S3|50	spec.fuel50		32 [L/H]
+them	1621|engine|TAD734GE|LSV275S3|50	spec.voltage		230/400 [V]
+them	1621|engine|TAD734GE|LSV275S3|50	spec.speed		1500 [rpm]
+them	1621|engine|TAD734GE|LSV275S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1621|engine|TAD734GE|LSV275S3|50	spec.avr		Solid-State, Volts/Hz
+them	1621|engine|TAD734GE|LSV275S3|50	spec.insul		NEMA MG1, Class H
+them	1621|engine|TAD734GE|LSV275S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1622|engine|1206A-E70TTAG1|LSP250S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1622|engine|1206A-E70TTAG1|LSP250S3-6|60	spec.speed		1800 [rpm]
+them	1622|engine|1206A-E70TTAG1|LSP250S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1622|engine|1206A-E70TTAG1|LSP250S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1622|engine|1206A-E70TTAG1|LSP250S3-6|60	spec.insul		NEMA MG1, Class H
+them	1622|engine|1206A-E70TTAG1|LSP250S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1623|engine|QSK60-G7|LSIC2500S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1623|engine|QSK60-G7|LSIC2500S3-6|60	spec.speed		1800 [rpm]
+them	1623|engine|QSK60-G7|LSIC2500S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1623|engine|QSK60-G7|LSIC2500S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1623|engine|QSK60-G7|LSIC2500S3-6|60	spec.insul		NEMA MG1, Class H
+them	1623|engine|QSK60-G7|LSIC2500S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1157|engine|TAD1351GE|LSV350S3-E|50	spec.fuel		68 [L/H]
+them	1157|engine|TAD1351GE|LSV350S3-E|50	spec.fuel75		53 [L/H]
+them	1157|engine|TAD1351GE|LSV350S3-E|50	spec.fuel50		37 [L/H]
+them	1157|engine|TAD1351GE|LSV350S3-E|50	spec.voltage		230/400 [V]
+them	1157|engine|TAD1351GE|LSV350S3-E|50	spec.speed		1500 [rpm]
+them	1157|engine|TAD1351GE|LSV350S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1157|engine|TAD1351GE|LSV350S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1157|engine|TAD1351GE|LSV350S3-E|50	spec.insul		NEMA MG1, Class H
+them	1157|engine|TAD1351GE|LSV350S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1624|engine|P158LE|LSDS470S3|50	spec.voltage		230/400 [V]
+them	1624|engine|P158LE|LSDS470S3|50	spec.speed		1500 [rpm]
+them	1625|engine|YC20VTD3000-D32|LSYC2500S3-6|60	spec.voltage		440V [V]
+them	1625|engine|YC20VTD3000-D32|LSYC2500S3-6|60	spec.speed		1800 [rpm]
+them	1626|engine|YC20VTD3300-D32|LSYC2750S3-6|60	spec.voltage		440V [V]
+them	1626|engine|YC20VTD3300-D32|LSYC2750S3-6|60	spec.speed		1800 [rpm]
+them	1627|engine|YC16VTF3750-D32|LSYC3000S3-6|60	spec.voltage		440V [V]
+them	1627|engine|YC16VTF3750-D32|LSYC3000S3-6|60	spec.speed		1800 [rpm]
+them	1628|engine|Y495D|LSY30S3|50	spec.voltage		230/400 [V]
+them	1628|engine|Y495D|LSY30S3|50	spec.speed		1500 [rpm]
+them	1628|engine|Y495D|LSY30S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1628|engine|Y495D|LSY30S3|50	spec.avr		Solid-State, Volts/Hz
+them	1628|engine|Y495D|LSY30S3|50	spec.insul		NEMA MG1, Class H
+them	1628|engine|Y495D|LSY30S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1629|engine|YD380D|LSY10S-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1629|engine|YD380D|LSY10S-6|60	spec.speed		1800 [rpm]
+them	1629|engine|YD380D|LSY10S-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1629|engine|YD380D|LSY10S-6|60	spec.avr		Solid-State, Volts/Hz
+them	1629|engine|YD380D|LSY10S-6|60	spec.insul		NEMA MG1, Class H
+them	1629|engine|YD380D|LSY10S-6|60	spec.vreg		Single-Phase Sensing, ±1%
+them	1630|engine|YD385D|LSY11S-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1630|engine|YD385D|LSY11S-6|60	spec.speed		1800 [rpm]
+them	1630|engine|YD385D|LSY11S-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1630|engine|YD385D|LSY11S-6|60	spec.avr		Solid-State, Volts/Hz
+them	1630|engine|YD385D|LSY11S-6|60	spec.insul		NEMA MG1, Class H
+them	1630|engine|YD385D|LSY11S-6|60	spec.vreg		Single-Phase Sensing, ±1%
+them	1631|engine|YD480D|LSY14S-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1631|engine|YD480D|LSY14S-6|60	spec.speed		1800 [rpm]
+them	1631|engine|YD480D|LSY14S-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1631|engine|YD480D|LSY14S-6|60	spec.avr		Solid-State, Volts/Hz
+them	1631|engine|YD480D|LSY14S-6|60	spec.insul		NEMA MG1, Class H
+them	1631|engine|YD480D|LSY14S-6|60	spec.vreg		Single-Phase Sensing, ±1%
+them	1632|engine|YND485D|LSY18S-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1632|engine|YND485D|LSY18S-6|60	spec.speed		1800 [rpm]
+them	1632|engine|YND485D|LSY18S-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1632|engine|YND485D|LSY18S-6|60	spec.avr		Solid-State, Volts/Hz
+them	1632|engine|YND485D|LSY18S-6|60	spec.insul		NEMA MG1, Class H
+them	1632|engine|YND485D|LSY18S-6|60	spec.vreg		Single-Phase Sensing, ±1%
+them	1633|engine|YND490D|LSY22S-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1633|engine|YND490D|LSY22S-6|60	spec.speed		1800 [rpm]
+them	1633|engine|YND490D|LSY22S-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1633|engine|YND490D|LSY22S-6|60	spec.avr		Solid-State, Volts/Hz
+them	1633|engine|YND490D|LSY22S-6|60	spec.insul		NEMA MG1, Class H
+them	1633|engine|YND490D|LSY22S-6|60	spec.vreg		Single-Phase Sensing, ±1%
+them	1634|engine|Y495D|LSY26S-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1634|engine|Y495D|LSY26S-6|60	spec.speed		1800 [rpm]
+them	1634|engine|Y495D|LSY26S-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1634|engine|Y495D|LSY26S-6|60	spec.avr		Solid-State, Volts/Hz
+them	1634|engine|Y495D|LSY26S-6|60	spec.insul		NEMA MG1, Class H
+them	1634|engine|Y495D|LSY26S-6|60	spec.vreg		Single-Phase Sensing, ±1%
+them	1635|engine|Y4100D|LSY31S-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1635|engine|Y4100D|LSY31S-6|60	spec.speed		1800 [rpm]
+them	1635|engine|Y4100D|LSY31S-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1635|engine|Y4100D|LSY31S-6|60	spec.avr		Solid-State, Volts/Hz
+them	1635|engine|Y4100D|LSY31S-6|60	spec.insul		NEMA MG1, Class H
+them	1635|engine|Y4100D|LSY31S-6|60	spec.vreg		Single-Phase Sensing, ±1%
+them	1636|engine|Y4100D|LSY39S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1636|engine|Y4100D|LSY39S3-6|60	spec.speed		1800 [rpm]
+them	1636|engine|Y4100D|LSY39S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1636|engine|Y4100D|LSY39S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1636|engine|Y4100D|LSY39S3-6|60	spec.insul		NEMA MG1, Class H
+them	1636|engine|Y4100D|LSY39S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1637|engine|Y4105D|LSY49S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1637|engine|Y4105D|LSY49S3-6|60	spec.speed		1800 [rpm]
+them	1637|engine|Y4105D|LSY49S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1637|engine|Y4105D|LSY49S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1637|engine|Y4105D|LSY49S3-6|60	spec.insul		NEMA MG1, Class H
+them	1637|engine|Y4105D|LSY49S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1638|engine|Y4102ZLD|LSY58S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1638|engine|Y4102ZLD|LSY58S3-6|60	spec.speed		1800 [rpm]
+them	1638|engine|Y4102ZLD|LSY58S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1638|engine|Y4102ZLD|LSY58S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1638|engine|Y4102ZLD|LSY58S3-6|60	spec.insul		NEMA MG1, Class H
+them	1638|engine|Y4102ZLD|LSY58S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1639|engine|Y4105ZLD|LSY65S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1639|engine|Y4105ZLD|LSY65S3-6|60	spec.speed		1800 [rpm]
+them	1639|engine|Y4105ZLD|LSY65S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1639|engine|Y4105ZLD|LSY65S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1639|engine|Y4105ZLD|LSY65S3-6|60	spec.insul		NEMA MG1, Class H
+them	1639|engine|Y4105ZLD|LSY65S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1640|engine|YD4EZLD|LSY76S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1640|engine|YD4EZLD|LSY76S3-6|60	spec.speed		1800 [rpm]
+them	1640|engine|YD4EZLD|LSY76S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1640|engine|YD4EZLD|LSY76S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1640|engine|YD4EZLD|LSY76S3-6|60	spec.insul		NEMA MG1, Class H
+them	1640|engine|YD4EZLD|LSY76S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1641|engine|YD380D|LSY13S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1641|engine|YD380D|LSY13S3-6|60	spec.speed		1800 [rpm]
+them	1641|engine|YD380D|LSY13S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1641|engine|YD380D|LSY13S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1641|engine|YD380D|LSY13S3-6|60	spec.insul		NEMA MG1, Class H
+them	1641|engine|YD380D|LSY13S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1642|engine|YD385D|LSY14S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1642|engine|YD385D|LSY14S3-6|60	spec.speed		1800 [rpm]
+them	1642|engine|YD385D|LSY14S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1642|engine|YD385D|LSY14S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1642|engine|YD385D|LSY14S3-6|60	spec.insul		NEMA MG1, Class H
+them	1642|engine|YD385D|LSY14S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1643|engine|YD480D|LSY18S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1643|engine|YD480D|LSY18S3-6|60	spec.speed		1800 [rpm]
+them	1643|engine|YD480D|LSY18S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1643|engine|YD480D|LSY18S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1643|engine|YD480D|LSY18S3-6|60	spec.insul		NEMA MG1, Class H
+them	1643|engine|YD480D|LSY18S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1644|engine|YND485D|LSY21S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1644|engine|YND485D|LSY21S3-6|60	spec.speed		1800 [rpm]
+them	1644|engine|YND485D|LSY21S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1644|engine|YND485D|LSY21S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1644|engine|YND485D|LSY21S3-6|60	spec.insul		NEMA MG1, Class H
+them	1644|engine|YND485D|LSY21S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1645|engine|YND490D|LSY28S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1645|engine|YND490D|LSY28S3-6|60	spec.speed		1800 [rpm]
+them	1645|engine|YND490D|LSY28S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1645|engine|YND490D|LSY28S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1645|engine|YND490D|LSY28S3-6|60	spec.insul		NEMA MG1, Class H
+them	1645|engine|YND490D|LSY28S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1646|engine|Y495D|LSY33S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1646|engine|Y495D|LSY33S3-6|60	spec.speed		1800 [rpm]
+them	1646|engine|Y495D|LSY33S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1646|engine|Y495D|LSY33S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1646|engine|Y495D|LSY33S3-6|60	spec.insul		NEMA MG1, Class H
+them	1646|engine|Y495D|LSY33S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1647|engine|Y4110ZLD|LSY97S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1647|engine|Y4110ZLD|LSY97S3-6|60	spec.speed		1800 [rpm]
+them	1647|engine|Y4110ZLD|LSY97S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1647|engine|Y4110ZLD|LSY97S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1647|engine|Y4110ZLD|LSY97S3-6|60	spec.insul		NEMA MG1, Class H
+them	1647|engine|Y4110ZLD|LSY97S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1648|engine|12V4000G63|LSM2000S3|50	spec.fuel		384.05 [L/H]
+them	1648|engine|12V4000G63|LSM2000S3|50	spec.fuel75		289.54 [L/H]
+them	1648|engine|12V4000G63|LSM2000S3|50	spec.fuel50		200.03 [L/H]
+them	1648|engine|12V4000G63|LSM2000S3|50	spec.voltage		230/400 [V]
+them	1648|engine|12V4000G63|LSM2000S3|50	spec.speed		1500 [rpm]
+them	1648|engine|12V4000G63|LSM2000S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1648|engine|12V4000G63|LSM2000S3|50	spec.avr		Solid-State, Volts/Hz
+them	1648|engine|12V4000G63|LSM2000S3|50	spec.insul		NEMA MG1, Class H
+them	1648|engine|12V4000G63|LSM2000S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1649|engine|16V4000G63|LSM2500S3|50	spec.fuel		471.66 [L/H]
+them	1649|engine|16V4000G63|LSM2500S3|50	spec.fuel75		357.49 [L/H]
+them	1649|engine|16V4000G63|LSM2500S3|50	spec.fuel50		250.80 [L/H]
+them	1649|engine|16V4000G63|LSM2500S3|50	spec.voltage		230/400 [V]
+them	1649|engine|16V4000G63|LSM2500S3|50	spec.speed		1500 [rpm]
+them	1649|engine|16V4000G63|LSM2500S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1649|engine|16V4000G63|LSM2500S3|50	spec.avr		Solid-State, Volts/Hz
+them	1649|engine|16V4000G63|LSM2500S3|50	spec.insul		NEMA MG1, Class H
+them	1649|engine|16V4000G63|LSM2500S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1650|engine|20V4000G63L|LSM3300S3|50	spec.fuel		631.55 [L/H]
+them	1650|engine|20V4000G63L|LSM3300S3|50	spec.fuel75		473.66 [L/H]
+them	1650|engine|20V4000G63L|LSM3300S3|50	spec.fuel50		328.93 [L/H]
+them	1650|engine|20V4000G63L|LSM3300S3|50	spec.voltage		230/400 [V]
+them	1650|engine|20V4000G63L|LSM3300S3|50	spec.speed		1500 [rpm]
+them	1650|engine|20V4000G63L|LSM3300S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1650|engine|20V4000G63L|LSM3300S3|50	spec.avr		Solid-State, Volts/Hz
+them	1650|engine|20V4000G63L|LSM3300S3|50	spec.insul		NEMA MG1, Class H
+them	1650|engine|20V4000G63L|LSM3300S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1651|engine|18V2000G85|LSM1510S3-6|60	spec.fuel		302.13 [L/H]
+them	1651|engine|18V2000G85|LSM1510S3-6|60	spec.fuel75		233.25 [L/H]
+them	1651|engine|18V2000G85|LSM1510S3-6|60	spec.fuel50		158.50 [L/H]
+them	1651|engine|18V2000G85|LSM1510S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1651|engine|18V2000G85|LSM1510S3-6|60	spec.speed		1800 [rpm]
+them	1651|engine|18V2000G85|LSM1510S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1651|engine|18V2000G85|LSM1510S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1651|engine|18V2000G85|LSM1510S3-6|60	spec.insul		NEMA MG1, Class H
+them	1651|engine|18V2000G85|LSM1510S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1652|engine|P126TI-II|LSDS335S3|50	spec.fuel		63 [L/H]
+them	1652|engine|P126TI-II|LSDS335S3|50	spec.fuel75		47 [L/H]
+them	1652|engine|P126TI-II|LSDS335S3|50	spec.fuel50		31.3 [L/H]
+them	1652|engine|P126TI-II|LSDS335S3|50	spec.voltage		230/400 [V]
+them	1652|engine|P126TI-II|LSDS335S3|50	spec.speed		1500 [rpm]
+them	1652|engine|P126TI-II|LSDS335S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1652|engine|P126TI-II|LSDS335S3|50	spec.avr		Solid-State, Volts/Hz
+them	1652|engine|P126TI-II|LSDS335S3|50	spec.insul		NEMA MG1, Class H
+them	1652|engine|P126TI-II|LSDS335S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1653|engine|DP180LB|LSDS705S3|50	spec.fuel		136.4 [L/H]
+them	1653|engine|DP180LB|LSDS705S3|50	spec.fuel75		103.8 [L/H]
+them	1653|engine|DP180LB|LSDS705S3|50	spec.fuel50		71.2 [L/H]
+them	1653|engine|DP180LB|LSDS705S3|50	spec.voltage		230/400 [V]
+them	1653|engine|DP180LB|LSDS705S3|50	spec.speed		1500 [rpm]
+them	1653|engine|DP180LB|LSDS705S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1653|engine|DP180LB|LSDS705S3|50	spec.avr		Solid-State, Volts/Hz
+them	1653|engine|DP180LB|LSDS705S3|50	spec.insul		NEMA MG1, Class H
+them	1653|engine|DP180LB|LSDS705S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1654|engine|TAD1342GE|LSV385S3|50	spec.fuel		73 [L/H]
+them	1654|engine|TAD1342GE|LSV385S3|50	spec.fuel75		56 [L/H]
+them	1654|engine|TAD1342GE|LSV385S3|50	spec.fuel50		39 [L/H]
+them	1654|engine|TAD1342GE|LSV385S3|50	spec.voltage		230/400 [V]
+them	1654|engine|TAD1342GE|LSV385S3|50	spec.speed		1500 [rpm]
+them	1654|engine|TAD1342GE|LSV385S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1654|engine|TAD1342GE|LSV385S3|50	spec.avr		Solid-State, Volts/Hz
+them	1654|engine|TAD1342GE|LSV385S3|50	spec.insul		NEMA MG1, Class H
+them	1654|engine|TAD1342GE|LSV385S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1655|engine|TAD1343GE|LSV415S3|50	spec.fuel		79 [L/H]
+them	1655|engine|TAD1343GE|LSV415S3|50	spec.fuel75		60 [L/H]
+them	1655|engine|TAD1343GE|LSV415S3|50	spec.fuel50		41 [L/H]
+them	1655|engine|TAD1343GE|LSV415S3|50	spec.voltage		230/400 [V]
+them	1655|engine|TAD1343GE|LSV415S3|50	spec.speed		1500 [rpm]
+them	1655|engine|TAD1343GE|LSV415S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1655|engine|TAD1343GE|LSV415S3|50	spec.avr		Solid-State, Volts/Hz
+them	1655|engine|TAD1343GE|LSV415S3|50	spec.insul		NEMA MG1, Class H
+them	1655|engine|TAD1343GE|LSV415S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1656|engine|TAD1344GE|LSV450S3|50	spec.fuel		87 [L/H]
+them	1656|engine|TAD1344GE|LSV450S3|50	spec.fuel75		66 [L/H]
+them	1656|engine|TAD1344GE|LSV450S3|50	spec.fuel50		45 [L/H]
+them	1656|engine|TAD1344GE|LSV450S3|50	spec.voltage		230/400 [V]
+them	1656|engine|TAD1344GE|LSV450S3|50	spec.speed		1500 [rpm]
+them	1656|engine|TAD1344GE|LSV450S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1656|engine|TAD1344GE|LSV450S3|50	spec.avr		Solid-State, Volts/Hz
+them	1656|engine|TAD1344GE|LSV450S3|50	spec.insul		NEMA MG1, Class H
+them	1656|engine|TAD1344GE|LSV450S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1657|engine|TAD1345GE|LSV505S3|50	spec.fuel		97 [L/H]
+them	1657|engine|TAD1345GE|LSV505S3|50	spec.fuel75		73 [L/H]
+them	1657|engine|TAD1345GE|LSV505S3|50	spec.fuel50		49 [L/H]
+them	1657|engine|TAD1345GE|LSV505S3|50	spec.voltage		230/400 [V]
+them	1657|engine|TAD1345GE|LSV505S3|50	spec.speed		1500 [rpm]
+them	1657|engine|TAD1345GE|LSV505S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1657|engine|TAD1345GE|LSV505S3|50	spec.avr		Solid-State, Volts/Hz
+them	1657|engine|TAD1345GE|LSV505S3|50	spec.insul		NEMA MG1, Class H
+them	1657|engine|TAD1345GE|LSV505S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1658|engine|TAD1641GE|LSV550S3|50	spec.fuel		109 [L/H]
+them	1658|engine|TAD1641GE|LSV550S3|50	spec.fuel75		80 [L/H]
+them	1658|engine|TAD1641GE|LSV550S3|50	spec.fuel50		54 [L/H]
+them	1658|engine|TAD1641GE|LSV550S3|50	spec.voltage		230/400 [V]
+them	1658|engine|TAD1641GE|LSV550S3|50	spec.speed		1500 [rpm]
+them	1658|engine|TAD1641GE|LSV550S3|50	spec.excit		Brushless, Permanent-Magnet,
+them	1658|engine|TAD1641GE|LSV550S3|50	spec.avr		Solid-State, Volts/Hz
+them	1658|engine|TAD1641GE|LSV550S3|50	spec.insul		NEMA MG1, Class H
+them	1658|engine|TAD1641GE|LSV550S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+them	1659|engine|P126TI|LSDS350S3-6|60	spec.fuel		70 [L/H]
+them	1659|engine|P126TI|LSDS350S3-6|60	spec.fuel75		52 [L/H]
+them	1659|engine|P126TI|LSDS350S3-6|60	spec.fuel50		36 [L/H]
+them	1659|engine|P126TI|LSDS350S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1659|engine|P126TI|LSDS350S3-6|60	spec.speed		1800 [rpm]
+them	1659|engine|P126TI|LSDS350S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1659|engine|P126TI|LSDS350S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1659|engine|P126TI|LSDS350S3-6|60	spec.insul		NEMA MG1, Class H
+them	1659|engine|P126TI|LSDS350S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1660|engine|TAD1343GE|LSV455S3-6|60	spec.fuel		90 [L/H]
+them	1660|engine|TAD1343GE|LSV455S3-6|60	spec.fuel75		67 [L/H]
+them	1660|engine|TAD1343GE|LSV455S3-6|60	spec.fuel50		46 [L/H]
+them	1660|engine|TAD1343GE|LSV455S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1660|engine|TAD1343GE|LSV455S3-6|60	spec.speed		1800 [rpm]
+them	1660|engine|TAD1343GE|LSV455S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1660|engine|TAD1343GE|LSV455S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1660|engine|TAD1343GE|LSV455S3-6|60	spec.insul		NEMA MG1, Class H
+them	1660|engine|TAD1343GE|LSV455S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1661|engine|TAD1353GE|LSV500S3-6E|60	spec.fuel		100 [L/H]
+them	1661|engine|TAD1353GE|LSV500S3-6E|60	spec.fuel75		78 [L/H]
+them	1661|engine|TAD1353GE|LSV500S3-6E|60	spec.fuel50		54 [L/H]
+them	1661|engine|TAD1353GE|LSV500S3-6E|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1661|engine|TAD1353GE|LSV500S3-6E|60	spec.speed		1800 [rpm]
+them	1661|engine|TAD1353GE|LSV500S3-6E|60	spec.excit		Brushless, Permanent-Magnet,
+them	1661|engine|TAD1353GE|LSV500S3-6E|60	spec.avr		Solid-State, Volts/Hz
+them	1661|engine|TAD1353GE|LSV500S3-6E|60	spec.insul		NEMA MG1, Class H
+them	1661|engine|TAD1353GE|LSV500S3-6E|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1662|engine|TAD1344GE|LSV510S3-6|60	spec.fuel		100 [L/H]
+them	1662|engine|TAD1344GE|LSV510S3-6|60	spec.fuel75		74 [L/H]
+them	1662|engine|TAD1344GE|LSV510S3-6|60	spec.fuel50		51 [L/H]
+them	1662|engine|TAD1344GE|LSV510S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1662|engine|TAD1344GE|LSV510S3-6|60	spec.speed		1800 [rpm]
+them	1662|engine|TAD1344GE|LSV510S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1662|engine|TAD1344GE|LSV510S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1662|engine|TAD1344GE|LSV510S3-6|60	spec.insul		NEMA MG1, Class H
+them	1662|engine|TAD1344GE|LSV510S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1663|engine|TAD1641GE|LSV630S3-6|60	spec.fuel		127 [L/H]
+them	1663|engine|TAD1641GE|LSV630S3-6|60	spec.fuel75		93 [L/H]
+them	1663|engine|TAD1641GE|LSV630S3-6|60	spec.fuel50		63 [L/H]
+them	1663|engine|TAD1641GE|LSV630S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1663|engine|TAD1641GE|LSV630S3-6|60	spec.speed		1800 [rpm]
+them	1663|engine|TAD1641GE|LSV630S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1663|engine|TAD1641GE|LSV630S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1663|engine|TAD1641GE|LSV630S3-6|60	spec.insul		NEMA MG1, Class H
+them	1663|engine|TAD1641GE|LSV630S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1664|engine|TAD1642GE|LSV700S3-6|60	spec.fuel		141 [L/H]
+them	1664|engine|TAD1642GE|LSV700S3-6|60	spec.fuel75		102 [L/H]
+them	1664|engine|TAD1642GE|LSV700S3-6|60	spec.fuel50		69 [L/H]
+them	1664|engine|TAD1642GE|LSV700S3-6|60	spec.voltage		208/120; 220/127; 416/240; [V]
+them	1664|engine|TAD1642GE|LSV700S3-6|60	spec.speed		1800 [rpm]
+them	1664|engine|TAD1642GE|LSV700S3-6|60	spec.excit		Brushless, Permanent-Magnet,
+them	1664|engine|TAD1642GE|LSV700S3-6|60	spec.avr		Solid-State, Volts/Hz
+them	1664|engine|TAD1642GE|LSV700S3-6|60	spec.insul		NEMA MG1, Class H
+them	1664|engine|TAD1642GE|LSV700S3-6|60	spec.vreg		3-Phase Sensing, ±0.25%
+them	1665|engine|TWD1653GE|LSV715S3-E|50	power.standby.kVA		715
+them	1665|engine|TWD1653GE|LSV715S3-E|50	power.standby.kW		572
+them	1665|engine|TWD1653GE|LSV715S3-E|50	power.prime.kVA		650
+them	1665|engine|TWD1653GE|LSV715S3-E|50	power.prime.kW		520
+them	1665|engine|TWD1653GE|LSV715S3-E|50	spec.fuel		139 [L/H]
+them	1665|engine|TWD1653GE|LSV715S3-E|50	spec.fuel75		106 [L/H]
+them	1665|engine|TWD1653GE|LSV715S3-E|50	spec.fuel50		70 [L/H]
+them	1665|engine|TWD1653GE|LSV715S3-E|50	spec.voltage		230/400 [V]
+them	1665|engine|TWD1653GE|LSV715S3-E|50	spec.speed		1500 [rpm]
+them	1665|engine|TWD1653GE|LSV715S3-E|50	spec.excit		Brushless, Permanent-Magnet,
+them	1665|engine|TWD1653GE|LSV715S3-E|50	spec.avr		Solid-State, Volts/Hz
+them	1665|engine|TWD1653GE|LSV715S3-E|50	spec.insul		NEMA MG1, Class H
+them	1665|engine|TWD1653GE|LSV715S3-E|50	spec.vreg		3-Phase Sensing, ±0.25%
+ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50			{"power.standby.kVA":"55","power.standby.kW":"44","power.prime.kVA":"50","power.prime.kW":"40","makes":"Cummins","spec.cyl":"4 cylinder Diesel L type","spec.bore":"102*120 [mm]","spec.disp":"3.9 [L]","spec.compr":"17.3:1","spec.oil":"10.9 [L]","spec.fuel":"12.9 [L/H]","spec.fuel75":"10 [L/H]","spec.fuel50":"7 [L/H]","spec.voltage":"230/400 [V]","spec.speed":"1500 [rpm]","spec.excit":"Brushless, Permanent-Magnet,","spec.avr":"Solid-State, Volts/Hz","spec.insul":"NEMA MG1, Class H","spec.vreg":"3-Phase Sensing, ±0.25%"}
+o-ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50	power.standby.kVA		55
+o-ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50	power.standby.kW		44
+o-ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50	power.prime.kVA		50
+o-ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50	power.prime.kW		40
+o-ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50	makes		Cummins
+o-ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50	spec.cyl		4 cylinder Diesel L type
+o-ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50	spec.bore		102*120 [mm]
+o-ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50	spec.disp		3.9 [L]
+o-ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50	spec.compr		17.3:1
+o-ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50	spec.oil		10.9 [L]
+o-ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50	spec.fuel		12.9 [L/H]
+o-ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50	spec.fuel75		10 [L/H]
+o-ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50	spec.fuel50		7 [L/H]
+o-ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50	spec.voltage		230/400 [V]
+o-ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50	spec.speed		1500 [rpm]
+o-ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50	spec.excit		Brushless, Permanent-Magnet,
+o-ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50	spec.avr		Solid-State, Volts/Hz
+o-ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50	spec.insul		NEMA MG1, Class H
+o-ban-ghi-them	1666|engine|4BTA3.9-G2|LSC55S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50			{"power.standby.kVA":"17","power.standby.kW":"13","power.prime.kVA":"15","power.prime.kW":"12","makes":"Perkins","spec.cyl":"3 cylinder Diesel L type","spec.bore":"84*90 [mm]","spec.disp":"1.496 [L]","spec.compr":"22.5:1","spec.oil":"6 [L]","spec.fuel":"4.3 [L/H]","spec.fuel75":"3.11 [L/H]","spec.fuel50":"2.24 [L/H]","spec.voltage":"230/400 [V]","spec.speed":"1500 [rpm]","spec.excit":"Brushless, Permanent-Magnet,","spec.avr":"Solid-State, Volts/Hz","spec.insul":"NEMA MG1, Class H","spec.vreg":"3-Phase Sensing, ±0.25%"}
+o-ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50	power.standby.kVA		17
+o-ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50	power.standby.kW		13
+o-ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50	power.prime.kVA		15
+o-ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50	power.prime.kW		12
+o-ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50	makes		Perkins
+o-ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50	spec.cyl		3 cylinder Diesel L type
+o-ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50	spec.bore		84*90 [mm]
+o-ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50	spec.disp		1.496 [L]
+o-ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50	spec.compr		22.5:1
+o-ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50	spec.oil		6 [L]
+o-ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50	spec.fuel		4.3 [L/H]
+o-ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50	spec.fuel75		3.11 [L/H]
+o-ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50	spec.fuel50		2.24 [L/H]
+o-ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50	spec.voltage		230/400 [V]
+o-ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50	spec.speed		1500 [rpm]
+o-ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50	spec.excit		Brushless, Permanent-Magnet,
+o-ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50	spec.avr		Solid-State, Volts/Hz
+o-ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50	spec.insul		NEMA MG1, Class H
+o-ban-ghi-them	1667|engine|403A-15G2|LSP16S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50			{"power.standby.kVA":"170","power.standby.kW":"136","power.prime.kVA":"155","power.prime.kW":"124","makes":"Cummins","spec.cyl":"6 cylinder Diesel L type","spec.bore":"102*120 [mm]","spec.disp":"5.9 [L]","spec.compr":"17.3:1","spec.oil":"16.4 [L]","spec.fuel":"34 [L/H]","spec.fuel75":"26 [L/H]","spec.fuel50":"17 [L/H]","spec.voltage":"230/400 [V]","spec.speed":"1500 [rpm]","spec.excit":"Brushless, Permanent-Magnet,","spec.avr":"Solid-State, Volts/Hz","spec.insul":"NEMA MG1, Class H","spec.vreg":"3-Phase Sensing, ±0.25%"}
+o-ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50	power.standby.kVA		170
+o-ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50	power.standby.kW		136
+o-ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50	power.prime.kVA		155
+o-ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50	power.prime.kW		124
+o-ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50	makes		Cummins
+o-ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50	spec.cyl		6 cylinder Diesel L type
+o-ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50	spec.bore		102*120 [mm]
+o-ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50	spec.disp		5.9 [L]
+o-ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50	spec.compr		17.3:1
+o-ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50	spec.oil		16.4 [L]
+o-ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50	spec.fuel		34 [L/H]
+o-ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50	spec.fuel75		26 [L/H]
+o-ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50	spec.fuel50		17 [L/H]
+o-ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50	spec.voltage		230/400 [V]
+o-ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50	spec.speed		1500 [rpm]
+o-ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50	spec.excit		Brushless, Permanent-Magnet,
+o-ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50	spec.avr		Solid-State, Volts/Hz
+o-ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50	spec.insul		NEMA MG1, Class H
+o-ban-ghi-them	1668|engine|6BTAA5.9-G12|LSC170S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50			{"power.standby.kVA":"715","power.standby.kW":"572","power.prime.kVA":"650","power.prime.kW":"520","makes":"Cummins","spec.cyl":"6 cylinder Diesel L type","spec.bore":"159*159 [mm]","spec.disp":"18.9 [L]","spec.compr":"15.0:1","spec.oil":"84.4 [L]","spec.fuel":"145 [L/H]","spec.fuel75":"111 [L/H]","spec.fuel50":"79 [L/H]","spec.voltage":"230/400 [V]","spec.speed":"1500 [rpm]","spec.excit":"Brushless, Permanent-Magnet,","spec.avr":"Solid-State, Volts/Hz","spec.insul":"NEMA MG1, Class H","spec.vreg":"3-Phase Sensing, ±0.25%"}
+o-ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50	power.standby.kVA		715
+o-ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50	power.standby.kW		572
+o-ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50	power.prime.kVA		650
+o-ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50	power.prime.kW		520
+o-ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50	makes		Cummins
+o-ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50	spec.cyl		6 cylinder Diesel L type
+o-ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50	spec.bore		159*159 [mm]
+o-ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50	spec.disp		18.9 [L]
+o-ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50	spec.compr		15.0:1
+o-ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50	spec.oil		84.4 [L]
+o-ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50	spec.fuel		145 [L/H]
+o-ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50	spec.fuel75		111 [L/H]
+o-ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50	spec.fuel50		79 [L/H]
+o-ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50	spec.voltage		230/400 [V]
+o-ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50	spec.speed		1500 [rpm]
+o-ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50	spec.excit		Brushless, Permanent-Magnet,
+o-ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50	spec.avr		Solid-State, Volts/Hz
+o-ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50	spec.insul		NEMA MG1, Class H
+o-ban-ghi-them	1669|engine|QSK19-G4|LSC715S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50			{"power.standby.kVA":"110","power.standby.kW":"88","power.prime.kVA":"100","power.prime.kW":"80","makes":"Perkins","spec.cyl":"4 cylinder Diesel L type","spec.bore":"105*127 [mm]","spec.disp":"4.4 [L]","spec.compr":"18.23:1","spec.oil":"8 [L]","spec.fuel":"22.6 [L/H]","spec.fuel75":"17.1 [L/H]","spec.fuel50":"11.8 [L/H]","spec.voltage":"230/400 [V]","spec.speed":"1500 [rpm]","spec.excit":"Brushless, Permanent-Magnet,","spec.avr":"Solid-State, Volts/Hz","spec.insul":"NEMA MG1, Class H","spec.vreg":"3-Phase Sensing, ±0.25%"}
+o-ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50	power.standby.kVA		110
+o-ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50	power.standby.kW		88
+o-ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50	power.prime.kVA		100
+o-ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50	power.prime.kW		80
+o-ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50	makes		Perkins
+o-ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50	spec.cyl		4 cylinder Diesel L type
+o-ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50	spec.bore		105*127 [mm]
+o-ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50	spec.disp		4.4 [L]
+o-ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50	spec.compr		18.23:1
+o-ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50	spec.oil		8 [L]
+o-ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50	spec.fuel		22.6 [L/H]
+o-ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50	spec.fuel75		17.1 [L/H]
+o-ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50	spec.fuel50		11.8 [L/H]
+o-ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50	spec.voltage		230/400 [V]
+o-ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50	spec.speed		1500 [rpm]
+o-ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50	spec.excit		Brushless, Permanent-Magnet,
+o-ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50	spec.avr		Solid-State, Volts/Hz
+o-ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50	spec.insul		NEMA MG1, Class H
+o-ban-ghi-them	1670|engine|1104C-44TAG2|LSP110S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50			{"power.standby.kVA":"148","power.standby.kW":"118","power.prime.kVA":"135","power.prime.kW":"108","makes":"Perkins","spec.cyl":"6 cylinder Diesel L type","spec.bore":"105*135 [mm]","spec.disp":"7.01 [L]","spec.compr":"18.2:1","spec.oil":"18 [L]","spec.fuel":"30.3 [L/H]","spec.fuel75":"22.7 [L/H]","spec.fuel50":"15.9 [L/H]","spec.voltage":"230/400 [V]","spec.speed":"1500 [rpm]","spec.excit":"Brushless, Permanent-Magnet,","spec.avr":"Solid-State, Volts/Hz","spec.insul":"NEMA MG1, Class H","spec.vreg":"3-Phase Sensing, ±0.25%"}
+o-ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50	power.standby.kVA		148
+o-ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50	power.standby.kW		118
+o-ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50	power.prime.kVA		135
+o-ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50	power.prime.kW		108
+o-ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50	makes		Perkins
+o-ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50	spec.cyl		6 cylinder Diesel L type
+o-ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50	spec.bore		105*135 [mm]
+o-ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50	spec.disp		7.01 [L]
+o-ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50	spec.compr		18.2:1
+o-ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50	spec.oil		18 [L]
+o-ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50	spec.fuel		30.3 [L/H]
+o-ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50	spec.fuel75		22.7 [L/H]
+o-ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50	spec.fuel50		15.9 [L/H]
+o-ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50	spec.voltage		230/400 [V]
+o-ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50	spec.speed		1500 [rpm]
+o-ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50	spec.excit		Brushless, Permanent-Magnet,
+o-ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50	spec.avr		Solid-State, Volts/Hz
+o-ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50	spec.insul		NEMA MG1, Class H
+o-ban-ghi-them	1671|engine|1106A-70TG1|LSP150S3|50	spec.vreg		3-Phase Sensing, ±0.25%
+ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50			{"power.standby.kVA":"165","power.standby.kW":"132","power.prime.kVA":"150","power.prime.kW":"120","makes":"Perkins","spec.cyl":"6 cylinder Diesel L type","spec.bore":"105*135 [mm]","spec.disp":"7.01 [L]","spec.compr":"18.2:1","spec.oil":"18 [L]","spec.fuel":"33.4 [L/H]","spec.fuel75":"24.7 [L/H]","spec.fuel50":"16.4 [L/H]","spec.voltage":"230/400 [V]","spec.speed":"1500 [rpm]","spec.excit":"Brushless, Permanent-Magnet,","spec.avr":"Solid-State, Volts/Hz","spec.insul":"NEMA MG1, Class H","spec.vreg":"3-Phase Sensing, ±0.25%"}
+o-ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50	power.standby.kVA		165
+o-ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50	power.standby.kW		132
+o-ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50	power.prime.kVA		150
+o-ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50	power.prime.kW		120
+o-ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50	makes		Perkins
+o-ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50	spec.cyl		6 cylinder Diesel L type
+o-ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50	spec.bore		105*135 [mm]
+o-ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50	spec.disp		7.01 [L]
+o-ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50	spec.compr		18.2:1
+o-ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50	spec.oil		18 [L]
+o-ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50	spec.fuel		33.4 [L/H]
+o-ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50	spec.fuel75		24.7 [L/H]
+o-ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50	spec.fuel50		16.4 [L/H]
+o-ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50	spec.voltage		230/400 [V]
+o-ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50	spec.speed		1500 [rpm]
+o-ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50	spec.excit		Brushless, Permanent-Magnet,
+o-ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50	spec.avr		Solid-State, Volts/Hz
+o-ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50	spec.insul		NEMA MG1, Class H
+o-ban-ghi-them	1672|engine|1106A-70TAG2|LSP165S3|50	spec.vreg		3-Phase Sensing, ±0.25%
