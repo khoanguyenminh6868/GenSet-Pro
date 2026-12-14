@@ -2,8 +2,10 @@
 
 Tệp do `cong-cu/cau-hoi.mjs` gộp từ `cau-hoi/*.md`, đừng sửa tay.
 
-## Chưa hỏi Khoa (0)
-- (không có)
+## Chưa hỏi Khoa (3)
+- soat-1709-1710 · C1 | chặn: không chặn | Nguồn Perkins 403D15G ghi "Gross bhp" (4 mục, 1 động cơ); màn in "16,4 HP" (cùng như trước PR): in "HP" hay in đúng chữ "bhp"? | giữ "HP" (brief chỉ liệt kê kW / kWm / HP / PS); nếu Khoa muốn đúng chữ thì thêm cờ đơn vị "bhp" cho đúng 1 động cơ ở PR riêng
+- soat-1709-1710 · C2 | chặn: không chặn | Ghi chú của bot khi chấm "NCC khác ghi…" (`stdOtherFmt` trong config-bot.mjs) in cứng "kWm" cho mọi số công suất cơ, trong khi màn (sau #1710) in "kW" hay "kWm" theo nguồn: có đồng bộ chữ ghi chú không? | đồng bộ ở PR riêng sau merge (chỉ đổi chữ ghi chú, dùng `unit` của mục; không đổi điểm / top 30)
+- soat-1709-1710 · C3 | chặn: không chặn | Luật "mục không đọc được thì hiện chữ nguồn nguyên văn" của #1709 đọc `raw`, nhưng API specstd không gửi `raw` (KEEP) nên mã này chưa chạy được đầu-cuối (hiện 0 ca): thêm `raw` vào API khi có ca thật hay bỏ phần mã? | giữ nguyên, ghi vào web/CLAUDE.md "cần thêm raw vào KEEP của api/specstd.js trước khi dựa vào luật này"
 
 ## Đã hỏi, chờ Khoa đáp (13)
 - comap-mo-dun · C1 | không chặn | ComAp: kết luận manual đã nạp không ghi số khe cắm mô-đun của InteliLite 4 / InteliGen4 200 / InteliGen 500 G2, nên cấu hình cần cùng lúc CM-RS232-485 với CM2-4G-GPS hoặc CM3-Ethernet đang tính "cần xác nhận" (10 / 264 gói nêu truyền thông vì thế chọn InteliSys Gas / InteliNano AMF5 / InteliGen 500 G2 thay InteliLite 4 AMF25). Có đọc lại manual để nạp số khe không? | Đề xuất: đọc lại phần khe cắm của các manual đã có, nạp thành kết luận (lời mình + trang), rồi cho đạt cả hai khi không vượt số khe.
@@ -20,5 +22,7 @@ Tệp do `cong-cu/cau-hoi.mjs` gộp từ `cau-hoi/*.md`, đừng sửa tay.
 - web-dot-6-supermaly-61 · C5 | không chặn | supermaly n181 / n182 (tổ máy chính SP70GFS / SP42GFS, trang ghi "Fuel Grade：(standard)0#light diesel oil"): mở bộ đọc hai cặp nhãn thì cho bản ghi đầu phát UC224E / BC184H nhiên liệu diesel, trong khi acepow-fuan n251 đọc cùng hai mã là khí (tên trang) → test bất biến fuel-p1-p2 (một khoá một nhiên liệu) đỏ. Nên: (a) để n181 / n182 chưa mở (đang làm, như #1667), (b) mở và cho bất biến miễn khoá ĐẦU PHÁT (đầu phát dùng chung tổ máy diesel và khí), hay (c) mở và bỏ riêng nhiên liệu của hai bản ghi đầu phát? | (b): bất biến chỉ có nghĩa với động cơ; đầu phát không có nhiên liệu riêng — PR riêng, đo top 30.
 - web-dot-6-supermaly-61 · C6 | không chặn | supermaly khối tổ máy liên quan không có dòng "Power：…" của tổ máy (vd. n109 / n117 "Genset Model：SN700GFS" rồi "Model: DP180LB / Power: 636.25KVA"; n128 / n176 / n185 / n188 "SP880GFS … Power: 881.25KVA") thì bộ đọc lấy công suất ĐỘNG CƠ làm công suất tổ máy (rated 636.25 / 881.25 kVA; tổ máy chính cùng tên ghi 625 kVA). Có từ trước PR này (#1667). Sửa không? | Có, việc riêng: ở supermaly, "Power:" đứng sau "Model:" động cơ là của động cơ, không làm công suất tổ máy (danh sách tường minh NCC), liệt kê mọi bản ghi đổi.
 
-## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (0)
-- (không có)
+## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (3)
+- nghiem-thu/soat-1709-1710.md
+- trang-thai/perkins-87.md
+- trang-thai/soat-1709-1710.md

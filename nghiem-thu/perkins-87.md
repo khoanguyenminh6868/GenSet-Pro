@@ -10,7 +10,7 @@
 | `verify` | 438 bản ghi, 0 lỗi | trước khi gộp main; đang chạy lại |
 | spec-diff | Perkins 278 → 278 theo nội dung, 0 mất, 0 thêm; đảo vai 0 | trước khi gộp main lần này |
 | Cờ tờ hãng | 63 dòng đổi cờ, toàn Perkins; hãng khác 0 | trước khi gộp main lần này |
-| Top 30 | **CHƯA CÓ** | đang đo, gốc `3be7163e6` ↔ nhánh `5c05463f0` |
+| Top 30 | **CHƯA CÓ** | phiên cloud đo, gốc `3be7163e6` ↔ nhánh `5c05463f0` |
 
 - Lượt đo trước dừng ở 432 / 992 gói của bên gốc, bỏ vì main đổi. Không có số nào dùng được từ lượt đó.
 - Câu chờ Khoa: không có câu nào chặn. Một câu không chặn ở `cau-hoi/perkins-87.md` (tờ 5006A, 5006AC, 5008A, 5008AC có dấu chìm "Provisional").
