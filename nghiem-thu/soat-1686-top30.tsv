@@ -1,0 +1,31 @@
+goi	loai	giai_thich	khoa
+IB2200032133#0	-	dòng cũ n4003–4008 thêm ô Cylinders / Displacement / Governor (chữ dòng dài thêm)	koten-power|6M21G550/5|||KB500D5|400|500|440|550|6M21G550/5|
+IB2200032133#0	+	dòng cũ n4003–4008 thêm ô Cylinders / Displacement / Governor (chữ dòng dài thêm)	koten-power|6M21G550/5|||KB500D5|400|500|440|550|6M21G550/5||6|1254|ECU|
+IB2200082109#0	-	hai bản ghi koten cùng động cơ, cùng điểm: đổi bản đại diện do thứ tự bảng (35 bảng tờ n1002–1048 bị dời lên trước n4001)	koten-power|YM6S4LD|||KY250D5|200|250|220|275|YM6S4LD|
+IB2200082109#0	+	hai bản ghi koten cùng động cơ, cùng điểm: đổi bản đại diện do thứ tự bảng (35 bảng tờ n1002–1048 bị dời lên trước n4001)	koten-power|YM6S4LD||KDY250/S
+IB2200083057#0	-	dòng cũ n4003–4008 thêm ô Cylinders / Displacement / Governor (chữ dòng dài thêm)	koten-power|6M21G550/5|||KB500D5|400|500|440|550|6M21G550/5|
+IB2200083057#0	-	dòng cũ n4003–4008 thêm ô Cylinders / Displacement / Governor (chữ dòng dài thêm)	koten-power|6KTAA25G311|||KS550D6|440|550|484|605|6KTAA25G311|
+IB2200083057#0	-	dòng cũ n4003–4008 thêm ô Cylinders / Displacement / Governor (chữ dòng dài thêm)	koten-power|6KTAA25G310|||KS550D5|440|550|484|605|6KTAA25G310|
+IB2200083057#0	+	dòng cũ n4003–4008 thêm ô Cylinders / Displacement / Governor (chữ dòng dài thêm)	koten-power|6M21G550/5|||KB500D5|400|500|440|550|6M21G550/5||6|1254|ECU|
+IB2200083057#0	+	dòng cũ n4003–4008 thêm ô Cylinders / Displacement / Governor (chữ dòng dài thêm)	koten-power|6KTAA25G311|||KS550D6|440|550|484|605|6KTAA25G311||6|252|ECU|
+IB2200083057#0	+	dòng cũ n4003–4008 thêm ô Cylinders / Displacement / Governor (chữ dòng dài thêm)	koten-power|6KTAA25G310|||KS550D5|440|550|484|605|6KTAA25G310||6||ECU|
+IB2200092179#0	-	hai bản ghi koten cùng động cơ, cùng điểm: đổi bản đại diện do thứ tự bảng (35 bảng tờ n1002–1048 bị dời lên trước n4001)	koten-power|YM6H4LD|||KY200D5|160|200|176|220|YM6H4LD|
+IB2200092179#0	-	hai bản ghi koten cùng động cơ, cùng điểm: đổi bản đại diện do thứ tự bảng (35 bảng tờ n1002–1048 bị dời lên trước n4001)	koten-power|YM6H4LFD|||KY225D5|180|225|200|250|YM6H4LFD|
+IB2200092179#0	+	hai bản ghi koten cùng động cơ, cùng điểm: đổi bản đại diện do thứ tự bảng (35 bảng tờ n1002–1048 bị dời lên trước n4001)	koten-power|YM6H4LD||KDY200/S
+IB2200092179#0	+	hai bản ghi koten cùng động cơ, cùng điểm: đổi bản đại diện do thứ tự bảng (35 bảng tờ n1002–1048 bị dời lên trước n4001)	koten-power|YM6H4LFD||KDY225/S
+IB2300092659#0	-	dòng cũ n4003–4008 thêm ô Cylinders / Displacement / Governor (chữ dòng dài thêm)	koten-power|6M21G550/5|||KB500D5|400|500|440|550|6M21G550/5|
+IB2300092659#0	+	dòng cũ n4003–4008 thêm ô Cylinders / Displacement / Governor (chữ dòng dài thêm)	koten-power|6M21G550/5|||KB500D5|400|500|440|550|6M21G550/5||6|1254|ECU|
+IB2300277166#0	-	dòng cũ n4003–4008 thêm ô Cylinders / Displacement / Governor (chữ dòng dài thêm)	koten-power|6HTAA65G23|||KS180D5|144|180|160|200|6HTAA65G23|
+IB2300277166#0	+	dòng cũ n4003–4008 thêm ô Cylinders / Displacement / Governor (chữ dòng dài thêm)	koten-power|6HTAA65G23|||KS180D5|144|180|160|200|6HTAA65G23||6|65|ELECTRONIC|
+IB2400303471#0	-	dòng cũ n4003–4008 thêm ô Cylinders / Displacement / Governor (chữ dòng dài thêm)	koten-power|6M11G135/6|||KB150D6|120|150|132|165|6M11G135/6|
+IB2400303471#0	+	dòng cũ n4003–4008 thêm ô Cylinders / Displacement / Governor (chữ dòng dài thêm)	koten-power|6M11G135/6|||KB150D6|120|150|132|165|6M11G135/6||6|675|ELECTRONIC|
+IB2400362458#0	-	dòng cũ KB60DS: header bảng thêm 3 cột nên chữ dòng dài thêm 3 ô TRỐNG (không thêm số)	koten-power|4M10G70/5|||KB60DS|48|60|53|66|4M10G70/5|
+IB2400362458#0	+	dòng cũ KB60DS: header bảng thêm 3 cột nên chữ dòng dài thêm 3 ô TRỐNG (không thêm số)	koten-power|4M10G70/5|||KB60DS|48|60|53|66|4M10G70/5|||||
+IB2400495407#0	-	dòng cũ KB60DS: header bảng thêm 3 cột nên chữ dòng dài thêm 3 ô TRỐNG (không thêm số)	koten-power|4M10G70/5|||KB60DS|48|60|53|66|4M10G70/5|
+IB2400495407#0	+	dòng cũ KB60DS: header bảng thêm 3 cột nên chữ dòng dài thêm 3 ô TRỐNG (không thêm số)	koten-power|4M10G70/5|||KB60DS|48|60|53|66|4M10G70/5|||||
+IB2500291421#0	-	dòng cũ n4003–4008 thêm ô Cylinders / Displacement / Governor (chữ dòng dài thêm)	koten-power|6KTAA25G311|||KS550D6|440|550|484|605|6KTAA25G311|
+IB2500291421#0	+	dòng cũ n4003–4008 thêm ô Cylinders / Displacement / Governor (chữ dòng dài thêm)	koten-power|6KTAA25G311|||KS550D6|440|550|484|605|6KTAA25G311||6|252|ECU|
+IB2500342833#0	-	dòng cũ KB60DS: header bảng thêm 3 cột nên chữ dòng dài thêm 3 ô TRỐNG (không thêm số)	koten-power|4M10G70/5|||KB60DS|48|60|53|66|4M10G70/5|
+IB2500342833#0	+	dòng cũ KB60DS: header bảng thêm 3 cột nên chữ dòng dài thêm 3 ô TRỐNG (không thêm số)	koten-power|4M10G70/5|||KB60DS|48|60|53|66|4M10G70/5|||||
+IB2600192365#0	-	dòng cũ n4003–4008 thêm ô Cylinders / Displacement / Governor (chữ dòng dài thêm)	koten-power|12M33G1650/5|||KB1500D5|1200|1500|1320|1650|12M33G1650/5|
+IB2600192365#0	+	dòng cũ n4003–4008 thêm ô Cylinders / Displacement / Governor (chữ dòng dài thêm)	koten-power|12M33G1650/5|||KB1500D5|1200|1500|1320|1650|12M33G1650/5||V12|392|ELECTRONIC|
