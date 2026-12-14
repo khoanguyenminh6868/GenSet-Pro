@@ -1,0 +1,12 @@
+import fs from "node:fs"; import path from "node:path"; import { pathToFileURL } from "node:url";
+const R = process.argv[2], OUT = process.argv[3], DOCS = process.argv[4];
+for (const f of ["conversions.js","catalog.js","spec-norm.js","spec-std.js","loc-dong-co.js"]) await import(pathToFileURL(path.join(R,"web",f)).href);
+const CAT = globalThis.GenbidCatalog, S = globalThis.GenbidSpecStd, L = globalThis.GenbidLocDongCo;
+const dir = path.join(R,"suppliers","cn");
+const list = fs.readdirSync(dir).filter(f=>f.endsWith(".json")).sort().map(f=>JSON.parse(fs.readFileSync(path.join(dir,f),"utf8"))).filter(s=>s&&s.status!=="incomplete");
+const built = CAT.build(list);
+const std = new Map(JSON.parse(fs.readFileSync(DOCS,"utf8")).docs.map(d=>[d.key,d.fields]));
+const groupsOf = (e) => { const f = std.get(e.key), out = (e.specs||[]).slice(); if (!f) return out;
+  for (const [name,g] of Object.entries(S.GROUPS)) { if (g.part!=="engine"||g.add) continue; const c = S.groupOf(name,f,String); if (!c) continue; const ng={key:g.catKey,std:c,values:c.values}, i=out.findIndex(x=>x.key===g.catKey); if (i>=0) out[i]=ng; else out.push(ng); } return out; };
+const keys = {}; for (const e of built.engines) keys[e.key] = L.withStd(L.keysOf(e), groupsOf(e));
+fs.writeFileSync(OUT, JSON.stringify(keys)); console.log(R, Object.keys(keys).length);
