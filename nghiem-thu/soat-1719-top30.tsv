@@ -1,0 +1,78 @@
+IB2200023019#0	keyOnly			droppedΔ=0	allΔ=0
+IB2200023806#0	keyOnly			droppedΔ=0	allΔ=0
+IB2200035894#0	keyOnly			droppedΔ=0	allΔ=0
+IB2200065469#0	setChange	koten-power|1104C44TAG2|274C||KP100D5 ## uleengen|CA6DF2D14D|274C||UX100GF	uleengen|1104C44TAG2|274C||GENERATOR ## rcg-power|4BTA39G13|TALA44D||RDC100D5S	droppedΔ=0	allΔ=0
+IB2200069185#0	setChange	koten-power|1106A70TAG3|274G||KP180DS5 ## jet-power|R6110ZLD|JET274F||GF165	jet-power|1106A70TAG3|UCI274G||P200 ## rise-power|CATC7.1|LC3114J||DE165E0	droppedΔ=0	allΔ=0
+IB2200073368#0	keyOnly			droppedΔ=0	allΔ=0
+IB2200075147#0	keyOnly			droppedΔ=0	allΔ=0
+IB2200107622#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300016900#1	keyOnly			droppedΔ=0	allΔ=0
+IB2300030889#0	order			droppedΔ=0	allΔ=0
+IB2300032459#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300046166#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300046166#1	keyOnly			droppedΔ=0	allΔ=1
+IB2300083611#0	setChange	koten-power|4110/125Z09D|||KF70D5 ## landtop-fuzhou|1104A44TG1(CHINA)|LTP224S52||LANDTOPPERKINSSERIES ## wintpower|YT4B2Z15|||WTYTO69	wintpower|N4105ZDS|WT224E||GENSETMODELNO ## kente-power|N4105ZDS|KT224E||KT2W65 ## kente-power|N4105ZDS|KT224D||KT2W70	droppedΔ=21	allΔ=-21
+IB2300088957#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300100562#2	keyOnly			droppedΔ=0	allΔ=0
+IB2300134577#1	keyOnly			droppedΔ=0	allΔ=0
+IB2300158982#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300162912#0	keyOnly			droppedΔ=0	allΔ=1
+IB2300163186#2	setChange	koten-power|1104C44TAG2|274C||KP100D5	westinpower|1104C44TAG2|UCI274C||MODEL	droppedΔ=0	allΔ=0
+IB2300163844#1	keyOnly			droppedΔ=0	allΔ=1
+IB2300165112#0	order			droppedΔ=0	allΔ=0
+IB2300165131#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300217161#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300234954#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300261152#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300273061#0	setChange	koten-power|1104C44TAG2|274C||KP100D5 ## uleengen|CA6DF2D14D|274C||UX100GF	uleengen|1104C44TAG2|274C||GENERATOR ## stone-power|6BTA59G2|UCI274D||SC113E5	droppedΔ=0	allΔ=0
+IB2300277166#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300280138#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300285436#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300288051#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300301452#0	keyOnly			droppedΔ=0	allΔ=1
+IB2300307198#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300321444#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300322971#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300329118#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300343208#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300347693#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300356147#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300359120#0	keyOnly			droppedΔ=0	allΔ=0
+IB2300389043#1	keyOnly			droppedΔ=0	allΔ=0
+IB2400032948#1	keyOnly			droppedΔ=0	allΔ=0
+IB2400037458#0	keyOnly			droppedΔ=0	allΔ=1
+IB2400043707#1	keyOnly			droppedΔ=0	allΔ=0
+IB2400062394#1	keyOnly			droppedΔ=0	allΔ=0
+IB2400167992#0	keyOnly			droppedΔ=0	allΔ=0
+IB2400184214#1	keyOnly			droppedΔ=0	allΔ=0
+IB2400218348#1	keyOnly			droppedΔ=0	allΔ=0
+IB2400233711#0	keyOnly			droppedΔ=0	allΔ=0
+IB2400257900#0	keyOnly			droppedΔ=0	allΔ=0
+IB2400265203#1	keyOnly			droppedΔ=0	allΔ=0
+IB2400337082#0	keyOnly			droppedΔ=0	allΔ=0
+IB2400342554#0	keyOnly			droppedΔ=0	allΔ=0
+IB2400344105#0	keyOnly			droppedΔ=0	allΔ=0
+IB2400362458#0	keyOnly			droppedΔ=0	allΔ=0
+IB2400438227#1	setChange	koten-power|1104C44TAG2|274C||KP100D5	westinpower|1104C44TAG2|UCI274C||MODEL	droppedΔ=0	allΔ=0
+IB2400495407#0	keyOnly			droppedΔ=0	allΔ=0
+IB2400509473#0	keyOnly			droppedΔ=0	allΔ=0
+IB2400536400#0	keyOnly			droppedΔ=0	allΔ=0
+IB2400546306#0	keyOnly			droppedΔ=0	allΔ=0
+IB2400560854#0	setChange	koten-power|1104C44TAG2|274C||KP100D5	kaihua-genset|1104C44TAG2|UCI274C1||MODEL:HC110GF	droppedΔ=0	allΔ=0
+IB2400595350#0	setChange	elitech-power|N4105DS42||MODEL:EPS50KFA3S|50KVA ## comappower|4TNV106T|||COM62 ## rise-power|CATC4.4|LC1514P||DE65E3	wintpower|N4105ZDS|WT224D||GENSETMODELNO ## kente-power|N4105ZDS|KT224D||KT2W55 ## kente-power|N4105ZDS|KT224E||KT2W65	droppedΔ=22	allΔ=-22
+IB2400614433#1	keyOnly			droppedΔ=0	allΔ=0
+IB2500007745#3	keyOnly			droppedΔ=0	allΔ=0
+IB2500021409#0	keyOnly			droppedΔ=0	allΔ=0
+IB2500075505#0	keyOnly			droppedΔ=0	allΔ=0
+IB2500124299#0	keyOnly			droppedΔ=0	allΔ=0
+IB2500140108#3	keyOnly			droppedΔ=0	allΔ=0
+IB2500172970#0	keyOnly			droppedΔ=0	allΔ=0
+IB2500198948#0	keyOnly			droppedΔ=0	allΔ=0
+IB2500219677#0	keyOnly			droppedΔ=0	allΔ=0
+IB2500235727#0	keyOnly			droppedΔ=0	allΔ=0
+IB2500287209#1	keyOnly			droppedΔ=0	allΔ=0
+IB2500331496#0	keyOnly			droppedΔ=0	allΔ=0
+IB2500342833#0	keyOnly			droppedΔ=0	allΔ=0
+IB2500410852#0	keyOnly			droppedΔ=0	allΔ=0
+IB2600253287#0	keyOnly			droppedΔ=0	allΔ=0
+IB2600347583#0	keyOnly			droppedΔ=0	allΔ=1
