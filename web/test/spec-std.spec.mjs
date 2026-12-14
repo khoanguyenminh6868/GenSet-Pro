@@ -54,12 +54,14 @@ test.describe("có bản chuẩn", () => {
     await expect(cell(page, "4BT39G2")).not.toContainText("6 thẳng hàng");
     await expect(cell(page, "1104C44TAG2")).toContainText("Số xi lanh: 4");
     // Mỗi nhóm một lượt tải, chỉ trường của nhóm, chỉ doc có trường đó.
-    // Chỉ nhóm gộp giá trị (tỉ số nén, dung tích) xin danh sách NCC (`sup`).
-    expect(await calls(page)).toEqual([{ part: "engine", fields: ["cylinders", "cyl_layout"], has: "cylinders" }, { part: "engine", fields: ["compression"], has: "compression", sup: true }, { part: "engine", fields: ["displacement"], has: "displacement", sup: true }, { part: "engine", fields: ["speed"], has: "speed", sup: true }, { part: "engine", fields: ["power_kwm", "power_hp"], has: "power_kwm", sup: true },
+    // Mọi nhóm động cơ xin danh sách NCC + cờ hãng (`sup`; man-dong-co-chinh-hang 14/12/2026: tách số hãng / số NCC cần id NCC).
+    expect(await calls(page)).toEqual([{ part: "engine", fields: ["cylinders", "cyl_layout"], has: "cylinders", sup: true }, { part: "engine", fields: ["compression"], has: "compression", sup: true }, { part: "engine", fields: ["displacement"], has: "displacement", sup: true }, { part: "engine", fields: ["speed"], has: "speed", sup: true }, { part: "engine", fields: ["power_kwm", "power_hp"], has: "power_kwm", sup: true },
       // dong-co-chuan-hoa-43: thêm một lượt `power_hp` cho model chỉ có HP.
       { part: "engine", fields: ["power_hp"], has: "power_hp", sup: true },
-      // Trường Khoa duyệt 12/12/2026 (them-truong-chuan): mỗi trường một lượt, không `sup`.
-      ...["exhaust_temp", "exhaust_flow", "exhaust_back_pressure", "intake_air_flow", "cooling_air_flow", "starter_power", "charging_current"].map((f) => ({ part: "engine", fields: [f], has: f }))]);
+      // Trường Khoa duyệt 12/12/2026 (them-truong-chuan): mỗi trường một lượt.
+      ...["exhaust_temp", "exhaust_flow", "exhaust_back_pressure", "intake_air_flow", "cooling_air_flow", "starter_power", "charging_current"].map((f) => ({ part: "engine", fields: [f], has: f, sup: true }))]);
+    // Một lượt nhỏ lấy NCC hãng của từng doc động cơ.
+    expect(await page.evaluate(() => window.__gb.specstdMakers)).toEqual(["engine"]);
     await expect(cell(page, "4BT39G2")).toContainText("Tốc độ quay: 1500 rpm (+1)");
     // Model có cả số đơn lẫn ô hai tốc độ trong bản chuẩn: giữ chữ nguyên văn của đường cũ ("1500 RPM"), không hiện "1800 rpm".
     await expect(cell(page, "1104C44TAG2")).toContainText("Tốc độ quay: 1500 RPM");
