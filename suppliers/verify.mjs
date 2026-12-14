@@ -32,6 +32,54 @@ export const numbersIn = (s) => {
   return [...(t.match(/\d+(?:\.\d+)?/g) || []), ...(t.match(/\b\d{1,3}(?:[ .]\d{3})+\b/g) || []).map((g) => g.replace(/[ .]/g, ""))].map(Number);
 };
 
+// Kết luận đọc manual BĐK (comap-manual-ket-luan, điều phối 14/12/2026): lời kết luận của mình + tên manual + trang, không câu
+// nguyên văn của hãng (repo công khai). Đặt ở đây (không import): bot chép riêng tệp này vào thư mục `_check`.
+export const MANUAL_STATUSES = ["có sẵn", "cần mô-đun", "tuỳ cấu hình", "không thấy trong manual", "không có", "cần dongle"];
+// Model của manual → khoá BĐK (CAT.keyOf của tên đầy đủ, BỎ NGOẶC: "InteliLite AMF25 (SW 1.9)" → keyOf "INTELILITEAMF25(SW19)", tra
+// bằng manualKeyOf của ctl-manual.mjs; SW 1.9 là khoá riêng, không trùng "InteliLite AMF25" của NCC).
+export const MANUAL_KEYS = new Map([
+  ["InteliLite 4 AMF25", "INTELILITE4AMF25"], ["InteliLite 4 AMF20", "INTELILITE4AMF20"], ["InteliLite 4 AMF8", "INTELILITE4AMF8"],
+  ["InteliLite 4 AMF9", "INTELILITE4AMF9"], ["InteliLite 4 MRS16", "INTELILITE4MRS16"],
+  ["InteliLite AMF25 (SW 1.9)", "INTELILITEAMF25SW19"], ["InteliLite AMF20 (SW 1.9)", "INTELILITEAMF20SW19"],
+  ["InteliGen 200", "INTELIGEN200"], ["InteliGen4 200", "INTELIGEN4200"], ["InteliGen 500", "INTELIGEN500"], ["InteliGen 500 G2", "INTELIGEN500G2"],
+  ["InteliGen 1000", "INTELIGEN1000"], ["InteliGen NTC GC", "INTELIGENNTCGC"], ["InteliGen NTC BaseBox", "INTELIGENNTCBASEBOX"],
+  ["InteliLite NT AMF25", "INTELILITENTAMF25"], ["InteliLite NT AMF20", "INTELILITENTAMF20"],
+]);
+const ROW_KEYS = new Set(["id", "muc", "chuc_nang", "hsmt", "ansi", "tu_khoa", "trang_thai", "mo_dun", "so_lieu", "ghi_chu", "trang"]);
+const TEXT_KEYS = ["chuc_nang", "ghi_chu", "so_lieu", "mo_dun"];
+// Năm từ Latinh liền nhau trở lên = có thể là câu chép của hãng (kết luận của mình viết tiếng Việt; tên mô-đun / cổng ngắn vẫn được).
+const LATIN_RUN = /(?:\b[A-Za-z][A-Za-z0-9\-/.]*\b[\s,]+){4,}[A-Za-z]/;
+
+// Lỗi của `manualFindings` một hồ sơ (mảng chuỗi). ctl-manual.mjs dùng lại MANUAL_KEYS / MANUAL_STATUSES.
+export function checkManualFindings(rec) {
+  const out = [], list = rec.manualFindings;
+  if (list == null) return out;
+  if (!Array.isArray(list)) return ["manualFindings: phải là mảng"];
+  if (rec.role !== "controller_maker") out.push("manualFindings: chỉ hồ sơ hãng bộ điều khiển (controller_maker)");
+  const ids = new Set(), models = new Set();
+  for (const [i, g] of list.entries()) {
+    const where = `manualFindings[${i}] ${g?.model || ""}`.trim();
+    for (const k of Object.keys(g || {})) if (!["model", "manual", "sw", "rows"].includes(k)) out.push(`${where}: khoá ${k} không khai`);
+    if (!MANUAL_KEYS.has(g?.model)) out.push(`${where}: model không có ở MANUAL_KEYS (verify.mjs)`);
+    if (models.has(g?.model)) out.push(`${where}: model trùng`);
+    models.add(g?.model);
+    if (!String(g?.manual || "").trim() || !String(g?.sw || "").trim()) out.push(`${where}: cần tên manual và SW`);
+    if (!Array.isArray(g?.rows) || !g.rows.length) { out.push(`${where}: không có dòng`); continue; }
+    for (const r of g.rows) {
+      const w = `${where} ${r?.id || "?"}`;
+      for (const k of Object.keys(r || {})) if (!ROW_KEYS.has(k)) out.push(`${w}: khoá ${k} không khai${k === "quote" ? " (không chép câu nguyên văn của hãng)" : ""}`);
+      if (!r?.id || ids.has(r.id)) out.push(`${w}: id trống hoặc trùng`);
+      ids.add(r?.id);
+      if (!String(r?.muc || "").trim() || !String(r?.chuc_nang || "").trim()) out.push(`${w}: cần muc và chuc_nang`);
+      if (!MANUAL_STATUSES.includes(r?.trang_thai)) out.push(`${w}: trang_thai "${r?.trang_thai}" ngoài danh sách`);
+      if (r?.trang_thai !== "không thấy trong manual" && !/^\d+(?:, \d+)*$/.test(String(r?.trang || ""))) out.push(`${w}: cần trang (số, cách bằng ", ")`);
+      if (["cần mô-đun", "cần dongle"].includes(r?.trang_thai) && !String(r?.mo_dun || "").trim()) out.push(`${w}: ${r.trang_thai} phải ghi mo_dun`);
+      for (const k of TEXT_KEYS) if (LATIN_RUN.test(String(r?.[k] || ""))) out.push(`${w}: ${k} có cụm chữ Latinh dài (kết luận viết bằng lời mình, không chép câu của hãng)`);
+    }
+  }
+  return out;
+}
+
 export function checkRecord(rec, file) {
   const errors = [], warnings = [];
   const err = (m) => errors.push(m), warn = (m) => warnings.push(m);
@@ -106,6 +154,9 @@ export function checkRecord(rec, file) {
     }
   }
   if (rec.manufacturingNote != null && !String(rec.manufacturingNote).trim()) err("manufacturingNote: rỗng");
+  // Kết luận đọc manual BĐK (comap-manual-ket-luan, điều phối 14/12/2026): nhánh riêng — lời kết luận của mình + tên manual + trang,
+  // không câu nguyên văn (repo công khai), trạng thái trong danh sách đóng. Luật trích nguyên văn của mọi nguồn khác giữ nguyên.
+  for (const m of checkManualFindings(rec)) err(m);
   for (const [i, p] of (rec.productLines || []).entries()) {
     const where = `productLines[${i}] ${p.series || ""}`;
     if (!KINDS.has(p.kind)) err(`${where}: kind ${p.kind}`);

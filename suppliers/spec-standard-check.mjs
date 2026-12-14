@@ -6,6 +6,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { standardOf, stable, joinKey, tidyText, enumOf, nextCellOf, stripBrushless, cutHeadOf, cutJoinOf, insulOptions, governorOptions, FIELDS, readOneSource, checkOneSourceValues, hpOfPower } from "./spec-standard.mjs";
 import { checkCtlFeatureValues } from "./controllers-features.mjs";
+import { checkManualValues } from "./ctl-manual.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const CAT = globalThis.GenbidCatalog;
@@ -122,12 +123,17 @@ c.oneSourceBad = one.bad.length;
 const ctl = checkCtlFeatureValues(docs, all);
 c.ctlSheetChecked = ctl.checked;
 c.ctlSheetBad = ctl.bad.length;
+// Kết luận đọc manual BĐK (origin ctl-manual, comap-manual-ket-luan): dòng manual "có sẵn" của chính khoá, raw = câu kết luận.
+const man = checkManualValues(docs, all);
+c.ctlManualChecked = man.checked;
+c.ctlManualBad = man.bad.length;
 console.log(JSON.stringify(c, null, 1));
 if (bad.length) console.log(JSON.stringify(bad.slice(0, 6)));
 if (rawBad.length) console.log(JSON.stringify(rawBad));
 if (one.bad.length) console.log(JSON.stringify(one.bad.slice(0, 8)));
 if (ctl.bad.length) console.log(JSON.stringify(ctl.bad.slice(0, 8)));
+if (man.bad.length) console.log(JSON.stringify(man.bad.slice(0, 8)));
 const i = process.argv.indexOf("--json");
-if (i > 0) fs.writeFileSync(process.argv[i + 1], JSON.stringify({ c, bad, oneSourceBad: one.bad, ctlSheetBad: ctl.bad }, null, 1));
+if (i > 0) fs.writeFileSync(process.argv[i + 1], JSON.stringify({ c, bad, oneSourceBad: one.bad, ctlSheetBad: ctl.bad, ctlManualBad: man.bad }, null, 1));
 void CAT;
-process.exit(c.unexplained || c.absent || c.rawNotInLine || c.oneSourceBad || c.ctlSheetBad ? 1 : 0);
+process.exit(c.unexplained || c.absent || c.rawNotInLine || c.oneSourceBad || c.ctlSheetBad || c.ctlManualBad ? 1 : 0);
