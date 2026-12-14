@@ -1,0 +1,141 @@
+K109	Engine model	DC16 078A 02-42	ký tự 6: 0/O; ký tự 11: 0/O
+K112	Standby power/Speed	510/1800 (kW/rpm)	
+K114	GENERATOR MODEL	KPX-YC69P	
+K115	GENERATOR MODEL	KPX-H680P	ký tự 8: 0/O
+K123	GENERATOR MODEL	KP-125P	
+K131	Engine model	CA6DF2-19D	
+K138	Engine model	NTAA855-G7A	
+K139	GENERATOR MODEL	KPX-F63P	
+K144	GENERATOR MODEL	KP-M900P	ký tự 6-7: 0/O
+K159	GENERATOR MODEL	KPX-H569P	
+K168	GENERATOR MODEL	KP-C687P	
+K176	Engine model	WP13D440E311	ký tự 8: 0/O; ký tự 11-12: 1/I/l
+K188	Width (W)	1400 | 1200	hai ô giá trị, cách bằng " | " (đơn vị mm ở cột riêng)
+K189	Engine model	4Z3.0-G21	ký tự 2: Z/2; ký tự 5: 0/O
+K190	Engine model	4006-23TAG3A	ký tự 2-3: 0/O
+K191	Width (W)	1602 | 1830	hai ô giá trị (đơn vị mm ở cột riêng)
+K207	Consumption @ 100% load PRP	190 L/H	
+K214	Engine model	12M26D902E201	ký tự 9: 0/O; ký tự 12: 0/O
+K221	GENERATOR MODEL	KP-P800P	ký tự 6-7: 0/O
+K232	Engine model	12V 1600 G10F	ký tự 11: 1/I; ký tự 12: 0/O
+K233	Width (W)	1040 | 960	hai ô giá trị (đơn vị mm ở cột riêng)
+K239	Displacement	4.3 L	
+K242	GENERATOR MODEL	KP-B375P	ký tự 4: B/8
+K248	GENERATOR MODEL	KP-D70P	ký tự 6: 0/O
+K251	GENERATOR MODEL	KP-C450P	ký tự 7: 0/O
+K258	Consumption @ 100% load PRP	17.0 L/H	
+K277	Consumption @ 50% load PRP	5.4 L/H	
+K280	Height (H)	1400 | 1650	hai ô giá trị (đơn vị mm ở cột riêng)
+K285	Engine model	KTAA19-G6A	
+K288	Engine model	DP222CC	
+K291	Engine model	WP13D510E311	ký tự 7: 0/O; ký tự 10-11: 1/I/l
+K292	Engine model	6M33G660/5	ký tự 8: 0/O
+K294	Engine model	4M06G50/5	ký tự 3: 0/O; ký tự 7: 0/O
+K302	GENERATOR MODEL	KP-B60P	ký tự 4: B/8; ký tự 6: 0/O
+K304	Dry weight	1600 | 1830	hai ô giá trị (đơn vị kg ở cột riêng)
+K305	Engine model	NTA855-G3	
+K320	Engine model	4HT4.3-G22	
+K321	GENERATOR MODEL	KP-W400P	ký tự 6-7: 0/O
+K328	Engine model	BF4M1013EC G2	ký tự 6: 0/O
+K338	Engine model	6M21G440/5	ký tự 8: 0/O
+K340	Engine model	12M26G900/5	ký tự 8-9: 0/O
+K343	Engine model	DP180LB	ký tự 5: 0/O
+K346	GENERATOR MODEL	KPX-W475P	
+K350	GENERATOR MODEL	KPX-YC1250P	ký tự 10: 0/O
+K352	Engine model	WP13D405E200	ký tự 7: 0/O; ký tự 11-12: 0/O
+K365	GENERATOR MODEL	KP-YC2500P	ký tự 8-9: 0/O
+K374	GENERATOR MODEL	KPX-S63P	ký tự 5: S/5
+K383	GENERATOR MODEL	KP-P80P	ký tự 6: 0/O
+K395	Consumption @ 100% load PRP	645 L/H	
+K398	GENERATOR MODEL	KPX-W525P	
+K403	Consumption @ 75% load PRP	416.4 L/H	
+K408	GENERATOR MODEL	KPX-W550P	ký tự 8: 0/O
+K417	Fuel cons 100%	645	đơn vị L/H ở cột riêng; hàng chỉ một ô giá trị
+K420	Engine model	YC16VC3600-D31	ký tự 10: 0/O
+K422	Consumption @ 50% load PRP	8.9 L/H	
+K430	Engine model	KTAA19-G6A	
+K440	GENERATOR MODEL	KPX-SN650P	ký tự 9: 0/O
+K446	Consumption @ 75% load PRP	13.0 L/H	
+K454	GENERATOR MODEL	KPX-W720P	ký tự 8: 0/O
+K466	GENERATOR MODEL	KP-W675P	
+K473	Bore x Stroke	128*142	
+K490	Engine model	YC12VTD1500-D32	ký tự 10: 0/O
+K493	Engine model	TAD732GE	
+K496	GENERATOR MODEL	KPX-SN650P	ký tự 9: 0/O
+K504	Engine model	DC16 072A 02-11	ký tự 6: 0/O; ký tự 11: 0/O; ký tự 14-15: 1/I/l
+K511	GENERATOR MODEL	KP-P900P	ký tự 6-7: 0/O
+K512	Standby power/Speed	664/1800 (kW/rpm)	
+K513	GENERATOR MODEL	KP-C2750P	ký tự 8: 0/O
+K520	Consumption @ 100% load PRP	151.7 L/H	
+K522	GENERATOR MODEL	KP-M600P	ký tự 6-7: 0/O
+K524	GENERATOR MODEL	KP-C650P	ký tự 7: 0/O
+K529	GENERATOR MODEL	KP-C1250P	ký tự 8: 0/O
+K540	GENERATOR MODEL	KP-V180P	ký tự 7: 0/O
+K545	GENERATOR MODEL	KPX-W900P	ký tự 7-8: 0/O
+K548	Engine model	YC4D80Z-D20	ký tự 6: 0/O; ký tự 7: Z/2; ký tự 11: 0/O
+K556	Engine model	QSK95-G4	ký tự 1: Q/O
+K564	Engine model	12V 1600 G70F	ký tự 12: 0/O
+K571	GENERATOR MODEL	KPX-C750P	ký tự 8: 0/O
+K573	GENERATOR MODEL	KP-S25P	ký tự 4: S/5
+K584	Engine model	KTA19-G8	
+K587	Engine model	DP158LD	
+K597	Engine model	BF4M2012	ký tự 6: 0/O
+K604	Engine model	16V 2000 G25	
+K609	GENERATOR MODEL	KP-M650P	ký tự 7: 0/O
+K611	Power	TBD | 600/750	hai ô giá trị PRP | ESP (đơn vị kW/kVA ở cột riêng)
+K613	GENERATOR MODEL	KP-D60P	ký tự 6: 0/O
+K616	GENERATOR MODEL	KP-M650P	ký tự 7: 0/O
+K625	GENERATOR MODEL	KPX-D350P	ký tự 8: 0/O
+K639	GENERATOR MODEL	KP-C687P	
+K643	Consumption @ 75% load PRP	106.5 L/H	
+K644	Height (H)	2700 | 2590	hai ô giá trị (đơn vị mm ở cột riêng)
+K674	GENERATOR MODEL	KPX-SN650P	ký tự 9: 0/O
+K677	Engine model	12V 1600 G20F	ký tự 12: 0/O
+K693	GENERATOR MODEL	KP-D100P	ký tự 5: 1/I; ký tự 6-7: 0/O
+K697	Engine model	6M33D670E200	ký tự 7: 0/O; ký tự 11-12: 0/O
+K699	Consumption @ 100% load PRP	33.765 L/H	
+K703	Engine model	4Z3.0-G21	ký tự 2: Z/2; ký tự 5: 0/O
+K704	Standby power/Speed	610/1500 (kW/rpm)	
+K716	GENERATOR MODEL	KP-M650S	ký tự 7: 0/O; ký tự 8: S/5
+K724	Width (W)	1400 | 1200	hai ô giá trị (đơn vị mm ở cột riêng)
+K729	Engine model	4DX23-82D	
+K732	GENERATOR MODEL	KP-H913P	
+K738	Engine model	6M33D670E201	ký tự 7: 0/O; ký tự 11: 0/O
+K744	GENERATOR MODEL	KP-V200P	ký tự 6-7: 0/O
+K747	GENERATOR MODEL	KPX-I40P	ký tự 5: I/l/1; ký tự 7: 0/O
+K749	Displacement	11.906 L	
+K752	Engine model	TAD733GE	
+K764	GENERATOR MODEL	KP-S28P	ký tự 4: S/5
+K765	Engine model	1104A-44TG2	ký tự 3: 0/O
+K768	Engine model	4008TAG1A	ký tự 2-3: 0/O
+K776	Power	290/262.5 | 320/400	hai ô giá trị PRP | ESP (đơn vị kW/kVA ở cột riêng)
+K777	GENERATOR MODEL	KP-B800P	ký tự 4: B/8; ký tự 6-7: 0/O
+K781	Engine model	4BTA3.9-G2	ký tự 2: B/8
+K797	Standby power/Speed	610/1500 (kW/rpm)	
+K799	GENERATOR MODEL	KPX-C394P	
+K808	Engine model	BF4M2012C G1	ký tự 6: 0/O
+K810	Fuel tank	600 | 600	hai ô giá trị (đơn vị L ở cột riêng)
+K817	GENERATOR MODEL	KP-B600P	ký tự 4: B/8; ký tự 6-7: 0/O
+K818	Engine model	WP13D510E311	ký tự 7: 0/O; ký tự 10-11: 1/I/l
+K837	Fuel tank	600 | 600	hai ô giá trị (đơn vị L ở cột riêng)
+K848	Fuel tank	50 | 100	hai ô giá trị (đơn vị L ở cột riêng)
+K849	GENERATOR MODEL	KP-W900P	ký tự 6-7: 0/O
+K850	Displacement	4.04 L	
+K853	Engine model	12V 2000 G25	
+K858	Standby power/Speed	510/1800 (kW/rpm)	
+K865	Displacement	4.214 L	
+K871	Engine model	DC16 093A 02-54	ký tự 6: 0/O; ký tự 11: 0/O
+K885	Length (L)	1650 | 2100	hai ô giá trị (đơn vị mm ở cột riêng)
+K904	Engine model	JE493ZLDBE-01	ký tự 6: Z/2; ký tự 12: 0/O
+K912	Engine model	12M26D902E200	ký tự 9: 0/O; ký tự 12-13: 0/O
+K913	GENERATOR MODEL	KP-B40P	ký tự 4: B/8; ký tự 6: 0/O
+K921	Engine model	BF6M1015CP-LA G1B	ký tự 6: 0/O
+K924	Consumption @ 100% load PRP	87 L/H	
+K927	Engine model	4M10G70/5	ký tự 4: 0/O; ký tự 7: 0/O
+K930	Displacement	19.6 L	
+K944	GENERATOR MODEL	KPX-C63P	
+K949	Engine model	KTA38-G9	
+K966	Width (W)	1040 | 960	hai ô giá trị (đơn vị mm ở cột riêng)
+K978	Power	900/1125 | 1000/1250	hai ô giá trị PRP | ESP; ô ESP xuống dòng "1000/" + "1250" (đơn vị kW/kVA ở cột riêng)
+K983	Engine model	KTAA19-G7	
+K998	Standby power/Speed	116/1500 (kW/rpm)	

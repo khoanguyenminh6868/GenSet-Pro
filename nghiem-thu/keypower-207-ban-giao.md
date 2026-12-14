@@ -1,0 +1,22 @@
+# Bàn giao keypower-207 → phiên mới (14/12/2026 ~18:05 UTC) — CẦN PHIÊN MỚI (context phiên cũ đã dùng nhiều)
+
+## Trạng thái
+- #1706 `data/keypower-207` đầu `03981526` (việc 2+3, CI xanh) và #1707 `code/keypower-model-soat-mat` đầu `5e876c01` (việc 4, CI xanh): ĐANG SOÁT ĐỘC LẬP — KHÔNG đẩy thêm.
+- #1712 `data/keypower-22-khac-ten` đầu `6f48681c` (chồng #1707): +22 tờ `alias` vào model trang (n1810–1831). verify 0 lỗi, tab-to-may-so 0 lệch, test đạt; CI chưa xem; top 30 CHƯA đo (lượt đo đã dừng vì PR sẽ đổi).
+- Báo cáo: `nghiem-thu/keypower-207.md` (+ `.tsv`, `-top30.tsv`), `keypower-23-khac-model.md` (+ `.tsv`). Trạng thái `trang-thai/keypower-207.md`, câu `cau-hoi/keypower-207.md`.
+
+## Việc còn lại (tin điều phối 15/12, Khoa đã đáp) — làm trong #1712 (cùng nhánh `data/keypower-22-khac-ten`)
+A. Ba trang ô "Model:" gõ sai, tiêu đề đúng: p223 → KP-W400P, p524 → KPX-C394P, p497 → KP-H913P (cấu hình DP222CC). Sửa bằng ngoại lệ tường minh từng trang (tên lấy từ tiêu đề, giữ ô Model gốc ở nguồn) — CHƯA CÓ MÃ: cần danh sách ngoại lệ ở `web/catalog.js` (theo mẫu `CONG_SUAT_GHI_SAI` ~dòng 9340) hoặc ở bộ đọc trang. Rồi quét MỌI trang keypower: tên trong tiêu đề (`specTables[].title`, n < 1001 / 10001+) ≠ ô "Model:" → liệt kê kèm công suất; tiêu đề + công suất + tờ cùng khớp thì sửa cùng cách, chưa rõ thì chỉ liệt kê. Ba tờ p223 / p524 / p497 trong #1712 đang mang `alias.page` = tên SAI (KP-W375P, KPX-C494P, KP-H900P) → đổi `alias.page` sang tên đã sửa (bộ nạp `rescue` đòi `alias.page === web.model`, `webRow` đọc ô "Model:" → cần webRow / pageTable dùng tên đã sửa). Kiểm 19 tờ còn lại: trang có tiêu đề khác ô Model không.
+B. p178 → tổ máy MỚI KP-D70P đúng tờ. Đã có (hai người trùng, ảnh lượt `49332675218-1`): model "KP-D70P" (crop model-c1-p1-x1270-y380.png), động cơ "BF4M2012C G1" (engine-c1-p2-x83-y569.png). CHƯA đọc 4 ô công suất: ảnh `tmp/keypower-crops-power-49332675218-1/p178/power-c1-p1-x1302-y540.png` + `power-c2-…` (OCR 6/6 phiếu "48/60", "52/65"; engPrime 71/1500, engStandby 74.9/1500 — ô động cơ kW chưa có ảnh, cắt thêm `rows: engPrime,engStandby` nếu cần). Hai người đọc; ô nào không trùng → dừng, báo. Mã: trang p178 là KP-D73P nên `rescue` cần đường "model mới theo tờ" (không phải alias): bảng "Datasheet: KP-D70P", ghi lưu ý ở nguồn (tên 70 không khớp 60 kVA, tờ in vậy). Kiểm catalog không gộp vào KP-D73P.
+C. p1113 không nạp; p395 bỏ; p394, p401 không nạp (đã đúng ở PR).
+D. p840 / p841: luật 0/O bỏ qua DẤU CÁCH khi so trang ("BF6M1013FC G2" = "BF6M1013FCG2"), không bỏ ký tự khác. Sửa `oBad` trong `suppliers/ocr-sheet-load.mjs` (so `e.value.replace(/\s+/g,"") === web[f].replace(/\s+/g,"")`) + test; thêm 2 ô vào `ocr-eye-keypower.json` (đọc ở `dau-vao/keypower-207/doc/cmpE.tsv`, rule 0/O, run 49332243948-1, crop engine-c1-p2-x83-y569.png). Đổi luật ở `suppliers/CLAUDE.md`.
+E. C8: phiên soát làm, không làm.
+Kiểm: so mọi bản ghi trước ↔ sau (đổi tên model → liệt kê), verify, test, tab-to-may-so, top 30 đủ lượt + giải thích MỌI dòng đổi, CI xanh. Không merge. Báo cáo + SHA vào `trang-thai/keypower-207.md`.
+
+## Cách làm / công cụ (đã chạy được trên cloud)
+- OCR data: `git archive origin/ocr/keypower-run ocr-data/keypower` (`1ad67869`). Nạp: `node suppliers/ocr-sheet-load.mjs keypower --ocr <dir> --eye suppliers/ocr-eye-keypower.json --report <tsv>`.
+- Ảnh: `gh api -X POST repos/<owner>/<repo>/actions/workflows/sheets-power-crops.yml/dispatches -f ref=<nhánh có ocr-power-crops mới> -f inputs[ncc]=keypower -f inputs[ids]=… -f inputs[rows]=…` → nhánh `tmp/keypower-crops-power-<run>`. Tờ cổng loại cắt được khi nêu tên trong `--ids` (mã ở #1707).
+- Người đọc 2 = agent con chỉ mở tấm ghép mã ngẫu nhiên (`dau-vao/keypower-207/script/tiles.py`, `mklist.py`, `sel2.py`); so `cmpE.py`. Bản đọc cũ: `dau-vao/keypower-207/doc/` (r1/r2 + map).
+- So trước ↔ sau: `script/diffkp.mjs <repo> <cn trước> <cn sau>`; bản ghi mới ↔ trang `chknew.mjs <repo> <n đầu>`. Top 30: `NODE_USE_ENV_PROXY=1 node suppliers/do-gop.mjs <repo> <repo>/suppliers/cn out.json --bidhist <tệp>` (~45 phút, chạy song song được), so `script/cmptop.mjs a.json b.json out.tsv` (`all` là [khoá, điểm]). bidhist KHÔNG lưu ở repo: tải lại bằng `--save-bidhist` (đo gốc và nhánh dùng chung một bản).
+- Bẫy gặp: rebase lên main mới trước khi đo; `cong-suat-ghi-sai.test.mjs` KP-B600P (đã sửa ở #1707); tờ ra 0 bản ghi nếu mã động cơ có " - " (p401); cấu hình đã có tờ khác (p395).
+- Không gửi được `send_message` về điều phối từ phiên cloud này (elevated_session_untrusted_device) → chỉ ghi tệp trạng thái.

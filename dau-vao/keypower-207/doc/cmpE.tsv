@@ -1,0 +1,207 @@
+mã	tờ	ảnh	người 1	người 2	nghi (người 2)	trang	hai người trùng	= trang từng ký tự	có 0/O	có I/l	kết luận
+E464	p12	p12/engine-c1-p2-x83-y569.png	4BTA3.9-G2	4BTA3.9-G2		4BTA3.9-G2	có	có			nhận
+E223	p14	p14/engine-c1-p2-x83-y569.png	4BTA3.9-G11	4BTA3.9-G11		4BTA3.9-G11	có	có			nhận
+E596	p15	p15/engine-c1-p2-x83-y569.png	4BTA3.9-G13	4BTA3.9-G13		4BTA3.9-G13	có	có			nhận
+E374	p16	p16/engine-c1-p2-x83-y569.png	6BT5.9-G2	6BT5.9-G2		6BT5.9-G2	có	có			nhận
+E625	p18	p18/engine-c1-p2-x83-y569.png	6BTAA5.9-G2	6BTAA5.9-G2		6BTAA5.9-G2	có	có			nhận
+E637	p20	p20/engine-c1-p2-x83-y569.png	6CTA8.3-G1	6CTA8.3-G1		6CTA8.3-G1	có	có			nhận
+E751	p22	p22/engine-c1-p2-x83-y569.png	6CTAA8.3-G2	6CTAA8.3-G2		6CTAA8.3-G2	có	có			nhận
+E437	p23	p23/engine-c1-p2-x83-y569.png	6LTAA8.9-G2	6LTAA8.9-G2		6LTAA8.9-G2	có	có			nhận
+E645	p24	p24/engine-c1-p2-x83-y569.png	6LTAA8.9-G3	6LTAA8.9-G3		6LTAA8.9-G3	có	có			nhận
+E750	p27	p27/engine-c1-p2-x83-y569.png	6ZTAA13-G3	6ZTAA13-G3		6ZTAA13-G3	có	có			nhận
+E237	p30	p30/engine-c1-p2-x83-y569.png	QSZ13-G2	QSZ13-G2		QSZ13-G2	có	có			nhận
+E875	p33	p33/engine-c1-p2-x83-y569.png	QSZ13-G10	QSZ13-G10	ký tự 9: 0/O	QSZ13-G10	có	có	có		nhận (luật 0/O)
+E336	p35	p35/engine-c1-p2-x83-y569.png	NTA855-G1A	NTA855-G1A		NTA855-G1A	có	có			nhận
+E962	p36	p36/engine-c1-p2-x83-y569.png	NTA855-G1B	NTA855-G1B		NTA855-G1B	có	có			nhận
+E167	p37	p37/engine-c1-p2-x83-y569.png	NTA855-G2A	NTA855-G2A		NTA855-G2A	có	có			nhận
+E662	p38	p38/engine-c1-p2-x83-y569.png	NTA855-G4	NTA855-G4		NTA855-G4	có	có			nhận
+E364	p48	p48/engine-c1-p2-x83-y569.png	KTAA19-G6	KTAA19-G6		KTAA19-G6	có	có			nhận
+E195	p61	p61/engine-c1-p2-x83-y569.png	KTA50-G8	KTA50-G8	ký tự 5: 0/O	KTA50-G8	có	có	có		nhận (luật 0/O)
+E649	p62	p62/engine-c1-p2-x83-y569.png	KTA50-GS8	KTA50-GS8	ký tự 5: 0/O	KTA50-GS8	có	có	có		nhận (luật 0/O)
+E389	p74	p74/engine-c1-p2-x83-y569.png	QSK60-G4	QSK60-G4	ký tự 5: 0/O	QSK60-G4	có	có	có		nhận (luật 0/O)
+E146	p77	p77/engine-c1-p2-x83-y569.png	QSK60-G23	QSK60-G23	ký tự 5: 0/O	QSK60-G23	có	có	có		nhận (luật 0/O)
+E354	p82	p82/engine-c1-p2-x83-y569.png	403D-11G	403D-11G	ký tự 2: 0/O	403D-11G	có	có	có		nhận (luật 0/O)
+E830	p100	p100/engine-c1-p2-x83-y569.png	1206A-E70TTAG2	1206A-E70TTAG2	ký tự 3: 0/O; ký tự 9: 0/O	1206A-E70TTAG2	có	có	có		nhận (luật 0/O)
+E664	p101	p101/engine-c1-p2-x83-y569.png	1206A-E70TTAG3	1206A-E70TTAG3	ký tự 3: 0/O; ký tự 9: 0/O	1206A-E70TTAG3	có	có	có		nhận (luật 0/O)
+E884	p104	p104/engine-c1-p2-x83-y569.png	1706A-E93TAG2	1706A-E93TAG2	ký tự 3: 0/O	1706A-E93TAG2	có	có	có		nhận (luật 0/O)
+E211	p108	p108/engine-c1-p2-x83-y569.png	2506C-E15TAG2	2506C-E15TAG2	ký tự 3: 0/O	2506C-E15TAG2	có	có	có		nhận (luật 0/O)
+E770	p109	p109/engine-c1-p2-x83-y569.png	2806C-E18TAG1A	2806C-E18TAG1A	ký tự 3: 0/O	2806C-E18TAG1A	có	có	có		nhận (luật 0/O)
+E641	p164	p164/engine-c1-p2-x83-y569.png	DC09 320A 02-61	DC09 320A 02-61	ký tự 3: 0/O; ký tự 8: 0/O; ký tự 11: 0/O	DC09 320A 02-61	có	có	có		nhận (luật 0/O)
+E697	p165	p165/engine-c1-p2-x83-y569.png	DC09 320A 02-62	DC09 320A 02-62	ký tự 3: 0/O; ký tự 8: 0/O; ký tự 11: 0/O	DC09 320A 02-62	có	có	có		nhận (luật 0/O)
+E924	p166	p166/engine-c1-p2-x83-y569.png	DC09 320A 02-63	DC09 320A 02-63	ký tự 3: 0/O; ký tự 8: 0/O; ký tự 11: 0/O	DC09 320A 02-63	có	có	có		nhận (luật 0/O)
+E868	p167	p167/engine-c1-p2-x83-y569.png	DC09 320A 02-64	DC09 320A 02-64	ký tự 3: 0/O; ký tự 8: 0/O; ký tự 11: 0/O	DC09 320A 02-64	có	có	có		nhận (luật 0/O)
+E521	p179	p179/engine-c1-p2-x83-y569.png	BF4M2012C G2	BF4M2012C G2	ký tự 6: 0/O	BF4M2012C G2	có	có	có		nhận (luật 0/O)
+E913	p180	p180/engine-c1-p2-x83-y569.png	BF4M1013EC G1	BF4M1013EC G1	ký tự 6: 0/O	BF4M1013EC G1	có	có	có		nhận (luật 0/O)
+E593	p182	p182/engine-c1-p2-x83-y569.png	BF4M1013FC	BF4M1013FC	ký tự 6: 0/O	BF4M1013FC	có	có	có		nhận (luật 0/O)
+E679	p183	p183/engine-c1-p2-x83-y569.png	BF6M1013EC G1	BF6M1013EC G1	ký tự 6: 0/O	BF6M1013EC G1	có	có	có		nhận (luật 0/O)
+E252	p184	p184/engine-c1-p2-x83-y569.png	BF6M1013EC G2	BF6M1013EC G2	ký tự 6: 0/O	BF6M1013EC G2	có	có	có		nhận (luật 0/O)
+E559	p185	p185/engine-c1-p2-x83-y569.png	BF6M1013FC G2	BF6M1013FC G2	ký tự 6: 0/O	BF6M1013FC G2	có	có	có		nhận (luật 0/O)
+E436	p186	p186/engine-c1-p2-x83-y569.png	BF6M1013FC G3	BF6M1013FC G3	ký tự 6: 0/O	BF6M1013FC G3	có	có	có		nhận (luật 0/O)
+E874	p194	p194/engine-c1-p2-x83-y569.png	BF8M1015C-LA G1A	BF8M1015C-LA G1A	ký tự 6: 0/O	BF8M1015C-LA G1A	có	có	có		nhận (luật 0/O)
+E390	p195	p195/engine-c1-p2-x83-y569.png	BF8M1015C-LA G2	BF8M1015C-LA G2	ký tự 6: 0/O	BF8M1015C-LA G2	có	có	có		nhận (luật 0/O)
+E164	p197	p197/engine-c1-p2-x83-y569.png	BF8M1015CP-LA G2	BF8M1015CP-LA G2	ký tự 6: 0/O	BF8M1015CP-LA G2	có	có	có		nhận (luật 0/O)
+E638	p198	p198/engine-c1-p2-x83-y569.png	BF8M1015CP-LA G3	BF8M1015CP-LA G3	ký tự 6: 0/O	BF8M1015CP-LA G3	có	có	có		nhận (luật 0/O)
+E161	p199	p199/engine-c1-p2-x83-y569.png	BF8M1015CP-LA G4	BF8M1015CP-LA G4	ký tự 6: 0/O	BF8M1015CP-LA G4	có	có	có		nhận (luật 0/O)
+E812	p200	p200/engine-c1-p2-x83-y569.png	BF8M1015CP-LA G5	BF8M1015CP-LA G5	ký tự 6: 0/O	BF8M1015CP-LA G5	có	có	có		nhận (luật 0/O)
+E687	p208	p208/engine-c1-p2-x83-y569.png	WP4.1D66E200	WP4.1D66E200	ký tự 11: 0/O; ký tự 12: 0/O	WP4.1D66E200	có	có	có		nhận (luật 0/O)
+E296	p213	p213/engine-c1-p2-x83-y569.png	WP6D132E200	WP6D132E200	ký tự 10: 0/O; ký tự 11: 0/O	WP6D132E200	có	có	có		nhận (luật 0/O)
+E361	p214	p214/engine-c1-p2-x83-y569.png	WP6D152E200	WP6D152E200	ký tự 10: 0/O; ký tự 11: 0/O	WP6D152E200	có	có	có		nhận (luật 0/O)
+E825	p215	p215/engine-c1-p2-x83-y569.png	WP6D167E200	WP6D167E200	ký tự 10: 0/O; ký tự 11: 0/O	WP6D167E200	có	có	có		nhận (luật 0/O)
+E572	p225	p225/engine-c1-p2-x83-y569.png	WP13D490E310	WP13D490E310	ký tự 8: 0/O; ký tự 12: 0/O	WP13D490E310	có	có	có		nhận (luật 0/O)
+E499	p226	p226/engine-c1-p2-x83-y569.png	6M33D633E200	6M33D633E200	ký tự 11: 0/O; ký tự 12: 0/O	6M33D633E200	có	có	có		nhận (luật 0/O)
+E797	p227	p227/engine-c1-p2-x83-y569.png	6M33D633E200	6M33D633E200	ký tự 11: 0/O; ký tự 12: 0/O	6M33D633E200	có	có	có		nhận (luật 0/O)
+E248	p229	p229/engine-c1-p2-x83-y569.png	6M33D725E310	6M33D725E310	ký tự 12: 0/O	6M33D725E310	có	có	có		nhận (luật 0/O)
+E689	p250	p250/engine-c1-p2-x83-y569.png	D1105-E2BG	D1105-E2BG	ký tự 4: 0/O	D1105-E2BG	có	có	có		nhận (luật 0/O)
+E554	p263	p263/engine-c1-p2-x83-y569.png	4TNV88-GGE	4TNV88-GGE		4TNV88-GGE	có	có			nhận
+E472	p264	p264/engine-c1-p2-x83-y569.png	4TNV84T-GGE	4TNV84T-GGE		4TNV84T-GGE	có	có			nhận
+E191	p265	p265/engine-c1-p2-x83-y569.png	4TNV98-GGE	4TNV98-GGE		4TNV98-GGE	có	có			nhận
+E917	p266	p266/engine-c1-p2-x83-y569.png	4TNV98-GGE	4TNV98-GGE		4TNV98-GGE	có	có			nhận
+E531	p267	p267/engine-c1-p2-x83-y569.png	4TNV98T-GGE	4TNV98T-GGE		4TNV98T-GGE	có	có			nhận
+E668	p281	p281/engine-c1-p2-x85-y569.png	20V 4000 G63L	20V 4000 G63L	ký tự 2: 0/O; ký tự 6: 0/O; ký tự 7: 0/O; ký tự 8: 0/O	20V 4000 G63L	có	có	có		nhận (luật 0/O)
+E341	p293	p293/engine-c1-p2-x85-y569.png	12V4000G14F	12V4000G14F	ký tự 5: 0/O; ký tự 6: 0/O; ký tự 7: 0/O	12V4000G14F	có	có	có		nhận (luật 0/O)
+E981	p294	p294/engine-c1-p2-x85-y569.png	12V4000G24F	12V4000G24F	ký tự 5: 0/O; ký tự 6: 0/O; ký tự 7: 0/O	12V4000G24F	có	có	có		nhận (luật 0/O)
+E327	p301	p301/engine-c1-p2-x85-y569.png	12V4000G74F	12V4000G74F	ký tự 5: 0/O; ký tự 6: 0/O; ký tự 7: 0/O	12V4000G74F	có	có	có		nhận (luật 0/O)
+E758	p304	p304/engine-c1-p2-x85-y569.png	16V4000G84F	16V4000G84F	ký tự 5: 0/O; ký tự 6: 0/O; ký tự 7: 0/O	16V4000G84F	có	có	có		nhận (luật 0/O)
+E343	p323	p323/engine-c1-p2-x83-y569.png	S6R2-PTA-C	S6R2-PTA-C		S6R2-PTA-C	có	có			nhận
+E291	p324	p324/engine-c1-p2-x83-y569.png	S6R2-PTAA-C	S6R2-PTAA-C		S6R2-PTAA-C	có	có			nhận
+E420	p334	p334/engine-c1-p2-x83-y569.png	4Z2.3-G21	4Z2.3-G21		4Z2.3-G21	có	có			nhận
+E180	p346	p346/engine-c1-p2-x83-y569.png	4ZT4.1-G21	4ZT4.1-G21		4ZT4.1-G21	có	có			nhận
+E545	p350	p350/engine-c1-p2-x83-y569.png	4HT4.3-G22	4HT4.3-G22		4HT4.3-G22	có	có			nhận
+E605	p352	p352/engine-c1-p2-x83-y569.png	4HT4.3-G23	4HT4.3-G23		4HT4.3-G23	có	có			nhận
+E931	p359	p359/engine-c1-p2-x83-y569.png	6DTAA8.9-G21	6DTAA8.9-G21		6DTAA8.9-G21	có	có			nhận
+E215	p361	p361/engine-c1-p2-x83-y569.png	6DTAA8.9-G23	6DTAA8.9-G23		6DTAA8.9-G23	có	có			nhận
+E773	p378	p378/engine-c1-p2-x83-y569.png	SC27G900D2	SC27G900D2	ký tự 7: 0/O; ký tự 8: 0/O	SC27G900D2	có	có	có		nhận (luật 0/O)
+E966	p387	p387/engine-c1-p2-x83-y569.png	KDI 1903M	KDI 1903M	ký tự 3: I/l/1; ký tự 7: 0/O	KDI 1903M	có	có	có	có	nhận (luật 0/O) (luật I/l)
+E799	p394	p394/engine-c1-p2-x83-y569.png	44DW92-35D	44DW92-35D		4DW92-35D	có	không			đọc rõ, ≠ trang
+E977	p438	p438/engine-c1-p2-x83-y569.png	4M06G35/5	4M06G35/5	ký tự 3: 0/O	4M06G35/5	có	có	có		nhận (luật 0/O)
+E175	p439	p439/engine-c1-p2-x83-y569.png	4M06G44/5	4M06G44/5	ký tự 3: 0/O	4M06G44/5	có	có	có		nhận (luật 0/O)
+E255	p441	p441/engine-c1-p2-x83-y569.png	4M06G55/5	4M06G55/5	ký tự 3: 0/O	4M06G55/5	có	có	có		nhận (luật 0/O)
+E787	p445	p445/engine-c1-p2-x83-y569.png	6M11G150/5	6M11G150/5	ký tự 8: 0/O	6M11G150/5	có	có	có		nhận (luật 0/O)
+E456	p447	p447/engine-c1-p2-x83-y569.png	6M16G220/5	6M16G220/5	ký tự 8: 0/O	6M16G220/5	có	có	có		nhận (luật 0/O)
+E377	p448	p448/engine-c1-p2-x83-y569.png	6M16G250/5	6M16G250/5	ký tự 8: 0/O	6M16G250/5	có	có	có		nhận (luật 0/O)
+E814	p450	p450/engine-c1-p2-x83-y569.png	6M16G350/5	6M16G350/5	ký tự 8: 0/O	6M16G350/5	có	có	có		nhận (luật 0/O)
+E159	p453	p453/engine-c1-p2-x83-y569.png	6M21G500/5	6M21G500/5	ký tự 7: 0/O; ký tự 8: 0/O	6M21G500/5	có	có	có		nhận (luật 0/O)
+E369	p454	p454/engine-c1-p2-x83-y569.png	6M21G550/5	6M21G550/5	ký tự 8: 0/O	6M21G550/5	có	có	có		nhận (luật 0/O)
+E188	p466	p466/engine-c1-p2-x83-y569.png	16M33G1700/5	16M33G1700/5	ký tự 9: 0/O; ký tự 10: 0/O	16M33G1700/5	có	có	có		nhận (luật 0/O)
+E602	p469	p469/engine-c1-p2-x83-y569.png	16M33G2000/5	16M33G2000/5	ký tự 8: 0/O; ký tự 9: 0/O; ký tự 10: 0/O	16M33G2000/5	có	có	có		nhận (luật 0/O)
+E405	p470	p470/engine-c1-p2-x83-y569.png	16M33G2250/5	16M33G2250/5	ký tự 10: 0/O	16M33G2250/5	có	có	có		nhận (luật 0/O)
+E573	p476	p476/engine-c1-p2-x83-y569.png	16M55G3000/5	16M55G3000/5	ký tự 8: 0/O; ký tự 9: 0/O; ký tự 10: 0/O	16M55G3000/5	có	có	có		nhận (luật 0/O)
+E133	p477	p477/engine-c1-p2-x83-y569.png	16M55G3300/5	16M55G3300/5	ký tự 9: 0/O; ký tự 10: 0/O	16M55G3300/5	có	có	có		nhận (luật 0/O)
+E876	p478	p478/engine-c1-p2-x83-y569.png	16M55G3750/5	16M55G3750/5	ký tự 10: 0/O	16M55G3750/5	có	có	có		nhận (luật 0/O)
+E968	p483	p483/engine-c1-p2-x83-y569.png	P086TI	P086TI	ký tự 2: 0/O; ký tự 6: I/l/1	P086TI	có	có	có	có	nhận (luật 0/O) (luật I/l)
+E235	p484	p484/engine-c1-p2-x83-y569.png	DP086LA	DP086LA	ký tự 3: 0/O	DP086LA	có	có	có		nhận (luật 0/O)
+E160	p486	p486/engine-c1-p2-x83-y569.png	P126TI-II	P126TI-II	ký tự 6: I/l/1; ký tự 8: I/l/1; ký tự 9: I/l/1	P126TI-II	có	có		có	nhận (luật I/l)
+E517	p502	p502/engine-c1-p2-x83-y569.png	4BT3.9-G2	4BT3.9-G2		4BT3.9-G2	có	có			nhận
+E711	p507	p507/engine-c1-p2-x83-y569.png	6BTA5.9-G2	6BTA5.9-G2		6BTA5.9-G2	có	có			nhận
+E767	p508	p508/engine-c1-p2-x83-y569.png	6BTAA5.9-G2	6BTAA5.9-G2		6BTAA5.9-G2	có	có			nhận
+E630	p509	p509/engine-c1-p2-x83-y569.png	6BTAA5.9-G12	6BTAA5.9-G12		6BTAA5.9-G12	có	có			nhận
+E431	p510	p510/engine-c1-p2-x83-y569.png	6CTA8.3-G2	6CTA8.3-G2		6CTA8.3-G2	có	có			nhận
+E384	p511	p511/engine-c1-p2-x83-y569.png	6CTAA8.3-G2	6CTAA8.3-G2		6CTAA8.3-G2	có	có			nhận
+E278	p513	p513/engine-c1-p2-x83-y569.png	6LTAA8.9-G3	6LTAA8.9-G3		6LTAA8.9-G3	có	có			nhận
+E550	p515	p515/engine-c1-p2-x83-y569.png	6LTAA9.5-G1	6LTAA9.5-G1		6LTAA9.5-G1	có	có			nhận
+E980	p517	p517/engine-c1-p2-x83-y569.png	6ZTAA13-G2	6ZTAA13-G2		6ZTAA13-G2	có	có			nhận
+E466	p518	p518/engine-c1-p2-x83-y569.png	QSZ13-G2	QSZ13-G2		QSZ13-G2	có	có			nhận
+E310	p522	p522/engine-c1-p2-x83-y569.png	NTA855-G1	NTA855-G1		NTA855-G1	có	có			nhận
+E414	p523	p523/engine-c1-p2-x83-y569.png	NTA855-G1B	NTA855-G1B		NTA855-G1B	có	có			nhận
+E982	p529	p529/engine-c1-p2-x83-y569.png	KTA19-G4	KTA19-G4		KTA19-G4	có	có			nhận
+E733	p532	p532/engine-c1-p2-x83-y569.png	KT38-G	KT38-G		KT38-G	có	có			nhận
+E566	p533	p533/engine-c1-p2-x83-y569.png	KTA38-G1	KTA38-G1		KTA38-G1	có	có			nhận
+E141	p534	p534/engine-c1-p2-x83-y569.png	KTA38-G2	KTA38-G2		KTA38-G2	có	có			nhận
+E752	p539	p539/engine-c1-p2-x83-y569.png	KTA50-G3	KTA50-G3	ký tự 5: 0/O	KTA50-G3	có	có	có		nhận (luật 0/O)
+E831	p540	p540/engine-c1-p2-x83-y569.png	KTA50-G9	KTA50-G9	ký tự 5: 0/O	KTA50-G9	có	có	có		nhận (luật 0/O)
+E395	p569	p569/engine-c1-p2-x83-y569.png	1506A-E88TAG2	1506A-E88TAG2	ký tự 3: 0/O	1506A-E88TAG2	có	có	có		nhận (luật 0/O)
+E243	p570	p570/engine-c1-p2-x83-y569.png	1506A-E88TAG3	1506A-E88TAG3	ký tự 3: 0/O	1506A-E88TAG3	có	có	có		nhận (luật 0/O)
+E789	p571	p571/engine-c1-p2-x83-y569.png	1706A-E93TAG1	1706A-E93TAG1	ký tự 3: 0/O	1706A-E93TAG1	có	có	có		nhận (luật 0/O)
+E633	p584	p584/engine-c1-p2-x85-y569.png	TAD532GE	TAD532GE		TAD532GE	có	có			nhận
+E555	p620	p620/engine-c1-p2-x83-y569.png	4M06G33/6	4M06G33/6	ký tự 3: 0/O	4M06G33/6	có	có	có		nhận (luật 0/O)
+E544	p622	p622/engine-c1-p2-x83-y569.png	4M06G50/6	4M06G50/6	ký tự 3: 0/O; ký tự 7: 0/O	4M06G50/6	có	có	có		nhận (luật 0/O)
+E470	p626	p626/engine-c1-p2-x83-y569.png	6M11G110/6	6M11G110/6	ký tự 8: 0/O	6M11G110/6	có	có	có		nhận (luật 0/O)
+E865	p628	p628/engine-c1-p2-x83-y569.png	6M11G160/6	6M11G160/6	ký tự 8: 0/O	6M11G160/6	có	có	có		nhận (luật 0/O)
+E644	p630	p630/engine-c1-p2-x83-y569.png	6M16G200/6	6M16G200/6	ký tự 7: 0/O; ký tự 8: 0/O	6M16G200/6	có	có	có		nhận (luật 0/O)
+E205	p631	p631/engine-c1-p2-x83-y569.png	6M16G220/6	6M16G220/6	ký tự 8: 0/O	6M16G220/6	có	có	có		nhận (luật 0/O)
+E279	p632	p632/engine-c1-p2-x83-y569.png	6M16G250/6	6M16G250/6	ký tự 8: 0/O	6M16G250/6	có	có	có		nhận (luật 0/O)
+E505	p633	p633/engine-c1-p2-x83-y569.png	6M16G308/6	6M16G308/6	ký tự 7: 0/O	6M16G308/6	có	có	có		nhận (luật 0/O)
+E906	p634	p634/engine-c1-p2-x83-y569.png	6M21G330/6	6M21G330/6	ký tự 8: 0/O	6M21G330/6	có	có	có		nhận (luật 0/O)
+E106	p635	p635/engine-c1-p2-x83-y569.png	6M21G390/6	6M21G390/6	ký tự 8: 0/O	6M21G390/6	có	có	có		nhận (luật 0/O)
+E932	p636	p636/engine-c1-p2-x83-y569.png	6M21G400/6	6M21G400/6	ký tự 7: 0/O; ký tự 8: 0/O	6M21G400/6	có	có	có		nhận (luật 0/O)
+E766	p637	p637/engine-c1-p2-x83-y569.png	6M21G460/6	6M21G460/6	ký tự 8: 0/O	6M21G460/6	có	có	có		nhận (luật 0/O)
+E148	p644	p644/engine-c1-p2-x83-y569.png	12M26G1000/6	12M26G1000/6	ký tự 8: 0/O; ký tự 9: 0/O; ký tự 10: 0/O	12M26G1000/6	có	có	có		nhận (luật 0/O)
+E786	p650	p650/engine-c1-p2-x83-y569.png	16M33G1750/6	16M33G1750/6	ký tự 10: 0/O	16M33G1750/6	có	có	có		nhận (luật 0/O)
+E311	p669	p669/engine-c1-p2-x83-y569.png	WP6D132E201	WP6D132E201	ký tự 10: 0/O	WP6D132E201	có	có	có		nhận (luật 0/O)
+E321	p670	p670/engine-c1-p2-x83-y569.png	WP6D158E201	WP6D158E201	ký tự 10: 0/O	WP6D158E201	có	có	có		nhận (luật 0/O)
+E821	p671	p671/engine-c1-p2-x83-y569.png	WP6D180E201	WP6D180E201	ký tự 7: 0/O; ký tự 10: 0/O	WP6D180E201	có	có	có		nhận (luật 0/O)
+E775	p682	p682/engine-c1-p2-x83-y569.png	6M33D670E201	6M33D670E201	ký tự 8: 0/O; ký tự 11: 0/O	6M33D670E201	có	có	có		nhận (luật 0/O)
+E352	p685	p685/engine-c1-p2-x83-y569.png	6M33D740E311	6M33D740E311	ký tự 8: 0/O	6M33D740E311	có	có	có		nhận (luật 0/O)
+E581	p704	p704/engine-c1-p2-x83-y569.png	D1105-E2BG	D1105-E2BG	ký tự 4: 0/O	D1105-E2BG	có	có	có		nhận (luật 0/O)
+E684	p715	p715/engine-c1-p2-x83-y569.png	3TNV82A-BGGE	3TNV82A-BGGE		3TNV82A-BGGE	có	có			nhận
+E267	p718	p718/engine-c1-p2-x83-y569.png	4TNV88-GGE	4TNV88-GGE		4TNV88-GGE	có	có			nhận
+E497	p720	p720/engine-c1-p2-x83-y569.png	4TNV84T-GGE	4TNV84T-GGE		4TNV84T-GGE	có	có			nhận
+E451	p722	p722/engine-c1-p2-x83-y569.png	4TNV98-GGE	4TNV98-GGE		4TNV98-GGE	có	có			nhận
+E857	p723	p723/engine-c1-p2-x83-y569.png	4TNV98-ZGGE	4TNV98-ZGGE		4TNV98-ZGGE	có	có			nhận
+E574	p725	p725/engine-c1-p2-x83-y569.png	4TNV98-ZGGE	4TNV98-ZGGE		4TNV98-ZGGE	có	có			nhận
+E813	p726	p726/engine-c1-p2-x83-y569.png	4TNV98T-GGE	4TNV98T-GGE		4TNV98T-GGE	có	có			nhận
+E201	p727	p727/engine-c1-p2-x83-y569.png	4TNV98T-ZGGE	4TNV98T-ZGGE		4TNV98T-ZGGE	có	có			nhận
+E185	p733	p733/engine-c1-p2-x83-y569.png	4TNV86CT-GGE	4TNV86CT-GGE		4TNV86CT-GGE	có	có			nhận
+E493	p734	p734/engine-c1-p2-x83-y569.png	4TNV98C-GGE	4TNV98C-GGE		4TNV98C-GGE	có	có			nhận
+E253	p735	p735/engine-c1-p2-x83-y569.png	4TNV98CT-GGE	4TNV98CT-GGE		4TNV98CT-GGE	có	có			nhận
+E705	p737	p737/engine-c1-p2-x85-y569.png	12V 2000 G85	12V 2000 G85	ký tự 6: 0/O; ký tự 7: 0/O; ký tự 8: 0/O	12V 2000 G85	có	có	có		nhận (luật 0/O)
+E452	p739	p739/engine-c1-p2-x85-y569.png	16V 2000 G85	16V 2000 G85	ký tự 6: 0/O; ký tự 7: 0/O; ký tự 8: 0/O	16V 2000 G85	có	có	có		nhận (luật 0/O)
+E124	p740	p740/engine-c1-p2-x85-y569.png	18V 2000 G85	18V 2000 G85	ký tự 6: 0/O; ký tự 7: 0/O; ký tự 8: 0/O	18V 2000 G85	có	có	có		nhận (luật 0/O)
+E357	p747	p747/engine-c1-p2-x85-y569.png	20V 4000 G83L	20V 4000 G83L	ký tự 2: 0/O; ký tự 6: 0/O; ký tự 7: 0/O; ký tự 8: 0/O	20V 4000 G83L	có	có	có		nhận (luật 0/O)
+E370	p754	p754/engine-c1-p2-x85-y569.png	20V4000G44S	20V4000G44S	ký tự 2: 0/O; ký tự 5: 0/O; ký tự 6: 0/O; ký tự 7: 0/O	20V4000G44S	có	có	có		nhận (luật 0/O)
+E259	p758	p758/engine-c1-p2-x85-y569.png	16V 4000 G84S	16V 4000 G84S	ký tự 6: 0/O; ký tự 7: 0/O; ký tự 8: 0/O	16V 4000 G84S	có	có	có		nhận (luật 0/O)
+E723	p759	p759/engine-c1-p2-x85-y569.png	20V 4000 G64S	20V 4000 G64S	ký tự 2: 0/O; ký tự 6: 0/O; ký tự 7: 0/O; ký tự 8: 0/O	20V 4000 G64S	có	có	có		nhận (luật 0/O)
+E494	p775	p775/engine-c1-p2-x83-y569.png	4Z3.0-G12	4Z3.0-G12	ký tự 5: 0/O	4Z3.0-G12	có	có	có		nhận (luật 0/O)
+E663	p777	p777/engine-c1-p2-x83-y569.png	4ZT3.2-G12	4ZT3.2-G12		4ZT3.2-G12	có	có			nhận
+E527	p778	p778/engine-c1-p2-x83-y569.png	4HT4.3-G21	4HT4.3-G21		4HT4.3-G21	có	có			nhận
+E842	p780	p780/engine-c1-p2-x83-y569.png	4HT4.3-G23	4HT4.3-G23		4HT4.3-G23	có	có			nhận
+E759	p787	p787/engine-c1-p2-x83-y569.png	6DTAA8.9-G21	6DTAA8.9-G21		6DTAA8.9-G21	có	có			nhận
+E591	p790	p790/engine-c1-p2-x83-y569.png	6DTAA8.9-G23	6DTAA8.9-G23		6DTAA8.9-G23	có	có			nhận
+E886	p833	p833/engine-c1-p2-x83-y569.png	BF4M2012	BF4M2012	ký tự 6: 0/O	BF4M2012	có	có	có		nhận (luật 0/O)
+E454	p835	p835/engine-c1-p2-x83-y569.png	BF4M2012C G2	BF4M2012C G2	ký tự 6: 0/O	BF4M2012C G2	có	có	có		nhận (luật 0/O)
+E305	p836	p836/engine-c1-p2-x83-y569.png	BF4M1013EC G1	BF4M1013EC G1	ký tự 6: 0/O	BF4M1013EC G1	có	có	có		nhận (luật 0/O)
+E463	p837	p837/engine-c1-p2-x83-y569.png	BF4M1013EC G2	BF4M1013EC G2	ký tự 6: 0/O	BF4M1013EC G2	có	có	có		nhận (luật 0/O)
+E562	p838	p838/engine-c1-p2-x83-y569.png	BF4M1013FC	BF4M1013FC	ký tự 6: 0/O	BF4M1013FC	có	có	có		nhận (luật 0/O)
+E111	p839	p839/engine-c1-p2-x83-y569.png	BF6M1013EC G2	BF6M1013EC G2	ký tự 6: 0/O	BF6M1013EC G2	có	có	có		nhận (luật 0/O)
+E186	p840	p840/engine-c1-p2-x83-y569.png	BF6M1013FC G2	BF6M1013FC G2	ký tự 6: 0/O	BF6M1013FCG2	có	bỏ dấu cách	có		không nhận: có 0/O hoặc I/l mà ≠ trang từng ký tự
+E994	p841	p841/engine-c1-p2-x83-y569.png	BF6M1013FC G3	BF6M1013FC G3	ký tự 6: 0/O	BF6M1013FCG3	có	bỏ dấu cách	có		không nhận: có 0/O hoặc I/l mà ≠ trang từng ký tự
+E721	p842	p842/engine-c1-p2-x83-y569.png	BF6M1015-LA GB	BF6M1015-LA GB	ký tự 6: 0/O	BF6M1015-LA GB	có	có	có		nhận (luật 0/O)
+E777	p845	p845/engine-c1-p2-x83-y569.png	BF6M1015C-LA G3B	BF6M1015C-LA G3B	ký tự 6: 0/O	BF6M1015C-LA G3B	có	có	có		nhận (luật 0/O)
+E280	p847	p847/engine-c1-p2-x83-y569.png	BF6M1015CP-LA G2B	BF6M1015CP-LA G2B	ký tự 6: 0/O	BF6M1015CP-LA G2B	có	có	có		nhận (luật 0/O)
+E816	p848	p848/engine-c1-p2-x83-y569.png	BF8M1015C-LA G1B	BF8M1015C-LA G1B	ký tự 6: 0/O	BF8M1015C-LA G1B	có	có	có		nhận (luật 0/O)
+E203	p850	p850/engine-c1-p2-x83-y569.png	BF8M1015CP-LA G2B	BF8M1015CP-LA G2B	ký tự 6: 0/O	BF8M1015CP-LA G2B	có	có	có		nhận (luật 0/O)
+E126	p851	p851/engine-c1-p2-x83-y569.png	BF8M1015CP-LA G3B	BF8M1015CP-LA G3B	ký tự 6: 0/O	BF8M1015CP-LA G3B	có	có	có		nhận (luật 0/O)
+E143	p852	p852/engine-c1-p2-x83-y569.png	HC12V132ZL-LAG1B	HC12V132ZL-LAG1B		HC12V132ZL-LAG1B	có	có			nhận
+E375	p999	p999/engine-c1-p2-x85-y569.png	DP086LA	DP086LA	ký tự 3: 0/O	DP086LA	có	có	có		nhận (luật 0/O)
+E567	p1001	p1001/engine-c1-p2-x85-y569.png	P126TI-II	P126TI-II	ký tự 6: I/l/1; ký tự 7: dấu - mờ, có thể không có; ký tự 8: I/l/1; ký tự 9: I/l/1	P126TI-II	có	có		có	nhận (luật I/l)
+E590	p1014	p1014/engine-c1-p2-x83-y569.png	YC4V35-D20	YC4V35-D20	ký tự 10: 0/O	YC4V35-D20	có	có	có		nhận (luật 0/O)
+E234	p1021	p1021/engine-c1-p2-x83-y569.png	YC4V35-D21	YC4V35-D21		YC4V35-D21	có	có			nhận
+E501	p1039	p1039/engine-c1-p2-x83-y569.png	YC4V45Z-D20	YC4V45Z-D20	ký tự 11: 0/O	YC4V45Z-D20	có	có	có		nhận (luật 0/O)
+E100	p1061	p1061/engine-c1-p2-x83-y569.png	YCD6Q23H8-210	YCD6Q23H8-210	ký tự 13: 0/O	YCD6Q23H8-210	có	có	có		nhận (luật 0/O)
+E561	p1066	p1066/engine-c1-p2-x83-y569.png	YCD6Q33H6-260	YCD6Q33H6-260	ký tự 13: 0/O	YCD6Q33H6-260	có	có	có		nhận (luật 0/O)
+E939	p1067	p1067/engine-c1-p2-x83-y569.png	YC6MK350-D30	YC6MK350-D30	ký tự 8: 0/O; ký tự 12: 0/O	YC6MK350-D30	có	có	có		nhận (luật 0/O)
+E783	p1069	p1069/engine-c1-p2-x83-y569.png	YC6MK420-D30	YC6MK420-D30	ký tự 8: 0/O; ký tự 12: 0/O	YC6MK420-D30	có	có	có		nhận (luật 0/O)
+E853	p1071	p1071/engine-c1-p2-x83-y569.png	YC6MK450-D30	YC6MK450-D30	ký tự 8: 0/O; ký tự 12: 0/O	YC6MK450-D30	có	có	có		nhận (luật 0/O)
+E608	p1077	p1077/engine-c1-p2-x83-y569.png	YC6MJ540-D30	YC6MJ540-D30	ký tự 8: 0/O; ký tự 12: 0/O	YC6MJ540-D30	có	có	có		nhận (luật 0/O)
+E959	p1078	p1078/engine-c1-p2-x83-y569.png	YC6K600-D30	YC6K600-D30	ký tự 6: 0/O; ký tự 7: 0/O; ký tự 11: 0/O	YC6K600-D30	có	có	có		nhận (luật 0/O)
+E363	p1081	p1081/engine-c1-p2-x83-y569.png	YC6T600L-D22	YC6T600L-D22	ký tự 6: 0/O; ký tự 7: 0/O	YC6T600L-D22	có	có	có		nhận (luật 0/O)
+E331	p1082	p1082/engine-c1-p2-x83-y569.png	YC6K660-D30	YC6K660-D30	ký tự 7: 0/O; ký tự 11: 0/O	YC6K660-D30	có	có	có		nhận (luật 0/O)
+E626	p1083	p1083/engine-c1-p2-x83-y569.png	YC6T660-D31	YC6T660-D31	ký tự 7: 0/O	YC6T660-D31	có	có	có		nhận (luật 0/O)
+E992	p1085	p1085/engine-c1-p2-x83-y569.png	YC6TD780-D31	YC6TD780-D31	ký tự 8: 0/O	YC6TD780-D31	có	có	có		nhận (luật 0/O)
+E970	p1086	p1086/engine-c1-p2-x83-y569.png	YC6TD840-D31	YC6TD840-D31	ký tự 8: 0/O	YC6TD840-D31	có	có	có		nhận (luật 0/O)
+E991	p1088	p1088/engine-c1-p2-x83-y569.png	YC6TD1000-D30	YC6TD1000-D30	ký tự 7: 0/O; ký tự 8: 0/O; ký tự 9: 0/O; ký tự 13: 0/O	YC6TD1000-D30	có	có	có		nhận (luật 0/O)
+E905	p1089	p1089/engine-c1-p2-x83-y569.png	YC6TH1070-D31	YC6TH1070-D31	ký tự 7: 0/O; ký tự 9: 0/O	YC6TH1070-D31	có	có	có		nhận (luật 0/O)
+E197	p1090	p1090/engine-c1-p2-x83-y569.png	YC6TH1220-D31	YC6TH1220-D31	ký tự 9: 0/O	YC6TH1220-D31	có	có	có		nhận (luật 0/O)
+E678	p1091	p1091/engine-c1-p2-x83-y569.png	YC6TH1320-D31	YC6TH1320-D31	ký tự 9: 0/O	YC6TH1320-D31	có	có	có		nhận (luật 0/O)
+E745	p1095	p1095/engine-c1-p2-x83-y569.png	YC12VTD1830-D30	YC12VTD1830-D30	ký tự 11: 0/O; ký tự 15: 0/O	YC12VTD1830-D30	có	có	có		nhận (luật 0/O)
+E277	p1098	p1098/engine-c1-p2-x83-y569.png	YC12VC2270-D31	YC12VC2270-D31	ký tự 10: 0/O	YC12VC2270-D31	có	có	có		nhận (luật 0/O)
+E401	p1125	p1125/engine-c1-p2-x83-y569.png	YC6MK360-D30	YC6MK360-D30	ký tự 8: 0/O; ký tự 12: 0/O	YC6MK360-D30	có	có	có		nhận (luật 0/O)
+E220	p1127	p1127/engine-c1-p2-x83-y569.png	YC6MK420-D31	YC6MK420-D31	ký tự 8: 0/O	YC6MK420-D31	có	có	có		nhận (luật 0/O)
+E983	p1128	p1128/engine-c1-p2-x83-y569.png	YC6MK420L-D21	YC6MK420L-D21	ký tự 8: 0/O	YC6MK420L-D21	có	có	có		nhận (luật 0/O)
+E735	p1131	p1131/engine-c1-p2-x83-y569.png	YC6T660L-D21	YC6T660L-D21	ký tự 7: 0/O	YC6T660L-D21	có	có	có		nhận (luật 0/O)
+E169	p1132	p1132/engine-c1-p2-x83-y569.png	YC6TD780-D32	YC6TD780-D32	ký tự 8: 0/O	YC6TD780-D32	có	có	có		nhận (luật 0/O)
+E426	p1133	p1133/engine-c1-p2-x83-y569.png	YC6TD840-D32	YC6TD840-D32	ký tự 8: 0/O	YC6TD840-D32	có	có	có		nhận (luật 0/O)
+E898	p1135	p1135/engine-c1-p2-x83-y569.png	YC6TD1020-D32	YC6TD1020-D32	ký tự 7: 0/O; ký tự 9: 0/O	YC6TD1020-D32	có	có	có		nhận (luật 0/O)
+E484	p1136	p1136/engine-c1-p2-x83-y569.png	YC6TH1070-D33	YC6TH1070-D33	ký tự 7: 0/O; ký tự 9: 0/O	YC6TH1070-D33	có	có	có		nhận (luật 0/O)
+E412	p1137	p1137/engine-c1-p2-x83-y569.png	YC6TH1220-D33	YC6TH1220-D33	ký tự 9: 0/O	YC6TH1220-D33	có	có	có		nhận (luật 0/O)
+E442	p1138	p1138/engine-c1-p2-x83-y569.png	YC6TH1350-D33	YC6TH1350-D33	ký tự 9: 0/O	YC6TH1350-D33	có	có	có		nhận (luật 0/O)
