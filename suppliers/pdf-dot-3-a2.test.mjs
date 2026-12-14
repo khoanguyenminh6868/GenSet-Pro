@@ -1,6 +1,7 @@
 // PDF đợt 3 phần A, PR a2 (Khoa duyệt 13/12/2026): tờ có lớp chữ của lees-power (leesLS), đọc từ chữ lưu ở sources/ (chữ tách
 // trên Actions, nhánh `pdf-dot-3/tai`). Hai mẫu trang 1 ("| MODEL | …" ô công suất đan với cột "Standard Features"; "| MODEL: | …");
-// tổ máy + động cơ đã có bảng tờ cũ n1001+ (link khác) thì tờ mới không nạp (luật một tờ), bảng cũ giữ nguyên.
+// tổ máy + động cơ đã có bảng tờ cũ n1001+ (link khác) thì tờ mới không nạp (luật một tờ), bảng cũ giữ nguyên — a3 (14/12/2026):
+// trừ khi tổ máy + động cơ + tần số trùng (tờ mới thay bảng cũ, `pdf-dot-3-a3.test.mjs`); 424 tờ a2 (soát #1665 bỏ n1611) + 3 SAME_READ + 40 thay = 467.
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -16,8 +17,8 @@ const sheets = S.specTables.filter((t) => C.isSheetNo(+t.n) && fmt.title.test(t.
 const body = (n) => { const t = fs.readFileSync(path.join(ROOT, "sources", "lees-power", `${n}.md`), "utf8").split("\n"); return t.slice(t.indexOf("") + 1); };
 const pick = (g) => C.sheetPick("lees-power", sheets.find((t) => t.title === `Datasheet: ${g}`).rows);
 
-test("lees: 424 tờ; đọc lại từ rows ra đúng tên + y rows, mọi dòng rows là dòng của chữ tờ", () => {
-  assert.equal(sheets.length, 424);
+test("lees: 474 tờ (a3 467 + a4 7 tờ chứa trọn); đọc lại từ rows ra đúng tên + y rows, mọi dòng rows là dòng của chữ tờ", () => {
+  assert.equal(sheets.length, 474);
   for (const t of sheets) {
     const o = C.sheetPick("lees-power", t.rows);
     assert.equal(t.title, `Datasheet: ${o.genset}`, `n${t.n}`);
@@ -34,7 +35,8 @@ test("lees mẫu cũ (ô công suất đan cột) và mẫu mới (dòng chấm 
   const b = pick("LSV280S3-6");
   assert.deepEqual(b.power, { standby: { kVA: 278, kW: 222 }, prime: { kVA: 253, kW: 202 } });
   assert.deepEqual([b.freq, b.brand, b.engine], [60, "VOLVO", "TAD841GE"]);
-  assert.deepEqual(b.specs.map((s) => [s.key, s.value]), [["disp", "7.7L"], ["compr", "17.5:1"], ["fuel", "60.2"]]);
+  // (a4: + tiêu hao 75 / 50 %, điện áp, tốc độ)
+  assert.deepEqual(b.specs.map((s) => [s.key, s.value]), [["disp", "7.7L"], ["compr", "17.5:1"], ["fuel", "60.2"], ["fuel75", "45.8"], ["fuel50", "32.5"], ["voltage", "127/220V;255/440V"], ["speed", "1800"]]);
 });
 
 test("lees: standby = prime (LSIM650S3 650 / 520 cả hai) → không đọc công suất; ô hai mã động cơ không dựng động cơ", () => {
@@ -43,7 +45,8 @@ test("lees: standby = prime (LSIM650S3 650 / 520 cả hai) → không đọc cô
 });
 
 test("soát #1665: n1253 / n1264 không mang hãng Perkins cho mã Yangdong; LSV375S3-6E (TAD843GE, số của TAD1341GE) không nạp", () => {
-  const recs = C.fromSupplier(S).filter((o) => o.kind === "engine" && ["LSY39S-6", "LSY39S3-6"].includes(o.genset) && sheets.some((t) => t.n === o.n));
+  // (a3: LSY39S3-6 còn tờ n1636 Y4100D thay bảng tờ cũ — không phải tờ của ngoại lệ)
+  const recs = C.fromSupplier(S).filter((o) => o.kind === "engine" && ["LSY39S-6|Y4105D-JP205", "LSY39S3-6|Y4100D-JP203"].includes(`${o.genset}|${o.model}`) && sheets.some((t) => t.n === o.n));
   assert.equal(recs.length, 2);
   for (const o of recs) assert.ok(!(o.makes || []).some((m) => /perkins/i.test(m.name)), `n${o.n} ${JSON.stringify(o.makes)}`);
   assert.ok(!sheets.some((t) => t.title === "Datasheet: LSV375S3-6E"));

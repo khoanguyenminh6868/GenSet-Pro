@@ -20,9 +20,16 @@ Tách từ [[config-suggest]] ngày 07/12/2026. Ngoại lệ từng ca (nguyên 
 - Suy giảm theo nhiệt độ (45 °C ↔ tờ 40 °C): tìm hệ số của hãng, không có thì "chưa rõ"; bảng suy giảm TAL "040…049" KHÔNG áp cho TAL-A (21/11).
 - Bổ sung dữ liệu Mecc Alte (ECO / NPE) + Stamford trên 750 kVA bằng Firecrawl; Marathon để lại.
 
+## Điều tốc (Khoa 14/12/2026, #1698)
+- Common rail / EUI / EUP mà ô điều tốc trống = điện tử, màn hình không ghi "suy ra"; GAC / 电控 / ECU = điện tử ở mọi bước. Bơm cơ KHÔNG suy ra cơ khí.
+- Một NCC ghi cả hai loại cho cùng mã = "cần xác nhận", 0 điểm. Các NCC trái nhau thì theo tờ hãng đúng mã. Perkins 1103A / 1104A = "cơ khí, tuỳ chọn điện tử".
+
+## Ghép đầu phát khi dòng NCC không ghi (Khoa 14/12/2026, #1690 / #1697)
+- Code tự điền khi AI bỏ trống, kể cả dòng ngoài 30; đầu phát phải đủ công suất của CHÍNH dòng. Dòng 3 pha chỉ ghi kW: kVA = kW / 0,8 CHỈ để chọn, không lưu / hiện như số nguồn. "40 kVA" không nói mức: đầu phát từ 40 kVA.
+
 ## Bộ điều khiển + mô-đun truyền thông (Khoa 20–21/11, `nghiem-thu\bdk-mo-dun-de-xuat.md`)
 - Chấm và xếp theo cặp tốt nhất; cặp khác không có "không đạt" hiện dòng "Phương án khác đạt tương đương" trong cùng cấu hình, không chiếm chỗ.
-- Cổng Ethernet của mô-đun (DSE890 MKII) ĐƯỢC tính đạt mục "Ethernet" của HSMT, ghi chú nằm trên mô-đun (20/11 "có", thay câu trước); RS232 / RS485 / USB / BMS chỉ từ BĐK; 4G / Internet / GSM / SMS / giám sát từ xa tính theo mô-đun.
+- Cổng Ethernet của mô-đun (DSE890 MKII) ĐƯỢC tính đạt mục "Ethernet" của HSMT, ghi chú nằm trên mô-đun (20/11 "có", thay câu trước); RS232 / RS485 / USB / BMS chỉ từ BĐK, TRỪ ComAp khi manual của chính bộ nêu tên mô-đun cắm (14/12: đạt, ghi chú nằm trên mô-đun); 4G / Internet / GSM / SMS / giám sát từ xa tính theo mô-đun.
 - "BMS" trơ → đạt khi nguồn ghi BMS / building management, hoặc Modbus / BACnet / SNMP kèm "BMS qua Modbus/SNMP, cần NCC xác nhận" (vào RFQ). Mục "Cổng kết nối với hệ thống kiểm soát từ xa" không nêu chức năng → đạt khi có RS485 / Modbus, Ethernet, hoặc ghép mô-đun 4G (21/11).
 - Chức năng nhờ mô-đun hệ thống tự thêm là đạt (`viaModule`), nhãn "Mô-đun chọn theo tài liệu hãng, NCC chưa chào" + dòng RFQ chào kèm mô-đun. Code kiểm chữ chức năng con trong câu trích (sửa chấm lỏng). Lưu datasheet BĐK DEIF, Woodward, Datakom, SICES.
 - Đưa BĐK theo datasheet hãng mà NCC chưa chào vào, ghi "NCC chưa chào"; bộ chính = bộ thấp nhất đủ yêu cầu (hạ cả bộ hoà đồng bộ khi HSMT không đòi hoà); bộ NCC chào đạt dưới nửa mục truyền thông thì không sinh bản NCC chào; làm cả chiều ngược (Khoa 20–21/11). Agent chọn bộ chính và chấm lại (#1009).

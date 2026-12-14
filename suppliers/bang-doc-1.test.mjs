@@ -39,7 +39,9 @@ test("westinpower n1117 (bảng tờ cũ): đơn vị ở ô riêng (kVA/kw), m�
 });
 
 test("lees n1118: chỉ dòng có nhãn mức; 'Power | kW | 70.6' không ghi mức thì không đọc", () => {
-  const o = recs("lees-power", 1118).find(V);
+  // bảng tờ cũ n1118 (cn/ nay giữ tờ leesLS thay, PDF đợt 3 phần A a3): fixture
+  const old = JSON.parse(fs.readFileSync(path.join(ROOT, "fixtures", "lees-to-cu.json"), "utf8")).specTables;
+  const o = C.fromSupplier(only({ ...cn("lees-power"), specTables: old }, 1118)).filter((x) => x.n === 1118).find(V);
   assert.deepEqual([o.model, o.genset], ["Y4110ZLD", "LSY97S3-6"]);
   assert.deepEqual(o.power, { prime: { kVA: 80.2 }, standby: { kVA: 97 } });
 });
