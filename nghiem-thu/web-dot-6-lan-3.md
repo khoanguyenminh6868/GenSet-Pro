@@ -1,3 +1,36 @@
+KẾT LUẬN (14/12/2026 ~20:00Z, web-dot-6 lần 3, đã nhận câu trả lời của Khoa 15/12): XONG mọi việc được giao. **SHA chốt để soát: #1666 `web-dot-6/p1` 121cefe7, #1667 `web-dot-6/p2` fef3cbbe** (cả hai gộp main 55b90194). CI xanh cả hai. Đã đo top 30 một lần, mọi dòng vào / ra có lý do. Không merge, ngừng đẩy.
+Đã làm theo câu trả lời (chỉ dùng act / danh sách tường minh có sẵn, không đổi bộ đọc chung):
+- J (lượt trước, 8813787f): 6 `setlevel`, 9 bản ghi đổi nhãn mức (sunkings n216 / n248 → prime, n296 → standby; tecgen n546 / n611 / n639 → standby).
+- H: bỏ cả trang power-hf n132 (10), tecgen n142 (1), n838 (2) ở #1666; **C1: bỏ cả trang huayuan n119 (2 bản ghi) và n121 (8) ở #1667, GIỮ n120 (14)**; gỡ 10 `setlevel` trỏ vào n119 / n121.
+- **C3: bỏ riêng 6 ô bore × stroke** (`WEB_DOT6_DROPSPEC`, "Khoa duyệt 15/12 câu C3"): huipu n107 18V2000G26F "165*1920", n108 SC25G610D2 "135*750", jlmech n110 TAD1351GE "108*130", tecgen n479 WP10D238E200 "105 x 130", n263 QSNT-G3 "114 x 135", n157 BFM3C "108x130". 37 ô lệch ít giữ.
+- **C2: GIỮ 8 trang "Industrial Engine" weichai-power** (24 bản ghi, không sửa gì). Kiểm a–d ở dưới.
+- Test `web-dot-6.test.mjs`: thêm C1 (n119 / n121 hết, n120 còn 14), C3 (6 ô hết, bản ghi + ô khác giữ, lý do ghi ở `notes`).
+So mọi bản ghi lượt này (đa tập, mọi trường; main 3be7163e → 55b90194 trừ ra, 234 dòng main có đủ ở cả hai nhánh): #1666 73f91f8b → 121cefe7: **chỉ 8 bản ghi đổi `specs` = mất đúng ô `bore`** (6 bản ghi động cơ + 2 bản ghi đầu phát tecgen n263 / n479 cùng tờ dọc mang cùng ô); 0 mất, 0 thêm. #1667 377d6ae3 → fef3cbbe: như #1666 + **10 bản ghi huayuan n119 / n121 mất**, + 10 bản ghi huayuan n117 (trang mới của #1667) mất `also` → n119 và `makes` "Weichai" (suy từ tên trang n119 "Weichai diesel engine series…"; 495D / K4100D… không phải máy Weichai nên mất là đúng). main 55b90194 → p1 / p2: 0 bản ghi main mất / đổi (trừ astra 43 + ronsun 5 dòng p2 thêm trường như lần trước).
+C2 kiểm (weichai-power n143 / 146 / 154 / 159 / 174 / 214 / 220 / 222, đều là trang MỚI của #1666):
+- a) 24 bản ghi vai `engine`, `makes` Weichai (theo tên trang), `own: true` (hãng tự sản xuất), `title` nguyên văn "… Industrial Engine-Weichai Power official website". NHƯNG `specs` RỖNG: bộ đọc chung không ra số nào (dung tích, "565/1800" kW/rpm…) vì cột "Emission standard" ô "Zero emission" không khớp mẫu `emission` (catalog.js dòng 301) làm cả hàng mất thông số (thử bỏ cột đó trên bản sao: đọc ra disp 19.6, engPower "565/1800", gov). Nên hiện KHÔNG có số nào để màn Động cơ tính là số của hãng. Sửa = đổi bộ đọc chung → không làm, câu C5.
+- b) top 30 + danh sách ứng viên (`all`) 1.129 lượt, cả main / p1 / p2: **23 mã công nghiệp xuất hiện 0 lần**; bản ghi không có `genset`, không có `power`; tập động cơ ứng viên của weichai-power y hệt ở ba cây (105 mã).
+- c) 23 mã (6M33V1D0, 12M33V2D0, 16M33V4D0, 4M11V6D0…) **0 mã trùng** động cơ của NCC khác (so khoá chữ số, kể cả tiền tố + ≤ 3 ký tự). Không có ô tốc độ nào được đọc → không ảnh hưởng chấm / loại máy nào.
+- d) Chưa có trường / nhãn ứng dụng cho động cơ (`spec-fields.json` chỉ có `cond.application` cho bộ điều khiển). Chữ "Industrial Engine" có nguyên văn ở `title` của bản ghi; không thêm trường. Đề xuất ở C5.
+Top 30 (`do-gop.mjs`, bidhist tải 14/12 19:02:55Z, 990 gói, 1.129 lượt, 0 lượt lỗi; main 55b90194, p1 121cefe7, p2 fef3cbbe; từng dòng: `web-dot-6-lan-3-top30.tsv`, cột `ly_do`):
+| So | Lượt đổi tập (+ chỉ đổi thứ tự) | Ra: bị đẩy / rời DS / điểm âm / điểm đổi | Vào: dòng mới / lấp chỗ / điểm đổi |
+|---|---|---|---|
+| #1666 ↔ main | 721 (+20) | 1.931 / 98 / 33 / 87 | 1.613 (tecgen 1.456, sunkings 122) / 343 / 200 |
+| #1667 ↔ #1666 | 166 (+3) | 227 / 27 / 0 / 3 | 169 (weichai-hm 66, fengfa 38, supermaly 25) / 41 / 55 |
+| cả hai ↔ main | 788 (+10) | 2.103 / 129 / 33 / 89 | 1.784 / 344 / 241 |
+- 0 dòng chưa giải thích; 0 dòng "trước bị loại, nay qua"; 0 dòng của trang đã bỏ (tàu, huayuan n119 / n121).
+- Rời DS / điểm âm: đúng loại đã biết từ lượt đo của tác giả (giữ + liệt kê theo quyết định cũ): ô mới tecgen / wiseke cho K4102ZD, K4102D, 4DW81-23D, 4DX23-65D, N4105ZDS, N4100ZDS-42, 404J-E22TAG, YC6MK450-D30, 12M26G900/5…; ở #1667 ô chenxing / supermaly / huayuan n117 cho K4100D, K4100ZD, R4105ZD. Ronsun SERIES300 đổi khoá (`&ge;` → `≥`) như lần trước.
+- So với số cuối của tác giả (806 lượt, main a9ad4fde): main đã nhận #1697 / #1707 nên không so trực tiếp được; tập dòng mới theo NCC cùng cỡ (tecgen ~1.460, sunkings ~121).
+Kiểm tự chạy trên đầu chốt: verify 0 lỗi (p2), quality --check đạt (p1, p2), tab-to-may-so 0 lệch 10 / 10 (p1, p2), test web-dot-6 9 / 9 (p1), 11 / 11 (p2). CI đúng SHA xanh: #1666 121cefe7 suppliers …/runs/49367641856, web …49367641876, spec-diff …49367641833, server …49367641895; #1667 fef3cbbe suppliers …49367648073, web …49367647637, spec-diff …49367647494, server …49367647551.
+Câu chờ Khoa (`cau-hoi/web-dot-6-lan-3.md`, không câu nào chặn): C4 huayuan n103 / n104 tàu thật ở main; C5 (mới) đọc số của 8 trang Industrial Engine cần sửa bộ đọc chung ("Zero emission") + nhãn ứng dụng.
+Phép lấy từ tác giả: không. Tự chạy: mọi so / đo ở trên; script tạm ở scratchpad (không commit).
+
+
+
+
+
+## Chi tiết
+
+### Lượt trước (14/12 ~18:55Z, đầu 73f91f8b / 377d6ae3, trước câu trả lời của Khoa)
 KẾT LUẬN (14/12/2026, phiên tiếp nhận web-dot-6 lần 3): ĐÃ SỬA loại J (9 bản ghi) và phần chắc chắn của loại H (13 bản ghi tàu) ở #1666, gộp main 3be7163e, gộp #1666 vào #1667. CHƯA đo top 30 (chờ Khoa: huayuan n119–n121, C2 weichai-power "Industrial Engine", C3 6 ô bore). Không merge.
 PR (nháp): **#1666 `web-dot-6/p1` đầu 73f91f8b** (sửa 8813787f + gộp main 3be7163e); **#1667 `web-dot-6/p2` đầu 377d6ae3** (gộp p1 73f91f8b; xung đột duy nhất ở `web-dot-6.test.mjs`, hai bên cùng thêm test: giữ cả hai).
 Đã sửa (chỉ dùng act / danh sách tường minh có sẵn, không đổi bộ đọc chung):
@@ -17,18 +50,6 @@ Top 30: CHƯA đo (theo brief, tránh đo hai lần). Lưu ý: số đo của t�
 Việc còn lại sau câu trả lời của Khoa: (1) C1 bỏ / giữ huayuan n119–n121 ở #1667; (2) C2 bỏ / giữ 8 trang weichai-power; (3) C3 bỏ / giữ 6 ô bore; (4) gộp main mới nhất, so lại, đo top 30 một lần; cập nhật PR body.
 SHA đã làm: p1 63718cac → 8813787f → 73f91f8b; p2 a2b9cecc → 377d6ae3; main 3be7163e.
 Phép lấy từ tác giả: không. Phép tự chạy: mọi so / kiểm ở trên. Script tạm ở scratchpad (không commit): dump / so đa tập / bỏ trang.
-
-
-
-
-
-
-
-
-
-
-
-## Chi tiết
 
 ### J — dòng nguồn đọc lại (chữ nguyên văn `sources/<id>/<n>.md`)
 | NCC n | Tiêu đề cột / dòng nguồn | Trước | Sau |

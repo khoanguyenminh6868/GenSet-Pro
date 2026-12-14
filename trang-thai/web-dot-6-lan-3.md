@@ -1,9 +1,8 @@
-# web-dot-6 lần 3 (phiên tiếp nhận) — 2026-12-14 UTC: ĐÃ SỬA J + H (phần chắc chắn), CHỜ KHOA, CHƯA đo top 30
-- PR nháp: **#1666 `web-dot-6/p1` đầu 73f91f8b**, **#1667 `web-dot-6/p2` đầu 377d6ae3** (cả hai gộp main 3be7163e). Không merge.
-- Xong: J 6 `setlevel` (9 bản ghi: sunkings n216 / n248 → prime, n296 → standby; tecgen n546 / n611 / n639 → standby); H bỏ cả trang power-hf n132,
-  tecgen n142, n838 (13 bản ghi). So đa tập mọi bản ghi: đổi ngoài main = đúng 13 mất + 9 đổi nhãn mức, p1 và p2 như nhau; main → p1 0 mất.
-- Kiểm tự chạy p1 + p2: verify 0 lỗi, quality --check đạt, tab-to-may-so 0 lệch, test 31 / 31. CI xanh cả hai SHA (suppliers, web, spec-diff, server).
-- Báo cáo: `nghiem-thu/web-dot-6-lan-3.md` (bằng chứng huayuan n119–n121 từng trang). Câu hỏi: `cau-hoi/web-dot-6-lan-3.md` (C1 chặn #1667, C2–C4 không chặn).
-- Chờ Khoa: huayuan n119–n121, C2 weichai-power Industrial Engine, C3 6 ô bore, C4 (mới) huayuan n103 / n104 tàu ở main.
-- Top 30: CHƯA đo (theo brief). Số đo cũ của tác giả đã cũ (main nhận #1697 đụng cách chọn) → đo lại sau câu trả lời.
-- Bị chặn: không. Phiên không nhắn được điều phối, chỉ báo qua tệp.
+# web-dot-6 lần 3 (phiên tiếp nhận) — 2026-12-14 ~20:00Z: XONG, CHỐT SHA, NGỪNG ĐẨY để soát. Không merge.
+- **SHA chốt: #1666 `web-dot-6/p1` 121cefe7, #1667 `web-dot-6/p2` fef3cbbe** (gộp main 55b90194). CI xanh cả hai (suppliers, web, spec-diff, server).
+- Theo Khoa 15/12: C1 bỏ huayuan n119 / n121 (10 bản ghi), giữ n120; C2 giữ 8 trang Industrial Engine weichai-power (kiểm a–d: 0 lần trong top 30 /
+  ứng viên, 0 mã trùng NCC khác; specs rỗng do bộ đọc — câu C5); C3 bỏ 6 ô bore. Trước đó: J 9 bản ghi nhãn mức, H 13 bản ghi tàu.
+- So đa tập mọi bản ghi: chỉ đúng các đổi trên; main → PR 0 mất / đổi. verify 0 lỗi, quality đạt, tab-to-may-so 0 lệch, test web-dot-6 qua.
+- Top 30 đo một lần (bidhist 14/12 19:02:55Z, 1.129 lượt): #1666 ↔ main 721 lượt đổi tập, #1667 ↔ #1666 166, cả hai ↔ main 788; 0 dòng chưa giải thích.
+- Báo cáo: `nghiem-thu/web-dot-6-lan-3.md` + `-top30.tsv`. Câu hỏi: `cau-hoi/web-dot-6-lan-3.md` (C4, C5 mới, không chặn).
+- Bị chặn: không.
