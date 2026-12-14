@@ -1,5 +1,7 @@
-# man-dong-co-3 — 2026-12-14 ~18:10 UTC
-- Bước 1 XONG (chờ CI): #1709 `feat/dong-co-chuan-hoa-43` đầu **19297c7c** (gộp main 4ba7e1f1); #1710 `feat/man-dong-co-don-vi` đầu **c8e0e318** (gộp #1709 + sửa 2 kỳ vọng "kWm"→"kW" của test #1704 theo luật đơn vị).
-- Đo main 4ba7e1f1 ↔ #1710 c8e0e318 (6.952 động cơ, 33.114 nhóm): số hãng đổi ngoài đơn vị 0; 114 nhóm chỉ đổi đơn vị; 12 nhóm đường cũ → bản chuẩn (cùng số); "mất" chỉ rpm / Hz vào điều kiện + 961500 / 8901500 → 96 / 890 (ngoại lệ #1709); không tách được 0 / 0; 1.838 nhóm có số hãng (= main); 189 dòng "tờ hãng chưa hiện" (= main).
-- Test tự chạy: Node liên quan xanh; Playwright spec-std / dong-co / man-dong-co / loc-dong-co / to-may 127/127 + 36/36 sau sửa.
-- Bước 2 (PR chồng #1710): đang làm.
+# man-dong-co-3 — 2026-12-14 ~18:45 UTC
+- Bước 1 XONG: #1709 đầu **19297c7c**, #1710 đầu **c8e0e318** (gộp main 4ba7e1f1 / #1709); CI cả hai xanh. Đo main ↔ #1710: số hãng đổi ngoài đơn vị 0, số mất 0 ngoài các đổi đã giải thích của #1709.
+- Bước 2 XONG: PR nháp **#1721** `feat/man-dong-co-3` (chồng #1710), đầu **4acb7ccb**; CI đang chạy (phiên đang theo dõi PR).
+- Ô lọc theo số hãng: 122 động cơ đổi khoá, loc-dong-co-so 0 lệch; 189/189 dòng tờ hãng hiện số của tờ; tab Tổ máy 0 mục mất; makers rỗng = chưa tách.
+- Lưu ý vận hành: kho máy đổi khoá sync-v3 → mỗi máy đồng bộ lại ~20 MB một lần; doc động cơ API +2 MB tổng.
+- Báo cáo `nghiem-thu/man-dong-co-3.md` (+ 3 .tsv, ảnh `man-dong-co-3/`). Câu hỏi `cau-hoi/man-dong-co-3.md` C1–C3 (không chặn).
+- Merge: #1709 → #1710 → #1721. Không bị chặn.

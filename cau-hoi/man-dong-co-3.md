@@ -1,0 +1,4 @@
+# Câu hỏi — man-dong-co-3 (PR #1721)
+- [ ] C1 | không chặn | "Ô lọc công suất" của Danh mục lọc theo công suất TỔ MÁY ghi ở các dòng nguồn (kVA / kW), không có số của hãng động cơ; PR giữ nguyên ô này. Có cần thêm ô lọc công suất ĐỘNG CƠ (kWm / HP, theo số hãng khi có) không? | Đề xuất: chưa làm; nếu cần thì PR riêng (ô mới, đo lại).
+- [ ] C2 | không chặn | Khí thải ghi trên tờ hãng mà NCC không ghi (5 dòng "tờ hãng có ghi") nay hiện trên chi tiết nhưng ô lọc Khí thải chưa theo chúng (bản chuẩn lưu {thang, mức}, ô lọc đọc chữ). Làm cho đủ? | Đề xuất: làm ở PR sau, quy đổi {thang, mức} sang mã ô lọc bằng bảng tường minh, đo lại.
+- [ ] C3 | không chặn | Bộ đọc ô Làm mát xếp "Jacket Water and Charge Air Cooled" (tờ Hyundai P126TI) vào cả "nước" lẫn "gió" vì chữ "Charge Air Cooled" (làm mát khí nạp). Bỏ cụm "charge air cooled" trước khi đọc như đã bỏ "intercooled"? | Đề xuất: có, sửa ở PR riêng kèm đo `loc-dong-co-so.mjs`.

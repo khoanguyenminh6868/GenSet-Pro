@@ -1,5 +1,12 @@
 # Đợt 6 — bộ đọc cho trang NCC đổi bố cục (phiên con web-dot-6-bo-cuc, 14/12/2026 UTC)
 
+**Cập nhật 15/12 (Khoa duyệt C1–C4):** #1701 đầu **604adaa2**: C1 xong — bỏ nguồn + tệp + bảng weichai-hm n120 / n121 (12 bản ghi lệch
+cột, liệt kê ở `web-dot-6-supermaly-61.tsv` dòng "C1 bỏ"); mọi mã cũ có đúng vai ở n334 / n335 (test). C2 giữ astra 300/375. C3 + C4:
+PR nháp **#1720** (chồng trên #1701, đầu 6e694176): bộ đọc mở cho 59 / 61 trang supermaly (n181 / n182 chưa: bất biến diesel ↔ khí, câu
+C5); tổ máy liên quan không nhận hãng tên trang (64 bản ghi đổi hãng → trống); +28 bản ghi, 0 mất, 0 ô số mất; 869 / 869 nguyên văn; bỏ
+riêng 4 ô mâu thuẫn mọi nguồn + bản ghi n128 tên tổ máy sai; verify 0 lỗi, test 3.407 / 0 lỗi, quality đạt, tab-to-may-so 0 lệch.
+Top 30: đo một lần cho #1701 (+ #1720) sau khi #1666 / #1667 merge (chỉ dẫn điều phối). Câu mới: `cau-hoi/web-dot-6-supermaly-61.md` (C5, C6).
+
 **Kết luận.** Trong 28 trang mà #1666 / #1667 "giữ bản cũ" (6 NCC), chỉ **supermaly** thật sự đổi bố cục (khối tổ máy chính nay hai
 cặp "nhãn：giá trị" một hàng) → viết bộ đọc riêng `PAIR_LABEL_ROWS`. **16 trang không đổi bố cục**: bảng mới trùng NGUYÊN DÒNG bảng cũ
 (weichai-power 13 trang, jlmech n104) — cờ "mất dữ liệu" là do lượt cào đánh số lại + xoá tệp nguồn của trang trùng. Ở weichai-heavy-machinery
