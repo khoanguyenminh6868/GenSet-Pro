@@ -1,0 +1,139 @@
+khoa	loai	truoc	sau
+6BT59G2|engPower	mat-so:1500,961500	100 ; 86 ; 92 ; 96 ; 110 ; 86KW ; 92kW ; 115 ; 110kW ; 106 ; 96KW ; 86/1500 ; 92/1500 ; 961500 ; 106/1500 ; 92KW/123HP ; 127kW	86 kW ; 92 kW ; 96 kW ; 100 kW ; 106 kW ; 110 kW ; 115 kW ; 127 kW ; 123 HP
+2206CE13TAG3|speed	mat-so:50,60	1500 ; 1800 ; 1500 ; 1500rpm ; 1800 ; 50 Hz / 1500 rpm, 60 Hz / 1800 rpm ; 1500 RPM (Changeable) ; 1800rpm	1500 rpm ; 1800 rpm ; 1500 rpm ; 1800 rpm ; 1500 / 1800 rpm
+2206CE13TAG3|speed	hang-cu-std	1500 ; 1800	1500 rpm ; 1800 rpm
+SC27G830D2|engPower	hang-chi-don-vi	565 kWm	565 kW
+SC4H180D2|engPower	hang-chi-don-vi	120 kWm	120 kW
+SC27G755D2|engPower	hang-chi-don-vi	505 kWm	505 kW
+SC7H250D2|engPower	hang-chi-don-vi	168 kWm	168 kW
+SC9D340D2|engPower	hang-chi-don-vi	228 kWm	228 kW
+SC4H160D2|engPower	hang-chi-don-vi	105 kWm	105 kW
+SC15G500D2|engPower	hang-chi-don-vi	330 kWm	330 kW
+SC4H95D2|engPower	hang-chi-don-vi	62 kWm	62 kW
+SC25G610D2|engPower	hang-chi-don-vi	405 kWm	405 kW
+SC25G690D2|engPower	hang-chi-don-vi	459 kWm	459 kW
+SC4H115D2|engPower	hang-chi-don-vi	78 kWm	78 kW
+SC12E460D2|engPower	hang-chi-don-vi	307 kWm ; 338 kWm	307 kW ; 338 kW
+SC7H230D2|engPower	hang-chi-don-vi	154 kWm	154 kW
+SC13G420D2|engPower	hang-chi-don-vi	280 kWm	280 kW
+SC27G900D2|engPower	hang-chi-don-vi	662 kWm	662 kW
+YC4D60D21|speed	mat-so:50,60	1500 ; 1500 RPM (50Hz) / 1800 RPM (60Hz) ; 1500 RPM	1500 rpm ; 1500 / 1800 rpm
+SC33W990D2|engPower	hang-chi-don-vi	660 kWm ; 726 kWm	660 kW ; 726 kW
+SC33W1150D2|engPower	hang-chi-don-vi	782 kWm ; 860 kWm	782 kW ; 860 kW
+6ETAA128G32|engPower	hang-chi-don-vi	360 kWm ; 400 kWm	360 kW ; 400 kW
+6ETAA128G31|engPower	hang-chi-don-vi	401 kWm ; 441 kWm	401 kW ; 441 kW
+6KTAA25G31|engPower	hang-chi-don-vi	728 kWm ; 800 kWm	728 kW ; 800 kW
+6ETAA118G31|engPower	hang-chi-don-vi	340 kWm ; 380 kWm	340 kW ; 380 kW
+6KTAA25G32|engPower	hang-chi-don-vi	685 kWm ; 754 kWm	685 kW ; 754 kW
+6KTAA25G311|engPower	hang-chi-don-vi	460 kWm ; 506 kWm	460 kW ; 506 kW
+6WTAA35G31|engPower	hang-chi-don-vi	882 kWm ; 970 kWm	882 kW ; 970 kW
+QSB59G3|engPower	hang-chi-don-vi	120 kWm ; 132 kWm	120 kW ; 132 kW
+QSB67G4|engPower	hang-chi-don-vi	168 kWm ; 185 kWm	168 kW ; 185 kW
+6KTAA25G39|engPower	hang-chi-don-vi	572 kWm ; 629 kWm	572 kW ; 629 kW
+6KTAA25G310|engPower	hang-chi-don-vi	520 kWm ; 572 kWm	520 kW ; 572 kW
+6WTAA35G311|engPower	hang-chi-don-vi	1118 kWm ; 1230 kWm	1118 kW ; 1230 kW
+6KTAA25G321|engPower	hang-chi-don-vi	880 kWm ; 968 kWm	880 kW ; 968 kW
+QSB67G3|engPower	hang-chi-don-vi	151 kWm ; 166 kWm	151 kW ; 166 kW
+6WTAA35G310|engPower	hang-chi-don-vi	1018 kWm ; 1120 kWm	1018 kW ; 1120 kW
+QSB59G2|engPower	hang-chi-don-vi	106 kWm ; 96 kWm	106 kW ; 96 kW
+6ETAA128G310|engPower	hang-chi-don-vi	450 kWm ; 495 kWm	450 kW ; 495 kW
+SC10E380D2|engPower	hang-chi-don-vi	255 kWm ; 280 kWm	255 kW ; 280 kW
+6WTAA35G32|engPower	hang-chi-don-vi	818 kWm ; 900 kWm	818 kW ; 900 kW
+6KTAA25G33|engPower	hang-chi-don-vi	622 kWm ; 684 kWm	622 kW ; 684 kW
+6KTAA25G34|engPower	hang-chi-don-vi	572 kWm ; 629 kWm	572 kW ; 629 kW
+SC12E420D2|engPower	hang-chi-don-vi	280 kWm ; 308 kWm	280 kW ; 308 kW
+6KTAA25G36|engPower	hang-chi-don-vi	460 kWm ; 506 kWm	460 kW ; 506 kW
+6ETAA118G21|engPower	hang-chi-don-vi	307 kWm ; 338 kWm	307 kW ; 338 kW
+6KTAA25G320|engPower	hang-chi-don-vi	820 kWm ; 902 kWm	820 kW ; 902 kW
+6ETAA118G33|engPower	hang-chi-don-vi	307 kWm ; 338 kWm	307 kW ; 338 kW
+6KTAA25G35|engPower	hang-chi-don-vi	520 kWm ; 572 kWm	520 kW ; 572 kW
+K4100D|engPower	hang-chi-don-vi	30,1 kWm ; 40 HP	30,1 kW ; 40 HP
+6ETAA118G32|engPower	hang-chi-don-vi	280 kWm ; 308 kWm	280 kW ; 308 kW
+WP4D66E200|speed	mat-so:50,60	1500 RPM (50Hz) / 1800 RPM (60Hz)	1500 / 1800 rpm
+SC13E550D2|engPower	hang-chi-don-vi	368 kWm ; 405 kWm	368 kW ; 405 kW
+6ETAA128G22|engPower	hang-chi-don-vi	339 kWm ; 373 kWm	339 kW ; 373 kW
+K4100ZD|engPower	hang-chi-don-vi	41 kWm ; 56 HP	41 kW ; 56 HP
+6ETAA118G22|engPower	hang-chi-don-vi	280 kWm ; 308 kWm	280 kW ; 308 kW
+8M33D975E310|engPower	mat-so:8901500,1500	880 ; 8901500 ; 975/1500	880 kW ; 890 kW ; 975 kW
+QSB59G31|engPower	hang-chi-don-vi	132 kWm ; 145 kWm	132 kW ; 145 kW
+QSB67G31|engPower	hang-chi-don-vi	209 kWm ; 230 kWm	209 kW ; 230 kW
+QSB67G32|engPower	hang-chi-don-vi	173 kWm ; 190 kWm	173 kW ; 190 kW
+6ETAA128G21|engPower	hang-chi-don-vi	368 kWm ; 405 kWm	368 kW ; 405 kW
+QSB59G33|engPower	hang-chi-don-vi	159 kWm ; 175 kWm	159 kW ; 175 kW
+QSB59G30|engPower	hang-chi-don-vi	116 kWm ; 128 kWm	116 kW ; 128 kW
+495D|engPower	hang-chi-don-vi	26,5 kWm ; 36 HP	26,5 kW ; 36 HP
+K4102D|engPower	hang-chi-don-vi	33 kWm ; 44 HP	33 kW ; 44 HP
+K4102ZD|engPower	hang-chi-don-vi	44 kWm ; 59 HP	44 kW ; 59 HP
+ZH4105ZLD|engPower	hang-chi-don-vi	55 kWm ; 75 HP	55 kW ; 75 HP
+KD186FAE|engPower	hang-chi-don-vi	5,8 kWm	5,8 kW
+KD186FAE|speed	hang-cu-std	3000	3000 rpm
+2110D|engPower	hang-chi-don-vi	18 kWm ; 24 HP	18 kW ; 24 HP
+490D|engPower	hang-chi-don-vi	21 kWm ; 28,5 HP	21 kW ; 28,5 HP
+KD192FE|engPower	hang-chi-don-vi	7,6 kWm	7,6 kW
+SC9D280D2|engPower	hang-chi-don-vi	185 kWm	185 kW
+495ZD|engPower	hang-chi-don-vi	36 kWm	36 kW
+6190ZLC|engPower	hang-chi-don-vi	450 kWm ; 610 HP	450 kW ; 610 HP
+Y4102G|engPower	hang-chi-don-vi	63 kWm ; 86 HP	63 kW ; 86 HP
+KD188FAE|engPower	hang-chi-don-vi	6,6 kWm	6,6 kW
+KD188FAE|speed	hang-cu-std	3000 ; 3000 3600	3000 / 3600 rpm ; 3000 rpm
+KD2V80|engPower	hang-chi-don-vi	12 kWm ; 13 kWm	12 kW ; 13 kW
+KD2V80|speed	hang-cu-std	3000 ; 3000 3600	3000 / 3600 rpm ; 3000 rpm
+KD195FE|engPower	hang-chi-don-vi	7,6 kWm ; 8 kWm	7,6 kW ; 8 kW
+M403|engPower	hang-chi-don-vi	11,5 kWm ; 18,5 kWm	11,5 kW ; 18,5 kW
+M403TC|engPower	hang-chi-don-vi	15,5 kWm ; 27 kWm	15,5 kW ; 27 kW
+2100D|engPower	hang-chi-don-vi	15 kWm ; 20 HP	15 kW ; 20 HP
+295D|engPower	hang-chi-don-vi	13,5 kWm ; 18,4 HP	13,5 kW ; 18,4 HP
+6L2632|engPower	hang-chi-don-vi	2085 kWm ; 2837 HP	2085 kW ; 2837 HP
+A12V190ZLC|engPower	hang-chi-don-vi	1200 kWm ; 1630 HP	1200 kW ; 1630 HP
+D20|engPower	hang-chi-don-vi	93 kWm	93 kW
+D25PRO|engPower	hang-chi-don-vi	118-125 kWm	118-125 kW
+D30TCIF|engPower	hang-chi-don-vi	93-125 kWm	93-125 kW
+D30TCIF180|engPower	hang-chi-don-vi	132 kWm	132 kW
+D30TCIF200|engPower	hang-chi-don-vi	125-147 kWm	125-147 kW
+D40TCIF|engPower	hang-chi-don-vi	95-147 kWm	95-147 kW
+D43TCIF|engPower	hang-chi-don-vi	121-162 kWm	121-162 kW
+D45TCIF|engPower	hang-chi-don-vi	140-176 kWm	140-176 kW
+D47TCIF|engPower	hang-chi-don-vi	147-180 kWm	147-180 kW
+G16MPI|engPower	hang-chi-don-vi	88 kWm	88 kW
+G16MPIV/G16MPIH|engPower	hang-chi-don-vi	91 kWm	91 kW
+H16V190ZLC|engPower	hang-chi-don-vi	2200 kWm ; 2993 HP	2200 kW ; 2993 HP
+H8L190ZLC|engPower	hang-chi-don-vi	1000 kWm ; 1361 HP	1000 kW ; 1361 HP
+KD1100E|engPower	hang-chi-don-vi	10,2 kWm	10,2 kW
+KD1100FE|engPower	hang-chi-don-vi	10,2 kWm	10,2 kW
+KD292F|engPower	hang-chi-don-vi	14 kWm	14 kW
+L12V190ZLC1|engPower	hang-chi-don-vi	1200 kWm ; 1633 HP	1200 kW ; 1633 HP
+L8190ZLC|engPower	hang-chi-don-vi	1129 HP ; 830 kWm	1129 HP ; 830 kW
+M403TCL|engPower	hang-chi-don-vi	33 kWm	33 kW
+PHF3020ZX1Q|engPower	hang-chi-don-vi	20 kWm	20 kW
+PHF3030Z1Q|engPower	hang-chi-don-vi	30 kWm	30 kW
+PHF4035ZX1Q|engPower	hang-chi-don-vi	35 kWm	35 kW
+PHF4050ZL1Q|engPower	hang-chi-don-vi	50 kWm	50 kW
+PHF6070ZL1Q|engPower	hang-chi-don-vi	70 kWm	70 kW
+PHF6100ZL1Q|engPower	hang-chi-don-vi	100 kWm	100 kW
+PHF6260ZL1Q|engPower	hang-chi-don-vi	260 kWm	260 kW
+QSB59G32|engPower	hang-chi-don-vi	140 kWm ; 155 kWm	140 kW ; 155 kW
+S6190ZLC1|engPower	hang-chi-don-vi	1225 HP ; 900 kWm	1225 HP ; 900 kW
+S8190ZLC1|engPower	hang-chi-don-vi	1200 kWm ; 1633 HP	1200 kW ; 1633 HP
+SC13E520D2|engPower	hang-chi-don-vi	348 kWm ; 383 kWm	348 kW ; 383 kW
+X:KD170F|speed	hang-cu-std	3000 3600	3000 / 3600 rpm
+X:KD156FA/XE:KD186FAE|engPower	hang-chi-don-vi	5,8 kWm	5,8 kW
+X:KD178F/XE:KD178FE|engPower	hang-chi-don-vi	3,7 kWm	3,7 kW
+X:KD188FA/XE:KD188FAE|engPower	hang-chi-don-vi	6,6 kWm	6,6 kW
+X:KD192F/XE:KD192FE|engPower	hang-chi-don-vi	7,6 kWm	7,6 kW
+Y4100|engPower	mat-so:3000	75/3000	75 HP
+Y4100|engPower	hang-cu-std	75/3000	75 HP
+Y4102|engPower	mat-so:3000	90/3000	90 HP
+Y4102|engPower	hang-cu-std	90/3000	90 HP
+YD380|engPower	mat-so:3000	27/3000	27 HP
+YD380|engPower	hang-cu-std	27/3000	27 HP
+YD385|engPower	mat-so:3000	32/3000	32 HP
+YD385|engPower	hang-cu-std	32/3000	32 HP
+YD480|engPower	mat-so:3000	38/3000	38 HP
+YD480|engPower	hang-cu-std	38/3000	38 HP
+YN25PLUS|engPower	hang-chi-don-vi	75-118 kWm	75-118 kW
+YN25PLUS160|engPower	hang-chi-don-vi	101-118 kWm	101-118 kW
+YN25PLUS170|engPower	hang-chi-don-vi	125 kWm	125 kW
+YND485|engPower	mat-so:3000	46/3000	46 HP
+YND485|engPower	hang-cu-std	46/3000	46 HP
+YSD490|engPower	mat-so:3000	57/3000	57 HP
+YSD490|engPower	hang-cu-std	57/3000	57 HP
