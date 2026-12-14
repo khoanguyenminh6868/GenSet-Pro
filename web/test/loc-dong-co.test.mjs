@@ -22,7 +22,9 @@ test("điều tốc: cơ khí / điện tử / ECU theo chữ nguồn; hai kiể
 
 test("làm mát: nước (két nước) / không khí; ô hai môi chất là Khác", () => {
   const cases = { Water: ["water"], "水冷": ["water"], "Forced Water Cooling Cycle": ["water"], Radiator: ["water"], "Liquid (water + 50% glycol)": ["water"], "wassergekühlt": ["water"],
-    "整体自带风扇闭式 循环水冷": ["water"], "Air cooled": ["air"], "风冷": ["air"], "air-water": ["khac"], "OIL TO AIR & AIR TO AIR": ["khac"], "1 Pump / 2 Loop Cooling System": ["khac"] };
+    "整体自带风扇闭式 循环水冷": ["water"], "Air cooled": ["air"], "风冷": ["air"], "air-water": ["khac"], "OIL TO AIR & AIR TO AIR": ["khac"], "1 Pump / 2 Loop Cooling System": ["khac"],
+    // soát #1668 điểm 2: cụm intercooler / aftercooler không đẩy ô sang Khác.
+    "Water-cooled, turbocharged, air to air intercooled": ["water"], "Radiator cooled, air-to-air aftercooler": ["water"], "Air to air charge cooled": ["khac"] };
   for (const [t, want] of Object.entries(cases)) assert.deepEqual(L.coolOf(t), want, t);
 });
 
@@ -30,7 +32,9 @@ test("khởi động: điện 12 / 24 V chỉ khi chữ ghi điện áp; khí n�
   const cases = { Electrical: ["e"], "Electric （电启动）": ["e"], "电起动": ["e"], "24V": ["e24"], DC24V: ["e24"], "Electric 24 volt DC": ["e24"], "24V 3.7KW": ["e24"],
     "12V ELECTRIC": ["e12"], "Electric Starting System, DC 12V": ["e12"], "12V/24V options": ["e12", "e24"], "12/24V options": ["e12", "e24"],
     "Recoil or Electric": ["e", "recoil"], "Recoil start (Manual) & Key start (Electric)": ["e", "recoil"], "24V DC Electric Start / Air Start": ["e24", "air"],
-    "24V DC; -20°C standard (-38°C optional dual preheater)": ["e24"], Hydraulic: ["khac"] };
+    "24V DC; -20°C standard (-38°C optional dual preheater)": ["e24"], Hydraulic: ["khac"],
+    // soát #1668 điểm 1: khí nén không kéo theo Điện.
+    "Air starter": ["air"], "Air motor start": ["air"], "Pneumatic starting motor": ["air"], "Electric starter, air starter optional": ["e", "air"] };
   for (const [t, want] of Object.entries(cases)) assert.deepEqual(L.startOf(t), want, t);
 });
 

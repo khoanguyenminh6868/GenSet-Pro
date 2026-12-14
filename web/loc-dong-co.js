@@ -35,8 +35,11 @@
   const COOL_MIX = /air\s*[-/]\s*water|water\s*[-/]\s*air|\bto\s+air\b|\bair\s+to\b/i;
   const COOL_WATER = /water|liquid|radiator|wasser|水冷|循环水|冷却水/i;
   const COOL_AIR = /air[\s-]*cool|风冷|luftgek/i;
+  // Bộ làm mát khí nạp ghi kèm kiểu làm mát động cơ ("Water-cooled, turbocharged, air to air intercooled"): bỏ cụm intercooler /
+  // aftercooler trước khi đọc, để chữ "air to air" của nó không đẩy cả ô sang Khác (soát #1668 điểm 2, Khoa 14/12/2026).
+  const COOL_IC = /\b(?:air|water|oil)[\s-]*(?:to|[-/])[\s-]*(?:air|water)[\s-]*(?:charge[\s-]*)?(?:inter|after)[\s-]*cool\w*/gi;
   function coolOf(text) {
-    const t = nf(text), out = [];
+    const t = nf(text).replace(COOL_IC, " "), out = [];
     if (COOL_MIX.test(t)) return [OTHER];
     if (COOL_WATER.test(t)) out.push("water");
     if (COOL_AIR.test(t)) out.push("air");
@@ -47,14 +50,17 @@
   const V12 = /(?<![\d.])12\s*(?:v\b|vdc\b|volts?\b|\/\s*24\s*v)|dc\s*12\s*v/i;
   const V24 = /(?<![\d.])24\s*(?:v\b|vdc\b|volts?\b)|dc\s*24\s*v|12\s*v?\s*\/\s*24\s*v/i;
   const S_ELEC = /electr|电启动|电起动|电|battery|starter|\bmotor\b|key\s*start/i;
-  const S_AIR = /air\s*start|pneumatic|气动|压缩空气/i;
+  const S_AIR = /air[\s-]*(?:start|motor)|pneumatic|气动|压缩空气/i;
+  // Cụm khởi động khí nén ("Air starter", "Air motor start"): bỏ trước khi tìm chữ của khởi động điện (starter / motor), để không
+  // xếp khí nén vào Điện (soát #1668 điểm 1, Khoa 14/12/2026).
+  const S_AIR_PHRASE = /\b(?:air|pneumatic)[\s-]*(?:start(?:er|ing)?(?:[\s-]*motor)?|motor(?:[\s-]*start(?:er|ing)?)?)\b/gi;
   const S_RECOIL = /recoil|manual|hand\s*start|手/i;
   function startOf(text) {
     const t = nf(text), out = [];
     const v12 = V12.test(t), v24 = V24.test(t);
     if (v12) out.push("e12");
     if (v24) out.push("e24");
-    if (!v12 && !v24 && S_ELEC.test(t)) out.push("e");
+    if (!v12 && !v24 && S_ELEC.test(t.replace(S_AIR_PHRASE, " "))) out.push("e");
     if (S_AIR.test(t)) out.push("air");
     if (S_RECOIL.test(t)) out.push("recoil");
     return out.length ? out : [OTHER];
