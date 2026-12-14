@@ -69,7 +69,8 @@ test("chấm lá: chưa rõ → đạt / không đạt / cần xác nhận; đ�
   const mk = (name, status = "unclear", extra = {}) => ({ part: "controller", name, item: name, status, ...extra });
   const parts = [mk("RS485"), mk("Bảo vệ chạm đất"), mk("Modbus TCP", "met", { sourceQuote: "Modbus TCP", note: "agent" }), mk("Chia tải")];
   CMAN.manualChecks(parts, doc("INTELILITE4AMF20"), { stash: CM.stash });
-  assert.equal(parts[0].status, "confirm"); assert.ok(parts[0].ctlManual.open); // RS485 cần mô-đun
+  // RS485 cần mô-đun CM-RS232-485 (manual nêu tên): đạt qua mô-đun (comap-mo-dun, Khoa 14/12/2026; ca kỹ ở comap-mo-dun.test.mjs).
+  assert.equal(parts[0].status, "met"); assert.deepEqual(parts[0].viaModule, ["CM-RS232-485"]); assert.ok(!parts[0].ctlManual.open);
   assert.equal(parts[1].status, "unclear"); // chạm đất: không thấy trong manual → giữ
   const p2 = parts[2];
   assert.equal(p2.status, CMAN.tokenVerdict(doc("INTELILITE4AMF20"), "modbus_tcp").v === "yes" ? "met" : "confirm");
@@ -90,7 +91,7 @@ test("chấm lá: chưa rõ → đạt / không đạt / cần xác nhận; đ�
 test("bộ thấp nhất đủ (pairScore): kết luận manual thay dòng datasheet", () => {
   const facts = [{ supplierId: "comap", n: 1, line: "Remote display via RS485" }];
   assert.equal(CM.pairScore(["RS485"], facts).met, 1);
-  assert.equal(CM.pairScore(["RS485"], facts, [], CMAN.manualPairOf(doc("INTELILITE4AMF20"))).met, 0); // cần mô-đun
+  assert.equal(CM.pairScore(["RS485"], facts, [], CMAN.manualPairOf(doc("INTELILITE4AMF20"))).met, 0); // cần mô-đun, cặp chưa có mô-đun
   assert.equal(CM.pairScore(["RS485"], [], [], CMAN.manualPairOf(doc("INTELILITE4AMF25"))).met, 1); // có sẵn
   assert.deepEqual(CM.pairScore(["RS485"], facts, [], null), CM.pairScore(["RS485"], facts));
   // Cần mô-đun: dòng của bộ không đủ, mô-đun của cặp có chức năng thì đạt qua mô-đun.

@@ -14,7 +14,7 @@
 //    agent) mà manual ghi không có / cần mô-đun / cần dongle / tuỳ cấu hình → "cần xác nhận" (manual trái datasheet: không chọn hộ).
 //    Lá "không đạt" giữ nguyên. Kết quả giữ agent ở `codeWas` (commRestore trả lại: lũy đẳng), cờ `ctlManual`.
 // Hàm thuần: không import config-bot.mjs (config-bot import tệp này).
-import { subsOf, isRemoteGeneric } from "./ctl-module.mjs";
+import { subsOf, isRemoteGeneric, COMM_MODULES, modShows, MODULE_LABEL } from "./ctl-module.mjs";
 import { protClause, splitClauses, srcIds, ID_VI } from "./ctl-req.mjs";
 
 // Danh sách trạng thái, khoá model và bộ kiểm `manualFindings` nằm ở verify.mjs: bot chép RIÊNG verify.mjs vào thư mục `_check`
@@ -142,7 +142,7 @@ export function tokenGroupsOf(name) {
   if (subs.length) {
     const gs = subs.map((s) => SUB_TOKENS[s.k]);
     if (gs.some((g) => !g)) return null;
-    return gs.map((g) => (Array.isArray(g) ? { any: g } : g));
+    return gs.map((g, i) => ({ ...(Array.isArray(g) ? { any: g } : g), sub: subs[i] }));
   }
   const { parts } = splitClauses(t);
   const pcs = parts.map((p) => protClause(p));
@@ -162,9 +162,104 @@ export function partVerdict(doc, name) {
   return { v, rows, per };
 }
 const VI = { yes: "có sẵn", module: "cần mô-đun", confirm: "cần xác nhận", no: "không có" };
+
+// ---------- Đạt qua mô-đun theo manual (comap-mo-dun, Khoa duyệt 14/12/2026 câu C1 của comap-pr2) ----------
+// Cổng mà luật Q2 (ctl-module.mjs) chỉ tính từ chính bộ điều khiển: khi manual của CHÍNH bộ (đúng đời, khoá MANUAL_KEYS) ghi chức năng có
+// nhờ mô-đun cắm cùng hãng và nêu TÊN mô-đun, thì tính đạt qua mô-đun đó, như cổng Ethernet: bộ chọn kèm mô-đun (controller.modules, nhãn
+// "Mô-đun chọn theo tài liệu hãng, NCC chưa chào", rfqOf hỏi NCC chào kèm), ghi chú "RS232 nằm trên mô-đun CM-RS232-485, không có sẵn trên
+// bộ điều khiển". Giữ nguyên: manual không nêu tên mô-đun / cần dongle / tuỳ cấu hình / "Chưa chắc" → cần xác nhận; mô-đun manual nêu
+// mà không có trong COMM_MODULES (IL-NT RS232-485, IL-NT-S-USB, IB-Lite, CM-Ethernet: chưa có tờ, chưa có mã) → cần xác nhận; phần chỉ
+// gồm 4G / GSM / Internet / Ethernet → luật mô-đun cũ (commModules, tờ mô-đun). Manual không ghi số khe cắm mô-đun: cấu hình cần ≥ 2
+// mô-đun mà một mô-đun do luật này thêm → cần xác nhận, nêu tên các mô-đun (không tính đạt cả hai khi chưa biết số khe).
+export const MODULE_PORTS = new Set(["RS485", "RS232", "USB", "BMS", "Modbus", "SNMP", "CAN"]);
+// Mô-đun của một dòng manual (`mo_dun`, "A hoặc B" = một trong hai) có trong COMM_MODULES, đúng tên model.
+export const namedModules = (r) => String(r?.mo_dun || "").split(/\s+hoặc\s+|\s*[;,]\s*/).map((x) => x.trim()).flatMap((x) => COMM_MODULES.filter((m) => m.model === x));
+export const portNote = (ks, model) => `${ks.join(", ")} nằm trên mô-đun ${model}, không có sẵn trên bộ điều khiển.`;
+export const SLOT_NOTE = (doc, mods) => `Manual ${doc.manual} không ghi số khe cắm mô-đun: cần NCC xác nhận ${doc.model} cắm được cùng lúc ${mods.join(" + ")}.`;
+// Một phần → { groups: [{ sub, v, rows, mods, how }] } khi MỌI chức năng nó nêu có sẵn hoặc có mô-đun nêu tên, và ít nhất một là cổng Q2
+// qua mô-đun; null thì phần đi luật cũ. how: "yes" có sẵn; "port" cổng Q2 qua mô-đun manual nêu; "sheet" 4G / Ethernet… qua mô-đun manual
+// nêu mà tờ của mô-đun ghi chức năng (modShows, như luật cũ). `modFacts`: key mô-đun → dòng tờ của nó.
+export function moduleRoute(doc, name, modFacts = new Map()) {
+  const groups = tokenGroupsOf(name);
+  if (!doc || !groups || !groups.every((g) => g.sub)) return null;
+  const out = [];
+  for (const g of groups) {
+    const tvs = g.any.map((t) => tokenVerdict(doc, t)), tv = tvs.reduce((a, b) => (RANK[b.v] > RANK[a.v] ? b : a));
+    if (tv.v === "yes") { out.push({ sub: g.sub, v: "yes", rows: tv.rows.filter((r) => rowVerdict(r) === "yes"), mods: [], how: "yes" }); continue; }
+    if (tv.v !== "module") return null;
+    const rows = tvs.flatMap((t) => t.rows).filter((r) => rowVerdict(r) === "module"), how = MODULE_PORTS.has(g.sub.k) ? "port" : "sheet";
+    let mods = [...new Map(rows.flatMap(namedModules).map((m) => [m.key, m])).values()];
+    if (how === "sheet") mods = mods.filter((m) => (modFacts.get(m.key) || []).some((f) => modShows(f.line, g.sub, m)));
+    if (!mods.length) return null;
+    out.push({ sub: g.sub, v: "module", rows, mods, how });
+  }
+  return out.some((g) => g.how === "port") ? { groups: out } : null;
+}
+// Chọn mô-đun cho các phần (mỗi chức năng cần mô-đun một mô-đun): mô-đun cấu hình đã có trước, rồi mô-đun được nhiều chức năng nêu nhất,
+// rồi thứ tự COMM_MODULES. Ghi `use` vào từng nhóm; trả các mô-đun MỚI (chưa có ở `have`).
+export function pickModules(routes = [], have = []) {
+  const keys = new Set(have.map((m) => m.key)), count = new Map(), chosen = [];
+  for (const r of routes) for (const g of r.groups) for (const m of g.mods) count.set(m.key, (count.get(m.key) || 0) + 1);
+  for (const r of routes) for (const g of r.groups) {
+    if (g.how === "yes") continue;
+    let m = g.mods.find((y) => keys.has(y.key));
+    if (!m) { m = [...g.mods].sort((a, b) => count.get(b.key) - count.get(a.key) || COMM_MODULES.indexOf(a) - COMM_MODULES.indexOf(b))[0]; keys.add(m.key); chosen.push(m); }
+    g.use = m;
+  }
+  return chosen;
+}
+const modSrc = (doc, m, rows) => { const r = rows.find((y) => namedModules(y).some((z) => z.key === m.key)) || rows[0]; return { supplierId: doc.supplierId, n: null, line: sentenceOf(doc, r), by: "manual", manual: doc.manual, page: r.trang || null }; };
+// Các phần qua mô-đun theo manual (gọi đầu manualChecks). `ctl`: c.controller (modules của commModules đã có).
+function moduleChecks(parts, doc, { stash, ctl, modFacts }) {
+  const routed = [];
+  for (const x of parts) {
+    if (x.part !== "controller" || x.ctlManual || !(x.status === "unclear" || (x.status === "met" && !x.viaModule?.length))) continue;
+    const r = moduleRoute(doc, x.name || x.item, modFacts);
+    if (r) routed.push({ x, r });
+  }
+  if (!routed.length) return;
+  const have = (ctl?.modules || []).flatMap((m) => COMM_MODULES.filter((y) => y.model === m.model));
+  const chosen = pickModules(routed.map((y) => y.r), have), all = [...new Set([...have, ...chosen].map((m) => m.model))];
+  const slot = chosen.length > 0 && all.length >= 2;
+  for (const { x, r } of routed) {
+    const mg = r.groups.filter((g) => g.use), used = [...new Map(mg.map((g) => [g.use.key, g.use])).values()];
+    const first = mg.find((g) => g.how === "port").rows[0], quote = sentenceOf(doc, first);
+    const also = r.groups.flatMap((g) => g.rows).filter((y) => y !== first).map((y) => ({ sub: y.chuc_nang, supplierId: doc.supplierId, n: null, line: sentenceOf(doc, y) }));
+    const was = x.status;
+    stash(x);
+    if (x.unverified) { x.codeWas.unverifiedWas = true; delete x.unverified; }
+    const notes = used.map((m) => { const ks = mg.filter((g) => g.use === m).map((g) => g.sub.k); return ks.every((k) => k === "Ethernet") ? `Ethernet nằm trên mô-đun ${m.model}, không phải trên bộ điều khiển.` : portNote(ks, m.model); });
+    Object.assign(x, { sourceQuote: quote, factSrc: { supplierId: doc.supplierId, n: null, line: quote, manual: doc.manual, page: first.trang || null },
+      ctlManual: { key: doc.key, v: "module", rows: r.groups.flatMap((g) => g.rows.map((y) => y.id)), modules: used.map((m) => m.model), ...(slot ? { open: true, slot: all } : {}) } });
+    if (also.length) x.alsoQuotes = also; else delete x.alsoQuotes;
+    delete x.hint; delete x.wordsMissing;
+    if (slot) {
+      Object.assign(x, { status: "confirm", confirm: "order", offered: `Theo manual ${doc.model}: cần mô-đun ${used.map((m) => m.model).join(" + ")}`,
+        note: `${was === "met" ? "Datasheet / câu trả lời ghi có, nhưng manual ghi cần mô-đun. " : ""}${notes.join(" ")} ${SLOT_NOTE(doc, all)}` });
+      continue;
+    }
+    delete x.confirm;
+    Object.assign(x, { status: "met", viaModule: used.map((m) => m.model), moduleNote: MODULE_LABEL,
+      offered: `Qua mô-đun ${used.map((m) => `${m.model}${m.order ? ` (mã ${m.order})` : ""}`).join(" + ")}: ${r.groups.map((g) => `${g.sub.k} (${g.use ? g.use.model : "bộ điều khiển"})`).join(", ")}`,
+      note: `${MODULE_LABEL}. ${notes.join(" ")} Theo manual ${doc.manual}.` });
+  }
+  if (slot || !ctl) return;
+  // Mô-đun vào cấu hình (thẻ web, rfqOf hỏi NCC); mô-đun commModules đã chọn thì chỉ thêm chức năng vào `why`.
+  for (const m of [...have, ...chosen]) {
+    const ks = [...new Set(routed.flatMap(({ r }) => r.groups.filter((g) => g.use?.key === m.key).map((g) => g.sub.k)))];
+    if (!ks.length) continue;
+    const cur = (ctl.modules || []).find((y) => y.model === m.model);
+    if (cur) { cur.why = [...new Set([...(cur.why || []), ...ks])]; continue; }
+    const rows = routed.flatMap(({ r }) => r.groups.filter((g) => g.use?.key === m.key).flatMap((g) => g.rows));
+    (ctl.modules ||= []).push({ model: m.model, make: m.make, ...(m.order ? { order: m.order } : {}), compat: modSrc(doc, m, rows), offeredBy: null, label: MODULE_LABEL, why: ks, manual: true });
+  }
+}
 // Các lá BĐK của một cấu hình (đã qua commWords / ctlStd / commModules / ctlOptions) + doc manual của BĐK cấu hình (khoá đúng model).
-export function manualChecks(parts = [], doc, { stash }) {
+// `ctl` (c.controller) + `modFacts` (CM.moduleFacts): cho phần đạt qua mô-đun theo manual (moduleChecks); không truyền thì như cũ trừ việc
+// phần cổng Q2 manual ghi cần mô-đun nêu tên vẫn được tính đạt (không ghi mô-đun vào cấu hình).
+export function manualChecks(parts = [], doc, { stash, ctl = null, modFacts = new Map() }) {
   if (!doc) return;
+  moduleChecks(parts, doc, { stash, ctl, modFacts });
   for (const x of parts) {
     if (x.part !== "controller" || x.ctlManual) continue;
     const pv = partVerdict(doc, x.name || x.item);
@@ -190,4 +285,12 @@ export function manualChecks(parts = [], doc, { stash }) {
   }
 }
 // Cổng của pairScore (bộ thấp nhất đủ): tên phần → v của manual (null = không có kết luận).
-export const manualPairOf = (doc) => (doc ? (name) => partVerdict(doc, name)?.v ?? null : null);
+// `route(name, modFacts)` / `mods(names)`: đạt qua mô-đun theo manual (moduleRoute) cho pairScore / bestPair.
+export function manualPairOf(doc) {
+  if (!doc) return null;
+  const fn = (name) => partVerdict(doc, name)?.v ?? null;
+  fn.route = (name, modFacts) => moduleRoute(doc, name, modFacts);
+  // Mô-đun manual nêu cho các phần: ứng viên của bestPair (manual nêu tên = ghép được), kể cả khi datasheet không nêu.
+  fn.mods = (names = [], modFacts = new Map()) => [...new Map(names.flatMap((n) => (fn(n) === "module" ? moduleRoute(doc, n, modFacts)?.groups || [] : []).filter((g) => g.how === "port").flatMap((g) => g.mods)).map((m) => [m.key, m])).values()];
+  return fn;
+}
