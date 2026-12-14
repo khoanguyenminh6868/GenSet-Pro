@@ -26,6 +26,7 @@ const CASES = [
   ["tecgen-fujian", 573, "SC7H250D2", "compr", "17.3:1"],
   ["tecgen-fujian", 695, "YC4A180L-D20", "compr", "17:1"],
   ["tecgen-fujian", 681, "YCD4V22D-55", "disp", "2"],
+  ["tecgen-fujian", 721, "MN4100ZDS-42", "disp", "4.15L"],
   ["jinlongteng-fujian", 111, "4008-30TAG3", "compr", "13.6:1"],
   ["chenxing-weifang", 171, "SC4H160D2", "compr", "17:1"],
 ];
