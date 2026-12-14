@@ -26,7 +26,9 @@ test("model có tờ hai tần số, hoặc NCC ghi đúng tần số tờ hãng
 });
 test("danh sách khớp tờ nguồn: số nguồn có trong hồ sơ perkins và dòng 1500 / 1800 v/p đúng", () => {
   const cn = JSON.parse(fs.readFileSync(new URL("./cn/perkins.json", import.meta.url), "utf8"));
-  for (const key of ["1104D44TG2", "1106A70TAG4", "1506AE88TAG1", "403A11G1", "403A15G1", "404A22G1", "2206DE13TAG2", "2206DE13TAG3", "2506CE15TAG3", "2506DE15TAG1"]) {
+  // 2206D-E13TAG3 ra khỏi danh sách 14/12/2026: perkins.com có tờ 1.500 v/p riêng [1085] bên cạnh tờ 1.800 v/p [1002].
+  assert.equal(makerOneHz({ key: "2206DE13TAG3" }), null);
+  for (const key of ["1104D44TG2", "1106A70TAG4", "1506AE88TAG1", "403A11G1", "403A15G1", "404A22G1", "2206DE13TAG2", "2506CE15TAG3", "2506DE15TAG1"]) {
     const one = makerOneHz({ key });
     assert.ok(one, key);
     const rpm = one.hz === 50 ? "1500" : "1800", other = one.hz === 50 ? "1800" : "1500";
