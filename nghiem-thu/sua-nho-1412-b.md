@@ -1,27 +1,27 @@
 # sua-nho-1412-b — 2 PR nháp: công suất 5 dòng (PR A) + 6 việc nhỏ (PR B) (Khoa duyệt 14/12/2026)
 
 **Kết luận:** XONG cả hai, nháp, KHÔNG merge. Mọi giá trị đổi đều là ngoại lệ tường minh hoặc một chỗ sửa bộ đọc đã so trên MỌI bản ghi.
-- **PR A #1692** `fix/cong-suat-5-dong` (base đã đổi về `main` vì #1679 vào main a9ad4fde; đã gộp main), đầu nhánh 8cc726ae, CI 5/5 xanh.
-  depco n2548 / n2632 / n2013 + genlitec n523: `fixpower` theo phần đầu / câu mở đầu trang; repower-gas n1001: sửa bộ đọc nhãn.
-- **PR B #1693** `fix/sua-nho-1412-b` từ main a9ad4fde, đầu nhánh 43301e4c, CI 5/5 xanh.
+- **PR A #1692** `fix/cong-suat-5-dong` (base = main; đã gộp main 4ba7e1f1), đầu nhánh 46c14895. depco n2548 / n2632 / n2013 + genlitec n523:
+  `fixpower` theo phần đầu / câu mở đầu trang; repower-gas n1001: sửa bộ đọc nhãn; + 5 trang depco Khoa duyệt thêm (soat-1679 mục 5):
+  n2253 / n2518 / n2611 / n2612 / n2614 (đọc lại cả 5 nguồn: khớp). Tổng 16 bản ghi đổi, chỉ `power`.
+- **PR B #1693** `fix/sua-nho-1412-b` từ main a9ad4fde, đã gộp main 4ba7e1f1 (xung đột chỉ ở suppliers/CLAUDE.md, giữ cả hai), đầu nhánh f1a30f29.
   (1) genlitec n1041 `SHEET_BORE_ONLY`; (2) westinpower bỏ bảng n1118; (3) deman ghép 9 dòng tách (`joins`); (4) / (5) deman ĐÃ CÓ trên main;
   (6) koten tờ khác tần số = cấu hình riêng (3 tờ nạp).
 
 **Số liệu chính (so theo nội dung MỌI bản ghi `fromSupplier`, bỏ số thứ tự bảng / dòng; script riêng)**
-- PR A (main a9ad4fde ↔ nhánh): 80.430 → 80.430, **8 đổi, chỉ `power`**: depco 5 (n2548 máy + đầu phát, n2632 máy + đầu phát, n2013 máy),
-  genlitec 1, repower-gas 2. spec-diff CI xanh. Sửa bộ đọc: 0 bản ghi đổi ngoài repower-gas n1001 (jichai "2000/2500kW/kVA" không đổi).
+- PR A (main 4ba7e1f1 ↔ 46c14895): 80.947 → 80.947, **16 đổi, chỉ `power`** (depco 13, genlitec 1, repower-gas 2); sửa bộ đọc: chỉ repower n1001.
 - PR B: 80.430 → 80.441: **+12** (deman 9 dòng ghép, koten 3 tờ), **−1** (westinpower n1118), **1 đổi** (genlitec n1041: +4 xi lanh, +2.3 L).
   spec-diff ghép theo VỊ TRÍ nên báo thêm 15 "cyl đổi" + 15 chuẩn hoá ở deman n5002 / 5003: đều là dòng dời chỗ do chèn dòng ghép, nội dung y cũ.
 - koten: chạy lại `sheet-datasheets` 296 link bằng mã main và mã nhánh, cùng chữ (`pdf-dot-3/tai`): tờ nhận khác ĐÚNG 3 tờ, mọi tờ khác y cũ.
 - Top 30 (do-gop, cùng bidhist 13:59Z, `GENBID_STD_ENGINE=0`, gốc main a9ad4fde, 1.129 lượt, 0 lỗi):
   PR B **1 / 1.129 lượt đổi, giải thích được**: IB2400043707#0 dòng tờ mới koten KDY-70/S 50 Hz vào, stephill 670KVA bị đẩy ra.
-  PR A (nhánh 8cc726ae): **0 / 1.129 lượt đổi** (các dòng depco / genlitec / repower-gas sửa không ở top 30 lượt nào, trước lẫn sau).
+  PR A đo lại sau 5 trang thêm (gốc main 4ba7e1f1 ↔ 46c14895): **4 / 1.129 lượt đổi, 4 / 4 giải thích được**: DPK-DP-88 (n2611 / 2612)
+  vào IB2400325367#0, ra IB2300083611#0; DPK-DM-550 n2253 vào IB2500371475#0, ra IB2500503506#0; dòng khác bị đẩy. (5 dòng đầu: 0 lượt.)
 - verify 0 lỗi; `quality --check` không xấu đi (cả hai); test mới `cong-suat-5-dong.test.mjs` (6), `sua-nho-1412-b.test.mjs` (6), có ca âm.
 
 **Xung đột có thể có**
 - PR B ↔ #1686 (`pdf-dot-3/b`): gộp thử chỉ xung đột `suppliers/cn/koten-power.json`. Phần PR B = 3 bảng n1008 / 1023 / 1024 + 3 mục `sources`
   cùng n (thay bảng tờ cũ 0 bản ghi cùng URL); #1686 sửa phần OCR n4003+. Gộp: giữ cả hai. Không đụng tệp nào khác của #1686.
-- PR A sửa `web/catalog.js` cạnh `CONG_SUAT_GHI_SAI`; PR B sửa `SHEET_BORE_ONLY`: hai chỗ xa nhau, gộp thử sạch (chưa chạy, dự kiến).
 
 **Câu chờ Khoa:** không có câu bắt buộc. Lưu ý để Khoa biết (không đổi gì thêm):
 - genlitec n523: bảng đó là bảng "60Hz" (tiêu đề "68KVA Deutz Diesel Generator-60Hz"); câu mở đầu trang không ghi Hz. Đã sửa đúng như brief.
@@ -42,6 +42,10 @@
 - depco n2013: công suất trống vì ngoại lệ cũ `nopower` (Khoa 24/11/2026, "kVA gõ sai"). Mục mới `from: null` (mã `fixpower` nhận "ô trống") chạy SAU nó, chỉ điền khi ô còn trống. Test cũ `gia-tri-sai.test.mjs` sửa theo (CI lần 1 đỏ đúng chỗ này).
 - genlitec n523: bản ghi không có tên tổ máy → mục khớp theo `model` động cơ BF4M2012 + dòng "Prime Power:60KW/75KVA".
 - repower-gas: `fromLabelTable` đọc ô "a/b kw/kva" (hai số rồi hai đơn vị KHÁC nhau, cùng thứ tự). Trước đó ô không đọc được nên "| Rated power | 660 kw" (công suất động cơ, đề mục "1.2 Gas engine" không có trong bảng lưu) thành công suất tổ máy. Quét `cn/`: chỉ 4 ô có dạng này (repower-gas 2, jichai 2 do bộ đọc tờ riêng đọc).
+- Khoa duyệt thêm 14/12/2026 (tin điều phối; `soat-1679.md` mục 5), tự đọc lại phần đầu từng nguồn — khớp cả 5:
+  n2253 DPK-DM-550 362/450, 396/495 → 400/500, 440/550; n2518 DPK-DP-275 180/225, 200/250 → 200/250, 220/275; n2611 + n2612 DPK-DP-88
+  52/65, 57/72 → 64/80, 70/88; n2614 DPK-DP-66 36/45, 40/50 → 48/60, 53/66 (8 bản ghi, máy + đầu phát cùng dòng).
+  Chỉ liệt kê, KHÔNG sửa: n2612 phần đầu ghi "Engine Model: 1104A-44TG2" mà bản ghi động cơ là 1104A-44TG1 (bảng chi tiết), đã có từ trước.
 - Mã: `web/catalog.js` (CONG_SUAT_GHI_SAI mục 4, `fixpower` nhận `from: null`, `fromLabelTable`), test `suppliers/cong-suat-5-dong.test.mjs`, `cong-suat-ghi-sai.test.mjs` (đếm chỉ mục của việc cũ), `gia-tri-sai.test.mjs`, `web/CLAUDE.md`.
 
 ## PR B — #1693 `fix/sua-nho-1412-b`
@@ -54,7 +58,7 @@
 
 ## Top 30
 - Cùng bidhist (tải 13:59:46Z, 1.630 doc, 990 gói / 1.129 lượt), `GENBID_STD_ENGINE=0` cả ba lần đo, 0 lỗi. Gốc main a9ad4fde; A = 8cc726ae (lần đo đầu bị hệ thống giết vì thiếu bộ nhớ khi chạy ba lượt song song, đo lại từ đầu); B = 0a06ee87 (43301e4c sau đó chỉ đổi test).
-- A: 0 lượt đổi. B: 1 lượt đổi (IB2400043707#0: vào koten KDY-70/S n1008 50 Hz, ra stephill 670KVA 1103A-33TG2 — bị đẩy ở ranh top 30). Không dòng "KHÁC".
+- A lần 1 (5 dòng đầu, gốc a9ad4fde ↔ 8cc726ae): 0 lượt đổi. A lần 2 (thêm 5 trang depco, gốc main 4ba7e1f1 ↔ 46c14895, cùng bidhist): 4 lượt đổi, mọi dòng vào / ra là dòng depco DPK-DP-88 / DPK-DM-550 đã sửa hoặc dòng bị chúng đẩy (`.tsv` mục `top30-a`). B: 1 lượt đổi (IB2400043707#0: vào koten KDY-70/S n1008 50 Hz, ra stephill 670KVA 1103A-33TG2 — bị đẩy ở ranh top 30). Không dòng "KHÁC".
 
 ## Cách đo / script (scratchpad, không commit)
 - `dumpall.mjs` + `cmp.mjs` (mọi bản ghi `fromSupplier`, so theo nội dung, `IGN=row,table`), `regen-deman.mjs` (đọc lại 3 PDF dải: mã main ↔ mã nhánh), `kins.mjs` (chèn 3 tờ koten), `rm1118.mjs`, `topcmp.mjs` (mọi dòng vào / ra top 30, xếp theo cặp NCC + động cơ của bản ghi đổi).
