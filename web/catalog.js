@@ -5241,6 +5241,9 @@
     [1268, "FDK-W550/H1", "WP13D490E310", "16:1", "15 (landtop-fuzhou, longkai-power, shanhua; depco-power 16)"],
   ].map(([n, genset, engine, line, others]) => ({ genset, engine, keys: ["compr"], khoa: "điều phối 13/12/2026 (soát #1619 mục 2)",
     why: `[fdk-energy n${n}] tờ ghi "| Compression Ratio | ${line}"; nguồn khác ghi ${others}: hai nguồn khác nhau, bỏ ô nén của tờ, không ghi số thay` }));
+  // (to-may-sua-nho việc 7, Khoa duyệt 14/12/2026) n1088 FDK-P165/H1 1106A-70TAG2 "| Compression Ratio | 6:1"; 20+ NCC khác ghi 16 / 17 / 18.2.
+  FDK_COMPR_DROP.push({ genset: "FDK-P165/H1", engine: "1106A-70TAG2", keys: ["compr"], khoa: "Khoa 14/12/2026",
+    why: "[fdk-energy n1088] tờ ghi \"| Compression Ratio | 6:1\" cho 1106A-70TAG2; nguồn khác ghi 16:1 / 17:1 / 18.2:1 (agg, depco, fg-wilson, genlitec, kaihua, keypower, mpmc, pauway, sanq, voltgent, weiman…): bỏ riêng ô nén, giữ dòng, không ghi số thay" });
   SHEET_FORMATS.push({ supplierId: "fdk-energy", format: "fdkFDK", parts: true, title: /^Datasheet: FDK-\S+$/, drop: FDK_COMPR_DROP });
   SHEET_PICK.fdkFDK = (lines) => {
     const L0 = lines.map((l) => String(l).trim()), end = L0.indexOf("Sales Promises");

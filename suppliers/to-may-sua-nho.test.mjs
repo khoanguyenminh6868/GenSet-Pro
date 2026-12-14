@@ -101,6 +101,18 @@ test("maverick n1004 AGF-66S: chỉ prime 60 kVA / 48 kW (dòng công suất nh�
   assert.equal(C.sheetPick("maverick-generators", t.rows.map((l) => l.replace("| 60 | 48 | 66 | 53", "| 62 | 48 | 66 | 53"))).power, undefined);
 });
 
+test("fdk-energy n1088 FDK-P165/H1 1106A-70TAG2: bỏ riêng ô nén \"6:1\" (Khoa duyệt 14/12/2026), dòng tờ giữ, số khác giữ", () => {
+  const recs = recsOf("fdk-energy");
+  const e = one(recs, 1088, "engine");
+  assert.equal(e.model, "1106A-70TAG2");
+  assert.deepEqual(spec(e, "compr"), []);
+  assert.deepEqual([spec(e, "cyl"), spec(e, "disp"), spec(e, "bore")], [["6"], ["7.01L"], ["105×135"]]);
+  const cn = JSON.parse(fs.readFileSync(path.join(ROOT, "cn", "fdk-energy.json"), "utf8"));
+  assert.ok(cn.specTables.find((t) => t.n === 1088).rows.includes("| Compression Ratio | 6:1"));
+  const d = C.SHEET_FORMATS.find((f) => f.supplierId === "fdk-energy").drop.find((x) => x.genset === "FDK-P165/H1");
+  assert.equal(d.khoa, "Khoa 14/12/2026");
+});
+
 test("mpmc MCL200(S)-1 QSL8.9-G2: ô nén 17.73:1 bỏ (Khoa duyệt bỏ 14/12/2026)", () => {
   const d = C.SHEET_FORMATS.find((f) => f.supplierId === "mpmc-powertech").drop.find((x) => x.engine === "QSL8.9-G2");
   assert.match(d.why, /Khoa duyệt bỏ 14\/12\/2026/); assert.doesNotMatch(d.why, /chờ Khoa/);
