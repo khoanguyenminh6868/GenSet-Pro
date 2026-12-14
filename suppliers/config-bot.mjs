@@ -398,9 +398,13 @@ export function originOfHsmt(text, sizing = null) {
   }
   let bestG = null, bestP = null, whole = false, kinds = new Set();
   const L = String(text ?? "").split("\n").map((x) => x.replace(/\s+/g, " ").trim());
+  const choice = choiceLinesOf(L), anywhere = anywhereLinesOf(L);
   L.forEach((l, i) => {
-    if (l.length > 600 || !/\bG\s?-?(7|20)\b/.test(l) || !ORIGIN_W.test([L[i - 2], L[i - 1], l].join(" "))) return;
+    if (l.length > 600 || !/\bG\s?-?(7|20)\b/.test(l) || !(ORIGIN_W.test([L[i - 2], L[i - 1], l].join(" ")) || labelThreeUp(L, i))) return;
     if (/ví dụ|vi du/i.test([L[i - 2], L[i - 1]].join(" "))) return;
+    // One of the ways a choice allows ("…đáp ứng một trong bốn yêu cầu sau:" + "+ Động cơ có thương hiệu của các nước G7 và đầu phát …",
+    // IB2500287209, Khoa 15/12/2026): no group the engine must be of.
+    if (choice[i]) return;
     // The clauses that are a rule when another clause of the line is not (ruleClausesOf); the line itself when all are.
     const cl = ruleClausesOf(l), g7 = cl ?? l;
     if (cl === "") return;
@@ -445,10 +449,14 @@ export function originOfHsmt(text, sizing = null) {
   L.forEach((l, i) => {
     // An example on the line or in its own cell (the line above, unless this line starts a row of its own).
     if (l.length > 600 || !/\bG\s?-?(7|20)\b/.test(l) || NOT_BASIS.test(l) || (!ROW_START.test(l) && NOT_BASIS.test(L[i - 1] || ""))) return;
+    if (choice[i]) return;
     // A line read by its clauses (ruleClausesOf): the basis its G7 / G20 clauses say ("thương hiệu G7" beside "xuất xứ Asian"
-    // is the brand), else its label.
+    // is the brand), else its label. A line of the sentence that lets the set be assembled in or out of the group
+    // (anywhereLinesOf): what the rest of that sentence says. A line whose every G7 / G20 clause is a wider one ("Hãng sản
+    // xuất/model/xuất xứ: Có thương hiệu của các nước G7 hoặc tương đương, xuất xứ hàng chính hãng", IB2300249535): the value
+    // of those clauses, before its label.
     const cl = ruleClausesOf(l);
-    kinds.add((cl && placeOrBrand(cl)) || basisOfLine(L, i));
+    kinds.add(anywhere.get(i) || (cl && placeOrBrand(cl)) || (cl === "" && !LINE_NOT.test(l) && wideBasisOf(l)) || basisOfLine(L, i));
   });
   return { ...best, ...(bestG && bestP && bestG.origin !== bestP.origin ? { gensetOrigin: bestG.origin, gensetQuote: bestG.quote } : {}),
     scope: whole ? "genset" : "parts", basis: whole && kinds.size === 1 && kinds.has("brand") ? "brand" : "origin" };
@@ -474,14 +482,66 @@ const PART_OF = [["engine", /động cơ|engine/i], ["alternator", /đầu phát
 const OTHER_ITEM = /\bATS\b|tủ (chuyển|điện|hòa|điều khiển bơm)|bơm|van\b|ống|vỏ|giá đỡ|phụ tùng|vật tư|linh kiện|cáp\b/i;
 const BRAND_PLACE = /th[ưu][ơo]ng\s*hi[ệe]u\s*(c[óo]\s*)?xu[ấa]t\s*x[ứu]|xu[ấa]t\s*x[ứu]\s*(c[ủu]a\s*)?(h[ãa]ng|th[ưu][ơo]ng\s*hi[ệe]u|nh[àa]\s*s[ảa]n\s*xu[ấa]t)/gi;
 const NOT_PART_RULE = /ti[êe]u\s*chu[ẩa]n|c[ôo]ng\s*ngh[ệe]|tham\s*kh[ảa]o/i;
-const placeOrBrand = (t) => { const c = String(t || "").replace(BRAND_PLACE, "thương hiệu"); return BASIS_ORIGIN.test(c) ? "origin" : BASIS_BRAND.test(c) ? "brand" : null; };
+// Assembled in the group OR out of it (Khoa 15/12/2026, IB2300249535: "máy do hãng các nước G7 sản xuất, lắp ráp tại các nước G7
+// hoặc tại các nước không thuộc G7" is the G7 BRAND, assembled anywhere; IB2300223728 "… lắp ráp tại các nước thuộc khối G7 hoặc do
+// các hãng của các nước thuộc khối G7 sản suất, lắp ráp tại các nước không thuộc khối G7"): the place is no rule, so the phrase is
+// left out before brand or place is told. Only when the same group is named on both sides of "hoặc".
+const ANYWHERE_RE = /,?\s*(?:v[àa]\s*)?l[ắa]p\s*r[áa]p\s*(?:t[ạa]i|[ởo])\s*(?:c[áa]c\s*)?(?:n[ưu][ớo]c\s*)?(?:thu[ộo]c\s*)?(?:kh[ốo]i\s*|nh[óo]m\s*)?G\s?-?(7|20)\b\s*(?:ho[ặa]c|hay|v[àa])\s*(?:do[^.;]{0,80}?l[ắa]p\s*r[áa]p\s*)?(?:t[ạa]i\s*|[ởo]\s*)?(?:c[áa]c\s*)?(?:n[ưu][ớo]c\s*)?(?:kh[ôo]ng\s*thu[ộo]c|ngo[àa]i)\s*(?:c[áa]c\s*n[ưu][ớo]c\s*)?(?:kh[ốo]i\s*|nh[óo]m\s*)?G\s?-?\1\b/giu;
+const placeOrBrand = (t) => { const c = String(t || "").replace(ANYWHERE_RE, "").replace(BRAND_PLACE, "thương hiệu"); return BASIS_ORIGIN.test(c) ? "origin" : BASIS_BRAND.test(c) ? "brand" : null; };
+// The lines (index → basis) of a sentence that holds ANYWHERE_RE, the HSMT's lines being cut anywhere in it ("Máy phát điện do các
+// hãng của các nước thuộc khối G7 sản suất, lắp ráp" + "tại các nước thuộc khối G7 hoặc tại các nước không thuộc khối G7."): the
+// sentence from the ". " before the phrase (at most 400 characters back) to the phrase's end, told by placeOrBrand.
+function anywhereLinesOf(L) {
+  const out = new Map(), at = [];
+  let J = "";
+  for (const l of L) { at.push(J.length); J += l + " "; }
+  for (const m of J.matchAll(ANYWHERE_RE)) {
+    const dot = J.lastIndexOf(". ", m.index), s = dot >= 0 && m.index - dot <= 400 ? dot + 2 : Math.max(0, m.index - 400), e = m.index + m[0].length;
+    const b = placeOrBrand(J.slice(s, e));
+    if (!b) continue;
+    L.forEach((l, i) => { if (at[i] < e && at[i] + l.length > s && /\bG\s?-?(7|20)\b/.test(l)) out.set(i, b); });
+  }
+  return out;
+}
+// Brand or place of a line whose every G7 / G20 clause is a wider one (ruleClausesOf ""): what the clauses' values say (the clause
+// after its last ":" before the group); a place in any of them is the place. null when they say neither.
+function wideBasisOf(l) {
+  const G = /\bG\s?-?(7|20)\b/;
+  const bs = String(l || "").split(CLAUSE_CUT).filter((c) => c && G.test(c)).map((c) => placeOrBrand(c.slice(c.lastIndexOf(":", c.search(G)) + 1)));
+  return bs.includes("origin") ? "origin" : bs.includes("brand") ? "brand" : null;
+}
+// Lines that are one of the ways a choice allows (as brandSyncOf's SYNC_CHOICE / ofChoice of web/bidprice.js): the line naming the
+// choice before its G7 / G20 ("Động cơ và đầu phát phải đáp ứng một trong bốn tổ hợp: …; động cơ G7 + đầu phát …"), and the list
+// items ("+ …", "- …", "a) …") under a line that names it and ends with ":" ("… đáp ứng một trong bốn yêu cầu sau:").
+// The group as the other way to the set's own brand ("Động cơ cùng thương hiệu với tổ máy hoặc động cơ thương hiệu các nước G7", the lô
+// of IB2500287209 Phần 2, whose HSMT says "đáp ứng một trong hai yêu cầu sau: + Động cơ cùng thương hiệu với tổ máy + Động cơ có thương
+// hiệu của các nước thuộc khối G7") is a choice too.
+const CHOICE_RE = /một\s*trong\s*(các|\d+|hai|ba|bốn|năm|sáu)\s*(tổ\s*hợp|yêu\s*cầu|phương\s*án|trường\s*hợp|lựa\s*chọn|cấu\s*hình)/i;
+const OR_SET_BRAND = /cùng\s*(thương|nhãn)\s*hiệu[^;.]{0,30}tổ\s*máy[^;.]{0,40}?\bhoặc\b[^;.]{0,80}?\bG\s?-?(7|20)\b|\bG\s?-?(7|20)\b[^;.]{0,60}?\bhoặc\b[^;.]{0,40}?cùng\s*(thương|nhãn)\s*hiệu[^;.]{0,30}tổ\s*máy/i;
+export function choiceLinesOf(L) {
+  const out = L.map(() => false), G = /\bG\s?-?(7|20)\b/;
+  L.forEach((l, i) => {
+    const m = CHOICE_RE.exec(l || ""), g = (l || "").search(G);
+    if ((m && g > m.index) || OR_SET_BRAND.test(l || "")) out[i] = true;
+    if (m && /:\s*$/.test(l)) for (let j = i + 1; j < L.length && /^\s*([-+•*–]|[a-zđ]\))\s*\S/i.test(L[j] || ""); j++) out[j] = true;
+  });
+  return out;
+}
+// The cell's label three lines up (IB2300062472 HSMT, Khoa 15/12/2026: "Hãng sản xuất:" / "Thuộc các nước" / "1 bắt buộc đáp ứng" /
+// "nhóm G7, OECD,"): only a line that is a label alone (ends with ":", ≤ 60 characters) naming origin, and no label between it and
+// the G7 / G20 line (no ":" on the two lines between), so another row's label is not taken.
+function labelThreeUp(L, i) {
+  const t = L[i - 3] || "";
+  return t.length <= 60 && /:\s*$/.test(t) && ORIGIN_W.test(t) && ![L[i - 2], L[i - 1]].some((x) => /:/.test(x || ""));
+}
 export function partOriginOfHsmt(text) {
   const out = { engine: null, alternator: null, controller: null };
   const NOT_BASIS = /ví dụ|vi du|ưu đãi|ưu tiên|khuyến (nghị|khích)|\(\s*\d+\s*điểm/i;
   const L = String(text ?? "").split("\n").map((x) => x.replace(/\s+/g, " ").trim());
-  const G = /\bG\s?-?(7|20)\b/, says = placeOrBrand;
+  const G = /\bG\s?-?(7|20)\b/, says = placeOrBrand, choice = choiceLinesOf(L);
   L.forEach((l, i) => {
     if (l.length > 600 || !G.test(l) || (!ROW_START.test(l) && NOT_BASIS.test(L[i - 1] || ""))) return;
+    if (choice[i]) return;
     if (!ORIGIN_W.test([L[i - 2], L[i - 1], l].join(" "))) return;
     // The clauses ("; " or ". " apart) that name the group.
     // A line ruleClausesOf reads by its clauses ("Động cơ thương hiệu G7, xuất xứ Asian", Khoa 13/12/2026) is cut at ", <label>" too,
