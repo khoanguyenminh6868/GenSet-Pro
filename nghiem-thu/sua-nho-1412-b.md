@@ -4,7 +4,7 @@
 - **PR A #1692** `fix/cong-suat-5-dong` (base = main; đã gộp main 4ba7e1f1), đầu nhánh 46c14895. depco n2548 / n2632 / n2013 + genlitec n523:
   `fixpower` theo phần đầu / câu mở đầu trang; repower-gas n1001: sửa bộ đọc nhãn; + 5 trang depco Khoa duyệt thêm (soat-1679 mục 5):
   n2253 / n2518 / n2611 / n2612 / n2614 (đọc lại cả 5 nguồn: khớp). Tổng 16 bản ghi đổi, chỉ `power`.
-- **PR B #1693** `fix/sua-nho-1412-b` từ main a9ad4fde, đã gộp main 4ba7e1f1 (xung đột chỉ ở suppliers/CLAUDE.md, giữ cả hai), đầu nhánh f1a30f29.
+- **PR B #1693** `fix/sua-nho-1412-b` từ main a9ad4fde, đã gộp main ae8f32d2 (gồm #1686), đầu nhánh 4cdc7e2d; nội dung so main y như trước.
   (1) genlitec n1041 `SHEET_BORE_ONLY`; (2) westinpower bỏ bảng n1118; (3) deman ghép 9 dòng tách (`joins`); (4) / (5) deman ĐÃ CÓ trên main;
   (6) koten tờ khác tần số = cấu hình riêng (3 tờ nạp).
 
@@ -20,8 +20,8 @@
 - verify 0 lỗi; `quality --check` không xấu đi (cả hai); test mới `cong-suat-5-dong.test.mjs` (6), `sua-nho-1412-b.test.mjs` (6), có ca âm.
 
 **Xung đột có thể có**
-- PR B ↔ #1686 (`pdf-dot-3/b`): gộp thử chỉ xung đột `suppliers/cn/koten-power.json`. Phần PR B = 3 bảng n1008 / 1023 / 1024 + 3 mục `sources`
-  cùng n (thay bảng tờ cũ 0 bản ghi cùng URL); #1686 sửa phần OCR n4003+. Gộp: giữ cả hai. Không đụng tệp nào khác của #1686.
+- #1686 đã vào main: xung đột `suppliers/cn/koten-power.json` ĐÃ GIẢI (bản main + 3 bảng / 3 mục nguồn n1008 / 1023 / 1024 của PR B; script
+  kiểm main không đổi 3 n đó, nhánh không đổi gì khác). Top 30 đo trên gốc a9ad4fde / 4ba7e1f1; main sau đó nhận #1698 / #1710 (đọc điều tốc, đơn vị kW động cơ): số đo có thể cũ.
 
 **Câu chờ Khoa:** không có câu bắt buộc. Lưu ý để Khoa biết (không đổi gì thêm):
 - genlitec n523: bảng đó là bảng "60Hz" (tiêu đề "68KVA Deutz Diesel Generator-60Hz"); câu mở đầu trang không ghi Hz. Đã sửa đúng như brief.
