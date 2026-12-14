@@ -7,3 +7,4 @@
 - Việc riêng đề xuất: SmartGen HGM9510 trơn trộn đời (7 gói main ghi 5/5, tách thì HGM9510N 4/5).
 - Bị chặn: send_message từ phiên cloud về điều phối bị từ chối (elevated_session_untrusted_device); báo qua tệp này.
 - 14:12 UTC: nhận tin điều phối — Khoa duyệt cả 3 câu (khoá "InteliLite AMF25 / AMF20 (SW 1.9)"; NT GC / BaseBox giữ chung khoá; mã đặt hàng vẫn cần xác nhận). Không đẩy thêm vào #1684. Context phiên này quá 45 %: DỪNG, PR 2 cho phiên mới theo "Bàn giao PR 2" ở nghiem-thu/comap-nap-manual.md (nhánh `feat/comap-manual-ket-luan` từ `fix/comap-tach-doi` 1d310669).
+- 15:03 UTC: #1684 ĐÃ MERGE vào main (main 389f21c1). PR 2 tạo nhánh `feat/comap-manual-ket-luan` từ `origin/main` (không còn chồng nhánh fix).
