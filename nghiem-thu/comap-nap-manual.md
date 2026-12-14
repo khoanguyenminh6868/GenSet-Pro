@@ -1,19 +1,19 @@
 # comap-nap-manual: PR 1 tách đời ComAp (14/12/2026); PR 2 nạp kết luận manual: đang làm
 
-## Kết luận PR 1 (#1684, nháp, `fix/comap-tach-doi`, đầu nhánh c230af48)
+## Kết luận PR 1 (#1684, nháp, `fix/comap-tach-doi`, đầu nhánh 1d310669, đã gộp main 8ecd1221)
 - Mỗi đời một khoá: InteliGen 500 ↔ 500 G2, InteliGen 200 ↔ InteliGen4 200, InteliGen NTC GC ↔ NTC BaseBox. Tên đầy đủ "InteliGen 500 G2", "InteliGen4 200", "IG-NTC GC", "InteliGen NTC BaseBox" ra đúng tờ (comap 1008, 1009, 1005, 1007). Lỗi cũ lộ ra khi đo: doc "InteliGen 500" trên main chỉ mang số của tờ 500 G2 (42 giá trị), không số nào của tờ 1022.
 - Tên trơn: "InteliGen NTC" / "IG-NTC" → GC và BaseBox, cần xác nhận; "InteliGen4" → InteliGen4 200, cần xác nhận; "InteliGen 500" trơn không lấy 500 G2; "InteliGen 200" không lấy InteliGen4 200 (chưa có tờ: 0 dòng).
 - AMF25 / AMF20 / "InteliLite AMF25" không ghi đời: không chọn đời nào, kể cả khi chỉ InteliLite 4 có datasheet. Bot: đạt / không đạt về chức năng BĐK → "cần xác nhận" (`ctlGen`, tính như chưa rõ); không đổi tên BĐK theo tờ; không lấy doc bản chuẩn. Trang Danh mục / Tổ máy: liệt kê như nhiều đời, câu nêu ba đời.
-- Bộ tra BĐK: thêm chữ ComAp (history log, run hours, Ishort, water temp, 3 ph Gen current, RS 485, monochromatic / TFT, OFF-MAN-AUT, Chrg…), bỏ dòng phủ định. Sửa thêm `lowestCtlRows`: tên trơn nhiều đời chấm mỗi tờ một dòng (trước gộp dòng mọi đời dưới tên tờ đầu).
+- Bộ tra BĐK: thêm chữ ComAp (history log, run hours, Ishort, water temp, 3 ph Gen current, RS 485, monochromatic / TFT, OFF-MAN-AUT, Chrg…), bỏ dòng phủ định. Sửa thêm `lowestCtlRows`: tên trơn ComAp nhiều đời chấm mỗi tờ một dòng (trước gộp dòng mọi đời dưới tên tờ đầu); hãng khác giữ như main (điều phối 14/12).
 
 ## Số liệu chính (main e905f0d4 ↔ PR 1)
 | Phép | Kết quả |
 |---|---|
-| CI c584f073 và c230af48 (verify, trọn bộ test suppliers, quality, web, spec-diff) | xanh cả hai |
+| CI c584f073, c230af48, 8d1ee391 (verify, trọn bộ test suppliers, quality, web, spec-diff) | xanh; 1d310669 đang chạy |
 | verify / quality --check (tự chạy) | 438 bản ghi 0 lỗi / không chỉ số nào xấu đi |
 | Bản chuẩn BĐK, mọi giá trị | chỉ khoá ComAp đổi; 131/132 giá trị cũ chuyển nguyên sang khoá mới, 1 là tên model; 51 giá trị mới (tờ 1022, 1007 trước bị che) |
 | Top 30 do-gop (990 gói, 1.129 lượt) | giống từng byte, 0 lượt lỗi |
-| Bộ thấp nhất đủ (1.426 gói có chữ HSMT, 264 gói nêu truyền thông) | Deep Sea: 0 gói đổi bộ chọn; SmartGen 48 gói đổi tên HGM9510N → HGM9510 (cùng điểm); ComAp 16 đổi bộ, 2 đổi mô-đun, 177 đổi chức năng chưa rõ |
+| Bộ thấp nhất đủ (1.426 gói có chữ HSMT, 264 gói nêu truyền thông) | main 8ecd1221 ↔ 1d310669: Deep Sea 0, SmartGen 0 gói đổi; ComAp 16 đổi bộ, 2 đổi mô-đun, 177 đổi chức năng chưa rõ, 39 đổi dòng phụ |
 | Màn Danh mục BĐK + Tổ máy | Playwright `danh-muc-bdk-doi`, `to-may-bdk`: đạt (ảnh AMF25 trong phần chi tiết) |
 
 ## Câu cần Khoa quyết
@@ -53,9 +53,8 @@
 Ma trận 119 khoá BĐK có dòng × 36 mục `CTL_WORDS` (4.284 ô): 18 ô mới có dòng (đều ComAp), 33 ô đổi DÒNG gợi ý (vẫn có dòng; không đổi số đếm). Danh sách: TSV phép `tu-khoa-ctlLineFor`.
 
 ### Bộ thấp nhất đủ (lowestCtlRows, mọi model BĐK × 1.426 gói)
-- 264 gói có yêu cầu truyền thông: 264 đổi ít nhất một dòng (tách tờ cho Deep Sea / SmartGen / ComAp), bộ CHỌN đổi ở 243 dòng gói × hãng.
-- Deep Sea: 264 gói, bộ chọn y nguyên; chỉ thêm dòng (tờ đời cũ và tờ MKII nay mỗi tờ một dòng).
-- SmartGen: 48 gói đổi tên bộ chọn HGM9510N → HGM9510, cùng số đạt / chưa rõ (trước: HGM9510 trơn mang dòng của cả hai tờ dưới tên HGM9510N; nay hai dòng bằng điểm, dòng đầu là HGM9510).
+- Đo lại sau gộp main: main 8ecd1221 ↔ nhánh 1d310669. Deep Sea, SmartGen: 0 gói đổi (dòng lẫn bộ chọn). Lượt trước (tách tờ mọi hãng) đổi 48 gói SmartGen HGM9510N → HGM9510; điều phối 14/12 yêu cầu PR ComAp không đổi hãng khác → tách tờ chỉ áp ComAp, test giữ HGM9510N.
+- Việc riêng đề xuất (chưa làm): hãng khác cùng lỗi trộn đời. HGM9510 trơn chấm dòng HGM9510 + HGM9510N dưới tên HGM9510N: tách riêng thì HGM9510N chỉ đạt 4/5 ở 7 gói (vd. IB2400113937, IB2400115378, IB2400440994) mà main ghi 5/5; Deep Sea tách thì không đổi bộ chọn.
 - ComAp: 234 gói đổi dòng, 195 đổi bộ chọn hay chức năng của bộ chọn. 177 chỉ đổi chức năng chưa rõ (thêm chứng minh màn hình, nhật ký của InteliNano AMF5, InteliLite 4 AMF25 / MRS16; bớt ở InteliGen NT / NTC BaseBox, xem dưới). 16 đổi bộ: InteliGen NT → InteliGen NTC BaseBox (14) / 500 G2 (2), vì dòng "InteliGen NT" trước là InteliGen trơn gộp mọi đời (nay NT chỉ dòng của NT, mất ắc quy / sạc / dừng khẩn / sự kiện vốn của tờ khác; cùng số truyền thông, bộ khác đứng trước). 2 đổi mô-đun: NT 1/1 → NT 1/1 + InternetBridge-NT (cùng lý do). 39 chỉ đổi dòng phụ.
 - Chấm yêu cầu BĐK theo luật mới AMF25 / AMF20: không đổi bộ thấp nhất đủ (chấm theo tờ), chỉ đổi check của cấu hình có BĐK NCC ghi AMF25 / AMF20 (19 dòng bảng của NCC: AMF25 11, AMF20 8) → "cần xác nhận đời". Chưa chạy lại lượt bot thật (agent, tốn tiền).
 
@@ -74,10 +73,13 @@ Ma trận 119 khoá BĐK có dòng × 36 mục `CTL_WORDS` (4.284 ô): 18 ô m�
 ## Bàn giao PR 2 (`feat/comap-manual-ket-luan`, chồng #1684)
 Đầu vào: `nghiem-thu/manual-comap-ket-luan.json` (1.706 dòng, 16 model, 15 quyển; trường id, model, sw, muc, chuc_nang, hsmt, ansi, tu_khoa, trang_thai, mo_dun, so_lieu, ghi_chu, manual, trang). Trạng thái: có sẵn 1.446, cần mô-đun 127, tuỳ cấu hình 107, không thấy trong manual 13, không có 9, cần dongle 4.
 
-Chờ quyết trước khi viết mã:
-1. "tuỳ cấu hình" (107: ECU đã khai, ứng dụng hai tổ / cho thuê / điện mặt trời, "công suất ngược chưa chắc" của AMF8…) brief không nêu. Đề xuất: như Options (cần xác nhận, tính chưa rõ).
-2. 21 chỗ manual trái datasheet không có trong JSON (chỉ bảng gộp 9 dòng của manual-comap.md; câu hai phía ở `trich-manual\mau-thuan.md` trên máy Khoa). Cần danh sách tường minh (model, trường, số nguồn datasheet + dòng) để "theo manual, hiện cả hai nguồn" là ngoại lệ từng ca, không nới luật chung.
-3. Khoá bản SW 1.9: đề xuất "InteliLite AMF25 (SW 1.9)" / "InteliLite AMF20 (SW 1.9)" (thêm luật vào CONTROLLERS của catalog.js và vào `comapCore` / GENERATION để AMF25 trơn liệt kê cả ba đời; CTL_MANY_GEN đã có tên ba đời).
+Điều phối đã chốt (14/12/2026, tin 11:35Z và 12:47Z):
+1. "tuỳ cấu hình" như Options → "cần xác nhận", tính chưa rõ, không tự đạt, không trượt. ECU "tuỳ cấu hình" = chỉ khi động cơ có ECU. Hoà đồng bộ InteliLite 4 AMF25 "tuỳ cấu hình" không đạt yêu cầu hoà.
+2. Năm dòng ghi_chu "Chưa chắc" (AMF8 / AMF9 công suất ngược, InteliGen 500 Modbus TCP + SNMP, NTC GC màn hình): "cần xác nhận".
+3. 21 chỗ trái datasheet: KHÔNG đưa mau-thuan.md lên (có câu nguyên văn ComAp); ghép theo model + chức năng từ bảng "Manual trái datasheet trong repo" của manual-comap.md; riêng InteliGen 500 Modbus TCP / SNMP giữ "cần xác nhận".
+4. Khoá "InteliLite AMF25 (SW 1.9)" / "InteliLite AMF20 (SW 1.9)": đồng ý, nhãn nội bộ.
+5. Một chức năng nhiều dòng (bảo vệ, cảnh báo, đo, ngõ vào): gộp theo hsmt / tu_khoa; dòng "có sẵn" không che dòng "cần mô-đun" của cổng khác. `tu_khoa` dạng `ctl_words:<từ>` = chức năng chưa có khoá chuẩn.
+6. NT GC / NT BaseBox, mã đặt hàng: giữ như PR 1.
 
 Hướng làm đề xuất (chưa làm):
 - Nguồn mới trong `cn/comap.json`: mục `manualFindings[]` (hoặc bảng `specTables` n 7001+ có `kind: "manual-conclusion"`), mỗi dòng: model, chức năng, trạng thái, `manual` + `trang`, chữ là lời kết luận của mình ("Kết luận đọc từ manual InteliGen 1000 Global Guide 4.1.0, trang 8: có sẵn"). Không đặt vào `quote`.
