@@ -1,5 +1,5 @@
 # lees-ban-trung (PDF đợt 3 phần A, a3: lees tờ nhiều bản + thay bảng tờ cũ)
-- 2026-12-14 ~12:45 UTC: XONG. PR nháp **#1680** `pdf-dot-3/a3` (base `pdf-dot-3/a2`), đầu nhánh **01d14b74** (13:25 UTC gộp a2 38569aca sau khi #1663 vào main; xung đột base hết, dữ liệu lees chạy lại y nguyên; top 30 đo ở e52daa57). CI đang chạy lại.
+- 2026-12-14 ~12:45 UTC: XONG. PR nháp **#1680** `pdf-dot-3/a3` (base `pdf-dot-3/a2`), đầu nhánh **11e98277** (14:00 UTC gộp a2 795dc944 = soát #1665: tờ 424 → a3 467; dữ liệu a3 chạy lại y nguyên; sửa test LEES_NO_MAKE xét đúng hai tờ ngoại lệ; top 30 đo ở e52daa57). CI đang chạy lại.
 - Việc 1 `SAME_READ` lees: 102 tổ máy (không phải 103: LSP22S 404D-22G ↔ 404D22G một khoá); 3 nạp (LSYC), 99 có ô khác không nạp (72 khác số, 27 chỉ khác có / không ô).
 - Việc 2 `REPLACE_OLD`: 40 / 40 trùng model + động cơ + tần số → thay; ô cũ: 299 mất (245 có nguyên văn trong tờ mới, leesLS chưa đọc nhãn đó), 3 đổi số, `LEES_DROP` +3 ô.
 - Tờ leesLS 425 → 468. Test 3.327 / 0 lỗi, verify 0, spec-diff chỉ lees, quality qua, tab 0 lệch, 4.552 giá trị 0 thiếu nguyên văn.
