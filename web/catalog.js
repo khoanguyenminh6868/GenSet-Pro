@@ -4529,14 +4529,112 @@
     [1065, "P2500-1P", "4016-61TRG3X", "| Compression Ratio | 13.0:1", "12.8:1 (pauway-tianjin #1247)"],
   ].map(([n, genset, engine, line, others]) => ({ genset, engine, keys: ["compr"], khoa: "điều phối 13/12/2026 (hoan-tat-3-pr câu a)",
     why: `[fg-wilson n${n}] tờ ghi "${line}"; nguồn khác ghi ${others}: hai nguồn khác nhau, bỏ ô nén của tờ, không ghi số thay` }));
+  // Set names a sheet prints that NAME does not take, each its OWN set (sua-ncc-1512, Khoa duyệt 15/12/2026): "P500-3_SA"
+  // (CM20180111-20089-44169, 450 / 500 kVA) is not the web's "P500-3" (n157, 455 / 500 kVA): no "_SA" is cut off.
+  const FGW_OWN_NAMES = ["P500-3_SA"];
+  // P400-3 (CM20151023-12997-31484, web n154): the maker's sheet printed in SPANISH. NGOẠI LỆ MỘT TỜ (sua-ncc-1512, Khoa duyệt
+  // 15/12/2026), no Spanish reader: every line read is listed here word for word with the figure it gives; a figure is read only when
+  // all its lines stand exactly once in the sheet and the figure is in them, else it is left out (note). The level words: the sheet's
+  // "Valores de potencia continua" is the prime rating it defines ("No existe limitación en las horas anuales de funcionamiento y este
+  // modelo puede ofrecer el 10 % de la sobrecarga de 1 hora cada 12 horas"), "De emergencia" the standby one (the web page n154 writes
+  // the same 350 / 280 as "50 Hz Prime", 400 / 320 as the maximum). Labels: the English reader's label + the Spanish one in [ ].
+  // Not read: words in Spanish ("En línea", "Turbocargado", "Agua", "Electrónico", "3 polos MCCB", the ambient / overload sentences),
+  // the displacement "12.5" (one decimal: `litreRounded`, as the English sheets), the voltage-code tables.
+  const FGW_ES_SHEETS = {
+    "P400-3": {
+      mark: ["P400-3", "Valores de salida", "| Datos de potencia | y"],
+      power: { lines: ["| Tensión, frecuencia | Potencia continua", "De emergencia", "| 400/230 V, 50 Hz | kVA | 350 | 400", "| kW | 280 | 320"],
+        prime: { kVA: 350, kW: 280 }, standby: { kVA: 400, kW: 320 }, voltage: "400/230 V", freq: 50 },
+      speed: "| Velocidad del motor: RPM | rpm | 1500",
+      engine: ["| Marca del motor | Perkins", "| Modelo de motor: | 2206A-E13TAG2"], alt: ["| Marca del alternador | FG Wilson", "| Modelo de alternador: | FG29A280"],
+      ctl: ["| Cuadro de control: | FG100"],
+      // [key, label, [lines], value, unitCell]
+      specs: [
+        ["pf", "Ratings at … power factor [Potencias en el factor de potencia]", ["Potencias en el factor de potencia 0.8."], "0.8"],
+        ["dims", "Length, Width, Height (L × W × H) [Largo, Ancho, Altura]", ["| Largo | mm | 3800 | (149.6)", "| Ancho | mm | 1131 | (44.5)", "| Altura | mm | 2156 | (84.9)"], "3800 × 1131 × 2156", "mm", ["3800", "1131", "2156"]],
+        ["weight", "Weight (Dry) [Peso (seco)]", ["| Peso (seco) | kg | 3103 | (6841)"], "3103", "kg"],
+        ["weight", "Weight (Wet) [Peso (húmedo)]", ["| Peso (húmedo) kg | 3161 | (6969)"], "3161", "kg"],
+        ["standards", "The equipment meets the following standards [El equipo cumple las normas siguientes]", ["El equipo cumple las normas siguientes: BS5000, ISO 8528, ISO 3046, IEC 60034, NEMA MG-1.22."], "BS5000, ISO 8528, ISO 3046, IEC 60034, NEMA MG-1.22"],
+        ["tank", "Fuel Tank Capacity [Capacidad del depósito de combustible]", ["| Capacidad del depósito de | l (US", "| gal) | 888 (234.58)"], "888", "L"],
+        ["cyl", "No. of Cylinders [N.º de cilindros]", ["| N.º de cilindros | 6"], "6"],
+        ["bore", "Bore × Stroke [Diámetro, Carrera]", ["| Diámetro | mm (in) | 130 (5.1)", "| Carrera | mm (in) | 157 (6.2)"], "130 × 157", "mm", ["130", "157"]],
+        ["compr", "Compression Ratio [Relación de compresión]", ["| Relación de compresión | 16.3:1"], "16.3:1"],
+        ["elecv", "Engine Technical Data: Voltage [Tensión]", ["| Tensión | 24"], "24"],
+        ["speed", "Engine Speed [Velocidad del motor]", ["| Velocidad del motor | rpm | 1500"], "1500", "rpm"],
+        ["engPower", "Gross Engine Power Prime (50 Hz, 1500 rpm) [Potencia bruta del motor continua]", ["| Potencia bruta del motor continua | kW (CV) | 324.2 (435)"], "324.2", "kW"],
+        ["engPower", "Gross Engine Power Standby (50 Hz, 1500 rpm) [Potencia bruta del motor de emergencia]", ["| Potencia bruta del motor de emergencia | kW (CV) | 368.4 (494)"], "368.4", "kW"],
+        ...[["fuel", "100", "68.6"], ["fuel75", "75", "52.6"], ["fuel50", "50", "37.1"]].map(([key, ld, v]) => [key, `50 Hz Prime: Fuel Consumption at ${ld} % Load [50 Hz en potencia continua: ${ld} % de carga]`,
+          ["| Consumo de combustible a | 110 % de carga | 100 % de carga | 75 % de carga | 50 % de carga", "| 50 Hz en potencia continua: l/h (US gal/h) | 77.8 (20.6) | 68.6 (18.1) | 52.6 (13.9) | 37.1 (9.8)"], v, "l/hr"]),
+        ...[["fuel", "100", "77.8"], ["fuel75", "75", "59.3"], ["fuel50", "50", "41.6"]].map(([key, ld, v]) => [key, `50 Hz Standby: Fuel Consumption at ${ld} % Load [50 Hz en emergencia: ${ld} % de carga]`,
+          ["| Consumo de combustible a | 110 % de carga | 100 % de carga | 75 % de carga | 50 % de carga", "| 50 Hz en emergencia | l/h (US gal/h)", "| - | 77.8 (20.6) | 59.3 (15.7) | 41.6 (11)"], v, "l/hr"]),
+        ["intakeAir", "Combustion Air Flow Prime (50 Hz) [Flujo de aire de combustión continuo]", ["| Flujo de aire de combustión continuo | m³/min (cfm) | 21.3 (752)"], "21.3", "m³/min"],
+        ["intakeAir", "Combustion Air Flow Standby (50 Hz) [Flujo de aire de combustión de emergencia]", ["| Flujo de aire de combustión de emergencia | m³/min (cfm) | 23.6 (833)"], "23.6", "m³/min"],
+        ["coolant", "Cooling System Capacity [Capacidad del sistema de refrigeración]", ["| Capacidad del sistema de refrigeración | l (US gal) | 45.2 (11.9)"], "45.2", "l"],
+        ["coolAir", "Radiator Cooling Airflow (50 Hz) [Flujo del aire de refrigeración del radiador]", ["| Flujo del aire de refrigeración del radiador: | m³/min (cfm) | 398.4 (14069)"], "398.4", "m³/min"],
+        ["oil", "Total Oil Capacity [Capacidad total de aceite]", ["| Capacidad total de aceite: | l (US gal) | 40 (10.6)"], "40", "l"],
+        ["backPress", "Maximum Allowable Back Pressure (50 Hz) [Máxima contrapresión permitida]", ["| Máxima contrapresión permitida: | kPa (en Hg) | 10 (3)"], "10", "kPa"],
+        ["exhFlow", "Exhaust Gas Flow: Prime (50 Hz) [Caudal de gases de escape: Potencia continua]", ["| Caudal de gases de escape: Potencia continua | m³/min (cfm) | 56.6 (1999)"], "56.6", "m³/min"],
+        ["exhFlow", "Exhaust Gas Flow: Standby (50 Hz) [Caudal de gases de escape: De emergencia]", ["| Caudal de gases de escape: De emergencia | m³/min (cfm) | 64.8 (2288)"], "64.8", "m³/min"],
+        ["exhTemp", "Exhaust Gas Temperature: Prime (50 Hz) [Temperatura de gases de escape: Potencia continua]", ["| Temperatura de gases de escape: Potencia continua | °C (°F) | 573 (1063)"], "573", "°C"],
+        ["exhTemp", "Exhaust Gas Temperature: Standby (50 Hz) [Temperatura de gases de escape: De emergencia]", ["| Temperatura de gases de escape: De emergencia | °C (°F) | 630 (1166)"], "630", "°C"],
+      ],
+      altSpecs: [
+        ["bearing", "No. of Bearings [N.º de cojinetes]", ["| N.º de cojinetes: | 1"], "1"],
+        ["insul", "Insulation Class [Clase de aislamiento]", ["| Clase de aislamiento: | H"], "H"],
+        ["pitch", "Winding Pitch [Paso del devanado]", ["| Paso del devanado: | 2/3"], "2/3"],
+        ["wires", "Wires [Cables]", ["| Cables: | 12"], "12"],
+        ["ip", "Ingress Protection Rating [Índice de protección contra entrada de elementos]", ["| Índice de protección contra entrada de elementos: | IP21"], "IP21"],
+        ["excit", "Excitation System [Sistema de excitación]", ["| Sistema de excitación: | SHUNT"], "SHUNT"],
+        ["avr", "AVR Model [Modelo de AVR]", ["| Modelo de AVR: | A106 MKII"], "A106 MKII"],
+        ["overspeed", "Overspeed: rpm [Sobrevelocidad: rpm]", ["| Sobrevelocidad: rpm | 2250"], "2250", "rpm"],
+        ["vreg", "Voltage Regulation: (Steady state) [Regulación de la tensión: (estado estable)]", ["| Regulación de la tensión: (estado | % | +/- 1.0", "estable)"], "+/- 1.0", "%"],
+        ["tif", "Wave Form NEMA = TIF [Forma de onda NEMA = TIF]", ["| Forma de onda NEMA = TIF: | 50"], "50"],
+        ["thf", "Wave Form IEC = THF [Forma de onda IEC = THF]", ["| Forma de onda IEC = THF: | % | 2"], "2", "%"],
+      ],
+      khoa: "Khoa 15/12/2026 (sua-ncc-1512)",
+    },
+  };
+  const fgwSpanish = (L, keep, rows) => {
+    const [name, x] = Object.entries(FGW_ES_SHEETS).find(([, s]) => s.mark.every((m) => L.includes(m))) || [];
+    if (!x) return undefined;
+    const o = { specs: [], notes: [] };
+    // each line once, consecutive lines of one figure in page order (a figure's lines may have other lines between them)
+    const at = (lines) => { const ix = lines.map((l) => { const i = L.map((m, k) => (m === l ? k : -1)).filter((k) => k >= 0); return i.length === 1 ? i[0] : -1; });
+      return ix.every((i, k) => i >= 0 && (k === 0 || i > ix[k - 1])) ? ix : null; };
+    const mark = at(x.mark.filter((m) => m !== name)), nm = L.map((l, i) => (l === name ? i : -1)).filter((i) => i >= 0);
+    if (!mark) return null;
+    mark.forEach(keep); nm.slice(0, 2).forEach(keep);
+    o.genset = name; o.setLine = L[nm[0]]; o.line = L[nm[0]];
+    const p = at(x.power.lines), sp = at([x.speed]);
+    if (!p || !sp) { o.notes.push(["P400-3 tiếng Tây Ban Nha: dòng công suất / tốc độ không khớp danh sách", "power", ""]); return null; }
+    p.forEach(keep); sp.forEach(keep);
+    o.freq = x.power.freq; o.power = { prime: { ...x.power.prime }, standby: { ...x.power.standby } };
+    const e = at(x.engine), a = at(x.alt), c = at(x.ctl);
+    if (!e) return null;
+    e.forEach(keep); o.brand = cellsOf(L[e[0]])[1]; o.engine = cellsOf(L[e[1]])[1]; o.line = L[e[1]];
+    const put = (arr, [key, label, lines, value, unitCell, joinedCells]) => {
+      const i = at(lines);
+      const fits = i && (joinedCells || [value]).every((v) => lines.some((l) => l.includes(v)));
+      if (!fits) { o.notes.push(["P400-3 tiếng Tây Ban Nha: dòng không khớp danh sách, không đọc", key, lines.join(" ¦ ")]); return; }
+      i.forEach(keep); arr.push({ key, label, value, ...(unitCell ? { unitCell } : {}), ...(joinedCells ? { joinedCells } : {}) });
+    };
+    o.specs.push({ key: "voltage", label: "Voltage, Frequency [Tensión, frecuencia]", value: x.power.voltage });
+    for (const s of x.specs) put(o.specs, s);
+    if (a) { a.forEach(keep); o.alt = { brand: cellsOf(L[a[0]])[1], model: cellsOf(L[a[1]])[1], specs: [] }; for (const s of x.altSpecs) put(o.alt.specs, s); }
+    if (c) { c.forEach(keep); o.ctl = { label: "Control Panel [Cuadro de control]", value: cellsOf(L[c[0]])[1] }; }
+    o.rows = rows();
+    return o;
+  };
   SHEET_FORMATS.push({ supplierId: "fg-wilson", format: "fgWilson", parts: true, title: /^Datasheet: PE?\d\S*( \(High Voltage\))?$/, drop: FGW_COMPR_DROP,
     shape: { vreg: /^\+\/- \d+(\.\d+)?$/, excit: /^MAUX \(auxiliary\)$/, pf: /^(1|0\.\d+)$/, cyl: /^\d{1,2} (VEE|60deg Vee)$/, voltage: /^\d+\.\d+kV$/ } });
   SHEET_PICK.fgWilson = (lines) => {
     const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    const es = fgwSpanish(L, keep, rows);
+    if (es !== undefined) return es;
     const di = L.findIndex((l) => l === "Ratings and Performance Data");
     if (di < 0 || !L.some((l) => /FG Wilson/.test(l))) return null;
     const bare = (l) => l.replace(/ ?\(Skid\)$| ?_(50|60)Hz$/, ""), NAME = /^PE?\d+(\.\d+)?-\d+[A-Z]*$/;
-    const at = L.map((l, i) => (NAME.test(bare(l)) ? i : -1)).filter((i) => i >= 0);
+    const at = L.map((l, i) => (NAME.test(bare(l)) || FGW_OWN_NAMES.includes(l) ? i : -1)).filter((i) => i >= 0);
     if (!at.length || new Set(at.map((i) => bare(L[i]))).size !== 1) return null;
     // "Optional Alternator (10.5kV High Voltage)" under the name: the set the maker's page names "PE2500-2 (High Voltage)"; its low-voltage
     // sheet prints the same "PE2500-2" (the record's line is then this one, or mergeRepeats folds the two sheets).
