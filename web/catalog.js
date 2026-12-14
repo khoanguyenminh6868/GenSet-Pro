@@ -2589,6 +2589,22 @@
       return add.length ? { ...o, encSpecs: [...enc, ...add] } : o;
     });
   }
+  // web-dot-6-bo-cuc (Khoa 14/12/2026 "viết bộ đọc mới cho NCC đổi bố cục", test `web-dot-6-bo-cuc.test.mjs`): supermaly's product
+  // page now sets the block of its own set in TWO columns, two "label：value" pairs on a row ("| Genset Model：SC700GFK | Steady State
+  // Voltage Regulation： ≤±0.5%", "| Model: KTAA19-G6A | Type: 4-stroke, …"), the related sets below it in one column as before. The
+  // label reader takes one pair per row, so the page's own set was lost (the block reads as one cell). For the pages listed here (NCC +
+  // n), a row whose TWO cells are each "label[:：]value" is read as two rows, the left pair first: the row's own text, nothing guessed.
+  // Not a general rule: other suppliers' two-cell rows ("| Model | 4B3.9-G11") are a label and its value.
+  // n200–n205 = the pages n101–n106 crawled again 13/12/2026 (thu-cao/dot6-g9), kept BESIDE the old snapshot: the new page no
+  // longer prints the set's "Noise(LP1m)" line, so the old page stays for that cell (brief: a missing cell keeps the old one).
+  // The other 61 supermaly pages with this layout (#1667) are not listed: Khoa to decide (cau-hoi/web-dot-6-bo-cuc.md).
+  const PAIR_LABEL_ROWS = [{ supplierId: "supermaly", n: [200, 201, 202, 203, 204, 205], khoa: "Khoa 14/12/2026" }];
+  const PAIR_LABEL_ROW = /^\|\s*([^|:：]{2,60}[:：][^|]*?)\s*\|\s*([^|:：]{2,60}[:：][^|]*?)\s*$/;
+  const pairLabelRows = (s, t) => {
+    if (!PAIR_LABEL_ROWS.some((x) => x.supplierId === s.id && x.n.includes(+t.n)) || (t.header || []).length) return t;
+    const rows = (t.rows || []).flatMap((r) => { const m = String(r).trim().match(PAIR_LABEL_ROW); return m ? [`| ${m[1]}`, `| ${m[2]}`] : [r]; });
+    return rows.length === (t.rows || []).length ? t : { ...t, rows };
+  };
   function readSupplier(s, notes) {
     const out = [];
     if (s.role === "controller_maker") return out;
@@ -2604,7 +2620,8 @@
       const ti = (s.specTables || []).findIndex((t) => +t.n === x.n);
       note(ti >= 0 ? s.specTables[ti] : { n: x.n, title: "" }, ti >= 0 ? ti : null, null, "dòng tiêu đề bổ sung: bảng đổi tiêu đề / dòng đầu, không áp", `${x.header} / ${x.first}`);
     }
-    (s.specTables || []).forEach((t0, ti) => {
+    (s.specTables || []).forEach((tRaw, ti) => {
+      const t0 = pairLabelRows(s, tRaw);
       const url = ((s.sources || []).find((x) => x.n === t0.n) || {}).url || "";
       // Header lines the crawl lost (HEADER_LINES, buoc-3-r3): put back in front of the saved ones, for the reading only.
       const hl = headerLinesOf(s, t0);
