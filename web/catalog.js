@@ -6381,7 +6381,24 @@
     { genset: "LSY22S-6", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), a3 14/12/2026", why: "[lees n1633] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSY28S3-6", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), a3 14/12/2026", why: "[lees n1645] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
   ];
-  SHEET_FORMATS.push({ supplierId: "lees-power", format: "leesLS", parts: true, title: /^Datasheet: LS[A-Z]*\d+[A-Z0-9]*(-[0-9A-Z]+)?$/, drop: LEES_DROP });
+  // a5 (Khoa đồng ý qua điều phối 14/12/2026: tờ có đủ kVA và kW, chỉ lệch dòng): the power lines of 10 sheets whose cells the
+  // four-pair reading above does not take, word for word, [line, figure] for kVA then kW of each level. The prime level is left out
+  // where the sheet prints no prime figure ("| Prime | kVA" + "| kW | /", "| kW | N/A"; LSSM2500S3 prints the prime kW 1800 but
+  // no kVA). NOT read (listed, nghiem-thu/lees-a5.md): LSP70S3-6 n1403 (71 kVA, the name says 70), LSP88S3-E n1467 / LSP200S3-E n1556
+  // (the standby line holds 64 / 144 = 0.8 × the PRIME kVA: cells out of order), LSIM650S3 n1530 (650 / 520 for both levels).
+  const LEES_POWER = {
+    "LSC275S3-6": { n: 1347, levels: { standby: [["| Standby | kVA | 275", 275], ["| kW | 220", 220]] } },
+    "LSC680S3": { n: 1434, levels: { standby: [["| Standby | kVA | 680", 680], ["| kW | 544", 544]] } },
+    "LSIC825S3": { n: 1437, levels: { standby: [["| Standby | kVA | 825", 825], ["| kW | 660", 660]] } },
+    "LSSM2500S3": { n: 1456, levels: { standby: [["| kVA | 2500", 2500], ["| Standby | kW | 2000", 2000]] } },
+    "LSC688S3": { n: 1511, levels: { standby: [["| kVA | 688", 688], ["| Standby | kW | 550", 550]] } },
+    "LSV660S3-E": { n: 1524, levels: { standby: [["| kVA | 660", 660], ["| Standby | 528", 528]], prime: [["| kVA | 600", 600], ["| Power | Prime | 480 | ØThe 50Hz generator set offers a AUS 2012 listing and CE 2015", 480]] } },
+    "LSC200S3-E": { n: 1549, levels: { standby: [["| kVA | 200", 200], ["| Standby | 160", 160]], prime: [["| kVA | 180", 180], ["| Power | Prime | 144", 144]] } },
+    "LSC220S3-E": { n: 1550, levels: { standby: [["| kVA | 220", 220], ["| Standby | 176", 176]], prime: [["| kVA | 200", 200], ["| Power | Prime | 160", 160]] } },
+    "LSC250S3-E": { n: 1551, levels: { standby: [["| kVA | 250", 250], ["| Standby | 200", 200]], prime: [["| kVA | 225", 225], ["| Power | Prime | 180", 180]] } },
+    "LSC275S3-E": { n: 1552, levels: { standby: [["| kVA | 275", 275], ["| Standby | 220", 220]], prime: [["| kVA | 250", 250], ["| Power | Prime | 200", 200]] } },
+  };
+  SHEET_FORMATS.push({ supplierId: "lees-power", format: "leesLS", parts: true, title: /^Datasheet: LS[A-Z]*\d+[A-Z0-9]*(-[0-9A-Z]+)?$/, drop: LEES_DROP, altOnEngine: true });
   SHEET_PICK.leesLS = (lines) => {
     const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
     const c = (i) => (L[i] && L[i].startsWith("|") ? cellsOf(L[i]) : []);
@@ -6396,13 +6413,33 @@
     for (let i = 1; i < fi; i++) {
       const q = c(i);
       q.forEach((x, k) => { if ((x === "kVA" || x === "kW") && /^\d+(\.\d+)?$/.test(q[k + 1] || "")) pairs.push({ u: x, v: +q[k + 1], i }); });
-      for (const w of ["Standby", "Prime"]) if (q.includes(w) || q.some((x) => x === `${w} Power`)) words.push({ w, i });
+      // a4 (Khoa duyệt 14/12/2026): the prime kW figure one line above its unit cell (LSV715S3-E "| Power | Prime | 520" over
+      // "| Pf.0.8 | kW | ØThe 50Hz …", the kW cell followed by no figure), and the level word on a line of its own (LSC90S3-E,
+      // LSC100S3 "Standby" over "| kW | 72"): the same four cells in page order.
+      // (the next cell line, one line of the other column between them in the text: "built, and production-tested.")
+      const pk = L[i].match(/^\| Power \| Prime \| (\d+(?:\.\d+)?)$/), nk = [i + 1, i + 2].find((k) => (L[k] || "").startsWith("|"));
+      if (pk && nk != null && /^\| Pf\.0\.8 \| kW( \| \D[^|]*)?$/.test(L[nk])) pairs.push({ u: "kW", v: +pk[1], i, also: nk });
+      for (const w of ["Standby", "Prime"]) if (q.includes(w) || q.some((x) => x === `${w} Power`) || L[i] === w) words.push({ w, i });
     }
     const sbW = words.find((x) => x.w === "Standby"), prW = words.find((x) => x.w === "Prime");
     // (standby must be above prime: LSIM650S3 prints 650 / 520 for both, which level is wrong is not said → neither)
     if (pairs.length === 4 && pairs.map((p) => p.u).join() === "kVA,kW,kVA,kW" && sbW && prW && sbW.i < prW.i && pairs[0].v > pairs[2].v) {
       o.power = { standby: { kVA: pairs[0].v, kW: pairs[1].v }, prime: { kVA: pairs[2].v, kW: pairs[3].v } };
-      new Set([...pairs.map((p) => p.i), sbW.i, prW.i]).forEach(keep);
+      new Set([...pairs.map((p) => p.i), ...pairs.filter((p) => p.also).map((p) => p.also), sbW.i, prW.i]).forEach(keep);
+    } else if (LEES_POWER[o.genset]) {
+      // a5: the sheet's own lines, listed per set (LEES_POWER); each level only when both lines stand once in the head block, the
+      // figure is the listed one, kW = 0.8 × kVA (1 %), the standby kVA is the set name's figure and above the prime kVA.
+      const lv = {}, used = {};
+      for (const [level, pair] of Object.entries(LEES_POWER[o.genset].levels)) {
+        const at = pair.map(([line, v]) => { const x = L.map((l, i) => i).filter((i) => i > 0 && i < fi && L[i] === line); return x.length === 1 && c(x[0]).includes(String(v)) ? x[0] : -1; });
+        const [kVA, kW] = pair.map(([, v]) => v);
+        if (at.some((i) => i < 0) || Math.abs(kW - 0.8 * kVA) > 0.01 * kW) { o.notes.push(["LEES_POWER: dòng / số không khớp", "power", `${level} ${pair.map(([l]) => l).join(" ¦ ")}`]); continue; }
+        lv[level] = { kVA, kW }; used[level] = at;
+      }
+      const named = +(o.genset.match(/^LS[A-Z]*(\d+)/) || [])[1];
+      if (lv.standby && lv.standby.kVA !== named) { o.notes.push(["LEES_POWER: kVA standby khác số trong tên máy", "power", `${lv.standby.kVA} / ${o.genset}`]); delete lv.standby; }
+      if (lv.prime && (!lv.standby || lv.prime.kVA >= lv.standby.kVA)) { o.notes.push(["LEES_POWER: prime không nhỏ hơn standby", "power", o.genset]); delete lv.prime; }
+      if (Object.keys(lv).length) { o.power = lv; Object.keys(lv).forEach((level) => used[level].forEach(keep)); }
     } else o.notes.push(["ô công suất khác mẫu", "power", pairs.map((p) => `${p.u} ${p.v}`).join(", ")]);
     const hz = +(L[fi].match(/\| (50|60)(?: \||$)/) || [])[1];
     const rs = L.findIndex((l, i) => i < 60 && /^\| Rated speed \| rpm \| (1500|1800)( \||$)/.test(l));
@@ -6440,6 +6477,42 @@
       if (o.specs.some((sp) => sp.key === key)) continue;
       const x = L.map((l, i) => i).filter((i) => L[i] === `| Fuel | Consumption | ${pct}% load` && /^\| L\/H \| \d+(\.\d+)?$/.test(L[i + 1] || ""));
       if (x.length === 1) { keep(x[0]); keep(x[0] + 1); o.specs.push({ key, label: `Fuel Consumption ${pct}% load`, value: c(x[0] + 1)[1], unitCell: "L/H" }); }
+    }
+    // a4 (Khoa duyệt 14/12/2026, "làm 1,2,3 cho lees"): the labels the earlier crawl-datasheets tables read and this reader did not.
+    // Each one line, one value, as the sheet writes it; two lines of one label → not read (noted). The 25 % fuel figure has no field.
+    const once = (key, hits, push) => { if (o.specs.some((sp) => sp.key === key)) return; if (hits.length === 1) push(hits[0]); else if (hits.length > 1) o.notes.push(["một nhãn nhiều dòng: không đọc", key, hits.map((i) => L[i]).join(" / ")]); };
+    const at = (re) => L.map((l, i) => (re.test(l) ? i : -1)).filter((i) => i >= 0);
+    // fuel "| Fuel Consumption 100% load | L/H | 139" (layout "| MODEL |"); "| X | At 75% of power rating……84 (L/h)" (layout "| MODEL: |",
+    // the figure and "(L/h)" in the last cell; "N/A", a figure with no unit, two figures: not read)
+    for (const [key, pct] of [["fuel", "100"], ["fuel75", "75"], ["fuel50", "50"]]) {
+      once(key, at(new RegExp(`^\\| Fuel Consumption ${pct}% load \\| L/H \\| \\d+(\\.\\d+)?$`)), (i) => { keep(i); o.specs.push({ key, label: `Fuel Consumption ${pct}% load`, value: c(i)[2], unitCell: "L/H" }); });
+      const re = new RegExp(`^(At ${pct}% of power rating)[.…]+ ?(\\d+(?:\\.\\d+)?) ?\\(L\\/h\\)$`);
+      once(key, L.map((l, i) => i).filter((i) => c(i).length >= 2 && re.test(c(i)[c(i).length - 1])), (i) => { keep(i); const m = c(i)[c(i).length - 1].match(re); o.specs.push({ key, label: m[1], value: m[2], unitCell: "L/h" }); });
+    }
+    // voltage: "| Voltage | V | 230/400" (maybe followed by a cell of the interleaved column, "| ØThe generator set complies …"),
+    // or "| Pf.0.8 | Voltage" over "| V | 230/400". Not the battery / starter / protection lines (other labels).
+    const vo = at(/^\| Voltage \| V \| \d{3}[^|]*(\| Ø[^|]*)?$/), vb = at(/^\| Pf\.0\.8 \| Voltage$/).filter((i) => /^\| V \| \d{3}[^|]*$/.test(L[i + 1] || ""));
+    once("voltage", [...vo, ...vb.map((i) => i + 1)], (i) => { keep(i); if (vb.includes(i - 1)) keep(i - 1); o.specs.push({ key: "voltage", label: "Voltage", value: c(i)[vo.includes(i) ? 2 : 1].trim(), unitCell: "V" }); });
+    // speed: the set's "| Rated speed | rpm | 1500" (the line the frequency is checked against); the engine part's "| Rated Speed |
+    // 1500", when there, the same figure, else neither.
+    if (o.freq && rs >= 0) {
+      const es = at(/^\| Rated Speed \| \d{4}$/);
+      if (es.every((i) => c(i)[1] === String(rpm))) { es.forEach(keep); o.specs.push({ key: "speed", label: "Rated speed", value: String(rpm), unitCell: "rpm" }); }
+      else o.notes.push(["tốc độ tổ máy và động cơ khác nhau: không đọc", "speed", es.map((i) => L[i]).join(" / ")]);
+    }
+    // alternator (layout "| MODEL |" only: the other layout lists features, "| • | Excitation", and cuts "| Insulation | Clas"):
+    // "| Exciter type | Brushless, Permanent-Magnet," (the cell as written; its "Pilot Exciter" stands two lines below as a label of
+    // the column, not joined), "| Voltage regulator | Solid-State, Volts/Hz | rated current …" (the AVR), "| Insulation | NEMA MG1,
+    // Class H", and the "Voltage regulation, no-load to" label over "| full-load(with < 0.5% drift due | 3-Phase Sensing, ±0.25%":
+    // the regulation is that second cell (the "with±0.25% no-load to full-load regulation." cell beside the label is the next
+    // column's bullet). No alternator model is printed: the figures stay on the engine record (`altOnEngine`), as the earlier tables.
+    if (/^\| MODEL \| /.test(L[0])) {
+      // (the "Pilot Exciter" line one or two lines below: two in the text, one in the kept rows read again)
+      const pil = (i) => [i + 1, i + 2].find((k) => /^\| Pilot Exciter \| /.test(L[k] || ""));
+      once("excit", at(/^\| Exciter type \| [A-Z][^|]*$/).filter((i) => pil(i) != null || !/,$/.test(L[i])), (i) => { keep(i); if (pil(i) != null) keep(pil(i)); o.specs.push({ key: "excit", label: "Exciter type", value: c(i)[1] }); });
+      once("avr", at(/^\| Voltage regulator \| [A-Z][^|]* \| /), (i) => { keep(i); o.specs.push({ key: "avr", label: "Voltage regulator", value: c(i)[1] }); });
+      once("insul", at(/^\| Insulation \| [^|]*Class [BFH]$/), (i) => { keep(i); o.specs.push({ key: "insul", label: "Insulation", value: c(i)[1] }); });
+      once("vreg", at(/^\| Voltage regulation, no-load to \| /).filter((i) => /^\| full-load\(with < 0\.5% drift due \| [^|]*±\d+(\.\d+)?%$/.test(L[i + 1] || "")), (i) => { keep(i); keep(i + 1); o.specs.push({ key: "vreg", label: "Voltage regulation, no-load to full-load", value: c(i + 1)[1] }); });
     }
     o.rows = rows();
     return o;
@@ -7524,7 +7597,10 @@
     const scoped = (sp, part) => SPEC[sp.key] && (SPEC[sp.key].scope === "genset" || SPEC[sp.key].scope === part);
     const alt = o.alt && o.alt.model && isCode(o.alt.model) ? o.alt : null;
     if (o.alt && o.alt.model && !alt) note(null, "tờ trong danh sách SHEET_FORMATS: model đầu phát không đọc được", o.alt.model);
-    const eng = { ...rec, power: Object.keys(power).length ? power : null, other: alt ? alt.model : null, specs: gen.filter((sp) => scoped(sp, "engine")), ...enc, sheetParts: true };
+    // `altOnEngine` (leesLS, a4 Khoa duyệt 14/12/2026): a sheet that prints the alternator's figures but no alternator model keeps
+    // them on the engine record, as the earlier crawl-datasheets tables of the same sheets did; with a model they go to its record.
+    const onEng = (sp) => scoped(sp, "engine") || (!alt && x.altOnEngine && SPEC[sp.key] && SPEC[sp.key].scope === "alternator");
+    const eng = { ...rec, power: Object.keys(power).length ? power : null, other: alt ? alt.model : null, specs: gen.filter(onEng), ...enc, sheetParts: true };
     if (!alt) return [eng];
     const am = [], ab = brandIn(alt.brand || "", ALT_CELL_BRANDS);
     if (ab.length === 1) addMake(am, ab[0], "dòng hãng của tờ");

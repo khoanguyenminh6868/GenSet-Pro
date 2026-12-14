@@ -60,3 +60,4 @@ CSDL ở `suppliers/cn/<id>.json` (cả nước ngoài, `country` ghi nước th
 - **Winco (13/12/2026):** robots.txt của wincogen.com cấm đích danh `Claude-User` / `ClaudeBot` → Claude KHÔNG vào bằng công cụ nào; Khoa cho phép cũng không gỡ thay hãng được. Robots không cấm OpenAI: Khoa tự chạy Codex rồi Claude đọc tệp ở `genbid-work\winco\codex\`; Claude không tự bật Codex để lách. `winco\sp`, `winco\pdf` là tờ đại lý SteadyPower, không dùng. "2026 Winco Catalog" trên mạng là Winco đồ bếp trùng tên.
 
 Liên quan [[config-suggest]], [[quy-tac-luong]].
+- Tờ chính hãng (agy, perkins.com) là DÒNG RIÊNG trong hồ sơ hãng, KHÔNG sửa dòng NCC; Perkins trái số theo perkins.com (Khoa 14/12/2026).
