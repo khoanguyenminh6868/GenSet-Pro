@@ -129,3 +129,16 @@ test("bot: AMF25 không ghi đời → chức năng BĐK đạt / không đạt 
   const full = mk(); full.controller.model = "InteliLite 4 AMF25";
   assert.deepEqual(bot.ctlGenChecks(full), { ...mk(), controller: { make: "ComAp", model: "InteliLite 4 AMF25" } });
 });
+
+test("lowestCtlRows: tên trơn nhiều đời → mỗi tờ một dòng, không chấm cả danh sách dưới tên tờ đầu", async () => {
+  const CM = await import(pathToFileURL(path.join(ROOT, "ctl-module.mjs")).href);
+  const kinds = CM.ctlKinds(recs, { modelsIn: bot.ctlModelsIn });
+  const H = "Chương V. Yêu cầu kỹ thuật\nBộ điều khiển hòa đồng bộ, chạy song song; cổng RS485, USB\nMàn hình LCD; lưu sự kiện";
+  const rowsOf = (ms) => bot.lowestCtlRows(ms, facts, recs, H, kinds).byMake.get("ComAp").rows;
+  const bare = rowsOf(["InteliGen"]), one = (m) => rowsOf([m])[0];
+  assert.ok(["InteliGen NT", "InteliGen 500 G2", "InteliGen4 200", "InteliGen NTC GC"].every((m) => bare.some((r) => r.model === m)), bare.map((r) => r.model).join(", "));
+  for (const m of ["InteliGen NT", "InteliGen 500 G2", "InteliGen 500"]) {
+    const r = bare.find((x) => x.model === m), own1 = one(m);
+    assert.deepEqual([r.met, r.total, r.fn], [own1.met, own1.total, own1.fn], m);
+  }
+});

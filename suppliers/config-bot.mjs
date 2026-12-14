@@ -4004,15 +4004,21 @@ export function lowestCtlRows(models, facts, suppliers, hsmtText, kinds) {
   const need = ctlKindNeed(hsmtText), named = ctlFuncsNamed(hsmtText);
   const modFacts = CM.moduleFacts(suppliers), byMake = new Map();
   for (const m of models) {
-    const list = factsFor(facts, "controller", m), x = CAT.controllersIn(m).find((y) => y.model);
-    if (!list.length || !x) continue;
-    const sheet = list.find((f) => f.version)?.version || m, kind = CM.kindOf(kinds, sheet) || CM.kindOf(kinds, m);
-    if (need === "sync" ? kind !== "sync" : need === "amf" ? kind && kind !== "amf" : false) continue;
-    const keys = new Set([CAT.keyOf(m), ...list.map((f) => CAT.keyOf(f.sheetModel || ""))].filter(Boolean));
-    const bp = CM.bestPair(names, list, CM.compatModules(list, keys, modFacts, ctlKeys), modFacts);
-    const make = x.brand || "?", rows = byMake.get(make) || [];
-    if (!rows.some((r) => CAT.keyOf(r.model) === CAT.keyOf(sheet))) rows.push({ model: sheet, kind, step: CM.ctlRank(sheet, kind, need), ...bp, fn: ctlProofOf(list, named) });
-    byMake.set(make, rows);
+    const all = factsFor(facts, "controller", m), x = CAT.controllersIn(m).find((y) => y.model);
+    if (!all.length || !x) continue;
+    // Mỗi tờ một dòng (comap-tach-doi, soát đo 14/12/2026): tên trơn ("InteliGen", "DSE6120") lấy dòng của NHIỀU đời; trước đây cả
+    // danh sách được chấm dưới tên tờ đầu tiên (trộn đời: "InteliGen NT" mang màn hình của InteliGen 500 G2).
+    const bySheet = new Map();
+    for (const f of all) { const s = f.version || m; if (!bySheet.has(s)) bySheet.set(s, []); bySheet.get(s).push(f); }
+    for (const [sheet, list] of bySheet) {
+      const kind = CM.kindOf(kinds, sheet) || CM.kindOf(kinds, m);
+      if (need === "sync" ? kind !== "sync" : need === "amf" ? kind && kind !== "amf" : false) continue;
+      const keys = new Set([CAT.keyOf(m), ...list.map((f) => CAT.keyOf(f.sheetModel || ""))].filter(Boolean));
+      const bp = CM.bestPair(names, list, CM.compatModules(list, keys, modFacts, ctlKeys), modFacts);
+      const make = x.brand || "?", rows = byMake.get(make) || [];
+      if (!rows.some((r) => CAT.keyOf(r.model) === CAT.keyOf(sheet))) rows.push({ model: sheet, kind, step: CM.ctlRank(sheet, kind, need), ...bp, fn: ctlProofOf(list, named) });
+      byMake.set(make, rows);
+    }
   }
   if (!byMake.size) return null;
   const out = new Map();
