@@ -20,6 +20,7 @@ Commit dữ liệu suppliers: `-c user.name=khoanguyenminh6868 -c user.email=...
 **Merge chuỗi PR chồng nhau bằng squash** (nơi duy nhất ghi cách này; 24/11/2026): sau khi squash PR gốc, `git merge origin/main` vào nhánh chồng xung đột hàng loạt.
 - Cách 1: (1) `git merge <squash>~1`; (2) `git merge -s ours <squash>`; (3) `git merge origin/main` nếu main đi tiếp; (4) kiểm `git diff <đầu PR gốc> <đầu nhánh cũ>` và `git diff origin/main HEAD` (lọc +/-, sort, md5sum GIỐNG); (5) push, `gh pr edit N --base main`, chờ CI rồi squash. Chỉ đúng khi nhánh chồng chứa bản cuối của PR gốc.
 - Cách 2: gộp nhánh PR trước vào nhánh sau một lần; sau squash PR trước, xung đột lại ở đúng đoạn đó → `git checkout --ours <tệp>`, kiểm `git diff <commit trước> HEAD --stat` rỗng.
+- Cách 3 (14/12): cây `origin/main` = cây đầu PR dưới → `git commit-tree <sha B>^{tree} -p <sha B> -p origin/main`, hết xung đột giả. Script gộp / xếp hàng merge để ở `genbid-work\gop-pr\` (`noi-chuoi.sh`, `hang8.sh`, `gop-3way-dong.mjs` cần `-c merge.conflictStyle=diff3`). Tạo worktree và `git merge` nối bằng `&&` (14/12 worktree lỗi, merge chạy nhầm ở checkout chính); đang xếp merge thì dặn tác giả ngừng đẩy.
 - Đẩy từ HEAD rời thì fetch bằng `+refs/heads/X:refs/remotes/origin/X`. Việc gộp / giải xung đột GIAO phiên con.
 - Nhiều PR cùng sửa một tệp hạ tầng (`web/catalog.js`, `sheet-datasheets.mjs`): giao tác giả gộp thành MỘT PR, đừng xếp hàng merge lần lượt.
   **Why:** 13/12/2026 bốn PR PDF đợt 1b phải gộp main bốn lần vì mỗi PR vào main lại làm các PR kia xung đột.
