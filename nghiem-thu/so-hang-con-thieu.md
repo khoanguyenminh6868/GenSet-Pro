@@ -28,7 +28,7 @@ là dòng catalog; tốc độ ROW_ONLY Gợi ý không đọc từ tờ). confi
 **PR #1696 (87 tờ Perkins):** chạy với perkins.json của #1696: tờ "Datasheet: <mã> — Perkins" tự được nhận (1506A-E88TAG1: nước làm mát 30 (7.9), net prime
 180 kW 1500 rpm); cùng số ở tờ và bảng "Electric Power Engines" là MỘT mục (không nạp trùng); 2.238 đóng góp ext.
 **Test / CI:** suppliers 3.425/3.425, api 239/239, spec-norm + loc-dong-co 262/262, static 15/15, Playwright liên quan 108/108, verify.mjs 0 lỗi; CI f969e646
-đang chạy khi ghi báo cáo (xem trang-thai). **Ảnh** (dữ liệu thật: 438 NCC + bản chuẩn sau sửa, tỉ lệ 2): `so-hang-con-thieu/1103A33TG1-1366.png`, `-375.png`.
+XANH: suppliers, web, api, server, spec-diff (Supabase Preview bỏ qua). **Ảnh** (dữ liệu thật: 438 NCC + bản chuẩn sau sửa, tỉ lệ 2): `so-hang-con-thieu/1103A33TG1-1366.png`, `-375.png`.
 **Câu hỏi:** `cau-hoi/so-hang-con-thieu.md` (C1–C3, không chặn).
 **Ghi chú quy trình:** một lần `sed -i` sửa một dòng `std-engine.mjs` (gọi `noExt` bỏ đối số) và heredoc ghi hai dòng CLAUDE.md (PHIEN-CON cấm): đã kiểm lại, trong f969e646.
 
@@ -70,4 +70,4 @@ mát của NCC (spec-norm chưa có bộ đọc dung tích nước làm mát).
 
 ### Phép kiểm và nơi chạy
 Tự chạy trong phiên (script scratch, không commit): census.mjs (bước 1), dump2 + verify-ext.mjs (1.748 số), diffall.mjs (11.131 doc), botcmp.mjs (Gợi ý),
-normcmp.mjs (spec-norm), sim.mjs (màn), join.mjs (tsv). CI #1725 trên f969e646: chờ.
+normcmp.mjs (spec-norm), sim.mjs (màn), join.mjs (tsv). CI #1725 trên f969e646: suppliers, web, api, server, spec-diff xanh (https://github.com/khoanguyenminh6868/GenSet-Pro/actions/runs/49381636821).
