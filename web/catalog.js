@@ -6388,9 +6388,15 @@
   // a5 (Khoa đồng ý qua điều phối 14/12/2026: tờ có đủ kVA và kW, chỉ lệch dòng): the power lines of 10 sheets whose cells the
   // four-pair reading above does not take, word for word, [line, figure] for kVA then kW of each level. The prime level is left out
   // where the sheet prints no prime figure ("| Prime | kVA" + "| kW | /", "| kW | N/A"; LSSM2500S3's prime kVA stands on a line
-  // of its own: in by the exception below, 15/12/2026). NOT read (listed, nghiem-thu/lees-a5.md): LSP70S3-6 n1403 (71 kVA, the name says 70), LSP88S3-E n1467 / LSP200S3-E n1556
-  // (the standby line holds 64 / 144 = 0.8 × the PRIME kVA: cells out of order), LSIM650S3 n1530 (650 / 520 for both levels).
+  // of its own: in by the exception below, 15/12/2026). NOT read (listed, nghiem-thu/lees-a5.md): LSP70S3-6 n1403 (71 kVA, the name says 70),
+  // LSIM650S3 n1530 (650 / 520 for both levels). LSP88S3-E n1467 / LSP200S3-E n1556 (the standby line holds 64 / 144 = 0.8 × the
+  // PRIME kVA: the sheet prints the two kW figures swapped): kVA ONLY for both levels, kW left empty (`kvaOnly`, one line per
+  // level, no 0.8 check), NGOẠI LỆ HAI TỜ (sua-ncc-1512, Khoa duyệt 15/12/2026).
   const LEES_POWER = {
+    "LSP88S3-E": { n: 1467, kvaOnly: true, levels: { standby: [["| kVA | 88", 88]], prime: [["| kVA | 80", 80]] },
+      khoa: "Khoa 15/12/2026", note: "hãng in đảo hai số kW (standby 64 / prime 70.4): chỉ nạp kVA" },
+    "LSP200S3-E": { n: 1556, kvaOnly: true, levels: { standby: [["| kVA | 200", 200]], prime: [["| kVA | 180", 180]] },
+      khoa: "Khoa 15/12/2026", note: "hãng in đảo hai số kW (standby 144 / prime 160): chỉ nạp kVA" },
     "LSC275S3-6": { n: 1347, levels: { standby: [["| Standby | kVA | 275", 275], ["| kW | 220", 220]] } },
     "LSC680S3": { n: 1434, levels: { standby: [["| Standby | kVA | 680", 680], ["| kW | 544", 544]] } },
     "LSIC825S3": { n: 1437, levels: { standby: [["| Standby | kVA | 825", 825], ["| kW | 660", 660]] } },
@@ -6439,12 +6445,13 @@
     } else if (LEES_POWER[o.genset]) {
       // a5: the sheet's own lines, listed per set (LEES_POWER); each level only when both lines stand once in the head block, the
       // figure is the listed one, kW = 0.8 × kVA (1 %), the standby kVA is the set name's figure and above the prime kVA.
-      const lv = {}, used = {};
+      const lv = {}, used = {}, kvaOnly = !!LEES_POWER[o.genset].kvaOnly;
       for (const [level, pair] of Object.entries(LEES_POWER[o.genset].levels)) {
         const at = pair.map(([line, v]) => { const x = L.map((l, i) => i).filter((i) => i > 0 && i < fi && L[i] === line); return x.length === 1 && c(x[0]).includes(String(v)) ? x[0] : -1; });
         const [kVA, kW] = pair.map(([, v]) => v);
-        if (at.some((i) => i < 0) || Math.abs(kW - 0.8 * kVA) > 0.01 * kW) { o.notes.push(["LEES_POWER: dòng / số không khớp", "power", `${level} ${pair.map(([l]) => l).join(" ¦ ")}`]); continue; }
-        lv[level] = { kVA, kW }; used[level] = at;
+        const bad = kvaOnly ? pair.length !== 1 : pair.length !== 2 || Math.abs(kW - 0.8 * kVA) > 0.01 * kW;
+        if (at.some((i) => i < 0) || bad) { o.notes.push(["LEES_POWER: dòng / số không khớp", "power", `${level} ${pair.map(([l]) => l).join(" ¦ ")}`]); continue; }
+        lv[level] = kvaOnly ? { kVA } : { kVA, kW }; used[level] = at;
       }
       const named = +(o.genset.match(/^LS[A-Z]*(\d+)/) || [])[1];
       if (lv.standby && lv.standby.kVA !== named) { o.notes.push(["LEES_POWER: kVA standby khác số trong tên máy", "power", `${lv.standby.kVA} / ${o.genset}`]); delete lv.standby; }

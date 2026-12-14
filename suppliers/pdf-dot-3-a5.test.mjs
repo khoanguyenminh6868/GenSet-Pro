@@ -25,8 +25,11 @@ test("lees a5: 10 tờ đọc công suất theo LEES_POWER (dòng nguyên văn)"
   for (const [n, p] of Object.entries(want)) assert.deepEqual(at(+n).power, p, `n${n}`);
 });
 
-test("lees a5: 4 tờ không chắc để trống (LSP70S3-6 71 ↔ 70; LSP88S3-E / LSP200S3-E ô lệch thứ tự; LSIM650S3 hai mức bằng nhau)", () => {
-  for (const n of [1403, 1467, 1556, 1530]) assert.equal(at(n).power, null, `n${n}`);
+test("lees a5: 2 tờ không chắc để trống (LSP70S3-6 71 ↔ 70; LSIM650S3 hai mức bằng nhau); LSP88S3-E / LSP200S3-E chỉ kVA", () => {
+  for (const n of [1403, 1530]) assert.equal(at(n).power, null, `n${n}`);
+  // sua-ncc-1512 (Khoa duyệt 15/12/2026): hãng in đảo hai số kW → chỉ kVA hai mức (test sua-ncc-1512-a)
+  assert.deepEqual(at(1467).power, { standby: { kVA: 88 }, prime: { kVA: 80 } });
+  assert.deepEqual(at(1556).power, { standby: { kVA: 200 }, prime: { kVA: 180 } });
 });
 
 test("lees a5: dòng / số khác danh sách thì không nhận mức đó", () => {

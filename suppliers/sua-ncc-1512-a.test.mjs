@@ -64,3 +64,32 @@ test("lees LSSM2500S3: prime 2250 / 1800 từ hai dòng nguyên văn của tệp
   // tờ khác: không có ngoại lệ prime (dòng "| 2250" của tờ khác không nhận)
   assert.equal(C.sheetPick("lees-power", t[0].rows.map((l) => (l.startsWith("| MODEL |") ? "| MODEL | LSSM2000S3" : l))).power?.prime, undefined);
 });
+
+test("lees LSP88S3-E / LSP200S3-E: chỉ kVA hai mức (hãng in đảo hai số kW), kW để trống; ngoại lệ hai tờ", () => {
+  const s = sup("lees-power"), recs = C.fromSupplier(s);
+  const want = { 1467: ["LSP88S3-E", 88, 80, ["| kVA | 88", "| kVA | 80"]], 1556: ["LSP200S3-E", 200, 180, ["| kVA | 200", "| kVA | 180"]] };
+  for (const [n, [name, sb, pr, lines]] of Object.entries(want)) {
+    const t = s.specTables.filter((x) => x.n === +n);
+    assert.equal(t.length, 1);
+    const src = fs.readFileSync(new URL(`./sources/lees-power/${n}.md`, import.meta.url), "utf8").split("\n");
+    for (const l of lines) { assert.ok(t[0].rows.includes(l), l); assert.equal(src.filter((x) => x === l).length, 1, `nguồn: ${l}`); }
+    const body = src.slice(src.findIndex((l) => l.startsWith("From:")) + 1).filter((l) => l.trim());
+    assert.deepEqual(C.sheetPick("lees-power", body).rows, t[0].rows, `n${n}: rows = sheetPick chữ nguồn`);
+    const r = recs.filter((o) => o.n === +n && o.kind === "engine");
+    assert.equal(r.length, 1);
+    assert.equal(r[0].genset, name);
+    assert.deepEqual(r[0].power, { standby: { kVA: sb }, prime: { kVA: pr } }, `n${n}`);
+  }
+  // tờ khác cùng chữ: không nhận (ngoại lệ theo tên máy)
+  const t = s.specTables.find((x) => x.n === 1467);
+  assert.equal(C.sheetPick("lees-power", t.rows.map((l) => (l.startsWith("| MODEL |") ? "| MODEL | LSP90S3-E" : l))).power, undefined);
+});
+
+test("lees: bảng / nguồn của 10 tờ a5 (n1347 …) về đúng thứ tự n như trước #1705", () => {
+  const s = sup("lees-power");
+  for (const k of ["specTables", "sources"]) {
+    // (n1157 sau n1199 có từ trước, không thuộc việc này)
+    const a = s[k].map((x) => x.n).filter((n) => n >= 1200 && n < 5000);
+    assert.deepEqual(a, [...a].sort((x, y) => x - y), k);
+  }
+});
