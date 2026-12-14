@@ -24,6 +24,7 @@ const isFile = (p) => { try { return fs.statSync(p).isFile(); } catch { return f
 
 // Tệp trong bao đóng nhưng KHÔNG quyết nội dung bản chuẩn: sửa chúng không đổi dấu. Mỗi tệp một lý do.
 const SKIP = {
+  "suppliers/spec-wants.mjs": "điểm thông số chuẩn ở bước chọn ứng viên (diem-thong-so-chuan); dựng bản chuẩn không gọi",
   "suppliers/crawl-specs.mjs": "config-bot nạp để đọc trang web của agent (htmlToText); dựng bản chuẩn không gọi",
   "suppliers/reqcodes.mjs": "mã yêu cầu HSMT; chỉ chạy lúc nạp để lập bảng mã, dựng bản chuẩn không gọi",
   "suppliers/api-budget.mjs": "tiền API của lượt agent",
@@ -117,6 +118,7 @@ const PAGE_SKIP = {
   "web/bidprice.js": "màn Giá gợi ý / giá vốn; bản chuẩn không gọi hàm nào của nó (familyOf đã tách ra suppliers/supplier-family.mjs)",
   "web/to-may.js": "tab Tổ máy (tab-to-may): chỉ vẽ doc tổ máy đã dựng và danh sách từ danh mục; không đổi nội dung bản chuẩn",
   "web/investor.js": "màn Chủ đầu tư (lịch sử thầu); không đọc thông số nhà cung cấp",
+  "web/loc-dong-co.js": "bộ lọc tab Động cơ (loc-dong-co): chỉ đọc lại chữ / số danh mục và nhóm bản chuẩn đã tải để lọc; không đổi nội dung bản chuẩn",
 };
 
 test("tệp script / worker web/index.html nạp: ở READERS hoặc ở danh sách bỏ qua có lý do", () => {

@@ -75,6 +75,11 @@ test("ô ghi hai bộ: hiện cả hai, 'một trong hai, theo nguồn'; DSE7320
   await expect(hgm.locator(".ctlsec")).toHaveCount(sections("HGM6120N"));
   // Bố cục = catStdCtlHtml (chi tiết bộ điều khiển): khối .ctlsec + dl.kv.ctl.
   await expect(dse.locator("dl.kv.ctl").first()).toBeVisible();
+  // Mọi khối (Giao tiếp, Điện / cơ…) cùng một cột nhãn ≤ 210 px, không co theo nhãn dài nhất của từng khối (Khoa 14/12/2026).
+  const cols = await page.locator("#catBody dl.kv.ctl").evaluateAll((ds) => ds.filter((d) => d.offsetParent).map((d) => parseFloat(getComputedStyle(d).gridTemplateColumns)));
+  expect(cols.length).toBeGreaterThan(1);
+  for (const x of cols) expect(x).toBe(cols[0]);
+  expect(cols[0]).toBeLessThanOrEqual(210);
   await expect(dse.locator('a[data-catopen="controller"][data-catkey="DSE7320MKII"]')).toBeVisible();
   // Yêu cầu doc chạy song song, chỉ các khoá có thể là doc của hai model.
   const calls = await page.evaluate(() => window.__gb.specstdPart.filter((c) => c.part === "controller").map((c) => c.key));

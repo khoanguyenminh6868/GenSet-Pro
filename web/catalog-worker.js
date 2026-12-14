@@ -13,14 +13,19 @@ importScripts("/catalog.js");
 // danh mục (cat.gsRows, một structured clone nên `uses` của dòng vẫn là chính object của danh mục) kèm băm to-may.js đã dựng nó
 // (cat.gsCode). Trang chỉ dùng khi băm = to-may.js của chính trang, không thì dựng lại như cũ. Không nạp được thì danh mục như trước.
 try { importScripts("/to-may.js"); } catch {}
+// Khoá lọc tab Động cơ (loc-dong-co, Khoa 14/12/2026; web/loc-dong-co.js đọc số / thang khí thải bằng web/spec-norm.js): dựng ở đây
+// cùng danh mục (e.lk mỗi động cơ, rỗng thì không có) + băm hai tệp đã dựng nó (cat.lkCode). Trang chỉ dùng khi băm = hai tệp của
+// trang (catStore.lk), không thì tự tính như cũ. Không nạp được thì danh mục như trước.
+try { importScripts("/spec-norm.js", "/loc-dong-co.js"); } catch {}
 
 // SHA-256 of the two scripts this worker runs, as in the keys of index.html catStore; null when it cannot be told.
-const sha = (url) => fetch(url, { cache: "force-cache" })
+const sha = (url, cache = "force-cache") => fetch(url, { cache })
   .then((r) => { if (!r.ok) throw new Error(url + " " + r.status); return r.arrayBuffer(); })
   .then((b) => crypto.subtle.digest("SHA-256", b))
   .then((d) => [...new Uint8Array(d)].map((x) => x.toString(16).padStart(2, "0")).join(""));
 const code = Promise.all([sha("/catalog.js"), sha(self.location.href)]).then((h) => h.join(" "), () => null);
 const tmCode = self.GenbidToMay?.indexOf ? sha("/to-may.js").catch(() => null) : Promise.resolve(null);
+const lkCode = self.GenbidLocDongCo?.keysOf && self.GenbidSpecNorm ? Promise.all([sha("/loc-dong-co.js", "no-cache"), sha("/spec-norm.js", "no-cache")]).then((h) => h.join(" "), () => null) : Promise.resolve(null);
 // The hash before a build starts (to read the kept readings): not waited for longer than this.
 const CODE_WAIT = 5000;
 // Built where used (inside the try of its caller): a worker without IDBKeyRange still builds, as before.
@@ -92,6 +97,7 @@ const run = async ({ suppliers, stamps, code: theirs }) => {
   const keyed = mine && mine === theirs ? suppliers.map((s, i) => (s?.id && stamps[i] ? mine + "\n" + s.id + " " + stamps[i] : null)) : null;
   const saved = keyed ? await kept() : new Map();
   const tm = await Promise.race([tmCode, new Promise((r) => setTimeout(() => r(null), CODE_WAIT))]);
+  const lk = await Promise.race([lkCode, new Promise((r) => setTimeout(() => r(null), CODE_WAIT))]);
   const make = (useSaved) => {
     const C = self.GenbidCatalog;
     fresh = new Map();
@@ -105,6 +111,12 @@ const run = async ({ suppliers, stamps, code: theirs }) => {
     for (const e of [...cat.engines, ...cat.alternators, ...cat.controllers]) {
       const b = C.brandOf(e);
       e.origin = { brand: b.length ? b : ["?"], made: C.madeOf(e) };
+    }
+    if (lk) {
+      try {
+        for (const e of cat.engines) { const k = self.GenbidLocDongCo.keysOf(e); if (Object.keys(k).length) e.lk = k; }
+        cat.lkCode = lk;
+      } catch { for (const e of cat.engines) delete e.lk; }
     }
     if (tm) { cat.gsRows = self.GenbidToMay.indexOf(cat, C.gensetKeyOf); cat.gsCode = tm; }
     if (keyed) suppliers.forEach((s, i) => {
