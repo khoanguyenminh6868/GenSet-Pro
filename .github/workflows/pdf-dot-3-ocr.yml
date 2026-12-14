@@ -51,7 +51,7 @@ jobs:
         run: node ocr/ocr.mjs --delay 2500 --min 200
       - name: Lượt D (koten)
         timeout-minutes: 60
-        run: node ocr/extra.mjs koten-power
+        run: node ocr/extra.mjs koten-power && node ocr/extra.mjs lees-power
       - name: Ảnh soát (chỉ log)
         run: node ocr/show.mjs
       - name: Ghi chữ về nhánh
