@@ -244,9 +244,11 @@ test("máy tính 1280: bộ lọc tab Động cơ gọn trong 3 dòng, đủ m�
   await ready(page);
   await page.selectOption("#catCool", "water"); // hiện nút Xoá lọc
   await expect(page.locator("#catClear")).toBeVisible();
-  const boxes = await page.locator("#catBody .lkfilt > *").evaluateAll((xs) => xs.filter((x) => x.offsetParent).map((x) => { const r = x.getBoundingClientRect(); return { top: Math.round(r.top), left: r.left, right: r.right }; }));
+  const boxes = await page.locator("#catBody .lkfilt > *").evaluateAll((xs) => xs.filter((x) => x.offsetParent).map((x) => { const r = x.getBoundingClientRect(); return { mid: Math.round(r.top + r.height / 2), left: r.left, right: r.right }; }));
   expect(boxes.length).toBe(17); // ô tìm, hãng, thương hiệu, nơi SX, tổ máy cần, tần số, thông số, sắp xếp, tỉ số nén, 7 ô mới, dòng đếm
-  expect(new Set(boxes.map((b) => b.top)).size).toBe(3);
+  // lưới align-items:center: dòng "N model / Xoá lọc" thấp hơn ô lọc nên mép trên lệch, so tâm dọc của ô.
+  const mids = boxes.map((b) => b.mid).sort((a, b) => a - b);
+  expect(mids.filter((m, i) => i === 0 || m - mids[i - 1] > 4).length).toBe(3);
   const wrap = await page.locator("#catBody .lkfilt").boundingBox();
   for (const b of boxes) { expect(b.left).toBeGreaterThanOrEqual(wrap.x - 1); expect(b.right).toBeLessThanOrEqual(wrap.x + wrap.width + 1); }
   await page.screenshot({ path: test.info().outputPath("may-tinh-3-dong.png") });
