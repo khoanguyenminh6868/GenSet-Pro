@@ -1,0 +1,1932 @@
+muc	chi_tiet...
+doc-lai-doc-lap	khop	30kW-200kW	| DM41C | 41kVA | 33kW | 38kVA | 30kW | QSB3.9-G33 | 4	DM41C	QSB3.9-G33	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM42C | 42kVA | 34kW | 40kVA | 32kW | 4BT3.9-G1 | 4	DM42C	4BT3.9-G1	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM42C | 42kVA | 34kW | 40kVA | 32kW | 4BT3.9-G2 | 4	DM42C	4BT3.9-G2	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM63C | 63kVA | 50kW | 56kVA | 45kW | 4BTA3.9-G2(G45E1) | 4	DM63C	4BTA3.9-G2(G45E1)	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM66C | 66kVA | 53kW | 60kVA | 48kW | QSB3.9-G2 | 6	DM66C	QSB3.9-G2	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM69C | 69kVA | 55kW | 63kVA | 50kW | 4BTA3.9-G2(G52E1) | 4	DM69C	4BTA3.9-G2(G52E1)	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM69C | 69kVA | 55kW | 63kVA | 50kW | QSB3.9-G35 | 4	DM69C	QSB3.9-G35	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM88C | 88kVA | 70kW | 80kVA | 64kW | QSB3.9-G3 | 6	DM88C	QSB3.9-G3	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM88C | 88kVA | 70kW | 80kVA | 64kW | 4BTA3.9-G11 | 4	DM88C	4BTA3.9-G11	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM94C | 94kVA | 75kW | 88kVA | 70kW | QSB3.9-G37 | 4	DM94C	QSB3.9-G37	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM103C | 103kVA | 82kW | 94kVA | 75kW | 6BT5.9-G2(G75E1) | 6	DM103C	6BT5.9-G2(G75E1)	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM103C | 103kVA | 82kW | 94kVA | 75kW | 6BT5.9-G1(G75M1) | 6	DM103C	6BT5.9-G1(G75M1)	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM105C | 105kVA | 84kW | 95kVA | 76kW | 4BTA3.9-G13 | 4	DM105C	4BTA3.9-G13	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM110C | 110kVA | 88kW | 100kVA | 80kW | 4BTAA3.9-G3 | 4	DM110C	4BTAA3.9-G3	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM110C | 110kVA | 88kW | 100kVA | 80kW | QSB3.9-G39 | 4	DM110C	QSB3.9-G39	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM110C | 110kVA | 88kW | 100kVA | 80kW | QSB5.9-G2 | 6	DM110C	QSB5.9-G2	50	Cummins	khớp	
+doc-lai-doc-lap	dong-khong-co-ban-ghi	30kW-200kW	| DM115C | 115kVA | 92kW | 105kVA | 84kW | 6BT5.9G2(G84E1) | 6	DM115C	6BT5.9G2(G84E1)	50	Cummins	không có bản ghi	
+doc-lai-doc-lap	khop	30kW-200kW	| DM125C | 125kVA | 100kW | 115kVA | 92kW | 6BTA5.9-G2 | 6	DM125C	6BTA5.9-G2	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM125C | 125kVA | 100kW | 113kVA | 90kW | QSB5.9-G30 | 6	DM125C	QSB5.9-G30	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM138C | 138kVA | 110kW | 125kVA | 100kW | QSB5.9-G31 | 6	DM138C	QSB5.9-G31	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM138C | 138kVA | 110kW | 125kVA | 100kW | QSB5.9-G3 | 6	DM138C	QSB5.9-G3	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM143C | 143kVA | 114kW | 130kVA | 104kW | 6BTAA5.9-G2 | 6	DM143C	6BTAA5.9-G2	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM165C | 165kVA | 132kW | 150kVA | 120kW | 6BTAA5.9-G12 | 6	DM165C	6BTAA5.9-G12	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM165C | 165kVA | 132kW | 150kVA | 120kW | QSB5.9-G33 | 6	DM165C	QSB5.9-G33	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM165C | 165kVA | 132kW | 150kVA | 120kW | QSB6.7-G3 | 6	DM165C	QSB6.7-G3	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM200C | 200kVA | 160kW | 180kVA | 144kW | 6CTA8.3-G1 | 6	DM200C	6CTA8.3-G1	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM200C | 200kVA | 160kW | 180kVA | 144kW | QSB6.7-G4 | 6	DM200C	QSB6.7-G4	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM200C | 200kVA | 160kW | 180kVA | 144kW | 6CTA8.3-G2 | 6	DM200C	6CTA8.3-G2	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM206C | 206kVA | 165kW | 188kVA | 150kW | QSB6.7-G32 | 6	DM206C	QSB6.7-G32	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM220C | 220kVA | 176kW | 200kVA | 160kW | QSL8.9-G2 | 6	DM220C	QSL8.9-G2	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM220C | 220kVA | 176kW | 200kVA | 160kW | 6CTAA8.3-G2 | 6	DM220C	6CTAA8.3-G2	50	Cummins	khớp	
+doc-lai-doc-lap	khong-doc-duoc	30kW-200kW	| DM250C | 250kVA | 200kW			50	Cummins	bỏ	3 ô (cần 7)
+doc-lai-doc-lap	khong-doc-duoc	30kW-200kW	| / | / | 6CTAA8.3-G9 | 6			50	Cummins	bỏ	mảnh '/ | /'
+doc-lai-doc-lap	khop	30kW-200kW	| DM250C | 250kVA | 200kW | 225kVA | 180kW | QSL8.9-G3 | 6	DM250C	QSL8.9-G3	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM250C | 250kVA | 200kW | 225kVA | 180kW | QSB6.7-G31 | 6	DM250C	QSB6.7-G31	50	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DMS38C | 38kVA | 30kW | 35kVA | 28kW | 4B3.9-G12 | 4	DMS38C	4B3.9-G12	60	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM50C | 50kVA | 40kW | 45kVA | 36kW | 4BT3.9-G2 | 4	DM50C	4BT3.9-G2	60	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM69C | 69kVA | 55kW | 63kVA | 50kW | 4BTA3.9-G2(G45E1) | 4	DM69C	4BTA3.9-G2(G45E1)	60	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM85C | 85kVA | 68kW | 75kVA | 60kW | 4BTA3.9-G2(G52E1) | 4	DM85C	4BTA3.9-G2(G52E1)	60	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM96C | 96kVA | 77kW | 88kVA | 70kW | 4BTA3.9-G11 | 4	DM96C	4BTA3.9-G11	60	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM115C | 115kVA | 92kW | 105kVA | 84kW | 6BTA5.9-G2(G75E1) | 6	DM115C	6BTA5.9-G2(G75E1)	60	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM138C | 138kVA | 110kW | 125kVA | 100kW | 6BT5.9-G2(G84E1) | 6	DM138C	6BT5.9-G2(G84E1)	60	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM143C | 143kVA | 114kW | 130kVA | 104kW | 6BTA5.9-G2 | 6	DM143C	6BTA5.9-G2	60	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM160C | 160kVA | 128kW | 145kVA | 116kW | 6BTAA5.9-G2 | 6	DM160C	6BTAA5.9-G2	60	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM175C | 175kVA | 140kW | 160kVA | 128kW | 6BTAA5.9-G12 | 6	DM175C	6BTAA5.9-G12	60	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM184C | 184kVA | 147kW | 168kVA | 134kW | 6CTA8.3-G2 | 6	DM184C	6CTA8.3-G2	60	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM209C | 209kVA | 167kW | 190kVA | 152kW | 6CTA8.3-G2 | 6	DM209C	6CTA8.3-G2	60	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM230C | 230kVA | 184kW | 210kVA | 168kW | 6CTAA8.3-G2 | 6	DM230C	6CTAA8.3-G2	60	Cummins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM-30GF | 37.5 | 30 | D226B-3D | 3 | 105/120 | 13.6 | 1620×780×1200 | 780	DM-30GF	D226B-3D		Deutz	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM-48GF | 60 | 48 | TD226B-3D | 3 | 105/120 | 20.8 | 1950×750×1650 | 810	DM-48GF	TD226B-3D		Deutz	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM-50GF | 62.5 | 50 | WP4D66E200 | 4 | 105/130 | 26.4 | 1950×750×1650 | 950	DM-50GF	WP4D66E200		Deutz	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM-64GF | 80 | 64 | WP4D100E200 | 4 | 105/130 | 30.3 | 2230×840×1700 | 1210	DM-64GF	WP4D100E200		Deutz	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM-80GF | 100 | 80 | WP4D100E200 | 4 | 105/130 | 30.3 | 2230×840×1700 | 1210	DM-80GF	WP4D100E200		Deutz	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM-90GF | 112.5 | 90 | WP4D108E200 | 4 | 105/130 | 30.3 | 2230×840×1700 | 1210	DM-90GF	WP4D108E200		Deutz	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM-100GF | 125 | 100 | WP6D132E200 | 6 | 105/130 | 31.5 | 2300×840×1740 | 1350	DM-100GF	WP6D132E200		Deutz	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM-120GF | 150 | 120 | WP6D152E200 | 6 | 105/130 | 32.4 | 2300×840×1740 | 1450	DM-120GF	WP6D152E200		Deutz	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM-40GF | 50 | 40 | BF4M2012 | 4 | 101/126 | 21.6 | 2000×750×1300 | 1050	DM-40GF	BF4M2012		Deutz	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM-50GF | 62.5 | 50 | BF4M2012C | 4 | 101/126 | 21.7 | 2000×750×1300 | 1100	DM-50GF	BF4M2012C		Deutz	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM-80GF | 100 | 80 | BF4M1013EC | 4 | 108/130 | 19.4 | 2150×750×1550 | 1200	DM-80GF	BF4M1013EC		Deutz	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM-100GF | 125 | 100 | BF4M1013FC | 4 | 108/130 | 21.6 | 2150×750×1550 | 1380	DM-100GF	BF4M1013FC		Deutz	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM-120GF | 150 | 120 | BF6M1013EC | 6 | 108/130 | 32.3 | 2473×900×1546 | 1330	DM-120GF	BF6M1013EC		Deutz	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM-150GF | 187.5 | 150 | BF6M1013FC G2 | 6 | 108/130 | 32.3 | 2600×1010×1700 | 1820	DM-150GF	BF6M1013FC G2		Deutz	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM-160GF | 200 | 160 | BF6M1013FC G3 | 6 | 108/130 | 32.3 | 2600×1010×1700 | 1820	DM-160GF	BF6M1013FC G3		Deutz	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM-200GF | 250 | 200 | BF6M1015-LAGA | 6 | 132/145 | 54.6 | 2600×1040×1822 | 1880	DM-200GF	BF6M1015-LAGA		Deutz	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM-200GF | 250 | 200 | BF6M1015C-LA G1A | 6 | 132/145 | 67.9 | 3060×1315×2035 | 2300	DM-200GF	BF6M1015C-LA G1A		Deutz	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM44B | 44kVA | 35.2kW | 40kVA | 32kW | 4M06G44/5 | 4	DM44B	4M06G44/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM50B | 50kVA | 40kW | 45kVA | 36kW | 4M06G50/5 | 4	DM50B	4M06G50/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM55B | 55kVA | 44kW | 50kVA | 40kW | 4M06G55/5 | 4	DM55B	4M06G55/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM72B | 70kVA | 56kW | 65kVA | 52kW | 4M10G70/5 | 4	DM72B	4M10G70/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM88B | 88kVA | 70.4kW | 80kVA | 64kW | 4M10G88/5 | 4	DM88B	4M10G88/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM110B | 110kVA | 88kW | 100kVA | 80kW | 4M10G110/5 | 4	DM110B	4M10G110/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM150B | 150kVA | 120kW | 135kVA | 108kW | 6M11G150/5 | 6	DM150B	6M11G150/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM165B | 165kVA | 132kW | 150kVA | 120kW | 6M11G165/5 | 6	DM165B	6M11G165/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM220B | 220kVA | 176kW | 200kVA | 160kW | 6M16G220/5 | 6	DM220B	6M16G220/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM250B | 250kVA | 200kW | 230kVA | 184kW | 6M16G250/5 | 6	DM250B	6M16G250/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DMS38B | 38kVA | 30kW | 30kVA | 24kW | 4M08G8D3/5 | 4	DMS38B	4M08G8D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DMS45B | 45kVA | 36kW | 38kVA | 30kW | 4M08G10D3/5 | 4	DMS45B	4M08G10D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DMS69B | 69kVA | 55kW | 63kVA | 50kW | 4M10G2D3/5 | 4	DMS69B	4M10G2D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM88B | 88kVA | 70kW | 80kVA | 64kW | 4M10G4D3/5 | 4	DM88B	4M10G4D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM110B | 110kVA | 88kW | 100kVA | 80kW | 4M10G6D3/5 | 4	DM110B	4M10G6D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM125B | 125kVA | 100kW | 113kVA | 90kW | 4M12G1D3/5 | 4	DM125B	4M12G1D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM150B | 150kVA | 120kW | 125kVA | 100kW | 4M12G2D3/5 | 4	DM150B	4M12G2D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM165B | 165kVA | 132kW | 150kVA | 120kW | 4M12G4D3/5 | 4	DM165B	4M12G4D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM200B | 200kVA | 160kW | 188kVA | 150kW | 6M12G2D3/5 | 6	DM200B	6M12G2D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM250B | 250kVA | 200kW | 225kVA | 180kW | 6M12G6D3/5 | 6	DM250B	6M12G6D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM41B | 41kVA | 33kW | 38kVA | 30kW | 4M06G33/6 | 4	DM41B	4M06G33/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM51B | 51kVA | 41kW | 46kVA | 37kW | 4M06G41/6 | 4	DM51B	4M06G41/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM63B | 63kVA | 50kW | 56kVA | 45kW | 4M06G50/6 | 4	DM63B	4M06G50/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM69B | 69kVA | 55kW | 63kVA | 50kW | 4M06G55/6 | 4	DM69B	4M06G55/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM100B | 100kVA | 80kW | 94kVA | 75kW | 4M10G83/6 | 4	DM100B	4M10G83/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM125B | 125kVA | 100kW | 113kVA | 90kW | 4M10G100/6 | 4	DM125B	4M10G100/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM138B | 138kVA | 110kW | 125kVA | 100kW | 6M11G110/6 | 6	DM138B	6M11G110/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM169B | 169kVA | 135kW | 150kVA | 120kW | 6M11G135/6 | 6	DM169B	6M11G135/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM200B | 200kVA | 160kW | 181kVA | 145kW | 6M11G160/6 | 6	DM200B	6M11G160/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM220B | 220kVA | 176kW | 200kVA | 160kW | 6M11G176/6 | 6	DM220B	6M11G176/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM250B | 250kVA | 200kW | 225kVA | 180kW | 6M16G200/6 | 6	DM250B	6M16G200/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM39PE | 39kVA | 31kW | 35kVA | 28kW | 1103A-33G | 3	DM39PE	1103A-33G	50	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM55PE | 55kVA | 44kW | 50kVA | 40kW | 1103A-33TG1 | 3	DM55PE	1103A-33TG1	50	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM75PE | 75kVA | 60kW | 68kVA | 54kW | 1103A-33TG2 | 3	DM75PE	1103A-33TG2	50	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM83PE | 83kVA | 66kW | 75kVA | 60kW | 1104A-44TG1 | 4	DM83PE	1104A-44TG1	50	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM100PE | 100kVA | 80kW | 90kVA | 72kW | 1104C-44TG2 | 4	DM100PE	1104C-44TG2	50	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM125PE | 125kVA | 100kW | 113kVA | 90kW | 1104C-44TAG2 | 4	DM125PE	1104C-44TAG2	50	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM179PE | 179kVA | 143kW | 168kVA | 134kW | 1106D-E70TAG2 | 6	DM179PE	1106D-E70TAG2	50	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM191PE | 191kVA | 153kW | 170kVA | 136kW | 1106D-E70TAG3 | 6	DM191PE	1106D-E70TAG3	50	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM219PE | 219kVA | 175kW | 200kVA | 160kW | 1106D-E70TAG4 | 6	DM219PE	1106D-E70TAG4	50	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM250PE | 250kVA | 200kW | 225kVA | 180kW | 1106D-E70TAG5 | 6	DM250PE	1106D-E70TAG5	50	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM250PE | 250kVA | 200kW | 225kVA | 180kW | 1206A-E70TTAG1 | 6	DM250PE	1206A-E70TTAG1	50	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM250PE | 250kVA | 200kW | 225kVA | 180kW | 1206A-E70TTAG2 | 6	DM250PE	1206A-E70TTAG2	50	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM250PE | 250kVA | 200kW | 225kVA | 180kW | 1206A-E70TTAG3 | 6	DM250PE	1206A-E70TTAG3	50	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM39PE | 39kVA | 31kW | 35kVA | 28kW | 1103A-33G | 3	DM39PE	1103A-33G	60	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM55PE | 55kVA | 44kW | 50kVA | 40kW | 1103A-33TG1 | 3	DM55PE	1103A-33TG1	60	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM75PE | 75kVA | 60kW | 68kVA | 54kW | 1103A-33TG2 | 3	DM75PE	1103A-33TG2	60	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM83PE | 83kVA | 66kW | 75kVA | 60kW | 1104A-44TG1 | 4	DM83PE	1104A-44TG1	60	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM100PE | 100kVA | 80kW | 90kVA | 72kW | 1104C-44TG2 | 4	DM100PE	1104C-44TG2	60	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM125PE | 125kVA | 100kW | 113kVA | 90kW | 1104C-44TAG2 | 4	DM125PE	1104C-44TAG2	60	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM179PE | 179kVA | 143kW | 168kVA | 134kW | 1106D-E70TAG2 | 6	DM179PE	1106D-E70TAG2	60	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM191PE | 191kVA | 153kW | 170kVA | 136kW | 1106D-E70TAG3 | 6	DM191PE	1106D-E70TAG3	60	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM219PE | 219kVA | 175kW | 200kVA | 160kW | 1106D-E70TAG4 | 6	DM219PE	1106D-E70TAG4	60	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM250PE | 250kVA | 200kW | 225kVA | 180kW | 1106D-E70TAG5 | 6	DM250PE	1106D-E70TAG5	60	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM250PE | 250kVA | 200kW | 225kVA | 180kW | 1206A-E70TTAG1 | 6	DM250PE	1206A-E70TTAG1	60	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM250PE | 250kVA | 200kW | 225kVA | 180kW | 1206A-E70TTAG2 | 6	DM250PE	1206A-E70TTAG2	60	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM250PE | 250kVA | 200kW | 225kVA | 180kW | 1206A-E70TTAG3 | 6	DM250PE	1206A-E70TTAG3	60	Perkins	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM20GF | 20 | 495D10/26.5 | 4 | 100*115 | 3.6 | 10 | 236 | 1650×700×1120 | 650	DM20GF	495D10/26.5		Ricardo	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM30GF | 30 | K4100D5/30.1 | 4 | 100*115 | 3.6 | 10 | 236 | 1650×700×1120 | 660	DM30GF	K4100D5/30.1		Ricardo	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM30GF | 30 | K4102D3/33 | 4 | 100*115 | 3.6 | 10 | 236 | 1650×700×1120 | 660	DM30GF	K4102D3/33		Ricardo	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM40GF | 40 | K4100ZD/42 | 4 | 100*115 | 3.6 | 11 | 238 | 1800×720×1200 | 750	DM40GF	K4100ZD/42		Ricardo	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM50GF | 50 | PHF4056ZD1/56 | 4 | 106*115 | 3.76 | 11 | 238 | 1800×720×1200 | 800	DM50GF	PHF4056ZD1/56		Ricardo	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM75GF | 75 | PHF6084ZD1/84 | 6 | 105*125 | 6.49 | 15 | 238 | 2250×800×1500 | 1300	DM75GF	PHF6084ZD1/84		Ricardo	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM90GF | 90 | PHF6100ZLD1/100 | 6 | 105*125 | 6.75 | 16 | 238 | 2300×800×1550 | 1500	DM90GF	PHF6100ZLD1/100		Ricardo	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM100GF | 100 | PHF6110ZLD1/110 | 6 | 105*125 | 7.01 | 18 | 238 | 2400×800×1500 | 1600	DM100GF	PHF6110ZLD1/110		Ricardo	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM110GF | 110 | PHF6110ZLD1/121 | 6 | 105*125 | 7.01 | 18 | 238 | 2400×800×1500 | 1620	DM110GF	PHF6110ZLD1/121		Ricardo	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM120GF | 120 | PHF6132ZLD1/132 | 6 | 110*130 | 7.2 | 18 | 238 | 2550×880×1500 | 1700	DM120GF	PHF6132ZLD1/132		Ricardo	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM150GF | 150 | HF6113ZLD/155 | 6 | 113*125 | 7.52 | 20 | 228 | 2550×880×1500 | 1700	DM150GF	HF6113ZLD/155		Ricardo	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM250GF | 250 | PHF6308ZL/308 | 6 | 126*130 | 9.73 | 26 | 226 | 2950×1000×1800 | 2600	DM250GF	PHF6308ZL/308		Ricardo	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM41YC | 41kVA | 33kW | 38kVA | 30kW | YC4D60-D21 | 4	DM41YC	YC4D60-D21	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM69YC | 69kVA | 55kW | 63kVA | 50kW | YC4D90Z-D21 | 4	DM69YC	YC4D90Z-D21	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM80YC | 80kVA | 64kW | 73kVA | 58kW | YC4A100Z-D20 | 4	DM80YC	YC4A100Z-D20	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM110YC | 110kVA | 88kW | 100kVA | 80kW | YC4A140L-D20 | 4	DM110YC	YC4A140L-D20	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM138YC | 138kVA | 110kW | 125kVA | 100kW | YC4A180L-D20 | 4	DM138YC	YC4A180L-D20	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM165YC | 165kVA | 132kW | 150kVA | 120kW | YC6B205L-D20 | 6	DM165YC	YC6B205L-D20	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM200YC | 200kVA | 160kW | 188kVA | 150kW | YC6A245L-D21 | 6	DM200YC	YC6A245L-D21	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM41YC | 41kVA | 33kW | 38kVA | 30kW | YC4V55Z-D20 | 4	DM41YC	YC4V55Z-D20	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM41YC | 41kVA | 33kW | 38kVA | 30kW | YCDV254FHZ-50 | 4	DM41YC	YCDV254FHZ-50	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM63YC | 63kVA | 50kW | 56kVA | 45kW | YC4D80-D34 | 4	DM63YC	YC4D80-D34	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM69YC | 69kVA | 55kW | 63kVA | 50kW | YC4D90-D34 | 4	DM69YC	YC4D90-D34	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM83YC | 83kVA | 66kW | 75kVA | 60kW | YC4D105-D34 | 4	DM83YC	YC4D105-D34	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM94YC | 94kVA | 75kW | 85kVA | 68kW | YC4D120-D31 | 4	DM94YC	YC4D120-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM110YC | 110kVA | 88kW | 100kVA | 80kW | YC4D140-D31 | 4	DM110YC	YC4D140-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM110YC | 110kVA | 88kW | 100kVA | 80kW | YC4A140-D30 | 4	DM110YC	YC4A140-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM125YC | 125kVA | 100kW | 113kVA | 90kW | YC4D155-D31 | 4	DM125YC	YC4D155-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM125YC | 125kVA | 100kW | 113kVA | 90kW | YC4A155-D30 | 4	DM125YC	YC4A155-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM125YC | 125kVA | 100kW | 113kVA | 90kW | YC4A165-D30 | 4	DM125YC	YC4A165-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM150YC | 150kVA | 120kW | 138kVA | 110kW | YC4A190-D30 | 4	DM150YC	YC4A190-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM165YC | 165kVA | 132kW | 150kVA | 120kW | YC6A205-D30 | 6	DM165YC	YC6A205-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM190YC | 190kVA | 152kW | 175kVA | 140kW | YC6A230-D30 | 6	DM190YC	YC6A230-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM200YC | 200kVA | 160kW | 180kVA | 144kW | YC6A245-D30 | 6	DM200YC	YC6A245-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM220YC | 220kVA | 176kW | 200kVA | 160kW | YC6A275-D30 | 6	DM220YC	YC6A275-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM41YC | 41kVA | 33kW | 38kVA | 30kW | YC4D65-D20 | 4	DM41YC	YC4D65-D20	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM63YC | 63kVA | 50kW | 56kVA | 45kW | YC4D80Z-D20 | 4	DM63YC	YC4D80Z-D20	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM75YC | 75kVA | 60kW | 69kVA | 55kW | YC4D100Z-D20 | 4	DM75YC	YC4D100Z-D20	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM110YC | 110kVA | 88kW | 98kVA | 80kW | YC6B130Z-D20 | 6	DM110YC	YC6B130Z-D20	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM125YC | 125kVA | 100kW | 113kVA | 90kW | YC6B160Z-D20 | 6	DM125YC	YC6B160Z-D20	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM165YC | 165kVA | 132kW | 150kVA | 120kW | YC6B210L-D20 | 6	DM165YC	YC6B210L-D20	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM200YC | 200kVA | 160kW | 180kVA | 144kW | YC6A245L-D20 | 6	DM200YC	YC6A245L-D20	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM41YC | 41kVA | 33kW | 38kVA | 30kW | YC4V55Z-D21 | 4	DM41YC	YC4V55Z-D21	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM110YC | 110kVA | 88kW | 98kVA | 80kW | YC4D140-D33 | 4	DM110YC	YC4D140-D33	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM125YC | 125kVA | 100kW | 113kVA | 90kW | YC4D155-D33 | 4	DM125YC	YC4D155-D33	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM138YC | 138kVA | 110kW | 125kVA | 100kW | YC4D180-D33 | 4	DM138YC	YC4D180-D33	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM165YC | 165kVA | 132kW | 150kVA | 120kW | YC4A205-D32 | 4	DM165YC	YC4A205-D32	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM200YC | 200kVA | 160kW | 188kVA | 150kW | YC6A245-D32 | 6	DM200YC	YC6A245-D32	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM220YC | 220kVA | 176kW | 200kVA | 160kW | YC6A285-D32 | 6	DM220YC	YC6A285-D32	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	30kW-200kW	| DM240YC | 240kVA | 192kW | 219kVA | 175kW | YC6A305-D32 | 6	DM240YC	YC6A305-D32	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM264C | 264kVA | 211kW | 250kVA | 200kW | 6LTAA8.9-G2 | 6	DM264C	6LTAA8.9-G2	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM275C | 275kVA | 220kW | 250kVA | 200kW | 6LTAA8.9-G3 | 6	DM275C	6LTAA8.9-G3	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM275C | 275kVA | 220kW | 250kVA | 200kW | QSL8.9-G34 | 6	DM275C	QSL8.9-G34	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM275C | 275kVA | 220kW | 250kVA | 200kW | QSL8.9-G4 | 6	DM275C	QSL8.9-G4	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM275C | 275kVA | 220kW | 250kVA | 200kW | MTA11-G2 | 6	DM275C	MTA11-G2	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM275C | 275kVA | 220kW | 250kVA | 200kW | NT855-GA | 6	DM275C	NT855-GA	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM275C | 275kVA | 220kW | 250kVA | 200kW | NT855-G1 | 6	DM275C	NT855-G1	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM275C | 275kVA | 220kW | 250kVA | 200kW | QSNT-G6 | 6	DM275C	QSNT-G6	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM300C | 300kVA | 240kW | 270kVA | 216kW | QSM11-G1 | 6	DM300C	QSM11-G1	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM300C | 300kVA | 240kW | 270kVA | 216kW | 6LTAA9.5-G3 | 6	DM300C	6LTAA9.5-G3	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM313C | 313kVA | 250kW | 275kVA | 220kW | NT855-G1A | 6	DM313C	NT855-G1A	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM313C | 313kVA | 250kW | 275kVA | 220kW | QSNT-G7 | 6	DM313C	QSNT-G7	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM313C | 313kVA | 250kW | 288kVA | 230kW | QSL8.9-G33 | 6	DM313C	QSL8.9-G33	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM344C | 344kVA | 275kW | 300kVA | 240kW | QSM11-G2 | 6	DM344C	QSM11-G2	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM350C | 350kVA | 280kW | 313kVA | 250kW | MTAA11-G3 | 6	DM350C	MTAA11-G3	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM350C | 350kVA | 280kW | 313kVA | 250kW | NTA855-G1B | 6	DM350C	NTA855-G1B	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM350C | 350kVA | 280kW | 313kVA | 250kW | NTA855-G2 | 6	DM350C	NTA855-G2	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM350C | 350kVA | 280kW | 320kVA | 256kW | QSL8.9-G30 | 6	DM350C	QSL8.9-G30	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM350C | 350kVA | 280kW | 313kVA | 250kW | QSNT-G1 | 6	DM350C	QSNT-G1	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM350C | 350kVA | 280kW | 320kVA | 256kW | 6LTAA9.5-G1 | 6	DM350C	6LTAA9.5-G1	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM375C | 375kVA | 300kW | 344kVA | 275kW | NTA855-G2A | 6	DM375C	NTA855-G2A	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM375C | 375kVA | 300kW | 350kVA | 280kW | NTA855-G4 | 6	DM375C	NTA855-G4	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM375C | 375kVA | 300kW | 338kVA | 270kW | QSM11-G2 | 6	DM375C	QSM11-G2	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM388C | 388kVA | 310kW | 350kVA | 280kW | QSM11-G4 | 6	DM388C	QSM11-G4	50	Cummins	khớp	
+doc-lai-doc-lap	khong-doc-duoc	200kW-600kW	| DM388C | 388VA | 310kW | 350kVA | 280kW | QSNT-G2 | 6			50	Cummins	bỏ	ô công suất sai dạng: 388VA / 310kW / 350kVA / 280kW
+doc-lai-doc-lap	khop	200kW-600kW	| DM400C | 400kVA | 320kW | 350kVA | 280kW | QSZ13-G6 | 6	DM400C	QSZ13-G6	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM400C | 400kVA | 320kW | 363kVA | 290kW | QSM11-G5 | 6	DM400C	QSM11-G5	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM412C | 330kVA | 375kW | 300kVA | 280kW | NTAA855-G7 | 6	DM412C	NTAA855-G7	50	Cummins	khớp	standby kW > kVA
+doc-lai-doc-lap	khop	200kW-600kW	| DM412C | 412kVA | 330kW | 375kVA | 300kW | KTA19-G2 | 6	DM412C	KTA19-G2	50	Cummins	khớp	
+doc-lai-doc-lap	khong-doc-duoc	200kW-600kW	| DM413C | 413VA | 330kW | 375kVA | 300kW | QSM11-G6 | 6			50	Cummins	bỏ	ô công suất sai dạng: 413VA / 330kW / 375kVA / 300kW
+doc-lai-doc-lap	khop	200kW-600kW	| DM425C | 425kVA | 340kW | 388kVA | 310kW | 6ZTAA13-G3 | 6	DM425C	6ZTAA13-G3	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM440C | 440kVA | 352kW | 400kVA | 320kW | QSNT-G3 | 6	DM440C	QSNT-G3	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM450C | 450kVA | 360kW | 400kVA | 320kW | QSZ13-G7 | 6	DM450C	QSZ13-G7	50	Cummins	khớp	
+doc-lai-doc-lap	khong-doc-duoc	200kW-600kW	| DM450C | 450kVA | 360kW			50	Cummins	bỏ	3 ô (cần 7)
+doc-lai-doc-lap	khong-doc-duoc	200kW-600kW	| / | / | NTAA855-G7A | 6			50	Cummins	bỏ	mảnh '/ | /'
+doc-lai-doc-lap	khop	200kW-600kW	| DM469C | 469kVA | 375kW | 438kVA | 350kW | QSZ13-G2 | 6	DM469C	QSZ13-G2	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM475C | 475kVA | 380kW | 438kVA | 350kW | 6ZTAA13-G2 | 6	DM475C	6ZTAA13-G2	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM475C | 475kVA | 380kW | 438kVA | 350kW | 6ZTAA13-G4 | 6	DM475C	6ZTAA13-G4	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM500C | 500kVA | 400kW | 450kVA | 360kW | QSK19-G14 | 6	DM500C	QSK19-G14	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM500C | 500kVA | 400kW | 455kVA | 364kW | QSK19-G15 | 6	DM500C	QSK19-G15	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM500C | 500kVA | 400kW | 450kVA | 360kW | KTA19-G3 | 6	DM500C	KTA19-G3	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM500C | 500kVA | 400kW | 450kVA | 360kW | QSNT-G4X | 6	DM500C	QSNT-G4X	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM500C | 500kVA | 400kW | 450kVA | 360kW | M15-G7 | 6	DM500C	M15-G7	50	Cummins	khớp	
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM500C | 500kVA | 400kW | 450kVA | 360kW | QSK19-G14 | 6	DM500C	QSK19-G14	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM500C | 500kVA | 400kW | 455kVA | 364kW | QSK19-G15 | 6	DM500C	QSK19-G15	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	khop	200kW-600kW	| DM550C | 550kVA | 440kW | 500kVA | 400kW | QSZ13-G10 | 6	DM550C	QSZ13-G10	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM550C | 550kVA | 440kW | 500kVA | 400kW | KTA19-G3A | 6	DM550C	KTA19-G3A	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM550C | 550kVA | 440kW | 500kVA | 400kW | KTA19-G4 | 6	DM550C	KTA19-G4	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM550C | 550kVA | 440kW | 500kVA | 400kW | QSK19-G13 | 6	DM550C	QSK19-G13	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM550C | 550kVA | 440kW | 500kVA | 400kW | QSZ13-G16 | 6	DM550C	QSZ13-G16	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM563C | 563kVA | 450kW | 500kVA | 400kW | M15-G8 | 6	DM563C	M15-G8	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM625C | 625kVA | 500kW | 525kVA | 420kW | KTAA19-G5 | 6	DM625C	KTAA19-G5	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM625C | 625kVA | 500kW | 575kVA | 460kW | QSK19-G12 | 6	DM625C	QSK19-G12	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM625C | 625kVA | 500kW | 563kVA | 450kW | QSK19-G17 | 6	DM625C	QSK19-G17	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM625C | 625kVA | 500kW | 563kVA | 450kW | KTA19-G8E | 6	DM625C	KTA19-G8E	50	Cummins	khớp	
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM469C | 469kVA | 375kW | 438kVA | 350kW | QSZ13-G2 | 6	DM469C	QSZ13-G2	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM475C | 475kVA | 380kW | 438kVA | 350kW | 6ZTAA13-G2 | 6	DM475C	6ZTAA13-G2	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM475C | 475kVA | 380kW | 438kVA | 350kW | 6ZTAA13-G4 | 6	DM475C	6ZTAA13-G4	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM500C | 500kVA | 400kW | 450kVA | 360kW | QSK19-G14 | 6	DM500C	QSK19-G14	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM500C | 500kVA | 400kW | 455kVA | 364kW | QSK19-G15 | 6	DM500C	QSK19-G15	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM500C | 500kVA | 400kW | 450kVA | 360kW | KTA19-G3 | 6	DM500C	KTA19-G3	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM500C | 500kVA | 400kW | 450kVA | 360kW | QSNT-G4X | 6	DM500C	QSNT-G4X	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM500C | 500kVA | 400kW | 450kVA | 360kW | M15-G7 | 6	DM500C	M15-G7	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM500C | 500kVA | 400kW | 450kVA | 360kW | QSK19-G14 | 6	DM500C	QSK19-G14	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM500C | 500kVA | 400kW | 455kVA | 364kW | QSK19-G15 | 6	DM500C	QSK19-G15	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM550C | 550kVA | 440kW | 500kVA | 400kW | QSZ13-G10 | 6	DM550C	QSZ13-G10	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM550C | 550kVA | 440kW | 500kVA | 400kW | KTA19-G3A | 6	DM550C	KTA19-G3A	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM550C | 550kVA | 440kW | 500kVA | 400kW | KTA19-G4 | 6	DM550C	KTA19-G4	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM550C | 550kVA | 440kW | 500kVA | 400kW | QSK19-G13 | 6	DM550C	QSK19-G13	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM550C | 550kVA | 440kW | 500kVA | 400kW | QSZ13-G16 | 6	DM550C	QSZ13-G16	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM563C | 563kVA | 450kW | 500kVA | 400kW | M15-G8 | 6	DM563C	M15-G8	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM625C | 625kVA | 500kW | 525kVA | 420kW | KTAA19-G5 | 6	DM625C	KTAA19-G5	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM625C | 625kVA | 500kW | 575kVA | 460kW | QSK19-G12 | 6	DM625C	QSK19-G12	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM625C | 625kVA | 500kW | 563kVA | 450kW | QSK19-G17 | 6	DM625C	QSK19-G17	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	200kW-600kW	| DM625C | 625kVA | 500kW | 563kVA | 450kW | KTA19-G8E | 6	DM625C	KTA19-G8E	50	Cummins	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	khop	200kW-600kW	| DM650C | 650kVA | 520kW | 588kVA | 470kW | QSK19-G6 | 6	DM650C	QSK19-G6	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM650C | 650kVA | 520kW | 575kVA | 460kW | KTAA19-G6 | 6	DM650C	KTAA19-G6	50	Cummins	khớp	
+doc-lai-doc-lap	khong-doc-duoc	200kW-600kW	| DM650C | 650kVA | 520kW			50	Cummins	bỏ	3 ô (cần 7)
+doc-lai-doc-lap	khong-doc-duoc	200kW-600kW	| / | / | KTA19-G8 | 6			50	Cummins	bỏ	mảnh '/ | /'
+doc-lai-doc-lap	khong-doc-duoc	200kW-600kW	| DM688C | 688kVA | 550kW			50	Cummins	bỏ	3 ô (cần 7)
+doc-lai-doc-lap	khong-doc-duoc	200kW-600kW	| / | / | KTAA19-G6A | 6			50	Cummins	bỏ	mảnh '/ | /'
+doc-lai-doc-lap	khop	200kW-600kW	| DM688C | 688kVA | 550kW | 625kVA | 500kW | KTA38-G | 12	DM688C	KTA38-G	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM688C | 688kVA | 550kW | 625kVA | 500kW | KTA19-G8A | 6	DM688C	KTA19-G8A	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM688C | 700kVA | 560kW | 636kVA | 509kW | QSK19-G18 | 6	DM688C	QSK19-G18	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM715C | 715kVA | 572kW | 650kVA | 520kW | QSK19-G4 | 6	DM715C	QSK19-G4	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM750C | 750kVA | 600kW | 688kVA | 550kW | QSK19-G11 | 6	DM750C	QSK19-G11	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM750C | 750kVA | 600kW | 688kVA | 550kW | QSK19-G19 | 6	DM750C	QSK19-G19	50	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM750C | 750kVA | 600kW | 681kVA | 545kW | KTA19-G9A | 6	DM750C	KTA19-G9A	50	Cummins	khớp	
+doc-lai-doc-lap	khong-doc-duoc	200kW-600kW	| DM275C | 275kVA | 220kW			60	Cummins	bỏ	3 ô (cần 7)
+doc-lai-doc-lap	khong-doc-duoc	200kW-600kW	| / | / | 6CTAA8.3-G9 | 6			60	Cummins	bỏ	mảnh '/ | /'
+doc-lai-doc-lap	khop	200kW-600kW	| DM275C | 275kVA | 220kW | 250kVA | 200kW | 6LTAA8.9-G2 | 6	DM275C	6LTAA8.9-G2	60	Cummins	khớp	
+doc-lai-doc-lap	khong-doc-duoc	200kW-600kW	| DM275C | 275kVA | 220kW			60	Cummins	bỏ	3 ô (cần 7)
+doc-lai-doc-lap	khong-doc-duoc	200kW-600kW	| / | / | NT855-GA | 6			60	Cummins	bỏ	mảnh '/ | /'
+doc-lai-doc-lap	khop	200kW-600kW	| DM310C | 310kVA | 248kW | 280kVA | 224kW | 6LTAA8.9-G3 | 6	DM310C	6LTAA8.9-G3	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM315C | 315kVA | 252kW | 285kVA | 228kW | 6LTAA9.5-G3 | 6	DM315C	6LTAA9.5-G3	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM344C | 344kVA | 275kW | 313kVA | 250kW | NT855-G1 | 6	DM344C	NT855-G1	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM350C | 350kVA | 280kW | 313kVA | 250kW | QSM11-G1 | 6	DM350C	QSM11-G1	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM350C | 350kVA | 280kW | 320kVA | 256kW | 6LTAA9.5-G1 | 6	DM350C	6LTAA9.5-G1	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM375C | 375kVA | 300kW | 344kVA | 275kW | NT855-G2 | 6	DM375C	NT855-G2	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM375C | 375kVA | 300kW | 338kVA | 270kW | QSM11-G2 | 6	DM375C	QSM11-G2	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM385C | 385kVA | 308kW | 350kVA | 280kW | NT855-G1B | 6	DM385C	NT855-G1B	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM388C | 388kVA | 310kW | 350kVA | 280kW | QSM11-G3 | 6	DM388C	QSM11-G3	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM400C | 400kVA | 320kW | 363kVA | 290kW | QSM11-G4 | 6	DM400C	QSM11-G4	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM400C | 400kVA | 320kW | 363kVA | 290kW | QSM11-G5 | 6	DM400C	QSM11-G5	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM413C | 413kVA | 330kW | 375kVA | 300kW | QSM11-G6 | 6	DM413C	QSM11-G6	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM425C | 425kVA | 340kW | 388kVA | 310kW | QSZ13-G6 | 6	DM425C	QSZ13-G6	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM425C | 425kVA | 340kW | 388kVA | 310kW | 6ZTAA13-G3 | 6	DM425C	6ZTAA13-G3	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM438C | 438kVA | 350kW | 400kVA | 320kW | QSNT-G3 | 6	DM438C	QSNT-G3	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM438C | 438kVA | 350kW | 394kVA | 315kW | NT855-G3 | 6	DM438C	NT855-G3	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM469C | 469kVA | 375kW | 438kVA | 350kW | QSZ13-G2 | 6	DM469C	QSZ13-G2	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM475C | 475kVA | 380kW | 438kVA | 350kW | 6ZTAA13-G2 | 6	DM475C	6ZTAA13-G2	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM475C | 475kVA | 380kW | 438kVA | 350kW | 6ZTAA13-G4 | 6	DM475C	6ZTAA13-G4	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM500C | 500kVA | 400kW | 475kVA | 380kW | QSZ13-G3 | 6	DM500C	QSZ13-G3	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM500C | 500kVA | 400kW | 450kVA | 360kW | QSZ13-G7 | 6	DM500C	QSZ13-G7	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM500C | 500kVA | 400kW | 438kVA | 350kW | KTA19-G2 | 6	DM500C	KTA19-G2	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM525C | 500kVA | 420kW | 475kVA | 380kW | M15-G7 | 6	DM525C	M15-G7	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM525C | 525kVA | 420kW | 475kVA | 380kW | QSZ13-G5 | 6	DM525C	QSZ13-G5	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM563C | 563kVA | 450kW | 513kVA | 410kW | M15-G8 | 6	DM563C	M15-G8	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM563C | 563kVA | 450kW | 513kVA | 410kW | KTA19-G3 | 6	DM563C	KTA19-G3	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM600C | 600kVA | 480kW | 550kVA | 440kW | QSZ13-G11 | 6	DM600C	QSZ13-G11	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM625C | 625kVA | 500kW | 563kVA | 450kW | KTA19-G3A | 6	DM625C	KTA19-G3A	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM625C | 625kVA | 500kW | 563kVA | 450kW | KTA19-G4 | 6	DM625C	KTA19-G4	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM688C | 688kVA | 550kW | 588kVA | 470kW | KTAA19-G5 | 6	DM688C	KTAA19-G5	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM688C | 688kVA | 550kW | 625kVA | 500kW | QSK19-G4 | 6	DM688C	QSK19-G4	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM750C | 750kVA | 600kW | 688kVA | 550kW | QSK19-G5 | 6	DM750C	QSK19-G5	60	Cummins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM750C | 750kVA | 600kW | 688kVA | 550kW | QSK19-G8 | 6	DM750C	QSK19-G8	60	Cummins	khớp	
+doc-lai-doc-lap	khong-doc-duoc	200kW-600kW	| DM750C | 750kVA | 600kW			60	Cummins	bỏ	3 ô (cần 7)
+doc-lai-doc-lap	khong-doc-duoc	200kW-600kW	| / | / | KTAA19-G6A | 6			60	Cummins	bỏ	mảnh '/ | /'
+doc-lai-doc-lap	khop	200kW-600kW	| DM-250GF | 312.5 | 250 | BF6M1015C-LA G3A | 6 | 132/145 | 67.9 | 3060×1315×2035 | 2300	DM-250GF	BF6M1015C-LA G3A		Deutz	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM-280GF | 350 | 280 | BF6M1015C-LA G4 | 6 | 132/145 | 67.9 | 3060×1315×2035 | 2300	DM-280GF	BF6M1015C-LA G4		Deutz	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM-300GF | 375 | 300 | BF6M1015CP-LA G | 6 | 132/145 | 67.9 | 3060×1315×2035 | 2300	DM-300GF	BF6M1015CP-LA G		Deutz	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM-320GF | 400 | 320 | BF8M1015C-LA G1A | 8 | 132/145 | 90.6 | 3208×1515×1975 | 2870	DM-320GF	BF8M1015C-LA G1A		Deutz	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM-360GF | 450 | 360 | BF8M1015C-LA G2 | 8 | 132/145 | 90.6 | 3208×1515×1975 | 2870	DM-360GF	BF8M1015C-LA G2		Deutz	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM-400GF | 500 | 400 | BF8M1015CP-LA G2 | 8 | 132/145 | 111.1 | 3208×1815×1978 | 3190	DM-400GF	BF8M1015CP-LA G2		Deutz	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM-450GF | 562.5 | 450 | BF8M1015CP-LA G3 | 8 | 132/145 | 111.1 | 3208×1815×1978 | 3190	DM-450GF	BF8M1015CP-LA G3		Deutz	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM-480GF | 600 | 480 | BF8M1015CP-LA G4 | 8 | 132/145 | 111.1 | 3208×1815×1978 | 3190	DM-480GF	BF8M1015CP-LA G4		Deutz	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM-500GF | 625 | 500 | BF8M1015CP-LA G5 | 8 | 132/145 | 111.1 | 3208×1815×1978 | 3190	DM-500GF	BF8M1015CP-LA G5		Deutz	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM275V | 275kVA | 220kW | 250kVA | 200kW | TAD841GE | 6	DM275V	TAD841GE	50	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM330V | 330kVA | 264kW | 300kVA | 240kW | TAD842GE | 6	DM330V	TAD842GE	50	Volvo	khớp	
+doc-lai-doc-lap	khong-doc-duoc	200kW-600kW	| DM358V | 358VA | 286kW | 325kVA | 260kW | TAD843GE | 6			50	Volvo	bỏ	ô công suất sai dạng: 358VA / 286kW / 325kVA / 260kW
+doc-lai-doc-lap	khop	200kW-600kW	| DM344V | 344kVA | 275kW | 313kVA | 250kW | TAD1342GE-B | 6	DM344V	TAD1342GE-B	50	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM385V | 385kVA | 308kW | 350kVA | 280kW | TAD1343GE-B | 6	DM385V	TAD1343GE-B	50	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM413V | 413kVA | 330kW | 375kVA | 300kW | TAD1344GE-B | 6	DM413V	TAD1344GE-B	50	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM440V | 440kVA | 352kW | 400kVA | 320kW | TAD1345GE-B | 6	DM440V	TAD1345GE-B	50	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM500V | 500kVA | 400kW | 450kVA | 360kW | TAD1346GE | 6	DM500V	TAD1346GE	50	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM550V | 550kVA | 440kW | 500kVA | 400kW | TAD1641GE-B | 6	DM550V	TAD1641GE-B	50	Volvo	khớp	
+doc-lai-doc-lap	dong-khong-co-ban-ghi	200kW-600kW	| DM650V | 550kVA | 550kW | 500kVA | 400kW | TAD1642GE-B | 6	DM650V	TAD1642GE-B	50	Volvo	không có bản ghi	
+doc-lai-doc-lap	khop	200kW-600kW	| DM715V | 650kVA | 520kW | 591kVA | 473kW | TWD1644GE | 6	DM715V	TWD1644GE	50	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM770V | 715kVA | 572kW | 650kVA | 520kW | TWD1645GE | 6	DM770V	TWD1645GE	50	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM356V | 356kVA | 285kW | 324kVA | 259kW | TAD1351GE | 6	DM356V	TAD1351GE	50	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM400V | 400kVA | 320kW | 363kVA | 290kW | TAD1352GE | 6	DM400V	TAD1352GE	50	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM418V | 418kVA | 334kW | 380kVA | 304kW | TAD1354GE | 6	DM418V	TAD1354GE	50	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM454V | 454kVA | 363kW | 413kVA | 330kW | TAD1355GE | 6	DM454V	TAD1355GE	50	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM509V | 509kVA | 407kW | 463kVA | 370kW | TAD1650GE | 6	DM509V	TAD1650GE	50	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM550V | 550kVA | 440kW | 500kVA | 400kW | TAD1651GE | 6	DM550V	TAD1651GE	50	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM660V | 660kVA | 528kW | 600kVA | 480kW | TWD1652GE | 6	DM660V	TWD1652GE	50	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM715V | 715kVA | 572kW | 650kVA | 520kW | TWD1653GE | 6	DM715V	TWD1653GE	50	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM280V | 280kVA | 224kW | 255kVA | 204kW | TAD841GE | 6	DM280V	TAD841GE	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM330V | 330kVA | 264kW | 300kVA | 240kW | TAD842GE | 6	DM330V	TAD842GE	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM350V | 350kVA | 280kW | 318kVA | 254kW | TAD843GE | 6	DM350V	TAD843GE	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM375V | 375kVA | 300kW | 341kVA | 273kW | TAD1341GE-B | 6	DM375V	TAD1341GE-B	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM450V | 438kVA | 350kW | 400kVA | 320kW | TAD1342GE-B | 6	DM450V	TAD1342GE-B	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM450V | 450kVA | 360kW | 410kVA | 328kW | TAD1343GE-B | 6	DM450V	TAD1343GE-B	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM500V | 500kVA | 400kW | 455kVA | 364kW | TAD1344GE-B | 6	DM500V	TAD1344GE-B	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM500V | 500kVA | 400kW | 455kVA | 364kW | TAD1345GE-B | 6	DM500V	TAD1345GE-B	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM550V | 550kVA | 440kW | 500kVA | 400kW | TAD1346GE | 6	DM550V	TAD1346GE	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM628V | 628kVA | 502kW | 570kVA | 456kW | TAD1641GE-B | 6	DM628V	TAD1641GE-B	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM750V | 750kVA | 600kW | 681kVA | 545kW | TWD1644GE | 6	DM750V	TWD1644GE	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM800V | 800kVA | 640kW | 725kVA | 580kW | TWD1645GE | 6	DM800V	TWD1645GE	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM313V | SLG274K | 313kVA | 250kW | 284kVA | 227kW | TAD1350GE | 6	DM313V	TAD1350GE	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM375V | SLG314D | 375kVA | 300kW | 338kVA | 270kW | TAD1351GE | 6	DM375V	TAD1351GE	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM440V | SLG314EL | 440kVA | 352kW | 400kVA | 320kW | TAD1352GE | 6	DM440V	TAD1352GE	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM440V | SLG314EL | 440kVA | 352kW | 400kVA | 320kW | TAD1354GE | 6	DM440V	TAD1354GE	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM440V | SLG314E | 440kVA | 352kW | 400kVA | 320kW | TAD1355GE | 6	DM440V	TAD1355GE	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM500V | SLG314F | 500kVA | 400kW | 455kVA | 364kW | TAD1353GE | 6	DM500V	TAD1353GE	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM568V | SLG354C | 568kVA | 454kW | 516kVA | 413kW | TAD1650GE | 6	DM568V	TAD1650GE	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM640V | SLG354D | 640kVA | 512kW | 580kVA | 464kW | TAD1651GE | 6	DM640V	TAD1651GE	60	Volvo	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM275B | 275kVA | 220kW | 250kVA | 200kW | 6M16G275/5 | 6	DM275B	6M16G275/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM350B | 350kVA | 280kW | 320kVA | 256kW | 6M16G350/5 | 6	DM350B	6M16G350/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM385B | 385kVA | 308kW | 350kVA | 280kW | 6M21G385/5 | 6	DM385B	6M21G385/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM440B | 440kVA | 352kW | 400kVA | 320kW | 6M21G440/5 | 6	DM440B	6M21G440/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM500B | 500kVA | 400kW | 450kVA | 360kW | 6M21G500/5 | 6	DM500B	6M21G500/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM550B | 550kVA | 440kW | 500kVA | 400kW | 6M21G550/5 | 6	DM550B	6M21G550/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM550B | 550kVA | 440kW | 500kVA | 400kW | 6M26G550/5 | 6	DM550B	6M26G550/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM660B | 660kVA | 528kW | 600kVA | 480kW | 6M33G660/5 | 6	DM660B	6M33G660/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM715B | 715kVA | 572kW | 650kVA | 520kW | 6M33G715/5 | 6	DM715B	6M33G715/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DMS275B | 275kVA | 220kW | 250kVA | 200kW | 6M12G8D3/5 | 6	DMS275B	6M12G8D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DMS350B | 350kVA | 280kW | 313kVA | 250kW | 6M16G8D3/5 | 6	DMS350B	6M16G8D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM400B | 400kVA | 320kW | 375kVA | 300kW | 6M21G2D3/5 | 6	DM400B	6M21G2D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM500B | 500kVA | 400kW | 438kVA | 350kW | 6M21G6D3/5 | 6	DM500B	6M21G6D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM550B | 550kVA | 440kW | 500kVA | 400kW | 6M21G8D3/5 | 6	DM550B	6M21G8D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM725B | 725kVA | 580kW | 650kVA | 520kW | 6M33G6D3/5 | 6	DM725B	6M33G6D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM275B | 275kVA | 220kW | 250kVA | 200kW | 6M16G220/6 | 6	DM275B	6M16G220/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM313B | 313kVA | 250kW | 284kVA | 227kW | 6M16G250/6 | 6	DM313B	6M16G250/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM385B | 385kVA | 308kW | 350kVA | 280kW | 6M16G308/6 | 6	DM385B	6M16G308/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM413B | 413kVA | 330kW | 375kVA | 300kW | 6M21G330/6 | 6	DM413B	6M21G330/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM488B | 488kVA | 390kW | 438kVA | 350kW | 6M21G390/6 | 6	DM488B	6M21G390/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM500B | 500kVA | 400kW | 450kVA | 360kW | 6M21G400/6 | 6	DM500B	6M21G400/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM575B | 575kVA | 460kW | 500kVA | 400kW | 6M21G460/6 | 6	DM575B	6M21G460/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM719B | 719kVA | 575kW | 650kVA | 520kW | 6M33G575/6 | 6	DM719B	6M33G575/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM750B | 750kVA | 600kW | 688kVA | 550kW | 6M33G600/6 | 6	DM750B	6M33G600/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM394 PE | 394kVA | 315kW | 356kVA | 285kW | 1706A-E93TAG1 | 6	DM394 PE	1706A-E93TAG1	50	Perkins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM394PE | 394kVA | 315kW | 356kVA | 285kW | 1706A-E93TAG2 | 6	DM394PE	1706A-E93TAG2	50	Perkins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM438PE | 450kVA | 350kW | 400kVA | 320kW | 2206C-E13TAG2 | 6	DM438PE	2206C-E13TAG2	50	Perkins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM438PE | 450kVA | 350kW | 400kVA | 320kW | 2206C-E13TAG3 | 6	DM438PE	2206C-E13TAG3	50	Perkins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM550PE | 550kVA | 440kW | 500kVA | 400kW | 2506C-E15TAG1 | 6	DM550PE	2506C-E15TAG1	50	Perkins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM550PE | 550kVA | 440kW | 500kVA | 400kW | 2506C-E15TAG2 | 6	DM550PE	2506C-E15TAG2	50	Perkins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM688PE | 688kVA | 550kW | 625kVA | 500kW | 2806A-E18TAG2 | 6	DM688PE	2806A-E18TAG2	50	Perkins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM394 PE | 394kVA | 315kW | 356kVA | 285kW | 1706A-E93TAG1 | 6	DM394 PE	1706A-E93TAG1	60	Perkins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM394PE | 394kVA | 315kW | 356kVA | 285kW | 1706A-E93TAG2 | 6	DM394PE	1706A-E93TAG2	60	Perkins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM438PE | 450kVA | 350kW | 400kVA | 320kW | 2206C-E13TAG2 | 6	DM438PE	2206C-E13TAG2	60	Perkins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM438PE | 450kVA | 350kW | 400kVA | 320kW | 2206C-E13TAG3 | 6	DM438PE	2206C-E13TAG3	60	Perkins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM550PE | 550kVA | 440kW | 500kVA | 400kW | 2506C-E15TAG1 | 6	DM550PE	2506C-E15TAG1	60	Perkins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM550PE | 550kVA | 440kW | 500kVA | 400kW | 2506C-E15TAG2 | 6	DM550PE	2506C-E15TAG2	60	Perkins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM688PE | 688kVA | 550kW | 625kVA | 500kW | 2806A-E18TAG2 | 6	DM688PE	2806A-E18TAG2	60	Perkins	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM275YC | 275kVA | 220kW | 250kVA | 200kW | YC6MK350L-D20 | 6	DM275YC	YC6MK350L-D20	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM344YC | 344kVA | 275kW | 313kVA | 250kW | YC6MK420L-D20 | 6	DM344YC	YC6MK420L-D20	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM385YC | 385kVA | 308kW | 350kVA | 280kW | YC6MJ480L-D20 | 6	DM385YC	YC6MJ480L-D20	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM413YC | 413kVA | 330kW | 375kVA | 300kW | YC6MJ500-D21 | 6	DM413YC	YC6MJ500-D21	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM440YC | 440kVA | 352kW | 400kVA | 320kW | YC6T550L-D21 | 6	DM440YC	YC6T550L-D21	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM500YC | 500kVA | 400kW | 450kVA | 360kW | YC6T600L-D22 | 6	DM500YC	YC6T600L-D22	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM550YC | 550kVA | 440kW | 500kVA | 400kW | YC6T660L-D20 | 6	DM550YC	YC6T660L-D20	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM275YC | 275kVA | 220kW | 250kVA | 200kW | YC6MK350-D30 | 6	DM275YC	YC6MK350-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM344YC | 344kVA | 275kW | 313kVA | 250kW | YC6MK420-D30 | 6	DM344YC	YC6MK420-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM385YC | 385kVA | 308kW | 350kVA | 280kW | YC6MK450-D30 | 6	DM385YC	YC6MK450-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM413YC | 413kVA | 330kW | 375kVA | 300kW | YC6K500-D30 | 6	DM413YC	YC6K500-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM413YC | 413kVA | 330kW | 375kVA | 300kW | YC6K500-D31 | 6	DM413YC	YC6K500-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM425YC | 425kVA | 340kW | 400kVA | 320kW | YC6K520-D30 | 6	DM425YC	YC6K520-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM500YC | 500kVA | 400kW | 450kVA | 360kW | YC6K600-D30 | 6	DM500YC	YC6K600-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM550YC | 550kVA | 440kW | 500kVA | 400kW | YC6T660-D31 | 6	DM550YC	YC6T660-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM625YC | 625kVA | 500kW | 563kVA | 450kW | YC6TD780-D31 | 6	DM625YC	YC6TD780-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM688YC | 688kVA | 550kW | 625kVA | 500kW | YC6TD840-D31 | 6	DM688YC	YC6TD840-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM750YC | 750kVA | 600kW | 688kVA | 550kW | YC6TD900-D31 | 6	DM750YC	YC6TD900-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM275YC | 275kVA | 220kW | 250kVA | 200kW | YC6MK360L-D20 | 6	DM275YC	YC6MK360L-D20	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM344YC | 344kVA | 275kW | 313kVA | 250kW | YC6MK420L-D21 | 6	DM344YC	YC6MK420L-D21	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM375YC | 375kVA | 300kW | 350kVA | 280kW | YC6MJ480L-D21 | 6	DM375YC	YC6MJ480L-D21	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM413YC | 413kVA | 330kW | 375kVA | 300kW | YC6MJ500-D22 | 6	DM413YC	YC6MJ500-D22	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM550YC | 550kVA | 440kW | 500kVA | 400kW | YC6T660L-D21 | 6	DM550YC	YC6T660L-D21	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM275YC | 275kVA | 220kW | 250kVA | 200kW | YC6MK360-D30 | 6	DM275YC	YC6MK360-D30	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM344YC | 344kVA | 275kW | 313kVA | 250kW | YC6MK420-D31 | 6	DM344YC	YC6MK420-D31	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM413YC | 413kVA | 330kW | 375kVA | 300kW | YC6MK500-D32 | 6	DM413YC	YC6MK500-D32	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM625YC | 625kVA | 500kW | 563kVA | 450kW | YC6TD780-D32 | 6	DM625YC	YC6TD780-D32	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM688YC | 688kVA | 550kW | 625kVA | 500kW | YC6TD840-D32 | 6	DM688YC	YC6TD840-D32	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	200kW-600kW	| DM750YC | 750kVA | 600kW | 688kVA | 550kW | YC6TD940-D32 | 6	DM750YC	YC6TD940-D32	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM788C | 788kVA | 630kW | 713kVA | 570kW | KTA38-G1 | 12	DM788C	KTA38-G1	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM788C | 788kVA | 630kW | 713kVA | 570kW | KTA38-G1B | 12	DM788C	KTA38-G1B	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM800C | 800kVA | 640kW | 725kVA | 580kW | KTA38-GA | 12	DM800C	KTA38-GA	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM825C | 825kVA | 660kW | 750kVA | 600kW | KTA38-G2 | 12	DM825C	KTA38-G2	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM825C | 825kVA | 660kW | 750kVA | 600kW | QSK38-G8 | 12	DM825C	QSK38-G8	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM825C | 825kVA | 660kW | 750kVA | 600kW | QSK19-G20 | 6	DM825C	QSK19-G20	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM875C | 875kVA | 700kW | 810kVA | 648kW | KTA38-G2E | 12	DM875C	KTA38-G2E	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM888C | 888kVA | 710kW | 800kVA | 640kW | KTA38-G2B | 12	DM888C	KTA38-G2B	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM888C | 888kVA | 710kW | 800kVA | 640kW | QSK38-G7 | 12	DM888C	QSK38-G7	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM900C | 900kVA | 720kW | 819kVA | 655kW | QSK19-G21 | 6	DM900C	QSK19-G21	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1000C | 1000kVA | 800kW | 909kVA | 727kW | QSK38-G9 | 6	DM1000C	QSK38-G9	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1000C | 1000kVA | 800kW | 910kVA | 728kW | QSK38-G6 | 12	DM1000C	QSK38-G6	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1000C | 1000kVA | 800kW | 910kVA | 728kW | KTA38-G2A | 12	DM1000C	KTA38-G2A	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1000C | 1000kVA | 800kW | 938kVA | 750kW | KTA38-G5E | 12	DM1000C	KTA38-G5E	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1100C | 1100kVA | 880kW | 1000kVA | 800kW | QSK38-G10 | 6	DM1100C	QSK38-G10	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1100C | 1100kVA | 880kW | 1000kVA | 800kW | KTA38-G5 | 12	DM1100C	KTA38-G5	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1100C | 1100kVA | 880kW | 1000kVA | 800kW | QSK38-G1 | 12	DM1100C	QSK38-G1	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1125C | 1125kVA | 900kW | 1063kVA | 850kW | KTA38-G7E | 12	DM1125C	KTA38-G7E	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1250C | 1250kVA | 1000kW | 1135kVA | 908kW | QSK38-G11 | 6	DM1250C	QSK38-G11	50	Cummins	khớp	
+doc-lai-doc-lap	khong-doc-duoc	600kW-3000kW	| DM1250C | 1250kVA | 1000kW			50	Cummins	bỏ	3 ô (cần 7)
+doc-lai-doc-lap	khong-doc-duoc	600kW-3000kW	| / | / | KTA38-G9 | 12			50	Cummins	bỏ	mảnh '/ | /'
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1250C | 1250kVA | 1000kW | 1135kVA | 908kW | QSK38-G2 | 12	DM1250C	QSK38-G2	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1250C | 1250kVA | 1000kW | 1125kVA | 900kW | KTA38-G9E | 12	DM1250C	KTA38-G9E	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1375C | 1375kVA | 1100kW | 1250kVA | 1000kW | KTA50-G12 | 16	DM1375C	KTA50-G12	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1375C | 1375kVA | 1100kW | 1250kVA | 1000kW | KTA50-G3 | 16	DM1375C	KTA50-G3	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1375C | 1375kVA | 1100kW | 1250kVA | 1000kW | QSK38-G5 | 12	DM1375C	QSK38-G5	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1375C | 1375kVA | 1100kW | 1250kVA | 1000kW | KTA50-G3E | 16	DM1375C	KTA50-G3E	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1400C | 1400kVA | 1120kW | 1273kVA | 1018kW | QSK38-G12 | 12	DM1400C	QSK38-G12	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1500C | 1500kVA | 1200kW | 1375kVA | 1100kW | QSK38-G19 | 12	DM1500C	QSK38-G19	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1500C | 1500kVA | 1200kW | 1375kVA | 1100kW | KTA50-G7E | 16	DM1500C	KTA50-G7E	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1540C | 1540kVA | 1232kW | 1400kVA | 1120kW | QSK38-G13 | 12	DM1540C	QSK38-G13	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1600C | 1600kVA | 1280kW | 1375kVA | 1100kW | KTA50-G12A | 16	DM1600C	KTA50-G12A	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1625C | 1625kVA | 1300kW | 1500kVA | 1200kW | KTA50-G8E | 16	DM1625C	KTA50-G8E	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1650C | 1650kVA | 1320kW | 1375kVA | 1100kW | KTA50-G8 | 16	DM1650C	KTA50-G8	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1650C | 1650kVA | 1320kW | 1500kVA | 1200kW | KTA50-GS8 | 16	DM1650C	KTA50-GS8	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1675C | 1675kVA | 1340kW | 1523kVA | 1218kW | QSK38-G14 | 12	DM1675C	QSK38-G14	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1760C | 1760kVA | 1408kW | 1600kVA | 1280kW | QSK38-G15 | 12	DM1760C	QSK38-G15	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1875C | 1875kVA | 1500kW | 1675kVA | 1340kW | KTA50-G15X | 16	DM1875C	KTA50-G15X	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1875C | 1875kVA | 1500kW | 1675kVA | 1340kW | KTA50-G15A | 16	DM1875C	KTA50-G15A	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM2000C | 2000kVA | 1600kW | 1875kVA | 1500kW | KTA50-G16A | 16	DM2000C	KTA50-G16A	50	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM850C | 850kVA | 680kW | 775kVA | 620kW | KT38-G | 12	DM850C	KT38-G	60	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM963C | 963kVA | 770kW | 875kVA | 700kW | KT38-G1 | 12	DM963C	KT38-G1	60	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM963C | 963kVA | 770kW | 875kVA | 700kW | KT38-G1B | 12	DM963C	KT38-G1B	60	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1000C | 1000kVA | 800kW | 906kVA | 725kW | KTA38-G2 | 12	DM1000C	KTA38-G2	60	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1038C | 1038kVA | 830kW | 938kVA | 750kW | KTA38-G2B | 12	DM1038C	KTA38-G2B	60	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1125C | 1125kVA | 900kW | 1000kVA | 800kW | KTA38-G2A | 12	DM1125C	KTA38-G2A	60	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1250C | 1250kVA | 1000kW | 1125kVA | 900kW | KTA38-G4 | 12	DM1250C	KTA38-G4	60	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1250C | 1250kVA | 1000kW | 1125kVA | 900kW | KTA38-G4B | 12	DM1250C	KTA38-G4B	60	Cummins	khớp	
+doc-lai-doc-lap	khong-doc-duoc	600kW-3000kW	| DM1375C | 1375kVA | 1100kW			60	Cummins	bỏ	3 ô (cần 7)
+doc-lai-doc-lap	khong-doc-duoc	600kW-3000kW	| / | / | KTA38-G9 | 12			60	Cummins	bỏ	mảnh '/ | /'
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1438C | 1438kVA | 1150kW | 1200kVA | 960kW | QSK38-G5 | 12	DM1438C	QSK38-G5	60	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1475C | 1475kVA | 1180kW | 1413kVA | 1130kW | KTA50-G12 | 16	DM1475C	KTA50-G12	60	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1550C | 1550kVA | 1240kW | 1375kVA | 1100kW | QSK38-G4 | 12	DM1550C	QSK38-G4	60	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1575C | 1575kVA | 1260kW | 1375kVA | 1100kW | KTA50-G3 | 16	DM1575C	KTA50-G3	60	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1750C | 1750kVA | 1400kW | 1525kVA | 1220kW | KTA50-G12A | 16	DM1750C	KTA50-G12A	60	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1875C | 1875kVA | 1500kW | 1575kVA | 1260kW | KTA50-G9 | 12	DM1875C	KTA50-G9	60	Cummins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM813B | 813kVA | 650kW | 750kVA | 600kW | 6M33G8D3/5 | 6	DM813B	6M33G8D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM875B | 875kVA | 700kW | 800kVA | 640kW | 8M33G2D3/5 | 8	DM875B	8M33G2D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1000B | 1000kVA | 800kW | 900kVA | 720kW | 8M33G4D3/5 | 8	DM1000B	8M33G4D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1100B | 1100kVA | 880kW | 1000kVA | 800kW | 8M33G6D3/5 | 8	DM1100B	8M33G6D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1250B | 1250kVA | 1000kW | 1125kVA | 900kW | 12M33G6D3/5 | 12	DM1250B	12M33G6D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DMS1375B | 1375kVA | 1100kW | 1250kVA | 1000kW | 12M33G8D3/5 | 12	DMS1375B	12M33G8D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1500B | 1500kVA | 1200kW | 1375kVA | 1100kW | 12M33G10D3/5 | 12	DM1500B	12M33G10D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1700B | 1700kVA | 1360kW | 1550kVA | 1240kW | 16M33G0D3/5 | 16	DM1700B	16M33G0D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1900B | 1900kVA | 1520kW | 1750kVA | 1400kW | 16M33G4D3/5 | 16	DM1900B	16M33G4D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM2063B | 2063kVA | 1650kW | 1875kVA | 1500kW | 16M33G6D3/5 | 16	DM2063B	16M33G6D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DMS2250B | 2250kVA | 1800kW | 2000kVA | 1600kW | 16M33G8D3/5 | 16	DMS2250B	16M33G8D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM2250B | 2250kVA | 1800kW | 2000kVA | 1600kW | 20M33G2D3/5 | 20	DM2250B	20M33G2D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM2500B | 2500kVA | 2000kW | 2250kVA | 1800kW | 20M33G4D3/5 | 20	DM2500B	20M33G4D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM2500B | 2500kVA | 2000kW | 2250kVA | 1800kW | 12M55G2D3/5 | 12	DM2500B	12M55G2D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DMS2750B | 2750kVA | 2200kW | 2500kVA | 2000kW | 12M55G4D3/5 | 12	DMS2750B	12M55G4D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DMS3000B | 3000kVA | 2400kW | 2750kVA | 2200kW | 12M55G6D3/5 | 12	DMS3000B	12M55G6D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DMS3080B | 3080kVA | 2464kW | 2464kVA | 2240kW | 16M55G0D3/5 | 16	DMS3080B	16M55G0D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DMS3283B | 3283kVA | 2626kW | 3000kVA | 2400kW | 16M55G2D3/5 | 16	DMS3283B	16M55G2D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DMS3750B | 3750kVA | 3000kW | 3250kVA | 2600kW | 16M55G4D3/5 | 16	DMS3750B	16M55G4D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DMS4125B | 4125kVA | 3300kW | 3750kVA | 3000kW | 16M55G6D3/5 | 16	DMS4125B	16M55G6D3/5	50	Baudouin	khớp	
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DM813B | 813kVA | 650kW | 750kVA | 600kW | 6M33G8D3/5 | 6	DM813B	6M33G8D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DM875B | 875kVA | 700kW | 800kVA | 640kW | 8M33G2D3/5 | 8	DM875B	8M33G2D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DM1000B | 1000kVA | 800kW | 900kVA | 720kW | 8M33G4D3/5 | 8	DM1000B	8M33G4D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DM1100B | 1100kVA | 880kW | 1000kVA | 800kW | 8M33G6D3/5 | 8	DM1100B	8M33G6D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DM1250B | 1250kVA | 1000kW | 1125kVA | 900kW | 12M33G6D3/5 | 12	DM1250B	12M33G6D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DMS1375B | 1375kVA | 1100kW | 1250kVA | 1000kW | 12M33G8D3/5 | 12	DMS1375B	12M33G8D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DM1500B | 1500kVA | 1200kW | 1375kVA | 1100kW | 12M33G10D3/5 | 12	DM1500B	12M33G10D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DM1700B | 1700kVA | 1360kW | 1550kVA | 1240kW | 16M33G0D3/5 | 16	DM1700B	16M33G0D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DM1900B | 1900kVA | 1520kW | 1750kVA | 1400kW | 16M33G4D3/5 | 16	DM1900B	16M33G4D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DM2063B | 2063kVA | 1650kW | 1875kVA | 1500kW | 16M33G6D3/5 | 16	DM2063B	16M33G6D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DMS2250B | 2250kVA | 1800kW | 2000kVA | 1600kW | 16M33G8D3/5 | 16	DMS2250B	16M33G8D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DM2250B | 2250kVA | 1800kW | 2000kVA | 1600kW | 20M33G2D3/5 | 20	DM2250B	20M33G2D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DM2500B | 2500kVA | 2000kW | 2250kVA | 1800kW | 20M33G4D3/5 | 20	DM2500B	20M33G4D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DM2500B | 2500kVA | 2000kW | 2250kVA | 1800kW | 12M55G2D3/5 | 12	DM2500B	12M55G2D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DMS2750B | 2750kVA | 2200kW | 2500kVA | 2000kW | 12M55G4D3/5 | 12	DMS2750B	12M55G4D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DMS3000B | 3000kVA | 2400kW | 2750kVA | 2200kW | 12M55G6D3/5 | 12	DMS3000B	12M55G6D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DMS3080B | 3080kVA | 2464kW | 2464kVA | 2240kW | 16M55G0D3/5 | 16	DMS3080B	16M55G0D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DMS3283B | 3283kVA | 2626kW | 3000kVA | 2400kW | 16M55G2D3/5 | 16	DMS3283B	16M55G2D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DMS3750B | 3750kVA | 3000kW | 3250kVA | 2600kW | 16M55G4D3/5 | 16	DMS3750B	16M55G4D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	dong-lap-khong-tao-ban-ghi-moi	600kW-3000kW	| DMS4125B | 4125kVA | 3300kW | 3750kVA | 3000kW | 16M55G6D3/5 | 16	DMS4125B	16M55G6D3/5	50	Baudouin	lặp dòng đã có	cùng n, tần số, hãng, mọi ô
+doc-lai-doc-lap	khop	600kW-3000kW	| DM825B | 825kVA | 660kW | 750kVA | 600kW | 6M33G660/6 | 6	DM825B	6M33G660/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1000B | 1000kVA | 800kW | 900kVA | 720kW | 12M26G800/6 | 12	DM1000B	12M26G800/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1125B | 1125kVA | 900kW | 1000kVA | 800kW | 12M26G900/6 | 12	DM1125B	12M26G900/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1250B | 1250kVA | 1000kW | 1125kVA | 900kW | 12M26G1000/6 | 12	DM1250B	12M26G1000/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1375B | 1375kVA | 1100kW | 1250kVA | 1000kW | 12M33G1100/6 | 12	DM1375B	12M33G1100/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1500B | 1500kVA | 1200kW | 1365kVA | 1092kW | 12M33G1200/6 | 12	DM1500B	12M33G1200/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1650B | 1650kVA | 1320kW | 1500kVA | 1200kW | 12M33G1320/6 | 12	DM1650B	12M33G1320/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1875B | 1875kVA | 1500kW | 1706kVA | 1365kW | 16M33G1500/6 | 16	DM1875B	16M33G1500/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM2063B | 2063kVA | 1650kW | 1875kVA | 1500kW | 16M33G1650/6 | 16	DM2063B	16M33G1650/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM2188B | 2188kVA | 1750kW | 2000kVA | 1600kW | 16M33G1750/6 | 16	DM2188B	16M33G1750/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM2500B | 2500kVA | 2000kW | 2250kVA | 1800kW | 20M33G2000/6 | 20	DM2500B	20M33G2000/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM2750B | 2750kVA | 2200kW | 2500kVA | 2000kW | 20M33G2200/6 | 20	DM2750B	20M33G2200/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM2813B | 2813kVA | 2250kW | 2556kVA | 2045kW | 12M55G2250/6 | 12	DM2813B	12M55G2250/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM3125B | 3125kVA | 2500kW | 2813kVA | 2250kW | 12M55G2500/6 | 12	DM3125B	12M55G2500/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM3300B | 3300kVA | 2640kW | 3000kVA | 2400kW | 16M55G2640/6 | 16	DM3300B	16M55G2640/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DMS3500B | 3500kVA | 2800kW | 3200kVA | 2560kW | 16M55G2800/6 | 16	DMS3500B	16M55G2800/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM3750B | 3750kVA | 3000kW | 3300kVA | 2640kW | 16M55G3000/6 | 16	DM3750B	16M55G3000/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM4125B | 4125kVA | 3300kW | 3750kVA | 3000kW | 16M55G3300/6 | 16	DM4125B	16M55G3300/6	60	Baudouin	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM825PE | 825kVA | 660kW | 750kVA | 600kW | 4006-23TAG2A | 6	DM825PE	4006-23TAG2A	50	Perkins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM935PE | 935kVA | 748kW | 850kVA | 680kW | 4006-23TAG3A | 6	DM935PE	4006-23TAG3A	50	Perkins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1100PE | 1100kVA | 880kW | 1000kVA | 800kW | 4008TAG2 | 8	DM1100PE	4008TAG2	50	Perkins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1375PE | 1375kVA | 1100kW | 1250kVA | 1000kW | 4012-46TWG2A | 12	DM1375PE	4012-46TWG2A	50	Perkins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1650PE | 1650kVA | 1320kW | 1500kVA | 1200kW | 4012-46TAG2A | 12	DM1650PE	4012-46TAG2A	50	Perkins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1875PE | 1875kVA | 1500kW | 1688kVA | 1350kW | 4012-46TAG3A | 12	DM1875PE	4012-46TAG3A	50	Perkins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM825PE | 825kVA | 660kW | 750kVA | 600kW | 4006-23TAG2A | 6	DM825PE	4006-23TAG2A	60	Perkins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM935PE | 935kVA | 748kW | 850kVA | 680kW | 4006-23TAG3A | 6	DM935PE	4006-23TAG3A	60	Perkins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1100PE | 1100kVA | 880kW | 1000kVA | 800kW | 4008TAG2 | 8	DM1100PE	4008TAG2	60	Perkins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1375PE | 1375kVA | 1100kW | 1250kVA | 1000kW | 4012-46TWG2A | 12	DM1375PE	4012-46TWG2A	60	Perkins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1650PE | 1650kVA | 1320kW | 1500kVA | 1200kW | 4012-46TAG2A | 12	DM1650PE	4012-46TAG2A	60	Perkins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1875PE | 1875kVA | 1500kW | 1688kVA | 1350kW | 4012-46TAG3A | 12	DM1875PE	4012-46TAG3A	60	Perkins	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM825YC | 825kVA | 660kW | 750kVA | 600kW | YC6TD1000-D30 | 6	DM825YC	YC6TD1000-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM825YC | 825kVA | 660kW | 750kVA | 600kW | YC6C1020-D31 | 6	DM825YC	YC6C1020-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM888YC | 888kVA | 710kW | 810kVA | 648kW | YC6C1070-D31 | 6	DM888YC	YC6C1070-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1000YC | 1000kVA | 800kW | 913kVA | 730kW | YC6C1220-D31 | 6	DM1000YC	YC6C1220-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1100YC | 1100kVA | 880kW | 1000kVA | 800kW | YC6C1320-D31 | 6	DM1100YC	YC6C1320-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1250YC | 1250kVA | 1000kW | 1125kVA | 900kW | YC6C1520-D31 | 6	DM1250YC	YC6C1520-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1100YC | 1100kVA | 880kW | 1000kVA | 800kW | YC12VTD1350-D30 | 12	DM1100YC	YC12VTD1350-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1250YC | 1250kVA | 1000kW | 1125kVA | 900kW | YC12VTD1500-D30 | 12	DM1250YC	YC12VTD1500-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1375YC | 1375kVA | 1100kW | 1250kVA | 1000kW | YC12VTD1680-D30 | 12	DM1375YC	YC12VTD1680-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1500YC | 1500kVA | 1200kW | 1375kVA | 1100kW | YC12VTD1830-D30 | 12	DM1500YC	YC12VTD1830-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1650YC | 1650kVA | 1320kW | 1500kVA | 1200kW | YC12VTD2000-D30 | 12	DM1650YC	YC12VTD2000-D30	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1375YC | 1375kVA | 1100kW | 1250kVA | 1000kW | YC12VC1680-D31 | 12	DM1375YC	YC12VC1680-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1650YC | 1650kVA | 1320kW | 1500kVA | 1200kW | YC12VC2070-D31 | 12	DM1650YC	YC12VC2070-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1875YC | 1875kVA | 1500kW | 1688kVA | 1350kW | YC12VC2270-D31 | 12	DM1875YC	YC12VC2270-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM2000YC | 2000kVA | 1600kW | 1875kVA | 1500kW | YC12VC2510-D31 | 12	DM2000YC	YC12VC2510-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM2250YC | 2250kVA | 1800kW | 2125kVA | 1700kW | YC12VC2700-D31 | 12	DM2250YC	YC12VC2700-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM2500YC | 2500kVA | 2000kW | 2250kVA | 1800kW | YC16VC3000-D31 | 16	DM2500YC	YC16VC3000-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM2750YC | 2750kVA | 2200kW | 2500kVA | 2000kW | YC16VC3300-D31 | 16	DM2750YC	YC16VC3300-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM3000YC | 3000kVA | 2400kW | 2750kVA | 2200kW | YC16VC3600-D31 | 16	DM3000YC	YC16VC3600-D31	50	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM825YC | 825kVA | 660kW | 750kVA | 600kW | YC6TD1020-D32 | 6	DM825YC	YC6TD1020-D32	60	Yuchai	khớp	
+doc-lai-doc-lap	khop	600kW-3000kW	| DM1730YC | 1730kVA | 1384kW | 1575kVA | 1260kW | YC12VC2170-D33 | 12	DM1730YC	YC12VC2170-D33	60	Yuchai	khớp	
+doc-lai-doc-lap	ban-ghi-khong-co-dong-pdf	30kW-200kW	| DM115C | 115kVA | 92kW | 105kVA | 84kW | 6BT5.9G2(G84E1) | 6	DM115C	6BT5.9-G2	50	Cummins	thừa	
+doc-lai-doc-lap	tong							alt	dòng PDF có cột đầu phát: 8; bản ghi alternator: 8; DM313V:SLG274K DM375V:SLG314D DM440V:SLG314EL DM440V:SLG314EL DM440V:SLG314E DM500V:SLG314F DM568V:SLG354C DM640V:SLG354D
+doc-lai-doc-lap	dau-phat	200kW-600kW	| DM313V | SLG274K | 313kVA | 250kW | 284kVA | 227kW | TAD1350GE | 6	DM313V	SLG274K	60		khớp cột Alternator Model	
+doc-lai-doc-lap	dau-phat	200kW-600kW	| DM375V | SLG314D | 375kVA | 300kW | 338kVA | 270kW | TAD1351GE | 6	DM375V	SLG314D	60		khớp cột Alternator Model	
+doc-lai-doc-lap	dau-phat	200kW-600kW	| DM440V | SLG314EL | 440kVA | 352kW | 400kVA | 320kW | TAD1352GE | 6	DM440V	SLG314EL	60		khớp cột Alternator Model	
+doc-lai-doc-lap	dau-phat	200kW-600kW	| DM440V | SLG314EL | 440kVA | 352kW | 400kVA | 320kW | TAD1354GE | 6	DM440V	SLG314EL	60		khớp cột Alternator Model	
+doc-lai-doc-lap	dau-phat	200kW-600kW	| DM440V | SLG314E | 440kVA | 352kW | 400kVA | 320kW | TAD1355GE | 6	DM440V	SLG314E	60		khớp cột Alternator Model	
+doc-lai-doc-lap	dau-phat	200kW-600kW	| DM500V | SLG314F | 500kVA | 400kW | 455kVA | 364kW | TAD1353GE | 6	DM500V	SLG314F	60		khớp cột Alternator Model	
+doc-lai-doc-lap	dau-phat	200kW-600kW	| DM568V | SLG354C | 568kVA | 454kW | 516kVA | 413kW | TAD1650GE | 6	DM568V	SLG354C	60		khớp cột Alternator Model	
+doc-lai-doc-lap	dau-phat	200kW-600kW	| DM640V | SLG354D | 640kVA | 512kW | 580kVA | 464kW | TAD1651GE | 6	DM640V	SLG354D	60		khớp cột Alternator Model	
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM41C|QSB3.9-G33|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM42C|4BT3.9-G1|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM42C|4BT3.9-G2|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM63C|4BTA3.9-G2|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM66C|QSB3.9-G2|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM69C|4BTA3.9-G2|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM69C|QSB3.9-G35|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM88C|QSB3.9-G3|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM88C|4BTA3.9-G11|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM94C|QSB3.9-G37|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM103C|6BT5.9-G2|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM103C|6BT5.9-G1|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM105C|4BTA3.9-G13|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM110C|4BTAA3.9-G3|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM110C|QSB3.9-G39|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM110C|QSB5.9-G2|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM115C|6BT5.9-G2|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM125C|6BTA5.9-G2|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM125C|QSB5.9-G30|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM138C|QSB5.9-G31|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM138C|QSB5.9-G3|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM143C|6BTAA5.9-G2|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM165C|6BTAA5.9-G12|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM165C|QSB5.9-G33|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM165C|QSB6.7-G3|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM200C|6CTA8.3-G1|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM200C|QSB6.7-G4|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM200C|6CTA8.3-G2|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM206C|QSB6.7-G32|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM220C|QSL8.9-G2|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM220C|6CTAA8.3-G2|50	cyl=6
+ban-ghi-cu-moi	ban-ghi-cu-mat	30kW-200kW.pdf|engine|DM250C|6CTAA8.3-G9|50	DM250C 250kVA 200kW / / 6CTAA8.3-G9 6 Contact us
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM250C|QSL8.9-G3|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM250C|QSB6.7-G31|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DMS38C|4B3.9-G12|60	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM50C|4BT3.9-G2|60	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM69C|4BTA3.9-G2|60	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM85C|4BTA3.9-G2|60	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM96C|4BTA3.9-G11|60	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM115C|6BTA5.9-G2|60	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM138C|6BT5.9-G2|60	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM143C|6BTA5.9-G2|60	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM160C|6BTAA5.9-G2|60	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM175C|6BTAA5.9-G12|60	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM184C|6CTA8.3-G2|60	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM209C|6CTA8.3-G2|60	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM230C|6CTAA8.3-G2|60	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-30GF|D226B-3D|-	cyl=3
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-30GF|D226B-3D|-	bore=105/120
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-30GF|D226B-3D|-	fuel=13.6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-30GF|D226B-3D|-	dims=1620×780×1200
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-30GF|D226B-3D|-	weight=780
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-48GF|TD226B-3D|-	cyl=3
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-48GF|TD226B-3D|-	bore=105/120
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-48GF|TD226B-3D|-	fuel=20.8
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-48GF|TD226B-3D|-	dims=1950×750×1650
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-48GF|TD226B-3D|-	weight=810
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-50GF|WP4D66E200|-	prime.kW=50
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-50GF|WP4D66E200|-	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-50GF|WP4D66E200|-	bore=105/130
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-50GF|WP4D66E200|-	fuel=26.4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-50GF|WP4D66E200|-	dims=1950×750×1650
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-50GF|WP4D66E200|-	weight=950
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-64GF|WP4D100E200|-	prime.kW=64
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-64GF|WP4D100E200|-	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-64GF|WP4D100E200|-	bore=105/130
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-64GF|WP4D100E200|-	fuel=30.3
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-64GF|WP4D100E200|-	dims=2230×840×1700
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-64GF|WP4D100E200|-	weight=1210
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-80GF|WP4D100E200|-	prime.kW=80
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-80GF|WP4D100E200|-	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-80GF|WP4D100E200|-	bore=105/130
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-80GF|WP4D100E200|-	fuel=30.3
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-80GF|WP4D100E200|-	dims=2230×840×1700
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-80GF|WP4D100E200|-	weight=1210
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-90GF|WP4D108E200|-	prime.kW=90
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-90GF|WP4D108E200|-	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-90GF|WP4D108E200|-	bore=105/130
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-90GF|WP4D108E200|-	fuel=30.3
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-90GF|WP4D108E200|-	dims=2230×840×1700
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-90GF|WP4D108E200|-	weight=1210
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-100GF|WP6D132E200|-	prime.kW=100
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-100GF|WP6D132E200|-	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-100GF|WP6D132E200|-	bore=105/130
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-100GF|WP6D132E200|-	fuel=31.5
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-100GF|WP6D132E200|-	dims=2300×840×1740
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-100GF|WP6D132E200|-	weight=1350
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-120GF|WP6D152E200|-	prime.kW=120
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-120GF|WP6D152E200|-	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-120GF|WP6D152E200|-	bore=105/130
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-120GF|WP6D152E200|-	fuel=32.4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-120GF|WP6D152E200|-	dims=2300×840×1740
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-120GF|WP6D152E200|-	weight=1450
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-40GF|BF4M2012|-	prime.kW=40
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-40GF|BF4M2012|-	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-40GF|BF4M2012|-	bore=101/126
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-40GF|BF4M2012|-	fuel=21.6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-40GF|BF4M2012|-	dims=2000×750×1300
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-40GF|BF4M2012|-	weight=1050
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-50GF|BF4M2012C|-	prime.kW=50
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-50GF|BF4M2012C|-	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-50GF|BF4M2012C|-	bore=101/126
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-50GF|BF4M2012C|-	fuel=21.7
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-50GF|BF4M2012C|-	dims=2000×750×1300
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-50GF|BF4M2012C|-	weight=1100
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-80GF|BF4M1013EC|-	prime.kW=80
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-80GF|BF4M1013EC|-	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-80GF|BF4M1013EC|-	bore=108/130
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-80GF|BF4M1013EC|-	fuel=19.4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-80GF|BF4M1013EC|-	dims=2150×750×1550
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-80GF|BF4M1013EC|-	weight=1200
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-100GF|BF4M1013FC|-	prime.kW=100
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-100GF|BF4M1013FC|-	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-100GF|BF4M1013FC|-	bore=108/130
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-100GF|BF4M1013FC|-	fuel=21.6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-100GF|BF4M1013FC|-	dims=2150×750×1550
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-100GF|BF4M1013FC|-	weight=1380
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-120GF|BF6M1013EC|-	prime.kW=120
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-120GF|BF6M1013EC|-	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-120GF|BF6M1013EC|-	bore=108/130
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-120GF|BF6M1013EC|-	fuel=32.3
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-120GF|BF6M1013EC|-	dims=2473×900×1546
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-120GF|BF6M1013EC|-	weight=1330
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-150GF|BF6M1013FC G2|-	prime.kW=150
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-150GF|BF6M1013FC G2|-	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-150GF|BF6M1013FC G2|-	bore=108/130
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-150GF|BF6M1013FC G2|-	fuel=32.3
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-150GF|BF6M1013FC G2|-	dims=2600×1010×1700
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-150GF|BF6M1013FC G2|-	weight=1820
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-160GF|BF6M1013FC G3|-	prime.kW=160
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-160GF|BF6M1013FC G3|-	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-160GF|BF6M1013FC G3|-	bore=108/130
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-160GF|BF6M1013FC G3|-	fuel=32.3
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-160GF|BF6M1013FC G3|-	dims=2600×1010×1700
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-160GF|BF6M1013FC G3|-	weight=1820
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-200GF|BF6M1015-LAGA|-	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-200GF|BF6M1015-LAGA|-	bore=132/145
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-200GF|BF6M1015-LAGA|-	fuel=54.6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-200GF|BF6M1015-LAGA|-	dims=2600×1040×1822
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-200GF|BF6M1015-LAGA|-	weight=1880
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-200GF|BF6M1015C-LA G1A|-	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-200GF|BF6M1015C-LA G1A|-	bore=132/145
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-200GF|BF6M1015C-LA G1A|-	fuel=67.9
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-200GF|BF6M1015C-LA G1A|-	dims=3060×1315×2035
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM-200GF|BF6M1015C-LA G1A|-	weight=2300
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM44B|4M06G44/5|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM50B|4M06G50/5|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM55B|4M06G55/5|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM72B|4M10G70/5|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM88B|4M10G88/5|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM110B|4M10G110/5|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM150B|6M11G150/5|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM165B|6M11G165/5|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM220B|6M16G220/5|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM250B|6M16G250/5|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DMS38B|4M08G8D3/5|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DMS45B|4M08G10D3/5|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DMS69B|4M10G2D3/5|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM88B|4M10G4D3/5|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM110B|4M10G6D3/5|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM125B|4M12G1D3/5|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM150B|4M12G2D3/5|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM165B|4M12G4D3/5|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM200B|6M12G2D3/5|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM250B|6M12G6D3/5|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM41B|4M06G33/6|60	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM51B|4M06G41/6|60	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM63B|4M06G50/6|60	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM69B|4M06G55/6|60	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM100B|4M10G83/6|60	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM125B|4M10G100/6|60	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM138B|6M11G110/6|60	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM169B|6M11G135/6|60	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM200B|6M11G160/6|60	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM220B|6M11G176/6|60	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM250B|6M16G200/6|60	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM39PE|1103A-33G|50	cyl=3
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM55PE|1103A-33TG1|50	cyl=3
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM75PE|1103A-33TG2|50	cyl=3
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM83PE|1104A-44TG1|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM100PE|1104C-44TG2|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM125PE|1104C-44TAG2|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM179PE|1106D-E70TAG2|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM191PE|1106D-E70TAG3|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM219PE|1106D-E70TAG4|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM250PE|1106D-E70TAG5|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM250PE|1206A-E70TTAG1|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM250PE|1206A-E70TTAG2|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM250PE|1206A-E70TTAG3|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM41YC|YC4D60-D21|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM69YC|YC4D90Z-D21|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM80YC|YC4A100Z-D20|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM110YC|YC4A140L-D20|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM138YC|YC4A180L-D20|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM165YC|YC6B205L-D20|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM200YC|YC6A245L-D21|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM41YC|YC4V55Z-D20|50	standby.kVA=41
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM41YC|YC4V55Z-D20|50	standby.kW=33
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM41YC|YC4V55Z-D20|50	prime.kW=30
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM41YC|YC4V55Z-D20|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM41YC|YCDV254FHZ-50|50	standby.kVA=41
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM41YC|YCDV254FHZ-50|50	standby.kW=33
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM41YC|YCDV254FHZ-50|50	prime.kW=30
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM41YC|YCDV254FHZ-50|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM63YC|YC4D80-D34|50	standby.kVA=63
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM63YC|YC4D80-D34|50	standby.kW=50
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM63YC|YC4D80-D34|50	prime.kW=45
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM63YC|YC4D80-D34|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM69YC|YC4D90-D34|50	standby.kVA=69
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM69YC|YC4D90-D34|50	standby.kW=55
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM69YC|YC4D90-D34|50	prime.kW=50
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM69YC|YC4D90-D34|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM83YC|YC4D105-D34|50	standby.kVA=83
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM83YC|YC4D105-D34|50	standby.kW=66
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM83YC|YC4D105-D34|50	prime.kW=60
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM83YC|YC4D105-D34|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM94YC|YC4D120-D31|50	standby.kVA=94
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM94YC|YC4D120-D31|50	standby.kW=75
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM94YC|YC4D120-D31|50	prime.kW=68
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM94YC|YC4D120-D31|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM110YC|YC4D140-D31|50	standby.kVA=110
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM110YC|YC4D140-D31|50	standby.kW=88
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM110YC|YC4D140-D31|50	prime.kW=80
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM110YC|YC4D140-D31|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM110YC|YC4A140-D30|50	standby.kVA=110
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM110YC|YC4A140-D30|50	standby.kW=88
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM110YC|YC4A140-D30|50	prime.kW=80
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM110YC|YC4A140-D30|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM125YC|YC4D155-D31|50	standby.kVA=125
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM125YC|YC4D155-D31|50	standby.kW=100
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM125YC|YC4D155-D31|50	prime.kW=90
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM125YC|YC4D155-D31|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM125YC|YC4A155-D30|50	standby.kVA=125
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM125YC|YC4A155-D30|50	standby.kW=100
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM125YC|YC4A155-D30|50	prime.kW=90
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM125YC|YC4A155-D30|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM125YC|YC4A165-D30|50	standby.kVA=125
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM125YC|YC4A165-D30|50	standby.kW=100
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM125YC|YC4A165-D30|50	prime.kW=90
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM125YC|YC4A165-D30|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM150YC|YC4A190-D30|50	standby.kVA=150
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM150YC|YC4A190-D30|50	standby.kW=120
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM150YC|YC4A190-D30|50	prime.kW=110
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM150YC|YC4A190-D30|50	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM165YC|YC6A205-D30|50	standby.kVA=165
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM165YC|YC6A205-D30|50	standby.kW=132
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM165YC|YC6A205-D30|50	prime.kW=120
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM165YC|YC6A205-D30|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM190YC|YC6A230-D30|50	standby.kVA=190
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM190YC|YC6A230-D30|50	standby.kW=152
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM190YC|YC6A230-D30|50	prime.kW=140
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM190YC|YC6A230-D30|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM200YC|YC6A245-D30|50	standby.kVA=200
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM200YC|YC6A245-D30|50	standby.kW=160
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM200YC|YC6A245-D30|50	prime.kW=144
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM200YC|YC6A245-D30|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM220YC|YC6A275-D30|50	standby.kVA=220
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM220YC|YC6A275-D30|50	standby.kW=176
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM220YC|YC6A275-D30|50	prime.kW=160
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM220YC|YC6A275-D30|50	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM41YC|YC4D65-D20|60	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM63YC|YC4D80Z-D20|60	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM75YC|YC4D100Z-D20|60	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM110YC|YC6B130Z-D20|60	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM125YC|YC6B160Z-D20|60	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM165YC|YC6B210L-D20|60	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM200YC|YC6A245L-D20|60	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM41YC|YC4V55Z-D21|60	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM110YC|YC4D140-D33|60	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM125YC|YC4D155-D33|60	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM138YC|YC4D180-D33|60	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM165YC|YC4A205-D32|60	cyl=4
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM200YC|YC6A245-D32|60	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM220YC|YC6A285-D32|60	cyl=6
+ban-ghi-cu-moi	o-them	30kW-200kW.pdf|engine|DM240YC|YC6A305-D32|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM264C|6LTAA8.9-G2|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM275C|6LTAA8.9-G3|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM275C|QSL8.9-G34|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM275C|QSL8.9-G4|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM275C|MTA11-G2|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM275C|NT855-GA|50	cyl=6
+ban-ghi-cu-moi	dong-lap-gop	200kW-600kW.pdf|engine|DM275C|NT855-GA|50	cũ 2 bản → mới 1
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM275C|NT855-G1|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM275C|QSNT-G6|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM300C|QSM11-G1|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM300C|6LTAA9.5-G3|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM313C|NT855-G1A|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM313C|QSNT-G7|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM313C|QSL8.9-G33|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM344C|QSM11-G2|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM350C|MTAA11-G3|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM350C|NTA855-G1B|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM350C|NTA855-G2|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM350C|QSL8.9-G30|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM350C|QSNT-G1|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM350C|6LTAA9.5-G1|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM375C|NTA855-G2A|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM375C|NTA855-G4|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM375C|QSM11-G2|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM388C|QSM11-G4|50	cyl=6
+ban-ghi-cu-moi	ban-ghi-cu-mat	200kW-600kW.pdf|engine|DM388C|QSNT-G2|50	DM388C 388VA 310kW 350kVA 280kW QSNT-G2 6 Contact us
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM400C|QSZ13-G6|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM400C|QSM11-G5|50	cyl=6
+ban-ghi-cu-moi	o-cu-mat	200kW-600kW.pdf|engine|DM412C|NTAA855-G7|50	prime.kVA=300 (cũ) → trống
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM412C|NTAA855-G7|50	rated.kVA=300
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM412C|NTAA855-G7|50	rated.kW=280
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM412C|NTAA855-G7|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM412C|KTA19-G2|50	cyl=6
+ban-ghi-cu-moi	ban-ghi-cu-mat	200kW-600kW.pdf|engine|DM413C|QSM11-G6|50	DM413C 413VA 330kW 375kVA 300kW QSM11-G6 6 Contact us
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM425C|6ZTAA13-G3|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM440C|QSNT-G3|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM450C|QSZ13-G7|50	cyl=6
+ban-ghi-cu-moi	ban-ghi-cu-mat	200kW-600kW.pdf|engine|DM450C|NTAA855-G7A|50	DM450C 450kVA 360kW / / NTAA855-G7A 6 Contact us
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM469C|QSZ13-G2|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM475C|6ZTAA13-G2|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM475C|6ZTAA13-G4|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM500C|QSK19-G14|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM500C|QSK19-G15|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM500C|KTA19-G3|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM500C|QSNT-G4X|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM500C|M15-G7|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM550C|QSZ13-G10|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM550C|KTA19-G3A|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM550C|KTA19-G4|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM550C|QSK19-G13|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM550C|QSZ13-G16|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM563C|M15-G8|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM625C|KTAA19-G5|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM625C|QSK19-G12|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM625C|QSK19-G17|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM625C|KTA19-G8E|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM650C|QSK19-G6|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM650C|KTAA19-G6|50	cyl=6
+ban-ghi-cu-moi	ban-ghi-cu-mat	200kW-600kW.pdf|engine|DM650C|KTA19-G8|50	DM650C 650kVA 520kW / / KTA19-G8 6 Contact us
+ban-ghi-cu-moi	ban-ghi-cu-mat	200kW-600kW.pdf|engine|DM688C|KTAA19-G6A|50	DM688C 688kVA 550kW / / KTAA19-G6A 6 Contact us
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM688C|KTA38-G|50	cyl=12
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM688C|KTA19-G8A|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM688C|QSK19-G18|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM715C|QSK19-G4|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM750C|QSK19-G11|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM750C|QSK19-G19|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM750C|KTA19-G9A|50	cyl=6
+ban-ghi-cu-moi	ban-ghi-cu-mat	200kW-600kW.pdf|engine|DM275C|6CTAA8.3-G9|60	DM275C 275kVA 220kW / / 6CTAA8.3-G9 6 Contact us
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM275C|6LTAA8.9-G2|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM310C|6LTAA8.9-G3|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM315C|6LTAA9.5-G3|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM344C|NT855-G1|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM350C|QSM11-G1|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM375C|NT855-G2|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM385C|NT855-G1B|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM388C|QSM11-G3|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM400C|QSM11-G4|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM425C|QSZ13-G6|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM438C|QSNT-G3|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM438C|NT855-G3|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM500C|QSZ13-G3|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM500C|QSZ13-G7|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM500C|KTA19-G2|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM525C|M15-G7|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM525C|QSZ13-G5|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM563C|M15-G8|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM563C|KTA19-G3|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM600C|QSZ13-G11|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM625C|KTA19-G3A|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM625C|KTA19-G4|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM688C|KTAA19-G5|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM688C|QSK19-G4|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM750C|QSK19-G5|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM750C|QSK19-G8|60	cyl=6
+ban-ghi-cu-moi	ban-ghi-cu-mat	200kW-600kW.pdf|engine|DM750C|KTAA19-G6A|60	DM750C 750kVA 600kW / / KTAA19-G6A 6 Contact us
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-250GF|BF6M1015C-LA G3A|-	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-250GF|BF6M1015C-LA G3A|-	bore=132/145
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-250GF|BF6M1015C-LA G3A|-	fuel=67.9
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-250GF|BF6M1015C-LA G3A|-	dims=3060×1315×2035
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-250GF|BF6M1015C-LA G3A|-	weight=2300
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-280GF|BF6M1015C-LA G4|-	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-280GF|BF6M1015C-LA G4|-	bore=132/145
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-280GF|BF6M1015C-LA G4|-	fuel=67.9
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-280GF|BF6M1015C-LA G4|-	dims=3060×1315×2035
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-280GF|BF6M1015C-LA G4|-	weight=2300
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-300GF|BF6M1015CP-LA G|-	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-300GF|BF6M1015CP-LA G|-	bore=132/145
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-300GF|BF6M1015CP-LA G|-	fuel=67.9
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-300GF|BF6M1015CP-LA G|-	dims=3060×1315×2035
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-300GF|BF6M1015CP-LA G|-	weight=2300
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-320GF|BF8M1015C-LA G1A|-	cyl=8
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-320GF|BF8M1015C-LA G1A|-	bore=132/145
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-320GF|BF8M1015C-LA G1A|-	fuel=90.6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-320GF|BF8M1015C-LA G1A|-	dims=3208×1515×1975
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-320GF|BF8M1015C-LA G1A|-	weight=2870
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-360GF|BF8M1015C-LA G2|-	cyl=8
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-360GF|BF8M1015C-LA G2|-	bore=132/145
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-360GF|BF8M1015C-LA G2|-	fuel=90.6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-360GF|BF8M1015C-LA G2|-	dims=3208×1515×1975
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-360GF|BF8M1015C-LA G2|-	weight=2870
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-400GF|BF8M1015CP-LA G2|-	cyl=8
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-400GF|BF8M1015CP-LA G2|-	bore=132/145
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-400GF|BF8M1015CP-LA G2|-	fuel=111.1
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-400GF|BF8M1015CP-LA G2|-	dims=3208×1815×1978
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-400GF|BF8M1015CP-LA G2|-	weight=3190
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-450GF|BF8M1015CP-LA G3|-	cyl=8
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-450GF|BF8M1015CP-LA G3|-	bore=132/145
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-450GF|BF8M1015CP-LA G3|-	fuel=111.1
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-450GF|BF8M1015CP-LA G3|-	dims=3208×1815×1978
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-450GF|BF8M1015CP-LA G3|-	weight=3190
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-480GF|BF8M1015CP-LA G4|-	cyl=8
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-480GF|BF8M1015CP-LA G4|-	bore=132/145
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-480GF|BF8M1015CP-LA G4|-	fuel=111.1
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-480GF|BF8M1015CP-LA G4|-	dims=3208×1815×1978
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-480GF|BF8M1015CP-LA G4|-	weight=3190
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-500GF|BF8M1015CP-LA G5|-	cyl=8
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-500GF|BF8M1015CP-LA G5|-	bore=132/145
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-500GF|BF8M1015CP-LA G5|-	fuel=111.1
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-500GF|BF8M1015CP-LA G5|-	dims=3208×1815×1978
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM-500GF|BF8M1015CP-LA G5|-	weight=3190
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM275V|TAD841GE|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM330V|TAD842GE|50	cyl=6
+ban-ghi-cu-moi	ban-ghi-cu-mat	200kW-600kW.pdf|engine|DM358V|TAD843GE|50	DM358V 358VA 286kW 325kVA 260kW TAD843GE 6 Contact us
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM344V|TAD1342GE-B|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM385V|TAD1343GE-B|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM413V|TAD1344GE-B|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM440V|TAD1345GE-B|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM500V|TAD1346GE|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM550V|TAD1641GE-B|50	cyl=6
+ban-ghi-cu-moi	ban-ghi-cu-mat	200kW-600kW.pdf|engine|DM650V|TAD1642GE-B|50	DM650V 550kVA 550kW 500kVA 400kW TAD1642GE-B 6 Contact us
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM715V|TWD1644GE|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM770V|TWD1645GE|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM356V|TAD1351GE|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM400V|TAD1352GE|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM418V|TAD1354GE|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM454V|TAD1355GE|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM509V|TAD1650GE|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM550V|TAD1651GE|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM660V|TWD1652GE|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM715V|TWD1653GE|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM280V|TAD841GE|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM350V|TAD843GE|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM375V|TAD1341GE-B|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM450V|TAD1342GE-B|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM450V|TAD1343GE-B|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM500V|TAD1344GE-B|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM500V|TAD1345GE-B|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM550V|TAD1346GE|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM628V|TAD1641GE-B|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM750V|TWD1644GE|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM800V|TWD1645GE|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM313V|TAD1350GE|60	other=SLG274K
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM313V|TAD1350GE|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM375V|TAD1351GE|60	other=SLG314D
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM375V|TAD1351GE|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM440V|TAD1352GE|60	other=SLG314EL
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM440V|TAD1352GE|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM440V|TAD1354GE|60	other=SLG314EL
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM440V|TAD1354GE|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM440V|TAD1355GE|60	other=SLG314E
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM440V|TAD1355GE|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM500V|TAD1353GE|60	other=SLG314F
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM500V|TAD1353GE|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM568V|TAD1650GE|60	other=SLG354C
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM568V|TAD1650GE|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM640V|TAD1651GE|60	other=SLG354D
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM640V|TAD1651GE|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM275B|6M16G275/5|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM350B|6M16G350/5|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM385B|6M21G385/5|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM440B|6M21G440/5|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM500B|6M21G500/5|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM550B|6M21G550/5|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM550B|6M26G550/5|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM660B|6M33G660/5|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM715B|6M33G715/5|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DMS275B|6M12G8D3/5|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DMS350B|6M16G8D3/5|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM400B|6M21G2D3/5|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM500B|6M21G6D3/5|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM550B|6M21G8D3/5|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM725B|6M33G6D3/5|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM275B|6M16G220/6|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM313B|6M16G250/6|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM385B|6M16G308/6|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM413B|6M21G330/6|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM488B|6M21G390/6|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM500B|6M21G400/6|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM575B|6M21G460/6|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM719B|6M33G575/6|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM750B|6M33G600/6|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM394 PE|1706A-E93TAG1|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM394PE|1706A-E93TAG2|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM438PE|2206C-E13TAG2|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM438PE|2206C-E13TAG3|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM550PE|2506C-E15TAG1|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM550PE|2506C-E15TAG2|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM688PE|2806A-E18TAG2|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM275YC|YC6MK350L-D20|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM344YC|YC6MK420L-D20|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM385YC|YC6MJ480L-D20|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM413YC|YC6MJ500-D21|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM440YC|YC6T550L-D21|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM500YC|YC6T600L-D22|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM550YC|YC6T660L-D20|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM275YC|YC6MK350-D30|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM344YC|YC6MK420-D30|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM385YC|YC6MK450-D30|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM413YC|YC6K500-D30|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM413YC|YC6K500-D31|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM425YC|YC6K520-D30|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM500YC|YC6K600-D30|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM550YC|YC6T660-D31|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM625YC|YC6TD780-D31|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM688YC|YC6TD840-D31|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM750YC|YC6TD900-D31|50	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM275YC|YC6MK360L-D20|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM344YC|YC6MK420L-D21|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM375YC|YC6MJ480L-D21|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM413YC|YC6MJ500-D22|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM550YC|YC6T660L-D21|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM275YC|YC6MK360-D30|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM344YC|YC6MK420-D31|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM413YC|YC6MK500-D32|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM625YC|YC6TD780-D32|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM688YC|YC6TD840-D32|60	cyl=6
+ban-ghi-cu-moi	o-them	200kW-600kW.pdf|engine|DM750YC|YC6TD940-D32|60	cyl=6
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM788C|KTA38-G1|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM788C|KTA38-G1B|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM800C|KTA38-GA|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM825C|KTA38-G2|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM825C|QSK38-G8|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM825C|QSK19-G20|50	cyl=6
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM875C|KTA38-G2E|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM888C|KTA38-G2B|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM888C|QSK38-G7|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM900C|QSK19-G21|50	cyl=6
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1000C|QSK38-G9|50	cyl=6
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1000C|QSK38-G6|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1000C|KTA38-G2A|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1000C|KTA38-G5E|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1100C|QSK38-G10|50	cyl=6
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1100C|KTA38-G5|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1100C|QSK38-G1|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1125C|KTA38-G7E|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1250C|QSK38-G11|50	cyl=6
+ban-ghi-cu-moi	ban-ghi-cu-mat	600kW-3000kW.pdf|engine|DM1250C|KTA38-G9|50	DM1250C 1250kVA 1000kW / / KTA38-G9 12 Contact us
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1250C|QSK38-G2|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1250C|KTA38-G9E|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1375C|KTA50-G12|50	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1375C|KTA50-G3|50	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1375C|QSK38-G5|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1375C|KTA50-G3E|50	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1400C|QSK38-G12|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1500C|QSK38-G19|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1500C|KTA50-G7E|50	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1540C|QSK38-G13|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1600C|KTA50-G12A|50	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1625C|KTA50-G8E|50	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1650C|KTA50-G8|50	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1650C|KTA50-GS8|50	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1675C|QSK38-G14|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1760C|QSK38-G15|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1875C|KTA50-G15X|50	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1875C|KTA50-G15A|50	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM2000C|KTA50-G16A|50	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM850C|KT38-G|60	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM963C|KT38-G1|60	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM963C|KT38-G1B|60	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1000C|KTA38-G2|60	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1038C|KTA38-G2B|60	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1125C|KTA38-G2A|60	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1250C|KTA38-G4|60	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1250C|KTA38-G4B|60	cyl=12
+ban-ghi-cu-moi	ban-ghi-cu-mat	600kW-3000kW.pdf|engine|DM1375C|KTA38-G9|60	DM1375C 1375kVA 1100kW / / KTA38-G9 12 Contact us
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1438C|QSK38-G5|60	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1475C|KTA50-G12|60	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1550C|QSK38-G4|60	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1575C|KTA50-G3|60	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1750C|KTA50-G12A|60	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1875C|KTA50-G9|60	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM813B|6M33G8D3/5|50	cyl=6
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM875B|8M33G2D3/5|50	cyl=8
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1000B|8M33G4D3/5|50	cyl=8
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1100B|8M33G6D3/5|50	cyl=8
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1250B|12M33G6D3/5|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DMS1375B|12M33G8D3/5|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1500B|12M33G10D3/5|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1700B|16M33G0D3/5|50	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1900B|16M33G4D3/5|50	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM2063B|16M33G6D3/5|50	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DMS2250B|16M33G8D3/5|50	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM2250B|20M33G2D3/5|50	cyl=20
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM2500B|20M33G4D3/5|50	cyl=20
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM2500B|12M55G2D3/5|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DMS2750B|12M55G4D3/5|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DMS3000B|12M55G6D3/5|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM825B|6M33G660/6|60	cyl=6
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1000B|12M26G800/6|60	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1125B|12M26G900/6|60	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1250B|12M26G1000/6|60	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1375B|12M33G1100/6|60	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1500B|12M33G1200/6|60	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1650B|12M33G1320/6|60	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1875B|16M33G1500/6|60	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM2063B|16M33G1650/6|60	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM2188B|16M33G1750/6|60	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM2500B|20M33G2000/6|60	cyl=20
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM2750B|20M33G2200/6|60	cyl=20
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM2813B|12M55G2250/6|60	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM825PE|4006-23TAG2A|50	cyl=6
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM935PE|4006-23TAG3A|50	cyl=6
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1100PE|4008TAG2|50	cyl=8
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1375PE|4012-46TWG2A|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1650PE|4012-46TAG2A|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1875PE|4012-46TAG3A|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM825YC|YC6TD1000-D30|50	cyl=6
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM825YC|YC6C1020-D31|50	cyl=6
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM888YC|YC6C1070-D31|50	cyl=6
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1000YC|YC6C1220-D31|50	cyl=6
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1100YC|YC6C1320-D31|50	cyl=6
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1250YC|YC6C1520-D31|50	cyl=6
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1100YC|YC12VTD1350-D30|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1250YC|YC12VTD1500-D30|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1375YC|YC12VTD1680-D30|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1500YC|YC12VTD1830-D30|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1650YC|YC12VTD2000-D30|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1375YC|YC12VC1680-D31|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1650YC|YC12VC2070-D31|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1875YC|YC12VC2270-D31|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM2000YC|YC12VC2510-D31|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM2250YC|YC12VC2700-D31|50	cyl=12
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM2500YC|YC16VC3000-D31|50	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM2750YC|YC16VC3300-D31|50	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM3000YC|YC16VC3600-D31|50	cyl=16
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM825YC|YC6TD1020-D32|60	cyl=6
+ban-ghi-cu-moi	o-them	600kW-3000kW.pdf|engine|DM1730YC|YC12VC2170-D33|60	cyl=12
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM39PE|1103A-33G|60	| DM39PE | 39kVA | 31kW | 35kVA | 28kW | 1103A-33G | 3
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM55PE|1103A-33TG1|60	| DM55PE | 55kVA | 44kW | 50kVA | 40kW | 1103A-33TG1 | 3
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM75PE|1103A-33TG2|60	| DM75PE | 75kVA | 60kW | 68kVA | 54kW | 1103A-33TG2 | 3
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM83PE|1104A-44TG1|60	| DM83PE | 83kVA | 66kW | 75kVA | 60kW | 1104A-44TG1 | 4
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM100PE|1104C-44TG2|60	| DM100PE | 100kVA | 80kW | 90kVA | 72kW | 1104C-44TG2 | 4
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM125PE|1104C-44TAG2|60	| DM125PE | 125kVA | 100kW | 113kVA | 90kW | 1104C-44TAG2 | 4
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM179PE|1106D-E70TAG2|60	| DM179PE | 179kVA | 143kW | 168kVA | 134kW | 1106D-E70TAG2 | 6
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM191PE|1106D-E70TAG3|60	| DM191PE | 191kVA | 153kW | 170kVA | 136kW | 1106D-E70TAG3 | 6
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM219PE|1106D-E70TAG4|60	| DM219PE | 219kVA | 175kW | 200kVA | 160kW | 1106D-E70TAG4 | 6
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM250PE|1106D-E70TAG5|60	| DM250PE | 250kVA | 200kW | 225kVA | 180kW | 1106D-E70TAG5 | 6
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM250PE|1206A-E70TTAG1|60	| DM250PE | 250kVA | 200kW | 225kVA | 180kW | 1206A-E70TTAG1 | 6
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM250PE|1206A-E70TTAG2|60	| DM250PE | 250kVA | 200kW | 225kVA | 180kW | 1206A-E70TTAG2 | 6
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM250PE|1206A-E70TTAG3|60	| DM250PE | 250kVA | 200kW | 225kVA | 180kW | 1206A-E70TTAG3 | 6
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM20GF|495D10/26.5|-	| DM20GF | 20 | 495D10/26.5 | 4 | 100*115 | 3.6 | 10 | 236 | 1650×700×1120 | 650
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM30GF|K4100D5/30.1|-	| DM30GF | 30 | K4100D5/30.1 | 4 | 100*115 | 3.6 | 10 | 236 | 1650×700×1120 | 660
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM30GF|K4102D3/33|-	| DM30GF | 30 | K4102D3/33 | 4 | 100*115 | 3.6 | 10 | 236 | 1650×700×1120 | 660
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM40GF|K4100ZD/42|-	| DM40GF | 40 | K4100ZD/42 | 4 | 100*115 | 3.6 | 11 | 238 | 1800×720×1200 | 750
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM50GF|PHF4056ZD1/56|-	| DM50GF | 50 | PHF4056ZD1/56 | 4 | 106*115 | 3.76 | 11 | 238 | 1800×720×1200 | 800
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM75GF|PHF6084ZD1/84|-	| DM75GF | 75 | PHF6084ZD1/84 | 6 | 105*125 | 6.49 | 15 | 238 | 2250×800×1500 | 1300
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM90GF|PHF6100ZLD1/100|-	| DM90GF | 90 | PHF6100ZLD1/100 | 6 | 105*125 | 6.75 | 16 | 238 | 2300×800×1550 | 1500
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM100GF|PHF6110ZLD1/110|-	| DM100GF | 100 | PHF6110ZLD1/110 | 6 | 105*125 | 7.01 | 18 | 238 | 2400×800×1500 | 1600
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM110GF|PHF6110ZLD1/121|-	| DM110GF | 110 | PHF6110ZLD1/121 | 6 | 105*125 | 7.01 | 18 | 238 | 2400×800×1500 | 1620
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM120GF|PHF6132ZLD1/132|-	| DM120GF | 120 | PHF6132ZLD1/132 | 6 | 110*130 | 7.2 | 18 | 238 | 2550×880×1500 | 1700
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM150GF|HF6113ZLD/155|-	| DM150GF | 150 | HF6113ZLD/155 | 6 | 113*125 | 7.52 | 20 | 228 | 2550×880×1500 | 1700
+ban-ghi-cu-moi	ban-ghi-moi	30kW-200kW.pdf|engine|DM250GF|PHF6308ZL/308|-	| DM250GF | 250 | PHF6308ZL/308 | 6 | 126*130 | 9.73 | 26 | 226 | 2950×1000×1800 | 2600
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|engine|DM350C|6LTAA9.5-G1|60	| DM350C | 350kVA | 280kW | 320kVA | 256kW | 6LTAA9.5-G1 | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|engine|DM375C|QSM11-G2|60	| DM375C | 375kVA | 300kW | 338kVA | 270kW | QSM11-G2 | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|engine|DM400C|QSM11-G5|60	| DM400C | 400kVA | 320kW | 363kVA | 290kW | QSM11-G5 | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|engine|DM413C|QSM11-G6|60	| DM413C | 413kVA | 330kW | 375kVA | 300kW | QSM11-G6 | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|engine|DM425C|6ZTAA13-G3|60	| DM425C | 425kVA | 340kW | 388kVA | 310kW | 6ZTAA13-G3 | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|engine|DM469C|QSZ13-G2|60	| DM469C | 469kVA | 375kW | 438kVA | 350kW | QSZ13-G2 | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|engine|DM475C|6ZTAA13-G2|60	| DM475C | 475kVA | 380kW | 438kVA | 350kW | 6ZTAA13-G2 | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|engine|DM475C|6ZTAA13-G4|60	| DM475C | 475kVA | 380kW | 438kVA | 350kW | 6ZTAA13-G4 | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|engine|DM330V|TAD842GE|60	| DM330V | 330kVA | 264kW | 300kVA | 240kW | TAD842GE | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|alternator|DM313V|SLG274K|60	| DM313V | SLG274K | 313kVA | 250kW | 284kVA | 227kW | TAD1350GE | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|alternator|DM375V|SLG314D|60	| DM375V | SLG314D | 375kVA | 300kW | 338kVA | 270kW | TAD1351GE | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|alternator|DM440V|SLG314EL|60	| DM440V | SLG314EL | 440kVA | 352kW | 400kVA | 320kW | TAD1352GE | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|alternator|DM440V|SLG314EL|60	| DM440V | SLG314EL | 440kVA | 352kW | 400kVA | 320kW | TAD1354GE | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|alternator|DM440V|SLG314E|60	| DM440V | SLG314E | 440kVA | 352kW | 400kVA | 320kW | TAD1355GE | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|alternator|DM500V|SLG314F|60	| DM500V | SLG314F | 500kVA | 400kW | 455kVA | 364kW | TAD1353GE | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|alternator|DM568V|SLG354C|60	| DM568V | SLG354C | 568kVA | 454kW | 516kVA | 413kW | TAD1650GE | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|alternator|DM640V|SLG354D|60	| DM640V | SLG354D | 640kVA | 512kW | 580kVA | 464kW | TAD1651GE | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|engine|DM394 PE|1706A-E93TAG1|60	| DM394 PE | 394kVA | 315kW | 356kVA | 285kW | 1706A-E93TAG1 | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|engine|DM394PE|1706A-E93TAG2|60	| DM394PE | 394kVA | 315kW | 356kVA | 285kW | 1706A-E93TAG2 | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|engine|DM438PE|2206C-E13TAG2|60	| DM438PE | 450kVA | 350kW | 400kVA | 320kW | 2206C-E13TAG2 | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|engine|DM438PE|2206C-E13TAG3|60	| DM438PE | 450kVA | 350kW | 400kVA | 320kW | 2206C-E13TAG3 | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|engine|DM550PE|2506C-E15TAG1|60	| DM550PE | 550kVA | 440kW | 500kVA | 400kW | 2506C-E15TAG1 | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|engine|DM550PE|2506C-E15TAG2|60	| DM550PE | 550kVA | 440kW | 500kVA | 400kW | 2506C-E15TAG2 | 6
+ban-ghi-cu-moi	ban-ghi-moi	200kW-600kW.pdf|engine|DM688PE|2806A-E18TAG2|60	| DM688PE | 688kVA | 550kW | 625kVA | 500kW | 2806A-E18TAG2 | 6
+ban-ghi-cu-moi	ban-ghi-moi	600kW-3000kW.pdf|engine|DMS3080B|16M55G0D3/5|50	| DMS3080B | 3080kVA | 2464kW | 2464kVA | 2240kW | 16M55G0D3/5 | 16
+ban-ghi-cu-moi	ban-ghi-moi	600kW-3000kW.pdf|engine|DMS3283B|16M55G2D3/5|50	| DMS3283B | 3283kVA | 2626kW | 3000kVA | 2400kW | 16M55G2D3/5 | 16
+ban-ghi-cu-moi	ban-ghi-moi	600kW-3000kW.pdf|engine|DMS3750B|16M55G4D3/5|50	| DMS3750B | 3750kVA | 3000kW | 3250kVA | 2600kW | 16M55G4D3/5 | 16
+ban-ghi-cu-moi	ban-ghi-moi	600kW-3000kW.pdf|engine|DMS4125B|16M55G6D3/5|50	| DMS4125B | 4125kVA | 3300kW | 3750kVA | 3000kW | 16M55G6D3/5 | 16
+ban-ghi-cu-moi	ban-ghi-moi	600kW-3000kW.pdf|engine|DM3125B|12M55G2500/6|60	| DM3125B | 3125kVA | 2500kW | 2813kVA | 2250kW | 12M55G2500/6 | 12
+ban-ghi-cu-moi	ban-ghi-moi	600kW-3000kW.pdf|engine|DM3300B|16M55G2640/6|60	| DM3300B | 3300kVA | 2640kW | 3000kVA | 2400kW | 16M55G2640/6 | 16
+ban-ghi-cu-moi	ban-ghi-moi	600kW-3000kW.pdf|engine|DMS3500B|16M55G2800/6|60	| DMS3500B | 3500kVA | 2800kW | 3200kVA | 2560kW | 16M55G2800/6 | 16
+ban-ghi-cu-moi	ban-ghi-moi	600kW-3000kW.pdf|engine|DM3750B|16M55G3000/6|60	| DM3750B | 3750kVA | 3000kW | 3300kVA | 2640kW | 16M55G3000/6 | 16
+ban-ghi-cu-moi	ban-ghi-moi	600kW-3000kW.pdf|engine|DM4125B|16M55G3300/6|60	| DM4125B | 4125kVA | 3300kW | 3750kVA | 3000kW | 16M55G3300/6 | 16
+ban-ghi-cu-moi	ban-ghi-moi	600kW-3000kW.pdf|engine|DM825PE|4006-23TAG2A|60	| DM825PE | 825kVA | 660kW | 750kVA | 600kW | 4006-23TAG2A | 6
+ban-ghi-cu-moi	ban-ghi-moi	600kW-3000kW.pdf|engine|DM935PE|4006-23TAG3A|60	| DM935PE | 935kVA | 748kW | 850kVA | 680kW | 4006-23TAG3A | 6
+ban-ghi-cu-moi	ban-ghi-moi	600kW-3000kW.pdf|engine|DM1100PE|4008TAG2|60	| DM1100PE | 1100kVA | 880kW | 1000kVA | 800kW | 4008TAG2 | 8
+ban-ghi-cu-moi	ban-ghi-moi	600kW-3000kW.pdf|engine|DM1375PE|4012-46TWG2A|60	| DM1375PE | 1375kVA | 1100kW | 1250kVA | 1000kW | 4012-46TWG2A | 12
+ban-ghi-cu-moi	ban-ghi-moi	600kW-3000kW.pdf|engine|DM1650PE|4012-46TAG2A|60	| DM1650PE | 1650kVA | 1320kW | 1500kVA | 1200kW | 4012-46TAG2A | 12
+ban-ghi-cu-moi	ban-ghi-moi	600kW-3000kW.pdf|engine|DM1875PE|4012-46TAG3A|60	| DM1875PE | 1875kVA | 1500kW | 1688kVA | 1350kW | 4012-46TAG3A | 12
+ban-ghi-cu-moi	ban-ghi-moi	Perkins%20Generator%20Set.pdf|engine|DM17PE|403D-15G|60	| DM17PE | 17kVA | 14kW | 16kVA | 13kW | 403D-15G | 3
+ban-ghi-cu-moi	ban-ghi-moi	Perkins%20Generator%20Set.pdf|engine|DM27PE|404D-22G|60	| DM27PE | 27kVA | 22kW | 24kVA | 19kW | 404D-22G | 4
+ban-ghi-cu-moi	ban-ghi-moi	Perkins%20Generator%20Set.pdf|engine|DM36PE|404D-22TG|60	| DM36PE | 36kVA | 29kW | 33kVA | 26kW | 404D-22TG | 4
+nhieu-nguon	dong-y	QSB3.9-G33	xi lanh	4	DM41C	4	0	
+nhieu-nguon	dong-y	4BT3.9-G1	xi lanh	4	DM42C	31	0	
+nhieu-nguon	dong-y	4BT3.9-G2	xi lanh	4	DM42C	40	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	4BTA3.9-G2	xi lanh	4	DM63C	40	2	bdadl-shanghai=6 ¦ fdk-energy=In-line
+nhieu-nguon	co-NCC-cung-so(+khac)	QSB3.9-G2	xi lanh	6	DM66C	1	10	bdadl-shanghai=4 ¦ fukangsi-yangzhou=4 ¦ hanyang-weifang=4 ¦ mecca-power=4L ¦ mpmc-powertech=4 & Inline ¦ pengpai-yangzhou=4
+nhieu-nguon	co-NCC-cung-so(+khac)	4BTA3.9-G2	xi lanh	4	DM69C	40	2	bdadl-shanghai=6 ¦ fdk-energy=In-line
+nhieu-nguon	dong-y	QSB3.9-G35	xi lanh	4	DM69C	2	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	QSB3.9-G3	xi lanh	6	DM88C	3	12	bdadl-shanghai=4 ¦ fukangsi-yangzhou=4 ¦ haifeng-taizhou=4L ¦ hanyang-weifang=4 ¦ longkai-power=4 in line ¦ mecca-power=4L
+nhieu-nguon	dong-y	4BTA3.9-G11	xi lanh	4	DM88C	32	0	
+nhieu-nguon	dong-y	QSB3.9-G37	xi lanh	4	DM94C	4	0	
+nhieu-nguon	dong-y	6BT5.9-G2	xi lanh	6	DM103C	43	0	
+nhieu-nguon	dong-y	6BT5.9-G1	xi lanh	6	DM103C	28	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	4BTA3.9-G13	xi lanh	4	DM105C	11	1	victory-generator=6L
+nhieu-nguon	co-NCC-cung-so(+khac)	4BTAA3.9-G3	xi lanh	4	DM110C	7	1	bdadl-shanghai=6
+nhieu-nguon	dong-y	QSB3.9-G39	xi lanh	4	DM110C	5	0	
+nhieu-nguon	dong-y	QSB5.9-G2	xi lanh	6	DM110C	11	0	
+nhieu-nguon	dong-y	6BT5.9-G2	xi lanh	6	DM115C	43	0	
+nhieu-nguon	dong-y	6BTA5.9-G2	xi lanh	6	DM125C	42	0	
+nhieu-nguon	dong-y	QSB5.9-G30	xi lanh	6	DM125C	3	0	
+nhieu-nguon	dong-y	QSB5.9-G31	xi lanh	6	DM138C	4	0	
+nhieu-nguon	dong-y	QSB5.9-G3	xi lanh	6	DM138C	14	0	
+nhieu-nguon	dong-y	6BTAA5.9-G2	xi lanh	6	DM143C	43	0	
+nhieu-nguon	dong-y	6BTAA5.9-G12	xi lanh	6	DM165C	34	0	
+nhieu-nguon	dong-y	QSB5.9-G33	xi lanh	6	DM165C	4	0	
+nhieu-nguon	dong-y	QSB6.7-G3	xi lanh	6	DM165C	12	0	
+nhieu-nguon	dong-y	6CTA8.3-G1	xi lanh	6	DM200C	19	0	
+nhieu-nguon	dong-y	QSB6.7-G4	xi lanh	6	DM200C	13	0	
+nhieu-nguon	dong-y	6CTA8.3-G2	xi lanh	6	DM200C	43	0	
+nhieu-nguon	dong-y	QSB6.7-G32	xi lanh	6	DM206C	4	0	
+nhieu-nguon	dong-y	QSL8.9-G2	xi lanh	6	DM220C	13	0	
+nhieu-nguon	dong-y	6CTAA8.3-G2	xi lanh	6	DM220C	43	0	
+nhieu-nguon	dong-y	QSL8.9-G3	xi lanh	6	DM250C	11	0	
+nhieu-nguon	dong-y	QSB6.7-G31	xi lanh	6	DM250C	5	0	
+nhieu-nguon	dong-y	4B3.9-G12	xi lanh	4	DMS38C	18	0	
+nhieu-nguon	dong-y	4BT3.9-G2	xi lanh	4	DM50C	40	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	4BTA3.9-G2	xi lanh	4	DM85C	40	2	bdadl-shanghai=6 ¦ fdk-energy=In-line
+nhieu-nguon	dong-y	4BTA3.9-G11	xi lanh	4	DM96C	32	0	
+nhieu-nguon	dong-y	6BTA5.9-G2	xi lanh	6	DM115C	42	0	
+nhieu-nguon	dong-y	6BT5.9-G2	xi lanh	6	DM138C	43	0	
+nhieu-nguon	dong-y	6BTA5.9-G2	xi lanh	6	DM143C	42	0	
+nhieu-nguon	dong-y	6BTAA5.9-G2	xi lanh	6	DM160C	43	0	
+nhieu-nguon	dong-y	6BTAA5.9-G12	xi lanh	6	DM175C	34	0	
+nhieu-nguon	dong-y	6CTA8.3-G2	xi lanh	6	DM184C	43	0	
+nhieu-nguon	dong-y	6CTA8.3-G2	xi lanh	6	DM209C	43	0	
+nhieu-nguon	dong-y	6CTAA8.3-G2	xi lanh	6	DM230C	43	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	D226B-3D	xi lanh	3	DM-30GF	10	2	aoke-yangzhou=4 ¦ zhengchi-power=4
+nhieu-nguon	dong-y	D226B-3D	nòng x hành trình	105/120	DM-30GF	8	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	TD226B-3D	xi lanh	3	DM-48GF	9	2	aoke-yangzhou=4 ¦ zhengchi-power=4
+nhieu-nguon	co-NCC-cung-so(+khac)	TD226B-3D	nòng x hành trình	105/120	DM-48GF	6	2	aoke-yangzhou=102×120 ¦ zhengchi-power=102*120
+nhieu-nguon	dong-y	WP4D66E200	xi lanh	4	DM-50GF	14	0	
+nhieu-nguon	dong-y	WP4D66E200	nòng x hành trình	105/130	DM-50GF	8	0	
+nhieu-nguon	dong-y	WP4D100E200	xi lanh	4	DM-64GF	14	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	WP4D100E200	nòng x hành trình	105/130	DM-64GF	7	1	haifeng-taizhou=105/118
+nhieu-nguon	dong-y	WP4D100E200	xi lanh	4	DM-80GF	14	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	WP4D100E200	nòng x hành trình	105/130	DM-80GF	7	1	haifeng-taizhou=105/118
+nhieu-nguon	dong-y	WP4D108E200	xi lanh	4	DM-90GF	11	0	
+nhieu-nguon	dong-y	WP4D108E200	nòng x hành trình	105/130	DM-90GF	8	0	
+nhieu-nguon	dong-y	WP6D132E200	xi lanh	6	DM-100GF	29	0	
+nhieu-nguon	dong-y	WP6D132E200	nòng x hành trình	105/130	DM-100GF	22	0	
+nhieu-nguon	dong-y	WP6D152E200	xi lanh	6	DM-120GF	29	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	WP6D152E200	nòng x hành trình	105/130	DM-120GF	20	1	chenxing-weifang=126/130
+nhieu-nguon	dong-y	BF4M2012	xi lanh	4	DM-40GF	16	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	BF4M2012	nòng x hành trình	101/126	DM-40GF	10	1	hosem-power=101
+nhieu-nguon	dong-y	BF4M2012C	xi lanh	4	DM-50GF	12	0	
+nhieu-nguon	dong-y	BF4M2012C	nòng x hành trình	101/126	DM-50GF	4	0	
+nhieu-nguon	dong-y	BF4M1013EC	xi lanh	4	DM-80GF	12	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	BF4M1013EC	nòng x hành trình	108/130	DM-80GF	3	1	xingguang-jiangsu=101X126
+nhieu-nguon	dong-y	BF4M1013FC	xi lanh	4	DM-100GF	17	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	BF4M1013FC	nòng x hành trình	108/130	DM-100GF	7	1	xingguang-jiangsu=101X126
+nhieu-nguon	dong-y	BF6M1013EC	xi lanh	6	DM-120GF	13	0	
+nhieu-nguon	dong-y	BF6M1013EC	nòng x hành trình	108/130	DM-120GF	6	0	
+nhieu-nguon	dong-y	BF6M1013FC G2	xi lanh	6	DM-150GF	14	0	
+nhieu-nguon	dong-y	BF6M1013FC G2	nòng x hành trình	108/130	DM-150GF	5	0	
+nhieu-nguon	dong-y	BF6M1013FC G3	xi lanh	6	DM-160GF	16	0	
+nhieu-nguon	dong-y	BF6M1013FC G3	nòng x hành trình	108/130	DM-160GF	7	0	
+nhieu-nguon	dong-y	BF6M1015-LAGA	xi lanh	6	DM-200GF	16	0	
+nhieu-nguon	dong-y	BF6M1015-LAGA	nòng x hành trình	132/145	DM-200GF	8	0	
+nhieu-nguon	dong-y	BF6M1015C-LA G1A	xi lanh	6	DM-200GF	15	0	
+nhieu-nguon	dong-y	BF6M1015C-LA G1A	nòng x hành trình	132/145	DM-200GF	7	0	
+nhieu-nguon	dong-y	4M06G44/5	xi lanh	4	DM44B	8	0	
+nhieu-nguon	dong-y	4M06G50/5	xi lanh	4	DM50B	9	0	
+nhieu-nguon	dong-y	4M06G55/5	xi lanh	4	DM55B	7	0	
+nhieu-nguon	dong-y	4M10G70/5	xi lanh	4	DM72B	8	0	
+nhieu-nguon	dong-y	4M10G88/5	xi lanh	4	DM88B	7	0	
+nhieu-nguon	dong-y	4M10G110/5	xi lanh	4	DM110B	9	0	
+nhieu-nguon	dong-y	6M11G150/5	xi lanh	6	DM150B	7	0	
+nhieu-nguon	dong-y	6M11G165/5	xi lanh	6	DM165B	8	0	
+nhieu-nguon	dong-y	6M16G220/5	xi lanh	6	DM220B	7	0	
+nhieu-nguon	dong-y	6M16G250/5	xi lanh	6	DM250B	7	0	
+nhieu-nguon	dong-y	4M08G8D3/5	xi lanh	4	DMS38B	3	0	
+nhieu-nguon	dong-y	4M08G10D3/5	xi lanh	4	DMS45B	3	0	
+nhieu-nguon	dong-y	4M10G2D3/5	xi lanh	4	DMS69B	3	0	
+nhieu-nguon	dong-y	4M10G4D3/5	xi lanh	4	DM88B	3	0	
+nhieu-nguon	dong-y	4M10G6D3/5	xi lanh	4	DM110B	3	0	
+nhieu-nguon	dong-y	4M12G1D3/5	xi lanh	4	DM125B	2	0	
+nhieu-nguon	dong-y	4M12G2D3/5	xi lanh	4	DM150B	3	0	
+nhieu-nguon	dong-y	4M12G4D3/5	xi lanh	4	DM165B	3	0	
+nhieu-nguon	dong-y	6M12G2D3/5	xi lanh	6	DM200B	2	0	
+nhieu-nguon	dong-y	6M12G6D3/5	xi lanh	6	DM250B	3	0	
+nhieu-nguon	dong-y	4M06G33/6	xi lanh	4	DM41B	6	0	
+nhieu-nguon	dong-y	4M06G41/6	xi lanh	4	DM51B	6	0	
+nhieu-nguon	dong-y	4M06G50/6	xi lanh	4	DM63B	6	0	
+nhieu-nguon	dong-y	4M06G55/6	xi lanh	4	DM69B	6	0	
+nhieu-nguon	dong-y	4M10G83/6	xi lanh	4	DM100B	7	0	
+nhieu-nguon	dong-y	4M10G100/6	xi lanh	4	DM125B	8	0	
+nhieu-nguon	dong-y	6M11G110/6	xi lanh	6	DM138B	5	0	
+nhieu-nguon	dong-y	6M11G135/6	xi lanh	6	DM169B	8	0	
+nhieu-nguon	dong-y	6M11G160/6	xi lanh	6	DM200B	7	0	
+nhieu-nguon	dong-y	6M11G176/6	xi lanh	6	DM220B	7	0	
+nhieu-nguon	dong-y	6M16G200/6	xi lanh	6	DM250B	7	0	
+nhieu-nguon	dong-y	1103A-33G	xi lanh	3	DM39PE	43	0	
+nhieu-nguon	dong-y	1103A-33TG1	xi lanh	3	DM55PE	44	0	
+nhieu-nguon	dong-y	1103A-33TG2	xi lanh	3	DM75PE	42	0	
+nhieu-nguon	dong-y	1104A-44TG1	xi lanh	4	DM83PE	39	0	
+nhieu-nguon	dong-y	1104C-44TG2	xi lanh	4	DM100PE	1	0	
+nhieu-nguon	dong-y	1104C-44TAG2	xi lanh	4	DM125PE	43	0	
+nhieu-nguon	dong-y	1106D-E70TAG2	xi lanh	6	DM179PE	9	0	
+nhieu-nguon	dong-y	1106D-E70TAG3	xi lanh	6	DM191PE	9	0	
+nhieu-nguon	dong-y	1106D-E70TAG4	xi lanh	6	DM219PE	10	0	
+nhieu-nguon	dong-y	1106D-E70TAG5	xi lanh	6	DM250PE	4	0	
+nhieu-nguon	dong-y	1206A-E70TTAG1	xi lanh	6	DM250PE	8	0	
+nhieu-nguon	dong-y	1206A-E70TTAG2	xi lanh	6	DM250PE	13	0	
+nhieu-nguon	dong-y	1206A-E70TTAG3	xi lanh	6	DM250PE	19	0	
+nhieu-nguon	mot-nguon	495D10/26.5	xi lanh	4	DM20GF	0	0	
+nhieu-nguon	mot-nguon	495D10/26.5	nòng x hành trình	100*115	DM20GF	0	0	
+nhieu-nguon	mot-nguon	495D10/26.5	dung tích	3.6	DM20GF	0	0	
+nhieu-nguon	mot-nguon	K4100D5/30.1	xi lanh	4	DM30GF	0	0	
+nhieu-nguon	mot-nguon	K4100D5/30.1	nòng x hành trình	100*115	DM30GF	0	0	
+nhieu-nguon	mot-nguon	K4100D5/30.1	dung tích	3.6	DM30GF	0	0	
+nhieu-nguon	mot-nguon	K4102D3/33	xi lanh	4	DM30GF	0	0	
+nhieu-nguon	mot-nguon	K4102D3/33	nòng x hành trình	100*115	DM30GF	0	0	
+nhieu-nguon	mot-nguon	K4102D3/33	dung tích	3.6	DM30GF	0	0	
+nhieu-nguon	mot-nguon	K4100ZD/42	xi lanh	4	DM40GF	0	0	
+nhieu-nguon	mot-nguon	K4100ZD/42	nòng x hành trình	100*115	DM40GF	0	0	
+nhieu-nguon	mot-nguon	K4100ZD/42	dung tích	3.6	DM40GF	0	0	
+nhieu-nguon	mot-nguon	PHF4056ZD1/56	xi lanh	4	DM50GF	0	0	
+nhieu-nguon	mot-nguon	PHF4056ZD1/56	nòng x hành trình	106*115	DM50GF	0	0	
+nhieu-nguon	mot-nguon	PHF4056ZD1/56	dung tích	3.76	DM50GF	0	0	
+nhieu-nguon	mot-nguon	PHF6084ZD1/84	xi lanh	6	DM75GF	0	0	
+nhieu-nguon	mot-nguon	PHF6084ZD1/84	nòng x hành trình	105*125	DM75GF	0	0	
+nhieu-nguon	mot-nguon	PHF6084ZD1/84	dung tích	6.49	DM75GF	0	0	
+nhieu-nguon	mot-nguon	PHF6100ZLD1/100	xi lanh	6	DM90GF	0	0	
+nhieu-nguon	mot-nguon	PHF6100ZLD1/100	nòng x hành trình	105*125	DM90GF	0	0	
+nhieu-nguon	mot-nguon	PHF6100ZLD1/100	dung tích	6.75	DM90GF	0	0	
+nhieu-nguon	mot-nguon	PHF6110ZLD1/110	xi lanh	6	DM100GF	0	0	
+nhieu-nguon	mot-nguon	PHF6110ZLD1/110	nòng x hành trình	105*125	DM100GF	0	0	
+nhieu-nguon	mot-nguon	PHF6110ZLD1/110	dung tích	7.01	DM100GF	0	0	
+nhieu-nguon	mot-nguon	PHF6110ZLD1/121	xi lanh	6	DM110GF	0	0	
+nhieu-nguon	mot-nguon	PHF6110ZLD1/121	nòng x hành trình	105*125	DM110GF	0	0	
+nhieu-nguon	mot-nguon	PHF6110ZLD1/121	dung tích	7.01	DM110GF	0	0	
+nhieu-nguon	mot-nguon	PHF6132ZLD1/132	xi lanh	6	DM120GF	0	0	
+nhieu-nguon	mot-nguon	PHF6132ZLD1/132	nòng x hành trình	110*130	DM120GF	0	0	
+nhieu-nguon	mot-nguon	PHF6132ZLD1/132	dung tích	7.2	DM120GF	0	0	
+nhieu-nguon	mot-nguon	HF6113ZLD/155	xi lanh	6	DM150GF	0	0	
+nhieu-nguon	mot-nguon	HF6113ZLD/155	nòng x hành trình	113*125	DM150GF	0	0	
+nhieu-nguon	mot-nguon	HF6113ZLD/155	dung tích	7.52	DM150GF	0	0	
+nhieu-nguon	mot-nguon	PHF6308ZL/308	xi lanh	6	DM250GF	0	0	
+nhieu-nguon	mot-nguon	PHF6308ZL/308	nòng x hành trình	126*130	DM250GF	0	0	
+nhieu-nguon	mot-nguon	PHF6308ZL/308	dung tích	9.73	DM250GF	0	0	
+nhieu-nguon	dong-y	YC4D60-D21	xi lanh	4	DM41YC	20	0	
+nhieu-nguon	dong-y	YC4D90Z-D21	xi lanh	4	DM69YC	8	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	YC4A100Z-D20	xi lanh	4	DM80YC	16	1	haifeng-taizhou=6L
+nhieu-nguon	dong-y	YC4A140L-D20	xi lanh	4	DM110YC	5	0	
+nhieu-nguon	dong-y	YC4A180L-D20	xi lanh	4	DM138YC	9	0	
+nhieu-nguon	dong-y	YC6B205L-D20	xi lanh	6	DM165YC	22	0	
+nhieu-nguon	dong-y	YC6A245L-D21	xi lanh	6	DM200YC	19	0	
+nhieu-nguon	dong-y	YC4V55Z-D20	xi lanh	4	DM41YC	7	0	
+nhieu-nguon	dong-y	YCDV254FHZ-50	xi lanh	4	DM41YC	6	0	
+nhieu-nguon	dong-y	YC4D80-D34	xi lanh	4	DM63YC	14	0	
+nhieu-nguon	dong-y	YC4D90-D34	xi lanh	4	DM69YC	15	0	
+nhieu-nguon	dong-y	YC4D105-D34	xi lanh	4	DM83YC	14	0	
+nhieu-nguon	dong-y	YC4D120-D31	xi lanh	4	DM94YC	4	0	
+nhieu-nguon	dong-y	YC4D140-D31	xi lanh	4	DM110YC	9	0	
+nhieu-nguon	dong-y	YC4A140-D30	xi lanh	4	DM110YC	6	0	
+nhieu-nguon	dong-y	YC4D155-D31	xi lanh	4	DM125YC	9	0	
+nhieu-nguon	dong-y	YC4A155-D30	xi lanh	4	DM125YC	7	0	
+nhieu-nguon	dong-y	YC4A165-D30	xi lanh	4	DM125YC	10	0	
+nhieu-nguon	dong-y	YC4A190-D30	xi lanh	4	DM150YC	13	0	
+nhieu-nguon	dong-y	YC6A205-D30	xi lanh	6	DM165YC	14	0	
+nhieu-nguon	dong-y	YC6A230-D30	xi lanh	6	DM190YC	12	0	
+nhieu-nguon	dong-y	YC6A245-D30	xi lanh	6	DM200YC	11	0	
+nhieu-nguon	dong-y	YC6A275-D30	xi lanh	6	DM220YC	10	0	
+nhieu-nguon	dong-y	YC4D65-D20	xi lanh	4	DM41YC	6	0	
+nhieu-nguon	dong-y	YC4D80Z-D20	xi lanh	4	DM63YC	7	0	
+nhieu-nguon	dong-y	YC4D100Z-D20	xi lanh	4	DM75YC	7	0	
+nhieu-nguon	dong-y	YC6B130Z-D20	xi lanh	6	DM110YC	10	0	
+nhieu-nguon	dong-y	YC6B160Z-D20	xi lanh	6	DM125YC	8	0	
+nhieu-nguon	dong-y	YC6B210L-D20	xi lanh	6	DM165YC	8	0	
+nhieu-nguon	dong-y	YC6A245L-D20	xi lanh	6	DM200YC	12	0	
+nhieu-nguon	dong-y	YC4V55Z-D21	xi lanh	4	DM41YC	4	0	
+nhieu-nguon	dong-y	YC4D140-D33	xi lanh	4	DM110YC	6	0	
+nhieu-nguon	dong-y	YC4D155-D33	xi lanh	4	DM125YC	6	0	
+nhieu-nguon	dong-y	YC4D180-D33	xi lanh	4	DM138YC	6	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	YC4A205-D32	xi lanh	4	DM165YC	5	1	waeta-fujian=6 L
+nhieu-nguon	dong-y	YC6A245-D32	xi lanh	6	DM200YC	6	0	
+nhieu-nguon	dong-y	YC6A285-D32	xi lanh	6	DM220YC	6	0	
+nhieu-nguon	dong-y	YC6A305-D32	xi lanh	6	DM240YC	6	0	
+nhieu-nguon	dong-y	6LTAA8.9-G2	xi lanh	6	DM264C	45	0	
+nhieu-nguon	dong-y	6LTAA8.9-G3	xi lanh	6	DM275C	33	0	
+nhieu-nguon	dong-y	QSL8.9-G34	xi lanh	6	DM275C	5	0	
+nhieu-nguon	dong-y	QSL8.9-G4	xi lanh	6	DM275C	13	0	
+nhieu-nguon	dong-y	MTA11-G2	xi lanh	6	DM275C	14	0	
+nhieu-nguon	dong-y	NT855-GA	xi lanh	6	DM275C	38	0	
+nhieu-nguon	dong-y	NT855-G1	xi lanh	6	DM275C	2	0	
+nhieu-nguon	dong-y	QSNT-G6	xi lanh	6	DM275C	9	0	
+nhieu-nguon	dong-y	QSM11-G1	xi lanh	6	DM300C	4	0	
+nhieu-nguon	dong-y	6LTAA9.5-G3	xi lanh	6	DM300C	28	0	
+nhieu-nguon	dong-y	NT855-G1A	xi lanh	6	DM313C	3	0	
+nhieu-nguon	dong-y	QSNT-G7	xi lanh	6	DM313C	8	0	
+nhieu-nguon	dong-y	QSL8.9-G33	xi lanh	6	DM313C	4	0	
+nhieu-nguon	dong-y	QSM11-G2	xi lanh	6	DM344C	8	0	
+nhieu-nguon	dong-y	MTAA11-G3	xi lanh	6	DM350C	26	0	
+nhieu-nguon	dong-y	NTA855-G1B	xi lanh	6	DM350C	38	0	
+nhieu-nguon	dong-y	NTA855-G2	xi lanh	6	DM350C	11	0	
+nhieu-nguon	dong-y	QSL8.9-G30	xi lanh	6	DM350C	5	0	
+nhieu-nguon	dong-y	QSNT-G1	xi lanh	6	DM350C	9	0	
+nhieu-nguon	dong-y	6LTAA9.5-G1	xi lanh	6	DM350C	29	0	
+nhieu-nguon	dong-y	NTA855-G2A	xi lanh	6	DM375C	38	0	
+nhieu-nguon	dong-y	NTA855-G4	xi lanh	6	DM375C	32	0	
+nhieu-nguon	dong-y	QSM11-G2	xi lanh	6	DM375C	8	0	
+nhieu-nguon	dong-y	QSM11-G4	xi lanh	6	DM388C	4	0	
+nhieu-nguon	dong-y	QSZ13-G6	xi lanh	6	DM400C	14	0	
+nhieu-nguon	dong-y	QSM11-G5	xi lanh	6	DM400C	4	0	
+nhieu-nguon	dong-y	NTAA855-G7	xi lanh	6	DM412C	36	0	
+nhieu-nguon	dong-y	KTA19-G2	xi lanh	6	DM412C	26	0	
+nhieu-nguon	dong-y	6ZTAA13-G3	xi lanh	6	DM425C	31	0	
+nhieu-nguon	dong-y	QSNT-G3	xi lanh	6	DM440C	22	0	
+nhieu-nguon	dong-y	QSZ13-G7	xi lanh	6	DM450C	15	0	
+nhieu-nguon	dong-y	QSZ13-G2	xi lanh	6	DM469C	29	0	
+nhieu-nguon	dong-y	6ZTAA13-G2	xi lanh	6	DM475C	30	0	
+nhieu-nguon	dong-y	6ZTAA13-G4	xi lanh	6	DM475C	25	0	
+nhieu-nguon	dong-y	QSK19-G14	xi lanh	6	DM500C	8	0	
+nhieu-nguon	dong-y	QSK19-G15	xi lanh	6	DM500C	1	0	
+nhieu-nguon	dong-y	KTA19-G3	xi lanh	6	DM500C	42	0	
+nhieu-nguon	dong-y	QSNT-G4X	xi lanh	6	DM500C	10	0	
+nhieu-nguon	dong-y	M15-G7	xi lanh	6	DM500C	4	0	
+nhieu-nguon	dong-y	QSZ13-G10	xi lanh	6	DM550C	19	0	
+nhieu-nguon	dong-y	KTA19-G3A	xi lanh	6	DM550C	39	0	
+nhieu-nguon	dong-y	KTA19-G4	xi lanh	6	DM550C	34	0	
+nhieu-nguon	dong-y	QSK19-G13	xi lanh	6	DM550C	7	0	
+nhieu-nguon	dong-y	QSZ13-G16	xi lanh	6	DM550C	1	0	
+nhieu-nguon	dong-y	M15-G8	xi lanh	6	DM563C	5	0	
+nhieu-nguon	dong-y	KTAA19-G5	xi lanh	6	DM625C	37	0	
+nhieu-nguon	dong-y	QSK19-G12	xi lanh	6	DM625C	6	0	
+nhieu-nguon	dong-y	QSK19-G17	xi lanh	6	DM625C	1	0	
+nhieu-nguon	dong-y	KTA19-G8E	xi lanh	6	DM625C	5	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	QSK19-G6	xi lanh	6	DM650C	6	1	longkai-power=V 12
+nhieu-nguon	dong-y	KTAA19-G6	xi lanh	6	DM650C	28	0	
+nhieu-nguon	dong-y	KTA38-G	xi lanh	12	DM688C	3	0	
+nhieu-nguon	dong-y	KTA19-G8A	xi lanh	6	DM688C	6	0	
+nhieu-nguon	dong-y	QSK19-G18	xi lanh	6	DM688C	3	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	QSK19-G4	xi lanh	6	DM715C	22	1	longkai-power=V 12
+nhieu-nguon	co-NCC-cung-so(+khac)	QSK19-G11	xi lanh	6	DM750C	8	1	longkai-power=V 12
+nhieu-nguon	dong-y	QSK19-G19	xi lanh	6	DM750C	3	0	
+nhieu-nguon	dong-y	KTA19-G9A	xi lanh	6	DM750C	6	0	
+nhieu-nguon	dong-y	6LTAA8.9-G2	xi lanh	6	DM275C	45	0	
+nhieu-nguon	dong-y	6LTAA8.9-G3	xi lanh	6	DM310C	33	0	
+nhieu-nguon	dong-y	6LTAA9.5-G3	xi lanh	6	DM315C	28	0	
+nhieu-nguon	dong-y	NT855-G1	xi lanh	6	DM344C	2	0	
+nhieu-nguon	dong-y	QSM11-G1	xi lanh	6	DM350C	4	0	
+nhieu-nguon	dong-y	NT855-G2	xi lanh	6	DM375C	1	0	
+nhieu-nguon	dong-y	NT855-G1B	xi lanh	6	DM385C	4	0	
+nhieu-nguon	dong-y	QSM11-G3	xi lanh	6	DM388C	4	0	
+nhieu-nguon	dong-y	QSM11-G4	xi lanh	6	DM400C	4	0	
+nhieu-nguon	dong-y	QSM11-G6	xi lanh	6	DM413C	5	0	
+nhieu-nguon	dong-y	QSZ13-G6	xi lanh	6	DM425C	14	0	
+nhieu-nguon	dong-y	QSNT-G3	xi lanh	6	DM438C	22	0	
+nhieu-nguon	dong-y	NT855-G3	xi lanh	6	DM438C	1	0	
+nhieu-nguon	dong-y	QSZ13-G3	xi lanh	6	DM500C	35	0	
+nhieu-nguon	dong-y	QSZ13-G7	xi lanh	6	DM500C	15	0	
+nhieu-nguon	dong-y	KTA19-G2	xi lanh	6	DM500C	26	0	
+nhieu-nguon	dong-y	M15-G7	xi lanh	6	DM525C	4	0	
+nhieu-nguon	dong-y	QSZ13-G5	xi lanh	6	DM525C	21	0	
+nhieu-nguon	dong-y	KTA19-G3	xi lanh	6	DM563C	42	0	
+nhieu-nguon	dong-y	QSZ13-G11	xi lanh	6	DM600C	10	0	
+nhieu-nguon	dong-y	KTA19-G3A	xi lanh	6	DM625C	39	0	
+nhieu-nguon	dong-y	KTA19-G4	xi lanh	6	DM625C	34	0	
+nhieu-nguon	dong-y	KTAA19-G5	xi lanh	6	DM688C	37	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	QSK19-G4	xi lanh	6	DM688C	22	1	longkai-power=V 12
+nhieu-nguon	dong-y	QSK19-G5	xi lanh	6	DM750C	10	0	
+nhieu-nguon	dong-y	QSK19-G8	xi lanh	6	DM750C	7	0	
+nhieu-nguon	dong-y	BF6M1015C-LA G3A	xi lanh	6	DM-250GF	16	0	
+nhieu-nguon	dong-y	BF6M1015C-LA G3A	nòng x hành trình	132/145	DM-250GF	8	0	
+nhieu-nguon	dong-y	BF6M1015C-LA G4	xi lanh	6	DM-280GF	17	0	
+nhieu-nguon	dong-y	BF6M1015C-LA G4	nòng x hành trình	132/145	DM-280GF	9	0	
+nhieu-nguon	dong-y	BF6M1015CP-LA G	xi lanh	6	DM-300GF	15	0	
+nhieu-nguon	dong-y	BF6M1015CP-LA G	nòng x hành trình	132/145	DM-300GF	7	0	
+nhieu-nguon	dong-y	BF8M1015C-LA G1A	xi lanh	8	DM-320GF	14	0	
+nhieu-nguon	dong-y	BF8M1015C-LA G1A	nòng x hành trình	132/145	DM-320GF	7	0	
+nhieu-nguon	dong-y	BF8M1015C-LA G2	xi lanh	8	DM-360GF	13	0	
+nhieu-nguon	dong-y	BF8M1015C-LA G2	nòng x hành trình	132/145	DM-360GF	8	0	
+nhieu-nguon	dong-y	BF8M1015CP-LA G2	xi lanh	8	DM-400GF	14	0	
+nhieu-nguon	dong-y	BF8M1015CP-LA G2	nòng x hành trình	132/145	DM-400GF	7	0	
+nhieu-nguon	dong-y	BF8M1015CP-LA G3	xi lanh	8	DM-450GF	14	0	
+nhieu-nguon	dong-y	BF8M1015CP-LA G3	nòng x hành trình	132/145	DM-450GF	8	0	
+nhieu-nguon	dong-y	BF8M1015CP-LA G4	xi lanh	8	DM-480GF	14	0	
+nhieu-nguon	dong-y	BF8M1015CP-LA G4	nòng x hành trình	132/145	DM-480GF	7	0	
+nhieu-nguon	dong-y	BF8M1015CP-LA G5	xi lanh	8	DM-500GF	14	0	
+nhieu-nguon	dong-y	BF8M1015CP-LA G5	nòng x hành trình	132/145	DM-500GF	7	0	
+nhieu-nguon	dong-y	TAD841GE	xi lanh	6	DM275V	6	0	
+nhieu-nguon	dong-y	TAD842GE	xi lanh	6	DM330V	4	0	
+nhieu-nguon	dong-y	TAD1342GE-B	xi lanh	6	DM344V	8	0	
+nhieu-nguon	dong-y	TAD1343GE-B	xi lanh	6	DM385V	8	0	
+nhieu-nguon	dong-y	TAD1344GE-B	xi lanh	6	DM413V	8	0	
+nhieu-nguon	dong-y	TAD1345GE-B	xi lanh	6	DM440V	8	0	
+nhieu-nguon	dong-y	TAD1346GE	xi lanh	6	DM500V	3	0	
+nhieu-nguon	dong-y	TAD1641GE-B	xi lanh	6	DM550V	7	0	
+nhieu-nguon	dong-y	TWD1644GE	xi lanh	6	DM715V	6	0	
+nhieu-nguon	dong-y	TWD1645GE	xi lanh	6	DM770V	13	0	
+nhieu-nguon	dong-y	TAD1351GE	xi lanh	6	DM356V	16	0	
+nhieu-nguon	dong-y	TAD1352GE	xi lanh	6	DM400V	15	0	
+nhieu-nguon	dong-y	TAD1354GE	xi lanh	6	DM418V	14	0	
+nhieu-nguon	dong-y	TAD1355GE	xi lanh	6	DM454V	14	0	
+nhieu-nguon	dong-y	TAD1650GE	xi lanh	6	DM509V	16	0	
+nhieu-nguon	dong-y	TAD1651GE	xi lanh	6	DM550V	16	0	
+nhieu-nguon	dong-y	TWD1652GE	xi lanh	6	DM660V	14	0	
+nhieu-nguon	dong-y	TWD1653GE	xi lanh	6	DM715V	16	0	
+nhieu-nguon	dong-y	TAD841GE	xi lanh	6	DM280V	6	0	
+nhieu-nguon	dong-y	TAD843GE	xi lanh	6	DM350V	6	0	
+nhieu-nguon	dong-y	TAD1341GE-B	xi lanh	6	DM375V	8	0	
+nhieu-nguon	dong-y	TAD1342GE-B	xi lanh	6	DM450V	8	0	
+nhieu-nguon	dong-y	TAD1343GE-B	xi lanh	6	DM450V	8	0	
+nhieu-nguon	dong-y	TAD1344GE-B	xi lanh	6	DM500V	8	0	
+nhieu-nguon	dong-y	TAD1345GE-B	xi lanh	6	DM500V	8	0	
+nhieu-nguon	dong-y	TAD1346GE	xi lanh	6	DM550V	3	0	
+nhieu-nguon	dong-y	TAD1641GE-B	xi lanh	6	DM628V	7	0	
+nhieu-nguon	dong-y	TWD1644GE	xi lanh	6	DM750V	6	0	
+nhieu-nguon	dong-y	TWD1645GE	xi lanh	6	DM800V	13	0	
+nhieu-nguon	dong-y	TAD1350GE	xi lanh	6	DM313V	3	0	
+nhieu-nguon	mot-nguon	SLG274K	xi lanh	6	DM313V	0	0	
+nhieu-nguon	dong-y	TAD1351GE	xi lanh	6	DM375V	16	0	
+nhieu-nguon	mot-nguon	SLG314D	xi lanh	6	DM375V	0	0	
+nhieu-nguon	dong-y	TAD1352GE	xi lanh	6	DM440V	15	0	
+nhieu-nguon	mot-nguon	SLG314EL	xi lanh	6	DM440V	0	0	
+nhieu-nguon	dong-y	TAD1354GE	xi lanh	6	DM440V	14	0	
+nhieu-nguon	dong-y	TAD1355GE	xi lanh	6	DM440V	14	0	
+nhieu-nguon	mot-nguon	SLG314E	xi lanh	6	DM440V	0	0	
+nhieu-nguon	dong-y	TAD1353GE	xi lanh	6	DM500V	4	0	
+nhieu-nguon	mot-nguon	SLG314F	xi lanh	6	DM500V	0	0	
+nhieu-nguon	dong-y	TAD1650GE	xi lanh	6	DM568V	16	0	
+nhieu-nguon	mot-nguon	SLG354C	xi lanh	6	DM568V	0	0	
+nhieu-nguon	dong-y	TAD1651GE	xi lanh	6	DM640V	16	0	
+nhieu-nguon	mot-nguon	SLG354D	xi lanh	6	DM640V	0	0	
+nhieu-nguon	dong-y	6M16G275/5	xi lanh	6	DM275B	10	0	
+nhieu-nguon	dong-y	6M16G350/5	xi lanh	6	DM350B	9	0	
+nhieu-nguon	dong-y	6M21G385/5	xi lanh	6	DM385B	3	0	
+nhieu-nguon	dong-y	6M21G440/5	xi lanh	6	DM440B	9	0	
+nhieu-nguon	dong-y	6M21G500/5	xi lanh	6	DM500B	8	0	
+nhieu-nguon	dong-y	6M21G550/5	xi lanh	6	DM550B	9	0	
+nhieu-nguon	dong-y	6M26G550/5	xi lanh	6	DM550B	2	0	
+nhieu-nguon	dong-y	6M33G660/5	xi lanh	6	DM660B	7	0	
+nhieu-nguon	dong-y	6M33G715/5	xi lanh	6	DM715B	10	0	
+nhieu-nguon	dong-y	6M12G8D3/5	xi lanh	6	DMS275B	3	0	
+nhieu-nguon	dong-y	6M16G8D3/5	xi lanh	6	DMS350B	2	0	
+nhieu-nguon	dong-y	6M21G2D3/5	xi lanh	6	DM400B	2	0	
+nhieu-nguon	dong-y	6M21G6D3/5	xi lanh	6	DM500B	2	0	
+nhieu-nguon	dong-y	6M21G8D3/5	xi lanh	6	DM550B	3	0	
+nhieu-nguon	dong-y	6M33G6D3/5	xi lanh	6	DM725B	2	0	
+nhieu-nguon	dong-y	6M16G220/6	xi lanh	6	DM275B	7	0	
+nhieu-nguon	dong-y	6M16G250/6	xi lanh	6	DM313B	7	0	
+nhieu-nguon	dong-y	6M16G308/6	xi lanh	6	DM385B	7	0	
+nhieu-nguon	dong-y	6M21G330/6	xi lanh	6	DM413B	7	0	
+nhieu-nguon	dong-y	6M21G390/6	xi lanh	6	DM488B	6	0	
+nhieu-nguon	dong-y	6M21G400/6	xi lanh	6	DM500B	6	0	
+nhieu-nguon	dong-y	6M21G460/6	xi lanh	6	DM575B	7	0	
+nhieu-nguon	dong-y	6M33G575/6	xi lanh	6	DM719B	9	0	
+nhieu-nguon	dong-y	6M33G600/6	xi lanh	6	DM750B	7	0	
+nhieu-nguon	dong-y	1706A-E93TAG1	xi lanh	6	DM394 PE	11	0	
+nhieu-nguon	dong-y	1706A-E93TAG2	xi lanh	6	DM394PE	10	0	
+nhieu-nguon	dong-y	2206C-E13TAG2	xi lanh	6	DM438PE	35	0	
+nhieu-nguon	dong-y	2206C-E13TAG3	xi lanh	6	DM438PE	36	0	
+nhieu-nguon	dong-y	2506C-E15TAG1	xi lanh	6	DM550PE	36	0	
+nhieu-nguon	dong-y	2506C-E15TAG2	xi lanh	6	DM550PE	38	0	
+nhieu-nguon	dong-y	2806A-E18TAG2	xi lanh	6	DM688PE	40	0	
+nhieu-nguon	dong-y	YC6MK350L-D20	xi lanh	6	DM275YC	23	0	
+nhieu-nguon	dong-y	YC6MK420L-D20	xi lanh	6	DM344YC	28	0	
+nhieu-nguon	dong-y	YC6MJ480L-D20	xi lanh	6	DM385YC	18	0	
+nhieu-nguon	dong-y	YC6MJ500-D21	xi lanh	6	DM413YC	3	0	
+nhieu-nguon	dong-y	YC6T550L-D21	xi lanh	6	DM440YC	15	0	
+nhieu-nguon	dong-y	YC6T600L-D22	xi lanh	6	DM500YC	23	0	
+nhieu-nguon	dong-y	YC6T660L-D20	xi lanh	6	DM550YC	26	0	
+nhieu-nguon	dong-y	YC6MK350-D30	xi lanh	6	DM275YC	16	0	
+nhieu-nguon	dong-y	YC6MK420-D30	xi lanh	6	DM344YC	15	0	
+nhieu-nguon	dong-y	YC6MK450-D30	xi lanh	6	DM385YC	13	0	
+nhieu-nguon	dong-y	YC6K500-D30	xi lanh	6	DM413YC	6	0	
+nhieu-nguon	dong-y	YC6K500-D31	xi lanh	6	DM413YC	9	0	
+nhieu-nguon	dong-y	YC6K520-D30	xi lanh	6	DM425YC	15	0	
+nhieu-nguon	dong-y	YC6K600-D30	xi lanh	6	DM500YC	12	0	
+nhieu-nguon	dong-y	YC6T660-D31	xi lanh	6	DM550YC	12	0	
+nhieu-nguon	dong-y	YC6TD780-D31	xi lanh	6	DM625YC	15	0	
+nhieu-nguon	dong-y	YC6TD840-D31	xi lanh	6	DM688YC	16	0	
+nhieu-nguon	dong-y	YC6TD900-D31	xi lanh	6	DM750YC	16	0	
+nhieu-nguon	dong-y	YC6MK360L-D20	xi lanh	6	DM275YC	7	0	
+nhieu-nguon	dong-y	YC6MK420L-D21	xi lanh	6	DM344YC	8	0	
+nhieu-nguon	dong-y	YC6MJ480L-D21	xi lanh	6	DM375YC	4	0	
+nhieu-nguon	dong-y	YC6MJ500-D22	xi lanh	6	DM413YC	2	0	
+nhieu-nguon	dong-y	YC6T660L-D21	xi lanh	6	DM550YC	8	0	
+nhieu-nguon	dong-y	YC6MK360-D30	xi lanh	6	DM275YC	6	0	
+nhieu-nguon	dong-y	YC6MK420-D31	xi lanh	6	DM344YC	6	0	
+nhieu-nguon	dong-y	YC6MK500-D32	xi lanh	6	DM413YC	6	0	
+nhieu-nguon	dong-y	YC6TD780-D32	xi lanh	6	DM625YC	6	0	
+nhieu-nguon	dong-y	YC6TD840-D32	xi lanh	6	DM688YC	6	0	
+nhieu-nguon	dong-y	YC6TD940-D32	xi lanh	6	DM750YC	6	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	KTA38-G1	xi lanh	12	DM788C	19	1	xinhengxin-fujian=6
+nhieu-nguon	dong-y	KTA38-G1B	xi lanh	12	DM788C	4	0	
+nhieu-nguon	dong-y	KTA38-GA	xi lanh	12	DM800C	12	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	KTA38-G2	xi lanh	12	DM825C	43	2	bdadl-shanghai=6 ¦ xinhengxin-fujian=6
+nhieu-nguon	dong-y	QSK38-G8	xi lanh	12	DM825C	6	0	
+nhieu-nguon	dong-y	QSK19-G20	xi lanh	6	DM825C	6	0	
+nhieu-nguon	dong-y	KTA38-G2E	xi lanh	12	DM875C	3	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	KTA38-G2B	xi lanh	12	DM888C	43	2	bdadl-shanghai=6 ¦ xinhengxin-fujian=6
+nhieu-nguon	dong-y	QSK38-G7	xi lanh	12	DM888C	5	0	
+nhieu-nguon	dong-y	QSK19-G21	xi lanh	6	DM900C	3	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	QSK38-G9	xi lanh	6	DM1000C	1	1	yunding-jiangsu=12
+nhieu-nguon	dong-y	QSK38-G6	xi lanh	12	DM1000C	6	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	KTA38-G2A	xi lanh	12	DM1000C	45	1	xinhengxin-fujian=6
+nhieu-nguon	dong-y	KTA38-G5E	xi lanh	12	DM1000C	5	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	QSK38-G10	xi lanh	6	DM1100C	1	2	bdadl-shanghai=8 ¦ yunding-jiangsu=12
+nhieu-nguon	dong-y	KTA38-G5	xi lanh	12	DM1100C	47	0	
+nhieu-nguon	dong-y	QSK38-G1	xi lanh	12	DM1100C	6	0	
+nhieu-nguon	dong-y	KTA38-G7E	xi lanh	12	DM1125C	5	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	QSK38-G11	xi lanh	6	DM1250C	1	1	yunding-jiangsu=12
+nhieu-nguon	dong-y	QSK38-G2	xi lanh	12	DM1250C	7	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	KTA38-G9E	xi lanh	12	DM1250C	5	1	bdadl-shanghai=8
+nhieu-nguon	dong-y	KTA50-G12	xi lanh	16	DM1375C	5	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	KTA50-G3	xi lanh	16	DM1375C	46	7	bdadl-shanghai=10 ¦ comappower=12 ¦ mingbang-mbkl=12 ¦ suneco-linyi=12 ¦ xinhengxin-fujian=12 ¦ xinzhengfa=12
+nhieu-nguon	co-NCC-cung-so(+khac)	QSK38-G5	xi lanh	12	DM1375C	19	3	comappower=6 ¦ longkai-power=V 16 ¦ suneco-linyi=6
+nhieu-nguon	dong-y	KTA50-G3E	xi lanh	16	DM1375C	3	0	
+nhieu-nguon	dong-y	QSK38-G12	xi lanh	12	DM1400C	2	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	QSK38-G19	xi lanh	12	DM1500C	2	1	longkai-power=V 16
+nhieu-nguon	co-NCC-cung-so(+khac)	KTA50-G7E	xi lanh	16	DM1500C	5	1	bdadl-shanghai=12
+nhieu-nguon	dong-y	QSK38-G13	xi lanh	12	DM1540C	2	0	
+nhieu-nguon	dong-y	KTA50-G12A	xi lanh	16	DM1600C	5	0	
+nhieu-nguon	dong-y	KTA50-G8E	xi lanh	16	DM1625C	3	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	KTA50-G8	xi lanh	16	DM1650C	41	4	bdadl-shanghai=10 ¦ mingbang-mbkl=12 ¦ xinzhengfa=12 ¦ yingtai-jiangsu=12
+nhieu-nguon	co-NCC-cung-so(+khac)	KTA50-GS8	xi lanh	16	DM1650C	43	1	mingbang-mbkl=12
+nhieu-nguon	dong-y	QSK38-G14	xi lanh	12	DM1675C	1	0	
+nhieu-nguon	dong-y	QSK38-G15	xi lanh	12	DM1760C	1	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	KTA50-G15X	xi lanh	16	DM1875C	6	1	bdadl-shanghai=10
+nhieu-nguon	co-NCC-cung-so(+khac)	KTA50-G15A	xi lanh	16	DM1875C	4	2	bdadl-shanghai=12 ¦ voltgent=12-V
+nhieu-nguon	co-NCC-cung-so(+khac)	KTA50-G16A	xi lanh	16	DM2000C	7	2	bdadl-shanghai=12 ¦ voltgent=12-V
+nhieu-nguon	co-NCC-cung-so(+khac)	KT38-G	xi lanh	12	DM850C	27	2	mingbang-mbkl=6 ¦ xinhengxin-fujian=6
+nhieu-nguon	dong-y	KT38-G1	xi lanh	12	DM963C	5	0	
+nhieu-nguon	dong-y	KT38-G1B	xi lanh	12	DM963C	1	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	KTA38-G2	xi lanh	12	DM1000C	43	2	bdadl-shanghai=6 ¦ xinhengxin-fujian=6
+nhieu-nguon	co-NCC-cung-so(+khac)	KTA38-G2B	xi lanh	12	DM1038C	43	2	bdadl-shanghai=6 ¦ xinhengxin-fujian=6
+nhieu-nguon	co-NCC-cung-so(+khac)	KTA38-G2A	xi lanh	12	DM1125C	45	1	xinhengxin-fujian=6
+nhieu-nguon	dong-y	KTA38-G4	xi lanh	12	DM1250C	22	0	
+nhieu-nguon	dong-y	KTA38-G4B	xi lanh	12	DM1250C	3	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	QSK38-G5	xi lanh	12	DM1438C	19	3	comappower=6 ¦ longkai-power=V 16 ¦ suneco-linyi=6
+nhieu-nguon	dong-y	KTA50-G12	xi lanh	16	DM1475C	5	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	QSK38-G4	xi lanh	12	DM1550C	3	3	comappower=6 ¦ pauway-tianjin=16 ¦ suneco-linyi=6
+nhieu-nguon	co-NCC-cung-so(+khac)	KTA50-G3	xi lanh	16	DM1575C	46	7	bdadl-shanghai=10 ¦ comappower=12 ¦ mingbang-mbkl=12 ¦ suneco-linyi=12 ¦ xinhengxin-fujian=12 ¦ xinzhengfa=12
+nhieu-nguon	dong-y	KTA50-G12A	xi lanh	16	DM1750C	5	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	KTA50-G9	xi lanh	12	DM1875C	3	15	aosif=16V ¦ fdk-energy=16 ¦ genlitec=16 ¦ kaihua-genset=16 in V ¦ kanpor-fuan=16 ¦ legapower=16V
+nhieu-nguon	dong-y	6M33G8D3/5	xi lanh	6	DM813B	3	0	
+nhieu-nguon	dong-y	8M33G2D3/5	xi lanh	8	DM875B	2	0	
+nhieu-nguon	dong-y	8M33G4D3/5	xi lanh	8	DM1000B	2	0	
+nhieu-nguon	dong-y	8M33G6D3/5	xi lanh	8	DM1100B	2	0	
+nhieu-nguon	dong-y	12M33G6D3/5	xi lanh	12	DM1250B	1	0	
+nhieu-nguon	dong-y	12M33G8D3/5	xi lanh	12	DMS1375B	1	0	
+nhieu-nguon	dong-y	12M33G10D3/5	xi lanh	12	DM1500B	1	0	
+nhieu-nguon	dong-y	16M33G0D3/5	xi lanh	16	DM1700B	1	0	
+nhieu-nguon	dong-y	16M33G4D3/5	xi lanh	16	DM1900B	2	0	
+nhieu-nguon	dong-y	16M33G6D3/5	xi lanh	16	DM2063B	2	0	
+nhieu-nguon	dong-y	16M33G8D3/5	xi lanh	16	DMS2250B	1	0	
+nhieu-nguon	dong-y	20M33G2D3/5	xi lanh	20	DM2250B	1	0	
+nhieu-nguon	dong-y	20M33G4D3/5	xi lanh	20	DM2500B	2	0	
+nhieu-nguon	dong-y	12M55G2D3/5	xi lanh	12	DM2500B	1	0	
+nhieu-nguon	dong-y	12M55G4D3/5	xi lanh	12	DMS2750B	2	0	
+nhieu-nguon	dong-y	12M55G6D3/5	xi lanh	12	DMS3000B	2	0	
+nhieu-nguon	dong-y	16M55G0D3/5	xi lanh	16	DMS3080B	2	0	
+nhieu-nguon	dong-y	16M55G2D3/5	xi lanh	16	DMS3283B	2	0	
+nhieu-nguon	dong-y	16M55G4D3/5	xi lanh	16	DMS3750B	2	0	
+nhieu-nguon	dong-y	16M55G6D3/5	xi lanh	16	DMS4125B	2	0	
+nhieu-nguon	dong-y	6M33G660/6	xi lanh	6	DM825B	7	0	
+nhieu-nguon	dong-y	12M26G800/6	xi lanh	12	DM1000B	8	0	
+nhieu-nguon	dong-y	12M26G900/6	xi lanh	12	DM1125B	8	0	
+nhieu-nguon	dong-y	12M26G1000/6	xi lanh	12	DM1250B	7	0	
+nhieu-nguon	dong-y	12M33G1100/6	xi lanh	12	DM1375B	9	0	
+nhieu-nguon	dong-y	12M33G1200/6	xi lanh	12	DM1500B	7	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	12M33G1320/6	xi lanh	12	DM1650B	3	1	waeta-fujian=16 V
+nhieu-nguon	dong-y	16M33G1500/6	xi lanh	16	DM1875B	7	0	
+nhieu-nguon	dong-y	16M33G1650/6	xi lanh	16	DM2063B	7	0	
+nhieu-nguon	dong-y	16M33G1750/6	xi lanh	16	DM2188B	7	0	
+nhieu-nguon	dong-y	20M33G2000/6	xi lanh	20	DM2500B	5	0	
+nhieu-nguon	dong-y	20M33G2200/6	xi lanh	20	DM2750B	6	0	
+nhieu-nguon	dong-y	12M55G2250/6	xi lanh	12	DM2813B	6	0	
+nhieu-nguon	dong-y	12M55G2500/6	xi lanh	12	DM3125B	6	0	
+nhieu-nguon	dong-y	16M55G2640/6	xi lanh	16	DM3300B	3	0	
+nhieu-nguon	dong-y	16M55G2800/6	xi lanh	16	DMS3500B	3	0	
+nhieu-nguon	dong-y	16M55G3000/6	xi lanh	16	DM3750B	3	0	
+nhieu-nguon	dong-y	16M55G3300/6	xi lanh	16	DM4125B	3	0	
+nhieu-nguon	dong-y	4006-23TAG2A	xi lanh	6	DM825PE	38	0	
+nhieu-nguon	dong-y	4006-23TAG3A	xi lanh	6	DM935PE	43	0	
+nhieu-nguon	dong-y	4008TAG2	xi lanh	8	DM1100PE	18	0	
+nhieu-nguon	dong-y	4012-46TWG2A	xi lanh	12	DM1375PE	41	0	
+nhieu-nguon	dong-y	4012-46TAG2A	xi lanh	12	DM1650PE	43	0	
+nhieu-nguon	dong-y	4012-46TAG3A	xi lanh	12	DM1875PE	41	0	
+nhieu-nguon	dong-y	YC6TD1000-D30	xi lanh	6	DM825YC	11	0	
+nhieu-nguon	dong-y	YC6C1020-D31	xi lanh	6	DM825YC	12	0	
+nhieu-nguon	dong-y	YC6C1070-D31	xi lanh	6	DM888YC	12	0	
+nhieu-nguon	dong-y	YC6C1220-D31	xi lanh	6	DM1000YC	12	0	
+nhieu-nguon	dong-y	YC6C1320-D31	xi lanh	6	DM1100YC	13	0	
+nhieu-nguon	dong-y	YC6C1520-D31	xi lanh	6	DM1250YC	18	0	
+nhieu-nguon	dong-y	YC12VTD1350-D30	xi lanh	12	DM1100YC	5	0	
+nhieu-nguon	dong-y	YC12VTD1500-D30	xi lanh	12	DM1250YC	4	0	
+nhieu-nguon	dong-y	YC12VTD1680-D30	xi lanh	12	DM1375YC	7	0	
+nhieu-nguon	dong-y	YC12VTD1830-D30	xi lanh	12	DM1500YC	8	0	
+nhieu-nguon	dong-y	YC12VTD2000-D30	xi lanh	12	DM1650YC	10	0	
+nhieu-nguon	dong-y	YC12VC1680-D31	xi lanh	12	DM1375YC	10	0	
+nhieu-nguon	dong-y	YC12VC2070-D31	xi lanh	12	DM1650YC	17	0	
+nhieu-nguon	dong-y	YC12VC2270-D31	xi lanh	12	DM1875YC	16	0	
+nhieu-nguon	dong-y	YC12VC2510-D31	xi lanh	12	DM2000YC	15	0	
+nhieu-nguon	co-NCC-cung-so(+khac)	YC12VC2700-D31	xi lanh	12	DM2250YC	17	1	xingguang-jiangsu=16
+nhieu-nguon	dong-y	YC16VC3000-D31	xi lanh	16	DM2500YC	16	0	
+nhieu-nguon	dong-y	YC16VC3300-D31	xi lanh	16	DM2750YC	15	0	
+nhieu-nguon	dong-y	YC16VC3600-D31	xi lanh	16	DM3000YC	15	0	
+nhieu-nguon	dong-y	YC6TD1020-D32	xi lanh	6	DM825YC	6	0	
+nhieu-nguon	dong-y	YC12VC2170-D33	xi lanh	12	DM1730YC	2	0	
+nhieu-nguon	dong-y	403D-15G	xi lanh	3	DM17PE	27	0	
+nhieu-nguon	dong-y	404D-22G	xi lanh	4	DM27PE	32	0	
+nhieu-nguon	dong-y	404D-22TG	xi lanh	4	DM36PE	22	0	
+top30-main-cu	IB2200032133#0	dropped	3418→3417			
+top30-main-cu	IB2200049662#0	dropped	3423→3422			
+top30-main-cu	IB2200067367#0	dropped	741→742			
+top30-main-cu	IB2200069142#1	dropped	1198→1197			
+top30-main-cu	IB2200069142#1	rowflag-doi	7→7			
+top30-main-cu	IB2200073825#0	dropped	488→489			
+top30-main-cu	IB2200074313#0	rowflag-doi	5→5			
+top30-main-cu	IB2200100465#0	ra	deman-power|1104C44TG2||DM100PE100KVA80KW90KVA72KW1104C44TG24CONTACTUS	deman-power	113	
+top30-main-cu	IB2200100465#0	vao	deman-power|1104C44TG2|||DM100PE|100KVA|80KW|90KVA|72KW|1104C44TG2|4	deman-power	113	
+top30-main-cu	IB2200107622#0	dropped	544→543			
+top30-main-cu	IB2300025731#0	dropped	1760→1764			
+top30-main-cu	IB2300025731#0	ra	deman-power|TAD1346GE||DM500V500KVA400KW450KVA360KWTAD1346GE6CONTACTUS	deman-power	479	
+top30-main-cu	IB2300025731#0	vao	deman-power|TAD1346GE|||DM500V|500KVA|400KW|450KVA|360KW|TAD1346GE|6	deman-power	479	
+top30-main-cu	IB2300032459#0	dropped	659→662			
+top30-main-cu	IB2300046166#0	dropped	499→500			
+top30-main-cu	IB2300100562#2	dropped	659→662			
+top30-main-cu	IB2300120176#1	dropped	537→539			
+top30-main-cu	IB2300159650#0	dropped	1389→1387			
+top30-main-cu	IB2300162912#1	ra	ettes-power|20V4000G23|||ET2750|2000|2500|2200|2750|20V4000G23|2420|20V|TBA|8300*2950*2550|20500|	ettes-power	219	
+top30-main-cu	IB2300162912#1	vao	deman-power|16M55G0D3/5|||DMS3080B|3080KVA|2464KW|2464KVA|2240KW|16M55G0D3/5|16	deman-power	181	
+top30-main-cu	IB2300163186#3	dropped	2065→2066			
+top30-main-cu	IB2300193337#0	dropped	631→632			
+top30-main-cu	IB2300220302#0	dropped	945→946			
+top30-main-cu	IB2300236144#0	dropped	1275→1276			
+top30-main-cu	IB2300244588#0	dropped	463→464			
+top30-main-cu	IB2300262532#0	dropped	829→830			
+top30-main-cu	IB2300274793#0	dropped	629→628			
+top30-main-cu	IB2300280677#1	dropped	698→699			
+top30-main-cu	IB2300288051#0	dropped	659→662			
+top30-main-cu	IB2300346506#0	dropped	1833→1831			
+top30-main-cu	IB2300356137#0	dropped	1491→1492			
+top30-main-cu	IB2300389043#0	dropped	686→687			
+top30-main-cu	IB2300390432#0	ra	deman-power|QSB39G35||DM69C69KVA55KW63KVA50KWQSB39G354CONTACTUS	deman-power	473	
+top30-main-cu	IB2300390432#0	vao	deman-power|QSB39G35|||DM69C|69KVA|55KW|63KVA|50KW|QSB39G35|4	deman-power	473	
+top30-main-cu	IB2400101681#0	dropped	544→543			
+top30-main-cu	IB2400141856#0	dropped	1044→1045			
+top30-main-cu	IB2400141856#0	ra	deman-power|1106DE70TAG5||DM250PE250KVA200KW225KVA180KW1106DE70TAG56CONTACTUS	deman-power	687	
+top30-main-cu	IB2400141856#0	vao	deman-power|1106DE70TAG5|||DM250PE|250KVA|200KW|225KVA|180KW|1106DE70TAG5|6	deman-power	687	
+top30-main-cu	IB2400184214#0	dropped	660→664			
+top30-main-cu	IB2400184214#1	dropped	959→960			
+top30-main-cu	IB2400238834#0	dropped	2127→2130			
+top30-main-cu	IB2400267274#0	dropped	676→678			
+top30-main-cu	IB2400470242#0	ra	deman-power|QSB39G33||DM41C41KVA33KW38KVA30KWQSB39G334CONTACTUS	deman-power	174	
+top30-main-cu	IB2400470242#0	vao	deman-power|QSB39G33|||DM41C|41KVA|33KW|38KVA|30KW|QSB39G33|4	deman-power	174	
+top30-main-cu	IB2400475109#0	dropped	940→942			
+top30-main-cu	IB2400557793#0	dropped	985→986			
+top30-main-cu	IB2400558775#0	dropped	690→691			
+top30-main-cu	IB2400584038#0	dropped	376→377			
+top30-main-cu	IB2500015269#0	dropped	540→541			
+top30-main-cu	IB2500062950#2	dropped	465→466			
+top30-main-cu	IB2500172970#3	dropped	1198→1197			
+top30-main-cu	IB2500172970#3	rowflag-doi	7→7			
+top30-main-cu	IB2500173287#0	dropped	833→835			
+top30-main-cu	IB2500173287#0	ra	deman-power|TAD1343GEB||DM385V385KVA308KW350KVA280KWTAD1343GEB6CONTACTUS	deman-power	689	
+top30-main-cu	IB2500173287#0	ra	deman-power|TAD1344GEB||DM413V413KVA330KW375KVA300KWTAD1344GEB6CONTACTUS	deman-power	682	
+top30-main-cu	IB2500173287#0	vao	deman-power|TAD1343GEB|||DM385V|385KVA|308KW|350KVA|280KW|TAD1343GEB|6	deman-power	689	
+top30-main-cu	IB2500173287#0	vao	deman-power|TAD1344GEB|||DM413V|413KVA|330KW|375KVA|300KW|TAD1344GEB|6	deman-power	682	
+top30-main-cu	IB2500235727#0	dropped	813→814			
+top30-main-cu	IB2500291421#0	dropped	3212→3211			
+top30-main-cu	IB2500291421#0	rowflag-doi	3→3			
+top30-main-cu	IB2500344346#0	dropped	1124→1123			
+top30-main-cu	IB2500344346#0	rowflag-doi	3→3			
+top30-main-cu	IB2500372309#0	dropped	2585→2583			
+top30-main-cu	IB2500372309#0	rowflag-doi	7→7			
+top30-main-cu	IB2500569560#0	dropped	2729→2732			
+top30-main-cu	IB2600046158#0	dropped	466→467			
+top30-main-cu	IB2600245437#1	dropped	297→298			
+top30-main-cu	IB2600443105#0	dropped	511→514			
+top30-main-cu	IB2600465194#0	dropped	80→81			
+top30-main-moi	IB2200032133#0	dropped	3422→3421			
+top30-main-moi	IB2200049662#0	dropped	3427→3426			
+top30-main-moi	IB2200067367#0	dropped	741→742			
+top30-main-moi	IB2200069142#1	dropped	1198→1197			
+top30-main-moi	IB2200069142#1	rowflag-doi	7→7			
+top30-main-moi	IB2200073825#0	dropped	488→489			
+top30-main-moi	IB2200074313#0	rowflag-doi	5→5			
+top30-main-moi	IB2200100465#0	ra	deman-power|1104C44TG2||DM100PE100KVA80KW90KVA72KW1104C44TG24CONTACTUS	deman-power	113	
+top30-main-moi	IB2200100465#0	vao	deman-power|1104C44TG2|||DM100PE|100KVA|80KW|90KVA|72KW|1104C44TG2|4	deman-power	113	
+top30-main-moi	IB2200107622#0	dropped	544→543			
+top30-main-moi	IB2300025731#0	dropped	1760→1764			
+top30-main-moi	IB2300025731#0	ra	deman-power|TAD1346GE||DM500V500KVA400KW450KVA360KWTAD1346GE6CONTACTUS	deman-power	479	
+top30-main-moi	IB2300025731#0	vao	deman-power|TAD1346GE|||DM500V|500KVA|400KW|450KVA|360KW|TAD1346GE|6	deman-power	479	
+top30-main-moi	IB2300032459#0	dropped	659→662			
+top30-main-moi	IB2300046166#0	dropped	500→501			
+top30-main-moi	IB2300100562#2	dropped	659→662			
+top30-main-moi	IB2300120176#1	dropped	537→539			
+top30-main-moi	IB2300159650#0	dropped	1389→1387			
+top30-main-moi	IB2300162912#1	ra	wintpower|20V4000G23|||WTMT2750|2750/2200|2500/2000|550|20V4000G23|20V|954|24|2200|ECM|7460*2555*2773|24000	wintpower	339	
+top30-main-moi	IB2300162912#1	vao	deman-power|16M55G0D3/5|||DMS3080B|3080KVA|2464KW|2464KVA|2240KW|16M55G0D3/5|16	deman-power	301	
+top30-main-moi	IB2300163186#3	dropped	2065→2066			
+top30-main-moi	IB2300193337#0	dropped	631→632			
+top30-main-moi	IB2300220302#0	dropped	945→946			
+top30-main-moi	IB2300236144#0	dropped	1275→1276			
+top30-main-moi	IB2300244588#0	dropped	463→464			
+top30-main-moi	IB2300262532#0	dropped	829→830			
+top30-main-moi	IB2300274793#0	dropped	629→628			
+top30-main-moi	IB2300280677#1	dropped	698→699			
+top30-main-moi	IB2300288051#0	dropped	659→662			
+top30-main-moi	IB2300346506#0	dropped	1833→1831			
+top30-main-moi	IB2300356137#0	dropped	1491→1492			
+top30-main-moi	IB2300389043#0	dropped	686→687			
+top30-main-moi	IB2400101681#0	dropped	544→543			
+top30-main-moi	IB2400141856#0	dropped	1044→1045			
+top30-main-moi	IB2400141856#0	ra	deman-power|1106DE70TAG5||DM250PE250KVA200KW225KVA180KW1106DE70TAG56CONTACTUS	deman-power	707	
+top30-main-moi	IB2400141856#0	vao	deman-power|1106DE70TAG5|||DM250PE|250KVA|200KW|225KVA|180KW|1106DE70TAG5|6	deman-power	707	
+top30-main-moi	IB2400184214#0	dropped	660→664			
+top30-main-moi	IB2400184214#1	dropped	959→960			
+top30-main-moi	IB2400238834#0	dropped	2130→2133			
+top30-main-moi	IB2400267274#0	dropped	676→678			
+top30-main-moi	IB2400470242#0	ra	deman-power|QSB39G33||DM41C41KVA33KW38KVA30KWQSB39G334CONTACTUS	deman-power	174	
+top30-main-moi	IB2400470242#0	vao	deman-power|QSB39G33|||DM41C|41KVA|33KW|38KVA|30KW|QSB39G33|4	deman-power	174	
+top30-main-moi	IB2400475109#0	dropped	945→947			
+top30-main-moi	IB2400557793#0	dropped	985→986			
+top30-main-moi	IB2400558775#0	dropped	690→691			
+top30-main-moi	IB2400584038#0	dropped	376→377			
+top30-main-moi	IB2500015269#0	dropped	540→541			
+top30-main-moi	IB2500062950#2	dropped	465→466			
+top30-main-moi	IB2500172970#3	dropped	1198→1197			
+top30-main-moi	IB2500172970#3	rowflag-doi	7→7			
+top30-main-moi	IB2500173287#0	dropped	833→835			
+top30-main-moi	IB2500173287#0	ra	deman-power|TAD1343GEB||DM385V385KVA308KW350KVA280KWTAD1343GEB6CONTACTUS	deman-power	689	
+top30-main-moi	IB2500173287#0	ra	deman-power|TAD1344GEB||DM413V413KVA330KW375KVA300KWTAD1344GEB6CONTACTUS	deman-power	682	
+top30-main-moi	IB2500173287#0	vao	deman-power|TAD1343GEB|||DM385V|385KVA|308KW|350KVA|280KW|TAD1343GEB|6	deman-power	689	
+top30-main-moi	IB2500173287#0	vao	deman-power|TAD1344GEB|||DM413V|413KVA|330KW|375KVA|300KW|TAD1344GEB|6	deman-power	682	
+top30-main-moi	IB2500235727#0	dropped	813→814			
+top30-main-moi	IB2500291421#0	dropped	3212→3211			
+top30-main-moi	IB2500291421#0	rowflag-doi	3→3			
+top30-main-moi	IB2500344346#0	dropped	1124→1123			
+top30-main-moi	IB2500344346#0	rowflag-doi	3→3			
+top30-main-moi	IB2500372309#0	dropped	2590→2588			
+top30-main-moi	IB2500372309#0	rowflag-doi	7→7			
+top30-main-moi	IB2500569560#0	dropped	2729→2732			
+top30-main-moi	IB2600046158#0	dropped	466→467			
+top30-main-moi	IB2600245437#1	dropped	297→298			
+top30-main-moi	IB2600443105#0	dropped	511→514			
+top30-main-moi	IB2600465194#0	dropped	80→81			
