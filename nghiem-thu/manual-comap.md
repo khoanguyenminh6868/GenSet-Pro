@@ -35,7 +35,7 @@
 | InteliGen 500 (1.6.0) | 14 → 27 | 26 | RS232 | – |
 | InteliGen 500 G2 (2.5.0) | 15 → 26 | 25 | RS232 | LCD* |
 | InteliGen 1000 (4.1.0) | 15 → 26 | 25 | – (RS232 không hỗ trợ) | LCD (không có màn hình tích hợp) |
-| InteliGen NTC GC (5.1.0) | 11 → 20 | 19 | Ethernet | ngắn mạch*, nhiệt nước*, sạc*, nhật ký*, giờ chạy*, LCD (màn hình ngoài) |
+| InteliGen NTC GC (5.1.0) | 11 → 20 | 19 | Ethernet | ngắn mạch*, nhiệt nước*, sạc*, nhật ký*, giờ chạy*, LCD (manual chỉ tả màn hình ngoài, chưa rõ bản GC có màn hình sẵn không) |
 | InteliGen NTC BaseBox (5.1.0) | 12 → 21 | 20 | – | ngắn mạch*, nhiệt nước*, sạc*, nhật ký*, giờ chạy*, LCD (màn hình ngoài) |
 | InteliLite NT AMF25 (2.2) | 0 → 14 | 14 | RS485, RS232, USB, Ethernet, BMS | ngắn mạch*, nhiệt nước*, sạc*, nhật ký*, giờ chạy*, từ xa khởi động*, chế độ*, hoà đồng bộ |
 | InteliLite NT AMF20 (2.2) | 0 → 13 | 13 | RS485, RS232, USB, Ethernet, BMS | như AMF25 và thêm CAN |
