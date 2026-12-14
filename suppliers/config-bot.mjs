@@ -1857,7 +1857,7 @@ export function rowVoltsOf(u) {
 // Dòng so với HSMT: "match" khi một điện áp dòng ghi cùng mức HSMT (lệch ≤ 10 %, dải chứa mức đó), "off" khi dòng có ghi điện áp so được
 // mà không cái nào cùng mức, null khi HSMT không nêu / dòng không ghi điện áp so được (ba pha: số < 300 V đứng một mình, "230V", không
 // biết là điện áp pha của hệ nào → không so). → { fit, row: [chữ ô], want } hoặc null.
-// HSMT một pha (soát #1717 D1; đề xuất chờ Khoa: cau-hoi/soat-1695-1716-1717.md C2): một điện áp của dòng → các số đem so (điện áp pha /
+// HSMT một pha (soát #1717 D1; Khoa duyệt 15/12/2026, câu C2 của cau-hoi/soat-1695-1716-1717.md): một điện áp của dòng → các số đem so (điện áp pha /
 // một pha 100–260 V). Ô ghi một mình "230 V" và dải "220–240 V" so thẳng. Ô là điện áp của HỆ ba pha ("400/230 V", "415/240 V",
 // "220/380 V", "127/220 V") hay dải ba pha ("380–415 V") chỉ so khi chính dòng có căn cứ một pha (`rowPhaseOf` = 1); không thì không so
 // (0 điểm: không cộng, không trừ). Đảo lại cách cũ (#1717 bản đầu: mọi hệ ba pha so qua điện áp pha) = cho `rowPh` bỏ qua ở đây.

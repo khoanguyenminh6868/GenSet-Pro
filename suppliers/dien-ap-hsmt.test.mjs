@@ -42,7 +42,7 @@ test("rowVoltsOf + voltFitOf: hai bản điện áp của một tổ máy westin
   assert.equal(fit(V220, { specs: [{ key: "voltage", value: "120V" }] }), "off");
 });
 
-// Soát #1717 D1 (đề xuất chờ Khoa, cau-hoi/soat-1695-1716-1717.md C2): HSMT một pha, dòng chỉ ghi điện áp của HỆ ba pha không khớp, trừ khi
+// Soát #1717 D1 (Khoa duyệt 15/12/2026, cau-hoi/soat-1695-1716-1717.md C2): HSMT một pha, dòng chỉ ghi điện áp của HỆ ba pha không khớp, trừ khi
 // chính dòng có căn cứ một pha; không rõ pha → không so (0 điểm).
 test("D1: HSMT một pha — hệ ba pha '400/230 V' chỉ khớp khi dòng có căn cứ một pha", () => {
   const v = (value, extra = {}) => ({ specs: [{ key: "voltage", value }], ...extra });
