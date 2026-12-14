@@ -1,0 +1,59 @@
+id	o_thieu_khao_sat	pr	trang_doc	trang_co_bang	ban_ghi_truoc	ban_ghi_sau	model_truoc	model_sau	o_bat_buoc_truoc	o_bat_buoc_sau	o_bat_buoc_them	o_them_moi_truong	o_them_ung_vien	o_doi	o_mat	trang_giu_ban_cu	trang_bo_va_ly_do	ket_qua_cao
+eastpower-genset	357	#1666	2994	51	51	53	51	53	204	210	6	12	0	0	0			1348 dòng, lỗi: 300 × HTTP 404, CÒN 2538 link chưa đọc ở https://www.eastpowergenset.com/ (hết giờ), eastpowergenset.com: bỏ 3 tệp sitemap sau 5 tệp đầu
+ronsun-power	30	#1667	3599	59	5	5	5	5	23	25	2	2	0	0	0			815 dòng, CÒN 290 link chưa đọc ở https://www.ronsunpower.com/ (hết giờ)
+superwatt-power	709	#1666	1945	140	92	312	79	258	309	1023	714	1251	38	0	0			1725 dòng, giữ 2 trang cũ chưa đọc lại, lỗi: 112 × HTTP 404, 1 × chuyển sang host khác (1c2v3ie4x.720think.com), 1 × ngắt kết nối (ECONNRESET), CÒN 1 link chưa đọc ở https://www.swtgenset.com/ (dừng giữa chừng); khoá tách theo động cơ: 3
+kaichen-jiangsu	163	#1667	1606	22	357	364	326	329	995	1006	11	20	1	0	0			210 dòng; khoá tách theo động cơ: 1
+naipute-weifang	11	—	1511	28	14	14	12	12	36	36	0	0	0	0	0			468 dòng
+sunkings	382	#1666	1444	320	43	258	41	144	135	449	314	746	11	0	0		n239: KTA50-G3 diesel ↔ yingtai n114 bản khí (bất biến fuel-p1-p2) | n126,283,312,347,373,385: bộ đọc ra bản ghi đầu phát rác "DC24V" / "DC12V" (ô điện áp khởi động; JUNK_CELL, test dong-nghi-sai)	2790 dòng; khoá tách theo động cơ: 4
+weichai-heavy-machinery	222	#1667	1395	224	97	389	83	279	161	802	641	1281	0	0	0	120,121	n(URL marine-propulsion-engine, powertrain/engine/marine): động cơ đẩy tàu / động cơ tàu, không phải tổ máy phát | n(URL subsidiary/weichaihm/cn/): bản tiếng Trung của trang tiếng Anh đã có (nhân đôi bản ghi, bẫy cao-lai-15-ncc (6)) | n271,283: bộ đọc chung đọc lệch cột (mã tổ máy / mã khác làm mã động cơ) | n313,336,338,340,343: cột "Number of valves per cylinder" bị bộ đọc chung đọc thành số xi lanh (4) — sai; công suất tổ máy cột "continuous" không đọc	1719 dòng, lỗi: 19 × HTTP 500
+tecgen-fujian	538	#1666	1361	804	97	2118	40	771	183	3368	3185	6175	24	0	0		n141: bộ đọc chung đọc mã tổ máy (TG28CS) / mã thay thế (4BT3.9-G2) làm mã động cơ, không công suất (bảng hai tầng lệch cột) | n339: một bản ghi rác động cơ "@ 60Hz" (bỏ cả trang, mất kèm 4 bản ghi TG313CD6 / TG313CSD6) | n621: động cơ SC9D340D2 ghi diesel trong khi kingway-power n117 ghi bản khí (bất biến fuel-p1-p2) | n498,500,519,551: bảng nhãn đọc mã đầu phát (HCI 544C, TAL-A46-E, TAL-A473-C, UCI 274E) làm mã động cơ (spec-diff đảo vai 0 → 4) | n377,449,465,492,665,831: bản ghi động cơ rác "68dB(A) @7m" (ô độ ồn); bỏ cả trang	12966 dòng, lỗi: 1 × robots.txt cấm; khoá tách theo động cơ: 6
+supermaly	15	#1667	1325	100	60	135	15	50	95	237	142	271	0	0	0	101,102,103,104,105,106	n107 (giữ cũ): trang cũ đổi bố cục: bản mới ra bản ghi mà test bang-doc-1 ghi "hai model tổ máy trên một trang, không đọc" (giữ bản cũ) | n114,124,126,140,142,145,147,150,153,155,157,158,161,166,168,194,195,200: động cơ YC6C750N-D30 (16 trang) / KTAA19-G6 ghi diesel trong khi NCC khác (yingtai n114) ghi bản khí: bất biến fuel-p1-p2 (một khoá không vừa diesel vừa khí)	4714 dòng, lỗi: 2 × HTTP 404, sdsupermaly.com: bỏ 8 tệp sitemap sau 5 tệp đầu
+astra-fuan	132	#1667	976	852	44	44	44	44	264	264	0	0	0	0	0	145	n328,339–344,741,746–751: máy xăng xách tay: bản ghi đầu phát rác "φ190*158mm Copper" (ô dây đồng) — bỏ cả trang (mất kèm bản ghi động cơ 145F…192F)	9492 dòng
+googol	87	#1667	746	28	43	46	40	40	142	142	0	0	0	0	0		n125,126,127,128: bộ đọc đọc mã tổ máy (GPDG688E…) làm mã động cơ, không công suất | n130: bản ghi rác "2.1 4x2.34x4.45"	301 dòng, lỗi: 224 × HTTP 404
+weichai-power	383	#1666	1139	242	143	181	137	145	269	277	8	40	0	0	0	102,107,108,109,110,111,112,113,114,115,116,117,118,119	n(URL /vehicles/, /powertrain/; tên "Engine for …"): động cơ xe buýt / xe tải / máy công trình / máy nông nghiệp, không phải tổ máy phát | n151,156,249,251,253: cột "Valves per Cylinder" bị bộ đọc chung đọc thành số xi lanh	1500 dòng, lỗi: 33 × HTTP 500, 16 × HTTP 200, 3 × HTTP 400, 3 × HTTP 404, CÒN 439 link chưa đọc ở https://en.weichaipower.com/ (một địa chỉ có hơn 300 bộ lọc / phân trang)
+jlmech-wuhan	373	#1666	699	212	113	285	113	236	542	1225	683	1052	26	0	0		n104 (giữ cũ): bản mới của trang n104 làm sống lại ô Khoa đã bỏ / sửa (kích thước JL-180GF / JL-220GF, fixspec JL-30GF; test dong-nghi-sai / sua-so-le) → giữ bản cũ | n308: trạm điện di động: bản ghi động cơ rác "C0Sϕ=0.8"	5050 dòng; khoá tách theo động cơ: 13
+cps-generators	105	—	1	0	15	15	15	15	31	31	0	0	0	0	0			0 dòng (ít hơn lần trước, giữ 0 dòng cũ)
+chenxing-weifang	32	#1667	908	195	37	49	37	49	257	323	66	102	0	0	0		n146,270: bảng nhãn bị đọc thành bản ghi động cơ rác "COS&Phi;=0.8" (không mã, không số) | n201,202,212,221,284,289: bản ghi động cơ rác "COS&Phi;=0.8"	1515 dòng, giữ 4 trang cũ chưa đọc lại, CÒN 245 link chưa đọc ở https://www.wfchenxingpower.com/ (dừng giữa chừng); khoá tách theo động cơ: 2
+beidou-yangzhou	145	#1667	464	25	19	110	18	94	54	224	170	399	0	0	0			516 dòng, lỗi: 156 × HTTP 404
+excel-power-ningde	412	—	98	19	584	584	566	566	2798	2798	0	0	0	0	0			599 dòng, lỗi: 1 × HTTP 430
+legapower	736	—	235	13	646	646	519	519	1643	1643	0	0	0	0	0			682 dòng
+kena-chongqing	10	—	369	21	2	2	2	2	14	14	0	0	0	0	0			119 dòng, lỗi: 6 × HTTP 404
+longhong-foshan	210	—	627	0	15	15	15	15	30	30	0	0	0	0	0			0 dòng (ít hơn lần trước, giữ 0 dòng cũ)
+kachai-hangzhou	54	—	66	10	832	832	344	344	1142	1142	0	0	0	0	0			198 dòng (ít hơn lần trước, giữ 204 dòng cũ)
+huatai-yangzhou	167	—	302	180	193	193	192	192	642	642	0	0	0	0	0			3384 dòng, CÒN 115 link chưa đọc ở http://www.yzhuatai.cn/ (dừng giữa chừng)
+bdadl-shanghai	700	—	47	35	555	555	508	508	2341	2341	0	0	0	0	0			593 dòng
+welland-power	594	—	12	6	594	594	297	297	1188	1188	0	0	0	0	0	101	n102,104 (giữ cũ): test welland-cot-esp ghim 594 bản ghi; trang cũ đổi nội dung (+4 dòng) → giữ bản cũ	966 dòng, lỗi: 2 × HTTP 500
+shangyan-jiangsu	52	—	329	18	26	26	13	13	39	39	0	0	0	0	0			309 dòng
+fukangsi-yangzhou	322	#1666	50	12	425	509	424	434	2012	2086	74	104	129	0	0			DỪNG site: HTTP 403 (http://yzfks.cn/?products_11/39.html); 294 dòng, lỗi: 25 × site đã dừng: HTTP 403, 1 × HTTP 403; khoá tách theo động cơ: 2
+changsong-weifang	182	—	264	5	27	27	26	26	104	104	0	0	0	0	0			92 dòng
+frs-shenyang	707	—	93	12	225	225	284	284	1437	1437	0	0	0	0	0			327 dòng (ít hơn lần trước, giữ 566 dòng cũ)
+cldj-fujian	168	—	239	1	42	42	21	21	126	126	0	0	0	0	0			21 dòng
+cameo-power	287	#1666	231	47	49	72	40	54	197	265	68	110	1	0	0		n129,130,131,132,136,137: bộ đọc chung đọc mã tổ máy (SC16SDF…) làm mã động cơ, mất công suất và mã động cơ thật (tiêu đề hai tầng lệch cột) | n135: máy hàn chạy động cơ (welding generator), không phải tổ máy phát	1140 dòng, lỗi: 2 × HTTP 404
+zc-power	99	—	205	59	3	3	9	9	63	63	0	0	0	0	0			524 dòng, lỗi: 1 × HTTP 404
+simpson-power	623	#1666	286	53	240	435	216	378	666	1154	488	974	16	0	0			936 dòng; khoá tách theo động cơ: 9
+yanfa-yancheng	865	—	56	13	272	272	257	257	514	514	0	0	0	0	0			DỪNG site: HTTP 403 (http://www.yanfapower.cn/message.asp/); 272 dòng, lỗi: 1 × HTTP 403
+xinzhengfa	734	#1666	86	12	226	242	212	228	864	930	66	114	0	0	0			255 dòng; khoá tách theo động cơ: 1
+wiseke-taizhou	751	#1666	55	11	193	602	192	597	767	2386	1619	2834	0	0	0			611 dòng, lỗi: 1 × HTTP 404
+power-hf	960	#1666	147	30	178	239	158	206	348	451	103	247	0	0	0		n118,121: động cơ cho máy nông nghiệp (农业装备), không phải dòng phát điện; bản ghi không công suất | n122,126,128: động cơ máy công trình (工程机械), không phải dòng phát điện | n119,129: động cơ tàu (船用主机), không phải dòng phát điện	664 dòng
+huipu-power	418	#1666	17	9	149	194	149	194	600	780	180	315	0	0	0		n109: bộ đọc chung đọc cặp "Master | Standby" (kW) thành standby kVA / kW (HP-Y18 "15 | 18" → S 18 kVA / 15 kW), dòng có dòng không; dung tích 8 dòng mâu thuẫn mọi nguồn khác (YC6K520-D30 16.35 L, nơi khác 12.16)	231 dòng, lỗi: 1 × HTTP 404
+conductorjasa	279	#1667	89	28	153	320	153	320	486	820	334	835	0	0	0			369 dòng
+zhengdian-zhengzhou	243	—	20	11	251	251	187	187	1017	1017	0	0	0	0	0			229 dòng
+runda-fujian	8	—	81	0	113	113	113	113	226	226	0	0	0	0	0			0 dòng (ít hơn lần trước, giữ 0 dòng cũ), lỗi: 4 × robots.txt cấm
+kangwo-xiamen	344	—	133	7	28	28	43	43	129	129	0	0	0	0	0			180 dòng, lỗi: 4 × hết giờ chờ trang
+huayuan-weifang	16	#1667	137	20	144	186	143	178	454	587	133	238	0	0	0			286 dòng; khoá tách theo động cơ: 2
+huadong-yangzhou	47	—	30	7	134	134	134	134	588	588	0	0	0	0	0			147 dòng
+honto-power	148	—	137	20	44	44	44	44	220	220	0	0	0	0	0			551 dòng (ít hơn lần trước, giữ 580 dòng cũ), lỗi: 9 × HTTP 404, 1 × HTTP 502
+hanyang-weifang	261	—	61	21	318	318	317	317	1268	1268	0	0	0	0	0			DỪNG site: HTTP 403 (https://www.hy-genset.com/DigitalCard_detail_v2_3_1/undefined); 1003 dòng (ít hơn lần trước, giữ 1634 dòng cũ), giữ 2 trang cũ chưa đọc lại, lỗi: 70 × site đã dừng: HTTP 403, 1 × HTTP 403
+yihua-fujian	10	—	58	11	17	17	2	2	7	7	0	0	0	0	0			DỪNG site: trang đăng nhập (https://www.yihua-genset.com/member); 135 dòng, giữ 4 trang cũ chưa đọc lại, lỗi: 210 × site đã dừng: trang đăng nhập, 1 × HTTP 404, 1 × trang đăng nhập
+senci-jiangsu	216	—	72	12	310	310	30	30	90	90	0	0	0	0	0			369 dòng (ít hơn lần trước, giữ 373 dòng cũ)
+koop-changzhou	135	—	70	23	23	23	21	21	159	159	0	0	0	0	0			531 dòng, lỗi: 1 × HTTP 404
+dingbo	280	—	11	24	308	308	152	152	615	615	0	0	0	0	0			DỪNG site: HTTP 403 (https://www.dieselgeneratortech.com/cdn-cgi/l/email-protection/); 684 dòng, giữ 21 trang cũ chưa đọc lại, lỗi: 440 × site đã dừng: HTTP 403, 1 × HTTP 403
+comler-power	320	—	28	11	229	229	229	229	1381	1381	0	0	0	0	0			354 dòng
+byc-power	533	—	61	4	88	88	47	47	95	95	0	0	0	0	0			81 dòng (ít hơn lần trước, giữ 95 dòng cũ)
+xinshengan-shandong	21	#1667	10	8	7	26	4	23	12	105	93	150	0	0	0			DỪNG site: CAPTCHA (http://www.xsasd.com/product/225.html); 50 dòng, giữ 6 trang cũ chưa đọc lại, lỗi: 195 × site đã dừng: CAPTCHA, 1 × CAPTCHA; khoá tách theo động cơ: 1
+pulita-energy	62	#1667	57	40	8	54	8	38	48	196	148	238	0	0	0			480 dòng, lỗi: 4 × HTTP 404; khoá tách theo động cơ: 1
+meao-jiangsu	54	#1667	33	5	158	340	79	170	318	714	396	760	0	0	0			170 dòng; khoá tách theo động cơ: 13
+kubota-japan	265	—	49	35	27	27	27	27	140	140	0	0	0	0	0			536 dòng, lỗi: 10 × HTTP 404
+jinlongteng-fujian	345	#1666	53	15	128	301	64	143	326	698	372	688	0	0	0			798 dòng, lỗi: 1 × robots.txt cấm
+fengfa-taizhou	49	#1667	50	10	43	482	43	482	213	1526	1313	2630	0	0	0			485 dòng
+lepron	18	—	20	0	7	7	7	7	15	15	0	0	0	0	0			0 dòng (ít hơn lần trước, giữ 0 dòng cũ)

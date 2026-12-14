@@ -1,0 +1,278 @@
+phan	id	n	chi_tiet	ly_do
+trang-bo	cameo-power	129,130,131,132,136,137		bộ đọc chung đọc mã tổ máy (SC16SDF…) làm mã động cơ, mất công suất và mã động cơ thật (tiêu đề hai tầng lệch cột)
+trang-bo	cameo-power	135		máy hàn chạy động cơ (welding generator), không phải tổ máy phát
+trang-bo	power-hf	118,121		động cơ cho máy nông nghiệp (农业装备), không phải dòng phát điện; bản ghi không công suất
+trang-bo	power-hf	122,126,128		động cơ máy công trình (工程机械), không phải dòng phát điện
+trang-bo	power-hf	119,129		động cơ tàu (船用主机), không phải dòng phát điện
+trang-bo	huipu-power	109		bộ đọc chung đọc cặp "Master | Standby" (kW) thành standby kVA / kW (HP-Y18 "15 | 18" → S 18 kVA / 15 kW), dòng có dòng không; dung tích 8 dòng mâu thuẫn mọi nguồn khác (YC6K520-D30 16.35 L, nơi khác 12.16)
+trang-bo	tecgen-fujian	141		bộ đọc chung đọc mã tổ máy (TG28CS) / mã thay thế (4BT3.9-G2) làm mã động cơ, không công suất (bảng hai tầng lệch cột)
+trang-bo	weichai-heavy-machinery	(URL marine-propulsion-engine, powertrain/engine/marine)		động cơ đẩy tàu / động cơ tàu, không phải tổ máy phát
+trang-bo	weichai-heavy-machinery	(URL subsidiary/weichaihm/cn/)		bản tiếng Trung của trang tiếng Anh đã có (nhân đôi bản ghi, bẫy cao-lai-15-ncc (6))
+trang-bo	weichai-heavy-machinery	271,283		bộ đọc chung đọc lệch cột (mã tổ máy / mã khác làm mã động cơ)
+trang-bo	weichai-heavy-machinery	313,336,338,340,343		cột "Number of valves per cylinder" bị bộ đọc chung đọc thành số xi lanh (4) — sai; công suất tổ máy cột "continuous" không đọc
+trang-bo	chenxing-weifang	146,270		bảng nhãn bị đọc thành bản ghi động cơ rác "COS&Phi;=0.8" (không mã, không số)
+trang-bo	tecgen-fujian	339		một bản ghi rác động cơ "@ 60Hz" (bỏ cả trang, mất kèm 4 bản ghi TG313CD6 / TG313CSD6)
+trang-bo	supermaly	107 (giữ cũ)		trang cũ đổi bố cục: bản mới ra bản ghi mà test bang-doc-1 ghi "hai model tổ máy trên một trang, không đọc" (giữ bản cũ)
+trang-bo	supermaly	114,124,126,140,142,145,147,150,153,155,157,158,161,166,168,194,195,200		động cơ YC6C750N-D30 (16 trang) / KTAA19-G6 ghi diesel trong khi NCC khác (yingtai n114) ghi bản khí: bất biến fuel-p1-p2 (một khoá không vừa diesel vừa khí)
+trang-bo	tecgen-fujian	621		động cơ SC9D340D2 ghi diesel trong khi kingway-power n117 ghi bản khí (bất biến fuel-p1-p2)
+trang-bo	sunkings	239		KTA50-G3 diesel ↔ yingtai n114 bản khí (bất biến fuel-p1-p2)
+trang-bo	sunkings	126,283,312,347,373,385		bộ đọc ra bản ghi đầu phát rác "DC24V" / "DC12V" (ô điện áp khởi động; JUNK_CELL, test dong-nghi-sai)
+trang-bo	welland-power	102,104 (giữ cũ)		test welland-cot-esp ghim 594 bản ghi; trang cũ đổi nội dung (+4 dòng) → giữ bản cũ
+trang-bo	weichai-power	(URL /vehicles/, /powertrain/; tên "Engine for …")		động cơ xe buýt / xe tải / máy công trình / máy nông nghiệp, không phải tổ máy phát
+trang-bo	weichai-power	151,156,249,251,253		cột "Valves per Cylinder" bị bộ đọc chung đọc thành số xi lanh
+trang-bo	jlmech-wuhan	104 (giữ cũ)		bản mới của trang n104 làm sống lại ô Khoa đã bỏ / sửa (kích thước JL-180GF / JL-220GF, fixspec JL-30GF; test dong-nghi-sai / sua-so-le) → giữ bản cũ
+trang-bo	tecgen-fujian	498,500,519,551		bảng nhãn đọc mã đầu phát (HCI 544C, TAL-A46-E, TAL-A473-C, UCI 274E) làm mã động cơ (spec-diff đảo vai 0 → 4)
+trang-bo	tecgen-fujian	377,449,465,492,665,831		bản ghi động cơ rác "68dB(A) @7m" (ô độ ồn); bỏ cả trang
+trang-bo	chenxing-weifang	201,202,212,221,284,289		bản ghi động cơ rác "COS&Phi;=0.8"
+trang-bo	googol	125,126,127,128		bộ đọc đọc mã tổ máy (GPDG688E…) làm mã động cơ, không công suất
+trang-bo	googol	130		bản ghi rác "2.1 4x2.34x4.45"
+trang-bo	jlmech-wuhan	308		trạm điện di động: bản ghi động cơ rác "C0Sϕ=0.8"
+trang-bo	astra-fuan	328,339–344,741,746–751		máy xăng xách tay: bản ghi đầu phát rác "φ190*158mm Copper" (ô dây đồng) — bỏ cả trang (mất kèm bản ghi động cơ 145F…192F)
+giu-ban-cu-tu-dong	astra-fuan	145		trang cũ: bản cào mới làm mất / đổi bản ghi hoặc trường → giữ bản cũ
+giu-ban-cu-tu-dong	supermaly	101,102,103,104,105,106		trang cũ: bản cào mới làm mất / đổi bản ghi hoặc trường → giữ bản cũ
+giu-ban-cu-tu-dong	weichai-heavy-machinery	120,121		trang cũ: bản cào mới làm mất / đổi bản ghi hoặc trường → giữ bản cũ
+giu-ban-cu-tu-dong	weichai-power	102,107,108,109,110,111,112,113,114,115,116,117,118,119		trang cũ: bản cào mới làm mất / đổi bản ghi hoặc trường → giữ bản cũ
+giu-ban-cu-tu-dong	welland-power	101		trang cũ: bản cào mới làm mất / đổi bản ghi hoặc trường → giữ bản cũ
+o-nen-dung-tich	googol	133	PTAA1120-G3  compr=15:1 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	googol	133	PTAA1120-G2  cyl=10 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	googol	133	PTAA1120-G2  disp=18.2 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	googol	133	PTAA1120-G2  compr=15:1 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	googol	133	PTAA1120-G4  cyl=10 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	googol	133	PTAA1120-G4  disp=18.2 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	googol	133	PTAA1120-G4  compr=15:1 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-power	245	WP10D238E301NG PG180*86NG disp=9.7 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S6B-PTA-S JL0250B cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S6B-PTA-S JL0250B disp=12.88 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S6B-PTA2-S JL0300B cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S6B-PTA2-S JL0300B disp=12.88 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S6B3-PTA-S JL0400B cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S6B3-PTA-S JL0400B disp=14.6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S6A3-PTA-S JL0450B cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S6A3-PTA-S JL0450B disp=18.6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S6A3-PTAA-S JL0500B cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S6A3-PTAA-S JL0500B disp=18.6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S6R-PTA-S JL0500B cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S6R-PTA-S JL0500B disp=24.5 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S6R2-PTA-S JL0650B cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S6R2-PTA-S JL0650B disp=30 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S6R2-PTAA-S JL0700B cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S6R2-PTAA-S JL0700B disp=30 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S12A2-PTA2-S JL0900B cyl=12 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S12A2-PTA2-S JL0900B disp=33.9 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S12H-PTA-S JL1000B cyl=12 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S12H-PTA-S JL1000B disp=37.1 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S12R-PTA-S JL1200B cyl=12 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S12R-PTA-S JL1200B disp=49 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S12R-PTA2-S JL1400B cyl=12 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S12R-PTA2-S JL1400B disp=49 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S16R-PTA-S JL1500B cyl=16 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S16R-PTA-S JL1500B disp=49 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S16R-PTA2-S JL2000B cyl=16 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S16R-PTA2-S JL2000B disp=65.4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S16-PTAA2-S JL2500B cyl=16 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	107	S16-PTAA2-S JL2500B disp=65.4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	108	4016TAG JL-1400GF cyl=16 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	108	4016TAG JL-1400GF disp=61.1 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	110	TAD1351GE JL-220GF disp=7.15 | nguồn khác: bdadl-shanghai:12.78 frs-shenyang:12.78 fukangsi-yangzhou:12.78 jet-power:12.78 jinjia-power:12.78 kangwo-guangdong:12.78	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	111	WP60132E200 JL-120GF cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	111	WP60132E200 JL-120GF disp=6.75 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	111	WP60167E200 JL-150GF cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	111	WP60167E200 JL-150GF disp=6.75 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	117	12M260902E200 JL-800GF cyl=12 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	117	12M260902E200 JL-800GF disp=31.8 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	123	9D0 JL-900GF disp=38 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jlmech-wuhan	123	9D0 JL-900GF cyl=12 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	sunkings	316	1706A-E93TAG2 SPF358 disp=8.8L | nguồn khác: depco-power:9.29 genlitec:9.3 jet-power:9.29 jiuan-power:9.29 powerzoo:9.29 waeta-fujian:9.3	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	sunkings	331	CCEC KTA38-G2 SCF-1000 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	chenxing-weifang	154	K4100D 30GF compr=19:1 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	chenxing-weifang	166	SC4H115D2 75GF compr=17:1 | nguồn khác: depco-power:17.3 fdk-energy:17.3 landtop-fuzhou:17.3 longkai-power:17.3 pauway-tianjin:17.3	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	chenxing-weifang	171	SC4H160D2 100GF compr=17:1 | nguồn khác: depco-power:16 genlitec:16 landtop-fuzhou:16 longkai-power:16 pauway-tianjin:16	mâu thuẫn mọi nguồn; BỎ RIÊNG (WEB_DOT6_DROPSPEC): đổi loại ứng viên top 30
+o-nen-dung-tich	chenxing-weifang	173	4100D-NG 20GF cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	chenxing-weifang	196	4105D-NG 30GF cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	chenxing-weifang	203	K4100ZD 40GF compr=17:1 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	chenxing-weifang	204	6105ID-NG 50GF cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	chenxing-weifang	224	R4105ZD 50GF compr=16:1 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	chenxing-weifang	225	6126ZLD-NG 100GF cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	chenxing-weifang	227	6126ZLD-NG 120GF cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	chenxing-weifang	228	6126IZLD-NG 150GF cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	148	WP3.2D20E410 WPG16.5/*14 cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	148	WP3.2D28E410 WPG22/*14 cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	148	WP3.2D33E410 WPG27.5/*14 cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	148	WP3.2D36E410 WPG33/*14 cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	148	WP3.2D44E410 WPG41/*14 cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	149	WP4.6ND138E430 WPG137.5/*14 cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	149	WP4.6ND148E430 WPG165/*14 cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	153	WP7D185E460 WPG206/*94 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	153	WP7D240E460 WPG250/*94 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	153	WP7D264E460 WPG275/*94 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	160	WP13D385E460 WPG400/*84 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	160	WP13D450E460 WPG500/*84 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	160	WP13D490E460 WPG550/*84 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	212	WP3.2D33E310 WPG27.5/*13 cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	217	6WH28D2240-7.5 WPGC2650B4 disp=151.5 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	217	6WH28D2240-7.2 WPGC2120B46 disp=151.5 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	223	6M31D640E310 WPG687.5/*73 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	223	6M31D740E310 WPG825/*73 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	223	6M31D800E310 WPG880/*73 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	223	6M31D880E310 WPG1000/*73 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	249	16M33D1150E500NG WPG1375*7NG disp=52.3 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	303	20M55G9N1/5 BPG2640*7NG disp=109.4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	303	20M55G9N2/5 BPG2640*7NG disp=109.4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	weichai-heavy-machinery	332	WP10D238E301NG PG180*86NG disp=9.7 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	142	WP10CD238E200 TG275WCM cyl=4 | nguồn khác: fengfa-taizhou:6 kangwo-guangdong:6 yongcai-elecmama:6	mâu thuẫn mọi nguồn; BỎ RIÊNG (WEB_DOT6_DROPSPEC): đổi loại ứng viên top 30
+o-nen-dung-tich	tecgen-fujian	145	YCD4V12D-35 TG25YC disp=2 | nguồn khác: liangzi-yangzhou:3.259	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	151	3TNV88-GGE TG14AYS disp=1.88 L | nguồn khác: comappower:1.642 genlitec:1.642 jet-power:1.642 voltgent:1.6	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	159	QSK19-G13  compr=15:1 | nguồn khác: longkai-power:17	mâu thuẫn mọi nguồn; BỎ RIÊNG (WEB_DOT6_DROPSPEC): đổi loại ứng viên top 30
+o-nen-dung-tich	tecgen-fujian	183	YC6T600L-D22  compr=14:1 | nguồn khác: chenxing-weifang:15 mpmc-powertech:15 powerzoo:15	mâu thuẫn mọi nguồn; BỎ RIÊNG (WEB_DOT6_DROPSPEC): đổi loại ứng viên top 30
+o-nen-dung-tich	tecgen-fujian	183	YC6T660L-D20  compr=14:1 | nguồn khác: mpmc-powertech:15 powerzoo:15	mâu thuẫn mọi nguồn; BỎ RIÊNG (WEB_DOT6_DROPSPEC): đổi loại ứng viên top 30
+o-nen-dung-tich	tecgen-fujian	198	4DW91-29D-YFD10W TG22FWS disp=2.54 L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	205	4DW92-35D-YFD10W TGTG28FW disp=2.54 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	206	BF6L913 TG117B disp=6.128L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	229	N490D TG23QCS disp=2.544 | nguồn khác: bdadl-shanghai:4.33	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	240	TCD13 G1 TG495DE disp=7.8 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	243	4DX23-65D-YFD10W TG52FWS disp=3.86 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	257	YC6B210L-D20 TG165YCSD6 disp=6 | nguồn khác: jianghao-genset:7.25 mpmc-powertech:6.87 powerzoo:6.87 waeta-fujian:7.25	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	266	BF6L913 TG96B disp=6.128 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	272	F4L912 TG34B disp=3.77L | nguồn khác: kanpor-fuan:4.086	mâu thuẫn mọi nguồn; BỎ RIÊNG (WEB_DOT6_DROPSPEC): đổi loại ứng viên top 30
+o-nen-dung-tich	tecgen-fujian	283	BF6L913C TG125B disp=6.128 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	320	403A-22G1 TG22PS disp=2.216 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	336	QC480D TG18QCSD6 disp=1.357 | nguồn khác: yongcai-elecmama:1.809	mâu thuẫn mọi nguồn; BỎ RIÊNG (WEB_DOT6_DROPSPEC): đổi loại ứng viên top 30
+o-nen-dung-tich	tecgen-fujian	345	YC4A140L-D25 TG110YCS disp=4.214 | nguồn khác: fdk-energy:4.75 hanyang-weifang:4.84 keypower:4.75 powerzoo:4.75 waeta-fujian:4.84 yunding-jiangsu:4.75	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	364	F4L913 TG37B disp=4.086 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	365	BF4L913 TG62B disp=4.086 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	380	4Z3.0-G11 TG28SDS disp=3.61 | nguồn khác: genlitec:3 koten-power:3 landtop-fuzhou:3 liangzi-yangzhou:3 pauway-tianjin:3 powerzoo:3	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	396	4DX21-45D-YFD10W TG34FWS disp=2.54 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	418	TCD13 G1 TG495DE cyl=6L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	418	TCD13 G2 TG550DE cyl=6L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	418	BG6M1015C-LA G4 TG385DE cyl=6V | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	448	M4D18 TG14N cyl=4L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	448	M4D18 TG18N cyl=4L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	448	M4D18 TG21N cyl=4L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	448	KT40D TG41R cyl=4L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	468	4DW81-23D-YFD10W TG17FWSS disp=2.27 L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	470	YND490D  disp=2.156 | nguồn khác: bobig-power:2.42 lees-power:2.54 waeta-fujian:2.41 wintpower:2.417	mâu thuẫn mọi nguồn; BỎ RIÊNG (WEB_DOT6_DROPSPEC): đổi loại ứng viên top 30
+o-nen-dung-tich	tecgen-fujian	479	WP10D238E200 TG254WCS disp=6.75 | nguồn khác: aosif:9.7 astra-fuan:9.7 bdadl-shanghai:9.726 depco-power:9.726 fdk-energy:9.726 fukangsi-yangzhou:9.7	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	496	CA4DF2-12D-YFD10W TG99FWS disp=4.75 L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	511	YC6B205L-D20 TG165YCS disp=6 | nguồn khác: astra-fuan:7.25 bdadl-shanghai:6.87 fdk-energy:6.87 frs-shenyang:6.871 fukangsi-yangzhou:6.87 hanyang-weifang:6.87	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	513	4DX23-82D-YFD10W TG66FWSD6 disp=3.86 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	527	4DW81-23D-YFD10W TG17FWS disp=2.27 L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	528	JE493DB-04 TG21JIS disp=2.585L | nguồn khác: jet-power:2.771 powerzoo:2.771 waeta-fujian:2.771 wintpower:2.8	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	535	4DW81-23D-YFD10W TG17FW cyl=4L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	535	4DW91-29D-YFD10W TG22FW cyl=4L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	535	4DW92-35D-YFD10W TG28FW cyl=4L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	535	4DW93-42D-YFD10W TG33FW cyl=4L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	535	4DX21-45D-YFD10W TG34FW cyl=4L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	535	4DX22-50D-YFD10W TG41FW cyl=4L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	535	4DX23-65D-YFD10W TG52FW cyl=4L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	535	4DX22-65D-HMS60W TG55FW cyl=4L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	535	4110/125Z-09D-YFD10W TG76FW cyl=4L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	535	CA4DF2-12D-YFD10W TG99FW cyl=4L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	535	CA6DF2D-14D-YFD10W TG110FW cyl=6L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	535	CA6DF2-17D-YFD10W TG138FW cyl=6L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	535	CA6DF2-19D-YFD11W TG165FW cyl=6L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	538	M4D18 TG14N cyl=4L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	538	M4D18 TG18N cyl=4L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	538	M4D18 TG21N cyl=4L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	538	KT40D TG41R cyl=4L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	547	TCD13 G1 TG495DE cyl=6L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	547	TCD13 G2 TG550DE cyl=6L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	547	BG6M1015C-LA G4 TG385DE cyl=6V | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	550	CA6DF2D-14D-YFD10W TG110FWS disp=6.55L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	558	QSZ13-G10 TG550CS disp=25.8 | nguồn khác: aosif:13 bdadl-shanghai:13 genlitec:13 gfe-power:13 hanyang-weifang:13 mecca-power:13	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	573	SC7H250D2  compr=17.3:1 | nguồn khác: depco-power:16 fdk-energy:16 genlitec:16 longkai-power:16 pauway-tianjin:16	mâu thuẫn mọi nguồn; BỎ RIÊNG (WEB_DOT6_DROPSPEC): đổi loại ứng viên top 30
+o-nen-dung-tich	tecgen-fujian	582	403A-22G1 TG22PS disp=2.216 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	587	YCD4V12D-35 TG25YC disp=2 | nguồn khác: liangzi-yangzhou:3.259	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	596	4DX22-65D-HMS60W TG55FWS disp=3.86L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	601	YC6M260L-D20 TG250Y disp=9.839 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	650	K4102ZD TG47KSD6-1 disp=3.759L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	651	KTA38-G9 TG1238C cyl=16V | nguồn khác: aoke-yangzhou:12 aosif:12 bdadl-shanghai:12 comappower:12 fdk-energy:12 fukangsi-yangzhou:12	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	660	SC13E550D2 TG440SDS disp=12 | nguồn khác: fdk-energy:12.8 genlitec:12.8 genlitec:12.82 pauway-tianjin:12.8 waeta-fujian:12.8 yunding-jiangsu:12.8	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	662	ZH4105D TG44NS disp=3.76 | nguồn khác: landtop-fuzhou:4.15	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	681	YCD4V22D-55 TG41YCS disp=2 | nguồn khác: liangzi-yangzhou:3.25	mâu thuẫn mọi nguồn; BỎ RIÊNG (WEB_DOT6_DROPSPEC): đổi loại ứng viên top 30
+o-nen-dung-tich	tecgen-fujian	695	YC4A180L-D20  compr=17:1 | nguồn khác: keypower:17.5 mpmc-powertech:17.5 pauway-tianjin:17.5 powerzoo:17.5	mâu thuẫn mọi nguồn; BỎ RIÊNG (WEB_DOT6_DROPSPEC): đổi loại ứng viên top 30
+o-nen-dung-tich	tecgen-fujian	695	YC6B180L-D20  compr=18:1 | nguồn khác: chenxing-weifang:17.5 keypower:17.5 powerzoo:17.5 shanhua:17.5	mâu thuẫn mọi nguồn; BỎ RIÊNG (WEB_DOT6_DROPSPEC): đổi loại ứng viên top 30
+o-nen-dung-tich	tecgen-fujian	697	4BTA3.9-G2 TG66C disp=3.3 | nguồn khác: acepow-fuan:4.92 aoke-yangzhou:3.9 aosif:3.9 bdadl-shanghai:3.92 comappower:3.9 depco-power:3.9	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	709	K4102D TG36KS disp=3.76 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	721	MN4100ZDS-42 TG44RSD6 disp=4.15L | nguồn khác: waeta-fujian:3.61	mâu thuẫn mọi nguồn; BỎ RIÊNG (WEB_DOT6_DROPSPEC): đổi loại ứng viên top 30
+o-nen-dung-tich	tecgen-fujian	742	ZH4105D TG47NS disp=3.76 | nguồn khác: landtop-fuzhou:4.15	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	763	N4100ZDS42 TG44R cyl=4L | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	804	1106A-70TG1 TG99PSD6 cyl=4 | nguồn khác: agg-power:6 aoke-yangzhou:6 bdadl-shanghai:6 cgm-italia:6 comappower:6 depco-power:6	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	tecgen-fujian	838	WP2.3CD25E200 TGWC-15M disp=2.289 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	107	404J-E22TAG WDL-35P1 cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	107	1204J-E44TTAG WDL-109P1 cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	107	2806A-E18TAG5 WDL-680P1 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	107	403F-15G WDL-12P2 cyl=3 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	107	404J-E22TAG WDL-40P2 cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	107	1204J-E44TTAG WDL-109P2 cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	107	1706D-E93TAG1 WDL-261P2 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	107	1706D-E93TAG2 WDL-318P2 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	107	2206F-E13TAG2 WDL-375P2 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	107	2806C-E15TAG1 WDL-500P2 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	107	2806A-E18TTAG6 WDL-716P2 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	107	2806A-E18TTAG7 WDL-750P2 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	113	12M55G3250/5 WDL-2400BD1 cyl=12 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	113	16M55G3500/5 WDL-2650BD1 cyl=16 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	113	4M10G66/6 WDL-66BD2 cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	113	4M10G110/6 WDL-100BD2 cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	113	6M21G440/6 WDL-440BD2 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	113	8M33G770/6 WDL-770BD2 cyl=8 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	113	12M33G1000/6 WDL-1000BD2 cyl=12 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	wiseke-taizhou	113	16M33G1400/6 WDL-1400BD2 cyl=16 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	xinshengan-shandong	112	4B3.9T XSA20GFNG cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	xinshengan-shandong	112	4BT3.9T XSA25GFNG cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	xinshengan-shandong	112	4BT3.9T XSA30GFNG cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	xinshengan-shandong	112	4BTA3.9T XSA40GFNG cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	xinshengan-shandong	112	4BTA3.9T XSA50GFNG cyl=4 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	xinshengan-shandong	112	6BT5.9T XSA60GFNG cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	xinshengan-shandong	112	6BTA5.9T XSA80GFNG cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	xinshengan-shandong	112	6BTAA5.9T XSA100GFNG cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	xinshengan-shandong	112	6CTA8.3T XSA120GFNG cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	xinshengan-shandong	112	6LTAA8.9T XSA150GFNG cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	xinshengan-shandong	112	NT855T XSA200GFNG cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	xinshengan-shandong	112	NTA855T1 XSA250GFNG cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	xinshengan-shandong	112	KTA19T XSA300GFNG cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	xinshengan-shandong	112	KT38T XSA400GFNG cyl=12 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	xinshengan-shandong	112	KTA38T1 XSA500GFNG cyl=12 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	xinshengan-shandong	112	KTA50T1 XSA600GFNG cyl=16 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	xinshengan-shandong	112	KTA50T2 XSA700GFNG cyl=16 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	xinshengan-shandong	112	KTA50T3 XSA800GFNG cyl=16 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	xinshengan-shandong	112	KTA50T4 XSA1000GFNG cyl=16 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	105	H16V190ZLT-2 PLC-1000GF disp=71.4 | nguồn khác: jichai:97.53	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	106	PCTA38V-NG PLC-500GF disp=38 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	108	PCTA19L-NG PLC-300GF disp=19 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	108	MT13.15-330 PLS-250GF disp=12.419 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	110	PCTA14L-NG PLT-200GF disp=14 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	110	HT618IZLD PLTR-200GF disp=13 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	111	PCTA9L-NG PLC-150GF disp=8.9 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	111	HT12ZD-NG PLR-150GF disp=10 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	112	PCTAA8L-BG PLT-100GF disp=8.3 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	112	HT615ZD PLTR-100GF disp=14 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	113	PCTA8L-BG PLT-80GF disp=5.9 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	113	HT6105IZLD PLTR-80GF disp=10 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	114	PC6L-BG PLT-50GF disp=5.9 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	114	HT6105D PLTR-50GF disp=6.1 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	115	PCTA4L-NG PLC-30GF disp=3.9 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	115	PR4105-NG PLR-30GF disp=4.15 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	117	PCTA14L-NG PLT-200GF disp=14 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	117	HT618IZLD PLTR-200GF disp=13 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	118	PCTAA8L-BG PLT-100GF disp=8.3 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	118	HT615ZD PLTR-100GF disp=14 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	119	PCTA8L-BG PLT-80GF disp=5.9 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	119	HT6105IZLD PLTR-80GF disp=10 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	120	PC6L-BG PLT-50GF disp=5.9 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	120	HT6105D PLTR-50GF disp=5.9 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	122	PCTA14L-NG PLT-200GF disp=14 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	122	HT618IZLD PLTR-200GF disp=13 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	123	PCTA9L-NG PLT-160GF disp=9 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	123	HT615IZLD PLTR-160GF disp=12 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	124	PCTAA8L-BG PLT-100GF disp=8.3 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	124	HT615ZD PLTR-100GF disp=14 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	125	PCTA8L-BG PLT-80GF disp=5.9 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	125	HT6105IZLD PLTR-80GF disp=10 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	126	PC6L-BG PLT-50GF disp=5.9 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	pulita-energy	126	HT6105D PLTR-50GF disp=5.9 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jinlongteng-fujian	111	1104C-44TAG2 JPE110 compr=18·2 :1 | nguồn khác: agg-power:18.23 depco-power:18.23 fdk-energy:18.23 genlitec:18.2 genlitec:18.23 kaihua-genset:18.23	mâu thuẫn mọi nguồn; giữ + liệt kê
+o-nen-dung-tich	jinlongteng-fujian	111	1206A-70TTAG3 JPE275 compr=15.8:1 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jinlongteng-fujian	111	1206A-70TTAG3 JPE275 disp=7.01 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jinlongteng-fujian	111	1206A-70TTAG3 JPE275 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
+o-nen-dung-tich	jinlongteng-fujian	111	4008-30TAG3 JPE1238 compr=13.6:1 | nguồn khác: agg-power:13 depco-power:13.1 fdk-energy:13 kaihua-genset:13 mpmc-powertech:13 pauway-tianjin:13	mâu thuẫn mọi nguồn; BỎ RIÊNG (WEB_DOT6_DROPSPEC): đổi loại ứng viên top 30
