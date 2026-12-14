@@ -3,7 +3,7 @@
 // - supermaly: khối thông số của chính tổ máy nay HAI CỘT ("| Genset Model：SC700GFK | Steady State Voltage Regulation： ≤±0.5%");
 //   `PAIR_LABEL_ROWS` (catalog.js) đọc hàng hai cặp "nhãn：giá trị" thành hai hàng, CHỈ ở NCC + n trong danh sách (n200–n205 = bản cào
 //   mới của n101–n106, để CẠNH bản cũ vì trang mới không còn dòng "Noise(LP1m)").
-// - weichai-heavy-machinery n334 / n335: bản mới của n120 / n121 thẳng cột (bản cũ lệch: mã tổ máy đọc làm mã động cơ), giữ cả bản cũ.
+// - weichai-heavy-machinery n334 / n335: bản mới của n120 / n121 thẳng cột (bản cũ lệch: mã tổ máy đọc làm mã động cơ); bản cũ n120 / n121 đã bỏ (C1, Khoa duyệt 15/12/2026).
 // - welland-power n104: bản cào mới thay bản cũ (thêm dòng 53WC1675B01; bản cũ không có bản ghi riêng nào).
 import test from "node:test";
 import assert from "node:assert/strict";
@@ -95,7 +95,13 @@ test("weichai-heavy-machinery n334 / n335: bản mới thẳng cột, mã độn
   assert.deepEqual(e, [["WPGC1500B3", "6WH25LD1350-7.5"], ["WPGC2000B3", "6WH25LD1800-1"], ["WPG1200B36", "6WH25LD1350-7.2"], ["WPGC1500B36", "6WH25LD1620-9"]]);
   assert.ok(SRC("weichai-heavy-machinery", 334).includes("| WPGC1500B3 | 6WH25LD1350-7.5 | 97 | 4 | 1350/750 | 1500/1200 | 机械单体泵"));
   assert.equal(recs.filter((x) => x.n === 335 && x.kind === "engine").length, 4);
-  assert.ok(s.specTables.some((t) => t.n === 120) && s.specTables.some((t) => t.n === 121), "bản cũ còn nguyên (chờ Khoa)");
+  // C1 (Khoa duyệt 15/12/2026): bỏ bản 28/10 lệch cột n120 / n121 (12 bản ghi: mã tổ máy đọc làm động cơ, mã động cơ làm đầu phát).
+  assert.ok(!s.specTables.some((t) => t.n === 120 || t.n === 121) && !s.sources.some((x) => x.n === 120 || x.n === 121), "bản cũ đã bỏ");
+  assert.ok(!recs.some((x) => /^WPG/.test(x.model) && x.n >= 334), "không mã tổ máy nào làm động cơ ở n334 / n335");
+  // Mọi mã của bản cũ đều có ở bản mới, đúng vai: tổ máy WPG… / động cơ ?WH25LD…
+  const kept = new Set(recs.filter((x) => x.n === 334 || x.n === 335).flatMap((x) => [`G ${x.genset}`, `E ${x.model}`]));
+  for (const g of ["WPGC2000B3", "WPG1200B36", "WPGC1500B36", "WPGC2750B3", "WPGC1600B36", "WPGC2000B36"]) assert.ok(kept.has(`G ${g}`), g);
+  for (const e of ["6WH25LD1800-1", "6WH25LD1350-7.2", "6WH25LD1620-9", "8WH25LD2450-1", "8WH25LD1800-7.2", "8WH25LD2200-9", "6WH25LD1350-7.5", "8WH25LD2000-7.5"]) assert.ok(kept.has(`E ${e}`), e);
 });
 
 test("welland-power n104: bản cào 13/12/2026, thêm 53WC1675B01", () => {
