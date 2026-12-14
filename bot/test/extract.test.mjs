@@ -390,6 +390,11 @@ const filesAfter = async (counts) => {
   const page = { downloads: all.slice(0, counts[0]), search: "?notifyNo=IB1", onTick: (n) => { page.downloads = all.slice(0, counts[Math.min(n, counts.length - 1)]); } };
   return { r: await runSnippet("files-extract.js", page), ticks: page.ticks };
 };
+test("danh sách tệp: đã có nút tải ở tab khác (quyết định phê duyệt) vẫn phải mở tab Hồ sơ mời thầu", async () => {
+  const f = (n) => ({ id: `00000000-0000-0000-0000-00000000000${n},T${n}.pdf` });
+  const page = { downloads: [f(1)], search: "?notifyNo=IB1", onClick: () => { page.downloads = [f(1), f(2), f(3), f(4)]; } };
+  assert.equal((await runSnippet("files-extract.js", page)).files.length, 4);
+});
 test("danh sách tệp: trang nạp dần thì đọc lại tới khi đủ, không trả bản thiếu", async () => {
   assert.equal((await filesAfter([3, 4])).r.files.length, 4);
   assert.equal((await filesAfter([1, 1, 3, 4, 4, 6])).r.files.length, 6, "đứng yên hai lần rồi tăng tiếp");
