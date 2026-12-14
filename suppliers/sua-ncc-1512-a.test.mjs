@@ -1,0 +1,48 @@
+// node --test suppliers/sua-ncc-1512-a.test.mjs — sửa dữ liệu NCC (Khoa duyệt 15/12/2026; brief sua-ncc-1512 PR A, căn cứ
+// cau-hoi/cau-cu-loc.md C10 / C6a nhánh dieu-phoi). Đọc dữ liệu thật của cn/.
+// (1) genesal-energy: trang web "PRP/STP (kVA) a/b" — STP là PRP + 10 % quá tải, không phải standby: 13 dòng sản phẩm (n2003–2015)
+//     ghi prime = a (số PRP của chính dòng), không còn standby = b.
+// (2) aoke-yangzhou: bỏ RIÊNG ô dung tích của 6135AD-3 "4" (n164 AOKE-S110) và C7.1 "6" (n161 DE150E0 / DE165E0): hình học của chính
+//     dòng chứng minh sai; dòng, xi lanh, đường kính × hành trình giữ; DE200E0 / DE220E0 (C7.1 "7" / "7.0") không đổi.
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import "../web/catalog.js";
+
+const C = globalThis.GenbidCatalog;
+const sup = (id) => JSON.parse(fs.readFileSync(new URL(`./cn/${id}.json`, import.meta.url), "utf8"));
+const spec = (r, k) => (r.specs || []).find((x) => x.key === k)?.value;
+
+test("genesal: mọi dòng 'PRP/STP (kVA) a/b' của trang web cho prime a kVA, không standby", () => {
+  const s = sup("genesal-energy"), recs = C.fromSupplier(s);
+  let n = 0;
+  for (const t of s.specTables) {
+    const row = t.rows.find((r) => /^PRP\/STP \(kVA\) \d+\/\d+$/.test(r));
+    if (!row) continue;
+    const [, a] = row.match(/(\d+)\/(\d+)$/);
+    const pl = s.productLines.find((p) => (p.src || []).includes(t.n));
+    assert.deepEqual([pl.power.min, pl.power.max, pl.power.rating], [+a, +a, "prime"], `n${t.n}`);
+    assert.ok(s.sources.find((x) => x.n === t.n).quote.includes(row), `n${t.n}: câu trích`);
+    const r = recs.filter((o) => o.n === t.n && o.kind === "engine");
+    assert.equal(r.length, 1, `n${t.n}`);
+    assert.deepEqual(r[0].power, { prime: { kVA: +a } }, `n${t.n}`);
+    assert.equal(r[0].line, row);
+    n++;
+  }
+  assert.equal(n, 13);
+  assert.ok(!recs.some((o) => o.n >= 2003 && o.n <= 2015 && o.power?.standby));
+});
+
+test("aoke: ô dung tích 6135AD-3 (4 L) và C7.1 (6 L) bỏ riêng, phần còn lại của dòng giữ", () => {
+  const s = sup("aoke-yangzhou"), notes = [], recs = C.fromSupplier(s, notes).filter((o) => o.kind === "engine");
+  const one = (n, genset, model) => { const r = recs.filter((o) => o.n === n && o.genset === genset && o.model === model); assert.equal(r.length, 1, `${genset}`); return r[0]; };
+  const s110 = one(164, "AOKE-S110", "6135AD-3");
+  assert.equal(spec(s110, "disp"), undefined); assert.equal(spec(s110, "cyl"), "6"); assert.equal(spec(s110, "bore"), "105 x 124");
+  for (const g of ["DE150E0", "DE165E0"]) {
+    const r = one(161, g, "C7.1");
+    assert.equal(spec(r, "disp"), undefined, g); assert.equal(spec(r, "cyl"), "L6", g); assert.equal(spec(r, "bore"), "105×135", g);
+  }
+  assert.equal(spec(one(161, "DE200E0", "C7.1"), "disp"), "7");
+  assert.equal(spec(one(161, "DE220E0", "C7.1"), "disp"), "7.0");
+  assert.equal(notes.filter((x) => x.reason === "ngoại lệ theo dòng" && /Khoa 15\/12\/2026/.test(x.detail) && (x.n === 161 || x.n === 164)).length, 3);
+});

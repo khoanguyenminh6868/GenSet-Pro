@@ -3028,7 +3028,7 @@
       if (f && f.from === "A" && fuelASkip(s.id, s.specTables[o.table])) f = null; // engine code clashing with a gas set elsewhere: empty
       f = f || fuelPage(s.id, o, s.specTables[o.table]?.header?.[0]) || (!gasSign(sg) && fuelEngine(o));
       // winco n1003 "Spec Sheet" (VANGUARD 3564, read by ENGINE_LINES, not by the winco reader): WINCO_GASOLINE as for the other sheets.
-      if (!f && s.id === "winco" && o.kind === "engine" && wincoGasoline(s.specTables[o.table])) f = { fuel: "gasoline", from: "K", why: WINCO_GASOLINE_WHY };
+      if (!f && s.id === "winco" && o.kind === "engine" && wincoGasoline(s.specTables[o.table])) f = { fuel: "gasoline", from: "K", why: wincoGasolineWhy(s.specTables[o.table]) };
       if (f) { o.fuel = f.fuel; o.fuelFrom = f.from; o.fuelWhy = f.why; }
     }
     if (notes) silentRows(s, out, notes, note);
@@ -4742,12 +4742,16 @@
       1063: [H, M("GX160")], 1064: [H, M("GX390RT2X VCT2")], 1067: [H, M("GX630")], 1068: [H, M("GX630")], 1069: [H, M("GX630")], 1070: [H, M("iGX800")],
       1065: [B, M("VANGUARD 3864")], 1071: [B, M("VANGUARD 61G2")], 1072: [B, M("VANGUARD 6134")], 1073: [B, M("VANGUARD 6134")], 1077: [B, M("VANGUARD 61")],
       1078: [B, M("VANGUARD 6134")], 1079: [B, M("VANGUARD 61G2")], 1074: [V, M("61")], 1075: [V, M("61")],
-      // n1003 "Spec Sheet" (only an ENGINE_LINES engine record; soát #1641 câu a, Khoa duyệt 13/12/2026 "Vanguard = xăng"). Honda GC160
-      // (n1001 / n1002) is no GX / iGX: left without fuel.
+      // n1003 "Spec Sheet" (only an ENGINE_LINES engine record; soát #1641 câu a, Khoa duyệt 13/12/2026 "Vanguard = xăng").
       1003: [B, M("VANGUARD 3564")],
+      // Honda GC160 (n1001 / n1002 "Spec Sheet", ENGINE_LINES records): gasoline too (sua-ncc-1512 mục 4, Khoa duyệt 15/12/2026, câu C15
+      // của cau-hoi/cau-cu-loc.md). The sheets are read as saved; wincogen.com is not fetched.
+      1001: [H, M("GC160 OHC")], 1002: [H, M("GC160")],
     };
   })();
   const WINCO_GASOLINE_WHY = "QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng";
+  const WINCO_GASOLINE_GC = "QUYẾT ĐỊNH của Khoa 15/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GC160 là động cơ xăng";
+  const wincoGasolineWhy = (t) => (t.n === 1001 || t.n === 1002 ? WINCO_GASOLINE_GC : WINCO_GASOLINE_WHY);
   const wincoGasoline = (t) => { const k = WINCO_GASOLINE[t.n]; return !!k && k.every((l) => (t.rows || []).includes(l)); };
   const WINCO_RATING = /^(?:(?:SWITCHABLE|DEDICATED) )?(?:(\d*[A-Z]*\d*PTO\S*-\d+) )?(\d{3}\/\d{3})V? ([13])-?PH(?: \d+-LEAD)?(\(1\))?(?: ([01]\.\d))? (\d{1,3},\d{3}(?: .*)?)$/;
   SHEET_FORMATS.push({ supplierId: "winco", format: "winco", multi: true, title: /^Datasheet: [A-Z0-9]*\d[A-Z0-9/-]*(, [A-Z0-9]*\d[A-Z0-9/-]*)*$/ });
@@ -4950,7 +4954,7 @@
       const open = ws.find((w) => w.build !== "enclosed") || ws[0], encSpecs = [...o.encSpecs, ...ws.filter((w) => w !== open)];
       const gen = [...r.specs, ...o.specs, ...(open ? [open] : [])];
       const base = { supplierId: s.id, n: t.n, table: ti, title: String(t.title || "").trim(), row: (t.rows || []).indexOf(r.line), line: r.line, header: t.header || [], genset: r.genset, sheetSet: r.genset, power: Object.keys(r.power).length ? r.power : null, freq: o.freq,
-        ...(o.gas ? { fuel: "gas", fuelFrom: "B", fuelWhy: "tờ ghi cột LP | NG" } : o.diesel ? { fuel: "diesel", fuelFrom: "A", fuelWhy: o.dieselWhy } : wincoGasoline(t) ? { fuel: "gasoline", fuelFrom: "K", fuelWhy: WINCO_GASOLINE_WHY } : {}),
+        ...(o.gas ? { fuel: "gas", fuelFrom: "B", fuelWhy: "tờ ghi cột LP | NG" } : o.diesel ? { fuel: "diesel", fuelFrom: "A", fuelWhy: o.dieselWhy } : wincoGasoline(t) ? { fuel: "gasoline", fuelFrom: "K", fuelWhy: wincoGasolineWhy(t) } : {}),
         lines: { header: t.header || [], rows: t.rows || [] }, ...(encSpecs.length ? { encSpecs } : {}) };
       if (gensetOnly) { const { genset, sheetSet, lines, ...b } = base; out.push({ ...b, kind: "genset", model: genset, makes: [], specs: gsOf(gen, "genset") }); continue; }
       if (o.engine) out.push({ ...base, kind: "engine", model: o.engine, makes: makes.map((m) => ({ ...m })), other: alt ? alt.model : null, specs: gsOf(gen, "engine") });
@@ -6583,9 +6587,14 @@
       const CODE_ = /^[A-Z0-9][A-Z0-9.\-]*\d[A-Z0-9.\-]*$/i, MAKE = /^(STAMFORD|Leroy Somer)$/i;
       const last = ac.cells[ac.cells.length - 1], words = last.split(/\s+/), tail = words[words.length - 1];
       const nx = L[ac.i + 1] && L[ac.i + 1].startsWith("|") ? cellsOf(L[ac.i + 1]) : [];
-      if (ac.cells.length === 2 && MAKE.test(last) && nx.length === 2 && /^TECHNOLOGY ALTERNATOR\/$/.test(nx[0]) && CODE_.test(nx[1])) { o.alt = { model: nx[1], brand: "", specs: [] }; keep(ac.i); keep(ac.i + 1); }
+      // A bare frame code with no make ("274C", "184G", "Stamford technology alternator Wattek/ | 274K", "| STAMFORD" + "| TECHNOLOGY
+      // ALTERNATOR/ | 274C"): no alternator record (sua-ncc-1512 mục 3, Khoa duyệt 15/12/2026, câu C1 của cau-hoi/cau-cu-loc.md: a frame
+      // code many works use is not one alternator; the line stays in rows, the sheet's alternator cells are not given to any model).
+      const bare = (model) => { keep(ac.i); o.notes.push(["đầu phát chỉ ghi mã khung, không hãng: không dựng bản ghi đầu phát", "alternator", model]); };
+      if (ac.cells.length === 2 && MAKE.test(last) && nx.length === 2 && /^TECHNOLOGY ALTERNATOR\/$/.test(nx[0]) && CODE_.test(nx[1])) { bare(nx[1]); keep(ac.i + 1); }
       else if (CODE_.test(tail) && (words.length === 1 ? ac.cells.length === 2 || ac.cells.length === 3 : MAKE.test(words.slice(0, -1).join(" ")) && ac.cells.length === 2)) {
-        o.alt = { model: tail, brand: ac.cells.length === 2 && words.length > 1 ? words.slice(0, -1).join(" ") : "", specs: [] }; keep(ac.i);
+        const brand = ac.cells.length === 2 && words.length > 1 ? words.slice(0, -1).join(" ") : "";
+        if (brand) { o.alt = { model: tail, brand, specs: [] }; keep(ac.i); } else bare(tail);
       } else o.notes.push(["dòng đầu phát khác mẫu", "alternator", L[ac.i]]);
     }
     const D = [
@@ -8731,6 +8740,12 @@
     { supplierId: "aoke-yangzhou", n: 127, genset: "AOKE-V330", line: "| AOKE-V330 | 300KW | 330KW | 沃尔沃 | TAD1343GE | 6 | 12.78 | 36 | 198 | 3130*115*1850 | 3000 | | 详细参数", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[aoke-yangzhou n127] nguồn ghi kích thước \"3130*115*1850\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
     // n162 và n203 cùng một dòng (mergeRepeats gộp hai bản ghi: thiếu một ca thì dung tích quay lại).
     ...[162, 203].map((n) => ({ supplierId: "aoke-yangzhou", n, model: "WP4D66E200", line: "| AOKE-H55 | 50 | 55 | 90 | WP4D66E200 | 4 | 105×130 | 6.23 | 198 | 1900×800×1400 | 1000 | | 详细参数", act: "dropspec", keys: ["disp"], khoa: "Khoa 12/12/2026", why: `[aoke-yangzhou n${n}] nguồn tự mâu thuẫn hình học: 4 xi lanh × 105 × 130 = 4.503 L, ghi 6.23 L (trang n146 ghi WP4D66E200 4.5 L): bỏ riêng dung tích, giữ dòng, không ghi số thay` })),
+    // sua-ncc-1512 mục 2 (Khoa duyệt 15/12/2026, câu C6a của cau-hoi/cau-cu-loc.md): hai ô dung tích hình học của chính dòng chứng minh sai.
+    // Bỏ RIÊNG ô dung tích, giữ dòng, không ghi số thay (như acepow CA6). DE200E0 / DE220E0 cùng bảng ghi C7.1 "7" / "7.0": giữ.
+    { supplierId: "aoke-yangzhou", n: 164, model: "6135AD-3", line: "| AOKE-S110 | 100 | 110 | 180 | 6135AD-3 | 6 | 105 x 124 | 4 | 229.8 | 2700x924x1580 | 1860 | | 详细参数", act: "dropspec", keys: ["disp"], khoa: "Khoa 15/12/2026", why: "[aoke-yangzhou n164] nguồn tự mâu thuẫn hình học: 6 xi lanh × 105 × 124 = 6.44 L, ghi 4 L: bỏ riêng dung tích, giữ dòng, không ghi số thay" },
+    ...["| DE150E0 | 108 | 120 | 194.4 | C7.1 | L6 | 105×135 | 6 | 210 | 2500×1120×1531 | 1822 | | 详细参数", "| DE165E0 | 120 | 132 | 216 | C7.1 | L6 | 105×135 | 6 | 210 | 2500×1120×1528 | 1927 | | 详细参数"].map((line) => ({
+      supplierId: "aoke-yangzhou", n: 161, model: "C7.1", line, act: "dropspec", keys: ["disp"], khoa: "Khoa 15/12/2026",
+      why: "[aoke-yangzhou n161] nguồn tự mâu thuẫn hình học: 6 xi lanh (L6) × 105 × 135 = 7.01 L, ghi 6 L (DE200E0 / DE220E0 cùng bảng ghi C7.1 7 L): bỏ riêng dung tích, giữ dòng, không ghi số thay" })),
     { supplierId: "aosif", n: 115, genset: "AD697", line: "| AD697 | 632/506 | 697/558 | DP158CCS | 734 | 8V | 15.1 |", act: "dropspec", keys: ["fuel"], khoa: "Khoa 24/11/2026", why: "[aosif n115] nguồn ghi tiêu hao \"734\" L/h không hợp công suất của dòng: bỏ riêng tiêu hao" },
     { supplierId: "bdadl-shanghai", n: 117, genset: "BDA-C300", line: "| BDA-C300 | 300/375 | 东风康明斯 | 6ZTAA13-G3 | 6 | 13 | 40 | ≤205 | 3000*1150*170 | 3200", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[bdadl-shanghai n117] nguồn ghi kích thước \"3000*1150*170\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
     { supplierId: "bdadl-shanghai", n: 117, genset: "BDA-C310", line: "| BDA-C310 | 310/387.5 | 重庆康明斯 | NTA855-G4 | 6 | 14 | 39 | ≤206 | 3100*1050*185 | 2900", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[bdadl-shanghai n117] nguồn ghi kích thước \"3100*1050*185\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
