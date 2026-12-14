@@ -1,6 +1,7 @@
 // PDF đợt 3 phần A, PR a2 (Khoa duyệt 13/12/2026): tờ có lớp chữ của lees-power (leesLS), đọc từ chữ lưu ở sources/ (chữ tách
 // trên Actions, nhánh `pdf-dot-3/tai`). Hai mẫu trang 1 ("| MODEL | …" ô công suất đan với cột "Standard Features"; "| MODEL: | …");
-// tổ máy + động cơ đã có bảng tờ cũ n1001+ (link khác) thì tờ mới không nạp (luật một tờ), bảng cũ giữ nguyên.
+// tổ máy + động cơ đã có bảng tờ cũ n1001+ (link khác) thì tờ mới không nạp (luật một tờ), bảng cũ giữ nguyên — a3 (14/12/2026):
+// trừ khi tổ máy + động cơ + tần số trùng (tờ mới thay bảng cũ, `pdf-dot-3-a3.test.mjs`); 425 tờ a2 + 3 SAME_READ + 40 thay = 468.
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -16,8 +17,8 @@ const sheets = S.specTables.filter((t) => C.isSheetNo(+t.n) && fmt.title.test(t.
 const body = (n) => { const t = fs.readFileSync(path.join(ROOT, "sources", "lees-power", `${n}.md`), "utf8").split("\n"); return t.slice(t.indexOf("") + 1); };
 const pick = (g) => C.sheetPick("lees-power", sheets.find((t) => t.title === `Datasheet: ${g}`).rows);
 
-test("lees: 425 tờ; đọc lại từ rows ra đúng tên + y rows, mọi dòng rows là dòng của chữ tờ", () => {
-  assert.equal(sheets.length, 425);
+test("lees: 468 tờ (a3); đọc lại từ rows ra đúng tên + y rows, mọi dòng rows là dòng của chữ tờ", () => {
+  assert.equal(sheets.length, 468);
   for (const t of sheets) {
     const o = C.sheetPick("lees-power", t.rows);
     assert.equal(t.title, `Datasheet: ${o.genset}`, `n${t.n}`);
