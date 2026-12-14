@@ -1,7 +1,6 @@
-# sua-ncc-1512 — cập nhật 2026-12-14 20:50 UTC (brief gốc XONG; việc điều phối giao thêm: CẦN PHIÊN MỚI)
-- PR A #1713 nháp, `sua-ncc-1512/a` 5a8d92d2: mục 1 genesal, 2 aoke, 3 uleengen, 4 winco GC160, 6 lees LSSM2500S3 (commit cuối, sau #1705). CI xanh. Top 30: 136 / 1.129 lượt đổi, mọi lượt có nguyên nhân thuộc PR.
-- PR B #1714 nháp, `sua-ncc-1512/b` bd877dde: mục 7 (416 V; agestar để trống), 8 (fg-wilson tên đôi). CI xanh. Top 30: 4 lượt đổi (dòng web tên đôi gộp vào tờ).
-- PR C #1715 nháp, `sua-ncc-1512/c` 265d1f52: mục 9 comappower (+153 ô, 0 mất). CI xanh. Top 30: 26 lượt chỉ đổi khoá dòng, 0 đổi điểm.
-- Top 30 đo trên main 55b90194; main sau đó có #1698 / #1710 / #1711 / #1724 chưa gộp vào nhánh.
-- Mục 5 + việc thêm (lees LSP88S3-E / LSP200S3-E, n1347, 4 tờ fg-wilson, PR D voltgent ±1 + phẩy thập phân): CHƯA làm, bàn giao nghiem-thu/sua-ncc-1512-ban-giao.md; câu mới C4 (số pha P26-3S / P40-4S).
-- Báo cáo: nghiem-thu/sua-ncc-1512.md (+ sua-ncc-1512-{a,b,c}.tsv). Câu hỏi: cau-hoi/sua-ncc-1512.md (3 câu, không chặn). Không merge PR nào.
+# sua-ncc-1512 — cập nhật 2026-12-14 22:20 UTC (XONG mọi mục brief + bàn giao; không merge)
+- PR A #1713 nháp, `sua-ncc-1512/a` CHỐT 07bb6239d7d5ded60bf6a07922b5e30e3bd3623f (gộp main ae8f32d2): + lees LSP88S3-E / LSP200S3-E chỉ kVA, 10 bảng a5 về thứ tự n, fg-wilson 4 tờ (P26-3S, P40-4S, P500-3_SA riêng, P400-3 tiếng Tây Ban Nha). CI xanh. Ngừng đẩy.
+- PR D #1726 nháp, `sua-ncc-1512/d` CHỐT d00477c32871f557af363d526396f10ffef9b749 (từ main ae8f32d2): compr "16.8±1:1" → 16,8 (±1 ở cond), phẩy thập phân 26 trang powerpack. CI xanh. Ngừng đẩy.
+- Top 30 (bidhist 14/12 20:59Z, 1.129 lượt, 0 lỗi): A 143 lượt đổi (136 mục cũ + 7 fg-wilson, tách bằng mốc 4ca0bc73, mọi dòng có nguyên nhân); D 1 lượt (IB2300089882#0, 4D30TIG01/5 16,6 ≠ HSMT 18:1).
+- PR B #1714 / C #1715: không đụng.
+- Báo cáo: nghiem-thu/sua-ncc-1512.md (+ -a2.tsv, -a2-fgw.tsv, -d.tsv). Câu hỏi: cau-hoi/sua-ncc-1512.md (C4, C5; không chặn). Không bị chặn.
