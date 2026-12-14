@@ -174,12 +174,12 @@ test("Tổ máy: sid / key sai → 400 không đọc; thiếu token 401; Supabas
 // Chi tiết tổ máy (to-may-tach-dong-co PR 2): MỘT doc động cơ / đầu phát / BĐK theo khoá, mọi trường, mục cắt như KEEP.
 const EDOC = { id: "engine:4B39G1", hash: "he", model: "4B3.9-G1", make: "Cummins", suppliers: ["a", "b"],
   fields: { cylinders: [{ value: 4, suppliers: 21, ids: ["a"], raw: "4 SRCQ", src: { supplierId: "a", n: 1 }, maker: true }], displacement: [{ value: 3.9, unit: "L", suppliers: 11 }], bad: "x" } };
-test("Bộ phận: ?part=engine&key= (không fields) → một doc theo id=eq., mọi trường, bỏ raw / src / ids / maker", async () => {
+test("Bộ phận: ?part=engine&key= (không fields) → một doc theo id=eq., mọi trường, bỏ raw / src; động cơ giữ ids / maker (man-dong-co-3)", async () => {
   db.override = async (req) => (req.u.pathname === "/rest/v1/spec_std" ? new Response(JSON.stringify([EDOC]), { status: 200 }) : null);
   const r = await get({ part: "engine", key: "4B39G1" });
   assert.equal(r.statusCode, 200);
   assert.deepEqual(r.jsonBody, { id: "engine:4B39G1", hash: "he", part: "engine", key: "4B39G1", model: "4B3.9-G1", make: "Cummins", suppliers: ["a", "b"],
-    fields: { cylinders: [{ value: 4, suppliers: 21 }], displacement: [{ value: 3.9, unit: "L", suppliers: 11 }] } });
+    fields: { cylinders: [{ value: 4, suppliers: 21, ids: ["a"], maker: true }], displacement: [{ value: 3.9, unit: "L", suppliers: 11 }] } });
   const p = new URLSearchParams(reads().at(-1).search);
   assert.equal(p.get("select"), "id,hash,model:data->model,make:data->make,suppliers:data->suppliers,fields:data->fields");
   assert.equal(p.get("id"), "eq.engine:4B39G1");
@@ -190,6 +190,9 @@ test("Bộ phận: ?part=engine&key= (không fields) → một doc theo id=eq., 
   assert.equal(new URLSearchParams(reads().at(-1).search).get("id"), "eq.controller:HGM9510,X★/1");
   db.override = async (req) => (req.u.pathname === "/rest/v1/spec_std" ? new Response("[]", { status: 200 }) : null);
   assert.equal((await get({ part: "alternator", key: "KHONG" })).jsonBody, null);
+  // Đầu phát / BĐK: cắt như cũ (không ids / maker).
+  db.override = async (req) => (req.u.pathname === "/rest/v1/spec_std" ? new Response(JSON.stringify([{ ...EDOC, id: "alternator:X" }]), { status: 200 }) : null);
+  assert.deepEqual((await get({ part: "alternator", key: "X" })).jsonBody.fields.cylinders, [{ value: 4, suppliers: 21 }]);
 });
 test("Bộ phận: part / key sai → 400 không đọc; thiếu token 401; Supabase 401 / lỗi → 401 / 502; có fields thì vẫn là truy vấn nhóm", async () => {
   for (const q of [{ part: "genset2", key: "X" }, { part: "engine", key: "" }, { part: "engine", key: "x".repeat(201) }, { part: "engine", key: "a\u0001b" }])
@@ -212,8 +215,11 @@ test("NCC hãng của doc động cơ (makers=1, man-dong-co-chinh-hang): chỉ 
   const r = await get({ part: "engine", makers: "1", from: "1000" });
   assert.deepEqual(r.jsonBody, [{ id: "engine:KTA50G3", key: "KTA50G3", makers: ["cummins-engines"], makerKeys: ["fuelsys", "oil"] }, { id: "engine:19,000MAX", key: "19,000MAX", makers: ["x"], makerKeys: [] }]);
   const c = reads().at(-1), p = new URLSearchParams(c.search);
-  assert.equal(p.get("select"), "id,makers:data->makers,makerKeys:data->makerKeys");
+  assert.equal(p.get("select"), "id,makers:data->makers,makerKeys:data->makerKeys,s_governor:data->fields->governor,s_cooling:data->fields->cooling,s_starting:data->fields->starting,s_aspiration:data->fields->aspiration");
   assert.equal(p.get("data->makers"), "not.is.null");
+  // `sheet` (man-dong-co-3): chỉ mục có cờ maker + ids của bốn trường ô lọc đọc theo chữ; mục không cờ / thiếu ids bỏ; doc không có thì không có khoá.
+  rows = [{ id: "engine:QSK60G4", makers: ["cummins-engines"], makerKeys: ["cooling"], s_cooling: [{ value: "Liquid", suppliers: 1, ids: ["cummins-engines"], maker: true, cond: { x: 1 } }, { value: "Water", suppliers: 2, ids: ["a", "b"] }, { value: "Air", maker: true }], s_governor: null }];
+  assert.deepEqual((await get({ part: "engine", makers: "1" })).jsonBody, [{ id: "engine:QSK60G4", key: "QSK60G4", makers: ["cummins-engines"], makerKeys: ["cooling"], sheet: { cooling: [{ value: "Liquid", ids: ["cummins-engines"] }] } }]);
   assert.equal(p.get("hash"), "neq.gone");
   assert.equal(c.headers.Range, "1000-1999");
   status = 500; assert.equal((await get({ part: "engine", makers: "1" })).statusCode, 502);

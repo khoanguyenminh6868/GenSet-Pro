@@ -61,11 +61,22 @@ export function makersQueryOf(q) {
   if (q.part !== "engine") return { error: "part" };
   const from = Math.max(0, parseInt(q.from, 10) || 0);
   if (from > MAX_FROM) return { error: "from" };
-  return { qs: "select=id,makers:data->makers,makerKeys:data->makerKeys&part=eq.engine&hash=neq.gone&data->makers=not.is.null&order=id", range: `${from}-${from + PAGE - 1}` };
+  return { qs: `select=id,makers:data->makers,makerKeys:data->makerKeys,${MAKER_SHEET.map((f) => `s_${f}:data->fields->${f}`).join(",")}&part=eq.engine&hash=neq.gone&data->makers=not.is.null&order=id`, range: `${from}-${from + PAGE - 1}` };
 }
 // `makerKeys`: khoá danh mục của các trường có số của hãng (màn biết tờ hãng ghi một nhóm đường cũ mà màn chưa hiện số).
+// `sheet` (man-dong-co-3, Khoa 14/12/2026): CHỈ mục có cờ `maker` của các trường mà ô lọc tab Động cơ đọc theo chữ (đường cũ: điều
+// tốc, làm mát, khởi động, nạp khí), giữ value / unit / ids — ô lọc dùng số của TỜ HÃNG như chi tiết in (dòng "tờ của hãng có ghi").
+// Chỉ có khi doc có mục như vậy.
+export const MAKER_SHEET = ["governor", "cooling", "starting", "aspiration"];
 const strs = (a) => (Array.isArray(a) ? a.filter((m) => typeof m === "string") : []);
-export const makersRowOf = (x) => ({ id: x.id, key: String(x.id).slice(String(x.id).indexOf(":") + 1), makers: strs(x.makers), makerKeys: strs(x.makerKeys) });
+export const makersRowOf = (x) => {
+  const out = { id: x.id, key: String(x.id).slice(String(x.id).indexOf(":") + 1), makers: strs(x.makers), makerKeys: strs(x.makerKeys) };
+  for (const f of MAKER_SHEET) {
+    const xs = Array.isArray(x[`s_${f}`]) ? x[`s_${f}`].filter((it) => it && typeof it === "object" && it.maker && Array.isArray(it.ids)).map((it) => slim(it, ["value", "unit", "ids"])) : [];
+    if (xs.length) (out.sheet ||= {})[f] = xs;
+  }
+  return out;
+};
 
 // Dấu phiên bản chung (Q1 bước 5; suppliers/spec-stamp.mjs ghi dòng meta:current): ?meta=1 → cả dấu (~50 KB: readers,
 // updated_at từng NCC), ?meta=head → chỉ { state, at, commit } để kiểm lại sau khi tải nhóm (không tải lại cả dấu).
@@ -140,7 +151,7 @@ async function gensetOf(req, res, q) {
 
 // Chi tiết một tổ máy (to-may-tach-dong-co PR 2, Khoa 12/12/2026): thông số chuẩn của ĐÚNG động cơ / đầu phát / BĐK lắp kèm, tải khi
 // mở chi tiết. GET ?part=engine|alternator|controller&key=<khoá danh mục> (không `fields`) → { id, hash, key, model, make, suppliers,
-// fields } | null: MỘT doc (`id=eq.`, không `in.()`), mọi trường, mỗi mục giữ như KEEP (không `raw`, `src`, `ids`, `maker`).
+// fields } | null: MỘT doc (`id=eq.`, không `in.()`), mọi trường, mỗi mục giữ như KEEP (không `raw`, `src`; `ids`, `maker` chỉ ở doc động cơ, xem partDocOf).
 // `suppliers` = id các NCC của doc (trang kiểm dấu phiên bản riêng các NCC đó). Cỡ doc đã cắt (đo 12/12/2026, mọi NCC): động cơ trung vị
 // 0,4 KB / tối đa 3,9 KB; đầu phát 0,2 / 25 KB; BĐK 0,2 / 11 KB.
 const ONE_PARTS = new Set(["engine", "alternator", "controller"]);
@@ -151,10 +162,12 @@ export function partQueryOf(q) {
   const id = `${part}:${key}`;
   return { part, key, id, qs: `select=id,hash,model:data->model,make:data->make,suppliers:data->suppliers,fields:data->fields&id=eq.${encodeURIComponent(id)}&hash=neq.gone` };
 }
+// Doc ĐỘNG CƠ giữ thêm `ids` + `maker` (man-dong-co-3, Khoa 14/12/2026): tab Tổ máy và mục "tờ hãng có ghi" của Danh mục tách số
+// của hãng / số NCC như màn Thông số động cơ (makerSplit cần id NCC từng mục). Đầu phát / BĐK cắt như cũ.
 export function partDocOf(x, part, key) {
   if (!x || !x.fields || typeof x.fields !== "object") return null;
-  const fields = {};
-  for (const [f, items] of Object.entries(x.fields)) if (Array.isArray(items)) fields[f] = items.map((it) => slim(it));
+  const fields = {}, keep = part === "engine" ? KEEP_SUP : KEEP;
+  for (const [f, items] of Object.entries(x.fields)) if (Array.isArray(items)) fields[f] = items.map((it) => slim(it, keep));
   return { id: x.id, hash: x.hash, part, key, model: x.model ?? null, make: x.make ?? null, suppliers: Array.isArray(x.suppliers) ? x.suppliers : [], fields };
 }
 async function partOf(req, res, q) {
