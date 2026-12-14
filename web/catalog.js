@@ -7078,8 +7078,11 @@
     const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
     const top = L.findIndex((l) => /^\|? ?T[A-Z]*\d+[A-Z]*(?:-\d)? \|? ?(50|60)Hz POWERED BY \S+ SERIES$/.test(l));
     if (top < 0 || L[top - 1] !== "Excellent Power Solution" || L[top + 1] !== "TECHNICAL SPECIFICATIONS") return null;
-    const hm = L[top].match(/^\|? ?(T[A-Z]*\d+[A-Z]*(?:-\d)?) \|? ?(50|60)Hz /), dg = (L[top + 2] || "").match(/^DIESEL GENERATING SET \S+-(50|60)Hz-3Phase$/);
-    if (!dg || dg[1] !== hm[2]) return null;
+    const hm = L[top].match(/^\|? ?(T[A-Z]*\d+[A-Z]*(?:-\d)?) \|? ?(50|60)Hz /), dg = (L[top + 2] || "").match(/^DIESEL GENERATING SET (\S+)-(50|60)Hz-3Phase$/);
+    if (!dg || dg[2] !== hm[2]) return null;
+    // The head line's voltage as printed ("220/127V", "380/220V", "400/230V"): with the frequency, the configuration of the sheet
+    // (westinpower-tan-so, Khoa duyệt 14/12/2026: one set name per frequency AND voltage, TP1100TS 127/220 V ↔ 220/380 V are two).
+    if (/^\d{3}\/\d{3}V$/.test(dg[1])) o.setVolt = dg[1];
     const cell2 = (re, from = 0, to = L.length) => { const hits = L.map((l, k) => k).filter((k) => k >= from && k < to && L[k].startsWith("|") && re.test(cellsOf(L[k])[0])); return hits; };
     const mi = cell2(/^Model$/, top, top + 6);
     if (mi.length !== 1 || cellsOf(L[mi[0]]).length !== 2 || cellsOf(L[mi[0]])[1] !== hm[1]) return null;
@@ -7204,7 +7207,8 @@
     const line = (x.parts && o.setLine) || (o.rows || [])[0] || o.line;
     const engine = isCode(engineCode(o.engine)) ? engineCode(o.engine) : o.engine;
     const rec = { supplierId: s.id, n: t.n, table: ti, title, row: (t.rows || []).indexOf(line), line, header: t.header || [], kind: "engine",
-      model: engine, makes, genset: o.genset, power, freq: o.freq || null, other: null, specs, lines: { header: t.header || [], rows: t.rows || [] } };
+      model: engine, makes, genset: o.genset, power, freq: o.freq || null, other: null, specs, lines: { header: t.header || [], rows: t.rows || [] },
+      ...(o.setVolt ? { setVolt: o.setVolt } : {}) };
     if (!x.parts) return [rec];
     // `also` (fg-wilson): the same sheet's figures at its second frequency, a record of its own (its row is the name's second line, so the
     // genset doc counts both, as a set named in a 50 Hz and a 60 Hz table).
@@ -7213,6 +7217,9 @@
     if (o.also && second < 0) note(null, "tờ trong danh sách SHEET_FORMATS: tần số thứ hai không có dòng tên thứ hai", title);
     return [...partsRecords(x, o, rec, note), ...also];
   }
+  // westinpower-tan-so (Khoa duyệt 14/12/2026): the configuration key of a westinpower sheet, its frequency + the head line's
+  // voltage as a set of numbers ("220/127V" and "127/220V" are one: "60|127/220"); null when the sheet writes none.
+  const setVoltKey = (freq, v) => { const m = String(v || "").match(/^(\d{3})\/(\d{3})V$/); return m && freq ? `${freq}|${[+m[1], +m[2]].sort((a, b) => a - b).join("/")}` : null; };
   // The records of a sheet read with every part (PDF đợt 1, `parts: true` formats; Khoa 12/12/2026 "đủ mọi trường tờ ghi"):
   // as a table row with an engine and an alternator cell (fromSupplier): the engine record keeps the genset + engine figures
   // and names the alternator in `other`; the alternator record (only when the sheet writes an alternator MODEL, and only a
@@ -11806,7 +11813,7 @@
 
   // fuelOf(table, url, line?): { fuel, from, why } or null (the rule of the section "Fuel of a table and of its rows").
   const fuelOf = (t, url, line = null) => fuelFrom(fuelSigns(t, url), line);
-  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, HEADER_VOLTS, V_LISTED_SHEETS, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, gensetKeyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, COLUMN_FIRST, V_SECOND_ENGINE, sheetPick, SHEET_FORMATS, makerAcrossFacts, isPageNo, isSheetNo, KP_OCR_ROWS, kpOcrLine };
+  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, HEADER_VOLTS, V_LISTED_SHEETS, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, gensetKeyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, COLUMN_FIRST, V_SECOND_ENGINE, sheetPick, setVoltKey, SHEET_FORMATS, makerAcrossFacts, isPageNo, isSheetNo, KP_OCR_ROWS, kpOcrLine };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GenbidCatalog = api;
 })(typeof window !== "undefined" ? window : globalThis);
