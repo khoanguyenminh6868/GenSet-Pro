@@ -3289,7 +3289,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const cnPlant = !placed && !madeOut && (origin === "g7" || origin === "g7eu") ? chinaPlantInRow(e, u) : null;
       if (cnPlant) { score -= 600; ruled.push("made"); why.push(`NCC ghi động cơ sản xuất tại Trung Quốc («${cnPlant.cell}»), HSMT đòi ${GROUP_NAME[origin]}`); }
       if (ruled.length && !isNamed) { dropped.push({ e, u, ruled, why, src: srcOf, ...(NORM ? { normSkip } : {}) }); continue; }
-      rows.push({ e, u, a, score, why, comprMet: comprMet && !specFail, offers, rowCtrl, ctlAll, ctlUsed, named: isNamed, maker, ruled, fuelOver, fuelNoLoad, ...(silent60 ? { silent60 } : {}), ...(syncOff ? { syncOff } : {}), ...(hzV?.ask ? { freqAsk: hzV.kind } : {}), ...(altAsk ? { altAsk } : {}), ...(Object.keys(made).length ? { made } : {}), ...(NORM ? { normSkip } : {}) });
+      rows.push({ e, u, a, score, why, comprMet: comprMet && !specFail, clean: !specFail && !specAsk.length, offers, rowCtrl, ctlAll, ctlUsed, named: isNamed, maker, ruled, fuelOver, fuelNoLoad, ...(silent60 ? { silent60 } : {}), ...(syncOff ? { syncOff } : {}), ...(hzV?.ask ? { freqAsk: hzV.kind } : {}), ...(altAsk ? { altAsk } : {}), ...(Object.keys(made).length ? { made } : {}), ...(NORM ? { normSkip } : {}) });
     }
   }
   // The prime output (standby ÷ 1.1 when only that is given), in steps of 5% above the HSMT's size; a row below the
@@ -3705,6 +3705,7 @@ export function catalogMd(cat, cap, hints, opts = {}) {
   };
   const out = [`# Danh mục trong hệ thống${cap ? ` (tổ máy ${cap.value} ${cap.unit}, từ ${bandOf(cap).text})` : ""}${hints.freq ? `, ${hints.freq} Hz` : ""} — code đã xếp sẵn`, "",
     "Thứ tự ưu tiên khi xếp: model động cơ / hãng động cơ HSMT nêu, bộ điều khiển HSMT nêu, động cơ có nhiều thông số có nguồn, rồi mới tới đầu phát; công suất càng sát càng tốt.",
+    ...(datHetOn() && specPointsOn() && (hints.comprReq || hints.wants) && top.length && !top.some((r) => r.clean) ? ["KHÔNG DÒNG ỨNG VIÊN NÀO ĐẠT ĐỦ các mục thông số code đối chiếu (mỗi dòng có mục \"HSMT yêu cầu khác\" hay \"cần xác nhận\" ở \"lý do xếp\"): chọn dòng ít mục nhất, ghi mỗi mục bắt buộc chưa chắc là `unclear` với lý do, không đổi thành `met` khi nguồn không ghi; code ghi một câu ở notes chỉ tới Tìm NCC / tìm trên internet."] : []),
     ...(hints.comprReq && specPointsOn() ? [`HSMT ghi tỉ số nén ${comprReqText(hints.comprReq)}: dòng có số đạt mà không trượt mục nào ở \"lý do xếp\" được xếp trước dòng chưa rõ số. \"lý do xếp\" ghi từng mục đạt / HSMT yêu cầu khác / cần xác nhận.`] : []), "",
     ...(hints.sizeNote ? [hints.sizeNote, ""] : []),
     `## Ứng viên (${top.length} dòng tổ máy, tốt nhất trước)`, ""];
@@ -9007,6 +9008,7 @@ function variantRule(list, dropped = () => {}) {
 }
 export function rankConfigs(result) {
   const out = rankConfigsOf(result);
+  openNotes(result);
   // A configuration dropped here takes its marks with it.
   if ((result.notes || []).some((n) => MARK_NOTE.test(n))) syncMarkNote(result);
   return out;
@@ -9056,6 +9058,45 @@ export function dropNotMet(result) {
   for (const d of all) for (const it of new Set(d.fails.map((f) => f.item.split(":")[0]))) by.set(it, (by.get(it) || 0) + 1);
   const top = [...by].sort((a, b) => b[1] - a[1]).map(([it, n]) => `${it} (${n}/${all.length} cấu hình)`);
   result.message = `Không còn cấu hình nào đạt mọi yêu cầu bắt buộc: đã bỏ ${all.length} cấu hình không đạt; yêu cầu làm trượt: ${top.join(", ")}.`;
+}
+// Chọn cấu hình đạt hết (ai-chon-dat-het, Khoa 14/12/2026 "làm 2,3"; test `ai-chon-dat-het.test.mjs`): mục bắt buộc (không
+// "option") còn "cần xác nhận" của từng cấu hình, đếm như scoreOf (chưa rõ, met chưa kiểm, BĐK chức năng tuỳ chọn, số của NCC
+// khác; "confirm" chứng từ thì không), và yêu cầu bắt buộc chưa có check. (2) Mỗi cấu hình có các mục đó: một dòng gaps
+// OPEN_GAP nêu tên từng mục. (3) Không cấu hình nào sạch: một câu notes OPEN_NOTE nói rõ, chỉ tới Tìm NCC / tìm trên internet.
+// Chạy lại được (rankConfigs gọi nhiều lần): dòng cũ của code bỏ trước khi ghi. Cờ GENBID_DAT_HET ("0" tắt).
+export const datHetOn = () => process.env.GENBID_DAT_HET !== "0";
+export const OPEN_GAP = /^Cần xác nhận \(yêu cầu bắt buộc\): /, OPEN_NOTE = /^Chưa có cấu hình nào chắc chắn đạt mọi yêu cầu bắt buộc/;
+export function openItemsOf(c, reqs = []) {
+  const out = [], seen = new Set(), byItem = new Map(reqs.map((r) => [norm(r.item), r]));
+  for (const x of c.checks || []) {
+    seen.add(norm(x.item));
+    if ((x.level || byItem.get(norm(x.item))?.level) === "option") continue;
+    const ps = x.parts?.length ? x.parts.map((q) => ({ ...q, unverified: q.unverified || x.unverified })) : [x];
+    const open = ps.filter((p) => p.status !== "not_met" && (p.status !== "confirm" || p.ctlOption || p.stdOther) && (p.status !== "met" || p.unverified));
+    if (!open.length) continue;
+    out.push(x.parts?.length && open.length < ps.length ? `${x.item} (${open.map((p) => p.item).join(", ")})` : x.item);
+  }
+  for (const r of reqs) if (r.level !== "option" && !seen.has(norm(r.item)) && !confirmKindOf(r)) out.push(r.item);
+  return [...new Set(out)];
+}
+export function openNotes(result) {
+  const reqs = result.requirements || [], cs = result.configs || [];
+  for (const c of cs) if (c.gaps?.some((g) => OPEN_GAP.test(g))) c.gaps = c.gaps.filter((g) => !OPEN_GAP.test(g));
+  if (result.notes?.some((n) => OPEN_NOTE.test(n))) result.notes = result.notes.filter((n) => !OPEN_NOTE.test(n));
+  if (!datHetOn() || !cs.length) return result;
+  const open = cs.map((c) => openItemsOf(c, reqs));
+  cs.forEach((c, i) => { if (open[i].length) c.gaps = [...(c.gaps || []), `Cần xác nhận (yêu cầu bắt buộc): ${open[i].join("; ")}.`]; });
+  if (open.every((o) => o.length)) {
+    const best = open.reduce((m, o, i) => (o.length < open[m].length ? i : m), 0);
+    // Câu đầu của notes: người xem đọc nó trước các ghi chú khác.
+    result.notes = [`Chưa có cấu hình nào chắc chắn đạt mọi yêu cầu bắt buộc: cấu hình ít mục nhất (#${cs[best].rank ?? best + 1} ${cfgName(cs[best])}) còn ${open[best].length} mục cần xác nhận (${open[best].slice(0, 4).join("; ")}${open[best].length > 4 ? "; …" : ""}). Bấm Tìm NCC trên cấu hình để hỏi thêm nhà cung cấp, hoặc gợi ý lại để tìm trên internet.`, ...(result.notes || [])];
+  }
+  return result;
+}
+// Lời cho agent khi mọi cấu hình còn lại đều có mục bắt buộc cần xác nhận (config-prompt.md bước 2).
+export function openText(result) {
+  if (!datHetOn() || !(result.configs || []).length || !(result.notes || []).some((n) => OPEN_NOTE.test(n))) return "";
+  return "CHƯA CÓ CẤU HÌNH NÀO ĐẠT HẾT mọi yêu cầu bắt buộc (mỗi cấu hình còn mục cần xác nhận, code ghi ở gaps và notes). Thử trước các ứng viên khác của catalog.md đạt đúng các mục đó (\"lý do xếp\" ghi đạt), chạy lại check; không có thì giữ danh sách như vậy, không đổi `unclear` thành `met` khi nguồn không ghi.";
 }
 // Lời của lệnh check cho agent (config-prompt.md bước 2 / bước 4): cấu hình đã bỏ và, khi không còn cấu hình đạt, việc phải làm.
 export function droppedText(result) {
@@ -10392,6 +10433,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === SCRIPT) {
     // Cấu hình không đạt yêu cầu bắt buộc bị bỏ (dropNotMet, Khoa 13/12/2026): agent thay bằng ứng viên khác, hết thì bước 4.
     const dropped = droppedText(result);
     if (dropped) console.log(`\n${dropped}`);
+    const openT = openText(result);
+    if (openT) console.log(`\n${openT}`);
   } else if (cmd === "spec-prep") {
     const id = arg("id"), out = arg("out") || path.join(os.tmpdir(), "genbid-spec", id);
     await specPrep(id, out, (await allDocs("supplier")).map((d) => d.data));
