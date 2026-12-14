@@ -15,6 +15,10 @@ const one = (id, n, over = {}) => { const s = cn(id); return { ...s, specTables:
 // westinpower: bảng tờ cũ n1117 / n1119 / n1121 (cn/ nay giữ bảng tờ đọc lại bằng westinpowerT, PDF đợt 1a 13/12/2026)
 const OLD_W = JSON.parse(fs.readFileSync(new URL("./fixtures/westinpower-to-cu.json", import.meta.url), "utf8")).specTables;
 const oldW = (n) => ({ ...cn("westinpower"), specTables: OLD_W.filter((t) => n == null || t.n === n) });
+// lees-power: bảng tờ cũ "Datasheet: PDF" n1093 / n1100–1118 … (cn/ nay giữ tờ leesLS thay, PDF đợt 3 phần A a3 14/12/2026)
+const OLD_L = JSON.parse(fs.readFileSync(new URL("./fixtures/lees-to-cu.json", import.meta.url), "utf8")).specTables;
+const oldL = (n) => ({ ...cn("lees-power"), specTables: OLD_L.filter((t) => n == null || t.n === n) });
+const hasL = (n, line) => assert.ok(OLD_L.some((t) => t.n === n && t.rows.includes(line)), `lees n${n}: không còn dòng ${line}`);
 const has = (id, n, line) => assert.ok(cn(id).specTables.some((t) => t.n === n && [...(t.header || []), ...t.rows].includes(line)), `${id} n${n}: không còn dòng ${line}`);
 
 test("kubota-japan: '| Frequency | Hz | 50 / 60' (ô đơn vị chen giữa) cho tần số của cả 27 bản ghi (n125: ngoại lệ Khoa 30/11/2026)", () => {
@@ -67,8 +71,8 @@ test("kubota-japan 12 bảng Z482 / D1005 / V1305: hãng Kubota 'tên trang' (11
 });
 
 test("tốc độ có đơn vị: lees '| Rated speed | rpm | 1800' → 60 Hz, westinpower '| Rated rotation speed | r/min | 1500' → 50 Hz", () => {
-  has("lees-power", 1100, "| Rated speed | rpm | 1800");
-  const lees = vert("lees-power");
+  hasL(1100, "| Rated speed | rpm | 1800");
+  const lees = C.fromSupplier(oldL()).filter((o) => o.sheet === "bảng dọc");
   assert.equal(lees.length, 20);
   assert.equal(lees.find((o) => o.n === 1100).freq, 60);
   assert.equal(lees.find((o) => o.n === 1093).freq, 50); // "| Rated speed | rpm | 1500"
@@ -91,7 +95,7 @@ test("không cho tần số: '1500/1800 (50/60Hz)' (pulita n104), bảng không 
   assert.ok(vert("pulita-energy").every((o) => o.freq == null));
   assert.ok(vert("kanpor-fuan").every((o) => o.freq == null));
   // tờ lees n1100 thêm dòng 50 Hz: hai giá trị → trống, note
-  const s = one("lees-power", 1100), t = s.specTables[0];
+  const s = oldL(1100), t = s.specTables[0];
   const notes = [], r = C.fromSupplier({ ...s, specTables: [{ ...t, rows: [...t.rows, "| Frequency | Hz | 50"] }] }, notes);
   assert.equal(r.filter((o) => o.sheet === "bảng dọc")[0].freq, null);
   assert.ok(notes.some((x) => /cả 50 lẫn 60/.test(x.reason)));

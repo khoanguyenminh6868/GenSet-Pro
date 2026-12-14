@@ -6376,6 +6376,10 @@
     { genset: "LSC110S3-E", engine: "QSB3.9-G39", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), soát #1665 (điều phối 14/12/2026)", why: "[lees n1586] tờ compr 17.3:1 ↔ 18: aosif (NCC duy nhất khác ghi, lệch 3,9 %): mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSY18S", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1593] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSY23S3", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1600] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    // a3 (Khoa duyệt 14/12/2026): tờ SAME_READ / tờ thay bảng tờ cũ, cùng luật.
+    { genset: "LSYC3000S3-6", engine: "YC16VTF3750-D32", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), a3 14/12/2026", why: "[lees n1627] tờ compr 16.3:1 ↔ 16.5: pauway-tianjin: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSY22S-6", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), a3 14/12/2026", why: "[lees n1633] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSY28S3-6", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), a3 14/12/2026", why: "[lees n1645] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
   ];
   SHEET_FORMATS.push({ supplierId: "lees-power", format: "leesLS", parts: true, title: /^Datasheet: LS[A-Z]*\d+[A-Z0-9]*(-[0-9A-Z]+)?$/, drop: LEES_DROP });
   SHEET_PICK.leesLS = (lines) => {
@@ -11214,8 +11218,13 @@
     { brand: "ComAp", word: /\bcomap\b/i, models: [
       // "InteliSys Gas" is a model of its own (bdk-ds-4: its datasheet is ComAp's). InteliDrive DCU (Marine / Industrial) is an ENGINE
       // controller, not a genset one: no model of its own, so its datasheet is attached to no model (điều phối 22/11/2026).
+      // comap-tach-doi (Khoa duyệt 14/12/2026, nghiem-thu/manual-comap.md câu 7): InteliGen 500 G2, InteliGen4 200, InteliGen NTC GC và
+      // InteliGen NTC BaseBox là sản phẩm riêng, mỗi cái một khoá; trước đây đọc thành InteliGen 500 / InteliGen 4 / InteliGen NTC (chung
+      // khoá với đời / bản khác). Đứng TRƯỚC luật chung: khoá chung là phần đầu của khoá riêng nên controllersIn bỏ qua nó (found).
+      [/\bInteli\s?Gen[\s-]?(?:(500)[\s-]?(G2)|(4)[\s-]?(200)|(NTC)[\s-]?(GC|Base[\s-]?Box|BB))(?![\w])/gi, (m) => (m[1] ? "InteliGen 500 G2" : m[3] ? "InteliGen4 200" : /^GC$/i.test(m[6]) ? "InteliGen NTC GC" : "InteliGen NTC BaseBox")],
       [/\bInteli\s?(Lite|Gen|Sys|Compact|Drive|Mains|Nano)\s?(NTC|NT|4|500|1000|200|Gas\b)?\s?(?:(?:IL-?NT\s?)?(AMF|MRS)\s?-?(\d{1,2}))?(?![\w])/gi, (m) => ["Inteli" + m[1].replace(/^./, (c) => c.toUpperCase()), m[2] ? (/^(NTC|NT|\d+)$/i.test(m[2]) ? m[2].toUpperCase() : m[2][0].toUpperCase() + m[2].slice(1).toLowerCase()) : "", m[3] ? up(m[3]) + m[4] : ""].filter(Boolean).join(" ")],
-      // ComAp order codes of InteliGen NT / NTC (IG-NT GC, IG-NTC-BB...).
+      // ComAp order codes of InteliGen NT / NTC (IG-NT GC, IG-NTC-BB...). IG-NTC GC / IG-NTC-BB: the two NTC products (comap-tach-doi).
+      [/\bIG-?NTC[\s-]?(GC|BB)(?![\w])/gi, (m) => (/^GC$/i.test(m[1]) ? "InteliGen NTC GC" : "InteliGen NTC BaseBox")],
       [/\bIG-?(NTC?)(?![\w])/gi, (m) => `InteliGen ${m[1].toUpperCase()}`],
       [/\bIL-?NT\s?(AMF|MRS)\s?-?(\d{1,2})(?![\w])/gi, (m) => `InteliLite NT ${up(m[1])}${m[2]}`],
       [/\b(AMF|MRS)\s?-?(20|25|9|8|10|11|15|16|18|19|5)(?![\w])/gi, (m) => `${up(m[1])}${m[2]}`, true]] },
