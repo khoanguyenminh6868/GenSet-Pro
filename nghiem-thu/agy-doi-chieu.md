@@ -1,7 +1,7 @@
 # Đối chiếu 528 model / 210 tài liệu agy tìm được (14/12/2026)
 
 **Kết luận: thiếu thật 144 / 528 model, trong đó 125 làm được ngay, 19 chờ anh trả lời.** Thêm 94 model có trong brochure nhiều model, cần viết bộ đọc.
-So với `main` 14/12 và PR #1665, #1666, #1667, #1680, #1686, #1688. Phần A (đầu phát) đã ở PR nháp #1723.
+So với `main` 14/12 và PR #1665, #1666, #1667, #1680, #1686, #1688. Đã nạp: PR nháp #1723 (đầu phát), #1727 (Deutz, MTU). Xem "Sửa báo cáo" ở cuối.
 
 | Nhóm | Đầu phát | Động cơ | BĐK | Tổng |
 |---|---:|---:|---:|---:|
@@ -36,3 +36,8 @@ FPT 28, Cummins 15, MTU 13, HD Hyundai 12, Baudouin 9, Volvo Penta 9 (số nằm
 - Brochure Baudouin 6M33 (2020): 0 / 8 hàng đọc được, cần sửa `brochureRatings`.
 - yanmar.com (4TNV88-BGGE) trả 403: không truy cập lại. Hai tờ yanmarengines.com chỉ ra 2 dòng thông số, dưới ngưỡng 3.
 - `mtu-rolls-royce`, `kubota-japan`, `yanmar`, `honda-power`, `caterpillar` có vai trò `genset_oem`, không phải hãng động cơ / BĐK: nạp vào có được tính là tờ hãng hay không phải kiểm trước.
+
+## Sửa báo cáo (15/12/2026)
+- **TAL 047 không phải tờ lấy từ hãng.** Trước đó báo "tờ hãng 5676a"; kiểm lại thì tệp trùng sha256 với bản ghaddar.com, leroy-somer.com trả "could not find". URL hãng trong bảng agy không chứng minh tệp tải từ hãng: phải tải lại từ URL đó trước khi nạp.
+- **MTU 20V4000 G44S / G14S / G24S không mâu thuẫn:** ba tờ ở mức "Data Center Continuous Power", không phải standby.
+- **12V1600G11F 673 kWm cũng là mức data center continuous**, 12V2000G26F 709 kWm là "prime power for stationary emergency": không nạp công suất.

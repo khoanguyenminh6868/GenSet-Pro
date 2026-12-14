@@ -1,0 +1,2 @@
+- [x] C5 | Deutz FL912 | Khoa 14/12: nạp tờ hãng thành dòng riêng, giữ dòng NCC; đã làm
+- [ ] C8 | chặn: 5 model TAL 047 | Anh đã chọn lấy số tờ hãng Leroy-Somer cho TAL 047, nhưng em báo nhầm nguồn: tệp agy tải trùng từng byte với bản trên ghaddar.com (nguồn anh không cho dùng), và leroy-somer.com báo không có tờ này. Làm thế nào? | Chưa nạp, giữ số gfe-power; em lấy lại bản leroy-somer.com do archive.org lưu ngày 12/07/2024 (hôm nay bị giới hạn lượt tải) và chỉ nạp nếu đọc được bản đó
