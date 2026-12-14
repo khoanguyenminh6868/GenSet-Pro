@@ -65,7 +65,8 @@ test("westinpower-tan-so: link mâu thuẫn chữ tờ (thư mục 50Hz chứa t
   assert.equal(SD.linkAgrees("westinpower", "https://power-gensets.com/pdf/60Hz/TP/TP220(220%20380V)/TP220LS.pdf", o), null);
   assert.match(SD.linkAgrees("westinpower", "https://power-gensets.com/pdf/60Hz/TP/TP220(127%20220V)/TP220LS.pdf", o), /link 127\/220 V, tờ 380\/220V/);
   assert.equal(SD.linkAgrees("voltgent", "https://x/50Hz/a.pdf", o), null);
-  assert.deepEqual(Object.keys(SD.SHEET_VARIANT), ["westinpower"]);
+  // (+ koten-power: tờ khác tần số, sua-nho-1412-b Khoa duyệt 14/12/2026; khoá của koten chỉ có tần số)
+  assert.deepEqual(Object.keys(SD.SHEET_VARIANT), ["westinpower", "koten-power"]);
   assert.equal(SD.SHEET_VARIANT.westinpower(o), "60|220/380");
   assert.ok(!S.specTables.some((t) => (t.rows || []).includes("DIESEL GENERATING SET 380/220V-60Hz-3Phase") && t.title === "Datasheet: TP220LS"));
 });
