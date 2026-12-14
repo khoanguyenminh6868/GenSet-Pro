@@ -276,3 +276,487 @@ o-nen-dung-tich	jinlongteng-fujian	111	1206A-70TTAG3 JPE275 compr=15.8:1 | ngu�
 o-nen-dung-tich	jinlongteng-fujian	111	1206A-70TTAG3 JPE275 disp=7.01 | nguồn khác: 	một nguồn; giữ + liệt kê
 o-nen-dung-tich	jinlongteng-fujian	111	1206A-70TTAG3 JPE275 cyl=6 | nguồn khác: 	một nguồn; giữ + liệt kê
 o-nen-dung-tich	jinlongteng-fujian	111	4008-30TAG3 JPE1238 compr=13.6:1 | nguồn khác: agg-power:13 depco-power:13.1 fdk-energy:13 kaihua-genset:13 mpmc-powertech:13 pauway-tianjin:13	mâu thuẫn mọi nguồn; BỎ RIÊNG (WEB_DOT6_DROPSPEC): đổi loại ứng viên top 30
+soat-sua	power-hf	123	engine PHF6D []	bỏ bản ghi: G: tên dòng / ô lệch đọc thành mã động cơ (mã thật ở cột khác cùng dòng)
+soat-sua	power-hf	127	engine PHF6113D []	bỏ bản ghi: G: tên dòng / ô lệch đọc thành mã động cơ (mã thật ở cột khác cùng dòng)
+soat-sua	tecgen-fujian	139	engine ZH4102D [TG34RTS]	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	161	engine TGI354S400 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	169	engine Brushless TGI184S30 []	bỏ bản ghi: B: mã động cơ là chữ rác
+soat-sua	tecgen-fujian	174	engine TGI184S25 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	178	engine Stamford S1L2-N1 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	204	engine TGI164S12 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	214	engine DATAKOM DKG-507 [HCI 444FS]	bỏ bản ghi: B: mã bộ điều khiển đọc thành động cơ
+soat-sua	tecgen-fujian	215	engine TGI404S800 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	217	engine TGI224S40 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	249	engine TGI184S32 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	250	engine 1500rpm/min [68dB(A)]	bỏ bản ghi: B: mã động cơ là chữ rác
+soat-sua	tecgen-fujian	253	engine 25kW Prime [Ricardo ZH493D]	bỏ bản ghi: B: mã động cơ là chữ rác
+soat-sua	tecgen-fujian	290	engine TGI184S24 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	352	engine KTA50-G15X []	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	353	engine 4Z2.7-G12 [TG28SDSD6]	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	353	alternator TGI184S16 [TG28SDSD6]	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	365	engine TGI224S45 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	393	engine TGI184S20 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	413	engine KTA50-G15X []	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	435	engine TGI184S30 [TG41WCSD6]	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	437	engine 4Z2.7-G21 [TG28SDSD6]	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	437	alternator TGI184S16 [TG28SDSD6]	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	437	engine TGI184S16 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	438	engine DEIF SGC-420 []	bỏ bản ghi: B: mã bộ điều khiển đọc thành động cơ
+soat-sua	tecgen-fujian	450	engine TGI274S134 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	452	engine Stamford SOL2-M1 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	464	engine TGI224S35 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	476	engine 72db(A) []	bỏ bản ghi: B: mã động cơ là chữ rác
+soat-sua	tecgen-fujian	480	engine DATAKOM DKG-507 [MP-40-4]	bỏ bản ghi: B: mã bộ điều khiển đọc thành động cơ
+soat-sua	tecgen-fujian	521	engine TGI454S1200 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	579	engine DATAKOM DKG-507 [TAL-A42-F]	bỏ bản ghi: B: mã bộ điều khiển đọc thành động cơ
+soat-sua	tecgen-fujian	592	engine Tecgen TGI184S20 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	627	engine 1-2 Years []	bỏ bản ghi: B: mã động cơ là chữ rác
+soat-sua	tecgen-fujian	642	engine TGI184S24 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	643	engine 12M26D1012E201 []	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	655	engine 1103A-33TG2 [TG76PSD6]	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	655	alternator TGI224S55 [TG76PSD6]	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	657	engine 6LTAA8.9-G2 [TG275CS]	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	657	alternator TGI274S200 [TG275CS]	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	678	engine TGI274S160 [6CTAA8.3-G2]	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	702	engine TGI274S160 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	704	engine TGI224S64 [4BTA3.9-G11]	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	707	engine YC6MJ500L-D21 []	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	708	engine TGI274S80 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	715	engine TGI224S40 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	740	engine KTA50-G15X []	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	758	engine TGI184S32 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	761	engine WP13D440E310 []	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	763	engine TGI184S15 [TG21R]	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	763	engine TGI184S18 [TG25R]	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	763	engine TGI184S25 [TG34R]	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	763	engine TGI184S32 [TG44R]	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	763	engine TGI224S34 [TG47R]	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	763	engine TGI224S34 [TG47R]	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	763	engine TGI224S50 [TG69R]	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	763	engine TGI274S80 [TG110R]	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	763	engine TGI274S120 [TG165R]	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	763	engine TGI274S150 [TG206R]	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	763	engine TGI274S160 [TG220R]	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	763	engine TGI274S200 [TG275R]	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	786	engine TGI224S72 [TG100CSD6]	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	829	engine JE493DB-04 []	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	833	engine R6105ZD []	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	833	alternator TGI274S75 []	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	838	engine WP2.3CD25E200 [TGWC-15M]	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	838	alternator TGM-10-4 [TGWC-15M]	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	845	engine WP6D152E200 [TG165WCS]	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	851	engine 1-3 Years []	bỏ bản ghi: B: mã động cơ là chữ rác
+soat-sua	tecgen-fujian	852	engine 6BTA5.9-G2 []	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	875	engine 4M06G50/5 []	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	tecgen-fujian	878	engine TGI224S40 []	bỏ bản ghi: C: mã đầu phát đọc thành động cơ
+soat-sua	tecgen-fujian	899	engine KTA50-G15X []	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	sunkings	220	engine 80-200KW (100-250KVA) [10-80KW (12.5-100KVA)]	bỏ dòng: B: dòng dải công suất ("80-200KW (100-250KVA)") đọc thành tổ máy / động cơ / đầu phát
+soat-sua	sunkings	220	alternator 200-600KW (250-750KVA) [10-80KW (12.5-100KVA)]	bỏ dòng: B: dòng dải công suất ("80-200KW (100-250KVA)") đọc thành tổ máy / động cơ / đầu phát
+soat-sua	sunkings	220	engine 1000-1600KW (1250-2000KVA) [600-1000KW (750-1250KVA)]	bỏ dòng: B: dòng dải công suất ("80-200KW (100-250KVA)") đọc thành tổ máy / động cơ / đầu phát
+soat-sua	sunkings	220	alternator 1600-3000KW (2000-3750KVA) [600-1000KW (750-1250KVA)]	bỏ dòng: B: dòng dải công suất ("80-200KW (100-250KVA)") đọc thành tổ máy / động cơ / đầu phát
+soat-sua	sunkings	230	engine 24V, electric []	bỏ bản ghi: B: mã động cơ là chữ rác
+soat-sua	sunkings	230	engine 254A/hr []	bỏ bản ghi: B: mã động cơ là chữ rác
+soat-sua	sunkings	230	engine 10663m3/h []	bỏ bản ghi: B: mã động cơ là chữ rác
+soat-sua	sunkings	230	engine 76mmHg []	bỏ bản ghi: B: mã động cơ là chữ rác
+soat-sua	sunkings	230	engine 4104m3/h []	bỏ bản ghi: B: mã động cơ là chữ rác
+soat-sua	jlmech-wuhan	123	engine 9D0 [JL-900GF]	bỏ bản ghi: G: tên dòng / ô lệch đọc thành mã động cơ (mã thật ở cột khác cùng dòng)
+soat-sua	conductorjasa	127	engine 6M16G220/5 [BJPS-200-WP 6M16G220/5]	bỏ công suất: D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)
+soat-sua	weichai-heavy-machinery	301	engine CQFJ30J-W# [WP4]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	301	engine CQFJ40J-W# [WP4]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	301	engine CQFJ50J-W# [WP4]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	301	engine CQFJ50J-W# [WP6]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	301	engine CQFJ64J-W# [WP6]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	301	engine CQFJ75J-W# [WP6]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	301	engine CQFJ90J-W# [WP6]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	301	engine CQFJ100J-W# [WP6]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	301	engine CQFJ150J-W# [WP13]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	301	engine CQFJ200J-W# [WP13]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	301	engine CQFJ200J-W# [WP13]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	301	engine CQFJ250J-W# [6M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	301	engine CQFJ300J-W# [6M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	301	engine CQFJ350J-W# [6M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	301	engine CQFJ400J-W# [6M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	301	engine CQFJ400J-W [8WH17]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	301	engine CQFJ450J-W [8WH17]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	301	engine CQFJ550J-W [8WH17]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	301	engine CQFJ650J-W [8WH17]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ12J-W# [WP2.3]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ16J-W# [WP2.3]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ20J-W# [WP2.3]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ24J-W# [WP2.3]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ30J-W# [WP2.3]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ20J-W# [WP2.3]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ30J-W# [WP2.3]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ30J-W# [WP2.3N]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ40J-W# [WP2.3N]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ50J-W# [WP2.3N]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ64J-W# [WP2.3N]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ16J-W# [WP3.2]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ20J-W# [WP3.2]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ24J-W# [WP3.2]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ20J-W# [WP3.2]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ24J-W# [WP3.2]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ30J-W# [WP3.2]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ64J-W# [WP4.1N]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ75J-W# [WP4.1N]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ90J-W# [WP4.1N]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ40J-W# [WP4]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ50J-W# [WP4]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ64J-W# [WP4]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ75J-W# [WP4]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ40J-W# [WP4]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ50J-W# [WP4]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ64J-W# [WP4]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ75J-W# [WP4]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ90J-W# [WP6]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ100J-W# [WP6]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ120J-W# [WP6]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ90J-W# [WP6]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ100J-W# [WP6]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ120J-W# [WP6]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ150J-W# [WD10]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ180J-W# [WD10]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ200J-W# [WD10]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ150J-W# [WD10]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ180J-W# [WD10]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ200J-W# [WD10]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ150J-W# [WP10]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ180J-W# [WP10]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ200J-W# [WP10]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ150J-W# [WP10]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ180J-W# [WP10]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ200J-W# [WP10]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ250J-W# [WD12]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ250J-W# [WD12]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ300J-W# [WP13]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ300J-W# [WP13]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ250J-W# [WP13]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ300J-W# [WP13]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ300J-W# [WP13]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ350J-W# [WP13]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ300J-W# [WP13]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ350J-W# [WP13]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ250J-W# [WP13]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ300J-W# [WP13]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ350J-W# [WP13]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ300J-W# [WP13]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ350J-W# [WP13]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ350J-W# [WP17T]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ400J-W# [WP17T]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ450J-W# [WP17T]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ400J-W# [WP17T]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ450J-W# [WP17T]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ360J-W# [6M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ400J-W# [6M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ450J-W# [6M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ360J-W# [6M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ400J-W# [6M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ450J-W# [6M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ500J-W# [6M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ350J-W# [6M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ400J-W# [6M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ450J-W# [6M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ500J-W# [6M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ500J-W# [6M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ500J-W# [12M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ600J-W# [12M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ630J-W# [12M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ700J-W# [12M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ800J-W# [12M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ900J-W# [12M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ600J-W# [12M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ700J-W# [12M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ800J-W# [12M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ900J-W# [12M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ700J-W# [12M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ800J-W# [12M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ900J-W# [12M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ600J-W# [12M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1000J-W# [12M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1100J-W# [16M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1200J-W# [16M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1300J-W# [16M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1200J-W# [16M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1400J-W# [16M33]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1400J-W# [12M55]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1500J-W# [12M55]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1600J-W# [12M55]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1700J-W# [12M55]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1800J-W# [12M55]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ2000J-W# [12M55]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1500J-W# [12M55]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1800J-W# [12M55]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ2000J-W# [12M55]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ2200J-W# [16M55]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ2500J-W# [16M55]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ2700J-W# [16M55]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ2200J-W# [16M55]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ2700J-W# [16M55]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ250J-W# [X6170]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ300J-W# [X6170]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ300J-W# [X6170]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ250J-W# [X6170]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ350J-W# [X6170]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ400J-W# [X6170]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ300J-W# [X6170]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ400J-W# [X6170]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ400J-W# []	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ400J-W# []	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ450J-W# []	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ500J-W# []	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ450J-W# [6WH17]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ550J-W# [6WH17]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ600J-W# [6WH17]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ500J-W# [6WH17]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ600J-W# [8WH17]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ850J-W# [8WH17]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ700J-W# [8WH17]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ800J-W# [12WH17]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1000J-W# [12WH17]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1200J-W# [12WH17]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1300J-W# [12WH17]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1000J-W# [12WH17]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ500J-WM# [CW6200]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ600J-WM# [CW6200]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ700J-WM# [CW6200]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ550J-WM# [CW6200]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ600J-WM# [6WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ700J-WM# [6WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ700J-WM# [6WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ800J-WM# [6WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ900J-WM# [6WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1000J-WM# [6WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1100J-WM# [6WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ600J-WM# [6WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ700J-WM# [6WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ800J-WM# [6WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ900J-WM# [6WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1000J-WM# [6WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ900J-WM# [8WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1000J-WM# [8WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1100J-WM# [8WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1200J-WM# [8WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1300J-WM# [8WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1400J-WM# [8WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ900J-WM# [8WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1000J-WM# [8WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1100J-WM# [8WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1200J-WM# [8WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1300J-WM# [8WH20]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1300J-WM# [6WH25]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1600J-WM# [6WH25]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1100J-WM# [6WH25]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1500J-WM# [6WH25]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1600J-WM# [8WH25]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1800J-WM# [8WH25]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ2000J-WM# [8WH25]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ2200J-WM# [8WH25]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1600J-WM# [8WH25]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ2000J-WM# [8WH25]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1930-WM# [6WH28]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ2120-WM# [6WH28]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ2330-WM# [6WH28]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ1930-WM# [6WH28]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ2120-WM# [6WH28]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ2580-WM# [8WH28]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ2850-WM# [8WH28]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ3000-WM# [8WH28]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ2580-WM# [8WH28]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ2850-WM# [8WH28]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ2880-WM# [6S3]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ3840-WM# [8S3]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	312	engine CCFJ4300-WM# [9S3]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	316	engine CCFJ24J-W# [WP2.3BF]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	316	engine CCFJ150J-W# [WP13BF]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	316	engine CCFJ300J-W# [WP13BF]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	316	engine CCFJ150J-W# [WP13BF]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	316	engine CCFJ300J-W# [WP13BF]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	316	engine CCFJ350J-W# [6M33BF]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	316	engine CCFJ400J-W# [6M33BF]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	316	engine CCFJ450J-W# [6M33BF]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	316	engine CCFJ500J-W# [6M33BF]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	316	engine CCFJ350J-W# [6M33BF]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	316	engine CCFJ400J-W# [6M33BF]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	316	engine CCFJ450J-W# [6M33BF]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	316	engine CCFJ500J-W# [6M33BF]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	316	engine CCFJ350J-W# [X6170BF]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	316	engine CCFJ400J-W# [X6170BF]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	316	engine CCFJ350J-W# [X6170BF]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	weichai-heavy-machinery	316	engine CCFJ400J-W# [X6170BF]	bỏ trang (không nạp): A: cột Set model đọc thành mã động cơ (bỏ trang như n271 / n283)
+soat-sua	sunkings	320	alternator 60Hz, 1800rpm []	bỏ bản ghi: B: mã đầu phát là chữ rác ("60Hz, 1800rpm")
+soat-sua	sunkings	226	engine 80-200KW (100-250KVA) [10-80KW (12.5-100KVA)]	bỏ dòng: B: dòng dải công suất ("80-200KW (100-250KVA)") đọc thành tổ máy / động cơ / đầu phát
+soat-sua	sunkings	226	alternator 200-600KW (250-750KVA) [10-80KW (12.5-100KVA)]	bỏ dòng: B: dòng dải công suất ("80-200KW (100-250KVA)") đọc thành tổ máy / động cơ / đầu phát
+soat-sua	sunkings	226	engine 1000-1600KW (1250-2000KVA) [600-1000KW (750-1250KVA)]	bỏ dòng: B: dòng dải công suất ("80-200KW (100-250KVA)") đọc thành tổ máy / động cơ / đầu phát
+soat-sua	sunkings	226	alternator 1600-3000KW (2000-3750KVA) [600-1000KW (750-1250KVA)]	bỏ dòng: B: dòng dải công suất ("80-200KW (100-250KVA)") đọc thành tổ máy / động cơ / đầu phát
+soat-sua	jlmech-wuhan	135	engine 9D0 [JL-900GF]	bỏ bản ghi: G: tên dòng / ô lệch đọc thành mã động cơ (mã thật ở cột khác cùng dòng)
+soat-sua	tecgen-fujian	496	alternator DEIF SGC420 []	bỏ bản ghi: B: mã bộ điều khiển đọc thành đầu phát
+soat-sua	tecgen-fujian	574	alternator DEIF SGC-420 []	bỏ bản ghi: B: mã bộ điều khiển đọc thành đầu phát
+soat-sua	tecgen-fujian	244	engine N490D []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	307	engine N490D []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	311	engine JE493DB-04 []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	321	engine YC6MJ500L-D21 []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	340	engine 4BG1-Z []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	426	engine 4BG1-Z [TG28SDS]	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	457	engine 12M26D1012E201 []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	469	engine QC490D []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	474	engine WP2.3D58E201 []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	518	engine KTA50-G15X []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	602	engine R6105ZD []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	602	alternator TGI274S75 []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	617	engine WP13D440E310 []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	638	engine WP13D440E310 []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	661	engine KTA50-G15X []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	689	engine KTA50-G15X []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	691	engine 6BTA5.9-G2 []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	734	engine 4M06G50/5 []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	753	engine 6BTA5.9-G2 []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	778	engine KTA50-G15X []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	787	engine KTA50-G15X []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	788	engine 4M06G50/5 []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	789	engine 4M06G50/5 []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	795	engine R6105ZD []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	795	alternator TGI274S75 []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	797	engine YC6MJ500L-D21 []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	806	engine 6BTA5.9-G2 []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	811	engine 12M26D1012E201 []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	826	engine R6105AZD []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	832	engine KTA50-G15X []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	846	engine JE493DB-04 []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	861	engine WP13D440E310 []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	tecgen-fujian	876	engine 12M26D1012E201 []	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	conductorjasa	127	engine 6M21G500/5 [BJPS-18-WP 6M21G500/5]	bỏ công suất: D: công suất của sản phẩm khác trên trang (lệch > 1,6 lần công suất mọi NCC khác ghi cho cùng mã động cơ)
+soat-sua	superwatt-power	144	engine 4006-23TAG2A [SP825HV11]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	144	engine 4006-23TAG3A [SP900HV11]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	144	engine 4008TAG2A [SP1100HV11]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	144	engine 4012-46TWG2A [SP1375HV11]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	144	engine 4012-46TAG2A [SP1650HV11]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	144	engine 4012-46TAG3A [SP1875HV11]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	144	engine 4016TAG2A [SP2200HV11]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	144	engine 4106-61TRG3 [SP2500HV11]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	145	engine 1506A-E88TAG2 [SP250]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	145	engine 1506A-E88TAG3 [SP275]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	145	engine 1506A-E88TAG5 [SP330]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	145	engine 2206C-E13TAG2 [SP400]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	145	engine 2206C-E13TAG3 [SP450]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	145	engine 2506C-E15TAG1 [SP500]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	145	engine 2506C-E15TAG2 [SP550]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	145	engine 2806C-E18TAG1A [SP650]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	145	engine 2806A-E18TAG2 [SP700]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	145	engine 4006-23TAG2A [SP825]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	145	engine 4006-23TAG3A [SP900]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	145	engine 4008TAG2A [SP1100]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	145	engine 4012-46TWG2A [SP1375]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	145	engine 4012-46TAG2A [SP1650]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	145	engine 4012-46TAG3A [SP1875]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	145	engine 4016TAG2A [SP2200]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	145	engine 4106-61TRG3 [SP2500]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	149	engine 404A-22G1 [SP23]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	149	engine 404D-22TG [SP30]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	149	engine 1104A-44TG1 [SP73]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	149	engine 1104A-44TG2 [SP88]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	149	engine 1104C-44TAG2 [SP100]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	149	engine 1104C-44TAG2 [SP110]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	149	engine 1106A-70TG1 [SP150]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	149	engine 1106A-70TAG2 [SP165]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	149	engine 1106A-70TAG3 [SP200]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	149	engine 1106A-70TAG4 [SP220]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	187	engine 4006-23TAG2A [SP825HV10.5]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	187	engine 4006-23TAG3A [SP900HV10.5]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	187	engine 4008TAG2A [SP1100HV10.5]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	187	engine 4012-46TWG2A [SP1375HV10.5]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	187	engine 4012-46TAG2A [SP1650HV10.5]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	187	engine 4012-46TAG3A [SP1875HV10.5]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	187	engine 4016TAG2A [SP2200HV10.5]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	187	engine 4106-61TRG3 [SP2500HV10.5]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	199	engine 4006-23TAG2A [SP825HV10]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	199	engine 4006-23TAG3A [SP900HV10]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	199	engine 4008TAG2A [SP1100HV10]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	199	engine 4012-46TWG2A [SP1375HV10]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	199	engine 4012-46TAG2A [SP1650HV10]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	199	engine 4012-46TAG3A [SP1875HV10]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	199	engine 4016TAG2A [SP2200HV10]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	199	engine 4106-61TRG3 [SP2500HV10]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	211	engine 4006-23TAG2A [SP825HV6.6]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	211	engine 4006-23TAG3A [SP900HV6.6]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	211	engine 4008TAG2A [SP1100HV6.6]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	211	engine 4012-46TWG2A [SP1375HV6.6]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	211	engine 4012-46TAG2A [SP1650HV6.6]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	211	engine 4012-46TAG3A [SP1875HV6.6]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	211	engine 4016TAG2A [SP2200HV6.6]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	211	engine 4106-61TRG3 [SP2500HV6.6]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	223	engine 4006-23TAG2A [SP825HV6.3]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	223	engine 4006-23TAG3A [SP900HV6.3]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	223	engine 4008TAG2A [SP1100HV6.3]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	223	engine 4012-46TWG2A [SP1375HV6.3]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	223	engine 4012-46TAG2A [SP1650HV6.3]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	223	engine 4012-46TAG3A [SP1875HV6.3]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	223	engine 4016TAG2A [SP2200HV6.3]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	superwatt-power	223	engine 4106-61TRG3 [SP2500HV6.3]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	tecgen-fujian	568	engine 4Z2.3-G12 [TG22SDD6]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	tecgen-fujian	568	alternator TGI184S16 [TG22SDD6]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	tecgen-fujian	568	engine 4Z2.7-G12 [TG22SDSD6]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	tecgen-fujian	568	alternator TGI184S16 [TG22SDSD6]	mức rated → standby: F: "Standy Power" = standby
+soat-sua	meao-jiangsu	104	engine NTAA855-G7A [MP-320GF]	mức rated → standby: F: số ở cột 备用功率 (主用 ghi NA)
+soat-sua	meao-jiangsu	104	alternator HCI444F [MP-320GF]	mức rated → standby: F: số ở cột 备用功率 (主用 ghi NA)
+soat-sua	meao-jiangsu	104	engine KTA19-G8 [MP-480GF]	mức rated → standby: F: số ở cột 备用功率 (主用 ghi NA)
+soat-sua	meao-jiangsu	104	alternator HCI544E [MP-480GF]	mức rated → standby: F: số ở cột 备用功率 (主用 ghi NA)
+soat-sua	meao-jiangsu	104	engine KTAA19-G6A [MP-500GF]	mức rated → standby: F: số ở cột 备用功率 (主用 ghi NA)
+soat-sua	meao-jiangsu	104	alternator HCI544F [MP-500GF]	mức rated → standby: F: số ở cột 备用功率 (主用 ghi NA)
+soat-sua	meao-jiangsu	104	engine KTA38-G9 [MP-900GF]	mức rated → standby: F: số ở cột 备用功率 (主用 ghi NA)
+soat-sua	meao-jiangsu	104	alternator HCI634K [MP-900GF]	mức rated → standby: F: số ở cột 备用功率 (主用 ghi NA)
+soat-sua	huayuan-weifang	117	engine 395D [HY 15GF]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	117	engine 495D [HY 20GF]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	117	engine K4100D [HY 24GF]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	117	engine K4100ZD [HY 30GF]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	117	engine R4105D [HY 40GF]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	117	engine R4105ZD [HY 50GF]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	117	engine R6105AZD [HY 75GF]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	117	engine R6105AZLD [HY 100GF]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	117	engine R6105IZLD [HY 120GF]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	117	engine R6113ZLD [HY 150GF]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	117	engine 6126ZLD3 [HY 180GF]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	117	engine 6126ZLD4 [HY 200GF]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	117	engine G128ZLD1 [HY 250S]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	117	engine 12V135AZD [HY 300S]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	117	engine 12V135AZLD [HY 350S]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	117	engine 12V135BZLD [HY 400S]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	117	engine 12V135BZLD-2 [HY 450S]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	117	engine 12V135BZLD-1 [HY 500S]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	119	engine 495D [HY 15GF]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	119	engine 6126ZLD4 [HY 200GF]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	121	engine 6190ZLD [HY 500J]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	121	engine Z8V190 [HY 550J]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	121	engine 8190ZLC [HY 700J]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	121	engine Z12V190D [HY 800J]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	121	engine Z12V190BD7 [HY 900J]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	121	engine A12V190ZL [HY 1000J]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	121	engine H12V190ZL [HY 1500J]	mức rated → prime: F: "主要功率" = prime
+soat-sua	huayuan-weifang	121	engine H16V190ZL [HY 2000J]	mức rated → prime: F: "主要功率" = prime
+soat-sua	tecgen-fujian	145	engine YCD4V12D-35 [TG25YC]	bỏ ô disp: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — liangzi-yangzhou: 3.259
+soat-sua	tecgen-fujian	151	engine 3TNV88-GGE [TG14AYS]	bỏ ô disp: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — comappower, genlitec, jet-power: 1.642; voltgent: 1.6
+soat-sua	tecgen-fujian	229	engine N490D [TG23QCS]	bỏ ô disp: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — bdadl-shanghai, fukangsi-yangzhou: 4.33
+soat-sua	tecgen-fujian	257	engine YC6B210L-D20 [TG165YCSD6]	bỏ ô disp: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — jianghao-genset, waeta-fujian: 7.25; mpmc-powertech, powerzoo: 6.87
+soat-sua	tecgen-fujian	345	engine YC4A140L-D25 [TG110YCS]	bỏ ô disp: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — fdk-energy, keypower, powerzoo +1 NCC: 4.75; hanyang-weifang, waeta-fujian: 4.84
+soat-sua	tecgen-fujian	380	engine 4Z3.0-G11 [TG28SDS]	bỏ ô disp: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — genlitec, koten-power, landtop-fuzhou +6 NCC: 3
+soat-sua	tecgen-fujian	479	engine WP10D238E200 [TG254WCS]	bỏ ô disp: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — aosif, astra-fuan, fukangsi-yangzhou: 9.7; bdadl-shanghai, depco-power, fdk-energy +11 NCC: 9.726; haifeng-taizhou, waeta-fujian: 9.73; huipu-power: 9.72
+soat-sua	tecgen-fujian	511	engine YC6B205L-D20 [TG165YCS]	bỏ ô disp: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — astra-fuan, liangzi-yangzhou, waeta-fujian: 7.25; bdadl-shanghai, fdk-energy, fukangsi-yangzhou +8 NCC: 6.87; frs-shenyang, mpmc-powertech: 6.871
+soat-sua	tecgen-fujian	528	engine JE493DB-04 [TG21JIS]	bỏ ô disp: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — jet-power, powerzoo, waeta-fujian: 2.771; wintpower: 2.8
+soat-sua	tecgen-fujian	558	engine QSZ13-G10 [TG550CS]	bỏ ô disp: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — aosif, bdadl-shanghai, genlitec +9 NCC: 13
+soat-sua	tecgen-fujian	587	engine YCD4V12D-35 [TG25YC]	bỏ ô disp: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — liangzi-yangzhou: 3.259
+soat-sua	tecgen-fujian	651	engine KTA38-G9 [TG1238C]	bỏ ô cyl: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — aoke-yangzhou, aosif, bdadl-shanghai +40 NCC: 12
+soat-sua	tecgen-fujian	660	engine SC13E550D2 [TG440SDS]	bỏ ô disp: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — fdk-energy, genlitec, pauway-tianjin +2 NCC: 12.8; genlitec: 12.82
+soat-sua	tecgen-fujian	662	engine ZH4105D [TG44NS]	bỏ ô disp: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — landtop-fuzhou: 4.15
+soat-sua	tecgen-fujian	697	engine 4BTA3.9-G2 [TG66C]	bỏ ô disp: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — acepow-fuan: 4.92; aoke-yangzhou, aosif, comappower +24 NCC: 3.9; bdadl-shanghai, fukangsi-yangzhou, liangzi-yangzhou +2 NCC: 3.92
+soat-sua	tecgen-fujian	742	engine ZH4105D [TG47NS]	bỏ ô disp: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — landtop-fuzhou: 4.15
+soat-sua	tecgen-fujian	804	engine 1106A-70TG1 [TG99PSD6]	bỏ ô cyl: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — agg-power, aoke-yangzhou, bdadl-shanghai +40 NCC: 6
+soat-sua	sunkings	316	engine 1706A-E93TAG2 [SPF358]	bỏ ô disp: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — depco-power, jet-power, jiuan-power +2 NCC: 9.29; genlitec, jinlongteng-fujian, waeta-fujian: 9.3
+soat-sua	jlmech-wuhan	110	engine TAD1351GE [JL-220GF]	bỏ ô disp: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — bdadl-shanghai, frs-shenyang, fukangsi-yangzhou +9 NCC: 12.78
+soat-sua	pulita-energy	105	engine H16V190ZLT-2 [PLC-1000GF]	bỏ ô disp: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — jichai: 97.53
+soat-sua	chenxing-weifang	166	engine SC4H115D2 [75GF]	bỏ ô compr: C2 (Khoa duyệt 14/12): mâu thuẫn mọi nguồn khác — 5 NCC: 17.3
+soat-sua	huipu-power	108	engine SC13G355D2 [HP-S240]	bỏ ô disp: E: 1288 (L) ↔ 24 NCC khác 12,88 / 12,9
+soat-sua	jlmech-wuhan	139	engine 12M33D1240E310 [JL-1100GF]	bỏ ô disp: E: 392 ↔ 17 NCC khác 39,2
+soat-giu	sunkings	417	alternator SHX750 [SHX750]	giữ: trang một máy ghi rõ prime 600/750, standby 760/950 (tỉ số 1,27; kVA/kW 0,8): câu W2
+soat-giu	ronsun-power	151,155	engine Series-120D, Series-300 []	giữ: "Series-…" không phải mã động cơ nhưng bản ghi đã có ở main: không làm mất dữ liệu cũ
+soat-giu	tecgen-fujian	242	engine YND490D [TG25YDSD6]	giữ, chờ Khoa: dung tích 2.54L nay mâu thuẫn mọi nguồn (lees-power đổi ở #1665): câu W1
+soat-giu	jlmech-wuhan	110	engine TAD1350GE [JL-400GF]	giữ: 400 kW / 500 kVA lệch 1,76 lần trung vị NCC khác nhưng đúng tên máy, một dòng nguyên văn
+soat-giu	simpson-power / tecgen-fujian	136 / 623	engine GX390… / 404D-22G []	giữ: trang ghi kVA = kW (máy một pha) nguyên văn

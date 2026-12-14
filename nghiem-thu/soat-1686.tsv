@@ -1,0 +1,127 @@
+loai	n	model	dong_co	prime_kW/kVA	standby_kW/kVA	cyl	disp	gov	luot_khop_cong_suat(A/B/D)	luot_khop_ma_dong_co	luot_khop_cyl	luot_khop_disp	luot_khop_gov	vat_ly	doi_chieu_anh
+moi	4016	KC313D5	6LTAA9.5-G1	250/313	280/350	6	9.5	Electronic	ABD	3	6	3	6	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Cummins 50Hz tr.3)
+moi	4016	KC375D5	KTA19-G2	300/375	320/400	6		Electronic	ABD	3	6	0	6	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Cummins 50Hz tr.3)
+moi	4017	KS80D5	4HT4.3-G23	64/80	70/88	4		Electronic	ABD	3	3	0	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (SDEC 50Hz tr.1–2)
+moi	4017	KS1125D5	6WTAA35-G310	900/1125	990/1238	6	35.1	ECU	ABD	2	3	3	3	dung tích/xi lanh 5.85 L ngoài 0,3–4	khớp (SDEC 50Hz tr.1–2)
+moi	4018	KP28D5	404D-22TG	22/28	24/30	4	2.216		ABD	3	3	3	0	prime kW/kVA=0.786	khớp (Perkins 50Hz tr.1–2)
+moi	4018	KP60D5	1103A-33TG2	48/60	53/66	3		Mechanical	ABD	3	3	0	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Perkins 50Hz tr.1–2)
+moi	4018	KP65D5	1104A-44TG1	52/65	58/72	4			ABD	3	3	0	0	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Perkins 50Hz tr.1–2)
+moi	4018	KP45D5	1103A-33TG1	36/45	40/50	3		Mechanical	ABD	3	3	0	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Perkins 50Hz tr.1–2)
+moi	4018	KP300D5	1706A-E93TAG1	240/300	264/330	6	9.29	ECU	ABD	3	3	3	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Perkins 50Hz tr.1–2)
+moi	4018	KP450D5	2506C-E15TAG1	360/450	400/500	6		ECU	ABD	2	3	0	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Perkins 50Hz tr.1–2)
+moi	4018	KP500D5	2506C-E15TAG2	400/500	440/550	6		ECU	ABD	2	3	0	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Perkins 50Hz tr.1–2)
+moi	4018	KP800D5	4006-23TAG3A	640/800	704/880	6	22.921	Electronic	ABD	3	3	3	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Perkins 50Hz tr.1–2)
+moi	4018	KP1025D5	4008TAG2A	820/1025	900/1125	8	30.561	Electronic	ABD	3	3	3	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Perkins 50Hz tr.1–2)
+moi	4019	KS75D6	4ZTAA4.1-G21	60/75	66/83	4		Electronic	ABD	3	2	0	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (SDEC 60Hz tr.1–2)
+moi	4019	KS350D6	6ETAA11.8-G21	280/350	308/385	6		Electronic	AD	2	2	0	2	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (SDEC 60Hz tr.1–2)
+moi	4020	KC320D6	6LTAA9.5-G1	256/320	280/350	6		Electronic	ABD	2	3	0	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Cummins 60Hz tr.2–4)
+moi	4020	KC450D6	QSZ13-G7	360/450	396/495	6	13	ECU	ABD	3	3	3	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Cummins 60Hz tr.2–4)
+moi	4020	KC475D6	QSZ13-G5	380/475	418/523	6	13	ECU	ABD	3	3	3	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Cummins 60Hz tr.2–4)
+moi	4020	KC588D6	KTAA19-G5	470/588	550/688	6		Electronic	ABD	3	3	0	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Cummins 60Hz tr.2–4)
+moi	4020	KC1200D6	QSK38-G5	960/1200	1056/1320	12		ECU	BD	2	2	0	2	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Cummins 60Hz tr.2–4)
+moi	4021	KR50D6	N4100ZDS-42	40/50	44/55				ABD	3	0	0	0	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Kofo 60Hz tr.1)
+moi	4022	KP30D6	404D-22TG	24/30	26/33	4	2.216		ABD	3	3	3	0	standby kW/kVA=0.788	khớp (Perkins 60Hz tr.1–2)
+moi	4022	KP54D6	1103A-33TG1	43/54	48/60	3	3.3	Mechanical	ABD	3	3	3	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Perkins 60Hz tr.1–2)
+moi	4022	KDP-500	2506C-E15TAG1	400/500	440/550	6		ECU	ABD	2	3	0	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Perkins 60Hz tr.1–2)
+moi	4022	KDP-750	4006-23TAG2A	600/750	660/825	6	22.91	Electronic	ABD	3	3	3	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Perkins 60Hz tr.1–2)
+moi	4022	KDP-850	4006-23TAG3A	680/850	748/935	6	22.91	Electronic	ABD	3	3	3	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Perkins 60Hz tr.1–2)
+moi	4022	KDP-1000	4008TAG2	800/1000	880/1100	8	30.561	Electronic	ABD	3	3	3	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Perkins 60Hz tr.1–2)
+moi	4022	KDP-1250	4012-46TWG2A	1000/1250	1100/1375	12	45.842	Electronic	ABD	3	3	3	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Perkins 60Hz tr.1–2)
+moi	4022	KDP-1500	4012-46TAG2A	1200/1500	1320/1650	12	45.842	Electronic	A	1	1	1	1	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Perkins 60Hz tr.1–2)
+moi	4022	KDP-1700	4012-46TAG3A	1360/1700	1500/1875	12	45.842	Electronic	ABD	3	3	3	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Perkins 60Hz tr.1–2)
+moi	4022	KDP-290	1506A-E88TAG3	232/290	256/320	6	8.8	Electronic	ABD	3	3	3	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Perkins 60Hz tr.1–2)
+moi	4022	KDP-400	2206C-E13TAG2	320/400	352/440	6		ECU	ABD	2	3	0	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Perkins 60Hz tr.1–2)
+moi	4023	KB900D5	8M33G1000/5	720/900	792/990	V8	26.14	Electronic	ABD	3	3	3	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Baudouin 50Hz tr.2)
+moi	4023	KB1000D5	8M33G1100/5	800/1000	880/1100	V8	26.14	ECU	ABD	3	3	3	3	đạt: kW≈0,8·kVA, standby≥prime, kVA=số trong mã, kW prime ≤ công suất động cơ	khớp (Baudouin 50Hz tr.2)
+moi	4024	KF20D6	4DW81-28D	16/20	17.6/22	4	2.27	Mechanical	-	0	0	0	0	disp 2.27 ≠ NCC khác 2.16×3; tờ đơn: nhãn 3 lượt, nòng 85 × hành trình 100 × 4 = 2,27 L	khớp (tờ KF20D6)
+them-o	4003	KW50D5	WP2.3D48E200			4		Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4003	KW80D5	WP4.1D80E200			4		Electronic	A1B1	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4003	KW100D5	WP4.1D100E200			4		Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4003	KW125D5	WP6D132E200			6	6.75	Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4003	KW150D5	WP6D152E200			6	6.75	Electronic	A1B1	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4003	KW200D5	WP10D200E200			6	9.7	Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4003	KW225D5	WP10D238E200			6		Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4003	KW250D5	WP10D264E200			6	9.72	Electronic	A1D1	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4003	KW400D5	WP13D385E200			6	12.54	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4003	KW440D5	WP13D440E310			6	12.54	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4003	KW625D5	6M33D633E200			6	19.6	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4003	KW750D5	6M33D725E310			6	19.6	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4003	KW900D5	8M33D890E200			V8	26.14	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4003	KW1000D5	8M33D975E310			V8	26.14		A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2		ô cũ y nguyên; đúng cột	—
+them-o	4003	KW1125D5	12M33D1108E200			V12	39.2	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4003	KW1250D5	12M33D1210E200			V12	39.2	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4004	KW45D6	WP2.3D47E201					Electronic	A1B1	khớp (mã chính xác ≥2 lượt)			≥2	ô cũ y nguyên; đúng cột	—
+them-o	4004	KW63D6	WP4.1D80E201			4		Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4004	KW113D6	WP4.1D115E201			4		Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4004	KW125D6	WP6D132E201			6	6.75	Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4004	KW150D6	WP6D158E201			6	6.75	Electronic	A1B1	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4004	KW200D6	WP10D200E201			6		Electronic	B1D1	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4004	KW250D6	WP10D264E201			6	9.72	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4004	KW350D6	WP10D360E201			6		Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4004	KW750D6	6M33D740E311			6	19.6	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4005	KB135D5	6M11G150/5			6	6.75	Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4005	KB150D5	6M11G165/5			6	6.75	Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4005	KB200D5	6M16G220/5			6	9.72	Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4005	KB250D5	6M16G275/5			6	9.72	Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4005	KB320D5	6M16G350/5			6	9.72	Electronic	A2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4005	KB375D5	6M21G400/5			6	12.54	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4005	KB450D5	6M21G500/5			6	12.54	ECU	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4005	KB500D5	6M21G550/5			6	12.54	ECU	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4005	KB650D5	6M33G715/5			6	19.6	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4005	KB750D5	6M33G825/5			6	19.6	ECU	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4005	KB1125D5	12M33G1250/5			V12	39.2	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4005	KB1250D5	12M33G1400/5			V12	39.2	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4005	KB1375D5	12M33G1500/5			V12	39.2	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4005	KB1500D5	12M33G1650/5			V12	39.2	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4006	KB45D6	4M06G41/6			4		Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4006	KB53D6	4M06G50/6			4		Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4006	KB125D6	6M11G110/6			6	6.75	Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4006	KB150D6	6M11G135/6			6	6.75	Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4006	KB200D6	6M11G176/6			6		Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4006	KB250D6	6M16G220/6			6	9.72	Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4006	KB350D6	6M16G308/6			6	9.72	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4006	KB375D6	6M21G330/6			6	12.54	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4006	KB438D6	6M21G390/6			6	12.54	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4006	KB450D6	6M21G400/6			6	12.54	ECU	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4006	KB500D6	6M21G460/6			6	12.54	ECU	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4006	KB650D6	6M33G575/6			6	19.6	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4006	KB688D6	6M33G600/6			6	19.6	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4006	KB750D6	6M33G660/6			6	19.6	ECU	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4006	KB900D6	8M33G800/6			V8	26.14	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4006	KB1000D6	8M33G900/6			V8		ECU	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4006	KB1250D6	12M33G1100/6			V12	39.2	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4006	KB1365D6	12M33G1200/6			V12	39.2	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4006	KB1470D6	12M33G1300/6			V12	39.2	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS69D5	4ZTAA4.1-G21			4	4.1	Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS75D5	4ZTAA4.1-G31			4	4.1	ECU	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS125D5	4HTAA4.3-G22			4		Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS150D5	6HTAA6.5-G22			6	6.5	Electronic	B1D1	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS180D5	6HTAA6.5-G23			6	6.5	Electronic	B1D1	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS200D5	6DTAA8.9-G21			6		Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS225D5	6DTAA8.9-G24			6		Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS250D5	6DTAA8.9-G23			6		Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS350D5	6ETAA11.8-G21			6	11.8	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS375D5	6ETAA12.8-G22			6	12.8	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS400D5	6ETAA12.8-G21			6	12.8	Electronic	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS450D5	6ETAA12.8-G31			6		ECU	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS500D5	6ETAA12.8-G310			6	12.8	ECU	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS550D5	6KTAA25-G310			6		ECU	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS625D5	6KTAA25-G39			6	25.2	ECU	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS675D5	6KTAA25-G38			6	25.2	ECU	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS750D5	6KTAA25-G32			6	25.2	ECU	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS800D5	6KTAA25-G31			6	25.2	ECU	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS900D5	6KTAA25-G320			6	25.2	ECU	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4007	KS1250D5	6WTAA35-G311			6	35.1	ECU	A2B2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4008	KS125D6	4HTAA4.3-G22			4		Electronic	A1D1	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4008	KS225D6	6DTAA8.9-G21			6		Electronic	A2D2	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4008	KS250D6	6DTAA8.9-G24			6		Electronic	A2D2	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4008	KS275D6	6DTAA8.9-G23			6		Electronic	A2D2	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4008	KS550D6	6KTAA25-G311			6	25.2	ECU	A2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4008	KS600D6	6KTAA25-G310			6		ECU	A2D2	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4008	KS700D6	6KTAA25-G39			6	25.2	ECU	A2D2	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4013	KF20D5	4DW91-29D			4		Mechanical	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4013	KF25D5	4DW92-35D			4		Mechanical	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—
+them-o	4013	KF30D5	4DW92-39D			4	2.54	Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4013	KF40D5	4DX21-53D			4	3.86		A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2	≥2		ô cũ y nguyên; đúng cột	—
+them-o	4013	KF50D5	4DX22-65D			4	3.86	Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2	≥2	≥2	ô cũ y nguyên; đúng cột	—
+them-o	4013	KF60D5	4DX23-78D			4		Electronic	A1B1D1	khớp (mã chính xác ≥2 lượt)	≥2		≥2	ô cũ y nguyên; đúng cột	—

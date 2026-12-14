@@ -1,0 +1,29 @@
+ncc	n_cu	n_moi_nhanh_cao	url_khop	bang_cu_dong	bang_moi_dong	dong_mat	dong_them	ban_ghi_cu	ban_ghi_moi_doc_bo_doc	o_mat	o_khac	o_them	ket_luan	ly_do
+weichai-power	102	143 (g2)	có	3	3	0	0	2	2	0	0	0	không đổi	bảng mới trùng nguyên dòng bảng cũ; lượt cào xoá tệp nguồn (trang trùng) — không phải đổi bố cục
+weichai-power	107	326 (g2)	có	13	13	0	0	12	12	0	0	0	không đổi	trùng nguyên dòng
+weichai-power	108	327 (g2)	có	9	9	0	0	8	8	0	0	0	không đổi	trùng nguyên dòng
+weichai-power	109	328 (g2)	có	15	15	0	0	14	14	0	0	0	không đổi	trùng nguyên dòng
+weichai-power	110	329 (g2)	có	11	11	0	0	10	10	0	0	0	không đổi	trùng nguyên dòng
+weichai-power	111	330 (g2)	có	3	3	0	0	2	2	0	0	0	không đổi	trùng nguyên dòng
+weichai-power	112	331 (g2)	có	6	6	0	0	5	5	0	0	0	không đổi	trùng nguyên dòng
+weichai-power	113	332 (g2)	có	9	9	0	0	8	8	0	0	0	không đổi	trùng nguyên dòng
+weichai-power	114	333 (g2)	có	7	7	0	0	6	6	0	0	0	không đổi	trùng nguyên dòng
+weichai-power	115	334 (g2)	có	8	7	8	7	6	6	0	0	15	không đổi	bản CŨ lệch cột (tiêu đề hụt "Genset Model", ô trôi), bản mới thẳng; 15 ô thêm (gov / emission / bore / cyl / speed) đều đã có ở n233 (/subsidiary/…/non-road/, #1666) cùng model; lượt cào không lưu tệp nguồn n334 (trùng n233) nên không có chữ để thay
+weichai-power	116	335 (g2)	có	6	6	0	0	5	5	0	0	0	không đổi	trùng nguyên dòng
+weichai-power	117	336 (g2)	có	6	6	0	0	5	5	0	0	0	không đổi	trùng nguyên dòng
+weichai-power	118	337 (g2)	có	5	5	0	0	4	4	0	0	0	không đổi	trùng nguyên dòng
+weichai-power	119	338 (g2)	có	5	5	0	0	4	4	0	0	0	không đổi	trùng nguyên dòng
+jlmech-wuhan	104	139 (g3)	có	42	42	0	0	40	40	0	0	0	không đổi	trùng nguyên dòng (ngoại lệ fixspec / dropspec theo dòng của Khoa vẫn khớp)
+astra-fuan	145	119 (g4)	có	12	12	1	1	1	1	0	3	0	giữ cũ, liệt kê	cùng model AS375W / WP12D353E200; NCC ĐỔI số: "Standby Power (kW/kVA) | 300/375" (cũ, 28/10) ↔ "275/344" (mới, 13/12); bản mới thêm hãng Weichai (tên trang "WP12D353E200 … WEICHAI")
+supermaly	101	101 (g9) → n200	có	47	52	10	15	6	6	2	0	14	thêm n200, giữ n101	bố cục mới: khối SC700GFK hai cặp "nhãn：giá trị" một hàng; bộ đọc chung 4 bản ghi (mất tổ máy chính), bộ đọc mới 6; mất "Noise(LP1m): 100dB（A）" của SC700GFK (trang mới không in)
+supermaly	102	144 (g9) → n201	có	77	81	11	15	12	12	2	0	12	thêm n201, giữ n102	như n101; mất noise của SW275GFK
+supermaly	103	138 (g9) → n202	có	77	81	11	15	12	12	2	0	12	thêm n202, giữ n103	như n101; mất noise của SS350GFS
+supermaly	104	105 (g9) → n203	có	78	81	12	15	12	12	2	0	12	thêm n203, giữ n104	như n101; mất noise của SN400GFK
+supermaly	105	133 (g9) → n204	có	47	51	11	15	6	6	2	0	14	thêm n204, giữ n105	như n101; mất noise của SY500GFS
+supermaly	106	131 (g9) → n205	có	77	81	11	15	12	12	2	0	12	thêm n205, giữ n106	như n101; mất noise của SW500GFS
+supermaly	107	169 (g9)	có	24	14	24	14	0	0	0	0	0	không đổi	0 bản ghi cả hai bản (SP28GFS / 1103A-33G / BC184FS: "hai model tổ máy", test bang-doc-1); bản mới mất Noise + "Bore*Stroke: 951mm*1029mm", thêm "Compression Ratio:19.25 : 1"
+weichai-heavy-machinery	120	115 (g7) → n334	có	4	5	4	5	6	4	24	0	8	thêm n334, giữ n120 (chờ Khoa)	bản CŨ lệch cột: 6 bản ghi rác (động cơ "WPGC2000B3" = mã tổ máy, đầu phát "6WH25LD1800-1" = mã động cơ); bản mới thẳng cột: 4 động cơ 6WH25LD… đúng ô 发动机型号, dung tích 97 L; công suất cột 持续功率 không đọc (như #1667)
+weichai-heavy-machinery	121	117 (g7) → n335	có	4	5	4	5	6	4	24	0	8	thêm n335, giữ n121 (chờ Khoa)	như n120 (8WH25LD…, 129.5 L)
+welland-power	101	101 (g9)	có	322	323	1	2	594	596	2	0	10	giữ cũ	bản mới để TRỐNG ô ESP của 53WP0850A02 ("| 53WP0850A02 | | 3 | 50 | …", cũ 846): mất ô; dòng mới 53WC1675B01 lấy qua n104
+welland-power	102	102 (g9)	có	149	149	1	1	0	2	0	0	8	giữ cũ	chỉ khác ô ESP 846 → trống (như n101); không có gì mới
+welland-power	104	104 (g9)	có	35	36	12	13	0	2	0	0	10	THAY bằng bản mới	tệp nguồn chỉ thêm 1 dòng 53WC1675B01 (KTA50GS8 / LSA50.2L8, 1650 kVA ESP); 12 dòng cũ nằm trong "header" nay vào rows (cùng chữ); 0 ô cũ mất
