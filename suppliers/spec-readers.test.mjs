@@ -24,6 +24,7 @@ const isFile = (p) => { try { return fs.statSync(p).isFile(); } catch { return f
 
 // Tệp trong bao đóng nhưng KHÔNG quyết nội dung bản chuẩn: sửa chúng không đổi dấu. Mỗi tệp một lý do.
 const SKIP = {
+  "suppliers/spec-wants.mjs": "điểm thông số chuẩn ở bước chọn ứng viên (diem-thong-so-chuan); dựng bản chuẩn không gọi",
   "suppliers/crawl-specs.mjs": "config-bot nạp để đọc trang web của agent (htmlToText); dựng bản chuẩn không gọi",
   "suppliers/reqcodes.mjs": "mã yêu cầu HSMT; chỉ chạy lúc nạp để lập bảng mã, dựng bản chuẩn không gọi",
   "suppliers/api-budget.mjs": "tiền API của lượt agent",
