@@ -323,6 +323,7 @@ spec-diff	longkai-power	1074	QSL8.9-G2	bore	bỏ	114*135	114×135 mm	∅
 spec-diff	longkai-power	1082	NTA855-G2	bore	bỏ	125*147	125×147 mm	∅
 spec-diff	maverick-generators	1004	engine 4DX23-78D AGF-66S	power	đổi	| • Complete protection functions and safety labels | AGF-69/S | 60 | 48 | 66 | 53	∅	prime 60 kVA / 48 kW (standby không nạp); spec-diff ghi MẤT + THÊM do dòng của bản ghi 0 → 2, mọi spec giữ nguyên
 spec-diff	maverick-generators	1004	alternator WR224E16 AGF-66S	power	đổi	| • Complete protection functions and safety labels | AGF-69/S | 60 | 48 | 66 | 53	∅	prime 60 kVA / 48 kW (standby không nạp); spec-diff ghi MẤT + THÊM do dòng của bản ghi 0 → 2, mọi spec giữ nguyên
+spec-diff	fdk-energy	1088	engine 1106A-70TAG2 FDK-P165/H1	compr	bỏ	| Compression Ratio | 6:1	6	∅ (Khoa 14/12/2026, FDK_COMPR_DROP; 20+ NCC ghi 16 / 17 / 18.2)
 genlitec-bang-cu	genlitec	1001	alternator S274G120 GPC150S5	compr,cyl,disp	mất ở #1648	elecv,cyl,asp,cooling,gov,bore,compr,speed,disp,avr		đúng: số động cơ chuyển sang bản ghi động cơ (bộ đọc cũ gán chéo vai); bản ghi động cơ cùng tờ có số
 genlitec-bang-cu	genlitec	1002	alternator S184G20 GPC25S5	compr,cyl,disp	mất ở #1648	elecv,cyl,asp,cooling,gov,bore,compr,speed,disp,avr		đúng: số động cơ chuyển sang bản ghi động cơ (bộ đọc cũ gán chéo vai); bản ghi động cơ cùng tờ có số
 genlitec-bang-cu	genlitec	1002	engine 4B3.9-G2 GPC25S5	compr	mất ở #1648	elecv,compr,insul,excit,avr		giữ bỏ: drop Khoa 13/12/2026 (tờ 17.5:1 ↔ 18 / 17.3 / 16.5 của ≥ 10 NCC); chữ tờ "| Compression ratio | 17.5:1"

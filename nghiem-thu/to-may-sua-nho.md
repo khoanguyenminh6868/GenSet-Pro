@@ -1,6 +1,6 @@
-# to-may-sua-nho — sáu việc nhỏ ở bộ đọc tờ (`web/catalog.js`), 14/12/2026 (UTC)
-**XONG, chờ soát.** PR nháp **#1661** `fix/to-may-sua-nho-1412`, đầu **`46fcd46c`** (đã gộp main `4dbfe175`, gồm #1656 / #1658 / #1604). Không merge.
-Danh sách đủ: `to-may-sua-nho.tsv` (cột 1: `spec-diff` 324 ô, `genlitec-bang-cu`, `fdk-9-to`, `mpmc-chu-thich`, `top30` 653 dòng).
+# to-may-sua-nho — bảy việc nhỏ ở bộ đọc tờ (`web/catalog.js`), 14/12/2026 (UTC)
+**XONG, chờ soát.** PR nháp **#1661** `fix/to-may-sua-nho-1412`, đầu **`c4ae9927`** (đã gộp main `4d03813f`; từ 4dbfe175 main chỉ thêm tệp bộ nhớ bot). Không merge.
+Danh sách đủ: `to-may-sua-nho.tsv` (cột 1: `spec-diff` 325 ô, `genlitec-bang-cu`, `fdk-9-to`, `mpmc-chu-thich`, `top30` 653 dòng).
 1. **longkai**: `LONGKAI_DROP` +2, bỏ riêng `bore` n1082 LG250C NTA855-G2 "125*147" (9 NCC 140×152) và n1074 LG160C QSL8.9-G2 "114*135" (5 NCC
    114×144,5). Luật Khoa 24/11, không ghi số thay.
 2. **gfe `gfeG`**: 56 / 56 tờ đọc "| Phase / Poles | 3-Phase / 4-Pole" (`phase`, `altPhase`, `poles` "4") + "| Power factor | Cos Φ = 0.8" (`pf`) của
@@ -14,15 +14,16 @@ Danh sách đủ: `to-may-sua-nho.tsv` (cột 1: `spec-diff` 324 ô, `genlitec-b
 5. **maverick n1004 AGF-66S** (Khoa duyệt 14/12): `MAVERICK_PRIME_ONLY` nạp CHỈ prime 60 kVA / 48 kW từ dòng nhãn nhầm "AGF-69/S", khi khối đầu phát
    cùng tờ ghi "Alternator prime power (KW) 48 / (KVA) 60"; standby 66 / 53 không nạp. Mọi spec khác của 2 bản ghi giữ nguyên.
 6. **mpmc** MCL200(S)-1 QSL8.9-G2 nén 17.73:1: `why` "chờ Khoa" → "Khoa duyệt bỏ 14/12/2026"; hành vi không đổi (spec-diff mpmc 0).
-**Kiểm** (46fcd46c ↔ main 4dbfe175): spec-diff 80.297 → 80.297, 112 đổi + maverick 2 bản ghi (ghi "mất 2 / thêm 2" vì dòng bản ghi 0 → 2; theo nội
-  dung chỉ thêm công suất prime), **chỉ 4 NCC** (gfe 108, maverick 2, genlitec 2, longkai 2); ô: phase +108, pf +106, altPhase +50, poles +52, cyl +2,
-  disp +2, bore −2, power +2; đảo vai 0 → 0. verify 0 lỗi; `quality --check` đạt; tab-to-may-so 0 lệch cả 10 mục; web/test node 322 / 322; test
-  suppliers 3.319: 3.317 đạt, 0 hỏng, 2 bỏ qua; Playwright (đo ở f06b4c05) 411 / 416 — 5 ca tải tệp hỏng Y HỆT trên main ở container này.
+7. **fdk n1088** FDK-P165/H1 1106A-70TAG2 "| Compression Ratio | 6:1" (Khoa duyệt 14/12): `FDK_COMPR_DROP` bỏ riêng ô nén (20+ NCC ghi 16 / 17 / 18.2), dòng giữ.
+**Kiểm** (c4ae9927 ↔ main 4d03813f): spec-diff 80.297 → 80.297, 113 đổi + maverick 2 bản ghi (ghi "mất 2 / thêm 2" vì dòng bản ghi 0 → 2; theo nội
+  dung chỉ thêm công suất prime), **chỉ 5 NCC** (gfe 108, maverick 2, genlitec 2, longkai 2, fdk 1); ô: phase +108, pf +106, altPhase +50, poles +52, cyl +2,
+  disp +2, bore −2, compr −1 (fdk n1088), power +2; đảo vai 0 → 0. verify 0 lỗi; `quality --check` đạt; tab-to-may-so 0 lệch cả 10 mục; web/test node 322 / 322; test
+  suppliers 3.320: 3.318 đạt, 0 hỏng, 2 bỏ qua; Playwright (đo ở f06b4c05) 411 / 416 — 5 ca tải tệp hỏng Y HỆT trên main ở container này.
 **Nén / dung tích / xi lanh mới**: chỉ 4 ô genlitec (4 xi lanh, 2.3 L × 2), khớp mọi NCC khác; không ô mâu thuẫn.
-**Top 30** (do-gop 2 lượt song song, cùng bidhist 13/12 22:04Z, 990 gói / 1.129 lượt, 0 lỗi; gốc main 4dbfe175, nhánh 46fcd46c): 1.074 y hệt,
+**Top 30** (do-gop 2 lượt song song, cùng bidhist 13/12 22:04Z, 990 gói / 1.129 lượt, 0 lỗi; gốc main 4dbfe175 (code + dữ liệu = 4d03813f), nhánh c4ae9927): 1.074 y hệt,
   **55 lượt đổi top**. **MỞ LOẠI 4** = đúng 4 dòng maverick AGF-66S (4DX23-78D + WR224E16: có công suất lại, việc 5); **LOẠI MỚI 0**. 1.697 dòng đổi điểm
   trong `all` (long-gen, sr-genset, rcg-power, uleengen…: động cơ / đầu phát trùng bản ghi đổi — S1L2-R1, S4L1D-E4 / -F4 — qua bản chuẩn).
-  Trong top: VÀO 44 (34 NCC khác qua bản chuẩn, 4 dòng bản ghi đổi, 6 lấp chỗ), RA 44 (đẩy), đổi điểm 64, đổi hạng 501. **0 dòng chưa giải thích.**
+  Trong top: VÀO 44 (34 NCC khác qua bản chuẩn, 4 dòng bản ghi đổi, 6 lấp chỗ), RA 44 (đẩy), đổi điểm 64, đổi hạng 501. **0 dòng chưa giải thích.** Ô nén n1088 (việc 7): so nhánh trước ↔ sau việc 7 = 0 / 1.129 lượt đổi.
 **Câu cần Khoa quyết** (không chặn): genlitec n1041 GSC20S6-II 4Z2.3-G21 (tờ mới #1648) ghi "80 x100" → luật hình học bỏ cả 4 xi lanh + 2.3 L.
   Đề xuất: thêm `SHEET_BORE_ONLY` (chỉ bỏ ô bore) theo căn cứ 7 NCC; chưa làm (ngoài phạm vi).
 **Ghi chú**: soát #1648 ghi "13 bản ghi"; đếm từ `soat-1648-bang-cu.tsv` là 15 (11 đầu phát + 4 động cơ), liệt kê ở tsv. Bẫy mới (ghi ở
