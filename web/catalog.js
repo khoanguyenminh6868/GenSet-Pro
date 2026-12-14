@@ -9443,6 +9443,7 @@
     ["sunkings", 227, "600-1000KW (750-1250KVA)", null, null, "| 600-1000KW (750-1250KVA) | 1000-1600KW (1250-2000KVA) | 1600-3000KW (2000-3750KVA)", "drop", null, "B: dòng dải công suất (\"80-200KW (100-250KVA)\") đọc thành tổ máy / động cơ / đầu phát"],
     // #1667 (p2)
     ["conductorjasa", 127, "BJPS-200-WP 6M16G220/5", null, null, "| BJPS-200-WP 6M16G220/5 | 6M16G220/5 | 200 | 275", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["conductorjasa", 127, "BJPS-18-WP 6M21G500/5", null, null, "| BJPS-18-WP 6M21G500/5 | 6M21G500/5 | 18 | 20", "nopower", null, "D: công suất 18 / 20 cho động cơ 6M21G500/5 (lệch > 1,6 lần công suất mọi NCC khác ghi cho mã này)"],
     ["ronsun-power", 151, null, "Series-120D", null, "Engine Model: Series-120D", "drop", null, "B: \"Series-…\" là tên dòng máy, không phải mã động cơ"],
     ["ronsun-power", 155, null, "Series-300", null, "Engine Model: Series-300", "drop", null, "B: \"Series-…\" là tên dòng máy, không phải mã động cơ"],
     ...[[117, "HY 15GF", "| HY 15GF | 15 | 16.5 | 395D | 20 | 258"], [117, "HY 20GF", "| HY 20GF | 20 | 22 | 495D | 26.5 | 258"], [117, "HY 24GF", "| HY 24GF | 24 | 26.5 | K4100D | 30.1 | 258"],
