@@ -6338,13 +6338,21 @@
   // the derate curves, the size table (one row per build, columns not tied to a build in the text).
   // Cells contradicting EVERY other supplier for the same engine (compression ratio, displacement, bore × stroke; luật brief đợt 3,
   // Khoa duyệt 13/12/2026): only that cell is left out, no figure mended; the sheet line stays in rows. A rounding of the others'
-  // figure within 1 % (LSIM1375S3 "40" ↔ 40.2, LSC850S3-6 "38" ↔ 37.8) is not a contradiction; a figure no other supplier writes
-  // is kept (nghiem-thu/pdf-dot-3a.tsv, loại "mot-nguon").
+  // figure within 1 % is not a contradiction and is kept (soát #1665, điều phối 14/12/2026: LSIM1375S3 bore 136 ↔ 135, LSC250S3-E /
+  // LSC275S3-E 144.6 / 144.7 ↔ 144.5, LSM1020S3-6 / LSM900S3-6 23.8 ↔ 23.88, "40" ↔ 40.2, "38" ↔ 37.8); a cell against the ONLY other
+  // supplier writing that engine is a contradiction like any other (n1512, n1586); a figure no other supplier writes is kept
+  // (nghiem-thu/pdf-dot-3a.tsv, loại "mot-nguon").
+  // Explicit exceptions (soát #1665, điều phối 14/12/2026), by set + engine, while the sheet's own line is still the one quoted:
+  // LEES_NO_MAKE — the dotted "Manufacturer……PERKINS" over a Yangdong code (Y4105D-JP205, Y4100D-JP203; 110 records of other
+  // suppliers write Yangdong, none Perkins): the make cell is left out, no make given instead. LEES_SKIP — the sheet contradicts
+  // itself (LSV375S3-6E prints TAD843GE with the figures of TAD1341GE: 12.78 L, 131×158, 18.1:1): no record.
+  const LEES_NO_MAKE = [
+    { genset: "LSY39S-6", engine: "Y4105D-JP205", line: "| Manufacturer…………………………………PERKINS | Fuel consumption" },
+    { genset: "LSY39S3-6", engine: "Y4100D-JP203", line: "| Manufacturer…………………………………PERKINS | Fuel consumption" },
+  ];
+  const LEES_SKIP = [{ genset: "LSV375S3-6E", engine: "TAD843GE", why: "tờ ghi TAD843GE mà số động cơ (12.78 L, 131×158, 18.1:1) là của TAD1341GE: tờ tự mâu thuẫn, không nạp" }];
   const LEES_DROP = [
-    { genset: "LSIM1375S3", engine: "18V2000G26F", keys: ["bore"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1477] tờ bore 136*156 ↔ 135x156: frs-shenyang / pauway-tianjin / voltgent; 165x190: kangwo-guangdong: mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSM715S3", engine: "12V1600G20F", keys: ["bore","disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1525] tờ bore 130*150 ↔ 122x130: aoke-yangzhou / zhengchi-power; 122x150: frs-shenyang / jianghao-genset; disp 23.88 ↔ 21.0: aoke-yangzhou / frs-shenyang / green-power-generators / haifeng-taizhou / jinjia-power / taihai-taizhou / zhengchi-power: mâu thuẫn mọi NCC khác, bỏ ô đó" },
-    { genset: "LSC250S3-E", engine: "QSL8.9-G3", keys: ["bore"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1551] tờ bore 114*144.6 ↔ 114x144.5: hanyang-weifang / senci-jiangsu / senci / yunding-jiangsu: mâu thuẫn mọi NCC khác, bỏ ô đó" },
-    { genset: "LSC275S3-E", engine: "QSL8.9-G4", keys: ["bore"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1552] tờ bore 114*144.7 ↔ 114x144.5: hanyang-weifang / senci-jiangsu / senci / yunding-jiangsu: mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSSC750S3", engine: "6KTAA25-G33", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1297] tờ compr 14.5:1 ↔ 16: depco-power: mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSYC1000S3", engine: "YC6TH1220-D31", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1301] tờ compr 1.71:1 ↔ 14: fdk-energy / pauway-tianjin / powerzoo: mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSYC1125S3", engine: "YC6TH1320-D31", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1302] tờ compr 1.71:1 ↔ 14: fdk-energy / pauway-tianjin / powerzoo: mâu thuẫn mọi NCC khác, bỏ ô đó" },
@@ -6359,14 +6367,13 @@
     { genset: "LSP170S3-E", engine: "1106D-E70TAG3", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1555] tờ compr 18.2:1 ↔ 16.8: pauway-tianjin: mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSP200S3-E", engine: "1106D-E70TAG4", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1556] tờ compr 16:1 ↔ 16.8: mpmc-powertech / pauway-tianjin: mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSDS250S3-6", engine: "P086TI", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1572] tờ compr 17.3:1 ↔ 16.4: aosif / depco-power / mpmc-powertech / powerzoo: mâu thuẫn mọi NCC khác, bỏ ô đó" },
-    { genset: "LSV375S3-6E", engine: "TAD843GE", keys: ["compr","disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1611] tờ compr 18.1:1 ↔ 17.5: kaihua-genset; disp 12.78L ↔ 7.7: kaihua-genset / tecnogen / tellhow-power: mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSC850S3-6", engine: "KTA38-G", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1614] tờ compr 14.5:1 ↔ 15.5: depco-power; 9.5: huayuan-weifang: mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSIC2500S3-6", engine: "QSK60-G7", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1623] tờ compr 16.2:1 ↔ 14.5: fdk-energy / powerzoo: mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSSC350S3", engine: "6ETAA10.4-G22", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1458] tờ disp 10.4L ↔ 8.8: depco-power: mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSSC350S3-6", engine: "6ETAA10.4-G21", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1461] tờ disp 10.8L ↔ 8.8: depco-power: mâu thuẫn mọi NCC khác, bỏ ô đó" },
-    { genset: "LSM1020S3-6", engine: "12V2000G85", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1490] tờ disp 23.8 ↔ 23.9: jianghao-genset / kaihua-genset / voltgent: mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSIM650S3", engine: "12V1600G10F", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1530] tờ disp 17.5 ↔ 21.0: aoke-yangzhou / frs-shenyang / green-power-generators / haifeng-taizhou / jinjia-power / taihai-taizhou / zhengchi-power: mâu thuẫn mọi NCC khác, bỏ ô đó" },
-    { genset: "LSM900S3-6", engine: "12V2000G45", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1537] tờ disp 23.8 ↔ 23.9: jianghao-genset / mpmc-powertech: mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSP450S3-E", engine: "2206D-E13TAG3", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), soát #1665 (điều phối 14/12/2026)", why: "[lees n1512] tờ compr 16.3:1 ↔ 15.8: pauway-tianjin (NCC duy nhất khác ghi, lệch 3,2 %): mâu thuẫn mọi NCC khác, bỏ ô đó" },
+    { genset: "LSC110S3-E", engine: "QSB3.9-G39", keys: ["compr"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), soát #1665 (điều phối 14/12/2026)", why: "[lees n1586] tờ compr 17.3:1 ↔ 18: aosif (NCC duy nhất khác ghi, lệch 3,9 %): mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSY18S", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1593] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSY23S3", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026)", why: "[lees n1600] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
     // a3 (Khoa duyệt 14/12/2026): tờ SAME_READ / tờ thay bảng tờ cũ, cùng luật.
@@ -6419,6 +6426,9 @@
     else o.notes.push(["dòng động cơ khác mẫu / hai mã", "engine", [eb, em, db, dm].map((x) => (x && x !== "many" ? L[x.i] : String(x))).join(" / ")]);
     // two codes in one cell ("QSK60-G6/G7"; Baudouin's "/5" stays one code): no engine, as mpmc's "S6R2-PTA/S6R2-PTA-C"
     if (o.engine && /\/[A-Z]+\d/.test(o.engine)) { o.notes.push(["một ô ghi hai mã động cơ", "engine", o.engine]); delete o.engine; delete o.brand; }
+    if (LEES_NO_MAKE.some((x) => x.genset === o.genset && x.engine === o.engine && L.includes(x.line))) { o.notes.push(["ngoại lệ LEES_NO_MAKE: hãng tờ ghi trái mã động cơ, không gán hãng", "make", o.brand]); delete o.brand; }
+    const skip = LEES_SKIP.find((x) => x.genset === o.genset && x.engine === o.engine);
+    if (skip) { o.notes.push(["ngoại lệ LEES_SKIP", "genset", skip.why]); o.genset = null; o.rows = rows(); return o; }
     const D = [
       ["cyl", /^\| (Cylinder No\.& Configuration) \| (\d{1,2} cylinder[^|]*)$/], ["bore", /^\| (Bore x Stroke) \| mm \| (\d+(?:\.\d+)?\*\d+(?:\.\d+)?)$/, "mm"],
       ["disp", /^\| (Displacement) \| L \| (\d+(?:\.\d+)?)$/, "L"], ["disp", /^(Displacement)[.…]+(\d+(?:\.\d+)?L)$/],
@@ -9247,6 +9257,103 @@
     [1034, "LG200C", "| SDEC Generator | Prime Power: 200KW/250KVA", 200, 250],
   ].map(([n, genset, line, kW, kVA]) => ({ supplierId: "longkai-power", n, genset, line, act: "headkw", level: "prime", kW, kVA, khoa: "điều phối 12/12/2026 (soát #1542 N4)",
     why: `[longkai-power n${n} ${genset}] dòng tiêu đề tờ "${line}": kW tổ máy ${kW} theo dòng đó (kVA ${kVA} trùng bảng, kW trùng số trong tên)` }));
+  // cong-suat-ghi-sai (Khoa duyệt 14/12/2026 "ok, làm như đề xuất"; test suppliers/cong-suat-ghi-sai.test.mjs, báo cáo
+  // nghiem-thu/cong-suat-ghi-sai.md + .tsv nhánh dieu-phoi): công suất tổ máy mà trang NCC ghi sai. Act `fixpower`: danh sách
+  // TƯỜNG MINH từng dòng (NCC + n + tổ máy + dòng nguồn nguyên văn, như fixspec / dropspec), mỗi ô một mục `{ level, unit, from, to,
+  // why, src }`; `to: null` = bỏ trống ô. Chỉ thay ô đang đúng số `from` (nguồn đổi → đọc như cũ); bản ghi mang `powerFixed[]`
+  // (hồ sơ / tab Tổ máy hiện số đã sửa kèm dấu, không lẫn số nguồn). Không phải luật: ca mới phải được Khoa duyệt riêng.
+  // (1) elitech-power n1001 dòng "EPS…SDA-3(B)" (SDEC): cột Prime / Standby chép y thứ tự cột của bảng Cummins cùng trang
+  // (EPS8SDA-3 "20KVA | 22KVA" = EPS20CMA-3); tên máy = số trong link cùng dòng ("eps8sda-3-sdec-8kva-…", 53 / 53) và 59 / 59 dòng
+  // hãng khác cùng bảng có tên = prime → prime kVA = số trong tên; standby bỏ trống (trang không ghi số đúng); không ghi kW (trang
+  // không ghi). EPS625SDA-3 / -3B (625 = 625) đúng, không có mục.
+  const CONG_SUAT_KHOA = "Khoa 14/12/2026 (cong-suat-ghi-sai)";
+  const CONG_SUAT_GHI_SAI = [
+    ...[
+    ["EPS8SDA-3", "| EPS8SDA-3 | SDEC | 20KVA | 22KVA | 4Z2.3-G11 | 50Hz | 3-Phase | DOWNLOAD PDF | eps8sda-3-sdec-8kva-diesel-generator-specs", 20, 8, 22],
+    ["EPS10SDA-3", "| EPS10SDA-3 | SDEC | 28KVA | 30KVA | 4Z2.3-G11 | 50Hz | 3-Phase | DOWNLOAD PDF | eps10sda-3-sdec-10kva-diesel-generator-specs", 28, 10, 30],
+    ["EPS11SDA-3", "| EPS11SDA-3 | SDEC | 28KVA | 30KVA | 4Z2.3-G11 | 50Hz | 3-Phase | DOWNLOAD PDF | eps11sda-3-sdec-11kva-diesel-generator-specs", 28, 11, 30],
+    ["EPS13SDA-3", "| EPS13SDA-3 | SDEC | 30KVA | 35KVA | 4Z2.3-G11 | 50Hz | 3-Phase | DOWNLOAD PDF | eps13sda-3-sdec-13kva-diesel-generator-specs", 30, 13, 35],
+    ["EPS15SDA-3", "| EPS15SDA-3 | SDEC | 38KVA | 42KVA | 4Z2.3-G11 | 50Hz | 3-Phase | DOWNLOAD PDF | eps15sda-3-sdec-15kva-diesel-generator-specs", 38, 15, 42],
+    ["EPS20SDA-3", "| EPS20SDA-3 | SDEC | 40KVA | 42KVA | 4Z2.7-G11 | 50Hz | 3-Phase | DOWNLOAD PDF | eps20sda-3-sdec-20kva-diesel-generator-specs", 40, 20, 42],
+    ["EPS20SDA-3B", "| EPS20SDA-3B | SDEC | 50KVA | 55KVA | 4Z2.7-G11 | 50Hz | 3-Phase | DOWNLOAD PDF | eps20sda-3b-sdec-20kva-diesel-generator-specs", 50, 20, 55],
+    ["EPS27.5SDA-3", "| EPS27.5SDA-3 | SDEC | 60KVA | 66KVA | 4Z3.0-G11 | 50Hz | 3-Phase | DOWNLOAD PDF | eps27.5sda-3-sdec-27.5kva-diesel-generator-specs", 60, 27.5, 66],
+    ["EPS28SDA-3", "| EPS28SDA-3 | SDEC | 75KVA | 83KVA | 4Z3.0-G11 | 50Hz | 3-Phase | DOWNLOAD PDF | eps28sda-3-sdec-28kva-diesel-generator-specs", 75, 28, 83],
+    ["EPS30SDA-3", "| EPS30SDA-3 | SDEC | 80KVA | 88KVA | 4Z3.0-G11 | 50Hz | 3-Phase | DOWNLOAD PDF | eps30sda-3-sdec-30kva-diesel-generator-specs", 80, 30, 88],
+    ["EPS31SDA-3", "| EPS31SDA-3 | SDEC | 85KVA | 94KVA | 4Z3.2-G11 | 50Hz | 3-Phase | DOWNLOAD PDF | eps31sda-3-sdec-31kva-diesel-generator-specs", 85, 31, 94],
+    ["EPS38SDA-3", "| EPS38SDA-3 | SDEC | 90KVA | 100KVA | 4ZT3.2-G11 | 50Hz | 3-Phase | DOWNLOAD PDF | eps38sda-3-sdec-38kva-diesel-generator-specs", 90, 38, 100],
+    ["EPS38SDA-3B", "| EPS38SDA-3B | SDEC | 100KVA | 110KVA | 4ZT3.5-G21 | 50Hz | 3-Phase | DOWNLOAD PDF | eps38sda-3b-sdec-38kva-diesel-generator-specs", 100, 38, 110],
+    ["EPS50SDA-3", "| EPS50SDA-3 | SDEC | 100KVA | 110KVA | 4ZT3.5-G21 | 50Hz | 3-Phase | DOWNLOAD PDF | eps50sda-3-sdec-50kva-diesel-generator-specs", 100, 50, 110],
+    ["EPS63SDA-3", "| EPS63SDA-3 | SDEC | 115KVA | 125KVA | 4ZT4.1-G21 | 50Hz | 3-Phase | DOWNLOAD PDF | eps63sda-3-sdec-63kva-diesel-generator-specs", 115, 63, 125],
+    ["EPS70SDA-3", "| EPS70SDA-3 | SDEC | 135KVA | 150KVA | 4ZTAA4.1-G21 | 50Hz | 3-Phase | DOWNLOAD PDF | eps70sda-3-sdec-70kva-diesel-generator-specs", 135, 70, 150],
+    ["EPS75SDA-3", "| EPS75SDA-3 | SDEC | 150KVA | 165KVA | 4ZTAA4.1-G22 | 50Hz | 3-Phase | DOWNLOAD PDF | eps75sda-3-sdec-75kva-diesel-generator-specs", 150, 75, 165],
+    ["EPS80SDA-3", "| EPS80SDA-3 | SDEC | 180KVA | 200KVA | SC4H140D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps80sda-3-sdec-80kva-diesel-generator-specs", 180, 80, 200],
+    ["EPS85SDA-3", "| EPS85SDA-3 | SDEC | 180KVA | 200KVA | SC4H140D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps85sda-3-sdec-85kva-diesel-generator-specs", 180, 85, 200],
+    ["EPS90SDA-3", "| EPS90SDA-3 | SDEC | 200KVA | 220KVA | SC4H140D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps90sda-3-sdec-90kva-diesel-generator-specs", 200, 90, 220],
+    ["EPS100SDA-3", "| EPS100SDA-3 | SDEC | 225KVA | 250KVA | SC4H140D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps100sda-3-sdec-100kva-diesel-generator-specs", 225, 100, 250],
+    ["EPS100SDA-3B", "| EPS100SDA-3B | SDEC | 250KVA | 275KVA | SC4H140D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps100sda-3b-sdec-100kva-diesel-generator-specs", 250, 100, 275],
+    ["EPS115SDA-3", "| EPS115SDA-3 | SDEC | 250KVA | 275KVA | SC4H160D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps115sda-3-sdec-115kva-diesel-generator-specs", 250, 115, 275],
+    ["EPS135SDA-3", "| EPS135SDA-3 | SDEC | 270KVA | 300KVA | SC4H180D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps135sda-3-sdec-135kva-diesel-generator-specs", 270, 135, 300],
+    ["EPS150SDA-3", "| EPS150SDA-3 | SDEC | 300KVA | 330KVA | SC7H205D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps150sda-3-sdec-150kva-diesel-generator-specs", 300, 150, 330],
+    ["EPS180SDA-3", "| EPS180SDA-3 | SDEC | 325KVA | 360KVA | SC7H230D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps180sda-3-sdec-180kva-diesel-generator-specs", 325, 180, 360],
+    ["EPS180SDA-3B", "| EPS180SDA-3B | SDEC | 375KVA | 413KVA | SC7H250D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps180sda-3b-sdec-180kva-diesel-generator-specs", 375, 180, 413],
+    ["EPS200SDA-3", "| EPS200SDA-3 | SDEC | 400KVA | 440KVA | SC8D280D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps200sda-3-sdec-200kva-diesel-generator-specs", 400, 200, 440],
+    ["EPS225SDA-3", "| EPS225SDA-3 | SDEC | 438KVA | 480KVA | SC9D310D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps225sda-3-sdec-225kva-diesel-generator-specs", 438, 225, 480],
+    ["EPS250SDA-3", "| EPS250SDA-3 | SDEC | 450KVA | 500KVA | SC9D340D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps250sda-3-sdec-250kva-diesel-generator-specs", 450, 250, 500],
+    ["EPS270SDA-3", "| EPS270SDA-3 | SDEC | 475KVA | 525KVA | SC10E380D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps270sda-3-sdec-270kva-diesel-generator-specs", 475, 270, 525],
+    ["EPS300SDA-3", "| EPS300SDA-3 | SDEC | 500KVA | 550KVA | SC10E420D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps300sda-3-sdec-300kva-diesel-generator-specs", 500, 300, 550],
+    ["EPS325SDA-3", "| EPS325SDA-3 | SDEC | 525KVA | 580KVA | SC10E420D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps325sda-3-sdec-325kva-diesel-generator-specs", 525, 325, 580],
+    ["EPS350SDA-3", "| EPS350SDA-3 | SDEC | 560KVA | 620KVA | SC12E460D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps350sda-3-sdec-350kva-diesel-generator-specs", 560, 350, 620],
+    ["EPS375SDA-3", "| EPS375SDA-3 | SDEC | 625KVA | 688KVA | SC12E480D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps375sda-3-sdec-375kva-diesel-generator-specs", 625, 375, 688],
+    ["EPS375SDA-3B", "| EPS375SDA-3B | SDEC | 625KVA | 688KVA | SC13E500D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps375sda-3b-sdec-375kva-diesel-generator-specs", 625, 375, 688],
+    ["EPS400SDA-3", "| EPS400SDA-3 | SDEC | 625KVA | 688KVA | SC13E550D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps400sda-3-sdec-400kva-diesel-generator-specs", 625, 400, 688],
+    ["EPS440SDA-3", "| EPS440SDA-3 | SDEC | 625KVA | 688KVA | 6ETAA12.8-G31 | 50Hz | 3-Phase | DOWNLOAD PDF | eps440sda-3-sdec-440kva-diesel-generator-specs", 625, 440, 688],
+    ["EPS450SDA-3", "| EPS450SDA-3 | SDEC | 625KVA | 688KVA | 6ETAA12.8-G31 | 50Hz | 3-Phase | DOWNLOAD PDF | eps450sda-3-sdec-450kva-diesel-generator-specs", 625, 450, 688],
+    ["EPS475SDA-3", "| EPS475SDA-3 | SDEC | 625KVA | 688KVA | 6ETAA12.8-G31 | 50Hz | 3-Phase | DOWNLOAD PDF | eps475sda-3-sdec-475kva-diesel-generator-specs", 625, 475, 688],
+    ["EPS500SDA-3", "| EPS500SDA-3 | SDEC | 625KVA | 688KVA | 6ETAA12.8-G310 | 50Hz | 3-Phase | DOWNLOAD PDF | eps500sda-3-sdec-500kva-diesel-generator-specs", 625, 500, 688],
+    ["EPS525SDA-3", "| EPS525SDA-3 | SDEC | 625KVA | 688KVA | 6ETAA12.8-G310 | 50Hz | 3-Phase | DOWNLOAD PDF | eps525sda-3-sdec-525kva-diesel-generator-specs", 625, 525, 688],
+    ["EPS560SDA-3", "| EPS560SDA-3 | SDEC | 625KVA | 688KVA | SC25K778D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps560sda-3-sdec-560kva-diesel-generator-specs", 625, 560, 688],
+    ["EPS560SDA-3B", "| EPS560SDA-3B | SDEC | 625KVA | 688KVA | 6KTAA25-G310 | 50Hz | 3-Phase | DOWNLOAD PDF | eps560sda-3b-sdec-560kva-diesel-generator-specs", 625, 560, 688],
+    ["EPS700SDA-3", "| EPS700SDA-3 | SDEC | 625KVA | 688KVA | SC25K930D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps700sda-3-sdec-700kva-diesel-generator-specs", 625, 700, 688],
+    ["EPS700SDA-3B", "| EPS700SDA-3B | SDEC | 625KVA | 688KVA | SC25K930D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps700sda-3b-sdec-700kva-diesel-generator-specs", 625, 700, 688],
+    ["EPS750SDA-3", "| EPS750SDA-3 | SDEC | 625KVA | 688KVA | SC25K990D2 | 50Hz | 3-Phase | DOWNLOAD PDF | eps750sda-3-sdec-750kva-diesel-generator-specs", 625, 750, 688],
+    ["EPS750SDA-3B", "| EPS750SDA-3B | SDEC | 625KVA | 688KVA | 6KTAA25-G32 | 50Hz | 3-Phase | DOWNLOAD PDF | eps750sda-3b-sdec-750kva-diesel-generator-specs", 625, 750, 688],
+    ["EPS825SDA-3", "| EPS825SDA-3 | SDEC | 625KVA | 688KVA | 6KTAA25-G31 | 50Hz | 3-Phase | DOWNLOAD PDF | eps825sda-3-sdec-825kva-diesel-generator-specs", 625, 825, 688],
+    ["EPS900SDA-3", "| EPS900SDA-3 | SDEC | 625KVA | 688KVA | 6KTAA25-G320 | 50Hz | 3-Phase | DOWNLOAD PDF | eps900sda-3-sdec-900kva-diesel-generator-specs", 625, 900, 688],
+    ["EPS1000SDA-3", "| EPS1000SDA-3 | SDEC | 625KVA | 688KVA | 6KTAA25-G321 | 50Hz | 3-Phase | DOWNLOAD PDF | eps1000sda-3-sdec-1000kva-diesel-generator-specs", 625, 1000, 688],
+    ].map(([genset, line, prime, name, standby]) => {
+      const src = `suppliers/cn/elitech-power.json n1001, dòng ${genset}: số trong tên máy = số trong link cùng dòng (ô cuối)`;
+      return { supplierId: "elitech-power", n: 1001, genset, line, act: "fixpower", khoa: CONG_SUAT_KHOA,
+        why: `[elitech-power n1001 ${genset}] cột Prime / Standby "${prime}KVA | ${standby}KVA" chép của bảng Cummins cùng trang; tên máy và link cùng dòng ghi ${name} kVA → prime ${name} kVA, standby để trống`,
+        fixes: [{ level: "prime", unit: "kVA", from: prime, to: name, why: "prime kVA = số trong tên máy (= số trong link cùng dòng)", src },
+          { level: "standby", unit: "kVA", from: standby, to: null, why: "standby chép của bảng Cummins, trang không ghi số đúng: để trống", src }] };
+    }),
+    // (2) depco-power: n2257 DPK-DM-275 bảng ghi 32 / 40, 35 / 44 (số của DPK-DB-44) mà phần đầu chính trang ghi "PRP (kW): 200",
+    // "PRP (kVA): 250", "ESP (kW): 220", "ESP (kVA): 275" → lấy phần đầu (cờ `absurd` dung tích của dòng vì kW sai tự hết); n2631
+    // DPK-DB-44 bảng ghi 18 / 23, 20 / 25 mà phần đầu chính trang ghi 32 / 40, 35 / 44 → lấy phần đầu.
+    ...[[2257, "DPK-DM-275", "| Prime output | 32kW/40kVA | Standby output | 35kW/44kVA", [32, 40, 35, 44], [200, 250, 220, 275]],
+      [2631, "DPK-DB-44", "| Prime output | 18kW/23kVA | Standby output | 20kW/25kVA", [18, 23, 20, 25], [32, 40, 35, 44]]].map(([n, genset, line, from, to]) => {
+      const src = `suppliers/sources/depco-power/${n}.md phần đầu trang "PRP (kW): ${to[0]}", "PRP (kVA): ${to[1]}", "ESP (kW): ${to[2]}", "ESP (kVA): ${to[3]}"`;
+      const why = "phần đầu chính trang (Item NO. " + genset + ") ghi số khác bảng; lấy phần đầu";
+      return { supplierId: "depco-power", n, genset, line, act: "fixpower", khoa: CONG_SUAT_KHOA,
+        why: `[depco-power n${n} ${genset}] bảng ghi ${from[0]}kW/${from[1]}kVA, ${from[2]}kW/${from[3]}kVA; phần đầu chính trang ghi PRP ${to[0]} / ${to[1]}, ESP ${to[2]} / ${to[3]}: lấy phần đầu`,
+        fixes: [["prime", "kW"], ["prime", "kVA"], ["standby", "kW"], ["standby", "kVA"]].map(([level, unit], i) => ({ level, unit, from: from[i], to: to[i], why, src })) };
+    }),
+    // (3) keypower. n987 KPX-W3750P standby 2800 / 3500 → 3300 / 4125 theo tờ PDF của chính máy (n1260 "| Power | kW/kVA | 3000/ 3750
+    // | 3300/ 4125"). n847 KP-B600P prime 528 / 660 → 480 / 600 (tiêu đề trang "KP-B600P 50Hz 480kW 600kVA", tên máy), standby 440 /
+    // 550 → 528 / 660 (agg-fuzhou, awt, bdadl…, cgm, comappower, deman, depco, koten, landtop, longkai ghi 6M33G660/5 standby
+    // 528 kW / 660 kVA). n647 KPX-H344P (standby 256 / 320 < prime 275 / 344), n725 KPX-F63P (47 / 59 < 50 / 63): giữ prime, bỏ standby.
+    ...[[987, "KPX-W3750P", "Standby Power (kW/kVA): 2800/3500", [["standby", "kW", 2800, 3300], ["standby", "kVA", 3500, 4125]],
+      "tờ PDF của chính máy (n1260) ghi standby 3300 / 4125", "suppliers/sources/keypower/1260.md \"| Power | kW/kVA | 3000/ 3750 | 3300/ 4125\""],
+    [847, "KP-B600P", "Prime Power (kW/kVA): 528/660", [["prime", "kW", 528, 480], ["prime", "kVA", 660, 600], ["standby", "kW", 440, 528], ["standby", "kVA", 550, 660]],
+      "prime theo tiêu đề trang + tên máy (480 kW / 600 kVA); standby theo ≥ 10 NCC khác ghi 6M33G660/5 standby 528 kW / 660 kVA",
+      "suppliers/sources/keypower/847.md tiêu đề \"KP-B600P 50Hz 480kW 600kVA Baudouin Engine 6M33G660/5\"; agg-fuzhou \"| B660D5 | 660/528 | 600/480 | 6M33G660/5\", comappower COM660B…"],
+    [647, "KPX-H344P", "Standby Power (kW/kVA): 256/320", [["standby", "kW", 256, null], ["standby", "kVA", 320, null]],
+      "standby 256 / 320 thấp hơn prime 275 / 344 của chính trang: để trống standby, giữ prime", "suppliers/sources/keypower/647.md"],
+    [725, "KPX-F63P", "Standby Power (kW/kVA): 47/59", [["standby", "kW", 47, null], ["standby", "kVA", 59, null]],
+      "standby 47 / 59 thấp hơn prime 50 / 63 của chính trang: để trống standby, giữ prime", "suppliers/sources/keypower/725.md"]].map(([n, genset, line, cells, why, src]) => ({
+      supplierId: "keypower", n, genset, line, act: "fixpower", khoa: CONG_SUAT_KHOA, why: `[keypower n${n} ${genset}] ${why}`,
+      fixes: cells.map(([level, unit, from, to]) => ({ level, unit, from, to, why, src })) })),
+  ];
   // deman-bang-du (Khoa duyệt 14/12/2026 brief "không suy ra"): catalog 30kW-200kW (n5001) mục "Deutz" in cả mã Weichai WP4D / WP6D;
   // bảng cũ một dòng n2051–2056 KHÔNG ghi hãng cho 6 dòng này (productLines engineMakes rỗng). Bảng đủ cột đọc hãng từ tên trang
   // "Deutz": bỏ RIÊNG hãng "tên trang" của 6 dòng, giữ như bảng cũ, không đoán hãng khác (chờ Khoa, deman-bang-du câu 2).
@@ -9260,7 +9367,7 @@
   ].map(([genset, line]) => ({ supplierId: "deman-power", n: 5001, genset, line, act: "dropmake", via: "tên trang", khoa: "deman-bang-du 14/12/2026 (giữ như bảng cũ, chờ Khoa câu 2)",
     why: `[deman-power n5001 ${genset}] mã Weichai ${line.split("|")[3].trim()} trong mục "Deutz" của catalog: bảng cũ không ghi hãng, bỏ hãng "tên trang" Deutz của dòng, không đoán hãng` }));
   function rowExceptions(s, list, note) {
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...CGM_CATALOG_SUA, ...LONGKAI_HEAD_KW, ...DEMAN_BANG_DU].filter((x) =>x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...CGM_CATALOG_SUA, ...LONGKAI_HEAD_KW, ...DEMAN_BANG_DU, ...CONG_SUAT_GHI_SAI].filter((x) =>x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {
@@ -9302,6 +9409,21 @@
         const { [x.unit]: _gone, ...rest } = lv, power = { ...o.power };
         if (Object.keys(rest).length) power[x.level] = rest; else delete power[x.level];
         return { ...o, power: Object.keys(power).length ? power : null };
+      }
+      // `fixpower` (CONG_SUAT_GHI_SAI, Khoa 14/12/2026): each listed cell of one rating is replaced (or, `to: null`, left empty) only
+      // when the record has that figure `from` (the source changed → kept as read); the record carries `powerFixed[]`.
+      if (x.act === "fixpower") {
+        const power = { ...(o.power || {}) }, done = [];
+        for (const f of x.fixes) {
+          const lv = power[f.level];
+          if (!lv || lv[f.unit] !== f.from) continue;
+          const next = { ...lv };
+          if (f.to == null) delete next[f.unit]; else next[f.unit] = f.to;
+          if (Object.keys(next).length) power[f.level] = next; else delete power[f.level];
+          done.push({ level: f.level, unit: f.unit, from: f.from, to: f.to ?? null, why: f.why, src: f.src, khoa: x.khoa });
+        }
+        if (!done.length) return o;
+        return { ...o, power: Object.keys(power).length ? power : null, powerFixed: [...(o.powerFixed || []), ...done] };
       }
       // `headkw` (LONGKAI_HEAD_KW): the kW of one rating from the sheet's own heading line, only when the record has that rating's kVA as
       // listed and no kW (the source changed → kept as read).

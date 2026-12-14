@@ -60,4 +60,7 @@ cụ thể; mọi điều dưới đây luôn có hiệu lực, brief nói khác
   điểm (UTC), đang làm gì / đã xong gì, PR số mấy + commit đầu nhánh, báo cáo ở đâu, câu chờ Khoa, việc bị chặn. Điều phối đọc
   tệp này, không đọc lịch sử phiên.
 - Câu cần Khoa quyết: nêu lựa chọn + đề xuất, không tự chọn thay; điều Khoa đã duyệt thì không hỏi lại.
+- **Câu hỏi ghi riêng** (Khoa 14/12/2026, vì từng bị sót): MỌI câu chờ Khoa, kể cả câu nhỏ / không chặn, phải có ở `cau-hoi/<tên phiên>.md`
+  trên nhánh `dieu-phoi`, mỗi câu một dòng: `- [ ] C1 | chặn: #PR (hoặc không chặn) | câu hỏi đọc riêng vẫn hiểu | đề xuất`. Không có
+  câu nào thì ghi `- [x] không có câu hỏi`. Chỉ điều phối đổi dấu (`[h]` đã hỏi, `[x]` đã đáp). Chưa có tệp này thì phiên CHƯA xong.
 - Một phiên một việc: xong việc được giao thì dừng, không tự mở rộng phạm vi.
