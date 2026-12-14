@@ -3356,23 +3356,32 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // Một model chưa đủ B_MIN_SUPPLIERS NCC nhận ngay dòng của NCC MỚI (dòng thứ hai của cùng NCC vẫn chờ như trên).
       const fresh = (x) => { const s = engSups.get(x.e.key); return (s?.size || 0) < B_MIN_SUPPLIERS && !s?.has(x.u.supplierId); };
       // Chỉ chờ model CÒN VỚI TỚI danh sách (chia-cho-model, Khoa duyệt 14/12/2026 "ok sửa luật chia chỗ"): dòng tốt nhất (đầu
-      // tiên trong `list`) của model có k dòng đã chọn vẫn vào kịp các chỗ còn lại khi mọi dòng cùng hãng đứng trước nó mà phải
-      // chờ (model > k dòng, không phải NCC mới) thật sự chờ: số dòng mở đứng trước nó trừ các dòng chờ đó < số chỗ còn lại.
+      // tiên trong `list`) của model có k dòng đã chọn vẫn vào kịp các chỗ còn lại khi các dòng CÙNG HÃNG đứng trước nó mà phải
+      // chờ (model > k dòng, không phải NCC mới) thật sự chờ: số dòng mở đứng trước nó (của MỌI hãng) trừ các dòng chờ cùng hãng
+      // đó < số chỗ còn lại. Dòng chờ của hãng khác không trừ (soát #1685: đo theo đúng cách đếm này).
       // Trước đây mọi model có dòng mở đều tính, nên một dòng điểm thấp không bao giờ vào (IB2500291421#0: Mitsubishi
       // S6A3-PTAA 160) giữ `least` = 0 và các dòng cao hơn cùng hãng (acepow 251, rcg 229) nhường chỗ cho hãng khác.
       // `wait` đếm theo hãng: wait[m][c] = số dòng mở đã đi qua của hãng m mà model đã có > c dòng và không phải NCC mới.
-      const room = n - out.length, wait = new Map(), seenModel = new Set();
+      // Dòng LẶP (chia-cho-cung-ncc, Khoa duyệt 14/12/2026): dòng của NCC đã có dòng của model đó (cùng NCC + cùng động cơ, chỉ
+      // khác đầu phát / tổ máy) chờ khi model đó còn dòng NCC KHÁC (chưa có dòng của model) điểm > 0 với tới danh sách: số dòng
+      // mở đứng trước dòng NCC khác đó, trừ các dòng chờ cùng hãng như trên và trừ các dòng lặp của chính model đó, < số chỗ
+      // còn lại. Hết dòng NCC khác với tới thì dòng lặp vào như luật B. `other` = các model có dòng NCC khác với tới như vậy.
+      const room = n - out.length, wait = new Map(), seenModel = new Set(), dupSeen = new Map(), other = new Set();
+      const dup = (x) => !!engSups.get(x.e.key)?.has(x.u.supplierId);
       avail.forEach((r, i) => {
         if (!realMake(r.e)) return;
         const m = makeOf(r), c = perEngine.get(r.e.key) || 0, w = wait.get(m) || wait.set(m, []).get(m);
+        const waitAhead = () => w.slice(c + 1).reduce((s, x) => s + (x || 0), 0);
         if (r.score > 0 && !seenModel.has(r.e.key)) {
           seenModel.add(r.e.key);
-          const ahead = i - w.slice(c + 1).reduce((s, x) => s + (x || 0), 0);
+          const ahead = i - waitAhead();
           if (ahead < room && (!least.has(m) || c < least.get(m))) least.set(m, c);
         }
+        if (dup(r)) dupSeen.set(r.e.key, (dupSeen.get(r.e.key) || 0) + 1);
+        else if (r.score > 0 && c > 0 && !other.has(r.e.key) && i - waitAhead() - (dupSeen.get(r.e.key) || 0) < room) other.add(r.e.key);
         if (!fresh(r)) w[c] = (w[c] || 0) + 1;
       });
-      const r = avail.find((x) => !realMake(x.e) || fresh(x) || (perEngine.get(x.e.key) || 0) <= (least.get(makeOf(x)) ?? Infinity));
+      const r = avail.find((x) => !realMake(x.e) || fresh(x) || ((perEngine.get(x.e.key) || 0) <= (least.get(makeOf(x)) ?? Infinity) && !(dup(x) && other.has(x.e.key))));
       if (!r) break;
       take(r, exempt);
     }
