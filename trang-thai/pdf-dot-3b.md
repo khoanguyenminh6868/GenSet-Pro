@@ -6,4 +6,4 @@
 - Báo cáo `nghiem-thu/pdf-dot-3b.md` + `.tsv` + `-top30.tsv`; script `nghiem-thu/pdf-dot-3b-script/`.
 - C5 (lees leaflet, Khoa ok): không còn việc — 8/9 máy đã có công suất từ #1665; câu mới C6 (LSSM2500S3). Câu ở `cau-hoi/pdf-dot-3b.md`. Câu chờ Khoa (ở báo cáo): thay 8 bảng OCR cũ khác URL; sửa mã đọc sai KB30DS / KB60DS / KP180DS5; tờ tự làm tròn ≠ 0,8; 16 tờ đơn trùng dòng catalogue; bù công suất lees leaflet (sau #1665).
 - Việc tay: xoá nhánh tạm `pdf-dot-3/ocr` (+ log run 49280422007, 49281576949 có ảnh soát) — proxy cấm xoá ref.
-- Bị chặn: send_message về phiên điều phối bị từ chối (phiên cloud không được nhắn vào phiên trên máy Khoa) → không gửi được tin báo xong; điều phối đọc tệp này.
+- DỪNG (context > 45 %): bàn giao việc `feat/koten-ocr-2` (Khoa trả lời 14/12: thêm ô cho bảng OCR cũ khác URL, sửa 3 mã, nạp 17 dòng làm tròn, giữ tờ đơn) ở `nghiem-thu/koten-ocr-2-ban-giao.md`. send_message về điều phối bị từ chối → báo qua tệp này.

@@ -1,0 +1,1708 @@
+[
+ {
+  "sha12": "117ad5086358",
+  "url": "https://img.35cloud.cn/30012/KF15D5%20Data%20Sheet.pdf",
+  "name": "KF15D5 Data Sheet.pdf",
+  "model": "KF15D5",
+  "read": {
+   "A": {
+    "prime": [
+     12,
+     15
+    ],
+    "standby": [
+     13.2,
+     16.5
+    ],
+    "hz": 50,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "85",
+    "stroke": "100",
+    "disp": "2.27",
+    "speed": 1500
+   },
+   "B": {
+    "prime": [
+     12,
+     15
+    ],
+    "standby": [
+     13.2,
+     16.5
+    ],
+    "hz": 50,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "85",
+    "stroke": "100",
+    "disp": "2.27",
+    "speed": 1500,
+    "engine": "ADW81-23D"
+   },
+   "D": {
+    "prime": [
+     12,
+     15
+    ],
+    "standby": [
+     13.2,
+     16.5
+    ],
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "85",
+    "stroke": "100",
+    "disp": "2.27",
+    "speed": 1500,
+    "engine": "ADW81-23D"
+   }
+  },
+  "keep": {
+   "prime": [
+    12,
+    15
+   ],
+   "standby": [
+    13.2,
+    16.5
+   ],
+   "hz": 50
+  },
+  "why": {
+   "engine": "qua 2 lượt nhưng trượt kiểm chéo: BD=ADW81-23D"
+  }
+ },
+ {
+  "sha12": "273d4310e7eb",
+  "url": "https://img.35cloud.cn/30012/KF40D5%20Data%20Sheet(1).pdf",
+  "name": "KF40D5 Data Sheet(1).pdf",
+  "model": "KF40D5",
+  "read": {
+   "A": {
+    "prime": [
+     32,
+     40
+    ],
+    "hz": 50,
+    "gov": "Electronic",
+    "cyl": "4",
+    "bore": "102",
+    "stroke": "118",
+    "disp": "2.54",
+    "speed": 1500,
+    "engine": "4DX21-53D"
+   },
+   "B": {
+    "prime": [
+     32,
+     40
+    ],
+    "standby": [
+     35.2,
+     44
+    ],
+    "hz": 50,
+    "gov": "Electronic",
+    "cyl": "4",
+    "bore": "102",
+    "stroke": "118",
+    "disp": "2.54",
+    "speed": 1500,
+    "engine": "ADX21-53D"
+   },
+   "D": {
+    "prime": [
+     32,
+     40
+    ],
+    "standby": [
+     35.2,
+     44
+    ],
+    "hz": 50,
+    "gov": "Electronic",
+    "cyl": "4",
+    "bore": "102",
+    "stroke": "118",
+    "disp": "2.54",
+    "speed": 1500,
+    "engine": "4DX21-53D"
+   }
+  },
+  "keep": {
+   "prime": [
+    32,
+    40
+   ],
+   "standby": [
+    35.2,
+    44
+   ],
+   "hz": 50,
+   "engine": "4DX21-53D",
+   "speed": 1500,
+   "cyl": "4"
+  },
+  "why": {
+   "geo": "π/4·102²·118·4 = 3.857 L ≠ 2.54 L",
+   "gov": "qua 2 lượt nhưng trượt kiểm chéo: ABD=Electronic (NCC khác {\"mechanical\":[\"depco-power\",\"keypower\",\"powerzoo\",\"voltgent\"],\"electronic\":[\"depco-power\",\"maverick-generators\",\"voltgent\"]})"
+  }
+ },
+ {
+  "sha12": "411166fd1e97",
+  "url": "https://img.35cloud.cn/30012/KI25D5%20Data%20Sheet.pdf",
+  "name": "KI25D5 Data Sheet.pdf",
+  "model": "KI25D5",
+  "read": {
+   "A": {
+    "prime": [
+     20,
+     25
+    ],
+    "standby": [
+     22,
+     28
+    ],
+    "hz": 50,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "93",
+    "stroke": "102",
+    "disp": "2.771",
+    "speed": 1500,
+    "engine": "JF493DB-02"
+   },
+   "B": {
+    "prime": [
+     20,
+     25
+    ],
+    "standby": [
+     22,
+     28
+    ],
+    "hz": 50,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "93",
+    "stroke": "102",
+    "disp": "2.771",
+    "speed": 1500,
+    "engine": "JE493DB-02"
+   },
+   "D": {
+    "prime": [
+     20,
+     25
+    ],
+    "standby": [
+     22,
+     28
+    ],
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "93",
+    "stroke": "102",
+    "disp": "2.771",
+    "speed": 1500,
+    "engine": "JE493DB-02"
+   }
+  },
+  "keep": {
+   "prime": [
+    20,
+    25
+   ],
+   "standby": [
+    22,
+    28
+   ],
+   "hz": 50,
+   "engine": "JE493DB-02",
+   "speed": 1500,
+   "cyl": "4",
+   "bore": "93",
+   "stroke": "102",
+   "disp": "2.771",
+   "gov": "Mechanical"
+  },
+  "why": {},
+  "geo": 2.772
+ },
+ {
+  "sha12": "533a65c3e868",
+  "url": "https://img.35cloud.cn/30012/KF40D6%20Data%20Sheet(1).pdf",
+  "name": "KF40D6 Data Sheet(1).pdf",
+  "model": "KF40D6",
+  "read": {
+   "A": {
+    "prime": [
+     32,
+     40
+    ],
+    "standby": [
+     35.2,
+     44
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "102",
+    "disp": "3.86",
+    "speed": 1800,
+    "engine": "4DX21-53D"
+   },
+   "B": {
+    "prime": [
+     32,
+     40
+    ],
+    "standby": [
+     35.2,
+     44
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "102",
+    "disp": "3.86",
+    "speed": 1800,
+    "engine": "ADX21-53D"
+   },
+   "D": {
+    "prime": [
+     32,
+     40
+    ],
+    "standby": [
+     35.2,
+     44
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "102",
+    "disp": "3.86",
+    "speed": 1800,
+    "engine": "4DX21-53D"
+   }
+  },
+  "keep": {
+   "prime": [
+    32,
+    40
+   ],
+   "standby": [
+    35.2,
+    44
+   ],
+   "hz": 60,
+   "engine": "4DX21-53D",
+   "speed": 1800,
+   "cyl": "4",
+   "disp": "3.86",
+   "gov": "Mechanical"
+  },
+  "why": {
+   "geo": "stroke: không đủ 2 lượt giống: "
+  }
+ },
+ {
+  "sha12": "6986537c6933",
+  "url": "https://img.35cloud.cn/30012/KF50D5%20Data%20Sheet.pdf",
+  "name": "KF50D5 Data Sheet.pdf",
+  "model": "KF50D5",
+  "read": {
+   "A": {
+    "prime": [
+     40,
+     50
+    ],
+    "standby": [
+     44,
+     55
+    ],
+    "hz": 50,
+    "gov": "Electronic",
+    "cyl": "4",
+    "bore": "102",
+    "stroke": "118",
+    "disp": "3.86",
+    "speed": 1500,
+    "engine": "4DX22-65D"
+   },
+   "B": {
+    "prime": [
+     40,
+     50
+    ],
+    "standby": [
+     44,
+     55
+    ],
+    "hz": 50,
+    "gov": "Electronic",
+    "cyl": "4",
+    "bore": "102",
+    "stroke": "118",
+    "disp": "3.86",
+    "speed": 1500,
+    "engine": "ADX22-65D"
+   },
+   "D": {
+    "prime": [
+     40,
+     50
+    ],
+    "standby": [
+     44,
+     55
+    ],
+    "hz": 50,
+    "gov": "Electronic",
+    "cyl": "4",
+    "bore": "102",
+    "stroke": "118",
+    "disp": "3.86",
+    "speed": 1500,
+    "engine": "4DX22-65D"
+   }
+  },
+  "keep": {
+   "prime": [
+    40,
+    50
+   ],
+   "standby": [
+    44,
+    55
+   ],
+   "hz": 50,
+   "engine": "4DX22-65D",
+   "speed": 1500,
+   "cyl": "4",
+   "bore": "102",
+   "stroke": "118",
+   "disp": "3.86",
+   "gov": "Electronic"
+  },
+  "why": {},
+  "geo": 3.857
+ },
+ {
+  "sha12": "8c62d2cfe3a8",
+  "url": "https://img.35cloud.cn/30012/KF60D6%20Data%20Sheet.pdf",
+  "name": "KF60D6 Data Sheet.pdf",
+  "model": "KF60D6",
+  "read": {
+   "A": {
+    "prime": [
+     48,
+     60
+    ],
+    "standby": [
+     53,
+     66
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "102",
+    "disp": "3.86",
+    "speed": 1800,
+    "engine": "4DX23-82D"
+   },
+   "B": {
+    "prime": [
+     48,
+     60
+    ],
+    "standby": [
+     53,
+     66
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "102",
+    "disp": "3.86",
+    "speed": 1800,
+    "engine": "ADX23-82D"
+   },
+   "D": {
+    "prime": [
+     48,
+     60
+    ],
+    "standby": [
+     53,
+     66
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "102",
+    "disp": "3.86",
+    "speed": 1800,
+    "engine": "4DX23-82D"
+   }
+  },
+  "keep": {
+   "prime": [
+    48,
+    60
+   ],
+   "standby": [
+    53,
+    66
+   ],
+   "hz": 60,
+   "engine": "4DX23-82D",
+   "speed": 1800,
+   "cyl": "4",
+   "disp": "3.86"
+  },
+  "why": {
+   "geo": "stroke: không đủ 2 lượt giống: ",
+   "gov": "qua 2 lượt nhưng trượt kiểm chéo: ABD=Mechanical (NCC khác {\"mechanical\":[\"depco-power\"]})"
+  }
+ },
+ {
+  "sha12": "977b9b85cebf",
+  "url": "https://img.35cloud.cn/30012/KF60D5%20Data%20Sheet.pdf",
+  "name": "KF60D5 Data Sheet.pdf",
+  "model": "KF60D5",
+  "read": {
+   "A": {
+    "prime": [
+     48,
+     60
+    ],
+    "standby": [
+     53,
+     66
+    ],
+    "hz": 50,
+    "gov": "Electronic",
+    "cyl": "4",
+    "bore": "102",
+    "stroke": "118",
+    "disp": "3.86",
+    "speed": 1500,
+    "engine": "4DX23-78D"
+   },
+   "B": {
+    "prime": [
+     48,
+     60
+    ],
+    "standby": [
+     53,
+     66
+    ],
+    "hz": 50,
+    "gov": "Electronic",
+    "cyl": "4",
+    "bore": "102",
+    "stroke": "118",
+    "disp": "3.86",
+    "speed": 1500,
+    "engine": "ADX23-78D"
+   },
+   "D": {
+    "prime": [
+     48,
+     60
+    ],
+    "standby": [
+     53,
+     66
+    ],
+    "hz": 50,
+    "gov": "Electronic",
+    "cyl": "4",
+    "bore": "102",
+    "stroke": "118",
+    "disp": "3.86",
+    "speed": 1500,
+    "engine": "4DX23-78D"
+   }
+  },
+  "keep": {
+   "prime": [
+    48,
+    60
+   ],
+   "standby": [
+    53,
+    66
+   ],
+   "hz": 50,
+   "engine": "4DX23-78D",
+   "speed": 1500,
+   "cyl": "4",
+   "bore": "102",
+   "stroke": "118",
+   "disp": "3.86",
+   "gov": "Electronic"
+  },
+  "why": {},
+  "geo": 3.857
+ },
+ {
+  "sha12": "97de50d203d1",
+  "url": "https://img.35cloud.cn/30012/KF28D6%20Data%20Sheet(1).pdf",
+  "name": "KF28D6 Data Sheet(1).pdf",
+  "model": "KF28D6",
+  "read": {
+   "A": {
+    "prime": [
+     22,
+     28
+    ],
+    "standby": [
+     30,
+     24
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "stroke": "100",
+    "disp": "2.54",
+    "speed": 1800,
+    "engine": "4DW91-38D"
+   },
+   "B": {
+    "prime": [
+     22,
+     28
+    ],
+    "standby": [
+     30,
+     24
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "stroke": "100",
+    "disp": "2.54",
+    "speed": 1800,
+    "engine": "ADW91-38D"
+   },
+   "D": {
+    "prime": [
+     22,
+     28
+    ],
+    "standby": [
+     30,
+     24
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "90",
+    "stroke": "100",
+    "disp": "2.54",
+    "speed": 1800
+   }
+  },
+  "keep": {},
+  "why": {
+   "power": "qua 2 lượt nhưng trượt kiểm chéo: ABD=[[22,28],[30,24]]"
+  }
+ },
+ {
+  "sha12": "b000ff6c4cd3",
+  "url": "https://img.35cloud.cn/30012/KI30D6%20Data%20Sheet.pdf",
+  "name": "KI30D6 Data Sheet.pdf",
+  "model": "KI30D6",
+  "read": {
+   "A": {
+    "prime": [
+     24,
+     30
+    ],
+    "standby": [
+     26,
+     33
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "93",
+    "disp": "2.771",
+    "speed": 1800
+   },
+   "B": {
+    "prime": [
+     24,
+     30
+    ],
+    "standby": [
+     26,
+     33
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "stroke": "102",
+    "disp": "2.771",
+    "speed": 1800,
+    "engine": "JE493DB-01"
+   },
+   "D": {
+    "prime": [
+     24,
+     30
+    ],
+    "standby": [
+     26,
+     33
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "93",
+    "disp": "2.771",
+    "speed": 1800,
+    "engine": "JE493DB-01"
+   }
+  },
+  "keep": {
+   "prime": [
+    24,
+    30
+   ],
+   "standby": [
+    26,
+    33
+   ],
+   "hz": 60,
+   "engine": "JE493DB-01",
+   "speed": 1800,
+   "cyl": "4",
+   "disp": "2.771"
+  },
+  "why": {
+   "geo": "stroke: không đủ 2 lượt giống: B=102",
+   "gov": "qua 2 lượt nhưng trượt kiểm chéo: ABD=Mechanical (NCC khác {\"mechanical\":[\"jet-power\"]})"
+  }
+ },
+ {
+  "sha12": "b4ea9b95bdc3",
+  "url": "https://img.35cloud.cn/30012/KI40D5%20Data%20Sheet.pdf",
+  "name": "KI40D5 Data Sheet.pdf",
+  "model": "KI40D5",
+  "read": {
+   "A": {
+    "prime": [
+     32,
+     40
+    ],
+    "standby": [
+     35,
+     44
+    ],
+    "hz": 50,
+    "gov": "Mechanical",
+    "bore": "93",
+    "stroke": "102",
+    "disp": "2.771",
+    "speed": 1500,
+    "engine": "JE493ZLDB-02"
+   },
+   "B": {
+    "prime": [
+     32,
+     40
+    ],
+    "standby": [
+     35,
+     44
+    ],
+    "hz": 50,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "93",
+    "stroke": "102",
+    "disp": "2.771",
+    "speed": 1500,
+    "engine": "JE493ZLDB-02"
+   },
+   "D": {
+    "prime": [
+     32,
+     40
+    ],
+    "standby": [
+     35,
+     44
+    ],
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "93",
+    "stroke": "102",
+    "disp": "2.771",
+    "speed": 1500,
+    "engine": "JE493ZLDB-02"
+   }
+  },
+  "keep": {
+   "prime": [
+    32,
+    40
+   ],
+   "standby": [
+    35,
+    44
+   ],
+   "hz": 50,
+   "engine": "JE493ZLDB-02",
+   "speed": 1500,
+   "cyl": "4",
+   "bore": "93",
+   "stroke": "102",
+   "disp": "2.771"
+  },
+  "why": {
+   "gov": "qua 2 lượt nhưng trượt kiểm chéo: ABD=Mechanical (NCC khác {\"mechanical\":[\"jet-power\"]})"
+  },
+  "geo": 2.772
+ },
+ {
+  "sha12": "b50dabe8181b",
+  "url": "https://img.35cloud.cn/30012/KI20D5%20Data%20Sheet.pdf",
+  "name": "KI20D5 Data Sheet.pdf",
+  "model": "KI20D5",
+  "read": {
+   "A": {
+    "prime": [
+     16,
+     20
+    ],
+    "standby": [
+     17.6,
+     22
+    ],
+    "hz": 50,
+    "gov": "Mechanical",
+    "bore": "93",
+    "stroke": "102",
+    "disp": "2.771",
+    "speed": 1500,
+    "engine": "JE493DB-04"
+   },
+   "B": {
+    "prime": [
+     16,
+     20
+    ],
+    "standby": [
+     17.6,
+     22
+    ],
+    "hz": 50,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "93",
+    "stroke": "102",
+    "disp": "2.771",
+    "speed": 1500,
+    "engine": "JE493DB-04"
+   },
+   "D": {
+    "prime": [
+     16,
+     20
+    ],
+    "standby": [
+     17.6,
+     22
+    ],
+    "hz": 50,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "93",
+    "stroke": "102",
+    "disp": "2.771",
+    "speed": 1500
+   }
+  },
+  "keep": {
+   "prime": [
+    16,
+    20
+   ],
+   "standby": [
+    17.6,
+    22
+   ],
+   "hz": 50,
+   "engine": "JE493DB-04",
+   "speed": 1500,
+   "cyl": "4",
+   "bore": "93",
+   "stroke": "102",
+   "disp": "2.771",
+   "gov": "Mechanical"
+  },
+  "why": {},
+  "geo": 2.772
+ },
+ {
+  "sha12": "baceaa853e24",
+  "url": "https://img.35cloud.cn/30012/KF20D5%20Data%20Sheet(1).pdf",
+  "name": "KF20D5 Data Sheet(1).pdf",
+  "model": "KF20D5",
+  "read": {
+   "A": {
+    "prime": [
+     16,
+     20
+    ],
+    "standby": [
+     17.6,
+     22
+    ],
+    "hz": 50,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "90",
+    "stroke": "100",
+    "disp": "2.54",
+    "speed": 1500,
+    "engine": "4DW91-29D"
+   },
+   "B": {
+    "prime": [
+     16,
+     20
+    ],
+    "standby": [
+     17.6,
+     22
+    ],
+    "hz": 50,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "90",
+    "stroke": "100",
+    "disp": "2.54",
+    "speed": 1500,
+    "engine": "ADW91-29D"
+   },
+   "D": {
+    "prime": [
+     16,
+     20
+    ],
+    "standby": [
+     17.6,
+     22
+    ],
+    "hz": 50,
+    "gov": "Mechanical",
+    "cyl": "2",
+    "bore": "90",
+    "stroke": "100",
+    "disp": "2.54",
+    "speed": 1500,
+    "engine": "4DW91-29D"
+   }
+  },
+  "keep": {
+   "prime": [
+    16,
+    20
+   ],
+   "standby": [
+    17.6,
+    22
+   ],
+   "hz": 50,
+   "engine": "4DW91-29D",
+   "speed": 1500,
+   "disp": "2.54",
+   "gov": "Mechanical"
+  },
+  "why": {
+   "geo": "cyl: lượt khác ra giá trị khác cũng hợp lệ: AB=4 | D=2"
+  }
+ },
+ {
+  "sha12": "bfdc6ec1f20b",
+  "url": "https://img.35cloud.cn/30012/KI30D5%20Data%20Sheet.pdf",
+  "name": "KI30D5 Data Sheet.pdf",
+  "model": "KI30D5",
+  "read": {
+   "A": {
+    "prime": [
+     24,
+     30
+    ],
+    "standby": [
+     26,
+     33
+    ],
+    "hz": 50,
+    "gov": "Mechanical",
+    "bore": "93",
+    "stroke": "102",
+    "disp": "2.771",
+    "speed": 1500,
+    "engine": "JE493ZDB-04"
+   },
+   "B": {
+    "prime": [
+     24,
+     30
+    ],
+    "standby": [
+     26,
+     33
+    ],
+    "hz": 50,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "93",
+    "stroke": "102",
+    "disp": "2.771",
+    "speed": 1500,
+    "engine": "JE493ZDB-04"
+   },
+   "D": {
+    "prime": [
+     24,
+     30
+    ],
+    "standby": [
+     26,
+     33
+    ],
+    "hz": 50,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "93",
+    "stroke": "102",
+    "disp": "2.771",
+    "speed": 1500,
+    "engine": "JE493ZDB-04"
+   }
+  },
+  "keep": {
+   "prime": [
+    24,
+    30
+   ],
+   "standby": [
+    26,
+    33
+   ],
+   "hz": 50,
+   "engine": "JE493ZDB-04",
+   "speed": 1500,
+   "cyl": "4",
+   "bore": "93",
+   "stroke": "102",
+   "disp": "2.771",
+   "gov": "Mechanical"
+  },
+  "why": {},
+  "geo": 2.772
+ },
+ {
+  "sha12": "c1ee6deb2a5d",
+  "url": "https://img.35cloud.cn/30012/KF30D5%20Data%20Sheet(1).pdf",
+  "name": "KF30D5 Data Sheet(1).pdf",
+  "model": "KF30D5",
+  "read": {
+   "A": {
+    "prime": [
+     24,
+     30
+    ],
+    "standby": [
+     26.4,
+     33
+    ],
+    "hz": 50,
+    "gov": "Electronic",
+    "cyl": "4",
+    "stroke": "100",
+    "disp": "2.54",
+    "speed": 1500,
+    "engine": "4DW92-39D"
+   },
+   "B": {
+    "prime": [
+     24,
+     30
+    ],
+    "standby": [
+     26.4,
+     33
+    ],
+    "hz": 50,
+    "gov": "Electronic",
+    "cyl": "4",
+    "bore": "90",
+    "stroke": "100",
+    "disp": "2.54",
+    "speed": 1500,
+    "engine": "ADW92-39D"
+   },
+   "D": {
+    "prime": [
+     24,
+     30
+    ],
+    "standby": [
+     26.4,
+     33
+    ],
+    "hz": 50,
+    "gov": "Electronic",
+    "cyl": "4",
+    "bore": "90",
+    "stroke": "100",
+    "disp": "2.54",
+    "speed": 1500,
+    "engine": "4DW92-39D"
+   }
+  },
+  "keep": {
+   "prime": [
+    24,
+    30
+   ],
+   "standby": [
+    26.4,
+    33
+   ],
+   "hz": 50,
+   "engine": "4DW92-39D",
+   "speed": 1500,
+   "cyl": "4",
+   "bore": "90",
+   "stroke": "100",
+   "disp": "2.54",
+   "gov": "Electronic"
+  },
+  "why": {},
+  "geo": 2.545
+ },
+ {
+  "sha12": "ca62ec1fe5cc",
+  "url": "https://img.35cloud.cn/30012/KF30D6%20Data%20Sheet(1).pdf",
+  "name": "KF30D6 Data Sheet(1).pdf",
+  "model": "KF30D6",
+  "read": {
+   "A": {
+    "prime": [
+     24,
+     30
+    ],
+    "standby": [
+     26.4,
+     33
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "90",
+    "disp": "2.54",
+    "speed": 1800,
+    "engine": "4DW92-42D"
+   },
+   "B": {
+    "prime": [
+     24,
+     30
+    ],
+    "standby": [
+     26.4,
+     33
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "stroke": "100",
+    "disp": "2.54",
+    "speed": 1800,
+    "engine": "ADW92-42D"
+   },
+   "D": {
+    "prime": [
+     24,
+     30
+    ],
+    "standby": [
+     26.4,
+     33
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "90",
+    "disp": "2.54",
+    "speed": 1800
+   }
+  },
+  "keep": {
+   "prime": [
+    24,
+    30
+   ],
+   "standby": [
+    26.4,
+    33
+   ],
+   "hz": 60
+  },
+  "why": {
+   "engine": "không đủ 2 lượt giống: A=4DW92-42D | B=ADW92-42D"
+  }
+ },
+ {
+  "sha12": "ddd4a839c941",
+  "url": "https://img.35cloud.cn/30012/KF25D5%20Data%20Sheet(1).pdf",
+  "name": "KF25D5 Data Sheet(1).pdf",
+  "model": "KF25D5",
+  "read": {
+   "A": {
+    "prime": [
+     20,
+     25
+    ],
+    "standby": [
+     22,
+     27.5
+    ],
+    "hz": 50,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "90",
+    "stroke": "100",
+    "disp": "2.54",
+    "speed": 1500,
+    "engine": "4DW92-35D"
+   },
+   "B": {
+    "prime": [
+     20,
+     25
+    ],
+    "standby": [
+     22,
+     27.5
+    ],
+    "hz": 50,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "90",
+    "stroke": "100",
+    "disp": "2.54",
+    "speed": 1500,
+    "engine": "ADW92-35D"
+   },
+   "D": {
+    "prime": [
+     20,
+     25
+    ],
+    "standby": [
+     22,
+     27.5
+    ],
+    "hz": 50,
+    "gov": "Mechanical",
+    "cyl": "2",
+    "bore": "90",
+    "stroke": "100",
+    "disp": "2.54",
+    "speed": 1500
+   }
+  },
+  "keep": {
+   "prime": [
+    20,
+    25
+   ],
+   "standby": [
+    22,
+    27.5
+   ],
+   "hz": 50
+  },
+  "why": {
+   "engine": "không đủ 2 lượt giống: A=4DW92-35D | B=ADW92-35D"
+  }
+ },
+ {
+  "sha12": "dfa7bf5f15e2",
+  "url": "https://img.35cloud.cn/30012/KF55D6%20Data%20Sheet.pdf",
+  "name": "KF55D6 Data Sheet.pdf",
+  "model": "KF55D6",
+  "read": {
+   "A": {
+    "prime": [
+     44,
+     55
+    ],
+    "standby": [
+     48,
+     60
+    ],
+    "hz": 60,
+    "gov": "Electronic",
+    "cyl": "4",
+    "bore": "102",
+    "disp": "3.86",
+    "speed": 1800,
+    "engine": "4DX22-75D"
+   },
+   "B": {
+    "prime": [
+     44,
+     55
+    ],
+    "standby": [
+     48,
+     60
+    ],
+    "hz": 60,
+    "gov": "Electronic",
+    "cyl": "4",
+    "bore": "102",
+    "disp": "3.86",
+    "speed": 1800,
+    "engine": "ADX22-75D"
+   },
+   "D": {
+    "prime": [
+     44,
+     55
+    ],
+    "standby": [
+     48,
+     60
+    ],
+    "hz": 60,
+    "gov": "Electronic",
+    "cyl": "4",
+    "bore": "102",
+    "disp": "3.86",
+    "speed": 1800,
+    "engine": "4DX22-75D"
+   }
+  },
+  "keep": {
+   "prime": [
+    44,
+    55
+   ],
+   "standby": [
+    48,
+    60
+   ],
+   "hz": 60,
+   "engine": "4DX22-75D",
+   "speed": 1800,
+   "cyl": "4",
+   "disp": "3.86"
+  },
+  "why": {
+   "geo": "stroke: không đủ 2 lượt giống: ",
+   "gov": "qua 2 lượt nhưng trượt kiểm chéo: ABD=Electronic (NCC khác {\"electronic\":[\"voltgent\"]})"
+  }
+ },
+ {
+  "sha12": "e73d9619642d",
+  "url": "https://img.35cloud.cn/30012/KI35D6%20Data%20Sheet.pdf",
+  "name": "KI35D6 Data Sheet.pdf",
+  "model": "KI35D6",
+  "read": {
+   "A": {
+    "prime": [
+     28,
+     35
+    ],
+    "standby": [
+     31,
+     39
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "93",
+    "disp": "2.771",
+    "speed": 1800,
+    "engine": "JE493ZDB-03"
+   },
+   "B": {
+    "prime": [
+     28,
+     35
+    ],
+    "standby": [
+     31,
+     39
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "stroke": "102",
+    "disp": "2.771",
+    "speed": 1800,
+    "engine": "JE493ZDB-03"
+   },
+   "D": {
+    "prime": [
+     28,
+     35
+    ],
+    "standby": [
+     31,
+     39
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "93",
+    "disp": "2.771",
+    "speed": 1800,
+    "engine": "JE493ZDB-03"
+   }
+  },
+  "keep": {
+   "prime": [
+    28,
+    35
+   ],
+   "standby": [
+    31,
+    39
+   ],
+   "hz": 60,
+   "engine": "JE493ZDB-03",
+   "speed": 1800,
+   "cyl": "4",
+   "disp": "2.771"
+  },
+  "why": {
+   "geo": "stroke: không đủ 2 lượt giống: B=102",
+   "gov": "qua 2 lượt nhưng trượt kiểm chéo: ABD=Mechanical (NCC khác {\"mechanical\":[\"jet-power\"]})"
+  }
+ },
+ {
+  "sha12": "eb407b08fcd8",
+  "url": "https://img.35cloud.cn/30012/KF20D6%20Data%20Sheet.pdf",
+  "name": "KF20D6 Data Sheet.pdf",
+  "model": "KF20D6",
+  "read": {
+   "A": {
+    "prime": [
+     16,
+     20
+    ],
+    "standby": [
+     17.6,
+     22
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "85",
+    "stroke": "100",
+    "speed": 1800,
+    "engine": "4DW81-28D"
+   },
+   "B": {
+    "prime": [
+     16,
+     20
+    ],
+    "standby": [
+     17.6,
+     22
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "85",
+    "stroke": "100",
+    "disp": "2.27",
+    "speed": 1800,
+    "engine": "ADW81-28D"
+   },
+   "D": {
+    "prime": [
+     16,
+     20
+    ],
+    "standby": [
+     17.6,
+     22
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "85",
+    "disp": "2.27",
+    "speed": 1800,
+    "engine": "4DW81-28D"
+   }
+  },
+  "keep": {
+   "prime": [
+    16,
+    20
+   ],
+   "standby": [
+    17.6,
+    22
+   ],
+   "hz": 60,
+   "engine": "4DW81-28D",
+   "speed": 1800,
+   "cyl": "4",
+   "bore": "85",
+   "stroke": "100",
+   "disp": "2.27",
+   "gov": "Mechanical"
+  },
+  "why": {},
+  "geo": 2.27
+ },
+ {
+  "sha12": "edd2f64ba50b",
+  "url": "https://img.35cloud.cn/30012/KF45D6%20Data%20Sheet(1).pdf",
+  "name": "KF45D6 Data Sheet(1).pdf",
+  "model": "KF45D6",
+  "read": {
+   "A": {
+    "prime": [
+     36,
+     45
+    ],
+    "standby": [
+     40,
+     50
+    ],
+    "hz": 60,
+    "gov": "Electronic",
+    "cyl": "4",
+    "bore": "102",
+    "disp": "3.86",
+    "speed": 1800,
+    "engine": "4DX21-61D"
+   },
+   "B": {
+    "prime": [
+     36,
+     45
+    ],
+    "standby": [
+     40,
+     50
+    ],
+    "hz": 60,
+    "gov": "Electronic",
+    "cyl": "4",
+    "bore": "102",
+    "disp": "3.86",
+    "speed": 1800,
+    "engine": "ADX21-61D"
+   },
+   "D": {
+    "prime": [
+     36,
+     45
+    ],
+    "standby": [
+     40,
+     50
+    ],
+    "hz": 60,
+    "gov": "Electronic",
+    "cyl": "2",
+    "bore": "102",
+    "stroke": "118",
+    "disp": "3.86",
+    "speed": 1800
+   }
+  },
+  "keep": {
+   "prime": [
+    36,
+    45
+   ],
+   "standby": [
+    40,
+    50
+   ],
+   "hz": 60
+  },
+  "why": {
+   "engine": "không đủ 2 lượt giống: A=4DX21-61D | B=ADX21-61D"
+  }
+ },
+ {
+  "sha12": "ee1189244ee6",
+  "url": "https://img.35cloud.cn/30012/KI25D6%20Data%20Sheet.pdf",
+  "name": "KI25D6 Data Sheet.pdf",
+  "model": "KI25D6",
+  "read": {
+   "A": {
+    "prime": [
+     20,
+     25
+    ],
+    "standby": [
+     22,
+     28
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "93",
+    "disp": "2.771",
+    "speed": 1800,
+    "engine": "JE493DB-03"
+   },
+   "B": {
+    "prime": [
+     20,
+     25
+    ],
+    "standby": [
+     22,
+     28
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "stroke": "102",
+    "disp": "2.771",
+    "speed": 1800,
+    "engine": "JE493DB-03"
+   },
+   "D": {
+    "prime": [
+     20,
+     25
+    ],
+    "standby": [
+     22,
+     28
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "93",
+    "disp": "2.771",
+    "speed": 1800,
+    "engine": "JE493DB-03"
+   }
+  },
+  "keep": {
+   "prime": [
+    20,
+    25
+   ],
+   "standby": [
+    22,
+    28
+   ],
+   "hz": 60,
+   "engine": "JE493DB-03",
+   "speed": 1800,
+   "cyl": "4",
+   "disp": "2.771",
+   "gov": "Mechanical"
+  },
+  "why": {
+   "geo": "stroke: không đủ 2 lượt giống: B=102"
+  }
+ },
+ {
+  "sha12": "f733a18ea4e0",
+  "url": "https://img.35cloud.cn/30012/KI45D6%20Data%20Sheet.pdf",
+  "name": "KI45D6 Data Sheet.pdf",
+  "model": "KI45D6",
+  "read": {
+   "A": {
+    "prime": [
+     36,
+     45
+    ],
+    "standby": [
+     40,
+     50
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "93",
+    "disp": "2.771",
+    "speed": 1800,
+    "engine": "JE493ZLDB-01"
+   },
+   "B": {
+    "prime": [
+     36,
+     45
+    ],
+    "standby": [
+     40,
+     50
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "93",
+    "disp": "2.771",
+    "speed": 1800,
+    "engine": "JE493ZLDB-01"
+   },
+   "D": {
+    "prime": [
+     36,
+     45
+    ],
+    "standby": [
+     40,
+     50
+    ],
+    "hz": 60,
+    "gov": "Mechanical",
+    "cyl": "4",
+    "bore": "93",
+    "disp": "2.771",
+    "speed": 1800,
+    "engine": "JE493ZLDB-01"
+   }
+  },
+  "keep": {
+   "prime": [
+    36,
+    45
+   ],
+   "standby": [
+    40,
+    50
+   ],
+   "hz": 60,
+   "engine": "JE493ZLDB-01",
+   "speed": 1800,
+   "cyl": "4",
+   "disp": "2.771"
+  },
+  "why": {
+   "geo": "stroke: không đủ 2 lượt giống: ",
+   "gov": "qua 2 lượt nhưng trượt kiểm chéo: ABD=Mechanical (NCC khác {\"mechanical\":[\"jet-power\"]})"
+  }
+ }
+]

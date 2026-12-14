@@ -1,0 +1,22 @@
+# Bàn giao: koten-ocr-2 (việc tiếp sau #1686) — 14/12/2026
+
+Phiên pdf-dot-3b dừng ở đây vì context đã quá ngưỡng 45 % (chỉ dẫn điều phối 14/12). #1686 XONG: SHA cuối **840f96eb** (gộp main 82c07c3d), không xung đột, CI xanh, top 30 13 lượt / 0 chưa giải thích — ngừng đẩy để soát.
+
+## Việc phiên mới làm (Khoa trả lời 14/12, qua điều phối) — PR nháp riêng `feat/koten-ocr-2` từ `origin/main` (sau khi #1686 vào, hoặc chồng lên `pdf-dot-3/b` và ghi rõ)
+1. Bảng OCR cũ KHÁC URL (n4001 / 4002 Cummins "(5)", 4009 / 4010 Kofo, 4011 / 4012 Yangdong, 4014 / 4015 Perkins "(5)"): KHÔNG thay bảng. Dòng cùng tổ máy + động cơ + công suất với lượt mới (bản "(3)", "(7)", "(10)", không số) → chỉ THÊM ô xi lanh / dung tích / điều tốc vào dòng cũ, giữ mọi ô cũ, ghi NGUỒN của ô thêm (URL / sha256 tệp mới — khác nguồn của dòng; cần cách ghi nguồn từng ô, vd. thêm nguồn mới n40xx và ghi chú trong .md của bảng cũ; hỏi điều phối nếu verify không cho). Ô cũ khác số lượt mới → giữ ô cũ, liệt kê. Ứng viên: 132 dòng loại `da-co-o-nguon-khac` có `n4001/4002/4009–4012/4014/4015` ở `pdf-dot-3b-script/data/kotload.tsv` (Cummins 50 30, Cummins 60 28, Perkins 50 22, Perkins 60 5, Kofo 50 12, Kofo 60 12, Yangdong 50 10, Yangdong 60 13). Cách đã dùng cho bảng cùng URL: `kotload.mjs` (khối "(1) Thêm ô vào dòng cũ").
+2. Sửa mã đọc sai bằng ngoại lệ tường minh (đã nhìn ảnh): n4005 "KB30DS" → KB30D5, "KB60DS" → KB60D5; n4014 "KP180DS5" → KP180D5. Sau khi sửa, dòng mới KP180D5 (Perkins 50 Hz, 1106A-70TAG3, 144/180 · 160/200, 6 / 7.01 / Mechanical) là cùng máy với dòng cũ → thêm ô vào dòng cũ theo mục 1, không thêm bản ghi.
+3. Dòng tờ tự làm tròn kW ≠ 0,8 × kVA: NẠP như tờ in, chỉ dòng ≥ 2 lượt cùng số VÀ đã soát ảnh; ngoại lệ tường minh từng dòng, không nới luật chung. Danh sách đủ (bộ đọc `kotdecide.mjs`, lý do "qua 2 lượt nhưng trượt kiểm chéo"), 20 dòng; mọi dòng đã nhìn ảnh, ảnh khớp số:
+   - Làm tròn thật (17): KB18D5 15/18 · 16/20 (BD), KY31D5 25/31 · 28/34, KY75D5 60/75 · 66/80, KF15D5 12/15 · 13/17 (AD), KB29D6 23/29 · 25/32, KB38D6 30/38 · 33/42, KC475D5 380/475 · 418/520, KC345D5 275/345 · 300/375, KS15D5 12/15 · 13/17 (BD), KP15D5 12/15 · 13/17, KP900D5 728/900 · 800/1000, KP1350D5 1100/1350 · 1200/1500, KS110D6 88/110 · 97/120, KR44D6 35/44 · 39/48 (AD), KP15D6 12/15 · 13/17, KDP-357 285/357 · 315/394, KDP-1350 1100/1350 · 1200/1500 (ABD = cả 3 lượt).
+   - KHÔNG phải làm tròn (3, không nạp theo mục này): "KWE00D6" / "KWE55D6" (mã đọc sai của KW600D6 / KW688D6, bộ chuẩn hoá mã không nhận "E"), KR80D5 (tờ in mã KR80D5 cho dòng 100 kVA — lỗi của tờ). Báo cáo trước ghi "18 dòng": số đúng là 17 dòng làm tròn + 3 dòng khác.
+   - Dòng nào nạp vẫn cần mã động cơ qua luật (≥ 2 lượt + có ở NCC khác) và không trùng tổ máy + động cơ đã có ở koten.
+4. 16 tờ đơn KF / KI: giữ catalogue, chưa thay.
+5. Xem trước PR #1693 ("Sửa nhỏ 14/12", nạp 3 tờ koten KDY) để tránh xung đột trên `cn/koten-power.json`.
+6. lees 9 máy bù công suất leaflet: CHƯA làm (sau khi #1680, #1688 vào main). Lưu ý: trên main 82c07c3d 8 / 9 máy đã có công suất từ tờ chữ, trùng leaflet; chỉ LSSM2500S3 thiếu (câu C6 ở `cau-hoi/pdf-dot-3b.md`).
+7. Câu hỏi: `cau-hoi/koten-ocr-2.md` trên `dieu-phoi` (mỗi câu một dòng; không có thì `- [x] không có câu hỏi`).
+
+## Dữ liệu / cách chạy lại
+- Chữ OCR (3 lượt A / B / D + hộp chữ): nhánh tạm `pdf-dot-3/ocr`, `ocr/out/koten-power/<sha12>/` (meta.json có URL, sha256, dpi). PDF chỉ ở `actions/cache` của nhánh đó; ảnh soát: thêm dòng vào `ocr/show.tsv` (toạ độ ảnh A 300 dpi) rồi push nhánh → ảnh base64 trong log job, giải bằng `unlog.mjs`.
+- Script: `nghiem-thu/pdf-dot-3b-script/` (README trong `pdf-dot-3b.md` mục 6). Dữ liệu trung gian: `data/kot.json` (catalogue, từng dòng × lượt, keep / why), `data/kots.json` (tờ đơn), `data/kotload.tsv` (phân loại khi nạp). Bảng tra NCC khác: `node xref.mjs <wt> xref.json koten-power` (dựng lại, ~2 MB).
+- Thứ tự: `xref.mjs` → `kotdecide.mjs <wt> <ocr/out/koten-power> xref.json kot.json` → `kotsheet.mjs … kots.json` → `kotload.mjs <wt> kot.json kots.json <ocr dir> kotload.tsv` → `verify.mjs`, `recdiff.mjs`, `onlyadd.mjs`, `cellcheck.mjs`, test `pdf-dot-3b-koten-ocr.test.mjs`, spec-diff, quality --check, tab-to-may-so, do-gop (2 lượt song song tối đa; ĐỪNG chạy trọn bộ test cùng lúc — OOM đã giết một lượt).
+- Bẫy mới đã ghi ở `suppliers/CLAUDE.md` (mục "PDF đợt 3 phần B").
+- Gửi tin về phiên điều phối từ phiên cloud bị từ chối (elevated_session_untrusted_device): báo qua `trang-thai/`.
