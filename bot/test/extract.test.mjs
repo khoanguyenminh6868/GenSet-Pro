@@ -384,6 +384,22 @@ test("tệp trùng tên với bản đã đánh số sẵn trên trang: không h
   assert.deepEqual(r.files.map((f) => f.name), ["Appendix.pdf", "Appendix (1).pdf", "Appendix (2).pdf"]);
 });
 
+// Trang nạp tệp nhiều đợt (IB2600617747, 15/12/2026): counts = số nút tải trang có sau mỗi lần chờ.
+const filesAfter = async (counts) => {
+  const all = Array.from({ length: 9 }, (_, i) => ({ id: `00000000-0000-0000-0000-00000000000${i + 1},T${i + 1}.pdf` }));
+  const page = { downloads: all.slice(0, counts[0]), search: "?notifyNo=IB1", onTick: (n) => { page.downloads = all.slice(0, counts[Math.min(n, counts.length - 1)]); } };
+  return { r: await runSnippet("files-extract.js", page), ticks: page.ticks };
+};
+test("danh sách tệp: trang nạp dần thì đọc lại tới khi đủ, không trả bản thiếu", async () => {
+  assert.equal((await filesAfter([3, 4])).r.files.length, 4);
+  assert.equal((await filesAfter([1, 1, 3, 4, 4, 6])).r.files.length, 6, "đứng yên hai lần rồi tăng tiếp");
+});
+test("danh sách tệp: đủ ngay thì chỉ chờ thêm hai nhịp; đọc hụt giữa chừng giữ bản đủ; nhảy mãi thì dừng ở trần", async () => {
+  const a = await filesAfter([4]); assert.deepEqual([a.r.files.length, a.ticks], [4, 2]);
+  assert.equal((await filesAfter([4, 2, 4])).r.files.length, 4);
+  const z = await filesAfter([1, 2, 3, 4, 5, 6, 7, 8, 9]); assert.equal(z.r.files.length, 9); assert.ok(z.ticks <= 9);
+});
+
 // ---------- các điểm "nên sửa" của soát #1397 (09/12/2026) ----------
 test("kết quả chưa có danh sách nhà thầu, gói nhiều phần: ghi tên phần ở từng dòng", async () => {
   const kq = { lotResultDTO: [{ lotNo: "P1", lotName: "Phần 1" }, { lotNo: "P2", lotName: "Phần 2" }], lotOpenDetails: [

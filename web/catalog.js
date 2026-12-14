@@ -6381,6 +6381,23 @@
     { genset: "LSY22S-6", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), a3 14/12/2026", why: "[lees n1633] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
     { genset: "LSY28S3-6", engine: "YND490D", keys: ["disp"], khoa: "luật brief đợt 3 (Khoa 13/12/2026), a3 14/12/2026", why: "[lees n1645] tờ disp 2.54 ↔ 2.4: bobig-power / waeta-fujian / wintpower: mâu thuẫn mọi NCC khác, bỏ ô đó" },
   ];
+  // a5 (Khoa đồng ý qua điều phối 14/12/2026: tờ có đủ kVA và kW, chỉ lệch dòng): the power lines of 10 sheets whose cells the
+  // four-pair reading above does not take, word for word, [line, figure] for kVA then kW of each level. The prime level is left out
+  // where the sheet prints no prime figure ("| Prime | kVA" + "| kW | /", "| kW | N/A"; LSSM2500S3 prints the prime kW 1800 but
+  // no kVA). NOT read (listed, nghiem-thu/lees-a5.md): LSP70S3-6 n1403 (71 kVA, the name says 70), LSP88S3-E n1467 / LSP200S3-E n1556
+  // (the standby line holds 64 / 144 = 0.8 × the PRIME kVA: cells out of order), LSIM650S3 n1530 (650 / 520 for both levels).
+  const LEES_POWER = {
+    "LSC275S3-6": { n: 1347, levels: { standby: [["| Standby | kVA | 275", 275], ["| kW | 220", 220]] } },
+    "LSC680S3": { n: 1434, levels: { standby: [["| Standby | kVA | 680", 680], ["| kW | 544", 544]] } },
+    "LSIC825S3": { n: 1437, levels: { standby: [["| Standby | kVA | 825", 825], ["| kW | 660", 660]] } },
+    "LSSM2500S3": { n: 1456, levels: { standby: [["| kVA | 2500", 2500], ["| Standby | kW | 2000", 2000]] } },
+    "LSC688S3": { n: 1511, levels: { standby: [["| kVA | 688", 688], ["| Standby | kW | 550", 550]] } },
+    "LSV660S3-E": { n: 1524, levels: { standby: [["| kVA | 660", 660], ["| Standby | 528", 528]], prime: [["| kVA | 600", 600], ["| Power | Prime | 480 | ØThe 50Hz generator set offers a AUS 2012 listing and CE 2015", 480]] } },
+    "LSC200S3-E": { n: 1549, levels: { standby: [["| kVA | 200", 200], ["| Standby | 160", 160]], prime: [["| kVA | 180", 180], ["| Power | Prime | 144", 144]] } },
+    "LSC220S3-E": { n: 1550, levels: { standby: [["| kVA | 220", 220], ["| Standby | 176", 176]], prime: [["| kVA | 200", 200], ["| Power | Prime | 160", 160]] } },
+    "LSC250S3-E": { n: 1551, levels: { standby: [["| kVA | 250", 250], ["| Standby | 200", 200]], prime: [["| kVA | 225", 225], ["| Power | Prime | 180", 180]] } },
+    "LSC275S3-E": { n: 1552, levels: { standby: [["| kVA | 275", 275], ["| Standby | 220", 220]], prime: [["| kVA | 250", 250], ["| Power | Prime | 200", 200]] } },
+  };
   SHEET_FORMATS.push({ supplierId: "lees-power", format: "leesLS", parts: true, title: /^Datasheet: LS[A-Z]*\d+[A-Z0-9]*(-[0-9A-Z]+)?$/, drop: LEES_DROP, altOnEngine: true });
   SHEET_PICK.leesLS = (lines) => {
     const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
@@ -6409,6 +6426,20 @@
     if (pairs.length === 4 && pairs.map((p) => p.u).join() === "kVA,kW,kVA,kW" && sbW && prW && sbW.i < prW.i && pairs[0].v > pairs[2].v) {
       o.power = { standby: { kVA: pairs[0].v, kW: pairs[1].v }, prime: { kVA: pairs[2].v, kW: pairs[3].v } };
       new Set([...pairs.map((p) => p.i), ...pairs.filter((p) => p.also).map((p) => p.also), sbW.i, prW.i]).forEach(keep);
+    } else if (LEES_POWER[o.genset]) {
+      // a5: the sheet's own lines, listed per set (LEES_POWER); each level only when both lines stand once in the head block, the
+      // figure is the listed one, kW = 0.8 × kVA (1 %), the standby kVA is the set name's figure and above the prime kVA.
+      const lv = {}, used = {};
+      for (const [level, pair] of Object.entries(LEES_POWER[o.genset].levels)) {
+        const at = pair.map(([line, v]) => { const x = L.map((l, i) => i).filter((i) => i > 0 && i < fi && L[i] === line); return x.length === 1 && c(x[0]).includes(String(v)) ? x[0] : -1; });
+        const [kVA, kW] = pair.map(([, v]) => v);
+        if (at.some((i) => i < 0) || Math.abs(kW - 0.8 * kVA) > 0.01 * kW) { o.notes.push(["LEES_POWER: dòng / số không khớp", "power", `${level} ${pair.map(([l]) => l).join(" ¦ ")}`]); continue; }
+        lv[level] = { kVA, kW }; used[level] = at;
+      }
+      const named = +(o.genset.match(/^LS[A-Z]*(\d+)/) || [])[1];
+      if (lv.standby && lv.standby.kVA !== named) { o.notes.push(["LEES_POWER: kVA standby khác số trong tên máy", "power", `${lv.standby.kVA} / ${o.genset}`]); delete lv.standby; }
+      if (lv.prime && (!lv.standby || lv.prime.kVA >= lv.standby.kVA)) { o.notes.push(["LEES_POWER: prime không nhỏ hơn standby", "power", o.genset]); delete lv.prime; }
+      if (Object.keys(lv).length) { o.power = lv; Object.keys(lv).forEach((level) => used[level].forEach(keep)); }
     } else o.notes.push(["ô công suất khác mẫu", "power", pairs.map((p) => `${p.u} ${p.v}`).join(", ")]);
     const hz = +(L[fi].match(/\| (50|60)(?: \||$)/) || [])[1];
     const rs = L.findIndex((l, i) => i < 60 && /^\| Rated speed \| rpm \| (1500|1800)( \||$)/.test(l));
