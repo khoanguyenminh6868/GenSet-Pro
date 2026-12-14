@@ -2597,13 +2597,13 @@
   // Not a general rule: other suppliers' two-cell rows ("| Model | 4B3.9-G11") are a label and its value.
   // n200–n205 = the pages n101–n106 crawled again 13/12/2026 (thu-cao/dot6-g9), kept BESIDE the old snapshot: the new page no
   // longer prints the set's "Noise(LP1m)" line, so the old page stays for that cell (brief: a missing cell keeps the old one).
-  // C3 (Khoa duyệt 15/12/2026, cau-hoi/web-dot-6-bo-cuc.md): the other supermaly pages with this layout (#1667) listed too, 59 of 61:
-  // n181 / n182 are left out for now: their own set (SP70GFS / SP42GFS, "Fuel Grade：…diesel") gives diesel alternator records UC224E /
-  // BC184H that acepow-fuan n251 reads as gas (fuel-p1-p2 invariant: one key, one fuel). Khoa to decide (cau-hoi/web-dot-6-supermaly-61.md).
+  // C3 (Khoa duyệt 15/12/2026, cau-hoi/web-dot-6-bo-cuc.md): the 61 other supermaly pages with this layout (#1667) listed too. n181 / n182
+  // (SP70GFS / SP42GFS, "Fuel Grade：…diesel") give diesel alternator records UC224E / BC184H that acepow-fuan n251 reads as gas: fine since
+  // Khoa 15/12/2026 (C5): the one-key-one-fuel invariant (fuel-p1-p2) holds for ENGINES only, an alternator serves diesel and gas sets.
   const PAIR_LABEL_ROWS = [
     { supplierId: "supermaly", n: [200, 201, 202, 203, 204, 205], khoa: "Khoa 14/12/2026" },
     { supplierId: "supermaly", khoa: "Khoa 15/12/2026 (C3)", n: [108, 109, 116, 117, 119, 120, 121, 122, 127, 128, 129, 130, 131, 132, 134, 135, 136, 137, 138, 139, 141,
-      143, 144, 146, 148, 149, 151, 152, 154, 156, 159, 160, 162, 163, 164, 165, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 183, 184,
+      143, 144, 146, 148, 149, 151, 152, 154, 156, 159, 160, 162, 163, 164, 165, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184,
       185, 186, 187, 188, 189, 190, 191, 192, 193] },
   ];
   // C4 (Khoa duyệt 15/12/2026): suppliers whose page of several sets lists RELATED sets after its own; those sets take no make from the

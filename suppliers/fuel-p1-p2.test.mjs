@@ -110,10 +110,12 @@ test("soát #1294: URL / tên trang — bi-fuel, dual-fuel viết rời, propane
 let allRecs = null;
 const everyRec = () => allRecs || (allRecs = fs.readdirSync(new URL("./cn/", import.meta.url)).filter((f) => f.endsWith(".json")).map((f) => { const s = real(f.slice(0, -5)); return { s, recs: C.fromSupplier(s) }; }));
 
-test("bất biến cn/: không khoá động cơ / đầu phát nào vừa có bản ghi diesel vừa có bản ghi khí / xăng / dual", () => {
+// Chỉ khoá ĐỘNG CƠ (Khoa 15/12/2026, câu C5 web-dot-6-supermaly-61): một đầu phát dùng được cho cả tổ máy diesel và khí (UC224E / BC184H:
+// supermaly n181 / n182 diesel, acepow-fuan n251 khí), nên khoá đầu phát không chịu bất biến. Gợi ý xét nhiên liệu theo DÒNG NCC (config-bot (6)).
+test("bất biến cn/: không khoá động cơ nào vừa có bản ghi diesel vừa có bản ghi khí / xăng / dual (đầu phát miễn)", () => {
   const by = new Map();
   for (const { recs } of everyRec()) for (const o of recs) {
-    if (!o.fuel || (o.kind !== "engine" && o.kind !== "alternator")) continue;
+    if (!o.fuel || o.kind !== "engine") continue;
     const k = `${o.kind}|${C.keyOf(o.model)}`;
     if (!by.has(k)) by.set(k, { diesel: [], other: [] });
     by.get(k)[o.fuel === "diesel" ? "diesel" : "other"].push(`${o.supplierId} n${o.n} ${o.fuel}/${o.fuelFrom}`);
