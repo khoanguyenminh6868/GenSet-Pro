@@ -5,5 +5,5 @@
 - Bỏ vì lệch / trượt kiểm chéo: 103 dòng catalogue + 5 tờ đơn; NCC khác không nạp (vai hãng / OCR vỡ cột / không có bảng tổ máy).
 - Báo cáo `nghiem-thu/pdf-dot-3b.md` + `.tsv` + `-top30.tsv`; script `nghiem-thu/pdf-dot-3b-script/`.
 - C5 (lees leaflet, Khoa ok): không còn việc — 8/9 máy đã có công suất từ #1665; câu mới C6 (LSSM2500S3). Câu ở `cau-hoi/pdf-dot-3b.md`. Câu chờ Khoa (ở báo cáo): thay 8 bảng OCR cũ khác URL; sửa mã đọc sai KB30DS / KB60DS / KP180DS5; tờ tự làm tròn ≠ 0,8; 16 tờ đơn trùng dòng catalogue; bù công suất lees leaflet (sau #1665).
-- Việc tay: xoá nhánh tạm `pdf-dot-3/ocr` (+ log run 49280422007, 49281576949 có ảnh soát) — proxy cấm xoá ref.
+- Việc tay: xoá nhánh tạm `pdf-dot-3/ocr` (+ log run 49280422007, 49281576949 có ảnh soát) — proxy cấm xoá ref. 16:15 UTC: main f7b34c49 (#1688…) làm #1686 xung đột lại — CHỈ ở `suppliers/CLAUDE.md` (dòng bẫy kề nhau, gộp tay như các lần trước); chưa đẩy vì điều phối dặn ngừng đẩy để soát — điều phối / phiên sau gộp khi cần.
 - DỪNG (context > 45 %): bàn giao việc `feat/koten-ocr-2` (Khoa trả lời 14/12: thêm ô cho bảng OCR cũ khác URL, sửa 3 mã, nạp 17 dòng làm tròn, giữ tờ đơn) ở `nghiem-thu/koten-ocr-2-ban-giao.md`. send_message về điều phối bị từ chối → báo qua tệp này.
