@@ -28,9 +28,11 @@ test("62 tờ đọc bằng mẫu mới (49 + 13 tờ khác tần số / điện
     assert.ok(o, t.title);
     assert.equal(`Datasheet: ${o.genset}`, t.title);
   }
-  // Còn 2 bảng tờ cũ (+ 1 tiêu đề khác dạng): n1088 TP550T (tờ khác mẫu), n1118 TP220TS (link 50 Hz chứa tờ 60 Hz 277/480 V).
+  // Còn 1 bảng tờ cũ (+ 1 tiêu đề khác dạng): n1088 TP550T (tờ khác mẫu). n1118 TP220TS (link 50 Hz chứa tờ 60 Hz 277/480 V) đã bỏ
+  // (sua-nho-1412-b, Khoa duyệt 14/12/2026; soat-1662 câu 1).
   // 12 bảng tờ cũ 60 Hz (TP1375TS, TX1500TS, TP1100TS, TP385TS, TP220TS, TSO165ZS × 127/220 V và 220/380 V) nay đọc bằng mẫu, cùng n.
-  assert.deepEqual(old.map((t) => t.n).sort(), [1088, 1118]);
+  assert.deepEqual(old.map((t) => t.n).sort(), [1088]);
+  assert.ok(!S.sources.some((s) => s.n === 1118) && !fs.existsSync(path.join(ROOT, "sources", "westinpower", "1118.md")));
   for (const t of old) assert.ok(recs.some((o) => o.n === t.n), t.title);
 });
 
@@ -131,7 +133,7 @@ test("luật hình học của sheetGates chạy với \"152mm×180 mm\" (soát 
 test("T → L → Z (Khoa duyệt 13/12/2026, nghiem-thu/pdf-dot-1a-cuoi.md câu 1): mỗi tổ máy (tên gốc + đuôi S + động cơ + tần số + điện áp, westinpower-tan-so 14/12/2026) còn đúng MỘT bản, bản ưu tiên nhất có trên trang", () => {
   const g = new Map();
   // Bảng tờ cũ không ghi điện áp: tần số + điện áp theo chữ tờ cùng URL (sources/westinpower/<n>.md).
-  const OLD_CFG = { 1088: "50|230/400", 1118: "60|277/480" };
+  const OLD_CFG = { 1088: "50|230/400" };
   for (const t of sheets) {
     const name = t.title.replace(/^Datasheet: /, ""), m = name.match(/^([A-Z]+\d+)([TLZ])(S?)(?:-.*)?$/);
     if (!m) continue;

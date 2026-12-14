@@ -83,7 +83,13 @@ NAMING["westinpower"] = byFile; // PDF đợt 1a (tiếp): "TP2500T.pdf", "TP110
 // 220/127V-60Hz-3Phase", catalog.js setVoltKey), never from the link. The link's folders ("60Hz/TP/TP1100(127 220V)/…") must
 // agree with the sheet: a "50Hz/" link holding a 60 Hz sheet (TP220LS, TP220ZS) is not taken (listed with the two values).
 // Only westinpower. (T / L / Z, one per set, is applied after this, within one frequency + voltage: suppliers/CLAUDE.md.)
-export const SHEET_VARIANT = { westinpower: (o) => C.setVoltKey(o.freq, o.setVolt) || "" };
+// koten-power (sua-nho-1412-b, Khoa duyệt 14/12/2026): a koten sheet of another FREQUENCY is its own configuration too (KDY-100/S
+// LR4M3L-D 50 Hz ↔ 60 Hz; KDY-70/S LR4B3Z-D 50 Hz beside the web's 60 Hz row): the key adds the frequency the reader gives (the
+// head's, only when the power row agrees with it: KDY-70/S "60HZ YTO 70KVA" heads "50Hz" and prints "60/1800", no frequency, key
+// ""), and a sheet whose frequency is not the web row's (`FREQ_CONFIG`) is taken as its own configuration, not left out. Only
+// koten: other suppliers keep "one sheet per set + engine" and "another frequency than the web row is not taken".
+export const SHEET_VARIANT = { westinpower: (o) => C.setVoltKey(o.freq, o.setVolt) || "", "koten-power": (o) => (o.freq ? String(o.freq) : "") };
+export const FREQ_CONFIG = new Set(["koten-power"]);
 export function linkAgrees(id, url, o) {
   if (id !== "westinpower") return null;
   const u = decodeURIComponent(new URL(url).pathname), f = u.match(/\/(50|60)Hz\//), v = u.match(/\((\d{3}) (\d{3})V\)\//);
@@ -219,9 +225,10 @@ function webSets(id, skip) {
 // "CURSOR13TE2A.S551", pauway "D31" of "YC6TC840-D31"): the same engine written short, neither its own configuration nor the web's
 // (that would be guessing the rest of the code); a sheet of another frequency than the web row of the same engine.
 // sheetTake(sets, o, text) → { take: true, kind: "web" | "moi" | "cau-hinh-rieng" | "hai-dong-co", why } | { take: false, why }.
-export function sheetTake(sets, o, text) {
+export function sheetTake(sets, o, text, id = "") {
   const why = webFit(sets, o);
   if (!why) return { take: true, kind: "web", why: null };
+  if (FREQ_CONFIG.has(id) && why.startsWith("tần số khác web")) return { take: true, kind: "cau-hinh-rieng", why: `${why}: cấu hình riêng theo tần số (FREQ_CONFIG)` };
   if (why === "model chưa có trên web") return { take: true, kind: "moi", why };
   if (why.startsWith("web ghi thêm động cơ khác cùng dòng")) return { take: true, kind: "hai-dong-co", why };
   if (why.startsWith("động cơ khác web")) {
@@ -379,7 +386,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       if (sum(C.sheetPick(id, o.rows)) !== sum(o)) { (log.reread = log.reread || []).push(`${l.url}\t${o.genset}`); continue; }
       const k = C.gensetKeyOf(o.genset) + "|" + C.keyOf(o.engine) + (SHEET_VARIANT[id] ? "|" + SHEET_VARIANT[id](o) : "");
       if (!cand.has(k)) cand.set(k, []);
-      cand.get(k).push({ l, d, o, ...sheetTake(sets, o, d.text) });
+      cand.get(k).push({ l, d, o, ...sheetTake(sets, o, d.text, id) });
     }
     // A sheet kept before keeps its n (sources, CUT_JOIN_LINES and the standard's ids name it); a sheet taken now for the first
     // time gets the next n after every n used (PDF câu 8: the sheets of (a) / (b) / (d) come after the 1,148 of PDF đợt 1).
