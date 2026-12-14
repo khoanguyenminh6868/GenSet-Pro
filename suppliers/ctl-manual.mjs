@@ -142,9 +142,14 @@ const FN_TOKENS = [
   [/hệ số công suất/i, "ctl_words:power factor"],
 ];
 // Tên phần → danh sách nhóm token [{ any: [...] }] (mọi nhóm phải có), hoặc null (không đọc được: giữ nguyên).
+// Quá dòng THEO THỜI GIAN (IDMT, có trễ) là phần hẹp của "quá dòng" (Khoa duyệt 15/12/2026, câu C1 của soat-1695): dòng manual của nó
+// mang từ khoá riêng `time_overcurrent`, không `overcurrent` / `prot_overcurrent` (InteliLite NT AMF20 chỉ có phần ngắn mạch: lá "bảo vệ
+// quá dòng" chung không bị chấm "không đạt", vẫn chưa rõ → NCC xác nhận). HSMT hỏi đích danh phần này thì chấm theo dòng đó.
+const TIME_OC = /quá dòng\s+(?:có\s+|theo\s+)?(?:thời gian|trễ)|\bIDMT\b|inverse definite/i;
 export function tokenGroupsOf(name) {
   const t = String(name || "").normalize("NFC");
   if (!t.trim() || isRemoteGeneric(t)) return null;
+  if (TIME_OC.test(t)) return [{ any: ["time_overcurrent"] }];
   const subs = subsOf(t);
   if (subs.length) {
     const gs = subs.map((s) => SUB_TOKENS[s.k]);

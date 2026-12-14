@@ -19630,7 +19630,7 @@
           "muc": "bảo vệ",
           "chuc_nang": "Quá dòng theo thời gian",
           "ansi": "50+51",
-          "tu_khoa": "overcurrent; prot_overcurrent",
+          "tu_khoa": "time_overcurrent",
           "trang_thai": "không có",
           "ghi_chu": "Bản AMF20 chỉ có phần ngắn mạch của mục này",
           "trang": "140"

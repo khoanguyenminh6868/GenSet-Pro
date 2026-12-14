@@ -126,6 +126,29 @@ test("soát #1695 (c): không có kết luận manual → pairScore ghi mô-đun
   assert.deepEqual(s.modules, ["CM2-4G-GPS"]);
 });
 
+test("Khoa 15/12 C1 soat-1695: NT AMF20 quá dòng chung → giữ chưa rõ; quá dòng theo thời gian → không đạt; bộ khác không đổi", () => {
+  const nt = [mk("Bảo vệ quá dòng"), mk("Bảo vệ quá dòng theo thời gian"), mk("Bảo vệ ngắn mạch"), mk("Bảo vệ quá dòng", "met", { sourceQuote: "x" })];
+  run(nt, "INTELILITENTAMF20");
+  assert.equal(nt[0].status, "unclear"); assert.equal(nt[0].ctlManual, undefined);
+  assert.equal(nt[1].status, "not_met");
+  assert.equal(nt[2].status, "met");
+  assert.equal(nt[3].status, "met"); assert.equal(nt[3].ctlManual, undefined); // manual không còn ghi "không có" cho quá dòng chung
+  // Không bộ nào khác có dòng "không có" mang từ khoá quá dòng; InteliLite 4 AMF25 quá dòng chung vẫn đạt.
+  for (const [k, d] of idx) for (const r of d.rows) if (CMAN.tokensOf(r).some((t) => t === "overcurrent" || t === "prot_overcurrent")) assert.notEqual(r.trang_thai, "không có", `${k} ${r.id}`);
+  const il4 = [mk("Bảo vệ quá dòng")];
+  run(il4, "INTELILITE4AMF25");
+  assert.equal(il4[0].status, "met");
+});
+
+test("Khoa 15/12 C2 soat-1695: mã đặt hàng IG-NTC GC / IG-NTC-GC / IG-NTC-BB nhận kết luận NTC GC / BaseBox", async () => {
+  const B = await import("./config-bot.mjs"), CAT = globalThis.GenbidCatalog;
+  const key = (m) => CAT.keyOf(B.ctlModelOf({ model: m, make: "ComAp" }));
+  assert.equal(idx.get(key("IG-NTC GC"))?.model, "InteliGen NTC GC");
+  assert.equal(idx.get(key("IG-NTC-GC"))?.model, "InteliGen NTC GC");
+  assert.equal(idx.get(key("IG-NTC-BB"))?.model, "InteliGen NTC BaseBox");
+  for (const m of ["InteliGen NTC", "IG-NTC", "AMF25", "InteliGen NT"]) assert.equal(idx.get(key(m)), undefined, m);
+});
+
 test("bộ thấp nhất đủ: cặp có mô-đun manual nêu thì đạt; bestPair tự thêm mô-đun manual nêu; ≥ 2 mô-đun thì chưa rõ", () => {
   const man = CMAN.manualPairOf(doc("INTELILITE4AMF25"));
   const rs = { m: MOD("CMRS232485"), facts: [] }, g4 = { m: MOD("CM24GGPS"), facts: [{ supplierId: "comap", n: 2, line: "CM2-4G-GPS | GSM / 4G modem, SMS", own: true }] };
