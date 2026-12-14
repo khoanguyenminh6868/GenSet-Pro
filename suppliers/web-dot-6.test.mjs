@@ -57,6 +57,8 @@ const CASES_E = [
   ["tecgen-fujian", 804, "1106A-70TG1", "cyl", "| Cylinder | 4"],
   ["sunkings", 316, "1706A-E93TAG2", "disp", "8.8L"],
   ["jlmech-wuhan", 110, "TAD1351GE", "disp", "7.15"],
+  // Khoa duyệt 15/12/2026 câu W1 (cau-hoi/web-dot-6.md).
+  ["tecgen-fujian", 242, "YND490D", "disp", "2.54L"],
 ];
 
 test("WEB_DOT6_DROPSPEC soát #1666 E + câu C2: ô mâu thuẫn mọi nguồn bị bỏ, bản ghi giữ", () => {
