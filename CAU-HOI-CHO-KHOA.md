@@ -2,12 +2,11 @@
 
 Tệp do `cong-cu/cau-hoi.mjs` gộp từ `cau-hoi/*.md`, đừng sửa tay.
 
-## Chưa hỏi Khoa (3)
-- agy-nap-con-lai · C8 | chặn: 5 model TAL 047 | Anh đã chọn lấy số tờ hãng Leroy-Somer cho TAL 047, nhưng em báo nhầm nguồn: tệp agy tải trùng từng byte với bản trên ghaddar.com (nguồn anh không cho dùng), và leroy-somer.com báo không có tờ này. Làm thế nào? | Chưa nạp, giữ số gfe-power; em lấy lại bản leroy-somer.com do archive.org lưu ngày 12/07/2024 (hôm nay bị giới hạn lượt tải) và chỉ nạp nếu đọc được bản đó
-- soat-1719-1712 · S1 | chặn: #1719 (nên đáp trước merge) | Sau khi koten thêm ô dung tích "4.15" cho 4 dòng N4105ZDS (KR50D5 / KR60D5 / KR63D6 / KR70D6), hai HSMT đòi dung tích > 4,33 L (IB2300083611#0, IB2400595350#0) mất mọi dòng động cơ N4105ZDS (wintpower, kente-power…) khỏi top 30 vì luật số đông chốt 4,15 L. Chấp nhận? | Đề xuất chấp nhận: đúng tờ in và đúng luật số đông 16/11/2026 (105×120×4 xi lanh = 4,156 L); bỏ 4 ô thì hai lượt trở lại như main.
-- soat-1719-1712 · S2 | chặn: #1712 (nên đáp trước merge) | PR sửa tên 4 trang theo tiêu đề, Khoa duyệt 3 trang: trang p492 (n528) ô Model "KPH625P" → "KP-H625P" (tiêu đề + 500/625 kVA khớp, chỉ thiếu gạch nối) là trang thứ tư ngoài danh sách. Giữ sửa này không? | Đề xuất giữ (cùng luật tiêu đề, khoá catalog không đổi); nếu không thì bỏ dòng n528 khỏi `KP_TEN_TRANG_SAI`.
+## Chưa hỏi Khoa (0)
+- (không có)
 
-## Đã hỏi, chờ Khoa đáp (27)
+## Đã hỏi, chờ Khoa đáp (28)
+- agy-nap-con-lai · C8 | chặn: 5 model TAL 047 | Anh đã chọn lấy số tờ hãng Leroy-Somer cho TAL 047, nhưng em báo nhầm nguồn: tệp agy tải trùng từng byte với bản trên ghaddar.com (nguồn anh không cho dùng), và leroy-somer.com báo không có tờ này. Làm thế nào? | Chưa nạp, giữ số gfe-power; em lấy lại bản leroy-somer.com do archive.org lưu ngày 12/07/2024 (hôm nay bị giới hạn lượt tải) và chỉ nạp nếu đọc được bản đó
 - comap-mo-dun · C1 | không chặn | ComAp: kết luận manual đã nạp không ghi số khe cắm mô-đun của InteliLite 4 / InteliGen4 200 / InteliGen 500 G2, nên cấu hình cần cùng lúc CM-RS232-485 với CM2-4G-GPS hoặc CM3-Ethernet đang tính "cần xác nhận" (10 / 264 gói nêu truyền thông vì thế chọn InteliSys Gas / InteliNano AMF5 / InteliGen 500 G2 thay InteliLite 4 AMF25). Có đọc lại manual để nạp số khe không? | Đề xuất: đọc lại phần khe cắm của các manual đã có, nạp thành kết luận (lời mình + trang), rồi cho đạt cả hai khi không vượt số khe.
 - comap-mo-dun · C2 | không chặn | ComAp: manual nêu mô-đun chưa có trong danh sách mô-đun của code (IL-NT RS232-485, IL-NT-S-USB, IB-Lite cho InteliLite NT AMF20 / AMF25; CM-Ethernet, CM-4G-GPS cho InteliLite SW 1.9 và InteliGen 200), nên các cổng đó vẫn "cần xác nhận". Có thêm các mô-đun này vào danh sách không? | Đề xuất: giữ "cần xác nhận" tới khi có tờ mô-đun + mã đặt hàng chính hãng (InteliLite NT AMF20 là bộ duy nhất trong số này có NCC chào).
 - g7-dien-ap · C1 | không chặn | Gói IB2300249535 nay đọc là THƯƠNG HIỆU G7 (lắp ở đâu cũng được) như Khoa duyệt, nhưng HSMT ghi "Hãng sản xuất máy phát điện thuộc các nước khối G7": hãng của TỔ MÁY phải là hãng G7. Bobig là xưởng Trung Quốc mang thương hiệu Bobig (động cơ Kubota D905), nên luật sẵn có (`brandMakers`: chỉ hãng tổ máy G7 hoặc OEM có liên kết nhà máy G7 như cat-tianjin) vẫn không cho bobig D905 vào top 30. Có muốn cho xưởng Trung Quốc dùng ĐỘNG CƠ hãng G7 vào khi HSMT đòi "hãng sản xuất máy phát điện thuộc G7" không? | đề xuất: giữ như nay (hãng tổ máy Bobig không phải hãng G7; đổi thì mọi gói đòi thương hiệu tổ máy G7 sẽ nhận xưởng Trung Quốc)
@@ -36,8 +35,5 @@ Tệp do `cong-cu/cau-hoi.mjs` gộp từ `cau-hoi/*.md`, đừng sửa tay.
 - web-dot-6-supermaly-61 · C5 | không chặn | supermaly n181 / n182 (tổ máy chính SP70GFS / SP42GFS, trang ghi "Fuel Grade：(standard)0#light diesel oil"): mở bộ đọc hai cặp nhãn thì cho bản ghi đầu phát UC224E / BC184H nhiên liệu diesel, trong khi acepow-fuan n251 đọc cùng hai mã là khí (tên trang) → test bất biến fuel-p1-p2 (một khoá một nhiên liệu) đỏ. Nên: (a) để n181 / n182 chưa mở (đang làm, như #1667), (b) mở và cho bất biến miễn khoá ĐẦU PHÁT (đầu phát dùng chung tổ máy diesel và khí), hay (c) mở và bỏ riêng nhiên liệu của hai bản ghi đầu phát? | (b): bất biến chỉ có nghĩa với động cơ; đầu phát không có nhiên liệu riêng — PR riêng, đo top 30.
 - web-dot-6-supermaly-61 · C6 | không chặn | supermaly khối tổ máy liên quan không có dòng "Power：…" của tổ máy (vd. n109 / n117 "Genset Model：SN700GFS" rồi "Model: DP180LB / Power: 636.25KVA"; n128 / n176 / n185 / n188 "SP880GFS … Power: 881.25KVA") thì bộ đọc lấy công suất ĐỘNG CƠ làm công suất tổ máy (rated 636.25 / 881.25 kVA; tổ máy chính cùng tên ghi 625 kVA). Có từ trước PR này (#1667). Sửa không? | Có, việc riêng: ở supermaly, "Power:" đứng sau "Model:" động cơ là của động cơ, không làm công suất tổ máy (danh sách tường minh NCC), liệt kê mọi bản ghi đổi.
 
-## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (4)
-- nghiem-thu/soat-1719-1712.md
-- trang-thai/agy-nap-con-lai.md
-- trang-thai/soat-1719-1712.md
-- trang-thai/sua-nho-1412-b.md
+## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (0)
+- (không có)

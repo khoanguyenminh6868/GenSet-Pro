@@ -11,7 +11,7 @@ Luật ghi sổ:
 
 Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (15/12/2026 04:42 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
+## TRẠNG THÁI HIỆN TẠI (15/12/2026 05:28 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
 
 **Merged 15/12:** #1703 chia chỗ (6ccabbc6), #1695 ComAp (167a019c), #1716 G7 (872e1a12), #1698 điều tốc (e14ace35), #1710 (88f5b2da), #1707 Keypower 234 tờ (55b90194), #1697 đầu phát ghép (3be7163e), #1686 koten OCR (3a6ff4e4), #1705 lees a5, #1704 màn Động cơ.
 
@@ -22,13 +22,13 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 |---|---|---|---|
 | (không PR) | 2806C = điện tử | session_011tAj4PzMgH9SX7EtMbDbzB | chờ #1696 merge rồi nhắn làm |
 | #1696 | 87 tờ Perkins | session_011tAj4SAfr2R4hjyDWmfAoi (trang-thai/perkins-87-sua.md) | soát KHÔNG ĐẠT 5c05463f (dữ liệu đúng; 33 dòng 1104D-44TG2 mở oan): đang sửa "tờ hãng thắng ở nén / dung tích" + đo lại → soát phần sửa → merge |
-| #1719 / #1712 | koten OCR 2 (79ffa757); Keypower 24 tờ (3bc8eb94) | tác giả đã đóng | đang soát session_011tAj4Qz2Mxxu9BSFArnc3U (soat-1719-1712) |
+| #1719 / #1712 | koten OCR 2 (79ffa757); Keypower 24 tờ (3bc8eb94) | đã đóng | soát ĐẠT cả hai (soat-1719-1712); CHỜ Khoa đáp koten-ocr-2 C4 (N4105ZDS) và keypower-22 C2 (KPH625P) rồi merge, #1712 trước |
 | #1666 / #1667 | web đợt 6 | session_011tAj4Sbcn7EVdjb8hK3WNe (mở lại) | soát lần 3 chỉ còn lỗi hãng tecgen / sunkings; đang sửa + đo lại → soát phần sửa; ĐẠT: merge #1666, đổi base #1667 sang main, rồi nhắn …SXvn7 đo #1701 |
 | #1692 / #1693 / #1714 / #1715 | công suất 10 dòng; sửa nhỏ; 416 V + tên đôi; comappower | tác giả #1692 / #1693: …N7C8p | đang soát session_011tAj4RNpp7scppW4wErzSi (soat-sua-ncc-1512) |
 | #1717 | điện áp (P = 5, 380 / 400 / 415, 1 pha chờ Khoa) | session_011tAj4RbfyZ1zSn61ggKEN2 (trang-thai/dien-ap-sua.md) | soát KHÔNG ĐẠT (D1–D3), đang sửa → soát lại |
 | #1713 + PR D | lees 2 tờ chỉ kVA, 4 tờ fg-wilson; voltgent ±1, phẩy thập phân | session_011tAj4NvwmEeYFG84W293Qx (trang-thai/sua-ncc-1512.md) | đang làm → soát |
 | #1721 / #1725 | màn Động cơ (fe4d81e0); số hãng còn thiếu (39245e4c, chồng #1721) | tác giả session_011tAj4Q4yjrNeDT1CGcjfRw | đang soát session_011tAj4NbWiJ9rJZvdgkdEiA (soat-1721-1725) |
-| #1723 | agy phần A | local_d71be0bf (đã nhắn sửa CI: winding.test 4803 ≠ 4568) | CI xanh → soát. Phần B, C cần PHIÊN MỚI trên máy, cwd wt-agy-nap (15/12 03:05 app từ chối vì Khoa đang dùng Remote Control: thử lại sau). C1–C7 Khoa ĐÃ đáp 14/12: theo đề xuất; riêng C5 Deutz + C7 MTU thêm tờ hãng thành dòng riêng, dòng NCC giữ nguyên |
+| #1723 / #1727 | agy: đầu phát (84997a4b); Deutz FL912 + MTU (7b66200a) | local_d71be0bf | đang soát session_011tAj4Sb6HENEYiBv8WktDS (soat-1723-1727). Phần B còn lại + C cần PHIÊN MỚI trên máy. TAL 047 chờ Khoa C8 |
 
 **Phiên không PR:** dieu-toc-hai-loai (…PX6bU, điều tra); ds-perkins-fawde (phiên trên máy, Chrome của Khoa).
 
