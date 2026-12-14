@@ -115,6 +115,15 @@ test("soát #1667: weichai-hm n301 / n312 / n316 (tổ máy tàu) không nạp; 
   }
 });
 
+test("Khoa 15/12 câu C1: huayuan n119 / n121 (mục Marine Generator Set) bỏ cả trang; n120 (\"land power station\") giữ", () => {
+  const h = recsOf("huayuan-weifang");
+  for (const n of [119, 121]) {
+    assert.ok(!h.some((o) => o.n === n), `huayuan n${n}: còn bản ghi`);
+    assert.ok(!fs.existsSync(path.join(ROOT, "sources", "huayuan-weifang", `${n}.md`)), `huayuan n${n}: còn tệp nguồn`);
+  }
+  assert.equal(h.filter((o) => o.n === 120).length, 14, "huayuan n120 phải giữ 14 bản ghi");
+});
+
 test("WEB_DOT6_SOAT J (soát lần 2): nhãn mức sai chuyển đúng mức, giá trị kW / kVA giữ", () => {
   const sk = recsOf("sunkings"), tg = recsOf("tecgen-fujian");
   const cases = [
