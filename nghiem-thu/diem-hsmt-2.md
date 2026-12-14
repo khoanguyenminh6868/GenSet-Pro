@@ -17,7 +17,10 @@ Khoa 14/12 03:31Z: bấm Gợi ý lại IB2600626251 vẫn không thấy động
 - Top 30 trên 41 gói (40 gói analysis + IB2600626251 thật), main ↔ nhánh: 8 đổi thứ tự, 7 đổi tập, 3 đổi hạng nhất; 5 gói bỏ hãng đọc nhầm (4 Mitsubishi dòng CB, 1 "MAN" phím OFF-AUTO-MAN).
 - IB2600626251: trước RDC4-N1 / S4SDTZ3DT61SD / S4S-DT65SAG / S4K-D65SAG (Mitsubishi); sau 4BTAA3.3-G14 | ade-power, 4DX21-53D | acepow, 4M06G8D0/S | welland.
 
-## Đề xuất bước AI (chưa làm)
+## Trạng thái
+- Đã merge 14/12/2026, squash aad602d8 (Khoa "merge đi. làm 2,3").
+
+## Đề xuất bước AI (Khoa chọn mục 2 và 3, làm ở ai-chon-dat-het)
 - AI đã nhận hsmt.txt + "lý do xếp" từng ứng viên; thêm bảng đối chiếu: mỗi yêu cầu bắt buộc HSMT × mỗi ứng viên đạt / không đạt / cần xác nhận.
 - Luật cứng trong config-prompt.md: chọn dòng không có mục "không đạt" trước; chọn dòng "cần xác nhận" mục bắt buộc phải ghi rõ ở gaps.
 - Khi không dòng nào đạt mọi mục bắt buộc: ghi một câu nói rõ, để Tìm NCC / tìm trên mạng (PR C) tìm thêm.
