@@ -3097,13 +3097,16 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
           let d = stdAll(key);
           const sk = key === "disp" ? sheetSide(d.all, ef, key, (f) => read(f.value, f)) : null;
           if (sk) d = { ...d, all: sk.all };
-          const mj = min && MAJ_KEYS.has(key) && !sk?.split ? stdMaj(d, key) : null, r = STD.lowOf(d.all, min, mj);
+          // Số đông dung tích (Khoa 19/11/2026) vẫn quyết trước: chính NCC ghi khác tờ (`split`) chỉ giữ dòng khi KHÔNG có số đông
+          // (lowOf không số đông = mọi số còn lại, tờ + chính NCC, dưới ngưỡng mới loại). Bỏ số đông thì số sai của chính NCC mở dòng
+          // (liangzi "126" → 12,6 L cho 1104C-44TAG2 4,41 L; đo 14/12/2026).
+          const mj = min && MAJ_KEYS.has(key) ? stdMaj(d, key) : null, r = STD.lowOf(d.all, min, mj);
           if (r) srcOf[key] = { std: true, ...(r.mj ? { win: r.mj.win, votes: r.mj.votes, ...(r.mj.group ? { group: r.mj.group, exact: r.x } : {}) } : {}) };
           return r ? r.x : null;
         }
         const all0 = [...rf, ...(u.specs || [])].filter((f) => f.key === key).map((f) => [f, read(f.value, f)]);
         const sk = key === "disp" ? sheetSide(all0, ef, key, (f) => read(f.value, f)) : null, all = sk ? sk.all : all0;
-        const mj = min && MAJ_KEYS.has(key) && !sk?.split ? majOf(all, key) : null, r = STD.lowOf(all, min, mj);
+        const mj = min && MAJ_KEYS.has(key) ? majOf(all, key) : null, r = STD.lowOf(all, min, mj);
         // Dung tích: so chặt bằng số chính xác nhất của nhóm thắng (DP222CB {21.9, 21.927} ↔ ≥ 21.927 đạt; Y490D 2.67 ↔ ≥ 2.672 loại).
         // Normalized: a source giving a figure the layer cannot compare (no unit, cc...) is "Chưa rõ": the row is not left out.
         if (r) { const fs = all.filter(([, x]) => x != null && x !== BLOCK); srcOf[key] = r.mj ? { n: fs.length, win: r.mj.win, votes: r.mj.votes, ...(r.mj.group ? { group: r.mj.group, exact: r.x } : {}) } : { n: fs.length, sources: new Set(fs.map(([f]) => `${f.supplierId ?? ""}#${f.n ?? ""}`)).size, ofRow: fs.filter(([f]) => (u.specs || []).includes(f)).length }; }
@@ -3156,7 +3159,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const skMax = dhF0.length ? sheetSide(dhF0, ef, "disp", (f) => dispOf(f.value, f), "maxDisp") : null;
       const dhF = skMax ? skMax.all : dhF0;
       if (skMax && sdMax) sdMax = { ...sdMax, all: dhF };
-      const mjMax = dhF.length && MAJ_KEYS.has("disp") && !skMax?.split ? (sdMax ? stdMaj(sdMax, "disp") : majOf(dhF, "disp")) : null;
+      const mjMax = dhF.length && MAJ_KEYS.has("disp") ? (sdMax ? stdMaj(sdMax, "disp") : majOf(dhF, "disp")) : null;
       // Trần so như main (× 1,005), bằng số chính xác nhất của nhóm thắng (web/spec-std.js overOf).
       const over = hints.maxDisp ? STD.overOf(dhF, hints.maxDisp, mjMax) : null;
       if (over) { score -= 600; ruled.push("maxDisp"); if (mjMax) srcOf.maxDisp = { ...(sdMax ? { std: true } : {}), win: mjMax.win, votes: mjMax.votes, group: mjMax.group, exact: over.x }; else if (sdMax) srcOf.maxDisp = { std: true }; why.push(`dung tích ${over.x} L > ${hints.maxDisp} L HSMT cho phép${byMaj("maxDisp")}${bySheet("maxDisp")}`); }

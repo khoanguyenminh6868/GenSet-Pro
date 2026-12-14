@@ -92,6 +92,10 @@ test("dung tích: chênh làm tròn (4,41 ↔ 4,4) so như cũ; NCC khác trái 
   const r = run([sheet, ...big], "Dung tích xi lanh ≥ 4,5 lít");
   assert.deepEqual(kept(r), ["ncc-a", "ncc-b"]);
   assert.match(r.dropped.find((d) => d.u.supplierId === "ncc-c").why.join(" | "), /dung tích 4\.41 L < 4\.5 L .*theo tờ hãng đúng mã/);
+  // Số đông dung tích (Khoa 19/11/2026) vẫn quyết trước: tờ 4,41 + ba NCC 4,4 (một nhóm làm tròn, 4 phiếu) thắng số sai 12,6 của
+  // chính NCC (liangzi-yangzhou "126" cho 1104C-44TAG2, đo 14/12/2026) → dòng đó vẫn loại ở "≥ 4,5 lít".
+  const odd = [sheet, ...base, sup("ncc-d", [row("d-1", "", "4.4")]), sup("ncc-x", [row("x-1", "", "12.6")])];
+  assert.deepEqual(out(run(odd, "Dung tích xi lanh ≥ 4,5 lít"), "disp"), ["ncc-a", "ncc-b", "ncc-c", "ncc-d", "ncc-x"]);
   // Trần dung tích: tờ 4,41 ≤ 4,42 khớp HSMT → mọi dòng ở lại (luật "tờ HOẶC số của chính dòng khớp"); không tờ thì 4,8 × 2 NCC
   // > 4,42 → loại cả (như cũ).
   assert.deepEqual(kept(run([sheet, ...big], "Dung tích xi lanh ≤ 4,42 lít")), ["ncc-a", "ncc-b", "ncc-c"]);

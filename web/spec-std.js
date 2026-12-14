@@ -310,7 +310,8 @@
   // của tờ hãng đúng mã; `own(f)` = phiếu của NCC của chính dòng. Áp khi có phiếu tờ và MỌI số tờ là một số đến độ làm tròn
   // (roundCompat): bỏ mọi phiếu của NCC KHÁC không khớp số tờ đến độ làm tròn (kể cả null / BLOCK); phiếu khớp tờ đến độ làm tròn
   // (4,41 ↔ 4,4) và phiếu của chính NCC giữ, so như cũ. → { all, split, dropped } (`split`: chính NCC ghi số khác tờ → người gọi
-  // chấm "tờ HOẶC số của chính dòng khớp HSMT", không số đông) | null khi không áp (không tờ; nhiều tờ khác số: giữ cách cũ).
+  // chấm "tờ HOẶC số của chính dòng khớp HSMT": tỉ số nén bỏ phép "mâu thuẫn → giữ" (comprOffOf `split`); dung tích số đông vẫn
+  // quyết trước, không có số đông thì lowOf / overOf "mọi số còn lại") | null khi không áp (không tờ; nhiều tờ khác số: giữ cách cũ).
   function sheetKeep(all, isSheet, own) {
     const sv = all.filter((v) => isSheet(v)).map(([, x]) => x);
     if (!sv.length || sv.some((x) => typeof x !== "number" || !Number.isFinite(x))) return null;
