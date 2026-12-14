@@ -9202,8 +9202,8 @@
     // (4) cong-suat-5-dong (Khoa duyệt 14/12/2026, nghiem-thu/cong-suat-ghi-sai.md mục "Sai rõ"; test suppliers/cong-suat-5-dong.test.mjs).
     // depco-power: bảng "| Prime output | … | Standby output | …" khác phần đầu chính trang "PRP (kW): / PRP (kVA): / ESP (kW): /
     // ESP (kVA):" → lấy phần đầu, như n2257 / n2631. n2548 DPK-DW-55 (bảng 30 / 38, 33 / 41; tên máy 55 = ESP kVA), n2632 DPK-DB-35
-    // (bảng 18 / 23, 20 / 25 = bảng cũ của DPK-DB-44), n2013 DPK-DYM-44 (bảng "35kW/344kVA" gõ thừa "3": cả công suất không qua kiểm,
-    // ô trống → `from: null`, chỉ điền khi ô còn trống).
+    // (bảng 18 / 23, 20 / 25 = bảng cũ của DPK-DB-44), n2013 DPK-DYM-44 (bảng "35kW/344kVA" gõ thừa "3": ngoại lệ `nopower` Khoa
+    // 24/11/2026 để trống cả công suất, mục này chạy SAU nó; ô trống → `from: null`, chỉ điền khi ô còn trống).
     ...[[2548, "DPK-DW-55", "| Prime output | 30kW/38kVA | Standby output | 33kW/41kVA", [30, 38, 33, 41], [40, 50, 44, 55]],
       [2632, "DPK-DB-35", "| Prime output | 18kW/23kVA | Standby output | 20kW/25kVA", [18, 23, 20, 25], [26, 32, 28, 35]],
       [2013, "DPK-DYM-44", "| Prime output | 32kW/40kVA | Standby output | 35kW/344kVA", [null, null, null, null], [32, 40, 35, 44]]].map(([n, genset, line, from, to]) => {
