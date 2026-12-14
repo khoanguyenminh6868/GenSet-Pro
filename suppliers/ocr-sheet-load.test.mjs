@@ -92,6 +92,21 @@ test("ngoại lệ tường minh một tờ (keypower-207 việc 2, Khoa 14/12/2
   assert.match(decide(sheet(k), { ...w, engine: "6KTAA25-G32" }, { engine: { sheet: "6KTAA25-G321", page: "6KTAA25-G32.1" } }).why, /động cơ tờ/);
 });
 
+test("luật 0/O phải đứng đầu `rule` (soát #1706): chuỗi luật I/l nhắc \"0/O\" không mở cổng 0/O; `newModel` cần công suất hai người trùng + ngày Khoa", () => {
+  const tmp = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "eye-")), "e.json");
+  const run = (cells) => { fs.writeFileSync(tmp, JSON.stringify({ cells })); return eyeCells(tmp); };
+  const c = { id: "p1", field: "engine", value: "BF4M2012C G1", reader1: "BF4M2012C G1", reader2: "BF4M2012C G1" };
+  assert.throws(() => run([{ ...c, rule: "I/l cùng điều kiện như 0/O, Khoa 14/12/2026" }]), /0 \/ O/);
+  assert.throws(() => run([{ ...c, rule: "xem luật 0/O, Khoa 13/12/2026" }]), /0 \/ O/);
+  assert.equal(run([{ ...c, rule: "0/O cùng nét, Khoa 13/12/2026" }]).get("p1").length, 1);
+  const m = { id: "p2", field: "model", value: "KP-D7P", reader1: "KP-D7P", reader2: "KP-D7P" };
+  const nm = { prime: "48/60", standby: "52/65", reader1: ["48/60", "52/65"], reader2: ["48/60", "52/65"], approved: "Khoa 15/12/2026" };
+  assert.equal(run([{ ...m, newModel: nm }]).get("p2").length, 1);
+  assert.throws(() => run([{ ...m, newModel: { ...nm, reader2: ["48/60", "52/66"] } }]), /tổ máy mới/);
+  assert.throws(() => run([{ ...m, newModel: { ...nm, approved: "" } }]), /tổ máy mới/);
+  assert.throws(() => run([{ ...c, newModel: nm, rule: "0/O" }]), /tổ máy mới/);
+});
+
 test("luật I/l (Khoa 14/12/2026, như 0/O): ô có I / l phải mang rule I/l; ngoại lệ phải có mã trang + ngày Khoa duyệt", () => {
   const tmp = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "eye-")), "e.json");
   const run = (cells) => { fs.writeFileSync(tmp, JSON.stringify({ cells })); return eyeCells(tmp); };

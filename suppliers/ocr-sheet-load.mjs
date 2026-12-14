@@ -76,7 +76,8 @@ export function eyeCells(file) {
     if (nm && e.alias) throw new Error(`ô model vừa alias vừa tổ máy mới: ${JSON.stringify(e)}`);
     // 0 / O (the keypower sheets print both with one glyph): only with the rule Khoa approved 13/12/2026 (two readers equal AND the
     // keypower page's own code, checked in main); keypower only.
-    if (/[0O]/.test(e.value) && !(e.rule && /0\/O/.test(e.rule))) throw new Error(`ô soát mắt có 0 / O mà không theo luật 0/O: ${JSON.stringify(e)}`);
+    // Luật 0/O phải đứng ĐẦU chuỗi `rule` (soát #1706): chuỗi luật I/l ("I/l cùng điều kiện như 0/O …") không mở cổng 0/O.
+    if (/[0O]/.test(e.value) && !(e.rule && /^0\/O/.test(e.rule))) throw new Error(`ô soát mắt có 0 / O mà không theo luật 0/O: ${JSON.stringify(e)}`);
     // I hoa / l thường (keypower-207, Khoa duyệt 14/12/2026): cùng điều kiện như 0 / O (hai người trùng + mã trang từng ký tự).
     if (/[Il]/.test(e.value) && !(e.rule && /I\/l/.test(e.rule))) throw new Error(`ô soát mắt có I / l mà không theo luật I/l: ${JSON.stringify(e)}`);
     if (e.reader1 !== e.value || e.reader2 !== e.value) throw new Error(`ô soát mắt: hai người đọc khác: ${JSON.stringify(e)}`);
