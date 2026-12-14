@@ -22,7 +22,7 @@
 3. Mã đặt hàng NCC ghi nguyên ("IG-NTC GC", "IG-NTC-BB") vẫn "cần xác nhận" theo luật tên tắt bdk-ds-4. Đề xuất: giữ.
 
 ## Chưa làm
-- PR 2 `feat/comap-manual-ket-luan`: `manual-comap-ket-luan.json` đã có trên nhánh này; bắt đầu sau báo cáo này.
+- PR 2 `feat/comap-manual-ket-luan`: chưa bắt đầu mã; chờ quyết 3 điểm ở "Bàn giao PR 2" (cuối tệp), đề xuất giao phiên mới.
 
 ---
 
@@ -70,3 +70,18 @@ Ma trận 119 khoá BĐK có dòng × 36 mục `CTL_WORDS` (4.284 ô): 18 ô m�
 - SHA soát: c584f073 (CI xanh), c230af48 (CI xanh: https://github.com/khoanguyenminh6868/GenSet-Pro/actions/runs/49285676327) (sửa lowestCtlRows, test tự chạy: comap-keys, thu-tu-bdk-ghep, composed, ctl-amf, bdk-ghep-dieu-kien).
 - Tự chạy: verify, quality --check, Playwright 2 spec, bản chuẩn BĐK (script tự viết so theo nội dung), ma trận từ khoá, bộ thấp nhất đủ, top 30.
 - Script đo ở scratchpad phiên cloud (không commit): `ctl-std-dump.mjs`, `cmp-std*.mjs`, `ctl-words-matrix.mjs`, `low-all.mjs`, `cmp-low.mjs`.
+
+## Bàn giao PR 2 (`feat/comap-manual-ket-luan`, chồng #1684)
+Đầu vào: `nghiem-thu/manual-comap-ket-luan.json` (1.706 dòng, 16 model, 15 quyển; trường id, model, sw, muc, chuc_nang, hsmt, ansi, tu_khoa, trang_thai, mo_dun, so_lieu, ghi_chu, manual, trang). Trạng thái: có sẵn 1.446, cần mô-đun 127, tuỳ cấu hình 107, không thấy trong manual 13, không có 9, cần dongle 4.
+
+Chờ quyết trước khi viết mã:
+1. "tuỳ cấu hình" (107: ECU đã khai, ứng dụng hai tổ / cho thuê / điện mặt trời, "công suất ngược chưa chắc" của AMF8…) brief không nêu. Đề xuất: như Options (cần xác nhận, tính chưa rõ).
+2. 21 chỗ manual trái datasheet không có trong JSON (chỉ bảng gộp 9 dòng của manual-comap.md; câu hai phía ở `trich-manual\mau-thuan.md` trên máy Khoa). Cần danh sách tường minh (model, trường, số nguồn datasheet + dòng) để "theo manual, hiện cả hai nguồn" là ngoại lệ từng ca, không nới luật chung.
+3. Khoá bản SW 1.9: đề xuất "InteliLite AMF25 (SW 1.9)" / "InteliLite AMF20 (SW 1.9)" (thêm luật vào CONTROLLERS của catalog.js và vào `comapCore` / GENERATION để AMF25 trơn liệt kê cả ba đời; CTL_MANY_GEN đã có tên ba đời).
+
+Hướng làm đề xuất (chưa làm):
+- Nguồn mới trong `cn/comap.json`: mục `manualFindings[]` (hoặc bảng `specTables` n 7001+ có `kind: "manual-conclusion"`), mỗi dòng: model, chức năng, trạng thái, `manual` + `trang`, chữ là lời kết luận của mình ("Kết luận đọc từ manual InteliGen 1000 Global Guide 4.1.0, trang 8: có sẵn"). Không đặt vào `quote`.
+- `verify.mjs`: nhánh riêng cho loại này (bắt buộc manual + trang, cấm trường `quote`, trạng thái trong danh sách đóng); luật trích nguyên văn của mọi nguồn khác giữ nguyên.
+- Chấm: có sẵn → đạt (chạm đất tuỳ đấu dây: đạt + ghi chú; áp dầu / nhiệt nước / nhiên liệu: đạt); cần mô-đun → như `ctlOption`; cần dongle → cần xác nhận; không có → không đạt; không thấy trong manual → như chưa có thông tin. Nối vào `ctl-module.mjs` (`ctlOptions`) và `controllers-features.mjs` (bản chuẩn).
+- Sửa `comap-keys.test.mjs`: dòng chốt InteliLite NT AMF20 / AMF25 có 0 dòng (mục 7 của manual-comap.md).
+- Đo lại như PR 1: bản chuẩn BĐK, bộ thấp nhất đủ (`low-all.mjs`), top 30 (`do-gop.mjs`), màn Danh mục / Tổ máy.
