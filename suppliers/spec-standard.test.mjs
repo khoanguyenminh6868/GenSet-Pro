@@ -74,8 +74,9 @@ test("động cơ không sinh kVA từ kWm", () => {
 });
 test("công suất ghi HP / PS giữ số nguồn ở power_hp, không nằm trong power_kwm", () => {
   for (const d of docs) if (d.part === "engine") {
-    for (const x of d.fields.power_hp || []) { assert.match(String(x.unit), /^(hp|PS)$/); if (typeof x.value.hp === "number") assert.ok(String(x.raw).replace(/,/g, "").includes(String(x.value.hp)), stable(x)); }
-    for (const x of d.fields.power_kwm || []) assert.ok(!/^(hp|PS)$/.test(String(x.unit)), stable(x));
+    // "bhp": ô / nhãn nguồn ghi chữ bhp (so-hang-con-thieu, soát #1710: Perkins 403D-15G "Gross bhp").
+    for (const x of d.fields.power_hp || []) { assert.match(String(x.unit), /^(hp|bhp|PS)$/); if (typeof x.value.hp === "number") assert.ok(String(x.raw).replace(/,/g, "").includes(String(x.value.hp)), stable(x)); }
+    for (const x of d.fields.power_kwm || []) assert.ok(!/^(hp|bhp|PS)$/.test(String(x.unit)), stable(x));
   }
   // cn/ has no engine power written in HP today (24/11/2026), so this one case is hand-written: spec-norm gives kW, the standard keeps 100 hp.
   const f = FIELDS.parts.engine.find((x) => x.id === "power_kwm"), sp = { key: "engPower", label: "Engine power", value: "100 HP" };

@@ -7,7 +7,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { modelFacts } from "./config-bot.mjs";
+import { modelFacts, stdOtherChecks } from "./config-bot.mjs";
 import { standardOf, makerExtUses, makerPowerItems } from "./spec-standard.mjs";
 import { indexOf, otherOf, noExt } from "./std-engine.mjs";
 
@@ -155,4 +155,24 @@ test("tờ mới (dạng PR #1696, 'Datasheet: <mã> — Perkins'): tự nhận 
   assert.deepEqual((d.fields.coolant_capacity || []).filter((it) => it.maker).map((it) => it.raw), ["30 (7.9)"]);
   const p = (d.fields.power_kwm || []).filter((it) => it.maker).map((it) => [it.value.kwm, it.unit, it.cond.output || null, it.cond.rpm || null]).sort((a, b) => a[0] - b[0]);
   assert.deepEqual(p, [[180, "kW", "net", 1500], [192, "kW", "gross", 1500]], "180 net prime 1500 rpm: MỘT mục dù hai bảng cùng ghi");
+});
+
+// ---------- Hai sửa nhỏ từ soát #1710 ("nguồn sao ghi vậy") ----------
+test("Perkins 403D-15G: cột 'Gross bhp' (n1027) → mục mã lực unit bhp, màn in 'bhp' không in 'HP'; cột Gross / Net kWm theo 'Prime Power'", () => {
+  const d = docOf("403D15G");
+  const hp = (d.fields.power_hp || []).filter((it) => it.src?.n === 1027);
+  assert.ok(hp.length >= 4 && hp.every((it) => it.unit === "bhp"), JSON.stringify(hp.map((it) => it.unit)));
+  const pg = S.groupOf("power", { power_hp: hp }, String, null, { part: true });
+  assert.deepEqual(pg.values.map((v) => v.label).sort(), ["16,4 bhp", "18,1 bhp", "19,7 bhp", "21,7 bhp"]);
+  assert.ok(!pg.values.some((v) => /HP/.test(v.label)));
+  const kwm = mk(d, "power_kwm").filter((it) => it.src?.n === 1027).map((it) => [it.value.kwm, it.value.rating, it.value.rpm, it.cond.output, it.unit]);
+  assert.deepEqual(kwm.sort((a, b) => a[0] - b[0]), [[12, "prime", 1500, "net", "kWm"], [12.2, "prime", 1500, "gross", "kWm"], [13.3, "standby", 1500, "net", "kWm"], [13.5, "standby", 1500, "gross", "kWm"],
+    [14.4, "prime", 1800, "net", "kWm"], [14.7, "prime", 1800, "gross", "kWm"], [15.9, "standby", 1800, "net", "kWm"], [16.2, "standby", 1800, "gross", "kWm"]]);
+});
+
+test("Gợi ý: ghi chú số NCC khác in đơn vị công suất của mục (kW / kWm), không in cứng 'kWm'; trạng thái không đổi", () => {
+  const other = { X1: { power_kwm: [{ value: { rating: "prime", rpm: 1500, kwm: 41 }, unit: "kW", ids: ["a"] }, { value: { rating: "prime", rpm: 1500, kwm: 42 }, unit: "kWm", ids: ["b"] }] } };
+  const c = stdOtherChecks({ engine: { model: "X1" }, suppliers: [{ supplierId: "z" }], checks: [{ item: "Công suất động cơ", part: "engine", status: "unclear", requirement: "≥ 40 kW" }] }, [{ code: "engine_power", item: "Công suất động cơ", requirement: "≥ 40 kW", part: "engine" }], other).checks[0];
+  assert.match(c.note, /41 kW ở 1500 v\/p \(prime\) \(a\); 42 kWm ở 1500 v\/p \(prime\) \(b\)/);
+  assert.equal(c.status, "unclear");
 });

@@ -565,12 +565,14 @@
     }
     return out;
   }
+  // Mã lực như nguồn ghi: "PS", "bhp" (so-hang-con-thieu, soát #1710: Perkins 403D-15G "Gross bhp"), còn lại "HP".
+  const hpUnitOf = (u) => (u === "PS" ? "PS" : /^bhp$/i.test(String(u || "")) ? "bhp" : "HP");
   const powerCond = (e) => [e.rating ? RATING_VI[e.rating] : "", e.rpm ? `${e.rpm} rpm` : "", e.hz ? `${e.hz} Hz` : "", e.basis ? `công suất ${e.basis}` : ""].filter(Boolean).join(", ");
   const powerLabel = (e) => {
     const n = e.range ? e.nums.map(vnum).join("-") : e.nums.map(vnum).join(" / ");
     // Đơn vị như nguồn ghi (man-dong-co-2 C1, Khoa 14/12/2026): mục bản chuẩn unit "kWm" (nguồn ghi chữ kWm) → "kWm", "kW" → "kW";
     // HP / PS như nguồn. Không quy đổi.
-    return e.col === "hp" ? `${n} ${e.unit === "PS" ? "PS" : "HP"}` : e.col === "kwm" ? `${n} ${e.unit === "kWm" ? "kWm" : "kW"}${e.nums.length > 1 && !e.range ? " (nguồn ghi hai số, chưa rõ loại)" : ""}` : `${n} (nguồn không ghi đơn vị)`;
+    return e.col === "hp" ? `${n} ${hpUnitOf(e.unit)}` : e.col === "kwm" ? `${n} ${e.unit === "kWm" ? "kWm" : "kW"}${e.nums.length > 1 && !e.range ? " (nguồn ghi hai số, chưa rõ loại)" : ""}` : `${n} (nguồn không ghi đơn vị)`;
   };
   // → null | { values: [{ n, nums, col, label, suppliers, ids, oneSource, conds: [{ label, suppliers }] }], top: [], oneOnly: false, text }.
   // Mục không hiện được (`powerSkipped`; dong-co-chuan-hoa-43, Khoa 14/12/2026, thay luật 01/12/2026 "cả model giữ đường cũ"): CHỈ
@@ -586,7 +588,7 @@
     const by = new Map();
     for (const e of entries) {
       // Đơn vị trong khoá: cùng số mà một nguồn ghi kW, nguồn khác ghi kWm là HAI giá trị, mỗi giá trị đúng số NCC của nó.
-      const k = `${e.col}|${e.col === "kwm" ? (e.unit === "kWm" ? "kWm" : "kW") : e.col === "hp" ? (e.unit === "PS" ? "PS" : "HP") : ""}|${e.oneSource ? 1 : 0}|${e.range ? "khoang|" : ""}${e.nums.join(",")}`;
+      const k = `${e.col}|${e.col === "kwm" ? (e.unit === "kWm" ? "kWm" : "kW") : e.col === "hp" ? hpUnitOf(e.unit) : ""}|${e.oneSource ? 1 : 0}|${e.range ? "khoang|" : ""}${e.nums.join(",")}`;
       by.set(k, [...(by.get(k) || []), e]);
     }
     if (!by.size && !raws.length) return null;

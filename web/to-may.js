@@ -482,7 +482,7 @@
       if (v.figure != null && v.kwm == null) notes.push("nguồn không ghi kW hay HP");
     } else if (fid === "power_hp" && v && typeof v === "object") {
       head = v.rating ? RATING[v.rating] || v.rating : ""; delete cond.rating;
-      text = `${range2(v.hp)} HP`;
+      text = `${range2(v.hp)} ${/^bhp$/i.test(String(it.unit || "")) ? "bhp" : "HP"}`; // "bhp" như nguồn ghi (so-hang-con-thieu)
       if (v.rpm != null && cond.rpm == null) notes.push(`${num(v.rpm)} v/p`);
     } else if (fid === "ratings" && v && typeof v === "object") {
       head = [v.voltage != null ? `${num(v.voltage)} V` : "", v.hz != null ? `${num(v.hz)} Hz` : "", v.phases != null ? `${num(v.phases)} pha` : ""].filter(Boolean).join(" · ");

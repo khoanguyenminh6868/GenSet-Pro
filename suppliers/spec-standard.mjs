@@ -522,6 +522,7 @@ export function powerCellFixOf(supplierId, n, sp) {
 // tính (nguồn ghi chữ khác, đơn vị in vẫn là chữ "kW" nguồn ghi).
 const KWM_WRITTEN = /kw\s*\(?\s*m\b\)?|kwm(?![a-z])/i;
 export const kwmWritten = (sp) => KWM_WRITTEN.test(NFKC(`${sp.label ?? ""} | ${sp.value ?? ""}`));
+export const bhpWritten = (sp) => /\bbhp\b/i.test(NFKC(`${sp.label ?? ""} | ${sp.value ?? ""}`));
 // The extra engine power items of one reading, each { r, n } (n: the reading that gives the figure, for the audit).
 function extraPower(f, n, sp, r, dot) {
   const need = (m, nn) => { if (f.cond?.includes("rating") && !nn?.cond?.rating && !nn?.cond?.ratings && !m.includes("rating")) m.push("rating"); return m; };
@@ -633,12 +634,17 @@ function addSpecs(bag, part, u0, rows, audit, ctx, geo = undefined) {
     // unit "kWm"; còn lại giữ "kW". Hai đơn vị là hai mục (khoá Bag có đơn vị): cùng số khác đơn vị không gộp số NCC.
     const kwm = part === "engine" && f.id === "power_kwm" && kwmWritten(sp);
     if (kwm && r.unit === "kW") { r.unit = "kWm"; r.rules = [...(r.rules || []), "nguon-ghi-kwm"]; }
+    // Cùng luật cho mã lực (so-hang-con-thieu, soát #1710): ô / nhãn ghi chữ "bhp" ("Gross bhp", Perkins 403D-15G n1027) → unit "bhp", màn
+    // in "bhp" như nguồn, không in "HP". Mã lực không vào Gợi ý cấu hình (power_hp không là trường bot đọc).
+    const bhp = part === "engine" && f.id === "power_kwm" && bhpWritten(sp);
+    if (bhp && /^hp$/i.test(r.unit || "")) { r.unit = "bhp"; r.rules = [...(r.rules || []), "nguon-ghi-bhp"]; }
     if (!dot) {
       bag.add(f.id, r, srcOf(u), GEO_FIELDS.has(f.id) ? geo : undefined);
       audit?.({ part, ...ctx, u, sp, n, fid: f.id, value: r.value, rules: r.rules, joined: r.joined });
     }
     if (part === "engine" && f.id === "power_kwm") for (const x of extraPower(f, n, sp, r, dot)) {
       if (kwm && x.r.unit === "kW") x.r = { ...x.r, unit: "kWm", rules: [...(x.r.rules || []), "nguon-ghi-kwm"] };
+      if (bhp && /^hp$/i.test(x.r.unit || "")) x.r = { ...x.r, unit: "bhp", rules: [...(x.r.rules || []), "nguon-ghi-bhp"] };
       bag.add(f.id, x.r, srcOf(u));
       audit?.({ part, ...ctx, u, sp, n: x.n, fid: f.id, value: x.r.value, rules: x.r.rules, extra: true });
     }
@@ -763,13 +769,13 @@ export function makerExtUses(facts, byId, uses = [], key = null) {
 //   a. fact engPrime / engStandby (ratedFacts) của NCC hãng: dòng tờ hãng "Net engine prime power kWm, 60 Hz / 1800 rpm | 344 kWm /
 //      1800 rpm" (Volvo Penta), hàng bảng ngang Yuchai "PRP/Speed(kW/rpm) | 441/1500 …" (cột đúng model, makerAcrossFacts).
 //   b. hàng bảng nhiều model có MỘT dòng tiêu đề cột (dòng catalog e.uses của NCC hãng, ô đầu là model này): cột "Prime kWm" /
-//      "Standby kWm" / "ESP kWm" / "PRP kWm", hay cột "Gross kW (hp)" / "Net kW (hp)" khi một cột của hàng ghi đúng "Prime" / "Standby"
-//      (Perkins "Type of operation"); tốc độ = ô cột "Speed rpm" của hàng; tần số = "(50Hz)" / "(60Hz)" duy nhất trong tiêu đề bảng.
+//      "Standby kWm" / "ESP kWm" / "PRP kWm", hay cột "Gross kW (hp)" / "Net kW (hp)" / "Gross kWm" / "Net kWm" khi một cột của hàng ghi
+//      đúng "Prime" / "Standby" / "Prime Power" / "Standby Power" (Perkins "Type of operation", ElectropaK 403D-15G); tốc độ = ô cột "Speed rpm" của hàng; tần số = "(50Hz)" / "(60Hz)" duy nhất trong tiêu đề bảng.
 //      Bảng nhiều dòng tiêu đề (Baudouin series: dòng mức / đơn vị / tần số lệch cột) không đọc.
 //   c. brochure / rating card của hãng (sourceRatings().eng, nguồn 7001–7999, brochureRatings): mức, kW, gross của bản ghi; đơn vị theo
 //      dòng đơn vị của bảng (chỉ kWm hoặc chỉ kW cơ, lẫn cả hai thì bỏ); rpm / Hz chỉ khi chữ đó có trong các dòng của bản ghi.
-const ROW_RATING = { prime: "prime", prp: "prime", standby: "standby", esp: "standby" };
-const POWER_COL = /^(prime|standby|esp|prp)\s+kwm$/i, BASIS_COL = /^(gross|net)\s+kw\b(?!e)/i;
+const ROW_RATING = { prime: "prime", prp: "prime", standby: "standby", esp: "standby", "prime power": "prime", "standby power": "standby" };
+const POWER_COL = /^(prime|standby|esp|prp)\s+kwm$/i, BASIS_COL = /^(gross|net)\s+kwm?\b(?!e)/i;
 const numCell = (s) => { const m = String(s ?? "").trim().match(/^(\d+(?:\.\d+)?)(?:\s*\(\d+(?:\.\d+)?\))?$/); return m ? Number(m[1]) : null; };
 const basisOf = (s) => (/\bgross\b/i.test(s) ? "gross" : /\bnett?\b/i.test(s) ? "net" : null);
 const powerR = ({ kw, unit, rating, rpm = null, hz = null, basis = null, raw }) => ({ value: kw, unit, cond: { rating, ...(rpm ? { rpm } : {}), ...(hz ? { hz } : {}), ...(basis ? { output: basis } : {}) }, missing: [], raw, rules: ["to-hang-cong-suat"] });
