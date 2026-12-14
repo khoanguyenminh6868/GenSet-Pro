@@ -1,0 +1,743 @@
+truong	cach_ghi	so_model	so_dong	nhom
+gov	Electronic	670	2453	Điện tử
+gov	Electrical	533	811	Điện tử
+gov	ECU	531	968	ECU (phun điện tử)
+gov	Mechanical	308	947	Cơ khí
+gov	电子式	300	359	Điện tử
+gov	Electronic control	102	123	Điện tử
+gov	Electric	101	142	Điện tử
+gov	EFC Electrical	50	51	Điện tử
+gov	Mechanic	46	47	Cơ khí
+gov	Electronic Speed Control	42	42	Điện tử
+gov	Electronic Governor	41	72	Điện tử
+gov	ELECTRONIC	37	157	Điện tử
+gov	电子调速E	36	36	Điện tử
+gov	Electronic speed	30	44	Điện tử
+gov	Electronic speed controller	26	27	Điện tử
+gov	Electronic/M	26	26	Điện tử
+gov	Electrical (GAC governor)	25	29	Điện tử
+gov	FORTRUST Electronic	25	25	Điện tử
+gov	Mechanically	21	27	Cơ khí
+gov	Electronical	18	38	Điện tử
+gov	Electronically Controlled Common Rail System	16	17	ECU (phun điện tử)
+gov	EMS2 / ECU	13	22	ECU (phun điện tử)
+gov	MECHANICAL	13	50	Cơ khí
+gov	机械调	12	16	Cơ khí
+gov	mechanical	12	30	Cơ khí
+gov	electronic	12	13	Điện tử
+gov	GAC governor	11	14	Khác
+gov	ECU EMS2	11	12	ECU (phun điện tử)
+gov	机械式	10	10	Cơ khí
+gov	机械调速M	10	10	Cơ khí
+gov	Electric Unit Pump System	8	8	ECU (phun điện tử)
+gov	Mechanical/ Electrical	7	17	Điện tử + Cơ khí
+gov	电子	5	8	Điện tử
+gov	Electronic ( ISO 8528 Part1 Class G3)	5	5	Điện tử
+gov	Electronic ( ISO 8528 Part1 Class | G3)	4	4	Điện tử
+gov	GAC Electrical	4	4	Điện tử
+gov	Mechanical/Electrical	4	4	Điện tử + Cơ khí
+gov	Electronic/mechanical	3	5	Điện tử + Cơ khí
+gov	机械/电子式	3	3	Điện tử + Cơ khí
+gov	Electronic/Mechanical	3	3	Điện tử + Cơ khí
+gov	Mmechanical speed governors	3	3	Cơ khí
+gov	mechanical speed governors	3	3	Cơ khí
+gov	Electronically-control high pressure common	3	3	Điện tử
+gov	Mechanically actuated electronically controlled	3	3	Điện tử + Cơ khí
+gov	Electronic, ISO 8528-5 Class G2 with Isochronous Capability	2	2	Điện tử
+gov	GAC Electronic	2	3	Điện tử
+gov	Mechanical speed controller,	2	2	Cơ khí
+gov	Heinzman Mechanical Governor	2	3	Cơ khí
+gov	Electric control	2	2	Điện tử
+gov	Electroni speed	2	2	Điện tử
+gov	LCS Electric	1	1	Điện tử
+gov	Electronic(optional)	1	1	Điện tử
+gov	Electronic / Mechanical	1	1	Điện tử + Cơ khí
+gov	EFC electrical	1	1	Điện tử
+gov	electronics	1	1	Điện tử
+gov	Electronicl	1	1	Điện tử
+gov	Electric/Mechanical	1	1	Điện tử + Cơ khí
+gov	electric	1	2	Điện tử
+gov	Electronic ECM	1	3	ECU (phun điện tử)
+gov	Electronic, ±0.5% frequency deviation	1	1	Điện tử
+gov	G-Drive Governor	1	1	Khác
+gov	Electrical speed	1	1	Điện tử
+gov	Electronic unit pump	1	1	ECU (phun điện tử)
+gov	Electronically controlled unit pump	1	1	ECU (phun điện tử)
+gov	ECM Electronic	1	1	ECU (phun điện tử)
+gov	BYC P7100/Electronic	1	1	Điện tử
+gov	Electronic governing	1	1	Điện tử
+gov	Mechanical Governor Speed Droop: 4–5%; Electronic Governor Speed Droop: 0–3%	1	1	Điện tử + Cơ khí
+gov	Quantum Electronic	1	1	Điện tử
+gov	Electronic Control	1	1	Điện tử
+gov	EGS-02 electric governor (WOODWARD)	1	1	Điện tử
+gov	Electrical controller (WOODWARD 2301A)	1	1	Điện tử
+gov	EGS-02 electrical controller (WOODWARD)	1	1	Điện tử
+gov	Electrical controller	1	1	Điện tử
+gov	Electronic speed control	1	1	Điện tử
+cool	Water	524	810	Nước (két nước)
+cool	水冷	421	482	Nước (két nước)
+cool	Water-cooled	420	574	Nước (két nước)
+cool	Water cooled	227	411	Nước (két nước)
+cool	Forced Water Cooling Cycle	148	191	Nước (két nước)
+cool	Forced water-cooled	70	79	Nước (két nước)
+cool	Forced water cooling cycle with belt fan	59	73	Nước (két nước)
+cool	WATER	35	54	Nước (két nước)
+cool	Water Cool	34	36	Nước (két nước)
+cool	Forced water cooled	29	37	Nước (két nước)
+cool	Water-cooling	27	30	Nước (két nước)
+cool	Water Cooled	20	23	Nước (két nước)
+cool	Radiator	20	31	Nước (két nước)
+cool	Liquid cooled	17	18	Nước (két nước)
+cool	Water Cooling	15	15	Nước (két nước)
+cool	air-water	11	11	Khác
+cool	Liquid (water + 50% glycol)	10	31	Nước (két nước)
+cool	水冷 Water cooled	4	4	Nước (két nước)
+cool	Forced water cooling cycle	4	4	Nước (két nước)
+cool	water-cooled	4	4	Nước (két nước)
+cool	Radiator water cooled	3	3	Nước (két nước)
+cool	Water cooling	3	3	Nước (két nước)
+cool	Liquid-cooled	2	2	Nước (két nước)
+cool	water	2	2	Nước (két nước)
+cool	1 Pump / 2 Loop Cooling System	1	1	Khác
+cool	2-Pump, 2-Loop Cooling System	1	1	Khác
+cool	Forced water cooling	1	1	Nước (két nước)
+cool	Liquid (water + 50% antifreeze)	1	1	Nước (két nước)
+cool	wassergekühlt	1	4	Nước (két nước)
+cool	Water cooling system with upstanding radiator	1	1	Nước (két nước)
+cool	整体自带风扇闭式 循环水冷	1	1	Nước (két nước)
+cool	OIL TO AIR & AIR TO AIR	1	1	Khác
+start	Electrical	662	1242	Điện, không ghi điện áp
+start	Electric start	80	91	Điện, không ghi điện áp
+start	24V	78	93	Điện 24 V
+start	DC24V	69	103	Điện 24 V
+start	Electric	45	66	Điện, không ghi điện áp
+start	24V Electrical starting	26	30	Điện 24 V
+start	Electric 24 volt DC	25	29	Điện 24 V
+start	电起动	22	22	Điện, không ghi điện áp
+start	Electric （电启动）	21	22	Điện, không ghi điện áp
+start	24V DC Electric Start	20	22	Điện 24 V
+start	24 V	16	24	Điện 24 V
+start	12V ELECTRIC	16	96	Điện 12 V
+start	24V DC electrical start	15	19	Điện 24 V
+start	24V electrical	14	15	Điện 24 V
+start	24V DC electric start	12	18	Điện 24 V
+start	12V DC Electric Start	11	14	Điện 12 V
+start	12V/24V options	10	10	Điện 12 V + Điện 24 V
+start	24V ELECTRIC	9	58	Điện 24 V
+start	24V DC	8	12	Điện 24 V
+start	ELECTRIC	8	24	Điện, không ghi điện áp
+start	DC 24V Electrical Starting	7	7	Điện 24 V
+start	DC24V electric start	6	6	Điện 24 V
+start	12V DC electrical start	5	6	Điện 12 V
+start	Recoil or Electric	5	6	Điện, không ghi điện áp + Đề tay / giật nổ
+start	Electric Start	5	6	Điện, không ghi điện áp
+start	12/24V options	4	4	Điện 12 V + Điện 24 V
+start	Electric 12 volt DC	4	4	Điện 12 V
+start	12V electrical	4	4	Điện 12 V
+start	Recoil/Electric	4	11	Điện, không ghi điện áp + Đề tay / giật nổ
+start	Electric starting with battery	4	10	Điện, không ghi điện áp
+start	Electric Start with battery	4	4	Điện, không ghi điện áp
+start	electric	3	3	Điện, không ghi điện áp
+start	24V 3.7KW	3	4	Điện 24 V
+start	24V DC motor	3	3	Điện 24 V
+start	DC 24V Electric Start	2	2	Điện 24 V
+start	24V DC Electric	2	2	Điện 24 V
+start	Electric- start	2	3	Điện, không ghi điện áp
+start	Recoil/electric start;	2	2	Điện, không ghi điện áp + Đề tay / giật nổ
+start	RECOIL/ELECTRIC	2	2	Điện, không ghi điện áp + Đề tay / giật nổ
+start	Closed Water Cooled/electric Starting	1	1	Điện, không ghi điện áp
+start	24V DC; -20°C standard (-38°C optional dual preheater)	1	1	Điện 24 V
+start	24 V DC electric start	1	1	Điện 24 V
+start	24 V electric start	1	1	Điện 24 V
+start	24V DC; -15°C standard (-32°C optional)	1	2	Điện 24 V
+start	24 V DC	1	1	Điện 24 V
+start	DC 24V Electronic start	1	1	Điện 24 V
+start	24V x 7.5kW	1	1	Điện 24 V
+start	Electric Starting System, DC 12V	1	1	Điện 12 V
+start	12V DC	1	5	Điện 12 V
+start	DC 12V Electronic start	1	1	Điện 12 V
+start	24VDC	1	4	Điện 24 V
+start	DC24V Battery Starting	1	1	Điện 24 V
+start	Gas/Electric start	1	1	Điện, không ghi điện áp
+start	24V DC electric starting motor	1	1	Điện 24 V
+start	24V DC Electric Start / Air Start	1	1	Điện 24 V + Khí nén
+start	ELECTRIC /RECOIL	1	1	Điện, không ghi điện áp + Đề tay / giật nổ
+start	24V Electric starting	1	1	Điện 24 V
+start	D.C. 24V Electric starting	1	1	Điện 24 V
+start	电启动	1	1	Điện, không ghi điện áp
+start	Electric start with battery	1	4	Điện, không ghi điện áp
+start	Recoil/electric start	1	1	Điện, không ghi điện áp + Đề tay / giật nổ
+start	Recoil start (Manual) & Key start (Electric)	1	1	Điện, không ghi điện áp + Đề tay / giật nổ
+start	24V DC starter	1	1	Điện 24 V
+start	ELECTRIC/RECOIL	1	1	Điện, không ghi điện áp + Đề tay / giật nổ
+emis	T3	255	366	Tier 3 (không rõ thang)
+emis	国 II	223	253	China 2
+emis	T2	201	341	Tier 2 (không rõ thang)
+emis	国Ⅱ	165	356	China 2
+emis	国 III	64	77	China 3
+emis	Non-Road Emission Exempt	62	109	Miễn (không áp tiêu chuẩn)
+emis	Stage V	51	59	Stage V (không rõ thang)
+emis	国Ⅲ	50	105	China 3
+emis	STAGE V	48	67	Stage V (không rõ thang)
+emis	国二 T2	46	46	China 2
+emis	国二	37	37	China 2
+emis	Stage 2	36	37	Stage II (không rõ thang)
+emis	CN III	27	29	China 3
+emis	Stage 3A	27	28	Stage IIIA (không rõ thang)
+emis	EPA TIER 4 FINAL	27	28	EPA Tier 4 Final
+emis	EU2007(EU97/68/EC Stage Ⅱ )	25	27	EU Stage II
+emis	Non-emission/EPA Tier II	22	22	Miễn (không áp tiêu chuẩn) + EPA Tier 2
+emis	TIER 2/ CHINA STAGE3	20	21	Tier 2 (không rõ thang) + China 3
+emis	TIER 3/ STAGE 3A/ CHINA STAGE3	20	20	Tier 3 (không rõ thang) + Stage IIIA (không rõ thang) + China 3
+emis	Stage 5	20	20	Stage V (không rõ thang)
+emis	EPA Tier II	18	26	EPA Tier 2
+emis	Stage IIIA	15	15	Stage IIIA (không rõ thang)
+emis	Stage II	14	14	Stage II (không rõ thang)
+emis	STAGE 3A	14	16	Stage IIIA (không rõ thang)
+emis	IMO II	14	17	IMO II
+emis	CN II	11	11	China 2
+emis	国三	11	11	China 3
+emis	US TIER3	11	11	EPA Tier 3
+emis	国四	11	11	China 4
+emis	TIER 2	10	10	Tier 2 (không rõ thang)
+emis	STAGE IIIA/ TIER 3	9	22	Stage IIIA (không rõ thang) + Tier 3 (không rõ thang)
+emis	EU Stage V	9	9	EU Stage V
+emis	EPA Tier 4F	9	9	EPA Tier 4 Final
+emis	V	8	11	EU Stage V
+emis	EPA Tier 3	8	8	EPA Tier 3
+emis	Tier 4 Final	7	7	EPA Tier 4 Final
+emis	EU Stage II / EPA Tier 2	6	8	EU Stage II + EPA Tier 2
+emis	CN III, EU III	6	6	China 3 + EU Stage III
+emis	CHINA STAGE3	6	8	China 3
+emis	TIER IV FINAL	5	21	EPA Tier 4
+emis	TIER II (STANDBY)	4	32	EPA Tier 2
+emis	T4	4	4	Tier 4 (không rõ thang)
+emis	TIER III (STANDBY)	4	32	EPA Tier 3
+emis	TierⅡ	3	5	Tier 2 (không rõ thang)
+emis	Stage IIIA / CHINA STAGE3	3	3	Stage IIIA (không rõ thang) + China 3
+emis	EPA Tier 2	3	3	EPA Tier 2
+emis	III	3	20	EPA Tier 3
+emis	Tier 1	2	2	Tier 1 (không rõ thang)
+emis	Stage II / Tier 2	2	2	Stage II (không rõ thang) + Tier 2 (không rõ thang)
+emis	STAGE II /TIER 2	2	2	Stage II (không rõ thang) + Tier 2 (không rõ thang)
+emis	Stage IIIa	2	5	Stage IIIA (không rõ thang)
+emis	Stage III	2	2	Stage III (không rõ thang)
+emis	U.S. EPA T4i Stationary & CARB	1	1	EPA Tier 4
+emis	Tier 3	1	1	Tier 3 (không rõ thang)
+emis	Stage IIIA / Tier 3	1	1	Stage IIIA (không rõ thang) + Tier 3 (không rõ thang)
+emis	Non-road China Ⅲ 国3	1	1	China 3
+emis	China 3	1	2	China 3
+emis	CHINA STAGE	1	1	Khác
+emis	StageⅡ	1	1	Stage II (không rõ thang)
+emis	TIER 3	1	1	Tier 3 (không rõ thang)
+emis	U.S. EPA T4 Final & CARB	1	1	EPA Tier 4 Final
+emis	EuroⅢ	1	1	Euro III
+emis	Tier 2	1	1	Tier 2 (không rõ thang)
+emis	None Cert Tier 2 capable	1	1	Tier 2 (không rõ thang)
+emis	TIER III	1	4	EPA Tier 3
+emis	U.S. EPA & CARB Tier 4	1	1	EPA Tier 4
+compr	17.5:1	161	399	17.5
+compr	15:1	128	246	15
+compr	16.5:1	120	256	16.5
+compr	17:1	112	252	17
+compr	18:1	88	233	18
+compr	17.0:1	78	121	17
+compr	16:1	77	201	16
+compr	14.5:1	61	247	14.5
+compr	17.3:1	60	285	17.3
+compr	18.0:1	57	106	18
+compr	14:1	57	112	14
+compr	16.4:1	54	92	16.4
+compr	14.0:1	50	97	14
+compr	16.0:1	49	77	16
+compr	15.0:1	45	86	15
+compr	14	43	43	14
+compr	15：1	42	44	15
+compr	13.9:1	36	180	13.9
+compr	15.5:1	30	60	15.5
+compr	19:1	30	61	19
+compr	13.5:1	28	82	13.5
+compr	17.5：1	28	28	17.5
+compr	16.7:1	28	73	16.7
+compr	16.8:1	26	58	16.8
+compr	18	24	37	18
+compr	16.4：1	24	26	16.4
+compr	18.5:1	24	63	18.5
+compr	16 : 1	20	86	16
+compr	16.3:1	20	68	16.3
+compr	18.1:1	19	50	18.1
+compr	16.5 : 1	18	31	16.5
+compr	17.3：1	16	35	17.3
+compr	17,5 : 1	16	16	17.5
+compr	16.8：1	15	16	16.8
+compr	16	13	14	16
+compr	15	13	13	15
+compr	16.4	13	14	16.4
+compr	18.2:1	12	27	18.2
+compr	13.6:1	12	62	13.6
+compr	23:1	12	45	23
+compr	18 : 1	12	14	18
+compr	13.0:1	11	24	13
+compr	17 : 1	11	15	17
+compr	15.7:1	11	18	15.7
+compr	16：1	11	17	16
+compr	17.5 : 1	11	17	17.5
+compr	17.0 : 1	11	13	17
+compr	10.5:1	11	17	10.5
+compr	11.5:1	11	19	11.5
+compr	14.5 ：1	10	13	14.5
+compr	23.0:1	10	12	23
+compr	17.5	10	11	17.5
+compr	16.7：1	10	10	16.7
+compr	15: 1	10	29	15
+compr	14.5	9	9	14.5
+compr	17 ：1	9	18	17
+compr	16.1:1	9	49	16.1
+compr	19.0 : 1	9	21	19
+compr	14.7:1	9	14	14.7
+compr	13.9 ：1	8	16	13.9
+compr	17.3	8	12	17.3
+compr	23.3:1	8	42	23.3
+compr	14.0：1	8	9	14
+compr	16.8 ：1	8	12	16.8
+compr	14.7 ： 1	8	8	14.7
+compr	15.9:1	8	14	15.9
+compr	13:1	7	24	13
+compr	13.1:1	7	13	13.1
+compr	14.9:1	7	28	14.9
+compr	13 : 1	7	46	13
+compr	17	7	7	17
+compr	16.5	7	11	16.5
+compr	15.8:1	7	17	15.8
+compr	13.5 ：1	7	7	13.5
+compr	15.7：1	7	8	15.7
+compr	14：1	7	7	14
+compr	16.5：1	7	8	16.5
+compr	17.2:1	7	13	17.2
+compr	15 : 1	7	14	15
+compr	16.2:1	7	14	16.2
+compr	15 ： 1	7	7	15
+compr	18.3:1	7	12	18.3
+compr	16.6:1	6	41	16.6
+compr	16 ：1	6	8	16
+compr	22.5:1	6	41	22.5
+compr	14 ：1	6	6	14
+compr	14.1:1	6	6	14.1
+compr	16,5 : 1	6	6	16.5
+compr	17.5 ： 1	6	6	17.5
+compr	12.8:1	5	8	12.8
+compr	17.3 ：1	5	8	17.3
+compr	16.3 : 1	5	26	16.3
+compr	17.5 ：1	5	5	17.5
+compr	18.1	5	9	18.1
+compr	14 : 1	5	12	14
+compr	19.1:1	5	8	19.1
+compr	17.3 ： 1	5	6	17.3
+compr	24.0:1	5	5	24
+compr	19.5	5	7	19.5
+compr	11:1	5	7	11
+compr	17.25:1	5	5	17.25
+compr	15.6:1	5	5	15.6
+compr	20:1	5	5	20
+compr	13.9	4	4	13.9
+compr	17.25 : 1	4	87	17.25
+compr	17,25 : 1	4	4	17.25
+compr	13.6 : 1	4	62	13.6
+compr	13.6：1	4	5	13.6
+compr	13:1 nominal	4	4	13
+compr	18 ：1	4	8	18
+compr	14.0 ：1	4	5	14
+compr	17.1	4	5	17.1
+compr	18.9:1	4	8	18.9
+compr	23 ：1	4	4	23
+compr	16.1：1	4	4	16.1
+compr	15 ：1	4	4	15
+compr	16.7 ：1	4	4	16.7
+compr	15.8 ：1	4	7	15.8
+compr	14.0	4	4	14
+compr	17.1:1	4	12	17.1
+compr	19.0:1	4	4	19
+compr	18.23:1	4	5	18.23
+compr	14.2 ： 1	4	4	14.2
+compr	16.4 ：1	4	4	16.4
+compr	14.2:1	4	7	14.2
+compr	18.2 :1	4	5	18.2
+compr	22.0:1	4	7	22
+compr	8.2:1	4	8	8.2
+compr	23.5：1	4	8	23.5
+compr	19.25:1	3	26	19.25
+compr	17.25	3	4	17.25
+compr	17.25 ：1	3	5	17.25
+compr	13.9：1	3	5	13.9
+compr	16.6 ：1	3	9	16.6
+compr	15.0 ：1	3	4	15
+compr	15.55:1	3	9	15.55
+compr	17：1	3	3	17
+compr	13.5：1	3	5	13.5
+compr	13.5	3	3	13.5
+compr	16.5 ：1	3	3	16.5
+compr	14.6:1	3	11	14.6
+compr	15,7 : 1	3	3	15.7
+compr	17.8:1	3	4	17.8
+compr	17.0: 1	3	3	17
+compr	23.5:1	3	7	23.5
+compr	9.5:1	3	8	9.5
+compr	16.9:1	3	3	16.9
+compr	21.3:1	3	8	21.3
+compr	16.9 ： 1	3	3	16.9
+compr	24:1	3	9	24
+compr	17.2 ： 1	3	3	17.2
+compr	14.2：1	3	3	14.2
+compr	23.0：1	3	6	23
+compr	23：1	3	7	23
+compr	17.6:1	3	11	17.6
+compr	24：1	3	10	24
+compr	22.6：1	3	6	22.6
+compr	16.8±1:1	3	3	khac
+compr	8.5:1	3	5	8.5
+compr	11	3	3	11
+compr	19.3:1	2	3	19.3
+compr	18,2 : 1	2	2	18.2
+compr	16.6：1	2	5	16.6
+compr	16.6	2	2	16.6
+compr	18.2 : 1	2	29	18.2
+compr	18.2 ：1	2	6	18.2
+compr	18.2	2	3	18.2
+compr	14.9 ：1	2	2	14.9
+compr	13.6 ：1	2	4	13.6
+compr	16.3	2	2	16.3
+compr	23.3 ：1	2	3	23.3
+compr	23.3	2	2	23.3
+compr	16.1	2	3	16.1
+compr	14.5 : 1	2	18	14.5
+compr	18：1	2	2	18
+compr	15,8 : 1	2	2	15.8
+compr	14.1	2	2	14.1
+compr	14.1：1	2	2	14.1
+compr	15.8：1	2	3	15.8
+compr	18.4:1	2	4	18.4
+compr	14,6 : 1	2	2	14.6
+compr	15.2:1	2	6	15.2
+compr	16.8	2	2	16.8
+compr	19.2:1	2	5	19.2
+compr	19 ：1	2	2	19
+compr	14.3:1	2	2	14.3
+compr	16.2 ： 1	2	2	16.2
+compr	21.8:1	2	7	21.8
+compr	22.8:1	2	2	22.8
+compr	17.9:1	2	2	17.9
+compr	13.8:1	2	3	13.8
+compr	20.2:1	2	2	20.2
+compr	19 : 1	2	2	19
+compr	21.8：1	2	4	21.8
+compr	20.2: 1	2	7	20.2
+compr	11.01	2	4	11.01
+compr	9.7:1	2	16	9.7
+compr	10:1	2	2	10
+compr	20	2	2	20
+compr	18.1 : 1	2	2	18.1
+compr	19.25：1	1	2	19.25
+compr	19.25	1	1	19.25
+compr	19,25 : 1	1	1	19.25
+compr	13,6:1	1	1	13.6
+compr	18.23 : 1	1	10	18.23
+compr	18.23 ：1	1	3	18.23
+compr	18.23	1	1	18.23
+compr	6:1	1	1	6
+compr	13.1	1	1	13.1
+compr	13.6:1 nominal	1	1	13.6
+compr	16.3 ：1	1	1	16.3
+compr	16.3：1	1	2	16.3
+compr	22.5 ：1	1	2	22.5
+compr	23,3 : 1	1	1	23.3
+compr	23	1	1	23
+compr	22.5	1	1	22.5
+compr	22.5 : 1	1	10	22.5
+compr	14 ： 1	1	1	14
+compr	15.5	1	1	15.5
+compr	15.5 ：1	1	1	15.5
+compr	13 ：1	1	1	13
+compr	14.5：1	1	1	14.5
+compr	15.0：1	1	2	15
+compr	15.0	1	1	15
+compr	16.3 ： 1	1	1	16.3
+compr	15.75:1	1	5	15.75
+compr	14.0: 1	1	1	14
+compr	17.1：1	1	1	17.1
+compr	18.23：1	1	1	18.23
+compr	18.0	1	1	18
+compr	18.0：1	1	2	18
+compr	17,2 : 1	1	1	17.2
+compr	14.1 ：1	1	1	14.1
+compr	15,2 : 1	1	1	15.2
+compr	15.0: 1	1	4	15
+compr	15.7 :1	1	1	15.7
+compr	17.0：1	1	2	17
+compr	19.3 ：1	1	1	19.3
+compr	15.7	1	1	15.7
+compr	15.7: 1	1	1	15.7
+compr	15.2	1	1	15.2
+compr	13 ： 1	1	2	13
+compr	15.7 : 1	1	2	15.7
+compr	16.7 : 1	1	6	16.7
+compr	17.3 : 1	1	2	17.3
+compr	15.3:1	1	2	15.3
+compr	17.8 ：1	1	1	17.8
+compr	23.3 : 1	1	1	23.3
+compr	18.5 ：1	1	2	18.5
+compr	18.5 ： 1	1	1	18.5
+compr	16.8 ： 1	1	1	16.8
+compr	14.2 ：1	1	1	14.2
+compr	18.1：1	1	1	18.1
+compr	18 ： 1	1	1	18
+compr	22.6 : 1	1	3	22.6
+compr	16,4 : 1	1	1	16.4
+compr	16,7 : 1	1	1	16.7
+compr	22.6:1	1	2	22.6
+compr	15.8 : 1	1	2	15.8
+compr	17 ： 1	1	1	17
+compr	19.25 ：1	1	1	19.25
+compr	23.1:1	1	1	23.1
+compr	15,5 : 1	1	1	15.5
+compr	17.4 : 1	1	1	17.4
+compr	9.3:1	1	6	9.3
+compr	17,8 : 1	1	1	17.8
+compr	17,8:1	1	1	17.8
+compr	18.7:1	1	2	18.7
+compr	16.6±1:1	1	1	khac
+compr	15.1:1	1	1	15.1
+compr	21.5:1	1	5	21.5
+compr	8.0:1	1	4	8
+compr	9.0:1	1	4	9
+compr	24.0：1	1	2	24
+compr	9.1:1	1	2	9.1
+compr	8.5：1	1	2	8.5
+compr	8.0：1	1	2	8
+compr	19.0：1	1	2	19
+compr	18．2:1	1	1	18.2
+compr	19.5:1	1	1	19.5
+compr	21:1	1	1	21
+compr	17 17,5 : 1	1	1	17.5
+compr	7.3	1	1	7.3
+compr	12:1	1	1	12
+compr	20.2 : 1	1	1	20.2
+compr	22.0：1	1	1	22
+compr	8.4:1	1	1	8.4
+compr	8.1:1	1	1	8.1
+cyl	6	1279	6999	6
+cyl	4	751	3078	4
+cyl	12	530	2235	12
+cyl	6L	468	1703	6 + Thẳng hàng
+cyl	16	237	1002	16
+cyl	6-L	179	236	6 + Thẳng hàng
+cyl	4L	156	554	4 + Thẳng hàng
+cyl	12V	151	528	12 + Chữ V
+cyl	4 L	130	213	4 + Thẳng hàng
+cyl	6 in line	129	167	6 + Thẳng hàng
+cyl	6 L	124	185	6 + Thẳng hàng
+cyl	4-L	120	165	4 + Thẳng hàng
+cyl	3	111	535	3
+cyl	8	110	404	8
+cyl	16V	98	274	16 + Chữ V
+cyl	20	75	174	20
+cyl	L6	73	83	6 + Thẳng hàng
+cyl	12-V	58	72	12 + Chữ V
+cyl	6 & Inline	49	71	6 + Thẳng hàng
+cyl	8V	45	123	8 + Chữ V
+cyl	16-V	38	42	16 + Chữ V
+cyl	6 & Vertical inline	37	44	6 + Thẳng hàng
+cyl	L4	35	40	4 + Thẳng hàng
+cyl	12L	34	45	12 + Thẳng hàng
+cyl	4 in line	33	53	4 + Thẳng hàng
+cyl	10	26	80	10
+cyl	V16	25	44	16 + Chữ V
+cyl	6 IN LINE	25	67	6 + Thẳng hàng
+cyl	12 in V	24	28	12 + Chữ V
+cyl	8L	23	60	8 + Thẳng hàng
+cyl	12 V	23	25	12 + Chữ V
+cyl	16 V	22	22	16 + Chữ V
+cyl	V 12	20	20	12 + Chữ V
+cyl	V12	19	26	12 + Chữ V
+cyl	16 in V	18	18	16 + Chữ V
+cyl	6 cyl / vertical in-line	18	21	6 + Thẳng hàng
+cyl	3L	17	77	3 + Thẳng hàng
+cyl	3-L	17	23	3 + Thẳng hàng
+cyl	20V	17	32	20 + Chữ V
+cyl	2	17	45	2
+cyl	20-V	16	16	20 + Chữ V
+cyl	V8	15	21	8 + Chữ V
+cyl	6 cylinder Diesel L	15	19	6 + Thẳng hàng
+cyl	6V	15	44	6 + Chữ V
+cyl	6 Inline	13	26	6 + Thẳng hàng
+cyl	18	12	49	18
+cyl	8 L	12	12	8 + Thẳng hàng
+cyl	12缸V型	12	12	12 + Chữ V
+cyl	5	12	23	5
+cyl	6/ L	11	11	6 + Thẳng hàng
+cyl	4 & Inline	11	16	4 + Thẳng hàng
+cyl	10V	11	31	10 + Chữ V
+cyl	18V	11	16	18 + Chữ V
+cyl	20 in V	11	11	20 + Chữ V
+cyl	8-V	11	14	8 + Chữ V
+cyl	1	11	16	1
+cyl	V20	11	24	20 + Chữ V
+cyl	12 & Vee	10	13	12 + Chữ V
+cyl	3 & Vertical inline	10	14	3 + Thẳng hàng
+cyl	V10	10	14	10 + Chữ V
+cyl	6 cylinders in line	10	13	6 + Thẳng hàng
+cyl	3 IN LINE	9	36	3 + Thẳng hàng
+cyl	4 IN LINE	9	28	4 + Thẳng hàng
+cyl	4 cyl / vertical in-line	7	9	4 + Thẳng hàng
+cyl	4 & Vertical inline	7	9	4 + Thẳng hàng
+cyl	V 16	7	7	16 + Chữ V
+cyl	6in line	7	7	6 + Thẳng hàng
+cyl	5-L	7	10	5 + Thẳng hàng
+cyl	12 L	6	6	12 + Thẳng hàng
+cyl	12 cylinders in V	6	6	12 + Chữ V
+cyl	16 cylinders in V	6	7	16 + Chữ V
+cyl	Inline 6-cylinder	5	9	6 + Thẳng hàng
+cyl	6 cylinders, in-line	5	5	6 + Thẳng hàng
+cyl	6 cylinder Diesel L type	5	5	6 + Thẳng hàng
+cyl	12-L	5	5	12 + Thẳng hàng
+cyl	6缸直列	5	5	6 + Thẳng hàng
+cyl	4 In-line	5	5	4 + Thẳng hàng
+cyl	16 & Vee	4	8	16 + Chữ V
+cyl	16 cyl / 60°V	4	4	16 + Chữ V
+cyl	V-12	4	5	12 + Chữ V
+cyl	12 in “V”	4	4	12 + Chữ V
+cyl	60° 12 VEE	4	8	12 + Chữ V
+cyl	12 VEE	4	4	12 + Chữ V
+cyl	16 60deg Vee	4	4	16 + Chữ V
+cyl	60° 16 VEE	4	4	16 + Chữ V
+cyl	16 / 90°V	4	4	16 + Chữ V
+cyl	L3	4	9	3 + Thẳng hàng
+cyl	6 In line	4	8	6 + Thẳng hàng
+cyl	4 cylinders	4	6	4
+cyl	12/V	4	4	12 + Chữ V
+cyl	8 cylinders in V	4	4	8 + Chữ V
+cyl	2L	4	8	2 + Thẳng hàng
+cyl	V6	4	4	6 + Chữ V
+cyl	16 L	3	3	16 + Thẳng hàng
+cyl	3 / L	3	3	3 + Thẳng hàng
+cyl	3 L	3	34	3 + Thẳng hàng
+cyl	12 cyl / vertical in-line	3	3	12 + Thẳng hàng
+cyl	6 Cylinder in line	3	3	6 + Thẳng hàng
+cyl	8 IN LINE	3	8	8 + Thẳng hàng
+cyl	8-L	3	4	8 + Thẳng hàng
+cyl	8 & Vertical inline	3	3	8 + Thẳng hàng
+cyl	16L	3	3	16 + Thẳng hàng
+cyl	16 / 60°V	3	3	16 + Chữ V
+cyl	10L	3	7	10 + Thẳng hàng
+cyl	18-V	3	3	18 + Chữ V
+cyl	4 Inline	3	6	4 + Thẳng hàng
+cyl	6缸直列水冷	3	3	6 + Thẳng hàng
+cyl	4 in LINE	3	3	4 + Thẳng hàng
+cyl	12 cylinder Diesel.VEE type	3	5	12 + Chữ V
+cyl	4 cylinders in line	3	3	4 + Thẳng hàng
+cyl	12 / 90°V	3	3	12 + Chữ V
+cyl	12 cylinders V type	3	3	12 + Chữ V
+cyl	16 in “V”	2	2	16 + Chữ V
+cyl	12 Cylinder	2	2	12
+cyl	3 cyl / vertical in-line	2	2	3 + Thẳng hàng
+cyl	12 Cylinder V	2	2	12 + Chữ V
+cyl	12/60° V	2	3	12 + Chữ V
+cyl	6 In-Line	2	2	6 + Thẳng hàng
+cyl	6-cylinder, vertical in-line	2	2	6 + Thẳng hàng
+cyl	16 /60° V	2	2	16 + Chữ V
+cyl	16 Cylinder V	2	2	16 + Chữ V
+cyl	6-V	2	2	6 + Chữ V
+cyl	18 in V	2	3	18 + Chữ V
+cyl	12缸V型水冷	2	2	12 + Chữ V
+cyl	6/L	2	2	6 + Thẳng hàng
+cyl	Inline 6	2	2	6 + Thẳng hàng
+cyl	4 cyl / in-line	2	2	4 + Thẳng hàng
+cyl	4/L	2	2	4 + Thẳng hàng
+cyl	8 cyl / At Vee	2	2	8 + Chữ V
+cyl	20 cylinders in V	2	2	20 + Chữ V
+cyl	20 / 90°V	2	2	20 + Chữ V
+cyl	16 VEE	2	3	16 + Chữ V
+cyl	16-cylinder, 60° Vee	1	1	16 + Chữ V
+cyl	12-cylinder, 60° Vee	1	1	12 + Chữ V
+cyl	3 in line	1	4	3 + Thẳng hàng
+cyl	3 cyl / in-line	1	1	3 + Thẳng hàng
+cyl	In-line	1	1	Khác (chữ chưa đọc ra số)
+cyl	4/ L	1	1	4 + Thẳng hàng
+cyl	12-cylinder, Vee	1	1	12 + Chữ V
+cyl	12 & 60° Vee	1	2	12 + Chữ V
+cyl	16-cylinder, Vee	1	1	16 + Chữ V
+cyl	8/ L	1	1	8 + Thẳng hàng
+cyl	4 cyl / Vertical in-line	1	1	4 + Thẳng hàng
+cyl	4 / L	1	1	4 + Thẳng hàng
+cyl	3 In line	1	1	3 + Thẳng hàng
+cyl	6 in LINE	1	1	6 + Thẳng hàng
+cyl	12 / 60°V	1	1	12 + Chữ V
+cyl	8缸V型水冷	1	1	8 + Chữ V
+cyl	10缸V型水冷	1	1	10 + Chữ V
+cyl	8 cylinder Diesel.VEE type	1	1	8 + Chữ V
+cyl	16缸V型水冷	1	1	16 + Chữ V
+cyl	12/ V	1	1	12 + Chữ V
+cyl	3 cylinders	1	2	3
+cyl	20缸V型水冷	1	1	20 + Chữ V
+cyl	16/60°V	1	1	16 + Chữ V
+cyl	18 / 90°V	1	1	18 + Chữ V
+cyl	18 cylinder Diesel.VEE type	1	1	18 + Chữ V
+cyl	12 cyl / At Vee	1	1	12 + Chữ V
+cyl	20/V	1	1	20 + Chữ V
+cyl	6 cylinders / in-line	1	1	6 + Thẳng hàng
+cyl	16/ 90°V	1	1	16 + Chữ V
+cyl	16 cyl / At Vee	1	1	16 + Chữ V
+cyl	20/ 90°V	1	1	20 + Chữ V
+cyl	6 / 24	1	1	6
+cyl	Inline 4	1	1	4 + Thẳng hàng
+cyl	16-cylinders, V-type, 60 included angle	1	1	16 + Chữ V
+cyl	16 cylinders V type	1	1	16 + Chữ V
+cyl	16-cylinder, V-type	1	1	16 + Chữ V
+cyl	20 cylinders V type	1	1	20 + Chữ V
+cyl	12 cyl / 60°V	1	1	12 + Chữ V
+cyl	16-cylinder, 60°V type	1	1	16 + Chữ V
+cyl	8 cylinders , in-line	1	1	8 + Thẳng hàng
+cyl	6-cylinder,L type	1	1	6 + Thẳng hàng
+cyl	8 cylinders, in-line	1	1	8 + Thẳng hàng
+cyl	4 in-line	1	1	4 + Thẳng hàng
+speed	1500	1402	3375	1500 vòng/phút
+speed	1800	744	1714	1800 vòng/phút
+speed	1500 rpm	373	1055	1500 vòng/phút
+speed	1500 RPM	125	162	1500 vòng/phút
+speed	1800 RPM	92	254	1800 vòng/phút
+speed	1800rpm	90	120	1800 vòng/phút
+speed	1500 rmp	80	82	1500 vòng/phút
+speed	1500rpm	72	130	1500 vòng/phút
+speed	1500 RPM (Changeable)	59	61	1500 vòng/phút
+speed	1500 RPM (Unchangeable)	53	54	1500 vòng/phút
+speed	1800 rpm	52	172	1800 vòng/phút
+speed	1800RPM	50	91	1800 vòng/phút
+speed	3000	47	72	3000 vòng/phút
+speed	1500RPM	46	56	1500 vòng/phút
+speed	1800 RPM (Changeable)	44	45	1800 vòng/phút
+speed	2200	34	34	2200 vòng/phút
+speed	1800 RPM (Unchangeable)	20	21	1800 vòng/phút
+speed	3600	18	36	3600 vòng/phút
+speed	3000 3600	18	19	3000 vòng/phút + 3600 vòng/phút
+speed	1500r/min	17	18	1500 vòng/phút
+speed	1000	17	17	1000 vòng/phút
+speed	3600 RPM	13	30	3600 vòng/phút
+speed	3000/3600	12	14	3000 vòng/phút + 3600 vòng/phút
+speed	1800 rpm / 60 Hz Hz	10	11	1800 vòng/phút
+speed	1500 r/min	9	14	1500 vòng/phút
+speed	1200	9	9	1200 vòng/phút
+speed	1800r/min	6	6	1800 vòng/phút
+speed	2000	5	7	2000 vòng/phút
+speed	1500/1800	4	4	1500 vòng/phút + 1800 vòng/phút
+speed	1500 rpm / 1800 rpm	4	4	1500 vòng/phút + 1800 vòng/phút
+speed	1500 / 1800 rpm	2	2	1500 vòng/phút + 1800 vòng/phút
+speed	1500/1800rpm	2	2	1500 vòng/phút + 1800 vòng/phút
+speed	1500 RPM (50Hz) / 1800 RPM (60Hz)	2	4	1500 vòng/phút + 1800 vòng/phút
+speed	1450	2	2	1450 vòng/phút
+speed	1500 rpm (50Hz)	1	1	1500 vòng/phút
+speed	50 Hz / 1500 rpm, 60 Hz / 1800 rpm	1	1	1500 vòng/phút + 1800 vòng/phút
+speed	1800 r/min	1	2	1800 vòng/phút
+speed	1800 R/MIN	1	1	1800 vòng/phút
+speed	3000~3600	1	1	3000 vòng/phút + 3600 vòng/phút
+speed	1000 rpm / 1500 rpm (Adjustable)	1	1	1000 vòng/phút + 1500 vòng/phút
+speed	2350 rpm	1	2	2350 vòng/phút
+speed	1200 r/min	1	1	1200 vòng/phút
