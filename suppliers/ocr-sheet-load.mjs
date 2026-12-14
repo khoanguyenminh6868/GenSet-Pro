@@ -60,6 +60,10 @@ export function eyeCells(file) {
   if (!file) return m;
   for (const e of JSON.parse(fs.readFileSync(file, "utf8")).cells) {
     if (!/^p\d+$/.test(e.id) || !["model", "engine"].includes(e.field) || !e.value) throw new Error(`ô soát mắt lạ: ${JSON.stringify(e)}`);
+    // 0 / O (the keypower sheets print both with one glyph): only with the rule Khoa approved 13/12/2026 (two readers equal AND the
+    // keypower page's own code, checked in main); keypower only.
+    if (/[0O]/.test(e.value) && !(e.rule && /^0\/O/.test(e.rule))) throw new Error(`ô soát mắt có 0 / O mà không theo luật 0/O: ${JSON.stringify(e)}`);
+    if (e.reader1 !== e.value || e.reader2 !== e.value) throw new Error(`ô soát mắt: hai người đọc khác: ${JSON.stringify(e)}`);
     if (!m.has(e.id)) m.set(e.id, []);
     m.get(e.id).push(e);
   }
@@ -117,6 +121,9 @@ function main() {
     if (!web) { row("không nạp", "không có bảng trang máy của trang này trong cn/"); continue; }
     const d = decide(sheet, web);
     if (!d.ok) { row("không nạp", d.why); continue; }
+    // Luật 0/O (chỉ keypower): the eye cell must be the page's code character for character (not only `same`).
+    const oBad = (eyeOf.get(pid) || []).filter((e) => eyed.includes(e.field) && /[0O]/.test(e.value) && e.value !== web[e.field]);
+    if (oBad.length) { row("không nạp", `ô soát mắt 0/O không khớp trang từng ký tự: ${oBad.map((e) => `${e.field} "${e.value}" ↔ "${web[e.field]}"`).join(", ")}`); continue; }
     const lines = sheetLines(sheet), title = `Datasheet: ${k.model[0]}`;
     const o = C.sheetPick(id, lines);
     if (!o || o.genset !== k.model[0]) throw new Error(`${pid}: bộ đọc không đọc được tờ`);
