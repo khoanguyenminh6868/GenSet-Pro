@@ -3975,13 +3975,22 @@
   // N4100DS-30(RICARDO KOFO)", "| ALTERNATOR MODEL | WT184G18 (WT Series)", the size / weight lines of the open and silent builds.
   // "| Continuous output（KW/KVA） | 16/20" is neither prime nor standby (Khoa 20/11/2026, PRIME_RATE): not read. Not read either:
   // "Voltage, Phase and wire" (three figures in a cell), "Bore(mm)" / "Stoke(mm)" (two lines, no bore × stroke cell), fuel in g/kWh.
-  const wintpowerR = (lines) => {
-    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+  // (the head: the set it names + the head lines to keep; null = not this layout)
+  const wtRHead = (L) => {
     const h1 = (L[0] || "").match(/^(WT-[A-Z]+\d+[A-Z]*) \d+KVA Technical Data sheet$/), h2 = (L[0] || "").match(/^\| (WT-[A-Z]+\d+[A-Z]*) \| \d+KVA$/);
     const h3 = (L[0] || "").match(/^\| (WT-[A-Z]+\d+[A-Z]*) \d+KVA \| Technical Data sheet$/);
     const g = (h1 || h2 || h3 || [])[1];
     if (!g || (h2 && L[1] !== "Technical Data sheet")) return null;
-    keep(0); if (h2) keep(1);
+    return { g, heads: h2 ? [0, 1] : [0] };
+  };
+  // PDF đợt 3 phần A: the same layout on kente-power / baifa-power sheets (kentKT / baifaKT below) with their own head and alternator
+  // cell ("| ALTERNATOR MODEL | KT164C (Kentpower)": the code, then the make in brackets).
+  const wintpowerR = (lines, head = wtRHead, altRe = /^(\S+)(?: \(WT Series\))?$/, more = null) => {
+    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    const hd = head(L);
+    if (!hd) return null;
+    const g = hd.g;
+    hd.heads.forEach(keep);
     const at = (label) => { const hits = L.map((l, k) => k).filter((k) => L[k].startsWith("|") && cellsOf(L[k]).length === 2 && label.test(cellsOf(L[k])[0])); return hits.length === 1 ? { i: hits[0], v: cellsOf(L[hits[0]])[1], label: cellsOf(L[hits[0]])[0] } : null; };
     const gm = at(/^GENSET MODEL NO\.$/);
     if (!gm || gm.v !== g) return null;
@@ -3993,8 +4002,8 @@
     const em = at(/^DIESEL ENGINE MODEL$/), emm = em && em.v.match(/^([A-Z0-9][A-Z0-9.\-]*\d[A-Z0-9.\-]*)\s*\(([^()]+)\)$/i);
     if (emm) { o.engine = emm[1]; o.brand = emm[2]; o.line = L[em.i]; keep(em.i); }
     else if (em) o.notes.push(["ô động cơ khác mẫu", "engine", em.v]);
-    const an = at(/^ALTERNATOR MODEL$/), anm = an && an.v.match(/^(\S+)(?: \(WT Series\))?$/);
-    if (anm) { o.alt = { model: anm[1], brand: "", specs: [] }; keep(an.i); }
+    const an = at(/^ALTERNATOR MODEL$/), anm = an && an.v.match(altRe);
+    if (anm) { o.alt = { model: anm[1], brand: anm[2] || "", specs: [] }; keep(an.i); }
     const D = [
       ["pf", /^Rated power factor$/, /^0\.\d+（lagging）$/], ["current", /^(Maximum|Rated|Prime) output current\(A\)$/, /^\d+(\.\d+)?A?$/],
       ["engType", /^Type$/, /stroke$/], ["cyl", /^Number of cylinders$/, /^\d{1,2}$/], ["compr", /^Compression ratio$/, /^\d+(\.\d+)?:1$/],
@@ -4036,10 +4045,31 @@
     const cs = L.findIndex((l) => /^Generating Set Control System \S+$/.test(l));
     // (the heading line as written, one cell: controllersIn reads the model in it)
     if (cs >= 0) { o.ctl = { value: L[cs], label: "Generating Set Control System", i: cs }; keep(cs); }
+    if (more) more(L, keep, o);
     o.rows = rows();
     return o;
   };
   SHEET_PICK.wintpowerWT = (lines) => wintpowerC(lines) || wintpowerR(lines);
+  // PDF đợt 3 phần A, kente-power (Khoa duyệt 13/12/2026; test `pdf-dot-3-a1.test.mjs`, chữ ở nhánh `pdf-dot-3/tai`): the wintpower R
+  // layout (wintpowerR) under the head "KT SERIES YANGDONG DIESELGENERATING SETS" + "TECHNICAL SPECIFICATION" + "YANGDONG POWERED
+  // GENERATOR SETS: KT-Y15" (the set must be the "GENSET MODEL NO." one); alternator "KT164C (Kentpower)". 6 sheets; the rest of the
+  // site's PDF are engine / alternator makers' sheets (Cummins curves, Stamford PI044D): not the supplier's sets.
+  const kentHead = (L) => {
+    const m = (L[2] || "").match(/^[A-Z]+ POWERED GENERATOR SETS: (KT-[A-Z]+\d+[A-Z]*)$/);
+    return /^KT SERIES [A-Z]+ DIESEL ?GENERATING SETS$/.test(L[0] || "") && L[1] === "TECHNICAL SPECIFICATION" && m ? { g: m[1], heads: [0, 1, 2] } : null;
+  };
+  SHEET_FORMATS.push({ supplierId: "kente-power", format: "kentKT", parts: true, title: /^Datasheet: KT-[A-Z]+\d+[A-Z]*$/ });
+  // The current cell must fit the standby kVA at the voltage the sheet writes first ("| Voltage, Phase and wire | 380V/220V, …";
+  // sheetGates cannot check it, no voltage figure is read): KT-Y15 writes 38 A for 15 kVA (22.8 A at 380 V, the KT-Y25's 38 A) → left out.
+  const kentCurrent = (L, keep, o) => {
+    const cur = o.specs.find((sp) => sp.key === "current"), kva = o.power && o.power.standby && o.power.standby.kVA;
+    const vi = L.findIndex((l) => /^\| Voltage, Phase and wire \| \d{3}V?\/\d{3}V/.test(l)), v = vi >= 0 ? +L[vi].match(/\| (\d{3})V?\//)[1] : null;
+    if (!cur) return;
+    if (kva && v && Math.abs(+cur.value / (kva * 1000 / (Math.sqrt(3) * v)) - 1) <= 0.04) { keep(vi); return; }
+    o.notes.push(["dòng điện không khớp kVA / điện áp của tờ: không đọc", "current", `${cur.value} A, ${kva} kVA, ${v} V`]);
+    o.specs = o.specs.filter((sp) => sp !== cur);
+  };
+  SHEET_PICK.kentKT = (lines) => wintpowerR(lines, kentHead, /^([A-Z0-9]+\d[A-Z0-9]*) \((Kentpower)\)$/, kentCurrent);
   // aurora-generators (pdf-edge, Khoa duyệt 13/12/2026): the maker's sheets AGi6Y, AGi28P ("| Make / Model | Perkins 404D-22TG") and the
   // towable AGi25H-T ("| Make | Model | Hatz | 3H50TIC"). The set's power is its name line ("28 kW Standby Generator"; "6 kW Diesel
   // Generator": no level, "rated") or "25,000 watts standby / prime"; the engine's "8 kWe Standby / 7.2 kWe Prime" is the ENGINE column's,
@@ -6209,6 +6239,90 @@
       const x = at(re);
       if (x) { keep(x.i); o.specs.push({ key, label: x.m[1], value: x.m[2], ...(unit ? { unitCell: unit } : {}) }); }
     }
+    o.rows = rows();
+    return o;
+  };
+  // PDF đợt 3 phần A, koten-power (Khoa duyệt 13/12/2026; test `pdf-dot-3-a1.test.mjs`, chữ ở nhánh `pdf-dot-3/tai`):
+  // "50HZ YTO 100KVA Diesel Generator Set Specification.pdf" (names the kVA, not the set). Head "| Koten | Power | 50Hz" +
+  // "Generator" + "Model :" + "KDY-100/S"; power row under "| PRP | ESP" + "| kW | kVA" ×2 + "Amps": "| 80 | 100 | 88 | 110 | 159 |
+  // 400/3Ph | 50/1500 | 0.8" (PRP kW kVA, ESP kW kVA, A, V, Hz/rpm, PF; the Hz must be the head's). Engine "| Engine Make /Model |
+  // YTO LR4M3L-D" = page 2 "| Engine Brand /Model | YTO LR4M3L-D" (make + one code), controller "| Control Panel | Smartgen
+  // HGM6110N", weight "| Net Weight | 1095KG | 1550KG" under "| Dimension | Open" + "Silent", fuel "100% prime power | 19.5 L/hr".
+  // Not read: the alternator ("Brushless, self-exciting": no model, so no alternator record), the size cells (L / W / H on three
+  // lines), "| Bore | 110mm" / "| Stroke | 125mm" (two lines, no "bore × stroke" cell), "| Rated power | 88KW" (the ESP kW of the
+  // set on the engine page: whose figure, not said), the koten KA… alternator sheets (the supplier's own alternator range).
+  SHEET_FORMATS.push({ supplierId: "koten-power", format: "kotenKD", parts: true, title: /^Datasheet: KD[A-Z]-\d+\/S$/ });
+  SHEET_PICK.kotenKD = (lines) => {
+    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    const at = (re, from = 0) => { for (let i = from; i < L.length; i++) { const m = L[i].match(re); if (m) return { i, m }; } return null; };
+    const h = (L[0] || "").match(/^\| Koten \| Power \| (50|60)Hz$/);
+    if (!h || L[1] !== "Generator" || L[2] !== "Model :" || !/^KD[A-Z]-\d+\/S$/.test(L[3] || "")) return null;
+    [0, 1, 2, 3].forEach(keep);
+    o.genset = L[3]; o.setLine = L[3]; o.line = L[3];
+    const pw = at(/^\| (\d+(?:\.\d+)?) \| (\d+(?:\.\d+)?) \| (\d+(?:\.\d+)?) \| (\d+(?:\.\d+)?) \| (\d+(?:\.\d+)?) \| (\d{3})\/3Ph \| (50|60)\/(1500|1800) \| (0\.8)$/);
+    const ph = at(/^\| PRP \| ESP$/), ku = at(/^\| kW \| kVA$/);
+    if (pw && ph && ku && ph.i < pw.i && pw.i - ph.i <= 8 && +pw.m[7] === +h[1]) {
+      [ph.i, ku.i, ku.i + 1, pw.i].forEach(keep);
+      o.power = { prime: { kW: +pw.m[1], kVA: +pw.m[2] }, standby: { kW: +pw.m[3], kVA: +pw.m[4] } };
+      o.freq = +h[1];
+      o.specs.push({ key: "current", label: "Amps", value: pw.m[5], unitCell: "A" }, { key: "pf", label: "PF", value: pw.m[9] });
+    } else o.notes.push(["dòng công suất khác mẫu / khác tần số đầu tờ", "power", pw ? L[pw.i] : ""]);
+    const em = at(/^\| Engine Make \/Model \| ([A-Z]+) ([0-9A-Z][0-9A-Z.\-/]*\d[0-9A-Z.\-/]*)$/), eb = at(/^\| Engine Brand \/Model \| (.+)$/);
+    if (em && eb && L[eb.i].slice(L[eb.i].indexOf("|", 2)) === L[em.i].slice(L[em.i].indexOf("|", 2))) { o.brand = em.m[1]; o.engine = em.m[2]; keep(em.i); keep(eb.i); }
+    else o.notes.push(["hai dòng động cơ khác nhau", "engine", `${em ? L[em.i] : ""} / ${eb ? L[eb.i] : ""}`]);
+    const ct = at(/^\| Control Panel \| (.+)$/);
+    if (ct) { o.ctl = { label: "Control Panel", value: ct.m[1], i: ct.i }; keep(ct.i); }
+    const nw = at(/^\| Net Weight \| (\d+) ?KG \| (\d+) ?KG$/i), dh = at(/^\| Dimension \| Open$/);
+    if (nw && dh && L[dh.i + 1] === "Silent" && dh.i < nw.i) {
+      [dh.i, dh.i + 1, nw.i].forEach(keep);
+      o.specs.push({ key: "weight", label: "Net Weight", value: nw.m[1], unitCell: "kg", build: "open" });
+      o.encSpecs = [{ key: "weight", label: "Net Weight", value: nw.m[2], unitCell: "kg", build: "enclosed" }];
+    }
+    // "| 100% prime power | 65.84L/hr" or "| 100% | prime" + "| power | 19.5 L/hr"
+    const f1 = at(/^\| 100% prime power \| (\d+(?:\.\d+)?) ?L\/hr$/), f2 = at(/^\| power \| (\d+(?:\.\d+)?) ?L\/hr$/);
+    if (f1) { keep(f1.i); o.specs.push({ key: "fuel", label: "100% prime power", value: f1.m[1], unitCell: "L/hr" }); }
+    else if (f2 && L[f2.i - 1] === "| 100% | prime") { keep(f2.i - 1); keep(f2.i); o.specs.push({ key: "fuel", label: "100% prime power", value: f2.m[1], unitCell: "L/hr" }); }
+    for (const [key, re] of [["cyl", /^\| (No\. of cylinders) \| (\d{1,2})$/], ["compr", /^\| (Compression ratio) \| (\d+(?:\.\d+)?: ?1)$/],
+      ["disp", /^\| (Displacement) \| (\d+(?:\.\d+)? ?L)$/], ["speed", /^\| (Engine speed) \| ((?:1500|1800) rpm)$/],
+      ["asp", /^\| (Intake type) \| (.+)$/], ["gov", /^\| (Governor) \| (Electronic|Mechanical)$/]]) {
+      const x = L.map((l, i) => [l.match(re), i]).filter(([m]) => m);
+      if (x.length === 1) { keep(x[0][1]); o.specs.push({ key, label: x[0][0][1], value: x[0][0][2] }); }
+      else if (x.length > 1) o.notes.push(["một nhãn nhiều dòng: không đọc", key, x.map(([m]) => m[2]).join(" / ")]);
+    }
+    o.rows = rows();
+    return o;
+  };
+  // PDF đợt 3 phần A, teksan rental sets (Khoa duyệt 13/12/2026; test `pdf-dot-3-a1.test.mjs`, chữ ở nhánh `pdf-dot-3/tai`; Turkish
+  // sheets "https://www.teksan.com/en/pdf/7077/TJ30-RPE/400/"): head "TJ30-RPE (400 VAC)" + "50 Hz Mobil Jeneratör"; power
+  // "| Standby Güç (ESP) | kVA | 33" + "| kW | 26", "| Prime Güç (PRP) | kVA | 30" + "| kW | 24"; engine under "Motor":
+  // "| İmalatçı | PERKINS" + "| Model | 1103A-33G"; "| Silindir Sayısı | 3"; "| Devir / Frekans 50 Hz | rpm | 1500 rpm / 50 Hz" (its Hz
+  // must be the head's); "Kontrol Cihazı Özellikleri: DSE-7310". Not read: figures with a decimal comma ("3,3" lt, "19,25:1", fuel
+  // "7,1"), the size / weight line (W × L × H, mm on the 400 V sheets, inch / lb figures on the 208 V ones, units not on the line).
+  SHEET_FORMATS.push({ supplierId: "teksan", format: "teksanTJ", parts: true, title: /^Datasheet: TJ[A-Z0-9]*\d[A-Z0-9-]*$/ });
+  SHEET_PICK.teksanTJ = (lines) => {
+    const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    const h = (L[0] || "").match(/^(TJ[A-Z0-9]*\d[A-Z0-9-]*) \(\d{3} VAC\)$/), f = (L[1] || "").match(/^(50|60) Hz Mobil Jeneratör$/);
+    if (!h || !f) return null;
+    keep(0); keep(1);
+    o.genset = h[1]; o.setLine = L[0]; o.line = L[0];
+    const one = (re) => { const x = L.map((l, i) => [l.match(re), i]).filter(([m]) => m); return x.length === 1 ? { m: x[0][0], i: x[0][1] } : null; };
+    const lv = {};
+    for (const [lvl, re] of [["standby", /^\| Standby Güç \(ESP\) \| kVA \| (\d+(?:\.\d+)?)$/], ["prime", /^\| Prime Güç \(PRP\) \| kVA \| (\d+(?:\.\d+)?)$/]]) {
+      const a = one(re), b = a && (L[a.i + 1] || "").match(/^\| kW \| (\d+(?:\.\d+)?)$/);
+      if (a && b) { lv[lvl] = { kVA: +a.m[1], kW: +b[1] }; keep(a.i); keep(a.i + 1); }
+    }
+    if (Object.keys(lv).length) o.power = lv;
+    const mi = L.indexOf("Motor"), ai = L.indexOf("Alternatör");
+    const mk = mi >= 0 && (L[mi + 1] || "").match(/^\| İmalatçı \| ([A-Z][A-Z ]*[A-Z])$/), md = mi >= 0 && (L[mi + 2] || "").match(/^\| Model \| (.+)$/);
+    if (mk && md && (ai < 0 || ai > mi + 2)) { keep(mi); keep(mi + 1); keep(mi + 2); o.brand = mk[1]; o.engine = md[1]; }
+    else o.notes.push(["dòng động cơ khác mẫu", "engine", L.slice(mi, mi + 3).join(" / ")]);
+    const sp = one(/^\| Devir \/ Frekans (50|60) Hz \| (?:rpm|Hz) \| ((1500|1800) rpm) \/ (50|60) Hz$/);
+    if (sp && sp.m[1] === f[1] && sp.m[4] === f[1]) { keep(sp.i); o.freq = +f[1]; o.specs.push({ key: "speed", label: "Devir / Frekans", value: sp.m[2] }); }
+    else o.notes.push(["tần số dòng tốc độ khác đầu tờ / thiếu", "freq", sp ? L[sp.i] : ""]);
+    const cy = one(/^\| Silindir Sayısı \| (\d{1,2})$/);
+    if (cy) { keep(cy.i); o.specs.push({ key: "cyl", label: "Silindir Sayısı", value: cy.m[1] }); }
+    const ct = one(/^Kontrol Cihazı Özellikleri: (.+)$/);
+    if (ct) { keep(ct.i); o.ctl = { label: "Kontrol Cihazı Özellikleri", value: ct.m[1], i: ct.i }; }
     o.rows = rows();
     return o;
   };
