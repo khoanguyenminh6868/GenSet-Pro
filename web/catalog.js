@@ -9504,7 +9504,7 @@
       [321, "YC6MJ500L-D21", "| Engine Model: | Yuchai YC6MJ500L-D21"], [340, "4BG1-Z", "| Engine Model: | 4BG1-Z"], [457, "12M26D1012E201", "| Engine Model: | 12M26D1012E201"],
       [469, "QC490D", "| Engine Model: | QC490D"], [474, "WP2.3D58E201", "| Engine Model: | WP2.3D58E201"], [518, "KTA50-G15X", "| Engine Model: | Cummins KTA50-G15X"],
       [602, "R6105ZD", "| Engine Model: | R6105ZD"], [602, "TGI274S75", "| Alternator: | TGI274S75", "alternator"], [617, "WP13D440E310", "| Engine Model: | WP13D440E310"],
-      [638, "WP13D440E310", "| Engine Model: | WP13D440E310"], [661, "KTA50-G15X", "| Engine Model: | Cummins KTA50-G15X"], [689, "KTA50-G15X", "| Engine Model: | Cummins KTA50-G15X"],
+      [638, "WP13D440E310", "| Engine Model: | WP13D440E310"], [661, "KTA50-G15X", "| Engine Model: | Cummins KTA50-G15X"],
       [691, "6BTA5.9-G2", "| Engine Model: | 6BTA5.9-G2"], [734, "4M06G50/5", "| Engine Model: | 4M06G50/5"], [753, "6BTA5.9-G2", "| Engine Model: | 6BTA5.9-G2"],
       [778, "KTA50-G15X", "| Engine Model: | Cummins KTA50-G15X"], [787, "KTA50-G15X", "| Engine Model: | Cummins KTA50-G15X"], [788, "4M06G50/5", "| Engine Model: | 4M06G50/5"],
       [789, "4M06G50/5", "| Engine Model: | 4M06G50/5"], [795, "R6105ZD", "| Engine Model: | R6105ZD"], [795, "TGI274S75", "| Alternator: | TGI274S75", "alternator"],
@@ -9519,6 +9519,21 @@
     ["sunkings", 227, "10-80KW (12.5-100KVA)", null, null, "| 10-80KW (12.5-100KVA) | 80-200KW (100-250KVA) | 200-600KW (250-750KVA)", "drop", null, "B: dòng dải công suất (\"80-200KW (100-250KVA)\") đọc thành tổ máy / động cơ / đầu phát"],
     ["sunkings", 227, "600-1000KW (750-1250KVA)", null, null, "| 600-1000KW (750-1250KVA) | 1000-1600KW (1250-2000KVA) | 1600-3000KW (2000-3750KVA)", "drop", null, "B: dòng dải công suất (\"80-200KW (100-250KVA)\") đọc thành tổ máy / động cơ / đầu phát"],
     ["jlmech-wuhan", 135, null, "9D0", null, "| JL-900GF | 9D0 | 1125 | 1620 | KTA38-G9 | 12 | 159*159 | 38 | 135 | 208 | 4450*1800*2350 | 8200", "drop", null, "G: tên dòng / ô lệch đọc thành mã động cơ (mã thật ở cột khác cùng dòng)"],
+    // M (soát lần 3, điều phối 14/12/2026, nghiem-thu/soat-1666-1667-lan-3.md): hãng động cơ suy từ TÊN TRANG mà tên trang không phải bằng
+    // chứng cho sản phẩm đó. M1: trang danh sách nhiều sản phẩm của tecgen (URL buy-… / products-…): tên trang nói về cả danh sách, mã của từng
+    // sản phẩm thuộc hãng khác → bỏ hãng "tên trang" của mọi bản ghi động cơ ở các trang này (hãng ghi ở dòng của chính sản phẩm, "dòng bảng", giữ).
+    ...[[307, "N490D"], [311, "JE493DB-04"], [485, "JE493DB-04"], [602, "R6105ZD"], [617, "WP13D440E310"], [638, "WP13D440E310"], [643, "12M26D1012E201"],
+      [691, "6BTA5.9-G2"], [730, "WP2.3D58E201"], [734, "4M06G50/5"], [753, "6BTA5.9-G2"], [761, "WP13D440E310"], [788, "12M26D1012E201"], [788, "4DX22-65D-HMS60W"],
+      [788, "4M06G50/5"], [788, "JE493DB-04"], [789, "4M06G50/5"], [795, "R6105ZD"], [806, "6BTA5.9-G2"], [811, "12M26D1012E201"], [826, "R6105AZD"],
+      [829, "JE493DB-04"], [833, "R6105ZD"], [846, "JE493DB-04"], [852, "6BTA5.9-G2"], [861, "WP13D440E310"], [869, "12M26D1012E201"], [875, "4M06G50/5"],
+      [876, "12M26D1012E201"],
+    ].map(([n, model]) => ["tecgen-fujian", n, null, model, null, `| Engine Model: | ${model}`, "dropmake", { via: "tên trang" }, "M1: hãng lấy từ tên trang danh sách nhiều sản phẩm, không phải của sản phẩm này"]),
+    // M2: tecgen n689 (trang danh sách) ghép dòng của máy TÀU ("Engine Brand: | Weichai Marine WP10CD200E220") vào bản ghi mã KTA50-G15X của sản phẩm khác.
+    ["tecgen-fujian", 689, null, "KTA50-G15X", null, "| Engine Brand: | Weichai Marine WP10CD200E220", "drop", null, "M2: bản ghi ghép nhầm dòng máy tàu (Weichai Marine WP10CD200E220) với mã KTA50-G15X của sản phẩm khác"],
+    // M3: sunkings tên trang trái mã của chính trang (luật có sẵn: còn mâu thuẫn thì chưa rõ hãng): bỏ hãng, giữ mã và công suất.
+    ["sunkings", 188, null, "KT38-GA", null, "| SHX-825 | 825 | 660 | 750 | 600 | KT38-GA | TAL-A49-B | DSE7320", "dropmake", { via: "tên trang" }, "M3: tên trang \"Perkins\" trái mã KT38-GA (Cummins ở mọi nguồn khác)"],
+    ["sunkings", 277, null, "20V4000G23", null, "| Engine | Model | 20V4000G23", "dropmake", { via: "tên trang" }, "M3: tên trang \"Cummins\" trái mã 20V4000G23 (MTU ở mọi nguồn khác)"],
+    ["sunkings", 324, null, "4016-61TRG3", null, "| Engine Model | 4016-61TRG3", "dropmake", { via: "tên trang" }, "M3: tên trang \"Cummins\" trái mã 4016-61TRG3 (Perkins ở mọi nguồn khác)"],
     // J (soát lần 2, điều phối 14/12/2026): giá trị đúng cột nhưng nhãn mức sai. sunkings n216 / n248: tiêu đề "STANDBY POWER | | PRIME POWER",
     // cặp cột PRIME (kVA | kW) đọc thành rated (cặp STANDBY của dòng là số trộn, không đọc); n296: tiêu đề "Standby Power | Prime Power",
     // ô Standby "1238kva/990kw" đọc thành rated. tecgen n546 / n611 / n639: dòng "Standby Output" / "Genset Output Standby" đọc thành rated.
