@@ -1,0 +1,6 @@
+- 2026-12-15 ~00:00Z: XONG sửa PR #1696 (nháp, không merge). SHA chốt `098dc9b875a03d93af7c1d6840f9e3146ab1183b`, nhánh `feat/perkins-com-87`, ngừng đẩy. CI xanh (suppliers, web, server).
+- Luật: tờ hãng đúng mã thắng số NCC khác ở bước chọn ứng viên (tỉ số nén, dung tích); dữ liệu không sửa. Test `suppliers/to-hang-thang-ncc.test.mjs`.
+- Đo top 30 main 872e1a12 ↔ nhánh 5c806f11 (SHA chốt chỉ thêm #1721, không đụng đường đo): 117 lượt đổi top, 3.607 loại (327 dữ liệu tờ, 3.280 luật mới: Perkins 2.842, Volvo Penta 435, Kofo 3), 11 mở; 0 dòng chưa giải thích.
+- 33 dòng mở oan đã đóng; IB2400562787#0 mở 11 dòng; IB2300089882#0 (18,0:1) đóng như main (câu C1).
+- Báo cáo: `nghiem-thu/perkins-87-sua.md` + `perkins-87-sua-top30.tsv` + `perkins-87-sua-to-hang.tsv`. Câu: `cau-hoi/perkins-87-sua.md` (C1 chặn một phần, C2 không chặn).
+- Bị chặn: gửi tin cho phiên điều phối (send_message bị từ chối quyền liên phiên) — không lách, ghi ở đây.
