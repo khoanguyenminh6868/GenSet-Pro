@@ -1,19 +1,20 @@
 // Bộ lọc tab Động cơ của Danh mục (loc-dong-co, Khoa 14/12/2026): tỉ số nén, xi lanh (+ bố trí), tiêu chuẩn khí thải, điều tốc,
-// làm mát, khởi động, tốc độ quay. Hàm thuần, dùng chung cho trang (window.GenbidLocDongCo), catalog-worker.js và Node (test).
+// làm mát, khởi động, tốc độ quay, hệ thống nạp khí (Khoa 14/12/2026). Hàm thuần, dùng chung cho trang (window.GenbidLocDongCo), catalog-worker.js và Node (test).
 // - Mỗi model một bộ KHOÁ LỌC: { compr: [số], cyl: [số], lay: ["L" | "V"], emis: [id], gov: [id], cool: [id], start: [id],
-//   speed: [số] } (trường rỗng thì không có). Khoá của số / chữ không xếp được là "khac"; model không ghi trường = không có khoá.
+//   speed: [số], asp: [id] } (trường rỗng thì không có). Khoá của số / chữ không xếp được là "khac"; model không ghi trường = không có khoá.
 // - Nguồn = thứ màn chi tiết động cơ hiện (catGroups của index.html): `keysOf(e)` đọc e.specs (chữ nguyên văn, đường cũ);
 //   `withStd(k, groups)` thay xi lanh / tỉ số nén / tốc độ bằng số của bản chuẩn khi chi tiết hiện nhóm bản chuẩn.
 // - Số và thang khí thải đọc bằng web/spec-norm.js (GenbidSpecNorm; không viết luật thứ hai). Điều tốc / làm mát / khởi động: chỉ
 //   theo CHỮ nguồn (bảng xếp nhóm ở nghiem-thu/loc-dong-co.md); không suy từ mã động cơ, không đoán; chữ không xếp được = "khac".
-// - Xi lanh / tỉ số nén chỉ lấy GIÁ TRỊ CHÍNH (giá trị in đậm, bằng phiếu thì cả hai; điều phối 14/12/2026); bố trí = bố trí nhiều
+// - Nạp khí: theo CHỮ nguồn, ba giá trị của bản chuẩn (spec-fields.json `aspiration`: natural / turbo / turbo_aftercooled).
+// - Xi lanh / tỉ số nén / nạp khí chỉ lấy GIÁ TRỊ CHÍNH (nạp khí: nhóm nhiều NCC nhất sau khi xếp, `aspMain`) (giá trị in đậm, bằng phiếu thì cả hai; điều phối 14/12/2026); bố trí = bố trí nhiều
 //   NCC nhất trong mọi giá trị có ghi bố trí (`layOf`); trường khác lấy mọi giá trị nguồn ghi (`matches`: khớp khi BẤT KỲ giá trị nào khớp).
 // - Thang khí thải không quy đổi lẫn nhau; mức không kèm EPA / EU / China là nhóm riêng "… (không rõ thang)" (luật Khoa 14/11).
 (function (root) {
   "use strict";
 
   const SN = () => root.GenbidSpecNorm;
-  const FIELDS = ["compr", "cyl", "lay", "emis", "gov", "cool", "start", "speed"];
+  const FIELDS = ["compr", "cyl", "lay", "emis", "gov", "cool", "start", "speed", "asp"];
   const OTHER = "khac", NONE = "none";
 
   // ---------- Điều tốc / làm mát / khởi động: nhóm theo chữ nguồn ----------
@@ -64,6 +65,28 @@
     if (S_AIR.test(t)) out.push("air");
     if (S_RECOIL.test(t)) out.push("recoil");
     return out.length ? out : [OTHER];
+  }
+
+  // ---------- Nạp khí: ba giá trị của bản chuẩn ----------
+  // Nhãn như chi tiết tổ máy (to-may.js). Luật: "turbo" / "增压" / "supercharged" / mã TA, TAA, LTA, TTA = tăng áp (như aspKind của
+  // suppliers/spec-wants.mjs, luật hút khí tự nhiên #1671); thêm chữ làm mát khí nạp (aftercooled, intercooled, charge air cooled,
+  // air-to-air, water/air, A2A, CAC, low temperature, 中冷, 后冷) = "Tăng áp, làm mát khí nạp"; "No-Intercooling" = tăng áp.
+  // "Natural" / "自然" / NA = hút khí tự nhiên ("natural cooled" là làm mát, không phải nạp khí). Không đoán (như bản chuẩn): ô nêu cả tự nhiên và tăng áp, ô chỉ ghi làm mát khí nạp ("Aftercooled"), ô bị cắt cụt
+  // ("Turbocharged and", "Turbocharged with", "Turbo,") = Khác.
+  const ASP = { natural: "Hút khí tự nhiên", turbo: "Tăng áp", turbo_aftercooled: "Tăng áp, làm mát khí nạp" };
+  const ASP_CODE = /\b[LT]?TAA?\b|\bT\s*C\s*A\b/;
+  const ASP_TURBO = /turbo|增压|super[\s-]*charg/i;
+  const ASP_NOIC = /\b(?:no|non)[\s-]*(?:inter|after)[\s-]*cool\w*/gi;
+  const ASP_IC = /(?:inter|after|iner)[\s-]*coo|charg\w*[\s-]*air[\s-]*cool|charge[\s-]*(?:air[\s-]*)?cool|chargecool|air[\s-]*(?:to|[-/])[\s-]*(?:air|water)|water[\s-]*[-/][\s-]*air|\bA2[AW]\b|\bCAC\b|low[\s-]*temperat|中冷|后冷/i;
+  const ASP_NAT = /natur(?!al[\s-]*cool)|自然|\bNA\b|non[\s-]*turbo/i;
+  const ASP_CUT = /(?:\band|&|﹠|\bwith|[,，、]|\bair|\bcharge|\blow|\bto|-)\s*$/i;
+  function aspOf(text) {
+    const raw = nf(text), t = raw.replace(ASP_NOIC, " ").trim(), noic = t !== raw.trim(), code = ASP_CODE.test(t), turbo = code || ASP_TURBO.test(t), nat = ASP_NAT.test(t);
+    if (turbo && nat) return [OTHER];
+    if (nat) return ["natural"];
+    if (!turbo) return [OTHER];
+    if (ASP_IC.test(t) || code) return ["turbo_aftercooled"];
+    return !noic && ASP_CUT.test(t) ? [OTHER] : ["turbo"];
   }
 
   // ---------- Khí thải: thang + mức của spec-norm ----------
@@ -122,6 +145,19 @@
   const nSup = (v) => (Array.isArray(v.suppliers) ? v.suppliers.length : Number(v.suppliers) || 0);
   const mainOf = (vals) => (vals.length ? vals.filter((v) => nSup(v) === nSup(vals[0])) : vals);
   const MAIN_KEYS = new Set(["cyl", "compr"]);
+  // Nạp khí: giá trị chính đếm theo GIÁ TRỊ ĐÃ XẾP (như bản chuẩn đếm NCC mỗi giá trị chuẩn, như bố trí `layOf`): NCC khác nhau ghi
+  // mỗi nhóm, nhóm nhiều NCC nhất, bằng thì cả hai. Ô Khác (cắt cụt, không đọc được) chỉ ra Khác khi không ô nào của model đọc được.
+  function aspMain(vals) {
+    const by = new Map();
+    for (const v of vals) for (const x of aspOf(v.value)) {
+      const s = by.get(x) || { ids: new Set(), n: 0 };
+      if (Array.isArray(v.suppliers)) v.suppliers.forEach((y) => s.ids.add(y)); else s.n += Number(v.suppliers) || 0;
+      by.set(x, s);
+    }
+    const ok = [...by].filter(([x]) => x !== OTHER), pool = ok.length ? ok : [...by];
+    const cnt = pool.map(([x, s]) => [x, s.ids.size + s.n]), best = Math.max(0, ...cnt.map(([, n]) => n));
+    return cnt.filter(([, n]) => n === best).map(([x]) => x);
+  }
   // Bố trí xi lanh đọc RIÊNG khỏi số xi lanh (soát #1668, Khoa 14/12/2026): giá trị chính của số xi lanh thường là "16" không ghi
   // bố trí, còn "16V" của nguồn khác mới ghi; lấy theo values[0] thì mất bố trí (1.045 / 1.670 model khi chưa có bản chuẩn). Luật
   // như bản chuẩn (withStd / topLayouts): trong MỌI giá trị có ghi bố trí, bố trí có nhiều NCC nhất (NCC khác nhau đếm một lần),
@@ -154,6 +190,7 @@
       else if (g.key === "gov") for (const v of vals) govOf(v.value).forEach((x) => put("gov", x));
       else if (g.key === "cooling") for (const v of vals) coolOf(v.value).forEach((x) => put("cool", x));
       else if (g.key === "start") for (const v of vals) startOf(v.value).forEach((x) => put("start", x));
+      else if (g.key === "asp") aspMain(g.values || []).forEach((x) => put("asp", x));
     }
     for (const f of ["compr", "cyl", "speed"]) if (k[f]) k[f].sort((a, b) => (a === OTHER) - (b === OTHER) || a - b);
     return k;
@@ -187,9 +224,9 @@
   }
 
   // ---------- Lọc ----------
-  // f: { comprFrom, comprTo, comprNone (true = "Chưa ghi"), cyl, lay, emis, gov, cool, start, speed } ("" = không lọc; "none" =
+  // f: { comprFrom, comprTo, comprNone (true = "Chưa ghi"), cyl, lay, emis, gov, cool, start, speed, asp } ("" = không lọc; "none" =
   // chưa ghi; số / id khác = có giá trị đó). Một model nhiều nguồn ghi khác nhau: khớp khi BẤT KỲ giá trị nào khớp.
-  const SEL = ["cyl", "lay", "emis", "gov", "cool", "start", "speed"];
+  const SEL = ["cyl", "lay", "emis", "gov", "cool", "start", "speed", "asp"];
   const numIn = (s) => { const t = String(s == null ? "" : s).trim().replace(",", "."); if (!t) return null; const n = Number(t); return Number.isFinite(n) ? n : null; };
   function on(f) {
     if (!f) return 0;
@@ -239,6 +276,7 @@
     if (s === "gov") return idOrder(Object.keys(GOV), a) - idOrder(Object.keys(GOV), b);
     if (s === "cool") return idOrder(Object.keys(COOL), a) - idOrder(Object.keys(COOL), b);
     if (s === "start") return idOrder(Object.keys(START), a) - idOrder(Object.keys(START), b);
+    if (s === "asp") return idOrder(Object.keys(ASP), a) - idOrder(Object.keys(ASP), b);
     if (s === "emis") {
       const sc = (id) => { if (id === "exempt") return 90; const x = id.split("|")[0]; const i = SCALES.indexOf(x); return i >= 0 ? i : x === "?tier" ? 10 : x === "?stage" ? 11 : 12; };
       const lv = (id) => String(id.split("|")[1] || "");
@@ -256,8 +294,9 @@
     if (s === "gov") return GOV[id] || id;
     if (s === "cool") return COOL[id] || id;
     if (s === "start") return START[id] || id;
+    if (s === "asp") return ASP[id] || id;
     return String(id);
   }
 
-  root.GenbidLocDongCo = { FIELDS, SEL, OTHER, NONE, govOf, coolOf, startOf, emisOf, emisLabel, keysOf, withStd, matches, on, facets, labelOf, numIn };
+  root.GenbidLocDongCo = { FIELDS, SEL, OTHER, NONE, govOf, coolOf, startOf, aspOf, emisOf, emisLabel, keysOf, withStd, matches, on, facets, labelOf, numIn };
 })(typeof window !== "undefined" ? window : globalThis);
