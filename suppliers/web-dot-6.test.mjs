@@ -119,6 +119,21 @@ test("WEB_DOT6_SOAT J (soát lần 2): nhãn mức sai chuyển đúng mức, gi
   }
 });
 
+test("Khoa 15/12 câu C3: 6 ô đường kính × hành trình chắc sai bị bỏ riêng, bản ghi và ô khác giữ", () => {
+  for (const [id, n, eng, val] of [["huipu-power", 107, "18V2000G26F", "165*1920"], ["huipu-power", 108, "SC25G610D2", "135*750"], ["jlmech-wuhan", 110, "TAD1351GE", "108*130"],
+    ["tecgen-fujian", 479, "WP10D238E200", "105 x 130"], ["tecgen-fujian", 263, "QSNT-G3", "114 x 135"], ["tecgen-fujian", 157, "BFM3C", "108x130"]]) {
+    const notes = [];
+    const rs = C.fromSupplier(cn(id), notes).filter((o) => o.n === n && o.kind === "engine" && K(o.model) === K(eng));
+    assert.ok(rs.length > 0, `${id} n${n} ${eng}: mất bản ghi`);
+    for (const o of rs) {
+      assert.ok(!(o.specs || []).some((x) => x.key === "bore"), `${id} n${n} ${eng}: còn bore`);
+      assert.ok((o.specs || []).length > 0, `${id} n${n} ${eng}: mất hết thông số`);
+    }
+    assert.ok(notes.some((x) => x.n === n && /câu C3/.test(JSON.stringify(x))), `${id} n${n}: không ghi lý do`);
+    assert.ok(fs.readFileSync(path.join(ROOT, "sources", id, `${n}.md`), "utf8").includes(val), `${id} n${n}: tệp nguồn không có "${val}"`);
+  }
+});
+
 test("Soát lần 2 H: trang tổ máy tàu power-hf n132, tecgen n142 / n838 bỏ cả trang (như weichai-hm n301 / n312 / n316)", () => {
   for (const [id, n] of [["power-hf", 132], ["tecgen-fujian", 142], ["tecgen-fujian", 838]]) {
     assert.ok(!recsOf(id).some((o) => o.n === n), `${id} n${n}: còn bản ghi`);
