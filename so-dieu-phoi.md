@@ -13,16 +13,16 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 ## TRẠNG THÁI HIỆN TẠI (14/12/2026 22:55 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
 
-**Merged 14/12:** #1685 chia chỗ, #1699 Keypower 85 tờ sót (nay 575 tờ), #1684 ComAp tách đời, #1690 ghép đầu phát, #1680 lees a3, #1665 lees 425 tờ, #1679 công suất (a9ad4fde), #1689 bộ nhớ, #1664 deman, #1662 westinpower, #1661 sửa nhỏ, #1663 PDF koten / kente / teksan, #1681 cách soát mới, #1669 / #1682 bộ nhớ. Phiên Khoa tự mở merge #1668, #1670–#1678, #1683.
+**Merged 14/12:** #1688 lees a4, #1685 chia chỗ, #1699 Keypower 85 tờ sót (nay 575 tờ), #1684 ComAp tách đời, #1690 ghép đầu phát, #1680 lees a3, #1665 lees 425 tờ, #1679 công suất (a9ad4fde), #1689 bộ nhớ, #1664 deman, #1662 westinpower, #1661 sửa nhỏ, #1663 PDF koten / kente / teksan, #1681 cách soát mới, #1669 / #1682 bộ nhớ. Phiên Khoa tự mở merge #1668, #1670–#1678, #1683.
 
 **PR đang mở**
 | PR | Việc | Phiên | Bước kế |
 |---|---|---|---|
-| #1688 a4 | lees 7 tổ máy + 2.581 ô | …PECbd | base main, đang soát session_011tAj4S6wrfRso8waev7hKs; rồi a5 (14 tờ công suất) |
+| lees a5 | 14 tờ công suất | …PECbd | #1688 đã merge, đã nhắn làm a5 (trang-thai/lees-a5.md) |
 | #1697 | ghép đầu phát theo dòng | …QQitM (xong) | đang soát session_011tAj4QUGxLhjLiAS5ivMb4 |
 | #1698 | điều tốc | session mới (dieu-toc-52) | G1 / G2 ĐÃ XONG ở 41ffdfe3; điều tra 38 mã ghi cả hai loại → soát |
 | #1696 | 87 tờ Perkins | local_09edfc80 | CI đỏ freq-maker-one, đã nhắn sửa → soát |
-| #1686 | OCR koten 35 dòng | …ScJxJ | 552dbb72, chờ tác giả chốt SHA → soát; rồi koten-ocr-2 |
+| #1686 | OCR koten 35 dòng | …ScJxJ (xong) | 840f96eb, đang soát session_011tAj4RRSKpWZq68QfRo4Eb; merge xong → PHIÊN MỚI làm koten-ocr-2 (nghiem-thu/koten-ocr-2-ban-giao.md) |
 | #1666 / #1667 | web đợt 6, 28 NCC | …N1FwZ | soát KHÔNG ĐẠT, đã trả tác giả bỏ nhóm A–G + đo lại; Khoa duyệt bỏ 22 ô (đã nhắn); merge #1666 trước rồi ĐỔI BASE #1667 sang main |
 | #1692 / #1693 | công suất 10 dòng; sửa nhỏ | …N7C8p | tác giả đang sửa → soát |
 | #1695 | ComAp PR 2 | …P5VDF | gộp main → soát |
