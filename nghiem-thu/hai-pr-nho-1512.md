@@ -12,7 +12,7 @@ PR 1 #1775 `feat/dieu-toc-2806c` SHA **4bf43249**: 2806C-E18TAG1A điều tốc 
     Top đổi ở 7 lượt: 12 vào / 12 ra / 1 đổi điểm; mọi dòng vào là 2806C (trừ yongcai QSZ13G3 377 thay sanq QSZ13G3 377: đồng điểm, đổi chỗ
     khi 2806C chen vào), mọi dòng ra là dòng khác bị đẩy. 0 dòng không giải thích.
   - Lưu ý: main nay 3bb17ccb (#1765 điện áp HSMT, đụng config-bot) SAU lúc đo; hai PR gộp sạch. Luật của PR độc lập với điện áp; đo lại nếu cần.
-PR 2 #1776 `feat/khi-thai-la-ma` SHA **adcfee73**: spec-norm số La Mã + Final / Interim → 4F / 4i (soat-1767-1768 C1).
+PR 2 #1776 `feat/khi-thai-la-ma` SHA **72e623ba** (gộp main bfd45816; trước đó adcfee73): spec-norm số La Mã + Final / Interim → 4F / 4i (soat-1767-1768 C1).
   - Catalog (2.882 ô khí thải): 21 ô đổi, 0 mất / thêm, đều winco "EPA APPROVED | TIER IV FINAL" 4 → 4F.
   - Chữ nguồn sources/*/*.md (56.385 ô có chữ khí thải): 59 ô đổi, đều số La Mã + Final (winco 33, hipower 19, mpmc-powertech 6, engine-traits 1).
   - Bản chuẩn (11.512 doc): 5 doc đổi, chỉ `emission` (3CE1, C13ENTZW69, F5C, N67 4 → 4F; 4LE2T: mục winco "4" gộp vào mục airman "4F").
@@ -20,7 +20,7 @@ PR 2 #1776 `feat/khi-thai-la-ma` SHA **adcfee73**: spec-norm số La Mã + Final
   - quality --check: không chỉ số nào xấu đi (tự chạy; CI suppliers cũng chạy, xanh). Bot không đọc khí thải qua spec-norm → không đo top 30.
 CÂU HỎI: 1 câu không chặn (C1 winco "TIER V FINAL" → 5F như nguồn ghi), `cau-hoi/hai-pr-nho-1512.md`.
 CI: PR1 CI https://github.com/khoanguyenminh6868/GenSet-Pro/actions/runs/49529873937 · test-suppliers …/49529874009 (success).
-    PR2 test-suppliers …/49531045245 · test-web …/49531045194 · spec-diff …/49531045220 · CI …/49531045259 (success).
+    PR2 e623ba: test-suppliers …/49544847904 · test-web …/49544847835 · spec-diff …/49544847839 · CI …/49544847972 (success).
 Chi tiết: `nghiem-thu/hai-pr-nho-1512.tsv` (21 ô catalog + 59 ô nguồn trước / sau; 25 dòng top 30 vào / ra / đổi điểm).
 
 ---
