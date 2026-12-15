@@ -1,13 +1,13 @@
 # so-hang-tiep — số của hãng còn thiếu (nối #1725; Khoa hỏi vì sao 1103A-33TG1 thiếu số của hãng)
 
-**Kết luận:** 5 PR NHÁP, không merge. A #1738 và B #1739 CI XANH, chốt SHA (dưới); C #1740, D #1743, E #1742 đã mở, CI đang chạy lúc ghi (xem trang-thai/so-hang-tiep.md).
+**Kết luận:** 5 PR NHÁP, không merge. A #1738 và B #1739 CI XANH, chốt SHA (dưới); C, D, E cũng CI XANH, chốt SHA (bảng dưới).
 | PR | nhánh | SHA chốt / đầu | việc | Gợi ý |
 |---|---|---|---|---|
 | **#1738 A** | feat/so-hang-tiep-a | **7839dd93e7fb277661c29ff1854649d8afe13300** (CI xanh: suppliers, web, api, server, spec-diff) | dòng tệp nguồn tờ hãng mà bảng bỏ | không đổi (băm 890d306b) |
 | **#1739 B** | feat/so-hang-tiep-b | **75882bbfbe6ef74f24315e5fb6bc5ab0bb7c00b7** (CI xanh: suppliers, server) | 5 động cơ Mitsubishi n7001 là động cơ của hãng | không đổi (makers chỉ màn dùng) |
-| #1740 C | feat/so-hang-tiep-c (base = nhánh A) | e723e044 | bảng nhiều model / trang series Yuchai, Weichai, Baudouin | không đổi (băm 890d306b) |
-| #1743 D | feat/so-hang-tiep-d | e736521b | dung tích nước làm mát / dầu trong spec-norm | **đổi otherOf 1.935 động cơ** — chờ điều phối đo top 30 (C1) |
-| #1742 E | feat/so-hang-tiep-e | fccd02ae | một số hãng hai nguồn khác điều kiện: in một lần | không đổi (bot không gọi) |
+| **#1740 C** | feat/so-hang-tiep-c (base = nhánh A) | **e723e04489fbcda11c0fd9d1d4290f8fb37bed72** (CI xanh: suppliers, server) | bảng nhiều model / trang series Yuchai, Weichai, Baudouin | không đổi (băm 890d306b) |
+| **#1743 D** | feat/so-hang-tiep-d | **dcabb434c1d5d994ac52dc140c2cd64f69c29c79** (CI xanh: suppliers, web, server, spec-diff; sửa Playwright mong '10,2 L') | dung tích nước làm mát / dầu trong spec-norm | **đổi otherOf 1.935 động cơ** — chờ điều phối đo top 30 (C1) |
+| **#1742 E** | feat/so-hang-tiep-e | **fccd02ae27acad80e06f9fc64e7c0d9b9c077e81** (CI xanh: suppliers, web, server) | một số hãng hai nguồn khác điều kiện: in một lần | không đổi (bot không gọi) |
 **1103A-33TG1 sau A:** số xi lanh 3, dầu "7.9 litres", điện áp 12 VDC, hệ thống phun Direct Injection in "số của hãng Perkins" (trước: "Không có thông tin chính thức"); sau D nước làm mát "10,2 L" (trước "10.2 litres … chữ nguồn, chưa đọc ra số"). Ảnh `so-hang-tiep/A-1103A33TG1-1366.png`, `-375.png`, chữ `A-1103A33TG1-chu.txt`. Còn "Không có thông tin chính thức": điều tốc (tờ chỉ ghi Woodward ở "Optional equipment"), khí thải, khởi động, khí xả — tờ n1032 không ghi dạng nhãn | giá trị.
 **A — đếm thẳng từ `suppliers/sources/`** (script riêng: mọi tờ "Datasheet:" một-model của NCC hãng, dòng "nhãn | giá trị" + nhãn vỡ hai hàng + "volt starter motor"): mục hãng có ghi mà doc chưa có số hãng **130 → 21** (còn: 6 dung tích Cummins "(… in.3)" — C3; 4 tờ họ model 4008TAG1A/2A; S12H-PTA tự mâu thuẫn — C2; 1 ô bị cắt "air charge-air cooler (integrated in"; 9 dòng đếm nhầm là tốc độ). 115 số mới kiểm hết với chữ nguồn: 0 lỗi; 59 mục mới + 82 mục cũ thêm id hãng; 0 mất.
 **B:** S6U-PTA, S6U2-PTA, S8U-PTA, S12U-PTA, S16U-PTA nay `makers` = mitsubishi-engines (OWN_ENGINE theo model, 5 dòng nguyên văn bảng Medium Speed); 5 doc đổi, 11.127 giống. Quét cùng lớp: chỉ còn cameo-power / hanma-tech (Khoa đã chốt không căn cứ) và Baudouin 12M33G14N0/6 (giữ).
