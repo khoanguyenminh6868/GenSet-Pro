@@ -6,7 +6,7 @@
 | **#1738 A** | feat/so-hang-tiep-a | **7839dd93e7fb277661c29ff1854649d8afe13300** (CI xanh: suppliers, web, api, server, spec-diff) | dòng tệp nguồn tờ hãng mà bảng bỏ | không đổi (băm 890d306b) |
 | **#1739 B** | feat/so-hang-tiep-b | **75882bbfbe6ef74f24315e5fb6bc5ab0bb7c00b7** (CI xanh: suppliers, server) | 5 động cơ Mitsubishi n7001 là động cơ của hãng | không đổi (makers chỉ màn dùng) |
 | **#1740 C** | feat/so-hang-tiep-c (base = nhánh A) | **e723e04489fbcda11c0fd9d1d4290f8fb37bed72** (CI xanh: suppliers, server) | bảng nhiều model / trang series Yuchai, Weichai, Baudouin | không đổi (băm 890d306b) |
-| **#1743 D** | feat/so-hang-tiep-d | **dcabb434c1d5d994ac52dc140c2cd64f69c29c79** (CI xanh: suppliers, web, server, spec-diff; sửa Playwright mong '10,2 L') | dung tích nước làm mát / dầu trong spec-norm | **đổi otherOf 1.935 động cơ** — chờ điều phối đo top 30 (C1) |
+| **#1743 D** | feat/so-hang-tiep-d | **dcabb434c1d5d994ac52dc140c2cd64f69c29c79** (CI xanh: suppliers, web, server, spec-diff; sửa Playwright mong '10,2 L') | dung tích nước làm mát / dầu trong spec-norm | otherOf đổi 1.935 động cơ (ghi chú dung tích); **top 30 0 khác** (990 gói, 1.129 lượt) |
 | **#1742 E** | feat/so-hang-tiep-e | **fccd02ae27acad80e06f9fc64e7c0d9b9c077e81** (CI xanh: suppliers, web, server) | một số hãng hai nguồn khác điều kiện: in một lần | không đổi (bot không gọi) |
 **1103A-33TG1 sau A:** số xi lanh 3, dầu "7.9 litres", điện áp 12 VDC, hệ thống phun Direct Injection in "số của hãng Perkins" (trước: "Không có thông tin chính thức"); sau D nước làm mát "10,2 L" (trước "10.2 litres … chữ nguồn, chưa đọc ra số"). Ảnh `so-hang-tiep/A-1103A33TG1-1366.png`, `-375.png`, chữ `A-1103A33TG1-chu.txt`. Còn "Không có thông tin chính thức": điều tốc (tờ chỉ ghi Woodward ở "Optional equipment"), khí thải, khởi động, khí xả — tờ n1032 không ghi dạng nhãn | giá trị.
 **A — đếm thẳng từ `suppliers/sources/`** (script riêng: mọi tờ "Datasheet:" một-model của NCC hãng, dòng "nhãn | giá trị" + nhãn vỡ hai hàng + "volt starter motor"): mục hãng có ghi mà doc chưa có số hãng **130 → 21** (còn: 6 dung tích Cummins "(… in.3)" — C3; 4 tờ họ model 4008TAG1A/2A; S12H-PTA tự mâu thuẫn — C2; 1 ô bị cắt "air charge-air cooler (integrated in"; 9 dòng đếm nhầm là tốc độ). 115 số mới kiểm hết với chữ nguồn: 0 lỗi; 59 mục mới + 82 mục cũ thêm id hãng; 0 mất.
@@ -43,6 +43,13 @@
 
 ### E — gộp điều kiện
 - `makerSplit` thêm `mkPart` cho mục phần hãng; `powerOf` gộp điều kiện khi mọi mục của số là phần hãng (`condUnion`). Không sửa `web/index.html` (phiên khác đang làm ô lọc). `loc-dong-co.js` lấy khoá theo nhãn số, không theo điều kiện.
+
+### Top 30 của #1743 (D) — Khoa duyệt C1 15/12, đo trên cloud
+- `NODE_USE_ENV_PROXY=1 node suppliers/do-gop.mjs <code> <cn> <out.json>`: gốc main 646093a0 (`--save-bidhist`, bidhist tải 2026-12-15T02:34:48Z, lưu ngoài repo) ↔ nhánh dcabb434 (`--bidhist` cùng tệp), cùng `cn` của 646093a0. 990 gói, 438 NCC, 1.129 lượt, 0 lượt lỗi cả hai bên.
+- Kết quả: `base.json` và `d.json` **giống từng byte** → 0 dòng vào / ra top 30, không có dòng nào cần giải thích. Đúng như lý: `candidates` không đọc coolant / oil của bản chuẩn; `otherOf` chỉ vào `stdOtherChecks` sau khi chọn (ghi chú check dung tích), và khoá xếp hạng tính `stdOther` như chưa rõ.
+- Lưu ý sửa: trước đây PR #1743 và câu C1 ghi "không đo được top 30 ở phiên này (không có HSMT)" — sai; `do-gop.mjs` đọc bidhist qua web trên cloud.
+### Việc còn lại
+- C3 (Khoa duyệt 15/12): sửa bộ đọc dung tích xi lanh chung của spec-norm để "50.3 litre (3067 in.3)" (6 tờ Cummins n1001–1004, n1006, n1007) ra 50.3 L, PR riêng, đo top 30 bằng `do-gop.mjs` (dung tích là trường Gợi ý dùng). Chưa làm — giao phiên mới (context phiên này đã dài).
 
 ### Phép kiểm và nơi chạy
 - Tự chạy (script tạm, không commit): dump bản chuẩn 438 NCC (main 506e993b → 646093a0 sau khi main tiến), so theo nội dung (mục / id / thuộc tính / thứ tự / makers), băm Gợi ý (`std-engine` indexOf + otherOf qua `rowOf` sup, JSON), băm `CAT.build` + `modelFacts`, spec-norm trên mọi bản ghi + ô, census nguồn (A), kiểm số mới (A, C, D), khảo sát điều kiện (E), Playwright chụp màn dữ liệu thật.
