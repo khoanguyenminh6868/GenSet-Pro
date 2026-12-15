@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 06095eca-d5c4-4f42-83aa-ebb5625cbc0d
-  modified: 2026-12-09T08:12:54.818Z
+  modified: 2026-12-15T09:13:59.257Z
 ---
 
 Tách từ [[config-suggest]] ngày 07/12/2026. Ngoại lệ từng ca (nguyên văn): `genbid-work\dieu-phoi\nghiem-thu\quyet-dinh-khoa-goc-2026-12-07.md`.
@@ -59,6 +59,7 @@ Tách từ [[config-suggest]] ngày 07/12/2026. Ngoại lệ từng ca (nguyên 
 - Mã Baudouin có "^" (ESP): gói đòi prime thì loại, gói dự phòng giữ; "áp cho mọi mã" có "^" (Khoa 23/11). Weichai E200 / E201 KHÔNG mã hoá thành quy ước tần số (24/11). NCC ghi tần số trái tờ hãng: giữ dòng, "cần xác nhận tần số", danh sách tường minh, chưa làm luật chung (23/11).
 - Một pha (Khoa 24/11): đọc "một pha" từ tiêu đề bảng của chính dòng; gói đòi ba pha thì loại, không ghi pha thì "cần xác nhận số pha"; không suy pha từ điện áp / công suất. Gói đòi một pha: loại dòng có căn cứ ba pha, còn lại "cần xác nhận". Đuôi "-1P" / tên trang "Single Phase" là căn cứ dự phòng khi dòng không có thông tin pha khác ("nếu không kiếm được thông tin ở đâu… thì cứ tính có"); ca cỡ máy lớn bất thường / tên trang tự mâu thuẫn thì nêu riêng cho Khoa.
 - Tờ đầu phát theo số pha (Khoa 09/12, #1387): tờ 3 pha không dùng cho tổ máy 1 pha và ngược lại. Tờ ghi CẢ HAI số pha (Leroy-Somer TAL / LSA in chung bản 3 pha + "dedicated single-phase"; genlitec, kwise) → đặc tính khung (cách điện, IP, overspeed, kích từ) dùng cho mọi tổ máy; công suất lấy đúng cột 3 ph. / 1 ph. theo tổ máy; THD ("between phases") và điều chỉnh áp chỉ dùng cho tổ máy 3 pha (tờ không ghi đề mục pha cũng coi là 3 pha); vreg phần "Dedicated single-phase" KHÔNG dùng cho tổ máy 1 pha (Khoa 09/12).
+- Ổn áp / ổn tần (Khoa 15/12, nghiem-thu/on-ap-on-tan.md): số của chính dòng / tờ tổ máy thắng; không có thì ổn áp lấy tờ đầu phát kèm AVR (nhiều AVR mà HSMT chặt hơn số lỏng nhất, hoặc tờ tổ máy chặt hơn mọi AVR → "cần xác nhận AVR"), ổn tần lấy lớp G tờ động cơ kèm ghi chú; hai nguồn khác lớp → "cần xác nhận"; `freg` thuộc tổ máy. Chưa chấm điểm ổn tần (droop ±5 % ≠ dải ổn định). Nhận nhãn ISO "Steady-state voltage deviation", "Governing Class ISO 8528 Gx" sau khi xong luật trên.
 - Đơn vị / tần số đọc theo tiêu đề của chính bảng con, không suy ngược đơn vị từ độ lớn số (23/11). Luật "prime = 0,8 × standby là đặt nhầm" không áp khi cả hai cột tự ghi đơn vị; mã đầu phát tiền tố hãng này dưới cột hãng khác → hãng "cần xác nhận"; dòng không có model tổ máy vẫn làm ứng viên (23/11).
 
 ## Nhiên liệu
