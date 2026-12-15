@@ -103,7 +103,7 @@ test.describe("có bản chuẩn", () => {
     const pw = page.locator("#catBody dt", { hasText: "Công suất động cơ" });
     await expect(pw).toContainText("bản chuẩn");
     const pd = pw.locator("xpath=following-sibling::dd[1]");
-    await expect(pd.locator("div")).toHaveCount(6);
+    await expect(pd.locator(":scope > div")).toHaveCount(6);
     await expect(pd.locator("div").nth(0)).toHaveText("11 kW (1 nhà cung cấp; điều kiện nguồn ghi: 1500 rpm (1))");
     await expect(pd.locator("div").nth(1)).toHaveText("13 kW (1 nhà cung cấp; điều kiện nguồn ghi: 1800 rpm (1))");
     await expect(pd.locator("div").nth(2)).toHaveText("15 kW (1 nhà cung cấp; điều kiện nguồn ghi: 1500 rpm (1))");
@@ -111,7 +111,9 @@ test.describe("có bản chuẩn", () => {
     await expect(pd.locator("div").nth(3)).toHaveText("70-75 kW (1 nhà cung cấp)");
     await expect(pd).not.toContainText("72,5");
     await expect(pd.locator("div").nth(4)).toHaveText("80 kWm (2 nhà cung cấp; điều kiện nguồn ghi: liên tục (prime), 1500 rpm (2))");
-    await expect(pd.locator("div").nth(5)).toHaveText("20 HP (2 nhà cung cấp; điều kiện nguồn ghi: không ghi điều kiện (1), 1500 rpm (1))");
+    // Hai bộ điều kiện: mỗi bộ một dòng dưới số (tach-dieu-kien, Khoa 15/12/2026).
+    await expect(pd.locator("div").nth(5).locator("span.muted")).toHaveText("(2 nhà cung cấp; điều kiện nguồn ghi:)");
+    await expect(pd.locator("div").nth(5).locator(".mkconds > div")).toHaveText(["không ghi điều kiện (1)", "1500 rpm (1)"]);
     await expect(pd).not.toContainText("1500 kW");
     await expect(pd).not.toContainText("1800 kW");
     // Trường mới (them-truong-chuan): nhóm có nhãn "bản chuẩn", mỗi mục một dòng; không quy đổi đơn vị.
