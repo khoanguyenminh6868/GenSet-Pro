@@ -35,7 +35,8 @@ test("deman: bảng lưu = bộ đọc đọc lại chữ PDF đã lưu (3 PDF d
     assert.deepEqual(stored.map((t) => [t.title, t.header, t.rows]), kept.map((t) => [t.title, t.header, t.rows]), file);
     keepRows(kept, earlier);
   }
-  assert.deepEqual([5001, 5002, 5003, 5004].map((n) => S.specTables.filter((t) => t.n === n).reduce((a, t) => a + t.rows.length, 0)), [170, 206, 143, 3]);
+  // (+1 / +6 / +2: 9 dòng tách ghép theo `joins`, sua-nho-1412-b Khoa duyệt 14/12/2026; test sua-nho-1412-b.test.mjs)
+  assert.deepEqual([5001, 5002, 5003, 5004].map((n) => S.specTables.filter((t) => t.n === n).reduce((a, t) => a + t.rows.length, 0)), [171, 212, 145, 3]);
   // productLines của bảng cũ trỏ lại n mới cùng URL
   assert.equal(S.productLines.filter((p) => (p.src || []).some((n) => n >= 2002 && n < 5000)).length, 0);
   assert.equal(S.productLines.filter((p) => (p.src || []).some((n) => n >= 5001)).length, 456);
@@ -65,7 +66,8 @@ test("deman: bản ghi đủ cột (standby / prime theo tiêu đề cột, xi l
 });
 
 test("deman: dòng tách hai dòng / ô sai dạng / số trong model lệch / mảnh '0' bị bỏ và liệt kê, không ghép", () => {
-  const spec = SPECS.find((x) => x.file === "30kW-200kW");
+  // Luật chung không đổi: không có mục `joins` (sua-nho-1412-b ghép đúng 9 cặp tường minh) thì dòng tách vẫn bị bỏ.
+  const spec = { ...SPECS.find((x) => x.file === "30kW-200kW"), joins: [] };
   const { tables, dropped } = readCatalog(spec, pdfText(5001), "x");
   assert.equal(dropped.find((x) => x.line === "| DM250C | 250kVA | 200kW")?.why, "3 ô, tiêu đề 7 cột");
   assert.ok(!tables.some((t) => t.rows.some((r) => r.includes("6CTAA8.3-G9"))));

@@ -289,7 +289,14 @@ const EU_W = /\bEU\b|[Cc]h[âa]u [ÂâAa]u|European Union/, JOINS = /([,/;]|(^|\
 // A line that is only that word: the rest of a table cell ("EU", "hoặc Liên minh Châu Âu (EU).").
 const EU_ONLY = /^\(?(và |hoặc |hay |, ?|\/ ?)?(các nước )?(thuộc )?(khối |nhóm )?(EU|(liên minh )?châu âu)( ?\(EU\))?\)?[.;,]?$/i;
 const ORIGIN_W = /xu[ấa]t x[ứu]|ngu[ồo]n g[ốo]c|s[ảa]n xu[ấa]t|nh[ậa]p kh[ẩa]u|th[ưư][ơo]ng hi[ệe]u|h[ãa]ng|origin|made in/i;
-const NOT_RULE = /ưu đãi|ưu tiên|khuyến (nghị|khích)|ví dụ|vi du|nhà thầu (nước ngoài|trong nước)|quốc tịch|không (yêu cầu|bắt buộc|hạn chế)|\(\s*\d+\s*điểm|tương đương|asean|asian|châu á|nga\b|russia|hàn quốc|korea|ấn độ|india|trung quốc|china|đối với[^:\n]{0,80}\bG\s?-?(7|20)\b[^:\n]{0,30}:/i;
+// OECD / NICs (sua-nho-1512-2 PR 3, Khoa duyệt 15/12/2026; IB2300062472 "Thuộc các nước nhóm G7, OECD, NICs (bắt buộc)"): nhóm MỞ RỘNG
+// (danh mục không có danh sách nước OECD / NICs) → vế đó không lọc chặt theo G7 / G20, như "tương đương"; madeChecks: nơi ngoài G7 là
+// "cần xác nhận" (REQ_WIDE).
+const NOT_RULE = /ưu đãi|ưu tiên|khuyến (nghị|khích)|ví dụ|vi du|nhà thầu (nước ngoài|trong nước)|quốc tịch|không (yêu cầu|bắt buộc|hạn chế)|\(\s*\d+\s*điểm|tương đương|asean|asian|châu á|nga\b|russia|hàn quốc|korea|ấn độ|india|trung quốc|china|\boecd\b|\bnics?\b|đối với[^:\n]{0,80}\bG\s?-?(7|20)\b[^:\n]{0,30}:/i;
+// The cell's next line that is only OECD / NICs ("nhóm G7," / "OECD, NICs"): the G7 line is of the wider group too.
+const WIDE_ONLY = /^\(?(?:và |hoặc |hay |, ?|\/ ?)?(?:các nước )?(?:thuộc )?(?:khối |nhóm )?(?:OECD|NICs?)(?:\s*(?:,|\/|và|hoặc|hay)\s*(?:khối |nhóm )?(?:OECD|NICs?))*\)?[.;,]?(?:\s*\(bắt buộc\))?$/i;
+const wideNext = (L, i) => JOINS.test(L[i] || "") && WIDE_ONLY.test(L[i + 1] || "");
+const WIDE_W = /\boecd\b|\bnics?\b/i;
 // Each clause its own rule (Khoa 13/12/2026): "Động cơ thương hiệu G7, xuất xứ Asian" (IB2500553750), "ưu tiên Kubota, Yanmar…;
 // thương hiệu G7; xuất xứ khối các nước ASEAN" (IB2500084609, IB2500211376), "Model C18 hoặc tương đương; nhà sản xuất chính
 // hãng; xuất xứ G7." (IB2500386628): the clause that names G7 / G20 is the part's rule, the clause of ASEAN / a preference /
@@ -407,7 +414,7 @@ export function originOfHsmt(text, sizing = null) {
     if (choice[i]) return;
     // The clauses that are a rule when another clause of the line is not (ruleClausesOf); the line itself when all are.
     const cl = ruleClausesOf(l), g7 = cl ?? l;
-    if (cl === "") return;
+    if (cl === "" || wideNext(L, i)) return;
     // Only the controller's, the alternator's or a spare part's origin ("4 Bảng điều khiển Xuất xứ Châu Âu, G7"): the
     // origin here picks the engine, so it is not one.
     const near = [L[i - 1], l].join(" ");
@@ -541,7 +548,7 @@ export function partOriginOfHsmt(text) {
   const G = /\bG\s?-?(7|20)\b/, says = placeOrBrand, choice = choiceLinesOf(L);
   L.forEach((l, i) => {
     if (l.length > 600 || !G.test(l) || (!ROW_START.test(l) && NOT_BASIS.test(L[i - 1] || ""))) return;
-    if (choice[i]) return;
+    if (choice[i] || wideNext(L, i)) return;
     if (!ORIGIN_W.test([L[i - 2], L[i - 1], l].join(" "))) return;
     // The clauses ("; " or ". " apart) that name the group.
     // A line ruleClausesOf reads by its clauses ("Động cơ thương hiệu G7, xuất xứ Asian", Khoa 13/12/2026) is cut at ", <label>" too,
@@ -550,7 +557,8 @@ export function partOriginOfHsmt(text) {
     let at = 0;
     for (const cl of parts) {
       const start = l.indexOf(cl, at); at = start + cl.length;
-      if (!G.test(cl) || NOT_PART_RULE.test(cl) || NOT_BASIS.test(cl)) continue;
+      // A clause of the wider group ("Thuộc các nước nhóm G7, OECD, NICs"): no group the part must be of (WIDE_W, PR 3 15/12/2026).
+      if (!G.test(cl) || NOT_PART_RULE.test(cl) || NOT_BASIS.test(cl) || WIDE_W.test(cl)) continue;
       // The value: the clause after its last ":" before the group; the label: the line up to there ("Máy 18KVA: Động
       // cơ - Thương hiệu"), its last segment the nearest label ("Xuất xứ hãng sản xuất").
       const g = start + cl.search(G), cut = l.lastIndexOf(":", g), label = cut >= 0 ? l.slice(0, cut) : "";
@@ -2830,11 +2838,27 @@ const cfgAgree = (x, y) => x.u.supplierId !== "westinpower" || !(CAT.isSheetNo(x
 // danh mục: 33 tên pauway PWC275D-60 … PWY412D-60): thêm "[-/ ]?" sau chữ.
 export const WEB_60_NAME = /\d(?:[A-Za-z]+[-/ ]?60|[-/ ]60|-6)$/i;
 // is60(r): dòng là máy 60 Hz xếp sau khi HSMT không nêu tần số (`silent60` của candidates).
+// Tên đôi của bảng web fg-wilson (sua-ncc-1512 mục 8, Khoa duyệt 15/12/2026, câu C7 của cau-hoi/cau-cu-loc.md): trang ghi một tổ máy
+// dưới hai tên "P1250-1M / P1250-1", tờ PDF in một tên "P1250-1M". Dòng bảng web vào nhóm của dòng tờ khi tên tờ trùng ĐÚNG MỘT vế
+// (gensetKeyOf) của tên web — cùng NCC, cùng khoá động cơ (khoá nhóm), công suất không mâu thuẫn và các điều kiện khác như mọi cặp
+// (`powerAgree`, tần số, một bên không ghi đầu phát); không vế nào trùng, hay cả hai vế đều có tờ: giữ riêng. Chỉ NCC trong danh sách.
+export const TWO_NAME_SUPPLIERS = new Set(["fg-wilson"]);
+const twoNameSides = (r) => {
+  if (!TWO_NAME_SUPPLIERS.has(r.u.supplierId) || r.u.sheetParts) return null;
+  const p = String(r.u.genset).split(/\s+\/\s+/);
+  return p.length === 2 && p.every((x) => x.trim()) ? p.map((x) => CAT.gensetKeyOf(x)) : null;
+};
 export function oneSetRows(rows, tierOf = () => 0, is60 = (r) => !!r.silent60) {
   const groups = new Map(), gone = new Set(), idx = new Map(rows.map((r, i) => [r, i]));
+  const sheetKeys = new Set(rows.filter((r) => r.u.genset && r.u.sheetParts).map((r) => `${r.u.supplierId}\n${r.e.key}\n${CAT.gensetKeyOf(r.u.genset)}`));
   for (const r of rows) {
     if (!r.u.genset) continue;
-    const k = `${r.u.supplierId}\n${r.e.key}\n${CAT.gensetKeyOf(r.u.genset)}`;
+    let k = `${r.u.supplierId}\n${r.e.key}\n${CAT.gensetKeyOf(r.u.genset)}`;
+    const sides = twoNameSides(r);
+    if (sides) {
+      const hit = sides.map((s) => `${r.u.supplierId}\n${r.e.key}\n${s}`).filter((x) => sheetKeys.has(x));
+      if (hit.length === 1) k = hit[0];
+    }
     if (!groups.has(k)) groups.set(k, []);
     groups.get(k).push(r);
   }
@@ -6075,7 +6099,10 @@ const REQ_PARTS = { engine: /đ[ộo]ng\s*c[ơo]|\bengine/i, alternator: /đ[ầ
 function reqClauseOf(cl) {
   const G = /\bG\s?-?(7|20)\b/, bare = cl.replace(/\([^()]*\)/g, " ");
   // G7 chỉ trong ngoặc: "tương đương" chỉ tính khi nằm trong chính ngoặc có chữ G7.
-  const open = G.test(bare) ? REQ_OPEN.test(cl) : (cl.match(/\([^()]*\)/g) || []).some((p) => G.test(p) && REQ_OPEN.test(p));
+  let open = G.test(bare) ? REQ_OPEN.test(cl) : (cl.match(/\([^()]*\)/g) || []).some((p) => G.test(p) && REQ_OPEN.test(p));
+  // Nhóm mở rộng OECD / NICs cùng vế (PR 3, Khoa 15/12/2026): mở như "tương đương" (không có danh sách nước để chấm "đạt").
+  const wide = [...new Set([...cl.matchAll(/\b(OECD|NICs?)\b/gi)].map((m) => (/^oecd$/i.test(m[1]) ? "OECD" : "NICs")))];
+  if (wide.length) open = true;
   const also = new Set(), names = [];
   for (const [name, re, codes] of REQ_ALSO) {
     const m = new RegExp(re.source, re.flags.includes("g") ? re.flags : re.flags + "g");
@@ -6086,8 +6113,9 @@ function reqClauseOf(cl) {
       break;
     }
   }
-  return { open, also, names };
+  return { open, also, names, wide };
 }
+const groupLabel = (grp, names, open, wide) => [GROUP_NAME[grp], ...names, ...wide].join(" / ") + (open && !wide.length ? " (hoặc tương đương)" : "");
 export function reqGroupOf(t, part = null) {
   const s = String(t || "").replace(/\s+/g, " "), G = /\bG\s?-?(7|20)\b/;
   if (!G.test(s)) return null;
@@ -6101,7 +6129,9 @@ export function reqGroupOf(t, part = null) {
   const sel = (named.length ? named : plain.length ? plain : cls).map(reqClauseOf);
   const open = sel.every((x) => x.open), also = [...sel[0].also].filter((c) => sel.every((x) => x.also.has(c)));
   const names = sel[0].names.filter((n) => sel.every((x) => x.names.includes(n)));
-  return { grp, also, open, names, label: [GROUP_NAME[grp], ...names].join(" / ") + (open ? " (hoặc tương đương)" : "") };
+  // `wide` chỉ khi MỌI vế cùng áp đều nêu nhóm mở rộng (như `open`); không có thì không có khoá (kết quả cũ y nguyên).
+  const wide = open ? sel[0].wide.filter((w) => sel.every((x) => x.wide.includes(w))) : [];
+  return { grp, also, open, names, ...(wide.length ? { wide } : {}), label: groupLabel(grp, names, open, wide) };
 }
 // Nhóm của một yêu cầu (requirement của agent + quote nguyên văn HSMT), theo bộ phận: nhóm (grp) đọc trên cả hai như trước (quote cắt
 // dòng có thể mất "EU" ở dòng sau: IB2600603983 "Nhóm các nước khối G7,"); "hoặc tương đương" theo quote khi quote có chữ G7 / G20
@@ -6112,7 +6142,8 @@ export function reqGroupFor(requirement, quote, part = null) {
   const grp = reqGroupOf(`${requirement || ""} ${quote || ""}`).grp, open = (gq || gr).open;
   const also = [...new Set([...(gq?.also || []), ...(gr?.also || [])])];
   const names = [...new Set([...(gq?.names || []), ...(gr?.names || [])])];
-  return { grp, also, open, names, label: [GROUP_NAME[grp], ...names].join(" / ") + (open ? " (hoặc tương đương)" : "") };
+  const wide = open ? ((gq || gr).wide || []) : [];
+  return { grp, also, open, names, ...(wide.length ? { wide } : {}), label: groupLabel(grp, names, open, wide) };
 }
 // Nước `at` thuộc nhóm của yêu cầu (reqGroupOf, hoặc tên nhóm "g7" / "g20eu"…).
 export const reqGroupHas = (g, at) => !!at && at !== "?" && (typeof g === "string" ? (CAT.COUNTRY_GROUP[g] || []).includes(at) : (CAT.COUNTRY_GROUP[g.grp] || []).includes(at) || g.also.includes(at));
@@ -6187,6 +6218,14 @@ export function madeChecks(c, reqs, row, built) {
           part, level: r.level === "option" ? "option" : "core", status: "met", byCode: true, rule: "thuong-hieu",
           note: `Code ghi: thương hiệu ${entry.make} thuộc nhóm ${G}, đạt theo thương hiệu; nơi sản xuất cần CO.` });
       }
+      // Nhóm mở rộng OECD / NICs (PR 3, Khoa 15/12/2026): thương hiệu ngoài G7 không chứng minh là không đạt (danh mục không có danh
+      // sách nước OECD / NICs) → "cần xác nhận", kể cả khi agent ghi "không đạt".
+      else if (y && rg.wide && y.status !== "met" && !y.unverified && !y.conflict && home.length && home.some((k) => !reqGroupHas(rg, k))) {
+        delete y.confirm;
+        putCheck(c, y, { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: `${PART_VI[part]} ${p.model}, thương hiệu ${entry.make} (${home.map(madeVi).join(", ")})`,
+          part, level: r.level === "option" ? "option" : "core", status: "confirm", confirm: "document", byCode: true, rule: "thuong-hieu",
+          note: `Cần xác nhận: thương hiệu ${entry.make} (${home.map(madeVi).join(", ")}) ngoài nhóm ${GROUP_NAME[rg.grp]}, HSMT ghi nhóm mở rộng ${G}; cần chứng minh nước thuộc ${rg.wide.join(" / ")}.` });
+      }
       continue;
     }
     // Stamford S4–S7 a supplier offers (Khoa 21/11/2026 "có"), the PLACE asked: the make's default (UK) proves nothing, the
@@ -6202,7 +6241,8 @@ export function madeChecks(c, reqs, row, built) {
     // A not met / met the agent verified from a source of its own stays, unless the row says otherwise.
     const rowSays = !!m.why && !/^(hãng|mặc định)/.test(m.why);
     const q = x?.sourceQuote ? CAT.madeIn(part, makes, x.sourceQuote, p.model) : null;
-    const stays = x && !x.unverified && (x.status === "met" || x.status === "not_met") && !rowSays && q && q.at !== "?" && !(noDefault && isDefault(q.why));
+    const stays = x && !x.unverified && (x.status === "met" || x.status === "not_met") && !rowSays && q && q.at !== "?" && !(noDefault && isDefault(q.why))
+      && !(rg.wide && x.status === "not_met" && !reqGroupHas(rg, q.at)); // nhóm mở rộng: nơi ngoài G7 là cần xác nhận (PR 3)
     // HSMT đòi NƠI sản xuất mà dòng ghi đúng một nơi ngoài nhóm: vẫn "không đạt" như cũ (status), luật hạ chỉ cho phần còn lại.
     if (x && said.length && (x.placeHold || (stays ? x.status === "met" : status !== "not_met" && (x.status === "met" || status === "met")))) { holdPlace(x, said); continue; }
     if (stays) continue;
@@ -6210,7 +6250,8 @@ export function madeChecks(c, reqs, row, built) {
     putCheck(c, x, { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: [PART_VI[part], p.model, at].filter(Boolean).join(" "),
       ...(m.why && !/^(hãng|mặc định)/.test(m.why) ? { sourceQuote: m.why } : {}), part, level: r.level === "option" ? "option" : "core", status, byCode: true, rule: "noi-san-xuat",
       ...(status === "confirm" ? { confirm: "document" } : {}),
-      note: wide ? `Cần xác nhận nơi sản xuất ${PART_VI[part].toLowerCase()} (CO): ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, ngoài nhóm ${GROUP_NAME[rg.grp]}${rg.also.length ? ` và các nước HSMT liệt kê` : ""}, nhưng HSMT ghi "hoặc tương đương" (${G}).`
+      note: wide && rg.wide ? `Cần xác nhận nơi sản xuất ${PART_VI[part].toLowerCase()} (CO): ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, ngoài nhóm ${GROUP_NAME[rg.grp]}${rg.also.length ? ` và các nước HSMT liệt kê` : ""}; HSMT ghi nhóm mở rộng ${G}, cần chứng minh nước thuộc ${rg.wide.join(" / ")}.`
+        : wide ? `Cần xác nhận nơi sản xuất ${PART_VI[part].toLowerCase()} (CO): ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, ngoài nhóm ${GROUP_NAME[rg.grp]}${rg.also.length ? ` và các nước HSMT liệt kê` : ""}, nhưng HSMT ghi "hoặc tương đương" (${G}).`
         : status === "confirm" ? `Cần xác nhận nơi sản xuất ${PART_VI[part].toLowerCase()} (CO): nguồn của cấu hình không ghi${m.why ? ` rõ (${m.why})` : ""}${noDefault ? "; Stamford S4–S7 không lấy nơi mặc định của hãng (Khoa 21/11/2026)" : ""}; HSMT đòi nơi sản xuất ${G}.`
         : status === "met" ? `Code ghi: ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, thuộc nhóm ${G}.` : `Code ghi: ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, ngoài nhóm ${G} HSMT đòi.` });
     if (said.length && status === "met") { const z = (c.checks || []).find((k) => norm(k.item) === norm(r.item)); if (z) holdPlace(z, said); }

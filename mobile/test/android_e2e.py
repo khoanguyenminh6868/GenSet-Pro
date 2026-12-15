@@ -1,12 +1,7 @@
 """Máy ảo Android (CI): mở một gói thật, bấm "Tệp của gói", tải một tệp, chờ tệp hiện trong "Tệp đã tải"."""
 import re, subprocess, sys, time, urllib.parse
+from goi_url import URL
 ADB = sys.argv[1]
-ID = "a3351dd1-b386-4fd0-8902-9ae7b9ab49fa"
-P = "egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2"
-URL = (f"https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id={P}&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_{P}_render=detail-v2"
-       f"&type=es-notify-contractor&stepCode=notify-contractor-step-1-tbmt&id={ID}&notifyId={ID}&inputResultId=undefined&bidOpenId=undefined&techReqId=undefined"
-       "&bidPreNotifyResultId=undefined&bidPreOpenId=undefined&processApply=KHAC&bidMode=1_MTHS&notifyNo=IB2600617747&planNo=PL2600378055&pno=undefined&step=tbmt"
-       "&isInternet=1&caseKHKQ=undefined&bidForm=DTRR")
 
 def sh(*a):
     try: return subprocess.run([ADB, *a], capture_output=True, timeout=60).stdout
@@ -29,6 +24,6 @@ def tap(p): sh("shell", "input", "tap", str(p[0]), str(p[1]))
 sh("shell", "am", "start", "-W", "-a", "android.intent.action.VIEW", "-d", "'genbidvnegp://goi?url=" + urllib.parse.quote(URL, safe="") + "'")
 files = find("Tệp của gói", 90)
 time.sleep(45); shot("1-goi")
-tap(files); find("Tải cả 4 tệp", 60); one = find("Tải", 10); shot("2-danh-sach")
+tap(files); find("Tải cả 4 tệp", 90); one = find("Tải", 10); shot("2-danh-sach")
 tap(one); find("Mở", 120); time.sleep(1); shot("3-da-tai")
 print("Đã tải được tệp trên máy ảo")

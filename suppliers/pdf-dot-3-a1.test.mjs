@@ -19,7 +19,8 @@ const recs = (id) => C.fromSupplier(cn(id)).filter((o) => sheets(id).some((t) =>
 const byTitle = (id, g) => sheets(id).find((t) => t.title === `Datasheet: ${g}`);
 
 test("mỗi tờ: đọc lại từ rows ra đúng tên in trên tờ, mọi dòng rows là dòng của chữ tờ", () => {
-  const want = { "koten-power": 35, "kente-power": 6, teksan: 18 };
+  // koten 35 + 3 (sua-nho-1412-b, Khoa duyệt 14/12/2026: tờ khác tần số là cấu hình riêng, n1008 / 1023 / 1024)
+  const want = { "koten-power": 38, "kente-power": 6, teksan: 18 };
   for (const id of Object.keys(FMT)) {
     const ts = sheets(id);
     assert.equal(ts.length, want[id], id);
@@ -46,7 +47,9 @@ test("koten KDY-30/S: công suất PRP / ESP, tần số đầu tờ, động c�
 });
 
 test("koten KDY-70/S: đầu tờ 50Hz mà dòng công suất 60/1800 → không đọc công suất, tần số", () => {
-  const o = C.sheetPick("koten-power", byTitle("koten-power", "KDY-70/S").rows);
+  // (n1009 "60HZ YTO 70KVA"; tờ 50 Hz n1008 "50HZ YTO 65KVA" cùng tên nạp từ sua-nho-1412-b)
+  const o = C.sheetPick("koten-power", sheets("koten-power").find((t) => t.n === 1009).rows);
+  assert.equal(o.genset, "KDY-70/S");
   assert.equal(o.power, undefined);
   assert.equal(o.freq, undefined);
   assert.equal(o.engine, "LR4B3Z-D");
