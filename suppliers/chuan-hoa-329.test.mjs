@@ -170,7 +170,8 @@ test("standardOf trên hồ sơ thật: các ô trên ra giá trị chuẩn, ett
   const et = docs.filter((d) => d.part === "engine").flatMap((d) => d.fields.power_kwm || []).filter((x) => x.src?.supplierId === "ettes-power" && /^(3311|2590|507\/580)$/.test(String(x.raw)));
   assert.ok(et.length >= 3);
   for (const x of et) { assert.ok("figure" in x.value, x.raw); assert.ok(x.missing.includes("unit")); }
-  const bd = docs.filter((d) => d.part === "engine").flatMap((d) => d.fields.power_kwm || []).filter((x) => x.src?.supplierId === "beidou-yangzhou");
+  // Bảng cũ n101–n104 (ô không đơn vị); trang cào lại web-dot-6 (13/12/2026, n ≥ 121) ghi "50KW" có đơn vị: không thuộc ca này.
+  const bd = docs.filter((d) => d.part === "engine").flatMap((d) => d.fields.power_kwm || []).filter((x) => x.src?.supplierId === "beidou-yangzhou" && x.src.n <= 104);
   assert.ok(bd.length > 0 && bd.every((x) => "figure" in x.value));
   // K1: ô cắt không bao giờ ra turbo; ô trong CUT_JOIN_LINES ra turbo_aftercooled, raw = ô, joinedLines = phần ghép từ dòng kế.
   const asp = docs.filter((d) => d.part === "engine").flatMap((d) => d.fields.aspiration || []);

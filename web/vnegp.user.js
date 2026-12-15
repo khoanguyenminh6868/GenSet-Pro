@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GenBid VNeGP
-// @description  Tải tệp muasamcong trên iPhone, không cần VNeGP Client Agent
-// @version      1.0.1
+// @description  Tải tệp muasamcong trên iPhone (Safari) và Android (Firefox, Edge), không cần VNeGP Client Agent
+// @version      1.0.8
 // @match        https://muasamcong.mof.gov.vn/*
 // @run-at       document-start
 // @inject-into  page
@@ -13,11 +13,16 @@
 // Bản cho Safari trên iPhone (tiện ích Userscripts), thay phần giao diện của app: npm run gen ghép tệp này TRƯỚC page/bridge.js
 // thành web/vnegp.user.js. Tệp công khai: chuyển Safari tới link tải (máy chủ trả "attachment" nên trang đứng yên, Safari hỏi Tải về).
 // Nhiều tệp cùng lúc: Safari chỉ giữ một câu hỏi, nên tệp sau hiện thành nút trong bảng để bấm từng cái.
+// Android (Firefox + Violentmonkey, Edge + Tampermonkey): chuyển tới link thì Firefox mở PDF trong trình xem và bỏ trang gói,
+// nên ở đó tải nội dung về (cùng gốc muasamcong) rồi lưu bằng link blob có tên tệp, lần lượt từng tệp (thử ở job firefox của CI).
+// Firefox Android LUÔN mở PDF trong trình xem (thẻ mới, có nút Download; Mozilla không cho tắt), kể cả blob octet-stream:
+// trang gói vẫn ở thẻ cũ. Kiểu octet-stream giữ lại cho trình duyệt khác (Edge) tải thẳng.
 (function () {
   if (window.__vnegp) return;
   window.__vnegpSafari = true; // bridge.js: để Safari tự tải tệp trang dựng ra ("Tải TBMT")
   const SHARE = /^https:\/\/muasamcong\.mof\.gov\.vn\/api\/unau\/edocproxy\/file\/share\/[0-9a-f]{32,128}$/i;
-  let last = 0, ui, warned = false;
+  const ANDROID = /Android/i.test(navigator.userAgent), WHERE = ANDROID ? "thư mục Tải xuống (Download)" : "mục Tải về của Safari và trong app Tệp";
+  let last = 0, ui, warned = false, queue = Promise.resolve();
   const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
 
   function build() {
@@ -42,7 +47,7 @@
       title.textContent = "Tệp của gói"; list.replaceChildren(); ui.show("Đang đọc danh sách tệp…"); open.disabled = true;
       let r; try { r = await window.__vnegpList(); } catch (e) { r = { files: [], error: String((e && e.message) || e) }; }
       open.disabled = false; title.textContent = `Tệp gói ${r.notifyNo || ""}`;
-      note.textContent = r.files.length ? "Bấm Tải từng tệp. Tệp nằm ở mục Tải về của Safari và trong app Tệp."
+      note.textContent = r.files.length ? `${r.warning ? r.warning + " " : ""}Bấm Tải từng tệp. Tệp nằm ở ${WHERE}.`
         : `${r.error || "Không thấy tệp nào."} Mở mục "Thông báo mời thầu" của gói rồi bấm lại.`;
       for (const f of r.files) {
         const row = el("div", "", "row"), b = el("button", "Tải");
@@ -58,10 +63,33 @@
     a.href = m.url; row.append(el("span", m.name || `Tệp ${u.list.children.length + 2}`, "n"), a); u.list.append(row);
     u.show("Safari tải từng tệp một. Bấm Tải cho các tệp còn lại.");
   }
+  function fileName(m, res) { // tên trang đưa, không thì tên máy chủ trả (bỏ dấu thời gian đầu tên như app)
+    if (m.name) return m.name;
+    const h = res.headers.get("content-disposition") || "", x = /filename\*=UTF-8''([^;]+)/i.exec(h) || /filename="?([^";]+)"?/i.exec(h);
+    let n = x ? x[1] : ""; try { n = decodeURIComponent(n); } catch (e) { /* giữ nguyên */ }
+    return n.trim().replace(/^\d{12,17}_(?=.)/, "") || "tai-lieu";
+  }
+  function saveBlob(b, name) {
+    const href = URL.createObjectURL(new Blob([b], { type: "application/octet-stream" })), a = el("a");
+    a.href = href; a.download = name; a.__vnegpOwn = true; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(href), 60000);
+  }
+  // bridge.js hỏi trước khi để trình duyệt mở link blob trang tự dựng ("Tải TBMT"): Android lưu lại thành tệp tải về.
+  if (ANDROID) window.__vnegpSaveLink = (a, b) => { if (a.__vnegpOwn || !b) return false; saveBlob(b, a.getAttribute("download") || "tai-lieu"); return true; };
+  async function save(m) { // Android: tải về rồi lưu, trang gói đứng yên
+    const u = build(), prev = u.panel.hidden; u.show(`Đang tải ${m.name || "tệp"}…`);
+    try {
+      const res = await fetch(m.url);
+      if (!res.ok) throw new Error(`máy chủ trả mã ${res.status}`);
+      const name = fileName(m, res); saveBlob(await res.blob(), name);
+      u.show(`Đã lưu ${name} vào ${WHERE}.`); if (prev) setTimeout(() => { u.panel.hidden = true; }, 4000);
+    } catch (e) { u.show(`Không tải được ${m.name || "tệp"}: ${(e && e.message) || e}`); }
+  }
   window.ReactNativeWebView = { postMessage(s) {
     const m = JSON.parse(s);
     if (m.type === "file") {
       if (!SHARE.test(m.url)) return alert("GenBid VNeGP: link tải không phải của muasamcong.");
+      if (ANDROID) { queue = queue.then(() => save(m)); return; }
       if (Date.now() - last < 5000) return ready(m);
       last = Date.now(); location.href = m.url;
     } else if (m.type === "error") alert(`Không tải được tệp${m.name ? " " + m.name : ""}: ${m.message}`);
@@ -85,13 +113,20 @@
   const post = (m) => window.ReactNativeWebView && window.ReactNativeWebView.postMessage(JSON.stringify(m));
   const realFetch = window.fetch.bind(window);
 
+  // Máy chủ có lúc trả 200 mà thiếu publicKey, có lúc trả cả trang HTML (chặn tạm khi bị gọi dồn: job firefox 15/12/2026,
+  // cùng tệp lượt khác lấy được): thử lại 5 lần, chờ 2, 4, 8, 16 giây.
   async function linkOf(fileId) {
-    const r = await realFetch("/o/egp-portal-home/services/public/file/get-url", {
-      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ fileId, responseUrl: true }),
-    });
-    const j = await r.json().catch(() => null);
-    if (!j || !j.publicKey) throw new Error(`muasamcong không cho link tải công khai của tệp này (HTTP ${r.status})`);
-    return j.publicKey;
+    let status = 0, said = "";
+    for (let i = 0; i < 5; i++) {
+      if (i) await new Promise((ok) => setTimeout(ok, 1000 * 2 ** i));
+      const r = await realFetch("/o/egp-portal-home/services/public/file/get-url", {
+        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ fileId, responseUrl: true }),
+      });
+      const t = await r.text().catch(() => ""); let j = null; try { j = JSON.parse(t); } catch (e) { /* không phải JSON */ }
+      if (j && j.publicKey) return j.publicKey;
+      status = r.status; said = /^\s*</.test(t) ? "máy chủ trả trang web thay cho link, có thể đang chặn tạm" : t.replace(/\s+/g, " ").slice(0, 120);
+    }
+    throw new Error(`muasamcong không cho link tải công khai của tệp này (HTTP ${status}${said ? ": " + said : ""}). Đợi vài phút rồi bấm Tải lại.`);
   }
   // Lấy link rồi giao cho app tải. Trả true khi đã giao.
   async function get(fileId, name) {
@@ -124,7 +159,7 @@
   function takeLink(a) {
     const href = a.href || "";
     if (href === EMPTY) return true;
-    if (window.__vnegpSafari) return false; // page/safari.js: Safari tự tải blob:
+    if (window.__vnegpSafari) return window.__vnegpSaveLink ? window.__vnegpSaveLink(a, blobs.get(href)) : false; // page/safari.js: Safari tự tải blob:, Android lưu lại
     if (!a.hasAttribute("download") || !blobs.has(href)) return false;
     const b = blobs.get(href), name = a.getAttribute("download") || "tai-lieu";
     if (b.size > 40 * 1024 * 1024) { post({ type: "error", name, message: "Tệp trang tạo ra quá lớn (trên 40 MB)" }); return true; }
@@ -146,10 +181,17 @@
   const X = XMLHttpRequest.prototype, open = X.open, send = X.send;
   X.open = function (method, url, ...rest) {
     const abs = new URL(String(url), location.href).href;
-    this.__vnegp = AGENT.test(abs) ? abs : null;
+    this.__vnegp = AGENT.test(abs) ? abs : null; this.__vnegpUrl = abs;
     return open.call(this, method, this.__vnegp ? location.origin + "/favicon.ico" : url, ...rest);
   };
+  // Ghi phản hồi danh sách tệp của tab Hồ sơ mời thầu (lcnt_tbmt_hsmt, kèm mã reCAPTCHA): máy chủ có lúc trả về không có tệp
+  // (app trên máy ảo 15/12/2026, 3/4 tệp IB2600617747); files-extract.js đọc window.__vnegpHsmt để báo "có thể thiếu".
+  const HSMT = /\/services\/lcnt_tbmt_hsmt\b/;
   X.send = function (body) {
+    if (!this.__vnegp && HSMT.test(this.__vnegpUrl || "")) this.addEventListener("loadend", () => {
+      let t = ""; try { t = !this.responseType || this.responseType === "text" ? this.responseText : JSON.stringify(this.response); } catch (e) { /* bỏ qua */ }
+      window.__vnegpHsmt = { status: this.status, files: /"file(Id|Name)"/i.test(t || ""), said: String(t || "").replace(/\s+/g, " ").slice(0, 160) };
+    });
     if (!this.__vnegp) return send.call(this, body);
     const xhr = this, set = (k, v) => Object.defineProperty(xhr, k, { configurable: true, get: () => v });
     agent(this.__vnegp).then((ok) => {
@@ -182,9 +224,20 @@ window.__vnegpList = () => (async () => await (async () => {
   for (let i = 0; i < 40 && !document.querySelector('a[href="#file-tender-invitation"]'); i++) await sleep(500);
   // Trang chỉ tải danh sách tệp HSMT (lcnt_tbmt_hsmt) khi tab "Hồ sơ mời thầu" được mở: LUÔN mở tab. Đừng dựa vào "đã có nút tải":
   // tab Thông tin chung cũng có nút (quyết định phê duyệt), thấy nó rồi không mở tab thì thiếu tệp mãi (IB2600617747, 15/12/2026).
+  // Danh sách tab đó về qua yêu cầu lcnt_tbmt_hsmt (kèm mã reCAPTCHA), có lúc chậm hơn 10 giây: ba tệp của dữ liệu chung đã có
+  // nên đọc thấy "đủ" 3/4, sót tệp chỉ tab mới có (IB2600617747 "Bản vẽ…", app trên máy ảo 15/12/2026). Chưa thấy nút ở tab thì
+  // chờ thêm tới khi yêu cầu đó xong (tối đa 20 giây); vẫn không thấy thì trả kèm warning (không chặn: gói chỉ có webform không có nút).
+  try { performance.setResourceTimingBufferSize(5000); } catch (e) { /* không có thì thôi */ }
+  const hsmtDone = () => { try { return performance.getEntriesByType("resource").some((e) => /\/services\/lcnt_tbmt_hsmt\b/.test(e.name) && e.responseEnd > 0); } catch (e) { return false; } };
+  const tabButtons = () => !!document.querySelector("#file-tender-invitation .file-download-all");
   const tab = document.querySelector('a[href="#file-tender-invitation"]');
   if (tab && !tab.classList?.contains("active")) tab.click();
-  for (let i = 0; tab && i < 33 && !document.querySelector("#file-tender-invitation .file-download-all"); i++) await sleep(300);
+  for (let i = 0; tab && i < 33 && !tabButtons(); i++) await sleep(300);
+  for (let i = 0; tab && i < 50 && !tabButtons() && !hsmtDone(); i++) await sleep(400);
+  if (tab && !tabButtons() && hsmtDone()) await sleep(2000); // yêu cầu xong, chờ trang vẽ nút
+  // App / bản script ghi phản hồi của yêu cầu đó (mobile/page/bridge.js): về mà không có tệp nào (máy chủ từ chối) cũng báo.
+  const got = window.__vnegpHsmt, refused = got && !got.files ? ` Máy chủ trả (HTTP ${got.status}): ${got.said || "rỗng"}` : "";
+  const warning = tab && !tabButtons() && (!hsmtDone() || refused) ? `Danh sách tệp của tab Hồ sơ mời thầu chưa tải được: có thể thiếu tệp. Tải lại trang rồi thử lại.${refused}` : "";
   const read = () => {
     const files = new Map();
     for (const el of document.getElementsByClassName("file-download-all")) {
@@ -237,7 +290,7 @@ window.__vnegpList = () => (async () => await (async () => {
     same = again.size === files.size ? same + 1 : 1;
     files = again;
   }
-  if (!files.size) return { notifyNo, files: [], error: "Không thấy tệp nào trên trang gói thầu." };
+  if (!files.size) return { notifyNo, files: [], error: warning || "Không thấy tệp nào trên trang gói thầu." };
   // Tên trùng (thường gặp: "Chuong 5.pdf" ở hai chỗ) được đánh số để không ghi đè nhau.
   // So tên đã phát ra, theo đúng tên tệp GenBid-HSMT.ps1 sẽ ghi (Get-SafeName): "Appendix (1).pdf" có sẵn trên trang
   // không được trùng với bản đánh số của "Appendix.pdf".
@@ -248,5 +301,5 @@ window.__vnegpList = () => (async () => await (async () => {
     used.add(safe(free));
     return { id, name: free };
   });
-  return { notifyNo, files: out };
+  return { notifyNo, files: out, ...(warning ? { warning } : {}) };
 })())();
