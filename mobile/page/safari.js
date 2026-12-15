@@ -3,7 +3,8 @@
 // Nhiều tệp cùng lúc: Safari chỉ giữ một câu hỏi, nên tệp sau hiện thành nút trong bảng để bấm từng cái.
 // Android (Firefox + Violentmonkey, Edge + Tampermonkey): chuyển tới link thì Firefox mở PDF trong trình xem và bỏ trang gói,
 // nên ở đó tải nội dung về (cùng gốc muasamcong) rồi lưu bằng link blob có tên tệp, lần lượt từng tệp (thử ở job firefox của CI).
-// Blob phải mang kiểu application/octet-stream: blob PDF có thuộc tính download Firefox Android vẫn mở trong trình xem.
+// Firefox Android LUÔN mở PDF trong trình xem (thẻ mới, có nút Download; Mozilla không cho tắt), kể cả blob octet-stream:
+// trang gói vẫn ở thẻ cũ. Kiểu octet-stream giữ lại cho trình duyệt khác (Edge) tải thẳng.
 (function () {
   if (window.__vnegp) return;
   window.__vnegpSafari = true; // bridge.js: để Safari tự tải tệp trang dựng ra ("Tải TBMT")

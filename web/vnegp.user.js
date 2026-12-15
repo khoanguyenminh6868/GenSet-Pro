@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GenBid VNeGP
 // @description  Tải tệp muasamcong trên iPhone (Safari) và Android (Firefox, Edge), không cần VNeGP Client Agent
-// @version      1.0.3
+// @version      1.0.4
 // @match        https://muasamcong.mof.gov.vn/*
 // @run-at       document-start
 // @inject-into  page
@@ -15,7 +15,8 @@
 // Nhiều tệp cùng lúc: Safari chỉ giữ một câu hỏi, nên tệp sau hiện thành nút trong bảng để bấm từng cái.
 // Android (Firefox + Violentmonkey, Edge + Tampermonkey): chuyển tới link thì Firefox mở PDF trong trình xem và bỏ trang gói,
 // nên ở đó tải nội dung về (cùng gốc muasamcong) rồi lưu bằng link blob có tên tệp, lần lượt từng tệp (thử ở job firefox của CI).
-// Blob phải mang kiểu application/octet-stream: blob PDF có thuộc tính download Firefox Android vẫn mở trong trình xem.
+// Firefox Android LUÔN mở PDF trong trình xem (thẻ mới, có nút Download; Mozilla không cho tắt), kể cả blob octet-stream:
+// trang gói vẫn ở thẻ cũ. Kiểu octet-stream giữ lại cho trình duyệt khác (Edge) tải thẳng.
 (function () {
   if (window.__vnegp) return;
   window.__vnegpSafari = true; // bridge.js: để Safari tự tải tệp trang dựng ra ("Tải TBMT")
@@ -112,13 +113,18 @@
   const post = (m) => window.ReactNativeWebView && window.ReactNativeWebView.postMessage(JSON.stringify(m));
   const realFetch = window.fetch.bind(window);
 
+  // Máy chủ có lúc trả 200 mà thiếu publicKey (thấy ở job firefox 15/12/2026, cùng tệp lượt khác lấy được): thử lại 3 lần.
   async function linkOf(fileId) {
-    const r = await realFetch("/o/egp-portal-home/services/public/file/get-url", {
-      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ fileId, responseUrl: true }),
-    });
-    const j = await r.json().catch(() => null);
-    if (!j || !j.publicKey) throw new Error(`muasamcong không cho link tải công khai của tệp này (HTTP ${r.status})`);
-    return j.publicKey;
+    let status = 0;
+    for (let i = 0; i < 3; i++) {
+      if (i) await new Promise((ok) => setTimeout(ok, 1500 * i));
+      const r = await realFetch("/o/egp-portal-home/services/public/file/get-url", {
+        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ fileId, responseUrl: true }),
+      });
+      const j = await r.json().catch(() => null); status = r.status;
+      if (j && j.publicKey) return j.publicKey;
+    }
+    throw new Error(`muasamcong không cho link tải công khai của tệp này (HTTP ${status})`);
   }
   // Lấy link rồi giao cho app tải. Trả true khi đã giao.
   async function get(fileId, name) {

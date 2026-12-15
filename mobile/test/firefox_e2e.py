@@ -118,19 +118,25 @@ for _ in range(30):
 log("danh sách:", st["rows"], "|", st["note"]); shot("3-danh-sach")
 if not st["rows"]: sys.exit("KHÔNG đọc được danh sách tệp")
 
-tabs = len(s("GET", "/window/handles"))
+home = s("GET", "/window")
+def back_home(): # như người dùng: tải xong thì đóng thẻ trình xem PDF, về thẻ gói
+    for h in s("GET", "/window/handles"):
+        if h != home: s("POST", "/window", {"handle": h}); log("  đóng thẻ:", s("GET", "/url")[:60]); s("DELETE", "/window")
+    s("POST", "/window", {"handle": home}); time.sleep(3)
 for i in range(len(st["rows"])):
     before = downloads()
     js("[...document.getElementById('vnegp-safari').shadowRoot.querySelectorAll('.row:not(.head) button')][arguments[0]].click()", i)
-    ok &= bool(wait_new(before, 180, f"tải tệp {i + 1} ({st['rows'][i]})")); shot(f"4-tai-{i + 1}")
-    stay = "notifyNo=" in s("GET", "/url") and len(s("GET", "/window/handles")) == tabs and bool(ui_state())
-    log("trang gói vẫn mở, không thêm thẻ:", stay, "| bảng:", (ui_state() or {}).get("note")); ok &= stay
+    new = wait_new(before, 180, f"tải tệp {i + 1} ({st['rows'][i]})"); shot(f"4-tai-{i + 1}")
+    good = bool(new) and all(re.fullmatch(re.escape(st["rows"][i]).replace(r"\.", r"(\(\d+\))?\."), k) for k in new)
+    if new and not good: log("  TÊN TỆP KHÔNG KHỚP:", list(new), "≠", st["rows"][i])
+    back_home(); stay = "notifyNo=" in s("GET", "/url") and bool(ui_state())
+    log("trang gói vẫn mở:", stay, "| bảng:", (ui_state() or {}).get("note")); ok &= good and stay
 
 js("document.getElementById('vnegp-safari').shadowRoot.querySelector('.panel button').click()")
 before = downloads()
 js("""document.querySelector('a[href="#info-general"]')?.click();
   setTimeout(() => [...document.querySelectorAll('span.tags-fileAttach')].find(e => /Tải TBMT/.test(e.textContent))?.click(), 3000);""")
-ok &= bool(wait_new(before, 90, "Tải TBMT")); shot("5-tbmt")
+ok &= bool(wait_new(before, 90, "Tải TBMT")); shot("5-tbmt"); back_home()
 log("thư mục Download:", downloads())
 try: s("DELETE", "")
 except Exception: pass

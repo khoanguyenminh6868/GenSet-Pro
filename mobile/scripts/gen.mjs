@@ -6,7 +6,7 @@ import fs from "node:fs";
 const read = (p) => fs.readFileSync(new URL(p, import.meta.url), "utf8").replace(/\r\n/g, "\n");
 const list = () => { const s = read("../../bot/genbid-hsmt/files-extract.js"); return `(async () => ${s.slice(s.indexOf("await (async")).trim().replace(/;$/, "")})()`; };
 export const render = () => `// TỆP SINH RA (npm run gen), đừng sửa tay.\nexport const BRIDGE_SRC = ${JSON.stringify(read("../page/bridge.js"))};\nexport const LIST_SRC = ${JSON.stringify(list())};\n`;
-export const SAFARI_VERSION = "1.0.3";
+export const SAFARI_VERSION = "1.0.4";
 const SITE = "https://genset-pro-web.vercel.app/vnegp.user.js";
 export const renderSafari = () => {
   return `// ==UserScript==
