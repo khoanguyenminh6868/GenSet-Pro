@@ -370,7 +370,8 @@
     ["excit", "alternator", "Kích từ", /excit|励磁|^\s*avr\s*[:：]?\s*$/i, null, /brush|self|pmg|shunt|arep|separately|自励|永磁|无刷|有刷/i],
     // Not "Telephone harmonic factor (THF)" / TIF: the telephone factors are another figure (all 38 values this key had were THF of shanhua; 24/11/2026).
     ["thd", "alternator", "Méo sóng hài (THD)", /harmonic|\bthd\b|谐波/i, /\bthf\b|\btif\b|telephone|电话/i, /\d\s*[%％]/],
-    ["vreg", "alternator", "Ổn định điện áp", /voltage\s*(regul|stab|stead)|调压/i, /time|时间/i, /\d\s*[%％]/i],
+    // ("Steady-state voltage deviation": nhãn ISO 8528-5 của δU_st, on-ap-on-tan-sua C4, Khoa duyệt 15/12/2026; kaihua 242 tờ, xinhengxin 2)
+    ["vreg", "alternator", "Ổn định điện áp", /voltage\s*(regul|stab|stead)|steady[\s-]*state\s*voltage\s*deviation|调压/i, /time|时间/i, /\d\s*[%％]/i],
     ["freg", "genset", "Ổn định tần số", /frequency\s*(regul|wav|recover|stab)|frequencyrecovery|smooth\s*speed/i, null, /\d\s*[%％s]/i],
     ["current", "genset", "Dòng điện định mức", /rated\s*current|电流/i, /breaker|断路器|空开|短路|short\s*-?\s*circuit/i, /^\d/],
     ["voltage", "genset", "Điện áp", /voltage|电压|điện áp/i, /dc|start|level|type|regul|stab|sudden|warp|dip|transient|drop|偏差|fre\w*\s*\/\s*volt|频率\s*\/\s*电压/i, /^\D{0,3}\d{3}/],
@@ -4417,6 +4418,8 @@
       ["alternator", "altitude", /^Altitude$/], ["alternator", "excit", /^Exciter Type$/], ["alternator", "insul", /^Insulation Class\/Temperature Rise$/],
       ["alternator", "tif", /^Telephone Influence Factor \(TIF\)$/], ["alternator", "thf", /^THF$/], ["alternator", "eff", /^Alternator Efficiency$/],
       ["genset", "vAdjust", /^Related range of voltage setting$/], ["genset", "freg", /^Steady-state frequency band$/],
+      // (δU_st theo chữ ISO 8528-5 dưới "GENERATING SET DATA": ô ổn áp của tổ máy, khoá `vreg`; on-ap-on-tan-sua C4, Khoa duyệt 15/12/2026)
+      ["genset", "vreg", /^Steady-state voltage deviation$/],
     ].map(([part, key, label, join]) => ({ part, key, label, join }));
     o.specs.push(...sheetLabels(L, D, S, keep, o.notes));
     // Fuel: "| @ | 100% (Prime Power) Load | 189g/kWh | 244L/h", or the same run over the next one or two lines ("| … | 189" +
@@ -4785,6 +4788,10 @@
       if (ind) { keepOf(ind); by[main].push({ key: "asp", label: "Induction", value: ind[1] }); if (ind[2]) by[main].push({ key: "aircool", label: "Induction", value: `AIR TO ${ind[3]} CHARGE COOLED` }); }
       put("cooling", "Cooling Method", word("Cooling Method"));
       put("gov", "Governing Type", word("Governing Type"));
+      // "| Governing Class | ISO 8528 G3": cấp ISO 8528-5 của TỔ MÁY (khoá genset `iso8528`, on-ap-on-tan-sua C4, Khoa duyệt 15/12/2026; 62 tờ
+      // G2 / G3). Chỉ đúng dạng "ISO 8528 G1–G4": "ISO 8528" không cấp (14 tờ), "IS0 8528 G3" (chữ số 0, 3 tờ), "ISO 8528 3G" (1 tờ) không đọc.
+      const gc = word("Governing Class"), gcm = gc && gc.v.match(/^ISO 8528 (G[1-4])$/);
+      if (gcm) { keep(gc.i); by[main].push({ key: "iso8528", label: "Governing Class | ISO 8528", value: gcm[1] }); }
       put("compr", "Compression Ratio", word("Compression Ratio"));
       // "61.1 (3730)": a litre figure with one decimal is left empty, the rule `litreRounded` of LABEL_SPEC_SHEETS (soát #1604 lỗi 2:
       // "61.1" < HSMT "≥ 61.123 L" dropped 5016-E61TRG3); bore × stroke stays.
