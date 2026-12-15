@@ -1,0 +1,15 @@
+import fs from "node:fs";
+const W = "/tmp/claude-0/s/360024846181/scratchpad/wt/m1785-89/suppliers/";
+let t = fs.readFileSync(W + "catalog-text.mjs", "utf8");
+t = t.replace("<<<<<<< HEAD\n// genmac (catalogue", "// genmac (catalogue");
+t = t.replace("  return { tables, dropped, missing };\n=======\n", "  return { tables, dropped, missing };\n}\n\n");
+const dup = 'const cellsOf = (l) => String(l).trim().replace(/^\\|/, "").split("|").map((c) => c.trim());\n';
+const first = t.indexOf(dup), second = t.indexOf(dup, first + 10);
+if (second < 0) throw new Error("no dup");
+t = t.slice(0, second) + t.slice(second + dup.length + 1);
+t = t.replace(">>>>>>> pr-1789\n}\n", "}\n");
+t = t.replace("<<<<<<< HEAD\n  if (spec.pairs) return readPairs(spec, text, base);\n=======\n  if (spec.lead) return readLead(spec, text, base);\n>>>>>>> pr-1789\n", "  if (spec.pairs) return readPairs(spec, text, base);\n  if (spec.lead) return readLead(spec, text, base);\n");
+fs.writeFileSync(W + "catalog-text.mjs", t);
+let c = fs.readFileSync(W + "CLAUDE.md", "utf8");
+c = c.replace(/<<<<<<< HEAD\n/, "").replace(/=======\n/, "").replace(/>>>>>>> pr-1789\n/, "");
+fs.writeFileSync(W + "CLAUDE.md", c);

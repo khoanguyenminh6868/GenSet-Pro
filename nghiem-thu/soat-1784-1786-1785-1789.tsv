@@ -1,0 +1,820 @@
+pr	ncc	n	tần_số	model	kết_quả	T0_txt_cặp_dòng	T2_layout_token_gần	T3_số_model_khớp_kVA	dòng_bảng
+1785	genmac	5001	50	DUPLEX G10PO	OK(gần dòng model, đủ A+B)	true	true	true	| DUPLEX G10PO | 10 | 9 | 403A-11G1 | 1500 | 3 | 358
+1785	genmac	5001	50	DUPLEX G13PO	OK(gần dòng model, đủ A+B)	true	true	true	| DUPLEX G13PO | 14 | 13 | 403A-15G1 | 1500 | 3 | 423
+1785	genmac	5001	50	DUPLEX G15PO	OK(gần dòng model, đủ A+B)	true	true	true	| DUPLEX G15PO | 17 | 15 | 403A-15G2 | 1500 | 3 | 423
+1785	genmac	5001	50	DUPLEX G20PO	OK(gần dòng model, đủ A+B)	true	true	true	| DUPLEX G20PO | 22 | 20 | 404A-22G1 | 1500 | 4 | 480
+1785	genmac	5001	50	ALPHA G30PO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G30PO | 33 | 30 | 1103A-33G | 1500 | 3 | 640
+1785	genmac	5001	50	ALPHA G45PO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G45PO | 50 | 45 | 1103A-33TG1 | 1500 | 3 | 705
+1785	genmac	5001	50	ALPHA G60PO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G60PO | 66 | 60 | 1103A-33TG2 | 1500 | 3 | 789
+1785	genmac	5001	50	ALPHA G80PO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G80PO | 88 | 80 | 1104A-44TG2 | 1500 | 4 | 860
+1785	genmac	5001	50	BETA G80PO	OK(gần dòng model, đủ A+B)	true	true	true	| BETA G80PO | 88 | 80 | 1104A-44TG2 | 1500 | 4 | 1065
+1785	genmac	5001	50	GAMMA G100PO	OK-toàn-tệp(không gần model)	true	false	true	| GAMMA G100PO | 110 | 100 | 1104C-44TAG2 | 1500 | 4 | 1200
+1785	genmac	5001	50	GAMMA G130PO	OK-toàn-tệp(không gần model)	true	false	true	| GAMMA G130PO | 150 | 135 | 1106A-70TG1 | 1500 | 6 | 1430
+1785	genmac	5001	50	GAMMA G150PO	OK-toàn-tệp(không gần model)	true	false	true	| GAMMA G150PO | 165 | 150 | 1106A-70TAG2 | 1500 | 6 | 1533
+1785	genmac	5001	50	GAMMA G180PO	OK-toàn-tệp(không gần model)	true	false	true	| GAMMA G180PO | 200 | 180 | 1106A-70TAG3 | 1500 | 6 | 1550
+1785	genmac	5001	50	GAMMA G200PO	OK-toàn-tệp(không gần model)	true	false	true	| GAMMA G200PO | 220 | 200 | 1106A-70TAG4 | 1500 | 6 | 1600
+1785	genmac	5001	50	GAMMA G250PO	OK-toàn-tệp(không gần model)	true	false	true	| GAMMA G250PO | 275 | 250 | 1206A-E70TTAG3 | 1500 | 6 | 1950
+1785	genmac	5001	50	EXPERT G300PO	OK-toàn-tệp(không gần model)	true	false	true	| EXPERT G300PO | 330 | 300 | 1506A-E88TAG5 | 1500 | 6 | 2810
+1785	genmac	5001	50	EXPERT G350PO	OK-toàn-tệp(không gần model)	true	false	true	| EXPERT G350PO | 400 | 350 | 2206A-E13TAG2 | 1500 | 6 | 3340
+1785	genmac	5001	50	EXPERT G400PO	OK-toàn-tệp(không gần model)	true	false	true	| EXPERT G400PO | 450 | 400 | 2206A-E13TAG3 | 1500 | 6 | 3510
+1785	genmac	5001	50	EXPERT G450PO	OK-toàn-tệp(không gần model)	true	false	true	| EXPERT G450PO | 500 | 450 | 2506A-E15TAG1 | 1500 | 6 | 4000
+1785	genmac	5001	50	EXPERT G500PO	OK-toàn-tệp(không gần model)	true	false	true	| EXPERT G500PO | 520 | 500 | 2506A-E15TAG2 | 1500 | 6 | 4050
+1785	genmac	5001	50	EXPERT G600PO	OK-toàn-tệp(không gần model)	true	false	true	| EXPERT G600PO | 660 | 600 | 2806A-E18TAG1A | 1500 | 6 | 4670
+1785	genmac	5001	50	EXPERT G650PO	OK-toàn-tệp(không gần model)	true	false	true	| EXPERT G650PO | 720 | 670 | 2806A-E18TAG2 | 1500 | 6 | 4680
+1785	genmac	5001	50	ZEUS G750PO	OK-toàn-tệp(không gần model)	true	false	true	| ZEUS G750PO | 825 | 750 | 4006-23TAG2A | 1500 | 6 | 6040
+1785	genmac	5001	50	ZEUS G800PO	OK-toàn-tệp(không gần model)	true	false	true	| ZEUS G800PO | 860 | 800 | 4006-23TAG3A | 1500 | 6 | 6230
+1785	genmac	5001	50	INFINITY G10PS	OK-toàn-tệp(không gần model)	true	true	true	| INFINITY G10PS | 10 | 9 | 403A-11G1 | 1500 | 3 | 508
+1785	genmac	5001	50	INFINITY G13PS	OK-toàn-tệp(không gần model)	true	true	true	| INFINITY G13PS | 14 | 13 | 403A-15G1 | 1500 | 3 | 571
+1785	genmac	5001	50	INFINITY G15PS	OK-toàn-tệp(không gần model)	true	true	true	| INFINITY G15PS | 17 | 15 | 403A-15G2 | 1500 | 3 | 588
+1785	genmac	5001	50	INFINITY G20PS	OK-toàn-tệp(không gần model)	true	true	true	| INFINITY G20PS | 22 | 20 | 404A-22G1 | 1500 | 4 | 644
+1785	genmac	5001	50	STRONG G30PS	OK-toàn-tệp(không gần model)	true	true	true	| STRONG G30PS | 33 | 30 | 1103A-33G | 1500 | 3 | 954
+1785	genmac	5001	50	STRONG G45PS	OK-toàn-tệp(không gần model)	true	true	true	| STRONG G45PS | 50 | 45 | 1103A-33TG1 | 1500 | 3 | 1008
+1785	genmac	5001	50	STRONG G60PS	OK-toàn-tệp(không gần model)	true	true	true	| STRONG G60PS | 66 | 60 | 1103A-33TG2 | 1500 | 3 | 1085
+1785	genmac	5001	50	KING G60PS	OK-toàn-tệp(không gần model)	true	true	true	| KING G60PS | 66 | 60 | 1103A-33TG2 | 1500 | 3 | 1220
+1785	genmac	5001	50	KING G80PS	OK-toàn-tệp(không gần model)	true	true	true	| KING G80PS | 88 | 80 | 1104A-44TG2 | 1500 | 4 | 1378
+1785	genmac	5001	50	KING G100PS	OK-toàn-tệp(không gần model)	true	true	true	| KING G100PS | 110 | 100 | 1104C-44TAG2 | 1500 | 4 | 1397
+1785	genmac	5001	50	QUEEN G100PS	OK-toàn-tệp(không gần model)	true	true	true	| QUEEN G100PS | 110 | 100 | 1104C-44TAG2 | 1500 | 4 | 1617
+1785	genmac	5001	50	QUEEN G130PS	OK-toàn-tệp(không gần model)	true	true	true	| QUEEN G130PS | 150 | 135 | 1106A-70TG1 | 1500 | 6 | 1887
+1785	genmac	5001	50	QUEEN G150PS	OK-toàn-tệp(không gần model)	true	true	true	| QUEEN G150PS | 165 | 150 | 1106A-70TAG2 | 1500 | 6 | 1972
+1785	genmac	5001	50	QUEEN G180PS	OK-toàn-tệp(không gần model)	true	true	true	| QUEEN G180PS | 200 | 180 | 1106A-70TAG3 | 1500 | 6 | 2000
+1785	genmac	5001	50	QUEEN G200PS	OK-toàn-tệp(không gần model)	true	true	true	| QUEEN G200PS | 220 | 200 | 1106A-70TAG4 | 1500 | 6 | 2100
+1785	genmac	5001	50	DIAMOND G250PS	KHÔNG KHỚP	true	false	true	| DIAMOND G250PS | 275 | 250 | 1206A-E70TAG3 | 1500 | 6 | 3060
+1785	genmac	5001	50	DIAMOND G300PS	OK-toàn-tệp(không gần model)	true	false	true	| DIAMOND G300PS | 330 | 300 | 1506A-E88TAG5 | 1500 | 6 | 3370
+1785	genmac	5001	50	APOLLO G350PS	KHÔNG KHỚP	true	false	true	| APOLLO G350PS | 396 | 350 | 2206A-E13TAG2 | 1500 | 6 | 4660
+1785	genmac	5001	50	APOLLO G400PS	OK-toàn-tệp(không gần model)	true	false	true	| APOLLO G400PS | 450 | 400 | 2206A-E13TAG3 | 1500 | 6 | 4790
+1785	genmac	5001	50	APOLLO G450PS	KHÔNG KHỚP	true	false	true	| APOLLO G450PS | 495 | 450 | 2506A-E15TAG1 | 1500 | 6 | 5140
+1785	genmac	5001	50	APOLLO G500PS	OK-toàn-tệp(không gần model)	true	false	true	| APOLLO G500PS | 520 | 500 | 2506A-E15TAG2 | 1500 | 6 | 5210
+1785	genmac	5001	50	ORION G600PS	OK-toàn-tệp(không gần model)	true	false	true	| ORION G600PS | 660 | 600 | 2806A-E18TAG1A | 1500 | 6 | 6100
+1785	genmac	5001	50	ORION G650PS	OK-toàn-tệp(không gần model)	true	false	true	| ORION G650PS | 720 | 670 | 2806A-E18TAG2 | 1500 | 6 | 6100
+1785	genmac	5001	50	PLATINUM G800PS	OK-toàn-tệp(không gần model)	true	false	true	| PLATINUM G800PS | 860 | 800 | 4006-23TAG3A | 1500 | 6 | 6450
+1785	genmac	5001	50	ALPHA G30IO-E3	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G30IO-E3 | 33 | 30 | R24MSFS01.31A01 | 1500 | 4 | 694
+1785	genmac	5001	50	ALPHA G40IO-E3	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G40IO-E3 | 44 | 40 | R24MSFS01.40A01 | 1500 | 4 | 705
+1785	genmac	5001	50	ALPHA G50IO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G50IO | 55 | 50 | NEF45AM2 | 1500 | 4 | 801
+1785	genmac	5001	50	ALPHA G51IO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G51IO | 55 | 50 | R38MSNS01.55A02 | 1500 | 4 | 801
+1785	genmac	5001	50	ALPHA G60IO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G60IO | 66 | 60 | NEF45SM1A | 1500 | 4 | 816
+1785	genmac	5001	50	ALPHA G61IO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G61IO | 66 | 60 | R38MSNS01.66A02 | 1500 | 4 | 816
+1785	genmac	5001	50	BETA G60IO	OK(gần dòng model, đủ A+B)	true	true	true	| BETA G60IO | 66 | 60 | NEF45SM1A | 1500 | 4 | 943
+1785	genmac	5001	50	BETA G61IO	OK(gần dòng model, đủ A+B)	true	true	true	| BETA G61IO | 66 | 60 | R38MSNS01.66A02 | 1500 | 4 | 943
+1785	genmac	5001	50	BETA G80IO	OK(gần dòng model, đủ A+B)	true	true	true	| BETA G80IO | 91 | 82 | NEF45SM3 | 1500 | 4 | 1030
+1785	genmac	5001	50	GAMMA G100IO	OK(gần dòng model, đủ A+B)	true	true	true	| GAMMA G100IO | 110 | 100 | NEF45TM3 | 1500 | 4 | 1134
+1785	genmac	5001	50	GAMMA G130IO	OK(gần dòng model, đủ A+B)	true	true	true	| GAMMA G130IO | 134 | 122 | NEF45TM3 | 1500 | 4 | 1212
+1785	genmac	5001	50	GAMMA G160IO	OK(gần dòng model, đủ A+B)	true	true	true	| GAMMA G160IO | 176 | 160 | NEF67TM4 | 1500 | 6 | 1414
+1785	genmac	5001	50	GAMMA G170IO	OK(gần dòng model, đủ A+B)	true	true	true	| GAMMA G170IO | 190 | 172 | NEF67TM4 | 1500 | 6 | 1470
+1785	genmac	5001	50	GAMMA G200IO	OK(gần dòng model, đủ A+B)	true	true	true	| GAMMA G200IO | 220 | 200 | NEF67TM7 | 1500 | 6 | 1519
+1785	genmac	5001	50	GAMMA G250IO	OK(gần dòng model, đủ A+B)	true	true	true	| GAMMA G250IO | 275 | 250 | NEF67TE8P | 1500 | 6 | 1830
+1785	genmac	5001	50	EXPERT G300IO	OK(gần dòng model, đủ A+B)	true	true	true	| EXPERT G300IO | 341 | 310 | CURSOR87TE4 | 1500 | 6 | 2710
+1785	genmac	5001	50	EXPERT G350IO	OK(gần dòng model, đủ A+B)	true	true	true	| EXPERT G350IO | 385 | 350 | CURSOR13TE2A | 1500 | 6 | 3130
+1785	genmac	5001	50	EXPERT G400IO	OK(gần dòng model, đủ A+B)	true	true	true	| EXPERT G400IO | 440 | 400 | CURSOR13TE3A | 1500 | 6 | 3270
+1785	genmac	5001	50	EXPERT G500IO	OK(gần dòng model, đủ A+B)	true	true	true	| EXPERT G500IO | 520 | 500 | CURSOR13TE7W | 1500 | 6 | 3500
+1785	genmac	5001	50	EXPERT G600IO	OK(gần dòng model, đủ A+B)	true	true	true	| EXPERT G600IO | 660 | 600 | CURSOR16TE1W | 1500 | 6 | 3970
+1785	genmac	5001	50	STRONG G30IS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G30IS-E3 | 33 | 30 | R24MSFS01.31A01 | 1500 | 4 | 945
+1785	genmac	5001	50	STRONG G40IS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G40IS-E3 | 44 | 40 | R24MSFS01.40A01 | 1500 | 4 | 1045
+1785	genmac	5001	50	STRONG G50IS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G50IS | 55 | 50 | NEF45AM2 | 1500 | 4 | 1040
+1785	genmac	5001	50	STRONG G51IS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G51IS | 55 | 50 | R38MSNS01.55A02 | 1500 | 4 | 1040
+1785	genmac	5001	50	STRONG G60IS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G60IS | 66 | 60 | NEF45SM1A | 1500 | 4 | 1101
+1785	genmac	5001	50	STRONG G61IS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G61IS | 66 | 60 | R38MSNS01.66A02 | 1500 | 4 | 1101
+1785	genmac	5001	50	KING G60IS	OK(gần dòng model, đủ A+B)	true	true	true	| KING G60IS | 66 | 60 | NEF45SM1A | 1500 | 4 | 1299
+1785	genmac	5001	50	KING G61IS	OK(gần dòng model, đủ A+B)	true	true	true	| KING G61IS | 66 | 60 | R38MSNS01.66A02 | 1500 | 4 | 1299
+1785	genmac	5001	50	KING G80IS	OK(gần dòng model, đủ A+B)	true	true	true	| KING G80IS | 91 | 82 | NEF45SM3 | 1500 | 4 | 1358
+1785	genmac	5001	50	KING G100IS	OK(gần dòng model, đủ A+B)	true	true	true	| KING G100IS | 110 | 100 | NEF45TM3 | 1500 | 4 | 1422
+1785	genmac	5001	50	QUEEN G100IS	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN G100IS | 110 | 100 | NEF45TM3 | 1500 | 4 | 1574
+1785	genmac	5001	50	QUEEN G130IS	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN G130IS | 134 | 122 | NEF45TM3 | 1500 | 4 | 1668
+1785	genmac	5001	50	QUEEN G160IS	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN G160IS | 176 | 160 | NEF67TM4 | 1500 | 6 | 1881
+1785	genmac	5001	50	QUEEN G170IS	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN G170IS | 190 | 172 | NEF67TM4 | 1500 | 6 | 1944
+1785	genmac	5001	50	QUEEN G200IS	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN G200IS | 220 | 200 | NEF67TM7 | 1500 | 6 | 2000
+1785	genmac	5001	50	PYREX G250IS	OK(gần dòng model, đủ A+B)	true	true	true	| PYREX G250IS | 275 | 250 | NEF67TE8P | 1500 | 6 | 2460
+1785	genmac	5001	50	DIAMOND G250IS	OK(gần dòng model, đủ A+B)	true	true	true	| DIAMOND G250IS | 275 | 250 | NEF67TE8P | 1500 | 6 | 2790
+1785	genmac	5001	50	DIAMOND G300IS	OK(gần dòng model, đủ A+B)	true	true	true	| DIAMOND G300IS | 341 | 310 | CURSOR87TE4 | 1500 | 6 | 3530
+1785	genmac	5001	50	APOLLO G350IS	OK(gần dòng model, đủ A+B)	true	true	true	| APOLLO G350IS | 385 | 350 | CURSOR13TE2A | 1500 | 6 | 4500
+1785	genmac	5001	50	APOLLO G400IS	OK(gần dòng model, đủ A+B)	true	true	true	| APOLLO G400IS | 440 | 400 | CURSOR13TE3A | 1500 | 6 | 4690
+1785	genmac	5001	50	APOLLO G500IS	OK(gần dòng model, đủ A+B)	true	true	true	| APOLLO G500IS | 520 | 500 | CURSOR13TE7W | 1500 | 6 | 4890
+1785	genmac	5001	50	APOLLO G600IS	OK(gần dòng model, đủ A+B)	true	true	true	| APOLLO G600IS | 660 | 600 | CURSOR16TE1W | 1500 | 6 | 5380
+1785	genmac	5001	50	EXTREME G800CS	MỘT NỬA	true	true	true	| EXTREME G800CS | 860 | 810 | QSK23G3 | 1500 | 6 | 9550
+1785	genmac	5001	50	ALPHA G30JO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G30JO | 33 | 30 | 3029DFU20 | 1500 | 3 | 640
+1785	genmac	5001	50	ALPHA G40JO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G40JO | 44 | 40 | 3029TFU20 | 1500 | 3 | 705
+1785	genmac	5001	50	ALPHA G60JO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G60JO | 65 | 59 | 3029HFU20 | 1500 | 4 | 801
+1785	genmac	5001	50	BETA G80JO	OK(gần dòng model, đủ A+B)	true	true	true	| BETA G80JO | 90 | 81 | 4045TFU20 | 1500 | 4 | 1161
+1785	genmac	5001	50	GAMMA G105JO	OK(gần dòng model, đủ A+B)	true	true	true	| GAMMA G105JO | 110 | 100 | 4045HFU20 | 1500 | 4 | 1330
+1785	genmac	5001	50	GAMMA G125JO	OK(gần dòng model, đủ A+B)	true	true	true	| GAMMA G125JO | 134 | 121 | 4045HFU20 | 1500 | 4 | 1415
+1785	genmac	5001	50	GAMMA G150JO	OK(gần dòng model, đủ A+B)	true	true	true	| GAMMA G150JO | 170 | 154 | 6068HFU20 | 1500 | 6 | 1473
+1785	genmac	5001	50	GAMMA G200JO	OK(gần dòng model, đủ A+B)	true	true	true	| GAMMA G200JO | 220 | 200 | 6068HFU20 | 1500 | 6 | 1667
+1785	genmac	5001	50	STRONG G30JS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G30JS | 33 | 30 | 3029DFU20 | 1500 | 3 | 945
+1785	genmac	5001	50	STRONG G40JS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G40JS | 44 | 40 | 3029TFU20 | 1500 | 3 | 1014
+1785	genmac	5001	50	KING G60JS	OK(gần dòng model, đủ A+B)	true	true	true	| KING G60JS | 65 | 59 | 3029HFU20 | 1500 | 4 | 1390
+1785	genmac	5001	50	KING G80JS	OK(gần dòng model, đủ A+B)	true	true	true	| KING G80JS | 90 | 81 | 4045TFU20 | 1500 | 4 | 1448
+1785	genmac	5001	50	QUEEN G105JS	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN G105JS | 110 | 100 | 4045HFU20 | 1500 | 4 | 1685
+1785	genmac	5001	50	QUEEN G125JS	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN G125JS | 134 | 121 | 4045HFU20 | 1500 | 4 | 1853
+1785	genmac	5001	50	QUEEN G150JS	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN G150JS | 170 | 154 | 6068HFU20 | 1500 | 6 | 1930
+1785	genmac	5001	50	DUPLEX G13DO	KHÔNG KHỚP	true	true	true	| DUPLEX G13DO | 13 | 13 | F2M2011 | 1500 | 2 | 380
+1785	genmac	5001	50	DUPLEX G20DO	OK-toàn-tệp(không gần model)	true	true	true	| DUPLEX G20DO | 22 | 20 | F3M2011 | 1500 | 3 | 430
+1785	genmac	5001	50	ALPHA G30DO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G30DO | 33 | 30 | F4M2011 | 1500 | 4 | 643
+1785	genmac	5001	50	ALPHA G40DO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G40DO | 44 | 40 | BF4M2011 | 1500 | 4 | 685
+1785	genmac	5001	50	BETA G60DO	MỘT NỬA	true	true	true	| BETA G60DO | 65 | 62 | BF4M2011C | 1500 | 4 | 850
+1785	genmac	5001	50	GAMMA G76DO	OK-toàn-tệp(không gần model)	true	true	true	| GAMMA G76DO | 81 | 76 | BF4M2012C | 1500 | 4 | 1161
+1785	genmac	5001	50	GAMMA G105DO	OK-toàn-tệp(không gần model)	true	true	true	| GAMMA G105DO | 110 | 100 | BF4M1013EC | 1500 | 4 | 1330
+1785	genmac	5001	50	GAMMA G130DO	KHÔNG KHỚP	true	true	true	| GAMMA G130DO | 137 | 130 | BF4M1013FC | 1500 | 4 | 1364
+1785	genmac	5001	50	GAMMA G150DO	OK-toàn-tệp(không gần model)	true	true	true	| GAMMA G150DO | 172 | 160 | BF6M1013EC | 1500 | 6 | 1473
+1785	genmac	5001	50	EXPRESS G250DO	KHÔNG KHỚP	true	true	true	| EXPRESS G250DO | 275 | 250 | TCD2013L064V | 1500 | 6 | 2350
+1785	genmac	5001	50	STRONG G30DS	OK-toàn-tệp(không gần model)	true	true	true	| STRONG G30DS | 33 | 30 | F4M2011 | 1500 | 4 | 905
+1785	genmac	5001	50	STRONG G40DS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G40DS | 44 | 40 | BF4M2011 | 1500 | 4 | 960
+1785	genmac	5001	50	STRONG G60DS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G60DS | 65 | 62 | BF4M2011C | 1500 | 4 | 1100
+1785	genmac	5001	50	KING G60DS	OK(gần dòng model, đủ A+B)	true	true	true	| KING G60DS | 65 | 62 | BF4M2011C | 1500 | 4 | 1140
+1785	genmac	5001	50	QUEEN G76DS	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN G76DS | 81 | 76 | BF4M2012C | 1500 | 4 | 1500
+1785	genmac	5001	50	QUEEN G105DS	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN G105DS | 110 | 100 | BF4M1013EC | 1500 | 4 | 1685
+1785	genmac	5001	50	QUEEN G130DS	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN G130DS | 137 | 130 | BF4M1013FC | 1500 | 4 | 1840
+1785	genmac	5001	50	QUEEN G150DS	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN G150DS | 172 | 160 | BF6M1013EC | 1500 | 6 | 1700
+1785	genmac	5001	50	PYREX G250DS	OK(gần dòng model, đủ A+B)	true	true	true	| PYREX G250DS | 275 | 250 | TCD2013L064V | 1500 | 6 | 2730
+1785	genmac	5001	50	DIAMOND G250DS	OK(gần dòng model, đủ A+B)	true	true	true	| DIAMOND G250DS | 275 | 250 | TCD2013L064V | 1500 | 6 | 3180
+1785	genmac	5001	50	DIAMOND G250VS	OK-toàn-tệp(không gần model)	true	true	true	| DIAMOND G250VS | 275 | 250 | TAD841GE | 1500 | 6 | 3200
+1785	genmac	5001	50	DIAMOND G300VS	OK(gần dòng model, đủ A+B)	true	true	true	| DIAMOND G300VS | 334 | 303 | TAD842GE | 1500 | 6 | 3400
+1785	genmac	5001	50	DIAMOND G330VS	OK(gần dòng model, đủ A+B)	true	true	true	| DIAMOND G330VS | 359 | 326 | TAD843GE | 1500 | 6 | 3450
+1785	genmac	5001	50	APOLLO G350VS	OK(gần dòng model, đủ A+B)	true	true	true	| APOLLO G350VS | 387 | 352 | TAD1342GE-B | 1500 | 6 | 4610
+1785	genmac	5001	50	APOLLO G380VS	OK(gần dòng model, đủ A+B)	true	true	true	| APOLLO G380VS | 414 | 378 | TAD1343GE-B | 1500 | 6 | 4740
+1785	genmac	5001	50	APOLLO G400VS	OK(gần dòng model, đủ A+B)	true	true	true	| APOLLO G400VS | 452 | 412 | TAD1344GE-B | 1500 | 6 | 4740
+1785	genmac	5001	50	APOLLO G450VS	OK(gần dòng model, đủ A+B)	true	true	true	| APOLLO G450VS | 500 | 450 | TAD1345GE-B | 1500 | 6 | 4770
+1785	genmac	5001	50	APOLLO G505VS	OK(gần dòng model, đủ A+B)	true	true	true	| APOLLO G505VS | 520 | 500 | TAD1346GE | 1500 | 6 | 5480
+1785	genmac	5001	50	APOLLO G590VS	OK(gần dòng model, đủ A+B)	true	true	true	| APOLLO G590VS | 651 | 591 | TAD1642GE-B | 1500 | 6 | 5910
+1785	genmac	5001	50	ORION G650VS	OK-toàn-tệp(không gần model)	true	false	true	| ORION G650VS | 717 | 650 | TWD1644GE | 1500 | 6 | 6350
+1785	genmac	5001	50	ORION G700VS	OK-toàn-tệp(không gần model)	true	false	true	| ORION G700VS | 770 | 700 | TWD1645GE | 1500 | 6 | 6560
+1785	genmac	5001	50	ORION G750VS	OK-toàn-tệp(không gần model)	true	false	true	| ORION G750VS | 833 | 758 | TWD1744GE | 1500 | 6 | 6950
+1785	genmac	5001	50	INFINITY G15YS	OK(gần dòng model, đủ A+B)	true	true	true	| INFINITY G15YS | 15 | 13 | 3TNV88-BGMF | 1500 | 3 | 573
+1785	genmac	5001	50	INFINITY G20YS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| INFINITY G20YS-E3 | 20 | 18 | 4TNV88-BGMF | 1500 | 4 | 618
+1785	genmac	5001	50	STRONG G30YS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G30YS | 33 | 30 | 4TNV98-GECS | 1500 | 4 | 874
+1785	genmac	5001	50	STRONG G35YS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G35YS | 38 | 34 | 4TNV98-GECS | 1500 | 4 | 910
+1785	genmac	5001	50	STRONG G40YS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G40YS | 44 | 40 | 4TNV98T-GECS | 1500 | 4 | 930
+1785	genmac	5001	50	STRONG G45YS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G45YS | 46 | 42 | 4TNV98T-GECS | 1500 | 4 | 960
+1785	genmac	5001	50	DUPLEX G21KO-E3	OK(gần dòng model, đủ A+B)	true	true	true	| DUPLEX G21KO-E3 | 21 | 19 | KDI1903M | 1500 | 3 | 464
+1785	genmac	5001	50	DUPLEX G26KO-E3	OK(gần dòng model, đủ A+B)	true	true	true	| DUPLEX G26KO-E3 | 28 | 25 | KDI2504M | 1500 | 3 | 550
+1785	genmac	5001	50	ALPHA G30KO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G30KO | 33 | 30 | KDI2504TM-30 | 1500 | 4 | 600
+1785	genmac	5001	50	ALPHA G40KO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G40KO | 44 | 40 | KDI2504TM-40 | 1500 | 4 | 640
+1785	genmac	5001	50	ALPHA G60KO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G60KO | 68 | 62 | KDI3404TM | 1500 | 4 | 845
+1785	genmac	5001	50	BETA G60KO	OK(gần dòng model, đủ A+B)	true	true	true	| BETA G60KO | 68 | 62 | KDI3404TM | 1500 | 4 | 1080
+1785	genmac	5001	50	INFINITY G21KS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| INFINITY G21KS-E3 | 21 | 19 | KDI1903M | 1500 | 3 | 625
+1785	genmac	5001	50	INFINITY G26KS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| INFINITY G26KS-E3 | 28 | 25 | KDI2504M | 1500 | 4 | 677
+1785	genmac	5001	50	STRONG G30KS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G30KS | 33 | 30 | KDI2504TM-30 | 1500 | 4 | 920
+1785	genmac	5001	50	STRONG G40KS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G40KS | 44 | 40 | KDI2504TM-40 | 1500 | 4 | 940
+1785	genmac	5001	50	STRONG G60KS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G60KS | 68 | 62 | KDI3404TM | 1500 | 4 | 1100
+1785	genmac	5001	50	KING G60KS	OK(gần dòng model, đủ A+B)	true	true	true	| KING G60KS | 68 | 62 | KDI3404TM | 1500 | 4 | 1300
+1785	genmac	5001	50	EDIT G21BO	MỘT NỬA	true	true	true	| EDIT G21BO | 22 | 20 | 4M06G4D0/S | 1500 | 4 | 680
+1785	genmac	5001	50	EDIT G31BO	OK-toàn-tệp(không gần model)	true	true	true	| EDIT G31BO | 33 | 30 | 4M06G8D0/S | 1500 | 4 | 700
+1785	genmac	5001	50	EDIT G41BO	OK(gần dòng model, đủ A+B)	true	true	true	| EDIT G41BO | 44 | 40 | 4M06G8D0/S | 1500 | 4 | 740
+1785	genmac	5001	50	EDIT G51BO	OK-toàn-tệp(không gần model)	true	true	true	| EDIT G51BO | 55 | 50 | 4M06G10D0/S | 1500 | 4 | 1150
+1785	genmac	5001	50	EDIT G61BO	OK(gần dòng model, đủ A+B)	true	true	true	| EDIT G61BO | 69 | 63 | 4M10G4D0/S | 1500 | 4 | 920
+1785	genmac	5001	50	EDIT G81BO	OK-toàn-tệp(không gần model)	true	true	true	| EDIT G81BO | 88 | 80 | 4M10G4D0/S | 1500 | 4 | 1030
+1785	genmac	5001	50	EDIT G100BO	OK(gần dòng model, đủ A+B)	true	true	true	| EDIT G100BO | 110 | 100 | 4M10G110/5 | 1500 | 4 | 1170
+1785	genmac	5001	50	EXPRESS G131BO	MỘT NỬA	true	true	true	| EXPRESS G131BO | 150 | 140 | 6M11G2D0/S | 1500 | 6 | 1650
+1785	genmac	5001	50	EXPRESS G141BO	MỘT NỬA	true	true	true	| EXPRESS G141BO | 150 | 140 | 6M11G4D0/S | 1500 | 6 | 1650
+1785	genmac	5001	50	EXPRESS G151BO	MỘT NỬA	true	true	true	| EXPRESS G151BO | 165 | 150 | 6M11G4D0/S | 1500 | 6 | 1670
+1785	genmac	5001	50	EXPERT G200BO	MỘT NỬA	true	true	true	| EXPERT G200BO | 220 | 200 | 6M16G220/5 | 1500 | 6 | 2350
+1785	genmac	5001	50	EXPERT G225BO	MỘT NỬA	true	true	true	| EXPERT G225BO | 250 | 230 | 6M16G250/5 | 1500 | 6 | 2450
+1785	genmac	5001	50	EXPERT G250BO	MỘT NỬA	true	true	true	| EXPERT G250BO | 275 | 250 | 6M16G275/5 | 1500 | 6 | 2450
+1785	genmac	5001	50	EXPERT G300BO	MỘT NỬA	true	true	true	| EXPERT G300BO | 350 | 320 | 6M16G350/5 | 1500 | 6 | 3920
+1785	genmac	5001	50	EXPERT G350BO	MỘT NỬA	true	true	true	| EXPERT G350BO | 400 | 360 | 6M21G440/5 | 1500 | 6 | 3150
+1785	genmac	5001	50	EXPERT G400BO	OK-toàn-tệp(không gần model)	true	true	true	| EXPERT G400BO | 440 | 400 | 6M21G440/5 | 1500 | 6 | 3250
+1785	genmac	5001	50	EXPERT G450BO	OK(gần dòng model, đủ A+B)	true	true	true	| EXPERT G450BO | 500 | 450 | 6M21G500/5 | 1500 | 6 | 3300
+1785	genmac	5001	50	EXPERT G500BO	OK-toàn-tệp(không gần model)	true	true	true	| EXPERT G500BO | 550 | 500 | 6M21G550/5 | 1500 | 6 | 3400
+1785	genmac	5001	50	EXPERT G600BO	OK(gần dòng model, đủ A+B)	true	true	true	| EXPERT G600BO | 660 | 600 | 6M33G660/5 | 1500 | 6 | 5700
+1785	genmac	5001	50	EXPERT G650BO	OK(gần dòng model, đủ A+B)	true	true	true	| EXPERT G650BO | 715 | 650 | 6M33G715/5 | 1500 | 6 | 5700
+1785	genmac	5001	50	EXPERT G750BO	OK(gần dòng model, đủ A+B)	true	true	true	| EXPERT G750BO | 825 | 750 | 6M33G825/5 | 1500 | 6 | 5900
+1785	genmac	5001	50	ZEUS G800BO	MỘT NỬA	true	true	true	| ZEUS G800BO | 860 | 810 | 12M26G900/5 | 1500 | 12 | 6650
+1785	genmac	5001	50	ROMA G21BS	MỘT NỬA	true	true	true	| ROMA G21BS | 22 | 20 | 4M06G4D0/S | 1500 | 4 | 980
+1785	genmac	5001	50	ROMA G31BS	OK-toàn-tệp(không gần model)	true	true	true	| ROMA G31BS | 33 | 30 | 4M06G8D0/S | 1500 | 4 | 1040
+1785	genmac	5001	50	ROMA G41BS	OK(gần dòng model, đủ A+B)	true	true	true	| ROMA G41BS | 44 | 40 | 4M06G8D0/S | 1500 | 4 | 1090
+1785	genmac	5001	50	ROMA G51BS	MỘT NỬA	true	true	true	| ROMA G51BS | 55 | 50 | 4M06G10D0/S | 1500 | 4 | 1180
+1785	genmac	5001	50	ROMA G61BS	OK(gần dòng model, đủ A+B)	true	true	true	| ROMA G61BS | 69 | 63 | 4M10G4D0/S | 1500 | 4 | 1370
+1785	genmac	5001	50	CHROME G81BS	OK-toàn-tệp(không gần model)	true	true	true	| CHROME G81BS | 88 | 80 | 4M10G4D0/S | 1500 | 4 | 1500
+1785	genmac	5001	50	CHROME G100BS	OK(gần dòng model, đủ A+B)	true	true	true	| CHROME G100BS | 110 | 100 | 4M10G110/5 | 1500 | 4 | 1570
+1785	genmac	5001	50	PYREX G131BS	MỘT NỬA	true	true	true	| PYREX G131BS | 145 | 130 | 6M11G2D0/S | 1500 | 6 | 2190
+1785	genmac	5001	50	PYREX G141BS	MỘT NỬA	true	true	true	| PYREX G141BS | 150 | 140 | 4M10G4D0/S | 1500 | 6 | 2190
+1785	genmac	5001	50	PYREX G151BS	MỘT NỬA	true	true	true	| PYREX G151BS | 165 | 150 | 6M11G4D0/S | 1500 | 6 | 2250
+1785	genmac	5001	50	DIAMOND G200BS	MỘT NỬA	true	true	true	| DIAMOND G200BS | 220 | 200 | 6M16G220/5 | 1500 | 6 | 3100
+1785	genmac	5001	50	DIAMOND G225BS	MỘT NỬA	true	true	true	| DIAMOND G225BS | 250 | 230 | 6M16G250/5 | 1500 | 6 | 3280
+1785	genmac	5001	50	DIAMOND G250BS	MỘT NỬA	true	true	true	| DIAMOND G250BS | 275 | 250 | 6M16G275/5 | 1500 | 6 | 3280
+1785	genmac	5001	50	DIAMOND G300BS	MỘT NỬA	true	true	true	| DIAMOND G300BS | 350 | 320 | 6M16G350/5 | 1500 | 6 | 3700
+1785	genmac	5001	50	APOLLO G350BS	OK-toàn-tệp(không gần model)	true	true	true	| APOLLO G350BS | 400 | 360 | 6M21G440/5 | 1500 | 6 | 4500
+1785	genmac	5001	50	APOLLO G400BS	MỘT NỬA	true	true	true	| APOLLO G400BS | 440 | 400 | 6M21G440/5 | 1500 | 6 | 4600
+1785	genmac	5001	50	APOLLO G450BS	OK(gần dòng model, đủ A+B)	true	true	true	| APOLLO G450BS | 495 | 450 | 6M21G500/5 | 1500 | 6 | 4750
+1785	genmac	5001	50	APOLLO G500BS	MỘT NỬA	true	true	true	| APOLLO G500BS | 550 | 500 | 6M21G550/5 | 1500 | 6 | 4900
+1785	genmac	5001	50	ORION G600BS	OK(gần dòng model, đủ A+B)	true	true	true	| ORION G600BS | 660 | 600 | 6M33G660/5 | 1500 | 6 | 6300
+1785	genmac	5001	50	ORION G650BS	OK(gần dòng model, đủ A+B)	true	true	true	| ORION G650BS | 715 | 650 | 6M33G715/5 | 1500 | 6 | 6300
+1785	genmac	5001	50	ORION G750BS	OK(gần dòng model, đủ A+B)	true	true	true	| ORION G750BS | 825 | 750 | 6M33G825/5 | 1500 | 6 | 6500
+1785	genmac	5001	50	PLATINUM G800BS	MỘT NỬA	true	true	true	| PLATINUM G800BS | 860 | 810 | 12M26G900/5 | 1500 | 12 | 8650
+1785	genmac	5001	50	DIAMOND G308DSS	OK-toàn-tệp(không gần model)	true	true	true	| DIAMOND G308DSS | 340 | 308 | DP086CE | 1500 | 6 | 3510
+1785	genmac	5001	50	APOLLO G450DSS	MỘT NỬA	true	true	true	| APOLLO G450DSS | 500 | 450 | DP158LC | 1500 | 8 | 4650
+1785	genmac	5001	50	APOLLO G500DSS	MỘT NỬA	true	true	true	| APOLLO G500DSS | 550 | 500 | DP158LD | 1500 | 8 | 5000
+1785	genmac	5001	50	ORION G635DSS	MỘT NỬA	true	true	true	| ORION G635DSS | 708 | 640 | DP180LB | 1500 | 10 | 5310
+1785	genmac	5001	50	ORION G750DSS	MỘT NỬA	true	true	true	| ORION G750DSS | 830 | 750 | DP222LC | 1500 | 12 | 5820
+1785	genmac	5001	50	INFINITY G10PS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| INFINITY G10PS-E3 | 10 | 9 | 403D-11G | 1500 | 3 | 508
+1785	genmac	5001	50	INFINITY G13PS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| INFINITY G13PS-E3 | 14 | 13 | 403D-15G | 1500 | 3 | 571
+1785	genmac	5001	50	INFINITY G20PS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| INFINITY G20PS-E3 | 22 | 20 | 404D-22G | 1500 | 4 | 644
+1785	genmac	5001	50	QUEEN G150PS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN G150PS-E3 | 173 | 150 | 1106D-E70TAG3 | 1500 | 6 | 2000
+1785	genmac	5001	50	ALPHA G30IO-E3	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G30IO-E3 | 33 | 30 | R24MSFS01.31A01 | 1500 | 4 | 700
+1785	genmac	5001	50	ALPHA G40IO-E3	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G40IO-E3 | 44 | 40 | R24MSFS01.40A01 | 1500 | 4 | 720
+1785	genmac	5001	50	ALPHA G60IO-E3	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA G60IO-E3 | 66 | 60 | NEF45SM1F | 1500 | 4 | 820
+1785	genmac	5001	50	BETA G80IO-E3	OK(gần dòng model, đủ A+B)	true	true	true	| BETA G80IO-E3 | 90 | 83 | NEF45TE1P | 1500 | 4 | 986
+1785	genmac	5001	50	GAMMA G100IO-E3	OK(gần dòng model, đủ A+B)	true	true	true	| GAMMA G100IO-E3 | 110 | 100 | NEF45TE2P | 1500 | 4 | 1150
+1785	genmac	5001	50	GAMMA G150IO-E3	OK(gần dòng model, đủ A+B)	true	true	true	| GAMMA G150IO-E3 | 167 | 151 | NEF67TE1PV | 1500 | 6 | 1420
+1785	genmac	5001	50	GAMMA G200IO-E3	OK(gần dòng model, đủ A+B)	true	true	true	| GAMMA G200IO-E3 | 220 | 200 | NEF67TE3PV | 1500 | 6 | 1591
+1785	genmac	5001	50	EXPERT G300IO-E3	OK(gần dòng model, đủ A+B)	true	true	true	| EXPERT G300IO-E3 | 330 | 300 | CURSOR87TE1PV | 1500 | 6 | 2780
+1785	genmac	5001	50	EXPERT G400IO-E3	OK(gần dòng model, đủ A+B)	true	true	true	| EXPERT G400IO-E3 | 440 | 400 | CURSOR13TE2F | 1500 | 6 | 3270
+1785	genmac	5001	50	STRONG G30IS-E3	OK(gần dòng model, đủ A+B)	true	true	false	| STRONG G30IS-E3 | 26 | 24 | R24MSFS01.31A01 | 1500 | 4 | 945
+1785	genmac	5001	50	STRONG G40IS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G40IS-E3 | 44 | 40 | R24MSFS01.40A01 | 1500 | 4 | 1045
+1785	genmac	5001	50	STRONG G60IS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G60IS-E3 | 66 | 60 | NEF45SM1F | 1500 | 4 | 1100
+1785	genmac	5001	50	KING G60IS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| KING G60IS-E3 | 66 | 60 | NEF45SM1F | 1500 | 4 | 1285
+1785	genmac	5001	50	KING G80IS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| KING G80IS-E3 | 90 | 83 | NEF45TE1P | 1500 | 4 | 1450
+1785	genmac	5001	50	QUEEN G80IS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN G80IS-E3 | 90 | 83 | NEF45TE1P | 1500 | 4 | 1400
+1785	genmac	5001	50	QUEEN G100IS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN G100IS-E3 | 110 | 100 | NEF45TE2P | 1500 | 4 | 1500
+1785	genmac	5001	50	QUEEN G150IS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN G150IS-E3 | 167 | 151 | NEF67TE1PV | 1500 | 6 | 1922
+1785	genmac	5001	50	QUEEN G200IS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN G200IS-E3 | 220 | 200 | NEF67TE3PV | 1500 | 6 | 2100
+1785	genmac	5001	50	DIAMOND G300IS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| DIAMOND G300IS-E3 | 334 | 302 | CURSOR87TE1PV | 1500 | 6 | 3530
+1785	genmac	5001	50	APOLLO G400IS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| APOLLO G400IS-E3 | 441 | 400 | CURSOR13TE2F | 1500 | 6 | 4690
+1785	genmac	5001	50	INFINITY G20YS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| INFINITY G20YS-E3 | 20 | 18 | 4TNV88-BIECS | 1500 | 4 | 618
+1785	genmac	5001	50	STRONG G30YS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G30YS-E3 | 33 | 30 | 4TNV98-IGECS | 1500 | 4 | 874
+1785	genmac	5001	50	STRONG G35YS-E3	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG G35YS-E3 | 38 | 34 | 4TNV98-IGECS | 1500 | 4 | 910
+1785	genmac	5002	60	DUPLEX GU17PO	OK(gần dòng model, đủ A+B)	true	true	true	| DUPLEX GU17PO | 12 | 15 | 13 | 17 | 403A-15G1 | 3 | 380
+1785	genmac	5002	60	DUPLEX GU20PO	OK(gần dòng model, đủ A+B)	true	true	true	| DUPLEX GU20PO | 14 | 18 | 16 | 20 | 403A-15G2 | 3 | 390
+1785	genmac	5002	60	DUPLEX GU22PO	OK(gần dòng model, đủ A+B)	true	true	false	| DUPLEX GU22PO | 14 | 18 | 16 | 20 | 403A-15G2 | 3 | 390
+1785	genmac	5002	60	DUPLEX GU25PO	OK(gần dòng model, đủ A+B)	true	true	true	| DUPLEX GU25PO | 19 | 24 | 21 | 26 | 404A-22G1 | 4 | 430
+1785	genmac	5002	60	ALPHA GU40PO	OK(gần dòng model, đủ A+B)	true	true	false	| ALPHA GU40PO | 28 | 35 | 31 | 38 | 1103A-33G | 3 | 640
+1785	genmac	5002	60	ALPHA GU50PO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA GU50PO | 43 | 53 | 47 | 59 | 1103A-33TG1 | 3 | 705
+1785	genmac	5002	60	ALPHA GU80PO	OK(gần dòng model, đủ A+B)	true	true	false	| ALPHA GU80PO | 55 | 68 | 60 | 75 | 1103A-33TG2 | 3 | 877
+1785	genmac	5002	60	ALPHA GU100PO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA GU100PO | 73 | 91 | 80 | 100 | 1104A-44TG2 | 4 | 880
+1785	genmac	5002	60	BETA GU100PO	OK(gần dòng model, đủ A+B)	true	true	true	| BETA GU100PO | 73 | 91 | 80 | 100 | 1104A-44TG2 | 4 | 1051
+1785	genmac	5002	60	GAMMA GU130PO	OK(gần dòng model, đủ A+B)	true	true	false	| GAMMA GU130PO | 93 | 117 | 103 | 128 | 1104C-44TAG2 | 4 | 1330
+1785	genmac	5002	60	GAMMA GU150PO	OK(gần dòng model, đủ A+B)	true	true	true	| GAMMA GU150PO | 122 | 152 | 135 | 169 | 1106A-70TG1 | 6 | 1364
+1785	genmac	5002	60	GAMMA GU200PO	OK(gần dòng model, đủ A+B)	true	true	false	| GAMMA GU200PO | 135 | 169 | 150 | 188 | 1106A-70TAG2 | 6 | 1370
+1785	genmac	5002	60	GAMMA GU230PO	OK(gần dòng model, đủ A+B)	true	true	false	| GAMMA GU230PO | 158 | 197 | 175 | 219 | 1106A-70TAG3 | 6 | 1760
+1785	genmac	5002	60	GAMMA GU250PO	OK(gần dòng model, đủ A+B)	true	true	true	| GAMMA GU250PO | 180 | 225 | 200 | 250 | 1206A-E70TTAG3 | 6 | 1850
+1785	genmac	5002	60	EXPERT GU375PO	OK(gần dòng model, đủ A+B)	true	true	true	| EXPERT GU375PO | 270 | 338 | 300 | 375 | 1506A-E88TAG5 | 6 | 2810
+1785	genmac	5002	60	EXPERT GU450PO	OK(gần dòng model, đủ A+B)	true	true	false	| EXPERT GU450PO | 320 | 400 | 350 | 438 | 2206A-E13TAG2 | 6 | 3340
+1785	genmac	5002	60	EXPERT GU500PO-ESE	OK(gần dòng model, đủ A+B)	true	true	true	| EXPERT GU500PO-ESE | 350 | 438 | 400 | 500 | 2206D-E13TAG3 | 6 | 3470
+1785	genmac	5002	60	EXPERT GU550PO	OK(gần dòng model, đủ A+B)	true	true	false	| EXPERT GU550PO | 400 | 500 | 450 | 563 | 2506A-E15TAG1 | 6 | 4000
+1785	genmac	5002	60	EXPERT GU600PO-ESE	OK(gần dòng model, đủ A+B)	true	true	true	| EXPERT GU600PO-ESE | 455 | 569 | 500 | 625 | 2506C-E15TAG3 | 6 | 5000
+1785	genmac	5002	60	EXPERT GU700PO-ESE	OK(gần dòng model, đủ A+B)	true	true	false	| EXPERT GU700PO-ESE | 500 | 625 | 550 | 687 | 2506C-E15TAG4 | 6 | 4280
+1785	genmac	5002	60	ZEUS GU826PO	OK(gần dòng model, đủ A+B)	true	true	false	| ZEUS GU826PO | 600 | 750 | 660 | 825 | 4006-23TAG2A | 6 | 6040
+1785	genmac	5002	60	ZEUS GU951PO	OK(gần dòng model, đủ A+B)	true	true	false	| ZEUS GU951PO | 675 | 844 | 750 | 938 | 4006-23TAG3A | 6 | 6230
+1785	genmac	5002	60	INFINITY GU17PS	OK-toàn-tệp(không gần model)	true	true	true	| INFINITY GU17PS | 12 | 15 | 13 | 17 | 403A-15G1 | 3 | 500
+1785	genmac	5002	60	DYNAMIC GU17PS	OK-toàn-tệp(không gần model)	true	true	true	| DYNAMIC GU17PS | 12 | 15 | 13 | 17 | 403A-15G1 | 3 | 550
+1785	genmac	5002	60	INFINITY GU20PS	OK(gần dòng model, đủ A+B)	true	true	true	| INFINITY GU20PS | 14 | 18 | 16 | 20 | 403A-15G2 | 3 | 600
+1785	genmac	5002	60	DYNAMIC GU20PS	OK(gần dòng model, đủ A+B)	true	true	true	| DYNAMIC GU20PS | 14 | 18 | 16 | 20 | 403A-15G2 | 3 | 617
+1785	genmac	5002	60	INFINITY GU22PS	OK(gần dòng model, đủ A+B)	true	true	false	| INFINITY GU22PS | 14 | 18 | 16 | 20 | 403A-15G2 | 3 | 600
+1785	genmac	5002	60	DYNAMIC GU22PS	OK(gần dòng model, đủ A+B)	true	true	false	| DYNAMIC GU22PS | 14 | 18 | 16 | 20 | 403A-15G2 | 3 | 617
+1785	genmac	5002	60	INFINITY GU25PS	OK(gần dòng model, đủ A+B)	true	true	true	| INFINITY GU25PS | 19 | 24 | 21 | 26 | 404A-22G1 | 4 | 655
+1785	genmac	5002	60	DYNAMIC GU25PS	OK(gần dòng model, đủ A+B)	true	true	true	| DYNAMIC GU25PS | 19 | 24 | 21 | 26 | 404A-22G1 | 4 | 687
+1785	genmac	5002	60	STRONG GU25PS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG GU25PS | 19 | 24 | 21 | 26 | 404A-22G1 | 4 | 780
+1785	genmac	5002	60	STRONG GU40PS	OK-toàn-tệp(không gần model)	true	true	false	| STRONG GU40PS | 28 | 35 | 31 | 38 | 1103A-33G | 3 | 933
+1785	genmac	5002	60	STRONG GU50PS	OK-toàn-tệp(không gần model)	true	true	true	| STRONG GU50PS | 43 | 53 | 47 | 59 | 1103A-33TG1 | 3 | 1026
+1785	genmac	5002	60	STRONG GU80PS	OK-toàn-tệp(không gần model)	true	false	false	| STRONG GU80PS | 55 | 68 | 60 | 75 | 1103A-33TG2 | 3 | 1083
+1785	genmac	5002	60	KING GU80PS	OK-toàn-tệp(không gần model)	true	false	false	| KING GU80PS | 55 | 68 | 60 | 75 | 1103A-33TG2 | 3 | 1283
+1785	genmac	5002	60	KING GU100PS	OK-toàn-tệp(không gần model)	true	false	true	| KING GU100PS | 73 | 91 | 80 | 100 | 1104A-44TG2 | 4 | 1350
+1785	genmac	5002	60	KING GU130PS	OK-toàn-tệp(không gần model)	true	false	false	| KING GU130PS | 93 | 117 | 103 | 128 | 1104C-44TAG2 | 4 | 1350
+1785	genmac	5002	60	QUEEN GU130PS	OK-toàn-tệp(không gần model)	true	false	false	| QUEEN GU130PS | 93 | 117 | 103 | 128 | 1104C-44TAG2 | 4 | 1621
+1785	genmac	5002	60	QUEEN GU150PS	OK-toàn-tệp(không gần model)	true	false	true	| QUEEN GU150PS | 122 | 152 | 135 | 169 | 1106A-70TG1 | 6 | 1880
+1785	genmac	5002	60	QUEEN GU200PS	OK-toàn-tệp(không gần model)	true	false	false	| QUEEN GU200PS | 135 | 169 | 150 | 188 | 1106A-70TAG2 | 6 | 1900
+1785	genmac	5002	60	QUEEN GU230PS	OK-toàn-tệp(không gần model)	true	false	false	| QUEEN GU230PS | 158 | 197 | 175 | 219 | 1106A-70TAG3 | 6 | 2000
+1785	genmac	5002	60	DIAMOND GU250PS	OK-toàn-tệp(không gần model)	true	false	true	| DIAMOND GU250PS | 180 | 225 | 200 | 250 | 1206A-E70TTAG3 | 6 | 3060
+1785	genmac	5002	60	DIAMOND GU375PS	OK-toàn-tệp(không gần model)	true	false	true	| DIAMOND GU375PS | 270 | 338 | 300 | 375 | 1506A-E88TAG5 | 6 | 3370
+1785	genmac	5002	60	APOLLO GU450PS	OK-toàn-tệp(không gần model)	true	false	false	| APOLLO GU450PS | 320 | 400 | 350 | 438 | 2206A-E13TAG2 | 6 | 4660
+1785	genmac	5002	60	APOLLO GU500PS-ESE	OK-toàn-tệp(không gần model)	true	false	true	| APOLLO GU500PS-ESE | 350 | 438 | 400 | 500 | 2206D-E13TAG3 | 6 | 4790
+1785	genmac	5002	60	APOLLO GU550PS	OK-toàn-tệp(không gần model)	true	false	false	| APOLLO GU550PS | 400 | 500 | 450 | 563 | 2506A-E15TAG1 | 6 | 5140
+1785	genmac	5002	60	ORION GU600PS-ESE	OK-toàn-tệp(không gần model)	true	false	true	| ORION GU600PS-ESE | 455 | 569 | 500 | 625 | 2506C-E15TAG3 | 6 | 5840
+1785	genmac	5002	60	ORION GU700PS-ESE	OK-toàn-tệp(không gần model)	true	false	false	| ORION GU700PS-ESE | 500 | 625 | 550 | 687 | 2506C-E15TAG4 | 6 | 6150
+1785	genmac	5002	60	EXTREME GU826PS	OK-toàn-tệp(không gần model)	true	false	false	| EXTREME GU826PS | 600 | 750 | 660 | 825 | 4006-23TAG2A | 6 | 9100
+1785	genmac	5002	60	EXTREME GU951PS	OK-toàn-tệp(không gần model)	true	false	false	| EXTREME GU951PS | 675 | 844 | 750 | 938 | 4006-23TAG3A | 6 | 8680
+1785	genmac	5002	60	ALPHA GU40IO	KHÔNG KHỚP	true	false	false	| ALPHA GU40IO | 27 | 33 | 29 | 37 | S8000 AM1 | 4 | 640
+1785	genmac	5002	60	ALPHA GU50IO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA GU50IO | 40 | 50 | 44 | 55 | NEF45AM1A | 4 | 705
+1785	genmac	5002	60	ALPHA GU80IO	OK(gần dòng model, đủ A+B)	true	true	false	| ALPHA GU80IO | 53 | 66 | 59 | 73 | NEF45SM1A | 4 | 801
+1785	genmac	5002	60	BETA GU80IO	OK(gần dòng model, đủ A+B)	true	true	false	| BETA GU80IO | 53 | 66 | 59 | 73 | NEF45SM1A | 4 | 1080
+1785	genmac	5002	60	BETA GU100IO	OK(gần dòng model, đủ A+B)	true	true	true	| BETA GU100IO | 78 | 98 | 87 | 109 | NEF45SM3 | 4 | 1161
+1785	genmac	5002	60	GAMMA GU130IO	OK(gần dòng model, đủ A+B)	true	true	false	| GAMMA GU130IO | 91 | 113 | 100 | 125 | NEF45TM2A | 4 | 1110
+1785	genmac	5002	60	GAMMA GU140IO	OK(gần dòng model, đủ A+B)	true	true	false	| GAMMA GU140IO | 100 | 125 | 110 | 138 | NEF45TM3 | 4 | 1110
+1785	genmac	5002	60	GAMMA GU150IO	OK(gần dòng model, đủ A+B)	true	true	true	| GAMMA GU150IO | 116 | 145 | 128 | 160 | NEF67SM1 | 6 | 1364
+1785	genmac	5002	60	GAMMA GU200IO	OK(gần dòng model, đủ A+B)	true	true	true	| GAMMA GU200IO | 156 | 196 | 172 | 215 | NEF67TM4 | 6 | 1380
+1785	genmac	5002	60	GAMMA GU237IO	OK(gần dòng model, đủ A+B)	true	true	true	| GAMMA GU237IO | 172 | 215 | 189 | 237 | NEF67TM7 | 6 | 1437
+1785	genmac	5002	60	GAMMA RGU300IO	OK(gần dòng model, đủ A+B)	true	true	false	| GAMMA RGU300IO | 214 | 267 | 235 | 294 | NEF67TE8P | 6 | 1830
+1785	genmac	5002	60	EXPERT GU375IO	OK(gần dòng model, đủ A+B)	true	true	true	| EXPERT GU375IO | 282 | 352 | 306 | 383 | CURSOR87TE4 | 6 | 2800
+1785	genmac	5002	60	EXPERT GU400IO	OK(gần dòng model, đủ A+B)	true	true	true	| EXPERT GU400IO | 307 | 384 | 338 | 423 | CURSOR13TE2A | 6 | 3140
+1785	genmac	5002	60	EXPERT GU450IO	OK(gần dòng model, đủ A+B)	true	true	true	| EXPERT GU450IO | 336 | 420 | 372 | 465 | CURSOR13TE3A | 6 | 3270
+1785	genmac	5002	60	EXPERT GU700IO	OK(gần dòng model, đủ A+B)	true	true	false	| EXPERT GU700IO | 492 | 615 | 543 | 679 | CURSOR16TE1W | 6 | 3970
+1785	genmac	5002	60	STRONG GU50IS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG GU50IS | 40 | 50 | 44 | 55 | NEF45AM1A | 4 | 1247
+1785	genmac	5002	60	KING GU80IS	OK(gần dòng model, đủ A+B)	true	true	false	| KING GU80IS | 53 | 66 | 59 | 73 | NEF45SM1A | 4 | 1256
+1785	genmac	5002	60	KING GU100IS	OK(gần dòng model, đủ A+B)	true	true	true	| KING GU100IS | 78 | 98 | 87 | 109 | NEF45SM3 | 4 | 1412
+1785	genmac	5002	60	KING GU130IS	OK(gần dòng model, đủ A+B)	true	true	false	| KING GU130IS | 91 | 113 | 100 | 125 | NEF45TM2A | 4 | 1404
+1785	genmac	5002	60	QUEEN GU130IS	OK(gần dòng model, đủ A+B)	true	true	false	| QUEEN GU130IS | 91 | 113 | 100 | 125 | NEF45TM2A | 4 | 1685
+1785	genmac	5002	60	QUEEN GU140IS	OK(gần dòng model, đủ A+B)	true	true	false	| QUEEN GU140IS | 100 | 125 | 110 | 138 | NEF45TM3 | 4 | 1700
+1785	genmac	5002	60	QUEEN GU150IS	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN GU150IS | 116 | 145 | 128 | 160 | NEF67SM1 | 6 | 1719
+1785	genmac	5002	60	QUEEN GU200IS	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN GU200IS | 156 | 196 | 172 | 215 | NEF67TM4 | 6 | 1876
+1785	genmac	5002	60	QUEEN GU237IS	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN GU237IS | 172 | 215 | 189 | 237 | NEF67TM7 | 6 | 2000
+1785	genmac	5002	60	DIAMOND RGU300IS	OK(gần dòng model, đủ A+B)	true	true	false	| DIAMOND RGU300IS | 214 | 267 | 235 | 294 | NEF67TE8P | 6 | 2790
+1785	genmac	5002	60	DIAMOND RGU375IS	OK(gần dòng model, đủ A+B)	true	true	true	| DIAMOND RGU375IS | 282 | 352 | 306 | 383 | CURSOR87TE4 | 6 | 3610
+1785	genmac	5002	60	APOLLO GU400IS	OK(gần dòng model, đủ A+B)	true	true	true	| APOLLO GU400IS | 307 | 384 | 338 | 423 | CURSOR13TE2A | 6 | 4500
+1785	genmac	5002	60	APOLLO GU450IS	OK(gần dòng model, đủ A+B)	true	true	true	| APOLLO GU450IS | 336 | 420 | 372 | 465 | CURSOR13TE3A | 6 | 4690
+1785	genmac	5002	60	ORION GU700IS	OK(gần dòng model, đủ A+B)	true	true	false	| ORION GU700IS | 492 | 615 | 543 | 679 | CURSOR16TE1W | 6 | 6350
+1785	genmac	5002	60	ALPHA GU40JO	OK(gần dòng model, đủ A+B)	true	true	false	| ALPHA GU40JO | 28 | 35 | 31 | 39 | 3029DFU20 | 3 | 640
+1785	genmac	5002	60	ALPHA GU50JO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA GU50JO | 37 | 46 | 41 | 51 | 3029TFU20 | 3 | 705
+1785	genmac	5002	60	ALPHA GU78JO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA GU78JO | 56 | 70 | 62 | 78 | 3029HFU20 | 3 | 1080
+1785	genmac	5002	60	BETA GU100JO	OK(gần dòng model, đủ A+B)	true	true	true	| BETA GU100JO | 74 | 93 | 81 | 101 | 4045TFU20 | 4 | 1161
+1785	genmac	5002	60	GAMMA GU125JO	OK(gần dòng model, đủ A+B)	true	true	false	| GAMMA GU125JO | 89 | 111 | 99 | 124 | 4045HFU20 | 4 | 1330
+1785	genmac	5002	60	GAMMA GU148JO	OK(gần dòng model, đủ A+B)	true	true	true	| GAMMA GU148JO | 107 | 134 | 118 | 148 | 4045HFU20 | 6 | 1382
+1785	genmac	5002	60	GAMMA GU200JO	OK(gần dòng model, đủ A+B)	true	true	false	| GAMMA GU200JO | 143 | 179 | 157 | 197 | 6068HFU20 | 6 | 1468
+1785	genmac	5002	60	GAMMA GU230JO	OK(gần dòng model, đủ A+B)	true	true	false	| GAMMA GU230JO | 164 | 205 | 182 | 227 | 6068HFU20 | 6 | 1600
+1785	genmac	5002	60	STRONG GU40JS	OK(gần dòng model, đủ A+B)	true	true	false	| STRONG GU40JS | 28 | 35 | 31 | 39 | 3029DFU20 | 3 | 1076
+1785	genmac	5002	60	STRONG GU50JS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG GU50JS | 37 | 46 | 41 | 51 | 3029TFU20 | 3 | 1247
+1785	genmac	5002	60	KING GU78JO	OK(gần dòng model, đủ A+B)	true	true	true	| KING GU78JO | 56 | 70 | 62 | 78 | 3029HFU20 | 3 | 1390
+1785	genmac	5002	60	KING GU100JS	OK(gần dòng model, đủ A+B)	true	true	true	| KING GU100JS | 74 | 93 | 81 | 101 | 4045TFU20 | 4 | 1448
+1785	genmac	5002	60	QUEEN GU125JS	OK(gần dòng model, đủ A+B)	true	true	false	| QUEEN GU125JS | 89 | 111 | 99 | 124 | 4045HFU20 | 4 | 1685
+1785	genmac	5002	60	QUEEN GU148JS	OK(gần dòng model, đủ A+B)	true	true	true	| QUEEN GU148JS | 107 | 134 | 118 | 148 | 4045HFU20 | 6 | 1821
+1785	genmac	5002	60	QUEEN GU200JS	OK(gần dòng model, đủ A+B)	true	true	false	| QUEEN GU200JS | 143 | 179 | 157 | 197 | 6068HFU20 | 6 | 1850
+1785	genmac	5002	60	DUPLEX GU25DO	OK(gần dòng model, đủ A+B)	true	true	true	| DUPLEX GU25DO | 19 | 24 | 20 | 25 | F3M2011 | 3 | 430
+1785	genmac	5002	60	ALPHA GU40DO	OK(gần dòng model, đủ A+B)	true	true	false	| ALPHA GU40DO | 29 | 36 | 30 | 38 | F4M2011 | 4 | 640
+1785	genmac	5002	60	ALPHA GU50DO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA GU50DO | 38 | 48 | 40 | 50 | BF4M2011 | 4 | 705
+1785	genmac	5002	60	BETA GU80DO	OK(gần dòng model, đủ A+B)	true	true	false	| BETA GU80DO | 53 | 66 | 56 | 70 | BF4M2011C | 4 | 1080
+1785	genmac	5002	60	GAMMA GU100DO	OK(gần dòng model, đủ A+B)	true	true	false	| GAMMA GU100DO | 65 | 81 | 74 | 92 | BF4M2012C | 4 | 1161
+1785	genmac	5002	60	GAMMA GU130DO	OK(gần dòng model, đủ A+B)	true	true	false	| GAMMA GU130DO | 89 | 111 | 94 | 117 | BF4M1013EC | 4 | 1330
+1785	genmac	5002	60	GAMMA GU150DO	OK(gần dòng model, đủ A+B)	true	true	false	| GAMMA GU150DO | 108 | 135 | 114 | 143 | BF4M1013FC | 4 | 1364
+1785	genmac	5002	60	DYNAMIC GU25DS	OK(gần dòng model, đủ A+B)	true	true	true	| DYNAMIC GU25DS | 19 | 24 | 20 | 25 | F3M2011 | 3 | 650
+1785	genmac	5002	60	STRONG GU40DS	OK(gần dòng model, đủ A+B)	true	true	false	| STRONG GU40DS | 29 | 36 | 30 | 38 | F4M2011 | 4 | 1076
+1785	genmac	5002	60	STRONG GU50DS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG GU50DS | 38 | 48 | 40 | 50 | BF4M2011 | 4 | 1247
+1785	genmac	5002	60	KING GU80DS	OK(gần dòng model, đủ A+B)	true	true	false	| KING GU80DS | 53 | 66 | 56 | 70 | BF4M2011C | 4 | 1390
+1785	genmac	5002	60	QUEEN GU100DS	OK(gần dòng model, đủ A+B)	true	true	false	| QUEEN GU100DS | 65 | 81 | 74 | 92 | BF4M2012C | 4 | 1500
+1785	genmac	5002	60	QUEEN GU130DS	OK(gần dòng model, đủ A+B)	true	true	false	| QUEEN GU130DS | 89 | 111 | 94 | 117 | BF4M1013EC | 4 | 1685
+1785	genmac	5002	60	QUEEN GU150DS	OK(gần dòng model, đủ A+B)	true	true	false	| QUEEN GU150DS | 108 | 135 | 114 | 143 | BF4M1013FC | 4 | 1719
+1785	genmac	5002	60	DIAMOND GU300VS	OK(gần dòng model, đủ A+B)	true	true	false	| DIAMOND GU300VS | 204 | 255 | 224 | 281 | TAD841GE | 6 | 3160
+1785	genmac	5002	60	DIAMOND GU350VS	OK(gần dòng model, đủ A+B)	true	true	false	| DIAMOND GU350VS | 312 | 390 | 343 | 429 | TAD843GE | 6 | 3200
+1785	genmac	5002	60	APOLLO GU450VS	OK(gần dòng model, đủ A+B)	true	true	true	| APOLLO GU450VS | 330 | 413 | 363 | 453 | TAD1342GE | 6 | 4610
+1785	genmac	5002	60	APOLLO GU500VS	OK(gần dòng model, đủ A+B)	true	true	true	| APOLLO GU500VS | 372 | 466 | 409 | 512 | TAD1344GE | 6 | 4740
+1785	genmac	5002	60	ORION GU650VS	OK(gần dòng model, đủ A+B)	true	true	true	| ORION GU650VS | 462 | 577 | 520 | 650 | TAD1641GE | 6 | 5600
+1785	genmac	5002	60	ORION GU700VS	OK(gần dòng model, đủ A+B)	true	true	true	| ORION GU700VS | 510 | 637 | 560 | 701 | TAD1642GE | 6 | 6000
+1785	genmac	5002	60	ORION RGU800VS	OK(gần dòng model, đủ A+B)	true	true	true	| ORION RGU800VS | 582 | 727 | 640 | 800 | TWD1645GE | 6 | 6350
+1785	genmac	5002	60	DUPLEX GU18YO	OK(gần dòng model, đủ A+B)	true	true	true	| DUPLEX GU18YO | 13 | 17 | 15 | 18 | 3TNV88-GMG | 3 | 380
+1785	genmac	5002	60	DUPLEX GU24YO	OK(gần dòng model, đủ A+B)	true	true	true	| DUPLEX GU24YO | 18 | 22 | 19 | 24 | 4TNV88-GMG | 4 | 430
+1785	genmac	5002	60	ALPHA GU40YO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA GU40YO | 29 | 36 | 32 | 40 | 4TNV98-GECS | 4 | 618
+1785	genmac	5002	60	ALPHA GU47YO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA GU47YO | 34 | 42 | 38 | 47 | 4TNV98-GECS | 4 | 618
+1785	genmac	5002	60	ALPHA GU58YO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA GU58YO | 42 | 53 | 47 | 58 | 4TNV98T-GECS | 4 | 705
+1785	genmac	5002	60	INFINITY GU18YS	OK(gần dòng model, đủ A+B)	true	true	true	| INFINITY GU18YS | 13 | 17 | 15 | 18 | 3TNV88-GMG | 3 | 600
+1785	genmac	5002	60	DYNAMIC GU18YS	OK(gần dòng model, đủ A+B)	true	true	true	| DYNAMIC GU18YS | 13 | 17 | 15 | 18 | 3TNV88-GMG | 3 | 600
+1785	genmac	5002	60	INFINITY GU24YS	OK(gần dòng model, đủ A+B)	true	true	true	| INFINITY GU24YS | 18 | 22 | 19 | 24 | 4TNV88-GMG | 4 | 650
+1785	genmac	5002	60	DYNAMIC GU24YS	OK(gần dòng model, đủ A+B)	true	true	true	| DYNAMIC GU24YS | 18 | 22 | 19 | 24 | 4TNV88-GMG | 4 | 650
+1785	genmac	5002	60	STRONG GU40YS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG GU40YS | 29 | 36 | 32 | 40 | 4TNV98-GECS | 4 | 910
+1785	genmac	5002	60	STRONG GU47YS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG GU47YS | 34 | 42 | 38 | 47 | 4TNV98-GECS | 4 | 910
+1785	genmac	5002	60	STRONG GU58YS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG GU58YS | 42 | 53 | 47 | 58 | 4TNV98T-GECS | 4 | 931
+1785	genmac	5002	60	DUPLEX GU14KO	OK(gần dòng model, đủ A+B)	true	true	true	| DUPLEX GU14KO | 10 | 13 | 12 | 14 | KDW1404 | 4 | 230
+1785	genmac	5002	60	DUPLEX GU25KO	OK(gần dòng model, đủ A+B)	true	true	false	| DUPLEX GU25KO | 17 | 21 | 19 | 23 | KDI1903M | 3 | 380
+1785	genmac	5002	60	DUPLEX GU30KO	OK(gần dòng model, đủ A+B)	true	true	true	| DUPLEX GU30KO | 24 | 30 | 26 | 33 | KDI2504M | 4 | 470
+1785	genmac	5002	60	ALPHA GU40KO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA GU40KO | 29 | 36 | 32 | 40 | KDI2504TM | 4 | 640
+1785	genmac	5002	60	ALPHA GU50KO	OK(gần dòng model, đủ A+B)	true	true	true	| ALPHA GU50KO | 38 | 47 | 41 | 52 | KDI2504TCR | 4 | 705
+1785	genmac	5002	60	INFINITY GU14KS	OK(gần dòng model, đủ A+B)	true	true	true	| INFINITY GU14KS | 10 | 13 | 12 | 14 | KDW1404 | 4 | 530
+1785	genmac	5002	60	DYNAMIC GU14KS	OK(gần dòng model, đủ A+B)	true	true	true	| DYNAMIC GU14KS | 10 | 13 | 12 | 14 | KDW1404 | 4 | 530
+1785	genmac	5002	60	INFINITY GU25KS	OK(gần dòng model, đủ A+B)	true	true	false	| INFINITY GU25KS | 17 | 21 | 19 | 23 | KDI1903M | 3 | 678
+1785	genmac	5002	60	DYNAMIC GU25KS	OK(gần dòng model, đủ A+B)	true	true	false	| DYNAMIC GU25KS | 17 | 21 | 19 | 23 | KDI1903M | 3 | 678
+1785	genmac	5002	60	INFINITY GU30KS	OK(gần dòng model, đủ A+B)	true	true	true	| INFINITY GU30KS | 24 | 30 | 26 | 33 | KDI2504M | 4 | 686
+1785	genmac	5002	60	DYNAMIC GU30KS	OK(gần dòng model, đủ A+B)	true	true	true	| DYNAMIC GU30KS | 24 | 30 | 26 | 33 | KDI2504M | 4 | 686
+1785	genmac	5002	60	STRONG GU40KS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG GU40KS | 29 | 36 | 32 | 40 | KDI2504TM | 4 | 1076
+1785	genmac	5002	60	STRONG GU50KS	OK(gần dòng model, đủ A+B)	true	true	true	| STRONG GU50KS | 38 | 47 | 41 | 52 | KDI2504TCR | 4 | 1100
+1789	tide-power	5001	50	FB-20C	layout-công-suất: không thấy dòng	true	-	true	| FB-20C | 16 | 20 | 18 | 22 | 4B3.9-G11 | 4L/NA | DSE4520
+1789	tide-power	5001	50	FB27-C1	layout-công-suất: không thấy dòng	true	-	true	| FB27-C1 | 22 | 27 | 24 | 30 | 4B3.9-G1 | 4L/NA | DSE4520
+1789	tide-power	5001	50	FB27-C2	layout-công-suất: không thấy dòng	true	-	true	| FB27-C2 | 22 | 27 | 24 | 30 | 4B3.9-G2 | 4L/NA | DSE4520
+1789	tide-power	5001	50	FB30-C	layout-công-suất: không thấy dòng	true	-	true	| FB30-C | 24 | 30 | 26 | 33 | 4B3.9-G12 | 4L/NA | DSE4520
+1789	tide-power	5001	50	FB40-C1	layout-công-suất: không thấy dòng	true	-	true	| FB40-C1 | 32 | 40 | 36 | 45 | 4BT3.9-G1 | 4L/NA | DSE4520
+1789	tide-power	5001	50	FB40-C2	layout-công-suất: không thấy dòng	true	-	true	| FB40-C2 | 32 | 40 | 36 | 45 | 4BT3.9-G2 | 4L/TC | DSE4520
+1789	tide-power	5001	50	FB56-C	layout-công-suất: không thấy dòng	true	-	true	| FB56-C | 45 | 56 | 50 | 63 | 4BTA3.9-G2 | 4L/TCW | DSE4520
+1789	tide-power	5001	50	FB65-C	layout-công-suất: không thấy dòng	true	-	true	| FB65-C | 52 | 65 | 56 | 70 | 4BTA3.9-G2/1 | 4L/TCW | DSE4520
+1789	tide-power	5001	50	FB80-C1	layout-công-suất: không thấy dòng	true	-	true	| FB80-C1 | 64 | 80 | 70 | 88 | 4BTA3.9-G11 | 4L/TCW | DSE4520
+1789	tide-power	5001	50	FB95-C	layout-công-suất: không thấy dòng	true	-	true	| FB95-C | 76 | 95 | 84 | 105 | 4BTA3.9-G13 | 4L/TCW | DSE4520
+1789	tide-power	5001	50	FB100-C1	layout-công-suất: không thấy dòng	true	-	true	| FB100-C1 | 80 | 100 | 88 | 110 | 6BT5.9-G1 | 6L/TC | DSE4520
+1789	tide-power	5001	50	FB100-C2	layout-công-suất: không thấy dòng	true	-	true	| FB100-C2 | 80 | 100 | 88 | 110 | 6BT5.9-G2 | 6L/TC | DSE4520
+1789	tide-power	5001	50	FB105-C	layout-công-suất: không thấy dòng	true	-	true	| FB105-C | 84 | 105 | 92 | 115 | 6BT5.9-G2/1 | 6L/TC | DSE4520
+1789	tide-power	5001	50	FB125-C1	layout-công-suất: không thấy dòng	true	-	true	| FB125-C1 | 92 | 115 | 100 | 125 | 6BTA5.9-G2 | 6L/TCW | DSE4520
+1789	tide-power	5001	50	FB135-C	layout-công-suất: không thấy dòng	true	-	true	| FB135-C | 108 | 135 | 120 | 150 | 6BTAA5.9-G2 | 6L/TCA | DSE4520
+1789	tide-power	5001	50	FB150-C1	layout-công-suất: không thấy dòng	true	-	true	| FB150-C1 | 120 | 150 | 132 | 165 | 6BTAA5.9-G12 | 6L/TCA | DSE4520
+1789	tide-power	5001	50	FB180-C1	layout-công-suất: không thấy dòng	true	-	true	| FB180-C1 | 144 | 180 | 160 | 200 | 6CTA8.3-G1 | 6L/TCW | DSE4520
+1789	tide-power	5001	50	FB180-C2	layout-công-suất: không thấy dòng	true	-	true	| FB180-C2 | 144 | 180 | 160 | 200 | 6CTA8.3-G2 | 6L/TCW | DSE4520
+1789	tide-power	5001	50	FB200-C1	layout-công-suất: không thấy dòng	true	-	true	| FB200-C1 | 160 | 200 | 176 | 220 | 6CTAA8.3-G2 | 6L/TCA | DSE4520
+1789	tide-power	5001	50	FB250-C1	layout-công-suất: không thấy dòng	true	-	true	| FB250-C1 | 200 | 250 | 220 | 275 | 6LTAA8.9-G2 | 6L/TCA | DSE4520
+1789	tide-power	5001	50	FB270-C	layout-công-suất: không thấy dòng	true	-	true	| FB270-C | 216 | 270 | 240 | 300 | 6LTAA9.5-G3 | 6L/TCA | DSE4520
+1789	tide-power	5001	50	FB320-C	layout-công-suất: không thấy dòng	true	-	true	| FB320-C | 256 | 320 | 280 | 350 | 6LTAA9.5-G1 | 6L/TCA | DSE4520
+1789	tide-power	5001	50	FB388-C	layout-công-suất: không thấy dòng	true	-	true	| FB388-C | 310 | 388 | 340 | 425 | 6ZTAA13-G3 | 6L/TCA | DSE4520
+1789	tide-power	5001	50	FB438-C1	layout-công-suất: không thấy dòng	true	-	true	| FB438-C1 | 350 | 438 | 380 | 475 | 6ZTAA13-G2 | 6L/TCA | DSE4520
+1789	tide-power	5001	50	FB450-C1	layout-công-suất: không thấy dòng	true	-	true	| FB450-C1 | 360 | 450 | 390 | 488 | 6ZTAA13-G4 | 6L/TCA | DSE4520
+1789	tide-power	5001	50	FB313-C3	layout-công-suất: không thấy dòng	true	-	true	| FB313-C3 | 250 | 313 | 275 | 344 | QSM11-G2 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB60-C	layout-công-suất: không thấy dòng	true	-	true	| FB60-C | 48 | 60 | 53 | 66 | QSB3.9-G2 | 4L/TCA | DSE6120
+1789	tide-power	5001	50	FB80-C2	layout-công-suất: không thấy dòng	true	-	true	| FB80-C2 | 64 | 80 | 70 | 88 | QSB3.9-G3 | 4L/TCA | DSE6120
+1789	tide-power	5001	50	FB100-C3	layout-công-suất: không thấy dòng	true	-	true	| FB100-C3 | 80 | 100 | 88 | 110 | QSB5.9-G2 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB125-C2	layout-công-suất: không thấy dòng	true	-	true	| FB125-C2 | 100 | 125 | 110 | 138 | QSB5.9-G3 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB150-C2	layout-công-suất: không thấy dòng	true	-	true	| FB150-C2 | 120 | 150 | 132 | 165 | QSB6.7-G3 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB180-C3	layout-công-suất: không thấy dòng	true	-	true	| FB180-C3 | 144 | 180 | 160 | 200 | QSB6.7-G4 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB200-C2	layout-công-suất: không thấy dòng	true	-	true	| FB200-C2 | 160 | 200 | 176 | 220 | QSL8.9-G2 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB225-C	layout-công-suất: không thấy dòng	true	-	true	| FB225-C | 180 | 225 | 200 | 250 | QSL8.9-G3 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB250-C4	layout-công-suất: không thấy dòng	true	-	true	| FB250-C4 | 200 | 250 | 220 | 275 | QSL8.9-G4 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB360-C	layout-công-suất: không thấy dòng	true	-	true	| FB360-C | 288 | 360 | 320 | 400 | QSZ13-G6 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB400-C2	layout-công-suất: không thấy dòng	true	-	true	| FB400-C2 | 320 | 400 | 360 | 450 | QSZ13-G7 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB438-C2	layout-công-suất: không thấy dòng	true	-	true	| FB438-C2 | 350 | 438 | 375 | 468 | QSZ13-G2 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB450-C3	layout-công-suất: không thấy dòng	true	-	true	| FB450-C3 | 360 | 450 | 400 | 500 | QSZ13-G5 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB475-C	layout-công-suất: không thấy dòng	true	-	true	| FB475-C | 380 | 475 | 400 | 500 | QSZ13-G3 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB500-C	layout-công-suất: không thấy dòng	true	-	true	| FB500-C | 400 | 500 | 440 | 550 | QSZ13-G10 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB250-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB250-C | 200 | 250 | 220 | 275 | NT855-GA | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB250-C1	layout-công-suất: cùng dòng	true	-	true	| FB250-C1 | 200 | 250 | 220 | 275 | QSNT-G6 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB250-C2	layout-công-suất: cùng dòng	true	-	true	| FB250-C2 | 200 | 250 | 220 | 275 | NTA855-G1 | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB263-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB263-C | 210 | 263 | 230 | 288 | QSM11-G1 | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB275-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB275-C | 220 | 275 | 240 | 300 | NTA855-G1A | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB275-C1	layout-công-suất: cùng dòng	true	-	true	| FB275-C1 | 220 | 275 | 240 | 300 | QSNT-G7 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB300-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB300-C | 240 | 300 | 264 | 330 | QSM11-G2 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB313-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB313-C | 250 | 313 | 275 | 345 | M15-G3 | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB313-C1	layout-công-suất: cùng dòng	true	-	true	| FB313-C1 | 250 | 313 | 275 | 345 | NTA855-G1B | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB313-C2	layout-công-suất: cùng dòng	true	-	true	| FB313-C2 | 250 | 313 | 275 | 345 | QSNT-G1 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB313-C3	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB313-C3 | 250 | 313 | 280 | 350 | NTA855-G2 | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB320-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB320-C | 255 | 320 | 280 | 350 | QSM11-G2 | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB338-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB338-C | 270 | 338 | 297 | 370 | QSM11-G3 | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB344-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB344-C | 275 | 344 | 302 | 378 | NTA855-G2A | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB344-C1	layout-công-suất: cùng dòng	true	-	true	| FB344-C1 | 275 | 344 | 302 | 378 | M15-G4 | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB350-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB350-C | 280 | 350 | 308 | 385 | NTA855-G4 | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB350-C1	layout-công-suất: cùng dòng	true	-	true	| FB350-C1 | 280 | 350 | 308 | 385 | QSM11-G4 | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB350-C2	layout-công-suất: cùng dòng	true	-	true	| FB350-C2 | 280 | 350 | 308 | 385 | QSNT-G2 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB363-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB363-C | 290 | 363 | 320 | 400 | QSM11-G5 | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB375-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB375-C | 300 | 375 | 330 | 413 | M15-G5 | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB375-C1	layout-công-suất: cùng dòng	true	-	true	| FB375-C1 | 300 | 375 | 330 | 413 | NTAA855-G7 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB375-C2	layout-công-suất: cùng dòng	true	-	true	| FB375-C2 | 300 | 375 | 330 | 413 | KTA19-G2 | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB375-C3	layout-công-suất: cùng dòng	true	-	true	| FB375-C3 | 300 | 375 | 330 | 413 | QSM11-G6 | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB400-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB400-C | 320 | 400 | 352 | 440 | QSNT-G3 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB400-C1	layout-công-suất: cùng dòng	true	-	true	| FB400-C1 | 320 | 400 | 352 | 440 | M15-G6 | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB413-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB413-C | 330 | 413 | 363 | 450 | NTAA855-G7A | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB450-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB450-C | 360 | 450 | 396 | 495 | KTA19-G3 | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB450-C1	layout-công-suất: cùng dòng	true	-	true	| FB450-C1 | 360 | 450 | 396 | 495 | M15-G7 | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB450-C2	layout-công-suất: cùng dòng	true	-	true	| FB450-C2 | 360 | 450 | 396 | 495 | QSK19-G14 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB450-C3	layout-công-suất: cùng dòng	true	-	true	| FB450-C3 | 360 | 450 | 396 | 495 | QSNT-G4X | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB500-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB500-C | 400 | 500 | 440 | 550 | KTA19-G3A | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB500-C1	layout-công-suất: cùng dòng	true	-	true	| FB500-C1 | 400 | 500 | 440 | 550 | KTA19-G4 | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB500-C2	layout-công-suất: cùng dòng	true	-	true	| FB500-C2 | 400 | 500 | 440 | 550 | QSK19-G13 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB513-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB513-C | 410 | 513 | 450 | 563 | M15-G8 | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB525-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB525-C | 420 | 525 | 462 | 578 | KTAA19-G5 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB563-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB563-C | 450 | 563 | 495 | 620 | KTA19-G8E | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB575-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB575-C | 460 | 575 | 506 | 633 | KTAA19-G6 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB575-C1	layout-công-suất: cùng dòng	true	-	true	| FB575-C1 | 460 | 575 | 506 | 633 | QSK19-G12 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB588-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB588-C | 470 | 588 | 517 | 645 | QSK19-G6 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB625-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB625-C | 500 | 625 | 550 | 688 | KTA19-G8A | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB636-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB636-C | 509 | 636 | 560 | 700 | QSK19-G31 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB636-C1	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB636-C1 | 509 | 636 | 560 | 700 | QSK19-G35 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB650-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB650-C | 520 | 650 | 572 | 715 | QSK19-G4 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB680-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB680-C | 545 | 680 | 600 | 750 | QSK19-G32 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB680-C1	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB680-C1 | 545 | 680 | 600 | 750 | KTA19-G9A | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB688-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB688-C | 550 | 688 | 605 | 756 | QSK19-G11 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB625-C1	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB625-C1 | 500 | 625 | 550 | 688 | KT38-G | 12V/TC | DSE6120
+1789	tide-power	5001	50	FB713-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB713-C | 570 | 713 | 627 | 785 | KTA38-G1 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB713-C1	layout-công-suất: cùng dòng	true	-	true	| FB713-C1 | 570 | 713 | 627 | 785 | KTA38-G1B | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB725-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB725-C | 580 | 725 | 638 | 800 | KT38-GA | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB750-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB750-C | 600 | 750 | 660 | 825 | QSK19-G33 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB750-C1	layout-công-suất: cùng dòng	true	-	true	| FB750-C1 | 600 | 750 | 660 | 825 | QSK38-G8 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB750-C2	layout-công-suất: cùng dòng	true	-	true	| FB750-C2 | 600 | 750 | 660 | 825 | KTA38-G2 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB800-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB800-C | 640 | 800 | 704 | 880 | KTA38-G2B | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB813-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB813-C | 650 | 813 | 715 | 895 | KTA38-G2E | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB813-C1	layout-công-suất: cùng dòng	true	-	true	| FB813-C1 | 650 | 813 | 715 | 895 | QSK38-G7 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB820-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB820-C | 655 | 820 | 720.5 | 900 | QSK19-G34 | 16L/TCA | DSE6120
+1789	tide-power	5001	50	FB910-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB910-C | 728 | 910 | 800 | 1000 | QSK38-G26 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB910-C1	layout-công-suất: cùng dòng	true	-	true	| FB910-C1 | 728 | 910 | 800 | 1000 | KTA38-G2A | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB910-C2	layout-công-suất: cùng dòng	true	-	true	| FB910-C2 | 728 | 910 | 800 | 1000 | QSK38-G6 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB938-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB938-C | 750 | 938 | 825 | 1030 | KTA38-G5E | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1000-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1000-C | 800 | 1000 | 880 | 1100 | KTA38-G5 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1008-C	layout-công-suất: cùng dòng	true	-	true	| FB1008-C | 800 | 1000 | 880 | 1100 | QSK38-G1 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1020-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1020-C | 818 | 1020 | 900 | 1125 | QSK38-G27 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1063-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1063-C | 850 | 1063 | 935 | 1170 | KTA38-G7E | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1125-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB1125-C | 900 | 1125 | 990 | 1238 | KTA38-G9E | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1138-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB1138-C | 910 | 1138 | 1000 | 1250 | QSK38-G28 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1145-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB1145-C | 915 | 1145 | 1006 | 1258 | QSK38-G2 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1250-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1250-C | 1000 | 1250 | 1100 | 1375 | QSK38-G5 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1250-C1	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1250-C1 | 1000 | 1250 | 1100 | 1375 | KTA38-G9A | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1250-C2	layout-công-suất: cùng dòng	true	-	true	| FB1250-C2 | 1000 | 1250 | 1100 | 1375 | KTA50-G3E | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB1250-C3	layout-công-suất: cùng dòng	true	-	true	| FB1250-C3 | 1000 | 1250 | 1100 | 1375 | KTA50-G3 | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB1273-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB1273-C | 1018 | 1273 | 1120 | 1400 | QSK38-G29 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1275-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB1275-C | 1020 | 1275 | 1122 | 1403 | KTA50-G12 | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB1350-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB1350-C | 1080 | 1350 | 1188 | 1485 | QSK38-G19 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1375-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1375-C | 1100 | 1375 | 1210 | 1513 | KTA50-G8 | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB1375-C1	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1375-C1 | 1100 | 1375 | 1210 | 1513 | KTA50-G7E | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB1375-C2	layout-công-suất: cùng dòng	true	-	true	| FB1375-C2 | 1100 | 1375 | 1210 | 1513 | KTA50-G12A | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB1400-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB1400-C | 1120 | 1400 | 1232 | 1540 | QSK38-G30 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1475-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB1475-C | 1180 | 1475 | 1298 | 1622.5 | KTA50-G8E | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB1500-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB1500-C | 1200 | 1500 | 1320 | 1650 | KTA50-GS8 | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB1523-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB1523-C | 1218 | 1523 | 1340 | 1675 | QSK38-G31 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1625-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB1625-C | 1300 | 1625 | 1430 | 1788 | QSK38-G32 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1675-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1675-C | 1340 | 1675 | 1474 | 1843 | KTA50-G15A | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB1675-C1	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1675-C1 | 1340 | 1675 | 1474 | 1843 | KTA50-G15X | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB1875-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB1875-C | 1500 | 1875 | 1650 | 2063 | KTA50-G16A | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB2000-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB2000-C | 1600 | 2000 | 1760 | 2200 | KTA50-G16B | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB10-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB10-Q | 8 | 10 | 8.8 | 11 | X1.3-G2 | 2L/NA | DSE4520
+1789	tide-power	5001	50	FB25-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB25-Q | 20 | 25 | 22 | 27.5 | X2.5-G2 | 3L/NA | DSE4520
+1789	tide-power	5001	50	FB35-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB35-Q | 28 | 35 | 30.4 | 38 | X3.3-G1 | 4L/NA | DSE4520
+1789	tide-power	5001	50	FB40-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB40-Q | 32 | 40 | 35.2 | 44 | S3.8-G4 | 4L/TC | DSE4520
+1789	tide-power	5001	50	FB50-Q1	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB50-Q1 | 40 | 50 | 44 | 55 | S3.8-G6 | 4L/TC | DSE4520
+1789	tide-power	5001	50	FB50-Q2	layout-công-suất: cùng dòng	true	-	true	| FB50-Q2 | 40 | 50 | 44 | 55 | 4BT3.3-G3 | 4L/TC | DSE4520
+1789	tide-power	5001	50	FB60-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB60-Q | 48 | 60 | 52.8 | 66 | S3.8-G7 | 4L/TCA | DSE4520
+1789	tide-power	5001	50	FB80-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB80-Q | 64 | 80 | 72 | 90 | QSB5-G3 | 4L/TCA | DSE4520
+1789	tide-power	5001	50	FB90-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB90-Q | 72 | 90 | 80 | 100 | QSB5-G4 | 4L/TCA | DSE4520
+1789	tide-power	5001	50	FB100-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB100-Q | 80 | 100 | 88 | 110 | QSB5-G5 | 4L/TCA | DSE4520
+1789	tide-power	5001	50	FB135-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB135-Q | 108 | 135 | 120 | 150 | QSB5-G6 | 4L/TCA | DSE4520
+1789	tide-power	5001	50	FB150-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB150-Q | 120 | 150 | 140 | 175 | QSB7-G3 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB180-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB180-Q | 144 | 180 | 160 | 200 | QSB7-G4 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB200-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB200-Q | 160 | 200 | 176 | 220 | QSB7-G5 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB225-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB225-Q | 180 | 225 | 200 | 250 | QSL9-G2 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB250-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB250-Q | 200 | 250 | 220 | 275 | QSL9-G3 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB300-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB300-Q | 240 | 300 | 264 | 330 | QSL9-G5 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB375-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB375-Q | 300 | 375 | 330.4 | 413 | KTA19-G2 | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB400-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB400-Q | 320 | 400 | 360 | 450 | QSX15-G4 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB450-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB450-Q | 360 | 450 | 400 | 500 | QSX15-G6 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB500-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB500-Q | 400 | 500 | 440 | 550 | QSX15-G8 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB625-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB625-Q | 500 | 625 | 560 | 700 | VTA28-G5 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB650-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB650-Q | 520 | 650 | 572 | 715 | QSK19-G4 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB750-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB750-Q | 600 | 750 | 648 | 810 | QSK23-G2 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB800-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB800-Q | 640 | 800 | 704 | 880 | QSK23-G3 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB910-Q1	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB910-Q1 | 728 | 910 | 800 | 1000 | QST30-G3 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB2000-Q1	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB2000-Q1 | 1600 | 2000 | 1800 | 2250 | QSK60-G4 | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB2000-Q2	layout-công-suất: cùng dòng	true	-	true	| FB2000-Q2 | 1600 | 2000 | 1800 | 2250 | QSK60-G11 | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB2250-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB2250-Q | 1800 | 2250 | 2000 | 2500 | QSK60-G21 | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB2500-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB2500-Q | 2000 | 2500 | 2200 | 2750 | QSK78-G18 | 18V/TCW | DSE6120
+1789	tide-power	5001	50	FB2750-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB2750-Q | 2200 | 2750 | 2400 | 3000 | QSK78-G9 | 18V/TCW | DSE6120
+1789	tide-power	5001	50	FB910-Q2	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB910-Q2 | 728 | 910 | 800 | 1000 | KTA38-G3 | 12V/TCW | DSE4520
+1789	tide-power	5001	50	FB1000-Q1	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1000-Q1 | 800 | 1000 | 880 | 1100 | QST30-G4 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1000-Q2	layout-công-suất: cùng dòng	true	-	true	| FB1000-Q2 | 800 | 1000 | 880 | 1100 | KTA38-G5 | 12V/TCW | DSE4520
+1789	tide-power	5001	50	FB1125-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1125-Q | 900 | 1125 | 1000 | 1250 | QSK38-G2 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1250-Q1	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1250-Q1 | 1000 | 1250 | 1100 | 1375 | QSK38-G3 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1250-Q2	layout-công-suất: cùng dòng	true	-	true	| FB1250-Q2 | 1000 | 1250 | 1100 | 1375 | KTA50-G5 | 12V/TCW | DSE4520
+1789	tide-power	5001	50	FB1400-Q1	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1400-Q1 | 1120 | 1400 | 1232 | 1540 | QSK50-G3 | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB1400-Q2	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1400-Q2 | 1120 | 1400 | 1340 | 1675 | KTA50-G8 | 16V/TCW | DSE4520
+1789	tide-power	5001	50	FB1500-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1500-Q | 1200 | 1500 | 1320 | 1650 | KTA50-GS8 | 16V/TCW | DSE4520
+1789	tide-power	5001	50	FB1650-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1650-Q | 1320 | 1650 | 1460 | 1825 | QSK50-G7 | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB1875-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1875-Q | 1500 | 1875 | 1600 | 2000 | QSK60-G3 | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB9-P1	layout-công-suất: không thấy dòng	true	-	true	| FB9-P1 | 7 | 9 | 8 | 10 | 403D-11G | 3L/NA | DSE4520
+1789	tide-power	5001	50	FB9-P2	layout-công-suất: không thấy dòng	true	-	true	| FB9-P2 | 7 | 9 | 8 | 10 | 403A-11G1 | 3L/NA | DSE4520
+1789	tide-power	5001	50	FB13-P1	layout-công-suất: không thấy dòng	true	-	true	| FB13-P1 | 10 | 13 | 11 | 14 | 403D-15G | 3L/NA | DSE4520
+1789	tide-power	5001	50	FB13-P2	layout-công-suất: không thấy dòng	true	-	true	| FB13-P2 | 10 | 13 | 11 | 14 | 403A-15G1 | 3L/NA | DSE4520
+1789	tide-power	5001	50	FB15-P	layout-công-suất: không thấy dòng	true	-	true	| FB15-P | 12 | 15 | 13 | 16 | 403A-15G2 | 3L/NA | DSE4520
+1789	tide-power	5001	50	FB20-P1	layout-công-suất: không thấy dòng	true	-	true	| FB20-P1 | 16 | 20 | 18 | 22 | 404D-22G | 4L/NA | DSE4520
+1789	tide-power	5001	50	FB20-P2	layout-công-suất: không thấy dòng	true	-	true	| FB20-P2 | 16 | 20 | 18 | 22 | 404A-22G1 | 4L/NA | DSE4520
+1789	tide-power	5001	50	FB30-P	layout-công-suất: không thấy dòng	true	-	true	| FB30-P | 24 | 30 | 26 | 33 | 1103A-33G | 3L/TC | DSE4520
+1789	tide-power	5001	50	FB45-P	layout-công-suất: không thấy dòng	true	-	true	| FB45-P | 36 | 45 | 40 | 50 | 1103A-33TG1 | 3L/TC | DSE4520
+1789	tide-power	5001	50	FB60-P	layout-công-suất: không thấy dòng	true	-	true	| FB60-P | 48 | 60 | 53 | 66 | 1103A-33TG2 | 3L/TC | DSE4520
+1789	tide-power	5001	50	FB65-P	layout-công-suất: không thấy dòng	true	-	true	| FB65-P | 52 | 65 | 57 | 72 | 1104A-44TG1 | 4L/TC | DSE4520
+1789	tide-power	5001	50	FB80-P	layout-công-suất: không thấy dòng	true	-	true	| FB80-P | 64 | 80 | 70 | 88 | 1104A-44TG2 | 4L/TC | DSE4520
+1789	tide-power	5001	50	FB100-P	layout-công-suất: không thấy dòng	true	-	true	| FB100-P | 80 | 100 | 88 | 110 | 1104C-44TAG2 | 4L/TCA | DSE4520
+1789	tide-power	5001	50	FB135-P	layout-công-suất: không thấy dòng	true	-	true	| FB135-P | 108 | 135 | 120 | 150 | 1106A-70TG1 | 6L/TC | DSE4520
+1789	tide-power	5001	50	FB150-P	layout-công-suất: không thấy dòng	true	-	true	| FB150-P | 120 | 150 | 132 | 165 | 1106A-70TAG2 | 6L/TCA | DSE4520
+1789	tide-power	5001	50	FB180-P	layout-công-suất: không thấy dòng	true	-	true	| FB180-P | 144 | 180 | 160 | 200 | 1106A-70TAG3 | 6L/TCA | DSE4520
+1789	tide-power	5001	50	FB200-P1	layout-công-suất: không thấy dòng	true	-	true	| FB200-P1 | 160 | 200 | 176 | 220 | 1106A-70TAG4 | 6L/TCA | DSE4520
+1789	tide-power	5001	50	FB200-P3	layout-công-suất: không thấy dòng	true	-	true	| FB200-P3 | 160 | 200 | 176 | 220 | 1206A-E70TTAG1 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB230-P2	layout-công-suất: không thấy dòng	true	-	true	| FB230-P2 | 184 | 230 | 200 | 250 | 1206A-E70TTAG2 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB250-P2	layout-công-suất: không thấy dòng	true	-	true	| FB250-P2 | 200 | 250 | 220 | 275 | 1206A-E70TTAG3 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB300-P2	layout-công-suất: không thấy dòng	true	-	true	| FB300-P2 | 240 | 300 | 264 | 330 | 1706A-E93TAG1 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB350-P1	layout-công-suất: không thấy dòng	true	-	true	| FB350-P1 | 280 | 350 | 320 | 400 | 1706A-E93TAG2 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB350-P	layout-công-suất: không thấy dòng	true	-	true	| FB350-P | 280 | 350 | 320 | 400 | 2206C-E13TAG2 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB400-P	layout-công-suất: không thấy dòng	true	-	true	| FB400-P | 320 | 400 | 360 | 450 | 2206C-E13TAG3 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB450-P	layout-công-suất: không thấy dòng	true	-	true	| FB450-P | 360 | 450 | 400 | 500 | 2506C-E15TAG1 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB500-P	layout-công-suất: không thấy dòng	true	-	true	| FB500-P | 400 | 500 | 440 | 550 | 2506C-E15TAG2 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB600-P	layout-công-suất: không thấy dòng	true	-	true	| FB600-P | 480 | 600 | 528 | 660 | 2806C-E18TAG1A | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB650-P	layout-công-suất: không thấy dòng	true	-	true	| FB650-P | 520 | 650 | 560 | 700 | 2806A-E18TAG2 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB706-P	layout-công-suất: không thấy dòng	true	-	true	| FB706-P | 565 | 706 | 624 | 780 | 2806A-E18TTAG4 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB770-P	layout-công-suất: không thấy dòng	true	-	true	| FB770-P | 616 | 770 | 680 | 850 | 2806A-E18TTAG5 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB750-P	layout-công-suất: không thấy dòng	true	-	true	| FB750-P | 600 | 750 | 660 | 825 | 4006-23TAG2A | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB800-P	layout-công-suất: không thấy dòng	true	-	true	| FB800-P | 640 | 800 | 720 | 900 | 4006-23TAG3A | 6L/TCA | DSE4520
+1789	tide-power	5001	50	FB900-P1	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB900-P1 | 720 | 900 | 800 | 1000 | 4008TAG1A | 8L/TCA | DSE4520
+1789	tide-power	5001	50	FB1000-P1	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1000-P1 | 800 | 1000 | 880 | 1100 | 4008TAG2A | 8L/TCA | DSE4520
+1789	tide-power	5001	50	FB1000-P2	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1000-P2 | 800 | 1000 | 900 | 1125 | 4008-30TAG2 | 8L/TCA | DSE4520
+1789	tide-power	5001	50	FB1125-P	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1125-P | 900 | 1125 | 1000 | 1250 | 4008-30TAG3 | 8L/TCA | DSE4520
+1789	tide-power	5001	50	FB1250-P	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1250-P | 1000 | 1250 | 1100 | 1375 | 4012-46TWG2A | 12V/TCW | DSE4520
+1789	tide-power	5001	50	FB1350-P	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1350-P | 1080 | 1350 | 1200 | 1500 | 4012-46TWG3A | 12V/TCW | DSE4520
+1789	tide-power	5001	50	FB1500-P	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1500-P | 1200 | 1500 | 1320 | 1650 | 4012-46TAG2A | 12V/TCW | DSE4520
+1789	tide-power	5001	50	FB1710-P	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1710-P | 1368 | 1710 | 1500 | 1875 | 4012-46TAG3A | 12V/TCW | DSE4520
+1789	tide-power	5001	50	FB1850-P	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1850-P | 1480 | 1850 | 1600 | 2000 | 4016TAG1A | 16V/TCA | DSE4520
+1789	tide-power	5001	50	FB2000-P	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB2000-P | 1600 | 2000 | 1800 | 2250 | 4016TAG2A | 16V/TCA | DSE4520
+1789	tide-power	5001	50	FB2250-P	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB2250-P | 1800 | 2250 | 2000 | 2500 | 4016-61TRG3 | 16V/TCW | DSE4520
+1789	tide-power	5001	50	FB1000-S	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1000-S | 800 | 1000 | 880 | 1100 | S12H-PTA | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1250-S	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1250-S | 1000 | 1250 | 1100 | 1375 | S12R-PTA | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1375-S	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1375-S | 1100 | 1375 | 1200 | 1500 | S12R-PTA2 | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1500-S	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1500-S | 1200 | 1500 | 1320 | 1650 | S12R-PTAA2 | 12V/TCA | DSE6120
+1789	tide-power	5001	50	FB1700-S	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1700-S | 1360 | 1700 | 1500 | 1875 | S16R-PTA | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB1875-S	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1875-S | 1500 | 1875 | 1650 | 2063 | S16R-PTA2 | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB2000-S	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB2000-S | 1600 | 2000 | 1800 | 2250 | S16R-PTAA2 | 16V/TCA | DSE6120
+1789	tide-power	5001	50	FB2250-S	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB2250-S | 1800 | 2250 | 2000 | 2500 | S16R2-PTAW | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB2375-S	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB2375-S | 1900 | 2375 | 2090 | 2613 | S16R2-PTAW-E | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB2500-S	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB2500-S | 2000 | 2500 | 2200 | 2750 | S16R2-PTAW2-E | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB650-R	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB650-R | 520 | 650 | 572 | 715 | S6R2-PTA-C | 6L/TCW | DSE6120
+1789	tide-power	5001	50	FB750-R	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB750-R | 600 | 750 | 660 | 825 | S6R2-PTAA-C | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB1250-R	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1250-R | 1000 | 1250 | 1100 | 1375 | S12R-PTA-C | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1375-R	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1375-R | 1100 | 1375 | 1200 | 1500 | S12R-PTA2-C | 12V/TCW | DSE6120
+1789	tide-power	5001	50	FB1500-R	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1500-R | 1200 | 1500 | 1320 | 1650 | S12R-PTAA2-C | 12V/TCA | DSE6120
+1789	tide-power	5001	50	FB1700-R	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1700-R | 1360 | 1700 | 1500 | 1875 | S16R-PTA-C | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB1875-R	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1875-R | 1500 | 1875 | 1650 | 2063 | S16R-PTA2-C | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB2000-R	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB2000-R | 1600 | 2000 | 1800 | 2250 | S16R-PTAA2-C | 16V/TCA | DSE6120
+1789	tide-power	5001	50	FB2250-R	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB2250-R | 1800 | 2250 | 2000 | 2500 | S16R2-PTAW-C | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB2250-R	layout-công-suất: cùng dòng	true	-	true	| FB2250-R | 1800 | 2250 | 2000 | 2500 | S16R2-PTA-C | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB2500-R	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB2500-R | 2000 | 2500 | 2200 | 2750 | S16R2-PTAW2-E-C | 16V/TCW | DSE6120
+1789	tide-power	5001	50	FB1375-M	layout-công-suất: cùng dòng	true	-	true	| FB1375-M | 1100 | 1375 | 1200 | 1500 | 12V4000G23RF | 12V/TCA | DSE6120
+1789	tide-power	5001	50	FB1625-M	layout-công-suất: cùng dòng	true	-	true	| FB1625-M | 1300 | 1625 | 1450 | 1813 | 12V4000G23F | 12V/TCA | DSE6120
+1789	tide-power	5001	50	FB1813-M	layout-công-suất: cùng dòng	true	-	true	| FB1813-M | 1450 | 1813 | 1600 | 2000 | 12V4000G63F | 12V/TCA | DSE6120
+1789	tide-power	5001	50	FB2063-M	layout-công-suất: cùng dòng	true	-	true	| FB2063-M | 1650 | 2063 | 1800 | 2250 | 16V4000G23F | 16V/TCA | DSE6120
+1789	tide-power	5001	50	FB2250-M	layout-công-suất: cùng dòng	true	-	true	| FB2250-M | 1800 | 2250 | 2000 | 2500 | 16V4000G63F | 16V/TCA | DSE6120
+1789	tide-power	5001	50	FB2500-M	layout-công-suất: cùng dòng	true	-	true	| FB2500-M | 2000 | 2500 | 2200 | 2750 | 20V4000G23F | 20V/TCA | DSE6120
+1789	tide-power	5001	50	FB2750-M	layout-công-suất: cùng dòng	true	-	true	| FB2750-M | 2200 | 2750 | 2400 | 3000 | 20V4000G63F | 20V/TCA | DSE6120
+1789	tide-power	5001	50	FB3000-M	layout-công-suất: cùng dòng	true	-	true	| FB3000-M | 2400 | 3000 | 2640 | 3300 | 20V4000G63LF | 20V/TCA | DSE6120
+1789	tide-power	5001	50	FB50-K	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB50-K | 40 | 50 | 44 | 55 | SP344CA | 4L/TC | DSE4520
+1789	tide-power	5001	50	FB63-K	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB63-K | 50 | 63 | 55 | 69 | SP344CB | 4L/TC | DSE4520
+1789	tide-power	5001	50	FB80-K	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB80-K | 64 | 80 | 70 | 88 | SP344CC | 4L/TC | DSE4520
+1789	tide-power	5001	50	FB165-K	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB165-K | 132 | 165 | 144 | 180 | P086TI-1 | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB200-K	layout-công-suất: không thấy dòng	true	-	true	| FB200-K | 160 | 200 | 176 | 220 | P086TI | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB275-K	layout-công-suất: không thấy dòng	true	-	true	| FB275-K | 220 | 275 | 240 | 300 | P126TI | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB300-K	layout-công-suất: không thấy dòng	true	-	true	| FB300-K | 240 | 300 | 264 | 330 | P126TI-II | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB365-K	layout-công-suất: không thấy dòng	true	-	true	| FB365-K | 292 | 365 | 325 | 406 | DP126LB | 6L/TCA | DSE6120
+1789	tide-power	5001	50	FB400-K	layout-công-suất: không thấy dòng	true	-	true	| FB400-K | 320 | 400 | 360 | 450 | P158LE | 8V/TCA | DSE6120
+1789	tide-power	5001	50	FB450-K	layout-công-suất: không thấy dòng	true	-	true	| FB450-K | 360 | 450 | 400 | 500 | DP158LC | 8V/TCA | DSE6120
+1789	tide-power	5001	50	FB525-K	layout-công-suất: không thấy dòng	true	-	true	| FB525-K | 420 | 525 | 464 | 580 | DP158LD | 8V/TCA | DSE6120
+1789	tide-power	5001	50	FB575-K	layout-công-suất: không thấy dòng	true	-	true	| FB575-K | 460 | 575 | 504 | 630 | DP180LA | 10V/TCA | DSE6120
+1789	tide-power	5001	50	FB625-K	layout-công-suất: không thấy dòng	true	-	true	| FB625-K | 500 | 625 | 560 | 700 | DP180LB | 10V/TCA | DSE6120
+1789	tide-power	5001	50	FB688-K	layout-công-suất: không thấy dòng	true	-	true	| FB688-K | 550 | 688 | 600 | 750 | DP222LB | 12V/TCA | DSE6120
+1789	tide-power	5001	50	FB750-K	layout-công-suất: không thấy dòng	true	-	true	| FB750-K | 600 | 750 | 660 | 825 | DP222LC | 12V/TCA | DSE6120
+1789	tide-power	5001	50	FB759-K	layout-công-suất: không thấy dòng	true	-	true	| FB759-K | 608 | 760 | 669 | 836 | DP222CA | 12V/TCA | DSE6120
+1789	tide-power	5001	50	FB806-K	layout-công-suất: không thấy dòng	true	-	true	| FB806-K | 645 | 806 | 710 | 888 | DP222CB | 12V/TCA | DSE6120
+1789	tide-power	5001	50	FB910-K	layout-công-suất: không thấy dòng	true	-	true	| FB910-K | 728 | 910 | 800 | 1000 | DP222CC | 12V/TCA | DSE6120
+1789	tide-power	5001	50	FB759-K	layout-công-suất: không thấy dòng	true	-	true	| FB759-K | 608 | 760 | 669 | 836 | DP222CAS | 12V/TCA | DSE6120
+1789	tide-power	5001	50	FB806-K	layout-công-suất: không thấy dòng	true	-	true	| FB806-K | 645 | 806 | 710 | 888 | DP222CBS | 12V/TCA | DSE6120
+1789	tide-power	5001	50	FB910-K	layout-công-suất: không thấy dòng	true	-	true	| FB910-K | 728 | 910 | 800 | 1000 | DP222CCS | 12V/TCA | DSE6120
+1789	tide-power	5002	60	FB25X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB25X-C | 20 | 25 | 22 | 27.5 | 4B3.9-G11 | 4L/NA | DSE4520
+1789	tide-power	5002	60	FB30X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB30X-C | 24 | 30 | 26 | 33 | 4B3.9-G2 | 4L/NA | DSE4520
+1789	tide-power	5002	60	FB35X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB35X-C | 28 | 35 | 30 | 38 | 4B3.9-G12 | 4L/NA | DSE4520
+1789	tide-power	5002	60	FB45X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB45X-C | 36 | 45 | 40 | 50 | 4BT3.9-G2 | 4L/NA | DSE4520
+1789	tide-power	5002	60	FB68X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB68X-C | 54 | 68 | 60 | 75 | 4BTA3.9-G2 | 4L/TCW | DSE4520
+1789	tide-power	5002	60	FB75X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB75X-C | 60 | 75 | 68 | 85 | 4BTA3.9-G2/1 | 4L/TCW | DSE4520
+1789	tide-power	5002	60	FB90X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB90X-C | 72 | 90 | 80 | 100 | 4BTA3.9-G11 | 4L/TCW | DSE4520
+1789	tide-power	5002	60	FB113X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB113X-C | 90 | 113 | 100 | 125 | 6BT5.9-G2 | 6L/TC | DSE4520
+1789	tide-power	5002	60	FB125X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB125X-C | 100 | 125 | 110 | 138 | 6BT5.9-G2/1 | 6L/TC | DSE4520
+1789	tide-power	5002	60	FB135X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB135X-C | 105 | 131 | 116 | 145 | 6BTA5.9-G2 | 6L/TCW | DSE4520
+1789	tide-power	5002	60	FB150X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB150X-C | 120 | 150 | 132 | 165 | 6BTAA5.9-G2 | 6L/TCA | DSE4520
+1789	tide-power	5002	60	FB170X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB170X-C | 136 | 170 | 150 | 188 | 6BTAA5.9-G12 | 7L/TCA | DSE4520
+1789	tide-power	5002	60	FB200X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB200X-C | 160 | 200 | 176 | 220 | 6CTA8.3-G2 | 6L/TCW | DSE4520
+1789	tide-power	5002	60	FB225X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB225X-C | 180 | 225 | 200 | 250 | 6CTAA8.3-G2 | 6L/TCA | DSE4520
+1789	tide-power	5002	60	FB260X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB260X-C | 208 | 260 | 228 | 285 | 6LTAA8.9-G2 | 6L/TCA | DSE4520
+1789	tide-power	5002	60	FB275X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB275X-C | 220 | 275 | 240 | 300 | 6LTAA8.9-G3 | 6L/TCA | DSE4520
+1789	tide-power	5002	60	FB270X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB270X-C | 216 | 270 | 240 | 300 | 6LTAA9.5-G3 | 6L/TCA | DSE4520
+1789	tide-power	5002	60	FB320X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB320X-C | 256 | 320 | 280 | 350 | 6LTAA9.5-G1 | 6L/TCA | DSE4520
+1789	tide-power	5002	60	FB350X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB350X-C | 280 | 350 | 308 | 385 | QSM11-G2 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB388X-C1	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB388X-C1 | 310 | 388 | 340 | 425 | 6ZTAA13-G3 | 6L/TCA | DSE4520
+1789	tide-power	5002	60	FB438X-C1	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB438X-C1 | 350 | 438 | 380 | 475 | 6ZTAA13-G2 | 6L/TCA | DSE4520
+1789	tide-power	5002	60	FB450X-C1	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB450X-C1 | 360 | 450 | 390 | 488 | 6ZTAA13-G4 | 6L/TCA | DSE4520
+1789	tide-power	5002	60	FB388X-C2	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB388X-C2 | 310 | 388 | 340 | 425 | QSZ13-G6 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB438X-C2	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB438X-C2 | 350 | 438 | 375 | 469 | QSZ13-G2 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB450X-C2	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB450X-C2 | 360 | 450 | 390 | 488 | QSZ13-G7 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB475X-C2	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB475X-C2 | 380 | 475 | 420 | 525 | QSZ13-G5 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB475X-C3	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB475X-C3 | 380 | 475 | 400 | 500 | QSZ13-G3 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB550X-C2	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB550X-C2 | 440 | 550 | 480 | 600 | QSZ13-G11 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB313X-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB313X-C | 250 | 313 | 275 | 345 | NTA855-G1 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB313X-C1	layout-công-suất: cùng dòng	true	-	true	| FB313X-C1 | 250 | 313 | 275 | 345 | QSM11-G1 | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB344X-C1	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB344X-C1 | 275 | 344 | 302 | 378 | NTA855-G1B | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB344X-C2	layout-công-suất: cùng dòng	true	-	true	| FB344X-C2 | 275 | 344 | 302 | 378 | NTA855-G2 | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB344X-C3	layout-công-suất: không thấy dòng	true	-	true	| FB344X-C3 | 275 | 344 | 302 | 378 | M15-G3 | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB350X-C	layout-công-suất: KHÔNG ĐỦ số công suất gần	true	-	true	| FB350X-C | 280 | 350 | 308 | 385 | QSM11-G2 | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB363X-C	layout-công-suất: không thấy dòng	true	-	true	| FB363X-C | 290 | 363 | 320 | 400 | QSM11-G4 | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB375X-C	layout-công-suất: không thấy dòng	true	-	true	| FB375X-C | 300 | 375 | 330 | 413 | QSM11-G6 | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB375X-C1	layout-công-suất: không thấy dòng	true	-	true	| FB375X-C1 | 300 | 375 | 330 | 413 | M15-G4 | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB394X-C	layout-công-suất: không thấy dòng	true	-	true	| FB394X-C | 315 | 394 | 346 | 433 | NTA855-G3 | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB400X-C	layout-công-suất: không thấy dòng	true	-	true	| FB400X-C | 320 | 400 | 352 | 440 | QSNT-G3 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB413X-C	layout-công-suất: không thấy dòng	true	-	true	| FB413X-C | 330 | 413 | 363 | 455 | M15-G5 | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB438X-C2	layout-công-suất: không thấy dòng	true	-	true	| FB438X-C2 | 350 | 438 | 385 | 480 | KTA19-G2 | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB450X-C	layout-công-suất: không thấy dòng	true	-	true	| FB450X-C | 360 | 450 | 396 | 495 | M15-G6 | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB475X-C	layout-công-suất: không thấy dòng	true	-	true	| FB475X-C | 380 | 475 | 418 | 523 | M15-G7 | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB513X-C	layout-công-suất: không thấy dòng	true	-	true	| FB513X-C | 410 | 513 | 451 | 564 | M15-G8 | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB512X-C	layout-công-suất: không thấy dòng	true	-	true	| FB512X-C | 410 | 513 | 451 | 564 | KTA19-G3 | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB563X-C1	layout-công-suất: không thấy dòng	true	-	true	| FB563X-C1 | 450 | 563 | 495 | 620 | KTA19-G3A | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB563X-C2	layout-công-suất: không thấy dòng	true	-	true	| FB563X-C2 | 450 | 563 | 495 | 620 | KTA19-G4 | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB587X-C	layout-công-suất: không thấy dòng	true	-	true	| FB587X-C | 470 | 588 | 517 | 645 | KTAA19-G5 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB625X-C	layout-công-suất: không thấy dòng	true	-	true	| FB625X-C | 500 | 625 | 550 | 688 | QSK19-G4 | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB625X-C1	layout-công-suất: không thấy dòng	true	-	true	| FB625X-C1 | 500 | 625 | 550 | 688 | QSK19-G35 | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB680X-C	layout-công-suất: không thấy dòng	true	-	true	| FB680X-C | 545 | 680 | 600 | 750 | QSK19-G8 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB688X-C	layout-công-suất: không thấy dòng	true	-	true	| FB688X-C | 550 | 688 | 605 | 756 | QSK19-G5 | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB775X-C	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB775X-C | 620 | 775 | 680 | 850 | KT38-G | 12V/TC | DSE6120
+1789	tide-power	5002	60	FB875X-C1	layout-công-suất: không thấy dòng	true	-	true	| FB875X-C1 | 700 | 875 | 770 | 963 | KTA38-G1B | 12V/TCW | DSE6120
+1789	tide-power	5002	60	FB875X-C	layout-công-suất: không thấy dòng	true	-	true	| FB875X-C | 700 | 875 | 770 | 963 | KTA38-G1 | 12V/TCW | DSE6120
+1789	tide-power	5002	60	FB906X-C	layout-công-suất: không thấy dòng	true	-	true	| FB906X-C | 725 | 906 | 800 | 1000 | KTA38-G2 | 12V/TCW | DSE6120
+1789	tide-power	5002	60	FB938X-C	layout-công-suất: không thấy dòng	true	-	true	| FB938X-C | 750 | 938 | 825 | 1030 | KTA38-G2B | 12V/TCW | DSE6120
+1789	tide-power	5002	60	FB1000X-C	layout-công-suất: không thấy dòng	true	-	true	| FB1000X-C | 800 | 1000 | 880 | 1100 | KTA38-G2A | 12V/TCW | DSE6120
+1789	tide-power	5002	60	FB1125X-C	layout-công-suất: không thấy dòng	true	-	true	| FB1125X-C | 900 | 1125 | 990 | 1238 | KTA38-G4 | 12V/TCW | DSE6120
+1789	tide-power	5002	60	FB1188-C	layout-công-suất: không thấy dòng	true	-	true	| FB1188-C | 950 | 1188 | 1045 | 1306 | KTA38-G4B | 12V/TCW | DSE6120
+1789	tide-power	5002	60	FB1200X-C	layout-công-suất: không thấy dòng	true	-	true	| FB1200X-C | 960 | 1200 | 1056 | 1320 | QSK38-G5 | 12V/TCW | DSE6120
+1789	tide-power	5002	60	FB1375X-C	layout-công-suất: không thấy dòng	true	-	true	| FB1375X-C | 1100 | 1375 | 1210 | 1513 | QSK38-G4 | 12V/TCW | DSE6120
+1789	tide-power	5002	60	FB1375X-C1	layout-công-suất: không thấy dòng	true	-	true	| FB1375X-C1 | 1100 | 1375 | 1210 | 1513 | KTA50-G3 | 16V/TCW | DSE6120
+1789	tide-power	5002	60	FB1413X-C	layout-công-suất: không thấy dòng	true	-	true	| FB1413X-C | 1130 | 1413 | 1243 | 1550 | KTA50-G12 | 16V/TCW | DSE6120
+1789	tide-power	5002	60	FB1525X-C	layout-công-suất: không thấy dòng	true	-	true	| FB1525X-C | 1220 | 1525 | 1342 | 1678 | KTA50-G12A | 16V/TCW | DSE6120
+1789	tide-power	5002	60	FB1575X-C	layout-công-suất: không thấy dòng	true	-	true	| FB1575X-C | 1260 | 1575 | 1386 | 1730 | KTA50-G9 | 16V/TCW | DSE6120
+1789	tide-power	5002	60	FB56X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB56X-Q | 45 | 56 | 50 | 63 | 4BT3.3-G3 | 4L/TC | DSE4520
+1789	tide-power	5002	60	FB90X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB90X-Q | 72 | 90 | 80 | 100 | QSB5-G3 | 4L/TCA | DSE4520
+1789	tide-power	5002	60	FB100X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB100X-Q | 80 | 100 | 90 | 113 | QSB5-G4 | 4L/TCA | DSE4520
+1789	tide-power	5002	60	FB113X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB113X-Q | 90 | 113 | 100 | 125 | QSB5-G5 | 4L/TCA | DSE4520
+1789	tide-power	5002	60	FB141X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB141X-Q | 113 | 141 | 125 | 156 | QSB5-G6 | 4L/TCA | DSE4520
+1789	tide-power	5002	60	FB170X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB170X-Q | 136 | 170 | 150 | 188 | QSB7-G3 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB225X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB225X-Q | 180 | 225 | 200 | 250 | QSB7-G5 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB263X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB263X-Q | 210 | 263 | 230 | 288 | QSL9-G2 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB284X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB284X-Q | 227 | 284 | 250 | 313 | QSL9-G3 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB344X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB344X-Q | 275 | 344 | 300 | 375 | QSL9-G5 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB400X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB400X-Q | 320 | 400 | 350 | 438 | NAT855-G3 | 6L/TCW | DSE4520
+1789	tide-power	5002	60	FB445X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB445X-Q | 356 | 445 | 400 | 500 | QSX15-G4 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB450X-Q1	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB450X-Q1 | 360 | 450 | 400 | 500 | QSX15-G6 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB450X-Q2	layout-công-suất: cùng dòng	true	-	true	| FB450X-Q2 | 360 | 450 | 400 | 500 | QSX15-G8 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB500X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB500X-Q | 400 | 500 | 450 | 563 | QSX15-G7 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB563X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB563X-Q | 450 | 563 | 500 | 625 | QSX15-G9 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB625X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB625X-Q | 500 | 625 | 550 | 688 | QSK19-G4 | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB688X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB688X-Q | 550 | 688 | 600 | 750 | QSK19-G5 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB910X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB910X-Q | 728 | 910 | 800 | 1000 | QSK23-G3 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB1030X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1030X-Q | 823 | 1030 | 900 | 1125 | QST30-G3 | 12V/TCW | DSE6120
+1789	tide-power	5002	60	FB1150X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1150X-Q | 920 | 1150 | 1012 | 1265 | QST30-G4 | 12V/TCW | DSE6120
+1789	tide-power	5002	60	FB1206X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1206X-Q | 965 | 1206 | 1160 | 1450 | QSK38-G5 | 12V/TCW | DSE6120
+1789	tide-power	5002	60	FB1418X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1418X-Q | 1134 | 1418 | 1250 | 1563 | KTA50-G3 | 16V/TCW | DSE4520
+1789	tide-power	5002	60	FB1594X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1594X-Q | 1275 | 1594 | 1400 | 1750 | QSK50-G3 | 16V/TCW | DSE6120
+1789	tide-power	5002	60	FB1619X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1619X-Q | 1295 | 1619 | 1500 | 1875 | KTA50-G9 | 16V/TCW | DSE4520
+1789	tide-power	5002	60	FB1706X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1706X-Q | 1365 | 1706 | 1500 | 1875 | QSK50-G4 | 16V/TCW | DSE6120
+1789	tide-power	5002	60	FB2281X-Q	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB2281X-Q | 1825 | 2281 | 2000 | 2500 | QSK60-G12 | 16V/TCW | DSE6120
+1789	tide-power	5002	60	FB11X-P	layout-công-suất: không thấy dòng	true	-	true	| FB11X-P | 9 | 11 | 10 | 12 | 403D-11G | 3L/NA | DSE4520
+1789	tide-power	5002	60	FB16X-P	layout-công-suất: không thấy dòng	true	-	true	| FB16X-P | 13 | 16 | 14 | 17 | 403D-15G | 3L/NA | DSE4520
+1789	tide-power	5002	60	FB18X-P	layout-công-suất: không thấy dòng	true	-	true	| FB18X-P | 14 | 18 | 16 | 20 | 403A-15G2 | 3L/NA | DSE4520
+1789	tide-power	5002	60	FB24X-P	layout-công-suất: không thấy dòng	true	-	true	| FB24X-P | 19 | 24 | 21 | 27 | 404D-22G | 4L/NA | DSE4520
+1789	tide-power	5002	60	FB35X-P	layout-công-suất: không thấy dòng	true	-	true	| FB35X-P | 28 | 35 | 31 | 38 | 1103A-33G | 3L/NA | DSE4520
+1789	tide-power	5002	60	FB50X-P	layout-công-suất: không thấy dòng	true	-	true	| FB50X-P | 40 | 50 | 45 | 56 | 1103A-33TG1 | 3L/TC | DSE4520
+1789	tide-power	5002	60	FB68X-P	layout-công-suất: không thấy dòng	true	-	true	| FB68X-P | 54 | 68 | 60 | 75 | 1103A-33TG2 | 3L/TC | DSE4520
+1789	tide-power	5002	60	FB75X-P	layout-công-suất: không thấy dòng	true	-	true	| FB75X-P | 60 | 75 | 67 | 84 | 1104A-44TG1 | 4L/TC | DSE4520
+1789	tide-power	5002	60	FB90X-P	layout-công-suất: không thấy dòng	true	-	true	| FB90X-P | 72 | 90 | 80 | 100 | 1104A-44TG2 | 4L/TC | DSE4520
+1789	tide-power	5002	60	FB112X-P	layout-công-suất: không thấy dòng	true	-	true	| FB112X-P | 90 | 112 | 100 | 125 | 1104C-44TAG2 | 4L/TCA | DSE4520
+1789	tide-power	5002	60	FB150X-P	layout-công-suất: không thấy dòng	true	-	true	| FB150X-P | 120 | 150 | 132 | 165 | 1106A-70TG1 | 6L/TC | DSE4520
+1789	tide-power	5002	60	FB169X-P	layout-công-suất: không thấy dòng	true	-	true	| FB169X-P | 135 | 169 | 150 | 188 | 1106A-70TAG2 | 6L/TCA | DSE4520
+1789	tide-power	5002	60	FB197X-P	layout-công-suất: không thấy dòng	true	-	true	| FB197X-P | 158 | 197 | 175 | 219 | 1106A-70TAG3 | 6L/TCA | DSE4520
+1789	tide-power	5002	60	FB225X-P	layout-công-suất: không thấy dòng	true	-	true	| FB225X-P | 180 | 225 | 200 | 250 | 1206A-E70TTAG1 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB364X-P	layout-công-suất: không thấy dòng	true	-	true	| FB364X-P | 290 | 364 | 320 | 400 | 1706A-E93TAG1 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB400X-P	layout-công-suất: không thấy dòng	true	-	true	| FB400X-P | 320 | 400 | 350 | 438 | 2206C-E13TAG2 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB438X-P	layout-công-suất: không thấy dòng	true	-	true	| FB438X-P | 350 | 438 | 400 | 500 | 2206A-E13TAG6 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB500X-P	layout-công-suất: không thấy dòng	true	-	true	| FB500X-P | 400 | 500 | 450 | 563 | 2506C-E15TAG1 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB569X-P	layout-công-suất: không thấy dòng	true	-	true	| FB569X-P | 455 | 569 | 500 | 625 | 2506C-E15TAG3 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB625X-P	layout-công-suất: không thấy dòng	true	-	true	| FB625X-P | 500 | 625 | 550 | 688 | 2806C-E18TAG1A | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB680X-P	layout-công-suất: không thấy dòng	true	-	true	| FB680X-P | 544 | 680 | 600 | 750 | 2806C-E18TAG3 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB802X-P	layout-công-suất: không thấy dòng	true	-	true	| FB802X-P | 642 | 802 | 710 | 888 | 2806A-E18TTAG5 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB813X-P	layout-công-suất: không thấy dòng	true	-	true	| FB813X-P | 650 | 813 | 716 | 895 | 2806A-E18TTAG6 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB850X-P	layout-công-suất: không thấy dòng	true	-	true	| FB850X-P | 680 | 850 | 750 | 938 | 2806A-E18TTAG7 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB750X-P	layout-công-suất: không thấy dòng	true	-	true	| FB750X-P | 600 | 750 | 660 | 825 | 4006-23TAG2A | 6L/TCA | DSE4520
+1789	tide-power	5002	60	FB850X-P	layout-công-suất: không thấy dòng	true	-	true	| FB850X-P | 680 | 850 | 755 | 944 | 4006-23TAG3A | 6L/TCA | DSE4520
+1789	tide-power	5002	60	FB884X-P	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB884X-P | 707 | 884 | 780 | 975 | 4008TAG1 | 8L/TCA | DSE4520
+1789	tide-power	5002	60	FB1000X-P	layout-công-suất: không thấy dòng	true	-	true	| FB1000X-P | 800 | 1000 | 880 | 1100 | 4008TAG2 | 8L/TCA | DSE4520
+1789	tide-power	5002	60	FB1000X-P2	layout-công-suất: không thấy dòng	true	-	true	| FB1000X-P2 | 800 | 1000 | 880 | 1100 | 4008-30TAG2 | 8L/TCA | DSE4520
+1789	tide-power	5002	60	FB1250X-P	layout-công-suất: không thấy dòng	true	-	true	| FB1250X-P | 1000 | 1250 | 1100 | 1375 | 4012-46TWG2A | 12/TCW | DSE4520
+1789	tide-power	5002	60	FB1375X-P	layout-công-suất: không thấy dòng	true	-	true	| FB1375X-P | 1100 | 1375 | 1200 | 1500 | 4012-46TWG3A | 12/TCW | DSE4520
+1789	tide-power	5002	60	FB1500X-P	layout-công-suất: không thấy dòng	true	-	true	| FB1500X-P | 1200 | 1500 | 1320 | 1650 | 4012-46TAG2A | 12/TCA | DSE4520
+1789	tide-power	5002	60	FB1700X-P	layout-công-suất: không thấy dòng	true	-	true	| FB1700X-P | 1360 | 1700 | 1500 | 1875 | 4012-46TAG3A | 12/TCA | DSE4520
+1789	tide-power	5002	60	FB563X-B	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB563X-B | 450 | 563 | 500 | 625 | 6M26G500/6 | 6L/TCA | DSE4520
+1789	tide-power	5002	60	FB625X-B	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB625X-B | 500 | 625 | 560 | 700 | 8M21G550/6 | 8V/TCA | DSE4520
+1789	tide-power	5002	60	FB650X-B	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB650X-B | 520 | 650 | 575 | 719 | 6M33G575/6 | 6L/TCA | DSE4520
+1789	tide-power	5002	60	FB688X-B	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB688X-B | 550 | 688 | 600 | 750 | 6M33G600/6 | 6L/TCA | DSE4520
+1789	tide-power	5002	60	FB750X-B	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB750X-B | 600 | 750 | 660 | 825 | 6M33G660/6 | 6L/TCA | DSE4520
+1789	tide-power	5002	60	FB900X-B	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB900X-B | 720 | 900 | 800 | 1000 | 12M26G800/6 | 12V/TCA | DSE4520
+1789	tide-power	5002	60	FB1000X-B	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1000X-B | 800 | 1000 | 900 | 1125 | 12M26G900/6 | 12V/TCA | DSE4520
+1789	tide-power	5002	60	FB1138X-B	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1138X-B | 910 | 1138 | 1000 | 1250 | 12M26G1000/6 | 12V/TCA | DSE4520
+1789	tide-power	5002	60	FB1250X-B	layout-công-suất: cùng dòng	true	-	true	| FB1250X-B | 1000 | 1250 | 1100 | 1375 | 12M33G1100/6 | 12V/TCA | DSE4520
+1789	tide-power	5002	60	FB1365X-B	layout-công-suất: cùng dòng	true	-	true	| FB1365X-B | 1092 | 1365 | 1200 | 1500 | 12M33G1200/6 | 12V/TCA | DSE4520
+1789	tide-power	5002	60	FB1500X-B	layout-công-suất: cùng dòng	true	-	true	| FB1500X-B | 1200 | 1500 | 1320 | 1650 | 12M33G1320/6 | 12V/TCA | DSE4520
+1789	tide-power	5002	60	FB1706X-B	layout-công-suất: cùng dòng	true	-	true	| FB1706X-B | 1365 | 1706 | 1500 | 1875 | 16M33G1500/6 | 16V/TCW | DSE4520
+1789	tide-power	5002	60	FB1875X-B	layout-công-suất: cùng dòng	true	-	true	| FB1875X-B | 1500 | 1875 | 1650 | 2063 | 16M33G1650/6 | 16V/TCW | DSE4520
+1789	tide-power	5002	60	FB2000X-B	layout-công-suất: cùng dòng	true	-	true	| FB2000X-B | 1600 | 2000 | 1750 | 2188 | 16M33G1750/6 | 16V/TCW | DSE4520
+1789	tide-power	5002	60	FB2250X-B	layout-công-suất: cùng dòng	true	-	true	| FB2250X-B | 1800 | 2250 | 2000 | 2500 | 20M33G2000/6 | 20V/TCW | DSE4520
+1789	tide-power	5002	60	FB2500X-B	layout-công-suất: cùng dòng	true	-	true	| FB2500X-B | 2000 | 2500 | 2200 | 2750 | 20M33G2200/6 | 20V/TCW | DSE4520
+1789	tide-power	5002	60	FB2557X-B	layout-công-suất: cùng dòng	true	-	true	| FB2557X-B | 2045 | 2557 | 2250 | 2813 | 12M55G2250/6 | 12V/TCW | DSE4520
+1789	tide-power	5002	60	FB2813X-B	layout-công-suất: cùng dòng	true	-	true	| FB2813X-B | 2250 | 2813 | 2500 | 3125 | 12M55G2500/6 | 12V/TCW | DSE4520
+1789	tide-power	5002	60	FB1750X-M	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1750X-M | 1400 | 1750 | 1540 | 1925 | 12V4000G43S | 12V/TCA | DSE6120
+1789	tide-power	5002	60	FB2000X-M	layout-công-suất: không thấy dòng	true	-	true	| FB2000X-M | 1600 | 2000 | 1760 | 2200 | 12V4000G83S | 12V/TCA | DSE6120
+1789	tide-power	5002	60	FB2250X-M	layout-công-suất: không thấy dòng	true	-	true	| FB2250X-M | 1800 | 2250 | 2000 | 2500 | 16V4000G43S | 16V/TCA | DSE6120
+1789	tide-power	5002	60	FB2625X-M	layout-công-suất: không thấy dòng	true	-	true	| FB2625X-M | 2100 | 2625 | 2300 | 2875 | 16V4000G83S | 16V/TCA | DSE6120
+1789	tide-power	5002	60	FB2875X-M	layout-công-suất: không thấy dòng	true	-	true	| FB2875X-M | 2300 | 2875 | 2500 | 3125 | 20V4000G43S | 20V/TCA | DSE6120
+1789	tide-power	5002	60	FB3125X-M	layout-công-suất: không thấy dòng	true	-	true	| FB3125X-M | 2500 | 3125 | 2750 | 3438 | 20V4000G83S | 20V/TCA | DSE6120
+1789	tide-power	5002	60	FB3500X-M	layout-công-suất: không thấy dòng	true	-	true	| FB3500X-M | 2800 | 3500 | 3080 | 3850 | 20V4000G83LS | 20V/TCA | DSE6120
+1789	tide-power	5002	60	FB194X-K	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB194X-K | 155 | 194 | 170 | 213 | P086TI-1 | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB230X-K	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB230X-K | 184 | 230 | 200 | 250 | P086TI | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB313X-K	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB313X-K | 250 | 313 | 268 | 335 | P126TI | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB348X-K	layout-công-suất: không thấy dòng	true	-	true	| FB348X-K | 278 | 348 | 310 | 388 | P126TI-II | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB400X-K	layout-công-suất: không thấy dòng	true	-	true	| FB400X-K | 320 | 400 | 352 | 440 | DP126LB | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB440X-K	layout-công-suất: không thấy dòng	true	-	true	| FB440X-K | 352 | 440 | 400 | 500 | P158LE | 8V/TCA | DSE6120
+1789	tide-power	5002	60	FB520X-K	layout-công-suất: không thấy dòng	true	-	true	| FB520X-K | 416 | 520 | 460 | 575 | DP158LC | 8V/TCA | DSE6120
+1789	tide-power	5002	60	FB563X-K	layout-công-suất: không thấy dòng	true	-	true	| FB563X-K | 450 | 563 | 500 | 625 | DP158LD | 8V/TCA | DSE6120
+1789	tide-power	5002	60	FB625X-K	layout-công-suất: không thấy dòng	true	-	true	| FB625X-K | 500 | 625 | 550 | 688 | DP180LA | 10V/TCA | DSE6120
+1789	tide-power	5002	60	FB675X-K	layout-công-suất: không thấy dòng	true	-	true	| FB675X-K | 540 | 675 | 600 | 750 | DP180LB | 10V/TCA | DSE6120
+1789	tide-power	5002	60	FB790X-K	layout-công-suất: không thấy dòng	true	-	true	| FB790X-K | 632 | 790 | 700 | 875 | DP222LB | 12V/TCA | DSE6120
+1789	tide-power	5002	60	FB842X-K	layout-công-suất: không thấy dòng	true	-	true	| FB842X-K | 674 | 842 | 744 | 930 | DP222LC | 12V/TCA | DSE6120
+1789	tide-power	5002	60	FB875X-K	layout-công-suất: không thấy dòng	true	-	true	| FB875X-K | 700 | 875 | 770 | 963 | DP222CA | 12V/TCA | DSE6120
+1789	tide-power	5002	60	FB925X-K	layout-công-suất: không thấy dòng	true	-	true	| FB925X-K | 740 | 925 | 814 | 1018 | DP222CB | 12V/TCA | DSE6120
+1789	tide-power	5002	60	FB1031X-K	layout-công-suất: không thấy dòng	true	-	true	| FB1031X-K | 825 | 1031 | 908 | 1135 | DP222CC | 12V/TCA | DSE6120
+1789	tide-power	5002	60	FB875X-K	layout-công-suất: không thấy dòng	true	-	true	| FB875X-K | 700 | 875 | 770 | 963 | DP222CAS | 12V/TCA | DSE6120
+1789	tide-power	5002	60	FB925X-K	layout-công-suất: không thấy dòng	true	-	true	| FB925X-K | 740 | 925 | 814 | 1018 | DP222CBS | 12V/TCA | DSE6120
+1789	tide-power	5002	60	FB1031X-K	layout-công-suất: không thấy dòng	true	-	true	| FB1031X-K | 825 | 1031 | 908 | 1135 | DP222CCS | 12V/TCA | DSE6120
+1789	tide-power	5002	60	FB1150X-S	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1150X-S | 920 | 1150 | 1000 | 1250 | S12H-PTA | 12V/TCW | DSE6120
+1789	tide-power	5002	60	FB1350X-S	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1350X-S | 1080 | 1350 | 1200 | 1500 | S12R-PTA | 12V/TCW | DSE6120
+1789	tide-power	5002	60	FB1500X-S	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1500X-S | 1200 | 1500 | 1320 | 1650 | S12R-PTA2 | 12V/TCW | DSE6120
+1789	tide-power	5002	60	FB1700X-S	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1700X-S | 1360 | 1700 | 1500 | 1875 | S12R-PTAA2 | 12V/TCA | DSE6120
+1789	tide-power	5002	60	FB1800X-S	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1800X-S | 1440 | 1800 | 1600 | 2000 | S16R-PTA | 16V/TCW | DSE6120
+1789	tide-power	5002	60	FB2000X-S	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB2000X-S | 1600 | 2000 | 1760 | 2200 | S16R-PTA2 | 16V/TCW | DSE6120
+1789	tide-power	5002	60	FB2250X-S	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB2250X-S | 1800 | 2250 | 2000 | 2500 | S16R-PTAA2 | 16V/TCA | DSE6120
+1789	tide-power	5002	60	FB712X-R	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB712X-R | 570 | 712 | 627 | 784 | S6R2-PTA-C | 6L/TCW | DSE6120
+1789	tide-power	5002	60	FB825X-R	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB825X-R | 660 | 825 | 726 | 907 | S6R2-PTAA-C | 6L/TCA | DSE6120
+1789	tide-power	5002	60	FB1375X-R	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1375X-R | 1100 | 1375 | 1210 | 1513 | S12R-PTA-C | 12V/TCW | DSE6120
+1789	tide-power	5002	60	FB1500X-R	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1500X-R | 1200 | 1500 | 1320 | 1650 | S12R-PTA2-C | 12V/TCW | DSE6120
+1789	tide-power	5002	60	FB1650X-R	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1650X-R | 1320 | 1650 | 1450 | 1815 | S12R-PTAA2-C | 12V/TCA | DSE6120
+1789	tide-power	5002	60	FB1850X-R	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB1850X-R | 1480 | 1850 | 1628 | 2035 | S16R-PTA-C | 16V/TCW | DSE6120
+1789	tide-power	5002	60	FB2063X-R	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB2063X-R | 1650 | 2063 | 1816 | 2270 | S16R-PTA2-C | 16V/TCW | DSE6120
+1789	tide-power	5002	60	FB2200X-R	layout-công-suất: dòng dưới (lệch)	true	-	true	| FB2200X-R | 1760 | 2200 | 1936 | 2420 | S16R-PTAA2-C | 16V/TCA | DSE6120
