@@ -82,9 +82,11 @@ function powGroup(c) {
   }
   return out;
 }
-// Khí thải của tờ hãng {scale, level} → mã ô lọc (bảng tường minh viết riêng): thang null → "?".
+// Khí thải của tờ hãng {scale, level, word?} → mã ô lọc (bảng tường minh viết riêng): thang null → chữ nguồn giữ ở `word` ("Tier" →
+// "?tier", "Stage" → "?stage", loc-dong-co-tiep C2), không có chữ → "?".
 const EMIS_SC = new Set(["EPA Tier", "EU Stage", "CN", "Euro", "IMO"]);
-const emisSheet = (x) => (!x || typeof x !== "object" ? "khac" : (x.scale == null || EMIS_SC.has(x.scale)) && /^[1-6](A|B|F|i)?$/.test(String(x.level ?? "")) ? `${x.scale ?? "?"}|${x.level}` : "khac");
+const noScale = (x) => (x.word === "Tier" ? "?tier" : x.word === "Stage" ? "?stage" : "?");
+const emisSheet = (x) => (!x || typeof x !== "object" ? "khac" : (x.scale == null || EMIS_SC.has(x.scale)) && /^[1-6](A|B|F|i)?$/.test(String(x.level ?? "")) ? `${x.scale ?? noScale(x)}|${x.level}` : "khac");
 const speeds = (s) => [...nf(s).replace(/\d+\s*hz/gi, " ").replace(/\(.*?\)/g, " ").matchAll(/(?<![\d.,])\d{3,4}(?![\d.,])/g)].map((m) => Number(m[0])).filter((n) => n >= 300 && n <= 6000);
 // `any`: luật cũ (bản đầu #1668: mọi giá trị) để đếm model đổi kết quả; mặc định luật giá trị chính (điều phối 14/12/2026): xi lanh,
 // tỉ số nén chỉ giá trị in đậm = values[0] + giá trị ngang số NCC (đường cũ), std.top (bản chuẩn); bố trí nhiều NCC nhất cả hai đường.
@@ -160,6 +162,15 @@ function withMk(e, k0) {
   const emisMk = () => (doc.makerKeys || []).includes("emission") ? [...new Set((doc.fields.emission || []).filter((it) => it && it.maker && own(it.ids).length).flatMap((it) => (Array.isArray(it.value) ? it.value : [it.value]).map(emisSheet)))] : [];
   // Không NCC nào ghi khí thải (không có nhóm) mà tờ hãng có: chi tiết thêm dòng của mục → ô lọc theo tờ.
   if (!groupsOf(e).some((g) => g.key === "emission")) { const xs = emisMk(); if (xs.length) k.emis = xs; }
+  // Cùng cách cho điều tốc / làm mát / khởi động / nạp khí (loc-dong-co-tiep C3): không nhóm nào mà doc ghi khoá ở makerKeys → chữ của
+  // mục có cờ maker (id ∩ makers), mỗi giá trị đọc riêng bằng indep rồi hợp lại; nạp khí đọc cả tập (nhóm nhiều NCC nhất).
+  for (const [key, fld] of Object.entries(SHEET)) {
+    if (groupsOf(e).some((g) => g.key === key && g.scope !== "genset") || !(doc.makerKeys || []).includes(key)) continue;
+    const vs = (doc.fields[fld] || []).filter((it) => it && it.maker && own(it.ids).length).map((it) => ({ value: `${it.value}${it.unit ? ` ${it.unit}` : ""}`, label: "", suppliers: own(it.ids) }));
+    if (!vs.length) continue;
+    const f = FK[key], got = key === "asp" ? fake([{ key, values: vs }]).asp || [] : [...new Set(vs.flatMap((v) => fake([{ key, values: [v] }])[f] || []))];
+    if (got.length) k[f] = got;
+  }
   for (const g of groupsOf(e)) { // chỉ lấy danh sách nhóm (khoá + giá trị catalog); số bản chuẩn đọc lại từ doc bên dưới
     if (!FK[g.key] || g.scope === "genset") continue;
     const name = { cyl: "cyl", compr: "compr", speed: "speed", engPower: "power" }[g.key], c = name && S.groupOf(name, doc.fields);
@@ -310,5 +321,7 @@ if (std.size) {
 const anyChanged = old.filter((k, i) => ["cyl", "lay", "compr"].some((f) => !same(k[f], mine0[i][f]))).length;
 console.log(`đổi do luật giá trị chính, ít nhất một trong ba ô: ${anyChanged} model`);
 if (opt("--json")) fs.writeFileSync(opt("--json"), JSON.stringify({ engines: built.engines.length, std: std.size, viaStd, table, bad, changed, anyChanged }, null, 1));
+// --keys <tệp>: khoá lọc của trang từng động cơ (mỗi dòng: khoá, model, hãng, JSON khoá) để so trước ↔ sau giữa hai lượt chạy.
+if (opt("--keys")) fs.writeFileSync(opt("--keys"), built.engines.map((e, i) => [e.key, e.model, e.make || "", JSON.stringify(Object.fromEntries(Object.entries(page[i]).sort(([a], [b]) => (a < b ? -1 : 1)).map(([f, x]) => [f, [...x].map(String).sort()])))].join("\t")).join("\n") + "\n");
 console.log(bad.length ? `LỆCH ${bad.length}:\n` + bad.map((b) => JSON.stringify(b)).join("\n") : "0 lệch");
 process.exit(bad.length ? 1 : 0);

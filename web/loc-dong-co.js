@@ -128,14 +128,16 @@
 
   // Khí thải của TỜ HÃNG (bản chuẩn lưu [{ scale, level }], loc-dong-co-cs, Khoa duyệt 15/12/2026): đổi sang mã ô lọc bằng bảng tường minh.
   // Thang không có trong bảng / mức không đúng dạng spec-norm → "khac". Thang null (tờ ghi "Tier 3", "Stage IIIA" không kèm EPA / EU /
-  // China) → "?" ("Mức … (không rõ thang)"): KHÔNG gán thang; bản chuẩn không giữ chữ "Tier" / "Stage" nên cũng không tách ?tier / ?stage.
+  // China) → KHÔNG gán thang: bản chuẩn giữ chữ nguồn ở `word` (loc-dong-co-tiep C2, Khoa 15/12/2026) → "Tier" = "?tier", "Stage" = "?stage"
+  // (cùng mã của emisOf, đường NCC); không có `word` (mức trơn) → "?" ("Mức … (không rõ thang)").
   const EMIS_STD_SCALE = { "EPA Tier": "EPA Tier", "EU Stage": "EU Stage", CN: "CN", Euro: "Euro", IMO: "IMO" };
+  const EMIS_STD_WORD = { Tier: "?tier", Stage: "?stage" };
   const EMIS_STD_LEVEL = /^[1-6](?:A|B|F|i)?$/;
   function emisStdIds(list) {
     const out = [];
     for (const x of Array.isArray(list) ? list : [list]) {
       if (!x || typeof x !== "object") { add(out, OTHER); continue; }
-      const sc = x.scale == null ? "?" : EMIS_STD_SCALE[x.scale], lv = x.level == null ? "" : String(x.level);
+      const sc = x.scale == null ? EMIS_STD_WORD[x.word] || "?" : EMIS_STD_SCALE[x.scale], lv = x.level == null ? "" : String(x.level);
       add(out, sc && EMIS_STD_LEVEL.test(lv) ? `${sc}|${lv}` : OTHER);
     }
     return out.length ? out : [OTHER];
@@ -339,12 +341,25 @@
     for (const it of more.sheet.emission || []) if ((it.ids || []).some((id) => makers.has(id))) emisStdIds(it.value).forEach((x) => add(ids, x));
     return ids.length ? { emis: ids } : null;
   };
+  // Nhóm đường cũ (điều tốc / làm mát / khởi động / nạp khí) theo chữ của tờ hãng: mục có cờ maker, id ∩ makers, khi doc ghi khoá ở makerKeys.
+  const sheetOld = (key, more, makers) => {
+    if (!SHEET_FIELD[key] || !more || !more.keys || !more.keys.has(key) || !more.sheet) return null;
+    const vals = (more.sheet[SHEET_FIELD[key]] || []).map((it) => ({ value: `${it.value}${it.unit ? ` ${it.unit}` : ""}`, label: "", suppliers: (it.ids || []).filter((id) => makers.has(id)) })).filter((v) => v.suppliers.length);
+    return vals.length ? oldKeys(key, vals) : null;
+  };
   function withMakers(k, groups, makers, more = null) {
     const S = root.GenbidSpecStd;
     if (!S || !makers || !makers.size) return k;
     let out = null;
     const own = (groups || []).filter((g) => g && g.scope !== "genset");
     if (!own.some((g) => g.key === "emission")) { const mk = sheetEmis(more, makers); if (mk) { out = { ...k }; out.emis = mk.emis; } }
+    // Không NCC nào ghi nhóm (không có nhóm) mà tờ hãng có (loc-dong-co-tiep C3, Khoa duyệt 15/12/2026): chi tiết thêm dòng của mục
+    // (catEngOwnHtml) → ô lọc theo chữ của tờ, cùng cách khí thải.
+    for (const key of Object.keys(SHEET_FIELD)) {
+      if (own.some((g) => g.key === key)) continue;
+      const mk = sheetOld(key, more, makers), f = GK[key];
+      if (mk && (mk[f] || []).length) { out ||= { ...k }; out[f] = mk[f]; }
+    }
     for (const g of groups || []) {
       if (!g || !GK[g.key] || g.scope === "genset") continue;
       let mk = null;
@@ -352,10 +367,7 @@
         const sp = S.makerSplitOld(g.values, makers);
         if (sp.mk.length) mk = oldKeys(g.key, sp.mk);
         else if (g.key === "emission") mk = sheetEmis(more, makers);
-        else if (SHEET_FIELD[g.key] && more && more.keys && more.keys.has(g.key) && more.sheet) {
-          const vals = (more.sheet[SHEET_FIELD[g.key]] || []).map((it) => ({ value: `${it.value}${it.unit ? ` ${it.unit}` : ""}`, label: "", suppliers: (it.ids || []).filter((id) => makers.has(id)) })).filter((v) => v.suppliers.length);
-          if (vals.length) mk = oldKeys(g.key, vals);
-        }
+        else mk = sheetOld(g.key, more, makers);
       } else {
         const def = S.GROUPS[g.sname], sp = def && S.makerSplit(g.fields, def.fields, makers);
         if (!sp || !Object.keys(sp.mk).length) continue;

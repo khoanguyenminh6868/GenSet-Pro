@@ -261,8 +261,15 @@ const condOf = (n) => { const c = Object.fromEntries(Object.entries(n?.cond || {
 // Emission levels as spec-norm reads them ([{ scale, level, text }]): kept as structure, never turned into text (String()
 // of an object gave "[object Object]" for every emission value). The scale stays null when the source names none (no
 // guess); `text` is the source's spelling, left to `raw`, so "Tier 2" and "T2" of one scale are one value. Sorted, no repeats.
+// Thang null (loc-dong-co-tiep C2, Khoa duyệt 15/12/2026): giữ CHỮ nguồn ghi, không gán thang — `word: "Tier"` khi chữ là "Tier" / "T3",
+// `word: "Stage"` khi chữ là "Stage" (cùng luật emisOf của web/loc-dong-co.js), để ô lọc ra "Tier … / Stage … (không rõ thang)" như
+// đường NCC. Chữ khác (mức trơn "II") thì không có `word`.
+const levelWord = (t) => (/tier|^t\s*\d/i.test(String(t ?? "")) ? "Tier" : /stage/i.test(String(t ?? "")) ? "Stage" : null);
 export function levelsOf(e) {
-  const list = (Array.isArray(e) ? e : [e]).filter((x) => x && typeof x === "object").map((x) => ({ scale: x.scale ?? null, level: x.level ?? null }));
+  const list = (Array.isArray(e) ? e : [e]).filter((x) => x && typeof x === "object").map((x) => {
+    const o = { scale: x.scale ?? null, level: x.level ?? null }, w = o.scale == null ? (x.word === "Tier" || x.word === "Stage" ? x.word : levelWord(x.text)) : null;
+    return w ? { ...o, word: w } : o;
+  });
   const seen = new Map(list.map((x) => [stable(x), x]));
   return [...seen.keys()].sort(cmp).map((k) => seen.get(k));
 }
@@ -546,6 +553,7 @@ export function withEnc(u) {
   const specs = (u.specs || []).map((sp) => { const t = tag.find((x) => x.key === sp.key && x.label === sp.label && x.value === sp.value); return t ? { ...sp, build: t.build } : sp; });
   return { ...u, specs: [...specs, ...add.map(({ same, ...x }) => x)] };
 }
+const CAPACITY_TEXT = new Set(["coolant_capacity", "oil_capacity"]);
 function addSpecs(bag, part, u0, rows, audit, ctx, geo = undefined) {
   const u = withEnc(u0);
   const norm = SN.normalizeRecord(u, rows);
@@ -561,6 +569,9 @@ function addSpecs(bag, part, u0, rows, audit, ctx, geo = undefined) {
     if (hps) { n = hps; pre.push("hp-toc-do"); }
     let f = fieldFor(part, sp, n);
     if (!f) { if (byKey[part][sp.key]) audit?.({ part, ...ctx, u, sp, n, drop: "load-khac" }); continue; }
+    // so-hang-tiep D: dung tích nước làm mát / dầu mà spec-norm (capacity) không đọc ra một số lít → giữ NGUYÊN VĂN ô như trước khi có
+    // bộ đọc (valueOf không có n: chữ, missing "number-text"), không bỏ mục.
+    if (n && CAPACITY_TEXT.has(f.id) && !SN.hasValue(n)) n = null;
     const coolOnly = part === "engine" && f.id === "aspiration" && !n && CHARGE_COOL_ONLY.test(NFKC(sp.value));
     if (coolOnly) f = fieldOf.engine.charge_cooling;
     // The catalog key aircool holds charge-air AND piston cooling; the field charge_cooling is the charge air only. "Piston Cooling |

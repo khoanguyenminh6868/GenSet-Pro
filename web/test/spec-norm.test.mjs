@@ -320,6 +320,18 @@ const CASES = [
   ["elecv", "起动机电压 Start Motor Voltage (V)", "24", null, { unit: "VDC", num: 24, missing: [] }], // shanhua
   ["elecv", "Engine Electrical System", "24", null, { num: 24, missing: ["unit"] }], // powerpack: unit cell not passed
   ["elecv", "Starting Voltage", "12V/24V", null, { missing: ["value"] }], // two systems: not read
+  // dung tích nước làm mát / dầu (so-hang-tiep D, 15/12/2026): lít như nguồn ghi; nhãn ghi (l) thì đơn vị theo nhãn; khác thì nguyên văn
+  ["coolant", "Total coolant capacity", "10.2 litres", null, { unit: "L", num: 10.2, missing: [] }], // perkins n1032
+  ["coolant", "Coolant capacity (l)", "152.0", null, { unit: "L", num: 152, missing: [] }], // cummins-engines n1001: đơn vị ở nhãn
+  ["coolant", "冷却液容量(L)", "26", null, { unit: "L", num: 26, missing: [] }],
+  ["coolant", "Coolant capacity", "10.2", null, { unit: null, num: 10.2, missing: ["unit"] }], // không đâu ghi đơn vị
+  ["coolant", "Coolant capacity", "4 gal", null, { missing: ["value"] }], // gallon: giữ nguyên văn, không quy đổi
+  ["coolant", "Coolant capacity", "18-20 L", null, { missing: ["value"] }], // khoảng: giữ nguyên văn
+  ["oil", "Total lubrication system capacity", "7.9 litres", null, { unit: "L", num: 7.9, missing: [] }], // perkins n1032
+  ["oil", "润滑油容量(L)", "16", null, { unit: "L", num: 16, missing: [] }],
+  ["oil", "Lube oil capacity", "Max. 35 liters , Min. 18", null, { missing: ["value"] }], // hai số: nguyên văn
+  ["oil", "Oil capacity", "8,3", null, { unit: null, num: 8.3, missing: ["unit"] }],
+  ["oil", "机油容量", "18升", null, { unit: "L", num: 18, missing: [] }],
 ];
 
 for (const [key, label, value, ctx, want] of CASES) {
