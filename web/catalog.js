@@ -7637,6 +7637,9 @@
     // 2.27 L, and jet-power, landtop, pauway, powerzoo, voltgent, waeta, yunding write 85 × 100, 4 cylinders, 2.3 L for 4Z2.3-G11 / -G21.
     { supplierId: "genlitec", n: 1010, model: "4Z2.3-G21", bore: "85 x110", why: "tờ ghi 85 x110; 7 NCC khác ghi 85×100 cho 4Z2.3-G21 / -G11, 4 xi lanh, 2.3 L (Khoa 24/11/2026: bỏ riêng đường kính × hành trình)" },
     { supplierId: "genlitec", n: 1012, model: "4Z2.3-G11", bore: "85 x110", why: "tờ ghi 85 x110; 7 NCC khác ghi 85×100 cho 4Z2.3-G21 / -G11, 4 xi lanh, 2.3 L (Khoa 01/12/2026, quyết định cũ cùng dòng: bỏ riêng đường kính × hành trình)" },
+    // genlitec n1041 GSC20S6-II (sua-nho-1412-b, Khoa duyệt 14/12/2026): "| Bore x Stroke (mm) | 80 x100" → 4 × π/4 × 80² × 100 = 2.01 L
+    // ≠ "| Displacement (L) | 2.3"; cùng 7 NCC ghi 85×100 / 4 xi lanh / 2.3 L cho 4Z2.3-G21 / -G11 như n1010 / n1012.
+    { supplierId: "genlitec", n: 1041, model: "4Z2.3-G21", bore: "80 x100", why: "tờ ghi 80 x100; 7 NCC khác ghi 85×100 cho 4Z2.3-G21 / -G11, 4 xi lanh, 2.3 L (Khoa 14/12/2026 sua-nho-1412-b: bỏ riêng ô nòng / hành trình, như n1010 / n1012)" },
   ];
   function sheetGates(specs, o, power, rec, note) {
     const drop = (sp, why) => { const i = specs.indexOf(sp); if (i >= 0) { specs.splice(i, 1); note(null, "tờ: số trái luật kiểm chéo", `${sp.key} ${sp.value}: ${why}`); } };
