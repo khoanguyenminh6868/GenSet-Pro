@@ -1,0 +1,2 @@
+- [ ] C1 | chặn: không | do-gop vẫn lấy cỡ máy (`kvas`, `sizesOf`) từ bidhist, bot thật lấy từ Phân tích (`sizesFor`) | đề xuất: việc riêng, đo cũ ↔ mới như do-gop-hsmttext
+- [ ] C2 | chặn: không | mặc định do-gop nay là `--text bot`: số mới không so thẳng với lượt đo cũ (kiểu bidhist) | đề xuất: giữ mặc định bot, so với lượt cũ thì chạy `--text bidhist`; kiểu chữ ghi ở `meta.chu`
