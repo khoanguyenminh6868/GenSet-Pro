@@ -1,0 +1,392 @@
+bản ghi cũ=85981 mới=85981 giống=85973 đổi=8 mất=0 thêm=0
+ĐỔI	genlitec|211|98|L|engine	specsĐổi=true
+  cũ specs: [["speed","1500 rpm (50Hz)","Rated Speed"]]
+  mới specs: [["disp","38 L (2300 in³)","Displacement"],["speed","1500 rpm (50Hz)","Rated Speed"]]
+  cũ norm: [{"key":"speed","unit":"rpm","op":null,"missing":[],"num":1500}]
+  mới norm: [{"key":"disp","unit":"L","op":null,"missing":[],"num":38},{"key":"speed","unit":"rpm","op":null,"missing":[],"num":1500}]
+ĐỔI	genlitec|223|107|L|engine	specsĐổi=true
+  cũ specs: [["speed","1500 rpm","Rated Speed"],["exhTemp","484°C","Prime Exhaust Gas Temperature"],["exhTemp","498°C","Standby Exhaust Gas Temperature"]]
+  mới specs: [["disp","14 L (855 in³)","Displacement"],["speed","1500 rpm","Rated Speed"],["exhTemp","484°C","Prime Exhaust Gas Temperature"],["exhTemp","498°C","Standby Exhaust Gas Temperature"]]
+  cũ norm: [{"key":"speed","unit":"rpm","op":null,"missing":[],"num":1500},{"key":"exhTemp","unit":"°C","op":null,"cond":{"rating":"prime"},"missing":[],"num":484},{"key":"exhTemp","unit":"°C","op":null,"cond":{"rating":"standby"},"missing":[],"num":498}]
+  mới norm: [{"key":"disp","unit":"L","op":null,"missing":[],"num":14},{"key":"speed","unit":"rpm","op":null,"missing":[],"num":1500},{"key":"exhTemp","unit":"°C","op":null,"cond":{"rating":"prime"},"missing":[],"num":484},{"key":"exhTemp","unit":"°C","op":null,"cond":{"rating":"standby"},"missing":[],"num":498}]
+ĐỔI	genlitec|419|289|L|engine	specsĐổi=true
+  cũ specs: [["phase","3 Phase, 4 Wires","Phase & Wire"],["pf","0.8","Power Factor"],["voltage","220/380V, 230/400V, 240/415V","Voltage"],["tank","750L","Fuel Tank Capacity"],["engType","4 Cycle, In-line, 6 Cylinder","Engine Type"],["cyl","6","Cylinder Number"],["bore","159 x 159 mm","Bore x Stroke"],["speed","1500 RPM","Rated Speed"]]
+  mới specs: [["phase","3 Phase, 4 Wires","Phase & Wire"],["pf","0.8","Power Factor"],["voltage","220/380V, 230/400V, 240/415V","Voltage"],["tank","750L","Fuel Tank Capacity"],["engType","4 Cycle, In-line, 6 Cylinder","Engine Type"],["cyl","6","Cylinder Number"],["bore","159 x 159 mm","Bore x Stroke"],["disp","19L (1150 in³)","Displacement"],["speed","1500 RPM","Rated Speed"]]
+  cũ norm: [{"key":"phase","unit":null,"op":null,"cond":{"wires":[4]},"missing":[],"num":3},{"key":"pf","unit":null,"op":null,"missing":[],"num":0.8},{"key":"voltage","unit":"V","op":null,"missing":[],"options":[[220,380],[230,400],[240,415]]},{"key":"tank","unit":"L","op":null,"missing":["enclosure"],"num":750},{"key":"cyl","unit":null,"op":null,"missing":["layout"],"count":6},{"key":"bore","unit":"mm","op":null,"missing":[],"bore":{"bore":159,"stroke":159}},{"key":"speed","unit":"rpm","op":null,"missing":[],"num":1500}]
+  mới norm: [{"key":"phase","unit":null,"op":null,"cond":{"wires":[4]},"missing":[],"num":3},{"key":"pf","unit":null,"op":null,"missing":[],"num":0.8},{"key":"voltage","unit":"V","op":null,"missing":[],"options":[[220,380],[230,400],[240,415]]},{"key":"tank","unit":"L","op":null,"missing":["enclosure"],"num":750},{"key":"cyl","unit":null,"op":null,"missing":["layout"],"count":6},{"key":"bore","unit":"mm","op":null,"missing":[],"bore":{"bore":159,"stroke":159}},{"key":"disp","unit":"L","op":null,"missing":[],"num":19},{"key":"speed","unit":"rpm","op":null,"missing":[],"num":1500}]
+ĐỔI	genlitec|439|309|L|engine	specsĐổi=true
+  cũ specs: [["speed","1500 rpm","Rated Speed"]]
+  mới specs: [["disp","14 L (855 in³)","Displacement"],["speed","1500 rpm","Rated Speed"]]
+  cũ norm: [{"key":"speed","unit":"rpm","op":null,"missing":[],"num":1500}]
+  mới norm: [{"key":"disp","unit":"L","op":null,"missing":[],"num":14},{"key":"speed","unit":"rpm","op":null,"missing":[],"num":1500}]
+ĐỔI	genlitec|514|383|L|engine	specsĐổi=true
+  cũ specs: [["phase","3 Phase, 4 Wires","Phase & Wire"],["pf","0.8","Power Factor"],["voltage","220/380V, 230/400V, 240/415V","Voltage"],["tank","800L","Fuel Tank Capacity"],["engType","4 Stroke, In-line, 6 Cylinder","Engine Type"],["cyl","6","Cylinder Number"],["bore","159 x 159 mm","Bore x Stroke"],["speed","1500 RPM","Rated Speed"]]
+  mới specs: [["phase","3 Phase, 4 Wires","Phase & Wire"],["pf","0.8","Power Factor"],["voltage","220/380V, 230/400V, 240/415V","Voltage"],["tank","800L","Fuel Tank Capacity"],["engType","4 Stroke, In-line, 6 Cylinder","Engine Type"],["cyl","6","Cylinder Number"],["bore","159 x 159 mm","Bore x Stroke"],["disp","19L (1150 in³)","Displacement"],["speed","1500 RPM","Rated Speed"]]
+  cũ norm: [{"key":"phase","unit":null,"op":null,"cond":{"wires":[4]},"missing":[],"num":3},{"key":"pf","unit":null,"op":null,"missing":[],"num":0.8},{"key":"voltage","unit":"V","op":null,"missing":[],"options":[[220,380],[230,400],[240,415]]},{"key":"tank","unit":"L","op":null,"missing":["enclosure"],"num":800},{"key":"cyl","unit":null,"op":null,"missing":["layout"],"count":6},{"key":"bore","unit":"mm","op":null,"missing":[],"bore":{"bore":159,"stroke":159}},{"key":"speed","unit":"rpm","op":null,"missing":[],"num":1500}]
+  mới norm: [{"key":"phase","unit":null,"op":null,"cond":{"wires":[4]},"missing":[],"num":3},{"key":"pf","unit":null,"op":null,"missing":[],"num":0.8},{"key":"voltage","unit":"V","op":null,"missing":[],"options":[[220,380],[230,400],[240,415]]},{"key":"tank","unit":"L","op":null,"missing":["enclosure"],"num":800},{"key":"cyl","unit":null,"op":null,"missing":["layout"],"count":6},{"key":"bore","unit":"mm","op":null,"missing":[],"bore":{"bore":159,"stroke":159}},{"key":"disp","unit":"L","op":null,"missing":[],"num":19},{"key":"speed","unit":"rpm","op":null,"missing":[],"num":1500}]
+ĐỔI	genlitec|570|438|L|engine	specsĐổi=true
+  cũ specs: [["phase","3 Phase, 4 Wires","Phase & Wire"],["pf","0.8","Power Factor"],["voltage","220/380V, 230/400V, 240/415V","Voltage"],["tank","750L","Fuel Tank Capacity"],["engType","4 Cycle, In-line, 6 Cylinder","Engine Type"],["cyl","6","Cylinder Number"],["bore","159 x 159 mm","Bore x Stroke"],["speed","1500 RPM","Rated Speed"]]
+  mới specs: [["phase","3 Phase, 4 Wires","Phase & Wire"],["pf","0.8","Power Factor"],["voltage","220/380V, 230/400V, 240/415V","Voltage"],["tank","750L","Fuel Tank Capacity"],["engType","4 Cycle, In-line, 6 Cylinder","Engine Type"],["cyl","6","Cylinder Number"],["bore","159 x 159 mm","Bore x Stroke"],["disp","19L (1150 in³)","Displacement"],["speed","1500 RPM","Rated Speed"]]
+  cũ norm: [{"key":"phase","unit":null,"op":null,"cond":{"wires":[4]},"missing":[],"num":3},{"key":"pf","unit":null,"op":null,"missing":[],"num":0.8},{"key":"voltage","unit":"V","op":null,"missing":[],"options":[[220,380],[230,400],[240,415]]},{"key":"tank","unit":"L","op":null,"missing":["enclosure"],"num":750},{"key":"cyl","unit":null,"op":null,"missing":["layout"],"count":6},{"key":"bore","unit":"mm","op":null,"missing":[],"bore":{"bore":159,"stroke":159}},{"key":"speed","unit":"rpm","op":null,"missing":[],"num":1500}]
+  mới norm: [{"key":"phase","unit":null,"op":null,"cond":{"wires":[4]},"missing":[],"num":3},{"key":"pf","unit":null,"op":null,"missing":[],"num":0.8},{"key":"voltage","unit":"V","op":null,"missing":[],"options":[[220,380],[230,400],[240,415]]},{"key":"tank","unit":"L","op":null,"missing":["enclosure"],"num":750},{"key":"cyl","unit":null,"op":null,"missing":["layout"],"count":6},{"key":"bore","unit":"mm","op":null,"missing":[],"bore":{"bore":159,"stroke":159}},{"key":"disp","unit":"L","op":null,"missing":[],"num":19},{"key":"speed","unit":"rpm","op":null,"missing":[],"num":1500}]
+ĐỔI	genlitec|589|456|L|engine	specsĐổi=true
+  cũ specs: [["speed","1500 rpm","Rated Speed"]]
+  mới specs: [["disp","14 L (855 in³)","Displacement"],["speed","1500 rpm","Rated Speed"]]
+  cũ norm: [{"key":"speed","unit":"rpm","op":null,"missing":[],"num":1500}]
+  mới norm: [{"key":"disp","unit":"L","op":null,"missing":[],"num":14},{"key":"speed","unit":"rpm","op":null,"missing":[],"num":1500}]
+ĐỔI	genlitec|635|501|L|engine	specsĐổi=true
+  cũ specs: [["speed","1500 rpm","Rated Speed"]]
+  mới specs: [["disp","14 L (855 in³)","Displacement"],["speed","1500 rpm","Rated Speed"]]
+  cũ norm: [{"key":"speed","unit":"rpm","op":null,"missing":[],"num":1500}]
+  mới norm: [{"key":"disp","unit":"L","op":null,"missing":[],"num":14},{"key":"speed","unit":"rpm","op":null,"missing":[],"num":1500}]
+
+== Ô có in3 trong specTables (cn/): 349
+agco-power	n1002	bảng6	dòng3	[7,5 l (458 cu in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+aksa-power	n2001	bảng0	dòng8	[Displacement l (cu. In)                                                                        6.69]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+aksa-power	n2002	bảng1	dòng8	[Displacement l (cu. In)                                                                            3.3]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+aksa-power	n2003	bảng2	dòng8	[Displacement l (cu. In)                                                                            3.3]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+aksa-power	n2004	bảng3	dòng8	[Displacement l (cu. In)                                                                            5.9]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+aksa-power	n2005	bảng4	dòng8	[Displacement l (cu. In)                                                                            4.5]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+aksa-power	n2006	bảng5	dòng8	[Displacement l (cu. In)                                                                            4.4]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+aksa-power	n2007	bảng6	dòng8	[Displacement l (cu. In)                                                                            4,58]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+aksa-power	n2008	bảng7	dòng8	[Displacement l (cu. In)                                                                            8.071]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+aksa-power	n2009	bảng8	dòng8	[Displacement l (cu. In)                                                                            14.9]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+aksa-power	n2010	bảng9	dòng8	[Displacement l (cu. In)                                                                            37.8]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+aksa-power	n2011	bảng10	dòng8	[Displacement l (cu. In)                                                                            60.2]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+aksa-power	n2012	bảng11	dòng8	[Displacement l (cu. In)                                                                            61.123]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+aksa-power	n2013	bảng12	dòng8	[Displacement l (cu. In)                                                                            79.90]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+aosif	n1123	bảng266	dòng38	[Min 300kPa]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+aosif	n1124	bảng268	dòng38	[Min 300kPa]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+aurora-generators	n1002	bảng6	dòng9	[135.2 in³ / 2.216 L]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+aurora-generators	n1003	bảng7	dòng9	[89.339 in³]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+blue-star-power	n2001	bảng0	dòng2	[Manufacturer:                                                Perkins                                        Displacement - Cu. In. (lit):                               763 (12.5)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+blue-star-power	n2002	bảng1	dòng2	[Manufacturer:                                                                  John Deere                                 Displacement - Cu. In. (lit):                              275 (4.50)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+blue-star-power	n2003	bảng2	dòng2	[Manufacturer:                                                Perkins                                        Displacement - Cu. In. (lit):                               269 (4.40)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+blue-star-power	n2004	bảng3	dòng2	[Manufacturer:                                                John Deere                                           Displacement - Cu. In. (lit):                               415 (6.80)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+blue-star-power	n2005	bảng4	dòng2	[Manufacturer:                                                Perkins                                       Displacement - Cu. In. (lit):                               428 (7.01)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+blue-star-power	n2006	bảng5	dòng2	[Manufacturer:                                                Volvo Penta                                       Displacement - Cu. In. (lit):                               470 (7.70)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+blue-star-power	n2007	bảng6	dòng2	[Manufacturer:                                                Volvo Penta                                         Displacement - Cu. In. (lit):                               780 (12.8)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+blue-star-power	n2008	bảng7	dòng2	[Manufacturer:                                                Volvo Penta                                         Displacement - Cu. In. (lit):                               984 (16.1)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+blue-star-power	n2009	bảng8	dòng2	[Manufacturer:                                                Perkins                                           Displacement - Cu. In. (lit):                       1,106 (18.1)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+blue-star-power	n2010	bảng9	dòng2	[Manufacturer:                                                Perkins                                        Displacement - Cu. In. (lit):                       1,105 (18.1)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+blue-star-power	n2011	bảng10	dòng2	[Manufacturer:                                                Mitsubishi                                        Displacement - Cu. In. (lit):                       2,265 (37.1)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+blue-star-power	n2012	bảng11	dòng2	[Manufacturer:                                                Mitsubishi                                        Displacement - Cu. In. (lit):                       2,992 (49.0)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+blue-star-power	n2013	bảng12	dòng2	[Manufacturer:                                                Perkins                                          Displacement - Cu. In. (lit):                       2,795 (45.8)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+cat-tianjin	n2001	bảng0	dòng9	[201.4 in³ 3.3 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+cat-tianjin	n2002	bảng1	dòng9	[201.4 in³ 3.3 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+cat-tianjin	n2003	bảng2	dòng9	[427.8 in³ 7 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+cat-tianjin	n2004	bảng3	dòng9	[427.8 in³ 7 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+cat-tianjin	n2005	bảng4	dòng11	[537.01 in³ 8.8 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+cat-tianjin	n2005	bảng4	dòng16	[157 in 3988 mm]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+cat-tianjin	n2006	bảng5	dòng11	[537.01 in³ 8.8 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+cat-tianjin	n2006	bảng5	dòng16	[157 in 3988 mm]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+cat-tianjin	n2010	bảng9	dòng9	[1958.86 in³ 32.1 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+cat-tianjin	n2011	bảng10	dòng9	[1958.86 in³ 32.1 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+datakom	n1001	bảng0	dòng296	[The unit has 12 LEDs, divided in 3 groups:]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+datakom	n1001	bảng0	dòng344	[The unit is able to display information in 3 or 4 languages, following versions. Language selection]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+datakom	n1001	bảng0	dòng1027	[ECU internal +5V fail]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+datakom	n1001	bảng0	dòng1037	[ECU internal power supply fail]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+datakom	n1001	bảng0	dòng1085	[The connection to the MODBUS master may be done in 3 ways:]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+datakom	n1002	bảng1	dòng288	[The unit has 12 LEDs, divided in 3 groups:]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+datakom	n1002	bảng1	dòng889	[ECU internal +5V fail]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+datakom	n1002	bảng1	dòng899	[ECU internal power supply fail]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+datakom	n1002	bảng1	dòng947	[The connection to the MODBUS master may be done in 3 ways:]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+deif	n1001	bảng0	dòng1208	[+1/-4 % of nominal within 3.5 to 10 Hz]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+deif	n1001	bảng0	dòng1233	[±1 % of nominal within 35 to 75 Hz]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+deif	n1001	bảng0	dòng1234	[±1 % of nominal within 35 to 75 Hz]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+deif	n1002	bảng1	dòng609	[In 300 A: 1 s]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n101	bảng0	dòng12	[1.1l (69 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n102	bảng1	dòng13	[1.1l (69 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n103	bảng2	dòng12	[1.1l (69 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n104	bảng3	dòng14	[1.1l (69 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n105	bảng4	dòng14	[1.5l (91.3 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n106	bảng5	dòng12	[1.5L (91.3 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n108	bảng7	dòng14	[2.2l (135.2 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n109	bảng8	dòng12	[1.5l (91.3 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n110	bảng9	dòng12	[2.2l (135.2 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n111	bảng10	dòng14	[2.2l (135.2 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n112	bảng11	dòng12	[2.2l (135.2 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n113	bảng12	dòng14	[2.2l (135.2 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n115	bảng14	dòng12	[3.3l (201.4 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n116	bảng15	dòng13	[3.3l (201.4 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n117	bảng16	dòng11	[3.3l (201.4 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n118	bảng17	dòng14	[3.3l (201.4 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n119	bảng18	dòng12	[3.3l (201.4 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n120	bảng19	dòng14	[3.3l (201.4 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n121	bảng20	dòng12	[3.3l (201.4 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n122	bảng21	dòng14	[3.3l (201.4 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n123	bảng22	dòng12	[3.3l (201.4 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n124	bảng23	dòng14	[3.3l (201.4 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n125	bảng24	dòng14	[3.3l (201.4 cu in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n126	bảng25	dòng12	[4.4l (268.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n127	bảng26	dòng12	[4.4l (268.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n128	bảng27	dòng14	[3.3l (201.4 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n129	bảng28	dòng12	[4.4l (268.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n130	bảng29	dòng14	[4.4l (268.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n131	bảng30	dòng12	[4.4l (268.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n132	bảng31	dòng13	[4.4l (268.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n133	bảng32	dòng12	[4.4l (268.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n134	bảng33	dòng14	[4.4l (268.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n135	bảng34	dòng12	[4.4l (268.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n136	bảng35	dòng14	[7.0l (427.8 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n137	bảng36	dòng14	[7.0l (427.8 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n138	bảng37	dòng12	[7.0l (427.8 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n139	bảng38	dòng14	[7.0l (427.8 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n140	bảng39	dòng12	[7.0l (427.8 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n141	bảng40	dòng9	[7.0l (427.8 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n142	bảng41	dòng12	[8.8l (537 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n144	bảng43	dòng12	[8.8l (537 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n145	bảng44	dòng12	[8.8l (537 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n146	bảng45	dòng12	[8.8l (537 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n147	bảng46	dòng12	[8.8l (537 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n148	bảng47	dòng12	[8.8l (537 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n149	bảng48	dòng12	[8.8l (537 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n150	bảng49	dòng12	[8.8l (537 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n151	bảng50	dòng12	[18.1l (1104.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n152	bảng51	dòng12	[18.1l (1104.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n153	bảng52	dòng12	[8.8l (537 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n154	bảng53	dòng12	[12.5l (762.8 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n155	bảng54	dòng12	[12.5l (762.8 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n156	bảng55	dòng12	[12.5l (762.8 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n157	bảng56	dòng12	[15.2l (927.6 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n158	bảng57	dòng12	[12.5l (762.8 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n159	bảng58	dòng12	[15.2l (927.6 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n160	bảng59	dòng10	[15.2l (927.6 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n161	bảng60	dòng12	[18.1l (1104.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n162	bảng61	dòng12	[15.2l (927.6 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n163	bảng62	dòng12	[18.1l (1104.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n164	bảng63	dòng12	[18.1l (1104.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n165	bảng64	dòng12	[18.1l (1104.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n166	bảng65	dòng12	[18.1l (1104.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n167	bảng66	dòng12	[18.1l (1104.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n168	bảng67	dòng12	[18.1l (1104.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n169	bảng68	dòng10	[61.1l (3730 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n170	bảng69	dòng12	[61.1l (3730 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n171	bảng70	dòng12	[61.1l (3730 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n172	bảng71	dòng11	[30.6l (1864.9 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n173	bảng72	dòng12	[30.6l (1864.9 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n174	bảng73	dòng12	[30.6l (1867.3 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n175	bảng74	dòng12	[45.8l (2797.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n176	bảng75	dòng12	[45.8l (2797.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n177	bảng76	dòng12	[45.8l (2797.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n178	bảng77	dòng12	[45.8l (2794.9 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n179	bảng78	dòng12	[61.1l (3730 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n180	bảng79	dòng11	[61.1l (3728.6 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n181	bảng80	dòng12	[61.1l (3730 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n182	bảng81	dòng12	[61.1l (3730 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1001	bảng82	dòng32	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1002	bảng83	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1003	bảng84	dòng33	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1004	bảng85	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1005	bảng86	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1006	bảng87	dòng32	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1007	bảng88	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1008	bảng89	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1009	bảng90	dòng33	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1010	bảng91	dòng33	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1011	bảng92	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1012	bảng93	dòng33	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1013	bảng94	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1014	bảng95	dòng34	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1015	bảng96	dòng35	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1016	bảng97	dòng34	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1017	bảng98	dòng33	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1018	bảng99	dòng34	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1019	bảng100	dòng34	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1020	bảng101	dòng34	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1021	bảng102	dòng34	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1022	bảng103	dòng34	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1023	bảng104	dòng34	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1024	bảng105	dòng34	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1025	bảng106	dòng34	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1026	bảng107	dòng34	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1027	bảng108	dòng34	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1028	bảng109	dòng34	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1029	bảng110	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1030	bảng111	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1031	bảng112	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1032	bảng113	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1033	bảng114	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1034	bảng115	dòng34	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1035	bảng116	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1036	bảng117	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1037	bảng118	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1038	bảng119	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1039	bảng120	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1040	bảng121	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1041	bảng122	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1042	bảng123	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1043	bảng124	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1044	bảng125	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1045	bảng126	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1046	bảng127	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1047	bảng128	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1048	bảng129	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1049	bảng130	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1050	bảng131	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1051	bảng132	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1052	bảng133	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1053	bảng134	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1054	bảng135	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1055	bảng136	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1056	bảng137	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1057	bảng138	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1058	bảng139	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1059	bảng140	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1060	bảng141	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1061	bảng142	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1062	bảng143	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1063	bảng144	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1064	bảng145	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1065	bảng146	dòng33	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1066	bảng147	dòng35	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1067	bảng148	dòng35	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1068	bảng149	dòng35	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1069	bảng150	dòng35	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1070	bảng151	dòng33	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1071	bảng152	dòng33	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1072	bảng153	dòng33	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1073	bảng154	dòng35	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1074	bảng155	dòng35	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1075	bảng156	dòng35	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1076	bảng157	dòng38	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1077	bảng158	dòng34	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1078	bảng159	dòng34	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1079	bảng160	dòng34	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n1081	bảng162	dòng36	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n2001	bảng164	dòng12	[15.2l (927.6 cu. in) 15.2l (927.6 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n2002	bảng165	dòng14	[7.0l (427.8 cu. in) 7.0l (427.8 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n2003	bảng166	dòng12	[8.8l (537 cu. in) 8.8l (537 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n2004	bảng167	dòng12	[18.1l (1104.5 cu. in) 18.1l (1104.5 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n2005	bảng168	dòng12	[22.9l (1398.7 cu. in) 22.9l (1398.7 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n2006	bảng169	dòng10	[61.1l (3730 cu. in) 61.1l (3730 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n2007	bảng170	dòng12	[12.5l (762.8 cu. in) 12.5l (762.8 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+fg-wilson	n2008	bảng171	dòng14	[2.2l (135.2 cu. in) 2.2l (135.2 cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n211	bảng98	dòng2	[38 L (2300 in³)]	cũ:không vào bản ghi 	mới:KTA38-G2:disp [{"unit":"L","num":38,"missing":[]}]
+genlitec	n223	bảng107	dòng1	[14 L (855 in³)]	cũ:không vào bản ghi 	mới:NTA855-G1A:disp [{"unit":"L","num":14,"missing":[]}]
+genlitec	n419	bảng289	dòng11	[19L (1150 in³)]	cũ:không vào bản ghi 	mới:KTA19-G4:disp [{"unit":"L","num":19,"missing":[]}]
+genlitec	n439	bảng309	dòng2	[14 L (855 in³)]	cũ:không vào bản ghi 	mới:NTA855-G4:disp [{"unit":"L","num":14,"missing":[]}]
+genlitec	n514	bảng383	dòng11	[19L (1150 in³)]	cũ:không vào bản ghi 	mới:KTAA19-G5:disp [{"unit":"L","num":19,"missing":[]}]
+genlitec	n570	bảng438	dòng11	[19L (1150 in³)]	cũ:không vào bản ghi 	mới:KTA19-G3A:disp [{"unit":"L","num":19,"missing":[]}]
+genlitec	n589	bảng456	dòng2	[14 L (855 in³)]	cũ:không vào bản ghi 	mới:NTAA855-G7:disp [{"unit":"L","num":14,"missing":[]}]
+genlitec	n635	bảng501	dòng2	[14 L (855 in³)]	cũ:không vào bản ghi 	mới:NTA855-G2A:disp [{"unit":"L","num":14,"missing":[]}]
+genlitec	n1013	bảng530	dòng7	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1013	bảng535	dòng26	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1014	bảng536	dòng7	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1014	bảng541	dòng26	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1015	bảng542	dòng7	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1015	bảng547	dòng25	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1016	bảng548	dòng7	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1016	bảng553	dòng26	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1017	bảng554	dòng7	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1017	bảng559	dòng25	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1018	bảng560	dòng7	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1018	bảng565	dòng26	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1019	bảng566	dòng7	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1019	bảng571	dòng25	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1020	bảng572	dòng7	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1020	bảng577	dòng25	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1021	bảng578	dòng7	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1021	bảng583	dòng25	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1022	bảng584	dòng7	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1022	bảng589	dòng25	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1023	bảng590	dòng7	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1023	bảng595	dòng26	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1024	bảng596	dòng7	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+genlitec	n1024	bảng601	dòng26	[L (cu. in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+gillette-generators	n101	bảng0	dòng10	[1 CYLINDER, 23.7 CU. IN. (390 CC)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+gillette-generators	n102	bảng1	dòng11	[1 CYLINDER, 23.7 CU. IN. (390 CC)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+gillette-generators	n103	bảng2	dòng10	[2 CYLINDER, 41.97 CU. IN. (688 CC)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+gillette-generators	n104	bảng3	dòng12	[2 CYLINDER, 41.97 CU. IN. (688 CC)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+gillette-generators	n105	bảng4	dòng12	[1 CYLINDER, 26.9 CU. IN. (440 CC)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+john-deere-power	n1001	bảng16	dòng6	[Displacement – L (cu in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+john-deere-power	n1002	bảng17	dòng7	[Displacement - L (cu in)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+kubota-japan	n101	bảng0	dòng10	[L (cu. in.)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+kubota-japan	n102	bảng1	dòng10	[L (cu. in.)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+kubota-japan	n103	bảng2	dòng11	[L (cu. in.)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+kubota-japan	n104	bảng3	dòng11	[L (cu. in.)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+kubota-japan	n105	bảng4	dòng11	[L (cu. in.)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+kubota-japan	n106	bảng5	dòng9	[L (cu. in.)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+kubota-japan	n107	bảng6	dòng9	[L (cu. in.)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+kubota-japan	n108	bảng7	dòng10	[L (cu. in.)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+kubota-japan	n111	bảng9	dòng10	[L (cu. in.)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+kubota-japan	n126	bảng24	dòng10	[L (cu. in.)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+kubota-japan	n127	bảng25	dòng10	[L (cu. in.)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+kubota-japan	n131	bảng27	dòng9	[L (cu. in.)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+kubota-japan	n132	bảng28	dòng9	[L (cu. in.)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+kubota-japan	n133	bảng29	dòng9	[L (cu. in.)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+lovato-electric	n1001	bảng0	dòng2	[PROGRAMMING PORT ON FRONT, BUILT-IN 3 POSITION KEY SWITCH]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+mtu-rolls-royce	n1001	bảng1	dòng1	[Displacement: L (in3)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+mtu-rolls-royce	n1002	bảng2	dòng1	[Displacement: L (in3)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+mtu-rolls-royce	n1003	bảng3	dòng1	[Displacement: L (in3)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+nanni-industries	n2005	bảng4	dòng8	[ Diesel engine 4 strokes, 6 cylinders, 6800 cm3 [415 in3]]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+nanni-industries	n2006	bảng5	dòng7	[ Diesel engine 4 strokes, 4 cylinders, 4500 cm3 [275 in3]]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins-wuxi	n2001	bảng0	dòng10	[135.2 in³ 2.2 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins-wuxi	n2002	bảng1	dòng10	[91.3 in³ 1.5 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins-wuxi	n2003	bảng2	dòng10	[135.2 in³ 2.2 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins-wuxi	n2004	bảng3	dòng8	[135.2 in³ 2.2 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins-wuxi	n2005	bảng4	dòng10	[201 in³ 3.3 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins-wuxi	n2006	bảng5	dòng10	[201 in³ 3.3 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins-wuxi	n2007	bảng6	dòng10	[269 in³ 4.4 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins-wuxi	n2008	bảng7	dòng10	[269 in³ 4.4 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins-wuxi	n2009	bảng8	dòng10	[269 in³ 4.4 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins-wuxi	n2010	bảng9	dòng10	[428 in³ 7 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins-wuxi	n2011	bảng10	dòng10	[428 in³ 7.01 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n101	bảng0	dòng3	[3728.6 in³ 61.1 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n102	bảng1	dòng7	[135.2 in³ 2.2 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n103	bảng2	dòng7	[135.2 in³ 2.2 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n104	bảng3	dòng5	[135.2 in³ 2.2 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n105	bảng4	dòng4	[135 in³ 2.2 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n106	bảng5	dòng7	[135 in³ 2.2 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n107	bảng6	dòng6	[219.7 in³ 3.6 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n108	bảng7	dòng6	[201 in³ 3.3 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n109	bảng8	dòng6	[201 in³ 3.3 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n110	bảng9	dòng6	[269 in³ 4.4 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n111	bảng10	dòng7	[269 in³ 4.4 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n112	bảng11	dòng7	[269 in³ 4.4 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n113	bảng12	dòng7	[269 in³ 4.4 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n114	bảng13	dòng7	[269 in³ 4.4 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n115	bảng14	dòng5	[269 in³ 4.4 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n116	bảng15	dòng7	[269 in³ 4.4 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n117	bảng16	dòng6	[428 in³ 7 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n118	bảng17	dòng6	[428 in³ 7.01 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n119	bảng18	dòng7	[428 in³ 7 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n120	bảng19	dòng7	[268.5 in³ 4.4 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n121	bảng20	dòng6	[427.7 in³ 7.01 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n2001	bảng113	dòng5	[428 in³ 7.01 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n2002	bảng114	dòng5	[135 in³ 2.2 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n2003	bảng115	dòng5	[787.2 in³ 12.9 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n2004	bảng116	dòng5	[201 in³ 3.3 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n2005	bảng117	dòng5	[3730 in³ 61.1 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n2006	bảng118	dòng5	[1106 in³ 18.1 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n2007	bảng119	dòng5	[269 in³ 4.4 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n2008	bảng120	dòng5	[135.2 in³ 2.2 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n2009	bảng121	dòng5	[69 in³ 1.1 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n2010	bảng122	dòng5	[762.8 in³ 12.5 l]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n1042	bảng190	dòng2	[1104 in3]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n1045	bảng193	dòng2	[927 in3]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n1047	bảng195	dòng2	[427.7 in3]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n1049	bảng197	dòng2	[927 in3]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n1052	bảng199	dòng2	[927 in3]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n1053	bảng200	dòng9	[Displacement, litres (in3)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n1054	bảng201	dòng9	[Displacement, litres (in3)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n1055	bảng202	dòng2	[1104 in3]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n1056	bảng203	dòng2	[927 in3]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n1058	bảng205	dòng2	[427.7 in3]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n1059	bảng206	dòng2	[427.7 in3]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n1060	bảng207	dòng7	[Displacement, litres (in3)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n1061	bảng208	dòng6	[Displacement, litres (in3)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n1062	bảng209	dòng2	[1106 in3]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n1063	bảng210	dòng11	[Displacement, litres (in3)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n1064	bảng211	dòng12	[Displacement, litres (in3)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n1065	bảng212	dòng2	[763 in3]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n1067	bảng214	dòng2	[763 in3]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+perkins	n1069	bảng215	dòng2	[927.5 in3]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+sices	n1003	bảng2	dòng5273	[2 – Inhibited. It activates the ECU inhibition command, which therefore does not regenerate, even]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+sices	n1003	bảng2	dòng5901	[The controller records the diagnostic codes that the engine control unit (ECU Interface) and the voltage regulator (AVR) send]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+sices	n1003	bảng2	dòng6569	[From CAN-BUS (ECU Interface): if the engine signals the status of started on CAN-BUS. This control is not used if]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+sices	n1004	bảng3	dòng406	[ECUINTERFACE]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+sices	n1004	bảng3	dòng456	[IN 3]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+sices	n1004	bảng3	dòng480	[(ECU INTERF.)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+sunkings	n342	bảng214	dòng2	[50.3 litre (3067 in.3)]	cũ:không vào bản ghi 	mới:không vào bản ghi 
+woodward	n1001	bảng0	dòng38	[Engine ECU interface to]	cũ:không vào bản ghi 	mới:không vào bản ghi 

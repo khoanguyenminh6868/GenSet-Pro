@@ -1,0 +1,56 @@
+mục khí thải=1532; có thang null=775; mục không thang null giống cũ=757; khác cũ=0; bất thường=5
+
+== mục không-null đổi hiển thị:
+
+== bất thường:
+{"f":"engine-403D11G-f0831b82.json","raw":"Tier 4i","shown":"Tier 4","why":"mức 4 không có trong chữ nguồn (4i)"}
+{"f":"engine-403D15G-45b56892.json","raw":"Tier 4i","shown":"Tier 4","why":"mức 4 không có trong chữ nguồn (4i)"}
+{"f":"engine-404D22G-f1130301.json","raw":"Tier 4i","shown":"Tier 4","why":"mức 4 không có trong chữ nguồn (4i)"}
+{"f":"engine-404D22TAG-454e4738.json","raw":"Tier 4i","shown":"Tier 4","why":"mức 4 không có trong chữ nguồn (4i)"}
+{"f":"engine-404D22TG-21d7afe1.json","raw":"Tier 4i","shown":"Tier 4","why":"mức 4 không có trong chữ nguồn (4i)"}
+
+== mục có thang null (n | chữ nguồn | value | cũ → mới | ghi chú):
+164	T3	[{"level":"3","scale":null,"word":"Tier"}]	3 → Tier 3	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-1103D33G2-05814185.json
+138	T2	[{"level":"2","scale":null,"word":"Tier"}]	2 → Tier 2	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-1103A33G-63436749.json
+87	T3	[{"level":"3","scale":null,"word":"Tier"}]	3 → Tier 3	["nguồn không ghi thang tiêu chuẩn","2 NCC ghi"]	engine-1104DE44TAG2-564fb4f7.json
+44	T2	[{"level":"2","scale":null,"word":"Tier"}]	2 → Tier 2	["nguồn không ghi thang tiêu chuẩn","2 NCC ghi"]	engine-12M33D1108E200-a7bea96b.json
+42	Stage V	[{"level":"5","scale":null,"word":"Stage"}]	5 → Stage 5	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-1204JE44TTAG-264bc734.json
+33	Stage 2	[{"level":"2","scale":null,"word":"Stage"}]	2 → Stage 2	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-1104C44TAG2-e5b95d60.json
+27	STAGE V	[{"level":"5","scale":null,"word":"Stage"}]	5 → Stage 5	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-1204JE44TAG2-aba5f93d.json
+27	Stage 3A	[{"level":"3A","scale":null,"word":"Stage"}]	3A → Stage 3A	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-3TNV76-cf584c77.json
+20	TIER 3/ STAGE 3A/ CHINA STAGE3	[{"level":"3","scale":"CN"},{"level":"3","scale":null,"word":"Tier"},{"level":"3A","scale":null,"word":"Stage"}]	CN 3, 3, 3A → CN 3, Tier 3, Stage 3A	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-QSB5G1-e90804d6.json
+20	TIER 2/ CHINA STAGE3	[{"level":"2","scale":null,"word":"Tier"},{"level":"3","scale":"CN"}]	2, CN 3 → Tier 2, CN 3	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-QSK23G8-9bd89523.json
+19	T2	[{"level":"2","scale":null,"word":"Tier"}]	2 → Tier 2	["nguồn không ghi thang tiêu chuẩn","3 NCC ghi"]	engine-12M26D792E200-1911a800.json
+14	STAGE V	[{"level":"5","scale":null,"word":"Stage"}]	5 → Stage 5	["nguồn không ghi thang tiêu chuẩn","2 NCC ghi"]	engine-1706JE93TAG2-106eeb3f.json
+14	Stage IIIA	[{"level":"3A","scale":null,"word":"Stage"}]	3A → Stage 3A	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-403A15G2-13e77a7c.json
+13	Stage II	[{"level":"2","scale":null,"word":"Stage"}]	2 → Stage 2	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-LP612G3-7f291667.json
+9	STAGE IIIA/ TIER 3	[{"level":"3","scale":null,"word":"Tier"},{"level":"3A","scale":null,"word":"Stage"}]	3, 3A → Tier 3, Stage 3A	["nguồn không ghi thang tiêu chuẩn","2 NCC ghi"]	engine-TAD1351GE-10da96e5.json
+8	Stage V	[{"level":"5","scale":null,"word":"Stage"}]	5 → Stage 5	["nguồn không ghi thang tiêu chuẩn","2 NCC ghi"]	engine-4HTAA45G5E5-ba002190.json
+7	STAGE 3A	[{"level":"3A","scale":null,"word":"Stage"}]	3A → Stage 3A	["nguồn không ghi thang tiêu chuẩn","2 NCC ghi"]	engine-1103D33G2-05814185.json
+7	Stage 5	[{"level":"5","scale":null,"word":"Stage"}]	5 → Stage 5	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-3TNV80F-bafe1d37.json
+7	STAGE V	[{"level":"5","scale":null,"word":"Stage"}]	5 → Stage 5	["nguồn không ghi thang tiêu chuẩn","3 NCC ghi"]	engine-404J22G-99974135.json
+7	TIER 2	[{"level":"2","scale":null,"word":"Tier"}]	2 → Tier 2	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-5008ACE30TAG1-74898a49.json
+6	Tier 4	[{"level":"4","scale":null,"word":"Tier"}]	4 → Tier 4	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-1204JE44TTAG-264bc734.json
+5	Tier 3	[{"level":"3","scale":null,"word":"Tier"}]	3 → Tier 3	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-1104D44TG1-0cd24b42.json
+5	Tier 2	[{"level":"2","scale":null,"word":"Tier"}]	2 → Tier 2	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-2506CE15TAG3-200d0792.json
+5	Tier 4i	[{"level":"4","scale":null,"word":"Tier"}]	4 → Tier 4	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-403D11G-f0831b82.json
+4	T3	[{"level":"3","scale":null,"word":"Tier"}]	3 → Tier 3	["nguồn không ghi thang tiêu chuẩn","3 NCC ghi"]	engine-16M33D1530E310-df62dc98.json
+4	Stage III	[{"level":"3","scale":null,"word":"Stage"}]	3 → Stage 3	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-4M12G2D3_5-fb7434c9.json
+4	T4	[{"level":"4","scale":null,"word":"Tier"}]	4 → Tier 4	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-YCDV254FHZ25-01ed2719.json
+3	STAGE 3A	[{"level":"3A","scale":null,"word":"Stage"}]	3A → Stage 3A	["nguồn không ghi thang tiêu chuẩn","3 NCC ghi"]	engine-1104D44TG2-e28698ea.json
+3	STAGE 3A	[{"level":"3A","scale":null,"word":"Stage"}]	3A → Stage 3A	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-2206DE13TAG3-d3221798.json
+3	TIER 2	[{"level":"2","scale":null,"word":"Tier"}]	2 → Tier 2	["nguồn không ghi thang tiêu chuẩn","2 NCC ghi"]	engine-2806CE18TTAG6-32714f27.json
+3	Stage 5	[{"level":"5","scale":null,"word":"Stage"}]	5 → Stage 5	["nguồn không ghi thang tiêu chuẩn","2 NCC ghi"]	engine-4TNV98CIYE-ef55cb23.json
+3	TierⅡ	[{"level":"2","scale":null,"word":"Tier"}]	2 → Tier 2	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-DP158LD-645f81d3.json
+3	Stage IIIA / CHINA STAGE3	[{"level":"3","scale":"CN"},{"level":"3A","scale":null,"word":"Stage"}]	CN 3, 3A → CN 3, Stage 3A	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-QSB39G31-94c5d970.json
+3	Stage 2	[{"level":"2","scale":null,"word":"Stage"}]	2 → Stage 2	["nguồn không ghi thang tiêu chuẩn","2 NCC ghi"]	engine-TAD842GE-6732008c.json
+2	UN ECE R96 Stage IIIA constant speed and U.S. EPA Stationary Emergency Engine UN ECE R96 Stage IIIA constant speed and U.S. EPA Stationary Emergency Engine	[{"level":"3A","scale":null,"word":"Stage"}]	3A → Stage 3A	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-404D22G-f1130301.json
+2	Tier 1	[{"level":"1","scale":null,"word":"Tier"}]	1 → Tier 1	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-P126TIII-7b224f96.json
+2	Stage II / Tier 2	[{"level":"2","scale":null,"word":"Stage"},{"level":"2","scale":null,"word":"Tier"}]	2, 2 → Stage 2, Tier 2	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-TAD530GE-6f2b406d.json
+2	STAGE II /TIER 2	[{"level":"2","scale":null,"word":"Stage"},{"level":"2","scale":null,"word":"Tier"}]	2, 2 → Stage 2, Tier 2	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-TWD1645GE-d4f4c5cf.json
+1	Stage IIIA	[{"level":"3A","scale":null,"word":"Stage"}]	3A → Stage 3A	["nguồn không ghi thang tiêu chuẩn","2 NCC ghi"]	engine-404D22TG-21d7afe1.json
+1	Stage IIIa	[{"level":"3A","scale":null,"word":"Stage"}]	3A → Stage 3A	["nguồn không ghi thang tiêu chuẩn","2 NCC ghi"]	engine-4BTAA33G14-16f706cf.json
+1	StageⅡ	[{"level":"2","scale":null,"word":"Stage"}]	2 → Stage 2	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-CA6DN1J45D-42b0bb1b.json
+1	Stage IIIa	[{"level":"3A","scale":null,"word":"Stage"}]	3A → Stage 3A	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-QSB7G5-7696663f.json
+1	TIER 3	[{"level":"3","scale":null,"word":"Tier"}]	3 → Tier 3	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-QSM11G4-af9e779f.json
+1	Stage IIIA / Tier 3	[{"level":"3","scale":null,"word":"Tier"},{"level":"3A","scale":null,"word":"Stage"}]	3, 3A → Tier 3, Stage 3A	["nguồn không ghi thang tiêu chuẩn","1 NCC ghi"]	engine-TAD1352GE-99d41a38.json
