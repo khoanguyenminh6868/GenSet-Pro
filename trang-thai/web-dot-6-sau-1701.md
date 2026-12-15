@@ -1,0 +1,8 @@
+2026-12-15T11:15Z — XONG 3 bước brief (sau squash #1701 = 5cdae0dc). Không merge.
+1. #1720 base → main: 7b988380 = commit-tree(merge-tree --merge-base=53fee2b6 origin/main 13c74b84, cha 13c74b84 + 5cdae0dc), không xung đột; diff main..7b988380 = diff 53fee2b6..13c74b84 (giống nội dung, chỉ khác dòng index / số dòng hunk).
+2. C1 soát c7: commit b6f00570 trên #1720 (catalog.js +9: 3 `dropspec` disp supermaly n171 / n183 SP1000GFK "| Displacement:30,561L", n186 SP825GFS "| Displacement:22,921L", cùng cách 11.6L n176 / n188; luật dấu phẩy chung KHÔNG sửa; test +14 dòng web-dot-6-supermaly-61.test.mjs). Trang thuộc #1720 (#1732 chỉ đổi công suất).
+   Bản ghi mọi NCC (86.071, so nội dung): chỉ 6 bản ghi đổi = 3 ô disp mất ở bản ghi động cơ + bản sao rowOnly ở bản ghi đầu phát cùng khối; 0 thêm / mất bản ghi. verify 0 lỗi; test web-dot-6* 29/29 (#1720), 32/32 (#1732).
+   Top 30 tự đo (do-gop cloud, bidhist 09:38Z 990 gói, chung một tệp; 7b988380 ↔ b6f00570): 1.129 lượt, 0 đổi tập, 0 đổi thứ tự, 0 điểm top đổi. 20 lượt `all` thêm 41 dòng (3 bản ghi supermaly hết bị gắn cờ rowflag do dung tích 30561 / 22921 L; điểm ≤ 239, hạng ≥ 534, dưới ngưỡng hạng 30), 0 dòng `all` mất / đổi điểm. Chi tiết: nghiem-thu/web-dot-6-sau-1701-top30.tsv.
+3. #1732: gộp b6f00570 → b6a02183 (base vẫn feat/web-dot-6-supermaly-61); diff b6f00570..b6a02183 = diff 13c74b84..4a9621c9. Bản ghi #1732 trước ↔ sau: supermaly như trên + genlitec 8 ô disp "lít (in³)" và green-power n1257 model = của main (#1755, #1766) mới vào qua gộp.
+CI xanh: #1720 b6f00570 và #1732 b6a02183 (web, suppliers, spec-diff, khong-cat-chu, server).
+Câu chờ Khoa: không có (cau-hoi/web-dot-6-sau-1701.md). Bị chặn: không.
