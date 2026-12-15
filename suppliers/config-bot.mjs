@@ -6644,13 +6644,22 @@ const MECC_SHEET_KEY = new Map([...MECC_SAME, ...MECC_OLD, ...DEALER_SAME].map((
 const POWER_NOTE = /^(.*\S)\s*(?:\(\s*\d+(?:\.\d+)?\s*k(?:w|va)\s*\)|[/-]\s*\d+(?:\.\d+)?\s*k(?:w|va))$/i;
 const DPC_TWO = /^DPC\d{3}[A-Z]{1,2}\s*\/\s*([^/]+)$/i;
 export const makerCodeOf = (model) => { const s = String(model ?? "").trim(), m = s.match(POWER_NOTE) || s.match(DPC_TWO); return m ? m[1].trim() : null; };
+// What a name linked by its maker code takes (soát #1723, 15/12/2026): (1) no single-phase figure. The name does not say the phase,
+// and the supplier's set may be three-phase while the code's sheet is single-phase only (jinlongteng-fujian "S1L2-K1(32KW)", table
+// "DIESEL GENERATOR SET I 3 PHASE", 32 kW / 40 kVA ↔ stamford-avk-china n1076 "S1L2-K1 … (Single Phase)"; depco-power n2258
+// "DPC184J/S1L2-N1", "Phase: 3" ↔ n1078 "(Single Phase)"). (2) Only a sheet saved from the maker's own site (cau-hoi soat-1723-1727 C1,
+// the safe answer until Khoa says otherwise): not leroy-somer-fuzhou n1021 (LSA 47.2 on www.depco.com) nor gfe-power n1030 / n1008
+// (Stamford copies on cdn.shopify.com). Nothing left → no link.
+const MAKER_HOST = /^(?:www\.)?(?:stamford-avk\.com|leroy-somer\.com|meccalte\.com)$/i;
+const urlHost = (u) => { try { return new URL(String(u)).host; } catch { return ""; } };
+const codeFits = (x) => x.phase !== 1 && MAKER_HOST.test(urlHost(x.url));
 export const ratingsFor = (map, model) => {
   if (!model || !map) return [];
   const at = (k) => map.get(k) || (SAME_SHEET_KEY.has(k) ? map.get(SAME_SHEET_KEY.get(k)) : undefined) || (MECC_SHEET_KEY.has(k) ? map.get(MECC_SHEET_KEY.get(k)) : undefined);
   const hit = at(CAT.keyOf(model));
   if (hit) return hit;
-  const code = makerCodeOf(model), own = code && at(CAT.keyOf(code));
-  if (own) return own;
+  const code = makerCodeOf(model), own = code && (at(CAT.keyOf(code)) || []).filter(codeFits);
+  if (own?.length) return own;
   const w = String(model).trim().split(/\s+/), i = w.findIndex((x) => CAT.isCode(x));
   return i > 0 ? at(CAT.keyOf(w.slice(i).join(" "))) || [] : [];
 };
