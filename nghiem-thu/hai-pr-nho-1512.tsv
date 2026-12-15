@@ -1,0 +1,108 @@
+phan	ncc	n	model_hoac_tep	nhan	o	truoc	sau
+PR2-catalog	winco	1013	3CE1	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1013	3CE1	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1013	3CE1	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1013	3CE1	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1013	3CE1	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1054	4LE2T	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1054	4LE2T	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1054	4LE2T	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1054	4LE2T	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1054	4LE2T	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1055	F5 C	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1055	F5 C	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1055	F5 C	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1056	F5 C	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1056	F5 C	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1056	F5 C	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1058	N67	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1058	N67	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1058	N67	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1059	C13ENTZW69	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-catalog	winco	1059	C13ENTZW69	EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	engine-traits	807.md:406		Emission	TCR STAGE-V (*1) (*2) TCR TIER IV FINAL (*1)            CI-4 Plus	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	hipower	102.md:66		Emission	Emissions TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	hipower	104.md:66		Emission	Emissions TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	hipower	106.md:66		Emission	Emissions TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	hipower	108.md:66		Emission	Emissions TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	hipower	109.md:66		Emission	Emissions TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	hipower	111.md:66		Emission	Emissions TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	hipower	112.md:66		Emission	Emissions TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	hipower	114.md:66		Emission	Emissions TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	hipower	116.md:66		Emission	Emissions TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	hipower	117.md:66		Emission	Emissions TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	hipower	119.md:66		Emission	Emissions TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	hipower	120.md:66		Emission	Emissions TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	hipower	122.md:66		Emission	Emissions TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	hipower	123.md:66		Emission	Emissions TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	hipower	125.md:66		Emission	Emissions TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	hipower	126.md:66		Emission	Emissions TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	hipower	128.md:66		Emission	Emissions TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	hipower	129.md:66		Emission	Emissions TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	hipower	131.md:66		Emission	Emissions TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	mpmc-powertech	1112.md:62		Emission Certification	EPA Tier IV Final	[{"scale":"EPA Tier","level":"4","text":"EPA Tier IV"}]	[{"scale":"EPA Tier","level":"4F","text":"EPA Tier IV Final"}]
+PR2-nguon	mpmc-powertech	1122.md:62		Emission Certification	EPA Tier IV Final	[{"scale":"EPA Tier","level":"4","text":"EPA Tier IV"}]	[{"scale":"EPA Tier","level":"4F","text":"EPA Tier IV Final"}]
+PR2-nguon	mpmc-powertech	1131.md:62		Emission Certification	EPA Tier IV Final	[{"scale":"EPA Tier","level":"4","text":"EPA Tier IV"}]	[{"scale":"EPA Tier","level":"4F","text":"EPA Tier IV Final"}]
+PR2-nguon	mpmc-powertech	1182.md:62		Emission Certification	EPA Tier IV Final	[{"scale":"EPA Tier","level":"4","text":"EPA Tier IV"}]	[{"scale":"EPA Tier","level":"4F","text":"EPA Tier IV Final"}]
+PR2-nguon	mpmc-powertech	1190.md:62		Emission Certification	EPA Tier IV Final	[{"scale":"EPA Tier","level":"4","text":"EPA Tier IV"}]	[{"scale":"EPA Tier","level":"4F","text":"EPA Tier IV Final"}]
+PR2-nguon	mpmc-powertech	1195.md:62		Emission Certification	EPA Tier IV Final	[{"scale":"EPA Tier","level":"4","text":"EPA Tier IV"}]	[{"scale":"EPA Tier","level":"4F","text":"EPA Tier IV Final"}]
+PR2-nguon	winco	1005.md:67		EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1005.md:69		Emission	TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1008.md:13		Emission	really small engines into this range for TIER IV final. We	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV final"}]
+PR2-nguon	winco	1008.md:111		EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1008.md:113		Emission	TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1010.md:13		Emission	really small engines into this range for TIER IV final. We	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV final"}]
+PR2-nguon	winco	1010.md:86		EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1010.md:88		Emission	TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1011.md:14		Emission	really small engines into this range for TIER IV final. We	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV final"}]
+PR2-nguon	winco	1011.md:68		EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1011.md:70		Emission	TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1013.md:34		EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1013.md:36		Emission	TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1031.md:17		Emission	EPA compliant, Tier IV final with DOC.	[{"scale":null,"level":"4","text":"Tier IV"}]	[{"scale":null,"level":"4F","text":"Tier IV final"}]
+PR2-nguon	winco	105.md:110		Emissions	Tier IV Final	[{"scale":null,"level":"4","text":"Tier IV"}]	[{"scale":null,"level":"4F","text":"Tier IV Final"}]
+PR2-nguon	winco	1054.md:36		EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1054.md:38		Emission	TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1054.md:47		Emission	TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1055.md:35		EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1055.md:37		Emission	TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1055.md:46		Emission	TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1056.md:35		EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1056.md:37		Emission	TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1056.md:46		Emission	TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1057.md:43		EPA APPROVED	TIER V FINAL	[{"scale":"EPA Tier","level":"5","text":"TIER V"}]	[{"scale":"EPA Tier","level":"5F","text":"TIER V FINAL"}]
+PR2-nguon	winco	1057.md:45		Emission	TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1057.md:54		Emission	TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1058.md:35		EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1058.md:37		Emission	TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1058.md:46		Emission	TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1059.md:34		EPA APPROVED	TIER IV FINAL	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1059.md:36		Emission	TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+PR2-nguon	winco	1059.md:45		Emission	TIER IV FINAL	[{"scale":null,"level":"4","text":"TIER IV"}]	[{"scale":null,"level":"4F","text":"TIER IV FINAL"}]
+
+phan	luot	loai	dong	diem_truoc	diem_sau	ly_do
+PR1-top30	IB2300002060#1	vao	acepow-fuan|2806CE18TAG1A|HCI544E||50HZ|480|591|PERKINS|2806CE18TAG1A|514|HCI544E		389	dong 2806C (luat gov-to-hang)
+PR1-top30	IB2300002060#1	vao	jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825		387	dong 2806C (luat gov-to-hang)
+PR1-top30	IB2300002060#1	vao	sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200		387	dong 2806C (luat gov-to-hang)
+PR1-top30	IB2300002060#1	vao	yongcai-elecmama|QSZ13G3|HCI544C||YCM400DC|550|440|500|400|DCEC|QSZ13G3|450470|101L/H|ELECTRONIC|HCI544C|400KW		377	bi day vao/ra do dong 2806C cung luot
+PR1-top30	IB2300002060#1	ra	sanq-power|QSZ13G3|HCI544D||SQC550|440/550|400/500|QSZ13G3|HCI544D|101|3700|6450|3250×1360×2100|5000×1983×2371	377		bi day vao/ra do dong 2806C cung luot
+PR1-top30	IB2300002060#1	ra	dingbo|TAD1641GE|LSA472M7||XG400GF|400/500|440/550|TAD1641GE|LSA472M7|3200X1160X2022|3100	374		bi day vao/ra do dong 2806C cung luot
+PR1-top30	IB2300002060#1	ra	rcg-power|6M21G8D3/5|S5L1DC4||RWB500D5S(STAGE3)|500KVA/400KW|550KVA/440KW|6M21G8D3/5|S5L1DC4|PDF	367		bi day vao/ra do dong 2806C cung luot
+PR1-top30	IB2300002060#1	ra	rcg-power|6M21G500/5|S5L1DC4||RWB500D5S(STAGE2)|500KVA/400KW|550KVA/440KW|6M21G500/5|S5L1DC4|PDF	367		bi day vao/ra do dong 2806C cung luot
+PR1-top30	IB2300274793#2	vao	acepow-fuan|2806CE18TAG1A|HCI544E||50HZ|480|591|PERKINS|2806CE18TAG1A|514|HCI544E		389	dong 2806C (luat gov-to-hang)
+PR1-top30	IB2300274793#2	vao	jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825		387	dong 2806C (luat gov-to-hang)
+PR1-top30	IB2300274793#2	vao	sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200		387	dong 2806C (luat gov-to-hang)
+PR1-top30	IB2300274793#2	vao	yongcai-elecmama|QSZ13G3|HCI544C||YCM400DC|550|440|500|400|DCEC|QSZ13G3|450470|101L/H|ELECTRONIC|HCI544C|400KW		377	bi day vao/ra do dong 2806C cung luot
+PR1-top30	IB2300274793#2	ra	sanq-power|QSZ13G3|HCI544D||SQC550|440/550|400/500|QSZ13G3|HCI544D|101|3700|6450|3250×1360×2100|5000×1983×2371	377		bi day vao/ra do dong 2806C cung luot
+PR1-top30	IB2300274793#2	ra	dingbo|TAD1641GE|LSA472M7||XG400GF|400/500|440/550|TAD1641GE|LSA472M7|3200X1160X2022|3100	374		bi day vao/ra do dong 2806C cung luot
+PR1-top30	IB2300274793#2	ra	rcg-power|6M21G8D3/5|S5L1DC4||RWB500D5S(STAGE3)|500KVA/400KW|550KVA/440KW|6M21G8D3/5|S5L1DC4|PDF	367		bi day vao/ra do dong 2806C cung luot
+PR1-top30	IB2300274793#2	ra	rcg-power|6M21G500/5|S5L1DC4||RWB500D5S(STAGE2)|500KVA/400KW|550KVA/440KW|6M21G500/5|S5L1DC4|PDF	367		bi day vao/ra do dong 2806C cung luot
+PR1-top30	IB2400201825#0	vao	jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825		412	dong 2806C (luat gov-to-hang)
+PR1-top30	IB2400201825#0	ra	camda-generator|KTA19G8|HCI544E||KDGC528S|660|528|600|480|KTA19G8|HCI544E|3350×1280×1934|4150	412		bi day vao/ra do dong 2806C cung luot
+PR1-top30	IB2400367041#0	vao	jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825		362	dong 2806C (luat gov-to-hang)
+PR1-top30	IB2400367041#0	ra	longkai-power|6M33D572E200|LK544E||MODEL|LG450WP	361		bi day vao/ra do dong 2806C cung luot
+PR1-top30	IB2400433961#0	doi-diem	jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825	392	432	dong 2806C (luat gov-to-hang)
+PR1-top30	IB2400564384#0	vao	bobig-power|2806CE18TAG1A|BWC5F||BP605|440|550|484|605|2806CE18TAG1AMADEINUSA|473|BWC5F|3600*1500*2460|4500*1810*2360		319	dong 2806C (luat gov-to-hang)
+PR1-top30	IB2400564384#0	ra	genlitec|2506CE15TAG2|S354G400||MODEL|GPP500S5|GPP500D5	309		bi day vao/ra do dong 2806C cung luot
+PR1-top30	IB2500056085#0	vao	bobig-power|2806CE18TAG1A|BWC5F||BP605|440|550|484|605|2806CE18TAG1AMADEINUSA|473|BWC5F|3600*1500*2460|4500*1810*2360		319	dong 2806C (luat gov-to-hang)
+PR1-top30	IB2500056085#0	ra	longkai-power|WP13D490E310|LK544D||MODEL|LG400WP	306		bi day vao/ra do dong 2806C cung luot
