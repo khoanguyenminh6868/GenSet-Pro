@@ -12,18 +12,19 @@
   const post = (m) => window.ReactNativeWebView && window.ReactNativeWebView.postMessage(JSON.stringify(m));
   const realFetch = window.fetch.bind(window);
 
-  // Máy chủ có lúc trả 200 mà thiếu publicKey (thấy ở job firefox 15/12/2026, cùng tệp lượt khác lấy được): thử lại 3 lần.
+  // Máy chủ có lúc trả 200 mà thiếu publicKey (thấy ở job firefox 15/12/2026, cùng tệp lượt khác lấy được): thử lại 4 lần.
   async function linkOf(fileId) {
-    let status = 0;
-    for (let i = 0; i < 3; i++) {
+    let status = 0, said = "";
+    for (let i = 0; i < 4; i++) {
       if (i) await new Promise((ok) => setTimeout(ok, 1500 * i));
       const r = await realFetch("/o/egp-portal-home/services/public/file/get-url", {
         method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ fileId, responseUrl: true }),
       });
-      const j = await r.json().catch(() => null); status = r.status;
+      const t = await r.text().catch(() => ""); let j = null; try { j = JSON.parse(t); } catch (e) { /* không phải JSON */ }
       if (j && j.publicKey) return j.publicKey;
+      status = r.status; said = t.replace(/\s+/g, " ").slice(0, 120);
     }
-    throw new Error(`muasamcong không cho link tải công khai của tệp này (HTTP ${status})`);
+    throw new Error(`muasamcong không cho link tải công khai của tệp này (HTTP ${status}${said ? ": " + said : ""})`);
   }
   // Lấy link rồi giao cho app tải. Trả true khi đã giao.
   async function get(fileId, name) {

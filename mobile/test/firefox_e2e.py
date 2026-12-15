@@ -134,8 +134,8 @@ for i in range(len(st["rows"])):
 
 js("document.getElementById('vnegp-safari').shadowRoot.querySelector('.panel button').click()")
 before = downloads()
-js("""document.querySelector('a[href="#info-general"]')?.click();
-  setTimeout(() => [...document.querySelectorAll('span.tags-fileAttach')].find(e => /Tải TBMT/.test(e.textContent))?.click(), 3000);""")
+js("""document.querySelector('a[href="#info-general"]')?.click(); window.scrollTo(0, 0);""")
+time.sleep(4); log("chạm nút Tải TBMT:", tap_text(r"\s*Tải TBMT\s*"))  # chạm thật như người dùng: click() từ WebDriver trang bỏ qua
 ok &= bool(wait_new(before, 90, "Tải TBMT")); shot("5-tbmt"); back_home()
 log("thư mục Download:", downloads())
 try: s("DELETE", "")
