@@ -1,0 +1,17 @@
+viec	loai	ncc	n	model	khoa	truoc	sau	dong_nguon
+1	fact BĐK	woodward	1004	EASYGEN800	ctl	có	mất	| X | 166 | x 45 | mm3
+2	fact + bản ghi	weichai-heavy-machinery	103	engine:6WH32D300072	cyl	4	∅	| WPGC2880B46 | 6WH32D3000-7.2 | 193 | 4 | 3000/720 | 3600/2880 | Mechanical unit pump
+2	fact + bản ghi	weichai-power	111	engine:6WH32D300072	cyl	4	∅	| WPGC2880B46 | 6WH32D3000-7.2 | 193 | 4 | 3000/720 | 3600/2880 | Mechanical unit pump
+2	fact + bản ghi	weichai-heavy-machinery	103	engine:6WH32D300075	cyl	4	∅	| WPGC3600B4 | 6WH32D3000-7.5 | 193 | 4 | 3000/750 | 3600/2880 | Mechanical unit pump
+2	fact + bản ghi	weichai-power	111	engine:6WH32D300075	cyl	4	∅	| WPGC3600B4 | 6WH32D3000-7.5 | 193 | 4 | 3000/750 | 3600/2880 | Mechanical unit pump
+2	fact + bản ghi	weichai-heavy-machinery	102	engine:8WH32D400072	cyl	4	∅	| WPGC3840B46 | 8WH32D4000-7.2 | 257 | 4 | 4000/720 | 4800/3840 | Mechanical unit pump
+2	fact + bản ghi	weichai-power	129	engine:8WH32D400072	cyl	4	∅	| WPGC3840B46 | 8WH32D4000-7.2 | 257 | 4 | 4000/720 | 4800/3840 | Mechanical unit pump
+2	fact + bản ghi	weichai-heavy-machinery	102	engine:8WH32D400075	cyl	4	∅	| WPGC4800B4 | 8WH32D4000-7.5 | 257 | 4 | 4000/750 | 4800/3840 | Mechanical unit pump
+2	fact + bản ghi	weichai-power	129	engine:8WH32D400075	cyl	4	∅	| WPGC4800B4 | 8WH32D4000-7.5 | 257 | 4 | 4000/750 | 4800/3840 | Mechanical unit pump
+2	doc bản chuẩn			6WH32D3000-7.2	cylinders	4 (weichai-heavy-machinery, weichai-power)	∅	
+2	doc bản chuẩn			6WH32D3000-7.5	cylinders	4 (weichai-heavy-machinery, weichai-power)	∅	
+2	doc bản chuẩn			8WH32D4000-7.2	cylinders	4 (weichai-heavy-machinery, weichai-power)	∅	
+2	doc bản chuẩn			8WH32D4000-7.5	cylinders	4 (weichai-heavy-machinery, weichai-power)	∅	
+3	không đổi	lees-power	113	LSC66S3 / LSC140S3-6	engine	4BTA3.9-G2(M) / 6BT5.9-G2(M)	giữ	tờ n1015 / n1032: Engine governor…Electronic
+3	không đổi (chưa có tờ)	xingguang-jiangsu	101 / 102 / 130	XG66S3 / XG138S3-6 / XG140S3-6	engine	4BTA3.9-G2(M) / 6BT5.9-G2 (M)	giữ	repo không có tờ, host bị chặn
+4	bị chặn	fpt-industrial		R24 + unregulated				PDF chỉ ở máy Windows, fptindustrial.com bị chặn
