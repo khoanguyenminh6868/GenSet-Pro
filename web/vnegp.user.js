@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GenBid VNeGP
 // @description  Tải tệp muasamcong trên iPhone (Safari) và Android (Firefox, Edge), không cần VNeGP Client Agent
-// @version      1.0.2
+// @version      1.0.3
 // @match        https://muasamcong.mof.gov.vn/*
 // @run-at       document-start
 // @inject-into  page
@@ -15,6 +15,7 @@
 // Nhiều tệp cùng lúc: Safari chỉ giữ một câu hỏi, nên tệp sau hiện thành nút trong bảng để bấm từng cái.
 // Android (Firefox + Violentmonkey, Edge + Tampermonkey): chuyển tới link thì Firefox mở PDF trong trình xem và bỏ trang gói,
 // nên ở đó tải nội dung về (cùng gốc muasamcong) rồi lưu bằng link blob có tên tệp, lần lượt từng tệp (thử ở job firefox của CI).
+// Blob phải mang kiểu application/octet-stream: blob PDF có thuộc tính download Firefox Android vẫn mở trong trình xem.
 (function () {
   if (window.__vnegp) return;
   window.__vnegpSafari = true; // bridge.js: để Safari tự tải tệp trang dựng ra ("Tải TBMT")
@@ -67,14 +68,19 @@
     let n = x ? x[1] : ""; try { n = decodeURIComponent(n); } catch (e) { /* giữ nguyên */ }
     return n.trim().replace(/^\d{12,17}_(?=.)/, "") || "tai-lieu";
   }
+  function saveBlob(b, name) {
+    const href = URL.createObjectURL(new Blob([b], { type: "application/octet-stream" })), a = el("a");
+    a.href = href; a.download = name; a.__vnegpOwn = true; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(href), 60000);
+  }
+  // bridge.js hỏi trước khi để trình duyệt mở link blob trang tự dựng ("Tải TBMT"): Android lưu lại thành tệp tải về.
+  if (ANDROID) window.__vnegpSaveLink = (a, b) => { if (a.__vnegpOwn || !b) return false; saveBlob(b, a.getAttribute("download") || "tai-lieu"); return true; };
   async function save(m) { // Android: tải về rồi lưu, trang gói đứng yên
     const u = build(), prev = u.panel.hidden; u.show(`Đang tải ${m.name || "tệp"}…`);
     try {
       const res = await fetch(m.url);
       if (!res.ok) throw new Error(`máy chủ trả mã ${res.status}`);
-      const name = fileName(m, res), href = URL.createObjectURL(await res.blob()), a = el("a");
-      a.href = href; a.download = name; document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(() => URL.revokeObjectURL(href), 60000);
+      const name = fileName(m, res); saveBlob(await res.blob(), name);
       u.show(`Đã lưu ${name} vào ${WHERE}.`); if (prev) setTimeout(() => { u.panel.hidden = true; }, 4000);
     } catch (e) { u.show(`Không tải được ${m.name || "tệp"}: ${(e && e.message) || e}`); }
   }
@@ -145,7 +151,7 @@
   function takeLink(a) {
     const href = a.href || "";
     if (href === EMPTY) return true;
-    if (window.__vnegpSafari) return false; // page/safari.js: Safari tự tải blob:
+    if (window.__vnegpSafari) return window.__vnegpSaveLink ? window.__vnegpSaveLink(a, blobs.get(href)) : false; // page/safari.js: Safari tự tải blob:, Android lưu lại
     if (!a.hasAttribute("download") || !blobs.has(href)) return false;
     const b = blobs.get(href), name = a.getAttribute("download") || "tai-lieu";
     if (b.size > 40 * 1024 * 1024) { post({ type: "error", name, message: "Tệp trang tạo ra quá lớn (trên 40 MB)" }); return true; }

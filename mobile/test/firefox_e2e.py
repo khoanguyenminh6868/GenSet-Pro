@@ -20,7 +20,13 @@ def wd(method, path, body=None, t=120):
     except urllib.error.HTTPError as e: raise RuntimeError(f"{method} {path}: {e.read().decode()[:400]}")
 
 sid = None
-def s(method, path, body=None, t=120): return wd(method, f"/session/{sid}{path}", body, t)
+def s(method, path, body=None, t=120):
+    try: return wd(method, f"/session/{sid}{path}", body, t)
+    except RuntimeError as e:
+        if "unexpected alert open" not in str(e): raise
+        global ok; ok = False  # hộp thoại alert() của trang hay của script: in nội dung rồi đóng
+        log("HỘP THOẠI:", wd("GET", f"/session/{sid}/alert/text")); wd("POST", f"/session/{sid}/alert/dismiss", {})
+        return wd(method, f"/session/{sid}{path}", body, t)
 def js(code, *args): return s("POST", "/execute/sync", {"script": code, "args": list(args)})
 def go(url): s("POST", "/url", {"url": url}, t=180)
 
@@ -65,7 +71,7 @@ def ui_state():
 
 ok = True
 sh("shell", "rm", "-rf", "/sdcard/Download/*")
-sid = wd("POST", "/session", {"capabilities": {"alwaysMatch": {"moz:firefoxOptions": {"androidPackage": "org.mozilla.firefox"}}}}, t=300)["sessionId"]
+sid = wd("POST", "/session", {"capabilities": {"alwaysMatch": {"moz:firefoxOptions": {"androidPackage": "org.mozilla.firefox"}, "unhandledPromptBehavior": "ignore"}}}, t=300)["sessionId"]
 log("đã mở Firefox trên máy ảo")
 s("POST", "/timeouts", {"pageLoad": 60000}); time.sleep(5); clear_screens(); shot("0-mo")
 mode = "VIOLENTMONKEY"
