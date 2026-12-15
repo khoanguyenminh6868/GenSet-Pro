@@ -29,7 +29,9 @@ test("1103A-33TG1: nước làm mát 10.2 litres (n1032) / 10.2 (2.7) (n1070), t
   assert.ok(d.makers.includes("perkins"));
   for (const k of ["coolant", "speed", "engPower"]) assert.ok(d.makerKeys.includes(k), `makerKeys thiếu ${k}`);
   const c = mk(d, "coolant_capacity");
-  assert.deepEqual(c.map((it) => [it.value, it.raw, it.src.n]).sort((a, b) => a[2] - b[2]), [["10.2 litres", "10.2 litres", 1032], ["10.2 (2.7)", "10.2 (2.7)", 1070]]);
+  // so-hang-tiep D: spec-norm đọc "10.2 litres" ra 10.2 L (raw giữ nguyên văn). Tờ perkins.com n1070 (PR #1696) "10.2 (2.7)" dưới nhãn
+  // "litres (US gal)": bộ đọc dung tích chưa đọc dạng "A (B)" → giữ chữ nguồn (nhãn đúng nguồn, sua-1696-b1).
+  assert.deepEqual(c.map((it) => [it.value, it.unit ?? null, it.raw, it.src.n]).sort((a, b) => a[3] - b[3]), [[10.2, "L", "10.2 litres", 1032], ["10.2 (2.7)", null, "10.2 (2.7)", 1070]]);
   assert.deepEqual(mk(d, "speed").map((it) => [it.value, it.unit, it.raw]), [[1500, "rpm", "1500 rev/min"], [1800, "rpm", "1800 rev/min"]]);
   const p = mk(d, "power_kwm").map((it) => [it.value.rating, it.value.kwm, it.unit, it.cond.hz || null, it.cond.rpm || null, it.cond.output || null, it.src.n]).sort((a, b) => a[6] - b[6] || a[1] - b[1]);
   assert.deepEqual(p, [["prime", 41, "kW", null, 1500, "net", 1070], ["standby", 46, "kW", null, 1500, "net", 1070], ["prime", 49, "kW", null, 1800, "net", 1070], ["standby", 54, "kW", null, 1800, "net", 1070],
@@ -56,7 +58,7 @@ test("1103A-33TG1 trên màn: công suất / tốc độ / nước làm mát có
   }
   // Nhóm đường cũ (nước làm mát): dòng "tờ hãng có ghi" hiện số của tờ (partSheetVals).
   const vs = TM.partSheetVals(d, "coolant", ids, { makerName: () => "Perkins Engines" });
-  assert.ok(vs && vs.some((v) => v.label.includes("10.2 litres") && v.note.includes("số của hãng")), JSON.stringify(vs));
+  assert.ok(vs && vs.some((v) => v.label.includes("10,2 L") && v.note.includes("số của hãng")), JSON.stringify(vs));
 });
 
 // Bộ đọc riêng (không gọi makerExtUses / makerPowerItems) cho mọi tờ Perkins: "Datasheet: <một model>" không dòng tiêu đề, dòng
@@ -75,7 +77,7 @@ test("mọi động cơ Perkins: số hãng của tờ / catalog kWm có trong b
         if (!m) continue;
         nCool++;
         const d = docOf(codes[0]);
-        assert.ok(mk(d, "coolant_capacity").some((it) => String(it.value).startsWith(m[1])), `${codes[0]}: thiếu nước làm mát ${m[1]}`);
+        assert.ok(mk(d, "coolant_capacity").some((it) => it.value === Number(m[1]) && it.unit === "L"), `${codes[0]}: thiếu nước làm mát ${m[1]}`);
         assert.ok(d.makerKeys.includes("coolant"));
       }
     }

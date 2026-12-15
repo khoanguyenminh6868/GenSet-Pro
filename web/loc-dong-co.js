@@ -128,14 +128,16 @@
 
   // Khí thải của TỜ HÃNG (bản chuẩn lưu [{ scale, level }], loc-dong-co-cs, Khoa duyệt 15/12/2026): đổi sang mã ô lọc bằng bảng tường minh.
   // Thang không có trong bảng / mức không đúng dạng spec-norm → "khac". Thang null (tờ ghi "Tier 3", "Stage IIIA" không kèm EPA / EU /
-  // China) → "?" ("Mức … (không rõ thang)"): KHÔNG gán thang; bản chuẩn không giữ chữ "Tier" / "Stage" nên cũng không tách ?tier / ?stage.
+  // China) → KHÔNG gán thang: bản chuẩn giữ chữ nguồn ở `word` (loc-dong-co-tiep C2, Khoa 15/12/2026) → "Tier" = "?tier", "Stage" = "?stage"
+  // (cùng mã của emisOf, đường NCC); không có `word` (mức trơn) → "?" ("Mức … (không rõ thang)").
   const EMIS_STD_SCALE = { "EPA Tier": "EPA Tier", "EU Stage": "EU Stage", CN: "CN", Euro: "Euro", IMO: "IMO" };
+  const EMIS_STD_WORD = { Tier: "?tier", Stage: "?stage" };
   const EMIS_STD_LEVEL = /^[1-6](?:A|B|F|i)?$/;
   function emisStdIds(list) {
     const out = [];
     for (const x of Array.isArray(list) ? list : [list]) {
       if (!x || typeof x !== "object") { add(out, OTHER); continue; }
-      const sc = x.scale == null ? "?" : EMIS_STD_SCALE[x.scale], lv = x.level == null ? "" : String(x.level);
+      const sc = x.scale == null ? EMIS_STD_WORD[x.word] || "?" : EMIS_STD_SCALE[x.scale], lv = x.level == null ? "" : String(x.level);
       add(out, sc && EMIS_STD_LEVEL.test(lv) ? `${sc}|${lv}` : OTHER);
     }
     return out.length ? out : [OTHER];

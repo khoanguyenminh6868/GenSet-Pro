@@ -17,7 +17,7 @@ async function shownKeys(page) {
 
 // ---------- Lọc theo số (dữ liệu mẫu + bản chuẩn giả) ----------
 // 4BT39G2: bản chuẩn chỉ HP (100 hp = 74,57 kW). 4BTA39G2: tờ hãng (NCC "h" là hãng) 75 kWm, NCC khác 90 kW → ô lọc theo số hãng.
-// 6BTA59G2: NCC không ghi khí thải; tờ hãng ghi "Stage IIIA" (bản chuẩn { scale: null, level: "3A" }) → "Mức IIIA (không rõ thang)".
+// 6BTA59G2: NCC không ghi khí thải; tờ hãng ghi "Stage IIIA" (bản chuẩn { scale: null, level: "3A", word: "Stage" }) → "Stage IIIA (không rõ thang)".
 // 1104C44TAG2: không có bản chuẩn, chữ catalog "103" (kW).
 const STD = { engine: [
   { id: "engine:4BT39G2", key: "4BT39G2", hash: "h1", model: "4BT3.9G2", make: "Cummins", fields: { power_hp: [{ value: { rating: null, rpm: 1500, hp: 100 }, unit: "hp", suppliers: 1, ids: ["tecgen-fujian"] }] } },
@@ -25,7 +25,7 @@ const STD = { engine: [
     { value: { rating: "prime", rpm: 1500, kwm: 75 }, unit: "kWm", suppliers: 1, ids: ["hosem-power"], maker: true },
     { value: { rating: "prime", rpm: 1500, kwm: 90 }, unit: "kW", suppliers: 1, ids: ["kaichen-jiangsu"] }] } },
   { id: "engine:6BTA59G2", key: "6BTA59G2", hash: "h3", model: "6BTA5.9-G2", make: "Cummins", makers: ["hosem-power"], makerKeys: ["emission"], fields: {
-    emission: [{ value: [{ scale: null, level: "3A" }], suppliers: 1, ids: ["hosem-power"], maker: true }] } },
+    emission: [{ value: [{ scale: null, level: "3A", word: "Stage" }], suppliers: 1, ids: ["hosem-power"], maker: true }] } },
 ] };
 
 test.describe("công suất động cơ + khí thải tờ hãng", () => {
@@ -71,14 +71,14 @@ test.describe("công suất động cơ + khí thải tờ hãng", () => {
     await expect(page.locator("#catPowFrom")).toHaveValue("");
   });
 
-  test("khí thải: tờ hãng ghi Stage IIIA (không kèm EU) mà NCC không ghi → \"Mức IIIA (không rõ thang)\", không gán thang EU", async ({ page }) => {
+  test("khí thải: tờ hãng ghi Stage IIIA (không kèm EU) mà NCC không ghi → \"Stage IIIA (không rõ thang)\", không gán thang EU", async ({ page }) => {
     test.setTimeout(120000);
     await page.goto("/#dong-co");
     await ready(page);
     await openFilter(page);
-    const opt = page.locator("#catEmis option", { hasText: /^Khí thải: Mức IIIA \(không rõ thang\) \(\d+\)$/ });
+    const opt = page.locator("#catEmis option", { hasText: /^Khí thải: Stage IIIA \(không rõ thang\) \(\d+\)$/ });
     await expect(opt).toHaveCount(1, { timeout: 30000 });
-    await page.selectOption("#catEmis", "?|3A");
+    await page.selectOption("#catEmis", "?stage|3A");
     expect(await shownKeys(page)).toContain("6BTA59G2");
     expect(await page.locator("#catEmis option").evaluateAll((os) => os.map((o) => o.value))).not.toContain("EU Stage|3A");
   });

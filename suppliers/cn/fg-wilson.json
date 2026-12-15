@@ -4410,6 +4410,17 @@
         "Valores de salida"
       ],
       "file": "sources/fg-wilson/1082.md"
+    },
+    {
+      "n": 7001,
+      "url": "https://www.aeconline.ae/fg-wilson-24-220-kva-range-1047762/file-files/24%20-%20220%20kVA%20Range%20brochure_LoRes(GB).pdf",
+      "accessedAt": "2026-12-15",
+      "tier": "A",
+      "quote": [
+        "The Leroy Somer alternator is available as standard on single phase models or as an option throughout the range.",
+        "| P26-3S | 1103A-33G1 | LLB1514J | 24.0 | 24.0 | 26.0 | 26.0 | - | - | - | - |"
+      ],
+      "file": "sources/fg-wilson/7001.md"
     }
   ],
   "confidence": "medium",

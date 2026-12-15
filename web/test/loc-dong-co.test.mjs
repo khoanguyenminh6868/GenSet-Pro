@@ -209,6 +209,12 @@ test("khí thải tờ hãng: {thang, mức} → mã ô lọc bằng bảng tư�
   assert.deepEqual(L.emisStdIds([{ scale: "EPA Tier", level: "4F" }, { scale: "EU Stage", level: "5" }]), ["EPA Tier|4F", "EU Stage|5"]);
   assert.deepEqual(L.emisStdIds([{ scale: null, level: "3A" }]), ["?|3A"]); // tờ ghi "Stage IIIA", không kèm EU
   assert.equal(L.labelOf("emis", "?|3A"), "Mức IIIA (không rõ thang)");
+  // C2 (loc-dong-co-tiep): bản chuẩn giữ chữ nguồn ở `word` → cùng mã với đường NCC (emisOf đọc chữ "Stage II" / "T3").
+  assert.deepEqual(L.emisStdIds([{ scale: null, level: "2", word: "Stage" }]), L.emisOf({ label: "Emission", value: "Stage II" }));
+  assert.deepEqual(L.emisStdIds([{ scale: null, level: "3", word: "Tier" }]), L.emisOf({ label: "Emission", value: "T3" }));
+  assert.deepEqual(L.emisStdIds([{ scale: null, level: "2", word: "Stage" }]), ["?stage|2"]);
+  assert.equal(L.labelOf("emis", "?stage|2"), "Stage II (không rõ thang)");
+  assert.deepEqual(L.emisStdIds([{ scale: null, level: "2", word: "Foo" }]), ["?|2"]); // chữ lạ: không đoán
   assert.deepEqual(L.emisStdIds([{ scale: "CN", level: "2" }, { scale: "Foo", level: "2" }, { scale: "CN", level: "x" }]), ["CN|2", "khac"]);
   for (const [sc, lv, id] of [["EPA Tier", "2", "EPA Tier|2"], ["EU Stage", "3A", "EU Stage|3A"], ["Euro", "3", "Euro|3"], ["IMO", "2", "IMO|2"]]) assert.deepEqual(L.emisStdIds([{ scale: sc, level: lv }]), [id]);
   const more = { keys: new Set(["emission"]), sheet: { emission: [{ value: [{ scale: "EPA Tier", level: "2" }], ids: ["h"] }, { value: [{ scale: "CN", level: "3" }], ids: ["x"] }] } };
