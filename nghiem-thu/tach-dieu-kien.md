@@ -1,3 +1,20 @@
+# tach-dieu-kien lần 3: PR #1759 bỏ "(1)" ở bộ 1 NCC (Khoa C1 cau-hoi/tach-dieu-kien-c1), 15/12/2026
+
+**Kết luận.** Khối "Số liệu từ Nhà Cung Cấp" và bản đầy đủ: bộ điều kiện chỉ 1 nhà cung cấp thì không ghi "(1)" nữa, bộ có từ 2 NCC trở lên giữ số. Ví dụ "176 kWm (1 nhà cung cấp)" rồi "• 1500 rpm", còn "80 kWm (2 nhà cung cấp)" rồi "• liên tục (prime) · 1500 rpm (2)". Phần số hãng không đổi (vốn không có số NCC). Chưa merge.
+
+**PR #1759**, đầu nhánh **`f13e319031d4a26395205a2657be57a55cadcaf3`** (đã gộp main 0d20f2ee). CI: xem `trang-thai/tach-dieu-kien.md`.
+- Sửa một dòng (`catStdCondItems` ở index.html). Luật đã ghi vào `web/CLAUDE.md`.
+- **Quét 7.103 doc động cơ trên bản đã gộp: 6.094 ô đổi ở 1.815 động cơ** (phần NCC 1.242, bản đầy đủ 4.852).
+  - 7.670 bộ bỏ "(1)". 1.709 bộ có từ 2 NCC giữ "(n)".
+  - Ở mọi ô, không dòng nào còn "(1)" cuối dòng.
+  - Số bộ, chữ điều kiện và số ô có điều kiện (8.236) không đổi so với lần 2.
+  - Danh sách: `nghiem-thu/tach-dieu-kien-c1b.tsv`.
+- Không cắt chữ: Playwright 360–1920 px sáng / tối cùng các spec màn Động cơ, trên bản đã gộp: 89 / 89.
+- Ảnh trước (46905ac0) / sau (f13e3190), có mở khối NCC: `nghiem-thu/tach-dieu-kien/truoc-c1b-*`, `sau-c1b-*`. Ca chụp nay có cờ `SHOT_NCC=1` để mở khối.
+- Test sửa theo chữ mới: `spec-std`, `dong-co-chinh-hang`, `tach-dieu-kien`. Test unit: 18 / 18.
+
+---
+
 # tach-dieu-kien lần 2: PR #1759 theo Khoa C1 / C2 (cau-hoi/tach-dieu-kien), 15/12/2026
 
 **Kết luận.** Đã sửa PR nháp #1759 theo C1 / C2 của Khoa. Mọi số công suất có điều kiện trên màn Thông số động cơ, kể cả ô chỉ MỘT bộ, nay in mỗi bộ một dòng "•" dưới số, các phần nối " · ". Ngoặc sau số không còn chữ "điều kiện:". Giữ chữ "công suất net / gross". Chưa merge.
