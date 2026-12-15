@@ -6780,9 +6780,13 @@
       const last = ac.cells[ac.cells.length - 1], words = last.split(/\s+/), tail = words[words.length - 1];
       const nx = L[ac.i + 1] && L[ac.i + 1].startsWith("|") ? cellsOf(L[ac.i + 1]) : [];
       // A bare frame code with no make ("274C", "184G", "Stamford technology alternator Wattek/ | 274K", "| STAMFORD" + "| TECHNOLOGY
-      // ALTERNATOR/ | 274C"): no alternator record (sua-ncc-1512 mục 3, Khoa duyệt 15/12/2026, câu C1 của cau-hoi/cau-cu-loc.md: a frame
+      // ALTERNATOR/ | 274C"): no alternator record under the shared code (sua-ncc-1512 mục 3, Khoa duyệt 15/12/2026, câu C1 của cau-hoi/cau-cu-loc.md: a frame
       // code many works use is not one alternator; the line stays in rows, the sheet's alternator cells are not given to any model).
-      const bare = (model) => { keep(ac.i); o.notes.push(["đầu phát chỉ ghi mã khung, không hãng: không dựng bản ghi đầu phát", "alternator", model]); };
+      // sua-nho-1512-3 mục 1 (Khoa 15/12/2026 "tìm cách đọc cho đúng"): the sheet's alternator cells (phases, IP, exciter, regulation)
+      // come back on an alternator record keyed PER SUPPLIER (`keyScope: "supplier"` → khoá "uleengen|274C", as LOOSE_TABLES): it
+      // never joins another supplier's "274C", and the engine record still names no alternator (`other` empty: config-bot does not
+      // look the code up in the shared key).
+      const bare = (model) => { keep(ac.i); o.alt = { model, brand: "", specs: [], keyScope: "supplier" }; o.notes.push(["đầu phát chỉ ghi mã khung, không hãng: bản ghi đầu phát khoá riêng NCC", "alternator", model]); };
       if (ac.cells.length === 2 && MAKE.test(last) && nx.length === 2 && /^TECHNOLOGY ALTERNATOR\/$/.test(nx[0]) && CODE_.test(nx[1])) { bare(nx[1]); keep(ac.i + 1); }
       else if (CODE_.test(tail) && (words.length === 1 ? ac.cells.length === 2 || ac.cells.length === 3 : MAKE.test(words.slice(0, -1).join(" ")) && ac.cells.length === 2)) {
         const brand = ac.cells.length === 2 && words.length > 1 ? words.slice(0, -1).join(" ") : "";
@@ -7770,11 +7774,12 @@
     // `altOnEngine` (leesLS, a4 Khoa duyệt 14/12/2026): a sheet that prints the alternator's figures but no alternator model keeps
     // them on the engine record, as the earlier crawl-datasheets tables of the same sheets did; with a model they go to its record.
     const onEng = (sp) => scoped(sp, "engine") || (!alt && x.altOnEngine && SPEC[sp.key] && SPEC[sp.key].scope === "alternator");
-    const eng = { ...rec, power: Object.keys(power).length ? power : null, other: alt ? alt.model : null, specs: gen.filter(onEng), ...enc, sheetParts: true };
+    // An alternator keyed per supplier (`keyScope`, uleenGF bare frame code) is not named on the engine record.
+    const eng = { ...rec, power: Object.keys(power).length ? power : null, other: alt && !alt.keyScope ? alt.model : null, specs: gen.filter(onEng), ...enc, sheetParts: true };
     if (!alt) return [eng];
     const am = [], ab = brandIn(alt.brand || "", ALT_CELL_BRANDS);
     if (ab.length === 1) addMake(am, ab[0], "dòng hãng của tờ");
-    return [eng, { ...eng, kind: "alternator", model: alt.model, makes: am, other: rec.model,
+    return [eng, { ...eng, kind: "alternator", model: alt.model, makes: am, other: rec.model, ...(alt.keyScope ? { keyScope: alt.keyScope } : {}),
       specs: [...gen.filter((sp) => scoped(sp, "alternator")), ...(alt.specs || []).filter((sp) => scoped(sp, "alternator"))] }];
   }
   // Cross-checks of one sheet (PDF đợt 1, the sheets' own slips: pauway PWP17 "161 L/h" at 12 kW, PWC1250 engine 971 kW under a
