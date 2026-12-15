@@ -118,6 +118,20 @@ test("D3: không đọc điện áp từ MCCB / cầu dao / tủ trung thế / c
   assert.equal(hintsOf("Chương V. Yêu cầu kỹ thuật\nThiết bị đóng cắt bảo vệ (MCCB): điện áp 1 pha 220/230Vac, 3 pha 380/400Vac\nMáy phát 3 pha 50 kVA").volt, undefined);
 });
 
+// Soát #1717 lần 2 D3 (IB2500363751, gói "trạm biến áp, máy phát điện và thang máy"): cấp điện áp của TRẠM / MÁY BIẾN ÁP "22/0,4 kV"
+// không là điện áp tổ máy (dòng nguyên văn của bidhist + dạng gặp ở hsmttext); "0,4 kV" một mình của tổ máy giữ.
+test("D3 lần 2: '22/0,4kV' của trạm / máy biến áp không là điện áp tổ máy", () => {
+  for (const t of ["- Cấp điện áp 22/0,4kV;", "- Điện áp: 22/0,4kV ± 6% ÷10%", "Cấp điện áp: 22/0.4kV.", "Điện áp:                                      22/0.4kV",
+    "MBA 630 KVA-35-22/0,4KV kiểu                       Điện áp: 35-22/0,4 kV", "Điện áp phía cao thế / 22/0.4 kV", "Điện áp 35kV/0,4kV",
+    "Trạm biến áp 400kVA: điện áp 400V", "MBA 1000kVA điện áp 400V"])
+    for (const ph of [3, 1]) assert.equal(voltNeedOf(t, ph), null, `${ph}p ${t}`);
+  // gói IB2500363751: dòng 22/0,4 kV là dòng DUY NHẤT nêu điện áp → không còn điện áp cần
+  assert.equal(hintsOf("Chương V. Yêu cầu kỹ thuật\nMáy phát điện 500kVA\n- Cấp điện áp 22/0,4kV;\n- Điện áp sơ cấp: 22kV\n- Điện áp thứ cấp: 0,4kV").volt, undefined);
+  // Ca ngược: điện áp danh định "0,4 kV" của chính tổ máy vẫn đọc
+  assert.deepEqual(voltNeedOf("Máy phát điện: Điện áp danh định 0,4 kV, 3 pha", 3)?.volts, [400]);
+  assert.deepEqual(voltNeedOf("Điện áp định mức: 0,4kV", 3)?.volts, [400]);
+});
+
 // candidates: hai NCC cùng động cơ / đầu phát, một ghi 380/220 V, một 127/220 V, một không ghi.
 const H = "| Model | Prime kVA | Prime kW | Engine | Alternator | Voltage |";
 const sup = (id, rows) => ({ id, country: "CN", confidence: "high", specTables: [{ n: 101, title: "Gensets", header: [H], rows }] });

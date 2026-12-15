@@ -1796,7 +1796,10 @@ const VOLT_NOT = /c[áa]p\s*(đi[ệe]n|h[ạa]|trung|ngu[ồo]n|đi[ềe]u|t[í
 // cấp / lưới / điều khiển / cuộn hút (không phải điện áp ra của tổ máy); thí nghiệm, độ bền / chịu đựng điện áp, "Uo=" của cáp; dải đo
 // "3x160 tới 690 V"; dòng bảng dự toán "| - Vật liệu |" (quét mọi chữ HSMT 14/12/2026, nghiem-thu/dien-ap-sua.md). Chữ "điện áp trung thế 6,3 kV" của chính tổ máy (13 lượt 6,3–6,6 kV) KHÔNG bị bỏ: chỉ "tủ / lưới
 // trung thế". Dòng nhắc thiết bị khác ở bất kỳ vế nào bị bỏ cả dòng (thà không chấm hơn chấm theo điện áp của thiết bị khác).
-const VOLT_OTHER = /t[ủu]\s*(?:đi[ệe]n\s*)?trung\s*th[ếe]|l[ưu][ớo]i\s*(?:đi[ệe]n\s*)?trung\s*th[ếe]|chuy[ểe]n\s*(?:đ[ổo]i\s*)?t[ầa]n\s*s[ốo]|bi[ếe]n\s*t[ầa]n|frequency\s*convert|inverter|t[ụu]\s*b[ùu]|capacitor|đi[ệe]n\s*[áa]p\s*(?:đ[ầa]u\s*)?v[àa]o|input\s*voltage|voltage\s*input|s[ơo]\s*c[ấa]p|th[ứu]\s*c[ấa]p|secondary|primary\s*voltage|đi[ệe]n\s*[áa]p\s*(?:c[ủu]a\s*)?l[ưu][ớo]i|grid\s*voltage|mains\s*voltage|đi[ệe]n\s*[áa]p\s*(?:ngu[ồo]n\s*)?đi[ềe]u\s*khi[ểe]n|control\s*voltage|cu[ộo]n\s*h[úu]t|\bcoil\b|t[ụu]\s*đi[ệe]n(?!\s*(?:đi[ềe]u\s*khi[ểe]n|ATS))|th[íi]\s*nghi[ệe]m|thử\s|đi[ệe]n\s*m[ôo]i|đ[ộo]\s*b[ềe]n\s*đi[ệe]n|ch[ịi]u\s*đ[ựu]ng|\bU[o0]\s*=|\d\s*(?:t[ớo]i|đ[ếe]n)\s*\d{2,5}\s*V|-\s*v[ậa]t\s*li[ệe]u\s*\|/i;
+// Cấp điện áp của TRẠM / MÁY BIẾN ÁP dạng "trung thế / hạ thế" ("Cấp điện áp 22/0,4kV", "35/0,4 kV"; soát #1717 lần 2 D3, IB2500363751:
+// gói trạm biến áp + máy phát, dòng của MBA 1.250 kVA thành điện áp tổ máy 400 V cho cả 4 lượt), "MBA", "trạm biến áp / trạm trung thế":
+// không là điện áp tổ máy. "Điện áp danh định 0,4 kV" (một số kV, của chính tổ máy) không khớp mẫu, giữ. ("biến áp" trơn đã ở VOLT_NOT.)
+const VOLT_OTHER = /(?<![\d.,])\d{1,3}(?:[,.]\d+)?\s*(?:kV)?\s*\/\s*0[,.]4\s*kV|\bMBA\b|tr[ạa]m\s*(?:bi[ếe]n\s*[áa]p|(?:đi[ệe]n\s*)?trung\s*th[ếe])|t[ủu]\s*(?:đi[ệe]n\s*)?trung\s*th[ếe]|l[ưu][ớo]i\s*(?:đi[ệe]n\s*)?trung\s*th[ếe]|chuy[ểe]n\s*(?:đ[ổo]i\s*)?t[ầa]n\s*s[ốo]|bi[ếe]n\s*t[ầa]n|frequency\s*convert|inverter|t[ụu]\s*b[ùu]|capacitor|đi[ệe]n\s*[áa]p\s*(?:đ[ầa]u\s*)?v[àa]o|input\s*voltage|voltage\s*input|s[ơo]\s*c[ấa]p|th[ứu]\s*c[ấa]p|secondary|primary\s*voltage|đi[ệe]n\s*[áa]p\s*(?:c[ủu]a\s*)?l[ưu][ớo]i|grid\s*voltage|mains\s*voltage|đi[ệe]n\s*[áa]p\s*(?:ngu[ồo]n\s*)?đi[ềe]u\s*khi[ểe]n|control\s*voltage|cu[ộo]n\s*h[úu]t|\bcoil\b|t[ụu]\s*đi[ệe]n(?!\s*(?:đi[ềe]u\s*khi[ểe]n|ATS))|th[íi]\s*nghi[ệe]m|thử\s|đi[ệe]n\s*m[ôo]i|đ[ộo]\s*b[ềe]n\s*đi[ệe]n|ch[ịi]u\s*đ[ựu]ng|\bU[o0]\s*=|\d\s*(?:t[ớo]i|đ[ếe]n)\s*\d{2,5}\s*V|-\s*v[ậa]t\s*li[ệe]u\s*\|/i;
 // Thiết bị đóng cắt: danh sách riêng, KHÔNG dùng SWITCHGEAR_LINE (chữ "CB" trơn ở đó là cột "CB" = cơ bản của bảng tiêu chí HSMT:
 // "4 Cấp điện áp 220/380 V - 230/400 V CB Kiểm tra tài liệu của hãng" là dòng của tổ máy, IB2300134577), cũng không tên hãng thiết bị.
 const VOLT_SWITCH = /(?<![\p{L}\d])(?:M?CCB|ACB|MCB|RCCB|RCBO|ELCB)(?![\p{L}\d])|aptomat|[áa]t\s*t[ôo]\s*m[áa]t|c[ầa]u\s*dao|m[áa]y\s*c[ắa]t|contactor|c[ôo]ng\s*t[ắa]c|c[ầa]u\s*ch[ìi]|c[ầa]u\s*đ[ấa]u|circuit\s*breaker|switchgear/iu;
@@ -2946,11 +2949,27 @@ const cfgAgree = (x, y) => x.u.supplierId !== "westinpower" || !(CAT.isSheetNo(x
 // danh mục: 33 tên pauway PWC275D-60 … PWY412D-60): thêm "[-/ ]?" sau chữ.
 export const WEB_60_NAME = /\d(?:[A-Za-z]+[-/ ]?60|[-/ ]60|-6)$/i;
 // is60(r): dòng là máy 60 Hz xếp sau khi HSMT không nêu tần số (`silent60` của candidates).
+// Tên đôi của bảng web fg-wilson (sua-ncc-1512 mục 8, Khoa duyệt 15/12/2026, câu C7 của cau-hoi/cau-cu-loc.md): trang ghi một tổ máy
+// dưới hai tên "P1250-1M / P1250-1", tờ PDF in một tên "P1250-1M". Dòng bảng web vào nhóm của dòng tờ khi tên tờ trùng ĐÚNG MỘT vế
+// (gensetKeyOf) của tên web — cùng NCC, cùng khoá động cơ (khoá nhóm), công suất không mâu thuẫn và các điều kiện khác như mọi cặp
+// (`powerAgree`, tần số, một bên không ghi đầu phát); không vế nào trùng, hay cả hai vế đều có tờ: giữ riêng. Chỉ NCC trong danh sách.
+export const TWO_NAME_SUPPLIERS = new Set(["fg-wilson"]);
+const twoNameSides = (r) => {
+  if (!TWO_NAME_SUPPLIERS.has(r.u.supplierId) || r.u.sheetParts) return null;
+  const p = String(r.u.genset).split(/\s+\/\s+/);
+  return p.length === 2 && p.every((x) => x.trim()) ? p.map((x) => CAT.gensetKeyOf(x)) : null;
+};
 export function oneSetRows(rows, tierOf = () => 0, is60 = (r) => !!r.silent60) {
   const groups = new Map(), gone = new Set(), idx = new Map(rows.map((r, i) => [r, i]));
+  const sheetKeys = new Set(rows.filter((r) => r.u.genset && r.u.sheetParts).map((r) => `${r.u.supplierId}\n${r.e.key}\n${CAT.gensetKeyOf(r.u.genset)}`));
   for (const r of rows) {
     if (!r.u.genset) continue;
-    const k = `${r.u.supplierId}\n${r.e.key}\n${CAT.gensetKeyOf(r.u.genset)}`;
+    let k = `${r.u.supplierId}\n${r.e.key}\n${CAT.gensetKeyOf(r.u.genset)}`;
+    const sides = twoNameSides(r);
+    if (sides) {
+      const hit = sides.map((s) => `${r.u.supplierId}\n${r.e.key}\n${s}`).filter((x) => sheetKeys.has(x));
+      if (hit.length === 1) k = hit[0];
+    }
     if (!groups.has(k)) groups.set(k, []);
     groups.get(k).push(r);
   }

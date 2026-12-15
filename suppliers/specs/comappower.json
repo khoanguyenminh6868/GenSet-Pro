@@ -1518,7 +1518,9 @@
    "| Fuel Consumption (100% Load) | 5.3 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1270×740×1010 mm",
+   "| Silent Type Dimensions (L×W×H) | 1800×840×1100 mm"
   ]
  },
  {
@@ -1535,7 +1537,9 @@
    "| Fuel Consumption (100% Load) | 6.5 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1620×840×1250 mm",
+   "| Silent Type Dimensions (L×W×H) | 2300×1020×1500 mm"
   ]
  },
  {
@@ -1552,7 +1556,9 @@
    "| Fuel Consumption (100% Load) | 12.5 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1810×900×1280 mm",
+   "| Silent Type Dimensions (L×W×H) | 2500×1020×1300 mm"
   ]
  },
  {
@@ -1569,7 +1575,9 @@
    "| Fuel Consumption (100% Load) | 24.1 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2200×1000×1400 mm",
+   "| Silent Type Dimensions (L×W×H) | 2720×1080×1520 mm"
   ]
  },
  {
@@ -1586,7 +1594,9 @@
    "| Fuel Consumption (100% Load) | 3.52 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1230×730×1020 mm",
+   "| Silent Type Dimensions (L×W×H) | 1800×840×1150 mm"
   ]
  },
  {
@@ -1603,7 +1613,9 @@
    "| Fuel Consumption (100% Load) | 31.7 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2620×1050×1600 mm",
+   "| Silent Type Dimensions (L×W×H) | 3500×1300×1800 mm"
   ]
  },
  {
@@ -1620,7 +1632,9 @@
    "| Fuel Consumption (100% Load) | 24.5 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2290×1000×1580 mm",
+   "| Silent Type Dimensions (L×W×H) | 2800×1050×1600 mm"
   ]
  },
  {
@@ -1637,7 +1651,9 @@
    "| Fuel Consumption (100% Load) | 230 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1550×760×1120 mm",
+   "| Silent Type Dimensions (L×W×H) | 2200×890×1250 mm"
   ]
  },
  {
@@ -1654,7 +1670,9 @@
    "| Fuel Consumption (100% Load) | 21.3 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1990×1000×1240 mm",
+   "| Silent Type Dimensions (L×W×H) | 2600×1020×1500 mm"
   ]
  },
  {
@@ -1671,7 +1689,9 @@
    "| Fuel Consumption (100% Load) | 202 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1750×850×1200 mm",
+   "| Silent Type Dimensions (L×W×H) | 1800×1000×1250 mm"
   ]
  },
  {
@@ -1688,7 +1708,9 @@
    "| Fuel Consumption (100% Load) | 205 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1650×780×1200 mm",
+   "| Silent Type Dimensions (L×W×H) | 1900×800×1280 mm"
   ]
  },
  {
@@ -1705,7 +1727,9 @@
    "| Fuel Consumption (100% Load) | 24.0 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2000×950×1200 mm",
+   "| Silent Type Dimensions (L×W×H) | 2600×1050×1310 mm"
   ]
  },
  {
@@ -1722,7 +1746,9 @@
    "| Fuel Consumption (100% Load) | 205 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2700×1100×1650 mm",
+   "| Silent Type Dimensions (L×W×H) | 3600×1200×1850 mm"
   ]
  },
  {
@@ -1739,7 +1765,9 @@
    "| Fuel Consumption (100% Load) | 7.2 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1600×750×1100 mm",
+   "| Silent Type Dimensions (L×W×H) | 2100×850×1210 mm"
   ]
  },
  {
@@ -1756,7 +1784,9 @@
    "| Fuel Consumption (100% Load) | 65.0 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2730×1100×1620 mm",
+   "| Silent Type Dimensions (L×W×H) | 3800×1300×1900 mm"
   ]
  },
  {
@@ -1773,7 +1803,9 @@
    "| Fuel Consumption (100% Load) | 24.0 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2200×1000×1400 mm",
+   "| Silent Type Dimensions (L×W×H) | 2720×1080×1520 mm"
   ]
  },
  {
@@ -1790,7 +1822,9 @@
    "| Fuel Consumption (100% Load) | 7.7 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1500×740×1080 mm",
+   "| Silent Type Dimensions (L×W×H) | 2200×900×1200 mm"
   ]
  },
  {
@@ -1807,7 +1841,9 @@
    "| Fuel Consumption (100% Load) | 8.4 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1590×780×1150 mm",
+   "| Silent Type Dimensions (L×W×H) | 2200×890×1280 mm"
   ]
  },
  {
@@ -1824,7 +1860,9 @@
    "| Fuel Consumption (100% Load) | 198 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 3400×1270×2100 mm",
+   "| Silent Type Dimensions (L×W×H) | 4210×1730×2230 mm"
   ]
  },
  {
@@ -1841,7 +1879,9 @@
    "| Fuel Consumption (100% Load) | 50.0 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2900×1200×1700 mm",
+   "| Silent Type Dimensions (L×W×H) | 3500×1300×1800 mm"
   ]
  },
  {
@@ -1858,7 +1898,9 @@
    "| Fuel Consumption (100% Load) | 12.2 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1760×850×1210 mm",
+   "| Silent Type Dimensions (L×W×H) | 2300×1020×1300 mm"
   ]
  },
  {
@@ -1875,7 +1917,9 @@
    "| Fuel Consumption (100% Load) | 8.5 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1490×730×1050 mm",
+   "| Silent Type Dimensions (L×W×H) | 2000×890×1280 mm"
   ]
  },
  {
@@ -1892,7 +1936,9 @@
    "| Fuel Consumption (100% Load) | 47.0 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2980×1180×1600 mm",
+   "| Silent Type Dimensions (L×W×H) | 4300×1480×2030 mm"
   ]
  },
  {
@@ -1909,7 +1955,9 @@
    "| Fuel Consumption (100% Load) | 50.6 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2730×1050×1720 mm",
+   "| Silent Type Dimensions (L×W×H) | 3950×1120×1900 mm"
   ]
  },
  {
@@ -1926,7 +1974,9 @@
    "| Fuel Consumption (100% Load) | 215 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1800×850×1220 mm",
+   "| Silent Type Dimensions (L×W×H) | 2400×1020×1300 mm"
   ]
  },
  {
@@ -1957,7 +2007,9 @@
    "| Fuel Consumption (100% Load) | 41.8 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2800×1050×1850 mm",
+   "| Silent Type Dimensions (L×W×H) | 3800×1300×2000 mm"
   ]
  },
  {
@@ -1974,7 +2026,9 @@
    "| Fuel Consumption (100% Load) | 195 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 4850×2050×2500 mm",
+   "| Silent Type Dimensions (L×W×H) | 6058×2438×2900 (20ft Container) mm"
   ]
  },
  {
@@ -1991,7 +2045,9 @@
    "| Fuel Consumption (100% Load) | 202 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2050×880×1350 mm",
+   "| Silent Type Dimensions (L×W×H) | 2350×900×1445 mm"
   ]
  },
  {
@@ -2008,7 +2064,9 @@
    "| Fuel Consumption (100% Load) | 198 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 3400×1270×2100 mm",
+   "| Silent Type Dimensions (L×W×H) | 4210×1730×2230 mm"
   ]
  },
  {
@@ -2025,7 +2083,9 @@
    "| Fuel Consumption (100% Load) | 15.2 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1700×800×1150 mm",
+   "| Silent Type Dimensions (L×W×H) | 2300×900×1260 mm"
   ]
  },
  {
@@ -2042,7 +2102,9 @@
    "| Fuel Consumption (100% Load) | 22.6 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1880×850×1240 mm",
+   "| Silent Type Dimensions (L×W×H) | 2720×1080×1700 mm"
   ]
  },
  {
@@ -2059,7 +2121,9 @@
    "| Fuel Consumption (100% Load) | 70.0 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2670×1100×1640 mm",
+   "| Silent Type Dimensions (L×W×H) | 3700×1300×1850 mm"
   ]
  },
  {
@@ -2076,7 +2140,9 @@
    "| Fuel Consumption (100% Load) | 21.3 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1850×900×1280 mm",
+   "| Silent Type Dimensions (L×W×H) | 2500×1020×1300 mm"
   ]
  },
  {
@@ -2093,7 +2159,9 @@
    "| Fuel Consumption (100% Load) | 7.27 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1450×750×1080 mm",
+   "| Silent Type Dimensions (L×W×H) | 2100×890×1100 mm"
   ]
  },
  {
@@ -2110,7 +2178,9 @@
    "| Fuel Consumption (100% Load) | 12.6 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1800×850×1300 mm",
+   "| Silent Type Dimensions (L×W×H) | 2400×1020×1380 mm"
   ]
  },
  {
@@ -2127,7 +2197,9 @@
    "| Fuel Consumption (100% Load) | 72.9 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 3050×1430×1950 mm",
+   "| Silent Type Dimensions (L×W×H) | 4700×1700×2230 mm"
   ]
  },
  {
@@ -2144,7 +2216,9 @@
    "| Fuel Consumption (100% Load) | 7.3 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1530×780×1150 mm",
+   "| Silent Type Dimensions (L×W×H) | 2200×890×1280 mm"
   ]
  },
  {
@@ -2161,7 +2235,9 @@
    "| Fuel Consumption (100% Load) | 202 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2300×1000×1420 mm",
+   "| Silent Type Dimensions (L×W×H) | 2900×1080×1570 mm"
   ]
  },
  {
@@ -2178,7 +2254,9 @@
    "| Fuel Consumption (100% Load) | 7.5 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1430×800×1090 mm",
+   "| Silent Type Dimensions (L×W×H) | 2200×890×1280 mm"
   ]
  },
  {
@@ -2195,7 +2273,9 @@
    "| Fuel Consumption (100% Load) | 195 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2300×1050×1450 mm",
+   "| Silent Type Dimensions (L×W×H) | 2500×1200×1500 mm"
   ]
  },
  {
@@ -2212,7 +2292,9 @@
    "| Fuel Consumption (100% Load) | 195 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 3200×1350×1850 mm",
+   "| Silent Type Dimensions (L×W×H) | 3500×1400×1900 mm"
   ]
  },
  {
@@ -2229,7 +2311,9 @@
    "| Fuel Consumption (100% Load) | 200 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 3400×1270×2100 mm",
+   "| Silent Type Dimensions (L×W×H) | 4210×1730×2230 mm"
   ]
  },
  {
@@ -2246,7 +2330,9 @@
    "| Fuel Consumption (100% Load) | 4.35 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1300×800×1100 mm",
+   "| Silent Type Dimensions (L×W×H) | 2000×840×1160 mm"
   ]
  },
  {
@@ -2263,7 +2349,9 @@
    "| Fuel Consumption (100% Load) | 10.8 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1610×800×1220 mm",
+   "| Silent Type Dimensions (L×W×H) | 2300×1020×1280 mm"
   ]
  },
  {
@@ -2280,7 +2368,9 @@
    "| Fuel Consumption (100% Load) | 101.0 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 3200×1380×2000 mm",
+   "| Silent Type Dimensions (L×W×H) | 4610×1730×2230 mm"
   ]
  },
  {
@@ -2297,7 +2387,9 @@
    "| Fuel Consumption (100% Load) | 45.6 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2580×1000×1500 mm",
+   "| Silent Type Dimensions (L×W×H) | 3400×1150×1750 mm"
   ]
  },
  {
@@ -2314,7 +2406,9 @@
    "| Fuel Consumption (100% Load) | 119.1 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 3680×1430×1950 mm",
+   "| Silent Type Dimensions (L×W×H) | 5300×1700×2430 mm"
   ]
  },
  {
@@ -2331,7 +2425,9 @@
    "| Fuel Consumption (100% Load) | 14.64 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1780×850×1210 mm",
+   "| Silent Type Dimensions (L×W×H) | 2300×950×1300 mm"
   ]
  },
  {
@@ -2348,7 +2444,9 @@
    "| Fuel Consumption (100% Load) | 189 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2900×1150×1750 mm",
+   "| Silent Type Dimensions (L×W×H) | 4000×1350×2050 mm"
   ]
  },
  {
@@ -2365,7 +2463,9 @@
    "| Fuel Consumption (100% Load) | 162.0 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 4380×1900×2430 mm",
+   "| Silent Type Dimensions (L×W×H) | 6400×2280×2530 mm"
   ]
  },
  {
@@ -2382,7 +2482,9 @@
    "| Fuel Consumption (100% Load) | 232 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1550×760×1150 mm",
+   "| Silent Type Dimensions (L×W×H) | 1800×800×1250 mm"
   ]
  },
  {
@@ -2399,7 +2501,9 @@
    "| Fuel Consumption (100% Load) | 198 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2350×980×1580 mm",
+   "| Silent Type Dimensions (L×W×H) | 2550×1020×1680 mm"
   ]
  },
  {
@@ -2416,7 +2520,9 @@
    "| Fuel Consumption (100% Load) | 13.2 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1780×850×1210 mm",
+   "| Silent Type Dimensions (L×W×H) | 2300×950×1300 mm"
   ]
  },
  {
@@ -2433,7 +2539,9 @@
    "| Fuel Consumption (100% Load) | 106.0 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 3450×1200×1980 mm",
+   "| Silent Type Dimensions (L×W×H) | 4700×1600×2230 mm"
   ]
  },
  {
@@ -2450,7 +2558,9 @@
    "| Fuel Consumption (100% Load) | 9.3 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1680×840×1250 mm",
+   "| Silent Type Dimensions (L×W×H) | 2300×1020×1500 mm"
   ]
  },
  {
@@ -2467,7 +2577,9 @@
    "| Fuel Consumption (100% Load) | 106.0 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 3150×1560×2150 mm",
+   "| Silent Type Dimensions (L×W×H) | 4600×1800×2230 mm"
   ]
  },
  {
@@ -2484,7 +2596,9 @@
    "| Fuel Consumption (100% Load) | 72.85 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 3000×1150×1800 mm",
+   "| Silent Type Dimensions (L×W×H) | 4200×1400×2150 mm"
   ]
  },
  {
@@ -2501,7 +2615,9 @@
    "| Fuel Consumption (100% Load) | 84.5 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 3130×1140×1870 mm",
+   "| Silent Type Dimensions (L×W×H) | 4200×1400×2130 mm"
   ]
  },
  {
@@ -2518,7 +2634,9 @@
    "| Fuel Consumption (100% Load) | 195 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 3100×1300×1750 mm",
+   "| Silent Type Dimensions (L×W×H) | 3450×1500×1800 mm"
   ]
  },
  {
@@ -2535,7 +2653,9 @@
    "| Fuel Consumption (100% Load) | 205 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2700×1100×1650 mm",
+   "| Silent Type Dimensions (L×W×H) | 3600×1200×1850 mm"
   ]
  },
  {
@@ -2552,7 +2672,9 @@
    "| Fuel Consumption (100% Load) | 45.8 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2350×900×1410 mm",
+   "| Silent Type Dimensions (L×W×H) | 3400×1100×1700 mm"
   ]
  },
  {
@@ -2569,7 +2691,9 @@
    "| Fuel Consumption (100% Load) | 71.9 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 3220×1120×1900 mm",
+   "| Silent Type Dimensions (L×W×H) | 4200×1400×2130 mm"
   ]
  },
  {
@@ -2586,7 +2710,9 @@
    "| Fuel Consumption (100% Load) | 209 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 3400×1270×2100 mm",
+   "| Silent Type Dimensions (L×W×H) | 4210×1730×2230 mm"
   ]
  },
  {
@@ -2603,7 +2729,9 @@
    "| Fuel Consumption (100% Load) | 470.0 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 6250×2200×2680 mm",
+   "| Silent Type Dimensions (L×W×H) | 40ft High Cube Container mm"
   ]
  },
  {
@@ -2620,7 +2748,9 @@
    "| Fuel Consumption (100% Load) | 53.0 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2620×1000×1640 mm",
+   "| Silent Type Dimensions (L×W×H) | 3600×1200×1850 mm"
   ]
  },
  {
@@ -2637,7 +2767,9 @@
    "| Fuel Consumption (100% Load) | 202 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2700×1100×1650 mm",
+   "| Silent Type Dimensions (L×W×H) | 3600×1200×1850 mm"
   ]
  },
  {
@@ -2654,7 +2786,9 @@
    "| Fuel Consumption (100% Load) | 215.0 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 4700×2050×2350 mm",
+   "| Silent Type Dimensions (L×W×H) | 6800×2280×2560 mm"
   ]
  },
  {
@@ -2671,7 +2805,9 @@
    "| Fuel Consumption (100% Load) | 32.5 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2400×1000×1400 mm",
+   "| Silent Type Dimensions (L×W×H) | 3000×1080×1570 mm"
   ]
  },
  {
@@ -2688,7 +2824,9 @@
    "| Fuel Consumption (100% Load) | 205 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2700×1100×1650 mm",
+   "| Silent Type Dimensions (L×W×H) | 3600×1200×1850 mm"
   ]
  },
  {
@@ -2705,7 +2843,9 @@
    "| Fuel Consumption (100% Load) | 261.0 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 4930×2080×2530 mm",
+   "| Silent Type Dimensions (L×W×H) | 40ft High Cube Container mm"
   ]
  },
  {
@@ -2722,7 +2862,9 @@
    "| Fuel Consumption (100% Load) | 210.0 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1780×850×1210 mm",
+   "| Silent Type Dimensions (L×W×H) | 2300×950×1300 mm"
   ]
  },
  {
@@ -2739,7 +2881,9 @@
    "| Fuel Consumption (100% Load) | 14.1 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 1830×900×1250 mm",
+   "| Silent Type Dimensions (L×W×H) | 2300×1020×1500 mm"
   ]
  },
  {
@@ -2756,7 +2900,9 @@
    "| Fuel Consumption (100% Load) | 202.0 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2250×1000×1400 mm",
+   "| Silent Type Dimensions (L×W×H) | 2750×1080×1520 mm"
   ]
  },
  {
@@ -2773,7 +2919,9 @@
    "| Fuel Consumption (100% Load) | 191.0 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 4320×1960×2470 mm",
+   "| Silent Type Dimensions (L×W×H) | 6800×2280×2560 mm"
   ]
  },
  {
@@ -2790,7 +2938,9 @@
    "| Fuel Consumption (100% Load) | 205.0 g/kW.h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2700×1100×1650 mm",
+   "| Silent Type Dimensions (L×W×H) | 3600×1200×1850 mm"
   ]
  },
  {
@@ -2807,7 +2957,9 @@
    "| Fuel Consumption (100% Load) | 138.0 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 3540×1520×2200 mm",
+   "| Silent Type Dimensions (L×W×H) | 5000×1900×2230 mm"
   ]
  },
  {
@@ -2824,7 +2976,9 @@
    "| Fuel Consumption (100% Load) | 45.0 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz / 60Hz (1500 / 1800 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 2480×1000×1560 mm",
+   "| Silent Type Dimensions (L×W×H) | 3500×1200×1850 mm"
   ]
  },
  {
@@ -2841,7 +2995,9 @@
    "| Fuel Consumption (100% Load) | 309.0 L/h",
    "| Alternator Options | Stamford / Leroy-Somer / Equipower Brushless (Class H Insulation, AVR ±1%)",
    "| Frequency & Speed | 50Hz (1500 RPM) — Custom 400/230V, 220/127V, 440/254V, 480/277V",
-   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters"
+   "| Noise Level (Silent Type) | 65–72 dBA @ 7 meters",
+   "| Open Type Dimensions (L×W×H) | 4970×2200×2530 mm",
+   "| Silent Type Dimensions (L×W×H) | 40ft High Cube Container mm"
   ]
  }
 ]
