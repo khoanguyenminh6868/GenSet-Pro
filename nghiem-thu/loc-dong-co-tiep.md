@@ -20,7 +20,8 @@ Riêng SP344CB: chữ tờ "Coolant forced circulation by centrifugal" bị cắ
 
 **Kiểm:** `node suppliers/loc-dong-co-so.mjs` **0 lệch** ở trước (786b61e8), sau C2 và sau C3. Bộ đọc riêng của tệp này đọc `word` và các trường tờ hãng; thêm `--keys` để so trước ↔ sau trên mọi động cơ.
 **Tự chạy (C2):** suppliers 3.521/3.521, spec-norm 254, web Node 74, api 239, verify 0 lỗi. **(C3):** web Node loc-dong-co 16/16; Playwright loc-dong-co + loc-dong-co-cs **22/22**, gồm 12 ca "không mất chữ" ở 360–1920 px, sáng + tối.
-**Câu hỏi:** `cau-hoi/loc-dong-co-tiep.md` (1 câu, không chặn).
+**Câu hỏi:** `cau-hoi/loc-dong-co-tiep.md` (1 câu, không chặn). Khoa duyệt C1 ngày 15/12 → làm ở **#1756** (`feat/loc-dong-co-c4`, base #1752, đầu 2ebb01c6, CI xanh).
+`web/to-may.js` `partItem`: mức không thang hiện `word` + mức ("Tier 2", "Stage 2"), ghi chú "nguồn không ghi thang tiêu chuẩn" giữ nguyên. Test Node + Playwright `to-may-tach-dong-co.spec.mjs`: 12 ca 360–1920 px × sáng / tối, `clipReport` 0 chữ bị cắt, không có EPA / EU.
 **Ghi chú quy trình:** một sửa nhỏ ở test `web/test/loc-dong-co-cs.spec.mjs` (2 dòng: chú thích và mẫu 6BTA59G2 thêm `word: "Stage"`) làm bằng `sed`, PHIEN-CON cấm. Đã soát lại diff, nằm trong commit 0deded00.
 
 ---
