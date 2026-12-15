@@ -62,10 +62,10 @@
         "Kohler"
       ],
       "power": {
-        "min": 22,
-        "max": 22,
+        "min": 20,
+        "max": 20,
         "unit": "kVA",
-        "rating": "standby",
+        "rating": "prime",
         "src": [
           2003
         ]
@@ -85,10 +85,10 @@
         "Kohler"
       ],
       "power": {
-        "min": 44,
-        "max": 44,
+        "min": 40,
+        "max": 40,
         "unit": "kVA",
-        "rating": "standby",
+        "rating": "prime",
         "src": [
           2004
         ]
@@ -108,10 +108,10 @@
         "Fpt"
       ],
       "power": {
-        "min": 110,
-        "max": 110,
+        "min": 100,
+        "max": 100,
         "unit": "kVA",
-        "rating": "standby",
+        "rating": "prime",
         "src": [
           2005
         ]
@@ -131,10 +131,10 @@
         "Fpt"
       ],
       "power": {
-        "min": 200,
-        "max": 200,
+        "min": 180,
+        "max": 180,
         "unit": "kVA",
-        "rating": "standby",
+        "rating": "prime",
         "src": [
           2006
         ]
@@ -154,10 +154,10 @@
         "Fpt"
       ],
       "power": {
-        "min": 330,
-        "max": 330,
+        "min": 300,
+        "max": 300,
         "unit": "kVA",
-        "rating": "standby",
+        "rating": "prime",
         "src": [
           2007
         ]
@@ -177,10 +177,10 @@
         "Fpt"
       ],
       "power": {
-        "min": 440,
-        "max": 440,
+        "min": 400,
+        "max": 400,
         "unit": "kVA",
-        "rating": "standby",
+        "rating": "prime",
         "src": [
           2008
         ]
@@ -200,10 +200,10 @@
         "Scania"
       ],
       "power": {
-        "min": 500,
-        "max": 500,
+        "min": 450,
+        "max": 450,
         "unit": "kVA",
-        "rating": "standby",
+        "rating": "prime",
         "src": [
           2009
         ]
@@ -223,10 +223,10 @@
         "Volvo"
       ],
       "power": {
-        "min": 650,
-        "max": 650,
+        "min": 590,
+        "max": 590,
         "unit": "kVA",
-        "rating": "standby",
+        "rating": "prime",
         "src": [
           2010
         ]
@@ -246,10 +246,10 @@
         "Doosan"
       ],
       "power": {
-        "min": 825,
-        "max": 825,
+        "min": 750,
+        "max": 750,
         "unit": "kVA",
-        "rating": "standby",
+        "rating": "prime",
         "src": [
           2011
         ]
@@ -269,10 +269,10 @@
         "Mitsubishi"
       ],
       "power": {
-        "min": 880,
-        "max": 880,
+        "min": 800,
+        "max": 800,
         "unit": "kVA",
-        "rating": "standby",
+        "rating": "prime",
         "src": [
           2012
         ]
@@ -292,10 +292,10 @@
         "Perkins"
       ],
       "power": {
-        "min": 900,
-        "max": 900,
+        "min": 800,
+        "max": 800,
         "unit": "kVA",
-        "rating": "standby",
+        "rating": "prime",
         "src": [
           2013
         ]
@@ -315,10 +315,10 @@
         "Cummins"
       ],
       "power": {
-        "min": 1100,
-        "max": 1100,
+        "min": 1000,
+        "max": 1000,
         "unit": "kVA",
-        "rating": "standby",
+        "rating": "prime",
         "src": [
           2014
         ]
@@ -338,10 +338,10 @@
         "Perkins"
       ],
       "power": {
-        "min": 1250,
-        "max": 1250,
+        "min": 1130,
+        "max": 1130,
         "unit": "kVA",
-        "rating": "standby",
+        "rating": "prime",
         "src": [
           2015
         ]

@@ -24,6 +24,17 @@ const ST_HZ_OWN = /^\|\s*(50|60)\s*Hz\s*\|\s*Star \(V\)/;
 // (đúng ô thứ hai là "Series (V)", không phải "Series Star") rồi "| Hz | Power Factor | 0.8 | 1.0 …" (mỗi nhóm hai cột 0,8 / 1,0).
 const ST_SERIES = /^\|\s*(?:50|60)\s*\|\s*Series \(V\)/;
 const ST_VOLTS = /Series Star \(V\)|^\|\s*Star \(V\)|^\|\s*(?:50|60)\s*Hz\s*\|\s*Star \(V\)|^\|\s*(?:50|60)\s*\|\s*Series \(V\)/;
+// S0L1-L1 Winding 311 (stamford-avk-china n1090): the PDF text cuts the "0" of the rotated frequency cell ("| 5 | Series Star (V) |
+// 380 | 400 | 415 | 440 …", "| 6 | Series Star (V) | 416 | 440 | 460 | 480 …"). Read as 50 / 60 Hz only when the voltages of every
+// group are exactly the ones the same sheet lists under "50 Hz" / "60 Hz" ("Voltage Series Star | 380/220 400/231 …").
+const ST_HZ_CUT = /^\|\s*([56])\s*\|\s*Series Star \(V\)/;
+const ST_CUT_VOLTS = { 5: "380 400 415 440", 6: "416 440 460 480" };
+const cutHz = (line, volts, n) => {
+  const d = (line.match(ST_HZ_CUT) || [])[1], per = volts.length / n;
+  if (!d || !Number.isInteger(per)) return null;
+  for (let g = 0; g < n; g++) if (volts.slice(g * per, (g + 1) * per).join(" ") !== ST_CUT_VOLTS[d]) return null;
+  return Number(d) * 10;
+};
 // Heading of the ratings block: "RATINGS", "| 60Hz | RATINGS", "RATINGS AT 0.8 POWER FACTOR", and (2024 sheets, n1081 / n1085)
 // "| RATINGS AT 0.8 POWER | FACTOR" (the PDF cut the words into two cells), "RATINGS AT 0.8/1.0 POWER FACTOR".
 const ST_HEAD = /^(\|\s*(50|60)\s*Hz\s*\|\s*)?RATINGS(\s+AT\s+0\.8(?:\/1\.0)?\s+POWER\s*\|?\s*FACTOR)?\s*$|^\|\s*RATINGS\s+AT\s+0\.8\s+POWER\s*\|\s*FACTOR$/i;
@@ -177,7 +188,7 @@ export function stamfordRatings(text) {
       let vtoks = cells(L[k].slice(m.index + m[0].length)), vEnd = k;
       for (let q = k + 1; q < L.length && /^\|?\s*N\/A\b/.test(L[q].trim()); q++) { vtoks = vtoks.concat(cells(L[q]).flatMap((x) => x.split(/\s+/))); vEnd = q; }
       const volts = vtoks.map((t) => (t === "N/A" ? null : num(t)));
-      const hz = Number((`${L[k]} ${L[vEnd + 1] || ""} ${L[k - 1] || ""}`.match(/\|\s*(50|60)\s*\|/) || [])[1]) || Number((L[k].match(ST_HZ_OWN) || [])[1]) || hzHead;
+      const hz = Number((`${L[k]} ${L[vEnd + 1] || ""} ${L[k - 1] || ""}`.match(/\|\s*(50|60)\s*\|/) || [])[1]) || Number((L[k].match(ST_HZ_OWN) || [])[1]) || cutHz(L[k], volts, groups.length) || hzHead;
       // 2024 sheet with one line per rise group (dashLines; n1075): only when the one-line reading cannot split the figures.
       const G = groups.length, dv = volts.length % G && vEnd === k ? dashLines(L, k, G - 1, vtoks.length) : null;
       if (dv) { if (hz) out.push(...dashGroups(L, k, dv, { groups, vtoks, model, hz, winding, headLines })); continue; }
@@ -255,7 +266,8 @@ export function stamfordBookRatings(text) {
     const note = winding && advice.find((a) => a.winding === winding && a.volt === volt && a.hz === hz);
     for (let r = i + 2 + mi; r < L.length && r < i + mi + 60; r++) {
       if (/TEMPERATURE RISE|^\s*1\.\s|Ratings Book/.test(L[r])) break;
-      const m = L[r].match(/^([A-Z][A-Z0-9-]*\d[A-Z0-9-]*)\s+(?:(\d(?:,\d)*)\s+)?((?:[\d.]+|N\/A)(?:\s+(?:[\d.]+|N\/A))*)\s*$/);
+      // "P80 LVSI804R  3  2515.0 …": the range name stands before the model (the only range written so); the model is LVSI804R.
+      const m = L[r].replace(/^P80\s+(?=LVSI804)/, "").match(/^([A-Z][A-Z0-9-]*\d[A-Z0-9-]*)\s+(?:(\d(?:,\d)*)\s+)?((?:[\d.]+|N\/A)(?:\s+(?:[\d.]+|N\/A))*)\s*$/);
       if (!m) continue;
       const t = m[3].trim().split(/\s+/);
       if (t.length !== rises.length * 2) continue;
@@ -846,7 +858,35 @@ export function firstallRatings(text) {
 
 export const sheetRatings = (text) => [...kwiseRatings(text), ...shangyanRatings(text), ...linzRatings(text), ...firstallRatings(text)];
 
-export const ratingsOf = (text) =>[...stamfordRatings(text), ...stamfordBookRatings(text), ...lsRatings(text), ...cumminsRatings(text), ...meccRatings(text), ...sheetRatings(text)];
+// ---------- Mecc Alte, tờ bản cũ "03 / 14 ECO 40 … 4 POLE" (ECO40_4.pdf, ECO43N_4pole.pdf, ECO46_4.pdf; agy-nap-con-lai C2, 15/12/2026) ----------
+// "INDUSTRIAL RATINGS", ambient 40 °C, "| 50 Hz | CL. H ( ∆T= 125 °C) | CL. F ( ∆T= 105", "| Parallel Star | YY | 380 | 400 | 415 | IP45 | 380
+// | 400 | 415", rồi mỗi model một dòng 10 số: 3 số cấp H, 1 số IP45, 3 số cấp F, 3 hiệu suất. Chỉ đọc kVA cấp H / F theo điện áp sao song
+// song. Không đọc: cột IP45 (cấp bảo vệ khác), hiệu suất (theo tải 2/4, 3/4, 4/4), bảng STANDBY (tờ không ghi điện áp), kW (tờ không ghi).
+const MO_MODEL = /^ECO\d{2}-(?:\d(?:\.\d)?)?(?:SN|LN|VL|S|L)\/4$/;
+export function meccOldRatings(text) {
+  const L = String(text).split("\n"), out = [], pole = L.find((l) => /MECCALTE spa\b.*\|\s*4 POLE\s*$/.test(l));
+  if (!pole) return out;
+  let hz = null, head = [], volts = null;
+  for (const l of L) {
+    const hm = l.match(/^\|\s*(50|60) Hz\s*\|\s*CL\./);
+    if (hm) { hz = Number(hm[1]); head = [l]; volts = null; continue; }
+    if (/^STANDBY RATING/.test(l.trim())) break;
+    if (!hz) continue;
+    const c = cells(l);
+    if (/^Parallel Star/.test(c[0] || "")) {
+      const t = l.match(/YY\s*\|\s*(\d{3})\s*\|\s*(\d{3})\s*\|\s*(\d{3})\s*\|\s*IP45\s*\|\s*(\d{3})\s*\|\s*(\d{3})\s*\|\s*(\d{3})\b/);
+      volts = t && t.slice(1, 4).join() === t.slice(4, 7).join() ? t.slice(1, 4).map(Number) : null;
+      if (volts) head = [head[0], l];
+      continue;
+    }
+    if (!volts || !MO_MODEL.test(c[0] || "") || c.length !== 11 || !c.slice(1).every((x) => /^\d+(,\d+)?$/.test(x))) continue;
+    for (const [at, rise, cls] of [[1, "125/40°C", "H"], [5, "105/40°C", "F"]]) volts.forEach((v, i) => out.push({ part: "alternator", model: c[0], hz, duty: "Cont.", rise, cls, phase: 3, volt: v,
+      conn: "Parallel Star YY", kVA: num(c[at + i]), kW: null, eff: null, pf: 0.8, lines: [pole, ...head, l] }));
+  }
+  return out;
+}
+
+export const ratingsOf = (text) =>[...stamfordRatings(text), ...stamfordBookRatings(text), ...lsRatings(text), ...cumminsRatings(text), ...meccRatings(text), ...meccOldRatings(text), ...sheetRatings(text)];
 
 // ---------- Số cực / tốc độ của tờ đầu phát (so-cuc-dau-phat, điều phối 08/12/2026; đặc tả Gợi ý 3b.2) ----------
 // Chỉ đọc chữ tờ ghi, không suy số cực từ tốc độ hay ngược lại. CHỈ bản chuẩn gọi (spec-standard.mjs speedPolesOf), KHÔNG
