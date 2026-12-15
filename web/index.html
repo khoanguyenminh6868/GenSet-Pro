@@ -464,7 +464,7 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
 .gsfilt.lkfilt{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.gsfilt.lkfilt>*{flex:1 0 auto;min-width:0;max-width:100%}.gsfilt.lkfilt>select{max-width:100%!important}.gsfilt.lkfilt>#catQ{flex:2 0 300px}.gsfilt.lkfilt>.gsinfo{flex:1 1 auto;flex-wrap:wrap}#catPowMiss{flex:1 1 240px;margin:0;padding:4px 8px;overflow-wrap:anywhere}
 .lkfilt .gspow input[type=number]{flex:1 0 auto!important;width:auto!important;min-width:66px;field-sizing:content}@media (min-width:641px){.lkfilt .gspow input[type=number]{flex:1 0 76px!important;width:76px!important;field-sizing:fixed}}
 /* Điện thoại: khung từ – đến (Tỉ số nén, Công suất động cơ) rộng hơn dòng → nhãn một dòng riêng, ô số + lựa chọn ở dòng dưới (xuống dòng tiếp nếu vẫn chưa vừa). */
-@media (max-width:640px){.gsfilt.lkfilt>#catQ{flex:1 1 100%}.gsfilt.lkfilt>select{flex:1 0 auto}.lkfilt .gspow input[type=number]{min-width:52px}
+@media (max-width:640px){.gsfilt.lkfilt>.gspow{order:0}.gsfilt.lkfilt>#catQ{flex:1 1 100%}.gsfilt.lkfilt>select{flex:1 0 auto}.lkfilt .gspow input[type=number]{min-width:52px}
 .lkfilt .lkcompr{flex-wrap:wrap;height:auto;min-height:40px}.lkfilt .lkcompr>label{flex:1 0 100%!important;padding:6px 10px 0}.lkfilt .lkcompr>:is(input,select){height:34px}
 .gsfilt.lkfilt>select{padding:6px 2px 6px 6px}.filtrows.open:has(>.lkfilt){max-height:62dvh;overflow-y:auto;overscroll-behavior:contain;padding:2px}#ov:has(.cattabs){padding-left:8px;padding-right:8px}#mdl:has(.cattabs){padding-left:10px;padding-right:10px}}
 /* Tờ riêng của một tổ máy trong chi tiết Tổ máy (ba-viec-man-hinh, Khoa 12/12/2026): nhãn | giá trị nguyên văn, tờ dài gập phần sau. */
@@ -4747,15 +4747,25 @@ function catLkSelHtml(s, title, short, fc) {
     + (fc.none[s] || cur === L.NONE ? opt(L.NONE, `${pre}chưa ghi (${fc.none[s]})`) : "");
 }
 const catLkFacets = (all) => window.GenbidLocDongCo.facets(all.map(catLkOf));
-function catLkHtml(all) {
+// → { catComprBox, catPowBox, catCyl, …: html } từng ô lọc riêng của tab Động cơ; trang xếp theo nhóm (LK_ORDER).
+function catLkParts(all) {
   const fc = catLkFacets(all), f = catView.lk, none = !!f.comprNone;
-  return h`<div class="gspow lkcompr" id="catComprBox" role="group" aria-label="Tỉ số nén" title="Tỉ số nén từ – đến (vd. 16 – 18): model có ít nhất một giá trị trong khoảng; ${fc.compr} model có số">
+  const out = { catPowBox: catLkPowHtml(fc) };
+  for (const [id, s, t, sh] of LK_SEL) out[id] = h`<select id="${id}" aria-label="${t}">${raw(catLkSelHtml(s, t, sh, fc))}</select>`;
+  out.catComprBox = h`<div class="gspow lkcompr" id="catComprBox" role="group" aria-label="Tỉ số nén" title="Tỉ số nén từ – đến (vd. 16 – 18): model có ít nhất một giá trị trong khoảng; ${fc.compr} model có số">
       <label for="catComprFrom">Tỉ số nén</label>
       <input type="number" id="catComprFrom" min="0" step="any" value="${f.comprFrom}" placeholder="từ" aria-label="Tỉ số nén từ" ${none ? "disabled" : ""}><span class="lkdash">–</span>
       <input type="number" id="catComprTo" min="0" step="any" value="${f.comprTo}" placeholder="đến" aria-label="Tỉ số nén đến" ${none ? "disabled" : ""}>
       <select id="catComprNone" aria-label="Tỉ số nén chưa ghi">${raw(h`<option value="" ${none ? "" : "selected"}>có ghi</option><option value="1" ${none ? "selected" : ""}>chưa ghi (${fc.comprNone})</option>`)}</select>
-    </div>${raw(catLkPowHtml(fc))}${raw(LK_SEL.map(([id, s, t, sh]) => h`<select id="${id}" aria-label="${t}">${raw(catLkSelHtml(s, t, sh, fc))}</select>`).join(""))}`;
+    </div>`;
+  return out;
 }
+// Thứ tự ô lọc tab Động cơ theo nhóm (Khoa 15/12/2026, C2 của cau-hoi/soat-1741.md: ô liên quan đặt gần nhau, máy tính và điện thoại):
+// tìm + nguồn gốc (hãng, thương hiệu, nơi sản xuất) → công suất (tổ máy cần, công suất động cơ) → vận hành (tần số, tốc độ quay: 50 Hz ↔
+// 1500, 60 Hz ↔ 1800 v/p) → hình học (xi lanh, bố trí, tỉ số nén) → hệ thống (khí thải, điều tốc) → phụ trợ (làm mát, nạp khí, khởi động)
+// → hiển thị (thông số, sắp xếp). Hàng tự xuống dòng nên nhóm đứng liền nhau ở mọi bề rộng.
+const LK_ORDER = ["catQ", "catMake", "catBrand", "catMade", "catPowerBox", "catPowBox", "catFreq", "catSpeed", "catCyl", "catLay", "catComprBox",
+  "catEmis", "catGov", "catCool", "catAsp", "catStart", "catSpec", "catSort"];
 // Ô công suất ĐỘNG CƠ (loc-dong-co-cs, Khoa duyệt 15/12/2026): từ – đến + đơn vị kWm / HP (so khác đơn vị bằng conversions.js, số hiển thị
 // không đổi), lựa chọn thứ ba "chưa có số (N)" = động cơ không có số công suất nào đọc được. Nhãn "Công suất động cơ" khác ô "Tổ máy cần".
 const catLkPowSel = (fc) => {
@@ -4848,15 +4858,15 @@ function renderCatalog() {
   const selSort = h`<select id="catSort" aria-label="Sắp xếp">${raw([["sup", "Nhiều nhà cung cấp nhất"], ["power", "Công suất tổ máy tăng dần"], ["model", "Model A–Z"]].map(([k, l]) => opt(k, l, f.sort)).join(""))}</select>`;
   // Tab Động cơ (loc-dong-co, Khoa 14/12/2026): lưới như tab Tổ máy (.gsfilt), thêm các ô lọc và nút "Xoá lọc"; tab khác giữ hai hàng cũ.
   const lk = catView.kind === "engine" && catLkOn();
-  const filt = lk
-    ? h`<div class="gsfilt lkfilt">
-      <input type="search" id="catQ" placeholder="Tìm model, hãng, model tổ máy..." aria-label="Tìm động cơ" value="${f.q}">
-      ${raw(selMake + selBrand + selMade)}
-      <div class="gspow" id="catPowerBox" role="group" aria-label="Tổ máy cần" title="Lấy model có tổ máy công suất từ số cần đến cao hơn 35%">
+  const lkParts = lk ? { ...catLkParts(all), catMake: selMake, catBrand: selBrand, catMade: selMade, catFreq: selFreq, catSpec: selSpec, catSort: selSort,
+    catQ: h`<input type="search" id="catQ" placeholder="Tìm model, hãng, model tổ máy..." aria-label="Tìm động cơ" value="${f.q}">`,
+    catPowerBox: h`<div class="gspow" id="catPowerBox" role="group" aria-label="Tổ máy cần" title="Lấy model có tổ máy công suất từ số cần đến cao hơn 35%">
         <label for="catPower">Tổ máy cần</label>
         <input type="number" id="catPower" min="0" step="any" value="${f.power}" placeholder="vd. 500">${raw(selUnit)}
-      </div>
-      ${raw(selFreq + selSpec + selSort + catLkHtml(all))}
+      </div>` } : null;
+  const filt = lk
+    ? h`<div class="gsfilt lkfilt">
+      ${raw(LK_ORDER.map((id) => lkParts[id]).join(""))}
       <div class="gsinfo"><span class="muted small" id="catCount"></span><button type="button" class="btn sm" id="catClear" hidden>Xoá lọc</button><span class="note warn small" id="catPowMiss" hidden></span></div>
     </div></div>`
     : h`<div class="row suprow">

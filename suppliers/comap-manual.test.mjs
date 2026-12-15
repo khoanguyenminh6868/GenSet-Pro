@@ -18,7 +18,7 @@ const doc = (k) => idx.get(k);
 test("dữ liệu: 16 model, 1.706 dòng, khoá đúng model; SW 1.9 khoá riêng", () => {
   assert.equal(comap.manualFindings.length, 16);
   assert.equal(comap.manualFindings.reduce((a, g) => a + g.rows.length, 0), 1706);
-  assert.equal(idx.size, 16);
+  assert.equal(idx.size, 16 + CMAN.SHEET_SLOTS.length); // + bộ chỉ có số khe theo datasheet (comap-khe-cam C2)
   assert.ok(idx.has("INTELILITEAMF25SW19") && idx.has("INTELILITEAMF20SW19"));
   // Tên NCC không ghi đời / mã đặt hàng không có khoá manual (vẫn "cần xác nhận đời", PR 1).
   for (const k of ["INTELILITEAMF25", "INTELILITEAMF20", "AMF25", "INTELIGENNTC", "IGNTCGC", "IGNTCBB", "INTELIGENNT"]) assert.ok(!idx.has(k), k);
