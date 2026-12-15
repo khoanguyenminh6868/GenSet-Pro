@@ -1,0 +1,373 @@
+doi	ncc	n	kind	khoa	to_may	cong_suat	dong
+mất	huayuan-weifang	117	engine	495D	HY 20GF	{"prime":{"kW":20},"standby":{"kW":22}}	| HY 20GF | 20 | 22 | 495D | 26.5 | 258
+mất	huayuan-weifang	117	engine	6126ZLD3	HY 180GF	{"prime":{"kW":180},"standby":{"kW":198}}	| HY 180GF | 180 | 198 | 6126ZLD3 | 200 | 210
+mất	huayuan-weifang	117	engine	6126ZLD4	HY 200GF	{"prime":{"kW":200},"standby":{"kW":220}}	| HY 200GF | 200 | 220 | 6126ZLD4 | 220 | 210
+mất	huayuan-weifang	117	engine	K4100D	HY 24GF	{"prime":{"kW":24},"standby":{"kW":26.5}}	| HY 24GF | 24 | 26.5 | K4100D | 30.1 | 258
+mất	huayuan-weifang	117	engine	K4100ZD	HY 30GF	{"prime":{"kW":30},"standby":{"kW":33}}	| HY 30GF | 30 | 33 | K4100ZD | 40.2 | 251
+mất	huayuan-weifang	117	engine	R4105D	HY 40GF	{"prime":{"kW":40},"standby":{"kW":44}}	| HY 40GF | 40 | 44 | R4105D | 42 | 231
+mất	huayuan-weifang	117	engine	R4105ZD	HY 50GF	{"prime":{"kW":50},"standby":{"kW":55}}	| HY 50GF | 50 | 55 | R4105ZD | 56 | 231
+mất	huayuan-weifang	117	engine	R6105AZD	HY 75GF	{"prime":{"kW":75},"standby":{"kW":82.5}}	| HY 75GF | 75 | 82.5 | R6105AZD | 90 | 224
+mất	huayuan-weifang	117	engine	R6105AZLD	HY 100GF	{"prime":{"kW":100},"standby":{"kW":110}}	| HY 100GF | 100 | 110 | R6105AZLD | 110 | 218
+mất	huayuan-weifang	117	engine	R6105IZLD	HY 120GF	{"prime":{"kW":120},"standby":{"kW":130}}	| HY 120GF | 120 | 130 | R6105IZLD | 132 | 218
+mất	huayuan-weifang	117	engine	R6113ZLD	HY 150GF	{"prime":{"kW":150},"standby":{"kW":165}}	| HY 150GF | 150 | 165 | R6113ZLD | 178 | 232
+thêm	huayuan-weifang	103	engine	4BTA39G2M	HY30MC	{"rated":{"kW":30}}	| HY30MC | 30 | 4BTA3.9-G2M | 47 | 225 | 1820x600x960 | 960
+thêm	huayuan-weifang	103	engine	4BTA39G2M	HY40MC	{"rated":{"kW":40}}	| HY40MC | 40 | 4BTA3.9-G2M | 47 | 225 | 1820x600x960 | 1160
+thêm	huayuan-weifang	103	engine	6BT59G2M	HY50MC	{"rated":{"kW":50}}	| HY50MC | 50 | 6BT5.9-G2M | 80 | 225 | 2380x600x960 | 1460
+thêm	huayuan-weifang	103	engine	6BTAA59G2M	HY75MC	{"rated":{"kW":75}}	| HY75MC | 75 | 6BTAA5.9-G2M | 115 | 210 | 2460x720x1160 | 1800
+thêm	huayuan-weifang	103	engine	6BTS9G2M	HY64MC	{"rated":{"kW":64}}	| HY64MC | 64 | 6BTS.9-G2M | 80 | 210 | 2380x720x1060 | 1650
+thêm	huayuan-weifang	103	engine	6CTA83G2M	HY120MC	{"rated":{"kW":120}}	| HY120MC | 120 | 6CTA8.3-G2M | 155 | 210 | 2460x720x1160 | 2160
+thêm	huayuan-weifang	103	engine	BTAA59G2M6	HY90MC	{"rated":{"kW":90}}	| HY90MC | 90 | BTAA5.9-G2M6 | 115 | 210 | 2460x720x1160 | 1860
+thêm	huayuan-weifang	103	engine	KLA38G2(M)	HY600MC	{"rated":{"kW":600}}	| HY600MC | 600 | Kl-A38-G2(M) | 664 | 218 | 260X1100X1660 | 5700
+thêm	huayuan-weifang	103	engine	KTA19G3(M)	HY350MC	{"rated":{"kW":350}}	| HY350MC | 350 | KTA19-G3(M) | 403 | 208 | 2860X900X1660 | 3360
+thêm	huayuan-weifang	103	engine	KTA19G4(M)	HY400MC	{"rated":{"kW":400}}	| HY400MC | 400 | KTA19-G4(M) | 448 | 208 | 2860X900X1660 | 3460
+thêm	huayuan-weifang	103	engine	KTA38G(M)	HY500MC	{"rated":{"kW":500}}	| HY500MC | 500 | KTA38-G(M) | 560 | 218 | 3260X1100X1660 | 5100
+thêm	huayuan-weifang	103	engine	KTALGG2(M)	HY300MC	{"rated":{"kW":300}}	| HY300MC | 300 | KTAlg-G2(M) | 336 | 208 | 2860x900x1660 | 3150
+thêm	huayuan-weifang	103	engine	NTA855G2(M)	HY250MC	{"rated":{"kW":250}}	| HY250MC | 250 | NTA855-G2(M) | 284 | 210 | 2860x900x1660 | 3150
+thêm	huayuan-weifang	103	engine	NTA885G1(M)	HY150MC	{"rated":{"kW":150}}	| HY150MC | 150 | NTA885-G1(M) | 240 | 210 | 2760x900x1660 | 2560
+thêm	huayuan-weifang	103	engine	NTA885G1(M)	HY20MC	{"rated":{"kW":200}}	| HY20MC | 200 | NTA885-G1(M) | 240 | 210 | 2760x900x1660 | 2900
+thêm	huayuan-weifang	103	engine	NTA885GL(M)	HY180MC	{"rated":{"kW":180}}	| HY180MC | 180 | NTA885-Gl(M) | 240 | 210 | 2760x900x1660 | 2800
+thêm	huayuan-weifang	104	engine	4135ACAF	HY64M	{"rated":{"kW":64}}	| HY64M | 64 | 4135ACaf | 76 | 229.8 | 2000x900x1350 | 1850
+thêm	huayuan-weifang	104	engine	4135CAF	HY40M	{"rated":{"kW":40}}	| HY40M | 40 | 4135Caf | 60 | 232.5 | 1800x900x1300 | 1600
+thêm	huayuan-weifang	104	engine	4135CAF	HY50M	{"rated":{"kW":50}}	| HY50M | 50 | 4135Caf | 60 | 232.5 | 1800x900x1300 | 1650
+thêm	huayuan-weifang	104	engine	6135ACAF	HY90M	{"rated":{"kW":90}}	| HY90M | 90 | 6135ACaf | 108 | 229.8 | 2250x900x1350 | 2010
+thêm	huayuan-weifang	104	engine	6135CAF	HY75M	{"rated":{"kW":75}}	| HY75M | 75 | 6135Caf | 90 | 229.8 | 2250x900x1350 | 1980
+thêm	huayuan-weifang	104	engine	6135JCAF	HY100M	{"rated":{"kW":100}}	| HY100M | 100 | 6135JCaf | 144 | 225.7 | 2350x900x1350 | 2050
+thêm	huayuan-weifang	104	engine	G128ZCAF	HY120M	{"rated":{"kW":120}}	| HY120M | 120 | G128ZCaf | 144 | 220 | 2380x900x1850 | 2150
+thêm	huayuan-weifang	104	engine	G128ZLCAF2	HY200M	{"rated":{"kW":200}}	| HY200M | 200 | G128ZLCaf2 | 240 | 225 | 2450x900x185 | 2650
+thêm	huayuan-weifang	104	engine	G128ZLCAF3	HY250M	{"rated":{"kW":250}}	| HY250M | 250 | G128ZLCaf3 | 276 | 225 | 2550x900x1850 | 2850
+thêm	huayuan-weifang	104	engine	G128ZLCAFL	HY150M	{"rated":{"kW":150}}	| HY150M | 150 | G128ZLCafl | 198 | 225 | 2400x900x1850 | 2250
+thêm	huayuan-weifang	117	engine	495D	HY 20GF	{"prime":{"kW":20},"standby":{"kW":22}}	| HY 20GF | 20 | 22 | 495D | 26.5 | 258
+thêm	huayuan-weifang	117	engine	6126ZLD3	HY 180GF	{"prime":{"kW":180},"standby":{"kW":198}}	| HY 180GF | 180 | 198 | 6126ZLD3 | 200 | 210
+thêm	huayuan-weifang	117	engine	6126ZLD4	HY 200GF	{"prime":{"kW":200},"standby":{"kW":220}}	| HY 200GF | 200 | 220 | 6126ZLD4 | 220 | 210
+thêm	huayuan-weifang	117	engine	K4100D	HY 24GF	{"prime":{"kW":24},"standby":{"kW":26.5}}	| HY 24GF | 24 | 26.5 | K4100D | 30.1 | 258
+thêm	huayuan-weifang	117	engine	K4100ZD	HY 30GF	{"prime":{"kW":30},"standby":{"kW":33}}	| HY 30GF | 30 | 33 | K4100ZD | 40.2 | 251
+thêm	huayuan-weifang	117	engine	R4105D	HY 40GF	{"prime":{"kW":40},"standby":{"kW":44}}	| HY 40GF | 40 | 44 | R4105D | 42 | 231
+thêm	huayuan-weifang	117	engine	R4105ZD	HY 50GF	{"prime":{"kW":50},"standby":{"kW":55}}	| HY 50GF | 50 | 55 | R4105ZD | 56 | 231
+thêm	huayuan-weifang	117	engine	R6105AZD	HY 75GF	{"prime":{"kW":75},"standby":{"kW":82.5}}	| HY 75GF | 75 | 82.5 | R6105AZD | 90 | 224
+thêm	huayuan-weifang	117	engine	R6105AZLD	HY 100GF	{"prime":{"kW":100},"standby":{"kW":110}}	| HY 100GF | 100 | 110 | R6105AZLD | 110 | 218
+thêm	huayuan-weifang	117	engine	R6105IZLD	HY 120GF	{"prime":{"kW":120},"standby":{"kW":130}}	| HY 120GF | 120 | 130 | R6105IZLD | 132 | 218
+thêm	huayuan-weifang	117	engine	R6113ZLD	HY 150GF	{"prime":{"kW":150},"standby":{"kW":165}}	| HY 150GF | 150 | 165 | R6113ZLD | 178 | 232
+thêm	huayuan-weifang	119	engine	495D	HY 15GF	{"prime":{"kW":15},"standby":{"kW":16.5}}	| HY 15GF | 15 | 16.5 | 495D | 25.5 | 258
+thêm	huayuan-weifang	119	engine	6126ZLD4	HY 200GF	{"prime":{"kW":200},"standby":{"kW":220}}	| HY 200GF | 200 | 220 | 6126ZLD4 | 223 | 210
+thêm	huayuan-weifang	121	engine	6190ZLD	HY 500J	{"prime":{"kW":500},"standby":{"kW":550}}	| HY 500J | 500 | 550 | 6190ZLD | 540 | 205
+thêm	huayuan-weifang	121	engine	8190ZLC	HY 700J	{"prime":{"kW":700},"standby":{"kW":770}}	| HY 700J | 700 | 770 | 8190ZLC | 720 | 205
+thêm	huayuan-weifang	121	engine	A12V190ZL	HY 1000J	{"prime":{"kW":1000},"standby":{"kW":1100}}	| HY 1000J | 1000 | 1100 | A12V190ZL | 1200 | 209
+thêm	huayuan-weifang	121	engine	H12V190ZL	HY 1500J	{"prime":{"kW":1500},"standby":{"kW":1650}}	| HY 1500J | 1500 | 1650 | H12V190ZL | 1740 | 209
+thêm	huayuan-weifang	121	engine	H16V190ZL	HY 2000J	{"prime":{"kW":2000},"standby":{"kW":2200}}	| HY 2000J | 2000 | 2200 | H16V190ZL | 2400 | 209
+thêm	huayuan-weifang	121	engine	Z12V190BD7	HY 900J	{"prime":{"kW":900},"standby":{"kW":990}}	| HY 900J | 900 | 990 | Z12V190BD7 | 992 | 209
+thêm	huayuan-weifang	121	engine	Z12V190D	HY 800J	{"prime":{"kW":800},"standby":{"kW":880}}	| HY 800J | 800 | 880 | Z12V190D | 882 | 209
+thêm	huayuan-weifang	121	engine	Z8V190	HY 550J	{"prime":{"kW":550},"standby":{"kW":605}}	| HY 550J | 550 | 605 | Z8V190 | 588 | 205
+thêm	mecca-power	190	engine	4BTA39GM47	CCFJ-20	{"prime":{"kVA":25,"kW":20},"standby":{"kVA":28,"kW":22}}	| CCFJ-20 | 28 | 22 | 25 | 20 | 4BTA3.9-GM47 | 12 | 4L | 3.9 | E | 1670*850*1270 | 800
+thêm	mecca-power	190	engine	4BTA39GM47	CCFJ-30	{"prime":{"kVA":38,"kW":30},"standby":{"kVA":41,"kW":33}}	| CCFJ-30 | 41 | 33 | 38 | 30 | 4BTA3.9-GM47 | 12 | 4L | 3.9 | E | 1670*850*1270 | 800
+thêm	mecca-power	190	engine	4BTA39GM47	CCFJ-40	{"prime":{"kVA":50,"kW":40},"standby":{"kVA":55,"kW":44}}	| CCFJ-40 | 55 | 44 | 50 | 40 | 4BTA3.9-GM47 | 12 | 4L | 3.9 | E | 1670*850*1270 | 800
+thêm	mecca-power	190	engine	6BT59GM83	CCFJ-50	{"prime":{"kVA":63,"kW":50},"standby":{"kVA":69,"kW":55}}	| CCFJ-50 | 69 | 55 | 63 | 50 | 6BT5.9-GM83 | 22 | 6L | 5.9 | E | 1900*900*1300 | 1000
+thêm	mecca-power	190	engine	6BT59GM83	CCFJ-64	{"prime":{"kVA":80,"kW":64},"standby":{"kVA":88,"kW":70}}	| CCFJ-64 | 88 | 70 | 80 | 64 | 6BT5.9-GM83 | 22 | 6L | 5.9 | E | 1900*900*1300 | 1100
+thêm	mecca-power	190	engine	6BT59GM83	CCFJ-70	{"prime":{"kVA":88,"kW":70},"standby":{"kVA":96,"kW":77}}	| CCFJ-70 | 96 | 77 | 88 | 70 | 6BT5.9-GM83 | 22 | 6L | 5.9 | E | 1900*900*1300 | 1100
+thêm	mecca-power	190	engine	6BTA59GM100	CCFJ-76	{"prime":{"kVA":95,"kW":76},"standby":{"kVA":105,"kW":84}}	| CCFJ-76 | 105 | 84 | 95 | 76 | 6BTA5.9-GM100 | 26 | 6L | 5.9 | E | 1900*900*1300 | 1250
+thêm	mecca-power	190	engine	6BTA59GM100	CCFJ-85	{"prime":{"kVA":106,"kW":85},"standby":{"kVA":117,"kW":94}}	| CCFJ-85 | 117 | 94 | 106 | 85 | 6BTA5.9-GM100 | 26 | 6L | 5.9 | E | 2020*900*1300 | 1300
+thêm	mecca-power	190	engine	6CT83GM115	CCFJ-96	{"prime":{"kVA":120,"kW":96},"standby":{"kVA":132,"kW":106}}	| CCFJ-96 | 132 | 106 | 120 | 96 | 6CT8.3-GM115 | 29 | 6L | 8.3 | E | 2080*900*1360 | 1650
+thêm	mecca-power	190	engine	6CTA83GM155	CCFJ-120	{"prime":{"kVA":150,"kW":120},"standby":{"kVA":165,"kW":132}}	| CCFJ-120 | 165 | 132 | 150 | 120 | 6CTA8.3-GM155 | 39 | 6L | 8.3 | E | 2080*1000*1790 | 1720
+thêm	mecca-power	190	engine	6CTA83GM155	CCFJ-132	{"prime":{"kVA":165,"kW":132},"standby":{"kVA":182,"kW":145}}	| CCFJ-132 | 182 | 145 | 165 | 132 | 6CTA8.3-GM155 | 39 | 6L | 8.3 | E | 2080*1000*1790 | 1720
+thêm	mecca-power	190	engine	KTA19DM	CCFJ-300	{"prime":{"kVA":375,"kW":300},"standby":{"kVA":413,"kW":330}}	| CCFJ-300 | 413 | 330 | 375 | 300 | KTA19-D(M) | 82.5 | 6L | 19 | E | 2998*1000*1790 | 3360
+thêm	mecca-power	190	engine	KTA19DM	CCFJ-350	{"prime":{"kVA":438,"kW":350},"standby":{"kVA":481,"kW":385}}	| CCFJ-350 | 481 | 385 | 438 | 350 | KTA19-D(M) | 82.5 | 6L | 19 | E | 3170*1000*1920 | 3480
+thêm	mecca-power	190	engine	KTA19DM	CCFJ-400	{"prime":{"kVA":500,"kW":400},"standby":{"kVA":550,"kW":440}}	| CCFJ-400 | 550 | 440 | 500 | 400 | KTA19-D(M) | 82.5 | 6L | 19 | E | 3170*1000*1920 | 3650
+thêm	mecca-power	190	engine	KTA38DM	CCFJ-500	{"prime":{"kVA":625,"kW":500},"standby":{"kVA":688,"kW":550}}	| CCFJ-500 | 688 | 550 | 625 | 500 | KTA38-D(M) | 167 | 12V | 38 | E | 4050*1500*2480 | 7200
+thêm	mecca-power	190	engine	KTA38DM	CCFJ-600	{"prime":{"kVA":750,"kW":600},"standby":{"kVA":825,"kW":660}}	| CCFJ-600 | 825 | 660 | 750 | 600 | KTA38-D(M) | 167 | 12V | 38 | E | 4050*1500*2480 | 7200
+thêm	mecca-power	190	engine	KTA38DM	CCFJ-700	{"prime":{"kVA":875,"kW":700},"standby":{"kVA":963,"kW":770}}	| CCFJ-700 | 963 | 770 | 875 | 700 | KTA38-D(M) | 186 | 12V | 38 | E | 4050*1500*2480 | 7200
+thêm	mecca-power	190	engine	KTA38DM	CCFJ-800	{"prime":{"kVA":1000,"kW":800},"standby":{"kVA":1100,"kW":880}}	| CCFJ-800 | 1100 | 880 | 1000 | 800 | KTA38-D(M) | 195 | 12V | 38 | E | 4100*1500*2480 | 7350
+thêm	mecca-power	190	engine	KTA50D(M1)	CCFJ-1000	{"prime":{"kVA":1250,"kW":1000},"standby":{"kVA":1375,"kW":1100}}	| CCFJ-1000 | 1375 | 1100 | 1250 | 1000 | KTA50-D(M1) | 282 | 16V | 50 | E | 4500*1500*2480 | 9500
+thêm	mecca-power	190	engine	KTA50D(M2)	CCFJ-1100	{"prime":{"kVA":1375,"kW":1100},"standby":{"kVA":1513,"kW":1210}}	| CCFJ-1100 | 1513 | 1210 | 1375 | 1100 | KTA50-D(M2) | 282 | 16V | 50 | E | 4500*1500*2480 | 9500
+thêm	mecca-power	190	engine	NT855D(M)	CCFJ-150	{"prime":{"kVA":188,"kW":150},"standby":{"kVA":206,"kW":165}}	| CCFJ-150 | 206 | 165 | 188 | 150 | NT855-D(M) | 47 | 6L | 14 | E | 2760*1000*1790 | 2700
+thêm	mecca-power	190	engine	NT855D(M)	CCFJ-180	{"prime":{"kVA":225,"kW":180},"standby":{"kVA":248,"kW":198}}	| CCFJ-180 | 248 | 198 | 225 | 180 | NT855-D(M) | 47 | 6L | 14 | E | 2760*1000*1790 | 2700
+thêm	mecca-power	190	engine	NT855D(M)	CCFJ-200	{"prime":{"kVA":250,"kW":200},"standby":{"kVA":275,"kW":220}}	| CCFJ-200 | 275 | 220 | 250 | 200 | NT855-D(M) | 48 | 6L | 14 | E | 2760*1000*1790 | 2700
+thêm	mecca-power	190	engine	NT855D(M)	CCFJ-250	{"prime":{"kVA":313,"kW":250},"standby":{"kVA":344,"kW":275}}	| CCFJ-250 | 344 | 275 | 313 | 250 | NT855-D(M) | 53 | 6L | 14 | E | 2760*1000*1790 | 2800
+thêm	mecca-power	190	engine	NT855D(M)	CCFJ-280	{"prime":{"kVA":350,"kW":280},"standby":{"kVA":385,"kW":308}}	| CCFJ-280 | 385 | 308 | 350 | 280 | NT855-D(M) | 53 | 6L | 14 | E | 2998*1000*1790 | 2950
+thêm	mecca-power	190	engine	QSK60D(M)	CCFJ-1500	{"prime":{"kVA":1875,"kW":1500},"standby":{"kVA":2063,"kW":1650}}	| CCFJ-1500 | 2063 | 1650 | 1875 | 1500 | QSK60-D(M) | 461 | 16V | 60 | E | 5000*1760*1825 | 17630
+thêm	power-hf	132	engine	495D4	CCFJ12J	{"prime":{"kW":12},"standby":{"kW":13.2}}	| 1 | CCFJ12J | 12 | 13.2 | 21.6 | 400 | 50 | 495D4 | ● | ●
+thêm	power-hf	132	engine	495D4	CCFJ16J	{"prime":{"kW":16},"standby":{"kW":17.6}}	| 2 | CCFJ16J | 16 | 17.6 | 28.8 | 495D4 | ● | ●
+thêm	power-hf	132	engine	495D4	CCFJ20J	{"prime":{"kW":20},"standby":{"kW":22}}	| 3 | CCFJ20J | 20 | 22 | 36 | 495D4 | ● | ●
+thêm	power-hf	132	engine	K4100D42	CCFJ24J	{"prime":{"kW":24},"standby":{"kW":26.4}}	| 4 | CCFJ24J | 24 | 26.4 | 43.2 | K4100D4-2 | ● | ●
+thêm	power-hf	132	engine	R4105D42	CCFJ30J	{"prime":{"kW":30},"standby":{"kW":33}}	| 5 | CCFJ30J | 30 | 33 | 54 | R4105D4-2 | ● | ●
+thêm	power-hf	132	engine	R4105ZD42	CCFJ40J	{"prime":{"kW":40},"standby":{"kW":44}}	| 6 | CCFJ40J | 40 | 44 | 72 | R4105ZD4-2 | ● | ●
+thêm	power-hf	132	engine	R6105AZLD4	CCFJ90J	{"prime":{"kW":90},"standby":{"kW":99}}	| 10 | CCFJ90J | 90 | 99 | 162 | R6105AZLD4 | ● | ●
+thêm	power-hf	132	engine	R6105ID5	CCFJ50J	{"prime":{"kW":50},"standby":{"kW":55}}	| 7 | CCFJ50J | 50 | 55 | 90 | R6105ID5 | ● | ●
+thêm	power-hf	132	engine	R6105ZD42	CCFJ64J	{"prime":{"kW":64},"standby":{"kW":70.4}}	| 8 | CCFJ64J | 64 | 70.4 | 115.2 | R6105ZD4-2 | ● | ●
+thêm	power-hf	132	engine	R6105ZLD4	CCFJ75J	{"prime":{"kW":75},"standby":{"kW":82.5}}	| 9 | CCFJ75J | 75 | 82.5 | 135 | R6105ZLD4 | ● | ●
+thêm	tecgen-fujian	142	engine	WP10CD238E200	TG275WCM	{"rated":{"kVA":250,"kW":200},"standby":{"kVA":250,"kW":220}}	
+thêm	tecgen-fujian	838	alternator	TGM104	TGWC-15M	null	
+thêm	tecgen-fujian	838	engine	WP23CD25E200	TGWC-15M	null	
+thêm	walter-yangzhou	116	engine	4BTA39GM47	CCFJ30JW	{"rated":{"kVA":37.5,"kW":30}}	| CCFJ30JW | 30 | 37.5 | 50/400 | 4BTA3.9-GM47 | 47/1500 | 4 | 102*102 | 3.9 | 6.39 | 1650*850*1270 | 760
+thêm	walter-yangzhou	116	engine	4BTA39GM47	CCFJ40JW	{"rated":{"kVA":50,"kW":40}}	| CCFJ40JW | 40 | 50 | 50/400 | 4BTA3.9-GM47 | 47/1500 | 4 | 102*102 | 3.9 | 10.02 | 1740*850*1270 | 800
+thêm	walter-yangzhou	116	engine	4BTA39GM65	CCFJ50JW	{"rated":{"kVA":62.5,"kW":50}}	| CCFJ50JW | 50 | 62.5 | 60/480 | 4BTA3.9-GM65 | 65/1800 | 4 | 102*102 | 3.9 | 12.53 | 1740*850*1270 | 850
+thêm	walter-yangzhou	116	engine	6BT59GM100	CCFJ80JW	{"rated":{"kVA":100,"kW":80}}	| CCFJ80JW | 80 | 100 | 60/480 | 6BT5.9-GM100 | 100/1800 | 6 | 102*120 | 5.9 | 15.96 | 1900*890*1300 | 1100
+thêm	walter-yangzhou	116	engine	6BT59GM83	CCFJ50JW	{"rated":{"kVA":62.5,"kW":50}}	| CCFJ50JW | 50 | 62.5 | 50/400 | 6BT5.9-GM83 | 83/1500 | 6 | 102*120 | 5.9 | 12.47 | 1900*890*1300 | 1000
+thêm	walter-yangzhou	116	engine	6BT59GM83	CCFJ64JW	{"rated":{"kVA":80,"kW":64}}	| CCFJ64JW | 64 | 80 | 50/400 | 6BT5.9-GM83 | 83/1500 | 6 | 102*120 | 5.9 | 15.96 | 1900*890*1300 | 1100
+thêm	walter-yangzhou	116	engine	6BT59GM83	CCFJ75JW	{"rated":{"kVA":93.75,"kW":75}}	| CCFJ75JW | 75 | 93.75 | 50/400 | 6BT5.9-GM83 | 100/1500 | 6 | 102*120 | 5.9 | 18.71 | 1920*890*1300 | 1250
+thêm	walter-yangzhou	116	engine	6BTA59GM100	CCFJ90JW	{"rated":{"kVA":112.5,"kW":90}}	| CCFJ90JW | 90 | 112.5 | 50/400 | 6BTA5.9-GM100 | 100/1500 | 6 | 102*120 | 5.9 | 22.45 | 1990*890*1300 | 1300
+thêm	walter-yangzhou	116	engine	6BTA59GM120	CCFJ100JW	{"rated":{"kVA":125,"kW":100}}	| CCFJ100JW | 100 | 125 | 60/480 | 6BTA5.9-GM120 | 120/1800 | 6 | 102*120 | 5.9 | 24.94 | 2110*890*1360 | 1650
+thêm	walter-yangzhou	116	engine	6CT83GM115	CCFJ100JW	{"rated":{"kVA":125,"kW":100}}	| CCFJ100JW | 100 | 125 | 50/400 | 6CT8.3--GM115 | 115/1500 | 6 | 114*135 | 8.3 | 24.94 | 2110*860*1360 | 1650
+thêm	walter-yangzhou	116	engine	6CTA83GM155	CCFJ120JW	{"rated":{"kVA":150,"kW":120}}	| CCFJ120JW | 120 | 150 | 50/400 | 6CTA8.3-GM155 | 155/1500 | 6 | 114*135 | 8.3 | 29.93 | 2110*860*1360 | 1700
+thêm	walter-yangzhou	116	engine	6CTA83GM175	CCFJ120JW	{"rated":{"kVA":150,"kW":120}}	| CCFJ120JW | 120 | 150 | 60/480 | 6CTA8.3-GM175 | 175/1800 | 6 | 114*135 | 8.3 | 29.93 | 2110*860*1360 | 1700
+thêm	walter-yangzhou	116	engine	6CTA83GM175	CCFJ150JW	{"rated":{"kVA":187.5,"kW":150}}	| CCFJ150JW | 150 | 187.5 | 60/480 | 6CTA8.3-GM175 | 175/1800 | 6 | 114*135 | 8.3 | 37.41 | 2680*860*1790 | 1750
+thêm	walter-yangzhou	116	engine	B39CMII64G	CCFJ40JW	{"rated":{"kVA":50,"kW":40}}	| CCFJ40JW | 40 | 50 | 50/400 | B3.9CMII64G | 47/1500 | 4 | 102*102 | 3.9 | 8.8 | 1750*850*1350 | 950
+thêm	walter-yangzhou	116	engine	B39CMII82G	CCFJ50JW	{"rated":{"kVA":62.5,"kW":50}}	| CCFJ50JW | 50 | 62.5 | 50/400 | B3.9CMII82G | 60/1500 | 4 | 102*102 | 3.9 | 10.6 | 1800*900*1400 | 960
+thêm	walter-yangzhou	116	engine	B59CMII113G	CCFJ64JW	{"rated":{"kVA":80,"kW":64}}	| CCFJ64JW | 64 | 80 | 50/400 | B5.9CMII113G | 83/1500 | 6 | 102*120 | 5.9 | 13.88 | 2160*800*1300 | 1000
+thêm	walter-yangzhou	116	engine	B59CMII136G	CCFJ80JW	{"rated":{"kVA":100,"kW":80}}	| CCFJ80JW | 80 | 100 | 50/400 | B5.9CMII136G | 100/1500 | 6 | 102*120 | 5.9 | 17.2 | 2200*800*1300 | 1050
+thêm	walter-yangzhou	116	engine	B59CMII156G	CCFJ100JW	{"rated":{"kVA":125,"kW":100}}	| CCFJ100JW | 100 | 125 | 50/400 | B5.9CMII156G | 115/1500 | 6 | 102*120 | 5.9 | 21.3 | 2200*800*1300 | 1100
+thêm	walter-yangzhou	116	engine	K19DM	CCFJ320JW	{"rated":{"kVA":400,"kW":320}}	| CCFJ320JW | 320 | 400 | 50/400 | K19-DM | 358/1500 | 6 | 159*159 | 19 | 49.5 | 3170*1000*1900 | 3750
+thêm	walter-yangzhou	116	engine	K19DM	CCFJ350JW	{"rated":{"kVA":437.5,"kW":350}}	| CCFJ350JW | 350 | 437.5 | 50/400 | K19-DM | 410/1500 | 6 | 159*159 | 19 | 49.5 | 3170*1000*1900 | 3800
+thêm	walter-yangzhou	116	engine	K19DM	CCFJ380JW	{"rated":{"kVA":475,"kW":380}}	| CCFJ380JW | 380 | 475 | 60/480 | K19-DM | 425/1800 | 6 | 159*159 | 19 | 95 | 3170*1000*1900 | 3850
+thêm	walter-yangzhou	116	engine	K19DM	CCFJ400JW	{"rated":{"kVA":500,"kW":400}}	| CCFJ400JW | 400 | 500 | 50/400 | K19-DM | 448/1500 | 6 | 159*159 | 19 | 54.2 | 3170*1000*1900 | 3950
+thêm	walter-yangzhou	116	engine	K19DM	CCFJ400JW	{"rated":{"kVA":500,"kW":400}}	| CCFJ400JW | 400 | 500 | 60/480 | K19-DM | 485/1800 | 6 | 159*159 | 19 | 96.94 | 3170*1000*1900 | 3950
+thêm	walter-yangzhou	116	engine	K38DM	CCFJ630JW	{"rated":{"kVA":787.5,"kW":630}}	| CCFJ630JW | 630 | 787.5 | 50/400 | K38-DM | 746/1500 | 12 | 159*159 | 38 | 95.6 | 4050*1400*2550 | 6980
+thêm	walter-yangzhou	116	engine	K38DM	CCFJ720JW	{"rated":{"kVA":900,"kW":720}}	| CCFJ720JW | 720 | 900 | 60/480 | K38-DM | 821/1800 | 12 | 159*159 | 38 | 180 | 4100*1500*2500 | 6400
+thêm	walter-yangzhou	116	engine	K38DM	CCFJ800JW	{"rated":{"kVA":1000,"kW":800}}	| CCFJ800JW | 800 | 1000 | 50/400 | K38-DM | 880/1500 | 12 | 159*159 | 38 | 109.4 | 4100*1500*2600 | 7000
+thêm	walter-yangzhou	116	engine	K38DM	CCFJ800JW	{"rated":{"kVA":1000,"kW":800}}	| CCFJ800JW | 800 | 1000 | 60/480 | K38-DM | 970/1800 | 12 | 159*159 | 38 | 197.82 | 4100*1500*2500 | 7100
+thêm	walter-yangzhou	116	engine	K50DM	CCFJ1100JW	{"rated":{"kVA":1375,"kW":1100}}	| CCFJ1100JW | 1100 | 1375 | 60/480 | K50-DM | 1291/1800 | 12 | 159*159 | 50 | 287.5 | 4250*1500*2500 | 7500
+thêm	walter-yangzhou	116	engine	K50DM	CCFJ980JW	{"rated":{"kVA":1225,"kW":980}}	| CCFJ980JW | 980 | 1225 | 50/400 | K50-DM | 1097/1500 | 12 | 159*159 | 38 | 141.7 | 4250*1500*2600 | 7500
+thêm	walter-yangzhou	116	engine	KT38DM	CCFJ500JW	{"rated":{"kVA":625,"kW":500}}	| CCFJ500JW | 500 | 625 | 50/400 | KT38-DM | 560/1500 | 12 | 159*159 | 38 | 78.5 | 3950*1500*2500 | 6200
+thêm	walter-yangzhou	116	engine	KTA19DM	CCFJ300JW	{"rated":{"kVA":375,"kW":300}}	| CCFJ300JW | 300 | 375 | 50/400 | KTA19-D(M) | 336/1500 | 6 | 159*159 | 19 | 44.8 | 3170*1000*1900 | 3750
+thêm	walter-yangzhou	116	engine	KTA19DM	CCFJ350JW	{"rated":{"kVA":437.5,"kW":350}}	| CCFJ350JW | 350 | 437.5 | 50/400 | KTA19-D(M) | 403/1500 | 6 | 159*159 | 19 | 49.5 | 3170*1000*1900 | 3800
+thêm	walter-yangzhou	116	engine	KTA19DM	CCFJ350JW	{"rated":{"kVA":437.5,"kW":350}}	| CCFJ350JW | 350 | 437.5 | 60/480 | KTA19-D(M) | 392/1800 | 6 | 159*159 | 19 | 84.82 | 3170*1000*1900 | 3800
+thêm	walter-yangzhou	116	engine	KTA19DM	CCFJ400JW	{"rated":{"kVA":500,"kW":400}}	| CCFJ400JW | 400 | 500 | 50/400 | KTA19-D(M) | 448/1500 | 6 | 159*159 | 19 | 54.2 | 3170*1000*1900 | 3950
+thêm	walter-yangzhou	116	engine	KTA19DM	CCFJ450JW	{"rated":{"kVA":562.5,"kW":450}}	| CCFJ450JW | 450 | 562.5 | 60/480 | KTA19-D(M) | 507/1800 | 6 | 159*159 | 19 | 109.06 | 3550*1000*1900 | 4000
+thêm	walter-yangzhou	116	engine	KTA38DM	CCFJ600JW	{"rated":{"kVA":750,"kW":600}}	| CCFJ600JW | 600 | 750 | 50/400 | KTA38-D(M) | 664/1500 | 12 | 159*159 | 38 | 87.5 | 4050*1400*2550 | 6550
+thêm	walter-yangzhou	116	engine	KTA38DM	CCFJ600JW	{"rated":{"kVA":750,"kW":600}}	| CCFJ600JW | 600 | 750 | 60/480 | KTA38-D(M) | 679/1800 | 12 | 159*159 | 38 | 146.11 | 4100*1500*2500 | 6300
+thêm	walter-yangzhou	116	engine	KTA38DM	CCFJ630JW	{"rated":{"kVA":787.5,"kW":630}}	| CCFJ630JW | 630 | 787.5 | 50/400 | KTA38-D(M) | 814/1500 | 12 | 159*159 | 38 | 103.65 | 4050*1400*2600 | 7000
+thêm	walter-yangzhou	116	engine	KTA38DM	CCFJ720JW	{"rated":{"kVA":900,"kW":720}}	| CCFJ720JW | 720 | 900 | 60/480 | KTA38-D(M) | 809/1800 | 12 | 159*159 | 38 | 170.47 | 4100*1500*2500 | 6400
+thêm	walter-yangzhou	116	engine	KTA38DM	CCFJ800JW	{"rated":{"kVA":1000,"kW":800}}	| CCFJ800JW | 800 | 1000 | 50/400 | KTA38-D(M) | 880/1500 | 12 | 159*159 | 38 | 123.5 | 4150*1500*2600 | 7200
+thêm	walter-yangzhou	116	engine	KTA38DM	CCFJ900JW	{"rated":{"kVA":1125,"kW":900}}	| CCFJ900JW | 900 | 1125 | 60/480 | KTA38-D(M) | 1007/1800 | 12 | 159*159 | 38 | 219.18 | 4250*1500*2500 | 7500
+thêm	walter-yangzhou	116	engine	L89CMII211G	CCFJ120JW	{"rated":{"kVA":150,"kW":120}}	| CCFJ120JW | 120 | 150 | 50/400 | L8.9CMII211G | 155/1500 | 6 | 114*145 | 8.9 | 25.92 | 2640*970*1450 | 2000
+thêm	walter-yangzhou	116	engine	L89CMII272G	CCFJ180JW	{"rated":{"kVA":225,"kW":180}}	| CCFJ180JW | 180 | 225 | 50/400 | L8.9CMII272G | 200/1500 | 6 | 114*145 | 8.9 | 37.8 | 2650*1050*1450 | 2250
+thêm	walter-yangzhou	116	engine	N855DM	CCFJ200JW	{"rated":{"kVA":250,"kW":200}}	| CCFJ200JW | 200 | 250 | 50/400 | N855-DM | 240/1500 | 6 | 140*152 | 14 | 48.94 | 2760*990*1790 | 3100
+thêm	walter-yangzhou	116	engine	N855DM	CCFJ250JW	{"rated":{"kVA":312.5,"kW":250}}	| CCFJ250JW | 250 | 312.5 | 50/400 | N855-DM | 284/1500 | 6 | 140*152 | 14 | 61.18 | 2760*990*1790 | 3180
+thêm	walter-yangzhou	116	engine	N855DM	CCFJ250JW	{"rated":{"kVA":312.5,"kW":250}}	| CCFJ250JW | 250 | 312.5 | 60/480 | N855-DM | 287/1800 | 6 | 140*152 | 14 | 61.18 | 2760*990*1790 | 3180
+thêm	walter-yangzhou	116	engine	N855DM	CCFJ280JW	{"rated":{"kVA":350,"kW":280}}	| CCFJ280JW | 280 | 350 | 50/400 | N855-DM | 317/1500 | 6 | 140*152 | 14 | 68.52 | 2990*990*1790 | 3250
+thêm	walter-yangzhou	116	engine	N855DM	CCFJ280JW	{"rated":{"kVA":350,"kW":280}}	| CCFJ280JW | 280 | 350 | 60/480 | N855-DM | 313/1800 | 6 | 140*152 | 14 | 66.07 | 2850*990*1790 | 3250
+thêm	walter-yangzhou	116	engine	NT855DM	CCFJ150JW	{"rated":{"kVA":187.5,"kW":150}}	| CCFJ150JW | 150 | 187.5 | 50/400 | NT855-DM | 180/1500 | 6 | 140*152 | 14 | 28.65 | 300*1050*1650 | 2600
+thêm	walter-yangzhou	116	engine	NTA855DM	CCFJ200JW	{"rated":{"kVA":250,"kW":200}}	| CCFJ200JW | 200 | 250 | 50/400 | NTA855-D(M) | 240/1500 | 6 | 140*152 | 14 | 48.94 | 2760*990*1790 | 3100
+thêm	walter-yangzhou	116	engine	NTA855DM	CCFJ250JW	{"rated":{"kVA":312.5,"kW":250}}	| CCFJ250JW | 250 | 312.5 | 50/400 | NTA855-D(M) | 284/1500 | 6 | 140*152 | 14 | 61.18 | 2760*990*1790 | 3180
+thêm	walter-yangzhou	116	engine	NTA855DM	CCFJ250JW	{"rated":{"kVA":312.5,"kW":250}}	| CCFJ250JW | 250 | 312.5 | 60/480 | NTA855-D(M) | 287/1800 | 6 | 140*152 | 14 | 61.18 | 2760*990*1790 | 3180
+thêm	walter-yangzhou	116	engine	NTA855DM	CCFJ280JW	{"rated":{"kVA":350,"kW":280}}	| CCFJ280JW | 280 | 350 | 50/400 | NTA855-DM | 317/1500 | 6 | 140*152 | 14 | 68.52 | 2990*990*1790 | 3250
+thêm	weichai-heavy-machinery	301	engine	6M33CD330E220NG	CQFJ250J-W#	{"rated":{"kW":250}}	| CQFJ250J-W# | 250 | 6M33CD330E220NG | 50 | IMO II | COP | 3010*1460*1200 | 3990 | LNG
+thêm	weichai-heavy-machinery	301	engine	6M33CD385E220NG	CQFJ300J-W#	{"rated":{"kW":300}}	| CQFJ300J-W# | 300 | 6M33CD385E220NG | 50 | IMO II | PRP | 3010*1460*1200 | 4040 | LNG
+thêm	weichai-heavy-machinery	301	engine	6M33CD440E220NG	CQFJ350J-W#	{"rated":{"kW":350}}	| CQFJ350J-W# | 350 | 6M33CD440E220NG | 50 | IMO II | PRP | 3010*1460*1200 | 4190 | LNG
+thêm	weichai-heavy-machinery	301	engine	6M33CD495E221NG	CQFJ400J-W#	{"rated":{"kW":400}}	| CQFJ400J-W# | 400 | 6M33CD495E221NG | 60 | IMO II | PRP | 3010*1460*1200 | 4190 | LNG
+thêm	weichai-heavy-machinery	301	engine	8WH17CD495NG1	CQFJ400J-W*	{"rated":{"kW":400}}	| CQFJ400J-W* | 400 | 8WH17CD495NG1 | 50 | IMO II | COP | 4610*1806*2210 | 10720 | LNG
+thêm	weichai-heavy-machinery	301	engine	8WH17CD550NG1	CQFJ450J-W*	{"rated":{"kW":450}}	| CQFJ450J-W* | 450 | 8WH17CD550NG1 | 50 | IMO II | COP | 4610*1806*2210 | 10720 | LNG
+thêm	weichai-heavy-machinery	301	engine	8WH17CD660NG1	CQFJ550J-W*	{"rated":{"kW":550}}	| CQFJ550J-W* | 550 | 8WH17CD660NG1 | 50 | IMO II | PRP | 4610*1806*2210 | 10720 | LNG
+thêm	weichai-heavy-machinery	301	engine	8WH17CD770NG1	CQFJ650J-W*	{"rated":{"kW":650}}	| CQFJ650J-W* | 650 | 8WH17CD770NG1 | 50 | IMO II | PRP | 4610*1806*2210 | 10720 | LNG
+thêm	weichai-heavy-machinery	301	engine	WP13CD220E220NG	CQFJ150J-W#	{"rated":{"kW":150}}	| CQFJ150J-W# | 150 | WP13CD220E220NG | 50 | IMO II | COP | 2885*1400*1308 | 1950 | LNG
+thêm	weichai-heavy-machinery	301	engine	WP13CD275E220NG	CQFJ200J-W#	{"rated":{"kW":200}}	| CQFJ200J-W# | 200 | WP13CD275E220NG | 50 | IMO II | PRP | 2885*1400*1308 | 2200 | LNG
+thêm	weichai-heavy-machinery	301	engine	WP13CD275E221NG	CQFJ200J-W#	{"rated":{"kW":200}}	| CQFJ200J-W# | 200 | WP13CD275E221NG | 60 | IMO II | PRP | 2885*1400*1308 | 2200 | LNG
+thêm	weichai-heavy-machinery	301	engine	WP4CD40E200NG	CQFJ30J-W#	{"rated":{"kW":30}}	| CQFJ30J-W# | 30 | WP4CD40E200NG* | 50 | NR | COP | 1750*954*1212 | 960 | LNG
+thêm	weichai-heavy-machinery	301	engine	WP4CD50E200NG	CQFJ40J-W#	{"rated":{"kW":40}}	| CQFJ40J-W# | 40 | WP4CD50E200NG* | 50 | NR | COP | 1809*954*1212 | 1000 | LNG
+thêm	weichai-heavy-machinery	301	engine	WP4CD60E200NG	CQFJ50J-W#	{"rated":{"kW":50}}	| CQFJ50J-W# | 50 | WP4CD60E200NG* | 50 | NR | PRP | 1809*954*1212 | 1050 | LNG
+thêm	weichai-heavy-machinery	301	engine	WP6CD120E200NG	CQFJ100J-W#	{"rated":{"kW":100}}	| CQFJ100J-W# | 100 | WP6CD120E200NG | 50 | IMO II | PRP | 2234*1040*1529 | 1570 | LNG
+thêm	weichai-heavy-machinery	301	engine	WP6CD120E200NG	CQFJ90J-W#	{"rated":{"kW":90}}	| CQFJ90J-W# | 90 | WP6CD120E200NG | 50 | IMO II | PRP | 2234*1040*1529 | 1500 | LNG
+thêm	weichai-heavy-machinery	301	engine	WP6CD60E200NG	CQFJ50J-W#	{"rated":{"kW":50}}	| CQFJ50J-W# | 50 | WP6CD60E200NG | 50 | IMO II | COP | 2150*1040*1529 | 1300 | LNG
+thêm	weichai-heavy-machinery	301	engine	WP6CD90E200NG	CQFJ64J-W#	{"rated":{"kW":64}}	| CQFJ64J-W# | 64 | WP6CD90E200NG | 50 | IMO II | COP | 2150*1040*1529 | 1330 | LNG
+thêm	weichai-heavy-machinery	301	engine	WP6CD90E200NG	CQFJ75J-W#	{"rated":{"kW":75}}	| CQFJ75J-W# | 75 | WP6CD90E200NG | 50 | IMO II | COP | 2184*1040*1529 | 1375 | LNG
+thêm	weichai-heavy-machinery	312	engine	12M33CD1100E200	CCFJ900J-W#	{"rated":{"kW":900}}	| 39.2 | CCFJ900J-W# | 900 | 12M33CD1100E200 | 50 | Elec | IMO II | PRP | 4170*1610*1870 | 7670 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M33CD1100E210	CCFJ900J-W#	{"rated":{"kW":900}}	| 39.2 | CCFJ900J-W# | 900 | 12M33CD1100E210 | 50 | ECU | IMO II | PRP | 4295*1711*2200 | 8800 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M33CD1150E201	CCFJ900J-W#	{"rated":{"kW":900}}	| 39.2 | CCFJ900J-W# | 900 | 12M33CD1150E201 | 60 | Elec | IMO II | PRP | 4170*1610*1870 | 7670 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M33CD1214E221	CCFJ1000J-W#	{"rated":{"kW":1000}}	| 39.2 | CCFJ1000J-W# | 1000 | 12M33CD1214E221 | 60 | ECU | IMO II | PRP | 4295*1711*2200 | 8800 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M33CD638E200	CCFJ500J-W#	{"rated":{"kW":500}}	| 39.2 | CCFJ500J-W# | 500 | 12M33CD638E200 | 50 | Elec | IMO II | COP | 3900*1610*1870 | 7220 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M33CD748E200	CCFJ600J-W#	{"rated":{"kW":600}}	| 39.2 | CCFJ600J-W# | 600 | 12M33CD748E200 | 50 | Elec | IMO II | COP | 3900*1610*1870 | 7220 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M33CD748E201	CCFJ600J-W#	{"rated":{"kW":600}}	| 39.2 | CCFJ600J-W# | 600 | 12M33CD748E201 | 60 | Elec | IMO II | COP | 3900*1610*1870 | 7220 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M33CD748E221	CCFJ600J-W#	{"rated":{"kW":600}}	| 39.2 | CCFJ600J-W# | 600 | 12M33CD748E221 | 60 | ECU | IMO II | COP | 4085*1711*2200 | 8350 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M33CD792E200	CCFJ630J-W#	{"rated":{"kW":630}}	| 39.2 | CCFJ630J-W# | 630 | 12M33CD792E200 | 50 | Elec | IMO II | COP | 4040*1610*1870 | 7370 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M33CD858E210	CCFJ700J-W#	{"rated":{"kW":700}}	| 39.2 | CCFJ700J-W# | 700 | 12M33CD858E210 | 50 | ECU | IMO II | COP | 4165*1711*2200 | 8500 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M33CD902E200	CCFJ700J-W#	{"rated":{"kW":700}}	| 39.2 | CCFJ700J-W# | 700 | 12M33CD902E200 | 50 | Elec | IMO II | PRP | 4040*1610*1870 | 7370 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M33CD902E201	CCFJ700J-W#	{"rated":{"kW":700}}	| 39.2 | CCFJ700J-W# | 700 | 12M33CD902E201 | 60 | Elec | IMO II | PRP | 4040*1610*1870 | 7370 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M33CD968E200	CCFJ800J-W#	{"rated":{"kW":800}}	| 39.2 | CCFJ800J-W# | 800 | 12M33CD968E200 | 50 | Elec | IMO II | PRP | 4170*1610*1870 | 7670 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M33CD968E201	CCFJ800J-W#	{"rated":{"kW":800}}	| 39.2 | CCFJ800J-W# | 800 | 12M33CD968E201 | 60 | Elec | IMO II | PRP | 4170*1610*1870 | 7670 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M33CD968E210	CCFJ800J-W#	{"rated":{"kW":800}}	| 39.2 | CCFJ800J-W# | 800 | 12M33CD968E210 | 50 | ECU | IMO II | COP | 4295*1711*2200 | 8800 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M55CD1682E200	CCFJ1400J-W#	{"rated":{"kW":1400}}	| 65.7 | CCFJ1400J-W# | 1400 | 12M55CD1682E200 | 50 | ECU | IMO II | COP | 5100*1960*2650 | 17500 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M55CD1805E200	CCFJ1500J-W#	{"rated":{"kW":1500}}	| 65.7 | CCFJ1500J-W# | 1500 | 12M55CD1805E200 | 50 | ECU | IMO II | COP | 5300*1960*2650 | 17500 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M55CD1805E201	CCFJ1500J-W#	{"rated":{"kW":1500}}	| 65.7 | CCFJ1500J-W# | 1500 | 12M55CD1805E201 | 60 | ECU | IMO II | COP | 5300*1960*2650 | 17500 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M55CD1936E200	CCFJ1600J-W#	{"rated":{"kW":1600}}	| 65.7 | CCFJ1600J-W# | 1600 | 12M55CD1936E200 | 50 | ECU | IMO II | COP | 5500*1960*2650 | 18500 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M55CD2050E200	CCFJ1700J-W#	{"rated":{"kW":1700}}	| 65.7 | CCFJ1700J-W# | 1700 | 12M55CD2050E200 | 50 | ECU | IMO II | PRP | 5500*1960*2650 | 18500 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M55CD2184E200	CCFJ1800J-W#	{"rated":{"kW":1800}}	| 65.7 | CCFJ1800J-W# | 1800 | 12M55CD2184E200 | 50 | ECU | IMO II | PRP | 5500*1960*2650 | 19000 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M55CD2184E201	CCFJ1800J-W#	{"rated":{"kW":1800}}	| 65.7 | CCFJ1800J-W# | 1800 | 12M55CD2184E201 | 60 | ECU | IMO II | PRP | 5500*1960*2650 | 19000 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M55CD2420E200	CCFJ2000J-W#	{"rated":{"kW":2000}}	| 65.7 | CCFJ2000J-W# | 2000 | 12M55CD2420E200 | 50 | ECU | IMO II | PRP | 5600*1960*2650 | 21900 | MGO
+thêm	weichai-heavy-machinery	312	engine	12M55CD2420E201	CCFJ2000J-W#	{"rated":{"kW":2000}}	| 65.7 | CCFJ2000J-W# | 2000 | 12M55CD2420E201 | 60 | ECU | IMO II | PRP | 5600*1960*2650 | 21900 | MGO
+thêm	weichai-heavy-machinery	312	engine	12WH17CD12102	CCFJ1000J-W#	{"rated":{"kW":1000}}	| 54.5 | CCFJ1000J-W# | 1000 | 12WH17CD1210-2 | 60 | ECU | IMO II | PRP | 4545*1800*2371 | 12800 | MGO
+thêm	weichai-heavy-machinery	312	engine	12WH17CD12655	CCFJ1000J-W#	{"rated":{"kW":1000}}	| 54.5 | CCFJ1000J-W# | 1000 | 12WH17CD1265-5 | 50 | ECU | IMO II | COP | 4545*1800*2371 | 12800 | MGO
+thêm	weichai-heavy-machinery	312	engine	12WH17CD14855	CCFJ1200J-W#	{"rated":{"kW":1200}}	| 54.5 | CCFJ1200J-W# | 1200 | 12WH17CD1485-5 | 50 | ECU | IMO II | COP | 4545*1800*2371 | 12800 | MGO
+thêm	weichai-heavy-machinery	312	engine	12WH17CD15955	CCFJ1300J-W#	{"rated":{"kW":1300}}	| 54.5 | CCFJ1300J-W# | 1300 | 12WH17CD1595-5 | 50 | ECU | IMO II | PRP | 4545*1800*2371 | 12800 | MGO
+thêm	weichai-heavy-machinery	312	engine	12WH17CD9901	CCFJ800J-W#	{"rated":{"kW":800}}	| 54.5 | CCFJ800J-W# | 800 | 12WH17CD990-1 | 50 | ECU | IMO II | COP | 4545*1800*2371 | 12800 | MGO
+thêm	weichai-heavy-machinery	312	engine	16M33CD1331E210	CCFJ1100J-W#	{"rated":{"kW":1100}}	| 52.3 | CCFJ1100J-W# | 1100 | 16M33CD1331E210 | 50 | ECU | IMO II | COP | 4900*1605*2190 | 12600 | MGO
+thêm	weichai-heavy-machinery	312	engine	16M33CD1452E210	CCFJ1200J-W#	{"rated":{"kW":1200}}	| 52.3 | CCFJ1200J-W# | 1200 | 16M33CD1452E210 | 50 | ECU | IMO II | PRP | 4900*1605*2190 | 13100 | MGO
+thêm	weichai-heavy-machinery	312	engine	16M33CD1452E211	CCFJ1200J-W#	{"rated":{"kW":1200}}	| 52.3 | CCFJ1200J-W# | 1200 | 16M33CD1452E211 | 60 | ECU | IMO II | PRP | 4900*1605*2190 | 13100 | MGO
+thêm	weichai-heavy-machinery	312	engine	16M33CD1617E210	CCFJ1300J-W#	{"rated":{"kW":1300}}	| 52.3 | CCFJ1300J-W# | 1300 | 16M33CD1617E210 | 50 | ECU | IMO II | PRP | 5100*1605*2190 | 13500 | MGO
+thêm	weichai-heavy-machinery	312	engine	16M33CD1683E211	CCFJ1400J-W#	{"rated":{"kW":1400}}	| 52.3 | CCFJ1400J-W# | 1400 | 16M33CD1683E211 | 60 | ECU | IMO II | PRP | 5100*1605*2190 | 13500 | MGO
+thêm	weichai-heavy-machinery	312	engine	16M55CD2640E210	CCFJ2200J-W#	{"rated":{"kW":2200}}	| 87.5 | CCFJ2200J-W# | 2200 | 16M55CD2640E210 | 50 | ECU | IMO II | COP | 6000*2020*2600 | 26000 | MGO
+thêm	weichai-heavy-machinery	312	engine	16M55CD2640E211	CCFJ2200J-W#	{"rated":{"kW":2200}}	| 87.5 | CCFJ2200J-W# | 2200 | 16M55CD2640E211 | 60 | ECU | IMO II | COP | 6000*2020*2600 | 26000 | MGO
+thêm	weichai-heavy-machinery	312	engine	16M55CD2970E210	CCFJ2500J-W#	{"rated":{"kW":2500}}	| 87.5 | CCFJ2500J-W# | 2500 | 16M55CD2970E210 | 50 | ECU | IMO II | PRP | 6075*2020*2600 | 27000 | MGO
+thêm	weichai-heavy-machinery	312	engine	16M55CD3190E210	CCFJ2700J-W#	{"rated":{"kW":2700}}	| 87.5 | CCFJ2700J-W# | 2700 | 16M55CD3190E210 | 50 | ECU | IMO II | PRP | 6180*2020*2600 | 27500 | MGO
+thêm	weichai-heavy-machinery	312	engine	16M55CD3190E211	CCFJ2700J-W#	{"rated":{"kW":2700}}	| 87.5 | CCFJ2700J-W# | 2700 | 16M55CD3190E211 | 60 | ECU | IMO II | PRP | 6180*2020*2600 | 27500 | MGO
+thêm	weichai-heavy-machinery	312	engine	6M33CD447E200	CCFJ360J-W#	{"rated":{"kW":360}}	| 19.6 | CCFJ360J-W# | 360 | 6M33CD447E200 | 50 | Elec | IMO II | COP | 2960*1480*1650 | 4450 | MGO
+thêm	weichai-heavy-machinery	312	engine	6M33CD447E201	CCFJ360J-W#	{"rated":{"kW":360}}	| 19.6 | CCFJ360J-W# | 360 | 6M33CD447E201 | 60 | Elec | IMO II | COP | 2960*1480*1650 | 4450 | MGO
+thêm	weichai-heavy-machinery	312	engine	6M33CD447E210	CCFJ350J-W#	{"rated":{"kW":350}}	| 19.6 | CCFJ350J-W# | 350 | 6M33CD447E210 | 50 | ECU | IMO II | COP | 2980*1400*1650 | 4690 | MGO
+thêm	weichai-heavy-machinery	312	engine	6M33CD484E200	CCFJ400J-W#	{"rated":{"kW":400}}	| 19.6 | CCFJ400J-W# | 400 | 6M33CD484E200 | 50 | Elec | IMO II | COP | 3030*1480*1650 | 4500 | MGO
+thêm	weichai-heavy-machinery	312	engine	6M33CD484E201	CCFJ400J-W#	{"rated":{"kW":400}}	| 19.6 | CCFJ400J-W# | 400 | 6M33CD484E201 | 60 | Elec | IMO II | COP | 3030*1480*1650 | 4500 | MGO
+thêm	weichai-heavy-machinery	312	engine	6M33CD484E210	CCFJ400J-W#	{"rated":{"kW":400}}	| 19.6 | CCFJ400J-W# | 400 | 6M33CD484E210 | 50 | ECU | IMO II | COP | 3050*1400*1650 | 4740 | MGO
+thêm	weichai-heavy-machinery	312	engine	6M33CD550E200	CCFJ450J-W#	{"rated":{"kW":450}}	| 19.6 | CCFJ450J-W# | 450 | 6M33CD550E200 | 50 | Elec | IMO II | PRP | 3200*1480*1650 | 5350 | MGO
+thêm	weichai-heavy-machinery	312	engine	6M33CD550E210	CCFJ450J-W#	{"rated":{"kW":450}}	| 19.6 | CCFJ450J-W# | 450 | 6M33CD550E210 | 50 | ECU | IMO II | PRP | 3214*1400*1650 | 5590 | MGO
+thêm	weichai-heavy-machinery	312	engine	6M33CD575E201	CCFJ450J-W#	{"rated":{"kW":450}}	| 19.6 | CCFJ450J-W# | 450 | 6M33CD575E201 | 60 | Elec | IMO II | PRP | 3200*1480*1650 | 5350 | MGO
+thêm	weichai-heavy-machinery	312	engine	6M33CD605E210	CCFJ500J-W#	{"rated":{"kW":500}}	| 19.6 | CCFJ500J-W# | 500 | 6M33CD605E210 | 50 | ECU | IMO II | PRP | 3214*1400*1650 | 5590 | MGO
+thêm	weichai-heavy-machinery	312	engine	6M33CD607E201	CCFJ500J-W#	{"rated":{"kW":500}}	| 19.6 | CCFJ500J-W# | 500 | 6M33CD607E201 | 60 | Elec | IMO II | PRP | 3200*1480*1650 | 5350 | MGO
+thêm	weichai-heavy-machinery	312	engine	6M33CD633E211	CCFJ500J-W#	{"rated":{"kW":500}}	| 19.6 | CCFJ500J-W# | 500 | 6M33CD633E211 | 60 | ECU | IMO II | PRP | 3214*1400*1650 | 5590 | MGO
+thêm	weichai-heavy-machinery	312	engine	6WH17CD5391	CCFJ450J-W#	{"rated":{"kW":450}}	| 30.2 | CCFJ450J-W# | 450 | 6WH17CD539-1 | 50 | ECU | IMO II | COP | 4094*1625*2166 | 7700 | MGO
+thêm	weichai-heavy-machinery	312	engine	6WH17CD6382	CCFJ500J-W#	{"rated":{"kW":500}}	| 30.2 | CCFJ500J-W# | 500 | 6WH17CD638-2 | 60 | ECU | IMO II | COP | 4094*1625*2166 | 7700 | MGO
+thêm	weichai-heavy-machinery	312	engine	6WH17CD6605	CCFJ550J-W#	{"rated":{"kW":550}}	| 30.2 | CCFJ550J-W# | 550 | 6WH17CD660-5 | 50 | ECU | IMO II | COP | 4094*1625*2166 | 7700 | MGO
+thêm	weichai-heavy-machinery	312	engine	6WH17CD8095	CCFJ600J-W#	{"rated":{"kW":600}}	| 30.2 | CCFJ600J-W# | 600 | 6WH17CD809-5 | 50 | ECU | IMO II | PRP | 4094*1625*2166 | 7700 | MGO
+thêm	weichai-heavy-machinery	312	engine	6WH20LCD10001	CCFJ900J-WM#	{"rated":{"kW":900}}	| 56.6 | CCFJ900J-WM# | 900 | 6WH20LCD1000-1 | 50 | Elec | IMO II | COP | 5400*1820*2430 | 16000 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	6WH20LCD10009	CCFJ900J-WM#	{"rated":{"kW":900}}	| 56.6 | CCFJ900J-WM# | 900 | 6WH20LCD1000-9 | 60 | Elec | IMO II | COP | 5400*1820*2430 | 16000 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	6WH20LCD11181	CCFJ1000J-WM#	{"rated":{"kW":1000}}	| 56.6 | CCFJ1000J-WM# | 1000 | 6WH20LCD1118-1 | 50 | Elec | IMO II | COP | 5600*1820*2430 | 16500 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	6WH20LCD11189	CCFJ1000J-WM#	{"rated":{"kW":1000}}	| 56.6 | CCFJ1000J-WM# | 1000 | 6WH20LCD1118-9 | 60 | Elec | IMO II | COP | 5600*1820*2430 | 16500 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	6WH20LCD12001	CCFJ1100J-WM#	{"rated":{"kW":1100}}	| 56.6 | CCFJ1100J-WM# | 1100 | 6WH20LCD1200-1 | 50 | Elec | IMO II | COP | 5600*1820*2430 | 16500 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	6WH20LCD70072	CCFJ600J-WM#	{"rated":{"kW":600}}	| 56.6 | CCFJ600J-WM# | 600 | 6WH20LCD700-7.2 | 60 | Elec | IMO II | COP | 5400*1820*2430 | 16500 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	6WH20LCD70075	CCFJ600J-WM#	{"rated":{"kW":600}}	| 56.6 | CCFJ600J-WM# | 600 | 6WH20LCD700-7.5 | 50 | Elec | IMO II | COP | 5400*1820*2430 | 16500 | HFO
+thêm	weichai-heavy-machinery	312	engine	6WH20LCD80072	CCFJ700J-WM#	{"rated":{"kW":700}}	| 56.6 | CCFJ700J-WM# | 700 | 6WH20LCD800-7.2 | 60 | Elec | IMO II | COP | 5400*1820*2430 | 16700 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	6WH20LCD80075	CCFJ700J-WM#	{"rated":{"kW":700}}	| 56.6 | CCFJ700J-WM# | 700 | 6WH20LCD800-7.5 | 50 | Elec | IMO II | COP | 5400*1820*2430 | 16700 | HFO
+thêm	weichai-heavy-machinery	312	engine	6WH20LCD82575	CCFJ700J-WM#	{"rated":{"kW":700}}	| 56.6 | CCFJ700J-WM# | 700 | 6WH20LCD825-7.5 | 50 | Elec | IMO II | COP | 5400*1820*2430 | 16700 | MDO
+thêm	weichai-heavy-machinery	312	engine	6WH20LCD90072	CCFJ800J-WM#	{"rated":{"kW":800}}	| 56.6 | CCFJ800J-WM# | 800 | 6WH20LCD900-7.2 | 60 | Elec | IMO II | COP | 5400*1820*2430 | 16800 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	6WH20LCD90075	CCFJ800J-WM#	{"rated":{"kW":800}}	| 56.6 | CCFJ800J-WM# | 800 | 6WH20LCD900-7.5 | 50 | Elec | IMO II | COP | 5400*1820*2430 | 16800 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	6WH25LCD129672	CCFJ1100J-WM#	{"rated":{"kW":1100}}	| 97.2 | CCFJ1100J-WM# | 1100 | 6WH25LCD1296-7.2 | 60 | Elec | IMO II | COP | 7040*2100*2820 | 31500 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	6WH25LCD147075	CCFJ1300J-WM#	{"rated":{"kW":1300}}	| 97.2 | CCFJ1300J-WM# | 1300 | 6WH25LCD1470-7.5 | 50 | Elec | IMO II | COP | 7040*2100*2820 | 31500 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	6WH25LCD16209	CCFJ1500J-WM#	{"rated":{"kW":1500}}	| 97.2 | CCFJ1500J-WM# | 1500 | 6WH25LCD1620-9 | 60 | Elec | IMO II | COP | 7040*2100*2820 | 31500 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	6WH25LCD18001	CCFJ1600J-WM#	{"rated":{"kW":1600}}	| 97.2 | CCFJ1600J-WM# | 1600 | 6WH25LCD1800-1 | 50 | Elec | IMO II | COP | 7040*2100*2820 | 31500 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	6WH28CD224472	CCFJ1930-WM#	{"rated":{"kW":1930}}	| 151.5 | CCFJ1930-WM# | 1930 | 6WH28CD2244-7.2 | 60 | Elec | IMO II | COP | 9397*2126*3484 | 40000 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	6WH28CD224475	CCFJ1930-WM#	{"rated":{"kW":1930}}	| 151.5 | CCFJ1930-WM# | 1930 | 6WH28CD2244-7.5 | 50 | Elec | IMO II | COP | 9397*2126*3484 | 40000 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	6WH28CD246472	CCFJ2120-WM#	{"rated":{"kW":2120}}	| 151.5 | CCFJ2120-WM# | 2120 | 6WH28CD2464-7.2 | 60 | Elec | IMO II | COP | 9397*2126*3484 | 40000 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	6WH28CD246475	CCFJ2120-WM#	{"rated":{"kW":2120}}	| 151.5 | CCFJ2120-WM# | 2120 | 6WH28CD2464-7.5 | 50 | Elec | IMO II | COP | 9397*2126*3484 | 40000 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	6WH28CD270675	CCFJ2330-WM#	{"rated":{"kW":2330}}	| 151.5 | CCFJ2330-WM# | 2330 | 6WH28CD2706-7.5 | 50 | Elec | IMO II | COP | 9397*2126*3484 | 40000 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	6WH32CD330075	CCFJ2880-WM#	{"rated":{"kW":2880}}	| 193 | CCFJ2880-WM# | 2880 | 6WH32CD3300-7.5 | 50 | Elec | IMO II | COP | 9862*2620*4620 | 75000 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	8170ZCD4411	CCFJ400J-W#	{"rated":{"kW":400}}	| 36.3 | CCFJ400J-W# | 400 | 8170ZCD441-1 | 50 | ECU | IMO II | COP | 3936*1380*2219 | 7050 | MGO
+thêm	weichai-heavy-machinery	312	engine	8170ZCD4411	CCFJ400J-W#	{"rated":{"kW":400}}	| 36.3 | CCFJ400J-W# | 400 | 8170ZCD441-1 | 50 | Elec | IMO II | COP | 3936*1380*2219 | 7050 | MGO
+thêm	weichai-heavy-machinery	312	engine	8170ZCD4901	CCFJ450J-W#	{"rated":{"kW":450}}	| 36.3 | CCFJ450J-W# | 450 | 8170ZCD490-1 | 50 | ECU | IMO II | COP | 3936*1380*2219 | 7050 | MGO
+thêm	weichai-heavy-machinery	312	engine	8170ZCD5701	CCFJ500J-W#	{"rated":{"kW":500}}	| 36.3 | CCFJ500J-W# | 500 | 8170ZCD570-1 | 50 | ECU | IMO II | PRP | 3936*1380*2219 | 7050 | MGO
+thêm	weichai-heavy-machinery	312	engine	8WH17CD10785	CCFJ850J-W#	{"rated":{"kW":850}}	| 40.3 | CCFJ850J-W# | 850 | 8WH17CD1078-5 | 50 | ECU | IMO II | PRP | 4500*1627*2210 | 10700 | MGO
+thêm	weichai-heavy-machinery	312	engine	8WH17CD7701	CCFJ600J-W#	{"rated":{"kW":600}}	| 40.3 | CCFJ600J-W# | 600 | 8WH17CD770-1 | 50 | ECU | IMO II | COP | 4500*1627*2210 | 10700 | MGO
+thêm	weichai-heavy-machinery	312	engine	8WH17CD8582	CCFJ700J-W#	{"rated":{"kW":700}}	| 40.3 | CCFJ700J-W# | 700 | 8WH17CD858-2 | 60 | ECU | IMO II | COP | 4500*1627*2210 | 10700 | MGO
+thêm	weichai-heavy-machinery	312	engine	8WH20LCD100072	CCFJ900J-WM#	{"rated":{"kW":900}}	| 75.4 | CCFJ900J-WM# | 900 | 8WH20LCD1000-7.2 | 60 | Elec | IMO II | COP | 6550*1800*2820 | 21400 | HFO
+thêm	weichai-heavy-machinery	312	engine	8WH20LCD100075	CCFJ900J-WM#	{"rated":{"kW":900}}	| 75.4 | CCFJ900J-WM# | 900 | 8WH20LCD1000-7.5 | 50 | Elec | IMO II | COP | 6550*1800*2820 | 21400 | HFO
+thêm	weichai-heavy-machinery	312	engine	8WH20LCD111872	CCFJ1000J-WM#	{"rated":{"kW":1000}}	| 75.4 | CCFJ1000J-WM# | 1000 | 8WH20LCD1118-7.2 | 60 | Elec | IMO II | COP | 6100*1800*2820 | 20600 | HFO
+thêm	weichai-heavy-machinery	312	engine	8WH20LCD111875	CCFJ1000J-WM#	{"rated":{"kW":1000}}	| 75.4 | CCFJ1000J-WM# | 1000 | 8WH20LCD1118-7.5 | 50 | Elec | IMO II | COP | 6100*1800*2820 | 20600 | HFO
+thêm	weichai-heavy-machinery	312	engine	8WH20LCD120072	CCFJ1100J-WM#	{"rated":{"kW":1100}}	| 75.4 | CCFJ1100J-WM# | 1100 | 8WH20LCD1200-7.2 | 60 | Elec | IMO II | COP | 6250*1800*2820 | 21000 | HFO
+thêm	weichai-heavy-machinery	312	engine	8WH20LCD120075	CCFJ1100J-WM#	{"rated":{"kW":1100}}	| 75.4 | CCFJ1100J-WM# | 1100 | 8WH20LCD1200-7.5 | 50 | Elec | IMO II | COP | 6250*1800*2820 | 21000 | HFO
+thêm	weichai-heavy-machinery	312	engine	8WH20LCD13201	CCFJ1200J-WM#	{"rated":{"kW":1200}}	| 75.4 | CCFJ1200J-WM# | 1200 | 8WH20LCD1320-1 | 50 | Elec | IMO II | COP | 6350*1800*2820 | 21600 | HFO
+thêm	weichai-heavy-machinery	312	engine	8WH20LCD13209	CCFJ1200J-WM#	{"rated":{"kW":1200}}	| 75.4 | CCFJ1200J-WM# | 1200 | 8WH20LCD1320-9 | 60 | Elec | IMO II | COP | 6350*1800*2820 | 21600 | HFO
+thêm	weichai-heavy-machinery	312	engine	8WH20LCD14401	CCFJ1300J-WM#	{"rated":{"kW":1300}}	| 75.4 | CCFJ1300J-WM# | 1300 | 8WH20LCD1440-1 | 50 | Elec | IMO II | COP | 6350*1800*2820 | 21600 | HFO
+thêm	weichai-heavy-machinery	312	engine	8WH20LCD14409	CCFJ1300J-WM#	{"rated":{"kW":1300}}	| 75.4 | CCFJ1300J-WM# | 1300 | 8WH20LCD1440-9 | 60 | Elec | IMO II | COP | 6350*1800*2820 | 21600 | HFO
+thêm	weichai-heavy-machinery	312	engine	8WH20LCD16001	CCFJ1400J-WM#	{"rated":{"kW":1400}}	| 75.4 | CCFJ1400J-WM# | 1400 | 8WH20LCD1600-1 | 50 | Elec | IMO II | COP | 6350*1800*2820 | 21600 | HFO
+thêm	weichai-heavy-machinery	312	engine	8WH25LCD180072	CCFJ1600J-WM#	{"rated":{"kW":1600}}	| 129.6 | CCFJ1600J-WM# | 1600 | 8WH25LCD1800-7.2 | 60 | Elec | IMO II | COP | 7880*2300*3021 | 36500 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	8WH25LCD180075	CCFJ1600J-WM#	{"rated":{"kW":1600}}	| 129.6 | CCFJ1600J-WM# | 1600 | 8WH25LCD1800-7.5 | 50 | Elec | IMO II | COP | 7880*2300*3021 | 36500 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	8WH25LCD20001	CCFJ1800J-WM#	{"rated":{"kW":1800}}	| 129.6 | CCFJ1800J-WM# | 1800 | 8WH25LCD2000-1 | 50 | Elec | IMO II | COP | 8060*2520*3021 | 40500 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	8WH25LCD22001	CCFJ2000J-WM#	{"rated":{"kW":2000}}	| 129.6 | CCFJ2000J-WM# | 2000 | 8WH25LCD2200-1 | 50 | Elec | IMO II | COP | 8060*2520*3021 | 39000 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	8WH25LCD22009	CCFJ2000J-WM#	{"rated":{"kW":2000}}	| 129.6 | CCFJ2000J-WM# | 2000 | 8WH25LCD2200-9 | 60 | Elec | IMO II | COP | 8060*2520*3021 | 39000 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	8WH25LCD24501	CCFJ2200J-WM#	{"rated":{"kW":2200}}	| 129.6 | CCFJ2200J-WM# | 2200 | 8WH25LCD2450-1 | 50 | Elec | IMO II | COP | 8060*2520*3021 | 39000 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	8WH28CD299272	CCFJ2580-WM#	{"rated":{"kW":2580}}	| 202 | CCFJ2580-WM# | 2580 | 8WH28CD2992-7.2 | 60 | Elec | IMO II | COP | 10278*2126*3484 | 50000 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	8WH28CD299275	CCFJ2580-WM#	{"rated":{"kW":2580}}	| 202 | CCFJ2580-WM# | 2580 | 8WH28CD2992-7.5 | 50 | Elec | IMO II | COP | 10278*2126*3484 | 50000 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	8WH28CD330072	CCFJ2850-WM#	{"rated":{"kW":2850}}	| 202 | CCFJ2850-WM# | 2850 | 8WH28CD3300-7.2 | 60 | Elec | IMO II | COP | 10278*2126*3484 | 50000 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	8WH28CD330075	CCFJ2850-WM#	{"rated":{"kW":2850}}	| 202 | CCFJ2850-WM# | 2850 | 8WH28CD3300-7.5 | 50 | Elec | IMO II | COP | 10278*2126*3484 | 50000 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	8WH28CD347675	CCFJ3000-WM#	{"rated":{"kW":3000}}	| 202 | CCFJ3000-WM# | 3000 | 8WH28CD3476-7.5 | 50 | Elec | IMO II | COP | 10278*2126*3484 | 50000 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	8WH32CD440075	CCFJ3840-WM#	{"rated":{"kW":3840}}	| 257 | CCFJ3840-WM# | 3840 | 8WH32CD4400-7.5 | 50 | Elec | IMO II | COP | 11035*2620*4840 | 87000 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	9WH32CD495075	CCFJ4300-WM#	{"rated":{"kW":4300}}	| 289.5 | CCFJ4300-WM# | 4300 | 9WH32CD4950-7.5 | 50 | Elec | IMO II | COP | 11565*2959*4840 | 91000 | MDO/ HFO
+thêm	weichai-heavy-machinery	312	engine	CW6200ZD	CCFJ500J-WM#	{"rated":{"kW":500}}	| 50.9 | CCFJ500J-WM# | 500 | CW6200ZD | 50 | Elec | IMO II | COP | 4700*1800*2450 | 12900 | MDO
+thêm	weichai-heavy-machinery	312	engine	WP10CD200E200	CCFJ150J-W#	{"rated":{"kW":150}}	| 9.7 | CCFJ150J-W# | 150 | WP10CD200E200 | 50 | Elec | IMO II | COP | 2632*1123*1582 | 2100 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP10CD200E201	CCFJ150J-W#	{"rated":{"kW":150}}	| 9.7 | CCFJ150J-W# | 150 | WP10CD200E201 | 60 | Elec | IMO II | COP | 2632*1123*1582 | 2100 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP10CD200E220	CCFJ150J-W#	{"rated":{"kW":150}}	| 9.7 | CCFJ150J-W# | 150 | WP10CD200E220 | 50 | ECU | IMO II | COP | 2480*1930*1285 | 2150 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP10CD200E221	CCFJ150J-W#	{"rated":{"kW":150}}	| 9.7 | CCFJ150J-W# | 150 | WP10CD200E221 | 60 | ECU | IMO II | COP | 2480*1930*1285 | 2150 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP10CD238E200	CCFJ180J-W#	{"rated":{"kW":180}}	| 9.7 | CCFJ180J-W# | 180 | WP10CD238E200 | 50 | Elec | IMO II | COP | 2632*1123*1582 | 2140 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP10CD238E201	CCFJ180J-W#	{"rated":{"kW":180}}	| 9.7 | CCFJ180J-W# | 180 | WP10CD238E201 | 60 | Elec | IMO II | COP | 2632*1123*1582 | 2140 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP10CD238E220	CCFJ180J-W#	{"rated":{"kW":180}}	| 9.7 | CCFJ180J-W# | 180 | WP10CD238E220 | 50 | ECU | IMO II | COP | 2590*1930*1285 | 2190 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP10CD238E221	CCFJ180J-W#	{"rated":{"kW":180}}	| 9.7 | CCFJ180J-W# | 180 | WP10CD238E221 | 60 | ECU | IMO II | COP | 2590*1930*1285 | 2190 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP10CD264E200	CCFJ200J-W#	{"rated":{"kW":200}}	| 9.7 | CCFJ200J-W# | 200 | WP10CD264E200 | 50 | Elec | IMO II | PRP | 2632*1123*1582 | 2180 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP10CD264E201	CCFJ200J-W#	{"rated":{"kW":200}}	| 9.7 | CCFJ200J-W# | 200 | WP10CD264E201 | 60 | Elec | IMO II | PRP | 2632*1123*1582 | 2180 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP10CD264E220	CCFJ200J-W#	{"rated":{"kW":200}}	| 9.7 | CCFJ200J-W# | 200 | WP10CD264E220 | 50 | ECU | IMO II | PRP | 2590*1930*1285 | 2190 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP10CD264E221	CCFJ200J-W#	{"rated":{"kW":200}}	| 9.7 | CCFJ200J-W# | 200 | WP10CD264E221 | 60 | ECU | IMO II | PRP | 2590*1930*1285 | 2190 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP12CD317E200	CCFJ250J-W#	{"rated":{"kW":250}}	| 11.6 | CCFJ250J-W# | 250 | WP12CD317E200 | 50 | Elec | IMO II | PRP | 2563*1123*1638 | 2510 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP12CD317E201	CCFJ250J-W#	{"rated":{"kW":250}}	| 11.6 | CCFJ250J-W# | 250 | WP12CD317E201 | 60 | Elec | IMO II | PRP | 2563*1123*1638 | 2510 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP13CD319E210	CCFJ250J-W#	{"rated":{"kW":250}}	| 12.5 | CCFJ250J-W# | 250 | WP13CD319E210 | 50 | ECU | IMO II | COP | 2621*1122*1542 | 2590 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP13CD319E300	CCFJ250J-W#	{"rated":{"kW":250}}	| 12.5 | CCFJ250J-W# | 250 | WP13CD319E300 | 50 | ECU | IMO III | COP | 2621*1122*1542 | 2590 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP13CD385E200	CCFJ300J-W#	{"rated":{"kW":300}}	| 12.5 | CCFJ300J-W# | 300 | WP13CD385E200 | 50 | Elec | IMO II | PRP | 2691*1122*1542 | 2693 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP13CD385E201	CCFJ300J-W#	{"rated":{"kW":300}}	| 12.5 | CCFJ300J-W# | 300 | WP13CD385E201 | 60 | Elec | IMO II | PRP | 2691*1122*1542 | 2693 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP13CD385E210	CCFJ300J-W#	{"rated":{"kW":300}}	| 12.5 | CCFJ300J-W# | 300 | WP13CD385E210 | 50 | ECU | IMO II | PRP | 2691*1122*1542 | 2693 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP13CD385E211	CCFJ300J-W#	{"rated":{"kW":300}}	| 12.5 | CCFJ300J-W# | 300 | WP13CD385E211 | 60 | ECU | IMO II | PRP | 2691*1122*1542 | 2693 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP13CD385E300	CCFJ300J-W#	{"rated":{"kW":300}}	| 12.5 | CCFJ300J-W# | 300 | WP13CD385E300 | 50 | ECU | IMO III | PRP | 2691*1122*1542 | 2693 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP13CD385E301	CCFJ300J-W#	{"rated":{"kW":300}}	| 12.5 | CCFJ300J-W# | 300 | WP13CD385E301 | 60 | ECU | IMO III | PRP | 2691*1122*1542 | 2693 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP13CD396E210	CCFJ300J-W#	{"rated":{"kW":300}}	| 12.5 | CCFJ300J-W# | 300 | WP13CD396E210 | 50 | ECU | IMO II | PRP | 2691*1122*1542 | 2693 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP13CD429E210	CCFJ350J-W#	{"rated":{"kW":350}}	| 12.5 | CCFJ350J-W# | 350 | WP13CD429E210 | 50 | ECU | IMO II | PRP | 2892*1291*1342 | 2900 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP13CD429E211	CCFJ350J-W#	{"rated":{"kW":350}}	| 12.5 | CCFJ350J-W# | 350 | WP13CD429E211 | 60 | ECU | IMO II | PRP | 2892*1291*1342 | 2900 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP13CD429E300	CCFJ350J-W#	{"rated":{"kW":350}}	| 12.5 | CCFJ350J-W# | 350 | WP13CD429E300 | 50 | ECU | IMO III | PRP | 2892*1291*1342 | 2900 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP13CD429E301	CCFJ350J-W#	{"rated":{"kW":350}}	| 12.5 | CCFJ350J-W# | 350 | WP13CD429E301 | 60 | ECU | IMO III | PRP | 2892*1291*1342 | 2900 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP17TCD440E200	CCFJ350J-W#	{"rated":{"kW":350}}	| 16.6 | CCFJ350J-W# | 350 | WP17TCD440E200 | 50 | ECU | IMO II | PRP | 3048*1468*1617 | 3660 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP17TCD484E200	CCFJ400J-W#	{"rated":{"kW":400}}	| 16.6 | CCFJ400J-W# | 400 | WP17TCD484E200 | 50 | ECU | IMO II | PRP | 3048*1468*1617 | 3710 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP17TCD484E201	CCFJ400J-W#	{"rated":{"kW":400}}	| 16.6 | CCFJ400J-W# | 400 | WP17TCD484E201 | 60 | ECU | IMO II | PRP | 3048*1468*1617 | 3710 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP17TCD539E200	CCFJ450J-W#	{"rated":{"kW":450}}	| 16.6 | CCFJ450J-W# | 450 | WP17TCD539E200 | 50 | ECU | IMO II | PRP | 3213*1468*1617 | 4760 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP17TCD539E201	CCFJ450J-W#	{"rated":{"kW":450}}	| 16.6 | CCFJ450J-W# | 450 | WP17TCD539E201 | 60 | ECU | IMO II | PRP | 3213*1468*1617 | 4760 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP23CD25E200	CCFJ12J-W#	{"rated":{"kW":12}}	| 2.3 | CCFJ12J-W# | 12 | WP2.3CD25E200 | 50 | Elec | NR | COP | 1266*760*1145 | 438 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP23CD25E200	CCFJ16J-W#	{"rated":{"kW":16}}	| 2.3 | CCFJ16J-W# | 16 | WP2.3CD25E200 | 50 | Elec | NR | COP | 1266*760*1145 | 438 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP23CD30E201	CCFJ20J-W#	{"rated":{"kW":20}}	| 2.3 | CCFJ20J-W# | 20 | WP2.3CD30E201 | 60 | Elec | NR | COP | 1266*760*1145 | 473 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP23CD33E200	CCFJ20J-W#	{"rated":{"kW":20}}	| 2.3 | CCFJ20J-W# | 20 | WP2.3CD33E200 | 50 | Elec | NR | COP | 1266*760*1145 | 473 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP23CD33E200	CCFJ24J-W#	{"rated":{"kW":24}}	| 2.3 | CCFJ24J-W# | 24 | WP2.3CD33E200 | 50 | Elec | NR | COP | 1266*760*1145 | 488 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP23CD40E200	CCFJ30J-W#	{"rated":{"kW":30}}	| 2.3 | CCFJ30J-W# | 30 | WP2.3CD40E200 | 50 | Elec | NR | PRP | 1266*760*1145 | 523 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP23CD40E201	CCFJ30J-W#	{"rated":{"kW":30}}	| 2.3 | CCFJ30J-W# | 30 | WP2.3CD40E201 | 60 | Elec | NR | PRP | 1266*760*1145 | 523 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP23NCD44E220	CCFJ30J-W#	{"rated":{"kW":30}}	| 2.3 | CCFJ30J-W# | 30 | WP2.3NCD44E220 | 50 | ECU | NR | COP | 1580*835*1040 | 660 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP23NCD55E220	CCFJ40J-W#	{"rated":{"kW":40}}	| 2.3 | CCFJ40J-W# | 40 | WP2.3NCD55E220 | 50 | ECU | NR | COP | 1580*835*1040 | 690 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP23NCD66E220	CCFJ50J-W#	{"rated":{"kW":50}}	| 2.3 | CCFJ50J-W# | 50 | WP2.3NCD66E220 | 50 | ECU | NR | PRP | 1580*835*1040 | 725 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP23NCD78E221	CCFJ64J-W#	{"rated":{"kW":64}}	| 2.3 | CCFJ64J-W# | 64 | WP2.3NCD78E221 | 60 | ECU | NR | PRP | 1580*835*1040 | 725 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP32CD28E310	CCFJ16J-W#	{"rated":{"kW":16}}	| 3.2 | CCFJ16J-W# | 16 | WP3.2CD28E310 | 50 | ECU | NR | COP | 1470*695*1025 | 580 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP32CD28E310	CCFJ20J-W#	{"rated":{"kW":20}}	| 3.2 | CCFJ20J-W# | 20 | WP3.2CD28E310 | 50 | ECU | NR | COP | 1470*695*1025 | 600 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP32CD33E311	CCFJ20J-W#	{"rated":{"kW":20}}	| 3.2 | CCFJ20J-W# | 20 | WP3.2CD33E311 | 60 | ECU | NR | COP | 1470*695*1025 | 600 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP32CD33E311	CCFJ24J-W#	{"rated":{"kW":24}}	| 3.2 | CCFJ24J-W# | 24 | WP3.2CD33E311 | 60 | ECU | NR | COP | 1470*695*1025 | 615 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP32CD36E310	CCFJ24J-W#	{"rated":{"kW":24}}	| 3.2 | CCFJ24J-W# | 24 | WP3.2CD36E310 | 50 | ECU | NR | PRP | 1470*695*1025 | 615 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP32CD41E311	CCFJ30J-W#	{"rated":{"kW":30}}	| 3.2 | CCFJ30J-W# | 30 | WP3.2CD41E311 | 60 | ECU | NR | COP | 1500*790*1125 | 665 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP41NCD100E220	CCFJ75J-W#	{"rated":{"kW":75}}	| 4.1 | CCFJ75J-W# | 75 | WP4.1NCD100E220 | 50 | ECU | NR | PRP | 1760*905*1110 | 1075 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP41NCD115E221	CCFJ90J-W#	{"rated":{"kW":90}}	| 4.1 | CCFJ90J-W# | 90 | WP4.1NCD115E221 | 60 | ECU | NR | PRP | 1760*905*1110 | 1075 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP41NCD83E220	CCFJ64J-W#	{"rated":{"kW":64}}	| 4.1 | CCFJ64J-W# | 64 | WP4.1NCD83E220 | 50 | ECU | NR | COP | 1760*905*1110 | 1015 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP4CD100E200	CCFJ64J-W#	{"rated":{"kW":64}}	| 4.5 | CCFJ64J-W# | 64 | WP4CD100E200 | 50 | Elec | NR | PRP | 1910*954*1212 | 1270 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP4CD100E200	CCFJ75J-W#	{"rated":{"kW":75}}	| 4.5 | CCFJ75J-W# | 75 | WP4CD100E200 | 50 | Elec | NR | PRP | 1910*954*1212 | 1315 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP4CD100E201	CCFJ64J-W#	{"rated":{"kW":64}}	| 4.5 | CCFJ64J-W# | 64 | WP4CD100E201 | 60 | Elec | NR | PRP | 1910*954*1212 | 1270 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP4CD100E201	CCFJ75J-W#	{"rated":{"kW":75}}	| 4.5 | CCFJ75J-W# | 75 | WP4CD100E201 | 60 | Elec | NR | PRP | 1910*954*1212 | 1315 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP4CD66E200	CCFJ40J-W#	{"rated":{"kW":40}}	| 4.5 | CCFJ40J-W# | 40 | WP4CD66E200 | 50 | Elec | NR | COP | 1722*954*1212 | 1000 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP4CD66E200	CCFJ50J-W#	{"rated":{"kW":50}}	| 4.5 | CCFJ50J-W# | 50 | WP4CD66E200 | 50 | Elec | NR | COP | 1722*954*1212 | 1050 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP4CD66E201	CCFJ40J-W#	{"rated":{"kW":40}}	| 4.5 | CCFJ40J-W# | 40 | WP4CD66E201 | 60 | Elec | NR | COP | 1722*954*1212 | 1000 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP4CD66E201	CCFJ50J-W#	{"rated":{"kW":50}}	| 4.5 | CCFJ50J-W# | 50 | WP4CD66E201 | 60 | Elec | NR | COP | 1722*954*1212 | 1050 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP6CD132E200	CCFJ100J-W#	{"rated":{"kW":100}}	| 6.8 | CCFJ100J-W# | 100 | WP6CD132E200 | 50 | Elec | NR | COP | 2270*1051*1331 | 1450 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP6CD132E200	CCFJ90J-W#	{"rated":{"kW":90}}	| 6.8 | CCFJ90J-W# | 90 | WP6CD132E200 | 50 | Elec | NR | COP | 2270*1051*1331 | 1450 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP6CD132E201	CCFJ100J-W#	{"rated":{"kW":100}}	| 6.8 | CCFJ100J-W# | 100 | WP6CD132E201 | 60 | Elec | NR | COP | 2270*1051*1331 | 1450 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP6CD132E201	CCFJ90J-W#	{"rated":{"kW":90}}	| 6.8 | CCFJ90J-W# | 90 | WP6CD132E201 | 60 | Elec | NR | COP | 2270*1051*1331 | 1450 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP6CD152E200	CCFJ120J-W#	{"rated":{"kW":120}}	| 6.8 | CCFJ120J-W# | 120 | WP6CD152E200 | 50 | Elec | IMO II | PRP | 2270*1051*1331 | 1520 | MGO
+thêm	weichai-heavy-machinery	312	engine	WP6CD158E201	CCFJ120J-W#	{"rated":{"kW":120}}	| 6.8 | CCFJ120J-W# | 120 | WP6CD158E201 | 60 | Elec | IMO II | PRP | 2270*1051*1331 | 1520 | MGO
+thêm	weichai-heavy-machinery	312	engine	X6170ZCD2801	CCFJ250J-W#	{"rated":{"kW":250}}	| 27.2 | CCFJ250J-W# | 250 | X6170ZCD280-1 | 50 | ECU | IMO II | COP | 3296*1376*1889 | 5200 | MGO
+thêm	weichai-heavy-machinery	312	engine	X6170ZCD2801	CCFJ250J-W#	{"rated":{"kW":250}}	| 27.2 | CCFJ250J-W# | 250 | X6170ZCD280-1 | 50 | Elec | IMO II | COP | 3296*1376*1889 | 5200 | MGO
+thêm	weichai-heavy-machinery	312	engine	X6170ZCD3301	CCFJ300J-W#	{"rated":{"kW":300}}	| 27.2 | CCFJ300J-W# | 300 | X6170ZCD330-1 | 50 | ECU | IMO II | COP | 3296*1376*1889 | 5200 | MGO
+thêm	weichai-heavy-machinery	312	engine	X6170ZCD3301	CCFJ300J-W#	{"rated":{"kW":300}}	| 27.2 | CCFJ300J-W# | 300 | X6170ZCD330-1 | 50 | Elec | IMO II | COP | 3296*1376*1889 | 5200 | MGO
+thêm	weichai-heavy-machinery	312	engine	X6170ZCD3502	CCFJ300J-W#	{"rated":{"kW":300}}	| 27.2 | CCFJ300J-W# | 300 | X6170ZCD350-2 | 60 | ECU | IMO II | COP | 3296*1376*1889 | 5200 | MGO
+thêm	weichai-heavy-machinery	312	engine	X6170ZCD4001	CCFJ350J-W#	{"rated":{"kW":350}}	| 27.2 | CCFJ350J-W# | 350 | X6170ZCD400-1 | 50 | ECU | IMO II | COP | 3296*1376*1889 | 5200 | MGO
+thêm	weichai-heavy-machinery	312	engine	X6170ZCD4401	CCFJ400J-W#	{"rated":{"kW":400}}	| 27.2 | CCFJ400J-W# | 400 | X6170ZCD440-1 | 50 | ECU | IMO II | PRP | 3296*1376*1889 | 5200 | MGO
+thêm	weichai-heavy-machinery	312	engine	X6170ZCD4412	CCFJ400J-W#	{"rated":{"kW":400}}	| 27.2 | CCFJ400J-W# | 400 | X6170ZCD441-2 | 60 | ECU | IMO II | PRP | 3296*1376*1889 | 5200 | MGO
+thêm	weichai-heavy-machinery	312	engine	XCW6200ZD	CCFJ600J-WM#	{"rated":{"kW":600}}	| 50.9 | CCFJ600J-WM# | 600 | XCW6200ZD | 50 | Elec | IMO II | COP | 4700*1800*2450 | 12900 | MDO
+thêm	weichai-heavy-machinery	312	engine	XCW6200ZD10	CCFJ700J-WM#	{"rated":{"kW":700}}	| 50.9 | CCFJ700J-WM# | 700 | XCW6200ZD-10 | 50 | Elec | IMO II | COP | 4700*1800*2450 | 12900 | MDO
+thêm	weichai-heavy-machinery	312	engine	XCW6200ZD4	CCFJ550J-WM#	{"rated":{"kW":550}}	| 50.9 | CCFJ550J-WM# | 550 | XCW6200ZD-4 | 60 | Elec | IMO II | COP | 4700*1800*2450 | 12900 | MDO
+thêm	weichai-heavy-machinery	316	engine	6M33CD447E210BF	CCFJ350J-W#	{"rated":{"kW":350}}	| CCFJ350J-W# | 350 | 6M33CD447E210BF | 50 | ECU | IMO II | COP | 2980*1400*1650 | 4690 | Bio diesel B100
+thêm	weichai-heavy-machinery	316	engine	6M33CD447E211BF	CCFJ350J-W#	{"rated":{"kW":350}}	| CCFJ350J-W# | 350 | 6M33CD447E211BF | 60 | ECU | IMO II | COP | 2980*1400*1650 | 4690 | Bio diesel B100
+thêm	weichai-heavy-machinery	316	engine	6M33CD484E210BF	CCFJ400J-W#	{"rated":{"kW":400}}	| CCFJ400J-W# | 400 | 6M33CD484E210BF | 50 | ECU | IMO II | COP | 3050*1400*1650 | 4740 | Bio diesel B100
+thêm	weichai-heavy-machinery	316	engine	6M33CD484E211BF	CCFJ400J-W#	{"rated":{"kW":400}}	| CCFJ400J-W# | 400 | 6M33CD484E211BF | 60 | ECU | IMO II | COP | 3050*1400*1650 | 4740 | Bio diesel B100
+thêm	weichai-heavy-machinery	316	engine	6M33CD605E210BF	CCFJ450J-W#	{"rated":{"kW":450}}	| CCFJ450J-W# | 450 | 6M33CD605E210BF | 50 | ECU | IMO II | PRP | 3214*1400*1650 | 5590 | Bio diesel B100
+thêm	weichai-heavy-machinery	316	engine	6M33CD605E210BF	CCFJ500J-W#	{"rated":{"kW":500}}	| CCFJ500J-W# | 500 | 6M33CD605E210BF | 50 | ECU | IMO II | PRP | 3214*1400*1650 | 5590 | Bio diesel B100
+thêm	weichai-heavy-machinery	316	engine	6M33CD605E211BF	CCFJ450J-W#	{"rated":{"kW":450}}	| CCFJ450J-W# | 450 | 6M33CD605E211BF | 60 | ECU | IMO II | PRP | 3214*1400*1650 | 5590 | Bio diesel B100
+thêm	weichai-heavy-machinery	316	engine	6M33CD605E211BF	CCFJ500J-W#	{"rated":{"kW":500}}	| CCFJ500J-W# | 500 | 6M33CD605E211BF | 60 | ECU | IMO II | PRP | 3214*1400*1650 | 5590 | Bio diesel B100
+thêm	weichai-heavy-machinery	316	engine	WP13CD200E200BF	CCFJ150J-W#	{"rated":{"kW":150}}	| CCFJ150J-W# | 150 | WP13CD200E200BF | 50 | Elec | IMO II | COP | 2691*1122*1542 | 2590 | Bio diesel B100
+thêm	weichai-heavy-machinery	316	engine	WP13CD200E201BF	CCFJ150J-W#	{"rated":{"kW":150}}	| CCFJ150J-W# | 150 | WP13CD200E201BF | 60 | Elec | IMO II | COP | 2691*1122*1542 | 2590 | Bio diesel B100
+thêm	weichai-heavy-machinery	316	engine	WP13CD385E200BF	CCFJ300J-W#	{"rated":{"kW":300}}	| CCFJ300J-W# | 300 | WP13CD385E200BF | 50 | Elec | IMO II | PRP | 2691*1122*1542 | 2693 | Bio diesel B100
+thêm	weichai-heavy-machinery	316	engine	WP13CD385E201BF	CCFJ300J-W#	{"rated":{"kW":300}}	| CCFJ300J-W# | 300 | WP13CD385E201BF | 60 | Elec | IMO II | PRP | 2691*1122*1542 | 2693 | Bio diesel B100
+thêm	weichai-heavy-machinery	316	engine	WP23CD36E200BF	CCFJ24J-W#	{"rated":{"kW":24}}	| CCFJ24J-W# | 24 | WP2.3CD36E200BF | 50 | Elec | NR | PRP | 1266*760*1145 | 488 | Bio diesel B100
+thêm	weichai-heavy-machinery	316	engine	X6170ZCD400BF1	CCFJ350J-W#	{"rated":{"kW":350}}	| CCFJ350J-W# | 350 | X6170ZCD400BF1 | 50 | Elec | IMO II | PRP | 3710*1537*2037 | 6500 | Bio diesel B100
+thêm	weichai-heavy-machinery	316	engine	X6170ZCD400BF2	CCFJ350J-W#	{"rated":{"kW":350}}	| CCFJ350J-W# | 350 | X6170ZCD400BF2 | 60 | Elec | IMO II | PRP | 3710*1537*2037 | 6500 | Bio diesel B100
+thêm	weichai-heavy-machinery	316	engine	X6170ZCD440BF1	CCFJ400J-W#	{"rated":{"kW":400}}	| CCFJ400J-W# | 400 | X6170ZCD440BF1 | 50 | Elec | IMO II | PRP | 3710*1537*2037 | 6500 | Bio diesel B100
+thêm	weichai-heavy-machinery	316	engine	X6170ZCD441BF2	CCFJ400J-W#	{"rated":{"kW":400}}	| CCFJ400J-W# | 400 | X6170ZCD441BF2 | 60 | Elec | IMO II | PRP | 3710*1537*2037 | 6500 | Bio diesel B100

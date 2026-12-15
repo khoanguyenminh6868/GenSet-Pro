@@ -1,0 +1,113 @@
+engine:12M33CD1100E200 displacement  THÊM [39.2,"L",null] ←weichai-heavy-machinery  
+engine:12M33CD1100E200 emission  THÊM [[{"level":"2","scale":"IMO"}],null,null] ←weichai-heavy-machinery  
+engine:12M33CD638E200 displacement  THÊM [39.2,"L",null] ←weichai-heavy-machinery  
+engine:12M33CD638E200 emission  THÊM [[{"level":"2","scale":"IMO"}],null,null] ←weichai-heavy-machinery  
+engine:12M33CD748E200 emission   +NCC weichai-heavy-machinery 
+engine:12M33CD748E200 displacement  THÊM [39.2,"L",null] ←weichai-heavy-machinery  
+engine:12M33CD902E200 displacement  THÊM [39.2,"L",null] ←weichai-heavy-machinery  
+engine:12M33CD902E200 emission  THÊM [[{"level":"2","scale":"IMO"}],null,null] ←weichai-heavy-machinery  
+engine:12M33CD968E200 displacement  THÊM [39.2,"L",null] ←weichai-heavy-machinery  
+engine:12M33CD968E200 emission  THÊM [[{"level":"2","scale":"IMO"}],null,null] ←weichai-heavy-machinery  
+engine:12WH17CD9901 displacement  THÊM [54.5,"L",null] ←weichai-heavy-machinery  
+engine:12WH17CD9901 emission  THÊM [[{"level":"2","scale":"IMO"}],null,null] ←weichai-heavy-machinery  
+engine:12WH17CD9901 governor  THÊM ["ecu",null,null] ←weichai-heavy-machinery  
+engine:4135CAF model MẤT ["4135CAF",null,null] THÊM ["4135Caf",null,null] ←  
+engine:4BTA39GM65 oil_capacity  THÊM [3.9,null,null] ←walter-yangzhou  
+engine:6126ZLD3 made_in MẤT ["?",null,null] THÊM ["CN",null,null] ←  
+engine:6126ZLD3 brand  THÊM ["Weichai",null,null] ←  
+engine:6126ZLD3 brand_country  THÊM [{"country":"CN","groups":["cn"]},null,null] ←  
+engine:6126ZLD4 made_in MẤT ["?",null,null] THÊM ["CN",null,null] ←  
+engine:6126ZLD4 brand  THÊM ["Weichai",null,null] ←  
+engine:6126ZLD4 brand_country  THÊM [{"country":"CN","groups":["cn"]},null,null] ←  
+engine:6135ACAF model MẤT ["6135Acaf",null,null] THÊM ["6135ACaf",null,null] ←  
+engine:6135CAF model MẤT ["6135CAF",null,null] THÊM ["6135Caf",null,null] ←  
+engine:6BT59GM100 oil_capacity  THÊM [5.9,null,null] ←walter-yangzhou  
+engine:6BT59GM83 cylinders   +NCC mecca-power 
+engine:6BT59GM83 displacement   +NCC mecca-power 
+engine:6BT59GM83 cyl_layout  THÊM ["inline",null,null] ←mecca-power  
+engine:6BTA59GM100 cylinders   +NCC mecca-power 
+engine:6BTA59GM100 displacement   +NCC mecca-power 
+engine:6BTA59GM100 cyl_layout  THÊM ["inline",null,null] ←mecca-power  
+engine:6BTA59GM100 oil_capacity  THÊM [5.9,null,null] ←walter-yangzhou  
+engine:6BTA59GM120 oil_capacity  THÊM [5.9,null,null] ←walter-yangzhou  
+engine:6CT83GM115 cylinders   +NCC mecca-power 
+engine:6CT83GM115 displacement   +NCC mecca-power 
+engine:6CT83GM115 cyl_layout  THÊM ["inline",null,null] ←mecca-power  
+engine:6CT83GM115 oil_capacity  THÊM [8.3,null,null] ←walter-yangzhou  
+engine:6CTA83GM175 oil_capacity  THÊM [8.3,null,null] ←walter-yangzhou  
+engine:6M33CD447E200 emission   +NCC weichai-heavy-machinery 
+engine:6M33CD447E200 displacement  THÊM [19.6,"L",null] ←weichai-heavy-machinery  
+engine:6M33CD484E200 emission   +NCC weichai-heavy-machinery 
+engine:6M33CD484E200 displacement  THÊM [19.6,"L",null] ←weichai-heavy-machinery  
+engine:6M33CD550E200 emission   +NCC weichai-heavy-machinery 
+engine:6M33CD550E200 displacement  THÊM [19.6,"L",null] ←weichai-heavy-machinery  
+engine:6WH17CD5391 displacement  THÊM [30.2,"L",null] ←weichai-heavy-machinery  
+engine:6WH17CD5391 emission  THÊM [[{"level":"2","scale":"IMO"}],null,null] ←weichai-heavy-machinery  
+engine:6WH17CD5391 governor  THÊM ["ecu",null,null] ←weichai-heavy-machinery  
+engine:6WH17CD6382 displacement  THÊM [30.2,"L",null] ←weichai-heavy-machinery  
+engine:6WH17CD6382 emission  THÊM [[{"level":"2","scale":"IMO"}],null,null] ←weichai-heavy-machinery  
+engine:6WH17CD6382 governor  THÊM ["ecu",null,null] ←weichai-heavy-machinery  
+engine:6WH17CD6605 displacement  THÊM [30.2,"L",null] ←weichai-heavy-machinery  
+engine:6WH17CD6605 emission  THÊM [[{"level":"2","scale":"IMO"}],null,null] ←weichai-heavy-machinery  
+engine:6WH17CD6605 governor  THÊM ["ecu",null,null] ←weichai-heavy-machinery  
+engine:6WH17CD8095 displacement  THÊM [30.2,"L",null] ←weichai-heavy-machinery  
+engine:6WH17CD8095 emission  THÊM [[{"level":"2","scale":"IMO"}],null,null] ←weichai-heavy-machinery  
+engine:6WH17CD8095 governor  THÊM ["ecu",null,null] ←weichai-heavy-machinery  
+engine:8170ZCD4411 displacement  THÊM [36.3,"L",null] ←weichai-heavy-machinery  
+engine:8170ZCD4411 emission  THÊM [[{"level":"2","scale":"IMO"}],null,null] ←weichai-heavy-machinery  
+engine:8170ZCD4411 governor  THÊM ["ecu",null,null] ←weichai-heavy-machinery  
+engine:K19DM made_in  THÊM ["CN",null,null] ←  
+engine:K19DM oil_capacity  THÊM [19,null,null] ←walter-yangzhou  
+engine:K38DM made_in  THÊM ["CN",null,null] ←  
+engine:K38DM oil_capacity  THÊM [38,null,null] ←walter-yangzhou  
+engine:K50DM made_in  THÊM ["CN",null,null] ←  
+engine:K50DM oil_capacity  THÊM [38,null,null] ←walter-yangzhou [50,null,null] ←walter-yangzhou  
+engine:KTA19DM displacement   +NCC mecca-power 
+engine:KTA38DM displacement   +NCC mecca-power 
+engine:N855DM made_in  THÊM ["CN",null,null] ←  
+engine:N855DM oil_capacity  THÊM [14,null,null] ←walter-yangzhou  
+engine:NT855DM made_in  THÊM ["CN",null,null] ←  
+engine:NT855DM oil_capacity  THÊM [14,null,null] ←walter-yangzhou  
+engine:WP10CD200E200 displacement  THÊM [9.7,"L",null] ←weichai-heavy-machinery  
+engine:WP10CD200E200 emission   +NCC weichai-heavy-machinery 
+engine:WP10CD200E201 displacement  THÊM [9.7,"L",null] ←weichai-heavy-machinery  
+engine:WP10CD200E201 emission  THÊM [[{"level":"2","scale":"IMO"}],null,null] ←weichai-heavy-machinery  
+engine:WP10CD238E200 bore_stroke  THÊM ["126 × 130","mm",null] ←tecgen-fujian  
+engine:WP10CD238E200 displacement  THÊM [9.7,"L",null] ←weichai-heavy-machinery +NCC tecgen-fujian 
+engine:WP10CD238E200 emission  THÊM [[{"level":"2","scale":"IMO"}],null,null] ←weichai-heavy-machinery  
+engine:WP10CD238E200 starting  THÊM ["24V DC",null,null] ←tecgen-fujian  
+engine:WP10CD238E201 displacement  THÊM [9.7,"L",null] ←weichai-heavy-machinery  
+engine:WP10CD238E201 emission  THÊM [[{"level":"2","scale":"IMO"}],null,null] ←weichai-heavy-machinery  
+engine:WP10CD264E200 displacement  THÊM [9.7,"L",null] ←weichai-heavy-machinery  
+engine:WP10CD264E200 emission   +NCC weichai-heavy-machinery 
+engine:WP10CD264E201 displacement  THÊM [9.7,"L",null] ←weichai-heavy-machinery  
+engine:WP10CD264E201 emission  THÊM [[{"level":"2","scale":"IMO"}],null,null] ←weichai-heavy-machinery  
+engine:WP12CD317E200 displacement   +NCC weichai-heavy-machinery 
+engine:WP12CD317E200 emission   +NCC weichai-heavy-machinery 
+engine:WP12CD317E201 displacement  THÊM [11.6,"L",null] ←weichai-heavy-machinery  
+engine:WP12CD317E201 emission  THÊM [[{"level":"2","scale":"IMO"}],null,null] ←weichai-heavy-machinery  
+engine:WP13CD385E200 displacement  THÊM [12.5,"L",null] ←weichai-heavy-machinery  
+engine:WP13CD385E200 emission   +NCC weichai-heavy-machinery 
+engine:WP13CD385E201 displacement  THÊM [12.5,"L",null] ←weichai-heavy-machinery  
+engine:WP13CD385E201 emission  THÊM [[{"level":"2","scale":"IMO"}],null,null] ←weichai-heavy-machinery  
+engine:WP23CD25E200 bore_stroke  THÊM ["89 × 92","mm",null] ←tecgen-fujian  
+engine:WP23CD25E200 displacement  THÊM [2.289,"L",null] ←tecgen-fujian [2.3,"L",null] ←weichai-heavy-machinery  
+engine:WP23CD33E200 displacement  THÊM [2.3,"L",null] ←weichai-heavy-machinery  
+engine:WP23CD40E200 displacement  THÊM [2.3,"L",null] ←weichai-heavy-machinery  
+engine:WP4CD100E200 displacement   +NCC weichai-heavy-machinery 
+engine:WP4CD100E201 displacement   +NCC weichai-heavy-machinery 
+engine:WP4CD66E200 displacement   +NCC weichai-heavy-machinery 
+engine:WP4CD66E201 displacement   +NCC weichai-heavy-machinery 
+engine:WP6CD132E200 displacement  THÊM [6.8,"L",null] ←weichai-heavy-machinery  
+engine:WP6CD132E201 displacement  THÊM [6.8,"L",null] ←weichai-heavy-machinery  
+engine:WP6CD152E200 displacement  THÊM [6.8,"L",null] ←weichai-heavy-machinery  
+engine:WP6CD152E200 emission   +NCC weichai-heavy-machinery 
+engine:WP6CD158E201 displacement  THÊM [6.8,"L",null] ←weichai-heavy-machinery  
+engine:WP6CD158E201 emission  THÊM [[{"level":"2","scale":"IMO"}],null,null] ←weichai-heavy-machinery  
+engine:X6170ZCD2801 displacement  THÊM [27.2,"L",null] ←weichai-heavy-machinery  
+engine:X6170ZCD2801 emission  THÊM [[{"level":"2","scale":"IMO"}],null,null] ←weichai-heavy-machinery  
+engine:X6170ZCD2801 governor  THÊM ["ecu",null,null] ←weichai-heavy-machinery  
+engine:X6170ZCD3301 displacement  THÊM [27.2,"L",null] ←weichai-heavy-machinery  
+engine:X6170ZCD3301 emission  THÊM [[{"level":"2","scale":"IMO"}],null,null] ←weichai-heavy-machinery  
+engine:X6170ZCD3301 governor  THÊM ["ecu",null,null] ←weichai-heavy-machinery  
+giá trị / NCC mất: 5
