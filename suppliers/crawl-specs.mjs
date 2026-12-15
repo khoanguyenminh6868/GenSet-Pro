@@ -604,7 +604,9 @@ export function tablesOf(text) {
   // A product page of one model: its spec sheet as "label | value" rows or "Label: value" lines (at least 4, two of
   // them about power). Kept as a table without header, one line per spec, exactly as on the page.
   if (!out.length) {
-    const LABEL = /^(\|\s*)?(model|genset model|prime|standby|rated|continuous|output|power|engine|engine model|engine brand|alternator|alternator model|generator|voltage|frequency|speed|rpm|phase|current|fuel|consumption|cylinder|displacement|bore|governor|cooling|controller|dimension|size|weight|noise|tank|emission|starting|insulation|protection|机组型号|常用功率|备用功率|额定功率|柴油机|发动机|发电机|电压|频率|转速|油耗|尺寸|重量|噪音)[^|:：]{0,40}(\||:|：)/i;
+    // "Open Type Dimensions (L×W×H) | 3050×1430×1950 mm" / "Silent Type Dimensions …" (comappower, 78 trang máy; sua-ncc-1512 mục 9,
+    // Khoa duyệt 15/12/2026): kích thước của từng bản, nhãn mở bằng chữ bản máy nên trước đây rơi khỏi bảng lưu.
+    const LABEL = /^(\|\s*)?(model|genset model|prime|standby|rated|continuous|output|power|engine|engine model|engine brand|alternator|alternator model|generator|voltage|frequency|speed|rpm|phase|current|fuel|consumption|cylinder|displacement|bore|governor|cooling|controller|dimension|(?:open|silent) type dimension|size|weight|noise|tank|emission|starting|insulation|protection|机组型号|常用功率|备用功率|额定功率|柴油机|发动机|发电机|电压|频率|转速|油耗|尺寸|重量|噪音)[^|:：]{0,40}(\||:|：)/i;
     const sheet = (ls) => { const k = ls.filter((l) => LABEL.test(l) && /\d/.test(l) && l.length < 200); return k.length >= 4 && k.filter((l) => POWER.test(l)).length >= 2 ? k : null; };
     // Under "Related Products" the page repeats the spec lines of OTHER models (keypower.com: 8 lines of its own, then 8
     // more sets). When the lines above that heading are a sheet by themselves, only they are this page's model.

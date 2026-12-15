@@ -10759,7 +10759,8 @@
         "| DM220YC | 220kVA | 176kW | 200kVA | 160kW | YC6A285-D32 | 6",
         "| DM240YC | 240kVA | 192kW | 219kVA | 175kW | YC6A305-D32 | 6",
         "| DM250C | 250kVA | 200kW",
-        "| / | / | 6CTAA8.3-G9 | 6"
+        "| / | / | 6CTAA8.3-G9 | 6",
+        "| DM250C | 250kVA | 200kW | / | / | 6CTAA8.3-G9 | 6"
       ],
       "file": "sources/deman-power/5001.md"
     },
@@ -10971,7 +10972,13 @@
         "| / | / | 6CTAA8.3-G9 | 6",
         "| DM750C | 750kVA | 600kW",
         "| DM358V | 358VA | 286kW | 325kVA | 260kW | TAD843GE | 6",
-        "| DM650V | 550kVA | 550kW | 500kVA | 400kW | TAD1642GE-B | 6"
+        "| DM650V | 550kVA | 550kW | 500kVA | 400kW | TAD1642GE-B | 6",
+        "| DM450C | 450kVA | 360kW | / | / | NTAA855-G7A | 6",
+        "| DM650C | 650kVA | 520kW | / | / | KTA19-G8 | 6",
+        "| DM688C | 688kVA | 550kW | / | / | KTAA19-G6A | 6",
+        "| DM275C | 275kVA | 220kW | / | / | 6CTAA8.3-G9 | 6",
+        "| DM275C | 275kVA | 220kW | / | / | NT855-GA | 6",
+        "| DM750C | 750kVA | 600kW | / | / | KTAA19-G6A | 6"
       ],
       "file": "sources/deman-power/5002.md"
     },
@@ -11100,7 +11107,9 @@
         "| DM1730YC | 1730kVA | 1384kW | 1575kVA | 1260kW | YC12VC2170-D33 | 12",
         "| DM1250C | 1250kVA | 1000kW",
         "| / | / | KTA38-G9 | 12",
-        "| DM1375C | 1375kVA | 1100kW"
+        "| DM1375C | 1375kVA | 1100kW",
+        "| DM1250C | 1250kVA | 1000kW | / | / | KTA38-G9 | 12",
+        "| DM1375C | 1375kVA | 1100kW | / | / | KTA38-G9 | 12"
       ],
       "file": "sources/deman-power/5003.md"
     },
@@ -11171,6 +11180,7 @@
         "| DM206C | 206kVA | 165kW | 188kVA | 150kW | QSB6.7-G32 | 6",
         "| DM220C | 220kVA | 176kW | 200kVA | 160kW | QSL8.9-G2 | 6",
         "| DM220C | 220kVA | 176kW | 200kVA | 160kW | 6CTAA8.3-G2 | 6",
+        "| DM250C | 250kVA | 200kW | / | / | 6CTAA8.3-G9 | 6",
         "| DM250C | 250kVA | 200kW | 225kVA | 180kW | QSL8.9-G3 | 6",
         "| DM250C | 250kVA | 200kW | 225kVA | 180kW | QSB6.7-G31 | 6"
       ]
@@ -11458,6 +11468,7 @@
         "| DM425C | 425kVA | 340kW | 388kVA | 310kW | 6ZTAA13-G3 | 6",
         "| DM440C | 440kVA | 352kW | 400kVA | 320kW | QSNT-G3 | 6",
         "| DM450C | 450kVA | 360kW | 400kVA | 320kW | QSZ13-G7 | 6",
+        "| DM450C | 450kVA | 360kW | / | / | NTAA855-G7A | 6",
         "| DM469C | 469kVA | 375kW | 438kVA | 350kW | QSZ13-G2 | 6",
         "| DM475C | 475kVA | 380kW | 438kVA | 350kW | 6ZTAA13-G2 | 6",
         "| DM475C | 475kVA | 380kW | 438kVA | 350kW | 6ZTAA13-G4 | 6",
@@ -11478,6 +11489,8 @@
         "| DM625C | 625kVA | 500kW | 563kVA | 450kW | KTA19-G8E | 6",
         "| DM650C | 650kVA | 520kW | 588kVA | 470kW | QSK19-G6 | 6",
         "| DM650C | 650kVA | 520kW | 575kVA | 460kW | KTAA19-G6 | 6",
+        "| DM650C | 650kVA | 520kW | / | / | KTA19-G8 | 6",
+        "| DM688C | 688kVA | 550kW | / | / | KTAA19-G6A | 6",
         "| DM688C | 688kVA | 550kW | 625kVA | 500kW | KTA38-G | 12",
         "| DM688C | 688kVA | 550kW | 625kVA | 500kW | KTA19-G8A | 6",
         "| DM688C | 700kVA | 560kW | 636kVA | 509kW | QSK19-G18 | 6",
@@ -11494,7 +11507,9 @@
         "| Genset Model | Standby Power (kVA/kW) | Standby Power (kVA/kW) | Prime Power (kVA/kW) | Prime Power (kVA/kW) | Engine Model | No. of Cylinders"
       ],
       "rows": [
+        "| DM275C | 275kVA | 220kW | / | / | 6CTAA8.3-G9 | 6",
         "| DM275C | 275kVA | 220kW | 250kVA | 200kW | 6LTAA8.9-G2 | 6",
+        "| DM275C | 275kVA | 220kW | / | / | NT855-GA | 6",
         "| DM310C | 310kVA | 248kW | 280kVA | 224kW | 6LTAA8.9-G3 | 6",
         "| DM315C | 315kVA | 252kW | 285kVA | 228kW | 6LTAA9.5-G3 | 6",
         "| DM344C | 344kVA | 275kW | 313kVA | 250kW | NT855-G1 | 6",
@@ -11527,7 +11542,8 @@
         "| DM688C | 688kVA | 550kW | 588kVA | 470kW | KTAA19-G5 | 6",
         "| DM688C | 688kVA | 550kW | 625kVA | 500kW | QSK19-G4 | 6",
         "| DM750C | 750kVA | 600kW | 688kVA | 550kW | QSK19-G5 | 6",
-        "| DM750C | 750kVA | 600kW | 688kVA | 550kW | QSK19-G8 | 6"
+        "| DM750C | 750kVA | 600kW | 688kVA | 550kW | QSK19-G8 | 6",
+        "| DM750C | 750kVA | 600kW | / | / | KTAA19-G6A | 6"
       ]
     },
     {
@@ -11796,6 +11812,7 @@
         "| DM1100C | 1100kVA | 880kW | 1000kVA | 800kW | QSK38-G1 | 12",
         "| DM1125C | 1125kVA | 900kW | 1063kVA | 850kW | KTA38-G7E | 12",
         "| DM1250C | 1250kVA | 1000kW | 1135kVA | 908kW | QSK38-G11 | 6",
+        "| DM1250C | 1250kVA | 1000kW | / | / | KTA38-G9 | 12",
         "| DM1250C | 1250kVA | 1000kW | 1135kVA | 908kW | QSK38-G2 | 12",
         "| DM1250C | 1250kVA | 1000kW | 1125kVA | 900kW | KTA38-G9E | 12",
         "| DM1375C | 1375kVA | 1100kW | 1250kVA | 1000kW | KTA50-G12 | 16",
@@ -11832,6 +11849,7 @@
         "| DM1125C | 1125kVA | 900kW | 1000kVA | 800kW | KTA38-G2A | 12",
         "| DM1250C | 1250kVA | 1000kW | 1125kVA | 900kW | KTA38-G4 | 12",
         "| DM1250C | 1250kVA | 1000kW | 1125kVA | 900kW | KTA38-G4B | 12",
+        "| DM1375C | 1375kVA | 1100kW | / | / | KTA38-G9 | 12",
         "| DM1438C | 1438kVA | 1150kW | 1200kVA | 960kW | QSK38-G5 | 12",
         "| DM1475C | 1475kVA | 1180kW | 1413kVA | 1130kW | KTA50-G12 | 16",
         "| DM1550C | 1550kVA | 1240kW | 1375kVA | 1100kW | QSK38-G4 | 12",

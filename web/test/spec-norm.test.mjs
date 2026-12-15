@@ -153,6 +153,11 @@ const CASES = [
   ["voltage", "电压(V)", "230/400", null, { unit: "V", options: [[230, 400]], missing: [] }], // zhengchi-power
   ["voltage", "Voltage", "415/240V, 400/230V, 380/220V", null, { unit: "V", options: [[415, 240], [400, 230], [380, 220]], missing: [] }], // jiuan-power
   ["voltage", "Voltage", "380-415V", null, { unit: "V", range: [380, 415], missing: [] }], // ade-power
+  // agestar "Specification 50HZ 400-230V": giảm dần, hai số cách √3 = một hệ 400/230 V viết bằng gạch, không là dải 230–400 V: để trống
+  // (sua-ncc-1512 mục 7, Khoa duyệt 15/12/2026). Dải tăng / giảm không cách √3 vẫn đọc như cũ.
+  ["voltage", "Voltage", "400-230V", null, { unit: "V", missing: ["number"] }],
+  ["voltage", "Voltage", "380-220V", null, { unit: "V", missing: ["number"] }],
+  ["voltage", "Voltage", "415-380V", null, { unit: "V", range: [415, 380], missing: [] }],
   ["voltage", "Fre/Volt HZ/V 频率 /电压", "1000", null, { missing: ["kind"] }], // kangwo-guangdong: a power figure under a frequency/voltage title
   ["voltage", "Voltage", "208/120; 220/127; 416/240;", null, { unit: null, options: [[208, 120], [220, 127], [416, 240]], missing: ["unit"] }], // lees-power
   ["voltage", "Voltage/", "220V / 50Hz", null, { unit: "V", num: 220, missing: [] }], // cameo-power

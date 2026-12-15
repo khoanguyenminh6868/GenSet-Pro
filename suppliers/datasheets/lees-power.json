@@ -14015,6 +14015,8 @@
    "| MODEL | LSSM2500S3",
    "| kVA | 2500",
    "| Standby | kW | 2000",
+   "| 2250 | ØThe generator set and its components are prototype-tested, factory-",
+   "| Power | kW | 1800 | ØThe 50Hz generator set offers a AUS 2012 listing and CE 2015",
    "| Pf.0.8 | Frequency",
    "| Hz | 50",
    "| Voltage | V | 230/400 | ØThe generator set complies with ISO 8528-5, Class G3",
@@ -14345,6 +14347,8 @@
   "header": [],
   "rows": [
    "| MODEL | LSP88S3-E",
+   "| kVA | 88",
+   "| kVA | 80",
    "| Frequency | Hz | 50 | ØThe generator set complies with ISO 8528-5, Class G3",
    "| Voltage | V | 230/400",
    "| Rated speed | rpm | 1500 | ØThe 50Hz generator set engine is certified by the Environmental",
@@ -17558,6 +17562,8 @@
   "header": [],
   "rows": [
    "| MODEL | LSP200S3-E",
+   "| kVA | 200",
+   "| kVA | 180",
    "| Frequency | Hz | 50",
    "| Voltage | V | 230/400 | ØThe generator set complies with ISO 8528-5, Class G3",
    "| Rated speed | rpm | 1500",
