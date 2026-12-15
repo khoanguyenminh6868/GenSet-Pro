@@ -2,13 +2,13 @@
 
 **Kết luận.** PR 1 #1759 tách điều kiện cho dễ đọc: một số mà các tờ ghi với nhiều bộ điều kiện thì mỗi bộ in một dòng. Chỉ đổi chữ trên màn. PR 2 #1758: kiểm tay cho thấy cả hai ô dính số đã đọc ĐÚNG, nên không đổi dữ liệu, chỉ thêm test chốt. Cả hai chưa merge.
 
-**PR 1 #1759** `feat/tach-dieu-kien`, đầu nhánh `8f2510a45c25d5382cc4e4761560b66bf6148ee2`
+**PR 1 #1759** `feat/tach-dieu-kien`, đầu nhánh `9a9b755f6b744cdeb3017336b2905bce1128a1e3` (đã gộp main a9da1744, có #1742), CI xanh
 - Màn Thông số động cơ: một số có từ 2 bộ điều kiện thì mỗi bộ một dòng (có dấu "•", thụt treo), các phần trong bộ nối " · ". TAD840GE-B 194 kWm in thành "dự phòng (standby) · 1500 rpm · 50 Hz · công suất net", xuống dòng "liên tục (prime) · 1800 rpm · 60 Hz · công suất net".
 - Áp ở phần số hãng, khối "Số liệu từ Nhà Cung Cấp" (kèm số NCC từng bộ) và bản đầy đủ. Ô chỉ có một bộ thì giữ trong ngoặc như cũ.
-- Quét 7.103 doc động cơ: **2.427 ô đổi ở 799 động cơ** (phần hãng 304, phần NCC 518, bản đầy đủ 1.605). Nối lại các phần thì ra đúng chữ cũ: không mất, không thêm chữ.
+- Quét 7.103 doc động cơ sau khi gộp #1742: **2.156 ô đổi ở 799 động cơ** (phần hãng 33, phần NCC 518, bản đầy đủ 1.605). Trước #1742 là 2.427 ô, phần hãng 304. Nối lại các phần thì ra đúng chữ cũ: không mất, không thêm chữ.
 - Không sửa `web/spec-std.js` (tệp này thuộc READERS). Bản chuẩn, Gợi ý, ô lọc và tab Tổ máy không đổi, nên không cần đo top 30.
 - Playwright từ 360 đến 1920 px, sáng và tối: không ô nào bị cắt chữ, trang không cuộn ngang. Ảnh trước / sau ở `nghiem-thu/tach-dieu-kien/`.
-- Tương tác với PR khác: #1750 sửa CÙNG dòng `mkVals` nên sẽ xung đột chữ. Khi gộp, giá trị không gộp của `mkPowerMerge` dùng `mkNote` của PR này. #1742 (sửa spec-std.js) không chạm cùng tệp, chỉ làm phần hãng còn ít ô nhiều bộ hơn.
+- Tương tác với PR khác: #1742 đã merge và đã gộp vào nhánh. Spec `so-hang-tiep-e.spec.mjs` của #1742 có chữ mong đợi cũ (nối phẩy) ở TAD840GE-B 194 và DP054CBK 179, nên đã đổi sang dòng điều kiện, vẫn kiểm giữ cặp và không in tích. #1750 (chưa merge) sửa CÙNG dòng `mkVals` nên sẽ xung đột chữ. Khi gộp, giá trị không gộp của `mkPowerMerge` dùng `mkNote` của PR này.
 
 **PR 2 #1758** `feat/o-dinh-so`, đầu nhánh `97940f1ab62600c73d69ab8683cdea198ca5d3da`
 - 6BT5.9G2 "961500" (fdk-energy n1007) đọc là **96 kW prime @1500: ĐÚNG**. Căn cứ: cùng tờ ghi standby 106/1500 và tổ máy 80 / 88 kW. Cặp 96 / 106 kW @1500 cho cùng tổ máy 80 / 88 kW còn có ở keypower n1579 và jinlongteng n101 JDC110.
@@ -35,7 +35,7 @@
 ### Số ô theo số bộ
 | Chỗ | 2 bộ | 3 | 4 | 5 | 6 | Tổng |
 |---|---|---|---|---|---|---|
-| Phần hãng | 288 | 13 | 3 | | | 304 |
+| Phần hãng (sau #1742) | 27 | 3 | 3 | | | 33 |
 | Phần NCC | 364 | 120 | 32 | 2 | | 518 |
 | Bản đầy đủ | 1.137 | 378 | 79 | 10 | 1 | 1.605 |
 
@@ -43,7 +43,8 @@
 
 ### Test
 - `suppliers/tach-dieu-kien.test.mjs` (3 ca, chạy cục bộ, kết quả 3 / 3).
-- `web/test/tach-dieu-kien.spec.mjs` (18 ca). Chạy cục bộ cùng spec-std, dong-co-chinh-hang, so-hang-con-thieu, man-dong-co-3: 52 / 52. `spec-std.spec.mjs` có ca "20 HP" hai bộ nên đã cập nhật.
+- `web/test/tach-dieu-kien.spec.mjs` (18 ca). Cập nhật `spec-std.spec.mjs` (ca "20 HP" hai bộ) và `so-hang-tiep-e.spec.mjs` (của #1742).
+- Kết quả: CI job `web` và `khong-cat-chu` xanh trên 9a9b755f. Lần trước, CI trên 1c58235e đỏ 10 ca so-hang-tiep-e (chữ mong đợi cũ); lần chạy cục bộ đó tôi đọc nhầm tóm tắt nên đã không thấy.
 - Test node liên quan: 35 / 35 và 70 / 70. `verify.mjs`: 0 lỗi.
 
 ### Ảnh (`nghiem-thu/tach-dieu-kien/`)
