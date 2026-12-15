@@ -792,9 +792,9 @@ export function makerExtUses(facts, byId, uses = [], key = null) {
 export const SOURCE_ROW_KEYS = new Set(["cyl", "disp", "oil", "coolant", "elecv", "fuelsys", "chargeA"]);
 const SOURCE_ROW_OK = {
   cyl: (v) => /^\d{1,2}\s+(?:vertical\s+)?(?:in-?line|vee)$/i.test(v) || /^\d{1,2}\/\d{2}°\s*V$/i.test(v),
-  // "50.3 litre (3067 in.3)" (Cummins) KHÔNG đọc: spec-norm đọc "in.3" thành số 3 (ba số, "ambiguous"); dung tích là trường Gợi ý dùng,
-  // không sửa bộ đọc chung ở đây.
-  disp: (v) => /^\d+(?:\.\d+)?\s*(?:litres?|liters?)?(?:\s*\(\d+(?:\.\d+)?\))?$/i.test(v),
+  // "50.3 litre (3067 in.3)" (Cummins; dung-tich-in3 C2, điều phối 15/12/2026): nhận, spec-norm (litreIn3) đọc số lít khi số in³ đổi ra
+  // khớp ≤ 2 %; ô có "in.3" mà spec-norm không ra số ("6.69 litre (275 in.3)" của QSB7-G5: 275 in³ = 4,51 L) thì KHÔNG thêm mục (dưới).
+  disp: (v) => /^\d+(?:\.\d+)?\s*(?:litres?|liters?)?(?:\s*\(\d+(?:\.\d+)?(?:\s*in\.3)?\))?$/i.test(v),
   oil: (v) => /^\d+(?:\.\d+)?\s*(?:litres?|liters?|l)$/i.test(v),
   coolant: (v) => /^\d+(?:\.\d+)?\s*(?:litres?|liters?|l)$/i.test(v),
   elecv: (v) => /^(?:12|24)\s*-?\s*volts?(?:,\s*negative\s+ground)?$/i.test(v),
@@ -849,6 +849,7 @@ export function makerSourceUses(entries = [], uses = [], key = null, textOf = nu
       if (!k || !SOURCE_ROW_KEYS.has(k) || CAT.SPEC[k]?.scope !== "engine") return;
       const v = String(c[1]).trim();
       if (!SOURCE_ROW_OK[k](v)) return;
+      if (k === "disp" && /in\.3/i.test(v) && SN.normalize({ key: "disp", label, value: v }, { rows: [l] })?.num == null) return;
       put(k, label, v, l, rule);
     });
     lines.forEach((l, i) => {
