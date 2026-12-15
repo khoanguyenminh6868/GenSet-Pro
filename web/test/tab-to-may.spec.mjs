@@ -215,18 +215,18 @@ test("tab Tổ máy: cột Bộ điều khiển, lọc theo bộ điều khiển
   }
 });
 
-// Bộ lọc xếp theo lưới (Khoa 12/12/2026): mép các ô thẳng cột, không ô nào tràn; "Xoá lọc" trả mọi ô về trống.
-for (const [name, width] of [["máy tính", 1272], ["điện thoại", 375]]) test(`tab Tổ máy: bộ lọc thẳng cột, Xoá lọc (${name})`, async ({ page }) => {
+// Bộ lọc (Khoa 12/12/2026; máy tính đổi 15/12/2026 may-tau-phan-loai: hàng ô tự xuống dòng, 2 dòng, ô rộng theo chữ đang chọn — test chính
+// ở loc-to-may-gon.spec.mjs với dữ liệu thật): cùng chiều cao, không ô nào tràn; điện thoại lưới 2 cột; "Xoá lọc" trả mọi ô về trống.
+for (const [name, width] of [["máy tính", 1272], ["điện thoại", 375]]) test(`tab Tổ máy: bộ lọc gọn, Xoá lọc (${name})`, async ({ page }) => {
   await page.setViewportSize({ width, height: 812 });
   await page.goto("/#to-may");
   await listReady(page);
   await openFilter(page);
   const box = async (sel) => { const b = await page.locator(sel).boundingBox(); return { l: Math.round(b.x), r: Math.round(b.x + b.width), t: Math.round(b.y), h: Math.round(b.height) }; };
-  const [q, sup, make, alt, ctl, freq, pow, sort] = [await box("#gsQ"), await box("#gsSup"), await box("#gsMake"), await box("#gsAlt"), await box("#gsCtl"), await box("#gsFreq"), await box(".gspow"), await box("#gsSort")];
-  expect([pow.l, pow.r]).toEqual([q.l, q.r]);
-  expect(new Set([q, sup, make, alt, ctl, freq, pow, sort].map((b) => b.h)).size).toBe(1);
-  if (width > 640) { expect([ctl.l, ctl.r, freq.l, freq.r, sort.l, sort.r]).toEqual([sup.l, sup.r, make.l, make.r, alt.l, alt.r]); for (const row of [[q, sup, make, alt], [pow, ctl, freq, sort]]) expect(new Set(row.map((b) => b.t)).size).toBe(1); }
-  else { expect([sup.l, make.r]).toEqual([q.l, q.r]); expect([alt.l, ctl.r]).toEqual([q.l, q.r]); expect(ctl.t).toBe(alt.t); expect([freq.l, sort.r]).toEqual([q.l, q.r]); expect(sort.t).toBe(freq.t); }
+  const [q, sup, make, alt, ctl, freq, use, pow, sort] = [await box("#gsQ"), await box("#gsSup"), await box("#gsMake"), await box("#gsAlt"), await box("#gsCtl"), await box("#gsFreq"), await box("#gsUse"), await box(".gspow"), await box("#gsSort")];
+  expect(new Set([q, sup, make, alt, ctl, freq, use, pow, sort].map((b) => b.h)).size).toBe(1);
+  if (width > 640) { expect(new Set([q, sup, make, alt, ctl, freq, use, pow, sort].map((b) => b.t)).size).toBeLessThanOrEqual(2); expect(q.l).toBe(Math.min(sup.l, make.l, alt.l, pow.l, ctl.l, freq.l, use.l, sort.l)); }
+  else { expect([pow.l, pow.r]).toEqual([q.l, q.r]); expect([sup.l, make.r]).toEqual([q.l, q.r]); expect([alt.l, ctl.r]).toEqual([q.l, q.r]); expect(ctl.t).toBe(alt.t); expect([freq.l, use.r]).toEqual([q.l, q.r]); expect(use.t).toBe(freq.t); expect([sort.l, sort.r]).toEqual([q.l, q.r]); }
   await expect(page.locator("#gsClear")).toBeHidden();
   await page.locator("#gsSup").selectOption("awt-aiweite");
   await page.locator("#gsPower").fill("500");

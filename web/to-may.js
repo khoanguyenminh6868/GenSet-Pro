@@ -164,6 +164,10 @@
   const NO_PART = "—", NO_MAKE = "?";
   const altTags = (r) => (r.alternators.length ? [...new Set(r.alternators.flatMap((x) => (x.make ? x.make.split(" / ").filter(Boolean) : [NO_MAKE])))] : [NO_PART]);
   const ctlTags = (r) => (r.controllers.length ? [...new Set(r.controllers.flatMap((x) => x.tags))] : [NO_PART]);
+  // Loại của một dòng (may-tau-phan-loai, Khoa 15/12/2026): "marine" khi có dòng nguồn loại tàu, "generator" (máy phát điện) khi có dòng
+  // nguồn không phải tàu; dòng gộp cả hai (cùng NCC + model ở trang tàu lẫn trang trên bờ) có cả hai nhãn, lọc loại nào cũng hiện.
+  const USE_VI = { generator: "Máy phát điện", marine: "Tàu" };
+  const useTags = (r) => { const m = r.marineRows || 0; return m === 0 ? ["generator"] : m >= r.rows ? ["marine"] : ["generator", "marine"]; };
   function indexOf(cat, keyOf) {
     const sets = new Map(), seen = new Map(), items = [];
     for (const [list, from] of [[cat.engines, false], [cat.alternators, false], [cat.gensets, true]]) for (const e of list || []) for (const u of e.uses) {
@@ -191,6 +195,8 @@
       if (!r) sets.set(sk, (r = { id: sk, sid: u.supplierId, key, mkey, mid: `${u.supplierId}|${mkey}`, eng: c.eng, split: c.split, configs: c.n, noEngine: c.split && !c.eng, model: name, power: [], freq: [], engines: [], alternators: [], controllers: [], engineMakes: [], rows: 0, noCode: false, uses: [] }));
       r.rows++;
       r.uses.push(u); // dòng nguồn của tổ máy (chi tiết: "Các dòng bảng ghi tổ máy này"); không chép
+      // Loại tàu (may-tau-phan-loai): số dòng nguồn `use: "marine"` (catalog.js useTags, theo chữ nguồn marine[] của hồ sơ NCC).
+      if (u.use === "marine") r.marineRows = (r.marineRows || 0) + 1;
 
       for (const [rating, p] of Object.entries(u.power || {})) pushUniq(r.power, { rating, kva: p.kVA ?? null, kw: p.kW ?? null, hz: u.freq ?? null }, (y) => `${y.rating} ${y.kva} ${y.kw} ${y.hz}`);
       // cong-suat-ghi-sai (Khoa 14/12/2026): dòng nguồn có ô công suất sửa / bỏ trống theo ngoại lệ `fixpower` → dấu "đã sửa" ở cột Công suất.
@@ -219,7 +225,7 @@
   // Ô chọn: NCC, hãng động cơ ("—" = nguồn không ghi hãng / không có động cơ), hãng đầu phát (altTags), bộ điều khiển (ctlTags).
   // Số đếm là số MODEL (NCC + model, không tính động cơ), không phải số dòng cấu hình: một model hai động cơ đếm một.
   function facetsOf(rows) {
-    const sup = new Map(), make = new Map(), alt = new Map(), ctl = new Map(), seenSup = new Set(), seenMake = new Set(), seenAlt = new Set(), seenCtl = new Set();
+    const sup = new Map(), make = new Map(), alt = new Map(), ctl = new Map(), use = new Map(), seenSup = new Set(), seenMake = new Set(), seenAlt = new Set(), seenCtl = new Set(), seenUse = new Set();
     const tally = (m, seen, mid, tags) => { for (const t of tags) if (!seen.has(`${mid}\u0000${t}`)) { seen.add(`${mid}\u0000${t}`); m.set(t, (m.get(t) || 0) + 1); } };
     for (const r of rows) {
       const mid = r.mid || r.id;
@@ -227,10 +233,12 @@
       tally(make, seenMake, mid, r.engineMakes.length ? r.engineMakes : ["—"]);
       tally(alt, seenAlt, mid, altTags(r));
       tally(ctl, seenCtl, mid, ctlTags(r));
+      tally(use, seenUse, mid, useTags(r));
     }
     const last = (k) => (k === NO_PART ? 2 : k === NO_MAKE ? 1 : 0);
     const by = (m) => [...m].sort((a, b) => last(a[0]) - last(b[0]) || b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
-    return { suppliers: by(sup), makes: by(make), alts: by(alt), ctls: by(ctl) };
+    // uses: luôn đủ hai loại, thứ tự cố định (máy phát điện, tàu), 0 khi không có.
+    return { suppliers: by(sup), makes: by(make), alts: by(alt), ctls: by(ctl), uses: Object.keys(USE_VI).map((k) => [k, use.get(k) || 0]) };
   }
   // Hai con số của một danh sách: model (NCC + model) và dòng cấu hình (NCC + model + động cơ).
   const countsOf = (rows) => ({ models: new Set(rows.map((r) => r.mid || r.id)).size, configs: rows.length });
@@ -246,6 +254,7 @@
     if (f.alt && !altTags(r).includes(f.alt)) return false;
     if (f.ctl && !ctlTags(r).includes(f.ctl)) return false;
     if (f.freq && !r.freq.includes(Number(f.freq))) return false;
+    if (f.use && !useTags(r).includes(f.use)) return false;
     const v = Number(String(f.power ?? "").replace(",", "."));
     const u = f.unit === "kW" ? "kw" : "kva";
     if (v > 0 && !r.power.some((p) => (!f.rating || p.rating === f.rating) && p[u] != null && p[u] >= v && p[u] <= v * 1.35)) return false;
@@ -296,10 +305,10 @@
     const list = (f, sort, supName = (x) => x) => {
       const base = sortedOf(sort, supName);
       const q = String(f.q || "").trim().toLowerCase();
-      const rest = { ...f, q: "" }, restKey = JSON.stringify([rest.sup, rest.make, rest.alt, rest.ctl, rest.freq, rest.power, rest.unit, rest.rating]);
+      const rest = { ...f, q: "" }, restKey = JSON.stringify([rest.sup, rest.make, rest.alt, rest.ctl, rest.freq, rest.use, rest.power, rest.unit, rest.rating]);
       const from = last && last.base === base && last.restKey === restKey && q.includes(last.q) ? last.out : base;
       // Không bộ lọc nào khác (matches(r, rest) luôn đúng): không gọi.
-      const none = !rest.sup && !rest.make && !rest.alt && !rest.ctl && !rest.freq && !(Number(String(rest.power ?? "").replace(",", ".")) > 0);
+      const none = !rest.sup && !rest.make && !rest.alt && !rest.ctl && !rest.freq && !rest.use && !(Number(String(rest.power ?? "").replace(",", ".")) > 0);
       const out = from.filter((r) => (!q || hit(r, q)) && (none || matches(r, rest)));
       last = { base, restKey, q, out };
       return out;
@@ -704,6 +713,7 @@
   root.GenbidToMay = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   Object.assign(api, extra); // ba-viec-man-hinh: dòng riêng, không sửa dòng `api` (nhánh khác cũng sửa dòng đó)
+  Object.assign(api, { USE_VI, useTags }); // may-tau-phan-loai: dòng riêng như trên
   Object.assign(api, { lister }); // tang-toc-to-may: dòng riêng như trên
   Object.assign(api, { ctlOf, ctlCands, ctlPick }); // to-may-bdk: dòng riêng như trên
   Object.assign(api, { MK_NONE, MK_NOSPLIT, ENGINE_CAT_KEY, partSplit, partEngineHtml, partSheetVals }); // man-dong-co-3: dòng riêng như trên
