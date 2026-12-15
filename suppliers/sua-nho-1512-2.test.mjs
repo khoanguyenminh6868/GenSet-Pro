@@ -24,5 +24,7 @@ test("huayuan-weifang n103 / n104 (tổ máy tàu) bỏ cả trang; trang khác 
   assert.ok(!recs.some((o) => /^HY\d+MC?$/.test(o.genset || "")), "còn tổ máy HY…M / HY…MC");
   assert.ok(!recs.some((o) => /G2M$/.test(o.model || "")), "còn động cơ tàu …-G2M");
   assert.ok(S.specTables.some((t) => t.n === 102) && S.specTables.some((t) => t.n === 116));
-  assert.ok(!S.specTables.some((t) => /marine/i.test(t.title)), "còn bảng tên marine");
+  // n120 (#1667): tiêu đề có "Marine Generator Set" chỉ vì menu site, thân trang "land power station" — Khoa giữ 15/12/2026
+  // (câu C1, nghiem-thu/web-dot-6-lan-3.md nhánh dieu-phoi). Mọi bảng khác tên marine vẫn phải bỏ.
+  assert.deepEqual(S.specTables.filter((t) => /marine/i.test(t.title)).map((t) => t.n), [120], "còn bảng tên marine ngoài n120");
 });
