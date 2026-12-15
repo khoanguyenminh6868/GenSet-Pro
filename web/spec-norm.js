@@ -810,8 +810,10 @@
     for (const seg of V.split(/[/,;，]|\band\b/i)) {
       const q = QUAL.filter(([re]) => re.test(seg)).map(([, x]) => x);
       // Level tokens: "Tier 4 Final", "T3", "Stage IIIA", "国Ⅱ" (NFKC: 国II), "Euro 5", "IMO II", a bare "V".
+      // "Tier 4i" / "T4i" (us-gal-tier4i, điều phối 15/12/2026): chữ "i" viết liền là Interim như nguồn ghi → mức "4i" (trước đây
+      // token chỉ nhận "4" nên mất chữ "i"; levelOf vốn đọc "4I" thành "4i"). Chỉ "i" LIỀN số và hết từ: "Tier 3 i.e." / "4 in" không khớp.
       const toks = [];
-      for (const m of seg.matchAll(/(\bepa\b|\bus\b|\beu\b|\bcn\b|\bchina\b|tier|stage|\bt(?=\s*\d)|国|euro|imo)\s*(?:(stage|tier)\s*)?([ivx]+\s*[ab]?|[1-6]\s*(?:[ab]\b|f\b|final\b|interim\b)?|[一二三四五六])/gi)) {
+      for (const m of seg.matchAll(/(\bepa\b|\bus\b|\beu\b|\bcn\b|\bchina\b|tier|stage|\bt(?=\s*\d)|国|euro|imo)\s*(?:(stage|tier)\s*)?([ivx]+\s*[ab]?|[1-6](?:i\b|\s*(?:[ab]\b|f\b|final\b|interim\b))?|[一二三四五六])/gi)) {
         // R312: the scale word after a qualifier ("EPA Stage III") is kept too, so the conflict check below sees it.
         const lv = levelOf(m[3]); if (lv) toks.push({ word: m[1].toLowerCase(), inner: (m[2] || "").toLowerCase(), lv, text: m[0].trim() });
       }
@@ -858,11 +860,22 @@
   //   "L" → số + "L" lấy từ nhãn. Ô chỉ có số, không đâu ghi đơn vị → số, missing "unit" (như trước).
   //   Mọi cách viết khác (gallon, quart, khoảng "18-20 L", "Max. 35 liters , Min. 18", hai số, phẩy mơ hồ) → missing "value": bản chuẩn
   //   giữ NGUYÊN VĂN ô như trước (spec-standard.mjs CAPACITY_TEXT), không đoán.
+  //   Nhãn hai đơn vị "…, litres (US gal)" (tờ perkins.com; us-gal-tier4i, Khoa chốt 15/12/2026 "lấy đơn vị nhãn dòng") + ô "A (B)"
+  //   ("10.2 (2.7)") → A + "L" như nhãn ghi; số trong ngoặc là US gal, không đọc, không quy đổi (như `disp` "litres (in3)", soát #1365
+  //   N2). Chỉ ĐÚNG hai số trơn: khoảng "26-30 (6.9-7.9)" vẫn missing "value"; nhãn chỉ ghi "litres" mà ô "A (B)" (không biết B là gì)
+  //   vẫn missing "value".
   const LIT_UNIT = "(?:l|lt|ltr|ltrs|litres?|liters?|升)";
   function capacity(spec, ctx, r) {
     const L = nf(spec.label), V = nf(spec.value), H = ctx.hUnit || "";
     const one = V.match(new RegExp(`^(\\d+(?:[.,]\\d+)?)\\s*${LIT_UNIT}\\.?$`, "i"));
     const bare = V.match(/^(\d+(?:[.,]\d+)?)$/);
+    const usGal = /\blit(?:re|er)s?\s*\(\s*US\s*gal\.?\s*\)/i.test(L) && V.match(/^(\d+(?:[.,]\d+)?)\s*\(\s*\d+(?:[.,]\d+)?\s*\)$/);
+    if (usGal) {
+      const n = numOf(usGal[1]);
+      if (n.amb) return miss(r, "value");
+      r.num = n.n; r.unit = "L";
+      return r;
+    }
     const m = one || bare;
     if (!m) return miss(r, "value");
     const n = numOf(m[1]);
