@@ -1195,8 +1195,17 @@ export const OWN_ENGINE = [
   { id: "yunnei-power", n: [104], src: 104, quote: "云内动力型号YN系列柴油发动机_道路发动机_云南云内动力集团有限公司", why: "trang sản phẩm động cơ của chính hãng (YN25PLUS…)" },
   { id: "yunnei-power", n: [105, 106], src: 105, quote: "云内动力型号DEV系列柴油发动机_道路发动机_云南云内动力集团有限公司", why: "trang sản phẩm động cơ của chính hãng (D30TCIF…, D40TCIF…)" },
   { id: "power-hf", n: [108], src: 108, quote: "R系列燃气发动机 - 燃气发动机 - 华丰动力股份有限公司--官网", why: "trang sản phẩm động cơ khí của chính hãng (PHF…)" },
+  // so-hang-tiep B (điều phối 15/12/2026, luật Khoa "động cơ của chính NCC đó sản xuất thì là số của hãng"): số của 5 model này tới bản
+  // chuẩn qua brochure n7001 (makerPowerItems, không qua e.uses) → căn cứ theo MODEL (`models`, khoá danh mục), mỗi model một dòng trích
+  // nguyên văn của bảng "Emission -     Unregulated | Medium Speed" (`rows`). Các tổ máy NCC chào ghi "S12U-PTA" không ghi hãng.
+  { id: "mitsubishi-engines", n: [7001], src: 7001, quote: "The Mitsubishi diesel and gas engine line up for power generation",
+    models: ["S6UPTA", "S6U2PTA", "S8UPTA", "S12UPTA", "S16UPTA"],
+    rows: ["S6U-PTA                    1259           1495           1214                             1442  1000    50", "S6U2-PTA                   1395           1657           1306                             1551  1000    50", "S8U-PTA                    1678           1993           1619                             1923  1000    50", "S12U-PTA                   2518           2990           2429                             2885  1000    50", "S16U-PTA                   3357           3986           3238                             3845  1000    50"],
+    why: "brochure \"Engines for Power Generation\" của chính hãng (Mitsubishi Turbocharger and Engine Europe B.V.): dòng động cơ Mitsubishi, bảng Medium Speed ghi S6U-PTA, S6U2-PTA, S8U-PTA, S12U-PTA, S16U-PTA" },
 ];
-const ownEngine = (id, e) => OWN_ENGINE.some((x) => x.id === id && (e.uses || []).some((u) => u.supplierId === id && x.n.includes(u.n)));
+// Căn cứ theo nguồn (`n`: NCC có dòng của model ở nguồn đó) hoặc theo model (`models`: số của model tới từ nguồn không vào e.uses, như
+// brochure n7001 của Mitsubishi).
+const ownEngine = (id, e) => OWN_ENGINE.some((x) => x.id === id && ((x.models || []).includes(e.key) || (e.uses || []).some((u) => u.supplierId === id && x.n.includes(u.n))));
 // Trường động cơ không có `key` ở spec-fields.json mà màn hiện chung nhóm của khoá danh mục khác (GROUPS của web/spec-std.js).
 const MAKER_KEY_EXTRA = { power_hp: "engPower", cyl_layout: "cyl" };
 export function markMaker(fields, part, e, byId, out = null) {
