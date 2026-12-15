@@ -6,6 +6,11 @@ PR nháp **#1720** (chồng trên #1701, đầu 6e694176): bộ đọc mở cho 
 C5); tổ máy liên quan không nhận hãng tên trang (64 bản ghi đổi hãng → trống); +28 bản ghi, 0 mất, 0 ô số mất; 869 / 869 nguyên văn; bỏ
 riêng 4 ô mâu thuẫn mọi nguồn + bản ghi n128 tên tổ máy sai; verify 0 lỗi, test 3.407 / 0 lỗi, quality đạt, tab-to-may-so 0 lệch.
 Top 30: đo một lần cho #1701 (+ #1720) sau khi #1666 / #1667 merge (chỉ dẫn điều phối). Câu mới: `cau-hoi/web-dot-6-supermaly-61.md` (C5, C6).
+**Top 30 cả chuỗi ↔ main (15/12, sau #1666 / #1667 vào main):** gốc main ee30311a ↔ #1732 b50ef276 (gồm #1701 ba6405e3, #1720 d12df0d7),
+bidhist 15/12 04:33Z, 1.129 lượt: **54 lượt đổi tập** (+45 chỉ đổi thứ tự). Mọi dòng có lý do (`web-dot-6-bo-cuc-top30.tsv`): 14 ra = bản ghi
+lệch cột C1 đã bỏ; 86 ra bị đẩy / 36 vào lấp chỗ (điểm không đổi); ~67 vào vì điểm TĂNG ở NCC khác (acepow-fuan 65…) do thông số chuẩn của model
+đầu phát UC274C / UC224E / UC274K / BC184H / HC534FS / HC534C nhận ô vreg / freg / compr… từ bản ghi đầu phát supermaly → câu **C7** (chặn #1720,
+`cau-hoi/web-dot-6-bo-cuc-top30.md`). Chưa thử từng trường để biết đúng trường nào cho +33 điểm.
 **Cập nhật 15/12 (Khoa đáp C5 / C6):** C5 trong #1720 (d54c0b53): bất biến nhiên liệu chỉ áp ĐỘNG CƠ, mở n181 / n182 (+4 bản ghi). C6: PR nháp
 **#1732** (chồng trên #1720, đầu 1dfb3bc4): "Power:" sau "Model:" của động cơ / đầu phát supermaly không làm công suất tổ máy — 19 bản ghi bỏ công
 suất sai (`web-dot-6-supermaly-cong-suat.tsv`), 0 khác đổi; verify 0 lỗi, test 3.410 / 0 lỗi, quality đạt, tab-to-may-so 0 lệch.
