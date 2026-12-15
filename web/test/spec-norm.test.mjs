@@ -115,6 +115,21 @@ const CASES = [
   ["disp", "Displacement", "3900", { header: ["| Model | Displacement", "| | cc"] }, { unit: "L", num: 3.9, missing: [] }], // rule test: header unit cell
   ["disp", "Displacement", "6.44L", null, { unit: "L", num: 6.44, missing: [] }], // jiuan-power
   ["disp", "排量(L)", "8.2", null, { unit: "L", num: 8.2, missing: [] }], // zhengchi-power
+  // dung-tich-in3 (Khoa 15/12/2026): litres with the cubic inches in brackets → the litres as written, when the two agree (≤ 2 %).
+  ["disp", "Displacement litre", "50.3 litre (3067 in.3)", null, { unit: "L", num: 50.3, missing: [] }], // cummins-engines n1001 / sunkings n342
+  ["disp", "Displacement litre", "28 litre (1710 in.3)", null, { unit: "L", num: 28, missing: [] }], // cummins-engines n1007
+  ["disp", "Displacement litre", "37.8 litre (2300 in.3)", null, { unit: "L", num: 37.8, missing: [] }], // cummins-engines n1002: 37.69 L, 0.3 %
+  ["disp", "Displacement", "14 L (855 in³)", null, { unit: "L", num: 14, missing: [] }], // genlitec n107
+  ["disp", "Displacement", "19L (1150 in³)", null, { unit: "L", num: 19, missing: [] }], // genlitec n289: 18.84 L, 0.8 %
+  ["disp", "Displacement", "8.8l (537 cu. in)", null, { unit: "L", num: 8.8, missing: [] }], // fg-wilson (LABEL_SPEC_SHEETS litreRound keeps it out upstream)
+  ["disp", "Displacement", "3.3l (201.4 cu in)", null, { unit: "L", num: 3.3, missing: [] }], // fg-wilson n24
+  // The two figures are not one volume: as before the rule (three / two figures, ambiguous).
+  ["disp", "Displacement litre", "6.69 litre (275 in.3)", null, { unit: "L", options: [6.69, 275, 3], missing: ["ambiguous"] }], // cummins-engines n1006 QSB7-G5: 275 in³ = 4.51 L
+  ["disp", "Displacement", "1.1l (69 cu. in)", null, { unit: "in³", options: [1.1, 69], missing: ["ambiguous"] }], // fg-wilson n0: 69 in³ = 1.131 L, 2.8 %
+  // Not the shape: litres in the brackets, a thousands comma, a decimal comma, the cell written twice → as before.
+  ["disp", "Displacement", "2,301 in3 (37.7 L)", null, { options: [2301, 37.7], missing: ["ambiguous"] }], // fdk-energy
+  ["disp", "Displacement", "7,5 l (458 cu in)", null, { options: [7.5, 458], missing: ["ambiguous"] }], // agco-power n6
+  ["disp", "Displacement", "8.8l (537 cu. in) 8.8l (537 cu. in)", null, { options: [8.8, 537, 8.8, 537], missing: ["ambiguous"] }], // fg-wilson n166
   // bore
   ["bore", "Bore and Stroke", "88 x 90 mm", null, { unit: "mm", bore: { bore: 88, stroke: 90 }, missing: [] }], // himoinsa-china
   ["bore", "缸径/行程 (mm)", "190/215", null, { unit: "mm", bore: { bore: 190, stroke: 215 }, missing: [] }], // haifeng-taizhou
