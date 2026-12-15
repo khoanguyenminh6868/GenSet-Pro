@@ -1,0 +1,22 @@
+ncc	n	bang	dong_co	truong	khoa	nhan	gia_tri	dong_nguon	loai	man_co_so_hang
+cummins-engines	1001	0	KTA50-G3	displacement	disp	Displacement litre	50.3 litre (3067 in.3)	| Displacement litre | 50.3 litre (3067 in.3)	doc	KHONG
+cummins-engines	1002	1	KTA38-G5	displacement	disp	Displacement litre	37.8 litre (2300 in.3)	| Displacement litre | 37.8 litre (2300 in.3)	doc	KHONG
+cummins-engines	1003	2	KTA50-G8	displacement	disp	Displacement litre	50.3 litre (3067 in.3)	| Displacement litre | 50.3 litre (3067 in.3)	doc	KHONG
+cummins-engines	1004	3	KTA38-G9	displacement	disp	Displacement litre	37.8 litre (2300 in.3)	| Displacement litre | 37.8 litre (2300 in.3)	doc	KHONG
+cummins-engines	1006	5	QSB7-G5	displacement	disp	Displacement litre	6.69 litre (275 in.3)	| Displacement litre | 6.69 litre (275 in.3)	doc	KHONG
+cummins-engines	1007	6	VTA28-G6	displacement	disp	Displacement litre	28 litre (1710 in.3)	| Displacement litre | 28 litre (1710 in.3)	doc	KHONG
+mitsubishi-engines	1003	2	S12H-PTA	cylinders	cyl	Cylinder configuration	16/60°V	| Cylinder configuration | 16/60°V	doc	KHONG
+mitsubishi-engines	1005	4	S12R-PTAA2	cooling	cooling	Cooling system	air charge-air cooler (integrated in	| Cooling system | air charge-air cooler (integrated in	doc	KHONG
+perkins	1041	189	4008TAG1A	cylinders	cyl	Number of cylinders	8 vertical in-line	| Number of cylinders | 8 vertical in-line	doc	KHONG
+perkins	1041	189	4008TAG1A	speed	speed	Engine speed	4008TAG1A	| Engine speed | 4008TAG1A	doc	KHONG
+perkins	1041	189	4008TAG1A	fuel_system	fuelsys	Combustion system	Direct injection	| Combustion system | Direct injection	nhan-khac	KHONG
+perkins	1041	189	4008TAG1A	speed	speed	Engine speed	4008TAG2A	| Engine speed | 4008TAG2A	doc	KHONG
+perkins	1041	189	4008TAG1A	electrical_vdc	elecv	starter motor	24 volt	| 24 volt starter motor and 24 volt/40 amp alternator with integral regulator | Fuel oil cooling radiator available integral to radiator	van-xuoi	KHONG
+perkins	1042	190	2806A-E18TAG1A	speed	speed	598 kWm at 1800 rpm 2,545 mm	1,536 mm	| 2,545 mm | 1,536 mm	vo-hai-hang	KHONG
+perkins	1045	193	2506A-E15TAG1	speed	speed	434 kWm at 1500 rpm 2657 mm	1120 mm	| 2657 mm | 1120 mm	vo-hai-hang	KHONG
+perkins	1047	195	1206A-E70TTAG3	speed	speed	rpm Prime	216.6 kW/1800	| rpm Prime | 216.6 kW/1800	doc	KHONG
+perkins	1049	197	2506A-E15TAG2	speed	speed	478 kWm at 1500 rpm 2657 mm	1120 mm	| 2657 mm | 1120 mm	vo-hai-hang	KHONG
+perkins	1052	199	2506A-E15TAG4	speed	speed	543 kWm at 1800 rpm 2657 mm	1120 mm	| 2657 mm | 1120 mm	vo-hai-hang	KHONG
+perkins	1056	203	2506A-E15TAG3	speed	speed	490 kWm at 1800 rpm 2657 mm	1120 mm	| 2657 mm | 1120 mm	vo-hai-hang	KHONG
+perkins	1065	212	2206A-E13TAG6	speed	speed	435 kWm at 1800 rpm 2410 mm	1120 mm	| 2410 mm | 1120 mm	vo-hai-hang	KHONG
+perkins	1067	214	2206A-E13TAG5	speed	speed	381 kWm @ 1800 rpm 2410 mm	1120 mm	| 2410 mm | 1120 mm	vo-hai-hang	KHONG
