@@ -3311,8 +3311,6 @@
     ["mecca-power", 181, "| MC825MT | 825 | 660 | 750 | 600 | S6R2-PTAA | JP | 170 | 6L | 30.0 | E", "| Powered by Mitsubishi 50HZ 220-440 V 825-2750KVA"],
     ["mecca-power", 187, "| MC41MC | 41 | 33 | 37.5 | 30 | 4BTA3.9-GM47 | 47 | 12.0 | 4L | 3.9 | 1750*750*1130 | 850", "| Powered by CUMMINS Marine Series 50HZ 400/230 V 41-1100KVA"],
     ["mecca-power", 188, "| MC41M | 41 | 33 | 37.5 | 30 | 4BTA3.9-GM47 | 47 | 12.0 | 4L | 3.9 | 1750*750*1130 | 850", "| CUMMINS Marine Series 50HZ 400/230 V 41-1100KVA"],
-    ["mecca-power", 190, "| CCFJ-20 | 28 | 22 | 25 | 20 | 4BTA3.9-GM47 | 12 | 4L | 3.9 | E | 1670*850*1270 | 800", "| DCEC Cummins Marine Diesel Generator Set 50HZ 430/230V 20-132KW"],
-    ["mecca-power", 190, "| CCFJ-150 | 206 | 165 | 188 | 150 | NT855-D(M) | 47 | 6L | 14 | E | 2760*1000*1790 | 2700", "| CCEC Cummins Marine Diesel Generator Set 50HZ 400/230V 150-1500KW"],
     // web-dot-5 PR 2 (điều phối 13/12/2026, Khoa duyệt đợt 5): dòng một ô ngay trên tiêu đề bảng của minsun-motor "| … QUOTATION (50Hz)",
     // acepow-fuan "| 50HZ YANGDONG DIESEL GENERATOR …", rise-power "| Deutz Series Generator Set 50Hz …". Bỏ, không đưa vào: rise n106
     // "50/60Hz" (hai tần số); minsun n105 bảng GF-C25 "(60Hz)" và n109 bảng GF-S15 "(50Hz)", acepow n101 bảng APYD-20 / YND485D "60HZ …" và
@@ -3373,10 +3371,6 @@
     ["walter-yangzhou", 115, "| CCFJ24JW | 24 | 30 | 50/400 | D226B-3CD | 30/1500 | 3 | 105*120 | 3.117 | 5.52 | 1580*1200*1180 | 1130", "| 50HZ"],
     ["walter-yangzhou", 115, "| CCFJ24JW | 24 | 30 | 60/440 | D226B-3CD1 | 40/1800 | 3 | 105*120 | 3.117 | 5.52 | 1580*1200*1180 | 1130", "| 60HZ"],
     ["walter-yangzhou", 115, "| CCFJ350JW | 350 | 437.5 | 50/400 | 6M26CD447E200 | 406/1500 | 6 | 150*150 | 15.9 | 69 | 3500*1500*1800 | 4000", "| 50HZ"],
-    ["walter-yangzhou", 116, "| CCFJ50JW | 50 | 62.5 | 60/480 | 4BTA3.9-GM65 | 65/1800 | 4 | 102*102 | 3.9 | 12.53 | 1740*850*1270 | 850", "| 60HZ"],
-    ["walter-yangzhou", 116, "| CCFJ30JW | 30 | 37.5 | 50/400 | 4BTA3.9-GM47 | 47/1500 | 4 | 102*102 | 3.9 | 6.39 | 1650*850*1270 | 760", "| 50HZ"],
-    ["walter-yangzhou", 116, "| CCFJ40JW | 40 | 50 | 50/400 | B3.9CMII64G | 47/1500 | 4 | 102*102 | 3.9 | 8.8 | 1750*850*1350 | 950", "| 50HZ"],
-    ["walter-yangzhou", 116, "| CCFJ150JW | 150 | 187.5 | 50/400 | NT855-DM | 180/1500 | 6 | 140*152 | 14 | 28.65 | 300*1050*1650 | 2600", "| 50HZ"],
     ["walter-yangzhou", 2002, "| WET-220 | 275 | 220 | 250 | 200 | YC6MK350L-D20 | 2900*1100*1600", "| 50HZ"],
     ["walter-yangzhou", 2003, "| WET-200 | 250 | 200 | 237.5 | 190 | WP10D238E200 | 2850*1040*1580", "| 50HZ"],
     ["ettes-power", 101, "| EM-66B5 | 66 | 93 | E0834LE322 | 80 | 4.L | 4.6 | 36.5% | 45.0% | 81.5% |", "| MAN Biogas Engine Generator & CHP (50Hz, 1500rpm)"],
