@@ -3053,7 +3053,7 @@
       if (f && f.from === "A" && fuelASkip(s.id, s.specTables[o.table])) f = null; // engine code clashing with a gas set elsewhere: empty
       f = f || fuelPage(s.id, o, s.specTables[o.table]?.header?.[0]) || (!gasSign(sg) && fuelEngine(o));
       // winco n1003 "Spec Sheet" (VANGUARD 3564, read by ENGINE_LINES, not by the winco reader): WINCO_GASOLINE as for the other sheets.
-      if (!f && s.id === "winco" && o.kind === "engine" && wincoGasoline(s.specTables[o.table])) f = { fuel: "gasoline", from: "K", why: WINCO_GASOLINE_WHY };
+      if (!f && s.id === "winco" && o.kind === "engine" && wincoGasoline(s.specTables[o.table])) f = { fuel: "gasoline", from: "K", why: wincoGasolineWhy(s.specTables[o.table]) };
       if (f) { o.fuel = f.fuel; o.fuelFrom = f.from; o.fuelWhy = f.why; }
     }
     if (notes) silentRows(s, out, notes, note);
@@ -4556,14 +4556,112 @@
     [1065, "P2500-1P", "4016-61TRG3X", "| Compression Ratio | 13.0:1", "12.8:1 (pauway-tianjin #1247)"],
   ].map(([n, genset, engine, line, others]) => ({ genset, engine, keys: ["compr"], khoa: "điều phối 13/12/2026 (hoan-tat-3-pr câu a)",
     why: `[fg-wilson n${n}] tờ ghi "${line}"; nguồn khác ghi ${others}: hai nguồn khác nhau, bỏ ô nén của tờ, không ghi số thay` }));
+  // Set names a sheet prints that NAME does not take, each its OWN set (sua-ncc-1512, Khoa duyệt 15/12/2026): "P500-3_SA"
+  // (CM20180111-20089-44169, 450 / 500 kVA) is not the web's "P500-3" (n157, 455 / 500 kVA): no "_SA" is cut off.
+  const FGW_OWN_NAMES = ["P500-3_SA"];
+  // P400-3 (CM20151023-12997-31484, web n154): the maker's sheet printed in SPANISH. NGOẠI LỆ MỘT TỜ (sua-ncc-1512, Khoa duyệt
+  // 15/12/2026), no Spanish reader: every line read is listed here word for word with the figure it gives; a figure is read only when
+  // all its lines stand exactly once in the sheet and the figure is in them, else it is left out (note). The level words: the sheet's
+  // "Valores de potencia continua" is the prime rating it defines ("No existe limitación en las horas anuales de funcionamiento y este
+  // modelo puede ofrecer el 10 % de la sobrecarga de 1 hora cada 12 horas"), "De emergencia" the standby one (the web page n154 writes
+  // the same 350 / 280 as "50 Hz Prime", 400 / 320 as the maximum). Labels: the English reader's label + the Spanish one in [ ].
+  // Not read: words in Spanish ("En línea", "Turbocargado", "Agua", "Electrónico", "3 polos MCCB", the ambient / overload sentences),
+  // the displacement "12.5" (one decimal: `litreRounded`, as the English sheets), the voltage-code tables.
+  const FGW_ES_SHEETS = {
+    "P400-3": {
+      mark: ["P400-3", "Valores de salida", "| Datos de potencia | y"],
+      power: { lines: ["| Tensión, frecuencia | Potencia continua", "De emergencia", "| 400/230 V, 50 Hz | kVA | 350 | 400", "| kW | 280 | 320"],
+        prime: { kVA: 350, kW: 280 }, standby: { kVA: 400, kW: 320 }, voltage: "400/230 V", freq: 50 },
+      speed: "| Velocidad del motor: RPM | rpm | 1500",
+      engine: ["| Marca del motor | Perkins", "| Modelo de motor: | 2206A-E13TAG2"], alt: ["| Marca del alternador | FG Wilson", "| Modelo de alternador: | FG29A280"],
+      ctl: ["| Cuadro de control: | FG100"],
+      // [key, label, [lines], value, unitCell]
+      specs: [
+        ["pf", "Ratings at … power factor [Potencias en el factor de potencia]", ["Potencias en el factor de potencia 0.8."], "0.8"],
+        ["dims", "Length, Width, Height (L × W × H) [Largo, Ancho, Altura]", ["| Largo | mm | 3800 | (149.6)", "| Ancho | mm | 1131 | (44.5)", "| Altura | mm | 2156 | (84.9)"], "3800 × 1131 × 2156", "mm", ["3800", "1131", "2156"]],
+        ["weight", "Weight (Dry) [Peso (seco)]", ["| Peso (seco) | kg | 3103 | (6841)"], "3103", "kg"],
+        ["weight", "Weight (Wet) [Peso (húmedo)]", ["| Peso (húmedo) kg | 3161 | (6969)"], "3161", "kg"],
+        ["standards", "The equipment meets the following standards [El equipo cumple las normas siguientes]", ["El equipo cumple las normas siguientes: BS5000, ISO 8528, ISO 3046, IEC 60034, NEMA MG-1.22."], "BS5000, ISO 8528, ISO 3046, IEC 60034, NEMA MG-1.22"],
+        ["tank", "Fuel Tank Capacity [Capacidad del depósito de combustible]", ["| Capacidad del depósito de | l (US", "| gal) | 888 (234.58)"], "888", "L"],
+        ["cyl", "No. of Cylinders [N.º de cilindros]", ["| N.º de cilindros | 6"], "6"],
+        ["bore", "Bore × Stroke [Diámetro, Carrera]", ["| Diámetro | mm (in) | 130 (5.1)", "| Carrera | mm (in) | 157 (6.2)"], "130 × 157", "mm", ["130", "157"]],
+        ["compr", "Compression Ratio [Relación de compresión]", ["| Relación de compresión | 16.3:1"], "16.3:1"],
+        ["elecv", "Engine Technical Data: Voltage [Tensión]", ["| Tensión | 24"], "24"],
+        ["speed", "Engine Speed [Velocidad del motor]", ["| Velocidad del motor | rpm | 1500"], "1500", "rpm"],
+        ["engPower", "Gross Engine Power Prime (50 Hz, 1500 rpm) [Potencia bruta del motor continua]", ["| Potencia bruta del motor continua | kW (CV) | 324.2 (435)"], "324.2", "kW"],
+        ["engPower", "Gross Engine Power Standby (50 Hz, 1500 rpm) [Potencia bruta del motor de emergencia]", ["| Potencia bruta del motor de emergencia | kW (CV) | 368.4 (494)"], "368.4", "kW"],
+        ...[["fuel", "100", "68.6"], ["fuel75", "75", "52.6"], ["fuel50", "50", "37.1"]].map(([key, ld, v]) => [key, `50 Hz Prime: Fuel Consumption at ${ld} % Load [50 Hz en potencia continua: ${ld} % de carga]`,
+          ["| Consumo de combustible a | 110 % de carga | 100 % de carga | 75 % de carga | 50 % de carga", "| 50 Hz en potencia continua: l/h (US gal/h) | 77.8 (20.6) | 68.6 (18.1) | 52.6 (13.9) | 37.1 (9.8)"], v, "l/hr"]),
+        ...[["fuel", "100", "77.8"], ["fuel75", "75", "59.3"], ["fuel50", "50", "41.6"]].map(([key, ld, v]) => [key, `50 Hz Standby: Fuel Consumption at ${ld} % Load [50 Hz en emergencia: ${ld} % de carga]`,
+          ["| Consumo de combustible a | 110 % de carga | 100 % de carga | 75 % de carga | 50 % de carga", "| 50 Hz en emergencia | l/h (US gal/h)", "| - | 77.8 (20.6) | 59.3 (15.7) | 41.6 (11)"], v, "l/hr"]),
+        ["intakeAir", "Combustion Air Flow Prime (50 Hz) [Flujo de aire de combustión continuo]", ["| Flujo de aire de combustión continuo | m³/min (cfm) | 21.3 (752)"], "21.3", "m³/min"],
+        ["intakeAir", "Combustion Air Flow Standby (50 Hz) [Flujo de aire de combustión de emergencia]", ["| Flujo de aire de combustión de emergencia | m³/min (cfm) | 23.6 (833)"], "23.6", "m³/min"],
+        ["coolant", "Cooling System Capacity [Capacidad del sistema de refrigeración]", ["| Capacidad del sistema de refrigeración | l (US gal) | 45.2 (11.9)"], "45.2", "l"],
+        ["coolAir", "Radiator Cooling Airflow (50 Hz) [Flujo del aire de refrigeración del radiador]", ["| Flujo del aire de refrigeración del radiador: | m³/min (cfm) | 398.4 (14069)"], "398.4", "m³/min"],
+        ["oil", "Total Oil Capacity [Capacidad total de aceite]", ["| Capacidad total de aceite: | l (US gal) | 40 (10.6)"], "40", "l"],
+        ["backPress", "Maximum Allowable Back Pressure (50 Hz) [Máxima contrapresión permitida]", ["| Máxima contrapresión permitida: | kPa (en Hg) | 10 (3)"], "10", "kPa"],
+        ["exhFlow", "Exhaust Gas Flow: Prime (50 Hz) [Caudal de gases de escape: Potencia continua]", ["| Caudal de gases de escape: Potencia continua | m³/min (cfm) | 56.6 (1999)"], "56.6", "m³/min"],
+        ["exhFlow", "Exhaust Gas Flow: Standby (50 Hz) [Caudal de gases de escape: De emergencia]", ["| Caudal de gases de escape: De emergencia | m³/min (cfm) | 64.8 (2288)"], "64.8", "m³/min"],
+        ["exhTemp", "Exhaust Gas Temperature: Prime (50 Hz) [Temperatura de gases de escape: Potencia continua]", ["| Temperatura de gases de escape: Potencia continua | °C (°F) | 573 (1063)"], "573", "°C"],
+        ["exhTemp", "Exhaust Gas Temperature: Standby (50 Hz) [Temperatura de gases de escape: De emergencia]", ["| Temperatura de gases de escape: De emergencia | °C (°F) | 630 (1166)"], "630", "°C"],
+      ],
+      altSpecs: [
+        ["bearing", "No. of Bearings [N.º de cojinetes]", ["| N.º de cojinetes: | 1"], "1"],
+        ["insul", "Insulation Class [Clase de aislamiento]", ["| Clase de aislamiento: | H"], "H"],
+        ["pitch", "Winding Pitch [Paso del devanado]", ["| Paso del devanado: | 2/3"], "2/3"],
+        ["wires", "Wires [Cables]", ["| Cables: | 12"], "12"],
+        ["ip", "Ingress Protection Rating [Índice de protección contra entrada de elementos]", ["| Índice de protección contra entrada de elementos: | IP21"], "IP21"],
+        ["excit", "Excitation System [Sistema de excitación]", ["| Sistema de excitación: | SHUNT"], "SHUNT"],
+        ["avr", "AVR Model [Modelo de AVR]", ["| Modelo de AVR: | A106 MKII"], "A106 MKII"],
+        ["overspeed", "Overspeed: rpm [Sobrevelocidad: rpm]", ["| Sobrevelocidad: rpm | 2250"], "2250", "rpm"],
+        ["vreg", "Voltage Regulation: (Steady state) [Regulación de la tensión: (estado estable)]", ["| Regulación de la tensión: (estado | % | +/- 1.0", "estable)"], "+/- 1.0", "%"],
+        ["tif", "Wave Form NEMA = TIF [Forma de onda NEMA = TIF]", ["| Forma de onda NEMA = TIF: | 50"], "50"],
+        ["thf", "Wave Form IEC = THF [Forma de onda IEC = THF]", ["| Forma de onda IEC = THF: | % | 2"], "2", "%"],
+      ],
+      khoa: "Khoa 15/12/2026 (sua-ncc-1512)",
+    },
+  };
+  const fgwSpanish = (L, keep, rows) => {
+    const [name, x] = Object.entries(FGW_ES_SHEETS).find(([, s]) => s.mark.every((m) => L.includes(m))) || [];
+    if (!x) return undefined;
+    const o = { specs: [], notes: [] };
+    // each line once, consecutive lines of one figure in page order (a figure's lines may have other lines between them)
+    const at = (lines) => { const ix = lines.map((l) => { const i = L.map((m, k) => (m === l ? k : -1)).filter((k) => k >= 0); return i.length === 1 ? i[0] : -1; });
+      return ix.every((i, k) => i >= 0 && (k === 0 || i > ix[k - 1])) ? ix : null; };
+    const mark = at(x.mark.filter((m) => m !== name)), nm = L.map((l, i) => (l === name ? i : -1)).filter((i) => i >= 0);
+    if (!mark) return null;
+    mark.forEach(keep); nm.slice(0, 2).forEach(keep);
+    o.genset = name; o.setLine = L[nm[0]]; o.line = L[nm[0]];
+    const p = at(x.power.lines), sp = at([x.speed]);
+    if (!p || !sp) { o.notes.push(["P400-3 tiếng Tây Ban Nha: dòng công suất / tốc độ không khớp danh sách", "power", ""]); return null; }
+    p.forEach(keep); sp.forEach(keep);
+    o.freq = x.power.freq; o.power = { prime: { ...x.power.prime }, standby: { ...x.power.standby } };
+    const e = at(x.engine), a = at(x.alt), c = at(x.ctl);
+    if (!e) return null;
+    e.forEach(keep); o.brand = cellsOf(L[e[0]])[1]; o.engine = cellsOf(L[e[1]])[1]; o.line = L[e[1]];
+    const put = (arr, [key, label, lines, value, unitCell, joinedCells]) => {
+      const i = at(lines);
+      const fits = i && (joinedCells || [value]).every((v) => lines.some((l) => l.includes(v)));
+      if (!fits) { o.notes.push(["P400-3 tiếng Tây Ban Nha: dòng không khớp danh sách, không đọc", key, lines.join(" ¦ ")]); return; }
+      i.forEach(keep); arr.push({ key, label, value, ...(unitCell ? { unitCell } : {}), ...(joinedCells ? { joinedCells } : {}) });
+    };
+    o.specs.push({ key: "voltage", label: "Voltage, Frequency [Tensión, frecuencia]", value: x.power.voltage });
+    for (const s of x.specs) put(o.specs, s);
+    if (a) { a.forEach(keep); o.alt = { brand: cellsOf(L[a[0]])[1], model: cellsOf(L[a[1]])[1], specs: [] }; for (const s of x.altSpecs) put(o.alt.specs, s); }
+    if (c) { c.forEach(keep); o.ctl = { label: "Control Panel [Cuadro de control]", value: cellsOf(L[c[0]])[1] }; }
+    o.rows = rows();
+    return o;
+  };
   SHEET_FORMATS.push({ supplierId: "fg-wilson", format: "fgWilson", parts: true, title: /^Datasheet: PE?\d\S*( \(High Voltage\))?$/, drop: FGW_COMPR_DROP,
     shape: { vreg: /^\+\/- \d+(\.\d+)?$/, excit: /^MAUX \(auxiliary\)$/, pf: /^(1|0\.\d+)$/, cyl: /^\d{1,2} (VEE|60deg Vee)$/, voltage: /^\d+\.\d+kV$/ } });
   SHEET_PICK.fgWilson = (lines) => {
     const L = lines.map((l) => String(l).trim()), { keep, rows } = sheetKeeper(L), o = { specs: [], notes: [] };
+    const es = fgwSpanish(L, keep, rows);
+    if (es !== undefined) return es;
     const di = L.findIndex((l) => l === "Ratings and Performance Data");
     if (di < 0 || !L.some((l) => /FG Wilson/.test(l))) return null;
     const bare = (l) => l.replace(/ ?\(Skid\)$| ?_(50|60)Hz$/, ""), NAME = /^PE?\d+(\.\d+)?-\d+[A-Z]*$/;
-    const at = L.map((l, i) => (NAME.test(bare(l)) ? i : -1)).filter((i) => i >= 0);
+    const at = L.map((l, i) => (NAME.test(bare(l)) || FGW_OWN_NAMES.includes(l) ? i : -1)).filter((i) => i >= 0);
     if (!at.length || new Set(at.map((i) => bare(L[i]))).size !== 1) return null;
     // "Optional Alternator (10.5kV High Voltage)" under the name: the set the maker's page names "PE2500-2 (High Voltage)"; its low-voltage
     // sheet prints the same "PE2500-2" (the record's line is then this one, or mergeRepeats folds the two sheets).
@@ -4769,12 +4867,16 @@
       1063: [H, M("GX160")], 1064: [H, M("GX390RT2X VCT2")], 1067: [H, M("GX630")], 1068: [H, M("GX630")], 1069: [H, M("GX630")], 1070: [H, M("iGX800")],
       1065: [B, M("VANGUARD 3864")], 1071: [B, M("VANGUARD 61G2")], 1072: [B, M("VANGUARD 6134")], 1073: [B, M("VANGUARD 6134")], 1077: [B, M("VANGUARD 61")],
       1078: [B, M("VANGUARD 6134")], 1079: [B, M("VANGUARD 61G2")], 1074: [V, M("61")], 1075: [V, M("61")],
-      // n1003 "Spec Sheet" (only an ENGINE_LINES engine record; soát #1641 câu a, Khoa duyệt 13/12/2026 "Vanguard = xăng"). Honda GC160
-      // (n1001 / n1002) is no GX / iGX: left without fuel.
+      // n1003 "Spec Sheet" (only an ENGINE_LINES engine record; soát #1641 câu a, Khoa duyệt 13/12/2026 "Vanguard = xăng").
       1003: [B, M("VANGUARD 3564")],
+      // Honda GC160 (n1001 / n1002 "Spec Sheet", ENGINE_LINES records): gasoline too (sua-ncc-1512 mục 4, Khoa duyệt 15/12/2026, câu C15
+      // của cau-hoi/cau-cu-loc.md). The sheets are read as saved; wincogen.com is not fetched.
+      1001: [H, M("GC160 OHC")], 1002: [H, M("GC160")],
     };
   })();
   const WINCO_GASOLINE_WHY = "QUYẾT ĐỊNH của Khoa 13/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GX / iGX và Vanguard là động cơ xăng";
+  const WINCO_GASOLINE_GC = "QUYẾT ĐỊNH của Khoa 15/12/2026 (danh sách tường minh, tờ không ghi loại nhiên liệu): động cơ Honda GC160 là động cơ xăng";
+  const wincoGasolineWhy = (t) => (t.n === 1001 || t.n === 1002 ? WINCO_GASOLINE_GC : WINCO_GASOLINE_WHY);
   const wincoGasoline = (t) => { const k = WINCO_GASOLINE[t.n]; return !!k && k.every((l) => (t.rows || []).includes(l)); };
   const WINCO_RATING = /^(?:(?:SWITCHABLE|DEDICATED) )?(?:(\d*[A-Z]*\d*PTO\S*-\d+) )?(\d{3}\/\d{3})V? ([13])-?PH(?: \d+-LEAD)?(\(1\))?(?: ([01]\.\d))? (\d{1,3},\d{3}(?: .*)?)$/;
   SHEET_FORMATS.push({ supplierId: "winco", format: "winco", multi: true, title: /^Datasheet: [A-Z0-9]*\d[A-Z0-9/-]*(, [A-Z0-9]*\d[A-Z0-9/-]*)*$/ });
@@ -4977,7 +5079,7 @@
       const open = ws.find((w) => w.build !== "enclosed") || ws[0], encSpecs = [...o.encSpecs, ...ws.filter((w) => w !== open)];
       const gen = [...r.specs, ...o.specs, ...(open ? [open] : [])];
       const base = { supplierId: s.id, n: t.n, table: ti, title: String(t.title || "").trim(), row: (t.rows || []).indexOf(r.line), line: r.line, header: t.header || [], genset: r.genset, sheetSet: r.genset, power: Object.keys(r.power).length ? r.power : null, freq: o.freq,
-        ...(o.gas ? { fuel: "gas", fuelFrom: "B", fuelWhy: "tờ ghi cột LP | NG" } : o.diesel ? { fuel: "diesel", fuelFrom: "A", fuelWhy: o.dieselWhy } : wincoGasoline(t) ? { fuel: "gasoline", fuelFrom: "K", fuelWhy: WINCO_GASOLINE_WHY } : {}),
+        ...(o.gas ? { fuel: "gas", fuelFrom: "B", fuelWhy: "tờ ghi cột LP | NG" } : o.diesel ? { fuel: "diesel", fuelFrom: "A", fuelWhy: o.dieselWhy } : wincoGasoline(t) ? { fuel: "gasoline", fuelFrom: "K", fuelWhy: wincoGasolineWhy(t) } : {}),
         lines: { header: t.header || [], rows: t.rows || [] }, ...(encSpecs.length ? { encSpecs } : {}) };
       if (gensetOnly) { const { genset, sheetSet, lines, ...b } = base; out.push({ ...b, kind: "genset", model: genset, makes: [], specs: gsOf(gen, "genset") }); continue; }
       if (o.engine) out.push({ ...base, kind: "engine", model: o.engine, makes: makes.map((m) => ({ ...m })), other: alt ? alt.model : null, specs: gsOf(gen, "engine") });
@@ -6410,14 +6512,26 @@
   ];
   // a5 (Khoa đồng ý qua điều phối 14/12/2026: tờ có đủ kVA và kW, chỉ lệch dòng): the power lines of 10 sheets whose cells the
   // four-pair reading above does not take, word for word, [line, figure] for kVA then kW of each level. The prime level is left out
-  // where the sheet prints no prime figure ("| Prime | kVA" + "| kW | /", "| kW | N/A"; LSSM2500S3 prints the prime kW 1800 but
-  // no kVA). NOT read (listed, nghiem-thu/lees-a5.md): LSP70S3-6 n1403 (71 kVA, the name says 70), LSP88S3-E n1467 / LSP200S3-E n1556
-  // (the standby line holds 64 / 144 = 0.8 × the PRIME kVA: cells out of order), LSIM650S3 n1530 (650 / 520 for both levels).
+  // where the sheet prints no prime figure ("| Prime | kVA" + "| kW | /", "| kW | N/A"; LSSM2500S3's prime kVA stands on a line
+  // of its own: in by the exception below, 15/12/2026). NOT read (listed, nghiem-thu/lees-a5.md): LSP70S3-6 n1403 (71 kVA, the name says 70),
+  // LSIM650S3 n1530 (650 / 520 for both levels). LSP88S3-E n1467 / LSP200S3-E n1556 (the standby line holds 64 / 144 = 0.8 × the
+  // PRIME kVA: the sheet prints the two kW figures swapped): kVA ONLY for both levels, kW left empty (`kvaOnly`, one line per
+  // level, no 0.8 check), NGOẠI LỆ HAI TỜ (sua-ncc-1512, Khoa duyệt 15/12/2026).
   const LEES_POWER = {
+    "LSP88S3-E": { n: 1467, kvaOnly: true, levels: { standby: [["| kVA | 88", 88]], prime: [["| kVA | 80", 80]] },
+      khoa: "Khoa 15/12/2026", note: "hãng in đảo hai số kW (standby 64 / prime 70.4): chỉ nạp kVA" },
+    "LSP200S3-E": { n: 1556, kvaOnly: true, levels: { standby: [["| kVA | 200", 200]], prime: [["| kVA | 180", 180]] },
+      khoa: "Khoa 15/12/2026", note: "hãng in đảo hai số kW (standby 144 / prime 160): chỉ nạp kVA" },
     "LSC275S3-6": { n: 1347, levels: { standby: [["| Standby | kVA | 275", 275], ["| kW | 220", 220]] } },
     "LSC680S3": { n: 1434, levels: { standby: [["| Standby | kVA | 680", 680], ["| kW | 544", 544]] } },
     "LSIC825S3": { n: 1437, levels: { standby: [["| Standby | kVA | 825", 825], ["| kW | 660", 660]] } },
-    "LSSM2500S3": { n: 1456, levels: { standby: [["| kVA | 2500", 2500], ["| Standby | kW | 2000", 2000]] } },
+    // LSSM2500S3 prime 2250 kVA / 1800 kW: NGOẠI LỆ MỘT TỜ (sua-ncc-1512 mục 6, Khoa duyệt 15/12/2026; câu C1 của cau-hoi/lees-a5.md). The raw
+    // text puts the kVA figure on a line of its own ("| 2250 | ØThe generator set …") above "| Prime | kVA", the kW on "| Power | kW | 1800";
+    // the -layout text of the same sheet (branch pdf-dot-3/tai, both copies alike) prints "2250" right above "Prime kVA" (`quote`).
+    "LSSM2500S3": { n: 1456, levels: { standby: [["| kVA | 2500", 2500], ["| Standby | kW | 2000", 2000]],
+      prime: [["| 2250 | ØThe generator set and its components are prototype-tested, factory-", 2250], ["| Power | kW | 1800 | ØThe 50Hz generator set offers a AUS 2012 listing and CE 2015", 1800]] },
+      khoa: "Khoa 15/12/2026", src: "pdf-dot-3/tai: pdf-dot-3/text/lees-power/LSSM2500S3-aidnpBpoKqqRliSmjqkmmlpl__40e8398c.layout.txt",
+      quote: ["              Standby kVA                  2500", "                                  kW       2000", "                                           2250", "Power        Prime kVA                     1800"] },
     "LSC688S3": { n: 1511, levels: { standby: [["| kVA | 688", 688], ["| Standby | kW | 550", 550]] } },
     "LSV660S3-E": { n: 1524, levels: { standby: [["| kVA | 660", 660], ["| Standby | 528", 528]], prime: [["| kVA | 600", 600], ["| Power | Prime | 480 | ØThe 50Hz generator set offers a AUS 2012 listing and CE 2015", 480]] } },
     "LSC200S3-E": { n: 1549, levels: { standby: [["| kVA | 200", 200], ["| Standby | 160", 160]], prime: [["| kVA | 180", 180], ["| Power | Prime | 144", 144]] } },
@@ -6456,12 +6570,13 @@
     } else if (LEES_POWER[o.genset]) {
       // a5: the sheet's own lines, listed per set (LEES_POWER); each level only when both lines stand once in the head block, the
       // figure is the listed one, kW = 0.8 × kVA (1 %), the standby kVA is the set name's figure and above the prime kVA.
-      const lv = {}, used = {};
+      const lv = {}, used = {}, kvaOnly = !!LEES_POWER[o.genset].kvaOnly;
       for (const [level, pair] of Object.entries(LEES_POWER[o.genset].levels)) {
         const at = pair.map(([line, v]) => { const x = L.map((l, i) => i).filter((i) => i > 0 && i < fi && L[i] === line); return x.length === 1 && c(x[0]).includes(String(v)) ? x[0] : -1; });
         const [kVA, kW] = pair.map(([, v]) => v);
-        if (at.some((i) => i < 0) || Math.abs(kW - 0.8 * kVA) > 0.01 * kW) { o.notes.push(["LEES_POWER: dòng / số không khớp", "power", `${level} ${pair.map(([l]) => l).join(" ¦ ")}`]); continue; }
-        lv[level] = { kVA, kW }; used[level] = at;
+        const bad = kvaOnly ? pair.length !== 1 : pair.length !== 2 || Math.abs(kW - 0.8 * kVA) > 0.01 * kW;
+        if (at.some((i) => i < 0) || bad) { o.notes.push(["LEES_POWER: dòng / số không khớp", "power", `${level} ${pair.map(([l]) => l).join(" ¦ ")}`]); continue; }
+        lv[level] = kvaOnly ? { kVA } : { kVA, kW }; used[level] = at;
       }
       const named = +(o.genset.match(/^LS[A-Z]*(\d+)/) || [])[1];
       if (lv.standby && lv.standby.kVA !== named) { o.notes.push(["LEES_POWER: kVA standby khác số trong tên máy", "power", `${lv.standby.kVA} / ${o.genset}`]); delete lv.standby; }
@@ -6641,9 +6756,14 @@
       const CODE_ = /^[A-Z0-9][A-Z0-9.\-]*\d[A-Z0-9.\-]*$/i, MAKE = /^(STAMFORD|Leroy Somer)$/i;
       const last = ac.cells[ac.cells.length - 1], words = last.split(/\s+/), tail = words[words.length - 1];
       const nx = L[ac.i + 1] && L[ac.i + 1].startsWith("|") ? cellsOf(L[ac.i + 1]) : [];
-      if (ac.cells.length === 2 && MAKE.test(last) && nx.length === 2 && /^TECHNOLOGY ALTERNATOR\/$/.test(nx[0]) && CODE_.test(nx[1])) { o.alt = { model: nx[1], brand: "", specs: [] }; keep(ac.i); keep(ac.i + 1); }
+      // A bare frame code with no make ("274C", "184G", "Stamford technology alternator Wattek/ | 274K", "| STAMFORD" + "| TECHNOLOGY
+      // ALTERNATOR/ | 274C"): no alternator record (sua-ncc-1512 mục 3, Khoa duyệt 15/12/2026, câu C1 của cau-hoi/cau-cu-loc.md: a frame
+      // code many works use is not one alternator; the line stays in rows, the sheet's alternator cells are not given to any model).
+      const bare = (model) => { keep(ac.i); o.notes.push(["đầu phát chỉ ghi mã khung, không hãng: không dựng bản ghi đầu phát", "alternator", model]); };
+      if (ac.cells.length === 2 && MAKE.test(last) && nx.length === 2 && /^TECHNOLOGY ALTERNATOR\/$/.test(nx[0]) && CODE_.test(nx[1])) { bare(nx[1]); keep(ac.i + 1); }
       else if (CODE_.test(tail) && (words.length === 1 ? ac.cells.length === 2 || ac.cells.length === 3 : MAKE.test(words.slice(0, -1).join(" ")) && ac.cells.length === 2)) {
-        o.alt = { model: tail, brand: ac.cells.length === 2 && words.length > 1 ? words.slice(0, -1).join(" ") : "", specs: [] }; keep(ac.i);
+        const brand = ac.cells.length === 2 && words.length > 1 ? words.slice(0, -1).join(" ") : "";
+        if (brand) { o.alt = { model: tail, brand, specs: [] }; keep(ac.i); } else bare(tail);
       } else o.notes.push(["dòng đầu phát khác mẫu", "alternator", L[ac.i]]);
     }
     const D = [
@@ -8792,6 +8912,12 @@
     { supplierId: "aoke-yangzhou", n: 127, genset: "AOKE-V330", line: "| AOKE-V330 | 300KW | 330KW | 沃尔沃 | TAD1343GE | 6 | 12.78 | 36 | 198 | 3130*115*1850 | 3000 | | 详细参数", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[aoke-yangzhou n127] nguồn ghi kích thước \"3130*115*1850\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
     // n162 và n203 cùng một dòng (mergeRepeats gộp hai bản ghi: thiếu một ca thì dung tích quay lại).
     ...[162, 203].map((n) => ({ supplierId: "aoke-yangzhou", n, model: "WP4D66E200", line: "| AOKE-H55 | 50 | 55 | 90 | WP4D66E200 | 4 | 105×130 | 6.23 | 198 | 1900×800×1400 | 1000 | | 详细参数", act: "dropspec", keys: ["disp"], khoa: "Khoa 12/12/2026", why: `[aoke-yangzhou n${n}] nguồn tự mâu thuẫn hình học: 4 xi lanh × 105 × 130 = 4.503 L, ghi 6.23 L (trang n146 ghi WP4D66E200 4.5 L): bỏ riêng dung tích, giữ dòng, không ghi số thay` })),
+    // sua-ncc-1512 mục 2 (Khoa duyệt 15/12/2026, câu C6a của cau-hoi/cau-cu-loc.md): hai ô dung tích hình học của chính dòng chứng minh sai.
+    // Bỏ RIÊNG ô dung tích, giữ dòng, không ghi số thay (như acepow CA6). DE200E0 / DE220E0 cùng bảng ghi C7.1 "7" / "7.0": giữ.
+    { supplierId: "aoke-yangzhou", n: 164, model: "6135AD-3", line: "| AOKE-S110 | 100 | 110 | 180 | 6135AD-3 | 6 | 105 x 124 | 4 | 229.8 | 2700x924x1580 | 1860 | | 详细参数", act: "dropspec", keys: ["disp"], khoa: "Khoa 15/12/2026", why: "[aoke-yangzhou n164] nguồn tự mâu thuẫn hình học: 6 xi lanh × 105 × 124 = 6.44 L, ghi 4 L: bỏ riêng dung tích, giữ dòng, không ghi số thay" },
+    ...["| DE150E0 | 108 | 120 | 194.4 | C7.1 | L6 | 105×135 | 6 | 210 | 2500×1120×1531 | 1822 | | 详细参数", "| DE165E0 | 120 | 132 | 216 | C7.1 | L6 | 105×135 | 6 | 210 | 2500×1120×1528 | 1927 | | 详细参数"].map((line) => ({
+      supplierId: "aoke-yangzhou", n: 161, model: "C7.1", line, act: "dropspec", keys: ["disp"], khoa: "Khoa 15/12/2026",
+      why: "[aoke-yangzhou n161] nguồn tự mâu thuẫn hình học: 6 xi lanh (L6) × 105 × 135 = 7.01 L, ghi 6 L (DE200E0 / DE220E0 cùng bảng ghi C7.1 7 L): bỏ riêng dung tích, giữ dòng, không ghi số thay" })),
     { supplierId: "aosif", n: 115, genset: "AD697", line: "| AD697 | 632/506 | 697/558 | DP158CCS | 734 | 8V | 15.1 |", act: "dropspec", keys: ["fuel"], khoa: "Khoa 24/11/2026", why: "[aosif n115] nguồn ghi tiêu hao \"734\" L/h không hợp công suất của dòng: bỏ riêng tiêu hao" },
     { supplierId: "bdadl-shanghai", n: 117, genset: "BDA-C300", line: "| BDA-C300 | 300/375 | 东风康明斯 | 6ZTAA13-G3 | 6 | 13 | 40 | ≤205 | 3000*1150*170 | 3200", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[bdadl-shanghai n117] nguồn ghi kích thước \"3000*1150*170\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
     { supplierId: "bdadl-shanghai", n: 117, genset: "BDA-C310", line: "| BDA-C310 | 310/387.5 | 重庆康明斯 | NTA855-G4 | 6 | 14 | 39 | ≤206 | 3100*1050*185 | 2900", act: "dropspec", keys: ["dims"], khoa: "Khoa 24/11/2026", why: "[bdadl-shanghai n117] nguồn ghi kích thước \"3100*1050*185\" (một chiều mất chữ số / gõ sai): bỏ riêng kích thước" },
