@@ -612,6 +612,22 @@
     { supplierId: "westinpower", from: 1001, to: 1151, heading: "Air intake", label: /^engine\s*air\s*flow$/i, key: "intakeAir", khoa: "Khoa 12/12/2026 (sua-3-nhan-thong-so câu 2)",
       doubt: { value: /^\s*\d+(?:[.,]\d+)?\s*l\s*\/\s*min\.?\s*$/i, khoa: "Khoa 12/12/2026 (sua-3-nhan-thong-so lượt 2 câu 2)", why: "westinpower ghi 'L/min' cho khí nạp: số cỡ m³/min của cùng động cơ ở NCC khác, đơn vị nghi sai ở nguồn" } },
   ];
+  // Phẩy thập phân theo TRANG (sua-ncc-1512 PR D, Khoa duyệt 15/12/2026, câu C2 của cau-hoi/man-dong-co-2): trang mà MỌI số thập phân
+  // của chính nó (bảng lưu + chữ trang ở sources/<NCC>/<n>.md, kể cả tên trang) viết bằng dấu phẩy, không một số chấm thập phân nào →
+  // spec của bản ghi mang `decimalComma`, spec-norm đọc "30,561" là 30,561 (không còn "chưa đọc được: phẩy hàng nghìn hay thập phân").
+  // Danh sách TƯỜNG MINH theo NCC + n, không nới luật chung "phẩy + 3 chữ số = hàng nghìn" (Khoa 14/11/2026). Trang lẫn (chấm thập phân ở
+  // tỉ số nén "22.5 : 1", tiêu hao "383.8", tên trang "17.6 kW") KHÔNG vào danh sách: powerpack n182 / 189 / 190 / 192 / 194 / 212 / 213 /
+  // 220 / 222 / 223 / 224, và mọi trang himoinsa / himoinsa-china ("12.5 kVA", "13.7" cạnh "1.500 r.p.m.", "Length: 1.480 mm").
+  // Test `sua-ncc-1512-d.test.mjs` mở lại bảng + tệp nguồn từng n và kiểm không có số chấm thập phân.
+  const DEC_COMMA_PAGES = {
+    powerpack: { ns: [102, 113, 116, 118, 121, 130, 133, 152, 158, 159, 160, 161, 162, 163, 164, 165, 166, 176, 177, 179, 180, 209, 218, 219, 225, 226],
+      khoa: "Khoa 15/12/2026 (sua-ncc-1512 PR D)", why: "trang powerpack viết mọi số thập phân bằng dấu phẩy (\"| Power Factor | | 0,8\", \"| Fuel Consumption 75 % 50 Hz | lt/h | 17,5\")" },
+  };
+  function decimalCommaPages(s, list) {
+    const x = DEC_COMMA_PAGES[s.id];
+    if (!x) return list;
+    return list.map((o) => (x.ns.includes(o.n) && (o.specs || []).length ? { ...o, specs: o.specs.map((sp) => ({ ...sp, decimalComma: { why: x.why, khoa: x.khoa } })) } : o));
+  }
   // Spec của bản ghi khớp `doubt` của HEADING_KEYS → thêm `unitDoubt` (chỉ đúng nhãn + khoá + dạng ô; đổi chữ nguồn thì đọc như thường).
   function headingDoubts(s, list) {
     const hs = HEADING_KEYS.filter((x) => x.supplierId === s.id && x.doubt);
@@ -3041,7 +3057,7 @@
       if (f) { o.fuel = f.fuel; o.fuelFrom = f.from; o.fuelWhy = f.why; }
     }
     if (notes) silentRows(s, out, notes, note);
-    const done = powerDoubts(s, titleGensets(s, meccaFreq(s, altMakeAsk(mergeRepeats(splitEngineCells(s, namedPower(s, tableDrops(s, rowExceptions(s, comboCyls(s, headingDoubts(s, headerVolts(s, columnSpecs(s, out, note), note)), note), note), note), note), note))))));
+    const done = powerDoubts(s, titleGensets(s, meccaFreq(s, altMakeAsk(mergeRepeats(splitEngineCells(s, namedPower(s, tableDrops(s, rowExceptions(s, comboCyls(s, decimalCommaPages(s, headingDoubts(s, headerVolts(s, columnSpecs(s, out, note), note))), note), note), note), note), note))))));
     return sheetConfigs(s, fdkSetNames(s, done, note), note);
   }
   // fdk-energy: the sheet's set and the web row's set are ONE set (fdk-ghep-ten, Khoa duyệt 13/12/2026; nghiem-thu/pdf-dot-1a-tiep.md
