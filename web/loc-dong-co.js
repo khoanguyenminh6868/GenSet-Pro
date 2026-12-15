@@ -39,8 +39,11 @@
   // Bộ làm mát khí nạp ghi kèm kiểu làm mát động cơ ("Water-cooled, turbocharged, air to air intercooled"): bỏ cụm intercooler /
   // aftercooler trước khi đọc, để chữ "air to air" của nó không đẩy cả ô sang Khác (soát #1668 điểm 2, Khoa 14/12/2026).
   const COOL_IC = /\b(?:air|water|oil)[\s-]*(?:to|[-/])[\s-]*(?:air|water)[\s-]*(?:charge[\s-]*)?(?:inter|after)[\s-]*cool\w*/gi;
+  // Cụm làm mát khí nạp "charge air cooled / cooler / cooling" ("Jacket Water and Charge Air Cooled", Hyundai P126TI): cũng bỏ trước
+  // khi đọc, để chữ "air cooled" của nó không thêm "Không khí" cho động cơ làm mát bằng nước (sua-nho-1512-2 PR 2, Khoa 15/12/2026).
+  const COOL_CAC = /\bcharge[\s-]*air[\s-]*cool\w*/gi;
   function coolOf(text) {
-    const t = nf(text).replace(COOL_IC, " "), out = [];
+    const t = nf(text).replace(COOL_IC, " ").replace(COOL_CAC, " "), out = [];
     if (COOL_MIX.test(t)) return [OTHER];
     if (COOL_WATER.test(t)) out.push("water");
     if (COOL_AIR.test(t)) out.push("air");
