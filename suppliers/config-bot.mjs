@@ -9471,9 +9471,10 @@ export function speedChecks(c, reqs, ctx = {}) {
   return c;
 }
 // ---------- Xi lanh / tỉ số nén / điều tốc theo NCC KHÁC cùng mã (ncc-khac-dong-co, Khoa 15/12/2026 duyệt sau #1774) ----------
-// HSMT yêu cầu số xi lanh / tỉ số nén / bộ điều tốc; NCC của cấu hình (ownSuppliers: NCC của dòng các bộ phận + c.suppliers) KHÔNG ghi
-// mục đó cho động cơ (không fact của NCC đó ở mọi trang, không ô của dòng / tờ tổ máy), nhưng NCC KHÁC ghi cho ĐÚNG mã động cơ (fact của
-// modelFacts theo khoá danh mục: không gộp biến thể / mã gần giống) → chấm theo số của NCC khác, nguyên văn, ghi NCC + tệp:dòng:
+// HSMT yêu cầu số xi lanh / tỉ số nén / bộ điều tốc, check còn chưa rõ, ô của dòng / tờ tổ máy của cấu hình không ghi. Nguồn chấm: fact
+// của ĐÚNG mã động cơ (modelFacts theo khoá danh mục: không gộp biến thể / mã gần giống) của NCC của cấu hình (ownSuppliers: NCC của dòng
+// các bộ phận + c.suppliers; trang khác / tờ hãng của NCC đó, `ownNcc`), không có thì của NCC KHÁC (Khoa 15/12/2026) → nguyên văn, ghi
+// NCC + tệp:dòng (các ca "chưa rõ" của soát #1774 việc (b): số đã vào modelFacts nhưng luật cũ chỉ chấm khi các nguồn mâu thuẫn):
 //   mọi số đọc được cùng một giá trị (xi lanh: số đầu của ô; nén: comprFig; điều tốc: SW.govRead, bỏ ô của GOV_EXCEPTIONS) và cùng
 //   thoả / cùng không thoả (SHEET_CMP, như tờ hãng) → met / not_met; các NCC ghi khác nhau (hay một ô ghi cả hai kiểu điều tốc) →
 //   "cần xác nhận" (confirm, document), không chọn số nào. Yêu cầu không so được (xi lanh kèm "thẳng hàng / chữ V", nén không dấu và
@@ -9500,9 +9501,11 @@ export function otherNccChecks(c, reqs, facts = [], { row = null, sf = [], hsmtC
     if (!key || (r.part && r.part !== "engine")) continue;
     const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item)), ours = x?.byCode && x.rule === OTHER_NCC_RULE;
     if (x && !ours && (x.status !== "unclear" || x.byCode || x.version || x.parts?.length || x.conflict || x.govBoth || x.govConflict || x.makerBlocked)) continue;
-    // NCC của cấu hình ghi mục này (mọi trang, ô dòng, tờ tổ máy): không phải ca của luật này.
-    if (facts.some((f) => f.key === key && own.has(f.supplierId)) || [...(row?.specs || []), ...(sf || [])].some((f) => f.key === key)) continue;
-    const others = facts.filter((f) => f.key === key && !own.has(f.supplierId));
+    // Ô của chính dòng / tờ tổ máy của cấu hình: agent đọc, không phải ca của luật này.
+    if ([...(row?.specs || []), ...(sf || [])].some((f) => f.key === key)) continue;
+    // Fact của NCC của cấu hình (trang khác của NCC đó, tờ chính hãng nó đăng) đi trước; không có thì của NCC khác.
+    const mine = facts.filter((f) => f.key === key && own.has(f.supplierId)), byOwn = mine.length > 0;
+    const others = byOwn ? mine : facts.filter((f) => f.key === key && !own.has(f.supplierId));
     if (!others.length) continue;
     const kinds = code === "governor" ? SW.govRead(others) : others.map((f) => ({ f })), list = kinds.map((g) => ({ f: g.f, v: otherNccValue(code, g.f, g) })).filter((g) => g.v != null);
     if (!list.length) continue;
@@ -9513,12 +9516,14 @@ export function otherNccChecks(c, reqs, facts = [], { row = null, sf = [], hsmtC
     const src = list.map((g) => { const no = srcLineNo(g.f.supplierId, g.f.n, g.f.line, sourcesDir); return { supplierId: g.f.supplierId, n: g.f.n, line: g.f.line, value: String(g.f.value).trim(), ...(no ? { file: `${g.f.supplierId}/${g.f.n}.md`, lineNo: no } : {}) }; });
     const each = src.map((s) => `${s.value} (${s.supplierId}${s.file ? ` ${s.file}:${s.lineNo}` : ` [${s.n}]`})`).join("; ");
     const status = split ? "confirm" : fit[0] ? "met" : "not_met", f = src[0], was = ours ? x.was : undefined;
-    const head = `Code ghi: nhà cung cấp của cấu hình không ghi ${OTHER_NCC_VI[code]} của động cơ ${model}; nhà cung cấp khác ghi cho đúng mã: ${each}`;
+    const head = byOwn ? `Code ghi: nguồn của nhà cung cấp của cấu hình ghi ${OTHER_NCC_VI[code]} của động cơ ${model}: ${each}`
+      : `Code ghi: nhà cung cấp của cấu hình không ghi ${OTHER_NCC_VI[code]} của động cơ ${model}; nhà cung cấp khác ghi cho đúng mã: ${each}`;
     const note = split ? `${head}; các nguồn ghi khác nhau: cần xác nhận, không chọn số nào (Khoa 15/12/2026).`
-      : `${head}; HSMT yêu cầu ${r.requirement || r.quote || ""}: ${status === "met" ? "thoả" : "không thoả"} (theo NCC khác, Khoa 15/12/2026).${exact != null ? ` ${COMPR_EXACT_NOTE(exact)}` : ""}`;
+      : `${head}; HSMT yêu cầu ${r.requirement || r.quote || ""}: ${status === "met" ? "thoả" : "không thoả"} (${byOwn ? "theo nguồn của NCC" : "theo NCC khác"}, Khoa 15/12/2026).${exact != null ? ` ${COMPR_EXACT_NOTE(exact)}` : ""}`;
     putCheck(c, x, { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: [...new Set(src.map((s) => s.value))].join(" / "), sourceQuote: f.line,
       factSrc: { supplierId: f.supplierId, n: f.n, line: f.line }, part: "engine", level: r.level === "option" ? "option" : "core", status, ...(split ? { confirm: "document" } : {}),
-      byCode: true, rule: OTHER_NCC_RULE, otherNcc: src, note });
+      byCode: true, rule: OTHER_NCC_RULE, otherNcc: src, ...(byOwn ? { ownNcc: true } : {}), note });
+    if (!byOwn) delete x?.ownNcc;
     if (ours) { if (was === undefined) delete x.was; else x.was = was; if (!split) delete x.confirm; }
   }
   return c;

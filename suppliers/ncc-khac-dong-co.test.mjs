@@ -46,10 +46,11 @@ test("tỉ số nén: số chính xác HSMT ↔ NCC khác (comprExactOf) và ≥
   assert.equal(d.checks[0].status, "not_met");
 });
 
-test("NCC của cấu hình tự ghi (fact của nó, ô của dòng) → không đụng", () => {
+test("NCC của cấu hình có fact đúng mã → chấm theo nó (đi trước NCC khác); ô của chính dòng → không đụng", () => {
   const c = cfg({ checks: [{ item: "Bộ điều tốc", status: "unclear", part: "engine" }] });
   otherNccChecks(c, [req("governor", "Bộ điều tốc", "Điều tốc điện tử")], [fact("gov", "Mechanical", "own", 101, "| LG24X | Mechanical |"), fact("gov", "Electric", "a", 396, "| Governor | Electric")], ctx);
-  assert.equal(c.checks[0].status, "unclear"); assert.equal(c.checks[0].rule, undefined);
+  assert.equal(c.checks[0].status, "not_met"); assert.equal(c.checks[0].rule, OTHER_NCC_RULE); assert.equal(c.checks[0].ownNcc, true);
+  assert.deepEqual(c.checks[0].otherNcc.map((s) => s.supplierId), ["own"]);
   const d = cfg();
   otherNccChecks(d, [req("cylinders", "Số xi lanh", "≥ 4 xi lanh")], [fact("cyl", "4", "a", 396, "| No. of cylinders | 4")], { ...ctx, row: { specs: [{ key: "cyl", value: "4" }] } });
   assert.equal(d.checks.length, 0);
