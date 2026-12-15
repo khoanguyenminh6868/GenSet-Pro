@@ -461,9 +461,9 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
 .gsinfo{grid-column:1/-1;display:flex;align-items:center;gap:10px;padding-left:2px;min-height:30px}
 /* Tab Tổ máy trên máy tính (may-tau-phan-loai, Khoa 15/12/2026: khối lọc 2 dòng, không ô nào mất chữ; test web/test/loc-to-may-gon.spec.mjs ở
    1280 / 1440 / 1920): hàng ô tự xuống dòng thay lưới 4 cột; ô chọn rộng đúng chữ đang chọn (tmFit, đo bằng ô chọn ẩn như fitSel của .lkfilt),
-   ô tìm nền 280 px giãn theo chỗ còn, ô số công suất 76 px, dòng đếm + "Xoá lọc" cuối hàng. Điện thoại (≤ 640 px) giữ lưới 2 cột cũ. */
+   ô tìm nền = chữ gợi ý theo phông thật (tmFitQ, tối thiểu 280 px) giãn theo chỗ còn, ô số công suất 76 px, dòng đếm + "Xoá lọc" cuối hàng. Điện thoại (≤ 640 px) giữ lưới 2 cột cũ. */
 @media (min-width:641px){.gsfilt.tmfilt{display:flex;flex-wrap:wrap}.gsfilt.tmfilt>*{flex:1 0 auto;max-width:100%}.gsfilt.tmfilt>:is(input,select){width:auto!important}
-.gsfilt.tmfilt>#gsQ{flex:2 1 280px}.gsfilt.tmfilt>select{padding:6px 4px 6px 8px}.tmfilt .gspow input[type=number]{flex:1 0 76px!important;width:76px!important}.tmfilt .gspow select{padding:0 4px 0 8px}
+.gsfilt.tmfilt>#gsQ{flex:2 0 280px}.gsfilt.tmfilt>select{padding:6px 4px 6px 8px}.tmfilt .gspow input[type=number]{flex:1 0 76px!important;width:76px!important}.tmfilt .gspow select{padding:0 4px 0 8px}
 .gsfilt.tmfilt>.gsinfo{flex:1 0 auto;min-height:36px}}
 /* Điện thoại: thêm ô Loại đẩy "Sắp xếp" sang ô nửa dòng một mình, chữ "Công suất tăng dần" không vừa nửa dòng 360 px → cả dòng. */
 @media (max-width:640px){.gsfilt.tmfilt>#gsSort{grid-column:1/-1}}
@@ -5385,10 +5385,23 @@ function tmFit(sel) {
   sel.style.setProperty("width", w + "px", "important");
   sel.dataset.tmfit = "1";
 }
+// Ô tìm của tab Tổ máy trên máy tính: nền = bề rộng chữ gợi ý (hay chữ đang gõ nếu dài hơn) theo phông thật + lề HAI lần + viền + 4 px
+// (như fitQ của tab Động cơ: Chromium trả clientWidth của ô nhập không gồm lề, bộ đo khong-cat-chu trừ lề lần nữa; phông DejaVu của CI rộng
+// hơn Inter ~5 px với "Tìm model tổ máy, động cơ, đầu phát..."). Điện thoại: không đặt.
+function tmFitQ(inp) {
+  if (!inp) return;
+  if (matchMedia("(max-width:640px)").matches) { inp.style.flexBasis = ""; return; }
+  const cs = getComputedStyle(inp);
+  fitCtx.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+  const pad = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight), bd = parseFloat(cs.borderLeftWidth) + parseFloat(cs.borderRightWidth);
+  inp.style.flexBasis = Math.ceil(Math.max(fitCtx.measureText(inp.placeholder).width, fitCtx.measureText(inp.value).width) + 2 * pad + bd + 4) + "px";
+}
 let tmFitBound = false;
 function tmFitAll(root) {
+  const q = root.querySelector(".tmfilt #gsQ");
+  if (q) { tmFitQ(q); q.addEventListener("input", () => tmFitQ(q)); document.fonts?.ready?.then(() => q.isConnected && tmFitQ(q)); }
   for (const s of root.querySelectorAll(".tmfilt select")) { tmFit(s); s.addEventListener("change", () => tmFit(s)); }
-  if (!tmFitBound) { tmFitBound = true; matchMedia("(max-width:640px)").addEventListener("change", () => document.querySelectorAll(".tmfilt select").forEach(tmFit)); }
+  if (!tmFitBound) { tmFitBound = true; matchMedia("(max-width:640px)").addEventListener("change", () => { document.querySelectorAll(".tmfilt select").forEach(tmFit); tmFitQ(document.querySelector(".tmfilt #gsQ")); }); }
 }
 function renderGensets(body) {
   const all = gsIndex();
