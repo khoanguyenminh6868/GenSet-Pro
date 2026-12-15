@@ -1,0 +1,44 @@
+[
+ {
+  "n": 1001,
+  "url": "https://yanmarengines.com/wp-content/uploads/2020/09/3TNV82A-GGE.pdf",
+  "title": "Datasheet: 3TNV82A-GGE",
+  "from": "https://yanmarengines.com/wp-content/uploads/2020/09/3TNV82A-GGE.pdf",
+  "header": [
+   "INDUSTRIAL / ENGINES / TNV GEN DRIVES"
+  ],
+  "rows": [
+   "| RATED POWER | 17.7 hp",
+   "| Potencia Nominal | 13.2 kW",
+   "| RATED SPEED | 1800 RPM | 3TNV82A-GGE",
+   "| CYLINDERS | 3",
+   "| Diametro x Carrera | 82 X 84 (mm)",
+   "| Cilindrada | 1331 (cc)",
+   "Naturally Aspirated",
+   "GOVERNOR TYPE",
+   "Mechanical",
+   "| The TNV engines now proudly take up the running as Yanmar’s premium small | 5.5L Capacity Deep Oil Pan"
+  ]
+ },
+ {
+  "n": 1002,
+  "url": "https://yanmarengines.com/wp-content/uploads/2020/09/3TNV76-GGE.pdf",
+  "title": "Datasheet: 3TNV76-GGE",
+  "from": "https://yanmarengines.com/wp-content/uploads/2020/09/3TNV76-GGE.pdf",
+  "header": [
+   "INDUSTRIAL / ENGINES / TNV GEN DRIVES"
+  ],
+  "rows": [
+   "| RATED POWER | 14.3 hp",
+   "| Potencia Nominal | 10.7 kW | 3TNV76-GGE",
+   "| RATED SPEED | 1800 RPM",
+   "| CYLINDERS | 3",
+   "| Diametro x Carrera | 76 X 82 (mm)",
+   "| Cilindrada | 1116 (cc)",
+   "| 1500 rpm | Naturally Aspirated",
+   "GOVERNOR TYPE",
+   "Mechanical",
+   "| The TNV engines now proudly take up the running as Yanmar’s premium small | 3.5L Capacity Shallow Oil Pan"
+  ]
+ }
+]

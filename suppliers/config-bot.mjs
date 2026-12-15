@@ -1431,10 +1431,12 @@ export function modelFacts(cat, suppliers = [], { stdKeys = false } = {}) {
   // bang-ngang (điều phối 09/12/2026): bảng nhiều model của chính hãng động cơ (Yuchai ngang, Weichai dòng máy; CAT.makerAcrossFacts đọc,
   // mỗi số gắn đúng cột / hàng model). Chỉ model của danh mục mà hãng là NCC này (isEngineMakerOf). `line` = hàng nguồn chứa số; công
   // suất là engPrime / engStandby với kW + tốc độ của chính ô (tốc độ quyết tần số). Thông số khác như hàng bảng của hãng: `sheet`.
+  // Tờ bố cục riêng (CAT.makerList, agy-nap-bc 15/12/2026): hồ sơ `genset_oem` của chính hãng động cơ (yanmar, honda-power, rehlko) tính là hãng.
   const addAcross = (s, t) => {
+    const own = CAT.makerList(s, t) ? { ...s, role: "engine_maker" } : s;
     for (const x of CAT.makerAcrossFacts(s, t)) {
       const m = CAT.keyOf(x.model), e = engineOf.get(m);
-      if (!e || !isEngineMakerOf(e, s)) continue;
+      if (!e || !isEngineMakerOf(e, own)) continue;
       const text = [...(t.header || []), x.line, t.title || ""].join(" \n ");
       const f = x.key === "engPower"
         ? { key: RATED_KEY[x.rating], label: x.label, value: x.value, kW: x.kW, rpm: x.rpm, maker: true, supplierId: s.id, n: t.n, line: x.line, text, across: x.col }
@@ -1450,7 +1452,7 @@ export function modelFacts(cat, suppliers = [], { stdKeys = false } = {}) {
     }
     const own = MAKER_PART[s?.role];
     for (const t of s.specTables || []) {
-      if (t.header?.length && s?.role !== "engine_maker") continue;
+      if (t.header?.length && s?.role !== "engine_maker") { if (CAT.makerList(s, t)) addAcross(s, t); continue; }
       if (t.header?.length) addAcross(s, t);
       // Every model code of the title, known or not: a title naming two models gives neither.
       // A word with "/" that is itself a model of the catalog ("6M31G825/5") stays one code; any other splits at "/".

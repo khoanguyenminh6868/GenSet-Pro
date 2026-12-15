@@ -147,5 +147,137 @@
    "| Fuel consumption 75% load (g/kWh)5 | 197 | 202 | 192 | 195 | 199 | 205 | 193 | 197",
    "| Fuel consumption 50% load (g/kWh)5 | 207 | 215 | 200 | 205 | 210 | 220 | 203 | 208"
   ]
+ },
+ {
+  "n": 1008,
+  "url": "https://engine-genset.mhi.com/industrial-engines-constant-speed/s6b3-pta",
+  "title": "Datasheet: S6B3-PTA",
+  "from": "https://engine-genset.mhi.com/industrial-engines-constant-speed/s6b3-pta",
+  "header": [],
+  "rows": [
+   "| Engine type | 4-stroke,diesel",
+   "| Cylinder configuration | 6 in-line",
+   "| Bore x stroke (mm) | 135 x 170",
+   "| Total displacement (l) | 14.600",
+   "| Dry weight (kg) | 1550",
+   "| Dimensions - L x W x H (mm) | 1643 x 862 x 1263",
+   "| Aspiration | Turbocharged",
+   "| Cooling system | water-cooled with common jacket water and charge-air cooling circuits",
+   "| Combustion system | direct injection",
+   "| Fuel injection system | pump-line-nozzle (2x in-line pump)",
+   "| Electrical system (V) | 24",
+   "| Rotation (ISO 1204) | counter clockwise",
+   "| Flywheel and housing | SAE 18\" / SAE #0"
+  ]
+ },
+ {
+  "n": 1008,
+  "url": "https://engine-genset.mhi.com/industrial-engines-constant-speed/s6b3-pta",
+  "title": "Datasheet: S6B3-PTA",
+  "from": "https://engine-genset.mhi.com/industrial-engines-constant-speed/s6b3-pta",
+  "header": [
+   "| Rating | Frequency (Hz) | Output without fan (kWm) | Output without fan (bhp) | Output without fan (kVA) | Output with fan (kWm) | Output with fan (bhp) | Output with fan (kVA) | Engine speed (rpm) | Emissions"
+  ],
+  "rows": [
+   "| Prime | 60 | 375.0 | 503.0 | 445.0 | 360.0 | 483 | 428.0 | 1800 | Not regulated",
+   "| Prime | 50 | 335.0 | 449.0 | 398.0 | 324.0 | 434 | 385.0 | 1500 | Not regulated",
+   "| Standby | 60 | 415.0 | 556.0 | 493.0 | 400.0 | 536 | 475.0 | 1800 | Not regulated",
+   "| Standby | 50 | 370.0 | 496.0 | 439.0 | 359.0 | 481 | 426.0 | 1500 | Not regulated"
+  ]
+ },
+ {
+  "n": 1009,
+  "url": "https://engine-genset.mhi.com/industrial-engines-constant-speed/s6a3-ptaa",
+  "title": "Datasheet: S6A3-PTAA",
+  "from": "https://engine-genset.mhi.com/industrial-engines-constant-speed/s6a3-ptaa",
+  "header": [],
+  "rows": [
+   "| Engine type | 4-stroke,diesel",
+   "| Cylinder configuration | 6 in-line",
+   "| Bore x stroke (mm) | 150 x 175",
+   "| Total displacement (l) | 18.560",
+   "| Dry weight (kg) | 1800",
+   "| Dimensions - L x W x H (mm) | 2329 x 1542 x 1681",
+   "| Aspiration | Turbocharged",
+   "| Cooling system | water-cooled with separate air-to-air charge-air cooler (integrated in radiator - radiator as option)",
+   "| Combustion system | direct injection",
+   "| Fuel injection system | pump-line-nozzle (2x in-line pump)",
+   "| Electrical system (V) | 24",
+   "| Rotation (ISO 1204) | counter clockwise",
+   "| Flywheel and housing | SAE 18\" / SAE #0"
+  ]
+ },
+ {
+  "n": 1009,
+  "url": "https://engine-genset.mhi.com/industrial-engines-constant-speed/s6a3-ptaa",
+  "title": "Datasheet: S6A3-PTAA",
+  "from": "https://engine-genset.mhi.com/industrial-engines-constant-speed/s6a3-ptaa",
+  "header": [
+   "| Rating | Frequency (Hz) | Output without fan (kWm) | Output without fan (bhp) | Output without fan (kVA) | Output with fan (kWm) | Output with fan (bhp) | Output with fan (kVA) | Engine speed (rpm) | Emissions"
+  ],
+  "rows": [
+   "| Standby | 50 | 483.0 | 634.0 | 574.0 | 483.0 | 634 | 574.0 | 1500 | Not regulated",
+   "| Prime | 50 | 440.0 | 577.0 | 523.0 | 440.0 | 577 | 523.0 | 1500 | Not regulated"
+  ]
+ },
+ {
+  "n": 1010,
+  "url": "https://engine-genset.mhi.com/industrial-engines-constant-speed/s12r-f1ptaw2",
+  "title": "Datasheet: S12R-F1PTAW2",
+  "from": "https://engine-genset.mhi.com/industrial-engines-constant-speed/s12r-f1ptaw2",
+  "header": [],
+  "rows": [
+   "| Engine type | 4-stroke,diesel",
+   "| Cylinder configuration | 12/60°V",
+   "| Bore x stroke (mm) | 170 x 180",
+   "| Total displacement (l) | 49.030",
+   "| Dry weight (kg) | 5270",
+   "| Dimensions - L x W x H (mm) | 2491 x 1039 x 1647",
+   "| Aspiration | Turbocharged",
+   "| Cooling system | water-cooled with separate jacket water and charge-air cooling circuits",
+   "| Combustion system | direct injection",
+   "| Fuel injection system | pump-line-nozzle (2x in-line pump)",
+   "| Electrical system (V) | 24",
+   "| Rotation (ISO 1204) | counter clockwise",
+   "| Flywheel and housing | SAE 21\" / SAE #00"
+  ]
+ },
+ {
+  "n": 1010,
+  "url": "https://engine-genset.mhi.com/industrial-engines-constant-speed/s12r-f1ptaw2",
+  "title": "Datasheet: S12R-F1PTAW2",
+  "from": "https://engine-genset.mhi.com/industrial-engines-constant-speed/s12r-f1ptaw2",
+  "header": [
+   "| Rating | Frequency (Hz) | Output without fan (kWm) | Output without fan (bhp) | Output without fan (kVA) | Output with fan (kWm) | Output with fan (bhp) | Output with fan (kVA) | Engine speed (rpm) | Emissions"
+  ],
+  "rows": [
+   "| Prime | 50 | 1329.0 | 1782.0 | 1578.0 | 1299.0 | 1742 | 1543.0 | 1500 | Not regulated",
+   "| Standby | 50 | 1462.0 | 1960.0 | 1736.0 | 1432.0 | 1920 | 1701.0 | 1500 | 2g NOx TA Luft"
+  ]
+ },
+ {
+  "n": 1011,
+  "url": "https://www.mhi.com/business/products-services/industrial-machinery/engines-diesel-gas/small-engines/product-search-small-engines/s4l2-t",
+  "title": "Mitsubishi Heavy Industries | SL SERIES",
+  "from": "https://www.mhi.com/business/products-services/industrial-machinery/engines-diesel-gas/small-engines/product-search-small-engines/s4l2-t",
+  "header": [
+   "| | S3L2 | S4L2 | S4L2-T"
+  ],
+  "rows": [
+   "| Type | 4-cycle water-cooled diesel engine",
+   "| Aspiration | Natural-aspirated | Turbocharged",
+   "| Number of cylinders | 3 | 4 | 4",
+   "| Bore and stroke | mm | 78x92",
+   "| Displacement | cc | 1318 | 1758",
+   "| Combustion system | Swirl chamber",
+   "| Maximum gross output | kW/min -1 | 21.2 / 3000 | 28.8 / 3000 | 36.8 / 3000",
+   "| Fuel /Fuel system | Diesel fuel (ASTM No.2-D) / In-line type(PFR)",
+   "| Charging alternator | V-A | 12-50",
+   "| Starting system | V-kW | 12-1.7 | 12-2.0",
+   "| Engine oil capacity | liter | 4.2 | 6.0",
+   "| Dry weight (1500/1800 min -1 . spec.) | kg | 135 | 155 | 174",
+   "| Flywheel | SAE #7.5",
+   "| Flywheel Housing | SAE #5"
+  ]
  }
 ]
