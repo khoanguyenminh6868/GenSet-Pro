@@ -51,10 +51,14 @@ test("dropspec bore / compr của bản ghi động cơ (khớp theo model độ
   assert.ok(g && !keys(g).includes("compr"));
 });
 
-test("nopower: depco DPK-DYM-44 ghi standby 35kW/344kVA", () => {
+test("nopower: depco DPK-DYM-44 ghi standby 35kW/344kVA (rồi cong-suat-5-dong, Khoa 14/12/2026: điền theo phần đầu trang)", () => {
   const rs = recs("depco-power").filter((r) => r.n === 2013 && r.genset === "DPK-DYM-44");
   assert.ok(rs.length);
-  for (const r of rs) assert.equal(r.power, null);
+  // `nopower` vẫn bỏ số bảng gõ sai; `fixpower` (from: null) điền ô trống theo "PRP / ESP" của phần đầu chính trang.
+  for (const r of rs) {
+    assert.deepEqual(r.power, { prime: { kW: 32, kVA: 40 }, standby: { kW: 35, kVA: 44 } });
+    assert.ok(r.powerFixed.every((f) => f.from === null && f.khoa === "Khoa 14/12/2026 (cong-suat-5-dong)"));
+  }
 });
 
 test("googol 11 dòng khối lượng: Khoa chốt 30/11/2026 là của ĐỘNG CƠ → bỏ khỏi tổ máy (trước là unsurespec)", () => {

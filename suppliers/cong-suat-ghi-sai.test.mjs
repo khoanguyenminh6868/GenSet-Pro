@@ -68,7 +68,8 @@ test("keypower: n987 standby theo tờ n1260, n847 prime + standby, n647 / n725 
 
 test("đếm: 65 ô sửa, 55 ô bỏ trống (mỗi dòng nguồn một lần)", () => {
   let fix = 0, drop = 0;
-  for (const id of IDS) for (const r of C.fromSupplier(sup(id))) if (r.kind === "engine") for (const f of r.powerFixed || []) f.to == null ? drop++ : fix++;
+  // Chỉ mục của việc này (cong-suat-5-dong thêm mục depco khác, đếm ở cong-suat-5-dong.test.mjs).
+  for (const id of IDS) for (const r of C.fromSupplier(sup(id))) if (r.kind === "engine") for (const f of r.powerFixed || []) if (f.khoa === "Khoa 14/12/2026 (cong-suat-ghi-sai)") f.to == null ? drop++ : fix++;
   assert.equal(fix, 65);
   assert.equal(drop, 55);
 });
@@ -101,7 +102,10 @@ test("bản chuẩn + tab Tổ máy: số đã sửa, mang dấu, raw là ô ngu
   const p625 = model("elitech-power", "EPS625SDA-3").fields.power;
   assert.ok(p625.every((x) => !x.fixed));
   const pk = model("keypower", "KP-B600P").fields.power;
-  assert.ok(pk.every((x) => x.fixed));
+  // keypower-207 việc 4: tờ OCR của chính máy (p455, cổng loại oan vì ô model, soát mắt) in đúng số đã sửa 480/600 · 528/660 →
+  // bản chuẩn lấy ô tờ (không cần sửa); không có tờ thì là số đã sửa của trang n847.
+  assert.deepEqual(pk.map((x) => [x.value.rating, x.value.kw, x.value.kva]), [["prime", 480, 600], ["standby", 528, 660]]);
+  assert.ok(pk.every((x) => x.fixed || C.isSheetNo(x.src?.n)), JSON.stringify(pk.map((x) => x.src)));
   // Danh sách tab Tổ máy (danh mục trên máy) = bản chuẩn, dòng sửa mang dấu ở cột Công suất.
   const rows = TM.indexOf(C.build(S), C.gensetKeyOf);
   const r8 = rows.find((r) => r.sid === "elitech-power" && r.model === "EPS8SDA-3");

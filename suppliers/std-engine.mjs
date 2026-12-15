@@ -29,7 +29,7 @@ const noOne = (list) => (Array.isArray(list) ? list.filter((it) => it && it.orig
 // fields của doc động cơ → { cyl, compr, disp }: mỗi nhóm là danh sách mục của bản chuẩn (đã bỏ giá trị một nguồn) khi doc có
 // ít nhất một số đọc được của nhóm (cùng bộ lọc cylOf / comprOf / dispOf của màn Thông số), không thì null (đường cũ).
 export function engineStd(fields) {
-  const f = fields || {}, cyl = noOne(f.cylinders), compr = noOne(f.compression), disp = noOne(f.displacement);
+  const f = fields || {}, cyl = noExt(noOne(f.cylinders)), compr = noExt(noOne(f.compression)), disp = noExt(noOne(f.displacement));
   return { cyl: S.cylOf({ cylinders: cyl }) ? cyl : null, compr: S.comprOf({ compression: compr }) ? compr : null, disp: S.dispOf({ displacement: disp }) ? disp : null };
 }
 // docs [{ key, fields }] (doc spec_std phần engine) → Map khoá động cơ → engineStd.
@@ -50,10 +50,28 @@ export function indexOf(docs) {
 // không có `ids` (không biết NCC nào ghi) bị bỏ.
 export const CHECK_FIELDS = ["power_kwm", "engine_type", "aspiration", "governor", "fuel_system", "cooling", "starting", "coolant_capacity", "oil_capacity", "speed", "bore_stroke"];
 const OTHER = new WeakMap();
+// `ext` (so-hang-con-thieu, spec-standard.mjs makerExtUses / makerPowerItems): id NCC hãng chỉ góp số tờ hãng mà Gợi ý cấu hình không đọc
+// (tốc độ / nước làm mát của tờ, công suất cơ của tờ / bảng hãng; ROW_ONLY của config-bot). Bỏ các id đó (số NCC = số id còn lại); mục
+// không còn id nào thì bỏ. Bản chuẩn gộp phần `ext` SAU khi sắp (Bag.fields(extra): mục chỉ-ext nối cuối, raw / src / thứ tự mục cũ giữ
+// nguyên), nên không sắp lại: bot thấy y như bản chuẩn trước khi có `ext`.
+export function noExt(list) {
+  if (!Array.isArray(list) || !list.some((it) => it && Array.isArray(it.ext) && it.ext.length)) return list;
+  const out = [];
+  for (const it of list) {
+    if (!it || !Array.isArray(it.ext) || !it.ext.length) { out.push(it); continue; }
+    const drop = new Set(it.ext), ids = (it.ids || []).filter((id) => !drop.has(id));
+    if (!ids.length) continue;
+    const { ext, extMaker, ...rest } = it;
+    // Cờ `maker` chỉ nhờ id `ext` (extMaker, spec-standard.mjs markMaker) bỏ theo id đó.
+    if (extMaker) delete rest.maker;
+    out.push({ ...rest, ids, suppliers: ids.length });
+  }
+  return out;
+}
 function otherFields(fields) {
   const out = {};
   for (const k of [...FIELDS, ...CHECK_FIELDS]) {
-    const list = noOne(fields?.[k]).filter((it) => Array.isArray(it.ids) && it.ids.length);
+    const list = noExt(noOne(fields?.[k])).filter((it) => Array.isArray(it.ids) && it.ids.length);
     if (list.length) out[k] = list.map(({ value, unit, cond, missing, ids, raw }) => ({ value, ...(unit ? { unit } : {}), ...(cond ? { cond } : {}), ...(missing?.length ? { missing } : {}), ids, ...(raw != null ? { raw } : {}) }));
   }
   return Object.keys(out).length ? out : null;

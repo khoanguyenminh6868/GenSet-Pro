@@ -73,9 +73,9 @@ test("genlitec n1010 / n1012: chỉ bỏ ô 85 x110, giữ 4 xi lanh và 2.3 L",
     assert.equal(e.model, m);
     assert.deepEqual(spec(e, "cyl"), ["4"]); assert.deepEqual(spec(e, "disp"), ["2.3"]); assert.deepEqual(spec(e, "bore"), []);
   }
-  // n1041 (4Z2.3-G21, "80 x100", a sheet first loaded by #1648, not an old table): not on the list, the cross-check still drops the three
+  // n1041 (4Z2.3-G21, "80 x100"): sua-nho-1412-b (Khoa duyệt 14/12/2026) thêm vào SHEET_BORE_ONLY: chỉ bỏ ô nòng / hành trình.
   const e = one(recs, 1041, "engine");
-  assert.deepEqual([spec(e, "cyl"), spec(e, "disp"), spec(e, "bore")], [[], [], []]);
+  assert.deepEqual([spec(e, "cyl"), spec(e, "disp"), spec(e, "bore")], [["4"], ["2.3"], []]);
 });
 
 test("fdk-energy: 9 tờ chạy lại bộ đọc, datasheets/ = đọc lại chữ sources/ = cn/ (dòng \"| Engine Manufacturer | Cummins\")", () => {

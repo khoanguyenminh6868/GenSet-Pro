@@ -31,7 +31,7 @@ test("sync lần đầu: mọi doc bộ phận (cả gone), theo updated_at rồ
   const r = await get({ sync: "part" });
   assert.equal(r.statusCode, 200);
   assert.deepEqual(r.jsonBody, { rows: [
-    { id: "engine:19,000MAX", hash: "h", at: T1, doc: { id: "engine:19,000MAX", hash: "h", part: "engine", key: "19,000MAX", model: "19,000MAX", make: null, suppliers: ["a"], fields: { cylinders: [{ value: 6, suppliers: 1 }] } } },
+    { id: "engine:19,000MAX", hash: "h", at: T1, doc: { id: "engine:19,000MAX", hash: "h", part: "engine", key: "19,000MAX", model: "19,000MAX", make: null, suppliers: ["a"], fields: { cylinders: [{ value: 6, suppliers: 1, ids: ["a"] }] } } }, // doc động cơ giữ ids (man-dong-co-3)
     { id: "controller:X", hash: "gone", at: T1, doc: null }], more: false, cursor: { since: T1, after: "controller:X" } });
   const [c] = reads(), p = new URLSearchParams(c.search);
   assert.equal(p.get("part"), "in.(engine,alternator,controller)");
