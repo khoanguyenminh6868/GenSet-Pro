@@ -35,7 +35,7 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 | Ổn áp / ổn tần: #1770 (A, C1–C3, d7e44c3b) + #1771 (B, nhãn ISO, 19a14d28) | …Rx4KzUP6sDKRugACK | đang đo top 30 → soát |
 | ComAp bỏ InteliDrive / InteliMains: nhánh `feat/comap-bo-intelidrive` (76f4cf43 lowestCtlRows, b21b314b chuỗi test, 87ffdd7a ctlCands bỏ thiết bị) | local_832eddfd (comap-khe-cam) | đang đo top 30 → PR nháp base main → giao soát |
 | Dựng lại #1763 trên #1748 mới | local_60d05e19 (agy-nap-c) | chờ test + modelFacts → báo …NYCY4 |
-| Quét trang tàu XONG (nghiem-thu/quet-trang-tau.md): 147 trang (a) / 22 không phải tổ máy / elitech 3 dòng / 17 trang (c) / 8 chưa rõ | (đóng) | CHỜ KHOA C1–C5 rồi giao PR bỏ |
+| Phân loại TÀU (Khoa đổi ý 18:55: không bỏ; phân loại tàu / máy phát điện, khôi phục #1764 + #1730, lọc màn Tổ máy, khối lọc 2 dòng) | …PJRbQEo1QLbToowdm | đang làm (PR A dữ liệu, PR B web); CHỜ KHOA: máy tàu có vào Gợi ý không |
 | Điện áp HSMT theo ngữ cảnh (19 hồ sơ không chấm + 18 lấy điện áp thiết bị khác), chồng #1765 | …MyzHn6omT2rggVKji | đang làm → soát |
 | Màn Động cơ desktop: bỏ lọc "Thông số", thu ngắn ô tìm / Tổ máy cần / Công suất động cơ / sắp xếp, khối lọc còn 3 dòng (Khoa 15/12 17:10) | …QCs1TVGA7Bv2CtCpR | đang làm → soát (ảnh + không mất chữ) |
 | Luật động cơ: chấm tốc độ; HSMT có yêu cầu xi lanh / tỉ số nén / điều tốc mà KHÔNG có thông tin → Không đạt (Khoa 15/12 17:20) | …QTrABYVtDiJYx35RL | đang làm, đo hậu quả dropNotMet trước khi merge → soát → Khoa xem |
