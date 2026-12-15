@@ -7655,6 +7655,8 @@
       ["engine", "speed", /^Engine speed Rated$/], ["engine", "cyl", /^Cylinder \/Arrangement$/], ["engine", "disp", /^Displacement$/],
       ["engine", "bore", /^Bore and Stroke$/], ["engine", "compr", /^Compression ratio$/], ["engine", "gov", /^Governor : type$/],
       ["engine", "exhTemp", /^Exhaust temperature$/], ["engine", "backPress", /^Max back pressure$/], ["engine", "oil", /^Total oil capacity w\/filters$/],
+      // (freg: "engine" ở đây chỉ là KHỐI tờ nơi nhãn đứng (ENGINE Specification, sheetLabels `partAt`), không phải phần của khoá: khoá
+      // `freg` là của TỔ MÁY ở mọi tờ (SPECS phạm vi "genset"; on-ap-on-tan-sua C2, Khoa 15/12/2026), modelFacts không gắn vào động cơ)
       ["engine", "coolant", /^Radiator & engine capacity$/], ["engine", "freg", /^Frequency regulation , steady state$/],
       // (the fuel cells as written: "344L" over "| / | h", "288" over "| L | /" + "h", "192g/kWh", "547 L / h"; the 100% one only
       // when the set page writes none)
