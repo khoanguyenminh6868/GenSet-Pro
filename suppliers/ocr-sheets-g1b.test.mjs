@@ -5,12 +5,13 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import http from "node:http";
 import { spawn } from "node:child_process";
 import { judge, TEMPLATES } from "./ocr-sheets.mjs";
 import { gateOf, gateDir, baselineOf, ungatedOf, writeJsonAtomic } from "./ocr-sheets-gate.mjs";
 
-const T = TEMPLATES.keypower, RUN = new URL("./ocr-sheets-run.mjs", import.meta.url).pathname;
+const T = TEMPLATES.keypower, RUN = fileURLToPath(new URL("./ocr-sheets-run.mjs", import.meta.url));
 const BOX = [1, 1, 1, 2, 2];
 const rec = (id, { make = "BAUDOUIN", judge: j } = {}) => ({
   id, web: { title: `KP 50Hz ${make} Engine X`, prime: "100/125" },
