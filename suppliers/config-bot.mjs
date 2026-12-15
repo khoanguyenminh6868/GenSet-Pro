@@ -1428,7 +1428,10 @@ export const STD_ONLY_KEYS = new Set(CAT.NEW_KEYS || []);
 export function modelFacts(cat, suppliers = [], { stdKeys = false } = {}) {
   suppliers = usableSuppliers(suppliers);
   const facts = new Map(), single = new Map(), roleOf = new Map((suppliers || []).map((s) => [s?.id, s?.role])), rowsMap = normRowsOf(suppliers);
-  const add = (k, f) => { if (!stdKeys && STD_ONLY_KEYS.has(f.key)) return; const out = facts.get(k) || []; if (!out.some((g) => g.key === f.key && g.supplierId === f.supplierId && g.line === f.line)) out.push(f); facts.set(k, out); };
+  const add = (k, f) => { if (!stdKeys && STD_ONLY_KEYS.has(f.key)) return; const out = facts.get(k) || []; const i = out.findIndex((g) => g.key === f.key && g.supplierId === f.supplierId && g.line === f.line);
+    // Cùng dòng ở bảng chung cả họ ("4016-61TRG") rồi ở bảng riêng của mã ("4016-61TRG3"): giữ bản tờ riêng, kẻo mất cờ `sheet` (perkins-87).
+    if (i < 0) out.push(f); else if (f.sheet && !out[i].sheet) out[i] = f;
+    facts.set(k, out); };
   const partKeys = new Set([...(cat.engines || []), ...(cat.alternators || [])].map((e) => e.key)), engineOf = new Map((cat.engines || []).map((e) => [e.key, e]));
   const addMakerConst = (s, t, model) => {
     const e = engineOf.get(model);
@@ -1982,10 +1985,11 @@ const FREQ_ASK_ROWS = [{ supplierId: "long-gen", n: 109, model: "LGPL-220EV", en
 // đã tra (sources/perkins/1001–1030) chỉ ghi MỘT tần số cho đúng model. Dòng NCC ghi tần số kia vẫn giữ, gắn "cần xác nhận tần số" (KHÔNG loại).
 // Model có tờ ghi cả hai tần số (2206C-E13TAG2/3, 1206A/D-E70TTAG1/2, 1104C-44TAG1, 2506A/C, 2806A/C/J, 4012-46TAG3A, 403A-15G2, 403D-15G,
 // 404D-22TG, 1706A-E93TAG1…) không có trong danh sách nên không còn bị coi là trái tờ hãng. `n` = số nguồn của hồ sơ perkins.
+// 2206D-E13TAG3 đã bỏ (14/12/2026): perkins.com có cả tờ 1.800 v/p [1002] lẫn tờ 1.500 v/p [1085].
 const MAKER_ONE_HZ = new Map([
   ["1104D44TG2", { hz: 50, n: 1006 }], ["1106A70TAG4", { hz: 50, n: 1007 }], ["1506AE88TAG1", { hz: 50, n: 1003 }],
   ["403A11G1", { hz: 50, n: 1023 }], ["403A15G1", { hz: 50, n: 1024 }], ["404A22G1", { hz: 50, n: 1028 }],
-  ["2206DE13TAG2", { hz: 60, n: 1002 }], ["2206DE13TAG3", { hz: 60, n: 1002 }], ["2506CE15TAG3", { hz: 60, n: 1015 }], ["2506DE15TAG1", { hz: 60, n: 1016 }],
+  ["2206DE13TAG2", { hz: 60, n: 1002 }], ["2506CE15TAG3", { hz: 60, n: 1015 }], ["2506DE15TAG1", { hz: 60, n: 1016 }],
 ]);
 export const makerOneHz = (e) => MAKER_ONE_HZ.get(e?.key) || null;
 const freqAskRow = (e, u, want) => FREQ_ASK_ROWS.find((x) => x.want === want && x.engine === e?.key && x.supplierId === u?.supplierId && [u?.n, ...(u?.also || []).map((a) => a.n)].includes(x.n) && String(CAT.cellsOf(u?.line || "")[0] ?? "").trim() === x.model);
@@ -3289,13 +3293,40 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // Đường bản chuẩn (cờ BẬT, K1 Khoa 01/12/2026): SỐ + `ids` từ doc, cờ hình học + nhóm chép bảng từ doc (K2), CÙNG luật.
       const stdAll = (key) => STD.stdVotes(key === "cyl" ? sx.cyl : key === "disp" ? sx.disp : sx.compr, key === "cyl" ? STD.READ_CYL : key === "disp" ? STD.READ_DISP : STD.READ_COMPR, inRun);
       const stdMaj = (d, key) => STD.voteOf(d.all, key, { geo: geoVoteOn() ? d.geo : null, voter: d.voter, tally: CAT.tally });
+      // Tờ hãng đúng mã thắng số NCC khác (tỉ số nén, dung tích; STD.sheetKeep, soát #1696). Phiếu tờ: fact `sheet` (đường cũ) hoặc
+      // phiếu bản chuẩn của NCC có tờ đó mà số khớp số tờ đến độ làm tròn (bản chuẩn không ghi mục nào là của tờ). `sheetUsed`: khoá
+      // mà luật đã bỏ phiếu NCC khác hoặc chính NCC của dòng ghi khác tờ (`split`) → kết quả sheetKeep, ghi vào lý do (bySheet).
+      const sheetUsed = new Map();
+      const ownVote = (f) => (f.supplierId ?? u.supplierId) === u.supplierId;
+      const sheetSide = (all, fs, key, read, tag = key) => {
+        const sf = fs.filter((f) => f.sheet && f.key === key);
+        if (!sf.length) return null;
+        const sv = sf.map(read), ids = new Set(sf.map((f) => f.supplierId));
+        if (sv.some((x) => typeof x !== "number" || !Number.isFinite(x))) return null;
+        const isSheet = ([f, x]) => (f.sheet ? sf.includes(f) : ids.has(f.supplierId) && typeof x === "number" && sv.some((v) => STD.roundCompat(x, v)));
+        const r = STD.sheetKeep(all, isSheet, ownVote);
+        if (r && (r.dropped || r.split)) sheetUsed.set(tag, r);
+        return r;
+      };
+      const bySheet = (k) => {
+        const r = sheetUsed.get(k);
+        if (!r) return "";
+        return ` (theo tờ hãng đúng mã${r.dropped ? ", số NCC khác trái tờ không tính" : ""}${r.split ? `, ${u.supplierId} ghi khác tờ: tờ lẫn số của ${u.supplierId} đều khác HSMT` : ""})`;
+      };
       const below = (key, min, read) => {
         if (sx && (key === "cyl" ? sx.cyl : key === "disp" ? sx.disp : null)) {
-          const d = stdAll(key), mj = min && MAJ_KEYS.has(key) ? stdMaj(d, key) : null, r = STD.lowOf(d.all, min, mj);
+          let d = stdAll(key);
+          const sk = key === "disp" ? sheetSide(d.all, ef, key, (f) => read(f.value, f)) : null;
+          if (sk) d = { ...d, all: sk.all };
+          // Số đông dung tích (Khoa 19/11/2026) vẫn quyết trước: chính NCC ghi khác tờ (`split`) chỉ giữ dòng khi KHÔNG có số đông
+          // (lowOf không số đông = mọi số còn lại, tờ + chính NCC, dưới ngưỡng mới loại). Bỏ số đông thì số sai của chính NCC mở dòng
+          // (liangzi "126" → 12,6 L cho 1104C-44TAG2 4,41 L; đo 14/12/2026).
+          const mj = min && MAJ_KEYS.has(key) ? stdMaj(d, key) : null, r = STD.lowOf(d.all, min, mj);
           if (r) srcOf[key] = { std: true, ...(r.mj ? { win: r.mj.win, votes: r.mj.votes, ...(r.mj.group ? { group: r.mj.group, exact: r.x } : {}) } : {}) };
           return r ? r.x : null;
         }
-        const all = [...rf, ...(u.specs || [])].filter((f) => f.key === key).map((f) => [f, read(f.value, f)]);
+        const all0 = [...rf, ...(u.specs || [])].filter((f) => f.key === key).map((f) => [f, read(f.value, f)]);
+        const sk = key === "disp" ? sheetSide(all0, ef, key, (f) => read(f.value, f)) : null, all = sk ? sk.all : all0;
         const mj = min && MAJ_KEYS.has(key) ? majOf(all, key) : null, r = STD.lowOf(all, min, mj);
         // Dung tích: so chặt bằng số chính xác nhất của nhóm thắng (DP222CB {21.9, 21.927} ↔ ≥ 21.927 đạt; Y490D 2.67 ↔ ≥ 2.672 loại).
         // Normalized: a source giving a figure the layer cannot compare (no unit, cc...) is "Chưa rõ": the row is not left out.
@@ -3339,16 +3370,20 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const traitMake = hints.trait?.engineMake;
       if (traitMake && !(e.make || "").split(" / ").includes(traitMake)) { ruled.push("trait"); why.push(`HSMT ghi ${hints.trait.engineTerms.map((x) => x.term).join(", ")} (đặc thù động cơ ${traitMake}), động cơ ${e.make ? `hãng ${e.make}` : "chưa rõ hãng"}`); }
       const byMaj = (k) => (srcOf[k]?.std ? ` (bản chuẩn${srcOf[k].win != null ? `, số đông nhà cung cấp: ${Object.entries(srcOf[k].votes).map(([v, c]) => `${v} × ${c}`).join(", ")}` : ""})` : srcOf[k]?.win != null ? ` (số đông nhà cung cấp: ${Object.entries(srcOf[k].votes).map(([v, c]) => `${v} × ${c}`).join(", ")})` : "");
-      if (dl != null) { score -= 600; ruled.push("disp"); why.push(`dung tích ${dl} L < ${hints.minDisp} L HSMT yêu cầu${byMaj("disp")}`); }
+      if (dl != null) { score -= 600; ruled.push("disp"); why.push(`dung tích ${dl} L < ${hints.minDisp} L HSMT yêu cầu${byMaj("disp")}${bySheet("disp")}`); }
       // Past the largest displacement the HSMT allows: by the value the suppliers agree on (majority, voters merged as for
       // the minimum; Khoa 19/11/2026 "có"), else by every source as before.
       // Cờ BẬT + model có số dung tích trong bản chuẩn: lá phiếu từ doc (stdVotes), CÙNG luật.
-      const sdMax = sx?.disp && hints.maxDisp ? stdAll("disp") : null;
-      const dhF = sdMax ? sdMax.all : hints.maxDisp ? given.filter((f) => f.key === "disp").map((f) => [f, dispOf(f.value, f)]) : [];
+      let sdMax = sx?.disp && hints.maxDisp ? stdAll("disp") : null;
+      const dhF0 = sdMax ? sdMax.all : hints.maxDisp ? given.filter((f) => f.key === "disp").map((f) => [f, dispOf(f.value, f)]) : [];
+      // Tờ hãng đúng mã thắng số NCC khác (STD.sheetKeep), như ngưỡng dưới.
+      const skMax = dhF0.length ? sheetSide(dhF0, ef, "disp", (f) => dispOf(f.value, f), "maxDisp") : null;
+      const dhF = skMax ? skMax.all : dhF0;
+      if (skMax && sdMax) sdMax = { ...sdMax, all: dhF };
       const mjMax = dhF.length && MAJ_KEYS.has("disp") ? (sdMax ? stdMaj(sdMax, "disp") : majOf(dhF, "disp")) : null;
       // Trần so như main (× 1,005), bằng số chính xác nhất của nhóm thắng (web/spec-std.js overOf).
       const over = hints.maxDisp ? STD.overOf(dhF, hints.maxDisp, mjMax) : null;
-      if (over) { score -= 600; ruled.push("maxDisp"); if (mjMax) srcOf.maxDisp = { ...(sdMax ? { std: true } : {}), win: mjMax.win, votes: mjMax.votes, group: mjMax.group, exact: over.x }; else if (sdMax) srcOf.maxDisp = { std: true }; why.push(`dung tích ${over.x} L > ${hints.maxDisp} L HSMT cho phép${byMaj("maxDisp")}`); }
+      if (over) { score -= 600; ruled.push("maxDisp"); if (mjMax) srcOf.maxDisp = { ...(sdMax ? { std: true } : {}), win: mjMax.win, votes: mjMax.votes, group: mjMax.group, exact: over.x }; else if (sdMax) srcOf.maxDisp = { std: true }; why.push(`dung tích ${over.x} L > ${hints.maxDisp} L HSMT cho phép${byMaj("maxDisp")}${bySheet("maxDisp")}`); }
       if (cl != null) { score -= 600; ruled.push("cyl"); why.push(`${cl} xi lanh < ${hints.minCyl} HSMT yêu cầu${byMaj("cyl")}`); }
       // The HSMT gives the bare count (cylExact, Khoa 2026-11-17): another count by every source that gives one, the
       // row's own cell first ("12V", "12.V"), is left out too (a 12-cylinder engine for "6 xy lanh"). Sources that
@@ -3469,20 +3504,30 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // Tỉ số nén HSMT ghi trơ là số chính xác (Khoa 21/11/2026, IB2600603983: "cần phải khớp với yêu cầu của hsmt"): cùng
       // một thước với bước chấm (comprOff). Nguồn không ghi / mâu thuẫn / không đọc được thì giữ dòng. Gói nhiều cỡ không
       // xét: comprOf đọc cả HSMT, chưa biết con số thuộc cỡ nào.
+      // Phiếu tỉ số nén của động cơ: bản chuẩn khi có (trừ mã COMPR_SAME), không thì fact của động cơ + mã gốc COMPR_SAME; rồi luật
+      // tờ hãng đúng mã (sheetSide → STD.sheetKeep). → { std, all: [[fact, số | null]], split }.
+      const comprVotes = () => {
+        const fs = [...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])], std = !!(sx?.compr && !COMPR_SAME.has(e.key));
+        const all = std ? stdAll("compr").all : fs.filter((f) => f.key === "compr").map((f) => [f, comprFig(f.value)]);
+        const sk = sheetSide(all, std ? ef : fs, "compr", (f) => comprFig(f.value));
+        return { std, all: sk ? sk.all : all, split: !!sk?.split };
+      };
       if (hints.comprExact && hints.compr != null && !hints.multiSize) {
         // Mã có tiền tố nước ("UK 4006-23TAG2A") là mã gốc do NCC ghi kèm nơi sản xuất: dùng số của mã gốc.
         // Cờ BẬT + model có tỉ số nén trong bản chuẩn (trừ mã COMPR_SAME: bản chuẩn không biết hai mã là một): giá trị đứng
         // đầu của bản chuẩn thay luật "mọi nguồn một số".
         // Cờ BẬT + model có tỉ số nén trong bản chuẩn (trừ mã COMPR_SAME: bản chuẩn không biết hai mã là một): số của doc (NCC
         // của lượt), CÙNG luật comprOffOf "mọi số là một số đến độ làm tròn, khác số HSMT".
-        const sdC = sx?.compr && !COMPR_SAME.has(e.key) ? stdAll("compr").all.map(([, x]) => x) : null;
-        const offStd = sdC && STD.comprOffOf(sdC, hints.compr) ? [...new Set(sdC)] : null;
-        const off = sdC ? null : comprOff([...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])], hints.compr);
-        if (offStd) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${offStd.join(" / ")} (bản chuẩn), HSMT ghi ${hints.compr}:1`); }
-        if (off) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(off.map((f) => String(f.value).trim()))].join(" / ")}, HSMT ghi ${hints.compr}:1`); }
+        // Tờ hãng đúng mã thắng số NCC khác (comprVotes → STD.sheetKeep, soát #1696); chính NCC của dòng ghi số khác tờ (`split`):
+        // loại khi cả tờ lẫn số của chính dòng đều khác số HSMT.
+        const cvS = comprVotes(), xsC = cvS.all.map(([, x]) => x), offC = STD.comprOffOf(xsC, hints.compr, cvS.split);
+        const offStd = cvS.std && offC ? [...new Set(xsC)] : null;
+        const off = !cvS.std && offC ? cvS.all.map(([f]) => f) : null;
+        if (offStd) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${offStd.join(" / ")} (bản chuẩn), HSMT ghi ${hints.compr}:1${bySheet("compr")}`); }
+        if (off) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(off.map((f) => String(f.value).trim()))].join(" / ")}, HSMT ghi ${hints.compr}:1${bySheet("compr")}`); }
         // Điểm cộng (diem-thong-so-chuan): mọi số nguồn khớp số HSMT ghi (cùng thước làm tròn comprFit) → +60; không nguồn → cần xác nhận.
         if (specPointsOn() && !offStd && !off) {
-          const xs = sdC || [...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])].filter((f) => f.key === "compr").map((f) => comprFig(f.value));
+          const xs = xsC;
           const v = STD.comprVerdictOf(xs, { kind: "exact", x: hints.compr });
           if (v === "met") { score += SW.POINTS.compression; why.push(`tỉ số nén ${[...new Set(xs)].join(" / ")} khớp HSMT ${hints.compr}:1`); }
           else specAsk.push(v === "none" ? "tỉ số nén" : "tỉ số nén (nguồn ghi khác nhau)");
@@ -3493,12 +3538,13 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // không đọc được, có số thoả, không nguồn → giữ.
       let comprMet = false, specFail = false, specBasis = null;
       if (hints.comprReq) {
-        const sdQ = sx?.compr && !COMPR_SAME.has(e.key) ? stdAll("compr").all.map(([, x]) => x) : null;
+        // Phiếu sau luật tờ hãng đúng mã (comprVotes); comprVerdictOf "not_met" = mọi số còn lại (tờ + chính NCC) ngoài yêu cầu.
+        const cvQ = comprVotes(), sdQ = cvQ.std;
         // Fact: số chữ số lẻ như nguồn viết (comprDecs); bản chuẩn gộp "17" / "17.0" làm một mục nên tính từ số (nghiêng về giữ dòng).
-        const fq = sdQ ? null : [...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])].filter((f) => f.key === "compr");
-        const xs = sdQ || fq.map((f) => comprFig(f.value));
+        const fq = sdQ ? null : cvQ.all.map(([f]) => f);
+        const xs = cvQ.all.map(([, x]) => x);
         const cv = STD.comprVerdictOf(xs, hints.comprReq, fq ? fq.map((f) => comprDecs(f.value)) : null);
-        if (cv === "not_met") { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(xs)].join(" / ")}${sdQ ? " (bản chuẩn)" : ""}, HSMT yêu cầu ${comprReqText(hints.comprReq)}`); }
+        if (cv === "not_met") { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(xs)].join(" / ")}${sdQ ? " (bản chuẩn)" : ""}, HSMT yêu cầu ${comprReqText(hints.comprReq)}${bySheet("compr")}`); }
         // Điểm cộng (diem-thong-so-chuan, Khoa 14/12/2026): mọi số nguồn thoả → +60; số thoả lẫn số không / không nguồn → cần xác nhận.
         else if (specPointsOn() && cv === "met") { comprMet = true; score += SW.POINTS.compression; why.push(`tỉ số nén ${[...new Set(xs)].join(" / ")}${sdQ ? " (bản chuẩn)" : ""} đạt HSMT ${comprReqText(hints.comprReq)}`); }
         else if (specPointsOn()) specAsk.push(cv === "none" ? "tỉ số nén" : "tỉ số nén (nguồn ghi khác nhau)");
