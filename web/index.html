@@ -461,7 +461,7 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
 /* Bộ lọc tab Động cơ (loc-dong-co, Khoa 14/12/2026): cùng lưới .gsfilt; ô tỉ số nén "từ – đến" + ô "chưa ghi" trong một khung .gspow. */
 .gsfilt>select[id^="cat"]{max-width:none!important}.lkcompr .lkdash{flex:none;color:var(--muted)}.lkcompr input[type=number]:disabled{opacity:.45}
 /* Không mất chữ (loc-dong-co-cs, Khoa 15/12/2026, thay lưới 8 cột "3 dòng" của 14/12): lưới cột bằng nhau cắt chữ của 115–185 lựa chọn mỗi bề rộng (đo trên dữ liệu thật: "Hãng: Chongqing Camel Power Machinery Co., Ltd" cần 353 px, cột 122 px). Nay hàng ô TỰ XUỐNG DÒNG: mỗi ô rộng đúng chữ đang có (ô chọn: fitSel theo lựa chọn đang chọn; khung .gspow: tổng các phần; ô số: tối thiểu đủ 6 ký tự như "1500.5" / "vd. 500" (field-sizing chỉ nới thêm ở trình duyệt hỗ trợ)), giãn cho kín dòng, không co nhỏ hơn chữ; không ô nào rộng quá dòng. Test: web/test/loc-dong-co-cs.spec.mjs (khong-cat-chu.mjs) ở 360 / 390 / 768 / 1024 / 1366 / 1920 px, sáng + tối. */
-.gsfilt.lkfilt{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.gsfilt.lkfilt>*{flex:1 0 auto;min-width:0;max-width:100%}.gsfilt.lkfilt>select{max-width:100%!important}.gsfilt.lkfilt>#catQ{flex:2 0 260px}.gsfilt.lkfilt>.gsinfo{flex:1 1 auto;flex-wrap:wrap}#catPowMiss{flex:1 1 240px;margin:0;padding:4px 8px;overflow-wrap:anywhere}
+.gsfilt.lkfilt{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.gsfilt.lkfilt>*{flex:1 0 auto;min-width:0;max-width:100%}.gsfilt.lkfilt>select{max-width:100%!important}.gsfilt.lkfilt>#catQ{flex:2 0 300px}.gsfilt.lkfilt>.gsinfo{flex:1 1 auto;flex-wrap:wrap}#catPowMiss{flex:1 1 240px;margin:0;padding:4px 8px;overflow-wrap:anywhere}
 .lkfilt .gspow input[type=number]{flex:1 0 auto!important;width:auto!important;min-width:66px;field-sizing:content}@media (min-width:641px){.lkfilt .gspow input[type=number]{flex:1 0 76px!important;width:76px!important;field-sizing:fixed}}
 /* Điện thoại: khung từ – đến (Tỉ số nén, Công suất động cơ) rộng hơn dòng → nhãn một dòng riêng, ô số + lựa chọn ở dòng dưới (xuống dòng tiếp nếu vẫn chưa vừa). */
 @media (max-width:640px){.gsfilt.lkfilt>#catQ{flex:1 1 100%}.gsfilt.lkfilt>select{flex:1 0 auto}.lkfilt .gspow input[type=number]{min-width:52px}
@@ -3828,13 +3828,21 @@ function fitSel(sel) {
   fitCtx.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
   const text = sel.selectedOptions[0]?.text || "", pad = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight) + 28;
   if (!lk) { sel.style.width = Math.ceil(fitCtx.measureText(text).width + pad) + "px"; return; }
-  // Chữ dài hơn cả dòng (điện thoại: "Chongqing Camel Power Machinery Co., Ltd (1)"): bớt cỡ chữ từng nấc tới 11 px cho vừa, không cắt.
+  // .lkfilt: đo ĐÚNG bề rộng trình duyệt cần (ô chọn ẩn cùng phông / lề, rộng tự nhiên, chỉ lựa chọn đang chọn) — ước bằng canvas hụt 2 px
+  // với phông của máy CI ("Briggs & Stratton (1)"). Chữ dài hơn cả dòng (điện thoại: "Chongqing Camel Power Machinery Co., Ltd (1)"):
+  // bớt cỡ chữ từng nấc tới 11 px cho vừa, không cắt.
   sel.style.fontSize = "";
-  const avail = sel.parentElement?.clientWidth || Infinity, base = parseFloat(getComputedStyle(sel).fontSize);
-  let px = base, w = fitCtx.measureText(text).width + pad;
-  while (w > avail && px > 11) { px -= 1; fitCtx.font = `${cs.fontWeight} ${px}px ${cs.fontFamily}`; w = fitCtx.measureText(text).width + pad; }
+  const probe = (fitSel.probe ||= Object.assign(document.createElement("select"), { tabIndex: -1, ariaHidden: "true" }));
+  if (!probe.isConnected) { probe.style.cssText = "position:absolute;left:-9999px;top:0;visibility:hidden;width:auto;min-width:0;max-width:none"; document.body.appendChild(probe); }
+  const c2 = getComputedStyle(sel);
+  for (const p of ["fontFamily", "fontWeight", "letterSpacing", "paddingLeft", "paddingRight", "borderLeftWidth", "borderRightWidth", "borderStyle", "boxSizing", "appearance", "backgroundImage", "backgroundPosition", "backgroundSize", "backgroundRepeat"]) probe.style[p] = c2[p];
+  probe.replaceChildren(new Option(text, ""));
+  const need = (px) => { probe.style.fontSize = px + "px"; return Math.ceil(probe.getBoundingClientRect().width) + 1; };
+  const avail = sel.parentElement?.clientWidth || Infinity, base = parseFloat(c2.fontSize);
+  let px = base, w = need(px);
+  while (w > avail && px > 11) { px -= 1; w = need(px); }
   if (px !== base) sel.style.fontSize = px + "px";
-  sel.style.setProperty("width", Math.ceil(w) + "px", "important");
+  sel.style.setProperty("width", w + "px", "important");
 }
 function bindFilt(id) {
   const b = $(`#${id}Tg`), box = $(`#${id}`);
