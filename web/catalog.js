@@ -295,7 +295,10 @@
     ["disp", "engine", "Dung tích xi lanh", /displace|swept|\bdisp\b|排量|排气量/i, null, /^\d+([.,]\d+)?\s*(l|ltr|litres?|cc|ml)?$|^\d+(\.\d+)?\s*(l|ltr|litres?|liters?)\s*[(（]\s*\d+(\.\d+)?\s*(in\.?\s*3|in³|cu\.?\s*in\.?)\s*[)）]$/i],
     // ^ second form (dung-tich-in3, Khoa duyệt 15/12/2026): litres with the cubic inches in brackets, "50.3 litre (3067 in.3)" (Cummins
     // sheets), "14 L (855 in³)" (genlitec), "8.8l (537 cu. in)" (fg-wilson); spec-norm reads the litres (litreIn3) when the two agree.
-    ["cyl", "engine", "Số xi lanh", /cylinder|^cyl|^cil|气缸|缸数/i, /air\s*flow/i, /^(\d{1,2}|\d{1,2}\s*[-–]?\s*(l|v|in\s*-?\s*line|cyl\w*)\b.*|\d{1,2}\s*缸.*|[lv]\s?-?\d{1,2}|in-?line.*|vertical.*|v-?type.*)$/i],
+    // "Valves per Cylinder | 4" (weichai-power n111 / n129, weichai-heavy-machinery n102 / n103: số xu páp mỗi xi lanh, sua-1748 C1,
+    // điều phối 15/12/2026) không phải số xi lanh: nhãn không có khoá (chưa có trường xu páp). "N° of Cylinders / Valves | 6 / 24"
+    // (Baudouin [1021], `cylValves`) vẫn là `cyl`.
+    ["cyl", "engine", "Số xi lanh", /cylinder|^cyl|^cil|气缸|缸数/i, /air\s*flow|valves?\s*(?:per|\/)\s*cylinders?/i,/^(\d{1,2}|\d{1,2}\s*[-–]?\s*(l|v|in\s*-?\s*line|cyl\w*)\b.*|\d{1,2}\s*缸.*|[lv]\s?-?\d{1,2}|in-?line.*|vertical.*|v-?type.*)$/i],
     // ^ "6 in line" / "6in line" (longkai, xinhengxin), "12缸V型水冷" (lees): a count before the layout (bo-doc-tieu-hao).
     ["compr", "engine", "Tỉ số nén", /compression|压缩比/i, null, /^(?!\d+\s+\.\d)(?:[\s\S]*\d\s*[:：]\s*1|\d+(\.\d+)?$)/],
     ["asp", "engine", "Nạp khí", /aspirat|intake|进气|吸气/i, null, /turbo|natural|aftercool|intercool|增压|自然|ta\b|na\b/i],
