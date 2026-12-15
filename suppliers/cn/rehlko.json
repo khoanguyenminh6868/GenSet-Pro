@@ -453,6 +453,17 @@
         "Alternator ref.                                       KH01483TO4D"
       ],
       "file": "sources/rehlko/2011.md"
+    },
+    {
+      "n": 1001,
+      "url": "https://resources.kohler.com/power/kohler/enginesUS/pdf/OM_KDI_1903_M_2504_M_EN.pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| Engine type | KDI 1903 M",
+        "| OIL CAPACITY (MAX level.) including | standard"
+      ],
+      "file": "sources/rehlko/1001.md"
     }
   ],
   "confidence": "medium",
@@ -561,6 +572,26 @@
         "Alternator                                                                                              400/230        3  50   352  440  635             320    400",
         "Engine ref.                                    P158LE *                       Min. oil pressure (bar)                                                  0,50",
         "Alternator ref.                                       KH01483TO4D"
+      ]
+    },
+    {
+      "n": 1001,
+      "title": "Datasheet: KDI 1903 M / KDI 2504 M – Engine specifications (Tab. 2.1)",
+      "header": [
+        "| Engine type | KDI 1903 M",
+        "| KDI | 2504",
+        "M"
+      ],
+      "rows": [
+        "| Cylinders | n. | 3 | 4",
+        "| Bore | mm | 88 | 88",
+        "| Stroke | mm | 102 | 102",
+        "| Displacement | cm 3 | 1861 | 2482",
+        "| MAX INCLINATION DURING OPERATION (even in | α | 30° max. 30 minutes",
+        "| combined) | α | 35° max. 1 minute",
+        "| OIL CAPACITY (MAX level.) including | standard",
+        "| L | 8.9 | 11.5",
+        "| oil filter | version"
       ]
     }
   ],

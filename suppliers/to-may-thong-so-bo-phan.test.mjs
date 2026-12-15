@@ -45,6 +45,8 @@ test("động cơ 4B3.9-G1 (LG22C): mọi mục của doc có trên khối, trư
   assert.equal(em([{ scale: null, level: "2", word: "Stage" }]).text, "Stage 2"); // lister-petter "Stage II"
   assert.ok(em([{ scale: null, level: "2", word: "Stage" }]).notes.includes("nguồn không ghi thang tiêu chuẩn"));
   assert.equal(em([{ scale: null, level: "2" }]).text, "2"); // mức trơn: không thêm chữ
+  // "Tier 4i" giữ chữ "i" như nguồn (us-gal-tier4i 15/12/2026; wiseke-taizhou n107 403D-11G, trước đây hiện "Tier 4").
+  assert.equal(em([{ scale: null, level: "4i", word: "Tier" }]).text, "Tier 4i");
   assert.equal(em([{ scale: null, level: "2", word: "Foo" }]).text, "2"); // chữ lạ: không hiện
   assert.equal(em([{ scale: "EPA Tier", level: "2" }, { scale: "EU Stage", level: "2" }]).text, "EPA Tier 2, EU Stage 2");
   assert.equal(TM.partTitle("engine", "4B3.9-G1", "Cummins"), "Thông số động cơ Cummins 4B3.9-G1");
