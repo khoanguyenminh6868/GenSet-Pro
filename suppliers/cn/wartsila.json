@@ -271,5 +271,11 @@
         "| 9L25DF | 2520 | 2419 | 2745 | 2635"
       ]
     }
+  ],
+  "marine": [
+    {
+      "n": 101,
+      "quote": "Fuel-efficient, emissions-compliant generating sets for all marine applications."
+    }
   ]
 }

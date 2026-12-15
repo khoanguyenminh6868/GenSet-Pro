@@ -1962,9 +1962,11 @@ const FUEL_DIESEL_H = /\bdi[ee]?zel\b|\bdiesel\b|\bdầu\s*(?:diesel|do)\b|độ
 // hồ sơ NCC) KHÔNG là ứng viên, TRỪ KHI HSMT ghi rõ tổ máy / động cơ là bản tàu. Nhận chữ HSMT theo NGỮ CẢNH tổ máy: "tàu" / "thủy" /
 // "hàng hải" / "marine" phải đứng ngay sau tên thiết bị ("máy phát điện thủy", "tổ hợp máy phát điện tàu thủy", "máy phát điện cho 22 tàu
 // cá", "động cơ diesel thuỷ", "tổ máy phát điện diesel hàng hải", "marine generator"); "thủy điện", "thủy tinh", "Vũng Tàu", "đăng kiểm"
-// (cả đầu máy xe lửa), "offshore" (giàn khoan, container DNV), "trên tàu" cách xa tên thiết bị không tính. Soát mọi gói nhận là tàu:
+// (cả đầu máy xe lửa), "offshore" (giàn khoan, container DNV), "trên tàu" cách xa tên thiết bị không tính. Soát #1779: thêm "tổ máy
+// phát điện chuyên dùng cho tàu thuỷ" và "sử dụng / lắp đặt / hoạt động trên tàu" (động từ dùng đứng ngay trước; "phục vụ máy nén khí
+// trên tàu" của gói nhiên liệu, "tàu hoả / tàu điện / tàu bay" không tính). Soát mọi gói nhận là tàu:
 // nghiem-thu/may-tau-phan-loai.md (nhánh dieu-phoi). Test suppliers/may-tau-phan-loai.test.mjs.
-const MARINE_HSMT = /(?:máy\s*phát(?:\s*điện)?|tổ\s*(?:hợp\s*)?máy(?:\s*phát(?:\s*điện)?)?|đầu\s*phát(?:\s*điện)?|động\s*cơ)(?:\s*diesel)?(?:\s*lai)?\s*(?:(?:cho|trên|của)\s*(?:các\s*)?(?:\d+\s*)?)?(?:tàu|thủy|thuỷ|hàng\s*hải)(?![\p{L}])(?!\s*(?:điện|tinh|lực|lợi|văn|sản|ngân))|\bmarine\s*(?:diesel\s*)?(?:generator|genset|generating|engine|auxiliary)/iu;
+const MARINE_HSMT = /(?:máy\s*phát(?:\s*điện)?|tổ\s*(?:hợp\s*)?máy(?:\s*phát(?:\s*điện)?)?|đầu\s*phát(?:\s*điện)?|động\s*cơ)(?:\s*diesel)?(?:\s*lai)?\s*(?:(?:chuyên\s*)?(?:dùng\s*|sử\s*dụng\s*|lắp\s*(?:đặt\s*)?)?(?:cho|trên|của)\s*(?:các\s*)?(?:\d+\s*)?)?(?:tàu|thủy|thuỷ|hàng\s*hải)(?![\p{L}])(?!\s*(?:điện|tinh|lực|lợi|văn|sản|ngân|hỏa|hoả|lửa|bay|cao\s*tốc))|(?:sử\s*dụng|dùng|lắp\s*đặt|lắp|đặt|hoạt\s*động)\s*(?:trên|cho|dưới)\s*(?:các\s*)?(?:\d+\s*)?tàu(?![\p{L}])(?!\s*(?:điện|hỏa|hoả|lửa|bay|cao\s*tốc))|\bmarine\s*(?:diesel\s*)?(?:generator|genset|generating|engine|auxiliary)/iu;
 export function marineOfHsmt(text) {
   const t = String(text || "").normalize("NFC"), m = t.match(MARINE_HSMT);
   if (!m) return null;
@@ -10711,9 +10713,11 @@ export function mergeFind(result, records, { cap, origin, max = 5 } = {}) {
 export const withFound = (suppliers, records) => [...suppliers.filter((s) => !records.some((r) => r.id === s.id)), ...records];
 // Bản chuẩn của bước đối chiếu cấu hình mới: quyết LẠI trên danh sách đã có NCC vừa thêm (A2, soát #1299), không dùng quyết định
 // của lượt Tìm NCC lập TRƯỚC khi agent thêm NCC (NCC mới chưa vào bản chuẩn → cổng báo "new" → đường cũ, K4). Cờ tắt: null như main.
-async function mergeFindIntoConfig(key, records, { cap, origin, suppliers = records }) {
+// bidName: tên gói, cho hintsOf của bước đối chiếu (máy tàu chỉ ghi ở tên gói, may-tau-phan-loai); không truyền thì đọc configreq.
+async function mergeFindIntoConfig(key, records, { cap, origin, suppliers = records, bidName }) {
   const prev = await doc("configmatch", key);
   if (!prev?.result) return null;
+  if (bidName == null) bidName = (await doc("configreq", key).catch(() => null))?.bidName || "";
   const whole = JSON.parse(JSON.stringify(prev.result));
   // A tender of several sizes: each size's suggestion with its own power (Gợi ý nhiều cỡ máy).
   const parts = whole.sizes ? whole.sizes.filter((x) => x.result).map((x) => ({ result: x.result, cap: x.cap, label: x.label, size: x })) : [{ result: whole, cap: Array.isArray(cap) ? null : cap }];
@@ -10739,7 +10743,7 @@ async function mergeFindIntoConfig(key, records, { cap, origin, suppliers = reco
       // chỉ vào log. Cờ tắt: stdRun null, không ghi gì.
       // S4: câu lý do của cổng ở kết quả đã lưu được thay bằng câu của quyết định này (gỡ câu "đường cũ" cũ khi nay dùng được bản chuẩn).
       if (stdRun) result.notes = SE.withGateNote(result.notes, stdRun.note);
-      out.checked = await checkNewConfigs(key, result, out.created.map((c) => c.rank), all, part.cap, part.size && whole.sizes.length > 1 ? { size: part.size, sizes: whole.sizes } : null, { stdRun, ctlRun }).catch((e) => ({ error: e.message }));
+      out.checked = await checkNewConfigs(key, result, out.created.map((c) => c.rank), all, part.cap, part.size && whole.sizes.length > 1 ? { size: part.size, sizes: whole.sizes } : null, { stdRun, ctlRun, bidName }).catch((e) => ({ error: e.message }));
       result.notes.push(out.checked.error ? `Chưa đối chiếu được cấu hình mới với HSMT: ${out.checked.error}` : `Đã đối chiếu ${out.checked.checked} cấu hình mới với ${result.requirements.length} yêu cầu của HSMT${out.checked.problems ? `, ${out.checked.problems} điểm chưa khớp nguồn` : ""}.`);
       // Read guard of the check run (catalog parts read whole, a run stopped half-way).
       for (const n of out.checked.readNotes || []) result.notes.push(`Đối chiếu cấu hình Tìm NCC: ${n}`);
@@ -10770,9 +10774,10 @@ export function findAfterRank(result, out, keyOf) {
 // (check-prompt.md) checks each against the requirements stored with the suggestion, reading only those
 // configurations and the figures of their models; check() verifies its answer as for Gợi ý.
 // io: { stdRun } = quyết định bản chuẩn của lượt (cùng quyết định với prep của lượt đó, mục 2 buoc-5-truoc-khi-bat; null / cờ tắt =
-// đường cũ như main), { hsmtTextOf, catalogMd } để test thay.
+// đường cũ như main), { hsmtTextOf, catalogMd } để test thay, { bidName } = tên gói cho hintsOf (HSMT tàu chỉ ghi ở tên gói vẫn nhận
+// là tàu, như prep; thiếu thì dòng tàu bị marineOff bỏ khỏi danh mục của bước này, soát #1779).
 export async function checkNewConfigs(key, result, ranks, suppliers, cap, sizing = null, io = {}) {
-  const { stdRun = null, ctlRun = null, hsmtTextOf: readHsmt = hsmtTextOf, catalogMd: catalogOf = catalogMd } = io;
+  const { stdRun = null, ctlRun = null, bidName = "", hsmtTextOf: readHsmt = hsmtTextOf, catalogMd: catalogOf = catalogMd } = io;
   const std = SE.stdEngineOn() && stdRun?.std ? stdRun.std : null;
   // Bản chuẩn BĐK (việc C bước 2): cùng tệp ctl-std.json như lượt Gợi ý, cho `check --dir .` của agent và mergeChecked.
   const ctlStd = SC.stdCtlOn() && ctlRun?.std ? ctlRun.std : null;
@@ -10785,7 +10790,7 @@ export async function checkNewConfigs(key, result, ranks, suppliers, cap, sizing
     const { text } = await readHsmt(key);
     fs.writeFileSync(path.join(dir, "hsmt.txt"), text, "utf8");
     const cat = CAT.build(suppliers), focus = new Set(mine.map((c) => CAT.keyOf(c.engine.model)));
-    const { md, ctlMd, shown } = catalogOf(cat, cap, hintsOf(text, result.extra || "", sizing), { suppliers, origin: "all", focus, ...(std ? { std } : {}) });
+    const { md, ctlMd, shown } = catalogOf(cat, cap, hintsOf(text, result.extra || "", sizing, bidName), { suppliers, origin: "all", focus, ...(std ? { std } : {}) });
     // Parts under the Read limit and the order to read them, as for Gợi ý (read guard 2026-11-12: this catalog.md was
     // written whole, 100–150 thousand characters, over the limit).
     const catFiles = writeForRead(dir, "catalog.md", md + "\n\n" + suppliersMd(suppliers.filter((s) => shown.has(s.id))));
@@ -11090,7 +11095,7 @@ async function find(req, suppliers) {
           body: `Nút Tìm NCC ở tab Cấu hình gợi ý gói ${key}: ${ENGINE[engine]} tìm trên internet nhà cung cấp phù hợp yêu cầu kỹ thuật${cap ? ` (${capStr(cap)})` : ""}. Bản ghi đã qua verify.mjs và đã đăng lên web.` });
         if (!added.some((a) => !a.error)) { tried.push({ engine: ENGINE[engine], error: "bản ghi không qua được verify.mjs của repo", dropped: added }); continue; }
         // Đối chiếu cấu hình mới quyết bản chuẩn LẠI trên danh sách có NCC vừa thêm (A2), không dùng stdRun của findPrep.
-        const merged = await mergeFindIntoConfig(key, records, { cap, origin, suppliers }).catch((e) => ({ error: e.message }));
+        const merged = await mergeFindIntoConfig(key, records, { cap, origin, suppliers, bidName: req.bidName || "" }).catch((e) => ({ error: e.message }));
         const configMerge = merged?.error ? `chưa bổ sung được vào cấu hình gợi ý: ${merged.error}` : mergeText(merged);
         await done({ result: { engine: ENGINE[engine], cap, ...(req.target ? { target: req.target } : {}), ...(extraOf(req) ? { extra: extraOf(req) } : {}), summary: info.summary || "", added: [...added, ...dropped], skipped: info.skipped || [], notes: info.notes || [], tried, configMerge } });
         console.log(`${key}: Tìm NCC (${ENGINE[engine]}) bổ sung ${added.filter((a) => !a.error).length} nhà cung cấp; cấu hình: ${configMerge}`);
@@ -11310,7 +11315,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === SCRIPT) {
     // The suppliers of the stored findmatch/<key>, read again from the web, merged into configmatch/<key>.
     const key = arg("key"), f = await doc("findmatch", key), ids = new Set((f?.result?.added || []).filter((a) => !a.error).map((a) => a.supplierId));
     const suppliers = (await allDocs("supplier")).map((d) => d.data), records = suppliers.filter((s) => ids.has(s.id));
-    const m = await mergeFindIntoConfig(key, records, { cap: f?.result?.cap, origin: (await doc("findreq", key))?.origin, suppliers });
+    const fr = await doc("findreq", key), m = await mergeFindIntoConfig(key, records, { cap: f?.result?.cap, origin: fr?.origin, suppliers, ...(fr?.bidName ? { bidName: fr.bidName } : {}) });
     if (f?.result) await post([{ coll: "findmatch", id: key, data: { ...f, result: { ...f.result, configMerge: mergeText(m) } } }]);
     console.log(`${key}: ${mergeText(m)}${m ? ` ${JSON.stringify(m)}` : ""}`);
   } else if (cmd === "restore-web") {

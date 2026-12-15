@@ -72,7 +72,9 @@ test("mọi mục marine[] của cn/: n có bảng hoặc nguồn, câu trích c
       for (const l of m.lines || []) assert.ok(S.specTables.some((t) => t.n === m.n && t.rows.includes(l)), `${S.id} n${m.n}: ${l}`);
     }
   }
-  assert.equal(k, 184);
+  // Soát #1779: + wartsila n101, tongchai-nantong n2001 / n2002, jichai n101 / n102; − rise-power n128 (đầu phát dùng chung, không bản tàu).
+  assert.equal(k, 188);
+  assert.ok(!load("rise-power").marine.some((m) => m.n === 128));
 });
 
 test("toàn bộ danh mục: số bản ghi tàu; không động cơ nào bị đổi khoá vì phân loại", () => {
@@ -80,7 +82,7 @@ test("toàn bộ danh mục: số bản ghi tàu; không động cơ nào bị �
   const all = fs.readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")));
   const b = C.build(all);
   const n = (list) => list.reduce((a, e) => a + e.uses.filter((u) => u.use === "marine").length, 0);
-  assert.equal(n(b.engines), 1364);
+  assert.equal(n(b.engines), 1422);
   assert.equal(n(b.alternators), 240);
   assert.equal(n(b.gensets), 0);
   // elitech n174: 3 dòng EPM…-M (Marine) chưa cho bản ghi nào (không mã động cơ); dòng khác của trang không là tàu.
@@ -92,10 +94,12 @@ test("marineOfHsmt: nhận máy tàu theo ngữ cảnh tổ máy; thủy điện
   const B = await import(pathToFileURL(path.join(ROOT, "config-bot.mjs")).href);
   for (const t of ["Mua sắm máy phát điện tàu thuỷ", "Gói thầu số 30: Mua sắm máy phát điện cho 22 tàu cá - 09", "Chủng loại máy: Máy phát điện thủy; xoay chiều, 3 pha",
     "Mua sắm động cơ diesel thuỷ đồng bộ hộp số", "Mua sắm các tổ máy phát điện diesel hàng hải", "Mua tổ hợp máy phát điện thủy", "Mua sắm các tổ hợp máy phát điện cho tàu thủy",
-    "Tổ máy phát điện tàu 1", "US EPA Marine Engine Standards", "marine generator set 100 kW"]) assert.ok(B.marineOfHsmt(t), t);
+    "Tổ máy phát điện tàu 1", "US EPA Marine Engine Standards", "marine generator set 100 kW",
+    "Loại tổ máy: Tổ máy phát điện chuyên dùng cho tàu thuỷ", "Có khả năng hoạt động bình thường khi rung lắc do sử dụng trên tàu ngoài biển"]) assert.ok(B.marineOfHsmt(t), t);
   for (const t of ["Cung cấp máy phát Diezel dự phòng 100kVA tại Đập tràn - Thủy điện Thượng Kon Tum", "tổ máy phát điện 3875KVA – Nhà máy thủy điện Nà Lơi",
     "máy phát điện thủy điện", "cách nhiệt: vải thủy tinh", "cách thành phố Vũng Tàu khoảng 250km", "giấy chứng nhận sản phẩm của tổ chức Đăng kiểm",
-    "Mua 1 máy phát điện 250 kVA (Offshore power generator 250 kVA)", "Cung cấp nhiên liệu chạy máy phát điện phục vụ máy nén khí trên tàu Dầu khí 108", "Máy phát điện 500 kVA"]) assert.equal(B.marineOfHsmt(t), null, t);
+    "Mua 1 máy phát điện 250 kVA (Offshore power generator 250 kVA)", "Cung cấp nhiên liệu chạy máy phát điện phục vụ máy nén khí trên tàu Dầu khí 108", "Máy phát điện 500 kVA",
+    "Máy phát điện dùng cho tàu hỏa", "lắp đặt trên tàu điện ngầm", "máy phát điện dùng cho thủy điện"]) assert.equal(B.marineOfHsmt(t), null, t);
   // hintsOf: chữ HSMT hoặc TÊN GÓI (tham số thứ 4).
   assert.ok(B.hintsOf("Công suất 100 kVA", "", null, "Mua sắm máy phát điện tàu thuỷ").marine);
   assert.equal(B.hintsOf("Công suất 100 kVA", "", null, "Mua sắm máy phát điện").marine, undefined);
@@ -117,4 +121,23 @@ test("candidates: dòng tàu ra khỏi ứng viên ở gói trên bờ, vào l�
   // walter n114 / n115 / n116 là trang tổ máy tàu (MARINE DIESEL GENSETS); trang khác của walter là máy phát điện.
   assert.ok(land.all.every((x) => x.u.use !== "marine"), "gói trên bờ: không dòng tàu nào là ứng viên");
   assert.ok(sea.all.some((x) => x.u.use === "marine" && x.u.n === 116), "gói tàu: dòng của walter n116 là ứng viên");
+});
+
+// Soát #1779 (lỗi chặn): Tìm NCC → checkNewConfigs dựng lại hintsOf; gói tàu chỉ ghi ở TÊN gói phải vẫn nhận là tàu ở bước này.
+test("checkNewConfigs: tên gói vào hintsOf (gói tàu chỉ ghi ở tên gói giữ dòng tàu); mọi lời gọi hintsOf của bot truyền tên gói", async () => {
+  const B = await import(pathToFileURL(path.join(ROOT, "config-bot.mjs")).href);
+  const result = { requirements: [{ item: "Công suất", requirement: "50 kW" }], configs: [{ rank: 1, engine: { model: "X" } }] };
+  const sups = ["walter-yangzhou"].map(load), seen = [];
+  const io = (bidName) => ({ ...(bidName == null ? {} : { bidName }), hsmtTextOf: async () => ({ text: "Chương V. Yêu cầu kỹ thuật\nMáy phát điện 50 kW, 380 V, 50 Hz" }),
+    catalogMd: (cat, cap, hints) => { seen.push(B.candidates(cat, cap, hints, { suppliers: sups, max: 200 }).all.some((x) => x.u.use === "marine" && x.u.n === 116)); throw new Error("dừng"); } });
+  for (const name of ["Mua sắm máy phát điện tàu thuỷ", "Mua sắm máy phát điện", undefined])
+    await assert.rejects(B.checkNewConfigs("IB0000000099", result, [1], sups, B.capacity(["50 kW"]), null, io(name)), /dừng/);
+  assert.deepEqual(seen, [true, false, false], "tên gói tàu → dòng walter n116 có trong danh mục đối chiếu; gói trên bờ / không tên → không");
+  const src = fs.readFileSync(path.join(ROOT, "config-bot.mjs"), "utf8");
+  const calls = src.split("\n").filter((l) => /\bhintsOf\(/.test(l) && !/function hintsOf\(/.test(l) && !/^\s*\/\//.test(l));
+  assert.ok(calls.length >= 2);
+  for (const l of calls) assert.match(l, /hintsOf\([^()]*(\([^()]*\)[^()]*)*,[^,]*bidName/, `hintsOf không nhận tên gói: ${l.trim().slice(0, 120)}`);
+  const m = src.slice(src.indexOf("async function mergeFindIntoConfig("), src.indexOf("export async function checkNewConfigs("));
+  assert.match(m, /doc\("configreq", key\)[^;]*bidName/, "mergeFindIntoConfig không được truyền tên gói thì đọc configreq");
+  assert.doesNotMatch(src.replace(/async function mergeFindIntoConfig\(/, ""), /mergeFindIntoConfig\(key, records, \{(?![^}]*bidName)[^}]*\}\)/, "mọi lời gọi mergeFindIntoConfig truyền tên gói");
 });
