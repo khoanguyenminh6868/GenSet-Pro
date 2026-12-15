@@ -82,8 +82,9 @@ for (const [name, patch, nCalls, nMeta] of [
     test("đường cũ dùng được, có dòng lý do quá hạn (riêng, không là 'không tải được' / 'không đọc được dấu')", async ({ page }) => {
       test.setTimeout(120000);
       await open(page);
-      await page.locator("#catSpec").selectOption({ index: 1 }); // bộ lọc Thông số vẫn chạy khi bản chuẩn quá hạn
-      await page.locator("#catSpec").selectOption({ index: 0 });
+      // Bộ lọc theo thông số vẫn chạy khi bản chuẩn quá hạn (tab Động cơ không còn ô "Thông số", dong-co-loc-gon: dùng ô Xi lanh).
+      await page.locator("#catCyl").selectOption({ index: 1 });
+      await page.locator("#catCyl").selectOption({ index: 0 });
       await oldPath(page, { note: TIMEOUT_NOTE });
       await notLoadNote(page);
       expect((await calls(page)).length).toBe(nCalls);

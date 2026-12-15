@@ -84,11 +84,24 @@ test("tờ long-gen / uleengen / mecca: tên tổ máy = tên in trên tờ, s�
   // "Stamford technology alternator …" (một dòng, hay "| STAMFORD" + "| TECHNOLOGY ALTERNATOR/ | 274C" hai dòng như UC100GFS) không
   // phải hãng Stamford (soát #1626); mã khung trơn không hãng ("274C", "184G", "274K") KHÔNG dựng bản ghi đầu phát (sua-ncc-1512 mục 3,
   // Khoa duyệt 15/12/2026). Bản ghi động cơ giữ, `other` trống. Leroy Somer TAL-A42-G (n1006, có hãng) vẫn dựng.
-  assert.deepEqual(uc.map((o) => `${o.kind} ${o.model} ${o.makes.map((m) => m.name).join("")}`), ["engine 6BT5.9-G2 Cummins"]);
+  // sua-nho-1512-3 mục 1 (Khoa 15/12/2026 "tìm cách đọc cho đúng"): ô đầu phát của tờ (số pha, IP, kích từ, ổn áp) nằm ở bản ghi đầu phát
+  // KHOÁ RIÊNG NCC (`keyScope: "supplier"`, khoá "uleengen|274C"), không ghép với "274C" của NCC khác.
+  assert.deepEqual(uc.map((o) => `${o.kind} ${o.model} ${o.makes.map((m) => m.name).join("")}`), ["engine 6BT5.9-G2 Cummins", "alternator 274C "]);
   assert.equal(uc[0].other, null);
   const ua = recsOf("uleengen").filter((o) => o.kind === "alternator");
-  assert.deepEqual(ua.map((o) => `${o.genset} ${o.model} ${o.makes.map((m) => m.name).join("")}`), ["UD50GFS TAL-A42-G Leroy-Somer"]);
+  assert.deepEqual(ua.map((o) => `${o.genset} ${o.model} ${o.makes.map((m) => m.name).join("")} ${o.keyScope || "-"}`),
+    ["UC100GFS 274C  supplier", "UP100GFS 274C  supplier", "UY30GFS 184G  supplier", "UD50GFS TAL-A42-G Leroy-Somer -", "UY200GFS 274K  supplier"]);
   for (const g of ["UC100GFS", "UP100GFS", "UY30GFS", "UY200GFS"]) assert.ok(recsOf("uleengen").some((o) => o.genset === g && o.kind === "engine" && o.other === null), g);
+  const cell = (g, k) => ua.find((o) => o.genset === g).specs.find((s) => s.key === k)?.value;
+  // (UY30GFS n1004: tờ gãy dòng "| Exciter Type | Brush" + "less, self-exciting"; ô đã lưu ghép lại theo
+  // sources/uleengen/1004.md, điều phối duyệt 15/12/2026, soát sua-nho-1512-3 C2)
+  assert.deepEqual(["UC100GFS", "UP100GFS", "UY30GFS", "UY200GFS"].map((g) => ["altPhase", "ip", "excit", "vreg"].map((k) => cell(g, k)).join(" / ")),
+    // (ô ổn áp in hai ký tự riêng PDF U+F0A3 U+F0B1 — "≤±" của phông Symbol — trước "1%": giữ như chữ tờ)
+    ["three / IP23 / Brush less, self-exciting / \uf0a3\uf0b11%", "three / IP23 / Brush less, self-exciting / \uf0a3\uf0b11%", "three / IP23 / Brush less, self-exciting / \uf0a3\uf0b11%", "three / IP22 / Brush less, self-exciting / \uf0a3\uf0b11%"]);
+  // khoá danh mục: riêng NCC, "274C" chung không có dòng tờ uleengen
+  const built = C.build([S.uleengen]);
+  assert.deepEqual(built.alternators.filter((e) => e.key.startsWith("uleengen|")).map((e) => `${e.key} ${e.uses.length}`).sort(), ["uleengen|184G 1", "uleengen|274C 2", "uleengen|274K 1"]);
+  assert.ok(!built.alternators.some((e) => ["274C", "184G", "274K"].includes(e.key) && e.uses.some((u) => C.isSheetNo(u.n))), "khoá chung không có dòng tờ");
   // Ô nén "17.5:1" của n1007 (YC6MK350L-D20) trái 16.8:1 của 5 NCC khác: bỏ theo `drop`; dòng vẫn trong rows. JE493DB-03 18.2:1 giữ.
   const ye = recsOf("uleengen").find((o) => o.genset === "UY200GFS" && o.kind === "engine");
   assert.equal(ye.model, "YC6MK350L-D20"); assert.ok(!ye.specs.some((s) => s.key === "compr"));

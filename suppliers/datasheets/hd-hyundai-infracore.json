@@ -211,5 +211,66 @@
    "| Lube oil capacity (l) | Max. 44 liters , Min. 20 liters",
    "| Cooling method | Fresh water forced circulation"
   ]
+ },
+ {
+  "n": 1013,
+  "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/d523dccf-76ae-42ac-b619-968fc95103bc",
+  "title": "Datasheet: DM03VP",
+  "from": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/d523dccf-76ae-42ac-b619-968fc95103bc",
+  "header": [],
+  "rows": [
+   "| • Engine type | 4-Cycle and 4-Cylinder Diesel",
+   "| • Aspiration | Turbocharged and air-to-air aftercooled",
+   "| • Bore x Stroke | 98 x 113 mm",
+   "| • Displacement | 3.409 liter",
+   "| • Compression ratio | 18.0 : 1",
+   "| • Dry weight | 518 kg (except for mounting brackets)",
+   "| • Cooling method | Fresh water forced circulation",
+   "| • Coolant capacity | 4.7 liters (engine only) / 12.1 liters",
+   "| • Governor | Controlled by ECU",
+   "| • Frequency regulation, steady state | ±0.5%",
+   "| • Oil pan capacity | Max. 12.6 liters, Min. 6.0 liters",
+   "| • Voltage regulator | Built-in type IC regulator"
+  ]
+ },
+ {
+  "n": 1013,
+  "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/d523dccf-76ae-42ac-b619-968fc95103bc",
+  "title": "Datasheet: DM03VP",
+  "from": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/d523dccf-76ae-42ac-b619-968fc95103bc",
+  "header": [
+   "| Frequency | rpm",
+   "| - | without Cooling",
+   "| fan (kWm) | - with Cooling fan (kWm)",
+   "| Standby | Prime"
+  ],
+  "rows": [
+   "| 50 | Hz | 1500 | 78.1 | 73.8 | 76.2 | 71.9",
+   "Stage V",
+   "| 60 | Hz | 1800 | 92.4 | 84.8 | 89.1 | 81.4",
+   "(DOC+SDPF+SCR)"
+  ]
+ },
+ {
+  "n": 1014,
+  "url": "https://www.hd-hyundaiengine.com/download/prmo/DP054C_DP086C%20leaflet.pdf",
+  "title": "HD Hyundai Infracore New DP054C / DP086C Series for Generator — Non-Tier Engine Lineup",
+  "from": "https://www.hd-hyundaiengine.com/download/prmo/DP054C_DP086C%20leaflet.pdf",
+  "header": [
+   "| Model | Gross Engine Output | Typical Generator Set Output",
+   "| 50Hz | 60Hz | 50Hz | 60Hz",
+   "| ESP | PRP | ESP | PRP | ESP | PRP | ESP | PRP",
+   "| kWm | kWm | kWm | kWm | kWe | kVA | kWe | kVA | kWe | kVA | kWe | kVA"
+  ],
+  "rows": [
+   "| DP054CA | 125 | 114 | 150 | 136 | 111 | 139 | 101 | 126 | 131 | 164 | 118 | 148",
+   "| DP054CB | 156 | 142 | 175 | 159 | 140 | 175 | 127 | 159 | 154 | 193 | 139 | 174",
+   "| DP054CC | 188 | 177 | 210 | 197 | 170 | 213 | 160 | 200 | 187 | 234 | 175 | 219",
+   "| DP086CA | 210 | 191 | 234 | 213 | 191 | 239 | 173 | 216 | 209 | 261 | 190 | 238",
+   "| DP086CB | 225 | 205 | 260 | 236 | 205 | 256 | 186 | 233 | 234 | 293 | 211 | 264",
+   "| DP086CC | 245 | 223 | 285 | 259 | 224 | 280 | 203 | 254 | 257 | 321 | 233 | 291",
+   "| DP086CD | 270 | 245 | 310 | 282 | 247 | 309 | 224 | 280 | 280 | 350 | 254 | 318",
+   "| DP086CE | 294 | 267 | 335 | 305 | 269 | 336 | 244 | 305 | 304 | 380 | 276 | 345"
+  ]
  }
 ]

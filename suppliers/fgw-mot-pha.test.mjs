@@ -49,3 +49,14 @@ test("tờ hệ số 1 không có trong bảng brochure: để trống; tiêu đ
   // P33-3 (ba pha, Marelli) không đổi.
   for (const u2 of usesOf(1016, "P33-3")) assert.equal(rowPhaseOf(u2), null);
 });
+
+// sua-nho-1512-3 mục 2 (Khoa 15/12/2026 "ghi luôn"): bản chuẩn genset.phases = 1 cho ĐÚNG 5 tờ, cùng danh sách FGW_ONE_PHASE; tờ khác
+// của fg-wilson không có số pha nào mới.
+test("bản chuẩn: genset.phases = 1 của 5 tờ một pha, raw = dòng tờ, không tờ nào khác", async () => {
+  const { standardOf } = await import("./spec-standard.mjs");
+  const doc = standardOf([S], { oneSource: [] }).find((d) => d.id === "genset:fg-wilson");
+  const ph = Object.entries(doc.models).filter(([, m]) => m.fields.phases).map(([k, m]) => [k, m.model, m.fields.phases]);
+  assert.deepEqual(ph.map(([k, model, xs]) => `${k} ${model} ${xs.map((x) => `${x.value}|${x.raw}|n${x.src.n}`).join(",")}`).sort(),
+    ["P263S P26-3S 1|Ratings at 1 power factor.|n1079", "P266S P26-6S 1|Ratings at 1 power factor.|n1014", "P403S P40-3S 1|Ratings at 1 power factor.|n1019",
+      "P404S@1103C33TG3 P40-4S 1|Ratings at 1 power factor.|n1080", "P505S P50-5S 1|Ratings at 1 power factor.|n1022"]);
+});
