@@ -1425,6 +1425,9 @@ export const phaseFits = (f, phase) => !f?.phase || (f.phase === 1 ? phase === 1
 // NEW_KEYS): KHÔNG vào fact của Gợi ý cấu hình (không loại, không chấm điểm: `candidates` cộng điểm theo SỐ khoá fact, không in cho agent).
 // Chỉ spec-standard.mjs xin chúng (`{ stdKeys: true }`, tờ hãng động cơ của makerSheetUses).
 export const STD_ONLY_KEYS = new Set(CAT.NEW_KEYS || []);
+// Lớp ổn tần ISO 8528-5 của động cơ (lop-g-dong-co): VÀO fact (luật ổn tần spec-wants fregNoteOf đọc ef) nhưng KHÔNG là thông số chấm
+// điểm: `candidates` bỏ khoá này khỏi `eKeys` (8 × số khoá fact), `catalogMd` không in cho agent. Ổn tần chưa chấm điểm (C2 / C3).
+export const GOV_CLASS_KEY = "govClass";
 export function modelFacts(cat, suppliers = [], { stdKeys = false } = {}) {
   suppliers = usableSuppliers(suppliers);
   const facts = new Map(), single = new Map(), roleOf = new Map((suppliers || []).map((s) => [s?.id, s?.role])), rowsMap = normRowsOf(suppliers);
@@ -1435,6 +1438,17 @@ export function modelFacts(cat, suppliers = [], { stdKeys = false } = {}) {
     if (!e || !isEngineMakerOf(e, s) || (t.header || []).flatMap((h) => CAT.cellsOf(h)).some((h) => { const k = CAT.keyOf(h); return k !== model && partKeys.has(k); })) return;
     const k = `engine:${model}`, had = new Set((facts.get(k) || []).filter((f) => f.supplierId === s.id && f.n === t.n).map((f) => f.key));
     for (const x of makerConstCells(t.rows)) if (!had.has(x.key)) { const f = { ...x, supplierId: s.id, n: t.n, text: x.line, sheet: true, makerConst: true }; NORM_CTX.set(f, { title: t.title || "", header: [], rows: [x.line] }); add(k, f); }
+    // Bảng có tiêu đề cột của trang sản phẩm hãng ("Product Specifications for 4016-61TRG"; vòng dòng bên dưới không chạy cho bảng này):
+    // câu lớp ổn tần ở dòng của bảng (govClassFact).
+    if ((t.header || []).length) for (const line of t.rows || []) { const f = govClassFact(s, t, line); if (f) { NORM_CTX.set(f, { title: t.title || "", header: [], rows: [line] }); add(k, { ...f, sheet: true }); } }
+  };
+  // Lớp ổn tần ISO 8528-5 của động cơ (lop-g-dong-co, Khoa duyệt 15/12/2026): CHỈ dòng câu mà CAT.govClassOf nhận ("Governing to ISO 8528-5
+  // class G2 with isochronous capability"), trên bảng của chính hãng động cơ (role engine_maker) có tiêu đề đúng một model. Câu này
+  // specKey đọc là `gov` (nhãn "Governing …"): dòng của nó KHÔNG vào khoá điều tốc (vòng dòng bên dưới bỏ qua). Fact chỉ để ghi chú ổn tần
+  // (spec-wants fregNoteOf); `candidates` không đếm khoá này vào điểm thông số (GOV_CLASS_KEY, eKeys).
+  const govClassFact = (s, t, line) => {
+    const g = s?.role === "engine_maker" ? CAT.govClassOf?.(line) : null;
+    return g ? { key: GOV_CLASS_KEY, label: "Lớp ổn tần ISO 8528-5 (điều tốc động cơ)", value: g.value, supplierId: s.id, n: t.n, line, text: line } : null;
   };
   // bang-ngang (điều phối 09/12/2026): bảng nhiều model của chính hãng động cơ (Yuchai ngang, Weichai dòng máy; CAT.makerAcrossFacts đọc,
   // mỗi số gắn đúng cột / hàng model). Chỉ model của danh mục mà hãng là NCC này (isEngineMakerOf). `line` = hàng nguồn chứa số; công
@@ -1484,6 +1498,12 @@ export function modelFacts(cat, suppliers = [], { stdKeys = false } = {}) {
       // Số pha của tờ đầu phát (sheetPhaseOf): mọi fact của tờ mang `phase`, nơi dùng lọc theo số pha tổ máy (phaseFits).
       const ph = kind === "alternator" ? sheetPhaseOf(s.id, t.n) : null;
       for (const line of t.rows) {
+        // Câu lớp ổn tần ISO 8528-5 (govClassFact): fact riêng, không đọc tiếp như dòng nhãn (specKey coi "Governing to …" là điều tốc).
+        if (CAT.govClassOf?.(line)) {
+          const g = kind === "engine" ? govClassFact(s, t, line) : null;
+          if (g) for (const m of covered) { const f = { ...g, ...(sheet ? { sheet: true } : {}) }; NORM_CTX.set(f, { title: t.title || "", header: t.header || [], rows: t.rows || [] }); add(`engine:${m}`, f); }
+          continue;
+        }
         // "| Cylinders 6", "| Bore & Stroke (mm) 149x177", "| Cylinders: 4": label and figure in one cell (series pages of a maker).
         let c = CAT.cellsOf(line);
         if (c.length === 1 && own === "engine") { const m = c[0].match(/^([^\d:：]{3,60}?)\s*[:：]?\s*(\d.*)$/); if (m) c = [m[1].trim(), m[2].trim()]; }
@@ -3067,7 +3087,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
   for (const e of cat.engines || []) {
     if (focus && !focus.has(e.key)) continue;
     const viaCn = origin === "cn" && CAT.originOf(e) === "other";
-    const ef = facts.get(`engine:${e.key}`) || [], eKeys = new Set(ef.map((f) => f.key));
+    const ef = facts.get(`engine:${e.key}`) || [], eKeys = new Set(ef.filter((f) => f.key !== GOV_CLASS_KEY).map((f) => f.key));
     // Số của bản chuẩn cho model này (null: không cờ / không doc; từng nhóm null: nhóm đó giữ đường cũ, Khoa 30/11/2026).
     const sx = std ? std.get(e.key) || null : null;
     // Số dùng cho luật loại: của khoá + số mượn từ khoá X ↔ X^ (twinFacts).
@@ -3984,7 +4004,7 @@ export function catalogMd(cat, cap, hints, opts = {}) {
   const oneOf = oneSourceOf(opts.oneSource ?? readOneSource(), new Set(models.map(({ kind, x }) => `${kind}:${x.key}`)), { facts, suppliers: opts.suppliers || [], sourcesDir: opts.sourcesDir });
   for (const { kind, x } of models) {
     // Tờ đầu phát theo số pha (phaseFits): HSMT nêu số pha thì bỏ fact của tờ khác số pha; chưa nêu thì fact tờ một pha ghi rõ.
-    const list = (facts.get(`${kind}:${x.key}`) || []).filter((f) => !f.phase || !hints.phase || phaseFits(f, hints.phase)), bad = factConflicts(list);
+    const list = (facts.get(`${kind}:${x.key}`) || []).filter((f) => f.key !== GOV_CLASS_KEY && (!f.phase || !hints.phase || phaseFits(f, hints.phase))), bad = factConflicts(list); // lớp ổn tần động cơ: không in cho agent (GOV_CLASS_KEY)
     out.push(`### ${kind === "engine" ? "Động cơ" : "Đầu phát"} ${x.model}${x.make ? ` — hãng: ${x.make}` : ""}`);
     if (!list.length) out.push("- (chưa có thông số nào có nguồn)");
     for (const key of [...new Set(list.map((f) => f.key))]) {

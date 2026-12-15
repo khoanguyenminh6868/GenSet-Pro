@@ -1699,7 +1699,8 @@
         "| Prime | 54.5 kWe 54.5 kWe",
         "| Standby | 60 kWe 60 kWe",
         "| Bore | 4.13 in 105 mm",
-        "| Displacement | 269 in³ 4.4 l"
+        "| Displacement | 269 in³ 4.4 l",
+        "Electronic governing (conforms to Class G3 ISO 8528-5)"
       ]
     },
     {
@@ -1714,7 +1715,8 @@
         "| Prime | 72.7-90.9 kWe 72.7-90.9 kWe",
         "| Standby | 80.0-100 kWe 80.0-100 kWe",
         "| Bore | 4.13 in 105 mm",
-        "| Displacement | 269 in³ 4.4 l"
+        "| Displacement | 269 in³ 4.4 l",
+        "Electronic governing (conforms to Class G3 ISO 8528-5)"
       ]
     },
     {
@@ -2602,7 +2604,8 @@
         "| Emissions | Fuel Optimised Fuel Optimised",
         "| Number of Cylinders | 16 Vee 16 Vee",
         "| Displacement | 3730 in³ 61.1 l",
-        "| Aspiration | Quad turbocharged and air-to-water charge cooled Quad turbocharged and air-to-water charge cooled"
+        "| Aspiration | Quad turbocharged and air-to-water charge cooled Quad turbocharged and air-to-water charge cooled",
+        "Governing to ISO 8528-5 class G2 with isochronous capability"
       ]
     },
     {
@@ -2618,7 +2621,8 @@
         "| Emissions | EU Stage V EU Stage V",
         "| Number of Cylinders | 6 vertical inline 6 vertical inline",
         "| Displacement | 1106 in³ 18.1 l",
-        "| Aspiration | Turbocharged aftercooled Turbocharged aftercooled"
+        "| Aspiration | Turbocharged aftercooled Turbocharged aftercooled",
+        "Governing to ISO 8528-5 class G2 with isochronous capability"
       ]
     },
     {
@@ -3589,6 +3593,7 @@
       "header": [],
       "rows": [
         "4012-46TAG2A",
+        "Governing to ISO 8528-5 class G2 with isochronous capability",
         "| Displacement | 45.842 litres",
         "| Total lubrication | 177.6 litres",
         "| Total coolant | capacity | 216 litres | 198 litres",
@@ -3618,6 +3623,7 @@
       "header": [],
       "rows": [
         "2806A-E18TAG2",
+        "Governing to ISO 8528-5 class G2 with isochronous capability",
         "| Bore and stroke | 145 mm x 183 mm",
         "| Total coolant capacity | 61 litres"
       ]
@@ -3638,6 +3644,7 @@
       "header": [],
       "rows": [
         "2506C-E15TAG2",
+        "Governing to ISO 8528-5 class G3 with isochronous capability",
         "| Cycle | 4 stroke",
         "| Cooling system | Water-cooled",
         "| Compression ratio | 16:1"
@@ -3676,6 +3683,7 @@
         "| Total lubricating capacity | 62 litres | 16.4 US gal",
         "| Cooling system | Water-cooled",
         "| Total coolant capacity | 61 litres | 16.1 US gal",
+        "Governing to ISO 8528-5 class G2 with isochronous capability",
         "| Weight | (dry) | 2050 kg | 4519 lb"
       ]
     },
@@ -3685,6 +3693,7 @@
       "header": [],
       "rows": [
         "2206A-E13TAG2",
+        "Governing to ISO 8528-5 class G2 with isochronous capability",
         "| Cooling system | Water-cooled",
         "| Compression ratio | 16.3:1",
         "| Total dry weight | 1478 kg"
@@ -3696,6 +3705,7 @@
       "header": [],
       "rows": [
         "2206A-E13TAG3",
+        "Governing to ISO 8528-5 class G2 with isochronous capability",
         "| Cooling system | Water-cooled",
         "| Compression ratio | 16.3:1"
       ]
@@ -3714,6 +3724,7 @@
         "| Total lubricating capacity | 62 litres | 16.4 US gal",
         "| Cooling system | Water-cooled",
         "| Total coolant capacity | 58 litres | 15.3 US gal",
+        "Governing to ISO 8528-5 class G3 with isochronous capability",
         "| Weight | (dry) | 1633 kg | 3600 lb"
       ]
     },
@@ -3792,6 +3803,7 @@
         "| Total lubricating capacity | 62 litres | 16.4 US gal",
         "| Cooling system | Water-cooled",
         "| Total coolant capacity | 58 litres | 15.3 US gal",
+        "Governing to ISO 8528-5 class G3 with isochronous capability",
         "| Weight | (dry) | 1633 kg | 3600 lb"
       ]
     },
@@ -3830,6 +3842,7 @@
         "| Total lubricating capacity | 62 litres | 16.4 US gal",
         "| Cooling system | Water-cooled",
         "| Total coolant capacity | 58 litres | 15.3 US gal",
+        "Governing to ISO 8528-5 class G3 with isochronous capability",
         "| Weight | (dry) | 1633 kg | 3600 lb",
         "| consumption | at | 1800"
       ]
@@ -3881,6 +3894,7 @@
         "| Total lubricating capacity | 67 litres | 17.7 US gal",
         "| Cooling system | Water-cooled",
         "| Total coolant capacity | 61 litres | 16.1 US gal",
+        "Governing to ISO 8528-5 class G2 with isochronous capability",
         "| Weight | (dry) | 2079kg | 4583 lb",
         "| consumption | at | 1500"
       ]
@@ -3899,6 +3913,7 @@
         "| Total lubricating capacity | 62 litres | 16.4 US gal",
         "| Cooling system | Water-cooled",
         "| Total coolant capacity | 58 litres | 15.3 US gal",
+        "Governing to ISO 8528-5 class G3 with isochronous capability",
         "| Weight | (dry) | 1633 kg | 3600 lb",
         "| consumption | at | 1800"
       ]
@@ -4001,6 +4016,7 @@
         "| Total lubricating capacity | 74 litres | 19.5 US gal",
         "| Cooling system | Water-cooled",
         "| Total coolant capacity | 56 litres | 14.8 US gal",
+        "Governing to ISO 8528-5 class G2 with isochronous capability",
         "| Weight | 2065 kg | 4552 lb",
         "| Weight | 263 kg | 580 lb",
         "| consumption | at | 1800",
@@ -4060,6 +4076,7 @@
         "| Total lubricating capacity | 40 litres | 10.5 US gal",
         "| Cooling system | Water-cooled",
         "| Total coolant capacity | 51.4 litres | 13.6 US gal",
+        "Governing to ISO 8528-5 class G2 with isochronous capability",
         "| Weight | (dry) | 1478 kg | 3258 lb",
         "| consumption at | 1800",
         "| consumption | at | 1800"
@@ -4093,6 +4110,7 @@
         "| Total lubricating capacity | 40 litres | 10.5 US gal",
         "| Cooling system | Water-cooled",
         "| Total coolant capacity | 51.4 litres | 13.6 US gal",
+        "Governing to ISO 8528-5 class G2 with isochronous capability",
         "| Weight | (dry) | 1478 kg | 3258 lb"
       ]
     },
@@ -4109,6 +4127,7 @@
         "| Total lubricating capacity | 62 litres | 16.4 US gal",
         "| Cooling system | Water-cooled",
         "| Total coolant capacity | 58 litres | 15.3 US gal",
+        "Governing to ISO 8528-5 class G3 with isochronous capability",
         "| Weight | (dry) | 1633 kg | 3600 lb",
         "| consumption at | 1500",
         "| consumption | at | 1500"
