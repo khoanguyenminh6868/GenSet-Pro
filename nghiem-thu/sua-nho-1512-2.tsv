@@ -56,3 +56,7 @@ IB2300165519#0	PR5 (dòng fg-wilson 1 pha bị loại ở gói 3 pha; vào / ra 
 IB2300165519#0	PR5 (dòng fg-wilson 1 pha bị loại ở gói 3 pha; vào / ra gián tiếp qua luật chia chỗ)	vào		177	fg-wilson|1103A33G1|FGL20050|P263SU
 IB2300165519#0	PR5 (dòng fg-wilson 1 pha bị loại ở gói 3 pha; vào / ra gián tiếp qua luật chia chỗ)	vào		173	acepow-fuan|YN27GBZ|BC184G||APYN25|25|28|3125|35|BC184G|YN27GBZ|30|33
 IB2300165519#0	PR5 (dòng fg-wilson 1 pha bị loại ở gói 3 pha; vào / ra gián tiếp qua luật chia chỗ)	vào		173	elitech-power|YN27GBZ||MODEL:EPS20YNA3SA|200KVA|1PHASE|50HZ|POWER(KVA)|200|ENGINEMODEL|YN27GBZ|PHASE|1PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTENDEDOPTIONAVAILABLE
+
+# PR 1 đo lại sau gộp main (main 21b9f249 ↔ 861c2ff2)
+IB2300390432#0	PR1 (dòng huayuan / keypower đổi)	ra	375		huayuan-weifang|6BT59G2M|||HY50MC|50|6BT59G2M|80|225|2380X600X960|1460
+IB2300390432#0	PR1 (dòng huayuan / keypower đổi)	vào		269	hengke-jiangsu|1103A33TG2||额定功率:50(KW)

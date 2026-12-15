@@ -30,3 +30,6 @@ XONG (trừ PR 4, chờ #1666) — sua-nho-1512-2, 15/12/2026 (Khoa duyệt 15/1
 
 ### PR 5 đo lại trên base mới (15/12)
 - main 21b9f249 ↔ 7bcadb46 (base #1737 đổi sang main sau squash #1713): 3 lượt đổi, cùng 3 lượt và cùng mọi dòng vào / ra như lượt trên e8a2f43c; `all` mất đúng 6 dòng fg-wilson 1 pha, 0 dòng thêm. SHA chốt PR 5: `7bcadb46361038f7f7ccf81967e3b34cecf5d484`, CI xanh.
+
+### PR 1 sau gộp main (15/12)
+- Gộp origin/main 21b9f249 vào #1730 (861c2ff2): xung đột chỉ ở suppliers/CLAUDE.md (main đổi thứ tự hai dòng koten-ocr-2 / lees a2 và sửa dòng lees) → lấy bản main, dòng koten = bản main + câu thêm của PR 1 (script kiểm đúng như vậy). Diff so main: đúng phần của PR 1. Top 30 so lượt main 21b9f249 (cùng bidhist): 1 lượt đổi, như lượt gộp PR 1 + PR 3 trước.
