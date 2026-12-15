@@ -21,7 +21,7 @@ test("senci: bảng lưu = bộ đọc đọc lại chữ PDF đã lưu; bảng 
   const { tables, missing } = read();
   assert.deepEqual(missing, []);
   assert.deepEqual(S.specTables.filter((t) => t.n === 5001).map((t) => [t.title, t.header, t.rows]), tables.map((t) => [t.title, t.header, t.rows]));
-  assert.deepEqual(tables.map((t) => t.rows.length), [22, 28, 25, 26, 25, 36]);
+  assert.deepEqual(tables.map((t) => t.rows.length), [22, 28, 25, 21, 25, 36]);
   assert.equal(S.specTables.filter((t) => t.n === 2001).length, 0);
   assert.ok(S.sources.find((s) => s.n === 2001) && S.sources.find((s) => s.n === 5001).url === S.sources.find((s) => s.n === 2001).url);
 });

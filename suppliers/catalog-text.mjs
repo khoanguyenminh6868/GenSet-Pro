@@ -79,7 +79,19 @@ export const CATALOG_TEXT = {
 // `productLines`, `controllers`).
 const SC_SHAPE = ["model", "model", "num", "num", "code", "any", "num", "dims", "num", "dims", "num"];
 const SC_HEADER = "| Model (Open Type) | ESP kW | PRP kW | Engine Model | Cyl | Displacement (L) | Open Type Dimension (mm) | Open Type Weight (Kg) | Soundproof Type Dimension (mm) | Soundproof Type Weight (Kg)";
-const sc = (label, freq, head, end) => ({ label, freq, start: head[0], head, header: SC_HEADER, shape: SC_SHAPE, power: [2, 3], kwOnly: true, above: [2, 3], keep: [0, 2, 3, 4, 5, 6, 7, 8, 9, 10], ...(end ? { end } : {}) });
+// WEICHAI 60Hz: five rows print the cylinder count of another engine (6M33… "8", 8M33… "12"), every other supplier writes 6 / 8 for
+// the same code (jet-power "6L" / "8L", uleengen, wiseke…, aosif): left out, listed (`drop`, the row as printed); no cell is changed.
+const SC_CYL = (row, cyl) => ({ line: row, why: `ô xi lanh "${cyl}" khác mọi NCC khác ghi cho cùng mã động cơ` });
+const SC_DROP = {
+  "WEICHAI 60Hz": [
+    SC_CYL("| SC718WCF | SC718WCE | 633 | 575 | 6M33D710E201 | 8 | 19.6 | 3800*1600*1900 | 6000 | 5300*2200*2300 | 7100", 8),
+    SC_CYL("| SC750WCF | SC750WCE | 660 | 600 | 6M33D740E311 | 8 | 19.6 | 3800*1600*1900 | 6200 | 5300*2200*2300 | 7300", 8),
+    SC_CYL("| SC800WCF | SC800WCE | 700 | 640 | 8M33D845E201 | 12 | 26.14 | 4300*1800*2000 | 6500 | 5500*2200*2400 | 7500", 12),
+    SC_CYL("| SC900WCF | SC900WCE | 800 | 720 | 8M33D909E201 | 12 | 26.14 | 4300*1800*2000 | 6200 | 5500*2200*2450 | 7600", 12),
+    SC_CYL("| SC1000WCF | SC1000WCE | 900 | 800 | 8M33D1012E311 | 12 | 26.14 | 4300*1800*2000 | 6350 | 5500*2200*2450 | 7800", 12),
+  ],
+};
+const sc = (label, freq, head, end) => ({ label, freq, start: head[0], head, header: SC_HEADER, shape: SC_SHAPE, power: [2, 3], kwOnly: true, above: [2, 3], keep: [0, 2, 3, 4, 5, 6, 7, 8, 9, 10], drop: SC_DROP[label] || [], ...(end ? { end } : {}) });
 CATALOG_TEXT.senci = [{
   file: "202504287584",
   model: /^SC\d+[A-Z]+$/,
