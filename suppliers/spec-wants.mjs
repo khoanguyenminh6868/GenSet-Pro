@@ -244,14 +244,14 @@ export function vregStateOf(want, row = [], facts = [], own = []) {
 // Ổn tần (C2 + C3): CHƯA chấm điểm, chỉ ghi "cần xác nhận" kèm căn cứ. Số của dòng / tờ tổ máy (ô `freg`, cấp `iso8528`) thắng; lớp G
 // của động cơ (ô điều tốc ghi "ISO 8528 … G2") chỉ dùng khi tổ máy không ghi, ghi rõ "năng lực điều tốc động cơ"; tổ máy và động cơ ghi
 // khác lớp → nêu cả hai. Không so số với HSMT: HSMT hay ghi lẫn độ sụt tần số (±5 %, droop) với dải ổn định β_f (±0,5 %).
-// row: ô của dòng ({ key: "freg" | "iso8528" | "gov", value }); ef: fact động cơ (ô `gov`). Chưa có bộ đọc lớp G của tờ hãng động cơ
-// (Perkins "Governing to ISO 8528-5 class G2", câu không phải ô): chỉ ô điều tốc có chữ "8528 … Gx" được dùng.
+// row: ô của dòng ({ key: "freg" | "iso8528" | "gov", value }); ef: fact động cơ (ô `gov`, và `govClass` = lớp ổn tần tờ hãng động cơ ghi
+// bằng câu "Governing to ISO 8528-5 class G2 with isochronous capability", CAT.govClassOf; lop-g-dong-co, Khoa duyệt 15/12/2026).
 const G_OF = (v) => { const m = String(v ?? "").match(/8528[^G\n]{0,30}\bG\s*([1-4])\b|^\s*G([1-4])\s*$/); return m ? `G${m[1] || m[2]}` : null; };
 export function fregNoteOf(want, row = [], ef = []) {
   const fr = [...new Set(row.filter((f) => f.key === "freg").map((f) => String(f.value).trim()))];
   // Lớp G ghi trong ô điều tốc (cả ô của dòng: "Electronic ( ISO 8528 Part1 Class G3)") là năng lực điều tốc của động cơ, không phải lớp tổ máy.
   const gRow = [...new Set(row.filter((f) => f.key === "iso8528").map((f) => G_OF(f.value)).filter(Boolean))];
-  const gEng = [...new Set([...row, ...(ef || [])].filter((f) => f.key === "gov").map((f) => G_OF(f.value)).filter(Boolean))];
+  const gEng = [...new Set([...row.filter((f) => f.key === "gov"), ...(ef || []).filter((f) => f.key === "gov" || f.key === "govClass")].map((f) => G_OF(f.value)).filter(Boolean))];
   const head = `ổn tần: HSMT ±${pctVi(want)}%, cần xác nhận (chưa chấm điểm)`;
   if (fr.length || gRow.length) {
     const said = [...(fr.length ? [fr.join(" / ")] : []), ...(gRow.length ? [`ISO 8528-5 ${gRow.join(" / ")}`] : [])].join(", ");
