@@ -4,5 +4,6 @@
 - PR 2 #1758 `feat/o-dinh-so`, đầu nhánh 97940f1ab62600c73d69ab8683cdea198ca5d3da. CI xanh, test vẫn 3 / 3 trên main mới. Hai ô 961500 / 8901500 đọc ĐÚNG qua POWER_CELL_FIX. Không đổi dữ liệu, chỉ thêm test chốt.
 - Báo cáo: `nghiem-thu/tach-dieu-kien.md` + `.tsv`, ảnh ở `nghiem-thu/tach-dieu-kien/`.
 - Câu chờ Khoa: `cau-hoi/tach-dieu-kien.md`, gồm C1 và C2, cả hai không chặn PR nào.
+- Không gửi được tin báo về điều phối: `send_message` từ phiên cloud này vào phiên trên máy Khoa bị từ chối (elevated_session_untrusted_device). Không lách; tệp này thay cho tin báo.
 - Bị chặn: `fdkenergy.com` bị chính sách mạng chặn (403 ở proxy), không đọc lại được PDF sống. Không lách; căn cứ dùng bản lưu `sources/`.
 - Xung đột khi gộp: #1750 sửa cùng dòng `mkVals` với PR 1 (cách gộp ghi ở body #1759).
