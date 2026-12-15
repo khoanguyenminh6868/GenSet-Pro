@@ -53,7 +53,9 @@ test.describe("gộp nhãn công suất (dữ liệu thật Perkins)", () => {
     const pow = dd(page, "Công suất động cơ");
     await expect(pow.locator(".mkval b")).toHaveText(["522 kWm", "540 kW", "565 kWm", "584 kW", "592 kWm", "618 kW", "652 kWm", "678 kW"]);
     await expect(pow.locator(".mkval").nth(6)).toContainText("cùng số, tờ hãng ghi: 652 kWm (dự phòng (standby), 1800 rpm, 60 Hz, công suất net); 652 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)");
-    await expect(pow.locator(".mkval").nth(1)).toContainText("điều kiện: liên tục (prime), 1500 rpm, công suất gross");
+    // Ô không gộp: điều kiện mỗi bộ một dòng như mọi ô (tach-dieu-kien, mkNote); ô gộp giữ ghi chú một dòng (Khoa 15/12/2026).
+    await expect(pow.locator(".mkval").nth(1).locator(".mkconds > div")).toHaveText(["liên tục (prime) · 1500 rpm · công suất gross"]);
+    await expect(pow.locator(".mkval").nth(6).locator(".mkconds")).toHaveCount(0);
     expect(await noCut(page)).toEqual([]);
   });
   test("5008C-E30TAG5: ghi chú gộp dài nhất (1053 kWm), 360 px không cắt chữ", async ({ page }) => {

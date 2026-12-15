@@ -304,6 +304,11 @@
       if (two && !V.includes("(") && Number(two[1]) >= 100) { r.unit = null; r.num = Number(two[1]); return miss(r, "unit"); }
       if (two) { r.unit = "L"; r.num = Number(two[1]); return r; }
     }
+    // Ô lít + số inch khối trong ngoặc (dung-tich-in3, Khoa duyệt 15/12/2026 câu C3 so-hang-tiep): "50.3 litre (3067 in.3)"
+    // (tờ Cummins), "14 L (855 in³)" (genlitec), "8.8l (537 cu. in)" (fg-wilson). Số lít như nguồn ghi, không quy đổi; số trong
+    // ngoặc là đơn vị phụ. Trước luật này "in.3" đọc ra số thứ ba, "in³" / "cu. in" của ô làm đơn vị thành in³: ô "ambiguous".
+    const li = litreIn3(V);
+    if (li) { r.unit = "L"; r.num = li.l; return r; }
     // "cm³" / "in³" thành "cm3" / "in3" sau NFKC: số mũ 3 không phải số thứ hai của ô (S8-1; 0 ô như vậy trong cn/ 22/11/2026).
     const f = figures(V.replace(/(cm|in|dm)\s*3(?![\d.,])/gi, "$1"));
     // Khoa's decision 14/11/2026 ("displacement nên default đơn vị là L hoặc cm³ (cc)"): the ONE exception to "never
@@ -351,6 +356,18 @@
   const IN3_U = String.raw`(?:cu\.?\s*in\.?|in3|cubic\s*inch(?:es)?)`, CC_U = String.raw`(?:cc|ccm|cm3|ml)`, FIG = String.raw`(\d+(?:\.\d+)?)`;
   const IN3_CC = new RegExp(String.raw`^${FIG}\s*${IN3_U}\s*[(（]\s*${FIG}\s*${CC_U}\s*[)）]$`, "i");
   const CC_IN3 = new RegExp(String.raw`^${FIG}\s*${CC_U}\s*[(（]\s*${FIG}\s*${IN3_U}\s*[)）]$`, "i");
+  // "a <lít> (b <in³>)", cả ô (sau NFKC "in³" là "in3") → { l: a, in3: b } khi hai số là CÙNG một thể tích: b in³ đổi bằng
+  // l_from_cuin lệch a không quá 2 % của a (nguồn làm tròn mỗi số riêng: "37.8 litre (2300 in.3)" = 37,69 L, "19L (1150 in³)" =
+  // 18,84 L, "8.8 litre (543 in.3)" = 8,90 L). Lệch hơn, không đủ dạng (đơn vị khác, ba số, ngoặc lạ) → null: ô đọc như trước.
+  // Đơn vị lít: l / lt / ltr / litre(s) / liter(s); inch khối: in.3, in3, in 3, cu. in(.), cu.in, cubic inch(es).
+  const LIT_IN3 = new RegExp(String.raw`^${FIG}\s*(?:l|lt|ltrs?|lit(?:re|er)s?)\.?\s*[(（]\s*${FIG}\s*(?:in\.?\s*3|cu\.?\s*in\.?|cubic\s*inch(?:es)?)\s*[)）]$`, "i");
+  function litreIn3(v) {
+    const m = v.match(LIT_IN3);
+    if (!m || !conv()) return null;
+    const c = conv().compute({ formula: "l_from_cuin", inputs: [{ name: "V_in3", value: +m[2] }] });
+    if (c.error || !(+m[1] > 0)) return null;
+    return Math.abs(c.value - +m[1]) <= 0.02 * +m[1] ? { l: +m[1], in3: +m[2] } : null;
+  }
   function sameVolume(v) {
     const m1 = v.match(IN3_CC), m2 = m1 ? null : v.match(CC_IN3);
     if ((!m1 && !m2) || !conv()) return null;
@@ -793,8 +810,10 @@
     for (const seg of V.split(/[/,;，]|\band\b/i)) {
       const q = QUAL.filter(([re]) => re.test(seg)).map(([, x]) => x);
       // Level tokens: "Tier 4 Final", "T3", "Stage IIIA", "国Ⅱ" (NFKC: 国II), "Euro 5", "IMO II", a bare "V".
+      // "Tier 4i" / "T4i" (us-gal-tier4i, điều phối 15/12/2026): chữ "i" viết liền là Interim như nguồn ghi → mức "4i" (trước đây
+      // token chỉ nhận "4" nên mất chữ "i"; levelOf vốn đọc "4I" thành "4i"). Chỉ "i" LIỀN số và hết từ: "Tier 3 i.e." / "4 in" không khớp.
       const toks = [];
-      for (const m of seg.matchAll(/(\bepa\b|\bus\b|\beu\b|\bcn\b|\bchina\b|tier|stage|\bt(?=\s*\d)|国|euro|imo)\s*(?:(stage|tier)\s*)?([ivx]+\s*[ab]?|[1-6]\s*(?:[ab]\b|f\b|final\b|interim\b)?|[一二三四五六])/gi)) {
+      for (const m of seg.matchAll(/(\bepa\b|\bus\b|\beu\b|\bcn\b|\bchina\b|tier|stage|\bt(?=\s*\d)|国|euro|imo)\s*(?:(stage|tier)\s*)?([ivx]+\s*[ab]?|[1-6](?:i\b|\s*(?:[ab]\b|f\b|final\b|interim\b))?|[一二三四五六])/gi)) {
         // R312: the scale word after a qualifier ("EPA Stage III") is kept too, so the conflict check below sees it.
         const lv = levelOf(m[3]); if (lv) toks.push({ word: m[1].toLowerCase(), inner: (m[2] || "").toLowerCase(), lv, text: m[0].trim() });
       }

@@ -212,6 +212,11 @@ test("khí thải tờ hãng: {thang, mức} → mã ô lọc bằng bảng tư�
   // C2 (loc-dong-co-tiep): bản chuẩn giữ chữ nguồn ở `word` → cùng mã với đường NCC (emisOf đọc chữ "Stage II" / "T3").
   assert.deepEqual(L.emisStdIds([{ scale: null, level: "2", word: "Stage" }]), L.emisOf({ label: "Emission", value: "Stage II" }));
   assert.deepEqual(L.emisStdIds([{ scale: null, level: "3", word: "Tier" }]), L.emisOf({ label: "Emission", value: "T3" }));
+  // "Tier 4i" (us-gal-tier4i 15/12/2026): đường NCC và bản chuẩn cùng mã "?tier|4i", nhãn "Tier 4 Interim"; trước đây ra "?tier|4".
+  assert.deepEqual(L.emisOf({ label: "Emission", value: "Tier 4i" }), ["?tier|4i"]); // wiseke-taizhou n107
+  assert.deepEqual(L.emisStdIds([{ scale: null, level: "4i", word: "Tier" }]), ["?tier|4i"]);
+  assert.equal(L.labelOf("emis", "?tier|4i"), "Tier 4 Interim (không rõ thang)");
+  assert.deepEqual(L.emisOf({ label: "Emissions", value: "U.S. EPA T4i Stationary & CARB" }), ["EPA Tier|4i"]); // aurora-generators n1002
   assert.deepEqual(L.emisStdIds([{ scale: null, level: "2", word: "Stage" }]), ["?stage|2"]);
   assert.equal(L.labelOf("emis", "?stage|2"), "Stage II (không rõ thang)");
   assert.deepEqual(L.emisStdIds([{ scale: null, level: "2", word: "Foo" }]), ["?|2"]); // chữ lạ: không đoán
@@ -225,4 +230,20 @@ test("khí thải tờ hãng: {thang, mức} → mã ô lọc bằng bảng tư�
   assert.deepEqual(L.withMakers({}, [], new Set(["h"]), more).emis, ["EPA Tier|2"]);
   // makerKeys không có emission → không đổi.
   assert.equal(L.withMakers({}, [], new Set(["h"]), { ...more, keys: new Set() }).emis, undefined);
+});
+
+test("làm mát / nạp khí / khởi động / điều tốc theo tờ hãng khi không NCC nào ghi nhóm (C3, chữ tờ thật của Lister Petter / Perkins)", () => {
+  const sheet = { cooling: [{ value: "Liquid", ids: ["lister-petter"] }], starting: [{ value: "Hand (electric)", ids: ["lister-petter"] }],
+    aspiration: [{ value: "Turbo & Air to Air Intercooler", ids: ["lister-petter"] }], governor: [{ value: "Electronic Governor", ids: ["lister-petter"] }] };
+  const mk = new Set(["lister-petter"]), more = { keys: new Set(["cooling", "start", "asp", "gov"]), sheet };
+  const k = L.withMakers({ cyl: [6] }, [], mk, more);
+  assert.deepEqual([k.cool, k.start, k.asp, k.gov, k.cyl], [["water"], ["e"], ["turbo_aftercooled"], ["elec"], [6]]);
+  // Cùng mã với đường NCC đọc chữ đó.
+  assert.deepEqual(k.cool, L.coolOf("Liquid"));
+  // makerKeys không có khoá / mục không phải của NCC hãng → không đổi.
+  assert.equal(L.withMakers({}, [], mk, { ...more, keys: new Set(["gov"]) }).cool, undefined);
+  assert.equal(L.withMakers({}, [], new Set(["x"]), more).cool, undefined);
+  // Có nhóm NCC (giá trị của NCC khác, không phải hãng): như cũ — lấy chữ của tờ cho nhóm đó.
+  const g = { key: "cooling", values: [{ value: "Air cooled", label: "Cooling", suppliers: ["a"] }] };
+  assert.deepEqual(L.withMakers({ cool: ["air"] }, [g], mk, more).cool, ["water"]);
 });

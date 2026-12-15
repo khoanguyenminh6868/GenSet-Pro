@@ -11,7 +11,7 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { sourceRatings, modelFacts, isEngineMakerOf, geoRows, engineDispVoters, rowsMapOf, titleModelKeys, RATED_KEY, ratingsFor } from "./config-bot.mjs";
+import { sourceRatings, modelFacts, isEngineMakerOf, geoRows, engineDispVoters, rowsMapOf, titleModelKeys, RATED_KEY, ratingsFor, fgwOnePhase } from "./config-bot.mjs";
 import { ONE_SOURCE_FILE, readOneSource, oneSourcePick } from "./one-source-rules.mjs";
 import { controllerFeatures, ctlFeatureFields } from "./controllers-features.mjs";
 import { manualIndex, manualFields } from "./ctl-manual.mjs";
@@ -792,9 +792,9 @@ export function makerExtUses(facts, byId, uses = [], key = null) {
 export const SOURCE_ROW_KEYS = new Set(["cyl", "disp", "oil", "coolant", "elecv", "fuelsys", "chargeA"]);
 const SOURCE_ROW_OK = {
   cyl: (v) => /^\d{1,2}\s+(?:vertical\s+)?(?:in-?line|vee)$/i.test(v) || /^\d{1,2}\/\d{2}°\s*V$/i.test(v),
-  // "50.3 litre (3067 in.3)" (Cummins) KHÔNG đọc: spec-norm đọc "in.3" thành số 3 (ba số, "ambiguous"); dung tích là trường Gợi ý dùng,
-  // không sửa bộ đọc chung ở đây.
-  disp: (v) => /^\d+(?:\.\d+)?\s*(?:litres?|liters?)?(?:\s*\(\d+(?:\.\d+)?\))?$/i.test(v),
+  // "50.3 litre (3067 in.3)" (Cummins; dung-tich-in3 C2, điều phối 15/12/2026): nhận, spec-norm (litreIn3) đọc số lít khi số in³ đổi ra
+  // khớp ≤ 2 %; ô có "in.3" mà spec-norm không ra số ("6.69 litre (275 in.3)" của QSB7-G5: 275 in³ = 4,51 L) thì KHÔNG thêm mục (dưới).
+  disp: (v) => /^\d+(?:\.\d+)?\s*(?:litres?|liters?)?(?:\s*\(\d+(?:\.\d+)?(?:\s*in\.3)?\))?$/i.test(v),
   oil: (v) => /^\d+(?:\.\d+)?\s*(?:litres?|liters?|l)$/i.test(v),
   coolant: (v) => /^\d+(?:\.\d+)?\s*(?:litres?|liters?|l)$/i.test(v),
   elecv: (v) => /^(?:12|24)\s*-?\s*volts?(?:,\s*negative\s+ground)?$/i.test(v),
@@ -849,6 +849,7 @@ export function makerSourceUses(entries = [], uses = [], key = null, textOf = nu
       if (!k || !SOURCE_ROW_KEYS.has(k) || CAT.SPEC[k]?.scope !== "engine") return;
       const v = String(c[1]).trim();
       if (!SOURCE_ROW_OK[k](v)) return;
+      if (k === "disp" && /in\.3/i.test(v) && SN.normalize({ key: "disp", label, value: v }, { rows: [l] })?.num == null) return;
       put(k, label, v, l, rule);
     });
     lines.forEach((l, i) => {
@@ -1301,6 +1302,9 @@ export function markCopies(fields, votersOf) {
 // opts.oneSource: the bản ghi of one-source.json (default: read the file); opts.oneSourceReport: an object filled with
 // { records, used, skipped } (see oneSourcePick); opts.facts: modelFacts for the maker-sheet rule (default: computed);
 // opts.ratingsReport: an object filled with { copyDrop: [dòng], roundDrop: [dòng] } of every alternator doc (see ratingRows).
+// genset.phases = 1 theo ngoại lệ tường minh (sua-nho-1512-3 mục 2, Khoa 15/12/2026): MỘT danh sách cho cả bot và bản chuẩn,
+// FGW_ONE_PHASE của config-bot.mjs (rowPhaseOf đã dùng). Thêm tờ thì thêm ở đó, kèm căn cứ.
+export const STD_PHASE_ONE = (u) => fgwOnePhase(u);
 export function standardOf(suppliers, opts = {}) {
   const rReport = opts.ratingsReport ? Object.assign(opts.ratingsReport, { copyDrop: [], roundDrop: [], conflicts: [] }) : null;
   const list = (suppliers || []).filter((s) => s && s.status !== "incomplete").slice().sort((a, b) => cmp(a.id, b.id));
@@ -1426,6 +1430,13 @@ export function standardOf(suppliers, opts = {}) {
     if (!sets.has(k)) sets.set(k, { supplierId: u.supplierId, key, model: name, bag: new Bag() });
     const { bag } = sets.get(k);
     addSpecs(bag, "genset", u, rowsOf(u), audit, { key: k });
+    // Số pha 1 của 5 tờ fg-wilson (sua-nho-1512-3 mục 2, Khoa 15/12/2026 "ghi luôn"): NGOẠI LỆ TƯỜNG MINH, danh sách FGW_ONE_PHASE của
+    // config-bot.mjs (tờ n1079 P26-3S, n1080 P40-4S, n1014 P26-6S, n1019 P40-3S, n1022 P50-5S; căn cứ brochure FG Wilson 24–220 kVA
+    // [fg-wilson 7001] "The Leroy Somer alternator is available as standard on single phase models" + bảng brochure + tờ hệ số 1 chỉ có
+    // số ở 220 / 230 / 240 V). Chỉ khi tờ còn y tiêu đề + dòng "Ratings at 1 power factor." (raw); tờ không ghi chữ pha, không suy từ
+    // điện áp cho tờ khác.
+    const ph1 = STD_PHASE_ONE(u);
+    if (ph1) bag.add("phases", { value: 1, unit: null, cond: null, missing: [], raw: ph1.text }, srcOf(u));
     for (const [rating, p] of Object.entries(u.power || {})) {
       // cong-suat-ghi-sai (Khoa 14/12/2026): mức có ô sửa theo `fixpower` mang `fixed` (ô, số nguồn, số sửa, ai duyệt); `raw` là ô
       // nguồn của số cũ, không phải số đã sửa.
