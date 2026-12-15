@@ -17,7 +17,7 @@
 
   const conv = () => root.GenbidConversions;
   const KEYS = ["fuel", "fuel75", "fuel50", "noise", "dims", "weight", "disp", "bore", "cyl", "compr", "speed", "voltage", "phase", "pf", "tank", "engPower", "emission", "poles", "wires", "bearing", "overspeed", "airflow", "elecv", "altitude", "altPhase",
-    "exhTemp", "exhFlow", "backPress", "intakeAir", "coolAir", "starterKw", "chargeA", "vAdjust"];
+    "exhTemp", "exhFlow", "backPress", "intakeAir", "coolAir", "starterKw", "chargeA", "vAdjust", "coolant", "oil"];
 
   // ---- text helpers ----
   // NFKC: chữ toàn khổ （）：, số La Mã Ⅱ → II, ³ → 3. Chỉ dùng cho bản làm việc, `raw` giữ nguyên văn.
@@ -33,6 +33,8 @@
     if (/,/.test(t) && /\./.test(t)) t = t.replace(/,/g, "");
     // "0,667": a leading 0 is never a group of thousands, so the comma is a decimal one (notation, not size).
     else if (/^0,\d+$/.test(t)) t = t.replace(",", ".");
+    // "dec" (catalog.js DEC_COMMA_PAGES: a page that writes EVERY decimal with a comma, listed by NCC + n): "30,561" is 30.561.
+    else if (DEC_COMMA === "dec" && /^\d{1,3},\d{3}$/.test(t)) t = t.replace(",", ".");
     else if (/^\d{1,3}(,\d{3})+$/.test(t)) { if (DEC_COMMA) return { amb: true }; t = t.replace(/,/g, ""); }
     t = t.replace(/[,·]/g, ".");
     if (!/^\d+(\.\d+)?$/.test(t)) return { amb: true };
@@ -419,6 +421,15 @@
 
   function compr(spec, ctx, r) {
     const V = nf(spec.value);
+    // "16.8±1:1" (voltgent n1560–1563; sua-ncc-1512 PR D, Khoa duyệt 15/12/2026): the ratio is the figure before "±", the tolerance
+    // after it is kept as written (cond.pm / cond.tol); the "1" of "±1:1" is not the ratio.
+    const pmM = V.match(/^\s*(\d+(?:[.,·]\d+)?)\s*±\s*(\d+(?:[.,·]\d+)?)\s*:\s*1\s*$/);
+    if (pmM) {
+      const n = numOf(pmM[1]), t = numOf(pmM[2]);
+      if (n.amb || t.amb) return miss(r, "number");
+      r.num = n.n; r.cond.pm = true; r.cond.tol = t.n;
+      return r;
+    }
     const m = V.match(/(\d+(?:[.,·]\d+)?)\s*:\s*1\b/) || V.match(/^\s*(\d+(?:[.,·]\d+)?)\s*$/);
     if (!m) return miss(r, "value");
     const n = numOf(m[1]); if (n.amb) return miss(r, "number");
@@ -635,7 +646,9 @@
   // volts. The unit is read only when the cell, label or header writes it ("V" / "VDC" / "volt"); a bare figure is kept with missing "unit".
   function elecv(spec, ctx, r) {
     const L = nf(spec.label), V = nf(spec.value), H = ctx.hUnit || "";
-    const m = V.match(/^(?:v?dc\s*)?(\d{1,2}(?:\.\d)?)\s*(?:v\s*dc|vdc|volts?|v)?(?:\s*dc)?$/i);
+    // "24-volt, negative ground" / "12 volt, negative ground" (tờ Cummins, so-hang-tiep A): chữ "volt" sau gạch nối, và câu cực âm nối
+    // mát (không phải số) sau dấu phẩy.
+    const m = V.match(/^(?:v?dc\s*)?(\d{1,2}(?:\.\d)?)\s*(?:-\s*volts?|v\s*dc|vdc|volts?|v)?(?:\s*dc)?(?:\s*,\s*negative\s+ground)?$/i);
     if (!m) return miss(r, "value");
     r.num = Number(m[1]);
     r.unit = /\d\s*(?:v|volts?)\b|\bv\s*dc|\bvdc|\bdc\s*\d|volt/i.test(V) || /\(\s*v\s*\)|\bvdc\b|volt|\bv\b|伏/i.test(L + " " + H) ? "VDC" : null;
@@ -822,8 +835,29 @@
     weight: [/weigh|重量|毛重|净重|^kgs?$/i, /kg/i, COMP.kg], disp: [/displace|排量|swept/i, /^\W*(l|cc)\W*$/i, COMP.L], tank: [/tank|油箱/i, /^\W*(l|lt|ltr)\W*$/i, COMP.L],
     speed: [/speed|转速/i, /rpm|r\/min/i, COMP.rpm], bore: [/bore|缸径/i, /mm/i, COMP.mm] };
 
+  // Dung tích nước làm mát / dầu bôi trơn (so-hang-tiep D, điều phối 15/12/2026): một số, đơn vị lít như nguồn ghi.
+  //   "10.2 litres", "10.2 L", "10.2L", "12 lt", "16 liters", "18 升" → số + "L" (cùng đơn vị, chỉ đổi cách viết; không quy đổi).
+  //   Ô chỉ có số ("152.0") mà NHÃN ghi đơn vị lít ("Coolant capacity (l)", "Oil capacity, litres", "机油容量(L)") hay tiêu đề cột ghi
+  //   "L" → số + "L" lấy từ nhãn. Ô chỉ có số, không đâu ghi đơn vị → số, missing "unit" (như trước).
+  //   Mọi cách viết khác (gallon, quart, khoảng "18-20 L", "Max. 35 liters , Min. 18", hai số, phẩy mơ hồ) → missing "value": bản chuẩn
+  //   giữ NGUYÊN VĂN ô như trước (spec-standard.mjs CAPACITY_TEXT), không đoán.
+  const LIT_UNIT = "(?:l|lt|ltr|ltrs|litres?|liters?|升)";
+  function capacity(spec, ctx, r) {
+    const L = nf(spec.label), V = nf(spec.value), H = ctx.hUnit || "";
+    const one = V.match(new RegExp(`^(\\d+(?:[.,]\\d+)?)\\s*${LIT_UNIT}\\.?$`, "i"));
+    const bare = V.match(/^(\d+(?:[.,]\d+)?)$/);
+    const m = one || bare;
+    if (!m) return miss(r, "value");
+    const n = numOf(m[1]);
+    if (n.amb) return miss(r, "value");
+    r.num = n.n;
+    r.unit = one || new RegExp(`\\(\\s*${LIT_UNIT}\\s*\\)|[,，]\\s*${LIT_UNIT}\\s*$|\\b(?:litres?|liters?)\\b|升`, "i").test(L) || /^\W*(l|lt|ltr|litres?|liters?)\W*$/i.test(H) ? "L" : null;
+    if (!r.unit) miss(r, "unit");
+    return r;
+  }
+
   const BY_KEY = { fuel, fuel75: fuel, fuel50: fuel, noise, dims, weight, disp, bore, cyl, compr, speed, voltage, phase, pf, tank, engPower, emission, poles: count, wires: count, bearing, overspeed, airflow, elecv, altitude, altPhase: phase,
-    exhTemp: figure, exhFlow: figure, backPress: figure, intakeAir: figure, coolAir: figure, starterKw: figure, chargeA: figure, vAdjust: figure };
+    exhTemp: figure, exhFlow: figure, backPress: figure, intakeAir: figure, coolAir: figure, starterKw: figure, chargeA: figure, vAdjust: figure, coolant: capacity, oil: capacity };
 
   // One spec { key, label, value } with its table's context { title, header } → the normalized form, or null for a
   // key this layer does not normalize.
@@ -836,7 +870,7 @@
     const c = { title: nf(ctx.title || ""), headerText: nf(header.join(" ")), header, hUnit: hu || spec.unitCell || null };
     const r = base(spec);
     if (hu) r.cond.headerUnit = hu; else if (spec.unitCell) r.cond.unitCell = spec.unitCell;
-    DEC_COMMA = ctx.decimalComma != null ? !!ctx.decimalComma : !!decimalCommaEvidence(ctx.rows);
+    DEC_COMMA = spec.decimalComma ? "dec" : ctx.decimalComma != null ? !!ctx.decimalComma : !!decimalCommaEvidence(ctx.rows);
     try { BY_KEY[spec.key](spec, c, r); } finally { DEC_COMMA = false; }
     // catalog.js ROW_EXCEPTIONS `unsurespec` (gia-tri-sai, Khoa 24/11/2026): the source does not say whose figure this is
     // (googol "Weight (kg)": engine or set). The figure is read as written, but missing "confirm": nothing compares with it.

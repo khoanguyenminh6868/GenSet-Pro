@@ -473,7 +473,7 @@ async function fetchFiles(page, req) {
     const got = fs.existsSync(kdir) ? fs.readdirSync(kdir).filter((f) => !/^manifest\.csv$|\.part$/.test(f)).length : 0;
     settle(!code);
     if (code && req.fresh) req.retry = true;
-    return `${tag}: ${got}/${r.files.length} tệp${code ? " (đăng tệp bị lỗi)" : ""}`;
+    return `${tag}: ${got}/${r.files.length} tệp${code ? " (đăng tệp bị lỗi)" : ""}${r.warning ? ` (CẢNH BÁO: ${r.warning})` : ""}`;
   } catch (e) {
     if (e instanceof Captcha) { settle(false); throw e; }
     fail("Không mở được trang gói thầu trên muasamcong.");

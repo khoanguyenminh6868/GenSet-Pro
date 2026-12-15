@@ -14,7 +14,8 @@ const load = (id) => JSON.parse(fs.readFileSync(path.join(ROOT, "cn", `${id}.jso
 
 test("Ratings Book n2001: mỗi bảng một cuộn dây, đọc từ hàng 'Winding' ở mọi cách dàn trang", () => {
   const r = stamfordBookRatings(src("stamford-avk-china", 2001));
-  assert.equal(r.length, 4568); // số dòng không đổi so với trước khi đọc cuộn dây
+  const lv = r.filter((x) => /^LVSI804/.test(x.model));
+  assert.deepEqual([r.length - lv.length, lv.length], [4568, 235]); // số dòng cũ không đổi; 235 dòng "P80 LVSI804…" đọc thêm (agy-nap-con-lai 15/12/2026)
   assert.equal(r.filter((x) => x.winding == null).length, 0);
   const at = (model, hz, volt, rise, w) => r.filter((x) => x.model === model && x.hz === hz && x.volt === volt && x.rise === rise && (w === undefined || x.winding === w));
   // HCI444C 60 Hz 380 V 105/40: hai bảng, hai cuộn dây (điều tra L3 nhóm A).

@@ -74,7 +74,7 @@ export default function App() {
     let m; try { m = JSON.parse(e.nativeEvent.data); } catch { return; }
     if (m.type === "file") run(m.name, (p) => download(m, p));
     else if (m.type === "blob") run(m.name, () => saveBase64(m.name, m.base64));
-    else if (m.type === "list") { clearTimeout(wait.current); setTender({ notifyNo: m.notifyNo, files: m.files || [], error: m.error }); }
+    else if (m.type === "list") { clearTimeout(wait.current); setTender({ notifyNo: m.notifyNo, files: m.files || [], error: m.error, warning: m.warning }); }
     else if (m.type === "error") Alert.alert("Không tải được tệp", [m.name, m.message].filter(Boolean).join("\n"));
     else if (m.type === "unsupported" && !warned.current) {
       warned.current = true;
@@ -85,7 +85,7 @@ export default function App() {
   const askTender = () => {
     setTender({ loading: true }); setSheet("tender");
     clearTimeout(wait.current);
-    wait.current = setTimeout(() => setTender({ files: [], error: "Trang chưa trả lời. Đợi trang gói thầu hiện xong rồi bấm lại." }), 40000);
+    wait.current = setTimeout(() => setTender({ files: [], error: "Trang chưa trả lời. Đợi trang gói thầu hiện xong rồi bấm lại." }), 70000); // đọc danh sách chờ trang tới ~50 giây
     web.current?.injectJavaScript(LIST);
   };
   // Link tệp mở thẳng trên trang: app tải thay vì để WebView mở.
@@ -126,7 +126,10 @@ export default function App() {
           {tender?.loading ? <View style={s.center}><ActivityIndicator size="large" /><Text style={s.note}>Đang đọc danh sách tệp…</Text></View> : (
             <FlatList
               data={tender?.files || []} keyExtractor={(f) => f.id}
-              ListHeaderComponent={tender?.files?.length > 1 ? <View style={s.row}><Btn main label={`Tải cả ${tender.files.length} tệp`} onPress={() => tender.files.forEach((f, i) => setTimeout(() => web.current?.injectJavaScript(getScript(f)), i * 800))} /></View> : null}
+              ListHeaderComponent={tender?.files?.length > 1 || tender?.warning ? <View>
+                {tender.warning ? <View style={s.row}><Text style={s.err}>{tender.warning}</Text></View> : null}
+                {tender.files.length > 1 ? <View style={s.row}><Btn main label={`Tải cả ${tender.files.length} tệp`} onPress={() => tender.files.forEach((f, i) => setTimeout(() => web.current?.injectJavaScript(getScript(f)), i * 800))} /></View> : null}
+              </View> : null}
               ListEmptyComponent={<Text style={s.note}>{tender?.error || "Không thấy tệp nào."}{"\n\n"}Mở trang chi tiết một gói thầu rồi bấm "Tệp của gói".</Text>}
               renderItem={({ item }) => <View style={s.row}><Text style={s.name}>{item.name}</Text><Btn label="Tải" onPress={() => web.current?.injectJavaScript(getScript(item))} /></View>}
             />

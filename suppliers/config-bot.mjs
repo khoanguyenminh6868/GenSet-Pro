@@ -289,7 +289,14 @@ const EU_W = /\bEU\b|[Cc]h[âa]u [ÂâAa]u|European Union/, JOINS = /([,/;]|(^|\
 // A line that is only that word: the rest of a table cell ("EU", "hoặc Liên minh Châu Âu (EU).").
 const EU_ONLY = /^\(?(và |hoặc |hay |, ?|\/ ?)?(các nước )?(thuộc )?(khối |nhóm )?(EU|(liên minh )?châu âu)( ?\(EU\))?\)?[.;,]?$/i;
 const ORIGIN_W = /xu[ấa]t x[ứu]|ngu[ồo]n g[ốo]c|s[ảa]n xu[ấa]t|nh[ậa]p kh[ẩa]u|th[ưư][ơo]ng hi[ệe]u|h[ãa]ng|origin|made in/i;
-const NOT_RULE = /ưu đãi|ưu tiên|khuyến (nghị|khích)|ví dụ|vi du|nhà thầu (nước ngoài|trong nước)|quốc tịch|không (yêu cầu|bắt buộc|hạn chế)|\(\s*\d+\s*điểm|tương đương|asean|asian|châu á|nga\b|russia|hàn quốc|korea|ấn độ|india|trung quốc|china|đối với[^:\n]{0,80}\bG\s?-?(7|20)\b[^:\n]{0,30}:/i;
+// OECD / NICs (sua-nho-1512-2 PR 3, Khoa duyệt 15/12/2026; IB2300062472 "Thuộc các nước nhóm G7, OECD, NICs (bắt buộc)"): nhóm MỞ RỘNG
+// (danh mục không có danh sách nước OECD / NICs) → vế đó không lọc chặt theo G7 / G20, như "tương đương"; madeChecks: nơi ngoài G7 là
+// "cần xác nhận" (REQ_WIDE).
+const NOT_RULE = /ưu đãi|ưu tiên|khuyến (nghị|khích)|ví dụ|vi du|nhà thầu (nước ngoài|trong nước)|quốc tịch|không (yêu cầu|bắt buộc|hạn chế)|\(\s*\d+\s*điểm|tương đương|asean|asian|châu á|nga\b|russia|hàn quốc|korea|ấn độ|india|trung quốc|china|\boecd\b|\bnics?\b|đối với[^:\n]{0,80}\bG\s?-?(7|20)\b[^:\n]{0,30}:/i;
+// The cell's next line that is only OECD / NICs ("nhóm G7," / "OECD, NICs"): the G7 line is of the wider group too.
+const WIDE_ONLY = /^\(?(?:và |hoặc |hay |, ?|\/ ?)?(?:các nước )?(?:thuộc )?(?:khối |nhóm )?(?:OECD|NICs?)(?:\s*(?:,|\/|và|hoặc|hay)\s*(?:khối |nhóm )?(?:OECD|NICs?))*\)?[.;,]?(?:\s*\(bắt buộc\))?$/i;
+const wideNext = (L, i) => JOINS.test(L[i] || "") && WIDE_ONLY.test(L[i + 1] || "");
+const WIDE_W = /\boecd\b|\bnics?\b/i;
 // Each clause its own rule (Khoa 13/12/2026): "Động cơ thương hiệu G7, xuất xứ Asian" (IB2500553750), "ưu tiên Kubota, Yanmar…;
 // thương hiệu G7; xuất xứ khối các nước ASEAN" (IB2500084609, IB2500211376), "Model C18 hoặc tương đương; nhà sản xuất chính
 // hãng; xuất xứ G7." (IB2500386628): the clause that names G7 / G20 is the part's rule, the clause of ASEAN / a preference /
@@ -407,7 +414,7 @@ export function originOfHsmt(text, sizing = null) {
     if (choice[i]) return;
     // The clauses that are a rule when another clause of the line is not (ruleClausesOf); the line itself when all are.
     const cl = ruleClausesOf(l), g7 = cl ?? l;
-    if (cl === "") return;
+    if (cl === "" || wideNext(L, i)) return;
     // Only the controller's, the alternator's or a spare part's origin ("4 Bảng điều khiển Xuất xứ Châu Âu, G7"): the
     // origin here picks the engine, so it is not one.
     const near = [L[i - 1], l].join(" ");
@@ -541,7 +548,7 @@ export function partOriginOfHsmt(text) {
   const G = /\bG\s?-?(7|20)\b/, says = placeOrBrand, choice = choiceLinesOf(L);
   L.forEach((l, i) => {
     if (l.length > 600 || !G.test(l) || (!ROW_START.test(l) && NOT_BASIS.test(L[i - 1] || ""))) return;
-    if (choice[i]) return;
+    if (choice[i] || wideNext(L, i)) return;
     if (!ORIGIN_W.test([L[i - 2], L[i - 1], l].join(" "))) return;
     // The clauses ("; " or ". " apart) that name the group.
     // A line ruleClausesOf reads by its clauses ("Động cơ thương hiệu G7, xuất xứ Asian", Khoa 13/12/2026) is cut at ", <label>" too,
@@ -550,7 +557,8 @@ export function partOriginOfHsmt(text) {
     let at = 0;
     for (const cl of parts) {
       const start = l.indexOf(cl, at); at = start + cl.length;
-      if (!G.test(cl) || NOT_PART_RULE.test(cl) || NOT_BASIS.test(cl)) continue;
+      // A clause of the wider group ("Thuộc các nước nhóm G7, OECD, NICs"): no group the part must be of (WIDE_W, PR 3 15/12/2026).
+      if (!G.test(cl) || NOT_PART_RULE.test(cl) || NOT_BASIS.test(cl) || WIDE_W.test(cl)) continue;
       // The value: the clause after its last ":" before the group; the label: the line up to there ("Máy 18KVA: Động
       // cơ - Thương hiệu"), its last segment the nearest label ("Xuất xứ hãng sản xuất").
       const g = start + cl.search(G), cut = l.lastIndexOf(":", g), label = cut >= 0 ? l.slice(0, cut) : "";
@@ -1729,6 +1737,21 @@ const ROW_PH1 = /single[\s_-]*phase|(?<![\d.])1[\s-]*ph(?:ases?)?(?![a-z])|one[\
 // acepow-fuan n136: tên trang "1000KVA Single Phase 75KW Portable Electric Power Generator" tự mâu thuẫn về công suất (16 dòng APYD).
 const PHASE_FALLBACK_SKIP = [{ supplierId: "voltgent", genset: "P2500-1P" }, { supplierId: "acepow-fuan", n: 136 }];
 const PH_COL = /^(?:(?:no\.?|number)\s*of\s*)?phases?$|^相数?$|^ph$/i, PH_WORD = /phase|单相|三相|相数/i;
+// Tờ fg-wilson MỘT pha (sua-nho-1512-2 PR 5, Khoa duyệt 15/12/2026): ngoại lệ TƯỜNG MINH từng tờ, KHÔNG suy từ điện áp. Căn cứ đủ ba ý:
+// (1) brochure FG Wilson "24 – 220 KVA RANGE" [fg-wilson 7001]: "the range incorporates the Marelli alternator as standard across three
+// phase models … The Leroy Somer alternator is available as standard on single phase models"; (2) bảng của brochure: model dùng đầu phát
+// Leroy-Somer LL… và kVA = kW (hệ số 1); (3) tờ của chính máy: "Ratings at 1 power factor.", khối "Output Ratings 50 Hz" chỉ có số ở
+// 240V / 230V / 220V, các hàng ba pha 415/240V, 400/230V, 380/220V… để trống (P33-3 ba pha: đầu phát Marelli MJB 160, 30 kVA / 24 kW,
+// mọi hàng ba pha có số). Chỉ khi tiêu đề bảng tờ và dòng "Ratings at 1 power factor." còn y nguyên (đọc lại tờ đổi → hết hiệu lực).
+// Tờ hệ số 1 KHÔNG có trong bảng brochure (thiếu căn cứ 2) để trống: P7.5-1S, P7.5-4S, P11-6S, P12-1S, P14-6S, P16.5-1S (n1001 / 1002 /
+// 1005 / 1006 / 1008 / 1010, ngoài dải 24–220 kVA), P26-3SU (n1015), P55-6S (n1025), P90-3S (n1030), P90-6S (n1031).
+const FGW_ONE_PHASE = [[1079, "P26-3S", "LLB1514J"], [1080, "P40-4S", "LLB1514P"], [1014, "P26-6S", "LLB1514J"], [1019, "P40-3S", "LLB1514P"], [1022, "P50-5S", "LL2014J"]]
+  .map(([n, genset, alt]) => ({ supplierId: "fg-wilson", n, genset, title: `Datasheet: ${genset}`, alt }));
+function fgwOnePhase(u) {
+  const x = FGW_ONE_PHASE.find((e) => e.supplierId === u.supplierId && e.n === u.n && e.genset === String(u.genset || "").trim() && e.title === String(u.title || ""));
+  if (!x || !(u.lines?.rows || []).some((l) => String(l).trim() === "Ratings at 1 power factor.")) return null;
+  return { phase: 1, from: "maker", text: "Ratings at 1 power factor.", basis: `brochure FG Wilson 24–220 kVA [fg-wilson 7001]: đầu phát Leroy-Somer ${x.alt} chuẩn cho máy một pha, kVA = kW; tờ n${x.n} chỉ ghi số ở 220 / 230 / 240 V (Khoa 15/12/2026)` };
+}
 export function rowPhaseOf(u) {
   if (!u) return null;
   const cellsOf = (l) => CAT.cellsOf(l).map((c) => String(c).trim()), one = [], three = [];
@@ -1762,6 +1785,8 @@ export function rowPhaseOf(u) {
   if (one.length && three.length) return null;
   if (one.length || three.length) return (one[0] || three[0]);
   if (info) return null;
+  const fgw = fgwOnePhase(u);
+  if (fgw) return fgw;
   const title = String(u.title || "");
   if (ROW_PH3.test(title)) return null;
   if (PHASE_FALLBACK_SKIP.some((x) => x.supplierId === u.supplierId && (x.n == null || x.n === u.n) && (x.genset == null || x.genset === String(u.genset || "").trim()))) return null;
@@ -6089,7 +6114,10 @@ const REQ_PARTS = { engine: /đ[ộo]ng\s*c[ơo]|\bengine/i, alternator: /đ[ầ
 function reqClauseOf(cl) {
   const G = /\bG\s?-?(7|20)\b/, bare = cl.replace(/\([^()]*\)/g, " ");
   // G7 chỉ trong ngoặc: "tương đương" chỉ tính khi nằm trong chính ngoặc có chữ G7.
-  const open = G.test(bare) ? REQ_OPEN.test(cl) : (cl.match(/\([^()]*\)/g) || []).some((p) => G.test(p) && REQ_OPEN.test(p));
+  let open = G.test(bare) ? REQ_OPEN.test(cl) : (cl.match(/\([^()]*\)/g) || []).some((p) => G.test(p) && REQ_OPEN.test(p));
+  // Nhóm mở rộng OECD / NICs cùng vế (PR 3, Khoa 15/12/2026): mở như "tương đương" (không có danh sách nước để chấm "đạt").
+  const wide = [...new Set([...cl.matchAll(/\b(OECD|NICs?)\b/gi)].map((m) => (/^oecd$/i.test(m[1]) ? "OECD" : "NICs")))];
+  if (wide.length) open = true;
   const also = new Set(), names = [];
   for (const [name, re, codes] of REQ_ALSO) {
     const m = new RegExp(re.source, re.flags.includes("g") ? re.flags : re.flags + "g");
@@ -6100,8 +6128,9 @@ function reqClauseOf(cl) {
       break;
     }
   }
-  return { open, also, names };
+  return { open, also, names, wide };
 }
+const groupLabel = (grp, names, open, wide) => [GROUP_NAME[grp], ...names, ...wide].join(" / ") + (open && !wide.length ? " (hoặc tương đương)" : "");
 export function reqGroupOf(t, part = null) {
   const s = String(t || "").replace(/\s+/g, " "), G = /\bG\s?-?(7|20)\b/;
   if (!G.test(s)) return null;
@@ -6115,7 +6144,9 @@ export function reqGroupOf(t, part = null) {
   const sel = (named.length ? named : plain.length ? plain : cls).map(reqClauseOf);
   const open = sel.every((x) => x.open), also = [...sel[0].also].filter((c) => sel.every((x) => x.also.has(c)));
   const names = sel[0].names.filter((n) => sel.every((x) => x.names.includes(n)));
-  return { grp, also, open, names, label: [GROUP_NAME[grp], ...names].join(" / ") + (open ? " (hoặc tương đương)" : "") };
+  // `wide` chỉ khi MỌI vế cùng áp đều nêu nhóm mở rộng (như `open`); không có thì không có khoá (kết quả cũ y nguyên).
+  const wide = open ? sel[0].wide.filter((w) => sel.every((x) => x.wide.includes(w))) : [];
+  return { grp, also, open, names, ...(wide.length ? { wide } : {}), label: groupLabel(grp, names, open, wide) };
 }
 // Nhóm của một yêu cầu (requirement của agent + quote nguyên văn HSMT), theo bộ phận: nhóm (grp) đọc trên cả hai như trước (quote cắt
 // dòng có thể mất "EU" ở dòng sau: IB2600603983 "Nhóm các nước khối G7,"); "hoặc tương đương" theo quote khi quote có chữ G7 / G20
@@ -6126,7 +6157,8 @@ export function reqGroupFor(requirement, quote, part = null) {
   const grp = reqGroupOf(`${requirement || ""} ${quote || ""}`).grp, open = (gq || gr).open;
   const also = [...new Set([...(gq?.also || []), ...(gr?.also || [])])];
   const names = [...new Set([...(gq?.names || []), ...(gr?.names || [])])];
-  return { grp, also, open, names, label: [GROUP_NAME[grp], ...names].join(" / ") + (open ? " (hoặc tương đương)" : "") };
+  const wide = open ? ((gq || gr).wide || []) : [];
+  return { grp, also, open, names, ...(wide.length ? { wide } : {}), label: groupLabel(grp, names, open, wide) };
 }
 // Nước `at` thuộc nhóm của yêu cầu (reqGroupOf, hoặc tên nhóm "g7" / "g20eu"…).
 export const reqGroupHas = (g, at) => !!at && at !== "?" && (typeof g === "string" ? (CAT.COUNTRY_GROUP[g] || []).includes(at) : (CAT.COUNTRY_GROUP[g.grp] || []).includes(at) || g.also.includes(at));
@@ -6201,6 +6233,14 @@ export function madeChecks(c, reqs, row, built) {
           part, level: r.level === "option" ? "option" : "core", status: "met", byCode: true, rule: "thuong-hieu",
           note: `Code ghi: thương hiệu ${entry.make} thuộc nhóm ${G}, đạt theo thương hiệu; nơi sản xuất cần CO.` });
       }
+      // Nhóm mở rộng OECD / NICs (PR 3, Khoa 15/12/2026): thương hiệu ngoài G7 không chứng minh là không đạt (danh mục không có danh
+      // sách nước OECD / NICs) → "cần xác nhận", kể cả khi agent ghi "không đạt".
+      else if (y && rg.wide && y.status !== "met" && !y.unverified && !y.conflict && home.length && home.some((k) => !reqGroupHas(rg, k))) {
+        delete y.confirm;
+        putCheck(c, y, { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: `${PART_VI[part]} ${p.model}, thương hiệu ${entry.make} (${home.map(madeVi).join(", ")})`,
+          part, level: r.level === "option" ? "option" : "core", status: "confirm", confirm: "document", byCode: true, rule: "thuong-hieu",
+          note: `Cần xác nhận: thương hiệu ${entry.make} (${home.map(madeVi).join(", ")}) ngoài nhóm ${GROUP_NAME[rg.grp]}, HSMT ghi nhóm mở rộng ${G}; cần chứng minh nước thuộc ${rg.wide.join(" / ")}.` });
+      }
       continue;
     }
     // Stamford S4–S7 a supplier offers (Khoa 21/11/2026 "có"), the PLACE asked: the make's default (UK) proves nothing, the
@@ -6216,7 +6256,8 @@ export function madeChecks(c, reqs, row, built) {
     // A not met / met the agent verified from a source of its own stays, unless the row says otherwise.
     const rowSays = !!m.why && !/^(hãng|mặc định)/.test(m.why);
     const q = x?.sourceQuote ? CAT.madeIn(part, makes, x.sourceQuote, p.model) : null;
-    const stays = x && !x.unverified && (x.status === "met" || x.status === "not_met") && !rowSays && q && q.at !== "?" && !(noDefault && isDefault(q.why));
+    const stays = x && !x.unverified && (x.status === "met" || x.status === "not_met") && !rowSays && q && q.at !== "?" && !(noDefault && isDefault(q.why))
+      && !(rg.wide && x.status === "not_met" && !reqGroupHas(rg, q.at)); // nhóm mở rộng: nơi ngoài G7 là cần xác nhận (PR 3)
     // HSMT đòi NƠI sản xuất mà dòng ghi đúng một nơi ngoài nhóm: vẫn "không đạt" như cũ (status), luật hạ chỉ cho phần còn lại.
     if (x && said.length && (x.placeHold || (stays ? x.status === "met" : status !== "not_met" && (x.status === "met" || status === "met")))) { holdPlace(x, said); continue; }
     if (stays) continue;
@@ -6224,7 +6265,8 @@ export function madeChecks(c, reqs, row, built) {
     putCheck(c, x, { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: [PART_VI[part], p.model, at].filter(Boolean).join(" "),
       ...(m.why && !/^(hãng|mặc định)/.test(m.why) ? { sourceQuote: m.why } : {}), part, level: r.level === "option" ? "option" : "core", status, byCode: true, rule: "noi-san-xuat",
       ...(status === "confirm" ? { confirm: "document" } : {}),
-      note: wide ? `Cần xác nhận nơi sản xuất ${PART_VI[part].toLowerCase()} (CO): ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, ngoài nhóm ${GROUP_NAME[rg.grp]}${rg.also.length ? ` và các nước HSMT liệt kê` : ""}, nhưng HSMT ghi "hoặc tương đương" (${G}).`
+      note: wide && rg.wide ? `Cần xác nhận nơi sản xuất ${PART_VI[part].toLowerCase()} (CO): ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, ngoài nhóm ${GROUP_NAME[rg.grp]}${rg.also.length ? ` và các nước HSMT liệt kê` : ""}; HSMT ghi nhóm mở rộng ${G}, cần chứng minh nước thuộc ${rg.wide.join(" / ")}.`
+        : wide ? `Cần xác nhận nơi sản xuất ${PART_VI[part].toLowerCase()} (CO): ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, ngoài nhóm ${GROUP_NAME[rg.grp]}${rg.also.length ? ` và các nước HSMT liệt kê` : ""}, nhưng HSMT ghi "hoặc tương đương" (${G}).`
         : status === "confirm" ? `Cần xác nhận nơi sản xuất ${PART_VI[part].toLowerCase()} (CO): nguồn của cấu hình không ghi${m.why ? ` rõ (${m.why})` : ""}${noDefault ? "; Stamford S4–S7 không lấy nơi mặc định của hãng (Khoa 21/11/2026)" : ""}; HSMT đòi nơi sản xuất ${G}.`
         : status === "met" ? `Code ghi: ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, thuộc nhóm ${G}.` : `Code ghi: ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, ngoài nhóm ${G} HSMT đòi.` });
     if (said.length && status === "met") { const z = (c.checks || []).find((k) => norm(k.item) === norm(r.item)); if (z) holdPlace(z, said); }
@@ -6646,12 +6688,37 @@ const SAME_SHEET_KEY = new Map(SAME_SHEET.flatMap(([a, b]) => [[CAT.keyOf(a), CA
 const MECC_SAME = [
   ["ECO38-1LC", "ECO38 1L4 C"], ["ECO38-1SC", "ECO38 1S4 C"], ["ECO38-2LC", "ECO38 2L4 C"], ["ECO38-2MC", "ECO38 2M4 C"], ["ECO38-2SC", "ECO38 2S4 C"],
 ];
-const MECC_SHEET_KEY = new Map(MECC_SAME.map(([a, b]) => [CAT.keyOf(a), CAT.keyOf(b)]));
+// Khoa 14/12/2026 (cau-hoi agy-nap-con-lai C2, replaces "ECO40 / ECO43 / ECO46 not merged" above for these names only): the name without
+// "/4" is the maker's "…/4", on the maker's old 4-pole sheets (ECO40_4, ECO43N_4pole, ECO46_4.pdf: "4 POLE"). Exactly these names.
+const MECC_OLD = ["ECO40-1S", "ECO40-2S", "ECO40-3S", "ECO40-1.5L", "ECO40-2L", "ECO40-VL", "ECO43-2LN", "ECO43-VL", "ECO46-1S", "ECO46-2S", "ECO46-1L", "ECO46-1.5L", "ECO46-2L"].map((m) => [m, `${m}/4`]);
+// Khoa 14/12/2026 (C3): the Stamford dealer Generator Solutions names S5L1D-G41 on the page of sheet "S5L1D G4 … W311" and UCI224C1 on
+// the page of "ESUCI224C 311". Catalog → sheet only, these two.
+const DEALER_SAME = [["S5L1D-G41", "S5L1D-G4"], ["UCI224C1", "UCI224C"]];
+const MECC_SHEET_KEY = new Map([...MECC_SAME, ...MECC_OLD, ...DEALER_SAME].map(([a, b]) => [CAT.keyOf(a), CAT.keyOf(b)]));
+// Supplier names that hold the maker's code plus something of the supplier's own (Khoa 08/12/2026, agy-nap-con-lai): a power note
+// at the end ("LSA47.2M7/400KW", "S4L1S-F4(320KW)", "UCI274C-80KW") → the code before it; "DPC<number><letters>/<maker code>"
+// (depco-power, "DPC404F/TAL-A49-E") → the part after "/". Exactly two parts: three ("DPC224G/UCI224G/ TAL-A44-C") name two makers'
+// alternators, so neither sheet is taken. The power itself is never read from the name; the figures are the sheet's. Returns null
+// when the name has neither shape; the code left must still be a key of the map (no near name).
+const POWER_NOTE = /^(.*\S)\s*(?:\(\s*\d+(?:\.\d+)?\s*k(?:w|va)\s*\)|[/-]\s*\d+(?:\.\d+)?\s*k(?:w|va))$/i;
+const DPC_TWO = /^DPC\d{3}[A-Z]{1,2}\s*\/\s*([^/]+)$/i;
+export const makerCodeOf = (model) => { const s = String(model ?? "").trim(), m = s.match(POWER_NOTE) || s.match(DPC_TWO); return m ? m[1].trim() : null; };
+// What a name linked by its maker code takes (soát #1723, 15/12/2026): (1) no single-phase figure. The name does not say the phase,
+// and the supplier's set may be three-phase while the code's sheet is single-phase only (jinlongteng-fujian "S1L2-K1(32KW)", table
+// "DIESEL GENERATOR SET I 3 PHASE", 32 kW / 40 kVA ↔ stamford-avk-china n1076 "S1L2-K1 … (Single Phase)"; depco-power n2258
+// "DPC184J/S1L2-N1", "Phase: 3" ↔ n1078 "(Single Phase)"). (2) Only a sheet saved from the maker's own site (cau-hoi soat-1723-1727 C1,
+// the safe answer until Khoa says otherwise): not leroy-somer-fuzhou n1021 (LSA 47.2 on www.depco.com) nor gfe-power n1030 / n1008
+// (Stamford copies on cdn.shopify.com). Nothing left → no link.
+const MAKER_HOST = /^(?:www\.)?(?:stamford-avk\.com|leroy-somer\.com|meccalte\.com)$/i;
+const urlHost = (u) => { try { return new URL(String(u)).host; } catch { return ""; } };
+const codeFits = (x) => x.phase !== 1 && MAKER_HOST.test(urlHost(x.url));
 export const ratingsFor = (map, model) => {
   if (!model || !map) return [];
   const at = (k) => map.get(k) || (SAME_SHEET_KEY.has(k) ? map.get(SAME_SHEET_KEY.get(k)) : undefined) || (MECC_SHEET_KEY.has(k) ? map.get(MECC_SHEET_KEY.get(k)) : undefined);
   const hit = at(CAT.keyOf(model));
   if (hit) return hit;
+  const code = makerCodeOf(model), own = code && (at(CAT.keyOf(code)) || []).filter(codeFits);
+  if (own?.length) return own;
   const w = String(model).trim().split(/\s+/), i = w.findIndex((x) => CAT.isCode(x));
   return i > 0 ? at(CAT.keyOf(w.slice(i).join(" "))) || [] : [];
 };
