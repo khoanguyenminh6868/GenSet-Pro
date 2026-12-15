@@ -2942,11 +2942,27 @@ const cfgAgree = (x, y) => x.u.supplierId !== "westinpower" || !(CAT.isSheetNo(x
 // danh mục: 33 tên pauway PWC275D-60 … PWY412D-60): thêm "[-/ ]?" sau chữ.
 export const WEB_60_NAME = /\d(?:[A-Za-z]+[-/ ]?60|[-/ ]60|-6)$/i;
 // is60(r): dòng là máy 60 Hz xếp sau khi HSMT không nêu tần số (`silent60` của candidates).
+// Tên đôi của bảng web fg-wilson (sua-ncc-1512 mục 8, Khoa duyệt 15/12/2026, câu C7 của cau-hoi/cau-cu-loc.md): trang ghi một tổ máy
+// dưới hai tên "P1250-1M / P1250-1", tờ PDF in một tên "P1250-1M". Dòng bảng web vào nhóm của dòng tờ khi tên tờ trùng ĐÚNG MỘT vế
+// (gensetKeyOf) của tên web — cùng NCC, cùng khoá động cơ (khoá nhóm), công suất không mâu thuẫn và các điều kiện khác như mọi cặp
+// (`powerAgree`, tần số, một bên không ghi đầu phát); không vế nào trùng, hay cả hai vế đều có tờ: giữ riêng. Chỉ NCC trong danh sách.
+export const TWO_NAME_SUPPLIERS = new Set(["fg-wilson"]);
+const twoNameSides = (r) => {
+  if (!TWO_NAME_SUPPLIERS.has(r.u.supplierId) || r.u.sheetParts) return null;
+  const p = String(r.u.genset).split(/\s+\/\s+/);
+  return p.length === 2 && p.every((x) => x.trim()) ? p.map((x) => CAT.gensetKeyOf(x)) : null;
+};
 export function oneSetRows(rows, tierOf = () => 0, is60 = (r) => !!r.silent60) {
   const groups = new Map(), gone = new Set(), idx = new Map(rows.map((r, i) => [r, i]));
+  const sheetKeys = new Set(rows.filter((r) => r.u.genset && r.u.sheetParts).map((r) => `${r.u.supplierId}\n${r.e.key}\n${CAT.gensetKeyOf(r.u.genset)}`));
   for (const r of rows) {
     if (!r.u.genset) continue;
-    const k = `${r.u.supplierId}\n${r.e.key}\n${CAT.gensetKeyOf(r.u.genset)}`;
+    let k = `${r.u.supplierId}\n${r.e.key}\n${CAT.gensetKeyOf(r.u.genset)}`;
+    const sides = twoNameSides(r);
+    if (sides) {
+      const hit = sides.map((s) => `${r.u.supplierId}\n${r.e.key}\n${s}`).filter((x) => sheetKeys.has(x));
+      if (hit.length === 1) k = hit[0];
+    }
     if (!groups.has(k)) groups.set(k, []);
     groups.get(k).push(r);
   }

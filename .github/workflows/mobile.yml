@@ -37,7 +37,18 @@ jobs:
       - run: npx expo prebuild --platform android --no-install
       - run: ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a,x86_64 --no-daemon -q
         working-directory: mobile/android
-      - run: cp android/app/build/outputs/apk/release/app-release.apk GenBid-VNeGP.apk
+      - name: Tách bản cho điện thoại (bỏ x86_64 của máy ảo, ký lại cùng khoá)
+        run: |
+          BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
+          cp android/app/build/outputs/apk/release/app-release.apk may-ao.apk
+          cp may-ao.apk nhe.apk && zip -qd nhe.apk 'lib/x86_64/*'
+          $BT/zipalign -P 16 -f 4 nhe.apk GenBid-VNeGP.apk
+          $BT/apksigner sign --ks android/app/debug.keystore --ks-pass pass:android --ks-key-alias androiddebugkey --key-pass pass:android GenBid-VNeGP.apk
+          $BT/zipalign -c -P 16 4 GenBid-VNeGP.apk
+          cert() { $BT/apksigner verify --print-certs "$1" | grep 'certificate SHA-256' | grep -oE '[0-9a-f]{64}' | sort -u; }
+          cert GenBid-VNeGP.apk; cert may-ao.apk; [ -n "$(cert GenBid-VNeGP.apk)" ] && [ "$(cert GenBid-VNeGP.apk)" = "$(cert may-ao.apk)" ]
+          $BT/aapt2 dump badging GenBid-VNeGP.apk | grep -E "^package|native-code"
+          ls -l GenBid-VNeGP.apk may-ao.apk
       - uses: actions/upload-artifact@v4
         with: { name: android, path: mobile/GenBid-VNeGP.apk, if-no-files-found: error }
       - name: Mở app trên máy ảo
@@ -62,7 +73,7 @@ jobs:
             sleep 4
           done
           [ "$UP" = 1 ] || { echo "Máy ảo không khởi động"; tail -40 shots/emu.log; ls -la "$ANDROID_AVD_HOME"; exit 1; }
-          timeout 180 $A install GenBid-VNeGP.apk || exit 1
+          timeout 180 $A install may-ao.apk || exit 1
           python3 test/android_e2e.py $A; RC=$?; timeout 30 $A logcat -d > shots/logcat.txt
           [ $RC = 0 ] || exit $RC
           ! grep -A12 "FATAL EXCEPTION" shots/logcat.txt

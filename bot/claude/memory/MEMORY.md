@@ -22,3 +22,5 @@
 - [Gọi Gemini 4 Argon](argon-delegate.md) — CHỈ khi Khoa bảo; qua OpenRouter, script `genbid-work\argon`, quy trình rẻ, giá, bẫy
 - [Argon qua Gemini web](argon-gemini-web.md) — Edge + extension, tải tệp tự động (Khoa cho phép); chỉ đính tệp, không nhập repo
 - [Gọi Codex CLI](codex-cli.md) — việc dài giao Codex: script `genbid-work\codex` tự chờ reset token / mất mạng rồi resume, chạy nền
+- [App VNeGP điện thoại](app-vnegp-dien-thoai.md) — chạy hẳn trên điện thoại, iPhone dùng bản Safari; giao APK gửi thẳng tệp, không qua zip GitHub
+- [Giao diện không mất chữ](giao-dien-khong-mat-chu.md) — sửa web phải kiểm không ô nào bị cắt chữ, kể cả ô cũ cùng hàng
