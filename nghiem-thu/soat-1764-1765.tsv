@@ -1,0 +1,53 @@
+phan	loai	luot	ncc	dong(engine|alt)	diem_main	diem_nhanh	giai_thich
+A	ra	IB2200067764#0	kaihua-genset	NT855DM||	371	363	động cơ bớt 1 NCC → −8 điểm, bị dòng điểm cao hơn / bằng đẩy
+A	vao	IB2200067764#0	ettes-power	6CTA83G||	368	368	dòng có sẵn ở all, cùng điểm với main, lấp chỗ trống
+A	ra	IB2300100202#0	yongcai-elecmama	6BTA59GM100|UCM274E|	724	716	động cơ bớt 1 NCC → −8 điểm, bị dòng điểm cao hơn / bằng đẩy
+A	vao	IB2300100202#0	aosif	QSB59G30||	717	717	dòng có sẵn ở all, cùng điểm với main, lấp chỗ trống
+A	ra	IB2300204696#0	walter-yangzhou	B59CMII156G||	79	-	dòng của trang bỏ (n116)
+A	ra	IB2300276270#0	kaihua-genset	6CT83GM115||	694	686	động cơ bớt 1 NCC → −8 điểm, bị dòng điểm cao hơn / bằng đẩy
+A	vao	IB2300276270#0	yunding-jiangsu	QSB39G39||	687	687	dòng có sẵn ở all, cùng điểm với main, lấp chỗ trống
+A	ra	IB2300301211#0	yongcai-elecmama	6BTA59GM100|UCM274E|	724	716	động cơ bớt 1 NCC → −8 điểm, bị dòng điểm cao hơn / bằng đẩy
+A	ra	IB2300301211#0	uleengen	6BTA59GM100|MPH904|	724	716	động cơ bớt 1 NCC → −8 điểm, bị dòng điểm cao hơn / bằng đẩy
+A	vao	IB2300301211#0	aosif	QSB59G30||	717	717	dòng có sẵn ở all, cùng điểm với main, lấp chỗ trống
+A	vao	IB2300301211#0	voltgent	QSB59G30||	716	716	dòng có sẵn ở all, cùng điểm với main, lấp chỗ trống
+A	ra	IB2300356147#0	yongcai-elecmama	6BTA59GM100|UCM274D|	219	211	động cơ bớt 1 NCC → −8 điểm, bị dòng điểm cao hơn / bằng đẩy
+A	vao	IB2300356147#0	eastern-lion-fuan	WJ65TD8|EL224G|	211	211	dòng có sẵn ở all, cùng điểm với main, lấp chỗ trống
+A	ra	IB2300390432#0	walter-yangzhou	B39CMII82G||	383	-	dòng của trang bỏ (n116)
+A	vao	IB2300390432#0	hengke-jiangsu	1103A33TG2||额定功率:50(KW)	269	269	dòng có sẵn ở all, cùng điểm với main, lấp chỗ trống
+A	ra	IB2400156683#0	yongcai-elecmama	6BTA59GM100|UCM274D|	419	411	động cơ bớt 1 NCC → −8 điểm, bị dòng điểm cao hơn / bằng đẩy
+A	vao	IB2400156683#0	bobig-power	R6105ZD|BW274C|	435	435	dòng có sẵn ở all, cùng điểm với main, lấp chỗ trống
+A	ra	IB2400389856#0	mecca-power	6CT83GM115||	637	-	dòng của trang bỏ (n190)
+A	vao	IB2400389856#0	gb-power	TD226B6D|UCI274C|	499	499	dòng có sẵn ở all, cùng điểm với main, lấp chỗ trống
+A	ra	IB2500553750#0	mecca-power	NT855D(M)||	128	-	dòng của trang bỏ (n190)
+A	ra	IB2500553750#0	eastern-lion-fuan	1506AE88TAG2L|EL274J|	-150	-150	dòng điểm thấp nhất (−150) bị đẩy khỏi chỗ cuối bởi 2 dòng vào
+A	vao	IB2500553750#0	taihai-taizhou	N855DM||	94	86	dòng CCFJ180J N855DM bị dòng mecca CCFJ-180 (trang bỏ) che; hết che thì vào (thử riêng: bỏ riêng mecca n190 → vào, bỏ riêng walter n116 → không vào); điểm 94→86 (−8)
+A	vao	IB2500553750#0	mecca-power	QSB7G9||	65	65	mecca còn 3 chỗ sau khi bỏ NT855D(M), PER_SUPPLIER=4 → dòng 65 vào
+A	ra	IB2600487332#0	yongcai-elecmama	6BTA59GM100|UCM274E|	724	716	động cơ bớt 1 NCC → −8 điểm, bị dòng điểm cao hơn / bằng đẩy
+A	ra	IB2600487332#0	uleengen	6BTA59GM100|MPH904|	724	716	động cơ bớt 1 NCC → −8 điểm, bị dòng điểm cao hơn / bằng đẩy
+A	vao	IB2600487332#0	aosif	QSB59G30||	717	717	dòng có sẵn ở all, cùng điểm với main, lấp chỗ trống
+A	vao	IB2600487332#0	voltgent	QSB59G30||	716	716	dòng có sẵn ở all, cùng điểm với main, lấp chỗ trống
+
+phan	nguon	id	voltNeedOf_1717	voltNeedOf_1765	giai_thich	hints.volt
+B	bidhist	IB2300046186	400	không chấm	quy định lưới ngầm EVNHCMC "từ 0,4 kV đến 22kV" (dải kV, không phải điện áp tổ máy; 400 chỉ trùng số); gói thuê máy (kind=svc), ngoài 990 gói cung cấp	hints.volt KHÔNG đổi (voltNeedOf theo pha đổi nhưng hintsOf giữ như cũ)
+B	bidhist	IB2300050730	400	không chấm	quy định lưới ngầm EVNHCMC "từ 0,4 kV đến 22kV" (dải kV, không phải điện áp tổ máy; 400 chỉ trùng số); gói thuê máy (kind=svc), ngoài 990 gói cung cấp	hints.volt: 400 → không chấm
+B	bidhist	IB2300063230	400	không chấm	quy định lưới ngầm EVNHCMC "từ 0,4 kV đến 22kV" (dải kV, không phải điện áp tổ máy; 400 chỉ trùng số); gói thuê máy (kind=svc), ngoài 990 gói cung cấp	hints.volt: 400 → không chấm
+B	bidhist	IB2600337089	1000	không chấm	dòng cáp 0,6/1 kV (Uo/U); gói thuê máy (kind=svc), ngoài 990 gói cung cấp	hints.volt: 1000 → không chấm
+B	chunk	IB2300046186_0	400	không chấm	quy định lưới ngầm EVNHCMC "từ 0,4 kV đến 22kV" (dải kV, không phải điện áp tổ máy; 400 chỉ trùng số)	hints.volt KHÔNG đổi (voltNeedOf theo pha đổi nhưng hintsOf giữ như cũ)
+B	chunk	IB2300050730_0	400	không chấm	quy định lưới ngầm EVNHCMC "từ 0,4 kV đến 22kV" (dải kV, không phải điện áp tổ máy; 400 chỉ trùng số)	hints.volt: 400 → không chấm
+B	chunk	IB2300063230_0	400	không chấm	quy định lưới ngầm EVNHCMC "từ 0,4 kV đến 22kV" (dải kV, không phải điện áp tổ máy; 400 chỉ trùng số)	hints.volt: 400 → không chấm
+B	chunk	IB2300238745_0	1000	không chấm	dòng cáp 0,6/1 kV (Uo/U)	hints.volt: 1000 → không chấm
+B	chunk	IB2400095756_0	3000	không chấm	dải "3kV-40.5kV" của bộ cảnh báo đầu cáp	hints.volt: 3000 → không chấm
+B	chunk	IB2400129388_0	3000	không chấm	dải "3kV-40.5kV" của bộ cảnh báo đầu cáp	hints.volt: 3000 → không chấm
+B	chunk	IB2400281653_1	1000	không chấm	dòng cáp 0,6/1 kV (Uo/U)	hints.volt: 1000 → không chấm
+B	chunk	IB2400348479_0	1000	không chấm	dòng cáp 0,6/1 kV (Uo/U)	hints.volt: 1000 → không chấm
+B	chunk	IB2400452091_0	1000	không chấm	dòng cáp 0,6/1 kV (Uo/U)	hints.volt: 1000 → không chấm
+B	chunk	IB2500025236_1	1000	không chấm	dòng cáp 0,6/1 kV (Uo/U)	hints.volt: 1000 → không chấm
+B	chunk	IB2500143055_0	1000	không chấm	dòng cáp 0,6/1 kV (Uo/U)	hints.volt: 1000 → không chấm
+B	chunk	IB2500344109_0	10500	không chấm	máy biến điện áp 6,3-10,5kV (dải kV)	hints.volt: 10500 → không chấm
+B	chunk	IB2500353129_1	1000	không chấm	dòng cáp 0,6/1 kV (Uo/U)	hints.volt: 1000 → không chấm
+B	chunk	IB2600157125_0	10500	không chấm	máy biến điện áp 6,3-10,5kV (dải kV)	hints.volt: 10500 → không chấm
+B	chunk	IB2600337089_0	1000	không chấm	dòng cáp 0,6/1 kV (Uo/U)	hints.volt: 1000 → không chấm
+B	joined	IB2300238745	không chấm	không chấm	dòng cáp 0,6/1 kV (Uo/U)	hints.volt: 1000 → không chấm
+B	joined	IB2400281653	1000	không chấm	dòng cáp 0,6/1 kV (Uo/U)	hints.volt: 1000 → không chấm
+B	joined	IB2500025236	1000	không chấm	dòng cáp 0,6/1 kV (Uo/U)	hints.volt KHÔNG đổi (voltNeedOf theo pha đổi nhưng hintsOf giữ như cũ)
+B	joined	IB2500353129	1000	không chấm	dòng cáp 0,6/1 kV (Uo/U)	hints.volt KHÔNG đổi (voltNeedOf theo pha đổi nhưng hintsOf giữ như cũ)
