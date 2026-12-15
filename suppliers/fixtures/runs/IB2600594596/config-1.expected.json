@@ -31,27 +31,6 @@
    "lossWarn": [
     "fuel_consumption_50:unclear"
    ]
-  },
-  {
-   "rank": 2,
-   "engine": "Doosan P126TI-II",
-   "alternator": "",
-   "controller": "APM403",
-   "named": null,
-   "suppliers": [
-    "rehlko:2004"
-   ],
-   "checks": {
-    "genset": "2/0/12/9",
-    "engine": "1/0/7/1",
-    "alternator": "0/0/8/0",
-    "controller": "0/0/6/0"
-   },
-   "unverifiedChecks": 0,
-   "notMet": [],
-   "lossWarn": [
-    "fuel_consumption_50:unclear"
-   ]
   }
  ]
 }
