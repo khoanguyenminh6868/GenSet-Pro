@@ -2687,6 +2687,26 @@
     const drop = (l) => "| " + cellsOf(l).slice(1).join(" | ");
     return { ...t, header: (t.header || []).map(drop), rows: (t.rows || []).map(drop) };
   };
+  // C7 (may-tau-tiep, điều phối 16/12/2026): ba bảng LEAD_COL_DROP ghi mức công suất và tần số ở CỘT RIÊNG ("| Rating |" ô "PRP" /
+  // "COP", "| Frequency (Hz) |" ô "50" / "60"), bộ đọc chung không đọc hai cột đó (công suất "rated", tần số trống). Chỉ các bảng đó,
+  // theo tiêu đề nguyên văn (sau khi bỏ ô đầu): ô Rating ĐÚNG "PRP" → công suất "Genset power(kW)" là prime; ô "COP" (continuous)
+  // không phải prime / standby (như stemac, PRIME / RATE_OTHER) → giữ "rated". Ô Frequency (Hz) ĐÚNG "50" / "60" → tần số. Dòng có số ô
+  // khác tiêu đề, ô khác, hay bản ghi có tần số khác đã đọc → không đổi.
+  const LEAD_COL_LEVELS = { rating: "Rating", freq: "Frequency (Hz)" };
+  const leadColLevels = (s, list) => {
+    if (!LEAD_COL_DROP.some((x) => x.supplierId === s.id)) return list;
+    for (const o of list) {
+      const t = s.specTables?.[o.table];
+      if (!t || o.line == null || o.sheetSet || !LEAD_COL_DROP.some((x) => x.supplierId === s.id && x.n.includes(+t.n) && String((t.header || [])[0] ?? "").trim() === x.header)) continue;
+      const head = cellsOf("| " + cellsOf(t.header[0]).slice(1).join(" | ")), cells = cellsOf(o.line);
+      if (cells.length !== head.length) continue;
+      const rc = head.indexOf(LEAD_COL_LEVELS.rating), fc = head.indexOf(LEAD_COL_LEVELS.freq);
+      if (rc >= 0 && cells[rc] === "PRP" && o.power && Object.keys(o.power).length === 1 && o.power.rated) { o.power = { prime: o.power.rated }; }
+      const hz = fc >= 0 && /^(50|60)$/.test(cells[fc]) ? Number(cells[fc]) : null;
+      if (hz && (o.freq == null || o.freq === hz)) o.freq = hz;
+    }
+    return list;
+  };
   const pairLabelRows = (s, t) => {
     if (!PAIR_LABEL_ROWS.some((x) => x.supplierId === s.id && x.n.includes(+t.n)) || (t.header || []).length) return t;
     const rows = (t.rows || []).flatMap((r) => { const m = String(r).trim().match(PAIR_LABEL_ROW); return m ? [`| ${m[1]}`, `| ${m[2]}`] : [r]; });
@@ -3192,7 +3212,7 @@
     }
     if (notes) silentRows(s, out, notes, note);
     const done = powerDoubts(s, titleGensets(s, meccaFreq(s, altMakeAsk(mergeRepeats(splitEngineCells(s, namedPower(s, tableDrops(s, rowExceptions(s, comboCyls(s, decimalCommaPages(s, headingDoubts(s, headerVolts(s, columnSpecs(s, out, note), note))), note), note), note), note), note))))));
-    return useTags(s, sheetConfigs(s, fdkSetNames(s, done, note), note));
+    return useTags(s, leadColLevels(s, sheetConfigs(s, fdkSetNames(s, done, note), note)));
   }
   // fdk-energy: the sheet's set and the web row's set are ONE set (fdk-ghep-ten, Khoa duyệt 13/12/2026; nghiem-thu/pdf-dot-1a-tiep.md
   // câu 1 nhánh dieu-phoi): the sheet prints "FDK-CG250/H1", the web table "CG250-H1 CONTACT" (catalog-a reads "CG250-H1"). A sheet
