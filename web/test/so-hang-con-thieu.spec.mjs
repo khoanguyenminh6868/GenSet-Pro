@@ -46,10 +46,12 @@ test.describe("Perkins 1103A-33TG1 (dữ liệu thật)", () => {
       "liên tục (prime), 1500 rpm, công suất net", "dự phòng (standby), 1500 rpm, công suất net", "liên tục (prime), 1800 rpm, công suất net", "dự phòng (standby), 1800 rpm, công suất net"]) await expect(pow.locator(".mkval")).toContainText([c]);
     await expect(dd(page, "Tốc độ quay").locator(".mkval b")).toHaveText(["1500 rpm", "1800 rpm"]);
     const cool = dd(page, "Nước làm mát");
-    // so-hang-tiep D: spec-norm đọc "10.2 litres" (n1032) ra 10.2 L, màn in "10,2 L"; n1070 "10.2 (2.7)" (cột "litres (US gal)",
-    // dạng "A (B)" chưa đọc) giữ chữ nguồn (sua-1696-b1).
-    await expect(cool.locator(".mkval.mksheet")).toContainText(["10.2 (2.7)", "10,2 L"]);
-    await expect(cool.locator(".mkval.mksheet")).toContainText(["số của hãng", "số của hãng"]);
+    // so-hang-tiep D: spec-norm đọc "10.2 litres" (n1032) ra 10.2 L, màn in "10,2 L"; n1070 "10.2 (2.7)" dưới nhãn "litres (US gal)"
+    // đọc ra 10.2 L theo đơn vị nhãn (us-gal-tier4i, Khoa chốt 15/12/2026) → bản chuẩn một mục, màn MỘT ô (không cần luật màn).
+    await expect(cool.locator(".mkval.mksheet")).toHaveCount(1);
+    await expect(cool.locator(".mkval.mksheet")).toContainText(["10,2 L"]);
+    await expect(cool.locator(".mkval.mksheet")).toContainText(["số của hãng"]);
+    await expect(cool).not.toContainText("10.2 (2.7)");
     for (const x of [pow, dd(page, "Tốc độ quay"), cool]) { await expect(x.locator(".mkno")).toHaveCount(0); await expect(x.locator(".mkhid")).toHaveCount(0); }
     await expect(page.locator("#catBody .note.mkno")).toHaveCount(0);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);

@@ -28,6 +28,14 @@ const JET = ["| Model | 400V / 50Hz / 1500RPM | FAWDE Diesel Engine | Alternator
 
 // [key, label, value, ctx, expected subset] — expected.missing is compared as a set, other fields deep-equal.
 const CASES = [
+  // Nhãn "litres (US gal)" + ô "A (B)" (tờ perkins.com; us-gal-tier4i, Khoa chốt 15/12/2026 "lấy đơn vị nhãn dòng"): A L, số trong
+  // ngoặc (US gal) không đọc, không quy đổi.
+  ["coolant", "Total coolant capacity, litres (US gal)", "10.2 (2.7)", null, { num: 10.2, unit: "L", missing: [] }], // perkins n1070 1103A-33TG1
+  ["oil", "Total lubricating oil capacity, litres (US gal)", "8.0 (2.1)", null, { num: 8, unit: "L", missing: [] }], // perkins n1005 1104C-44TAG2
+  ["oil", "Total lubricating oil capacity, litres (US gal)", "157.5 (41.60)", null, { num: 157.5, unit: "L", missing: [] }], // perkins n1064
+  ["oil", "Total lubricating oil capacity, litres (US gal)", "26-30 (6.9-7.9)", null, { missing: ["value"] }], // perkins n1004: khoảng, như cũ
+  ["coolant", "Total coolant capacity, litres", "2.6 (0.7)", null, { missing: ["value"] }], // perkins n1057: nhãn không ghi số trong ngoặc là gì
+  ["oil", "Oil capacity (L)", "10.9 (Min.)", null, { missing: ["value"] }], // ngoặc là chữ, không phải số: như cũ
   // fuel
   ["fuel", "燃油消耗 (g/kw.h)", "≤210", null, { unit: "g/kWh", op: "≤", num: 210, missing: ["load"] }], // bdadl-shanghai
   ["fuel", "Fuel Cons.", "192", null, { unit: null, num: 192, missing: ["unit", "load"] }], // jet-power: no unit, no load written
