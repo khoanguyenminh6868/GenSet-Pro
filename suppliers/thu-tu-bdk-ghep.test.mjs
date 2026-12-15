@@ -11,11 +11,12 @@ process.env.GENBID_COMPOSED = "1";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import { fileURLToPath } from "node:url";
 import * as CB from "./config-bot.mjs";
 
 const CAT = globalThis.GenbidCatalog;
 const rec = (id) => JSON.parse(fs.readFileSync(new URL(`./cn/${id}.json`, import.meta.url), "utf8"));
-const SOURCES = new URL("./sources", import.meta.url).pathname;
+const SOURCES = fileURLToPath(new URL("./sources", import.meta.url));
 
 // Yêu cầu bộ điều khiển của gói, viết lại: AMF, 7 chức năng truyền thông, các bảo vệ / đo / hiển thị.
 const HSMT = [

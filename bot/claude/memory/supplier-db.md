@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 712171b8-1398-4e8a-b507-1e2692a83bce
-  modified: 2026-12-12T09:13:31.188Z
+  modified: 2026-12-15T11:57:19.988Z
 ---
 
 CSDL ở `suppliers/cn/<id>.json` (cả nước ngoài, `country` ghi nước thật). Mỗi thông tin có nguồn [n] + câu trích nguyên văn trong `sources/<id>/<n>.md`; `verify.mjs` kiểm bằng code; merge vào main thì workflow tự đăng web. Lệnh, cách đọc catalog PDF / OCR, bẫy cào: `suppliers/CLAUDE.md`.
@@ -62,3 +62,4 @@ CSDL ở `suppliers/cn/<id>.json` (cả nước ngoài, `country` ghi nước th
 Liên quan [[config-suggest]], [[quy-tac-luong]].
 - Tờ chính hãng (agy, perkins.com) là DÒNG RIÊNG trong hồ sơ hãng, KHÔNG sửa dòng NCC; Perkins trái số theo perkins.com (Khoa 14/12/2026).
 - Khoa 15/12/2026: trang động cơ công nghiệp của chính hãng (weichai-power "Industrial Engine") GIỮ làm động cơ của hãng, không thành tổ máy, đừng đề xuất bỏ. Tờ ghi tên máy khác trang: máy khác thật thì nạp thành máy mới (KP-D70P); trang sai tên thì sửa theo tiêu đề. Tờ chỉ ghi kVA hoặc in đảo kW (lees LSP88S3-E / LSP200S3-E): chỉ giữ kVA.
+- Máy TÀU (Khoa 15/12/2026, đổi ý): KHÔNG bỏ trang tổ máy / động cơ tàu; gắn phân loại "tàu" theo chữ nguồn, còn lại là "máy phát điện"; khôi phục trang tàu đã bỏ (#1764 mecca n190 / walter n116, #1730 huayuan n103 / n104); màn Tổ máy có bộ lọc loại này (khối lọc gọn 2 dòng). Gợi ý KHÔNG chọn máy tàu trừ khi HSMT ghi rõ tàu / marine (Khoa 15/12 ~19:00).

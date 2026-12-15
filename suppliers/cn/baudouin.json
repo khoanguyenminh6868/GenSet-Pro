@@ -2340,6 +2340,7 @@
         "| Engine dry weight with radiator and radiator pipes (kg) | 2017",
         "| Engine wet weight with radiator (includes oil, coolant) (kg) | 2162",
         "| Governor | ECU",
+        "| Governor steady state speed stability at constant load (ISO 8528-5 Class G3)2 | ≤ +/- 0.5 %",
         "| Diesel engine noise (Acoustic power level) (dB(A)) | 117.6",
         "| Noise - upper side (dB(A)) | 101.4",
         "| Noise - right side (view from flywheel) (dB(A)) | 101.5",

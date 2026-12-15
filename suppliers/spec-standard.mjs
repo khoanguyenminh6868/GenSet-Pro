@@ -707,13 +707,17 @@ export function makerSheetUses(facts, byId, uses = [], key = null) {
     if (RATED_KEYS.has(f.key)) continue;
     // A bore × stroke pair of makerConstCells: its line is "<bore line> <stroke line>", two rows of the same table.
     const pairOf = (t) => (t.rows || []).flatMap((a) => (t.rows || []).filter((b) => `${a} ${b}` === f.line).map((b) => [a, b]))[0] || null;
-    const ok = (t) => t.n === f.n && /^Datasheet: /.test(t.title || "") && !(t.header || []).length;
+    // Lớp ổn tần động cơ (`govClass`, lop-g-dong-co): fact `sheet` của modelFacts (tờ / trang của chính hãng, đúng một model) ở MỌI bảng
+    // của nguồn đó, kể cả bảng có tiêu đề cột ("2806J-E18TAG1 — Product Specifications") và bảng CAT.build đã đọc (baudouin n1021):
+    // CAT.build không bao giờ ra khoá này (nhãn NEVER), nên không đọc hai lần.
+    const gcl = f.key === "govClass" && f.sheet;
+    const ok = (t) => t.n === f.n && (gcl || (/^Datasheet: /.test(t.title || "") && !(t.header || []).length));
     // Several tables of one source n (Volvo Penta n1010: one table per model, the same "| Compression ratio | 18.1:1" in each): the
     // table whose title names THIS model first, then (a frame / series sheet) any table of that n holding the line.
     const has = (t) => ok(t) && ((t.rows || []).includes(f.line) || (f.makerConst && f.key === "bore" && pairOf(t)));
     const own = (s.specTables || []).findIndex((t) => has(t) && titleModelKeys(t.title, new Set([key])).includes(key));
     const ti = own >= 0 ? own : (s.specTables || []).findIndex(has);
-    if (ti < 0 || read.has(`${s.id}|${ti}`)) continue;
+    if (ti < 0 || (read.has(`${s.id}|${ti}`) && !gcl)) continue;
     const t = s.specTables[ti], parts = t.rows.includes(f.line) ? [f.line] : pairOf(t), row = t.rows.indexOf(parts[0]);
     if (!f.sheet && CAT.cellsOf(f.line).length !== 2) continue;
     if (ENGINE_NUM_KEYS.has(f.key) && (!/^\d/.test(String(f.value).trim()) || SAE_GRADE.test(String(f.value).trim()))) continue;
@@ -1346,6 +1350,7 @@ export function standardOf(suppliers, opts = {}) {
       // K2: dòng tự mâu thuẫn hình học của động cơ (geoRows / useGeo của config-bot, CHÍNH hàm Gợi ý dùng); chỉ khi có cả hai loại.
       const geo = part === "engine" ? geoRows(e.uses, rowsMap()) : null, geoBoth = geo && geo.bad && geo.good ? geo : null;
       // C7 web-dot-6 (catalog.js PART_CELLS_OWN): cells of the set's lines (or of the other part's) are the row's, not this model's.
+      // (on-ap-on-tan-sua C4: ô δU_st của tờ kaihua cũng `rowOnly`.)
       for (const u0 of e.uses) { const u = u0.specs?.some((x) => x.rowOnly) ? { ...u0, specs: u0.specs.filter((x) => !x.rowOnly) } : u0; if (u.specs?.length || u.encSpecs?.length) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key }, geoBoth ? geoBoth.of(null, u) : undefined); }
       // Loại tàu (may-tau-phan-loai, đề xuất chờ Khoa duyệt tên trường): CHỈ dòng `use: "marine"` (marine[] của hồ sơ NCC); dòng máy phát điện
       // không ghi trường, nên doc không có dòng tàu giữ y băm cũ.

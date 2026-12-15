@@ -73,6 +73,10 @@ export function makerSheet(text) {
   const frame = mecc ? C.keyOf(mecc).replace(/N$/, "") : C.keyOf(title.split(/[\s|]+/).find((w) => C.isCode(w)) || "");
   const rows = [];
   for (const l of lines) {
+    // Câu lớp ổn tần ISO 8528-5 của động cơ (lop-g-dong-co, Khoa duyệt 15/12/2026; C.govClassOf): giữ đúng đoạn câu nguyên văn ("l\tGoverning
+    // to ISO 8528-5 class G2 with isochronous capability" → bỏ dấu đầu dòng), config-bot.mjs modelFacts đọc thành fact `govClass`.
+    const gc = C.govClassOf(l);
+    if (gc) { if (!rows.includes(gc.quote)) rows.push(gc.quote); continue; }
     const c = C.cellsOf(l);
     if (c.length < 2 || l.length > 220 || rows.includes(l)) continue;
     const key = C.specKey(c[0]);

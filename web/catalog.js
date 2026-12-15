@@ -370,7 +370,8 @@
     ["excit", "alternator", "Kích từ", /excit|励磁|^\s*avr\s*[:：]?\s*$/i, null, /brush|self|pmg|shunt|arep|separately|自励|永磁|无刷|有刷/i],
     // Not "Telephone harmonic factor (THF)" / TIF: the telephone factors are another figure (all 38 values this key had were THF of shanhua; 24/11/2026).
     ["thd", "alternator", "Méo sóng hài (THD)", /harmonic|\bthd\b|谐波/i, /\bthf\b|\btif\b|telephone|电话/i, /\d\s*[%％]/],
-    ["vreg", "alternator", "Ổn định điện áp", /voltage\s*(regul|stab|stead)|调压/i, /time|时间/i, /\d\s*[%％]/i],
+    // ("Steady-state voltage deviation": nhãn ISO 8528-5 của δU_st, on-ap-on-tan-sua C4, Khoa duyệt 15/12/2026; kaihua 242 tờ, xinhengxin 2)
+    ["vreg", "alternator", "Ổn định điện áp", /voltage\s*(regul|stab|stead)|steady[\s-]*state\s*voltage\s*deviation|调压/i, /time|时间/i, /\d\s*[%％]/i],
     ["freg", "genset", "Ổn định tần số", /frequency\s*(regul|wav|recover|stab)|frequencyrecovery|smooth\s*speed/i, null, /\d\s*[%％s]/i],
     ["current", "genset", "Dòng điện định mức", /rated\s*current|电流/i, /breaker|断路器|空开|短路|short\s*-?\s*circuit/i, /^\d/],
     ["voltage", "genset", "Điện áp", /voltage|电压|điện áp/i, /dc|start|level|type|regul|stab|sudden|warp|dip|transient|drop|偏差|fre\w*\s*\/\s*volt|频率\s*\/\s*电压/i, /^\D{0,3}\d{3}/],
@@ -416,6 +417,27 @@
   // writes them as the set's (company names, e-mails, "突加" = transient dip at load ON, not a load step %): no key.
   const NEVER = /(?!)/;
   SPECS.push(["gsType", "genset", "Loại máy", NEVER, null, /^[^\d|]{2,40}$/], ["iso8528", "genset", "Cấp ISO 8528-5", NEVER, null, /^G[1-4]$/]);
+  // govClass (engine.governing_class, lop-g-dong-co, Khoa duyệt 15/12/2026 cau-hoi on-ap-on-tan-sua C2): lớp ổn tần ISO 8528-5 mà tờ HÃNG
+  // ĐỘNG CƠ ghi cho bộ điều tốc của chính động cơ. Nhãn không khớp gì (NEVER): chỉ `govClassOf` đọc, từ câu nêu rõ cả "ISO 8528-5" lẫn lớp
+  // G của bộ điều tốc (xem GOV_CLASS_RE); không suy theo kiểu điều tốc ("Electronic" không thành G3).
+  SPECS.push(["govClass", "engine", "Lớp ổn tần ISO 8528-5 (điều tốc động cơ)", NEVER, null, /^G[1-4]$/]);
+  // Ba dạng câu duy nhất (tìm hết ở tờ hãng động cơ 15/12/2026): Perkins tờ PDF / trang sản phẩm "Governing to ISO 8528-5 class G2 with
+  // isochronous capability" (17 tờ), Perkins 1104D "Electronic governing (conforms to Class G3 ISO 8528-5)" (2 trang), Baudouin 6M31G825/5
+  // "| Governor steady state speed stability at constant load (ISO 8528-5 Class G3)2 | ≤ +/- 0.5 %" (số 2 cuối nhãn là chú thích). KHÔNG
+  // đọc: câu ghi hai lớp ("ISO 8528-5 G2 and G3", tờ 5000 Series), câu năng lực nhận tải ("… with ISO 8528-5 Class G3 load acceptance",
+  // 404J-E22TAG), câu của TỔ MÁY ("The generator set complies with ISO 8528-5, Class G3"), "G3 Class(ISO 8528-5)" không nói điều tốc
+  // (HD Hyundai), câu bị PDF hai cột cắt đôi (Volvo Penta "Engine speed governing in" / "accordance with ISO 8528-5 G3.").
+  // Trả { value: "G2", quote: đoạn nguyên văn khớp } hoặc null; `quote` là dòng lưu ở bảng tờ (verify.mjs tìm nguyên văn trong nguồn).
+  const GOV_CLASS_RE = [
+    /\bGoverning to ISO 8528-5 class (G[1-4]) with isochronous capability\b/i,
+    /\bElectronic governing \(conforms to Class (G[1-4]) ISO 8528-5\)/i,
+    /^\| Governor steady state speed stability at constant load \(ISO 8528-5 Class (G[1-4])\)\d? \| [^|]+$/i,
+  ];
+  const govClassOf = (line) => {
+    const s = String(line ?? "").trim();
+    for (const re of GOV_CLASS_RE) { const m = s.match(re); if (m) return { value: m[1].toUpperCase(), quote: m[0] }; }
+    return null;
+  };
   const NEW_KEYS = new Set(NEW_SPECS.map(([k]) => k));
   // Ô CHỈ ghi đơn vị của khoá mới ở bảng nhãn ("| Exhaust Gas Flow: Prime | m³/min (cfm) | 193 (6816)", "| Cooling Fan Air Flow | m3/min | 130",
   // "| Maximum Allowable Back Pressure: | kPa (in Hg) | 6 (1.8)"): không là giá trị, giữ ở `unitCell` cho spec-norm (chỉ khoá mới; UNIT_CELL cũ giữ nguyên).
@@ -4501,8 +4523,12 @@
       ["alternator", "altitude", /^Altitude$/], ["alternator", "excit", /^Exciter Type$/], ["alternator", "insul", /^Insulation Class\/Temperature Rise$/],
       ["alternator", "tif", /^Telephone Influence Factor \(TIF\)$/], ["alternator", "thf", /^THF$/], ["alternator", "eff", /^Alternator Efficiency$/],
       ["genset", "vAdjust", /^Related range of voltage setting$/], ["genset", "freg", /^Steady-state frequency band$/],
+      // (δU_st theo chữ ISO 8528-5 dưới "GENERATING SET DATA": ô ổn áp của tổ máy, khoá `vreg`; on-ap-on-tan-sua C4, Khoa duyệt 15/12/2026)
+      ["genset", "vreg", /^Steady-state voltage deviation$/],
     ].map(([part, key, label, join]) => ({ part, key, label, join }));
-    o.specs.push(...sheetLabels(L, D, S, keep, o.notes));
+    // δU_st là số của TỔ MÁY (C1: chỉ cho chính dòng): `rowOnly`, không vào fact / bản chuẩn của model đầu phát (đo top 30 lần đầu: ô này
+    // vào fact đầu phát làm 731 dòng NCC khác +30 và 240 dòng −300 theo số tổ máy kaihua).
+    o.specs.push(...sheetLabels(L, D, S, keep, o.notes).map((sp) => (sp.key === "vreg" ? { ...sp, rowOnly: true } : sp)));
     // Fuel: "| @ | 100% (Prime Power) Load | 189g/kWh | 244L/h", or the same run over the next one or two lines ("| … | 189" +
     // "| g/kWh | 244" + "L/h"): the figure written right before "L/h" (g/kWh not read: one figure per load), its load from the line.
     for (const [key, load] of [["fuel", "100%"], ["fuel75", "75%"], ["fuel50", "50%"]]) {
@@ -4869,6 +4895,10 @@
       if (ind) { keepOf(ind); by[main].push({ key: "asp", label: "Induction", value: ind[1] }); if (ind[2]) by[main].push({ key: "aircool", label: "Induction", value: `AIR TO ${ind[3]} CHARGE COOLED` }); }
       put("cooling", "Cooling Method", word("Cooling Method"));
       put("gov", "Governing Type", word("Governing Type"));
+      // "| Governing Class | ISO 8528 G3": cấp ISO 8528-5 của TỔ MÁY (khoá genset `iso8528`, on-ap-on-tan-sua C4, Khoa duyệt 15/12/2026; 62 tờ
+      // G2 / G3). Chỉ đúng dạng "ISO 8528 G1–G4": "ISO 8528" không cấp (14 tờ), "IS0 8528 G3" (chữ số 0, 3 tờ), "ISO 8528 3G" (1 tờ) không đọc.
+      const gc = word("Governing Class"), gcm = gc && gc.v.match(/^ISO 8528 (G[1-4])$/);
+      if (gcm) { keep(gc.i); by[main].push({ key: "iso8528", label: "Governing Class | ISO 8528", value: gcm[1] }); }
       put("compr", "Compression Ratio", word("Compression Ratio"));
       // "61.1 (3730)": a litre figure with one decimal is left empty, the rule `litreRounded` of LABEL_SPEC_SHEETS (soát #1604 lỗi 2:
       // "61.1" < HSMT "≥ 61.123 L" dropped 5016-E61TRG3); bore × stroke stays.
@@ -13177,7 +13207,7 @@
 
   // fuelOf(table, url, line?): { fuel, from, why } or null (the rule of the section "Fuel of a table and of its rows").
   const fuelOf = (t, url, line = null) => fuelFrom(fuelSigns(t, url), line);
-  const api = { build, builder, fuelOf, useOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, HEADER_VOLTS, V_LISTED_SHEETS, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, gensetKeyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, COLUMN_FIRST, V_SECOND_ENGINE, sheetPick, setVoltKey, SHEET_FORMATS, makerAcrossFacts, makerList, isPageNo, isSheetNo, KP_OCR_ROWS, kpOcrLine, KP_TEN_TRANG_SAI: KP_TEN_TRANG_SAI.map(({ n, from, to, pageTitle, khoa, why }) => ({ n, from, to: to[0], title: pageTitle, khoa, why })) };
+  const api = { build, builder, fuelOf, useOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, HEADER_VOLTS, V_LISTED_SHEETS, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, gensetKeyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, COLUMN_FIRST, V_SECOND_ENGINE, sheetPick, setVoltKey, SHEET_FORMATS, makerAcrossFacts, govClassOf, makerList, isPageNo, isSheetNo, KP_OCR_ROWS, kpOcrLine, KP_TEN_TRANG_SAI: KP_TEN_TRANG_SAI.map(({ n, from, to, pageTitle, khoa, why }) => ({ n, from, to: to[0], title: pageTitle, khoa, why })) };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GenbidCatalog = api;
 })(typeof window !== "undefined" ? window : globalThis);

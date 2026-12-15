@@ -46,7 +46,8 @@ test("bảng không phải tờ (mọi NCC) không cho gsType / iso8528", () => 
   for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
     const s = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
     if (!s.specTables?.length || s.status === "incomplete") continue;
-    const parts = new Set(s.specTables.filter((t) => IDS.includes(s.id) && C.isSheetNo(t.n)).map((t) => t.n));
+    // fg-wilson: tờ "Governing Class | ISO 8528 Gx" cũng cho iso8528 (on-ap-on-tan-sua C4, Khoa duyệt 15/12/2026), chỉ ở bảng tờ.
+    const parts = new Set(s.specTables.filter((t) => [...IDS, "fg-wilson"].includes(s.id) && C.isSheetNo(t.n)).map((t) => t.n));
     for (const o of C.fromSupplier(s, [])) if (!parts.has(o.n)) assert.ok(!(o.specs || []).some((sp) => sp.key === "gsType" || sp.key === "iso8528"), `${s.id} n${o.n}`);
   }
 });
