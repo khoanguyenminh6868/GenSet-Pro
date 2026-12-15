@@ -46,6 +46,7 @@
     "engine.aspiration": { "kind": "enum", "basis": "values + same của spec-fields.json" },
     "engine.charge_cooling": { "kind": "text", "must": "air|water|intercool|aftercool|中冷", "basis": "phải nêu môi chất làm mát khí nạp" },
     "engine.governor": { "kind": "enum", "basis": "values + same của spec-fields.json" },
+    "engine.governing_class": { "kind": "enum", "basis": "values của spec-fields.json (G1–G4; lop-g-dong-co, Khoa duyệt 15/12/2026)" },
     "engine.cooling": { "kind": "text", "must": "water|wasser|liquid|air|radiator|coolant|水|风", "basis": "COOL của catalog.js: phải nêu môi chất" },
     "engine.starting": { "kind": "text", "must": "electr|start|\\d\\s*v|air|pneum|manual|recoil|hand|电|气", "basis": "phải nêu cách khởi động / điện áp khởi động" },
     "engine.coolant_capacity": { "kind": "number", "range": [0.5, 5000], "units": ["L"], "kinds": ["volume"], "basis": "dữ liệu cn/ 18-510 L; dải lỏng", "review": true },

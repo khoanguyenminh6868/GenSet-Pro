@@ -183,15 +183,22 @@ and anything it cannot find is marked "chưa khớp nguồn" on the web.
    A bare figure of the HSMT (no ≥ / ≤ / "tối thiểu" / "tối đa", e.g. "Dung tích xi lanh 11.051 L") (Khoa, 2026-11-03):
    for a figure where more is better (power, displacement, cylinders, tank, battery Ah, insulation class, IP, hours...)
    it is the least accepted: a value at or above it is `met`, below it `not_met`. For a figure with no better side (bore,
-   stroke, dimensions, weight, a speed or voltage of a design) a different value is `unclear`, with
+   stroke, dimensions, weight, a voltage of a design) a different value is `unclear`, with
    the offered value in `offered` and a `note` saying it differs from the HSMT, never `not_met`; the same value is `met`.
+   Except the engine speed (Khoa, 2026-12-15): "1500 v/p" is the exact one, "≤ 1500 v/p" a most; the code compares it
+   with the speed the configuration's own row (or the engine maker's one-speed sheet, or the row's Hz with the poles a
+   source gives) writes and puts `met` / `not_met` (1800 v/p against 1500 is `not_met`, the configuration is dropped);
+   no source giving the speed stays `unclear` (never turn Hz into v/p yourself).
+   Cylinders, compression ratio, governor (Khoa, 2026-12-15): when NO source of the engine (supplier rows, maker's
+   sheet, "Thông số theo model", a page you quote) gives it, the code writes `not_met` and the configuration is dropped;
+   so look for it in "Thông số theo model" and quote it, and prefer candidates whose engine states them.
    Except the compression ratio (Khoa, 2026-11-20 and 2026-12-13: "nếu không thỏa yêu cầu tỉ số nén phải đánh là không
    đạt"): a bare ratio ("Tỉ số nén | 14 : 01") is the exact one asked; "≥ / > / tối thiểu / hoặc tốt hơn" a least, "≤ / <
    / tối đa" a most, two limits / "16 - 18:1" / "17 ± 0,5" a range (both ends included). A value only rounded otherwise
    (14,0:1, 14,1:1 against 14:1) is the same; at a limit written with > / < it is `unclear`. Every source of the engine
    outside what is asked (13,6:1 / 16:1 against 14:1; 16,5:1 against "≥ 17:1") is `not_met`, at level core, even when
    other figures look good; some sources inside and some outside, or a source you cannot read, is `unclear` with every
-   figure and its source in `offered` / `note`; no source giving it is `unclear` (never guess a ratio). A ratio the HSMT
+   figure and its source in `offered` / `note`; no source giving it: never guess a ratio (the code writes `not_met`, above). A ratio the HSMT
    gives only "tham khảo" / "tương đương", or "khoảng 17" with no two ends, is compared as before. Every configuration is
    graded on it, a supplier row, a configuration of your own or one found on the internet (its page's figure). The code
    checks this too: it adds the requirement when the HSMT states it and you did not list it, and writes `not_met` /
