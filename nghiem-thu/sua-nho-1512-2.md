@@ -27,3 +27,6 @@ XONG (trừ PR 4, chờ #1666) — sua-nho-1512-2, 15/12/2026 (Khoa duyệt 15/1
 
 ### PR 5
 - Đo top 30: xong (xem tóm tắt; dòng ở phần "# PR 5" của .tsv).
+
+### PR 5 đo lại trên base mới (15/12)
+- main 21b9f249 ↔ 7bcadb46 (base #1737 đổi sang main sau squash #1713): 3 lượt đổi, cùng 3 lượt và cùng mọi dòng vào / ra như lượt trên e8a2f43c; `all` mất đúng 6 dòng fg-wilson 1 pha, 0 dòng thêm. SHA chốt PR 5: `7bcadb46361038f7f7ccf81967e3b34cecf5d484`, CI xanh.
