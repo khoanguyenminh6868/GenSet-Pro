@@ -1,4 +1,5 @@
 # loc-dong-co-tiep — 2026-12-15 ~03:40 UTC
+- 05:40 UTC: #1741 đã merge. Điều phối đổi base #1752 sang main và gộp main vào c2 / c3. Đầu hiện tại: #1752 **3b325ec3** (CI xanh: web, khong-cat-chu, suppliers, api, server), #1753 **e7cdc944** (CI xanh). Cả hai không xung đột; điều phối sẽ merge, phiên này không đẩy thêm lên c2 / c3. #1756 (2ebb01c6) và #1757 (fa493b2f) xanh, không xung đột, chờ merge sau #1752 / #1753.
 - XONG C2: PR nháp **#1752** `feat/loc-dong-co-c2` (base feat/loc-dong-co-cs của #1741), đầu **0deded004cc75f14605ff492855c89ebc74ddef3**. 4 động cơ Lister Petter đổi khí thải sang "Stage …"; 697 doc bản chuẩn có thêm `word`; bot không đọc khí thải bản chuẩn nên không đo top 30.
 - XONG C3: PR nháp **#1753** `feat/loc-dong-co-c3` (base feat/loc-dong-co-c2), đầu **9782b11638ac2f2610064b317afa14e387176285**. 19 động cơ đổi: làm mát 15, nạp khí 13, khởi động 4.
 - CI XANH: #1752 trên 0deded00 có web, khong-cat-chu, suppliers, api, server (Supabase Preview bỏ qua). #1753 trên 9782b116 có web, khong-cat-chu, suppliers, server (không có job api vì không sửa web/api). Ngừng đẩy.

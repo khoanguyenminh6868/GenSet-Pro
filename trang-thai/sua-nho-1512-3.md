@@ -1,0 +1,6 @@
+- 15/12/2026 ~04:20 UTC: XONG mọi mục (0–6). Không merge, ngừng đẩy.
+- #1717 claude/dien-ap-hsmt 2d17a749 (D3 22/0,4 kV + gộp main) · #1736 claude/dien-ap-nhom 1def1fae (gộp #1717 mới)
+- #1744 mục 1 uleengen 76f24ec1 · #1746 mục 2 fg-wilson pha (chồng #1737) 65ec3b88 · #1745 mục 4 416 V (chồng #1736) ef16778d
+- #1749 mục 5 Zero emission 93bb8262 · #1751 mục 6 tecgen n795 7f04b7d2 · mục 3: không PR (lees / xingguang không phải máy tàu)
+- CI xanh trên đúng các SHA trên. Top 30: #1744 0 lượt; #1717 ↔ main 445 lượt (chỉ ±5); #1736 ↔ #1717 9; #1745 ↔ #1736 4 (381 dòng +10, giải thích hết); #1749+#1751 0.
+- Báo cáo nghiem-thu/sua-nho-1512-3.md (+ .tsv). Câu hỏi cau-hoi/sua-nho-1512-3.md: C1 (hsmttext cáp 0,6/1 kV), C2 (mecca n190 / walter n116 máy tàu), C3 (green-power 403J-11G (M)); không câu nào chặn.
