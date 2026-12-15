@@ -490,7 +490,10 @@
       notes = [v.duty ? DUTY_VI[v.duty] || v.duty : "", v.connection || "", v.insulation_rise ? `tăng nhiệt ${v.insulation_rise}` : "", v.efficiency_pct != null ? `hiệu suất ${num(v.efficiency_pct)}%` : "",
         v.rpm != null ? `${num(v.rpm)} v/p` : "", v.winding ? `dây quấn ${v.winding}` : "", v.ambient_c != null ? `môi trường ${num(v.ambient_c)} °C` : ""].filter(Boolean);
     } else if (fid === "emission" && Array.isArray(v)) {
-      text = v.map((x) => (x && typeof x === "object" ? [x.scale, x.level].filter((y) => y != null && y !== "").join(" ") : String(x))).join(", ");
+      // Thang null: chữ nguồn giữ ở `word` ("Tier" / "Stage", loc-dong-co-tiep C2) hiện trước mức, KHÔNG gán thang EPA / EU
+      // (Khoa duyệt 15/12/2026, C1 của cau-hoi/loc-dong-co-tiep.md); ghi chú "nguồn không ghi thang tiêu chuẩn" giữ nguyên.
+      const W = { Tier: "Tier", Stage: "Stage" };
+      text = v.map((x) => (x && typeof x === "object" ? [x.scale ?? W[x.word] ?? null, x.level].filter((y) => y != null && y !== "").join(" ") : String(x))).join(", ");
     } else if (fid === "io" && v && typeof v === "object") {
       head = IO_VI[v.kind] || String(v.kind || ""); text = num(v.count);
     } else if (fid === "made_in") {
