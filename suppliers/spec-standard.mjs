@@ -14,6 +14,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { sourceRatings, modelFacts, isEngineMakerOf, geoRows, engineDispVoters, rowsMapOf, titleModelKeys, RATED_KEY } from "./config-bot.mjs";
 import { ONE_SOURCE_FILE, readOneSource, oneSourcePick } from "./one-source-rules.mjs";
 import { controllerFeatures, ctlFeatureFields } from "./controllers-features.mjs";
+import { manualIndex, manualFields } from "./ctl-manual.mjs";
 import { norm } from "./verify.mjs";
 import { hzSpeeds, sheetPoles, rowPoles } from "./ratings.mjs";
 
@@ -346,9 +347,30 @@ class Bag {
     if (src?.supplierId) e.suppliers.add(src.supplierId);
     if (src?.supplierId && !(this.excl && this.excl(src.supplierId, src.n))) e.mk.add(src.supplierId);
   }
-  fields() {
+  // `extra` (so-hang-con-thieu): Bag RIÊNG của số tờ hãng mà Gợi ý cấu hình không đọc (makerExtUses / makerPowerItems). Gộp SAU khi
+  // danh sách của Bag này đã sắp: mục cùng khoá nhận thêm id (`ext` = id chỉ góp qua extra; raw / src / thứ tự giữ nguyên), mục chỉ có ở
+  // extra nối vào CUỐI danh sách của trường (`ext` = mọi id). Bỏ id `ext` (std-engine.mjs noExt) ra đúng danh sách như khi không có extra.
+  fields(extra = null) {
+    const res = this.listOf(), add = extra ? extra.listOf(true) : {};
+    for (const [fid, xs] of Object.entries(add)) {
+      const tail = [];
+      for (const x of xs) {
+        const o = (res[fid] || []).find((y) => y._key === x._key);
+        if (!o) { x.ext = x.ids ? [...x.ids] : []; tail.push(x); continue; }
+        const own = new Set(o.ids || []), ext = (x.ids || []).filter((id) => !own.has(id));
+        if (!ext.length) continue;
+        o.ids = [...own, ...ext].sort(cmp); o.suppliers = o.ids.length; o.ext = ext.sort(cmp);
+        if (o._mk || x._mk) o._mk = [...new Set([...(o._mk || []), ...(x._mk || [])])].sort(cmp);
+      }
+      if (tail.length) res[fid] = [...(res[fid] || []), ...tail];
+    }
     const out = {};
-    for (const e of this.m.values()) (out[e.fid] ||= []).push(e);
+    for (const fid of Object.keys(res).sort()) out[fid] = res[fid].map((o) => { delete o._key; return o; });
+    return out;
+  }
+  listOf() {
+    const out = {};
+    for (const [key, e] of this.m) (out[e.fid] ||= []).push({ ...e, _key: key });
     const res = {};
     for (const fid of Object.keys(out).sort()) {
       res[fid] = out[fid].map((e) => {
@@ -373,6 +395,7 @@ class Bag {
           if (ok.length) o.geoOk = ok;
         }
         if (this.excl) o._mk = [...e.mk].sort(cmp);
+        Object.defineProperty(o, "_key", { value: e._key, enumerable: false, configurable: true, writable: true });
         return o;
       }).sort((a, b) => b.suppliers - a.suppliers || cmp(stable(a.value), stable(b.value)) || cmp(stable(a.cond), stable(b.cond)) || cmp(stable(a.missing), stable(b.missing)));
     }
@@ -462,6 +485,45 @@ export function dotPairsOf(sp) {
   if (!dotted(sp.value)) return undefined;
   return pairsIn(sp.label, NFKC(sp.value).replace(new RegExp(DOT_GAP.source, "g"), "$1.$2"), 1);
 }
+// (d) Ô "HP / tốc độ" (dong-co-chuan-hoa-43, Khoa 14/12/2026 "cặp công suất / tốc độ đọc thành số + rpm; HP giữ HP"): yangdong n109
+//     "| Rated power (HP) | 75/3000 | …" — spec-norm không đọc (nhãn chỉ nêu HP, ô hai số: `ambiguous`, không số). Bản chuẩn đọc số
+//     đầu là HP nguồn ghi, số sau là tốc độ CHỈ khi cùng luật spec-norm đã dùng cho ô "18kw/1500" (`kwSpeed`): nhãn nêu HP / PS và
+//     không nêu kW / tốc độ, ô đúng "a/b", b là một tốc độ chuẩn (1000 / 1200 / 1500 / 1800 / 3000 / 3600) và b > 3a (không mức
+//     công suất nào gấp 3 lần mức kia). Chỉ bản chuẩn (power_hp, không quy đổi); catalog / modelFacts (Gợi ý cấu hình) không đổi.
+const STD_SPEEDS = [1000, 1200, 1500, 1800, 3000, 3600];
+export function hpSpeedOf(sp, n) {
+  if (!n || sp.key !== "engPower" || n.num != null || (n.unit !== "hp" && n.unit !== "PS") || !(n.missing || []).includes("ambiguous")) return null;
+  const label = NFKC(sp.label ?? "");
+  if (!/\b(?:hp|bhp|ps)\b/i.test(label) || /kw|rpm|r\/min|speed|转速/i.test(label)) return null;
+  const m = NFKC(sp.value).match(/^\s*(\d+(?:\.\d+)?)\s*\/\s*(\d{4})\s*$/);
+  if (!m) return null;
+  const a = Number(m[1]), b = Number(m[2]);
+  if (!(a > 0 && STD_SPEEDS.includes(b) && b > 3 * a)) return null;
+  return { ...n, num: a, cond: { ...(n.cond || {}), rpm: b }, missing: (n.missing || []).filter((x) => x !== "ambiguous" && x !== "speed") };
+}
+// (e) Ô dính số (dong-co-chuan-hoa-43, Khoa 14/12/2026: "ô dính số sửa bằng ngoại lệ tường minh, chỉ khi chính trang nguồn chứng
+//     minh"): fdk-energy in mất dấu "/" của cặp "kW / tốc độ". Mỗi ca: NCC + n + nhãn + ô nguyên văn, ô đọc lại, và các dòng của CHÍNH
+//     tệp nguồn chứng minh (nhãn ghi "(KW/RPM)", dòng standby cùng tờ ghi "…/1500", tờ ghi tốc độ định mức 1500 rpm): ô = số kW +
+//     "1500". Tách khác (961/500, 9615/00) trái tốc độ tờ ghi. Chỉ bản chuẩn; `raw` vẫn là ô nguồn. Dòng nguồn đổi → hết hiệu lực
+//     (ô về nguyên văn, xem powerOf của web/spec-std.js).
+export const POWER_CELL_FIX = [
+  { s: "fdk-energy", n: 1007, model: "6BT5.9G2", label: "Prime power / Speed (KW/RPM)", cell: "961500", to: "96/1500",
+    proof: ["| Prime power / Speed (KW/RPM) | 961500", "| Standby power/ Speed (KW/RPM) | 106/1500", "| Output Frequency / Rated speed | 50Hz/1500rpm", "| Rated speed | 1500 rpm"] },
+  { s: "fdk-energy", n: 1274, model: "8M33D975E310", label: "Prime power / Speed (KW/RPM)", cell: "8901500", to: "890/1500",
+    proof: ["| Prime power / Speed (KW/RPM) | 8901500", "| Standby power/ Speed (KW/RPM) | 975/1500", "| Output Frequency / Rated speed | 50Hz/1500rpm", "| Rated speed | 1500 rpm"] },
+];
+// → chữ ô đã sửa của một ca POWER_CELL_FIX còn đúng nguồn; null nếu không phải ca nào / nguồn không còn đủ dòng chứng minh.
+export function powerCellFixOf(supplierId, n, sp) {
+  if (sp.key !== "engPower") return null;
+  const e = POWER_CELL_FIX.find((x) => x.s === supplierId && x.n === n && x.label === NFKC(sp.label ?? "") && x.cell === NFKC(sp.value ?? ""));
+  const L = e && linesOfSource(supplierId, n);
+  return L && e.proof.every((l) => L.filter((x) => x === l).length === 1) ? e.to : null;
+}
+// Ô / nhãn công suất động cơ ghi đúng chữ "kWm" ("kWm", "KWM", "kW m", "kW(m)"; man-dong-co-2 C1): flywheel / mechanical / bkW không
+// tính (nguồn ghi chữ khác, đơn vị in vẫn là chữ "kW" nguồn ghi).
+const KWM_WRITTEN = /kw\s*\(?\s*m\b\)?|kwm(?![a-z])/i;
+export const kwmWritten = (sp) => KWM_WRITTEN.test(NFKC(`${sp.label ?? ""} | ${sp.value ?? ""}`));
+export const bhpWritten = (sp) => /\bbhp\b/i.test(NFKC(`${sp.label ?? ""} | ${sp.value ?? ""}`));
 // The extra engine power items of one reading, each { r, n } (n: the reading that gives the figure, for the audit).
 function extraPower(f, n, sp, r, dot) {
   const need = (m, nn) => { if (f.cond?.includes("rating") && !nn?.cond?.rating && !nn?.cond?.ratings && !m.includes("rating")) m.push("rating"); return m; };
@@ -491,6 +553,12 @@ function addSpecs(bag, part, u0, rows, audit, ctx, geo = undefined) {
   for (const n of norm) { const k = `${n.key} ${n.raw.label} ${n.raw.value}`; if (!nOf.has(k)) nOf.set(k, n); }
   for (const sp of u.specs || []) {
     let n = nOf.get(`${sp.key} ${sp.label ?? ""} ${sp.value ?? ""}`) || null;
+    // dong-co-chuan-hoa-43: ô dính số theo ngoại lệ tường minh (đọc lại ô đã sửa, `raw` vẫn là ô nguồn), rồi ô "HP / tốc độ".
+    const cellFix = part === "engine" ? powerCellFixOf(u.supplierId, u.n, sp) : null;
+    const pre = [];
+    if (cellFix) { const n2 = SN.normalizeRecord({ ...u, specs: [{ ...sp, value: cellFix }] }, rows)[0]; if (n2 && n2.num != null) { n = { ...n2, raw: n ? n.raw : n2.raw }; pre.push("ngoai-le-o-dinh-so"); } }
+    const hps = part === "engine" && !cellFix ? hpSpeedOf(sp, n) : null;
+    if (hps) { n = hps; pre.push("hp-toc-do"); }
     let f = fieldFor(part, sp, n);
     if (!f) { if (byKey[part][sp.key]) audit?.({ part, ...ctx, u, sp, n, drop: "load-khac" }); continue; }
     const coolOnly = part === "engine" && f.id === "aspiration" && !n && CHARGE_COOL_ONLY.test(NFKC(sp.value));
@@ -528,6 +596,7 @@ function addSpecs(bag, part, u0, rows, audit, ctx, geo = undefined) {
     const r = cut ? { value: cut.value, unit: null, cond: null, missing: [], rules: ["ghep-dong-ke"], joined: cut.joined, joinedLines: cut.joined }
       : valueOf(f, n, sp, f.type === "enum" && !n ? nextCellOf(u.line, sp.value) : null);
     if (coolOnly) extra = [...extra, "nap-khi-chi-lam-mat"];
+    extra = [...pre, ...extra];
     if (extra.length) r.rules = [...(r.rules || []), ...extra];
     // A cell of the excitation system that also says brushless: a second value, in its own field; raw is the source text of both.
     // Same for a cell of the alternator TYPE that affirms brushless (Khoa 25/11/2026): the type stays as written, brushless is added.
@@ -562,11 +631,21 @@ function addSpecs(bag, part, u0, rows, audit, ctx, geo = undefined) {
     if (sp.joinedCells && !sp.fixed) r.rawJoined = true;
     if (f.cond?.includes("rating") && !n?.cond?.rating && !n?.cond?.ratings && !r.missing.includes("rating")) r.missing.push("rating");
     if (!n) for (const c of f.cond || []) if (!r.missing.includes(c)) r.missing.push(c);
+    // Đơn vị như nguồn ghi (man-dong-co-2 C1, Khoa 14/12/2026 "nguồn sao ghi vậy"): mục kW của ô / nhãn ghi CHỮ "kWm" lưu
+    // unit "kWm"; còn lại giữ "kW". Hai đơn vị là hai mục (khoá Bag có đơn vị): cùng số khác đơn vị không gộp số NCC.
+    const kwm = part === "engine" && f.id === "power_kwm" && kwmWritten(sp);
+    if (kwm && r.unit === "kW") { r.unit = "kWm"; r.rules = [...(r.rules || []), "nguon-ghi-kwm"]; }
+    // Cùng luật cho mã lực (so-hang-con-thieu, soát #1710): ô / nhãn ghi chữ "bhp" ("Gross bhp", Perkins 403D-15G n1027) → unit "bhp", màn
+    // in "bhp" như nguồn, không in "HP". Mã lực không vào Gợi ý cấu hình (power_hp không là trường bot đọc).
+    const bhp = part === "engine" && f.id === "power_kwm" && bhpWritten(sp);
+    if (bhp && /^hp$/i.test(r.unit || "")) { r.unit = "bhp"; r.rules = [...(r.rules || []), "nguon-ghi-bhp"]; }
     if (!dot) {
       bag.add(f.id, r, srcOf(u), GEO_FIELDS.has(f.id) ? geo : undefined);
       audit?.({ part, ...ctx, u, sp, n, fid: f.id, value: r.value, rules: r.rules, joined: r.joined });
     }
     if (part === "engine" && f.id === "power_kwm") for (const x of extraPower(f, n, sp, r, dot)) {
+      if (kwm && x.r.unit === "kW") x.r = { ...x.r, unit: "kWm", rules: [...(x.r.rules || []), "nguon-ghi-kwm"] };
+      if (bhp && /^hp$/i.test(x.r.unit || "")) x.r = { ...x.r, unit: "bhp", rules: [...(x.r.rules || []), "nguon-ghi-bhp"] };
       bag.add(f.id, x.r, srcOf(u));
       audit?.({ part, ...ctx, u, sp, n: x.n, fid: f.id, value: x.r.value, rules: x.r.rules, extra: true });
     }
@@ -635,6 +714,275 @@ export function makerSheetUses(facts, byId, uses = [], key = null) {
     const value = joined && parts.every((p) => /\d\s*mm\s*$/i.test(String(p)) || /^\|\s*(?:bore|stroke)\s*\(?mm\)?\s*\|/i.test(String(p))) ? `${f.value} mm` : f.value;
     out.push({ kind: "engine", supplierId: s.id, n: t.n, table: ti, row, model: null, line: joined ? null : f.line,
       ...(joined ? { lines: { rows: parts, header: [] } } : {}), specs: [{ key: f.key, label: f.label, value, ...(joined ? { joinedCells: true } : {}) }], makerSheet: true });
+  }
+  return out;
+}
+
+// ---------- Số hãng mà modelFacts không mang (so-hang-con-thieu, điều phối 15/12/2026: "có số của hãng thì in đậm") ----------
+// modelFacts (Gợi ý cấu hình) bỏ hẳn tốc độ và nước làm mát (ROW_ONLY của config-bot: số đi theo dòng tổ máy) và makerSheetUses bỏ công
+// suất (RATED_KEYS), nên màn nói "Không có thông tin chính thức từ hãng" cho mục mà tờ hãng CÓ ghi (Perkins 1103A-33TG1: "| Total coolant
+// capacity | 10.2 litres", n5001 "Prime kWm | Standby kWm" 41 / 46 ở 50 Hz). Các mục dưới vào bản chuẩn với cờ hãng (`maker` như mọi
+// mục khác) và `ext` = id NCC chỉ góp qua đường này: Gợi ý cấu hình (std-engine.mjs) bỏ đúng phần đó, nên bot thấy bản chuẩn y như trước.
+// Không quy đổi, không suy ra: số, đơn vị (kWm / kW), mức, tốc độ, tần số, gross / net đều là chữ in trên chính dòng / tiêu đề của nguồn.
+export const ROW_ONLY_SHEET_KEYS = new Set(["speed", "coolant"]);
+// (1) Tốc độ / nước làm mát trên TỜ MỘT MODEL của hãng: chỉ bảng mà modelFacts đã nhận là tờ riêng của model (fact `sheet` của NCC
+// engine_maker, cùng chốt bảng với makerSheetUses: "Datasheet: …", không dòng tiêu đề cột, tiêu đề ghi model này); mỗi dòng đúng
+// khoá catalog (specKey / lineKey), mỗi ô giá trị khớp mẫu của khoá và bắt đầu bằng chữ số là một số. Tờ mới (PR #1696) tự vào khi
+// modelFacts nhận tờ. Bảng đã có trong e.uses (CAT.build đọc) không đọc lần hai.
+export function makerExtUses(facts, byId, uses = [], key = null) {
+  const read = new Set(uses.map((u) => `${u.supplierId}|${u.table}`)), tables = new Map();
+  for (const f of facts || []) {
+    const s = byId.get(f.supplierId);
+    if (s?.role !== "engine_maker" || !f.sheet || f.makerConst || f.across) continue;
+    const ti = (s.specTables || []).findIndex((t) => t.n === f.n && /^Datasheet: /.test(t.title || "") && !(t.header || []).length && (t.rows || []).includes(f.line) && titleModelKeys(t.title, new Set([key])).includes(key));
+    if (ti >= 0 && !read.has(`${s.id}|${ti}`)) tables.set(`${s.id}|${ti}`, { s, ti });
+  }
+  const out = [];
+  for (const { s, ti } of [...tables.values()].sort((a, b) => cmp(a.s.id, b.s.id) || a.ti - b.ti)) {
+    const t = s.specTables[ti];
+    // Tờ của một HỌ model ("Datasheet: 4008TAG1A/2A", "2806C-E18TAG/TTAG"): tiêu đề có "/" sau mã → số của tờ có thể là của model khác.
+    if (/\S\/\S/.test(String(t.title).replace(/^Datasheet:\s*/, "").split(/\s+[—–-]\s+/)[0])) continue;
+    t.rows.forEach((line, row) => {
+      const c = CAT.cellsOf(line);
+      if (c.length < 2) return;
+      const k0 = CAT.specKey(c[0]), k = CAT.lineKey ? CAT.lineKey(k0, c) : k0;
+      if (!ROW_ONLY_SHEET_KEYS.has(k) || CAT.SPEC[k]?.scope !== "engine") return;
+      // Nước làm mát: chỉ DUNG TÍCH ("Total coolant capacity"); "Ambient coolant clearance TAG1A | 41˚C" (nhiệt độ) khoá catalog cũng
+      // là coolant nhưng không phải trường này.
+      if (k === "coolant" && (!/capacity|volume|容量|容积/i.test(c[0]) || /temp|clearance|ambient|pressure|flow|温度|压力|流量/i.test(c[0]))) return;
+      // "| Total coolant capacity | 61 litres | 16.1 US gal" (tờ Perkins): MỘT dung tích ghi hai đơn vị → ô lít, như nguồn ghi.
+      const lit = k === "coolant" && c.length === 3 && /^\d[\d.,]*\s*(litres?|liters?|l)$/i.test(String(c[1]).trim()) && /^\d[\d.,]*\s*(us\s*)?gal/i.test(String(c[2]).trim());
+      const vs = lit ? [c[1]] : c.slice(1).filter((x) => CAT.SPEC[k].ok.test(x) && /^\d/.test(String(x).trim()));
+      // Một ô một số; hai ô trở lên chỉ khi là các tốc độ KHÁC nhau của cùng tờ ("1500 rev/min | 1800 rev/min"): hai ô dung tích cạnh
+      // nhau là số của hai model / hai cấu hình (tờ "4008TAG1A/2A": 143 | 149 litres), không biết ô nào của model này.
+      if ((!lit && vs.length !== c.length - 1) || (vs.length > 1 && (k !== "speed" || new Set(vs.map((x) => String(x).trim())).size !== vs.length))) return;
+      for (const v of vs)
+        out.push({ kind: "engine", supplierId: s.id, n: t.n, table: ti, row, model: null, line, specs: [{ key: k, label: c[0], value: v }], makerSheet: true });
+    });
+  }
+  return out;
+}
+// (1b) Dòng của TỆP NGUỒN tờ hãng mà bảng `specTables` bỏ (so-hang-tiep A, điều phối 15/12/2026; Perkins 1103A-33TG1 n1032: "| Number
+// of cylinders | 3 vertical in-line", "Total lubrication system" + "| capacity | 7.9 litres", "12 volt starter motor …", "| Combustion
+// system | Direct injection"). `maker-datasheets.mjs` (makerSheet) chỉ giữ dòng có ô khớp mẫu `SPEC[key].ok` của catalog, nên các dòng trên
+// không bao giờ tới modelFacts / makerSheetUses. Đọc thẳng `sources/<id>/<n>.md` của tờ, chỉ khi:
+//   - NCC vai engine_maker; MỌI bảng của nguồn n là "Datasheet: …" không dòng tiêu đề cột, tiêu đề ghi ĐÚNG một model = model này (một
+//     nguồn một model; Volvo Penta n1010 nhiều model một nguồn thì bỏ), không phải tờ họ model ("/" sau mã); bảng chưa có trong e.uses;
+//   - dòng "| nhãn | giá trị" đúng hai ô, chưa có trong bảng của nguồn (dòng đã có thì modelFacts / makerSheetUses đã đọc); nhãn vỡ hai
+//     hàng: hàng trên không có "|", hàng dưới "| capacity | 7.9 litres" mà ô đầu một mình không là nhãn catalog → nhãn = hai hàng nối;
+//   - khoá trong SOURCE_ROW_KEYS, giá trị qua kiểm riêng của khoá (dưới); khoá có hai giá trị khác nhau trong cùng tờ thì bỏ cả khoá;
+//   - "Combustion system | Direct injection" (Perkins, Mitsubishi): nhãn catalog không biết, ô đúng mẫu hệ thống phun của catalog (fuelsys);
+//   - dòng văn xuôi "12 volt starter motor and 12 volt 65 amp alternator …" (Perkins): CHỈ dòng ngay dưới (≤ 2 hàng) dòng ghi "Electrical
+//     equipment" (phần thiết bị tiêu chuẩn; "24 volt starter motor" dưới "Optional equipment" của 1104C-44TAG2 n1035 là tuỳ chọn), một
+//     điện áp một tờ → điện áp hệ thống điện (khoá elecv, như nhãn "Starting voltage"); raw = "12 volt" đúng chữ trong dòng;
+//   - số xi lanh: tờ tự mâu thuẫn hình học (SN.selfCheck: xi lanh × bore² × hành trình lệch dung tích CỦA CHÍNH TỜ > 5 %; Mitsubishi
+//     S12H-PTA n1003 "| Cylinder configuration | 16/60°V" với 150 x 175 mm, 37.11 l = 12 xi lanh) thì bỏ, như luật K2 của dòng NCC.
+// Mục vào Bag RIÊNG (`ext`, như makerExtUses): Gợi ý cấu hình (std-engine.mjs noExt) không thấy; modelFacts không đổi (không đụng `cn/`).
+export const SOURCE_ROW_KEYS = new Set(["cyl", "disp", "oil", "coolant", "elecv", "fuelsys", "chargeA"]);
+const SOURCE_ROW_OK = {
+  cyl: (v) => /^\d{1,2}\s+(?:vertical\s+)?(?:in-?line|vee)$/i.test(v) || /^\d{1,2}\/\d{2}°\s*V$/i.test(v),
+  // "50.3 litre (3067 in.3)" (Cummins) KHÔNG đọc: spec-norm đọc "in.3" thành số 3 (ba số, "ambiguous"); dung tích là trường Gợi ý dùng,
+  // không sửa bộ đọc chung ở đây.
+  disp: (v) => /^\d+(?:\.\d+)?\s*(?:litres?|liters?)?(?:\s*\(\d+(?:\.\d+)?\))?$/i.test(v),
+  oil: (v) => /^\d+(?:\.\d+)?\s*(?:litres?|liters?|l)$/i.test(v),
+  coolant: (v) => /^\d+(?:\.\d+)?\s*(?:litres?|liters?|l)$/i.test(v),
+  elecv: (v) => /^(?:12|24)\s*-?\s*volts?(?:,\s*negative\s+ground)?$/i.test(v),
+  fuelsys: (v) => CAT.SPEC.fuelsys.ok.test(v) && v.length <= 60,
+  chargeA: (v) => /^\d+(?:\.\d+)?\s*amps?$|^\d+(?:\.\d+)?\s*V\s*x\s*\d+(?:\.\d+)?\s*A(?:\s+alternator)?$/i.test(v),
+};
+const LABEL_ALIAS = [[/^combustion system$/i, "fuelsys"]];
+// Tờ của một HỌ model: một từ của tiêu đề có "/" mà phần nào là mã ("4008TAG1A/2A", "2806C-E18TAG/TTAG"). "| DP086CE | 50/60Hz" (HD
+// Hyundai) là tần số, không phải họ model.
+const familyTitle = (title) => String(title || "").replace(/^Datasheet:\s*/, "").split(/\s+[—–-]\s+/)[0].split(/[\s|,()]+/)
+  .some((w) => w.includes("/") && (CAT.isCode(w) || w.split("/").some((x) => CAT.isCode(x))));
+// Chỉ mục một lần: khoá động cơ → [{ s, n, ts: [[bảng, chỉ số]] }] các nguồn một-model của NCC hãng (luật chọn ở trên). `keys` = mọi
+// khoá động cơ của danh mục (như partKeys của modelFacts: từ có "/" là model của danh mục thì giữ nguyên).
+export function makerSourceIndex(suppliers, keys) {
+  const idx = new Map();
+  for (const s of (suppliers || []).filter((x) => x?.role === "engine_maker").sort((a, b) => cmp(a.id, b.id))) {
+    const byN = new Map();
+    (s.specTables || []).forEach((t, ti) => byN.set(t.n, [...(byN.get(t.n) || []), [t, ti]]));
+    for (const [n, ts] of [...byN].sort((a, b) => a[0] - b[0])) {
+      const ms = new Set();
+      if (!ts.every(([t]) => { const m = titleModelKeys(t.title, keys); m.forEach((k) => ms.add(k)); return /^Datasheet: /.test(t.title || "") && !(t.header || []).length && m.length === 1; })) continue;
+      if (ms.size !== 1 || ts.some(([t]) => familyTitle(t.title))) continue;
+      const key = [...ms][0];
+      if (keys.has(key)) idx.set(key, [...(idx.get(key) || []), { s, n, ts }]);
+    }
+  }
+  return idx;
+}
+export function makerSourceUses(entries = [], uses = [], key = null, textOf = null) {
+  const read = new Set(uses.map((u) => `${u.supplierId}|${u.table}`)), out = [];
+  if (!textOf) return out;
+  for (const { s, n, ts } of entries || []) {
+    if (ts.some(([, ti]) => read.has(`${s.id}|${ti}`))) continue;
+    const text = textOf(s.id, n);
+    if (!text) continue;
+    const have = new Set(ts.flatMap(([t]) => t.rows || [])), lines = text.split(/\r?\n/).map((l) => l.trim());
+    const got = new Map(), put = (k, label, value, line, rule) => got.set(k, [...(got.get(k) || []), { label, value, line, rule }]);
+    lines.forEach((l, i) => {
+      const c = CAT.cellsOf(l);
+      if (c.length !== 2 || have.has(l)) return;
+      // Dòng tiêu đề cột của bảng công suất "| 1,500 RPM (50Hz) | 1,800 RPM (60Hz)" (HD Hyundai): hai tốc độ khác nhau, mỗi ô một tốc độ
+      // kèm tần số; không nhãn → nhãn "Engine speed" để chuẩn hoá, raw = ô nguyên văn.
+      const sp = /^\d,?\d{3}\s*RPM\s*\((?:50|60)\s*Hz\)$/i;
+      if (c.every((x) => sp.test(String(x).trim())) && c[0] !== c[1]) { for (const x of c) put("speed", "Engine speed", String(x).trim(), l, "dong-toc-do"); return; }
+      let label = String(c[0]), k = CAT.specKey(label), rule = "dong-nguon";
+      const prev = lines[i - 1] || "";
+      if (!k && prev && !prev.includes("|") && /[a-z]/i.test(prev) && prev.length <= 60) {
+        const k2 = CAT.specKey(`${prev} ${label}`);
+        if (k2) { k = k2; label = `${prev} ${label}`; rule = "nhan-vo-hai-hang"; }
+      }
+      if (!k) { const a = LABEL_ALIAS.find(([re]) => re.test(label)); if (a) { k = a[1]; rule = "nhan-khac"; } }
+      if (!k || !SOURCE_ROW_KEYS.has(k) || CAT.SPEC[k]?.scope !== "engine") return;
+      const v = String(c[1]).trim();
+      if (!SOURCE_ROW_OK[k](v)) return;
+      put(k, label, v, l, rule);
+    });
+    lines.forEach((l, i) => {
+      const m = l.replace(/^(?:\||l\t|l\s)\s*/, "").match(/^((?:12|24) volt) starter motor\b/i);
+      if (m && [lines[i - 1], lines[i - 2]].some((p) => /electrical equipment/i.test(p || ""))) put("elecv", "starter motor", m[1], l, "dong-van-xuoi");
+    });
+    for (const [k, xs0] of [...got].sort((a, b) => cmp(a[0], b[0]))) {
+      const xs = xs0.filter((x, i) => xs0.findIndex((y) => y.value === x.value) === i);
+      // Hai tốc độ của dòng tiêu đề cột (cùng một dòng): mỗi tốc độ một mục. Mọi khoá khác: một giá trị một tờ.
+      if (k === "speed" ? !(xs.length === 2 && xs.every((x) => x.rule === "dong-toc-do" && x.line === xs[0].line)) : new Set(xs.map((x) => x.value.toLowerCase())).size !== 1) continue;
+      for (const x of k === "speed" ? xs : [xs[0]]) {
+        if (k === "cyl") {
+          const norm = SN.normalizeRecord({ specs: [{ key: "cyl", label: x.label, value: x.value }] }, [x.line]);
+          for (const l of lines) { const c = CAT.cellsOf(l); if (c.length !== 2) continue; const kk = CAT.specKey(c[0]); if (kk === "bore" || kk === "disp") norm.push(...SN.normalizeRecord({ specs: [{ key: kk, label: c[0], value: c[1] }] }, [l])); }
+          if (SN.selfCheck(norm)?.bad) continue;
+        }
+        // `table: null`: dòng không có trong bảng nào (như số brochure), src chỉ trỏ tệp nguồn n; raw nằm nguyên văn trong tệp đó.
+        out.push({ kind: "engine", supplierId: s.id, n, table: null, row: null, model: null, line: x.line, specs: [{ key: k, label: x.label, value: x.value }], makerSheet: true, sourceRow: x.rule });
+      }
+    }
+  }
+  return out;
+}
+// (1c) Fact của BẢNG NHIỀU MODEL và TRANG SERIES của hãng (so-hang-tiep C, điều phối 15/12/2026): modelFacts (Gợi ý cấu hình) đã gắn
+// cho model các số của bảng ngang (Yuchai "| Model | YCMK10350-G30 | …" + hàng "| Displacement (L) | 10.34 | …", makerAcrossFacts,
+// cột `across`), bảng dòng máy (Weichai "| Engine Model | Displacement (L) | …", mỗi hàng một model) và trang series (Baudouin "6M21 -
+// PowerKit": "| Cylinders: 6" của các model trang đó liệt kê), nhưng makerSheetUses chỉ nhận tờ "Datasheet:" không dòng tiêu đề cột →
+// màn nói "Không có thông tin chính thức từ hãng". Đọc lại ĐÚNG fact đó (không bộ đọc bảng mới) vào Bag riêng (`ext`), mỗi fact phải:
+//   - của NCC hãng của model (isPartMaker), không phải công suất (RATED_KEYS, đã có makerPowerItems), không phải cặp hằng số
+//     (`makerConst`), bảng chưa có trong e.uses và không phải tờ "Datasheet:" không tiêu đề cột (makerSheetUses đọc);
+//   - bảng ngang: dòng tiêu đề "Model | …", ô ở `cells.length − số model + across` CHỨA đúng chữ fact; bảng dòng máy: hàng có ô là model
+//     này, cột tiêu đề đúng nhãn fact, ô đó chứa chữ fact; trang series: dòng chứa chữ fact;
+//   - NCC không trong FACT_SKIP: perkins-wuxi, hanma-tech (bảng PDF chữ in đôi), jichai (bảng danh mục lệch cột "Cylinders = 750"),
+//     quanchai (trang series lệch cột) — để riêng, không đoán (điều phối 15/12/2026).
+export const FACT_SKIP = new Set(["perkins-wuxi", "hanma-tech", "jichai", "quanchai"]);
+export function makerFactUses(e, facts, byId, uses = []) {
+  const read = new Set(uses.map((u) => `${u.supplierId}|${u.table}`)), out = [], seen = new Set(), key = e.key;
+  for (const f of facts || []) {
+    const s = byId.get(f.supplierId);
+    if (s?.role !== "engine_maker" || FACT_SKIP.has(s.id) || RATED_KEYS.has(f.key) || f.makerConst || !byKey.engine[f.key]) continue;
+    if (!isPartMaker("engine", e, s)) continue;
+    const tis = (s.specTables || []).map((t, i) => [t, i]).filter(([t]) => t.n === f.n && (t.rows || []).includes(f.line));
+    if (!tis.length) continue;
+    const [t, ti] = tis.find(([x]) => titleModelKeys(x.title, new Set([key])).includes(key)) || tis[0];
+    if (read.has(`${s.id}|${ti}`) || (/^Datasheet: /.test(t.title || "") && !(t.header || []).length)) continue;
+    const v = String(f.value ?? "").trim();
+    if (!v || (ENGINE_NUM_KEYS.has(f.key) && (!/^\d/.test(v) || SAE_GRADE.test(v)))) continue;
+    const c = CAT.cellsOf(f.line), head = CAT.cellsOf((t.header || [])[0] || "");
+    let kind;
+    if (f.across != null && /^model$/i.test(head[0] || "")) {
+      const cell = c.length - (head.length - 1) + f.across;
+      if (!String(c[cell] ?? "").includes(v)) continue;
+      kind = "bang-ngang";
+    } else if ((t.header || []).length) {
+      const j = head.findIndex((h) => NFKC(h) === NFKC(f.label));
+      if (j < 0 || head.length !== c.length || !String(c[j] ?? "").includes(v) || !c.some((x) => CAT.keyOf(x) === key)) continue;
+      kind = "bang-dong";
+    } else {
+      if (!String(f.line).includes(v)) continue;
+      kind = "trang-series";
+    }
+    const sig = `${s.id}|${f.n}|${f.key}|${v}`;
+    if (seen.has(sig)) continue;
+    seen.add(sig);
+    // `line` null: hàng bảng ngang chứa ô của MỌI model; ô sau ô fact là của model khác, không được ghép (nextCellOf của trường enum).
+    out.push({ kind: "engine", supplierId: s.id, n: f.n, table: ti, row: t.rows.indexOf(f.line), model: null, line: null, factLine: f.line, specs: [{ key: f.key, label: f.label, value: f.value }], makerSheet: true, factRow: kind });
+  }
+  return out;
+}
+// (2) Công suất cơ của động cơ (kWm / kW cơ; không bao giờ kWe / kVA của tổ máy) → [{ r, src }] cho Bag.add("power_kwm", …) TRƯỚC
+// moveEnginePower. cond: rating (prime / standby: Prime, PRP → prime; Standby, ESP → standby — như ratedPower / brochureRatings;
+// COP / DCP / continuous không là prime / standby, không ghi), rpm và hz CHỈ khi nguồn in, output "gross" / "net" khi nguồn in
+// (khoá `output`, không dùng `basis`: `basis` là gross / net của KHỐI LƯỢNG ở web/to-may.js).
+// Ba nguồn, mỗi nguồn một luật chặt:
+//   a. fact engPrime / engStandby (ratedFacts) của NCC hãng: dòng tờ hãng "Net engine prime power kWm, 60 Hz / 1800 rpm | 344 kWm /
+//      1800 rpm" (Volvo Penta), hàng bảng ngang Yuchai "PRP/Speed(kW/rpm) | 441/1500 …" (cột đúng model, makerAcrossFacts).
+//   b. hàng bảng nhiều model có MỘT dòng tiêu đề cột (dòng catalog e.uses của NCC hãng, ô đầu là model này): cột "Prime kWm" /
+//      "Standby kWm" / "ESP kWm" / "PRP kWm", hay cột "Gross kW (hp)" / "Net kW (hp)" / "Gross kWm" / "Net kWm" khi một cột của hàng ghi
+//      đúng "Prime" / "Standby" / "Prime Power" / "Standby Power" (Perkins "Type of operation", ElectropaK 403D-15G); tốc độ = ô cột "Speed rpm" của hàng; tần số = "(50Hz)" / "(60Hz)" duy nhất trong tiêu đề bảng.
+//      Bảng nhiều dòng tiêu đề (Baudouin series: dòng mức / đơn vị / tần số lệch cột) không đọc.
+//   c. brochure / rating card của hãng (sourceRatings().eng, nguồn 7001–7999, brochureRatings): mức, kW, gross của bản ghi; đơn vị theo
+//      dòng đơn vị của bảng (chỉ kWm hoặc chỉ kW cơ, lẫn cả hai thì bỏ); rpm / Hz chỉ khi chữ đó có trong các dòng của bản ghi.
+const ROW_RATING = { prime: "prime", prp: "prime", standby: "standby", esp: "standby", "prime power": "prime", "standby power": "standby" };
+const POWER_COL = /^(prime|standby|esp|prp)\s+kwm$/i, BASIS_COL = /^(gross|net)\s+kwm?\b(?!e)/i;
+const numCell = (s) => { const m = String(s ?? "").trim().match(/^(\d+(?:\.\d+)?)(?:\s*\(\d+(?:\.\d+)?\))?$/); return m ? Number(m[1]) : null; };
+const basisOf = (s) => (/\bgross\b/i.test(s) ? "gross" : /\bnett?\b/i.test(s) ? "net" : null);
+const powerR = ({ kw, unit, rating, rpm = null, hz = null, basis = null, raw }) => ({ value: kw, unit, cond: { rating, ...(rpm ? { rpm } : {}), ...(hz ? { hz } : {}), ...(basis ? { output: basis } : {}) }, missing: [], raw, rules: ["to-hang-cong-suat"] });
+export function makerPowerItems(e, facts, byId, engRatings = []) {
+  const out = [], isMk = (id) => isPartMaker("engine", e, byId.get(id));
+  // a. ratedFacts
+  for (const f of facts || []) {
+    if ((f.key !== RATED_KEY.prime && f.key !== RATED_KEY.standby) || !isMk(f.supplierId) || !(f.kW > 0)) continue;
+    // Nhiều bảng cùng nguồn n chứa cùng dòng (Volvo Penta n1011: mỗi model một bảng, TAD1344GE-B và TAD1345GE-B cùng số): bảng có tiêu đề
+    // ghi model này trước, như makerSheetUses.
+    const s = byId.get(f.supplierId), has = (t) => t.n === f.n && (t.rows || []).includes(f.line);
+    const own = (s.specTables || []).findIndex((t) => has(t) && titleModelKeys(t.title, new Set([e.key])).includes(e.key)), ti = own >= 0 ? own : (s.specTables || []).findIndex(has);
+    if (ti < 0) continue;
+    const text = `${f.label} | ${f.value}`, rating = f.key === RATED_KEY.prime ? "prime" : "standby";
+    // Đơn vị: "kWm" khi nhãn / ô ghi chữ kWm, còn lại kW (ratedPower chỉ nhận chữ kW).
+    const unit = /kwm/i.test(text) ? "kWm" : "kW";
+    const hz = (text.match(/\b(50|60)\s*Hz\b/gi) || []).map((x) => Number(x.slice(0, 2)));
+    // Bảng ngang (makerAcrossFacts A, tiêu đề "Model | <mã> | …"): `across` là cột model, ô nguồn ở vị trí c.length − số model + cột;
+    // ô đó phải đúng là chữ của fact. Bảng dòng máy (B) và tờ: ô = f.value.
+    const t = s.specTables[ti], h0 = CAT.cellsOf((t.header || [])[0] || ""), c = CAT.cellsOf(f.line);
+    const cell = f.across != null && /^model$/i.test(h0[0] || "") ? c.length - (h0.length - 1) + f.across : null;
+    if (cell != null && String(c[cell] ?? "").trim() !== String(f.value).trim()) continue;
+    // Dòng tờ (không phải bảng ngang): đúng hai ô "nhãn | số", và tờ không phải tờ của một họ model (tiêu đề có "/" sau mã, như makerExtUses).
+    if (f.across == null && (c.length !== 2 || /\S\/\S/.test(String(t.title).replace(/^Datasheet:\s*/, "").split(/\s+[—–-]\s+/)[0]))) continue;
+    out.push({ r: powerR({ kw: f.kW, unit, rating, rpm: f.rpm && String(f.value).includes(String(f.rpm)) ? f.rpm : null, hz: new Set(hz).size === 1 ? hz[0] : null, basis: basisOf(f.label), raw: f.value }),
+      src: { supplierId: s.id, n: f.n, table: ti, row: t.rows.indexOf(f.line) }, line: f.line, cell, label: f.label });
+  }
+  // b. hàng bảng một dòng tiêu đề
+  for (const u of e.uses) {
+    if (!isMk(u.supplierId) || (u.header || []).length !== 1 || !u.line) continue;
+    const head = CAT.cellsOf(u.header[0]), cells = CAT.cellsOf(u.line);
+    if (head.length !== cells.length || CAT.keyOf(cells[0]) !== e.key) continue;
+    const hzs = [...String(u.title || "").matchAll(/\((50|60)\s*Hz\)/gi)].map((m) => Number(m[1])), hz = hzs.length === 1 ? hzs[0] : null;
+    const si = head.findIndex((h) => /^speed\b.*\brpm$|^rpm$/i.test(h)), rpm = si > 0 && /^\d{3,4}$/.test(cells[si]) ? Number(cells[si]) : null;
+    const rowRating = cells.map((c) => ROW_RATING[String(c).trim().toLowerCase()]).filter(Boolean);
+    head.forEach((h, j) => {
+      const kw = numCell(cells[j]);
+      if (j === 0 || kw == null) return;
+      const pm = h.match(POWER_COL), bm = h.match(BASIS_COL);
+      const rating = pm ? ROW_RATING[pm[1].toLowerCase()] : bm && rowRating.length === 1 && !/^(prime|standby)$/i.test(h) ? rowRating[0] : null;
+      if (!rating) return;
+      out.push({ r: powerR({ kw, unit: /kwm/i.test(h) ? "kWm" : "kW", rating, rpm, hz, basis: basisOf(h), raw: cells[j] }), src: { supplierId: u.supplierId, n: u.n ?? null, table: u.table ?? null, row: u.row ?? null }, line: u.line });
+    });
+  }
+  // c. brochure
+  for (const r of engRatings || []) {
+    if (!r.brochure || !r.maker || !isMk(r.supplierId) || !(r.kW > 0) || !(r.key === RATED_KEY.prime || r.key === RATED_KEY.standby)) continue;
+    // Dòng model phải ghi ĐÚNG mã này (một từ của dòng có khoá = khoá động cơ): "4M06GT20/5a" (Baudouin 7007) không phải "4M06GT20/5".
+    if (!String(r.line || "").split(/\s+/).some((w) => CAT.keyOf(w) === e.key)) continue;
+    const lines = (r.lines || []).map(String), all = lines.join("\n");
+    // Đơn vị: chữ của các dòng tiêu đề (mọi dòng của bản ghi trừ dòng model): có "kWm" và không có từ "kW" trơn → kWm; ngược lại → kW.
+    const words = lines.filter((l) => l.trim() !== String(r.line).trim()).flatMap((l) => l.trim().split(/\s+/));
+    const kwm = words.some((x) => /^kWm$/i.test(x)), kw = words.some((x) => /^kW$/i.test(x));
+    if (kwm === kw) continue;
+    const hz = r.hz && new RegExp(`(^|\\D)${r.hz}\\s*Hz`, "i").test(all) ? r.hz : null;
+    const rpm = r.rpm && new RegExp(`(^|\\D)${r.rpm}(\\D|$)`).test(all) ? r.rpm : null;
+    // Ô nguồn: số kW đúng như in trên dòng model.
+    const raw = new RegExp(`(^|\\s)${String(r.kW).replace(".", "\\.")}(\\s|$)`).test(r.line) ? String(r.kW) : null;
+    if (!raw) continue;
+    out.push({ r: powerR({ kw: r.kW, unit: kwm ? "kWm" : "kW", rating: r.key === RATED_KEY.prime ? "prime" : "standby", rpm, hz, basis: r.label && /^Gross/.test(r.label) ? "gross" : /^Net/.test(r.label || "") ? "net" : null, raw }),
+      src: { supplierId: r.supplierId, n: r.n, table: null, row: null }, line: r.line });
   }
   return out;
 }
@@ -870,12 +1218,52 @@ const makerExcl = (part) => {
   const list = MAKER_EXCLUDE.filter((x) => x.part === part);
   return list.length ? (sid, n) => list.some((x) => x.id === sid && x.n === n) : null;
 };
-export function markMaker(fields, part, e, byId) {
+// `out` (Set, tuỳ chọn): nhận id các NCC hãng đã làm một mục có cờ (chỉ nguồn không bị loại). standardOf ghi tập này thành
+// `makers` của doc động cơ (man-dong-co-chinh-hang, Khoa 14/12/2026): màn Thông số động cơ tách số của hãng khỏi số NCC, cả ở
+// nhóm đường cũ (giá trị catalog chỉ có id NCC, không có cờ).
+// "Số của hãng" trên màn Thông số động cơ (`makers` của doc; Khoa 14/12/2026 C2 man-dong-co-chinh-hang): CHỈ khi động cơ là
+// động cơ của chính NCC đó. Hãng model khớp NCC (isPartMaker theo tên) → tính. Model CHƯA RÕ HÃNG mà NCC vai engine_maker ghi →
+// chỉ tính khi nguồn của NCC cho thấy đó là động cơ họ tự sản xuất: danh sách TƯỜNG MINH dưới đây (NCC + số nguồn n cho số của
+// model + tệp nguồn `src` chứa câu trích nguyên văn). Không có căn cứ (cameo-power: trang tổ máy không ghi hãng động cơ, chỉ hồ sơ
+// công ty nói làm động cơ nhỏ; hanma-tech n2001: trang của Senci jssenci.com) → số NCC. Luật RIÊNG của `makers` (chỉ màn dùng): cờ
+// `maker` của mục và isPartMaker ở chỗ khác không đổi. Test `dong-co-chinh-hang.test.mjs` kiểm câu trích trong tệp nguồn.
+export const OWN_ENGINE = [
+  { id: "weichai-power", n: [126], src: 1, quote: "The 12M33 series diesel generator set is a new generation of high power density generator sets independently developed by Weichai", why: "trang chính thức Weichai, dòng 12M33 do Weichai phát triển (12M33G14N0/6)" },
+  { id: "weichai-power", n: [125], src: 125, quote: "The 16M33NG series is a new generation of high power density engines independently developed by Weichai", why: "trang chính thức Weichai, dòng 16M33 do Weichai phát triển (16M33G4N2/6, 16M33G6N0/5, 16M33G6N0/6, 16M33G6N2/5)" },
+  { id: "ricardo-weifang", n: [101], src: 101, quote: "41KW Weifang Ricardo Engine K4100ZD_Weifang Ricardo Diesel Power", why: "trang sản phẩm động cơ của chính hãng (K4100ZD)" },
+  { id: "ricardo-weifang", n: [106], src: 106, quote: "18KW Weifang Ricardo Engine 2110D_Weifang Ricardo Diesel Power", why: "trang sản phẩm động cơ của chính hãng (2110D)" },
+  { id: "mwm", n: [1007], src: 1007, quote: "| Engine type | TCG 3016 V16", why: "tờ MWM TCG 3016 trên mwm.net (3016 V16)" },
+  { id: "mwm", n: [1008], src: 1008, quote: "| 发动机型号 | TCG 3016 V16", why: "tờ MWM TCG 3016 bản tiếng Trung trên mwm.net (3016 V16)" },
+  { id: "mwm", n: [1040], src: 1040, quote: "| Engine type | TCG 2020 | V12 K | V12 | V16 K | V16", why: "tờ MWM TCG 2020 trên mwm.net (V12 K, V12 K1)" },
+  { id: "changsong-weifang", n: [102], src: 102, quote: "R6105系列固定动力用柴油机", why: "trang sản phẩm động cơ của chính hãng trên changsongpower.com (6105AZLG)" },
+  { id: "yunnei-power", n: [102], src: 102, quote: "云内动力型号新能源动力总成（德润）_道路发动机_云南云内动力集团有限公司", why: "trang sản phẩm động cơ của chính hãng (D20, D25Pro)" },
+  { id: "yunnei-power", n: [103], src: 103, quote: "云内动力型号汽油发动机_道路发动机_云南云内动力集团有限公司", why: "trang sản phẩm động cơ của chính hãng (G16MPI, G16MPIV/G16MPIH)" },
+  { id: "yunnei-power", n: [104], src: 104, quote: "云内动力型号YN系列柴油发动机_道路发动机_云南云内动力集团有限公司", why: "trang sản phẩm động cơ của chính hãng (YN25PLUS…)" },
+  { id: "yunnei-power", n: [105, 106], src: 105, quote: "云内动力型号DEV系列柴油发动机_道路发动机_云南云内动力集团有限公司", why: "trang sản phẩm động cơ của chính hãng (D30TCIF…, D40TCIF…)" },
+  { id: "power-hf", n: [108], src: 108, quote: "R系列燃气发动机 - 燃气发动机 - 华丰动力股份有限公司--官网", why: "trang sản phẩm động cơ khí của chính hãng (PHF…)" },
+  // so-hang-tiep B (điều phối 15/12/2026, luật Khoa "động cơ của chính NCC đó sản xuất thì là số của hãng"): số của 5 model này tới bản
+  // chuẩn qua brochure n7001 (makerPowerItems, không qua e.uses) → căn cứ theo MODEL (`models`, khoá danh mục), mỗi model một dòng trích
+  // nguyên văn của bảng "Emission -     Unregulated | Medium Speed" (`rows`). Các tổ máy NCC chào ghi "S12U-PTA" không ghi hãng.
+  { id: "mitsubishi-engines", n: [7001], src: 7001, quote: "The Mitsubishi diesel and gas engine line up for power generation",
+    models: ["S6UPTA", "S6U2PTA", "S8UPTA", "S12UPTA", "S16UPTA"],
+    rows: ["S6U-PTA                    1259           1495           1214                             1442  1000    50", "S6U2-PTA                   1395           1657           1306                             1551  1000    50", "S8U-PTA                    1678           1993           1619                             1923  1000    50", "S12U-PTA                   2518           2990           2429                             2885  1000    50", "S16U-PTA                   3357           3986           3238                             3845  1000    50"],
+    why: "brochure \"Engines for Power Generation\" của chính hãng (Mitsubishi Turbocharger and Engine Europe B.V.): dòng động cơ Mitsubishi, bảng Medium Speed ghi S6U-PTA, S6U2-PTA, S8U-PTA, S12U-PTA, S16U-PTA" },
+];
+// Căn cứ theo nguồn (`n`: NCC có dòng của model ở nguồn đó) hoặc theo model (`models`: số của model tới từ nguồn không vào e.uses, như
+// brochure n7001 của Mitsubishi).
+const ownEngine = (id, e) => OWN_ENGINE.some((x) => x.id === id && ((x.models || []).includes(e.key) || (e.uses || []).some((u) => u.supplierId === id && x.n.includes(u.n))));
+// Trường động cơ không có `key` ở spec-fields.json mà màn hiện chung nhóm của khoá danh mục khác (GROUPS của web/spec-std.js).
+const MAKER_KEY_EXTRA = { power_hp: "engPower", cyl_layout: "cyl" };
+export function markMaker(fields, part, e, byId, out = null) {
   const memo = new Map(), isMaker = (id) => (memo.has(id) ? memo.get(id) : memo.set(id, isPartMaker(part, e, byId.get(id))).get(id));
   for (const items of Object.values(fields)) for (const it of items) {
     const ids = it._mk ?? it.ids; // `_mk`: chỉ nguồn không bị MAKER_EXCLUDE loại (Bag có `excl`)
     delete it._mk;
-    if (ids?.some(isMaker)) it.maker = true;
+    if (ids?.some(isMaker)) { it.maker = true; if (out) for (const id of ids) if (isMaker(id)) out.add(id); }
+    // `extMaker` (so-hang-tiep A): cờ `maker` CHỈ nhờ id `ext` (số tờ hãng mà Gợi ý không đọc). std-engine.mjs noExt bỏ cờ cùng với id
+    // đó, để mục cũ (số xi lanh của NCC mà tờ hãng cũng ghi) tới bot y như trước.
+    // Mục chỉ có id `ext` thì noExt bỏ cả mục, không cần cờ này.
+    if (it.maker && Array.isArray(it.ext) && it.ext.length && ids.some((id) => !it.ext.includes(id)) && !ids.some((id) => !it.ext.includes(id) && isMaker(id))) it.extMaker = true;
   }
   return fields;
 }
@@ -918,6 +1306,8 @@ export function standardOf(suppliers, opts = {}) {
   let factsMemo = null, rowsMemo = null;
   // `stdKeys`: kể cả khoá chỉ của bản chuẩn (them-truong-chuan, 12/12/2026), mà fact của Gợi ý cấu hình bỏ.
   const factsOf = () => (factsMemo ||= opts.facts || modelFacts(built, list, { stdKeys: true })), rowsMap = () => (rowsMemo ||= rowsMapOf(list));
+  let srcIdxMemo = null;
+  const srcIdx = () => (srcIdxMemo ||= makerSourceIndex(list, new Set(built.engines.map((e) => e.key))));
   const oneRecords = opts.oneSource ?? readOneSource();
   const partList = { engine: built.engines, alternator: built.alternators, controller: built.controllers };
   const keysOf = Object.fromEntries(Object.entries(partList).map(([p, l]) => [p, new Set(l.map((e) => e.key))]));
@@ -930,6 +1320,8 @@ export function standardOf(suppliers, opts = {}) {
   if (opts.oneSourceReport) Object.assign(opts.oneSourceReport, { records: Array.isArray(oneRecords) ? oneRecords.length : 0, used: one.keep.length, docs: oneByDoc.size, skipped: one.skipped });
   // Chức năng bộ điều khiển từ datasheet hãng của chính model (controllers-features.mjs, PR G): chỉ vào trường chưa có giá trị.
   const ctl = opts.ctlFeatures ?? controllerFeatures(list);
+  // Kết luận đọc manual BĐK (ctl-manual.mjs, comap-manual-ket-luan): SAU datasheet, chỉ thêm vào chỗ datasheet chưa ghi, khoá đúng model.
+  const manual = manualIndex(list);
   for (const [part, entries] of [["engine", built.engines], ["alternator", built.alternators], ["controller", built.controllers]]) {
     for (const e of entries) {
       const bag = new Bag({ withIds: true, excl: makerExcl(part) });
@@ -939,14 +1331,34 @@ export function standardOf(suppliers, opts = {}) {
       for (const u of e.uses) if (u.specs?.length || u.encSpecs?.length) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key }, geoBoth ? geoBoth.of(null, u) : undefined);
       // Tờ của hãng động cơ (makerSheetUses): bảng "Datasheet:" không có trong e.uses.
       if (part === "engine") for (const u of makerSheetUses(factsOf().get(`engine:${e.key}`), byId, e.uses, e.key)) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key });
+      // Số tờ hãng Gợi ý không đọc (so-hang-con-thieu): tốc độ / nước làm mát của tờ một model, công suất cơ của hãng. Bag riêng, mục mang `ext`.
+      const xbag = part === "engine" ? new Bag({ withIds: true, excl: makerExcl(part) }) : null;
+      if (xbag) {
+        for (const u of makerExtUses(factsOf().get(`engine:${e.key}`), byId, e.uses, e.key)) addSpecs(xbag, part, u, rowsOf(u), audit && ((x) => audit({ ...x, ext: true })), { key: e.key });
+        // so-hang-tiep A: dòng tệp nguồn của tờ hãng mà bảng bỏ (makerSourceUses).
+        // so-hang-tiep C: fact bảng nhiều model / trang series của hãng (makerFactUses).
+        for (const u of makerFactUses(e, factsOf().get(`engine:${e.key}`), byId, e.uses)) addSpecs(xbag, part, u, [u.factLine], audit && ((x) => audit({ ...x, ext: true, factRow: u.factRow })), { key: e.key });
+        for (const u of makerSourceUses(srcIdx().get(e.key), e.uses, e.key, textOf)) addSpecs(xbag, part, u, [u.line], audit && ((x) => audit({ ...x, ext: true, sourceRow: u.sourceRow })), { key: e.key });
+        for (const x of makerPowerItems(e, factsOf().get(`engine:${e.key}`), byId, rt.eng.get(e.key))) { xbag.add("power_kwm", x.r, x.src); audit?.({ part, key: e.key, fid: "power_kwm", value: x.r.value, unit: x.r.unit, cond: x.r.cond, raw: x.r.raw, src: x.src, line: x.line ?? null, cell: x.cell ?? null, label: x.label ?? null, ext: true }); }
+      }
       if (part === "alternator") addRatings(bag, rt.alt.get(e.key), rt.attr.get(e.key), rReport && { ...rReport, key: e.key }, textOf);
-      let fields = bag.fields();
+      let fields = bag.fields(xbag);
       if (part === "engine") moveEnginePower(fields);
       if (part === "engine") markCopies(fields, () => engineDispVoters(e, factsOf().get(`engine:${e.key}`) || [], byId, rowsMap()));
       if (part === "controller" && ctl.byModel.has(e.key)) fields = ctlFeatureFields(fields, ctl.byModel.get(e.key));
-      markMaker(fields, part, e, byId);
+      if (part === "controller" && manual.has(e.key)) fields = manualFields(fields, manual.get(e.key));
+      const makers = new Set();
+      markMaker(fields, part, e, byId, makers);
       if (oneByDoc.has(`${part}:${e.key}`)) fields = addOneSource(fields, oneByDoc.get(`${part}:${e.key}`));
       const doc = { id: `${part}:${e.key}`, part, key: e.key, model: e.model, make: e.make || null, suppliers: [...e.suppliers].sort(), fields };
+      // `makers`: id NCC hãng (cờ `maker`) của doc ĐỘNG CƠ; `makerKeys`: khoá danh mục (catalog.js, `key` của spec-fields.json) của
+      // các trường có mục mang cờ, để màn biết tờ hãng có ghi một nhóm đường cũ mà màn chưa hiện số của tờ. Chỉ ghi khi có.
+      // Model chưa rõ hãng: chỉ NCC có căn cứ tự sản xuất (OWN_ENGINE).
+      if (part === "engine" && !String(e.make || "").split(" / ").some((m) => m.trim())) for (const id of [...makers]) if (!ownEngine(id, e)) makers.delete(id);
+      if (part === "engine" && makers.size) {
+        doc.makers = [...makers].sort(cmp);
+        doc.makerKeys = [...new Set(Object.entries(fields).filter(([, items]) => items.some((it) => it.maker && (it.ids || []).some((id) => makers.has(id)))).map(([f]) => fieldOf.engine[f]?.key || MAKER_KEY_EXTRA[f]).filter(Boolean))].sort(cmp);
+      }
       const unread = bag.unread();
       if (unread) doc.unread = unread;
       doc.hash = hashOf(doc);

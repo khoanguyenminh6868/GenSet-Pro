@@ -21,7 +21,6 @@ const CASES = [
   ["tecgen-fujian", 159, "QSK19-G13", "compr", "15:1"],
   ["tecgen-fujian", 470, "YND490D", "disp", "2.156"],
   ["tecgen-fujian", 336, "QC480D", "disp", "1.357"],
-  ["tecgen-fujian", 142, "WP10CD238E200", "cyl", "4"],
   ["tecgen-fujian", 272, "F4L912", "disp", "3.77L"],
   ["tecgen-fujian", 573, "SC7H250D2", "compr", "17.3:1"],
   ["tecgen-fujian", 695, "YC4A180L-D20", "compr", "17:1"],
@@ -57,6 +56,8 @@ const CASES_E = [
   ["tecgen-fujian", 804, "1106A-70TG1", "cyl", "| Cylinder | 4"],
   ["sunkings", 316, "1706A-E93TAG2", "disp", "8.8L"],
   ["jlmech-wuhan", 110, "TAD1351GE", "disp", "7.15"],
+  // Khoa duyệt 15/12/2026 câu W1 (cau-hoi/web-dot-6.md).
+  ["tecgen-fujian", 242, "YND490D", "disp", "2.54L"],
 ];
 
 test("WEB_DOT6_DROPSPEC soát #1666 E + câu C2: ô mâu thuẫn mọi nguồn bị bỏ, bản ghi giữ", () => {
@@ -111,6 +112,73 @@ test("soát #1667: weichai-hm n301 / n312 / n316 (tổ máy tàu) không nạp; 
   for (const [id, n, m, key] of [["pulita-energy", 105, "H16V190ZLT-2", "disp"], ["chenxing-weifang", 166, "SC4H115D2", "compr"]]) {
     const rs = recsOf(id).filter((o) => o.n === n && o.kind === "engine" && o.model === m);
     assert.ok(rs.length && rs.every((o) => !(o.specs || []).some((x) => x.key === key)), `${id} n${n} ${m}: còn ${key}`);
+  }
+});
+
+test("Khoa 15/12 câu C1: huayuan n119 / n121 (mục Marine Generator Set) bỏ cả trang; n120 (\"land power station\") giữ", () => {
+  const h = recsOf("huayuan-weifang");
+  for (const n of [119, 121]) {
+    assert.ok(!h.some((o) => o.n === n), `huayuan n${n}: còn bản ghi`);
+    assert.ok(!fs.existsSync(path.join(ROOT, "sources", "huayuan-weifang", `${n}.md`)), `huayuan n${n}: còn tệp nguồn`);
+  }
+  assert.equal(h.filter((o) => o.n === 120).length, 14, "huayuan n120 phải giữ 14 bản ghi");
+});
+
+test("WEB_DOT6_SOAT J (soát lần 2): nhãn mức sai chuyển đúng mức, giá trị kW / kVA giữ", () => {
+  const sk = recsOf("sunkings"), tg = recsOf("tecgen-fujian");
+  const cases = [
+    [sk, 216, "SCLF1719", null, { prime: { kVA: 1563, kW: 1250 } }],
+    [sk, 248, "SHX-825", null, { prime: { kVA: 750, kW: 600 } }],
+    [sk, 296, "SPF1238", null, { standby: { kVA: 1238, kW: 990 } }],
+    [tg, 546, null, "12M26D792E200", { standby: { kVA: 894, kW: 715 } }],
+    [tg, 611, null, "1104A-44TG1", { standby: { kVA: 72, kW: 57 } }],
+    [tg, 639, null, "404A-22G1", { standby: { kVA: 22, kW: 18 } }],
+  ];
+  for (const [rs, n, g, m, want] of cases) {
+    const hit = rs.filter((o) => o.n === n && (g ? o.genset === g : o.kind === "engine" && o.model === m));
+    assert.equal(hit.length, g ? 2 : 1, `n${n} ${g || m}: số bản ghi`);
+    for (const o of hit) assert.deepEqual(o.power, want, `n${n} ${g || m} ${o.kind}`);
+  }
+});
+
+test("Khoa 15/12 câu C3: 6 ô đường kính × hành trình chắc sai bị bỏ riêng, bản ghi và ô khác giữ", () => {
+  for (const [id, n, eng, val] of [["huipu-power", 107, "18V2000G26F", "165*1920"], ["huipu-power", 108, "SC25G610D2", "135*750"], ["jlmech-wuhan", 110, "TAD1351GE", "108*130"],
+    ["tecgen-fujian", 479, "WP10D238E200", "105 x 130"], ["tecgen-fujian", 263, "QSNT-G3", "114 x 135"], ["tecgen-fujian", 157, "BFM3C", "108x130"]]) {
+    const notes = [];
+    const rs = C.fromSupplier(cn(id), notes).filter((o) => o.n === n && o.kind === "engine" && K(o.model) === K(eng));
+    assert.ok(rs.length > 0, `${id} n${n} ${eng}: mất bản ghi`);
+    for (const o of rs) {
+      assert.ok(!(o.specs || []).some((x) => x.key === "bore"), `${id} n${n} ${eng}: còn bore`);
+      assert.ok((o.specs || []).length > 0, `${id} n${n} ${eng}: mất hết thông số`);
+    }
+    assert.ok(notes.some((x) => x.n === n && /câu C3/.test(JSON.stringify(x))), `${id} n${n}: không ghi lý do`);
+    assert.ok(fs.readFileSync(path.join(ROOT, "sources", id, `${n}.md`), "utf8").includes(val), `${id} n${n}: tệp nguồn không có "${val}"`);
+  }
+});
+
+test("Soát lần 3 M: hãng từ tên trang danh sách tecgen bỏ (M1), n689 bản ghi máy tàu ghép nhầm bỏ (M2), sunkings tên trang trái mã bỏ hãng (M3)", () => {
+  const t = recsOf("tecgen-fujian"), s = recsOf("sunkings");
+  for (const [n, m] of [[638, "WP13D440E310"], [734, "4M06G50/5"], [691, "6BTA5.9-G2"], [311, "JE493DB-04"], [788, "JE493DB-04"], [876, "12M26D1012E201"]]) {
+    const rs = t.filter((o) => o.n === n && o.kind === "engine" && o.model === m);
+    assert.ok(rs.length > 0, `tecgen n${n} ${m}: mất bản ghi`);
+    for (const o of rs) assert.ok(!(o.makes || []).some((x) => x.via === "tên trang"), `tecgen n${n} ${m}: còn hãng tên trang`);
+  }
+  assert.ok(!t.some((o) => o.n === 689 && o.kind === "engine" && o.model === "KTA50-G15X"), "tecgen n689 KTA50-G15X còn");
+  for (const [n, m] of [[188, "KT38-GA"], [277, "20V4000G23"], [324, "4016-61TRG3"]]) {
+    const o = s.find((x) => x.n === n && x.kind === "engine" && x.model === m);
+    assert.ok(o, `sunkings n${n} ${m}: mất bản ghi`);
+    assert.deepEqual(o.makes || [], [], `sunkings n${n} ${m}: còn hãng`);
+  }
+  assert.deepEqual(s.find((x) => x.n === 277 && x.kind === "alternator" && x.model === "LSA52.3 L12")?.makes || [], [], "sunkings n277 LSA52.3 L12: còn hãng");
+  assert.deepEqual(t.find((x) => x.n === 763 && x.kind === "engine" && x.model === "N4100ZDS42")?.makes || [], [], "tecgen n763 N4100ZDS42: còn hãng");
+  // Trang sản phẩm riêng (sale-…) giữ hãng theo tên trang: tecgen n101 6BTA5.9-G2 ("… 90kw Cummins Diesel Generators …").
+  assert.ok(t.some((o) => o.n === 101 && o.model === "6BTA5.9-G2" && (o.makes || []).some((x) => x.via === "tên trang" && x.name === "Cummins")), "tecgen n101 mất hãng tên trang");
+});
+
+test("Soát lần 2 H: trang tổ máy tàu power-hf n132, tecgen n142 / n838 bỏ cả trang (như weichai-hm n301 / n312 / n316)", () => {
+  for (const [id, n] of [["power-hf", 132], ["tecgen-fujian", 142], ["tecgen-fujian", 838]]) {
+    assert.ok(!recsOf(id).some((o) => o.n === n), `${id} n${n}: còn bản ghi`);
+    assert.ok(!fs.existsSync(path.join(ROOT, "sources", id, `${n}.md`)), `${id} n${n}: còn tệp nguồn`);
   }
 });
 

@@ -5,7 +5,7 @@
 //   → tối đa 1000 dòng [{ id, key, hash, model, make, fields: { <trường>: [...] } }], thứ tự theo id.
 // Mỗi mục của trường chỉ giữ value / unit / cond / missing / suppliers / origin: `raw` (chữ nguồn) và `src` (vị trí dòng nguồn)
 // trang không dùng (SHOW_SRC = false), chỉ trả khi `full=1`. `ids` (id các NCC ghi giá trị, Q2 bước 5) chỉ trả khi `sup=1`
-// (nhóm gộp giá trị cần hợp NCC: tỉ số nén); `maker` (cờ tờ của hãng) trang chưa dùng: chỉ `full=1`. Bỏ ở đây chỉ bớt phần Vercel → trình duyệt; Supabase → Vercel
+// (nhóm gộp giá trị cần hợp NCC: tỉ số nén); `maker` (cờ tờ của hãng) trả cùng `sup=1` (màn Thông số động cơ, 14/12/2026). Bỏ ở đây chỉ bớt phần Vercel → trình duyệt; Supabase → Vercel
 // vẫn tải cả mục (PostgREST không cắt khoá con của phần tử mảng JSON), muốn bớt nữa phải có view riêng.
 // Không có lọc theo id: khoá model có "★", "/", "°", dấu phẩy (engine:1104A44TG1★, engine:19,000MAX) mà `in.(…)` của PostgREST
 // tách theo dấu phẩy; trang chưa cần đọc từng model.
@@ -40,7 +40,11 @@ export function queryOf(q) {
   return { part, fields, qs, range: `${from}-${from + PAGE - 1}`, full: q.full === "1", sup: q.sup === "1", vote: q.vote === "1" };
 }
 const slim = (it, keep = KEEP) => (it && typeof it === "object" && !Array.isArray(it) ? Object.fromEntries(keep.filter((k) => it[k] !== undefined).map((k) => [k, it[k]])) : it);
-const KEEP_SUP = [...KEEP, "ids"];
+// `maker` (cờ tờ của hãng, Q2 bước 5) đi cùng `ids` (man-dong-co-chinh-hang, Khoa 14/12/2026): màn Thông số động cơ tách số
+// của hãng (id NCC hãng ∩ `ids` của mục có cờ) khỏi số nhà cung cấp.
+// `ext` (so-hang-con-thieu): id NCC hãng chỉ góp số tờ hãng mà Gợi ý cấu hình không đọc; bot (std-engine.mjs noExt) bỏ chúng.
+// `extMaker` (so-hang-tiep A): cờ `maker` chỉ nhờ id `ext`; noExt bỏ cờ cùng id đó.
+const KEEP_SUP = [...KEEP, "ids", "maker", "ext", "extMaker"];
 // `vote=1` (K2 bước 5, Khoa 01/12/2026): cờ của lá phiếu Gợi ý cấu hình — `copy` (nhóm NCC chép chung bảng mẫu), `geoBad` /
 // `geoOk` (dòng tự mâu thuẫn / tự khớp hình học). Chỉ bot (Gợi ý, sau cờ GENBID_STD_ENGINE) xin; trang không dùng.
 const VOTE_KEYS = ["copy", "geoBad", "geoOk"];
@@ -51,6 +55,30 @@ export function rowOf(x, fields, full = false, sup = false, vote = false) {
   for (const f of fields) if (sup && Array.isArray(x[`u_${f}`])) (out.unread ||= {})[f] = x[`u_${f}`];
   return out;
 }
+
+// NCC hãng của từng doc động cơ (man-dong-co-chinh-hang, Khoa 14/12/2026; `makers` do spec-standard.mjs ghi từ cờ `maker`):
+// GET ?part=engine&makers=1[&from=N] → tối đa 1000 dòng [{ id, key, makers }], CHỈ doc có `makers`, thứ tự theo id. Một lượt
+// nhỏ (~640 doc) cho cả màn, kể cả model không có trường nào của các nhóm đã tải (nhóm đường cũ cũng cần biết NCC nào là hãng).
+export function makersQueryOf(q) {
+  if (q.part !== "engine") return { error: "part" };
+  const from = Math.max(0, parseInt(q.from, 10) || 0);
+  if (from > MAX_FROM) return { error: "from" };
+  return { qs: `select=id,makers:data->makers,makerKeys:data->makerKeys,${MAKER_SHEET.map((f) => `s_${f}:data->fields->${f}`).join(",")}&part=eq.engine&hash=neq.gone&data->makers=not.is.null&order=id`, range: `${from}-${from + PAGE - 1}` };
+}
+// `makerKeys`: khoá danh mục của các trường có số của hãng (màn biết tờ hãng ghi một nhóm đường cũ mà màn chưa hiện số).
+// `sheet` (man-dong-co-3, Khoa 14/12/2026): CHỈ mục có cờ `maker` của các trường mà ô lọc tab Động cơ đọc theo chữ (đường cũ: điều
+// tốc, làm mát, khởi động, nạp khí), giữ value / unit / ids — ô lọc dùng số của TỜ HÃNG như chi tiết in (dòng "tờ của hãng có ghi").
+// Chỉ có khi doc có mục như vậy.
+export const MAKER_SHEET = ["governor", "cooling", "starting", "aspiration"];
+const strs = (a) => (Array.isArray(a) ? a.filter((m) => typeof m === "string") : []);
+export const makersRowOf = (x) => {
+  const out = { id: x.id, key: String(x.id).slice(String(x.id).indexOf(":") + 1), makers: strs(x.makers), makerKeys: strs(x.makerKeys) };
+  for (const f of MAKER_SHEET) {
+    const xs = Array.isArray(x[`s_${f}`]) ? x[`s_${f}`].filter((it) => it && typeof it === "object" && it.maker && Array.isArray(it.ids)).map((it) => slim(it, ["value", "unit", "ids"])) : [];
+    if (xs.length) (out.sheet ||= {})[f] = xs;
+  }
+  return out;
+};
 
 // Dấu phiên bản chung (Q1 bước 5; suppliers/spec-stamp.mjs ghi dòng meta:current): ?meta=1 → cả dấu (~50 KB: readers,
 // updated_at từng NCC), ?meta=head → chỉ { state, at, commit } để kiểm lại sau khi tải nhóm (không tải lại cả dấu).
@@ -125,7 +153,7 @@ async function gensetOf(req, res, q) {
 
 // Chi tiết một tổ máy (to-may-tach-dong-co PR 2, Khoa 12/12/2026): thông số chuẩn của ĐÚNG động cơ / đầu phát / BĐK lắp kèm, tải khi
 // mở chi tiết. GET ?part=engine|alternator|controller&key=<khoá danh mục> (không `fields`) → { id, hash, key, model, make, suppliers,
-// fields } | null: MỘT doc (`id=eq.`, không `in.()`), mọi trường, mỗi mục giữ như KEEP (không `raw`, `src`, `ids`, `maker`).
+// fields } | null: MỘT doc (`id=eq.`, không `in.()`), mọi trường, mỗi mục giữ như KEEP (không `raw`, `src`; `ids`, `maker` chỉ ở doc động cơ, xem partDocOf).
 // `suppliers` = id các NCC của doc (trang kiểm dấu phiên bản riêng các NCC đó). Cỡ doc đã cắt (đo 12/12/2026, mọi NCC): động cơ trung vị
 // 0,4 KB / tối đa 3,9 KB; đầu phát 0,2 / 25 KB; BĐK 0,2 / 11 KB.
 const ONE_PARTS = new Set(["engine", "alternator", "controller"]);
@@ -136,10 +164,12 @@ export function partQueryOf(q) {
   const id = `${part}:${key}`;
   return { part, key, id, qs: `select=id,hash,model:data->model,make:data->make,suppliers:data->suppliers,fields:data->fields&id=eq.${encodeURIComponent(id)}&hash=neq.gone` };
 }
+// Doc ĐỘNG CƠ giữ thêm `ids` + `maker` (man-dong-co-3, Khoa 14/12/2026): tab Tổ máy và mục "tờ hãng có ghi" của Danh mục tách số
+// của hãng / số NCC như màn Thông số động cơ (makerSplit cần id NCC từng mục). Đầu phát / BĐK cắt như cũ.
 export function partDocOf(x, part, key) {
   if (!x || !x.fields || typeof x.fields !== "object") return null;
-  const fields = {};
-  for (const [f, items] of Object.entries(x.fields)) if (Array.isArray(items)) fields[f] = items.map((it) => slim(it));
+  const fields = {}, keep = part === "engine" ? KEEP_SUP : KEEP;
+  for (const [f, items] of Object.entries(x.fields)) if (Array.isArray(items)) fields[f] = items.map((it) => slim(it, keep));
   return { id: x.id, hash: x.hash, part, key, model: x.model ?? null, make: x.make ?? null, suppliers: Array.isArray(x.suppliers) ? x.suppliers : [], fields };
 }
 async function partOf(req, res, q) {
@@ -229,6 +259,20 @@ export default async function handler(req, res) {
     if (q.error) return res.status(400).json({ error: q.error });
     if (!/^Bearer\s+\S/i.test(req.headers.authorization || "")) return res.status(401).json({ error: "token" });
     return gensetOf(req, res, q);
+  }
+  if (req.query?.makers != null) {
+    const q = req.query.makers === "1" ? makersQueryOf(req.query) : { error: "makers" };
+    if (q.error) return res.status(400).json({ error: q.error });
+    if (!/^Bearer\s+\S/i.test(req.headers.authorization || "")) return res.status(401).json({ error: "token" });
+    let r;
+    try {
+      r = await fetch(`${SB_URL}/rest/v1/spec_std?${q.qs}`, { headers: { apikey: process.env.SUPABASE_ANON_KEY, Authorization: req.headers.authorization, Range: q.range } });
+    } catch (e) { return res.status(502).json({ error: `read ${e.message}` }); }
+    if (!r.ok) return res.status(r.status === 401 ? 401 : 502).json({ error: `read ${r.status}` });
+    const rows = await r.json().catch(() => null);
+    if (!Array.isArray(rows)) return res.status(502).json({ error: "read body" });
+    res.setHeader("Cache-Control", "no-store");
+    return res.json(rows.map(makersRowOf));
   }
   if (req.query?.meta != null) {
     const qs = metaQuery(String(req.query.meta));

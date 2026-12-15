@@ -17,11 +17,11 @@ const list = fs.readdirSync(dir).filter((f) => f.endsWith(".json")).sort().map((
 let t = Date.now();
 const built = CAT.build(list);
 console.log(`danh mục: ${built.engines.length} động cơ (${Date.now() - t} ms)`);
-const std = new Map();
+const std = new Map(), stdDocs = new Map();
 if (!process.argv.includes("--no-std")) {
   t = Date.now();
   const { standardOf } = await import("./spec-standard.mjs");
-  for (const d of standardOf(list, { built })) if (d.part === "engine") std.set(d.key, d.fields);
+  for (const d of standardOf(list, { built })) if (d.part === "engine") { std.set(d.key, d.fields); stdDocs.set(d.key, d); }
   console.log(`bản chuẩn: ${std.size} doc động cơ (${Date.now() - t} ms)`);
 }
 // Nhóm như catGroups: nhóm bản chuẩn đã chuyển có số → { key, std, values } thay nhóm cũ; không có thì giữ nhóm cũ.
@@ -32,7 +32,8 @@ const groupsOf = (e) => {
     if (g.part !== "engine" || g.add) continue;
     const c = S.groupOf(name, f, String);
     if (!c) continue;
-    const ng = { key: g.catKey, std: c, values: c.values }, i = out.findIndex((x) => x.key === g.catKey);
+    // sname / fields / unread như catGroups của trang (withMakers tách số hãng từ đó).
+    const ng = { key: g.catKey, std: c, values: c.values, sname: name, fields: Object.fromEntries(g.fields.filter((x) => f[x]).map((x) => [x, f[x]])), unread: stdDocs.get(e.key)?.unread || null }, i = out.findIndex((x) => x.key === g.catKey);
     if (i >= 0) out[i] = ng; else out.push(ng);
   }
   return out;
@@ -44,7 +45,7 @@ console.log(`khoá trang: ${Date.now() - t} ms`);
 // ---------- Bộ đọc riêng (không dùng loc-dong-co.js) ----------
 const nf = (s) => String(s).normalize("NFKC");
 const gov = (s) => { s = nf(s); const o = []; if (/\becu\b|\becm\b|\bems\s*\d?\b|common[\s-]*rail|unit[\s-]*pump|电控/i.test(s)) o.push("ecu"); else if (/electr|电子|电调/i.test(s)) o.push("elec"); if (/m?mechan|机械/i.test(s)) o.push("mech"); return o.length ? o : ["khac"]; };
-const cool = (s) => { s = nf(s).replace(/\b(?:air|water|oil)[\s-]*(?:to|[-/])[\s-]*(?:air|water)[\s-]*(?:charge[\s-]*)?(?:inter|after)[\s-]*cool\w*/gi, " "); if (/air\s*[-/]\s*water|water\s*[-/]\s*air|\bto\s+air\b|\bair\s+to\b/i.test(s)) return ["khac"]; const o = []; if (/water|liquid|radiator|wasser|水冷|循环水|冷却水/i.test(s)) o.push("water"); if (/air[\s-]*cool|风冷|luftgek/i.test(s)) o.push("air"); return o.length ? o : ["khac"]; };
+const cool = (s) => { s = nf(s).replace(/\b(?:air|water|oil)[\s-]*(?:to|[-/])[\s-]*(?:air|water)[\s-]*(?:charge[\s-]*)?(?:inter|after)[\s-]*cool\w*/gi, " ").replace(/\bcharge[\s-]*air[\s-]*cool\w*/gi, " "); if (/air\s*[-/]\s*water|water\s*[-/]\s*air|\bto\s+air\b|\bair\s+to\b/i.test(s)) return ["khac"]; const o = []; if (/water|liquid|radiator|wasser|水冷|循环水|冷却水/i.test(s)) o.push("water"); if (/air[\s-]*cool|风冷|luftgek/i.test(s)) o.push("air"); return o.length ? o : ["khac"]; };
 const start = (s) => { s = nf(s); const o = [], a = /(?<![\d.])12\s*(v\b|vdc\b|volts?\b|\/\s*24\s*v)|dc\s*12\s*v/i.test(s), b = /(?<![\d.])24\s*(v\b|vdc\b|volts?\b)|dc\s*24\s*v|12\s*v?\s*\/\s*24\s*v/i.test(s);
   if (a) o.push("e12"); if (b) o.push("e24"); if (!a && !b && /electr|电|battery|starter|\bmotor\b|key\s*start/i.test(s.replace(/\b(?:air|pneumatic)[\s-]*(?:start(?:er|ing)?(?:[\s-]*motor)?|motor(?:[\s-]*start(?:er|ing)?)?)\b/gi, " "))) o.push("e"); if (/air[\s-]*(?:start|motor)|pneumatic|气动|压缩空气/i.test(s)) o.push("air"); if (/recoil|manual|hand\s*start|手/i.test(s)) o.push("recoil"); return o.length ? o : ["khac"]; };
 // Nạp khí (Khoa 14/12/2026): viết lại riêng. Tăng áp = chữ turbo / 增压 / supercharg hoặc mã TA·TAA·LTA·TTA·TCA; kèm chữ làm mát khí nạp
@@ -98,7 +99,8 @@ function indep(e, any = false) {
     const c = S.groupOf(name, f);
     if (!c) continue;
     const vs = any || name === "speed" ? c.values : c.values.filter((v) => c.top.includes(v.n));
-    k[name] = [...new Set(vs.flatMap((v) => [v.n, ...(v.members || []).map((m) => m.n)]))];
+    // `nums`: ô hai tốc độ / khoảng của bản chuẩn (dong-co-chuan-hoa-43): mỗi số nguồn ghi là một giá trị.
+    k[name] = [...new Set(vs.flatMap((v) => [v.n, ...(v.nums || []), ...(v.members || []).map((m) => m.n)]).filter(Number.isFinite))];
     if (name === "cyl") {
       const lay = (c.layouts || []).filter((l) => l.value === "inline" || l.value === "V"), sup = lay.filter((l) => !l.oneSource);
       const best = Math.max(0, ...sup.map((l) => l.suppliers));
@@ -108,8 +110,71 @@ function indep(e, any = false) {
   }
   return k;
 }
-const mine = built.engines.map((e) => indep(e));
+const mine0 = built.engines.map((e) => indep(e));
 const old = built.engines.map((e) => indep(e, true));
+
+// ---------- Số của HÃNG (man-dong-co-3, Khoa 14/12/2026), bộ đọc riêng ----------
+// Doc có `makers`: nhóm có số của hãng thì khoá = mọi số hãng (chi tiết in đậm hết); không thì như trên. Số hãng: bản chuẩn = mục có cờ
+// `maker`, id ∩ makers, đọc lại bằng groupOf (dữ liệu), bỏ nếu tách làm mất một chữ đang hiện; đường cũ = giá trị catalog có NCC hãng;
+// nhóm đường cũ không có giá trị nào của hãng mà doc ghi khoá đó ở `makerKeys` = chữ của mục có cờ (điều tốc / làm mát / khởi động / nạp khí).
+const docs = stdDocs;
+const SHEET = { gov: "governor", cooling: "cooling", start: "starting", asp: "aspiration" };
+const labels = (c) => (c ? [...c.values.flatMap((v) => (v.written ? v.written.map((w) => w.label) : [v.label])), ...(c.layouts || []).map((l) => `bố trí ${l.vi}`)] : []);
+function withMk(e, k0) {
+  const doc = docs.get(e.key), mk = new Set(doc?.makers || []);
+  if (!mk.size) return k0;
+  const k = JSON.parse(JSON.stringify(k0)), own = (ids) => (ids || []).filter((x) => mk.has(x));
+  const fake = (vals) => indep({ specs: vals }), FK = { cyl: "cyl", compr: "compr", speed: "speed", emission: "emis", gov: "gov", cooling: "cool", start: "start", asp: "asp" };
+  for (const g of groupsOf(e)) { // chỉ lấy danh sách nhóm (khoá + giá trị catalog); số bản chuẩn đọc lại từ doc bên dưới
+    if (!FK[g.key] || g.scope === "genset") continue;
+    const name = { cyl: "cyl", compr: "compr", speed: "speed" }[g.key], c = name && S.groupOf(name, doc.fields);
+    let got = null;
+    if (c) {
+      const fs = S.GROUPS[name].fields, a = {}, b = {};
+      let bad = false;
+      for (const f of fs) for (const it of doc.fields[f] || []) {
+        if (!it || !it.maker) { (b[f] ||= []).push(it); continue; }
+        if (!Array.isArray(it.ids)) { bad = true; break; }
+        const o = own(it.ids), r = it.ids.filter((x) => !mk.has(x));
+        if (!o.length) { (b[f] ||= []).push(it); continue; }
+        (a[f] ||= []).push({ ...it, ids: o, suppliers: o.length }); if (r.length) (b[f] ||= []).push({ ...it, ids: r, suppliers: r.length });
+      }
+      if (bad || !Object.keys(a).length) continue;
+      const ca = S.groupOf(name, a, String, null, { part: true }), cb = Object.keys(b).length ? S.groupOf(name, b, String, doc.unread, { part: true }) : null;
+      const have = new Set([...labels(ca), ...labels(cb)]);
+      if (!ca || !labels(S.groupOf(name, doc.fields, String, doc.unread)).every((t) => have.has(t))) continue;
+      const ns = [...new Set(ca.values.flatMap((v) => [v.n, ...(v.nums || []), ...(v.members || []).map((m) => m.n)]).filter(Number.isFinite))];
+      got = { [FK[g.key]]: ns };
+      if (name === "cyl") { const ls = [...new Set((ca.layouts || []).filter((l) => l.value === "inline" || l.value === "V").map((l) => (l.value === "inline" ? "L" : "V")))]; if (ls.length) got.lay = ls; }
+    } else {
+      let vs = g.values.filter((v) => own(v.suppliers).length).map((v) => ({ ...v, suppliers: own(v.suppliers) }));
+      if (!vs.length && SHEET[g.key] && (doc.makerKeys || []).includes(g.key)) vs = (doc.fields[SHEET[g.key]] || []).filter((it) => it && it.maker && own(it.ids).length).map((it) => ({ value: `${it.value}${it.unit ? ` ${it.unit}` : ""}`, label: "", suppliers: own(it.ids) }));
+      if (!vs.length) continue;
+      // indep đọc giá trị chính cho xi lanh / tỉ số nén; số hãng: mọi giá trị → mỗi giá trị đọc riêng rồi hợp lại.
+      got = {};
+      for (const v of vs) { const r = fake([{ key: g.key, values: [v] }]); for (const [f, xs] of Object.entries(r)) for (const x of xs) { (got[f] ||= []); if (!got[f].includes(x)) got[f].push(x); } }
+      if (g.key === "cyl") { const r = fake([{ key: "cyl", values: vs }]); if (r.lay) got.lay = r.lay; else delete got.lay; }
+      if (g.key === "asp") got.asp = fake([{ key: "asp", values: vs }]).asp || [];
+    }
+    const f = FK[g.key];
+    if ((got[f] || []).length) k[f] = got[f]; else delete k[f];
+    if (g.key === "cyl" && (got.lay || []).length) k.lay = got.lay;
+  }
+  return k;
+}
+const mine = docs.size ? built.engines.map((e, i) => withMk(e, mine0[i])) : mine0;
+// Trang: withMakers(withStd(keysOf)) với makers / makerKeys / sheet như lượt ?makers=1.
+if (docs.size) {
+  const { makersRowOf } = await import(pathToFileURL(path.join(ROOT, "..", "web", "api", "specstd.js")).href);
+  built.engines.forEach((e, i) => {
+    const d = docs.get(e.key);
+    if (!d?.makers?.length) return;
+    const r = makersRowOf({ id: d.id, makers: d.makers, makerKeys: d.makerKeys, ...Object.fromEntries(Object.values(SHEET).map((f) => [`s_${f}`, d.fields[f]])) });
+    page[i] = L.withMakers(page[i], groupsOf(e), new Set(r.makers), { keys: new Set(r.makerKeys), sheet: r.sheet || null });
+  });
+  const sameK = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  console.log(`theo số hãng: ${built.engines.filter((e, i) => !sameK(Object.fromEntries(Object.entries(mine[i]).map(([f, x]) => [f, [...x].map(String).sort()])), Object.fromEntries(Object.entries(mine0[i]).map(([f, x]) => [f, [...x].map(String).sort()])))).length} model đổi khoá so với không theo hãng`);
+}
 
 // ---------- So ----------
 const F0 = { comprFrom: "", comprTo: "", comprNone: "", cyl: "", lay: "", emis: "", gov: "", cool: "", start: "", speed: "", asp: "" };
@@ -147,9 +212,10 @@ for (const r of table) console.log(`${r.field}\t${r.label}\t${r.models}`);
 const same = (a, b) => JSON.stringify([...(a || [])].map(String).sort()) === JSON.stringify([...(b || [])].map(String).sort());
 const changed = {};
 for (const f of ["cyl", "lay", "compr", "asp"]) {
-  const idx = old.map((k, i) => (same(k[f], mine[i][f]) ? -1 : i)).filter((i) => i >= 0), lost = {};
-  for (const i of idx) for (const x of old[i][f] || []) if (!(mine[i][f] || []).map(String).includes(String(x))) lost[x] = (lost[x] || 0) + 1;
-  changed[f] = { models: idx.length, lost, examples: idx.slice(0, 8).map((i) => `${built.engines[i].key} ${JSON.stringify(old[i][f])}→${JSON.stringify(mine[i][f] || [])}`) };
+  // So với khoá KHÔNG theo số hãng (mine0): chỉ đo luật giá trị chính.
+  const idx = old.map((k, i) => (same(k[f], mine0[i][f]) ? -1 : i)).filter((i) => i >= 0), lost = {};
+  for (const i of idx) for (const x of old[i][f] || []) if (!(mine0[i][f] || []).map(String).includes(String(x))) lost[x] = (lost[x] || 0) + 1;
+  changed[f] = { models: idx.length, lost, examples: idx.slice(0, 8).map((i) => `${built.engines[i].key} ${JSON.stringify(old[i][f])}→${JSON.stringify(mine0[i][f] || [])}`) };
   console.log(`đổi do luật giá trị chính, ${f}: ${idx.length} model; giá trị mất: ${JSON.stringify(lost)}`);
 }
 // Nạp khí: trang đọc chữ nguồn (bản chuẩn không tải nạp khí lên trang); đối chiếu với trường `aspiration` của bản chuẩn (giá trị
@@ -169,7 +235,7 @@ if (std.size) {
   });
   console.log(`nạp khí so bản chuẩn: ${JSON.stringify(cmp)}`); for (const x of ex) console.log("  " + x);
 }
-const anyChanged = old.filter((k, i) => ["cyl", "lay", "compr"].some((f) => !same(k[f], mine[i][f]))).length;
+const anyChanged = old.filter((k, i) => ["cyl", "lay", "compr"].some((f) => !same(k[f], mine0[i][f]))).length;
 console.log(`đổi do luật giá trị chính, ít nhất một trong ba ô: ${anyChanged} model`);
 if (opt("--json")) fs.writeFileSync(opt("--json"), JSON.stringify({ engines: built.engines.length, std: std.size, viaStd, table, bad, changed, anyChanged }, null, 1));
 console.log(bad.length ? `LỆCH ${bad.length}:\n` + bad.map((b) => JSON.stringify(b)).join("\n") : "0 lệch");
