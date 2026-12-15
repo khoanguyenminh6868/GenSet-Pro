@@ -1,0 +1,10 @@
+import fs from "node:fs"; import path from "node:path"; import { pathToFileURL } from "node:url";
+const WT = process.env.WT;
+for (const f of ["conversions.js", "catalog.js", "spec-norm.js", "spec-std.js", "loc-dong-co.js"]) await import(pathToFileURL(path.join(WT, "web", f)).href);
+const dir = path.join(WT, "suppliers", "cn");
+const list = fs.readdirSync(dir).filter(f => f.endsWith(".json")).sort().map(f => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"))).filter(s => s && s.status !== "incomplete");
+const built = globalThis.GenbidCatalog.build(list);
+const { standardOf } = await import(pathToFileURL(path.join(WT, "suppliers", "spec-standard.mjs")).href);
+const docs = new Map();
+for (const d of standardOf(list, { built })) if (d.part === "engine") docs.set(d.key, d);
+export { built, docs, list };

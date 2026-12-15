@@ -1,0 +1,15 @@
+bề rộng-giao diện	số dòng hàng lọc / số lỗi theo từng bước	lỗi
+1024-dark	allOptions 4 dòng, 0 lỗi | longest 7 dòng, 0 lỗi | miss 5 dòng, 0 lỗi	
+1024-light	allOptions 4 dòng, 0 lỗi | longest 7 dòng, 0 lỗi | miss 5 dòng, 0 lỗi	
+1280-dark	allOptions 4 dòng, 0 lỗi | longest 6 dòng, 0 lỗi | miss 5 dòng, 0 lỗi	
+1280-light	allOptions 4 dòng, 0 lỗi | longest 6 dòng, 0 lỗi | miss 5 dòng, 0 lỗi	
+1366-dark	allOptions 4 dòng, 0 lỗi | longest 6 dòng, 0 lỗi | miss 5 dòng, 0 lỗi	
+1366-light	allOptions 4 dòng, 0 lỗi | longest 6 dòng, 0 lỗi | miss 5 dòng, 0 lỗi	
+1920-dark	allOptions 4 dòng, 0 lỗi | longest 6 dòng, 0 lỗi | miss 5 dòng, 0 lỗi	
+1920-light	allOptions 4 dòng, 0 lỗi | longest 6 dòng, 0 lỗi | miss 5 dòng, 0 lỗi	
+360-dark	allOptions 10 dòng, 0 lỗi | longest 18 dòng, 1 lỗi | miss 11 dòng, 0 lỗi	INPUT cắt: catQ "Chongqing Camel Power Machinery Co., Ltd" cần 294 có 265
+360-light	allOptions 10 dòng, 0 lỗi | longest 18 dòng, 1 lỗi | miss 11 dòng, 0 lỗi	INPUT cắt: catQ "Chongqing Camel Power Machinery Co., Ltd" cần 294 có 265
+390-dark	allOptions 10 dòng, 0 lỗi | longest 18 dòng, 0 lỗi | miss 11 dòng, 0 lỗi	
+390-light	allOptions 10 dòng, 0 lỗi | longest 18 dòng, 0 lỗi | miss 11 dòng, 0 lỗi	
+768-dark	allOptions 6 dòng, 0 lỗi | longest 9 dòng, 1 lỗi | miss 7 dòng, 0 lỗi	INPUT cắt: catQ "Chongqing Camel Power Machinery Co., Ltd" cần 294 có 276
+768-light	allOptions 6 dòng, 0 lỗi | longest 9 dòng, 1 lỗi | miss 7 dòng, 0 lỗi	INPUT cắt: catQ "Chongqing Camel Power Machinery Co., Ltd" cần 294 có 276
