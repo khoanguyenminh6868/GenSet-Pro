@@ -5,12 +5,13 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import http from "node:http";
 import { spawn } from "node:child_process";
 import { TEMPLATES } from "./ocr-sheets.mjs";
 import { gateOf, gateDir, baselineOf, ungatedOf, GROUP_MIN_SHEETS, GROUP_SHARE } from "./ocr-sheets-gate.mjs";
 
-const T = TEMPLATES.keypower, RUN = new URL("./ocr-sheets-run.mjs", import.meta.url).pathname;
+const T = TEMPLATES.keypower, RUN = fileURLToPath(new URL("./ocr-sheets-run.mjs", import.meta.url));
 const WF = fs.readFileSync(new URL("../.github/workflows/sheets-ocr.yml", import.meta.url), "utf8");
 const BOX = [1, 1, 1, 2, 2], MAKES = ["BAUDOUIN", "CUMMINS", "PERKINS", "YUCHAI"];
 const rec = (id, { make = "BAUDOUIN", power = "100/125", oil = "10L" } = {}) => ({
