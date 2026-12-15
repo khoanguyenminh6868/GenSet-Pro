@@ -35,7 +35,7 @@
       title.textContent = "Tệp của gói"; list.replaceChildren(); ui.show("Đang đọc danh sách tệp…"); open.disabled = true;
       let r; try { r = await window.__vnegpList(); } catch (e) { r = { files: [], error: String((e && e.message) || e) }; }
       open.disabled = false; title.textContent = `Tệp gói ${r.notifyNo || ""}`;
-      note.textContent = r.files.length ? `Bấm Tải từng tệp. Tệp nằm ở ${WHERE}.`
+      note.textContent = r.files.length ? `${r.warning ? r.warning + " " : ""}Bấm Tải từng tệp. Tệp nằm ở ${WHERE}.`
         : `${r.error || "Không thấy tệp nào."} Mở mục "Thông báo mời thầu" của gói rồi bấm lại.`;
       for (const f of r.files) {
         const row = el("div", "", "row"), b = el("button", "Tải");

@@ -25,7 +25,8 @@ export async function runSnippet(file, page = {}, repl = {}) {
   const document = {
     // files-extract.js: the page's text, its tabs and the download buttons (id "<fileId>,<name>").
     body: { innerText: "" },
-    querySelector: () => ({ click() { page.onClick?.(); } }),
+    // page.tabButtons() === false: tab Hồ sơ mời thầu chưa có nút tải (danh sách chưa về).
+    querySelector: (sel) => (/file-tender-invitation \.file-download-all/.test(sel) && page.tabButtons?.() === false ? null : { click() { page.onClick?.(); } }),
     getElementsByClassName: () => page.downloads || [],
     querySelectorAll(sel) {
       if (sel === "[id]") return ids;
@@ -38,8 +39,10 @@ export async function runSnippet(file, page = {}, repl = {}) {
   };
   const location = { search: page.search || "", href: page.href || "https://muasamcong.mof.gov.vn/web/guest/contractor-selection" + (page.search || "") };
   const setTimeout = (f) => { page.ticks = (page.ticks || 0) + 1; if (page.onTick) page.onTick(page.ticks); return globalThis.setTimeout(f, 0); };
-  const run = new Function("document", "location", "setTimeout", `return (\n${code}\n);`);
-  return run(document, location, setTimeout);
+  // page.requests: tên các yêu cầu mạng trang đã xong (performance.getEntriesByType("resource")).
+  const performance = { setResourceTimingBufferSize() {}, getEntriesByType: () => (page.requests?.() || []).map((name) => ({ name, responseEnd: 1 })) };
+  const run = new Function("document", "location", "setTimeout", "performance", `return (\n${code}\n);`);
+  return run(document, location, setTimeout, performance);
 }
 
 // A table of goods as the page draws it (history-extract.js compares its column titles).

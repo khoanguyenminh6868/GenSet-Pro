@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GenBid VNeGP
 // @description  Tải tệp muasamcong trên iPhone (Safari) và Android (Firefox, Edge), không cần VNeGP Client Agent
-// @version      1.0.5
+// @version      1.0.6
 // @match        https://muasamcong.mof.gov.vn/*
 // @run-at       document-start
 // @inject-into  page
@@ -47,7 +47,7 @@
       title.textContent = "Tệp của gói"; list.replaceChildren(); ui.show("Đang đọc danh sách tệp…"); open.disabled = true;
       let r; try { r = await window.__vnegpList(); } catch (e) { r = { files: [], error: String((e && e.message) || e) }; }
       open.disabled = false; title.textContent = `Tệp gói ${r.notifyNo || ""}`;
-      note.textContent = r.files.length ? `Bấm Tải từng tệp. Tệp nằm ở ${WHERE}.`
+      note.textContent = r.files.length ? `${r.warning ? r.warning + " " : ""}Bấm Tải từng tệp. Tệp nằm ở ${WHERE}.`
         : `${r.error || "Không thấy tệp nào."} Mở mục "Thông báo mời thầu" của gói rồi bấm lại.`;
       for (const f of r.files) {
         const row = el("div", "", "row"), b = el("button", "Tải");
@@ -216,9 +216,18 @@ window.__vnegpList = () => (async () => await (async () => {
   for (let i = 0; i < 40 && !document.querySelector('a[href="#file-tender-invitation"]'); i++) await sleep(500);
   // Trang chỉ tải danh sách tệp HSMT (lcnt_tbmt_hsmt) khi tab "Hồ sơ mời thầu" được mở: LUÔN mở tab. Đừng dựa vào "đã có nút tải":
   // tab Thông tin chung cũng có nút (quyết định phê duyệt), thấy nó rồi không mở tab thì thiếu tệp mãi (IB2600617747, 15/12/2026).
+  // Danh sách tab đó về qua yêu cầu lcnt_tbmt_hsmt (kèm mã reCAPTCHA), có lúc chậm hơn 10 giây: ba tệp của dữ liệu chung đã có
+  // nên đọc thấy "đủ" 3/4, sót tệp chỉ tab mới có (IB2600617747 "Bản vẽ…", app trên máy ảo 15/12/2026). Chưa thấy nút ở tab thì
+  // chờ thêm tới khi yêu cầu đó xong (tối đa 20 giây); vẫn không thấy thì trả kèm warning (không chặn: gói chỉ có webform không có nút).
+  try { performance.setResourceTimingBufferSize(5000); } catch (e) { /* không có thì thôi */ }
+  const hsmtDone = () => { try { return performance.getEntriesByType("resource").some((e) => /\/services\/lcnt_tbmt_hsmt\b/.test(e.name) && e.responseEnd > 0); } catch (e) { return false; } };
+  const tabButtons = () => !!document.querySelector("#file-tender-invitation .file-download-all");
   const tab = document.querySelector('a[href="#file-tender-invitation"]');
   if (tab && !tab.classList?.contains("active")) tab.click();
-  for (let i = 0; tab && i < 33 && !document.querySelector("#file-tender-invitation .file-download-all"); i++) await sleep(300);
+  for (let i = 0; tab && i < 33 && !tabButtons(); i++) await sleep(300);
+  for (let i = 0; tab && i < 50 && !tabButtons() && !hsmtDone(); i++) await sleep(400);
+  if (tab && !tabButtons() && hsmtDone()) await sleep(2000); // yêu cầu xong, chờ trang vẽ nút
+  const warning = tab && !tabButtons() && !hsmtDone() ? "Danh sách tệp của tab Hồ sơ mời thầu chưa tải xong (trang muasamcong chậm): có thể thiếu tệp. Tải lại trang rồi thử lại." : "";
   const read = () => {
     const files = new Map();
     for (const el of document.getElementsByClassName("file-download-all")) {
@@ -271,7 +280,7 @@ window.__vnegpList = () => (async () => await (async () => {
     same = again.size === files.size ? same + 1 : 1;
     files = again;
   }
-  if (!files.size) return { notifyNo, files: [], error: "Không thấy tệp nào trên trang gói thầu." };
+  if (!files.size) return { notifyNo, files: [], error: warning || "Không thấy tệp nào trên trang gói thầu." };
   // Tên trùng (thường gặp: "Chuong 5.pdf" ở hai chỗ) được đánh số để không ghi đè nhau.
   // So tên đã phát ra, theo đúng tên tệp GenBid-HSMT.ps1 sẽ ghi (Get-SafeName): "Appendix (1).pdf" có sẵn trên trang
   // không được trùng với bản đánh số của "Appendix.pdf".
@@ -282,5 +291,5 @@ window.__vnegpList = () => (async () => await (async () => {
     used.add(safe(free));
     return { id, name: free };
   });
-  return { notifyNo, files: out };
+  return { notifyNo, files: out, ...(warning ? { warning } : {}) };
 })())();
