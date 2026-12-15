@@ -1,0 +1,6 @@
+- Cập nhật: 15/12/2026 (UTC). Phiên con sua-nho-1512-2.
+- Xong, ngừng đẩy, CI xanh: PR 1 #1730 `7a1588fe85a5dfde874c0233df13a2afb652bea9`; PR 2 #1731 `908f7ed53dedd7e9a9d072fb09d2e0d7fe13e106`; PR 3 #1735 `267cc87d062463ca4de63a4e0d3a88ddad8780ae`; PR 5 #1737 (base sua-ncc-1512/a) `e8a2f43c9fedca7881b04305110f16e592238f26`.
+- Top 30 PR 1 + PR 3 (gộp): 2 / 1.129 lượt đổi, giải thích hết. PR 5: đang đo.
+- PR 1a koten: không nạp (đã có ở trang web, câu C1).
+- Bị chặn: PR 4 chờ #1666 merge (C5).
+- Báo cáo: nghiem-thu/sua-nho-1512-2.md (+ .tsv). Câu hỏi: cau-hoi/sua-nho-1512-2.md (C1–C5).
