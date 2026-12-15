@@ -2647,6 +2647,10 @@
       // A one-genset datasheet on the SHEET_FORMATS list (gp-cgm-datasheet): read by its format only, then done.
       // A maker sheet whose MAKER_LISTS reader is the only reading (`catalog: false`, agy-nap-bc): nothing here.
       if (makerList(s, t0)?.catalog === false) { note(t0, ti, null, "tờ hãng đọc bằng MAKER_LISTS, danh mục không đọc", (t0.header || [])[0] || ""); return; }
+      // Bảng nhiều model của chính hãng động cơ (Yuchai ngang, Weichai dòng máy: makerAcrossFacts, nhãn khớp TRỌN danh sách trắng) chỉ
+      // đọc bằng đường đó (sua-1748, 15/12/2026): yuchai n1013 YCV2.5 không có hàng "Generator" gộp ô nên bộ đọc chung lọt vào và xếp
+      // "Number of valves per cylinder | 2" vào `cyl` (máy 4 xi lanh thành 2, loại oan tổ máy YCV2.5). Trên main không bảng nào cho cả hai.
+      if (!makerList(s, t0) && makerAcrossFacts(s, t0).length) { note(t0, ti, null, "bảng nhiều model của hãng đọc bằng makerAcrossFacts, danh mục không đọc", (t0.header || [])[0] || ""); return; }
       const sheetF = sheetFormatOf(s, t0);
       if (sheetF) { out.push(...sheetRecords(s, sheetF, t0, ti, (row, reason, detail) => note(t0, ti, row, reason, detail))); return; }
       // A catalogue of many sets on the CATALOG_FORMATS list (pdf-edge): read by its layout only, then done.
