@@ -1,0 +1,738 @@
+khoa	key	value	ncc	n	rpm	rating	line
+engine:12V1600G10F	engPrime	524	mtu-rolls-royce	1006	1500		| 12V 1600 G10F | 524 (703) | x | x | x | x*
+engine:12V1600G10S	engPrime	561	mtu-rolls-royce	1006	1800		| 12V 1600 G10S | 561 (752) | x
+engine:12V1600G11F	engPrime	673	mtu-rolls-royce	1006	1500		| 12V 1600 G11F | 673 (903) | x | x | x
+engine:12V1600G20F	engPrime	576	mtu-rolls-royce	1006	1500		| 12V 1600 G20F | 576 (772) | x | x | x*
+engine:12V1600G20S	engPrime	608	mtu-rolls-royce	1006	1800		| 12V 1600 G20S | 608 (815) | x
+engine:12V1600G21F	engPrime	715	mtu-rolls-royce	1006	1500		| 12V 1600 G21F | 715 (959) | x | x | x
+engine:12V1600G21S	engPrime	760	mtu-rolls-royce	1006	1800		| 12V 1600 G21S | 760 (1019) | x
+engine:12V1600G31F	engPrime	806	mtu-rolls-royce	1006	1500		| 12V 1600 G31F | 806 (1081) | x | x | x
+engine:12V1600G31S	engPrime	809	mtu-rolls-royce	1006	1800		| 12V 1600 G31S | 809 (1085) | x
+engine:12V1600G41S	engPrime	905	mtu-rolls-royce	1006	1800		| 12V 1600 G41S | 905 (1214) | x
+engine:12V4000G74F	engStandby	1575	mtu-rolls-royce	1007	1500		| 12V 4000 G74F | 1575 (2112) | x | x | x*
+engine:12V4000G74S	engStandby	1736	mtu-rolls-royce	1007	1800		| 12V 4000 G74S | 1736 (2328) | x | x | x
+engine:12V4000G84F	engStandby	1750	mtu-rolls-royce	1007	1500		| 12V 4000 G84F | 1750 (2347) | x | x | x*
+engine:12V4000G84S	engStandby	1910	mtu-rolls-royce	1007	1800		| 12V 4000 G84S | 1910 (2561) | x | x | x
+engine:16V4000G74F	engStandby	1965	mtu-rolls-royce	1007	1500		| 16V 4000 G74F | 1965 (2635) | x | x | x*
+engine:16V4000G74S	engStandby	2280	mtu-rolls-royce	1007	1800		| 16V 4000 G74S | 2280 (3058) | x | x | x
+engine:16V4000G84F	engStandby	2185	mtu-rolls-royce	1007	1500		| 16V 4000 G84F | 2185 (2930) | x | x | x*
+engine:20V4000G64F	engStandby	2420	mtu-rolls-royce	1007	1500		| 20V 4000 G64F | 2420 (3245) | x | x | x*
+engine:20V4000G64S	engStandby	2740	mtu-rolls-royce	1007	1800		| 20V 4000 G64S | 2740 (3674) | x | x | x
+engine:20V4000G74F	engStandby	2670	mtu-rolls-royce	1007	1500		| 20V 4000 G74F | 2670 (3580) | x | x | x*
+engine:20V4000G74S	engStandby	3010	mtu-rolls-royce	1007	1800		| 20V 4000 G74S | 3010 (4036) | x | x | x
+engine:20V4000G84F	engStandby	2850	mtu-rolls-royce	1007	1500		| 20V 4000 G84F | 2850 (3822) | x | x | x*
+engine:20V4000G94F	engStandby	3088	mtu-rolls-royce	1007	1500		| 20V 4000 G94F | 3088 (4141) | x | x | x
+engine:20V4000G94S	engStandby	3490	mtu-rolls-royce	1007	1800		| 20V 4000 G94S | 3490 (4680) | x | x | x
+engine:4BTAA33G13	cyl	4 inline	cummins-engines	1010			| UR | ■ | 4 inline/A-A | 838 | 613 | 855 | 268 | 63 | 58 | 50 | 54 | 67 | 50 | 62 | 43 | 53 | 4BTAA3.3-G13
+engine:4BTAA33G13	engPrime	58	cummins-engines	1010	1500		| UR | ■ | 4 inline/A-A | 838 | 613 | 855 | 268 | 63 | 58 | 50 | 54 | 67 | 50 | 62 | 43 | 53 | 4BTAA3.3-G13
+engine:4BTAA33G13	engStandby	63	cummins-engines	1010	1500		| UR | ■ | 4 inline/A-A | 838 | 613 | 855 | 268 | 63 | 58 | 50 | 54 | 67 | 50 | 62 | 43 | 53 | 4BTAA3.3-G13
+engine:4BTAA33G14	cyl	4 inline	cummins-engines	1010			| EU Stage IIIA | ■ | 4 inline/A-A | 838 | 613 | 855 | 268 | 63 | 58 | 50 | 53 | 66 | 49 | 61 | 42 | 53 | 4BTAA3.3-G14
+engine:4BTAA33G14	engPrime	58	cummins-engines	1010	1500		| EU Stage IIIA | ■ | 4 inline/A-A | 838 | 613 | 855 | 268 | 63 | 58 | 50 | 53 | 66 | 49 | 61 | 42 | 53 | 4BTAA3.3-G14
+engine:4BTAA33G14	engStandby	63	cummins-engines	1010	1500		| EU Stage IIIA | ■ | 4 inline/A-A | 838 | 613 | 855 | 268 | 63 | 58 | 50 | 53 | 66 | 49 | 61 | 42 | 53 | 4BTAA3.3-G14
+engine:4BTAA33G15	cyl	4 inline	cummins-engines	1010			| EU Stage IIIA | ■ | 4 inline/A-A | 838 | 613 | 855 | 268 | 57 | 50 | 46 | 48 | 60 | 42 | 53 | 39 | 48 | 4BTAA3.3-G15
+engine:4BTAA33G15	engPrime	50	cummins-engines	1010	1500		| EU Stage IIIA | ■ | 4 inline/A-A | 838 | 613 | 855 | 268 | 57 | 50 | 46 | 48 | 60 | 42 | 53 | 39 | 48 | 4BTAA3.3-G15
+engine:4BTAA33G15	engStandby	57	cummins-engines	1010	1500		| EU Stage IIIA | ■ | 4 inline/A-A | 838 | 613 | 855 | 268 | 57 | 50 | 46 | 48 | 60 | 42 | 53 | 39 | 48 | 4BTAA3.3-G15
+engine:4BTAA33G16	cyl	4 inline	cummins-engines	1010			| EU Stage IIIA | ■ | 4 inline/A-A | 838 | 613 | 855 | 268 | 47 | 41 | 38 | 39 | 49 | 34 | 43 | 32 | 39 | 4BTAA3.3-G16
+engine:4BTAA33G16	engPrime	41	cummins-engines	1010	1500		| EU Stage IIIA | ■ | 4 inline/A-A | 838 | 613 | 855 | 268 | 47 | 41 | 38 | 39 | 49 | 34 | 43 | 32 | 39 | 4BTAA3.3-G16
+engine:4BTAA33G16	engStandby	47	cummins-engines	1010	1500		| EU Stage IIIA | ■ | 4 inline/A-A | 838 | 613 | 855 | 268 | 47 | 41 | 38 | 39 | 49 | 34 | 43 | 32 | 39 | 4BTAA3.3-G16
+engine:6BTA59G5	cyl	6 inline	cummins-engines	1010			| UR | ■ | 6 inline/JWAC | 1061 | 708 | 990 | 402 | 102 | 93 | 82 | 88 | 110 | 80 | 100 | 70 | 88 | 6BTA5.9-G5
+engine:6BTA59G5	engPrime	93	cummins-engines	1010	1500		| UR | ■ | 6 inline/JWAC | 1061 | 708 | 990 | 402 | 102 | 93 | 82 | 88 | 110 | 80 | 100 | 70 | 88 | 6BTA5.9-G5
+engine:6BTA59G5	engStandby	102	cummins-engines	1010	1500		| UR | ■ | 6 inline/JWAC | 1061 | 708 | 990 | 402 | 102 | 93 | 82 | 88 | 110 | 80 | 100 | 70 | 88 | 6BTA5.9-G5
+engine:6BTAA59G6	cyl	6 inline	cummins-engines	1010			| UR | ■ | 6 inline/A-A | 1061 | 708 | 990 | 402 | 145 | 135 | 135 | 120 | 150 | 113 | 141 | 113 | 141 | ■ | 6BTAA5.9-G6*
+engine:6BTAA59G6	cyl	6 inline	cummins-engines	1010			| UR | ■ | 6 inline/A-A | 1061 | 708 | 990 | 402 | 160 | 150 | 145 | 135 | 169 | 127 | 158 | 122 | 153 | ■ | 6BTAA5.9-G6*
+engine:6BTAA59G6	engPrime	135	cummins-engines	1010	1500		| UR | ■ | 6 inline/A-A | 1061 | 708 | 990 | 402 | 145 | 135 | 135 | 120 | 150 | 113 | 141 | 113 | 141 | ■ | 6BTAA5.9-G6*
+engine:6BTAA59G6	engPrime	150	cummins-engines	1010	1800		| UR | ■ | 6 inline/A-A | 1061 | 708 | 990 | 402 | 160 | 150 | 145 | 135 | 169 | 127 | 158 | 122 | 153 | ■ | 6BTAA5.9-G6*
+engine:6BTAA59G6	engStandby	145	cummins-engines	1010	1500		| UR | ■ | 6 inline/A-A | 1061 | 708 | 990 | 402 | 145 | 135 | 135 | 120 | 150 | 113 | 141 | 113 | 141 | ■ | 6BTAA5.9-G6*
+engine:6BTAA59G6	engStandby	160	cummins-engines	1010	1800		| UR | ■ | 6 inline/A-A | 1061 | 708 | 990 | 402 | 160 | 150 | 145 | 135 | 169 | 127 | 158 | 122 | 153 | ■ | 6BTAA5.9-G6*
+engine:6BTAA59G7	cyl	6 inline	cummins-engines	1010			| UR | ■ | 6 inline/A-A | 1061 | 708 | 990 | 402 | 160 | 145 | 101 | 136 | 170 | 124 | 155 | 83 | 104 | 6BTAA5.9-G7
+engine:6BTAA59G7	engPrime	145	cummins-engines	1010	1500		| UR | ■ | 6 inline/A-A | 1061 | 708 | 990 | 402 | 160 | 145 | 101 | 136 | 170 | 124 | 155 | 83 | 104 | 6BTAA5.9-G7
+engine:6BTAA59G7	engStandby	160	cummins-engines	1010	1500		| UR | ■ | 6 inline/A-A | 1061 | 708 | 990 | 402 | 160 | 145 | 101 | 136 | 170 | 124 | 155 | 83 | 104 | 6BTAA5.9-G7
+engine:6LTAA95G1	cyl	6 inline	cummins-engines	1010			| UR | ■ | 6 inline/A-A | 1195 | 828 | 1181 | 359 | 310 | 280 | 244 | 275 | 343 | 250 | 312 | 216 | 270 | ■ | 6LTAA9.5-G1
+engine:6LTAA95G1	engPrime	280	cummins-engines	1010	1800		| UR | ■ | 6 inline/A-A | 1195 | 828 | 1181 | 359 | 310 | 280 | 244 | 275 | 343 | 250 | 312 | 216 | 270 | ■ | 6LTAA9.5-G1
+engine:6LTAA95G1	engStandby	310	cummins-engines	1010	1800		| UR | ■ | 6 inline/A-A | 1195 | 828 | 1181 | 359 | 310 | 280 | 244 | 275 | 343 | 250 | 312 | 216 | 270 | ■ | 6LTAA9.5-G1
+engine:6LTAA95G3	cyl	6 inline	cummins-engines	1010			| UR | ■ | 6 inline/A-A | 1195 | 828 | 1181 | 359 | 280 | 250 | 200 | 242 | 302 | 217 | 271 | 171 | 214 | ■ | 6LTAA9.5-G3
+engine:6LTAA95G3	cyl	6 inline	cummins-engines	1010			| UR | ■ | 6 inline/A-A | 1195 | 828 | 1181 | 359 | 290 | 265 | 212 | 256 | 320 | 236 | 295 | 186 | 233 | ■ | 6LTAA9.5-G3
+engine:6LTAA95G3	engPrime	250	cummins-engines	1010	1500		| UR | ■ | 6 inline/A-A | 1195 | 828 | 1181 | 359 | 280 | 250 | 200 | 242 | 302 | 217 | 271 | 171 | 214 | ■ | 6LTAA9.5-G3
+engine:6LTAA95G3	engPrime	265	cummins-engines	1010	1800		| UR | ■ | 6 inline/A-A | 1195 | 828 | 1181 | 359 | 290 | 265 | 212 | 256 | 320 | 236 | 295 | 186 | 233 | ■ | 6LTAA9.5-G3
+engine:6LTAA95G3	engStandby	280	cummins-engines	1010	1500		| UR | ■ | 6 inline/A-A | 1195 | 828 | 1181 | 359 | 280 | 250 | 200 | 242 | 302 | 217 | 271 | 171 | 214 | ■ | 6LTAA9.5-G3
+engine:6LTAA95G3	engStandby	290	cummins-engines	1010	1800		| UR | ■ | 6 inline/A-A | 1195 | 828 | 1181 | 359 | 290 | 265 | 212 | 256 | 320 | 236 | 295 | 186 | 233 | ■ | 6LTAA9.5-G3
+engine:6M26G450/6	bore	150 x 150 mm	baudouin	1022			| Bore x Stroke | 150 x 150 mm
+engine:6M26G450/6	cyl	6	baudouin	1022			| N° of Cylinders | 6
+engine:6M26G450/6	disp	15.9 L	baudouin	1022			| Displacement | 15.9 L
+engine:6M26G450/6	engPrime	460	baudouin	1022	1800		| 6M26G450/6 | 1800 | 460 | 506 | 400 | 500 | 450 | 563 | T/A-A | Elec
+engine:6M26G450/6	engStandby	506	baudouin	1022	1800		| 6M26G450/6 | 1800 | 460 | 506 | 400 | 500 | 450 | 563 | T/A-A | Elec
+engine:6M26G500/5	bore	150 x 150 mm	baudouin	1022			| Bore x Stroke | 150 x 150 mm
+engine:6M26G500/5	cyl	6	baudouin	1022			| N° of Cylinders | 6
+engine:6M26G500/5	disp	15.9 L	baudouin	1022			| Displacement | 15.9 L
+engine:6M26G500/5	engPrime	407	baudouin	1022	1500		| 6M26G500/5 | 1500 | 407 | 447 | 360 | 450 | 400 | 500 | T/A-A | Elec
+engine:6M26G500/5	engStandby	447	baudouin	1022	1500		| 6M26G500/5 | 1500 | 407 | 447 | 360 | 450 | 400 | 500 | T/A-A | Elec
+engine:6M26G500/6	bore	150 x 150 mm	baudouin	1022			| Bore x Stroke | 150 x 150 mm
+engine:6M26G500/6	cyl	6	baudouin	1022			| N° of Cylinders | 6
+engine:6M26G500/6	disp	15.9 L	baudouin	1022			| Displacement | 15.9 L
+engine:6M26G500/6	engPrime	506	baudouin	1022	1800		| 6M26G500/6 | 1800 | 506 | 556 | 450 | 563 | 500 | 625 | T/A-A | Elec
+engine:6M26G500/6	engStandby	556	baudouin	1022	1800		| 6M26G500/6 | 1800 | 506 | 556 | 450 | 563 | 500 | 625 | T/A-A | Elec
+engine:6M26G550/5	bore	150 x 150 mm	baudouin	1022			| Bore x Stroke | 150 x 150 mm
+engine:6M26G550/5	cyl	6	baudouin	1022			| N° of Cylinders | 6
+engine:6M26G550/5	disp	15.9 L	baudouin	1022			| Displacement | 15.9 L
+engine:6M26G550/5	engPrime	448	baudouin	1022	1500		| 6M26G550/5 | 1500 | 448 | 490 | 400 | 500 | 440 | 550 | T/A-A | Elec
+engine:6M26G550/5	engStandby	490	baudouin	1022	1500		| 6M26G550/5 | 1500 | 448 | 490 | 400 | 500 | 440 | 550 | T/A-A | Elec
+engine:6M33G575/6	bore	150 x 185 mm	baudouin	1023			| Bore x Stroke | 150 x 185 mm
+engine:6M33G575/6	cyl	6	baudouin	1023			| N° of Cylinders | 6
+engine:6M33G575/6	disp	19.6 L	baudouin	1023			| Displacement | 19.6 L
+engine:6M33G575/6	engPrime	575	baudouin	1023	1800		| 6M33G575/6 | 1800 | 575 | 633 | 520 | 650 | 575 | 719 | T/A-A | Elec
+engine:6M33G575/6	engStandby	633	baudouin	1023	1800		| 6M33G575/6 | 1800 | 575 | 633 | 520 | 650 | 575 | 719 | T/A-A | Elec
+engine:6M33G600/6	bore	150 x 185 mm	baudouin	1023			| Bore x Stroke | 150 x 185 mm
+engine:6M33G600/6	cyl	6	baudouin	1023			| N° of Cylinders | 6
+engine:6M33G600/6	disp	19.6 L	baudouin	1023			| Displacement | 19.6 L
+engine:6M33G600/6	engPrime	610	baudouin	1023	1800		| 6M33G600/6 | 1800 | 610 | 670 | 550 | 688 | 600 | 750 | T/A-A | Elec
+engine:6M33G600/6	engStandby	670	baudouin	1023	1800		| 6M33G600/6 | 1800 | 610 | 670 | 550 | 688 | 600 | 750 | T/A-A | Elec
+engine:6M33G633/6^	bore	150 x 185 mm	baudouin	1023			| Bore x Stroke | 150 x 185 mm
+engine:6M33G633/6^	cyl	6	baudouin	1023			| N° of Cylinders | 6
+engine:6M33G633/6^	disp	19.6 L	baudouin	1023			| Displacement | 19.6 L
+engine:6M33G633/6^	engStandby	710	baudouin	1023	1800		| 6M33G633/6^ | 1800 | 645 | 710 | 575 | 719 | 633 | 791 | T/A-A | Elec
+engine:6M33G660/5	bore	150 x 185 mm	baudouin	1023			| Bore x Stroke | 150 x 185 mm
+engine:6M33G660/5	cyl	6	baudouin	1023			| N° of Cylinders | 6
+engine:6M33G660/5	disp	19.6 L	baudouin	1023			| Displacement | 19.6 L
+engine:6M33G660/5	engPrime	536	baudouin	1023	1500		| 6M33G660/5 | 1500 | 536 | 587 | 480 | 600 | 528 | 660 | T/A-A | Elec
+engine:6M33G660/5	engStandby	587	baudouin	1023	1500		| 6M33G660/5 | 1500 | 536 | 587 | 480 | 600 | 528 | 660 | T/A-A | Elec
+engine:6M33G660/6^	bore	150 x 185 mm	baudouin	1023			| Bore x Stroke | 150 x 185 mm
+engine:6M33G660/6^	cyl	6	baudouin	1023			| N° of Cylinders | 6
+engine:6M33G660/6^	disp	19.6 L	baudouin	1023			| Displacement | 19.6 L
+engine:6M33G660/6^	engStandby	740	baudouin	1023	1800		| 6M33G660/6^ | 1800 | 670 | 740 | 600 | 750 | 660 | 825 | T/A-A | ECU
+engine:6M33G715/5	bore	150 x 185 mm	baudouin	1023			| Bore x Stroke | 150 x 185 mm
+engine:6M33G715/5	cyl	6	baudouin	1023			| N° of Cylinders | 6
+engine:6M33G715/5	disp	19.6 L	baudouin	1023			| Displacement | 19.6 L
+engine:6M33G715/5	engPrime	575	baudouin	1023	1500		| 6M33G715/5 | 1500 | 575 | 633 | 520 | 650 | 572 | 715 | T/A-A | Elec
+engine:6M33G715/5	engStandby	633	baudouin	1023	1500		| 6M33G715/5 | 1500 | 575 | 633 | 520 | 650 | 572 | 715 | T/A-A | Elec
+engine:6M33G750/5^	bore	150 x 185 mm	baudouin	1023			| Bore x Stroke | 150 x 185 mm
+engine:6M33G750/5^	cyl	6	baudouin	1023			| N° of Cylinders | 6
+engine:6M33G750/5^	disp	19.6 L	baudouin	1023			| Displacement | 19.6 L
+engine:6M33G750/5^	engStandby	670	baudouin	1023	1500		| 6M33G750/5^ | 1500 | 610 | 670 | 544 | 680 | 600 | 750 | T/A-A | Elec
+engine:6M33G825/5^	bore	150 x 185 mm	baudouin	1023			| Bore x Stroke | 150 x 185 mm
+engine:6M33G825/5^	cyl	6	baudouin	1023			| N° of Cylinders | 6
+engine:6M33G825/5^	disp	19.6 L	baudouin	1023			| Displacement | 19.6 L
+engine:6M33G825/5^	engStandby	725	baudouin	1023	1500		| 6M33G825/5^ | 1500 | 659 | 725 | 600 | 750 | 660 | 825 | T/A-A | ECU
+engine:B67G17	cyl	6 inline	cummins-engines	1010			| EPA Tier 4f / EU Stage V | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 183 | 166 | 149 | 155 | 194 | 141 | 176 | 125 | 157 | B6.7-G17
+engine:B67G17	cyl	6 inline	cummins-engines	1010			| EPA Tier 4f / EU Stage V | ■ | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 160 | 145 | 131 | 137 | 171 | 124 | 155 | 111 | 139 | ■ | B6.7-G17
+engine:B67G17	engPrime	145	cummins-engines	1010	1500		| EPA Tier 4f / EU Stage V | ■ | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 160 | 145 | 131 | 137 | 171 | 124 | 155 | 111 | 139 | ■ | B6.7-G17
+engine:B67G17	engPrime	166	cummins-engines	1010	1800		| EPA Tier 4f / EU Stage V | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 183 | 166 | 149 | 155 | 194 | 141 | 176 | 125 | 157 | B6.7-G17
+engine:B67G17	engStandby	160	cummins-engines	1010	1500		| EPA Tier 4f / EU Stage V | ■ | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 160 | 145 | 131 | 137 | 171 | 124 | 155 | 111 | 139 | ■ | B6.7-G17
+engine:B67G17	engStandby	183	cummins-engines	1010	1800		| EPA Tier 4f / EU Stage V | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 183 | 166 | 149 | 155 | 194 | 141 | 176 | 125 | 157 | B6.7-G17
+engine:B67G18	cyl	6 inline	cummins-engines	1010			| EPA Tier 4f / EU Stage V | ■ | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 216 | 197 | 177 | 188 | 235 | 172 | 216 | 154 | 192 | ■ | B6.7-G18
+engine:B67G18	engPrime	197	cummins-engines	1010	1500		| EPA Tier 4f / EU Stage V | ■ | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 216 | 197 | 177 | 188 | 235 | 172 | 216 | 154 | 192 | ■ | B6.7-G18
+engine:B67G18	engStandby	216	cummins-engines	1010	1500		| EPA Tier 4f / EU Stage V | ■ | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 216 | 197 | 177 | 188 | 235 | 172 | 216 | 154 | 192 | ■ | B6.7-G18
+engine:CURSOR13TE2A	cyl	6L	fpt-industrial	1001			| CURSOR13TE2A | 6L/TAA | EUI | 12,9 | N | UR | 330 | 308 | 384 | 300 | 280 | 350 | 360 | 336 | 419 | 327 | 305 | 381 | 93%
+engine:CURSOR13TE2A	disp	12,9	fpt-industrial	1001			| CURSOR13TE2A | 6L/TAA | EUI | 12,9 | N | UR | 330 | 308 | 384 | 300 | 280 | 350 | 360 | 336 | 419 | 327 | 305 | 381 | 93%
+engine:CURSOR13TE2A	engPrime	300	fpt-industrial	1001	1500		| CURSOR13TE2A | 6L/TAA | EUI | 12,9 | N | UR | 330 | 308 | 384 | 300 | 280 | 350 | 360 | 336 | 419 | 327 | 305 | 381 | 93%
+engine:CURSOR13TE2A	engPrime	327	fpt-industrial	1001	1800		| CURSOR13TE2A | 6L/TAA | EUI | 12,9 | N | UR | 330 | 308 | 384 | 300 | 280 | 350 | 360 | 336 | 419 | 327 | 305 | 381 | 93%
+engine:CURSOR13TE2A	engStandby	330	fpt-industrial	1001	1500		| CURSOR13TE2A | 6L/TAA | EUI | 12,9 | N | UR | 330 | 308 | 384 | 300 | 280 | 350 | 360 | 336 | 419 | 327 | 305 | 381 | 93%
+engine:CURSOR13TE2A	engStandby	360	fpt-industrial	1001	1800		| CURSOR13TE2A | 6L/TAA | EUI | 12,9 | N | UR | 330 | 308 | 384 | 300 | 280 | 350 | 360 | 336 | 419 | 327 | 305 | 381 | 93%
+engine:CURSOR13TE2F	cyl	6L	fpt-industrial	1001			| CURSOR13TE2F | 6L/TAA/I-EGR | EUI | 12,9 | N* | UR / Tier 3 | 372 | 354 | 443 | 336 | 320 | 400 | 334 | 318 | 397 | 300 | 286 | 357 | 95%
+engine:CURSOR13TE2F	disp	12,9	fpt-industrial	1001			| CURSOR13TE2F | 6L/TAA/I-EGR | EUI | 12,9 | N* | UR / Tier 3 | 372 | 354 | 443 | 336 | 320 | 400 | 334 | 318 | 397 | 300 | 286 | 357 | 95%
+engine:CURSOR13TE2F	engPrime	300	fpt-industrial	1001	1800		| CURSOR13TE2F | 6L/TAA/I-EGR | EUI | 12,9 | N* | UR / Tier 3 | 372 | 354 | 443 | 336 | 320 | 400 | 334 | 318 | 397 | 300 | 286 | 357 | 95%
+engine:CURSOR13TE2F	engPrime	336	fpt-industrial	1001	1500		| CURSOR13TE2F | 6L/TAA/I-EGR | EUI | 12,9 | N* | UR / Tier 3 | 372 | 354 | 443 | 336 | 320 | 400 | 334 | 318 | 397 | 300 | 286 | 357 | 95%
+engine:CURSOR13TE2F	engStandby	334	fpt-industrial	1001	1800		| CURSOR13TE2F | 6L/TAA/I-EGR | EUI | 12,9 | N* | UR / Tier 3 | 372 | 354 | 443 | 336 | 320 | 400 | 334 | 318 | 397 | 300 | 286 | 357 | 95%
+engine:CURSOR13TE2F	engStandby	372	fpt-industrial	1001	1500		| CURSOR13TE2F | 6L/TAA/I-EGR | EUI | 12,9 | N* | UR / Tier 3 | 372 | 354 | 443 | 336 | 320 | 400 | 334 | 318 | 397 | 300 | 286 | 357 | 95%
+engine:CURSOR13TE3A	cyl	6L	fpt-industrial	1001			| CURSOR13TE3A | 6L/TAA | EUI | 12,9 | N* | UR | 387 | 364 | 455 | 352 | 331 | 414 | 398 | 374 | 468 | 360 | 338 | 423 | 94%
+engine:CURSOR13TE3A	disp	12,9	fpt-industrial	1001			| CURSOR13TE3A | 6L/TAA | EUI | 12,9 | N* | UR | 387 | 364 | 455 | 352 | 331 | 414 | 398 | 374 | 468 | 360 | 338 | 423 | 94%
+engine:CURSOR13TE3A	engPrime	352	fpt-industrial	1001	1500		| CURSOR13TE3A | 6L/TAA | EUI | 12,9 | N* | UR | 387 | 364 | 455 | 352 | 331 | 414 | 398 | 374 | 468 | 360 | 338 | 423 | 94%
+engine:CURSOR13TE3A	engPrime	360	fpt-industrial	1001	1800		| CURSOR13TE3A | 6L/TAA | EUI | 12,9 | N* | UR | 387 | 364 | 455 | 352 | 331 | 414 | 398 | 374 | 468 | 360 | 338 | 423 | 94%
+engine:CURSOR13TE3A	engStandby	387	fpt-industrial	1001	1500		| CURSOR13TE3A | 6L/TAA | EUI | 12,9 | N* | UR | 387 | 364 | 455 | 352 | 331 | 414 | 398 | 374 | 468 | 360 | 338 | 423 | 94%
+engine:CURSOR13TE3A	engStandby	398	fpt-industrial	1001	1800		| CURSOR13TE3A | 6L/TAA | EUI | 12,9 | N* | UR | 387 | 364 | 455 | 352 | 331 | 414 | 398 | 374 | 468 | 360 | 338 | 423 | 94%
+engine:CURSOR13TE6W	cyl	6L	fpt-industrial	1001			| CURSOR13TE6W | 6L/TAA | ECR | 12,9 | N* | UR | 414 | 395 | 494 | 374 | 357 | 446 | 454 | 433 | 541 | 400 | 382 | 477 | 95%
+engine:CURSOR13TE6W	disp	12,9	fpt-industrial	1001			| CURSOR13TE6W | 6L/TAA | ECR | 12,9 | N* | UR | 414 | 395 | 494 | 374 | 357 | 446 | 454 | 433 | 541 | 400 | 382 | 477 | 95%
+engine:CURSOR13TE6W	engPrime	374	fpt-industrial	1001	1500		| CURSOR13TE6W | 6L/TAA | ECR | 12,9 | N* | UR | 414 | 395 | 494 | 374 | 357 | 446 | 454 | 433 | 541 | 400 | 382 | 477 | 95%
+engine:CURSOR13TE6W	engPrime	400	fpt-industrial	1001	1800		| CURSOR13TE6W | 6L/TAA | ECR | 12,9 | N* | UR | 414 | 395 | 494 | 374 | 357 | 446 | 454 | 433 | 541 | 400 | 382 | 477 | 95%
+engine:CURSOR13TE6W	engStandby	414	fpt-industrial	1001	1500		| CURSOR13TE6W | 6L/TAA | ECR | 12,9 | N* | UR | 414 | 395 | 494 | 374 | 357 | 446 | 454 | 433 | 541 | 400 | 382 | 477 | 95%
+engine:CURSOR13TE6W	engStandby	454	fpt-industrial	1001	1800		| CURSOR13TE6W | 6L/TAA | ECR | 12,9 | N* | UR | 414 | 395 | 494 | 374 | 357 | 446 | 454 | 433 | 541 | 400 | 382 | 477 | 95%
+engine:CURSOR13TE7W	cyl	6L	fpt-industrial	1001			| CURSOR13TE7W | 6L/TAA | ECR | 12,9 | N* | UR | 459 | 438 | 547 | 425 | 405 | 507 | 474 | 452 | 565 | 428 | 408 | 510 | 95%
+engine:CURSOR13TE7W	disp	12,9	fpt-industrial	1001			| CURSOR13TE7W | 6L/TAA | ECR | 12,9 | N* | UR | 459 | 438 | 547 | 425 | 405 | 507 | 474 | 452 | 565 | 428 | 408 | 510 | 95%
+engine:CURSOR13TE7W	engPrime	425	fpt-industrial	1001	1500		| CURSOR13TE7W | 6L/TAA | ECR | 12,9 | N* | UR | 459 | 438 | 547 | 425 | 405 | 507 | 474 | 452 | 565 | 428 | 408 | 510 | 95%
+engine:CURSOR13TE7W	engPrime	428	fpt-industrial	1001	1800		| CURSOR13TE7W | 6L/TAA | ECR | 12,9 | N* | UR | 459 | 438 | 547 | 425 | 405 | 507 | 474 | 452 | 565 | 428 | 408 | 510 | 95%
+engine:CURSOR13TE7W	engStandby	459	fpt-industrial	1001	1500		| CURSOR13TE7W | 6L/TAA | ECR | 12,9 | N* | UR | 459 | 438 | 547 | 425 | 405 | 507 | 474 | 452 | 565 | 428 | 408 | 510 | 95%
+engine:CURSOR13TE7W	engStandby	474	fpt-industrial	1001	1800		| CURSOR13TE7W | 6L/TAA | ECR | 12,9 | N* | UR | 459 | 438 | 547 | 425 | 405 | 507 | 474 | 452 | 565 | 428 | 408 | 510 | 95%
+engine:CURSOR16TE1W	cyl	6L	fpt-industrial	1001			| CURSOR16TE1W | 6L/TAA | ECR | 15,9 | N* | UR | 557 | 529 | 661 | 505 | 480 | 600 | 578 | 549 | 686 | 523 | 497 | 621 | 95%
+engine:CURSOR16TE1W	disp	15,9	fpt-industrial	1001			| CURSOR16TE1W | 6L/TAA | ECR | 15,9 | N* | UR | 557 | 529 | 661 | 505 | 480 | 600 | 578 | 549 | 686 | 523 | 497 | 621 | 95%
+engine:CURSOR16TE1W	engPrime	505	fpt-industrial	1001	1500		| CURSOR16TE1W | 6L/TAA | ECR | 15,9 | N* | UR | 557 | 529 | 661 | 505 | 480 | 600 | 578 | 549 | 686 | 523 | 497 | 621 | 95%
+engine:CURSOR16TE1W	engPrime	523	fpt-industrial	1001	1800		| CURSOR16TE1W | 6L/TAA | ECR | 15,9 | N* | UR | 557 | 529 | 661 | 505 | 480 | 600 | 578 | 549 | 686 | 523 | 497 | 621 | 95%
+engine:CURSOR16TE1W	engStandby	557	fpt-industrial	1001	1500		| CURSOR16TE1W | 6L/TAA | ECR | 15,9 | N* | UR | 557 | 529 | 661 | 505 | 480 | 600 | 578 | 549 | 686 | 523 | 497 | 621 | 95%
+engine:CURSOR16TE1W	engStandby	578	fpt-industrial	1001	1800		| CURSOR16TE1W | 6L/TAA | ECR | 15,9 | N* | UR | 557 | 529 | 661 | 505 | 480 | 600 | 578 | 549 | 686 | 523 | 497 | 621 | 95%
+engine:CURSOR87TE1PV	cyl	6L	fpt-industrial	1001			| CURSOR87TE1PV | 6L/TAA/I-EGR | ECR | 8,7 | Y | UR / Tier 3 | 292 | 272 | 339 | 262 | 244 | 305 | 320 | 298 | 372 | 287 | 267 | 334 | 93%
+engine:CURSOR87TE1PV	disp	8,7	fpt-industrial	1001			| CURSOR87TE1PV | 6L/TAA/I-EGR | ECR | 8,7 | Y | UR / Tier 3 | 292 | 272 | 339 | 262 | 244 | 305 | 320 | 298 | 372 | 287 | 267 | 334 | 93%
+engine:CURSOR87TE1PV	engPrime	262	fpt-industrial	1001	1500		| CURSOR87TE1PV | 6L/TAA/I-EGR | ECR | 8,7 | Y | UR / Tier 3 | 292 | 272 | 339 | 262 | 244 | 305 | 320 | 298 | 372 | 287 | 267 | 334 | 93%
+engine:CURSOR87TE1PV	engPrime	287	fpt-industrial	1001	1800		| CURSOR87TE1PV | 6L/TAA/I-EGR | ECR | 8,7 | Y | UR / Tier 3 | 292 | 272 | 339 | 262 | 244 | 305 | 320 | 298 | 372 | 287 | 267 | 334 | 93%
+engine:CURSOR87TE1PV	engStandby	292	fpt-industrial	1001	1500		| CURSOR87TE1PV | 6L/TAA/I-EGR | ECR | 8,7 | Y | UR / Tier 3 | 292 | 272 | 339 | 262 | 244 | 305 | 320 | 298 | 372 | 287 | 267 | 334 | 93%
+engine:CURSOR87TE1PV	engStandby	320	fpt-industrial	1001	1800		| CURSOR87TE1PV | 6L/TAA/I-EGR | ECR | 8,7 | Y | UR / Tier 3 | 292 | 272 | 339 | 262 | 244 | 305 | 320 | 298 | 372 | 287 | 267 | 334 | 93%
+engine:CURSOR87TE3F	cyl	6L	fpt-industrial	1001			| CURSOR87TE3F | 6L/TAA/I-EGR | ECR | 8,7 | N | UR / Tier 3 | 256 | 238 | 298 | 232 | 216 | 270 | 280 | 260 | 326 | 254 | 236 | 295 | 93%
+engine:CURSOR87TE3F	disp	8,7	fpt-industrial	1001			| CURSOR87TE3F | 6L/TAA/I-EGR | ECR | 8,7 | N | UR / Tier 3 | 256 | 238 | 298 | 232 | 216 | 270 | 280 | 260 | 326 | 254 | 236 | 295 | 93%
+engine:CURSOR87TE3F	engPrime	232	fpt-industrial	1001	1500		| CURSOR87TE3F | 6L/TAA/I-EGR | ECR | 8,7 | N | UR / Tier 3 | 256 | 238 | 298 | 232 | 216 | 270 | 280 | 260 | 326 | 254 | 236 | 295 | 93%
+engine:CURSOR87TE3F	engPrime	254	fpt-industrial	1001	1800		| CURSOR87TE3F | 6L/TAA/I-EGR | ECR | 8,7 | N | UR / Tier 3 | 256 | 238 | 298 | 232 | 216 | 270 | 280 | 260 | 326 | 254 | 236 | 295 | 93%
+engine:CURSOR87TE3F	engStandby	256	fpt-industrial	1001	1500		| CURSOR87TE3F | 6L/TAA/I-EGR | ECR | 8,7 | N | UR / Tier 3 | 256 | 238 | 298 | 232 | 216 | 270 | 280 | 260 | 326 | 254 | 236 | 295 | 93%
+engine:CURSOR87TE3F	engStandby	280	fpt-industrial	1001	1800		| CURSOR87TE3F | 6L/TAA/I-EGR | ECR | 8,7 | N | UR / Tier 3 | 256 | 238 | 298 | 232 | 216 | 270 | 280 | 260 | 326 | 254 | 236 | 295 | 93%
+engine:CURSOR87TE4	cyl	6L	fpt-industrial	1001			| CURSOR87TE4 | 6L/TAA | ECR | 8,7 | N | UR | 299 | 278 | 348 | 275 | 256 | 320 | 333 | 310 | 387 | 306 | 285 | 356 | 93%
+engine:CURSOR87TE4	disp	8,7	fpt-industrial	1001			| CURSOR87TE4 | 6L/TAA | ECR | 8,7 | N | UR | 299 | 278 | 348 | 275 | 256 | 320 | 333 | 310 | 387 | 306 | 285 | 356 | 93%
+engine:CURSOR87TE4	engPrime	275	fpt-industrial	1001	1500		| CURSOR87TE4 | 6L/TAA | ECR | 8,7 | N | UR | 299 | 278 | 348 | 275 | 256 | 320 | 333 | 310 | 387 | 306 | 285 | 356 | 93%
+engine:CURSOR87TE4	engPrime	306	fpt-industrial	1001	1800		| CURSOR87TE4 | 6L/TAA | ECR | 8,7 | N | UR | 299 | 278 | 348 | 275 | 256 | 320 | 333 | 310 | 387 | 306 | 285 | 356 | 93%
+engine:CURSOR87TE4	engStandby	299	fpt-industrial	1001	1500		| CURSOR87TE4 | 6L/TAA | ECR | 8,7 | N | UR | 299 | 278 | 348 | 275 | 256 | 320 | 333 | 310 | 387 | 306 | 285 | 356 | 93%
+engine:CURSOR87TE4	engStandby	333	fpt-industrial	1001	1800		| CURSOR87TE4 | 6L/TAA | ECR | 8,7 | N | UR | 299 | 278 | 348 | 275 | 256 | 320 | 333 | 310 | 387 | 306 | 285 | 356 | 93%
+engine:DP054CA	engPrime	114	hd-hyundai-infracore	1014	1500		| DP054CA | 125 | 114 | 150 | 136 | 111 | 139 | 101 | 126 | 131 | 164 | 118 | 148
+engine:DP054CA	engPrime	136	hd-hyundai-infracore	1014	1800		| DP054CA | 125 | 114 | 150 | 136 | 111 | 139 | 101 | 126 | 131 | 164 | 118 | 148
+engine:DP054CA	engStandby	125	hd-hyundai-infracore	1014	1500		| DP054CA | 125 | 114 | 150 | 136 | 111 | 139 | 101 | 126 | 131 | 164 | 118 | 148
+engine:DP054CA	engStandby	150	hd-hyundai-infracore	1014	1800		| DP054CA | 125 | 114 | 150 | 136 | 111 | 139 | 101 | 126 | 131 | 164 | 118 | 148
+engine:DP054CB	engPrime	142	hd-hyundai-infracore	1014	1500		| DP054CB | 156 | 142 | 175 | 159 | 140 | 175 | 127 | 159 | 154 | 193 | 139 | 174
+engine:DP054CB	engPrime	159	hd-hyundai-infracore	1014	1800		| DP054CB | 156 | 142 | 175 | 159 | 140 | 175 | 127 | 159 | 154 | 193 | 139 | 174
+engine:DP054CB	engStandby	156	hd-hyundai-infracore	1014	1500		| DP054CB | 156 | 142 | 175 | 159 | 140 | 175 | 127 | 159 | 154 | 193 | 139 | 174
+engine:DP054CB	engStandby	175	hd-hyundai-infracore	1014	1800		| DP054CB | 156 | 142 | 175 | 159 | 140 | 175 | 127 | 159 | 154 | 193 | 139 | 174
+engine:DP054CC	engPrime	177	hd-hyundai-infracore	1014	1500		| DP054CC | 188 | 177 | 210 | 197 | 170 | 213 | 160 | 200 | 187 | 234 | 175 | 219
+engine:DP054CC	engPrime	197	hd-hyundai-infracore	1014	1800		| DP054CC | 188 | 177 | 210 | 197 | 170 | 213 | 160 | 200 | 187 | 234 | 175 | 219
+engine:DP054CC	engStandby	188	hd-hyundai-infracore	1014	1500		| DP054CC | 188 | 177 | 210 | 197 | 170 | 213 | 160 | 200 | 187 | 234 | 175 | 219
+engine:DP054CC	engStandby	210	hd-hyundai-infracore	1014	1800		| DP054CC | 188 | 177 | 210 | 197 | 170 | 213 | 160 | 200 | 187 | 234 | 175 | 219
+engine:DP086CA	engPrime	191	hd-hyundai-infracore	1014	1500		| DP086CA | 210 | 191 | 234 | 213 | 191 | 239 | 173 | 216 | 209 | 261 | 190 | 238
+engine:DP086CA	engPrime	213	hd-hyundai-infracore	1014	1800		| DP086CA | 210 | 191 | 234 | 213 | 191 | 239 | 173 | 216 | 209 | 261 | 190 | 238
+engine:DP086CA	engStandby	210	hd-hyundai-infracore	1014	1500		| DP086CA | 210 | 191 | 234 | 213 | 191 | 239 | 173 | 216 | 209 | 261 | 190 | 238
+engine:DP086CA	engStandby	234	hd-hyundai-infracore	1014	1800		| DP086CA | 210 | 191 | 234 | 213 | 191 | 239 | 173 | 216 | 209 | 261 | 190 | 238
+engine:DP086CB	engPrime	205	hd-hyundai-infracore	1014	1500		| DP086CB | 225 | 205 | 260 | 236 | 205 | 256 | 186 | 233 | 234 | 293 | 211 | 264
+engine:DP086CB	engPrime	236	hd-hyundai-infracore	1014	1800		| DP086CB | 225 | 205 | 260 | 236 | 205 | 256 | 186 | 233 | 234 | 293 | 211 | 264
+engine:DP086CB	engStandby	225	hd-hyundai-infracore	1014	1500		| DP086CB | 225 | 205 | 260 | 236 | 205 | 256 | 186 | 233 | 234 | 293 | 211 | 264
+engine:DP086CB	engStandby	260	hd-hyundai-infracore	1014	1800		| DP086CB | 225 | 205 | 260 | 236 | 205 | 256 | 186 | 233 | 234 | 293 | 211 | 264
+engine:DP086CC	engPrime	223	hd-hyundai-infracore	1014	1500		| DP086CC | 245 | 223 | 285 | 259 | 224 | 280 | 203 | 254 | 257 | 321 | 233 | 291
+engine:DP086CC	engPrime	259	hd-hyundai-infracore	1014	1800		| DP086CC | 245 | 223 | 285 | 259 | 224 | 280 | 203 | 254 | 257 | 321 | 233 | 291
+engine:DP086CC	engStandby	245	hd-hyundai-infracore	1014	1500		| DP086CC | 245 | 223 | 285 | 259 | 224 | 280 | 203 | 254 | 257 | 321 | 233 | 291
+engine:DP086CC	engStandby	285	hd-hyundai-infracore	1014	1800		| DP086CC | 245 | 223 | 285 | 259 | 224 | 280 | 203 | 254 | 257 | 321 | 233 | 291
+engine:DP086CD	engPrime	245	hd-hyundai-infracore	1014	1500		| DP086CD | 270 | 245 | 310 | 282 | 247 | 309 | 224 | 280 | 280 | 350 | 254 | 318
+engine:DP086CD	engPrime	282	hd-hyundai-infracore	1014	1800		| DP086CD | 270 | 245 | 310 | 282 | 247 | 309 | 224 | 280 | 280 | 350 | 254 | 318
+engine:DP086CD	engStandby	270	hd-hyundai-infracore	1014	1500		| DP086CD | 270 | 245 | 310 | 282 | 247 | 309 | 224 | 280 | 280 | 350 | 254 | 318
+engine:DP086CD	engStandby	310	hd-hyundai-infracore	1014	1800		| DP086CD | 270 | 245 | 310 | 282 | 247 | 309 | 224 | 280 | 280 | 350 | 254 | 318
+engine:DP086CE	engPrime	267	hd-hyundai-infracore	1014	1500		| DP086CE | 294 | 267 | 335 | 305 | 269 | 336 | 244 | 305 | 304 | 380 | 276 | 345
+engine:DP086CE	engPrime	305	hd-hyundai-infracore	1014	1800		| DP086CE | 294 | 267 | 335 | 305 | 269 | 336 | 244 | 305 | 304 | 380 | 276 | 345
+engine:DP086CE	engStandby	294	hd-hyundai-infracore	1014	1500		| DP086CE | 294 | 267 | 335 | 305 | 269 | 336 | 244 | 305 | 304 | 380 | 276 | 345
+engine:DP086CE	engStandby	335	hd-hyundai-infracore	1014	1800		| DP086CE | 294 | 267 | 335 | 305 | 269 | 336 | 244 | 305 | 304 | 380 | 276 | 345
+engine:KTA19G4	cyl	6 inline	cummins-engines	1010			| UR | ■ | 6 inline/JWAC | 1859 | 868 | 1728 | 1814 | 504 | 448 | 355 | 450 | 562 | 402 | 503 | 315 | 394 | ■ | KTA19-G4
+engine:KTA19G4	cyl	6 inline	cummins-engines	1010			| UR | ■ | 6 inline/JWAC | 1859 | 868 | 1728 | 1814 | 563 | 507 | 429 | 503 | 629 | 456 | 570 | 382 | 478 | ■ | KTA19-G4
+engine:KTA19G4	engPrime	448	cummins-engines	1010	1500		| UR | ■ | 6 inline/JWAC | 1859 | 868 | 1728 | 1814 | 504 | 448 | 355 | 450 | 562 | 402 | 503 | 315 | 394 | ■ | KTA19-G4
+engine:KTA19G4	engPrime	507	cummins-engines	1010	1800		| UR | ■ | 6 inline/JWAC | 1859 | 868 | 1728 | 1814 | 563 | 507 | 429 | 503 | 629 | 456 | 570 | 382 | 478 | ■ | KTA19-G4
+engine:KTA19G4	engStandby	504	cummins-engines	1010	1500		| UR | ■ | 6 inline/JWAC | 1859 | 868 | 1728 | 1814 | 504 | 448 | 355 | 450 | 562 | 402 | 503 | 315 | 394 | ■ | KTA19-G4
+engine:KTA19G4	engStandby	563	cummins-engines	1010	1800		| UR | ■ | 6 inline/JWAC | 1859 | 868 | 1728 | 1814 | 563 | 507 | 429 | 503 | 629 | 456 | 570 | 382 | 478 | ■ | KTA19-G4
+engine:KTA38G14	cyl	12V	cummins-engines	1010			| UR | ■ | 12V/JWAC | 2387 | 1394 | 1744 | 4300 | 1112 | 1007 | 776 | 1012 | 1265 | 923 | 1153 | 703 | 879 | ■ | KTA38-G14
+engine:KTA38G14	cyl	12V	cummins-engines	1010			| UR | ■ | 12V/JWAC | 2387 | 1394 | 1744 | 4300 | 970 | 880 | 656 | 888 | 1110 | 812 | 1015 | 600 | 750 | ■ | KTA38-G14
+engine:KTA38G14	engPrime	1007	cummins-engines	1010	1800		| UR | ■ | 12V/JWAC | 2387 | 1394 | 1744 | 4300 | 1112 | 1007 | 776 | 1012 | 1265 | 923 | 1153 | 703 | 879 | ■ | KTA38-G14
+engine:KTA38G14	engPrime	880	cummins-engines	1010	1500		| UR | ■ | 12V/JWAC | 2387 | 1394 | 1744 | 4300 | 970 | 880 | 656 | 888 | 1110 | 812 | 1015 | 600 | 750 | ■ | KTA38-G14
+engine:KTA38G14	engStandby	1112	cummins-engines	1010	1800		| UR | ■ | 12V/JWAC | 2387 | 1394 | 1744 | 4300 | 1112 | 1007 | 776 | 1012 | 1265 | 923 | 1153 | 703 | 879 | ■ | KTA38-G14
+engine:KTA38G14	engStandby	970	cummins-engines	1010	1500		| UR | ■ | 12V/JWAC | 2387 | 1394 | 1744 | 4300 | 970 | 880 | 656 | 888 | 1110 | 812 | 1015 | 600 | 750 | ■ | KTA38-G14
+engine:KTA38G3	cyl	12V	cummins-engines	1010			| UR | ■ | 12V/JWAC | 2387 | 1394 | 1744 | 4300 | 1000 | 910 | 776 | 909 | 1137 | 833 | 1042 | 706 | 883 | ■ | KTA38-G3
+engine:KTA38G3	cyl	12V	cummins-engines	1010			| UR | ■ | 12V/JWAC | 2387 | 1394 | 1744 | 4300 | 895 | 806 | 656 | 816 | 1020 | 741 | 926 | 600 | 750 | ■ | KTA38-G3
+engine:KTA38G3	engPrime	806	cummins-engines	1010	1500		| UR | ■ | 12V/JWAC | 2387 | 1394 | 1744 | 4300 | 895 | 806 | 656 | 816 | 1020 | 741 | 926 | 600 | 750 | ■ | KTA38-G3
+engine:KTA38G3	engPrime	910	cummins-engines	1010	1800		| UR | ■ | 12V/JWAC | 2387 | 1394 | 1744 | 4300 | 1000 | 910 | 776 | 909 | 1137 | 833 | 1042 | 706 | 883 | ■ | KTA38-G3
+engine:KTA38G3	engStandby	1000	cummins-engines	1010	1800		| UR | ■ | 12V/JWAC | 2387 | 1394 | 1744 | 4300 | 1000 | 910 | 776 | 909 | 1137 | 833 | 1042 | 706 | 883 | ■ | KTA38-G3
+engine:KTA38G3	engStandby	895	cummins-engines	1010	1500		| UR | ■ | 12V/JWAC | 2387 | 1394 | 1744 | 4300 | 895 | 806 | 656 | 816 | 1020 | 741 | 926 | 600 | 750 | ■ | KTA38-G3
+engine:KTA38G4	cyl	12V	cummins-engines	1010			| UR | ■ | 12V/JWAC | 2387 | 1394 | 1744 | 4300 | 1111 | 1007 | 776 | 1011 | 1264 | 923 | 1153 | 703 | 879 | KTA38-G4
+engine:KTA38G4	engPrime	1007	cummins-engines	1010	1800		| UR | ■ | 12V/JWAC | 2387 | 1394 | 1744 | 4300 | 1111 | 1007 | 776 | 1011 | 1264 | 923 | 1153 | 703 | 879 | KTA38-G4
+engine:KTA38G4	engStandby	1111	cummins-engines	1010	1800		| UR | ■ | 12V/JWAC | 2387 | 1394 | 1744 | 4300 | 1111 | 1007 | 776 | 1011 | 1264 | 923 | 1153 | 703 | 879 | KTA38-G4
+engine:KTA38G5	cyl	12V	cummins-engines	1010			| UR | ■ | 12V/JWAC | 2387 | 1394 | 1744 | 4300 | 970 | 880 | 656 | 887 | 1109 | 811 | 1014 | 600 | 750 | KTA38-G5
+engine:KTA38G5	engPrime	880	cummins-engines	1010	1500		| UR | ■ | 12V/JWAC | 2387 | 1394 | 1744 | 4300 | 970 | 880 | 656 | 887 | 1109 | 811 | 1014 | 600 | 750 | KTA38-G5
+engine:KTA38G5	engStandby	970	cummins-engines	1010	1500		| UR | ■ | 12V/JWAC | 2387 | 1394 | 1744 | 4300 | 970 | 880 | 656 | 887 | 1109 | 811 | 1014 | 600 | 750 | KTA38-G5
+engine:KTA50G3	cyl	16V	cummins-engines	1010			| UR | ■ | 16V/JWAC | 3077 | 1454 | 1804 | 5360 | 1227 | 1097 | 900 | 1141 | 1426 | 1028 | 1285 | 839 | 1048 | ■ | KTA50-G3
+engine:KTA50G3	cyl	16V	cummins-engines	1010			| UR | ■ | 16V/JWAC | 3077 | 1454 | 1804 | 5360 | 1380 | 1220 | 1000 | 1262 | 1578 | 1123 | 1404 | 914 | 1143 | ■ | KTA50-G3
+engine:KTA50G3	engPrime	1097	cummins-engines	1010	1500		| UR | ■ | 16V/JWAC | 3077 | 1454 | 1804 | 5360 | 1227 | 1097 | 900 | 1141 | 1426 | 1028 | 1285 | 839 | 1048 | ■ | KTA50-G3
+engine:KTA50G3	engPrime	1220	cummins-engines	1010	1800		| UR | ■ | 16V/JWAC | 3077 | 1454 | 1804 | 5360 | 1380 | 1220 | 1000 | 1262 | 1578 | 1123 | 1404 | 914 | 1143 | ■ | KTA50-G3
+engine:KTA50G3	engStandby	1227	cummins-engines	1010	1500		| UR | ■ | 16V/JWAC | 3077 | 1454 | 1804 | 5360 | 1227 | 1097 | 900 | 1141 | 1426 | 1028 | 1285 | 839 | 1048 | ■ | KTA50-G3
+engine:KTA50G3	engStandby	1380	cummins-engines	1010	1800		| UR | ■ | 16V/JWAC | 3077 | 1454 | 1804 | 5360 | 1380 | 1220 | 1000 | 1262 | 1578 | 1123 | 1404 | 914 | 1143 | ■ | KTA50-G3
+engine:KTA50G8	cyl	16V	cummins-engines	1010			| UR | ■ | 16V/1P2L or 2P2L | 3077 | 1454 | 1804 | 5360 | 1429 | 1200 | 1100 | 1340 | 1675 | 1133 | 1416 | 1036 | 1295 | KTA50-G8
+engine:KTA50G8	engPrime	1200	cummins-engines	1010	1500		| UR | ■ | 16V/1P2L or 2P2L | 3077 | 1454 | 1804 | 5360 | 1429 | 1200 | 1100 | 1340 | 1675 | 1133 | 1416 | 1036 | 1295 | KTA50-G8
+engine:KTA50G8	engStandby	1429	cummins-engines	1010	1500		| UR | ■ | 16V/1P2L or 2P2L | 3077 | 1454 | 1804 | 5360 | 1429 | 1200 | 1100 | 1340 | 1675 | 1133 | 1416 | 1036 | 1295 | KTA50-G8
+engine:KTA50G9	cyl	16V	cummins-engines	1010			| UR³ | ■ | 16V/1P2L or 2P2L | 3077 | 1454 | 1804 | 5360 | 1655 | 1383 | 1223 | 1530 | 1913 | 1286 | 1608 | 1134 | 1417 | KTA50-G9
+engine:KTA50G9	engPrime	1383	cummins-engines	1010	1800		| UR³ | ■ | 16V/1P2L or 2P2L | 3077 | 1454 | 1804 | 5360 | 1655 | 1383 | 1223 | 1530 | 1913 | 1286 | 1608 | 1134 | 1417 | KTA50-G9
+engine:KTA50G9	engStandby	1655	cummins-engines	1010	1800		| UR³ | ■ | 16V/1P2L or 2P2L | 3077 | 1454 | 1804 | 5360 | 1655 | 1383 | 1223 | 1530 | 1913 | 1286 | 1608 | 1134 | 1417 | KTA50-G9
+engine:L9G17	cyl	6 inline	cummins-engines	1010			| EPA Tier 4f / EU Stage V | ■ | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 261 | 238 | 214 | 226 | 283 | 207 | 259 | 185 | 231 | ■ | L9-G17
+engine:L9G17	engPrime	238	cummins-engines	1010	1500		| EPA Tier 4f / EU Stage V | ■ | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 261 | 238 | 214 | 226 | 283 | 207 | 259 | 185 | 231 | ■ | L9-G17
+engine:L9G17	engStandby	261	cummins-engines	1010	1500		| EPA Tier 4f / EU Stage V | ■ | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 261 | 238 | 214 | 226 | 283 | 207 | 259 | 185 | 231 | ■ | L9-G17
+engine:L9G18	cyl	6 inline	cummins-engines	1010			| EPA Tier 4f / EU Stage V | ■ | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 287 | 261 | 234 | 250 | 313 | 229 | 286 | 203 | 254 | ■ | L9-G18
+engine:L9G18	engPrime	261	cummins-engines	1010	1500		| EPA Tier 4f / EU Stage V | ■ | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 287 | 261 | 234 | 250 | 313 | 229 | 286 | 203 | 254 | ■ | L9-G18
+engine:L9G18	engStandby	287	cummins-engines	1010	1500		| EPA Tier 4f / EU Stage V | ■ | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 287 | 261 | 234 | 250 | 313 | 229 | 286 | 203 | 254 | ■ | L9-G18
+engine:L9G19	cyl	6 inline	cummins-engines	1010			| EPA Tier 4f / EU Stage V | ■ | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 302 | 274 | 247 | 264 | 330 | 241 | 301 | 216 | 269 | ■ | L9-G19
+engine:L9G19	cyl	6 inline	cummins-engines	1010			| EPA Tier 4f / EU Stage V | ■ | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 330 | 301 | 274 | 284 | 355 | 260 | 325 | 235 | 293 | ■ | L9-G19
+engine:L9G19	engPrime	274	cummins-engines	1010	1500		| EPA Tier 4f / EU Stage V | ■ | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 302 | 274 | 247 | 264 | 330 | 241 | 301 | 216 | 269 | ■ | L9-G19
+engine:L9G19	engPrime	301	cummins-engines	1010	1800		| EPA Tier 4f / EU Stage V | ■ | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 330 | 301 | 274 | 284 | 355 | 260 | 325 | 235 | 293 | ■ | L9-G19
+engine:L9G19	engStandby	302	cummins-engines	1010	1500		| EPA Tier 4f / EU Stage V | ■ | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 302 | 274 | 247 | 264 | 330 | 241 | 301 | 216 | 269 | ■ | L9-G19
+engine:L9G19	engStandby	330	cummins-engines	1010	1800		| EPA Tier 4f / EU Stage V | ■ | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 330 | 301 | 274 | 284 | 355 | 260 | 325 | 235 | 293 | ■ | L9-G19
+engine:N45SM1F	cyl	4L	fpt-industrial	1001			| NEF45SM1F | 4L/TC/I-EGR | M | 4,5 | Y | UR | 60 | 55 | 68 | 55 | 50 | 63 | - | - | - | - | - | - | 91%
+engine:N45SM1F	disp	4,5	fpt-industrial	1001			| NEF45SM1F | 4L/TC/I-EGR | M | 4,5 | Y | UR | 60 | 55 | 68 | 55 | 50 | 63 | - | - | - | - | - | - | 91%
+engine:N45SM1F	engPrime	55	fpt-industrial	1001	1500		| NEF45SM1F | 4L/TC/I-EGR | M | 4,5 | Y | UR | 60 | 55 | 68 | 55 | 50 | 63 | - | - | - | - | - | - | 91%
+engine:N45SM1F	engStandby	60	fpt-industrial	1001	1500		| NEF45SM1F | 4L/TC/I-EGR | M | 4,5 | Y | UR | 60 | 55 | 68 | 55 | 50 | 63 | - | - | - | - | - | - | 91%
+engine:NEF45AM1A	cyl	4L	fpt-industrial	1001			| NEF45AM1A | 4L/NA | M | 4,5 | Y | UR | 46 | 40 | 51 | 42 | 37 | 46 | - | - | - | - | - | - | 88%
+engine:NEF45AM1A	disp	4,5	fpt-industrial	1001			| NEF45AM1A | 4L/NA | M | 4,5 | Y | UR | 46 | 40 | 51 | 42 | 37 | 46 | - | - | - | - | - | - | 88%
+engine:NEF45AM1A	engPrime	42	fpt-industrial	1001	1500		| NEF45AM1A | 4L/NA | M | 4,5 | Y | UR | 46 | 40 | 51 | 42 | 37 | 46 | - | - | - | - | - | - | 88%
+engine:NEF45AM1A	engStandby	46	fpt-industrial	1001	1500		| NEF45AM1A | 4L/NA | M | 4,5 | Y | UR | 46 | 40 | 51 | 42 | 37 | 46 | - | - | - | - | - | - | 88%
+engine:NEF45AM2	cyl	4L	fpt-industrial	1001			| NEF45AM2 | 4L/NA | M | 4,5 | Y | UR | 50 | 44 | 55 | 45 | 40 | 50 | - | - | - | - | - | - | 88%
+engine:NEF45AM2	disp	4,5	fpt-industrial	1001			| NEF45AM2 | 4L/NA | M | 4,5 | Y | UR | 50 | 44 | 55 | 45 | 40 | 50 | - | - | - | - | - | - | 88%
+engine:NEF45AM2	engPrime	45	fpt-industrial	1001	1500		| NEF45AM2 | 4L/NA | M | 4,5 | Y | UR | 50 | 44 | 55 | 45 | 40 | 50 | - | - | - | - | - | - | 88%
+engine:NEF45AM2	engStandby	50	fpt-industrial	1001	1500		| NEF45AM2 | 4L/NA | M | 4,5 | Y | UR | 50 | 44 | 55 | 45 | 40 | 50 | - | - | - | - | - | - | 88%
+engine:NEF45SM1A	cyl	4L	fpt-industrial	1001			| NEF45SM1A | 4L/TC | M | 4,5 | Y | UR | 59 | 54 | 67 | 53 | 48 | 60 | 65 | 59 | 74 | 59 | 54 | 67 | 91%
+engine:NEF45SM1A	disp	4,5	fpt-industrial	1001			| NEF45SM1A | 4L/TC | M | 4,5 | Y | UR | 59 | 54 | 67 | 53 | 48 | 60 | 65 | 59 | 74 | 59 | 54 | 67 | 91%
+engine:NEF45SM1A	engPrime	53	fpt-industrial	1001	1500		| NEF45SM1A | 4L/TC | M | 4,5 | Y | UR | 59 | 54 | 67 | 53 | 48 | 60 | 65 | 59 | 74 | 59 | 54 | 67 | 91%
+engine:NEF45SM1A	engPrime	59	fpt-industrial	1001	1800		| NEF45SM1A | 4L/TC | M | 4,5 | Y | UR | 59 | 54 | 67 | 53 | 48 | 60 | 65 | 59 | 74 | 59 | 54 | 67 | 91%
+engine:NEF45SM1A	engStandby	59	fpt-industrial	1001	1500		| NEF45SM1A | 4L/TC | M | 4,5 | Y | UR | 59 | 54 | 67 | 53 | 48 | 60 | 65 | 59 | 74 | 59 | 54 | 67 | 91%
+engine:NEF45SM1A	engStandby	65	fpt-industrial	1001	1800		| NEF45SM1A | 4L/TC | M | 4,5 | Y | UR | 59 | 54 | 67 | 53 | 48 | 60 | 65 | 59 | 74 | 59 | 54 | 67 | 91%
+engine:NEF45SM1F	cyl	4L	fpt-industrial	1001			| NEF45SM1F | 4L/TC/I-EGR | M | 4,5 | Y | UR | 60 | 55 | 68 | 55 | 50 | 63 | - | - | - | - | - | - | 91%
+engine:NEF45SM1F	disp	4,5	fpt-industrial	1001			| NEF45SM1F | 4L/TC/I-EGR | M | 4,5 | Y | UR | 60 | 55 | 68 | 55 | 50 | 63 | - | - | - | - | - | - | 91%
+engine:NEF45SM1F	engPrime	55	fpt-industrial	1001	1500		| NEF45SM1F | 4L/TC/I-EGR | M | 4,5 | Y | UR | 60 | 55 | 68 | 55 | 50 | 63 | - | - | - | - | - | - | 91%
+engine:NEF45SM1F	engStandby	60	fpt-industrial	1001	1500		| NEF45SM1F | 4L/TC/I-EGR | M | 4,5 | Y | UR | 60 | 55 | 68 | 55 | 50 | 63 | - | - | - | - | - | - | 91%
+engine:NEF45SM3	cyl	4L	fpt-industrial	1001			| NEF45SM3 | 4L/TC | M | 4,5 | Y | UR | 81 | 74 | 92 | 73 | 66 | 83 | 87 | 79 | 99 | 79 | 72 | 90 | 91%
+engine:NEF45SM3	disp	4,5	fpt-industrial	1001			| NEF45SM3 | 4L/TC | M | 4,5 | Y | UR | 81 | 74 | 92 | 73 | 66 | 83 | 87 | 79 | 99 | 79 | 72 | 90 | 91%
+engine:NEF45SM3	engPrime	73	fpt-industrial	1001	1500		| NEF45SM3 | 4L/TC | M | 4,5 | Y | UR | 81 | 74 | 92 | 73 | 66 | 83 | 87 | 79 | 99 | 79 | 72 | 90 | 91%
+engine:NEF45SM3	engPrime	79	fpt-industrial	1001	1800		| NEF45SM3 | 4L/TC | M | 4,5 | Y | UR | 81 | 74 | 92 | 73 | 66 | 83 | 87 | 79 | 99 | 79 | 72 | 90 | 91%
+engine:NEF45SM3	engStandby	81	fpt-industrial	1001	1500		| NEF45SM3 | 4L/TC | M | 4,5 | Y | UR | 81 | 74 | 92 | 73 | 66 | 83 | 87 | 79 | 99 | 79 | 72 | 90 | 91%
+engine:NEF45SM3	engStandby	87	fpt-industrial	1001	1800		| NEF45SM3 | 4L/TC | M | 4,5 | Y | UR | 81 | 74 | 92 | 73 | 66 | 83 | 87 | 79 | 99 | 79 | 72 | 90 | 91%
+engine:NEF45TE1P	cyl	4L	fpt-industrial	1001			| NEF45TE1P | 4L/TAA/I-EGR | ECR | 4,5 | Y | UR / Tier 3 | 80 | 73 | 91 | 73 | 66 | 83 | 87 | 79 | 99 | 79 | 72 | 90 | 91%
+engine:NEF45TE1P	disp	4,5	fpt-industrial	1001			| NEF45TE1P | 4L/TAA/I-EGR | ECR | 4,5 | Y | UR / Tier 3 | 80 | 73 | 91 | 73 | 66 | 83 | 87 | 79 | 99 | 79 | 72 | 90 | 91%
+engine:NEF45TE1P	engPrime	73	fpt-industrial	1001	1500		| NEF45TE1P | 4L/TAA/I-EGR | ECR | 4,5 | Y | UR / Tier 3 | 80 | 73 | 91 | 73 | 66 | 83 | 87 | 79 | 99 | 79 | 72 | 90 | 91%
+engine:NEF45TE1P	engPrime	79	fpt-industrial	1001	1800		| NEF45TE1P | 4L/TAA/I-EGR | ECR | 4,5 | Y | UR / Tier 3 | 80 | 73 | 91 | 73 | 66 | 83 | 87 | 79 | 99 | 79 | 72 | 90 | 91%
+engine:NEF45TE1P	engStandby	80	fpt-industrial	1001	1500		| NEF45TE1P | 4L/TAA/I-EGR | ECR | 4,5 | Y | UR / Tier 3 | 80 | 73 | 91 | 73 | 66 | 83 | 87 | 79 | 99 | 79 | 72 | 90 | 91%
+engine:NEF45TE1P	engStandby	87	fpt-industrial	1001	1800		| NEF45TE1P | 4L/TAA/I-EGR | ECR | 4,5 | Y | UR / Tier 3 | 80 | 73 | 91 | 73 | 66 | 83 | 87 | 79 | 99 | 79 | 72 | 90 | 91%
+engine:NEF45TE2P	cyl	4L	fpt-industrial	1001			| NEF45TE2P | 4L/TAA/I-EGR | ECR | 4,5 | Y | UR / Tier 3 | 98 | 90 | 113 | 89 | 82 | 102 | 122 | 112 | 140 | 111 | 102 | 128 | 92%
+engine:NEF45TE2P	disp	4,5	fpt-industrial	1001			| NEF45TE2P | 4L/TAA/I-EGR | ECR | 4,5 | Y | UR / Tier 3 | 98 | 90 | 113 | 89 | 82 | 102 | 122 | 112 | 140 | 111 | 102 | 128 | 92%
+engine:NEF45TE2P	engPrime	111	fpt-industrial	1001	1800		| NEF45TE2P | 4L/TAA/I-EGR | ECR | 4,5 | Y | UR / Tier 3 | 98 | 90 | 113 | 89 | 82 | 102 | 122 | 112 | 140 | 111 | 102 | 128 | 92%
+engine:NEF45TE2P	engPrime	89	fpt-industrial	1001	1500		| NEF45TE2P | 4L/TAA/I-EGR | ECR | 4,5 | Y | UR / Tier 3 | 98 | 90 | 113 | 89 | 82 | 102 | 122 | 112 | 140 | 111 | 102 | 128 | 92%
+engine:NEF45TE2P	engStandby	122	fpt-industrial	1001	1800		| NEF45TE2P | 4L/TAA/I-EGR | ECR | 4,5 | Y | UR / Tier 3 | 98 | 90 | 113 | 89 | 82 | 102 | 122 | 112 | 140 | 111 | 102 | 128 | 92%
+engine:NEF45TE2P	engStandby	98	fpt-industrial	1001	1500		| NEF45TE2P | 4L/TAA/I-EGR | ECR | 4,5 | Y | UR / Tier 3 | 98 | 90 | 113 | 89 | 82 | 102 | 122 | 112 | 140 | 111 | 102 | 128 | 92%
+engine:NEF45TM2A	cyl	4L	fpt-industrial	1001			| NEF45TM2A | 4L/TAA | M | 4,5 | Y | UR | 96 | 88 | 110 | 88 | 81 | 101 | 107 | 98 | 123 | 98 | 90 | 113 | 92%
+engine:NEF45TM2A	disp	4,5	fpt-industrial	1001			| NEF45TM2A | 4L/TAA | M | 4,5 | Y | UR | 96 | 88 | 110 | 88 | 81 | 101 | 107 | 98 | 123 | 98 | 90 | 113 | 92%
+engine:NEF45TM2A	engPrime	88	fpt-industrial	1001	1500		| NEF45TM2A | 4L/TAA | M | 4,5 | Y | UR | 96 | 88 | 110 | 88 | 81 | 101 | 107 | 98 | 123 | 98 | 90 | 113 | 92%
+engine:NEF45TM2A	engPrime	98	fpt-industrial	1001	1800		| NEF45TM2A | 4L/TAA | M | 4,5 | Y | UR | 96 | 88 | 110 | 88 | 81 | 101 | 107 | 98 | 123 | 98 | 90 | 113 | 92%
+engine:NEF45TM2A	engStandby	107	fpt-industrial	1001	1800		| NEF45TM2A | 4L/TAA | M | 4,5 | Y | UR | 96 | 88 | 110 | 88 | 81 | 101 | 107 | 98 | 123 | 98 | 90 | 113 | 92%
+engine:NEF45TM2A	engStandby	96	fpt-industrial	1001	1500		| NEF45TM2A | 4L/TAA | M | 4,5 | Y | UR | 96 | 88 | 110 | 88 | 81 | 101 | 107 | 98 | 123 | 98 | 90 | 113 | 92%
+engine:NEF45TM3	cyl	4L	fpt-industrial	1001			| NEF45TM3 | 4L/TAA | M | 4,5 | Y | UR | 118 | 109 | 136 | 107 | 98 | 123 | 122 | 112 | 140 | 111 | 102 | 128 | 92%
+engine:NEF45TM3	disp	4,5	fpt-industrial	1001			| NEF45TM3 | 4L/TAA | M | 4,5 | Y | UR | 118 | 109 | 136 | 107 | 98 | 123 | 122 | 112 | 140 | 111 | 102 | 128 | 92%
+engine:NEF45TM3	engPrime	107	fpt-industrial	1001	1500		| NEF45TM3 | 4L/TAA | M | 4,5 | Y | UR | 118 | 109 | 136 | 107 | 98 | 123 | 122 | 112 | 140 | 111 | 102 | 128 | 92%
+engine:NEF45TM3	engPrime	111	fpt-industrial	1001	1800		| NEF45TM3 | 4L/TAA | M | 4,5 | Y | UR | 118 | 109 | 136 | 107 | 98 | 123 | 122 | 112 | 140 | 111 | 102 | 128 | 92%
+engine:NEF45TM3	engStandby	118	fpt-industrial	1001	1500		| NEF45TM3 | 4L/TAA | M | 4,5 | Y | UR | 118 | 109 | 136 | 107 | 98 | 123 | 122 | 112 | 140 | 111 | 102 | 128 | 92%
+engine:NEF45TM3	engStandby	122	fpt-industrial	1001	1800		| NEF45TM3 | 4L/TAA | M | 4,5 | Y | UR | 118 | 109 | 136 | 107 | 98 | 123 | 122 | 112 | 140 | 111 | 102 | 128 | 92%
+engine:NEF67SM1	cyl	6L	fpt-industrial	1001			| NEF67SM1 | 6L/TC | M | 6,7 | Y | UR | 121 | 111 | 139 | 110 | 101 | 127 | 138 | 127 | 159 | 125 | 115 | 144 | 92%
+engine:NEF67SM1	disp	6,7	fpt-industrial	1001			| NEF67SM1 | 6L/TC | M | 6,7 | Y | UR | 121 | 111 | 139 | 110 | 101 | 127 | 138 | 127 | 159 | 125 | 115 | 144 | 92%
+engine:NEF67SM1	engPrime	110	fpt-industrial	1001	1500		| NEF67SM1 | 6L/TC | M | 6,7 | Y | UR | 121 | 111 | 139 | 110 | 101 | 127 | 138 | 127 | 159 | 125 | 115 | 144 | 92%
+engine:NEF67SM1	engPrime	125	fpt-industrial	1001	1800		| NEF67SM1 | 6L/TC | M | 6,7 | Y | UR | 121 | 111 | 139 | 110 | 101 | 127 | 138 | 127 | 159 | 125 | 115 | 144 | 92%
+engine:NEF67SM1	engStandby	121	fpt-industrial	1001	1500		| NEF67SM1 | 6L/TC | M | 6,7 | Y | UR | 121 | 111 | 139 | 110 | 101 | 127 | 138 | 127 | 159 | 125 | 115 | 144 | 92%
+engine:NEF67SM1	engStandby	138	fpt-industrial	1001	1800		| NEF67SM1 | 6L/TC | M | 6,7 | Y | UR | 121 | 111 | 139 | 110 | 101 | 127 | 138 | 127 | 159 | 125 | 115 | 144 | 92%
+engine:NEF67TE1PV	cyl	6L	fpt-industrial	1001			| NEF67TE1PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 145 | 133 | 167 | 132 | 121 | 152 | 157 | 144 | 181 | 142 | 131 | 163 | 92%
+engine:NEF67TE1PV	disp	6,7	fpt-industrial	1001			| NEF67TE1PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 145 | 133 | 167 | 132 | 121 | 152 | 157 | 144 | 181 | 142 | 131 | 163 | 92%
+engine:NEF67TE1PV	engPrime	132	fpt-industrial	1001	1500		| NEF67TE1PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 145 | 133 | 167 | 132 | 121 | 152 | 157 | 144 | 181 | 142 | 131 | 163 | 92%
+engine:NEF67TE1PV	engPrime	142	fpt-industrial	1001	1800		| NEF67TE1PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 145 | 133 | 167 | 132 | 121 | 152 | 157 | 144 | 181 | 142 | 131 | 163 | 92%
+engine:NEF67TE1PV	engStandby	145	fpt-industrial	1001	1500		| NEF67TE1PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 145 | 133 | 167 | 132 | 121 | 152 | 157 | 144 | 181 | 142 | 131 | 163 | 92%
+engine:NEF67TE1PV	engStandby	157	fpt-industrial	1001	1800		| NEF67TE1PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 145 | 133 | 167 | 132 | 121 | 152 | 157 | 144 | 181 | 142 | 131 | 163 | 92%
+engine:NEF67TE2PV	cyl	6L	fpt-industrial	1001			| NEF67TE2PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 165 | 154 | 192 | 150 | 140 | 175 | 202 | 188 | 236 | 183 | 171 | 213 | 93%
+engine:NEF67TE2PV	disp	6,7	fpt-industrial	1001			| NEF67TE2PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 165 | 154 | 192 | 150 | 140 | 175 | 202 | 188 | 236 | 183 | 171 | 213 | 93%
+engine:NEF67TE2PV	engPrime	150	fpt-industrial	1001	1500		| NEF67TE2PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 165 | 154 | 192 | 150 | 140 | 175 | 202 | 188 | 236 | 183 | 171 | 213 | 93%
+engine:NEF67TE2PV	engPrime	183	fpt-industrial	1001	1800		| NEF67TE2PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 165 | 154 | 192 | 150 | 140 | 175 | 202 | 188 | 236 | 183 | 171 | 213 | 93%
+engine:NEF67TE2PV	engStandby	165	fpt-industrial	1001	1500		| NEF67TE2PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 165 | 154 | 192 | 150 | 140 | 175 | 202 | 188 | 236 | 183 | 171 | 213 | 93%
+engine:NEF67TE2PV	engStandby	202	fpt-industrial	1001	1800		| NEF67TE2PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 165 | 154 | 192 | 150 | 140 | 175 | 202 | 188 | 236 | 183 | 171 | 213 | 93%
+engine:NEF67TE3PV	cyl	6L	fpt-industrial	1001			| NEF67TE3PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 195 | 181 | 227 | 175 | 163 | 203 | 212 | 197 | 246 | 192 | 179 | 223 | 93%
+engine:NEF67TE3PV	disp	6,7	fpt-industrial	1001			| NEF67TE3PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 195 | 181 | 227 | 175 | 163 | 203 | 212 | 197 | 246 | 192 | 179 | 223 | 93%
+engine:NEF67TE3PV	engPrime	175	fpt-industrial	1001	1500		| NEF67TE3PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 195 | 181 | 227 | 175 | 163 | 203 | 212 | 197 | 246 | 192 | 179 | 223 | 93%
+engine:NEF67TE3PV	engPrime	192	fpt-industrial	1001	1800		| NEF67TE3PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 195 | 181 | 227 | 175 | 163 | 203 | 212 | 197 | 246 | 192 | 179 | 223 | 93%
+engine:NEF67TE3PV	engStandby	195	fpt-industrial	1001	1500		| NEF67TE3PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 195 | 181 | 227 | 175 | 163 | 203 | 212 | 197 | 246 | 192 | 179 | 223 | 93%
+engine:NEF67TE3PV	engStandby	212	fpt-industrial	1001	1800		| NEF67TE3PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 195 | 181 | 227 | 175 | 163 | 203 | 212 | 197 | 246 | 192 | 179 | 223 | 93%
+engine:NEF67TE8P	cyl	6L	fpt-industrial	1001			| NEF67TE8P | 6L/TAA | ECR | 6,7 | Y | UR | 238 | 221 | 277 | 216 | 201 | 251 | 253 | 235 | 294 | 230 | 214 | 267 | 93%
+engine:NEF67TE8P	disp	6,7	fpt-industrial	1001			| NEF67TE8P | 6L/TAA | ECR | 6,7 | Y | UR | 238 | 221 | 277 | 216 | 201 | 251 | 253 | 235 | 294 | 230 | 214 | 267 | 93%
+engine:NEF67TE8P	engPrime	216	fpt-industrial	1001	1500		| NEF67TE8P | 6L/TAA | ECR | 6,7 | Y | UR | 238 | 221 | 277 | 216 | 201 | 251 | 253 | 235 | 294 | 230 | 214 | 267 | 93%
+engine:NEF67TE8P	engPrime	230	fpt-industrial	1001	1800		| NEF67TE8P | 6L/TAA | ECR | 6,7 | Y | UR | 238 | 221 | 277 | 216 | 201 | 251 | 253 | 235 | 294 | 230 | 214 | 267 | 93%
+engine:NEF67TE8P	engStandby	238	fpt-industrial	1001	1500		| NEF67TE8P | 6L/TAA | ECR | 6,7 | Y | UR | 238 | 221 | 277 | 216 | 201 | 251 | 253 | 235 | 294 | 230 | 214 | 267 | 93%
+engine:NEF67TE8P	engStandby	253	fpt-industrial	1001	1800		| NEF67TE8P | 6L/TAA | ECR | 6,7 | Y | UR | 238 | 221 | 277 | 216 | 201 | 251 | 253 | 235 | 294 | 230 | 214 | 267 | 93%
+engine:NEF67TM3A	cyl	6L	fpt-industrial	1001			| NEF67TM3A | 6L/TAA | M | 6,7 | Y | UR | 152 | 140 | 175 | 138 | 127 | 159 | 165 | 152 | 190 | 149 | 137 | 171 | 92%
+engine:NEF67TM3A	disp	6,7	fpt-industrial	1001			| NEF67TM3A | 6L/TAA | M | 6,7 | Y | UR | 152 | 140 | 175 | 138 | 127 | 159 | 165 | 152 | 190 | 149 | 137 | 171 | 92%
+engine:NEF67TM3A	engPrime	138	fpt-industrial	1001	1500		| NEF67TM3A | 6L/TAA | M | 6,7 | Y | UR | 152 | 140 | 175 | 138 | 127 | 159 | 165 | 152 | 190 | 149 | 137 | 171 | 92%
+engine:NEF67TM3A	engPrime	149	fpt-industrial	1001	1800		| NEF67TM3A | 6L/TAA | M | 6,7 | Y | UR | 152 | 140 | 175 | 138 | 127 | 159 | 165 | 152 | 190 | 149 | 137 | 171 | 92%
+engine:NEF67TM3A	engStandby	152	fpt-industrial	1001	1500		| NEF67TM3A | 6L/TAA | M | 6,7 | Y | UR | 152 | 140 | 175 | 138 | 127 | 159 | 165 | 152 | 190 | 149 | 137 | 171 | 92%
+engine:NEF67TM3A	engStandby	165	fpt-industrial	1001	1800		| NEF67TM3A | 6L/TAA | M | 6,7 | Y | UR | 152 | 140 | 175 | 138 | 127 | 159 | 165 | 152 | 190 | 149 | 137 | 171 | 92%
+engine:NEF67TM4	cyl	6L	fpt-industrial	1001			| NEF67TM4 | 6L/TAA | M | 6,7 | Y | UR | 165 | 152 | 190 | 150 | 138 | 173 | - | - | - | - | - | - | 92%
+engine:NEF67TM4	disp	6,7	fpt-industrial	1001			| NEF67TM4 | 6L/TAA | M | 6,7 | Y | UR | 165 | 152 | 190 | 150 | 138 | 173 | - | - | - | - | - | - | 92%
+engine:NEF67TM4	engPrime	150	fpt-industrial	1001	1500		| NEF67TM4 | 6L/TAA | M | 6,7 | Y | UR | 165 | 152 | 190 | 150 | 138 | 173 | - | - | - | - | - | - | 92%
+engine:NEF67TM4	engStandby	165	fpt-industrial	1001	1500		| NEF67TM4 | 6L/TAA | M | 6,7 | Y | UR | 165 | 152 | 190 | 150 | 138 | 173 | - | - | - | - | - | - | 92%
+engine:NEF67TM7	cyl	6L	fpt-industrial	1001			| NEF67TM7 | 6L/TAA | M | 6,7 | Y | UR | 195 | 181 | 227 | 177 | 165 | 206 | 195 | 181 | 227 | 177 | 165 | 206 | 93%
+engine:NEF67TM7	disp	6,7	fpt-industrial	1001			| NEF67TM7 | 6L/TAA | M | 6,7 | Y | UR | 195 | 181 | 227 | 177 | 165 | 206 | 195 | 181 | 227 | 177 | 165 | 206 | 93%
+engine:NEF67TM7	engPrime	177	fpt-industrial	1001	1500		| NEF67TM7 | 6L/TAA | M | 6,7 | Y | UR | 195 | 181 | 227 | 177 | 165 | 206 | 195 | 181 | 227 | 177 | 165 | 206 | 93%
+engine:NEF67TM7	engPrime	177	fpt-industrial	1001	1800		| NEF67TM7 | 6L/TAA | M | 6,7 | Y | UR | 195 | 181 | 227 | 177 | 165 | 206 | 195 | 181 | 227 | 177 | 165 | 206 | 93%
+engine:NEF67TM7	engStandby	195	fpt-industrial	1001	1500		| NEF67TM7 | 6L/TAA | M | 6,7 | Y | UR | 195 | 181 | 227 | 177 | 165 | 206 | 195 | 181 | 227 | 177 | 165 | 206 | 93%
+engine:NEF67TM7	engStandby	195	fpt-industrial	1001	1800		| NEF67TM7 | 6L/TAA | M | 6,7 | Y | UR | 195 | 181 | 227 | 177 | 165 | 206 | 195 | 181 | 227 | 177 | 165 | 206 | 93%
+engine:QSB5G1	cyl	4 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 75 | 65 | 59 | 60 | 75 | 52 | 65 | 46 | 58 | QSB5-G1
+engine:QSB5G1	cyl	4 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 88 | 74 | 68 | 68 | 86 | 57 | 71 | 52 | 65 | QSB5-G1
+engine:QSB5G1	engPrime	65	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 75 | 65 | 59 | 60 | 75 | 52 | 65 | 46 | 58 | QSB5-G1
+engine:QSB5G1	engPrime	74	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 88 | 74 | 68 | 68 | 86 | 57 | 71 | 52 | 65 | QSB5-G1
+engine:QSB5G1	engStandby	75	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 75 | 65 | 59 | 60 | 75 | 52 | 65 | 46 | 58 | QSB5-G1
+engine:QSB5G1	engStandby	88	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 88 | 74 | 68 | 68 | 86 | 57 | 71 | 52 | 65 | QSB5-G1
+engine:QSB5G10	cyl	4 inline	cummins-engines	1010			| EPA Tier 4f / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 79 | 72 | 64 | 63 | 79 | 58 | 72 | 51 | 63 | QSB5-G10
+engine:QSB5G10	cyl	4 inline	cummins-engines	1010			| EPA Tier 4f / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 93 | 84 | 76 | 73 | 91 | 66 | 82 | 59 | 73 | ■ | QSB5-G10
+engine:QSB5G10	engPrime	72	cummins-engines	1010	1500		| EPA Tier 4f / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 79 | 72 | 64 | 63 | 79 | 58 | 72 | 51 | 63 | QSB5-G10
+engine:QSB5G10	engPrime	84	cummins-engines	1010	1800		| EPA Tier 4f / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 93 | 84 | 76 | 73 | 91 | 66 | 82 | 59 | 73 | ■ | QSB5-G10
+engine:QSB5G10	engStandby	79	cummins-engines	1010	1500		| EPA Tier 4f / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 79 | 72 | 64 | 63 | 79 | 58 | 72 | 51 | 63 | QSB5-G10
+engine:QSB5G10	engStandby	93	cummins-engines	1010	1800		| EPA Tier 4f / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 93 | 84 | 76 | 73 | 91 | 66 | 82 | 59 | 73 | ■ | QSB5-G10
+engine:QSB5G11	cyl	4 inline	cummins-engines	1010			| EPA Tier 4f / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 110 | 98 | 88 | 91 | 114 | 82 | 102 | 73 | 91 | QSB5-G11
+engine:QSB5G11	cyl	4 inline	cummins-engines	1010			| EPA Tier 4f / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 126 | 114 | 102 | 101 | 127 | 92 | 115 | 81 | 102 | QSB5-G11
+engine:QSB5G11	engPrime	114	cummins-engines	1010	1800		| EPA Tier 4f / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 126 | 114 | 102 | 101 | 127 | 92 | 115 | 81 | 102 | QSB5-G11
+engine:QSB5G11	engPrime	98	cummins-engines	1010	1500		| EPA Tier 4f / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 110 | 98 | 88 | 91 | 114 | 82 | 102 | 73 | 91 | QSB5-G11
+engine:QSB5G11	engStandby	110	cummins-engines	1010	1500		| EPA Tier 4f / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 110 | 98 | 88 | 91 | 114 | 82 | 102 | 73 | 91 | QSB5-G11
+engine:QSB5G11	engStandby	126	cummins-engines	1010	1800		| EPA Tier 4f / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 126 | 114 | 102 | 101 | 127 | 92 | 115 | 81 | 102 | QSB5-G11
+engine:QSB5G12	cyl	4 inline	cummins-engines	1010			| EPA Tier 4f / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 134 | 121 | 108 | 114 | 143 | 103 | 129 | 92 | 115 | QSB5-G12
+engine:QSB5G12	cyl	4 inline	cummins-engines	1010			| EPA Tier 4f / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 154 | 139 | 125 | 126 | 157 | 114 | 142 | 102 | 127 | QSB5-G12
+engine:QSB5G12	engPrime	121	cummins-engines	1010	1500		| EPA Tier 4f / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 134 | 121 | 108 | 114 | 143 | 103 | 129 | 92 | 115 | QSB5-G12
+engine:QSB5G12	engPrime	139	cummins-engines	1010	1800		| EPA Tier 4f / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 154 | 139 | 125 | 126 | 157 | 114 | 142 | 102 | 127 | QSB5-G12
+engine:QSB5G12	engStandby	134	cummins-engines	1010	1500		| EPA Tier 4f / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 134 | 121 | 108 | 114 | 143 | 103 | 129 | 92 | 115 | QSB5-G12
+engine:QSB5G12	engStandby	154	cummins-engines	1010	1800		| EPA Tier 4f / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 154 | 139 | 125 | 126 | 157 | 114 | 142 | 102 | 127 | QSB5-G12
+engine:QSB5G13	cyl	4 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 113 | 97 | 88 | 94 | 118 | 81 | 101 | 73 | 91 | QSB5-G13
+engine:QSB5G13	cyl	4 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 129 | 113 | 104 | 104 | 130 | 91 | 114 | 83 | 104 | QSB5-G13
+engine:QSB5G13	engPrime	113	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 129 | 113 | 104 | 104 | 130 | 91 | 114 | 83 | 104 | QSB5-G13
+engine:QSB5G13	engPrime	97	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 113 | 97 | 88 | 94 | 118 | 81 | 101 | 73 | 91 | QSB5-G13
+engine:QSB5G13	engStandby	113	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 113 | 97 | 88 | 94 | 118 | 81 | 101 | 73 | 91 | QSB5-G13
+engine:QSB5G13	engStandby	129	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 129 | 113 | 104 | 104 | 130 | 91 | 114 | 83 | 104 | QSB5-G13
+engine:QSB5G2	cyl	4 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 84 | 73 | 66 | 67 | 83 | 58 | 72 | 52 | 65 | QSB5-G2
+engine:QSB5G2	cyl	4 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 96 | 84 | 77 | 75 | 94 | 66 | 82 | 60 | 74 | QSB5-G2
+engine:QSB5G2	engPrime	73	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 84 | 73 | 66 | 67 | 83 | 58 | 72 | 52 | 65 | QSB5-G2
+engine:QSB5G2	engPrime	84	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 96 | 84 | 77 | 75 | 94 | 66 | 82 | 60 | 74 | QSB5-G2
+engine:QSB5G2	engStandby	84	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 84 | 73 | 66 | 67 | 83 | 58 | 72 | 52 | 65 | QSB5-G2
+engine:QSB5G2	engStandby	96	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 96 | 84 | 77 | 75 | 94 | 66 | 82 | 60 | 74 | QSB5-G2
+engine:QSB5G3	cyl	4 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 108 | 94 | 86 | 86 | 108 | 75 | 93 | 68 | 85 | QSB5-G3
+engine:QSB5G3	cyl	4 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 94 | 81 | 74 | 76 | 95 | 66 | 82 | 59 | 74 | QSB5-G3
+engine:QSB5G3	engPrime	81	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 94 | 81 | 74 | 76 | 95 | 66 | 82 | 59 | 74 | QSB5-G3
+engine:QSB5G3	engPrime	94	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 108 | 94 | 86 | 86 | 108 | 75 | 93 | 68 | 85 | QSB5-G3
+engine:QSB5G3	engStandby	108	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 108 | 94 | 86 | 86 | 108 | 75 | 93 | 68 | 85 | QSB5-G3
+engine:QSB5G3	engStandby	94	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 94 | 81 | 74 | 76 | 95 | 66 | 82 | 59 | 74 | QSB5-G3
+engine:QSB5G4	cyl	4 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 103 | 89 | 81 | 84 | 105 | 73 | 91 | 66 | 82 | QSB5-G4
+engine:QSB5G4	cyl	4 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 119 | 104 | 95 | 94 | 118 | 82 | 103 | 74 | 93 | ■ | QSB5-G4
+engine:QSB5G4	engPrime	104	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 119 | 104 | 95 | 94 | 118 | 82 | 103 | 74 | 93 | ■ | QSB5-G4
+engine:QSB5G4	engPrime	89	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 103 | 89 | 81 | 84 | 105 | 73 | 91 | 66 | 82 | QSB5-G4
+engine:QSB5G4	engStandby	103	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 103 | 89 | 81 | 84 | 105 | 73 | 91 | 66 | 82 | QSB5-G4
+engine:QSB5G4	engStandby	119	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 119 | 104 | 95 | 94 | 118 | 82 | 103 | 74 | 93 | ■ | QSB5-G4
+engine:QSB5G5	cyl	4 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 113 | 97 | 88 | 94 | 118 | 81 | 101 | 73 | 91 | QSB5-G5
+engine:QSB5G5	cyl	4 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 131 | 113 | 104 | 106 | 132 | 91 | 114 | 83 | 104 | QSB5-G5
+engine:QSB5G5	engPrime	113	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 131 | 113 | 104 | 106 | 132 | 91 | 114 | 83 | 104 | QSB5-G5
+engine:QSB5G5	engPrime	97	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 113 | 97 | 88 | 94 | 118 | 81 | 101 | 73 | 91 | QSB5-G5
+engine:QSB5G5	engStandby	113	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 113 | 97 | 88 | 94 | 118 | 81 | 101 | 73 | 91 | QSB5-G5
+engine:QSB5G5	engStandby	131	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 131 | 113 | 104 | 106 | 132 | 91 | 114 | 83 | 104 | QSB5-G5
+engine:QSB5G6	cyl	4 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 144 | 128 | 78 | 123 | 154 | 110 | 137 | 64 | 80 | QSB5-G6
+engine:QSB5G6	cyl	4 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 155 | 136 | 72 | 127 | 159 | 112 | 140 | 55 | 69 | QSB5-G6
+engine:QSB5G6	engPrime	128	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 144 | 128 | 78 | 123 | 154 | 110 | 137 | 64 | 80 | QSB5-G6
+engine:QSB5G6	engPrime	136	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 155 | 136 | 72 | 127 | 159 | 112 | 140 | 55 | 69 | QSB5-G6
+engine:QSB5G6	engStandby	144	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 144 | 128 | 78 | 123 | 154 | 110 | 137 | 64 | 80 | QSB5-G6
+engine:QSB5G6	engStandby	155	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 4 inline/A-A | 821 | 739 | 982 | 352 | 155 | 136 | 72 | 127 | 159 | 112 | 140 | 55 | 69 | QSB5-G6
+engine:QSB7G3	cyl	6 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 174 | 151 | 134 | 150 | 188 | 131 | 163 | 115 | 144 | QSB7-G3
+engine:QSB7G3	cyl	6 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 186 | 163 | 145 | 155 | 194 | 136 | 170 | 120 | 150 | QSB7-G3
+engine:QSB7G3	engPrime	151	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 174 | 151 | 134 | 150 | 188 | 131 | 163 | 115 | 144 | QSB7-G3
+engine:QSB7G3	engPrime	163	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 186 | 163 | 145 | 155 | 194 | 136 | 170 | 120 | 150 | QSB7-G3
+engine:QSB7G3	engStandby	174	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 174 | 151 | 134 | 150 | 188 | 131 | 163 | 115 | 144 | QSB7-G3
+engine:QSB7G3	engStandby	186	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 186 | 163 | 145 | 155 | 194 | 136 | 170 | 120 | 150 | QSB7-G3
+engine:QSB7G4	cyl	6 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 196 | 168 | 152 | 170 | 212 | 146 | 182 | 131 | 164 | QSB7-G4
+engine:QSB7G4	cyl	6 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 214 | 184 | 164 | 179 | 223 | 160 | 200 | 135 | 169 | QSB7-G4
+engine:QSB7G4	engPrime	168	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 196 | 168 | 152 | 170 | 212 | 146 | 182 | 131 | 164 | QSB7-G4
+engine:QSB7G4	engPrime	184	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 214 | 184 | 164 | 179 | 223 | 160 | 200 | 135 | 169 | QSB7-G4
+engine:QSB7G4	engStandby	196	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 196 | 168 | 152 | 170 | 212 | 146 | 182 | 131 | 164 | QSB7-G4
+engine:QSB7G4	engStandby	214	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 214 | 184 | 164 | 179 | 223 | 160 | 200 | 135 | 169 | QSB7-G4
+engine:QSB7G5	cyl	6 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 213 | 182 | 152 | 187 | 234 | 161 | 201 | 133 | 166 | QSB7-G5
+engine:QSB7G5	cyl	6 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 242 | 208 | 164 | 208 | 261 | 180 | 225 | 138 | 173 | QSB7-G5
+engine:QSB7G5	engPrime	182	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 213 | 182 | 152 | 187 | 234 | 161 | 201 | 133 | 166 | QSB7-G5
+engine:QSB7G5	engPrime	208	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 242 | 208 | 164 | 208 | 261 | 180 | 225 | 138 | 173 | QSB7-G5
+engine:QSB7G5	engStandby	213	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 213 | 182 | 152 | 187 | 234 | 161 | 201 | 133 | 166 | QSB7-G5
+engine:QSB7G5	engStandby	242	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1057 | 732 | 1139 | 475 | 242 | 208 | 164 | 208 | 261 | 180 | 225 | 138 | 173 | QSB7-G5
+engine:QSG12G3	cyl	6 inline	cummins-engines	1010			| UR | ■ | 6 inline/A-A | 1195 | 828 | 1181 | 359 | 320 | 290 | 254 | 281 | 352 | 256 | 321 | 223 | 279 | ■ | QSG12-G3
+engine:QSG12G3	cyl	6 inline	cummins-engines	1010			| UR | ■ | 6 inline/A-A | 1295 | 973 | 1137 | 785 | 414 | 378 | 340 | 370 | 462 | 340 | 425 | 304 | 380 | ■ | QSG12-G3
+engine:QSG12G3	engPrime	290	cummins-engines	1010	1500		| UR | ■ | 6 inline/A-A | 1195 | 828 | 1181 | 359 | 320 | 290 | 254 | 281 | 352 | 256 | 321 | 223 | 279 | ■ | QSG12-G3
+engine:QSG12G3	engPrime	378	cummins-engines	1010	1800		| UR | ■ | 6 inline/A-A | 1295 | 973 | 1137 | 785 | 414 | 378 | 340 | 370 | 462 | 340 | 425 | 304 | 380 | ■ | QSG12-G3
+engine:QSG12G3	engStandby	320	cummins-engines	1010	1500		| UR | ■ | 6 inline/A-A | 1195 | 828 | 1181 | 359 | 320 | 290 | 254 | 281 | 352 | 256 | 321 | 223 | 279 | ■ | QSG12-G3
+engine:QSG12G3	engStandby	414	cummins-engines	1010	1800		| UR | ■ | 6 inline/A-A | 1295 | 973 | 1137 | 785 | 414 | 378 | 340 | 370 | 462 | 340 | 425 | 304 | 380 | ■ | QSG12-G3
+engine:QSG12G4	cyl	6 inline	cummins-engines	1010			| UR | ■ | 6 inline/A-A | 1295 | 973 | 1137 | 785 | 369 | 332 | 299 | 327 | 409 | 296 | 370 | 265 | 332 | ■ | QSG12-G4
+engine:QSG12G4	engPrime	332	cummins-engines	1010	1500		| UR | ■ | 6 inline/A-A | 1295 | 973 | 1137 | 785 | 369 | 332 | 299 | 327 | 409 | 296 | 370 | 265 | 332 | ■ | QSG12-G4
+engine:QSG12G4	engStandby	369	cummins-engines	1010	1500		| UR | ■ | 6 inline/A-A | 1295 | 973 | 1137 | 785 | 369 | 332 | 299 | 327 | 409 | 296 | 370 | 265 | 332 | ■ | QSG12-G4
+engine:QSK19G4	cyl	6 inline	cummins-engines	1010			| EPA Tier 2 / 2g TA Luft | 6 inline/A-A | 1714 | 993 | 1723 | 1901 | 634 | 574 | 500 | 572 | 715 | 522 | 652 | 452 | 565 | ■ | QSK19-G4
+engine:QSK19G4	cyl	6 inline	cummins-engines	1010			| EPA Tier 2 | 6 inline/A-A | 1714 | 993 | 1723 | 1901 | 634 | 559 | 459 | 567 | 708 | 502 | 628 | 408 | 510 | QSK19-G4
+engine:QSK19G4	engPrime	559	cummins-engines	1010	1800		| EPA Tier 2 | 6 inline/A-A | 1714 | 993 | 1723 | 1901 | 634 | 559 | 459 | 567 | 708 | 502 | 628 | 408 | 510 | QSK19-G4
+engine:QSK19G4	engPrime	574	cummins-engines	1010	1500		| EPA Tier 2 / 2g TA Luft | 6 inline/A-A | 1714 | 993 | 1723 | 1901 | 634 | 574 | 500 | 572 | 715 | 522 | 652 | 452 | 565 | ■ | QSK19-G4
+engine:QSK19G4	engStandby	634	cummins-engines	1010	1500		| EPA Tier 2 / 2g TA Luft | 6 inline/A-A | 1714 | 993 | 1723 | 1901 | 634 | 574 | 500 | 572 | 715 | 522 | 652 | 452 | 565 | ■ | QSK19-G4
+engine:QSK19G4	engStandby	634	cummins-engines	1010	1800		| EPA Tier 2 | 6 inline/A-A | 1714 | 993 | 1723 | 1901 | 634 | 559 | 459 | 567 | 708 | 502 | 628 | 408 | 510 | QSK19-G4
+engine:QSK19G5	cyl	6 inline	cummins-engines	1010			| EPA Tier 2 | 6 inline/A-A | 1714 | 993 | 1723 | 1901 | 669 | 608 | 500 | 601 | 752 | 550 | 688 | 449 | 561 | QSK19-G5
+engine:QSK19G5	engPrime	608	cummins-engines	1010	1800		| EPA Tier 2 | 6 inline/A-A | 1714 | 993 | 1723 | 1901 | 669 | 608 | 500 | 601 | 752 | 550 | 688 | 449 | 561 | QSK19-G5
+engine:QSK19G5	engStandby	669	cummins-engines	1010	1800		| EPA Tier 2 | 6 inline/A-A | 1714 | 993 | 1723 | 1901 | 669 | 608 | 500 | 601 | 752 | 550 | 688 | 449 | 561 | QSK19-G5
+engine:QSK23G1	cyl	6 inline	cummins-engines	1010			| UR | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 634 | 574 | 433 | 580 | 725 | 529 | 662 | 396 | 495 | ■ | QSK23-G1
+engine:QSK23G1	engPrime	574	cummins-engines	1010	1500		| UR | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 634 | 574 | 433 | 580 | 725 | 529 | 662 | 396 | 495 | ■ | QSK23-G1
+engine:QSK23G1	engStandby	634	cummins-engines	1010	1500		| UR | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 634 | 574 | 433 | 580 | 725 | 529 | 662 | 396 | 495 | ■ | QSK23-G1
+engine:QSK23G2	cyl	6 inline	cummins-engines	1010			| EPA T = Aux normes de la legislation d’emmissions U.S. EPA Tier. | UR | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 724 | 656 | 485 | 660 | 825 | 603 | 754
+engine:QSK23G2	cyl	6 inline	cummins-engines	1010			| UR | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 847 | 768 | 627 | 766 | 957 | 700 | 874 | 567 | 709 | ■ | QSK23-G2
+engine:QSK23G2	engPrime	656	cummins-engines	1010	1500		| EPA T = Aux normes de la legislation d’emmissions U.S. EPA Tier. | UR | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 724 | 656 | 485 | 660 | 825 | 603 | 754
+engine:QSK23G2	engPrime	768	cummins-engines	1010	1800		| UR | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 847 | 768 | 627 | 766 | 957 | 700 | 874 | 567 | 709 | ■ | QSK23-G2
+engine:QSK23G2	engStandby	724	cummins-engines	1010	1500		| EPA T = Aux normes de la legislation d’emmissions U.S. EPA Tier. | UR | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 724 | 656 | 485 | 660 | 825 | 603 | 754
+engine:QSK23G2	engStandby	847	cummins-engines	1010	1800		| UR | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 847 | 768 | 627 | 766 | 957 | 700 | 874 | 567 | 709 | ■ | QSK23-G2
+engine:QSK23G3	cyl	6 inline	cummins-engines	1010			| UR | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 768 | 701 | 537 | 720 | 900 | 663 | 829 | 505 | 631 | ■ | QSK23-G3
+engine:QSK23G3	cyl	6 inline	cummins-engines	1010			| UR | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 895 | 809 | 653 | 808 | 1010 | 736 | 920 | 589 | 736 | ■ | QSK23-G3
+engine:QSK23G3	engPrime	701	cummins-engines	1010	1500		| UR | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 768 | 701 | 537 | 720 | 900 | 663 | 829 | 505 | 631 | ■ | QSK23-G3
+engine:QSK23G3	engPrime	809	cummins-engines	1010	1800		| UR | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 895 | 809 | 653 | 808 | 1010 | 736 | 920 | 589 | 736 | ■ | QSK23-G3
+engine:QSK23G3	engStandby	768	cummins-engines	1010	1500		| UR | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 768 | 701 | 537 | 720 | 900 | 663 | 829 | 505 | 631 | ■ | QSK23-G3
+engine:QSK23G3	engStandby	895	cummins-engines	1010	1800		| UR | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 895 | 809 | 653 | 808 | 1010 | 736 | 920 | 589 | 736 | ■ | QSK23-G3
+engine:QSK23G5	cyl	6 inline	cummins-engines	1010			| EPA Tier 2 | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 665 | 582 | 433 | 603 | 753 | 531 | 663 | 391 | 488 | ■ | QSK23-G5
+engine:QSK23G5	cyl	6 inline	cummins-engines	1010			| EPA Tier 2 | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 746 | 656 | 595 | 670 | 838 | 592 | 740 | 535 | 669 | ■ | QSK23-G5
+engine:QSK23G5	engPrime	582	cummins-engines	1010	1500		| EPA Tier 2 | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 665 | 582 | 433 | 603 | 753 | 531 | 663 | 391 | 488 | ■ | QSK23-G5
+engine:QSK23G5	engPrime	656	cummins-engines	1010	1800		| EPA Tier 2 | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 746 | 656 | 595 | 670 | 838 | 592 | 740 | 535 | 669 | ■ | QSK23-G5
+engine:QSK23G5	engStandby	665	cummins-engines	1010	1500		| EPA Tier 2 | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 665 | 582 | 433 | 603 | 753 | 531 | 663 | 391 | 488 | ■ | QSK23-G5
+engine:QSK23G5	engStandby	746	cummins-engines	1010	1800		| EPA Tier 2 | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 746 | 656 | 595 | 670 | 838 | 592 | 740 | 535 | 669 | ■ | QSK23-G5
+engine:QSK23G6	cyl	6 inline	cummins-engines	1010			| EPA Tier 2 | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 854 | 768 | 627 | 771 | 963 | 698 | 872 | 565 | 706 | QSK23-G6
+engine:QSK23G6	engPrime	768	cummins-engines	1010	1800		| EPA Tier 2 | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 854 | 768 | 627 | 771 | 963 | 698 | 872 | 565 | 706 | QSK23-G6
+engine:QSK23G6	engStandby	854	cummins-engines	1010	1800		| EPA Tier 2 | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 854 | 768 | 627 | 771 | 963 | 698 | 872 | 565 | 706 | QSK23-G6
+engine:QSK23G7	cyl	6 inline	cummins-engines	1010			| EPA Tier 2 | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 910 | 809 | 653 | 816 | 1020 | 730 | 912 | 583 | 729 | QSK23-G7
+engine:QSK23G7	engPrime	809	cummins-engines	1010	1800		| EPA Tier 2 | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 910 | 809 | 653 | 816 | 1020 | 730 | 912 | 583 | 729 | QSK23-G7
+engine:QSK23G7	engStandby	910	cummins-engines	1010	1800		| EPA Tier 2 | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 910 | 809 | 653 | 816 | 1020 | 730 | 912 | 583 | 729 | QSK23-G7
+engine:QSK23G8	cyl	6 inline	cummins-engines	1010			| EPA Tier 2 | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 752 | 660 | 485 | 684 | 854 | 604 | 755 | 440 | 549 | QSK23-G8
+engine:QSK23G8	engPrime	660	cummins-engines	1010	1500		| EPA Tier 2 | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 752 | 660 | 485 | 684 | 854 | 604 | 755 | 440 | 549 | QSK23-G8
+engine:QSK23G8	engStandby	752	cummins-engines	1010	1500		| EPA Tier 2 | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 752 | 660 | 485 | 684 | 854 | 604 | 755 | 440 | 549 | QSK23-G8
+engine:QSK23G9	cyl	6 inline	cummins-engines	1010			| EPA Tier 2 | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 791 | 716 | 537 | 720 | 900 | 657 | 821 | 488 | 611 | QSK23-G9
+engine:QSK23G9	engPrime	716	cummins-engines	1010	1500		| EPA Tier 2 | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 791 | 716 | 537 | 720 | 900 | 657 | 821 | 488 | 611 | QSK23-G9
+engine:QSK23G9	engStandby	791	cummins-engines	1010	1500		| EPA Tier 2 | ■ | 6 inline/A-A | 1896 | 1060 | 1633 | 2755 | 791 | 716 | 537 | 720 | 900 | 657 | 821 | 488 | 611 | QSK23-G9
+engine:QSK38G1	cyl	12V	cummins-engines	1010			| EPA Tier 2 | 12V/2P2L | 2081 | 1492 | 1866 | 3825 | 970 | 876 | 792 | 880 | 1101 | 800 | 1000 | 720 | 900 | QSK38-G1
+engine:QSK38G1	engPrime	876	cummins-engines	1010	1500		| EPA Tier 2 | 12V/2P2L | 2081 | 1492 | 1866 | 3825 | 970 | 876 | 792 | 880 | 1101 | 800 | 1000 | 720 | 900 | QSK38-G1
+engine:QSK38G1	engStandby	970	cummins-engines	1010	1500		| EPA Tier 2 | 12V/2P2L | 2081 | 1492 | 1866 | 3825 | 970 | 876 | 792 | 880 | 1101 | 800 | 1000 | 720 | 900 | QSK38-G1
+engine:QSK38G2	cyl	12V	cummins-engines	1010			| EPA Tier 2 | 12V/2P2L | 2081 | 1492 | 1866 | 3825 | 1096 | 989 | 893 | 1000 | 1250 | 908 | 1135 | 816 | 1020 | QSK38-G2
+engine:QSK38G2	engPrime	989	cummins-engines	1010	1500		| EPA Tier 2 | 12V/2P2L | 2081 | 1492 | 1866 | 3825 | 1096 | 989 | 893 | 1000 | 1250 | 908 | 1135 | 816 | 1020 | QSK38-G2
+engine:QSK38G2	engStandby	1096	cummins-engines	1010	1500		| EPA Tier 2 | 12V/2P2L | 2081 | 1492 | 1866 | 3825 | 1096 | 989 | 893 | 1000 | 1250 | 908 | 1135 | 816 | 1020 | QSK38-G2
+engine:QSK38G3	cyl	12V	cummins-engines	1010			| EPA Tier 2 | 12V/2P2L | 2081 | 1492 | 1866 | 3825 | 1223 | 1107 | 895 | 1120 | 1400 | 1021 | 1276 | 818 | 1023 | QSK38-G3
+engine:QSK38G3	engPrime	1107	cummins-engines	1010	1500		| EPA Tier 2 | 12V/2P2L | 2081 | 1492 | 1866 | 3825 | 1223 | 1107 | 895 | 1120 | 1400 | 1021 | 1276 | 818 | 1023 | QSK38-G3
+engine:QSK38G3	engStandby	1223	cummins-engines	1010	1500		| EPA Tier 2 | 12V/2P2L | 2081 | 1492 | 1866 | 3825 | 1223 | 1107 | 895 | 1120 | 1400 | 1021 | 1276 | 818 | 1023 | QSK38-G3
+engine:QSK38G4	cyl	12V	cummins-engines	1010			| EPA Tier 2 | 12V/2P2L | 2081 | 1492 | 1866 | 3825 | 1376 | 1231 | 1044 | 1251 | 1563 | 1126 | 1408 | 949 | 1186 | QSK38-G4
+engine:QSK38G4	engPrime	1231	cummins-engines	1010	1800		| EPA Tier 2 | 12V/2P2L | 2081 | 1492 | 1866 | 3825 | 1376 | 1231 | 1044 | 1251 | 1563 | 1126 | 1408 | 949 | 1186 | QSK38-G4
+engine:QSK38G4	engStandby	1376	cummins-engines	1010	1800		| EPA Tier 2 | 12V/2P2L | 2081 | 1492 | 1866 | 3825 | 1376 | 1231 | 1044 | 1251 | 1563 | 1126 | 1408 | 949 | 1186 | QSK38-G4
+engine:QSK38G5	cyl	12V	cummins-engines	1010			| EPA Tier 2 | 12V/2P2L | 2081 | 1492 | 1866 | 3825 | 1224 | 1107 | 933 | 1121 | 1401 | 1020 | 1276 | 854 | 1068 | ■ | QSK38-G5
+engine:QSK38G5	cyl	12V	cummins-engines	1010			| EPA Tier 2 | 12V/2P2L | 2081 | 1492 | 1866 | 3825 | 1279 | 1063 | 891 | 1162 | 1452 | 969 | 1211 | 806 | 1008 | ■ | QSK38-G5
+engine:QSK38G5	engPrime	1063	cummins-engines	1010	1800		| EPA Tier 2 | 12V/2P2L | 2081 | 1492 | 1866 | 3825 | 1279 | 1063 | 891 | 1162 | 1452 | 969 | 1211 | 806 | 1008 | ■ | QSK38-G5
+engine:QSK38G5	engPrime	1107	cummins-engines	1010	1500		| EPA Tier 2 | 12V/2P2L | 2081 | 1492 | 1866 | 3825 | 1224 | 1107 | 933 | 1121 | 1401 | 1020 | 1276 | 854 | 1068 | ■ | QSK38-G5
+engine:QSK38G5	engStandby	1224	cummins-engines	1010	1500		| EPA Tier 2 | 12V/2P2L | 2081 | 1492 | 1866 | 3825 | 1224 | 1107 | 933 | 1121 | 1401 | 1020 | 1276 | 854 | 1068 | ■ | QSK38-G5
+engine:QSK38G5	engStandby	1279	cummins-engines	1010	1800		| EPA Tier 2 | 12V/2P2L | 2081 | 1492 | 1866 | 3825 | 1279 | 1063 | 891 | 1162 | 1452 | 969 | 1211 | 806 | 1008 | ■ | QSK38-G5
+engine:QSK50G11	cyl	16V	cummins-engines	1010			| UR | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1477 | 1328 | 1100 | 1360 | 1700 | 1231 | 1539 | 1012 | 1266 | ■ | QSK50-G11
+engine:QSK50G11	cyl	16V	cummins-engines	1010			| UR | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1656 | 1470 | 1223 | 1512 | 1890 | 1351 | 1689 | 1116 | 1396 | ■ | QSK50-G11
+engine:QSK50G11	engPrime	1328	cummins-engines	1010	1500		| UR | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1477 | 1328 | 1100 | 1360 | 1700 | 1231 | 1539 | 1012 | 1266 | ■ | QSK50-G11
+engine:QSK50G11	engPrime	1470	cummins-engines	1010	1800		| UR | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1656 | 1470 | 1223 | 1512 | 1890 | 1351 | 1689 | 1116 | 1396 | ■ | QSK50-G11
+engine:QSK50G11	engStandby	1477	cummins-engines	1010	1500		| UR | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1477 | 1328 | 1100 | 1360 | 1700 | 1231 | 1539 | 1012 | 1266 | ■ | QSK50-G11
+engine:QSK50G11	engStandby	1656	cummins-engines	1010	1800		| UR | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1656 | 1470 | 1223 | 1512 | 1890 | 1351 | 1689 | 1116 | 1396 | ■ | QSK50-G11
+engine:QSK50G2	cyl	16V	cummins-engines	1010			| EPA Tier 2 / 2g TA Luft | ■ | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1259 | 1107 | 997 | 1120 | 1400 | 1021 | 1277 | 916 | 1146 | ■ | QSK50-G2
+engine:QSK50G2	cyl	16V	cummins-engines	1010			| EPA Tier 2 | ■ | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1396 | 1210 | 1089 | 1270 | 1587 | 1106 | 1382 | 991 | 1239 | ■ | QSK50-G2
+engine:QSK50G2	engPrime	1107	cummins-engines	1010	1500		| EPA Tier 2 / 2g TA Luft | ■ | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1259 | 1107 | 997 | 1120 | 1400 | 1021 | 1277 | 916 | 1146 | ■ | QSK50-G2
+engine:QSK50G2	engPrime	1210	cummins-engines	1010	1800		| EPA Tier 2 | ■ | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1396 | 1210 | 1089 | 1270 | 1587 | 1106 | 1382 | 991 | 1239 | ■ | QSK50-G2
+engine:QSK50G2	engStandby	1259	cummins-engines	1010	1500		| EPA Tier 2 / 2g TA Luft | ■ | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1259 | 1107 | 997 | 1120 | 1400 | 1021 | 1277 | 916 | 1146 | ■ | QSK50-G2
+engine:QSK50G2	engStandby	1396	cummins-engines	1010	1800		| EPA Tier 2 | ■ | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1396 | 1210 | 1089 | 1270 | 1587 | 1106 | 1382 | 991 | 1239 | ■ | QSK50-G2
+engine:QSK50G3	cyl	16V	cummins-engines	1010			| EPA Tier 2 / 2g TA Luft | ■ | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1400 | 1210 | 1100 | 1249 | 1562 | 1120 | 1400 | 1015 | 1268 | ■ | QSK50-G3
+engine:QSK50G3	cyl	16V	cummins-engines	1010			| EPA Tier 2 | ■ | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1559 | 1394 | 1223 | 1422 | 1777 | 1280 | 1600 | 1117 | 1397 | ■ | QSK50-G3
+engine:QSK50G3	engPrime	1210	cummins-engines	1010	1500		| EPA Tier 2 / 2g TA Luft | ■ | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1400 | 1210 | 1100 | 1249 | 1562 | 1120 | 1400 | 1015 | 1268 | ■ | QSK50-G3
+engine:QSK50G3	engPrime	1394	cummins-engines	1010	1800		| EPA Tier 2 | ■ | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1559 | 1394 | 1223 | 1422 | 1777 | 1280 | 1600 | 1117 | 1397 | ■ | QSK50-G3
+engine:QSK50G3	engStandby	1400	cummins-engines	1010	1500		| EPA Tier 2 / 2g TA Luft | ■ | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1400 | 1210 | 1100 | 1249 | 1562 | 1120 | 1400 | 1015 | 1268 | ■ | QSK50-G3
+engine:QSK50G3	engStandby	1559	cummins-engines	1010	1800		| EPA Tier 2 | ■ | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1559 | 1394 | 1223 | 1422 | 1777 | 1280 | 1600 | 1117 | 1397 | ■ | QSK50-G3
+engine:QSK50G4	cyl	16V	cummins-engines	1010			| 2g TA Luft | ■ | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1477 | 1328 | 1100 | 1361 | 1702 | 1233 | 1541 | 1014 | 1268 | ■ | QSK50-G4
+engine:QSK50G4	cyl	16V	cummins-engines	1010			| EPA Tier 2 | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1656 | 1470 | 1223 | 1529 | 1911 | 1366 | 1708 | 1129 | 1411 | QSK50-G4
+engine:QSK50G4	engPrime	1328	cummins-engines	1010	1500		| 2g TA Luft | ■ | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1477 | 1328 | 1100 | 1361 | 1702 | 1233 | 1541 | 1014 | 1268 | ■ | QSK50-G4
+engine:QSK50G4	engPrime	1470	cummins-engines	1010	1800		| EPA Tier 2 | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1656 | 1470 | 1223 | 1529 | 1911 | 1366 | 1708 | 1129 | 1411 | QSK50-G4
+engine:QSK50G4	engStandby	1477	cummins-engines	1010	1500		| 2g TA Luft | ■ | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1477 | 1328 | 1100 | 1361 | 1702 | 1233 | 1541 | 1014 | 1268 | ■ | QSK50-G4
+engine:QSK50G4	engStandby	1656	cummins-engines	1010	1800		| EPA Tier 2 | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1656 | 1470 | 1223 | 1529 | 1911 | 1366 | 1708 | 1129 | 1411 | QSK50-G4
+engine:QSK50G6	cyl	16V	cummins-engines	1010			| EPA Tier 2 | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1750 | 1575 | 1365 | 1614 | 2017 | 1462 | 1828 | 1261 | 1576 | QSK50-G6
+engine:QSK50G6	engPrime	1575	cummins-engines	1010	1800		| EPA Tier 2 | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1750 | 1575 | 1365 | 1614 | 2017 | 1462 | 1828 | 1261 | 1576 | QSK50-G6
+engine:QSK50G6	engStandby	1750	cummins-engines	1010	1800		| EPA Tier 2 | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1750 | 1575 | 1365 | 1614 | 2017 | 1462 | 1828 | 1261 | 1576 | QSK50-G6
+engine:QSK50G7	cyl	16V	cummins-engines	1010			| EPA Tier 2 | ■ | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1582 | 1421 | 1253 | 1460 | 1825 | 1321 | 1651 | 1159 | 1449 | QSK50-G7
+engine:QSK50G7	engPrime	1421	cummins-engines	1010	1500		| EPA Tier 2 | ■ | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1582 | 1421 | 1253 | 1460 | 1825 | 1321 | 1651 | 1159 | 1449 | QSK50-G7
+engine:QSK50G7	engStandby	1582	cummins-engines	1010	1500		| EPA Tier 2 | ■ | 16V/2P2L | 3153 | 1495 | 2357 | 5410 | 1582 | 1421 | 1253 | 1460 | 1825 | 1321 | 1651 | 1159 | 1449 | QSK50-G7
+engine:QSK60G10	cyl	16V	cummins-engines	1010			| EPA Tier 2 / 2g TA Luft | ■ | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 1630 | 1470 | 1323 | 1500 | 1875 | 1362 | 1702 | 1221 | 1526 | ■ | QSK60-G10
+engine:QSK60G10	cyl	16V	cummins-engines	1010			| EPA Tier 2 | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 2032 | 1830 | 1647 | 1876 | 2345 | 1702 | 2127 | 1526 | 1908 | QSK60-G10
+engine:QSK60G10	cyl	16V	cummins-engines	1010			| UR | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 2032 | 1830 | 1647 | 1875 | 2343 | 1701 | 2126 | 1527 | 1908 | ■ | QSK60-G10
+engine:QSK60G10	cyl	16V	cummins-engines	1010			| UR* | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 1630 | 1470 | 1323 | 1500 | 1875 | 1361 | 1702 | 1220 | 1525 | ■ | QSK60-G10
+engine:QSK60G10	engPrime	1470	cummins-engines	1010	1500		| EPA Tier 2 / 2g TA Luft | ■ | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 1630 | 1470 | 1323 | 1500 | 1875 | 1362 | 1702 | 1221 | 1526 | ■ | QSK60-G10
+engine:QSK60G10	engPrime	1470	cummins-engines	1010	1500		| UR* | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 1630 | 1470 | 1323 | 1500 | 1875 | 1361 | 1702 | 1220 | 1525 | ■ | QSK60-G10
+engine:QSK60G10	engPrime	1830	cummins-engines	1010	1800		| EPA Tier 2 | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 2032 | 1830 | 1647 | 1876 | 2345 | 1702 | 2127 | 1526 | 1908 | QSK60-G10
+engine:QSK60G10	engPrime	1830	cummins-engines	1010	1800		| UR | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 2032 | 1830 | 1647 | 1875 | 2343 | 1701 | 2126 | 1527 | 1908 | ■ | QSK60-G10
+engine:QSK60G10	engStandby	1630	cummins-engines	1010	1500		| EPA Tier 2 / 2g TA Luft | ■ | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 1630 | 1470 | 1323 | 1500 | 1875 | 1362 | 1702 | 1221 | 1526 | ■ | QSK60-G10
+engine:QSK60G10	engStandby	1630	cummins-engines	1010	1500		| UR* | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 1630 | 1470 | 1323 | 1500 | 1875 | 1361 | 1702 | 1220 | 1525 | ■ | QSK60-G10
+engine:QSK60G10	engStandby	2032	cummins-engines	1010	1800		| EPA Tier 2 | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 2032 | 1830 | 1647 | 1876 | 2345 | 1702 | 2127 | 1526 | 1908 | QSK60-G10
+engine:QSK60G10	engStandby	2032	cummins-engines	1010	1800		| UR | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 2032 | 1830 | 1647 | 1875 | 2343 | 1701 | 2126 | 1527 | 1908 | ■ | QSK60-G10
+engine:QSK60G11	cyl	16V	cummins-engines	1010			| EPA Tier 2 / 2g TA Luft | ■ | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 1955 | 1727 | 1395 | 1803 | 2254 | 1602 | 2002 | 1282 | 1602 | QSK60-G11
+engine:QSK60G11	cyl	16V	cummins-engines	1010			| UR* | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 1955 | 1727 | 1395 | 1804 | 2255 | 1603 | 2004 | 1282 | 1603 | QSK60-G11
+engine:QSK60G11	engPrime	1727	cummins-engines	1010	1500		| EPA Tier 2 / 2g TA Luft | ■ | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 1955 | 1727 | 1395 | 1803 | 2254 | 1602 | 2002 | 1282 | 1602 | QSK60-G11
+engine:QSK60G11	engPrime	1727	cummins-engines	1010	1500		| UR* | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 1955 | 1727 | 1395 | 1804 | 2255 | 1603 | 2004 | 1282 | 1603 | QSK60-G11
+engine:QSK60G11	engStandby	1955	cummins-engines	1010	1500		| EPA Tier 2 / 2g TA Luft | ■ | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 1955 | 1727 | 1395 | 1803 | 2254 | 1602 | 2002 | 1282 | 1602 | QSK60-G11
+engine:QSK60G11	engStandby	1955	cummins-engines	1010	1500		| UR* | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 1955 | 1727 | 1395 | 1804 | 2255 | 1603 | 2004 | 1282 | 1603 | QSK60-G11
+engine:QSK60G12	cyl	16V	cummins-engines	1010			| EPA Tier 2 / 2g TA Luft | ■ | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 1740 | 1575 | 1306 | 1602 | 2002 | 1460 | 1825 | 1202 | 1502 | ■ | QSK60-G12
+engine:QSK60G12	cyl	16V	cummins-engines	1010			| EPA Tier 2 | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 2180 | 1975 | 1740 | 2007 | 2509 | 1831 | 2289 | 1606 | 2007 | QSK60-G12
+engine:QSK60G12	cyl	16V	cummins-engines	1010			| UR | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 2180 | 1975 | 1740 | 2004 | 2504 | 1829 | 2286 | 1604 | 2005 | ■ | QSK60-G12
+engine:QSK60G12	cyl	16V	cummins-engines	1010			| UR* | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 1740 | 1575 | 1306 | 1603 | 2004 | 1461 | 1826 | 1202 | 1502 | ■ | QSK60-G12
+engine:QSK60G12	engPrime	1575	cummins-engines	1010	1500		| EPA Tier 2 / 2g TA Luft | ■ | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 1740 | 1575 | 1306 | 1602 | 2002 | 1460 | 1825 | 1202 | 1502 | ■ | QSK60-G12
+engine:QSK60G12	engPrime	1575	cummins-engines	1010	1500		| UR* | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 1740 | 1575 | 1306 | 1603 | 2004 | 1461 | 1826 | 1202 | 1502 | ■ | QSK60-G12
+engine:QSK60G12	engPrime	1975	cummins-engines	1010	1800		| EPA Tier 2 | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 2180 | 1975 | 1740 | 2007 | 2509 | 1831 | 2289 | 1606 | 2007 | QSK60-G12
+engine:QSK60G12	engPrime	1975	cummins-engines	1010	1800		| UR | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 2180 | 1975 | 1740 | 2004 | 2504 | 1829 | 2286 | 1604 | 2005 | ■ | QSK60-G12
+engine:QSK60G12	engStandby	1740	cummins-engines	1010	1500		| EPA Tier 2 / 2g TA Luft | ■ | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 1740 | 1575 | 1306 | 1602 | 2002 | 1460 | 1825 | 1202 | 1502 | ■ | QSK60-G12
+engine:QSK60G12	engStandby	1740	cummins-engines	1010	1500		| UR* | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 1740 | 1575 | 1306 | 1603 | 2004 | 1461 | 1826 | 1202 | 1502 | ■ | QSK60-G12
+engine:QSK60G12	engStandby	2180	cummins-engines	1010	1800		| EPA Tier 2 | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 2180 | 1975 | 1740 | 2007 | 2509 | 1831 | 2289 | 1606 | 2007 | QSK60-G12
+engine:QSK60G12	engStandby	2180	cummins-engines	1010	1800		| UR | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 2180 | 1975 | 1740 | 2004 | 2504 | 1829 | 2286 | 1604 | 2005 | ■ | QSK60-G12
+engine:QSK60G13	cyl	16V	cummins-engines	1010			| UR | ■ | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 2164 | 1727 | 1395 | 2004 | 2505 | 1603 | 2004 | 1282 | 1603 | QSK60-G13
+engine:QSK60G13	engPrime	1727	cummins-engines	1010	1500		| UR | ■ | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 2164 | 1727 | 1395 | 2004 | 2505 | 1603 | 2004 | 1282 | 1603 | QSK60-G13
+engine:QSK60G13	engStandby	2164	cummins-engines	1010	1500		| UR | ■ | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 2164 | 1727 | 1395 | 2004 | 2505 | 1603 | 2004 | 1282 | 1603 | QSK60-G13
+engine:QSK60G3	cyl	16V	cummins-engines	1010			| 2g TA Luft | ■ | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 1790 | 1615 | 1305 | 1653 | 2066 | 1501 | 1877 | 1203 | 1504 | QSK60-G3 TAL 2g
+engine:QSK60G3	cyl	16V	cummins-engines	1010			| UR | ■ | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 1790 | 1615 | 1305 | 1652 | 2065 | 1501 | 1876 | 1203 | 1504 | QSK60-G3
+engine:QSK60G3	engPrime	1615	cummins-engines	1010	1500		| 2g TA Luft | ■ | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 1790 | 1615 | 1305 | 1653 | 2066 | 1501 | 1877 | 1203 | 1504 | QSK60-G3 TAL 2g
+engine:QSK60G3	engPrime	1615	cummins-engines	1010	1500		| UR | ■ | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 1790 | 1615 | 1305 | 1652 | 2065 | 1501 | 1876 | 1203 | 1504 | QSK60-G3
+engine:QSK60G3	engStandby	1790	cummins-engines	1010	1500		| 2g TA Luft | ■ | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 1790 | 1615 | 1305 | 1653 | 2066 | 1501 | 1877 | 1203 | 1504 | QSK60-G3 TAL 2g
+engine:QSK60G3	engStandby	1790	cummins-engines	1010	1500		| UR | ■ | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 1790 | 1615 | 1305 | 1652 | 2065 | 1501 | 1876 | 1203 | 1504 | QSK60-G3
+engine:QSK60G4	cyl	16V	cummins-engines	1010			| UR | ■ | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 1915 | 1730 | 1415 | 1800 | 2250 | 1638 | 2047 | 1331 | 1664 | QSK60-G4
+engine:QSK60G4	engPrime	1730	cummins-engines	1010	1500		| UR | ■ | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 1915 | 1730 | 1415 | 1800 | 2250 | 1638 | 2047 | 1331 | 1664 | QSK60-G4
+engine:QSK60G4	engStandby	1915	cummins-engines	1010	1500		| UR | ■ | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 1915 | 1730 | 1415 | 1800 | 2250 | 1638 | 2047 | 1331 | 1664 | QSK60-G4
+engine:QSK60G5	cyl	16V	cummins-engines	1010			| UR | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 1900 | 1725 | 1570 | 1750 | 2188 | 1602 | 2002 | 1455 | 1818 | QSK60-G5
+engine:QSK60G5	engPrime	1725	cummins-engines	1010	1800		| UR | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 1900 | 1725 | 1570 | 1750 | 2188 | 1602 | 2002 | 1455 | 1818 | QSK60-G5
+engine:QSK60G5	engStandby	1900	cummins-engines	1010	1800		| UR | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 1900 | 1725 | 1570 | 1750 | 2188 | 1602 | 2002 | 1455 | 1818 | QSK60-G5
+engine:QSK60G6	cyl	16V	cummins-engines	1010			| EPA Tier 2 | ■ | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 2180 | 1975 | 1740 | 2023 | 2528 | 1847 | 2308 | 1621 | 2026 | QSK60-G6
+engine:QSK60G6	cyl	16V	cummins-engines	1010			| UR | ■ | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 2180 | 1975 | 1740 | 2006 | 2508 | 1832 | 2290 | 1609 | 2011 | QSK60-G6
+engine:QSK60G6	engPrime	1975	cummins-engines	1010	1800		| EPA Tier 2 | ■ | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 2180 | 1975 | 1740 | 2023 | 2528 | 1847 | 2308 | 1621 | 2026 | QSK60-G6
+engine:QSK60G6	engPrime	1975	cummins-engines	1010	1800		| UR | ■ | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 2180 | 1975 | 1740 | 2006 | 2508 | 1832 | 2290 | 1609 | 2011 | QSK60-G6
+engine:QSK60G6	engStandby	2180	cummins-engines	1010	1800		| EPA Tier 2 | ■ | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 2180 | 1975 | 1740 | 2023 | 2528 | 1847 | 2308 | 1621 | 2026 | QSK60-G6
+engine:QSK60G6	engStandby	2180	cummins-engines	1010	1800		| UR | ■ | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 2180 | 1975 | 1740 | 2006 | 2508 | 1832 | 2290 | 1609 | 2011 | QSK60-G6
+engine:QSK60G7	cyl	16V	cummins-engines	1010			| UR | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 1790 | 1615 | 1305 | 1652 | 2065 | 1501 | 1876 | 1203 | 1504 | ■ | QSK60-G7
+engine:QSK60G7	cyl	16V	cummins-engines	1010			| UR | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 2180 | 1975 | 1740 | 2006 | 2508 | 1832 | 2290 | 1609 | 2011 | ■ | QSK60-G7
+engine:QSK60G7	engPrime	1615	cummins-engines	1010	1500		| UR | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 1790 | 1615 | 1305 | 1652 | 2065 | 1501 | 1876 | 1203 | 1504 | ■ | QSK60-G7
+engine:QSK60G7	engPrime	1975	cummins-engines	1010	1800		| UR | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 2180 | 1975 | 1740 | 2006 | 2508 | 1832 | 2290 | 1609 | 2011 | ■ | QSK60-G7
+engine:QSK60G7	engStandby	1790	cummins-engines	1010	1500		| UR | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 1790 | 1615 | 1305 | 1652 | 2065 | 1501 | 1876 | 1203 | 1504 | ■ | QSK60-G7
+engine:QSK60G7	engStandby	2180	cummins-engines	1010	1800		| UR | 16V/2P2L | 2862 | 1794 | 2140 | 7185 | 2180 | 1975 | 1740 | 2006 | 2508 | 1832 | 2290 | 1609 | 2011 | ■ | QSK60-G7
+engine:QSK78G11	cyl	18V	cummins-engines	1010			| EPA Tier 2 | 18V/2P2L | 3062 | 1570 | 2031 | 9220 | 2763 | 2502 | 2196 | 2533 | 3166 | 2308 | 2886 | 2015 | 2518 | QSK78-G11
+engine:QSK78G11	engPrime	2502	cummins-engines	1010	1800		| EPA Tier 2 | 18V/2P2L | 3062 | 1570 | 2031 | 9220 | 2763 | 2502 | 2196 | 2533 | 3166 | 2308 | 2886 | 2015 | 2518 | QSK78-G11
+engine:QSK78G11	engStandby	2763	cummins-engines	1010	1800		| EPA Tier 2 | 18V/2P2L | 3062 | 1570 | 2031 | 9220 | 2763 | 2502 | 2196 | 2533 | 3166 | 2308 | 2886 | 2015 | 2518 | QSK78-G11
+engine:QSK78G15	cyl	18V	cummins-engines	1010			| EPA Tier2 | 18V/2P2L | 3062 | 1570 | 2031 | 9220 | 2539 | 2304 | 1759 | 2400 | 3000 | 2200 | 2750 | 1706 | 2133 | QSK78-G15
+engine:QSK78G15	engPrime	2304	cummins-engines	1010	1500		| EPA Tier2 | 18V/2P2L | 3062 | 1570 | 2031 | 9220 | 2539 | 2304 | 1759 | 2400 | 3000 | 2200 | 2750 | 1706 | 2133 | QSK78-G15
+engine:QSK78G15	engStandby	2539	cummins-engines	1010	1500		| EPA Tier2 | 18V/2P2L | 3062 | 1570 | 2031 | 9220 | 2539 | 2304 | 1759 | 2400 | 3000 | 2200 | 2750 | 1706 | 2133 | QSK78-G15
+engine:QSK78G7	cyl	18V	cummins-engines	1010			| UR | 18V/2P2L | 3062 | 1570 | 2031 | 9220 | 2763 | 2502 | 2259 | 2511 | 3139 | 2289 | 2861 | 2058 | 2573 | QSK78-G7
+engine:QSK78G7	engPrime	2502	cummins-engines	1010	1800		| UR | 18V/2P2L | 3062 | 1570 | 2031 | 9220 | 2763 | 2502 | 2259 | 2511 | 3139 | 2289 | 2861 | 2058 | 2573 | QSK78-G7
+engine:QSK78G7	engStandby	2763	cummins-engines	1010	1800		| UR | 18V/2P2L | 3062 | 1570 | 2031 | 9220 | 2763 | 2502 | 2259 | 2511 | 3139 | 2289 | 2861 | 2058 | 2573 | QSK78-G7
+engine:QSK78G8	cyl	18V	cummins-engines	1010			| UR | 18V/2P2L | 3062 | 1570 | 2031 | 9220 | 3028 | 2737 | 2397 | 2760 | 3450 | 2512 | 3140 | 2189 | 2737 | QSK78-G8
+engine:QSK78G8	engPrime	2737	cummins-engines	1010	1800		| UR | 18V/2P2L | 3062 | 1570 | 2031 | 9220 | 3028 | 2737 | 2397 | 2760 | 3450 | 2512 | 3140 | 2189 | 2737 | QSK78-G8
+engine:QSK78G8	engStandby	3028	cummins-engines	1010	1800		| UR | 18V/2P2L | 3062 | 1570 | 2031 | 9220 | 3028 | 2737 | 2397 | 2760 | 3450 | 2512 | 3140 | 2189 | 2737 | QSK78-G8
+engine:QSK78G9	cyl	18V	cummins-engines	1010			| UR | 18V/2P2L | 3062 | 1570 | 2031 | 9220 | 2539 | 2304 | 2072 | 2400 | 3000 | 2200 | 2750 | 1956 | 2445 | QSK78-G9
+engine:QSK78G9	engPrime	2304	cummins-engines	1010	1500		| UR | 18V/2P2L | 3062 | 1570 | 2031 | 9220 | 2539 | 2304 | 2072 | 2400 | 3000 | 2200 | 2750 | 1956 | 2445 | QSK78-G9
+engine:QSK78G9	engStandby	2539	cummins-engines	1010	1500		| UR | 18V/2P2L | 3062 | 1570 | 2031 | 9220 | 2539 | 2304 | 2072 | 2400 | 3000 | 2200 | 2750 | 1956 | 2445 | QSK78-G9
+engine:QSK95G2	cyl	16V	cummins-engines	1010			| UR | 16V/2P2L | 3654 | 1732 | 2359 | 12784 | 3767 | 3213 | 2955 | 3503 | 4379 | 3007 | 3759 | 2760 | 3450 | QSK95-G2
+engine:QSK95G2	engPrime	3213	cummins-engines	1010	1800		| UR | 16V/2P2L | 3654 | 1732 | 2359 | 12784 | 3767 | 3213 | 2955 | 3503 | 4379 | 3007 | 3759 | 2760 | 3450 | QSK95-G2
+engine:QSK95G2	engStandby	3767	cummins-engines	1010	1800		| UR | 16V/2P2L | 3654 | 1732 | 2359 | 12784 | 3767 | 3213 | 2955 | 3503 | 4379 | 3007 | 3759 | 2760 | 3450 | QSK95-G2
+engine:QSK95G4	cyl	16V	cummins-engines	1010			| UR | 16V/2P2L | 3654 | 1732 | 2359 | 12784 | 3245 | 2883 | 2593 | 2004 | 2505 | 1603 | 2004 | 1282 | 1603 | QSK95-G4
+engine:QSK95G4	cyl	16V	cummins-engines	1010			| UR | 16V/2P2L | 3654 | 1732 | 2359 | 12784 | 3245 | 2883 | 2593 | 3023 | 3779 | 2705 | 3381 | 2425 | 3031 | QSK95-G4
+engine:QSK95G4	engPrime	2883	cummins-engines	1010	1500		| UR | 16V/2P2L | 3654 | 1732 | 2359 | 12784 | 3245 | 2883 | 2593 | 2004 | 2505 | 1603 | 2004 | 1282 | 1603 | QSK95-G4
+engine:QSK95G4	engPrime	2883	cummins-engines	1010	1500		| UR | 16V/2P2L | 3654 | 1732 | 2359 | 12784 | 3245 | 2883 | 2593 | 3023 | 3779 | 2705 | 3381 | 2425 | 3031 | QSK95-G4
+engine:QSK95G4	engStandby	3245	cummins-engines	1010	1500		| UR | 16V/2P2L | 3654 | 1732 | 2359 | 12784 | 3245 | 2883 | 2593 | 2004 | 2505 | 1603 | 2004 | 1282 | 1603 | QSK95-G4
+engine:QSK95G4	engStandby	3245	cummins-engines	1010	1500		| UR | 16V/2P2L | 3654 | 1732 | 2359 | 12784 | 3245 | 2883 | 2593 | 3023 | 3779 | 2705 | 3381 | 2425 | 3031 | QSK95-G4
+engine:QSK95G5	cyl	16V	cummins-engines	1010			| 2g TA Luft | 16V/2P2L | 3654 | 1732 | 2359 | 12784 | 3036 | 2696 | 2262 | 2824 | 3529 | 2524 | 3156 | 2106 | 2632 | QSK95-G5
+engine:QSK95G5	engPrime	2696	cummins-engines	1010	1500		| 2g TA Luft | 16V/2P2L | 3654 | 1732 | 2359 | 12784 | 3036 | 2696 | 2262 | 2824 | 3529 | 2524 | 3156 | 2106 | 2632 | QSK95-G5
+engine:QSK95G5	engStandby	3036	cummins-engines	1010	1500		| 2g TA Luft | 16V/2P2L | 3654 | 1732 | 2359 | 12784 | 3036 | 2696 | 2262 | 2824 | 3529 | 2524 | 3156 | 2106 | 2632 | QSK95-G5
+engine:QSK95G9	cyl	16V	cummins-engines	1010			| EPA Tier 2 | 16V/2P2L | 3654 | 1732 | 2359 | 12784 | 3767 | 3213 | 2955 | 3501 | 4376 | 3000 | 3751 | 2751 | 3438 | QSK95-G9
+engine:QSK95G9	engPrime	3213	cummins-engines	1010	1800		| EPA Tier 2 | 16V/2P2L | 3654 | 1732 | 2359 | 12784 | 3767 | 3213 | 2955 | 3501 | 4376 | 3000 | 3751 | 2751 | 3438 | QSK95-G9
+engine:QSK95G9	engStandby	3767	cummins-engines	1010	1800		| EPA Tier 2 | 16V/2P2L | 3654 | 1732 | 2359 | 12784 | 3767 | 3213 | 2955 | 3501 | 4376 | 3000 | 3751 | 2751 | 3438 | QSK95-G9
+engine:QSL9G2	cyl	6 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 239 | 206 | 186 | 208 | 260 | 180 | 225 | 162 | 202 | QSL9-G2
+engine:QSL9G2	engPrime	206	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 239 | 206 | 186 | 208 | 260 | 180 | 225 | 162 | 202 | QSL9-G2
+engine:QSL9G2	engStandby	239	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 239 | 206 | 186 | 208 | 260 | 180 | 225 | 162 | 202 | QSL9-G2
+engine:QSL9G3	cyl	6 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 257 | 227 | 193 | 226 | 283 | 201 | 251 | 169 | 211 | QSL9-G3
+engine:QSL9G3	cyl	6 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 297 | 262 | 223 | 256 | 320 | 226 | 283 | 189 | 237 | QSL9-G3
+engine:QSL9G3	engPrime	227	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 257 | 227 | 193 | 226 | 283 | 201 | 251 | 169 | 211 | QSL9-G3
+engine:QSL9G3	engPrime	262	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 297 | 262 | 223 | 256 | 320 | 226 | 283 | 189 | 237 | QSL9-G3
+engine:QSL9G3	engStandby	257	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 257 | 227 | 193 | 226 | 283 | 201 | 251 | 169 | 211 | QSL9-G3
+engine:QSL9G3	engStandby	297	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 297 | 262 | 223 | 256 | 320 | 226 | 283 | 189 | 237 | QSL9-G3
+engine:QSL9G4	cyl	6 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 279 | 245 | 221 | 245 | 307 | 216 | 271 | 194 | 243 | QSL9-G4
+engine:QSL9G4	cyl	6 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 321 | 282 | 255 | 279 | 348 | 250 | 313 | 219 | 274 | QSL9-G4
+engine:QSL9G4	engPrime	245	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 279 | 245 | 221 | 245 | 307 | 216 | 271 | 194 | 243 | QSL9-G4
+engine:QSL9G4	engPrime	282	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 321 | 282 | 255 | 279 | 348 | 250 | 313 | 219 | 274 | QSL9-G4
+engine:QSL9G4	engStandby	279	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 279 | 245 | 221 | 245 | 307 | 216 | 271 | 194 | 243 | QSL9-G4
+engine:QSL9G4	engStandby	321	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 321 | 282 | 255 | 279 | 348 | 250 | 313 | 219 | 274 | QSL9-G4
+engine:QSL9G5	cyl	6 inline	cummins-engines	1010			| UR | ■ | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 310 | 268 | 228 | 276 | 345 | 240 | 300 | 202 | 253 | ■ | QSL9-G5
+engine:QSL9G5	cyl	6 inline	cummins-engines	1010			| UR | ■ | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 355 | 307 | 261 | 316 | 395 | 275 | 344 | 232 | 290 | ■ | QSL9-G5
+engine:QSL9G5	engPrime	268	cummins-engines	1010	1500		| UR | ■ | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 310 | 268 | 228 | 276 | 345 | 240 | 300 | 202 | 253 | ■ | QSL9-G5
+engine:QSL9G5	engPrime	307	cummins-engines	1010	1800		| UR | ■ | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 355 | 307 | 261 | 316 | 395 | 275 | 344 | 232 | 290 | ■ | QSL9-G5
+engine:QSL9G5	engStandby	310	cummins-engines	1010	1500		| UR | ■ | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 310 | 268 | 228 | 276 | 345 | 240 | 300 | 202 | 253 | ■ | QSL9-G5
+engine:QSL9G5	engStandby	355	cummins-engines	1010	1800		| UR | ■ | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 355 | 307 | 261 | 316 | 395 | 275 | 344 | 232 | 290 | ■ | QSL9-G5
+engine:QSL9G7	cyl	6 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 300 | 271 | 227 | 266 | 332 | 241 | 302 | 200 | 250 | QSL9-G7
+engine:QSL9G7	cyl	6 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 346 | 312 | 263 | 303 | 379 | 275 | 343 | 228 | 285 | QSL9-G7
+engine:QSL9G7	engPrime	271	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 300 | 271 | 227 | 266 | 332 | 241 | 302 | 200 | 250 | QSL9-G7
+engine:QSL9G7	engPrime	312	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 346 | 312 | 263 | 303 | 379 | 275 | 343 | 228 | 285 | QSL9-G7
+engine:QSL9G7	engStandby	300	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 300 | 271 | 227 | 266 | 332 | 241 | 302 | 200 | 250 | QSL9-G7
+engine:QSL9G7	engStandby	346	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1128 | 783 | 1208 | 714 | 346 | 312 | 263 | 303 | 379 | 275 | 343 | 228 | 285 | QSL9-G7
+engine:QST30G3	cyl	12V	cummins-engines	1010			| UR | ■ | 12V/JWAC | 2026 | 1318 | 1609 | 2967 | 1007 | 910 | 731 | 922 | 1152 | 839 | 1049 | 669 | 836 | ■ | QST30-G3
+engine:QST30G3	cyl	12V	cummins-engines	1010			| UR | ■ | 12V/JWAC | 2026 | 1318 | 1609 | 2967 | 895 | 806 | 634 | 816 | 1020 | 741 | 926 | 578 | 722 | ■ | QST30-G3
+engine:QST30G3	engPrime	806	cummins-engines	1010	1500		| UR | ■ | 12V/JWAC | 2026 | 1318 | 1609 | 2967 | 895 | 806 | 634 | 816 | 1020 | 741 | 926 | 578 | 722 | ■ | QST30-G3
+engine:QST30G3	engPrime	910	cummins-engines	1010	1800		| UR | ■ | 12V/JWAC | 2026 | 1318 | 1609 | 2967 | 1007 | 910 | 731 | 922 | 1152 | 839 | 1049 | 669 | 836 | ■ | QST30-G3
+engine:QST30G3	engStandby	1007	cummins-engines	1010	1800		| UR | ■ | 12V/JWAC | 2026 | 1318 | 1609 | 2967 | 1007 | 910 | 731 | 922 | 1152 | 839 | 1049 | 669 | 836 | ■ | QST30-G3
+engine:QST30G3	engStandby	895	cummins-engines	1010	1500		| UR | ■ | 12V/JWAC | 2026 | 1318 | 1609 | 2967 | 895 | 806 | 634 | 816 | 1020 | 741 | 926 | 578 | 722 | ■ | QST30-G3
+engine:QST30G4	cyl	12V	cummins-engines	1010			| UR | ■ | 12V/A-A or 2P2L | 2026 | 1318 | 1609 | 2967 | 1112 | 1007 | 832 | 1019 | 1273 | 929 | 1162 | 763 | 954 | ■ | QST30-G4
+engine:QST30G4	cyl	12V	cummins-engines	1010			| UR | ■ | 12V/A-A or 2P2L | 2026 | 1318 | 1609 | 2967 | 970 | 880 | 683 | 883 | 1103 | 806 | 1008 | 619 | 774 | ■ | QST30-G4
+engine:QST30G4	engPrime	1007	cummins-engines	1010	1800		| UR | ■ | 12V/A-A or 2P2L | 2026 | 1318 | 1609 | 2967 | 1112 | 1007 | 832 | 1019 | 1273 | 929 | 1162 | 763 | 954 | ■ | QST30-G4
+engine:QST30G4	engPrime	880	cummins-engines	1010	1500		| UR | ■ | 12V/A-A or 2P2L | 2026 | 1318 | 1609 | 2967 | 970 | 880 | 683 | 883 | 1103 | 806 | 1008 | 619 | 774 | ■ | QST30-G4
+engine:QST30G4	engStandby	1112	cummins-engines	1010	1800		| UR | ■ | 12V/A-A or 2P2L | 2026 | 1318 | 1609 | 2967 | 1112 | 1007 | 832 | 1019 | 1273 | 929 | 1162 | 763 | 954 | ■ | QST30-G4
+engine:QST30G4	engStandby	970	cummins-engines	1010	1500		| UR | ■ | 12V/A-A or 2P2L | 2026 | 1318 | 1609 | 2967 | 970 | 880 | 683 | 883 | 1103 | 806 | 1008 | 619 | 774 | ■ | QST30-G4
+engine:QST30G5	cyl	12V	cummins-engines	1010			| EPA Tier 2 | ■ | 12V/A-A or 2P2L | 2026 | 1318 | 1609 | 2967 | 1112 | 1007 | 832 | 1002 | 1253 | 914 | 1142 | 749 | 937 | QST30-G5
+engine:QST30G5	engPrime	1007	cummins-engines	1010	1800		| EPA Tier 2 | ■ | 12V/A-A or 2P2L | 2026 | 1318 | 1609 | 2967 | 1112 | 1007 | 832 | 1002 | 1253 | 914 | 1142 | 749 | 937 | QST30-G5
+engine:QST30G5	engStandby	1112	cummins-engines	1010	1800		| EPA Tier 2 | ■ | 12V/A-A or 2P2L | 2026 | 1318 | 1609 | 2967 | 1112 | 1007 | 832 | 1002 | 1253 | 914 | 1142 | 749 | 937 | QST30-G5
+engine:QSX15G13	cyl	6 inline	cummins-engines	1010			| 2g TA Luft | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 462 | 418 | 377 | 408 | 510 | 371 | 464 | 333 | 416 | ■ | QSX15-G13
+engine:QSX15G13	cyl	6 inline	cummins-engines	1010			| 2g TA Luft | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 521 | 472 | 425 | 459 | 574 | 418 | 522 | 374 | 467 | ■ | QSX15-G13
+engine:QSX15G13	engPrime	418	cummins-engines	1010	1500		| 2g TA Luft | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 462 | 418 | 377 | 408 | 510 | 371 | 464 | 333 | 416 | ■ | QSX15-G13
+engine:QSX15G13	engPrime	472	cummins-engines	1010	1800		| 2g TA Luft | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 521 | 472 | 425 | 459 | 574 | 418 | 522 | 374 | 467 | ■ | QSX15-G13
+engine:QSX15G13	engStandby	462	cummins-engines	1010	1500		| 2g TA Luft | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 462 | 418 | 377 | 408 | 510 | 371 | 464 | 333 | 416 | ■ | QSX15-G13
+engine:QSX15G13	engStandby	521	cummins-engines	1010	1800		| 2g TA Luft | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 521 | 472 | 425 | 459 | 574 | 418 | 522 | 374 | 467 | ■ | QSX15-G13
+engine:QSX15G16	cyl	6 inline	cummins-engines	1010			| EU Stage IIIA / 1g TA Luft | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 509 | 461 | 415 | 451 | 564 | 411 | 514 | 368 | 460 | QSX15-G16
+engine:QSX15G16	engPrime	461	cummins-engines	1010	1500		| EU Stage IIIA / 1g TA Luft | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 509 | 461 | 415 | 451 | 564 | 411 | 514 | 368 | 460 | QSX15-G16
+engine:QSX15G16	engStandby	509	cummins-engines	1010	1500		| EU Stage IIIA / 1g TA Luft | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 509 | 461 | 415 | 451 | 564 | 411 | 514 | 368 | 460 | QSX15-G16
+engine:QSX15G4	cyl	6 inline	cummins-engines	1010			| UR | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 455 | 414 | 295 | 407 | 509 | 373 | 466 | 261 | 326 | ■ | QSX15-G4
+engine:QSX15G4	cyl	6 inline	cummins-engines	1010			| UR | ■ | 6 inline/A-A | 1295 | 973 | 1137 | 785 | 409 | 371 | 334 | 364 | 455 | 333 | 416 | 298 | 372 | ■ | QSX15-G4
+engine:QSX15G4	engPrime	371	cummins-engines	1010	1500		| UR | ■ | 6 inline/A-A | 1295 | 973 | 1137 | 785 | 409 | 371 | 334 | 364 | 455 | 333 | 416 | 298 | 372 | ■ | QSX15-G4
+engine:QSX15G4	engPrime	414	cummins-engines	1010	1800		| UR | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 455 | 414 | 295 | 407 | 509 | 373 | 466 | 261 | 326 | ■ | QSX15-G4
+engine:QSX15G4	engStandby	409	cummins-engines	1010	1500		| UR | ■ | 6 inline/A-A | 1295 | 973 | 1137 | 785 | 409 | 371 | 334 | 364 | 455 | 333 | 416 | 298 | 372 | ■ | QSX15-G4
+engine:QSX15G4	engStandby	455	cummins-engines	1010	1800		| UR | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 455 | 414 | 295 | 407 | 509 | 373 | 466 | 261 | 326 | ■ | QSX15-G4
+engine:QSX15G6	cyl	6 inline	cummins-engines	1010			| UR | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 407 | 366 | 257 | 364 | 455 | 330 | 412 | 228 | 285 | ■ | QSX15-G6
+engine:QSX15G6	cyl	6 inline	cummins-engines	1010			| UR | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 455 | 414 | 295 | 407 | 509 | 373 | 466 | 261 | 326 | ■ | QSX15-G6
+engine:QSX15G6	engPrime	366	cummins-engines	1010	1500		| UR | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 407 | 366 | 257 | 364 | 455 | 330 | 412 | 228 | 285 | ■ | QSX15-G6
+engine:QSX15G6	engPrime	414	cummins-engines	1010	1800		| UR | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 455 | 414 | 295 | 407 | 509 | 373 | 466 | 261 | 326 | ■ | QSX15-G6
+engine:QSX15G6	engStandby	407	cummins-engines	1010	1500		| UR | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 407 | 366 | 257 | 364 | 455 | 330 | 412 | 228 | 285 | ■ | QSX15-G6
+engine:QSX15G6	engStandby	455	cummins-engines	1010	1800		| UR | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 455 | 414 | 295 | 407 | 509 | 373 | 466 | 261 | 326 | ■ | QSX15-G6
+engine:QSX15G7	cyl	6 inline	cummins-engines	1010			| UR² | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 511 | 463 | 325 | 456 | 570 | 416 | 520 | 286 | 358 | QSX15-G7
+engine:QSX15G7	engPrime	463	cummins-engines	1010	1800		| UR² | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 511 | 463 | 325 | 456 | 570 | 416 | 520 | 286 | 358 | QSX15-G7
+engine:QSX15G7	engStandby	511	cummins-engines	1010	1800		| UR² | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 511 | 463 | 325 | 456 | 570 | 416 | 520 | 286 | 358 | QSX15-G7
+engine:QSX15G8	cyl	6 inline	cummins-engines	1010			| UR² | ■ | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 500 | 444 | 317 | 449 | 561 | 401 | 501 | 282 | 352 | ■ | QSX15-G8
+engine:QSX15G8	engPrime	444	cummins-engines	1010	1500		| UR² | ■ | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 500 | 444 | 317 | 449 | 561 | 401 | 501 | 282 | 352 | ■ | QSX15-G8
+engine:QSX15G8	engStandby	500	cummins-engines	1010	1500		| UR² | ■ | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 500 | 444 | 317 | 449 | 561 | 401 | 501 | 282 | 352 | ■ | QSX15-G8
+engine:QSX15G9	cyl	6 inline	cummins-engines	1010			| EPA Tier 2 | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 563 | 507 | 354 | 500 | 625 | 453 | 566 | 308 | 385 | QSX15-G9
+engine:QSX15G9	engPrime	507	cummins-engines	1010	1800		| EPA Tier 2 | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 563 | 507 | 354 | 500 | 625 | 453 | 566 | 308 | 385 | QSX15-G9
+engine:QSX15G9	engStandby	563	cummins-engines	1010	1800		| EPA Tier 2 | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 563 | 507 | 354 | 500 | 625 | 453 | 566 | 308 | 385 | QSX15-G9
+engine:QSZ13G10	cyl	6 inline	cummins-engines	1010			| UR | ■ | 6 inline/A-A | 2437 | 1255 | 1841 | 1530 | 509 | 463 | 412 | 454 | 568 | 416 | 520 | 369 | 461 | QSZ13-G10
+engine:QSZ13G10	cyl	6 inline	cummins-engines	1010			| UR² | ■ | 6 inline/A-A | 1379 | 1051 | 1279 | 1245 | 469 | 410 | 369 | 416 | 520 | 365 | 456 | 327 | 408 | ■ | QSZ13-G10
+engine:QSZ13G5	cyl	6 inline	cummins-engines	1010			| UR² | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 459 | 414 | 291 | 411 | 514 | 373 | 466 | 258 | 323 | ■ | QSZ13-G5
+engine:QSZ13G5	cyl	6 inline	cummins-engines	1010			| UR² | ■ | 6 inline/A-A | 1379 | 1051 | 1279 | 1245 | 500 | 450 | 412 | 446 | 558 | 404 | 505 | 368 | 460 | ■ | QSZ13-G5
+engine:QSZ13G5	engPrime	414	cummins-engines	1010	1500		| UR² | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 459 | 414 | 291 | 411 | 514 | 373 | 466 | 258 | 323 | ■ | QSZ13-G5
+engine:QSZ13G5	engPrime	450	cummins-engines	1010	1800		| UR² | ■ | 6 inline/A-A | 1379 | 1051 | 1279 | 1245 | 500 | 450 | 412 | 446 | 558 | 404 | 505 | 368 | 460 | ■ | QSZ13-G5
+engine:QSZ13G5	engStandby	459	cummins-engines	1010	1500		| UR² | 6 inline/A-A | 1550 | 1143 | 1256 | 1436 | 459 | 414 | 291 | 411 | 514 | 373 | 466 | 258 | 323 | ■ | QSZ13-G5
+engine:QSZ13G5	engStandby	500	cummins-engines	1010	1800		| UR² | ■ | 6 inline/A-A | 1379 | 1051 | 1279 | 1245 | 500 | 450 | 412 | 446 | 558 | 404 | 505 | 368 | 460 | ■ | QSZ13-G5
+engine:QSZ13G6	cyl	6 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1379 | 1279 | 1279 | 1245 | 374 | 328 | 295 | 331 | 414 | 291 | 364 | 260 | 325 | QSZ13-G6
+engine:QSZ13G6	cyl	6 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | ■ | 6 inline/A-A | 1379 | 1051 | 1279 | 1245 | 410 | 360 | 323 | 359 | 448 | 315 | 394 | 281 | 351 | ■ | QSZ13-G6
+engine:QSZ13G6	engPrime	328	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1379 | 1279 | 1279 | 1245 | 374 | 328 | 295 | 331 | 414 | 291 | 364 | 260 | 325 | QSZ13-G6
+engine:QSZ13G6	engPrime	360	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | ■ | 6 inline/A-A | 1379 | 1051 | 1279 | 1245 | 410 | 360 | 323 | 359 | 448 | 315 | 394 | 281 | 351 | ■ | QSZ13-G6
+engine:QSZ13G6	engStandby	374	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1379 | 1279 | 1279 | 1245 | 374 | 328 | 295 | 331 | 414 | 291 | 364 | 260 | 325 | QSZ13-G6
+engine:QSZ13G6	engStandby	410	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | ■ | 6 inline/A-A | 1379 | 1051 | 1279 | 1245 | 410 | 360 | 323 | 359 | 448 | 315 | 394 | 281 | 351 | ■ | QSZ13-G6
+engine:QSZ13G7	cyl	6 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1379 | 1051 | 1279 | 1245 | 419 | 366 | 330 | 371 | 464 | 325 | 407 | 292 | 364 | QSZ13-G7
+engine:QSZ13G7	cyl	6 inline	cummins-engines	1010			| EPA Tier 3 / EU Stage IIIA | ■ | 6 inline/A-A | 1379 | 1051 | 1279 | 1245 | 467 | 409 | 367 | 406 | 507 | 360 | 450 | 316 | 395 | ■ | QSZ13-G7
+engine:QSZ13G7	engPrime	366	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1379 | 1051 | 1279 | 1245 | 419 | 366 | 330 | 371 | 464 | 325 | 407 | 292 | 364 | QSZ13-G7
+engine:QSZ13G7	engPrime	409	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | ■ | 6 inline/A-A | 1379 | 1051 | 1279 | 1245 | 467 | 409 | 367 | 406 | 507 | 360 | 450 | 316 | 395 | ■ | QSZ13-G7
+engine:QSZ13G7	engStandby	419	cummins-engines	1010	1500		| EPA Tier 3 / EU Stage IIIA | 6 inline/A-A | 1379 | 1051 | 1279 | 1245 | 419 | 366 | 330 | 371 | 464 | 325 | 407 | 292 | 364 | QSZ13-G7
+engine:QSZ13G7	engStandby	467	cummins-engines	1010	1800		| EPA Tier 3 / EU Stage IIIA | ■ | 6 inline/A-A | 1379 | 1051 | 1279 | 1245 | 467 | 409 | 367 | 406 | 507 | 360 | 450 | 316 | 395 | ■ | QSZ13-G7
+engine:S8000AM1	cyl	3L	fpt-industrial	1001			| S8000AM1 | 3L/NA | M | 2,9 | N | UR | 31 | 27 | 34 | 28 | 25 | 31 | 34 | 30 | 37 | 31 | 27 | 34 | 88%
+engine:S8000AM1	disp	2,9	fpt-industrial	1001			| S8000AM1 | 3L/NA | M | 2,9 | N | UR | 31 | 27 | 34 | 28 | 25 | 31 | 34 | 30 | 37 | 31 | 27 | 34 | 88%
+engine:S8000AM1	engPrime	28	fpt-industrial	1001	1500		| S8000AM1 | 3L/NA | M | 2,9 | N | UR | 31 | 27 | 34 | 28 | 25 | 31 | 34 | 30 | 37 | 31 | 27 | 34 | 88%
+engine:S8000AM1	engPrime	31	fpt-industrial	1001	1800		| S8000AM1 | 3L/NA | M | 2,9 | N | UR | 31 | 27 | 34 | 28 | 25 | 31 | 34 | 30 | 37 | 31 | 27 | 34 | 88%
+engine:S8000AM1	engStandby	31	fpt-industrial	1001	1500		| S8000AM1 | 3L/NA | M | 2,9 | N | UR | 31 | 27 | 34 | 28 | 25 | 31 | 34 | 30 | 37 | 31 | 27 | 34 | 88%
+engine:S8000AM1	engStandby	34	fpt-industrial	1001	1800		| S8000AM1 | 3L/NA | M | 2,9 | N | UR | 31 | 27 | 34 | 28 | 25 | 31 | 34 | 30 | 37 | 31 | 27 | 34 | 88%
+engine:TAD1381VE	disp	12.8 litres	volvo-penta	114			| Displacement litres | 12.8 litres | 12.8 litres | 12.8 litres | 12.8 litres | 12.8 litres
+engine:TAD1382VE	disp	12.8 litres	volvo-penta	114			| Displacement litres | 12.8 litres | 12.8 litres | 12.8 litres | 12.8 litres | 12.8 litres
+engine:TAD1383VE	disp	12.8 litres	volvo-penta	114			| Displacement litres | 12.8 litres | 12.8 litres | 12.8 litres | 12.8 litres | 12.8 litres
+engine:TAD1384VE	disp	12.8 litres	volvo-penta	114			| Displacement litres | 12.8 litres | 12.8 litres | 12.8 litres | 12.8 litres | 12.8 litres
+engine:TAD1385VE	disp	12.8 litres	volvo-penta	114			| Displacement litres | 12.8 litres | 12.8 litres | 12.8 litres | 12.8 litres | 12.8 litres
+engine:TAD880VE	disp	7.7 litres	volvo-penta	115			| Displacement litres | 7.7 litres | 7.7 litres | 7.7 litres | 7.7 litres | 7.7 litres
+engine:TAD881VE	disp	7.7 litres	volvo-penta	115			| Displacement litres | 7.7 litres | 7.7 litres | 7.7 litres | 7.7 litres | 7.7 litres
+engine:TAD882VE	disp	7.7 litres	volvo-penta	115			| Displacement litres | 7.7 litres | 7.7 litres | 7.7 litres | 7.7 litres | 7.7 litres
+engine:TAD883VE	disp	7.7 litres	volvo-penta	115			| Displacement litres | 7.7 litres | 7.7 litres | 7.7 litres | 7.7 litres | 7.7 litres
+engine:VTA28G5	cyl	12V	cummins-engines	1010			| UR | ■ | 12V/JWAC | 1785 | 1330 | 1692 | 2900 | 612 | 560 | 492 | 560 | 700 | 517 | 646 | 453 | 566 | ■ | VTA28-G5*
+engine:VTA28G5	cyl	12V	cummins-engines	1010			| UR | ■ | 12V/JWAC | 1785 | 1330 | 1692 | 2900 | 671 | 608 | 504 | 600 | 750 | 547 | 683 | 449 | 561 | ■ | VTA28-G5*
+engine:VTA28G5	engPrime	560	cummins-engines	1010	1500		| UR | ■ | 12V/JWAC | 1785 | 1330 | 1692 | 2900 | 612 | 560 | 492 | 560 | 700 | 517 | 646 | 453 | 566 | ■ | VTA28-G5*
+engine:VTA28G5	engPrime	608	cummins-engines	1010	1800		| UR | ■ | 12V/JWAC | 1785 | 1330 | 1692 | 2900 | 671 | 608 | 504 | 600 | 750 | 547 | 683 | 449 | 561 | ■ | VTA28-G5*
+engine:VTA28G5	engStandby	612	cummins-engines	1010	1500		| UR | ■ | 12V/JWAC | 1785 | 1330 | 1692 | 2900 | 612 | 560 | 492 | 560 | 700 | 517 | 646 | 453 | 566 | ■ | VTA28-G5*
+engine:VTA28G5	engStandby	671	cummins-engines	1010	1800		| UR | ■ | 12V/JWAC | 1785 | 1330 | 1692 | 2900 | 671 | 608 | 504 | 600 | 750 | 547 | 683 | 449 | 561 | ■ | VTA28-G5*
+engine:X25G2	cyl	3 inline	cummins-engines	1010			| UR | ■ | 3 inline/JW | 1125 | 780 | 1000 | 325 | 27 | 24 | 19 | 22 | 28 | 20 | 26 | 16 | 20 | X2.5-G2
+engine:X25G2	engPrime	24	cummins-engines	1010	1500		| UR | ■ | 3 inline/JW | 1125 | 780 | 1000 | 325 | 27 | 24 | 19 | 22 | 28 | 20 | 26 | 16 | 20 | X2.5-G2
+engine:X25G2	engStandby	27	cummins-engines	1010	1500		| UR | ■ | 3 inline/JW | 1125 | 780 | 1000 | 325 | 27 | 24 | 19 | 22 | 28 | 20 | 26 | 16 | 20 | X2.5-G2
+engine:X33G1	cyl	4 inline	cummins-engines	1010			| UR | ■ | 4 inline/JW | 1190 | 780 | 1050 | 440 | 36 | 32 | 25 | 31 | 38 | 28 | 35 | 21 | 27 | X3.3-G1
+engine:X33G1	engPrime	32	cummins-engines	1010	1500		| UR | ■ | 4 inline/JW | 1190 | 780 | 1050 | 440 | 36 | 32 | 25 | 31 | 38 | 28 | 35 | 21 | 27 | X3.3-G1
+engine:X33G1	engStandby	36	cummins-engines	1010	1500		| UR | ■ | 4 inline/JW | 1190 | 780 | 1050 | 440 | 36 | 32 | 25 | 31 | 38 | 28 | 35 | 21 | 27 | X3.3-G1
