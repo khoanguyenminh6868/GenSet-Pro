@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 06095eca-d5c4-4f42-83aa-ebb5625cbc0d
-  modified: 2026-12-08T00:28:26.270Z
+  modified: 2026-12-15T07:52:50.661Z
 ---
 
 Tách từ [[chuan-hoa-datasheet]] ngày 07/12/2026. Nguyên văn đầy đủ: `genbid-work\dieu-phoi\nghiem-thu\quyet-dinh-khoa-goc-2026-12-07.md`.
@@ -42,3 +42,4 @@ Tách từ [[chuan-hoa-datasheet]] ngày 07/12/2026. Nguyên văn đầy đủ: 
 - Manual ComAp (14/12/2026): robots.txt comap-control.com cấm mọi robot với đúng 14 mã tệp manual → Claude không tải / không mở bằng công cụ nào, kể cả trình duyệt của Khoa; Khoa tự bấm link, chép vào `genbid-work\bdk-datasheets\comap\manual\`. Khoa 14/12: repo công khai chỉ nhận KẾT LUẬN ComAp bằng lời mình + tên manual + trang, câu nguyên văn giữ ở máy (`trich-manual\`); cần dongle = cần xác nhận; cần mô-đun không tự đạt; chạm đất tuỳ đấu dây = đạt kèm ghi chú; HSMT ghi "InteliLite AMF25 / AMF20" không rõ đời = cần xác nhận đời.
 
 - Khe cắm mô-đun ComAp (Khoa 15/12/2026): phần cần thêm mô-đun mà bộ đã hết khe theo manual → "không đạt" (ghi số khe + trang manual). Chưa có manual mà datasheet ghi số khe thì áp theo datasheet (InteliNano AMF5 n1021: 1 khe); tên mô-đun khác nhau (CM-4G-GPS / CM2-4G-GPS) không gộp, giữ "cần xác nhận".
+- Bộ "thấp nhất đủ" hoà hẳn (cùng hãng, cùng số đạt, cùng bậc; vd. AMF25 ↔ MRS16, APM303 ↔ APM403) — Khoa 15/12/2026: KHÔNG thêm luật phá hoà (kể cả ưu tiên AMF), giữ bộ chọn như cũ; bộ hoà còn lại đã hiện ở dòng "Phương án khác đạt tương đương" có sẵn (`ctlAlternatives`), không làm thêm chữ mới. Thiết bị không phải BĐK tổ máy (InteliDrive, InteliMains, DSE8003, DSE8660…, `ctlDeviceOf`) không bao giờ được chọn.
