@@ -309,6 +309,26 @@
         "| Model | YCTH281070-G31 (YC6TH1070-D31) | YCTH281220-G31 (YC6TH1220-D31) | YCTH281320-G31 (YC6TH1320-D31) | YCTH281070-G33 (YC6TH1070-D33) | YCTH281220-G33 (YC6TH1220-D33) | YCTH281350-G33 (YC6TH1350-D33)"
       ],
       "file": "sources/yuchai/1012.md"
+    },
+    {
+      "n": 1013,
+      "url": "https://www.yuchaiglobal.com/product/ycv2-5-ycdv25/",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| Model | YCV2.5T30-G30 | YCV2.5T35-G30 | YCV2.5T45-G30 | YCV2.5T55-G30 | YCV2.5T75-G30 | YCV2.5N35-G20 | YCV2.5T45-G20 | YCV2.5T55-G20 | YCV2.5N35-G21 | YCV2.5T45-G21 | YCV2.5T55-G21"
+      ],
+      "file": "sources/yuchai/1013.md"
+    },
+    {
+      "n": 1014,
+      "url": "https://www.yuchaiglobal.com/product/yca08/",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| Model | YCA08350-G30"
+      ],
+      "file": "sources/yuchai/1014.md"
     }
   ],
   "confidence": "high",
@@ -612,6 +632,46 @@
         "| ESP(kWe) | 710 | 800 | 900 | 710 | 800 | 900",
         "| COP(kWe) | / | / | 652 | / | / | /",
         "| DCP(kWe) | 650 | 730 | 800 | 650 | 730 | 800"
+      ]
+    },
+    {
+      "n": 1013,
+      "title": "YCV2.5 (YCDV25) - Guangxi Yuchai Machinery Co., Ltd.",
+      "header": [
+        "| Model | YCV2.5T30-G30 | YCV2.5T35-G30 | YCV2.5T45-G30 | YCV2.5T55-G30 | YCV2.5T75-G30 | YCV2.5N35-G20 | YCV2.5T45-G20 | YCV2.5T55-G20 | YCV2.5N35-G21 | YCV2.5T45-G21 | YCV2.5T55-G21",
+        "| (YCDV254FHZ-25) | (YCDV254FHZ-35) | (YCDV254FHZ-40) | (YCDV254FHZ-50) | (YCD4V33H6-75) | (YC4V35-D20) | (YC4V45Z-D20) | (YC4V55Z-D20) | (YC4V35-D21) | (YC4V45Z-D21) | (YC4V55Z-D21)"
+      ],
+      "rows": [
+        "| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100",
+        "| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5",
+        "| Number of valves per cylinder | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2",
+        "| Aspiration | T | T | T | T | TAA | NA | T | T | NA | T | T",
+        "| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800",
+        "| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800",
+        "| Fuel System | EUP | EUP | EUP | EUP | EUP | Mechanical pump | Mechanical pump | Mechanical pump | Mechanical pump | Mechanical pump | Mechanical pump"
+      ]
+    },
+    {
+      "n": 1014,
+      "title": "YCA08 - Guangxi Yuchai Machinery Co., Ltd.",
+      "header": [
+        "| Model | YCA08350-G30",
+        "| (YCA08350-D30)"
+      ],
+      "rows": [
+        "| Cylinder quantity - bore/stroke (mm) | 6-110×132",
+        "| Displacement (L) | 7.53",
+        "| Number of valves per cylinder | 4",
+        "| Aspiration | TAA",
+        "| PRP/Speed(kW/rpm) | 235/1500",
+        "| ESP/Speed(kW/rpm) | 259/1500",
+        "| COP/Speed(kW/rpm) | /",
+        "| DCP/Speed(kW/rpm) | /",
+        "| Fuel System | HPCR",
+        "| Generator | PRP(kWe) | 200",
+        "| ESP(kWe) | 220",
+        "| COP(kWe) | /",
+        "| DCP(kWe) | /"
       ]
     }
   ]

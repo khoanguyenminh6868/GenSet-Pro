@@ -296,11 +296,29 @@
   const exactOff = (cs, exact) => cs.length > 0 && cs.every((x) => x !== exact);
   // Tỉ số nén HSMT ghi trơ (Khoa 21/11/2026): loại chỉ khi MỌI số nguồn ghi là MỘT số đến độ làm tròn (roundCompat) và số đó khác
   // số HSMT; có số không đọc được (null) hoặc các số mâu thuẫn → giữ dòng.
-  function comprOffOf(xs, exact) {
+  // `split` (sheetKeep): số của tờ hãng đúng mã trái số của chính NCC của dòng → bỏ phép "các số mâu thuẫn thì giữ": loại khi
+  // không số nào (tờ, chính NCC) khớp số HSMT.
+  function comprOffOf(xs, exact, split = false) {
     if (!xs.length || xs.some((v) => v == null)) return false;
     const vals = [...new Set(xs)];
-    if (vals.some((a) => vals.some((b) => !roundCompat(a, b)))) return false;
+    if (!split && vals.some((a) => vals.some((b) => !roundCompat(a, b)))) return false;
     return !vals.some((v) => roundCompat(v, exact));
+  }
+  // Tờ hãng đúng mã thắng số NCC khác ở bước chọn ứng viên (tỉ số nén, dung tích; Khoa 14/12/2026 cho Perkins, luật chung "đúng
+  // một tờ hãng đúng mã thì theo tờ hãng, trừ khi nguồn khác là NCC của chính dòng" như makerSheetChecks; soát #1696: 1104D-44TG2
+  // tờ 18,2 ↔ hai NCC 19,3 từng mở oan dòng ở gói 16 / 17 / 17,3:1). `all` = [fact, số | BLOCK | null]; `isSheet([f, x])` = phiếu
+  // của tờ hãng đúng mã; `own(f)` = phiếu của NCC của chính dòng. Áp khi có phiếu tờ và MỌI số tờ là một số đến độ làm tròn
+  // (roundCompat): bỏ mọi phiếu của NCC KHÁC không khớp số tờ đến độ làm tròn (kể cả null / BLOCK); phiếu khớp tờ đến độ làm tròn
+  // (4,41 ↔ 4,4) và phiếu của chính NCC giữ, so như cũ. → { all, split, dropped } (`split`: chính NCC ghi số khác tờ → người gọi
+  // chấm "tờ HOẶC số của chính dòng khớp HSMT": tỉ số nén bỏ phép "mâu thuẫn → giữ" (comprOffOf `split`); dung tích số đông vẫn
+  // quyết trước, không có số đông thì lowOf / overOf "mọi số còn lại") | null khi không áp (không tờ; nhiều tờ khác số: giữ cách cũ).
+  function sheetKeep(all, isSheet, own) {
+    const sv = all.filter((v) => isSheet(v)).map(([, x]) => x);
+    if (!sv.length || sv.some((x) => typeof x !== "number" || !Number.isFinite(x))) return null;
+    if (sv.some((a) => sv.some((b) => !roundCompat(a, b)))) return null;
+    const same = (x) => typeof x === "number" && sv.some((v) => roundCompat(x, v));
+    const kept = all.filter(([f, x]) => same(x) || own(f));
+    return { all: kept, split: kept.some(([, x]) => typeof x === "number" && !same(x)), dropped: all.length - kept.length };
   }
   // Tỉ số nén theo MỌI dạng yêu cầu (Khoa 13/12/2026: "nếu không thỏa yêu cầu tỉ số nén phải đánh là không đạt"), bước chấm của
   // Gợi ý cấu hình. `req` = { kind: "exact", x } | { kind: "min", lo, strict } | { kind: "max", hi, strict } | { kind: "band", lo, hi }
@@ -980,6 +998,8 @@
   const api = { GROUPS, FIG_GROUPS, figOf, makerSplit, makerSplitOld, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, windingMeets, CTL_SECTIONS, CTL_FIELDS, PROT_CANON, PROT_SIDE, PROT_SUBS, IO_KINDS, protCanonOf, protCanonAll, ctlOf, groupOf,
     READERS, WEB_READERS, STAMP_ID, stampCheck,
     BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, comprFit, comprVerdictOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
+  // perkins-87-sua: dòng riêng (không sửa dòng `api`).
+  Object.assign(api, { sheetKeep });
   // to-may-bdk: dòng riêng (không sửa dòng `api`, nhánh khác cũng sửa dòng đó).
   Object.assign(api, { GENERATION, ctlDocsOf, ctlDocCandidates, ctlAlias, CTL_MANY_GEN, ctlManyGen });
   root.GenbidSpecStd = api;

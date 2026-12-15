@@ -5528,7 +5528,10 @@ function catEngSplit(g, mk) {
   const nccItems = items(sp.ncc), ids = new Set(nccItems.filter((it) => it.origin !== "one-source").flatMap((it) => it.ids || []));
   // Có điều kiện: `lines` mỗi bộ một dòng (tach-dieu-kien, cả khi một bộ), ngoặc chỉ còn "số của hãng …" (`note` rỗng).
   const mkNote = (v) => { const ls = (v.conds || []).map((c) => c.label).filter(Boolean), lines = catCondLines(ls); return lines ? { note: "", lines } : { note: ls.length ? `điều kiện: ${ls.join(", ")}` : "" }; };
-  const mkVals = mg ? [...mg.values.map((v) => ({ label: v.label, ...mkNote(v) })),
+  // Công suất: cùng số hãng ghi "kWm" / "kW net" cùng mức → một ô (gop-nhan-dong-co, GenbidToMay.mkPowerMerge; chữ từng tờ ở ghi chú
+  // một dòng); ô không gộp in điều kiện bằng `mkNote` như mọi ô khác (Khoa 15/12/2026).
+  const TM = window.GenbidToMay, merge = g.sname === "power" && TM?.mkPowerMerge;
+  const mkVals = mg ? [...(merge ? TM.mkPowerMerge(mg.values, sp.mk, mkNote) : mg.values.map((v) => ({ label: v.label, ...mkNote(v) }))),
     ...(mg.layouts || []).map((l) => ({ label: `Bố trí xi lanh: ${l.vi}`, note: "" }))] : [];
   const nv = ng ? ng.values.map((v) => ({ ...v, value: v.label })) : [];
   return { mk: mkVals, maker: catMkName(items(sp.mk).flatMap((it) => it.ids || [])), nccHtml: ng ? catStdGroupHtml({ ...g, std: ng, values: nv }) : "", n: nv.length, ids, one: nv.filter((v) => v.oneSource).length };
