@@ -61,7 +61,9 @@ export function noExt(list) {
     if (!it || !Array.isArray(it.ext) || !it.ext.length) { out.push(it); continue; }
     const drop = new Set(it.ext), ids = (it.ids || []).filter((id) => !drop.has(id));
     if (!ids.length) continue;
-    const { ext, ...rest } = it;
+    const { ext, extMaker, ...rest } = it;
+    // Cờ `maker` chỉ nhờ id `ext` (extMaker, spec-standard.mjs markMaker) bỏ theo id đó.
+    if (extMaker) delete rest.maker;
     out.push({ ...rest, ids, suppliers: ids.length });
   }
   return out;

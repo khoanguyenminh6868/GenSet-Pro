@@ -81,12 +81,14 @@ test("tờ long-gen / uleengen / mecca: tên tổ máy = tên in trên tờ, s�
   assert.equal(mc.model, "LR4M3L-D"); assert.equal(mc.other, "MC80");
   assert.ok(!mc.specs.some((s) => s.key === "compr")); // "17:01" không đúng dạng tỉ số nén
   const uc = recsOf("uleengen").filter((o) => o.genset === "UC100GFS");
-  assert.deepEqual(uc.map((o) => `${o.kind} ${o.model} ${o.makes.map((m) => m.name).join("")}`), ["engine 6BT5.9-G2 Cummins", "alternator 274C "]);
-  // "Stamford technology alternator …" (một dòng, hay "| STAMFORD" + "| TECHNOLOGY ALTERNATOR/ | 274C" hai dòng như UC100GFS):
-  // không phải hãng Stamford, không gán hãng (soát #1626, 13/12/2026)
-  assert.deepEqual(uc.find((o) => o.kind === "alternator").makes, []);
-  const uy = recsOf("uleengen").find((o) => o.genset === "UY200GFS" && o.kind === "alternator");
-  assert.equal(uy.model, "274K"); assert.deepEqual(uy.makes, []);
+  // "Stamford technology alternator …" (một dòng, hay "| STAMFORD" + "| TECHNOLOGY ALTERNATOR/ | 274C" hai dòng như UC100GFS) không
+  // phải hãng Stamford (soát #1626); mã khung trơn không hãng ("274C", "184G", "274K") KHÔNG dựng bản ghi đầu phát (sua-ncc-1512 mục 3,
+  // Khoa duyệt 15/12/2026). Bản ghi động cơ giữ, `other` trống. Leroy Somer TAL-A42-G (n1006, có hãng) vẫn dựng.
+  assert.deepEqual(uc.map((o) => `${o.kind} ${o.model} ${o.makes.map((m) => m.name).join("")}`), ["engine 6BT5.9-G2 Cummins"]);
+  assert.equal(uc[0].other, null);
+  const ua = recsOf("uleengen").filter((o) => o.kind === "alternator");
+  assert.deepEqual(ua.map((o) => `${o.genset} ${o.model} ${o.makes.map((m) => m.name).join("")}`), ["UD50GFS TAL-A42-G Leroy-Somer"]);
+  for (const g of ["UC100GFS", "UP100GFS", "UY30GFS", "UY200GFS"]) assert.ok(recsOf("uleengen").some((o) => o.genset === g && o.kind === "engine" && o.other === null), g);
   // Ô nén "17.5:1" của n1007 (YC6MK350L-D20) trái 16.8:1 của 5 NCC khác: bỏ theo `drop`; dòng vẫn trong rows. JE493DB-03 18.2:1 giữ.
   const ye = recsOf("uleengen").find((o) => o.genset === "UY200GFS" && o.kind === "engine");
   assert.equal(ye.model, "YC6MK350L-D20"); assert.ok(!ye.specs.some((s) => s.key === "compr"));
