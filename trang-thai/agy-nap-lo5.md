@@ -1,0 +1,26 @@
+# agy-nap-lo5: nạp tờ agy lô 5 (phần đã đọc), CHƯA BẮT ĐẦU
+
+Bàn giao 15/12/2026. Phiên agy-nap-c không làm việc này vì context đã quá 45 %. Cần mở phiên mới.
+
+## Đang ở đâu
+- Chưa có worktree, nhánh hay PR nào. Chưa nạp gì.
+- Dữ liệu ở `C:\Projects\GenSet Pro\genbid-work\agy\datasheet-lo5\`:
+  - `ket-qua-agy.tsv`: 1.390 dòng, các cột `type model URL local_file source_kind page_title verbatim_sentence notes`.
+    261 dòng có `local_file`: dong-co 217, dau-phat 42, bdk 2. Theo `source_kind`: maker 145, "name variant" 95, licensed distributor 21.
+  - `PROGRESS.txt`: tiến độ agy. Dòng `[ ]` hoặc ghi "not found" thì không nạp. agy đã DỪNG vì Gemini hết hạn mức, KHÔNG chạy lại.
+  - `TASK.md`: brief đã giao cho agy.
+  - `DE-RIENG-perkins-fawde.txt` và `nghiem-thu/agy-lo5-perkins-fawde-de-rieng.tsv`: nhóm Perkins / FAWDE để riêng, giữ quyết định cũ.
+- Tệp tải về nằm ở `genbid-work\datasheet-hang\<type>\<model>\`.
+
+## Cần đọc trước khi làm
+- `suppliers/CLAUDE.md`, mục "Tờ chính hãng agy tìm được": bẫy (1)–(14) của phần B / C. Chú ý (9) `MAKER_LISTS` là object, (10) `catalog: false`, (11) số nguồn, (12) mức không đọc làm prime, (14) `add` của `modelFacts` có tính rpm.
+- Báo cáo phần B / C: `nghiem-thu/agy-nap-bc.md`, `nghiem-thu/agy-nap-c.md` (cách đo, script tạm).
+- 95 dòng "name variant": agy tìm thấy tờ của TÊN KHÁC với model. Phải soát từng dòng có đúng cùng mã không; không chắc thì đưa vào câu hỏi, không nạp.
+
+## Cách làm (như phần B / C)
+1. Tạo worktree `wt-agy-lo5` từ `origin/main` mới nhất. PR nháp base `main`, chia nhiều PR nếu lớn. Không merge, không commit PDF / ảnh.
+2. Kiểm: verify 0 lỗi, `quality --check`, spec-diff, modelFacts và bản chuẩn trước / sau (soát mọi fact thêm), test. Top 30: ghi "cần đo trên cloud".
+3. Báo cáo: `nghiem-thu/agy-nap-lo5.md` + `.tsv`, `trang-thai/agy-nap-lo5.md`, `cau-hoi/agy-nap-lo5.md`, rồi chạy `Sync-DieuPhoi.ps1`.
+
+## Lưu ý máy
+Lúc 18:10 ngày 15/12 có 4 tiến trình Sync-DieuPhoi theo lịch bị treo (khởi chạy 17:13, 17:28, 17:43, 17:57; hai cái đang ở wermgr). Kiểm chúng trước khi chạy Sync.
