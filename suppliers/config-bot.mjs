@@ -1800,7 +1800,23 @@ const VOLT_OTHER = /(?<![\d.,])\d{1,3}(?:[,.]\d+)?\s*(?:kV)?\s*\/\s*0[,.]4\s*kV|
 // Thiết bị đóng cắt: danh sách riêng, KHÔNG dùng SWITCHGEAR_LINE (chữ "CB" trơn ở đó là cột "CB" = cơ bản của bảng tiêu chí HSMT:
 // "4 Cấp điện áp 220/380 V - 230/400 V CB Kiểm tra tài liệu của hãng" là dòng của tổ máy, IB2300134577), cũng không tên hãng thiết bị.
 const VOLT_SWITCH = /(?<![\p{L}\d])(?:M?CCB|ACB|MCB|RCCB|RCBO|ELCB)(?![\p{L}\d])|aptomat|[áa]t\s*t[ôo]\s*m[áa]t|c[ầa]u\s*dao|m[áa]y\s*c[ắa]t|contactor|c[ôo]ng\s*t[ắa]c|c[ầa]u\s*ch[ìi]|c[ầa]u\s*đ[ấa]u|circuit\s*breaker|switchgear/iu;
+// Điện áp CÁP dạng Uo/U (tau-va-dien-ap-cap PR B, Khoa duyệt 15/12/2026, cau-hoi/sua-nho-1512-3.md C1): "0,6/1 kV", "0.6/1kV",
+// "0,6/1 (1,2) kV", "0,45/0,75 kV", "3,6/6 kV", "6/10(12) kV", "8,7/15 kV", "12/20(24) kV", "12,7/22(24) kV", "18/30 kV", "20/35 kV" —
+// cấp cách điện của cáp, không là điện áp tổ máy (voltsIn đọc "0,6/1kV" thành 600 / 1000 → một hệ 1.000 V; IB2300238745,
+// IB2500143055: dòng "Điện áp định mức 0,6/1kV" của bảng cáp đứng riêng, không chữ "cáp"). Chỉ các cặp chuẩn của cáp (IEC 60502 /
+// TCVN 5935), không mọi cặp lệch √3: "6,35/11 kV" có thể là hệ của chính tổ máy.
+const VOLT_CABLE = /(?<![\d.,])(?:0[,.]6\s*\/\s*1(?:[,.]0+)?|0[,.]45\s*\/\s*0[,.]75|1[,.]8\s*\/\s*3(?:[,.]0+)?|3[,.]6\s*\/\s*6(?:[,.]0+)?|6\s*\/\s*10|8[,.]7\s*\/\s*15|12\s*\/\s*20|12[,.]7\s*\/\s*2[02]|18\s*\/\s*30|20\s*\/\s*35)\s*(?:\(\s*\d{1,2}(?:[,.]\d+)?\s*(?:kV)?\s*\)\s*)?kV(?!a)/i;
+// Dải "a kV – b kV" của thiết bị trung thế ("Điện áp làm việc 3kV-40.5kV" của bộ cảnh báo đầu cáp, IB2400095756 / IB2400129388; "6-35kV",
+// "3 ÷ 35kV", "từ 1kV đến 30kV"): một dải rộng các cấp lưới, không là điện áp một tổ máy. Cận trên > 1,2 × cận dưới, để "6,3–6,6 kV"
+// (hai mức gần nhau của cùng một máy phát trung thế) không bị bỏ. "kVA" không là kV ("Máy phát điện 15-20 kVA: Điện áp … 400/230VAC").
+const VOLT_KV_RANGE = /(?<![\d.,])(\d{1,2}(?:[,.]\d+)?)\s*(?:kV(?!a))?\s*(?:-|–|÷|~|đ[ếe]n|t[ớo]i|to)\s*(\d{1,2}(?:[,.]\d+)?)\s*kV(?!a)/gi;
+const kvRangeLine = (l) => [...l.matchAll(VOLT_KV_RANGE)].some((m) => { const a = +m[1].replace(",", "."), b = +m[2].replace(",", "."); return a > 0 && b > a * 1.2; });
 const voltOtherLine = (l) => VOLT_OTHER.test(l) || VOLT_SWITCH.test(l);
+// Dòng cáp / dải trung thế KHÔNG bị bỏ hẳn như voltOtherLine: số của nó không bao giờ là điện áp cần, nhưng vẫn tính vào phép kiểm "các
+// dòng nêu những mức không cùng một mức → không chấm". Bỏ hẳn thì chữ đang không chấm vì xung đột (1.000 V của cáp ↔ 400 V) lộ số của
+// thiết bị khác đứng trên dòng không ghi tên thiết bị (quét mọi chữ HSMT 15/12/2026: tụ bù "Điện áp định mức: 3P-440V", ATS "400V-690V",
+// MCCB "Icu tại điện áp 380…415V AC", cáp "450/750V", máy phát tua-bin 15,75 kV; nghiem-thu/tau-va-dien-ap-cap.md nhánh dieu-phoi).
+const voltSideLine = (l) => VOLT_CABLE.test(l) || kvRangeLine(l);
 const vNums = (s) => [...String(s || "").replace(/(\d),(\d{3})\b/g, "$1$2").matchAll(/\d+(?:[.,]\d+)?/g)].map((m) => Number(m[0].replace(",", ".")));
 // Một nhóm "a/b" là MỘT hệ khi hai số lệch √3 (1,6–1,85: 230/400, 127/220): điện áp dây = số lớn, điện áp pha = số nhỏ; không thì mỗi số
 // là một lựa chọn ("380/400/415V"). → [{ line, phase }] (phase null khi chỉ một số).
@@ -1811,7 +1827,7 @@ function voltSystems(nums) {
 // Điện áp HSMT đòi (ba pha: điện áp dây ≥ 300 V; một pha: 100–260 V) từ các dòng nêu điện áp. Các dòng nêu những mức không cùng một mức
 // (380 và 480 V) → null (không chấm). → { phase, volts: [số], quote } hoặc null.
 export function voltNeedOf(text, phase = null) {
-  const out = [], quotes = [];
+  const out = [], quotes = [], side = [];
   for (const l0 of String(text || "").normalize("NFC").split("\n")) {
     const l = l0.replace(/\s+/g, " ").trim();
     if (!VOLT_LINE.test(l) || VOLT_NOT.test(l) || voltOtherLine(l) || l.length > 400) continue;
@@ -1823,10 +1839,12 @@ export function voltNeedOf(text, phase = null) {
     if (vs.length === 2 && sys.length === 2 && Math.max(...vs) / Math.min(...vs) > 2) continue;
     const got = phase === 1 ? sys.flatMap((s) => [s.phase ?? s.line]).filter((v) => v >= 100 && v <= 260) : sys.map((s) => s.line).filter((v) => v >= 300);
     if (!got.length) continue;
+    // Cáp Uo/U, dải kV–kV (voltSideLine): chỉ để kiểm xung đột, không thành điện áp cần.
+    if (voltSideLine(l)) { side.push(...got); continue; }
     out.push(...got); quotes.push(l);
   }
-  const vs = [...new Set(out)].sort((a, b) => a - b);
-  if (!vs.length || vs[vs.length - 1] > vs[0] * (1 + VOLT_TOL) + 1e-9) return null;
+  const vs = [...new Set(out)].sort((a, b) => a - b), every = [...vs, ...side].sort((a, b) => a - b);
+  if (!vs.length || every[every.length - 1] > every[0] * (1 + VOLT_TOL) + 1e-9) return null;
   return { phase: phase === 1 ? 1 : 3, volts: vs, quote: quotes[0].slice(0, 300) };
 }
 // Điện áp chính dòng ghi: ô spec `voltage` (số trơ cũng được: ô nằm dưới nhãn điện áp), `setVolt` của tờ, ô tiêu đề bảng có số kèm "V".
