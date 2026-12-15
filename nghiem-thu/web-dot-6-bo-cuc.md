@@ -6,6 +6,9 @@ PR nháp **#1720** (chồng trên #1701, đầu 6e694176): bộ đọc mở cho 
 C5); tổ máy liên quan không nhận hãng tên trang (64 bản ghi đổi hãng → trống); +28 bản ghi, 0 mất, 0 ô số mất; 869 / 869 nguyên văn; bỏ
 riêng 4 ô mâu thuẫn mọi nguồn + bản ghi n128 tên tổ máy sai; verify 0 lỗi, test 3.407 / 0 lỗi, quality đạt, tab-to-may-so 0 lệch.
 Top 30: đo một lần cho #1701 (+ #1720) sau khi #1666 / #1667 merge (chỉ dẫn điều phối). Câu mới: `cau-hoi/web-dot-6-supermaly-61.md` (C5, C6).
+**Cập nhật 15/12 (Khoa đáp C5 / C6):** C5 trong #1720 (d54c0b53): bất biến nhiên liệu chỉ áp ĐỘNG CƠ, mở n181 / n182 (+4 bản ghi). C6: PR nháp
+**#1732** (chồng trên #1720, đầu 1dfb3bc4): "Power:" sau "Model:" của động cơ / đầu phát supermaly không làm công suất tổ máy — 19 bản ghi bỏ công
+suất sai (`web-dot-6-supermaly-cong-suat.tsv`), 0 khác đổi; verify 0 lỗi, test 3.410 / 0 lỗi, quality đạt, tab-to-may-so 0 lệch.
 
 **Kết luận.** Trong 28 trang mà #1666 / #1667 "giữ bản cũ" (6 NCC), chỉ **supermaly** thật sự đổi bố cục (khối tổ máy chính nay hai
 cặp "nhãn：giá trị" một hàng) → viết bộ đọc riêng `PAIR_LABEL_ROWS`. **16 trang không đổi bố cục**: bảng mới trùng NGUYÊN DÒNG bảng cũ
