@@ -38,14 +38,20 @@ test.describe("Perkins 1103A-33TG1 (dữ liệu thật)", () => {
     await page.setViewportSize({ width: w, height: h });
     await open(page, "1103A-33TG1", "1103A33TG1");
     const pow = dd(page, "Công suất động cơ");
+    // Cùng số, cùng mức: "kWm" theo Hz của catalog n5001 và "kW" net theo rpm của tờ perkins.com n1070 GỘP thành một ô (gop-nhan-dong-co,
+    // Khoa 15/12/2026); chữ từng tờ ở ghi chú.
     await expect(pow.locator(".mkval b")).toHaveText(["41 kWm", "46 kWm", "49 kWm", "54 kWm"]);
-    // Điều kiện một dòng dưới số, các phần nối " · " (tach-dieu-kien, Khoa 15/12/2026 C1).
-    for (const c of ["liên tục (prime) · 50 Hz", "dự phòng (standby) · 50 Hz", "liên tục (prime) · 60 Hz", "dự phòng (standby) · 60 Hz"]) await expect(pow.locator(".mkval .mkconds > div")).toContainText([c]);
+    await expect(pow.locator(".mkval").first()).toContainText("tờ hãng ghi: 41 kWm (liên tục (prime), 50 Hz); 41 kW (liên tục (prime), 1500 rpm, công suất net)");
+    for (const c of ["liên tục (prime), 50 Hz", "dự phòng (standby), 50 Hz", "liên tục (prime), 60 Hz", "dự phòng (standby), 60 Hz",
+      "liên tục (prime), 1500 rpm, công suất net", "dự phòng (standby), 1500 rpm, công suất net", "liên tục (prime), 1800 rpm, công suất net", "dự phòng (standby), 1800 rpm, công suất net"]) await expect(pow.locator(".mkval")).toContainText([c]);
     await expect(dd(page, "Tốc độ quay").locator(".mkval b")).toHaveText(["1500 rpm", "1800 rpm"]);
     const cool = dd(page, "Nước làm mát");
-    // so-hang-tiep D: spec-norm đọc "10.2 litres" ra 10.2 L, màn in "10,2 L".
-    await expect(cool.locator(".mkval.mksheet")).toContainText("10,2 L");
-    await expect(cool.locator(".mkval.mksheet")).toContainText("số của hãng");
+    // so-hang-tiep D: spec-norm đọc "10.2 litres" (n1032) ra 10.2 L, màn in "10,2 L"; n1070 "10.2 (2.7)" dưới nhãn "litres (US gal)"
+    // đọc ra 10.2 L theo đơn vị nhãn (us-gal-tier4i, Khoa chốt 15/12/2026) → bản chuẩn một mục, màn MỘT ô (không cần luật màn).
+    await expect(cool.locator(".mkval.mksheet")).toHaveCount(1);
+    await expect(cool.locator(".mkval.mksheet")).toContainText(["10,2 L"]);
+    await expect(cool.locator(".mkval.mksheet")).toContainText(["số của hãng"]);
+    await expect(cool).not.toContainText("10.2 (2.7)");
     for (const x of [pow, dd(page, "Tốc độ quay"), cool]) { await expect(x.locator(".mkno")).toHaveCount(0); await expect(x.locator(".mkhid")).toHaveCount(0); }
     await expect(page.locator("#catBody .note.mkno")).toHaveCount(0);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);

@@ -78,7 +78,7 @@ test("tệp nguồn thật: bảng theo dòng phân đoạn của awt-aiweite, l
 
 test("hồ sơ: mọi bảng tablesOf đọc ra từ tệp nguồn của 15 NCC đã dựng lại đều có trong cn/ (trừ bảng trùng nguyên dòng)", () => {
   const ids = ["aosif", "awt-aiweite", "camda-generator", "huayuan-weifang", "jet-power", "jianghao-genset", "kangwo-guangdong", "lees-power", "longkai-power", "mecca-power", "previa-ningde", "sanq-power", "shengfeng-fuan", "taihai-taizhou", "walter-yangzhou"];
-  const pages = { "awt-aiweite": [101, 102, 103, 104, 105], "lees-power": [111, 112, 127, 131], "longkai-power": [103, 121, 122, 126], "previa-ningde": [102, 105, 109, 110], "jianghao-genset": [109, 110, 111], "walter-yangzhou": [115, 116], "mecca-power": [101, 136], "kangwo-guangdong": [105, 106], aosif: [104], "camda-generator": [139], "huayuan-weifang": [113], "jet-power": [136], "sanq-power": [123], "shengfeng-fuan": [108], "taihai-taizhou": [106] };
+  const pages = { "awt-aiweite": [101, 102, 103, 104, 105], "lees-power": [111, 112, 127, 131], "longkai-power": [103, 121, 122, 126], "previa-ningde": [102, 105, 109, 110], "jianghao-genset": [109, 110, 111], "walter-yangzhou": [115], "mecca-power": [101, 136], "kangwo-guangdong": [105, 106], aosif: [104], "camda-generator": [139], "huayuan-weifang": [113], "jet-power": [136], "sanq-power": [123], "shengfeng-fuan": [108], "taihai-taizhou": [106] };
   assert.deepEqual(Object.keys(pages).sort(), ids);
   const cut = [];
   for (const id of ids) {
@@ -89,6 +89,7 @@ test("hồ sơ: mọi bảng tablesOf đọc ra từ tệp nguồn của 15 NCC 
     }
     for (const n of pages[id]) for (const t of tablesOf(source(id, n))) for (const l of [...t.header, ...t.rows]) assert.ok(lines.has(l) || t.sheet, `${id} n${n}: dòng chưa có trong cn/: ${l}`);
   }
+  // walter-yangzhou n116 (tổ máy tàu) đã bỏ cả trang (tau-va-dien-ap-cap PR A, Khoa 15/12/2026): còn n115.
   // Bảng có dòng trùng nguyên văn với bảng trang khác chỉ lưu một lần: lees n127 = n112, n131 = n111, longkai n103 = n101, mecca n136 = n103.
   assert.deepEqual(cut, ["lees-power n127", "lees-power n131", "longkai-power n103", "mecca-power n136"]);
 });

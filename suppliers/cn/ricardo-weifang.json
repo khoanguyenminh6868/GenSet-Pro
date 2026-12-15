@@ -202,6 +202,16 @@
         "| Engine Model | ZH4105ZLD"
       ],
       "file": "sources/ricardo-weifang/111.md"
+    },
+    {
+      "n": 112,
+      "url": "https://www.ricardoengine.com/a/Products/ricardoengine/19.html",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| Engine Model | R6105IZLD"
+      ],
+      "file": "sources/ricardo-weifang/112.md"
     }
   ],
   "confidence": "medium",
@@ -338,6 +348,30 @@
         "| Cylinder Number | 4",
         "| Bore*Stroke | 105*115",
         "| Fuel Consumption(g/kw.h) | 239.6"
+      ]
+    },
+    {
+      "n": 112,
+      "title": "132KW Weifang Ricardo Engine R6105IZLD_Weifang Ricardo Diesel Power Co., Ltd",
+      "header": [],
+      "rows": [
+        "| Engine Model | R6105IZLD",
+        "| Type | 4 Strokes, Water Cooling, Inline, Direct Injection Combustion Chamber",
+        "| Rated Power/Speed(kw/hp/rpm) | 132/179/1500",
+        "| 150/204/1800",
+        "| Cylinder Number | 6",
+        "| Bore*Stroke | 105*135",
+        "| Total Displacement of Piston(L) | 7.01",
+        "| Firing Order | 1-5-3-6-2-4",
+        "| Air Intake Type | Turbocharger and Inter Cooler",
+        "| Average Effective Pressure(Kpa) | 1232",
+        "| Fuel Consumption(g/kw.h) | 224",
+        "| Oil Consumption(g/kw.h) | 1.63",
+        "| Exhaust Temperature(℃） | 600",
+        "| Crankshaft ratating) | Inverse Hour(Facing to the power output end)",
+        "| Cooling Mode | Forced Cooling",
+        "| Packing Dimension(mm) | 1450*740*1220",
+        "| Gross Weight(kg) | 620"
       ]
     }
   ]

@@ -116,6 +116,26 @@ test("check (Q1, PR 3): only pairs meeting at least the main pair's parts less o
   assert.ok(!(c.controller.alternatives || []).some((a) => /6120/.test(a.model)), JSON.stringify(c.controller.alternatives));
 });
 
+test("check (comap-bo-intelidrive): phương án khác không bao giờ là thiết bị không phải BĐK tổ máy (CTL_DEVICE)", async () => {
+  const { ctlDeviceOf } = await import("./config-bot.mjs");
+  const devs = ["DSE8003 MKII", "DSE8660 MKII", "DSE8860", "InteliDrive", "InteliMains NTC"].filter((m) => ctlDeviceOf(facts, sups, m));
+  assert.ok(devs.length >= 3, devs.join(", "));
+  for (const model of ["DSE7420", "DSE7320", "DSE6120"]) {
+    const c = run(result(model, {})).result.configs[0];
+    for (const a of c.controller.alternatives || []) assert.equal(ctlDeviceOf(facts, sups, a.model), null, `${model}: ${a.model}`);
+  }
+  // Ca đo được (IB2200001635_0 / IB2200043247_1): bộ chính ComAp, main đưa InteliMains NTC / InteliDrive vào "Phương án khác".
+  const comapCase = (model, names, h) => check({
+    requirements: [{ code: "ctl_comm", item: "Truyền thông", part: "controller", level: "core", parts: names.map((item) => ({ item })), quote: h }],
+    configs: [{ rank: 1, controller: { model, make: "ComAp", src: { kind: "controller", supplierId: "uleengen-test", n: 3001, line: CTL_LINE } },
+      checks: [{ item: "Truyền thông", part: "controller", status: "unclear", parts: names.map((item) => ({ item, status: "unclear", offered: "Datasheet chưa ghi" })) }] }],
+  }, { hsmtText: `Chương V. Yêu cầu kỹ thuật\nBộ điều khiển: ${h}`, suppliers: sups, readWeb: () => null, origin: "all" }).result.configs[0];
+  for (const [model, names] of [["InteliNano AMF5", ["Cổng USB"]], ["InteliLite 4 AMF25", ["Cổng Ethernet", "RS485", "Modbus"]]]) {
+    const c = comapCase(model, names, names.join(", "));
+    for (const a of c.controller.alternatives || []) assert.equal(ctlDeviceOf(facts, sups, a.model), null, `${model}: ${a.model}`);
+  }
+});
+
 test("rankConfigs: same score, the configuration without a module first", () => {
   const a = { rank: 1, controller: { model: "X", modules: [{ model: "DSE890 MKII" }] }, checks: [{ item: "T", part: "controller", status: "met" }] };
   const b = { rank: 2, controller: { model: "Y" }, checks: [{ item: "T", part: "controller", status: "met" }] };

@@ -28,6 +28,14 @@ const JET = ["| Model | 400V / 50Hz / 1500RPM | FAWDE Diesel Engine | Alternator
 
 // [key, label, value, ctx, expected subset] — expected.missing is compared as a set, other fields deep-equal.
 const CASES = [
+  // Nhãn "litres (US gal)" + ô "A (B)" (tờ perkins.com; us-gal-tier4i, Khoa chốt 15/12/2026 "lấy đơn vị nhãn dòng"): A L, số trong
+  // ngoặc (US gal) không đọc, không quy đổi.
+  ["coolant", "Total coolant capacity, litres (US gal)", "10.2 (2.7)", null, { num: 10.2, unit: "L", missing: [] }], // perkins n1070 1103A-33TG1
+  ["oil", "Total lubricating oil capacity, litres (US gal)", "8.0 (2.1)", null, { num: 8, unit: "L", missing: [] }], // perkins n1005 1104C-44TAG2
+  ["oil", "Total lubricating oil capacity, litres (US gal)", "157.5 (41.60)", null, { num: 157.5, unit: "L", missing: [] }], // perkins n1064
+  ["oil", "Total lubricating oil capacity, litres (US gal)", "26-30 (6.9-7.9)", null, { missing: ["value"] }], // perkins n1004: khoảng, như cũ
+  ["coolant", "Total coolant capacity, litres", "2.6 (0.7)", null, { missing: ["value"] }], // perkins n1057: nhãn không ghi số trong ngoặc là gì
+  ["oil", "Oil capacity (L)", "10.9 (Min.)", null, { missing: ["value"] }], // ngoặc là chữ, không phải số: như cũ
   // fuel
   ["fuel", "燃油消耗 (g/kw.h)", "≤210", null, { unit: "g/kWh", op: "≤", num: 210, missing: ["load"] }], // bdadl-shanghai
   ["fuel", "Fuel Cons.", "192", null, { unit: null, num: 192, missing: ["unit", "load"] }], // jet-power: no unit, no load written
@@ -268,6 +276,11 @@ const CASES = [
   ["emission", "Emission standards", "CHINA STAGE", null, { missing: ["value"] }], // aosif
   ["emission", "Emission Standards", "CN III, EU III", null, { enum: [{ scale: "CN", level: "3", text: "CN III" }, { scale: "EU Stage", level: "3", text: "EU III" }], missing: [] }], // victory-generator
   ["emission", "EPA EMISSION LEVEL", "Tier 4 Final", null, { enum: [{ scale: "EPA Tier", level: "4F", text: "Tier 4 Final" }], missing: [] }], // airman
+  // "4i" liền số = Interim như nguồn ghi (us-gal-tier4i 15/12/2026; trước đây ra "4", mất chữ "i").
+  ["emission", "Emission", "Tier 4i", null, { enum: [{ scale: null, level: "4i", text: "Tier 4i" }], missing: ["scale"] }], // wiseke-taizhou n107 403D-11G
+  ["emission", "Emissions", "U.S. EPA T4i Stationary & CARB", null, { enum: [{ scale: "EPA Tier", level: "4i", text: "T4i" }], missing: [] }], // aurora-generators 404D-22TG
+  ["emission", "Emission", "Tier 4 Interim", null, { enum: [{ scale: null, level: "4i", text: "Tier 4 Interim" }], missing: ["scale"] }], // cách viết đủ chữ: như cũ
+  ["emission", "Emission", "Tier 3 i.e. EU Stage IIIA", null, { enum: [{ scale: null, level: "3", text: "Tier 3" }, { scale: "EU Stage", level: "3A", text: "EU Stage IIIA" }], missing: ["scale"] }], // chữ dựng: "i" cách số không là Interim
   ["emission", "Emission level", "Stage IIIA / Tier 3", null, { enum: [{ scale: null, level: "3A", text: "Stage IIIA" }, { scale: null, level: "3", text: "Tier 3" }], missing: ["scale"] }], // jet-power: no conversion between scales
   // alternator poles / wires / bearing / overspeed / air flow (buoc-4-c, 24/11/2026)
   ["poles", "Poles", "4", null, { num: 4, missing: [] }], // koten-power
