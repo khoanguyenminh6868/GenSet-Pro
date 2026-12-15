@@ -8,7 +8,7 @@
 //   C tờ dòng máy 2 trang (2606C-E13TAG, 5012C-E46TAG, 5016…-E61TRG): chỉ hằng số, gán cho đúng mã tờ in (không có số TAG).
 // Mỗi mã một bảng "Datasheet: <mã> — Perkins", các dòng viết lại từ dòng của tờ (mục "Theo từng mã" cuối tệp nguồn). Mã kiểm mọi số:
 // số của dòng viết lại phải nằm trên dòng gốc; dòng ghi tên mã phải nằm trong khối của mã; kWe / kW net phải cùng tỉ lệ với các hàng
-// khác của tờ (bắt lỗi in: 4012-46TAG2A standby 1500 v/p "1359 (1870)", `SKIP`). Chỉ công suất NET vào bảng (như volvo-penta: gross và
+// khác của tờ (bắt lỗi in: 4012-46TAG2A standby 1500 v/p "1359 (1870)", `SKIP`). Câu lớp ổn tần ISO 8528-5 của tờ một mã: `govRows`. Chỉ công suất NET vào bảng (như volvo-penta: gross và
 // net lệch > 3 % sẽ thành hai nguồn trái nhau); gross, kVA / kWe, baseload / COP / DCP ở nguyên trong chữ tờ.
 import fs from "node:fs";
 import path from "node:path";
@@ -255,6 +255,20 @@ export function readSheet(raw, name) {
   return readSingle(raw, name);
 }
 
+// Câu lớp ổn tần ISO 8528-5 của động cơ (C.govClassOf: "Governing to ISO 8528-5 class G3 with isochronous capability", 4006 "| l Digital
+// governing to ISO 8528-5 | Class G2 with"; lop-g-con-sot, điều phối duyệt 16/12/2026) nằm ở mục thiết bị, ngoài bảng thông số: dòng của
+// bảng là ĐOẠN NGUYÊN VĂN (`quote`, bỏ dấu đầu dòng "l\t" của PDF), không viết lại → không vào mục "Theo từng mã" của nguồn (test đối chiếu
+// với "Chữ đầy đủ của tờ"). Chỉ gán khi tờ là của MỘT mã; tờ nhiều mã có câu thì báo, không gán (87 tờ 16/12/2026: không tờ nào).
+// `full` = chữ tờ đã qua pdfText (chữ ghi vào nguồn). Mỗi đoạn một lần (tờ in lại câu ở trang 2 vẫn là một dòng).
+export function govRows(full) {
+  const out = [];
+  for (const l of String(full).split(/\r?\n/)) {
+    const g = C.govClassOf(l.replace(/[\u0000-\u0008]/g, ""));
+    if (g && !out.some((r) => r.row === g.quote)) out.push({ row: g.quote, from: l, gov: g.value });
+  }
+  return out;
+}
+
 // Mọi số của dòng viết lại nằm trên dòng gốc (tốc độ và mức tải là chữ của tiêu đề bảng / khối, không xét).
 export function strayFigures({ row, from }) {
   const have = new Set(figs(from)), value = row.split(" | ")[1].replace(/ \/ (1500|1800) rpm$/, "");
@@ -275,6 +289,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     const { tables, problems } = readSheet(raw, name);
     for (const p of problems) console.log("!", p);
     for (const rows of tables.values()) for (const r of rows) { const bad = strayFigures(r); if (bad.length) throw new Error(`${name}: ${r.row} có số ${bad} không ở dòng "${r.from}"`); }
+    const gov = govRows(pdfText(raw).trim());
+    if (gov.length && tables.size !== 1) console.log("!", `${name}: câu lớp ổn tần trên tờ ${tables.size} mã, chưa gán (${gov.map((g) => g.row).join(" / ")})`);
     const old = nOf.get(asset(url)), num = old ?? n;
     if (!old) n = nextSheetNo(n);
     const head = "## Theo từng mã (tờ perkins.com tải 14/12/2026)";
@@ -289,6 +305,10 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       // Tờ đã nạp đúng mã này: chỉ thêm khoá bảng cũ chưa có.
       const had = new Set(ds.filter((t) => t.n === num && !t.perkins && known.has(t.n) && !t.header.length && C.keyOf((t.title.match(/\d{3,4}[A-Z]{1,2}-\S+/) || [""])[0]) === C.keyOf(m)).flatMap((t) => t.rows.map((r) => C.specKey(C.cellsOf(r)[0]))).filter(Boolean));
       const add = rows.map((r) => r.row).filter((r) => { const k = C.specKey(C.cellsOf(r)[0]); return !(k && k !== "engPower" && !/^fuel/.test(k) && had.has(k)); });
+      // Câu lớp ổn tần (govRows) sau các dòng viết lại; bảng cũ của đúng mã đã có câu (n1045, 1055…) thì thôi (khoá theo câu, không theo specKey:
+      // specKey đọc "Governing to …" là `gov`, trùng dòng "Governor type").
+      const oldGov = ds.some((t) => t.n === num && !/ — Perkins$/.test(t.title) && known.has(t.n) && !t.header.length && C.keyOf((t.title.match(/\d{3,4}[A-Z]{1,2}-\S+/) || [""])[0]) === C.keyOf(m) && t.rows.some((r) => C.govClassOf(r)));
+      if (tables.size === 1 && !oldGov) add.push(...gov.map((g) => g.row));
       // Dòng đầu là tên mã (như makerSheet): merge-specs bỏ bảng trùng nguyên dòng, mà 1104D-44TG2 / TG3, 5016A / 5016AC có số y hệt.
       if (add.length) made.push({ n: num, url, title: `Datasheet: ${m} — Perkins`, from: url, header: [], rows: [m, ...add] });
     }

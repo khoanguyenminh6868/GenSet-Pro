@@ -149,7 +149,8 @@ for (let gi = 0; gi < hist.length; gi++) {
     let val;
     try {
       // The group of this run's size, as prep (originOfHsmt `sizing`); a code without the parameter ignores it.
-      const hints0 = B.hintsOf(text, "", rn.sizing), auto = B.originOfHsmt(text, rn.sizing), origin = auto?.origin || "all", sync = B.syncOfRun ? B.syncOfRun(text, rn.sizing) : BP.brandSyncOf(text);
+      // Tên gói (tham số thứ 4, may-tau-phan-loai: HSMT ghi máy tàu chỉ ở tên gói); code cũ không có tham số thì bỏ qua, như bot.
+      const hints0 = B.hintsOf(text, "", rn.sizing, d.bidName || ""), auto = B.originOfHsmt(text, rn.sizing), origin = auto?.origin || "all", sync = B.syncOfRun ? B.syncOfRun(text, rn.sizing) : BP.brandSyncOf(text);
       const partsOnly = B.partsOnlyOf(origin, text, rn.sizing), brand = auto?.basis === "brand" && !partsOnly;
       const { cat, facts } = catFor(origin, sync, partsOnly, brand, B.gensetOriginOf ? B.gensetOriginOf(origin, text, rn.sizing) : origin);
       const R = B.candidates(cat, rn.cap, hints0, { suppliers: sups, origin, cn, sync, facts, ...(blocked ? { blocked } : {}), ...(stdMap ? { std: stdMap } : {}) });

@@ -3219,6 +3219,24 @@
       ]
     }
   ],
+  "marine": [
+    {
+      "n": 145,
+      "quote": "Code: ECM Marine Series"
+    },
+    {
+      "n": 148,
+      "quote": "Deutz Marine TBD620 Series"
+    },
+    {
+      "n": 160,
+      "quote": "Ettes power Cummins K50 marine series diesel generation, from 1000kW to 1200kW, with merits of reliable, clean, quiet and powerful, which can be certified by DNV-GL, BV, LR and ABS."
+    },
+    {
+      "n": 186,
+      "quote": "Code: EMM Marine Series"
+    }
+  ],
   "controllers": [
     {
       "brand": "ComAp",

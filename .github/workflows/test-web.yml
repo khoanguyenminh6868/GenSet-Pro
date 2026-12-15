@@ -39,7 +39,8 @@ jobs:
       - run: npx playwright install --with-deps chromium
       # Test khói: web/index.html thật + DB giả (fake-shim.js, fixtures/seed.json), không mạng ngoài.
       # Ca "không mất chữ" (dữ liệu thật, 6 bề rộng × sáng / tối; loc-dong-co-cs) chạy ở job khong-cat-chu bên dưới (song song, job này đã ~10 phút).
-      - run: npx playwright test --grep-invert "không mất chữ"
+      # @tm-that: test dữ liệu thật của tab Tổ máy (loc-to-may-gon.spec.mjs) chạy ở job to-may-loc.
+      - run: npx playwright test --grep-invert "không mất chữ|@tm-that"
       - if: failure()
         uses: actions/upload-artifact@v4
         with:
@@ -67,5 +68,29 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: playwright-traces-khong-cat-chu
+          path: web/test/test-results
+          retention-days: 7
+  # Tab Tổ máy (may-tau-phan-loai, Khoa 15/12/2026): ô Loại + khối lọc 2 dòng trên máy tính, không chữ nào bị cắt (cả mọi lựa chọn),
+  # mọi NCC của suppliers/cn, 1280 / 1440 / 1920 sáng + tối, 360 / 390 (loc-to-may-gon.spec.mjs, ~5 phút một worker).
+  to-may-loc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: web/test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/test/package-lock.json
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test loc-to-may-gon.spec.mjs
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-traces-to-may-loc
           path: web/test/test-results
           retention-days: 7

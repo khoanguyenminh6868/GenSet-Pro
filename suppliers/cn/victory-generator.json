@@ -2140,6 +2140,12 @@
       ]
     }
   ],
+  "marine": [
+    {
+      "n": 113,
+      "quote": "Cummins marine auxiliary diesel generators are composed of 4BT, 6BT, 6CT, NT,"
+    }
+  ],
   "controllers": [
     {
       "brand": "ComAp",

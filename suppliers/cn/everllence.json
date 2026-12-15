@@ -104,5 +104,11 @@
         "Output : 4,350 – 82,440 kW at L1"
       ]
     }
+  ],
+  "marine": [
+    {
+      "n": 109,
+      "quote": "Marine"
+    }
   ]
 }
