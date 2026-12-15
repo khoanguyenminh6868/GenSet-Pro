@@ -1,0 +1,6 @@
+- 2026-12-15 (UTC) sua-nho-3-tiep: xong 3 mục, KHÔNG merge. Báo cáo: nghiem-thu/sua-nho-3-tiep.md.
+- #1744: 76f24ec1 → ddd17b41 (uleengen n1004 / n1005 ô Exciter Type = "Brush less, self-exciting", cn/ + datasheets/; danh mục 81.271 bản ghi chỉ đổi 1 giá trị excit UY30GFS 184G; verify 0 lỗi; sửa kỳ vọng pdf-dot-2.test.mjs).
+- #1746: 65ec3b88 → e5b63985 (gộp main merge-base 7bcadb46, giải dòng import spec-standard.mjs giữ ratingsFor + fgwOnePhase), base → main.
+- #1745: ef16778d → 03199fcd (gộp main sau squash #1736 = 91a3db1c, merge-base 1def1fae — đầu #1736 mà nhánh đã gộp, KHÔNG phải fb95d09f; sạch, không xung đột), base → main.
+- CI: xem báo cáo (cập nhật khi xanh).
+- Câu chờ Khoa: không có (cau-hoi/sua-nho-3-tiep.md).
