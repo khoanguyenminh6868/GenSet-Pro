@@ -311,3 +311,4 @@ Danh sách đầy đủ trong bản lưu (mục cùng tên). Gần nhất:
 - 15/12 ~15:10: đóng …SXvn7 (web đợt 6, việc đã chuyển …QmLsG → soát …Q5YDc) và …PzMgH (điều tốc, #1698 đã merge). VIỆC CÒN: 2806C-E18TAG1A điều tốc = điện tử theo tờ hãng Perkins — làm sau khi #1696 merge (phiên mới, PR nhỏ; bối cảnh trang-thai của …PzMgH / nghiem-thu điều tốc). agy-nap-c (local) xong PR #1763, chờ soát cùng #1748.
 - 15/12 ~15:15: #1748 chốt 36358e29 (CI xanh, …QsnKH đóng). Giao …NYCY4 soát #1748 + #1763 + top 30; agy-nap-c (local) dựng lại #1763 trên #1748 mới + sửa CI suppliers đỏ.
 - Điều phối quyết sua-1748 C1: sửa "Valves per Cylinder" (weichai-power n111 / n129, 9 ô) không đọc thành số xi lanh — PR riêng sau khi #1748 merge (cùng chỗ catalog.js với sửa YCV2.5), so mọi bản ghi + top 30.
+- 15/12 ~15:35: us-gal-tier4i xong (#1768 @07ca74b8 chồng #1750, #1767 @099bf485) → giao soát; on-ap-on-tan xong (báo cáo nghiem-thu/on-ap-on-tan.md), C1–C4 đã hỏi Khoa. Đóng hai phiên.

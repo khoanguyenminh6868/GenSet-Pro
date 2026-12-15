@@ -1,2 +1,0 @@
-# Câu hỏi — tach-dieu-kien lần 2 (PR #1759, sau C1 / C2 Khoa 15/12/2026)
-- [x] C1 | không chặn | Màn Thông số động cơ, khối "Số liệu từ Nhà Cung Cấp" (PR #1759): đã bỏ chữ "điều kiện nguồn ghi:" như Khoa dặn, nên số NCC của từng bộ đứng một mình ở cuối dòng: "113 kW (1 nhà cung cấp)" rồi "• dự phòng (standby) · 1500 rpm (1)". Người đọc có thể không hiểu "(1)" là số nhà cung cấp. Có đổi thành "(1 NCC)" không? | Đề xuất: đổi thành "(1 NCC)" (một dòng mã, cùng PR hoặc PR sau); giữ "(1)" nếu Khoa thấy đủ rõ.
