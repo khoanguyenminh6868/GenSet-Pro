@@ -1429,7 +1429,10 @@ export function modelFacts(cat, suppliers = [], { stdKeys = false } = {}) {
   suppliers = usableSuppliers(suppliers);
   const facts = new Map(), single = new Map(), roleOf = new Map((suppliers || []).map((s) => [s?.id, s?.role])), rowsMap = normRowsOf(suppliers);
   // Trùng = cùng khoá + NCC + dòng + tốc độ: một dòng tờ hãng ghi số của cả 1500 lẫn 1800 rpm (FPT, HD leaflet; agy-nap-c) là hai fact.
-  const add = (k, f) => { if (!stdKeys && STD_ONLY_KEYS.has(f.key)) return; const out = facts.get(k) || []; if (!out.some((g) => g.key === f.key && g.supplierId === f.supplierId && g.line === f.line && (g.rpm || null) === (f.rpm || null))) out.push(f); facts.set(k, out); };
+  const add = (k, f) => { if (!stdKeys && STD_ONLY_KEYS.has(f.key)) return; const out = facts.get(k) || []; const i = out.findIndex((g) => g.key === f.key && g.supplierId === f.supplierId && g.line === f.line && (g.rpm || null) === (f.rpm || null));
+    // Cùng dòng ở bảng chung cả họ ("4016-61TRG") rồi ở bảng riêng của mã ("4016-61TRG3"): giữ bản tờ riêng, kẻo mất cờ `sheet` (perkins-87).
+    if (i < 0) out.push(f); else if (f.sheet && !out[i].sheet) out[i] = f;
+    facts.set(k, out); };
   const partKeys = new Set([...(cat.engines || []), ...(cat.alternators || [])].map((e) => e.key)), engineOf = new Map((cat.engines || []).map((e) => [e.key, e]));
   const addMakerConst = (s, t, model) => {
     const e = engineOf.get(model);
@@ -1801,6 +1804,120 @@ export function onePhaseOf(u) {
   const r = rowPhaseOf(u);
   return r && r.phase === 1 ? r : null;
 }
+// ---------- Điện áp tổ máy (dien-ap-hsmt, Khoa duyệt 15/12/2026) ----------
+// Máy ghi điện áp khớp HSMT xếp trên máy ghi điện áp lệch, ở bước chọn (candidates) và bước chấm (voltChecks); mọi NCC, mọi cấu hình.
+// Điện áp là của TỔ MÁY / đầu phát của chính dòng (spec `voltage` của dòng, `setVolt` của tờ, ô tiêu đề bảng ghi "400/230V"), không của
+// động cơ, không suy từ dòng điện hay tên máy. HSMT không nêu điện áp, hoặc dòng không ghi: không cộng không trừ. Lệch KHÔNG loại máy.
+// Tương đương: NHÓM CỐ ĐỊNH (Khoa duyệt 15/12/2026, câu C1 của cau-hoi/dien-ap-sua.md; thay dung sai "lệch ≤ 10 %" của bản đầu, vốn
+// không bắc cầu: 400 ↔ 440 khớp mà 380 ↔ 440 lệch): {380, 400, 415} V một mức, {220, 230, 240} V một mức (tổ máy một pha so điện áp
+// pha); 440 V riêng; mọi điện áp khác (127/220, 480, 6,3 / 6,6 kV…) chỉ khớp đúng số. currentChecks (dòng điện) giữ cách 10 % của nó.
+const VOLT_GROUPS = [[380, 400, 415], [220, 230, 240]];
+const voltGroupOf = (v) => VOLT_GROUPS.find((g) => g.some((x) => Math.abs(x - v) < 1e-6)) || [v];
+const sameVolt = (a, b) => voltGroupOf(a).some((x) => Math.abs(x - b) < 1e-6);
+// Điểm của bước chọn: khớp +VOLT_POINTS, lệch −VOLT_POINTS. Nhỏ hơn nửa mức cộng nhỏ nhất của một thông số đạt HSMT (spec-wants POINTS:
+// IP / nạp khí 20), nên máy khớp điện áp không vượt máy đạt thêm một yêu cầu kỹ thuật (đo các mức ở nghiem-thu/g7-dien-ap.md).
+// GENBID_VOLT_POINTS chỉ để đo; "0" tắt.
+export const voltPoints = () => { const v = Number(process.env.GENBID_VOLT_POINTS ?? 5); return Number.isFinite(v) && v >= 0 ? v : 5; };
+// Dòng HSMT nêu điện áp của tổ máy: "điện áp" / "voltage" + số V; không phải ổn định / dao động / dải chỉnh, ắc quy / DC / sạc / khởi
+// động, nguồn của bộ điều khiển hay thiết bị khác.
+const VOLT_LINE = /đi[ệe]n\s*[áa]p|voltage/i;
+const VOLT_NOT = /c[áa]p\s*(đi[ệe]n|h[ạa]|trung|ngu[ồo]n|đi[ềe]u|t[íi]n)|c[áa]p\s*v[àa]|\bcable|\bATS\b|chuy[ểe]n\s*(đ[ổo]i\s*)?ngu[ồo]n|[ổo]n\s*[áa]p|stabili[sz]er|t[ủu]\s*(đi[ệe]n|h[òo]a|ph[âa]n)|module|d[ảa]i\s*(đo|đi[ệe]n)|range|k[ếe]t\s*n[ốo]i|bi[ếe]n\s*[áa]p|bi[ếe]n\s*d[òo]ng|transformer|\bratio\b|hi[ệe]n\s*h[ữu]u|[ổo]n\s*đ[ịi]nh|dao\s*đ[ộo]ng|bi[ếe]n\s*thi[êe]n|sai\s*s[ốo]|đi[ềe]u\s*ch[ỉi]nh|regulat|adjust|t[ụu]t\s*áp|s[ụu]t\s*[áa]p|qu[áa]\s*[áa]p|th[ấa]p\s*[áa]p|[ắa]c\s*quy|accu|batter|\bDC\b|VDC|s[ạa]c|charg|kh[ởo]i\s*đ[ộo]ng|start|s[ấa]y|heater|đ[èe]n|[ổo]\s*c[ắa]m|c[ảa]m\s*bi[ếe]n|sensor|b[ơo]m|qu[ạa]t|đo\s*l[ưu][ờo]ng|measur|cách\s*điện|insulat|THD|méo|xung/i;
+// Dòng nêu điện áp của THIẾT BỊ KHÁC (soát #1717 D3): thiết bị đóng cắt (VOLT_SWITCH: MCCB / ACB / cầu dao / aptomat / máy cắt /
+// contactor / công tắc / cầu chì), tủ / lưới trung thế, bộ chuyển tần số / biến tần, tụ bù / tụ điện; điện áp vào / đầu vào / sơ cấp / thứ
+// cấp / lưới / điều khiển / cuộn hút (không phải điện áp ra của tổ máy); thí nghiệm, độ bền / chịu đựng điện áp, "Uo=" của cáp; dải đo
+// "3x160 tới 690 V"; dòng bảng dự toán "| - Vật liệu |" (quét mọi chữ HSMT 14/12/2026, nghiem-thu/dien-ap-sua.md). Chữ "điện áp trung thế 6,3 kV" của chính tổ máy (13 lượt 6,3–6,6 kV) KHÔNG bị bỏ: chỉ "tủ / lưới
+// trung thế". Dòng nhắc thiết bị khác ở bất kỳ vế nào bị bỏ cả dòng (thà không chấm hơn chấm theo điện áp của thiết bị khác).
+// Cấp điện áp của TRẠM / MÁY BIẾN ÁP dạng "trung thế / hạ thế" ("Cấp điện áp 22/0,4kV", "35/0,4 kV"; soát #1717 lần 2 D3, IB2500363751:
+// gói trạm biến áp + máy phát, dòng của MBA 1.250 kVA thành điện áp tổ máy 400 V cho cả 4 lượt), "MBA", "trạm biến áp / trạm trung thế":
+// không là điện áp tổ máy. "Điện áp danh định 0,4 kV" (một số kV, của chính tổ máy) không khớp mẫu, giữ. ("biến áp" trơn đã ở VOLT_NOT.)
+const VOLT_OTHER = /(?<![\d.,])\d{1,3}(?:[,.]\d+)?\s*(?:kV)?\s*\/\s*0[,.]4\s*kV|\bMBA\b|tr[ạa]m\s*(?:bi[ếe]n\s*[áa]p|(?:đi[ệe]n\s*)?trung\s*th[ếe])|t[ủu]\s*(?:đi[ệe]n\s*)?trung\s*th[ếe]|l[ưu][ớo]i\s*(?:đi[ệe]n\s*)?trung\s*th[ếe]|chuy[ểe]n\s*(?:đ[ổo]i\s*)?t[ầa]n\s*s[ốo]|bi[ếe]n\s*t[ầa]n|frequency\s*convert|inverter|t[ụu]\s*b[ùu]|capacitor|đi[ệe]n\s*[áa]p\s*(?:đ[ầa]u\s*)?v[àa]o|input\s*voltage|voltage\s*input|s[ơo]\s*c[ấa]p|th[ứu]\s*c[ấa]p|secondary|primary\s*voltage|đi[ệe]n\s*[áa]p\s*(?:c[ủu]a\s*)?l[ưu][ớo]i|grid\s*voltage|mains\s*voltage|đi[ệe]n\s*[áa]p\s*(?:ngu[ồo]n\s*)?đi[ềe]u\s*khi[ểe]n|control\s*voltage|cu[ộo]n\s*h[úu]t|\bcoil\b|t[ụu]\s*đi[ệe]n(?!\s*(?:đi[ềe]u\s*khi[ểe]n|ATS))|th[íi]\s*nghi[ệe]m|thử\s|đi[ệe]n\s*m[ôo]i|đ[ộo]\s*b[ềe]n\s*đi[ệe]n|ch[ịi]u\s*đ[ựu]ng|\bU[o0]\s*=|\d\s*(?:t[ớo]i|đ[ếe]n)\s*\d{2,5}\s*V|-\s*v[ậa]t\s*li[ệe]u\s*\|/i;
+// Thiết bị đóng cắt: danh sách riêng, KHÔNG dùng SWITCHGEAR_LINE (chữ "CB" trơn ở đó là cột "CB" = cơ bản của bảng tiêu chí HSMT:
+// "4 Cấp điện áp 220/380 V - 230/400 V CB Kiểm tra tài liệu của hãng" là dòng của tổ máy, IB2300134577), cũng không tên hãng thiết bị.
+const VOLT_SWITCH = /(?<![\p{L}\d])(?:M?CCB|ACB|MCB|RCCB|RCBO|ELCB)(?![\p{L}\d])|aptomat|[áa]t\s*t[ôo]\s*m[áa]t|c[ầa]u\s*dao|m[áa]y\s*c[ắa]t|contactor|c[ôo]ng\s*t[ắa]c|c[ầa]u\s*ch[ìi]|c[ầa]u\s*đ[ấa]u|circuit\s*breaker|switchgear/iu;
+const voltOtherLine = (l) => VOLT_OTHER.test(l) || VOLT_SWITCH.test(l);
+const vNums = (s) => [...String(s || "").replace(/(\d),(\d{3})\b/g, "$1$2").matchAll(/\d+(?:[.,]\d+)?/g)].map((m) => Number(m[0].replace(",", ".")));
+// Một nhóm "a/b" là MỘT hệ khi hai số lệch √3 (1,6–1,85: 230/400, 127/220): điện áp dây = số lớn, điện áp pha = số nhỏ; không thì mỗi số
+// là một lựa chọn ("380/400/415V"). → [{ line, phase }] (phase null khi chỉ một số).
+function voltSystems(nums) {
+  if (nums.length === 2) { const [a, b] = [...nums].sort((x, y) => x - y); if (b / a >= 1.6 && b / a <= 1.85) return [{ line: b, phase: a }]; }
+  return nums.map((v) => ({ line: v, phase: null }));
+}
+// Điện áp HSMT đòi (ba pha: điện áp dây ≥ 300 V; một pha: 100–260 V) từ các dòng nêu điện áp. Các dòng nêu những mức không cùng một mức
+// (380 và 480 V; 400 và 440 V: khác nhóm, VOLT_GROUPS) → null (không chấm). → { phase, volts: [số], quote } hoặc null.
+export function voltNeedOf(text, phase = null) {
+  const out = [], quotes = [];
+  for (const l0 of String(text || "").normalize("NFC").split("\n")) {
+    const l = l0.replace(/\s+/g, " ").trim();
+    if (!VOLT_LINE.test(l) || VOLT_NOT.test(l) || voltOtherLine(l) || l.length > 400) continue;
+    // "400 & 440 VAC" (IB2400073761): mỗi số là một mức.
+    // Ghi chú "(văn bản scan ghi 220VI390V)" của bản trích bidhist là chữ OCR sai đã sửa ngay trước nó (IB2600327742: "Điện áp 220V/380V
+    // (văn bản scan ghi 220VI390V)"): không đọc số trong đó (dien-ap-nhom: 390 khác nhóm 380 làm mất cả điện áp cần).
+    const vs = voltsIn(l.replace(/\(\s*v[ăa]n\s*b[ảa]n\s*scan\s*ghi\b[^)]*\)/gi, " ").replace(/(\d{3})\s*(?:&|và|hoặc|hay)\s*(?=\d{3}\s*V)/gi, "$1V / ")).filter((v) => v >= 100 && v <= 20000);
+    if (!vs.length) continue;
+    const sys = voltSystems(vs);
+    // Hai số không thành một hệ mà lệch nhau quá 2 lần ("Điện áp 4000/230V": gõ thiếu / thừa số): không biết mức nào, bỏ dòng.
+    if (vs.length === 2 && sys.length === 2 && Math.max(...vs) / Math.min(...vs) > 2) continue;
+    const got = phase === 1 ? sys.flatMap((s) => [s.phase ?? s.line]).filter((v) => v >= 100 && v <= 260) : sys.map((s) => s.line).filter((v) => v >= 300);
+    if (!got.length) continue;
+    out.push(...got); quotes.push(l);
+  }
+  const vs = [...new Set(out)].sort((a, b) => a - b);
+  if (!vs.length || !vs.every((v) => sameVolt(vs[0], v))) return null;
+  return { phase: phase === 1 ? 1 : 3, volts: vs, quote: quotes[0].slice(0, 300) };
+}
+// Điện áp chính dòng ghi: ô spec `voltage` (số trơ cũng được: ô nằm dưới nhãn điện áp), `setVolt` của tờ, ô tiêu đề bảng có số kèm "V".
+// Mỗi ô tách lựa chọn ở ";" "," "、" "or" "hoặc"; "a~b" / "a-b" là dải; "a/b" như voltSystems. → [{ line, phase, range?, text }].
+const VOLT_HEADS = /(?<![\d.])\d{3,5}\s*(?:\/\s*\d{3,5}\s*)*V(?![a-z])/gi;
+function voltCells(text) {
+  const out = [];
+  // Số của đại lượng khác cùng ô ("400/230 V, 50 Hz, 1500 rpm") không là điện áp.
+  const t = String(text || "").normalize("NFKC").replace(/\d+(?:[.,]\d+)?\s*(?:hz|rpm|r\/min|v\/p|kva|kw|a(?![a-z])|%|ph(?:ase)?\b|pha\b|w(?![a-z]))/gi, " ");
+  for (const seg of t.split(/[;,、]|\bor\b|ho[ặa]c/i)) {
+    const s = seg.trim();
+    if (!s) continue;
+    const r = s.match(/(\d{3,5})\s*V?\s*(?:~|-|–|to)\s*(\d{3,5})\s*V?/i);
+    if (r) { const a = +r[1], b = +r[2]; if (a >= 100 && b > a) out.push({ line: b, lo: a, range: true, text: s }); continue; }
+    for (const g of s.split(/\s+(?=\d)/)) {
+      const nums = vNums(g).filter((v) => v >= 100 && v <= 20000);
+      if (nums.length) out.push(...voltSystems(nums).map((x) => ({ ...x, text: s })));
+    }
+  }
+  return out;
+}
+export function rowVoltsOf(u) {
+  if (!u) return [];
+  const out = [];
+  for (const f of u.specs || []) if (f.key === "voltage") out.push(...voltCells(f.value));
+  if (u.setVolt) out.push(...voltCells(u.setVolt));
+  // Ô dính số khác ("PF=0.8400/230V", chữ dính của tờ wintpower) không đọc: không biết số bắt đầu ở đâu.
+  for (const h of u.header || []) for (const c of CAT.cellsOf(h)) if (!VOLT_NOT.test(c)) { const m = c.match(VOLT_HEADS); if (m) out.push(...voltCells(m.join(";"))); }
+  return out;
+}
+// Dòng so với HSMT: "match" khi một điện áp dòng ghi cùng mức HSMT (cùng nhóm VOLT_GROUPS / đúng số; dải chứa một số của mức đó), "off" khi dòng có ghi điện áp so được
+// mà không cái nào cùng mức, null khi HSMT không nêu / dòng không ghi điện áp so được (ba pha: số < 300 V đứng một mình, "230V", không
+// biết là điện áp pha của hệ nào → không so). → { fit, row: [chữ ô], want } hoặc null.
+// HSMT một pha (soát #1717 D1; Khoa duyệt 15/12/2026, câu C2 của cau-hoi/soat-1695-1716-1717.md): một điện áp của dòng → các số đem so (điện áp pha /
+// một pha 100–260 V). Ô ghi một mình "230 V" và dải "220–240 V" so thẳng. Ô là điện áp của HỆ ba pha ("400/230 V", "415/240 V",
+// "220/380 V", "127/220 V") hay dải ba pha ("380–415 V") chỉ so khi chính dòng có căn cứ một pha (`rowPhaseOf` = 1); không thì không so
+// (0 điểm: không cộng, không trừ). Đảo lại cách cũ (#1717 bản đầu: mọi hệ ba pha so qua điện áp pha) = cho `rowPh` bỏ qua ở đây.
+function onePhaseVolts(x, rowPh) {
+  if (x.range) return x.lo <= 260 || rowPh === 1 ? [x] : [];
+  if (x.phase != null && rowPh !== 1) return [];
+  return [x.line, x.phase].filter((v) => v != null && v >= 100 && v <= 260).map((v) => ({ ...x, v }));
+}
+// rowPh: số pha của chính dòng (rowPhaseOf(u)?.phase), chỉ dùng cho HSMT một pha.
+export function voltFitOf(need, rv, rowPh = null) {
+  if (!need?.volts?.length || !rv?.length) return null;
+  const near = (v) => need.volts.some((h) => sameVolt(h, v));
+  // Dải "380–415 V" / "220–240 V": khớp khi chứa một số cùng mức HSMT (HSMT 400 V ↔ dải 380–390 V: 380 cùng nhóm → khớp; HSMT 440 V ↔
+  // dải 380–415 V: lệch).
+  const inRange = (x) => need.volts.some((h) => voltGroupOf(h).some((g) => g >= x.lo - 1e-6 && g <= x.line + 1e-6));
+  const cand = need.phase === 1 ? rv.flatMap((x) => onePhaseVolts(x, rowPh))
+    : rv.filter((x) => x.range || x.line >= 300 || x.phase != null).map((x) => ({ ...x, v: x.line }));
+  if (!cand.length) return null;
+  const hit = cand.filter((x) => (x.range ? inRange(x) : near(x.v)));
+  return { fit: hit.length ? "match" : "off", row: [...new Set((hit.length ? hit : cand).map((x) => x.text))], want: `${need.volts.join(" / ")} V${need.phase === 1 ? " (1 pha)" : ""}` };
+}
 // Of a source's "cyl" value ("12V", "12.V", "V12", "6L", "6 L", "6 in-line", "12 cylinders V type"): "inline", "v" or
 // null when it gives the count only.
 export function layoutOf(value) {
@@ -1871,10 +1988,11 @@ const FREQ_ASK_ROWS = [{ supplierId: "long-gen", n: 109, model: "LGPL-220EV", en
 // đã tra (sources/perkins/1001–1030) chỉ ghi MỘT tần số cho đúng model. Dòng NCC ghi tần số kia vẫn giữ, gắn "cần xác nhận tần số" (KHÔNG loại).
 // Model có tờ ghi cả hai tần số (2206C-E13TAG2/3, 1206A/D-E70TTAG1/2, 1104C-44TAG1, 2506A/C, 2806A/C/J, 4012-46TAG3A, 403A-15G2, 403D-15G,
 // 404D-22TG, 1706A-E93TAG1…) không có trong danh sách nên không còn bị coi là trái tờ hãng. `n` = số nguồn của hồ sơ perkins.
+// 2206D-E13TAG3 đã bỏ (14/12/2026): perkins.com có cả tờ 1.800 v/p [1002] lẫn tờ 1.500 v/p [1085].
 const MAKER_ONE_HZ = new Map([
   ["1104D44TG2", { hz: 50, n: 1006 }], ["1106A70TAG4", { hz: 50, n: 1007 }], ["1506AE88TAG1", { hz: 50, n: 1003 }],
   ["403A11G1", { hz: 50, n: 1023 }], ["403A15G1", { hz: 50, n: 1024 }], ["404A22G1", { hz: 50, n: 1028 }],
-  ["2206DE13TAG2", { hz: 60, n: 1002 }], ["2206DE13TAG3", { hz: 60, n: 1002 }], ["2506CE15TAG3", { hz: 60, n: 1015 }], ["2506DE15TAG1", { hz: 60, n: 1016 }],
+  ["2206DE13TAG2", { hz: 60, n: 1002 }], ["2506CE15TAG3", { hz: 60, n: 1015 }], ["2506DE15TAG1", { hz: 60, n: 1016 }],
 ]);
 export const makerOneHz = (e) => MAKER_ONE_HZ.get(e?.key) || null;
 const freqAskRow = (e, u, want) => FREQ_ASK_ROWS.find((x) => x.want === want && x.engine === e?.key && x.supplierId === u?.supplierId && [u?.n, ...(u?.also || []).map((a) => a.n)].includes(x.n) && String(CAT.cellsOf(u?.line || "")[0] ?? "").trim() === x.model);
@@ -1973,8 +2091,13 @@ export function hintsOf(text, extra = "", sizing = null) {
   const cq = comprReqOfRun(text, sizing).req;
   // Yêu cầu điều tốc / cách điện / IP / kích từ / tăng áp / dao động điện áp cho điểm bước chọn ứng viên (diem-thong-so-chuan, spec-wants.mjs).
   const wants = SW.wantsOf(technicalPart(text));
+  // Điện áp cần theo pha CUỐI của lượt (soát #1717 D2): gói nhiều cỡ dùng pha của cỡ (`sized.mins.phase`, đè `phase` của cả gói ở dưới)
+  // và chữ của cỡ (`sizeTextOf().all`: dòng nêu cỡ + dòng không gắn cỡ), không pha / chữ của cả gói (IB2600457659#0: máy 13,5 kW một pha
+  // 240 V từng nhận 416 V của hạng mục ba pha). Lượt của một phần (`runTextOf`) đã đọc chữ của phần đó.
+  const sizeAll = sized ? sizeTextOf(text, sizing.size, sizing.sizes)?.all : null;
+  const volt = voltNeedOf(sizeAll != null ? `${sizeAll}\n${String(extra ?? "").normalize("NFC")}` : t, sized ? sized.mins.phase ?? null : phaseOf(t));
   return { ...(cq && cq.kind !== "exact" ? { comprReq: cq } : {}), ...(Object.keys(wants).length ? { wants } : {}), engineMakes, trait, altMakes: names(CAT.ALT_BRANDS), ctrlMakes: ctrl, ctrlModels: CAT.controllersIn(t).filter((c) => c.model).map((c) => CAT.keyOf(c.model)),
-    freq: freqOfHsmt(t), ...(freqSilentOf(t) ? { freqSilent: true } : {}), ...(oemBan ? { oemBan } : {}), phase: phaseOf(t), cylLayout: cylLayoutOf(t), fuel: fuelOfHsmt(technicalPart(text)).fuel, madeRule: partOriginOfHsmt(text), ...squashTokens(t), ...engineMins(t), ...comprOf(t), ...(sized ? { multiSize: true, ...sized.mins } : {}), ...(sized?.note ? { sizeNote: sized.note } : {}) };
+    freq: freqOfHsmt(t), ...(freqSilentOf(t) ? { freqSilent: true } : {}), ...(oemBan ? { oemBan } : {}), phase: phaseOf(t), ...(volt ? { volt } : {}), cylLayout: cylLayoutOf(t), fuel: fuelOfHsmt(technicalPart(text)).fuel, madeRule: partOriginOfHsmt(text), ...squashTokens(t), ...engineMins(t), ...comprOf(t), ...(sized ? { multiSize: true, ...sized.mins } : {}), ...(sized?.note ? { sizeNote: sized.note } : {}) };
 }
 // The engine minimums the HSMT states ("Dung tích xy lanh ≥ 11,05 L", "Tối thiểu 06 xi lanh"), one value each: a tender
 // of several gensets that gives two values is left alone. candidates() ranks an engine a source shows below them lower
@@ -3173,13 +3296,40 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // Đường bản chuẩn (cờ BẬT, K1 Khoa 01/12/2026): SỐ + `ids` từ doc, cờ hình học + nhóm chép bảng từ doc (K2), CÙNG luật.
       const stdAll = (key) => STD.stdVotes(key === "cyl" ? sx.cyl : key === "disp" ? sx.disp : sx.compr, key === "cyl" ? STD.READ_CYL : key === "disp" ? STD.READ_DISP : STD.READ_COMPR, inRun);
       const stdMaj = (d, key) => STD.voteOf(d.all, key, { geo: geoVoteOn() ? d.geo : null, voter: d.voter, tally: CAT.tally });
+      // Tờ hãng đúng mã thắng số NCC khác (tỉ số nén, dung tích; STD.sheetKeep, soát #1696). Phiếu tờ: fact `sheet` (đường cũ) hoặc
+      // phiếu bản chuẩn của NCC có tờ đó mà số khớp số tờ đến độ làm tròn (bản chuẩn không ghi mục nào là của tờ). `sheetUsed`: khoá
+      // mà luật đã bỏ phiếu NCC khác hoặc chính NCC của dòng ghi khác tờ (`split`) → kết quả sheetKeep, ghi vào lý do (bySheet).
+      const sheetUsed = new Map();
+      const ownVote = (f) => (f.supplierId ?? u.supplierId) === u.supplierId;
+      const sheetSide = (all, fs, key, read, tag = key) => {
+        const sf = fs.filter((f) => f.sheet && f.key === key);
+        if (!sf.length) return null;
+        const sv = sf.map(read), ids = new Set(sf.map((f) => f.supplierId));
+        if (sv.some((x) => typeof x !== "number" || !Number.isFinite(x))) return null;
+        const isSheet = ([f, x]) => (f.sheet ? sf.includes(f) : ids.has(f.supplierId) && typeof x === "number" && sv.some((v) => STD.roundCompat(x, v)));
+        const r = STD.sheetKeep(all, isSheet, ownVote);
+        if (r && (r.dropped || r.split)) sheetUsed.set(tag, r);
+        return r;
+      };
+      const bySheet = (k) => {
+        const r = sheetUsed.get(k);
+        if (!r) return "";
+        return ` (theo tờ hãng đúng mã${r.dropped ? ", số NCC khác trái tờ không tính" : ""}${r.split ? `, ${u.supplierId} ghi khác tờ: tờ lẫn số của ${u.supplierId} đều khác HSMT` : ""})`;
+      };
       const below = (key, min, read) => {
         if (sx && (key === "cyl" ? sx.cyl : key === "disp" ? sx.disp : null)) {
-          const d = stdAll(key), mj = min && MAJ_KEYS.has(key) ? stdMaj(d, key) : null, r = STD.lowOf(d.all, min, mj);
+          let d = stdAll(key);
+          const sk = key === "disp" ? sheetSide(d.all, ef, key, (f) => read(f.value, f)) : null;
+          if (sk) d = { ...d, all: sk.all };
+          // Số đông dung tích (Khoa 19/11/2026) vẫn quyết trước: chính NCC ghi khác tờ (`split`) chỉ giữ dòng khi KHÔNG có số đông
+          // (lowOf không số đông = mọi số còn lại, tờ + chính NCC, dưới ngưỡng mới loại). Bỏ số đông thì số sai của chính NCC mở dòng
+          // (liangzi "126" → 12,6 L cho 1104C-44TAG2 4,41 L; đo 14/12/2026).
+          const mj = min && MAJ_KEYS.has(key) ? stdMaj(d, key) : null, r = STD.lowOf(d.all, min, mj);
           if (r) srcOf[key] = { std: true, ...(r.mj ? { win: r.mj.win, votes: r.mj.votes, ...(r.mj.group ? { group: r.mj.group, exact: r.x } : {}) } : {}) };
           return r ? r.x : null;
         }
-        const all = [...rf, ...(u.specs || [])].filter((f) => f.key === key).map((f) => [f, read(f.value, f)]);
+        const all0 = [...rf, ...(u.specs || [])].filter((f) => f.key === key).map((f) => [f, read(f.value, f)]);
+        const sk = key === "disp" ? sheetSide(all0, ef, key, (f) => read(f.value, f)) : null, all = sk ? sk.all : all0;
         const mj = min && MAJ_KEYS.has(key) ? majOf(all, key) : null, r = STD.lowOf(all, min, mj);
         // Dung tích: so chặt bằng số chính xác nhất của nhóm thắng (DP222CB {21.9, 21.927} ↔ ≥ 21.927 đạt; Y490D 2.67 ↔ ≥ 2.672 loại).
         // Normalized: a source giving a figure the layer cannot compare (no unit, cc...) is "Chưa rõ": the row is not left out.
@@ -3223,16 +3373,20 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const traitMake = hints.trait?.engineMake;
       if (traitMake && !(e.make || "").split(" / ").includes(traitMake)) { ruled.push("trait"); why.push(`HSMT ghi ${hints.trait.engineTerms.map((x) => x.term).join(", ")} (đặc thù động cơ ${traitMake}), động cơ ${e.make ? `hãng ${e.make}` : "chưa rõ hãng"}`); }
       const byMaj = (k) => (srcOf[k]?.std ? ` (bản chuẩn${srcOf[k].win != null ? `, số đông nhà cung cấp: ${Object.entries(srcOf[k].votes).map(([v, c]) => `${v} × ${c}`).join(", ")}` : ""})` : srcOf[k]?.win != null ? ` (số đông nhà cung cấp: ${Object.entries(srcOf[k].votes).map(([v, c]) => `${v} × ${c}`).join(", ")})` : "");
-      if (dl != null) { score -= 600; ruled.push("disp"); why.push(`dung tích ${dl} L < ${hints.minDisp} L HSMT yêu cầu${byMaj("disp")}`); }
+      if (dl != null) { score -= 600; ruled.push("disp"); why.push(`dung tích ${dl} L < ${hints.minDisp} L HSMT yêu cầu${byMaj("disp")}${bySheet("disp")}`); }
       // Past the largest displacement the HSMT allows: by the value the suppliers agree on (majority, voters merged as for
       // the minimum; Khoa 19/11/2026 "có"), else by every source as before.
       // Cờ BẬT + model có số dung tích trong bản chuẩn: lá phiếu từ doc (stdVotes), CÙNG luật.
-      const sdMax = sx?.disp && hints.maxDisp ? stdAll("disp") : null;
-      const dhF = sdMax ? sdMax.all : hints.maxDisp ? given.filter((f) => f.key === "disp").map((f) => [f, dispOf(f.value, f)]) : [];
+      let sdMax = sx?.disp && hints.maxDisp ? stdAll("disp") : null;
+      const dhF0 = sdMax ? sdMax.all : hints.maxDisp ? given.filter((f) => f.key === "disp").map((f) => [f, dispOf(f.value, f)]) : [];
+      // Tờ hãng đúng mã thắng số NCC khác (STD.sheetKeep), như ngưỡng dưới.
+      const skMax = dhF0.length ? sheetSide(dhF0, ef, "disp", (f) => dispOf(f.value, f), "maxDisp") : null;
+      const dhF = skMax ? skMax.all : dhF0;
+      if (skMax && sdMax) sdMax = { ...sdMax, all: dhF };
       const mjMax = dhF.length && MAJ_KEYS.has("disp") ? (sdMax ? stdMaj(sdMax, "disp") : majOf(dhF, "disp")) : null;
       // Trần so như main (× 1,005), bằng số chính xác nhất của nhóm thắng (web/spec-std.js overOf).
       const over = hints.maxDisp ? STD.overOf(dhF, hints.maxDisp, mjMax) : null;
-      if (over) { score -= 600; ruled.push("maxDisp"); if (mjMax) srcOf.maxDisp = { ...(sdMax ? { std: true } : {}), win: mjMax.win, votes: mjMax.votes, group: mjMax.group, exact: over.x }; else if (sdMax) srcOf.maxDisp = { std: true }; why.push(`dung tích ${over.x} L > ${hints.maxDisp} L HSMT cho phép${byMaj("maxDisp")}`); }
+      if (over) { score -= 600; ruled.push("maxDisp"); if (mjMax) srcOf.maxDisp = { ...(sdMax ? { std: true } : {}), win: mjMax.win, votes: mjMax.votes, group: mjMax.group, exact: over.x }; else if (sdMax) srcOf.maxDisp = { std: true }; why.push(`dung tích ${over.x} L > ${hints.maxDisp} L HSMT cho phép${byMaj("maxDisp")}${bySheet("maxDisp")}`); }
       if (cl != null) { score -= 600; ruled.push("cyl"); why.push(`${cl} xi lanh < ${hints.minCyl} HSMT yêu cầu${byMaj("cyl")}`); }
       // The HSMT gives the bare count (cylExact, Khoa 2026-11-17): another count by every source that gives one, the
       // row's own cell first ("12V", "12.V"), is left out too (a 12-cylinder engine for "6 xy lanh"). Sources that
@@ -3320,7 +3474,12 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       }
       // Số pha của dòng (Khoa 24/11/2026, `rowPhaseOf`), hai chiều: dòng có căn cứ khác số pha HSMT đòi thì loại. Gói đòi một pha mà dòng
       // không có căn cứ pha nào thì giữ, cần xác nhận; gói không nêu rõ số pha mà dòng ghi một pha cũng giữ, cần xác nhận.
-      const rowPh = rowPhaseOf(u), phWhy = rowPh && (rowPh.basis || `bảng NCC ghi ${rowPh.phase === 1 ? "một" : "ba"} pha («${rowPh.text}»)`);
+      // Điện áp của chính dòng so điện áp HSMT (dien-ap-hsmt, Khoa 15/12/2026; voltFitOf): khớp cộng, lệch trừ VOLT_POINTS, không loại.
+      // HSMT một pha: hệ ba pha "400/230 V" chỉ so khi chính dòng có căn cứ một pha (D1 soát #1717, onePhaseVolts).
+      const rowPh = rowPhaseOf(u), vFit = voltPoints() > 0 ? voltFitOf(hints.volt, rowVoltsOf(u), rowPh?.phase ?? null) : null;
+      if (vFit?.fit === "match") { score += voltPoints(); why.push(`điện áp ${vFit.row.join(" / ")} khớp HSMT ${vFit.want}`); }
+      else if (vFit?.fit === "off") { score -= voltPoints(); why.push(`điện áp ${vFit.row.join(" / ")} lệch HSMT ${vFit.want}: xếp sau, cần hỏi NCC bản đúng điện áp`); }
+      const phWhy = rowPh && (rowPh.basis || `bảng NCC ghi ${rowPh.phase === 1 ? "một" : "ba"} pha («${rowPh.text}»)`);
       if (rowPh && hints.phase && rowPh.phase !== hints.phase) { score -= 600; ruled.push("phase"); why.push(`${phWhy}, HSMT yêu cầu ${hints.phase} pha`); }
       else if (hints.phase === 1 && !rowPh) why.push("cần xác nhận số pha: dòng không ghi số pha, HSMT yêu cầu 1 pha");
       else if (!hints.phase && rowPh?.phase === 1) why.push(`cần xác nhận số pha: ${phWhy}, HSMT không nêu rõ số pha`);
@@ -3348,20 +3507,30 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // Tỉ số nén HSMT ghi trơ là số chính xác (Khoa 21/11/2026, IB2600603983: "cần phải khớp với yêu cầu của hsmt"): cùng
       // một thước với bước chấm (comprOff). Nguồn không ghi / mâu thuẫn / không đọc được thì giữ dòng. Gói nhiều cỡ không
       // xét: comprOf đọc cả HSMT, chưa biết con số thuộc cỡ nào.
+      // Phiếu tỉ số nén của động cơ: bản chuẩn khi có (trừ mã COMPR_SAME), không thì fact của động cơ + mã gốc COMPR_SAME; rồi luật
+      // tờ hãng đúng mã (sheetSide → STD.sheetKeep). → { std, all: [[fact, số | null]], split }.
+      const comprVotes = () => {
+        const fs = [...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])], std = !!(sx?.compr && !COMPR_SAME.has(e.key));
+        const all = std ? stdAll("compr").all : fs.filter((f) => f.key === "compr").map((f) => [f, comprFig(f.value)]);
+        const sk = sheetSide(all, std ? ef : fs, "compr", (f) => comprFig(f.value));
+        return { std, all: sk ? sk.all : all, split: !!sk?.split };
+      };
       if (hints.comprExact && hints.compr != null && !hints.multiSize) {
         // Mã có tiền tố nước ("UK 4006-23TAG2A") là mã gốc do NCC ghi kèm nơi sản xuất: dùng số của mã gốc.
         // Cờ BẬT + model có tỉ số nén trong bản chuẩn (trừ mã COMPR_SAME: bản chuẩn không biết hai mã là một): giá trị đứng
         // đầu của bản chuẩn thay luật "mọi nguồn một số".
         // Cờ BẬT + model có tỉ số nén trong bản chuẩn (trừ mã COMPR_SAME: bản chuẩn không biết hai mã là một): số của doc (NCC
         // của lượt), CÙNG luật comprOffOf "mọi số là một số đến độ làm tròn, khác số HSMT".
-        const sdC = sx?.compr && !COMPR_SAME.has(e.key) ? stdAll("compr").all.map(([, x]) => x) : null;
-        const offStd = sdC && STD.comprOffOf(sdC, hints.compr) ? [...new Set(sdC)] : null;
-        const off = sdC ? null : comprOff([...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])], hints.compr);
-        if (offStd) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${offStd.join(" / ")} (bản chuẩn), HSMT ghi ${hints.compr}:1`); }
-        if (off) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(off.map((f) => String(f.value).trim()))].join(" / ")}, HSMT ghi ${hints.compr}:1`); }
+        // Tờ hãng đúng mã thắng số NCC khác (comprVotes → STD.sheetKeep, soát #1696); chính NCC của dòng ghi số khác tờ (`split`):
+        // loại khi cả tờ lẫn số của chính dòng đều khác số HSMT.
+        const cvS = comprVotes(), xsC = cvS.all.map(([, x]) => x), offC = STD.comprOffOf(xsC, hints.compr, cvS.split);
+        const offStd = cvS.std && offC ? [...new Set(xsC)] : null;
+        const off = !cvS.std && offC ? cvS.all.map(([f]) => f) : null;
+        if (offStd) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${offStd.join(" / ")} (bản chuẩn), HSMT ghi ${hints.compr}:1${bySheet("compr")}`); }
+        if (off) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(off.map((f) => String(f.value).trim()))].join(" / ")}, HSMT ghi ${hints.compr}:1${bySheet("compr")}`); }
         // Điểm cộng (diem-thong-so-chuan): mọi số nguồn khớp số HSMT ghi (cùng thước làm tròn comprFit) → +60; không nguồn → cần xác nhận.
         if (specPointsOn() && !offStd && !off) {
-          const xs = sdC || [...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])].filter((f) => f.key === "compr").map((f) => comprFig(f.value));
+          const xs = xsC;
           const v = STD.comprVerdictOf(xs, { kind: "exact", x: hints.compr });
           if (v === "met") { score += SW.POINTS.compression; why.push(`tỉ số nén ${[...new Set(xs)].join(" / ")} khớp HSMT ${hints.compr}:1`); }
           else specAsk.push(v === "none" ? "tỉ số nén" : "tỉ số nén (nguồn ghi khác nhau)");
@@ -3372,12 +3541,13 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // không đọc được, có số thoả, không nguồn → giữ.
       let comprMet = false, specFail = false, specBasis = null;
       if (hints.comprReq) {
-        const sdQ = sx?.compr && !COMPR_SAME.has(e.key) ? stdAll("compr").all.map(([, x]) => x) : null;
+        // Phiếu sau luật tờ hãng đúng mã (comprVotes); comprVerdictOf "not_met" = mọi số còn lại (tờ + chính NCC) ngoài yêu cầu.
+        const cvQ = comprVotes(), sdQ = cvQ.std;
         // Fact: số chữ số lẻ như nguồn viết (comprDecs); bản chuẩn gộp "17" / "17.0" làm một mục nên tính từ số (nghiêng về giữ dòng).
-        const fq = sdQ ? null : [...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])].filter((f) => f.key === "compr");
-        const xs = sdQ || fq.map((f) => comprFig(f.value));
+        const fq = sdQ ? null : cvQ.all.map(([f]) => f);
+        const xs = cvQ.all.map(([, x]) => x);
         const cv = STD.comprVerdictOf(xs, hints.comprReq, fq ? fq.map((f) => comprDecs(f.value)) : null);
-        if (cv === "not_met") { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(xs)].join(" / ")}${sdQ ? " (bản chuẩn)" : ""}, HSMT yêu cầu ${comprReqText(hints.comprReq)}`); }
+        if (cv === "not_met") { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(xs)].join(" / ")}${sdQ ? " (bản chuẩn)" : ""}, HSMT yêu cầu ${comprReqText(hints.comprReq)}${bySheet("compr")}`); }
         // Điểm cộng (diem-thong-so-chuan, Khoa 14/12/2026): mọi số nguồn thoả → +60; số thoả lẫn số không / không nguồn → cần xác nhận.
         else if (specPointsOn() && cv === "met") { comprMet = true; score += SW.POINTS.compression; why.push(`tỉ số nén ${[...new Set(xs)].join(" / ")}${sdQ ? " (bản chuẩn)" : ""} đạt HSMT ${comprReqText(hints.comprReq)}`); }
         else if (specPointsOn()) specAsk.push(cv === "none" ? "tỉ số nén" : "tỉ số nén (nguồn ghi khác nhau)");
@@ -5793,6 +5963,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     }
     engineSheetChecks(c, result.requirements || [], c.engine?.model ? engSheets.get(CAT.keyOf(c.engine.model)) : null, ratingsFor(RT.alt, c.alternator?.model), row);
     confirmChecks(c, result.requirements || []);
+    voltChecks(c, result.requirements || [], row);
     freqAskCheck(c, result.requirements || [], row, built, sup);
     altDocChecks(c, result.requirements || [], altAttrs);
     vregChecks(c, result.requirements || [], factsOf(c, "alternator"));
@@ -8518,6 +8689,37 @@ export function pfChecks(c, reqs, row) {
     putCheck(c, o.x, { item: r.item, requirement: r.requirement, hsmtQuote: r.quote || "", offered: `cosφ = ${figVi(p.kW)} kW / ${figVi(p.kVA)} kVA = ${figVi(v, 3)} (${rating === "prime" ? "Prime" : "Standby"})`, sourceQuote: row.line, part: "genset", level: r.level || "core", status: "met", byCode: true,
       conversions: [{ ...conv, value: v, unit: f.unit, label: f.label, basis: f.basis }], note: `Code tính ${f.label} từ cột ${rating === "prime" ? "Prime" : "Standby"} của dòng tổ máy.${Math.abs(v - want) > 1e-9 ? ` ${figVi(v, 3)} khác ${figVi(want)} trong mức làm tròn số kVA của bảng (±0,005).` : ""}` });
     break;
+  }
+  return c;
+}
+// Điện áp ở bước chấm (dien-ap-hsmt, Khoa duyệt 15/12/2026): điện áp chính dòng tổ máy của cấu hình ghi (rowVoltsOf) so yêu cầu điện áp
+// (code `voltage`) theo voltFitOf. Lệch → "chưa rõ" (cần NCC xác nhận bản đúng điện áp), KHÔNG "không đạt" (lệch không loại cấu hình),
+// nên scoreOf xếp cấu hình lệch sau cấu hình cùng mức như một điểm còn mở; cùng mức → giữ như cũ (stdChecks / confirmChecks). Chỉ check
+// đang chưa rõ / cần xác nhận hay do luật này ghi lượt trước (`voltRule`); check agent chấm đạt / không đạt giữ nguyên. Chạy SAU
+// confirmChecks (nó đổi "chưa rõ" của yêu cầu điện áp thành "xác nhận khi đặt hàng"); dòng hết lệch thì trả lại như confirmChecks để.
+export function voltChecks(c, reqs, row) {
+  for (const r of reqs || []) {
+    if (r.code !== "voltage" || r.byCode || r.part === "engine" || r.part === "controller") continue;
+    const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item));
+    const t = `${r.item || "Điện áp"}: ${r.requirement || ""}\n${r.item || "Điện áp"}: ${r.quote || ""}`;
+    const need = voltNeedOf(t, phaseOf(t) ?? rowPhaseOf(row)?.phase ?? null), fit = row ? voltFitOf(need, rowVoltsOf(row), rowPhaseOf(row)?.phase ?? null) : null;
+    const mine = x?.voltRule;
+    // Cùng mức: giữ như cũ — "đạt" chỉ khi dòng ghi đúng các số HSMT (stdChecks, 2026-11-10: 400/230 V không chứng minh 380/220 V),
+    // còn lại "xác nhận khi đặt hàng" (confirmChecks). Luật này chỉ hạ check khi điện áp dòng ghi LỆCH mức HSMT.
+    if (!fit || fit.fit === "match") {
+      // Lượt trước luật này ghi, nay dòng không còn so được: như confirmChecks để cho yêu cầu không có check của nguồn.
+      if (mine) {
+        const k = confirmKindOf(r);
+        c.checks = c.checks.filter((y) => y !== x);
+        if (k) c.checks.push({ item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: "", part: r.part || "genset", level: r.level === "option" ? "option" : "core", status: "confirm", confirm: k, byCode: true, note: "Code ghi: nguồn của cấu hình không nói tới điểm này." });
+      }
+      continue;
+    }
+    if (x && !mine && (x.status === "met" || x.status === "not_met" || x.unverified || x.conflict)) continue;
+    const src = [row.line, ...(row.header || [])].find((l) => l && fit.row.some((s) => l.includes(s.replace(/\s+/g, " ").trim()))) || row.line || "";
+    const check = { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: `${fit.row.join(" / ")} (dòng tổ máy)`, sourceQuote: src, part: r.part || "genset", level: r.level || "core", byCode: true, voltRule: true,
+      status: "unclear", note: `Code so điện áp dòng tổ máy ghi (${fit.row.join(" / ")}) với HSMT ${fit.want}: lệch, cần nhà cung cấp xác nhận có bản đúng điện áp.` };
+    if (x) { for (const k of ["confirm", "unverified", "hint"]) delete x[k]; Object.assign(x, check); } else c.checks = [...(c.checks || []), check];
   }
   return c;
 }

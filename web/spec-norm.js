@@ -810,8 +810,10 @@
     for (const seg of V.split(/[/,;，]|\band\b/i)) {
       const q = QUAL.filter(([re]) => re.test(seg)).map(([, x]) => x);
       // Level tokens: "Tier 4 Final", "T3", "Stage IIIA", "国Ⅱ" (NFKC: 国II), "Euro 5", "IMO II", a bare "V".
+      // "Tier 4i" / "T4i" (us-gal-tier4i, điều phối 15/12/2026): chữ "i" viết liền là Interim như nguồn ghi → mức "4i" (trước đây
+      // token chỉ nhận "4" nên mất chữ "i"; levelOf vốn đọc "4I" thành "4i"). Chỉ "i" LIỀN số và hết từ: "Tier 3 i.e." / "4 in" không khớp.
       const toks = [];
-      for (const m of seg.matchAll(/(\bepa\b|\bus\b|\beu\b|\bcn\b|\bchina\b|tier|stage|\bt(?=\s*\d)|国|euro|imo)\s*(?:(stage|tier)\s*)?([ivx]+\s*[ab]?|[1-6]\s*(?:[ab]\b|f\b|final\b|interim\b)?|[一二三四五六])/gi)) {
+      for (const m of seg.matchAll(/(\bepa\b|\bus\b|\beu\b|\bcn\b|\bchina\b|tier|stage|\bt(?=\s*\d)|国|euro|imo)\s*(?:(stage|tier)\s*)?([ivx]+\s*[ab]?|[1-6](?:i\b|\s*(?:[ab]\b|f\b|final\b|interim\b))?|[一二三四五六])/gi)) {
         // R312: the scale word after a qualifier ("EPA Stage III") is kept too, so the conflict check below sees it.
         const lv = levelOf(m[3]); if (lv) toks.push({ word: m[1].toLowerCase(), inner: (m[2] || "").toLowerCase(), lv, text: m[0].trim() });
       }

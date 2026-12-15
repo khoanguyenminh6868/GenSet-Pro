@@ -613,6 +613,40 @@
       return { label: `${x.head ? `${x.head}: ` : ""}${x.text}`, note: x.notes.join("; ") };
     }));
   }
+  // ---------- gop-nhan-dong-co (Khoa 15/12/2026 đáp C2 soát #1696: "làm gộp nhãn luôn") ----------
+  // Số HÃNG của nhóm công suất trên mục "Thông số động cơ" (catEngSplit): CÙNG một số mà các tờ hãng ghi hai đơn vị cùng nghĩa — "kWm"
+  // (catalog perkins-power-selector, theo Hz) và "kW" công suất NET (tờ perkins.com, theo rpm) — thành MỘT ô "<số> kWm"; chữ của từng
+  // tờ giữ trong ghi chú ("tờ hãng ghi: 41 kWm (…); 41 kW (…)"). Chỉ gộp khi: một số (không khoảng, không hai số), cùng một mức (prime
+  // hoặc standby, mọi mục của cả hai ô cùng mức, mức có ghi), mục "kW" đều ghi net, mục "kWm" không ghi gross, và tần số / tốc độ
+  // không trái nhau (50 Hz ↔ 1500 rpm, 60 Hz ↔ 1800 rpm; mục không ghi cả hai không chặn). Còn lại để riêng như trước. Chỉ màn hiện:
+  // bản chuẩn, Gợi ý cấu hình, ô lọc không đổi (web/spec-std.js nằm trong dấu bản chuẩn nên luật ở đây).
+  // values: `values` của GenbidSpecStd.groupOf("power", phần hãng, …); fields: phần hãng (makerSplit().mk) → [{ label, note, merged? }].
+  const FREQ_OF_RPM = { 1500: 50, 1800: 60 };
+  // `noteOf` (tuỳ chọn): chữ điều kiện của ô KHÔNG gộp ({ note, lines? }); màn truyền `mkNote` của catEngSplit (dòng "•", tach-dieu-kien).
+  function mkPowerMerge(values, fields, noteOf) {
+    const S = root.GenbidSpecStd, condNote = (v) => (v.conds?.some((c) => c.label) ? `điều kiện: ${v.conds.map((c) => c.label).filter(Boolean).join(", ")}` : "");
+    const plain = (v) => ({ label: v.label, ...(noteOf ? noteOf(v) : { note: condNote(v) }) });
+    if (!S || !Array.isArray(values)) return [];
+    const entries = S.powerEntries(fields || {}), unitOf = (e) => (e.unit === "kWm" ? "kWm" : "kW");
+    // Mục của một ô: cùng cột kwm, cùng số, cùng cờ một nguồn, cùng chữ đơn vị (đúng khoá của powerOf).
+    const of = (v) => entries.filter((e) => e.col === "kwm" && !e.range && e.nums.length === 1 && v.nums?.length === 1 && e.nums[0] === v.nums[0] && !!e.oneSource === !!v.oneSource && v.label === `${String(e.nums[0]).replace(".", ",")} ${unitOf(e)}`);
+    const freq = (e) => { const a = e.hz || null, b = e.rpm ? FREQ_OF_RPM[e.rpm] || `r${e.rpm}` : null; return a && b && a !== b ? "x" : a || b; };
+    const ok = (mw, kw) => {
+      const all = [...mw, ...kw], rs = new Set(all.map((e) => e.rating)), fs = new Set(all.map(freq).filter((x) => x != null));
+      return mw.length && kw.length && rs.size === 1 && !rs.has(null) && kw.every((e) => e.basis === "net") && mw.every((e) => e.basis !== "gross") && !fs.has("x") && fs.size <= 1;
+    };
+    const used = new Set(), out = [];
+    for (const v of values) {
+      if (used.has(v)) continue;
+      const mate = v.col === "kwm" && !v.range && v.nums?.length === 1 ? values.find((w) => w !== v && !used.has(w) && w.col === "kwm" && !w.range && w.nums?.length === 1 && w.nums[0] === v.nums[0] && !!w.oneSource === !!v.oneSource && w.label !== v.label) : null;
+      const [mv, kv] = mate ? (/ kWm$/.test(v.label) ? [v, mate] : [mate, v]) : [];
+      if (!mate || !/ kWm$/.test(mv.label) || !/ kW$/.test(kv.label) || !ok(of(mv), of(kv))) { out.push(plain(v)); continue; }
+      used.add(mate);
+      const w = (x) => `${x.label}${x.conds?.some((c) => c.label) ? ` (${x.conds.map((c) => c.label).filter(Boolean).join(", ")})` : ""}`;
+      out.push({ label: mv.label, note: `cùng số, tờ hãng ghi: ${w(mv)}; ${w(kv)}`, merged: [mv.label, kv.label] });
+    }
+    return out;
+  }
   function partEngineHtml(doc, makers, env = {}) {
     const sp = makers ? partSplit(doc, makers) : null;
     if (!sp) return `<div class="muted small tmmknosplit">${esc(MK_NOSPLIT)}</div>` + partHtml("engine", doc, env);
@@ -648,6 +682,18 @@
     return count + dl(idRows.join("") + rows.map((r) => head(r.f) + `<dd data-tmp="${r.f.id}">${r.own || `<div class="muted small mkno">${esc(MK_NONE)}</div>`}${r.n ? nccFold(nccSum(r.n, r.ids, r.one), r.body) : ""}</dd>`).join("")) + emptyFold(none);
   }
 
+  // ---------- tach-dieu-kien (Khoa 15/12/2026, C1 cau-hoi/sua-1742) ----------
+  // Một số công suất mà các mục ghi với một hay nhiều bộ điều kiện (`conds` của GenbidSpecStd.powerOf: mỗi bộ = mức, tốc độ, tần số, gross / net
+  // của một hay nhiều mục, chữ nối ", " ở `powerCond`): mỗi bộ một DÒNG, các phần trong bộ nối " · ", chữ từng phần giữ nguyên. Chỉ chữ
+  // hiển thị (bản chuẩn, Gợi ý, ô lọc không đổi; spec-std.js nằm trong dấu bản chuẩn nên tách ở đây). Không có chữ thì "" (trang thay
+  // bằng câu của nó). Khoa 15/12/2026 (C1, C2 cau-hoi/tach-dieu-kien): ô chỉ MỘT bộ cũng xuống dòng như ô nhiều bộ, trang bỏ chữ
+  // "điều kiện:" khỏi ngoặc; giữ "công suất net / gross". → null khi không có bộ nào | [chuỗi], cùng thứ tự `labels`.
+  const COND_PART_SEP = ", ";
+  function condLines(labels) {
+    const xs = Array.isArray(labels) ? labels.map((l) => String(l ?? "")) : [];
+    return xs.length ? xs.map((l) => l.split(COND_PART_SEP).join(" · ")) : null;
+  }
+
   // Số giá trị bản chuẩn mà chi tiết vẽ (mỗi mục một dòng): suppliers/tab-to-may-so.mjs so với số mục của doc trên mọi model.
   const shownCount = (std) => FIELDS.reduce((a, f) => a + itemsOf(f.id, std?.fields?.[f.id]).length, 0);
 
@@ -658,4 +704,6 @@
   Object.assign(api, { lister }); // tang-toc-to-may: dòng riêng như trên
   Object.assign(api, { ctlOf, ctlCands, ctlPick }); // to-may-bdk: dòng riêng như trên
   Object.assign(api, { MK_NONE, MK_NOSPLIT, ENGINE_CAT_KEY, partSplit, partEngineHtml, partSheetVals }); // man-dong-co-3: dòng riêng như trên
+  Object.assign(api, { mkPowerMerge }); // gop-nhan-dong-co: dòng riêng như trên
+  Object.assign(api, { condLines }); // tach-dieu-kien: dòng riêng như trên
 })(typeof window !== "undefined" ? window : globalThis);

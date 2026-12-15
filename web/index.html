@@ -315,6 +315,8 @@ html.gb-busy,html.gb-busy *{cursor:progress}
 .kv.kvw{grid-template-columns:fit-content(260px) minmax(0,1fr);column-gap:20px}
 /* Chi tiết động cơ / đầu phát / bộ điều khiển (Khoa 13/12/2026), và chi tiết tổ máy (`dl.tmkv` của to-may.js, Khoa 14/12/2026): mọi lưới nhãn / giá trị cùng một cột nhãn hẹp; bảng dòng nguồn của mọi nhà cung cấp cùng độ rộng cột. */
 .kv.kvd{grid-template-columns:minmax(110px,210px) minmax(0,1fr)}
+/* Nhiều bộ điều kiện của một số (tach-dieu-kien, Khoa 15/12/2026): mỗi bộ một dòng, thụt dưới số; chữ dài xuống dòng, không cắt. */
+.mkconds{padding-left:4px;overflow-wrap:anywhere}.mkconds>div{margin:1px 0;padding-left:1em;text-indent:-1em}.mkconds>div::before{content:"•";display:inline-block;width:1em;text-indent:0;text-align:center}
 @media (max-width:640px){.kv.kvd{grid-template-columns:minmax(0,38%) minmax(0,1fr)}}
 @media (min-width:641px){.supspec .suptable.catrows{table-layout:fixed;min-width:640px}.catrows col.c-gs{width:15%}.catrows col.c-pw{width:23%}.catrows col.c-sp{width:24%}}
 .supspec .suptable.catrows td{white-space:normal;overflow-wrap:anywhere}
@@ -4570,8 +4572,17 @@ const catStdTag = () => h` <span class="chip mut" title="${CAT_STD_TIP}">bản c
 // giá trị một nguồn internet.
 const catStdSupText = (v) => (v.oneSource ? "một nguồn internet, chưa nhà cung cấp nào ghi" : v.unknown ? "chưa rõ số nhà cung cấp" : `${v.suppliers} nhà cung cấp`);
 // Công suất động cơ: điều kiện nguồn ghi (loại liên tục / dự phòng, tốc độ) và số NCC từng điều kiện; chỉ in khi có điều kiện.
-const catStdCondText = (v) => (v.conds && v.conds.some((c) => c.label) ? `; điều kiện nguồn ghi: ${v.conds.map((c) => `${c.label || "không ghi điều kiện"} (${c.suppliers})`).join(", ")}` : "");
-const catStdValueHtml = (v) => h`<div><b>${v.value}</b> <span class="muted small">(${catStdSupText(v)}${v.written ? `; nguồn ghi ${v.written.map((w) => `${w.label} (${w.suppliers})`).join(", ")}, chỉ khác độ làm tròn` : ""}${catStdCondText(v)})</span></div>`;
+// Điều kiện nguồn ghi của một số công suất (tach-dieu-kien, Khoa 15/12/2026 C1 / C2): MỖI bộ (cả khi chỉ một bộ) một dòng "•" dưới
+// số, các phần nối " · " (GenbidToMay.condLines, chỉ chữ hiển thị); ngoặc sau số không còn chữ "điều kiện:". Thiếu to-may.js
+// (`catCondLines` null) thì giữ chữ một dòng trong ngoặc như trước. `catCondLinesHtml(null)` = "".
+// Số NCC của bộ chỉ in khi từ 2 trở lên (Khoa 15/12/2026, cau-hoi/tach-dieu-kien-c1 C1: bộ 1 NCC không ghi "(1)").
+const catStdCondItems = (v) => (v.conds && v.conds.some((c) => c.label) ? v.conds.map((c) => `${c.label || "không ghi điều kiện"}${c.suppliers === 1 ? "" : ` (${c.suppliers})`}`) : []);
+const catCondLines = (xs) => window.GenbidToMay?.condLines?.(xs) || null;
+const catCondLinesHtml = (ls) => (ls ? h`<div class="mkconds muted small">${raw(ls.map((l) => h`<div>${l}</div>`).join(""))}</div>` : "");
+// Ngoặc sau số hãng ("số của hãng …"); chữ rỗng thì không in "()".
+const catMkHead = (t) => (t ? h` <span class="muted small">(${t})</span>` : "");
+const catStdCondText = (v) => { const xs = catStdCondItems(v); return !xs.length || catCondLines(xs) ? "" : `; điều kiện nguồn ghi: ${xs.join(", ")}`; };
+const catStdValueHtml = (v) => h`<div><b>${v.value}</b> <span class="muted small">(${catStdSupText(v)}${v.written ? `; nguồn ghi ${v.written.map((w) => `${w.label} (${w.suppliers})`).join(", ")}, chỉ khác độ làm tròn` : ""}${catStdCondText(v)})</span>${raw(catCondLinesHtml(catCondLines(catStdCondItems(v))))}</div>`;
 // Định mức đầu phát theo bản chuẩn (man-thong-so-dau-phat): bảng MỖI DÒNG một điện áp, mỗi dòng đủ điều kiện nguồn ghi; điều kiện
 // null hiện "nguồn không ghi" (không mặc định liên tục / 40 °C / hệ số công suất). Cột mà mọi dòng của model đều null không vẽ,
 // nói một câu dưới bảng. Chia theo tần số, mỗi tần số một khối thu gọn; model ≤ 24 dòng mở sẵn, nhiều hơn thì thu gọn (bảng có thể
@@ -5515,7 +5526,12 @@ function catEngSplit(g, mk) {
   if (!catStdShown(g.std).every((t) => after.has(t))) return null;
   const items = (o) => Object.values(o).flat().filter((it) => it && typeof it === "object");
   const nccItems = items(sp.ncc), ids = new Set(nccItems.filter((it) => it.origin !== "one-source").flatMap((it) => it.ids || []));
-  const mkVals = mg ? [...mg.values.map((v) => ({ label: v.label, note: v.conds?.some((c) => c.label) ? `điều kiện: ${v.conds.map((c) => c.label).filter(Boolean).join(", ")}` : "" })),
+  // Có điều kiện: `lines` mỗi bộ một dòng (tach-dieu-kien, cả khi một bộ), ngoặc chỉ còn "số của hãng …" (`note` rỗng).
+  const mkNote = (v) => { const ls = (v.conds || []).map((c) => c.label).filter(Boolean), lines = catCondLines(ls); return lines ? { note: "", lines } : { note: ls.length ? `điều kiện: ${ls.join(", ")}` : "" }; };
+  // Công suất: cùng số hãng ghi "kWm" / "kW net" cùng mức → một ô (gop-nhan-dong-co, GenbidToMay.mkPowerMerge; chữ từng tờ ở ghi chú
+  // một dòng); ô không gộp in điều kiện bằng `mkNote` như mọi ô khác (Khoa 15/12/2026).
+  const TM = window.GenbidToMay, merge = g.sname === "power" && TM?.mkPowerMerge;
+  const mkVals = mg ? [...(merge ? TM.mkPowerMerge(mg.values, sp.mk, mkNote) : mg.values.map((v) => ({ label: v.label, ...mkNote(v) }))),
     ...(mg.layouts || []).map((l) => ({ label: `Bố trí xi lanh: ${l.vi}`, note: "" }))] : [];
   const nv = ng ? ng.values.map((v) => ({ ...v, value: v.label })) : [];
   return { mk: mkVals, maker: catMkName(items(sp.mk).flatMap((it) => it.ids || [])), nccHtml: ng ? catStdGroupHtml({ ...g, std: ng, values: nv }) : "", n: nv.length, ids, one: nv.filter((v) => v.oneSource).length };
@@ -5560,7 +5576,7 @@ function catEngOwnHtml(e, gs) {
   return title + h`<dl class="kv kvd">${raw(rows.map(({ g, s, hidden }) => {
     if (!s) return dt(g) + asIs(g);
     // `maker` rỗng: số của tờ (partSheetVals) đã ghi "số của hãng …" trong `note`.
-    const own = s.mk.length ? s.mk.map((v) => h`<div class="mkval${s.maker ? "" : " mksheet"}"><b>${v.label}</b> <span class="muted small">(${s.maker ? `số của hãng ${s.maker}${v.note ? `; ${v.note}` : ""}` : v.note})</span></div>`).join("")
+    const own = s.mk.length ? s.mk.map((v) => h`<div class="mkval${s.maker ? "" : " mksheet"}"><b>${v.label}</b>${raw(catMkHead(s.maker ? `số của hãng ${s.maker}${v.note ? `; ${v.note}` : ""}` : v.note))}${raw(catCondLinesHtml(v.lines))}</div>`).join("")
       : h`<div class="muted small ${hidden ? "mkhid" : "mkno"}">${hidden ? CAT_MK_HIDDEN : CAT_MK_NONE}</div>`;
     return dt(g) + h`<dd>${raw(own + (s.n ? catNccFold(catNccSum(s.n, s.ids.size, s.one), s.nccHtml) : ""))}</dd>`;
   }).join(""))}</dl>`;
