@@ -87,8 +87,34 @@ test("toàn bộ danh mục: số bản ghi tàu; không động cơ nào bị �
   assert.ok(b.engines.every((e) => e.uses.every((u) => !(u.supplierId === "elitech-power" && u.n === 174 && u.use))));
 });
 
-test("Gợi ý cấu hình: cờ MARINE_IN_SUGGEST một chỗ, mặc định giữ hành vi cũ (dòng tàu vẫn là ứng viên)", async () => {
+// Khoa 15/12/2026 (qua điều phối): Gợi ý KHÔNG chọn dòng tàu, TRỪ KHI HSMT ghi rõ tàu / marine (theo ngữ cảnh tổ máy).
+test("marineOfHsmt: nhận máy tàu theo ngữ cảnh tổ máy; thủy điện / Vũng Tàu / đăng kiểm / offshore không tính", async () => {
+  const B = await import(pathToFileURL(path.join(ROOT, "config-bot.mjs")).href);
+  for (const t of ["Mua sắm máy phát điện tàu thuỷ", "Gói thầu số 30: Mua sắm máy phát điện cho 22 tàu cá - 09", "Chủng loại máy: Máy phát điện thủy; xoay chiều, 3 pha",
+    "Mua sắm động cơ diesel thuỷ đồng bộ hộp số", "Mua sắm các tổ máy phát điện diesel hàng hải", "Mua tổ hợp máy phát điện thủy", "Mua sắm các tổ hợp máy phát điện cho tàu thủy",
+    "Tổ máy phát điện tàu 1", "US EPA Marine Engine Standards", "marine generator set 100 kW"]) assert.ok(B.marineOfHsmt(t), t);
+  for (const t of ["Cung cấp máy phát Diezel dự phòng 100kVA tại Đập tràn - Thủy điện Thượng Kon Tum", "tổ máy phát điện 3875KVA – Nhà máy thủy điện Nà Lơi",
+    "máy phát điện thủy điện", "cách nhiệt: vải thủy tinh", "cách thành phố Vũng Tàu khoảng 250km", "giấy chứng nhận sản phẩm của tổ chức Đăng kiểm",
+    "Mua 1 máy phát điện 250 kVA (Offshore power generator 250 kVA)", "Cung cấp nhiên liệu chạy máy phát điện phục vụ máy nén khí trên tàu Dầu khí 108", "Máy phát điện 500 kVA"]) assert.equal(B.marineOfHsmt(t), null, t);
+  // hintsOf: chữ HSMT hoặc TÊN GÓI (tham số thứ 4).
+  assert.ok(B.hintsOf("Công suất 100 kVA", "", null, "Mua sắm máy phát điện tàu thuỷ").marine);
+  assert.equal(B.hintsOf("Công suất 100 kVA", "", null, "Mua sắm máy phát điện").marine, undefined);
+  assert.ok(B.hintsOf("Chủng loại máy: Máy phát điện thủy").marine);
+  // marineOff: MỘT chỗ quyết.
+  assert.equal(B.marineOff({}, { use: "marine" }), true);
+  assert.equal(B.marineOff({ marine: { quote: "x" } }, { use: "marine" }), false);
+  assert.equal(B.marineOff({}, {}), false);
   const src = fs.readFileSync(path.join(ROOT, "config-bot.mjs"), "utf8");
-  assert.match(src, /export const MARINE_IN_SUGGEST = true;/);
-  assert.equal((src.match(/MARINE_IN_SUGGEST/g) || []).length, 2, "chỉ khai báo + một chỗ dùng");
+  assert.equal((src.match(/marineOff\(/g) || []).length, 1, "candidates dùng đúng một chỗ");
+});
+
+test("candidates: dòng tàu ra khỏi ứng viên ở gói trên bờ, vào lại khi HSMT ghi tàu", async () => {
+  const B = await import(pathToFileURL(path.join(ROOT, "config-bot.mjs")).href);
+  const sups = ["walter-yangzhou"].map(load);
+  const cat = C.build(sups);
+  const run = (hints) => B.candidates(cat, B.capacity(["50 kW"]), hints, { suppliers: sups, max: 200 });
+  const land = run(B.hintsOf("Máy phát điện 50 kW, 380 V, 50 Hz")), sea = run(B.hintsOf("Máy phát điện 50 kW, 380 V, 50 Hz", "", null, "Mua sắm máy phát điện tàu thuỷ"));
+  // walter n114 / n115 / n116 là trang tổ máy tàu (MARINE DIESEL GENSETS); trang khác của walter là máy phát điện.
+  assert.ok(land.all.every((x) => x.u.use !== "marine"), "gói trên bờ: không dòng tàu nào là ứng viên");
+  assert.ok(sea.all.some((x) => x.u.use === "marine" && x.u.n === 116), "gói tàu: dòng của walter n116 là ứng viên");
 });

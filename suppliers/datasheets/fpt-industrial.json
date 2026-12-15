@@ -1,0 +1,42 @@
+[
+ {
+  "n": 1001,
+  "url": "https://www.fptindustrial.com/-/media/FPT/Brochures/Engines/ITA/PG_Line_Up_Pocket_US_ITA_04_2022_web.pdf?rev=bfc7afaff4c844048cdd215d3eea1e88",
+  "title": "FPT Power Generation Line-Up (ITA 04/2022) — Emissioni non regolamentate, Motori G-Drive",
+  "from": "https://www.fptindustrial.com/-/media/FPT/Brochures/Engines/ITA/PG_Line_Up_Pocket_US_ITA_04_2022_web.pdf?rev=bfc7afaff4c844048cdd215d3eea1e88",
+  "header": [
+   "| Modello di motore | Disposizione cilindri Alimentazione aria Sistema di scarico | Sistema di iniezione | Cilindrata in litri | Normativa emissioni | Emission Regulation | 50 Hz / 1500 giri/min | 60 Hz / 1800 giri/min | Eff. generatore | Commutabile 1500/1800 giri/min",
+   "| Potenza stand-by | Potenza principale | Potenza stand-by | Potenza principale",
+   "| kWm (valore netto) | kWe | kVA | kWm (valore netto) | kWe | kVA | kWm (valore netto) | kWe | kVA | kWm (valore netto) | kWe | kVA"
+  ],
+  "rows": [
+   "| S8000AM1 | 3L/NA | M | 2,9 | N | UR | 31 | 27 | 34 | 28 | 25 | 31 | 34 | 30 | 37 | 31 | 27 | 34 | 88%",
+   "| NEF45AM1A | 4L/NA | M | 4,5 | Y | UR | 46 | 40 | 51 | 42 | 37 | 46 | - | - | - | - | - | - | 88%",
+   "| NEF45AM2 | 4L/NA | M | 4,5 | Y | UR | 50 | 44 | 55 | 45 | 40 | 50 | - | - | - | - | - | - | 88%",
+   "| NEF45SM1A | 4L/TC | M | 4,5 | Y | UR | 59 | 54 | 67 | 53 | 48 | 60 | 65 | 59 | 74 | 59 | 54 | 67 | 91%",
+   "| NEF45SM1F | 4L/TC/I-EGR | M | 4,5 | Y | UR | 60 | 55 | 68 | 55 | 50 | 63 | - | - | - | - | - | - | 91%",
+   "| NEF45TE1P | 4L/TAA/I-EGR | ECR | 4,5 | Y | UR / Tier 3 | 80 | 73 | 91 | 73 | 66 | 83 | 87 | 79 | 99 | 79 | 72 | 90 | 91%",
+   "| NEF45SM3 | 4L/TC | M | 4,5 | Y | UR | 81 | 74 | 92 | 73 | 66 | 83 | 87 | 79 | 99 | 79 | 72 | 90 | 91%",
+   "| NEF45TM2A | 4L/TAA | M | 4,5 | Y | UR | 96 | 88 | 110 | 88 | 81 | 101 | 107 | 98 | 123 | 98 | 90 | 113 | 92%",
+   "| NEF45TE2P | 4L/TAA/I-EGR | ECR | 4,5 | Y | UR / Tier 3 | 98 | 90 | 113 | 89 | 82 | 102 | 122 | 112 | 140 | 111 | 102 | 128 | 92%",
+   "| NEF45TM3 | 4L/TAA | M | 4,5 | Y | UR | 118 | 109 | 136 | 107 | 98 | 123 | 122 | 112 | 140 | 111 | 102 | 128 | 92%",
+   "| NEF67SM1 | 6L/TC | M | 6,7 | Y | UR | 121 | 111 | 139 | 110 | 101 | 127 | 138 | 127 | 159 | 125 | 115 | 144 | 92%",
+   "| NEF67TE1PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 145 | 133 | 167 | 132 | 121 | 152 | 157 | 144 | 181 | 142 | 131 | 163 | 92%",
+   "| NEF67TM3A | 6L/TAA | M | 6,7 | Y | UR | 152 | 140 | 175 | 138 | 127 | 159 | 165 | 152 | 190 | 149 | 137 | 171 | 92%",
+   "| NEF67TM4 | 6L/TAA | M | 6,7 | Y | UR | 165 | 152 | 190 | 150 | 138 | 173 | - | - | - | - | - | - | 92%",
+   "| NEF67TE2PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 165 | 154 | 192 | 150 | 140 | 175 | 202 | 188 | 236 | 183 | 171 | 213 | 93%",
+   "| NEF67TE3PV | 6L/TAA/I-EGR | ECR | 6,7 | Y | UR / Tier 3 | 195 | 181 | 227 | 175 | 163 | 203 | 212 | 197 | 246 | 192 | 179 | 223 | 93%",
+   "| NEF67TM7 | 6L/TAA | M | 6,7 | Y | UR | 195 | 181 | 227 | 177 | 165 | 206 | 195 | 181 | 227 | 177 | 165 | 206 | 93%",
+   "| NEF67TE8P | 6L/TAA | ECR | 6,7 | Y | UR | 238 | 221 | 277 | 216 | 201 | 251 | 253 | 235 | 294 | 230 | 214 | 267 | 93%",
+   "| CURSOR87TE3F | 6L/TAA/I-EGR | ECR | 8,7 | N | UR / Tier 3 | 256 | 238 | 298 | 232 | 216 | 270 | 280 | 260 | 326 | 254 | 236 | 295 | 93%",
+   "| CURSOR87TE1PV | 6L/TAA/I-EGR | ECR | 8,7 | Y | UR / Tier 3 | 292 | 272 | 339 | 262 | 244 | 305 | 320 | 298 | 372 | 287 | 267 | 334 | 93%",
+   "| CURSOR87TE4 | 6L/TAA | ECR | 8,7 | N | UR | 299 | 278 | 348 | 275 | 256 | 320 | 333 | 310 | 387 | 306 | 285 | 356 | 93%",
+   "| CURSOR13TE2A | 6L/TAA | EUI | 12,9 | N | UR | 330 | 308 | 384 | 300 | 280 | 350 | 360 | 336 | 419 | 327 | 305 | 381 | 93%",
+   "| CURSOR13TE2F | 6L/TAA/I-EGR | EUI | 12,9 | N* | UR / Tier 3 | 372 | 354 | 443 | 336 | 320 | 400 | 334 | 318 | 397 | 300 | 286 | 357 | 95%",
+   "| CURSOR13TE3A | 6L/TAA | EUI | 12,9 | N* | UR | 387 | 364 | 455 | 352 | 331 | 414 | 398 | 374 | 468 | 360 | 338 | 423 | 94%",
+   "| CURSOR13TE6W | 6L/TAA | ECR | 12,9 | N* | UR | 414 | 395 | 494 | 374 | 357 | 446 | 454 | 433 | 541 | 400 | 382 | 477 | 95%",
+   "| CURSOR13TE7W | 6L/TAA | ECR | 12,9 | N* | UR | 459 | 438 | 547 | 425 | 405 | 507 | 474 | 452 | 565 | 428 | 408 | 510 | 95%",
+   "| CURSOR16TE1W | 6L/TAA | ECR | 15,9 | N* | UR | 557 | 529 | 661 | 505 | 480 | 600 | 578 | 549 | 686 | 523 | 497 | 621 | 95%"
+  ]
+ }
+]

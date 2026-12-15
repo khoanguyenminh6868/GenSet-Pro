@@ -132,6 +132,26 @@ test("D3 lần 2: '22/0,4kV' của trạm / máy biến áp không là điện �
   assert.deepEqual(voltNeedOf("Điện áp định mức: 0,4kV", 3)?.volts, [400]);
 });
 
+test("cáp Uo/U '0,6/1 kV', dải 'a kV–b kV' trung thế: không là điện áp cần, vẫn tính xung đột (tau-va-dien-ap-cap PR B)", () => {
+  // Dòng nguyên văn của 4 chữ hsmttext gói máy phát (IB2300238745_0, IB2500143055_0, IB2400095756_0, IB2400129388_0) + các dạng khác.
+  for (const t of ["▪ Điện áp định mức: 0,6/1kV", "Cấp điện áp: 0.6/1kV", "Điện áp làm việc 3kV-40.5kV", "- Điện áp hoạt động: 0.6/1 kV",
+    "Điện áp: 0.6/1KV", "Điện áp danh định 0,6/1 (1,2) kV", "Điện áp định mức Uo/Uđm(Um) 12/20(24)kV", "- Điện áp định mức: 12,7/22(24)kV.",
+    "Điện áp danh định ≥ 6/10(12)kV", "Cấp điện áp 0.6/1kV hoặc 0.45/0.75kV.", "Vệ sinh bảo dưỡng máy biến điện áp 6,3-10,5kV",
+    "Quy định tiêu chuẩn cơ sở vật tư thiết bị sử dụng cho lưới điện ngầm cấp điện áp từ 0,4 kV đến 22kV", "Điện áp: 3 – 60kV.", "điện áp 6kV÷21kV"])
+    for (const ph of [3, 1, null]) assert.equal(voltNeedOf(t, ph), null, `${ph}p ${t}`);
+  // Vẫn là một mức "khác" khi kiểm xung đột: chữ có cả dòng cáp lẫn dòng 400 V (và các dòng thiết bị không ghi tên) giữ không chấm như trước.
+  assert.equal(voltNeedOf("Điện áp: 230/400 V\nĐiện áp danh định: 0.6/1kV", 3), null);
+  assert.equal(voltNeedOf("Điện áp: 230/400 V\nĐiện áp làm việc 3kV-40.5kV", 3), null);
+  // Cùng mức với dòng của tổ máy thì không cản, và không góp số.
+  assert.deepEqual(voltNeedOf("Máy phát: Điện áp 400V\nĐiện áp: từ 0,4 kV đến 22kV", 3)?.volts, [400]);
+  // Ca ngược: "kVA" không là kV; hai mức gần nhau của máy phát trung thế.
+  assert.deepEqual(voltNeedOf("Hạng mục 1 - Máy phát điện chạy dầu 15-20 kVA: Điện áp, pha, tần số: 400/230VAC, 3 pha, 50 Hz", 3)?.volts, [400]);
+  assert.deepEqual(voltNeedOf("Máy 12/20 kVA: Điện áp 400/230V", 3)?.volts, [400]);
+  assert.deepEqual(voltNeedOf("Điện áp định mức: 6,3-6,6 kV", 3)?.volts, [6600]); // voltsIn chỉ lấy số có đơn vị, như trước
+  // Gói: dòng cáp là dòng DUY NHẤT nêu điện áp → không điện áp cần (như #1717 trước khi bỏ dòng 22/0,4 kV làm lộ ra 1.000 V)
+  assert.equal(hintsOf("Chương V. Yêu cầu kỹ thuật\nMáy phát điện 250 kVA\nCáp CXV 4x95\n▪ Điện áp định mức: 0,6/1kV").volt, undefined);
+});
+
 // candidates: hai NCC cùng động cơ / đầu phát, một ghi 380/220 V, một 127/220 V, một không ghi.
 const H = "| Model | Prime kVA | Prime kW | Engine | Alternator | Voltage |";
 const sup = (id, rows) => ({ id, country: "CN", confidence: "high", specTables: [{ n: 101, title: "Gensets", header: [H], rows }] });

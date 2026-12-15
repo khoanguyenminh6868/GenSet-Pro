@@ -230,6 +230,26 @@
         "| Arrangement | 12V | 12V"
       ],
       "file": "sources/mtu-rolls-royce/1005.md"
+    },
+    {
+      "n": 1006,
+      "url": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3239091_MTU_Gendrive_spec_12V1600Gx0_Gx1_3B_A2A.pdf",
+      "accessedAt": "2026-12-15",
+      "tier": "A",
+      "quote": [
+        "| 12V 1600 G20F | 576 (772) | x | x | x*"
+      ],
+      "file": "sources/mtu-rolls-royce/1006.md"
+    },
+    {
+      "n": 1007,
+      "url": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/32311361_MTU_Gendrive_spec_12V16V20V4000Gx4_3D_3E_3F_W2A.pdf",
+      "accessedAt": "2026-12-15",
+      "tier": "A",
+      "quote": [
+        "| 12V 4000 G84F | 1750 (2347) | x | x | x*"
+      ],
+      "file": "sources/mtu-rolls-royce/1007.md"
     }
   ],
   "confidence": "medium",
@@ -432,6 +452,63 @@
         "| Compression ratio | 17.5 | 17.5 | cooled unit: m3/min | 969 | 969",
         "| Engine governor | ADEC (ECU 9) | ADEC (ECU 9) | cooled unit: m3/min | 1328 | 1328",
         "| Total oil system capacity: l | 80 | 80"
+      ]
+    },
+    {
+      "n": 1006,
+      "title": "MTU Gendrive spec — Prime power (3B)",
+      "header": [
+        "Prime power (3B)",
+        "| Engine type | Rated power kW (bhp) at | Optimization"
+      ],
+      "rows": [
+        "| 1500 rpm (50Hz) | x | 1 | 8 | 19 | 24 | 25*",
+        "| 12V 1600 G10F | 524 (703) | x | x | x | x*",
+        "| 12V 1600 G20F | 576 (772) | x | x | x*",
+        "| 12V 1600 G11F | 673 (903) | x | x | x",
+        "| 12V 1600 G21F | 715 (959) | x | x | x",
+        "| 12V 1600 G31F | 806 (1081) | x | x | x",
+        "| 1800 rpm (60Hz) | x | 19",
+        "| 12V 1600 G10S | 561 (752) | x",
+        "| 12V 1600 G20S | 608 (815) | x",
+        "| 12V 1600 G01S | 664 (890) | x",
+        "| 12V 1600 G11S | 712 (955) | x",
+        "| 12V 1600 G21S | 760 (1019) | x",
+        "| 12V 1600 G31S | 809 (1085) | x",
+        "| 12V 1600 G41S | 905 (1214) | x",
+        "| Fan power requirement not considered, reference to emission level in price list"
+      ]
+    },
+    {
+      "n": 1007,
+      "title": "MTU Gendrive spec — Standby power (3D)",
+      "header": [
+        "Standby power (3D)",
+        "| Engine type | Rated power kW (bhp) at | Optimization"
+      ],
+      "rows": [
+        "| 1500 rpm (50Hz) | x | 24 | 31 | 36",
+        "| 12V 4000 G74F | 1575 (2112) | x | x | x*",
+        "| 12V 4000 G84F | 1750 (2347) | x | x | x*",
+        "| 12V 4000 G94F | 1930 (2588) | x | x | x",
+        "| 16V 4000 G74F | 1965 (2635) | x | x | x*",
+        "| 16V 4000 G84F | 2185 (2930) | x | x | x*",
+        "| 16V 4000 G94F | 2387 (3201) | x | x | x",
+        "| 20V 4000 G64F | 2420 (3245) | x | x | x*",
+        "| 20V 4000 G74F | 2670 (3580) | x | x | x*",
+        "| 20V 4000 G84F | 2850 (3822) | x | x | x*",
+        "| 20V 4000 G94F | 3088 (4141) | x | x | x",
+        "| 20V 4000 G94LF | 3308 (4436) | x | x | x",
+        "| 1800 rpm (60Hz) | x | 3 | 19",
+        "| 12V 4000 G74S | 1736 (2328) | x | x | x",
+        "| 12V 4000 G84S | 1910 (2561) | x | x | x",
+        "| 16V 4000 G74S | 2280 (3058) | x | x | x",
+        "| 16V 4000 G84S | 2500 (3352) | x | x | x",
+        "| 16V 4000 G94S | 2740 (3674) | x | x | x",
+        "| 20V 4000 G64S | 2740 (3674) | x | x | x",
+        "| 20V 4000 G74S | 3010 (4036) | x | x | x",
+        "| 20V 4000 G94S | 3490 (4680) | x | x | x",
+        "| Fan power requirement not considered, reference to emission level in price list"
       ]
     }
   ]
