@@ -9422,6 +9422,12 @@
     {"supplierId": "green-power-generators", "n": 108, "genset": "GP630 A/H", "line": "| GP630 A/H | O | 567 | 627 | DP180LA | E | 10 | 94.2 | 320 | 3400 | 1400 | 2100 | 3970 | | | |", "act": "dropspec", "keys": ["cyl"], "khoa": "Khoa 08/12/2026 (điều phối, đo top 30 #1343)", "why": "[green-power n108 GP630 A/H] mã động cơ theo tờ riêng là DP158CC; xi lanh / dung tích của bảng tổng là của mã khác (DP180LA) và tờ DP158CC đã bị bỏ hai số này: để trống"},
     {"supplierId": "green-power-generators", "n": 108, "genset": "GP700 A/H", "line": "| GP700 A/H | O | 640 | 710 | DP180LB | E | 10 | 103.8 | 320 | 3400 | 1400 | 2100 | 4000 | | | |", "act": "dropspec", "keys": ["cyl"], "khoa": "Khoa 08/12/2026 (điều phối, đo top 30 #1343)", "why": "[green-power n108 GP700 A/H] mã động cơ theo tờ riêng là DP158CD; xi lanh / dung tích của bảng tổng là của mã khác (DP180LB) và tờ DP158CD đã bị bỏ hai số này: để trống"}
   ];
+  // green-power-generators n1257 tờ GP11 SH/P-SV (sua-nho-1512-3 C3, Khoa duyệt 15/12/2026; test `suppliers/gp11-403j.test.mjs`): ô "Brand and
+  // model" ghi "403J-11G (M)", "(M)" = điều tốc cơ của chính tờ (ngay dưới: "Meccanico" và "| Regolatore di giri | Governor type … Mechanical";
+  // bảng tổng n122 của cùng NCC ghi "| GP11 A/P-SV | O | 9 | 10 | 403J-11G | M | …", cột M/E). Model động cơ là "403J-11G" (khoá của 8 NCC
+  // khác). NGOẠI LỆ TƯỜNG MINH một tờ (NCC + n + dòng nguyên văn), không nới luật chung đọc ngoặc; dòng đổi thì hết hiệu lực.
+  const GP11_403J = [{ supplierId: "green-power-generators", n: 1257, genset: "GP11 SH/P-SV", line: "403J-11G (M)", act: "setmodel", from: "403J-11G (M)", to: "403J-11G",
+    khoa: "Khoa 15/12/2026 (sua-nho-1512-3 C3)", why: "[green-power-generators n1257 GP11 SH/P-SV] \"403J-11G (M)\": (M) là điều tốc Mechanical của chính tờ, model động cơ là 403J-11G" }];
   // cgm-italia catalog 2026 (n5001, catalog-cgm.mjs): mã động cơ in sai so với dòng web n101 của CÙNG tổ máy (Khoa 13/12/2026 qua điều
   // phối, #1632: "Ngoại lệ sửa cho đúng"; test `catalog-cgm.test.mjs`). Căn cứ kiểm được: cùng model, cùng công suất prime / stand-by
   // kVA / kW, mọi ô số liệu khác (M/E, cấp khí thải, tiêu hao ¾ tải, bồn, mã / kg / kích thước bản trần và bản vỏ, dB(A), tủ) trùng dòng
@@ -9881,7 +9887,7 @@
     [10070, "KPX-YC55P", "KPX-YC69P", "KPX-YC69P 60Hz 55kW 69kVA YUCHAI engine YC4D100Z-D20 diesel generator", "p1113: tiêu đề + 55 kW / 69 kVA ghi KPX-YC69P; ô Model ghi KPX-YC55P (tên của máy 44 kW / 55 kVA YC4D80Z-D20, trang n10066)"],
   ].map(([n, from, to, title, why]) => ({ supplierId: "keypower", n, genset: from, line: `Model: ${from}`, pageTitle: title, act: "setgenset", from, to: [to], khoa: KP_TEN_TRANG_KHOA, why: `[keypower n${n}] ${why}: tên theo tiêu đề trang` }));
   function rowExceptions(s, list, note) {
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...CGM_CATALOG_SUA, ...LONGKAI_HEAD_KW, ...DEMAN_BANG_DU, ...CONG_SUAT_GHI_SAI, ...WEB_DOT6_DROPSPEC, ...WEB_DOT6_SOAT, ...KP_TEN_TRANG_SAI].filter((x) =>x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...GP11_403J, ...CGM_CATALOG_SUA, ...LONGKAI_HEAD_KW, ...DEMAN_BANG_DU, ...CONG_SUAT_GHI_SAI, ...WEB_DOT6_DROPSPEC, ...WEB_DOT6_SOAT, ...KP_TEN_TRANG_SAI].filter((x) =>x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {
