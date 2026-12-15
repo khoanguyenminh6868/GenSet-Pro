@@ -1,6 +1,6 @@
 - 2026-12-15 20:00 UTC — phiên con sua-nho-1612 (cloud): XONG phần làm được; việc 4 bị chặn.
 - Việc 1 easYgen-600/800: #1784 ĐÃ MERGE (Khoa, 15/12/2026 22:29 UTC; nhánh `claude/easygen-to-chung` @ 7ce36c512); mất đúng 1 fact BĐK, bản chuẩn 0 đổi, top 30 1.129/1.129 giống main.
-- Việc 2 Valves per Cylinder: PR nháp #1786 (`claude/valves-per-cylinder` @ 55c857959), CI xanh; 8 ô cyl 4 bỏ, 4 doc bản chuẩn bỏ cylinders, top 30 1.129/1.129 giống main.
+- Việc 2 Valves per Cylinder: #1786 ĐÃ MERGE (Khoa, 15/12/2026 22:29 UTC; nhánh `claude/valves-per-cylinder` @ 55c857959); 8 ô cyl 4 bỏ, 4 doc bản chuẩn bỏ cylinders, top 30 1.129/1.129 giống main.
 - Việc 3 "(M)": KHÔNG PR. lees: tờ ghi điều tốc Electronic ⇒ không ngoại lệ. xingguang: chưa có tờ (host bị chặn).
 - Việc 4 FPT R24 + unregulated: BỊ CHẶN (fptindustrial.com bị proxy cloud chặn, PDF chỉ ở máy Windows). Không lách.
 - Báo cáo: nghiem-thu/sua-nho-1612.md + .tsv. Câu hỏi: cau-hoi/sua-nho-1612.md (C1–C4).
