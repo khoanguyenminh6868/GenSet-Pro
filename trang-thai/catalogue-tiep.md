@@ -1,8 +1,8 @@
 # catalogue-tiep (saonon / tide trang 1–2 / senci; tiếp catalogue-5-ncc mục 5)
 - 2026-12-15 22:45 UTC: XONG phần làm được; 3 PR NHÁP, không merge, CI xanh (lượt sau gộp base đang chạy).
-- #1793 saonon `catalogue-tiep/saonon` df15d20f: 8 tờ 2019, +600 bản ghi; top 30 153 lượt đổi, 0 chưa giải thích.
-- #1794 tide trang 1–2 `catalogue-tiep/tide-trang-1-2` 2c72cc61 (base #1789): +126 bản ghi; top 30 83 lượt đổi, 0 chưa giải thích.
-- #1795 senci `catalogue-tiep/senci` 1d38e3b6 (base #1793): +157 bản ghi; top 30 4 lượt đổi, 0 chưa giải thích.
+- #1793 saonon `catalogue-tiep/saonon` c2b31676: 8 tờ 2019, +600 bản ghi; top 30 153 lượt đổi, 0 chưa giải thích.
+- #1794 tide trang 1–2 `catalogue-tiep/tide-trang-1-2` 2c72cc61 (base nay là main: #1789 đã merge 23:20 UTC): +126 bản ghi; top 30 83 lượt đổi, 0 chưa giải thích.
+- #1795 senci `catalogue-tiep/senci` 47f8ca44 (base #1793): +157 bản ghi; top 30 4 lượt đổi, 0 chưa giải thích.
 - Báo cáo `nghiem-thu/catalogue-tiep.md` + `.tsv` + `-top30-*.tsv`; câu hỏi `cau-hoi/catalogue-tiep.md` (C1–C7, không chặn).
 - Không làm: bobig (C6), genmac Professional / tờ 2018 (chờ C3 cũ), trang hai bảng senci (C5).
-- Thứ tự merge: #1789 → #1794; #1793 → #1795. Base đổi thì gộp tay dòng `suppliers/CLAUDE.md`.
+- 23:25 UTC: gộp main (có #1789) vào #1793 rồi #1793 vào #1795; verify 0, test xanh. Thứ tự merge: #1794 bất kỳ; #1793 → #1795. Base đổi thì gộp tay dòng `suppliers/CLAUDE.md`.
