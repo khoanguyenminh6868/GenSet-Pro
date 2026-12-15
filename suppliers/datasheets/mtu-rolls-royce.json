@@ -1,0 +1,90 @@
+[
+ {
+  "n": 1001,
+  "url": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/231239_PG_Spec_20V4000DS2500G04_2275kW_3F_FC_60Hz_50C.pdf",
+  "title": "Datasheet: 20V4000G14S",
+  "from": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/231239_PG_Spec_20V4000DS2500G04_2275kW_3F_FC_60Hz_50C.pdf",
+  "header": [],
+  "rows": [
+   "| Arrangement | 20-V",
+   "| Displacement: L (in3) | 95.4 (5,822)",
+   "| Bore: cm (in) | 17 (6.69)",
+   "| Stroke: cm (in) | 21 (8.27)",
+   "| Compression ratio | 16.4:1 | and discharge side of radiator: kPa (in. H₂0) | 0.12 (0.5)",
+   "| Rated rpm | 1,800",
+   "| Engine governor | electronic",
+   "| Total oil system: L (gal) | 390 (103)",
+   "| Engine jacket water capacity: L (gal) | 205 (54.2) | Aspirating: *m3/min (SCFM) | 207 (7,310)"
+  ]
+ },
+ {
+  "n": 1002,
+  "url": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/231242_PG_Spec_20V4000DS2800G04_2500kW_3F_FC_60Hz_50C.pdf",
+  "title": "Datasheet: 20V4000G24S",
+  "from": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/231242_PG_Spec_20V4000DS2800G04_2500kW_3F_FC_60Hz_50C.pdf",
+  "header": [],
+  "rows": [
+   "| Arrangement | 20-V",
+   "| Displacement: L (in3) | 95.4 (5,822)",
+   "| Bore: cm (in) | 17 (6.69)",
+   "| Stroke: cm (in) | 21 (8.27)",
+   "| Compression ratio | 16.4:1 | and discharge side of radiator: kPa (in. H₂0) | 0.12 (0.5)",
+   "| Rated rpm | 1,800",
+   "| Engine governor | electronic",
+   "| Total oil system: L (gal) | 390 (103)",
+   "| Engine jacket water capacity: L (gal) | 205 (54.2) | Aspirating: *m3/min (SCFM) | 228 (8,052)"
+  ]
+ },
+ {
+  "n": 1003,
+  "url": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/231245_PG_Spec_20V4000DS3000G04_2790kW_3F_FC_60Hz_50C.pdf",
+  "title": "Datasheet: 20V4000G44S",
+  "from": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/231245_PG_Spec_20V4000DS3000G04_2790kW_3F_FC_60Hz_50C.pdf",
+  "header": [],
+  "rows": [
+   "| Arrangement | 20-V",
+   "| Displacement: L (in3) | 95.4 (5,822)",
+   "| Bore: cm (in) | 17 (6.69)",
+   "| Stroke: cm (in) | 21 (8.27)",
+   "| Compression ratio | 16.4:1 | and discharge side of radiator: kPa (in. H₂0) | 0.12 (0.5)",
+   "| Rated rpm | 1,800",
+   "| Engine governor | electronic",
+   "| Total oil system: L (gal) | 390 (103)",
+   "| Engine jacket water capacity: L (gal) | 205 (54.2) | Aspirating: *m3/min (SCFM) | 246 (8,687)"
+  ]
+ },
+ {
+  "n": 1004,
+  "url": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/16120989_PG_spec_12V1600DS825_750kVA_3F_50Hz.pdf",
+  "title": "Datasheet: 12V1600G11F",
+  "from": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/16120989_PG_spec_12V1600DS825_750kVA_3F_50Hz.pdf",
+  "header": [],
+  "rows": [
+   "| Arrangement | 12V",
+   "| Displacement: l | 22.44",
+   "| Bore: mm | 126",
+   "| Stroke: mm | 150",
+   "| Compression ratio | 15.89",
+   "| Rated rpm | 1,500",
+   "| Engine governor | ECU 9",
+   "| Total oil system: l | 72.5 | Radiator coolant capacity (TD) (40°C): l | 58",
+   "| Total coolant capacity: l | 65"
+  ]
+ },
+ {
+  "n": 1005,
+  "url": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3239731_PG_spec_12V2000DS1000_800kVA_3E_FC_50Hz.pdf",
+  "title": "Datasheet: 12V2000G26F",
+  "from": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3239731_PG_spec_12V2000DS1000_800kVA_3E_FC_50Hz.pdf",
+  "header": [],
+  "rows": [
+   "| Arrangement | 12V | 12V",
+   "| Displacement: l | 26.8 | 26.8 | Fan power for mech. radiator (40°C): | 34 | 34",
+   "| Bore: mm | 135 | 135 | Fan power for mech. radiator (50°C): | 51.1 | 51.1",
+   "| Stroke: mm | 156 | 156 | Air flow required for mech. radiator (40°C)",
+   "| Compression ratio | 17.5 | 17.5 | cooled unit: m3/min | 969 | 969",
+   "| Engine governor | ADEC (ECU 9) | ADEC (ECU 9) | cooled unit: m3/min | 1328 | 1328",
+   "| Total oil system capacity: l | 80 | 80"
+  ]
+ }
+]

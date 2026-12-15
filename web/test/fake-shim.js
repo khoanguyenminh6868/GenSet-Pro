@@ -150,7 +150,9 @@
     if (patch.specstdMakersFail) { const status = patch.specstdFailStatus || 500; throw { message: `specstd makers ${part}: HTTP ${status}`, status }; }
     const rows = patch.specstd?.[part];
     if (!rows) throw { message: "Không có bản chuẩn ở server thử." };
-    return rows.filter((r) => r && Array.isArray(r.makers) && r.makers.length).map((r) => ({ id: r.id, key: r.key, makers: clone(r.makers), makerKeys: clone(r.makerKeys || []) }));
+    // `sheet` như API (makersRowOf, man-dong-co-3): mục có cờ maker + ids của bốn trường ô lọc đọc theo chữ, giữ value / unit / ids.
+    const sheetOf = (r) => { const o = {}; for (const f of ["governor", "cooling", "starting", "aspiration"]) { const xs = (r.fields?.[f] || []).filter((it) => it && it.maker && Array.isArray(it.ids)).map((it) => clone({ value: it.value, ...(it.unit ? { unit: it.unit } : {}), ids: it.ids })); if (xs.length) o[f] = xs; } return Object.keys(o).length ? { sheet: o } : {}; };
+    return rows.filter((r) => r && Array.isArray(r.makers) && r.makers.length).map((r) => ({ id: r.id, key: r.key, makers: clone(r.makers), makerKeys: clone(r.makerKeys || []), ...sheetOf(r) }));
   };
   // Một model tổ máy (tab Tổ máy, api/specstd.js ?part=genset&sid=&key=): patch.specstdGenset = { "<NCC>": { "<khoá>": { model, fields } } }
   // (không có NCC / model → null như API); "fail" = lỗi HTTP (patch.specstdFailStatus, mặc định 500); patch.specstdGensetHang = treo.
