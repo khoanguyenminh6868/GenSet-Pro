@@ -670,7 +670,11 @@
     if (m[2] && !FUEL_UNIT_CELL.test(m[2])) return null;
     return { nums, loads, unit: m[2] || null };
   }
-  const specVal = (v) => { const s = String(v || "").trim(); return s && s.length <= 80 && !/^[-–—/]+$/.test(s) && !/[:：]$/.test(s) && !/^[(（][^)）]*[一-鿿]/.test(s) ? s : null; };
+  // Ô chỉ ghi "Zero emission" (weichai-power, cột "Emission standard" của 8 trang Industrial Engine n143… và 4 bảng tổ máy n107–n110;
+  // sua-nho-1512-3 mục 5, Khoa duyệt 15/12/2026 "sửa bộ đọc ở PR riêng"): không là một tiêu chuẩn khí thải (không thang, không mức), nên
+  // là ô KHÔNG có giá trị như "-": trước đây ô không khớp dạng `emission` làm `lined` bỏ cả hàng (8 trang ra động cơ không số nào).
+  const NO_VALUE_CELL = /^zero\s+emissions?$/i;
+  const specVal = (v) => { const s = String(v || "").trim(); return s && s.length <= 80 && !/^[-–—/]+$/.test(s) && !NO_VALUE_CELL.test(s) && !/[:：]$/.test(s) && !/^[(（][^)）]*[一-鿿]/.test(s) ? s : null; };
   // A value fits its kind when it has the expected shape and is not a model code (a code there means a shifted column).
   // Keys added by buoc-4-d (25/11/2026). Their labels are columns of many tables whose cells are no value of the key ("Fuel System |
   // Control System", "Starting voltage | V"): a cell that does not fit leaves the key out and the walk goes on, as before the key
