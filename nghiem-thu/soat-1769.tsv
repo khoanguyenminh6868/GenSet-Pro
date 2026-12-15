@@ -1,0 +1,10 @@
+doc	truong	cu (perkins)	moi (perkins)	nguon (dong tep sources/perkins)
+engine:2806AE18TAG1A	oil_capacity	62 (16.4) [number-text]	62 L (gop vao muc 62 L co san)	1090.md d67 + muc "2806A-E18TAG1A" d211
+engine:2806AE18TAG2	oil_capacity	62 (16.4) [number-text]	62 L (gop vao muc 62 L co san)	1090.md d67 + muc TAG2 d233
+engine:2806AE18TAG3	oil_capacity	62 (16.4) [number-text]	62 L (gop vao muc 62 L co san)	1090.md d67 + muc TAG3 d255
+engine:2806AE18TTAG4	oil_capacity	68 (18) [number-text]	68 L (gop vao muc 68 L co san)	1090.md d67 + muc TTAG4 d277
+engine:2806AE18TTAG5	oil_capacity	68 (18) [number-text]	68 L (gop vao muc 68 L co san)	1090.md d67 + muc TTAG5 d299
+engine:2806AE18TTAG6	oil_capacity	68 (18) [number-text]	68 L (gop vao muc 68 L co san)	1090.md d67 + muc TTAG6 d321
+engine:2806AE18TTAG7	oil_capacity	68 (18) [number-text]	68 L (gop vao muc 68 L co san)	1090.md d67 + muc TTAG7 d338
+engine:403F15G	coolant_capacity	6.0 (1.6) [number-text]	6 L	1057.md d77 + muc "403F-15G" d251 "Total coolant capacity, litres | 6.0 (1.6)"
+engine:403J07G	coolant_capacity	2.6 (0.7) [number-text]	2.6 L	1057.md d77 + muc "403J-07G" d194 "Total coolant capacity, litres | 2.6 (0.7)"
