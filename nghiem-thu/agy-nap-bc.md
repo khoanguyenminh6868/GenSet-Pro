@@ -1,0 +1,41 @@
+# agy-nap-bc: nghiệm thu phần B (15/12/2026)
+- PR nháp #1748 (nhánh `agy-nap/b`, 1 commit 1ea48a242c267034612dde5a9ced31b4a1f7cb74, gốc origin/main 21b9f2491). SHA chốt: xem `trang-thai/agy-nap-bc.md` (chờ CI).
+- Nạp, mỗi tờ là bảng RIÊNG trong hồ sơ hãng (dòng NCC không sửa):
+  - HD Hyundai: 4 trang động cơ n2014–2017 và DM03VP n1013.
+  - Mitsubishi: S6B3-PTA, S6A3-PTAA, S12R-F1PTAW2, SL series.
+  - Yanmar America: 3TNV82A-GGE, 3TNV76-GGE. Honda: GX630, GX390. Kohler KDI 1903 M / 2504 M. Ricardo R6105IZLD.
+  - Yuchai: YCV2.5 (11 model kèm mã trong ngoặc) và YCA08.
+  - Bộ điều khiển: Woodward easYgen-600 / 800; Cat GCCP 1.2 / 1.3 ở hồ sơ mới `caterpillar-controls`.
+- Mã:
+  - `MAKER_LISTS` / `CAT.makerList` (catalog.js): bộ đọc theo bố cục tờ, khớp theo id hồ sơ và dòng tiêu đề đầu nguyên văn.
+  - `addAcross` (config-bot) đọc bảng có tiêu đề của genset_oem chỉ khi bảng khớp danh sách.
+  - Cat GCCP thêm vào `CONTROLLERS`; 3 ô HD vào `ENGINE_CELL_LIST`.
+  - Bảng SL `catalog: false` (danh mục từng ra mã rác "kW/min -1", "SAE #5", "SAE #7.5": đã sửa trước PR).
+  - "Natural-aspirated" thêm vào `same.natural` (cách viết, không phải trường mới).
+- verify: 439 bản ghi, 0 lỗi. `quality --check`: không xấu đi. Test: agy-nap-bc 8/8; 199 test liên quan qua.
+- spec-diff (gốc 21b9f2491): 81.267 → 81.288 bản ghi; 0 đổi, 0 mất, 21 thêm (yuchai 11, hd 7, yanmar 2, ricardo 1); đảo vai 0.
+- modelFacts (stdKeys) so MỌI fact: 0 mất. 10 dòng danh mục chỉ tăng số đếm nguồn +1. 887 fact thêm:
+  - BĐK 586: easYgen-600 180, easYgen-800 181, GCCP 1.2 155, GCCP 1.3 70.
+  - Động cơ 301.
+  - Các trang HD n2001–2013 có sẵn trên main nay cũng ra công suất prime / standby 1500 / 1800 và dung tích (trước đây bố cục "| model | X" ra 0 fact).
+  - Chi tiết từng dòng: `agy-nap-bc.tsv`.
+- Bản chuẩn: 11.132 → 11.142 doc.
+  - 10 doc mới: YCV2.5 ×8; DX05 / DX08 chỉ có hãng + model, cùng dạng DX22 / DX37 trên main.
+  - 41 doc đổi: 147 giá trị thêm, 33 giá trị có thêm `ids` / `maker`.
+  - "Mất" duy nhất: S6B3-PTA cyl_layout. Đó là gộp: giá trị "inline" giữ nguyên, raw đại diện thành "6 in-line" của tờ, wintpower vẫn trong `ids`.
+  - Bản đầy đủ: `agy-nap-bc-ban-chuan.txt`.
+- Kiểm chéo: mọi công suất tờ Yuchai YCV2.5 trùng keypower / fdk-energy.
+- Woodward easYgen-600 / 800 và Mitsubishi S3L2 / S4L2-T không có doc bản chuẩn / mục danh mục: chưa NCC nào chào (đúng luật). Fact vẫn có trong modelFacts khi model có trong danh mục.
+- TAL 047: archive.org trả 429 ở cả 3 lần (06:58, 07:59, 09:06, +07). Đã dừng, giữ số gfe-power theo Khoa duyệt.
+- Không nạp:
+  - 4TNV88-BGGE: yanmar.com chặn.
+  - easYgen-1000: sổ lắp đặt 2005.
+  - easYgen-3500XT: sổ tuỳ chọn K51.
+  - DC13 072A: 4 mức cho cùng một mã.
+  - 6M33G660/5: sang PR Baudouin.
+- Top 30: CHƯA ĐO (máy kín CPU), cần đo trên cloud. Fact động cơ / BĐK thêm sẽ cộng điểm `candidates`.
+- Phần C chưa làm. #1727 (main) đã nạp 5 tờ MTU + Deutz FL 912: khi làm MTU phải trừ phần đã có.
+
+## Chi tiết
+- Bẫy đã ghi ở `suppliers/CLAUDE.md` (mục "Tờ chính hãng agy tìm được").
+- Rebase lên 21b9f2491: xung đột ở `makerAcrossFacts` với bộ đọc Deutz của #1727, giữ cả hai. Đo lại mọi phép so trên gốc mới: kết quả y lượt trên 646093a06.
