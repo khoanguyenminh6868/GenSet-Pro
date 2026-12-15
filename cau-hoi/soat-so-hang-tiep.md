@@ -1,1 +1,0 @@
-- [h] C2 | không chặn | #1738 (A) làm S12R-PTAA2 có hai giá trị "hệ thống phun" của cùng hãng Mitsubishi: "pump-line-nozzle (2x in-line pump)" (nguồn cũ) và "direct injection" (n1005, dòng "Combustion system" Khoa đã duyệt là hệ thống phun). Giữ cả hai (nguồn ghi đúng vậy) hay chỉ giữ một? | Đề xuất: giữ cả hai, không chọn thay nguồn.
