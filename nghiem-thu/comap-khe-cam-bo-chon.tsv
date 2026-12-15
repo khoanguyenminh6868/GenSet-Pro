@@ -1,39 +1,55 @@
-goi	hang	main	sau	co_trong_31+10_cua_1695	chua_ro_sau
-hsmt:IB2300027083_0	ComAp	InteliNano AMF5 5/6 +CM2-4G-GPS+CM3-Ethernet	InteliGen 500 G2 6/6 +CM2-4G-GPS+CM-RS232-485	1695	
-hsmt:IB2300205363_0	ComAp	InteliGen 500 G2 5/5 +CM-RS232-485	InteliLite 4 AMF25 5/5 +CM3-Ethernet+CM-RS232-485	1695	
-hsmt:IB2300245556_0	ComAp	InteliSys Gas 4/4	InteliLite 4 AMF25 4/4 +CM2-4G-GPS+CM-RS232-485	1695	
-hsmt:IB2300245748_0	ComAp	InteliSys Gas 4/4	InteliLite 4 AMF25 4/4 +CM2-4G-GPS+CM-RS232-485	1695	
-hsmt:IB2300269619_0	ComAp	InteliGen 500 G2 6/7 +CM-RS232-485	InteliLite 4 AMF25 6/7 +CM3-Ethernet+CM-RS232-485	1695	5G
-hsmt:IB2300270603_2	ComAp	InteliNano AMF5 3/4 +CM2-4G-GPS+CM3-Ethernet	InteliLite 4 AMF25 4/4 +CM3-Ethernet+CM2-4G-GPS	1695	
-hsmt:IB2300296794_0	ComAp	InteliGen 500 G2 9/10 +CM2-4G-GPS	InteliGen 500 G2 10/10 +CM2-4G-GPS+CM-RS232-485	1695	
-hsmt:IB2300299959_0	ComAp	InteliSys NTC 5/5 +InternetBridge-NT	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM-RS232-485	1695	
-hsmt:IB2300311829_0	ComAp	InteliSys Gas 4/4	InteliLite 4 AMF25 4/4 +CM3-Ethernet+CM-RS232-485	1695	
-hsmt:IB2300319233_0	ComAp	InteliGen 500 G2 5/6 +CM2-4G-GPS	InteliGen 500 G2 6/6 +CM2-4G-GPS+CM-RS232-485		
-hsmt:IB2300329776_0	ComAp	InteliSys Gas 4/4	InteliLite 4 AMF25 4/4 +CM2-4G-GPS+CM-RS232-485	1695	
-hsmt:IB2300388821_1	ComAp	InteliSys Gas 4/4	InteliLite 4 AMF25 4/4 +CM3-Ethernet+CM-RS232-485	1695	
-hsmt:IB2400031785_0	ComAp	InteliSys Gas 3/3	InteliLite 4 AMF25 3/3 +CM2-4G-GPS+CM-RS232-485	1695	
-hsmt:IB2400063033_0	ComAp	InteliSys NTC 8/8 +InternetBridge-NT	InteliGen 500 G2 8/8 +CM2-4G-GPS+CM-RS232-485	1695	
-hsmt:IB2400103308_0	ComAp	InteliNano AMF5 4/5 +CM2-4G-GPS	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM-RS232-485	1695	
-hsmt:IB2400481610_0	ComAp	InteliNano AMF5 4/5 +CM2-4G-GPS	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM-RS232-485	1695	
-hsmt:IB2400517601_1	ComAp	InteliSys NTC 7/8 +InternetBridge-NT	InteliGen 500 G2 7/8 +CM2-4G-GPS+CM-RS232-485	1695	5G
-hsmt:IB2400564384_0	ComAp	InteliSys Gas 5/5	InteliLite 4 AMF25 5/5 +CM3-Ethernet+CM-RS232-485	1695	
-hsmt:IB2500056085_0	ComAp	InteliSys Gas 5/5	InteliLite 4 AMF25 5/5 +CM3-Ethernet+CM-RS232-485	1695	
-hsmt:IB2500058119_0	ComAp	InteliGen 500 G2 3/3 +CM-RS232-485	InteliLite 4 AMF25 3/3 +CM3-Ethernet+CM-RS232-485	1695	
-hsmt:IB2500076938_0	ComAp	InteliNano AMF5 4/5 +CM2-4G-GPS	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM-RS232-485	1695	
-hsmt:IB2500249901_0	ComAp	InteliSys Gas 5/5	InteliLite 4 AMF25 5/5 +CM3-Ethernet+CM-RS232-485	1695	
-hsmt:IB2500441397_7	ComAp	InteliSys NTC 8/8 +InternetBridge-NT	InteliGen 500 G2 8/8 +CM2-4G-GPS+CM-RS232-485	1695	
-hsmt:IB2500441397_8	ComAp	InteliSys Gas 4/4 +InternetBridge-NT	InteliLite 4 AMF25 4/4 +CM2-4G-GPS+CM-RS232-485	1695	
-hsmt:IB2500571943_0	ComAp	InteliLite 4 AMF25 8/9 +CM2-4G-GPS+CM3-Ethernet	InteliLite 4 AMF25 9/9 +CM2-4G-GPS+CM3-Ethernet		
-hsmt:IB2600025042_0	ComAp	InteliGen 500 G2 4/4 +CM-RS232-485	InteliLite 4 AMF25 4/4 +CM3-Ethernet+CM-RS232-485	1695	
-hsmt:IB2600308125_0	ComAp	InteliSys Gas 4/4	InteliLite 4 AMF25 4/4 +CM3-Ethernet+CM-RS232-485	1695	
-hsmt:IB2600341462_4	ComAp	InteliSys Gas 5/5 +InternetBridge-NT	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM-RS232-485	1695	
-hsmt:IB2600549116_0	ComAp	InteliGen NTC BaseBox 3/3	InteliLite 4 AMF25 3/3 +CM2-4G-GPS+CM-RS232-485	1695	
-lo:IB2300296794	ComAp	InteliGen 500 G2 9/10 +CM2-4G-GPS	InteliGen 500 G2 10/10 +CM2-4G-GPS+CM-RS232-485	1695	
-lo:IB2300299959	ComAp	InteliNano AMF5 4/5 +CM2-4G-GPS	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM-RS232-485	1695	
-lo:IB2400031785	ComAp	InteliSys Gas 3/3	InteliLite 4 AMF25 3/3 +CM2-4G-GPS+CM-RS232-485	1695	
-lo:IB2400103308	ComAp	InteliNano AMF5 4/5 +CM2-4G-GPS	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM-RS232-485	1695	
-lo:IB2400481610	ComAp	InteliNano AMF5 4/5 +CM2-4G-GPS	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM-RS232-485	1695	
-lo:IB2400564384	ComAp	InteliSys Gas 5/5	InteliLite 4 AMF25 5/5 +CM3-Ethernet+CM-RS232-485	1695	
-lo:IB2500056085	ComAp	InteliSys Gas 5/5	InteliLite 4 AMF25 5/5 +CM3-Ethernet+CM-RS232-485	1695	
-lo:IB2500076938	ComAp	InteliNano AMF5 4/5 +CM2-4G-GPS	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM-RS232-485	1695	
-lo:IB2600308125	ComAp	InteliSys Gas 4/4	InteliLite 4 AMF25 4/4 +CM3-Ethernet+CM-RS232-485	1695	
+goi	hang	main	sau	co_trong_31+10_cua_1695	chua_ro_sau	khong_dat_het_khe_sau
+hsmt:IB2200100465_0	ComAp	InteliNano AMF5 5/6 +CM2-4G-GPS+CM3-Ethernet	InteliSys Gas 5/6 +InternetBridge-NT		5G	
+hsmt:IB2300027083_0	ComAp	InteliNano AMF5 5/6 +CM2-4G-GPS+CM3-Ethernet	InteliGen 500 G2 6/6 +CM2-4G-GPS+CM-RS232-485	1695		
+hsmt:IB2300205363_0	ComAp	InteliGen 500 G2 5/5 +CM-RS232-485	InteliLite 4 AMF25 5/5 +CM3-Ethernet+CM-RS232-485	1695		
+hsmt:IB2300245556_0	ComAp	InteliSys Gas 4/4	InteliLite 4 AMF25 4/4 +CM2-4G-GPS+CM-RS232-485	1695		
+hsmt:IB2300245748_0	ComAp	InteliSys Gas 4/4	InteliLite 4 AMF25 4/4 +CM2-4G-GPS+CM-RS232-485	1695		
+hsmt:IB2300269619_0	ComAp	InteliGen 500 G2 6/7 +CM-RS232-485	InteliLite 4 AMF25 6/7 +CM3-Ethernet+CM-RS232-485	1695		5G
+hsmt:IB2300270603_2	ComAp	InteliNano AMF5 3/4 +CM2-4G-GPS+CM3-Ethernet	InteliLite 4 AMF25 4/4 +CM3-Ethernet+CM2-4G-GPS	1695		
+hsmt:IB2300296794_0	ComAp	InteliGen 500 G2 9/10 +CM2-4G-GPS	InteliGen 500 G2 10/10 +CM2-4G-GPS+CM-RS232-485	1695		
+hsmt:IB2300299959_0	ComAp	InteliSys NTC 5/5 +InternetBridge-NT	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM-RS232-485	1695		
+hsmt:IB2300301452_0	ComAp	InteliNano AMF5 5/5 +CM2-4G-GPS+CM3-Ethernet	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM3-Ethernet			
+hsmt:IB2300311829_0	ComAp	InteliSys Gas 4/4	InteliLite 4 AMF25 4/4 +CM3-Ethernet+CM-RS232-485	1695		
+hsmt:IB2300319233_0	ComAp	InteliGen 500 G2 5/6 +CM2-4G-GPS	InteliGen 500 G2 6/6 +CM2-4G-GPS+CM-RS232-485			
+hsmt:IB2300329776_0	ComAp	InteliSys Gas 4/4	InteliLite 4 AMF25 4/4 +CM2-4G-GPS+CM-RS232-485	1695		
+hsmt:IB2300388821_0	ComAp	InteliNano AMF5 4/4 +CM2-4G-GPS+CM3-Ethernet	InteliLite 4 AMF25 4/4 +CM2-4G-GPS+CM3-Ethernet			
+hsmt:IB2300388821_1	ComAp	InteliSys Gas 4/4	InteliLite 4 AMF25 4/4 +CM3-Ethernet+CM-RS232-485	1695		
+hsmt:IB2400031785_0	ComAp	InteliSys Gas 3/3	InteliLite 4 AMF25 3/3 +CM2-4G-GPS+CM-RS232-485	1695		
+hsmt:IB2400063033_0	ComAp	InteliSys NTC 8/8 +InternetBridge-NT	InteliGen 500 G2 8/8 +CM2-4G-GPS+CM-RS232-485	1695		
+hsmt:IB2400103308_0	ComAp	InteliNano AMF5 4/5 +CM2-4G-GPS	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM-RS232-485	1695		
+hsmt:IB2400116021_0	ComAp	InteliNano AMF5 4/4 +CM2-4G-GPS+CM3-Ethernet	InteliGen NTC BaseBox 4/4			
+hsmt:IB2400324041_2	ComAp	InteliNano AMF5 2/2 +CM2-4G-GPS+CM3-Ethernet	InteliLite 4 AMF25 2/2 +CM2-4G-GPS+CM3-Ethernet			
+hsmt:IB2400424576_0	ComAp	InteliNano AMF5 7/8 +CM2-4G-GPS+CM3-Ethernet	InteliLite 4 AMF25 7/8 +CM2-4G-GPS+CM3-Ethernet	1695		RS232
+hsmt:IB2400481610_0	ComAp	InteliNano AMF5 4/5 +CM2-4G-GPS	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM-RS232-485	1695		
+hsmt:IB2400503492_0	ComAp	InteliNano AMF5 5/5 +CM2-4G-GPS+CM3-Ethernet	InteliDrive 5/5			
+hsmt:IB2400517601_1	ComAp	InteliSys NTC 7/8 +InternetBridge-NT	InteliGen 500 G2 7/8 +CM2-4G-GPS+CM-RS232-485	1695	5G	
+hsmt:IB2400554981_0	ComAp	InteliNano AMF5 5/5 +CM2-4G-GPS+CM3-Ethernet	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM3-Ethernet			
+hsmt:IB2400564384_0	ComAp	InteliSys Gas 5/5	InteliLite 4 AMF25 5/5 +CM3-Ethernet+CM-RS232-485	1695		
+hsmt:IB2400595350_0	ComAp	InteliNano AMF5 5/5 +CM2-4G-GPS+CM3-Ethernet	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM3-Ethernet			
+hsmt:IB2500056085_0	ComAp	InteliSys Gas 5/5	InteliLite 4 AMF25 5/5 +CM3-Ethernet+CM-RS232-485	1695		
+hsmt:IB2500058119_0	ComAp	InteliGen 500 G2 3/3 +CM-RS232-485	InteliLite 4 AMF25 3/3 +CM3-Ethernet+CM-RS232-485	1695		
+hsmt:IB2500076938_0	ComAp	InteliNano AMF5 4/5 +CM2-4G-GPS	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM-RS232-485	1695		
+hsmt:IB2500249901_0	ComAp	InteliSys Gas 5/5	InteliLite 4 AMF25 5/5 +CM3-Ethernet+CM-RS232-485	1695		
+hsmt:IB2500441397_7	ComAp	InteliSys NTC 8/8 +InternetBridge-NT	InteliGen 500 G2 8/8 +CM2-4G-GPS+CM-RS232-485	1695		
+hsmt:IB2500441397_8	ComAp	InteliSys Gas 4/4 +InternetBridge-NT	InteliLite 4 AMF25 4/4 +CM2-4G-GPS+CM-RS232-485	1695		
+hsmt:IB2500571943_0	ComAp	InteliLite 4 AMF25 8/9 +CM2-4G-GPS+CM3-Ethernet	InteliLite 4 AMF25 9/9 +CM2-4G-GPS+CM3-Ethernet			
+hsmt:IB2600011106_0	ComAp	InteliNano AMF5 4/4 +CM2-4G-GPS+CM3-Ethernet	InteliSys Gas 4/4 +InternetBridge-NT			
+hsmt:IB2600025042_0	ComAp	InteliGen 500 G2 4/4 +CM-RS232-485	InteliLite 4 AMF25 4/4 +CM3-Ethernet+CM-RS232-485	1695		
+hsmt:IB2600308125_0	ComAp	InteliSys Gas 4/4	InteliLite 4 AMF25 4/4 +CM3-Ethernet+CM-RS232-485	1695		
+hsmt:IB2600341462_4	ComAp	InteliSys Gas 5/5 +InternetBridge-NT	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM-RS232-485	1695		
+hsmt:IB2600549116_0	ComAp	InteliGen NTC BaseBox 3/3	InteliLite 4 AMF25 3/3 +CM2-4G-GPS+CM-RS232-485	1695		
+hsmt:IB2600564645_0	ComAp	InteliNano AMF5 4/4 +CM2-4G-GPS+CM3-Ethernet	InteliLite 4 AMF25 4/4 +CM2-4G-GPS+CM3-Ethernet			
+lo:IB2300296794	ComAp	InteliGen 500 G2 9/10 +CM2-4G-GPS	InteliGen 500 G2 10/10 +CM2-4G-GPS+CM-RS232-485	1695		
+lo:IB2300299959	ComAp	InteliNano AMF5 4/5 +CM2-4G-GPS	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM-RS232-485	1695		
+lo:IB2400031785	ComAp	InteliSys Gas 3/3	InteliLite 4 AMF25 3/3 +CM2-4G-GPS+CM-RS232-485	1695		
+lo:IB2400063033	ComAp	InteliNano AMF5 7/8 +CM2-4G-GPS+CM3-Ethernet	InteliLite 4 AMF25 7/8 +CM2-4G-GPS+CM3-Ethernet	1695		RS232
+lo:IB2400103308	ComAp	InteliNano AMF5 4/5 +CM2-4G-GPS	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM-RS232-485	1695		
+lo:IB2400324041	ComAp	InteliNano AMF5 3/3 +CM2-4G-GPS+CM3-Ethernet	InteliLite 4 AMF25 3/3 +CM2-4G-GPS+CM3-Ethernet			
+lo:IB2400481610	ComAp	InteliNano AMF5 4/5 +CM2-4G-GPS	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM-RS232-485	1695		
+lo:IB2400503492	ComAp	InteliNano AMF5 5/5 +CM2-4G-GPS+CM3-Ethernet	InteliDrive 5/5			
+lo:IB2400554981	ComAp	InteliNano AMF5 3/3 +CM2-4G-GPS+CM3-Ethernet	InteliLite 4 AMF25 3/3 +CM2-4G-GPS+CM3-Ethernet			
+lo:IB2400564384	ComAp	InteliSys Gas 5/5	InteliLite 4 AMF25 5/5 +CM3-Ethernet+CM-RS232-485	1695		
+lo:IB2400595350	ComAp	InteliNano AMF5 3/3 +CM2-4G-GPS+CM3-Ethernet	InteliLite 4 AMF25 3/3 +CM2-4G-GPS+CM3-Ethernet			
+lo:IB2500056085	ComAp	InteliSys Gas 5/5	InteliLite 4 AMF25 5/5 +CM3-Ethernet+CM-RS232-485	1695		
+lo:IB2500076938	ComAp	InteliNano AMF5 4/5 +CM2-4G-GPS	InteliLite 4 AMF25 5/5 +CM2-4G-GPS+CM-RS232-485	1695		
+lo:IB2600308125	ComAp	InteliSys Gas 4/4	InteliLite 4 AMF25 4/4 +CM3-Ethernet+CM-RS232-485	1695		
