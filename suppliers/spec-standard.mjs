@@ -11,7 +11,7 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { sourceRatings, modelFacts, isEngineMakerOf, geoRows, engineDispVoters, rowsMapOf, titleModelKeys, RATED_KEY } from "./config-bot.mjs";
+import { sourceRatings, modelFacts, isEngineMakerOf, geoRows, engineDispVoters, rowsMapOf, titleModelKeys, RATED_KEY, ratingsFor } from "./config-bot.mjs";
 import { ONE_SOURCE_FILE, readOneSource, oneSourcePick } from "./one-source-rules.mjs";
 import { controllerFeatures, ctlFeatureFields } from "./controllers-features.mjs";
 import { manualIndex, manualFields } from "./ctl-manual.mjs";
@@ -553,6 +553,7 @@ export function withEnc(u) {
   const specs = (u.specs || []).map((sp) => { const t = tag.find((x) => x.key === sp.key && x.label === sp.label && x.value === sp.value); return t ? { ...sp, build: t.build } : sp; });
   return { ...u, specs: [...specs, ...add.map(({ same, ...x }) => x)] };
 }
+const CAPACITY_TEXT = new Set(["coolant_capacity", "oil_capacity"]);
 function addSpecs(bag, part, u0, rows, audit, ctx, geo = undefined) {
   const u = withEnc(u0);
   const norm = SN.normalizeRecord(u, rows);
@@ -568,6 +569,9 @@ function addSpecs(bag, part, u0, rows, audit, ctx, geo = undefined) {
     if (hps) { n = hps; pre.push("hp-toc-do"); }
     let f = fieldFor(part, sp, n);
     if (!f) { if (byKey[part][sp.key]) audit?.({ part, ...ctx, u, sp, n, drop: "load-khac" }); continue; }
+    // so-hang-tiep D: dung tích nước làm mát / dầu mà spec-norm (capacity) không đọc ra một số lít → giữ NGUYÊN VĂN ô như trước khi có
+    // bộ đọc (valueOf không có n: chữ, missing "number-text"), không bỏ mục.
+    if (n && CAPACITY_TEXT.has(f.id) && !SN.hasValue(n)) n = null;
     const coolOnly = part === "engine" && f.id === "aspiration" && !n && CHARGE_COOL_ONLY.test(NFKC(sp.value));
     if (coolOnly) f = fieldOf.engine.charge_cooling;
     // The catalog key aircool holds charge-air AND piston cooling; the field charge_cooling is the charge air only. "Piston Cooling |
@@ -1329,6 +1333,8 @@ export function standardOf(suppliers, opts = {}) {
   const ctl = opts.ctlFeatures ?? controllerFeatures(list);
   // Kết luận đọc manual BĐK (ctl-manual.mjs, comap-manual-ket-luan): SAU datasheet, chỉ thêm vào chỗ datasheet chưa ghi, khoá đúng model.
   const manual = manualIndex(list);
+  // Tên NCC viết khác khoá của tờ ("LSA47.2M7/400KW", "DPC404F/TAL-A49-E", "ECO40-2L" ↔ "ECO40-2L/4"): cùng tờ như Gợi ý (ratingsFor).
+  const altOf = (map, e) => map.get(e.key) || ratingsFor(map, e.model);
   for (const [part, entries] of [["engine", built.engines], ["alternator", built.alternators], ["controller", built.controllers]]) {
     for (const e of entries) {
       const bag = new Bag({ withIds: true, excl: makerExcl(part) });
@@ -1348,7 +1354,7 @@ export function standardOf(suppliers, opts = {}) {
         for (const u of makerSourceUses(srcIdx().get(e.key), e.uses, e.key, textOf)) addSpecs(xbag, part, u, [u.line], audit && ((x) => audit({ ...x, ext: true, sourceRow: u.sourceRow })), { key: e.key });
         for (const x of makerPowerItems(e, factsOf().get(`engine:${e.key}`), byId, rt.eng.get(e.key))) { xbag.add("power_kwm", x.r, x.src); audit?.({ part, key: e.key, fid: "power_kwm", value: x.r.value, unit: x.r.unit, cond: x.r.cond, raw: x.r.raw, src: x.src, line: x.line ?? null, cell: x.cell ?? null, label: x.label ?? null, ext: true }); }
       }
-      if (part === "alternator") addRatings(bag, rt.alt.get(e.key), rt.attr.get(e.key), rReport && { ...rReport, key: e.key }, textOf);
+      if (part === "alternator") addRatings(bag, altOf(rt.alt, e), altOf(rt.attr, e), rReport && { ...rReport, key: e.key }, textOf);
       let fields = bag.fields(xbag);
       if (part === "engine") moveEnginePower(fields);
       if (part === "engine") markCopies(fields, () => engineDispVoters(e, factsOf().get(`engine:${e.key}`) || [], byId, rowsMap()));
