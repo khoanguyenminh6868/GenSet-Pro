@@ -40,7 +40,8 @@ jobs:
       # Test khói: web/index.html thật + DB giả (fake-shim.js, fixtures/seed.json), không mạng ngoài.
       # Ca "không mất chữ" (dữ liệu thật, 6 bề rộng × sáng / tối; loc-dong-co-cs) chạy ở job khong-cat-chu bên dưới (song song, job này đã ~10 phút).
       # @tm-that: test dữ liệu thật của tab Tổ máy (loc-to-may-gon.spec.mjs) chạy ở job to-may-loc.
-      - run: npx playwright test --grep-invert "không mất chữ|@tm-that"
+      # @dc-that: ô Loại tab Động cơ (loc-dong-co-loai.spec.mjs, dữ liệu thật) chạy ở job to-may-loc.
+      - run: npx playwright test --grep-invert "không mất chữ|@tm-that|@dc-that"
       - if: failure()
         uses: actions/upload-artifact@v4
         with:
@@ -63,8 +64,7 @@ jobs:
           cache-dependency-path: web/test/package-lock.json
       - run: npm ci
       - run: npx playwright install --with-deps chromium
-      # loc-dong-co-loai.spec.mjs (ô Loại tab Động cơ): ca "3 dòng … không mất chữ" / điện thoại cũng bị job web bỏ (grep-invert), chạy ở đây.
-      - run: npx playwright test loc-dong-co-cs.spec.mjs loc-dong-co-loai.spec.mjs --grep "không mất chữ"
+      - run: npx playwright test loc-dong-co-cs.spec.mjs --grep "không mất chữ"
       - if: failure()
         uses: actions/upload-artifact@v4
         with:
@@ -88,7 +88,8 @@ jobs:
           cache-dependency-path: web/test/package-lock.json
       - run: npm ci
       - run: npx playwright install --with-deps chromium
-      - run: npx playwright test loc-to-may-gon.spec.mjs
+      # + ô Loại tab Động cơ (may-tau-phan-loai C6, loc-dong-co-loai.spec.mjs, thẻ @dc-that, dữ liệu thật).
+      - run: npx playwright test loc-to-may-gon.spec.mjs loc-dong-co-loai.spec.mjs
       - if: failure()
         uses: actions/upload-artifact@v4
         with:

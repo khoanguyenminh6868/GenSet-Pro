@@ -2,7 +2,7 @@
 // nhãn "Tàu" ở dòng danh sách / chi tiết. DỮ LIỆU THẬT (mọi NCC của suppliers/cn): số trong ô và số động cơ khi lọc phải bằng số tự đếm
 // ở đây từ danh mục dựng bằng catalog.js (dòng nguồn `use: "marine"`: mọi dòng tàu → tàu, không dòng tàu → máy phát điện, lẫn → cả hai).
 // Khối lọc máy tính giữ 3 dòng, không ô nào mất chữ (khong-cat-chu.mjs) ở 1280 / 1440 / 1920 sáng / tối, cả khi đang lọc Tàu; điện thoại
-// 360 / 390 không mất chữ.
+// 360 / 390 không mất chữ. Thẻ @dc-that: chạy ở job CI to-may-loc (job web 15 phút hết giờ khi thêm ca đếm dữ liệu thật ~1,8 phút).
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -52,7 +52,7 @@ const lineCount = (page) => page.evaluate(() => {
 });
 const countShown = async (page) => Number((await page.locator("#catCount").textContent()).match(/^(\d+) model/)[1]);
 
-test("ô Loại: số đúng (đếm độc lập), lọc đúng số động cơ, Xoá lọc, nhãn Tàu ở dòng và chi tiết (dữ liệu thật)", async ({ page }) => {
+test("ô Loại: số đúng (đếm độc lập), lọc đúng số động cơ, Xoá lọc, nhãn Tàu ở dòng và chi tiết (dữ liệu thật) @dc-that", async ({ page }) => {
   test.setTimeout(300000);
   const c = await countOf();
   expect(c.marine).toBeGreaterThan(500); // 15/12/2026: 583 động cơ có dòng tàu (547 chỉ tàu + 36 lẫn)
@@ -85,7 +85,7 @@ test("ô Loại: số đúng (đếm độc lập), lọc đúng số động c�
 });
 
 for (const w of [1280, 1440, 1920]) for (const theme of ["dark", "light"]) {
-  test(`3 dòng ${w} px ${theme === "dark" ? "tối" : "sáng"} có ô Loại: mặc định và đang lọc Tàu, không mất chữ (dữ liệu thật)`, async ({ page }) => {
+  test(`3 dòng ${w} px ${theme === "dark" ? "tối" : "sáng"} có ô Loại: mặc định và đang lọc Tàu, không mất chữ (dữ liệu thật) @dc-that`, async ({ page }) => {
     test.setTimeout(240000);
     await openReal(page, w, theme);
     expect(await lineCount(page)).toBe(3);
@@ -102,7 +102,7 @@ for (const w of [1280, 1440, 1920]) for (const theme of ["dark", "light"]) {
 }
 
 for (const w of [360, 390]) {
-  test(`điện thoại ${w} px: ô Loại không mất chữ, mặc định và đang lọc`, async ({ page }) => {
+  test(`điện thoại ${w} px: ô Loại không mất chữ, mặc định và đang lọc @dc-that`, async ({ page }) => {
     test.setTimeout(240000);
     await openReal(page, w, "dark");
     expect(await clipReport(page, "#catFilt")).toEqual([]);
