@@ -28,9 +28,11 @@ test("62 tờ đọc bằng mẫu mới (49 + 13 tờ khác tần số / điện
     assert.ok(o, t.title);
     assert.equal(`Datasheet: ${o.genset}`, t.title);
   }
-  // Còn 2 bảng tờ cũ (+ 1 tiêu đề khác dạng): n1088 TP550T (tờ khác mẫu), n1118 TP220TS (link 50 Hz chứa tờ 60 Hz 277/480 V).
+  // Còn 1 bảng tờ cũ (+ 1 tiêu đề khác dạng): n1088 TP550T (tờ khác mẫu). n1118 TP220TS (link 50 Hz chứa tờ 60 Hz 277/480 V) đã bỏ
+  // (sua-nho-1412-b, Khoa duyệt 14/12/2026; soat-1662 câu 1).
   // 12 bảng tờ cũ 60 Hz (TP1375TS, TX1500TS, TP1100TS, TP385TS, TP220TS, TSO165ZS × 127/220 V và 220/380 V) nay đọc bằng mẫu, cùng n.
-  assert.deepEqual(old.map((t) => t.n).sort(), [1088, 1118]);
+  assert.deepEqual(old.map((t) => t.n).sort(), [1088]);
+  assert.ok(!S.sources.some((s) => s.n === 1118) && !fs.existsSync(path.join(ROOT, "sources", "westinpower", "1118.md")));
   for (const t of old) assert.ok(recs.some((o) => o.n === t.n), t.title);
 });
 
@@ -63,7 +65,8 @@ test("westinpower-tan-so: link mâu thuẫn chữ tờ (thư mục 50Hz chứa t
   assert.equal(SD.linkAgrees("westinpower", "https://power-gensets.com/pdf/60Hz/TP/TP220(220%20380V)/TP220LS.pdf", o), null);
   assert.match(SD.linkAgrees("westinpower", "https://power-gensets.com/pdf/60Hz/TP/TP220(127%20220V)/TP220LS.pdf", o), /link 127\/220 V, tờ 380\/220V/);
   assert.equal(SD.linkAgrees("voltgent", "https://x/50Hz/a.pdf", o), null);
-  assert.deepEqual(Object.keys(SD.SHEET_VARIANT), ["westinpower"]);
+  // (+ koten-power: tờ khác tần số, sua-nho-1412-b Khoa duyệt 14/12/2026; khoá của koten chỉ có tần số)
+  assert.deepEqual(Object.keys(SD.SHEET_VARIANT), ["westinpower", "koten-power"]);
   assert.equal(SD.SHEET_VARIANT.westinpower(o), "60|220/380");
   assert.ok(!S.specTables.some((t) => (t.rows || []).includes("DIESEL GENERATING SET 380/220V-60Hz-3Phase") && t.title === "Datasheet: TP220LS"));
 });
@@ -131,7 +134,7 @@ test("luật hình học của sheetGates chạy với \"152mm×180 mm\" (soát 
 test("T → L → Z (Khoa duyệt 13/12/2026, nghiem-thu/pdf-dot-1a-cuoi.md câu 1): mỗi tổ máy (tên gốc + đuôi S + động cơ + tần số + điện áp, westinpower-tan-so 14/12/2026) còn đúng MỘT bản, bản ưu tiên nhất có trên trang", () => {
   const g = new Map();
   // Bảng tờ cũ không ghi điện áp: tần số + điện áp theo chữ tờ cùng URL (sources/westinpower/<n>.md).
-  const OLD_CFG = { 1088: "50|230/400", 1118: "60|277/480" };
+  const OLD_CFG = { 1088: "50|230/400" };
   for (const t of sheets) {
     const name = t.title.replace(/^Datasheet: /, ""), m = name.match(/^([A-Z]+\d+)([TLZ])(S?)(?:-.*)?$/);
     if (!m) continue;

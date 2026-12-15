@@ -74,8 +74,9 @@ test("động cơ không sinh kVA từ kWm", () => {
 });
 test("công suất ghi HP / PS giữ số nguồn ở power_hp, không nằm trong power_kwm", () => {
   for (const d of docs) if (d.part === "engine") {
-    for (const x of d.fields.power_hp || []) { assert.match(String(x.unit), /^(hp|PS)$/); if (typeof x.value.hp === "number") assert.ok(String(x.raw).replace(/,/g, "").includes(String(x.value.hp)), stable(x)); }
-    for (const x of d.fields.power_kwm || []) assert.ok(!/^(hp|PS)$/.test(String(x.unit)), stable(x));
+    // "bhp": ô / nhãn nguồn ghi chữ bhp (so-hang-con-thieu, soát #1710: Perkins 403D-15G "Gross bhp").
+    for (const x of d.fields.power_hp || []) { assert.match(String(x.unit), /^(hp|bhp|PS)$/); if (typeof x.value.hp === "number") assert.ok(String(x.raw).replace(/,/g, "").includes(String(x.value.hp)), stable(x)); }
+    for (const x of d.fields.power_kwm || []) assert.ok(!/^(hp|bhp|PS)$/.test(String(x.unit)), stable(x));
   }
   // cn/ has no engine power written in HP today (24/11/2026), so this one case is hand-written: spec-norm gives kW, the standard keeps 100 hp.
   const f = FIELDS.parts.engine.find((x) => x.id === "power_kwm"), sp = { key: "engPower", label: "Engine power", value: "100 HP" };
@@ -147,9 +148,14 @@ test("ids: mọi giá trị có NCC ghi id NCC thật, sắp xếp, không trùn
 // doc.unread.displacement.
 test("unread: NCC bị bỏ vì không đọc chắc được số dung tích ghi ở doc.unread, không vào fields", () => {
   const engines = docs.filter((d) => d.part === "engine"), by = new Map(engines.map((d) => [d.key, d]));
-  const d = by.get("400623TAG3A");
+  // (sua-ncc-1512 PR D: "22,921 L" của powerpack n209 nay đọc được vì trang chỉ viết phẩy thập phân — DEC_COMMA_PAGES; ví dụ còn
+  // "chưa đọc chắc" là trang lẫn n189 4016-61TRG1 "61,123 L" cạnh tiêu hao "383.8")
+  const d = by.get("401661TRG1");
   assert.ok(d.unread.displacement.includes("powerpack"), JSON.stringify(d.unread));
   assert.ok(!(d.fields.displacement || []).some((it) => it.ids?.includes("powerpack")), "không thành giá trị");
+  const e = by.get("400623TAG3A");
+  assert.ok(!(e.unread?.displacement || []).includes("powerpack"), JSON.stringify(e.unread));
+  assert.ok((e.fields.displacement || []).some((it) => it.ids?.includes("powerpack")), "powerpack n209 22,921 L thành giá trị");
   let n = 0;
   for (const x of docs) {
     if (!x.unread) continue;

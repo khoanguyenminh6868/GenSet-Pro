@@ -65,7 +65,8 @@ export function stdIds(fields = {}) {
   const ok = (it) => it && typeof it === "object" && it.origin !== "one-source";
   for (const [k, level] of [["protections", "prot"], ["alarms", "alarm"]]) for (const it of fields[k] || []) {
     if (!ok(it) || typeof it.value !== "string") continue;
-    for (const id of srcIds(it.value)) put(id, { level, value: it.value, raw: it.raw, src: it.src });
+    // Kết luận đọc manual (ctl-manual.mjs, origin "ctl-manual"): giá trị là lời tiếng Việt của mình, id ghi sẵn ở `canon`.
+    for (const id of it.origin === "ctl-manual" ? it.canon || [] : srcIds(it.value)) put(id, { level, value: it.value, raw: it.raw, src: it.src });
   }
   for (const [k, id] of BOOLS) for (const it of fields[k] || []) if (ok(it) && it.value === true) put(id, { level: "prot", value: k, raw: it.raw, src: it.src });
   return out;
@@ -220,7 +221,7 @@ export function specClause(text) {
 const LANG = { english: /\benglish\b/i, vietnamese: /\bvietnam(?:ese)?\b/i };
 // Danh sách ngôn ngữ ĐÓNG: liệt kê tên ngôn ngữ, không "other / multiple / including / up to / e.g. / languages available".
 const OPEN_LANG = /other|multi|several|including|e\.g\.|for example|up to|available|configurable|customi[sz]able|support/i;
-const quoteOf = (e) => ({ sourceQuote: e.raw, factSrc: e.src ? { supplierId: e.src.supplierId, n: e.src.n, line: e.raw } : null });
+const quoteOf = (e) => ({ sourceQuote: e.raw, factSrc: e.src ? { supplierId: e.src.supplierId, n: e.src.n ?? null, line: e.raw, ...(e.src.manual ? { manual: e.src.manual, page: e.src.page } : {}) } : null });
 const fieldVals = (fields, k) => (fields[k] || []).filter((it) => it && typeof it === "object" && it.origin !== "one-source");
 
 // Dòng datasheet khác của CHÍNH bộ điều khiển đạt ngưỡng (Q7 biến thể / tuỳ chọn): chỉ để hạ "không đạt" → "cần xác nhận".

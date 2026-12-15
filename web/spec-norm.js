@@ -33,6 +33,8 @@
     if (/,/.test(t) && /\./.test(t)) t = t.replace(/,/g, "");
     // "0,667": a leading 0 is never a group of thousands, so the comma is a decimal one (notation, not size).
     else if (/^0,\d+$/.test(t)) t = t.replace(",", ".");
+    // "dec" (catalog.js DEC_COMMA_PAGES: a page that writes EVERY decimal with a comma, listed by NCC + n): "30,561" is 30.561.
+    else if (DEC_COMMA === "dec" && /^\d{1,3},\d{3}$/.test(t)) t = t.replace(",", ".");
     else if (/^\d{1,3}(,\d{3})+$/.test(t)) { if (DEC_COMMA) return { amb: true }; t = t.replace(/,/g, ""); }
     t = t.replace(/[,·]/g, ".");
     if (!/^\d+(\.\d+)?$/.test(t)) return { amb: true };
@@ -419,6 +421,15 @@
 
   function compr(spec, ctx, r) {
     const V = nf(spec.value);
+    // "16.8±1:1" (voltgent n1560–1563; sua-ncc-1512 PR D, Khoa duyệt 15/12/2026): the ratio is the figure before "±", the tolerance
+    // after it is kept as written (cond.pm / cond.tol); the "1" of "±1:1" is not the ratio.
+    const pmM = V.match(/^\s*(\d+(?:[.,·]\d+)?)\s*±\s*(\d+(?:[.,·]\d+)?)\s*:\s*1\s*$/);
+    if (pmM) {
+      const n = numOf(pmM[1]), t = numOf(pmM[2]);
+      if (n.amb || t.amb) return miss(r, "number");
+      r.num = n.n; r.cond.pm = true; r.cond.tol = t.n;
+      return r;
+    }
     const m = V.match(/(\d+(?:[.,·]\d+)?)\s*:\s*1\b/) || V.match(/^\s*(\d+(?:[.,·]\d+)?)\s*$/);
     if (!m) return miss(r, "value");
     const n = numOf(m[1]); if (n.amb) return miss(r, "number");
@@ -431,7 +442,9 @@
     const L = nf(spec.label), V = nf(spec.value), H = ctx.hUnit || "";
     // "kWm @ rpm 50Hz Standby | 1,240 @ 1500" (hd-hyundai-infracore): a power and a speed under one title.
     if (/\bkw/i.test(L)) return miss(r, "kind");
-    r.unit = RPM.test(V) || RPM.test(L) || RPM.test(H) ? "rpm" : null;
+    // "| Engine Speed | 1500 rev/min | 1800 rev/min" (tờ Perkins, so-hang-con-thieu): "rev/min" là rpm như ở overspeed.
+    const REV = /rev\.?\s*\/\s*min/i;
+    r.unit = [V, L, H].some((x) => RPM.test(x) || REV.test(x)) ? "rpm" : null;
     if (!r.unit) miss(r, "unit");
     // "1500rpm(50Hz)/1800rpm(60Hz)": the frequency figures are not speeds.
     const pairs = [...V.matchAll(/(\d{3,4})\s*(?:rpm|r\/min)?\s*\(\s*(50|60)\s*hz\s*\)/gi)];
@@ -464,6 +477,9 @@
     const out = [];
     for (const g of groups) {
       const rg = g.match(/^(\d+)\s*v?\s*(?:-|~|～|to)\s*(\d+)\s*v?\b/i);
+      // "400-230V" (agestar "Specification 50HZ 400-230V"): falling, the two figures √3 apart = one 400/230 V system written with a
+      // dash, not the range 230–400 V. Not read either (sua-ncc-1512 mục 7, Khoa duyệt 15/12/2026, câu C4: để trống).
+      if (rg && Number(rg[1]) > Number(rg[2]) && Math.abs(Number(rg[1]) / Number(rg[2]) / Math.sqrt(3) - 1) <= 0.02) return miss(r, "number");
       if (rg) { r.range = [Number(rg[1]), Number(rg[2])]; continue; }
       // "230 400" (two figures with no "/"): two values; "400/230": one system as written.
       for (const part of g.split(/\s+/)) {
@@ -630,7 +646,9 @@
   // volts. The unit is read only when the cell, label or header writes it ("V" / "VDC" / "volt"); a bare figure is kept with missing "unit".
   function elecv(spec, ctx, r) {
     const L = nf(spec.label), V = nf(spec.value), H = ctx.hUnit || "";
-    const m = V.match(/^(?:v?dc\s*)?(\d{1,2}(?:\.\d)?)\s*(?:v\s*dc|vdc|volts?|v)?(?:\s*dc)?$/i);
+    // "24-volt, negative ground" / "12 volt, negative ground" (tờ Cummins, so-hang-tiep A): chữ "volt" sau gạch nối, và câu cực âm nối
+    // mát (không phải số) sau dấu phẩy.
+    const m = V.match(/^(?:v?dc\s*)?(\d{1,2}(?:\.\d)?)\s*(?:-\s*volts?|v\s*dc|vdc|volts?|v)?(?:\s*dc)?(?:\s*,\s*negative\s+ground)?$/i);
     if (!m) return miss(r, "value");
     r.num = Number(m[1]);
     r.unit = /\d\s*(?:v|volts?)\b|\bv\s*dc|\bvdc|\bdc\s*\d|volt/i.test(V) || /\(\s*v\s*\)|\bvdc\b|volt|\bv\b|伏/i.test(L + " " + H) ? "VDC" : null;
@@ -831,7 +849,7 @@
     const c = { title: nf(ctx.title || ""), headerText: nf(header.join(" ")), header, hUnit: hu || spec.unitCell || null };
     const r = base(spec);
     if (hu) r.cond.headerUnit = hu; else if (spec.unitCell) r.cond.unitCell = spec.unitCell;
-    DEC_COMMA = ctx.decimalComma != null ? !!ctx.decimalComma : !!decimalCommaEvidence(ctx.rows);
+    DEC_COMMA = spec.decimalComma ? "dec" : ctx.decimalComma != null ? !!ctx.decimalComma : !!decimalCommaEvidence(ctx.rows);
     try { BY_KEY[spec.key](spec, c, r); } finally { DEC_COMMA = false; }
     // catalog.js ROW_EXCEPTIONS `unsurespec` (gia-tri-sai, Khoa 24/11/2026): the source does not say whose figure this is
     // (googol "Weight (kg)": engine or set). The figure is read as written, but missing "confirm": nothing compares with it.
