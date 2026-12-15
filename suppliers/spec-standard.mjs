@@ -546,6 +546,7 @@ export function withEnc(u) {
   const specs = (u.specs || []).map((sp) => { const t = tag.find((x) => x.key === sp.key && x.label === sp.label && x.value === sp.value); return t ? { ...sp, build: t.build } : sp; });
   return { ...u, specs: [...specs, ...add.map(({ same, ...x }) => x)] };
 }
+const CAPACITY_TEXT = new Set(["coolant_capacity", "oil_capacity"]);
 function addSpecs(bag, part, u0, rows, audit, ctx, geo = undefined) {
   const u = withEnc(u0);
   const norm = SN.normalizeRecord(u, rows);
@@ -561,6 +562,9 @@ function addSpecs(bag, part, u0, rows, audit, ctx, geo = undefined) {
     if (hps) { n = hps; pre.push("hp-toc-do"); }
     let f = fieldFor(part, sp, n);
     if (!f) { if (byKey[part][sp.key]) audit?.({ part, ...ctx, u, sp, n, drop: "load-khac" }); continue; }
+    // so-hang-tiep D: dung tích nước làm mát / dầu mà spec-norm (capacity) không đọc ra một số lít → giữ NGUYÊN VĂN ô như trước khi có
+    // bộ đọc (valueOf không có n: chữ, missing "number-text"), không bỏ mục.
+    if (n && CAPACITY_TEXT.has(f.id) && !SN.hasValue(n)) n = null;
     const coolOnly = part === "engine" && f.id === "aspiration" && !n && CHARGE_COOL_ONLY.test(NFKC(sp.value));
     if (coolOnly) f = fieldOf.engine.charge_cooling;
     // The catalog key aircool holds charge-air AND piston cooling; the field charge_cooling is the charge air only. "Piston Cooling |

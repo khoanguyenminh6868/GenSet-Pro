@@ -17,7 +17,7 @@
 
   const conv = () => root.GenbidConversions;
   const KEYS = ["fuel", "fuel75", "fuel50", "noise", "dims", "weight", "disp", "bore", "cyl", "compr", "speed", "voltage", "phase", "pf", "tank", "engPower", "emission", "poles", "wires", "bearing", "overspeed", "airflow", "elecv", "altitude", "altPhase",
-    "exhTemp", "exhFlow", "backPress", "intakeAir", "coolAir", "starterKw", "chargeA", "vAdjust"];
+    "exhTemp", "exhFlow", "backPress", "intakeAir", "coolAir", "starterKw", "chargeA", "vAdjust", "coolant", "oil"];
 
   // ---- text helpers ----
   // NFKC: chữ toàn khổ （）：, số La Mã Ⅱ → II, ³ → 3. Chỉ dùng cho bản làm việc, `raw` giữ nguyên văn.
@@ -822,8 +822,29 @@
     weight: [/weigh|重量|毛重|净重|^kgs?$/i, /kg/i, COMP.kg], disp: [/displace|排量|swept/i, /^\W*(l|cc)\W*$/i, COMP.L], tank: [/tank|油箱/i, /^\W*(l|lt|ltr)\W*$/i, COMP.L],
     speed: [/speed|转速/i, /rpm|r\/min/i, COMP.rpm], bore: [/bore|缸径/i, /mm/i, COMP.mm] };
 
+  // Dung tích nước làm mát / dầu bôi trơn (so-hang-tiep D, điều phối 15/12/2026): một số, đơn vị lít như nguồn ghi.
+  //   "10.2 litres", "10.2 L", "10.2L", "12 lt", "16 liters", "18 升" → số + "L" (cùng đơn vị, chỉ đổi cách viết; không quy đổi).
+  //   Ô chỉ có số ("152.0") mà NHÃN ghi đơn vị lít ("Coolant capacity (l)", "Oil capacity, litres", "机油容量(L)") hay tiêu đề cột ghi
+  //   "L" → số + "L" lấy từ nhãn. Ô chỉ có số, không đâu ghi đơn vị → số, missing "unit" (như trước).
+  //   Mọi cách viết khác (gallon, quart, khoảng "18-20 L", "Max. 35 liters , Min. 18", hai số, phẩy mơ hồ) → missing "value": bản chuẩn
+  //   giữ NGUYÊN VĂN ô như trước (spec-standard.mjs CAPACITY_TEXT), không đoán.
+  const LIT_UNIT = "(?:l|lt|ltr|ltrs|litres?|liters?|升)";
+  function capacity(spec, ctx, r) {
+    const L = nf(spec.label), V = nf(spec.value), H = ctx.hUnit || "";
+    const one = V.match(new RegExp(`^(\\d+(?:[.,]\\d+)?)\\s*${LIT_UNIT}\\.?$`, "i"));
+    const bare = V.match(/^(\d+(?:[.,]\d+)?)$/);
+    const m = one || bare;
+    if (!m) return miss(r, "value");
+    const n = numOf(m[1]);
+    if (n.amb) return miss(r, "value");
+    r.num = n.n;
+    r.unit = one || new RegExp(`\\(\\s*${LIT_UNIT}\\s*\\)|[,，]\\s*${LIT_UNIT}\\s*$|\\b(?:litres?|liters?)\\b|升`, "i").test(L) || /^\W*(l|lt|ltr|litres?|liters?)\W*$/i.test(H) ? "L" : null;
+    if (!r.unit) miss(r, "unit");
+    return r;
+  }
+
   const BY_KEY = { fuel, fuel75: fuel, fuel50: fuel, noise, dims, weight, disp, bore, cyl, compr, speed, voltage, phase, pf, tank, engPower, emission, poles: count, wires: count, bearing, overspeed, airflow, elecv, altitude, altPhase: phase,
-    exhTemp: figure, exhFlow: figure, backPress: figure, intakeAir: figure, coolAir: figure, starterKw: figure, chargeA: figure, vAdjust: figure };
+    exhTemp: figure, exhFlow: figure, backPress: figure, intakeAir: figure, coolAir: figure, starterKw: figure, chargeA: figure, vAdjust: figure, coolant: capacity, oil: capacity };
 
   // One spec { key, label, value } with its table's context { title, header } → the normalized form, or null for a
   // key this layer does not normalize.
