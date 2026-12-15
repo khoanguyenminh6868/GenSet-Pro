@@ -1348,7 +1348,8 @@ export function standardOf(suppliers, opts = {}) {
       for (const u of e.uses) if (u.specs?.length || u.encSpecs?.length) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key }, geoBoth ? geoBoth.of(null, u) : undefined);
       // Loại tàu (may-tau-phan-loai, đề xuất chờ Khoa duyệt tên trường): CHỈ dòng `use: "marine"` (marine[] của hồ sơ NCC); dòng máy phát điện
       // không ghi trường, nên doc không có dòng tàu giữ y băm cũ.
-      if (part === "engine") for (const u of e.uses) if (u.use === "marine") bag.add("application", { value: "marine", unit: null, cond: null, missing: [], raw: u.useWhy ?? null }, srcOf(u));
+      // raw null (như fuel): câu căn cứ nằm ở marine[] / tệp nguồn của trang, không ở dòng bảng mà src trỏ tới.
+      if (part === "engine") for (const u of e.uses) if (u.use === "marine") bag.add("application", { value: "marine", unit: null, cond: null, missing: [], raw: null }, srcOf(u));
       // Tờ của hãng động cơ (makerSheetUses): bảng "Datasheet:" không có trong e.uses.
       if (part === "engine") for (const u of makerSheetUses(factsOf().get(`engine:${e.key}`), byId, e.uses, e.key)) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key });
       // Số tờ hãng Gợi ý không đọc (so-hang-con-thieu): tốc độ / nước làm mát của tờ một model, công suất cơ của hãng. Bag riêng, mục mang `ext`.
@@ -1451,7 +1452,7 @@ export function standardOf(suppliers, opts = {}) {
     }
     if (u.freq != null) bag.add("frequency", { value: u.freq, unit: "Hz", cond: null, missing: [], raw: null }, srcOf(u));
     if (u.fuel) bag.add("fuel", { value: u.fuel, unit: null, cond: null, missing: [], raw: null }, srcOf(u));
-    if (u.use === "marine") bag.add("application", { value: "marine", unit: null, cond: null, missing: [], raw: u.useWhy ?? null }, srcOf(u));
+    if (u.use === "marine") bag.add("application", { value: "marine", unit: null, cond: null, missing: [], raw: null }, srcOf(u));
     bag.add("model", { value: name, unit: null, cond: null, missing: [], raw: name }, srcOf(u));
     bag.add("supplier", { value: u.supplierId, unit: null, cond: null, missing: [], raw: null }, null);
     const home = byId.get(u.supplierId)?.country;
