@@ -982,6 +982,106 @@
         "N250G4 Wdg. 312/311"
       ],
       "file": "sources/stamford-avk-china/1089.md"
+    },
+    {
+      "n": 1090,
+      "url": "https://www.stamford-avk.com/sites/stamfordavk/files/A055R763_S0L1-L-D-W311.pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "S0L1-L1 Winding 311"
+      ],
+      "file": "sources/stamford-avk-china/1090.md"
+    },
+    {
+      "n": 1091,
+      "url": "https://www.stamford-avk.com/sites/stamfordavk/files/A055B797_Rev_D.pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "S0L2-P1 Winding 311 / 711"
+      ],
+      "file": "sources/stamford-avk-china/1091.md"
+    },
+    {
+      "n": 1092,
+      "url": "https://www.stamford-avk.com/sites/stamfordavk/files/ESUCI224C-311-TD-EN_Rev_C.pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "UCI224C - Winding 311"
+      ],
+      "file": "sources/stamford-avk-china/1092.md"
+    },
+    {
+      "n": 1093,
+      "url": "https://www.stamford-avk.com/sites/stamfordavk/files/PI044E-14-TD-EN_Rev_A.pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "PI044E - Winding 14"
+      ],
+      "file": "sources/stamford-avk-china/1093.md"
+    },
+    {
+      "n": 1094,
+      "url": "https://www.stamford-avk.com/sites/stamfordavk/files/PI044F-14-TD-EN_Rev_A.pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "PI044F - Winding 14"
+      ],
+      "file": "sources/stamford-avk-china/1094.md"
+    },
+    {
+      "n": 1095,
+      "url": "https://www.stamford-avk.com/sites/stamfordavk/files/HCI6H-07-TD-EN_Rev_A.pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "HCI634H - Winding 07"
+      ],
+      "file": "sources/stamford-avk-china/1095.md"
+    },
+    {
+      "n": 1096,
+      "url": "https://www.stamford-avk.com/sites/stamfordavk/files/HCI4D-14-TD-EN_Rev_A.pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "HCI434D/444D - Winding 14"
+      ],
+      "file": "sources/stamford-avk-china/1096.md"
+    },
+    {
+      "n": 1097,
+      "url": "https://www.stamford-avk.com/sites/stamfordavk/files/HCI5F-14-TD-EN_Rev_A.pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "HCI534F/544F - Winding 14"
+      ],
+      "file": "sources/stamford-avk-china/1097.md"
+    },
+    {
+      "n": 1098,
+      "url": "https://www.stamford-avk.com/sites/stamfordavk/files/HCI6K-13-TD-EN_Rev_A.pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "HCI634K - Winding 13"
+      ],
+      "file": "sources/stamford-avk-china/1098.md"
+    },
+    {
+      "n": 1099,
+      "url": "https://www.stamford-avk.com/sites/stamfordavk/files/UCI224E-14-TD-EN_Rev_B.pdf",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "UCI224E - Winding 14"
+      ],
+      "file": "sources/stamford-avk-china/1099.md"
     }
   ],
   "confidence": "high",
@@ -2795,6 +2895,276 @@
         "| Overload | 110% of rated power for 1 hour in a 6-hour cycle",
         "| Voltage | 380 | 400 | 415 | 380 | 400 | 415 | 380 | 400 | 415",
         "| Voltage | 380 | 416 | 440 | 480 | 380 | 416 | 440 | 480 | 380 | 416 | 440 | 480"
+      ]
+    },
+    {
+      "n": 1090,
+      "title": "Datasheet: S0L1-L1 Winding 311",
+      "header": [],
+      "rows": [
+        "S0L1-L1 Winding 311",
+        "| AVR Type | AVR Power",
+        "| Voltage Regulation | ± 0.5%",
+        "| Insulation System | Class H",
+        "| Number of Poles | 4",
+        "| Voltage Series Star | 380/220 400/231 415/240 440/254 416/240 440/254 460/266 | 480/277",
+        "| Voltage Parallel Star | 190/110 200/115 208/120 220/127 208/120 220/127 230/133 | 240/138",
+        "| Voltage Series Delta | 220/110 230/115 240/120 254/127 240/120 254/127 266/133 | 277/138",
+        "| Bearing | Single Bearing",
+        "| Weight Complete Alternator | 85.3 kg",
+        "| Weight Wound Stator | 32.5 kg",
+        "| Weight Wound Rotor | 29.3 kg",
+        "| Shipping weight in a Crate | 124 kg",
+        "| Packing Crate Size | 930X590X760 mm",
+        "| Efficiency (%) | 80.9 | 80.3 | 80.7",
+        "| Efficiency (%) | 82.3 | 82.3"
+      ]
+    },
+    {
+      "n": 1091,
+      "title": "Datasheet: S0L2-P1 Winding 311 / 711",
+      "header": [],
+      "rows": [
+        "S0L2-P1 Winding 311 / 711",
+        "| AVR Type | AVR Power",
+        "| Voltage Regulation | ± 1%",
+        "| Insulation System | Class H",
+        "| Number of Poles | 4",
+        "| Voltage Series Star | 380/220 400/231 415/240 440/254 | 416/240 | 440/254 | 460/266 | 480/277",
+        "| Voltage Parallel Star | 190/110 200/115 208/120 220/127 | 208/120 | 220/127 | 230/133 | 240/138",
+        "| Voltage Series Delta | 220/110 230/115 240/120 254/127 | 240/120 | 254/127 | 266/133 | 277/138",
+        "| Bearing | Single Bearing",
+        "| Weight Complete Alternator | 132kg",
+        "| Weight Wound Stator | 43.8kg",
+        "| Weight Wound Rotor | 31.2kg",
+        "| Shipping weight in a Crate | 170 kg",
+        "| Packing Crate Size | 930X590X760 mm",
+        "| Efficiency (%) | 86.0 | 85.5 | 85.6",
+        "| Efficiency (%) | 85.9 | 85.8"
+      ]
+    },
+    {
+      "n": 1092,
+      "title": "Datasheet: UCI224C - Winding 311",
+      "header": [],
+      "rows": [
+        "UCI224C - Winding 311",
+        "| VOLTAGE REGULATORS | winding reduces oscillations during paralleling. This winding,",
+        "| AS440 AVR | designs, ensures very low waveform distortion.",
+        "| MX341 AVR | BS6861:Part 1 Grade 2.5 for minimum vibration in operation.",
+        "| MX321 AVR | presence of certain radio transmitted signals. Any change in",
+        "| A.V.R. | MX321 | MX341",
+        "| VOLTAGE REGULATION | ± 0.5 % | ± 1.0 % | With 4% ENGINE GOVERNING",
+        "| SUSTAINED SHORT CIRCUIT | REFER TO SHORT CIRCUIT DECREMENT CURVES (page | 7)",
+        "| A.V.R. | AS440",
+        "| VOLTAGE REGULATION | ± 1.0 % | With 4%",
+        "| SUSTAINED SHORT CIRCUIT | SERIES 4 CONTROL",
+        "| INSULATION SYSTEM | CLASS H",
+        "| PROTECTION | IP23",
+        "| RATED POWER FACTOR | 0.8",
+        "| MAXIMUM OVERSPEED | 2250 Rev/Min",
+        "| 1 BEARING | 2 BEARING",
+        "| WEIGHT COMP. GENERATOR | 271 kg | 280 kg",
+        "| WEIGHT WOUND STATOR | 75 kg | 75 kg",
+        "| WEIGHT WOUND ROTOR | 78.95 kg | 70.58 kg",
+        "| SHIPPING WEIGHTS in a crate | 294 kg | 301 kg",
+        "| PACKING CRATE SIZE | 97 x 57 x 96(cm) | 97 x 57 x 96(cm)",
+        "| VOLTAGE SERIES STAR | 380/220 | 400/231 | 415/240 | 440/254 | 416/240 | 440/254 | 460/266 | 480/277",
+        "| VOLTAGE PARALLEL STAR | 190/110 | 200/115 | 208/120 | 220/127 | 208/120 | 220/127 | 230/133 | 240/138",
+        "| VOLTAGE SERIES DELTA | 220/110 | 230/115 | 240/120 | 254/127 | 240/120 | 254/127 | 266/133 | 277/138",
+        "| Efficiency (%) | 87.3 | 87.7 | 88.0 | 88.9 | 86.6 | 87.1 | 87.4 | 88.8 | 86.2 | 86.8 | 87.1 | 88.7 | 86.0 | 86.6 | 86.9 | 88.6",
+        "| Efficiency (%) | 87.7 | 88.1 | 88.4 | 88.6 | 87.1 | 87.5 | 87.9 | 88.1 | 86.7 | 87.2 | 87.7 | 87.8 | 86.5 | 87.1 | 87.5 | 87.6"
+      ]
+    },
+    {
+      "n": 1093,
+      "title": "Datasheet: PI044E - Winding 14",
+      "header": [],
+      "rows": [
+        "PI044E - Winding 14",
+        "| VOLTAGE REGULATOR | additional components in the terminal box.",
+        "| AS480 AVR fitted as STANDARD | SHAFT & KEYS",
+        "| eliminates triplen (3rd, 9th, 15th …) harmonics on the | 3% for every 5°C by which the operational ambient",
+        "| VOLTAGE REGULATION | ± 1.0 %",
+        "| SUSTAINED SHORT CIRCUIT | REFER TO SHORT CIRCUIT DECREMENT CURVE (page 6)",
+        "| INSULATION SYSTEM | CLASS H",
+        "| PROTECTION | IP23",
+        "| RATED POWER FACTOR | 0.8",
+        "| MAXIMUM OVERSPEED | 2250 Rev/Min",
+        "| 1 BEARING | 2 BEARING",
+        "| WEIGHT COMP. GENERATOR | 80 kg | 78.3 kg | 83 kg | 81.3 kg",
+        "| WEIGHT WOUND STATOR | 27 kg | 27 kg | 27 kg | 27 kg",
+        "| WEIGHT WOUND ROTOR | 27.87 kg | 26.17 kg | 28.87 kg | 27.17 kg",
+        "| SHIPPING WEIGHTS in a crate | 100 kg | 98.3 kg | 109 kg | 107.3 kg",
+        "| PACKING CRATE SIZE | 71 x 51 x 67 (cm) | 71 x 51 x 67 (cm)",
+        "| VOLTAGE SERIES STAR | 380 / 220 | 400 / 230 | 416 / 240",
+        "| 3-phase | 2-phase L-L | 1-phase L-N",
+        "| Efficiency (%) | 81.2 | 81.7 | 82.0 | 80.1 | 80.7 | 81.0 | 79.5 | 80.1 | 80.5 | 78.9 | 79.6 | 80.1"
+      ]
+    },
+    {
+      "n": 1094,
+      "title": "Datasheet: PI044F - Winding 14",
+      "header": [],
+      "rows": [
+        "PI044F - Winding 14",
+        "| VOLTAGE REGULATOR | additional components in the terminal box.",
+        "| AS480 AVR fitted as STANDARD | SHAFT & KEYS",
+        "| eliminates triplen (3rd, 9th, 15th …) harmonics on the | 3% for every 5°C by which the operational ambient",
+        "| VOLTAGE REGULATION | ± 1.0 %",
+        "| SUSTAINED SHORT CIRCUIT | REFER TO SHORT CIRCUIT DECREMENT CURVE (page 6)",
+        "| INSULATION SYSTEM | CLASS H",
+        "| PROTECTION | IP23",
+        "| RATED POWER FACTOR | 0.8",
+        "| MAXIMUM OVERSPEED | 2250 Rev/Min",
+        "| 1 BEARING | 2 BEARING",
+        "| WEIGHT COMP. GENERATOR | 89 kg | 87.3 kg | 92 kg | 90.3 kg",
+        "| WEIGHT WOUND STATOR | 33 kg | 33 kg | 33 kg | 33 kg",
+        "| WEIGHT WOUND ROTOR | 31.62 kg | 29.92 kg | 32.62 kg | 30.92 kg",
+        "| SHIPPING WEIGHTS in a crate | 106 kg | 104.3 kg | 115 kg | 113.3 kg",
+        "| PACKING CRATE SIZE | 71 x 51 x 67 (cm) | 71 x 51 x 67 (cm)",
+        "| VOLTAGE SERIES STAR | 380 / 220 | 400 / 230 | 416 / 240",
+        "| 3-phase | 2-phase L-L | 1-phase L-N",
+        "| Efficiency (%) | 82.9 | 83.4 | 83.6 | 81.8 | 82.4 | 82.8 | 81.2 | 81.8 | 82.2 | 80.7 | 81.4 | 81.8"
+      ]
+    },
+    {
+      "n": 1095,
+      "title": "Datasheet: HCI634H - Winding 07",
+      "header": [],
+      "rows": [
+        "HCI634H - Winding 07",
+        "| VOLTAGE REGULATORS | The insulation system is class 'H'.",
+        "| This sophisticated Automatic Voltage Regulator (AVR) | mechanical strength required for rotating components.",
+        "| A.V.R. | MX321",
+        "| VOLTAGE REGULATION | ± 0.5 % | With 4% ENGINE GOVERNING",
+        "| INSULATION SYSTEM | CLASS H",
+        "| PROTECTION | IP23",
+        "| RATED POWER FACTOR | 0.8",
+        "| MAXIMUM OVERSPEED | 2250 Rev/Min",
+        "| 1 BEARING | 2 BEARING",
+        "| WEIGHT COMP. GENERATOR | 2117 kg | 2145 kg",
+        "| WEIGHT WOUND STATOR | 1010 kg | 1010 kg",
+        "| WEIGHT WOUND ROTOR | 866 kg | 821 kg",
+        "| SHIPPING WEIGHTS in a crate | 2173 kg | 2180 kg",
+        "| PACKING CRATE SIZE | 183 x 92 x 140(cm) | 183 x 92 x 140(cm)",
+        "| VOLTAGE STAR | 600V",
+        "| VOLTAGE DELTA | 346V",
+        "| 3-phase | 2-phase L-L | 1-phase L-N",
+        "| Efficiency (%) | 95.4 | 95.3 | 95.2 | 95.1"
+      ]
+    },
+    {
+      "n": 1096,
+      "title": "Datasheet: HCI434D/444D - Winding 14",
+      "header": [],
+      "rows": [
+        "HCI434D/444D - Winding 14",
+        "| AVR ensure positive build-up from initial low levels of | half key.",
+        "| MX341 AVR | QUALITY ASSURANCE",
+        "| A.V.R. | MX341 | MX321",
+        "| VOLTAGE REGULATION | ± 1% | ± 0.5 % | With 4% ENGINE GOVERNING",
+        "| SUSTAINED SHORT CIRCUIT | REFER TO SHORT CIRCUIT DECREMENT CURVES (page | 6)",
+        "| A.V.R. | AS440",
+        "| VOLTAGE REGULATION | ± 1.0 % | With 4% ENGINE GOVERNING",
+        "| INSULATION SYSTEM | CLASS H",
+        "| PROTECTION | IP23",
+        "| RATED POWER FACTOR | 0.8",
+        "| MAXIMUM OVERSPEED | 2250 Rev/Min",
+        "| 1 BEARING | 2 BEARING",
+        "| WEIGHT COMP. GENERATOR | 940 kg | 950 kg",
+        "| WEIGHT WOUND STATOR | 415 kg | 415 kg",
+        "| WEIGHT WOUND ROTOR | 361 kg | 338 kg",
+        "| SHIPPING WEIGHTS in a crate | 1010 kg | 1010 kg",
+        "| PACKING CRATE SIZE | 155 x 87 x 107(cm) | 155 x 87 x 107(cm)",
+        "| VOLTAGE STAR | 380 | 400 | 416",
+        "| 3-phase | 2-phase L-L | 1-phase L-N",
+        "| Efficiency (%) | 93.4 | 93.6 | 93.7 | 92.9 | 93.2 | 93.4 | 92.6 | 92.9 | 93.1 | 92.4 | 92.8 | 93.0"
+      ]
+    },
+    {
+      "n": 1097,
+      "title": "Datasheet: HCI534F/544F - Winding 14",
+      "header": [],
+      "rows": [
+        "HCI534F/544F - Winding 14",
+        "| AVR ensure positive build-up from initial low levels of | half key.",
+        "| MX341 AVR | QUALITY ASSURANCE",
+        "| A.V.R. | MX341 | MX321",
+        "| VOLTAGE REGULATION | ± 1% | ± 0.5 % | With 4% ENGINE GOVERNING",
+        "| SUSTAINED SHORT CIRCUIT | REFER TO SHORT CIRCUIT DECREMENT CURVES (page | 6)",
+        "| A.V.R. | SX440 | SX421",
+        "| VOLTAGE REGULATION | ± 1.0 % | ± 0.5 % | With 4%",
+        "| INSULATION SYSTEM | CLASS H",
+        "| PROTECTION | IP23",
+        "| RATED POWER FACTOR | 0.8",
+        "| MAXIMUM OVERSPEED | 2250 Rev/Min",
+        "| 1 BEARING | 2 BEARING",
+        "| WEIGHT COMP. GENERATOR | 1685 kg | 1694 kg",
+        "| WEIGHT WOUND STATOR | 805 kg | 805 kg",
+        "| WEIGHT WOUND ROTOR | 684 kg | 655 kg",
+        "| SHIPPING WEIGHTS in a crate | 1775 kg | 1780 kg",
+        "| PACKING CRATE SIZE | 166 x 87 x 124(cm) | 166 x 87 x 124(cm)",
+        "| VOLTAGE STAR | 380 | 400 | 416",
+        "| 3-phase | 2-phase L-L | 1-phase L-N",
+        "| Efficiency (%) | 95.2 | 95.3 | 95.4 | 94.9 | 95.1 | 95.2 | 94.7 | 94.9 | 95.0 | 94.6 | 94.8 | 94.9"
+      ]
+    },
+    {
+      "n": 1098,
+      "title": "Datasheet: HCI634K - Winding 13",
+      "header": [],
+      "rows": [
+        "HCI634K - Winding 13",
+        "| VOLTAGE REGULATORS | The insulation system is class 'H'.",
+        "| This sophisticated Automatic Voltage Regulator (AVR) | mechanical strength required for rotating components.",
+        "| A.V.R. | MX321",
+        "| VOLTAGE REGULATION | ± 0.5 % | With 4% ENGINE GOVERNING",
+        "| INSULATION SYSTEM | CLASS H",
+        "| PROTECTION | IP23",
+        "| RATED POWER FACTOR | 0.8",
+        "| MAXIMUM OVERSPEED | 2250 Rev/Min",
+        "| 1 BEARING | 2 BEARING",
+        "| WEIGHT COMP. GENERATOR | 2541 kg | 2581 kg",
+        "| WEIGHT WOUND STATOR | 1294 kg | 1294 kg",
+        "| WEIGHT WOUND ROTOR | 1093 kg | 1048 kg",
+        "| SHIPPING WEIGHTS in a crate | 2601 kg | 2622 kg",
+        "| PACKING CRATE SIZE | 194 x 92 x 147(cm) | 194 x 92 x 147(cm)",
+        "| VOLTAGE STAR | 380 | 400 | 416",
+        "| VOLTAGE DELTA | 220 | 230 | 240",
+        "| 3-phase | 2-phase L-L | 1-phase L-N",
+        "| Efficiency (%) | 95.6 | 95.7 | 95.7 | 95.4 | 95.6 | 95.6 | 95.3 | 95.5 | 95.5 | 95.2 | 95.4 | 95.5"
+      ]
+    },
+    {
+      "n": 1099,
+      "title": "Datasheet: UCI224E - Winding 14",
+      "header": [],
+      "rows": [
+        "UCI224E - Winding 14",
+        "| VOLTAGE REGULATORS | oscillations during paralleling. This winding, with the 2/3",
+        "| MX341 AVR | Generators",
+        "| This sophisticated AVR is incorporated into the Stamford | procedures having a quality assurance level to",
+        "| MX321 AVR | temperature exceeds 40°C.",
+        "| A.V.R. | MX341 | MX321",
+        "| VOLTAGE REGULATION | ± 1% | ± 0.5 % | With 4% ENGINE GOVERNING",
+        "| SUSTAINED SHORT CIRCUIT | REFER TO SHORT CIRCUIT DECREMENT CURVES (page | 6)",
+        "| A.V.R. | SX460 | AS440",
+        "| VOLTAGE REGULATION | ± 1.0 % | ± 1.0 %",
+        "| SUSTAINED SHORT CIRCUIT | SERIES 4 CONTROL",
+        "| INSULATION SYSTEM | CLASS H",
+        "| PROTECTION | IP23",
+        "| RATED POWER FACTOR | 0.8",
+        "| MAXIMUM OVERSPEED | 2250 Rev/Min",
+        "| 1 BEARING | 2 BEARING",
+        "| WEIGHT COMP. GENERATOR | 311 kg | 330 kg",
+        "| WEIGHT WOUND STATOR | 103 kg | 103 kg",
+        "| WEIGHT WOUND ROTOR | 95.89 kg | 87.52 kg",
+        "| SHIPPING WEIGHTS in a crate | 334 kg | 351 kg",
+        "| PACKING CRATE SIZE | 105 x 57 x 96(cm) | 105 x 57 x 96(cm)",
+        "| VOLTAGE STAR | 380/220 | 400/230 | 416/240",
+        "| 3-phase | 2-phase L-L | 1-phase L-N",
+        "| Efficiency (%) | 89.8 | 90.1 | 90.4 | 89.5 | 89.9 | 90.1 | 89.3 | 89.7 | 90.0 | 89.2 | 89.6 | 89.9"
       ]
     }
   ],

@@ -26,7 +26,8 @@ test("1103A-33TG1: nước làm mát 10.2 litres, tốc độ 1500 / 1800 rpm (n
   assert.ok(d.makers.includes("perkins"));
   for (const k of ["coolant", "speed", "engPower"]) assert.ok(d.makerKeys.includes(k), `makerKeys thiếu ${k}`);
   const c = mk(d, "coolant_capacity");
-  assert.deepEqual(c.map((it) => [it.value, it.raw, it.src.n]), [["10.2 litres", "10.2 litres", 1032]]);
+  // so-hang-tiep D: spec-norm đọc "10.2 litres" ra 10.2 L (raw giữ nguyên văn).
+  assert.deepEqual(c.map((it) => [it.value, it.unit, it.raw, it.src.n]), [[10.2, "L", "10.2 litres", 1032]]);
   assert.deepEqual(mk(d, "speed").map((it) => [it.value, it.unit, it.raw]), [[1500, "rpm", "1500 rev/min"], [1800, "rpm", "1800 rev/min"]]);
   const p = mk(d, "power_kwm").map((it) => [it.value.rating, it.value.kwm, it.unit, it.cond.hz, it.src.n]).sort((a, b) => a[3] - b[3] || a[1] - b[1]);
   assert.deepEqual(p, [["prime", 41, "kWm", 50, 5001], ["standby", 46, "kWm", 50, 5001], ["prime", 49, "kWm", 60, 5001], ["standby", 54, "kWm", 60, 5001]]);
@@ -51,7 +52,7 @@ test("1103A-33TG1 trên màn: công suất / tốc độ / nước làm mát có
   }
   // Nhóm đường cũ (nước làm mát): dòng "tờ hãng có ghi" hiện số của tờ (partSheetVals).
   const vs = TM.partSheetVals(d, "coolant", ids, { makerName: () => "Perkins Engines" });
-  assert.ok(vs && vs.some((v) => v.label.includes("10.2 litres") && v.note.includes("số của hãng")), JSON.stringify(vs));
+  assert.ok(vs && vs.some((v) => v.label.includes("10,2 L") && v.note.includes("số của hãng")), JSON.stringify(vs));
 });
 
 // Bộ đọc riêng (không gọi makerExtUses / makerPowerItems) cho mọi tờ Perkins: "Datasheet: <một model>" không dòng tiêu đề, dòng
@@ -70,7 +71,7 @@ test("mọi động cơ Perkins: số hãng của tờ / catalog kWm có trong b
         if (!m) continue;
         nCool++;
         const d = docOf(codes[0]);
-        assert.ok(mk(d, "coolant_capacity").some((it) => String(it.value).startsWith(m[1])), `${codes[0]}: thiếu nước làm mát ${m[1]}`);
+        assert.ok(mk(d, "coolant_capacity").some((it) => it.value === Number(m[1]) && it.unit === "L"), `${codes[0]}: thiếu nước làm mát ${m[1]}`);
         assert.ok(d.makerKeys.includes("coolant"));
       }
     }

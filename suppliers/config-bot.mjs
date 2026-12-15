@@ -289,7 +289,14 @@ const EU_W = /\bEU\b|[Cc]h[âa]u [ÂâAa]u|European Union/, JOINS = /([,/;]|(^|\
 // A line that is only that word: the rest of a table cell ("EU", "hoặc Liên minh Châu Âu (EU).").
 const EU_ONLY = /^\(?(và |hoặc |hay |, ?|\/ ?)?(các nước )?(thuộc )?(khối |nhóm )?(EU|(liên minh )?châu âu)( ?\(EU\))?\)?[.;,]?$/i;
 const ORIGIN_W = /xu[ấa]t x[ứu]|ngu[ồo]n g[ốo]c|s[ảa]n xu[ấa]t|nh[ậa]p kh[ẩa]u|th[ưư][ơo]ng hi[ệe]u|h[ãa]ng|origin|made in/i;
-const NOT_RULE = /ưu đãi|ưu tiên|khuyến (nghị|khích)|ví dụ|vi du|nhà thầu (nước ngoài|trong nước)|quốc tịch|không (yêu cầu|bắt buộc|hạn chế)|\(\s*\d+\s*điểm|tương đương|asean|asian|châu á|nga\b|russia|hàn quốc|korea|ấn độ|india|trung quốc|china|đối với[^:\n]{0,80}\bG\s?-?(7|20)\b[^:\n]{0,30}:/i;
+// OECD / NICs (sua-nho-1512-2 PR 3, Khoa duyệt 15/12/2026; IB2300062472 "Thuộc các nước nhóm G7, OECD, NICs (bắt buộc)"): nhóm MỞ RỘNG
+// (danh mục không có danh sách nước OECD / NICs) → vế đó không lọc chặt theo G7 / G20, như "tương đương"; madeChecks: nơi ngoài G7 là
+// "cần xác nhận" (REQ_WIDE).
+const NOT_RULE = /ưu đãi|ưu tiên|khuyến (nghị|khích)|ví dụ|vi du|nhà thầu (nước ngoài|trong nước)|quốc tịch|không (yêu cầu|bắt buộc|hạn chế)|\(\s*\d+\s*điểm|tương đương|asean|asian|châu á|nga\b|russia|hàn quốc|korea|ấn độ|india|trung quốc|china|\boecd\b|\bnics?\b|đối với[^:\n]{0,80}\bG\s?-?(7|20)\b[^:\n]{0,30}:/i;
+// The cell's next line that is only OECD / NICs ("nhóm G7," / "OECD, NICs"): the G7 line is of the wider group too.
+const WIDE_ONLY = /^\(?(?:và |hoặc |hay |, ?|\/ ?)?(?:các nước )?(?:thuộc )?(?:khối |nhóm )?(?:OECD|NICs?)(?:\s*(?:,|\/|và|hoặc|hay)\s*(?:khối |nhóm )?(?:OECD|NICs?))*\)?[.;,]?(?:\s*\(bắt buộc\))?$/i;
+const wideNext = (L, i) => JOINS.test(L[i] || "") && WIDE_ONLY.test(L[i + 1] || "");
+const WIDE_W = /\boecd\b|\bnics?\b/i;
 // Each clause its own rule (Khoa 13/12/2026): "Động cơ thương hiệu G7, xuất xứ Asian" (IB2500553750), "ưu tiên Kubota, Yanmar…;
 // thương hiệu G7; xuất xứ khối các nước ASEAN" (IB2500084609, IB2500211376), "Model C18 hoặc tương đương; nhà sản xuất chính
 // hãng; xuất xứ G7." (IB2500386628): the clause that names G7 / G20 is the part's rule, the clause of ASEAN / a preference /
@@ -407,7 +414,7 @@ export function originOfHsmt(text, sizing = null) {
     if (choice[i]) return;
     // The clauses that are a rule when another clause of the line is not (ruleClausesOf); the line itself when all are.
     const cl = ruleClausesOf(l), g7 = cl ?? l;
-    if (cl === "") return;
+    if (cl === "" || wideNext(L, i)) return;
     // Only the controller's, the alternator's or a spare part's origin ("4 Bảng điều khiển Xuất xứ Châu Âu, G7"): the
     // origin here picks the engine, so it is not one.
     const near = [L[i - 1], l].join(" ");
@@ -541,7 +548,7 @@ export function partOriginOfHsmt(text) {
   const G = /\bG\s?-?(7|20)\b/, says = placeOrBrand, choice = choiceLinesOf(L);
   L.forEach((l, i) => {
     if (l.length > 600 || !G.test(l) || (!ROW_START.test(l) && NOT_BASIS.test(L[i - 1] || ""))) return;
-    if (choice[i]) return;
+    if (choice[i] || wideNext(L, i)) return;
     if (!ORIGIN_W.test([L[i - 2], L[i - 1], l].join(" "))) return;
     // The clauses ("; " or ". " apart) that name the group.
     // A line ruleClausesOf reads by its clauses ("Động cơ thương hiệu G7, xuất xứ Asian", Khoa 13/12/2026) is cut at ", <label>" too,
@@ -550,7 +557,8 @@ export function partOriginOfHsmt(text) {
     let at = 0;
     for (const cl of parts) {
       const start = l.indexOf(cl, at); at = start + cl.length;
-      if (!G.test(cl) || NOT_PART_RULE.test(cl) || NOT_BASIS.test(cl)) continue;
+      // A clause of the wider group ("Thuộc các nước nhóm G7, OECD, NICs"): no group the part must be of (WIDE_W, PR 3 15/12/2026).
+      if (!G.test(cl) || NOT_PART_RULE.test(cl) || NOT_BASIS.test(cl) || WIDE_W.test(cl)) continue;
       // The value: the clause after its last ":" before the group; the label: the line up to there ("Máy 18KVA: Động
       // cơ - Thương hiệu"), its last segment the nearest label ("Xuất xứ hãng sản xuất").
       const g = start + cl.search(G), cut = l.lastIndexOf(":", g), label = cut >= 0 ? l.slice(0, cut) : "";
@@ -1791,6 +1799,113 @@ export function onePhaseOf(u) {
   const r = rowPhaseOf(u);
   return r && r.phase === 1 ? r : null;
 }
+// ---------- Điện áp tổ máy (dien-ap-hsmt, Khoa duyệt 15/12/2026) ----------
+// Máy ghi điện áp khớp HSMT xếp trên máy ghi điện áp lệch, ở bước chọn (candidates) và bước chấm (voltChecks); mọi NCC, mọi cấu hình.
+// Điện áp là của TỔ MÁY / đầu phát của chính dòng (spec `voltage` của dòng, `setVolt` của tờ, ô tiêu đề bảng ghi "400/230V"), không của
+// động cơ, không suy từ dòng điện hay tên máy. HSMT không nêu điện áp, hoặc dòng không ghi: không cộng không trừ. Lệch KHÔNG loại máy.
+// Tương đương: cách sẵn có của currentChecks (Codex R261) — điện áp dây lệch ≤ 10 % là cùng một mức (380 ↔ 400 ↔ 415 V), 440 / 480 V
+// với 380 / 400 V là khác; tổ máy một pha so điện áp pha (220 ↔ 230 ↔ 240 V).
+const VOLT_TOL = 0.1;
+// Điểm của bước chọn: khớp +VOLT_POINTS, lệch −VOLT_POINTS. Nhỏ hơn nửa mức cộng nhỏ nhất của một thông số đạt HSMT (spec-wants POINTS:
+// IP / nạp khí 20), nên máy khớp điện áp không vượt máy đạt thêm một yêu cầu kỹ thuật (đo các mức ở nghiem-thu/g7-dien-ap.md).
+// GENBID_VOLT_POINTS chỉ để đo; "0" tắt.
+export const voltPoints = () => { const v = Number(process.env.GENBID_VOLT_POINTS ?? 5); return Number.isFinite(v) && v >= 0 ? v : 5; };
+// Dòng HSMT nêu điện áp của tổ máy: "điện áp" / "voltage" + số V; không phải ổn định / dao động / dải chỉnh, ắc quy / DC / sạc / khởi
+// động, nguồn của bộ điều khiển hay thiết bị khác.
+const VOLT_LINE = /đi[ệe]n\s*[áa]p|voltage/i;
+const VOLT_NOT = /c[áa]p\s*(đi[ệe]n|h[ạa]|trung|ngu[ồo]n|đi[ềe]u|t[íi]n)|c[áa]p\s*v[àa]|\bcable|\bATS\b|chuy[ểe]n\s*(đ[ổo]i\s*)?ngu[ồo]n|[ổo]n\s*[áa]p|stabili[sz]er|t[ủu]\s*(đi[ệe]n|h[òo]a|ph[âa]n)|module|d[ảa]i\s*(đo|đi[ệe]n)|range|k[ếe]t\s*n[ốo]i|bi[ếe]n\s*[áa]p|bi[ếe]n\s*d[òo]ng|transformer|\bratio\b|hi[ệe]n\s*h[ữu]u|[ổo]n\s*đ[ịi]nh|dao\s*đ[ộo]ng|bi[ếe]n\s*thi[êe]n|sai\s*s[ốo]|đi[ềe]u\s*ch[ỉi]nh|regulat|adjust|t[ụu]t\s*áp|s[ụu]t\s*[áa]p|qu[áa]\s*[áa]p|th[ấa]p\s*[áa]p|[ắa]c\s*quy|accu|batter|\bDC\b|VDC|s[ạa]c|charg|kh[ởo]i\s*đ[ộo]ng|start|s[ấa]y|heater|đ[èe]n|[ổo]\s*c[ắa]m|c[ảa]m\s*bi[ếe]n|sensor|b[ơo]m|qu[ạa]t|đo\s*l[ưu][ờo]ng|measur|cách\s*điện|insulat|THD|méo|xung/i;
+// Dòng nêu điện áp của THIẾT BỊ KHÁC (soát #1717 D3): thiết bị đóng cắt (VOLT_SWITCH: MCCB / ACB / cầu dao / aptomat / máy cắt /
+// contactor / công tắc / cầu chì), tủ / lưới trung thế, bộ chuyển tần số / biến tần, tụ bù / tụ điện; điện áp vào / đầu vào / sơ cấp / thứ
+// cấp / lưới / điều khiển / cuộn hút (không phải điện áp ra của tổ máy); thí nghiệm, độ bền / chịu đựng điện áp, "Uo=" của cáp; dải đo
+// "3x160 tới 690 V"; dòng bảng dự toán "| - Vật liệu |" (quét mọi chữ HSMT 14/12/2026, nghiem-thu/dien-ap-sua.md). Chữ "điện áp trung thế 6,3 kV" của chính tổ máy (13 lượt 6,3–6,6 kV) KHÔNG bị bỏ: chỉ "tủ / lưới
+// trung thế". Dòng nhắc thiết bị khác ở bất kỳ vế nào bị bỏ cả dòng (thà không chấm hơn chấm theo điện áp của thiết bị khác).
+// Cấp điện áp của TRẠM / MÁY BIẾN ÁP dạng "trung thế / hạ thế" ("Cấp điện áp 22/0,4kV", "35/0,4 kV"; soát #1717 lần 2 D3, IB2500363751:
+// gói trạm biến áp + máy phát, dòng của MBA 1.250 kVA thành điện áp tổ máy 400 V cho cả 4 lượt), "MBA", "trạm biến áp / trạm trung thế":
+// không là điện áp tổ máy. "Điện áp danh định 0,4 kV" (một số kV, của chính tổ máy) không khớp mẫu, giữ. ("biến áp" trơn đã ở VOLT_NOT.)
+const VOLT_OTHER = /(?<![\d.,])\d{1,3}(?:[,.]\d+)?\s*(?:kV)?\s*\/\s*0[,.]4\s*kV|\bMBA\b|tr[ạa]m\s*(?:bi[ếe]n\s*[áa]p|(?:đi[ệe]n\s*)?trung\s*th[ếe])|t[ủu]\s*(?:đi[ệe]n\s*)?trung\s*th[ếe]|l[ưu][ớo]i\s*(?:đi[ệe]n\s*)?trung\s*th[ếe]|chuy[ểe]n\s*(?:đ[ổo]i\s*)?t[ầa]n\s*s[ốo]|bi[ếe]n\s*t[ầa]n|frequency\s*convert|inverter|t[ụu]\s*b[ùu]|capacitor|đi[ệe]n\s*[áa]p\s*(?:đ[ầa]u\s*)?v[àa]o|input\s*voltage|voltage\s*input|s[ơo]\s*c[ấa]p|th[ứu]\s*c[ấa]p|secondary|primary\s*voltage|đi[ệe]n\s*[áa]p\s*(?:c[ủu]a\s*)?l[ưu][ớo]i|grid\s*voltage|mains\s*voltage|đi[ệe]n\s*[áa]p\s*(?:ngu[ồo]n\s*)?đi[ềe]u\s*khi[ểe]n|control\s*voltage|cu[ộo]n\s*h[úu]t|\bcoil\b|t[ụu]\s*đi[ệe]n(?!\s*(?:đi[ềe]u\s*khi[ểe]n|ATS))|th[íi]\s*nghi[ệe]m|thử\s|đi[ệe]n\s*m[ôo]i|đ[ộo]\s*b[ềe]n\s*đi[ệe]n|ch[ịi]u\s*đ[ựu]ng|\bU[o0]\s*=|\d\s*(?:t[ớo]i|đ[ếe]n)\s*\d{2,5}\s*V|-\s*v[ậa]t\s*li[ệe]u\s*\|/i;
+// Thiết bị đóng cắt: danh sách riêng, KHÔNG dùng SWITCHGEAR_LINE (chữ "CB" trơn ở đó là cột "CB" = cơ bản của bảng tiêu chí HSMT:
+// "4 Cấp điện áp 220/380 V - 230/400 V CB Kiểm tra tài liệu của hãng" là dòng của tổ máy, IB2300134577), cũng không tên hãng thiết bị.
+const VOLT_SWITCH = /(?<![\p{L}\d])(?:M?CCB|ACB|MCB|RCCB|RCBO|ELCB)(?![\p{L}\d])|aptomat|[áa]t\s*t[ôo]\s*m[áa]t|c[ầa]u\s*dao|m[áa]y\s*c[ắa]t|contactor|c[ôo]ng\s*t[ắa]c|c[ầa]u\s*ch[ìi]|c[ầa]u\s*đ[ấa]u|circuit\s*breaker|switchgear/iu;
+const voltOtherLine = (l) => VOLT_OTHER.test(l) || VOLT_SWITCH.test(l);
+const vNums = (s) => [...String(s || "").replace(/(\d),(\d{3})\b/g, "$1$2").matchAll(/\d+(?:[.,]\d+)?/g)].map((m) => Number(m[0].replace(",", ".")));
+// Một nhóm "a/b" là MỘT hệ khi hai số lệch √3 (1,6–1,85: 230/400, 127/220): điện áp dây = số lớn, điện áp pha = số nhỏ; không thì mỗi số
+// là một lựa chọn ("380/400/415V"). → [{ line, phase }] (phase null khi chỉ một số).
+function voltSystems(nums) {
+  if (nums.length === 2) { const [a, b] = [...nums].sort((x, y) => x - y); if (b / a >= 1.6 && b / a <= 1.85) return [{ line: b, phase: a }]; }
+  return nums.map((v) => ({ line: v, phase: null }));
+}
+// Điện áp HSMT đòi (ba pha: điện áp dây ≥ 300 V; một pha: 100–260 V) từ các dòng nêu điện áp. Các dòng nêu những mức không cùng một mức
+// (380 và 480 V) → null (không chấm). → { phase, volts: [số], quote } hoặc null.
+export function voltNeedOf(text, phase = null) {
+  const out = [], quotes = [];
+  for (const l0 of String(text || "").normalize("NFC").split("\n")) {
+    const l = l0.replace(/\s+/g, " ").trim();
+    if (!VOLT_LINE.test(l) || VOLT_NOT.test(l) || voltOtherLine(l) || l.length > 400) continue;
+    // "400 & 440 VAC" (IB2400073761): mỗi số là một mức.
+    const vs = voltsIn(l.replace(/(\d{3})\s*(?:&|và|hoặc|hay)\s*(?=\d{3}\s*V)/gi, "$1V / ")).filter((v) => v >= 100 && v <= 20000);
+    if (!vs.length) continue;
+    const sys = voltSystems(vs);
+    // Hai số không thành một hệ mà lệch nhau quá 2 lần ("Điện áp 4000/230V": gõ thiếu / thừa số): không biết mức nào, bỏ dòng.
+    if (vs.length === 2 && sys.length === 2 && Math.max(...vs) / Math.min(...vs) > 2) continue;
+    const got = phase === 1 ? sys.flatMap((s) => [s.phase ?? s.line]).filter((v) => v >= 100 && v <= 260) : sys.map((s) => s.line).filter((v) => v >= 300);
+    if (!got.length) continue;
+    out.push(...got); quotes.push(l);
+  }
+  const vs = [...new Set(out)].sort((a, b) => a - b);
+  if (!vs.length || vs[vs.length - 1] > vs[0] * (1 + VOLT_TOL) + 1e-9) return null;
+  return { phase: phase === 1 ? 1 : 3, volts: vs, quote: quotes[0].slice(0, 300) };
+}
+// Điện áp chính dòng ghi: ô spec `voltage` (số trơ cũng được: ô nằm dưới nhãn điện áp), `setVolt` của tờ, ô tiêu đề bảng có số kèm "V".
+// Mỗi ô tách lựa chọn ở ";" "," "、" "or" "hoặc"; "a~b" / "a-b" là dải; "a/b" như voltSystems. → [{ line, phase, range?, text }].
+const VOLT_HEADS = /(?<![\d.])\d{3,5}\s*(?:\/\s*\d{3,5}\s*)*V(?![a-z])/gi;
+function voltCells(text) {
+  const out = [];
+  // Số của đại lượng khác cùng ô ("400/230 V, 50 Hz, 1500 rpm") không là điện áp.
+  const t = String(text || "").normalize("NFKC").replace(/\d+(?:[.,]\d+)?\s*(?:hz|rpm|r\/min|v\/p|kva|kw|a(?![a-z])|%|ph(?:ase)?\b|pha\b|w(?![a-z]))/gi, " ");
+  for (const seg of t.split(/[;,、]|\bor\b|ho[ặa]c/i)) {
+    const s = seg.trim();
+    if (!s) continue;
+    const r = s.match(/(\d{3,5})\s*V?\s*(?:~|-|–|to)\s*(\d{3,5})\s*V?/i);
+    if (r) { const a = +r[1], b = +r[2]; if (a >= 100 && b > a) out.push({ line: b, lo: a, range: true, text: s }); continue; }
+    for (const g of s.split(/\s+(?=\d)/)) {
+      const nums = vNums(g).filter((v) => v >= 100 && v <= 20000);
+      if (nums.length) out.push(...voltSystems(nums).map((x) => ({ ...x, text: s })));
+    }
+  }
+  return out;
+}
+export function rowVoltsOf(u) {
+  if (!u) return [];
+  const out = [];
+  for (const f of u.specs || []) if (f.key === "voltage") out.push(...voltCells(f.value));
+  if (u.setVolt) out.push(...voltCells(u.setVolt));
+  // Ô dính số khác ("PF=0.8400/230V", chữ dính của tờ wintpower) không đọc: không biết số bắt đầu ở đâu.
+  for (const h of u.header || []) for (const c of CAT.cellsOf(h)) if (!VOLT_NOT.test(c)) { const m = c.match(VOLT_HEADS); if (m) out.push(...voltCells(m.join(";"))); }
+  return out;
+}
+// Dòng so với HSMT: "match" khi một điện áp dòng ghi cùng mức HSMT (lệch ≤ 10 %, dải chứa mức đó), "off" khi dòng có ghi điện áp so được
+// mà không cái nào cùng mức, null khi HSMT không nêu / dòng không ghi điện áp so được (ba pha: số < 300 V đứng một mình, "230V", không
+// biết là điện áp pha của hệ nào → không so). → { fit, row: [chữ ô], want } hoặc null.
+// HSMT một pha (soát #1717 D1; Khoa duyệt 15/12/2026, câu C2 của cau-hoi/soat-1695-1716-1717.md): một điện áp của dòng → các số đem so (điện áp pha /
+// một pha 100–260 V). Ô ghi một mình "230 V" và dải "220–240 V" so thẳng. Ô là điện áp của HỆ ba pha ("400/230 V", "415/240 V",
+// "220/380 V", "127/220 V") hay dải ba pha ("380–415 V") chỉ so khi chính dòng có căn cứ một pha (`rowPhaseOf` = 1); không thì không so
+// (0 điểm: không cộng, không trừ). Đảo lại cách cũ (#1717 bản đầu: mọi hệ ba pha so qua điện áp pha) = cho `rowPh` bỏ qua ở đây.
+function onePhaseVolts(x, rowPh) {
+  if (x.range) return x.lo <= 260 || rowPh === 1 ? [x] : [];
+  if (x.phase != null && rowPh !== 1) return [];
+  return [x.line, x.phase].filter((v) => v != null && v >= 100 && v <= 260).map((v) => ({ ...x, v }));
+}
+// rowPh: số pha của chính dòng (rowPhaseOf(u)?.phase), chỉ dùng cho HSMT một pha.
+export function voltFitOf(need, rv, rowPh = null) {
+  if (!need?.volts?.length || !rv?.length) return null;
+  const near = (v) => need.volts.some((h) => Math.abs(v - h) <= h * VOLT_TOL + 1e-9);
+  const inRange = (x) => need.volts.some((h) => h >= x.lo * (1 - VOLT_TOL) && h <= x.line * (1 + VOLT_TOL));
+  const cand = need.phase === 1 ? rv.flatMap((x) => onePhaseVolts(x, rowPh))
+    : rv.filter((x) => x.range || x.line >= 300 || x.phase != null).map((x) => ({ ...x, v: x.line }));
+  if (!cand.length) return null;
+  const hit = cand.filter((x) => (x.range ? inRange(x) : near(x.v)));
+  return { fit: hit.length ? "match" : "off", row: [...new Set((hit.length ? hit : cand).map((x) => x.text))], want: `${need.volts.join(" / ")} V${need.phase === 1 ? " (1 pha)" : ""}` };
+}
 // Of a source's "cyl" value ("12V", "12.V", "V12", "6L", "6 L", "6 in-line", "12 cylinders V type"): "inline", "v" or
 // null when it gives the count only.
 export function layoutOf(value) {
@@ -1963,8 +2078,13 @@ export function hintsOf(text, extra = "", sizing = null) {
   const cq = comprReqOfRun(text, sizing).req;
   // Yêu cầu điều tốc / cách điện / IP / kích từ / tăng áp / dao động điện áp cho điểm bước chọn ứng viên (diem-thong-so-chuan, spec-wants.mjs).
   const wants = SW.wantsOf(technicalPart(text));
+  // Điện áp cần theo pha CUỐI của lượt (soát #1717 D2): gói nhiều cỡ dùng pha của cỡ (`sized.mins.phase`, đè `phase` của cả gói ở dưới)
+  // và chữ của cỡ (`sizeTextOf().all`: dòng nêu cỡ + dòng không gắn cỡ), không pha / chữ của cả gói (IB2600457659#0: máy 13,5 kW một pha
+  // 240 V từng nhận 416 V của hạng mục ba pha). Lượt của một phần (`runTextOf`) đã đọc chữ của phần đó.
+  const sizeAll = sized ? sizeTextOf(text, sizing.size, sizing.sizes)?.all : null;
+  const volt = voltNeedOf(sizeAll != null ? `${sizeAll}\n${String(extra ?? "").normalize("NFC")}` : t, sized ? sized.mins.phase ?? null : phaseOf(t));
   return { ...(cq && cq.kind !== "exact" ? { comprReq: cq } : {}), ...(Object.keys(wants).length ? { wants } : {}), engineMakes, trait, altMakes: names(CAT.ALT_BRANDS), ctrlMakes: ctrl, ctrlModels: CAT.controllersIn(t).filter((c) => c.model).map((c) => CAT.keyOf(c.model)),
-    freq: freqOfHsmt(t), ...(freqSilentOf(t) ? { freqSilent: true } : {}), ...(oemBan ? { oemBan } : {}), phase: phaseOf(t), cylLayout: cylLayoutOf(t), fuel: fuelOfHsmt(technicalPart(text)).fuel, madeRule: partOriginOfHsmt(text), ...squashTokens(t), ...engineMins(t), ...comprOf(t), ...(sized ? { multiSize: true, ...sized.mins } : {}), ...(sized?.note ? { sizeNote: sized.note } : {}) };
+    freq: freqOfHsmt(t), ...(freqSilentOf(t) ? { freqSilent: true } : {}), ...(oemBan ? { oemBan } : {}), phase: phaseOf(t), ...(volt ? { volt } : {}), cylLayout: cylLayoutOf(t), fuel: fuelOfHsmt(technicalPart(text)).fuel, madeRule: partOriginOfHsmt(text), ...squashTokens(t), ...engineMins(t), ...comprOf(t), ...(sized ? { multiSize: true, ...sized.mins } : {}), ...(sized?.note ? { sizeNote: sized.note } : {}) };
 }
 // The engine minimums the HSMT states ("Dung tích xy lanh ≥ 11,05 L", "Tối thiểu 06 xi lanh"), one value each: a tender
 // of several gensets that gives two values is left alone. candidates() ranks an engine a source shows below them lower
@@ -3310,7 +3430,12 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       }
       // Số pha của dòng (Khoa 24/11/2026, `rowPhaseOf`), hai chiều: dòng có căn cứ khác số pha HSMT đòi thì loại. Gói đòi một pha mà dòng
       // không có căn cứ pha nào thì giữ, cần xác nhận; gói không nêu rõ số pha mà dòng ghi một pha cũng giữ, cần xác nhận.
-      const rowPh = rowPhaseOf(u), phWhy = rowPh && (rowPh.basis || `bảng NCC ghi ${rowPh.phase === 1 ? "một" : "ba"} pha («${rowPh.text}»)`);
+      // Điện áp của chính dòng so điện áp HSMT (dien-ap-hsmt, Khoa 15/12/2026; voltFitOf): khớp cộng, lệch trừ VOLT_POINTS, không loại.
+      // HSMT một pha: hệ ba pha "400/230 V" chỉ so khi chính dòng có căn cứ một pha (D1 soát #1717, onePhaseVolts).
+      const rowPh = rowPhaseOf(u), vFit = voltPoints() > 0 ? voltFitOf(hints.volt, rowVoltsOf(u), rowPh?.phase ?? null) : null;
+      if (vFit?.fit === "match") { score += voltPoints(); why.push(`điện áp ${vFit.row.join(" / ")} khớp HSMT ${vFit.want}`); }
+      else if (vFit?.fit === "off") { score -= voltPoints(); why.push(`điện áp ${vFit.row.join(" / ")} lệch HSMT ${vFit.want}: xếp sau, cần hỏi NCC bản đúng điện áp`); }
+      const phWhy = rowPh && (rowPh.basis || `bảng NCC ghi ${rowPh.phase === 1 ? "một" : "ba"} pha («${rowPh.text}»)`);
       if (rowPh && hints.phase && rowPh.phase !== hints.phase) { score -= 600; ruled.push("phase"); why.push(`${phWhy}, HSMT yêu cầu ${hints.phase} pha`); }
       else if (hints.phase === 1 && !rowPh) why.push("cần xác nhận số pha: dòng không ghi số pha, HSMT yêu cầu 1 pha");
       else if (!hints.phase && rowPh?.phase === 1) why.push(`cần xác nhận số pha: ${phWhy}, HSMT không nêu rõ số pha`);
@@ -4132,7 +4257,7 @@ export function lowestCtlMd(models, facts, suppliers, hsmtText, kinds) {
     const step = (r) => (r.step == null ? Infinity : r.step);
     out.push(`### ${make}`);
     for (const r of [...rows].sort((a, b) => step(a) - step(b) || b.met - a.met)) {
-      out.push(`- ${r.model}${r.modules.length ? ` + ${r.modules.map((y) => y.model).join(" + ")}` : ""}${r.kind ? ` (${CM.KIND_VI[r.kind]})` : ""}: đạt ${r.met}/${r.total}${r.unclear.length ? `, chưa rõ: ${r.unclear.join(", ")}` : ""}${r === pick ? (r.met === r.total ? " ← thấp nhất đủ" : " ← thấp nhất trong các bộ đạt nhiều nhất của hãng (chưa bộ nào đủ)") : ""}`);
+      out.push(`- ${r.model}${r.modules.length ? ` + ${r.modules.map((y) => y.model).join(" + ")}` : ""}${r.kind ? ` (${CM.KIND_VI[r.kind]})` : ""}: đạt ${r.met}/${r.total}${r.unclear.length ? `, chưa rõ: ${r.unclear.join(", ")}` : ""}${r.notMet?.length ? `, không đạt (hết khe cắm mô-đun theo manual): ${r.notMet.join(", ")}` : ""}${r === pick ? (r.met === r.total ? " ← thấp nhất đủ" : " ← thấp nhất trong các bộ đạt nhiều nhất của hãng (chưa bộ nào đủ)") : ""}`);
     }
     out.push("");
   }
@@ -5666,13 +5791,15 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
         Object.assign(x, { status: "met", byCode: true, offered: e.per.map((p) => p.sub.k).join(", "), sourceQuote: first.line, factSrc: { supplierId: first.f.supplierId, n: first.f.n, line: first.f.line }, note: `Code đọc trên datasheet ${c.controller.model}.`, ...(also.length ? { alsoQuotes: also } : {}) });
         delete x.hint; delete x.unverified; delete x.wordsMissing;
       }
-      CM.commModules(c, c.checks.filter(isComm), ctlF, compatOf(ctlModelOf(c.controller), ctlF), modFacts);
+      // Số khe cắm theo manual của đúng model (comap-khe-cam): không chọn hai mô-đun mà bộ chỉ có một khe.
+      const ctlMan = manIdx.get(CAT.keyOf(ctlModelOf(c.controller)));
+      CM.commModules(c, c.checks.filter(isComm), ctlF, compatOf(ctlModelOf(c.controller), ctlF), modFacts, ctlMan ? (ms) => CMAN.slotFit(ctlMan, ms) : null);
       ctlAlternatives(c, result.requirements || []);
       // A function the controller's manual lists as optional / configuration-dependent: "confirm" with the manual's line (bdk-manual-2).
       CM.ctlOptions(c.checks.filter((y) => y.group && y.part === "controller"), ctlF, ctlOptRows);
       // Kết luận đọc manual của ĐÚNG model (ctl-manual.mjs, comap-manual-ket-luan): chưa rõ → đạt / không đạt / cần xác nhận; đạt mà manual
       // ghi cần mô-đun / không có → cần xác nhận (manual trái datasheet). Tên trơn / không đời không có khoá manual.
-      CMAN.manualChecks(c.checks.filter((y) => y.part === "controller" && !isTraitCtlItem(y)), manIdx.get(CAT.keyOf(ctlModelOf(c.controller))), { stash: CM.stash, ctl: c.controller, modFacts });
+      CMAN.manualChecks(c.checks.filter((y) => y.part === "controller" && !isTraitCtlItem(y)), ctlMan, { stash: CM.stash, ctl: c.controller, modFacts });
     } else if (c.controller) { delete c.controller.modules; delete c.controller.alternatives; delete c.controller.altLine; }
     if (groups.size) c.checks = c.checks.flatMap((x) => {
       if (!x.group) return [x];
@@ -5781,6 +5908,7 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     }
     engineSheetChecks(c, result.requirements || [], c.engine?.model ? engSheets.get(CAT.keyOf(c.engine.model)) : null, ratingsFor(RT.alt, c.alternator?.model), row);
     confirmChecks(c, result.requirements || []);
+    voltChecks(c, result.requirements || [], row);
     freqAskCheck(c, result.requirements || [], row, built, sup);
     altDocChecks(c, result.requirements || [], altAttrs);
     vregChecks(c, result.requirements || [], factsOf(c, "alternator"));
@@ -6107,7 +6235,10 @@ const REQ_PARTS = { engine: /đ[ộo]ng\s*c[ơo]|\bengine/i, alternator: /đ[ầ
 function reqClauseOf(cl) {
   const G = /\bG\s?-?(7|20)\b/, bare = cl.replace(/\([^()]*\)/g, " ");
   // G7 chỉ trong ngoặc: "tương đương" chỉ tính khi nằm trong chính ngoặc có chữ G7.
-  const open = G.test(bare) ? REQ_OPEN.test(cl) : (cl.match(/\([^()]*\)/g) || []).some((p) => G.test(p) && REQ_OPEN.test(p));
+  let open = G.test(bare) ? REQ_OPEN.test(cl) : (cl.match(/\([^()]*\)/g) || []).some((p) => G.test(p) && REQ_OPEN.test(p));
+  // Nhóm mở rộng OECD / NICs cùng vế (PR 3, Khoa 15/12/2026): mở như "tương đương" (không có danh sách nước để chấm "đạt").
+  const wide = [...new Set([...cl.matchAll(/\b(OECD|NICs?)\b/gi)].map((m) => (/^oecd$/i.test(m[1]) ? "OECD" : "NICs")))];
+  if (wide.length) open = true;
   const also = new Set(), names = [];
   for (const [name, re, codes] of REQ_ALSO) {
     const m = new RegExp(re.source, re.flags.includes("g") ? re.flags : re.flags + "g");
@@ -6118,8 +6249,9 @@ function reqClauseOf(cl) {
       break;
     }
   }
-  return { open, also, names };
+  return { open, also, names, wide };
 }
+const groupLabel = (grp, names, open, wide) => [GROUP_NAME[grp], ...names, ...wide].join(" / ") + (open && !wide.length ? " (hoặc tương đương)" : "");
 export function reqGroupOf(t, part = null) {
   const s = String(t || "").replace(/\s+/g, " "), G = /\bG\s?-?(7|20)\b/;
   if (!G.test(s)) return null;
@@ -6133,7 +6265,9 @@ export function reqGroupOf(t, part = null) {
   const sel = (named.length ? named : plain.length ? plain : cls).map(reqClauseOf);
   const open = sel.every((x) => x.open), also = [...sel[0].also].filter((c) => sel.every((x) => x.also.has(c)));
   const names = sel[0].names.filter((n) => sel.every((x) => x.names.includes(n)));
-  return { grp, also, open, names, label: [GROUP_NAME[grp], ...names].join(" / ") + (open ? " (hoặc tương đương)" : "") };
+  // `wide` chỉ khi MỌI vế cùng áp đều nêu nhóm mở rộng (như `open`); không có thì không có khoá (kết quả cũ y nguyên).
+  const wide = open ? sel[0].wide.filter((w) => sel.every((x) => x.wide.includes(w))) : [];
+  return { grp, also, open, names, ...(wide.length ? { wide } : {}), label: groupLabel(grp, names, open, wide) };
 }
 // Nhóm của một yêu cầu (requirement của agent + quote nguyên văn HSMT), theo bộ phận: nhóm (grp) đọc trên cả hai như trước (quote cắt
 // dòng có thể mất "EU" ở dòng sau: IB2600603983 "Nhóm các nước khối G7,"); "hoặc tương đương" theo quote khi quote có chữ G7 / G20
@@ -6144,7 +6278,8 @@ export function reqGroupFor(requirement, quote, part = null) {
   const grp = reqGroupOf(`${requirement || ""} ${quote || ""}`).grp, open = (gq || gr).open;
   const also = [...new Set([...(gq?.also || []), ...(gr?.also || [])])];
   const names = [...new Set([...(gq?.names || []), ...(gr?.names || [])])];
-  return { grp, also, open, names, label: [GROUP_NAME[grp], ...names].join(" / ") + (open ? " (hoặc tương đương)" : "") };
+  const wide = open ? ((gq || gr).wide || []) : [];
+  return { grp, also, open, names, ...(wide.length ? { wide } : {}), label: groupLabel(grp, names, open, wide) };
 }
 // Nước `at` thuộc nhóm của yêu cầu (reqGroupOf, hoặc tên nhóm "g7" / "g20eu"…).
 export const reqGroupHas = (g, at) => !!at && at !== "?" && (typeof g === "string" ? (CAT.COUNTRY_GROUP[g] || []).includes(at) : (CAT.COUNTRY_GROUP[g.grp] || []).includes(at) || g.also.includes(at));
@@ -6219,6 +6354,14 @@ export function madeChecks(c, reqs, row, built) {
           part, level: r.level === "option" ? "option" : "core", status: "met", byCode: true, rule: "thuong-hieu",
           note: `Code ghi: thương hiệu ${entry.make} thuộc nhóm ${G}, đạt theo thương hiệu; nơi sản xuất cần CO.` });
       }
+      // Nhóm mở rộng OECD / NICs (PR 3, Khoa 15/12/2026): thương hiệu ngoài G7 không chứng minh là không đạt (danh mục không có danh
+      // sách nước OECD / NICs) → "cần xác nhận", kể cả khi agent ghi "không đạt".
+      else if (y && rg.wide && y.status !== "met" && !y.unverified && !y.conflict && home.length && home.some((k) => !reqGroupHas(rg, k))) {
+        delete y.confirm;
+        putCheck(c, y, { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: `${PART_VI[part]} ${p.model}, thương hiệu ${entry.make} (${home.map(madeVi).join(", ")})`,
+          part, level: r.level === "option" ? "option" : "core", status: "confirm", confirm: "document", byCode: true, rule: "thuong-hieu",
+          note: `Cần xác nhận: thương hiệu ${entry.make} (${home.map(madeVi).join(", ")}) ngoài nhóm ${GROUP_NAME[rg.grp]}, HSMT ghi nhóm mở rộng ${G}; cần chứng minh nước thuộc ${rg.wide.join(" / ")}.` });
+      }
       continue;
     }
     // Stamford S4–S7 a supplier offers (Khoa 21/11/2026 "có"), the PLACE asked: the make's default (UK) proves nothing, the
@@ -6234,7 +6377,8 @@ export function madeChecks(c, reqs, row, built) {
     // A not met / met the agent verified from a source of its own stays, unless the row says otherwise.
     const rowSays = !!m.why && !/^(hãng|mặc định)/.test(m.why);
     const q = x?.sourceQuote ? CAT.madeIn(part, makes, x.sourceQuote, p.model) : null;
-    const stays = x && !x.unverified && (x.status === "met" || x.status === "not_met") && !rowSays && q && q.at !== "?" && !(noDefault && isDefault(q.why));
+    const stays = x && !x.unverified && (x.status === "met" || x.status === "not_met") && !rowSays && q && q.at !== "?" && !(noDefault && isDefault(q.why))
+      && !(rg.wide && x.status === "not_met" && !reqGroupHas(rg, q.at)); // nhóm mở rộng: nơi ngoài G7 là cần xác nhận (PR 3)
     // HSMT đòi NƠI sản xuất mà dòng ghi đúng một nơi ngoài nhóm: vẫn "không đạt" như cũ (status), luật hạ chỉ cho phần còn lại.
     if (x && said.length && (x.placeHold || (stays ? x.status === "met" : status !== "not_met" && (x.status === "met" || status === "met")))) { holdPlace(x, said); continue; }
     if (stays) continue;
@@ -6242,7 +6386,8 @@ export function madeChecks(c, reqs, row, built) {
     putCheck(c, x, { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: [PART_VI[part], p.model, at].filter(Boolean).join(" "),
       ...(m.why && !/^(hãng|mặc định)/.test(m.why) ? { sourceQuote: m.why } : {}), part, level: r.level === "option" ? "option" : "core", status, byCode: true, rule: "noi-san-xuat",
       ...(status === "confirm" ? { confirm: "document" } : {}),
-      note: wide ? `Cần xác nhận nơi sản xuất ${PART_VI[part].toLowerCase()} (CO): ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, ngoài nhóm ${GROUP_NAME[rg.grp]}${rg.also.length ? ` và các nước HSMT liệt kê` : ""}, nhưng HSMT ghi "hoặc tương đương" (${G}).`
+      note: wide && rg.wide ? `Cần xác nhận nơi sản xuất ${PART_VI[part].toLowerCase()} (CO): ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, ngoài nhóm ${GROUP_NAME[rg.grp]}${rg.also.length ? ` và các nước HSMT liệt kê` : ""}; HSMT ghi nhóm mở rộng ${G}, cần chứng minh nước thuộc ${rg.wide.join(" / ")}.`
+        : wide ? `Cần xác nhận nơi sản xuất ${PART_VI[part].toLowerCase()} (CO): ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, ngoài nhóm ${GROUP_NAME[rg.grp]}${rg.also.length ? ` và các nước HSMT liệt kê` : ""}, nhưng HSMT ghi "hoặc tương đương" (${G}).`
         : status === "confirm" ? `Cần xác nhận nơi sản xuất ${PART_VI[part].toLowerCase()} (CO): nguồn của cấu hình không ghi${m.why ? ` rõ (${m.why})` : ""}${noDefault ? "; Stamford S4–S7 không lấy nơi mặc định của hãng (Khoa 21/11/2026)" : ""}; HSMT đòi nơi sản xuất ${G}.`
         : status === "met" ? `Code ghi: ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, thuộc nhóm ${G}.` : `Code ghi: ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, ngoài nhóm ${G} HSMT đòi.` });
     if (said.length && status === "met") { const z = (c.checks || []).find((k) => norm(k.item) === norm(r.item)); if (z) holdPlace(z, said); }
@@ -6664,12 +6809,37 @@ const SAME_SHEET_KEY = new Map(SAME_SHEET.flatMap(([a, b]) => [[CAT.keyOf(a), CA
 const MECC_SAME = [
   ["ECO38-1LC", "ECO38 1L4 C"], ["ECO38-1SC", "ECO38 1S4 C"], ["ECO38-2LC", "ECO38 2L4 C"], ["ECO38-2MC", "ECO38 2M4 C"], ["ECO38-2SC", "ECO38 2S4 C"],
 ];
-const MECC_SHEET_KEY = new Map(MECC_SAME.map(([a, b]) => [CAT.keyOf(a), CAT.keyOf(b)]));
+// Khoa 14/12/2026 (cau-hoi agy-nap-con-lai C2, replaces "ECO40 / ECO43 / ECO46 not merged" above for these names only): the name without
+// "/4" is the maker's "…/4", on the maker's old 4-pole sheets (ECO40_4, ECO43N_4pole, ECO46_4.pdf: "4 POLE"). Exactly these names.
+const MECC_OLD = ["ECO40-1S", "ECO40-2S", "ECO40-3S", "ECO40-1.5L", "ECO40-2L", "ECO40-VL", "ECO43-2LN", "ECO43-VL", "ECO46-1S", "ECO46-2S", "ECO46-1L", "ECO46-1.5L", "ECO46-2L"].map((m) => [m, `${m}/4`]);
+// Khoa 14/12/2026 (C3): the Stamford dealer Generator Solutions names S5L1D-G41 on the page of sheet "S5L1D G4 … W311" and UCI224C1 on
+// the page of "ESUCI224C 311". Catalog → sheet only, these two.
+const DEALER_SAME = [["S5L1D-G41", "S5L1D-G4"], ["UCI224C1", "UCI224C"]];
+const MECC_SHEET_KEY = new Map([...MECC_SAME, ...MECC_OLD, ...DEALER_SAME].map(([a, b]) => [CAT.keyOf(a), CAT.keyOf(b)]));
+// Supplier names that hold the maker's code plus something of the supplier's own (Khoa 08/12/2026, agy-nap-con-lai): a power note
+// at the end ("LSA47.2M7/400KW", "S4L1S-F4(320KW)", "UCI274C-80KW") → the code before it; "DPC<number><letters>/<maker code>"
+// (depco-power, "DPC404F/TAL-A49-E") → the part after "/". Exactly two parts: three ("DPC224G/UCI224G/ TAL-A44-C") name two makers'
+// alternators, so neither sheet is taken. The power itself is never read from the name; the figures are the sheet's. Returns null
+// when the name has neither shape; the code left must still be a key of the map (no near name).
+const POWER_NOTE = /^(.*\S)\s*(?:\(\s*\d+(?:\.\d+)?\s*k(?:w|va)\s*\)|[/-]\s*\d+(?:\.\d+)?\s*k(?:w|va))$/i;
+const DPC_TWO = /^DPC\d{3}[A-Z]{1,2}\s*\/\s*([^/]+)$/i;
+export const makerCodeOf = (model) => { const s = String(model ?? "").trim(), m = s.match(POWER_NOTE) || s.match(DPC_TWO); return m ? m[1].trim() : null; };
+// What a name linked by its maker code takes (soát #1723, 15/12/2026): (1) no single-phase figure. The name does not say the phase,
+// and the supplier's set may be three-phase while the code's sheet is single-phase only (jinlongteng-fujian "S1L2-K1(32KW)", table
+// "DIESEL GENERATOR SET I 3 PHASE", 32 kW / 40 kVA ↔ stamford-avk-china n1076 "S1L2-K1 … (Single Phase)"; depco-power n2258
+// "DPC184J/S1L2-N1", "Phase: 3" ↔ n1078 "(Single Phase)"). (2) Only a sheet saved from the maker's own site (cau-hoi soat-1723-1727 C1,
+// the safe answer until Khoa says otherwise): not leroy-somer-fuzhou n1021 (LSA 47.2 on www.depco.com) nor gfe-power n1030 / n1008
+// (Stamford copies on cdn.shopify.com). Nothing left → no link.
+const MAKER_HOST = /^(?:www\.)?(?:stamford-avk\.com|leroy-somer\.com|meccalte\.com)$/i;
+const urlHost = (u) => { try { return new URL(String(u)).host; } catch { return ""; } };
+const codeFits = (x) => x.phase !== 1 && MAKER_HOST.test(urlHost(x.url));
 export const ratingsFor = (map, model) => {
   if (!model || !map) return [];
   const at = (k) => map.get(k) || (SAME_SHEET_KEY.has(k) ? map.get(SAME_SHEET_KEY.get(k)) : undefined) || (MECC_SHEET_KEY.has(k) ? map.get(MECC_SHEET_KEY.get(k)) : undefined);
   const hit = at(CAT.keyOf(model));
   if (hit) return hit;
+  const code = makerCodeOf(model), own = code && (at(CAT.keyOf(code)) || []).filter(codeFits);
+  if (own?.length) return own;
   const w = String(model).trim().split(/\s+/), i = w.findIndex((x) => CAT.isCode(x));
   return i > 0 ? at(CAT.keyOf(w.slice(i).join(" "))) || [] : [];
 };
@@ -8464,6 +8634,37 @@ export function pfChecks(c, reqs, row) {
     putCheck(c, o.x, { item: r.item, requirement: r.requirement, hsmtQuote: r.quote || "", offered: `cosφ = ${figVi(p.kW)} kW / ${figVi(p.kVA)} kVA = ${figVi(v, 3)} (${rating === "prime" ? "Prime" : "Standby"})`, sourceQuote: row.line, part: "genset", level: r.level || "core", status: "met", byCode: true,
       conversions: [{ ...conv, value: v, unit: f.unit, label: f.label, basis: f.basis }], note: `Code tính ${f.label} từ cột ${rating === "prime" ? "Prime" : "Standby"} của dòng tổ máy.${Math.abs(v - want) > 1e-9 ? ` ${figVi(v, 3)} khác ${figVi(want)} trong mức làm tròn số kVA của bảng (±0,005).` : ""}` });
     break;
+  }
+  return c;
+}
+// Điện áp ở bước chấm (dien-ap-hsmt, Khoa duyệt 15/12/2026): điện áp chính dòng tổ máy của cấu hình ghi (rowVoltsOf) so yêu cầu điện áp
+// (code `voltage`) theo voltFitOf. Lệch → "chưa rõ" (cần NCC xác nhận bản đúng điện áp), KHÔNG "không đạt" (lệch không loại cấu hình),
+// nên scoreOf xếp cấu hình lệch sau cấu hình cùng mức như một điểm còn mở; cùng mức → giữ như cũ (stdChecks / confirmChecks). Chỉ check
+// đang chưa rõ / cần xác nhận hay do luật này ghi lượt trước (`voltRule`); check agent chấm đạt / không đạt giữ nguyên. Chạy SAU
+// confirmChecks (nó đổi "chưa rõ" của yêu cầu điện áp thành "xác nhận khi đặt hàng"); dòng hết lệch thì trả lại như confirmChecks để.
+export function voltChecks(c, reqs, row) {
+  for (const r of reqs || []) {
+    if (r.code !== "voltage" || r.byCode || r.part === "engine" || r.part === "controller") continue;
+    const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item));
+    const t = `${r.item || "Điện áp"}: ${r.requirement || ""}\n${r.item || "Điện áp"}: ${r.quote || ""}`;
+    const need = voltNeedOf(t, phaseOf(t) ?? rowPhaseOf(row)?.phase ?? null), fit = row ? voltFitOf(need, rowVoltsOf(row), rowPhaseOf(row)?.phase ?? null) : null;
+    const mine = x?.voltRule;
+    // Cùng mức: giữ như cũ — "đạt" chỉ khi dòng ghi đúng các số HSMT (stdChecks, 2026-11-10: 400/230 V không chứng minh 380/220 V),
+    // còn lại "xác nhận khi đặt hàng" (confirmChecks). Luật này chỉ hạ check khi điện áp dòng ghi LỆCH mức HSMT.
+    if (!fit || fit.fit === "match") {
+      // Lượt trước luật này ghi, nay dòng không còn so được: như confirmChecks để cho yêu cầu không có check của nguồn.
+      if (mine) {
+        const k = confirmKindOf(r);
+        c.checks = c.checks.filter((y) => y !== x);
+        if (k) c.checks.push({ item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: "", part: r.part || "genset", level: r.level === "option" ? "option" : "core", status: "confirm", confirm: k, byCode: true, note: "Code ghi: nguồn của cấu hình không nói tới điểm này." });
+      }
+      continue;
+    }
+    if (x && !mine && (x.status === "met" || x.status === "not_met" || x.unverified || x.conflict)) continue;
+    const src = [row.line, ...(row.header || [])].find((l) => l && fit.row.some((s) => l.includes(s.replace(/\s+/g, " ").trim()))) || row.line || "";
+    const check = { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: `${fit.row.join(" / ")} (dòng tổ máy)`, sourceQuote: src, part: r.part || "genset", level: r.level || "core", byCode: true, voltRule: true,
+      status: "unclear", note: `Code so điện áp dòng tổ máy ghi (${fit.row.join(" / ")}) với HSMT ${fit.want}: lệch, cần nhà cung cấp xác nhận có bản đúng điện áp.` };
+    if (x) { for (const k of ["confirm", "unverified", "hint"]) delete x[k]; Object.assign(x, check); } else c.checks = [...(c.checks || []), check];
   }
   return c;
 }

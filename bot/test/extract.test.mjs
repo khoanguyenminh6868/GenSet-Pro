@@ -399,6 +399,36 @@ test("danh sách tệp: trang nạp dần thì đọc lại tới khi đủ, kh�
   assert.equal((await filesAfter([3, 4])).r.files.length, 4);
   assert.equal((await filesAfter([1, 1, 3, 4, 4, 6])).r.files.length, 6, "đứng yên hai lần rồi tăng tiếp");
 });
+// IB2600617747 trong app trên máy ảo (15/12/2026): ba tệp của dữ liệu chung có sẵn, "Bản vẽ…" chỉ tab Hồ sơ mời thầu có và tab về
+// chậm (yêu cầu lcnt_tbmt_hsmt). ticks = số lần chờ; tab về sau `at` nhịp.
+const slowTab = (at, { done = true } = {}) => {
+  const f = (n) => ({ id: `00000000-0000-0000-0000-00000000000${n},T${n}.pdf` });
+  const page = { downloads: [f(1), f(2), f(3)], search: "?notifyNo=IB1", tabButtons: () => (page.ticks || 0) >= at,
+    requests: () => (done && (page.ticks || 0) >= at ? ["https://muasamcong.mof.gov.vn/o/egp-portal-contractor-selection-v2/services/lcnt_tbmt_hsmt?token=x"] : []),
+    onTick: (n) => { if (n >= at) page.downloads = [f(1), f(2), f(3), f(4)]; } };
+  return runSnippet("files-extract.js", page);
+};
+test("danh sách tệp: tab Hồ sơ mời thầu về chậm hơn 10 giây thì chờ thêm, không trả 3/4", async () => {
+  const r = await slowTab(60); // 33 nhịp 300 ms đầu (10 giây) chưa có, về ở nhịp 60
+  assert.equal(r.files.length, 4); assert.equal(r.warning, undefined);
+});
+test("danh sách tệp: tab không bao giờ về thì vẫn trả tệp thấy được, kèm cảnh báo có thể thiếu", async () => {
+  const r = await slowTab(1e9, { done: false });
+  assert.equal(r.files.length, 3); assert.match(r.warning, /chưa tải được.*có thể thiếu/);
+});
+test("danh sách tệp: app ghi máy chủ trả danh sách tab không có tệp (từ chối) thì cảnh báo kèm lời máy chủ", async () => {
+  const f = (n) => ({ id: `00000000-0000-0000-0000-00000000000${n},T${n}.pdf` });
+  const page = { downloads: [f(1), f(2), f(3)], search: "?notifyNo=IB1", tabButtons: () => false, requests: () => ["https://x/o/a/services/lcnt_tbmt_hsmt?token=y"],
+    window: { __vnegpHsmt: { status: 200, files: false, said: '{"success":false,"message":"captcha"}' } } };
+  const r = await runSnippet("files-extract.js", page);
+  assert.equal(r.files.length, 3); assert.match(r.warning, /có thể thiếu.*HTTP 200.*captcha/);
+});
+test("danh sách tệp: yêu cầu của tab đã xong mà không có nút (gói chỉ có webform) thì không cảnh báo", async () => {
+  const f = (n) => ({ id: `00000000-0000-0000-0000-00000000000${n},T${n}.pdf` });
+  const page = { downloads: [f(1)], search: "?notifyNo=IB1", tabButtons: () => false, requests: () => ["https://x/o/a/services/lcnt_tbmt_hsmt?token=y"] };
+  const r = await runSnippet("files-extract.js", page);
+  assert.equal(r.files.length, 1); assert.equal(r.warning, undefined);
+});
 test("danh sách tệp: đủ ngay thì chỉ chờ thêm hai nhịp; đọc hụt giữa chừng giữ bản đủ; nhảy mãi thì dừng ở trần", async () => {
   const a = await filesAfter([4]); assert.deepEqual([a.r.files.length, a.ticks], [4, 2]);
   assert.equal((await filesAfter([4, 2, 4])).r.files.length, 4);
