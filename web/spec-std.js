@@ -296,11 +296,29 @@
   const exactOff = (cs, exact) => cs.length > 0 && cs.every((x) => x !== exact);
   // Tỉ số nén HSMT ghi trơ (Khoa 21/11/2026): loại chỉ khi MỌI số nguồn ghi là MỘT số đến độ làm tròn (roundCompat) và số đó khác
   // số HSMT; có số không đọc được (null) hoặc các số mâu thuẫn → giữ dòng.
-  function comprOffOf(xs, exact) {
+  // `split` (sheetKeep): số của tờ hãng đúng mã trái số của chính NCC của dòng → bỏ phép "các số mâu thuẫn thì giữ": loại khi
+  // không số nào (tờ, chính NCC) khớp số HSMT.
+  function comprOffOf(xs, exact, split = false) {
     if (!xs.length || xs.some((v) => v == null)) return false;
     const vals = [...new Set(xs)];
-    if (vals.some((a) => vals.some((b) => !roundCompat(a, b)))) return false;
+    if (!split && vals.some((a) => vals.some((b) => !roundCompat(a, b)))) return false;
     return !vals.some((v) => roundCompat(v, exact));
+  }
+  // Tờ hãng đúng mã thắng số NCC khác ở bước chọn ứng viên (tỉ số nén, dung tích; Khoa 14/12/2026 cho Perkins, luật chung "đúng
+  // một tờ hãng đúng mã thì theo tờ hãng, trừ khi nguồn khác là NCC của chính dòng" như makerSheetChecks; soát #1696: 1104D-44TG2
+  // tờ 18,2 ↔ hai NCC 19,3 từng mở oan dòng ở gói 16 / 17 / 17,3:1). `all` = [fact, số | BLOCK | null]; `isSheet([f, x])` = phiếu
+  // của tờ hãng đúng mã; `own(f)` = phiếu của NCC của chính dòng. Áp khi có phiếu tờ và MỌI số tờ là một số đến độ làm tròn
+  // (roundCompat): bỏ mọi phiếu của NCC KHÁC không khớp số tờ đến độ làm tròn (kể cả null / BLOCK); phiếu khớp tờ đến độ làm tròn
+  // (4,41 ↔ 4,4) và phiếu của chính NCC giữ, so như cũ. → { all, split, dropped } (`split`: chính NCC ghi số khác tờ → người gọi
+  // chấm "tờ HOẶC số của chính dòng khớp HSMT": tỉ số nén bỏ phép "mâu thuẫn → giữ" (comprOffOf `split`); dung tích số đông vẫn
+  // quyết trước, không có số đông thì lowOf / overOf "mọi số còn lại") | null khi không áp (không tờ; nhiều tờ khác số: giữ cách cũ).
+  function sheetKeep(all, isSheet, own) {
+    const sv = all.filter((v) => isSheet(v)).map(([, x]) => x);
+    if (!sv.length || sv.some((x) => typeof x !== "number" || !Number.isFinite(x))) return null;
+    if (sv.some((a) => sv.some((b) => !roundCompat(a, b)))) return null;
+    const same = (x) => typeof x === "number" && sv.some((v) => roundCompat(x, v));
+    const kept = all.filter(([f, x]) => same(x) || own(f));
+    return { all: kept, split: kept.some(([, x]) => typeof x === "number" && !same(x)), dropped: all.length - kept.length };
   }
   // Tỉ số nén theo MỌI dạng yêu cầu (Khoa 13/12/2026: "nếu không thỏa yêu cầu tỉ số nén phải đánh là không đạt"), bước chấm của
   // Gợi ý cấu hình. `req` = { kind: "exact", x } | { kind: "min", lo, strict } | { kind: "max", hi, strict } | { kind: "band", lo, hi }
@@ -538,7 +556,7 @@
       const x = v[col], rpm = typeof v.rpm === "number" && Number.isFinite(v.rpm) && v.rpm > 0 ? v.rpm : null, rating = (r) => (typeof r === "string" && hasOwn(RATING_VI, r) ? r : null);
       // Tần số / gross-net (so-hang-con-thieu): chỉ mục tờ hãng ghi (cond.hz, cond.output); mục khác không có hai khoá này.
       const c = it.cond && typeof it.cond === "object" ? it.cond : {}, hz = c.hz === 50 || c.hz === 60 ? c.hz : null, basis = c.output === "gross" || c.output === "net" ? c.output : null;
-      const base = { col, rpm, hz, basis, unit: typeof it.unit === "string" ? it.unit : null, oneSource: isOne(it), ...supOf(it) };
+      const base = { col, rpm, hz, basis, unit: typeof it.unit === "string" ? it.unit : null, oneSource: isOne(it), mkPart: it.mkPart === true, ...supOf(it) };
       if (powerOk(x)) out.push({ ...base, nums: [x], rating: rating(v.rating) });
       // Ô khoảng ("618-680"): hai đầu { min, max } (ban-chuan-khoang), hiện đúng như nguồn; chuỗi cũ "618-680" không đọc ở đây (skipped).
       else if (x && typeof x === "object" && !Array.isArray(x) && powerOk(x.min) && powerOk(x.max) && x.min < x.max) out.push({ ...base, nums: [x.min, x.max], range: true, rating: rating(v.rating) });
@@ -568,6 +586,20 @@
   // Mã lực như nguồn ghi: "PS", "bhp" (so-hang-con-thieu, soát #1710: Perkins 403D-15G "Gross bhp"), còn lại "HP".
   const hpUnitOf = (u) => (u === "PS" ? "PS" : /^bhp$/i.test(String(u || "")) ? "bhp" : "HP");
   const powerCond = (e) => [e.rating ? RATING_VI[e.rating] : "", e.rpm ? `${e.rpm} rpm` : "", e.hz ? `${e.hz} Hz` : "", e.basis ? `công suất ${e.basis}` : ""].filter(Boolean).join(", ");
+  // Hợp điều kiện của nhiều mục cùng một số (so-hang-tiep E): mỗi loại (mức, tốc độ, tần số, gross / net) theo thứ tự của powerCond, mỗi
+  // chữ một lần; mục không ghi loại đó không thêm gì. Cùng chữ powerCond cho từng phần.
+  // Sửa #1742 (soát soat-so-hang-tiep C1, điều phối duyệt 15/12/2026): CHỈ hợp khi mỗi loại có TỐI ĐA MỘT giá trị. Một loại có từ hai
+  // giá trị ("dự phòng, 1500 rpm" ↔ "liên tục, 1800 rpm" của TAD840GEB) thì hợp in tích "liên tục, dự phòng, 1500 rpm, 1800 rpm" làm
+  // mất cặp mức ↔ tốc độ → null: giữ từng điều kiện riêng như trước E.
+  const condUnion = (list) => {
+    const parts = [];
+    for (const [k, f] of [["rating", (v) => RATING_VI[v]], ["rpm", (v) => `${v} rpm`], ["hz", (v) => `${v} Hz`], ["basis", (v) => `công suất ${v}`]]) {
+      const vs = [...new Set(list.map((e) => e[k]).filter((x) => x != null && x !== ""))];
+      if (vs.length > 1) return null;
+      if (vs.length) parts.push(f(vs[0]));
+    }
+    return parts.join(", ");
+  };
   const powerLabel = (e) => {
     const n = e.range ? e.nums.map(vnum).join("-") : e.nums.map(vnum).join(" / ");
     // Đơn vị như nguồn ghi (man-dong-co-2 C1, Khoa 14/12/2026): mục bản chuẩn unit "kWm" (nguồn ghi chữ kWm) → "kWm", "kW" → "kW";
@@ -596,8 +628,13 @@
     const values = [...by.values()].map((list) => {
       const conds = new Map();
       for (const e of list) { const k = powerCond(e); conds.set(k, [...(conds.get(k) || []), e]); }
+      // so-hang-tiep E (điều phối 15/12/2026): cùng một số của HÃNG (phần hãng của makerSplit, `mkPart`) do hai nguồn của hãng ghi với
+      // điều kiện khác nhau ("liên tục (prime), 1800 rpm, 60 Hz, công suất net" và "liên tục (prime), 1800 rpm, công suất net") → MỘT
+      // điều kiện, mỗi chữ một lần (mức, tốc độ, tần số, gross / net theo thứ tự đó). Một loại có từ hai giá trị khác nhau thì KHÔNG gộp
+      // (condUnion null, sửa #1742): từng điều kiện riêng như cũ. Phần NCC giữ từng điều kiện kèm số NCC như cũ.
+      const merged = conds.size > 1 && list.every((e) => e.mkPart) ? condUnion(list) : null;
       return { n: list[0].nums[0], nums: list[0].nums, range: !!list[0].range, col: list[0].col, oneSource: list[0].oneSource, unknown: list.every((e) => e.unknown), label: powerLabel(list[0]), ...joinSup(list),
-        conds: [...conds].map(([label, es]) => ({ label, ...joinSup(es) })).sort((a, b) => a.label.localeCompare(b.label)) };
+        conds: merged != null ? [{ label: merged, ...joinSup(list) }] : [...conds].map(([label, es]) => ({ label, ...joinSup(es) })).sort((a, b) => a.label.localeCompare(b.label)) };
     }).sort(order);
     // Mục nguyên văn: cùng chữ thì gộp (hợp NCC), đứng sau các số đọc được (giá trị một nguồn vẫn đứng cuối).
     const rawBy = new Map();
@@ -884,7 +921,8 @@
       const own = it.ids.filter((id) => makers.has(id)), rest = it.ids.filter((id) => !makers.has(id));
       if (!own.length) { put(ncc, f, it); continue; }
       const { maker, ...plain } = it;
-      put(mk, f, { ...plain, ids: own, suppliers: own.length });
+      // `mkPart`: mục của phần hãng (powerOf gộp điều kiện trùng của cùng một số hãng, so-hang-tiep E).
+      put(mk, f, { ...plain, ids: own, suppliers: own.length, mkPart: true });
       if (rest.length) put(ncc, f, { ...plain, ids: rest, suppliers: rest.length });
     }
     return { mk, ncc };
@@ -960,6 +998,8 @@
   const api = { GROUPS, FIG_GROUPS, figOf, makerSplit, makerSplitOld, LAYOUT_VI, decsOf, roundCompat, roundGroups, exactOf, numsOf, roundJoin, cylOf, cylText, layoutText, comprOf, comprText, isLitre, dispOf, dispText, dispLeftOf, dispLeftText, speedOf, speedText, powerEntries, powerSkipped, powerOf, powerText, ratingsOf, ratingsText, ratingDutyText, RATING_COLS, windingMeets, CTL_SECTIONS, CTL_FIELDS, PROT_CANON, PROT_SIDE, PROT_SUBS, IO_KINDS, protCanonOf, protCanonAll, ctlOf, groupOf,
     READERS, WEB_READERS, STAMP_ID, stampCheck,
     BLOCK, majorityOf, majorityRound, majExact, geoKeep, voteOf, lowOf, overOf, exactOff, comprOffOf, comprFit, comprVerdictOf, stdVotes, READ_CYL, READ_DISP, READ_COMPR };
+  // perkins-87-sua: dòng riêng (không sửa dòng `api`).
+  Object.assign(api, { sheetKeep });
   // to-may-bdk: dòng riêng (không sửa dòng `api`, nhánh khác cũng sửa dòng đó).
   Object.assign(api, { GENERATION, ctlDocsOf, ctlDocCandidates, ctlAlias, CTL_MANY_GEN, ctlManyGen });
   root.GenbidSpecStd = api;

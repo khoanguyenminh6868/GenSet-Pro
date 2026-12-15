@@ -39,6 +39,16 @@ test("động cơ 4B3.9-G1 (LG22C): mọi mục của doc có trên khối, trư
   const p = TM.partItem("engine", "power_kwm", { value: { rating: "prime", rpm: 1500, kwm: 24 }, unit: "kW", cond: { rpm: 1500, rating: "prime" }, suppliers: 3 });
   assert.deepEqual(p, { head: "Liên tục (prime)", text: "24 kW", notes: ["1.500 v/p", "3 NCC ghi"] });
   assert.equal(TM.partItem("engine", "displacement", { value: 3.9, missing: ["unit"] }).text, "3,9"); // thiếu đơn vị: không tự thêm "L"
+  // Khí thải không ghi thang (loc-dong-co-tiep C1, Khoa duyệt 15/12/2026): hiện chữ nguồn "Tier" / "Stage", không gán EPA / EU.
+  const em = (value) => TM.partItem("engine", "emission", { value, missing: ["scale"] });
+  assert.equal(em([{ scale: null, level: "2", word: "Tier" }]).text, "Tier 2"); // hanyang-weifang "T2"
+  assert.equal(em([{ scale: null, level: "2", word: "Stage" }]).text, "Stage 2"); // lister-petter "Stage II"
+  assert.ok(em([{ scale: null, level: "2", word: "Stage" }]).notes.includes("nguồn không ghi thang tiêu chuẩn"));
+  assert.equal(em([{ scale: null, level: "2" }]).text, "2"); // mức trơn: không thêm chữ
+  // "Tier 4i" giữ chữ "i" như nguồn (us-gal-tier4i 15/12/2026; wiseke-taizhou n107 403D-11G, trước đây hiện "Tier 4").
+  assert.equal(em([{ scale: null, level: "4i", word: "Tier" }]).text, "Tier 4i");
+  assert.equal(em([{ scale: null, level: "2", word: "Foo" }]).text, "2"); // chữ lạ: không hiện
+  assert.equal(em([{ scale: "EPA Tier", level: "2" }, { scale: "EU Stage", level: "2" }]).text, "EPA Tier 2, EU Stage 2");
   assert.equal(TM.partTitle("engine", "4B3.9-G1", "Cummins"), "Thông số động cơ Cummins 4B3.9-G1");
   assert.match(TM.PART_NOTE("engine"), /không phải số nhà cung cấp ghi cho tổ máy này/);
 });

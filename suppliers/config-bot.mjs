@@ -289,7 +289,14 @@ const EU_W = /\bEU\b|[Cc]h[âa]u [ÂâAa]u|European Union/, JOINS = /([,/;]|(^|\
 // A line that is only that word: the rest of a table cell ("EU", "hoặc Liên minh Châu Âu (EU).").
 const EU_ONLY = /^\(?(và |hoặc |hay |, ?|\/ ?)?(các nước )?(thuộc )?(khối |nhóm )?(EU|(liên minh )?châu âu)( ?\(EU\))?\)?[.;,]?$/i;
 const ORIGIN_W = /xu[ấa]t x[ứu]|ngu[ồo]n g[ốo]c|s[ảa]n xu[ấa]t|nh[ậa]p kh[ẩa]u|th[ưư][ơo]ng hi[ệe]u|h[ãa]ng|origin|made in/i;
-const NOT_RULE = /ưu đãi|ưu tiên|khuyến (nghị|khích)|ví dụ|vi du|nhà thầu (nước ngoài|trong nước)|quốc tịch|không (yêu cầu|bắt buộc|hạn chế)|\(\s*\d+\s*điểm|tương đương|asean|asian|châu á|nga\b|russia|hàn quốc|korea|ấn độ|india|trung quốc|china|đối với[^:\n]{0,80}\bG\s?-?(7|20)\b[^:\n]{0,30}:/i;
+// OECD / NICs (sua-nho-1512-2 PR 3, Khoa duyệt 15/12/2026; IB2300062472 "Thuộc các nước nhóm G7, OECD, NICs (bắt buộc)"): nhóm MỞ RỘNG
+// (danh mục không có danh sách nước OECD / NICs) → vế đó không lọc chặt theo G7 / G20, như "tương đương"; madeChecks: nơi ngoài G7 là
+// "cần xác nhận" (REQ_WIDE).
+const NOT_RULE = /ưu đãi|ưu tiên|khuyến (nghị|khích)|ví dụ|vi du|nhà thầu (nước ngoài|trong nước)|quốc tịch|không (yêu cầu|bắt buộc|hạn chế)|\(\s*\d+\s*điểm|tương đương|asean|asian|châu á|nga\b|russia|hàn quốc|korea|ấn độ|india|trung quốc|china|\boecd\b|\bnics?\b|đối với[^:\n]{0,80}\bG\s?-?(7|20)\b[^:\n]{0,30}:/i;
+// The cell's next line that is only OECD / NICs ("nhóm G7," / "OECD, NICs"): the G7 line is of the wider group too.
+const WIDE_ONLY = /^\(?(?:và |hoặc |hay |, ?|\/ ?)?(?:các nước )?(?:thuộc )?(?:khối |nhóm )?(?:OECD|NICs?)(?:\s*(?:,|\/|và|hoặc|hay)\s*(?:khối |nhóm )?(?:OECD|NICs?))*\)?[.;,]?(?:\s*\(bắt buộc\))?$/i;
+const wideNext = (L, i) => JOINS.test(L[i] || "") && WIDE_ONLY.test(L[i + 1] || "");
+const WIDE_W = /\boecd\b|\bnics?\b/i;
 // Each clause its own rule (Khoa 13/12/2026): "Động cơ thương hiệu G7, xuất xứ Asian" (IB2500553750), "ưu tiên Kubota, Yanmar…;
 // thương hiệu G7; xuất xứ khối các nước ASEAN" (IB2500084609, IB2500211376), "Model C18 hoặc tương đương; nhà sản xuất chính
 // hãng; xuất xứ G7." (IB2500386628): the clause that names G7 / G20 is the part's rule, the clause of ASEAN / a preference /
@@ -407,7 +414,7 @@ export function originOfHsmt(text, sizing = null) {
     if (choice[i]) return;
     // The clauses that are a rule when another clause of the line is not (ruleClausesOf); the line itself when all are.
     const cl = ruleClausesOf(l), g7 = cl ?? l;
-    if (cl === "") return;
+    if (cl === "" || wideNext(L, i)) return;
     // Only the controller's, the alternator's or a spare part's origin ("4 Bảng điều khiển Xuất xứ Châu Âu, G7"): the
     // origin here picks the engine, so it is not one.
     const near = [L[i - 1], l].join(" ");
@@ -541,7 +548,7 @@ export function partOriginOfHsmt(text) {
   const G = /\bG\s?-?(7|20)\b/, says = placeOrBrand, choice = choiceLinesOf(L);
   L.forEach((l, i) => {
     if (l.length > 600 || !G.test(l) || (!ROW_START.test(l) && NOT_BASIS.test(L[i - 1] || ""))) return;
-    if (choice[i]) return;
+    if (choice[i] || wideNext(L, i)) return;
     if (!ORIGIN_W.test([L[i - 2], L[i - 1], l].join(" "))) return;
     // The clauses ("; " or ". " apart) that name the group.
     // A line ruleClausesOf reads by its clauses ("Động cơ thương hiệu G7, xuất xứ Asian", Khoa 13/12/2026) is cut at ", <label>" too,
@@ -550,7 +557,8 @@ export function partOriginOfHsmt(text) {
     let at = 0;
     for (const cl of parts) {
       const start = l.indexOf(cl, at); at = start + cl.length;
-      if (!G.test(cl) || NOT_PART_RULE.test(cl) || NOT_BASIS.test(cl)) continue;
+      // A clause of the wider group ("Thuộc các nước nhóm G7, OECD, NICs"): no group the part must be of (WIDE_W, PR 3 15/12/2026).
+      if (!G.test(cl) || NOT_PART_RULE.test(cl) || NOT_BASIS.test(cl) || WIDE_W.test(cl)) continue;
       // The value: the clause after its last ":" before the group; the label: the line up to there ("Máy 18KVA: Động
       // cơ - Thương hiệu"), its last segment the nearest label ("Xuất xứ hãng sản xuất").
       const g = start + cl.search(G), cut = l.lastIndexOf(":", g), label = cut >= 0 ? l.slice(0, cut) : "";
@@ -1420,7 +1428,10 @@ export const STD_ONLY_KEYS = new Set(CAT.NEW_KEYS || []);
 export function modelFacts(cat, suppliers = [], { stdKeys = false } = {}) {
   suppliers = usableSuppliers(suppliers);
   const facts = new Map(), single = new Map(), roleOf = new Map((suppliers || []).map((s) => [s?.id, s?.role])), rowsMap = normRowsOf(suppliers);
-  const add = (k, f) => { if (!stdKeys && STD_ONLY_KEYS.has(f.key)) return; const out = facts.get(k) || []; if (!out.some((g) => g.key === f.key && g.supplierId === f.supplierId && g.line === f.line)) out.push(f); facts.set(k, out); };
+  const add = (k, f) => { if (!stdKeys && STD_ONLY_KEYS.has(f.key)) return; const out = facts.get(k) || []; const i = out.findIndex((g) => g.key === f.key && g.supplierId === f.supplierId && g.line === f.line);
+    // Cùng dòng ở bảng chung cả họ ("4016-61TRG") rồi ở bảng riêng của mã ("4016-61TRG3"): giữ bản tờ riêng, kẻo mất cờ `sheet` (perkins-87).
+    if (i < 0) out.push(f); else if (f.sheet && !out[i].sheet) out[i] = f;
+    facts.set(k, out); };
   const partKeys = new Set([...(cat.engines || []), ...(cat.alternators || [])].map((e) => e.key)), engineOf = new Map((cat.engines || []).map((e) => [e.key, e]));
   const addMakerConst = (s, t, model) => {
     const e = engineOf.get(model);
@@ -1729,6 +1740,21 @@ const ROW_PH1 = /single[\s_-]*phase|(?<![\d.])1[\s-]*ph(?:ases?)?(?![a-z])|one[\
 // acepow-fuan n136: tên trang "1000KVA Single Phase 75KW Portable Electric Power Generator" tự mâu thuẫn về công suất (16 dòng APYD).
 const PHASE_FALLBACK_SKIP = [{ supplierId: "voltgent", genset: "P2500-1P" }, { supplierId: "acepow-fuan", n: 136 }];
 const PH_COL = /^(?:(?:no\.?|number)\s*of\s*)?phases?$|^相数?$|^ph$/i, PH_WORD = /phase|单相|三相|相数/i;
+// Tờ fg-wilson MỘT pha (sua-nho-1512-2 PR 5, Khoa duyệt 15/12/2026): ngoại lệ TƯỜNG MINH từng tờ, KHÔNG suy từ điện áp. Căn cứ đủ ba ý:
+// (1) brochure FG Wilson "24 – 220 KVA RANGE" [fg-wilson 7001]: "the range incorporates the Marelli alternator as standard across three
+// phase models … The Leroy Somer alternator is available as standard on single phase models"; (2) bảng của brochure: model dùng đầu phát
+// Leroy-Somer LL… và kVA = kW (hệ số 1); (3) tờ của chính máy: "Ratings at 1 power factor.", khối "Output Ratings 50 Hz" chỉ có số ở
+// 240V / 230V / 220V, các hàng ba pha 415/240V, 400/230V, 380/220V… để trống (P33-3 ba pha: đầu phát Marelli MJB 160, 30 kVA / 24 kW,
+// mọi hàng ba pha có số). Chỉ khi tiêu đề bảng tờ và dòng "Ratings at 1 power factor." còn y nguyên (đọc lại tờ đổi → hết hiệu lực).
+// Tờ hệ số 1 KHÔNG có trong bảng brochure (thiếu căn cứ 2) để trống: P7.5-1S, P7.5-4S, P11-6S, P12-1S, P14-6S, P16.5-1S (n1001 / 1002 /
+// 1005 / 1006 / 1008 / 1010, ngoài dải 24–220 kVA), P26-3SU (n1015), P55-6S (n1025), P90-3S (n1030), P90-6S (n1031).
+const FGW_ONE_PHASE = [[1079, "P26-3S", "LLB1514J"], [1080, "P40-4S", "LLB1514P"], [1014, "P26-6S", "LLB1514J"], [1019, "P40-3S", "LLB1514P"], [1022, "P50-5S", "LL2014J"]]
+  .map(([n, genset, alt]) => ({ supplierId: "fg-wilson", n, genset, title: `Datasheet: ${genset}`, alt }));
+function fgwOnePhase(u) {
+  const x = FGW_ONE_PHASE.find((e) => e.supplierId === u.supplierId && e.n === u.n && e.genset === String(u.genset || "").trim() && e.title === String(u.title || ""));
+  if (!x || !(u.lines?.rows || []).some((l) => String(l).trim() === "Ratings at 1 power factor.")) return null;
+  return { phase: 1, from: "maker", text: "Ratings at 1 power factor.", basis: `brochure FG Wilson 24–220 kVA [fg-wilson 7001]: đầu phát Leroy-Somer ${x.alt} chuẩn cho máy một pha, kVA = kW; tờ n${x.n} chỉ ghi số ở 220 / 230 / 240 V (Khoa 15/12/2026)` };
+}
 export function rowPhaseOf(u) {
   if (!u) return null;
   const cellsOf = (l) => CAT.cellsOf(l).map((c) => String(c).trim()), one = [], three = [];
@@ -1762,6 +1788,8 @@ export function rowPhaseOf(u) {
   if (one.length && three.length) return null;
   if (one.length || three.length) return (one[0] || three[0]);
   if (info) return null;
+  const fgw = fgwOnePhase(u);
+  if (fgw) return fgw;
   const title = String(u.title || "");
   if (ROW_PH3.test(title)) return null;
   if (PHASE_FALLBACK_SKIP.some((x) => x.supplierId === u.supplierId && (x.n == null || x.n === u.n) && (x.genset == null || x.genset === String(u.genset || "").trim()))) return null;
@@ -1958,10 +1986,11 @@ const FREQ_ASK_ROWS = [{ supplierId: "long-gen", n: 109, model: "LGPL-220EV", en
 // đã tra (sources/perkins/1001–1030) chỉ ghi MỘT tần số cho đúng model. Dòng NCC ghi tần số kia vẫn giữ, gắn "cần xác nhận tần số" (KHÔNG loại).
 // Model có tờ ghi cả hai tần số (2206C-E13TAG2/3, 1206A/D-E70TTAG1/2, 1104C-44TAG1, 2506A/C, 2806A/C/J, 4012-46TAG3A, 403A-15G2, 403D-15G,
 // 404D-22TG, 1706A-E93TAG1…) không có trong danh sách nên không còn bị coi là trái tờ hãng. `n` = số nguồn của hồ sơ perkins.
+// 2206D-E13TAG3 đã bỏ (14/12/2026): perkins.com có cả tờ 1.800 v/p [1002] lẫn tờ 1.500 v/p [1085].
 const MAKER_ONE_HZ = new Map([
   ["1104D44TG2", { hz: 50, n: 1006 }], ["1106A70TAG4", { hz: 50, n: 1007 }], ["1506AE88TAG1", { hz: 50, n: 1003 }],
   ["403A11G1", { hz: 50, n: 1023 }], ["403A15G1", { hz: 50, n: 1024 }], ["404A22G1", { hz: 50, n: 1028 }],
-  ["2206DE13TAG2", { hz: 60, n: 1002 }], ["2206DE13TAG3", { hz: 60, n: 1002 }], ["2506CE15TAG3", { hz: 60, n: 1015 }], ["2506DE15TAG1", { hz: 60, n: 1016 }],
+  ["2206DE13TAG2", { hz: 60, n: 1002 }], ["2506CE15TAG3", { hz: 60, n: 1015 }], ["2506DE15TAG1", { hz: 60, n: 1016 }],
 ]);
 export const makerOneHz = (e) => MAKER_ONE_HZ.get(e?.key) || null;
 const freqAskRow = (e, u, want) => FREQ_ASK_ROWS.find((x) => x.want === want && x.engine === e?.key && x.supplierId === u?.supplierId && [u?.n, ...(u?.also || []).map((a) => a.n)].includes(x.n) && String(CAT.cellsOf(u?.line || "")[0] ?? "").trim() === x.model);
@@ -3265,13 +3294,40 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // Đường bản chuẩn (cờ BẬT, K1 Khoa 01/12/2026): SỐ + `ids` từ doc, cờ hình học + nhóm chép bảng từ doc (K2), CÙNG luật.
       const stdAll = (key) => STD.stdVotes(key === "cyl" ? sx.cyl : key === "disp" ? sx.disp : sx.compr, key === "cyl" ? STD.READ_CYL : key === "disp" ? STD.READ_DISP : STD.READ_COMPR, inRun);
       const stdMaj = (d, key) => STD.voteOf(d.all, key, { geo: geoVoteOn() ? d.geo : null, voter: d.voter, tally: CAT.tally });
+      // Tờ hãng đúng mã thắng số NCC khác (tỉ số nén, dung tích; STD.sheetKeep, soát #1696). Phiếu tờ: fact `sheet` (đường cũ) hoặc
+      // phiếu bản chuẩn của NCC có tờ đó mà số khớp số tờ đến độ làm tròn (bản chuẩn không ghi mục nào là của tờ). `sheetUsed`: khoá
+      // mà luật đã bỏ phiếu NCC khác hoặc chính NCC của dòng ghi khác tờ (`split`) → kết quả sheetKeep, ghi vào lý do (bySheet).
+      const sheetUsed = new Map();
+      const ownVote = (f) => (f.supplierId ?? u.supplierId) === u.supplierId;
+      const sheetSide = (all, fs, key, read, tag = key) => {
+        const sf = fs.filter((f) => f.sheet && f.key === key);
+        if (!sf.length) return null;
+        const sv = sf.map(read), ids = new Set(sf.map((f) => f.supplierId));
+        if (sv.some((x) => typeof x !== "number" || !Number.isFinite(x))) return null;
+        const isSheet = ([f, x]) => (f.sheet ? sf.includes(f) : ids.has(f.supplierId) && typeof x === "number" && sv.some((v) => STD.roundCompat(x, v)));
+        const r = STD.sheetKeep(all, isSheet, ownVote);
+        if (r && (r.dropped || r.split)) sheetUsed.set(tag, r);
+        return r;
+      };
+      const bySheet = (k) => {
+        const r = sheetUsed.get(k);
+        if (!r) return "";
+        return ` (theo tờ hãng đúng mã${r.dropped ? ", số NCC khác trái tờ không tính" : ""}${r.split ? `, ${u.supplierId} ghi khác tờ: tờ lẫn số của ${u.supplierId} đều khác HSMT` : ""})`;
+      };
       const below = (key, min, read) => {
         if (sx && (key === "cyl" ? sx.cyl : key === "disp" ? sx.disp : null)) {
-          const d = stdAll(key), mj = min && MAJ_KEYS.has(key) ? stdMaj(d, key) : null, r = STD.lowOf(d.all, min, mj);
+          let d = stdAll(key);
+          const sk = key === "disp" ? sheetSide(d.all, ef, key, (f) => read(f.value, f)) : null;
+          if (sk) d = { ...d, all: sk.all };
+          // Số đông dung tích (Khoa 19/11/2026) vẫn quyết trước: chính NCC ghi khác tờ (`split`) chỉ giữ dòng khi KHÔNG có số đông
+          // (lowOf không số đông = mọi số còn lại, tờ + chính NCC, dưới ngưỡng mới loại). Bỏ số đông thì số sai của chính NCC mở dòng
+          // (liangzi "126" → 12,6 L cho 1104C-44TAG2 4,41 L; đo 14/12/2026).
+          const mj = min && MAJ_KEYS.has(key) ? stdMaj(d, key) : null, r = STD.lowOf(d.all, min, mj);
           if (r) srcOf[key] = { std: true, ...(r.mj ? { win: r.mj.win, votes: r.mj.votes, ...(r.mj.group ? { group: r.mj.group, exact: r.x } : {}) } : {}) };
           return r ? r.x : null;
         }
-        const all = [...rf, ...(u.specs || [])].filter((f) => f.key === key).map((f) => [f, read(f.value, f)]);
+        const all0 = [...rf, ...(u.specs || [])].filter((f) => f.key === key).map((f) => [f, read(f.value, f)]);
+        const sk = key === "disp" ? sheetSide(all0, ef, key, (f) => read(f.value, f)) : null, all = sk ? sk.all : all0;
         const mj = min && MAJ_KEYS.has(key) ? majOf(all, key) : null, r = STD.lowOf(all, min, mj);
         // Dung tích: so chặt bằng số chính xác nhất của nhóm thắng (DP222CB {21.9, 21.927} ↔ ≥ 21.927 đạt; Y490D 2.67 ↔ ≥ 2.672 loại).
         // Normalized: a source giving a figure the layer cannot compare (no unit, cc...) is "Chưa rõ": the row is not left out.
@@ -3315,16 +3371,20 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       const traitMake = hints.trait?.engineMake;
       if (traitMake && !(e.make || "").split(" / ").includes(traitMake)) { ruled.push("trait"); why.push(`HSMT ghi ${hints.trait.engineTerms.map((x) => x.term).join(", ")} (đặc thù động cơ ${traitMake}), động cơ ${e.make ? `hãng ${e.make}` : "chưa rõ hãng"}`); }
       const byMaj = (k) => (srcOf[k]?.std ? ` (bản chuẩn${srcOf[k].win != null ? `, số đông nhà cung cấp: ${Object.entries(srcOf[k].votes).map(([v, c]) => `${v} × ${c}`).join(", ")}` : ""})` : srcOf[k]?.win != null ? ` (số đông nhà cung cấp: ${Object.entries(srcOf[k].votes).map(([v, c]) => `${v} × ${c}`).join(", ")})` : "");
-      if (dl != null) { score -= 600; ruled.push("disp"); why.push(`dung tích ${dl} L < ${hints.minDisp} L HSMT yêu cầu${byMaj("disp")}`); }
+      if (dl != null) { score -= 600; ruled.push("disp"); why.push(`dung tích ${dl} L < ${hints.minDisp} L HSMT yêu cầu${byMaj("disp")}${bySheet("disp")}`); }
       // Past the largest displacement the HSMT allows: by the value the suppliers agree on (majority, voters merged as for
       // the minimum; Khoa 19/11/2026 "có"), else by every source as before.
       // Cờ BẬT + model có số dung tích trong bản chuẩn: lá phiếu từ doc (stdVotes), CÙNG luật.
-      const sdMax = sx?.disp && hints.maxDisp ? stdAll("disp") : null;
-      const dhF = sdMax ? sdMax.all : hints.maxDisp ? given.filter((f) => f.key === "disp").map((f) => [f, dispOf(f.value, f)]) : [];
+      let sdMax = sx?.disp && hints.maxDisp ? stdAll("disp") : null;
+      const dhF0 = sdMax ? sdMax.all : hints.maxDisp ? given.filter((f) => f.key === "disp").map((f) => [f, dispOf(f.value, f)]) : [];
+      // Tờ hãng đúng mã thắng số NCC khác (STD.sheetKeep), như ngưỡng dưới.
+      const skMax = dhF0.length ? sheetSide(dhF0, ef, "disp", (f) => dispOf(f.value, f), "maxDisp") : null;
+      const dhF = skMax ? skMax.all : dhF0;
+      if (skMax && sdMax) sdMax = { ...sdMax, all: dhF };
       const mjMax = dhF.length && MAJ_KEYS.has("disp") ? (sdMax ? stdMaj(sdMax, "disp") : majOf(dhF, "disp")) : null;
       // Trần so như main (× 1,005), bằng số chính xác nhất của nhóm thắng (web/spec-std.js overOf).
       const over = hints.maxDisp ? STD.overOf(dhF, hints.maxDisp, mjMax) : null;
-      if (over) { score -= 600; ruled.push("maxDisp"); if (mjMax) srcOf.maxDisp = { ...(sdMax ? { std: true } : {}), win: mjMax.win, votes: mjMax.votes, group: mjMax.group, exact: over.x }; else if (sdMax) srcOf.maxDisp = { std: true }; why.push(`dung tích ${over.x} L > ${hints.maxDisp} L HSMT cho phép${byMaj("maxDisp")}`); }
+      if (over) { score -= 600; ruled.push("maxDisp"); if (mjMax) srcOf.maxDisp = { ...(sdMax ? { std: true } : {}), win: mjMax.win, votes: mjMax.votes, group: mjMax.group, exact: over.x }; else if (sdMax) srcOf.maxDisp = { std: true }; why.push(`dung tích ${over.x} L > ${hints.maxDisp} L HSMT cho phép${byMaj("maxDisp")}${bySheet("maxDisp")}`); }
       if (cl != null) { score -= 600; ruled.push("cyl"); why.push(`${cl} xi lanh < ${hints.minCyl} HSMT yêu cầu${byMaj("cyl")}`); }
       // The HSMT gives the bare count (cylExact, Khoa 2026-11-17): another count by every source that gives one, the
       // row's own cell first ("12V", "12.V"), is left out too (a 12-cylinder engine for "6 xy lanh"). Sources that
@@ -3445,20 +3505,30 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // Tỉ số nén HSMT ghi trơ là số chính xác (Khoa 21/11/2026, IB2600603983: "cần phải khớp với yêu cầu của hsmt"): cùng
       // một thước với bước chấm (comprOff). Nguồn không ghi / mâu thuẫn / không đọc được thì giữ dòng. Gói nhiều cỡ không
       // xét: comprOf đọc cả HSMT, chưa biết con số thuộc cỡ nào.
+      // Phiếu tỉ số nén của động cơ: bản chuẩn khi có (trừ mã COMPR_SAME), không thì fact của động cơ + mã gốc COMPR_SAME; rồi luật
+      // tờ hãng đúng mã (sheetSide → STD.sheetKeep). → { std, all: [[fact, số | null]], split }.
+      const comprVotes = () => {
+        const fs = [...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])], std = !!(sx?.compr && !COMPR_SAME.has(e.key));
+        const all = std ? stdAll("compr").all : fs.filter((f) => f.key === "compr").map((f) => [f, comprFig(f.value)]);
+        const sk = sheetSide(all, std ? ef : fs, "compr", (f) => comprFig(f.value));
+        return { std, all: sk ? sk.all : all, split: !!sk?.split };
+      };
       if (hints.comprExact && hints.compr != null && !hints.multiSize) {
         // Mã có tiền tố nước ("UK 4006-23TAG2A") là mã gốc do NCC ghi kèm nơi sản xuất: dùng số của mã gốc.
         // Cờ BẬT + model có tỉ số nén trong bản chuẩn (trừ mã COMPR_SAME: bản chuẩn không biết hai mã là một): giá trị đứng
         // đầu của bản chuẩn thay luật "mọi nguồn một số".
         // Cờ BẬT + model có tỉ số nén trong bản chuẩn (trừ mã COMPR_SAME: bản chuẩn không biết hai mã là một): số của doc (NCC
         // của lượt), CÙNG luật comprOffOf "mọi số là một số đến độ làm tròn, khác số HSMT".
-        const sdC = sx?.compr && !COMPR_SAME.has(e.key) ? stdAll("compr").all.map(([, x]) => x) : null;
-        const offStd = sdC && STD.comprOffOf(sdC, hints.compr) ? [...new Set(sdC)] : null;
-        const off = sdC ? null : comprOff([...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])], hints.compr);
-        if (offStd) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${offStd.join(" / ")} (bản chuẩn), HSMT ghi ${hints.compr}:1`); }
-        if (off) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(off.map((f) => String(f.value).trim()))].join(" / ")}, HSMT ghi ${hints.compr}:1`); }
+        // Tờ hãng đúng mã thắng số NCC khác (comprVotes → STD.sheetKeep, soát #1696); chính NCC của dòng ghi số khác tờ (`split`):
+        // loại khi cả tờ lẫn số của chính dòng đều khác số HSMT.
+        const cvS = comprVotes(), xsC = cvS.all.map(([, x]) => x), offC = STD.comprOffOf(xsC, hints.compr, cvS.split);
+        const offStd = cvS.std && offC ? [...new Set(xsC)] : null;
+        const off = !cvS.std && offC ? cvS.all.map(([f]) => f) : null;
+        if (offStd) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${offStd.join(" / ")} (bản chuẩn), HSMT ghi ${hints.compr}:1${bySheet("compr")}`); }
+        if (off) { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(off.map((f) => String(f.value).trim()))].join(" / ")}, HSMT ghi ${hints.compr}:1${bySheet("compr")}`); }
         // Điểm cộng (diem-thong-so-chuan): mọi số nguồn khớp số HSMT ghi (cùng thước làm tròn comprFit) → +60; không nguồn → cần xác nhận.
         if (specPointsOn() && !offStd && !off) {
-          const xs = sdC || [...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])].filter((f) => f.key === "compr").map((f) => comprFig(f.value));
+          const xs = xsC;
           const v = STD.comprVerdictOf(xs, { kind: "exact", x: hints.compr });
           if (v === "met") { score += SW.POINTS.compression; why.push(`tỉ số nén ${[...new Set(xs)].join(" / ")} khớp HSMT ${hints.compr}:1`); }
           else specAsk.push(v === "none" ? "tỉ số nén" : "tỉ số nén (nguồn ghi khác nhau)");
@@ -3469,12 +3539,13 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // không đọc được, có số thoả, không nguồn → giữ.
       let comprMet = false, specFail = false, specBasis = null;
       if (hints.comprReq) {
-        const sdQ = sx?.compr && !COMPR_SAME.has(e.key) ? stdAll("compr").all.map(([, x]) => x) : null;
+        // Phiếu sau luật tờ hãng đúng mã (comprVotes); comprVerdictOf "not_met" = mọi số còn lại (tờ + chính NCC) ngoài yêu cầu.
+        const cvQ = comprVotes(), sdQ = cvQ.std;
         // Fact: số chữ số lẻ như nguồn viết (comprDecs); bản chuẩn gộp "17" / "17.0" làm một mục nên tính từ số (nghiêng về giữ dòng).
-        const fq = sdQ ? null : [...ef, ...(facts.get(`engine:${COMPR_SAME.get(e.key)}`) || [])].filter((f) => f.key === "compr");
-        const xs = sdQ || fq.map((f) => comprFig(f.value));
+        const fq = sdQ ? null : cvQ.all.map(([f]) => f);
+        const xs = cvQ.all.map(([, x]) => x);
         const cv = STD.comprVerdictOf(xs, hints.comprReq, fq ? fq.map((f) => comprDecs(f.value)) : null);
-        if (cv === "not_met") { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(xs)].join(" / ")}${sdQ ? " (bản chuẩn)" : ""}, HSMT yêu cầu ${comprReqText(hints.comprReq)}`); }
+        if (cv === "not_met") { score -= 600; ruled.push("compr"); why.push(`tỉ số nén ${[...new Set(xs)].join(" / ")}${sdQ ? " (bản chuẩn)" : ""}, HSMT yêu cầu ${comprReqText(hints.comprReq)}${bySheet("compr")}`); }
         // Điểm cộng (diem-thong-so-chuan, Khoa 14/12/2026): mọi số nguồn thoả → +60; số thoả lẫn số không / không nguồn → cần xác nhận.
         else if (specPointsOn() && cv === "met") { comprMet = true; score += SW.POINTS.compression; why.push(`tỉ số nén ${[...new Set(xs)].join(" / ")}${sdQ ? " (bản chuẩn)" : ""} đạt HSMT ${comprReqText(hints.comprReq)}`); }
         else if (specPointsOn()) specAsk.push(cv === "none" ? "tỉ số nén" : "tỉ số nén (nguồn ghi khác nhau)");
@@ -4239,7 +4310,7 @@ export function lowestCtlMd(models, facts, suppliers, hsmtText, kinds) {
     const step = (r) => (r.step == null ? Infinity : r.step);
     out.push(`### ${make}`);
     for (const r of [...rows].sort((a, b) => step(a) - step(b) || b.met - a.met)) {
-      out.push(`- ${r.model}${r.modules.length ? ` + ${r.modules.map((y) => y.model).join(" + ")}` : ""}${r.kind ? ` (${CM.KIND_VI[r.kind]})` : ""}: đạt ${r.met}/${r.total}${r.unclear.length ? `, chưa rõ: ${r.unclear.join(", ")}` : ""}${r === pick ? (r.met === r.total ? " ← thấp nhất đủ" : " ← thấp nhất trong các bộ đạt nhiều nhất của hãng (chưa bộ nào đủ)") : ""}`);
+      out.push(`- ${r.model}${r.modules.length ? ` + ${r.modules.map((y) => y.model).join(" + ")}` : ""}${r.kind ? ` (${CM.KIND_VI[r.kind]})` : ""}: đạt ${r.met}/${r.total}${r.unclear.length ? `, chưa rõ: ${r.unclear.join(", ")}` : ""}${r.notMet?.length ? `, không đạt (hết khe cắm mô-đun theo manual): ${r.notMet.join(", ")}` : ""}${r === pick ? (r.met === r.total ? " ← thấp nhất đủ" : " ← thấp nhất trong các bộ đạt nhiều nhất của hãng (chưa bộ nào đủ)") : ""}`);
     }
     out.push("");
   }
@@ -5773,13 +5844,15 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
         Object.assign(x, { status: "met", byCode: true, offered: e.per.map((p) => p.sub.k).join(", "), sourceQuote: first.line, factSrc: { supplierId: first.f.supplierId, n: first.f.n, line: first.f.line }, note: `Code đọc trên datasheet ${c.controller.model}.`, ...(also.length ? { alsoQuotes: also } : {}) });
         delete x.hint; delete x.unverified; delete x.wordsMissing;
       }
-      CM.commModules(c, c.checks.filter(isComm), ctlF, compatOf(ctlModelOf(c.controller), ctlF), modFacts);
+      // Số khe cắm theo manual của đúng model (comap-khe-cam): không chọn hai mô-đun mà bộ chỉ có một khe.
+      const ctlMan = manIdx.get(CAT.keyOf(ctlModelOf(c.controller)));
+      CM.commModules(c, c.checks.filter(isComm), ctlF, compatOf(ctlModelOf(c.controller), ctlF), modFacts, ctlMan ? (ms) => CMAN.slotFit(ctlMan, ms) : null);
       ctlAlternatives(c, result.requirements || []);
       // A function the controller's manual lists as optional / configuration-dependent: "confirm" with the manual's line (bdk-manual-2).
       CM.ctlOptions(c.checks.filter((y) => y.group && y.part === "controller"), ctlF, ctlOptRows);
       // Kết luận đọc manual của ĐÚNG model (ctl-manual.mjs, comap-manual-ket-luan): chưa rõ → đạt / không đạt / cần xác nhận; đạt mà manual
       // ghi cần mô-đun / không có → cần xác nhận (manual trái datasheet). Tên trơn / không đời không có khoá manual.
-      CMAN.manualChecks(c.checks.filter((y) => y.part === "controller" && !isTraitCtlItem(y)), manIdx.get(CAT.keyOf(ctlModelOf(c.controller))), { stash: CM.stash, ctl: c.controller, modFacts });
+      CMAN.manualChecks(c.checks.filter((y) => y.part === "controller" && !isTraitCtlItem(y)), ctlMan, { stash: CM.stash, ctl: c.controller, modFacts });
     } else if (c.controller) { delete c.controller.modules; delete c.controller.alternatives; delete c.controller.altLine; }
     if (groups.size) c.checks = c.checks.flatMap((x) => {
       if (!x.group) return [x];
@@ -6215,7 +6288,10 @@ const REQ_PARTS = { engine: /đ[ộo]ng\s*c[ơo]|\bengine/i, alternator: /đ[ầ
 function reqClauseOf(cl) {
   const G = /\bG\s?-?(7|20)\b/, bare = cl.replace(/\([^()]*\)/g, " ");
   // G7 chỉ trong ngoặc: "tương đương" chỉ tính khi nằm trong chính ngoặc có chữ G7.
-  const open = G.test(bare) ? REQ_OPEN.test(cl) : (cl.match(/\([^()]*\)/g) || []).some((p) => G.test(p) && REQ_OPEN.test(p));
+  let open = G.test(bare) ? REQ_OPEN.test(cl) : (cl.match(/\([^()]*\)/g) || []).some((p) => G.test(p) && REQ_OPEN.test(p));
+  // Nhóm mở rộng OECD / NICs cùng vế (PR 3, Khoa 15/12/2026): mở như "tương đương" (không có danh sách nước để chấm "đạt").
+  const wide = [...new Set([...cl.matchAll(/\b(OECD|NICs?)\b/gi)].map((m) => (/^oecd$/i.test(m[1]) ? "OECD" : "NICs")))];
+  if (wide.length) open = true;
   const also = new Set(), names = [];
   for (const [name, re, codes] of REQ_ALSO) {
     const m = new RegExp(re.source, re.flags.includes("g") ? re.flags : re.flags + "g");
@@ -6226,8 +6302,9 @@ function reqClauseOf(cl) {
       break;
     }
   }
-  return { open, also, names };
+  return { open, also, names, wide };
 }
+const groupLabel = (grp, names, open, wide) => [GROUP_NAME[grp], ...names, ...wide].join(" / ") + (open && !wide.length ? " (hoặc tương đương)" : "");
 export function reqGroupOf(t, part = null) {
   const s = String(t || "").replace(/\s+/g, " "), G = /\bG\s?-?(7|20)\b/;
   if (!G.test(s)) return null;
@@ -6241,7 +6318,9 @@ export function reqGroupOf(t, part = null) {
   const sel = (named.length ? named : plain.length ? plain : cls).map(reqClauseOf);
   const open = sel.every((x) => x.open), also = [...sel[0].also].filter((c) => sel.every((x) => x.also.has(c)));
   const names = sel[0].names.filter((n) => sel.every((x) => x.names.includes(n)));
-  return { grp, also, open, names, label: [GROUP_NAME[grp], ...names].join(" / ") + (open ? " (hoặc tương đương)" : "") };
+  // `wide` chỉ khi MỌI vế cùng áp đều nêu nhóm mở rộng (như `open`); không có thì không có khoá (kết quả cũ y nguyên).
+  const wide = open ? sel[0].wide.filter((w) => sel.every((x) => x.wide.includes(w))) : [];
+  return { grp, also, open, names, ...(wide.length ? { wide } : {}), label: groupLabel(grp, names, open, wide) };
 }
 // Nhóm của một yêu cầu (requirement của agent + quote nguyên văn HSMT), theo bộ phận: nhóm (grp) đọc trên cả hai như trước (quote cắt
 // dòng có thể mất "EU" ở dòng sau: IB2600603983 "Nhóm các nước khối G7,"); "hoặc tương đương" theo quote khi quote có chữ G7 / G20
@@ -6252,7 +6331,8 @@ export function reqGroupFor(requirement, quote, part = null) {
   const grp = reqGroupOf(`${requirement || ""} ${quote || ""}`).grp, open = (gq || gr).open;
   const also = [...new Set([...(gq?.also || []), ...(gr?.also || [])])];
   const names = [...new Set([...(gq?.names || []), ...(gr?.names || [])])];
-  return { grp, also, open, names, label: [GROUP_NAME[grp], ...names].join(" / ") + (open ? " (hoặc tương đương)" : "") };
+  const wide = open ? ((gq || gr).wide || []) : [];
+  return { grp, also, open, names, ...(wide.length ? { wide } : {}), label: groupLabel(grp, names, open, wide) };
 }
 // Nước `at` thuộc nhóm của yêu cầu (reqGroupOf, hoặc tên nhóm "g7" / "g20eu"…).
 export const reqGroupHas = (g, at) => !!at && at !== "?" && (typeof g === "string" ? (CAT.COUNTRY_GROUP[g] || []).includes(at) : (CAT.COUNTRY_GROUP[g.grp] || []).includes(at) || g.also.includes(at));
@@ -6327,6 +6407,14 @@ export function madeChecks(c, reqs, row, built) {
           part, level: r.level === "option" ? "option" : "core", status: "met", byCode: true, rule: "thuong-hieu",
           note: `Code ghi: thương hiệu ${entry.make} thuộc nhóm ${G}, đạt theo thương hiệu; nơi sản xuất cần CO.` });
       }
+      // Nhóm mở rộng OECD / NICs (PR 3, Khoa 15/12/2026): thương hiệu ngoài G7 không chứng minh là không đạt (danh mục không có danh
+      // sách nước OECD / NICs) → "cần xác nhận", kể cả khi agent ghi "không đạt".
+      else if (y && rg.wide && y.status !== "met" && !y.unverified && !y.conflict && home.length && home.some((k) => !reqGroupHas(rg, k))) {
+        delete y.confirm;
+        putCheck(c, y, { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: `${PART_VI[part]} ${p.model}, thương hiệu ${entry.make} (${home.map(madeVi).join(", ")})`,
+          part, level: r.level === "option" ? "option" : "core", status: "confirm", confirm: "document", byCode: true, rule: "thuong-hieu",
+          note: `Cần xác nhận: thương hiệu ${entry.make} (${home.map(madeVi).join(", ")}) ngoài nhóm ${GROUP_NAME[rg.grp]}, HSMT ghi nhóm mở rộng ${G}; cần chứng minh nước thuộc ${rg.wide.join(" / ")}.` });
+      }
       continue;
     }
     // Stamford S4–S7 a supplier offers (Khoa 21/11/2026 "có"), the PLACE asked: the make's default (UK) proves nothing, the
@@ -6342,7 +6430,8 @@ export function madeChecks(c, reqs, row, built) {
     // A not met / met the agent verified from a source of its own stays, unless the row says otherwise.
     const rowSays = !!m.why && !/^(hãng|mặc định)/.test(m.why);
     const q = x?.sourceQuote ? CAT.madeIn(part, makes, x.sourceQuote, p.model) : null;
-    const stays = x && !x.unverified && (x.status === "met" || x.status === "not_met") && !rowSays && q && q.at !== "?" && !(noDefault && isDefault(q.why));
+    const stays = x && !x.unverified && (x.status === "met" || x.status === "not_met") && !rowSays && q && q.at !== "?" && !(noDefault && isDefault(q.why))
+      && !(rg.wide && x.status === "not_met" && !reqGroupHas(rg, q.at)); // nhóm mở rộng: nơi ngoài G7 là cần xác nhận (PR 3)
     // HSMT đòi NƠI sản xuất mà dòng ghi đúng một nơi ngoài nhóm: vẫn "không đạt" như cũ (status), luật hạ chỉ cho phần còn lại.
     if (x && said.length && (x.placeHold || (stays ? x.status === "met" : status !== "not_met" && (x.status === "met" || status === "met")))) { holdPlace(x, said); continue; }
     if (stays) continue;
@@ -6350,7 +6439,8 @@ export function madeChecks(c, reqs, row, built) {
     putCheck(c, x, { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: [PART_VI[part], p.model, at].filter(Boolean).join(" "),
       ...(m.why && !/^(hãng|mặc định)/.test(m.why) ? { sourceQuote: m.why } : {}), part, level: r.level === "option" ? "option" : "core", status, byCode: true, rule: "noi-san-xuat",
       ...(status === "confirm" ? { confirm: "document" } : {}),
-      note: wide ? `Cần xác nhận nơi sản xuất ${PART_VI[part].toLowerCase()} (CO): ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, ngoài nhóm ${GROUP_NAME[rg.grp]}${rg.also.length ? ` và các nước HSMT liệt kê` : ""}, nhưng HSMT ghi "hoặc tương đương" (${G}).`
+      note: wide && rg.wide ? `Cần xác nhận nơi sản xuất ${PART_VI[part].toLowerCase()} (CO): ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, ngoài nhóm ${GROUP_NAME[rg.grp]}${rg.also.length ? ` và các nước HSMT liệt kê` : ""}; HSMT ghi nhóm mở rộng ${G}, cần chứng minh nước thuộc ${rg.wide.join(" / ")}.`
+        : wide ? `Cần xác nhận nơi sản xuất ${PART_VI[part].toLowerCase()} (CO): ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, ngoài nhóm ${GROUP_NAME[rg.grp]}${rg.also.length ? ` và các nước HSMT liệt kê` : ""}, nhưng HSMT ghi "hoặc tương đương" (${G}).`
         : status === "confirm" ? `Cần xác nhận nơi sản xuất ${PART_VI[part].toLowerCase()} (CO): nguồn của cấu hình không ghi${m.why ? ` rõ (${m.why})` : ""}${noDefault ? "; Stamford S4–S7 không lấy nơi mặc định của hãng (Khoa 21/11/2026)" : ""}; HSMT đòi nơi sản xuất ${G}.`
         : status === "met" ? `Code ghi: ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, thuộc nhóm ${G}.` : `Code ghi: ${PART_VI[part].toLowerCase()} sản xuất tại ${madeVi(m.at)}, ngoài nhóm ${G} HSMT đòi.` });
     if (said.length && status === "met") { const z = (c.checks || []).find((k) => norm(k.item) === norm(r.item)); if (z) holdPlace(z, said); }
@@ -6772,12 +6862,37 @@ const SAME_SHEET_KEY = new Map(SAME_SHEET.flatMap(([a, b]) => [[CAT.keyOf(a), CA
 const MECC_SAME = [
   ["ECO38-1LC", "ECO38 1L4 C"], ["ECO38-1SC", "ECO38 1S4 C"], ["ECO38-2LC", "ECO38 2L4 C"], ["ECO38-2MC", "ECO38 2M4 C"], ["ECO38-2SC", "ECO38 2S4 C"],
 ];
-const MECC_SHEET_KEY = new Map(MECC_SAME.map(([a, b]) => [CAT.keyOf(a), CAT.keyOf(b)]));
+// Khoa 14/12/2026 (cau-hoi agy-nap-con-lai C2, replaces "ECO40 / ECO43 / ECO46 not merged" above for these names only): the name without
+// "/4" is the maker's "…/4", on the maker's old 4-pole sheets (ECO40_4, ECO43N_4pole, ECO46_4.pdf: "4 POLE"). Exactly these names.
+const MECC_OLD = ["ECO40-1S", "ECO40-2S", "ECO40-3S", "ECO40-1.5L", "ECO40-2L", "ECO40-VL", "ECO43-2LN", "ECO43-VL", "ECO46-1S", "ECO46-2S", "ECO46-1L", "ECO46-1.5L", "ECO46-2L"].map((m) => [m, `${m}/4`]);
+// Khoa 14/12/2026 (C3): the Stamford dealer Generator Solutions names S5L1D-G41 on the page of sheet "S5L1D G4 … W311" and UCI224C1 on
+// the page of "ESUCI224C 311". Catalog → sheet only, these two.
+const DEALER_SAME = [["S5L1D-G41", "S5L1D-G4"], ["UCI224C1", "UCI224C"]];
+const MECC_SHEET_KEY = new Map([...MECC_SAME, ...MECC_OLD, ...DEALER_SAME].map(([a, b]) => [CAT.keyOf(a), CAT.keyOf(b)]));
+// Supplier names that hold the maker's code plus something of the supplier's own (Khoa 08/12/2026, agy-nap-con-lai): a power note
+// at the end ("LSA47.2M7/400KW", "S4L1S-F4(320KW)", "UCI274C-80KW") → the code before it; "DPC<number><letters>/<maker code>"
+// (depco-power, "DPC404F/TAL-A49-E") → the part after "/". Exactly two parts: three ("DPC224G/UCI224G/ TAL-A44-C") name two makers'
+// alternators, so neither sheet is taken. The power itself is never read from the name; the figures are the sheet's. Returns null
+// when the name has neither shape; the code left must still be a key of the map (no near name).
+const POWER_NOTE = /^(.*\S)\s*(?:\(\s*\d+(?:\.\d+)?\s*k(?:w|va)\s*\)|[/-]\s*\d+(?:\.\d+)?\s*k(?:w|va))$/i;
+const DPC_TWO = /^DPC\d{3}[A-Z]{1,2}\s*\/\s*([^/]+)$/i;
+export const makerCodeOf = (model) => { const s = String(model ?? "").trim(), m = s.match(POWER_NOTE) || s.match(DPC_TWO); return m ? m[1].trim() : null; };
+// What a name linked by its maker code takes (soát #1723, 15/12/2026): (1) no single-phase figure. The name does not say the phase,
+// and the supplier's set may be three-phase while the code's sheet is single-phase only (jinlongteng-fujian "S1L2-K1(32KW)", table
+// "DIESEL GENERATOR SET I 3 PHASE", 32 kW / 40 kVA ↔ stamford-avk-china n1076 "S1L2-K1 … (Single Phase)"; depco-power n2258
+// "DPC184J/S1L2-N1", "Phase: 3" ↔ n1078 "(Single Phase)"). (2) Only a sheet saved from the maker's own site (cau-hoi soat-1723-1727 C1,
+// the safe answer until Khoa says otherwise): not leroy-somer-fuzhou n1021 (LSA 47.2 on www.depco.com) nor gfe-power n1030 / n1008
+// (Stamford copies on cdn.shopify.com). Nothing left → no link.
+const MAKER_HOST = /^(?:www\.)?(?:stamford-avk\.com|leroy-somer\.com|meccalte\.com)$/i;
+const urlHost = (u) => { try { return new URL(String(u)).host; } catch { return ""; } };
+const codeFits = (x) => x.phase !== 1 && MAKER_HOST.test(urlHost(x.url));
 export const ratingsFor = (map, model) => {
   if (!model || !map) return [];
   const at = (k) => map.get(k) || (SAME_SHEET_KEY.has(k) ? map.get(SAME_SHEET_KEY.get(k)) : undefined) || (MECC_SHEET_KEY.has(k) ? map.get(MECC_SHEET_KEY.get(k)) : undefined);
   const hit = at(CAT.keyOf(model));
   if (hit) return hit;
+  const code = makerCodeOf(model), own = code && (at(CAT.keyOf(code)) || []).filter(codeFits);
+  if (own?.length) return own;
   const w = String(model).trim().split(/\s+/), i = w.findIndex((x) => CAT.isCode(x));
   return i > 0 ? at(CAT.keyOf(w.slice(i).join(" "))) || [] : [];
 };

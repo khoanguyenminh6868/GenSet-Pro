@@ -4290,6 +4290,44 @@
       "model": "InteliLite 4 AMF25",
       "manual": "InteliLite 4 AMF25 Global Guide 2.0.0",
       "sw": "2.0.0",
+      "khe": {
+        "so": 2,
+        "trang": "528, 882",
+        "mo_dun": [
+          "CM3-Ethernet",
+          "CM2-4G-GPS",
+          "CM-RS232-485",
+          "EM-BIO8-EFCP"
+        ],
+        "cung_luc": [
+          [
+            "CM3-Ethernet",
+            "CM2-4G-GPS"
+          ],
+          [
+            "CM3-Ethernet",
+            "CM-RS232-485"
+          ],
+          [
+            "CM3-Ethernet",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM2-4G-GPS",
+            "CM-RS232-485"
+          ],
+          [
+            "CM2-4G-GPS",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM-RS232-485",
+            "EM-BIO8-EFCP"
+          ]
+        ],
+        "trang_cung_luc": "882, 883",
+        "ghi_chu": "EM-BIO8-EFCP đo dòng chạm đất chỉ ở khe A (trang 891)"
+      },
       "rows": [
         {
           "id": "InteliLite4-AMF25-001",
@@ -5458,6 +5496,43 @@
       "model": "InteliLite 4 AMF20",
       "manual": "InteliLite 4 AMF20 Global Guide 2.0.0",
       "sw": "2.0.0",
+      "khe": {
+        "so": 2,
+        "trang": "342, 626",
+        "mo_dun": [
+          "CM3-Ethernet",
+          "CM2-4G-GPS",
+          "CM-RS232-485",
+          "EM-BIO8-EFCP"
+        ],
+        "cung_luc": [
+          [
+            "CM3-Ethernet",
+            "CM2-4G-GPS"
+          ],
+          [
+            "CM3-Ethernet",
+            "CM-RS232-485"
+          ],
+          [
+            "CM3-Ethernet",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM2-4G-GPS",
+            "CM-RS232-485"
+          ],
+          [
+            "CM2-4G-GPS",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM-RS232-485",
+            "EM-BIO8-EFCP"
+          ]
+        ],
+        "trang_cung_luc": "627"
+      },
       "rows": [
         {
           "id": "InteliLite4-AMF20-001",
@@ -6502,6 +6577,16 @@
       "model": "InteliLite 4 AMF8",
       "manual": "InteliLite 4 AMF8 Global Guide 2.0.0",
       "sw": "2.0.0",
+      "khe": {
+        "so": 1,
+        "trang": "303, 563",
+        "mo_dun": [
+          "CM3-Ethernet",
+          "CM2-4G-GPS",
+          "CM-RS232-485",
+          "EM-BIO8-EFCP"
+        ]
+      },
       "rows": [
         {
           "id": "InteliLite4-AMF8-001",
@@ -7499,6 +7584,17 @@
       "model": "InteliLite 4 AMF9",
       "manual": "InteliLite 4 AMF9 Global Guide 2.0.0",
       "sw": "2.0.0",
+      "khe": {
+        "so": 1,
+        "trang": "365, 653",
+        "mo_dun": [
+          "CM3-Ethernet",
+          "CM2-4G-GPS",
+          "CM-RS232-485",
+          "EM-BIO8-EFCP"
+        ],
+        "ghi_chu": "EM-BIO8-EFCP đo dòng chạm đất chỉ ở khe A (trang 662)"
+      },
       "rows": [
         {
           "id": "InteliLite4-AMF9-001",
@@ -8580,6 +8676,44 @@
       "model": "InteliLite 4 MRS16",
       "manual": "InteliLite 4 MRS16 Global Guide 2.0.0",
       "sw": "2.0.0",
+      "khe": {
+        "so": 2,
+        "trang": "476, 803",
+        "mo_dun": [
+          "CM3-Ethernet",
+          "CM2-4G-GPS",
+          "CM-RS232-485",
+          "EM-BIO8-EFCP"
+        ],
+        "cung_luc": [
+          [
+            "CM3-Ethernet",
+            "CM2-4G-GPS"
+          ],
+          [
+            "CM3-Ethernet",
+            "CM-RS232-485"
+          ],
+          [
+            "CM3-Ethernet",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM2-4G-GPS",
+            "CM-RS232-485"
+          ],
+          [
+            "CM2-4G-GPS",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM-RS232-485",
+            "EM-BIO8-EFCP"
+          ]
+        ],
+        "trang_cung_luc": "803",
+        "ghi_chu": "EM-BIO8-EFCP đo dòng chạm đất chỉ ở khe A (trang 812)"
+      },
       "rows": [
         {
           "id": "InteliLite4-MRS16-001",
@@ -9623,6 +9757,63 @@
       "model": "InteliLite AMF25 (SW 1.9)",
       "manual": "InteliLite AMF25 Global Guide 1.9.0",
       "sw": "1.9.0",
+      "khe": {
+        "so": 2,
+        "trang": "350, 351, 731",
+        "mo_dun": [
+          "CM-Ethernet",
+          "CM-4G-GPS",
+          "CM-GPRS",
+          "CM-RS232-485",
+          "EM-BIO8-EFCP"
+        ],
+        "cung_luc": [
+          [
+            "CM-Ethernet",
+            "CM-4G-GPS"
+          ],
+          [
+            "CM-Ethernet",
+            "CM-GPRS"
+          ],
+          [
+            "CM-Ethernet",
+            "CM-RS232-485"
+          ],
+          [
+            "CM-Ethernet",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM-4G-GPS",
+            "CM-RS232-485"
+          ],
+          [
+            "CM-4G-GPS",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM-GPRS",
+            "CM-RS232-485"
+          ],
+          [
+            "CM-GPRS",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM-RS232-485",
+            "EM-BIO8-EFCP"
+          ]
+        ],
+        "khong_cung": [
+          [
+            "CM-4G-GPS",
+            "CM-GPRS"
+          ]
+        ],
+        "trang_cung_luc": "731",
+        "ghi_chu": "EM-BIO8-EFCP đo dòng chạm đất chỉ ở khe A (trang 743)"
+      },
       "rows": [
         {
           "id": "InteliLite-AMF25-001",
@@ -10482,6 +10673,17 @@
       "model": "InteliLite AMF20 (SW 1.9)",
       "manual": "InteliLite AMF20 Global Guide 1.9.0",
       "sw": "1.9.0",
+      "khe": {
+        "so": 1,
+        "trang": "268, 557",
+        "mo_dun": [
+          "CM-Ethernet",
+          "CM-4G-GPS",
+          "CM-GPRS",
+          "CM-RS232-485",
+          "EM-BIO8-EFCP"
+        ]
+      },
       "rows": [
         {
           "id": "InteliLite-AMF20-001",
@@ -11226,6 +11428,63 @@
       "model": "InteliGen 200",
       "manual": "InteliGen 200 Global Guide 1.5.0",
       "sw": "1.5.0",
+      "khe": {
+        "so": 2,
+        "trang": "452, 453, 862",
+        "mo_dun": [
+          "CM-Ethernet",
+          "CM-4G-GPS",
+          "CM-GPRS",
+          "CM-RS232-485",
+          "EM-BIO8-EFCP"
+        ],
+        "cung_luc": [
+          [
+            "CM-Ethernet",
+            "CM-4G-GPS"
+          ],
+          [
+            "CM-Ethernet",
+            "CM-GPRS"
+          ],
+          [
+            "CM-Ethernet",
+            "CM-RS232-485"
+          ],
+          [
+            "CM-Ethernet",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM-4G-GPS",
+            "CM-RS232-485"
+          ],
+          [
+            "CM-4G-GPS",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM-GPRS",
+            "CM-RS232-485"
+          ],
+          [
+            "CM-GPRS",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM-RS232-485",
+            "EM-BIO8-EFCP"
+          ]
+        ],
+        "khong_cung": [
+          [
+            "CM-4G-GPS",
+            "CM-GPRS"
+          ]
+        ],
+        "trang_cung_luc": "863",
+        "ghi_chu": "EM-BIO8-EFCP đo dòng chạm đất chỉ ở khe A (trang 875)"
+      },
       "rows": [
         {
           "id": "InteliGen200-001",
@@ -12240,6 +12499,44 @@
       "model": "InteliGen4 200",
       "manual": "InteliGen4 200 Global Guide 2.2.0",
       "sw": "2.2.0",
+      "khe": {
+        "so": 2,
+        "trang": "493, 830",
+        "mo_dun": [
+          "CM3-Ethernet",
+          "CM2-4G-GPS",
+          "CM-RS232-485",
+          "EM-BIO8-EFCP"
+        ],
+        "cung_luc": [
+          [
+            "CM3-Ethernet",
+            "CM2-4G-GPS"
+          ],
+          [
+            "CM3-Ethernet",
+            "CM-RS232-485"
+          ],
+          [
+            "CM3-Ethernet",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM2-4G-GPS",
+            "CM-RS232-485"
+          ],
+          [
+            "CM2-4G-GPS",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM-RS232-485",
+            "EM-BIO8-EFCP"
+          ]
+        ],
+        "trang_cung_luc": "830",
+        "ghi_chu": "EM-BIO8-EFCP đo dòng chạm đất chỉ ở khe A (trang 840)"
+      },
       "rows": [
         {
           "id": "InteliGen4-200-001",
@@ -13552,6 +13849,47 @@
       "model": "InteliGen 500",
       "manual": "InteliGen 500 Global Guide 1.6.0",
       "sw": "1.6.0",
+      "khe": {
+        "so": 2,
+        "trang": "500, 501, 944",
+        "mo_dun": [
+          "CM-Ethernet",
+          "CM-4G-GPS",
+          "CM-GPRS",
+          "CM-RS232-485",
+          "EM-BIO8-EFCP"
+        ],
+        "cung_luc": [
+          [
+            "CM-4G-GPS",
+            "CM-RS232-485"
+          ],
+          [
+            "CM-4G-GPS",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM-GPRS",
+            "CM-RS232-485"
+          ],
+          [
+            "CM-GPRS",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM-RS232-485",
+            "EM-BIO8-EFCP"
+          ]
+        ],
+        "khong_cung": [
+          [
+            "CM-4G-GPS",
+            "CM-GPRS"
+          ]
+        ],
+        "trang_cung_luc": "944",
+        "ghi_chu": "EM-BIO8-EFCP đo dòng chạm đất chỉ ở khe A (trang 956); CM-Ethernet có trong danh sách mô-đun nhưng không có trong bảng cặp"
+      },
       "rows": [
         {
           "id": "InteliGen500-001",
@@ -14749,6 +15087,44 @@
       "model": "InteliGen 500 G2",
       "manual": "InteliGen 500 G2 Global Guide 2.5.0",
       "sw": "2.5.0",
+      "khe": {
+        "so": 2,
+        "trang": "637, 1276",
+        "mo_dun": [
+          "CM3-Ethernet",
+          "CM2-4G-GPS",
+          "CM-RS232-485",
+          "EM-BIO8-EFCP"
+        ],
+        "cung_luc": [
+          [
+            "CM3-Ethernet",
+            "CM2-4G-GPS"
+          ],
+          [
+            "CM3-Ethernet",
+            "CM-RS232-485"
+          ],
+          [
+            "CM3-Ethernet",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM2-4G-GPS",
+            "CM-RS232-485"
+          ],
+          [
+            "CM2-4G-GPS",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM-RS232-485",
+            "EM-BIO8-EFCP"
+          ]
+        ],
+        "trang_cung_luc": "1276",
+        "ghi_chu": "EM-BIO8-EFCP đo dòng chạm đất chỉ ở khe A (trang 1285)"
+      },
       "rows": [
         {
           "id": "InteliGen500-G2-001",
@@ -16178,6 +16554,44 @@
       "model": "InteliGen 1000",
       "manual": "InteliGen 1000 Global Guide 4.1.0",
       "sw": "4.1.0",
+      "khe": {
+        "so": 2,
+        "trang": "831, 832, 1327",
+        "mo_dun": [
+          "CM-EICC",
+          "CM2-4G-GPS",
+          "CM-RS232-485",
+          "EM-BIO8-EFCP"
+        ],
+        "cung_luc": [
+          [
+            "CM-EICC",
+            "CM-4G-GPS"
+          ],
+          [
+            "CM-EICC",
+            "CM-RS232-485"
+          ],
+          [
+            "CM-EICC",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM-4G-GPS",
+            "CM-RS232-485"
+          ],
+          [
+            "CM-4G-GPS",
+            "EM-BIO8-EFCP"
+          ],
+          [
+            "CM-RS232-485",
+            "EM-BIO8-EFCP"
+          ]
+        ],
+        "trang_cung_luc": "1327",
+        "ghi_chu": "Danh sách ghi CM2-4G-GPS, bảng cặp ghi CM-4G-GPS; phần cứng từ 01.01 trở lên mới cắm được mô-đun; CM-RS232-485 chỉ dùng phần RS485"
+      },
       "rows": [
         {
           "id": "InteliGen1000-001",
