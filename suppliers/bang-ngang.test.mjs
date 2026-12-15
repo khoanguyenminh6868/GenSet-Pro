@@ -119,3 +119,13 @@ test("dữ liệu thật cn/: mọi số của hàng nguồn nằm đúng cột 
   const w = read("weichai-power"), wt = w.specTables.find((x) => x.n === 1003);
   assert.deepEqual(pick(C.makerAcrossFacts(w, wt), "WP7D240E310", "engPower"), ["prime 218/1500", "standby 240/1500"]);
 });
+
+test("(C) Deutz FL 912 (deutz-ag n1001): mỗi model hai ô hệ mét | hệ Anh, PRP theo tốc độ của mục; COP / LTP không là prime / standby", () => {
+  const s = JSON.parse(fs.readFileSync(new URL("./cn/deutz-ag.json", import.meta.url), "utf8")), t = s.specTables.find((x) => x.n === 1001);
+  const got = (m, tt = t) => C.makerAcrossFacts(s, tt).filter((x) => x.model === m).map((x) => `${x.key}=${x.value}${x.rpm ? `@${x.rpm}` : ""}`);
+  assert.deepEqual(got("F3L 912"), ["cyl=3", "bore=102 x 132", "disp=3.2", "engPower=27.5@1500", "engPower=32.0@1800"]);
+  assert.deepEqual(got("F4L 912"), ["cyl=4", "bore=102 x 132", "disp=4.3", "engPower=37.0@1500", "engPower=43.5@1800"]);
+  assert.deepEqual(got("F6L 912"), ["cyl=6", "bore=102 x 132", "disp=6.5", "engPower=55.0@1500", "engPower=65.5@1800"]);
+  // Thiếu một ô thì cả hàng bỏ, không đoán cột.
+  assert.equal(got("F6L 912", { ...t, rows: t.rows.map((l) => l.replace(" |73.8", "")) }).includes("engPower=55.0@1500"), false);
+});
