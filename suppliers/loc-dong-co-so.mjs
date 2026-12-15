@@ -82,9 +82,11 @@ function powGroup(c) {
   }
   return out;
 }
-// Khí thải của tờ hãng {scale, level} → mã ô lọc (bảng tường minh viết riêng): thang null → "?".
+// Khí thải của tờ hãng {scale, level, word?} → mã ô lọc (bảng tường minh viết riêng): thang null → chữ nguồn giữ ở `word` ("Tier" →
+// "?tier", "Stage" → "?stage", loc-dong-co-tiep C2), không có chữ → "?".
 const EMIS_SC = new Set(["EPA Tier", "EU Stage", "CN", "Euro", "IMO"]);
-const emisSheet = (x) => (!x || typeof x !== "object" ? "khac" : (x.scale == null || EMIS_SC.has(x.scale)) && /^[1-6](A|B|F|i)?$/.test(String(x.level ?? "")) ? `${x.scale ?? "?"}|${x.level}` : "khac");
+const noScale = (x) => (x.word === "Tier" ? "?tier" : x.word === "Stage" ? "?stage" : "?");
+const emisSheet = (x) => (!x || typeof x !== "object" ? "khac" : (x.scale == null || EMIS_SC.has(x.scale)) && /^[1-6](A|B|F|i)?$/.test(String(x.level ?? "")) ? `${x.scale ?? noScale(x)}|${x.level}` : "khac");
 const speeds = (s) => [...nf(s).replace(/\d+\s*hz/gi, " ").replace(/\(.*?\)/g, " ").matchAll(/(?<![\d.,])\d{3,4}(?![\d.,])/g)].map((m) => Number(m[0])).filter((n) => n >= 300 && n <= 6000);
 // `any`: luật cũ (bản đầu #1668: mọi giá trị) để đếm model đổi kết quả; mặc định luật giá trị chính (điều phối 14/12/2026): xi lanh,
 // tỉ số nén chỉ giá trị in đậm = values[0] + giá trị ngang số NCC (đường cũ), std.top (bản chuẩn); bố trí nhiều NCC nhất cả hai đường.
@@ -310,5 +312,7 @@ if (std.size) {
 const anyChanged = old.filter((k, i) => ["cyl", "lay", "compr"].some((f) => !same(k[f], mine0[i][f]))).length;
 console.log(`đổi do luật giá trị chính, ít nhất một trong ba ô: ${anyChanged} model`);
 if (opt("--json")) fs.writeFileSync(opt("--json"), JSON.stringify({ engines: built.engines.length, std: std.size, viaStd, table, bad, changed, anyChanged }, null, 1));
+// --keys <tệp>: khoá lọc của trang từng động cơ (mỗi dòng: khoá, model, hãng, JSON khoá) để so trước ↔ sau giữa hai lượt chạy.
+if (opt("--keys")) fs.writeFileSync(opt("--keys"), built.engines.map((e, i) => [e.key, e.model, e.make || "", JSON.stringify(Object.fromEntries(Object.entries(page[i]).sort(([a], [b]) => (a < b ? -1 : 1)).map(([f, x]) => [f, [...x].map(String).sort()])))].join("\t")).join("\n") + "\n");
 console.log(bad.length ? `LỆCH ${bad.length}:\n` + bad.map((b) => JSON.stringify(b)).join("\n") : "0 lệch");
 process.exit(bad.length ? 1 : 0);

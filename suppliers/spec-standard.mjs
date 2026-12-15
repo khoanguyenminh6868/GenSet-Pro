@@ -261,8 +261,15 @@ const condOf = (n) => { const c = Object.fromEntries(Object.entries(n?.cond || {
 // Emission levels as spec-norm reads them ([{ scale, level, text }]): kept as structure, never turned into text (String()
 // of an object gave "[object Object]" for every emission value). The scale stays null when the source names none (no
 // guess); `text` is the source's spelling, left to `raw`, so "Tier 2" and "T2" of one scale are one value. Sorted, no repeats.
+// Thang null (loc-dong-co-tiep C2, Khoa duyệt 15/12/2026): giữ CHỮ nguồn ghi, không gán thang — `word: "Tier"` khi chữ là "Tier" / "T3",
+// `word: "Stage"` khi chữ là "Stage" (cùng luật emisOf của web/loc-dong-co.js), để ô lọc ra "Tier … / Stage … (không rõ thang)" như
+// đường NCC. Chữ khác (mức trơn "II") thì không có `word`.
+const levelWord = (t) => (/tier|^t\s*\d/i.test(String(t ?? "")) ? "Tier" : /stage/i.test(String(t ?? "")) ? "Stage" : null);
 export function levelsOf(e) {
-  const list = (Array.isArray(e) ? e : [e]).filter((x) => x && typeof x === "object").map((x) => ({ scale: x.scale ?? null, level: x.level ?? null }));
+  const list = (Array.isArray(e) ? e : [e]).filter((x) => x && typeof x === "object").map((x) => {
+    const o = { scale: x.scale ?? null, level: x.level ?? null }, w = o.scale == null ? (x.word === "Tier" || x.word === "Stage" ? x.word : levelWord(x.text)) : null;
+    return w ? { ...o, word: w } : o;
+  });
   const seen = new Map(list.map((x) => [stable(x), x]));
   return [...seen.keys()].sort(cmp).map((k) => seen.get(k));
 }

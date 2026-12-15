@@ -67,7 +67,7 @@ export function makersQueryOf(q) {
 // `makerKeys`: khoá danh mục của các trường có số của hãng (màn biết tờ hãng ghi một nhóm đường cũ mà màn chưa hiện số).
 // `sheet` (man-dong-co-3, Khoa 14/12/2026): CHỈ mục có cờ `maker` của các trường mà ô lọc tab Động cơ đọc theo chữ (đường cũ: điều
 // tốc, làm mát, khởi động, nạp khí), giữ value / unit / ids — ô lọc dùng số của TỜ HÃNG như chi tiết in (dòng "tờ của hãng có ghi").
-// Khí thải (loc-dong-co-cs, Khoa 15/12/2026): value = [{ scale, level }], trang đổi sang mã ô lọc bằng bảng tường minh (emisStdIds).
+// Khí thải (loc-dong-co-cs, Khoa 15/12/2026): value = [{ scale, level, word? }] (word "Tier" / "Stage" khi thang null), trang đổi sang mã ô lọc bằng bảng tường minh (emisStdIds).
 // Chỉ có khi doc có mục như vậy.
 export const MAKER_SHEET = ["governor", "cooling", "starting", "aspiration", "emission"];
 const strs = (a) => (Array.isArray(a) ? a.filter((m) => typeof m === "string") : []);
