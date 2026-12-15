@@ -39,7 +39,8 @@ test.describe("Perkins 1103A-33TG1 (dữ liệu thật)", () => {
     await open(page, "1103A-33TG1", "1103A33TG1");
     const pow = dd(page, "Công suất động cơ");
     await expect(pow.locator(".mkval b")).toHaveText(["41 kWm", "46 kWm", "49 kWm", "54 kWm"]);
-    for (const c of ["liên tục (prime), 50 Hz", "dự phòng (standby), 50 Hz", "liên tục (prime), 60 Hz", "dự phòng (standby), 60 Hz"]) await expect(pow.locator(".mkval")).toContainText([c]);
+    // Điều kiện một dòng dưới số, các phần nối " · " (tach-dieu-kien, Khoa 15/12/2026 C1).
+    for (const c of ["liên tục (prime) · 50 Hz", "dự phòng (standby) · 50 Hz", "liên tục (prime) · 60 Hz", "dự phòng (standby) · 60 Hz"]) await expect(pow.locator(".mkval .mkconds > div")).toContainText([c]);
     await expect(dd(page, "Tốc độ quay").locator(".mkval b")).toHaveText(["1500 rpm", "1800 rpm"]);
     const cool = dd(page, "Nước làm mát");
     // so-hang-tiep D: spec-norm đọc "10.2 litres" ra 10.2 L, màn in "10,2 L".

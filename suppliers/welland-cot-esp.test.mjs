@@ -31,7 +31,8 @@ test("dòng thật của sources/welland-power/101.md: standby 19 kVA, 1 pha, 50
 
 test("mọi bản ghi welland-power trong cn/: kVA = ô ESP, pha = ô Phases, tần số = ô Freq của chính dòng", () => {
   const recs = C.fromSupplier(J("./cn/welland-power.json"));
-  assert.equal(recs.length, 594);
+  // 596 = 594 + 2 (web-dot-6-bo-cuc, 14/12/2026): n104 lấy bản cào 13/12/2026, thêm dòng 53WC1675B01 (KTA50GS8 / LSA50.2L8, 1650 kVA).
+  assert.equal(recs.length, 596);
   for (const r of recs) {
     const c = C.cellsOf(r.line);
     assert.deepEqual(r.power, { standby: { kVA: Number(c[1]) } }, r.line);
