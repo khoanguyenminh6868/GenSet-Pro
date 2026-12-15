@@ -5,4 +5,4 @@
 - 27 chữ không chấm vì cáp: 20 nay chấm, 7 vẫn không chấm (IB2500061368_0 còn sót). Top 30: 0 lượt đổi (giống từng byte).
 - CI xanh 4d67eddd (suppliers 49528191990, server 49528191807); ee049dce xanh: suppliers 49534799861, server 49534800048.
 - Báo cáo: nghiem-thu/dien-ap-ngu-canh.md + .tsv. Câu hỏi: cau-hoi/dien-ap-ngu-canh.md (C1–C3, không chặn).
-- Không việc bị chặn.
+- Tin báo xong gửi về điều phối bị từ chối (elevated_session_untrusted_device), không lách: điều phối đọc tệp này. Không việc khác bị chặn.
