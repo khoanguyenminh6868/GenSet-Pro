@@ -147,3 +147,26 @@ test("checkNewConfigs: tên gói vào hintsOf (gói tàu chỉ ghi ở tên gói
   assert.match(m, /doc\("configreq", key\)[^;]*bidName/, "mergeFindIntoConfig không được truyền tên gói thì đọc configreq");
   assert.doesNotMatch(src.replace(/async function mergeFindIntoConfig\(/, ""), /mergeFindIntoConfig\(key, records, \{(?![^}]*bidName)[^}]*\}\)/, "mọi lời gọi mergeFindIntoConfig truyền tên gói");
 });
+
+// C7 (may-tau-tiep, điều phối 16/12/2026): weichai-hm n301 / n312 / n316 đọc cột "Rating" (PRP → prime, COP giữ rated) và
+// "Frequency (Hz)" (50 / 60) theo tiêu đề nguyên văn. Đối chiếu từng dòng với ô của bảng lưu, đọc riêng ở đây.
+test("weichai-hm n301 / n312 / n316: mức công suất theo cột Rating, tần số theo cột Frequency (Hz)", () => {
+  const S = load("weichai-heavy-machinery"), recs = C.fromSupplier(S, []);
+  const cellsOf = (l) => l.trim().replace(/^\|/, "").split("|").map((c) => c.trim());
+  let n = 0, prime = 0;
+  for (const t of S.specTables.filter((x) => [301, 312, 316].includes(x.n))) {
+    const h = cellsOf(t.header[0]), ri = h.indexOf("Rating"), fi = h.indexOf("Frequency (Hz)"), pi = h.indexOf("Genset power(kW)");
+    assert.ok(ri > 0 && fi > 0 && pi > 0, `n${t.n}: tiêu đề đổi`);
+    t.rows.forEach((row, i) => {
+      const c = cellsOf(row), o = recs.find((x) => x.n === t.n && x.row === i);
+      assert.ok(o, `n${t.n} dòng ${i}: thiếu bản ghi`);
+      const lvl = c[ri] === "PRP" ? "prime" : c[ri] === "COP" ? "rated" : null;
+      assert.ok(lvl, `n${t.n} dòng ${i}: ô Rating "${c[ri]}"`);
+      assert.deepEqual(o.power, { [lvl]: { kW: Number(c[pi]) } }, `n${t.n} dòng ${i}`);
+      assert.equal(o.freq, Number(c[fi]), `n${t.n} dòng ${i}: tần số`);
+      n++; if (lvl === "prime") prime++;
+    });
+  }
+  assert.equal(n, 222);
+  assert.equal(prime, 89);
+});
