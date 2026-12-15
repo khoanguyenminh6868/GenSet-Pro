@@ -150,6 +150,54 @@ test("cáp Uo/U '0,6/1 kV', dải 'a kV–b kV' trung thế: không là điện 
   assert.equal(hintsOf("Chương V. Yêu cầu kỹ thuật\nMáy phát điện 250 kVA\nCáp CXV 4x95\n▪ Điện áp định mức: 0,6/1kV").volt, undefined);
 });
 
+// dien-ap-ngu-canh (Khoa duyệt 15/12/2026, cau-hoi/tau-va-dien-ap-cap.md C2; quét mọi chữ HSMT ở nghiem-thu/dien-ap-ngu-canh.md nhánh
+// dieu-phoi). Chữ dựng lại theo dạng của các gói thật (không chép chữ HSMT).
+test("khối ngữ cảnh: dòng dưới đề mục thiết bị khác bị bỏ, điện áp tổ máy chấm được", () => {
+  const gen = "Máy phát điện 200 KVA ngoài trời\n- Số pha: 3 pha\n- Điện áp/ Tần số: 400V/ 50Hz";
+  // Cáp dưới đề mục cáp / dòng đặc trưng cáp (IB2300089150_0, IB2200070865_0): hết xung đột 1.000 V.
+  assert.deepEqual(voltNeedOf(`${gen}\nCáp điện hạ thế\n1 Quy cách 3x16mm2 + 1x10mm2\n2 Điện áp danh định 0,6/1kV`, 3)?.volts, [400]);
+  assert.deepEqual(voltNeedOf(`${gen}\nKết cấu: Vặn xoắn từ sợi đồng\nMặt cắt danh định: Từ 1,5 mm2 đến 1000 mm2\nĐiện áp danh định: Từ 0,6/1kV đến 18/30 kV`, 3)?.volts, [400]);
+  // Tụ bù / ATS / cầu dao dưới đề mục của chúng (IB2200070865_0 "3P-440V", IB2600173566_0 "400V-690V", IB2400389666_0).
+  assert.deepEqual(voltNeedOf(`${gen}\nTủ tự bù 500 kVAR\nĐiện áp định mức: 3P-440V\nCáp điện hạ thế\nCấp điện áp U0/U: 0,6/1 kV.`, 3)?.volts, [400]);
+  assert.deepEqual(voltNeedOf(`${gen}\nB Thông số tủ chuyển nguồn ATS\n1 Điện áp ≥ 480V\nCáp CXV\n5 Tiết diện lõi 3x240+1x150mm2\n6 Điện áp danh định 0,6/1kV`, 3)?.volts, [400]);
+  assert.deepEqual(voltNeedOf(`${gen}\nII Cầu dao đảo 400A\n- Số cực: 4\n- Điện áp hoạt động định mức: 400V-690V`, 3)?.volts, [400]);
+  // Đề mục tổ máy / đầu phát dạng bảng (IB2500061368_0 kiểu "II. | Thông số kỹ thuật đầu phát điện").
+  assert.deepEqual(voltNeedOf("II. | Thông số kỹ thuật đầu phát điện\n1 Điện áp danh định (dây/pha) 380V/220V hoặc 400V/230V\nVI Tủ chuyển đổi nguồn tự động\n2 | Điện áp 480V\nCáp đồng CXV 3x240+1x150mm2\n- Cấp điện áp: 0,6/1kV", 3)?.volts, [380, 400]);
+  // Nhãn của chính dòng (bidhist "Tủ ATS 750kVA: …", "MPĐ 750kVA: …").
+  assert.deepEqual(voltNeedOf("MPĐ 750kVA: Điện áp, tần số, số pha: 230V/400V/3P/50Hz\nTủ ATS 750kVA: Thiết bị chuyển mạch - điện áp làm việc: Điện áp làm việc lớn nhất 690VAC\nTủ ATS 750kVA: Cáp: Điện áp danh định 0,6/1kV", 3)?.volts, [400]);
+  // Dòng "1 |250kVA có vỏ chống ồn, điện áp 230/400V": của tổ máy dù đề mục phía trên là "Máy cắt …".
+  assert.deepEqual(voltNeedOf("Máy cắt bảo vệ đầu cực\nĐiện áp 480VAC\n1 |250kVA có vỏ chống ồn, điện áp 230/400V\nCáp CXV 4x95mm2\nCấp điện áp 0,6/1kV", 3)?.volts, [400]);
+  // Ue / Uimp của thiết bị đóng cắt, "hiển thị / đo đếm" của đồng hồ: như dòng ở khối thiết bị khác.
+  assert.deepEqual(voltNeedOf(`${gen}\n+ Điện áp hoạt động Ue: ≥ 690V;\n- Đo đếm, hiển thị điện áp máy phát 1 pha, 3 pha (0-600V).`, 3)?.volts, [400]);
+});
+
+test("khối ngữ cảnh: không rõ khối / khối tổ máy yếu → giữ không chấm, không gỡ xung đột", () => {
+  // Không đề mục: như #1765 (cáp vẫn tính xung đột).
+  assert.equal(voltNeedOf("Điện áp: 230/400 V\nĐiện áp danh định: 0.6/1kV", 3), null);
+  // Dòng chỉ NHẮC máy phát (bảng ATS "Kèm theo máy phát điện 100kVA", IB2600341462_4): không là căn cứ để gỡ xung đột với cáp.
+  assert.equal(voltNeedOf("1 Chủng loại ATS 3 pha\n≥ 200A (Kèm theo máy phát điện 100kVA)\n5 Điện áp AC 400VAC hoặc rộng hơn\nCáp CXV 1 lõi\ntính tiết diện 16mm2\n- Điện áp danh nghĩa: Tối thiểu 0,6/1kV", 3), null);
+  assert.equal(voltNeedOf("Thử nghiệm vận hành máy phát điện dưới điều kiện tải thay đổi.\n1 Điện áp làm việc: 220/380V ~ 240/415V AC\nCáp Cu/PVC 2 lớp\nđiện áp: 0.6/1 kV.", 3), null);
+  // Không dòng tổ máy: bỏ dòng thiết bị khác không được để lộ dòng không rõ khối (IB2300088957_0: danh mục tiêu chuẩn "1000V; IEC…").
+  assert.equal(voltNeedOf("1000V; IEC 60265 Tủ cao thế với điện áp trên 1kV\nTrạm biến áp 22/0,4kV\n- Cấp điện áp: 0.4kV.", 3), null);
+  // Không dòng tổ máy nhưng chữ đang có mức: chỉ được bớt mức của thiết bị khác (IB2200040782_0).
+  assert.deepEqual(voltNeedOf("- Điện áp: 3 pha 220/380V\nVC-CXV - Màu sắc: Đen.\n14 200A - Điện áp định mức: 415V.", 3)?.volts, [380]);
+  // Mọi dòng điện áp ở khối thiết bị khác: không chấm (IB2300146729_0 MBA, IB2300218430_0 ATS, IB2500055933_0 cáp 480 V).
+  assert.equal(voltNeedOf("I Máy biến áp công suất 560kVA\n6. Điện áp cuộn hạ thế 0.4 kV", 3), null);
+  assert.equal(voltNeedOf("Tủ chuyển nguồn tự động ATS công suất ≥ 400A\n- Điện áp: 230/400VAC", 3), null);
+  assert.equal(voltNeedOf("PT đo lường tổ máy GT11\n+ Voltage: 24,0/50,0/3,0/125kV, 50Hz", 3), null);
+});
+
+test("khối ngữ cảnh: đề mục không bắt nhầm", () => {
+  // "96 x 100 mm" (hành trình pít-tông) không là tiết diện cáp (chỉ "mm2 / mm²").
+  assert.deepEqual(voltNeedOf("Máy phát điện 1 pha\n- Đường kính x hành trình pít-tông: 96 x 100 mm\n- Điện áp: 1 pha. 230V/50Hz", 1)?.volts, [230]);
+  // Dòng phụ kiện "Cáp nguồn đầu ra: Có, kèm dây cáp 2x6mm²" trong bảng tổ máy không mở khối cáp.
+  assert.deepEqual(voltNeedOf("Máy phát điện 5 kVA\nCáp nguồn đầu ra: Có, kèm dây cáp nguồn bằng đồng 2x6mm²\nĐiện áp định mức: 220V/230V\nCáp điện 2x6mm2\nĐiện áp danh định 0,6/1kV", 1)?.volts, [220, 230]);
+  // Bồn dầu là phụ kiện tổ máy: không là đề mục thiết bị khác.
+  assert.deepEqual(voltNeedOf("Máy phát 560kVA\n- Bồn chứa dầu nhiên liệu đế máy\n* Điện áp: 230/400V (220/380V), 3P/4W, 50Hz", 3)?.volts, [380, 400]);
+  // "Thông số kỹ thuật của máy phát điện …" là đề mục tổ máy (từ "của" sau "kỹ thuật" không làm tên máy thành tân ngữ).
+  assert.deepEqual(voltNeedOf("2.1.1.1 Máy biến áp:\n- Điện áp hạ thế: 0,4kV\nCác thông số kỹ thuật của máy phát điện dạng container:\nĐiện áp: 220-380V\nCáp CXV 4x95mm2\nCấp điện áp 0,6/1kV", 3)?.volts, [380]);
+});
+
 // candidates: hai NCC cùng động cơ / đầu phát, một ghi 380/220 V, một 127/220 V, một không ghi.
 const H = "| Model | Prime kVA | Prime kW | Engine | Alternator | Voltage |";
 const sup = (id, rows) => ({ id, country: "CN", confidence: "high", specTables: [{ n: 101, title: "Gensets", header: [H], rows }] });
