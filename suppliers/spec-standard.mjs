@@ -11,7 +11,7 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { sourceRatings, modelFacts, isEngineMakerOf, geoRows, engineDispVoters, rowsMapOf, titleModelKeys, RATED_KEY } from "./config-bot.mjs";
+import { sourceRatings, modelFacts, isEngineMakerOf, geoRows, engineDispVoters, rowsMapOf, titleModelKeys, RATED_KEY, ratingsFor } from "./config-bot.mjs";
 import { ONE_SOURCE_FILE, readOneSource, oneSourcePick } from "./one-source-rules.mjs";
 import { controllerFeatures, ctlFeatureFields } from "./controllers-features.mjs";
 import { manualIndex, manualFields } from "./ctl-manual.mjs";
@@ -261,8 +261,15 @@ const condOf = (n) => { const c = Object.fromEntries(Object.entries(n?.cond || {
 // Emission levels as spec-norm reads them ([{ scale, level, text }]): kept as structure, never turned into text (String()
 // of an object gave "[object Object]" for every emission value). The scale stays null when the source names none (no
 // guess); `text` is the source's spelling, left to `raw`, so "Tier 2" and "T2" of one scale are one value. Sorted, no repeats.
+// Thang null (loc-dong-co-tiep C2, Khoa duyệt 15/12/2026): giữ CHỮ nguồn ghi, không gán thang — `word: "Tier"` khi chữ là "Tier" / "T3",
+// `word: "Stage"` khi chữ là "Stage" (cùng luật emisOf của web/loc-dong-co.js), để ô lọc ra "Tier … / Stage … (không rõ thang)" như
+// đường NCC. Chữ khác (mức trơn "II") thì không có `word`.
+const levelWord = (t) => (/tier|^t\s*\d/i.test(String(t ?? "")) ? "Tier" : /stage/i.test(String(t ?? "")) ? "Stage" : null);
 export function levelsOf(e) {
-  const list = (Array.isArray(e) ? e : [e]).filter((x) => x && typeof x === "object").map((x) => ({ scale: x.scale ?? null, level: x.level ?? null }));
+  const list = (Array.isArray(e) ? e : [e]).filter((x) => x && typeof x === "object").map((x) => {
+    const o = { scale: x.scale ?? null, level: x.level ?? null }, w = o.scale == null ? (x.word === "Tier" || x.word === "Stage" ? x.word : levelWord(x.text)) : null;
+    return w ? { ...o, word: w } : o;
+  });
   const seen = new Map(list.map((x) => [stable(x), x]));
   return [...seen.keys()].sort(cmp).map((k) => seen.get(k));
 }
@@ -546,6 +553,7 @@ export function withEnc(u) {
   const specs = (u.specs || []).map((sp) => { const t = tag.find((x) => x.key === sp.key && x.label === sp.label && x.value === sp.value); return t ? { ...sp, build: t.build } : sp; });
   return { ...u, specs: [...specs, ...add.map(({ same, ...x }) => x)] };
 }
+const CAPACITY_TEXT = new Set(["coolant_capacity", "oil_capacity"]);
 function addSpecs(bag, part, u0, rows, audit, ctx, geo = undefined) {
   const u = withEnc(u0);
   const norm = SN.normalizeRecord(u, rows);
@@ -561,6 +569,9 @@ function addSpecs(bag, part, u0, rows, audit, ctx, geo = undefined) {
     if (hps) { n = hps; pre.push("hp-toc-do"); }
     let f = fieldFor(part, sp, n);
     if (!f) { if (byKey[part][sp.key]) audit?.({ part, ...ctx, u, sp, n, drop: "load-khac" }); continue; }
+    // so-hang-tiep D: dung tích nước làm mát / dầu mà spec-norm (capacity) không đọc ra một số lít → giữ NGUYÊN VĂN ô như trước khi có
+    // bộ đọc (valueOf không có n: chữ, missing "number-text"), không bỏ mục.
+    if (n && CAPACITY_TEXT.has(f.id) && !SN.hasValue(n)) n = null;
     const coolOnly = part === "engine" && f.id === "aspiration" && !n && CHARGE_COOL_ONLY.test(NFKC(sp.value));
     if (coolOnly) f = fieldOf.engine.charge_cooling;
     // The catalog key aircool holds charge-air AND piston cooling; the field charge_cooling is the charge air only. "Piston Cooling |
@@ -1322,13 +1333,16 @@ export function standardOf(suppliers, opts = {}) {
   const ctl = opts.ctlFeatures ?? controllerFeatures(list);
   // Kết luận đọc manual BĐK (ctl-manual.mjs, comap-manual-ket-luan): SAU datasheet, chỉ thêm vào chỗ datasheet chưa ghi, khoá đúng model.
   const manual = manualIndex(list);
+  // Tên NCC viết khác khoá của tờ ("LSA47.2M7/400KW", "DPC404F/TAL-A49-E", "ECO40-2L" ↔ "ECO40-2L/4"): cùng tờ như Gợi ý (ratingsFor).
+  const altOf = (map, e) => map.get(e.key) || ratingsFor(map, e.model);
   for (const [part, entries] of [["engine", built.engines], ["alternator", built.alternators], ["controller", built.controllers]]) {
     for (const e of entries) {
       const bag = new Bag({ withIds: true, excl: makerExcl(part) });
       brandFields(bag, e);
       // K2: dòng tự mâu thuẫn hình học của động cơ (geoRows / useGeo của config-bot, CHÍNH hàm Gợi ý dùng); chỉ khi có cả hai loại.
       const geo = part === "engine" ? geoRows(e.uses, rowsMap()) : null, geoBoth = geo && geo.bad && geo.good ? geo : null;
-      for (const u of e.uses) if (u.specs?.length || u.encSpecs?.length) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key }, geoBoth ? geoBoth.of(null, u) : undefined);
+      // C7 web-dot-6 (catalog.js PART_CELLS_OWN): cells of the set's lines (or of the other part's) are the row's, not this model's.
+      for (const u0 of e.uses) { const u = u0.specs?.some((x) => x.rowOnly) ? { ...u0, specs: u0.specs.filter((x) => !x.rowOnly) } : u0; if (u.specs?.length || u.encSpecs?.length) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key }, geoBoth ? geoBoth.of(null, u) : undefined); }
       // Tờ của hãng động cơ (makerSheetUses): bảng "Datasheet:" không có trong e.uses.
       if (part === "engine") for (const u of makerSheetUses(factsOf().get(`engine:${e.key}`), byId, e.uses, e.key)) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key });
       // Số tờ hãng Gợi ý không đọc (so-hang-con-thieu): tốc độ / nước làm mát của tờ một model, công suất cơ của hãng. Bag riêng, mục mang `ext`.
@@ -1341,7 +1355,7 @@ export function standardOf(suppliers, opts = {}) {
         for (const u of makerSourceUses(srcIdx().get(e.key), e.uses, e.key, textOf)) addSpecs(xbag, part, u, [u.line], audit && ((x) => audit({ ...x, ext: true, sourceRow: u.sourceRow })), { key: e.key });
         for (const x of makerPowerItems(e, factsOf().get(`engine:${e.key}`), byId, rt.eng.get(e.key))) { xbag.add("power_kwm", x.r, x.src); audit?.({ part, key: e.key, fid: "power_kwm", value: x.r.value, unit: x.r.unit, cond: x.r.cond, raw: x.r.raw, src: x.src, line: x.line ?? null, cell: x.cell ?? null, label: x.label ?? null, ext: true }); }
       }
-      if (part === "alternator") addRatings(bag, rt.alt.get(e.key), rt.attr.get(e.key), rReport && { ...rReport, key: e.key }, textOf);
+      if (part === "alternator") addRatings(bag, altOf(rt.alt, e), altOf(rt.attr, e), rReport && { ...rReport, key: e.key }, textOf);
       let fields = bag.fields(xbag);
       if (part === "engine") moveEnginePower(fields);
       if (part === "engine") markCopies(fields, () => engineDispVoters(e, factsOf().get(`engine:${e.key}`) || [], byId, rowsMap()));
