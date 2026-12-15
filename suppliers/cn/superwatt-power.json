@@ -119,7 +119,7 @@
     {
       "n": 101,
       "url": "https://www.swtgenset.com/mtu-diesel-generator/57570727.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Gense t Model | Prime Power kW/kVA | Standby Power kW/kVA | Fuel Con. l/h | Engine Model | Dimension Size LxWxH (mm) | Weight kg"
@@ -129,7 +129,7 @@
     {
       "n": 102,
       "url": "https://www.swtgenset.com/cummins-diesel-generator/57570663.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Genset Model | Prime Power kW/kVA | Standby Power kW/kVA | Fuel Con. l/h | Engine Model | Dimension Size LxWxH (mm) | Weight kg"
@@ -205,6 +205,216 @@
         "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Engine Model | Dimension-Open LxWxH (mm) | Dimension-Silent LxWxH (mm)"
       ],
       "file": "sources/superwatt-power/138.md"
+    },
+    {
+      "n": 144,
+      "url": "https://www.swtgenset.com/perkins-high-voltage-generator/57571492.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standy Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "file": "sources/superwatt-power/144.md"
+    },
+    {
+      "n": 145,
+      "url": "https://www.swtgenset.com/container-generator/57572527.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standy Power (kW/kVA) | Diesel Engine Model | Open Type Size L x W x H (mm) | Silent Type Size L x W x H (mm) | Weight (kg)"
+      ],
+      "file": "sources/superwatt-power/145.md"
+    },
+    {
+      "n": 149,
+      "url": "https://www.swtgenset.com/silent-generator/57572501.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standy Power (kW/kVA) | Diesel Engine Model | Open Type Size L x W x H (mm) | Silent Type Size L x W x H (mm) | Weight (kg)"
+      ],
+      "file": "sources/superwatt-power/149.md"
+    },
+    {
+      "n": 155,
+      "url": "https://www.swtgenset.com/silent-generator/57572492.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Open Type Size L x W x H (mm) | Silent Type Size L x W x H (mm) | Weight (kg)"
+      ],
+      "file": "sources/superwatt-power/155.md"
+    },
+    {
+      "n": 158,
+      "url": "https://www.swtgenset.com/silent-generator/57571866.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Dimension -Ope n L x W x H (mm) | Dimension -Silent L x W x H (mm)"
+      ],
+      "file": "sources/superwatt-power/158.md"
+    },
+    {
+      "n": 159,
+      "url": "https://www.swtgenset.com/yuchai-high-voltage-generator/57571487.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "file": "sources/superwatt-power/159.md"
+    },
+    {
+      "n": 162,
+      "url": "https://www.swtgenset.com/mtu-high-voltage-generator/57571458.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "file": "sources/superwatt-power/162.md"
+    },
+    {
+      "n": 166,
+      "url": "https://www.swtgenset.com/perkins-diesel-generator/57570624.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Ge nset Mod el | Prime Power kW/kVA | Standby Power kW/kVA | Fuel Con. l/h | Engine Model | Dimension Size LxWxH (mm) | Weight kg"
+      ],
+      "file": "sources/superwatt-power/166.md"
+    },
+    {
+      "n": 174,
+      "url": "https://www.swtgenset.com/cummins-high-voltage-generator/57571473.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "file": "sources/superwatt-power/174.md"
+    },
+    {
+      "n": 187,
+      "url": "https://www.swtgenset.com/perkins-high-voltage-generator/57571501.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standy Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Siz e L x W x H (mm) | Weight (kg)"
+      ],
+      "file": "sources/superwatt-power/187.md"
+    },
+    {
+      "n": 198,
+      "url": "https://www.swtgenset.com/mtu-high-voltage-generator/57571463.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "file": "sources/superwatt-power/198.md"
+    },
+    {
+      "n": 199,
+      "url": "https://www.swtgenset.com/perkins-high-voltage-generator/57571500.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standy Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "file": "sources/superwatt-power/199.md"
+    },
+    {
+      "n": 202,
+      "url": "https://www.swtgenset.com/cummins-high-voltage-generator/57571483.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "file": "sources/superwatt-power/202.md"
+    },
+    {
+      "n": 211,
+      "url": "https://www.swtgenset.com/perkins-high-voltage-generator/57571498.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standy Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "file": "sources/superwatt-power/211.md"
+    },
+    {
+      "n": 212,
+      "url": "https://www.swtgenset.com/mtu-high-voltage-generator/57571462.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "file": "sources/superwatt-power/212.md"
+    },
+    {
+      "n": 218,
+      "url": "https://www.swtgenset.com/cummins-high-voltage-generator/57571481.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "file": "sources/superwatt-power/218.md"
+    },
+    {
+      "n": 220,
+      "url": "https://www.swtgenset.com/mtu-high-voltage-generator/57571464.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "file": "sources/superwatt-power/220.md"
+    },
+    {
+      "n": 223,
+      "url": "https://www.swtgenset.com/perkins-high-voltage-generator/57571499.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standy Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "file": "sources/superwatt-power/223.md"
+    },
+    {
+      "n": 227,
+      "url": "https://www.swtgenset.com/cummins-high-voltage-generator/57571480.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "file": "sources/superwatt-power/227.md"
+    },
+    {
+      "n": 228,
+      "url": "https://www.swtgenset.com/mtu-high-voltage-generator/57571461.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "file": "sources/superwatt-power/228.md"
+    },
+    {
+      "n": 242,
+      "url": "https://www.swtgenset.com/cummins-high-voltage-generator/57571482.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "file": "sources/superwatt-power/242.md"
     }
   ],
   "confidence": "medium",
@@ -396,6 +606,415 @@
         "| SK25 | 18/22.5 | 20/25 | V2003-T-BG | 1650x730x1170 | 1915x900x1235",
         "| SK33 | 24/30 | 26.4/33 | V3300-BG | 1910x730x1170 | 2215x1000x1550",
         "| SK40 | 28/35 | 32/40 | V3300-T-BG | 1910x730x1170 | 2215x1000x1550"
+      ]
+    },
+    {
+      "n": 144,
+      "title": "Perkins High Voltage Generator China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standy Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "rows": [
+        "| SP825HV11 | 600/750 | 660/825 | 4006-23TAG2A | 6.3/6/6/10/10.5/11kV | 4800X1450X2100 | 7500",
+        "| SP900HV11 | 640/800 | 720/900 | 4006-23TAG3A | 6.3/6/6/10/10.5/11kV | 4800X1540X2200 | 8000",
+        "| SP1100HV11 | 800/1000 | 880/1100 | 4008TAG2A | 6.3/6/6/10/10.5/11kV | 5200X1540X2200 | 9000",
+        "| SP1375HV11 | 1000/1250 | 1100/1375 | 4012-46TWG2A | 6.3/6/6/10/10.5/11kV | 5600X1870X2350 | 11000",
+        "| SP1650HV11 | 1200/1500 | 1320/1650 | 4012-46TAG2A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 11500",
+        "| SP1875HV11 | 1350/1688 | 1500/1875 | 4012-46TAG3A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 12500",
+        "| SP2200HV11 | 1600/2000 | 1760/2200 | 4016TAG2A | 6.3/6/6/10/10.5/11kV | 6800x2100x2700 | 15000",
+        "| SP2500HV11 | 1800/2250 | 2000/2500 | 4106-61TRG3 | 6.3/6/6/10/10.5/11kV | 7200x2300x3000 | 18000"
+      ]
+    },
+    {
+      "n": 145,
+      "title": "Perkins Contianer Type Generator China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standy Power (kW/kVA) | Diesel Engine Model | Open Type Size L x W x H (mm) | Silent Type Size L x W x H (mm) | Weight (kg)"
+      ],
+      "rows": [
+        "| SP250 | 180/225 | 200/250 | 1506A-E88TAG2 | 2800X1050X1500 | 3900x1150x2150 | 2500",
+        "| SP275 | 200/250 | 220/275 | 1506A-E88TAG3 | 2800X1050X1500 | 3900x1150x2150 | 2600",
+        "| SP330 | 240/300 | 264/330 | 1506A-E88TAG5 | 2800X1050X1500 | 3900x1150x2150 | 2800",
+        "| SP400 | 280/350 | 320/400 | 2206C-E13TAG2 | 3200X1200X1800 | 4500x1350x2280 | 4200",
+        "| SP450 | 320/400 | 360/450 | 2206C-E13TAG3 | 3200X1200X1800 | 4500x1350x2280 | 4350",
+        "| SP500 | 360/450 | 400/500 | 2506C-E15TAG1 | 3500X1300X1900 | 5200x1450x2280 | 4800",
+        "| SP550 | 400/500 | 440/550 | 2506C-E15TAG2 | 3500X1300X1900 | 5200x1450x2280 | 5400",
+        "| SP650 | 480/600 | 520/650 | 2806C-E18TAG1A | 3600X1450X2100 | 5200x1450x2280 | 5400",
+        "| SP700 | 520/650 | 560/700 | 2806A-E18TAG2 | 3700X1450X2100 | 5200x1450x2280 | 5400",
+        "| SP825 | 600/750 | 660/825 | 4006-23TAG2A | 3700X1450X2100 | 20FT Container | 5400",
+        "| SP900 | 640/800 | 720/900 | 4006-23TAG3A | 4300X1540X2200 | 20FT Container | 5600",
+        "| SP1100 | 800/1000 | 880/1100 | 4008TAG2A | 4300X1540X2200 | 20FT Container | 5600",
+        "| SP1375 | 1000/1250 | 1100/1375 | 4012-46TWG2A | 4800X1870X2350 | 40HQ Container | 7550",
+        "| SP1650 | 1200/1500 | 1320/1650 | 4012-46TAG2A | 5230X1870X2510 | 40HQ Container | 9185",
+        "| SP1875 | 1350/1688 | 1500/1875 | 4012-46TAG3A | 5230X1870X2510 | 40HQ Container | 10400",
+        "| SP2200 | 1600/2000 | 1760/2200 | 4016TAG2A | 5500x2100x2700 | 40HQ Container | 11200",
+        "| SP2500 | 1800/2250 | 2000/2500 | 4106-61TRG3 | 6020x2300x3000 | 40HQ Container | 15500"
+      ]
+    },
+    {
+      "n": 149,
+      "title": "Perkins Silent Generator 20kVA-200kVA China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standy Power (kW/kVA) | Diesel Engine Model | Open Type Size L x W x H (mm) | Silent Type Size L x W x H (mm) | Weight (kg)"
+      ],
+      "rows": [
+        "| SP23 | 16/20 | 18/22.5 | 404A-22G1 | 1600x830x1300 | 2150x900x1250 | 950",
+        "| SP30 | 22/27.5 | 24/30 | 404D-22TG | 1600x830x1300 | 2150x900x1250 | 950",
+        "| SP73 | 52/65 | 58/72.5 | 1104A-44TG1 | 2000x900x1400 | 2300x1030x1875 | 1200",
+        "| SP88 | 64/80 | 70/87.5 | 1104A-44TG2 | 2000x900x1400 | 2300x1030x1875 | 1250",
+        "| SP100 | 72/90 | 80/100 | 1104C-44TAG2 | 2200x900x1400 | 2900x1030x1955 | 1300",
+        "| SP110 | 80/100 | 88/110 | 1104C-44TAG2 | 2200x900x1400 | 2900x1030x1955 | 1400",
+        "| SP150 | 108/135 | 120/150 | 1106A-70TG1 | 2400X1000X1500 | 3400x1100x1955 | 1500",
+        "| SP165 | 120/150 | 132/165 | 1106A-70TAG2 | 2400X1000X1500 | 3400x1100x1955 | 1650",
+        "| SP200 | 144/180 | 160/200 | 1106A-70TAG3 | 2400X1000X1500 | 3400x1100x1955 | 1800",
+        "| SP220 | 160/200 | 176/220 | 1106A-70TAG4 | 2600X1000X1500 | 3400x1100x1955 | 2000"
+      ]
+    },
+    {
+      "n": 155,
+      "title": "Cummins Silent Generator 300kVA-2000kVA China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Open Type Size L x W x H (mm) | Silent Type Size L x W x H (mm) | Weight (kg)"
+      ],
+      "rows": [
+        "| SC313 | 228/285 | 250/312.5 | NTA855-G1A | 3000x1000x1530 | 4500x1300x2200 | 3100",
+        "| SC350 | 250/312.5 | 280/350 | NTA855-G1B | 3000x1000x1530 | 4500x1300x2200 | 3200",
+        "| SC388 | 280/350 | 310/387.5 | NTA855-G2A | 3150x1000x1530 | 4500x1300x2200 | 3400",
+        "| SC450 | 320/400 | 360/450 | NTAA855-G7A | 3300x1380x1550 | 4500x1300x2200 | 3700",
+        "| SC500 | 360/450 | 400/500 | KTA19-G3 | 3550x1250x1800 | 5100x1500x2400 | 4350",
+        "| SC550 | 400/500 | 440/550 | KTA19-G3A | 3600x1250x1800 | 5100x1500x2400 | 4500",
+        "| SC650 | 480/600 | 520/650 | KTA19-G8 | 3750x1250x1900 | 5100x1500x2400 | 5000",
+        "| SC688 | 500/625 | 550/687.5 | KTAA19-G6A | 3750x1250x1900 | 5100x1500x2400 | 5400",
+        "| SC800 | 580/725 | 640/800 | KTA38-GA | 4650x1630x2270 | 5600x2200x2550 | 6500",
+        "| SC825 | 600/750 | 660/825 | KTA38-G2 | 4650x1630x2270 | 5600x2200x2550 | 7000",
+        "| SC880 | 640/800 | 704/880 | KTA38-G2B | 4650x1630x2270 | 5600x2200x2550 | 7400",
+        "| SC1000 | 720/900 | 800/1000 | KTA38-G2A | 4650x1630x2270 | 5600x2200x2550 | 7650",
+        "| SC1100 | 800/1000 | 880/1100 | KTA38-G5 | 4800x1830x2300 | 20FT Container | 8650",
+        "| SC1250 | 900/1125 | 1000/1250 | KTA38-G9 | 4850x1830x2300 | 20FT Container | 9300",
+        "| SC1400 | 1000/1250 | 1120/1400 | KTA50-G3 | 5200x2000x2400 | 20FT Container | 10500",
+        "| SC1600 | 1142/1428 | 1280/1600 | KTA50-G8 | 5200x2000x2400 | 40HQ Container | 11000",
+        "| SC1650 | 1200/1650 | 1320/1650 | KAT50-GS8 | 5280x2000x2400 | 40HQContainer | 11500",
+        "| SC2250 | 1600/2000 | 1800/2250 | QSK60-G4 | 6090x2300x2600 | 40HQ Container | 16500"
+      ]
+    },
+    {
+      "n": 158,
+      "title": "Kubota Silent Diesel Generator -60Hz China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Dimension -Ope n L x W x H (mm) | Dimension -Silent L x W x H (mm)"
+      ],
+      "rows": [
+        "| SK13F2 | 9.6/12 | 10.6/13.2 | D1105-BG | 1460x730x1170 | 1715x900x1235",
+        "| SK17F2 | 12/15 | 13.2/16.5 | V1505-BG | 1550x730x1170 | 1915x900x1235",
+        "| SK20F2 | 14.5/18 | 16/20 | D1703-BG | 1560x730x1170 | 1915x900x1235",
+        "| SK23F2 | 16/20 | 18/22.5 | V2203-BG | 1650x730x1170 | 1915x900x1235",
+        "| SK28F2 | 20/25 | 22/27.5 | V2003-T-BG | 1650x730x1170 | 1915x900x1235",
+        "| SK41F2 | 30/37.5 | 33/41 | V3300-BG | 1910x730x1170 | 2215x1000x1550",
+        "| SK50F2 | 36/45 | 40/50 | V3300-T-BG | 1910x730x1170 | 2215x1000x1550"
+      ]
+    },
+    {
+      "n": 159,
+      "title": "High Volatge Yuchai Generator China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "rows": [
+        "| SY825HV11 | 600/750 | 660/825 | YC6C1020L-D20 | 6.3/6/6/10/10.5/11kV | 4500x1800x2600 | 9200",
+        "| SY880HV11 | 640/800 | 704/880 | YC6C1070L-D20 | 6.3/6/6/10/10.5/11kV | 4500x1800x2600 | 9300",
+        "| SY1000HV11 | 720/900 | 800/1000 | YC6C1220-D31 | 6.3/6/6/10/10.5/11kV | 4550x1800x2600 | 9400",
+        "| SY1100HV11 | 800/1000 | 880/1100 | YC6C1320-D31 | 6.3/6/6/10/10.5/11kV | 4550x1800x2600 | 9500",
+        "| SY1250HV11 | 900/1125 | 1000/1250 | YC6C1520-D31 | 6.3/6/6/10/10.5/11kV | 4600x1800x2600 | 9700",
+        "| SY1375HV11 | 1000/1250 | 1100/1375 | YC12VC1680-D31 | 6.3/6/6/10/10.5/11kV | 5680x2550x2800 | 12700",
+        "| SY1650HV11 | 1200/1500 | 1320/1650 | YC12VC2070-D31 | 6.3/6/6/10/10.5/11kV | 5680x2550x2800 | 12800",
+        "| SY1813HV11 | 1350/1687.5 | 1500/1875 | YC12VC2270-D31 | 6.3/6/6/10/10.5/11kV | 5680x2550x2800 | 13200",
+        "| SY2063HV11 | 1500/1875 | 1650/2062.5 | YC12VC2510-D31 | 6.3/6/6/10/10.5/11kV | 6000x2550x2850 | 14500",
+        "| SY2250HV11 | 1600/2000 | 1800/2250 | YC12VC2700-D31 | 6.3/6/6/10/10.5/11kV | 6000x2550x2850 | 15000",
+        "| SY2500HV11 | 1800/2250 | 2000/2500 | YC16VC3000-D31 | 6.3/6/6/10/10.5/11kV | 8000x2850x3350 | 23000",
+        "| SY2750HV11 | 2000/2500 | 2200/2750 | YC16VC3300-D31 | 6.3/6/6/10/10.5/11kV | 8000x2850x3350 | 23600",
+        "| SY3000HV11 | 2200/2750 | 2400/3000 | YC16VC3600-D31 | 6.3/6/6/10/10.5/11kV | 8000x2850x3350 | 23900"
+      ]
+    },
+    {
+      "n": 162,
+      "title": "MTU High Voltage Generator China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "rows": [
+        "| SM1100HV11 | 800/1000 | 880/1100 | 16V2000G65 | 6.3/6/6/10/10.5/11kV | 5200x1900x2280 | 8500",
+        "| SM1250HV11 | 900/1125 | 1000/1250 | 18V2000G65 | 6.3/6/6/10/10.5/11kV | 5200x1900x2280 | 9000",
+        "| SM1375HV11 | 1000/1250 | 1100/1375 | 18V2000G26F | 6.3/6/6/10/10.5/11kV | 5400x1900x2280 | 10500",
+        "| SM1500HV11 | 1080/1350 | 1200/1500 | 12V4000G23RF | 6.3/6/6/10/10.5/11kV | 6000x2000x2500 | 13000",
+        "| SM1650HV11 | 1240/1550 | 1320/1650 | 12V4000G23 | 6.3/6/6/10/10.5/11kV | 6000x2000x2500 | 14000",
+        "| SM2000HV11 | 1450/1812 | 1600/2000 | 12V4000G63 | 6.3/6/6/10/10.5/11kV | 6000x2000x2500 | 15000",
+        "| SM2250HV11 | 1640/2050 | 1800/2250 | 16V4000G23 | 6.3/6/6/10/10.5/11kV | 7300x2300x2800 | 17500",
+        "| SM2500HV11 | 1800/2250 | 2000/2500 | 16V4000G63 | 6.3/6/6/10/10.5/11kV | 7300x2300x2800 | 18000",
+        "| SM2750HV11 | 2000/2500 | 2200/2750 | 20V4000G23 | 6.3/6/6/10/10.5/11kV | 7800x2300x2900 | 19000",
+        "| SM3000HV11 | 2200/2750 | 2400/3000 | 20V4000G63 | 6.3/6/6/10/10.5/11kV | 7800x2300x2900 | 20000",
+        "| SM3250HV11 | 2400/3000 | 2600/3250 | 20V4000G63L | 6.3/6/6/10/10.5/11kV | 7800x2300x2900 | 22000"
+      ]
+    },
+    {
+      "n": 166,
+      "title": "Diesel Generator Powered by Perkins 20kVA-200kVA China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Ge nset Mod el | Prime Power kW/kVA | Standby Power kW/kVA | Fuel Con. l/h | Engine Model | Dimension Size LxWxH (mm) | Weight kg"
+      ],
+      "rows": [
+        "| SP23 | 16/20 | 18/22.5 | 5.3 | 404A-22G1 | 1600x830x1300 | 950",
+        "| SP30 | 22/27.5 | 24/30 | 6.7 | 404D-22TG | 1600x830x1300 | 950",
+        "| SP73 | 52/65 | 58/72.5 | 14.8 | 1104A-44TG1 | 2000x900x1400 | 1200",
+        "| SP88 | 64/80 | 70/87.5 | 18.4 | 1104A-44TG2 | 2000x900x1400 | 1250",
+        "| SP100 | 72/90 | 80/100 | 20.5 | 1104C-44TAG2 | 2200x900x1400 | 1300",
+        "| SP110 | 80/100 | 88/110 | 24 | 1104C-44TAG2 | 2200x900x1400 | 1400",
+        "| SP150 | 108/135 | 120/150 | 29.8 | 1106A-70TG1 | 2400x1000x1500 | 1500",
+        "| SP165 | 120/150 | 132/165 | 33.4 | 1106A-70TAG2 | 2400x1000x1500 | 1650",
+        "| SP200 | 144/180 | 160/200 | 41.5 | 1106A-70TAG3 | 2400x1000x1500 | 1800",
+        "| SP220 | 160/200 | 176/220 | 45.8 | 1106A-70TAG4 | 2600x1000x1500 | 2000"
+      ]
+    },
+    {
+      "n": 174,
+      "title": "High Volatge Cummins Generator China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "rows": [
+        "| SC800HV11 | 580/725 | 640/800 | KTA38-GA | 6.3/6/6/10/10.5/11kV | 520x1630x2270 | 8000",
+        "| SC825HV11 | 600/750 | 660/825 | KTA38-G2 | 6.3/6/6/10/10.5/11kV | 5200x1630x2270 | 9000",
+        "| SC880HV11 | 640/800 | 704/880 | KTA38-G2B | 6.3/6/6/10/10.5/11kV | 5200x1630x2270 | 9400",
+        "| SC1000HV11 | 720/900 | 800/1000 | KTA38-G2A | 6.3/6/6/10/10.5/11kV | 5200x1630x2270 | 9800",
+        "| SC1100HV11 | 800/1000 | 880/1100 | KTA38-G5 | 6.3/6/6/10/10.5/11kV | 5400x1830x2300 | 10500",
+        "| SC1250HV11 | 900/1125 | 1000/1250 | KTA38-G9 | 6.3/6/6/10/10.5/11kV | 5400x1830x2300 | 11000",
+        "| SC1400HV11 | 1000/1250 | 1120/1400 | KTA50-G3 | 6.3/6/6/10/10.5/11kV | 5900x2000x2400 | 12000",
+        "| SC1600HV11 | 1142/1428 | 1280/1600 | KTA50-G8 | 6.3/6/6/10/10.5/11kV | 5900x2000x2400 | 13500",
+        "| SC1650HV11 | 1200/1650 | 1320/1650 | KAT50-GS8 | 6.3/6/6/10/10.5/11kV | 6000x2000x2400 | 14000",
+        "| SC2250HV11 | 1600/2000 | 1800/2250 | QSK60-G4 | 6.3/6/6/10/10.5/11kV | 7300x2300x2600 | 20500"
+      ]
+    },
+    {
+      "n": 187,
+      "title": "10.5kV Perkins Generator China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standy Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Siz e L x W x H (mm) | Weight (kg)"
+      ],
+      "rows": [
+        "| SP825HV10.5 | 600/750 | 660/825 | 4006-23TAG2A | 6.3/6/6/10/10.5/11kV | 4800X1450X2100 | 7500",
+        "| SP900HV10.5 | 640/800 | 720/900 | 4006-23TAG3A | 6.3/6/6/10/10.5/11kV | 4800X1540X2200 | 8000",
+        "| SP1100HV10.5 | 800/1000 | 880/1100 | 4008TAG2A | 6.3/6/6/10/10.5/11kV | 5200X1540X2200 | 9000",
+        "| SP1375HV10.5 | 1000/1250 | 1100/1375 | 4012-46TWG2A | 6.3/6/6/10/10.5/11kV | 5600X1870X2350 | 11000",
+        "| SP1650HV10.5 | 1200/1500 | 1320/1650 | 4012-46TAG2A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 11500",
+        "| SP1875HV10.5 | 1350/1688 | 1500/1875 | 4012-46TAG3A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 12500",
+        "| SP2200HV10.5 | 1600/2000 | 1760/2200 | 4016TAG2A | 6.3/6/6/10/10.5/11kV | 6800x2100x2700 | 15000",
+        "| SP2500HV10.5 | 1800/2250 | 2000/2500 | 4106-61TRG3 | 6.3/6/6/10/10.5/11kV | 7200x2300x3000 | 18000"
+      ]
+    },
+    {
+      "n": 198,
+      "title": "10.5kV MTU Diesel Generator China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "rows": [
+        "| SM1100HV10.5 | 800/1000 | 880/1100 | 16V2000G65 | 6.3/6/6/10/10.5/11kV | 5200x1900x2280 | 8500",
+        "| SM1250HV10.5 | 900/1125 | 1000/1250 | 18V2000G65 | 6.3/6/6/10/10.5/11kV | 5200x1900x2280 | 9000",
+        "| SM1375HV10.5 | 1000/1250 | 1100/1375 | 18V2000G26F | 6.3/6/6/10/10.5/11kV | 5400x1900x2280 | 10500",
+        "| SM1500HV10.5 | 1080/1350 | 1200/1500 | 12V4000G23RF | 6.3/6/6/10/10.5/11kV | 6000x2000x2500 | 13000",
+        "| SM1650HV10.5 | 1240/1550 | 1320/1650 | 12V4000G23 | 6.3/6/6/10/10.5/11kV | 6000x2000x2500 | 14000",
+        "| SM2000HV10.5 | 1450/1812 | 1600/2000 | 12V4000G63 | 6.3/6/6/10/10.5/11kV | 6000x2000x2500 | 15000",
+        "| SM2250HV10.5 | 1640/2050 | 1800/2250 | 16V4000G23 | 6.3/6/6/10/10.5/11kV | 7300x2300x2800 | 17500",
+        "| SM2500HV10.5 | 1800/2250 | 2000/2500 | 16V4000G63 | 6.3/6/6/10/10.5/11kV | 7300x2300x2800 | 18000",
+        "| SM2750HV10.5 | 2000/2500 | 2200/2750 | 20V4000G23 | 6.3/6/6/10/10.5/11kV | 7800x2300x2900 | 19000",
+        "| SM3000HV10.5 | 2200/2750 | 2400/3000 | 20V4000G63 | 6.3/6/6/10/10.5/11kV | 7800x2300x2900 | 20000",
+        "| SM3250HV10.5 | 2400/3000 | 2600/3250 | 20V4000G63L | 6.3/6/6/10/10.5/11kV | 7800x2300x2900 | 22000"
+      ]
+    },
+    {
+      "n": 199,
+      "title": "10kV Perkins Generator China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standy Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "rows": [
+        "| SP825HV10 | 600/750 | 660/825 | 4006-23TAG2A | 6.3/6/6/10/10.5/11kV | 4800X1450X2100 | 7500",
+        "| SP900HV10 | 640/800 | 720/900 | 4006-23TAG3A | 6.3/6/6/10/10.5/11kV | 4800X1540X2200 | 8000",
+        "| SP1100HV10 | 800/1000 | 880/1100 | 4008TAG2A | 6.3/6/6/10/10.5/11kV | 5200X1540X2200 | 9000",
+        "| SP1375HV10 | 1000/1250 | 1100/1375 | 4012-46TWG2A | 6.3/6/6/10/10.5/11kV | 5600X1870X2350 | 11000",
+        "| SP1650HV10 | 1200/1500 | 1320/1650 | 4012-46TAG2A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 11500",
+        "| SP1875HV10 | 1350/1688 | 1500/1875 | 4012-46TAG3A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 12500",
+        "| SP2200HV10 | 1600/2000 | 1760/2200 | 4016TAG2A | 6.3/6/6/10/10.5/11kV | 6800x2100x2700 | 15000",
+        "| SP2500HV10 | 1800/2250 | 2000/2500 | 4106-61TRG3 | 6.3/6/6/10/10.5/11kV | 7200x2300x3000 | 18000"
+      ]
+    },
+    {
+      "n": 202,
+      "title": "10.5kV Diesel Cummins Generator China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "rows": [
+        "| SC800HV10.5 | 580/725 | 640/800 | KTA38-GA | 6.3/6/6/10/10.5/11kV | 520x1630x2270 | 8000",
+        "| SC825HV10.5 | 600/750 | 660/825 | KTA38-G2 | 6.3/6/6/10/10.5/11kV | 5200x1630x2270 | 9000",
+        "| SC880HV10.5 | 640/800 | 704/880 | KTA38-G2B | 6.3/6/6/10/10.5/11kV | 5200x1630x2270 | 9400",
+        "| SC1000HV10.5 | 720/900 | 800/1000 | KTA38-G2A | 6.3/6/6/10/10.5/11kV | 5200x1630x2270 | 9800",
+        "| SC1100HV10.5 | 800/1000 | 880/1100 | KTA38-G5 | 6.3/6/6/10/10.5/11kV | 5400x1830x2300 | 10500",
+        "| SC1250HV10.5 | 900/1125 | 1000/1250 | KTA38-G9 | 6.3/6/6/10/10.5/11kV | 5400x1830x2300 | 11000",
+        "| SC1400HV10.5 | 1000/1250 | 1120/1400 | KTA50-G3 | 6.3/6/6/10/10.5/11kV | 5900x2000x2400 | 12000",
+        "| SC1600HV10.5 | 1142/1428 | 1280/1600 | KTA50-G8 | 6.3/6/6/10/10.5/11kV | 5900x2000x2400 | 13500",
+        "| SC1650HV10.5 | 1200/1650 | 1320/1650 | KAT50-GS8 | 6.3/6/6/10/10.5/11kV | 6000x2000x2400 | 14000",
+        "| SC2250HV10.5 | 1600/2000 | 1800/2250 | QSK60-G4 | 6.3/6/6/10/10.5/11kV | 7300x2300x2600 | 20500"
+      ]
+    },
+    {
+      "n": 211,
+      "title": "6.6kV Perkins Generator China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standy Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "rows": [
+        "| SP825HV6.6 | 600/750 | 660/825 | 4006-23TAG2A | 6.3/6/6/10/10.5/11kV | 4800X1450X2100 | 7500",
+        "| SP900HV6.6 | 640/800 | 720/900 | 4006-23TAG3A | 6.3/6/6/10/10.5/11kV | 4800X1540X2200 | 8000",
+        "| SP1100HV6.6 | 800/1000 | 880/1100 | 4008TAG2A | 6.3/6/6/10/10.5/11kV | 5200X1540X2200 | 9000",
+        "| SP1375HV6.6 | 1000/1250 | 1100/1375 | 4012-46TWG2A | 6.3/6/6/10/10.5/11kV | 5600X1870X2350 | 11000",
+        "| SP1650HV6.6 | 1200/1500 | 1320/1650 | 4012-46TAG2A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 11500",
+        "| SP1875HV6.6 | 1350/1688 | 1500/1875 | 4012-46TAG3A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 12500",
+        "| SP2200HV6.6 | 1600/2000 | 1760/2200 | 4016TAG2A | 6.3/6/6/10/10.5/11kV | 6800x2100x2700 | 15000",
+        "| SP2500HV6.6 | 1800/2250 | 2000/2500 | 4106-61TRG3 | 6.3/6/6/10/10.5/11kV | 7200x2300x3000 | 18000"
+      ]
+    },
+    {
+      "n": 212,
+      "title": "10kV MTU Diesel Generator China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "rows": [
+        "| SM1100HV10 | 800/1000 | 880/1100 | 16V2000G65 | 6.3/6/6/10/10.5/11kV | 5200x1900x2280 | 8500",
+        "| SM1250HV10 | 900/1125 | 1000/1250 | 18V2000G65 | 6.3/6/6/10/10.5/11kV | 5200x1900x2280 | 9000",
+        "| SM1375HV10 | 1000/1250 | 1100/1375 | 18V2000G26F | 6.3/6/6/10/10.5/11kV | 5400x1900x2280 | 10500",
+        "| SM1500HV10 | 1080/1350 | 1200/1500 | 12V4000G23RF | 6.3/6/6/10/10.5/11kV | 6000x2000x2500 | 13000",
+        "| SM1650HV10 | 1240/1550 | 1320/1650 | 12V4000G23 | 6.3/6/6/10/10.5/11kV | 6000x2000x2500 | 14000",
+        "| SM2000HV10 | 1450/1812 | 1600/2000 | 12V4000G63 | 6.3/6/6/10/10.5/11kV | 6000x2000x2500 | 15000",
+        "| SM2250HV10 | 1640/2050 | 1800/2250 | 16V4000G23 | 6.3/6/6/10/10.5/11kV | 7300x2300x2800 | 17500",
+        "| SM2500HV10 | 1800/2250 | 2000/2500 | 16V4000G63 | 6.3/6/6/10/10.5/11kV | 7300x2300x2800 | 18000",
+        "| SM2750HV10 | 2000/2500 | 2200/2750 | 20V4000G23 | 6.3/6/6/10/10.5/11kV | 7800x2300x2900 | 19000",
+        "| SM3000HV10 | 2200/2750 | 2400/3000 | 20V4000G63 | 6.3/6/6/10/10.5/11kV | 7800x2300x2900 | 20000",
+        "| SM3250HV10 | 2400/3000 | 2600/3250 | 20V4000G63L | 6.3/6/6/10/10.5/11kV | 7800x2300x2900 | 22000"
+      ]
+    },
+    {
+      "n": 218,
+      "title": "10kV Cummins Generator China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "rows": [
+        "| SC800HV10 | 580/725 | 640/800 | KTA38-GA | 6.3/6/6/10/10.5/11kV | 520x1630x2270 | 8000",
+        "| SC825HV10 | 600/750 | 660/825 | KTA38-G2 | 6.3/6/6/10/10.5/11kV | 5200x1630x2270 | 9000",
+        "| SC880HV10 | 640/800 | 704/880 | KTA38-G2B | 6.3/6/6/10/10.5/11kV | 5200x1630x2270 | 9400",
+        "| SC1000HV10 | 720/900 | 800/1000 | KTA38-G2A | 6.3/6/6/10/10.5/11kV | 5200x1630x2270 | 9800",
+        "| SC1100HV10 | 800/1000 | 880/1100 | KTA38-G5 | 6.3/6/6/10/10.5/11kV | 5400x1830x2300 | 10500",
+        "| SC1250HV10 | 900/1125 | 1000/1250 | KTA38-G9 | 6.3/6/6/10/10.5/11kV | 5400x1830x2300 | 11000",
+        "| SC1400HV10 | 1000/1250 | 1120/1400 | KTA50-G3 | 6.3/6/6/10/10.5/11kV | 5900x2000x2400 | 12000",
+        "| SC1600HV10 | 1142/1428 | 1280/1600 | KTA50-G8 | 6.3/6/6/10/10.5/11kV | 5900x2000x2400 | 13500",
+        "| SC1650HV10 | 1200/1650 | 1320/1650 | KAT50-GS8 | 6.3/6/6/10/10.5/11kV | 6000x2000x2400 | 14000",
+        "| SC2250HV10 | 1600/2000 | 1800/2250 | QSK60-G4 | 6.3/6/6/10/10.5/11kV | 7300x2300x2600 | 20500"
+      ]
+    },
+    {
+      "n": 220,
+      "title": "6.6kV MTU Diesel Generator China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "rows": [
+        "| SM1100HV6.6 | 800/1000 | 880/1100 | 16V2000G65 | 6.3/6/6/10/10.5/11kV | 5200x1900x2280 | 8500",
+        "| SM1250HV6.6 | 900/1125 | 1000/1250 | 18V2000G65 | 6.3/6/6/10/10.5/11kV | 5200x1900x2280 | 9000",
+        "| SM1375HV6.6 | 1000/1250 | 1100/1375 | 18V2000G26F | 6.3/6/6/10/10.5/11kV | 5400x1900x2280 | 10500",
+        "| SM1500HV6.6 | 1080/1350 | 1200/1500 | 12V4000G23RF | 6.3/6/6/10/10.5/11kV | 6000x2000x2500 | 13000",
+        "| SM1650HV6.6 | 1240/1550 | 1320/1650 | 12V4000G23 | 6.3/6/6/10/10.5/11kV | 6000x2000x2500 | 14000",
+        "| SM2000HV6.6 | 1450/1812 | 1600/2000 | 12V4000G63 | 6.3/6/6/10/10.5/11kV | 6000x2000x2500 | 15000",
+        "| SM2250HV6.6 | 1640/2050 | 1800/2250 | 16V4000G23 | 6.3/6/6/10/10.5/11kV | 7300x2300x2800 | 17500",
+        "| SM2500HV6.6 | 1800/2250 | 2000/2500 | 16V4000G63 | 6.3/6/6/10/10.5/11kV | 7300x2300x2800 | 18000",
+        "| SM2750HV6.6 | 2000/2500 | 2200/2750 | 20V4000G23 | 6.3/6/6/10/10.5/11kV | 7800x2300x2900 | 19000",
+        "| SM3000HV6.6 | 2200/2750 | 2400/3000 | 20V4000G63 | 6.3/6/6/10/10.5/11kV | 7800x2300x2900 | 20000",
+        "| SM3250HV6.6 | 2400/3000 | 2600/3250 | 20V4000G63L | 6.3/6/6/10/10.5/11kV | 7800x2300x2900 | 22000"
+      ]
+    },
+    {
+      "n": 223,
+      "title": "6.3kV Perkins Generator China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standy Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "rows": [
+        "| SP825HV6.3 | 600/750 | 660/825 | 4006-23TAG2A | 6.3/6/6/10/10.5/11kV | 4800X1450X2100 | 7500",
+        "| SP900HV6.3 | 640/800 | 720/900 | 4006-23TAG3A | 6.3/6/6/10/10.5/11kV | 4800X1540X2200 | 8000",
+        "| SP1100HV6.3 | 800/1000 | 880/1100 | 4008TAG2A | 6.3/6/6/10/10.5/11kV | 5200X1540X2200 | 9000",
+        "| SP1375HV6.3 | 1000/1250 | 1100/1375 | 4012-46TWG2A | 6.3/6/6/10/10.5/11kV | 5600X1870X2350 | 11000",
+        "| SP1650HV6.3 | 1200/1500 | 1320/1650 | 4012-46TAG2A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 11500",
+        "| SP1875HV6.3 | 1350/1688 | 1500/1875 | 4012-46TAG3A | 6.3/6/6/10/10.5/11kV | 5800X1870X2510 | 12500",
+        "| SP2200HV6.3 | 1600/2000 | 1760/2200 | 4016TAG2A | 6.3/6/6/10/10.5/11kV | 6800x2100x2700 | 15000",
+        "| SP2500HV6.3 | 1800/2250 | 2000/2500 | 4106-61TRG3 | 6.3/6/6/10/10.5/11kV | 7200x2300x3000 | 18000"
+      ]
+    },
+    {
+      "n": 227,
+      "title": "6.6kV Cummins Generator China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "rows": [
+        "| SC800HV6.6 | 580/725 | 640/800 | KTA38-GA | 6.3/6/6/10/10.5/11kV | 520x1630x2270 | 8000",
+        "| SC825HV6.6 | 600/750 | 660/825 | KTA38-G2 | 6.3/6/6/10/10.5/11kV | 5200x1630x2270 | 9000",
+        "| SC880HV6.6 | 640/800 | 704/880 | KTA38-G2B | 6.3/6/6/10/10.5/11kV | 5200x1630x2270 | 9400",
+        "| SC1000HV6.6 | 720/900 | 800/1000 | KTA38-G2A | 6.3/6/6/10/10.5/11kV | 5200x1630x2270 | 9800",
+        "| SC1100HV6.6 | 800/1000 | 880/1100 | KTA38-G5 | 6.3/6/6/10/10.5/11kV | 5400x1830x2300 | 10500",
+        "| SC1250HV6.6 | 900/1125 | 1000/1250 | KTA38-G9 | 6.3/6/6/10/10.5/11kV | 5400x1830x2300 | 11000",
+        "| SC1400HV6.6 | 1000/1250 | 1120/1400 | KTA50-G3 | 6.3/6/6/10/10.5/11kV | 5900x2000x2400 | 12000",
+        "| SC1600HV6.6 | 1142/1428 | 1280/1600 | KTA50-G8 | 6.3/6/6/10/10.5/11kV | 5900x2000x2400 | 13500",
+        "| SC1650HV6.6 | 1200/1650 | 1320/1650 | KAT50-GS8 | 6.3/6/6/10/10.5/11kV | 6000x2000x2400 | 14000",
+        "| SC2250HV6.6 | 1600/2000 | 1800/2250 | QSK60-G4 | 6.3/6/6/10/10.5/11kV | 7300x2300x2600 | 20500"
+      ]
+    },
+    {
+      "n": 228,
+      "title": "6.3kV MTU Diesel Generator China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "rows": [
+        "| SM1100HV6.3 | 800/1000 | 880/1100 | 16V2000G65 | 6.3/6/6/10/10.5/11kV | 5200x1900x2280 | 8500",
+        "| SM1250HV6.3 | 900/1125 | 1000/1250 | 18V2000G65 | 6.3/6/6/10/10.5/11kV | 5200x1900x2280 | 9000",
+        "| SM1375HV6.3 | 1000/1250 | 1100/1375 | 18V2000G26F | 6.3/6/6/10/10.5/11kV | 5400x1900x2280 | 10500",
+        "| SM1500HV6.3 | 1080/1350 | 1200/1500 | 12V4000G23RF | 6.3/6/6/10/10.5/11kV | 6000x2000x2500 | 13000",
+        "| SM1650HV6.3 | 1240/1550 | 1320/1650 | 12V4000G23 | 6.3/6/6/10/10.5/11kV | 6000x2000x2500 | 14000",
+        "| SM2000HV6.3 | 1450/1812 | 1600/2000 | 12V4000G63 | 6.3/6/6/10/10.5/11kV | 6000x2000x2500 | 15000",
+        "| SM2250HV6.3 | 1640/2050 | 1800/2250 | 16V4000G23 | 6.3/6/6/10/10.5/11kV | 7300x2300x2800 | 17500",
+        "| SM2500HV6.3 | 1800/2250 | 2000/2500 | 16V4000G63 | 6.3/6/6/10/10.5/11kV | 7300x2300x2800 | 18000",
+        "| SM2750HV6.3 | 2000/2500 | 2200/2750 | 20V4000G23 | 6.3/6/6/10/10.5/11kV | 7800x2300x2900 | 19000",
+        "| SM3000HV6.3 | 2200/2750 | 2400/3000 | 20V4000G63 | 6.3/6/6/10/10.5/11kV | 7800x2300x2900 | 20000",
+        "| SM3250HV6.3 | 2400/3000 | 2600/3250 | 20V4000G63L | 6.3/6/6/10/10.5/11kV | 7800x2300x2900 | 22000"
+      ]
+    },
+    {
+      "n": 242,
+      "title": "6.3kV Cummins Generator China Manufacturers Suppliers Factory Exporter",
+      "header": [
+        "| Genset Model | Prime Power (kW/kVA) | Standby Power (kW/kVA) | Diesel Engine Model | Voltage Selectable | Dimension Size L x W x H (mm) | Weight (kg)"
+      ],
+      "rows": [
+        "| SC800HV6.3 | 580/725 | 640/800 | KTA38-GA | 6.3/6/6/10/10.5/11kV | 520x1630x2270 | 8000",
+        "| SC825HV6.3 | 600/750 | 660/825 | KTA38-G2 | 6.3/6/6/10/10.5/11kV | 5200x1630x2270 | 9000",
+        "| SC880HV6.3 | 640/800 | 704/880 | KTA38-G2B | 6.3/6/6/10/10.5/11kV | 5200x1630x2270 | 9400",
+        "| SC1000HV6.3 | 720/900 | 800/1000 | KTA38-G2A | 6.3/6/6/10/10.5/11kV | 5200x1630x2270 | 9800",
+        "| SC1100HV6.3 | 800/1000 | 880/1100 | KTA38-G5 | 6.3/6/6/10/10.5/11kV | 5400x1830x2300 | 10500",
+        "| SC1250HV6.3 | 900/1125 | 1000/1250 | KTA38-G9 | 6.3/6/6/10/10.5/11kV | 5400x1830x2300 | 11000",
+        "| SC1400HV6.3 | 1000/1250 | 1120/1400 | KTA50-G3 | 6.3/6/6/10/10.5/11kV | 5900x2000x2400 | 12000",
+        "| SC1600HV6.3 | 1142/1428 | 1280/1600 | KTA50-G8 | 6.3/6/6/10/10.5/11kV | 5900x2000x2400 | 13500",
+        "| SC1650HV6.3 | 1200/1650 | 1320/1650 | KAT50-GS8 | 6.3/6/6/10/10.5/11kV | 6000x2000x2400 | 14000",
+        "| SC2250HV6.3 | 1600/2000 | 1800/2250 | QSK60-G4 | 6.3/6/6/10/10.5/11kV | 7300x2300x2600 | 20500"
       ]
     }
   ],
