@@ -1,7 +1,8 @@
 // Bộ lọc tab Động cơ của Danh mục (loc-dong-co, Khoa 14/12/2026): tỉ số nén, xi lanh (+ bố trí), tiêu chuẩn khí thải, điều tốc,
 // làm mát, khởi động, tốc độ quay, hệ thống nạp khí (Khoa 14/12/2026). Hàm thuần, dùng chung cho trang (window.GenbidLocDongCo), catalog-worker.js và Node (test).
 // - Mỗi model một bộ KHOÁ LỌC: { compr: [số], cyl: [số], lay: ["L" | "V"], emis: [id], gov: [id], cool: [id], start: [id],
-//   speed: [số], asp: [id] } (trường rỗng thì không có). Khoá của số / chữ không xếp được là "khac"; model không ghi trường = không có khoá.
+//   speed: [số], asp: [id], pow: ["kW|103" | "HP|140" | "PS|136" | "kW|618-680"] } (trường rỗng thì không có). Khoá của số / chữ không
+//   xếp được là "khac"; model không ghi trường = không có khoá. `pow` = công suất ĐỘNG CƠ (loc-dong-co-cs, Khoa 15/12/2026), xem powOld.
 // - Nguồn = thứ màn chi tiết động cơ hiện (catGroups của index.html): `keysOf(e)` đọc e.specs (chữ nguyên văn, đường cũ);
 //   `withStd(k, groups)` thay xi lanh / tỉ số nén / tốc độ bằng số của bản chuẩn khi chi tiết hiện nhóm bản chuẩn.
 // - Số và thang khí thải đọc bằng web/spec-norm.js (GenbidSpecNorm; không viết luật thứ hai). Điều tốc / làm mát / khởi động: chỉ
@@ -122,6 +123,71 @@
     return out.length ? out : [OTHER];
   }
 
+  // Khí thải của TỜ HÃNG (bản chuẩn lưu [{ scale, level }], loc-dong-co-cs, Khoa duyệt 15/12/2026): đổi sang mã ô lọc bằng bảng tường minh.
+  // Thang không có trong bảng / mức không đúng dạng spec-norm → "khac". Thang null (tờ ghi "Tier 3", "Stage IIIA" không kèm EPA / EU /
+  // China) → "?" ("Mức … (không rõ thang)"): KHÔNG gán thang; bản chuẩn không giữ chữ "Tier" / "Stage" nên cũng không tách ?tier / ?stage.
+  const EMIS_STD_SCALE = { "EPA Tier": "EPA Tier", "EU Stage": "EU Stage", CN: "CN", Euro: "Euro", IMO: "IMO" };
+  const EMIS_STD_LEVEL = /^[1-6](?:A|B|F|i)?$/;
+  function emisStdIds(list) {
+    const out = [];
+    for (const x of Array.isArray(list) ? list : [list]) {
+      if (!x || typeof x !== "object") { add(out, OTHER); continue; }
+      const sc = x.scale == null ? "?" : EMIS_STD_SCALE[x.scale], lv = x.level == null ? "" : String(x.level);
+      add(out, sc && EMIS_STD_LEVEL.test(lv) ? `${sc}|${lv}` : OTHER);
+    }
+    return out.length ? out : [OTHER];
+  }
+
+  // ---------- Công suất ĐỘNG CƠ (loc-dong-co-cs, Khoa duyệt 15/12/2026) ----------
+  // Khoá `pow` = mọi số công suất của động cơ mà chi tiết hiện, đơn vị NHƯ NGUỒN: "kW|103" (cột kW / kWm của động cơ, cả hai là công suất
+  // cơ), "HP|140" (HP, bhp), "PS|136", ô khoảng "kW|618-680"; chữ không đọc ra số / không ghi đơn vị → "khac". KHÔNG lấy kVA / kW điện của
+  // tổ máy (u.power): chỉ nhóm engPower (đường cũ) / power (bản chuẩn) / số của hãng (withMakers). So để lọc: cùng đơn vị so thẳng; khác
+  // đơn vị thì đổi cả hai về kW bằng công thức có sẵn của web/conversions.js (kw_from_hp, kw_from_ps), số hiển thị không đổi.
+  const okPow = (n) => typeof n === "number" && Number.isFinite(n) && n > 0 && n <= 20000;
+  const POW_U = { kW: "kW", hp: "HP", HP: "HP", bhp: "HP", PS: "PS" };
+  const powId = (u, a, b) => `${u}|${b != null && b !== a ? `${a}-${b}` : a}`;
+  // Một giá trị catalog { label, value } của nhóm engPower → [id] (spec-norm đọc; HP / PS spec-norm đã đổi sang kW thì lấy lại số nguồn `conv.from`).
+  function powOld(v) {
+    const r = norm("engPower", v);
+    if (!r) return [OTHER];
+    if (r.conv && r.conv.from && POW_U[r.conv.from.unit]) return okPow(r.conv.from.num) ? [powId(POW_U[r.conv.from.unit], r.conv.from.num)] : [OTHER];
+    const u = POW_U[r.unit];
+    if (!u) return [OTHER];
+    if (r.num != null) return okPow(r.num) ? [powId(u, r.num)] : [OTHER];
+    if (r.range) return okPow(r.range[0]) && okPow(r.range[1]) && r.range[0] < r.range[1] ? [powId(u, r.range[0], r.range[1])] : [OTHER];
+    const xs = (r.options || []).filter(okPow);
+    return xs.length && xs.length === (r.options || []).length ? xs.map((n) => powId(u, n)) : [OTHER];
+  }
+  // Nhóm công suất của bản chuẩn (powerOf / một phần makerSplit) → [id]: mỗi số của mỗi giá trị (cột kwm → kW; hp → HP, nhãn " PS" → PS);
+  // ô khoảng một id hai đầu; cột figure (nguồn không ghi đơn vị) / raw (chữ nguyên văn) → "khac".
+  function powStd(c) {
+    const out = [];
+    for (const v of (c && c.values) || []) {
+      const u = v.col === "kwm" ? "kW" : v.col === "hp" ? (/\sPS$/.test(String(v.label || "")) ? "PS" : "HP") : null, ns = (v.nums || []).filter(okPow);
+      if (!u || !ns.length) { add(out, OTHER); continue; }
+      if (v.range && ns.length === 2) add(out, powId(u, ns[0], ns[1])); else ns.forEach((n) => add(out, powId(u, n)));
+    }
+    return out;
+  }
+  const powParse = (id) => { const m = String(id).match(/^(kW|HP|PS)\|(\d+(?:\.\d+)?)(?:-(\d+(?:\.\d+)?))?$/); return m ? { u: m[1], a: Number(m[2]), b: m[3] != null ? Number(m[3]) : Number(m[2]) } : null; };
+  const powNums = (k) => ((k && k.pow) || []).map(powParse).filter(Boolean);
+  // Đổi về kW bằng công thức của conversions.js; số ≤ 0 (cận dưới 0 của ô lọc) giữ nguyên (mọi công suất > 0). Không có conversions.js → null.
+  const CONV = { HP: ["kw_from_hp", "P_hp"], PS: ["kw_from_ps", "P_PS"] };
+  function powKw(u, n) {
+    if (u === "kW" || n <= 0) return n;
+    const C = root.GenbidConversions, f = CONV[u];
+    if (!C || !f) return null;
+    const r = C.compute({ formula: f[0], inputs: [{ name: f[1], value: n }] });
+    return r.error ? null : r.value;
+  }
+  // Một số (đơn vị u, đoạn [a, b]) nằm trong ô lọc [lo, hi] theo đơn vị fu ("kW" = kWm / kW cơ, "HP"): đoạn giao khoảng lọc.
+  function powIn(x, lo, hi, fu) {
+    const same = x.u === fu, cv = (u, n) => (same ? n : powKw(u, n));
+    const a = cv(x.u, x.a), b = cv(x.u, x.b), l = lo == null ? null : cv(fu, lo), h = hi == null ? null : cv(fu, hi);
+    if (a == null || b == null || (lo != null && l == null) || (hi != null && h == null)) return false;
+    return (l == null || b >= l) && (h == null || a <= h);
+  }
+
   // ---------- Số: tỉ số nén, xi lanh, tốc độ (đường cũ: chữ e.specs qua spec-norm) ----------
   // Dải chỉ chặn chữ hỏng, cùng dải của bản chuẩn (spec-std.js READ_COMPR / cylOf / speedOf).
   const okCompr = (n) => Number.isFinite(n) && n >= 4 && n <= 30;
@@ -191,6 +257,7 @@
       else if (g.key === "cooling") for (const v of vals) coolOf(v.value).forEach((x) => put("cool", x));
       else if (g.key === "start") for (const v of vals) startOf(v.value).forEach((x) => put("start", x));
       else if (g.key === "asp") aspMain(g.values || []).forEach((x) => put("asp", x));
+      else if (g.key === "engPower") for (const v of g.values || []) powOld(v).forEach((x) => put("pow", x));
     }
     for (const f of ["compr", "cyl", "speed"]) if (k[f]) k[f].sort((a, b) => (a === OTHER) - (b === OTHER) || a - b);
     return k;
@@ -208,6 +275,8 @@
   function withStd(k, groups) {
     let out = null;
     for (const g of groups || []) {
+      // Công suất động cơ: nhóm power của bản chuẩn (catKey engPower) thay đường cũ, MỌI giá trị (chi tiết hiện hết, không có `top`).
+      if (g && g.std && g.key === "engPower") { out ||= { ...k }; const ps = powStd(g.std); if (ps.length) out.pow = ps; else delete out.pow; continue; }
       if (!g || !g.std || !["compr", "cyl", "speed"].includes(g.key)) continue;
       out ||= { ...k };
       const ns = [], top = g.key === "speed" ? null : new Set(g.std.top || []);
@@ -230,7 +299,7 @@
   // số đó: nhóm nào có số hãng thì khoá của trường đó = MỌI số hãng (chi tiết in đậm hết), bố trí = layOf / layouts của phần hãng;
   // nhóm không có số hãng, hoặc không tách được (thiếu ids, tách làm mất một chữ đang hiện: chi tiết cũng hiện như cũ) → khoá như cũ.
   // `makers` = Set id NCC hãng của doc (null / rỗng = chưa biết hoặc không có NCC hãng → không đổi gì).
-  const GK = { cyl: "cyl", compr: "compr", speed: "speed", emission: "emis", gov: "gov", cooling: "cool", start: "start", asp: "asp" };
+  const GK = { cyl: "cyl", compr: "compr", speed: "speed", emission: "emis", gov: "gov", cooling: "cool", start: "start", asp: "asp", engPower: "pow" };
   const stdShown = (c) => (c ? [...c.values.flatMap((v) => (v.written ? v.written.map((w) => w.label) : [v.label])), ...(c.layouts || []).map((l) => `bố trí ${l.vi}`)] : []);
   // Khoá của một nhóm đường cũ từ một tập giá trị catalog (mọi giá trị, không lọc giá trị chính).
   function oldKeys(key, vals) {
@@ -242,10 +311,12 @@
     else if (key === "cooling") for (const v of vals) coolOf(v.value).forEach((x) => put("cool", x));
     else if (key === "start") for (const v of vals) startOf(v.value).forEach((x) => put("start", x));
     else if (key === "asp") aspMain(vals).forEach((x) => put("asp", x));
+    else if (key === "engPower") for (const v of vals) powOld(v).forEach((x) => put("pow", x));
     return k;
   }
   // Khoá của một nhóm bản chuẩn (kết quả groupOf) lấy MỌI giá trị (`nums` của ô hai tốc độ, `members` khi gộp làm tròn).
   function stdKeys(key, c) {
+    if (key === "engPower") { const ps = powStd(c); return ps.length ? { pow: ps } : {}; }
     const k = {}, ns = [];
     for (const v of c.values || []) { if (Number.isFinite(v.n)) add(ns, v.n); for (const x of v.nums || []) if (Number.isFinite(x)) add(ns, x); for (const m of v.members || []) if (Number.isFinite(m.n)) add(ns, m.n); }
     if (ns.length) k[key] = ns.sort((a, b) => a - b);
@@ -255,18 +326,29 @@
   // → khoá đã thay theo số hãng (object mới) hoặc `k` nguyên vẹn. `groups` = catGroups(e) (nhóm bản chuẩn có std / sname / fields).
   // `more` = { keys: Set khoá danh mục có số hãng (`makerKeys`), sheet: { trường: [{ value, unit, ids }] } } của lượt ?makers=1:
   // nhóm đường cũ mà giá trị catalog không có NCC hãng nhưng tờ hãng có ghi (dòng "tờ của hãng có ghi" — chi tiết nay hiện số của
-  // tờ) → khoá theo chữ của tờ (cùng bộ đọc govOf / coolOf / startOf / aspOf). Khí thải không có ở `sheet`: giữ như cũ.
+  // tờ) → khoá theo chữ của tờ (cùng bộ đọc govOf / coolOf / startOf / aspOf). Khí thải (loc-dong-co-cs, Khoa 15/12/2026): `sheet.emission`
+  // = [{ value: [{ scale, level }], ids }] → mã ô lọc bằng bảng tường minh `emisStdIds`; cả khi KHÔNG NCC nào ghi khí thải (không có
+  // nhóm, chi tiết thêm dòng của mục tờ hãng có ghi — catEngOwnHtml, so-hang-con-thieu).
   const SHEET_FIELD = { gov: "governor", cooling: "cooling", start: "starting", asp: "aspiration" };
+  const sheetEmis = (more, makers) => {
+    if (!more || !more.keys || !more.keys.has("emission") || !more.sheet) return null;
+    const ids = [];
+    for (const it of more.sheet.emission || []) if ((it.ids || []).some((id) => makers.has(id))) emisStdIds(it.value).forEach((x) => add(ids, x));
+    return ids.length ? { emis: ids } : null;
+  };
   function withMakers(k, groups, makers, more = null) {
     const S = root.GenbidSpecStd;
     if (!S || !makers || !makers.size) return k;
     let out = null;
+    const own = (groups || []).filter((g) => g && g.scope !== "genset");
+    if (!own.some((g) => g.key === "emission")) { const mk = sheetEmis(more, makers); if (mk) { out = { ...k }; out.emis = mk.emis; } }
     for (const g of groups || []) {
       if (!g || !GK[g.key] || g.scope === "genset") continue;
       let mk = null;
       if (!g.std) {
         const sp = S.makerSplitOld(g.values, makers);
         if (sp.mk.length) mk = oldKeys(g.key, sp.mk);
+        else if (g.key === "emission") mk = sheetEmis(more, makers);
         else if (SHEET_FIELD[g.key] && more && more.keys && more.keys.has(g.key) && more.sheet) {
           const vals = (more.sheet[SHEET_FIELD[g.key]] || []).map((it) => ({ value: `${it.value}${it.unit ? ` ${it.unit}` : ""}`, label: "", suppliers: (it.ids || []).filter((id) => makers.has(id)) })).filter((v) => v.suppliers.length);
           if (vals.length) mk = oldKeys(g.key, vals);
@@ -297,10 +379,13 @@
   // chưa ghi; số / id khác = có giá trị đó). Một model nhiều nguồn ghi khác nhau: khớp khi BẤT KỲ giá trị nào khớp.
   const SEL = ["cyl", "lay", "emis", "gov", "cool", "start", "speed", "asp"];
   const numIn = (s) => { const t = String(s == null ? "" : s).trim().replace(",", "."); if (!t) return null; const n = Number(t); return Number.isFinite(n) ? n : null; };
+  // Công suất động cơ: powFrom / powTo (số), powUnit ("kW" = kWm, "HP"; mặc định kW), powNone (true = "chưa có số": không có số nào đọc được).
+  const powOn = (f) => !!f && (!!f.powNone || numIn(f.powFrom) != null || numIn(f.powTo) != null);
   function on(f) {
     if (!f) return 0;
     let n = 0;
     if (f.comprNone || numIn(f.comprFrom) != null || numIn(f.comprTo) != null) n++;
+    if (powOn(f)) n++;
     for (const s of SEL) if (f[s]) n++;
     return n;
   }
@@ -312,6 +397,9 @@
     else if (lo != null || hi != null) {
       if (!(k.compr || []).some((n) => typeof n === "number" && (lo == null || n >= lo) && (hi == null || n <= hi))) return false;
     }
+    const pl = numIn(f.powFrom), ph = numIn(f.powTo), pu = f.powUnit === "HP" ? "HP" : "kW";
+    if (f.powNone) { if (powNums(k).length) return false; }
+    else if (pl != null || ph != null) { if (!powNums(k).some((x) => powIn(x, pl, ph, pu))) return false; }
     for (const s of SEL) {
       const want = f[s];
       if (!want) continue;
@@ -325,13 +413,15 @@
   function facets(keys) {
     const c = {}, none = {};
     for (const s of SEL) { c[s] = new Map(); none[s] = 0; }
-    let compr = 0, comprNone = 0;
+    let compr = 0, comprNone = 0, pow = 0, powOther = 0;
     for (const k of keys) {
       for (const s of SEL) { const xs = (k && k[s]) || []; if (!xs.length) none[s]++; for (const x of xs) c[s].set(x, (c[s].get(x) || 0) + 1); }
       if (k && k.compr && k.compr.some((n) => typeof n === "number")) compr++;
       if (!(k && k.compr && k.compr.length)) comprNone++;
+      if (powNums(k).length) pow++; else if (k && k.pow && k.pow.length) powOther++;
     }
-    const out = { none, compr, comprNone };
+    // Công suất: pow = có số; powNone = chưa có số (= không ghi + powOther: có ghi mà chữ không đọc ra số / không ghi đơn vị).
+    const out = { none, compr, comprNone, pow, powNone: keys.length - pow, powOther };
     for (const s of SEL) out[s] = [...c[s]].sort((a, b) => order(s, a[0], b[0]));
     return out;
   }
@@ -367,5 +457,6 @@
     return String(id);
   }
 
-  root.GenbidLocDongCo = { FIELDS, SEL, OTHER, NONE, govOf, coolOf, startOf, aspOf, emisOf, emisLabel, keysOf, withStd, withMakers, matches, on, facets, labelOf, numIn };
+  root.GenbidLocDongCo = { FIELDS, SEL, OTHER, NONE, govOf, coolOf, startOf, aspOf, emisOf, emisLabel, keysOf, withStd, withMakers, matches, on, facets, labelOf, numIn,
+    emisStdIds, EMIS_STD_SCALE, powOld, powStd, powParse, powNums, powKw, powIn, powOn };
 })(typeof window !== "undefined" ? window : globalThis);

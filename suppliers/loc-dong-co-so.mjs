@@ -58,6 +58,33 @@ const asp = (s) => {
   if (code || /(inter|after|iner)[\s-]*coo|charg\w*[\s-]*air[\s-]*cool|charge[\s-]*cool|air[\s-]*(to|-|\/)[\s-]*(air|water)|water[\s-]*(-|\/)[\s-]*air|\bA2[AW]\b|\bCAC\b|low[\s-]*temperat|中冷|后冷/i.test(r)) return ["turbo_aftercooled"];
   return !neg && /(\band|&|﹠|\bwith|,|，|、|\bair|\bcharge|\blow|\bto|-)\s*$/i.test(r) ? ["khac"] : ["turbo"];
 };
+// Công suất động cơ (loc-dong-co-cs, Khoa 15/12/2026), viết riêng: số + đơn vị NGUỒN GHI. Chữ catalog đọc bằng spec-norm (như mọi số của
+// bộ đo này), lấy lại số HP / PS gốc khi spec-norm đã đổi sang kW; bản chuẩn đọc thẳng values của groupOf("power"). "kW|n", "HP|n", "PS|n",
+// "kW|a-b"; còn lại "khac".
+const UNIT = { kW: "kW", hp: "HP", HP: "HP", bhp: "HP", PS: "PS" }, okP = (n) => typeof n === "number" && n > 0 && n <= 20000;
+function powCat(v) {
+  const r = SN.normalize({ key: "engPower", label: v.label, value: v.value });
+  if (!r) return ["khac"];
+  const u = UNIT[r.conv?.from?.unit || r.unit];
+  if (!u) return ["khac"];
+  if (r.conv?.from) return okP(r.conv.from.num) ? [`${u}|${r.conv.from.num}`] : ["khac"];
+  if (r.num != null) return okP(r.num) ? [`${u}|${r.num}`] : ["khac"];
+  if (r.range) return okP(r.range[0]) && okP(r.range[1]) && r.range[0] < r.range[1] ? [`${u}|${r.range[0]}-${r.range[1]}`] : ["khac"];
+  const xs = r.options || [];
+  return xs.length && xs.every(okP) ? xs.map((n) => `${u}|${n}`) : ["khac"];
+}
+function powGroup(c) {
+  const out = [];
+  for (const v of c?.values || []) {
+    const u = v.col === "kwm" ? "kW" : v.col === "hp" ? (v.label.endsWith(" PS") ? "PS" : "HP") : null, ns = (v.nums || []).filter(okP);
+    const ids = !u || !ns.length ? ["khac"] : v.range && ns.length === 2 ? [`${u}|${ns[0]}-${ns[1]}`] : ns.map((n) => `${u}|${n}`);
+    for (const x of ids) if (!out.includes(x)) out.push(x);
+  }
+  return out;
+}
+// Khí thải của tờ hãng {scale, level} → mã ô lọc (bảng tường minh viết riêng): thang null → "?".
+const EMIS_SC = new Set(["EPA Tier", "EU Stage", "CN", "Euro", "IMO"]);
+const emisSheet = (x) => (!x || typeof x !== "object" ? "khac" : (x.scale == null || EMIS_SC.has(x.scale)) && /^[1-6](A|B|F|i)?$/.test(String(x.level ?? "")) ? `${x.scale ?? "?"}|${x.level}` : "khac");
 const speeds = (s) => [...nf(s).replace(/\d+\s*hz/gi, " ").replace(/\(.*?\)/g, " ").matchAll(/(?<![\d.,])\d{3,4}(?![\d.,])/g)].map((m) => Number(m[0])).filter((n) => n >= 300 && n <= 6000);
 // `any`: luật cũ (bản đầu #1668: mọi giá trị) để đếm model đổi kết quả; mặc định luật giá trị chính (điều phối 14/12/2026): xi lanh,
 // tỉ số nén chỉ giá trị in đậm = values[0] + giá trị ngang số NCC (đường cũ), std.top (bản chuẩn); bố trí nhiều NCC nhất cả hai đường.
@@ -76,6 +103,7 @@ function indep(e, any = false) {
       if (r?.cond?.exempt) { add("emis", "exempt"); any = true; }
       for (const x of r?.enum || []) { add("emis", `${x.scale || (/tier|^t\s*\d/i.test(x.text) ? "?tier" : /stage/i.test(x.text) ? "?stage" : "?")}|${x.level}`); any = true; }
       if (!any) add("emis", "khac"); }
+    if (g.key === "engPower") powCat(v).forEach((x) => add("pow", x));
   }
   // Nạp khí: NCC khác nhau mỗi nhóm đã xếp, nhóm nhiều NCC nhất (bằng thì cả); khac chỉ khi không ô nào đọc được; luật cũ = mọi nhóm.
   const ga = (e.specs || []).find((g) => g.key === "asp");
@@ -108,6 +136,9 @@ function indep(e, any = false) {
       if (ls.length) k.lay = [...new Set(ls)]; else delete k.lay;
     }
   }
+  // Công suất: nhóm power của bản chuẩn có số → thay chữ catalog (mọi giá trị).
+  const cp = f && S.groupOf("power", f);
+  if (cp) { const ps = powGroup(cp); if (ps.length) k.pow = ps; else delete k.pow; }
   return k;
 }
 const mine0 = built.engines.map((e) => indep(e));
@@ -124,10 +155,14 @@ function withMk(e, k0) {
   const doc = docs.get(e.key), mk = new Set(doc?.makers || []);
   if (!mk.size) return k0;
   const k = JSON.parse(JSON.stringify(k0)), own = (ids) => (ids || []).filter((x) => mk.has(x));
-  const fake = (vals) => indep({ specs: vals }), FK = { cyl: "cyl", compr: "compr", speed: "speed", emission: "emis", gov: "gov", cooling: "cool", start: "start", asp: "asp" };
+  const fake = (vals) => indep({ specs: vals }), FK = { cyl: "cyl", compr: "compr", speed: "speed", emission: "emis", gov: "gov", cooling: "cool", start: "start", asp: "asp", engPower: "pow" };
+  // Khí thải tờ hãng (loc-dong-co-cs): mục có cờ maker của trường emission, id ∩ makers, khi doc ghi khoá emission ở makerKeys.
+  const emisMk = () => (doc.makerKeys || []).includes("emission") ? [...new Set((doc.fields.emission || []).filter((it) => it && it.maker && own(it.ids).length).flatMap((it) => (Array.isArray(it.value) ? it.value : [it.value]).map(emisSheet)))] : [];
+  // Không NCC nào ghi khí thải (không có nhóm) mà tờ hãng có: chi tiết thêm dòng của mục → ô lọc theo tờ.
+  if (!groupsOf(e).some((g) => g.key === "emission")) { const xs = emisMk(); if (xs.length) k.emis = xs; }
   for (const g of groupsOf(e)) { // chỉ lấy danh sách nhóm (khoá + giá trị catalog); số bản chuẩn đọc lại từ doc bên dưới
     if (!FK[g.key] || g.scope === "genset") continue;
-    const name = { cyl: "cyl", compr: "compr", speed: "speed" }[g.key], c = name && S.groupOf(name, doc.fields);
+    const name = { cyl: "cyl", compr: "compr", speed: "speed", engPower: "power" }[g.key], c = name && S.groupOf(name, doc.fields);
     let got = null;
     if (c) {
       const fs = S.GROUPS[name].fields, a = {}, b = {};
@@ -143,11 +178,12 @@ function withMk(e, k0) {
       const ca = S.groupOf(name, a, String, null, { part: true }), cb = Object.keys(b).length ? S.groupOf(name, b, String, doc.unread, { part: true }) : null;
       const have = new Set([...labels(ca), ...labels(cb)]);
       if (!ca || !labels(S.groupOf(name, doc.fields, String, doc.unread)).every((t) => have.has(t))) continue;
-      const ns = [...new Set(ca.values.flatMap((v) => [v.n, ...(v.nums || []), ...(v.members || []).map((m) => m.n)]).filter(Number.isFinite))];
+      const ns = name === "power" ? powGroup(ca) : [...new Set(ca.values.flatMap((v) => [v.n, ...(v.nums || []), ...(v.members || []).map((m) => m.n)]).filter(Number.isFinite))];
       got = { [FK[g.key]]: ns };
       if (name === "cyl") { const ls = [...new Set((ca.layouts || []).filter((l) => l.value === "inline" || l.value === "V").map((l) => (l.value === "inline" ? "L" : "V")))]; if (ls.length) got.lay = ls; }
     } else {
       let vs = g.values.filter((v) => own(v.suppliers).length).map((v) => ({ ...v, suppliers: own(v.suppliers) }));
+      if (!vs.length && g.key === "emission") { const xs = emisMk(); if (xs.length) k.emis = xs; continue; }
       if (!vs.length && SHEET[g.key] && (doc.makerKeys || []).includes(g.key)) vs = (doc.fields[SHEET[g.key]] || []).filter((it) => it && it.maker && own(it.ids).length).map((it) => ({ value: `${it.value}${it.unit ? ` ${it.unit}` : ""}`, label: "", suppliers: own(it.ids) }));
       if (!vs.length) continue;
       // indep đọc giá trị chính cho xi lanh / tỉ số nén; số hãng: mọi giá trị → mỗi giá trị đọc riêng rồi hợp lại.
@@ -165,11 +201,11 @@ function withMk(e, k0) {
 const mine = docs.size ? built.engines.map((e, i) => withMk(e, mine0[i])) : mine0;
 // Trang: withMakers(withStd(keysOf)) với makers / makerKeys / sheet như lượt ?makers=1.
 if (docs.size) {
-  const { makersRowOf } = await import(pathToFileURL(path.join(ROOT, "..", "web", "api", "specstd.js")).href);
+  const { makersRowOf, MAKER_SHEET } = await import(pathToFileURL(path.join(ROOT, "..", "web", "api", "specstd.js")).href);
   built.engines.forEach((e, i) => {
     const d = docs.get(e.key);
     if (!d?.makers?.length) return;
-    const r = makersRowOf({ id: d.id, makers: d.makers, makerKeys: d.makerKeys, ...Object.fromEntries(Object.values(SHEET).map((f) => [`s_${f}`, d.fields[f]])) });
+    const r = makersRowOf({ id: d.id, makers: d.makers, makerKeys: d.makerKeys, ...Object.fromEntries(MAKER_SHEET.map((f) => [`s_${f}`, d.fields[f]])) });
     page[i] = L.withMakers(page[i], groupsOf(e), new Set(r.makers), { keys: new Set(r.makerKeys), sheet: r.sheet || null });
   });
   const sameK = (a, b) => JSON.stringify(a) === JSON.stringify(b);
@@ -203,6 +239,42 @@ for (let lo = 4; lo <= 30; lo += 0.5) for (const w of [1, 2]) {
   if (a.join() !== b.join()) bad.push({ field: "compr", value: "none", page: a.length, indep: b.length });
   table.push({ field: "compr", value: "none", label: "Chưa ghi", models: a.length });
   table.push({ field: "compr", value: "có số", label: "Có số", models: page.filter((k) => comprOf(k).length).length });
+}
+// Công suất động cơ (loc-dong-co-cs): (1) khoá từng động cơ bằng nhau; (2) mọi khoảng lọc theo kWm và HP (bước 5 tới 100, 25 tới 1000, 100
+// tới 4000; rộng 10 / 50 / 200 / để trống "đến"), mỗi số có ghi làm khoảng [số, số] theo đơn vị của nó, và "chưa có số": tập model khớp
+// `matches` = tập tính lại ở đây. Quy đổi tính tay: 1 hp = 0,7457 kW, 1 PS = 0,73549875 kW (NIST SP 811, cùng số của web/conversions.js).
+const sortStr = (xs) => JSON.stringify([...(xs || [])].map(String).sort());
+const powKeyBad = built.engines.map((e, i) => (sortStr(page[i].pow) === sortStr(mine[i].pow) ? null : `${e.key} trang ${sortStr(page[i].pow)} / riêng ${sortStr(mine[i].pow)}`)).filter(Boolean);
+for (const x of powKeyBad.slice(0, 20)) bad.push({ field: "pow", key: x });
+if (powKeyBad.length > 20) bad.push({ field: "pow", more: powKeyBad.length - 20 });
+const KW = { kW: 1, HP: 0.7457, PS: 0.73549875 }, toKw = (u, n) => (u === "kW" || n <= 0 ? n : n * KW[u]);
+const powVals = (k) => (k.pow || []).map((id) => id.match(/^(kW|HP|PS)\|(\d+(?:\.\d+)?)(?:-(\d+(?:\.\d+)?))?$/)).filter(Boolean).map((m) => ({ u: m[1], a: +m[2], b: m[3] ? +m[3] : +m[2] }));
+const hand = (k, lo, hi, fu) => powVals(k).some((x) => { const c = (u, n) => (x.u === fu ? n : toKw(u, n)); const a = c(x.u, x.a), b = c(x.u, x.b), l = lo == null ? null : c(fu, lo), h = hi == null ? null : c(fu, hi); return (l == null || b >= l) && (h == null || a <= h); });
+const powRanges = [];
+for (let lo = 0; lo <= 4000; lo += lo < 100 ? 5 : lo < 1000 ? 25 : 100) for (const w of [10, 50, 200, null]) powRanges.push([lo, w == null ? null : lo + w]);
+for (const k of mine) for (const x of powVals(k)) if (x.u !== "PS") powRanges.push([x.a, x.a, x.u], [x.b, x.b, x.u]);
+const seenR = new Set();
+let powTried = 0;
+for (const [lo, hi, only] of powRanges) for (const fu of only ? [only] : ["kW", "HP"]) {
+  const id = `${fu}|${lo}|${hi}`;
+  if (seenR.has(id)) continue;
+  seenR.add(id); powTried++;
+  const f = { ...F0, powFrom: String(lo), powTo: hi == null ? "" : String(hi), powUnit: fu };
+  const a = page.map((k, i) => (L.matches(k, f) ? i : -1)).filter((i) => i >= 0);
+  const b = mine.map((k, i) => (hand(k, lo, hi, fu) ? i : -1)).filter((i) => i >= 0);
+  if (a.join() !== b.join()) bad.push({ field: "pow", value: id, page: a.length, indep: b.length, only: [...a.filter((i) => !b.includes(i)), ...b.filter((i) => !a.includes(i))].slice(0, 5).map((i) => built.engines[i].key) });
+}
+{
+  const a = page.map((k, i) => (L.matches(k, { ...F0, powNone: "1" }) ? i : -1)).filter((i) => i >= 0);
+  const b = mine.map((k, i) => (!powVals(k).length ? i : -1)).filter((i) => i >= 0);
+  if (a.join() !== b.join()) bad.push({ field: "pow", value: "none", page: a.length, indep: b.length });
+  const fc = L.facets(page);
+  if (fc.powNone !== b.length || fc.pow !== mine.length - b.length) bad.push({ field: "pow", value: "facets", page: [fc.pow, fc.powNone], indep: [mine.length - b.length, b.length] });
+  const src = { maker: 0, std: 0, cat: 0 };
+  built.engines.forEach((e, i) => { if (!powVals(mine[i]).length) return; if (sortStr(mine[i].pow) !== sortStr(mine0[i].pow)) src.maker++; else if (std.get(e.key) && S.groupOf("power", std.get(e.key))) src.std++; else src.cat++; });
+  console.log(`công suất động cơ: ${mine.length - b.length} có số (theo số hãng ${src.maker}, bản chuẩn NCC ${src.std}, chữ catalog ${src.cat}), ${b.length} chưa có số (${mine.filter((k) => (k.pow || []).length && !powVals(k).length).length} có ghi mà chữ không đọc ra số / không ghi đơn vị); ${powTried} khoảng lọc đã thử`);
+  table.push({ field: "pow", value: "none", label: "Chưa có số", models: a.length });
+  if (opt("--pow-tsv")) fs.writeFileSync(opt("--pow-tsv"), "khoa\tmodel\thang\tnguon\tpow\n" + built.engines.map((e, i) => [e.key, e.model, e.make || "", !powVals(mine[i]).length ? "chua-co-so" : sortStr(mine[i].pow) !== sortStr(mine0[i].pow) ? "so-hang" : std.get(e.key) && S.groupOf("power", std.get(e.key)) ? "ban-chuan" : "catalog", (mine[i].pow || []).join(" ")].join("\t")).join("\n") + "\n");
 }
 // Theo bản chuẩn / theo chữ nguồn: số model mỗi trường nhóm bản chuẩn thay đường cũ.
 const viaStd = Object.fromEntries(["cyl", "compr", "speed"].map((n) => [n, built.engines.filter((e) => std.get(e.key) && S.groupOf(n, std.get(e.key))).length]));
