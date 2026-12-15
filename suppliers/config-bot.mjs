@@ -1584,7 +1584,8 @@ export function modelFacts(cat, suppliers = [], { stdKeys = false } = {}) {
 // ("4 cylinder,inline"). Không đọc: dòng không có số / kiểu ("Type of Cylinders | V-Type", "Cylinder arrangement | In-line"), ô ít hơn
 // số cột ("Number of cylinders | 3 | 4" của 15 model), dung tích két nước ("Coolant Capacity ( In radiator)": của két, không phải động cơ),
 // tốc độ, và ô có dạng mà khoá của catalog không nhận (`CAT.SPEC[key].ok`: mecca "6/L", HD "1.794 liter"; không nới luật ở đây).
-// Không vào bản chuẩn / build(): chỉ Gợi ý cấu hình.
+// Không vào build() (bản ghi catalog); bản chuẩn dựng từ modelFacts (std-engine / spec-standard) nhận fact `sheet` của tờ chính hãng như
+// mọi tờ hãng: 15/12/2026 chỉ DM01VP / DM01PP thêm nén "17.0 : 1" (hd-hyundai-infracore n1008).
 const G129_1 = [76, "| | Model OUTPUT | QTA8V-EG1230D | QTA10V-EG1670D | QTA12VEG1960D | QTA16V-EG2220D | QTA16V-EG2440D"];
 const G129_2 = [92, "| | Model OUTPUT | Q TA16V-EG2660D | Q TA20V-EG2950D | Q TA20V-EG3100D | Q TA20V-EG3200D | QTA20V-EG3330D"];
 const G129_ROWS = (b) => (b === 1
