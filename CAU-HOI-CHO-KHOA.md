@@ -2,11 +2,11 @@
 
 Tệp do `cong-cu/cau-hoi.mjs` gộp từ `cau-hoi/*.md`, đừng sửa tay.
 
-## Chưa hỏi Khoa (0)
+## Chưa hỏi Khoa (1)
+- sua-1723 · C1 | không chặn: #1723 | Tờ Stamford HCI634H n1095 là tờ cuộn dây 07 (600 V, 60 Hz) và ghi dao động điện áp ±0,5 %. Gợi ý dùng số này cho cả HSMT 380 V 50 Hz, vì fact không phân biệt cuộn dây: 4 dòng HCI634H ở IB2400602840#1 vào top 30 (+300, từ "trượt" thành "cần xác nhận"). Có chấp nhận số dao động điện áp của tờ khác cuộn dây / điện áp không? | Chấp nhận: chỉ chuyển thành "cần xác nhận", không cộng điểm đạt, và ±0,5 % là số của AVR, không theo cuộn dây.
+
+## Đã hỏi, chờ Khoa đáp (0)
 - (không có)
 
-## Đã hỏi, chờ Khoa đáp (1)
-- soat-1730-1731-1735 · S1 | không chặn: #1735 | IB2600219527 (HSMT ghi tổ máy "Xuất xứ: Nhóm các nước thuộc OECD/G20", đầu phát "xuất xứ nhóm nước OECD/G20"): #1735 coi vế OECD/G20 cũng là nhóm mở rộng như "G7, OECD, NICs" (hết lọc g20 không gồm Trung Quốc; thương hiệu G7 vẫn đòi), chưa có quyết định riêng của Khoa cho chữ "OECD/G20". Chấp nhận? | Đề xuất: chấp nhận (cùng lý do: OECD ⊃ G7, danh mục không có danh sách nước OECD, G20 thật có cả Trung Quốc); nếu không thì giữ lọc g20 cho riêng vế này.
-
-## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (0)
-- (không có)
+## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (1)
+- nghiem-thu/sua-1723.md
