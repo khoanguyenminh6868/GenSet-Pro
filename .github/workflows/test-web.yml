@@ -38,10 +38,34 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       # Test khói: web/index.html thật + DB giả (fake-shim.js, fixtures/seed.json), không mạng ngoài.
-      - run: npx playwright test
+      # Ca "không mất chữ" (dữ liệu thật, 6 bề rộng × sáng / tối; loc-dong-co-cs) chạy ở job khong-cat-chu bên dưới (song song, job này đã ~10 phút).
+      - run: npx playwright test --grep-invert "không mất chữ"
       - if: failure()
         uses: actions/upload-artifact@v4
         with:
           name: playwright-traces
+          path: web/test/test-results
+          retention-days: 7
+  # Hàng ô lọc tab Động cơ không chữ nào bị cắt (loc-dong-co-cs, Khoa 15/12/2026): mọi NCC của suppliers/cn, 360–1920 px, sáng + tối.
+  khong-cat-chu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: web/test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/test/package-lock.json
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test loc-dong-co-cs.spec.mjs --grep "không mất chữ"
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-traces-khong-cat-chu
           path: web/test/test-results
           retention-days: 7

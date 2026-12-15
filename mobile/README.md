@@ -19,6 +19,11 @@ Workflow `mobile` (chạy trên PR đụng `mobile/`, hoặc bấm Run workflow)
 2. Mở https://genset-pro-web.vercel.app/vnegp.user.js bằng Safari → nút tiện ích cạnh thanh địa chỉ → Userscripts → bấm dòng mời cài.
 3. Mở gói thầu trên muasamcong: bấm nút tải của trang, hoặc nút vàng "Tệp của gói". Tệp nằm ở mục Tải về của Safari.
 
+Cùng tệp đó chạy trên **Android** với Firefox + tiện ích Violentmonkey (Edge + Tampermonkey cũng nhận userscript, chưa thử):
+cài Violentmonkey từ addons.mozilla.org trong Firefox, mở link trên bằng Firefox → Install, rồi mở gói thầu.
+Trên Android script tự tải tệp và lưu vào thư mục Download, trang gói đứng yên. Firefox Android luôn mở PDF trong trình xem (thẻ mới,
+Mozilla không cho tắt): bấm Download ở đầu thẻ đó rồi đóng thẻ. Job `firefox` của CI thử đúng cách này trên máy ảo với gói thật.
+
 ## Sửa mã
 Node ≥ 20.19.4. `npm ci`, `npm run gen` (sau khi sửa `page/bridge.js` hoặc `bot/genbid-hsmt/files-extract.js`), `npm test`.
 Mã chạy trong trang phải là chuỗi ở `src/generated.js`, đừng dùng `hàm.toString()` (Hermes bản phát hành trả `[bytecode]`).

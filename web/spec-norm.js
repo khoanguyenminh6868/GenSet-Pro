@@ -663,7 +663,9 @@
   // volts. The unit is read only when the cell, label or header writes it ("V" / "VDC" / "volt"); a bare figure is kept with missing "unit".
   function elecv(spec, ctx, r) {
     const L = nf(spec.label), V = nf(spec.value), H = ctx.hUnit || "";
-    const m = V.match(/^(?:v?dc\s*)?(\d{1,2}(?:\.\d)?)\s*(?:v\s*dc|vdc|volts?|v)?(?:\s*dc)?$/i);
+    // "24-volt, negative ground" / "12 volt, negative ground" (tờ Cummins, so-hang-tiep A): chữ "volt" sau gạch nối, và câu cực âm nối
+    // mát (không phải số) sau dấu phẩy.
+    const m = V.match(/^(?:v?dc\s*)?(\d{1,2}(?:\.\d)?)\s*(?:-\s*volts?|v\s*dc|vdc|volts?|v)?(?:\s*dc)?(?:\s*,\s*negative\s+ground)?$/i);
     if (!m) return miss(r, "value");
     r.num = Number(m[1]);
     r.unit = /\d\s*(?:v|volts?)\b|\bv\s*dc|\bvdc|\bdc\s*\d|volt/i.test(V) || /\(\s*v\s*\)|\bvdc\b|volt|\bv\b|伏/i.test(L + " " + H) ? "VDC" : null;
