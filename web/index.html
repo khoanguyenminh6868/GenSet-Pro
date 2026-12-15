@@ -5450,7 +5450,9 @@ function catEngSplit(g, mk) {
   if (!catStdShown(g.std).every((t) => after.has(t))) return null;
   const items = (o) => Object.values(o).flat().filter((it) => it && typeof it === "object");
   const nccItems = items(sp.ncc), ids = new Set(nccItems.filter((it) => it.origin !== "one-source").flatMap((it) => it.ids || []));
-  const mkVals = mg ? [...mg.values.map((v) => ({ label: v.label, note: v.conds?.some((c) => c.label) ? `điều kiện: ${v.conds.map((c) => c.label).filter(Boolean).join(", ")}` : "" })),
+  // Công suất: cùng số hãng ghi "kWm" / "kW net" cùng mức → một ô (gop-nhan-dong-co, GenbidToMay.mkPowerMerge; chữ từng tờ ở ghi chú).
+  const TM = window.GenbidToMay, merge = g.sname === "power" && TM?.mkPowerMerge;
+  const mkVals = mg ? [...(merge ? TM.mkPowerMerge(mg.values, sp.mk) : mg.values.map((v) => ({ label: v.label, note: v.conds?.some((c) => c.label) ? `điều kiện: ${v.conds.map((c) => c.label).filter(Boolean).join(", ")}` : "" }))),
     ...(mg.layouts || []).map((l) => ({ label: `Bố trí xi lanh: ${l.vi}`, note: "" }))] : [];
   const nv = ng ? ng.values.map((v) => ({ ...v, value: v.label })) : [];
   return { mk: mkVals, maker: catMkName(items(sp.mk).flatMap((it) => it.ids || [])), nccHtml: ng ? catStdGroupHtml({ ...g, std: ng, values: nv }) : "", n: nv.length, ids, one: nv.filter((v) => v.oneSource).length };
