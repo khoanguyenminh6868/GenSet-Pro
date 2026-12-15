@@ -67,8 +67,11 @@ test("partOriginOfHsmt: thương hiệu hay nơi sản xuất cho từng bộ ph
   assert.equal(P("Động cơ: Xuất xứ và thương hiệu: Xuất xứ nhà thầu đề xuất; thương hiệu thuộc các nước G7 hoặc EU, có giấy chứng nhận CE").engine, "brand");
   // IB2500084609: thương hiệu G7, xuất xứ ASEAN (có "ưu tiên" ở mệnh đề khác).
   assert.equal(P("Phần I - Máy 15kVA/16.5kVA 3 pha: Động cơ - hãng, thương hiệu, xuất xứ: Chọn hãng động cơ phù hợp công suất, ưu tiên Kubota, Yanmar, Perkin…; thương hiệu G7; xuất xứ khối các nước ASEAN").engine, "brand");
-  // IB2600219527: thương hiệu G7 + xuất xứ G20 → nơi sản xuất.
-  assert.equal(P("Hạng mục 1 - Đầu phát: Thương hiệu, xuất xứ: Thương hiệu thuộc nhóm nước G7; xuất xứ nhóm nước OECD/G20").alternator, "origin");
+  // IB2600219527: thương hiệu G7 + xuất xứ OECD/G20. Từ sua-nho-1512-2 PR 3 (Khoa 15/12/2026): vế "xuất xứ OECD/G20" là nhóm mở rộng,
+  // không còn là luật của bộ phận → chỉ còn vế thương hiệu G7.
+  assert.equal(P("Hạng mục 1 - Đầu phát: Thương hiệu, xuất xứ: Thương hiệu thuộc nhóm nước G7; xuất xứ nhóm nước OECD/G20").alternator, "brand");
+  // Xuất xứ G20 không kèm OECD vẫn là nơi sản xuất.
+  assert.equal(P("Hạng mục 1 - Đầu phát: Thương hiệu, xuất xứ: Thương hiệu thuộc nhóm nước G7; xuất xứ nhóm nước G20").alternator, "origin");
   // IB2600465110: "thương hiệu xuất xứ" là nước của thương hiệu.
   assert.equal(P("Máy 12,5 kVA: Động cơ - Xuất xứ: Có thương hiệu xuất xứ thuộc nhóm các nước G7").engine, "brand");
   // IB2600337362: "Xuất xứ hãng sản xuất" là nước của hãng.
