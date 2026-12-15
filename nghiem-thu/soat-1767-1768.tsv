@@ -1,0 +1,234 @@
+pr	phan	ncc:tệp:dòng nguồn	khoá	nhãn	ô nguồn	trước	sau	kiểm độc lập
+#1768	o-nguon	gfe-power:1013:63	coolant	Total coolant capacity, litres (US gal)*	223 (58.9)	missing:value	223 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	gfe-power:1013:63	coolant	Total coolant capacity, litres (US gal)*	233 (61.6)	missing:value	233 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1003:23	oil	Total lubricating oil capacity, litres (US gal)	41 (9)	missing:value	41 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1003:25	coolant	Total coolant capacity, litres (US gal)	30 (7.9)	missing:value	30 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1003:40	oil	Total lubricating oil capacity, litres (US gal)	41 (9)	missing:value	41 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1003:42	coolant	Total coolant capacity, litres (US gal)	30 (7.9)	missing:value	30 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1003:62	oil	Total lubricating oil capacity, litres (US gal)	41 (9)	missing:value	41 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1003:64	coolant	Total coolant capacity, litres (US gal)	30 (7.9)	missing:value	30 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1003:84	oil	Total lubricating oil capacity, litres (US gal)	41 (9)	missing:value	41 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1003:86	coolant	Total coolant capacity, litres (US gal)	30 (7.9)	missing:value	30 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1003:106	oil	Total lubricating oil capacity, litres (US gal)	41 (9)	missing:value	41 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1003:108	coolant	Total coolant capacity, litres (US gal)	30 (7.9)	missing:value	30 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1003:179	coolant	Total coolant capacity, litres (US gal)	30 (7.9)	missing:value	30 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1004:25	coolant	Total coolant capacity, litres (US gal)	33 (8.7)	missing:value	33 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1004:89	coolant	Total coolant capacity, litres (US gal)	33 (8.7)	missing:value	33 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1005:24	oil	Total lubricating oil capacity, litres (US gal)	7 (2)	missing:value	7 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1005:26	coolant	Total coolant capacity, litres (US gal)	12.8 (3.4)	missing:value	12.8 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1005:43	oil	Total lubricating oil capacity, litres (US gal)	7 (2)	missing:value	7 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1005:45	coolant	Total coolant capacity, litres (US gal)	12.8 (3.4)	missing:value	12.8 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1005:61	oil	Total lubricating oil capacity, litres (US gal)	8.0 (2.1)	missing:value	8 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1005:63	coolant	Total coolant capacity, litres (US gal)	12.6 (3.3)	missing:value	12.6 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1005:79	oil	Total lubricating oil capacity, litres (US gal)	8.0 (2.1)	missing:value	8 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1005:81	coolant	Total coolant capacity, litres (US gal)	12.6 (3.3)	missing:value	12.6 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1005:97	oil	Total lubricating oil capacity, litres (US gal)	8.0 (2.1)	missing:value	8 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1005:99	coolant	Total coolant capacity, litres (US gal)	12.6 (3.3)	missing:value	12.6 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1005:114	oil	Total lubricating oil capacity, litres (US gal)	8.0 (2.1)	missing:value	8 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1005:116	coolant	Total coolant capacity, litres (US gal)	12.6 (3.3)	missing:value	12.6 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1005:136	oil	Total lubricating oil capacity, litres (US gal)	8.0 (2.1)	missing:value	8 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1005:138	coolant	Total coolant capacity, litres (US gal)	12.6 (3.3)	missing:value	12.6 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1005:225	coolant	Total coolant capacity, litres (US gal)	12.8 (3.4)	missing:value	12.8 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1005:225	coolant	Total coolant capacity, litres (US gal)	12.6 (3.3)	missing:value	12.6 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1007:23	oil	Total lubricating oil capacity, litres (US gal)	18 (4.7)	missing:value	18 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1007:25	coolant	Total coolant capacity, litres (US gal)	21 (5.5)	missing:value	21 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1007:45	oil	Total lubricating oil capacity, litres (US gal)	18 (4.7)	missing:value	18 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1007:47	coolant	Total coolant capacity, litres (US gal)	21 (5.5)	missing:value	21 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1007:67	oil	Total lubricating oil capacity, litres (US gal)	18 (4.7)	missing:value	18 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1007:69	coolant	Total coolant capacity, litres (US gal)	21 (5.5)	missing:value	21 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1007:89	oil	Total lubricating oil capacity, litres (US gal)	18 (4.7)	missing:value	18 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1007:91	coolant	Total coolant capacity, litres (US gal)	21 (5.5)	missing:value	21 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1007:167	coolant	Total coolant capacity, litres (US gal)	21 (5.5)	missing:value	21 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1020:28	oil	Total lubricating oil capacity, litres (US gal)	62 (16.4)	missing:value	62 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1020:30	coolant	Total coolant capacity, litres (US gal)	61 (16.1)	missing:value	61 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1020:51	oil	Total lubricating oil capacity, litres (US gal)	62 (16.4)	missing:value	62 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1020:53	coolant	Total coolant capacity, litres (US gal)	61 (16.1)	missing:value	61 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1020:74	oil	Total lubricating oil capacity, litres (US gal)	68 (18)	missing:value	68 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1020:76	coolant	Total coolant capacity, litres (US gal)	110 (29)	missing:value	110 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1020:92	oil	Total lubricating oil capacity, litres (US gal)	68 (18)	missing:value	68 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1020:94	coolant	Total coolant capacity, litres (US gal)	110 (29)	missing:value	110 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1020:168	coolant	Total coolant capacity, litres (US gal)	61 (16.1)	missing:value	61 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1020:168	coolant	Total coolant capacity, litres (US gal)	110 (29)	missing:value	110 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1021:25	oil	Total lubricating oil capacity, litres (US gal)	74 (19.5)	missing:value	74 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1021:27	coolant	Total coolant capacity, litres (US gal)	74 (19.5)	missing:value	74 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1021:106	coolant	Total coolant capacity, litres (US gal)	74 (19.5)	missing:value	74 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1022:27	oil	Total lubricating oil capacity, litres (US gal)	157.5 (41.6)	missing:value	157.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1022:29	coolant	Total coolant capacity, litres (US gal)	223 (58.9)	missing:value	223 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1022:44	oil	Total lubricating oil capacity, litres (US gal)	157.5 (41.6)	missing:value	157.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1022:46	coolant	Total coolant capacity, litres (US gal)	223 (58.9)	missing:value	223 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1022:66	oil	Total lubricating oil capacity, litres (US gal)	157.5 (41.6)	missing:value	157.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1022:68	coolant	Total coolant capacity, litres (US gal)	223 (58.9)	missing:value	223 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1022:87	oil	Total lubricating oil capacity, litres (US gal)	157.5 (41.6)	missing:value	157.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1022:89	coolant	Total coolant capacity, litres (US gal)	233 (61.6)	missing:value	233 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1022:161	coolant	Total coolant capacity, litres (US gal)*	223 (58.9)	missing:value	223 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1022:161	coolant	Total coolant capacity, litres (US gal)*	233 (61.6)	missing:value	233 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1046:61	coolant	Total coolant capacity, litres (US gal)	270 (71)	missing:value	270 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1046:165	oil	Total lubricating oil capacity, litres (US gal)	237 (63)	missing:value	237 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1046:167	coolant	Total coolant capacity, litres (US gal)	270 (71)	missing:value	270 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1046:182	oil	Total lubricating oil capacity, litres (US gal)	237 (63)	missing:value	237 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1046:184	coolant	Total coolant capacity, litres (US gal)	270 (71)	missing:value	270 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1046:199	oil	Total lubricating oil capacity, litres (US gal)	237 (63)	missing:value	237 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1046:201	coolant	Total coolant capacity, litres (US gal)	270 (71)	missing:value	270 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1046:267	coolant	Total coolant capacity, litres (US gal)	270 (71)	missing:value	270 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1048:73	coolant	Total coolant capacity, litres (US gal)	21 (5.5)	missing:value	21 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1048:183	oil	Total lubricating oil capacity, litres (US gal)	16.5 (4.4)	missing:value	16.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1048:185	coolant	Total coolant capacity, litres (US gal)	21 (5.5)	missing:value	21 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1048:206	oil	Total lubricating oil capacity, litres (US gal)	16.5 (4.4)	missing:value	16.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1048:208	coolant	Total coolant capacity, litres (US gal)	21 (5.5)	missing:value	21 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1048:229	oil	Total lubricating oil capacity, litres (US gal)	16.5 (4.4)	missing:value	16.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1048:231	coolant	Total coolant capacity, litres (US gal)	21 (5.5)	missing:value	21 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1048:252	oil	Total lubricating oil capacity, litres (US gal)	16.5 (4.4)	missing:value	16.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1048:254	coolant	Total coolant capacity, litres (US gal)	21 (5.5)	missing:value	21 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1048:333	coolant	Total coolant capacity, litres (US gal)	21 (5.5)	missing:value	21 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1050:72	coolant	Total coolant capacity, litres (US gal)	16.5 (4.3)	missing:value	16.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1050:72	coolant	Total coolant capacity, litres (US gal)	17 (4.5)	missing:value	17 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1050:175	oil	Total lubricating oil capacity, litres (US gal)	8.4 (2.2)	missing:value	8.4 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1050:177	coolant	Total coolant capacity, litres (US gal)	16.5 (4.3)	missing:value	16.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1050:193	oil	Total lubricating oil capacity, litres (US gal)	8.4 (2.2)	missing:value	8.4 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1050:195	coolant	Total coolant capacity, litres (US gal)	17 (4.5)	missing:value	17 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1050:216	oil	Total lubricating oil capacity, litres (US gal)	8.4 (2.2)	missing:value	8.4 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1050:218	coolant	Total coolant capacity, litres (US gal)	17 (4.5)	missing:value	17 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1050:301	coolant	Total coolant capacity, litres (US gal)	16.5 (4.3)	missing:value	16.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1050:301	coolant	Total coolant capacity, litres (US gal)	17 (4.5)	missing:value	17 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1053:64	coolant	Total coolant capacity, litres (US gal)	38 (10.0)	missing:value	38 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1053:175	coolant	Total coolant capacity, litres (US gal)	38 (10.0)	missing:value	38 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1053:250	coolant	Total coolant capacity, litres (US gal)	38 (10.0)	missing:value	38 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1054:62	coolant	Total coolant capacity, litres (US gal)	38 (10.0)	missing:value	38 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1054:170	coolant	Total coolant capacity, litres (US gal)	38 (10.0)	missing:value	38 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1054:238	coolant	Total coolant capacity, litres (US gal)	38 (10.0)	missing:value	38 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1060:64	coolant	Total coolant capacity, litres (US gal)	140 (37)	missing:value	140 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1060:178	oil	Total lubricating oil capacity, litres (US gal)	153 (40)	missing:value	153 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1060:191	oil	Total lubricating oil capacity, litres (US gal)	153 (40)	missing:value	153 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1060:204	oil	Total lubricating oil capacity, litres (US gal)	153 (40)	missing:value	153 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1060:273	coolant	Total coolant capacity, litres (US gal)	140 (37)	missing:value	140 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1061:67	coolant	Total coolant capacity, litres (US gal)	120 (31.7)	missing:value	120 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1061:175	oil	Total lubricating oil capacity, litres (US gal)	113.4 (30)	missing:value	113.4 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1061:188	oil	Total lubricating oil capacity, litres (US gal)	113.4 (30)	missing:value	113.4 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1061:260	coolant	Total coolant capacity, litres (US gal)	120 (31.7)	missing:value	120 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1063:64	coolant	Total coolant capacity, litres (US gal)	15.7 (4.1)	missing:value	15.7 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1063:171	oil	Total lubricating oil capacity, litres (US gal)	10.7 (2.8)	missing:value	10.7 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1063:173	coolant	Total coolant capacity, litres (US gal)	15.7 (4.1)	missing:value	15.7 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1063:242	coolant	Total coolant capacity, litres (US gal)	15.7 (4.1)	missing:value	15.7 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1064:57	coolant	Total coolant capacity, litres (US gal)	233 (61.55)	missing:value	233 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1064:176	oil	Total lubricating oil capacity, litres (US gal)	157.5 (41.60)	missing:value	157.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1064:178	coolant	Total coolant capacity, litres (US gal)	233 (61.55)	missing:value	233 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1064:191	oil	Total lubricating oil capacity, litres (US gal)	157.5 (41.60)	missing:value	157.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1064:193	coolant	Total coolant capacity, litres (US gal)	233 (61.55)	missing:value	233 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1064:206	oil	Total lubricating oil capacity, litres (US gal)	157.5 (41.60)	missing:value	157.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1064:208	coolant	Total coolant capacity, litres (US gal)	233 (61.55)	missing:value	233 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1064:221	oil	Total lubricating oil capacity, litres (US gal)	157.5 (41.60)	missing:value	157.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1064:223	coolant	Total coolant capacity, litres (US gal)	233 (61.55)	missing:value	233 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1064:283	coolant	Total coolant capacity, litres (US gal)	233 (61.55)	missing:value	233 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1066:60	coolant	Total coolant capacity, litres (US gal)	33 (8.7)	missing:value	33 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1070:68	coolant	Total coolant capacity, litres (US gal)	10.2 (2.7)	missing:value	10.2 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1070:161	oil	Total lubricating oil capacity, litres (US gal)	8.3 (2.2)	missing:value	8.3 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1070:163	coolant	Total coolant capacity, litres (US gal)	10.2 (2.7)	missing:value	10.2 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1070:183	oil	Total lubricating oil capacity, litres (US gal)	8.3 (2.2)	missing:value	8.3 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1070:185	coolant	Total coolant capacity, litres (US gal)	10.2 (2.7)	missing:value	10.2 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1070:205	oil	Total lubricating oil capacity, litres (US gal)	8.3 (2.2)	missing:value	8.3 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1070:207	coolant	Total coolant capacity, litres (US gal)	10.2 (2.7)	missing:value	10.2 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1077:65	coolant	Total coolant capacity, litres (US gal)	19.5 (5.15)	missing:value	19.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1077:173	coolant	Total coolant capacity, litres (US gal)	19.5 (5.15)	missing:value	19.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1079:64	coolant	Total coolant capacity, litres (US gal)	32.3 (8.5)	missing:value	32.3 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1079:174	coolant	Total coolant capacity, litres (US gal)	32.3 (8.5)	missing:value	32.3 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1079:197	coolant	Total coolant capacity, litres (US gal)	32.3 (8.5)	missing:value	32.3 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1080:60	coolant	Total coolant capacity, litres (US gal)	33 (8.7)	missing:value	33 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1080:155	coolant	Total coolant capacity, litres (US gal)	33 (8.7)	missing:value	33 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1081:59	coolant	Total coolant capacity, litres (US gal)	36 (9.5)	missing:value	36 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1081:154	coolant	Total coolant capacity, litres (US gal)	36 (9.5)	missing:value	36 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1081:172	coolant	Total coolant capacity, litres (US gal)	36 (9.5)	missing:value	36 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1082:61	coolant	Total coolant capacity, litres (US gal)	51 (13.5)	missing:value	51 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1082:179	oil	Total lubricating oil capacity, litres (US gal)	40 (10.6)	missing:value	40 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1082:181	coolant	Total coolant capacity, litres (US gal)	51 (13.5)	missing:value	51 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1082:201	oil	Total lubricating oil capacity, litres (US gal)	40 (10.6)	missing:value	40 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1082:203	coolant	Total coolant capacity, litres (US gal)	51 (13.5)	missing:value	51 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1082:223	oil	Total lubricating oil capacity, litres (US gal)	40 (10.6)	missing:value	40 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1082:225	coolant	Total coolant capacity, litres (US gal)	51 (13.5)	missing:value	51 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1082:245	oil	Total lubricating oil capacity, litres (US gal)	40 (10.6)	missing:value	40 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1082:247	coolant	Total coolant capacity, litres (US gal)	51 (13.5)	missing:value	51 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1083:61	coolant	Total coolant capacity, litres (US gal)	51 (13.5)	missing:value	51 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1083:158	oil	Total lubricating oil capacity, litres (US gal)	40 (10.6)	missing:value	40 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1083:160	coolant	Total coolant capacity, litres (US gal)	51 (13.5)	missing:value	51 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1083:181	oil	Total lubricating oil capacity, litres (US gal)	40 (10.6)	missing:value	40 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1083:183	coolant	Total coolant capacity, litres (US gal)	51 (13.5)	missing:value	51 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1084:59	coolant	Total coolant capacity, litres (US gal)	51 (13.5)	missing:value	51 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1084:154	oil	Total lubricating oil capacity, litres (US gal)	40 (10.6)	missing:value	40 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1084:156	coolant	Total coolant capacity, litres (US gal)	51 (13.5)	missing:value	51 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1084:172	oil	Total lubricating oil capacity, litres (US gal)	40 (10.6)	missing:value	40 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1084:174	coolant	Total coolant capacity, litres (US gal)	51 (13.5)	missing:value	51 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1085:60	coolant	Total coolant capacity, litres (US gal)	51 (13.5)	missing:value	51 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1085:156	oil	Total lubricating oil capacity, litres (US gal)	40 (10.6)	missing:value	40 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1085:158	coolant	Total coolant capacity, litres (US gal)	51 (13.5)	missing:value	51 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1086:65	coolant	Total coolant capacity, litres (US gal)	63 (16.6)	missing:value	63 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1086:176	coolant	Total coolant capacity, litres (US gal)	63 (16.6)	missing:value	63 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1090:70	coolant	Total coolant capacity, litres (US gal)	61 (16.1)	missing:value	61 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1090:70	coolant	Total coolant capacity, litres (US gal)	110 (29)	missing:value	110 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1090:213	coolant	Total coolant capacity, litres (US gal)	61 (16.1)	missing:value	61 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1090:235	coolant	Total coolant capacity, litres (US gal)	61 (16.1)	missing:value	61 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1090:257	coolant	Total coolant capacity, litres (US gal)	61 (16.1)	missing:value	61 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1090:279	coolant	Total coolant capacity, litres (US gal)	110 (29)	missing:value	110 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1090:301	coolant	Total coolant capacity, litres (US gal)	110 (29)	missing:value	110 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1090:323	coolant	Total coolant capacity, litres (US gal)	110 (29)	missing:value	110 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1090:340	coolant	Total coolant capacity, litres (US gal)	110 (29)	missing:value	110 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1091:71	coolant	Total coolant capacity, litres (US gal)	74 (19.5)	missing:value	74 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1091:176	oil	Total lubricating oil capacity, litres (US gal)	74 (19.5)	missing:value	74 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1091:178	coolant	Total coolant capacity, litres (US gal)	74 (19.5)	missing:value	74 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1092:61	coolant	Total coolant capacity, litres (US gal)	11 (2.9)	missing:value	11 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1092:167	oil	Total lubricating oil capacity, litres (US gal)	72 (18.9)	missing:value	72 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1092:169	coolant	Total coolant capacity, litres (US gal)	11 (2.9)	missing:value	11 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1092:184	oil	Total lubricating oil capacity, litres (US gal)	72 (18.9)	missing:value	72 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1092:186	coolant	Total coolant capacity, litres (US gal)	11 (2.9)	missing:value	11 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1098:62	coolant	Total coolant capacity, litres (US gal)*	140 (37)	missing:value	140 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1098:172	oil	Total lubricating oil capacity, litres (US gal)	153 (40.4)	missing:value	153 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1098:174	coolant	Total coolant capacity, litres (US gal)	140 (37)	missing:value	140 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1098:189	oil	Total lubricating oil capacity, litres (US gal)	153 (40.4)	missing:value	153 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1098:191	coolant	Total coolant capacity, litres (US gal)	140 (37)	missing:value	140 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1098:206	oil	Total lubricating oil capacity, litres (US gal)	153 (40.4)	missing:value	153 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1098:208	coolant	Total coolant capacity, litres (US gal)	140 (37)	missing:value	140 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1099:65	coolant	Total coolant capacity, litres (US gal)*	173 (45.7)	missing:value	173 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1099:182	oil	Total lubricating oil capacity, litres (US gal)	157.5 (41.6)	missing:value	157.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1099:184	coolant	Total coolant capacity, litres (US gal)	173 (45.7)	missing:value	173 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1099:204	oil	Total lubricating oil capacity, litres (US gal)	157.5 (41.6)	missing:value	157.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1099:206	coolant	Total coolant capacity, litres (US gal)	173 (45.7)	missing:value	173 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1099:226	oil	Total lubricating oil capacity, litres (US gal)	157.5 (41.6)	missing:value	157.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1099:228	coolant	Total coolant capacity, litres (US gal)	173 (45.7)	missing:value	173 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1100:61	coolant	Total coolant capacity, litres (US gal)	316 (85)	missing:value	316 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1100:158	oil	Total lubricating oil capacity, litres (US gal)	237 (63)	missing:value	237 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1100:160	coolant	Total coolant capacity, litres (US gal)	316 (85)	missing:value	316 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1100:175	oil	Total lubricating oil capacity, litres (US gal)	237 (63)	missing:value	237 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1100:177	coolant	Total coolant capacity, litres (US gal)	316 (85)	missing:value	316 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1115:68	coolant	Total coolant capacity, litres (US gal)	8.2 (2.2)	missing:value	8.2 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1115:178	coolant	Total coolant capacity, litres (US gal)	8.2 (2.2)	missing:value	8.2 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1116:64	coolant	Total coolant capacity, litres (US gal)	120 (31.7)	missing:value	120 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1116:172	oil	Total lubricating oil capacity, litres (US gal)	113.4 (30)	missing:value	113.4 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1116:186	oil	Total lubricating oil capacity, litres (US gal)	113.4 (30)	missing:value	113.4 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1117:64	coolant	Total coolant capacity, litres (US gal)	140 (37)	missing:value	140 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1117:178	oil	Total lubricating oil capacity, litres (US gal)	153 (40)	missing:value	153 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1117:192	oil	Total lubricating oil capacity, litres (US gal)	153 (40)	missing:value	153 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1117:206	oil	Total lubricating oil capacity, litres (US gal)	153 (40)	missing:value	153 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1118:56	coolant	Total coolant capacity, litres (US gal)	140 (37)	missing:value	140 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1118:159	oil	Total lubricating oil capacity, litres (US gal)	153 (40.4)	missing:value	153 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1118:161	coolant	Total coolant capacity, litres (US gal)	140 (37)	missing:value	140 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1118:173	oil	Total lubricating oil capacity, litres (US gal)	153 (40.4)	missing:value	153 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1118:175	coolant	Total coolant capacity, litres (US gal)	140 (37)	missing:value	140 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1119:59	coolant	Total coolant capacity, litres (US gal)	233 (61.55)	missing:value	233 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1119:179	oil	Total lubricating oil capacity, litres (US gal)	157.5 (41.60)	missing:value	157.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1119:181	coolant	Total coolant capacity, litres (US gal)	233 (61.55)	missing:value	233 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1119:193	oil	Total lubricating oil capacity, litres (US gal)	157.5 (41.60)	missing:value	157.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1119:195	coolant	Total coolant capacity, litres (US gal)	233 (61.55)	missing:value	233 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1119:207	oil	Total lubricating oil capacity, litres (US gal)	157.5 (41.60)	missing:value	157.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1119:209	coolant	Total coolant capacity, litres (US gal)	233 (61.55)	missing:value	233 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1119:221	oil	Total lubricating oil capacity, litres (US gal)	157.5 (41.60)	missing:value	157.5 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1119:223	coolant	Total coolant capacity, litres (US gal)	233 (61.55)	missing:value	233 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1124:70	coolant	Total coolant capacity, litres (US gal)	15.7 (4.1)	missing:value	15.7 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1124:189	oil	Total lubricating oil capacity, litres (US gal)	10.7 (2.8)	missing:value	10.7 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1768	o-nguon	perkins:1124:191	coolant	Total coolant capacity, litres (US gal)	15.7 (4.1)	missing:value	15.7 L	đúng: nhãn litres (US gal), ô A (B) → A L, dòng nguồn chứa ô
+#1767	o-nguon	aurora-generators:1002:58	emission	Emissions	U.S. EPA T4i Stationary & CARB	EPA Tier|4	EPA Tier|4i	đúng chữ nguồn 4i; ô này KHÔNG vào bản chuẩn / màn (tờ mpmc không có mục khí thải)
+#1767	o-nguon	mpmc-powertech:1158:62	emission	Emission Certification	Tier 4i	?|4	?|4i	đúng chữ nguồn 4i; ô này KHÔNG vào bản chuẩn / màn (tờ mpmc không có mục khí thải)
+#1767	o-nguon	mpmc-powertech:1171:62	emission	Emission Certification	Tier 4i	?|4	?|4i	đúng chữ nguồn 4i; ô này KHÔNG vào bản chuẩn / màn (tờ mpmc không có mục khí thải)
+#1767	o-catalog	aurora-generators (bản ghi catalog)	emission	Emissions	U.S. EPA T4i Stationary & CARB	4	4i	đúng chữ nguồn 4i
+#1767	o-catalog	wiseke-taizhou (bản ghi catalog)	emission	Emission	Tier 4i	4	4i	đúng chữ nguồn 4i
+#1767	o-catalog	wiseke-taizhou (bản ghi catalog)	emission	Emission	Tier 4i	4	4i	đúng chữ nguồn 4i
+#1767	o-catalog	wiseke-taizhou (bản ghi catalog)	emission	Emission	Tier 4i	4	4i	đúng chữ nguồn 4i
+#1767	o-catalog	wiseke-taizhou (bản ghi catalog)	emission	Emission	Tier 4i	4	4i	đúng chữ nguồn 4i
+#1767	o-catalog	wiseke-taizhou (bản ghi catalog)	emission	Emission	Tier 4i	4	4i	đúng chữ nguồn 4i
