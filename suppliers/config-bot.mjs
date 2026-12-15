@@ -6247,6 +6247,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
     makerSheetChecks(c, result.requirements || [], { engine: factsOf(c, "engine"), alternator: factsOf(c, "alternator") }, { hsmtCompr });
     comprChecks(c, result.requirements || [], factsOf(c, "engine"), { hsmtCompr, comprReq: comprRun.req });
     govChecks(c, result.requirements || [], factsOf(c, "engine"));
+    // Xi lanh / tỉ số nén / điều tốc NCC của cấu hình không ghi mà NCC khác cùng mã ghi (ncc-khac-dong-co, Khoa 15/12/2026).
+    otherNccChecks(c, result.requirements || [], factsOf(c, "engine"), { row, sf, hsmtCompr, ...(sourcesDir ? { sourcesDir } : {}) });
     // Tốc độ quay (luat-dong-co-1512, Khoa 15/12/2026): dòng tổ máy → tờ hãng động cơ một tốc độ → Hz + số cực nguồn ghi.
     speedChecks(c, result.requirements || [], { row, sheet: c.engine?.model ? engSheets.get(CAT.keyOf(c.engine.model)) : null, sf, poles: [...altAttrs.filter((a) => a.key === "poles"), ...factsOf(c, "alternator").filter((f) => /\bpoles?\b|số cực|极数/i.test(f.label || ""))] });
     khoaRules(c, result.requirements || [], row, { origin });
@@ -9587,6 +9589,75 @@ export function speedChecks(c, reqs, ctx = {}) {
           : `Code ghi: HSMT yêu cầu tốc độ ${want}; nguồn của cấu hình ghi ${each}: có số thoả, có số không, cần xác nhận.` });
     if (ours) { if (was === undefined) delete x.was; else x.was = was; }
     if (x) delete x.conflict;
+  }
+  return c;
+}
+// ---------- Xi lanh / tỉ số nén / điều tốc theo NCC KHÁC cùng mã (ncc-khac-dong-co, Khoa 15/12/2026 duyệt sau #1774) ----------
+// HSMT yêu cầu số xi lanh / tỉ số nén / bộ điều tốc, check còn chưa rõ, ô của dòng / tờ tổ máy của cấu hình không ghi. Nguồn chấm: fact
+// của ĐÚNG mã động cơ (modelFacts theo khoá danh mục: không gộp biến thể / mã gần giống) của NCC của cấu hình (ownSuppliers: NCC của dòng
+// các bộ phận + c.suppliers; trang khác / tờ hãng của NCC đó, `ownNcc`), không có thì của NCC KHÁC (Khoa 15/12/2026) → nguyên văn, ghi
+// NCC + tệp:dòng (các ca "chưa rõ" của soát #1774 việc (b): số đã vào modelFacts nhưng luật cũ chỉ chấm khi các nguồn mâu thuẫn):
+//   mọi số đọc được cùng một giá trị (xi lanh: số đầu của ô; nén: comprFig; điều tốc: SW.govRead, bỏ ô của GOV_EXCEPTIONS) và cùng
+//   thoả / cùng không thoả (SHEET_CMP, như tờ hãng) → met / not_met; các NCC ghi khác nhau (hay một ô ghi cả hai kiểu điều tốc) →
+//   "cần xác nhận" (confirm, document), không chọn số nào. Yêu cầu không so được (xi lanh kèm "thẳng hàng / chữ V", nén không dấu và
+//   không là số chính xác…) → không đụng. Chỉ check chưa rõ / chưa có / check của chính luật này (lũy đẳng); check của luật khác
+//   (tờ hãng, tỉ số nén, điều tốc theo tờ hãng / dòng chào…), theo biến thể / bộ phận, mâu thuẫn: giữ.
+export const OTHER_NCC_RULE = "ncc-khac";
+const OTHER_NCC_CODES = { cylinders: "cyl", compression: "compr", governor: "gov" }, OTHER_NCC_VI = { cylinders: "số xi lanh", compression: "tỉ số nén", governor: "bộ điều tốc" };
+const SRC_LINES = new Map();
+// Số dòng (1-based) của `line` trong sources/<id>/<n>.md (dòng bằng đúng chữ, bỏ khoảng trắng hai đầu); không thấy → null.
+export function srcLineNo(supplierId, n, line, dir = path.join(ROOT, "sources")) {
+  const k = path.join(dir, String(supplierId), `${n}.md`);
+  if (!SRC_LINES.has(k)) { let t = null; try { t = fs.readFileSync(k, "utf8").split("\n").map((l) => l.replace(/\r$/, "").trim()); } catch {} SRC_LINES.set(k, t); }
+  const L = SRC_LINES.get(k), w = String(line || "").trim();
+  if (!L || !w) return null;
+  const i = L.indexOf(w);
+  return i < 0 ? null : i + 1;
+}
+// Dòng nguồn của một fact: chính `line` khi dòng có giá trị; tờ một tổ máy (line = dòng tiêu đề "| Genset Model | …") thì dòng ĐẦU của tệp
+// có cả nhãn lẫn giá trị của fact (so chữ thường, bỏ khoảng trắng thừa). Không thấy → null (chỉ ghi NCC [n]).
+export function srcLineOf(f, dir = path.join(ROOT, "sources")) {
+  const no = srcLineNo(f.supplierId, f.n, f.line, dir), val = String(f.value ?? "").trim(), lab = String(f.label ?? "").trim();
+  const sq = (t) => String(t).toLowerCase().replace(/\s+/g, " ");
+  if (no && sq(f.line).includes(sq(val))) return { no, text: String(f.line).trim() };
+  const L = SRC_LINES.get(path.join(dir, String(f.supplierId), `${f.n}.md`));
+  if (!L || !val) return null;
+  const i = L.findIndex((l) => sq(l).includes(sq(val)) && (!lab || sq(l).includes(sq(lab))));
+  return i < 0 ? null : { no: i + 1, text: L[i] };
+}
+const otherNccValue = (code, f, g = null) => (code === "cylinders" ? figsOf(f.value)[0] ?? null : code === "compression" ? comprFig(f.value) : g?.kind || null);
+export function otherNccChecks(c, reqs, facts = [], { row = null, sf = [], hsmtCompr = null, sourcesDir = path.join(ROOT, "sources") } = {}) {
+  if (!c.engine?.model) return c;
+  const own = ownSuppliers(c), model = c.engine.model;
+  for (const r of reqs || []) {
+    const code = codeOf(r), key = OTHER_NCC_CODES[code];
+    if (!key || (r.part && r.part !== "engine")) continue;
+    const x = (c.checks || []).find((y) => norm(y.item) === norm(r.item)), ours = x?.byCode && x.rule === OTHER_NCC_RULE;
+    if (x && !ours && (x.status !== "unclear" || x.byCode || x.version || x.parts?.length || x.conflict || x.govBoth || x.govConflict || x.makerBlocked)) continue;
+    // Ô của chính dòng / tờ tổ máy của cấu hình: agent đọc, không phải ca của luật này.
+    if ([...(row?.specs || []), ...(sf || [])].some((f) => f.key === key)) continue;
+    // Fact của NCC của cấu hình (trang khác của NCC đó, tờ chính hãng nó đăng) đi trước; không có thì của NCC khác.
+    const mine = facts.filter((f) => f.key === key && own.has(f.supplierId)), byOwn = mine.length > 0;
+    const others = byOwn ? mine : facts.filter((f) => f.key === key && !own.has(f.supplierId));
+    if (!others.length) continue;
+    const kinds = code === "governor" ? SW.govRead(others) : others.map((f) => ({ f })), list = kinds.map((g) => ({ f: g.f, v: otherNccValue(code, g.f, g) })).filter((g) => g.v != null);
+    if (!list.length) continue;
+    const exact = code === "compression" ? comprExactOf(r, hsmtCompr) : null;
+    const vals = [...new Set(list.map((g) => String(g.v)))], split = vals.length > 1 || vals.includes("both");
+    const fit = split ? [] : list.map((g) => SHEET_CMP[code](String(g.f.value), r.requirement || "", exact));
+    if (!split && (fit.some((b) => b == null) || new Set(fit).size !== 1)) continue;
+    const src = list.map((g) => { const at = srcLineOf(g.f, sourcesDir); return { supplierId: g.f.supplierId, n: g.f.n, line: g.f.line, value: String(g.f.value).trim(), ...(at ? { file: `${g.f.supplierId}/${g.f.n}.md`, lineNo: at.no, ...(at.text !== String(g.f.line || "").trim() ? { quote: at.text } : {}) } : {}) }; });
+    const each = src.map((s) => `${s.value} (${s.supplierId}${s.file ? ` ${s.file}:${s.lineNo}${s.quote ? ` "${s.quote}"` : ""}` : ` [${s.n}]`})`).join("; ");
+    const status = split ? "confirm" : fit[0] ? "met" : "not_met", f = src[0], was = ours ? x.was : undefined;
+    const head = byOwn ? `Code ghi: nguồn của nhà cung cấp của cấu hình ghi ${OTHER_NCC_VI[code]} của động cơ ${model}: ${each}`
+      : `Code ghi: nhà cung cấp của cấu hình không ghi ${OTHER_NCC_VI[code]} của động cơ ${model}; nhà cung cấp khác ghi cho đúng mã: ${each}`;
+    const note = split ? `${head}; các nguồn ghi khác nhau: cần xác nhận, không chọn số nào (Khoa 15/12/2026).`
+      : `${head}; HSMT yêu cầu ${r.requirement || r.quote || ""}: ${status === "met" ? "thoả" : "không thoả"} (${byOwn ? "theo nguồn của NCC" : "theo NCC khác"}, Khoa 15/12/2026).${exact != null ? ` ${COMPR_EXACT_NOTE(exact)}` : ""}`;
+    putCheck(c, x, { item: r.item, requirement: r.requirement || "", hsmtQuote: r.quote || "", offered: [...new Set(src.map((s) => s.value))].join(" / "), sourceQuote: f.line,
+      factSrc: { supplierId: f.supplierId, n: f.n, line: f.line }, part: "engine", level: r.level === "option" ? "option" : "core", status, ...(split ? { confirm: "document" } : {}),
+      byCode: true, rule: OTHER_NCC_RULE, otherNcc: src, ...(byOwn ? { ownNcc: true } : {}), note });
+    if (!byOwn) delete x?.ownNcc;
+    if (ours) { if (was === undefined) delete x.was; else x.was = was; if (!split) delete x.confirm; }
   }
   return c;
 }
