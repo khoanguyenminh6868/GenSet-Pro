@@ -79,9 +79,15 @@ test("(c) the cell's label three lines up", () => {
     "2 Nơi sản xuất Nhà thầu cung cấp thông tin đáp ứng",
     "II Yêu cầu về đầu phát", "Hãng sản xuất:", "Thuộc các nước", "1 bắt buộc đáp ứng", "nhóm G7, OECD,", "NICs",
   ];
-  assert.deepEqual(of(h).slice(0, 2), ["g7", "parts"]);
+  // sua-nho-1512-2 PR 3 (Khoa 15/12/2026): "G7, OECD, NICs" is the wider group: no group the engine must be of (ngoài G7 = cần xác nhận)
+  assert.equal(of(h), null);
+  // The label three lines up still read for a plain G7 cell
+  const g7 = h.map((x) => (x === "nhóm G7, OECD," ? "nhóm G7" : x)).filter((x) => x !== "NICs");
+  assert.deepEqual(of(g7).slice(0, 2), ["g7", "parts"]);
+  // The cell's next line only OECD / NICs ("nhóm G7," / "OECD, NICs") is the wider group too
+  assert.equal(of(g7.map((x) => (x === "nhóm G7" ? "nhóm G7," : x)).flatMap((x) => (x === "nhóm G7," ? [x, "OECD, NICs"] : [x]))), null);
   // Only the alternator's (under its section): no group of the engine, as before
-  assert.equal(of(h.slice(8)), null);
+  assert.equal(of(g7.slice(7)), null);
   // A label with a row between (a ":" on the lines between) is another row's: not taken
   assert.equal(of(["Xuất xứ:", "Tiêu chuẩn: ISO 8528", "1 bắt buộc", "nhóm G7"]), null);
   // A long line ending with ":" is no label alone
