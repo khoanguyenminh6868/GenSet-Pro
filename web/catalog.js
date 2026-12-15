@@ -9588,6 +9588,15 @@
       [185, "SP500GFS", "2506C-E15TAG1", "| Displacement:18.13L", "disp", "15 / 15 L / 15L (agestar, depco-power, fdk-energy, kaihua-genset +16 NCC)"],
     ].map(([n, genset, model, line, key, others]) => ({ supplierId: "supermaly", n, genset, line, act: "dropspec", keys: [key], khoa: "điều phối 15/12/2026 (brief C3, luật Khoa duyệt 14/12 câu C2)",
       why: `[supermaly n${n} ${model}] ô ${key} mâu thuẫn mọi nguồn khác (${others}): bỏ riêng ô này` })))
+    // C1 soát web-dot-6 c7 (điều phối duyệt 15/12/2026, nghiem-thu/soat-web-dot-6-c7.md nhánh dieu-phoi): trang viết dung tích "30,561L" /
+    // "22,921L" (dấu phẩy thập phân) mà bản chuẩn đọc 30561 / 22921 L. Bỏ riêng 3 ô này, KHÔNG sửa luật dấu phẩy chung. Dòng = hàng ĐÃ TÁCH;
+    // hàng nguồn nguyên văn "| Displacement:30,561L | Bore*Stroke: 160mm*190mm" (n171, n183), "| Displacement:22,921L | Bore*Stroke: 160mm*190mm" (n186).
+    .concat([
+      [171, "SP1000GFK", "4008TAG1A", "| Displacement:30,561L", "30.561 / 30.561L / 30.56 / 30.6 (agestar, genlitec, keypower, powerzoo +20 NCC)"],
+      [183, "SP1000GFK", "4008TAG1A", "| Displacement:30,561L", "30.561 / 30.561L / 30.56 / 30.6 (agestar, genlitec, keypower, powerzoo +20 NCC)"],
+      [186, "SP825GFS", "4006-23TAG2A", "| Displacement:22,921L", "22.921 / 22.92 L / 22.9 / 23 (agestar, depco-power, genlitec, keypower +30 NCC)"],
+    ].map(([n, genset, model, line, others]) => ({ supplierId: "supermaly", n, genset, line, act: "dropspec", keys: ["disp"], khoa: "điều phối 15/12/2026 (C1 soát web-dot-6 c7)",
+      why: `[supermaly n${n} ${model}] ô disp viết dấu phẩy thập phân, bản chuẩn đọc thành ${line.includes("30,561") ? "30561" : "22921"} L (nguồn khác: ${others}): bỏ riêng ô này` })))
     // C3: n128 trang "Perkins 12.5KVA" ghi tên tổ máy "SP825GFS" (= tổ máy 825 kVA 4006-23TAG2A của n186) cho máy 12.5 kVA / 403A-15G2: tên tổ
     // máy sai, không đoán tên đúng → không dựng bản ghi cho khối này (bản ghi n186 giữ).
     .concat([{ supplierId: "supermaly", n: 128, genset: "SP825GFS", line: "| Power：12.5KVA", act: "drop", khoa: "điều phối 15/12/2026 (brief C3)",

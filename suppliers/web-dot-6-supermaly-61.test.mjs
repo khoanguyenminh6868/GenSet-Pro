@@ -38,6 +38,20 @@ test("C3 ô mâu thuẫn mọi nguồn bỏ riêng; ô khác giữ", () => {
   assert.deepEqual([sp(e, "disp"), sp(e, "compr"), e.power.rated.kVA], [undefined, undefined, 450]);
 });
 
+test("C1 soát c7: dung tích dấu phẩy thập phân (30,561L / 22,921L) bỏ riêng 3 ô; ô khác của bản ghi giữ", () => {
+  for (const [n, g, m, l] of [[171, "SP1000GFK", "4008TAG1A", "| Displacement:30,561L | Bore*Stroke: 160mm*190mm"],
+    [183, "SP1000GFK", "4008TAG1A", "| Displacement:30,561L | Bore*Stroke: 160mm*190mm"],
+    [186, "SP825GFS", "4006-23TAG2A", "| Displacement:22,921L | Bore*Stroke: 160mm*190mm"]]) {
+    assert.ok(SRC(n).includes(l), `${n}: ${l}`);
+    const e = eng(n, g);
+    assert.equal(e.model, m);
+    assert.equal(sp(e, "disp"), undefined, `${n} ${g}: ô disp bỏ`);
+    assert.ok(e.specs.length > 0, `${n} ${g}: ô khác giữ`);
+  }
+  const k = recs.find((x) => x.n === 171 && x.genset === "SP880GFS" && x.kind === "engine");
+  assert.equal(k.model, "4006-23TAG3A", "tổ máy liên quan cùng trang giữ");
+});
+
 test("C3 n128: tên tổ máy sai (SP825GFS cho máy 12.5 kVA) → không bản ghi; SP825GFS 825 kVA của n186 giữ", () => {
   assert.ok(SRC(128).includes("| Genset Model：SP825GFS | Steady State Voltage Regulation： ≤±0.5%"));
   assert.equal(recs.filter((x) => x.n === 128 && x.genset === "SP825GFS").length, 0);
