@@ -305,3 +305,4 @@ Danh sách đầy đủ trong bản lưu (mục cùng tên). Gần nhất:
 
 - Khoa 15/12 ~13:25: sua-nho-1512-3 C1 ok (việc riêng điện áp cáp Uo/U 0,6/1 kV + dải kV–kV thiết bị trung thế, quét mọi chữ trước khi nối), C2 ok (bỏ trang tàu mecca-power n190, walter-yangzhou n116 như #1730, đo top 30). C3 + tach-dieu-kien C1/C2: đã gửi ảnh, chờ đáp.
 - Khoa 15/12 ~13:40: sua-nho-1512-3 C3 ok (ngoại lệ GP11 n1257 bỏ "(M)" → 403J-11G); tach-dieu-kien C1 có (ô một bộ cũng xuống dòng " · ") + BỎ chữ "; điều kiện:", C2 giữ "công suất net". Giao phiên …P2oEi (tàu + điện áp cáp), phiên sửa nhỏ (4) (#1759 + GP11).
+- 15/12 ~13:50 #1763 agy-nap/c (chồng #1748) @d5c17fee: điều phối quyết C2, C3 giữ (không suy ra mức prime); C1 nạp tờ FPT R24 + "unregulated" ở phiên sau (bộ đọc riêng, soát ảnh trang). Soát #1748 + #1763 + đo top 30 trên cloud SAU KHI …QsnKH chốt #1748.
