@@ -41,12 +41,12 @@ const clipped = (loc) => loc.evaluate((root) => [root, ...root.querySelectorAll(
   return (hide(s.overflowX) && el.scrollWidth > el.clientWidth + 1) || (hide(s.overflowY) && el.scrollHeight > el.clientHeight + 1) || s.textOverflow === "ellipsis" && el.scrollWidth > el.clientWidth + 1;
 }).map((el) => `${el.tagName}.${el.className}: ${el.textContent.slice(0, 80)}`));
 
-// Chuỗi = một điều kiện trong ngoặc; mảng = từ hai điều kiện, mỗi điều kiện một dòng `.mkconds > div` (tach-dieu-kien, Khoa 15/12/2026).
+// Mỗi điều kiện một dòng `.mkconds > div`, cả khi chỉ một (tach-dieu-kien, Khoa 15/12/2026 C1).
 const CASES = [
   { model: "TAD840GE-B", key: "TAD840GEB", hang: "Volvo Penta", vals: { "194 kWm": ["dự phòng (standby) · 1500 rpm · 50 Hz · công suất net", "liên tục (prime) · 1800 rpm · 60 Hz · công suất net"] } },
   { model: "DP054CBK", key: "DP054CBK", hang: null, vals: {
     "179 kWm": ["dự phòng (standby) · 1500 rpm", "dự phòng (standby) · 50 Hz · công suất gross", "liên tục (prime) · 1800 rpm"],
-    "197 kWm": "điều kiện: dự phòng (standby), 1800 rpm, 60 Hz, công suất gross" } },
+    "197 kWm": ["dự phòng (standby) · 1800 rpm · 60 Hz · công suất gross"] } },
 ];
 const TICH = /liên tục \(prime\), dự phòng \(standby\)|1500 rpm, 1800 rpm|50 Hz, 60 Hz/;
 
@@ -60,8 +60,8 @@ test.describe("số hãng nhiều điều kiện (dữ liệu thật)", () => {
     for (const [v, note] of Object.entries(c.vals)) {
       const row = mk.filter({ has: page.locator("b", { hasText: new RegExp(`^${v}$`) }) });
       await expect(row).toHaveCount(1);
-      if (Array.isArray(note)) { await expect(row).toContainText("điều kiện:)"); await expect(row.locator(".mkconds > div")).toHaveText(note); }
-      else await expect(row).toContainText(note);
+      await expect(row).not.toContainText("điều kiện:");
+      await expect(row.locator(".mkconds > div")).toHaveText(note);
     }
     for (const t of await mk.allTextContents()) expect(t).not.toMatch(TICH);
     for (const t of await mk.locator(".mkconds > div").allTextContents()) expect(t.split(" · ").join(", ")).not.toMatch(TICH);

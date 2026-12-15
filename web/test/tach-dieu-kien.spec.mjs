@@ -1,5 +1,6 @@
 // tach-dieu-kien (Khoa 15/12/2026, C1 của cau-hoi/sua-1742): mục "Thông số động cơ" của Danh mục — một số công suất mà các mục ghi
-// với từ HAI bộ điều kiện thì mỗi bộ một dòng (các phần trong bộ nối " · ", chữ từng phần giữ nguyên), ở cả phần số hãng (catEngSplit)
+// với một hay nhiều bộ điều kiện thì mỗi bộ một dòng (các phần trong bộ nối " · ", chữ từng phần giữ nguyên; Khoa 15/12/2026 C1: cả ô
+// một bộ, ngoặc không còn "điều kiện:"), ở cả phần số hãng (catEngSplit)
 // lẫn phần số NCC (catStdValueHtml). Hồ sơ THẬT volvo-penta.json + baudouin.json + tecnogen.json (NCC bán TAD840GE-B), bản chuẩn THẬT (standardOf, cắt như api/specstd.js
 // sup=1): TAD840GE-B 194 kWm (hai bộ), 6M33G2D0/S 633 kWm (bốn bộ, ô dài nhất của phần hãng). 360–1920 px, sáng + tối: không ô nào
 // tràn / cắt chữ, trang không cuộn ngang. Ảnh nghiệm thu: SHOT_DIR=<thư mục> (ca "chụp" chạy được cả trên main để có ảnh trước).
@@ -33,6 +34,8 @@ async function open(page, model, key) {
 }
 const CASES = [
   { model: "TAD840GE-B", key: "TAD840GEB", value: "194 kWm", lines: ["dự phòng (standby) · 1500 rpm · 50 Hz · công suất net", "liên tục (prime) · 1800 rpm · 60 Hz · công suất net"] },
+  // Một bộ (Khoa 15/12/2026 C1): cũng xuống dòng như ô nhiều bộ.
+  { model: "TAD840GE-B", key: "TAD840GEB", value: "213 kWm", lines: ["dự phòng (standby) · 1800 rpm · 60 Hz · công suất net"] },
   { model: "6M33G2D0/S", key: "6M33G2D0/S", value: "633 kWm", lines: ["dự phòng (standby) · 1500 rpm · 50 Hz · công suất gross", "dự phòng (standby) · 1500 rpm · công suất gross", "dự phòng (standby) · 1800 rpm · 60 Hz · công suất gross", "dự phòng (standby) · 1800 rpm · công suất gross"] },
 ];
 const WIDTHS = [360, 375, 390, 768, 1024, 1366, 1920];
@@ -53,15 +56,16 @@ test.use({ patch: { colls: { supplier: EXTRA }, specstd: { engine: ENG }, specst
 for (const c of CASES) test(`${c.model} ${c.value}: số hãng có ${c.lines.length} bộ điều kiện → mỗi bộ một dòng, chữ nguyên văn; không còn chuỗi nối dấu phẩy`, async ({ page }) => {
   test.setTimeout(180000);
   await open(page, c.model, c.key);
-  const v = dd(page, "Công suất động cơ").locator(".mkval", { hasText: c.value }).first();
-  await expect(v).toContainText("số của hãng");
-  await expect(v).toContainText("điều kiện:)");
+  const v = dd(page, "Công suất động cơ").locator(".mkval").filter({ has: page.locator("b", { hasText: new RegExp(`^${c.value}$`) }) });
+  await expect(v).toHaveCount(1);
+  // Ngoặc chỉ còn "số của hãng …" (Khoa 15/12/2026: bỏ "; điều kiện:").
+  await expect(v.locator(":scope > span.muted")).toHaveText(/^\(số của hãng [^;()]+\)$/);
   await expect(v.locator(".mkconds > div")).toHaveText(c.lines);
   // Không còn bộ nọ nối bộ kia bằng ", " trong ngoặc.
   await expect(v.locator("span.muted")).not.toContainText("rpm");
 });
 
-test("phần số NCC: số có nhiều bộ điều kiện cũng mỗi bộ một dòng, kèm số NCC từng bộ; một bộ thì giữ trong ngoặc như trước", async ({ page }) => {
+test("phần số NCC: mọi số có điều kiện (một hay nhiều bộ) mỗi bộ một dòng kèm số NCC từng bộ; ngoặc không còn \"điều kiện nguồn ghi\"", async ({ page }) => {
   test.setTimeout(180000);
   await open(page, "TAD840GE-B", "TAD840GEB");
   const fold = dd(page, "Công suất động cơ").locator("details.nccfold");
@@ -70,11 +74,15 @@ test("phần số NCC: số có nhiều bộ điều kiện cũng mỗi bộ m�
   const n = await rows.count();
   let multi = 0, single = 0;
   for (let i = 0; i < n; i++) {
-    const r = rows.nth(i), lines = await r.locator(".mkconds > div").allTextContents(), head = await r.locator("span.muted").first().textContent();
-    if (lines.length) { multi++; expect(lines.length).toBeGreaterThanOrEqual(2); for (const l of lines) expect(l).toMatch(/\(\d+\)$/); expect(head).toMatch(/điều kiện nguồn ghi:\)$/); }
-    else if (/điều kiện nguồn ghi: /.test(head)) { single++; expect(head).not.toMatch(/\), /); }
+    const r = rows.nth(i), lines = await r.locator(".mkconds > div").allTextContents(), head = await r.locator(":scope > span.muted").first().textContent();
+    expect(head).not.toContain("điều kiện");
+    expect(head).toMatch(/^\([^()]*\)$/);
+    if (lines.length > 1) multi++; else if (lines.length) single++;
+    for (const l of lines) { expect(l).toMatch(/\(\d+\)$/); expect(l).not.toContain(", "); }
   }
+  // Dữ liệu thật của TAD840GE-B: phần NCC chỉ có số một bộ (số nhiều bộ ở phần hãng, ca trên).
   expect(multi + single).toBeGreaterThan(0);
+  expect(single).toBeGreaterThan(0);
 });
 
 for (const theme of ["dark", "light"]) for (const w of WIDTHS) test(`${theme === "dark" ? "tối" : "sáng"} ${w} px: không ô nào tràn / cắt chữ, không cuộn ngang`, async ({ page }) => {

@@ -1,5 +1,6 @@
-// node --test suppliers/tach-dieu-kien.test.mjs — tach-dieu-kien (Khoa 15/12/2026, C1 của cau-hoi/sua-1742): một số công suất có từ
-// hai bộ điều kiện (`conds` của GenbidSpecStd.powerOf) thì mục "Thông số động cơ" in mỗi bộ một dòng, các phần nối " · "
+// node --test suppliers/tach-dieu-kien.test.mjs — tach-dieu-kien (Khoa 15/12/2026, C1 của cau-hoi/sua-1742 và C1 / C2 của
+// cau-hoi/tach-dieu-kien): một số công suất có một hay nhiều bộ điều kiện (`conds` của GenbidSpecStd.powerOf) thì mục "Thông số
+// động cơ" in mỗi bộ một dòng, các phần nối " · "
 // (GenbidToMay.condLines). Chỉ chữ hiển thị: nối lại " · " → ", " ra đúng chữ bộ điều kiện cũ (không mất / thêm chữ). Dữ liệu thật:
 // volvo-penta + baudouin + tecnogen (NCC bán TAD840GE-B: không có dòng NCC thì bản tin hãng không thành doc; TAD840GE-B 194 kWm, 6M33G2D0/S 633 kWm).
 import { test } from "node:test";
@@ -17,10 +18,12 @@ const DOCS = standardOf([load("volvo-penta"), load("baudouin"), load("tecnogen")
 const docOf = (key) => DOCS.find((d) => d.key === key);
 const mkGroup = (d) => S.groupOf("power", S.makerSplit(d.fields, S.GROUPS.power.fields, new Set(d.makers)).mk, String, null, { part: true });
 
-test("condLines: dưới hai bộ → null (trang giữ chữ một dòng); từ hai bộ → mỗi bộ một chuỗi, ', ' trong bộ thành ' · '", () => {
+test("condLines: không bộ nào → null; một hay nhiều bộ (Khoa 15/12/2026 C1) → mỗi bộ một chuỗi, ', ' trong bộ thành ' · '", () => {
   assert.equal(TM.condLines([]), null);
-  assert.equal(TM.condLines(["liên tục (prime), 1500 rpm"]), null);
+  assert.deepEqual(TM.condLines(["liên tục (prime), 1500 rpm"]), ["liên tục (prime) · 1500 rpm"]);
   assert.equal(TM.condLines(null), null);
+  // C2: giữ "công suất net / gross", không rút.
+  assert.deepEqual(TM.condLines(["dự phòng (standby), 1800 rpm, 60 Hz, công suất net"]), ["dự phòng (standby) · 1800 rpm · 60 Hz · công suất net"]);
   assert.deepEqual(TM.condLines(["dự phòng (standby), 1500 rpm, 50 Hz, công suất net", "liên tục (prime), 1800 rpm, 60 Hz, công suất net"]),
     ["dự phòng (standby) · 1500 rpm · 50 Hz · công suất net", "liên tục (prime) · 1800 rpm · 60 Hz · công suất net"]);
   // Phần NCC: số NCC từng bộ đi theo bộ; bộ không ghi điều kiện giữ chữ của trang.
@@ -46,12 +49,12 @@ test("mọi số công suất (phần hãng, phần NCC, bản đầy đủ) c�
     }
     for (const g of groups.filter(Boolean)) for (const v of g.values) {
       const xs = (v.conds || []).map((c) => c.label).filter(Boolean), ls = TM.condLines(xs);
-      if (xs.length < 2) { assert.equal(ls, null); continue; }
+      if (!xs.length) { assert.equal(ls, null); continue; }
       n++;
       assert.equal(ls.length, xs.length);
       assert.deepEqual(ls.map((l) => l.split(" · ").join(", ")), xs, `${d.key} ${v.label}`);
       for (const l of ls) assert.ok(!l.includes(", "), `${d.key} ${v.label}: ${l}`);
     }
   }
-  assert.ok(n >= 2, `số ô nhiều bộ điều kiện: ${n}`);
+  assert.ok(n >= 3, `số ô có điều kiện: ${n}`);
 });
