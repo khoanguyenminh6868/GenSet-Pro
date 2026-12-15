@@ -72,7 +72,8 @@ test("makerSplit: mục có cờ tách id hãng / id NCC (cùng số ở cả ha
   const mk = new Set(["h"]);
   const f = { cylinders: [{ value: 6, suppliers: 2, ids: ["h", "a"], maker: true }, { value: 4, suppliers: 1, ids: ["b"] }, { value: 8, suppliers: 0, origin: "one-source" }] };
   const sp = S.makerSplit(f, ["cylinders", "cyl_layout"], mk);
-  assert.deepEqual(sp.mk, { cylinders: [{ value: 6, suppliers: 1, ids: ["h"] }] });
+  // `mkPart` (so-hang-tiep E): đánh dấu mục của phần hãng (powerOf gộp điều kiện trùng của một số hãng).
+  assert.deepEqual(sp.mk, { cylinders: [{ value: 6, suppliers: 1, ids: ["h"], mkPart: true }] });
   assert.deepEqual(sp.ncc.cylinders.map((x) => [x.value, x.suppliers, x.ids, x.maker]), [[6, 1, ["a"], undefined], [4, 1, ["b"], undefined], [8, 0, undefined, undefined]]);
   assert.equal(S.makerSplit({ cylinders: [{ value: 6, suppliers: 1, maker: true }] }, ["cylinders"], mk), null);
   // Cờ mà id hãng không có trong makers (dữ liệu lệch): coi là NCC, không đoán.
