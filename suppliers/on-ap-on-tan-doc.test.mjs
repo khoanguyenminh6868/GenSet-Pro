@@ -23,9 +23,9 @@ test("(2) fg-wilson 'Governing Class | ISO 8528 Gx' → iso8528 của tổ máy,
   // n1052 2206A-E13TAG5 dòng 73 "| Governing Class | ISO 8528 G3"; n1014 "… G2".
   assert.deepEqual(got(1052), ["G3"]);
   assert.deepEqual(got(1014), ["G2"]);
-  // n1001 "| Governing Class | ISO 8528" (không cấp), n1068 "IS0 8528 G3" (chữ số 0) / "ISO 8528 3G": không đọc.
+  // n1001 "| Governing Class | ISO 8528" (không cấp), n1068 "ISO 8528 3G", n1076 / 1077 / 1078 "IS0 8528 G3" (chữ số 0): không đọc.
   assert.deepEqual(got(1001), []);
-  for (const n of [1068, 1076, 1077]) assert.deepEqual(got(n), [], `n${n}`);
+  for (const n of [1068, 1076, 1077, 1078]) assert.deepEqual(got(n), [], `n${n}`);
   // Bảng lưu giữ dòng nhãn (đọc lại từ rows ra cùng kết quả như từ chữ nguồn) và bản ghi tổ máy mang ô.
   const t = J("fg-wilson").specTables.find((x) => x.n === 1052);
   assert.ok(t.rows.includes("| Governing Class | ISO 8528 G3"));
