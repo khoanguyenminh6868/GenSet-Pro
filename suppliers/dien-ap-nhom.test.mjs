@@ -37,6 +37,12 @@ test("480 ↔ 440 lệch (trước khớp: 440 ≥ 480 × 0,9), 480 chỉ khớp
   assert.equal(voltNeedOf("Điện áp: 440 V\nĐiện áp: 480 V", 3), null);
 });
 
+test("ghi chú '(văn bản scan ghi …)' của bản trích không là điện áp HSMT", () => {
+  const t = "Máy phát điện dự phòng 350kVA: Điện áp, tần số, số pha: Điện áp 220V/380V (văn bản scan ghi 220VI390V), 3 pha, tần số 50Hz (văn bản scan ghi S0Hz)";
+  assert.deepEqual(voltNeedOf(t, 3)?.volts, [380]);
+  assert.ok(voltNeedOf(t, 3).quote.includes("220VI390V"));   // câu trích giữ nguyên văn
+});
+
 test("nhóm {220, 230, 240} một pha: 240 ↔ 220 khớp hai chiều; 127 / 110 / 250 chỉ đúng số", () => {
   assert.equal(fit(v1(220), row("240V")), "match");
   assert.equal(fit(v1(240), row("220V")), "match");

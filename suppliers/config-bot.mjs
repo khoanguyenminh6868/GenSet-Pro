@@ -1816,7 +1816,9 @@ export function voltNeedOf(text, phase = null) {
     const l = l0.replace(/\s+/g, " ").trim();
     if (!VOLT_LINE.test(l) || VOLT_NOT.test(l) || voltOtherLine(l) || l.length > 400) continue;
     // "400 & 440 VAC" (IB2400073761): mỗi số là một mức.
-    const vs = voltsIn(l.replace(/(\d{3})\s*(?:&|và|hoặc|hay)\s*(?=\d{3}\s*V)/gi, "$1V / ")).filter((v) => v >= 100 && v <= 20000);
+    // Ghi chú "(văn bản scan ghi 220VI390V)" của bản trích bidhist là chữ OCR sai đã sửa ngay trước nó (IB2600327742: "Điện áp 220V/380V
+    // (văn bản scan ghi 220VI390V)"): không đọc số trong đó (dien-ap-nhom: 390 khác nhóm 380 làm mất cả điện áp cần).
+    const vs = voltsIn(l.replace(/\(\s*v[ăa]n\s*b[ảa]n\s*scan\s*ghi\b[^)]*\)/gi, " ").replace(/(\d{3})\s*(?:&|và|hoặc|hay)\s*(?=\d{3}\s*V)/gi, "$1V / ")).filter((v) => v >= 100 && v <= 20000);
     if (!vs.length) continue;
     const sys = voltSystems(vs);
     // Hai số không thành một hệ mà lệch nhau quá 2 lần ("Điện áp 4000/230V": gõ thiếu / thừa số): không biết mức nào, bỏ dòng.
