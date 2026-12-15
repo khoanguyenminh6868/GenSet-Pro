@@ -67,8 +67,10 @@ export function ownRepeats(all, facts) {
 // spec lines and, for a frame's datasheet, the lines that name the frame's models ("TAL-A46-C  kVA  230 ..."), word for word.
 export function makerSheet(text) {
   const lines = text.split("\n").map((l) => l.trim()).filter(Boolean);
-  const title = lines.find((l) => l.split(/[\s|]+/).some((w) => C.isCode(w))) || lines[0] || "";
-  const frame = C.keyOf(title.split(/[\s|]+/).find((w) => C.isCode(w)) || "");
+  // Mecc Alte's old range sheets: the frame alone ("ECO 40", "ECO43N") on the line above "| MECCALTE spa … | 4 POLE".
+  const mi = lines.findIndex((l) => /MECCALTE spa\b.*\|\s*\d POLE$/.test(l)), mecc = mi > 0 && /^EC[OP] ?\d{2}N?$/.test(lines[mi - 1]) ? lines[mi - 1] : null;
+  const title = mecc || lines.find((l) => l.split(/[\s|]+/).some((w) => C.isCode(w))) || lines[0] || "";
+  const frame = mecc ? C.keyOf(mecc).replace(/N$/, "") : C.keyOf(title.split(/[\s|]+/).find((w) => C.isCode(w)) || "");
   const rows = [];
   for (const l of lines) {
     const c = C.cellsOf(l);

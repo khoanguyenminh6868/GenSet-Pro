@@ -215,8 +215,11 @@ test("NCC hãng của doc động cơ (makers=1, man-dong-co-chinh-hang): chỉ 
   const r = await get({ part: "engine", makers: "1", from: "1000" });
   assert.deepEqual(r.jsonBody, [{ id: "engine:KTA50G3", key: "KTA50G3", makers: ["cummins-engines"], makerKeys: ["fuelsys", "oil"] }, { id: "engine:19,000MAX", key: "19,000MAX", makers: ["x"], makerKeys: [] }]);
   const c = reads().at(-1), p = new URLSearchParams(c.search);
-  assert.equal(p.get("select"), "id,makers:data->makers,makerKeys:data->makerKeys,s_governor:data->fields->governor,s_cooling:data->fields->cooling,s_starting:data->fields->starting,s_aspiration:data->fields->aspiration");
+  assert.equal(p.get("select"), "id,makers:data->makers,makerKeys:data->makerKeys,s_governor:data->fields->governor,s_cooling:data->fields->cooling,s_starting:data->fields->starting,s_aspiration:data->fields->aspiration,s_emission:data->fields->emission");
   assert.equal(p.get("data->makers"), "not.is.null");
+  // Khí thải tờ hãng (loc-dong-co-cs): value [{ scale, level }] giữ nguyên cấu trúc, chỉ value / ids.
+  rows = [{ id: "engine:LP612G3", makers: ["lister-petter"], makerKeys: ["emission"], s_emission: [{ value: [{ scale: null, level: "2" }], suppliers: 1, ids: ["lister-petter"], maker: true, raw: "Stage II" }] }];
+  assert.deepEqual((await get({ part: "engine", makers: "1" })).jsonBody, [{ id: "engine:LP612G3", key: "LP612G3", makers: ["lister-petter"], makerKeys: ["emission"], sheet: { emission: [{ value: [{ scale: null, level: "2" }], ids: ["lister-petter"] }] } }]);
   // `sheet` (man-dong-co-3): chỉ mục có cờ maker + ids của bốn trường ô lọc đọc theo chữ; mục không cờ / thiếu ids bỏ; doc không có thì không có khoá.
   rows = [{ id: "engine:QSK60G4", makers: ["cummins-engines"], makerKeys: ["cooling"], s_cooling: [{ value: "Liquid", suppliers: 1, ids: ["cummins-engines"], maker: true, cond: { x: 1 } }, { value: "Water", suppliers: 2, ids: ["a", "b"] }, { value: "Air", maker: true }], s_governor: null }];
   assert.deepEqual((await get({ part: "engine", makers: "1" })).jsonBody, [{ id: "engine:QSK60G4", key: "QSK60G4", makers: ["cummins-engines"], makerKeys: ["cooling"], sheet: { cooling: [{ value: "Liquid", ids: ["cummins-engines"] }] } }]);

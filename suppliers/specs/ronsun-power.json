@@ -1,7 +1,7 @@
 [
  {
   "n": 101,
-  "url": "https://www.ronsunpower.com/product/150kw-187.5kva-natural-gas-generator-set/10",
+  "url": "https://www.ronsunpower.com/product/150kw-187.5kva-natural-gas-generator-set/10/",
   "title": "150kW 187.5kVA Natural Gas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -15,7 +15,7 @@
    "Displacement: 10L - 14L",
    "Bore × Stroke: 126 × 130 mm (varies by model)",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 0.30 m&sup3;/kW·h",
+   "Fuel Consumption: ≤ 0.30 m³/kW·h",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase / 4 Wire (Y-Type)",
    "Power Factor: 0.8 Lagging",
@@ -24,7 +24,7 @@
  },
  {
   "n": 102,
-  "url": "https://www.ronsunpower.com/product/250kw-312.5kva-natural-gas-generator-set/12",
+  "url": "https://www.ronsunpower.com/product/250kw-312.5kva-natural-gas-generator-set/12/",
   "title": "250kW 312.5kVA Natural Gas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -37,7 +37,7 @@
    "Displacement: Approx. 12-14 L",
    "Bore × Stroke: 135 mm × 155 mm (Customizable)",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 0.3 m&sup3;/kW·h",
+   "Fuel Consumption: ≤ 0.3 m³/kW·h",
    "Frequency: 50Hz / 60Hz",
    "Phase / Connection: 3 Phase, 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -46,7 +46,7 @@
  },
  {
   "n": 103,
-  "url": "https://www.ronsunpower.com/product/200kw-250kva-natural-gas-generator-set/11",
+  "url": "https://www.ronsunpower.com/product/200kw-250kva-natural-gas-generator-set/11/",
   "title": "200kW 250kVA Natural Gas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -57,7 +57,7 @@
    "Rated Power: 210 kW",
    "Starting System: 24V DC Electric Start",
    "Rated Speed: 1500 rpm or 1800 rpm",
-   "Fuel Consumption: &le; 0.30 m&sup3;/kW.h (approx.)",
+   "Fuel Consumption: ≤ 0.30 m³/kW.h (approx.)",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3-Phase, 4-Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -66,7 +66,7 @@
  },
  {
   "n": 104,
-  "url": "https://www.ronsunpower.com/product/1000kw-1250kva-natural-gas-generator-set/17",
+  "url": "https://www.ronsunpower.com/product/1000kw-1250kva-natural-gas-generator-set/17/",
   "title": "1000kW 1250kVA Natural Gas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -80,7 +80,7 @@
    "Displacement: Various (approx. 50L+)",
    "Bore × Stroke: 190mm × 215mm",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 9.5 MJ/kWh",
+   "Fuel Consumption: ≤ 9.5 MJ/kWh",
    "Frequency: 50Hz / 60Hz",
    "Phase / Connection: 3-Phase, 4-Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -89,7 +89,7 @@
  },
  {
   "n": 105,
-  "url": "https://www.ronsunpower.com/product/50kw-62.5kva-lpg-generator-set/38",
+  "url": "https://www.ronsunpower.com/product/50kw-62.5kva-lpg-generator-set/38/",
   "title": "50kW 62.5kVA LPG Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -109,7 +109,7 @@
  },
  {
   "n": 106,
-  "url": "https://www.ronsunpower.com/product/120kw-150kva-biogas-generator-set/26",
+  "url": "https://www.ronsunpower.com/product/120kw-150kva-biogas-generator-set/26/",
   "title": "120kW 150kVA Biogas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -122,7 +122,7 @@
    "Displacement: 9.7 L",
    "Bore × Stroke: 126 × 130 mm",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le;0.25 m&sup3;/kW.h (Biogas >60% CH4)",
+   "Fuel Consumption: ≤0.25 m³/kW.h (Biogas >60% CH4)",
    "Frequency: 50Hz / 60Hz",
    "Phase / Connection: 3 Phase 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -131,7 +131,7 @@
  },
  {
   "n": 107,
-  "url": "https://www.ronsunpower.com/product/50kw---63kva-diesel-generator-set/72",
+  "url": "https://www.ronsunpower.com/product/50kw---63kva-diesel-generator-set/72/",
   "title": "50kW / 63kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -140,7 +140,7 @@
    "Standby Power (kW / kVA): 55 kW / 69 kVA",
    "Rated Current: 90 A",
    "Engine Model: 4-Cylinder Series",
-   "Rated Power: &ge; 56 kW",
+   "Rated Power: ≥ 56 kW",
    "Starting System: 24V DC Electric Start",
    "Displacement: 3.9 L - 4.5 L (Est.)",
    "Rated Speed: 1500 rpm / 1800 rpm",
@@ -152,7 +152,7 @@
  },
  {
   "n": 108,
-  "url": "https://www.ronsunpower.com/product/100kw---125kva-diesel-generator-set/78",
+  "url": "https://www.ronsunpower.com/product/100kw---125kva-diesel-generator-set/78/",
   "title": "100kW / 125kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -166,7 +166,7 @@
    "Displacement: 6.5 L",
    "Bore × Stroke: 105 × 130 mm",
    "Rated Speed: 1500 / 1800 rpm",
-   "Fuel Consumption: &le; 210 g/kW.h",
+   "Fuel Consumption: ≤ 210 g/kW.h",
    "Frequency: 50Hz / 60Hz",
    "Phase / Connection: 3 Phase / 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -175,7 +175,7 @@
  },
  {
   "n": 109,
-  "url": "https://www.ronsunpower.com/product/800kw---1000kva-diesel-generator-set/104",
+  "url": "https://www.ronsunpower.com/product/800kw---1000kva-diesel-generator-set/104/",
   "title": "800kW / 1000kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -183,7 +183,7 @@
    "Rated Power (kW / kVA): 800 kW / 1000 kVA",
    "Standby Power (kW / kVA): 880 kW / 1100 kVA",
    "Rated Current: 1440 A",
-   "Rated Power: &ge; 880 kW",
+   "Rated Power: ≥ 880 kW",
    "Starting System: 24V DC Electric Start",
    "Rated Speed: 1500 rpm / 1800 rpm",
    "Frequency: 50Hz / 60Hz",
@@ -194,7 +194,7 @@
  },
  {
   "n": 110,
-  "url": "https://www.ronsunpower.com/product/1400kw---1750kva-diesel-generator-set/113",
+  "url": "https://www.ronsunpower.com/product/1400kw---1750kva-diesel-generator-set/113/",
   "title": "1400kW / 1750kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -217,7 +217,7 @@
  },
  {
   "n": 111,
-  "url": "https://www.ronsunpower.com/product/1000kw---1250kva-diesel-generator-set/107",
+  "url": "https://www.ronsunpower.com/product/1000kw---1250kva-diesel-generator-set/107/",
   "title": "1000kW / 1250kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -238,7 +238,7 @@
  },
  {
   "n": 112,
-  "url": "https://www.ronsunpower.com/product/3000kw---3750kva-diesel-generator-set/122",
+  "url": "https://www.ronsunpower.com/product/3000kw---3750kva-diesel-generator-set/122/",
   "title": "3000kW / 3750kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -260,7 +260,7 @@
  },
  {
   "n": 113,
-  "url": "https://www.ronsunpower.com/product/100kw-125kva-syngas-generator-set/51",
+  "url": "https://www.ronsunpower.com/product/100kw-125kva-syngas-generator-set/51/",
   "title": "100kW 125kVA Syngas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -274,7 +274,7 @@
    "Displacement: 9.7 L",
    "Bore × Stroke: 126 mm × 130 mm",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 0.30 m&sup3;/kW·h",
+   "Fuel Consumption: ≤ 0.30 m³/kW·h",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase 4 Wire, Y Type",
    "Power Factor: 0.8 (Lagging)",
@@ -283,7 +283,7 @@
  },
  {
   "n": 114,
-  "url": "https://www.ronsunpower.com/product/100kw-125kva-biomass-generator-set/63",
+  "url": "https://www.ronsunpower.com/product/100kw-125kva-biomass-generator-set/63/",
   "title": "100kW 125kVA Biomass Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -296,7 +296,7 @@
    "Displacement: 6.75 L",
    "Bore × Stroke: 105 × 130 mm",
    "Rated Speed: 1500 / 1800 rpm",
-   "Fuel Consumption: &le; 0.30 m&sup3;/kW·h",
+   "Fuel Consumption: ≤ 0.30 m³/kW·h",
    "Frequency: 50Hz / 60Hz",
    "Phase / Connection: 3 Phase / 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -305,7 +305,7 @@
  },
  {
   "n": 115,
-  "url": "https://www.ronsunpower.com/product/80kw-100kva-syngas-generator-set/50",
+  "url": "https://www.ronsunpower.com/product/80kw-100kva-syngas-generator-set/50/",
   "title": "80kW 100kVA Syngas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -319,7 +319,7 @@
    "Displacement: 6.5 L",
    "Bore × Stroke: 105 × 130 mm",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 0.30 m&sup3;/kW·h",
+   "Fuel Consumption: ≤ 0.30 m³/kW·h",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase / 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -328,7 +328,7 @@
  },
  {
   "n": 116,
-  "url": "https://www.ronsunpower.com/product/200kw-250kva-biomass-generator-set/66",
+  "url": "https://www.ronsunpower.com/product/200kw-250kva-biomass-generator-set/66/",
   "title": "200kW 250kVA Biomass Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -342,7 +342,7 @@
    "Displacement: 12L - 14L",
    "Bore × Stroke: 135mm x 150mm (Customizable)",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 2.5 kg/kWh (Biomass)",
+   "Fuel Consumption: ≤ 2.5 kg/kWh (Biomass)",
    "Frequency: 50Hz / 60Hz",
    "Phase / Connection: 3-Phase, 4-Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -351,7 +351,7 @@
  },
  {
   "n": 117,
-  "url": "https://www.ronsunpower.com/product/80kw-100kva-lpg-generator-set/39",
+  "url": "https://www.ronsunpower.com/product/80kw-100kva-lpg-generator-set/39/",
   "title": "80kW 100kVA LPG Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -365,7 +365,7 @@
    "Displacement: 6.75 L",
    "Bore × Stroke: 105 × 130 mm",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 0.30 kg/kWh",
+   "Fuel Consumption: ≤ 0.30 kg/kWh",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase / 4 Wire (Y Type)",
    "Power Factor: 0.8 (Lagging)",
@@ -374,7 +374,7 @@
  },
  {
   "n": 118,
-  "url": "https://www.ronsunpower.com/product/250kw---313kva-diesel-generator-set/87",
+  "url": "https://www.ronsunpower.com/product/250kw---313kva-diesel-generator-set/87/",
   "title": "250kW / 313kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -394,7 +394,7 @@
  },
  {
   "n": 119,
-  "url": "https://www.ronsunpower.com/product/1000kw-1250kva-biogas-generator-set/33",
+  "url": "https://www.ronsunpower.com/product/1000kw-1250kva-biogas-generator-set/33/",
   "title": "1000kW 1250kVA Biogas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -408,7 +408,7 @@
    "Displacement: Typically 50L - 70L Range",
    "Bore × Stroke: 190mm × 215mm",
    "Rated Speed: 1000 rpm / 1500 rpm (Adjustable)",
-   "Fuel Consumption: &le; 0.3g/kW.h (Oil) / High Efficiency Gas Use",
+   "Fuel Consumption: ≤ 0.3g/kW.h (Oil) / High Efficiency Gas Use",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase 4 Wire (Y Type)",
    "Power Factor: 0.8 Lagging",
@@ -417,7 +417,7 @@
  },
  {
   "n": 120,
-  "url": "https://www.ronsunpower.com/product/300kw-375kva-biogas-generator-set/30",
+  "url": "https://www.ronsunpower.com/product/300kw-375kva-biogas-generator-set/30/",
   "title": "300kW 375kVA Biogas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -428,7 +428,7 @@
    "Rated Power: 320 kW",
    "Starting System: 24V DC Electric Start",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le;0.25 m&sup3;/kWh (Biogas >60% CH4)",
+   "Fuel Consumption: ≤0.25 m³/kWh (Biogas >60% CH4)",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase / 4 Wire / Y-Type",
    "Power Factor: 0.8 (Lagging)",
@@ -437,7 +437,7 @@
  },
  {
   "n": 121,
-  "url": "https://www.ronsunpower.com/product/650kw---813kva-diesel-generator-set/100",
+  "url": "https://www.ronsunpower.com/product/650kw---813kva-diesel-generator-set/100/",
   "title": "650kW / 813kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -456,7 +456,7 @@
  },
  {
   "n": 122,
-  "url": "https://www.ronsunpower.com/product/80kw---100kva-diesel-generator-set/76",
+  "url": "https://www.ronsunpower.com/product/80kw---100kva-diesel-generator-set/76/",
   "title": "80kW / 100kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -474,7 +474,7 @@
  },
  {
   "n": 123,
-  "url": "https://www.ronsunpower.com/product/30kw---38kva-diesel-generator-set/69",
+  "url": "https://www.ronsunpower.com/product/30kw---38kva-diesel-generator-set/69/",
   "title": "30kW / 38kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -488,7 +488,7 @@
    "Displacement: 3.9 L",
    "Bore × Stroke: 102 × 115 mm",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 210 g/kW.h",
+   "Fuel Consumption: ≤ 210 g/kW.h",
    "Frequency: 50Hz / 60Hz",
    "Phase / Connection: 3 Phase / 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -497,7 +497,7 @@
  },
  {
   "n": 124,
-  "url": "https://www.ronsunpower.com/product/30kw-37.5kva-lpg-generator-set/36",
+  "url": "https://www.ronsunpower.com/product/30kw-37.5kva-lpg-generator-set/36/",
   "title": "30kW 37.5kVA LPG Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -511,7 +511,7 @@
    "Displacement: 3.9 L",
    "Bore × Stroke: 102 × 115 mm",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le;0.30 kg/kW·h",
+   "Fuel Consumption: ≤0.30 kg/kW·h",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -520,7 +520,7 @@
  },
  {
   "n": 125,
-  "url": "https://www.ronsunpower.com/product/100kw-125kva-natural-gas-generator-set/8",
+  "url": "https://www.ronsunpower.com/product/100kw-125kva-natural-gas-generator-set/8/",
   "title": "100kW 125kVA Natural Gas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -534,7 +534,7 @@
    "Displacement: 6.75 L",
    "Bore × Stroke: 105 x 130 mm",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 0.3 m&sup3;/kWh (Natural Gas)",
+   "Fuel Consumption: ≤ 0.3 m³/kWh (Natural Gas)",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -543,7 +543,7 @@
  },
  {
   "n": 126,
-  "url": "https://www.ronsunpower.com/product/350kw---438kva-diesel-generator-set/92",
+  "url": "https://www.ronsunpower.com/product/350kw---438kva-diesel-generator-set/92/",
   "title": "350kW / 438kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -563,7 +563,7 @@
  },
  {
   "n": 127,
-  "url": "https://www.ronsunpower.com/product/280kw---350kva-diesel-generator-set/89",
+  "url": "https://www.ronsunpower.com/product/280kw---350kva-diesel-generator-set/89/",
   "title": "280kW / 350kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -584,7 +584,7 @@
  },
  {
   "n": 128,
-  "url": "https://www.ronsunpower.com/product/30kw-37.5kva-biogas-generator-set/20",
+  "url": "https://www.ronsunpower.com/product/30kw-37.5kva-biogas-generator-set/20/",
   "title": "30kW 37.5kVA Biogas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -598,7 +598,7 @@
    "Displacement: 3.9 L",
    "Bore × Stroke: 102 × 115 mm",
    "Rated Speed: 1500 / 1800 rpm",
-   "Fuel Consumption: &le; 0.3 m&sup3;/kW·h",
+   "Fuel Consumption: ≤ 0.3 m³/kW·h",
    "Frequency: 50Hz / 60Hz",
    "Phase / Connection: 3 Phase 4 Wire, Y Connection",
    "Power Factor: 0.8 (Lagging)",
@@ -607,7 +607,7 @@
  },
  {
   "n": 129,
-  "url": "https://www.ronsunpower.com/product/150kw-187.5kva-biogas-generator-set/27",
+  "url": "https://www.ronsunpower.com/product/150kw-187.5kva-biogas-generator-set/27/",
   "title": "150kW 187.5kVA Biogas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -621,7 +621,7 @@
    "Displacement: 9.7 L - 12 L (Approx.)",
    "Bore × Stroke: 126 × 130 mm (or similar)",
    "Rated Speed: 1500 / 1800 RPM",
-   "Fuel Consumption: &le; 0.6 m&sup3;/kWh (Biogas)",
+   "Fuel Consumption: ≤ 0.6 m³/kWh (Biogas)",
    "Frequency: 50Hz / 60Hz",
    "Phase / Connection: 3 Phase, 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -630,7 +630,7 @@
  },
  {
   "n": 130,
-  "url": "https://www.ronsunpower.com/product/250kw-312.5kva-biogas-generator-set/29",
+  "url": "https://www.ronsunpower.com/product/250kw-312.5kva-biogas-generator-set/29/",
   "title": "250kW 312.5kVA Biogas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -644,7 +644,7 @@
    "Displacement: Varies by config (e.g., 12L - 19L)",
    "Bore × Stroke: 135 x 155 mm (Typical)",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 0.6 m&sup3;/kW·h (Biogas)",
+   "Fuel Consumption: ≤ 0.6 m³/kW·h (Biogas)",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase, 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -653,7 +653,7 @@
  },
  {
   "n": 131,
-  "url": "https://www.ronsunpower.com/product/450kw---563kva-diesel-generator-set/95",
+  "url": "https://www.ronsunpower.com/product/450kw---563kva-diesel-generator-set/95/",
   "title": "450kW / 563kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -671,7 +671,7 @@
  },
  {
   "n": 132,
-  "url": "https://www.ronsunpower.com/product/150kw---188kva-diesel-generator-set/83",
+  "url": "https://www.ronsunpower.com/product/150kw---188kva-diesel-generator-set/83/",
   "title": "150kW / 188kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -685,7 +685,7 @@
    "Displacement: 8.9 L",
    "Bore × Stroke: 114 × 135 mm",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 205 g/kW.h",
+   "Fuel Consumption: ≤ 205 g/kW.h",
    "Frequency: 50Hz / 60Hz",
    "Phase / Connection: 3 Phase, 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -694,7 +694,7 @@
  },
  {
   "n": 133,
-  "url": "https://www.ronsunpower.com/product/200kw---250kva-diesel-generator-set/86",
+  "url": "https://www.ronsunpower.com/product/200kw---250kva-diesel-generator-set/86/",
   "title": "200kW / 250kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -702,7 +702,7 @@
    "Rated Power (kW / kVA): 200 kW / 250 kVA",
    "Standby Power (kW / kVA): 220 kW / 275 kVA",
    "Rated Current: 360 A",
-   "Rated Power: &ge; 200 kW",
+   "Rated Power: ≥ 200 kW",
    "Starting System: 24V DC Electric Start",
    "Rated Speed: 1500 / 1800 RPM",
    "Frequency: 50 Hz / 60 Hz",
@@ -713,7 +713,7 @@
  },
  {
   "n": 134,
-  "url": "https://www.ronsunpower.com/product/350kw-437.5kva-biogas-generator-set/31",
+  "url": "https://www.ronsunpower.com/product/350kw-437.5kva-biogas-generator-set/31/",
   "title": "350kW 437.5kVA Biogas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -727,7 +727,7 @@
    "Displacement: 19.5 L",
    "Bore × Stroke: 152 mm × 168 mm",
    "Rated Speed: 1500 / 1800 rpm",
-   "Fuel Consumption: &le; 0.3g/kW.h",
+   "Fuel Consumption: ≤ 0.3g/kW.h",
    "Frequency: 50Hz / 60Hz",
    "Phase / Connection: 3 Phase, 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -736,7 +736,7 @@
  },
  {
   "n": 135,
-  "url": "https://www.ronsunpower.com/product/120kw-150kva-syngas-generator-set/52",
+  "url": "https://www.ronsunpower.com/product/120kw-150kva-syngas-generator-set/52/",
   "title": "120kW 150kVA Syngas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -750,7 +750,7 @@
    "Displacement: 9.7 L",
    "Bore × Stroke: 126 × 130 mm",
    "Rated Speed: 1500 / 1800 rpm",
-   "Fuel Consumption: &le; 0.30 m&sup3;/kW·h",
+   "Fuel Consumption: ≤ 0.30 m³/kW·h",
    "Frequency: 50Hz / 60Hz",
    "Phase / Connection: 3 Phase, 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -759,7 +759,7 @@
  },
  {
   "n": 136,
-  "url": "https://www.ronsunpower.com/product/50kw-62.5kva-biomass-generator-set/59",
+  "url": "https://www.ronsunpower.com/product/50kw-62.5kva-biomass-generator-set/59/",
   "title": "50kW 62.5kVA Biomass Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -773,7 +773,7 @@
    "Displacement: 4.3 L",
    "Bore × Stroke: 105 mm × 125 mm",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le;0.30 m&sup3;/kW·h (Ref. Biogas)",
+   "Fuel Consumption: ≤0.30 m³/kW·h (Ref. Biogas)",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase / 4 Wire",
    "Power Factor: 0.8 Lagging",
@@ -782,7 +782,7 @@
  },
  {
   "n": 137,
-  "url": "https://www.ronsunpower.com/product/150kw-187.5kva-lpg-generator-set/42",
+  "url": "https://www.ronsunpower.com/product/150kw-187.5kva-lpg-generator-set/42/",
   "title": "150kW 187.5kVA LPG Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -795,7 +795,7 @@
    "Displacement: 9.726 L (varies by engine)",
    "Bore × Stroke: 126 × 130 mm (Typical)",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 0.3kg/kW.h (LPG)",
+   "Fuel Consumption: ≤ 0.3kg/kW.h (LPG)",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase 4 Wire, Y Type",
    "Power Factor: 0.8 (Lagging)",
@@ -804,7 +804,7 @@
  },
  {
   "n": 138,
-  "url": "https://www.ronsunpower.com/product/500kw---625kva-diesel-generator-set/97",
+  "url": "https://www.ronsunpower.com/product/500kw---625kva-diesel-generator-set/97/",
   "title": "500kW / 625kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -817,7 +817,7 @@
    "Displacement: ~19 Liters",
    "Bore × Stroke: 145 mm × 165 mm",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 205 g/kWh",
+   "Fuel Consumption: ≤ 205 g/kWh",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase / 4 Wire",
    "Power Factor: 0.8 Lagging",
@@ -826,7 +826,7 @@
  },
  {
   "n": 139,
-  "url": "https://www.ronsunpower.com/product/40kw-50kva-biogas-generator-set/21",
+  "url": "https://www.ronsunpower.com/product/40kw-50kva-biogas-generator-set/21/",
   "title": "40kW 50kVA Biogas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -840,7 +840,7 @@
    "Displacement: 3.9 L",
    "Bore × Stroke: 102 mm × 115 mm",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 0.3 m&sup3;/kW·h",
+   "Fuel Consumption: ≤ 0.3 m³/kW·h",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase / 4 Wire",
    "Power Factor: 0.8 Lagging",
@@ -849,7 +849,7 @@
  },
  {
   "n": 140,
-  "url": "https://www.ronsunpower.com/product/400kw---500kva-diesel-generator-set/94",
+  "url": "https://www.ronsunpower.com/product/400kw---500kva-diesel-generator-set/94/",
   "title": "400kW / 500kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -869,7 +869,7 @@
  },
  {
   "n": 141,
-  "url": "https://www.ronsunpower.com/product/30kw-37.5kva-biomass-generator-set/57",
+  "url": "https://www.ronsunpower.com/product/30kw-37.5kva-biomass-generator-set/57/",
   "title": "30kW 37.5kVA Biomass Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -883,7 +883,7 @@
    "Displacement: 3.9 L",
    "Bore × Stroke: 102 × 115 mm",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le;0.3 m&sup3;/kW·h (depends on gas calorific value)",
+   "Fuel Consumption: ≤0.3 m³/kW·h (depends on gas calorific value)",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase, 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -892,7 +892,7 @@
  },
  {
   "n": 142,
-  "url": "https://www.ronsunpower.com/product/550kw---688kva-diesel-generator-set/98",
+  "url": "https://www.ronsunpower.com/product/550kw---688kva-diesel-generator-set/98/",
   "title": "550kW / 688kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -900,7 +900,7 @@
    "Rated Power (kW / kVA): 550 kW / 688 kVA",
    "Standby Power (kW / kVA): 605 kW / 756 kVA",
    "Rated Current: 990 A",
-   "Rated Power: &ge; 600 kW",
+   "Rated Power: ≥ 600 kW",
    "Starting System: 24V DC Electric Start",
    "Rated Speed: 1500 rpm / 1800 rpm",
    "Frequency: 50 Hz / 60 Hz",
@@ -911,7 +911,7 @@
  },
  {
   "n": 143,
-  "url": "https://www.ronsunpower.com/product/30kw-37.5kva-syngas-generator-set/46",
+  "url": "https://www.ronsunpower.com/product/30kw-37.5kva-syngas-generator-set/46/",
   "title": "30kW 37.5kVA Syngas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -925,7 +925,7 @@
    "Displacement: 3.9 L",
    "Bore × Stroke: 102 mm × 115 mm",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 0.30 m&sup3;/kWh",
+   "Fuel Consumption: ≤ 0.30 m³/kWh",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase, 4 Wire",
    "Power Factor: 0.8 Lagging",
@@ -934,7 +934,7 @@
  },
  {
   "n": 144,
-  "url": "https://www.ronsunpower.com/product/100kw-125kva-lpg-generator-set/40",
+  "url": "https://www.ronsunpower.com/product/100kw-125kva-lpg-generator-set/40/",
   "title": "100kW 125kVA LPG Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -948,7 +948,7 @@
    "Displacement: 6.75 L",
    "Bore × Stroke: 108 × 125 mm",
    "Rated Speed: 1500 / 1800 rpm",
-   "Fuel Consumption: &le;0.23 kg/kW.h",
+   "Fuel Consumption: ≤0.23 kg/kW.h",
    "Frequency: 50Hz / 60Hz",
    "Phase / Connection: 3 Phase / 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -957,7 +957,7 @@
  },
  {
   "n": 145,
-  "url": "https://www.ronsunpower.com/product/80kw-100kva-biomass-generator-set/62",
+  "url": "https://www.ronsunpower.com/product/80kw-100kva-biomass-generator-set/62/",
   "title": "80kW 100kVA Biomass Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -970,7 +970,7 @@
    "Displacement: 6.5 L",
    "Bore × Stroke: 105 mm × 125 mm",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 0.30 m&sup3;/kW·h",
+   "Fuel Consumption: ≤ 0.30 m³/kW·h",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase / 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -979,7 +979,7 @@
  },
  {
   "n": 146,
-  "url": "https://www.ronsunpower.com/product/150kw-187.5kva-syngas-generator-set/53",
+  "url": "https://www.ronsunpower.com/product/150kw-187.5kva-syngas-generator-set/53/",
   "title": "150kW 187.5kVA Syngas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -993,7 +993,7 @@
    "Displacement: 9.726 L",
    "Bore × Stroke: 126 mm × 130 mm",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 0.3g / kW.h (Oil) / High Efficiency Gas",
+   "Fuel Consumption: ≤ 0.3g / kW.h (Oil) / High Efficiency Gas",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -1002,7 +1002,7 @@
  },
  {
   "n": 147,
-  "url": "https://www.ronsunpower.com/product/120kw-150kva-lpg-generator-set/41",
+  "url": "https://www.ronsunpower.com/product/120kw-150kva-lpg-generator-set/41/",
   "title": "120kW 150kVA LPG Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -1016,7 +1016,7 @@
    "Displacement: 9.7 L",
    "Bore × Stroke: 126 × 130 mm",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le;0.3 m&sup3;/kW.h",
+   "Fuel Consumption: ≤0.3 m³/kW.h",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase / 4 Wire",
    "Power Factor: 0.8 Lagging",
@@ -1025,7 +1025,7 @@
  },
  {
   "n": 148,
-  "url": "https://www.ronsunpower.com/product/350kw-437.5kva-natural-gas-generator-set/14",
+  "url": "https://www.ronsunpower.com/product/350kw-437.5kva-natural-gas-generator-set/14/",
   "title": "350kW 437.5kVA Natural Gas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -1037,7 +1037,7 @@
    "Starting System: 24V DC Electric Start",
    "Bore × Stroke: Optimized for 350kW",
    "Rated Speed: 1500 / 1800 rpm",
-   "Fuel Consumption: &le; 0.3 m&sup3;/kW·h",
+   "Fuel Consumption: ≤ 0.3 m³/kW·h",
    "Frequency: 50Hz / 60Hz",
    "Phase / Connection: 3 Phase 4 Wire (Y Type)",
    "Power Factor: 0.8 (Lagging)",
@@ -1046,7 +1046,7 @@
  },
  {
   "n": 149,
-  "url": "https://www.ronsunpower.com/product/500kw-625kva-biogas-generator-set/32",
+  "url": "https://www.ronsunpower.com/product/500kw-625kva-biogas-generator-set/32/",
   "title": "500kW 625kVA Biogas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -1059,7 +1059,7 @@
    "Starting System: 24V DC Electric Start",
    "Displacement: 25 - 30 L (Approx.)",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le;0.3 m&sup3;/kW.h (Biogas depend on CH4%)",
+   "Fuel Consumption: ≤0.3 m³/kW.h (Biogas depend on CH4%)",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase 4 Wire (Y Type)",
    "Power Factor: 0.8 (Lagging)",
@@ -1068,7 +1068,7 @@
  },
  {
   "n": 150,
-  "url": "https://www.ronsunpower.com/product/60kw-75kva-syngas-generator-set/49",
+  "url": "https://www.ronsunpower.com/product/60kw-75kva-syngas-generator-set/49/",
   "title": "60kW 75kVA Syngas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -1081,7 +1081,7 @@
    "Displacement: 4.5 L - 6.5 L (Customizable)",
    "Bore × Stroke: 105 x 125 mm (Reference)",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 2.5 m&sup3;/kWh (Depends on Gas CV)",
+   "Fuel Consumption: ≤ 2.5 m³/kWh (Depends on Gas CV)",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase / 4 Wire (Y-Type)",
    "Power Factor: 0.8 (Lagging)",
@@ -1090,7 +1090,7 @@
  },
  {
   "n": 151,
-  "url": "https://www.ronsunpower.com/product/120kw---150kva-diesel-generator-set/80",
+  "url": "https://www.ronsunpower.com/product/120kw---150kva-diesel-generator-set/80/",
   "title": "120kW / 150kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -1103,7 +1103,7 @@
    "Starting System: 24V DC Electric Start",
    "Displacement: 6.5 L - 7.5 L (Approx.)",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 210 g/kW.h",
+   "Fuel Consumption: ≤ 210 g/kW.h",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase / 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -1112,7 +1112,7 @@
  },
  {
   "n": 152,
-  "url": "https://www.ronsunpower.com/product/2000kw---2500kva-diesel-generator-set/118",
+  "url": "https://www.ronsunpower.com/product/2000kw---2500kva-diesel-generator-set/118/",
   "title": "2000kW / 2500kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -1125,7 +1125,7 @@
    "Displacement: 60L - 80L (Approx)",
    "Bore × Stroke: 200 x 210 mm (varies)",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 205 g/kWh",
+   "Fuel Consumption: ≤ 205 g/kWh",
    "Frequency: 50Hz / 60Hz",
    "Phase / Connection: 3 Phase / 4 Wire",
    "Power Factor: 0.8 Lagging",
@@ -1134,7 +1134,7 @@
  },
  {
   "n": 153,
-  "url": "https://www.ronsunpower.com/product/220kw-275kva-lpg-generator-set/43",
+  "url": "https://www.ronsunpower.com/product/220kw-275kva-lpg-generator-set/43/",
   "title": "220kW 275kVA LPG Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -1147,7 +1147,7 @@
    "Starting System: 24V DC Electric Start",
    "Bore × Stroke: 126mm × 155mm (Reference)",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le;0.3 m&sup3;/kW·h (LPG)",
+   "Fuel Consumption: ≤0.3 m³/kW·h (LPG)",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase / 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -1156,7 +1156,7 @@
  },
  {
   "n": 154,
-  "url": "https://www.ronsunpower.com/product/50kw-62.5kva-syngas-generator-set/48",
+  "url": "https://www.ronsunpower.com/product/50kw-62.5kva-syngas-generator-set/48/",
   "title": "50kW 62.5kVA Syngas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -1176,7 +1176,7 @@
  },
  {
   "n": 155,
-  "url": "https://www.ronsunpower.com/product/300kw---375kva-diesel-generator-set/90",
+  "url": "https://www.ronsunpower.com/product/300kw---375kva-diesel-generator-set/90/",
   "title": "300kW / 375kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -1185,11 +1185,11 @@
    "Standby Power (kW / kVA): 330 kW / 412.5 kVA",
    "Rated Current: 540 A",
    "Engine Model: Series-300",
-   "Rated Power: &ge; 330 kW",
+   "Rated Power: ≥ 330 kW",
    "Starting System: 24V DC Electric Start",
    "Displacement: 12 - 14 L",
    "Rated Speed: 1500 / 1800 rpm",
-   "Fuel Consumption: &le; 205 g/kW.h",
+   "Fuel Consumption: ≤ 205 g/kW.h",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase / 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -1198,7 +1198,7 @@
  },
  {
   "n": 156,
-  "url": "https://www.ronsunpower.com/product/60kw---75kva-diesel-generator-set/73",
+  "url": "https://www.ronsunpower.com/product/60kw---75kva-diesel-generator-set/73/",
   "title": "60kW / 75kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -1207,7 +1207,7 @@
    "Standby Power (kW / kVA): 66kW / 82.5kVA",
    "Rated Current: 108 A",
    "Engine Model: 4-Cylinder Diesel",
-   "Rated Power: &ge; 66kW",
+   "Rated Power: ≥ 66kW",
    "Starting System: 24V DC Electric Start",
    "Displacement: 3.9 L - 4.5 L",
    "Rated Speed: 1500 / 1800 RPM",
@@ -1219,7 +1219,7 @@
  },
  {
   "n": 157,
-  "url": "https://www.ronsunpower.com/product/200kw-250kva-biogas-generator-set/28",
+  "url": "https://www.ronsunpower.com/product/200kw-250kva-biogas-generator-set/28/",
   "title": "200kW 250kVA Biogas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -1233,7 +1233,7 @@
    "Displacement: 12.8 L",
    "Bore × Stroke: 126 mm × 130 mm",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 0.60 m&sup3;/kW·h",
+   "Fuel Consumption: ≤ 0.60 m³/kW·h",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase / 4 Wire",
    "Power Factor: 0.8 (Lagging)",
@@ -1242,7 +1242,7 @@
  },
  {
   "n": 158,
-  "url": "https://www.ronsunpower.com/product/720kw---900kva-diesel-generator-set/101",
+  "url": "https://www.ronsunpower.com/product/720kw---900kva-diesel-generator-set/101/",
   "title": "720kW / 900kVA Diesel Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -1265,7 +1265,7 @@
  },
  {
   "n": 159,
-  "url": "https://www.ronsunpower.com/product/50kw-62.5kva-natural-gas-generator-set/5",
+  "url": "https://www.ronsunpower.com/product/50kw-62.5kva-natural-gas-generator-set/5/",
   "title": "50kW 62.5kVA Natural Gas Generator Set - Ronsun Power",
   "header": [],
   "rows": [
@@ -1279,7 +1279,7 @@
    "Displacement: 3.9 L",
    "Bore × Stroke: 102 mm × 115 mm",
    "Rated Speed: 1500 rpm / 1800 rpm",
-   "Fuel Consumption: &le; 0.30 m&sup3;/kW·h",
+   "Fuel Consumption: ≤ 0.30 m³/kW·h",
    "Frequency: 50 Hz / 60 Hz",
    "Phase / Connection: 3 Phase / 4 Wire",
    "Power Factor: 0.8 (Lagging)",

@@ -22,7 +22,9 @@ const nOfPage = (pid) => S.sources.find((x) => C.isSheetNo(x.n) && new RegExp(`^
 const pageTable = (pid) => { const s = S.sources.find((x) => !C.isSheetNo(x.n) && new RegExp(`_${pid}\\.html$`).test(x.url)); return S.specTables.find((t) => t.n === s.n); };
 const pageOf = (pid) => pageRow(pageTable(pid));
 const IDS = "p41 p47 p50 p51 p59 p531 p679 p680 p681 p683 p80 p181 p403 p440 p452 p779 p846 p1107 p1139".split(" ");
-const FIXED = [["p223", 718, "KP-W375P", "KP-W400P"], ["p524", 10006, "KPX-C494P", "KPX-C394P"], ["p497", 395, "KP-H900P", "KP-H913P"], ["p492", 528, "KPH625P", "KP-H625P"]];
+const FIXED = [["p223", 718, "KP-W375P", "KP-W400P"], ["p524", 10006, "KPX-C494P", "KPX-C394P"], ["p497", 395, "KP-H900P", "KP-H913P"], ["p492", 528, "KPH625P", "KP-H625P"],
+  // sua-nho-1512-2 PR 1b (Khoa duyệt 15/12/2026): p1113 chỉ sửa tên trang; tờ không nạp (việc C).
+  ["p1113", 10070, "KPX-YC55P", "KPX-YC69P"]];
 const recs = C.fromSupplier(S);
 
 test("rescue alias: model trang phải đúng `alias.page`", () => {
