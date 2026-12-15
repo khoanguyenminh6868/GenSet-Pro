@@ -5,6 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { test, expect, SEED, openApp, openFilter } from "./fixtures.mjs";
+import { clipReport } from "./khong-cat-chu.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.join(HERE, "..", "..");
 const IDS = ["longkai-power", "kaichen-jiangsu"];
@@ -199,6 +200,37 @@ test("chi tiết LG22C @ 4B3.9-G1: khối 'Thông số động cơ Cummins 4B3.9
   await page.locator(`#catList tr[data-catitem="${G1}"] .hlname`).click();
   await expect(eng).toBeVisible();
   expect((await page.evaluate(() => window.__gb.specstdPart)).length).toBe(calls.length);
+});
+// Khí thải không ghi thang (loc-dong-co-tiep C1, Khoa duyệt 15/12/2026): chi tiết hiện "Stage 2" / "Tier 2" theo chữ nguồn, không gán
+// EPA / EU; không chữ nào bị cắt ở 360–1920 px, sáng + tối. Mục như doc thật TAD530GE ("Stage II / Tier 2" saudi-diesel, "Stage 2" elcos).
+test.describe("khí thải không ghi thang", () => {
+  const EM = [{ value: [{ scale: "CN", level: "2" }], raw: "国Ⅱ", suppliers: 3, ids: ["a", "b", "c"] },
+    { value: [{ scale: null, level: "2", word: "Stage" }, { scale: null, level: "2", word: "Tier" }], missing: ["scale"], raw: "Stage II / Tier 2", suppliers: 1, ids: ["saudi-diesel"] },
+    { value: [{ scale: null, level: "2", word: "Stage" }], missing: ["scale"], raw: "Stage 2", suppliers: 1, ids: ["elcos"] }];
+  const P2 = { ...PARTS, "engine:4B39G1": { ...PARTS["engine:4B39G1"], fields: { ...PARTS["engine:4B39G1"].fields, emission: EM } } };
+  test.use({ patch: { colls: { supplier: EXTRA }, specstdGenset: GENSET, specstdPart: P2 } });
+  for (const w of [360, 390, 768, 1024, 1366, 1920]) for (const theme of ["dark", "light"]) {
+    test(`${w} px ${theme === "dark" ? "tối" : "sáng"}: "Stage 2, Tier 2" theo chữ nguồn, không gán thang, không cắt chữ`, async ({ page }) => {
+      test.setTimeout(120000);
+      await page.setViewportSize({ width: w, height: 900 });
+      await page.goto("/#to-may");
+      await listReady(page);
+      if (theme === "light") await page.evaluate(() => document.documentElement.setAttribute("data-theme", "light"));
+      if (w < 700) await openFilter(page);
+      await page.locator("#gsSup").selectOption("longkai-power");
+      await page.locator("#gsQ").fill("LG22C");
+      await page.locator(`#catList tr[data-catitem="${G1}"] .hlname`).click();
+      const dd = page.locator('dl[data-tmpart="engine"] dd[data-tmp="emission"]');
+      await expect(dd).toBeVisible();
+      const vals = await dd.locator(".tmval").allInnerTexts();
+      expect(vals.length).toBe(3);
+      expect(vals.some((t) => t.includes("Stage 2, Tier 2"))).toBe(true);
+      expect(vals.some((t) => /(^|\n)Stage 2(\n|$| )/.test(t))).toBe(true);
+      expect(vals.join(" ")).not.toMatch(/EPA|EU Stage/);
+      await dd.scrollIntoViewIfNeeded();
+      expect(await clipReport(page, 'dl[data-tmpart="engine"]')).toEqual([]);
+    });
+  }
 });
 test("bản chuẩn lỗi khi tải doc bộ phận: câu lý do có mã HTTP, không hiện số", async ({ page }) => {
   test.setTimeout(120000);
