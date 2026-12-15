@@ -21,16 +21,22 @@ const DOCS = standardOf([PERKINS]);
 const docOf = (key) => DOCS.find((d) => d.id === `engine:${key}`);
 const mk = (d, fid) => (d.fields[fid] || []).filter((it) => it.maker && (it.ids || []).includes("perkins"));
 
-test("1103A-33TG1: nước làm mát 10.2 litres, tốc độ 1500 / 1800 rpm (n1032), công suất cơ 41 / 46 kWm 50 Hz, 49 / 54 kWm 60 Hz (n5001) — cờ hãng", () => {
+// PR #1696 thêm tờ perkins.com n1070 (bản tin 1103A-33G / 33TG1 / 33TG2): "| Total coolant capacity, litres (US gal) | 10.2 (2.7)" và
+// "| Net engine prime / standby power, kW, 1500 / 1800 rpm | 41 / 46 / 49 / 54 kW / <rpm>" — giữ nhãn ĐÚNG NGUỒN của từng tờ (soát #1696
+// lần 2, C2): "kW" (net, theo rpm) cạnh "kWm" (theo Hz) của catalog n5001; không gộp. Nước làm mát: "10.2 (2.7)" đọc ra 10.2 L theo nhãn
+// "litres (US gal)" (us-gal-tier4i, Khoa chốt 15/12/2026) → một mục với "10.2 litres" của n1032.
+test("1103A-33TG1: nước làm mát 10.2 litres (n1032) = 10.2 (2.7) (n1070) một mục, tốc độ 1500 / 1800 rpm (n1032), công suất cơ 41 / 46 kWm 50 Hz, 49 / 54 kWm 60 Hz (n5001) và 41 / 46 kW 1500 rpm, 49 / 54 kW 1800 rpm net (n1070) — cờ hãng", () => {
   const d = docOf("1103A33TG1");
   assert.ok(d.makers.includes("perkins"));
   for (const k of ["coolant", "speed", "engPower"]) assert.ok(d.makerKeys.includes(k), `makerKeys thiếu ${k}`);
   const c = mk(d, "coolant_capacity");
-  // so-hang-tiep D: spec-norm đọc "10.2 litres" ra 10.2 L (raw giữ nguyên văn).
-  assert.deepEqual(c.map((it) => [it.value, it.unit, it.raw, it.src.n]), [[10.2, "L", "10.2 litres", 1032]]);
+  // so-hang-tiep D: spec-norm đọc "10.2 litres" ra 10.2 L (raw giữ nguyên văn). Tờ perkins.com n1070 (PR #1696) "10.2 (2.7)" dưới nhãn
+  // "litres (US gal)" → 10.2 L theo đơn vị nhãn (us-gal-tier4i, Khoa chốt 15/12/2026): cùng số với n1032 nên MỘT mục (src / raw của mục đầu).
+  assert.deepEqual(c.map((it) => [it.value, it.unit ?? null, it.raw, it.src.n]).sort((a, b) => a[3] - b[3]), [[10.2, "L", "10.2 litres", 1032]]);
   assert.deepEqual(mk(d, "speed").map((it) => [it.value, it.unit, it.raw]), [[1500, "rpm", "1500 rev/min"], [1800, "rpm", "1800 rev/min"]]);
-  const p = mk(d, "power_kwm").map((it) => [it.value.rating, it.value.kwm, it.unit, it.cond.hz, it.src.n]).sort((a, b) => a[3] - b[3] || a[1] - b[1]);
-  assert.deepEqual(p, [["prime", 41, "kWm", 50, 5001], ["standby", 46, "kWm", 50, 5001], ["prime", 49, "kWm", 60, 5001], ["standby", 54, "kWm", 60, 5001]]);
+  const p = mk(d, "power_kwm").map((it) => [it.value.rating, it.value.kwm, it.unit, it.cond.hz || null, it.cond.rpm || null, it.cond.output || null, it.src.n]).sort((a, b) => a[6] - b[6] || a[1] - b[1]);
+  assert.deepEqual(p, [["prime", 41, "kW", null, 1500, "net", 1070], ["standby", 46, "kW", null, 1500, "net", 1070], ["prime", 49, "kW", null, 1800, "net", 1070], ["standby", 54, "kW", null, 1800, "net", 1070],
+    ["prime", 41, "kWm", 50, null, null, 5001], ["standby", 46, "kWm", 50, null, null, 5001], ["prime", 49, "kWm", 60, null, null, 5001], ["standby", 54, "kWm", 60, null, null, 5001]]);
   // Không quy đổi / không lấy kWe, kVA của tổ máy (36 / 45 / 40 / 50; 43 / 53 / 47 / 59).
   assert.ok(!(d.fields.power_kwm || []).some((it) => (it.ids || []).includes("perkins") && [36, 45, 40, 50, 43, 53, 47, 59].includes(it.value.kwm)));
   // Chữ nguồn: raw có nguyên văn trong tệp nguồn.
@@ -45,9 +51,10 @@ test("1103A-33TG1 trên màn: công suất / tốc độ / nước làm mát có
     assert.ok(mg && mg.values.length, `${name}: không có số hãng`);
     if (name === "power") {
       const labels = mg.values.map((v) => v.label).sort();
-      assert.deepEqual(labels, ["41 kWm", "46 kWm", "49 kWm", "54 kWm"]);
+      assert.deepEqual(labels, ["41 kW", "41 kWm", "46 kW", "46 kWm", "49 kW", "49 kWm", "54 kW", "54 kWm"]);
       const conds = mg.values.flatMap((v) => v.conds.map((c) => c.label)).sort();
-      assert.deepEqual(conds, ["dự phòng (standby), 50 Hz", "dự phòng (standby), 60 Hz", "liên tục (prime), 50 Hz", "liên tục (prime), 60 Hz"]);
+      assert.deepEqual(conds, ["dự phòng (standby), 1500 rpm, công suất net", "dự phòng (standby), 1800 rpm, công suất net", "dự phòng (standby), 50 Hz", "dự phòng (standby), 60 Hz",
+        "liên tục (prime), 1500 rpm, công suất net", "liên tục (prime), 1800 rpm, công suất net", "liên tục (prime), 50 Hz", "liên tục (prime), 60 Hz"]);
     }
   }
   // Nhóm đường cũ (nước làm mát): dòng "tờ hãng có ghi" hiện số của tờ (partSheetVals).

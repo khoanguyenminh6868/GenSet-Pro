@@ -650,6 +650,26 @@
         "4M06GT20/5a            20             18         16        20   15                18  1500       NA        ELEC"
       ],
       "file": "sources/baudouin/7007.md"
+    },
+    {
+      "n": 1022,
+      "url": "https://baudouin.com/wp-content/uploads/2021/04/Fiche-A4-6M26-2020.pdf",
+      "accessedAt": "2026-12-15",
+      "tier": "A",
+      "quote": [
+        "| 6M26G500/5 | 1500 | 407 | 447 | 360 | 450 | 400 | 500 | T/A-A | Elec"
+      ],
+      "file": "sources/baudouin/1022.md"
+    },
+    {
+      "n": 1023,
+      "url": "https://baudouin.com/wp-content/uploads/2021/04/Fiche-A4-6M33-2020.pdf",
+      "accessedAt": "2026-12-15",
+      "tier": "A",
+      "quote": [
+        "| 6M33G660/5 | 1500 | 536 | 587 | 480 | 600 | 528 | 660 | T/A-A | Elec"
+      ],
+      "file": "sources/baudouin/1023.md"
     }
   ],
   "confidence": "medium",
@@ -2358,6 +2378,55 @@
         "\fEngine basic data  Engine model                             6M12G6D2/5          6M16G4D2/5    6M21G440/5E3           6M21G500/5E3 6M21G6D2/5                    8M21G688/5E3        6M33D660E310  8M33G5D2/5  12M26D968E200",
         "                   Suitable kVA rating                         250                320                 400                  500                   520             625                750           910           1010",
         "                   Engine power* (kWm)                         235                290                 368                  409                   450             550                660           795           889"
+      ]
+    },
+    {
+      "n": 1022,
+      "title": "PowerKit Engine 6M26 Series (Fiche A4 2020)",
+      "header": [
+        "| Diesel Engine | Speed | Prime Power PRP | Standby Power ESP | Prime Power PRP | Standby Power ESP | Asp. | Gov.",
+        "| | Rpm | kWm | kWm | kWe | kVA | kWe | kVA"
+      ],
+      "rows": [
+        "| Bore x Stroke | 150 x 150 mm",
+        "| Displacement | 15.9 L",
+        "| N° of Cylinders | 6",
+        "| Cylinders Arrangement | In line",
+        "| Fuel System | Mechanical Pump",
+        "| Governor (Gov.) | Electronic",
+        "| Aspiration (Asp.) | T/A-A",
+        "| 6M26G500/5 | 1500 | 407 | 447 | 360 | 450 | 400 | 500 | T/A-A | Elec",
+        "| 6M26G550/5 | 1500 | 448 | 490 | 400 | 500 | 440 | 550 | T/A-A | Elec",
+        "| 6M26G450/6 | 1800 | 460 | 506 | 400 | 500 | 450 | 563 | T/A-A | Elec",
+        "| 6M26G500/6 | 1800 | 506 | 556 | 450 | 563 | 500 | 625 | T/A-A | Elec",
+        "| Aspiration : T/A-A = Turbocharged & Air-to-Air Aftercooled"
+      ]
+    },
+    {
+      "n": 1023,
+      "title": "PowerKit Engine 6M33 Series (Fiche A4 2020)",
+      "header": [
+        "| Diesel Engine | Speed | Prime Power PRP | Standby Power ESP | Prime Power PRP | Standby Power ESP | Asp. | Gov.",
+        "| | Rpm | kWm | kWm | kWe | kVA | kWe | kVA"
+      ],
+      "rows": [
+        "| Bore x Stroke | 150 x 185 mm",
+        "| Displacement | 19.6 L",
+        "| N° of Cylinders | 6",
+        "| Cylinders Arrangement | In line",
+        "| Fuel System | Mechanical Pump / Common Rail",
+        "| Governor (Gov.) | Electronic / ECU",
+        "| Aspiration (Asp.) | T/A-A",
+        "| 6M33G660/5 | 1500 | 536 | 587 | 480 | 600 | 528 | 660 | T/A-A | Elec",
+        "| 6M33G715/5 | 1500 | 575 | 633 | 520 | 650 | 572 | 715 | T/A-A | Elec",
+        "| 6M33G750/5^ | 1500 | 610 | 670 | 544 | 680 | 600 | 750 | T/A-A | Elec",
+        "| 6M33G825/5^ | 1500 | 659 | 725 | 600 | 750 | 660 | 825 | T/A-A | ECU",
+        "| 6M33G575/6 | 1800 | 575 | 633 | 520 | 650 | 575 | 719 | T/A-A | Elec",
+        "| 6M33G600/6 | 1800 | 610 | 670 | 550 | 688 | 600 | 750 | T/A-A | Elec",
+        "| 6M33G633/6^ | 1800 | 645 | 710 | 575 | 719 | 633 | 791 | T/A-A | Elec",
+        "| 6M33G660/6^ | 1800 | 670 | 740 | 600 | 750 | 660 | 825 | T/A-A | ECU",
+        "| Aspiration : T/A-A = Turbocharged & Air-to-Air Aftercooled",
+        "| ^ These engines are designed for emergency standby power (ESP) applications only. The indicated PRP Power is for reference only."
       ]
     }
   ]

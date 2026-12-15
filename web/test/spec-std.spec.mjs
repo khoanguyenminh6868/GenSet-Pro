@@ -175,8 +175,11 @@ test.describe("bản chuẩn thiếu model", () => {
     await expect(cell(page, "1104C44TAG2")).toContainText("Số xi lanh: 4");
     await expect(cell(page, "4BT39G2")).toContainText("Số xi lanh: 4");
     await expect(cell(page, "4BT39G2")).not.toContainText("Bố trí xi lanh");
-    // 1104C-44TAG2 thêm nhờ bản chuẩn, các model còn lại giữ chữ cũ: số đếm của ô chọn = số model cũ + 1.
-    await expect(page.locator("#catSpec option", { hasText: "Có số xi lanh" })).toHaveText("Có số xi lanh (7)");
+    // 1104C-44TAG2 thêm nhờ bản chuẩn, các model còn lại giữ chữ cũ: số model có số xi lanh = số model cũ + 1. Tab Động cơ không còn ô
+    // "Thông số" (dong-co-loc-gon, Khoa 15/12/2026): đếm thẳng dòng của bảng (số xi lanh là mục đầu của CAT_KEY_SPECS nên luôn hiện).
+    while (await page.locator("#catMore").count()) await page.locator("#catMore").click();
+    await expect(page.locator('#catBody tr[data-catitem] td[data-l="Thông số"]', { hasText: "Số xi lanh:" })).toHaveCount(7);
+    await expect(page.locator("#catSpec")).toHaveCount(0);
   });
 });
 

@@ -464,7 +464,18 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
 .gsfilt>select[id^="cat"]{max-width:none!important}.lkcompr .lkdash{flex:none;color:var(--muted)}.lkcompr input[type=number]:disabled{opacity:.45}
 /* Không mất chữ (loc-dong-co-cs, Khoa 15/12/2026, thay lưới 8 cột "3 dòng" của 14/12): lưới cột bằng nhau cắt chữ của 115–185 lựa chọn mỗi bề rộng (đo trên dữ liệu thật: "Hãng: Chongqing Camel Power Machinery Co., Ltd" cần 353 px, cột 122 px). Nay hàng ô TỰ XUỐNG DÒNG: mỗi ô rộng đúng chữ đang có (ô chọn: fitSel theo lựa chọn đang chọn; khung .gspow: tổng các phần; ô số: tối thiểu đủ 6 ký tự như "1500.5" / "vd. 500" (field-sizing chỉ nới thêm ở trình duyệt hỗ trợ)), giãn cho kín dòng, không co nhỏ hơn chữ; không ô nào rộng quá dòng. Test: web/test/loc-dong-co-cs.spec.mjs (khong-cat-chu.mjs) ở 360 / 390 / 768 / 1024 / 1366 / 1920 px, sáng + tối. */
 .gsfilt.lkfilt{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.gsfilt.lkfilt>*{flex:1 0 auto;min-width:0;max-width:100%}.gsfilt.lkfilt>select{max-width:100%!important}.gsfilt.lkfilt>#catQ{flex:2 0 300px}.gsfilt.lkfilt>.gsinfo{flex:1 1 auto;flex-wrap:wrap}#catPowMiss{flex:1 1 240px;margin:0;padding:4px 8px;overflow-wrap:anywhere}
-.lkfilt .gspow input[type=number]{flex:1 0 auto!important;width:auto!important;min-width:66px;field-sizing:content}@media (min-width:641px){.lkfilt .gspow input[type=number]{flex:1 0 76px!important;width:76px!important;field-sizing:fixed}}
+.lkfilt .gspow input[type=number]{flex:1 0 auto!important;width:auto!important;min-width:66px;field-sizing:content}@media (min-width:641px){.lkfilt .gspow input[type=number]{flex:1 0 calc(3.9em + 16px)!important;width:calc(3.9em + 16px)!important;min-width:0;padding:0 4px;field-sizing:fixed}}
+/* Máy tính, khối lọc 3 dòng (dong-co-loc-gon, Khoa 15/12/2026; test "3 dòng" của web/test/loc-dong-co-cs.spec.mjs ở 1280 / 1440 / 1920): ô tìm
+   rộng theo chữ gợi ý (fitQ đặt flex-basis theo phông thật; trước khi chạy: 236 px); ô số 3,9 em + lề 4 px (76 → 71 px; "vd. 500" 3,6–3,8 em, "1500.5",
+   "20000"; ô số giữ cố định: Chromium trả clientWidth của ô nhập không gồm lề nên bộ đo khong-cat-chu trừ lề hai lần, cần chừa đủ); ô chọn lề
+   8 / 4 px như điện thoại (mũi tên của trình duyệt nằm ngoài lề); ô chọn trong khung công suất / tỉ số nén rộng theo chữ đang chọn (fitSel),
+   không theo lựa chọn dài nhất. Không ô nào nhỏ hơn chữ đang có. Dòng xếp bằng `order` (DOM và điện thoại giữ thứ tự LK_ORDER):
+   1 = tìm, nguồn gốc, tổ máy cần + dòng đếm / "Xoá lọc" (dòng còn chỗ nhất; nền 150 px, câu "chưa có số" xuống dòng TRONG ô);
+   2 = công suất động cơ, tần số, tốc độ, xi lanh, bố trí + "Sắp xếp" (dời lên từ dòng 4); 3 = tỉ số nén … khởi động. Giữ thứ tự cũ thì
+   dòng 2 / 3 thừa 23–66 px (Inter), phông DejaVu của CI còn thừa hơn. */
+@media (min-width:641px){.gsfilt.lkfilt>#catQ{flex:1 0 236px;width:auto!important}
+.gsfilt.lkfilt>select,.lkfilt .gspow select{padding:6px 4px 6px 8px}.gsfilt.lkfilt>.gsinfo{order:1;flex:1 1 150px}
+.gsfilt.lkfilt>:is(#catPowBox,#catFreq,#catSpeed,#catCyl,#catLay,#catSort){order:2}.gsfilt.lkfilt>:is(#catComprBox,#catEmis,#catGov,#catCool,#catAsp,#catStart){order:3}}
 /* Điện thoại: khung từ – đến (Tỉ số nén, Công suất động cơ) rộng hơn dòng → nhãn một dòng riêng, ô số + lựa chọn ở dòng dưới (xuống dòng tiếp nếu vẫn chưa vừa). */
 @media (max-width:640px){.gsfilt.lkfilt>.gspow{order:0}.gsfilt.lkfilt>#catQ{flex:1 1 100%}.gsfilt.lkfilt>select{flex:1 0 auto}.lkfilt .gspow input[type=number]{min-width:52px}
 .lkfilt .lkcompr{flex-wrap:wrap;height:auto;min-height:40px}.lkfilt .lkcompr>label{flex:1 0 100%!important;padding:6px 10px 0}.lkfilt .lkcompr>:is(input,select){height:34px}
@@ -3822,9 +3833,10 @@ const filtToggle = (id) => h`<button type="button" class="btn sm filttg" id="${i
 // Phone: a dropdown is sized to its chosen option (not its longest one); the open list still shows every name.
 const fitCtx = document.createElement("canvas").getContext("2d");
 // Bộ lọc tab Động cơ (.lkfilt, loc-dong-co-cs, Khoa 15/12/2026 "tránh các ô bị mất chữ"): ở MỌI bề rộng, ô chọn rộng đúng chữ đang chọn
-// (inline !important thắng width:100%!important của lưới .gsfilt), hàng ô tự xuống dòng; ô trong khung .gspow giữ rộng tự nhiên.
+// (inline !important thắng width:100%!important của lưới .gsfilt), hàng ô tự xuống dòng; ô trong khung .gspow: trên máy tính cũng rộng đúng
+// chữ đang chọn (dong-co-loc-gon, Khoa 15/12/2026: "kWm" không chiếm chỗ của "chưa có số (N)"), điện thoại giữ rộng tự nhiên.
 function fitSel(sel) {
-  const lk = !!sel.closest(".lkfilt") && !sel.closest(".gspow");
+  const inBox = !!sel.closest(".gspow"), lk = !!sel.closest(".lkfilt") && (!inBox || !matchMedia("(max-width:640px)").matches);
   if (!lk && !matchMedia("(max-width:640px)").matches) { sel.style.width = ""; return; }
   const cs = getComputedStyle(sel);
   fitCtx.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
@@ -3840,11 +3852,23 @@ function fitSel(sel) {
   for (const p of ["fontFamily", "fontWeight", "letterSpacing", "paddingLeft", "paddingRight", "borderLeftWidth", "borderRightWidth", "borderStyle", "boxSizing", "appearance", "backgroundImage", "backgroundPosition", "backgroundSize", "backgroundRepeat"]) probe.style[p] = c2[p];
   probe.replaceChildren(new Option(text, ""));
   const need = (px) => { probe.style.fontSize = px + "px"; return Math.ceil(probe.getBoundingClientRect().width) + 1; };
-  const avail = sel.parentElement?.clientWidth || Infinity, base = parseFloat(c2.fontSize);
+  // Trong khung .gspow: khung rộng theo chính ô này nên so với cả hàng lọc, không với khung.
+  const avail = (inBox ? sel.closest(".lkfilt") : sel.parentElement)?.clientWidth || Infinity, base = parseFloat(c2.fontSize);
   let px = base, w = need(px);
   while (w > avail && px > 11) { px -= 1; w = need(px); }
   if (px !== base) sel.style.fontSize = px + "px";
   sel.style.setProperty("width", w + "px", "important");
+}
+// Ô tìm tab Động cơ trên máy tính (dong-co-loc-gon, Khoa 15/12/2026): nền = bề rộng chữ gợi ý (hay chữ đang gõ nếu dài hơn: không mất chữ)
+// theo phông thật + lề (đo bằng canvas, +4 px bù sai số), giãn thêm khi dòng còn chỗ; gọi lại mỗi lần gõ. Lề tính hai lần: Chromium trả clientWidth của ô nhập không gồm lề, bộ đo khong-cat-chu trừ lề lần
+// nữa (field-sizing:content không chừa phần đó). Điện thoại: không đặt (ô chiếm cả dòng).
+function fitQ(inp) {
+  if (!inp || matchMedia("(max-width:640px)").matches) return;
+  const cs = getComputedStyle(inp);
+  fitCtx.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+  const pad = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight), bd = parseFloat(cs.borderLeftWidth) + parseFloat(cs.borderRightWidth);
+  const text = Math.max(fitCtx.measureText(inp.placeholder).width, fitCtx.measureText(inp.value).width);
+  inp.style.flexBasis = Math.ceil(text + 2 * pad + bd + 4) + "px";
 }
 function bindFilt(id) {
   const b = $(`#${id}Tg`), box = $(`#${id}`);
@@ -4774,9 +4798,10 @@ function catLkParts(all) {
 // Thứ tự ô lọc tab Động cơ theo nhóm (Khoa 15/12/2026, C2 của cau-hoi/soat-1741.md: ô liên quan đặt gần nhau, máy tính và điện thoại):
 // tìm + nguồn gốc (hãng, thương hiệu, nơi sản xuất) → công suất (tổ máy cần, công suất động cơ) → vận hành (tần số, tốc độ quay: 50 Hz ↔
 // 1500, 60 Hz ↔ 1800 v/p) → hình học (xi lanh, bố trí, tỉ số nén) → hệ thống (khí thải, điều tốc) → phụ trợ (làm mát, nạp khí, khởi động)
-// → hiển thị (thông số, sắp xếp). Hàng tự xuống dòng nên nhóm đứng liền nhau ở mọi bề rộng.
+// → hiển thị (sắp xếp). Hàng tự xuống dòng nên nhóm đứng liền nhau ở mọi bề rộng. Ô "Thông số" bỏ khỏi tab Động cơ (dong-co-loc-gon,
+// Khoa 15/12/2026: cả khối lọc 3 dòng trên máy tính); tab Bộ điều khiển / Đầu phát giữ ô đó.
 const LK_ORDER = ["catQ", "catMake", "catBrand", "catMade", "catPowerBox", "catPowBox", "catFreq", "catSpeed", "catCyl", "catLay", "catComprBox",
-  "catEmis", "catGov", "catCool", "catAsp", "catStart", "catSpec", "catSort"];
+  "catEmis", "catGov", "catCool", "catAsp", "catStart", "catSort"];
 // Ô công suất ĐỘNG CƠ (loc-dong-co-cs, Khoa duyệt 15/12/2026): từ – đến + đơn vị kWm / HP (so khác đơn vị bằng conversions.js, số hiển thị
 // không đổi), lựa chọn thứ ba "chưa có số (N)" = động cơ không có số công suất nào đọc được. Nhãn "Công suất động cơ" khác ô "Tổ máy cần".
 const catLkPowSel = (fc) => {
@@ -4798,9 +4823,9 @@ function catLkSelsRedraw(all) {
   const fc = catLkFacets(all);
   for (const [id, s, t, sh] of LK_SEL) { const el = $("#" + id); el.innerHTML = catLkSelHtml(s, t, sh, fc); fitSel(el); }
   const n = $("#catComprNone");
-  if (n) n.options[1].textContent = `chưa ghi (${fc.comprNone})`;
+  if (n) { n.options[1].textContent = `chưa ghi (${fc.comprNone})`; fitSel(n); }
   const pu = $("#catPowUnit");
-  if (pu) { pu.innerHTML = catLkPowSel(fc); $("#catPowBox").title = $("#catPowBox").title.replace(/\d+ động cơ có số, \d+ chưa có số$/, `${fc.pow} động cơ có số, ${fc.powNone} chưa có số`); }
+  if (pu) { pu.innerHTML = catLkPowSel(fc); fitSel(pu); $("#catPowBox").title = $("#catPowBox").title.replace(/\d+ động cơ có số, \d+ chưa có số$/, `${fc.pow} động cơ có số, ${fc.powNone} chưa có số`); }
 }
 // Viền ô đang lọc + nút "Xoá lọc" của tab Động cơ; trả số bộ lọc đang bật (cả ô cũ).
 function catFiltMarks() {
@@ -4854,7 +4879,9 @@ function renderCatalog() {
   const miss = catMissing; catMissing = null;
   if (!all.length) { body.innerHTML = h`<div class="note">Chưa có dữ liệu ${K.one}: danh mục được rút từ bảng thông số của các nhà cung cấp.</div>`; return; }
   const makes = Object.entries(all.reduce((m, e) => { for (const k of (e.make || "—").split(" / ")) m[k] = (m[k] || 0) + 1; return m; }, {})).sort((a, b) => (a[0] === "—") - (b[0] === "—") || b[1] - a[1]);
-  const specOptsHtml = catSpecOptsHtml(all);
+  // Tab Động cơ không có ô "Thông số" (dong-co-loc-gon, Khoa 15/12/2026): bỏ giá trị cũ (mở từ tab khác / link) để không lọc ngầm.
+  if (catView.kind === "engine") catView.spec = "";
+  const specOptsHtml = catView.kind === "engine" ? "" : catSpecOptsHtml(all);
   const originOpts = (k) => Object.entries(all.reduce((m, e) => { for (const c of catOriginOf(e)[k]) m[c] = (m[c] || 0) + 1; return m; }, {})).sort((a, b) => (a[0] === "?") - (b[0] === "?") || (b[0] === "CN") - (a[0] === "CN") || b[1] - a[1]);
   const brandOpts = originOpts("brand"), madeOpts = originOpts("made");
   const f = catView, opt = (v, l, cur) => h`<option value="${v}" ${String(v) === String(cur) ? "selected" : ""}>${l}</option>`;
@@ -4869,7 +4896,7 @@ function renderCatalog() {
   const selSort = h`<select id="catSort" aria-label="Sắp xếp">${raw([["sup", "Nhiều nhà cung cấp nhất"], ["power", "Công suất tổ máy tăng dần"], ["model", "Model A–Z"]].map(([k, l]) => opt(k, l, f.sort)).join(""))}</select>`;
   // Tab Động cơ (loc-dong-co, Khoa 14/12/2026): lưới như tab Tổ máy (.gsfilt), thêm các ô lọc và nút "Xoá lọc"; tab khác giữ hai hàng cũ.
   const lk = catView.kind === "engine" && catLkOn();
-  const lkParts = lk ? { ...catLkParts(all), catMake: selMake, catBrand: selBrand, catMade: selMade, catFreq: selFreq, catSpec: selSpec, catSort: selSort,
+  const lkParts = lk ? { ...catLkParts(all), catMake: selMake, catBrand: selBrand, catMade: selMade, catFreq: selFreq, catSort: selSort,
     catQ: h`<input type="search" id="catQ" placeholder="Tìm model, hãng, model tổ máy..." aria-label="Tìm động cơ" value="${f.q}">`,
     catPowerBox: h`<div class="gspow" id="catPowerBox" role="group" aria-label="Tổ máy cần" title="Lấy model có tổ máy công suất từ số cần đến cao hơn 35%">
         <label for="catPower">Tổ máy cần</label>
@@ -4882,7 +4909,7 @@ function renderCatalog() {
     </div></div>`
     : h`<div class="row suprow">
       <input type="search" id="catQ" placeholder="Tìm model, hãng, model tổ máy..." value="${f.q}" style="flex:1;min-width:180px;max-width:340px">
-      ${raw(selMake + selBrand + selMade + selFreq + selSpec)}
+      ${raw(selMake + selBrand + selMade + selFreq + (catView.kind === "engine" ? "" : selSpec))}
     </div>
     <div class="row suprow">
       <label class="muted small" for="catPower">Tổ máy cần</label>
@@ -4895,10 +4922,11 @@ function renderCatalog() {
     <div class="muted small" style="margin-top:10px">Rút từ bảng thông số trên website của các nhà cung cấp (mỗi dòng giữ nguyên văn, có link nguồn). Công suất là của tổ máy dùng model đó, không phải công suất trục của động cơ. Hãng chỉ ghi khi nguồn ghi rõ. Thông số khác (xi lanh, tiêu hao nhiên liệu, độ ồn...) chép nguyên văn theo nhãn cột của nguồn; tiêu hao nhiên liệu, độ ồn, kích thước, khối lượng là của tổ máy.</div></div>`;
   renderCatList();
   bindFilt("catFilt");
+  if (lk) fitQ($("#catQ"));
   const set = (k, v) => { catView = { ...catView, [k]: v, limit: 60 }; renderCatList(); };
   catTabsBind(body);
-  $("#catSpec").onchange = (e) => set("spec", e.target.value);
-  $("#catQ").oninput = (e) => set("q", e.target.value);
+  if ($("#catSpec")) $("#catSpec").onchange = (e) => set("spec", e.target.value);
+  $("#catQ").oninput = (e) => { if (lk) fitQ(e.target); set("q", e.target.value); };
   $("#catMake").onchange = (e) => set("make", e.target.value);
   $("#catFreq").onchange = (e) => set("freq", e.target.value);
   $("#catBrand").onchange = (e) => set("brand", e.target.value);
@@ -5528,7 +5556,10 @@ function catEngSplit(g, mk) {
   const nccItems = items(sp.ncc), ids = new Set(nccItems.filter((it) => it.origin !== "one-source").flatMap((it) => it.ids || []));
   // Có điều kiện: `lines` mỗi bộ một dòng (tach-dieu-kien, cả khi một bộ), ngoặc chỉ còn "số của hãng …" (`note` rỗng).
   const mkNote = (v) => { const ls = (v.conds || []).map((c) => c.label).filter(Boolean), lines = catCondLines(ls); return lines ? { note: "", lines } : { note: ls.length ? `điều kiện: ${ls.join(", ")}` : "" }; };
-  const mkVals = mg ? [...mg.values.map((v) => ({ label: v.label, ...mkNote(v) })),
+  // Công suất: cùng số hãng ghi "kWm" / "kW net" cùng mức → một ô (gop-nhan-dong-co, GenbidToMay.mkPowerMerge; chữ từng tờ ở ghi chú
+  // một dòng); ô không gộp in điều kiện bằng `mkNote` như mọi ô khác (Khoa 15/12/2026).
+  const TM = window.GenbidToMay, merge = g.sname === "power" && TM?.mkPowerMerge;
+  const mkVals = mg ? [...(merge ? TM.mkPowerMerge(mg.values, sp.mk, mkNote) : mg.values.map((v) => ({ label: v.label, ...mkNote(v) }))),
     ...(mg.layouts || []).map((l) => ({ label: `Bố trí xi lanh: ${l.vi}`, note: "" }))] : [];
   const nv = ng ? ng.values.map((v) => ({ ...v, value: v.label })) : [];
   return { mk: mkVals, maker: catMkName(items(sp.mk).flatMap((it) => it.ids || [])), nccHtml: ng ? catStdGroupHtml({ ...g, std: ng, values: nv }) : "", n: nv.length, ids, one: nv.filter((v) => v.oneSource).length };
