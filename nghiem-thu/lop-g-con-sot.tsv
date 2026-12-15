@@ -1,0 +1,215 @@
+loai	ncc	doc	lop	ly_do	nguon_n	cn_n	dong
+quet-cau	baudouin	khong		nhắc ISO 8528 không lớp G	2001		* Prime Power (PRP) is in accordance with ISO 8528. Ten Percent overloaded y Conformance standards : BS 5514, ISO 3046.
+quet-cau	baudouin	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1008,1009,1011,1012,1013,1014,1015,1016,1017,1018,1020,1021		| 1) | All ratings are based on operating conditions under ISO 8528-1, ISO 3046, DIN6271. Performance tolerance of ±5%.
+quet-cau	baudouin	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1010		| 1) | All ratings are based on operating conditions under ISO 8528-1, ISO 3046, DIN6271. Performance tolerance of ±5%. | PK.S.308.EN.06.22 Moteurs Baudouin reserves the right to modify these speciﬁcations, without notic
+quet-cau	baudouin	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1022,1023		| 1) All ratings are based on operating conditions under ISO 8528-1, ISO 3046, DIN6271. Performance tolerance of ±5%.
+quet-cau	baudouin	khong		nhắc ISO 8528 không lớp G	1004		| Compliance with ISO 8528-5 for | Predictable maintenance schedules
+quet-cau	baudouin	khong		Baudouin n103 trang TỔ MÁY 20M55 (mục Engine Data) — câu hỏi C1	103		| Governor and regulation class ISO 8528-5 Class G3 performance
+quet-cau	baudouin	doc	G3	govClassOf	1021	1021	| Governor steady state speed stability at constant load (ISO 8528-5 Class G3)2 | ≤ +/- 0.5 %
+quet-cau	baudouin	khong		nhắc ISO 8528 không lớp G	1019		| supplying a variable or continuous electrical load and during | 1) All ratings are based on operating conditions under ISO | 8528-1,
+quet-cau	baudouin	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	7002,7005,7006,7007		1) All ratings are based on operating conditions under ISO 8528-1, ISO 3046, DIN6271. Performance tolerance of ±5%.
+quet-cau	baudouin	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	7003,7004		1) All ratings are based on operating conditions under ISO 8528-1, ISO 3046, DIN6271. Performance tolerance of ±5%. XXX Moteurs Baudouin reserve the right to modify these speciﬁcations, without notice. Document not contr
+quet-cau	baudouin	doc-bang-ngang	G3	MAKER_LISTS.baudouin (Governing Class theo cột)	2001	2001	Governing Class G3 G3 G3 G3 G3 G3 G3 G3 G3
+quet-cau	baudouin	doc-bang-ngang	G3	MAKER_LISTS.baudouin (Governing Class theo cột)	2001	2001	Governing Class G3 G3 G3 G3 G3 G3 G3 G3 G3 G3
+quet-cau	baudouin	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	7001		ISO 8528-1, ISO 3046, DIN6271 and using typical fan REMARKS aftercooled.
+quet-cau	cummins-engines	khong		nhắc ISO 8528 không lớp G	1010		| (AEB26.02), which are based on ISO8528. | TIME | TIME
+quet-cau	cummins-engines	khong		nhắc ISO 8528 không lớp G	1007		| 8528. Fuel Stop power | with ISO 3046, AS
+quet-cau	cummins-engines	khong		nhắc ISO 8528 không lớp G	1005		| accordance with ISO 15550). | capabilities as per ISO 3046-1, | 8528 and ISO 3046-1, obtained
+quet-cau	cummins-engines	khong		nhắc ISO 8528 không lớp G	1010		| aux recommandations Cummins AEB 26.02, basées sur la Norme ISO 8528. | UR | ■ | 6 inline/A-A | 1295 | 973 | 1137 | 785 | 409 | 371 | 334 | 364 | 455 | 333 | 416 | 298 | 372 | ■ | QSX15-G4
+quet-cau	cummins-engines	khong		nhắc ISO 8528 không lớp G	1010		| calificación energética de Cummins (CEB 00322), que se basan en ISO8528.
+quet-cau	cummins-engines	khong		nhắc ISO 8528 không lớp G	1010		| Einbaurichtlinien AEB 26.02, welche auf der ISO 8528 basieren. | UR* | 16V/2P2L | 2745 | 1590 | 2011 | 7920 | 1740 | 1575 | 1306 | 1603 | 2004 | 1461 | 1826 | 1202 | 1502 | ■ | QSK60-G12
+quet-cau	cummins-engines	khong		nhắc ISO 8528 không lớp G	1007		| Emergency Standby | 8528. | 8528. Ten percent
+quet-cau	cummins-engines	khong		nhắc ISO 8528 không lớp G	1001,1002,1003,1004,1006,1008		| Emergency Standby Power | accordance with ISO 8528.
+quet-cau	cummins-engines	khong		nhắc ISO 8528 không lớp G	1001,1002,1003,1004,1006,1008		| ISO 8528. Fuel Stop power | accordance with ISO 3046, | BS 5514.
+quet-cau	cummins-engines	khong		nhắc ISO 8528 không lớp G	1005		| reliable utility | accordance with ISO 8528. | 8528. Ten percent overload
+quet-cau	cummins-engines	khong		nhắc ISO 8528 không lớp G	1001,1002,1003,1004,1006,1008		| reliable utility source. | Running Power (LTP) is in | accordance with ISO 8528.
+quet-cau	cummins-engines	khong		nhắc ISO 8528 không lớp G	1010		| sulle norme ISO8528.
+quet-cau	cummins-engines	khong		nhắc ISO 8528 không lớp G	1010		| T | ■ | 5.\ | Güç çıkışının tanımı için ISO8528’i esas alan Cummins güç derecesi uygulama
+quet-cau	cummins-engines	khong		nhắc ISO 8528 không lớp G	1001,1002,1003,1004,1006,1008		| Ten percent overload | with ISO 8528, ISO 3046,
+quet-cau	cummins-engines	khong		nhắc ISO 8528 không lớp G	1005		| with ISO 8528 and ISO 3046-1, | Data shown above represents
+quet-cau	cummins-engines	khong		nhắc ISO 8528 không lớp G	1007		8528, ISO
+quet-cau	deutz-ag	khong		nhắc ISO 8528 không lớp G	1001		| 1) | According to ISO 8528-5.
+quet-cau	hd-hyundai-infracore	khong		HD Hyundai: không nói điều tốc (đã đáp: không)	1005,1010		| - G3 Class(ISO 8528-5) | - 50/60 Hz switchable
+quet-cau	hd-hyundai-infracore	khong		HD Hyundai: không nói điều tốc (đã đáp: không)	1011,1012		| - G3 Class(ISO 8528-5) | - Maintenance free through auto
+quet-cau	hd-hyundai-infracore	khong		nhắc ISO 8528 không lớp G	1006,1007,1008,1013		| All data and the specific fuel consumption are based on ISO | 8528, Standard reference conditions are in accordance
+quet-cau	hd-hyundai-infracore	khong		HD Hyundai: không nói điều tốc (đã đáp: không)	1014		| G  3 | Class | (ISO | 8528-5) | 50/60Hz  | switchable
+quet-cau	hd-hyundai-infracore	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1005,1010		on ISO 8528-1 2018 standard to be followed by generator set manufacturer, it will support Tier I to Tier
+quet-cau	hd-hyundai-infracore	khong		nhắc ISO 8528 không lớp G	7001		Power ratings in this catalog are based on ISO 8528 and ISO 3046 standards. Prime Power(PRP) is defined as the maximum
+quet-cau	hd-hyundai-infracore	khong		nhắc ISO 8528 không lớp G	1006,1007,1008,1013		The power ratings of Emergency Standby and Prime are in accordance with ISO 8528.
+quet-cau	hd-hyundai-infracore	khong		nhắc ISO 8528 không lớp G	1001,1002,1003,1009		The power ratings of Emergency Standby and Prime are in accordance with ISO 8528. Fuel Stop
+quet-cau	hd-hyundai-infracore	khong		nhắc ISO 8528 không lớp G	1005,1011,1012		The power ratings of Emergency Standby and Prime are in accordance with ISO 8528. Fuel Stop power
+quet-cau	hiearns-changzhou	khong		nhắc ISO 8528 không lớp G	102,103		| 主用功率：依据 GB/T2820-97 (eqv ISO8528) ，在一定功率范围内可以无限制运行，每运行 12 小时可累计 1 小时 10% 的过载。
+quet-cau	huachai-deutz	khong		nhắc ISO 8528 không lớp G	3001		4. In accordance with the relative standards of natural gas generating set. GB/T2820, ISO8528, ISO3046, BS5514, BS5000, BG/T22343-2008
+quet-cau	john-deere-power	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1001		| per year when applied in conformance with ISO 8528-1. This | in conformance with ISO 8528-1. This rating conforms to ISO
+quet-cau	john-deere-power	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1002		| per year. This rating conforms to ISO3046 and SAE J1995. | to conform with ISO 8528-1. This rating conforms to ISO 3046
+quet-cau	john-deere-power	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	2002,2006,2008,2012		per year when applied in conformance with ISO 8528-1. This in conformance with ISO 8528-1. This rating conforms to ISO
+quet-cau	john-deere-power	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	2005		per year when applied in conformance with ISO 8528-1. This with ISO 8528-1. This rating conforms to ISO 3046 and SAE J1995. The
+quet-cau	john-deere-power	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	2003,2004,2007,2009,2010,2011		per year. This rating conforms to ISO3046 and SAE J1995. to conform with ISO 8528-1. This rating conforms to ISO 3046
+quet-cau	john-deere-power	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	2001		Standby power as defined in ISO 8528-1 is the maximum
+quet-cau	lister-petter	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,2027,2028,2029,2030,2031,2032,2033,2034,2035,2036,2037,2038,2039,2040,2041,2042,2043,2044,2045,2046,2047,2048,2049,2050,2051,2052,2053,2054,2055,2056,2057,2058,2059,2060,2061		*All ratings data based on operation under ISO 8528-1, ISO 3046 conditions using typical fan sizes and drive ratios. Performance toleracn quoted by Lister Petter is +/-5%.
+quet-cau	lister-petter	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	2003,2004,2005,2006,2007,2008,2009,2010,2011		*All ratings data based on operation under ISO 8528-1, ISO 3046 conditions using typical fan sizes and drive ratios. Performance tolerance quoted by Lister Petter is +/-5%.
+quet-cau	lister-petter	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	2062,2063,2064,2065,2066,2067,2068,2069,2070,2071,2072,2073,2074,2075,2076		*All ratings data based on operation under ISO 8528-1, ISO 3046 conditions using typical fan sizes and drive ratios.Performance tolerance quoted by Lister Petter is +/-5%.
+quet-cau	lister-petter	khong		nhắc ISO 8528 không lớp G	1		• ISO 3046 / ISO 8528 certified performance
+quet-cau	lister-petter	khong		nhắc ISO 8528 không lớp G	2001,2002		Engine Power (ISO3046) Output (ISO8528) the stated crankshaft speed, under ISO
+quet-cau	lister-petter	khong		nhắc ISO 8528 không lớp G	2001,2002		Engine Speed, Engine Power (ISO3046) Output (ISO8528)
+quet-cau	lister-petter	khong		nhắc ISO 8528 không lớp G	2001,2002		Engine Speed, Power Output (ISO8528)
+quet-cau	lister-petter	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	2001,2002		Parameter Engine Model TO ISO 8528-1
+quet-cau	man-engines	khong		nhắc ISO 8528 không lớp G	1,101		\r\n<ul>\r\n <li>Power output available with variable load for unlimited time. Average power output is 100 % of the continuous power rating.</li>\r\n <li>With 10 % overload capability as operating reserve for one hour wi
+quet-cau	man-engines	khong		nhắc ISO 8528 không lớp G	1,101		\r\n<ul>\r\n <li>Power output available with variable load for unlimited time. Average power output is 80 % of the prime power rating.</li>\r\n <li>With 10 % overload capability as operating reserve for one hour within 1
+quet-cau	man-engines	khong		nhắc ISO 8528 không lớp G	1,101		\r\n<ul>\r\n <li>Power output available with varying load for the duration of an emergency outage. Average power output is 70 % of the emergency standby power rating.</li>\r\n <li>Typical operation is 50 hours per year w
+quet-cau	man-engines	khong		nhắc ISO 8528 không lớp G	1,101		Continuous power in accordance with ISO 8528.
+quet-cau	man-engines	khong		nhắc ISO 8528 không lớp G	1,101		Prime power in accordance with ISO 8528.
+quet-cau	man-engines	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	104		Standard performance according to ISO 8528-1
+quet-cau	man-engines	khong		nhắc ISO 8528 không lớp G	1,101		Standby power in accordance with ISO 8528.
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	104		* At 5 percent O 2 and dry exhaust gas, according to ISO 8528-1 at U = 0.4 kV, cos phi = 1.0 at 50 Hz, methane number of MN 80. Exhaust gas cooled to 120 °C.
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	102		** according to ISO 8528-1
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	103		*** According to ISO 8528-1
+quet-cau	mwm	khong		nhắc ISO 8528 không lớp G	1020		| 1) 5% O2 含量的干燥烟气。 | 7) 根 据 ISO 标准 8528-1，U= 0.4 kV 时，60 HZ 时 | 10) X V = 设定功率下的沼气机型。专注于设定功率下
+quet-cau	mwm	khong		nhắc ISO 8528 không lớp G	1020		| 1) NOx ≤ 250 mg/Nm3 ; 5% O2 含量的干燥烟气。 | 7) 根据 ISO 标准 8528-1，U= 0.4 kV 时，50 HZ 时 | 11) Z = 丙烷气机型。专注于丙烷气运行。
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1015		| 1) NOx ≤ 250 mg/Nm³; exhaust gas dry at 5 % O2. | 7) According to ISO 8528-1 at U = 0.4 kV, cosphi = 1.0 for | 11) Z = Propane. Optimized for operation with propane.
+quet-cau	mwm	khong		nhắc ISO 8528 không lớp G	1020		| 1) NOx ≤ 500 mg/Nm3 ; 5% O2 含量的干燥烟气。 | 7) 根据 ISO 标准 8528-1，U= 0.4 kV 时，50 HZ 时 | 10) X V = 设定功率下的沼气机型。专注于设定功率下
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1015		| 1) NOx ≤ 500 mg/Nm³; exhaust gas dry at 5 % O2. | 7) According to ISO 8528-1 at U = 0.4 kV, cosphi = 1.0 for
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1034		| 2) | According to ISO 8528-1 at U = 11 kV (50 Hz) / 4.16 kV (60 Hz), cosphi = 1.0. | 5)
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1033		| 2) | Nach ISO 8528-1 bei U = 11 kV (50 Hz) / 4,16 kV (60 Hz), cosphi = 1,0. | 5) | R+ = High Response plus 25H2-Kit. Opti
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1036	1036	| 2) | Según la norma ISO 8528-1 con U = 11 kV (50 Hz) / 4,16 kV (60 Hz), cosphi = 1,0. | 5) | R+ = Mejor respuesta a escalones de carga plus 25H2-Kit. Optimizado
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1024		| 2) | Según la norma ISO 8528-1. | con kit de hidrógeno de 25 % vol.
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1037		| 2) | Selon ISO 8528-1 avec U = 11 kV (50 Hz) / 4,16 kV (60 Hz), cosphi = 1,0. | 5) | R+ = Efficience élevée plus 25H2-Kit. Optimisé pour un re
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1025		| 2) | Selon ISO 8528-1. | 6) PV+ = Efficience élevée pour une puissance désirée plus 25H2-Kit. Optimisé pour un rendement électrique
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1038	1038	| 2) | Volgens ISO 8528-1 bij U = 11 kV (50 Hz) / 4,16 kV (60 Hz), cosphi = 1,0. | 5) | R+ = Hoge reactiesnelheid plus 25H2-Kit. Geoptimaliseerd voor hoog
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1026		| 2) | Volgens ISO 8528-1. | 6) PV+ = Hoog Rendement bij Vereist Vermogen plus 25H2-Kit. Geoptimaliseerd voor hoog elektrisch rendement bij
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1022		| 2) According to ISO 8528-1. | 6) PV+ = High Efficiency for Requested Power plus | 25H2-Kit. Optimized for high
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1021		| 2) Nach ISO 8528-1. | Wasserstoff ­Ausrüstung.
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1035		| 2) 根据 ISO 8528-1，U = 11 kV（50 Hz）/ 4.16 kV（60 Hz）、cosphi = 1.0。 | 5) R+ = 带 25H2 套件的高速响应机型。经过优化，确保
+quet-cau	mwm	khong		nhắc ISO 8528 không lớp G	1023		| 2) 根据 ISO 标准 8528-1。 | 使用 25 vol.% 氢气套件时确保电效率高。 | 使用 25 vol.% 氢气套件时达到高水平的电效率。
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1028		| 3) | According to ISO 8528-1 at U = 11 kV, cosphi = 1.0 for 50 Hz | 6)
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1027		| 3) | Nach ISO 8528-1 bei U= 11 kV, cosphi = 1,0 bei 50 Hz
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1030		| 3) | Según la norma ISO 8528-1 con U = 11 kV, cosphi = 1,0 a 50 Hz | 6)
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1029		| 3) | Selon ISO 8528-1 avec U = 11 kV, cosphi = 1,0 pour 50 Hz et un
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1032		| 3) | 根据 ISO 8528-1，对于 50 Hz 设备，条件为 U = 11 kV， | 5)
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1018		| 3) R = Efficience élevée. Solution optimisée pour un | 7) Selon ISO 8528-1 avec U = 0,4 kV, cosphi = 1,0 pour
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1018		| 3) R = Efficience élevée. Solution optimisée pour un | 7) Selon ISO 8528-1 avec U = 0,4 kV, cosphi = 1,0 pour | 12) 1 880 kWel est également atteint avec les applications
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1017		| 3) R = hoge reactiesnelheid. Geoptimaliseerd voor | 7) Volgens ISO 8528-1 bij U = 0,4 kV, cosphi = 1,0 voor 50 Hz,
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1019		| 3) R = Mejor respuesta a escalones de carga. Optimizado | 7) Según la norma ISO 8528-1 con U= 0,4 kV, cosphi = 1,0
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1019		| 3) R = Mejor respuesta a escalones de carga. Optimizado | 7) Según la norma ISO 8528-1 con U= 0,4 kV, cosphi = 1,0 | 11) Z = Propano. Optimizado para operación con propano.
+quet-cau	mwm	khong		nhắc ISO 8528 không lớp G	1003		| Des capteurs, alliés à la commande numérique pour centrale TPEM, | la norme ISO 8528 avec moins de 10 étapes dans la
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1015		| efficiency. | 7) According to ISO 8528-1 at U = 0.4 kV, cosphi = 1.0 for 60 Hz,
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1017		| electrisch rendement. | 7) Volgens ISO 8528-1 bij U = 0,4 kV, cosphi = 1,0 voor 60 Hz, een
+quet-cau	mwm	khong		hai lớp / dải lớp	1004		| En combinación con el sistema de control para plantas eléctricas digitalizado | Cumple con las clases G1, G2 y G3 según la ISO 8528,
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1027		| Gesamtwirkungsgrad. | Information und stellen keine verbindlichen Werte dar. | 3) | Nach ISO 8528-1 bei U= 4,16kV, cosphi = 1,0 bei 60 Hz
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1018		| niveaux de rendements élevés. | 7) Selon ISO 8528-1 avec U = 0,4 kV, cosphi = 1,0 pour 50 Hz,et un
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1032		| R = 快速响应机型。专注于高综合能源利用效率。 | 上述数据表中给出的数值仅供参考，不具约束力。 | 3) | 根据 ISO 8528-1，对于 60 Hz 设备，条件为 U = 4.16 kV， | 5)
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1029		| rendement total élevé. | sont fournis uniquement à titre indicatif et ne sont pas des | 3) | Selon ISO 8528-1 avec U = 4,16 kV, cosphi = 1,0 pour 60 Hz et
+quet-cau	mwm	khong		hai lớp / dải lớp	1006		| Robuust. Efficiënt. Digitaal. | Voldoet aan de klassen G1, G2 & G3 volgens ISO 8528
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1016		| Wirkungsgrad. | 7) Nach ISO 8528-1 bei U = 0,4 kV, cosphi = 1,0 bei 50 Hz,
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1016		| Wirkungsgrad. | 7) Nach ISO 8528-1 bei U = 0,4 kV, cosphi = 1,0 bei 50 Hz, | 11) Z = Propane. Optimiert für den Betrieb mit Propan.
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1016		| Wirkungsgrad. | 7) Nach ISO 8528-1 bei U = 0,4 kV, cosphi = 1,0 bei 60 Hz,
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1030		| X = Biogás. Optimizado para el funcionamiento | informativo y no representan valores garantizados. | 3) | Según la norma ISO 8528-1 con U = 4,16 kV, cosphi = 1,0 a 60 Hz | 6)
+quet-cau	mwm	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1028		| X = Biogas. Optimized for operation with biogases. | purposes only and not binding. The information given in the | 3) | According to ISO 8528-1 at U = 4.16 kV, cosphi = 1.0 for 60 Hz | 6)
+quet-cau	mwm	khong		hai lớp / dải lớp	1002		Fulfills G1, G2 & G3 classes according to ISO 8528
+quet-cau	mwm	khong		hai lớp / dải lớp	1001		klassen G1, G2 und G3 gemäß ISO 8528 mit weniger
+quet-cau	mwm	khong		hai lớp / dải lớp	1005		符 合ISO 8528规定的G1、G2和G3等级，在大多数应用
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	5001		• All ratings data based on operation under ISO 8528-1 and ISO 3046/ISO 14396 conditions using typical fan
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	101		| Data centre power (DCP) | Power available for variable or continuous electrical loads in a data centre application. Up to 100 percent load factor of the published DCP power is permitted for unlimited time. An overload 
+quet-cau	perkins	khong		câu tiếp thị (achieving ISO 8528-5 G2 performance), không nói điều tốc	1091		| ISO 8528-5 G2 performance. The 2806F-E18TAG2 | size provide optimum power density. The
+quet-cau	perkins	khong		câu tiếp thị (achieving ISO 8528-5 G2 performance), không nói điều tốc	1021		| ISO 8528-5 G2 performance. The 2806J provides | size provide optimum power density. The
+quet-cau	perkins	doc	G2	govClassOf	1093,1094,1095,1096,1097	1093,1094,1095,1096,1097	| l Digital governing to ISO 8528-5 | Class G2 with
+quet-cau	perkins	khong		hai lớp / dải lớp	1118		| NFPA110 Type 10 and ISO 8528-5 G2 and | consumption deliver low daily operating costs.
+quet-cau	perkins	khong		hai lớp / dải lớp	1120		| NFPA110 Type 10 and ISO 8528-5 G2 and G3 | kVA (kWe) | (1127-1501 kWe)
+quet-cau	perkins	khong		hai lớp / dải lớp	1123		| NFPA110 Type 10 and ISO 8528-5 G2 and G3 | kVA (kWe) | (1575-2000)
+quet-cau	perkins	khong		hai lớp / dải lớp	1060,1061,1064,1116,1117,1119		| NFPA110 Type 10 and ISO 8528-5 G2 and G3 | no matter the demands of the application or the
+quet-cau	perkins	khong		năng lực nhận tải	1115		| nodes with ISO 8528-5 Class G3 load acceptance. | our customer in mind. Keeping service cost to a
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1101		| represent the engine performance capabilities to conditions | specified in ISO 8528/1, | ISO 3046/1:1986, BS 5514/1.
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1032		| The above ratings represent the engine performance capabilities to conditions specified in ISO 8528/1, ISO 3046/1:1986, | BS5514/1
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1091		DCP power is permitted for unlimited time. No overload is permitted. DCP power definition relies on ISO8528-1 2018 standard to be followed by generator set
+quet-cau	perkins	doc	G3	govClassOf	115,116	115,116	Electronic governing (conforms to Class G3 ISO 8528-5)
+quet-cau	perkins	doc	G2	govClassOf	1036,1038,1043,1044,2005,2006	1036,1038,1042,1043,1044,1055,1062,1065,1067,2005,2006	Governing to ISO 8528-5 class G2 with isochronous capability
+quet-cau	perkins	doc	G3	govClassOf	1040	1014,1015,1040,1045,1049,1052,1056,1069,1087,1088	Governing to ISO 8528-5 class G3 with isochronous capability
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1123		hour in every 12 hours of operation. No overload is permitted. DCP power definition relies on ISO8528-1 2018
+quet-cau	perkins	khong		nhắc ISO 8528 không lớp G	7001		ISO8528 the maximum number of hours of running per year is 200 hours for combined ESP and maintenance. Under US Regulation Title 40 CFR Part 60 Subpart III, the engine may be run in non-emergency situations
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	7001		l All ratings data based on operation under ISO 8528-1, ISO 3046 conditions using typical fan sizes and drive ratios. Performance tolerance quoted by Perkins is +/-5%.
+quet-cau	perkins	doc	G2	govClassOf	1042,1055,1062,1065,1067		l Governing to ISO 8528-5 class G2 with isochronous capability
+quet-cau	perkins	doc	G3	govClassOf	1014,1015,1045,1049,1052,1056,1069,1087,1088		l Governing to ISO 8528-5 class G3 with isochronous capability
+quet-cau	perkins	khong		năng lực nhận tải	106		Maximised productivity by achieving key power nodes with ISO 8528-5 Class G3 load acceptance. ElectropaK certified for EU Stage V and U.S. EPA Tier 4 Final for the mobile generator set industry, it offers flexibility for
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1021,1118		power definition relies on ISO8528-1 2018 standard to be followed by generator set manufacturer, and will support Tier I to Tier IV
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1060,1061,1064,1116,1117,1119		power definition relies on ISO8528-1 2018 standard to be followed by generator set manufacturer, and will support Tier I to Tier IV classifications of data centres
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1036,1039		The above ratings represent the engine performance capabilities guaranteed within plus or minus 3% at the reference conditions equivalent to those specified in ISO 8528/1, ISO 3046/1, BS 5514/1.
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1041		The above ratings represent the engine performance capabilities guaranteed within plus or minus 3% at the reference conditions equivalent to those specified in ISO 8528/1, ISO 3046/1, BS5514/1.
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1042,1055		The above ratings represent the engine performance capabilities to conditions specified in ISO 8528/1, ISO 3046/1:1986, BS 5514. Derating may
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1043,1044		The above ratings represent the engine performance capabilities to conditions specified in ISO 8528/1, ISO 3046/1:1986, BS 5514/1, DIN 6271
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1065,1067		The above ratings represent the engine performance capabilities to conditions specified in ISO 8528/1, ISO 3046/1:1986, BS 5514/1, DIN 6271.
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1035,1038,1040		The above ratings represent the engine performance capabilities to conditions specified in ISO 8528/1, ISO 3046/1:1986, BS 5514/1.
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1023,1024,1028,1095,1096,1097,1102,1103,1104,1105,1106,1107,1108,1109,1110,1111		The above ratings represent the engine performance capabilities to conditions specified in ISO 8528/1, ISO 3046/1:1986, BS 5514/1. Derating
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1006,1014,1045,1049,1052,1056,1062,1069,1075,1076,1087,1088,1093,1094,1112,1113,1114		The above ratings represent the engine performance capabilities to conditions specified in ISO 8528/1, ISO 3046/1:1986, BS 5514/1. Derating may
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1015		The above ratings represent the engine performance capabilities to conditions specified in ISO 8528/1, ISO 3046/1:1986, BS 5514/1. Derating may be required
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1031,1033,1034,1037		The above ratings represent the engine performance capabilities to conditions specified in ISO 8528/1, ISO 3046/1:1986, BS5514/1
+quet-cau	perkins	khong		công suất / điều kiện chuẩn ISO 8528-1 (không lớp G)	1071,1072,1073,1074		The above ratings represent the engine performance capabilities to conditions specified in ISO 8528/1, ISO 3046/1:1986, BS5514/1. Derating may
+quet-cau	volvo-penta	khong		nhắc ISO 8528 không lớp G	1004		• Excellent step load performance acc. to ISO 8528-5
+quet-cau	volvo-penta	khong		Volvo Penta PDF hai cột cắt đôi (C1 lop-g-dong-co đã đáp: không)	1001,1002,1003,1004,1005,1006,1007,1008		accordance with ISO 8528-5 G3.
+quet-cau	volvo-penta	khong		nhắc ISO 8528 không lớp G	1011		and procedures being carried out as prescribed by the ma- delivery. Ratings are based on ISO 8528. Engine
+quet-cau	volvo-penta	khong		nhắc ISO 8528 không lớp G	1017		consumption. • Excellent step load performance acc. to ISO 8528-5
+quet-cau	volvo-penta	khong		Volvo Penta PDF hai cột cắt đôi (C1 lop-g-dong-co đã đáp: không)	1016		dance with ISO 8528-5 G3.
+quet-cau	volvo-penta	khong		nhắc ISO 8528 không lớp G	1010,1012,1018		delivery. Ratings are based on ISO 8528. Engine
+quet-cau	volvo-penta	khong		nhắc ISO 8528 không lớp G	1009		EGR also results in less heat rejection, leading to excellent power • Excellent step load performance acc. to ISO 8528-5
+quet-cau	volvo-penta	khong		Volvo Penta PDF hai cột cắt đôi (C1 lop-g-dong-co đã đáp: không)	1007,1008		facturer. are based on ISO 8528. Engine speed governing in
+quet-cau	volvo-penta	khong		nhắc ISO 8528 không lớp G	1016		facturer. based on ISO 8528. Engine speed governing in accor-
+quet-cau	volvo-penta	khong		Volvo Penta PDF hai cột cắt đôi (C1 lop-g-dong-co đã đáp: không)	1013,1015		for continuous operation. It is applicable for supplying elec- cordance with ISO 8528-5 G3.
+quet-cau	volvo-penta	khong		nhắc ISO 8528 không lớp G	1014		for continuous operation. It is applicable for supplying elec- ISO 8528-5.
+quet-cau	volvo-penta	khong		Volvo Penta PDF hai cột cắt đôi (C1 lop-g-dong-co đã đáp: không)	1009,1017		Fuel Stop Power. It is applicable for supplying stand-by elec- accordance with ISO 8528-5 G3.
+quet-cau	volvo-penta	khong		Volvo Penta PDF hai cột: '• Excellent step load performance acc. to ISO 8528-5' / 'G3 governing class' tách hai dòng (cùng kiểu C1 lop-g-dong-co) — câu hỏi C1	1001,1002,1003,1005,1006		G3 governing class
+quet-cau	volvo-penta	khong		Volvo Penta PDF hai cột cắt đôi (C1 lop-g-dong-co đã đáp: không)	1001,1002,1003,1004,1005,1006		nufacturer. are based on ISO 8528. Engine speed governing in
+quet-cau	volvo-penta	khong		nhắc ISO 8528 không lớp G	1011		nufacturer. speed governing in accordance with ISO 8528-5
+quet-cau	volvo-penta	khong		nhắc ISO 8528 không lớp G	1013,1015		PRIME POWER rating corresponds to ISO Standard Power based on ISO 8528. Engine speed governing in ac-
+quet-cau	volvo-penta	khong		nhắc ISO 8528 không lớp G	1014		PRIME POWER rating corresponds to ISO Standard Power ISO 8528. Engine speed governing in accordance with
+quet-cau	volvo-penta	khong		nhắc ISO 8528 không lớp G	1010,1018		PRIME POWER rating corresponds to ISO Standard Power speed governing in accordance with ISO 8528-5
+quet-cau	volvo-penta	khong		nhắc ISO 8528 không lớp G	1019		PRIMEPOWER ratings corresponding to ISO Standard Power 8528.
+quet-cau	volvo-penta	khong		nhắc ISO 8528 không lớp G	1001,1002,1005,1006		replaceable cylinder liners and valve seats/guides to ensure • Excellent step load performance acc. to ISO 8528-5
+quet-cau	volvo-penta	khong		nhắc ISO 8528 không lớp G	1003		seats/guides to ensure maximum durability and service life • Excellent step load performance acc. to ISO 8528-5
+quet-cau	volvo-penta	khong		nhắc ISO 8528 không lớp G	1012		speed governing in accordance with ISO 8528-5
+quet-cau	volvo-penta	khong		Volvo Penta PDF hai cột cắt đôi (C1 lop-g-dong-co đã đáp: không)	1009,1017		STAND-BY POWER rating corresponds to ISO Standard are based on ISO 8528. Engine speed governing in
+quet-cau	volvo-penta	khong		Volvo Penta PDF hai cột: '• Excellent step load performance acc. to ISO 8528-5' / 'G3 governing class' tách hai dòng (cùng kiểu C1 lop-g-dong-co) — câu hỏi C1	1004		The state of the art, high-tech injection and highly efficient G3 governing class
+quet-cau	weichai-power	khong		nhắc ISO 8528 không lớp G	6		Weichai standard land Genset adopts diesel engines independently developed by itself as the power source. Moreover, it is equipped with brand name generators and high performance control system. It is manufactured and te
+fact-them	baudouin	def	G3	engine:12M33G1650/5	2001		"                   Governing Class                     G3                  G3                 G3              G3                    G3                   G3                  G3             G3         
+fact-them	baudouin	def	G3	engine:12M55G2750/5	2001		"                   Governing Class                     G3                  G3                 G3              G3                    G3                   G3                  G3             G3         
+fact-them	baudouin	def	G3	engine:16M33G1900/5	2001		"                   Governing Class                     G3                  G3                 G3              G3                    G3                   G3                  G3             G3         
+fact-them	baudouin	def	G3	engine:16M33G2000/5	2001		"                   Governing Class                     G3                  G3                 G3              G3                    G3                   G3                  G3             G3         
+fact-them	baudouin	def	G3	engine:16M33G2250/5	2001		"                   Governing Class                     G3                  G3                 G3              G3                    G3                   G3                  G3             G3         
+fact-them	baudouin	def	G3	engine:16M55G3300/5	2001		"                   Governing Class                     G3                  G3                 G3              G3                    G3                   G3                  G3             G3         
+fact-them	baudouin	def	G3	engine:16M55G3750/5	2001		"                   Governing Class                     G3                  G3                 G3              G3                    G3                   G3                  G3             G3         
+fact-them	baudouin	def	G3	engine:16M55G4000/5	2001		"                   Governing Class                     G3                  G3                 G3              G3                    G3                   G3                  G3             G3         
+fact-them	baudouin	def	G3	engine:20M33G2500/5	2001		"                   Governing Class                     G3                  G3                 G3              G3                    G3                   G3                  G3             G3         
+fact-them	perkins	def	G3	engine:2506CE15TAG1	1014		"Governing to ISO 8528-5 class G3 with isochronous capability"
+fact-them	perkins	def	G3	engine:2506CE15TAG3	1015		"Governing to ISO 8528-5 class G3 with isochronous capability"
+fact-them	perkins	def	G3	engine:2506CE15TAG4	1088		"Governing to ISO 8528-5 class G3 with isochronous capability"
+fact-them	perkins	def	G2	engine:400623TAG2A	1093		"| l Digital governing to ISO 8528-5 | Class G2 with"
+fact-them	perkins	def	G2	engine:400623TAG3A	1095		"| l Digital governing to ISO 8528-5 | Class G2 with"
+fact-them	perkins	def	G2	engine:400623TAG4	1097		"| l Digital governing to ISO 8528-5 | Class G2 with"
+fact-them	baudouin	std	G3	engine:12M33G1650/5	2001		"                   Governing Class                     G3                  G3                 G3              G3                    G3                   G3                  G3             G3         
+fact-them	baudouin	std	G3	engine:12M55G2750/5	2001		"                   Governing Class                     G3                  G3                 G3              G3                    G3                   G3                  G3             G3         
+fact-them	baudouin	std	G3	engine:16M33G1900/5	2001		"                   Governing Class                     G3                  G3                 G3              G3                    G3                   G3                  G3             G3         
+fact-them	baudouin	std	G3	engine:16M33G2000/5	2001		"                   Governing Class                     G3                  G3                 G3              G3                    G3                   G3                  G3             G3         
+fact-them	baudouin	std	G3	engine:16M33G2250/5	2001		"                   Governing Class                     G3                  G3                 G3              G3                    G3                   G3                  G3             G3         
+fact-them	baudouin	std	G3	engine:16M55G3300/5	2001		"                   Governing Class                     G3                  G3                 G3              G3                    G3                   G3                  G3             G3         
+fact-them	baudouin	std	G3	engine:16M55G3750/5	2001		"                   Governing Class                     G3                  G3                 G3              G3                    G3                   G3                  G3             G3         
+fact-them	baudouin	std	G3	engine:16M55G4000/5	2001		"                   Governing Class                     G3                  G3                 G3              G3                    G3                   G3                  G3             G3         
+fact-them	baudouin	std	G3	engine:20M33G2500/5	2001		"                   Governing Class                     G3                  G3                 G3              G3                    G3                   G3                  G3             G3         
+fact-them	perkins	std	G3	engine:2506CE15TAG1	1014		"Governing to ISO 8528-5 class G3 with isochronous capability"
+fact-them	perkins	std	G3	engine:2506CE15TAG3	1015		"Governing to ISO 8528-5 class G3 with isochronous capability"
+fact-them	perkins	std	G3	engine:2506CE15TAG4	1088		"Governing to ISO 8528-5 class G3 with isochronous capability"
+fact-them	perkins	std	G2	engine:400623TAG2A	1093		"| l Digital governing to ISO 8528-5 | Class G2 with"
+fact-them	perkins	std	G2	engine:400623TAG3A	1095		"| l Digital governing to ISO 8528-5 | Class G2 with"
+fact-them	perkins	std	G2	engine:400623TAG4	1097		"| l Digital governing to ISO 8528-5 | Class G2 with"
+ban-chuan	baudouin	OK	G3	12M33G1650/5	2001		OK  12M33G1650/5 G3 baudouin 2001 bảng 99 dòng 5 model tờ: 12M33G1650/5 | lớp trong chữ: G3 | nguyên văn: true
+ban-chuan	baudouin	OK	G3	12M55G2750/5	2001		OK  12M55G2750/5 G3 baudouin 2001 bảng 99 dòng 5 model tờ: 12M55G2750/5 | lớp trong chữ: G3 | nguyên văn: true
+ban-chuan	baudouin	OK	G3	16M33G1900/5	2001		OK  16M33G1900/5 G3 baudouin 2001 bảng 99 dòng 5 model tờ: 16M33G1900/5 | lớp trong chữ: G3 | nguyên văn: true
+ban-chuan	baudouin	OK	G3	16M33G2000/5	2001		OK  16M33G2000/5 G3 baudouin 2001 bảng 99 dòng 5 model tờ: 16M33G2000/5 | lớp trong chữ: G3 | nguyên văn: true
+ban-chuan	baudouin	OK	G3	16M33G2250/5	2001		OK  16M33G2250/5 G3 baudouin 2001 bảng 99 dòng 5 model tờ: 16M33G2250/5 | lớp trong chữ: G3 | nguyên văn: true
+ban-chuan	baudouin	OK	G3	16M55G3300/5	2001		OK  16M55G3300/5 G3 baudouin 2001 bảng 99 dòng 5 model tờ: 16M55G3300/5 | lớp trong chữ: G3 | nguyên văn: true
+ban-chuan	baudouin	OK	G3	16M55G3750/5	2001		OK  16M55G3750/5 G3 baudouin 2001 bảng 99 dòng 5 model tờ: 16M55G3750/5 | lớp trong chữ: G3 | nguyên văn: true
+ban-chuan	baudouin	OK	G3	16M55G4000/5	2001		OK  16M55G4000/5 G3 baudouin 2001 bảng 99 dòng 5 model tờ: 16M55G4000/5 | lớp trong chữ: G3 | nguyên văn: true
+ban-chuan	baudouin	OK	G3	20M33G2500/5	2001		OK  20M33G2500/5 G3 baudouin 2001 bảng 99 dòng 5 model tờ: 20M33G2500/5 | lớp trong chữ: G3 | nguyên văn: true
+ban-chuan	perkins	OK	G3	2506CE15TAG1	1014		OK  2506CE15TAG1 G3 perkins 1014 bảng 148 dòng 19 model tờ: 2506C-E15TAG1 | lớp trong chữ: G3 | nguyên văn: true
+ban-chuan	perkins	OK	G3	2506CE15TAG3	1015		OK  2506CE15TAG3 G3 perkins 1015 bảng 150 dòng 19 model tờ: 2506C-E15TAG3 | lớp trong chữ: G3 | nguyên văn: true
+ban-chuan	perkins	OK	G3	2506CE15TAG4	1088		OK  2506CE15TAG4 G3 perkins 1088 bảng 277 dòng 12 model tờ: 2506C-E15TAG4 | lớp trong chữ: G3 | nguyên văn: true
+ban-chuan	perkins	OK	G2	400623TAG2A	1093		OK  400623TAG2A G2 perkins 1093 bảng 289 dòng 19 model tờ: 4006-23TAG2A | lớp trong chữ: G2 | nguyên văn: true
+ban-chuan	perkins	OK	G2	400623TAG3A	1095		OK  400623TAG3A G2 perkins 1095 bảng 291 dòng 19 model tờ: 4006-23TAG3A | lớp trong chữ: G2 | nguyên văn: true
+ban-chuan	perkins	OK	G2	400623TAG4	1097		OK  400623TAG4 G2 perkins 1097 bảng 293 dòng 19 model tờ: 4006-23TAG4 | lớp trong chữ: G2 | nguyên văn: true
