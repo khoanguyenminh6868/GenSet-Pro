@@ -104,7 +104,7 @@ test("(2) NCC ghi cả hai kiểu (một ô, hay hai dòng cùng NCC) → cần 
       assert.ok(p.why.includes("cần xác nhận: điều tốc (NCC ghi cả hai kiểu)"), p.why.join(" | "));
     }
     for (const st of ["not_met", "met", "unclear", null]) {
-      const x = judge(f, st, "e", "2806C-E18TAG1A");
+      const x = judge(f, st, "e", "1104D-44TG2");
       assert.equal(x.status, "confirm", String(st));
       assert.equal(x.confirm, "order");
       assert.ok(!x.conflict && !x.govConflict, "không phải mâu thuẫn");
@@ -115,7 +115,7 @@ test("(2) NCC ghi cả hai kiểu (một ô, hay hai dòng cùng NCC) → cần 
   assert.deepEqual(x.govBoth, ["fdk-energy"]);
   assert.match(x.note, /nhà cung cấp fdk-energy ghi động cơ M có cả hai kiểu điều tốc \(cơ khí và điện tử\): Electric\/Mechanical \(fdk-energy \[1100\]\)/);
   // Lũy đẳng + không bị loại khi xếp.
-  const c = cfg("2806C-E18TAG1A", [chk("not_met")]);
+  const c = cfg("1104D-44TG2", [chk("not_met")]);
   govChecks(c, [govReq()], one);
   const note = c.checks[0].note;
   govChecks(c, [govReq()], one);
@@ -323,7 +323,7 @@ test("câu tờ hãng tường minh có nguyên văn trong sources", async () =>
     if (x.head) assert.ok(t.includes(x.head));
     if (C?.keyOf) assert.equal(SW.govKeyOf(x.model), C.keyOf(x.model));
   }
-  assert.equal(SW.GOV_MAKER_LINES.length, 11);
+  assert.equal(SW.GOV_MAKER_LINES.length, 12);
   // 4Z3.0-G12 (trang SDEC, Khoa 15/12/2026): cơ khí; 4Z3.0-G11 / -G21 không áp (chỉ đúng mã Khoa duyệt).
   const z = [gov("genlitec", 1259, "Electronic"), gov("genlitec", 1044, "Mechanical"), gov("voltgent", 1, "Mechanical")];
   assert.deepEqual([SW.govStateOf(z, { model: "4Z3.0-G12" }).state, SW.govStateOf(z, { model: "4Z3.0-G12" }).kind], ["sheet", "m"]);
@@ -368,4 +368,19 @@ test("(3) ca âm: ngoại lệ chỉ đúng NCC + số nguồn + giá trị; ch�
   assert.equal(SW.govStateOf([gov("other", 1041, "Mechanically actuated electronically controlled")]).state, "both");
   for (const x of SW.GOV_EXCEPTIONS) assert.ok(x.supplierId && Number.isInteger(x.n) && x.value && x.line !== "" && x.why && x.khoa && (x.drop || x.kind === "e"), JSON.stringify(x));
   assert.deepEqual(SW.GOV_EXCEPTIONS.map((x) => `${x.supplierId}:${x.n}`), ["depco-power:2255", "depco-power:2256", "depco-power:2257", "powerpack:202", "powerpack:207", "younes-bros:1038", "younes-bros:1039", "younes-bros:1041"]);
+});
+
+test("2806C-E18TAG1A theo tờ Perkins perkins[1020] (dieu-toc-52 C1, Khoa 15/12/2026): điện tử ở hai bước; dòng fdk-energy ghi cả hai → cần xác nhận", () => {
+  const K = "2806C-E18TAG1A", f = [gov("fdk-energy", 1100, "Electric/Mechanical"), gov("genlitec", 1076, "Electronic"), gov("kaihua-genset", 1065, "Electronic")];
+  const s = SW.govStateOf(f, { model: K });
+  assert.deepEqual([s.state, s.kind, s.sheet.supplierId, s.sheet.n, s.others], ["sheet", "e", "perkins", 1020, ["fdk-energy"]]);
+  const sc = (want, own) => SW.scoreRow({ governor: want }, f, null, { model: K, own: [own] }).score;
+  assert.deepEqual([sc("e", { supplierId: "genlitec", n: [1076] }), sc("m", { supplierId: "genlitec", n: [1076] }), sc("e", { supplierId: "fdk-energy", n: [1100] })], [SW.POINTS.governor, SW.FAIL, 0]);
+  const c = { ...cfg(K, [chk("not_met")]), suppliers: [{ supplierId: "genlitec", n: 1076 }] };
+  govChecks(c, [govReq()], f);
+  assert.deepEqual([c.checks[0].status, c.checks[0].rule, c.checks[0].sourceQuote], ["met", "gov-to-hang", "| Engine ECM, engine mounted | ü | ü | ü | ü"]);
+  const d = { ...cfg(K, [chk("met")]), suppliers: [{ supplierId: "fdk-energy", n: 1100 }] };
+  govChecks(d, [govReq()], f);
+  assert.deepEqual([d.checks[0].status, d.checks[0].confirm], ["confirm", "order"], "NCC của cấu hình ghi cả hai");
+  for (const m of ["2806C-E18TAG3", "2806A-E18TAG1A", "2806C-E18TTAG6"]) assert.equal(SW.govStateOf(f, { model: m }).state, "both", `${m}: mã khác cùng tờ / cùng họ không áp`);
 });
