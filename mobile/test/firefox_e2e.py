@@ -35,10 +35,19 @@ def tap_text(pattern):
             a = list(map(int, m.groups()[1:])); sh("shell", "input", "tap", str((a[0] + a[2]) // 2), str((a[1] + a[3]) // 2))
             log("bấm trên màn hình:", m.group(1)); return True
     return False
+# Màn chào lần đầu của Firefox, hộp "Violentmonkey was added", gợi ý đặt làm trình duyệt mặc định...: che trang và phần tải tệp.
+CLEAR = r"OK|Not now|Skip|Maybe later|Got it|Close|Dismiss|Agree and continue|Continue|Start browsing|No thanks|Allow"
+def clear_screens(rounds=8):
+    for _ in range(rounds):
+        if not tap_text(CLEAR): return
+        time.sleep(2)
+def go_soft(url):
+    try: go(url)
+    except Exception as e: log("mở trang chưa xong:", url, str(e)[:150])
 def wait_new(before, secs, what):
     end = time.time() + secs
     while time.time() < end:
-        tap_text(r"Download|Tải xuống|Tải về")  # Firefox có lúc hỏi trước khi tải
+        tap_text(r"Download|Tải xuống|Tải về") or clear_screens(2)  # Firefox có lúc hỏi trước khi tải
         now = downloads(); new = {k: v for k, v in now.items() if k not in before or before[k] != v}
         if new and all(v > 0 for v in new.values()):
             time.sleep(3)
@@ -56,34 +65,36 @@ ok = True
 sh("shell", "rm", "-rf", "/sdcard/Download/*")
 sid = wd("POST", "/session", {"capabilities": {"alwaysMatch": {"moz:firefoxOptions": {"androidPackage": "org.mozilla.firefox"}}}}, t=300)["sessionId"]
 log("đã mở Firefox trên máy ảo")
+s("POST", "/timeouts", {"pageLoad": 60000}); time.sleep(5); clear_screens(); shot("0-mo")
 mode = "VIOLENTMONKEY"
 try:
     s("POST", "/moz/addon/install", {"addon": base64.b64encode(open(XPI, "rb").read()).decode(), "temporary": True}, t=180)
-    log("đã cài Violentmonkey"); time.sleep(8)
-    go(SCRIPT_URL); time.sleep(10)
+    log("đã cài Violentmonkey"); time.sleep(8); clear_screens()
+    go_soft(SCRIPT_URL); time.sleep(10); clear_screens()
     installed = False
     for _ in range(20):
+        seen = []
         for h in s("GET", "/window/handles"):
-            s("POST", "/window", {"handle": h})
-            if not s("GET", "/url").startswith("moz-extension://"): continue
+            s("POST", "/window", {"handle": h}); u = s("GET", "/url"); seen.append(u[:80])
+            if not u.startswith("moz-extension://"): continue
             clicked = js("""const b = [...document.querySelectorAll('button')].find(b => /^(install|reinstall|confirm|cài)/i.test(b.textContent.trim()) && !b.disabled);
               if (b) { b.click(); return b.textContent.trim(); } return [...document.querySelectorAll('button')].map(b => b.textContent.trim()).join(' | ');""")
             log("trang cài của Violentmonkey:", clicked)
             if re.match(r"(?i)install|reinstall|confirm|cài", clicked or ""): installed = True
         if installed: break
-        time.sleep(3)
+        log("các thẻ đang mở:", seen); clear_screens(2); time.sleep(3)
     shot("1-cai-script")
     if not installed: raise RuntimeError("không bấm được nút cài script của Violentmonkey")
     time.sleep(5); s("POST", "/window", {"handle": s("GET", "/window/handles")[0]})
 except Exception as e:
     mode = "CHÈN TAY"; log("không cài được qua Violentmonkey:", str(e)[:300])
 
-go(URL); time.sleep(20)
+go_soft(URL); time.sleep(20); clear_screens()
 if mode == "CHÈN TAY" or not ui_state():
     if mode != "CHÈN TAY": log("Violentmonkey đã cài nhưng script không chạy trên trang (không thấy nút 'Tệp của gói')"); ok = False
     mode = "CHÈN TAY"
     src = urllib.request.urlopen(SCRIPT_URL, timeout=60).read().decode()
-    go(URL); time.sleep(2)
+    go_soft(URL); time.sleep(2)
     js("const e = document.createElement('script'); e.textContent = arguments[0]; document.documentElement.appendChild(e);", src); time.sleep(15)
 log("cách chạy script:", mode)
 st = ui_state(); log("giao diện:", st); shot("2-goi")
