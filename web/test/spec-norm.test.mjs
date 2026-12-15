@@ -280,6 +280,13 @@ const CASES = [
   ["emission", "Emission", "Tier 4i", null, { enum: [{ scale: null, level: "4i", text: "Tier 4i" }], missing: ["scale"] }], // wiseke-taizhou n107 403D-11G
   ["emission", "Emissions", "U.S. EPA T4i Stationary & CARB", null, { enum: [{ scale: "EPA Tier", level: "4i", text: "T4i" }], missing: [] }], // aurora-generators 404D-22TG
   ["emission", "Emission", "Tier 4 Interim", null, { enum: [{ scale: null, level: "4i", text: "Tier 4 Interim" }], missing: ["scale"] }], // cách viết đủ chữ: như cũ
+  // Số La Mã + "Final" / "Interim" (khi-thai-la-ma 15/12/2026; trước đây "TIER IV FINAL" ra "4", mất "Final") → 4F / 4i như số Ả Rập.
+  ["emission", "EPA APPROVED", "TIER IV FINAL", null, { enum: [{ scale: "EPA Tier", level: "4F", text: "TIER IV FINAL" }], missing: [] }], // winco n1013 3CE1
+  ["emission", "Emission Certification", "EPA Tier IV Final", null, { enum: [{ scale: "EPA Tier", level: "4F", text: "EPA Tier IV Final" }], missing: [] }], // mpmc-powertech
+  ["emission", "Emission", "Emissions TIER IV FINAL", null, { enum: [{ scale: null, level: "4F", text: "TIER IV FINAL" }], missing: ["scale"] }], // hipower
+  ["emission", "Emission", "Tier IV Interim", null, { enum: [{ scale: null, level: "4i", text: "Tier IV Interim" }], missing: ["scale"] }],
+  ["emission", "Emission", "Stage IIIB", null, { enum: [{ scale: null, level: "3B", text: "Stage IIIB" }], missing: ["scale"] }], // chữ A / B như cũ
+  ["emission", "Emission", "Tier IVi", null, { missing: ["value"] }], // "i" liền số La Mã: không đọc (như cũ)
   ["emission", "Emission", "Tier 3 i.e. EU Stage IIIA", null, { enum: [{ scale: null, level: "3", text: "Tier 3" }, { scale: "EU Stage", level: "3A", text: "EU Stage IIIA" }], missing: ["scale"] }], // chữ dựng: "i" cách số không là Interim
   ["emission", "Emission level", "Stage IIIA / Tier 3", null, { enum: [{ scale: null, level: "3A", text: "Stage IIIA" }, { scale: null, level: "3", text: "Tier 3" }], missing: ["scale"] }], // jet-power: no conversion between scales
   // alternator poles / wires / bearing / overspeed / air flow (buoc-4-c, 24/11/2026)

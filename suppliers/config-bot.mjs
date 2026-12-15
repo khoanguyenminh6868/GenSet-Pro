@@ -189,7 +189,7 @@ export function dispVoters(e, ef, { suppliers = new Map(), read, rowsMap } = {})
   for (const f of ef) if (f.key === "disp") { const v = val(f, undefined); if (v != null) add(vals, f.supplierId, v); }
   for (const u of e.uses || []) {
     const ctx = useNormCtx(u, rowsMap);
-    for (const f of u.specs || []) if (f.key === "disp") { const v = val(f, ctx); if (v != null) add(vals, u.supplierId, v); }
+    for (const f of u.specs || []) if (f.key === "disp" && !f.rowOnly) { const v = val(f, ctx); if (v != null) add(vals, u.supplierId, v); }
     for (const k of dimsCells(u.line || (u.lines?.rows || []).join(" | "))) if (!isContainerDims(k)) add(dims, u.supplierId, k);
   }
   const dsTables = (s) => new Set((suppliers.get(s)?.specTables || []).filter((t) => /^Datasheet: /.test(t.title || "")).map((t) => t.n));
@@ -1856,6 +1856,10 @@ const VOLT_NOT = /c[áa]p\s*(đi[ệe]n|h[ạa]|trung|ngu[ồo]n|đi[ềe]u|t[í
 // gói trạm biến áp + máy phát, dòng của MBA 1.250 kVA thành điện áp tổ máy 400 V cho cả 4 lượt), "MBA", "trạm biến áp / trạm trung thế":
 // không là điện áp tổ máy. "Điện áp danh định 0,4 kV" (một số kV, của chính tổ máy) không khớp mẫu, giữ. ("biến áp" trơn đã ở VOLT_NOT.)
 const VOLT_OTHER = /(?<![\d.,])\d{1,3}(?:[,.]\d+)?\s*(?:kV)?\s*\/\s*0[,.]4\s*kV|\bMBA\b|tr[ạa]m\s*(?:bi[ếe]n\s*[áa]p|(?:đi[ệe]n\s*)?trung\s*th[ếe])|t[ủu]\s*(?:đi[ệe]n\s*)?trung\s*th[ếe]|l[ưu][ớo]i\s*(?:đi[ệe]n\s*)?trung\s*th[ếe]|chuy[ểe]n\s*(?:đ[ổo]i\s*)?t[ầa]n\s*s[ốo]|bi[ếe]n\s*t[ầa]n|frequency\s*convert|inverter|t[ụu]\s*b[ùu]|capacitor|đi[ệe]n\s*[áa]p\s*(?:đ[ầa]u\s*)?v[àa]o|input\s*voltage|voltage\s*input|s[ơo]\s*c[ấa]p|th[ứu]\s*c[ấa]p|secondary|primary\s*voltage|đi[ệe]n\s*[áa]p\s*(?:c[ủu]a\s*)?l[ưu][ớo]i|grid\s*voltage|mains\s*voltage|đi[ệe]n\s*[áa]p\s*(?:ngu[ồo]n\s*)?đi[ềe]u\s*khi[ểe]n|control\s*voltage|cu[ộo]n\s*h[úu]t|\bcoil\b|t[ụu]\s*đi[ệe]n(?!\s*(?:đi[ềe]u\s*khi[ểe]n|ATS))|th[íi]\s*nghi[ệe]m|thử\s|đi[ệe]n\s*m[ôo]i|đ[ộo]\s*b[ềe]n\s*đi[ệe]n|ch[ịi]u\s*đ[ựu]ng|\bU[o0]\s*=|\d\s*(?:t[ớo]i|đ[ếe]n)\s*\d{2,5}\s*V|-\s*v[ậa]t\s*li[ệe]u\s*\|/i;
+// Dòng của đồng hồ / bộ điều khiển ("Đo đếm, hiển thị điện áp máy phát 1 pha, 3 pha (0-600V)") và điện áp định mức của thiết bị đóng cắt
+// theo IEC 60947 ("Ue", "Uimp": "Điện áp hoạt động Ue: ≥ 690V", "Điện áp chịu xung danh định (Uimp): ≥ 8kV") — dien-ap-ngu-canh: như dòng
+// ở khối thiết bị khác (bỏ, nhưng chỉ gỡ được xung đột khi có dòng khối tổ máy), không bỏ hẳn như VOLT_OTHER.
+const VOLT_AUX = /đo\s*đếm|hi[ểe]n\s*th[ịi]|\bU(?:e|imp)\b/i;
 // Thiết bị đóng cắt: danh sách riêng, KHÔNG dùng SWITCHGEAR_LINE (chữ "CB" trơn ở đó là cột "CB" = cơ bản của bảng tiêu chí HSMT:
 // "4 Cấp điện áp 220/380 V - 230/400 V CB Kiểm tra tài liệu của hãng" là dòng của tổ máy, IB2300134577), cũng không tên hãng thiết bị.
 const VOLT_SWITCH = /(?<![\p{L}\d])(?:M?CCB|ACB|MCB|RCCB|RCBO|ELCB)(?![\p{L}\d])|aptomat|[áa]t\s*t[ôo]\s*m[áa]t|c[ầa]u\s*dao|m[áa]y\s*c[ắa]t|contactor|c[ôo]ng\s*t[ắa]c|c[ầa]u\s*ch[ìi]|c[ầa]u\s*đ[ấa]u|circuit\s*breaker|switchgear/iu;
@@ -1883,13 +1887,91 @@ function voltSystems(nums) {
   if (nums.length === 2) { const [a, b] = [...nums].sort((x, y) => x - y); if (b / a >= 1.6 && b / a <= 1.85) return [{ line: b, phase: a }]; }
   return nums.map((v) => ({ line: v, phase: null }));
 }
+// Khối ngữ cảnh (dien-ap-ngu-canh, Khoa duyệt 15/12/2026, cau-hoi/tau-va-dien-ap-cap.md C2): dòng "Điện áp danh định 0,6/1 kV" /
+// "Điện áp định mức: 3P-440V" / "400V-690V" không ghi tên thiết bị, tên ở ĐỀ MỤC phía trên ("Cáp điện hạ thế", "5,5 Tụ bù",
+// "B Thông số tủ chuyển nguồn ATS", "II Cầu dao đảo 400A"). Đề mục = dòng ngắn (≤ VB_HEAD_MAX) BẮT ĐẦU (sau số thứ tự / gạch đầu dòng,
+// "Thông số / Yêu cầu kỹ thuật (của / đối với)") bằng tên thiết bị: tổ máy (VB_GENSET: máy phát, tổ máy, đầu phát, generator…) hay
+// thiết bị khác (VB_DEVICE: cáp, dây, tủ, ATS, contactor, MCCB, cầu dao, máy biến áp, tụ bù, bộ sạc, ắc quy, đèn, chống sét, bồn, bơm…);
+// dòng đặc trưng của cáp (VB_CABLE_ATTR: XLPE, PVC, DSTA, CXV, ruột dẫn, tiết diện, "3x16mm2"…) cũng là khối cáp. Khối của dòng điện áp =
+// chính dòng nếu nó bắt đầu bằng tên thiết bị / mang đặc trưng cáp, không thì đề mục gần nhất trong VB_BACK dòng phía trên.
+// Dòng ở khối thiết bị khác: bỏ hẳn (không thành điện áp cần, không tính xung đột). Khối tổ máy và KHÔNG RÕ khối: như cũ (không rõ thì
+// vẫn tính xung đột, cáp không rõ khối vẫn là voltSideLine → giữ "không chấm", không đoán). Động cơ / bộ điều khiển / vỏ không là đề mục
+// (khối tổ máy chạy tiếp qua chúng).
+const VB_HEAD_MAX = 90, VB_BACK = 30;
+const VB_PRE = String.raw`^[\s|•·\-–—+*>…_:;(\[]*(?:(?:[IVXL]{1,5}|[A-Ha-h]|\d{1,3}(?:[.,]\d{1,3}){0,3})[.):,]?(?=[\s|]|$)[\s|•·\-–—+*>(\[]*)*`;
+const VB_LEAD = String.raw`(?:(?:th[ôo]ng\s*s[ốo]|y[êe]u\s*c[ầa]u|đ[ặa]c\s*t[íi]nh|ch[ỉi]\s*ti[êe]u)(?:\s*k[ỹy]\s*thu[ậa]t)?(?:\s*(?:chung|c[ơo]\s*b[ảa]n|ch[íi]nh))?(?:\s*(?:c[ủu]a|đ[ốo]i\s*v[ớo]i|v[ềe]|cho))?\s*)?`;
+const VB_GENSET_W = String.raw`(?:(?:c[ụu]m\s*|t[ổo]\s*)?m[áa]y\s*(?:ph[áa]t|n[ổo])(?![\p{L}])|MPĐ(?![\p{L}])|m[áa]y\s*\d+(?:[.,/]\d+)*\s*kVA|t[ổo]\s*(?:m[áa]y|ph[áa]t)(?![\p{L}])|đ[ầa]u\s*ph[áa]t(?![\p{L}])|c[ủu]\s*ph[áa]t(?![\p{L}])|generat|genset|alternator)`;
+const VB_GENSET = new RegExp(VB_PRE + VB_LEAD + String.raw`(?:h[ệe]\s*th[ốo]ng\s*)?` + VB_GENSET_W, "iu");
+const VB_GENSET_IN = new RegExp(String.raw`(?<![\p{L}])` + VB_GENSET_W, "iu");
+// Bồn dầu, bơm, vỏ, ống xả, bộ điều khiển: phụ kiện của tổ máy, không là thiết bị khác.
+const VB_DEVICE_W = String.raw`(?:(?:c[áa]p|cable|t[ủu]|ATS|PT|M?CCB|ACB|MCB|RCCB|RCBO|ELCB|UPS|MBA|contactor|aptomat|busbar|relay)(?![\p{L}\d])|d[âa]y\s*(?:đi[ệe]n|c[áa]p|d[ẫa]n|đ[ồo]ng|ti[ếe]p\s*đ[ịi]a|đi[ềe]u\s*khi[ểe]n)|b[ộo]\s*(?:t[ựu]\s*đ[ộo]ng\s*)?chuy[ểe]n|thi[ếe]t\s*b[ịi]\s*(?:chuy[ểe]n|đ[óo]ng|c[ắa]t|b[ảa]o\s*v[ệe])|kh[ởo]i\s*đ[ộo]ng\s*t[ừu]|c[ầa]u\s*(?:dao|ch[ìi])|m[áa]y\s*(?:c[ắa]t|bi[ếe]n)|dao\s*c[ắa]t|bi[ếe]n\s*(?:(?:đi[ệe]n\s*)?[áa]p|d[òo]ng)|tr[ạa]m(?![\p{L}])|t[ụu]\s*(?:b[ùu]|đi[ệe]n)(?![\p{L}])|b[ộo]\s*(?:n[ạa]p|s[ạa]c)|[ắa]c\s*quy|accu|[ổo]n\s*[áa]p|đèn|chống\s*s[ée]t|c[ắa]t\s*l[ọo]c|thanh\s*c[áa]i|công\s*tơ|đồng\s*hồ|r[ơo]\s*le|quạt|điều\s*hòa|sứ(?![\p{L}])|kẹp|hộp(?![\p{L}]))`;
+const VB_DEVICE = new RegExp(VB_PRE + VB_LEAD + VB_DEVICE_W, "iu");
+const VB_DEVICE_IN = new RegExp(String.raw`(?<![\p{L}])` + VB_DEVICE_W, "iu");
+const VB_KVA = /\d\s*kVA(?![\p{L}])/iu;
+// Dòng tả chính tổ máy: "Máy lắp vỏ chống ồn đồng bộ, 3 pha, điện áp 220/380V, tần số 50Hz, động cơ diesel." (IB2300236144_0).
+const VB_GENSET_SELF = /v[ỏo]\s*ch[ốo]ng\s*[ồo]n|đ[ộo]ng\s*c[ơo]\s*(?:diesel|di[eê]zen)/iu;
+// Tên tổ máy là TÂN NGỮ (đứng ngay sau từ nối / động từ): dòng nói về thiết bị / việc khác có liên quan tới máy phát, không là đề mục.
+// "Thông số / yêu cầu kỹ thuật của / cho máy phát" vẫn là đề mục (không khớp: "của" đứng sau "kỹ thuật").
+const VB_GENSET_OBJ = new RegExp(String.raw`(?<![\p{L}])(?:theo|với|và|từ|vào|sang|tới|đến|động|tắt|dừng|chạy|hành|tra|dưỡng|đặt|nghiệm|nối|lỗi|(?<!(?:thu[ậa]t|s[ốo]|c[ầa]u)\s*)(?:của|cho))\s*,?\s*` + VB_GENSET_W, "iu");
+const VB_CABLE_ATTR = /(?<![\p{L}])(?:XLPE|PVC|DSTA|CXV|CVV)(?![\p{L}])|\bCu\s*\/|ru[ộo]t\s*d[ẫa]n|ti[ếe]t\s*di[ệe]n|s[ốo]\s*l[õo]i|m[ặa]t\s*c[ắa]t\s*danh|(?<![\d.,])\d{1,2}\s*[x×]\s*\d{1,3}(?:[.,]\d+)?\s*(?:\+\s*\d{1,2}\s*[x×]\s*\d{1,3}(?:[.,]\d+)?\s*)?mm\s*(?:2|²|\?)/iu;
+const vbStart = (s) => (VB_GENSET.test(s) ? "genset" : VB_DEVICE.test(s) ? "other" : null);
+// Nhãn của chính dòng ("Tủ ATS 750kVA: Điện áp định mức: 400 V", "MPĐ 750kVA: Đầu phát - điện áp…", "Tổ máy 40 kVA: Tủ ATS: …",
+// "Hạng mục 1 - Tổ máy phát: Điện áp" của bidhist): nhãn SAU CÙNG (trước dấu ":" cuối, ≤ 60 ký tự) gọi tên thiết bị quyết — mở bằng tên
+// thiết bị, hay chứa tên tổ máy; không nhãn nào thì đầu dòng; vẫn không thì dòng nêu "NNN kVA" / "vỏ chống ồn" / "động cơ diesel" mà
+// không gọi tên thiết bị khác nào ("1 |250kVA có vỏ chống ồn, điện áp 230/400V") là của tổ máy (máy biến áp cũng có kVA nhưng dòng của
+// nó gọi tên MBA).
+function vbOwnOf(l) {
+  let k = null;
+  for (const s of l.split(/:\s*/).slice(0, -1)) if (s.length <= 60) k = vbStart(s) || (VB_GENSET_IN.test(s) ? "genset" : null) || k;
+  return k || vbStart(l) || ((VB_KVA.test(l) || VB_GENSET_SELF.test(l)) && !VB_DEVICE_IN.test(l) ? "genset" : null);
+}
+// Dòng "nhãn: giá trị" (nhãn ≤ 60 ký tự, sau ":" còn chữ).
+const vbKv = (l) => /^[^:]{1,60}:\s*\S/.test(l);
+// Dòng phía trên → "genset" | "genset?" | "other" | null:
+//  - đề mục: dòng ngắn không "nhãn: giá trị", mở bằng tên thiết bị;
+//  - dòng "nhãn: giá trị" có nhãn tổ máy ("MPĐ 750kVA: …"): khối tổ máy;
+//  - dòng NHẮC tên tổ máy ở giữa (không mở bằng tên thiết bị khác): đề mục tổ máy khi ngắn, không "nhãn: giá trị", không gọi tên thiết bị
+//    khác và tên tổ máy không đứng sau từ nối / động từ (VB_GENSET_OBJ: "1 Chủng loại máy nổ Máy phát điện xoay chiều 3 pha", "Tên loại
+//    đầu phát", "a. Yêu cầu đối với tổ hợp Máy phát điện Diesel"); không thì "genset?" — khối tổ máy YẾU ("≥ 200A (Kèm theo máy phát điện
+//    100kVA)" của bảng ATS, "…dùng hộp đen ECU và máy phát điện", "Thử nghiệm vận hành máy phát điện…"): dòng dưới nó vẫn tính như cách
+//    cũ (không bỏ thêm dòng), nhưng không là căn cứ để gỡ xung đột (IB2600341462_4, IB2600309163_0, IB2600511162_0: dòng của ATS / tủ);
+//  - dòng "nhãn: giá trị" mà nhãn gọi tên thiết bị khác KHÔNG là đề mục (dòng phụ kiện trong bảng tổ máy: "Cáp nguồn đầu ra: Có, kèm dây
+//    cáp nguồn 2x6mm²", "Cực đấu tiếp đất, cáp tiếp đất: …1x10mm²" đứng trên "Điện áp định mức: 220V/230V");
+//  - dòng đặc trưng cáp không gọi tên thiết bị ở nhãn / đầu dòng và không nêu kVA / kW ("Quy cách: Cu/XLPE/PVC/DSTA/PVC", "Mặt cắt
+//    danh định: Từ 1,5 mm2 …"): khối cáp.
+function vbHeadOf(l) {
+  if (l.length > 160) return null;
+  const kv = vbKv(l), start = vbStart(l);
+  if (!kv && start && l.length <= VB_HEAD_MAX) return start;
+  if (kv && vbStart(l.slice(0, l.indexOf(":"))) === "genset") return "genset";
+  if (start !== "other" && VB_GENSET_IN.test(l)) return !kv && l.length <= VB_HEAD_MAX && !VB_DEVICE_IN.test(l) && !VB_GENSET_OBJ.test(l) ? "genset" : "genset?";
+  if (kv && VB_DEVICE_IN.test(l.slice(0, l.indexOf(":")))) return null;
+  if (!start && !/\d\s*k(?:VA|W)(?![\p{L}])/iu.test(l) && VB_CABLE_ATTR.test(l)) return "other";
+  return null;
+}
+// → { kind: "genset" | "genset?" | "other", at } | null.
+function voltBlockOf(lines, i) {
+  const own = lines[i].length <= 160 ? vbOwnOf(lines[i]) : null;
+  if (own) return { kind: own, at: i };
+  for (let j = i - 1; j >= 0 && j >= i - VB_BACK; j--) { const k = vbHeadOf(lines[j]); if (k) return { kind: k, at: j }; }
+  return null;
+}
 // Điện áp HSMT đòi (ba pha: điện áp dây ≥ 300 V; một pha: 100–260 V) từ các dòng nêu điện áp. Các dòng nêu những mức không cùng một mức
-// (380 và 480 V; 400 và 440 V: khác nhóm, VOLT_GROUPS) → null (không chấm). → { phase, volts: [số], quote } hoặc null.
-export function voltNeedOf(text, phase = null) {
-  const out = [], quotes = [], side = [];
-  for (const l0 of String(text || "").normalize("NFC").split("\n")) {
-    const l = l0.replace(/\s+/g, " ").trim();
-    if (!VOLT_LINE.test(l) || VOLT_NOT.test(l) || voltOtherLine(l) || l.length > 400) continue;
+// (380 và 480 V; 400 và 440 V: khác nhóm, VOLT_GROUPS) → null (không chấm). → { phase, volts: [số], quote } hoặc null. explain (mảng, chỉ
+// để soát): mỗi dòng điện áp + cách xét.
+// Khối ngữ cảnh (voltBlockOf): dòng ở khối thiết bị khác bị bỏ. Gỡ được XUNG ĐỘT (mọi dòng → không chấm, bỏ dòng thiết bị khác → có
+// mức) chỉ khi điện áp cần có dòng ở KHỐI TỔ MÁY làm căn cứ; không dòng tổ máy nào thì chỉ được bớt mức, chữ đang không chấm vẫn không
+// chấm — bỏ dòng MBA "0,4 kV" không được để lộ "1000V; IEC 60265 Tủ cao thế…" của danh mục tiêu chuẩn (dòng không rõ khối) thành điện
+// áp cần (quét mọi chữ HSMT 15/12/2026).
+export function voltNeedOf(text, phase = null, explain = null) {
+  const rows = [];
+  const lines = String(text || "").normalize("NFC").split("\n").map((l0) => l0.replace(/\s+/g, " ").trim());
+  for (let i = 0; i < lines.length; i++) {
+    const l = lines[i];
+    if (!VOLT_LINE.test(l) || l.length > 400) continue;
+    const block = voltBlockOf(lines, i);
+    if (explain) explain.push({ l, i, not: VOLT_NOT.test(l), other: voltOtherLine(l), side: voltSideLine(l), block: VOLT_AUX.test(l) ? `other@${i}` : block && `${block.kind}@${block.at}`, vs: voltsIn(l) });
+    if (VOLT_NOT.test(l) || voltOtherLine(l)) continue;
     // "400 & 440 VAC" (IB2400073761): mỗi số là một mức.
     // Ghi chú "(văn bản scan ghi 220VI390V)" của bản trích bidhist là chữ OCR sai đã sửa ngay trước nó (IB2600327742: "Điện áp 220V/380V
     // (văn bản scan ghi 220VI390V)"): không đọc số trong đó (dien-ap-nhom: 390 khác nhóm 380 làm mất cả điện áp cần).
@@ -1901,13 +1983,20 @@ export function voltNeedOf(text, phase = null) {
     const got = phase === 1 ? sys.flatMap((s) => [s.phase ?? s.line]).filter((v) => v >= 100 && v <= 260) : sys.map((s) => s.line).filter((v) => v >= 300);
     if (!got.length) continue;
     // Cáp Uo/U, dải kV–kV (voltSideLine): chỉ để kiểm xung đột, không thành điện áp cần.
-    if (voltSideLine(l)) { side.push(...got); continue; }
-    out.push(...got); quotes.push(l);
+    rows.push({ l, got, side: voltSideLine(l), kind: VOLT_AUX.test(l) ? "other" : block?.kind ?? null });
   }
   // Số của dòng cáp / dải kV (`side`, #1765) không thành điện áp cần nhưng vẫn tính khi kiểm xung đột (cùng nhóm `sameVolt`, #1736).
-  const vs = [...new Set(out)].sort((a, b) => a - b), all = [...vs, ...side];
-  if (!vs.length || !all.every((v) => sameVolt(vs[0], v))) return null;
-  return { phase: phase === 1 ? 1 : 3, volts: vs, quote: quotes[0].slice(0, 300) };
+  const need = (rs) => {
+    const vs = [...new Set(rs.filter((r) => !r.side).flatMap((r) => r.got))].sort((a, b) => a - b), all = [...vs, ...rs.filter((r) => r.side).flatMap((r) => r.got)];
+    if (!vs.length || !all.every((v) => sameVolt(vs[0], v))) return null;
+    return { phase: phase === 1 ? 1 : 3, volts: vs, quote: rs.find((r) => !r.side).l.slice(0, 300) };
+  };
+  const kept = rows.filter((r) => r.kind !== "other");
+  if (kept.length === rows.length) return need(rows);
+  const cut = need(kept);
+  if (cut && kept.some((r) => r.kind === "genset" && !r.side)) return cut;
+  // Không dòng tổ máy: chỉ được BỚT mức của thiết bị khác (dòng còn lại ⊂ mọi dòng nên mức còn lại ⊂ mức cũ), không được gỡ xung đột.
+  return need(rows) ? cut : null;
 }
 // Điện áp chính dòng ghi: ô spec `voltage` (số trơ cũng được: ô nằm dưới nhãn điện áp), `setVolt` của tờ, ô tiêu đề bảng có số kèm "V".
 // Mỗi ô tách lựa chọn ở ";" "," "、" "or" "hoặc"; "a~b" / "a-b" là dải; "a/b" như voltSystems. → [{ line, phase, range?, text }].
