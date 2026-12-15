@@ -1,8 +1,6 @@
 loai	ncc	n	model_hoac_bang	gia_tri	dong_nguyen_van_hoac_ghi_chu
 bang	perkins	115	1104D-E44TG Diesel Engines | Perkins	G3	Electronic governing (conforms to Class G3 ISO 8528-5) [chỉ cn]
 bang	perkins	116	1104D-E44TAG Diesel Engines | Perkins	G3	Electronic governing (conforms to Class G3 ISO 8528-5) [chỉ cn]
-bang	perkins	2005	4016-61TRG — Product Specifications	G2	Governing to ISO 8528-5 class G2 with isochronous capability [chỉ cn]
-bang	perkins	2006	2806J-E18TAG1 — Product Specifications	G2	Governing to ISO 8528-5 class G2 with isochronous capability [chỉ cn]
 bang	perkins	1036	Datasheet: 4012-46TAG2A	G2	Governing to ISO 8528-5 class G2 with isochronous capability [cn+datasheets]
 bang	perkins	1038	Datasheet: 2806A-E18TAG2	G2	Governing to ISO 8528-5 class G2 with isochronous capability [cn+datasheets]
 bang	perkins	1040	Datasheet: 2506C-E15TAG2	G3	Governing to ISO 8528-5 class G3 with isochronous capability [cn+datasheets]
@@ -18,6 +16,8 @@ bang	perkins	1062	Datasheet: 2800 Series 2806F-E18TAG1 Diesel	G2	Governing to IS
 bang	perkins	1065	Datasheet: | 2200 Series 2206A-E13TAG6 Diesel | Engine	G2	Governing to ISO 8528-5 class G2 with isochronous capability [cn+datasheets]
 bang	perkins	1067	Datasheet: | 2200 Series 2206A-E13TAG5 Diesel | Engine	G2	Governing to ISO 8528-5 class G2 with isochronous capability [cn+datasheets]
 bang	perkins	1069	Datasheet: | 2500 Series 2506D-E15TAG2 | Diesel Engine – ElectropaK	G3	Governing to ISO 8528-5 class G3 with isochronous capability [cn+datasheets]
+bang	perkins	2005	4016-61TRG — Product Specifications	G2	Governing to ISO 8528-5 class G2 with isochronous capability [chỉ cn]
+bang	perkins	2006	2806J-E18TAG1 — Product Specifications	G2	Governing to ISO 8528-5 class G2 with isochronous capability [chỉ cn]
 bang	baudouin	1021	Datasheet: 6M31G825/5 PowerKit Engine Datasheet	G3	| Governor steady state speed stability at constant load (ISO 8528-5 Class G3)2 | ≤ +/- 0.5 % [cn+datasheets]
 fact	perkins	1043	engine:2206AE13TAG2	G2	sheet
 fact	perkins	1044	engine:2206AE13TAG3	G2	sheet
@@ -58,4 +58,5 @@ khong-doc	perkins	1060/1061/1064	5008A/5006A/5012AC	G2+G3	'ISO 8528-5 G2 and G3'
 khong-doc	volvo-penta	1001-1009,1013,1015-1017	13 tờ	G3?	'Engine speed governing in' / 'accordance with ISO 8528-5 G3.' PDF hai cột cắt đôi, không có dòng nguyên văn liền
 khong-doc	hd-hyundai-infracore	1005/1010/1011/1012	4 tờ	G3?	'G3 Class(ISO 8528-5)' ở mục tính năng, không nói điều tốc
 khong-doc	baudouin	103	20M55 Generator Set	G3?	trang TỔ MÁY: 'Governor and regulation class ISO 8528-5 Class G3 performance'
+chua-them	perkins	1014/1015/1087/1088	2506C-E15TAG1 / TAG3 / TAG2 / TAG4 (bảng '— Perkins' của perkins-sheets.mjs)	G3	câu 'Governing to ISO 8528-5 class G3 …' nằm ngoài mục 'Theo từng mã'; perkins-sheets.test đòi mọi dòng trong mục đó (cau-hoi C4)
 khong-gan	perkins	115/116/2005	1104D-E44TG / 1104D-E44TAG / 4016-61TRG	G3/G3/G2	tên dòng máy trên trang; danh mục chỉ có mã con (TG1, TAG1/2, TRG1/2/3), không suy

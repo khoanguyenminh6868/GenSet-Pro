@@ -1,19 +1,19 @@
 # lop-g-dong-co — lớp ổn tần ISO 8528-5 của ĐỘNG CƠ (phiên con, 15/12/2026)
 
-**Kết luận:** xong. PR nháp **#1778** (`feat/lop-g-dong-co`, đầu nhánh `13d38a86`), **chồng trên #1771** (`feat/on-ap-on-tan-doc`, base của PR), vì #1770 / #1771 chưa merge. Merge #1770 → #1771 rồi đổi base #1778 sang `main`.
+**Kết luận:** xong. PR nháp **#1778** (`feat/lop-g-dong-co`, đầu nhánh `dcaced92`), base `feat/on-ap-on-tan-doc` (#1771; #1770 đã squash vào main, base đã gộp main ở `38a7cdaa`, #1778 đã gộp base, không xung đột). Merge #1771 rồi đổi base #1778 sang `main`.
 Khoa duyệt 15/12/2026 (cau-hoi `on-ap-on-tan-sua` C2): trường mới `engine.governing_class` (khoá `govClass`, enum G1–G4), KHÁC `genset.iso8528_class`.
 
-**Số liệu chính (so trước = `6b702753` đầu #1771 ↔ sau = `13d38a86`, mọi bản ghi, tự chạy):**
-- Bản ghi `CAT.fromSupplier` (438 NCC, 86.039 bản ghi): 0 đổi / 0 mất / 0 thêm (CI spec-diff cùng kết quả).
-- Fact `modelFacts`: chỉ THÊM 17 fact `govClass` (mặc định và `stdKeys`): 16 Perkins + 1 Baudouin; 0 fact cũ đổi / mất.
-- Bản chuẩn (`spec-standard.mjs --out`, 11.518 doc): đúng 17 doc động cơ đổi: thêm `governing_class` (cờ hãng) + `makerKeys` thêm `govClass`; ngoài ra chỉ 4 chỉ số `src.row` lùi 1 (dòng câu chèn phía trên, cùng chữ dòng). Tự so 17 / 17 giá trị với chữ nguồn: khớp.
-- Top 30 (`do-gop.mjs` trên cloud, cùng bidhist 1.630 doc, 990 gói, 1.129 lượt, 0 lỗi): tệp kết quả **giống từng byte**. Khoá không vào điểm (`eKeys`) và không in cho agent. Chỉ ghi chú ổn tần (`info`, không do do-gop ghi) đổi ở dòng có động cơ đó.
+**Số liệu chính (đo lại sau khi gộp base: trước = `38a7cdaa` ↔ sau = `dcaced92`, mọi bản ghi, tự chạy):**
+- Bản ghi `CAT.fromSupplier` (439 NCC, 86.013 bản ghi): 0 đổi / 0 mất / 0 thêm (CI spec-diff trên `dcaced92` cùng kết quả).
+- Fact `modelFacts`: chỉ THÊM 17 fact `govClass` mỗi chế độ (mặc định, `stdKeys`): 16 Perkins + 1 Baudouin; 0 fact cũ đổi / mất.
+- Bản chuẩn (`spec-standard.mjs --out`, 11.520 doc): đúng 17 doc động cơ đổi (thêm `governing_class` cờ hãng, `makerKeys` thêm `govClass`); ngoài ra 3 chỉ số `src.row` lùi 1 (dòng câu chèn phía trên, cùng chữ dòng). Tự so 17 / 17 giá trị với chữ nguồn: khớp.
+- Top 30 (`do-gop.mjs` trên cloud, cùng bidhist 1.630 doc, 990 gói, 1.129 lượt, 0 lỗi): **giống từng byte** ở cả hai lần đo (`6b702753` ↔ `13d38a86`; `38a7cdaa` ↔ `bc532109`). `bc532109` có thêm 4 dòng câu mà `dcaced92` bỏ; khoá không vào điểm nên kết quả áp cho `dcaced92`. Chỉ ghi chú ổn tần (`info`, do-gop không ghi) đổi ở dòng có động cơ đó.
 - Ca soát: FG Wilson n1052 (2206A-E13TAG5, tờ tổ máy "ISO 8528 G3") ↔ Perkins n1067 (tờ động cơ "class G2") → "ổn tần: … cần xác nhận (chưa chấm điểm); dòng chào ghi ISO 8528-5 G3; nguồn ghi khác lớp: tổ máy G3, năng lực điều tốc động cơ G2" (test).
-- Test: `suppliers/lop-g-dong-co.test.mjs` (5 test) + test liên quan chạy tại chỗ; CI trên `13d38a86`: suppliers, web, server, spec-diff, khong-cat-chu xanh (run 49544953874). `verify.mjs` 0 lỗi.
+- Test: `suppliers/lop-g-dong-co.test.mjs` (5 test). CI trên `dcaced92`: suppliers (run 49569870756), web, server, spec-diff, khong-cat-chu xanh. `verify.mjs` 0 lỗi. CI từng đỏ hai lần, đã sửa: `web/to-may.js` thiếu trường (13d38a86); 4 bảng `perkins-sheets` (dcaced92, xem C4).
 
-**Câu cần Khoa quyết** (`cau-hoi/lop-g-dong-co.md`, không chặn PR): C1 Volvo Penta 13 tờ (câu bị PDF hai cột cắt đôi) — đề xuất làm việc riêng; C2 HD Hyundai "G3 Class(ISO 8528-5)" — đề xuất không đọc; C3 Perkins 404J-E22TAG "Class G3 load acceptance" — đề xuất không đọc.
+**Câu hỏi** (`cau-hoi/lop-g-dong-co.md`, không chặn): C1–C3 điều phối đã đáp theo đề xuất. C4 MỚI: 4 tờ #1696 (n1014 / 1015 / 1087 / 1088, 2506C-E15TAG1–4) ghi câu G3 nhưng bảng `perkins-sheets.mjs` chỉ giữ dòng của mục "Theo từng mã" → chưa thêm; đề xuất việc riêng nhỏ ở perkins-sheets.mjs.
 
-Danh sách đầy đủ: `nghiem-thu/lop-g-dong-co.tsv` (bảng, fact, doc bản chuẩn, câu không đọc).
+Danh sách đầy đủ: `nghiem-thu/lop-g-dong-co.tsv` (bảng, fact, doc bản chuẩn, câu không đọc / chưa thêm).
 
 ## Chi tiết
 
