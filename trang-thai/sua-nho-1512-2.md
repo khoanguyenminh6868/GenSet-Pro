@@ -5,3 +5,4 @@
 - Bị chặn: PR 4 chờ #1666 merge (C5).
 - Báo cáo: nghiem-thu/sua-nho-1512-2.md (+ .tsv). Câu hỏi: cau-hoi/sua-nho-1512-2.md (C1–C5).
 - 15/12 01:46Z: #1737 xung đột với base `sua-ncc-1512/a` (base gộp main 33e37b23): chỉ `suppliers/CLAUDE.md` (dòng ghi chú fg-wilson). CHƯA gỡ vì brief bảo ngừng đẩy sau khi chốt SHA; gỡ thì SHA đổi và top 30 phải đo lại trên base mới (C6).
+- 15/12 01:57Z: #1713 đã vào main (21b9f249); #1730 nay xung đột với main, chỉ ở `suppliers/CLAUDE.md`. CHƯA gỡ (ngừng đẩy theo brief). #1737 có thể đổi base sang main (C6, C7).
