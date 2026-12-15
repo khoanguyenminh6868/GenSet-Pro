@@ -34,7 +34,8 @@ const rowsOf = (page) => page.evaluate(() => {
 });
 const countOf = async (page) => Number((await page.locator("#catCount").textContent()).replace(/[^\d]/g, ""));
 
-test("ô Loại: Máy phát điện / Tàu theo phân loại tàu, số đếm khớp danh sách, Xoá lọc trả về tất cả", async ({ page }) => {
+// Mọi test của tệp mang "@tm-that" (dữ liệu thật, nặng): job `to-may-loc` của test-web.yml chạy riêng, job `web` bỏ qua.
+test("ô Loại: Máy phát điện / Tàu theo phân loại tàu, số đếm khớp danh sách, Xoá lọc trả về tất cả @tm-that", async ({ page }) => {
   test.setTimeout(300000);
   await openReal(page, 1440);
   const opts = await page.locator("#gsUse option").evaluateAll((os) => os.map((o) => [o.value, o.textContent]));
@@ -67,7 +68,7 @@ test("ô Loại: Máy phát điện / Tàu theo phân loại tàu, số đếm k
 });
 
 for (const w of [1280, 1440, 1920]) for (const theme of ["dark", "light"]) {
-  test(`máy tính ${w} px ${theme === "dark" ? "tối" : "sáng"}: khối lọc Tổ máy 2 dòng, không mất chữ (dữ liệu thật)`, async ({ page }) => {
+  test(`máy tính ${w} px ${theme === "dark" ? "tối" : "sáng"}: khối lọc Tổ máy 2 dòng, không mất chữ (dữ liệu thật) @tm-that`, async ({ page }) => {
     test.setTimeout(900000);
     await openReal(page, w, theme);
     expect(await rowsOf(page)).toBeLessThanOrEqual(2);
@@ -88,7 +89,7 @@ for (const w of [1280, 1440, 1920]) for (const theme of ["dark", "light"]) {
 }
 
 for (const w of [360, 390]) {
-  test(`điện thoại ${w} px: giữ lưới 2 cột cũ, ô Loại có mặt, không mất chữ`, async ({ page }) => {
+  test(`điện thoại ${w} px: giữ lưới 2 cột cũ, ô Loại có mặt, không mất chữ @tm-that`, async ({ page }) => {
     test.setTimeout(300000);
     await openReal(page, w);
     expect(await page.locator(".tmfilt").evaluate((x) => [getComputedStyle(x).display, getComputedStyle(x).gridTemplateColumns.split(" ").length])).toEqual(["grid", 2]);
