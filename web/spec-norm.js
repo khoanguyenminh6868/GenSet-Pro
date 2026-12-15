@@ -466,6 +466,9 @@
     const out = [];
     for (const g of groups) {
       const rg = g.match(/^(\d+)\s*v?\s*(?:-|~|～|to)\s*(\d+)\s*v?\b/i);
+      // "400-230V" (agestar "Specification 50HZ 400-230V"): falling, the two figures √3 apart = one 400/230 V system written with a
+      // dash, not the range 230–400 V. Not read either (sua-ncc-1512 mục 7, Khoa duyệt 15/12/2026, câu C4: để trống).
+      if (rg && Number(rg[1]) > Number(rg[2]) && Math.abs(Number(rg[1]) / Number(rg[2]) / Math.sqrt(3) - 1) <= 0.02) return miss(r, "number");
       if (rg) { r.range = [Number(rg[1]), Number(rg[2])]; continue; }
       // "230 400" (two figures with no "/"): two values; "400/230": one system as written.
       for (const part of g.split(/\s+/)) {
