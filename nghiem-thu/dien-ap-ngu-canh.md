@@ -22,7 +22,7 @@ XONG — dien-ap-ngu-canh, 15/12/2026 (Khoa duyệt cau-hoi/tau-va-dien-ap-cap.m
   kiến: 3 bidhist đổi đều không phải gói mua tổ máy (phụ tùng, thuê máy phát) nên ngoài tập đo; phần đổi chỉ ở đường bot đọc hsmttext.
 - Test: 3 test "khối ngữ cảnh" (`dien-ap-hsmt.test.mjs`) ĐỎ trên #1765, xanh ở PR; `node --test suppliers/*.test.mjs` 3.628: 3.626 pass,
   2 skipped, 0 fail (tự chạy, 13c07bd1). CI xanh: 4d67eddd suppliers …/actions/runs/49528191990, server …/49528191807; 13c07bd1
-  49520556596 / 49520556597 (gốc https://github.com/khoanguyenminh6868/GenSet-Pro); ee049dce: xem trang-thai. Bẫy ở `suppliers/CLAUDE.md` (D5).
+  49520556596 / 49520556597 (gốc https://github.com/khoanguyenminh6868/GenSet-Pro); ee049dce suppliers 49534799861, server 49534800048. Bẫy ở `suppliers/CLAUDE.md` (D5).
 - **Câu cho Khoa** (`cau-hoi/dien-ap-ngu-canh.md`, đều không chặn): C1 giữ điện áp máy phát nhà máy điện (15,75 / 10,5 kV)? (đề xuất: giữ).
   C2 thêm luật riêng cho IB2500061368_0? (đề xuất: không). C3 6 gói mức bất thường không đề mục: làm tiếp? (đề xuất: để).
 
