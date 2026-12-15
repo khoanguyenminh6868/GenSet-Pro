@@ -18,8 +18,14 @@ test("khí thải: danh sách { thang, mức }, không ép thành chữ", () => 
 });
 test("khí thải: nguồn không ghi thang thì thang trống, không đoán", () => {
   const r = read("Emission", "T2"); // hanyang-weifang n101
-  assert.deepEqual(r.value, [{ scale: null, level: "2" }]);
+  // Giữ chữ "Tier" của nguồn ("T2"), KHÔNG gán thang (loc-dong-co-tiep C2, Khoa 15/12/2026).
+  assert.deepEqual(r.value, [{ scale: null, level: "2", word: "Tier" }]);
   assert.ok(r.missing.includes("scale"));
+  assert.deepEqual(read("Emission", "Stage II").value, [{ scale: null, level: "2", word: "Stage" }]); // lister-petter
+  // Stage và Tier không thang là hai giá trị (trước đây gộp thành một vì bỏ chữ); thang có ghi thì không thêm chữ.
+  assert.deepEqual(read("Emission", "Stage II / Tier 2").value, [{ scale: null, level: "2", word: "Stage" }, { scale: null, level: "2", word: "Tier" }]);
+  assert.deepEqual(read("Emission", "EU Stage II").value, [{ scale: "EU Stage", level: "2" }]);
+  assert.deepEqual(levelsOf([{ scale: null, level: "2", text: "II" }]), [{ scale: null, level: "2" }]); // mức trơn: không chữ
 });
 test("levelsOf: bỏ chữ nguồn, gộp trùng, thứ tự cố định", () => {
   const a = levelsOf([{ scale: "CN", level: "2", text: "国II" }, { scale: "CN", level: "2", text: "国 II" }]);
