@@ -252,7 +252,7 @@ test("không có worker (trang tự dựng danh mục): trang nạp spec-norm.js
 });
 
 // Ba dòng trên máy tính (Khoa 14/12/2026 "chỉ còn 3 dòng"): mọi ô lọc và dòng "N model / Xoá lọc" nằm trong 3 dòng, không ô nào tràn.
-test("máy tính 1280: bộ lọc tab Động cơ tối đa 4 dòng, đủ mọi ô, không chữ nào bị cắt", async ({ page }) => {
+test("máy tính 1280: bộ lọc tab Động cơ 3 dòng, đủ mọi ô, không chữ nào bị cắt", async ({ page }) => {
   test.setTimeout(180000);
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto("/#dong-co");
@@ -260,13 +260,13 @@ test("máy tính 1280: bộ lọc tab Động cơ tối đa 4 dòng, đủ mọi
   await page.selectOption("#catCool", "water"); // hiện nút Xoá lọc
   await expect(page.locator("#catClear")).toBeVisible();
   const boxes = await page.locator("#catBody .lkfilt > *").evaluateAll((xs) => xs.filter((x) => x.offsetParent).map((x) => { const r = x.getBoundingClientRect(); return { mid: Math.round(r.top + r.height / 2), left: r.left, right: r.right }; }));
-  expect(boxes.length).toBe(19); // ô tìm, hãng, thương hiệu, nơi SX, tổ máy cần, tần số, thông số, sắp xếp, tỉ số nén, công suất động cơ (loc-dong-co-cs), 8 ô chọn, dòng đếm
-  // Hàng tự xuống dòng (loc-dong-co-cs, Khoa 15/12/2026 "tránh các ô bị mất chữ", thay lưới 8 cột cố định "3 dòng" của 14/12): mỗi ô rộng
-  // theo chữ nên không ô nào bị cắt (đo đủ ở loc-dong-co-cs.spec.mjs); số dòng theo độ dài chữ đang chọn — 1280 px tối đa 4 dòng (câu
-  // C1 của cau-hoi/loc-dong-co-cs.md: 3 dòng thì phải cắt chữ). So tâm dọc của ô.
-  await page.screenshot({ path: test.info().outputPath("may-tinh-4-dong.png") });
+  expect(boxes.length).toBe(18); // ô tìm, hãng, thương hiệu, nơi SX, tổ máy cần, tần số, sắp xếp, tỉ số nén, công suất động cơ (loc-dong-co-cs), 8 ô chọn, dòng đếm; ô "Thông số" bỏ (dong-co-loc-gon)
+  // Hàng tự xuống dòng (loc-dong-co-cs, Khoa 15/12/2026 "tránh các ô bị mất chữ"): mỗi ô rộng theo chữ nên không ô nào bị cắt (đo đủ ở
+  // loc-dong-co-cs.spec.mjs). Bỏ ô "Thông số", thu ô tìm / ô số / ô đơn vị, "Sắp xếp" lên dòng 2 (dong-co-loc-gon, Khoa 15/12/2026): 3 dòng.
+  // So tâm dọc của ô.
+  await page.screenshot({ path: test.info().outputPath("may-tinh-3-dong.png") });
   const mids = boxes.map((b) => b.mid).sort((a, b) => a - b);
-  expect(mids.filter((m, i) => i === 0 || m - mids[i - 1] > 4).length).toBeLessThanOrEqual(4);
+  expect(mids.filter((m, i) => i === 0 || m - mids[i - 1] > 4).length).toBe(3);
   const wrap = await page.locator("#catBody .lkfilt").boundingBox();
   for (const b of boxes) { expect(b.left).toBeGreaterThanOrEqual(wrap.x - 1); expect(b.right).toBeLessThanOrEqual(wrap.x + wrap.width + 1); }
   expect(await clipReport(page, "#catFilt")).toEqual([]);
