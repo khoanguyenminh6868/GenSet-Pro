@@ -1,4 +1,34 @@
-# tach-dieu-kien: hai PR nháp (C1 cau-hoi/sua-1742, C3 cau-hoi/soat-1741), 15/12/2026
+# tach-dieu-kien lần 2: PR #1759 theo Khoa C1 / C2 (cau-hoi/tach-dieu-kien), 15/12/2026
+
+**Kết luận.** Đã sửa PR nháp #1759 theo C1 / C2 của Khoa. Mọi số công suất có điều kiện trên màn Thông số động cơ, kể cả ô chỉ MỘT bộ, nay in mỗi bộ một dòng "•" dưới số, các phần nối " · ". Ngoặc sau số không còn chữ "điều kiện:". Giữ chữ "công suất net / gross". Chưa merge.
+
+**PR #1759** `feat/tach-dieu-kien`, đầu nhánh **`46905ac0c6d12734b6f42be59903638c2796fa45`** (đã gộp main cafd1f07). CI: xem `trang-thai/tach-dieu-kien.md`.
+- Hiện như ví dụ của Khoa: "194 kWm (số của hãng Volvo Penta)", rồi "• dự phòng (standby) · 1500 rpm · 50 Hz · công suất net" và "• liên tục (prime) · 1800 rpm · 60 Hz · công suất net".
+- Ô một bộ: "213 kWm (số của hãng Volvo Penta)", rồi "• dự phòng (standby) · 1800 rpm · 60 Hz · công suất net".
+- Phần NCC: "113 kW (1 nhà cung cấp)", rồi "• dự phòng (standby) · 1500 rpm (1)". Chữ "điều kiện nguồn ghi:" cũng bỏ, vì Khoa dặn áp cho mọi ô cùng kiểu.
+- Ô nào đổi: chỉ ô công suất (nhóm power). Quét mọi nhóm của 7.103 doc động cơ: 0 nhóm khác có điều kiện, nên các ô khác dùng chung `catStdValueHtml` không đổi chữ. Dòng "tờ hãng có ghi" (`mksheet`) và tab Tổ máy dùng hàm khác, kiểu chữ khác ("v/p"), nên không đổi.
+- **Quét 7.103 doc động cơ: 8.236 ô có điều kiện ở 1.844 động cơ đổi chữ.**
+  - Phần hãng 1.740: 1 bộ 1.707, 2 bộ 27, 3 bộ 3, 4 bộ 3.
+  - Phần NCC 1.357: 1 bộ 839, 2–5 bộ 518.
+  - Bản đầy đủ 5.139: 1 bộ 3.534, 2–6 bộ 1.605.
+  - So với lần 1 (9a9b755f), thêm 6.080 ô một bộ. 2.156 ô nhiều bộ chỉ bỏ chữ "điều kiện:".
+- Kiểm từng ô: đủ số bộ, nối lại các dòng ra đúng chữ cũ, không bộ nào mất hay lặp: 0 lỗi. Danh sách: `nghiem-thu/tach-dieu-kien-c1.tsv` (8.236 dòng).
+- Không cắt chữ: Playwright 360 / 375 / 390 / 768 / 1024 / 1366 / 1920 px × sáng / tối (TAD840GE-B 194 + 213, 6M33G2D0/S 633, khối NCC mở), cùng các spec màn Động cơ, chạy trên bản đã gộp: 87 / 87.
+- Ảnh trước (9a9b755f) / sau (46905ac0): `nghiem-thu/tach-dieu-kien/truoc-c1-*`, `sau-c1-*` (360 / 768 / 1920 px, sáng / tối, tỉ lệ 2).
+- Luật hiển thị đã ghi ở `web/CLAUDE.md`, mục tach-dieu-kien.
+- Test đổi theo chữ mới:
+  - `tach-dieu-kien` thêm ca một bộ.
+  - Sửa chữ mong đợi ở `spec-std`, `dong-co-chinh-hang`, `so-hang-tiep-e`, `so-hang-con-thieu`.
+  - `man-dong-co-don-vi` đếm `:scope > div`.
+- Cả bộ Playwright chạy cục bộ: 467 qua. 6 ca tải tệp (file-transfer, lam-ro, web3) đỏ vì trình duyệt cloud trả tên tệp "download". Các ca này không đụng phần sửa, CI chạy lại.
+
+**Câu cho Khoa** (`cau-hoi/tach-dieu-kien-c1.md`, không chặn): C1, số NCC "(1)" cuối dòng NCC nay đứng một mình. Đề xuất đổi thành "(1 NCC)".
+
+**Nguồn số liệu:** quét, ảnh và Playwright do tôi tự chạy (script ngoài nhánh). CI chạy trên đúng SHA đầu nhánh.
+
+---
+
+# Lần 1 — tach-dieu-kien: hai PR nháp (C1 cau-hoi/sua-1742, C3 cau-hoi/soat-1741), 15/12/2026
 
 **Kết luận.** PR 1 #1759 tách điều kiện cho dễ đọc: một số mà các tờ ghi với nhiều bộ điều kiện thì mỗi bộ in một dòng. Chỉ đổi chữ trên màn. PR 2 #1758: kiểm tay cho thấy cả hai ô dính số đã đọc ĐÚNG, nên không đổi dữ liệu, chỉ thêm test chốt. Cả hai chưa merge.
 
