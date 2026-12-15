@@ -1737,6 +1737,21 @@ const ROW_PH1 = /single[\s_-]*phase|(?<![\d.])1[\s-]*ph(?:ases?)?(?![a-z])|one[\
 // acepow-fuan n136: tên trang "1000KVA Single Phase 75KW Portable Electric Power Generator" tự mâu thuẫn về công suất (16 dòng APYD).
 const PHASE_FALLBACK_SKIP = [{ supplierId: "voltgent", genset: "P2500-1P" }, { supplierId: "acepow-fuan", n: 136 }];
 const PH_COL = /^(?:(?:no\.?|number)\s*of\s*)?phases?$|^相数?$|^ph$/i, PH_WORD = /phase|单相|三相|相数/i;
+// Tờ fg-wilson MỘT pha (sua-nho-1512-2 PR 5, Khoa duyệt 15/12/2026): ngoại lệ TƯỜNG MINH từng tờ, KHÔNG suy từ điện áp. Căn cứ đủ ba ý:
+// (1) brochure FG Wilson "24 – 220 KVA RANGE" [fg-wilson 7001]: "the range incorporates the Marelli alternator as standard across three
+// phase models … The Leroy Somer alternator is available as standard on single phase models"; (2) bảng của brochure: model dùng đầu phát
+// Leroy-Somer LL… và kVA = kW (hệ số 1); (3) tờ của chính máy: "Ratings at 1 power factor.", khối "Output Ratings 50 Hz" chỉ có số ở
+// 240V / 230V / 220V, các hàng ba pha 415/240V, 400/230V, 380/220V… để trống (P33-3 ba pha: đầu phát Marelli MJB 160, 30 kVA / 24 kW,
+// mọi hàng ba pha có số). Chỉ khi tiêu đề bảng tờ và dòng "Ratings at 1 power factor." còn y nguyên (đọc lại tờ đổi → hết hiệu lực).
+// Tờ hệ số 1 KHÔNG có trong bảng brochure (thiếu căn cứ 2) để trống: P7.5-1S, P7.5-4S, P11-6S, P12-1S, P14-6S, P16.5-1S (n1001 / 1002 /
+// 1005 / 1006 / 1008 / 1010, ngoài dải 24–220 kVA), P26-3SU (n1015), P55-6S (n1025), P90-3S (n1030), P90-6S (n1031).
+const FGW_ONE_PHASE = [[1079, "P26-3S", "LLB1514J"], [1080, "P40-4S", "LLB1514P"], [1014, "P26-6S", "LLB1514J"], [1019, "P40-3S", "LLB1514P"], [1022, "P50-5S", "LL2014J"]]
+  .map(([n, genset, alt]) => ({ supplierId: "fg-wilson", n, genset, title: `Datasheet: ${genset}`, alt }));
+function fgwOnePhase(u) {
+  const x = FGW_ONE_PHASE.find((e) => e.supplierId === u.supplierId && e.n === u.n && e.genset === String(u.genset || "").trim() && e.title === String(u.title || ""));
+  if (!x || !(u.lines?.rows || []).some((l) => String(l).trim() === "Ratings at 1 power factor.")) return null;
+  return { phase: 1, from: "maker", text: "Ratings at 1 power factor.", basis: `brochure FG Wilson 24–220 kVA [fg-wilson 7001]: đầu phát Leroy-Somer ${x.alt} chuẩn cho máy một pha, kVA = kW; tờ n${x.n} chỉ ghi số ở 220 / 230 / 240 V (Khoa 15/12/2026)` };
+}
 export function rowPhaseOf(u) {
   if (!u) return null;
   const cellsOf = (l) => CAT.cellsOf(l).map((c) => String(c).trim()), one = [], three = [];
@@ -1770,6 +1785,8 @@ export function rowPhaseOf(u) {
   if (one.length && three.length) return null;
   if (one.length || three.length) return (one[0] || three[0]);
   if (info) return null;
+  const fgw = fgwOnePhase(u);
+  if (fgw) return fgw;
   const title = String(u.title || "");
   if (ROW_PH3.test(title)) return null;
   if (PHASE_FALLBACK_SKIP.some((x) => x.supplierId === u.supplierId && (x.n == null || x.n === u.n) && (x.genset == null || x.genset === String(u.genset || "").trim()))) return null;
