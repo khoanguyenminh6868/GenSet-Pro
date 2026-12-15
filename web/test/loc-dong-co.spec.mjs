@@ -257,19 +257,27 @@ test("máy tính 1280: bộ lọc tab Động cơ 3 dòng, đủ mọi ô, khôn
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto("/#dong-co");
   await ready(page);
-  await page.selectOption("#catCool", "water"); // hiện nút Xoá lọc
-  await expect(page.locator("#catClear")).toBeVisible();
-  const boxes = await page.locator("#catBody .lkfilt > *").evaluateAll((xs) => xs.filter((x) => x.offsetParent).map((x) => { const r = x.getBoundingClientRect(); return { mid: Math.round(r.top + r.height / 2), left: r.left, right: r.right }; }));
-  expect(boxes.length).toBe(18); // ô tìm, hãng, thương hiệu, nơi SX, tổ máy cần, tần số, sắp xếp, tỉ số nén, công suất động cơ (loc-dong-co-cs), 8 ô chọn, dòng đếm; ô "Thông số" bỏ (dong-co-loc-gon)
   // Hàng tự xuống dòng (loc-dong-co-cs, Khoa 15/12/2026 "tránh các ô bị mất chữ"): mỗi ô rộng theo chữ nên không ô nào bị cắt (đo đủ ở
-  // loc-dong-co-cs.spec.mjs). Bỏ ô "Thông số", thu ô tìm / ô số / ô đơn vị, "Sắp xếp" lên dòng 2 (dong-co-loc-gon, Khoa 15/12/2026): 3 dòng.
-  // So tâm dọc của ô.
+  // loc-dong-co-cs.spec.mjs). Bỏ ô "Thông số", thu ô tìm / ô số / ô đơn vị, "Sắp xếp" lên dòng 2 (dong-co-loc-gon, Khoa 15/12/2026): 3 dòng
+  // khi các ô chọn ở chữ mặc định (kể cả khi nút "Xoá lọc" hiện). Chọn lựa chọn dài ("Làm mát: nước (N)") thì ô rộng theo chữ và có thể
+  // thêm một dòng (phông DejaVu của CI: "Khởi động" xuống dòng 4) — giữ mức cũ tối đa 4 dòng. So tâm dọc của ô.
+  const check = async (maxLines, exact) => {
+    const boxes = await page.locator("#catBody .lkfilt > *").evaluateAll((xs) => xs.filter((x) => x.offsetParent).map((x) => { const r = x.getBoundingClientRect(); return { mid: Math.round(r.top + r.height / 2), left: r.left, right: r.right }; }));
+    expect(boxes.length).toBe(18); // ô tìm, hãng, thương hiệu, nơi SX, tổ máy cần, tần số, sắp xếp, tỉ số nén, công suất động cơ (loc-dong-co-cs), 8 ô chọn, dòng đếm; ô "Thông số" bỏ (dong-co-loc-gon)
+    const mids = boxes.map((b) => b.mid).sort((a, b) => a - b), n = mids.filter((m, i) => i === 0 || m - mids[i - 1] > 4).length;
+    if (exact) expect(n).toBe(maxLines); else expect(n).toBeLessThanOrEqual(maxLines);
+    const wrap = await page.locator("#catBody .lkfilt").boundingBox();
+    for (const b of boxes) { expect(b.left).toBeGreaterThanOrEqual(wrap.x - 1); expect(b.right).toBeLessThanOrEqual(wrap.x + wrap.width + 1); }
+    expect(await clipReport(page, "#catFilt")).toEqual([]);
+  };
+  await page.fill("#catPower", "500"); // hiện nút Xoá lọc, ô chọn giữ chữ mặc định
+  await expect(page.locator("#catClear")).toBeVisible();
   await page.screenshot({ path: test.info().outputPath("may-tinh-3-dong.png") });
-  const mids = boxes.map((b) => b.mid).sort((a, b) => a - b);
-  expect(mids.filter((m, i) => i === 0 || m - mids[i - 1] > 4).length).toBe(3);
-  const wrap = await page.locator("#catBody .lkfilt").boundingBox();
-  for (const b of boxes) { expect(b.left).toBeGreaterThanOrEqual(wrap.x - 1); expect(b.right).toBeLessThanOrEqual(wrap.x + wrap.width + 1); }
-  expect(await clipReport(page, "#catFilt")).toEqual([]);
+  await check(3, true);
+  await page.fill("#catPower", "");
+  await page.selectOption("#catCool", "water");
+  await expect(page.locator("#catClear")).toBeVisible();
+  await check(4, false);
 });
 
 test("điện thoại 375: bộ lọc gập sẵn, mở ra không tràn ngang, lọc được", async ({ page }) => {
