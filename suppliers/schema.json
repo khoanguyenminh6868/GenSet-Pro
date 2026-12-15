@@ -87,6 +87,9 @@
           "model": { "type": "string" },
           "manual": { "type": "string" },
           "sw": { "type": "string" },
+          "khe": { "type": "object", "description": "Khe cắm mô-đun theo manual (comap-khe-cam, 15/12/2026): số khe, mô-đun cắm khe, cặp cắm cùng lúc được / không; manual không ghi số khe thì không có khoá này", "required": ["so", "trang", "mo_dun"], "additionalProperties": false,
+            "properties": { "so": { "type": "integer" }, "trang": { "type": "string" }, "mo_dun": { "type": "array", "items": { "type": "string" } }, "cung_luc": { "type": "array", "items": { "type": "array", "items": { "type": "string" } } },
+              "khong_cung": { "type": "array", "items": { "type": "array", "items": { "type": "string" } } }, "trang_cung_luc": { "type": "string" }, "ghi_chu": { "type": "string" } } },
           "rows": { "type": "array", "items": { "type": "object", "required": ["id", "muc", "chuc_nang", "trang_thai"], "additionalProperties": false,
             "properties": { "id": { "type": "string" }, "muc": { "type": "string" }, "chuc_nang": { "type": "string" }, "hsmt": { "type": "string" }, "ansi": { "type": "string" }, "tu_khoa": { "type": "string" },
               "trang_thai": { "enum": ["có sẵn", "cần mô-đun", "tuỳ cấu hình", "không thấy trong manual", "không có", "cần dongle"] }, "mo_dun": { "type": "string" }, "so_lieu": { "type": "string" }, "ghi_chu": { "type": "string" }, "trang": { "type": "string" } } } }

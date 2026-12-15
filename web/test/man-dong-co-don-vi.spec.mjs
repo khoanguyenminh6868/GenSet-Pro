@@ -24,8 +24,9 @@ for (const [vp, tag] of [[null, "may-tinh"], [{ width: 375, height: 812 }, "dien
       test.setTimeout(120000);
       await openEng(page, "6BTA59G2");
       const p = page.locator("#catBody dt", { hasText: "Công suất động cơ" }).first().locator("xpath=following-sibling::dd[1]");
-      await expect(p.locator("div").nth(0)).toContainText("106 kW (2 nhà cung cấp");
-      await expect(p.locator("div").nth(1)).toContainText("106 kWm (1 nhà cung cấp");
+      // `:scope > div`: dòng điều kiện "•" là div lồng trong số (tach-dieu-kien, Khoa 15/12/2026 C1).
+      await expect(p.locator(":scope > div").nth(0)).toContainText("106 kW (2 nhà cung cấp");
+      await expect(p.locator(":scope > div").nth(1)).toContainText("106 kWm (1 nhà cung cấp");
       await expect(p).toContainText("142 HP");
       await expect(p).toContainText("144 PS");
       if (process.env.SHOT_DIR) {
