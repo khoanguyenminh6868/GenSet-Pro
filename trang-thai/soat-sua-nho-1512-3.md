@@ -5,3 +5,4 @@
 - Gộp thử chuỗi trên main: chỉ #1746 xung đột 4 tệp (base là nhánh #1737 đã squash; thật sự chỉ dòng import `spec-standard.mjs`). Chuỗi gộp: verify 0 lỗi, quality --check đạt, tab-to-may-so 0 lệch, 3.604 test (0 fail), spec-norm 265 / 265.
 - Điều phối cần biết: squash-merge #1717 thì #1736 / #1745 / #1746 phải rebase (cherry-pick commit riêng); #1746 phải rebase trước khi merge.
 - Báo cáo `nghiem-thu/soat-sua-nho-1512-3.md` (+ `.tsv`). Câu chờ Khoa ở `cau-hoi/soat-sua-nho-1512-3.md`: C1 (không chặn, #1717), C2 (chặn #1744). Bị chặn: không.
+- Tin báo về phiên điều phối (session_011tAj4PjqoKhorAt48WnvbA) bị từ chối: send_message → elevated_session_untrusted_device (phiên chạy trên máy của chủ). Không lách; điều phối đọc tệp này và báo cáo.
