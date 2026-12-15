@@ -36,8 +36,8 @@ def tap_text(pattern):
             log("bấm trên màn hình:", m.group(1)); return True
     return False
 # Màn chào lần đầu của Firefox, hộp "Violentmonkey was added", gợi ý đặt làm trình duyệt mặc định...: che trang và phần tải tệp.
-CLEAR = r"OK|Not now|Skip|Maybe later|Got it|Close|Dismiss|Agree and continue|Continue|Start browsing|No thanks|Allow"
-def clear_screens(rounds=8):
+CLEAR = r"Cancel|Not now|Skip|Maybe later|Got it|Dismiss|Agree and continue|Continue|Start browsing|No thanks|OK|Allow"
+def clear_screens(rounds=20):
     for _ in range(rounds):
         if not tap_text(CLEAR): return
         time.sleep(2)
@@ -70,15 +70,18 @@ mode = "VIOLENTMONKEY"
 try:
     s("POST", "/moz/addon/install", {"addon": base64.b64encode(open(XPI, "rb").read()).decode(), "temporary": True}, t=180)
     log("đã cài Violentmonkey"); time.sleep(8); clear_screens()
-    go_soft(SCRIPT_URL); time.sleep(10); clear_screens()
+    go_soft(SCRIPT_URL); time.sleep(10)  # không đóng màn ở đây: trang cài script có nút Close
     installed = False
     for _ in range(20):
+        # Trang cài của Violentmonkey là trang tiện ích (moz-extension): Marionette không chạy được script ở đó, bấm trên màn hình.
+        if tap_text(r"(Confirm installation|Install|Reinstall)( script)?"): installed = True; time.sleep(5); break
         seen = []
         for h in s("GET", "/window/handles"):
             s("POST", "/window", {"handle": h}); u = s("GET", "/url"); seen.append(u[:80])
             if not u.startswith("moz-extension://"): continue
-            clicked = js("""const b = [...document.querySelectorAll('button')].find(b => /^(install|reinstall|confirm|cài)/i.test(b.textContent.trim()) && !b.disabled);
+            try: clicked = js("""const b = [...document.querySelectorAll('button')].find(b => /^(install|reinstall|confirm|cài)/i.test(b.textContent.trim()) && !b.disabled);
               if (b) { b.click(); return b.textContent.trim(); } return [...document.querySelectorAll('button')].map(b => b.textContent.trim()).join(' | ');""")
+            except RuntimeError as e: clicked = ""; log("trang tiện ích không chạy được script, bấm trên màn hình")
             log("trang cài của Violentmonkey:", clicked)
             if re.match(r"(?i)install|reinstall|confirm|cài", clicked or ""): installed = True
         if installed: break
