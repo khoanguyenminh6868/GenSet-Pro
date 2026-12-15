@@ -354,8 +354,9 @@ export function ctlOptions(parts = [], ctlFacts = [], rows = new Map()) {
 // Q4: the modules that make the configuration's not-met parts met. Parts: the ctl_comm parts of one configuration (already
 // verified, commWords applied). A part is made met only when every function it names is shown (by the controller or a
 // module) and at least one by a module; at most 2 modules (the one that turns most parts first, then COMM_MODULES order).
-// Writes c.controller.modules ([] removed) and returns them.
-export function commModules(c, parts = [], ctlFacts = [], compat = [], modFacts = new Map()) {
+// Writes c.controller.modules ([] removed) and returns them. `fits(models)` (ctl-manual.mjs slotFit, comap-khe-cam): "no" = the maker's
+// manual says these modules do not go into the controller together (more than its slots): never chosen together.
+export function commModules(c, parts = [], ctlFacts = [], compat = [], modFacts = new Map(), fits = null) {
   delete c.controller?.modules;
   if (!c.controller || !compat.length) return [];
   const cands = compat.map(({ m, compat }) => ({ m, compat, facts: modFacts.get(m.key) || [] })).filter((x) => x.facts.length);
@@ -364,7 +365,7 @@ export function commModules(c, parts = [], ctlFacts = [], compat = [], modFacts 
   const chosen = [];
   for (let i = 0; i < 2; i++) {
     const base = turns(chosen).length;
-    const best = cands.filter((x) => !chosen.includes(x)).map((x) => ({ x, n: turns([...chosen, x]).length - base })).filter((y) => y.n > 0).sort((a, b) => b.n - a.n)[0];
+    const best = cands.filter((x) => !chosen.includes(x) && fits?.([...chosen, x].map((y) => y.m.model)) !== "no").map((x) => ({ x, n: turns([...chosen, x]).length - base })).filter((y) => y.n > 0).sort((a, b) => b.n - a.n)[0];
     if (!best) break;
     chosen.push(best.x);
   }
@@ -401,14 +402,14 @@ export function pairScore(names = [], ctlFacts = [], mods = [], manual = null) {
     const e = commEval(n, ctlFacts, mods), mv = manual ? manual(n) : null, viaMods = [...new Set(e.per.filter((p) => p.by === "module").map((p) => p.m.model))];
     let met = !!(e.subs.length && e.per.every((p) => p.by)), used = viaMods, byManual = [], slot = false;
     // Cổng Q2 manual ghi có nhờ mô-đun nêu tên (ctl-manual.mjs moduleRoute, comap-mo-dun): đạt khi cặp có mô-đun đó cho mọi chức năng cần
-    // mô-đun; cặp ≥ 2 mô-đun thì chưa biết số khe cắm → chưa rõ (cần xác nhận).
+    // mô-đun; cặp ≥ 2 mô-đun chỉ đạt khi manual ghi chúng cắm cùng lúc được (`manual.fits` = slotFit "ok"), không thì chưa rõ (cần xác nhận).
     const route = mv === "module" && manual.route ? manual.route(n, new Map(mods.map((x) => [x.m.key, x.facts]))) : null;
     if (mv === "yes") { met = true; used = []; }
     else if (route) {
       const inPair = new Set(mods.map((x) => x.m.key)), pick = (g) => g.mods.find((m) => inPair.has(m.key));
       const ok = route.groups.every((g) => g.how === "yes" || pick(g));
       used = ok ? [...new Set(route.groups.filter((g) => g.how !== "yes").map((g) => pick(g).model))] : [];
-      slot = ok && mods.length >= 2;
+      slot = ok && mods.length >= 2 && manual.fits?.(mods.map((x) => x.m.model)) !== "ok";
       met = ok && !slot;
       byManual = met ? used : [];
     } else if (mv === "module") {
@@ -431,7 +432,7 @@ export function bestPair(names = [], ctlFacts = [], compat = [], modFacts = new 
   for (const m of manual?.mods ? manual.mods(names, modFacts) : []) if (!cands.some((x) => x.m.key === m.key)) cands.push({ m, facts: modFacts.get(m.key) || [] });
   let cur = pairScore(names, ctlFacts, chosen, manual);
   for (let i = 0; i < 2; i++) {
-    const best = cands.filter((x) => !chosen.includes(x)).map((x) => ({ x, s: pairScore(names, ctlFacts, [...chosen, x], manual) })).filter((y) => y.s.met > cur.met).sort((a, b) => b.s.met - a.s.met)[0];
+    const best = cands.filter((x) => !chosen.includes(x) && manual?.fits?.([...chosen, x].map((y) => y.m.model)) !== "no").map((x) => ({ x, s: pairScore(names, ctlFacts, [...chosen, x], manual) })).filter((y) => y.s.met > cur.met).sort((a, b) => b.s.met - a.s.met)[0];
     if (!best) break;
     chosen.push(best.x); cur = best.s;
   }

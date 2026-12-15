@@ -50,6 +50,29 @@ const TEXT_KEYS = ["chuc_nang", "ghi_chu", "so_lieu", "mo_dun"];
 // Năm từ Latinh liền nhau trở lên = có thể là câu chép của hãng (kết luận của mình viết tiếng Việt; tên mô-đun / cổng ngắn vẫn được).
 const LATIN_RUN = /(?:\b[A-Za-z][A-Za-z0-9\-/.]*\b[\s,]+){4,}[A-Za-z]/;
 
+// Khe cắm mô-đun của một model (`khe`, comap-khe-cam, Khoa duyệt 15/12/2026): `so` số khe manual ghi, `mo_dun` mô-đun cắm khe manual kể,
+// `cung_luc` các cặp mô-đun manual đánh dấu cắm cùng lúc được, `khong_cung` cặp manual đánh dấu không được. Manual không ghi số khe thì
+// KHÔNG có `khe` (không đoán). Trả mảng lỗi.
+const KHE_KEYS = new Set(["so", "trang", "mo_dun", "cung_luc", "khong_cung", "trang_cung_luc", "ghi_chu"]), PAGES = /^\d+(?:, \d+)*$/;
+function checkSlots(khe, w) {
+  const out = [], mods = Array.isArray(khe?.mo_dun) ? khe.mo_dun : [];
+  for (const k of Object.keys(khe || {})) if (!KHE_KEYS.has(k)) out.push(`${w}: khoá ${k} không khai`);
+  if (!Number.isInteger(khe?.so) || khe.so < 1) out.push(`${w}: so phải là số khe ≥ 1`);
+  if (!PAGES.test(String(khe?.trang || ""))) out.push(`${w}: cần trang (số, cách bằng ", ")`);
+  if (!mods.length || new Set(mods).size !== mods.length) out.push(`${w}: mo_dun trống hoặc trùng`);
+  const seen = new Set();
+  for (const k of ["cung_luc", "khong_cung"]) for (const p of khe?.[k] || []) {
+    const id = Array.isArray(p) ? [...p].sort().join(" + ") : "";
+    if (!Array.isArray(p) || p.length !== 2 || p[0] === p[1]) out.push(`${w}: ${k} phải là cặp hai mô-đun khác nhau`);
+    else if (seen.has(id)) out.push(`${w}: cặp ${id} ghi hai lần`);
+    seen.add(id);
+  }
+  if (khe?.cung_luc?.length && khe.so < 2) out.push(`${w}: một khe thì không có cặp cắm cùng lúc`);
+  if (seen.size && !PAGES.test(String(khe?.trang_cung_luc || ""))) out.push(`${w}: cần trang_cung_luc`);
+  for (const t of [khe?.ghi_chu, ...mods]) if (LATIN_RUN.test(String(t || ""))) out.push(`${w}: có cụm chữ Latinh dài (không chép câu của hãng)`);
+  return out;
+}
+
 // Lỗi của `manualFindings` một hồ sơ (mảng chuỗi). ctl-manual.mjs dùng lại MANUAL_KEYS / MANUAL_STATUSES.
 export function checkManualFindings(rec) {
   const out = [], list = rec.manualFindings;
@@ -59,7 +82,8 @@ export function checkManualFindings(rec) {
   const ids = new Set(), models = new Set();
   for (const [i, g] of list.entries()) {
     const where = `manualFindings[${i}] ${g?.model || ""}`.trim();
-    for (const k of Object.keys(g || {})) if (!["model", "manual", "sw", "rows"].includes(k)) out.push(`${where}: khoá ${k} không khai`);
+    for (const k of Object.keys(g || {})) if (!["model", "manual", "sw", "khe", "rows"].includes(k)) out.push(`${where}: khoá ${k} không khai`);
+    if (g?.khe != null) out.push(...checkSlots(g.khe, `${where} khe`));
     if (!MANUAL_KEYS.has(g?.model)) out.push(`${where}: model không có ở MANUAL_KEYS (verify.mjs)`);
     if (models.has(g?.model)) out.push(`${where}: model trùng`);
     models.add(g?.model);

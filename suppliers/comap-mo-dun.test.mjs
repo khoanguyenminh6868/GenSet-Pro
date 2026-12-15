@@ -73,7 +73,10 @@ test("dương: mô-đun commModules đã chọn (CM3-Ethernet) được dùng l�
 test("âm: hai mô-đun mà manual không ghi số khe → cần xác nhận, nêu tên hai mô-đun; không thêm mô-đun vào cấu hình", () => {
   const ctl = { model: "X", modules: [{ model: "CM2-4G-GPS", make: "ComAp", offeredBy: null, why: ["4G"] }] };
   const parts = [mk("Cổng RS232")];
-  run(parts, "INTELILITE4AMF25", ctl);
+  // Cùng kết luận manual nhưng bỏ số khe (manual không ghi, như InteliLite NT): comap-khe-cam.test.mjs kiểm bản có số khe.
+  const { khe, ...noSlots } = doc("INTELILITE4AMF25");
+  assert.ok(khe);
+  CMAN.manualChecks(parts, noSlots, { stash: CM.stash, ctl, modFacts: new Map() });
   assert.equal(parts[0].status, "confirm"); assert.ok(parts[0].ctlManual.open);
   assert.deepEqual(parts[0].ctlManual.slot, ["CM2-4G-GPS", "CM-RS232-485"]);
   assert.match(parts[0].note, /không ghi số khe cắm mô-đun: cần NCC xác nhận InteliLite 4 AMF25 cắm được cùng lúc CM2-4G-GPS \+ CM-RS232-485/);
@@ -155,14 +158,20 @@ test("bộ thấp nhất đủ: cặp có mô-đun manual nêu thì đạt; best
   assert.equal(CM.pairScore(["RS232"], [], [], man).met, 0);
   const s = CM.pairScore(["RS232"], [], [rs], man);
   assert.equal(s.met, 1); assert.deepEqual(s.modules, ["CM-RS232-485"]); assert.deepEqual(s.manualModules, ["CM-RS232-485"]);
+  // Manual AMF25 ghi 2 khe + cặp CM2-4G-GPS / CM-RS232-485 cắm cùng lúc được (comap-khe-cam) → đạt; bỏ số khe thì chưa rõ như cũ.
   const two = CM.pairScore(["RS232", "GSM/SMS"], [], [g4, rs], man);
-  assert.equal(two.parts[0].status, "unclear"); assert.ok(two.parts[0].slot); // chưa biết số khe
+  assert.equal(two.parts[0].status, "met"); assert.equal(two.parts[0].slot, undefined);
+  const { khe: _k, ...noSlots } = doc("INTELILITE4AMF25"), manNo = CMAN.manualPairOf(noSlots);
+  const twoNo = CM.pairScore(["RS232", "GSM/SMS"], [], [g4, rs], manNo);
+  assert.equal(twoNo.parts[0].status, "unclear"); assert.ok(twoNo.parts[0].slot); // chưa biết số khe
   // bestPair: datasheet không nêu CM-RS232-485 (compat rỗng) mà manual nêu → vẫn ghép.
   const bp = CM.bestPair(["RS232"], [], [], new Map(), man);
   assert.equal(bp.met, 1); assert.deepEqual(bp.modules.map((m) => m.model), ["CM-RS232-485"]); assert.deepEqual(bp.manualModules, ["CM-RS232-485"]);
-  // Hai chức năng cần hai mô-đun khác nhau: chỉ một được tính (không vượt số khe chưa biết).
+  // Hai chức năng cần hai mô-đun khác nhau: hai khe cắm cùng lúc được → cả hai; chưa biết số khe → chỉ một.
   const bp2 = CM.bestPair(["RS232", "GSM/SMS"], [], [{ m: MOD("CM24GGPS") }], new Map([["CM24GGPS", g4.facts]]), man);
-  assert.equal(bp2.met, 1); assert.equal(bp2.modules.length, 1);
+  assert.equal(bp2.met, 2); assert.equal(bp2.modules.length, 2);
+  const bp2No = CM.bestPair(["RS232", "GSM/SMS"], [], [{ m: MOD("CM24GGPS") }], new Map([["CM24GGPS", g4.facts]]), manNo);
+  assert.equal(bp2No.met, 1); assert.equal(bp2No.modules.length, 1);
   // Không có manual: như trước.
   assert.equal(CM.bestPair(["RS232"], [], [], new Map(), null).met, 0);
 });
