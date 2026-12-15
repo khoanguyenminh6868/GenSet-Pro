@@ -1345,7 +1345,8 @@ export function standardOf(suppliers, opts = {}) {
       brandFields(bag, e);
       // K2: dòng tự mâu thuẫn hình học của động cơ (geoRows / useGeo của config-bot, CHÍNH hàm Gợi ý dùng); chỉ khi có cả hai loại.
       const geo = part === "engine" ? geoRows(e.uses, rowsMap()) : null, geoBoth = geo && geo.bad && geo.good ? geo : null;
-      for (const u of e.uses) if (u.specs?.length || u.encSpecs?.length) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key }, geoBoth ? geoBoth.of(null, u) : undefined);
+      // C7 web-dot-6 (catalog.js PART_CELLS_OWN): cells of the set's lines (or of the other part's) are the row's, not this model's.
+      for (const u0 of e.uses) { const u = u0.specs?.some((x) => x.rowOnly) ? { ...u0, specs: u0.specs.filter((x) => !x.rowOnly) } : u0; if (u.specs?.length || u.encSpecs?.length) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key }, geoBoth ? geoBoth.of(null, u) : undefined); }
       // Loại tàu (may-tau-phan-loai, đề xuất chờ Khoa duyệt tên trường): CHỈ dòng `use: "marine"` (marine[] của hồ sơ NCC); dòng máy phát điện
       // không ghi trường, nên doc không có dòng tàu giữ y băm cũ.
       // raw null (như fuel): câu căn cứ nằm ở marine[] / tệp nguồn của trang, không ở dòng bảng mà src trỏ tới.
