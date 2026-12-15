@@ -27,6 +27,7 @@ const CASES = [
   ["tecgen-fujian", 681, "YCD4V22D-55", "disp", "2"],
   ["tecgen-fujian", 721, "MN4100ZDS-42", "disp", "4.15L"],
   ["jinlongteng-fujian", 111, "4008-30TAG3", "compr", "13.6:1"],
+  ["chenxing-weifang", 171, "SC4H160D2", "compr", "17:1"],
 ];
 
 test("WEB_DOT6_DROPSPEC: ô mâu thuẫn bị bỏ, bản ghi và các ô khác của dòng giữ; giá trị có nguyên văn trong tệp nguồn", () => {
@@ -102,6 +103,27 @@ test("WEB_DOT6_SOAT F: cột \"Standy Power\" là standby (giá trị giữ), kh
   assert.deepEqual(o.power, { prime: { kVA: 750, kW: 600 }, standby: { kVA: 825, kW: 660 } });
 });
 
+test("soát #1667: weichai-hm n301 / n312 / n316 (tổ máy tàu) không nạp; huayuan 主要功率 = prime", () => {
+  const w = recsOf("weichai-heavy-machinery");
+  assert.ok(!w.some((o) => [301, 312, 316].includes(o.n)), "weichai-hm còn bản ghi n301 / n312 / n316");
+  assert.ok(!w.some((o) => o.kind === "engine" && /#/.test(o.model)), "weichai-hm còn mã động cơ có #");
+  const h = recsOf("huayuan-weifang").find((o) => o.n === 117 && o.genset === "HY 15GF" && o.kind === "engine");
+  assert.deepEqual(h.power, { standby: { kW: 16.5 }, prime: { kW: 15 } });
+  for (const [id, n, m, key] of [["pulita-energy", 105, "H16V190ZLT-2", "disp"], ["chenxing-weifang", 166, "SC4H115D2", "compr"]]) {
+    const rs = recsOf(id).filter((o) => o.n === n && o.kind === "engine" && o.model === m);
+    assert.ok(rs.length && rs.every((o) => !(o.specs || []).some((x) => x.key === key)), `${id} n${n} ${m}: còn ${key}`);
+  }
+});
+
+test("Khoa 15/12 câu C1: huayuan n119 / n121 (mục Marine Generator Set) bỏ cả trang; n120 (\"land power station\") giữ", () => {
+  const h = recsOf("huayuan-weifang");
+  for (const n of [119, 121]) {
+    assert.ok(!h.some((o) => o.n === n), `huayuan n${n}: còn bản ghi`);
+    assert.ok(!fs.existsSync(path.join(ROOT, "sources", "huayuan-weifang", `${n}.md`)), `huayuan n${n}: còn tệp nguồn`);
+  }
+  assert.equal(h.filter((o) => o.n === 120).length, 14, "huayuan n120 phải giữ 14 bản ghi");
+});
+
 test("WEB_DOT6_SOAT J (soát lần 2): nhãn mức sai chuyển đúng mức, giá trị kW / kVA giữ", () => {
   const sk = recsOf("sunkings"), tg = recsOf("tecgen-fujian");
   const cases = [
@@ -161,7 +183,7 @@ test("Soát lần 2 H: trang tổ máy tàu power-hf n132, tecgen n142 / n838 b�
 });
 
 test("WEB_DOT6_DROPSPEC chỉ đụng đúng bản ghi trong danh sách: bản ghi khác của hai NCC giữ ô cùng khoá", () => {
-  for (const id of ["tecgen-fujian", "jinlongteng-fujian"]) {
+  for (const id of ["tecgen-fujian", "jinlongteng-fujian", "chenxing-weifang"]) {
     const listed = new Set(CASES.filter((c) => c[0] === id).map((c) => `${c[1]}|${K(c[2])}`));
     const others = C.fromSupplier(cn(id)).filter((o) => o.kind === "engine" && !listed.has(`${o.n}|${K(o.model)}`));
     assert.ok(others.some((o) => (o.specs || []).some((x) => ["compr", "disp", "cyl"].includes(x.key))), `${id}: bản ghi khác mất hết ô nén / dung tích / xi lanh`);

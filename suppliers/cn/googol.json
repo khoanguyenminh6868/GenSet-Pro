@@ -245,7 +245,7 @@
     {
       "n": 107,
       "url": "http://www.googol-power.com/en/products/95.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | Engine (Output Power) | Genset (Typical Generation Output Power) | No. of Cylinders | Displacement (L) | Weight (kg) | Full Load Consumption (L/h)"
@@ -255,7 +255,7 @@
     {
       "n": 109,
       "url": "http://www.googol-power.com/en/products/99.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | Engine (Output Power) | Genset (Typical Generation Output Power) | No. of Cylinders | Displacement (L) | Weight (kg) | Full Load Consumption (L/h)"
@@ -265,7 +265,7 @@
     {
       "n": 111,
       "url": "http://www.googol-power.com/en/products/98.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | Engine (Output Power) | Genset (Typical Generation Output Power) | No. of Cylinders | Displacement (L) | Weight (kg) | Full Load Consumption (L/h)"
@@ -275,7 +275,7 @@
     {
       "n": 113,
       "url": "http://www.googol-power.com/en/products/97.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | Engine (Output Power) | Genset (Typical Generation Output Power) | No. of Cylinders | Displacement (L) | Weight (kg) | Full Load Consumption (L/h)"
@@ -285,7 +285,7 @@
     {
       "n": 115,
       "url": "http://www.googol-power.com/en/products/96.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | Engine (Output Power) | Genset (Typical Generation Output Power) | No. of Cylinders | Displacement (L) | Weight (kg) | Full Load Consumption (L/h)"
@@ -295,7 +295,7 @@
     {
       "n": 116,
       "url": "http://www.googol-power.com/en/products/93.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | Engine (Output Power) | Genset (Typical Generation Output Power) | No. of Cylinders | Displacement (L) | Weight (kg) | Full Load Consumption (L/h)"
@@ -305,7 +305,7 @@
     {
       "n": 117,
       "url": "http://www.googol-power.com/en/products/92.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | Engine (Output Power) | Genset (Typical Generation Output Power) | No. of Cylinders | Displacement (L) | Weight (kg) | Full Load Consumption (L/h)"
@@ -315,7 +315,7 @@
     {
       "n": 119,
       "url": "http://www.googol-power.com/en/products/118.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | Standby (kW / kVA) | Prime (kW/kVA) | Engine (Output Power) | Alternator | Dimension (L×W×H mm) | Weight (kg)"
@@ -325,7 +325,7 @@
     {
       "n": 123,
       "url": "http://www.googol-power.com/en/products/116.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | Standby (kW / kVA) | Prime (kW/kVA) | Engine (Output Power) | Alternator | Dimension (L×W×H mm) | Weight (kg)"
@@ -335,12 +335,62 @@
     {
       "n": 124,
       "url": "http://www.googol-power.com/en/products/117.html",
-      "accessedAt": "2026-11-13",
+      "accessedAt": "2026-12-13",
       "tier": "A",
       "quote": [
         "| Model | Standby (kW/kVA) | Prime ( (kW/kVA) | Engine (Output Power) | Alternator | Dimension (L×W×H mm) | Weight (kg)"
       ],
       "file": "sources/googol/124.md"
+    },
+    {
+      "n": 129,
+      "url": "http://www.googol-power.com/en/products/79.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Model OUTPUT | QTA8V-EG1230D | QTA10V-EG1670D | QTA12VEG1960D | QTA16V-EG2220D | QTA16V-EG2440D"
+      ],
+      "file": "sources/googol/129.md"
+    },
+    {
+      "n": 131,
+      "url": "http://www.googol-power.com/en/products/77.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Model OUTPUT | GPG2200E-40A | GPG2500E-40A | GPG2750E-40A | GPG3000E-40A"
+      ],
+      "file": "sources/googol/131.md"
+    },
+    {
+      "n": 132,
+      "url": "http://www.googol-power.com/en/products/78.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| | Model OUTPUT | HPG1375E-HV10.5-50C | HPG1875E-HV10.5-50C | HPG2200E-HV10.5- | HPG2500E-HV10.5-"
+      ],
+      "file": "sources/googol/132.md"
+    },
+    {
+      "n": 133,
+      "url": "http://www.googol-power.com/products/3.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| 发动机型号 | PTAA1120-G3 | PTAA1120-G2 | PTAA1120-G4"
+      ],
+      "file": "sources/googol/133.md"
+    },
+    {
+      "n": 134,
+      "url": "http://www.googol-power.com/products/5.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| 发动机转速 | 转/分钟 | 1500 | | 1800 | 1800"
+      ],
+      "file": "sources/googol/134.md"
     }
   ],
   "confidence": "medium",
@@ -582,6 +632,243 @@
         "| GPDG2500E | 2000/2500 | 1800/2250 | QTA16V-EG2220C | 2220 | 2000 | V16 | GP2250-4P | 6100×2600×2900 | 14150",
         "| GPDG2750E | 2200/2750 | 2000/2500 | QTA16V-EG2440C | 2440 | 2220 | V16 | GP2500-4P | 6450×2900×3300 | 14890",
         "| GPDG3000E | 2420/3025 | 2200/2750 | QTA16V-EG2660C | 2660 | 2440 | V16 | GP2750-4P | 6600×2900×3300 | 16770"
+      ]
+    },
+    {
+      "n": 129,
+      "title": "DATA CENTER & DATA CENTER生产厂家 &价格 &工厂 - Chongqing Googol Engine-Tech. Co.,Ltd.",
+      "header": [
+        "| | Model OUTPUT | QTA8V-EG1230D | QTA10V-EG1670D | QTA12VEG1960D | QTA16V-EG2220D | QTA16V-EG2440D"
+      ],
+      "rows": [
+        "| Standby Power(LTP) [kW] | 1230 | 1670 | 1960 | 2220 | 2440",
+        "| Prime Power(PRP) [kW] | 1120 | 1529 | 1780 | 2000 | 2220",
+        "| Continuous Power(COP)[kW] | 990.37 | 1111.37 | 2125 | 1777.9 | 1857.53",
+        "| No. of Cylinders | 8 | 10 | 12 | 16 | 16",
+        "| Fuel Consumption @ Standby Power [g/kWh] | 196.54 | 197.34 | 193.37 | 188.26 | 196.49",
+        "| Displacement [L] | 43 | 53.8 | 64.5 | 86 | 86",
+        "| Dimensions (WxHxL)[m] | 1.46x1.82x2.60 | 2.60x3.00x5.05 | 1.46x1.82x3.10 | 1.46x1.82x3.60 | 1.46x1.82x3.60",
+        "| Weight [kg] | 3600 | 4200 | 5000 | 6200 | 6200",
+        "| Standby Power(LTP) [kW] | 2660 | 2950 | 3100 | 3200 | 3330",
+        "| Prime Power(PRP) [kW] | 2440 | 2680 | 2810 | 2900 | 3010",
+        "| Standby Power(TP)[kVA] | 1916.33 | 2296.45 | 2306.45 | 2316.45 | 2326.45",
+        "| No. of Cylinders | 16 | 20 | 20 | 20 | 20",
+        "| Fuel Consumption @ Standby Power [g/kWh] | 192.87 | 193.05 | 193.03 | 193.02 | 193.02",
+        "| Displacement [L] | 86 | 107.5 | 107.5 | 107.5 | 107.5",
+        "| Dimensions (WxHxL)[m] | 1.46x1.82x3.60 | 1.46x1.82x411 | 1.46x1.82x411 | 1.46x1.82x411 | 1.46x1.82x4.11",
+        "| Weight [kg] | 6200 | 7200 | 7200 | 7200 | 7200"
+      ]
+    },
+    {
+      "n": 131,
+      "title": "G-Series 400V & G-Series 400V生产厂家 &价格 &工厂 - Chongqing Googol Engine-Tech. Co.,Ltd.",
+      "header": [
+        "| | Model OUTPUT | GPG2200E-40A | GPG2500E-40A | GPG2750E-40A | GPG3000E-40A",
+        "| Voltage [V] | 400"
+      ],
+      "rows": [
+        "| Rated Current[A] | 2886 | 3247 | 3608 | 3969",
+        "| Standby Power(LTP)[kVA] | 2200 | 2500 | 2750 | 3000",
+        "| Standby Power(LTP) [kW] | 1760 | 2000 | 2200 | 2400",
+        "| Prime Power(PRP) [kVA] | 2000 | 2250 | 2500 | 2750",
+        "| Prime Power(PRP) [kW] | 1600 | 1800 | 2000 | 2200",
+        "| Continuous Power(COP)[kVA] | 1800 | 2025 | 2125 | 2200",
+        "| Continuous Power(COP)[kW] | 1440 | 1620 | 1700 | 1760",
+        "| Fuel Consumption @ Standby Power [g/kWh] | 193.37 | 188.26 | 196.49 | 192.87",
+        "| Dimensions (WxHxL)[m] | 2.20x2.80x5.40 | 2.60x2.90x5.40 | 2.90x3.30x6.55 | 2.90x3.30x6.65",
+        "| Weight [kg] | 12000 | 13000 | 14500 | 15000",
+        "| Rated Current[A] | 4330 | 4510 | 4690 | 4870",
+        "| Standby Power(TP)[kVA] | 3300 | 3438 | 3575 | 3750",
+        "| Standby Power(LTP) [kW] | 2640 | 2750 | 2860 | 3000",
+        "| Prime Power(PRP) [kVA] | 3000 | 3125 | 3250 | 3375",
+        "| Prime Power(PRP) [kW] | 2400 | 2500 | 2600 | 2700",
+        "| Continuous Power(COP)[kVA] | 2250 | 2650 | 2650 | 2650",
+        "| Continuous Power(COP)[kW] | 1800 | 2120 | 2120 | 2120",
+        "| Fuel Consumption @ Standby Power [g/kWh] | 192.88 | 193.03 | 193.02 | 193.02",
+        "| Dimensions (WxHxL)[m] | 2.90x3.30x6.75 | 2.90x3.30x7.30 | 2.90x3.30x7.40 | 2.90x3.30x7.40",
+        "| Weight [kg] | 15500 | 20000 | 21000 | 22000"
+      ]
+    },
+    {
+      "n": 132,
+      "title": "H-Series & H-Series生产厂家 &价格 &工厂 - Chongqing Googol Engine-Tech. Co.,Ltd.",
+      "header": [
+        "| | Model OUTPUT | HPG1375E-HV10.5-50C | HPG1875E-HV10.5-50C | HPG2200E-HV10.5- | HPG2500E-HV10.5-",
+        "| Voltage [V] | 10.5kV"
+      ],
+      "rows": [
+        "| Standby Power(LTP)[kVA] | 1375 | 1875 | 2200 | 2500",
+        "| Standby Power(LTP) [kW] | 1100 | 1500 | 1760 | 2000",
+        "| Prime Power(PRP) [kVA] | 1250 | 1688 | 2000 | 2250",
+        "| Prime Power(PRP) [kW] | 1000 | 1350 | 1600 | 1800",
+        "| Continuous Power(COP)[kVA] | 1125 | 1265 | 1600 | 2025",
+        "| Continuous Power(COP)[kW] | 900 | 1012 | 1280 | 1620",
+        "| Fuel Consumption @ Standby Power [g/kWh] | 196.54 | 197.34 | 193.37 | 188.26",
+        "| Dimensions (WxHxL)[m] | 2.6x3.0x5.1 | 2.6x3.0x6.6 | 2.6x3.0x6.9 | 2.6x3.1x7.2",
+        "| Weight [kg] | 9685 | 16300 | 18000 | 20500",
+        "| | | | |",
+        "| Standby Power(TP)[kVA] | 2750 | 3300 | 3438 | 3750",
+        "| Standby Power(LTP) [kW] | 2160 | 2640 | 2750 | 3000",
+        "| Prime Power(PRP) [kVA] | 2500 | 3000 | 3125 | 3375",
+        "| Prime Power(PRP) [kW] | 2000 | 2400 | 2500 | 2700",
+        "| Continuous Power(COP)[kVA] | 2125 | 2650 | 2650 | 2650",
+        "| Continuous Power(COP)[kW] | 1700 | 2650 | 2120 | 2120",
+        "| Fuel Consumption @ Standby Power [g/kWh] | 196.49 | 193.05 | 193.03 | 193.02",
+        "| Dimensions (WxHxL)[m] | 2.6x3.1x7.2 | 2.8x3.1x8.25 | 2.8x3.1x8.25 | 2.8x3.1x8.45",
+        "| Weight [kg] | 21000 | 23600 | 24500 | 26500"
+      ]
+    },
+    {
+      "n": 133,
+      "title": "PTAA1120柴油发动机,PTAA1120柴油发动机厂家,PTAA1120柴油发动机价格,PTAA1120柴油发动机生产 - 重庆磐谷动力技术有限公司",
+      "header": [
+        "| 发动机型号 | PTAA1120-G3 | PTAA1120-G2 | PTAA1120-G4",
+        "| 发动机的运行参数 Engine Ratings: | | | |"
+      ],
+      "rows": [
+        "| 发动机转速 | 转/分钟 | 1500 | 1800 | 1800",
+        "| 机组频率 | 赫兹 | 50 | 60 | 60",
+        "| 发动机备用功率 | 千瓦 | 625 | 620 | 675",
+        "| 发动机常用功率 | 千瓦 | 570 | 565 | 612",
+        "| 发动机连续功率 | 千瓦 | 440 | 480 | 513",
+        "| 单台风扇的额定功率 | 千瓦 | 28 | 30 | 30",
+        "| 单台风扇消耗功率 | 千瓦 | 28 | 30 | 30",
+        "| 风扇的数量 | 台 | 1 | 1 | 1",
+        "| 风扇的合计消耗功率 | 千瓦 | 28 | 30 | 30",
+        "| 发动机净备用功率 | 千瓦 | 597 | 590 | 645",
+        "| 发动机净常用功率 | 千瓦 | 542 | 535 | 582",
+        "| 发动机净连续功率 | 千瓦 | 412 | 450 | 483",
+        "| 典型机组备用功率 | 千伏安 | 688 | 688 | 750",
+        "| 典型机组备用功率 | 千瓦 | 550 | 550 | 600",
+        "| 典型机组常用功率 | 千伏安 | 625 | 625 | 675",
+        "| 典型机组常用功率 | 千瓦 | 500 | 500 | 540",
+        "| 典型机组连续功率 | 千伏安 | 475 | 525 | 562.5",
+        "| 典型机组连续功率 | 千瓦 | 380 | 420 | 450",
+        "| 静态调速率 | | 0-5% | 0-5% | 0-5%",
+        "| 最大单步负载能力(常用功率的百分比） | | 54% | 59% | 54%",
+        "| 进气方式 | | 涡轮增压 空空中冷 | 涡轮增压 空空中冷 | 涡轮增压 空空中冷",
+        "| 喷射型式 | | 直接喷射 | 直接喷射 | 直接喷射",
+        "| 结构 | | V型结构 | V型结构 | V型结构",
+        "| 缸数 | | 10 | 10 | 10",
+        "| 排量 | 升 | 18.2 | 18.2 | 18.2",
+        "| 缸径 | 毫米 | 128 | 128 | 128",
+        "| 冲程 | 毫米 | 142 | 142 | 142",
+        "| 压缩比 | | 15:1 | 15:1 | 15:1",
+        "| 活塞速度 | 米/秒 | 7.10 | 8.52 | 8.52",
+        "| 旋转方向 | | 反时针 | 反时针 | 反时针",
+        "| 飞轮齿数 | | 160 | 160 | 160",
+        "| 飞轮尺寸 | | SAE1-14 | SAE1-14 | SAE1-14",
+        "| 润滑油容量 | 升 | 34 | 34 | 34 |",
+        "| 机油压力低报警 | 千帕 | 200 | 200 | 200 |",
+        "| 机油压力低停车 | 千帕 | 160 | 160 | 160 |",
+        "| 润滑油消耗率 | | ≤0.5 | ≤0.5 | ≤0.5 |",
+        "| 发动机冷却液容量 | 升 | 21 | 21 | 21 |",
+        "| 发动机出水最高温度 | 摄氏度 | 90 | 90 | 90 |",
+        "| 水温高报警温度 | 摄氏度 | 95 | 95 | 95 |",
+        "| 水温高停车温度 | 摄氏度 | 105 | 105 | 105 |",
+        "| 冷却风扇流量 | 立方米/分钟 | 688 | 826 | 826 |",
+        "| 水泵流量 | 立方米/小时 | 25.98 | 30.48 | 30.48 |",
+        "| 水箱的型号（铝散热芯、40℃环境温度，用于敞开型或者防音型机组） | | 6400200 | 6400201 | 6400201 |",
+        "| 水箱的型号（铝散热芯、50℃环境温度，用于敞开型或者防音型机组） | | 6500200 | 6500201 | 6500201 |",
+        "| 常用功率时的发动机输出功率 | 千瓦 | 570 | 565 | 612 |",
+        "| 25％机组常用功率时的燃油耗 | 升/小时 | 45.74 | 47.05 | 50.96 |",
+        "| 50％机组常用功率时的燃油耗 | 升/小时 | 76.24 | 78.41 | 84.94 |",
+        "| 75％机组常用功率时的燃油耗 | 升/小时 | 108.97 | 112.07 | 121.39 |",
+        "| 100％机组常用功率时的燃油耗 | 升/小时 | 143.85 | 147.95 | 160.26 |",
+        "| 最低比油耗 | g/kW.hr | 210.73 | 218.65 | 218.65 |",
+        "| 燃烧空气量 | 立方米/分钟 | 46.88 | 51.67 | 56.25",
+        "| 最大进气阻力 | 千帕 | 5 | 5 | 5",
+        "| 增压器之前的最大排气温度 | 摄氏度 | 680 | 675 | 695",
+        "| 增压器之后的最大排气温度 | 摄氏度 | 525 | 520 | 540",
+        "| 最大排气背压 | 千帕 | 5 | 5 | 5",
+        "| 排气流量 | 立方米/分钟 | 57.29 | 67.17 | 73.13",
+        "| 排气口法兰直径 | 毫米 | DN150 | DN150 | DN150",
+        "| 充电机额定电压 | 伏特 | 28 | 28 | 28",
+        "| 充电机电流 | 安培 | 55 | 55 | 55",
+        "| 起动系统电压 | 伏特 | 24 | 24 | 24",
+        "| 起动马达容量 | 千瓦 | 1*6.6 | 1*6.6 | 1*6.6",
+        "| 最小蓄电池容量 | 安时 | 2*200 | 2*200 | 2*200",
+        "| 没有启动辅助时的冷启动最低环境温度 | 摄氏度 | 10 | 10 | 10",
+        "| 长 | 毫米 | 1557 | 1557 | 1557",
+        "| 宽 | 毫米 | 1389 | 1389 | 1389",
+        "| 高 | 毫米 | 1248 | 1248 | 1248",
+        "| 发动机干重 | 千克 | 1425 | 1425 | 1425"
+      ]
+    },
+    {
+      "n": 134,
+      "title": "PTAA1780柴油发动机,PTAA1780柴油发动机厂家,PTAA1780柴油发动机价格,PTAA1780柴油发动机生产 - 重庆磐谷动力技术有限公司",
+      "header": [],
+      "rows": [
+        "| 发动机转速 | 转/分钟 | 1500 | | 1800 | 1800",
+        "| 机组频率 | 赫兹 | 50 | | 60 | 60",
+        "| 发动机备用功率 | 千瓦 | 450 | | 458 | 515",
+        "| 发动机常用功率 | 千瓦 | 408 | | 415 | 458",
+        "| 发动机连续功率 | 千瓦 | 320 | | 350 | 370",
+        "| 单台风扇的额定功率 | 千瓦 | 16 | | 19 | 19",
+        "| 单台风扇消耗功率 | 千瓦 | 16 | | 19 | 19",
+        "| 风扇的数量 | 台 | 1 | | 1 | 1",
+        "| 风扇的合计消耗功率 | 千瓦 | 16 | | 19 | 19",
+        "| 发动机净备用功率 | 千瓦 | 434 | | 439 | 496",
+        "| 发动机净常用功率 | 千瓦 | 392 | | 396 | 439",
+        "| 发动机净连续功率 | 千瓦 | 304 | | 331 | 351",
+        "| 典型机组备用功率 | 千伏安 | 500 | | 500 | 563",
+        "| 典型机组备用功率 | 千瓦 | 400 | | 400 | 450",
+        "| 典型机组常用功率 | 千伏安 | 450 | | 450 | 500",
+        "| 典型机组常用功率 | 千瓦 | 360 | | 360 | 400",
+        "| 典型机组连续功率 | 千伏安 | 350 | | 375 | 400",
+        "| 典型机组连续功率 | 千瓦 | 280 | | 300 | 320",
+        "| 静态调速率 | | 0-5% | | 0-5% | 0-5%",
+        "| 最大单步负载能力(常用功率的百分比） | | 53% | | 56% | 51%",
+        "| 进气方式 | | 涡轮增压 空空中冷 | | 涡轮增压 空空中冷 | 涡轮增压 空空中冷",
+        "| 喷射型式 | | 直接喷射 | | 直接喷射 | 直接喷射",
+        "| 结构 | | 直列结构 | | 直列结构 | 直列结构",
+        "| 缸数 | | 6 | | 6 | 6",
+        "| 排量 | 升 | 12.8 | | 12.8 | 12.8",
+        "| 缸径 | 毫米 | 128 | | 128 | 128",
+        "| 冲程 | 毫米 | 166 | | 166 | 166",
+        "| 压缩比 | | 15.5:1 | | 15.5:1 | 15.5:1",
+        "| 活塞速度 | 米/秒 | 8.30 | | 9.96 | 9.96",
+        "| 旋转方向 | | 反时针 | | 反时针 | 反时针",
+        "| 飞轮齿数 | | 160 | | 160 | 160",
+        "| 飞轮尺寸 | | SAE1-14 | | SAE1-14 | SAE1-14",
+        "| 润滑油规格 | | AFI-CF4 | | AFI-CF4 | AFI-CF4",
+        "| 润滑油容量 | 升 | 40 | | 40 | 40",
+        "| 机油压力低报警 | 千帕 | 200 | | 200 | 200",
+        "| 机油压力低停车 | 千帕 | 160 | | 160 | 160",
+        "| 润滑油消耗率 | | ≤0.5 | | ≤0.5 | ≤0.5",
+        "| 发动机冷却液容量 | 升 | 18 | | 18 | 18",
+        "| 发动机出水最高温度 | 摄氏度 | 90 | | 90 | 90",
+        "| 水温高报警温度 | 摄氏度 | 95 | | 95 | 95",
+        "| 水温高停车温度 | 摄氏度 | 105 | | 105 | 105",
+        "| 冷却风扇流量 | 立方米/分钟 | 410 | | 450 | 450",
+        "| 水泵流量 | 立方米/小时 | 19.7 | | 23.6 | 23.6",
+        "| 水箱的型号（铝散热芯、40℃环境温度，用于敞开型或者防音型机组） | | 6400001 | | 6400001 | 6400001",
+        "| 水箱的型号（铝散热芯、50℃环境温度，用于敞开型或者防音型机组） | | 6500001 | | 6500001 | 6500001",
+        "| 调速器型式 | | 电子调速 | | 电子调速 | 电子调速",
+        "| 常用功率时的发动机输出功率 | 千瓦 | 408 | | 415 | 458",
+        "| 25％机组常用功率时的燃油耗 | 升/小时 | 31.21 | | 33.26 | 36.45",
+        "| 50％机组常用功率时的燃油耗 | 升/小时 | 52.01 | | 55.43 | 60.75",
+        "| 75％机组常用功率时的燃油耗 | 升/小时 | 74.34 | | 79.23 | 86.82",
+        "| 100％机组常用功率时的燃油耗 | 升/小时 | 98.14 | | 104.59 | 114.62",
+        "| 最低比油耗 | g/kW.hr | 200.85 | | 210.44 | 208.97",
+        "| 燃烧空气量 | 立方米/分钟 | 33.75 | | 38.17 | 42.92",
+        "| 最大进气阻力 | 千帕 | 5 | | 5 | 5",
+        "| 增压器之前的最大排气温度 | 摄氏度 | 685 | | 665 | 695",
+        "| 增压器之后的最大排气温度 | 摄氏度 | 540 | | 535 | 555",
+        "| 最大排气背压 | 千帕 | 5 | | 5 | 5",
+        "| 排气流量 | 立方米/分钟 | 41.25 | | 49.62 | 55.79",
+        "| 排气口法兰直径 | 毫米 | DN150 | | DN150 | DN150",
+        "| 充电机额定电压 | 伏特 | 28 | | 28 | 28",
+        "| 充电机电流 | 安培 | 55 | | 55 | 55",
+        "| 起动系统电压 | 伏特 | 24 | | 24 | 24",
+        "| 起动马达容量 | 千瓦 | 1*6.6 | | 1*6.6 | 1*6.6",
+        "| 最小蓄电池容量 | 安时 | 2*150 | | 2*150 | 2*150",
+        "| 没有启动辅助时的冷启动最低环境温度 | 摄氏度 | 10 | | 10 | 10",
+        "| 长 | 毫米 | 1745 | | 1745 | 1745",
+        "| 宽 | 毫米 | 900 | | 900 | 970",
+        "| 高 | 毫米 | 1196 | | 1196 | 1250",
+        "| 发动机干重 | 千克 | 1025 | | 1025 | 1000"
       ]
     }
   ]
