@@ -1063,6 +1063,15 @@ const ctlNames = (line) => {
 const ctlKeys = (line) => [...new Set(ctlNames(line).map((x) => x.key))];
 // "HGM6100N SERIES" names the series of a SmartGen manual, i.e. every model of the sheet, not a model of its own.
 const isSeries = (k) => /^HGM\d{2}00/.test(k);
+// Ngoại lệ TƯỜNG MINH (easygen-to-chung, điều phối giao 15/12/2026 theo soát #1748 / #1763 O1, chờ Khoa chốt): dòng của tờ CHUNG
+// nhiều model mà PDF vỡ cột, phần sau của ô một model rơi xuống dòng riêng không nêu model. Woodward n1004 (easYgen-600 / 800 một
+// tờ): "| Case Dimension | easYgen-600: | 209" rồi "| X | 166 | x 45 | mm3" (209 × 166 × 45 mm của 600; 800 là "237" + "| x | 172 |
+// x 45 | mm3" ở hai dòng sau). Chữ "X" hoa nên dòng không "nối tiếp" dòng trên và rơi về cả tờ (800 nhận kích thước của 600).
+// Chỉ khi NCC + n + dòng đúng nguyên văn; không nới luật nối dòng.
+const CTL_LINE_MODELS = [
+  { supplierId: "woodward", n: 1004, line: "| X | 166 | x 45 | mm3", models: ["EASYGEN600"] },
+];
+const ctlLineModels = (s, t, line) => CTL_LINE_MODELS.find((x) => x.supplierId === s?.id && x.n === t?.n && x.line === line)?.models || null;
 // Each fact carries `row`, the index in t.rows of the line it gives (R276): a line repeated under another model's heading is
 // the same text at another row, so the text alone does not say which copy (and which section) the fact is of.
 export function controllerSheetFacts(s, t) {
@@ -1221,7 +1230,8 @@ export function controllerSheetFacts(s, t) {
       const l2 = CAT.controllersIn(marker[1])[0];
       if (l2 && marker[1].indexOf(l2.text) === 0 && /^\s*[:,]/.test(marker[1].slice(l2.text.length))) item = names;
     }
-    const own = carried ? prev : names.length ? names : onlySec ? onlySec : item ? item : goesOn ? prev : scope;
+    const fixed = ctlLineModels(s, t, line)?.filter((k) => sheet.has(k));
+    const own = fixed?.length ? fixed : carried ? prev : names.length ? names : onlySec ? onlySec : item ? item : goesOn ? prev : scope;
     // "NOTE: HGM9610 has no mains status screen." / "NOTE: HGM9610 has no this page." after "Status of genset, mains, and ATS." /
     // "★Mains, including as below,": the line before is not of that model.
     if (/^NOTE:/i.test(bare) && /\bhas no\b/i.test(bare) && names.length && names.length < sheet.size && lastOut) {
