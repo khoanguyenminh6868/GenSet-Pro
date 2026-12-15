@@ -1511,6 +1511,9 @@ export function modelFacts(cat, suppliers = [], { stdKeys = false } = {}) {
     const out = facts.get(`${kind}:${e.key}`) || [];
     for (const u of e.uses) for (const s of u.specs || []) {
       if (!stdKeys && STD_ONLY_KEYS.has(s.key)) continue;
+      // C7 web-dot-6 (catalog.js PART_CELLS_OWN): a cell of the set's lines (or of the other part's) is the row's, not this model's.
+      // Cũng ô δU_st "Steady-state voltage deviation" của tờ kaihua (on-ap-on-tan-sua C4: số của TỔ MÁY, chỉ cho chính dòng, C1).
+      if (s.rowOnly) continue;
       const rated = kind === "engine" && s.key === "engPower" ? ratedFacts(s.label, s.value, { maker: roleOf.get(u.supplierId) === "engine_maker", setPower: u.power }) : [];
       // Fuel is a genset figure, except on the engine maker's own table: there it is the engine's (bo-doc-tieu-hao, fuelChecks).
       const makerFuel = kind === "engine" && /^fuel(75|50)?$/.test(s.key) && roleOf.get(u.supplierId) === "engine_maker";

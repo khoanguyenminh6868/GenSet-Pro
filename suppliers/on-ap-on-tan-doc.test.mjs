@@ -8,7 +8,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import * as SW from "./spec-wants.mjs";
-import { specRowCells } from "./config-bot.mjs";
+import { specRowCells, modelFacts } from "./config-bot.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 for (const f of ["conversions.js", "catalog.js", "spec-norm.js"]) await import(pathToFileURL(path.join(ROOT, "..", "web", f)).href);
@@ -50,6 +50,10 @@ test("(1) kaihua 'Steady-state voltage deviation' → vreg (ô của dòng tổ 
   // Dòng kaihua ±1 % đạt HSMT ±1 % theo ô của chính dòng.
   const r = recsOf("kaihua-genset").find((x) => x.n === 1008 && specOf(x, "vreg").length);
   assert.ok(r);
+  // Số của TỔ MÁY: `rowOnly`, không vào fact model đầu phát (dòng NCC khác cùng đầu phát không dùng số tổ máy kaihua).
+  assert.ok(r.specs.filter((x) => x.key === "vreg").every((x) => x.rowOnly));
+  const cat = C.build([J("kaihua-genset")]), facts = modelFacts(cat, [J("kaihua-genset")]);
+  assert.equal([...facts.values()].flat().filter((f) => f.key === "vreg" && /Steady-state voltage deviation/.test(f.line || "")).length, 0);
   const cells = specRowCells({ supplierId: "kaihua-genset", n: r.n, line: r.line, specs: r.specs }, null);
   assert.equal(SW.scoreRow({ avr: 1 }, [], null, { row: cells }).score, SW.POINTS.avr);
 });

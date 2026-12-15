@@ -4421,7 +4421,9 @@
       // (δU_st theo chữ ISO 8528-5 dưới "GENERATING SET DATA": ô ổn áp của tổ máy, khoá `vreg`; on-ap-on-tan-sua C4, Khoa duyệt 15/12/2026)
       ["genset", "vreg", /^Steady-state voltage deviation$/],
     ].map(([part, key, label, join]) => ({ part, key, label, join }));
-    o.specs.push(...sheetLabels(L, D, S, keep, o.notes));
+    // δU_st là số của TỔ MÁY (C1: chỉ cho chính dòng): `rowOnly`, không vào fact / bản chuẩn của model đầu phát (đo top 30 lần đầu: ô này
+    // vào fact đầu phát làm 731 dòng NCC khác +30 và 240 dòng −300 theo số tổ máy kaihua).
+    o.specs.push(...sheetLabels(L, D, S, keep, o.notes).map((sp) => (sp.key === "vreg" ? { ...sp, rowOnly: true } : sp)));
     // Fuel: "| @ | 100% (Prime Power) Load | 189g/kWh | 244L/h", or the same run over the next one or two lines ("| … | 189" +
     // "| g/kWh | 244" + "L/h"): the figure written right before "L/h" (g/kWh not read: one figure per load), its load from the line.
     for (const [key, load] of [["fuel", "100%"], ["fuel75", "75%"], ["fuel50", "50%"]]) {
