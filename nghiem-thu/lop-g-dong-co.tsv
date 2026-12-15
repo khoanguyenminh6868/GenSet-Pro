@@ -1,0 +1,61 @@
+loai	ncc	n	model_hoac_bang	gia_tri	dong_nguyen_van_hoac_ghi_chu
+bang	perkins	115	1104D-E44TG Diesel Engines | Perkins	G3	Electronic governing (conforms to Class G3 ISO 8528-5) [chỉ cn]
+bang	perkins	116	1104D-E44TAG Diesel Engines | Perkins	G3	Electronic governing (conforms to Class G3 ISO 8528-5) [chỉ cn]
+bang	perkins	2005	4016-61TRG — Product Specifications	G2	Governing to ISO 8528-5 class G2 with isochronous capability [chỉ cn]
+bang	perkins	2006	2806J-E18TAG1 — Product Specifications	G2	Governing to ISO 8528-5 class G2 with isochronous capability [chỉ cn]
+bang	perkins	1036	Datasheet: 4012-46TAG2A	G2	Governing to ISO 8528-5 class G2 with isochronous capability [cn+datasheets]
+bang	perkins	1038	Datasheet: 2806A-E18TAG2	G2	Governing to ISO 8528-5 class G2 with isochronous capability [cn+datasheets]
+bang	perkins	1040	Datasheet: 2506C-E15TAG2	G3	Governing to ISO 8528-5 class G3 with isochronous capability [cn+datasheets]
+bang	perkins	1042	Datasheet: | 2800 Series 2806A-E18TAG1A | Diesel Engine – ElectropaK	G2	Governing to ISO 8528-5 class G2 with isochronous capability [cn+datasheets]
+bang	perkins	1043	Datasheet: 2206A-E13TAG2	G2	Governing to ISO 8528-5 class G2 with isochronous capability [cn+datasheets]
+bang	perkins	1044	Datasheet: 2206A-E13TAG3	G2	Governing to ISO 8528-5 class G2 with isochronous capability [cn+datasheets]
+bang	perkins	1045	Datasheet: 2500 Series 2506A-E15TAG1	G3	Governing to ISO 8528-5 class G3 with isochronous capability [cn+datasheets]
+bang	perkins	1049	Datasheet: 2500 Series 2506A-E15TAG2	G3	Governing to ISO 8528-5 class G3 with isochronous capability [cn+datasheets]
+bang	perkins	1052	Datasheet: 2500 Series 2506A-E15TAG4	G3	Governing to ISO 8528-5 class G3 with isochronous capability [cn+datasheets]
+bang	perkins	1055	Datasheet: 2800 Series 2806D-E18TAG1A Diesel Engine – ElectropaK	G2	Governing to ISO 8528-5 class G2 with isochronous capability [cn+datasheets]
+bang	perkins	1056	Datasheet: 2500 Series 2506A-E15TAG3	G3	Governing to ISO 8528-5 class G3 with isochronous capability [cn+datasheets]
+bang	perkins	1062	Datasheet: 2800 Series 2806F-E18TAG1 Diesel	G2	Governing to ISO 8528-5 class G2 with isochronous capability [cn+datasheets]
+bang	perkins	1065	Datasheet: | 2200 Series 2206A-E13TAG6 Diesel | Engine	G2	Governing to ISO 8528-5 class G2 with isochronous capability [cn+datasheets]
+bang	perkins	1067	Datasheet: | 2200 Series 2206A-E13TAG5 Diesel | Engine	G2	Governing to ISO 8528-5 class G2 with isochronous capability [cn+datasheets]
+bang	perkins	1069	Datasheet: | 2500 Series 2506D-E15TAG2 | Diesel Engine – ElectropaK	G3	Governing to ISO 8528-5 class G3 with isochronous capability [cn+datasheets]
+bang	baudouin	1021	Datasheet: 6M31G825/5 PowerKit Engine Datasheet	G3	| Governor steady state speed stability at constant load (ISO 8528-5 Class G3)2 | ≤ +/- 0.5 % [cn+datasheets]
+fact	perkins	1043	engine:2206AE13TAG2	G2	sheet
+fact	perkins	1044	engine:2206AE13TAG3	G2	sheet
+fact	perkins	1067	engine:2206AE13TAG5	G2	sheet
+fact	perkins	1065	engine:2206AE13TAG6	G2	sheet
+fact	perkins	1045	engine:2506AE15TAG1	G3	sheet
+fact	perkins	1049	engine:2506AE15TAG2	G3	sheet
+fact	perkins	1056	engine:2506AE15TAG3	G3	sheet
+fact	perkins	1052	engine:2506AE15TAG4	G3	sheet
+fact	perkins	1040	engine:2506CE15TAG2	G3	sheet
+fact	perkins	1069	engine:2506DE15TAG2	G3	sheet
+fact	perkins	1042	engine:2806AE18TAG1A	G2	sheet
+fact	perkins	1038	engine:2806AE18TAG2	G2	sheet
+fact	perkins	1055	engine:2806DE18TAG1A	G2	sheet
+fact	perkins	1062	engine:2806FE18TAG1	G2	sheet
+fact	perkins	2006	engine:2806JE18TAG1	G2	sheet
+fact	perkins	1036	engine:401246TAG2A	G2	sheet
+fact	baudouin	1021	engine:6M31G825/5	G3	sheet
+ban-chuan	perkins	1043	engine:2206AE13TAG2	G2	doc engine-2206AE13TAG2-7685702c.json; maker=true
+ban-chuan	perkins	1044	engine:2206AE13TAG3	G2	doc engine-2206AE13TAG3-474c8ab7.json; maker=true
+ban-chuan	perkins	1067	engine:2206AE13TAG5	G2	doc engine-2206AE13TAG5-095ca860.json; maker=true
+ban-chuan	perkins	1065	engine:2206AE13TAG6	G2	doc engine-2206AE13TAG6-3f271eee.json; maker=true
+ban-chuan	perkins	1045	engine:2506AE15TAG1	G3	doc engine-2506AE15TAG1-1fb56f28.json; maker=true
+ban-chuan	perkins	1049	engine:2506AE15TAG2	G3	doc engine-2506AE15TAG2-206b12c5.json; maker=true
+ban-chuan	perkins	1056	engine:2506AE15TAG3	G3	doc engine-2506AE15TAG3-83da0b66.json; maker=true
+ban-chuan	perkins	1052	engine:2506AE15TAG4	G3	doc engine-2506AE15TAG4-cee3ad5a.json; maker=true
+ban-chuan	perkins	1040	engine:2506CE15TAG2	G3	doc engine-2506CE15TAG2-372ca645.json; maker=true
+ban-chuan	perkins	1069	engine:2506DE15TAG2	G3	doc engine-2506DE15TAG2-9f01b05e.json; maker=true
+ban-chuan	perkins	1042	engine:2806AE18TAG1A	G2	doc engine-2806AE18TAG1A-e974045a.json; maker=true
+ban-chuan	perkins	1038	engine:2806AE18TAG2	G2	doc engine-2806AE18TAG2-2bb625e3.json; maker=true
+ban-chuan	perkins	1055	engine:2806DE18TAG1A	G2	doc engine-2806DE18TAG1A-59bc4a8f.json; maker=true
+ban-chuan	perkins	1062	engine:2806FE18TAG1	G2	doc engine-2806FE18TAG1-e27d6aea.json; maker=true
+ban-chuan	perkins	2006	engine:2806JE18TAG1	G2	doc engine-2806JE18TAG1-8762ff68.json; maker=true
+ban-chuan	perkins	1036	engine:401246TAG2A	G2	doc engine-401246TAG2A-48be6176.json; maker=true
+ban-chuan	baudouin	1021	engine:6M31G825/5	G3	doc engine-6M31G825_5-f47bd089.json; maker=true
+khong-doc	perkins	106	404J-E22TAG	G3?	câu năng lực nhận tải: '… with ISO 8528-5 Class G3 load acceptance'
+khong-doc	perkins	1060/1061/1064	5008A/5006A/5012AC	G2+G3	'ISO 8528-5 G2 and G3' (hai lớp)
+khong-doc	volvo-penta	1001-1009,1013,1015-1017	13 tờ	G3?	'Engine speed governing in' / 'accordance with ISO 8528-5 G3.' PDF hai cột cắt đôi, không có dòng nguyên văn liền
+khong-doc	hd-hyundai-infracore	1005/1010/1011/1012	4 tờ	G3?	'G3 Class(ISO 8528-5)' ở mục tính năng, không nói điều tốc
+khong-doc	baudouin	103	20M55 Generator Set	G3?	trang TỔ MÁY: 'Governor and regulation class ISO 8528-5 Class G3 performance'
+khong-gan	perkins	115/116/2005	1104D-E44TG / 1104D-E44TAG / 4016-61TRG	G3/G3/G2	tên dòng máy trên trang; danh mục chỉ có mã con (TG1, TAG1/2, TRG1/2/3), không suy
