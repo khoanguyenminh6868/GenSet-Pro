@@ -313,7 +313,7 @@ test("mọi đường gọi prep / findPrep / checkNewConfigs của lượt bot 
   assert.match(m, /stdRunOf\(all\)/);
   assert.match(m, /all = withFound\(suppliers, records\)/);
   assert.ok(m.indexOf("stdRunOf(all)") < m.indexOf("checkNewConfigs("), "quyết trước khi đối chiếu");
-  assert.match(m, /checkNewConfigs\([^;]*, all, [^;]*\{ stdRun, ctlRun \}\)/, "cùng danh sách NCC cho bản chuẩn và đối chiếu");
+  assert.match(m, /checkNewConfigs\([^;]*, all, [^;]*\{ stdRun, ctlRun, bidName \}\)/, "cùng danh sách NCC cho bản chuẩn và đối chiếu");
   assert.match(m, /ctlRunOf\(all\)/);
   assert.ok(m.indexOf("ctlRunOf(all)") < m.indexOf("checkNewConfigs("));
   // N5 (soát #1305): đường cũ của quyết định lại → câu ghi chú vào result.notes của cỡ máy, trước khi đối chiếu.

@@ -429,5 +429,15 @@
         "| 2000GF10-T | L20V190ZL | JFG Series | 2000 | 6300 | 1000 | 50 | 0.8 | 9093×3786×2786 | 28000"
       ]
     }
+  ],
+  "marine": [
+    {
+      "n": 101,
+      "quote": "according to the service conditions and special requirements of Marine engines"
+    },
+    {
+      "n": 102,
+      "quote": "Series 3000 marine engine is a kind of diesel engine"
+    }
   ]
 }
