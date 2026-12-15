@@ -1,0 +1,459 @@
+pr	phan	ncc_n	model_doc	khoa_truong	nhan	o_nguon	truoc	sau	kiem
+#1767	o-spec-norm	aurora-generators:1002	404D-22TG	emission	Emissions	U.S. EPA T4i Stationary & CARB	{"key":"emission","unit":null,"op":null,"missing":[],"enum":[{"scale":"EPA Tier","level":"4","text":"T4"}]}	{"key":"emission","unit":null,"op":null,"missing":[],"enum":[{"scale":"EPA Tier","level":"4i","text":"T4i"}]}	đúng chữ nguồn (4i)
+#1767	o-spec-norm	wiseke-taizhou:107	403D-11G	emission	Emission	Tier 4i	{"key":"emission","unit":null,"op":null,"missing":["scale"],"enum":[{"scale":null,"level":"4","text":"Tier 4"}]}	{"key":"emission","unit":null,"op":null,"missing":["scale"],"enum":[{"scale":null,"level":"4i","text":"Tier 4i"}]}	đúng chữ nguồn (4i)
+#1767	o-spec-norm	wiseke-taizhou:107	403D-15G	emission	Emission	Tier 4i	{"key":"emission","unit":null,"op":null,"missing":["scale"],"enum":[{"scale":null,"level":"4","text":"Tier 4"}]}	{"key":"emission","unit":null,"op":null,"missing":["scale"],"enum":[{"scale":null,"level":"4i","text":"Tier 4i"}]}	đúng chữ nguồn (4i)
+#1767	o-spec-norm	wiseke-taizhou:107	404D-22G	emission	Emission	Tier 4i	{"key":"emission","unit":null,"op":null,"missing":["scale"],"enum":[{"scale":null,"level":"4","text":"Tier 4"}]}	{"key":"emission","unit":null,"op":null,"missing":["scale"],"enum":[{"scale":null,"level":"4i","text":"Tier 4i"}]}	đúng chữ nguồn (4i)
+#1767	o-spec-norm	wiseke-taizhou:107	404D-22TG	emission	Emission	Tier 4i	{"key":"emission","unit":null,"op":null,"missing":["scale"],"enum":[{"scale":null,"level":"4","text":"Tier 4"}]}	{"key":"emission","unit":null,"op":null,"missing":["scale"],"enum":[{"scale":null,"level":"4i","text":"Tier 4i"}]}	đúng chữ nguồn (4i)
+#1767	o-spec-norm	wiseke-taizhou:107	404D-22TAG	emission	Emission	Tier 4i	{"key":"emission","unit":null,"op":null,"missing":["scale"],"enum":[{"scale":null,"level":"4","text":"Tier 4"}]}	{"key":"emission","unit":null,"op":null,"missing":["scale"],"enum":[{"scale":null,"level":"4i","text":"Tier 4i"}]}	đúng chữ nguồn (4i)
+#1767	ban-chuan	engine-403D11G-f0831b82.json	403D-11G	emission			[{"ids": ["xingguang-jiangsu"], "raw": "\u56fd II", "src": {"n": 195, "row": 0, "supplierId": "xingguang-jiangsu", "table": 73}, "suppliers": 1, "value": [{"level": "2", "scale": "CN"}]}, {"ids": ["gb-power"], "raw": "EU2007(EU97/68/EC Stage \u2161 )", "src": {"n": 1001, "row": null, "supplierId": "gb-power", "table": 16}, "suppliers": 1, "value": [{"level": "2", "scale": "EU Stage"}]}, {"ids": ["hanyang-weifang"], "missing": ["scale"], "raw": "T3", "src": {"n": 101, "row": 0, "supplierId": "hanyang-weifang", "table": 1}, "suppliers": 1, "value": [{"level": "3", "scale": null, "word": "Tier"}]}, {"ids": ["wiseke-taizhou"], "missing": ["scale"], "raw": "Tier 4i", "src": {"n": 107, "row": 0, "supplierId": "wiseke-taizhou", "table": 9}, "suppliers": 1, "value": [{"level": "4", "scale": null, "word": "Tier"}]}]	[{"ids": ["xingguang-jiangsu"], "raw": "\u56fd II", "src": {"n": 195, "row": 0, "supplierId": "xingguang-jiangsu", "table": 73}, "suppliers": 1, "value": [{"level": "2", "scale": "CN"}]}, {"ids": ["gb-power"], "raw": "EU2007(EU97/68/EC Stage \u2161 )", "src": {"n": 1001, "row": null, "supplierId": "gb-power", "table": 16}, "suppliers": 1, "value": [{"level": "2", "scale": "EU Stage"}]}, {"ids": ["hanyang-weifang"], "missing": ["scale"], "raw": "T3", "src": {"n": 101, "row": 0, "supplierId": "hanyang-weifang", "table": 1}, "suppliers": 1, "value": [{"level": "3", "scale": null, "word": "Tier"}]}, {"ids": ["wiseke-taizhou"], "missing": ["scale"], "raw": "Tier 4i", "src": {"n": 107, "row": 0, "supplierId": "wiseke-taizhou", "table": 9}, "suppliers": 1, "value": [{"level": "4i", "scale": null, "word": "Tier"}]}]	chỉ level 4→4i
+#1767	ban-chuan	engine-403D15G-45b56892.json	403D-15G	emission			[{"ids": ["xingguang-jiangsu"], "raw": "\u56fd II", "src": {"n": 195, "row": 2, "supplierId": "xingguang-jiangsu", "table": 73}, "suppliers": 1, "value": [{"level": "2", "scale": "CN"}]}, {"ids": ["gb-power"], "raw": "EU2007(EU97/68/EC Stage \u2161 )", "src": {"n": 1002, "row": null, "supplierId": "gb-power", "table": 17}, "suppliers": 1, "value": [{"level": "2", "scale": "EU Stage"}]}, {"ids": ["hanyang-weifang"], "missing": ["scale"], "raw": "T3", "src": {"n": 101, "row": 2, "supplierId": "hanyang-weifang", "table": 1}, "suppliers": 1, "value": [{"level": "3", "scale": null, "word": "Tier"}]}, {"ids": ["wiseke-taizhou"], "missing": ["scale"], "raw": "Tier 4i", "src": {"n": 107, "row": 2, "supplierId": "wiseke-taizhou", "table": 9}, "suppliers": 1, "value": [{"level": "4", "scale": null, "word": "Tier"}]}]	[{"ids": ["xingguang-jiangsu"], "raw": "\u56fd II", "src": {"n": 195, "row": 2, "supplierId": "xingguang-jiangsu", "table": 73}, "suppliers": 1, "value": [{"level": "2", "scale": "CN"}]}, {"ids": ["gb-power"], "raw": "EU2007(EU97/68/EC Stage \u2161 )", "src": {"n": 1002, "row": null, "supplierId": "gb-power", "table": 17}, "suppliers": 1, "value": [{"level": "2", "scale": "EU Stage"}]}, {"ids": ["hanyang-weifang"], "missing": ["scale"], "raw": "T3", "src": {"n": 101, "row": 2, "supplierId": "hanyang-weifang", "table": 1}, "suppliers": 1, "value": [{"level": "3", "scale": null, "word": "Tier"}]}, {"ids": ["wiseke-taizhou"], "missing": ["scale"], "raw": "Tier 4i", "src": {"n": 107, "row": 2, "supplierId": "wiseke-taizhou", "table": 9}, "suppliers": 1, "value": [{"level": "4i", "scale": null, "word": "Tier"}]}]	chỉ level 4→4i
+#1767	ban-chuan	engine-404D22G-f1130301.json	404D-22G	emission			[{"ids": ["liangzi-yangzhou", "xingguang-jiangsu"], "raw": "\u56fd\u4e8c", "src": {"n": 127, "row": 1, "supplierId": "liangzi-yangzhou", "table": 25}, "suppliers": 2, "value": [{"level": "2", "scale": "CN"}]}, {"ids": ["hanyang-weifang"], "missing": ["scale"], "raw": "T3", "src": {"n": 101, "row": 3, "supplierId": "hanyang-weifang", "table": 1}, "suppliers": 1, "value": [{"level": "3", "scale": null, "word": "Tier"}]}, {"ids": ["wiseke-taizhou"], "missing": ["scale"], "raw": "Tier 4i", "src": {"n": 107, "row": 4, "supplierId": "wiseke-taizhou", "table": 9}, "suppliers": 1, "value": [{"level": "4", "scale": null, "word": "Tier"}]}, {"ext": ["perkins"], "ids": ["perkins"], "maker": true, "missing": ["scale"], "raw": "UN ECE R96 Stage IIIA constant speed and U.S. EPA Stationary Emergency Engine UN ECE R96 Stage IIIA constant speed and U.S. EPA Stationary Emergency Engine", "src": {"n": 102, "row": 1, "supplierId": "perkins", "table": 1}, "suppliers": 1, "value": [{"level": "3A", "scale": null, "word": "Stage"}]}]	[{"ids": ["liangzi-yangzhou", "xingguang-jiangsu"], "raw": "\u56fd\u4e8c", "src": {"n": 127, "row": 1, "supplierId": "liangzi-yangzhou", "table": 25}, "suppliers": 2, "value": [{"level": "2", "scale": "CN"}]}, {"ids": ["hanyang-weifang"], "missing": ["scale"], "raw": "T3", "src": {"n": 101, "row": 3, "supplierId": "hanyang-weifang", "table": 1}, "suppliers": 1, "value": [{"level": "3", "scale": null, "word": "Tier"}]}, {"ids": ["wiseke-taizhou"], "missing": ["scale"], "raw": "Tier 4i", "src": {"n": 107, "row": 4, "supplierId": "wiseke-taizhou", "table": 9}, "suppliers": 1, "value": [{"level": "4i", "scale": null, "word": "Tier"}]}, {"ext": ["perkins"], "ids": ["perkins"], "maker": true, "missing": ["scale"], "raw": "UN ECE R96 Stage IIIA constant speed and U.S. EPA Stationary Emergency Engine UN ECE R96 Stage IIIA constant speed and U.S. EPA Stationary Emergency Engine", "src": {"n": 102, "row": 1, "supplierId": "perkins", "table": 1}, "suppliers": 1, "value": [{"level": "3A", "scale": null, "word": "Stage"}]}]	chỉ level 4→4i
+#1767	ban-chuan	engine-404D22TAG-454e4738.json	404D-22TAG	emission			[{"ids": ["wiseke-taizhou"], "missing": ["scale"], "raw": "Tier 4i", "src": {"n": 107, "row": 6, "supplierId": "wiseke-taizhou", "table": 9}, "suppliers": 1, "value": [{"level": "4", "scale": null, "word": "Tier"}]}, {"ext": ["perkins"], "ids": ["perkins"], "maker": true, "missing": ["scale"], "raw": "UN ECE R96 Stage IIIA constant speed and U.S. EPA Stationary Emergency Engine UN ECE R96 Stage IIIA constant speed and U.S. EPA Stationary Emergency Engine", "src": {"n": 104, "row": 1, "supplierId": "perkins", "table": 3}, "suppliers": 1, "value": [{"level": "3A", "scale": null, "word": "Stage"}]}]	[{"ids": ["wiseke-taizhou"], "missing": ["scale"], "raw": "Tier 4i", "src": {"n": 107, "row": 6, "supplierId": "wiseke-taizhou", "table": 9}, "suppliers": 1, "value": [{"level": "4i", "scale": null, "word": "Tier"}]}, {"ext": ["perkins"], "ids": ["perkins"], "maker": true, "missing": ["scale"], "raw": "UN ECE R96 Stage IIIA constant speed and U.S. EPA Stationary Emergency Engine UN ECE R96 Stage IIIA constant speed and U.S. EPA Stationary Emergency Engine", "src": {"n": 104, "row": 1, "supplierId": "perkins", "table": 3}, "suppliers": 1, "value": [{"level": "3A", "scale": null, "word": "Stage"}]}]	chỉ level 4→4i
+#1767	ban-chuan	engine-404D22TG-21d7afe1.json	404D-22TG	emission			[{"ids": ["xingguang-jiangsu"], "raw": "\u56fd II", "src": {"n": 195, "row": 7, "supplierId": "xingguang-jiangsu", "table": 73}, "suppliers": 1, "value": [{"level": "2", "scale": "CN"}]}, {"ids": ["gb-power"], "raw": "EU2007(EU97/68/EC Stage \u2161 )", "src": {"n": 1004, "row": null, "supplierId": "gb-power", "table": 19}, "suppliers": 1, "value": [{"level": "2", "scale": "EU Stage"}]}, {"ids": ["hanyang-weifang"], "missing": ["scale"], "raw": "T2", "src": {"n": 101, "row": 4, "supplierId": "hanyang-weifang", "table": 0}, "suppliers": 1, "value": [{"level": "2", "scale": null, "word": "Tier"}]}, {"ids": ["nenjo-generator"], "missing": ["scale"], "raw": "Tier 3", "src": {"n": 119, "row": 4, "supplierId": "nenjo-generator", "table": 11}, "suppliers": 1, "value": [{"level": "3", "scale": null, "word": "Tier"}]}, {"ext": ["perkins"], "extMaker": true, "ids": ["nenjo-generator", "perkins"], "maker": true, "missing": ["scale"], "raw": "Stage IIIA", "src": {"n": 119, "row": 4, "supplierId": "nenjo-generator", "table": 10}, "suppliers": 2, "value": [{"level": "3A", "scale": null, "word": "Stage"}]}, {"ids": ["aurora-generators"], "raw": "U.S. EPA T4i Stationary & CARB", "src": {"n": 1002, "row": 1, "supplierId": "aurora-generators", "table": 6}, "suppliers": 1, "value": [{"level": "4", "scale": "EPA Tier"}]}, {"ids": ["wiseke-taizhou"], "missing": ["scale"], "raw": "Tier 4i", "src": {"n": 107, "row": 5, "supplierId": "wiseke-taizhou", "table": 9}, "suppliers": 1, "value": [{"level": "4", "scale": null, "word": "Tier"}]}]	[{"ids": ["xingguang-jiangsu"], "raw": "\u56fd II", "src": {"n": 195, "row": 7, "supplierId": "xingguang-jiangsu", "table": 73}, "suppliers": 1, "value": [{"level": "2", "scale": "CN"}]}, {"ids": ["gb-power"], "raw": "EU2007(EU97/68/EC Stage \u2161 )", "src": {"n": 1004, "row": null, "supplierId": "gb-power", "table": 19}, "suppliers": 1, "value": [{"level": "2", "scale": "EU Stage"}]}, {"ids": ["hanyang-weifang"], "missing": ["scale"], "raw": "T2", "src": {"n": 101, "row": 4, "supplierId": "hanyang-weifang", "table": 0}, "suppliers": 1, "value": [{"level": "2", "scale": null, "word": "Tier"}]}, {"ids": ["nenjo-generator"], "missing": ["scale"], "raw": "Tier 3", "src": {"n": 119, "row": 4, "supplierId": "nenjo-generator", "table": 11}, "suppliers": 1, "value": [{"level": "3", "scale": null, "word": "Tier"}]}, {"ext": ["perkins"], "extMaker": true, "ids": ["nenjo-generator", "perkins"], "maker": true, "missing": ["scale"], "raw": "Stage IIIA", "src": {"n": 119, "row": 4, "supplierId": "nenjo-generator", "table": 10}, "suppliers": 2, "value": [{"level": "3A", "scale": null, "word": "Stage"}]}, {"ids": ["aurora-generators"], "raw": "U.S. EPA T4i Stationary & CARB", "src": {"n": 1002, "row": 1, "supplierId": "aurora-generators", "table": 6}, "suppliers": 1, "value": [{"level": "4i", "scale": "EPA Tier"}]}, {"ids": ["wiseke-taizhou"], "missing": ["scale"], "raw": "Tier 4i", "src": {"n": 107, "row": 5, "supplierId": "wiseke-taizhou", "table": 9}, "suppliers": 1, "value": [{"level": "4i", "scale": null, "word": "Tier"}]}]	chỉ level 4→4i
+#1768	o-spec-norm	perkins:1070		coolant	Total coolant capacity, litres (US gal)	10.2 (2.7)	missing value	10.2 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 10.2 (2.7)
+#1768	o-spec-norm	perkins:1092		coolant	Total coolant capacity, litres (US gal)	11 (2.9)	missing value	11 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 11 (2.9)
+#1768	o-spec-norm	perkins:1020 perkins:1090		coolant	Total coolant capacity, litres (US gal)	110 (29)	missing value	110 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 110 (29)
+#1768	o-spec-norm	perkins:1005		coolant	Total coolant capacity, litres (US gal)	12.6 (3.3)	missing value	12.6 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 12.6 (3.3)
+#1768	o-spec-norm	perkins:1005		coolant	Total coolant capacity, litres (US gal)	12.8 (3.4)	missing value	12.8 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 12.8 (3.4)
+#1768	o-spec-norm	perkins:1098 perkins:1118		coolant	Total coolant capacity, litres (US gal)	140 (37)	missing value	140 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 140 (37)
+#1768	o-spec-norm	perkins:1063 perkins:1124		coolant	Total coolant capacity, litres (US gal)	15.7 (4.1)	missing value	15.7 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 15.7 (4.1)
+#1768	o-spec-norm	perkins:1050		coolant	Total coolant capacity, litres (US gal)	16.5 (4.3)	missing value	16.5 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 16.5 (4.3) | 17 (4.5)
+#1768	o-spec-norm	perkins:1050		coolant	Total coolant capacity, litres (US gal)	17 (4.5)	missing value	17 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 17 (4.5)
+#1768	o-spec-norm	perkins:1099		coolant	Total coolant capacity, litres (US gal)	173 (45.7)	missing value	173 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 173 (45.7)
+#1768	o-spec-norm	perkins:1077		coolant	Total coolant capacity, litres (US gal)	19.5 (5.15)	missing value	19.5 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 19.5 (5.15)
+#1768	o-spec-norm	perkins:1007 perkins:1048		coolant	Total coolant capacity, litres (US gal)	21 (5.5)	missing value	21 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 21 (5.5)
+#1768	o-spec-norm	perkins:1022		coolant	Total coolant capacity, litres (US gal)	223 (58.9)	missing value	223 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 223 (58.9)
+#1768	o-spec-norm	perkins:1064 perkins:1119		coolant	Total coolant capacity, litres (US gal)	233 (61.55)	missing value	233 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 233 (61.55)
+#1768	o-spec-norm	perkins:1022		coolant	Total coolant capacity, litres (US gal)	233 (61.6)	missing value	233 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 233 (61.6)
+#1768	o-spec-norm	perkins:1046		coolant	Total coolant capacity, litres (US gal)	270 (71)	missing value	270 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 270 (71)
+#1768	o-spec-norm	perkins:1003		coolant	Total coolant capacity, litres (US gal)	30 (7.9)	missing value	30 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 30 (7.9)
+#1768	o-spec-norm	perkins:1100		coolant	Total coolant capacity, litres (US gal)	316 (85)	missing value	316 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 316 (85)
+#1768	o-spec-norm	perkins:1079		coolant	Total coolant capacity, litres (US gal)	32.3 (8.5)	missing value	32.3 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 32.3 (8.5)
+#1768	o-spec-norm	perkins:1004 perkins:1066 perkins:1080		coolant	Total coolant capacity, litres (US gal)	33 (8.7)	missing value	33 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 33 (8.7)
+#1768	o-spec-norm	perkins:1081		coolant	Total coolant capacity, litres (US gal)	36 (9.5)	missing value	36 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 36 (9.5)
+#1768	o-spec-norm	perkins:1053 perkins:1054		coolant	Total coolant capacity, litres (US gal)	38 (10.0)	missing value	38 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 38 (10.0)
+#1768	o-spec-norm	perkins:1082 perkins:1083 perkins:1084 perkins:1085		coolant	Total coolant capacity, litres (US gal)	51 (13.5)	missing value	51 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 51 (13.5)
+#1768	o-spec-norm	perkins:1020 perkins:1090		coolant	Total coolant capacity, litres (US gal)	61 (16.1)	missing value	61 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 61 (16.1)
+#1768	o-spec-norm	perkins:1086		coolant	Total coolant capacity, litres (US gal)	63 (16.6)	missing value	63 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 63 (16.6)
+#1768	o-spec-norm	perkins:1021		coolant	Total coolant capacity, litres (US gal)	74 (19.5)	missing value	74 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 74 (19.5)
+#1768	o-spec-norm	perkins:1115		coolant	Total coolant capacity, litres (US gal)	8.2 (2.2)	missing value	8.2 L	đúng | dòng nguồn: | Total coolant capacity, litres (US gal) | 8.2 (2.2)
+#1768	o-spec-norm	perkins:1063 perkins:1124		oil	Total lubricating oil capacity, litres (US gal)	10.7 (2.8)	missing value	10.7 L	đúng | dòng nguồn: | Total lubricating oil capacity, litres (US gal) | 10.7 (2.8)
+#1768	o-spec-norm	perkins:1061 perkins:1116		oil	Total lubricating oil capacity, litres (US gal)	113.4 (30)	missing value	113.4 L	đúng | dòng nguồn: | Total lubricating oil capacity, litres (US gal) | 113.4 (30)
+#1768	o-spec-norm	perkins:1060 perkins:1117		oil	Total lubricating oil capacity, litres (US gal)	153 (40)	missing value	153 L	đúng | dòng nguồn: | Total lubricating oil capacity, litres (US gal) | 153 (40)
+#1768	o-spec-norm	perkins:1098 perkins:1118		oil	Total lubricating oil capacity, litres (US gal)	153 (40.4)	missing value	153 L	đúng | dòng nguồn: | Total lubricating oil capacity, litres (US gal) | 153 (40.4)
+#1768	o-spec-norm	perkins:1022 perkins:1099		oil	Total lubricating oil capacity, litres (US gal)	157.5 (41.6)	missing value	157.5 L	đúng | dòng nguồn: | Total lubricating oil capacity, litres (US gal) | 157.5 (41.6)
+#1768	o-spec-norm	perkins:1064 perkins:1119		oil	Total lubricating oil capacity, litres (US gal)	157.5 (41.60)	missing value	157.5 L	đúng | dòng nguồn: | Total lubricating oil capacity, litres (US gal) | 157.5 (41.60)
+#1768	o-spec-norm	perkins:1048		oil	Total lubricating oil capacity, litres (US gal)	16.5 (4.4)	missing value	16.5 L	đúng | dòng nguồn: | Total lubricating oil capacity, litres (US gal) | 16.5 (4.4)
+#1768	o-spec-norm	perkins:1007		oil	Total lubricating oil capacity, litres (US gal)	18 (4.7)	missing value	18 L	đúng | dòng nguồn: | Total lubricating oil capacity, litres (US gal) | 18 (4.7)
+#1768	o-spec-norm	perkins:1046 perkins:1100		oil	Total lubricating oil capacity, litres (US gal)	237 (63)	missing value	237 L	đúng | dòng nguồn: | Total lubricating oil capacity, litres (US gal) | 237 (63)
+#1768	o-spec-norm	perkins:1082 perkins:1083 perkins:1084		oil	Total lubricating oil capacity, litres (US gal)	40 (10.6)	missing value	40 L	đúng | dòng nguồn: | Total lubricating oil capacity, litres (US gal) | 40 (10.6)
+#1768	o-spec-norm	perkins:1003		oil	Total lubricating oil capacity, litres (US gal)	41 (9)	missing value	41 L	đúng | dòng nguồn: | Total lubricating oil capacity, litres (US gal) | 41 (9)
+#1768	o-spec-norm	perkins:1020		oil	Total lubricating oil capacity, litres (US gal)	62 (16.4)	missing value	62 L	đúng | dòng nguồn: | Total lubricating oil capacity, litres (US gal) | 62 (16.4)
+#1768	o-spec-norm	perkins:1020		oil	Total lubricating oil capacity, litres (US gal)	68 (18)	missing value	68 L	đúng | dòng nguồn: | Total lubricating oil capacity, litres (US gal) | 68 (18)
+#1768	o-spec-norm	perkins:1005		oil	Total lubricating oil capacity, litres (US gal)	7 (2)	missing value	7 L	đúng | dòng nguồn: | Total lubricating oil capacity, litres (US gal) | 7 (2)
+#1768	o-spec-norm	perkins:1092		oil	Total lubricating oil capacity, litres (US gal)	72 (18.9)	missing value	72 L	đúng | dòng nguồn: | Total lubricating oil capacity, litres (US gal) | 72 (18.9)
+#1768	o-spec-norm	perkins:1021		oil	Total lubricating oil capacity, litres (US gal)	74 (19.5)	missing value	74 L	đúng | dòng nguồn: | Total lubricating oil capacity, litres (US gal) | 74 (19.5)
+#1768	o-spec-norm	perkins:1005		oil	Total lubricating oil capacity, litres (US gal)	8.0 (2.1)	missing value	8 L	đúng | dòng nguồn: | Total lubricating oil capacity, litres (US gal) | 8.0 (2.1)
+#1768	o-spec-norm	perkins:1070		oil	Total lubricating oil capacity, litres (US gal)	8.3 (2.2)	missing value	8.3 L	đúng | dòng nguồn: | Total lubricating oil capacity, litres (US gal) | 8.3 (2.2)
+#1768	o-spec-norm	perkins:1050		oil	Total lubricating oil capacity, litres (US gal)	8.4 (2.2)	missing value	8.4 L	đúng | dòng nguồn: | Total lubricating oil capacity, litres (US gal) | 8.4 (2.2)
+#1768	ban-chuan:gop-vao-muc-co-san		1103A-33G (engine-1103A33G-63436749.json)	coolant_capacity			10.2 (2.7) [perkins]	10.2 L [8 id, hãng, ext] ← kaihua-genset,pauway-tianjin,perkins,powerzoo,sanq-power,victory-generator,voltgent,westinpower	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1103A-33G (engine-1103A33G-63436749.json)	oil_capacity			8.3 (2.2) [perkins]	8.3 L [17 id, hãng] ← fdk-energy,frs-shenyang,fukangsi-yangzhou,genlitec,gfe-power,kaihua-genset,keypower,liangzi-yangzhou,mpmc-powertech,pauway-tianjin,pengpai-yangzhou,perkins,powerpack,powerzoo,voltgent,westinpower,xingguang-jiangsu	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1103A-33TG1 (engine-1103A33TG1-f23adfa2.json)	coolant_capacity			10.2 (2.7) [perkins]	10.2 L [10 id, hãng, ext] ← agg-power,fg-wilson,kaihua-genset,pauway-tianjin,perkins,powerzoo,sanq-power,victory-generator,voltgent,westinpower	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1103A-33TG1 (engine-1103A33TG1-f23adfa2.json)	oil_capacity			8.3 (2.2) [perkins]	8.3 L [19 id, hãng] ← agg-power,aoke-yangzhou,fdk-energy,fg-wilson,frs-shenyang,fukangsi-yangzhou,kaihua-genset,keypower,liangzi-yangzhou,mpmc-powertech,pauway-tianjin,pengpai-yangzhou,perkins,powerpack,powerzoo,victory-generator,voltgent,westinpower,xingguang-jiangsu	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1103A-33TG2 (engine-1103A33TG2-d39e4175.json)	coolant_capacity			10.2 (2.7) [perkins]	10.2 L [9 id, hãng, ext] ← agg-power,fg-wilson,kaihua-genset,pauway-tianjin,perkins,powerzoo,sanq-power,voltgent,westinpower	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1103A-33TG2 (engine-1103A33TG2-d39e4175.json)	oil_capacity			8.3 (2.2) [perkins]	8.3 L [19 id, hãng] ← agg-power,fdk-energy,fg-wilson,frs-shenyang,fukangsi-yangzhou,genlitec,gfe-power,kaihua-genset,keypower,liangzi-yangzhou,mpmc-powertech,pauway-tianjin,pengpai-yangzhou,perkins,powerpack,powerzoo,voltgent,westinpower,xingguang-jiangsu	0 id mất
+#1768	ban-chuan:muc-moi		1104C-44G1 (engine-1104C44G1-097ca88c.json)	coolant_capacity			12.8 (3.4) [perkins]	12.8 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		1104C-44G1 (engine-1104C44G1-097ca88c.json)	oil_capacity			7 (2) [perkins]	7 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		1104C-44G2 (engine-1104C44G2-5c55737b.json)	coolant_capacity			12.8 (3.4) [perkins]	12.8 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		1104C-44G2 (engine-1104C44G2-5c55737b.json)	oil_capacity			7 (2) [perkins]	7 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1104C-44TAG1 (engine-1104C44TAG1-bb462424.json)	coolant_capacity			12.6 (3.3) [perkins]	12.6 L [2 id, hãng, ext] ← perkins,sanq-power	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1104C-44TAG1 (engine-1104C44TAG1-bb462424.json)	oil_capacity			8.0 (2.1) [perkins]	8 L [3 id, hãng] ← aoke-yangzhou,perkins,xingguang-jiangsu	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1104C-44TAG2 (engine-1104C44TAG2-e5b95d60.json)	coolant_capacity			12.6 (3.3) [perkins]	12.6 L [9 id, hãng, ext] ← agg-power,kaihua-genset,pauway-tianjin,perkins,powerzoo,sanq-power,victory-generator,voltgent,westinpower	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1104C-44TAG2 (engine-1104C44TAG2-e5b95d60.json)	oil_capacity			8.0 (2.1) [perkins]	8 L [22 id, hãng] ← agg-power,aoke-yangzhou,bdadl-shanghai,fdk-energy,fg-wilson,frs-shenyang,fukangsi-yangzhou,genlitec,kaihua-genset,lees-power,liangzi-yangzhou,mpmc-powertech,pauway-tianjin,pengpai-yangzhou,perkins,powerpack,powerzoo,rise-power,shanhua,victory-generator,voltgent,westinpower	0 id mất
+#1768	ban-chuan:muc-moi		1104C-44TG1 (engine-1104C44TG1-7b30a35c.json)	coolant_capacity			12.6 (3.3) [perkins]	12.6 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		1104C-44TG1 (engine-1104C44TG1-7b30a35c.json)	oil_capacity			8.0 (2.1) [perkins]	8 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		1104C-44TG2 (engine-1104C44TG2-48df84c4.json)	coolant_capacity			12.6 (3.3) [perkins]	12.6 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		1104C-44TG2 (engine-1104C44TG2-48df84c4.json)	oil_capacity			8.0 (2.1) [perkins]	8 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		1104C-44TG3 (engine-1104C44TG3-bd697510.json)	coolant_capacity			12.6 (3.3) [perkins]	12.6 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		1104C-44TG3 (engine-1104C44TG3-bd697510.json)	oil_capacity			8.0 (2.1) [perkins]	8 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		1104D-E44TAG1 (engine-1104DE44TAG1-4d94bfd4.json)	coolant_capacity			17 (4.5) [perkins]	17 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1104D-E44TAG1 (engine-1104DE44TAG1-4d94bfd4.json)	oil_capacity			8.4 (2.2) [perkins]	8.4 L [4 id, hãng] ← fg-wilson,jianghao-genset,mpmc-powertech,perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1104D-E44TAG2 (engine-1104DE44TAG2-564fb4f7.json)	coolant_capacity			17 (4.5) [perkins]	17 L [3 id, hãng, ext] ← fg-wilson,pauway-tianjin,perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1104D-E44TAG2 (engine-1104DE44TAG2-564fb4f7.json)	oil_capacity			8.4 (2.2) [perkins]	8.4 L [4 id, hãng] ← fg-wilson,jianghao-genset,pauway-tianjin,perkins	0 id mất
+#1768	ban-chuan:muc-moi		1104D-E44TG1 (engine-1104DE44TG1-0c27db7c.json)	coolant_capacity			16.5 (4.3) [perkins]	16.5 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1104D-E44TG1 (engine-1104DE44TG1-0c27db7c.json)	oil_capacity			8.4 (2.2) [perkins]	8.4 L [3 id, hãng] ← jianghao-genset,perkins,rise-power	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1106A-70TAG2 (engine-1106A70TAG2-9c388238.json)	coolant_capacity			21 (5.5) [perkins]	21 L [9 id, hãng, ext] ← fg-wilson,kaihua-genset,keypower,perkins,powerzoo,sanq-power,victory-generator,voltgent,westinpower	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1106A-70TAG2 (engine-1106A70TAG2-9c388238.json)	oil_capacity			18 (4.7) [perkins]	18 L [10 id, hãng] ← agg-power,gfe-power,kaihua-genset,keypower,lees-power,mpmc-powertech,pauway-tianjin,perkins,powerpack,powerzoo	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1106A-70TAG3 (engine-1106A70TAG3-0ea742b8.json)	coolant_capacity			21 (5.5) [perkins]	21 L [8 id, hãng, ext] ← kaihua-genset,keypower,perkins,powerzoo,sanq-power,victory-generator,voltgent,westinpower	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1106A-70TAG3 (engine-1106A70TAG3-0ea742b8.json)	oil_capacity			18 (4.7) [perkins]	18 L [9 id, hãng] ← agg-power,kaihua-genset,keypower,mpmc-powertech,pauway-tianjin,perkins,powerpack,powerzoo,westinpower	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1106A-70TAG4 (engine-1106A70TAG4-1805df8d.json)	coolant_capacity			21 (5.5) [perkins]	21 L [4 id, hãng, ext] ← perkins,sanq-power,victory-generator,voltgent	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1106A-70TAG4 (engine-1106A70TAG4-1805df8d.json)	oil_capacity			18 (4.7) [perkins]	18 L [8 id, hãng] ← agg-power,keypower,mpmc-powertech,pauway-tianjin,perkins,powerpack,powerzoo,westinpower	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1106A-70TG1 (engine-1106A70TG1-a8daaae1.json)	coolant_capacity			21 (5.5) [perkins]	21 L [10 id, hãng, ext] ← agg-power,fg-wilson,kaihua-genset,keypower,pauway-tianjin,perkins,powerzoo,sanq-power,victory-generator,voltgent	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1106A-70TG1 (engine-1106A70TG1-a8daaae1.json)	oil_capacity			18 (4.7) [perkins]	18 L [15 id, hãng] ← agg-power,genlitec,gfe-power,jianghao-genset,jlmech-wuhan,kaihua-genset,keypower,lees-power,mpmc-powertech,pauway-tianjin,perkins,powerpack,powerzoo,victory-generator,voltgent	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1106D-E70TAG2 (engine-1106DE70TAG2-bf07b8b2.json)	coolant_capacity			21 (5.5) [perkins]	21 L [2 id, hãng, ext] ← pauway-tianjin,perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1106D-E70TAG2 (engine-1106DE70TAG2-bf07b8b2.json)	oil_capacity			16.5 (4.4) [perkins]	16.5 L [2 id, hãng] ← perkins,rise-power	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1106D-E70TAG3 (engine-1106DE70TAG3-4d71456b.json)	coolant_capacity			21 (5.5) [perkins]	21 L [3 id, hãng, ext] ← fg-wilson,pauway-tianjin,perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1106D-E70TAG3 (engine-1106DE70TAG3-4d71456b.json)	oil_capacity			16.5 (4.4) [perkins]	16.5 L [2 id, hãng] ← perkins,rise-power	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1106D-E70TAG4 (engine-1106DE70TAG4-58a786a8.json)	coolant_capacity			21 (5.5) [perkins]	21 L [2 id, hãng, ext] ← pauway-tianjin,perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1106D-E70TAG4 (engine-1106DE70TAG4-58a786a8.json)	oil_capacity			16.5 (4.4) [perkins]	16.5 L [2 id, hãng] ← perkins,rise-power	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1106D-E70TAG5 (engine-1106DE70TAG5-f110cb46.json)	coolant_capacity			21 (5.5) [perkins]	21 L [2 id, hãng, ext] ← kaihua-genset,perkins	0 id mất
+#1768	ban-chuan:muc-moi		1106D-E70TAG5 (engine-1106DE70TAG5-f110cb46.json)	oil_capacity			16.5 (4.4) [perkins]	16.5 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1204J-E44TTAG2 (engine-1204JE44TTAG2-ae9a0b64.json)	coolant_capacity			19.5 (5.15) [perkins]	19.5 L [2 id, hãng, ext] ← pauway-tianjin,perkins	0 id mất
+#1768	ban-chuan:muc-moi		1206J-E70TTAG3 (engine-1206JE70TTAG3-f380b686.json)	coolant_capacity			32.3 (8.5) [perkins]	32.3 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		1206J-E70TTAG4 (engine-1206JE70TTAG4-db4c9d67.json)	coolant_capacity			32.3 (8.5) [perkins]	32.3 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		1506A-E88TAG1 (engine-1506AE88TAG1-a33ca632.json)	coolant_capacity			30 (7.9) [perkins]	30 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1506A-E88TAG1 (engine-1506AE88TAG1-a33ca632.json)	oil_capacity			41 (9) [perkins]	41 L [3 id, hãng] ← perkins,rise-power,victory-generator	0 id mất
+#1768	ban-chuan:muc-moi		1506A-E88TAG2 (engine-1506AE88TAG2-00589a8d.json)	coolant_capacity			30 (7.9) [perkins]	30 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1506A-E88TAG2 (engine-1506AE88TAG2-00589a8d.json)	oil_capacity			41 (9) [perkins]	41 L [6 id, hãng] ← keypower,mpmc-powertech,perkins,powerzoo,rise-power,victory-generator	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1506A-E88TAG3 (engine-1506AE88TAG3-4f169207.json)	coolant_capacity			30 (7.9) [perkins]	30 L [3 id, hãng, ext] ← kaihua-genset,perkins,voltgent	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1506A-E88TAG3 (engine-1506AE88TAG3-4f169207.json)	oil_capacity			41 (9) [perkins]	41 L [11 id, hãng] ← genlitec,jianghao-genset,jlmech-wuhan,kaihua-genset,keypower,mpmc-powertech,perkins,powerzoo,rise-power,victory-generator,voltgent	0 id mất
+#1768	ban-chuan:muc-moi		1506A-E88TAG4 (engine-1506AE88TAG4-f87b42bd.json)	coolant_capacity			30 (7.9) [perkins]	30 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1506A-E88TAG4 (engine-1506AE88TAG4-f87b42bd.json)	oil_capacity			41 (9) [perkins]	41 L [3 id, hãng] ← perkins,rise-power,victory-generator	0 id mất
+#1768	ban-chuan:muc-moi		1506A-E88TAG5 (engine-1506AE88TAG5-71780ca2.json)	coolant_capacity			30 (7.9) [perkins]	30 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1506A-E88TAG5 (engine-1506AE88TAG5-71780ca2.json)	oil_capacity			41 (9) [perkins]	41 L [11 id, hãng] ← genlitec,gfe-power,jianghao-genset,jlmech-wuhan,kaihua-genset,mpmc-powertech,perkins,rise-power,victory-generator,voltgent,westinpower	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		1706A-E93TAG1 (engine-1706AE93TAG1-986ded05.json)	coolant_capacity			33 (8.7) [perkins]	33 L [3 id, hãng, ext] ← keypower,perkins,powerzoo	0 id mất
+#1768	ban-chuan:muc-moi		1706A-E93TAG2 (engine-1706AE93TAG2-fa179885.json)	coolant_capacity			33 (8.7) [perkins]	33 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		1706D-E93TAG1 (engine-1706DE93TAG1-f54be7b6.json)	coolant_capacity			36 (9.5) [perkins]	36 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		1706D-E93TAG2 (engine-1706DE93TAG2-7e7252d1.json)	coolant_capacity			36 (9.5) [perkins]	36 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		1706J-E93TAG1 (engine-1706JE93TAG1-c57f4811.json)	coolant_capacity			38 (10.0) [perkins]	38 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		1706J-E93TAG2 (engine-1706JE93TAG2-106eeb3f.json)	coolant_capacity			38 (10.0) [perkins]	38 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		2206A-E13TAG2 (engine-2206AE13TAG2-7685702c.json)	coolant_capacity			51 (13.5) [perkins]	51 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2206A-E13TAG2 (engine-2206AE13TAG2-7685702c.json)	oil_capacity			40 (10.6) [perkins]	40 L [5 id, hãng] ← fg-wilson,gfe-power,perkins,powerpack,rise-power	0 id mất
+#1768	ban-chuan:muc-moi		2206A-E13TAG3 (engine-2206AE13TAG3-474c8ab7.json)	coolant_capacity			51 (13.5) [perkins]	51 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2206A-E13TAG3 (engine-2206AE13TAG3-474c8ab7.json)	oil_capacity			40 (10.6) [perkins]	40 L [4 id, hãng] ← fg-wilson,gfe-power,perkins,powerpack	0 id mất
+#1768	ban-chuan:muc-moi		2206A-E13TAG5 (engine-2206AE13TAG5-095ca860.json)	coolant_capacity			51 (13.5) [perkins]	51 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2206A-E13TAG5 (engine-2206AE13TAG5-095ca860.json)	oil_capacity			40 (10.6) [perkins]	40 L [5 id, hãng] ← fg-wilson,jianghao-genset,pauway-tianjin,perkins,voltgent	0 id mất
+#1768	ban-chuan:muc-moi		2206A-E13TAG6 (engine-2206AE13TAG6-3f271eee.json)	coolant_capacity			51 (13.5) [perkins]	51 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2206A-E13TAG6 (engine-2206AE13TAG6-3f271eee.json)	oil_capacity			40 (10.6) [perkins]	40 L [6 id, hãng] ← fg-wilson,jianghao-genset,pauway-tianjin,perkins,victory-generator,voltgent	0 id mất
+#1768	ban-chuan:muc-moi		2206C-E13TAG2 (engine-2206CE13TAG2-a0234fc1.json)	coolant_capacity			51 (13.5) [perkins]	51 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2206C-E13TAG2 (engine-2206CE13TAG2-a0234fc1.json)	oil_capacity			40 (10.6) [perkins]	40 L [17 id, hãng] ← aoke-yangzhou,bdadl-shanghai,frs-shenyang,fukangsi-yangzhou,gfe-power,kaihua-genset,keypower,lees-power,liangzi-yangzhou,mpmc-powertech,pauway-tianjin,pengpai-yangzhou,perkins,powerzoo,rise-power,voltgent,xingguang-jiangsu	0 id mất
+#1768	ban-chuan:muc-moi		2206C-E13TAG3 (engine-2206CE13TAG3-607de829.json)	coolant_capacity			51 (13.5) [perkins]	51 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2206C-E13TAG3 (engine-2206CE13TAG3-607de829.json)	oil_capacity			40 (10.6) [perkins]	40 L [17 id, hãng] ← agg-power,bdadl-shanghai,frs-shenyang,fukangsi-yangzhou,gfe-power,jlmech-wuhan,kaihua-genset,lees-power,liangzi-yangzhou,mpmc-powertech,pauway-tianjin,pengpai-yangzhou,perkins,powerzoo,rise-power,voltgent,xingguang-jiangsu	0 id mất
+#1768	ban-chuan:muc-moi		2206D-E13TAG2 (engine-2206DE13TAG2-357589c9.json)	coolant_capacity			51 (13.5) [perkins]	51 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2206D-E13TAG2 (engine-2206DE13TAG2-357589c9.json)	oil_capacity			40 (10.6) [perkins]	40 L [4 id, hãng] ← jianghao-genset,mpmc-powertech,perkins,rise-power	0 id mất
+#1768	ban-chuan:muc-moi		2206D-E13TAG3 (engine-2206DE13TAG3-d3221798.json)	coolant_capacity			51 (13.5) [perkins]	51 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2206D-E13TAG3 (engine-2206DE13TAG3-d3221798.json)	oil_capacity			40 (10.6) [perkins]	40 L [7 id, hãng] ← jianghao-genset,kaihua-genset,lees-power,mpmc-powertech,pauway-tianjin,perkins,rise-power	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2406J-E13TAG3 (engine-2406JE13TAG3-e7e62537.json)	coolant_capacity			63 (16.6) [perkins]	63 L [3 id, hãng, ext] ← mpmc-powertech,pauway-tianjin,perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2806A-E18TAG1A (engine-2806AE18TAG1A-e974045a.json)	coolant_capacity			61 (16.1) [perkins]	61 L [2 id, hãng, ext] ← perkins,victory-generator	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2806A-E18TAG2 (engine-2806AE18TAG2-2bb625e3.json)	coolant_capacity			61 (16.1) [perkins]	61 L [8 id, hãng, ext] ← kaihua-genset,mpmc-powertech,pauway-tianjin,perkins,powerzoo,sanq-power,voltgent,westinpower	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2806A-E18TAG3 (engine-2806AE18TAG3-c65cbd3e.json)	coolant_capacity			61 (16.1) [perkins]	61 L [2 id, hãng, ext] ← perkins,voltgent	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2806A-E18TTAG4 (engine-2806AE18TTAG4-e6114e54.json)	coolant_capacity			110 (29) [perkins]	110 L [2 id, hãng, ext] ← perkins,voltgent	0 id mất
+#1768	ban-chuan:muc-moi		2806A-E18TTAG5 (engine-2806AE18TTAG5-91a85f83.json)	coolant_capacity			110 (29) [perkins]	110 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		2806A-E18TTAG6 (engine-2806AE18TTAG6-769a5b4e.json)	coolant_capacity			110 (29) [perkins]	110 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		2806A-E18TTAG7 (engine-2806AE18TTAG7-cdec40f7.json)	coolant_capacity			110 (29) [perkins]	110 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2806C-E18TAG1A (engine-2806CE18TAG1A-a2ac1d7b.json)	coolant_capacity			61 (16.1) [perkins]	61 L [9 id, hãng, ext] ← agg-power,kaihua-genset,mpmc-powertech,pauway-tianjin,perkins,powerzoo,sanq-power,voltgent,westinpower	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2806C-E18TAG1A (engine-2806CE18TAG1A-a2ac1d7b.json)	oil_capacity			62 (16.4) [perkins]	62 L [17 id, hãng] ← agg-power,bdadl-shanghai,fukangsi-yangzhou,gfe-power,jlmech-wuhan,kaihua-genset,keypower,lees-power,liangzi-yangzhou,mpmc-powertech,pauway-tianjin,pengpai-yangzhou,perkins,powerzoo,rise-power,voltgent,westinpower	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2806C-E18TAG3 (engine-2806CE18TAG3-0bfc8ac7.json)	coolant_capacity			61 (16.1) [perkins]	61 L [4 id, hãng, ext] ← kaihua-genset,mpmc-powertech,pauway-tianjin,perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2806C-E18TAG3 (engine-2806CE18TAG3-0bfc8ac7.json)	oil_capacity			62 (16.4) [perkins]	62 L [5 id, hãng] ← genlitec,kaihua-genset,mpmc-powertech,pauway-tianjin,perkins	0 id mất
+#1768	ban-chuan:muc-moi		2806C-E18TTAG6 (engine-2806CE18TTAG6-32714f27.json)	coolant_capacity			110 (29) [perkins]	110 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2806C-E18TTAG6 (engine-2806CE18TTAG6-32714f27.json)	oil_capacity			68 (18) [perkins]	68 L [2 id, hãng] ← mpmc-powertech,perkins	0 id mất
+#1768	ban-chuan:muc-moi		2806C-E18TTAG7 (engine-2806CE18TTAG7-1c8a41fc.json)	coolant_capacity			110 (29) [perkins]	110 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2806C-E18TTAG7 (engine-2806CE18TTAG7-1c8a41fc.json)	oil_capacity			68 (18) [perkins]	68 L [2 id, hãng] ← mpmc-powertech,perkins	0 id mất
+#1768	ban-chuan:muc-moi		2806FA-E18TAG2 (engine-2806FAE18TAG2-a432789d.json)	coolant_capacity			11 (2.9) [perkins]	11 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		2806FA-E18TAG2 (engine-2806FAE18TAG2-a432789d.json)	oil_capacity			72 (18.9) [perkins]	72 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2806J-E18TAG1 (engine-2806JE18TAG1-8762ff68.json)	coolant_capacity			74 (19.5) [perkins]	74 L [2 id, hãng, ext] ← pauway-tianjin,perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		2806J-E18TAG1 (engine-2806JE18TAG1-8762ff68.json)	oil_capacity			74 (19.5) [perkins]	74 L [2 id, hãng] ← pauway-tianjin,perkins	0 id mất
+#1768	ban-chuan:muc-moi		4008-30TAG1 (engine-400830TAG1-5dbc695c.json)	coolant_capacity			140 (37) [perkins]	140 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		4008-30TAG1 (engine-400830TAG1-5dbc695c.json)	oil_capacity			153 (40.4) [perkins]	153 L [2 id, hãng] ← perkins,powerpack	0 id mất
+#1768	ban-chuan:muc-moi		4008-30TAG2 (engine-400830TAG2-73f5fbf5.json)	coolant_capacity			140 (37) [perkins]	140 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		4008-30TAG2 (engine-400830TAG2-73f5fbf5.json)	oil_capacity			153 (40.4) [perkins]	153 L [2 id, hãng] ← perkins,powerpack	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		4008-30TAG3 (engine-400830TAG3-4f3580cb.json)	coolant_capacity			140 (37) [perkins]	140 L [3 id, hãng, ext] ← fg-wilson,perkins,voltgent	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		4008-30TAG3 (engine-400830TAG3-4f3580cb.json)	oil_capacity			153 (40.4) [perkins]	153 L [10 id, hãng] ← agg-power,kaihua-genset,keypower,lees-power,mpmc-powertech,pauway-tianjin,perkins,powerpack,powerzoo,voltgent	0 id mất
+#1768	ban-chuan:muc-moi		4012-46TAG0A (engine-401246TAG0A-ebe23f7e.json)	coolant_capacity			223 (58.9) [perkins]	223 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		4012-46TAG0A (engine-401246TAG0A-ebe23f7e.json)	oil_capacity			157.5 (41.6) [perkins]	157.5 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		4012-46TAG1A (engine-401246TAG1A-1b62b1b7.json)	coolant_capacity			223 (58.9) [perkins]	223 L [2 id, hãng, ext] ← pauway-tianjin,perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		4012-46TAG1A (engine-401246TAG1A-1b62b1b7.json)	oil_capacity			157.5 (41.6) [perkins]	157.5 L [3 id, hãng] ← pauway-tianjin,perkins,powerpack	0 id mất
+#1768	ban-chuan:muc-moi		4012-46TAG2A (engine-401246TAG2A-48be6176.json)	coolant_capacity			223 (58.9) [perkins]	223 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		4012-46TAG2A (engine-401246TAG2A-48be6176.json)	oil_capacity			157.5 (41.6) [perkins]	157.5 L [2 id, hãng] ← perkins,powerpack	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		4012-46TAG3A (engine-401246TAG3A-50b37650.json)	coolant_capacity			233 (61.6) [perkins]	233 L [3 id, hãng, ext] ← agg-power,pauway-tianjin,perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		4012-46TAG3A (engine-401246TAG3A-50b37650.json)	oil_capacity			157.5 (41.6) [perkins]	157.5 L [3 id, hãng] ← pauway-tianjin,perkins,powerpack	0 id mất
+#1768	ban-chuan:muc-moi		4012-46TWG2A (engine-401246TWG2A-196de46a.json)	coolant_capacity			173 (45.7) [perkins]	173 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		4012-46TWG2A (engine-401246TWG2A-196de46a.json)	oil_capacity			157.5 (41.6) [perkins]	157.5 L [2 id, hãng] ← perkins,powerpack	0 id mất
+#1768	ban-chuan:muc-moi		4012-46TWG3A (engine-401246TWG3A-b5ce6dd0.json)	coolant_capacity			173 (45.7) [perkins]	173 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		4012-46TWG3A (engine-401246TWG3A-b5ce6dd0.json)	oil_capacity			157.5 (41.6) [perkins]	157.5 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		4012-46TWG4A (engine-401246TWG4A-a789c244.json)	coolant_capacity			173 (45.7) [perkins]	173 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		4012-46TWG4A (engine-401246TWG4A-a789c244.json)	oil_capacity			157.5 (41.6) [perkins]	157.5 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		4016-61TRG1 (engine-401661TRG1-50a5a736.json)	coolant_capacity			270 (71) [perkins]	270 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		4016-61TRG1 (engine-401661TRG1-50a5a736.json)	oil_capacity			237 (63) [perkins]	237 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		4016-61TRG2 (engine-401661TRG2-961df7df.json)	coolant_capacity			270 (71) [perkins]	270 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		4016-61TRG2 (engine-401661TRG2-961df7df.json)	oil_capacity			237 (63) [perkins]	237 L [3 id, hãng] ← jlmech-wuhan,perkins,rise-power	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		4016-61TRG3 (engine-401661TRG3-15c56832.json)	coolant_capacity			270 (71) [perkins]	270 L [2 id, hãng, ext] ← perkins,victory-generator	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		4016-61TRG3 (engine-401661TRG3-15c56832.json)	oil_capacity			237 (63) [perkins]	237 L [3 id, hãng] ← jlmech-wuhan,perkins,rise-power	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		4016TAG1A (engine-4016TAG1A-e0553caf.json)	coolant_capacity			316 (85) [perkins]	316 L [5 id, hãng, ext] ← keypower,perkins,sanq-power,victory-generator,voltgent	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		4016TAG1A (engine-4016TAG1A-e0553caf.json)	oil_capacity			237 (63) [perkins]	237 L [2 id, hãng] ← perkins,rise-power	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		4016TAG2A (engine-4016TAG2A-95d9411a.json)	coolant_capacity			316 (85) [perkins]	316 L [7 id, hãng, ext] ← keypower,perkins,powerzoo,sanq-power,victory-generator,voltgent,westinpower	0 id mất
+#1768	ban-chuan:gop-vao-muc-co-san		4016TAG2A (engine-4016TAG2A-95d9411a.json)	oil_capacity			237 (63) [perkins]	237 L [3 id, hãng] ← genlitec,perkins,rise-power	0 id mất
+#1768	ban-chuan:muc-moi		404J-E22TAG (engine-404JE22TAG-185f3aaa.json)	coolant_capacity			8.2 (2.2) [perkins]	8.2 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5006AC-E23TAG1 (engine-5006ACE23TAG1-e45be7e7.json)	oil_capacity			113.4 (30) [perkins]	113.4 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5006AC-E23TAG2 (engine-5006ACE23TAG2-092d3473.json)	oil_capacity			113.4 (30) [perkins]	113.4 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5006A-E23TAG1 (engine-5006AE23TAG1-e59a2963.json)	oil_capacity			113.4 (30) [perkins]	113.4 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5006A-E23TAG2 (engine-5006AE23TAG2-a8c0940b.json)	oil_capacity			113.4 (30) [perkins]	113.4 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5008AC-E30TAG1 (engine-5008ACE30TAG1-74898a49.json)	oil_capacity			153 (40) [perkins]	153 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5008AC-E30TAG2 (engine-5008ACE30TAG2-4b98d5fb.json)	oil_capacity			153 (40) [perkins]	153 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5008AC-E30TAG3 (engine-5008ACE30TAG3-59bf392a.json)	oil_capacity			153 (40) [perkins]	153 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5008A-E30TAG1 (engine-5008AE30TAG1-7ea68663.json)	oil_capacity			153 (40) [perkins]	153 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5008A-E30TAG2 (engine-5008AE30TAG2-228aae0c.json)	oil_capacity			153 (40) [perkins]	153 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5008A-E30TAG3 (engine-5008AE30TAG3-647a0099.json)	oil_capacity			153 (40) [perkins]	153 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5008C-E30TAG4 (engine-5008CE30TAG4-96f93139.json)	coolant_capacity			140 (37) [perkins]	140 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5008C-E30TAG4 (engine-5008CE30TAG4-96f93139.json)	oil_capacity			153 (40.4) [perkins]	153 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5008C-E30TAG5 (engine-5008CE30TAG5-55e2cddd.json)	coolant_capacity			140 (37) [perkins]	140 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5008C-E30TAG5 (engine-5008CE30TAG5-55e2cddd.json)	oil_capacity			153 (40.4) [perkins]	153 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5012AC-E46TAG1 (engine-5012ACE46TAG1-0e2ffdf7.json)	coolant_capacity			233 (61.55) [perkins]	233 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5012AC-E46TAG1 (engine-5012ACE46TAG1-0e2ffdf7.json)	oil_capacity			157.5 (41.60) [perkins]	157.5 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5012AC-E46TAG2 (engine-5012ACE46TAG2-d134dad3.json)	coolant_capacity			233 (61.55) [perkins]	233 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5012AC-E46TAG2 (engine-5012ACE46TAG2-d134dad3.json)	oil_capacity			157.5 (41.60) [perkins]	157.5 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5012AC-E46TAG3 (engine-5012ACE46TAG3-fb5d6f4b.json)	coolant_capacity			233 (61.55) [perkins]	233 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5012AC-E46TAG3 (engine-5012ACE46TAG3-fb5d6f4b.json)	oil_capacity			157.5 (41.60) [perkins]	157.5 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5012AC-E46TAG4 (engine-5012ACE46TAG4-29d70935.json)	coolant_capacity			233 (61.55) [perkins]	233 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5012AC-E46TAG4 (engine-5012ACE46TAG4-29d70935.json)	oil_capacity			157.5 (41.60) [perkins]	157.5 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5012A-E46TAG1 (engine-5012AE46TAG1-b35f3427.json)	coolant_capacity			233 (61.55) [perkins]	233 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5012A-E46TAG1 (engine-5012AE46TAG1-b35f3427.json)	oil_capacity			157.5 (41.60) [perkins]	157.5 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5012A-E46TAG2 (engine-5012AE46TAG2-e4fc0936.json)	coolant_capacity			233 (61.55) [perkins]	233 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5012A-E46TAG2 (engine-5012AE46TAG2-e4fc0936.json)	oil_capacity			157.5 (41.60) [perkins]	157.5 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5012A-E46TAG3 (engine-5012AE46TAG3-eaf7b088.json)	coolant_capacity			233 (61.55) [perkins]	233 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5012A-E46TAG3 (engine-5012AE46TAG3-eaf7b088.json)	oil_capacity			157.5 (41.60) [perkins]	157.5 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5012A-E46TAG4 (engine-5012AE46TAG4-446abfc4.json)	coolant_capacity			233 (61.55) [perkins]	233 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		5012A-E46TAG4 (engine-5012AE46TAG4-446abfc4.json)	oil_capacity			157.5 (41.60) [perkins]	157.5 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		904J-E36TAG1 (engine-904JE36TAG1-d170cebe.json)	coolant_capacity			15.7 (4.1) [perkins]	15.7 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		904J-E36TAG1 (engine-904JE36TAG1-d170cebe.json)	oil_capacity			10.7 (2.8) [perkins]	10.7 L [1 id, hãng] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		904J-E36TAG3 (engine-904JE36TAG3-43fd98d4.json)	coolant_capacity			15.7 (4.1) [perkins]	15.7 L [1 id, hãng, ext] ← perkins	0 id mất
+#1768	ban-chuan:muc-moi		904J-E36TAG3 (engine-904JE36TAG3-43fd98d4.json)	oil_capacity			10.7 (2.8) [perkins]	10.7 L [1 id, hãng] ← perkins	0 id mất
+#1768	man-dong-co	engine-1103A33G-63436749.json	1103A-33G	coolant			10,2 L {số của hãng perkins} | 10.2 (2.7) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	10,2 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1103A33G-63436749.json	1103A-33G	oil			7,9 L {số của hãng perkins} | 8.3 (2.2) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	8,3 L {số của hãng perkins} | 7,9 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1103A33TG1-f23adfa2.json	1103A-33TG1	coolant			10,2 L {số của hãng perkins} | 10.2 (2.7) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	10,2 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1103A33TG1-f23adfa2.json	1103A-33TG1	oil			7,9 L {số của hãng perkins} | 8.3 (2.2) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	8,3 L {số của hãng perkins} | 7,9 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1103A33TG2-d39e4175.json	1103A-33TG2	coolant			10,2 L {số của hãng perkins} | 10.2 (2.7) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	10,2 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1103A33TG2-d39e4175.json	1103A-33TG2	oil			7,9 L {số của hãng perkins} | 8.3 (2.2) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	8,3 L {số của hãng perkins} | 7,9 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104C44G1-097ca88c.json	1104C-44G1	coolant			12.8 (3.4) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	12,8 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104C44G1-097ca88c.json	1104C-44G1	oil			7 (2) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	7 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104C44G2-5c55737b.json	1104C-44G2	coolant			12.8 (3.4) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	12,8 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104C44G2-5c55737b.json	1104C-44G2	oil			7 (2) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	7 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104C44TAG1-bb462424.json	1104C-44TAG1	coolant			12.6 (3.3) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	12,6 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104C44TAG1-bb462424.json	1104C-44TAG1	oil			8.0 (2.1) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	8 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104C44TAG2-e5b95d60.json	1104C-44TAG2	coolant			12,6 L {số của hãng perkins} | 12.6 (3.3) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	12,6 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104C44TAG2-e5b95d60.json	1104C-44TAG2	oil			8 L {số của hãng perkins} | 8.0 (2.1) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	8 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104C44TG1-7b30a35c.json	1104C-44TG1	coolant			12.6 (3.3) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	12,6 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104C44TG1-7b30a35c.json	1104C-44TG1	oil			8.0 (2.1) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	8 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104C44TG2-48df84c4.json	1104C-44TG2	coolant			12.6 (3.3) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	12,6 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104C44TG2-48df84c4.json	1104C-44TG2	oil			8.0 (2.1) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	8 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104C44TG3-bd697510.json	1104C-44TG3	coolant			12.6 (3.3) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	12,6 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104C44TG3-bd697510.json	1104C-44TG3	oil			8.0 (2.1) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	8 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104DE44TAG1-4d94bfd4.json	1104D-E44TAG1	coolant			17 (4.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	17 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104DE44TAG1-4d94bfd4.json	1104D-E44TAG1	oil			8.4 (2.2) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	8,4 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104DE44TAG2-564fb4f7.json	1104D-E44TAG2	coolant			17 (4.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	17 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104DE44TAG2-564fb4f7.json	1104D-E44TAG2	oil			8.4 (2.2) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	8,4 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104DE44TG1-0c27db7c.json	1104D-E44TG1	coolant			16.5 (4.3) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	16,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1104DE44TG1-0c27db7c.json	1104D-E44TG1	oil			8.4 (2.2) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	8,4 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1106A70TAG2-9c388238.json	1106A-70TAG2	coolant			21 (5.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	21 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1106A70TAG2-9c388238.json	1106A-70TAG2	oil			18 (4.7) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	18 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1106A70TAG3-0ea742b8.json	1106A-70TAG3	coolant			21 (5.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	21 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1106A70TAG3-0ea742b8.json	1106A-70TAG3	oil			18 (4.7) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	18 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1106A70TAG4-1805df8d.json	1106A-70TAG4	coolant			21 (5.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	21 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1106A70TAG4-1805df8d.json	1106A-70TAG4	oil			18 (4.7) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	18 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1106A70TG1-a8daaae1.json	1106A-70TG1	coolant			21 (5.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	21 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1106A70TG1-a8daaae1.json	1106A-70TG1	oil			18 (4.7) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	18 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1106DE70TAG2-bf07b8b2.json	1106D-E70TAG2	coolant			21 (5.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	21 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1106DE70TAG2-bf07b8b2.json	1106D-E70TAG2	oil			16.5 (4.4) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	16,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1106DE70TAG3-4d71456b.json	1106D-E70TAG3	coolant			21 (5.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	21 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1106DE70TAG3-4d71456b.json	1106D-E70TAG3	oil			16.5 (4.4) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	16,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1106DE70TAG4-58a786a8.json	1106D-E70TAG4	coolant			21 (5.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	21 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1106DE70TAG4-58a786a8.json	1106D-E70TAG4	oil			16.5 (4.4) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	16,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1106DE70TAG5-f110cb46.json	1106D-E70TAG5	coolant			21 (5.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	21 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1106DE70TAG5-f110cb46.json	1106D-E70TAG5	oil			16.5 (4.4) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	16,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1204JE44TTAG2-ae9a0b64.json	1204J-E44TTAG2	coolant			19.5 (5.15) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	19,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1206JE70TTAG3-f380b686.json	1206J-E70TTAG3	coolant			32.3 (8.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	32,3 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1206JE70TTAG4-db4c9d67.json	1206J-E70TTAG4	coolant			32.3 (8.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	32,3 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1506AE88TAG1-a33ca632.json	1506A-E88TAG1	coolant			30 (7.9) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	30 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1506AE88TAG1-a33ca632.json	1506A-E88TAG1	oil			41 (9) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	41 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1506AE88TAG2-00589a8d.json	1506A-E88TAG2	coolant			30 (7.9) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	30 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1506AE88TAG2-00589a8d.json	1506A-E88TAG2	oil			41 (9) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	41 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1506AE88TAG3-4f169207.json	1506A-E88TAG3	coolant			30 (7.9) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	30 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1506AE88TAG3-4f169207.json	1506A-E88TAG3	oil			41 (9) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	41 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1506AE88TAG4-f87b42bd.json	1506A-E88TAG4	coolant			30 (7.9) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	30 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1506AE88TAG4-f87b42bd.json	1506A-E88TAG4	oil			41 (9) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	41 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1506AE88TAG5-71780ca2.json	1506A-E88TAG5	coolant			30 (7.9) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	30 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1506AE88TAG5-71780ca2.json	1506A-E88TAG5	oil			41 (9) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	41 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1706AE93TAG1-986ded05.json	1706A-E93TAG1	coolant			33 (8.7) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	33 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1706AE93TAG2-fa179885.json	1706A-E93TAG2	coolant			33 (8.7) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	33 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1706DE93TAG1-f54be7b6.json	1706D-E93TAG1	coolant			36 (9.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	36 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1706DE93TAG2-7e7252d1.json	1706D-E93TAG2	coolant			36 (9.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	36 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1706JE93TAG1-c57f4811.json	1706J-E93TAG1	coolant			38 (10.0) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	38 L {số của hãng perkins}	
+#1768	man-dong-co	engine-1706JE93TAG2-106eeb3f.json	1706J-E93TAG2	coolant			38 (10.0) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	38 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2206AE13TAG2-7685702c.json	2206A-E13TAG2	coolant			51 (13.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	51 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2206AE13TAG2-7685702c.json	2206A-E13TAG2	oil			40 (10.6) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	40 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2206AE13TAG3-474c8ab7.json	2206A-E13TAG3	coolant			51 (13.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	51 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2206AE13TAG3-474c8ab7.json	2206A-E13TAG3	oil			40 (10.6) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	40 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2206AE13TAG5-095ca860.json	2206A-E13TAG5	coolant			51,4 L {số của hãng perkins} | 51 (13.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	51,4 L {số của hãng perkins} | 51 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2206AE13TAG5-095ca860.json	2206A-E13TAG5	oil			40 L {số của hãng perkins} | 40 (10.6) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	40 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2206AE13TAG6-3f271eee.json	2206A-E13TAG6	coolant			51,4 L {số của hãng perkins} | 51 (13.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	51,4 L {số của hãng perkins} | 51 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2206AE13TAG6-3f271eee.json	2206A-E13TAG6	oil			40 L {số của hãng perkins} | 40 (10.6) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	40 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2206CE13TAG2-a0234fc1.json	2206C-E13TAG2	coolant			51 (13.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	51 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2206CE13TAG2-a0234fc1.json	2206C-E13TAG2	oil			40 (10.6) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	40 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2206CE13TAG3-607de829.json	2206C-E13TAG3	coolant			51 (13.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	51 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2206CE13TAG3-607de829.json	2206C-E13TAG3	oil			40 (10.6) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	40 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2206DE13TAG2-357589c9.json	2206D-E13TAG2	coolant			51 (13.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	51 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2206DE13TAG2-357589c9.json	2206D-E13TAG2	oil			40 (10.6) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	40 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2206DE13TAG3-d3221798.json	2206D-E13TAG3	coolant			51 (13.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	51 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2206DE13TAG3-d3221798.json	2206D-E13TAG3	oil			40 (10.6) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	40 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2406JE13TAG3-e7e62537.json	2406J-E13TAG3	coolant			63 (16.6) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	63 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2806AE18TAG1A-e974045a.json	2806A-E18TAG1A	coolant			61 L {số của hãng perkins} | 61 (16.1) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	61 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2806AE18TAG2-2bb625e3.json	2806A-E18TAG2	coolant			61 L {số của hãng perkins} | 61 (16.1) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	61 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2806AE18TAG3-c65cbd3e.json	2806A-E18TAG3	coolant			61 (16.1) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	61 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2806AE18TTAG4-e6114e54.json	2806A-E18TTAG4	coolant			110 (29) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	110 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2806AE18TTAG5-91a85f83.json	2806A-E18TTAG5	coolant			110 (29) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	110 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2806AE18TTAG6-769a5b4e.json	2806A-E18TTAG6	coolant			110 (29) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	110 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2806AE18TTAG7-cdec40f7.json	2806A-E18TTAG7	coolant			110 (29) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	110 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2806CE18TAG1A-a2ac1d7b.json	2806C-E18TAG1A	coolant			61 (16.1) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	61 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2806CE18TAG1A-a2ac1d7b.json	2806C-E18TAG1A	oil			62 (16.4) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	62 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2806CE18TAG3-0bfc8ac7.json	2806C-E18TAG3	coolant			61 (16.1) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	61 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2806CE18TAG3-0bfc8ac7.json	2806C-E18TAG3	oil			62 (16.4) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	62 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2806CE18TTAG6-32714f27.json	2806C-E18TTAG6	coolant			110 (29) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	110 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2806CE18TTAG6-32714f27.json	2806C-E18TTAG6	oil			68 (18) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	68 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2806CE18TTAG7-1c8a41fc.json	2806C-E18TTAG7	coolant			110 (29) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	110 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2806CE18TTAG7-1c8a41fc.json	2806C-E18TTAG7	oil			68 (18) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	68 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2806FAE18TAG2-a432789d.json	2806FA-E18TAG2	coolant			11 (2.9) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	11 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2806FAE18TAG2-a432789d.json	2806FA-E18TAG2	oil			72 (18.9) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	72 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2806JE18TAG1-8762ff68.json	2806J-E18TAG1	coolant			74 (19.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	74 L {số của hãng perkins}	
+#1768	man-dong-co	engine-2806JE18TAG1-8762ff68.json	2806J-E18TAG1	oil			74 (19.5) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	74 L {số của hãng perkins}	
+#1768	man-dong-co	engine-400830TAG1-5dbc695c.json	4008-30TAG1	coolant			140 (37) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	140 L {số của hãng perkins}	
+#1768	man-dong-co	engine-400830TAG1-5dbc695c.json	4008-30TAG1	oil			153 (40.4) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	153 L {số của hãng perkins}	
+#1768	man-dong-co	engine-400830TAG2-73f5fbf5.json	4008-30TAG2	coolant			140 (37) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	140 L {số của hãng perkins}	
+#1768	man-dong-co	engine-400830TAG2-73f5fbf5.json	4008-30TAG2	oil			153 (40.4) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	153 L {số của hãng perkins}	
+#1768	man-dong-co	engine-400830TAG3-4f3580cb.json	4008-30TAG3	coolant			140 (37) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	140 L {số của hãng perkins}	
+#1768	man-dong-co	engine-400830TAG3-4f3580cb.json	4008-30TAG3	oil			153 (40.4) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	153 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401246TAG0A-ebe23f7e.json	4012-46TAG0A	coolant			223 (58.9) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	223 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401246TAG0A-ebe23f7e.json	4012-46TAG0A	oil			157.5 (41.6) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	157,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401246TAG1A-1b62b1b7.json	4012-46TAG1A	coolant			223 (58.9) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	223 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401246TAG1A-1b62b1b7.json	4012-46TAG1A	oil			157.5 (41.6) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	157,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401246TAG2A-48be6176.json	4012-46TAG2A	coolant			223 (58.9) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	223 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401246TAG2A-48be6176.json	4012-46TAG2A	oil			157.5 (41.6) {số của hãng perkins; chữ nguồn, chưa đọc ra số} | 177,6 L {số của hãng perkins}	157,5 L {số của hãng perkins} | 177,6 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401246TAG3A-50b37650.json	4012-46TAG3A	coolant			233 (61.6) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	233 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401246TAG3A-50b37650.json	4012-46TAG3A	oil			157.5 (41.6) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	157,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401246TWG2A-196de46a.json	4012-46TWG2A	coolant			173 (45.7) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	173 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401246TWG2A-196de46a.json	4012-46TWG2A	oil			157.5 (41.6) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	157,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401246TWG3A-b5ce6dd0.json	4012-46TWG3A	coolant			173 (45.7) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	173 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401246TWG3A-b5ce6dd0.json	4012-46TWG3A	oil			157.5 (41.6) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	157,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401246TWG4A-a789c244.json	4012-46TWG4A	coolant			173 (45.7) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	173 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401246TWG4A-a789c244.json	4012-46TWG4A	oil			157.5 (41.6) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	157,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401661TRG1-50a5a736.json	4016-61TRG1	coolant			270 (71) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	270 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401661TRG1-50a5a736.json	4016-61TRG1	oil			237 (63) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	237 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401661TRG2-961df7df.json	4016-61TRG2	coolant			270 (71) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	270 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401661TRG2-961df7df.json	4016-61TRG2	oil			237 (63) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	237 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401661TRG3-15c56832.json	4016-61TRG3	coolant			270 (71) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	270 L {số của hãng perkins}	
+#1768	man-dong-co	engine-401661TRG3-15c56832.json	4016-61TRG3	oil			237 (63) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	237 L {số của hãng perkins}	
+#1768	man-dong-co	engine-4016TAG1A-e0553caf.json	4016TAG1A	coolant			316 (85) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	316 L {số của hãng perkins}	
+#1768	man-dong-co	engine-4016TAG1A-e0553caf.json	4016TAG1A	oil			237 (63) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	237 L {số của hãng perkins}	
+#1768	man-dong-co	engine-4016TAG2A-95d9411a.json	4016TAG2A	coolant			316 (85) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	316 L {số của hãng perkins}	
+#1768	man-dong-co	engine-4016TAG2A-95d9411a.json	4016TAG2A	oil			237 (63) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	237 L {số của hãng perkins}	
+#1768	man-dong-co	engine-404JE22TAG-185f3aaa.json	404J-E22TAG	coolant			8.2 (2.2) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	8,2 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5006ACE23TAG1-e45be7e7.json	5006AC-E23TAG1	oil			113.4 (30) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	113,4 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5006ACE23TAG2-092d3473.json	5006AC-E23TAG2	oil			113.4 (30) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	113,4 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5006AE23TAG1-e59a2963.json	5006A-E23TAG1	oil			113.4 (30) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	113,4 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5006AE23TAG2-a8c0940b.json	5006A-E23TAG2	oil			113.4 (30) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	113,4 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5008ACE30TAG1-74898a49.json	5008AC-E30TAG1	oil			153 (40) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	153 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5008ACE30TAG2-4b98d5fb.json	5008AC-E30TAG2	oil			153 (40) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	153 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5008ACE30TAG3-59bf392a.json	5008AC-E30TAG3	oil			153 (40) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	153 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5008AE30TAG1-7ea68663.json	5008A-E30TAG1	oil			153 (40) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	153 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5008AE30TAG2-228aae0c.json	5008A-E30TAG2	oil			153 (40) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	153 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5008AE30TAG3-647a0099.json	5008A-E30TAG3	oil			153 (40) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	153 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5008CE30TAG4-96f93139.json	5008C-E30TAG4	coolant			140 (37) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	140 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5008CE30TAG4-96f93139.json	5008C-E30TAG4	oil			153 (40.4) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	153 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5008CE30TAG5-55e2cddd.json	5008C-E30TAG5	coolant			140 (37) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	140 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5008CE30TAG5-55e2cddd.json	5008C-E30TAG5	oil			153 (40.4) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	153 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5012ACE46TAG1-0e2ffdf7.json	5012AC-E46TAG1	coolant			233 (61.55) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	233 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5012ACE46TAG1-0e2ffdf7.json	5012AC-E46TAG1	oil			157.5 (41.60) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	157,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5012ACE46TAG2-d134dad3.json	5012AC-E46TAG2	coolant			233 (61.55) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	233 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5012ACE46TAG2-d134dad3.json	5012AC-E46TAG2	oil			157.5 (41.60) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	157,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5012ACE46TAG3-fb5d6f4b.json	5012AC-E46TAG3	coolant			233 (61.55) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	233 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5012ACE46TAG3-fb5d6f4b.json	5012AC-E46TAG3	oil			157.5 (41.60) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	157,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5012ACE46TAG4-29d70935.json	5012AC-E46TAG4	coolant			233 (61.55) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	233 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5012ACE46TAG4-29d70935.json	5012AC-E46TAG4	oil			157.5 (41.60) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	157,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5012AE46TAG1-b35f3427.json	5012A-E46TAG1	coolant			233 (61.55) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	233 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5012AE46TAG1-b35f3427.json	5012A-E46TAG1	oil			157.5 (41.60) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	157,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5012AE46TAG2-e4fc0936.json	5012A-E46TAG2	coolant			233 (61.55) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	233 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5012AE46TAG2-e4fc0936.json	5012A-E46TAG2	oil			157.5 (41.60) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	157,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5012AE46TAG3-eaf7b088.json	5012A-E46TAG3	coolant			233 (61.55) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	233 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5012AE46TAG3-eaf7b088.json	5012A-E46TAG3	oil			157.5 (41.60) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	157,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5012AE46TAG4-446abfc4.json	5012A-E46TAG4	coolant			233 (61.55) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	233 L {số của hãng perkins}	
+#1768	man-dong-co	engine-5012AE46TAG4-446abfc4.json	5012A-E46TAG4	oil			157.5 (41.60) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	157,5 L {số của hãng perkins}	
+#1768	man-dong-co	engine-904JE36TAG1-d170cebe.json	904J-E36TAG1	coolant			15.7 (4.1) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	15,7 L {số của hãng perkins}	
+#1768	man-dong-co	engine-904JE36TAG1-d170cebe.json	904J-E36TAG1	oil			10.7 (2.8) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	10,7 L {số của hãng perkins}	
+#1768	man-dong-co	engine-904JE36TAG3-43fd98d4.json	904J-E36TAG3	coolant			15.7 (4.1) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	15,7 L {số của hãng perkins}	
+#1768	man-dong-co	engine-904JE36TAG3-43fd98d4.json	904J-E36TAG3	oil			10.7 (2.8) {số của hãng perkins; chữ nguồn, chưa đọc ra số}	10,7 L {số của hãng perkins}	
+#1768	otherOf	1103A33G		oil_capacity			8.3 L [16] ; 7.9 L [4] ; 8.3 [2] ; "8.3 (2.2)" [1] ; 10.6 L [1] ; 6.2 L [1] ; 7 [1] ; 7.9 [1] ; 79 L [1] ; 8 [1]	8.3 L [17] ; 7.9 L [4] ; 8.3 [2] ; 10.6 L [1] ; 6.2 L [1] ; 7 [1] ; 7.9 [1] ; 79 L [1] ; 8 [1]	bước chấm, không vào điểm
+#1768	otherOf	1103A33TG1		oil_capacity			8.3 L [18] ; 7.9 L [5] ; 7.9 [3] ; "8.3 (2.2)" [1] ; 6.2 L [1] ; 7 [1] ; 8 [1] ; 8.3 [1]	8.3 L [19] ; 7.9 L [5] ; 7.9 [3] ; 6.2 L [1] ; 7 [1] ; 8 [1] ; 8.3 [1]	bước chấm, không vào điểm
+#1768	otherOf	1103A33TG2		oil_capacity			8.3 L [18] ; 7.9 L [3] ; 8.3 [2] ; "8.3 (2.2)" [1] ; 4.4 L [1] ; 6.2 L [1] ; 7 [1] ; 7.9 [1] ; 79 L [1] ; 8 L [1] ; 8 [1]	8.3 L [19] ; 7.9 L [3] ; 8.3 [2] ; 4.4 L [1] ; 6.2 L [1] ; 7 [1] ; 7.9 [1] ; 79 L [1] ; 8 L [1] ; 8 [1]	bước chấm, không vào điểm
+#1768	otherOf	1104C44G1		oil_capacity			"7 (2)" [1]	7 L [1]	bước chấm, không vào điểm
+#1768	otherOf	1104C44G2		oil_capacity			"7 (2)" [1]	7 L [1]	bước chấm, không vào điểm
+#1768	otherOf	1104C44TAG1		oil_capacity			8 L [2] ; "8.0 (2.1)" [1] ; 5.5 L [1]	8 L [3] ; 5.5 L [1]	bước chấm, không vào điểm
+#1768	otherOf	1104C44TAG2		oil_capacity			8 L [21] ; 8 [2] ; "8.0 (2.1)" [1] ; 13 L [1] ; 16.4 L [1] ; 5.5 L [1] ; 6.2 [1] ; 8.1 [1] ; 8.3 [1]	8 L [22] ; 8 [2] ; 13 L [1] ; 16.4 L [1] ; 5.5 L [1] ; 6.2 [1] ; 8.1 [1] ; 8.3 [1]	bước chấm, không vào điểm
+#1768	otherOf	1104C44TG1		oil_capacity			"8.0 (2.1)" [1]	8 L [1]	bước chấm, không vào điểm
+#1768	otherOf	1104C44TG2		oil_capacity			"8.0 (2.1)" [1]	8 L [1]	bước chấm, không vào điểm
+#1768	otherOf	1104C44TG3		oil_capacity			"8.0 (2.1)" [1]	8 L [1]	bước chấm, không vào điểm
+#1768	otherOf	1104DE44TAG1		oil_capacity			8.4 L [3] ; "8.4 (2.2)" [1] ; 8 L [1] ; 8 [1]	8.4 L [4] ; 8 L [1] ; 8 [1]	bước chấm, không vào điểm
+#1768	otherOf	1104DE44TAG2		oil_capacity			8 L [3] ; 8.4 L [3] ; "8.4 (2.2)" [1] ; 8 [1]	8.4 L [4] ; 8 L [3] ; 8 [1]	bước chấm, không vào điểm
+#1768	otherOf	1104DE44TG1		oil_capacity			8.4 L [2] ; "8.4 (2.2)" [1]	8.4 L [3]	bước chấm, không vào điểm
+#1768	otherOf	1106A70TAG2		oil_capacity			16.5 L [13] ; 18 L [9] ; 16.6 L [3] ; 16 L [2] ; "18 (4.7)" [1] ; 12.5 L [1] ; 13 [1] ; 14.5 [1] ; 16.1 L [1] ; 16.4 L [1] ; 16.5 [1] ; 17 [1] ; 19 L [1]	16.5 L [13] ; 18 L [10] ; 16.6 L [3] ; 16 L [2] ; 12.5 L [1] ; 13 [1] ; 14.5 [1] ; 16.1 L [1] ; 16.4 L [1] ; 16.5 [1] ; 17 [1] ; 19 L [1]	bước chấm, không vào điểm
+#1768	otherOf	1106A70TAG3		oil_capacity			16.5 L [9] ; 18 L [8] ; 16 L [2] ; 16.6 L [2] ; 19 L [2] ; "18 (4.7)" [1] ; 12.5 L [1] ; 14 [1] ; 14.5 [1] ; 16.1 L [1] ; 16.5 [1] ; 17 [1]	16.5 L [9] ; 18 L [9] ; 16 L [2] ; 16.6 L [2] ; 19 L [2] ; 12.5 L [1] ; 14 [1] ; 14.5 [1] ; 16.1 L [1] ; 16.5 [1] ; 17 [1]	bước chấm, không vào điểm
+#1768	otherOf	1106A70TAG4		oil_capacity			16.5 L [11] ; 18 L [7] ; 16 L [2] ; 16.6 L [2] ; "18 (4.7)" [1] ; 12.5 L [1] ; 14 [1] ; 14.5 [1] ; 16.5 [1] ; 17 [1] ; 23.8 L [1]	16.5 L [11] ; 18 L [8] ; 16 L [2] ; 16.6 L [2] ; 12.5 L [1] ; 14 [1] ; 14.5 [1] ; 16.5 [1] ; 17 [1] ; 23.8 L [1]	bước chấm, không vào điểm
+#1768	otherOf	1106A70TG1		oil_capacity			18 L [14] ; 16.5 L [5] ; 16 L [3] ; 16.6 L [3] ; "18 (4.7)" [1] ; 12.5 L [1] ; 14.5 [1] ; 16.5 [1] ; 19 L [1] ; 8 [1]	18 L [15] ; 16.5 L [5] ; 16 L [3] ; 16.6 L [3] ; 12.5 L [1] ; 14.5 [1] ; 16.5 [1] ; 19 L [1] ; 8 [1]	bước chấm, không vào điểm
+#1768	otherOf	1106DE70TAG2		oil_capacity			17.5 L [2] ; "16.5 (4.4)" [1] ; 16.5 L [1] ; 18 [1]	16.5 L [2] ; 17.5 L [2] ; 18 [1]	bước chấm, không vào điểm
+#1768	otherOf	1106DE70TAG3		oil_capacity			17.5 L [2] ; "16.5 (4.4)" [1] ; 16.5 L [1] ; 18 L [1] ; 18 [1]	16.5 L [2] ; 17.5 L [2] ; 18 L [1] ; 18 [1]	bước chấm, không vào điểm
+#1768	otherOf	1106DE70TAG4		oil_capacity			17.5 L [2] ; "16.5 (4.4)" [1] ; "±0.28%" [1] ; 16.5 L [1] ; 18 L [1] ; 18 [1]	16.5 L [2] ; 17.5 L [2] ; "±0.28%" [1] ; 18 L [1] ; 18 [1]	bước chấm, không vào điểm
+#1768	otherOf	1106DE70TAG5		oil_capacity			"16.5 (4.4)" [1] ; 17.5 L [1] ; 18 L [1]	16.5 L [1] ; 17.5 L [1] ; 18 L [1]	bước chấm, không vào điểm
+#1768	otherOf	1506AE88TAG1		oil_capacity			41 L [2] ; "41 (9)" [1] ; 39 L [1]	41 L [3] ; 39 L [1]	bước chấm, không vào điểm
+#1768	otherOf	1506AE88TAG2		oil_capacity			41 L [5] ; 39 L [2] ; "41 (9)" [1] ; 15 [1] ; 28.3 L [1] ; 41 [1]	41 L [6] ; 39 L [2] ; 15 [1] ; 28.3 L [1] ; 41 [1]	bước chấm, không vào điểm
+#1768	otherOf	1506AE88TAG3		oil_capacity			41 L [10] ; 39 L [2] ; "41 (9)" [1] ; 15 [1] ; 28.3 L [1] ; 39 [1] ; 41 [1]	41 L [11] ; 39 L [2] ; 15 [1] ; 28.3 L [1] ; 39 [1] ; 41 [1]	bước chấm, không vào điểm
+#1768	otherOf	1506AE88TAG4		oil_capacity			39 L [2] ; 41 L [2] ; "41 (9)" [1] ; 16 [1] ; 39 [1] ; 41 [1]	41 L [3] ; 39 L [2] ; 16 [1] ; 39 [1] ; 41 [1]	bước chấm, không vào điểm
+#1768	otherOf	1506AE88TAG5		oil_capacity			41 L [10] ; 26.4 L [2] ; "41 (9)" [1] ; 16 [1] ; 28.3 L [1] ; 32 L [1] ; 36 L [1] ; 39 L [1] ; 39 [1] ; 40 L [1] ; 41 [1]	41 L [11] ; 26.4 L [2] ; 16 [1] ; 28.3 L [1] ; 32 L [1] ; 36 L [1] ; 39 L [1] ; 39 [1] ; 40 L [1] ; 41 [1]	bước chấm, không vào điểm
+#1768	otherOf	2206AE13TAG2		oil_capacity			40 L [4] ; "40 (10.6)" [1] ; 40 [1]	40 L [5] ; 40 [1]	bước chấm, không vào điểm
+#1768	otherOf	2206AE13TAG3		oil_capacity			40 L [3] ; "40 (10.6)" [1] ; 40 [1]	40 L [4] ; 40 [1]	bước chấm, không vào điểm
+#1768	otherOf	2206AE13TAG5		oil_capacity			40 L [5] ; "40 (10.6)" [1] ; 41 L [1]	40 L [5] ; 41 L [1]	bước chấm, không vào điểm
+#1768	otherOf	2206AE13TAG6		oil_capacity			40 L [6] ; "40 (10.6)" [1] ; 41 L [1] ; 51.4 L [1]	40 L [6] ; 41 L [1] ; 51.4 L [1]	bước chấm, không vào điểm
+#1768	otherOf	2206CE13TAG2		oil_capacity			40 L [16] ; 40 [2] ; "40 (10.6)" [1] ; 32.5 L [1] ; 36 [1] ; 51 L [1] ; 51.4 L [1]	40 L [17] ; 40 [2] ; 32.5 L [1] ; 36 [1] ; 51 L [1] ; 51.4 L [1]	bước chấm, không vào điểm
+#1768	otherOf	2206CE13TAG3		oil_capacity			40 L [16] ; 40 [2] ; "40 (10.6)" [1] ; 30.3 L [1] ; 32.5 L [1] ; 36 [1] ; 51 L [1]	40 L [17] ; 40 [2] ; 30.3 L [1] ; 32.5 L [1] ; 36 [1] ; 51 L [1]	bước chấm, không vào điểm
+#1768	otherOf	2206DE13TAG2		oil_capacity			40 L [3] ; "40 (10.6)" [1]	40 L [4]	bước chấm, không vào điểm
+#1768	otherOf	2206DE13TAG3		oil_capacity			40 L [6] ; "40 (10.6)" [1]	40 L [7]	bước chấm, không vào điểm
+#1768	otherOf	2806CE18TAG1A		oil_capacity			62 L [16] ; "62 (16.4)" [1] ; 45 L [1] ; 48 [1] ; 61 L [1] ; 62 [1]	62 L [17] ; 45 L [1] ; 48 [1] ; 61 L [1] ; 62 [1]	bước chấm, không vào điểm
+#1768	otherOf	2806CE18TAG3		oil_capacity			62 L [4] ; "62 (16.4)" [1] ; 90 L [1]	62 L [5] ; 90 L [1]	bước chấm, không vào điểm
+#1768	otherOf	2806CE18TTAG6		oil_capacity			"68 (18)" [1] ; 68 L [1]	68 L [2]	bước chấm, không vào điểm
+#1768	otherOf	2806CE18TTAG7		oil_capacity			"68 (18)" [1] ; 68 L [1]	68 L [2]	bước chấm, không vào điểm
+#1768	otherOf	2806FAE18TAG2		oil_capacity			"72 (18.9)" [1]	72 L [1]	bước chấm, không vào điểm
+#1768	otherOf	2806JE18TAG1		oil_capacity			"74 (19.5)" [1] ; 74 L [1]	74 L [2]	bước chấm, không vào điểm
+#1768	otherOf	400830TAG1		oil_capacity			"153 (40.4)" [1] ; 153 L [1]	153 L [2]	bước chấm, không vào điểm
+#1768	otherOf	400830TAG2		oil_capacity			"153 (40.4)" [1] ; 153 L [1]	153 L [2]	bước chấm, không vào điểm
+#1768	otherOf	400830TAG3		oil_capacity			153 L [9] ; 153 [3] ; "153 (40.4)" [1] ; 127 L [1] ; 140 L [1] ; 166 L [1]	153 L [10] ; 153 [3] ; 127 L [1] ; 140 L [1] ; 166 L [1]	bước chấm, không vào điểm
+#1768	otherOf	401246TAG0A		oil_capacity			"157.5 (41.6)" [1]	157.5 L [1]	bước chấm, không vào điểm
+#1768	otherOf	401246TAG1A		oil_capacity			157.5 L [2] ; "157.5 (41.6)" [1]	157.5 L [3]	bước chấm, không vào điểm
+#1768	otherOf	401246TAG2A		oil_capacity			177 L [18] ; 159 L [5] ; 177 [2] ; "157.5 (41.6)" [1] ; 136 L [1] ; 140 [1] ; 157.5 L [1] ; 159 [1] ; 177.1 [1]	177 L [18] ; 159 L [5] ; 157.5 L [2] ; 177 [2] ; 136 L [1] ; 140 [1] ; 159 [1] ; 177.1 [1]	bước chấm, không vào điểm
+#1768	otherOf	401246TAG3A		oil_capacity			177 L [17] ; 159 L [4] ; 157.5 L [2] ; 177 [2] ; "157.5 (41.6)" [1] ; 115 L [1] ; 140 [1]	177 L [17] ; 159 L [4] ; 157.5 L [3] ; 177 [2] ; 115 L [1] ; 140 [1]	bước chấm, không vào điểm
+#1768	otherOf	401246TWG2A		oil_capacity			177 L [19] ; 159 L [4] ; 177 [2] ; 196 L [2] ; "157.5 (41.6)" [1] ; 136 L [1] ; 140 [1] ; 157.5 L [1] ; 159 [1] ; 177.1 [1] ; 177.6 L [1]	177 L [19] ; 159 L [4] ; 157.5 L [2] ; 177 [2] ; 196 L [2] ; 136 L [1] ; 140 [1] ; 159 [1] ; 177.1 [1] ; 177.6 L [1]	bước chấm, không vào điểm
+#1768	otherOf	401246TWG3A		oil_capacity			177 L [8] ; "157.5 (41.6)" [1] ; 159 L [1] ; 177 [1] ; 177.1 [1] ; 177.6 L [1]	177 L [8] ; 157.5 L [1] ; 159 L [1] ; 177 [1] ; 177.1 [1] ; 177.6 L [1]	bước chấm, không vào điểm
+#1768	otherOf	401246TWG4A		oil_capacity			"157.5 (41.6)" [1]	157.5 L [1]	bước chấm, không vào điểm
+#1768	otherOf	401661TRG1		oil_capacity			238 L [2] ; "237 (63)" [1] ; 157 L [1] ; 213 L [1] ; 237.2 [1]	238 L [2] ; 157 L [1] ; 213 L [1] ; 237 L [1] ; 237.2 [1]	bước chấm, không vào điểm
+#1768	otherOf	401661TRG2		oil_capacity			213 L [2] ; 237 L [2] ; 238 L [2] ; "237 (63)" [1] ; 157 L [1] ; 237.2 [1]	237 L [3] ; 213 L [2] ; 238 L [2] ; 157 L [1] ; 237.2 [1]	bước chấm, không vào điểm
+#1768	otherOf	401661TRG3		oil_capacity			213 L [14] ; 237.2 L [3] ; 237 L [2] ; 237.2 [2] ; 238 L [2] ; "237 (63)" [1] ; 157 L [1] ; 180 [1] ; 214 [1] ; 214 L [1] ; 237 [1]	213 L [14] ; 237 L [3] ; 237.2 L [3] ; 237.2 [2] ; 238 L [2] ; 157 L [1] ; 180 [1] ; 214 [1] ; 214 L [1] ; 237 [1]	bước chấm, không vào điểm
+#1768	otherOf	4016TAG1A		oil_capacity			214 L [8] ; 213 L [6] ; 237.2 L [2] ; "237 (63)" [1] ; 147 L [1] ; 180 [1] ; 237 L [1] ; 237 [1] ; 237.2 [1]	214 L [8] ; 213 L [6] ; 237 L [2] ; 237.2 L [2] ; 147 L [1] ; 180 [1] ; 237 [1] ; 237.2 [1]	bước chấm, không vào điểm
+#1768	otherOf	4016TAG2A		oil_capacity			214 L [9] ; 213 L [5] ; 237.2 L [3] ; 237 L [2] ; "237 (63)" [1] ; 147 L [1] ; 180 [1] ; 214 [1] ; 237 [1] ; 237.2 [1]	214 L [9] ; 213 L [5] ; 237 L [3] ; 237.2 L [3] ; 147 L [1] ; 180 [1] ; 214 [1] ; 237 [1] ; 237.2 [1]	bước chấm, không vào điểm
+#1768	otherOf	5006ACE23TAG1		oil_capacity			"113.4 (30)" [1]	113.4 L [1]	bước chấm, không vào điểm
+#1768	otherOf	5006ACE23TAG2		oil_capacity			"113.4 (30)" [1]	113.4 L [1]	bước chấm, không vào điểm
+#1768	otherOf	5006AE23TAG1		oil_capacity			"113.4 (30)" [1]	113.4 L [1]	bước chấm, không vào điểm
+#1768	otherOf	5006AE23TAG2		oil_capacity			"113.4 (30)" [1]	113.4 L [1]	bước chấm, không vào điểm
+#1768	otherOf	5008ACE30TAG1		oil_capacity			"153 (40)" [1]	153 L [1]	bước chấm, không vào điểm
+#1768	otherOf	5008ACE30TAG2		oil_capacity			"153 (40)" [1]	153 L [1]	bước chấm, không vào điểm
+#1768	otherOf	5008ACE30TAG3		oil_capacity			"153 (40)" [1]	153 L [1]	bước chấm, không vào điểm
+#1768	otherOf	5008AE30TAG1		oil_capacity			"153 (40)" [1]	153 L [1]	bước chấm, không vào điểm
+#1768	otherOf	5008AE30TAG2		oil_capacity			"153 (40)" [1]	153 L [1]	bước chấm, không vào điểm
+#1768	otherOf	5008AE30TAG3		oil_capacity			"153 (40)" [1]	153 L [1]	bước chấm, không vào điểm
+#1768	otherOf	5008CE30TAG4		oil_capacity			"153 (40.4)" [1]	153 L [1]	bước chấm, không vào điểm
+#1768	otherOf	5008CE30TAG5		oil_capacity			"153 (40.4)" [1]	153 L [1]	bước chấm, không vào điểm
+#1768	otherOf	5012ACE46TAG1		oil_capacity			"157.5 (41.60)" [1]	157.5 L [1]	bước chấm, không vào điểm
+#1768	otherOf	5012ACE46TAG2		oil_capacity			"157.5 (41.60)" [1]	157.5 L [1]	bước chấm, không vào điểm
+#1768	otherOf	5012ACE46TAG3		oil_capacity			"157.5 (41.60)" [1]	157.5 L [1]	bước chấm, không vào điểm
+#1768	otherOf	5012ACE46TAG4		oil_capacity			"157.5 (41.60)" [1]	157.5 L [1]	bước chấm, không vào điểm
+#1768	otherOf	5012AE46TAG1		oil_capacity			"157.5 (41.60)" [1]	157.5 L [1]	bước chấm, không vào điểm
+#1768	otherOf	5012AE46TAG2		oil_capacity			"157.5 (41.60)" [1]	157.5 L [1]	bước chấm, không vào điểm
+#1768	otherOf	5012AE46TAG3		oil_capacity			"157.5 (41.60)" [1]	157.5 L [1]	bước chấm, không vào điểm
+#1768	otherOf	5012AE46TAG4		oil_capacity			"157.5 (41.60)" [1]	157.5 L [1]	bước chấm, không vào điểm
+#1768	otherOf	904JE36TAG1		oil_capacity			"10.7 (2.8)" [1]	10.7 L [1]	bước chấm, không vào điểm
+#1768	otherOf	904JE36TAG3		oil_capacity			"10.7 (2.8)" [1]	10.7 L [1]	bước chấm, không vào điểm
