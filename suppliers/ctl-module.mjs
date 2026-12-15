@@ -418,11 +418,13 @@ export function pairScore(names = [], ctlFacts = [], mods = [], manual = null) {
       met = !!(m.subs.length && m.per.every((p) => p.by));
       used = met ? [...new Set(m.per.map((p) => p.m.model))] : [];
     } else if (mv) met = false;
+    // Hết khe (comap-khe-cam C1, Khoa 15/12/2026): manual ghi cần mô-đun mà mọi mô-đun đó quá khe bên cạnh mô-đun của cặp → không đạt.
+    const full = !met && mods.length > 0 && !!manual?.noSlot?.(n, mods.map((x) => x.m.model));
     // Không có kết luận manual: `modules` như trước PR (mọi mô-đun của cặp có dòng, kể cả phần chưa đạt; soát #1695 (c)).
-    return { item: n, status: met ? "met" : "unclear", modules: mv ? (met ? used : []) : viaMods, ...(mv ? { manual: mv } : {}), ...(byManual.length ? { byManual } : {}), ...(slot ? { slot: true } : {}) };
+    return { item: n, status: met ? "met" : full ? "not_met" : "unclear", modules: mv ? (met ? used : []) : viaMods, ...(mv ? { manual: mv } : {}), ...(byManual.length ? { byManual } : {}), ...(slot ? { slot: true } : {}), ...(full ? { full: true } : {}) };
   });
   const byManual = [...new Set(res.flatMap((r) => r.byManual || []))];
-  return { met: res.filter((r) => r.status === "met").length, total: res.length, unclear: res.filter((r) => r.status !== "met").map((r) => r.item), parts: res,
+  return { met: res.filter((r) => r.status === "met").length, total: res.length, unclear: res.filter((r) => r.status === "unclear").map((r) => r.item), notMet: res.filter((r) => r.status === "not_met").map((r) => r.item), parts: res,
     modules: [...new Set(res.flatMap((r) => r.modules))], ...(byManual.length ? { manualModules: byManual } : {}) };
 }
 // The best pair of one controller: its compatible modules added one at a time (at most 2) while they turn a part met.
@@ -645,4 +647,4 @@ export function amfWhy(text, { head = "" } = {}) {
 export const needsAmf = (text, opts) => !!amfWhy(text, opts);
 
 // The line of Q1: "Phương án khác đạt tương đương: DSE7320 MKII + DSE890 MKII (đạt 5/7 ...)".
-export const altLineOf = (alts = []) => (alts.length ? `Phương án khác đạt tương đương: ${alts.map((a) => `${[a.model, ...a.modules.map((m) => m.model)].join(" + ")} (${a.notOffered ? `${CTL_ALT_LABEL}; ` : a.offeredBy ? `NCC ${a.offeredBy} chào; ` : ""}${a.kind ? `${KIND_VI[a.kind]} theo datasheet hãng; ` : ""}truyền thông: code dò datasheet đạt ${a.met}/${a.total}${a.unclear.length ? `, chưa rõ: ${a.unclear.join(", ")}` : ""})`).join("; ")}` : "");
+export const altLineOf = (alts = []) => (alts.length ? `Phương án khác đạt tương đương: ${alts.map((a) => `${[a.model, ...a.modules.map((m) => m.model)].join(" + ")} (${a.notOffered ? `${CTL_ALT_LABEL}; ` : a.offeredBy ? `NCC ${a.offeredBy} chào; ` : ""}${a.kind ? `${KIND_VI[a.kind]} theo datasheet hãng; ` : ""}truyền thông: code dò datasheet đạt ${a.met}/${a.total}${a.unclear.length ? `, chưa rõ: ${a.unclear.join(", ")}` : ""}${a.notMet?.length ? `, không đạt (hết khe cắm mô-đun theo manual): ${a.notMet.join(", ")}` : ""})`).join("; ")}` : "");

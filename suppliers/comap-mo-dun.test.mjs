@@ -118,7 +118,7 @@ test("soát #1695 (a): khoá SW 1.9 tra được bằng CAT.keyOf của tên đ�
   assert.ok(idx.has("INTELILITEAMF20(SW19)"));
   assert.equal(idx.get("INTELILITEAMF25SW19")?.model, "InteliLite AMF25 (SW 1.9)");
   for (const k of ["INTELILITEAMF25", "AMF25", "INTELILITE4"]) assert.ok(!idx.has(k), k);
-  assert.equal(idx.size, 16);
+  assert.equal(idx.size, 16 + CMAN.SHEET_SLOTS.length); // + bộ chỉ có số khe theo datasheet (comap-khe-cam C2)
 });
 
 test("soát #1695 (c): không có kết luận manual → pairScore ghi mô-đun như main (cả phần chưa đạt)", () => {
