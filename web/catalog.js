@@ -2616,6 +2616,22 @@
       return add.length ? { ...o, encSpecs: [...enc, ...add] } : o;
     });
   }
+  // web-dot-6-bo-cuc (Khoa 14/12/2026 "viết bộ đọc mới cho NCC đổi bố cục", test `web-dot-6-bo-cuc.test.mjs`): supermaly's product
+  // page now sets the block of its own set in TWO columns, two "label：value" pairs on a row ("| Genset Model：SC700GFK | Steady State
+  // Voltage Regulation： ≤±0.5%", "| Model: KTAA19-G6A | Type: 4-stroke, …"), the related sets below it in one column as before. The
+  // label reader takes one pair per row, so the page's own set was lost (the block reads as one cell). For the pages listed here (NCC +
+  // n), a row whose TWO cells are each "label[:：]value" is read as two rows, the left pair first: the row's own text, nothing guessed.
+  // Not a general rule: other suppliers' two-cell rows ("| Model | 4B3.9-G11") are a label and its value.
+  // n200–n205 = the pages n101–n106 crawled again 13/12/2026 (thu-cao/dot6-g9), kept BESIDE the old snapshot: the new page no
+  // longer prints the set's "Noise(LP1m)" line, so the old page stays for that cell (brief: a missing cell keeps the old one).
+  // The other 61 supermaly pages with this layout (#1667) are not listed: Khoa to decide (cau-hoi/web-dot-6-bo-cuc.md).
+  const PAIR_LABEL_ROWS = [{ supplierId: "supermaly", n: [200, 201, 202, 203, 204, 205], khoa: "Khoa 14/12/2026" }];
+  const PAIR_LABEL_ROW = /^\|\s*([^|:：]{2,60}[:：][^|]*?)\s*\|\s*([^|:：]{2,60}[:：][^|]*?)\s*$/;
+  const pairLabelRows = (s, t) => {
+    if (!PAIR_LABEL_ROWS.some((x) => x.supplierId === s.id && x.n.includes(+t.n)) || (t.header || []).length) return t;
+    const rows = (t.rows || []).flatMap((r) => { const m = String(r).trim().match(PAIR_LABEL_ROW); return m ? [`| ${m[1]}`, `| ${m[2]}`] : [r]; });
+    return rows.length === (t.rows || []).length ? t : { ...t, rows };
+  };
   function readSupplier(s, notes) {
     const out = [];
     if (s.role === "controller_maker") return out;
@@ -2631,7 +2647,8 @@
       const ti = (s.specTables || []).findIndex((t) => +t.n === x.n);
       note(ti >= 0 ? s.specTables[ti] : { n: x.n, title: "" }, ti >= 0 ? ti : null, null, "dòng tiêu đề bổ sung: bảng đổi tiêu đề / dòng đầu, không áp", `${x.header} / ${x.first}`);
     }
-    (s.specTables || []).forEach((t0, ti) => {
+    (s.specTables || []).forEach((tRaw, ti) => {
+      const t0 = pairLabelRows(s, tRaw);
       const url = ((s.sources || []).find((x) => x.n === t0.n) || {}).url || "";
       // Header lines the crawl lost (HEADER_LINES, buoc-3-r3): put back in front of the saved ones, for the reading only.
       const hl = headerLinesOf(s, t0);
@@ -9514,7 +9531,12 @@
     ["pulita-energy", 105, "PLC-1000GF", "H16V190ZLT-2", "| Displacement (L) | 71.4 | 52.5", "disp", "jichai: 97.53", "Khoa duyệt 14/12 câu C2"],
     ["chenxing-weifang", 166, "75GF", "SC4H115D2", "| 输出电流 | 135A | 压缩比 | 17:1 | 输出电流 | 135A", "compr", "depco-power, fdk-energy, landtop-fuzhou +2 NCC: 17.3", "Khoa duyệt 14/12 câu C2"],
   ].map(([supplierId, n, genset, model, line, key, others, via]) => ({ supplierId, n, ...(genset ? { genset } : { model }), line, act: "dropspec", keys: [key], khoa: via ? "điều phối 14/12/2026 (soát #1666 / #1667)" : "điều phối 13/12/2026 (brief web-dot-6, Khoa duyệt 12–13/12)",
-    why: `[${supplierId} n${n} ${model}] ô ${key} mâu thuẫn mọi nguồn khác (${others})${via ? ` (${via})` : " và làm đổi loại ứng viên ở top 30"}: bỏ riêng ô này` }));
+    why: `[${supplierId} n${n} ${model}] ô ${key} mâu thuẫn mọi nguồn khác (${others})${via ? ` (${via})` : " và làm đổi loại ứng viên ở top 30"}: bỏ riêng ô này` }))
+    // web-dot-6-bo-cuc (brief điều phối 14/12/2026, cùng cách bỏ riêng ở trên): bộ đọc hai cặp nhãn của supermaly đọc được tỉ số nén
+    // DP126LB "15.75:1" của n203 (trang SN400GFK chép y số của trang SC13G420D2); 5 NCC khác ghi 17.2:1 và ô này làm đổi top 30 ở 7 lượt.
+    // Dòng là hàng ĐÃ TÁCH (bản ghi giữ hàng tách); hàng nguồn nguyên văn "| Power: 408.75KVA | Compression ratio：15.75:1".
+    .concat([{ supplierId: "supermaly", n: 203, genset: "SN400GFK", line: "| Compression ratio：15.75:1", act: "dropspec", keys: ["compr"], khoa: "điều phối 14/12/2026 (brief web-dot-6-bo-cuc)",
+      why: "[supermaly n203 DP126LB] ô compr 15.75:1 mâu thuẫn mọi nguồn khác (aosif, depco-power, keypower, mpmc-powertech, powerzoo: 17.2:1; powerpack 17,2 : 1) và làm đổi loại ứng viên ở top 30: bỏ riêng ô này" }]);
   // Soát #1666 / #1667 (điều phối 14/12/2026, nghiem-thu/soat-1666-1667.md nhánh dieu-phoi; test suppliers/web-dot-6.test.mjs): bản ghi của trang
   // cào lại mà bộ đọc chung đọc LỆCH (không sửa bộ đọc chung): `drop` mã động cơ / đầu phát là chữ rác, mã đầu phát / bộ điều khiển / tên dòng đọc
   // thành động cơ (B, C, G); `nopower` công suất trộn hai sản phẩm / hai ô (D: standby < prime, tỉ số > 1,25, kVA / kW lệch); `setlevel` nhãn mức

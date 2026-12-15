@@ -261,26 +261,6 @@
       "file": "sources/weichai-heavy-machinery/119.md"
     },
     {
-      "n": 120,
-      "url": "http://en.weichaihm.com/group/product/cn/products/energy-power/generator-set/heavy-fuel-oil/wh25/2026080714343797056/index.html",
-      "accessedAt": "2026-10-28",
-      "tier": "A",
-      "quote": [
-        "| 发电机组型号 | 发动机型号 | 排量 (L) | 单缸气门数 | 持续功率 / 转速(kWm/rpm) | 机组持续功率 (kVA/kWe) | 技术路线 | WPGC1500B3"
-      ],
-      "file": "sources/weichai-heavy-machinery/120.md"
-    },
-    {
-      "n": 121,
-      "url": "http://en.weichaihm.com/group/product/cn/products/energy-power/generator-set/heavy-fuel-oil/wh25/2026080715374631958/index.html",
-      "accessedAt": "2026-10-28",
-      "tier": "A",
-      "quote": [
-        "| 发电机组型号 | 发动机型号 | 排量(L) | 单缸气门数 | 持续功率 / 转速(kWm/rpm) | 机组持续功率(kVA/kWe) | 技术路线 | WPGC2250B3"
-      ],
-      "file": "sources/weichai-heavy-machinery/121.md"
-    },
-    {
       "n": 130,
       "url": "http://en.weichaihm.com/subsidiary/weichaihm/en/products&solutions/land-based-generator-set/diesel-generator-set/2026101609385630387/index.html",
       "accessedAt": "2026-12-13",
@@ -1449,6 +1429,26 @@
         "| Genset Model | Engine Model | Displacement (L) | Speed (rpm) | Continuous Power (kVA/kW) | Prime Power (kVA/kW)"
       ],
       "file": "sources/weichai-heavy-machinery/333.md"
+    },
+    {
+      "n": 334,
+      "url": "http://en.weichaihm.com/group/product/cn/products/energy-power/generator-set/heavy-fuel-oil/wh25/2026080714343797056/index.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| 发电机组型号 | 发动机型号 | 排量 (L) | 单缸气门数 | 持续功率 / 转速(kWm/rpm) | 机组持续功率 (kVA/kWe) | 技术路线"
+      ],
+      "file": "sources/weichai-heavy-machinery/334.md"
+    },
+    {
+      "n": 335,
+      "url": "http://en.weichaihm.com/group/product/cn/products/energy-power/generator-set/heavy-fuel-oil/wh25/2026080715374631958/index.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| 发电机组型号 | 发动机型号 | 排量(L) | 单缸气门数 | 持续功率 / 转速(kWm/rpm) | 机组持续功率(kVA/kWe) | 技术路线"
+      ],
+      "file": "sources/weichai-heavy-machinery/335.md"
     }
   ],
   "confidence": "high",
@@ -1703,30 +1703,6 @@
         "| WPG550*76 | 1800 | 688/550 | 625/500 | 6M33G575/6 | 6 | 150×185 | Electronic Governor | Non-Road Emission Exempt",
         "| WPG600F76 | 1800 | 750/600 | 681/545 | 6M33G600/6 | 6 | 150×185 | Electronic Governor | Non-Road Emission Exempt",
         "| WPG660*76 | 1800 | 825/660 | 750/600 | 6M33G660/6 | 6 | 150×185 | Electronic control | Non-Road Emission Exempt"
-      ]
-    },
-    {
-      "n": 120,
-      "title": "1500kVA-2000kVA 陆用标准型发电机组-潍柴产品站",
-      "header": [
-        "| 发电机组型号 | 发动机型号 | 排量 (L) | 单缸气门数 | 持续功率 / 转速(kWm/rpm) | 机组持续功率 (kVA/kWe) | 技术路线 | WPGC1500B3"
-      ],
-      "rows": [
-        "| 6WH25LD1350-7.5 | 97 | 4 | 1350/750 | 1500/1200 | 机械单体泵 | WPGC2000B3 | 6WH25LD1800-1",
-        "| 97 | 4 | 1800/1000 | 2000/1600 | 机械单体泵 | WPG1200B36 | 6WH25LD1350-7.2 | 97",
-        "| 4 | 1350/720 | 1500/1200 | 机械单体泵 | WPGC1500B36 | 6WH25LD1620-9 | 97 | 4"
-      ]
-    },
-    {
-      "n": 121,
-      "title": "2000kVA-2750kVA 陆用标准型发电机组-潍柴产品站",
-      "header": [
-        "| 发电机组型号 | 发动机型号 | 排量(L) | 单缸气门数 | 持续功率 / 转速(kWm/rpm) | 机组持续功率(kVA/kWe) | 技术路线 | WPGC2250B3"
-      ],
-      "rows": [
-        "| 8WH25LD2000-7.5 | 129.5 | 4 | 2000/750 | 2250/1800 | 机械单体泵 | WPGC2750B3 | 8WH25LD2450-1",
-        "| 129.5 | 4 | 2450/1000 | 2750/2200 | 机械单体泵 | WPGC1600B36 | 8WH25LD1800-7.2 | 129.5",
-        "| 4 | 1800/720 | 2000/1600 | 机械单体泵 | WPGC2000B36 | 8WH25LD2200-9 | 129.5 | 4"
       ]
     },
     {
@@ -3239,6 +3215,32 @@
       "rows": [
         "| PG312*8NG | WP13D317E300NG | 12.54 | 1500 | 250/200 | 310/250",
         "| PG250*86NG | WP13D317E301NG | 12.54 | 1500 | 250/200 | 310/250"
+      ]
+    },
+    {
+      "n": 334,
+      "title": "1500kVA-2000kVA 陆用标准型发电机组-潍柴产品站",
+      "header": [
+        "| 发电机组型号 | 发动机型号 | 排量 (L) | 单缸气门数 | 持续功率 / 转速(kWm/rpm) | 机组持续功率 (kVA/kWe) | 技术路线"
+      ],
+      "rows": [
+        "| WPGC1500B3 | 6WH25LD1350-7.5 | 97 | 4 | 1350/750 | 1500/1200 | 机械单体泵",
+        "| WPGC2000B3 | 6WH25LD1800-1 | 97 | 4 | 1800/1000 | 2000/1600 | 机械单体泵",
+        "| WPG1200B36 | 6WH25LD1350-7.2 | 97 | 4 | 1350/720 | 1500/1200 | 机械单体泵",
+        "| WPGC1500B36 | 6WH25LD1620-9 | 97 | 4 | 1620/900 | 1875/1500 | 机械单体泵"
+      ]
+    },
+    {
+      "n": 335,
+      "title": "2000kVA-2750kVA 陆用标准型发电机组-潍柴产品站",
+      "header": [
+        "| 发电机组型号 | 发动机型号 | 排量(L) | 单缸气门数 | 持续功率 / 转速(kWm/rpm) | 机组持续功率(kVA/kWe) | 技术路线"
+      ],
+      "rows": [
+        "| WPGC2250B3 | 8WH25LD2000-7.5 | 129.5 | 4 | 2000/750 | 2250/1800 | 机械单体泵",
+        "| WPGC2750B3 | 8WH25LD2450-1 | 129.5 | 4 | 2450/1000 | 2750/2200 | 机械单体泵",
+        "| WPGC1600B36 | 8WH25LD1800-7.2 | 129.5 | 4 | 1800/720 | 2000/1600 | 机械单体泵",
+        "| WPGC2000B36 | 8WH25LD2200-9 | 129.5 | 4 | 2200/900 | 2500/2000 | 机械单体泵"
       ]
     }
   ]
