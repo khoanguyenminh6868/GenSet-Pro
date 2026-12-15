@@ -55,8 +55,8 @@ test("supermaly, n trong danh sách: hàng hai cặp nhãn đọc ra tổ máy c
 test("ca âm: NCC khác, hay supermaly ở n ngoài danh sách, với cùng hàng: như cũ (không tách)", () => {
   const own = (r) => r.filter((x) => x.genset === "SC700GFK");
   assert.equal(own(C.fromSupplier(sup("khac-ncc", ROWS))).length, 0, "NCC khác");
-  assert.equal(own(C.fromSupplier(sup("supermaly", ROWS, 108))).length, 0, "supermaly n108 (chưa duyệt mở rộng)");
-  assert.equal(C.fromSupplier(sup("supermaly", ROWS, 108)).filter((x) => x.genset === "SC85GFK").length, 2, "khối một cột vẫn đọc như cũ");
+  assert.equal(own(C.fromSupplier(sup("supermaly", ROWS, 999))).length, 0, "supermaly n999 (ngoài danh sách)");
+  assert.equal(C.fromSupplier(sup("supermaly", ROWS, 999)).filter((x) => x.genset === "SC85GFK").length, 2, "khối một cột vẫn đọc như cũ");
 });
 
 test("ca âm: hàng hai ô mà một ô không phải nhãn：giá trị thì không tách", () => {

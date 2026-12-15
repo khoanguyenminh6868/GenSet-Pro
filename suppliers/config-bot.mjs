@@ -189,7 +189,7 @@ export function dispVoters(e, ef, { suppliers = new Map(), read, rowsMap } = {})
   for (const f of ef) if (f.key === "disp") { const v = val(f, undefined); if (v != null) add(vals, f.supplierId, v); }
   for (const u of e.uses || []) {
     const ctx = useNormCtx(u, rowsMap);
-    for (const f of u.specs || []) if (f.key === "disp") { const v = val(f, ctx); if (v != null) add(vals, u.supplierId, v); }
+    for (const f of u.specs || []) if (f.key === "disp" && !f.rowOnly) { const v = val(f, ctx); if (v != null) add(vals, u.supplierId, v); }
     for (const k of dimsCells(u.line || (u.lines?.rows || []).join(" | "))) if (!isContainerDims(k)) add(dims, u.supplierId, k);
   }
   const dsTables = (s) => new Set((suppliers.get(s)?.specTables || []).filter((t) => /^Datasheet: /.test(t.title || "")).map((t) => t.n));
@@ -1517,6 +1517,8 @@ export function modelFacts(cat, suppliers = [], { stdKeys = false } = {}) {
     const out = facts.get(`${kind}:${e.key}`) || [];
     for (const u of e.uses) for (const s of u.specs || []) {
       if (!stdKeys && STD_ONLY_KEYS.has(s.key)) continue;
+      // C7 web-dot-6 (catalog.js PART_CELLS_OWN): a cell of the set's lines (or of the other part's) is the row's, not this model's.
+      if (s.rowOnly) continue;
       const rated = kind === "engine" && s.key === "engPower" ? ratedFacts(s.label, s.value, { maker: roleOf.get(u.supplierId) === "engine_maker", setPower: u.power }) : [];
       // Fuel is a genset figure, except on the engine maker's own table: there it is the engine's (bo-doc-tieu-hao, fuelChecks).
       const makerFuel = kind === "engine" && /^fuel(75|50)?$/.test(s.key) && roleOf.get(u.supplierId) === "engine_maker";

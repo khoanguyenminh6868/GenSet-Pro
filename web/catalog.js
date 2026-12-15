@@ -2628,13 +2628,50 @@
   // Not a general rule: other suppliers' two-cell rows ("| Model | 4B3.9-G11") are a label and its value.
   // n200–n205 = the pages n101–n106 crawled again 13/12/2026 (thu-cao/dot6-g9), kept BESIDE the old snapshot: the new page no
   // longer prints the set's "Noise(LP1m)" line, so the old page stays for that cell (brief: a missing cell keeps the old one).
-  // The other 61 supermaly pages with this layout (#1667) are not listed: Khoa to decide (cau-hoi/web-dot-6-bo-cuc.md).
-  const PAIR_LABEL_ROWS = [{ supplierId: "supermaly", n: [200, 201, 202, 203, 204, 205], khoa: "Khoa 14/12/2026" }];
+  // C3 (Khoa duyệt 15/12/2026, cau-hoi/web-dot-6-bo-cuc.md): the 61 other supermaly pages with this layout (#1667) listed too. n181 / n182
+  // (SP70GFS / SP42GFS, "Fuel Grade：…diesel") give diesel alternator records UC224E / BC184H that acepow-fuan n251 reads as gas: fine since
+  // Khoa 15/12/2026 (C5): the one-key-one-fuel invariant (fuel-p1-p2) holds for ENGINES only, an alternator serves diesel and gas sets.
+  const PAIR_LABEL_ROWS = [
+    { supplierId: "supermaly", n: [200, 201, 202, 203, 204, 205], khoa: "Khoa 14/12/2026" },
+    { supplierId: "supermaly", khoa: "Khoa 15/12/2026 (C3)", n: [108, 109, 116, 117, 119, 120, 121, 122, 127, 128, 129, 130, 131, 132, 134, 135, 136, 137, 138, 139, 141,
+      143, 144, 146, 148, 149, 151, 152, 154, 156, 159, 160, 162, 163, 164, 165, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184,
+      185, 186, 187, 188, 189, 190, 191, 192, 193] },
+  ];
+  // C4 (Khoa duyệt 15/12/2026): suppliers whose page of several sets lists RELATED sets after its own; those sets take no make from the
+  // page title (readSupplier `relatedBlock`). Only the make written in the set's own lines, else none (a make is never guessed from a code).
+  const RELATED_NO_TITLE_MAKE = [{ supplierId: "supermaly", khoa: "Khoa 15/12/2026 (C4)" }];
   const PAIR_LABEL_ROW = /^\|\s*([^|:：]{2,60}[:：][^|]*?)\s*\|\s*([^|:：]{2,60}[:：][^|]*?)\s*$/;
   const pairLabelRows = (s, t) => {
     if (!PAIR_LABEL_ROWS.some((x) => x.supplierId === s.id && x.n.includes(+t.n)) || (t.header || []).length) return t;
     const rows = (t.rows || []).flatMap((r) => { const m = String(r).trim().match(PAIR_LABEL_ROW); return m ? [`| ${m[1]}`, `| ${m[2]}`] : [r]; });
     return rows.length === (t.rows || []).length ? t : { ...t, rows };
+  };
+  // C7 web-dot-6 (điều phối 15/12/2026, cau-hoi/web-dot-6-bo-cuc-top30.md): a set block of a listed supplier's label page is
+  // "Genset Model：…" + the SET's lines, then "Model: <engine>" + the engine's lines, then "Model: <alternator>" + the alternator's.
+  // A cell read from the set's lines (voltage / frequency regulation, size, weight, fuel…) or from the OTHER part's lines (the engine's
+  // compression ratio on the alternator record) is not a figure of this engine / alternator model: it stays on the record for the
+  // supplier's own genset ROW, marked `rowOnly`, and the readers that gather figures by MODEL (modelFacts, the standard's engine /
+  // alternator docs, the model's figures in `build`) leave it out. Without it the set's "Steady State Voltage Regulation： ≤±0.5%"
+  // became a fact of the alternator UC274C and every other supplier's row with UC274C scored +33 (vreg meets the HSMT +30, one key +3).
+  // A cell found under the record's own "Model:" line is its own (also when the set's lines write the same cell); a cell found nowhere
+  // in the block, or a block with no "Model:" line, is left as it was.
+  const PART_CELLS_OWN = [{ supplierId: "supermaly", khoa: "điều phối 15/12/2026 (C7)" }];
+  const ownPartSpecs = (s, block, model, specs) => {
+    if (!PART_CELLS_OWN.some((x) => x.supplierId === s.id) || !specs?.length) return specs;
+    const sq = (x) => String(x ?? "").replace(/\s+/g, "").toLowerCase();
+    const labelOf = (r) => String(r ?? "").trim().replace(/^\|\s*/, "").split(/[:：|]/)[0].trim();
+    // seg[i]: the index of the "Model:" line that line i stands under; "set" before the first one.
+    let cur = "set";
+    const seg = block.map((r, i) => (/^model$/i.test(labelOf(r)) && cellsOf(r).length === 1 ? (cur = i) : cur));
+    // Only the label layout: a block with no "Model: …" line (n113, a table of six sets in columns) is read as before.
+    if (seg.every((x) => x === "set")) return specs;
+    const mk = keyOf(model || "");
+    const own = mk ? block.findIndex((r, i) => seg[i] === i && (() => { const v = keyOf(String(r).replace(/^[^:：]*[:：]/, "")); return !!v && (v.includes(mk) || mk.includes(v)); })()) : -1;
+    return specs.map((sp) => {
+      const at = block.map((r, i) => (sq(r).includes(sq(sp.label)) && sq(r).includes(sq(sp.value)) ? seg[i] : null)).filter((x) => x !== null);
+      if (!at.length || (own >= 0 && at.includes(own))) return sp;
+      return own >= 0 || at.every((x) => x === "set") ? { ...sp, rowOnly: true } : sp;
+    });
   };
   function readSupplier(s, notes) {
     const out = [];
@@ -2701,7 +2738,8 @@
       if (layoutRole(s) === "engine_maker" && /发电机|alternator/i.test(titleHead) && !/柴油机|发动机|engine|机组|genset|generator\s*set/i.test(`${titleHead} ${headerText}`)) {
         note(t, ti, null, "bảng đầu phát của hãng động cơ: không đọc như động cơ", titleHead); return;
       }
-      const makesFor = (kind, rowText, brandCell, model = "") => {
+      // `noTitle`: the record is not the page's own set (RELATED_NO_TITLE_MAKE), so the page title's make is not its make.
+      const makesFor = (kind, rowText, brandCell, model = "", noTitle = false) => {
         const list = kind === "engine" ? ENGINE_BRANDS : ALT_BRANDS, makes = [];
         const cell = brandCell ? brandIn(brandCell, kind === "engine" ? list : ALT_CELL_BRANDS) : [];
         const row = brandIn(rowText, list), hdr = kind === "engine" ? hEng : hAlt, ttl = kind === "engine" ? tEng : tAlt;
@@ -2712,7 +2750,7 @@
         else if (own.length === 1) addMake(makes, own[0], "dòng bảng");
         else if (kind === "alternator" && CN_ALT_CODE.test(String(model).trim())) return makes;
         else if (hdr.length === 1) addMake(makes, hdr[0], "tiêu đề cột");
-        else if (ttl.length === 1) addMake(makes, ttl[0], "tên trang");
+        else if (ttl.length === 1 && !noTitle) addMake(makes, ttl[0], "tên trang");
         else if (s.role === (kind === "engine" ? "engine_maker" : "alternator_maker")) { const o = ownBrand(list); if (o.length === 1) addMake(makes, o[0], "hãng sản xuất"); }
         return makes;
       };
@@ -2773,6 +2811,10 @@
         const spans = COLUMN_SPAN.filter((x) => x.supplierId === s.id && x.n === t.n);
         const headKeys = HEADING_KEYS.filter((x) => x.supplierId === s.id && t.n >= x.from && t.n <= x.to);
         const altFanRow = t.rows.some((l) => ALT_FAN_AIR.test(String(l || "").replace(/^\|\s*/, "").split(/[:：|]/)[0].trim())) || PLAIN_COOL_AIR_TABLES.some((x) => x.supplierId === s.id && x.n.includes(t.n));
+        // C4 web-dot-6 (Khoa duyệt 15/12/2026): on a listed supplier's page of several sets, the blocks after the first are related
+        // sets (supermaly: the page's own set first, "Genset Model：…" blocks of other sets below); the page title names the OWN set's
+        // make, so a related set takes a make only from its own lines (cell / row / column heading), else none.
+        const relatedBlock = (b) => starts.length >= 2 && b !== blocks[0] && RELATED_NO_TITLE_MAKE.some((x) => x.supplierId === s.id);
         for (const block of blocks) for (const c of fromLabelTable(block, { note: (reason, detail) => note(t, ti, null, reason, detail), merged, spans, headKeys, altFanRow, bareModel: starts.length >= 2 && blocks.length > 1, engineModel: !sec && layoutRole(s) === "engine_maker" && !block.some((l) => /^(engine|alternator|发动机|柴油机|发电机)\s*(model|type|ref\.?|型号)|^power\s*model|动力型号|^(diesel\s*)?engine$|^(发动机|柴油机)$|^(generator|alternator)$|power factor|excitation|voltage regulat|发电机/i.test(cellsOf(l)[0] || "")) })) {
           const power = c.prime || c.standby || c.rated ? { ...(c.prime ? { prime: c.prime } : {}), ...(c.standby ? { standby: c.standby } : {}), ...(c.rated ? { rated: c.rated } : {}) } : null;
           const rowText = [c.genset, c.engine, c.alternator].filter(Boolean).join(" ");
@@ -2795,7 +2837,7 @@
             return false;
           });
           if (c.engine && isCode(c.engine.replace(/^[a-z]+\s+(?=\S*\d)/i, (m) => (brandIn(m, ENGINE_BRANDS).length ? "" : m))))
-            out.push({ ...base, kind: "engine", model: engineCode(c.engine.replace(/^(cummins|perkins|weichai|yuchai|deutz|volvo|baudouin|mtu|doosan|mitsubishi|sdec|kubota|yanmar|isuzu|ricardo|lovol|fawde)\s+/i, "")), makes: makesFor("engine", c.engine + " " + (c.engineBrand || ""), c.engineBrand), genset: c.genset || null, power, freq: tFreq || freqIn(block.join(" "), true), other: c.alternator || null, specs: c.specs || [], lines: { header: t.header || [], rows: t.rows } });
+            out.push({ ...base, kind: "engine", model: engineCode(c.engine.replace(/^(cummins|perkins|weichai|yuchai|deutz|volvo|baudouin|mtu|doosan|mitsubishi|sdec|kubota|yanmar|isuzu|ricardo|lovol|fawde)\s+/i, "")), makes: makesFor("engine", c.engine + " " + (c.engineBrand || ""), c.engineBrand, "", relatedBlock(block)), genset: c.genset || null, power, freq: tFreq || freqIn(block.join(" "), true), other: c.alternator || null, specs: ownPartSpecs(s, block, c.engine, c.specs || []), lines: { header: t.header || [], rows: t.rows } });
           // A cell that offers two alternators, each with its own make ("Stamford UCI274H / Leroy-Somer TAL-A44-M"): one record per
           // model, each with the make written next to it (a make is never guessed from a code, the two are not merged).
           const altSplit = splitAltCell(c.alternator);
@@ -2807,7 +2849,7 @@
           const oneAlt = (x) => { const m = ALT_PREFIX.test(x) && x.match(FREQ_TAIL); return m ? { cell: x.replace(FREQ_TAIL, ""), freq: Number(m[1]) } : { cell: x, freq: null }; };
           for (const { cell: ac, freq: af } of altSplit || (c.alternator ? [oneAlt(c.alternator)] : []))
           if (isCode(ac.replace(/^[a-z-]+\s+(?=\S*\d)/i, "")) || ((altSplit || FG_PREFIX.test(ac)) && isCode(ac.replace(ALT_PREFIX, ""))) || spaced(ac))
-            out.push({ ...base, kind: "alternator", model: ac.replace(ALT_PREFIX, ""), makes: altSplit ? makesFor("alternator", ac, null, ac) : makesFor("alternator", ac + " " + (c.altBrand || ""), c.altBrand, ac), genset: c.genset || null, power, freq: af || tFreq || freqIn(block.join(" "), true), other: c.engine || null, specs: c.specs || [], lines: { header: t.header || [], rows: t.rows } });
+            out.push({ ...base, kind: "alternator", model: ac.replace(ALT_PREFIX, ""), makes: altSplit ? makesFor("alternator", ac, null, ac, relatedBlock(block)) : makesFor("alternator", ac + " " + (c.altBrand || ""), c.altBrand, ac, relatedBlock(block)), genset: c.genset || null, power, freq: af || tFreq || freqIn(block.join(" "), true), other: c.engine || null, specs: ownPartSpecs(s, block, ac, c.specs || []), lines: { header: t.header || [], rows: t.rows } });
         }
         return;
       }
@@ -9547,7 +9589,29 @@
     // DP126LB "15.75:1" của n203 (trang SN400GFK chép y số của trang SC13G420D2); 5 NCC khác ghi 17.2:1 và ô này làm đổi top 30 ở 7 lượt.
     // Dòng là hàng ĐÃ TÁCH (bản ghi giữ hàng tách); hàng nguồn nguyên văn "| Power: 408.75KVA | Compression ratio：15.75:1".
     .concat([{ supplierId: "supermaly", n: 203, genset: "SN400GFK", line: "| Compression ratio：15.75:1", act: "dropspec", keys: ["compr"], khoa: "điều phối 14/12/2026 (brief web-dot-6-bo-cuc)",
-      why: "[supermaly n203 DP126LB] ô compr 15.75:1 mâu thuẫn mọi nguồn khác (aosif, depco-power, keypower, mpmc-powertech, powerzoo: 17.2:1; powerpack 17,2 : 1) và làm đổi loại ứng viên ở top 30: bỏ riêng ô này" }]);
+      why: "[supermaly n203 DP126LB] ô compr 15.75:1 mâu thuẫn mọi nguồn khác (aosif, depco-power, keypower, mpmc-powertech, powerzoo: 17.2:1; powerpack 17,2 : 1) và làm đổi loại ứng viên ở top 30: bỏ riêng ô này" }])
+    // C3 (61 trang supermaly, điều phối 15/12/2026; cùng luật Khoa duyệt 14/12 câu C2 của soát #1666: ô mâu thuẫn MỌI nguồn khác thì bỏ riêng):
+    // trang chép số của động cơ khác (1106A-70TAG2 "11.6L"; 2506C-E15TAG1 "14.5:1" / "18.13L" = số của 2806C-E18TAG1A). Dòng = hàng ĐÃ TÁCH.
+    .concat([
+      [176, "SP165GFK", "1106A-70TAG2", "| Displacement:11.6L", "disp", "7.01 (bdadl-shanghai, depco-power, genlitec +17 NCC); 7.01 L (agg-power, gfe-power, mpmc-powertech, powerzoo)"],
+      [188, "SP165GFS", "1106A-70TAG2", "| Displacement:11.6L", "disp", "7.01 (bdadl-shanghai, depco-power, genlitec +17 NCC); 7.01 L (agg-power, gfe-power, mpmc-powertech, powerzoo)"],
+      [185, "SP500GFS", "2506C-E15TAG1", "| Compression ratio：14.5:1", "compr", "16:1 / 16.0:1 (agg-power, depco-power, fdk-energy, genlitec, keypower, powerzoo +10 NCC)"],
+      [185, "SP500GFS", "2506C-E15TAG1", "| Displacement:18.13L", "disp", "15 / 15 L / 15L (agestar, depco-power, fdk-energy, kaihua-genset +16 NCC)"],
+    ].map(([n, genset, model, line, key, others]) => ({ supplierId: "supermaly", n, genset, line, act: "dropspec", keys: [key], khoa: "điều phối 15/12/2026 (brief C3, luật Khoa duyệt 14/12 câu C2)",
+      why: `[supermaly n${n} ${model}] ô ${key} mâu thuẫn mọi nguồn khác (${others}): bỏ riêng ô này` })))
+    // C1 soát web-dot-6 c7 (điều phối duyệt 15/12/2026, nghiem-thu/soat-web-dot-6-c7.md nhánh dieu-phoi): trang viết dung tích "30,561L" /
+    // "22,921L" (dấu phẩy thập phân) mà bản chuẩn đọc 30561 / 22921 L. Bỏ riêng 3 ô này, KHÔNG sửa luật dấu phẩy chung. Dòng = hàng ĐÃ TÁCH;
+    // hàng nguồn nguyên văn "| Displacement:30,561L | Bore*Stroke: 160mm*190mm" (n171, n183), "| Displacement:22,921L | Bore*Stroke: 160mm*190mm" (n186).
+    .concat([
+      [171, "SP1000GFK", "4008TAG1A", "| Displacement:30,561L", "30.561 / 30.561L / 30.56 / 30.6 (agestar, genlitec, keypower, powerzoo +20 NCC)"],
+      [183, "SP1000GFK", "4008TAG1A", "| Displacement:30,561L", "30.561 / 30.561L / 30.56 / 30.6 (agestar, genlitec, keypower, powerzoo +20 NCC)"],
+      [186, "SP825GFS", "4006-23TAG2A", "| Displacement:22,921L", "22.921 / 22.92 L / 22.9 / 23 (agestar, depco-power, genlitec, keypower +30 NCC)"],
+    ].map(([n, genset, model, line, others]) => ({ supplierId: "supermaly", n, genset, line, act: "dropspec", keys: ["disp"], khoa: "điều phối 15/12/2026 (C1 soát web-dot-6 c7)",
+      why: `[supermaly n${n} ${model}] ô disp viết dấu phẩy thập phân, bản chuẩn đọc thành ${line.includes("30,561") ? "30561" : "22921"} L (nguồn khác: ${others}): bỏ riêng ô này` })))
+    // C3: n128 trang "Perkins 12.5KVA" ghi tên tổ máy "SP825GFS" (= tổ máy 825 kVA 4006-23TAG2A của n186) cho máy 12.5 kVA / 403A-15G2: tên tổ
+    // máy sai, không đoán tên đúng → không dựng bản ghi cho khối này (bản ghi n186 giữ).
+    .concat([{ supplierId: "supermaly", n: 128, genset: "SP825GFS", line: "| Power：12.5KVA", act: "drop", khoa: "điều phối 15/12/2026 (brief C3)",
+      why: "[supermaly n128 SP825GFS] trang ghi tên tổ máy SP825GFS (825 kVA ở n186) cho máy 12.5 kVA / 403A-15G2: tên sai, không dựng bản ghi" }]);
   // Soát #1666 / #1667 (điều phối 14/12/2026, nghiem-thu/soat-1666-1667.md nhánh dieu-phoi; test suppliers/web-dot-6.test.mjs): bản ghi của trang
   // cào lại mà bộ đọc chung đọc LỆCH (không sửa bộ đọc chung): `drop` mã động cơ / đầu phát là chữ rác, mã đầu phát / bộ điều khiển / tên dòng đọc
   // thành động cơ (B, C, G); `nopower` công suất trộn hai sản phẩm / hai ô (D: standby < prime, tỉ số > 1,25, kVA / kW lệch); `setlevel` nhãn mức
@@ -12360,6 +12424,7 @@
       // show engine figures and an engine not alternator ones; genset figures (fuel, noise, size...) go with both.
       const specs = new Map();
       for (const u of e.uses) for (const sp of u.specs || []) {
+        if (sp.rowOnly) continue; // C7 web-dot-6 (PART_CELLS_OWN): the row's cell, not this model's
         const def = SPEC[sp.key];
         // A genset row of a table naming no engine model gives the figures of its unnamed engine too (cylinders, displacement).
         if (!def || (def.scope !== "genset" && def.scope !== e.kind && !(e.kind === "genset" && def.scope === "engine"))) continue;
