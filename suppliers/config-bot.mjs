@@ -1737,6 +1737,21 @@ const ROW_PH1 = /single[\s_-]*phase|(?<![\d.])1[\s-]*ph(?:ases?)?(?![a-z])|one[\
 // acepow-fuan n136: tên trang "1000KVA Single Phase 75KW Portable Electric Power Generator" tự mâu thuẫn về công suất (16 dòng APYD).
 const PHASE_FALLBACK_SKIP = [{ supplierId: "voltgent", genset: "P2500-1P" }, { supplierId: "acepow-fuan", n: 136 }];
 const PH_COL = /^(?:(?:no\.?|number)\s*of\s*)?phases?$|^相数?$|^ph$/i, PH_WORD = /phase|单相|三相|相数/i;
+// Tờ fg-wilson MỘT pha (sua-nho-1512-2 PR 5, Khoa duyệt 15/12/2026): ngoại lệ TƯỜNG MINH từng tờ, KHÔNG suy từ điện áp. Căn cứ đủ ba ý:
+// (1) brochure FG Wilson "24 – 220 KVA RANGE" [fg-wilson 7001]: "the range incorporates the Marelli alternator as standard across three
+// phase models … The Leroy Somer alternator is available as standard on single phase models"; (2) bảng của brochure: model dùng đầu phát
+// Leroy-Somer LL… và kVA = kW (hệ số 1); (3) tờ của chính máy: "Ratings at 1 power factor.", khối "Output Ratings 50 Hz" chỉ có số ở
+// 240V / 230V / 220V, các hàng ba pha 415/240V, 400/230V, 380/220V… để trống (P33-3 ba pha: đầu phát Marelli MJB 160, 30 kVA / 24 kW,
+// mọi hàng ba pha có số). Chỉ khi tiêu đề bảng tờ và dòng "Ratings at 1 power factor." còn y nguyên (đọc lại tờ đổi → hết hiệu lực).
+// Tờ hệ số 1 KHÔNG có trong bảng brochure (thiếu căn cứ 2) để trống: P7.5-1S, P7.5-4S, P11-6S, P12-1S, P14-6S, P16.5-1S (n1001 / 1002 /
+// 1005 / 1006 / 1008 / 1010, ngoài dải 24–220 kVA), P26-3SU (n1015), P55-6S (n1025), P90-3S (n1030), P90-6S (n1031).
+const FGW_ONE_PHASE = [[1079, "P26-3S", "LLB1514J"], [1080, "P40-4S", "LLB1514P"], [1014, "P26-6S", "LLB1514J"], [1019, "P40-3S", "LLB1514P"], [1022, "P50-5S", "LL2014J"]]
+  .map(([n, genset, alt]) => ({ supplierId: "fg-wilson", n, genset, title: `Datasheet: ${genset}`, alt }));
+function fgwOnePhase(u) {
+  const x = FGW_ONE_PHASE.find((e) => e.supplierId === u.supplierId && e.n === u.n && e.genset === String(u.genset || "").trim() && e.title === String(u.title || ""));
+  if (!x || !(u.lines?.rows || []).some((l) => String(l).trim() === "Ratings at 1 power factor.")) return null;
+  return { phase: 1, from: "maker", text: "Ratings at 1 power factor.", basis: `brochure FG Wilson 24–220 kVA [fg-wilson 7001]: đầu phát Leroy-Somer ${x.alt} chuẩn cho máy một pha, kVA = kW; tờ n${x.n} chỉ ghi số ở 220 / 230 / 240 V (Khoa 15/12/2026)` };
+}
 export function rowPhaseOf(u) {
   if (!u) return null;
   const cellsOf = (l) => CAT.cellsOf(l).map((c) => String(c).trim()), one = [], three = [];
@@ -1770,6 +1785,8 @@ export function rowPhaseOf(u) {
   if (one.length && three.length) return null;
   if (one.length || three.length) return (one[0] || three[0]);
   if (info) return null;
+  const fgw = fgwOnePhase(u);
+  if (fgw) return fgw;
   const title = String(u.title || "");
   if (ROW_PH3.test(title)) return null;
   if (PHASE_FALLBACK_SKIP.some((x) => x.supplierId === u.supplierId && (x.n == null || x.n === u.n) && (x.genset == null || x.genset === String(u.genset || "").trim()))) return null;
@@ -6671,12 +6688,37 @@ const SAME_SHEET_KEY = new Map(SAME_SHEET.flatMap(([a, b]) => [[CAT.keyOf(a), CA
 const MECC_SAME = [
   ["ECO38-1LC", "ECO38 1L4 C"], ["ECO38-1SC", "ECO38 1S4 C"], ["ECO38-2LC", "ECO38 2L4 C"], ["ECO38-2MC", "ECO38 2M4 C"], ["ECO38-2SC", "ECO38 2S4 C"],
 ];
-const MECC_SHEET_KEY = new Map(MECC_SAME.map(([a, b]) => [CAT.keyOf(a), CAT.keyOf(b)]));
+// Khoa 14/12/2026 (cau-hoi agy-nap-con-lai C2, replaces "ECO40 / ECO43 / ECO46 not merged" above for these names only): the name without
+// "/4" is the maker's "…/4", on the maker's old 4-pole sheets (ECO40_4, ECO43N_4pole, ECO46_4.pdf: "4 POLE"). Exactly these names.
+const MECC_OLD = ["ECO40-1S", "ECO40-2S", "ECO40-3S", "ECO40-1.5L", "ECO40-2L", "ECO40-VL", "ECO43-2LN", "ECO43-VL", "ECO46-1S", "ECO46-2S", "ECO46-1L", "ECO46-1.5L", "ECO46-2L"].map((m) => [m, `${m}/4`]);
+// Khoa 14/12/2026 (C3): the Stamford dealer Generator Solutions names S5L1D-G41 on the page of sheet "S5L1D G4 … W311" and UCI224C1 on
+// the page of "ESUCI224C 311". Catalog → sheet only, these two.
+const DEALER_SAME = [["S5L1D-G41", "S5L1D-G4"], ["UCI224C1", "UCI224C"]];
+const MECC_SHEET_KEY = new Map([...MECC_SAME, ...MECC_OLD, ...DEALER_SAME].map(([a, b]) => [CAT.keyOf(a), CAT.keyOf(b)]));
+// Supplier names that hold the maker's code plus something of the supplier's own (Khoa 08/12/2026, agy-nap-con-lai): a power note
+// at the end ("LSA47.2M7/400KW", "S4L1S-F4(320KW)", "UCI274C-80KW") → the code before it; "DPC<number><letters>/<maker code>"
+// (depco-power, "DPC404F/TAL-A49-E") → the part after "/". Exactly two parts: three ("DPC224G/UCI224G/ TAL-A44-C") name two makers'
+// alternators, so neither sheet is taken. The power itself is never read from the name; the figures are the sheet's. Returns null
+// when the name has neither shape; the code left must still be a key of the map (no near name).
+const POWER_NOTE = /^(.*\S)\s*(?:\(\s*\d+(?:\.\d+)?\s*k(?:w|va)\s*\)|[/-]\s*\d+(?:\.\d+)?\s*k(?:w|va))$/i;
+const DPC_TWO = /^DPC\d{3}[A-Z]{1,2}\s*\/\s*([^/]+)$/i;
+export const makerCodeOf = (model) => { const s = String(model ?? "").trim(), m = s.match(POWER_NOTE) || s.match(DPC_TWO); return m ? m[1].trim() : null; };
+// What a name linked by its maker code takes (soát #1723, 15/12/2026): (1) no single-phase figure. The name does not say the phase,
+// and the supplier's set may be three-phase while the code's sheet is single-phase only (jinlongteng-fujian "S1L2-K1(32KW)", table
+// "DIESEL GENERATOR SET I 3 PHASE", 32 kW / 40 kVA ↔ stamford-avk-china n1076 "S1L2-K1 … (Single Phase)"; depco-power n2258
+// "DPC184J/S1L2-N1", "Phase: 3" ↔ n1078 "(Single Phase)"). (2) Only a sheet saved from the maker's own site (cau-hoi soat-1723-1727 C1,
+// the safe answer until Khoa says otherwise): not leroy-somer-fuzhou n1021 (LSA 47.2 on www.depco.com) nor gfe-power n1030 / n1008
+// (Stamford copies on cdn.shopify.com). Nothing left → no link.
+const MAKER_HOST = /^(?:www\.)?(?:stamford-avk\.com|leroy-somer\.com|meccalte\.com)$/i;
+const urlHost = (u) => { try { return new URL(String(u)).host; } catch { return ""; } };
+const codeFits = (x) => x.phase !== 1 && MAKER_HOST.test(urlHost(x.url));
 export const ratingsFor = (map, model) => {
   if (!model || !map) return [];
   const at = (k) => map.get(k) || (SAME_SHEET_KEY.has(k) ? map.get(SAME_SHEET_KEY.get(k)) : undefined) || (MECC_SHEET_KEY.has(k) ? map.get(MECC_SHEET_KEY.get(k)) : undefined);
   const hit = at(CAT.keyOf(model));
   if (hit) return hit;
+  const code = makerCodeOf(model), own = code && (at(CAT.keyOf(code)) || []).filter(codeFits);
+  if (own?.length) return own;
   const w = String(model).trim().split(/\s+/), i = w.findIndex((x) => CAT.isCode(x));
   return i > 0 ? at(CAT.keyOf(w.slice(i).join(" "))) || [] : [];
 };

@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { stamfordRatings, stamfordBookRatings, lsRatings, cumminsRatings } from "./ratings.mjs";
+import { stamfordRatings, stamfordBookRatings, lsRatings, cumminsRatings, meccOldRatings } from "./ratings.mjs";
 import { altColumns, sourceRatings, comboChecks, ratingsFor } from "./config-bot.mjs";
 
 // Lines as the saved Stamford UCI274C sheet has them (sources/stamford-avk-china/1002.md): the 50 Hz block runs each
@@ -183,4 +183,57 @@ test("Ratings Book: frequency line written '50hz/1500rpm' (lowercase) reads like
   assert.ok(stamfordBookRatings(BOOK).length > 0);
   const bare = (rs) => rs.map(({ lines, raw, ...x }) => x);
   assert.deepEqual(bare(stamfordBookRatings(BOOK.replace("50Hz/1500rpm", "50hz/1500rpm"))), bare(stamfordBookRatings(BOOK)));
+});
+
+test("Tên NCC có mã hãng: chú thích công suất và DPC hai phần nối theo mã hãng, ba phần thì không (Khoa 08/12)", () => {
+  const map = new Map(["LSA472M7", "S4L1SF4", "UCI274C", "PI044F", "TALA49E", "S4L1SE4", "UCI224G", "TALA44C", "S4L1DD41"].map((k) => [k, [{ model: k, url: "https://www.stamford-avk.com/x.pdf" }]]));
+  for (const [name, key] of [["LSA47.2M7/400KW", "LSA472M7"], ["S4L1S-F4(320KW)", "S4L1SF4"], ["UCI274C-80KW", "UCI274C"], ["PI044F/12.5KVA", "PI044F"],
+    ["DPC404F/TAL-A49-E", "TALA49E"], ["DPC314EL/ S4L1S-E4", "S4L1SE4"], ["S4L1D-D4(248KW)", "S4L1DD41"]]) assert.deepEqual(ratingsFor(map, name).map((x) => x.model), [key], name);
+  // Ba phần nêu hai hãng, mã còn lại không có trong bản đồ, hai phần mà phần đầu không phải DPC: không nối.
+  for (const name of ["DPC224G/UCI224G/ TAL-A44-C", "JET184H/30KW", "PI734E1 OR S7L1D-J4", "TAL-A49-E/UCI274C", "400KW"]) assert.equal(ratingsFor(map, name).length, 0, name);
+});
+
+test("Tên nối theo mã hãng: không lấy định mức 1 pha, chỉ tờ lưu từ trang hãng (soát #1723, C1 tạm theo đề xuất)", () => {
+  const ST = "https://www.stamford-avk.com/s.pdf", LS = "https://www.leroy-somer.com/l.pdf";
+  const map = new Map([
+    ["S1L2K1", [{ model: "S1L2-K1", phase: 1, url: ST }]], // n1076 "(Single Phase)" only
+    ["TALA46G", [{ model: "TAL-A46-G", phase: 3, url: LS }, { model: "TAL-A46-G", phase: 1, url: LS }, { model: "TAL-A46-G", url: LS }]],
+    ["LSA472M7", [{ model: "LSA 47.2 M7", phase: 3, url: "https://www.depco.com/u.pdf" }]], // leroy-somer-fuzhou n1021
+    ["S4L1DD41", [{ model: "S4L1D-D41", phase: 3, url: "https://cdn.shopify.com/s.pdf" }]], // gfe-power n1030
+  ]);
+  assert.equal(ratingsFor(map, "S1L2-K1(32KW)").length, 0);
+  assert.deepEqual(ratingsFor(map, "DPC314E/TAL-A46-G").map((x) => x.phase), [3, undefined]);
+  assert.equal(ratingsFor(map, "LSA47.2M7/400KW").length, 0);
+  assert.equal(ratingsFor(map, "S4L1D-D4(248KW)").length, 0);
+  // Tên đúng khoá của tờ: như cũ, không lọc.
+  assert.equal(ratingsFor(map, "S1L2-K1").length, 1);
+  assert.equal(ratingsFor(map, "TAL-A46-G").length, 3);
+});
+
+test("S0L1-L1 (stamford-avk-china n1090): ô tần số bị cắt \"5\" / \"6\" đọc 50 / 60 Hz khi đúng bộ điện áp của tờ", () => {
+  const text = fs.readFileSync(new URL("./sources/stamford-avk-china/1090.md", import.meta.url), "utf8"), r = stamfordRatings(text);
+  const at = (hz, volt, rise) => { const x = r.find((y) => y.hz === hz && y.volt === volt && y.rise.startsWith(rise)); return x && [x.kVA, x.kW, x.eff]; };
+  assert.equal(r.length, 24);
+  assert.deepEqual(at(50, 400, "125/40"), [12.5, 10, 82.1]);
+  assert.deepEqual(at(60, 480, "125/40"), [15, 12, 83.8]);
+  assert.equal(at(50, 440, "125/40"), undefined); // N/A
+  assert.equal(stamfordRatings(text.replace("| 5 | Series Star (V) | 380", "| 5 | Series Star (V) | 390")).filter((x) => x.hz === 50).length, 0);
+});
+
+test("Ratings Book: dòng \"P80 LVSI804R\" là model LVSI804R (stamford-avk-china n2001)", () => {
+  const r = stamfordBookRatings(fs.readFileSync(new URL("./sources/stamford-avk-china/2001.md", import.meta.url), "utf8")).filter((x) => /804/.test(x.model));
+  assert.deepEqual([...new Set(r.map((x) => x.model))].sort(), ["LVSI804R", "LVSI804S", "LVSI804T", "LVSI804W", "LVSI804X", "LVSI804Y"]);
+  for (const x of r) assert.ok(x.lines.at(-1).startsWith("P80 " + x.model) && x.lines.at(-1).includes(String(x.kVA)), x.lines.at(-1));
+});
+
+test("Mecc Alte tờ cũ 4 cực (mecc-alte n1019–1021): kVA cấp H / F theo điện áp, không đọc cột IP45; tên thiếu \"/4\" và hai tên đại lý nối một chiều (Khoa 14/12)", () => {
+  const read = (n) => meccOldRatings(fs.readFileSync(new URL(`./sources/mecc-alte/${n}.md`, import.meta.url), "utf8"));
+  assert.deepEqual([1019, 1020, 1021].map((n) => read(n).length), [84, 60, 72]);
+  const at = (l, model, hz, volt) => l.filter((x) => x.model === model && x.hz === hz && x.volt === volt).map((x) => [x.cls, x.kVA]);
+  assert.deepEqual(at(read(1020), "ECO43-VL/4", 50, 415), [["H", 1330], ["F", 1210]]);
+  assert.deepEqual(at(read(1021), "ECO46-2L/4", 60, 440), [["H", 2840], ["F", 2550]]);
+  assert.equal(meccOldRatings(fs.readFileSync(new URL("./sources/mecc-alte/1021.md", import.meta.url), "utf8").replace("| 4 POLE", "| 6 POLE")).length, 0);
+  const only = (k) => new Map([[k, [{ model: k, url: "https://www.stamford-avk.com/x.pdf" }]]]);
+  for (const [a, b] of [["ECO40-1S", "ECO401S/4"], ["ECO 40-1.5L", "ECO4015L/4"], ["ECO46-2L", "ECO462L/4"], ["S5L1D-G41", "S5L1DG4"], ["S5L1D-G41(560KW)", "S5L1DG4"], ["UCI 224C1", "UCI224C"]]) assert.equal(ratingsFor(only(b), a).length, 1, a);
+  for (const [a, b] of [["ECO43-1S", "ECO431SN/4"], ["ECO46-VL", "ECO462L/4"], ["ECO40-1S/4", "ECO401S"], ["S5L1D-G4", "S5L1DG41"], ["UCI224E1", "UCI224E"], ["S5L1D-H41", "S5L1DH4"]]) assert.equal(ratingsFor(only(b), a).length, 0, a);
 });

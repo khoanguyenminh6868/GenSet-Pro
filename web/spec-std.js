@@ -538,7 +538,7 @@
       const x = v[col], rpm = typeof v.rpm === "number" && Number.isFinite(v.rpm) && v.rpm > 0 ? v.rpm : null, rating = (r) => (typeof r === "string" && hasOwn(RATING_VI, r) ? r : null);
       // Tần số / gross-net (so-hang-con-thieu): chỉ mục tờ hãng ghi (cond.hz, cond.output); mục khác không có hai khoá này.
       const c = it.cond && typeof it.cond === "object" ? it.cond : {}, hz = c.hz === 50 || c.hz === 60 ? c.hz : null, basis = c.output === "gross" || c.output === "net" ? c.output : null;
-      const base = { col, rpm, hz, basis, unit: typeof it.unit === "string" ? it.unit : null, oneSource: isOne(it), ...supOf(it) };
+      const base = { col, rpm, hz, basis, unit: typeof it.unit === "string" ? it.unit : null, oneSource: isOne(it), mkPart: it.mkPart === true, ...supOf(it) };
       if (powerOk(x)) out.push({ ...base, nums: [x], rating: rating(v.rating) });
       // Ô khoảng ("618-680"): hai đầu { min, max } (ban-chuan-khoang), hiện đúng như nguồn; chuỗi cũ "618-680" không đọc ở đây (skipped).
       else if (x && typeof x === "object" && !Array.isArray(x) && powerOk(x.min) && powerOk(x.max) && x.min < x.max) out.push({ ...base, nums: [x.min, x.max], range: true, rating: rating(v.rating) });
@@ -568,6 +568,20 @@
   // Mã lực như nguồn ghi: "PS", "bhp" (so-hang-con-thieu, soát #1710: Perkins 403D-15G "Gross bhp"), còn lại "HP".
   const hpUnitOf = (u) => (u === "PS" ? "PS" : /^bhp$/i.test(String(u || "")) ? "bhp" : "HP");
   const powerCond = (e) => [e.rating ? RATING_VI[e.rating] : "", e.rpm ? `${e.rpm} rpm` : "", e.hz ? `${e.hz} Hz` : "", e.basis ? `công suất ${e.basis}` : ""].filter(Boolean).join(", ");
+  // Hợp điều kiện của nhiều mục cùng một số (so-hang-tiep E): mỗi loại (mức, tốc độ, tần số, gross / net) theo thứ tự của powerCond, mỗi
+  // chữ một lần; mục không ghi loại đó không thêm gì. Cùng chữ powerCond cho từng phần.
+  // Sửa #1742 (soát soat-so-hang-tiep C1, điều phối duyệt 15/12/2026): CHỈ hợp khi mỗi loại có TỐI ĐA MỘT giá trị. Một loại có từ hai
+  // giá trị ("dự phòng, 1500 rpm" ↔ "liên tục, 1800 rpm" của TAD840GEB) thì hợp in tích "liên tục, dự phòng, 1500 rpm, 1800 rpm" làm
+  // mất cặp mức ↔ tốc độ → null: giữ từng điều kiện riêng như trước E.
+  const condUnion = (list) => {
+    const parts = [];
+    for (const [k, f] of [["rating", (v) => RATING_VI[v]], ["rpm", (v) => `${v} rpm`], ["hz", (v) => `${v} Hz`], ["basis", (v) => `công suất ${v}`]]) {
+      const vs = [...new Set(list.map((e) => e[k]).filter((x) => x != null && x !== ""))];
+      if (vs.length > 1) return null;
+      if (vs.length) parts.push(f(vs[0]));
+    }
+    return parts.join(", ");
+  };
   const powerLabel = (e) => {
     const n = e.range ? e.nums.map(vnum).join("-") : e.nums.map(vnum).join(" / ");
     // Đơn vị như nguồn ghi (man-dong-co-2 C1, Khoa 14/12/2026): mục bản chuẩn unit "kWm" (nguồn ghi chữ kWm) → "kWm", "kW" → "kW";
@@ -596,8 +610,13 @@
     const values = [...by.values()].map((list) => {
       const conds = new Map();
       for (const e of list) { const k = powerCond(e); conds.set(k, [...(conds.get(k) || []), e]); }
+      // so-hang-tiep E (điều phối 15/12/2026): cùng một số của HÃNG (phần hãng của makerSplit, `mkPart`) do hai nguồn của hãng ghi với
+      // điều kiện khác nhau ("liên tục (prime), 1800 rpm, 60 Hz, công suất net" và "liên tục (prime), 1800 rpm, công suất net") → MỘT
+      // điều kiện, mỗi chữ một lần (mức, tốc độ, tần số, gross / net theo thứ tự đó). Một loại có từ hai giá trị khác nhau thì KHÔNG gộp
+      // (condUnion null, sửa #1742): từng điều kiện riêng như cũ. Phần NCC giữ từng điều kiện kèm số NCC như cũ.
+      const merged = conds.size > 1 && list.every((e) => e.mkPart) ? condUnion(list) : null;
       return { n: list[0].nums[0], nums: list[0].nums, range: !!list[0].range, col: list[0].col, oneSource: list[0].oneSource, unknown: list.every((e) => e.unknown), label: powerLabel(list[0]), ...joinSup(list),
-        conds: [...conds].map(([label, es]) => ({ label, ...joinSup(es) })).sort((a, b) => a.label.localeCompare(b.label)) };
+        conds: merged != null ? [{ label: merged, ...joinSup(list) }] : [...conds].map(([label, es]) => ({ label, ...joinSup(es) })).sort((a, b) => a.label.localeCompare(b.label)) };
     }).sort(order);
     // Mục nguyên văn: cùng chữ thì gộp (hợp NCC), đứng sau các số đọc được (giá trị một nguồn vẫn đứng cuối).
     const rawBy = new Map();
@@ -884,7 +903,8 @@
       const own = it.ids.filter((id) => makers.has(id)), rest = it.ids.filter((id) => !makers.has(id));
       if (!own.length) { put(ncc, f, it); continue; }
       const { maker, ...plain } = it;
-      put(mk, f, { ...plain, ids: own, suppliers: own.length });
+      // `mkPart`: mục của phần hãng (powerOf gộp điều kiện trùng của cùng một số hãng, so-hang-tiep E).
+      put(mk, f, { ...plain, ids: own, suppliers: own.length, mkPart: true });
       if (rest.length) put(ncc, f, { ...plain, ids: rest, suppliers: rest.length });
     }
     return { mk, ncc };
