@@ -14,16 +14,16 @@ gộp	1103D33G2	1103D-33G2	Perkins	perkins	power	29 kWm	cùng số, tờ hãng g
 gộp	1103D33G2	1103D-33G2	Perkins	perkins	power	32 kWm	cùng số, tờ hãng ghi: 32 kWm (dự phòng (standby), 50 Hz); 32 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
 gộp	1103D33G3	1103D-33G3	Perkins	perkins	power	29 kWm	cùng số, tờ hãng ghi: 29 kWm (liên tục (prime), 50 Hz); 29 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
 gộp	1103D33G3	1103D-33G3	Perkins	perkins	power	32 kWm	cùng số, tờ hãng ghi: 32 kWm (dự phòng (standby), 50 Hz); 32 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
-gộp	1104C44G2	1104C-44G2	Perkins	perkins	power	47 kWm	cùng số, tờ hãng ghi: 47 kWm (liên tục (prime), 60 Hz); 47 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net, liên tục (prime), 1800 rpm, công suất net)
-gộp	1104C44G2	1104C-44G2	Perkins	perkins	power	52 kWm	cùng số, tờ hãng ghi: 52 kWm (dự phòng (standby), 60 Hz); 52 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net, dự phòng (standby), 1800 rpm, công suất net)
-gộp	1104C44TAG1	1104C-44TAG1	Perkins	perkins	power	72 kWm	cùng số, tờ hãng ghi: 72 kWm (liên tục (prime), 50 Hz); 72 kW (liên tục (prime), 1500 rpm, công suất net, liên tục (prime), công suất net)
+gộp	1104C44G2	1104C-44G2	Perkins	perkins	power	47 kWm	cùng số, tờ hãng ghi: 47 kWm (liên tục (prime), 60 Hz); 47 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	1104C44G2	1104C-44G2	Perkins	perkins	power	52 kWm	cùng số, tờ hãng ghi: 52 kWm (dự phòng (standby), 60 Hz); 52 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
+gộp	1104C44TAG1	1104C-44TAG1	Perkins	perkins	power	72 kWm	cùng số, tờ hãng ghi: 72 kWm (liên tục (prime), 50 Hz); 72 kW (liên tục (prime), 1500 rpm, công suất net)
 gộp	1104C44TAG1	1104C-44TAG1	Perkins	perkins	power	79 kWm	cùng số, tờ hãng ghi: 79 kWm (dự phòng (standby), 50 Hz); 79 kW (dự phòng (standby), 1500 rpm, công suất net)
 gộp	1104C44TAG2	1104C-44TAG2	Perkins	perkins	power	90 kWm	cùng số, tờ hãng ghi: 90 kWm (liên tục (prime), 50 Hz); 90 kW (liên tục (prime), 1500 rpm, công suất net)
 gộp	1104C44TAG2	1104C-44TAG2	Perkins	perkins	power	100 kWm	cùng số, tờ hãng ghi: 100 kWm (dự phòng (standby), 50 Hz); 100 kW (dự phòng (standby), 1500 rpm, công suất net)
-gộp	1104C44TAG2	1104C-44TAG2	Perkins	perkins	power	102 kWm	cùng số, tờ hãng ghi: 102 kWm (liên tục (prime), 60 Hz); 102 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net, liên tục (prime), 1800 rpm, công suất net)
-gộp	1104C44TAG2	1104C-44TAG2	Perkins	perkins	power	112 kWm	cùng số, tờ hãng ghi: 112 kWm (dự phòng (standby), 60 Hz); 112 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net, dự phòng (standby), 1800 rpm, công suất net)
-gộp	1104C44TG1	1104C-44TG1	Perkins	perkins	power	60 kWm	cùng số, tờ hãng ghi: 60 kWm (liên tục (prime), 60 Hz); 60 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net, liên tục (prime), 1800 rpm, công suất net)
-gộp	1104C44TG1	1104C-44TG1	Perkins	perkins	power	67 kWm	cùng số, tờ hãng ghi: 67 kWm (dự phòng (standby), 60 Hz); 67 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net, dự phòng (standby), 1800 rpm, công suất net)
+gộp	1104C44TAG2	1104C-44TAG2	Perkins	perkins	power	102 kWm	cùng số, tờ hãng ghi: 102 kWm (liên tục (prime), 60 Hz); 102 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	1104C44TAG2	1104C-44TAG2	Perkins	perkins	power	112 kWm	cùng số, tờ hãng ghi: 112 kWm (dự phòng (standby), 60 Hz); 112 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
+gộp	1104C44TG1	1104C-44TG1	Perkins	perkins	power	60 kWm	cùng số, tờ hãng ghi: 60 kWm (liên tục (prime), 60 Hz); 60 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	1104C44TG1	1104C-44TG1	Perkins	perkins	power	67 kWm	cùng số, tờ hãng ghi: 67 kWm (dự phòng (standby), 60 Hz); 67 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
 gộp	1104C44TG2	1104C-44TG2	Perkins	perkins	power	54 kWm	cùng số, tờ hãng ghi: 54 kWm (liên tục (prime), 50 Hz); 54 kW (liên tục (prime), 1500 rpm, công suất net)
 gộp	1104C44TG2	1104C-44TG2	Perkins	perkins	power	59 kWm	cùng số, tờ hãng ghi: 59 kWm (dự phòng (standby), 50 Hz); 59 kW (dự phòng (standby), 1500 rpm, công suất net)
 gộp	1104C44TG2	1104C-44TG2	Perkins	perkins	power	60 kWm	cùng số, tờ hãng ghi: 60 kWm (liên tục (prime), 60 Hz); 60 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
@@ -31,18 +31,18 @@ gộp	1104C44TG2	1104C-44TG2	Perkins	perkins	power	67 kWm	cùng số, tờ hãng
 gộp	1104C44TG3	1104C-44TG3	Perkins	perkins	power	54 kWm	cùng số, tờ hãng ghi: 54 kWm (liên tục (prime), 50 Hz); 54 kW (liên tục (prime), 1500 rpm, công suất net)
 gộp	1104C44TG3	1104C-44TG3	Perkins	perkins	power	59 kWm	cùng số, tờ hãng ghi: 59 kWm (dự phòng (standby), 50 Hz); 59 kW (dự phòng (standby), 1500 rpm, công suất net)
 gộp	1104D44TG1	1104D-44TG1	Perkins	perkins	power	63 kWm	cùng số, tờ hãng ghi: 63 kWm (dự phòng (standby), 1800 rpm, công suất net); 63 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
-gộp	1104D44TG2	1104D-44TG2	Perkins	perkins	power	54 kWm	cùng số, tờ hãng ghi: 54 kWm (liên tục (prime), 1500 rpm, công suất net, liên tục (prime), 50 Hz); 54 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
-gộp	1104D44TG2	1104D-44TG2	Perkins	perkins	power	59 kWm	cùng số, tờ hãng ghi: 59 kWm (dự phòng (standby), 1500 rpm, công suất net, dự phòng (standby), 50 Hz); 59 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
-gộp	1104D44TG3	1104D-44-TG3	Perkins	perkins	power	54 kWm	cùng số, tờ hãng ghi: 54 kWm (liên tục (prime), 1500 rpm, công suất net, liên tục (prime), 50 Hz); 54 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
-gộp	1104D44TG3	1104D-44-TG3	Perkins	perkins	power	59 kWm	cùng số, tờ hãng ghi: 59 kWm (dự phòng (standby), 1500 rpm, công suất net, dự phòng (standby), 50 Hz); 59 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
-gộp	1104DE44TAG1	1104D-E44TAG1	Perkins	perkins	power	74 kWm	cùng số, tờ hãng ghi: 74 kWm (liên tục (prime), 50 Hz); 74 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net, liên tục (prime), 1500 rpm, công suất net)
-gộp	1104DE44TAG1	1104D-E44TAG1	Perkins	perkins	power	81 kWm	cùng số, tờ hãng ghi: 81 kWm (dự phòng (standby), 50 Hz); 81 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net, dự phòng (standby), 1500 rpm, công suất net)
-gộp	1104DE44TAG1	1104D-E44TAG1	Perkins	perkins	power	85 kWm	cùng số, tờ hãng ghi: 85 kWm (liên tục (prime), 60 Hz); 85 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net, liên tục (prime), 1800 rpm, công suất net)
-gộp	1104DE44TAG1	1104D-E44TAG1	Perkins	perkins	power	93 kWm	cùng số, tờ hãng ghi: 93 kWm (dự phòng (standby), 60 Hz); 93 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net, dự phòng (standby), 1800 rpm, công suất net)
-gộp	1104DE44TAG2	1104D-E44TAG2	Perkins	perkins	power	91 kWm	cùng số, tờ hãng ghi: 91 kWm (liên tục (prime), 50 Hz); 91 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net, liên tục (prime), 1500 rpm, công suất net)
-gộp	1104DE44TAG2	1104D-E44TAG2	Perkins	perkins	power	101 kWm	cùng số, tờ hãng ghi: 101 kWm (dự phòng (standby), 50 Hz); 101 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net, dự phòng (standby), 1500 rpm, công suất net)
-gộp	1104DE44TAG2	1104D-E44TAG2	Perkins	perkins	power	104 kWm	cùng số, tờ hãng ghi: 104 kWm (liên tục (prime), 60 Hz); 104 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net, liên tục (prime), 1800 rpm, công suất net)
-gộp	1104DE44TAG2	1104D-E44TAG2	Perkins	perkins	power	115 kWm	cùng số, tờ hãng ghi: 115 kWm (dự phòng (standby), 60 Hz); 115 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net, dự phòng (standby), 1800 rpm, công suất net)
+gộp	1104D44TG2	1104D-44TG2	Perkins	perkins	power	54 kWm	cùng số, tờ hãng ghi: 54 kWm (liên tục (prime), 1500 rpm, 50 Hz, công suất net); 54 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
+gộp	1104D44TG2	1104D-44TG2	Perkins	perkins	power	59 kWm	cùng số, tờ hãng ghi: 59 kWm (dự phòng (standby), 1500 rpm, 50 Hz, công suất net); 59 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
+gộp	1104D44TG3	1104D-44-TG3	Perkins	perkins	power	54 kWm	cùng số, tờ hãng ghi: 54 kWm (liên tục (prime), 1500 rpm, 50 Hz, công suất net); 54 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
+gộp	1104D44TG3	1104D-44-TG3	Perkins	perkins	power	59 kWm	cùng số, tờ hãng ghi: 59 kWm (dự phòng (standby), 1500 rpm, 50 Hz, công suất net); 59 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
+gộp	1104DE44TAG1	1104D-E44TAG1	Perkins	perkins	power	74 kWm	cùng số, tờ hãng ghi: 74 kWm (liên tục (prime), 50 Hz); 74 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
+gộp	1104DE44TAG1	1104D-E44TAG1	Perkins	perkins	power	81 kWm	cùng số, tờ hãng ghi: 81 kWm (dự phòng (standby), 50 Hz); 81 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
+gộp	1104DE44TAG1	1104D-E44TAG1	Perkins	perkins	power	85 kWm	cùng số, tờ hãng ghi: 85 kWm (liên tục (prime), 60 Hz); 85 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	1104DE44TAG1	1104D-E44TAG1	Perkins	perkins	power	93 kWm	cùng số, tờ hãng ghi: 93 kWm (dự phòng (standby), 60 Hz); 93 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
+gộp	1104DE44TAG2	1104D-E44TAG2	Perkins	perkins	power	91 kWm	cùng số, tờ hãng ghi: 91 kWm (liên tục (prime), 50 Hz); 91 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
+gộp	1104DE44TAG2	1104D-E44TAG2	Perkins	perkins	power	101 kWm	cùng số, tờ hãng ghi: 101 kWm (dự phòng (standby), 50 Hz); 101 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
+gộp	1104DE44TAG2	1104D-E44TAG2	Perkins	perkins	power	104 kWm	cùng số, tờ hãng ghi: 104 kWm (liên tục (prime), 60 Hz); 104 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	1104DE44TAG2	1104D-E44TAG2	Perkins	perkins	power	115 kWm	cùng số, tờ hãng ghi: 115 kWm (dự phòng (standby), 60 Hz); 115 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
 gộp	1106A70TAG2	1106A-70TAG2	Perkins	perkins	power	131 kWm	cùng số, tờ hãng ghi: 131 kWm (liên tục (prime), 50 Hz); 131 kW (liên tục (prime), 1500 rpm, công suất net)
 gộp	1106A70TAG2	1106A-70TAG2	Perkins	perkins	power	144 kWm	cùng số, tờ hãng ghi: 144 kWm (dự phòng (standby), 50 Hz); 144 kW (dự phòng (standby), 1500 rpm, công suất net)
 gộp	1106A70TAG2	1106A-70TAG2	Perkins	perkins	power	147 kWm	cùng số, tờ hãng ghi: 147 kWm (liên tục (prime), 60 Hz); 147 kW (liên tục (prime), 1800 rpm, công suất net)
@@ -53,20 +53,20 @@ gộp	1106A70TAG3	1106A-70TAG3	Perkins	perkins	power	175 kWm	cùng số, tờ h�
 gộp	1106A70TAG3	1106A-70TAG3	Perkins	perkins	power	192 kWm	cùng số, tờ hãng ghi: 192 kWm (dự phòng (standby), 60 Hz); 192 kW (dự phòng (standby), 1800 rpm, công suất net)
 gộp	1106A70TAG4	1106A-70TAG4	Perkins	perkins	power	174 kWm	cùng số, tờ hãng ghi: 174 kWm (liên tục (prime), 50 Hz); 174 kW (liên tục (prime), 1500 rpm, công suất net)
 gộp	1106A70TAG4	1106A-70TAG4	Perkins	perkins	power	191 kWm	cùng số, tờ hãng ghi: 191 kWm (dự phòng (standby), 50 Hz); 191 kW (dự phòng (standby), 1500 rpm, công suất net)
-gộp	1106DE70TAG2	1106D-E70TAG2	Perkins	perkins	power	129 kWm	cùng số, tờ hãng ghi: 129 kWm (liên tục (prime), 50 Hz); 129 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net, liên tục (prime), 1500 rpm, công suất net)
-gộp	1106DE70TAG2	1106D-E70TAG2	Perkins	perkins	power	143 kWm	cùng số, tờ hãng ghi: 143 kWm (dự phòng (standby), 50 Hz); 143 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net, dự phòng (standby), 1500 rpm, công suất net)
-gộp	1106DE70TAG2	1106D-E70TAG2	Perkins	perkins	power	145 kWm	cùng số, tờ hãng ghi: 145 kWm (liên tục (prime), 60 Hz); 145 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net, liên tục (prime), 1800 rpm, công suất net)
-gộp	1106DE70TAG2	1106D-E70TAG2	Perkins	perkins	power	161 kWm	cùng số, tờ hãng ghi: 161 kWm (dự phòng (standby), 60 Hz); 161 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net, dự phòng (standby), 1800 rpm, công suất net)
-gộp	1106DE70TAG3	1106D-E70TAG3	Perkins	perkins	power	141 kWm	cùng số, tờ hãng ghi: 141 kWm (liên tục (prime), 50 Hz); 141 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net, liên tục (prime), 1500 rpm, công suất net)
-gộp	1106DE70TAG3	1106D-E70TAG3	Perkins	perkins	power	156 kWm	cùng số, tờ hãng ghi: 156 kWm (dự phòng (standby), 50 Hz); 156 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net, dự phòng (standby), 1500 rpm, công suất net)
-gộp	1106DE70TAG3	1106D-E70TAG3	Perkins	perkins	power	157 kWm	cùng số, tờ hãng ghi: 157 kWm (liên tục (prime), 60 Hz); 157 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net, liên tục (prime), 1800 rpm, công suất net)
-gộp	1106DE70TAG3	1106D-E70TAG3	Perkins	perkins	power	173 kWm	cùng số, tờ hãng ghi: 173 kWm (dự phòng (standby), 60 Hz); 173 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net, dự phòng (standby), 1800 rpm, công suất net)
-gộp	1106DE70TAG4	1106D-E70TAG4	Perkins	perkins	power	165 kWm	cùng số, tờ hãng ghi: 165 kWm (liên tục (prime), 50 Hz); 165 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net, liên tục (prime), 1500 rpm, công suất net)
-gộp	1106DE70TAG4	1106D-E70TAG4	Perkins	perkins	power	180 kWm	cùng số, tờ hãng ghi: 180 kWm (liên tục (prime), 60 Hz); 180 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net, liên tục (prime), 1800 rpm, công suất net)
-gộp	1106DE70TAG4	1106D-E70TAG4	Perkins	perkins	power	182 kWm	cùng số, tờ hãng ghi: 182 kWm (dự phòng (standby), 50 Hz); 182 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net, dự phòng (standby), 1500 rpm, công suất net)
-gộp	1106DE70TAG4	1106D-E70TAG4	Perkins	perkins	power	199 kWm	cùng số, tờ hãng ghi: 199 kWm (dự phòng (standby), 60 Hz); 199 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net, dự phòng (standby), 1800 rpm, công suất net)
-gộp	1204JE44TTAG2	1204J-E44TTAG2	Perkins	perkins	power	110 kWm	cùng số, tờ hãng ghi: 110 kWm (liên tục (prime), 1800 rpm, công suất net, liên tục (prime), 60 Hz); 110 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
-gộp	1204JE44TTAG2	1204J-E44TTAG2	Perkins	perkins	power	122 kWm	cùng số, tờ hãng ghi: 122 kWm (dự phòng (standby), 1800 rpm, công suất net, dự phòng (standby), 60 Hz); 122 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
+gộp	1106DE70TAG2	1106D-E70TAG2	Perkins	perkins	power	129 kWm	cùng số, tờ hãng ghi: 129 kWm (liên tục (prime), 50 Hz); 129 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
+gộp	1106DE70TAG2	1106D-E70TAG2	Perkins	perkins	power	143 kWm	cùng số, tờ hãng ghi: 143 kWm (dự phòng (standby), 50 Hz); 143 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
+gộp	1106DE70TAG2	1106D-E70TAG2	Perkins	perkins	power	145 kWm	cùng số, tờ hãng ghi: 145 kWm (liên tục (prime), 60 Hz); 145 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	1106DE70TAG2	1106D-E70TAG2	Perkins	perkins	power	161 kWm	cùng số, tờ hãng ghi: 161 kWm (dự phòng (standby), 60 Hz); 161 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
+gộp	1106DE70TAG3	1106D-E70TAG3	Perkins	perkins	power	141 kWm	cùng số, tờ hãng ghi: 141 kWm (liên tục (prime), 50 Hz); 141 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
+gộp	1106DE70TAG3	1106D-E70TAG3	Perkins	perkins	power	156 kWm	cùng số, tờ hãng ghi: 156 kWm (dự phòng (standby), 50 Hz); 156 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
+gộp	1106DE70TAG3	1106D-E70TAG3	Perkins	perkins	power	157 kWm	cùng số, tờ hãng ghi: 157 kWm (liên tục (prime), 60 Hz); 157 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	1106DE70TAG3	1106D-E70TAG3	Perkins	perkins	power	173 kWm	cùng số, tờ hãng ghi: 173 kWm (dự phòng (standby), 60 Hz); 173 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
+gộp	1106DE70TAG4	1106D-E70TAG4	Perkins	perkins	power	165 kWm	cùng số, tờ hãng ghi: 165 kWm (liên tục (prime), 50 Hz); 165 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
+gộp	1106DE70TAG4	1106D-E70TAG4	Perkins	perkins	power	180 kWm	cùng số, tờ hãng ghi: 180 kWm (liên tục (prime), 60 Hz); 180 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	1106DE70TAG4	1106D-E70TAG4	Perkins	perkins	power	182 kWm	cùng số, tờ hãng ghi: 182 kWm (dự phòng (standby), 50 Hz); 182 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
+gộp	1106DE70TAG4	1106D-E70TAG4	Perkins	perkins	power	199 kWm	cùng số, tờ hãng ghi: 199 kWm (dự phòng (standby), 60 Hz); 199 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
+gộp	1204JE44TTAG2	1204J-E44TTAG2	Perkins	perkins	power	110 kWm	cùng số, tờ hãng ghi: 110 kWm (liên tục (prime), 1800 rpm, 60 Hz, công suất net); 110 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	1204JE44TTAG2	1204J-E44TTAG2	Perkins	perkins	power	122 kWm	cùng số, tờ hãng ghi: 122 kWm (dự phòng (standby), 1800 rpm, 60 Hz, công suất net); 122 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
 gộp	1206DE70TTAG1	1206D-E70TTAG1	Perkins	perkins	power	202 kWm	cùng số, tờ hãng ghi: 202 kWm (liên tục (prime), 60 Hz); 202 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
 gộp	1206DE70TTAG1	1206D-E70TTAG1	Perkins	perkins	power	224 kWm	cùng số, tờ hãng ghi: 224 kWm (dự phòng (standby), 60 Hz); 224 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
 gộp	1206DE70TTAG3	1206D-E70TTAG3	Perkins	perkins	power	218 kWm	cùng số, tờ hãng ghi: 218 kWm (liên tục (prime), 50 Hz); 218 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
@@ -101,16 +101,16 @@ gộp	1706AE93TAG2	1706A-E93TAG2	Perkins	perkins	power	302 kWm	cùng số, tờ 
 gộp	1706AE93TAG2	1706A-E93TAG2	Perkins	perkins	power	311 kWm	cùng số, tờ hãng ghi: 311 kWm (liên tục (prime), 60 Hz); 311 kW (liên tục (prime), 1800 rpm, công suất net)
 gộp	1706AE93TAG2	1706A-E93TAG2	Perkins	perkins	power	334 kWm	cùng số, tờ hãng ghi: 334 kWm (dự phòng (standby), 50 Hz); 334 kW (dự phòng (standby), 1500 rpm, công suất net)
 gộp	1706AE93TAG2	1706A-E93TAG2	Perkins	perkins	power	343 kWm	cùng số, tờ hãng ghi: 343 kWm (dự phòng (standby), 60 Hz); 343 kW (dự phòng (standby), 1800 rpm, công suất net)
-gộp	1706DE93TAG1	1706D-E93TAG1	Perkins	perkins	power	254 kWm	cùng số, tờ hãng ghi: 254 kWm (liên tục (prime), 60 Hz); 254 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net, liên tục (prime), 1800 rpm, công suất net)
-gộp	1706DE93TAG1	1706D-E93TAG1	Perkins	perkins	power	281 kWm	cùng số, tờ hãng ghi: 281 kWm (dự phòng (standby), 60 Hz); 281 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net, dự phòng (standby), 1800 rpm, công suất net)
-gộp	1706DE93TAG2	1706D-E93TAG2	Perkins	perkins	power	309 kWm	cùng số, tờ hãng ghi: 309 kWm (liên tục (prime), 60 Hz); 309 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net, liên tục (prime), 1800 rpm, công suất net)
-gộp	1706DE93TAG2	1706D-E93TAG2	Perkins	perkins	power	341 kWm	cùng số, tờ hãng ghi: 341 kWm (dự phòng (standby), 60 Hz); 341 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net, dự phòng (standby), 1800 rpm, công suất net)
+gộp	1706DE93TAG1	1706D-E93TAG1	Perkins	perkins	power	254 kWm	cùng số, tờ hãng ghi: 254 kWm (liên tục (prime), 60 Hz); 254 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	1706DE93TAG1	1706D-E93TAG1	Perkins	perkins	power	281 kWm	cùng số, tờ hãng ghi: 281 kWm (dự phòng (standby), 60 Hz); 281 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
+gộp	1706DE93TAG2	1706D-E93TAG2	Perkins	perkins	power	309 kWm	cùng số, tờ hãng ghi: 309 kWm (liên tục (prime), 60 Hz); 309 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	1706DE93TAG2	1706D-E93TAG2	Perkins	perkins	power	341 kWm	cùng số, tờ hãng ghi: 341 kWm (dự phòng (standby), 60 Hz); 341 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
 gộp	1706JE93TAG1	1706J-E93TAG1	Perkins	perkins	power	221 kWm	cùng số, tờ hãng ghi: 221 kWm (liên tục (prime), 50 Hz); 221 kW (liên tục (prime), 1500 rpm, công suất net)
 gộp	1706JE93TAG1	1706J-E93TAG1	Perkins	perkins	power	244 kWm	cùng số, tờ hãng ghi: 244 kWm (dự phòng (standby), 50 Hz); 244 kW (dự phòng (standby), 1500 rpm, công suất net)
-gộp	1706JE93TAG2	1706J-E93TAG2	Perkins	perkins	power	265 kWm	cùng số, tờ hãng ghi: 265 kWm (liên tục (prime), 50 Hz); 265 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net, liên tục (prime), 1500 rpm, công suất net)
-gộp	1706JE93TAG2	1706J-E93TAG2	Perkins	perkins	power	291 kWm	cùng số, tờ hãng ghi: 291 kWm (liên tục (prime), 60 Hz); 291 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net, liên tục (prime), 1800 rpm, công suất net)
-gộp	1706JE93TAG2	1706J-E93TAG2	Perkins	perkins	power	292 kWm	cùng số, tờ hãng ghi: 292 kWm (dự phòng (standby), 50 Hz); 292 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net, dự phòng (standby), 1500 rpm, công suất net)
-gộp	1706JE93TAG2	1706J-E93TAG2	Perkins	perkins	power	321 kWm	cùng số, tờ hãng ghi: 321 kWm (dự phòng (standby), 60 Hz); 321 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net, dự phòng (standby), 1800 rpm, công suất net)
+gộp	1706JE93TAG2	1706J-E93TAG2	Perkins	perkins	power	265 kWm	cùng số, tờ hãng ghi: 265 kWm (liên tục (prime), 50 Hz); 265 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
+gộp	1706JE93TAG2	1706J-E93TAG2	Perkins	perkins	power	291 kWm	cùng số, tờ hãng ghi: 291 kWm (liên tục (prime), 60 Hz); 291 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	1706JE93TAG2	1706J-E93TAG2	Perkins	perkins	power	292 kWm	cùng số, tờ hãng ghi: 292 kWm (dự phòng (standby), 50 Hz); 292 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
+gộp	1706JE93TAG2	1706J-E93TAG2	Perkins	perkins	power	321 kWm	cùng số, tờ hãng ghi: 321 kWm (dự phòng (standby), 60 Hz); 321 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
 gộp	2206AE13TAG2	2206A-E13TAG2	Perkins	perkins	power	305 kWm	cùng số, tờ hãng ghi: 305 kWm (liên tục (prime), 50 Hz); 305 kW (liên tục (prime), 1500 rpm, công suất net)
 gộp	2206AE13TAG2	2206A-E13TAG2	Perkins	perkins	power	381 kWm	cùng số, tờ hãng ghi: 381 kWm (dự phòng (standby), 60 Hz); 381 kW (dự phòng (standby), 1800 rpm, công suất net)
 gộp	2206AE13TAG3	2206A-E13TAG3	Perkins	perkins	power	381 kWm	cùng số, tờ hãng ghi: 381 kWm (dự phòng (standby), 60 Hz); 381 kW (dự phòng (standby), 1800 rpm, công suất net)
@@ -118,43 +118,43 @@ gộp	2206AE13TAG3	2206A-E13TAG3	Perkins	perkins	power	392 kWm	cùng số, tờ 
 gộp	2206AE13TAG5	2206A-E13TAG5	Perkins	perkins	power	381 kWm	cùng số, tờ hãng ghi: 381 kWm (dự phòng (standby), 60 Hz); 381 kW (dự phòng (standby), 1800 rpm, công suất net)
 gộp	2206AE13TAG6	2206A-E13TAG6	Perkins	perkins	power	381 kWm	cùng số, tờ hãng ghi: 381 kWm (liên tục (prime), 60 Hz); 381 kW (liên tục (prime), 1800 rpm, công suất net)
 gộp	2206AE13TAG6	2206A-E13TAG6	Perkins	perkins	power	435 kWm	cùng số, tờ hãng ghi: 435 kWm (dự phòng (standby), 60 Hz); 435 kW (dự phòng (standby), 1800 rpm, công suất net)
-gộp	2206CE13TAG2	2206C-E13TAG2	Perkins	perkins	power	305 kWm	cùng số, tờ hãng ghi: 305 kWm (liên tục (prime), 50 Hz); 305 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net, liên tục (prime), 1500 rpm, công suất net)
-gộp	2206CE13TAG3	2206C-E13TAG3	Perkins	perkins	power	392 kWm	cùng số, tờ hãng ghi: 392 kWm (dự phòng (standby), 50 Hz); 392 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net, dự phòng (standby), 1500 rpm, công suất net)
-gộp	2206DE13TAG2	2206D-E13TAG2	Perkins	perkins	power	349 kWm	cùng số, tờ hãng ghi: 349 kWm (liên tục (prime), 60 Hz); 349 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net, liên tục (prime), 1800 rpm, công suất net)
-gộp	2206DE13TAG2	2206D-E13TAG2	Perkins	perkins	power	381 kWm	cùng số, tờ hãng ghi: 381 kWm (dự phòng (standby), 60 Hz); 381 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net, dự phòng (standby), 1800 rpm, công suất net)
-gộp	2206DE13TAG3	2206D-E13TAG3	Perkins	perkins	power	381 kWm	cùng số, tờ hãng ghi: 381 kWm (liên tục (prime), 60 Hz); 381 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net, liên tục (prime), 1800 rpm, công suất net)
-gộp	2206DE13TAG3	2206D-E13TAG3	Perkins	perkins	power	435 kWm	cùng số, tờ hãng ghi: 435 kWm (dự phòng (standby), 60 Hz); 435 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net, dự phòng (standby), 1800 rpm, công suất net)
+gộp	2206CE13TAG2	2206C-E13TAG2	Perkins	perkins	power	305 kWm	cùng số, tờ hãng ghi: 305 kWm (liên tục (prime), 50 Hz); 305 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
+gộp	2206CE13TAG3	2206C-E13TAG3	Perkins	perkins	power	392 kWm	cùng số, tờ hãng ghi: 392 kWm (dự phòng (standby), 50 Hz); 392 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
+gộp	2206DE13TAG2	2206D-E13TAG2	Perkins	perkins	power	349 kWm	cùng số, tờ hãng ghi: 349 kWm (liên tục (prime), 60 Hz); 349 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	2206DE13TAG2	2206D-E13TAG2	Perkins	perkins	power	381 kWm	cùng số, tờ hãng ghi: 381 kWm (dự phòng (standby), 60 Hz); 381 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
+gộp	2206DE13TAG3	2206D-E13TAG3	Perkins	perkins	power	381 kWm	cùng số, tờ hãng ghi: 381 kWm (liên tục (prime), 60 Hz); 381 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	2206DE13TAG3	2206D-E13TAG3	Perkins	perkins	power	435 kWm	cùng số, tờ hãng ghi: 435 kWm (dự phòng (standby), 60 Hz); 435 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
 gộp	2406JE13TAG3	2406J-E13TAG3	Perkins	perkins	power	364 kWm	cùng số, tờ hãng ghi: 364 kWm (liên tục (prime), 60 Hz); 364 kW (liên tục (prime), 1800 rpm, công suất net)
 gộp	2406JE13TAG3	2406J-E13TAG3	Perkins	perkins	power	403 kWm	cùng số, tờ hãng ghi: 403 kWm (dự phòng (standby), 60 Hz); 403 kW (dự phòng (standby), 1800 rpm, công suất net)
-gộp	2506CE15TAG1	2506C-E15TAG1	Perkins	perkins	power	396 kWm	cùng số, tờ hãng ghi: 396 kWm (liên tục (prime), 1500 rpm, công suất net, liên tục (prime), 50 Hz); 396 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
-gộp	2506CE15TAG1	2506C-E15TAG1	Perkins	perkins	power	435 kWm	cùng số, tờ hãng ghi: 435 kWm (dự phòng (standby), 1500 rpm, công suất net, dự phòng (standby), 50 Hz); 435 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
-gộp	2506CE15TAG2	2506C-E15TAG2	Perkins	perkins	power	435 kWm	cùng số, tờ hãng ghi: 435 kWm (liên tục (prime), 1500 rpm, công suất net, liên tục (prime), 50 Hz); 435 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
-gộp	2506CE15TAG2	2506C-E15TAG2	Perkins	perkins	power	478 kWm	cùng số, tờ hãng ghi: 478 kWm (dự phòng (standby), 1500 rpm, công suất net, dự phòng (standby), 50 Hz); 478 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
-gộp	2506CE15TAG3	2506C-E15TAG3	Perkins	perkins	power	509 kWm	cùng số, tờ hãng ghi: 509 kWm (liên tục (prime), 1800 rpm, công suất net, liên tục (prime), 60 Hz); 509 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
-gộp	2506CE15TAG3	2506C-E15TAG3	Perkins	perkins	power	562 kWm	cùng số, tờ hãng ghi: 562 kWm (dự phòng (standby), 1800 rpm, công suất net, dự phòng (standby), 60 Hz); 562 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
-gộp	2506DE15TAG1	2506D-E15TAG1	Perkins	perkins	power	435 kWm	cùng số, tờ hãng ghi: 435 kWm (liên tục (prime), 1800 rpm, công suất net, liên tục (prime), 60 Hz); 435 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
-gộp	2506DE15TAG1	2506D-E15TAG1	Perkins	perkins	power	490 kWm	cùng số, tờ hãng ghi: 490 kWm (dự phòng (standby), 1800 rpm, công suất net, dự phòng (standby), 60 Hz); 490 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
+gộp	2506CE15TAG1	2506C-E15TAG1	Perkins	perkins	power	396 kWm	cùng số, tờ hãng ghi: 396 kWm (liên tục (prime), 1500 rpm, 50 Hz, công suất net); 396 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
+gộp	2506CE15TAG1	2506C-E15TAG1	Perkins	perkins	power	435 kWm	cùng số, tờ hãng ghi: 435 kWm (dự phòng (standby), 1500 rpm, 50 Hz, công suất net); 435 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
+gộp	2506CE15TAG2	2506C-E15TAG2	Perkins	perkins	power	435 kWm	cùng số, tờ hãng ghi: 435 kWm (liên tục (prime), 1500 rpm, 50 Hz, công suất net); 435 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
+gộp	2506CE15TAG2	2506C-E15TAG2	Perkins	perkins	power	478 kWm	cùng số, tờ hãng ghi: 478 kWm (dự phòng (standby), 1500 rpm, 50 Hz, công suất net); 478 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
+gộp	2506CE15TAG3	2506C-E15TAG3	Perkins	perkins	power	509 kWm	cùng số, tờ hãng ghi: 509 kWm (liên tục (prime), 1800 rpm, 60 Hz, công suất net); 509 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	2506CE15TAG3	2506C-E15TAG3	Perkins	perkins	power	562 kWm	cùng số, tờ hãng ghi: 562 kWm (dự phòng (standby), 1800 rpm, 60 Hz, công suất net); 562 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
+gộp	2506DE15TAG1	2506D-E15TAG1	Perkins	perkins	power	435 kWm	cùng số, tờ hãng ghi: 435 kWm (liên tục (prime), 1800 rpm, 60 Hz, công suất net); 435 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	2506DE15TAG1	2506D-E15TAG1	Perkins	perkins	power	490 kWm	cùng số, tờ hãng ghi: 490 kWm (dự phòng (standby), 1800 rpm, 60 Hz, công suất net); 490 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
 gộp	2506DE15TAG2	2506D-E15TAG2	Perkins	perkins	power	435 kWm	cùng số, tờ hãng ghi: 435 kWm (liên tục (prime), 1500 rpm, công suất net); 435 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
 gộp	2506DE15TAG2	2506D-E15TAG2	Perkins	perkins	power	478 kWm	cùng số, tờ hãng ghi: 478 kWm (dự phòng (standby), 1500 rpm, công suất net); 478 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
-gộp	2806CE18TAG1A	2806C-E18TAG1A	Perkins	perkins	power	514 kWm	cùng số, tờ hãng ghi: 514 kWm (liên tục (prime), 1500 rpm, công suất net, liên tục (prime), 50 Hz); 514 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net, liên tục (prime), 1500 rpm, công suất net)
+gộp	2806CE18TAG1A	2806C-E18TAG1A	Perkins	perkins	power	514 kWm	cùng số, tờ hãng ghi: 514 kWm (liên tục (prime), 1500 rpm, 50 Hz, công suất net); 514 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
 gộp	2806CE18TAG1A	2806C-E18TAG1A	Perkins	perkins	power	543 kWm	cùng số, tờ hãng ghi: 543 kWm (liên tục (prime), 1800 rpm, công suất net); 543 kW (liên tục (prime), 1800 rpm, công suất net)
-gộp	2806CE18TAG1A	2806C-E18TAG1A	Perkins	perkins	power	565 kWm	cùng số, tờ hãng ghi: 565 kWm (dự phòng (standby), 1500 rpm, công suất net, dự phòng (standby), 50 Hz); 565 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net, dự phòng (standby), 1500 rpm, công suất net)
+gộp	2806CE18TAG1A	2806C-E18TAG1A	Perkins	perkins	power	565 kWm	cùng số, tờ hãng ghi: 565 kWm (dự phòng (standby), 1500 rpm, 50 Hz, công suất net); 565 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
 gộp	2806CE18TAG1A	2806C-E18TAG1A	Perkins	perkins	power	598 kWm	cùng số, tờ hãng ghi: 598 kWm (dự phòng (standby), 1800 rpm, công suất net); 598 kW (dự phòng (standby), 1800 rpm, công suất net)
 gộp	2806CE18TAG3	2806C-E18TAG3	Perkins	perkins	power	522 kWm	cùng số, tờ hãng ghi: 522 kWm (liên tục (prime), 1500 rpm, công suất net); 522 kW (liên tục (prime), 1500 rpm, công suất net)
 gộp	2806CE18TAG3	2806C-E18TAG3	Perkins	perkins	power	565 kWm	cùng số, tờ hãng ghi: 565 kWm (dự phòng (standby), 1500 rpm, công suất net); 565 kW (dự phòng (standby), 1500 rpm, công suất net)
-gộp	2806CE18TAG3	2806C-E18TAG3	Perkins	perkins	power	592 kWm	cùng số, tờ hãng ghi: 592 kWm (liên tục (prime), 1800 rpm, công suất net, liên tục (prime), 60 Hz); 592 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net, liên tục (prime), 1800 rpm, công suất net)
-gộp	2806CE18TAG3	2806C-E18TAG3	Perkins	perkins	power	652 kWm	cùng số, tờ hãng ghi: 652 kWm (dự phòng (standby), 1800 rpm, công suất net, dự phòng (standby), 60 Hz); 652 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net, dự phòng (standby), 1800 rpm, công suất net)
-gộp	2806CE18TTAG6	2806C-E18TTAG6	Perkins	perkins	power	685 kWm	cùng số, tờ hãng ghi: 685 kWm (liên tục (prime), 1800 rpm, công suất net, liên tục (prime), 60 Hz); 685 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
-gộp	2806CE18TTAG6	2806C-E18TTAG6	Perkins	perkins	power	754 kWm	cùng số, tờ hãng ghi: 754 kWm (dự phòng (standby), 1800 rpm, công suất net, dự phòng (standby), 60 Hz); 754 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
-gộp	2806CE18TTAG7	2806C-E18TTAG7	Perkins	perkins	power	716 kWm	cùng số, tờ hãng ghi: 716 kWm (liên tục (prime), 1800 rpm, công suất net, liên tục (prime), 60 Hz); 716 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
-gộp	2806CE18TTAG7	2806C-E18TTAG7	Perkins	perkins	power	790 kWm	cùng số, tờ hãng ghi: 790 kWm (dự phòng (standby), 1800 rpm, công suất net, dự phòng (standby), 60 Hz); 790 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
+gộp	2806CE18TAG3	2806C-E18TAG3	Perkins	perkins	power	592 kWm	cùng số, tờ hãng ghi: 592 kWm (liên tục (prime), 1800 rpm, 60 Hz, công suất net); 592 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	2806CE18TAG3	2806C-E18TAG3	Perkins	perkins	power	652 kWm	cùng số, tờ hãng ghi: 652 kWm (dự phòng (standby), 1800 rpm, 60 Hz, công suất net); 652 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
+gộp	2806CE18TTAG6	2806C-E18TTAG6	Perkins	perkins	power	685 kWm	cùng số, tờ hãng ghi: 685 kWm (liên tục (prime), 1800 rpm, 60 Hz, công suất net); 685 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	2806CE18TTAG6	2806C-E18TTAG6	Perkins	perkins	power	754 kWm	cùng số, tờ hãng ghi: 754 kWm (dự phòng (standby), 1800 rpm, 60 Hz, công suất net); 754 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
+gộp	2806CE18TTAG7	2806C-E18TTAG7	Perkins	perkins	power	716 kWm	cùng số, tờ hãng ghi: 716 kWm (liên tục (prime), 1800 rpm, 60 Hz, công suất net); 716 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	2806CE18TTAG7	2806C-E18TTAG7	Perkins	perkins	power	790 kWm	cùng số, tờ hãng ghi: 790 kWm (dự phòng (standby), 1800 rpm, 60 Hz, công suất net); 790 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
 gộp	2806DE18TAG1A	2806D-E18TAG1A	Perkins	perkins	power	522 kWm	cùng số, tờ hãng ghi: 522 kWm (liên tục (prime), 1500 rpm, công suất net); 522 kW (liên tục (prime), 1500 rpm, 50 Hz, công suất net)
 gộp	2806FAE18TAG2	2806FA-E18TAG2	Perkins	perkins	power	547 kWm	cùng số, tờ hãng ghi: 547 kWm (liên tục (prime), 50 Hz); 547 kW (liên tục (prime), 1500 rpm, công suất net)
 gộp	2806FAE18TAG2	2806FA-E18TAG2	Perkins	perkins	power	602 kWm	cùng số, tờ hãng ghi: 602 kWm (dự phòng (standby), 50 Hz); 602 kW (dự phòng (standby), 1500 rpm, công suất net)
-gộp	2806FE18TAG1	2806F-E18TAG1	Perkins	perkins	power	475 kWm	cùng số, tờ hãng ghi: 475 kWm (liên tục (prime), 1800 rpm, công suất net, liên tục (prime), 60 Hz); 475 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
-gộp	2806FE18TAG1	2806F-E18TAG1	Perkins	perkins	power	529 kWm	cùng số, tờ hãng ghi: 529 kWm (dự phòng (standby), 1800 rpm, công suất net, dự phòng (standby), 60 Hz); 529 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
+gộp	2806FE18TAG1	2806F-E18TAG1	Perkins	perkins	power	475 kWm	cùng số, tờ hãng ghi: 475 kWm (liên tục (prime), 1800 rpm, 60 Hz, công suất net); 475 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
+gộp	2806FE18TAG1	2806F-E18TAG1	Perkins	perkins	power	529 kWm	cùng số, tờ hãng ghi: 529 kWm (dự phòng (standby), 1800 rpm, 60 Hz, công suất net); 529 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
 gộp	2806JE18TAG1	2806J-E18TAG1	Perkins	perkins	power	479 kWm	cùng số, tờ hãng ghi: 479 kWm (liên tục (prime), 50 Hz); 479 kW (liên tục (prime), 1500 rpm, công suất net)
-gộp	2806JE18TAG1	2806J-E18TAG1	Perkins	perkins	power	530 kWm	cùng số, tờ hãng ghi: 530 kWm (dự phòng (standby), 50 Hz); 530 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net, dự phòng (standby), 1500 rpm, công suất net)
+gộp	2806JE18TAG1	2806J-E18TAG1	Perkins	perkins	power	530 kWm	cùng số, tờ hãng ghi: 530 kWm (dự phòng (standby), 50 Hz); 530 kW (dự phòng (standby), 1500 rpm, 50 Hz, công suất net)
 gộp	400830TAG1	4008-30TAG1	Perkins	perkins	power	758 kWm	cùng số, tờ hãng ghi: 758 kWm (liên tục (prime), 50 Hz); 758 kW (liên tục (prime), 1500 rpm, công suất net)
 gộp	400830TAG1	4008-30TAG1	Perkins	perkins	power	842 kWm	cùng số, tờ hãng ghi: 842 kWm (dự phòng (standby), 50 Hz); 842 kW (dự phòng (standby), 1500 rpm, công suất net)
 gộp	400830TAG2	4008-30TAG2	Perkins	perkins	power	851 kWm	cùng số, tờ hãng ghi: 851 kWm (liên tục (prime), 50 Hz); 851 kW (liên tục (prime), 1500 rpm, công suất net)
@@ -201,9 +201,9 @@ gộp	5008AE30TAG2	5008A-E30TAG2	Perkins	perkins	power	957 kWm	cùng số, tờ 
 gộp	5008AE30TAG3	5008A-E30TAG3	Perkins	perkins	power	957 kWm	cùng số, tờ hãng ghi: 957 kWm (liên tục (prime), 50 Hz); 957 kW (liên tục (prime), 1500 rpm, công suất net)
 gộp	5008AE30TAG3	5008A-E30TAG3	Perkins	perkins	power	1064 kWm	cùng số, tờ hãng ghi: 1064 kWm (dự phòng (standby), 50 Hz); 1064 kW (dự phòng (standby), 1500 rpm, công suất net)
 gộp	5008CE30TAG4	5008C-E30TAG4	Perkins	perkins	power	853 kWm	cùng số, tờ hãng ghi: 853 kWm (liên tục (prime), 60 Hz); 853 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
-gộp	5008CE30TAG4	5008C-E30TAG4	Perkins	perkins	power	947 kWm	cùng số, tờ hãng ghi: 947 kWm (dự phòng (standby), 1800 rpm, công suất net, dự phòng (standby), 60 Hz); 947 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
+gộp	5008CE30TAG4	5008C-E30TAG4	Perkins	perkins	power	947 kWm	cùng số, tờ hãng ghi: 947 kWm (dự phòng (standby), 1800 rpm, 60 Hz, công suất net); 947 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
 gộp	5008CE30TAG5	5008C-E30TAG5	Perkins	perkins	power	947 kWm	cùng số, tờ hãng ghi: 947 kWm (liên tục (prime), 60 Hz); 947 kW (liên tục (prime), 1800 rpm, 60 Hz, công suất net)
-gộp	5008CE30TAG5	5008C-E30TAG5	Perkins	perkins	power	1053 kWm	cùng số, tờ hãng ghi: 1053 kWm (dự phòng (standby), 1800 rpm, công suất net, dự phòng (standby), 60 Hz); 1053 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
+gộp	5008CE30TAG5	5008C-E30TAG5	Perkins	perkins	power	1053 kWm	cùng số, tờ hãng ghi: 1053 kWm (dự phòng (standby), 1800 rpm, 60 Hz, công suất net); 1053 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)
 gộp	5012ACE46TAG1	5012AC-E46TAG1	Perkins	perkins	power	1074 kWm	cùng số, tờ hãng ghi: 1074 kWm (liên tục (prime), 50 Hz); 1074 kW (liên tục (prime), 1500 rpm, công suất net)
 gộp	5012ACE46TAG1	5012AC-E46TAG1	Perkins	perkins	power	1179 kWm	cùng số, tờ hãng ghi: 1179 kWm (dự phòng (standby), 50 Hz); 1179 kW (dự phòng (standby), 1500 rpm, công suất net)
 gộp	5012ACE46TAG2	5012AC-E46TAG2	Perkins	perkins	power	1137 kWm	cùng số, tờ hãng ghi: 1137 kWm (liên tục (prime), 50 Hz); 1137 kW (liên tục (prime), 1500 rpm, công suất net)
@@ -226,14 +226,14 @@ gộp	904JE36TAG1	904J-E36TAG1	Perkins	perkins	power	51 kWm	cùng số, tờ hã
 gộp	904JE36TAG1	904J-E36TAG1	Perkins	perkins	power	53 kWm	cùng số, tờ hãng ghi: 53 kWm (dự phòng (standby), 50 Hz); 53 kW (dự phòng (standby), 1500 rpm, công suất net)
 gộp	904JE36TAG3	904J-E36TAG3	Perkins	perkins	power	53 kWm	cùng số, tờ hãng ghi: 53 kWm (liên tục (prime), 50 Hz); 53 kW (liên tục (prime), 1500 rpm, công suất net)
 gộp	904JE36TAG3	904J-E36TAG3	Perkins	perkins	power	58 kWm	cùng số, tờ hãng ghi: 58 kWm (dự phòng (standby), 50 Hz); 58 kW (dự phòng (standby), 1500 rpm, công suất net)
+cùng số, để riêng	1103A33G	1103A-33G	Perkins	perkins	sheet:coolant	10,2 L	số của hãng perkins
 cùng số, để riêng	1103A33G	1103A-33G	Perkins	perkins	sheet:coolant	10.2 (2.7)	số của hãng perkins; chữ nguồn, chưa đọc ra số
-cùng số, để riêng	1103A33G	1103A-33G	Perkins	perkins	sheet:coolant	10.2 litres	số của hãng perkins; chữ nguồn, chưa đọc ra số
+cùng số, để riêng	1103A33TG1	1103A-33TG1	Perkins	perkins	sheet:coolant	10,2 L	số của hãng perkins
 cùng số, để riêng	1103A33TG1	1103A-33TG1	Perkins	perkins	sheet:coolant	10.2 (2.7)	số của hãng perkins; chữ nguồn, chưa đọc ra số
-cùng số, để riêng	1103A33TG1	1103A-33TG1	Perkins	perkins	sheet:coolant	10.2 litres	số của hãng perkins; chữ nguồn, chưa đọc ra số
+cùng số, để riêng	1103A33TG2	1103A-33TG2	Perkins	perkins	sheet:coolant	10,2 L	số của hãng perkins
 cùng số, để riêng	1103A33TG2	1103A-33TG2	Perkins	perkins	sheet:coolant	10.2 (2.7)	số của hãng perkins; chữ nguồn, chưa đọc ra số
-cùng số, để riêng	1103A33TG2	1103A-33TG2	Perkins	perkins	sheet:coolant	10.2 litres	số của hãng perkins; chữ nguồn, chưa đọc ra số
+cùng số, để riêng	1104C44TAG2	1104C-44TAG2	Perkins	perkins	sheet:coolant	12,6 L	số của hãng perkins
 cùng số, để riêng	1104C44TAG2	1104C-44TAG2	Perkins	perkins	sheet:coolant	12.6 (3.3)	số của hãng perkins; chữ nguồn, chưa đọc ra số
-cùng số, để riêng	1104C44TAG2	1104C-44TAG2	Perkins	perkins	sheet:coolant	12.6 litres	số của hãng perkins; chữ nguồn, chưa đọc ra số
 cùng số, để riêng	1706AE93TAG1	1706A-E93TAG1	Perkins	perkins	power	304 kWm	
 cùng số, để riêng	1706AE93TAG1	1706A-E93TAG1	Perkins	perkins	power	304 kW	điều kiện: dự phòng (standby), 1500 rpm, công suất gross
 cùng số, để riêng	2206AE13TAG2	2206A-E13TAG2	Perkins	perkins	power	349 kWm	điều kiện: dự phòng (standby), 50 Hz
@@ -242,20 +242,20 @@ cùng số, để riêng	2206AE13TAG3	2206A-E13TAG3	Perkins	perkins	power	349 kW
 cùng số, để riêng	2206AE13TAG3	2206A-E13TAG3	Perkins	perkins	power	349 kW	điều kiện: liên tục (prime), 1500 rpm, công suất net, liên tục (prime), 1800 rpm, công suất net
 cùng số, để riêng	2206AE13TAG5	2206A-E13TAG5	Perkins	perkins	power	349 kWm	điều kiện: liên tục (prime), 60 Hz
 cùng số, để riêng	2206AE13TAG5	2206A-E13TAG5	Perkins	perkins	power	349 kW	điều kiện: dự phòng (standby), 1500 rpm, công suất net, liên tục (prime), 1800 rpm, công suất net
+cùng số, để riêng	2206AE13TAG5	2206A-E13TAG5	Perkins	perkins	sheet:oil	40 L	số của hãng perkins
 cùng số, để riêng	2206AE13TAG5	2206A-E13TAG5	Perkins	perkins	sheet:oil	40 (10.6)	số của hãng perkins; chữ nguồn, chưa đọc ra số
-cùng số, để riêng	2206AE13TAG5	2206A-E13TAG5	Perkins	perkins	sheet:oil	40 litres	số của hãng perkins; chữ nguồn, chưa đọc ra số
+cùng số, để riêng	2206AE13TAG6	2206A-E13TAG6	Perkins	perkins	sheet:oil	40 L	số của hãng perkins
 cùng số, để riêng	2206AE13TAG6	2206A-E13TAG6	Perkins	perkins	sheet:oil	40 (10.6)	số của hãng perkins; chữ nguồn, chưa đọc ra số
-cùng số, để riêng	2206AE13TAG6	2206A-E13TAG6	Perkins	perkins	sheet:oil	40 litres	số của hãng perkins; chữ nguồn, chưa đọc ra số
 cùng số, để riêng	2206CE13TAG2	2206C-E13TAG2	Perkins	perkins	power	349 kW	điều kiện: dự phòng (standby), 1500 rpm, 50 Hz, công suất net, dự phòng (standby), 1500 rpm, công suất net, liên tục (prime), 1800 rpm, công suất net
 cùng số, để riêng	2206CE13TAG2	2206C-E13TAG2	Perkins	perkins	power	349 kWm	điều kiện: dự phòng (standby), 50 Hz
 cùng số, để riêng	2206CE13TAG3	2206C-E13TAG3	Perkins	perkins	power	349 kW	điều kiện: liên tục (prime), 1500 rpm, 50 Hz, công suất net, liên tục (prime), 1500 rpm, công suất net, liên tục (prime), 1800 rpm, công suất net
 cùng số, để riêng	2206CE13TAG3	2206C-E13TAG3	Perkins	perkins	power	349 kWm	điều kiện: liên tục (prime), 50 Hz
+cùng số, để riêng	2806AE18TAG1A	2806A-E18TAG1A	Perkins	perkins	sheet:coolant	61 L	số của hãng perkins
 cùng số, để riêng	2806AE18TAG1A	2806A-E18TAG1A	Perkins	perkins	sheet:coolant	61 (16.1)	số của hãng perkins; chữ nguồn, chưa đọc ra số
-cùng số, để riêng	2806AE18TAG1A	2806A-E18TAG1A	Perkins	perkins	sheet:coolant	61 litres	số của hãng perkins; chữ nguồn, chưa đọc ra số
+cùng số, để riêng	2806AE18TAG1A	2806A-E18TAG1A	Perkins	perkins	sheet:oil	62 L	số của hãng perkins
 cùng số, để riêng	2806AE18TAG1A	2806A-E18TAG1A	Perkins	perkins	sheet:oil	62 (16.4)	số của hãng perkins; chữ nguồn, chưa đọc ra số
-cùng số, để riêng	2806AE18TAG1A	2806A-E18TAG1A	Perkins	perkins	sheet:oil	62 litres	số của hãng perkins; chữ nguồn, chưa đọc ra số
+cùng số, để riêng	2806AE18TAG2	2806A-E18TAG2	Perkins	perkins	sheet:coolant	61 L	số của hãng perkins
 cùng số, để riêng	2806AE18TAG2	2806A-E18TAG2	Perkins	perkins	sheet:coolant	61 (16.1)	số của hãng perkins; chữ nguồn, chưa đọc ra số
-cùng số, để riêng	2806AE18TAG2	2806A-E18TAG2	Perkins	perkins	sheet:coolant	61 litres	số của hãng perkins; chữ nguồn, chưa đọc ra số
 cùng số, để riêng	401246TAG3A	4012-46TAG3A	Perkins	perkins	power	1583 kWm	điều kiện: dự phòng (standby), 1500 rpm, công suất net, dự phòng (standby), 1800 rpm, công suất net, dự phòng (standby), 60 Hz
 cùng số, để riêng	401246TAG3A	4012-46TAG3A	Perkins	perkins	power	1583 kW	điều kiện: dự phòng (standby), 1500 rpm, công suất net, dự phòng (standby), 1800 rpm, công suất net
 cùng số, để riêng	402D05G	402D-05G	Perkins	perkins	power	5 kW	điều kiện: dự phòng (standby), 1800 rpm, 60 Hz, công suất net, liên tục (prime), 1800 rpm, 60 Hz, công suất net
