@@ -1,0 +1,908 @@
+loai	khoa	ncc	n	truong	gia_tri	so	rpm	nguon	dong
+them	cat:engines:3TNV76GGE	Yanmar	3TNV76-GGE	32
+them	cat:engines:3TNV82AGGE	Yanmar	3TNV82A-GGE	34
+them	cat:engines:DP054CB	Hyundai / Doosan	DP054CB	12
+them	cat:engines:DP054CCV	Hyundai	DP054CCV	7
+them	cat:engines:DP086CCV	Hyundai	DP086CCV	8
+them	cat:engines:DX05	Hyundai	DX05	2
+them	cat:engines:DX08	Hyundai	DX08	1
+them	cat:engines:R6105IZLD	Ricardo	R6105IZLD	34
+them	cat:engines:SP344CA	Doosan	SP344CA	16
+them	cat:engines:YCV25N35G20	Yuchai	YCV2.5N35-G20	2
+them	cat:engines:YCV25N35G21	Yuchai	YCV2.5N35-G21	1
+them	cat:engines:YCV25T30G30	Yuchai	YCV2.5T30-G30	1
+them	cat:engines:YCV25T35G30	Yuchai	YCV2.5T35-G30	1
+them	cat:engines:YCV25T45G20	Yuchai	YCV2.5T45-G20	3
+them	cat:engines:YCV25T45G21	Yuchai	YCV2.5T45-G21	1
+them	cat:engines:YCV25T45G30	Yuchai	YCV2.5T45-G30	1
+them	cat:engines:YCV25T55G20	Yuchai	YCV2.5T55-G20	2
+them	cat:engines:YCV25T55G21	Yuchai	YCV2.5T55-G21	1
+them	cat:engines:YCV25T55G30	Yuchai	YCV2.5T55-G30	1
+them	cat:engines:YCV25T75G30	Yuchai	YCV2.5T75-G30	1
+them	controller:EASYGEN600	woodward	1004	ctl	"APPLICATION"				APPLICATION
+them	controller:EASYGEN600	woodward	1004	ctl	"Communication ports:"				Communication ports:
+them	controller:EASYGEN600	woodward	1004	ctl	"Comprehensive engine,"				Comprehensive engine,
+them	controller:EASYGEN600	woodward	1004	ctl	"DIMENSIONS"				DIMENSIONS
+them	controller:EASYGEN600	woodward	1004	ctl	"Dedicated heavy duty"				Dedicated heavy duty
+them	controller:EASYGEN600	woodward	1004	ctl	"Discrete Inputs"				Discrete Inputs
+them	controller:EASYGEN600	woodward	1004	ctl	"EAC"				EAC
+them	controller:EASYGEN600	woodward	1004	ctl	"Easy to set up and"				Easy to set up and
+them	controller:EASYGEN600	woodward	1004	ctl	"Engine ECU interface to"				Engine ECU interface to
+them	controller:EASYGEN600	woodward	1004	ctl	"Ethernet and SD card connectivity"				Ethernet and SD card connectivity
+them	controller:EASYGEN600	woodward	1004	ctl	"Event log and event"				Event log and event
+them	controller:EASYGEN600	woodward	1004	ctl	"FEATURES OVERVIEW"				FEATURES OVERVIEW
+them	controller:EASYGEN600	woodward	1004	ctl	"I/O Expansion Boards:"				I/O Expansion Boards:
+them	controller:EASYGEN600	woodward	1004	ctl	"Insulating Intensity:"				Insulating Intensity:
+them	controller:EASYGEN600	woodward	1004	ctl	"Loss of speed"				Loss of speed
+them	controller:EASYGEN600	woodward	1004	ctl	"Over speed"				Over speed
+them	controller:EASYGEN600	woodward	1004	ctl	"PC and/or front panel"				PC and/or front panel
+them	controller:EASYGEN600	woodward	1004	ctl	"Part Numbers"				Part Numbers
+them	controller:EASYGEN600	woodward	1004	ctl	"Phase sequence"				Phase sequence
+them	controller:EASYGEN600	woodward	1004	ctl	"Product Specification"				Product Specification
+them	controller:EASYGEN600	woodward	1004	ctl	"Programmable I/Os"				Programmable I/Os
+them	controller:EASYGEN600	woodward	1004	ctl	"Protection"				Protection
+them	controller:EASYGEN600	woodward	1004	ctl	"RELATED PRODUCTS"				RELATED PRODUCTS
+them	controller:EASYGEN600	woodward	1004	ctl	"Released"				Released
+them	controller:EASYGEN600	woodward	1004	ctl	"SPECIFICATIONS"				SPECIFICATIONS
+them	controller:EASYGEN600	woodward	1004	ctl	"Series"				Series
+them	controller:EASYGEN600	woodward	1004	ctl	"Switchable parameter"				Switchable parameter
+them	controller:EASYGEN600	woodward	1004	ctl	"ToolKit-SC (Product Specification # 37695)"				ToolKit-SC (Product Specification # 37695)
+them	controller:EASYGEN600	woodward	1004	ctl	"Voltage"				Voltage
+them	controller:EASYGEN600	woodward	1004	ctl	"an additional layer of engine"				an additional layer of engine
+them	controller:EASYGEN600	woodward	1004	ctl	"application in"				application in
+them	controller:EASYGEN600	woodward	1004	ctl	"commission"				commission
+them	controller:EASYGEN600	woodward	1004	ctl	"control your EFI engine"				control your EFI engine
+them	controller:EASYGEN600	woodward	1004	ctl	"electronic engines"				electronic engines
+them	controller:EASYGEN600	woodward	1004	ctl	"footprint of your control panel"				footprint of your control panel
+them	controller:EASYGEN600	woodward	1004	ctl	"genset control technology Woodward's easYgen family offers a one-stop-shop standardization opportunity for"				genset control technology Woodward's easYgen family offers a one-stop-shop standardization opportunity for
+them	controller:EASYGEN600	woodward	1004	ctl	"ment to several parameters."				ment to several parameters.
+them	controller:EASYGEN600	woodward	1004	ctl	"of any Woodward Company contractual"				of any Woodward Company contractual
+them	controller:EASYGEN600	woodward	1004	ctl	"operation"				operation
+them	controller:EASYGEN600	woodward	1004	ctl	"packagers."				packagers.
+them	controller:EASYGEN600	woodward	1004	ctl	"relays for engine and"				relays for engine and
+them	controller:EASYGEN600	woodward	1004	ctl	"safety"				safety
+them	controller:EASYGEN600	woodward	1004	ctl	"tions ranging from simple start/stop control to complex synchronizing and power management controls."				tions ranging from simple start/stop control to complex synchronizing and power management controls.
+them	controller:EASYGEN600	woodward	1004	ctl	"| (400/480 V % rated) | Phase-neutral: 100 .. 360 V£”1%"				| (400/480 V % rated) | Phase-neutral: 100 .. 360 V£”1%
+them	controller:EASYGEN600	woodward	1004	ctl	"| 2-Phase 3-Wire | AC15V - AC360V (ph-N)"				| 2-Phase 3-Wire | AC15V - AC360V (ph-N)
+them	controller:EASYGEN600	woodward	1004	ctl	"| 3-Phase 3-Wire | AC30V - AC620V (ph-ph)"				| 3-Phase 3-Wire | AC30V - AC620V (ph-ph)
+them	controller:EASYGEN600	woodward	1004	ctl	"| 3-Phase 4-Wire | AC15V - AC360V (ph-N) | terminal. The leakage current is not more than 3 mA within 1 min."				| 3-Phase 4-Wire | AC15V - AC360V (ph-N) | terminal. The leakage current is not more than 3 mA within 1 min.
+them	controller:EASYGEN600	woodward	1004	ctl	"| 37697A - 2018/05/Stuttgart | Small Engine Control Module SECM-70 (Product Specification # 36363)"				| 37697A - 2018/05/Stuttgart | Small Engine Control Module SECM-70 (Product Specification # 36363)
+them	controller:EASYGEN600	woodward	1004	ctl	"| 380 mA (12 V); 188 mA (24 V) | Humidity: (20 to 93) %RH"				| 380 mA (12 V); 188 mA (24 V) | Humidity: (20 to 93) %RH
+them	controller:EASYGEN600	woodward	1004	ctl	"| 50 .. 100 V£”1.5 % | Auxiliary Relay Output (1 .. 3) | 7 A DC28V supply output"				| 50 .. 100 V£”1.5 % | Auxiliary Relay Output (1 .. 3) | 7 A DC28V supply output
+them	controller:EASYGEN600	woodward	1004	ctl	"| 90 mA (12 V); 42 mA (24 V) | Protection Level | IP65 in the front, mounted with kit"				| 90 mA (12 V); 42 mA (24 V) | Protection Level | IP65 in the front, mounted with kit
+them	controller:EASYGEN600	woodward	1004	ctl	"| AC-Measurement | Phase-phase: 100 .. 624 V£”1%;"				| AC-Measurement | Phase-phase: 100 .. 624 V£”1%;
+them	controller:EASYGEN600	woodward	1004	ctl	"| ASEAN & Oceania | Integral display with tactile buttons"				| ASEAN & Oceania | Integral display with tactile buttons
+them	controller:EASYGEN600	woodward	1004	ctl	"| All Rights Reserved | RS232"				| All Rights Reserved | RS232
+them	controller:EASYGEN600	woodward	1004	ctl	"| Alternator Input Range | 50 Hz/60 Hz | Apply 2.2 kVAC voltage between high voltage terminal and low voltage"				| Alternator Input Range | 50 Hz/60 Hz | Apply 2.2 kVAC voltage between high voltage terminal and low voltage
+them	controller:EASYGEN600	woodward	1004	ctl	"| Battery voltage measurement | Accuracy: 1% (12V/24V)"				| Battery voltage measurement | Accuracy: 1% (12V/24V)
+them	controller:EASYGEN600	woodward	1004	ctl	"| CE Marked | "				| CE Marked | 
+them	controller:EASYGEN600	woodward	1004	ctl	"| Case Dimension | easYgen-600: | 209"				| Case Dimension | easYgen-600: | 209
+them	controller:EASYGEN600	woodward	1004	ctl	"| China | Earth fault"				| China | Earth fault
+them	controller:EASYGEN600	woodward	1004	ctl	"| Control with connectors | and"				| Control with connectors | and
+them	controller:EASYGEN600	woodward	1004	ctl	"| Current Accuracy | 1 %"				| Current Accuracy | 1 %
+them	controller:EASYGEN600	woodward	1004	ctl	"| DESCRIPTION | •"				| DESCRIPTION | •
+them	controller:EASYGEN600	woodward	1004	ctl	"| Diesel | Diesel/Gas"				| Diesel | Diesel/Gas
+them	controller:EASYGEN600	woodward	1004	ctl	"| Do you package gensets, build switchgear or integrate systems? With several decades of experience in | • Prime power operation"				| Do you package gensets, build switchgear or integrate systems? With several decades of experience in | • Prime power operation
+them	controller:EASYGEN600	woodward	1004	ctl	"| Earth current (1x true r.m.s.) | -/-"				| Earth current (1x true r.m.s.) | -/-
+them	controller:EASYGEN600	woodward	1004	ctl	"| Easy-to-use software ToolKit-SC simplifies configuring the controllers for standard applications as well as mak- | •"				| Easy-to-use software ToolKit-SC simplifies configuring the controllers for standard applications as well as mak- | •
+them	controller:EASYGEN600	woodward	1004	ctl	"| Europe | GCB control"				| Europe | GCB control
+them	controller:EASYGEN600	woodward	1004	ctl	"| Event recorder with real time clock | 50 | 99"				| Event recorder with real time clock | 50 | 99
+them	controller:EASYGEN600	woodward	1004	ctl	"| Excitation current D+ | 110 mA (12 V); 230 mA (24 V)"				| Excitation current D+ | 110 mA (12 V); 230 mA (24 V)
+them	controller:EASYGEN600	woodward	1004	ctl	"| External DI/DO via CAN | bus"				| External DI/DO via CAN | bus
+them	controller:EASYGEN600	woodward	1004	ctl	"| FEATURES | •"				| FEATURES | •
+them	controller:EASYGEN600	woodward	1004	ctl	"| Flush mounting |  | "				| Flush mounting |  | 
+them	controller:EASYGEN600	woodward	1004	ctl	"| For more information contact: | Listings/Approvals"				| For more information contact: | Listings/Approvals
+them	controller:EASYGEN600	woodward	1004	ctl	"| Frequency accuracy | ±0.1 Hz"				| Frequency accuracy | ±0.1 Hz
+them	controller:EASYGEN600	woodward	1004	ctl	"| Frequency resolution | 0.1 Hz (10 .. 99 Hz)"				| Frequency resolution | 0.1 Hz (10 .. 99 Hz)
+them	controller:EASYGEN600	woodward	1004	ctl	"| Frequency | 10,000 Hz (max.)"				| Frequency | 10,000 Hz (max.)
+them	controller:EASYGEN600	woodward	1004	ctl	"| Fuel Relay Output | 16 A DC28V supply output"				| Fuel Relay Output | 16 A DC28V supply output
+them	controller:EASYGEN600	woodward	1004	ctl	"| Genset Start/Stop Control | • Stand-by operation"				| Genset Start/Stop Control | • Stand-by operation
+them	controller:EASYGEN600	woodward	1004	ctl	"| High level threshold | 1.7 V"				| High level threshold | 1.7 V
+them	controller:EASYGEN600	woodward	1004	ctl	"| India | Crank disconnect"				| India | Crank disconnect
+them	controller:EASYGEN600	woodward	1004	ctl	"| Low level threshold | Approx. 1.3 V"				| Low level threshold | Approx. 1.3 V
+them	controller:EASYGEN600	woodward	1004	ctl	"| Maximum frequency | Generator: 99.5 Hz; Mains: 99.5 Hz"				| Maximum frequency | Generator: 99.5 Hz; Mains: 99.5 Hz
+them	controller:EASYGEN600	woodward	1004	ctl	"| Maximum input voltage | 60 V"				| Maximum input voltage | 60 V
+them	controller:EASYGEN600	woodward	1004	ctl	"| Maximum operating current | (All relays closed, LCD bright)"				| Maximum operating current | (All relays closed, LCD bright)
+them	controller:EASYGEN600	woodward	1004	ctl	"| Maximum standby current | (All relays closed, LCD dimm)"				| Maximum standby current | (All relays closed, LCD dimm)
+them	controller:EASYGEN600	woodward	1004	ctl	"| Maximum supply voltage | Short Time 80 V (5-10 s); Long T. 50 V"				| Maximum supply voltage | Short Time 80 V (5-10 s); Long T. 50 V
+them	controller:EASYGEN600	woodward	1004	ctl	"| Micro SD card slot | - | 1"				| Micro SD card slot | - | 1
+them	controller:EASYGEN600	woodward	1004	ctl	"| Middle East & Africa | Generator"				| Middle East & Africa | Generator
+them	controller:EASYGEN600	woodward	1004	ctl	"| Minimum frequency | Generator: 10 Hz; Mains: 27 Hz | Auxiliary Relay Output (4 .. 6) | 7 A AC250V voltage free output"				| Minimum frequency | Generator: 10 Hz; Mains: 27 Hz | Auxiliary Relay Output (4 .. 6) | 7 A AC250V voltage free output
+them	controller:EASYGEN600	woodward	1004	ctl	"| Minimum input voltage | 0 V"				| Minimum input voltage | 0 V
+them	controller:EASYGEN600	woodward	1004	ctl	"| Monochrome | LCD | (132"				| Monochrome | LCD | (132
+them	controller:EASYGEN600	woodward	1004	ctl	"| Net Weight | 0.85 kg"				| Net Weight | 0.85 kg
+them	controller:EASYGEN600	woodward	1004	ctl	"| Nominal CT secondary rating | 5 A"				| Nominal CT secondary rating | 5 A
+them	controller:EASYGEN600	woodward	1004	ctl	"| North & Central America | Model | easYgen-600 | easYgen-800"				| North & Central America | Model | easYgen-600 | easYgen-800
+them	controller:EASYGEN600	woodward	1004	ctl	"| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power"				| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power
+them	controller:EASYGEN600	woodward	1004	ctl	"| Option | 1"				| Option | 1
+them	controller:EASYGEN600	woodward	1004	ctl	"| Overload Measurement | Max.: 10 A"				| Overload Measurement | Max.: 10 A
+them	controller:EASYGEN600	woodward	1004	ctl	"| Panel Cutout | easYgen-600: | 186"				| Panel Cutout | easYgen-600: | 186
+them	controller:EASYGEN600	woodward	1004	ctl	"| Power Consumption | <4 W (standby ≤ 2 W) | IP20 on rear side"				| Power Consumption | <4 W (standby ≤ 2 W) | IP20 on rear side
+them	controller:EASYGEN600	woodward	1004	ctl	"| Power Supply | Housing"				| Power Supply | Housing
+them	controller:EASYGEN600	woodward	1004	ctl	"| Russia | Current"				| Russia | Current
+them	controller:EASYGEN600	woodward	1004	ctl	"| Single-Phase 2-Wire | AC15V - AC360V (ph-N)"				| Single-Phase 2-Wire | AC15V - AC360V (ph-N)
+them	controller:EASYGEN600	woodward	1004	ctl	"| South America | Control"				| South America | Control
+them	controller:EASYGEN600	woodward	1004	ctl	"| Spare connector kit | 10-004-674 | 10-004-675"				| Spare connector kit | 10-004-674 | 10-004-675
+them	controller:EASYGEN600	woodward	1004	ctl	"| Speed Sensor | Voltage | 1.0 V to 24.0 V (RMS)"				| Speed Sensor | Voltage | 1.0 V to 24.0 V (RMS)
+them	controller:EASYGEN600	woodward	1004	ctl	"| Start Relay Output | 16 A DC28V supply output"				| Start Relay Output | 16 A DC28V supply output
+them	controller:EASYGEN600	woodward	1004	ctl	"| Storage Condition | Temperature: (-25 to +70) °C"				| Storage Condition | Temperature: (-25 to +70) °C
+them	controller:EASYGEN600	woodward	1004	ctl	"| Subject to alterations, errors excepted. | using SD card"				| Subject to alterations, errors excepted. | using SD card
+them	controller:EASYGEN600	woodward	1004	ctl	"| Subject to technical modifications. | kWh, kvarh"				| Subject to technical modifications. | kWh, kvarh
+them	controller:EASYGEN600	woodward	1004	ctl	"| Switchable parameter sets | -"				| Switchable parameter sets | -
+them	controller:EASYGEN600	woodward	1004	ctl	"| Tel. Kempen: +49 2152 145 331 | Tactile buttons to start/stop the genset and open/close the breaker"				| Tel. Kempen: +49 2152 145 331 | Tactile buttons to start/stop the genset and open/close the breaker
+them	controller:EASYGEN600	woodward	1004	ctl	"| Tel. Stuttgart: +49 711 78954 510 | Start/stop sequence for diesel and gas engines"				| Tel. Stuttgart: +49 711 78954 510 | Start/stop sequence for diesel and gas engines
+them	controller:EASYGEN600	woodward	1004	ctl	"| Tel.: +1 (208) 278 3370 | Measuring"				| Tel.: +1 (208) 278 3370 | Measuring
+them	controller:EASYGEN600	woodward	1004	ctl	"| Tel.: +1 (970) 962-7272 | Generator voltage (3-phase/4-wire)"				| Tel.: +1 (970) 962-7272 | Generator voltage (3-phase/4-wire)
+them	controller:EASYGEN600	woodward	1004	ctl	"| Tel.: +49 711 78954 510 | Customizable power-up text and image"				| Tel.: +49 711 78954 510 | Customizable power-up text and image
+them	controller:EASYGEN600	woodward	1004	ctl	"| Tel.: +49 711 78954-515 | Reverse Power"				| Tel.: +49 711 78954-515 | Reverse Power
+them	controller:EASYGEN600	woodward	1004	ctl	"| Tel.: +55 19 3708 4760 | Isolated single unit operation"				| Tel.: +55 19 3708 4760 | Isolated single unit operation
+them	controller:EASYGEN600	woodward	1004	ctl	"| Tel.: +86 512 8818 5515 | Engine"				| Tel.: +86 512 8818 5515 | Engine
+them	controller:EASYGEN600	woodward	1004	ctl	"| Tel.: +91 124 4399 500 | Battery voltage"				| Tel.: +91 124 4399 500 | Battery voltage
+them	controller:EASYGEN600	woodward	1004	ctl	"| Tel.: +971 (2) 678 4424 | Frequency"				| Tel.: +971 (2) 678 4424 | Frequency
+them	controller:EASYGEN600	woodward	1004	ctl	"| This document is distributed for informa- | I/Os and Interfaces"				| This document is distributed for informa- | I/Os and Interfaces
+them	controller:EASYGEN600	woodward	1004	ctl	"| UL / cUL Listing | Pending"				| UL / cUL Listing | Pending
+them	controller:EASYGEN600	woodward	1004	ctl	"| Voltage Accuracy | 50 .. 100 V£”1.5 %"				| Voltage Accuracy | 50 .. 100 V£”1.5 %
+them	controller:EASYGEN600	woodward	1004	ctl	"| We appreciate your comments about the | Speed input (MPU) | 1 | 1"				| We appreciate your comments about the | Speed input (MPU) | 1 | 1
+them	controller:EASYGEN600	woodward	1004	ctl	"| Working Conditions | Temperature: (-25 to +70) °C;"				| Working Conditions | Temperature: (-25 to +70) °C;
+them	controller:EASYGEN600	woodward	1004	ctl	"| X | 166 | x 45 | mm3"				| X | 166 | x 45 | mm3
+them	controller:EASYGEN600	woodward	1004	ctl	"| adequate on-board I/Os and common industrial connectivity | •"				| adequate on-board I/Os and common industrial connectivity | •
+them	controller:EASYGEN600	woodward	1004	ctl	"| all of your genset control needs. easYgen family genset controls cover full range of generator system applica- | • Rental power operation"				| all of your genset control needs. easYgen family genset controls cover full range of generator system applica- | • Rental power operation
+them	controller:EASYGEN600	woodward	1004	ctl	"| applications. The controllers include purpose built algorithms and logic to start, stop, control, and protect the | •"				| applications. The controllers include purpose built algorithms and logic to start, stop, control, and protect the | •
+them	controller:EASYGEN600	woodward	1004	ctl	"| comments including the document | Ethernet (TCP/IP)"				| comments including the document | Ethernet (TCP/IP)
+them	controller:EASYGEN600	woodward	1004	ctl	"| construed as creating or becoming part | Relay outputs | 1x Fuel (16 A), 1x Start (16 A), | 1x Fuel (16 A), 1x Start (16 A),"				| construed as creating or becoming part | Relay outputs | 1x Fuel (16 A), 1x Start (16 A), | 1x Fuel (16 A), 1x Start (16 A),
+them	controller:EASYGEN600	woodward	1004	ctl	"| content of our publications. Please send | Aux. excitation (D+) | 1 | 1"				| content of our publications. Please send | Aux. excitation (D+) | 1 | 1
+them	controller:EASYGEN600	woodward	1004	ctl	"| easYgen-600 | / | easYgen-800 | easYgen-600 Unique Features"				| easYgen-600 | / | easYgen-800 | easYgen-600 Unique Features
+them	controller:EASYGEN600	woodward	1004	ctl	"| easYgen-600 | / | easYgen-800"				| easYgen-600 | / | easYgen-800
+them	controller:EASYGEN600	woodward	1004	ctl	"| ed Power, Rated Speed | •"				| ed Power, Rated Speed | •
+them	controller:EASYGEN600	woodward	1004	ctl	"| fastening | kit | 8440-2229 | 8440-3003"				| fastening | kit | 8440-2229 | 8440-3003
+them	controller:EASYGEN600	woodward	1004	ctl	"| genset, and open/close circuit breakers. Equipped with state of the art communication interfaces, Woodward's | and generator protection"				| genset, and open/close circuit breakers. Equipped with state of the art communication interfaces, Woodward's | and generator protection
+them	controller:EASYGEN600	woodward	1004	ctl	"| ing it easy to customize it for individual solutions. Additionally, the module's integral front panel allows adjust- | CAN J1939, RS-485, USB"				| ing it easy to customize it for individual solutions. Additionally, the module's integral front panel allows adjust- | CAN J1939, RS-485, USB
+them	controller:EASYGEN600	woodward	1004	ctl	"| interfaces | •"				| interfaces | •
+them	controller:EASYGEN600	woodward	1004	ctl	"| internal; extended data | log"				| internal; extended data | log
+them	controller:EASYGEN600	woodward	1004	ctl	"| number below to | CAN (J1939) | 1 | 1"				| number below to | CAN (J1939) | 1 | 1
+them	controller:EASYGEN600	woodward	1004	ctl	"| or warranty obligation unless expressly | 4x configurable | 6x configurable"				| or warranty obligation unless expressly | 4x configurable | 6x configurable
+them	controller:EASYGEN600	woodward	1004	ctl	"| stated in a written sales contract. | Analog inputs | 3x resistive | 5x (VDO, RTD, mA)"				| stated in a written sales contract. | Analog inputs | 3x resistive | 5x (VDO, RTD, mA)
+them	controller:EASYGEN600	woodward	1004	ctl	"| stgt-doc@woodward.com | USB service port | 1 | 1"				| stgt-doc@woodward.com | USB service port | 1 | 1
+them	controller:EASYGEN600	woodward	1004	ctl	"| tional purposes only. It is not to be | Discrete inputs | 1x E-Stop, 5x configurable | 1x E-Stop, 8x configurable"				| tional purposes only. It is not to be | Discrete inputs | 1x E-Stop, 5x configurable | 1x E-Stop, 8x configurable
+them	controller:EASYGEN600	woodward	1004	ctl	"| x | 141 | mm2"				| x | 141 | mm2
+them	controller:EASYGEN600	woodward	1004	ctl	"| x | 64) | TFT LCD ( 480 x 272)"				| x | 64) | TFT LCD ( 480 x 272)
+them	controller:EASYGEN600	woodward	1004	ctl	"| © Woodward | RS485 | 1 | 1"				| © Woodward | RS485 | 1 | 1
+them	controller:EASYGEN600	woodward	1004	ctl	"| • Can be applied on pumping units as an indicating instrument (relays are inhibited); | triggered data log"				| • Can be applied on pumping units as an indicating instrument (relays are inhibited); | triggered data log
+them	controller:EASYGEN600	woodward	1004	ctl	"| • Maintenance scheduler with multipurpose flexible timers | •"				| • Maintenance scheduler with multipurpose flexible timers | •
+them	controller:EASYGEN600	woodward	1004	ctl	"| • Operating hours, start, maintenance counters and monitoring | configurable"				| • Operating hours, start, maintenance counters and monitoring | configurable
+them	controller:EASYGEN600	woodward	1004	ctl	"| • Remote control via multiple interfaces and via discrete inputs | sets for mobile genset"				| • Remote control via multiple interfaces and via discrete inputs | sets for mobile genset
+them	controller:EASYGEN600	woodward	1004	ctl	"| • Three-phase true RMS power sensing | breaker interface"				| • Three-phase true RMS power sensing | breaker interface
+them	controller:EASYGEN600	woodward	1004	ctl	"| • Two 16 A relay outputs for cranking and fuel solenoid | applications"				| • Two 16 A relay outputs for cranking and fuel solenoid | applications
+them	controller:EASYGEN600	woodward	1004	ctl	"| • | Power metering"				| • | Power metering
+them	controller:EASYGEN600	woodward	1004	ctl	"| • | Remote Start/Stop"				| • | Remote Start/Stop
+them	controller:EASYGEN600	woodward	1004	ctl	"| • | WWDIN16 (Product Specification # 37693): P/N 10-004-620"				| • | WWDIN16 (Product Specification # 37693): P/N 10-004-620
+them	controller:EASYGEN600	woodward	1004	ctl	"| • | WWDOUT16 (Product Specification # 37694): P/N 10-004-623"				| • | WWDOUT16 (Product Specification # 37694): P/N 10-004-623
+them	controller:EASYGEN600	woodward	1004	ctl	"| • | easYgen-600 compact start/stop controller offers a state of the art liquid crystal display (LCD),"				| • | easYgen-600 compact start/stop controller offers a state of the art liquid crystal display (LCD),
+them	controller:EASYGEN600	woodward	1004	ctl	"|  SalesPGD_ASEAN@woodward.com | Front panel configuration with PIN protection"				|  SalesPGD_ASEAN@woodward.com | Front panel configuration with PIN protection
+them	controller:EASYGEN600	woodward	1004	ctl	"|  SalesPGD_CHINA@woodward.com | Under speed"				|  SalesPGD_CHINA@woodward.com | Under speed
+them	controller:EASYGEN600	woodward	1004	ctl	"|  SalesPGD_EMEA@woodward.com | Loss of phase"				|  SalesPGD_EMEA@woodward.com | Loss of phase
+them	controller:EASYGEN600	woodward	1004	ctl	"|  SalesPGD_EMEA@woodward.com | Overload"				|  SalesPGD_EMEA@woodward.com | Overload
+them	controller:EASYGEN600	woodward	1004	ctl	"|  SalesPGD_EMEA@woodward.com | Remote monitoring and control over SMS (modem support)"				|  SalesPGD_EMEA@woodward.com | Remote monitoring and control over SMS (modem support)
+them	controller:EASYGEN600	woodward	1004	ctl	"|  SalesPGD_NAandCA@woodward.com | Generator current (3x true r.m.s.)"				|  SalesPGD_NAandCA@woodward.com | Generator current (3x true r.m.s.)
+them	controller:EASYGEN600	woodward	1004	ctl	"|  SalesPGD_SA@woodward.com | Stand-by operation"				|  SalesPGD_SA@woodward.com | Stand-by operation
+them	controller:EASYGEN600	woodward	1004	ctl	"|  Sales_India@woodward.com | HMI, Counters, and Event Log"				|  Sales_India@woodward.com | HMI, Counters, and Event Log
+them	controller:EASYGEN600	woodward	1004	ctl	"|  | CAN J1939 – monitor and"				|  | CAN J1939 – monitor and
+them	controller:EASYGEN600	woodward	1004	ctl	"|  | Crank disconnect function -"				|  | Crank disconnect function -
+them	controller:EASYGEN600	woodward	1004	ctl	"• Customizable boot-up logo with adjustable screen display time"				• Customizable boot-up logo with adjustable screen display time
+them	controller:EASYGEN600	woodward	1004	ctl	"• Direct support of several ECUs such as Bosch, Cummins, John Deere, MTU, Perkins, Scania, Volvo, Woodward"				• Direct support of several ECUs such as Bosch, Cummins, John Deere, MTU, Perkins, Scania, Volvo, Woodward
+them	controller:EASYGEN600	woodward	1004	ctl	"• Event and data logging capability with real time clock"				• Event and data logging capability with real time clock
+them	controller:EASYGEN600	woodward	1004	ctl	"• Fully configurable via PC using USB, RS485 or Ethernet. Front panel configurable with password protection"				• Fully configurable via PC using USB, RS485 or Ethernet. Front panel configurable with password protection
+them	controller:EASYGEN600	woodward	1004	ctl	"• Manual breaker operation with tactile buttons on front panel"				• Manual breaker operation with tactile buttons on front panel
+them	controller:EASYGEN600	woodward	1004	ctl	"• Manual, Automatic and"				• Manual, Automatic and
+them	controller:EASYGEN600	woodward	1004	ctl	"• Multilingual capability selectable on site"				• Multilingual capability selectable on site
+them	controller:EASYGEN600	woodward	1004	ctl	"• Operation modes: AUTO, STOP, and MANUAL modes accessible through front panel, discrete inputs or over"				• Operation modes: AUTO, STOP, and MANUAL modes accessible through front panel, discrete inputs or over
+them	controller:EASYGEN600	woodward	1004	ctl	"• Single unit isolated"				• Single unit isolated
+them	controller:EASYGEN600	woodward	1004	ctl	"• Three switchable parameter sets of AC system winding, Rated Voltage, Rated Frequency, Rated Current, Rat-"				• Three switchable parameter sets of AC system winding, Rated Voltage, Rated Frequency, Rated Current, Rat-
+them	controller:EASYGEN600	woodward	1004	ctl	" Compact design – optimize"				 Compact design – optimize
+them	controller:EASYGEN800	woodward	1004	ctl	"APPLICATION"				APPLICATION
+them	controller:EASYGEN800	woodward	1004	ctl	"Communication ports:"				Communication ports:
+them	controller:EASYGEN800	woodward	1004	ctl	"Comprehensive engine,"				Comprehensive engine,
+them	controller:EASYGEN800	woodward	1004	ctl	"DIMENSIONS"				DIMENSIONS
+them	controller:EASYGEN800	woodward	1004	ctl	"Dedicated heavy duty"				Dedicated heavy duty
+them	controller:EASYGEN800	woodward	1004	ctl	"Discrete Inputs"				Discrete Inputs
+them	controller:EASYGEN800	woodward	1004	ctl	"EAC"				EAC
+them	controller:EASYGEN800	woodward	1004	ctl	"Easy to set up and"				Easy to set up and
+them	controller:EASYGEN800	woodward	1004	ctl	"Engine ECU interface to"				Engine ECU interface to
+them	controller:EASYGEN800	woodward	1004	ctl	"Ethernet and SD card connectivity"				Ethernet and SD card connectivity
+them	controller:EASYGEN800	woodward	1004	ctl	"Event log and event"				Event log and event
+them	controller:EASYGEN800	woodward	1004	ctl	"FEATURES OVERVIEW"				FEATURES OVERVIEW
+them	controller:EASYGEN800	woodward	1004	ctl	"I/O Expansion Boards:"				I/O Expansion Boards:
+them	controller:EASYGEN800	woodward	1004	ctl	"Insulating Intensity:"				Insulating Intensity:
+them	controller:EASYGEN800	woodward	1004	ctl	"Loss of speed"				Loss of speed
+them	controller:EASYGEN800	woodward	1004	ctl	"Over speed"				Over speed
+them	controller:EASYGEN800	woodward	1004	ctl	"PC and/or front panel"				PC and/or front panel
+them	controller:EASYGEN800	woodward	1004	ctl	"Part Numbers"				Part Numbers
+them	controller:EASYGEN800	woodward	1004	ctl	"Phase sequence"				Phase sequence
+them	controller:EASYGEN800	woodward	1004	ctl	"Product Specification"				Product Specification
+them	controller:EASYGEN800	woodward	1004	ctl	"Programmable I/Os"				Programmable I/Os
+them	controller:EASYGEN800	woodward	1004	ctl	"Protection"				Protection
+them	controller:EASYGEN800	woodward	1004	ctl	"RELATED PRODUCTS"				RELATED PRODUCTS
+them	controller:EASYGEN800	woodward	1004	ctl	"Released"				Released
+them	controller:EASYGEN800	woodward	1004	ctl	"SPECIFICATIONS"				SPECIFICATIONS
+them	controller:EASYGEN800	woodward	1004	ctl	"Series"				Series
+them	controller:EASYGEN800	woodward	1004	ctl	"Switchable parameter"				Switchable parameter
+them	controller:EASYGEN800	woodward	1004	ctl	"TERMINAL DIAGRAM"				TERMINAL DIAGRAM
+them	controller:EASYGEN800	woodward	1004	ctl	"ToolKit-SC (Product Specification # 37695)"				ToolKit-SC (Product Specification # 37695)
+them	controller:EASYGEN800	woodward	1004	ctl	"Voltage"				Voltage
+them	controller:EASYGEN800	woodward	1004	ctl	"an additional layer of engine"				an additional layer of engine
+them	controller:EASYGEN800	woodward	1004	ctl	"application in"				application in
+them	controller:EASYGEN800	woodward	1004	ctl	"commission"				commission
+them	controller:EASYGEN800	woodward	1004	ctl	"control your EFI engine"				control your EFI engine
+them	controller:EASYGEN800	woodward	1004	ctl	"electronic engines"				electronic engines
+them	controller:EASYGEN800	woodward	1004	ctl	"footprint of your control panel"				footprint of your control panel
+them	controller:EASYGEN800	woodward	1004	ctl	"genset control technology Woodward's easYgen family offers a one-stop-shop standardization opportunity for"				genset control technology Woodward's easYgen family offers a one-stop-shop standardization opportunity for
+them	controller:EASYGEN800	woodward	1004	ctl	"ment to several parameters."				ment to several parameters.
+them	controller:EASYGEN800	woodward	1004	ctl	"of any Woodward Company contractual"				of any Woodward Company contractual
+them	controller:EASYGEN800	woodward	1004	ctl	"operation"				operation
+them	controller:EASYGEN800	woodward	1004	ctl	"packagers."				packagers.
+them	controller:EASYGEN800	woodward	1004	ctl	"relays for engine and"				relays for engine and
+them	controller:EASYGEN800	woodward	1004	ctl	"safety"				safety
+them	controller:EASYGEN800	woodward	1004	ctl	"tions ranging from simple start/stop control to complex synchronizing and power management controls."				tions ranging from simple start/stop control to complex synchronizing and power management controls.
+them	controller:EASYGEN800	woodward	1004	ctl	"| (400/480 V % rated) | Phase-neutral: 100 .. 360 V£”1%"				| (400/480 V % rated) | Phase-neutral: 100 .. 360 V£”1%
+them	controller:EASYGEN800	woodward	1004	ctl	"| (Reverse polarity protected) | Supply. | easYgen-800: | 237"				| (Reverse polarity protected) | Supply. | easYgen-800: | 237
+them	controller:EASYGEN800	woodward	1004	ctl	"| 2-Phase 3-Wire | AC15V - AC360V (ph-N)"				| 2-Phase 3-Wire | AC15V - AC360V (ph-N)
+them	controller:EASYGEN800	woodward	1004	ctl	"| 3-Phase 3-Wire | AC30V - AC620V (ph-ph)"				| 3-Phase 3-Wire | AC30V - AC620V (ph-ph)
+them	controller:EASYGEN800	woodward	1004	ctl	"| 3-Phase 4-Wire | AC15V - AC360V (ph-N) | terminal. The leakage current is not more than 3 mA within 1 min."				| 3-Phase 4-Wire | AC15V - AC360V (ph-N) | terminal. The leakage current is not more than 3 mA within 1 min.
+them	controller:EASYGEN800	woodward	1004	ctl	"| 37697A - 2018/05/Stuttgart | Small Engine Control Module SECM-70 (Product Specification # 36363)"				| 37697A - 2018/05/Stuttgart | Small Engine Control Module SECM-70 (Product Specification # 36363)
+them	controller:EASYGEN800	woodward	1004	ctl	"| 380 mA (12 V); 188 mA (24 V) | Humidity: (20 to 93) %RH"				| 380 mA (12 V); 188 mA (24 V) | Humidity: (20 to 93) %RH
+them	controller:EASYGEN800	woodward	1004	ctl	"| 50 .. 100 V£”1.5 % | Auxiliary Relay Output (1 .. 3) | 7 A DC28V supply output"				| 50 .. 100 V£”1.5 % | Auxiliary Relay Output (1 .. 3) | 7 A DC28V supply output
+them	controller:EASYGEN800	woodward	1004	ctl	"| 90 mA (12 V); 42 mA (24 V) | Protection Level | IP65 in the front, mounted with kit"				| 90 mA (12 V); 42 mA (24 V) | Protection Level | IP65 in the front, mounted with kit
+them	controller:EASYGEN800	woodward	1004	ctl	"| AC-Measurement | Phase-phase: 100 .. 624 V£”1%;"				| AC-Measurement | Phase-phase: 100 .. 624 V£”1%;
+them	controller:EASYGEN800	woodward	1004	ctl	"| ASEAN & Oceania | Integral display with tactile buttons"				| ASEAN & Oceania | Integral display with tactile buttons
+them	controller:EASYGEN800	woodward	1004	ctl	"| All Rights Reserved | RS232"				| All Rights Reserved | RS232
+them	controller:EASYGEN800	woodward	1004	ctl	"| Alternator Input Range | 50 Hz/60 Hz | Apply 2.2 kVAC voltage between high voltage terminal and low voltage"				| Alternator Input Range | 50 Hz/60 Hz | Apply 2.2 kVAC voltage between high voltage terminal and low voltage
+them	controller:EASYGEN800	woodward	1004	ctl	"| Battery voltage measurement | Accuracy: 1% (12V/24V)"				| Battery voltage measurement | Accuracy: 1% (12V/24V)
+them	controller:EASYGEN800	woodward	1004	ctl	"| CE Marked | "				| CE Marked | 
+them	controller:EASYGEN800	woodward	1004	ctl	"| China | Earth fault"				| China | Earth fault
+them	controller:EASYGEN800	woodward	1004	ctl	"| Control with connectors | and"				| Control with connectors | and
+them	controller:EASYGEN800	woodward	1004	ctl	"| Current Accuracy | 1 %"				| Current Accuracy | 1 %
+them	controller:EASYGEN800	woodward	1004	ctl	"| DESCRIPTION | •"				| DESCRIPTION | •
+them	controller:EASYGEN800	woodward	1004	ctl	"| Diesel | Diesel/Gas"				| Diesel | Diesel/Gas
+them	controller:EASYGEN800	woodward	1004	ctl	"| Do you package gensets, build switchgear or integrate systems? With several decades of experience in | • Prime power operation"				| Do you package gensets, build switchgear or integrate systems? With several decades of experience in | • Prime power operation
+them	controller:EASYGEN800	woodward	1004	ctl	"| Earth current (1x true r.m.s.) | -/-"				| Earth current (1x true r.m.s.) | -/-
+them	controller:EASYGEN800	woodward	1004	ctl	"| Easy-to-use software ToolKit-SC simplifies configuring the controllers for standard applications as well as mak- | •"				| Easy-to-use software ToolKit-SC simplifies configuring the controllers for standard applications as well as mak- | •
+them	controller:EASYGEN800	woodward	1004	ctl	"| Europe | GCB control"				| Europe | GCB control
+them	controller:EASYGEN800	woodward	1004	ctl	"| Event recorder with real time clock | 50 | 99"				| Event recorder with real time clock | 50 | 99
+them	controller:EASYGEN800	woodward	1004	ctl	"| Excitation current D+ | 110 mA (12 V); 230 mA (24 V)"				| Excitation current D+ | 110 mA (12 V); 230 mA (24 V)
+them	controller:EASYGEN800	woodward	1004	ctl	"| External DI/DO via CAN | bus"				| External DI/DO via CAN | bus
+them	controller:EASYGEN800	woodward	1004	ctl	"| FEATURES | •"				| FEATURES | •
+them	controller:EASYGEN800	woodward	1004	ctl	"| Flush mounting |  | "				| Flush mounting |  | 
+them	controller:EASYGEN800	woodward	1004	ctl	"| For more information contact: | Listings/Approvals"				| For more information contact: | Listings/Approvals
+them	controller:EASYGEN800	woodward	1004	ctl	"| Frequency accuracy | ±0.1 Hz"				| Frequency accuracy | ±0.1 Hz
+them	controller:EASYGEN800	woodward	1004	ctl	"| Frequency resolution | 0.1 Hz (10 .. 99 Hz)"				| Frequency resolution | 0.1 Hz (10 .. 99 Hz)
+them	controller:EASYGEN800	woodward	1004	ctl	"| Frequency | 10,000 Hz (max.)"				| Frequency | 10,000 Hz (max.)
+them	controller:EASYGEN800	woodward	1004	ctl	"| Fuel Relay Output | 16 A DC28V supply output"				| Fuel Relay Output | 16 A DC28V supply output
+them	controller:EASYGEN800	woodward	1004	ctl	"| Genset Start/Stop Control | • Stand-by operation"				| Genset Start/Stop Control | • Stand-by operation
+them	controller:EASYGEN800	woodward	1004	ctl	"| High level threshold | 1.7 V"				| High level threshold | 1.7 V
+them	controller:EASYGEN800	woodward	1004	ctl	"| India | Crank disconnect"				| India | Crank disconnect
+them	controller:EASYGEN800	woodward	1004	ctl	"| Low level threshold | Approx. 1.3 V"				| Low level threshold | Approx. 1.3 V
+them	controller:EASYGEN800	woodward	1004	ctl	"| Maximum frequency | Generator: 99.5 Hz; Mains: 99.5 Hz"				| Maximum frequency | Generator: 99.5 Hz; Mains: 99.5 Hz
+them	controller:EASYGEN800	woodward	1004	ctl	"| Maximum input voltage | 60 V"				| Maximum input voltage | 60 V
+them	controller:EASYGEN800	woodward	1004	ctl	"| Maximum operating current | (All relays closed, LCD bright)"				| Maximum operating current | (All relays closed, LCD bright)
+them	controller:EASYGEN800	woodward	1004	ctl	"| Maximum standby current | (All relays closed, LCD dimm)"				| Maximum standby current | (All relays closed, LCD dimm)
+them	controller:EASYGEN800	woodward	1004	ctl	"| Maximum supply voltage | Short Time 80 V (5-10 s); Long T. 50 V"				| Maximum supply voltage | Short Time 80 V (5-10 s); Long T. 50 V
+them	controller:EASYGEN800	woodward	1004	ctl	"| Micro SD card slot | - | 1"				| Micro SD card slot | - | 1
+them	controller:EASYGEN800	woodward	1004	ctl	"| Middle East & Africa | Generator"				| Middle East & Africa | Generator
+them	controller:EASYGEN800	woodward	1004	ctl	"| Minimum frequency | Generator: 10 Hz; Mains: 27 Hz | Auxiliary Relay Output (4 .. 6) | 7 A AC250V voltage free output"				| Minimum frequency | Generator: 10 Hz; Mains: 27 Hz | Auxiliary Relay Output (4 .. 6) | 7 A AC250V voltage free output
+them	controller:EASYGEN800	woodward	1004	ctl	"| Minimum input voltage | 0 V"				| Minimum input voltage | 0 V
+them	controller:EASYGEN800	woodward	1004	ctl	"| Minimum supply voltage | 6.5 V | easYgen-800: | 214"				| Minimum supply voltage | 6.5 V | easYgen-800: | 214
+them	controller:EASYGEN800	woodward	1004	ctl	"| Monochrome | LCD | (132"				| Monochrome | LCD | (132
+them	controller:EASYGEN800	woodward	1004	ctl	"| Net Weight | 0.85 kg"				| Net Weight | 0.85 kg
+them	controller:EASYGEN800	woodward	1004	ctl	"| Nominal CT secondary rating | 5 A"				| Nominal CT secondary rating | 5 A
+them	controller:EASYGEN800	woodward	1004	ctl	"| North & Central America | Model | easYgen-600 | easYgen-800"				| North & Central America | Model | easYgen-600 | easYgen-800
+them	controller:EASYGEN800	woodward	1004	ctl	"| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power"				| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power
+them	controller:EASYGEN800	woodward	1004	ctl	"| Option | 1"				| Option | 1
+them	controller:EASYGEN800	woodward	1004	ctl	"| Overload Measurement | Max.: 10 A"				| Overload Measurement | Max.: 10 A
+them	controller:EASYGEN800	woodward	1004	ctl	"| Power Consumption | <4 W (standby ≤ 2 W) | IP20 on rear side"				| Power Consumption | <4 W (standby ≤ 2 W) | IP20 on rear side
+them	controller:EASYGEN800	woodward	1004	ctl	"| Power Supply | Housing"				| Power Supply | Housing
+them	controller:EASYGEN800	woodward	1004	ctl	"| Russia | Current"				| Russia | Current
+them	controller:EASYGEN800	woodward	1004	ctl	"| Single-Phase 2-Wire | AC15V - AC360V (ph-N)"				| Single-Phase 2-Wire | AC15V - AC360V (ph-N)
+them	controller:EASYGEN800	woodward	1004	ctl	"| South America | Control"				| South America | Control
+them	controller:EASYGEN800	woodward	1004	ctl	"| Spare connector kit | 10-004-674 | 10-004-675"				| Spare connector kit | 10-004-674 | 10-004-675
+them	controller:EASYGEN800	woodward	1004	ctl	"| Speed Sensor | Voltage | 1.0 V to 24.0 V (RMS)"				| Speed Sensor | Voltage | 1.0 V to 24.0 V (RMS)
+them	controller:EASYGEN800	woodward	1004	ctl	"| Start Relay Output | 16 A DC28V supply output"				| Start Relay Output | 16 A DC28V supply output
+them	controller:EASYGEN800	woodward	1004	ctl	"| Storage Condition | Temperature: (-25 to +70) °C"				| Storage Condition | Temperature: (-25 to +70) °C
+them	controller:EASYGEN800	woodward	1004	ctl	"| Subject to alterations, errors excepted. | using SD card"				| Subject to alterations, errors excepted. | using SD card
+them	controller:EASYGEN800	woodward	1004	ctl	"| Subject to technical modifications. | kWh, kvarh"				| Subject to technical modifications. | kWh, kvarh
+them	controller:EASYGEN800	woodward	1004	ctl	"| Switchable parameter sets | -"				| Switchable parameter sets | -
+them	controller:EASYGEN800	woodward	1004	ctl	"| Tel. Kempen: +49 2152 145 331 | Tactile buttons to start/stop the genset and open/close the breaker"				| Tel. Kempen: +49 2152 145 331 | Tactile buttons to start/stop the genset and open/close the breaker
+them	controller:EASYGEN800	woodward	1004	ctl	"| Tel. Stuttgart: +49 711 78954 510 | Start/stop sequence for diesel and gas engines"				| Tel. Stuttgart: +49 711 78954 510 | Start/stop sequence for diesel and gas engines
+them	controller:EASYGEN800	woodward	1004	ctl	"| Tel.: +1 (208) 278 3370 | Measuring"				| Tel.: +1 (208) 278 3370 | Measuring
+them	controller:EASYGEN800	woodward	1004	ctl	"| Tel.: +1 (970) 962-7272 | Generator voltage (3-phase/4-wire)"				| Tel.: +1 (970) 962-7272 | Generator voltage (3-phase/4-wire)
+them	controller:EASYGEN800	woodward	1004	ctl	"| Tel.: +49 711 78954 510 | Customizable power-up text and image"				| Tel.: +49 711 78954 510 | Customizable power-up text and image
+them	controller:EASYGEN800	woodward	1004	ctl	"| Tel.: +49 711 78954-515 | Reverse Power"				| Tel.: +49 711 78954-515 | Reverse Power
+them	controller:EASYGEN800	woodward	1004	ctl	"| Tel.: +55 19 3708 4760 | Isolated single unit operation"				| Tel.: +55 19 3708 4760 | Isolated single unit operation
+them	controller:EASYGEN800	woodward	1004	ctl	"| Tel.: +86 512 8818 5515 | Engine"				| Tel.: +86 512 8818 5515 | Engine
+them	controller:EASYGEN800	woodward	1004	ctl	"| Tel.: +91 124 4399 500 | Battery voltage"				| Tel.: +91 124 4399 500 | Battery voltage
+them	controller:EASYGEN800	woodward	1004	ctl	"| Tel.: +971 (2) 678 4424 | Frequency"				| Tel.: +971 (2) 678 4424 | Frequency
+them	controller:EASYGEN800	woodward	1004	ctl	"| This document is distributed for informa- | I/Os and Interfaces"				| This document is distributed for informa- | I/Os and Interfaces
+them	controller:EASYGEN800	woodward	1004	ctl	"| UL / cUL Listing | Pending"				| UL / cUL Listing | Pending
+them	controller:EASYGEN800	woodward	1004	ctl	"| Voltage Accuracy | 50 .. 100 V£”1.5 %"				| Voltage Accuracy | 50 .. 100 V£”1.5 %
+them	controller:EASYGEN800	woodward	1004	ctl	"| We appreciate your comments about the | Speed input (MPU) | 1 | 1"				| We appreciate your comments about the | Speed input (MPU) | 1 | 1
+them	controller:EASYGEN800	woodward	1004	ctl	"| Working Conditions | Temperature: (-25 to +70) °C;"				| Working Conditions | Temperature: (-25 to +70) °C;
+them	controller:EASYGEN800	woodward	1004	ctl	"| X | 166 | x 45 | mm3"				| X | 166 | x 45 | mm3
+them	controller:EASYGEN800	woodward	1004	ctl	"| all of your genset control needs. easYgen family genset controls cover full range of generator system applica- | • Rental power operation"				| all of your genset control needs. easYgen family genset controls cover full range of generator system applica- | • Rental power operation
+them	controller:EASYGEN800	woodward	1004	ctl	"| applications. The controllers include purpose built algorithms and logic to start, stop, control, and protect the | •"				| applications. The controllers include purpose built algorithms and logic to start, stop, control, and protect the | •
+them	controller:EASYGEN800	woodward	1004	ctl	"| comments including the document | Ethernet (TCP/IP)"				| comments including the document | Ethernet (TCP/IP)
+them	controller:EASYGEN800	woodward	1004	ctl	"| construed as creating or becoming part | Relay outputs | 1x Fuel (16 A), 1x Start (16 A), | 1x Fuel (16 A), 1x Start (16 A),"				| construed as creating or becoming part | Relay outputs | 1x Fuel (16 A), 1x Start (16 A), | 1x Fuel (16 A), 1x Start (16 A),
+them	controller:EASYGEN800	woodward	1004	ctl	"| content of our publications. Please send | Aux. excitation (D+) | 1 | 1"				| content of our publications. Please send | Aux. excitation (D+) | 1 | 1
+them	controller:EASYGEN800	woodward	1004	ctl	"| easYgen-600 | / | easYgen-800 | easYgen-600 Unique Features"				| easYgen-600 | / | easYgen-800 | easYgen-600 Unique Features
+them	controller:EASYGEN800	woodward	1004	ctl	"| easYgen-600 | / | easYgen-800"				| easYgen-600 | / | easYgen-800
+them	controller:EASYGEN800	woodward	1004	ctl	"| ed Power, Rated Speed | •"				| ed Power, Rated Speed | •
+them	controller:EASYGEN800	woodward	1004	ctl	"| fastening | kit | 8440-2229 | 8440-3003"				| fastening | kit | 8440-2229 | 8440-3003
+them	controller:EASYGEN800	woodward	1004	ctl	"| genset, and open/close circuit breakers. Equipped with state of the art communication interfaces, Woodward's | and generator protection"				| genset, and open/close circuit breakers. Equipped with state of the art communication interfaces, Woodward's | and generator protection
+them	controller:EASYGEN800	woodward	1004	ctl	"| ing it easy to customize it for individual solutions. Additionally, the module's integral front panel allows adjust- | CAN J1939, RS-485, USB"				| ing it easy to customize it for individual solutions. Additionally, the module's integral front panel allows adjust- | CAN J1939, RS-485, USB
+them	controller:EASYGEN800	woodward	1004	ctl	"| interfaces | •"				| interfaces | •
+them	controller:EASYGEN800	woodward	1004	ctl	"| internal; extended data | log"				| internal; extended data | log
+them	controller:EASYGEN800	woodward	1004	ctl	"| number below to | CAN (J1939) | 1 | 1"				| number below to | CAN (J1939) | 1 | 1
+them	controller:EASYGEN800	woodward	1004	ctl	"| or warranty obligation unless expressly | 4x configurable | 6x configurable"				| or warranty obligation unless expressly | 4x configurable | 6x configurable
+them	controller:EASYGEN800	woodward	1004	ctl	"| stated in a written sales contract. | Analog inputs | 3x resistive | 5x (VDO, RTD, mA)"				| stated in a written sales contract. | Analog inputs | 3x resistive | 5x (VDO, RTD, mA)
+them	controller:EASYGEN800	woodward	1004	ctl	"| stgt-doc@woodward.com | USB service port | 1 | 1"				| stgt-doc@woodward.com | USB service port | 1 | 1
+them	controller:EASYGEN800	woodward	1004	ctl	"| tional purposes only. It is not to be | Discrete inputs | 1x E-Stop, 5x configurable | 1x E-Stop, 8x configurable"				| tional purposes only. It is not to be | Discrete inputs | 1x E-Stop, 5x configurable | 1x E-Stop, 8x configurable
+them	controller:EASYGEN800	woodward	1004	ctl	"| x | 160 | mm2"				| x | 160 | mm2
+them	controller:EASYGEN800	woodward	1004	ctl	"| x | 172 | x 45 | mm3"				| x | 172 | x 45 | mm3
+them	controller:EASYGEN800	woodward	1004	ctl	"| x | 64) | TFT LCD ( 480 x 272)"				| x | 64) | TFT LCD ( 480 x 272)
+them	controller:EASYGEN800	woodward	1004	ctl	"| © Woodward | RS485 | 1 | 1"				| © Woodward | RS485 | 1 | 1
+them	controller:EASYGEN800	woodward	1004	ctl	"| • Can be applied on pumping units as an indicating instrument (relays are inhibited); | triggered data log"				| • Can be applied on pumping units as an indicating instrument (relays are inhibited); | triggered data log
+them	controller:EASYGEN800	woodward	1004	ctl	"| • Maintenance scheduler with multipurpose flexible timers | •"				| • Maintenance scheduler with multipurpose flexible timers | •
+them	controller:EASYGEN800	woodward	1004	ctl	"| • Operating hours, start, maintenance counters and monitoring | configurable"				| • Operating hours, start, maintenance counters and monitoring | configurable
+them	controller:EASYGEN800	woodward	1004	ctl	"| • Remote control via multiple interfaces and via discrete inputs | sets for mobile genset"				| • Remote control via multiple interfaces and via discrete inputs | sets for mobile genset
+them	controller:EASYGEN800	woodward	1004	ctl	"| • Three-phase true RMS power sensing | breaker interface"				| • Three-phase true RMS power sensing | breaker interface
+them	controller:EASYGEN800	woodward	1004	ctl	"| • Two 16 A relay outputs for cranking and fuel solenoid | applications"				| • Two 16 A relay outputs for cranking and fuel solenoid | applications
+them	controller:EASYGEN800	woodward	1004	ctl	"| • | Power metering"				| • | Power metering
+them	controller:EASYGEN800	woodward	1004	ctl	"| • | Remote Start/Stop"				| • | Remote Start/Stop
+them	controller:EASYGEN800	woodward	1004	ctl	"| • | WWDIN16 (Product Specification # 37693): P/N 10-004-620"				| • | WWDIN16 (Product Specification # 37693): P/N 10-004-620
+them	controller:EASYGEN800	woodward	1004	ctl	"| • | WWDOUT16 (Product Specification # 37694): P/N 10-004-623"				| • | WWDOUT16 (Product Specification # 37694): P/N 10-004-623
+them	controller:EASYGEN800	woodward	1004	ctl	"| • | easYgen-800 advanced start/stop controller comes with a large LCD, I/O expansion possibility,"				| • | easYgen-800 advanced start/stop controller comes with a large LCD, I/O expansion possibility,
+them	controller:EASYGEN800	woodward	1004	ctl	"|  SalesPGD_ASEAN@woodward.com | Front panel configuration with PIN protection"				|  SalesPGD_ASEAN@woodward.com | Front panel configuration with PIN protection
+them	controller:EASYGEN800	woodward	1004	ctl	"|  SalesPGD_CHINA@woodward.com | Under speed"				|  SalesPGD_CHINA@woodward.com | Under speed
+them	controller:EASYGEN800	woodward	1004	ctl	"|  SalesPGD_EMEA@woodward.com | Loss of phase"				|  SalesPGD_EMEA@woodward.com | Loss of phase
+them	controller:EASYGEN800	woodward	1004	ctl	"|  SalesPGD_EMEA@woodward.com | Overload"				|  SalesPGD_EMEA@woodward.com | Overload
+them	controller:EASYGEN800	woodward	1004	ctl	"|  SalesPGD_EMEA@woodward.com | Remote monitoring and control over SMS (modem support)"				|  SalesPGD_EMEA@woodward.com | Remote monitoring and control over SMS (modem support)
+them	controller:EASYGEN800	woodward	1004	ctl	"|  SalesPGD_NAandCA@woodward.com | Generator current (3x true r.m.s.)"				|  SalesPGD_NAandCA@woodward.com | Generator current (3x true r.m.s.)
+them	controller:EASYGEN800	woodward	1004	ctl	"|  SalesPGD_SA@woodward.com | Stand-by operation"				|  SalesPGD_SA@woodward.com | Stand-by operation
+them	controller:EASYGEN800	woodward	1004	ctl	"|  Sales_India@woodward.com | HMI, Counters, and Event Log"				|  Sales_India@woodward.com | HMI, Counters, and Event Log
+them	controller:EASYGEN800	woodward	1004	ctl	"|  | CAN J1939 – monitor and"				|  | CAN J1939 – monitor and
+them	controller:EASYGEN800	woodward	1004	ctl	"|  | Crank disconnect function -"				|  | Crank disconnect function -
+them	controller:EASYGEN800	woodward	1004	ctl	"• Customizable boot-up logo with adjustable screen display time"				• Customizable boot-up logo with adjustable screen display time
+them	controller:EASYGEN800	woodward	1004	ctl	"• Direct support of several ECUs such as Bosch, Cummins, John Deere, MTU, Perkins, Scania, Volvo, Woodward"				• Direct support of several ECUs such as Bosch, Cummins, John Deere, MTU, Perkins, Scania, Volvo, Woodward
+them	controller:EASYGEN800	woodward	1004	ctl	"• Event and data logging capability with real time clock"				• Event and data logging capability with real time clock
+them	controller:EASYGEN800	woodward	1004	ctl	"• Fully configurable via PC using USB, RS485 or Ethernet. Front panel configurable with password protection"				• Fully configurable via PC using USB, RS485 or Ethernet. Front panel configurable with password protection
+them	controller:EASYGEN800	woodward	1004	ctl	"• Manual breaker operation with tactile buttons on front panel"				• Manual breaker operation with tactile buttons on front panel
+them	controller:EASYGEN800	woodward	1004	ctl	"• Manual, Automatic and"				• Manual, Automatic and
+them	controller:EASYGEN800	woodward	1004	ctl	"• Multilingual capability selectable on site"				• Multilingual capability selectable on site
+them	controller:EASYGEN800	woodward	1004	ctl	"• Operation modes: AUTO, STOP, and MANUAL modes accessible through front panel, discrete inputs or over"				• Operation modes: AUTO, STOP, and MANUAL modes accessible through front panel, discrete inputs or over
+them	controller:EASYGEN800	woodward	1004	ctl	"• Single unit isolated"				• Single unit isolated
+them	controller:EASYGEN800	woodward	1004	ctl	"• Three switchable parameter sets of AC system winding, Rated Voltage, Rated Frequency, Rated Current, Rat-"				• Three switchable parameter sets of AC system winding, Rated Voltage, Rated Frequency, Rated Current, Rat-
+them	controller:EASYGEN800	woodward	1004	ctl	" Compact design – optimize"				 Compact design – optimize
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"# Applicable codes and standards facilitate compliance to NFPA 70"				# Applicable codes and standards facilitate compliance to NFPA 70
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"-104 Deg F to +185 Deg F"				-104 Deg F to +185 Deg F
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"-40 Deg C to +85 Deg C"				-40 Deg C to +85 Deg C
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"15 A DC at supply voltage"				15 A DC at supply voltage
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"8 mm"				8 mm
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Alarm mute button."				Alarm mute button.
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"All outputs are configurable via the host controller."				All outputs are configurable via the host controller.
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Breaker control via fascia buttons"				Breaker control via fascia buttons
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"CAN, MPU and alternator frequency speed sensing in"				CAN, MPU and alternator frequency speed sensing in
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Customer Use)"				Customer Use)
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Customer use)"				Customer use)
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Customisable power-up text and images"				Customisable power-up text and images
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"DIGITAL INPUTS A TO H"				DIGITAL INPUTS A TO H
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Data logging facility"				Data logging facility
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Electrical Safety: BS EN 60950"				Electrical Safety: BS EN 60950
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Electro-Magnetic Compatibility BS EN 61000-6-2/6-4"				Electro-Magnetic Compatibility BS EN 61000-6-2/6-4
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Engine pre-heat and post-heat functions"				Engine pre-heat and post-heat functions
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Features:"				Features:
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Five-key menu navigation"				Five-key menu navigation
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"GCCP 1.2 - Control Panel"				GCCP 1.2 - Control Panel
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"GCCP 1.2 Control Panel"				GCCP 1.2 Control Panel
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"GCCP 1.2 is an Auto Start Control Module suitable for a wide variety of"				GCCP 1.2 is an Auto Start Control Module suitable for a wide variety of
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Humidity: BS EN 60068-2-30, BS EN 60068-2-78"				Humidity: BS EN 60068-2-30, BS EN 60068-2-78
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Image shown may not reflect actual configuration"				Image shown may not reflect actual configuration
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"In-built alarm."				In-built alarm.
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Input Expansion Module"				Input Expansion Module
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Internal PLC editor"				Internal PLC editor
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"LCD alarm indication"				LCD alarm indication
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"LED’s."				LED’s.
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"LEHE2017-03 (05-23)"				LEHE2017-03 (05-23)
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"LEHE2017-03"				LEHE2017-03
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Multiple display languages"				Multiple display languages
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"NFPA 70#"				NFPA 70#
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"OPERATING TEMPERATURE"				OPERATING TEMPERATURE
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"OPTIONAL MODULES"				OPTIONAL MODULES
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Output Expansion Module"				Output Expansion Module
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Over current protection"				Over current protection
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Panel mount."				Panel mount.
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Protections disable feature"				Protections disable feature
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Remote annunciator"				Remote annunciator
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"SPECIFICATIONS"				SPECIFICATIONS
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"STANDARDS"				STANDARDS
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"STORAGE TEMPERATURE RANGE"				STORAGE TEMPERATURE RANGE
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Shock: BS EN 60068-2-27"				Shock: BS EN 60068-2-27
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"THICKNESS"				THICKNESS
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Temperature: BS EN 60068-2-1, BS EN 60068-2-2"				Temperature: BS EN 60068-2-1, BS EN 60068-2-2
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"The Input Expansion module is used in conjunction with supported GCCP controllers"				The Input Expansion module is used in conjunction with supported GCCP controllers
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"The output relay expansion module for use with compatible GCCP control"				The output relay expansion module for use with compatible GCCP control
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"UL, cUL Listed"				UL, cUL Listed
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Vertical design."				Vertical design.
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Vibration: BS EN 60068-2-6"				Vibration: BS EN 60068-2-6
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"Yellow”, the “Power Edge” and Cat “Modern Hex” trade dress as well as corporate and product identity used herein, are trademarks of Caterpillar and may not be used without permission."				Yellow”, the “Power Edge” and Cat “Modern Hex” trade dress as well as corporate and product identity used herein, are trademarks of Caterpillar and may not be used without permission.
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"configurable from the module and the 10 inputs can be configured from within the"				configurable from the module and the 10 inputs can be configured from within the
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"control panel with the optional sealing gasket."				control panel with the optional sealing gasket.
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"controller."				controller.
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"diesel gen-set applications. Monitoring an extensive number of engine"				diesel gen-set applications. Monitoring an extensive number of engine
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"digital switches, resistive sensors, 0-10 V DC signals or 4-20 mA signals."				digital switches, resistive sensors, 0-10 V DC signals or 4-20 mA signals.
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"kVA, pf)"				kVA, pf)
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"kW and kvar overload and reverse power alarms"				kW and kvar overload and reverse power alarms
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"modules has been designed to extend a host module’s output capabilities."				modules has been designed to extend a host module’s output capabilities.
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"o 4 Change Over (C/O)"				o 4 Change Over (C/O)
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"o 4 Normally Open (N/O)"				o 4 Normally Open (N/O)
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"one variant"				one variant
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"parameters, the modules will display warnings, shutdown and engine"				parameters, the modules will display warnings, shutdown and engine
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"remote PC."				remote PC.
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"removable label cards which can be used to identify"				removable label cards which can be used to identify
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"status information on the back-lit LCD screen, illuminated LEDs and"				status information on the back-lit LCD screen, illuminated LEDs and
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"the standard NFPA alarms."				the standard NFPA alarms.
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"the"				the
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"time"				time
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"to provide additional, flexible, input functionality. The module’s ID switch is"				to provide additional, flexible, input functionality. The module’s ID switch is
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"use)"				use)
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| (magnetic pick-up/alternator sensing) engines and offer an extensive | •"				| (magnetic pick-up/alternator sensing) engines and offer an extensive | •
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| +/- 0.5 V to 70 V | 184 mm x 137 mm"				| +/- 0.5 V to 70 V | 184 mm x 137 mm
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| 0 V to 35 V | A DC at supply voltage"				| 0 V to 35 V | A DC at supply voltage
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| 10,000 Hz (max) | MAXIMUM PANEL"				| 10,000 Hz (max) | MAXIMUM PANEL
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| 145 mA at 12 V, 85 mA at 24 V | OUTPUT A and B (FUEL & START)"				| 145 mA at 12 V, 85 mA at 24 V | OUTPUT A and B (FUEL & START)
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| 15V to 415 V AC (Ph to N) | OVERALL"				| 15V to 415 V AC (Ph to N) | OVERALL
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| 26 V to 719 V AC (Ph to Ph) | 216 mm x 158 mm x 43 mm"				| 26 V to 719 V AC (Ph to Ph) | 216 mm x 158 mm x 43 mm
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| 260 mA at 12 V, 150 mA at 24 V | Sensor"				| 260 mA at 12 V, 150 mA at 24 V | Sensor
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| 5V for upto 1 minute | ANALOGUE INPUTS A TO D"				| 5V for upto 1 minute | ANALOGUE INPUTS A TO D
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| 8 V to 35 V continuous | Negative switching"				| 8 V to 35 V continuous | Negative switching
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| A maximum of 10 relays can be connected to an individual module at any one | time."				| A maximum of 10 relays can be connected to an individual module at any one | time.
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| Able to survive 0 V for 100 mS, providing supply was at least 10 V | Negative switching digital input 0-10V sensor 4"				| Able to survive 0 V for 100 mS, providing supply was at least 10 V | Negative switching digital input 0-10V sensor 4
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| Benefits | •"				| Benefits | •
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| CHARGE FAIL/EXCITATION RANGE | AUXILIARY OUTPUTS C, D, E, F, G, H, I & J 2"				| CHARGE FAIL/EXCITATION RANGE | AUXILIARY OUTPUTS C, D, E, F, G, H, I & J 2
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| CONTINUOUS VOLTAGE | RATING"				| CONTINUOUS VOLTAGE | RATING
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| CRANKING DROPOUTS | Configurable as:"				| CRANKING DROPOUTS | Configurable as:
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| DC SUPPLY | INPUTS"				| DC SUPPLY | INPUTS
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| Degrees of protection provided by enclosures: BS EN 60529 Ingress | Protection: IP65 - Front of module when installed into"				| Degrees of protection provided by enclosures: BS EN 60529 Ingress | Protection: IP65 - Front of module when installed into
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| Description | Features"				| Description | Features
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| FREQUENCY RANGE | 7.2” x 5.3”"				| FREQUENCY RANGE | 7.2” x 5.3”
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| Fault annunciation. The Panels are fitted with | • | Max of 80 configurable"				| Fault annunciation. The Panels are fitted with | • | Max of 80 configurable
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| Full Range of Attachments | communication"				| Full Range of Attachments | communication
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| GENERATOR & MAINS (UTILITY) VOLTAGE RANGE | DIMENSIONS"				| GENERATOR & MAINS (UTILITY) VOLTAGE RANGE | DIMENSIONS
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| Key | Features:"				| Key | Features:
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| LEDs and backlight will not be maintained during cranking | Configurable as:"				| LEDs and backlight will not be maintained during cranking | Configurable as:
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| MAGNETIC PICK-UP VOLTAGE RANGE | PANEL CUTOUT"				| MAGNETIC PICK-UP VOLTAGE RANGE | PANEL CUTOUT
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| MAXIMUM OPERATING CURRENT | Negative switching digital input Resistive"				| MAXIMUM OPERATING CURRENT | Negative switching digital input Resistive
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| MAXIMUM STANDBY CURRENT | OUTPUTS"				| MAXIMUM STANDBY CURRENT | OUTPUTS
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| Monitoring Communication (Compatible with Cat PLG) | •"				| Monitoring Communication (Compatible with Cat PLG) | •
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| The Remote annunciator with an integral sounder is an | Key"				| The Remote annunciator with an integral sounder is an | Key
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| The controller is compatible with electronic (CAN) and non-electronic | • | 4-line back-lit LCD text display"				| The controller is compatible with electronic (CAN) and non-electronic | • | 4-line back-lit LCD text display
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| The extensive list of features includes enhanced event and | •"				| The extensive list of features includes enhanced event and | •
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| The modules can be easily configured using a configuration suite PC | •"				| The modules can be easily configured using a configuration suite PC | •
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| World Wide Product Support | •"				| World Wide Product Support | •
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| and maintenance periods | •"				| and maintenance periods | •
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| applications for user flexibility | • | 8 configurable digital outputs (5 available for"				| applications for user flexibility | • | 8 configurable digital outputs (5 available for
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| at | a"				| at | a
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| before dropout and supply recovers to 5 V. This is achieved without | mA to 20mA Resistive Sensor"				| before dropout and supply recovers to 5 V. This is achieved without | mA to 20mA Resistive Sensor
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| for full visibility | • | 8 configurable digital inputs (3 available for Customer"				| for full visibility | • | 8 configurable digital inputs (3 available for Customer
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| industry requirements. | •"				| industry requirements. | •
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| maximum distance of 1km (0.6 miles).The Annunciator | •"				| maximum distance of 1km (0.6 miles).The Annunciator | •
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| maximum of eight individual LED indications up to a | •"				| maximum of eight individual LED indications up to a | •
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| number of flexible inputs, outputs and extensive engine protections | •"				| number of flexible inputs, outputs and extensive engine protections | •
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| operating in 200 countries | • | 3 configurable maintenance alarms"				| operating in 200 countries | • | 3 configurable maintenance alarms
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| output LED expansion module is designed to display a | •"				| output LED expansion module is designed to display a | •
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| performance monitoring, remote communications & PLC functionality. | •"				| performance monitoring, remote communications & PLC functionality. | •
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| single | host"				| single | host
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| so the system can be easily adapted to meet the most demanding | •"				| so the system can be easily adapted to meet the most demanding | •
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| software. | • | Fully configurable via PC using USB & RS485"				| software. | • | Fully configurable via PC using USB & RS485
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| specific application requirements. | • | 4 configurable analogue inputs (3 available for"				| specific application requirements. | • | 4 configurable analogue inputs (3 available for
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| specifically to work with the GCCP controller | • | 3-phase generator sensing and protection"				| specifically to work with the GCCP controller | • | 3-phase generator sensing and protection
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| the need for internal batteries. | ANALOGUE INPUTS A TO C"				| the need for internal batteries. | ANALOGUE INPUTS A TO C
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| to | a"				| to | a
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| will consist of two modules to provide a 16 Channel | •"				| will consist of two modules to provide a 16 Channel | •
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | 1.2km (0.75 Mile) working range."				| • | 1.2km (0.75 Mile) working range.
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | 10 expansion modules can be connected to 1 host controller"				| • | 10 expansion modules can be connected to 1 host controller
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | 8 configurable relay contacts with LED indicators:"				| • | 8 configurable relay contacts with LED indicators:
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Cat dealers have over 1,600 dealer branch stores"				| • | Cat dealers have over 1,600 dealer branch stores
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Cat dealers provide extensive pre and post sale support"				| • | Cat dealers provide extensive pre and post sale support
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Connect maximum of 4 x Input Modules"				| • | Connect maximum of 4 x Input Modules
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | DIN rail & chassis mount."				| • | DIN rail & chassis mount.
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Engine idle control for starting &stopping"				| • | Engine idle control for starting &stopping
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Engine run-time scheduler"				| • | Engine run-time scheduler
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Flexible packaging options for easy and cost effective installation"				| • | Flexible packaging options for easy and cost effective installation
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Front panel configuration with PIN protection"				| • | Front panel configuration with PIN protection
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Fuel and start outputs configurable when using"				| • | Fuel and start outputs configurable when using
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Fuel usage monitor and low fuel level alarms"				| • | Fuel usage monitor and low fuel level alarms
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Generator current and power monitoring (kW, kvar,"				| • | Generator current and power monitoring (kW, kvar,
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Hours counter provides accurate information for monitoring"				| • | Hours counter provides accurate information for monitoring
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Max of 40 configurable inputs."				| • | Max of 40 configurable inputs.
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Multiple parameters are monitored & displayed simultaneously | CAN Support for 0 V to 10 V & 4 mA to20 mA sensors"				| • | Multiple parameters are monitored & displayed simultaneously | CAN Support for 0 V to 10 V & 4 mA to20 mA sensors
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | PLC editor allows user configurable functions to meet user"				| • | PLC editor allows user configurable functions to meet user
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Power On/Link Lost LED ID SWITCH"				| • | Power On/Link Lost LED ID SWITCH
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Power on/link lost LED."				| • | Power on/link lost LED.
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Power save mode"				| • | Power save mode
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | RS485 Communication port can be used for the Remote"				| • | RS485 Communication port can be used for the Remote
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Real time clock"				| • | Real time clock
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Terminal strip connection for quick and easy set-up"				| • | Terminal strip connection for quick and easy set-up
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | The module can be configured to suit a wide range of"				| • | The module can be configured to suit a wide range of
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Unbalanced load protection"				| • | Unbalanced load protection
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | User-friendly set-up and button layout for ease of use"				| • | User-friendly set-up and button layout for ease of use
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"| • | Wide range of system expansion attachments, designed"				| • | Wide range of system expansion attachments, designed
+them	controller:GCCP12	caterpillar-controls	1001	ctl	"‘host controller’. The inputs can be configured in a number of ways to connect to"				‘host controller’. The inputs can be configured in a number of ways to connect to
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"(Compatible with Cat PLG)"				(Compatible with Cat PLG)
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"0V to 35V"				0V to 35V
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"145 mA at 12V, 85 mA at 24V"				145 mA at 12V, 85 mA at 24V
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"260 mA at 12V, 150 mA at 24V"				260 mA at 12V, 150 mA at 24V
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"5V for upto 1 minute"				5V for upto 1 minute
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"8V to 35V Continuous"				8V to 35V Continuous
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"Able to survive 0V for 100mS, providing supply was at least 10V before"				Able to survive 0V for 100mS, providing supply was at least 10V before
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"All rights reserved."				All rights reserved.
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"CONTINUOUS VOLTAGE RATING"				CONTINUOUS VOLTAGE RATING
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"CONTROL PANEL"				CONTROL PANEL
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"CRANKING CROPOUTS"				CRANKING CROPOUTS
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"DC SUPPLY"				DC SUPPLY
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"LEDs and backlight will not be maintained during cranking."				LEDs and backlight will not be maintained during cranking.
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"MAXIMUM OPERATING CURRENT"				MAXIMUM OPERATING CURRENT
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"Materials and specifications are subject to change without notice."				Materials and specifications are subject to change without notice.
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"SPECIFICATION"				SPECIFICATION
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"The International System of Units (SI) is used in this publication. CAT, CATERPILLAR, LET’S DO THE WORK,"				The International System of Units (SI) is used in this publication. CAT, CATERPILLAR, LET’S DO THE WORK,
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"dropout and supply recovers to 5V. This is achieved without the need for"				dropout and supply recovers to 5V. This is achieved without the need for
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"internal batteries."				internal batteries.
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"their respective logos, “Caterpillar Corporate Yellow”, the “Power Edge” and Cat “Modern Hex” trade dress as well"				their respective logos, “Caterpillar Corporate Yellow”, the “Power Edge” and Cat “Modern Hex” trade dress as well
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| BENEFITS | 0.3”"				| BENEFITS | 0.3”
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| GCCP 1.3 Control Module is suitable for a wide variety of generator set | GENERATOR & MAINS (UTILITY) VOLTAGE RANGE"				| GCCP 1.3 Control Module is suitable for a wide variety of generator set | GENERATOR & MAINS (UTILITY) VOLTAGE RANGE
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| GCCP 1.3 – Control Panel | CHARGE FAIL/EXCITATION RANGE"				| GCCP 1.3 – Control Panel | CHARGE FAIL/EXCITATION RANGE
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| Image shown may not reflect actual configuration. | MAXIMUM STANDBY CURRENT"				| Image shown may not reflect actual configuration. | MAXIMUM STANDBY CURRENT
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| KEY FEATURES | MAGNETIC PICKUP VOLTAGE RANGE"				| KEY FEATURES | MAGNETIC PICKUP VOLTAGE RANGE
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| LEHE1717-07 (01/23) | as corporate and product identity used herein, are trademarks of Caterpillar and may not be used without permission."				| LEHE1717-07 (01/23) | as corporate and product identity used herein, are trademarks of Caterpillar and may not be used without permission.
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| applications. It controls operation of the generator, monitors an extensive number | 15V to 415V AC (Ph to N)"				| applications. It controls operation of the generator, monitors an extensive number | 15V to 415V AC (Ph to N)
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| if desired | 3.5 Hz to 75 Hz"				| if desired | 3.5 Hz to 75 Hz
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| information on the back-lit LCD screen, illuminated LEDs and remote PC, | FREQUENCY RANGE"				| information on the back-lit LCD screen, illuminated LEDs and remote PC, | FREQUENCY RANGE
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| of engine parameters, and displays warnings, shutdown, and engine status | 26V to 719V AC (Ph to Ph)"				| of engine parameters, and displays warnings, shutdown, and engine status | 26V to 719V AC (Ph to Ph)
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • 3 configurable maintenance alarms | 8 mm"				| • 3 configurable maintenance alarms | 8 mm
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • 3-phase generator sensing and protection | 4 mA 20 mA sensor resistive sensor"				| • 3-phase generator sensing and protection | 4 mA 20 mA sensor resistive sensor
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • 4 configurable analogue outputs (3 available for Customer Use) | 216 mm x 158 mm x 43 mm"				| • 4 configurable analogue outputs (3 available for Customer Use) | 216 mm x 158 mm x 43 mm
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • 4-line back-lit LCD text display | +/-0.5V TO 70V"				| • 4-line back-lit LCD text display | +/-0.5V TO 70V
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • 8 configurable digital outputs (5 available for Customer use) | DIMENSIONS OVERALL"				| • 8 configurable digital outputs (5 available for Customer use) | DIMENSIONS OVERALL
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Auto Mains (Utility) Failure capable (optional) | Configurable as:"				| • Auto Mains (Utility) Failure capable (optional) | Configurable as:
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Automatic load transfer control (optional) | ANALOGUE INPUTS B & C"				| • Automatic load transfer control (optional) | ANALOGUE INPUTS B & C
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • CAN, MPU and alternator frequency speed sensing in one variant | 8.5” x 6.2” x 1.5”"				| • CAN, MPU and alternator frequency speed sensing in one variant | 8.5” x 6.2” x 1.5”
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Customisable power-up text and images | INPUTS"				| • Customisable power-up text and images | INPUTS
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Data logging facility | DIGITAL INPUTS A TO H"				| • Data logging facility | DIGITAL INPUTS A TO H
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Engine pre-heat and post-heat functions | 184 mm x 137 mm"				| • Engine pre-heat and post-heat functions | 184 mm x 137 mm
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Engine run-time scheduler | 7.2” x 5.3”"				| • Engine run-time scheduler | 7.2” x 5.3”
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Five-key menu navigation | 10,000 Hz (max)"				| • Five-key menu navigation | 10,000 Hz (max)
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Front panel configuration with PIN protection | Configurable as:"				| • Front panel configuration with PIN protection | Configurable as:
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Fuel and start outputs configurable when using CAN | AUXILIARY OUTPUTS C, D, E, F, G & H"				| • Fuel and start outputs configurable when using CAN | AUXILIARY OUTPUTS C, D, E, F, G & H
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Fuel usage monitor and low fuel level alarms | MAXIMUM PANEL THICKNESS"				| • Fuel usage monitor and low fuel level alarms | MAXIMUM PANEL THICKNESS
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Fully configurable via PC using USB & RS485 communication | ANALOGUE INPUTS A & D"				| • Fully configurable via PC using USB & RS485 communication | ANALOGUE INPUTS A & D
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Hours counter provides accurate information for monitoring and maintenance periods | STORAGE TEMPERATURE RANGE"				| • Hours counter provides accurate information for monitoring and maintenance periods | STORAGE TEMPERATURE RANGE
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Internal PLC editor | Negative switching"				| • Internal PLC editor | Negative switching
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Mains (utility) current and power monitoring (kW, kvar, kVA, pf) (Optional) | Negative switching digital input resistive sensor"				| • Mains (utility) current and power monitoring (kW, kvar, kVA, pf) (Optional) | Negative switching digital input resistive sensor
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Multiple display languages | FREQUENCY RANGE"				| • Multiple display languages | FREQUENCY RANGE
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Multiple parameters are monitored & displayed simultaneously for full visibility | -40ºF TO 185ºF"				| • Multiple parameters are monitored & displayed simultaneously for full visibility | -40ºF TO 185ºF
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Over current protection | OUTPUT A 7B (FUEL & START)"				| • Over current protection | OUTPUT A 7B (FUEL & START)
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • PLC editor allows user configurable functions to meet user specific application requirements. | -30ºC to +70ºC"				| • PLC editor allows user configurable functions to meet user specific application requirements. | -30ºC to +70ºC
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Power save mode | Negative switching digital input 0V to 10V sensor"				| • Power save mode | Negative switching digital input 0V to 10V sensor
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Real time clock | PANEL CUT-OUT"				| • Real time clock | PANEL CUT-OUT
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Support for 0 V to 10 V & 4 mA to 20 mA sensors | 2A DC at supply voltage"				| • Support for 0 V to 10 V & 4 mA to 20 mA sensors | 2A DC at supply voltage
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • The module can be configured to suit a wide range of applications for user flexibility | OPERATING TEMPERATURE RANGE"				| • The module can be configured to suit a wide range of applications for user flexibility | OPERATING TEMPERATURE RANGE
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • Unbalanced load protection | 15A DC at supply voltage"				| • Unbalanced load protection | 15A DC at supply voltage
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • User-friendly set-up and button layout for ease of use | -40ºC TO +85ºC"				| • User-friendly set-up and button layout for ease of use | -40ºC TO +85ºC
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| • kW and kvar overload and reverse power alarms | OUTPUTS"				| • kW and kvar overload and reverse power alarms | OUTPUTS
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"| •\t\u0007RS485 Communication port can be used for the Remote Monitoring Communication | -22ºF to +158ºF"				| • RS485 Communication port can be used for the Remote Monitoring Communication | -22ºF to +158ºF
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"©2023 Caterpillar"				©2023 Caterpillar
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"• 3-phase mains (utility) sensing and protection (Optional)"				• 3-phase mains (utility) sensing and protection (Optional)
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"• 8 configurable digital inputs (3 available for Customer use)"				• 8 configurable digital inputs (3 available for Customer use)
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"• Breaker control via fascia buttons"				• Breaker control via fascia buttons
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"• Engine idle control for starting & stopping"				• Engine idle control for starting & stopping
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"• Generator current and power monitoring (kW, kvar, kVA, pf)"				• Generator current and power monitoring (kW, kvar, kVA, pf)
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"• LCD alarm indication"				• LCD alarm indication
+them	controller:GCCP13	caterpillar-controls	1002	ctl	"• Protections disable feature"				• Protections disable feature
+them	engine:3TNV76GGE	yanmar	1002	asp	"Naturally Aspirated"			S	| 1500 rpm | Naturally Aspirated
+them	engine:3TNV76GGE	yanmar	1002	bore	"76 X 82"			S	| Diametro x Carrera | 76 X 82 (mm)
+them	engine:3TNV76GGE	yanmar	1002	cyl	"3"			S	| CYLINDERS | 3
+them	engine:3TNV76GGE	yanmar	1002	disp	"1116"			S	| Cilindrada | 1116 (cc)
+them	engine:3TNV76GGE	yanmar	1002	gov	"Mechanical"			S	Mechanical
+them	engine:3TNV76GGE	yanmar	1002	oil	"3.5L"			S	| The TNV engines now proudly take up the running as Yanmar’s premium small | 3.5L Capacity Shallow Oil Pan
+them	engine:3TNV82AGGE	yanmar	1001	asp	"Naturally Aspirated"			S	Naturally Aspirated
+them	engine:3TNV82AGGE	yanmar	1001	bore	"82 X 84"			S	| Diametro x Carrera | 82 X 84 (mm)
+them	engine:3TNV82AGGE	yanmar	1001	cyl	"3"			S	| CYLINDERS | 3
+them	engine:3TNV82AGGE	yanmar	1001	disp	"1331"			S	| Cilindrada | 1331 (cc)
+them	engine:3TNV82AGGE	yanmar	1001	gov	"Mechanical"			S	Mechanical
+them	engine:3TNV82AGGE	yanmar	1001	oil	"5.5L"			S	| The TNV engines now proudly take up the running as Yanmar’s premium small | 5.5L Capacity Deep Oil Pan
+them	engine:DM03VP	hd-hyundai-infracore	1013	asp	"Turbocharged and air-to-air aftercooled"			S	| • Aspiration | Turbocharged and air-to-air aftercooled
+them	engine:DM03VP	hd-hyundai-infracore	1013	bore	"98 x 113 mm"			S	| • Bore x Stroke | 98 x 113 mm
+them	engine:DM03VP	hd-hyundai-infracore	1013	compr	"18.0 : 1"			S	| • Compression ratio | 18.0 : 1
+them	engine:DM03VP	hd-hyundai-infracore	1013	cooling	"Fresh water forced circulation"			S	| • Cooling method | Fresh water forced circulation
+them	engine:DM03VP	hd-hyundai-infracore	1013	engPrime	"73.8"	73.8	1500	M	| 50 | Hz | 1500 | 78.1 | 73.8 | 76.2 | 71.9
+them	engine:DM03VP	hd-hyundai-infracore	1013	engPrime	"84.8"	84.8	1800	M	| 60 | Hz | 1800 | 92.4 | 84.8 | 89.1 | 81.4
+them	engine:DM03VP	hd-hyundai-infracore	1013	engStandby	"78.1"	78.1	1500	M	| 50 | Hz | 1500 | 78.1 | 73.8 | 76.2 | 71.9
+them	engine:DM03VP	hd-hyundai-infracore	1013	engStandby	"92.4"	92.4	1800	M	| 60 | Hz | 1800 | 92.4 | 84.8 | 89.1 | 81.4
+them	engine:DM03VP	hd-hyundai-infracore	1013	gov	"Controlled by ECU"			S	| • Governor | Controlled by ECU
+them	engine:DP054CB	hd-hyundai-infracore	2014	asp	"Turbo Charger & Inter Cooler"			S	| Aspiration | Turbo Charger & Inter Cooler
+them	engine:DP054CB	hd-hyundai-infracore	2014	bore	"110 x 132 mm"			S	| Bore x Stroke | 110 x 132 mm
+them	engine:DP054CB	hd-hyundai-infracore	2014	cyl	"L4"			S	| Cylinder | L4
+them	engine:DP054CB	hd-hyundai-infracore	2014	disp	"5.0 ℓ"			S	| Displacement | 5.0 ℓ
+them	engine:DP054CB	hd-hyundai-infracore	2014	engPrime	"142 @ 1,500"	142	1500	M	| kWm @ rpm 50Hz Prime | 142 @ 1,500
+them	engine:DP054CB	hd-hyundai-infracore	2014	engPrime	"159 @ 1,800"	159	1800	M	| kWm @ rpm 60Hz Prime | 159 @ 1,800
+them	engine:DP054CB	hd-hyundai-infracore	2014	engStandby	"156 @ 1,500"	156	1500	M	| kWm @ rpm 50Hz Standby | 156 @ 1,500
+them	engine:DP054CB	hd-hyundai-infracore	2014	engStandby	"175 @ 1,800"	175	1800	M	| kWm @ rpm 60Hz Standby | 175 @ 1,800
+them	engine:DP054CCV	hd-hyundai-infracore	2017	asp	"Turbo Charger & Inter Cooler"			S	| Aspiration | Turbo Charger & Inter Cooler
+them	engine:DP054CCV	hd-hyundai-infracore	2017	bore	"110 x 132 mm"			S	| Bore x Stroke | 110 x 132 mm
+them	engine:DP054CCV	hd-hyundai-infracore	2017	cyl	"L4"			S	| Cylinder | L4
+them	engine:DP054CCV	hd-hyundai-infracore	2017	disp	"5.0 ℓ"			S	| Displacement | 5.0 ℓ
+them	engine:DP054CCV	hd-hyundai-infracore	2017	engPrime	"177 @ 1,500"	177	1500	M	| kWm @ rpm 50Hz Prime | 177 @ 1,500
+them	engine:DP054CCV	hd-hyundai-infracore	2017	engPrime	"197 @ 1,800"	197	1800	M	| kWm @ rpm 60Hz Prime | 197 @ 1,800
+them	engine:DP054CCV	hd-hyundai-infracore	2017	engStandby	"183 @ 1,500"	183	1500	M	| kWm @ rpm 50Hz Standby | 183 @ 1,500
+them	engine:DP054CCV	hd-hyundai-infracore	2017	engStandby	"200 @ 1,800"	200	1800	M	| kWm @ rpm 60Hz Standby | 200 @ 1,800
+them	engine:DP086CCV	hd-hyundai-infracore	2016	asp	"Turbo Charger & Inter Cooler"			S	| Aspiration | Turbo Charger & Inter Cooler
+them	engine:DP086CCV	hd-hyundai-infracore	2016	bore	"110 x 132 mm"			S	| Bore x Stroke | 110 x 132 mm
+them	engine:DP086CCV	hd-hyundai-infracore	2016	cyl	"L6"			S	| Cylinder | L6
+them	engine:DP086CCV	hd-hyundai-infracore	2016	disp	"7.5 ℓ"			S	| Displacement | 7.5 ℓ
+them	engine:DP086CCV	hd-hyundai-infracore	2016	engPrime	"223 @ 1,500"	223	1500	M	| kWm @ rpm 50Hz Prime | 223 @ 1,500
+them	engine:DP086CCV	hd-hyundai-infracore	2016	engPrime	"259 @ 1,800"	259	1800	M	| kWm @ rpm 60Hz Prime | 259 @ 1,800
+them	engine:DP086CCV	hd-hyundai-infracore	2016	engStandby	"245 @ 1,500"	245	1500	M	| kWm @ rpm 50Hz Standby | 245 @ 1,500
+them	engine:DP086CCV	hd-hyundai-infracore	2016	engStandby	"285 @ 1,800"	285	1800	M	| kWm @ rpm 60Hz Standby | 285 @ 1,800
+them	engine:DP086LA	hd-hyundai-infracore	2003	disp	"8.1 ℓ"			S	| Displacement | 8.1 ℓ
+them	engine:DP086LA	hd-hyundai-infracore	2003	engPrime	"201 @ 1,500"	201	1500	M	| kWm @ rpm 50Hz Prime | 201 @ 1,500
+them	engine:DP086LA	hd-hyundai-infracore	2003	engPrime	"228 @ 1,800"	228	1800	M	| kWm @ rpm 60Hz Prime | 228 @ 1,800
+them	engine:DP086LA	hd-hyundai-infracore	2003	engStandby	"224 @ 1,500"	224	1500	M	| kWm @ rpm 50Hz Standby | 224 @ 1,500
+them	engine:DP086LA	hd-hyundai-infracore	2003	engStandby	"253 @ 1,800"	253	1800	M	| kWm @ rpm 60Hz Standby | 253 @ 1,800
+them	engine:DP126LB	hd-hyundai-infracore	2005	disp	"11.1 ℓ"			S	| Displacement | 11.1 ℓ
+them	engine:DP126LB	hd-hyundai-infracore	2005	engPrime	"327 @ 1,500"	327	1500	M	| kWm @ rpm 50Hz Prime | 327 @ 1,500
+them	engine:DP126LB	hd-hyundai-infracore	2005	engPrime	"366 @ 1,800"	366	1800	M	| kWm @ rpm 60Hz Prime | 366 @ 1,800
+them	engine:DP126LB	hd-hyundai-infracore	2005	engStandby	"362 @ 1,500"	362	1500	M	| kWm @ rpm 50Hz Standby | 362 @ 1,500
+them	engine:DP126LB	hd-hyundai-infracore	2005	engStandby	"402 @ 1,800"	402	1800	M	| kWm @ rpm 60Hz Standby | 402 @ 1,800
+them	engine:DP158LC	hd-hyundai-infracore	2007	disp	"14.6 ℓ"			S	| Displacement | 14.6 ℓ
+them	engine:DP158LC	hd-hyundai-infracore	2007	engPrime	"408 @ 1,500"	408	1500	M	| kWm @ rpm 50Hz Prime | 408 @ 1,500
+them	engine:DP158LC	hd-hyundai-infracore	2007	engPrime	"466 @ 1,800"	466	1800	M	| kWm @ rpm 60Hz Prime | 466 @ 1,800
+them	engine:DP158LC	hd-hyundai-infracore	2007	engStandby	"449 @ 1,500"	449	1500	M	| kWm @ rpm 50Hz Standby | 449 @ 1,500
+them	engine:DP158LC	hd-hyundai-infracore	2007	engStandby	"513 @ 1,800"	513	1800	M	| kWm @ rpm 60Hz Standby | 513 @ 1,800
+them	engine:DP158LD	hd-hyundai-infracore	2001	disp	"14.6 ℓ"			S	| Displacement | 14.6 ℓ
+them	engine:DP158LD	hd-hyundai-infracore	2001	engPrime	"464 @ 1,500"	464	1500	M	| kWm @ rpm 50Hz Prime | 464 @ 1,500
+them	engine:DP158LD	hd-hyundai-infracore	2001	engPrime	"505 @ 1,800"	505	1800	M	| kWm @ rpm 60Hz Prime | 505 @ 1,800
+them	engine:DP158LD	hd-hyundai-infracore	2001	engStandby	"510 @ 1,500"	510	1500	M	| kWm @ rpm 50Hz Standby | 510 @ 1,500
+them	engine:DP158LD	hd-hyundai-infracore	2001	engStandby	"556 @ 1,800"	556	1800	M	| kWm @ rpm 60Hz Standby | 556 @ 1,800
+them	engine:DP180LA	hd-hyundai-infracore	2008	disp	"18.3 ℓ"			S	| Displacement | 18.3 ℓ
+them	engine:DP180LA	hd-hyundai-infracore	2008	engPrime	"502 @ 1,500"	502	1500	M	| kWm @ rpm 50Hz Prime | 502 @ 1,500
+them	engine:DP180LA	hd-hyundai-infracore	2008	engPrime	"559 @ 1,800"	559	1800	M	| kWm @ rpm 60Hz Prime | 559 @ 1,800
+them	engine:DP180LA	hd-hyundai-infracore	2008	engStandby	"552 @ 1,500"	552	1500	M	| kWm @ rpm 50Hz Standby | 552 @ 1,500
+them	engine:DP180LA	hd-hyundai-infracore	2008	engStandby	"615 @ 1,800"	615	1800	M	| kWm @ rpm 60Hz Standby | 615 @ 1,800
+them	engine:DP180LB	hd-hyundai-infracore	2009	disp	"18.3 ℓ"			S	| Displacement | 18.3 ℓ
+them	engine:DP180LB	hd-hyundai-infracore	2009	engPrime	"556 @ 1,500"	556	1500	M	| kWm @ rpm 50Hz Prime | 556 @ 1,500
+them	engine:DP180LB	hd-hyundai-infracore	2009	engPrime	"601 @ 1,800"	601	1800	M	| kWm @ rpm 60Hz Prime | 601 @ 1,800
+them	engine:DP180LB	hd-hyundai-infracore	2009	engStandby	"612 @ 1,500"	612	1500	M	| kWm @ rpm 50Hz Standby | 612 @ 1,500
+them	engine:DP180LB	hd-hyundai-infracore	2009	engStandby	"661 @ 1,800"	661	1800	M	| kWm @ rpm 60Hz Standby | 661 @ 1,800
+them	engine:DP222CC	hd-hyundai-infracore	2012	asp	"Turbo Charger & Inter Cooler"			S	| Aspiration | Turbo Charger & Inter Cooler
+them	engine:DP222CC	hd-hyundai-infracore	2012	bore	"128 x 142 mm"			S	| Bore x Stroke | 128 x 142 mm
+them	engine:DP222CC	hd-hyundai-infracore	2012	cyl	"V12"			S	| Cylinder | V12
+them	engine:DP222CC	hd-hyundai-infracore	2012	disp	"21.9 ℓ"			S	| Displacement | 21.9 ℓ
+them	engine:DP222CC	hd-hyundai-infracore	2012	engPrime	"790 @ 1,500"	790	1500	M	| kWm @ rpm 50Hz Prime | 790 @ 1,500
+them	engine:DP222CC	hd-hyundai-infracore	2012	engPrime	"900 @ 1,800"	900	1800	M	| kWm @ rpm 60Hz Prime | 900 @ 1,800
+them	engine:DP222CC	hd-hyundai-infracore	2012	engStandby	"875 @ 1,500"	875	1500	M	| kWm @ rpm 50Hz Standby | 875 @ 1,500
+them	engine:DP222CC	hd-hyundai-infracore	2012	engStandby	"995 @ 1,800"	995	1800	M	| kWm @ rpm 60Hz Standby | 995 @ 1,800
+them	engine:DP222LA	hd-hyundai-infracore	2010	disp	"21.9 ℓ"			S	| Displacement | 21.9 ℓ
+them	engine:DP222LA	hd-hyundai-infracore	2010	engPrime	"670 @ 1,800"	670	1800	M	| kWm @ rpm 60Hz Prime | 670 @ 1,800
+them	engine:DP222LA	hd-hyundai-infracore	2010	engStandby	"737 @ 1,800"	737	1800	M	| kWm @ rpm 60Hz Standby | 737 @ 1,800
+them	engine:DP222LC	hd-hyundai-infracore	2011	disp	"21.9 ℓ"			S	| Displacement | 21.9 ℓ
+them	engine:DP222LC	hd-hyundai-infracore	2011	engPrime	"657 @ 1,500"	657	1500	M	| kWm @ rpm 50Hz Prime | 657 @ 1,500
+them	engine:DP222LC	hd-hyundai-infracore	2011	engPrime	"753 @ 1,800"	753	1800	M	| kWm @ rpm 60Hz Prime | 753 @ 1,800
+them	engine:DP222LC	hd-hyundai-infracore	2011	engStandby	"723 @ 1,500"	723	1500	M	| kWm @ rpm 50Hz Standby | 723 @ 1,500
+them	engine:DP222LC	hd-hyundai-infracore	2011	engStandby	"828 @ 1,800"	828	1800	M	| kWm @ rpm 60Hz Standby | 828 @ 1,800
+them	engine:DP372CC	hd-hyundai-infracore	2013	asp	"Turbo Charger & Inter Cooler"			S	| Aspiration | Turbo Charger & Inter Cooler
+them	engine:DP372CC	hd-hyundai-infracore	2013	bore	"147 x 181 mm"			S	| Bore x Stroke | 147 x 181 mm
+them	engine:DP372CC	hd-hyundai-infracore	2013	cyl	"V12"			S	| Cylinder | V12
+them	engine:DP372CC	hd-hyundai-infracore	2013	engPrime	"1,127 @ 1500"	1127	1500	M	| kWm @ rpm 50Hz Prime | 1,127 @ 1500
+them	engine:DP372CC	hd-hyundai-infracore	2013	engPrime	"1,291 @ 1800"	1291	1800	M	| kWm @ rpm 60Hz Prime | 1,291 @ 1800
+them	engine:DP372CC	hd-hyundai-infracore	2013	engStandby	"1,240 @ 1500"	1240	1500	M	| kWm @ rpm 50Hz Standby | 1,240 @ 1500
+them	engine:DP372CC	hd-hyundai-infracore	2013	engStandby	"1,420 @ 1800"	1420	1800	M	| kWm @ rpm 60Hz Standby | 1,420 @ 1800
+them	engine:GX390	honda-power	1002	bore	"88 x 64 mm"			S	| Bore x stroke | 88 x 64 mm
+them	engine:GX390	honda-power	1002	compr	"8.2 : 1"			S	| Compression ratio | 8.2 : 1
+them	engine:GX390	honda-power	1002	disp	"389 cm3"			S	| Displacement | 389 cm3
+them	engine:GX390	honda-power	1002	oil	"1.1 l"			S	| Engine oil capacity | 1.1 l
+them	engine:GX630	honda-power	1001	bore	"78 x 72 mm"			S	| Bore x stroke | 2 / 78 x 72 mm
+them	engine:GX630	honda-power	1001	compr	"9.3 : 1"			S	| Compression ratio | 9.3 : 1
+them	engine:GX630	honda-power	1001	cyl	"2"			S	| Bore x stroke | 2 / 78 x 72 mm
+them	engine:GX630	honda-power	1001	disp	"688 cm3"			S	| Displacement | 688 cm3
+them	engine:GX630	honda-power	1001	oil	"1.7 l"			S	| Engine oil capacity | 1.7 l
+them	engine:KDI1903M	rehlko	1001	bore	"88 × 102"			S	| Bore | mm | 88 | 88 | Stroke | mm | 102 | 102
+them	engine:KDI1903M	rehlko	1001	cyl	"3"			S	| Cylinders | n. | 3 | 4
+them	engine:KDI1903M	rehlko	1001	disp	"1861"			S	| Displacement | cm 3 | 1861 | 2482
+them	engine:KDI1903M	rehlko	1001	oil	"8.9"			S	| L | 8.9 | 11.5
+them	engine:KDI2504M	rehlko	1001	bore	"88 × 102"			S	| Bore | mm | 88 | 88 | Stroke | mm | 102 | 102
+them	engine:KDI2504M	rehlko	1001	cyl	"4"			S	| Cylinders | n. | 3 | 4
+them	engine:KDI2504M	rehlko	1001	disp	"2482"			S	| Displacement | cm 3 | 1861 | 2482
+them	engine:KDI2504M	rehlko	1001	oil	"11.5"			S	| L | 8.9 | 11.5
+them	engine:P086TI	hd-hyundai-infracore	2002	engPrime	"177 @ 1,500"	177	1500	M	| kWm @ rpm 50Hz Prime | 177 @ 1,500
+them	engine:P086TI	hd-hyundai-infracore	2002	engPrime	"205 @ 1,800"	205	1800	M	| kWm @ rpm 60Hz Prime | 205 @ 1,800
+them	engine:P086TI	hd-hyundai-infracore	2002	engStandby	"199 @ 1,500"	199	1500	M	| kWm @ rpm 50Hz Standby | 199 @ 1,500
+them	engine:P086TI	hd-hyundai-infracore	2002	engStandby	"223 @ 1,800"	223	1800	M	| kWm @ rpm 60Hz Standby | 223 @ 1,800
+them	engine:P126TI	hd-hyundai-infracore	2004	disp	"11.1 ℓ"			S	| Displacement | 11.1 ℓ
+them	engine:P126TI	hd-hyundai-infracore	2004	engPrime	"241 @ 1,500"	241	1500	M	| kWm @ rpm 50Hz Prime | 241 @ 1,500
+them	engine:P126TI	hd-hyundai-infracore	2004	engPrime	"278 @ 1,800"	278	1800	M	| kWm @ rpm 60Hz Prime | 278 @ 1,800
+them	engine:P126TI	hd-hyundai-infracore	2004	engStandby	"272 @ 1,500"	272	1500	M	| kWm @ rpm 50Hz Standby | 272 @ 1,500
+them	engine:P126TI	hd-hyundai-infracore	2004	engStandby	"298 @ 1,800"	298	1800	M	| kWm @ rpm 60Hz Standby | 298 @ 1,800
+them	engine:P158LE	hd-hyundai-infracore	2006	disp	"14.6 ℓ"			S	| Displacement | 14.6 ℓ
+them	engine:P158LE	hd-hyundai-infracore	2006	engPrime	"363 @ 1,500"	363	1500	M	| kWm @ rpm 50Hz Prime | 363 @ 1,500
+them	engine:P158LE	hd-hyundai-infracore	2006	engPrime	"402 @ 1,800"	402	1800	M	| kWm @ rpm 60Hz Prime | 402 @ 1,800
+them	engine:P158LE	hd-hyundai-infracore	2006	engStandby	"414 @ 1,500"	414	1500	M	| kWm @ rpm 50Hz Standby | 414 @ 1,500
+them	engine:P158LE	hd-hyundai-infracore	2006	engStandby	"458 @ 1,800"	458	1800	M	| kWm @ rpm 60Hz Standby | 458 @ 1,800
+them	engine:R6105IZLD	ricardo-weifang	112	asp	"Turbocharger and Inter Cooler"			S	| Air Intake Type | Turbocharger and Inter Cooler
+them	engine:R6105IZLD	ricardo-weifang	112	bore	"105*135"			S	| Bore*Stroke | 105*135
+them	engine:R6105IZLD	ricardo-weifang	112	cooling	"Forced Cooling"			S	| Cooling Mode | Forced Cooling
+them	engine:R6105IZLD	ricardo-weifang	112	cyl	"6"			S	| Cylinder Number | 6
+them	engine:R6105IZLD	ricardo-weifang	112	disp	"7.01"			S	| Total Displacement of Piston(L) | 7.01
+them	engine:R6105IZLD	ricardo-weifang	112	exhTemp	"600"			S	| Exhaust Temperature(℃） | 600
+them	engine:R6105IZLD	ricardo-weifang	112	fuel	"224"			S	| Fuel Consumption(g/kw.h) | 224
+them	engine:S12RF1PTAW2	mitsubishi-engines	1010	asp	"Turbocharged"			S	| Aspiration | Turbocharged
+them	engine:S12RF1PTAW2	mitsubishi-engines	1010	bore	"170 x 180"			S	| Bore x stroke (mm) | 170 x 180
+them	engine:S12RF1PTAW2	mitsubishi-engines	1010	cooling	"water-cooled with separate jacket water and charge-air cooling circuits"			S	| Cooling system | water-cooled with separate jacket water and charge-air cooling circuits
+them	engine:S12RF1PTAW2	mitsubishi-engines	1010	disp	"49.030"			S	| Total displacement (l) | 49.030
+them	engine:S12RF1PTAW2	mitsubishi-engines	1010	elecv	"24"			S	| Electrical system (V) | 24
+them	engine:S12RF1PTAW2	mitsubishi-engines	1010	engPrime	"1329.0"	1329	1500	M	| Prime | 50 | 1329.0 | 1782.0 | 1578.0 | 1299.0 | 1742 | 1543.0 | 1500 | Not regulated
+them	engine:S12RF1PTAW2	mitsubishi-engines	1010	engStandby	"1462.0"	1462	1500	M	| Standby | 50 | 1462.0 | 1960.0 | 1736.0 | 1432.0 | 1920 | 1701.0 | 1500 | 2g NOx TA Luft
+them	engine:S12RF1PTAW2	mitsubishi-engines	1010	engType	"4-stroke,diesel"			S	| Engine type | 4-stroke,diesel
+them	engine:S12RF1PTAW2	mitsubishi-engines	1010	fuelsys	"pump-line-nozzle (2x in-line pump)"			S	| Fuel injection system | pump-line-nozzle (2x in-line pump)
+them	engine:S4L2	mitsubishi-engines	1011	asp	"Natural-aspirated"			S	| Aspiration | Natural-aspirated | Turbocharged
+them	engine:S4L2	mitsubishi-engines	1011	bore	"78x92"			S	| Bore and stroke | mm | 78x92
+them	engine:S4L2	mitsubishi-engines	1011	cyl	"4"			S	| Number of cylinders | 3 | 4 | 4
+them	engine:S4L2	mitsubishi-engines	1011	disp	"1758"			S	| Displacement | cc | 1318 | 1758
+them	engine:S4L2	mitsubishi-engines	1011	oil	"6.0"			S	| Engine oil capacity | liter | 4.2 | 6.0
+them	engine:S6A3PTAA	mitsubishi-engines	1009	asp	"Turbocharged"			S	| Aspiration | Turbocharged
+them	engine:S6A3PTAA	mitsubishi-engines	1009	bore	"150 x 175"			S	| Bore x stroke (mm) | 150 x 175
+them	engine:S6A3PTAA	mitsubishi-engines	1009	cooling	"water-cooled with separate air-to-air charge-air cooler (integrated in radiator - radiator as option)"			S	| Cooling system | water-cooled with separate air-to-air charge-air cooler (integrated in radiator - radiator as option)
+them	engine:S6A3PTAA	mitsubishi-engines	1009	cyl	"6 in-line"			S	| Cylinder configuration | 6 in-line
+them	engine:S6A3PTAA	mitsubishi-engines	1009	disp	"18.560"			S	| Total displacement (l) | 18.560
+them	engine:S6A3PTAA	mitsubishi-engines	1009	elecv	"24"			S	| Electrical system (V) | 24
+them	engine:S6A3PTAA	mitsubishi-engines	1009	engPrime	"440.0"	440	1500	M	| Prime | 50 | 440.0 | 577.0 | 523.0 | 440.0 | 577 | 523.0 | 1500 | Not regulated
+them	engine:S6A3PTAA	mitsubishi-engines	1009	engStandby	"483.0"	483	1500	M	| Standby | 50 | 483.0 | 634.0 | 574.0 | 483.0 | 634 | 574.0 | 1500 | Not regulated
+them	engine:S6A3PTAA	mitsubishi-engines	1009	engType	"4-stroke,diesel"			S	| Engine type | 4-stroke,diesel
+them	engine:S6A3PTAA	mitsubishi-engines	1009	fuelsys	"pump-line-nozzle (2x in-line pump)"			S	| Fuel injection system | pump-line-nozzle (2x in-line pump)
+them	engine:S6B3PTA	mitsubishi-engines	1008	asp	"Turbocharged"			S	| Aspiration | Turbocharged
+them	engine:S6B3PTA	mitsubishi-engines	1008	bore	"135 x 170"			S	| Bore x stroke (mm) | 135 x 170
+them	engine:S6B3PTA	mitsubishi-engines	1008	cooling	"water-cooled with common jacket water and charge-air cooling circuits"			S	| Cooling system | water-cooled with common jacket water and charge-air cooling circuits
+them	engine:S6B3PTA	mitsubishi-engines	1008	cyl	"6 in-line"			S	| Cylinder configuration | 6 in-line
+them	engine:S6B3PTA	mitsubishi-engines	1008	disp	"14.600"			S	| Total displacement (l) | 14.600
+them	engine:S6B3PTA	mitsubishi-engines	1008	elecv	"24"			S	| Electrical system (V) | 24
+them	engine:S6B3PTA	mitsubishi-engines	1008	engPrime	"335.0"	335	1500	M	| Prime | 50 | 335.0 | 449.0 | 398.0 | 324.0 | 434 | 385.0 | 1500 | Not regulated
+them	engine:S6B3PTA	mitsubishi-engines	1008	engPrime	"375.0"	375	1800	M	| Prime | 60 | 375.0 | 503.0 | 445.0 | 360.0 | 483 | 428.0 | 1800 | Not regulated
+them	engine:S6B3PTA	mitsubishi-engines	1008	engStandby	"370.0"	370	1500	M	| Standby | 50 | 370.0 | 496.0 | 439.0 | 359.0 | 481 | 426.0 | 1500 | Not regulated
+them	engine:S6B3PTA	mitsubishi-engines	1008	engStandby	"415.0"	415	1800	M	| Standby | 60 | 415.0 | 556.0 | 493.0 | 400.0 | 536 | 475.0 | 1800 | Not regulated
+them	engine:S6B3PTA	mitsubishi-engines	1008	engType	"4-stroke,diesel"			S	| Engine type | 4-stroke,diesel
+them	engine:S6B3PTA	mitsubishi-engines	1008	fuelsys	"pump-line-nozzle (2x in-line pump)"			S	| Fuel injection system | pump-line-nozzle (2x in-line pump)
+them	engine:SP344CA	hd-hyundai-infracore	2015	asp	"Turbo Charger & Inter Cooler"			S	| Aspiration | Turbo Charger & Inter Cooler
+them	engine:SP344CA	hd-hyundai-infracore	2015	bore	"98 x 113 mm"			S	| Bore x Stroke | 98 x 113 mm
+them	engine:SP344CA	hd-hyundai-infracore	2015	cyl	"L4"			S	| Cylinder | L4
+them	engine:SP344CA	hd-hyundai-infracore	2015	emission	"Unregulated / Stage IIIA / CN Stage III"			S	| Emissions | Unregulated / Stage IIIA / CN Stage III
+them	engine:YC4V35D20	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YC4V35D20	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YC4V35D20	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YC4V35D20	yuchai	1013	engPrime	"23/1500"	23	1500	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YC4V35D20	yuchai	1013	engStandby	"25/1500"	25	1500	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YC4V35D21	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YC4V35D21	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YC4V35D21	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YC4V35D21	yuchai	1013	engPrime	"23/1800"	23	1800	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YC4V35D21	yuchai	1013	engStandby	"25/1800"	25	1800	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YC4V45ZD20	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YC4V45ZD20	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YC4V45ZD20	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YC4V45ZD20	yuchai	1013	engPrime	"30/1500"	30	1500	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YC4V45ZD20	yuchai	1013	engStandby	"33/1500"	33	1500	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YC4V45ZD21	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YC4V45ZD21	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YC4V45ZD21	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YC4V45ZD21	yuchai	1013	engPrime	"30/1800"	30	1800	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YC4V45ZD21	yuchai	1013	engStandby	"33/1800"	33	1800	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YC4V55ZD20	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YC4V55ZD20	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YC4V55ZD20	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YC4V55ZD20	yuchai	1013	engPrime	"38/1500"	38	1500	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YC4V55ZD20	yuchai	1013	engStandby	"42/1500"	42	1500	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YC4V55ZD21	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YC4V55ZD21	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YC4V55ZD21	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YC4V55ZD21	yuchai	1013	engPrime	"38/1800"	38	1800	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YC4V55ZD21	yuchai	1013	engStandby	"42/1800"	42	1800	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YCA08350D30	yuchai	1014	bore	"110×132"			S	| Cylinder quantity - bore/stroke (mm) | 6-110×132
+them	engine:YCA08350D30	yuchai	1014	cyl	"6"			S	| Cylinder quantity - bore/stroke (mm) | 6-110×132
+them	engine:YCA08350D30	yuchai	1014	disp	"7.53"			S	| Displacement (L) | 7.53
+them	engine:YCA08350D30	yuchai	1014	engPrime	"235/1500"	235	1500	M	| PRP/Speed(kW/rpm) | 235/1500
+them	engine:YCA08350D30	yuchai	1014	engStandby	"259/1500"	259	1500	M	| ESP/Speed(kW/rpm) | 259/1500
+them	engine:YCD4V33H675	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCD4V33H675	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCD4V33H675	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YCD4V33H675	yuchai	1013	engPrime	"50/1500"	50	1500	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YCD4V33H675	yuchai	1013	engStandby	"55/1500"	55	1500	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YCDV254FHZ25	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCDV254FHZ25	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCDV254FHZ25	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YCDV254FHZ25	yuchai	1013	engPrime	"20/1500"	20	1500	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YCDV254FHZ25	yuchai	1013	engStandby	"22/1500"	22	1500	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YCDV254FHZ35	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCDV254FHZ35	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCDV254FHZ35	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YCDV254FHZ35	yuchai	1013	engPrime	"25/1500"	25	1500	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YCDV254FHZ35	yuchai	1013	engStandby	"27.5/1500"	27.5	1500	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YCDV254FHZ40	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCDV254FHZ40	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCDV254FHZ40	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YCDV254FHZ40	yuchai	1013	engPrime	"30/1500"	30	1500	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YCDV254FHZ40	yuchai	1013	engStandby	"33/1500"	33	1500	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YCDV254FHZ50	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCDV254FHZ50	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCDV254FHZ50	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YCDV254FHZ50	yuchai	1013	engPrime	"36.8/1500"	36.8	1500	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YCDV254FHZ50	yuchai	1013	engStandby	"40.5/1500"	40.5	1500	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YCV25N35G20	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25N35G20	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25N35G20	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YCV25N35G20	yuchai	1013	engPrime	"23/1500"	23	1500	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YCV25N35G20	yuchai	1013	engStandby	"25/1500"	25	1500	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YCV25N35G21	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25N35G21	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25N35G21	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YCV25N35G21	yuchai	1013	engPrime	"23/1800"	23	1800	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YCV25N35G21	yuchai	1013	engStandby	"25/1800"	25	1800	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YCV25T30G30	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25T30G30	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25T30G30	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YCV25T30G30	yuchai	1013	engPrime	"20/1500"	20	1500	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YCV25T30G30	yuchai	1013	engStandby	"22/1500"	22	1500	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YCV25T35G30	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25T35G30	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25T35G30	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YCV25T35G30	yuchai	1013	engPrime	"25/1500"	25	1500	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YCV25T35G30	yuchai	1013	engStandby	"27.5/1500"	27.5	1500	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YCV25T45G20	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25T45G20	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25T45G20	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YCV25T45G20	yuchai	1013	engPrime	"30/1500"	30	1500	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YCV25T45G20	yuchai	1013	engStandby	"33/1500"	33	1500	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YCV25T45G21	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25T45G21	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25T45G21	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YCV25T45G21	yuchai	1013	engPrime	"30/1800"	30	1800	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YCV25T45G21	yuchai	1013	engStandby	"33/1800"	33	1800	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YCV25T45G30	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25T45G30	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25T45G30	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YCV25T45G30	yuchai	1013	engPrime	"30/1500"	30	1500	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YCV25T45G30	yuchai	1013	engStandby	"33/1500"	33	1500	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YCV25T55G20	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25T55G20	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25T55G20	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YCV25T55G20	yuchai	1013	engPrime	"38/1500"	38	1500	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YCV25T55G20	yuchai	1013	engStandby	"42/1500"	42	1500	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YCV25T55G21	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25T55G21	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25T55G21	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YCV25T55G21	yuchai	1013	engPrime	"38/1800"	38	1800	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YCV25T55G21	yuchai	1013	engStandby	"42/1800"	42	1800	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YCV25T55G30	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25T55G30	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25T55G30	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YCV25T55G30	yuchai	1013	engPrime	"36.8/1500"	36.8	1500	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YCV25T55G30	yuchai	1013	engStandby	"40.5/1500"	40.5	1500	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+them	engine:YCV25T75G30	yuchai	1013	bore	"89×100"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25T75G30	yuchai	1013	cyl	"4"			S	| Cylinder quantity - bore/stroke (mm) | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100 | 4-89×100
+them	engine:YCV25T75G30	yuchai	1013	disp	"2.5"			S	| Displacement (L) | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5 | 2.5
+them	engine:YCV25T75G30	yuchai	1013	engPrime	"50/1500"	50	1500	M	| PRP/Speed(kW/rpm) | 20/1500 | 25/1500 | 30/1500 | 36.8/1500 | 50/1500 | 23/1500 | 30/1500 | 38/1500 | 23/1800 | 30/1800 | 38/1800
+them	engine:YCV25T75G30	yuchai	1013	engStandby	"55/1500"	55	1500	M	| ESP/Speed(kW/rpm) | 22/1500 | 27.5/1500 | 33/1500 | 40.5/1500 | 55/1500 | 25/1500 | 33/1500 | 42/1500 | 25/1800 | 33/1800 | 42/1800
+mat	cat:engines:3TNV76GGE	Yanmar	3TNV76-GGE	31
+mat	cat:engines:3TNV82AGGE	Yanmar	3TNV82A-GGE	33
+mat	cat:engines:DP054CB	Hyundai / Doosan	DP054CB	11
+mat	cat:engines:DP054CCV	Hyundai	DP054CCV	6
+mat	cat:engines:DP086CCV	Hyundai	DP086CCV	7
+mat	cat:engines:R6105IZLD	Ricardo	R6105IZLD	33
+mat	cat:engines:SP344CA	Doosan	SP344CA	15
+mat	cat:engines:YCV25N35G20	Yuchai	YCV2.5N35-G20	1
+mat	cat:engines:YCV25T45G20	Yuchai	YCV2.5T45-G20	2
+mat	cat:engines:YCV25T55G20	Yuchai	YCV2.5T55-G20	1
