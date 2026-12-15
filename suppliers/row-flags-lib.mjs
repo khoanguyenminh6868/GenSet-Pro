@@ -63,7 +63,8 @@ function cylFig(f, u, rowsMap) {
 //   điện áp / tốc độ: thêm mức thật checkSpec thiếu; ô ghi nhiều mức ("220,230,240", "50 Hz / 1500 rpm") đạt khi có một mức chuẩn.
 // → true (hợp lý) / false (vô lý) / null (không xét).
 const POWERED = new Set(["current", "weight", "engPower"]);
-const VOLTS = new Set([110, 115, 120, 127, 133, 208, 220, 230, 240, 380, 400, 415, 440, 450, 460, 480, 600, 690, 2400, 3300, 4160, 6000, 6300, 6600, 10000, 10500, 11000, 13800]);
+// 416 V (60 Hz, jet-power n112 / n115 / n123 "416V / 60Hz / 1800RPM"): Khoa duyệt 15/12/2026 (sua-ncc-1512 mục 7, câu C4 cau-cu-loc).
+const VOLTS = new Set([110, 115, 120, 127, 133, 208, 220, 230, 240, 380, 400, 415, 416, 440, 450, 460, 480, 600, 690, 2400, 3300, 4160, 6000, 6300, 6600, 10000, 10500, 11000, 13800]);
 const RPM = new Set([750, 900, 1000, 1200, 1450, 1500, 1800, 3000, 3600]);
 const nums = (v) => (String(v).match(/\d+(?:\.\d+)?/g) || []).map(Number);
 // "1,963kg" / "43,100" → một số; danh sách "220,230,240" để nguyên (không phải phẩy nghìn).
