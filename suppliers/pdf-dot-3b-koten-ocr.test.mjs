@@ -18,7 +18,8 @@ const spec = (o, k) => (o.specs || []).find((s) => s.key === k)?.value;
 const ADDED = "| Genset model | Prime kW | Prime kVA | Standby kW | Standby kVA | Engine model | Alternator | Cylinders | Displacement (L) | Governor |";
 
 test("bảng OCR mới n4016–4024: 35 dòng, mỗi (model + động cơ) chỉ một bản ghi ở koten", () => {
-  const nw = recs.filter((o) => o.n >= 4016 && o.n <= 4024);
+  // koten-ocr-2 mục 3 thêm bảng riêng "(OCR, kW làm tròn như tờ in)" dưới các nguồn n4016 / 4018 / 4021 / 4022: không tính ở đây.
+  const nw = recs.filter((o) => o.n >= 4016 && o.n <= 4024 && !/kW làm tròn/.test(o.title));
   assert.equal(nw.length, 35);
   for (const o of nw) {
     const same = recs.filter((x) => C.keyOf(x.genset) === C.keyOf(o.genset) && C.keyOf(x.model) === C.keyOf(o.model));
@@ -43,7 +44,9 @@ test("bảng OCR cũ cùng URL (4003–4008, 4013): giữ mọi dòng cũ, chỉ
   const kb = recs.find((o) => o.n === 4005 && o.genset === "KB135D5");
   assert.deepEqual(["cyl", "disp", "gov"].map((k) => spec(kb, k)), ["6", "6.75", "Electronic"]);
   // KB30D5: hai lượt đọc khác mã động cơ ("4M06G35/5" chỉ lượt D) → dòng cũ không thêm ô.
-  const k30 = recs.find((o) => o.n === 4005 && o.genset === "KB30DS"); // mã đọc sai của lượt cũ, giữ nguyên
+  // Mã đọc sai của lượt cũ "KB30DS": chữ bảng giữ nguyên, bản ghi mang KB30D5 (ngoại lệ setgenset, koten-ocr-2 mục 2).
+  const k30 = recs.find((o) => o.n === 4005 && o.genset === "KB30D5");
+  assert.ok(k30);
   assert.equal(spec(k30, "cyl"), undefined);
 });
 

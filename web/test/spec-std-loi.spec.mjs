@@ -14,8 +14,9 @@ const STD = { engine: [
 const ready = (page) => expect(page.locator("#catBody [data-catitem]").first()).toBeVisible({ timeout: 60000 });
 const cell = (page, key) => page.locator(`#catBody tr[data-catitem="${key}"] td[data-l="Thông số"]`);
 const calls = (page) => page.evaluate(() => window.__gb.specstd || []);
-// Số lượt tải nhóm của phần động cơ: 5 nhóm cũ + 7 trường Khoa duyệt 12/12/2026 (them-truong-chuan, FIG_GROUPS của web/spec-std.js).
-const N_ENG = 12;
+// Số lượt tải nhóm của phần động cơ: 5 nhóm cũ + 7 trường Khoa duyệt 12/12/2026 (them-truong-chuan, FIG_GROUPS của web/spec-std.js)
+// + lượt `power_hp` của nhóm công suất (`more`, dong-co-chuan-hoa-43).
+const N_ENG = 13;
 const OLD_NOTE = "màn hiện số từ bảng của nhà cung cấp";
 const LOAD_NOTE = "Không tải được bản chuẩn từ máy chủ";
 const STAMP_NOTE = "Không đọc được dấu phiên bản của bản chuẩn";
@@ -101,7 +102,12 @@ test.describe("bản chuẩn là mảng rỗng (dấu khớp)", () => {
     await open(page);
     await loaded(page); // đã tải xong cả ba nhóm + đọc lại dấu (không lỗi: lỗi thì có dòng lý do) rồi mới khẳng định
     expect((await calls(page)).length).toBe(N_ENG);
-    await oldPath(page, { noNote: true, fold: true });
+    // Chốt an toàn (soát #1704, man-dong-co-3): danh sách NCC hãng rỗng = chưa biết NCC hãng → KHÔNG nói "Không có thông tin
+    // chính thức từ hãng"; hiện như trước kèm câu "Chưa tách được…".
+    await oldPath(page, { noNote: true });
+    await expect(page.locator("#catBody .mkno")).toHaveCount(0);
+    await expect(page.locator("#catBody")).not.toContainText("Không có thông tin chính thức từ hãng");
+    await expect(page.locator("#catBody")).toContainText("Chưa tách được số của hãng khỏi số nhà cung cấp");
   });
 });
 

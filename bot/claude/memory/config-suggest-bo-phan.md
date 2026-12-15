@@ -23,6 +23,13 @@ Tách từ [[config-suggest]] ngày 07/12/2026. Ngoại lệ từng ca (nguyên 
 ## Điều tốc (Khoa 14/12/2026, #1698)
 - Common rail / EUI / EUP mà ô điều tốc trống = điện tử, màn hình không ghi "suy ra"; GAC / 电控 / ECU = điện tử ở mọi bước. Bơm cơ KHÔNG suy ra cơ khí.
 - Một NCC ghi cả hai loại cho cùng mã = "cần xác nhận", 0 điểm. Các NCC trái nhau thì theo tờ hãng đúng mã. Perkins 1103A / 1104A = "cơ khí, tuỳ chọn điện tử".
+- Khoa 15/12: loại điều tốc lấy theo DÒNG CHÀO của NCC, trừ NCC mà mỗi trang chỉ ghi một loại. 2806C-E18TAG1A = điện tử; 4Z3.0-G12, 4BTAA3.3-G14 = cơ khí.
+
+## Điện áp, chia chỗ (Khoa 15/12/2026)
+- Bản khớp điện áp HSMT +5, lệch −5, áp cho MỌI NCC; lệch ≤ 10 % (380 / 400 / 415 V) là cùng mức. HSMT một pha mà dòng chỉ ghi "400/230 V", không rõ pha: 0 điểm (#1717).
+- HSMT ghi "G7, OECD, NICs" = nhóm mở rộng, không lọc chặt G7; đòi hãng TỔ MÁY G7 thì xưởng TQ dùng động cơ G7 vẫn không nhận.
+- Đầu phát phải đủ công suất ở MỌI điện áp HSMT nêu, không chỉ một điện áp.
+- Chia chỗ (#1703): dòng lặp cùng NCC nhường NCC khác, nhưng máy ĐẠT tỉ số nén thì không nhường.
 
 ## Ghép đầu phát khi dòng NCC không ghi (Khoa 14/12/2026, #1690 / #1697)
 - Code tự điền khi AI bỏ trống, kể cả dòng ngoài 30; đầu phát phải đủ công suất của CHÍNH dòng. Dòng 3 pha chỉ ghi kW: kVA = kW / 0,8 CHỈ để chọn, không lưu / hiện như số nguồn. "40 kVA" không nói mức: đầu phát từ 40 kVA.

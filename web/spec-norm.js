@@ -431,7 +431,9 @@
     const L = nf(spec.label), V = nf(spec.value), H = ctx.hUnit || "";
     // "kWm @ rpm 50Hz Standby | 1,240 @ 1500" (hd-hyundai-infracore): a power and a speed under one title.
     if (/\bkw/i.test(L)) return miss(r, "kind");
-    r.unit = RPM.test(V) || RPM.test(L) || RPM.test(H) ? "rpm" : null;
+    // "| Engine Speed | 1500 rev/min | 1800 rev/min" (tờ Perkins, so-hang-con-thieu): "rev/min" là rpm như ở overspeed.
+    const REV = /rev\.?\s*\/\s*min/i;
+    r.unit = [V, L, H].some((x) => RPM.test(x) || REV.test(x)) ? "rpm" : null;
     if (!r.unit) miss(r, "unit");
     // "1500rpm(50Hz)/1800rpm(60Hz)": the frequency figures are not speeds.
     const pairs = [...V.matchAll(/(\d{3,4})\s*(?:rpm|r\/min)?\s*\(\s*(50|60)\s*hz\s*\)/gi)];
@@ -464,6 +466,9 @@
     const out = [];
     for (const g of groups) {
       const rg = g.match(/^(\d+)\s*v?\s*(?:-|~|～|to)\s*(\d+)\s*v?\b/i);
+      // "400-230V" (agestar "Specification 50HZ 400-230V"): falling, the two figures √3 apart = one 400/230 V system written with a
+      // dash, not the range 230–400 V. Not read either (sua-ncc-1512 mục 7, Khoa duyệt 15/12/2026, câu C4: để trống).
+      if (rg && Number(rg[1]) > Number(rg[2]) && Math.abs(Number(rg[1]) / Number(rg[2]) / Math.sqrt(3) - 1) <= 0.02) return miss(r, "number");
       if (rg) { r.range = [Number(rg[1]), Number(rg[2])]; continue; }
       // "230 400" (two figures with no "/"): two values; "400/230": one system as written.
       for (const part of g.split(/\s+/)) {
