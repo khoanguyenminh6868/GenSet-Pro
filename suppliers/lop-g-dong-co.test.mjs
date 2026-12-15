@@ -50,15 +50,15 @@ test("trường engine.governing_class: khoá govClass của phần động cơ,
   assert.equal(FIELDS.parts.genset.find((x) => x.id === "iso8528_class").key, "iso8528");
 });
 
-test("bảng tờ lưu: 19 bảng Perkins + 1 Baudouin có dòng câu, nguyên văn nguồn; makerSheet dựng lại giữ dòng đó", () => {
+test("bảng tờ lưu: 28 bảng Perkins + 1 Baudouin có dòng câu, nguyên văn nguồn; makerSheet dựng lại giữ dòng đó", () => {
   const rowsOf = (id, dir) => (dir === "cn" ? J(id).specTables : J(id, dir)).flatMap((t) => t.rows.filter((r) => C.govClassOf(r)).map((r) => [t.n, C.govClassOf(r).value]));
   const pk = rowsOf("perkins", "cn");
-  assert.equal(pk.length, 19);
-  assert.deepEqual(pk.filter(([, v]) => v === "G3").map(([n]) => n).sort((a, b) => a - b), [115, 116, 1040, 1045, 1049, 1052, 1056, 1069]);
-  assert.equal(rowsOf("perkins", "datasheets").length, 15); // tờ PDF; trang sản phẩm 115 / 116 / 2005 / 2006 chỉ ở cn/
-  // Bảng "… — Perkins" do perkins-sheets.mjs sinh từ mục "Theo từng mã" (#1696; perkins-sheets.test: mọi dòng trong mục đó): câu lớp G
-  // nằm ngoài mục nên KHÔNG thêm (n1014 / 1015 / 1087 / 1088 có câu G3; cau-hoi lop-g-dong-co C4).
-  assert.ok(!J("perkins").specTables.some((t) => / — Perkins$/.test(t.title) && t.rows.some((r) => C.govClassOf(r))));
+  assert.equal(pk.length, 28);
+  assert.deepEqual(pk.filter(([, v]) => v === "G3").map(([n]) => n).sort((a, b) => a - b), [115, 116, 1014, 1015, 1040, 1045, 1049, 1052, 1056, 1069, 1087, 1088]);
+  assert.equal(rowsOf("perkins", "datasheets").length, 24); // tờ PDF; trang sản phẩm 115 / 116 / 2005 / 2006 chỉ ở cn/
+  // Bảng "… — Perkins" do perkins-sheets.mjs sinh (#1696): câu lớp G nằm ngoài mục "Theo từng mã", `govRows` thêm cho tờ MỘT mã chưa có
+  // câu ở bảng cũ (lop-g-con-sot, điều phối duyệt 16/12/2026; cau-hoi lop-g-dong-co C4): 2506C-E15TAG1–4 (G3), 4006-23TAG2A / 3A / 4 (G2).
+  assert.deepEqual(J("perkins").specTables.filter((t) => / — Perkins$/.test(t.title) && t.rows.some((r) => C.govClassOf(r))).map((t) => t.n).sort((a, b) => a - b), [1014, 1015, 1087, 1088, 1093, 1094, 1095, 1096, 1097]);
   assert.deepEqual(rowsOf("baudouin", "cn"), [[1021, "G3"]]);
   assert.deepEqual(rowsOf("baudouin", "datasheets"), [[1021, "G3"]]);
   // 404J-E22TAG n106 ("… Class G3 load acceptance") và 5000 Series n1060 / 1061 / 1064 ("G2 and G3"): không thêm.
