@@ -36,5 +36,8 @@ test("toàn bộ cn/: không còn khoá ngoặc của 27 mã MTU đã gộp, 6 k
   const all = fs.readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")));
   const keys = new Set(C.build(all).engines.map((e) => e.key));
   for (const k of ["12V4000G14F(3B)", "12V4000G74F(3D)", "20V4000G94S(3D)"]) assert.equal(keys.has(k), false, k);
-  for (const k of ["186FA(E)", "192F(E)", "1100F(E)", "4BTA39G13(40)", "16V4000G84S(3D)", "4BTA39G2(M)", "6BT59G2(M)", "KTA19G3(M)", "KTA19G4(M)", "KTA38G(M)", "NTA855G2(M)"]) assert.equal(keys.has(k), true, k);
+  for (const k of ["186FA(E)", "192F(E)", "1100F(E)", "4BTA39G13(40)", "16V4000G84S(3D)", "4BTA39G2(M)", "6BT59G2(M)"]) assert.equal(keys.has(k), true, k);
+  // KTA19-G3(M), KTA19-G4(M), KTA38-G(M), NTA855-G2(M) chỉ có ở trang tổ máy tàu huayuan-weifang n103, trang đã bỏ (sua-nho-1512-2 PR 1,
+  // Khoa 15/12/2026): không còn khoá; luật đọc vẫn giữ "(M)" riêng (ca trên).
+  for (const k of ["KTA19G3(M)", "KTA19G4(M)", "KTA38G(M)", "NTA855G2(M)"]) assert.equal(keys.has(k), false, k);
 });

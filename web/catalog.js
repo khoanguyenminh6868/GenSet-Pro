@@ -9858,6 +9858,9 @@
     [10006, "KPX-C494P", "KPX-C394P", "KPX-C394P 60Hz 315kW 394kVA cummins engine NTA855-G3 diesel generator", "p524: tiêu đề + 315 kW / 394 kVA + tờ PDF (hai người đọc) ghi KPX-C394P; ô Model ghi KPX-C494P"],
     [395, "KP-H900P", "KP-H913P", "KP-H913P 50Hz 730kW 912.5kVA Hyundai Engine DP222CC Diesel Generator", "p497: tiêu đề + 730 kW / 912.5 kVA + tờ PDF (hai người đọc) ghi KP-H913P; ô Model ghi KP-H900P. Cấu hình DP222CC, khác trang p500 KP-H913P DP222CCK"],
     [528, "KPH625P", "KP-H625P", "KP-H625P 50Hz 500kW 625kVA Hyundai Engine DP180LB Diesel Generator", "p492: tiêu đề + 500 kW / 625 kVA + tờ PDF (OCR, chưa vào cổng) ghi KP-H625P; ô Model thiếu gạch nối (KPH625P)"],
+    // sua-nho-1512-2 PR 1b (Khoa duyệt 15/12/2026, cau-hoi keypower-22 C1): CHỈ tên trang; tờ PDF in động cơ YC4D80Z-D20 ≠ trang
+    // YC4D100Z-D20 nên tờ vẫn KHÔNG nạp (test keypower-22 "việc C").
+    [10070, "KPX-YC55P", "KPX-YC69P", "KPX-YC69P 60Hz 55kW 69kVA YUCHAI engine YC4D100Z-D20 diesel generator", "p1113: tiêu đề + 55 kW / 69 kVA ghi KPX-YC69P; ô Model ghi KPX-YC55P (tên của máy 44 kW / 55 kVA YC4D80Z-D20, trang n10066)"],
   ].map(([n, from, to, title, why]) => ({ supplierId: "keypower", n, genset: from, line: `Model: ${from}`, pageTitle: title, act: "setgenset", from, to: [to], khoa: KP_TEN_TRANG_KHOA, why: `[keypower n${n}] ${why}: tên theo tiêu đề trang` }));
   function rowExceptions(s, list, note) {
     const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...CGM_CATALOG_SUA, ...LONGKAI_HEAD_KW, ...DEMAN_BANG_DU, ...CONG_SUAT_GHI_SAI, ...WEB_DOT6_DROPSPEC, ...WEB_DOT6_SOAT, ...KP_TEN_TRANG_SAI].filter((x) =>x.supplierId === s.id);
