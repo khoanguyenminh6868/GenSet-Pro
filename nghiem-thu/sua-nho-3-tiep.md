@@ -33,11 +33,11 @@ Câu chờ Khoa: không có.
 ### 2. #1746 đổi base main
 `git merge-tree --write-tree --merge-base=7bcadb46 origin/main(13d78588) 65ec3b88` → xung đột duy nhất ở `suppliers/spec-standard.mjs`:
 ```
-<<<<<<< origin/main
+ <<<<<<< origin/main
 import { ..., RATED_KEY, ratingsFor } from "./config-bot.mjs";
-=======
+ =======
 import { ..., RATED_KEY, fgwOnePhase } from "./config-bot.mjs";
->>>>>>> 65ec3b88
+ >>>>>>> 65ec3b88
 ```
 Giải: `import { sourceRatings, modelFacts, isEngineMakerOf, geoRows, engineDispVoters, rowsMapOf, titleModelKeys, RATED_KEY, ratingsFor, fgwOnePhase } from "./config-bot.mjs";`
 (cả hai export có ở config-bot.mjs bản gộp). Commit gộp e5b63985, cha 65ec3b88 + 13d78588. So diff (bỏ dòng index/@@): chỉ khác dòng `-`/`+` import này.

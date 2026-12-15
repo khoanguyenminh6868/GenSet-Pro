@@ -1,8 +1,15 @@
-# agy-nap-c (15/12/2026 ~14:00 +07)
-- Phần C: PR nháp #1763 (nhánh `agy-nap/c`, chồng #1748 `agy-nap/b`), worktree `C:\Projects\GenSet Pro\wt-agy-c`.
-- SHA chốt: d5c17fee6 (CI lúc ghi: 3 xanh, 4 đang chạy, 0 đỏ; xanh hết thì SHA này là chốt, ngừng đẩy).
-- Đã nạp FPT n1001, Cummins n1010, MTU n1006 / n1007, HD n1014, Baudouin n1022 / n1023, Volvo n114 / n115; sửa khoá trùng `modelFacts` (rpm).
-- Kiểm: verify 0 lỗi, quality không xấu đi, spec-diff 0 đổi / 0 mất / +39, modelFacts mất 0 / +737 (soát 737 / 737), test xanh.
-- Top 30: CẦN ĐO TRÊN CLOUD (máy kín CPU).
+# agy-nap-c (15/12/2026 ~18:30 +07)
+- Phần C: PR nháp #1763, nhánh `agy-nap/c`, BASE `main` (#1748 đã squash vào main 86ab9786). Worktree `C:\Projects\GenSet Pro\wt-agy-c`.
+- SHA CHỐT: 585e0f1f5dc9e59e398dc3b36227dec5b1cbec7b (gộp main 9db8a72a). CI xanh hết (suppliers, spec-diff, web, server, khong-cat-chu), mergeable CLEAN. Ngừng đẩy.
+- Diff so với main: 26 tệp. Từng tệp y diff gốc của #1763 (d5c17fee6 so với 1ea48a24), trừ hai chỗ:
+  - `add` của `modelFacts` (config-bot) gộp hai luật: khoá trùng có tốc độ `rpm` (phần C) và giữ bản tờ riêng có `sheet` (perkins-87 của main).
+  - `suppliers/fuel-p1-p2.test.mjs` P2 bỏ hai tờ off-road Volvo n114 / n115 (TAD…VE) khỏi phép đếm cột Fuel type. Đây là chỗ làm CI suppliers đỏ (41 ≠ 31). Danh sách `FUEL_ENGINES` và mọi bản ghi không đổi.
+- Đã nạp FPT n1001, Cummins n1010, MTU n1006 / n1007, HD n1014, Baudouin n1022 / n1023, Volvo n114 / n115.
+- Kiểm sau khi gộp:
+  - verify: 439 bản ghi, 0 lỗi. quality --check: không chỉ số nào xấu đi.
+  - spec-diff so với 36358e29: 0 đổi, 0 mất, thêm 39; đảo vai 0 → 0.
+  - modelFacts so với main 9db8a72a: 231.136 → 231.873, mất 0, thêm 737. Đúng y tập 737 fact đã soát.
+  - Test: agy-nap-c, agy-nap-bc, fuel-p1-p2 xanh 29 / 29 trên máy; bộ test đầy đủ xanh trên CI.
+- Top 30: không đo (phiên soát cloud đo cả #1748 + #1763).
 - Nghiệm thu: `nghiem-thu/agy-nap-c.md` + `.tsv`. Câu hỏi: `cau-hoi/agy-nap-c.md` (C1 FPT R24 / unregulated, C2 MTU 3E, C3 Baudouin "^").
-- Còn lại: FPT R24 + unregulated (C1), đo top 30, merge chuỗi #1748 → #1763 (điều phối).
+- Còn lại: C1, đo top 30, merge (điều phối). Lô 5: bàn giao ở `trang-thai/agy-nap-lo5.md` (cần phiên mới).
