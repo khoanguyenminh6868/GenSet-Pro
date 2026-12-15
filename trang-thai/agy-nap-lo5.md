@@ -24,3 +24,7 @@ Bàn giao 15/12/2026. Phiên agy-nap-c không làm việc này vì context đã 
 
 ## Lưu ý máy
 Lúc 18:10 ngày 15/12 có 4 tiến trình Sync-DieuPhoi theo lịch bị treo (khởi chạy 17:13, 17:28, 17:43, 17:57; hai cái đang ở wermgr). Kiểm chúng trước khi chạy Sync.
+
+## 15/12 22:58: Codex tìm tiếp phần còn lại (Khoa bảo)
+- Codex `gpt-6.2-sol` medium, việc ở `genbid-work\codex\agy-tiep-1512\` (task.txt, start.cmd, run.log; bản sao PROGRESS / ket-qua trước khi chạy). Chạy lô 5 (854 dòng `[ ]`) rồi lô 6 (191 dòng), ghi thẳng vào `agy\datasheet-lo5|lo6\PROGRESS.txt` + `ket-qua-agy.tsv`. Không dùng Firecrawl. Hết token tự chờ reset rồi chạy tiếp.
+- Nạp vào repo (phần "Cách làm" trên) làm SAU khi Codex xong, phiên trên máy.
