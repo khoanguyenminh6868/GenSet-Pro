@@ -45,6 +45,8 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 
 **Tạm bỏ / chờ Khoa nhắc:** gói IB2600626251 "Gần đạt nhất" (Khoa 14/12 tạm bỏ qua). lees LSSM2500S3 đã làm ngoại lệ (#1713). Không làm: COP.
 
+**Câu chờ Khoa:** chỉ ở `cau-hoi/*.md`, gộp ở `CAU-HOI-CHO-KHOA.md` (`node cong-cu/cau-hoi.mjs`). 17:00: tau C1 ok → đã giao …PArBk3Ma3iZNQMDTy (quét trang tàu, chỉ liệt kê); tau C2 + soat-sua-nho-1512-3 C1 (điện áp hsmttext): đã giải thích, chờ đáp.
+
 **Phiên local đã xong, Khoa tự lưu trữ:** agy-nap-bc (local_23f7da2a), agy-nap-c khi xong.
 
 **Bẫy vừa gặp:** điều phối đề xuất "trừ điểm chưa rõ để máy trượt một mục lên trên" mà quên luật Khoa 13/12 (cấu hình KHÔNG ĐẠT bị bỏ khỏi danh sách, `dropNotMet`): máy đó lên đầu ứng viên rồi bị bỏ, danh sách còn tệ hơn.
