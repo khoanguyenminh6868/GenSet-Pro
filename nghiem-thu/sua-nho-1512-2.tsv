@@ -24,3 +24,19 @@ IB2300062472#0	PR3 (gói OECD / NICs)	vào		5	kangwo-guangdong|R2V820|||GKW8GF|8
 IB2300062472#0	PR3 (gói OECD / NICs)	vào		-73	bobig-power|4YT2320D|BW164B||BW11|8|10|9|11|4YT2320D|20|BW164B
 IB2300390432#0	PR1 (dòng huayuan / keypower đổi)	ra	375		huayuan-weifang|6BT59G2M|||HY50MC|50|6BT59G2M|80|225|2380X600X960|1460
 IB2300390432#0	PR1 (dòng huayuan / keypower đổi)	vào		269	hengke-jiangsu|1103A33TG2||额定功率:50(KW)
+
+# PR 5 (base sua-ncc-1512/a ↔ e8a2f43c)
+IB2200026268#1	PR5 (dòng fg-wilson 1 pha bị loại ở gói 3 pha; vào / ra gián tiếp qua luật chia chỗ)	ra	177		fg-wilson|1103A33TG1|FGL20080M|P403S50HZ
+IB2200026268#1	PR5 (dòng fg-wilson 1 pha bị loại ở gói 3 pha; vào / ra gián tiếp qua luật chia chỗ)	vào		146	eastern-lion-fuan|YN38GB|EL184H||GF/GFSYN30|30|38|33|42|YN38GB|36KW/1500|EL184H|30KW|RUIFEN6120|DETAIL
+IB2300139360#0	PR5 (dòng fg-wilson 1 pha bị loại ở gói 3 pha; vào / ra gián tiếp qua luật chia chỗ)	ra	221		acepow-fuan|YN25GB|BC184ES||PRIMEPOWER(KW/KVA)|16/20|STANDBYPOWER(KW/KVA)|18/22|VOLTAGE(V)|230/400V|RATEDSPEED(RPM)|1500|FREQUENCY(HZ)|50|RATEDCURRENT(A)||CONNECTION:|3PHASE4WIRE|POWERFACTOR:|08|ENGINEMODEL:|YN25GB|ALTERNATORMODEL:|BC184ES|NETWEIGHT(KGS)OPEN||NETWEIGHT(KGS)SILENT|700|DIMENSIONS(MM)OPEN||DIMENSIONS(MM)SILENT|1850X850X1150
+IB2300139360#0	PR5 (dòng fg-wilson 1 pha bị loại ở gói 3 pha; vào / ra gián tiếp qua luật chia chỗ)	ra	177		fg-wilson|1103D33G3|FGL20050M|P266S50HZ
+IB2300139360#0	PR5 (dòng fg-wilson 1 pha bị loại ở gói 3 pha; vào / ra gián tiếp qua luật chia chỗ)	ra	177		fg-wilson|1103A33G1|FGL20050M|P263S50HZ
+IB2300139360#0	PR5 (dòng fg-wilson 1 pha bị loại ở gói 3 pha; vào / ra gián tiếp qua luật chia chỗ)	vào		177	fg-wilson|1103A33G1|FGL20050|P263SU
+IB2300139360#0	PR5 (dòng fg-wilson 1 pha bị loại ở gói 3 pha; vào / ra gián tiếp qua luật chia chỗ)	vào		173	acepow-fuan|YN27GBZ|BC184G||APYN25|25|28|3125|35|BC184G|YN27GBZ|30|33
+IB2300139360#0	PR5 (dòng fg-wilson 1 pha bị loại ở gói 3 pha; vào / ra gián tiếp qua luật chia chỗ)	vào		173	elitech-power|YN27GBZ||MODEL:EPS20YNA3SA|200KVA|1PHASE|50HZ|POWER(KVA)|200|ENGINEMODEL|YN27GBZ|PHASE|1PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTENDEDOPTIONAVAILABLE
+IB2300165519#0	PR5 (dòng fg-wilson 1 pha bị loại ở gói 3 pha; vào / ra gián tiếp qua luật chia chỗ)	ra	221		acepow-fuan|YN25GB|BC184ES||PRIMEPOWER(KW/KVA)|16/20|STANDBYPOWER(KW/KVA)|18/22|VOLTAGE(V)|230/400V|RATEDSPEED(RPM)|1500|FREQUENCY(HZ)|50|RATEDCURRENT(A)||CONNECTION:|3PHASE4WIRE|POWERFACTOR:|08|ENGINEMODEL:|YN25GB|ALTERNATORMODEL:|BC184ES|NETWEIGHT(KGS)OPEN||NETWEIGHT(KGS)SILENT|700|DIMENSIONS(MM)OPEN||DIMENSIONS(MM)SILENT|1850X850X1150
+IB2300165519#0	PR5 (dòng fg-wilson 1 pha bị loại ở gói 3 pha; vào / ra gián tiếp qua luật chia chỗ)	ra	177		fg-wilson|1103D33G3|FGL20050M|P266S50HZ
+IB2300165519#0	PR5 (dòng fg-wilson 1 pha bị loại ở gói 3 pha; vào / ra gián tiếp qua luật chia chỗ)	ra	177		fg-wilson|1103A33G1|FGL20050M|P263S50HZ
+IB2300165519#0	PR5 (dòng fg-wilson 1 pha bị loại ở gói 3 pha; vào / ra gián tiếp qua luật chia chỗ)	vào		177	fg-wilson|1103A33G1|FGL20050|P263SU
+IB2300165519#0	PR5 (dòng fg-wilson 1 pha bị loại ở gói 3 pha; vào / ra gián tiếp qua luật chia chỗ)	vào		173	acepow-fuan|YN27GBZ|BC184G||APYN25|25|28|3125|35|BC184G|YN27GBZ|30|33
+IB2300165519#0	PR5 (dòng fg-wilson 1 pha bị loại ở gói 3 pha; vào / ra gián tiếp qua luật chia chỗ)	vào		173	elitech-power|YN27GBZ||MODEL:EPS20YNA3SA|200KVA|1PHASE|50HZ|POWER(KVA)|200|ENGINEMODEL|YN27GBZ|PHASE|1PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTENDEDOPTIONAVAILABLE
