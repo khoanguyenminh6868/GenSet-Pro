@@ -312,3 +312,4 @@ Danh sách đầy đủ trong bản lưu (mục cùng tên). Gần nhất:
 - 15/12 ~15:15: #1748 chốt 36358e29 (CI xanh, …QsnKH đóng). Giao …NYCY4 soát #1748 + #1763 + top 30; agy-nap-c (local) dựng lại #1763 trên #1748 mới + sửa CI suppliers đỏ.
 - Điều phối quyết sua-1748 C1: sửa "Valves per Cylinder" (weichai-power n111 / n129, 9 ô) không đọc thành số xi lanh — PR riêng sau khi #1748 merge (cùng chỗ catalog.js với sửa YCV2.5), so mọi bản ghi + top 30.
 - 15/12 ~15:35: us-gal-tier4i xong (#1768 @07ca74b8 chồng #1750, #1767 @099bf485) → giao soát; on-ap-on-tan xong (báo cáo nghiem-thu/on-ap-on-tan.md), C1–C4 đã hỏi Khoa. Đóng hai phiên.
+- 15/12 ~15:45: soát #1759 lần 2 ĐẠT @46905ac0 (đầu mới f13e3190 bỏ "(1)", …SbPPg soát phần thêm). Điều phối quyết gp11 C1: làm việc riêng đọc tờ 5 bản ghi "(M)" lees-power n113, xingguang n101 / n102 / n130 (ngoại lệ chỉ khi "(M)" = điều tốc theo chính tờ). #1766 @db1a4bd6 đang soát ở …SbPPg.
