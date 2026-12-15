@@ -9492,6 +9492,17 @@ export function srcLineNo(supplierId, n, line, dir = path.join(ROOT, "sources"))
   const i = L.indexOf(w);
   return i < 0 ? null : i + 1;
 }
+// Dòng nguồn của một fact: chính `line` khi dòng có giá trị; tờ một tổ máy (line = dòng tiêu đề "| Genset Model | …") thì dòng ĐẦU của tệp
+// có cả nhãn lẫn giá trị của fact (so chữ thường, bỏ khoảng trắng thừa). Không thấy → null (chỉ ghi NCC [n]).
+export function srcLineOf(f, dir = path.join(ROOT, "sources")) {
+  const no = srcLineNo(f.supplierId, f.n, f.line, dir), val = String(f.value ?? "").trim(), lab = String(f.label ?? "").trim();
+  const sq = (t) => String(t).toLowerCase().replace(/\s+/g, " ");
+  if (no && sq(f.line).includes(sq(val))) return { no, text: String(f.line).trim() };
+  const L = SRC_LINES.get(path.join(dir, String(f.supplierId), `${f.n}.md`));
+  if (!L || !val) return null;
+  const i = L.findIndex((l) => sq(l).includes(sq(val)) && (!lab || sq(l).includes(sq(lab))));
+  return i < 0 ? null : { no: i + 1, text: L[i] };
+}
 const otherNccValue = (code, f, g = null) => (code === "cylinders" ? figsOf(f.value)[0] ?? null : code === "compression" ? comprFig(f.value) : g?.kind || null);
 export function otherNccChecks(c, reqs, facts = [], { row = null, sf = [], hsmtCompr = null, sourcesDir = path.join(ROOT, "sources") } = {}) {
   if (!c.engine?.model) return c;
@@ -9513,8 +9524,8 @@ export function otherNccChecks(c, reqs, facts = [], { row = null, sf = [], hsmtC
     const vals = [...new Set(list.map((g) => String(g.v)))], split = vals.length > 1 || vals.includes("both");
     const fit = split ? [] : list.map((g) => SHEET_CMP[code](String(g.f.value), r.requirement || "", exact));
     if (!split && (fit.some((b) => b == null) || new Set(fit).size !== 1)) continue;
-    const src = list.map((g) => { const no = srcLineNo(g.f.supplierId, g.f.n, g.f.line, sourcesDir); return { supplierId: g.f.supplierId, n: g.f.n, line: g.f.line, value: String(g.f.value).trim(), ...(no ? { file: `${g.f.supplierId}/${g.f.n}.md`, lineNo: no } : {}) }; });
-    const each = src.map((s) => `${s.value} (${s.supplierId}${s.file ? ` ${s.file}:${s.lineNo}` : ` [${s.n}]`})`).join("; ");
+    const src = list.map((g) => { const at = srcLineOf(g.f, sourcesDir); return { supplierId: g.f.supplierId, n: g.f.n, line: g.f.line, value: String(g.f.value).trim(), ...(at ? { file: `${g.f.supplierId}/${g.f.n}.md`, lineNo: at.no, ...(at.text !== String(g.f.line || "").trim() ? { quote: at.text } : {}) } : {}) }; });
+    const each = src.map((s) => `${s.value} (${s.supplierId}${s.file ? ` ${s.file}:${s.lineNo}${s.quote ? ` "${s.quote}"` : ""}` : ` [${s.n}]`})`).join("; ");
     const status = split ? "confirm" : fit[0] ? "met" : "not_met", f = src[0], was = ours ? x.was : undefined;
     const head = byOwn ? `Code ghi: nguồn của nhà cung cấp của cấu hình ghi ${OTHER_NCC_VI[code]} của động cơ ${model}: ${each}`
       : `Code ghi: nhà cung cấp của cấu hình không ghi ${OTHER_NCC_VI[code]} của động cơ ${model}; nhà cung cấp khác ghi cho đúng mã: ${each}`;

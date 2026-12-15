@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { otherNccChecks, OTHER_NCC_RULE, srcLineNo } from "./config-bot.mjs";
+import { otherNccChecks, OTHER_NCC_RULE, srcLineNo, srcLineOf } from "./config-bot.mjs";
 
 const cfg = (extra = {}) => ({ engine: { model: "4DX21-45D-YFD10W", make: "FAWDE" }, genset: { model: "LG24X", src: { kind: "catalog", supplierId: "own", n: 101, line: "| LG24X | 24 | 4DX21-45D-YFD10W |" } }, suppliers: [{ supplierId: "own", n: 101 }], checks: [], ...extra });
 const req = (code, item, requirement) => ({ item, code, part: "engine", level: "core", requirement, quote: requirement });
@@ -75,4 +75,10 @@ test("srcLineNo: dòng đúng chữ, không thấy → null", () => {
   assert.equal(srcLineNo("a", 396, "| Governor | Electric", dir), 5);
   assert.equal(srcLineNo("a", 396, "| Governor | Mechanical", dir), null);
   assert.equal(srcLineNo("zz", 1, "x", dir), null);
+});
+
+test("srcLineOf: tờ một tổ máy (line là dòng tiêu đề) → dòng có nhãn + giá trị trong tệp", () => {
+  assert.deepEqual(srcLineOf({ supplierId: "a", n: 396, line: "| Engine Model | 4DX21-45D-YFD10W", label: "Governor", value: "Electric" }, dir), { no: 5, text: "| Governor | Electric" });
+  assert.deepEqual(srcLineOf({ supplierId: "a", n: 396, line: "| Compression Ratio | 18:1", label: "Compression Ratio", value: "18:1" }, dir), { no: 4, text: "| Compression Ratio | 18:1" });
+  assert.equal(srcLineOf({ supplierId: "a", n: 396, line: "x", label: "Governor", value: "Hydraulic" }, dir), null);
 });
