@@ -884,5 +884,47 @@
    "| Compression ratio | 13.5:1",
    "| Wet weight, engine only, kg | 1900"
   ]
+ },
+ {
+  "n": 114,
+  "url": "https://www.volvopenta.com/industrial/industrial-engines/off-road-engine-range/d13-eu-stage-v/",
+  "title": "Technical data - D13 - EU Stage V/EPA Tier 4f",
+  "from": "https://www.volvopenta.com/industrial/industrial-engines/off-road-engine-range/d13-eu-stage-v/",
+  "header": [
+   "| | TAD1381VE | TAD1382VE | TAD1383VE | TAD1384VE | TAD1385VE"
+  ],
+  "rows": [
+   "| Performance",
+   "| Crankshaft power | 285 kW / 388 hp | 315 kW / 428 hp | 345 kW / 469 hp | 375 kW / 510 hp | 405 kW / 551 hp",
+   "| Rated speed | 1900 rpm | 1900 rpm | 1900 rpm | 1900 rpm | 1710 rpm",
+   "| Peak torque Nm | 1965 Nm | 2130 Nm | 2330 Nm | 2595 Nm | 2650 Nm",
+   "| Max torque rpm | 1200 rpm | 1200 rpm | 1200 rpm | 1200 rpm | 1200 rpm",
+   "| Fuel type | Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO",
+   "| Displacement litres | 12.8 litres | 12.8 litres | 12.8 litres | 12.8 litres | 12.8 litres",
+   "| Displacement cui | 780 in³ | 780 in³ | 780 in³ | 780 in³ | 780 in³",
+   "| Details",
+   "| VP emission levels | EU Stage V | EU Stage V | EU Stage V | EU Stage V | EU Stage V"
+  ]
+ },
+ {
+  "n": 115,
+  "url": "https://www.volvopenta.com/industrial/industrial-engines/off-road-engine-range/d8-eu-stage-v/",
+  "title": "Technical data - D8 - EU Stage V/EPA Tier 4f",
+  "from": "https://www.volvopenta.com/industrial/industrial-engines/off-road-engine-range/d8-eu-stage-v/",
+  "header": [
+   "| | TAD880VE | TAD881VE | TAD882VE | TAD883VE | TAD884VE"
+  ],
+  "rows": [
+   "| Performance",
+   "| Crankshaft power | 160 kW / 218 hp | 185 kW / 252 hp | 210 kW / 286 hp | 235 kW / 320 hp | 250 kW / 340 hp",
+   "| Rated speed | 2210 rpm | 2210 rpm | 2210 rpm | 2210 rpm | 2210 rpm",
+   "| Peak torque Nm | 1075 Nm | 1175 Nm | 1255 Nm | 1330 Nm | 1360 Nm",
+   "| Max torque rpm | 1400 rpm | 1400 rpm | 1400 rpm | 1400 rpm | 1400 rpm",
+   "| Fuel type | Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO | Diesel/HVO",
+   "| Displacement litres | 7.7 litres | 7.7 litres | 7.7 litres | 7.7 litres | 7.7 litres",
+   "| Displacement cui | 470 in³ | 470 in³ | 470 in³ | 470 in³ | 470 in³",
+   "| Details",
+   "| VP emission levels | EU Stage V | EU Stage V | EU Stage V | EU Stage V | EU Stage V"
+  ]
  }
 ]

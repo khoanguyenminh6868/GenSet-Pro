@@ -60,7 +60,8 @@ test("mecca: bảng có dòng 'Powered by … 50HZ / 60HZ' ngay trên nó nhận
   assert.deepEqual(f(129, "MC69D"), [50]);
   assert.deepEqual(f(151, "MC61SC"), [50], "'Dual Frequency Engine) 50HZ'");
   assert.deepEqual(f(151, "MC69SC"), [60]);
-  assert.deepEqual(f(190, "CCFJ-20"), [50]);
+  // n190 ("CCS/IMO Marine Cummins…", CCFJ-20…) là trang tổ máy tàu, đã bỏ cả trang (tau-va-dien-ap-cap PR A, Khoa 15/12/2026).
+  assert.ok(!s.specTables.some((t) => +t.n === 190), "n190 còn bảng");
 });
 
 test("mecca: nhãn tab 'rời' 50HZ | 60HZ của trang, 'Both 50Hz and 60Hz', trang catalog không ghi Hz: không đoán, freq vẫn null", () => {

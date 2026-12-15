@@ -1,0 +1,42 @@
+[
+ {
+  "n": 1001,
+  "url": "https://www.honda-engines-eu.com/files/files/technical-sheet-gx630.pdf",
+  "title": "Datasheet: GX630",
+  "from": "https://www.honda-engines-eu.com/files/files/technical-sheet-gx630.pdf",
+  "header": [
+   "Horizontal shaft gasoline (petrol) engine"
+  ],
+  "rows": [
+   "| Model | GX630",
+   "| Engine type | Air cooled 4-stroke OHV petrol engine,",
+   "| Bore x stroke | 2 / 78 x 72 mm",
+   "| Displacement | 688 cm3",
+   "| Compression ratio | 9.3 : 1",
+   "| Net power | 15.5 kW (20.8 HP) / 3 600 rpm",
+   "| Cont. rated power | 10.5 kW (14.1 HP) / 3 000 rpm",
+   "| Engine oil capacity | 1.7 l",
+   "| Dry weight | 44.4 kg"
+  ]
+ },
+ {
+  "n": 1002,
+  "url": "https://www.honda-engines-eu.com/files/files/technical-sheet-gx390-v24.pdf",
+  "title": "Datasheet: GX390",
+  "from": "https://www.honda-engines-eu.com/files/files/technical-sheet-gx390-v24.pdf",
+  "header": [
+   "Horizontal shaft gasoline (petrol) engine"
+  ],
+  "rows": [
+   "| Model | GX390",
+   "| Engine type | 25° inclined cylinder,",
+   "| Bore x stroke | 88 x 64 mm",
+   "| Displacement | 389 cm3",
+   "| Compression ratio | 8.2 : 1",
+   "| Net power | 8.7 kW (11.7 HP) / 3 600 rpm",
+   "| Cont. rated power | 7.0 kW (9.4 HP) / 3 600 rpm",
+   "| Engine oil capacity | 1.1 l",
+   "| Dry weight | 31,7 kg"
+  ]
+ }
+]

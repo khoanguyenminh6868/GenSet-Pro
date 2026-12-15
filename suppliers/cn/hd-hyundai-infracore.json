@@ -422,6 +422,70 @@
         "DP023CAP  L3        TI         1.8       90 x 94         30 / 27 / 19         38 / 34 / 24                  728 x 555 x 730  220     EPA Tier 4 Final"
       ],
       "file": "sources/hd-hyundai-infracore/7002.md"
+    },
+    {
+      "n": 2014,
+      "url": "https://www.hd-hyundaiengine.com/en/engine/generator-detail/157",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| model | DX05 (DP054CB)",
+        "| Bore x Stroke | 110 x 132 mm"
+      ],
+      "file": "sources/hd-hyundai-infracore/2014.md"
+    },
+    {
+      "n": 2015,
+      "url": "https://www.hd-hyundaiengine.com/en/engine/generator-detail/214",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| model | SP344CA",
+        "| Bore x Stroke | 98 x 113 mm"
+      ],
+      "file": "sources/hd-hyundai-infracore/2015.md"
+    },
+    {
+      "n": 2016,
+      "url": "https://www.hd-hyundaiengine.com/en/engine/generator-detail/179",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| model | DX08 (DP086CCV)",
+        "| Bore x Stroke | 110 x 132 mm"
+      ],
+      "file": "sources/hd-hyundai-infracore/2016.md"
+    },
+    {
+      "n": 2017,
+      "url": "https://www.hd-hyundaiengine.com/en/engine/generator-detail/166",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| model | DX05 (DP054CCV)",
+        "| Bore x Stroke | 110 x 132 mm"
+      ],
+      "file": "sources/hd-hyundai-infracore/2017.md"
+    },
+    {
+      "n": 1013,
+      "url": "https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/d523dccf-76ae-42ac-b619-968fc95103bc",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| • Engine model | DM03VP (StageV) / DM03PP (Tier4F)"
+      ],
+      "file": "sources/hd-hyundai-infracore/1013.md"
+    },
+    {
+      "n": 1014,
+      "url": "https://www.hd-hyundaiengine.com/download/prmo/DP054C_DP086C%20leaflet.pdf",
+      "accessedAt": "2026-12-15",
+      "tier": "A",
+      "quote": [
+        "| DP086CE | 294 | 267 | 335 | 305 | 269 | 336 | 244 | 305 | 304 | 380 | 276 | 345"
+      ],
+      "file": "sources/hd-hyundai-infracore/1014.md"
     }
   ],
   "confidence": "medium",
@@ -903,6 +967,149 @@
         "| Fuel system | Common rail, Direct injection controlled by ECU",
         "| Lube oil capacity (l) | Max. 44 liters , Min. 20 liters",
         "| Cooling method | Fresh water forced circulation"
+      ]
+    },
+    {
+      "n": 2014,
+      "title": "DX05 (DP054CB) generator diesel engine – Specifications (HD CE engine site)",
+      "header": [
+        "| model | DX05 (DP054CB)"
+      ],
+      "rows": [
+        "| Cylinder | L4",
+        "| Displacement | 5.0 ℓ",
+        "| Maximum Rating | 175 kWm",
+        "| Minimum Rating | 142 kWm",
+        "| Aspiration | Turbo Charger & Inter Cooler",
+        "| Bore x Stroke | 110 x 132 mm",
+        "| kWm @ rpm 50Hz Standby | 156 @ 1,500",
+        "| kWm @ rpm 50Hz Prime | 142 @ 1,500",
+        "| kWm @ rpm 60Hz Standby | 175 @ 1,800",
+        "| kWm @ rpm 60Hz Prime | 159 @ 1,800",
+        "| Dimension (L × W × H) | 1,668 x 882 x 1,228 mm",
+        "| Dry Weight | 600 kg (w/o ATS)",
+        "| Emissions | Unregulated"
+      ]
+    },
+    {
+      "n": 2015,
+      "title": "SP344CA generator diesel engine – Specifications (HD CE engine site)",
+      "header": [
+        "| model | SP344CA"
+      ],
+      "rows": [
+        "| Cylinder | L4",
+        "| Displacement | 3.4 ℓ",
+        "| Maximum Rating | 58.0 kWm",
+        "| Minimum Rating | 46.0 kWm",
+        "| Aspiration | Turbo Charger & Inter Cooler",
+        "| Bore x Stroke | 98 x 113 mm",
+        "| kWm @ rpm 50Hz Standby | 51.0 @ 1,500",
+        "| kWm @ rpm 50Hz Prime | 46.0 @ 1,500",
+        "| kWm @ rpm 60Hz Standby | 58.0 @ 1,800",
+        "| kWm @ rpm 60Hz Prime | 52.0 @ 1,800",
+        "| Dimension (L × W × H) | 1,139 x 783 x 1,135 mm (G-pack)",
+        "| Dry Weight | 447 kg (G-pack)",
+        "| Emissions | Unregulated / Stage IIIA / CN Stage III"
+      ]
+    },
+    {
+      "n": 2016,
+      "title": "DX08 (DP086CCV) generator diesel engine – Specifications (HD CE engine site)",
+      "header": [
+        "| model | DX08 (DP086CCV)"
+      ],
+      "rows": [
+        "| Cylinder | L6",
+        "| Displacement | 7.5 ℓ",
+        "| Maximum Rating | 285 kWm",
+        "| Minimum Rating | 223 kWm",
+        "| Aspiration | Turbo Charger & Inter Cooler",
+        "| Bore x Stroke | 110 x 132 mm",
+        "| kWm @ rpm 50Hz Standby | 245 @ 1,500",
+        "| kWm @ rpm 50Hz Prime | 223 @ 1,500",
+        "| kWm @ rpm 60Hz Standby | 285 @ 1,800",
+        "| kWm @ rpm 60Hz Prime | 259 @ 1,800",
+        "| Dimension (L × W × H) | 2,043 x 1,084 x 1,260 mm",
+        "| Dry Weight | 750 kg (w/o ATS)",
+        "| Emissions | EU STAGE V"
+      ]
+    },
+    {
+      "n": 2017,
+      "title": "DX05 (DP054CCV) generator diesel engine – Specifications (HD CE engine site)",
+      "header": [
+        "| model | DX05 (DP054CCV)"
+      ],
+      "rows": [
+        "| Cylinder | L4",
+        "| Displacement | 5.0 ℓ",
+        "| Maximum Rating | 200 kWm",
+        "| Minimum Rating | 177 kWm",
+        "| Aspiration | Turbo Charger & Inter Cooler",
+        "| Bore x Stroke | 110 x 132 mm",
+        "| kWm @ rpm 50Hz Standby | 183 @ 1,500",
+        "| kWm @ rpm 50Hz Prime | 177 @ 1,500",
+        "| kWm @ rpm 60Hz Standby | 200 @ 1,800",
+        "| kWm @ rpm 60Hz Prime | 197 @ 1,800",
+        "| Dimension (L × W × H) | 1,668 x 882 x 1,228 mm",
+        "| Dry Weight | 600 kg (w/o ATS)",
+        "| Emissions | EU STAGE V"
+      ]
+    },
+    {
+      "n": 1013,
+      "title": "Datasheet: DM03VP",
+      "header": [],
+      "rows": [
+        "| • Engine type | 4-Cycle and 4-Cylinder Diesel",
+        "| • Aspiration | Turbocharged and air-to-air aftercooled",
+        "| • Bore x Stroke | 98 x 113 mm",
+        "| • Displacement | 3.409 liter",
+        "| • Compression ratio | 18.0 : 1",
+        "| • Dry weight | 518 kg (except for mounting brackets)",
+        "| • Cooling method | Fresh water forced circulation",
+        "| • Coolant capacity | 4.7 liters (engine only) / 12.1 liters",
+        "| • Governor | Controlled by ECU",
+        "| • Frequency regulation, steady state | ±0.5%",
+        "| • Oil pan capacity | Max. 12.6 liters, Min. 6.0 liters",
+        "| • Voltage regulator | Built-in type IC regulator"
+      ]
+    },
+    {
+      "n": 1013,
+      "title": "Datasheet: DM03VP",
+      "header": [
+        "| Frequency | rpm",
+        "| - | without Cooling",
+        "| fan (kWm) | - with Cooling fan (kWm)",
+        "| Standby | Prime"
+      ],
+      "rows": [
+        "| 50 | Hz | 1500 | 78.1 | 73.8 | 76.2 | 71.9",
+        "Stage V",
+        "| 60 | Hz | 1800 | 92.4 | 84.8 | 89.1 | 81.4",
+        "(DOC+SDPF+SCR)"
+      ]
+    },
+    {
+      "n": 1014,
+      "title": "HD Hyundai Infracore New DP054C / DP086C Series for Generator — Non-Tier Engine Lineup",
+      "header": [
+        "| Model | Gross Engine Output | Typical Generator Set Output",
+        "| 50Hz | 60Hz | 50Hz | 60Hz",
+        "| ESP | PRP | ESP | PRP | ESP | PRP | ESP | PRP",
+        "| kWm | kWm | kWm | kWm | kWe | kVA | kWe | kVA | kWe | kVA | kWe | kVA"
+      ],
+      "rows": [
+        "| DP054CA | 125 | 114 | 150 | 136 | 111 | 139 | 101 | 126 | 131 | 164 | 118 | 148",
+        "| DP054CB | 156 | 142 | 175 | 159 | 140 | 175 | 127 | 159 | 154 | 193 | 139 | 174",
+        "| DP054CC | 188 | 177 | 210 | 197 | 170 | 213 | 160 | 200 | 187 | 234 | 175 | 219",
+        "| DP086CA | 210 | 191 | 234 | 213 | 191 | 239 | 173 | 216 | 209 | 261 | 190 | 238",
+        "| DP086CB | 225 | 205 | 260 | 236 | 205 | 256 | 186 | 233 | 234 | 293 | 211 | 264",
+        "| DP086CC | 245 | 223 | 285 | 259 | 224 | 280 | 203 | 254 | 257 | 321 | 233 | 291",
+        "| DP086CD | 270 | 245 | 310 | 282 | 247 | 309 | 224 | 280 | 280 | 350 | 254 | 318",
+        "| DP086CE | 294 | 267 | 335 | 305 | 269 | 336 | 244 | 305 | 304 | 380 | 276 | 345"
       ]
     }
   ]

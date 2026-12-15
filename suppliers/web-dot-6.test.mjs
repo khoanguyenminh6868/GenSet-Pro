@@ -175,6 +175,18 @@ test("Soát lần 3 M: hãng từ tên trang danh sách tecgen bỏ (M1), n689 b
   assert.ok(t.some((o) => o.n === 101 && o.model === "6BTA5.9-G2" && (o.makes || []).some((x) => x.via === "tên trang" && x.name === "Cummins")), "tecgen n101 mất hãng tên trang");
 });
 
+// sua-nho-1512-3 mục 6 (Khoa duyệt 15/12/2026, câu C1 của soat-1666-1667-1717-sua.md): tecgen n795 R6105ZD giữ hãng Ricardo vì khối của chính
+// sản phẩm ghi "Weifang Ricardo"; n826 R6105AZD (trang kết quả tìm "ricardo", sản phẩm không ghi hãng) vẫn không hãng tên trang.
+test("tecgen n795 R6105ZD: hãng Ricardo (chữ của chính sản phẩm); n826 R6105AZD giữ như cũ", () => {
+  const t = recsOf("tecgen-fujian"), src = fs.readFileSync(new URL("./sources/tecgen-fujian/795.md", import.meta.url), "utf8");
+  for (const l of ["Chinese Diesel Generator 94kVA Weifang Ricardo Diesel Engine Generator Set Soundproof", "| Product: | Weifang Ricardo Generator", "| Engine Model: | R6105ZD"])
+    assert.ok(src.split("\n").includes(l), l);
+  const rs = t.filter((o) => o.n === 795 && o.kind === "engine" && o.model === "R6105ZD");
+  assert.ok(rs.length > 0, "n795 R6105ZD mất bản ghi");
+  for (const o of rs) assert.deepEqual((o.makes || []).map((m) => m.name), ["Ricardo"]);
+  for (const o of t.filter((o) => o.n === 826 && o.kind === "engine" && o.model === "R6105AZD")) assert.ok(!(o.makes || []).some((x) => x.via === "tên trang"));
+});
+
 test("Soát lần 2 H: trang tổ máy tàu power-hf n132, tecgen n142 / n838 bỏ cả trang (như weichai-hm n301 / n312 / n316)", () => {
   for (const [id, n] of [["power-hf", 132], ["tecgen-fujian", 142], ["tecgen-fujian", 838]]) {
     assert.ok(!recsOf(id).some((o) => o.n === n), `${id} n${n}: còn bản ghi`);

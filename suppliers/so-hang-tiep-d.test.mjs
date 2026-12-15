@@ -15,6 +15,8 @@ const of = (d, fid, id) => (d.fields[fid] || []).filter((it) => (it.ids || []).i
 
 test("Perkins 1103A-33TG1 n1032 '| Total coolant capacity | 10.2 litres' → 10.2 L (raw nguyên văn)", () => {
   const d = docOf(standardOf([load("perkins")]), "1103A33TG1");
+  // Tờ perkins.com n1070 (PR #1696) cùng model: "10.2 (2.7)" dưới nhãn "litres (US gal)" → 10.2 L theo đơn vị nhãn (us-gal-tier4i,
+  // Khoa chốt 15/12/2026), cùng số với n1032 nên một mục (raw của mục đầu "10.2 litres").
   assert.deepEqual(of(d, "coolant_capacity", "perkins"), [[10.2, "L", "10.2 litres", []]]);
 });
 

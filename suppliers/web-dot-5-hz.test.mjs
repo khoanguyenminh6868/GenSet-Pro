@@ -26,8 +26,9 @@ test("walter-yangzhou: bảng dưới '| 50HZ' là 50 Hz, dưới '| 60 HZ' là 
   assert.equal(hz(rs, 106, "WET-24", "4B3.9-G2"), 50);
   // n115: bảng nối tiếp ("| Weichai Baudouin") vẫn dưới "| 50HZ", ô "50/400" của dòng cùng tần số.
   assert.equal(hz(rs, 115, "CCFJ350JW", "6M26CD447E200"), 50);
-  assert.equal(hz(rs, 116, "CCFJ50JW", "4BTA3.9-GM65"), 60);
-  assert.equal(hz(rs, 116, "CCFJ50JW", "6BT5.9-GM83"), 50);
+  assert.equal(hz(rs, 114, "CCFJ40YW", "4BTA3.9-GM47"), 50);
+  // n116 (MARINE DIESEL GENSETS / Cummins Marine) là trang tổ máy tàu, đã bỏ cả trang (tau-va-dien-ap-cap PR A, Khoa 15/12/2026).
+  assert.ok(!rs.some((r) => r.n === 116), "n116 còn bản ghi");
 });
 
 test("dòng ghi nguyên văn ở cả bảng 50 Hz và bảng 60 Hz của cùng trang: không nhận tần số, không tách thành hai bản ghi", () => {
