@@ -5394,7 +5394,7 @@ function tmFitQ(inp) {
   const cs = getComputedStyle(inp);
   fitCtx.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
   const pad = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight), bd = parseFloat(cs.borderLeftWidth) + parseFloat(cs.borderRightWidth);
-  inp.style.flexBasis = Math.ceil(Math.max(fitCtx.measureText(inp.placeholder).width, fitCtx.measureText(inp.value).width) + 2 * pad + bd + 4) + "px";
+  inp.style.flexBasis = Math.max(280, Math.ceil(Math.max(fitCtx.measureText(inp.placeholder).width, fitCtx.measureText(inp.value).width) + 2 * pad + bd + 4)) + "px";
 }
 let tmFitBound = false;
 function tmFitAll(root) {
