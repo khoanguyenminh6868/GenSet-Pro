@@ -38,6 +38,9 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 | perkins n1057 / n1090 "(US gal)" vỡ dòng 9 ô, chồng #1768 | …R974vG9dqySNaYJH6 | đang làm → soát |
 | ComAp bỏ InteliDrive / InteliMains: nhánh `feat/comap-bo-intelidrive` (76f4cf43 lowestCtlRows, b21b314b chuỗi test, 87ffdd7a ctlCands bỏ thiết bị) | local_832eddfd (comap-khe-cam) | đang đo top 30 → PR nháp base main → giao soát |
 | Dựng lại #1763 trên #1748 mới | local_60d05e19 (agy-nap-c) | chờ test + modelFacts → báo …NYCY4 |
+| Quét trang tổ máy tàu (~150 bảng), CHỈ liệt kê → Khoa duyệt danh sách | …PArBk3Ma3iZNQMDTy | đang làm |
+| Điện áp HSMT theo ngữ cảnh (19 hồ sơ không chấm + 18 lấy điện áp thiết bị khác), chồng #1765 | …MyzHn6omT2rggVKji | đang làm → soát |
+| Màn Động cơ desktop: bỏ lọc "Thông số", thu ngắn ô tìm / Tổ máy cần / Công suất động cơ / sắp xếp, khối lọc còn 3 dòng (Khoa 15/12 17:10) | …QCs1TVGA7Bv2CtCpR | đang làm → soát (ảnh + không mất chữ) |
 
 **Chờ giao (theo thứ tự):** 2806C điều tốc (sau #1696); "Valves per Cylinder" weichai-power n111 / n129 9 ô (sau #1748, cùng chỗ catalog.js với YCV2.5, so mọi bản ghi + top 30); "(M)" lees-power n113, xingguang n101 / n102 / n130 (đọc từng tờ); FPT R24 + "unregulated" (sau #1763, bộ đọc riêng, soát ảnh trang); catalogue genmac / saonon / tide / senci / bobig; sao lưu bộ nhớ (sửa sau #1762: chuan-hoa-bdk, config-suggest-bo-phan — tệp này 15,4 KB, vượt trần, gọn lại khi sao lưu).
 
