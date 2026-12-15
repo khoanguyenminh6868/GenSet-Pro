@@ -42,7 +42,8 @@ test.describe("Perkins 1103A-33TG1 (dữ liệu thật)", () => {
     for (const c of ["liên tục (prime), 50 Hz", "dự phòng (standby), 50 Hz", "liên tục (prime), 60 Hz", "dự phòng (standby), 60 Hz"]) await expect(pow.locator(".mkval")).toContainText([c]);
     await expect(dd(page, "Tốc độ quay").locator(".mkval b")).toHaveText(["1500 rpm", "1800 rpm"]);
     const cool = dd(page, "Nước làm mát");
-    await expect(cool.locator(".mkval.mksheet")).toContainText("10.2 litres");
+    // so-hang-tiep D: spec-norm đọc "10.2 litres" ra 10.2 L, màn in "10,2 L".
+    await expect(cool.locator(".mkval.mksheet")).toContainText("10,2 L");
     await expect(cool.locator(".mkval.mksheet")).toContainText("số của hãng");
     for (const x of [pow, dd(page, "Tốc độ quay"), cool]) { await expect(x.locator(".mkno")).toHaveCount(0); await expect(x.locator(".mkhid")).toHaveCount(0); }
     await expect(page.locator("#catBody .note.mkno")).toHaveCount(0);
