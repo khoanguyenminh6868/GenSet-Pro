@@ -12905,6 +12905,18 @@
           for (const [rating, i] of [["standby", 3], ["prime", 4]]) list.push({ model: titleModel(t), rating, rpm: Number(m[2]), kW: Number(m[i]), raw: m[i], label: "Gross Power Output without Cooling fan (kWm)", line });
         }
         putPower(put, list);
+      } },
+      // agy-nap-c: leaflet "New DP054C / DP086C Series for Generator", bảng "Non-Tier Engine Lineup": Model | Gross kWm 50 Hz ESP PRP | 60 Hz
+      // ESP PRP | 8 số tổ máy. Bảng Tier3 ("PRP*" chỉ để tham khảo) và Tier4F không nạp.
+      { head: /^\| Model \| Gross Engine Output \| Typical Generator Set Output$/, read(t, put) {
+        const list = [];
+        for (const line of t.rows) {
+          const c = cellsOf(line);
+          if (c.length !== 13 || !/^DP\d{3}C[A-Z]$/.test(c[0]) || !c.slice(1).every((v) => /^\d+$/.test(v))) continue;
+          for (const [rating, i, rpm, label] of [["standby", 1, 1500, "Gross Engine Output 50Hz ESP kWm"], ["prime", 2, 1500, "Gross Engine Output 50Hz PRP kWm"], ["standby", 3, 1800, "Gross Engine Output 60Hz ESP kWm"], ["prime", 4, 1800, "Gross Engine Output 60Hz PRP kWm"]])
+            list.push({ model: c[0], rating, rpm, kW: Number(c[i]), raw: c[i], label, line });
+        }
+        if (list.every((x) => x.rating !== "standby" || !list.some((y) => y.model === x.model && y.rating === "prime" && y.rpm === x.rpm && y.kW > x.kW))) putPower(put, list);
       } }],
     "mitsubishi-engines": [
       // engine-genset.mhi.com: bảng định mức của trang một model, "Output without fan (kWm)" là công suất gộp.
@@ -12948,6 +12960,95 @@
       }
       const b = row(/^Bore mm (\d+) (\d+)$/), k = row(/^Stroke mm (\d+) (\d+)$/);
       if (b.length === 1 && k.length === 1) names.forEach((m, i) => put(m, "bore", "Bore × Stroke (mm)", `${b[0].m[i + 1]} × ${k[0].m[i + 1]}`, `${b[0].line} ${k[0].line}`));
+    } }],
+    // ---- agy-nap-c (Khoa 15/12/2026; test `agy-nap-c.test.mjs`). Dòng các tờ dưới chép từ lớp chữ PDF ghép theo toạ độ (một dòng = các chữ
+    // cùng tung độ), đã soát với ảnh trang: chữ trích -layout của các tờ này lệch cột theo hàng nên không dùng.
+    // FPT Power Generation Line-Up (bản ITA 04/2022) trang 8–9 "Emissioni non regolamentate": 20 ô mỗi dòng = model | bố trí / nạp khí | phun |
+    // cilindrata (l) | Y/N | quy chuẩn | 50 Hz stand-by kWm kWe kVA | principale kWm kWe kVA | 60 Hz như vậy | hiệu suất. Chú thích ³ / ¹ / ² là chữ
+    // nhỏ ở tung độ khác nên không nằm trong ô. "N45SM1F" là ví dụ bảng giải mã tên của chính trang này cho dòng NEF45SM1F (N = NEF, 45 = 4,5 l):
+    // Khoa 15/12/2026 cho nhận là cùng mã → dòng NEF45SM1F cho cả hai tên; mã N… khác (N45SM3, N67TM7) KHÔNG suy ra.
+    "fpt-industrial": [{ head: /^\| Modello di motore \| Disposizione cilindri Alimentazione aria Sistema di scarico \|/, read(t, put) {
+      const list = [];
+      for (const line of t.rows) {
+        const c = cellsOf(line);
+        if (c.length !== 19 || !/^(S8000|NEF|CURSOR)[A-Z0-9]+$/.test(c[0]) || !/^\d+L\//.test(c[1]) || !/^\d+,\d$/.test(c[3])) continue;
+        const names = c[0] === "NEF45SM1F" ? ["NEF45SM1F", "N45SM1F"] : [c[0]];
+        for (const model of names) {
+          put(model, "cyl", "Disposizione cilindri", c[1].split("/")[0], line);
+          put(model, "disp", "Cilindrata in litri", c[3], line);
+          for (const [rating, i, rpm, label] of [["standby", 6, 1500, "50 Hz Potenza stand-by kWm (valore netto)"], ["prime", 9, 1500, "50 Hz Potenza principale kWm (valore netto)"],
+            ["standby", 12, 1800, "60 Hz Potenza stand-by kWm (valore netto)"], ["prime", 15, 1800, "60 Hz Potenza principale kWm (valore netto)"]]) {
+            if (/^\d+$/.test(c[i]) && /^\d+$/.test(c[i + 2])) list.push({ model, rating, rpm, kW: Number(c[i]), raw: c[i], label, line });
+          }
+        }
+      }
+      if (list.every((x) => x.rating !== "standby" || !list.some((y) => y.model === x.model && y.rating === "prime" && y.rpm === x.rpm && y.kW > x.kW))) putPower(put, list);
+    } }],
+    // Cummins "G-DRIVE ENGINES" (mart.cummins.com 0057734), bốn bảng REGULATED / UNREGULATED × 1500 / 1800 RPM (tốc độ ở tên bảng): mã ở CUỐI
+    // dòng; đọc từ phải sang: [ô DUAL "■"], 9 số công suất (COP kVA … ESP kWm), 4 số kích thước / khối lượng, ô "N inline/…" / "NV/…". Ô COOLPAC
+    // "■" có hay không nên không đếm từ trái. "QSK60-G3 TAL 2g": "TAL 2g" là chú thích "T: 2g TA Luft Compliant" của trang. COP không đọc.
+    // `catalog: false`: đường bảng chung của danh mục lấy số kWm ESP làm khối lượng ("weight=47" cho 4BTAA3.3-G16).
+    "cummins-engines": [{ head: /^\| EMISSIONS \| COOLPAC \| NO\. OF CYLINDERS\/COOLING \|/, catalog: false, read(t, put) {
+      const sp = String(t.title).match(/\b(1500|1800) RPM \((50|60)HZ\)/), rpm = Number(sp?.[1]), list = [];
+      if (!RUN_OF[rpm] || RUN_OF[rpm] !== Number(sp[2])) return;
+      for (const line of t.rows) {
+        const c = cellsOf(line), m = (c[c.length - 1] || "").match(/^([0-9A-Z][0-9A-Z.]*-G\d+[A-Z]?)\*?(?: TAL 2g)?$/);
+        if (!m) continue;
+        let i = c.length - 2;
+        if (c[i] === "■") i--;
+        const nums = c.slice(i - 12, i + 1), cyl = c[i - 13];
+        if (nums.length !== 13 || !nums.every((v) => /^\d+$/.test(v)) || !/^(\d+) inline\/|^(\d+)V\//.test(cyl || "")) continue;
+        const [esp, prp, cop] = nums.slice(4, 7).map(Number);
+        if (!(esp >= prp && prp >= cop)) continue;
+        put(m[1], "cyl", "NO. OF CYLINDERS/COOLING", cyl.split("/")[0], line);
+        list.push({ model: m[1], rating: "standby", rpm, kW: esp, raw: nums[4], label: `Gross Engine Output STANDBY (ESP) kWm, ${sp[0]}`, line });
+        list.push({ model: m[1], rating: "prime", rpm, kW: prp, raw: nums[5], label: `Gross Engine Output PRIME UNLIMITED TIME (PRP) kWm, ${sp[0]}`, line });
+      }
+      putPower(put, list);
+    } }],
+    // MTU Gendrive spec (Series 1600 Gx0 / Gx1 "Prime power (3B)", Series 4000 Gx4 "Standby power (3D)"): dòng "1500 rpm (50Hz)" / "1800 rpm
+    // (60Hz)" mở phần tốc độ, dòng model "12V 1600 G10F | 524 (703) | x…" = kW (bhp). Trang 3E (prime cho dự phòng khẩn cấp, tối đa 500 h/năm)
+    // và 3F (DCP) của tờ 4000 KHÔNG là prime / standby nên không nạp.
+    "mtu-rolls-royce": [{ head: /^(Prime power \(3B\)|Standby power \(3D\))$/, read(t, put) {
+      const rating = /^Prime/.test(t.header[0]) ? "prime" : "standby", list = [];
+      let rpm = 0, sec = "";
+      for (const line of t.rows) {
+        const c = cellsOf(line), s = (c[0] || "").match(/^(1500|1800) rpm \((50|60)Hz\)$/);
+        if (s) { rpm = RUN_OF[s[1]] === Number(s[2]) ? Number(s[1]) : 0; sec = s[0]; continue; }
+        if (/^Fan power requirement/.test(c[0] || "")) break;
+        const m = (c[0] || "").match(/^(\d{1,2}[VR]) (1600|4000) (G\d{2}L?[FS])$/), v = (c[1] || "").match(/^(\d{3,4}) \(\d{3,4}\)$/);
+        if (rpm && m && v) list.push({ model: c[0], rating, rpm, kW: Number(v[1]), raw: v[1], label: `${t.header[0]} Rated power kW at ${sec}`, line });
+      }
+      putPower(put, list);
+    } }],
+    // Baudouin "PowerKit Engine 6M26 / 6M33 Series" (Fiche A4 2020): thông số chung của series cho mọi model của tờ; dòng model 10 ô "6M26G500/5 |
+    // 1500 | PRP kWm | ESP kWm | 4 số tổ máy | Asp. | Gov.". Model đuôi "^": chú thích của tờ "designed for emergency standby power (ESP) applications
+    // only. The indicated PRP Power is for reference only" → chỉ standby.
+    baudouin: [{ head: /^\| Diesel Engine \| Speed \| Prime Power PRP \| Standby Power ESP \|/, read(t, put) {
+      const models = t.rows.map(cellsOf).filter((c) => c.length === 10 && /^\dM\d{2}G\d{3,4}\/[56]\^?$/.test(c[0]) && RUN_OF[c[1]]), list = [];
+      for (const c of models) {
+        const line = t.rows.find((l) => cellsOf(l).join("|") === c.join("|"));
+        if (!/^\d+$/.test(c[2]) || !/^\d+$/.test(c[3]) || Number(c[3]) < Number(c[2])) continue;
+        if (!c[0].endsWith("^")) list.push({ model: c[0], rating: "prime", rpm: Number(c[1]), kW: Number(c[2]), raw: c[2], label: "Gross Engine Output Prime Power PRP kWm", line });
+        list.push({ model: c[0], rating: "standby", rpm: Number(c[1]), kW: Number(c[3]), raw: c[3], label: "Gross Engine Output Standby Power ESP kWm", line });
+      }
+      putPower(put, list);
+      const names = [...new Set(models.map((c) => c[0]))];
+      for (const [key, label, re] of [["bore", "Bore x Stroke", /^Bore x Stroke (\d+ x \d+ mm)$/], ["disp", "Displacement", /^Displacement ([\d.]+ L)$/], ["cyl", "N° of Cylinders", /^N° of Cylinders (\d{1,2})$/]]) {
+        const hit = t.rows.map((line) => ({ line, m: flat(line).match(re) })).filter((x) => x.m);
+        if (hit.length === 1) for (const m of names) put(m, key, label, hit[0].m[1], hit[0].line);
+      }
+    } }],
+    // volvopenta.com trang dòng động cơ off-road "Technical data" (D13 / D8 EU Stage V): "Crankshaft power" ở 1900 / 2210 rpm không là prime /
+    // standby của máy phát → không đọc; chỉ dung tích theo cột của dòng tiêu đề. `catalog: false`: đường bảng chung lấy "12.8 litres" /
+    // "780 in³" làm mã động cơ.
+    "volvo-penta": [{ head: /^\| \| TAD(?:138[1-5]|88[0-4])VE \|/, catalog: false, read(t, put) {
+      const names = cellsOf(t.header[0]).filter(Boolean);
+      for (const line of t.rows) {
+        const c = cellsOf(line);
+        if (c[0] !== "Displacement litres" || c.length !== names.length + 1 || !c.slice(1).every((v) => /^\d+(?:\.\d+)? litres$/.test(v))) continue;
+        names.forEach((m, i) => put(m, "disp", "Displacement litres", c[i + 1], line));
+      }
     } }],
   };
   const makerList = (s, t) => (t?.header?.length ? (MAKER_LISTS[s?.id] || []).find((x) => x.head.test(t.header[0])) || null : null);

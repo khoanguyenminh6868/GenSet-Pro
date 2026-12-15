@@ -156,6 +156,8 @@ test("6 bảng loại trừ (mã động cơ đụng bảng khí yingtai n114 / 
 function volvoColumns() {
   const m = new Map();
   for (const tb of real("volvo-penta").specTables) {
+    // n114 / n115 (agy-nap-c): tờ động cơ off-road D13 / D8 (TAD…VE), không thuộc danh sách tờ tổ máy của P2.
+    if ((tb.n === 114 && tb.title === "Technical data - D13 - EU Stage V/EPA Tier 4f") || (tb.n === 115 && tb.title === "Technical data - D8 - EU Stage V/EPA Tier 4f")) continue;
     const h = C.cellsOf((tb.header || [])[0] || "");
     const f = (tb.rows || []).map((l) => C.cellsOf(l)).find((cs) => /^fuel type$/i.test(String(cs[0]).trim()));
     if (!f || f.length !== h.length) continue;
