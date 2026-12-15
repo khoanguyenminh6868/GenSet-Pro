@@ -4333,7 +4333,7 @@ export function lowestCtlMd(models, facts, suppliers, hsmtText, kinds) {
     const step = (r) => (r.step == null ? Infinity : r.step);
     out.push(`### ${make}`);
     for (const r of [...rows].sort((a, b) => step(a) - step(b) || b.met - a.met)) {
-      out.push(`- ${r.model}${r.modules.length ? ` + ${r.modules.map((y) => y.model).join(" + ")}` : ""}${r.kind ? ` (${CM.KIND_VI[r.kind]})` : ""}: đạt ${r.met}/${r.total}${r.unclear.length ? `, chưa rõ: ${r.unclear.join(", ")}` : ""}${r.notMet?.length ? `, không đạt (hết khe cắm mô-đun theo manual): ${r.notMet.join(", ")}` : ""}${r === pick ? (r.met === r.total ? " ← thấp nhất đủ" : " ← thấp nhất trong các bộ đạt nhiều nhất của hãng (chưa bộ nào đủ)") : ""}`);
+      out.push(`- ${r.model}${r.modules.length ? ` + ${r.modules.map((y) => y.model).join(" + ")}` : ""}${r.kind ? ` (${CM.KIND_VI[r.kind]})` : ""}: đạt ${r.met}/${r.total}${r.unclear.length ? `, chưa rõ: ${r.unclear.join(", ")}` : ""}${r.notMet?.length ? `, không đạt (hết khe cắm mô-đun theo manual): ${r.notMet.join(", ")}` : ""}${r.device ? ` — ${r.device}, không phải bộ điều khiển tổ máy: không chọn` : ""}${r === pick ? (r.met === r.total ? " ← thấp nhất đủ" : " ← thấp nhất trong các bộ đạt nhiều nhất của hãng (chưa bộ nào đủ)") : ""}`);
     }
     out.push("");
   }
@@ -4379,16 +4379,19 @@ export function lowestCtlRows(models, facts, suppliers, hsmtText, kinds) {
       // Kết luận manual của đúng tờ (comap-manual-ket-luan): có sẵn → đạt; cần mô-đun / không có / cần xác nhận → dòng datasheet không đủ.
       const bp = CM.bestPair(names, list, CM.compatModules(list, keys, modFacts, ctlKeys), modFacts, CMAN.manualPairOf(manIdx.get(CAT.keyOf(sheet))));
       const make = x.brand || "?", rows = byMake.get(make) || [];
-      if (!rows.some((r) => CAT.keyOf(r.model) === CAT.keyOf(sheet))) rows.push({ model: sheet, kind, step: CM.ctlRank(sheet, kind, need), ...bp, fn: ctlProofOf(list, named) });
+      // Thiết bị không phải BĐK tổ máy (CTL_DEVICE, luật Khoa 11/12/2026: InteliDrive bộ điều khiển động cơ, InteliMains / DSE8660 lưới,
+      // DSE8003 màn hình…): vẫn có dòng (ghi rõ) nhưng không bao giờ là bộ chọn (comap-bo-intelidrive, điều phối 15/12/2026).
+      const device = deviceOfRow(facts, suppliers, sheet);
+      if (!rows.some((r) => CAT.keyOf(r.model) === CAT.keyOf(sheet))) rows.push({ model: sheet, kind, step: CM.ctlRank(sheet, kind, need), ...bp, fn: ctlProofOf(list, named), ...(device ? { device } : {}) });
       byMake.set(make, rows);
     }
   }
   if (!byMake.size) return null;
   const out = new Map();
   for (const [make, rows] of byMake) {
-    const best = Math.max(...rows.map((r) => r.met)), step = (r) => (r.step == null ? Infinity : r.step);
+    const real = rows.filter((r) => !r.device), best = Math.max(...real.map((r) => r.met)), step = (r) => (r.step == null ? Infinity : r.step);
     // Bộ có sẵn cổng trên thân trước bộ cần thêm mô-đun theo manual khi các mục khác ngang nhau (comap-mo-dun, Khoa 14/12/2026).
-    out.set(make, { rows, pick: rows.filter((r) => r.met === best).sort((a, b) => step(a) - step(b) || manualModsOf(a) - manualModsOf(b))[0] });
+    out.set(make, { rows, pick: real.filter((r) => r.met === best).sort((a, b) => step(a) - step(b) || manualModsOf(a) - manualModsOf(b))[0] });
   }
   return { names, need, byMake: out };
 }
@@ -5185,6 +5188,8 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       // One model once, whichever way it came first (DSE7320 on the line and DSE7320 MKII of the maker's datasheet).
       if (seen.has(`sheet:${CAT.keyOf(model)}`)) return;
       seen.add(`sheet:${CAT.keyOf(model)}`);
+      // Thiết bị không phải BĐK tổ máy (CTL_DEVICE: InteliDrive, InteliMains, DSE8003…) không là phương án khác (comap-bo-intelidrive).
+      if (deviceOfRow(facts, suppliers, model) || deviceOfRow(facts, suppliers, x.model)) return;
       // Kết luận manual của đúng tờ (soát #1695 (b)): phương án khác chấm cùng luật với bộ chính và bộ thấp nhất đủ.
       const bp = CM.bestPair(names, list, compatOf(x.model, list), modFacts, CMAN.manualPairOf(manIdx.get(CAT.keyOf(model))));
       // ten-bdk-dung-may: a supplier's sentence not for this machine (how.used) is no offer: "có dùng, chưa rõ cho máy này".
@@ -7130,6 +7135,15 @@ export function ctlDeviceOf(facts, suppliers, model) {
     if (hit) return hit[1];
   }
   return null;
+}
+// ctlDeviceOf nhớ theo (facts, model): lowestCtlRows gọi cho mọi bộ ở mỗi gói, kết quả chỉ phụ thuộc dữ liệu (không phụ thuộc HSMT).
+const DEVICE_MEMO = new WeakMap();
+function deviceOfRow(facts, suppliers, model) {
+  if (!facts || typeof facts !== "object") return ctlDeviceOf(facts, suppliers, model);
+  let m = DEVICE_MEMO.get(facts);
+  if (!m || m.sup !== suppliers) DEVICE_MEMO.set(facts, (m = { sup: suppliers, by: new Map() }));
+  if (!m.by.has(model)) m.by.set(model, ctlDeviceOf(facts, suppliers, model));
+  return m.by.get(model);
 }
 export function ctlMakeOk(make, model, need) {
   if (!need) return { ok: true };
