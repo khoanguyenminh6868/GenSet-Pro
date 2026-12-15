@@ -30,8 +30,9 @@ test("1103A-33TG1 (n1032): xi lanh 3, dầu 7.9 litres, điện áp 12 V, phun D
   // capacity, litres (US gal) | 8.3 (2.2)" → xi lanh 3 của Perkins vào bản chuẩn qua đường THƯỜNG (fact tờ, Gợi ý thấy), không còn mục
   // `ext` của dòng nguồn n1032; dầu: hai tờ ghi khác nhau (n1070 8.3, n1032 7.9), giữ cả hai, nhãn đúng nguồn (sua-1696-b1).
   assert.deepEqual(got("cylinders"), [[3, null, "3", 1070, undefined]]);
-  // so-hang-tiep D: "7.9 litres" đọc ra 7.9 L; "8.3 (2.2)" (dạng "A (B)") giữ chữ nguồn.
-  assert.deepEqual(got("oil_capacity"), [["8.3 (2.2)", null, "8.3 (2.2)", 1070, undefined], [7.9, "L", "7.9 litres", 1032, ["perkins"]]]);
+  // so-hang-tiep D: "7.9 litres" đọc ra 7.9 L; "8.3 (2.2)" dưới nhãn "litres (US gal)" đọc ra 8.3 L theo đơn vị nhãn (us-gal-tier4i,
+  // Khoa chốt 15/12/2026; raw giữ nguyên văn). Khác số 7.9 → vẫn hai mục.
+  assert.deepEqual(got("oil_capacity"), [[8.3, "L", "8.3 (2.2)", 1070, undefined], [7.9, "L", "7.9 litres", 1032, ["perkins"]]]);
   assert.deepEqual(got("electrical_vdc"), [[12, "VDC", "12 volt", 1032, ["perkins"]]]);
   assert.deepEqual(got("fuel_system"), [["Direct injection", null, "Direct injection", 1032, ["perkins"]]]);
   const L = lines("perkins", 1032);
