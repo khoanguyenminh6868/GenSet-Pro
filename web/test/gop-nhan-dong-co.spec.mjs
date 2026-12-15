@@ -1,7 +1,8 @@
 // gop-nhan-dong-co (Khoa 15/12/2026 đáp C2 soát #1696: "làm gộp nhãn luôn"): mục "Thông số động cơ" gộp CÙNG một số hãng ghi "kWm" và
 // "kW" net cùng mức thành một ô (GenbidToMay.mkPowerMerge), chữ từng tờ ở ghi chú. Hồ sơ THẬT perkins.json + bản chuẩn THẬT (như
-// so-hang-con-thieu.spec.mjs). Không ô nào bị cắt / mất chữ ở 360–1920 px (bộ nhớ giao-dien-khong-mat-chu): 2806C-E18TAG3 có ghi chú gộp
-// dài nhất của mọi động cơ (quét nghiem-thu/gop-nhan-dong-co.tsv).
+// so-hang-con-thieu.spec.mjs). Không ô nào bị cắt / mất chữ ở 360–1920 px (bộ nhớ giao-dien-khong-mat-chu): 2806C-E18TAG3 (8 ô số hãng,
+// gộp lẫn riêng) mọi bề rộng; 5008C-E30TAG5 có ghi chú gộp dài nhất của mọi động cơ (163 ký tự, quét nghiem-thu/gop-nhan-dong-co.tsv) ở
+// 360 px. Điều kiện trùng của một số hãng đã hợp thành một chuỗi (so-hang-tiep E, #1742) trước khi gộp ô.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -51,8 +52,16 @@ test.describe("gộp nhãn công suất (dữ liệu thật Perkins)", () => {
     await open(page, "2806C-E18TAG3", "2806CE18TAG3");
     const pow = dd(page, "Công suất động cơ");
     await expect(pow.locator(".mkval b")).toHaveText(["522 kWm", "540 kW", "565 kWm", "584 kW", "592 kWm", "618 kW", "652 kWm", "678 kW"]);
-    await expect(pow.locator(".mkval").nth(6)).toContainText("cùng số, tờ hãng ghi: 652 kWm (dự phòng (standby), 1800 rpm, công suất net, dự phòng (standby), 60 Hz); 652 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net, dự phòng (standby), 1800 rpm, công suất net)");
+    await expect(pow.locator(".mkval").nth(6)).toContainText("cùng số, tờ hãng ghi: 652 kWm (dự phòng (standby), 1800 rpm, 60 Hz, công suất net); 652 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)");
     await expect(pow.locator(".mkval").nth(1)).toContainText("điều kiện: liên tục (prime), 1500 rpm, công suất gross");
+    expect(await noCut(page)).toEqual([]);
+  });
+  test("5008C-E30TAG5: ghi chú gộp dài nhất (1053 kWm), 360 px không cắt chữ", async ({ page }) => {
+    test.setTimeout(180000);
+    await page.setViewportSize({ width: 360, height: 780 });
+    await open(page, "5008C-E30TAG5", "5008CE30TAG5");
+    const pow = dd(page, "Công suất động cơ");
+    await expect(pow.locator(".mkval", { hasText: "1053 kWm" })).toContainText("cùng số, tờ hãng ghi: 1053 kWm (dự phòng (standby), 1800 rpm, 60 Hz, công suất net); 1053 kW (dự phòng (standby), 1800 rpm, 60 Hz, công suất net)");
     expect(await noCut(page)).toEqual([]);
   });
   test("1103A-33TG1: 41 kWm + 41 kW net cùng mức → một ô; 360 px không cắt chữ", async ({ page }) => {
