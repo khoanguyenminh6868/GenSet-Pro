@@ -58,7 +58,7 @@ test("danh sách tab Hồ sơ mời thầu (lcnt_tbmt_hsmt): ghi phản hồi đ
     x.status = 200; x.responseText = text; x.dispatchEvent(new Event("loadend"));
     return p.w.__vnegpHsmt;
   };
-  assert.deepEqual(hsmt('{"success":false}'), { status: 200, files: false, said: '{"success":false}' });
+  assert.equal(JSON.stringify(hsmt('{"success":false}')), JSON.stringify({ status: 200, files: false, said: '{"success":false}' }));
   assert.equal(hsmt('{"bidoInvitationFiles":[{"fileId":"x","fileName":"Bản vẽ.pdf"}]}').files, true);
 });
 test("XHR và fetch khác đi nguyên như cũ; fetch tới Agent cũng được đổi", async () => {
