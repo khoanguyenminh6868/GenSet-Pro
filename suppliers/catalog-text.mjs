@@ -211,10 +211,55 @@ CATALOG_TEXT["deman-power"] = [
   dmFile("Yuchai Generator Set", true, ["50Hz (Tier 2)", "50Hz (Tier 3)", "60Hz (Tier 2)", "60Hz (Tier 3)"].map((h) => dm(`Yuchai ${h} Models`, /^60/.test(h) ? 60 : 50, DM_STD, `| Yuchai ${h} | Models`, 1, DM_H)), DM_END2),
 ];
 
+// tide-power (catalogue-5-ncc, 15/12/2026; test `catalogue-tide.test.mjs`): the "Diesel Genset Selector Sheets" 50 / 60 Hz print a
+// set over two (or more) lines whose FIRST line always begins with the same eight cells, "| 200 | 250 | 220 | 275 | NT855-GA |
+// 6L/TCW | DSE6120 | FB250-C | 430 | 53.4" (PRP kW, PRP kVA, ESP kW, ESP kVA, ENGINE, REG., CONTROL PANEL, MODEL of the open set,
+// then "A" / "B" with no unit, sometimes pushed to the next line). `lead`: a row is a line whose first eight cells have those
+// shapes (whatever follows them, which is not read: "A" / "B", emission, sizes, the canopy "FC…" / "HC…" sets of the next line
+// shift from row to row); the page (from one "50Hz" / "60Hz" line to the next) must have every `mark` line (the column titles,
+// word for word) above its rows: pages 1–2 print no title in the text, their rows are left out, listed. The row is written
+// model first (the reader takes a set's model from the first cell), the titles in the same order.
+SHAPES.tdReg = (c) => /^(\d{1,2}[LV]?|L\d)\/(NA|TC|TCA|TCW)$/.test(c);
+SHAPES.tdCtl = (c) => /^DSE\d{4}$/.test(c);
+const TD_LEAD = ["num", "num", "num", "num", "code", "tdReg", "tdCtl", "model"];
+const TD_MARK = ["| PRP | PRP", "| ESP | ESP", "| ENGINE | REG.", "| CONTROL | MODEL", "| kW | kVA"];
+const tdFile = (file, freq) => ({ file, model: /^(FB|PC)-?\d+[A-Z0-9]*(-[A-Z0-9]+)?$/, known: false,
+  lead: { freq, page: `${freq}Hz`, shape: TD_LEAD, keep: [7, 0, 1, 2, 3, 4, 5, 6], power: [0, 1, 2, 3], mark: TD_MARK,
+    header: "| MODEL | PRP kW | PRP kVA | ESP kW | ESP kVA | ENGINE | REG. | CONTROL PANEL" } });
+CATALOG_TEXT["tide-power"] = [tdFile("50Hz-Diesel-Genset-Selector-Sheets-v2603", 50), tdFile("60Hz-Diesel-Genset-Selector-Sheets-v2603", 60)];
+
 const cellsOf = (l) => String(l).trim().replace(/^\|/, "").split("|").map((c) => c.trim());
+
+// `lead` (tide-power): { tables, dropped, missing } as readCatalog.
+function readLead(spec, text, base) {
+  const p = spec.lead, lines = text.split(/\r?\n/).map((l) => l.trim());
+  const starts = lines.map((l, i) => (l === p.page ? i : -1)).filter((i) => i >= 0);
+  const tables = [], dropped = [];
+  // a line of four figures then a cell: the first line of a set (read or listed)
+  const cand = (l) => /^\| [\d.]+ \| [\d.]+ \| [\d.]+ \| [\d.]+ \| \S/.test(l);
+  starts.forEach((at, k) => {
+    const body = lines.slice(at, starts[k + 1] ?? lines.length), title = `${base} — trang ${k + 1} (${p.freq}Hz)`;
+    const first = body.findIndex(cand);
+    if (first < 0) return;
+    const lacks = p.mark.filter((m) => !body.slice(0, first).includes(m));
+    const rows = [];
+    for (const l of body.filter(cand)) {
+      const c = cellsOf(l), lead = c.slice(0, p.shape.length);
+      const bad = c.length < p.shape.length ? [-1] : lead.map((x, i) => (SHAPES[p.shape[i]](x, spec) ? -1 : i)).filter((i) => i >= 0);
+      const figs = p.power.map((j) => figOf(lead[j])).filter((v) => v != null);
+      const why = lacks.length ? `trang không có tiêu đề cột (${lacks.join(" / ")})` : bad.length ? `ô không đúng dạng cột: ${bad.map((i) => (i < 0 ? `${c.length} ô` : `${i + 1} "${lead[i]}"`)).join(", ")}` : !fits(lead[7], figs) ? `số trong model ${lead[7]} không khớp công suất ${figs.join(" / ")}` : null;
+      if (why) { dropped.push({ section: title, line: l, why }); continue; }
+      const row = `| ${p.keep.map((j) => lead[j]).join(" | ")}`;
+      if (rows.includes(row)) dropped.push({ section: title, line: l, why: "dòng lặp" }); else rows.push(row);
+    }
+    if (rows.length) tables.push({ title, header: [p.header], rows, freq: p.freq, file: spec.file });
+  });
+  return { tables, dropped, missing: starts.length ? [] : [`không thấy dòng trang "${p.page}"`] };
+}
 
 // Read one catalog file: { tables: [{ title, header, rows }], dropped: [{ section, line, why }] }.
 export function readCatalog(spec, text, base) {
+  if (spec.lead) return readLead(spec, text, base);
   const lines = text.split(/\r?\n/);
   const starts = spec.sections.map((s) => {
     let k = 0;
