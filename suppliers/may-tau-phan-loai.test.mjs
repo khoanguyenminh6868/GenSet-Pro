@@ -76,9 +76,10 @@ test("mọi mục marine[] của cn/: n có bảng hoặc nguồn, câu trích c
       for (const l of m.lines || []) assert.ok(S.specTables.some((t) => t.n === m.n && t.rows.includes(l)), `${S.id} n${m.n}: ${l}`);
     }
   }
-  // Soát #1779: + wartsila n101, tongchai-nantong n2001 / n2002, jichai n101 / n102, hnd-henan n101 (10 dòng), zichai n106; − rise-power n128
-  // (đầu phát dùng chung, không bản tàu).
-  assert.equal(k, 190);
+  // Soát #1779: + wartsila n101, tongchai-nantong n2001 / n2002, hnd-henan n101 (10 dòng), zichai n106; − rise-power n128 (đầu phát
+  // dùng chung, không bản tàu). jichai n101 / n102 (trang lẫn "marine engine" và phát điện): máy phát điện (điều phối soat-1779-1780 C1).
+  assert.equal(k, 188);
+  assert.ok(!load("jichai").marine);
   assert.ok(!load("rise-power").marine.some((m) => m.n === 128));
 });
 
@@ -87,7 +88,7 @@ test("toàn bộ danh mục: số bản ghi tàu; không động cơ nào bị �
   const all = fs.readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")));
   const b = C.build(all);
   const n = (list) => list.reduce((a, e) => a + e.uses.filter((u) => u.use === "marine").length, 0);
-  assert.equal(n(b.engines), 1432);
+  assert.equal(n(b.engines), 1388);
   assert.equal(n(b.alternators), 240);
   assert.equal(n(b.gensets), 0);
   // elitech n174: 3 dòng EPM…-M (Marine) chưa cho bản ghi nào (không mã động cơ); dòng khác của trang không là tàu.
