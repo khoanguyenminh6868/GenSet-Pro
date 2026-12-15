@@ -14,7 +14,7 @@
 - Cấu hình còn **62 → 43** (19 bị bỏ thêm). Lượt còn 0 cấu hình: **3 → 5** — mới về 0: **IB2600601829**, **IB2600626251** (8 → 0).
 - Soát độc lập (script riêng, `modelFacts` toàn danh mục): cả 39 check mới không đạt đều **0 fact đúng khoá**; 12 ca có **mã gần
   giống** có số (4DX21-45D-YFD10W ↔ 4DX2145D 17:1, 4TNV98 ↔ 4TNV98-GGE 18,5:1, 12V2000G63 ↔ 12V2000G65…) — không gộp (luật chung).
-- Top 30 (`do-gop.mjs`, bidhist 15/12/2026): mẫu 1/8 = 128 gói / 143 lượt trước ↔ sau **giống từng byte**; bản đủ: xem cuối báo cáo.
+- Top 30 (`do-gop.mjs`, bidhist 15/12/2026): **990 gói / 1.129 lượt, main `f587c6e9` ↔ `895851ed` giống từng byte** (0 lượt lỗi).
 - Test: `luat-dong-co-1512.test.mjs` 12 ca; 35 tệp test gọi `check` qua (cập nhật có chủ ý `confirm.test.mjs` + 3 bản hồi quy).
 
 **Câu cần Khoa quyết** (chi tiết `cau-hoi/luat-dong-co-1512.md`):
@@ -68,4 +68,5 @@ rồi `rankConfigs` cho từng lượt (gói hai cỡ: từng `sizes[i]` với `
 `stdOther` chỉ khi kết quả lưu có. Top 30: `NODE_USE_ENV_PROXY=1 node suppliers/do-gop.mjs` cùng bidhist (`--bidhist`), cùng `cn`.
 
 ### Top 30 bản đủ
-Đang chạy (990 gói); cập nhật dòng này khi xong.
+990 gói / 1.129 lượt (bidhist tải 10:34 UTC 15/12/2026, cùng `cn` của main), main `f587c6e9` ↔ nhánh `895851ed`: tệp kết quả
+giống từng byte, 0 lượt lỗi (mẫu 1/8 trước đó: 128 gói / 143 lượt, cũng giống từng byte). CI #1774 `suppliers` / `server` xanh trên `895851ed`.
