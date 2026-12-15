@@ -1,0 +1,8 @@
+id	pr	muc	noi_dung	bang_chung
+N1	#1779	CHẶN	checkNewConfigs gọi hintsOf thiếu bidName (config-bot.mjs:10877): 7/17 gói tàu chỉ nhận qua tên gói mất dòng tàu ở bước kiểm cấu hình mới; thử KTA19DM cap 375: có tên gói 4 ứng viên, không có 0	chk-checknew2.mjs
+N2	#1779	sót dữ liệu	trang tàu chưa gắn: wartsila n101 (12 bản ghi), tongchai-nantong n2001/n2002 (2 bản ghi, 船检); chưa rõ: jichai n101/n102 (44), hnd-henan n101 (12)	trang-chua-gan-tau.txt
+N3	#1779	sót HSMT	IB2300139360, IB2300165519 "sử dụng trên tàu ngoài biển" không nhận là tàu	goi-hsmt-nhan-tau.tsv
+N4	#1779	nhẹ	rise-power n128 đầu phát Leroy-Somer dùng chung bị gắn marine (0 bản ghi)	marine[] rise-power
+N5	#1779	nhẹ	HY 200GF: n117 không hãng, n119 Weichai (cùng dòng)	cmp12 / recs
+N6	#1779 #1780	nhỏ	PR body thiếu dòng "🤖 Generated with Claude Code" theo PHIEN-CON.md	PR body
+T1	#1779	thông tin	IB2200044785 chỉ nhận tàu bằng hsmttext (bidhist không): đúng là tàu; do-gop (bidhist) coi là bờ	marine-hsmt
