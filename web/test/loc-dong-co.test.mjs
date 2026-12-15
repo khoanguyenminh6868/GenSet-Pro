@@ -224,3 +224,19 @@ test("khí thải tờ hãng: {thang, mức} → mã ô lọc bằng bảng tư�
   // makerKeys không có emission → không đổi.
   assert.equal(L.withMakers({}, [], new Set(["h"]), { ...more, keys: new Set() }).emis, undefined);
 });
+
+test("làm mát / nạp khí / khởi động / điều tốc theo tờ hãng khi không NCC nào ghi nhóm (C3, chữ tờ thật của Lister Petter / Perkins)", () => {
+  const sheet = { cooling: [{ value: "Liquid", ids: ["lister-petter"] }], starting: [{ value: "Hand (electric)", ids: ["lister-petter"] }],
+    aspiration: [{ value: "Turbo & Air to Air Intercooler", ids: ["lister-petter"] }], governor: [{ value: "Electronic Governor", ids: ["lister-petter"] }] };
+  const mk = new Set(["lister-petter"]), more = { keys: new Set(["cooling", "start", "asp", "gov"]), sheet };
+  const k = L.withMakers({ cyl: [6] }, [], mk, more);
+  assert.deepEqual([k.cool, k.start, k.asp, k.gov, k.cyl], [["water"], ["e"], ["turbo_aftercooled"], ["elec"], [6]]);
+  // Cùng mã với đường NCC đọc chữ đó.
+  assert.deepEqual(k.cool, L.coolOf("Liquid"));
+  // makerKeys không có khoá / mục không phải của NCC hãng → không đổi.
+  assert.equal(L.withMakers({}, [], mk, { ...more, keys: new Set(["gov"]) }).cool, undefined);
+  assert.equal(L.withMakers({}, [], new Set(["x"]), more).cool, undefined);
+  // Có nhóm NCC (giá trị của NCC khác, không phải hãng): như cũ — lấy chữ của tờ cho nhóm đó.
+  const g = { key: "cooling", values: [{ value: "Air cooled", label: "Cooling", suppliers: ["a"] }] };
+  assert.deepEqual(L.withMakers({ cool: ["air"] }, [g], mk, more).cool, ["water"]);
+});
