@@ -10,7 +10,7 @@ Trang gọi Agent ở `localhost:1234`; `page/bridge.js` đổi lệnh đó sang
 
 ## Build
 Workflow `mobile` (chạy trên PR đụng `mobile/`, hoặc bấm Run workflow) ra `GenBid-VNeGP.apk` và `GenBid-VNeGP-unsigned.ipa`.
-- Android: cài thẳng tệp .apk. Ký bằng khoá debug có sẵn của mẫu React Native (khoá công khai): chỉ để tự cài, không lên Play Store.
+- Android: cài thẳng tệp .apk (chỉ arm64, khoảng 20 MB; máy ảo trong CI dùng bản có thêm x86_64). Ký bằng khoá debug có sẵn của mẫu React Native (khoá công khai): chỉ để tự cài, không lên Play Store.
 - iOS: Apple bắt ký trước khi cài. Ký bằng Apple ID thường (Sideloadly / AltStore, phải làm lại mỗi 7 ngày) hoặc tài khoản Apple Developer trả phí (TestFlight).
 
 ## iPhone không cần ký: bản Safari

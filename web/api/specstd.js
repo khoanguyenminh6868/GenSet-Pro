@@ -42,7 +42,8 @@ export function queryOf(q) {
 const slim = (it, keep = KEEP) => (it && typeof it === "object" && !Array.isArray(it) ? Object.fromEntries(keep.filter((k) => it[k] !== undefined).map((k) => [k, it[k]])) : it);
 // `maker` (cờ tờ của hãng, Q2 bước 5) đi cùng `ids` (man-dong-co-chinh-hang, Khoa 14/12/2026): màn Thông số động cơ tách số
 // của hãng (id NCC hãng ∩ `ids` của mục có cờ) khỏi số nhà cung cấp.
-const KEEP_SUP = [...KEEP, "ids", "maker"];
+// `ext` (so-hang-con-thieu): id NCC hãng chỉ góp số tờ hãng mà Gợi ý cấu hình không đọc; bot (std-engine.mjs noExt) bỏ chúng.
+const KEEP_SUP = [...KEEP, "ids", "maker", "ext"];
 // `vote=1` (K2 bước 5, Khoa 01/12/2026): cờ của lá phiếu Gợi ý cấu hình — `copy` (nhóm NCC chép chung bảng mẫu), `geoBad` /
 // `geoOk` (dòng tự mâu thuẫn / tự khớp hình học). Chỉ bot (Gợi ý, sau cờ GENBID_STD_ENGINE) xin; trang không dùng.
 const VOTE_KEYS = ["copy", "geoBad", "geoOk"];

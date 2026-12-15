@@ -14,7 +14,7 @@ const s = JSON.parse(fs.readFileSync(path.join(ROOT, "cn", "jet-power.json"), "u
 const recs = C.fromSupplier(s);
 
 test("mỗi mục HEADER_VOLTS: ô có trong dòng tiêu đề đầu của bảng đã lưu và trong tệp nguồn", () => {
-  assert.equal(C.HEADER_VOLTS.length, 22);
+  assert.equal(C.HEADER_VOLTS.length, 25);
   for (const [id, n, cell] of C.HEADER_VOLTS) {
     const ts = s.specTables.filter((t) => t.n === n && C.cellsOf(t.header?.[0] || "").includes(cell));
     assert.ok(ts.length >= 1, `${id} n${n}`);
@@ -34,10 +34,19 @@ test("mọi bản ghi của bảng trong danh sách có điện áp = số V c�
     assert.deepEqual(vs.map((sp) => [sp.titleCell, sp.label, sp.value]), [[x[2], `${v}V`, `${v}V`]], `n${t.n} ${o.model}`);
     k++;
   }
-  assert.equal(k, 930);
+  assert.equal(k, 1020);
 });
 
-test("không gán: n105 (tiêu đề 60 Hz, tên trang 50Hz → tần số trống), n119 (hai tần số), n111 (dòng tiêu đề không được lưu), n112 / n115 / n123 (416 V ngoài STD_VOLT, chờ Khoa)", () => {
-  for (const n of [105, 111, 119, 112, 115, 123]) assert.ok(!recs.some((o) => o.n === n && o.specs.some((sp) => sp.key === "voltage")), `n${n}`);
+test("không gán: n105 (tiêu đề 60 Hz, tên trang 50Hz → tần số trống), n119 (hai tần số), n111 (dòng tiêu đề không được lưu)", () => {
+  for (const n of [105, 111, 119]) assert.ok(!recs.some((o) => o.n === n && o.specs.some((sp) => sp.key === "voltage")), `n${n}`);
   assert.ok(recs.filter((o) => o.n === 105).every((o) => o.freq == null));
+});
+
+test("416 V (sua-ncc-1512 mục 7, Khoa duyệt 15/12/2026): n112 / n115 / n123 nhận 416V, 90 bản ghi, không bản ghi nào bị cờ absurd vì điện áp", async () => {
+  const L = await import("./row-flags-lib.mjs");
+  const r = recs.filter((o) => [112, 115, 123].includes(o.n));
+  assert.equal(r.length, 90);
+  assert.ok(r.every((o) => o.freq === 60 && o.specs.some((sp) => sp.key === "voltage" && sp.value === "416V")));
+  for (const o of r) for (const sp of o.specs.filter((x) => x.key === "voltage")) assert.equal(L.absurdOf(sp, o), true, `${o.n} ${o.model}`);
+  assert.equal(L.absurdOf({ key: "voltage", label: "417V", value: "417V" }, r[0]), false); // số kề bên vẫn vô lý
 });
