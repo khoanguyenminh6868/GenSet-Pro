@@ -4862,6 +4862,10 @@ function catUseChip(e) {
   return m >= e.uses.length ? h` <span class="chip mut" title="Mọi dòng nguồn của động cơ này là bản tàu (theo chữ trang nguồn)">Tàu</span>`
     : h` <span class="chip mut" title="${m} / ${e.uses.length} dòng nguồn là bản tàu (theo chữ trang nguồn), còn lại là máy phát điện">Tàu + máy phát điện</span>`;
 }
+// Ô Loại: lựa chọn đang chọn mang chữ ngắn (data-short), các lựa chọn khác chữ đủ kèm số (data-full); gọi trước fitSel.
+function catUseLabels(sel) {
+  for (const o of sel.options) o.textContent = o.selected ? o.dataset.short : o.dataset.full;
+}
 // Chi tiết: "Động cơ · tàu" / "Động cơ · máy phát điện" / lẫn thì số dòng mỗi loại (dòng nguồn có nhãn "Tàu" ở bảng bên dưới).
 function catUseDetail(e) {
   if (e.kind !== "engine") return "";
@@ -4923,7 +4927,10 @@ function renderCatalog() {
   const selMade = h`<select id="catMade" aria-label="Nơi sản xuất" title="Nơi sản xuất (SX): Trung Quốc khi hãng Trung Quốc hoặc dòng nguồn ghi nhà máy ở Trung Quốc của hãng ngoại (DCEC, CCEC, Stamford Vô Tích...)">${raw(opt("", "Nơi sản xuất", f.made) + madeOpts.map(([c, n]) => opt(c, c === "?" ? `SX: không ghi (${n})` : `SX: ${catCountry(c)} (${n})`, f.made)).join(""))}</select>`;
   // Loại (may-tau-phan-loai C6, Khoa 15/12/2026): như ô "Loại" của tab Tổ máy; số = số động cơ, đếm trên mọi động cơ (không theo ô khác).
   const useN = catView.kind === "engine" ? catUseFacets(all) : null;
-  const selUse = useN ? h`<select id="catUse" aria-label="Loại" title="Loại theo chữ nguồn: động cơ của máy phát điện (trên bờ) hay động cơ tàu; động cơ có dòng của cả hai loại hiện ở cả hai">${raw(opt("", "Loại", f.use) + useN.map(([k, n]) => opt(k, `${window.GenbidToMay.USE_VI[k]} (${n})`, f.use)).join(""))}</select>` : "";
+  // Lựa chọn ĐANG CHỌN hiện chữ ngắn không kèm số ("Máy phát điện", "Tàu"; catUseLabels), danh sách thả xuống giữ "(N)": "Máy phát điện (6763)"
+  // rộng 195 px làm khối lọc máy tính thành 4 dòng (dòng 3 còn ~168 px; soát #1792); số model đang hiện ở dòng đếm.
+  const useOpt = (k, l) => h`<option value="${k}" data-full="${l}" data-short="${k ? window.GenbidToMay.USE_VI[k] : l}" ${k === String(f.use) ? "selected" : ""}>${l}</option>`;
+  const selUse = useN ? h`<select id="catUse" aria-label="Loại" title="Loại theo chữ nguồn: động cơ của máy phát điện (trên bờ) hay động cơ tàu; động cơ có dòng của cả hai loại hiện ở cả hai">${raw(useOpt("", "Loại") + useN.map(([k, n]) => useOpt(k, `${window.GenbidToMay.USE_VI[k]} (${n})`)).join(""))}</select>` : "";
   const selFreq = h`<select id="catFreq" aria-label="Tần số">${raw(opt("", "Tần số", f.freq) + opt("50", "50 Hz", f.freq) + opt("60", "60 Hz", f.freq))}</select>`;
   const selSpec = h`<select id="catSpec" aria-label="Thông số">${raw(specOptsHtml)}</select>`;
   const selUnit = h`<select id="catUnit" aria-label="Đơn vị công suất">${raw(["kVA", "kW"].map((u) => opt(u, u, f.unit)).join(""))}</select>`;
@@ -4965,7 +4972,7 @@ function renderCatalog() {
   $("#catFreq").onchange = (e) => set("freq", e.target.value);
   $("#catBrand").onchange = (e) => set("brand", e.target.value);
   $("#catMade").onchange = (e) => set("made", e.target.value);
-  if ($("#catUse")) $("#catUse").onchange = (e) => set("use", e.target.value);
+  if ($("#catUse")) { catUseLabels($("#catUse")); fitSel($("#catUse")); $("#catUse").onchange = (e) => { catUseLabels(e.target); fitSel(e.target); set("use", e.target.value); }; }
   $("#catPower").oninput = (e) => set("power", e.target.value);
   $("#catUnit").onchange = (e) => set("unit", e.target.value);
   $("#catSort").onchange = (e) => set("sort", e.target.value);

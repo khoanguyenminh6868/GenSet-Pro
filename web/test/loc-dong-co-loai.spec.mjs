@@ -61,6 +61,8 @@ test("ô Loại: số đúng (đếm độc lập), lọc đúng số động c�
   await expect(page.locator("#catUse")).toHaveValue(""); // mặc định tất cả
   expect(await countShown(page)).toBe(c.all);
   await page.selectOption("#catUse", "marine");
+  // Lựa chọn đang chọn: chữ ngắn không số (khối lọc giữ 3 dòng); các lựa chọn khác giữ số.
+  await expect(page.locator("#catUse option")).toHaveText(["Loại", `Máy phát điện (${c.generator})`, "Tàu"]);
   await expect(page.locator("#catUse")).toHaveClass(/\bon\b/);
   await expect(page.locator("#catClear")).toBeVisible();
   expect(await countShown(page)).toBe(c.marine);
@@ -70,6 +72,7 @@ test("ô Loại: số đúng (đếm độc lập), lọc đúng số động c�
   expect(tags.every((t) => t === "Tàu" || t === "Tàu + máy phát điện")).toBe(true);
   await page.selectOption("#catUse", "generator");
   expect(await countShown(page)).toBe(c.generator);
+  await expect(page.locator("#catUse option")).toHaveText(["Loại", "Máy phát điện", `Tàu (${c.marine})`]);
   await page.click("#catClear");
   await expect(page.locator("#catUse")).toHaveValue("");
   expect(await countShown(page)).toBe(c.all);
@@ -90,16 +93,39 @@ for (const w of [1280, 1440, 1920]) for (const theme of ["dark", "light"]) {
     await openReal(page, w, theme);
     expect(await lineCount(page)).toBe(3);
     expect(await clipReport(page, "#catFilt")).toEqual([]);
-    await page.selectOption("#catUse", "marine");
-    await expect(page.locator("#catClear")).toBeVisible();
-    expect(await lineCount(page)).toBe(3);
-    expect(await clipReport(page, "#catFilt")).toEqual([]);
+    // MỌI lựa chọn của ô Loại (soát #1792: "Máy phát điện (6763)" từng đẩy "Khởi động" xuống dòng 4), rồi chọn lại "Loại" (tất cả).
+    for (const v of ["generator", "marine", ""]) {
+      await page.selectOption("#catUse", v);
+      await expect(page.locator("#catClear")).toBeVisible({ visible: !!v });
+      expect(await lineCount(page), `Loại = "${v}"`).toBe(3);
+      expect(await clipReport(page, "#catFilt")).toEqual([]);
+    }
     // Ô Loại ở đầu dòng 3 (dòng 1 / 2 hết chỗ), cùng hàng và bên trái ô Tỉ số nén.
     const [c, u] = await Promise.all(["#catComprBox", "#catUse"].map((s) => page.locator(s).boundingBox()));
     expect(Math.abs(c.y - u.y)).toBeLessThan(10);
     expect(u.x).toBeLessThan(c.x);
   });
 }
+
+// Phông DejaVu Sans (CI Ubuntu, rộng hơn Inter của máy cloud): ép phông cả trang rồi đo lại mọi lựa chọn, 1280 px (bề rộng hẹp nhất của khung).
+test("3 dòng 1280 px phông DejaVu Sans: mọi lựa chọn ô Loại @dc-that", async ({ page }) => {
+  test.setTimeout(240000);
+  // Phông đặt TRƯỚC khi trang vẽ, để fitSel / fitQ của trang đo bằng DejaVu (hàm của trang không ra ngoài phạm vi toàn cục).
+  await page.addInitScript(() => document.addEventListener("DOMContentLoaded", () => {
+    const s = document.createElement("style");
+    s.textContent = '*{font-family:"DejaVu Sans"!important}';
+    document.head.appendChild(s);
+  }));
+  await openReal(page, 1280, "dark");
+  const fam = await page.locator("#catUse").evaluate((el) => getComputedStyle(el).fontFamily);
+  expect(fam).toContain("DejaVu");
+  test.skip(!(await page.evaluate(() => document.fonts.check('14px "DejaVu Sans"'))), "máy không có phông DejaVu Sans");
+  for (const v of ["", "generator", "marine", ""]) {
+    await page.selectOption("#catUse", v);
+    expect(await lineCount(page), `Loại = "${v}"`).toBe(3);
+    expect(await clipReport(page, "#catFilt")).toEqual([]);
+  }
+});
 
 for (const w of [360, 390]) {
   test(`điện thoại ${w} px: ô Loại không mất chữ, mặc định và đang lọc @dc-that`, async ({ page }) => {
