@@ -1,7 +1,7 @@
-comap-khe-cam — #1760 ĐÃ MERGE (65f1edbc); PR C4 #1777 NHÁP, chờ CI (15/12/2026)
+comap-khe-cam — #1760 ĐÃ MERGE (65f1edbc); PR C4 #1777 NHÁP, CI XANH, SHA chốt 87ffdd7ac40cbe322612304e742258709f2a5521, ngừng đẩy (15/12/2026)
 - #1777 nhánh feat/comap-bo-intelidrive trên main f432dad2a, head 87ffdd7ac40cbe322612304e742258709f2a5521: bộ thấp nhất đủ + Phương án khác bỏ thiết bị không phải BĐK tổ máy (CTL_DEVICE, mọi hãng); test chuỗi Latinh vô nghĩa (dòng 33).
 - Đo main ↔ nhánh 828 chữ: bộ chọn đổi 2 gói (IB2400503492 HSMT + lô: InteliDrive 5/5 → InteliNano AMF5 4/5 + CM2-4G-GPS), hãng khác 0, 54.760 dòng giữ. Phương án khác có thiết bị: main 432 lượt gói × hãng → 0.
 - Hoà hẳn (Khoa giữ hoà): 2.669 dòng bộ chọn hoà; AMF25 ↔ MRS16 160 dòng, AMF25 thắng cả 160 chỉ vì thứ tự chữ cái (HSMT không đòi AMF). Cặp khác: APM303 ↔ APM403 488, AMF25 ↔ AMF20 332, DKG-307 ↔ 309 303, easYgen-1400 / 1600 / 1700 / 1800 ~214–226, DSE7310 ↔ 7320 MKII 213.
 - Bộ hoà ở "Phương án khác" (mô phỏng luật ctlAlternatives, coi mọi bộ "theo tài liệu hãng"): 5.902 cặp hoà, 3.807 hiện, 2.095 không hiện — lý do DUY NHẤT: bị cắt ở 2 (nhiều bộ cùng bậc đạt bằng nhau). AMF25 ↔ MRS16 160/160, AMF25 ↔ AMF20 332/332 hiện; AMF25 ↔ AMF9 0/123, easYgen-1400 ↔ 1800 0/214, easYgen-3100 ↔ 3500 0/201 không hiện. Không sửa mã.
-- Test rộng nhánh: 178 pass, 1 fail = thu-tu-bdk-ghep "IB2600603983: bản ghép 6M31G825/5…" ĐỎ SẴN trên main f432dad2a (không do PR này) → việc riêng.
+- Test rộng nhánh: 178 pass, 1 fail = thu-tu-bdk-ghep "IB2600603983: bản ghép 6M31G825/5…" ĐỎ SẴN trên main f432dad2a khi chạy trên máy (không do PR này; check CI "suppliers" của #1777 vẫn xanh) → việc riêng, xem vì sao máy ≠ CI.
 - Bảng: nghiem-thu/comap-bo-intelidrive-bo-chon.tsv, -hoa.tsv, -phuong-an-khac.tsv. Worktree tạm wt-comap-c4-main đã xoá.
