@@ -1,0 +1,262 @@
+loai	ncc	n	vai	model	to_may	chi_tiet
+BO(C1)	weichai-heavy-machinery	120	engine	WPGC2000B3	6WH25LD1350-7.5	cot lech: ma to may / dong co dao vai
+BO(C1)	weichai-heavy-machinery	120	alternator	6WH25LD1800-1	6WH25LD1350-7.5	cot lech: ma to may / dong co dao vai
+BO(C1)	weichai-heavy-machinery	120	engine	WPG1200B36		cot lech: ma to may / dong co dao vai
+BO(C1)	weichai-heavy-machinery	120	alternator	6WH25LD1350-7.2		cot lech: ma to may / dong co dao vai
+BO(C1)	weichai-heavy-machinery	120	engine	WPGC1500B36		cot lech: ma to may / dong co dao vai
+BO(C1)	weichai-heavy-machinery	120	alternator	6WH25LD1620-9		cot lech: ma to may / dong co dao vai
+BO(C1)	weichai-heavy-machinery	121	engine	WPGC2750B3	8WH25LD2000-7.5	cot lech: ma to may / dong co dao vai
+BO(C1)	weichai-heavy-machinery	121	alternator	8WH25LD2450-1	8WH25LD2000-7.5	cot lech: ma to may / dong co dao vai
+BO(C1)	weichai-heavy-machinery	121	engine	WPGC1600B36		cot lech: ma to may / dong co dao vai
+BO(C1)	weichai-heavy-machinery	121	alternator	8WH25LD1800-7.2		cot lech: ma to may / dong co dao vai
+BO(C1)	weichai-heavy-machinery	121	engine	WPGC2000B36		cot lech: ma to may / dong co dao vai
+BO(C1)	weichai-heavy-machinery	121	alternator	8WH25LD2200-9		cot lech: ma to may / dong co dao vai
+THEM	supermaly	109	engine	DP180LB	SN700GFS	Doosan/tên trang
+THEM	supermaly	109	alternator	HC534FS	SN700GFS	
+THEM	supermaly	116	engine	1206A-E70TTAG3	SP275GFK	Perkins/tên trang
+THEM	supermaly	116	alternator	UC274K	SP275GFK	
+THEM	supermaly	117	engine	DP180LB	SN700GFS	Doosan/tên trang
+THEM	supermaly	117	alternator	HC534FS	SN700GFS	
+THEM	supermaly	117	engine	DP158LD	SN550GFS	
+THEM	supermaly	117	alternator	HC534D	SN550GFS	
+THEM	supermaly	131	engine	1206A-E70TTAG2	SP250GFS	Perkins/tên trang
+THEM	supermaly	131	alternator	UC274C	SP250GFS	
+THEM	supermaly	171	engine	4008TAG1A	SP1000GFK	Perkins/tên trang
+THEM	supermaly	171	alternator	HC634D	SP1000GFK	
+THEM	supermaly	176	engine	1106A-70TAG2	SP165GFK	Perkins/tên trang
+THEM	supermaly	176	alternator	UC274FS	SP165GFK	
+THEM	supermaly	178	engine	1206A-E70TTAG3	SP275GFS	Perkins/tên trang
+THEM	supermaly	178	alternator	UC274K	SP275GFS	
+THEM	supermaly	181	engine	1104A-44TG1	SP70GFS	Perkins/tên trang
+THEM	supermaly	181	alternator	UC224E	SP70GFS	
+THEM	supermaly	182	engine	1103A-33TG1	SP42GFS	Perkins/tên trang
+THEM	supermaly	182	alternator	BC184H	SP42GFS	
+THEM	supermaly	183	engine	4008TAG1A	SP1000GFK	Perkins/tên trang
+THEM	supermaly	183	alternator	HC634D	SP1000GFK	
+THEM	supermaly	184	engine	1104C-44TAG2	SP110GFS	Perkins/tên trang
+THEM	supermaly	184	alternator	UC274C	SP110GFS	
+THEM	supermaly	185	engine	2506C-E15TAG1	SP500GFS	Perkins/tên trang
+THEM	supermaly	185	alternator	HC534C	SP500GFS	
+THEM	supermaly	186	engine	4006-23TAG2A	SP825GFS	Perkins/tên trang
+THEM	supermaly	186	alternator	HC634B	SP825GFS	
+THEM	supermaly	188	engine	1106A-70TAG2	SP165GFS	Perkins/tên trang
+THEM	supermaly	188	alternator	UC274FS	SP165GFS	
+THEM	supermaly	189	engine	2806C-E18TAG1A	SP625GFS	Perkins/tên trang
+THEM	supermaly	189	alternator	HC534ES	SP625GFS	
+THEM	supermaly	200	engine	KTAA19-G6A	SC700GFK	Cummins/tên trang
+THEM	supermaly	200	alternator	HC534FS	SC700GFK	
+THEM	supermaly	200	engine	4BTA3.9-G11	SC85GFK	
+THEM	supermaly	200	alternator	UC224F	SC85GFK	
+THEM	supermaly	200	engine	KTA38-G2A	SC1000GFK	
+THEM	supermaly	200	alternator	HC634D	SC1000GFK	
+THEM	supermaly	201	engine	WP10D238E200	SW275GFK	Weichai/tên trang
+THEM	supermaly	201	alternator	UC274K	SW275GFK	
+THEM	supermaly	201	engine	WP13D385E200	SW450GFK	
+THEM	supermaly	201	alternator	HC434F	SW450GFK	
+THEM	supermaly	201	engine	WP13D490E310	SW550GFS	
+THEM	supermaly	201	alternator	HC534D	SW550GFS	
+THEM	supermaly	201	engine	12M26D792E200	SW880GFK	
+THEM	supermaly	201	alternator	HC634C	SW880GFK	
+THEM	supermaly	201	engine	6M33D572E200	SW625GFS	
+THEM	supermaly	201	alternator	HC534ES	SW625GFS	
+THEM	supermaly	201	engine	WP2.3D25E200	SW28GFK	
+THEM	supermaly	201	alternator	BC184FS	SW28GFK	
+THEM	supermaly	202	engine	SC13G420D2	SS350GFS	Weichai/tên trang
+THEM	supermaly	202	alternator	HC434DH	SS350GFS	
+THEM	supermaly	202	engine	WP13D385E200	SW450GFK	
+THEM	supermaly	202	alternator	HC434F	SW450GFK	
+THEM	supermaly	202	engine	WP13D490E310	SW550GFS	
+THEM	supermaly	202	alternator	HC534D	SW550GFS	
+THEM	supermaly	202	engine	12M26D792E200	SW880GFK	
+THEM	supermaly	202	alternator	HC634C	SW880GFK	
+THEM	supermaly	202	engine	6M33D572E200	SW625GFS	
+THEM	supermaly	202	alternator	HC534ES	SW625GFS	
+THEM	supermaly	202	engine	WP2.3D25E200	SW28GFK	
+THEM	supermaly	202	alternator	BC184FS	SW28GFK	
+THEM	supermaly	203	engine	DP126LB	SN400GFK	SDEC/tên trang
+THEM	supermaly	203	alternator	HC434FS	SN400GFK	
+THEM	supermaly	203	engine	WP13D385E200	SW450GFK	
+THEM	supermaly	203	alternator	HC434F	SW450GFK	
+THEM	supermaly	203	engine	WP13D490E310	SW550GFS	
+THEM	supermaly	203	alternator	HC534D	SW550GFS	
+THEM	supermaly	203	engine	12M26D792E200	SW880GFK	
+THEM	supermaly	203	alternator	HC634C	SW880GFK	
+THEM	supermaly	203	engine	6M33D572E200	SW625GFS	
+THEM	supermaly	203	alternator	HC534ES	SW625GFS	
+THEM	supermaly	203	engine	WP2.3D25E200	SW28GFK	
+THEM	supermaly	203	alternator	BC184FS	SW28GFK	
+THEM	supermaly	204	engine	YC6MJ600-D30	SY500GFS	Yuchai/tên trang
+THEM	supermaly	204	alternator	HC534C	SY500GFS	
+THEM	supermaly	204	engine	YC6TD840-D31	SY700GFK	
+THEM	supermaly	204	alternator	HC534FS	SY700GFK	
+THEM	supermaly	204	engine	YC6A275-D30	SY220GFS	
+THEM	supermaly	204	alternator	UC274H	SY220GFS	
+THEM	supermaly	205	engine	WP13D405E200	SW500GFS	Weichai/tên trang
+THEM	supermaly	205	alternator	HC534C	SW500GFS	
+THEM	supermaly	205	engine	WP13D385E200	SW450GFK	
+THEM	supermaly	205	alternator	HC434F	SW450GFK	
+THEM	supermaly	205	engine	WP13D490E310	SW550GFS	
+THEM	supermaly	205	alternator	HC534D	SW550GFS	
+THEM	supermaly	205	engine	12M26D792E200	SW880GFK	
+THEM	supermaly	205	alternator	HC634C	SW880GFK	
+THEM	supermaly	205	engine	6M33D572E200	SW625GFS	
+THEM	supermaly	205	alternator	HC534ES	SW625GFS	
+THEM	supermaly	205	engine	WP2.3D25E200	SW28GFK	
+THEM	supermaly	205	alternator	BC184FS	SW28GFK	
+THEM	weichai-heavy-machinery	334	engine	6WH25LD1350-7.5	WPGC1500B3	Weichai/tên trang
+THEM	weichai-heavy-machinery	334	engine	6WH25LD1800-1	WPGC2000B3	Weichai/tên trang
+THEM	weichai-heavy-machinery	334	engine	6WH25LD1350-7.2	WPG1200B36	Weichai/tên trang
+THEM	weichai-heavy-machinery	334	engine	6WH25LD1620-9	WPGC1500B36	Weichai/tên trang
+THEM	weichai-heavy-machinery	335	engine	8WH25LD2000-7.5	WPGC2250B3	Weichai/tên trang
+THEM	weichai-heavy-machinery	335	engine	8WH25LD2450-1	WPGC2750B3	Weichai/tên trang
+THEM	weichai-heavy-machinery	335	engine	8WH25LD1800-7.2	WPGC1600B36	Weichai/tên trang
+THEM	weichai-heavy-machinery	335	engine	8WH25LD2200-9	WPGC2000B36	Weichai/tên trang
+THEM	welland-power	104	engine	KTA50GS8	53WC1675B01	Cummins/dòng bảng
+THEM	welland-power	104	alternator	LSA50.2L8	53WC1675B01	Leroy-Somer/dòng bảng
+DOI(C7)	supermaly	101	engine	KTAA19-G6A	SC700GFK	o: chi them dau rowOnly
+DOI(C7)	supermaly	101	alternator	HC534FS	SC700GFK	o: chi them dau rowOnly
+DOI(C4)	supermaly	101	engine	4BTA3.9-G11	SC85GFK	hang: Cummins -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	101	alternator	UC224F	SC85GFK	o: chi them dau rowOnly
+DOI(C4)	supermaly	101	engine	KTA38-G2A	SC1000GFK	hang: Cummins -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	101	alternator	HC634D	SC1000GFK	o: chi them dau rowOnly
+DOI(C7)	supermaly	102	engine	WP10D238E200	SW275GFK	o: chi them dau rowOnly
+DOI(C7)	supermaly	102	alternator	UC274K	SW275GFK	o: chi them dau rowOnly
+DOI(C4)	supermaly	102	engine	WP13D385E200	SW450GFK	hang: Weichai -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	102	alternator	HC434F	SW450GFK	o: chi them dau rowOnly
+DOI(C4)	supermaly	102	engine	WP13D490E310	SW550GFS	hang: Weichai -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	102	alternator	HC534D	SW550GFS	o: chi them dau rowOnly
+DOI(C4)	supermaly	102	engine	12M26D792E200	SW880GFK	hang: Weichai -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	102	alternator	HC634C	SW880GFK	o: chi them dau rowOnly
+DOI(C4)	supermaly	102	engine	6M33D572E200	SW625GFS	hang: Weichai -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	102	alternator	HC534ES	SW625GFS	o: chi them dau rowOnly
+DOI(C4)	supermaly	102	engine	WP2.3D25E200	SW28GFK	hang: Weichai -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	102	alternator	BC184FS	SW28GFK	o: chi them dau rowOnly
+DOI(C7)	supermaly	103	engine	SC13G420D2	SS350GFS	o: chi them dau rowOnly
+DOI(C7)	supermaly	103	alternator	HC434DH	SS350GFS	o: chi them dau rowOnly
+DOI(C4)	supermaly	103	engine	WP13D385E200	SW450GFK	hang: Weichai -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	103	alternator	HC434F	SW450GFK	o: chi them dau rowOnly
+DOI(C4)	supermaly	103	engine	WP13D490E310	SW550GFS	hang: Weichai -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	103	alternator	HC534D	SW550GFS	o: chi them dau rowOnly
+DOI(C4)	supermaly	103	engine	12M26D792E200	SW880GFK	hang: Weichai -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	103	alternator	HC634C	SW880GFK	o: chi them dau rowOnly
+DOI(C4)	supermaly	103	engine	6M33D572E200	SW625GFS	hang: Weichai -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	103	alternator	HC534ES	SW625GFS	o: chi them dau rowOnly
+DOI(C4)	supermaly	103	engine	WP2.3D25E200	SW28GFK	hang: Weichai -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	103	alternator	BC184FS	SW28GFK	o: chi them dau rowOnly
+DOI(C7)	supermaly	104	engine	DP126LB	SN400GFK	o: chi them dau rowOnly
+DOI(C7)	supermaly	104	alternator	HC434FS	SN400GFK	o: chi them dau rowOnly
+DOI(C4)	supermaly	104	engine	WP13D385E200	SW450GFK	hang: SDEC -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	104	alternator	HC434F	SW450GFK	o: chi them dau rowOnly
+DOI(C4)	supermaly	104	engine	WP13D490E310	SW550GFS	hang: SDEC -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	104	alternator	HC534D	SW550GFS	o: chi them dau rowOnly
+DOI(C4)	supermaly	104	engine	12M26D792E200	SW880GFK	hang: SDEC -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	104	alternator	HC634C	SW880GFK	o: chi them dau rowOnly
+DOI(C4)	supermaly	104	engine	6M33D572E200	SW625GFS	hang: SDEC -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	104	alternator	HC534ES	SW625GFS	o: chi them dau rowOnly
+DOI(C4)	supermaly	104	engine	WP2.3D25E200	SW28GFK	hang: SDEC -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	104	alternator	BC184FS	SW28GFK	o: chi them dau rowOnly
+DOI(C7)	supermaly	105	engine	YC6MJ600-D30	SY500GFS	o: chi them dau rowOnly
+DOI(C7)	supermaly	105	alternator	HC534C	SY500GFS	o: chi them dau rowOnly
+DOI(C4)	supermaly	105	engine	YC6TD840-D31	SY700GFK	hang: Yuchai -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	105	alternator	HC534FS	SY700GFK	o: chi them dau rowOnly
+DOI(C4)	supermaly	105	engine	YC6A275-D30	SY220GFS	hang: Yuchai -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	105	alternator	UC274H	SY220GFS	o: chi them dau rowOnly
+DOI(C7)	supermaly	106	engine	WP13D405E200	SW500GFS	o: chi them dau rowOnly
+DOI(C7)	supermaly	106	alternator	HC534C	SW500GFS	o: chi them dau rowOnly
+DOI(C4)	supermaly	106	engine	WP13D385E200	SW450GFK	hang: Weichai -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	106	alternator	HC434F	SW450GFK	o: chi them dau rowOnly
+DOI(C4)	supermaly	106	engine	WP13D490E310	SW550GFS	hang: Weichai -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	106	alternator	HC534D	SW550GFS	o: chi them dau rowOnly
+DOI(C4)	supermaly	106	engine	12M26D792E200	SW880GFK	hang: Weichai -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	106	alternator	HC634C	SW880GFK	o: chi them dau rowOnly
+DOI(C4)	supermaly	106	engine	6M33D572E200	SW625GFS	hang: Weichai -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	106	alternator	HC534ES	SW625GFS	o: chi them dau rowOnly
+DOI(C4)	supermaly	106	engine	WP2.3D25E200	SW28GFK	hang: Weichai -> trong; o: chi them dau rowOnly
+DOI(C7)	supermaly	106	alternator	BC184FS	SW28GFK	o: chi them dau rowOnly
+DOI(C6)	supermaly	109	engine	DP180LB	SN700GFS	hang: Doosan -> trong; cong suat: {"rated":{"kVA":636.25}} -> null; o: chi them dau rowOnly
+DOI(C6)	supermaly	110	engine	1104A-44TG2	SP85GF	cong suat: {"rated":{"kVA":79.1}} -> null; o: chi them dau rowOnly
+DOI(C7)	supermaly	110	engine	6BTAA5.9-G2	SP140GFS	o: chi them dau rowOnly
+DOI(C6)	supermaly	116	engine	4006-23TAG3A	SP880GFS	hang: Perkins -> trong; cong suat: {"rated":{"kVA":881.25}} -> null; o: chi them dau rowOnly
+DOI(C6)	supermaly	117	engine	DP180LB	SN700GFS	hang: Doosan -> trong; cong suat: {"rated":{"kVA":636.25}} -> null; o: chi them dau rowOnly
+DOI(C6)	supermaly	128	engine	4006-23TAG3A	SP880GFS	hang: Perkins -> trong; cong suat: {"rated":{"kVA":881.25}} -> null; o: chi them dau rowOnly
+DOI(C6)	supermaly	131	engine	4006-23TAG3A	SP880GFS	hang: Perkins -> trong; cong suat: {"rated":{"kVA":881.25}} -> null; o: chi them dau rowOnly
+DOI(C6)	supermaly	171	engine	4006-23TAG3A	SP880GFS	hang: Perkins -> trong; cong suat: {"rated":{"kVA":881.25}} -> null; o: chi them dau rowOnly
+DOI(C6)	supermaly	176	engine	4006-23TAG3A	SP880GFS	hang: Perkins -> trong; cong suat: {"rated":{"kVA":881.25}} -> null; o: chi them dau rowOnly
+DOI(C6)	supermaly	178	engine	4006-23TAG3A	SP880GFS	hang: Perkins -> trong; cong suat: {"rated":{"kVA":881.25}} -> null; o: chi them dau rowOnly
+DOI(C6)	supermaly	181	engine	4006-23TAG3A	SP880GFS	hang: Perkins -> trong; cong suat: {"rated":{"kVA":881.25}} -> null; o: chi them dau rowOnly
+DOI(C6)	supermaly	182	engine	4006-23TAG3A	SP880GFS	hang: Perkins -> trong; cong suat: {"rated":{"kVA":881.25}} -> null; o: chi them dau rowOnly
+DOI(C6)	supermaly	183	engine	4006-23TAG3A	SP880GFS	hang: Perkins -> trong; cong suat: {"rated":{"kVA":881.25}} -> null; o: chi them dau rowOnly
+DOI(C6)	supermaly	184	engine	4006-23TAG3A	SP880GFS	hang: Perkins -> trong; cong suat: {"rated":{"kVA":881.25}} -> null; o: chi them dau rowOnly
+DOI(C6)	supermaly	185	engine	4006-23TAG3A	SP880GFS	hang: Perkins -> trong; cong suat: {"rated":{"kVA":881.25}} -> null; o: chi them dau rowOnly
+DOI(C6)	supermaly	186	engine	4006-23TAG3A	SP880GFS	hang: Perkins -> trong; cong suat: {"rated":{"kVA":881.25}} -> null; o: chi them dau rowOnly
+DOI(C6)	supermaly	188	engine	4006-23TAG3A	SP880GFS	hang: Perkins -> trong; cong suat: {"rated":{"kVA":881.25}} -> null; o: chi them dau rowOnly
+DOI(C6)	supermaly	189	engine	4006-23TAG3A	SP880GFS	hang: Perkins -> trong; cong suat: {"rated":{"kVA":881.25}} -> null; o: chi them dau rowOnly
+DOI(C7)	supermaly	197	engine	YC6TD1000-D30	SY825GFK	o: chi them dau rowOnly
+DOI(C7)	supermaly	197	alternator	HC634B	SY825GFK	o: chi them dau rowOnly
+DOI(C4)	supermaly	197	engine	YC6MJ500L-D21	SY400GFK	hang: Yuchai -> trong; o: chi them dau rowOnly
+DOI(C6)	supermaly	199	engine	4006-23TAG3A	SP880GFS	cong suat: {"rated":{"kVA":881.25}} -> null; o: chi them dau rowOnly
+DOI(C6)	supermaly	199	engine	1104A-44TG2	SP85GF	hang: Perkins -> trong; cong suat: {"rated":{"kVA":79.1}} -> null; o: chi them dau rowOnly
+DOI(welland-also)	welland-power	101	engine	6BTAA5.9G6	53WC0140A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	UCI274E1	53WC0140A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	6BTAA5.9G7	53WC0160A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	UCI274F1	53WC0160A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	QSB7G5	53WC0220A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	UCI274H1	53WC0220A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	QSB7G5	53WC0220A01	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	TAL044M	53WC0220A01	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	QSL9G3	53WC0275A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	UCDI274K1	53WC0275A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	QSL9G5	53WC0330A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	S4L1D-D41	53WC0330A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	QSZ13G6	53WC0450A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	S4L1D-E41	53WC0450A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	KTA19G4	53WC0550B01	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	TAL0473C	53WC0550B01	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	QSX15G8	53WC0500A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	HCI544D1	53WC0500A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	KTA19G4	53WC0550B00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	S5L1D-D41	53WC0550B00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	QSZ13G10	53WC0550C01	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	S5L1D-D41	53WC0550C01	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	VTA28G5	53WC0720A01	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	S5L1D-F41	53WC0720A01	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	VTA28G5	53WC0720A02	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	TAL0473F	53WC0720A02	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	VTA28G5	53WC0720A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	HCI544F1	53WC0720A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	QSK23G3	53WC0900A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	S6L1D-D41	53WC0900A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	KTA38G3	53WC1000A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	S6L1D-D41	53WC1000A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	QST30G4	53WC1100B00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	S6L1D-D41	53WC1100B00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	KTA38G5	53WC1100A01	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	TAL049E	53WC1100A01	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	KTA38G5	53WC1100A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	S6L1D-E41	53WC1100A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	KTA50G3	53WC1400A01	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	LSA50.2M6	53WC1400A01	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	KTA50G3	53WC1400A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	S6L1D-H41	53WC1400A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	KTA50G3	53WC1400A02	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	S7L1D-C41	53WC1400A02	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	QSK50G3	53WC1560A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	S7L1D-C41	53WC1560A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	KTA50G8	53WC1675A01	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	LSA50.2L8	53WC1675A01	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	KTA50G8	53WC1675A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	S7L1D-C41	53WC1675A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	KTA50GS8	53WC1675B00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	S7L1D-C41	53WC1675B00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	QSK50G4	53WC1700A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	S7L1D-C41	53WC1700A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	QSK50G7	53WC1825A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	S7L1D-F41	53WC1825A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	QSK60G3 HPI	53WC2000A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	S7L1D-F41	53WC2000A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	QSK60G3 HPI	53WC2000A01	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	S7L1D-G41	53WC2000A01	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	QSK60G4 HPI	53WC2225A01	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	LSA52.3S6	53WC2225A01	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	engine	QSK60G4 HPI	53WC2225A00	also n104 dong (welland n104 thay bang)
+DOI(welland-also)	welland-power	101	alternator	S7L1D-G41	53WC2225A00	also n104 dong (welland n104 thay bang)
