@@ -1,0 +1,207 @@
+luot	chieu	diem_goc	diem_nhanh	ly_do	khoa
+IB2200063776#0	ra	130		C1: bản ghi lệch cột n120/n121 đã bỏ	weichai-heavy-machinery|WPGC2750B3|8WH25LD24501||8WH25LD200075|1295|4|2000/750|2250/1800|机械单体泵|WPGC2750B3|8WH25LD24501
+IB2200063776#0	vao	28	28	điểm không đổi: lấp chỗ dòng ra	kangwo-guangdong|QTAA4320G5|||GKW2000GF|2000|2500|3600|QTAA4320G5|16|170*195|708|194|5950*2500*2800|12300|获取
+IB2200068912#0	ra	273	273	điểm không đổi: bị dòng điểm cao hơn đẩy ra	yongcai-elecmama|NTA855G1B|HCI444ES||YCM250CC|344|275|3125|250|CCEC|NTA855G1B|284321|6|ELECTRONIC|HCI444ES|260KW
+IB2200068912#0	ra	270	270	điểm không đổi: bị dòng điểm cao hơn đẩy ra	fdk-energy|6ETAA118G32|NIANFENGNF314E||GENSETMODEL|FDKSC344V1/H1
+IB2200068912#0	vao	287	287	điểm không đổi: lấp chỗ dòng ra	fdk-energy|QSL89G33|S4L1DD41||CD313N/H1CONTACT|313KVA/250KW|275KVA/220KW|QSL89G33|CUMMINS(CHINADONGFENG)|STAMFORDS4L1DD41|CLICKHERE|
+IB2200068912#0	vao	269	272	điểm 269→272: thông số chuẩn đổi theo model (ĐP UC274K: +compr/dims/disp/freg/other/vreg/weight −-)	acepow-fuan|YM6S4LD|UC274K||APYT220|60|3|220|242|275|303|UC274K|YM6S4LD
+IB2200069142#1	ra	284	284	điểm không đổi: bị dòng điểm cao hơn đẩy ra	acepow-fuan|2806AE18TAG2|HCI544F||50HZ|520|650|PERKINS|2806AE18TAG2|565|HCI544F
+IB2200069142#1	ra	268	268	điểm không đổi: bị dòng điểm cao hơn đẩy ra	sanq-power|VTA28G6|HCI634G||SQIC825|660/825|600/750|VTA28G6|INDIA|HCI634G|159|6040|10397|4047×1608×2187|6058×2438×2896
+IB2200069142#1	ra	268	268	điểm không đổi: bị dòng điểm cao hơn đẩy ra	sunkings|KT38GA|TALA49B||SHX825|825|660|750|600|KT38GA|TALA49B|DSE7320
+IB2200069142#1	vao	284	284	điểm không đổi: lấp chỗ dòng ra	sanq-power|2806AE18TAG2|HCI544F||SQP700|560/700|520/650|2806AE18TAG2|HCI544F|USA|3925|6041|3500×1540×2050|4700×1983×2200
+IB2200069142#1	vao	266	269	điểm 266→269: thông số chuẩn đổi theo model (ĐP HC534FS: +compr/dims/disp/freg/other/vreg/weight −-)	acepow-fuan|6M33D633E200|HC534FS||APW520|520|650|580|725|HC534FS|536|590|6M33D633E200|575
+IB2200069142#1	vao	266	269	điểm 266→269: thông số chuẩn đổi theo model (ĐP HC534FS: +compr/dims/disp/freg/other/vreg/weight −-)	acepow-fuan|QSK19G4|HC534FS||APC520|520|650|CUMMINS|QSK19G4|575|634|HC534FS
+IB2200079244#0	ra	273	273	điểm không đổi: bị dòng điểm cao hơn đẩy ra	yongcai-elecmama|NTA855G1B|HCI444ES||YCM250CC|344|275|3125|250|CCEC|NTA855G1B|284321|6|ELECTRONIC|HCI444ES|260KW
+IB2200079244#0	ra	270	270	điểm không đổi: bị dòng điểm cao hơn đẩy ra	fdk-energy|6ETAA118G32|NIANFENGNF314E||GENSETMODEL|FDKSC344V1/H1
+IB2200079244#0	vao	287	287	điểm không đổi: lấp chỗ dòng ra	fdk-energy|QSL89G33|S4L1DD41||CD313N/H1CONTACT|313KVA/250KW|275KVA/220KW|QSL89G33|CUMMINS(CHINADONGFENG)|STAMFORDS4L1DD41|CLICKHERE|
+IB2200079244#0	vao	269	272	điểm 269→272: thông số chuẩn đổi theo model (ĐP UC274K: +compr/dims/disp/freg/other/vreg/weight −-)	acepow-fuan|YM6S4LD|UC274K||APYT220|60|3|220|242|275|303|UC274K|YM6S4LD
+IB2200093803#0	ra	120		C1: bản ghi lệch cột n120/n121 đã bỏ	weichai-heavy-machinery|WPGC1600B36|8WH25LD180072||1295|4|2450/1000|2750/2200|机械单体泵|WPGC1600B36|8WH25LD180072|1295
+IB2200093803#0	vao	74	74	điểm không đổi: lấp chỗ dòng ra	wudong-wuxi|WP2000|||型号|WP680|WP730|WP1000|WP1100|WP1200|WP1300|WP2000|WP2200|标定转速|R/MIN|1500|1500|1500|1500|1500|1500|1500|1500|标定功率|KW|682|738|1038|1128|1238|
+IB2300018261#0	ra	254		điểm 254→undefined: thông số chuẩn đổi theo model (ĐC DP126LB: +freg/vreg −-; ĐP HC434FS: +freg/vreg −-)	supermaly|DP126LB|HC434FS||GENSETMODEL:SN400GFK|POWER:315KVA|VOLTAGEFLUCTUATION:≤±05%|VOLTAGE:400V/230V|VOLTAGEWAVEFORMDISTORTIONDEGREE:≤5%|CURRENT:540A|VOLTAGE
+IB2300018261#0	vao		254	điểm undefined→254: thông số chuẩn đổi theo model (ĐC DP126LB: +freg/vreg −-; ĐP HC434FS: +freg/vreg −-)	supermaly|DP126LB|HC434FS||GENSETMODEL:SN400GFK|POWER:315KVA|VOLTAGEFLUCTUATION:≤±05%|VOLTAGE:400V/230V|VOLTAGEWAVEFORMDISTORTIONDEGREE:≤5%|CURRENT:540A|VOLTAGE
+IB2300022380#0	ra	505	505	điểm không đổi: bị dòng điểm cao hơn đẩy ra	bobig-power|WP41D66E200|BW224E||BWC69|50|63|55|69|WP41D66E200|60|BW224E|1820*780*1200|2500*970*1200
+IB2300022380#0	ra	417	420	điểm 417→420: thông số chuẩn đổi theo model (ĐP UC224E: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|1006NG|UC224E||MODELNUMBER:|APL60G|SPEED:|1500RPMOR1800RPM|TYPE:|GASENGINEGENERATORPLUSALTERNATORPOWERRANGE:10KWTO1200KW|GENSETMODEL|APL60G|RATEDPOW
+IB2300022380#0	vao	505	508	điểm 505→508: thông số chuẩn đổi theo model (ĐP UC224E: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|WP41D66E200|UC224E||APW50|50|55|UC224E|WP41D66E200|60|75|3#115128|T2|ELECTRONIC
+IB2300022380#0	vao	417	417	điểm không đổi: lấp chỗ dòng ra	jet-power|R4105AZD|JET224E||GF70|69|55|63|50|R4105AZD|L4|MECHANICAL|45|105×135|JET224E
+IB2300030889#0	ra	312	312	điểm không đổi: bị dòng điểm cao hơn đẩy ra	tecgen-fujian|SC4H140D2|TGI274S80||TG110SD|100|80|110|88|SC4H140D2|105|4L|ELECTRICAL|TGI274S80|220|1980X970X1185|2600X1050X1500
+IB2300030889#0	ra	299	299	điểm không đổi: bị dòng điểm cao hơn đẩy ra	acepow-fuan|LR4N5LPD|UC224G||60|110|121|LR4N5LPD|98|110|ELECTRONIC|UC224G
+IB2300030889#0	vao	312	312	điểm không đổi: lấp chỗ dòng ra	tecgen-fujian|BF4M1013ECG1|TGI274S80||TG110DE|100|80|110|88|BF4M1013ECG1|102|4L|ELECTRICAL|TGI274S80|242|2100X900X1600|2900X1100X1500
+IB2300030889#0	vao	269	302	điểm 269→302: thông số chuẩn đổi theo model (ĐP UC274C: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|BF4M1013ECG1|UC274C||HPDD80|80|100|88|110|UC274C|BF4M1013ECG1
+IB2300067107#0	ra	272	272	điểm không đổi: bị dòng điểm cao hơn đẩy ra	sanq-power|VTA28G6|HCI634G||SQIC825|660/825|600/750|VTA28G6|INDIA|HCI634G|159|6040|10397|4047×1608×2187|6058×2438×2896
+IB2300067107#0	ra	272	272	điểm không đổi: bị dòng điểm cao hơn đẩy ra	sunkings|400623TAG2A|TALA49B||SPL825|825|660|750|600|400623TAG2A|TALA49B|DSE7320
+IB2300067107#0	vao	275	275	điểm không đổi: lấp chỗ dòng ra	sanq-power|400623TAG2A|HCI544E||SQP8256|660/825|600/725|400623TAG2A|HCI544E|UK/INDIA|5300|10172|4350×1750×2270|6058×2438×2591|
+IB2300067107#0	vao	269	272	điểm 269→272: thông số chuẩn đổi theo model (ĐP HC534FS: +compr/dims/disp/freg/other/vreg/weight −-)	acepow-fuan|6M33D633E200|HC534FS||APW520|520|650|580|725|HC534FS|536|590|6M33D633E200|575
+IB2300073418#0	ra	347	347	điểm không đổi: bị dòng điểm cao hơn đẩy ra	sanq-power|6BT59G2|UCI274C||SQC110|88/110|80/100|6BT59G2|UCI274C|229|1272|2059|2200×830×1278|3200×1133×1766
+IB2300073418#0	vao	307	307	điểm không đổi: lấp chỗ dòng ra	penlucky|QSB59G2|UCI274G1||PLC110Q|110|100|QSB59G2|UCI274G1|2300*830*1700|2810*1140*1830|VIEW
+IB2300088957#0	ra	401	401	điểm không đổi: bị dòng điểm cao hơn đẩy ra	longkai-power|WP10D264E200|LK274K||MODEL|LG200WP
+IB2300088957#0	ra	401	401	điểm không đổi: bị dòng điểm cao hơn đẩy ra	longkai-power|MTA11G2|LK274K||MODEL|LG200C
+IB2300088957#0	vao	369	402	điểm 369→402: thông số chuẩn đổi theo model (ĐP UC274K: +compr/dims/disp/freg/other/vreg/weight −-)	acepow-fuan|CA6DL230D|UC274K||APF200|200|250|220|275|UC274K|200|220|CA6DL230D
+IB2300088957#0	vao	369	402	điểm 369→402: thông số chuẩn đổi theo model (ĐP UC274K: +compr/dims/disp/freg/other/vreg/weight −-)	acepow-fuan|YM6S4LD|UC274K||APYT200|50|3|200|220|250|275|UC274K|YM6S4LD
+IB2300119452#0	ra	120		C1: bản ghi lệch cột n120/n121 đã bỏ	weichai-heavy-machinery|WPGC1600B36|8WH25LD180072||1295|4|2450/1000|2750/2200|机械单体泵|WPGC1600B36|8WH25LD180072|1295
+IB2300119452#0	vao	263	263	điểm không đổi: lấp chỗ dòng ra	penlucky|YC16VC3300|LSA523L12||PLY2750|2750|2500|YC16VC3300|LSA523L12|7290*3000*3760||VIEW
+IB2300120176#1	ra	275	275	điểm không đổi: bị dòng điểm cao hơn đẩy ra	tecgen-fujian|YC4D60D25|TGI184S32||TG44YC|40|32|44|35|YC4D60D25|44|4L|ELECTRICAL|TGI184S32|75|1850*800*1200|2300*960*1300
+IB2300120176#1	vao	273	276	điểm 273→276: thông số chuẩn đổi theo model (ĐP BC184H: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|YT3A2ZD|BC184H||APYT33|60|3|33|36|41|45|BC184H|YT3A2ZD
+IB2300134577#0	ra	287	287	điểm không đổi: bị dòng điểm cao hơn đẩy ra	uleengen|1104A44TG1|S1L2Y1||UP60GF|48|60|1104A44TG1|PERKINS|58|4L|105×127|44|112|S1L2Y1|1580X810X1166|780
+IB2300134577#0	vao	259	292	điểm 259→292: thông số chuẩn đổi theo model (ĐP UC224E: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|Y4105ZLD|UC224E||APYD44|44|55|UC224E|Y4105ZLD|55KW/1500RPM|ELECTRICAL|4|4087|≤220
+IB2300159650#0	ra	464		điểm 464→undefined: thông số chuẩn đổi theo model (ĐC DP126LB: +freg/vreg −-; ĐP HC434FS: +freg/vreg −-)	supermaly|DP126LB|HC434FS||GENSETMODEL:SN400GFK|POWER:315KVA|VOLTAGEFLUCTUATION:≤±05%|VOLTAGE:400V/230V|VOLTAGEWAVEFORMDISTORTIONDEGREE:≤5%|CURRENT:540A|VOLTAGE
+IB2300159650#0	vao		464	điểm undefined→464: thông số chuẩn đổi theo model (ĐC DP126LB: +freg/vreg −-; ĐP HC434FS: +freg/vreg −-)	supermaly|DP126LB|HC434FS||GENSETMODEL:SN400GFK|POWER:315KVA|VOLTAGEFLUCTUATION:≤±05%|VOLTAGE:400V/230V|VOLTAGEWAVEFORMDISTORTIONDEGREE:≤5%|CURRENT:540A|VOLTAGE
+IB2300163186#2	ra	349	349	điểm không đổi: bị dòng điểm cao hơn đẩy ra	powerzoo|BF4M1013ECG1|||GENERATORMODEL|D100P5
+IB2300163186#2	vao	349	352	điểm 349→352: thông số chuẩn đổi theo model (ĐP UC274C: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|BF4M1013ECG1|UC274C||HPDD80|80|100|88|110|UC274C|BF4M1013ECG1
+IB2300165112#0	ra	312	312	điểm không đổi: bị dòng điểm cao hơn đẩy ra	tecgen-fujian|SC4H140D2|TGI274S80||TG110SD|100|80|110|88|SC4H140D2|105|4L|ELECTRICAL|TGI274S80|220|1980X970X1185|2600X1050X1500
+IB2300165112#0	ra	299	299	điểm không đổi: bị dòng điểm cao hơn đẩy ra	acepow-fuan|LR4N5LPD|UC224G||60|110|121|LR4N5LPD|98|110|ELECTRONIC|UC224G
+IB2300165112#0	vao	312	312	điểm không đổi: lấp chỗ dòng ra	tecgen-fujian|BF4M1013ECG1|TGI274S80||TG110DE|100|80|110|88|BF4M1013ECG1|102|4L|ELECTRICAL|TGI274S80|242|2100X900X1600|2900X1100X1500
+IB2300165112#0	vao	269	302	điểm 269→302: thông số chuẩn đổi theo model (ĐP UC274C: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|BF4M1013ECG1|UC274C||HPDD80|80|100|88|110|UC274C|BF4M1013ECG1
+IB2300188511#0	ra	120		C1: bản ghi lệch cột n120/n121 đã bỏ	weichai-heavy-machinery|WPGC1600B36|8WH25LD180072||1295|4|2450/1000|2750/2200|机械单体泵|WPGC1600B36|8WH25LD180072|1295
+IB2300188511#0	vao	165	165	điểm không đổi: lấp chỗ dòng ra	rise-power|C17516|||C17516|2500|2000|2725|2180|C17516|N/A|16|8467|<6155|540|1080|7851*2729*3304|23601
+IB2300190927#0	ra	292	292	điểm không đổi: bị dòng điểm cao hơn đẩy ra	tecgen-fujian|YC4A140LD25|TGI274S80||MODELNUMBER|TG110YCS|OUTPUTTYPE|ACTHREEPHASE|STANDBYPOWER|88KW/110KVA|VOLTAGE|380V/400V/415V/440V/480V|WARRANTY|1500RUNNING
+IB2300190927#0	ra	289	289	điểm không đổi: bị dòng điểm cao hơn đẩy ra	bobig-power|WP41D100E200|BW274C||BWC110|80|100|88|110|WP41D100E200|90|BW274C|2000*800*1500|2750*1040*1350
+IB2300190927#0	ra	289	289	điểm không đổi: bị dòng điểm cao hơn đẩy ra	fdk-energy|YC4A140D30|NIANFENGNFS224H||Y113N/H1CONTACT|113KVA/90KW|100KVA/80KW|YC4A140D30|YUCHAI(CHINA)|NIANFENGNFS224H|CLICKHERE|
+IB2300190927#0	ra	289	289	điểm không đổi: bị dòng điểm cao hơn đẩy ra	fdk-energy|YC4D140D31|NIANFENGNFS224H||Y113V2H1CONTACT|113KVA/90KW|100KVA/80KW|YC4D140D31|YUCHAI(CHINA)|NIANFENGNFS224H|CLICKHERE|DOWNLOAD
+IB2300190927#0	ra	289	289	điểm không đổi: bị dòng điểm cao hơn đẩy ra	fdk-energy|4HTAA43G34|NIANFENGNFS224H||SC110V1H1CONTACT|110KVA/88KW|100KVA/80KW|4HTAA43G34|SHANGCHAI(CHINA)|NIANFENGNFS224H|CLICKHERE|DOWNLOAD
+IB2300190927#0	vao	289	322	điểm 289→322: thông số chuẩn đổi theo model (ĐP UC274C: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|LR4N5LPD|UC274C||APYT80|50|3|80|88|100|110|UC274C|LR4N5LPD
+IB2300190927#0	vao	289	322	điểm 289→322: thông số chuẩn đổi theo model (ĐP UC274C: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|LR6A3ZD|UC274C||APYT80|50|3|80|88|100|110|UC274C|LR6A3ZD
+IB2300190927#0	vao	286	319	điểm 286→319: thông số chuẩn đổi theo model (ĐP UC274C: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|WP4D108E200|UC274C||82|103|UC274C|WP4D108E200|98|108|1500|T2
+IB2300190927#0	vao	269	302	điểm 269→302: thông số chuẩn đổi theo model (ĐP UC274C: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTA
+IB2300190927#0	vao	292	292	điểm không đổi: lấp chỗ dòng ra	tecgen-fujian|WP41D100E200|TGI274S80||TG110WP|110|88|100|80|WP41D100E200|TGI274S80
+IB2300233670#0	ra	130		C1: bản ghi lệch cột n120/n121 đã bỏ	weichai-heavy-machinery|WPG1200B36|6WH25LD135072||97|4|1800/1000|2000/1600|机械单体泵|WPG1200B36|6WH25LD135072|97
+IB2300233670#0	ra	130		C1: bản ghi lệch cột n120/n121 đã bỏ	weichai-heavy-machinery|WPGC2000B36|8WH25LD22009||4|1800/720|2000/1600|机械单体泵|WPGC2000B36|8WH25LD22009|1295|4
+IB2300233670#0	vao	94	94	điểm không đổi: lấp chỗ dòng ra	haifeng-taizhou|H16V190ZL|||HF1800GF|2250|1800|H16V190ZL|16V|190/215|9753|200|6200×1970×2900|15000
+IB2300233670#0	vao	94	94	điểm không đổi: lấp chỗ dòng ra	vantek-jiangsu|H16V190ZL|||TPD1800GF|2250|1800|H16V190ZL|16V|190/215|200|6200×1970×2900|15000
+IB2300236144#0	ra	275	275	điểm không đổi: bị dòng điểm cao hơn đẩy ra	uleengen|BF4M2012|224E||UD60GF|48|60|BF4M2012|DEUTZ|60|4|101*126|404|113|224E|1930X750X1400|825
+IB2300236144#0	ra	227	227	điểm không đổi: bị dòng điểm cao hơn đẩy ra	plus-power|R4105ZDS|224E||MODEL:|PR65
+IB2300236144#0	vao	269	302	điểm 269→302: thông số chuẩn đổi theo model (ĐP UC224E: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|BF4M2012|UC224E||HPDD48|48|60|53|66|UC224E|BF4M2012
+IB2300236144#0	vao	216	249	điểm 216→249: thông số chuẩn đổi theo model (ĐP UC224E: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|1006NG|UC224E||MODELNUMBER:|APL60G|SPEED:|1500RPMOR1800RPM|TYPE:|GASENGINEGENERATORPLUSALTERNATORPOWERRANGE:10KWTO1200KW|GENSETMODEL|APL60G|RATEDPOW
+IB2300243355#1	ra	341	341	điểm không đổi: bị dòng điểm cao hơn đẩy ra	longkai-power|6ETAA128G31|LK544B||MODEL|LG360SD
+IB2300243355#1	ra	338	338	điểm không đổi: bị dòng điểm cao hơn đẩy ra	dingbo|TAD1650GE|LSA472M7||XG380GF|380/475|418/5226|TAD1650GE|LSA472M7|3200X1160X2022|3000
+IB2300243355#1	vao	309	342	điểm 309→342: thông số chuẩn đổi theo model (ĐP HC534C: +dims/freg/other/vreg/weight/compr −-)	acepow-fuan|KTA19G3|HC534C||APC360|360|450|CUMMINS|KTA19G3|403|448|HC534C
+IB2300243355#1	vao	309	342	điểm 309→342: thông số chuẩn đổi theo model (ĐP HC534C: +dims/freg/other/vreg/weight/compr −-)	acepow-fuan|WP13D440E310|HC534C||APW360|360|450|396|495|HC534C|360|396|WP13D440E310|400
+IB2300248981#0	ra	123		C1: bản ghi lệch cột n120/n121 đã bỏ	weichai-heavy-machinery|WPG1200B36|6WH25LD135072||97|4|1800/1000|2000/1600|机械单体泵|WPG1200B36|6WH25LD135072|97
+IB2300248981#0	ra	123		C1: bản ghi lệch cột n120/n121 đã bỏ	weichai-heavy-machinery|WPGC2000B36|8WH25LD22009||4|1800/720|2000/1600|机械单体泵|WPGC2000B36|8WH25LD22009|1295|4
+IB2300248981#0	vao	105	105	điểm không đổi: lấp chỗ dòng ra	rcg-power|R1640GE|R15004||R1875D5/S|1875KVA/1500KW|2000KVA/1600KW|R1640GE|R15004|PDF
+IB2300248981#0	vao	105	105	điểm không đổi: lấp chỗ dòng ra	rcg-power|YC12VC2510D30|WR734E||RYC1875D5S|1875KVA/1500KW|2063KVA/1650KW|YC12VC2510D30|WR734E|PDF
+IB2300284871#0	ra	344	344	điểm không đổi: bị dòng điểm cao hơn đẩy ra	longkai-power|WP23D40E200|LK184H||MODEL|LG30WP
+IB2300284871#0	ra	301	301	điểm không đổi: bị dòng điểm cao hơn đẩy ra	jet-power|V3300T|JET184H||K38D5|375|300|350|280|V3300T|T2|236|4|MECHANICAL|3318|98×110|JET184H|1800*750*1050|700|2200*950*1150|930
+IB2300284871#0	ra	301	301	điểm không đổi: bị dòng điểm cao hơn đẩy ra	uleengen|JE493ZLDB02|184J||UI40GF|32|40|JE493ZLDB02|ISUZU|38|4|93×102|2771|75|184J|2200X950X1200|785
+IB2300284871#0	vao	316	349	điểm 316→349: thông số chuẩn đổi theo model (ĐP BC184H: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|WP23D40E200|BC184H||30|38|BC184H|WP23D40E200|36|40|1500|T2
+IB2300284871#0	vao	290	323	điểm 290→323: thông số chuẩn đổi theo model (ĐP BC184H: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|4DX2250DYFD10W|BC184H||APF30|30|375|33|4125|BC184H|30|33|4DX2250DYFD10W
+IB2300284871#0	vao	302	302	điểm không đổi: lấp chỗ dòng ra	wintpower|JE493ZLDB02|WT184G30||WTIS41|30/375|33/41|JE493ZLDB02|WT184G30
+IB2300293753#1	ra	298	298	điểm không đổi: bị dòng điểm cao hơn đẩy ra	fdk-energy|WP23D40E200|NIANFENGNF184H||W41H1CONTACT|41KVA/33KW|38KVA/30KW|WP23D40E200|WEICHAI(CHINA)|NIANFENGNF184H|CLICKHERE|DOWNLOAD
+IB2300293753#1	ra	218	218	điểm không đổi: bị dòng điểm cao hơn đẩy ra	tecgen-fujian|KT40D|TGI184S30||TG41R|38|30|41|33|KT40D|36|4L|MECHANICAL|TGI184S30|77|1650X750X1050|2200X900X1150
+IB2300293753#1	vao	289	289	điểm không đổi: lấp chỗ dòng ra	bobig-power|WP23D40E200|BW184H||BWC41|30|38|33|41|WP23D40E200|36|BW184H|1500*620*1150|2000*850*1050
+IB2300293753#1	vao	263	263	điểm không đổi: lấp chỗ dòng ra	fdk-energy|YCDV254FHZ50|NIANFENGNFS184H||Y41V2H1CONTACT|41KVA/33KW|38KVA/30KW|YCDV254FHZ50|YUCHAI(CHINA)|NIANFENGNFS184H|CLICKHERE|DOWNLOAD
+IB2300340905#0	ra	392	392	điểm không đổi: bị dòng điểm cao hơn đẩy ra	tecgen-fujian|WP41D100E200|TGI274S80||TG110WP|110|88|100|80|WP41D100E200|TGI274S80
+IB2300340905#0	ra	389	389	điểm không đổi: bị dòng điểm cao hơn đẩy ra	fdk-energy|YC4A140D30|NIANFENGNFS224H||Y113N/H1CONTACT|113KVA/90KW|100KVA/80KW|YC4A140D30|YUCHAI(CHINA)|NIANFENGNFS224H|CLICKHERE|
+IB2300340905#0	ra	349	349	điểm không đổi: bị dòng điểm cao hơn đẩy ra	rcg-power|4M10G6D3/5|WR274C||RWB100D5S(STAGE3)|100KVA/80KW|110KVA/88KW|4M10G6D3/5|WR274C|PDF
+IB2300340905#0	ra	309	309	điểm không đổi: bị dòng điểm cao hơn đẩy ra	voltgent|NEF45TM2AS500|||VFP1105|110|105|100|80|FPT|NEF45TM2AS500|[EN][RU][ES][PT]
+IB2300340905#0	vao	484	484	điểm không đổi: lấp chỗ dòng ra	fdk-energy|WP41D100E200|NIANFENGNF274C||W110H1CONTACT|110KVA/88KW|100KVA/80KW|WP41D100E200|WEICHAI(CHINA)|NIANFENGNF274C|CLICKHERE|DOWNLOAD
+IB2300340905#0	vao	349	349	điểm không đổi: lấp chỗ dòng ra	eastern-lion-fuan|YC4A140D30|EL274C||GF/GFSYC80|80|100|89|111|YC4A140D30|95|EL274C|80|SMARTGEN6120|DETAIL
+IB2300340905#0	vao	349	349	điểm không đổi: lấp chỗ dòng ra	voltgent|4M10G6D3/5|||VB1105S3|110|88|100|80|BAUDOUIN|4M10G6D3/5|[EN][RU][ES][PT]
+IB2300340905#0	vao	324	324	điểm không đổi: lấp chỗ dòng ra	tecgen-fujian|4HTAA43G34|TGI274S84||TG113SD|105|84|113|90|4HTAA43G34|105|4L|ELECTRICAL|TGI274S84|220|1980X970X1185|2600X1050X1500
+IB2300356147#0	ra	301	301	điểm không đổi: bị dòng điểm cao hơn đẩy ra	uleengen|6BT59G2|UCI224G||UC85GF|68|85|6BT59G2|CUMMINS|92|6L|102×120|588|158|UCI224G|2150X800X1550|900
+IB2300356147#0	ra	289	289	điểm không đổi: bị dòng điểm cao hơn đẩy ra	fdk-energy|6BT59G1|UCI274C||CD103V2/H1CONTACT|103KVA/82KW|94KVA/75KW|6BT59G1|CUMMINS(CHINADONGFENG)|STAMFORDUCI274C|CLICKHERE|
+IB2300356147#0	ra	213	213	điểm không đổi: bị dòng điểm cao hơn đẩy ra	elitech-power|R6105ZDS||MODEL:EPS80KFA3SB|80KVA|3PHASE|50HZ|POWER(KVA)|80|ENGINEMODEL|R6105ZDS|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTENDEDO
+IB2300356147#0	vao	271	304	điểm 271→304: thông số chuẩn đổi theo model (ĐP UC274C: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|6BT59G2|UC274C||APC75|75|94|82|103|6BT59G2|86|92|UC274C
+IB2300356147#0	vao	271	304	điểm 271→304: thông số chuẩn đổi theo model (ĐP UC274C: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|6BT59G1|UC274C||APC75|75|94|82|103|6BT59G1|86|92|UC274C
+IB2300356147#0	vao	192	225	điểm 192→225: thông số chuẩn đổi theo model (ĐP UC274C: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|CA4F212DYFD10W|UC274C||APF72|72|90|792|99|UC274C|80|88|CA4F212DYFD10W
+IB2300389043#0	ra	276	276	điểm không đổi: bị dòng điểm cao hơn đẩy ra	acepow-fuan|LR4M3LD|UC224G||APYT75|60|3|75|83|94|103|UC224G|LR4M3LD
+IB2300389043#0	vao	276	279	điểm 276→279: thông số chuẩn đổi theo model (ĐP UC274C: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|BF4M2012CG2|UC274C||HPDD75|75|94|83|103|UC274C|BF4M2012CG2
+IB2400062394#0	ra	287	287	điểm không đổi: bị dòng điểm cao hơn đẩy ra	uleengen|1104A44TG1|S1L2Y1||UP60GF|48|60|1104A44TG1|PERKINS|58|4L|105×127|44|112|S1L2Y1|1580X810X1166|780
+IB2400062394#0	vao	259	292	điểm 259→292: thông số chuẩn đổi theo model (ĐP UC224E: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|Y4105ZLD|UC224E||APYD44|44|55|UC224E|Y4105ZLD|55KW/1500RPM|ELECTRICAL|4|4087|≤220
+IB2400100405#0	ra	120		C1: bản ghi lệch cột n120/n121 đã bỏ	weichai-heavy-machinery|WPGC1600B36|8WH25LD180072||1295|4|2450/1000|2750/2200|机械单体泵|WPGC1600B36|8WH25LD180072|1295
+IB2400100405#0	vao	463	463	điểm không đổi: lấp chỗ dòng ra	mecca-power|QSK78G23|||MC3000C|2200|2750|2400|3000|QSK78G23|
+IB2400216847#0	ra	120		C1: bản ghi lệch cột n120/n121 đã bỏ	weichai-heavy-machinery|WPGC1600B36|8WH25LD180072||1295|4|2450/1000|2750/2200|机械单体泵|WPGC1600B36|8WH25LD180072|1295
+IB2400216847#0	vao	417	417	điểm không đổi: lấp chỗ dòng ra	longkai-power|16M55G3300/5|LSA532M9||LG2400WP|2640|3300|2400|3000|16M55G3300/5|LK734HG|LSA532M9|OP6500*2850*3290|40HQ*|
+IB2400237184#0	ra	470	470	điểm không đổi: bị dòng điểm cao hơn đẩy ra	bobig-power|WP41D66E200|BW224E||BWC69|50|63|55|69|WP41D66E200|60|BW224E|1820*780*1200|2500*970*1200
+IB2400237184#0	vao	470	473	điểm 470→473: thông số chuẩn đổi theo model (ĐP UC224E: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|WP41D66E200|UC224E||APD63|3|50|63|DEUTZ|WP41D66E200|60|UC224E
+IB2400265203#0	ra	288	288	điểm không đổi: bị dòng điểm cao hơn đẩy ra	longkai-power|4HT43G21|LK224E||MODEL|LG45SD
+IB2400265203#0	vao	259	292	điểm 259→292: thông số chuẩn đổi theo model (ĐP UC224E: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|Y4105ZLD|UC224E||APYD44|44|55|UC224E|Y4105ZLD|55KW/1500RPM|ELECTRICAL|4|4087|≤220
+IB2400299108#1	ra	265	265	điểm không đổi: bị dòng điểm cao hơn đẩy ra	dingbo|YC4D90D34|TFW2504A||XG50GF|50/625|55/6875|YC4D90D34|TFW2504A|1950X760X1300|900
+IB2400299108#1	ra	265	265	điểm không đổi: bị dòng điểm cao hơn đẩy ra	dingbo|SC4H95D2|1FC22214||XG50GF|50/625|55/6875|SC4H95D2|1FC22214|1900X750X1300|960
+IB2400299108#1	ra	264	264	điểm không đổi: bị dòng điểm cao hơn đẩy ra	tecgen-fujian|YC4D90ZD25|TGI224S50||TG69YC|63|50|69|55|YC4D90ZD25|66|4L|ELECTRICAL|TGI224S50|115|1950*800*1300|2400*960*1300
+IB2400299108#1	vao	264	267	điểm 264→267: thông số chuẩn đổi theo model (ĐP UC224E: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|YD4EZLD|UC224E||APYD50|50HZ|50|55|63|69|UC224E|YD4EZLD|63KW/1500RPM
+IB2400299108#1	vao	264	267	điểm 264→267: thông số chuẩn đổi theo model (ĐP UC224E: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|YT4B2ZD|UC224E||APYT50|50|3|50|55|63|69|UC224E|YT4B2ZD
+IB2400299108#1	vao	264	267	điểm 264→267: thông số chuẩn đổi theo model (ĐP UC224E: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|WP41D66E200|UC224E||APD63|3|50|63|DEUTZ|WP41D66E200|60|UC224E
+IB2400311120#1	ra	205	205	điểm không đổi: bị dòng điểm cao hơn đẩy ra	uleengen|WP23CD33E200|MPH244||CCFJ24W|24|30|WP23CD33E200|30|4|89*92|2289|1500|化学品船|MPH244|1300*757*1075|475
+IB2400311120#1	vao	203	206	điểm 203→206: thông số chuẩn đổi theo model (ĐP BC184H: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|YN38GB|BC184H||APYN30|30|33|375|41|BC184H|YN38GB|36|396
+IB2400313213#0	ra	120		C1: bản ghi lệch cột n120/n121 đã bỏ	weichai-heavy-machinery|WPGC1600B36|8WH25LD180072||1295|4|2450/1000|2750/2200|机械单体泵|WPGC1600B36|8WH25LD180072|1295
+IB2400313213#0	vao	259	259	điểm không đổi: lấp chỗ dòng ra	comappower|YC16VC3600D31|||COM3000|3000KVA|2400KW|2750KVA|2200KW|YC16VC3600D31|16|COM3000
+IB2400316516#0	ra	497	497	điểm không đổi: bị dòng điểm cao hơn đẩy ra	rcg-power|6M12G8D3/5|TALA46D||RWB250D5S(STAGE3)|250KVA/200KW|275KVA/220KW|6M12G8D3/5|TALA46D|PDF
+IB2400316516#0	ra	497	497	điểm không đổi: bị dòng điểm cao hơn đẩy ra	rcg-power|TAD734GE|TALA46D||RV250D5/S(TAD734GE)|250KVA/200KW|275KVA/220KW|沃尔沃&TAD734GE|利莱森玛&TALA46D|PDF
+IB2400316516#0	ra	497	497	điểm không đổi: bị dòng điểm cao hơn đẩy ra	jet-power|DP086CCV|TALA46D||HD275V|275|220|250|200|DP086CCV|L6|75|110X132|524|EUSTAGEV|TALA46D
+IB2400316516#0	vao	469	502	điểm 469→502: thông số chuẩn đổi theo model (ĐP UC274K: +compr/dims/disp/freg/other/vreg/weight −-)	acepow-fuan|CA6DL230D|UC274K||APF200|200|250|220|275|UC274K|200|220|CA6DL230D
+IB2400316516#0	vao	469	502	điểm 469→502: thông số chuẩn đổi theo model (ĐP UC274K: +compr/dims/disp/freg/other/vreg/weight −-)	acepow-fuan|YM6S4LD|UC274K||APYT200|50|3|200|220|250|275|UC274K|YM6S4LD
+IB2400316516#0	vao	469	502	điểm 469→502: thông số chuẩn đổi theo model (ĐP UC274K: +compr/dims/disp/freg/other/vreg/weight −-)	acepow-fuan|6LTAA89G3|UC274K||APC200|200|250|220|275|6LTAA89G3|230|250|UC274K
+IB2400325367#0	ra	289	289	điểm không đổi: bị dòng điểm cao hơn đẩy ra	elitech-power|YC4D105D34||MODEL:EPS80YCA3S|80KVA|3PHASE|50HZ|POWER(KVA)|80|ENGINEMODEL|YC4D105D34|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTEND
+IB2400325367#0	vao	272	305	điểm 272→305: thông số chuẩn đổi theo model (ĐP UC274C: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|BF4M2012CG2|UC274C||HPDD75|75|94|83|103|UC274C|BF4M2012CG2
+IB2400333932#0	ra	120		C1: bản ghi lệch cột n120/n121 đã bỏ	weichai-heavy-machinery|WPGC1600B36|8WH25LD180072||1295|4|2450/1000|2750/2200|机械单体泵|WPGC1600B36|8WH25LD180072|1295
+IB2400333932#0	vao	-5	-5	điểm không đổi: lấp chỗ dòng ra	xinzhengfa|H16V190ZLL|||ZF2400GF|3000|2400|4320|50/1500|H16V190ZLL|6800×2200×2800|17000
+IB2400428936#0	ra	343	343	điểm không đổi: bị dòng điểm cao hơn đẩy ra	jet-power|TAD550GE|UCI224G||V94|94|75|85|68|TAD550GE|4/INLINE|108×130MM|476|ELECTRONIC|180:1|UCI224G
+IB2400428936#0	vao	312	345	điểm 312→345: thông số chuẩn đổi theo model (ĐP UC274C: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|LR4M3LD|UC274C||50|94|103|LR4M3LD|86|95|ELECTRONIC|UC274C
+IB2400551129#0	ra	343	343	điểm không đổi: bị dòng điểm cao hơn đẩy ra	jet-power|TAD550GE|UCI224G||V94|94|75|85|68|TAD550GE|4/INLINE|108×130MM|476|ELECTRONIC|180:1|UCI224G
+IB2400551129#0	vao	312	345	điểm 312→345: thông số chuẩn đổi theo model (ĐP UC274C: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|LR4M3LD|UC274C||50|94|103|LR4M3LD|86|95|ELECTRONIC|UC274C
+IB2400562787#0	ra	286	286	điểm không đổi: bị dòng điểm cao hơn đẩy ra	uleengen|BF4M2012|224E||UD60GF|48|60|BF4M2012|DEUTZ|60|4|101*126|404|113|224E|1930X750X1400|825
+IB2400562787#0	ra	234	234	điểm không đổi: bị dòng điểm cao hơn đẩy ra	sr-genset|NEF45SM1F|S1L2Y1||68|55|63|50|NEF45SM1F|FPT|S1L2Y1|TALA42H|/
+IB2400562787#0	ra	233	233	điểm không đổi: bị dòng điểm cao hơn đẩy ra	elitech-power|4TNV98T||MODEL:EPS55YMA3S|55KVA|3PHASE|50HZ,60HZ|POWER(KVA)|55|ENGINEMODEL|4TNV98T|PHASE|3PHASE|FREQUENCY(HZ)|50HZ,60HZ|FUELTANKCAPACITY|8HOURS|EX
+IB2400562787#0	ra	230	230	điểm không đổi: bị dòng điểm cao hơn đẩy ra	uleengen|WP4CD66E200|MPH504||CCFJ50W|50|63|WP4CD66E200|60|4|105*130|45|1500|IMOII|MPH504|1700*904*1212|1000
+IB2400562787#0	vao	280	313	điểm 280→313: thông số chuẩn đổi theo model (ĐP UC224E: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|BF4M2012|UC224E||HPDD48|48|60|53|66|UC224E|BF4M2012
+IB2400562787#0	vao	223	256	điểm 223→256: thông số chuẩn đổi theo model (ĐP UC224E: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|4BG1Z|UC224E||API50|50|625|55|6875|UC224E|50|55|4BG1Z
+IB2400562787#0	vao	213	246	điểm 213→246: thông số chuẩn đổi theo model (ĐP UC224E: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|YN38GBZ|UC224E||APYN50|50|55|625|69|UC224E|YN38GBZ|60|66
+IB2400562787#0	vao	213	246	điểm 213→246: thông số chuẩn đổi theo model (ĐP UC224E: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|YN48GBZ|UC224E||APYN50|50|55|625|69|UC224E|YN48GBZ|60|66
+IB2400595350#0	ra	212	212	điểm không đổi: bị dòng điểm cao hơn đẩy ra	comappower|4TNV106T|||COM62|62KVA|496KW|563KVA|45KW|4TNV106T|4|COM62
+IB2400595350#0	ra	209	209	điểm không đổi: bị dòng điểm cao hơn đẩy ra	rise-power|CATC4.4|LC1514P||DE65E3|60|48|65|52|CATC4.4|LC1514P|4|44|<175|8|126|1925*1120*1361|927
+IB2400595350#0	ra	205	205	điểm không đổi: bị dòng điểm cao hơn đẩy ra	victory-generator|F6L912D|||VD45F|50|40|50|45|56|F6L912D|228|MECHANICAL|NATURALLY|100*120|5655
+IB2400595350#0	vao	203	236	điểm 203→236: thông số chuẩn đổi theo model (ĐP UC224E: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|YN48GBZ|UC224E||APYN50|50|55|625|69|UC224E|YN48GBZ|60|66
+IB2400595350#0	vao	193	226	điểm 193→226: thông số chuẩn đổi theo model (ĐP UC224E: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|R4105ZCD|UC224E||50|50|56|63|RICARDO|R4105ZCD|56|UC224E
+IB2400595350#0	vao	193	226	điểm 193→226: thông số chuẩn đổi theo model (ĐP UC224E: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|R6105CD|UC224E||50|50|56|63|RICARDO|R6105CD|58|UC224E
+IB2500102600#0	ra	120		C1: bản ghi lệch cột n120/n121 đã bỏ	weichai-heavy-machinery|WPGC1600B36|8WH25LD180072||1295|4|2450/1000|2750/2200|机械单体泵|WPGC1600B36|8WH25LD180072|1295
+IB2500102600#0	vao	15	15	điểm không đổi: lấp chỗ dòng ra	cgm-italia|QKS60G23|||2500CU|2500|2000|2750|2200|QKS60G23|E|0|380|0|B3000|20500|7100X2650X3200|SH40|26500|12192X2438X2591|70|QM3000|QA3000
+IB2500172970#3	ra	284	284	điểm không đổi: bị dòng điểm cao hơn đẩy ra	acepow-fuan|2806AE18TAG2|HCI544F||50HZ|520|650|PERKINS|2806AE18TAG2|565|HCI544F
+IB2500172970#3	ra	268	268	điểm không đổi: bị dòng điểm cao hơn đẩy ra	sanq-power|VTA28G6|HCI634G||SQIC825|660/825|600/750|VTA28G6|INDIA|HCI634G|159|6040|10397|4047×1608×2187|6058×2438×2896
+IB2500172970#3	ra	268	268	điểm không đổi: bị dòng điểm cao hơn đẩy ra	sunkings|KT38GA|TALA49B||SHX825|825|660|750|600|KT38GA|TALA49B|DSE7320
+IB2500172970#3	vao	284	284	điểm không đổi: lấp chỗ dòng ra	sanq-power|2806AE18TAG2|HCI544F||SQP700|560/700|520/650|2806AE18TAG2|HCI544F|USA|3925|6041|3500×1540×2050|4700×1983×2200
+IB2500172970#3	vao	266	269	điểm 266→269: thông số chuẩn đổi theo model (ĐP HC534FS: +compr/dims/disp/freg/other/vreg/weight −-)	acepow-fuan|6M33D633E200|HC534FS||APW520|520|650|580|725|HC534FS|536|590|6M33D633E200|575
+IB2500172970#3	vao	266	269	điểm 266→269: thông số chuẩn đổi theo model (ĐP HC534FS: +compr/dims/disp/freg/other/vreg/weight −-)	acepow-fuan|QSK19G4|HC534FS||APC520|520|650|CUMMINS|QSK19G4|575|634|HC534FS
+IB2500198948#0	ra	271	271	điểm không đổi: bị dòng điểm cao hơn đẩy ra	longkai-power|SC10E380D2|LK444DS||MODEL|LG220SC
+IB2500198948#0	ra	269	269	điểm không đổi: bị dòng điểm cao hơn đẩy ra	tecgen-fujian|6M16G275/5|TGI274S200||TG275B|250|200|275|220|6M16G275/5|264|6L|ELEC|TGI274S200|573|2550X1020X1680|3280X1130X1750
+IB2500198948#0	vao	269	272	điểm 269→272: thông số chuẩn đổi theo model (ĐP UC274K: +compr/dims/disp/freg/other/vreg/weight −-)	acepow-fuan|CA6DL230D|UC274K||APF200|200|250|220|275|UC274K|200|220|CA6DL230D
+IB2500198948#0	vao	269	272	điểm 269→272: thông số chuẩn đổi theo model (ĐP UC274K: +compr/dims/disp/freg/other/vreg/weight −-)	acepow-fuan|YM6S4LD|UC274K||APYT200|50|3|200|220|250|275|UC274K|YM6S4LD
+IB2500206907#0	ra	261	261	điểm không đổi: bị dòng điểm cao hơn đẩy ra	landtop-fuzhou|TH6126AZLD|LTP274S200||LTP275R|275|220|250|200|ELECTRONIC|TH6126AZLD|LTP274S200
+IB2500206907#0	vao	229	262	điểm 229→262: thông số chuẩn đổi theo model (ĐP UC274K: +compr/dims/disp/freg/other/vreg/weight −-)	acepow-fuan|CA6DL230|UC274K||GENSETMODEL|APX100|APX125|APX150|APX250|APX313|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|250/200|313/250|STANDBYOUTPUT(KVA/KW)|110
+IB2600072892#0	ra	261	261	điểm không đổi: bị dòng điểm cao hơn đẩy ra	landtop-fuzhou|TH6126AZLD|LTP274S200||LTP275R|275|220|250|200|ELECTRONIC|TH6126AZLD|LTP274S200
+IB2600072892#0	vao	229	262	điểm 229→262: thông số chuẩn đổi theo model (ĐP UC274K: +compr/dims/disp/freg/other/vreg/weight −-)	acepow-fuan|CA6DL230|UC274K||GENSETMODEL|APX100|APX125|APX150|APX250|APX313|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|250/200|313/250|STANDBYOUTPUT(KVA/KW)|110
+IB2600184587#0	ra	120		C1: bản ghi lệch cột n120/n121 đã bỏ	weichai-heavy-machinery|WPGC1600B36|8WH25LD180072||1295|4|2450/1000|2750/2200|机械单体泵|WPGC1600B36|8WH25LD180072|1295
+IB2600184587#0	vao	29	29	điểm không đổi: lấp chỗ dòng ra	kangwo-guangdong|QTAA4320G7|||GKW2200GF|2200|2750|3960|QTAA4320G7|16|170*195|708|194|6000*2560*2900|12800|获取
+IB2600219527#0	ra	330	330	điểm không đổi: bị dòng điểm cao hơn đẩy ra	stone-power|6BT59G1|UCI274C||SC100M5|88|80|110|100|6BT59G1|UCI274C|MP804|WHI274C
+IB2600219527#0	ra	325	325	điểm không đổi: bị dòng điểm cao hơn đẩy ra	tecgen-fujian|4M10G125/5|TGI274S80||TG125B|100|80|125|100|4M10G125/5|113|4L|ELEC|TGI274S80|214|2200X900X1350|2930X1080X1650
+IB2600219527#0	ra	325	325	điểm không đổi: bị dòng điểm cao hơn đẩy ra	tecgen-fujian|SC4H140D2|TGI274S80||TG110SD|100|80|110|88|SC4H140D2|105|4L|ELECTRICAL|TGI274S80|220|1980X970X1185|2600X1050X1500
+IB2600219527#0	ra	325	325	điểm không đổi: bị dòng điểm cao hơn đẩy ra	tecgen-fujian|YC4A140LD25|TGI274S80||MODELNUMBER|TG110YCS|OUTPUTTYPE|ACTHREEPHASE|STANDBYPOWER|88KW/110KVA|VOLTAGE|380V/400V/415V/440V/480V|WARRANTY|1500RUNNING
+IB2600219527#0	ra	322	322	điểm không đổi: bị dòng điểm cao hơn đẩy ra	fdk-energy|YC4A140D30|NIANFENGNFS224H||Y113N/H1CONTACT|113KVA/90KW|100KVA/80KW|YC4A140D30|YUCHAI(CHINA)|NIANFENGNFS224H|CLICKHERE|
+IB2600219527#0	vao	322	355	điểm 322→355: thông số chuẩn đổi theo model (ĐP UC274C: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|WP41D100E200|UC274C||APW80|80|88|UC274C|WP41D100E200|90|113|3#115128|T2|ELECTRONIC
+IB2600219527#0	vao	322	355	điểm 322→355: thông số chuẩn đổi theo model (ĐP UC274C: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|LR4N5LPD|UC274C||APYT80|50|3|80|88|100|110|UC274C|LR4N5LPD
+IB2600219527#0	vao	320	353	điểm 320→353: thông số chuẩn đổi theo model (ĐP UC274C: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|WP4D108E200|UC274C||APW82|82|90|UC274C|WP4D108E200|98|123|3#115|T2|ELECTRONIC
+IB2600219527#0	vao	337	337	điểm không đổi: lấp chỗ dòng ra	fdk-energy|6BT59G1|UCI274C||CD103V2/H1CONTACT|103KVA/82KW|94KVA/75KW|6BT59G1|CUMMINS(CHINADONGFENG)|STAMFORDUCI274C|CLICKHERE|
+IB2600219527#0	vao	302	335	điểm 302→335: thông số chuẩn đổi theo model (ĐP UC274C: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|4DX2365D|UC274C||GENSETMODEL|APX100|APX125|APX150|PRIMEOUTPUT(KVA/KW)|100/80|125/100|150/120|STANDBYOUTPUT(KVA/KW)|110/88|138/110|165/132|RATEDVOLTA
+IB2600219527#1	ra	355	355	điểm không đổi: bị dòng điểm cao hơn đẩy ra	rcg-power|6M16G250/5|UCDI274J||RWB230D5S(STAGE2)|230KVA/184KW|250KVA/200KW|6M16G250/5|UCDI274J|PDF
+IB2600219527#1	ra	329	329	điểm không đổi: bị dòng điểm cao hơn đẩy ra	bobig-power|SC9D310D2|BW274J||BSD248|180|225|198|248|SC9D310D2|208|BW274J|2600*1000*1850|3550*1330*1750
+IB2600219527#1	ra	329	329	điểm không đổi: bị dòng điểm cao hơn đẩy ra	jet-power|WP10D238E200|JET274J||WP250|250|200|225|180|WP10D238E200|6L|ELECTRONIC|126*130|973|546|JET274J
+IB2600219527#1	vao	358	358	điểm không đổi: lấp chỗ dòng ra	jet-power|TAD754GE|UCDI274K||V275|275|220|250|200|TAD754GE|6/INLINE|108×130MM|715|ELECTRONIC|180:1|UCDI274K
+IB2600219527#1	vao	318	351	điểm 318→351: thông số chuẩn đổi theo model (ĐP UC274K: +compr/dims/disp/freg/other/vreg/weight −-)	acepow-fuan|YM6S4LD|UC274K||APYT200|50|3|200|220|250|275|UC274K|YM6S4LD
+IB2600219527#1	vao	298	331	điểm 298→331: thông số chuẩn đổi theo model (ĐP UC274K: +compr/dims/disp/freg/other/vreg/weight −-)	acepow-fuan|CA6DL230D|UC274K||APF200|200|250|220|275|UC274K|200|220|CA6DL230D
+IB2600252022#0	ra	168	168	điểm không đổi: bị dòng điểm cao hơn đẩy ra	yongcai-elecmama|YC6B165LC22|||CCFJ90JWYC|90|113|YUCHAI|YC6B165LC22|120132KW|6|6871|MPH904|SBHW4D90
+IB2600252022#0	vao	145	178	điểm 145→178: thông số chuẩn đổi theo model (ĐP UC274C: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|1006TANG|UC274C||RATEDPOWER(KW/KVA)|70/88|80/100|STANDBYPOWER(KW/KVA)|77/96|88/110|GENSETWEIGHTOPENTYPE(KGS)|1200|1200|GENSETSIZEOPENTYPE(MM)|2350*1
+IB2600300483#1	ra	305	305	điểm không đổi: bị dòng điểm cao hơn đẩy ra	bobig-power|Y4102ZD|BW184H||BY41|30|38|33|41|Y4102ZD|40|BW184H|1800*710*1170|2300*880*1150
+IB2600300483#1	ra	298	298	điểm không đổi: bị dòng điểm cao hơn đẩy ra	tecgen-fujian|YC4D60D25|TGI184S32||TG44YC|40|32|44|35|YC4D60D25|44|4L|ELECTRICAL|TGI184S32|75|1850*800*1200|2300*960*1300
+IB2600300483#1	ra	298	298	điểm không đổi: bị dòng điểm cao hơn đẩy ra	tecgen-fujian|BFM3T|TGI184S32||TG44DE|44|35|40|32|BFM3T|TGI184S32
+IB2600300483#1	ra	297	297	điểm không đổi: bị dòng điểm cao hơn đẩy ra	fudiankang-hunan|4BTA39G2|S1L2N1|FDKGENSETMODEL:FDKCD50/H1
+IB2600300483#1	ra	297	297	điểm không đổi: bị dòng điểm cao hơn đẩy ra	kaihua-genset|1103A33TG1|S1L2N1||MODEL:HC50GF|400V|1500RPM|50HZ
+IB2600300483#1	vao	275	308	điểm 275→308: thông số chuẩn đổi theo model (ĐP BC184H: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|Y4105D|BC184H||APYD30|50HZ|30|33|38|41|BC184H|Y4105D|38KW/1500RPM
+IB2600300483#1	vao	275	308	điểm 275→308: thông số chuẩn đổi theo model (ĐP BC184H: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|WP23D40E200|BC184H||APW30|30|33|BC184H|WP23D40E200|36|45|4#75104|T2|MECHANICALLY
+IB2600300483#1	vao	275	308	điểm 275→308: thông số chuẩn đổi theo model (ĐP BC184H: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|YT3A2ZD|BC184H||APYT30|50|3|30|33|38|41|BC184H|YT3A2ZD
+IB2600300483#1	vao	275	308	điểm 275→308: thông số chuẩn đổi theo model (ĐP BC184H: +compr/dims/disp/freg/other/power.rated.kVA/start/voltage/vreg/weight −-)	acepow-fuan|Y4102ZD|BC184H||APYD30|50HZ|30|33|38|41|BC184H|Y4102ZD|40KW/1500RPM
+IB2600300483#1	vao	305	305	điểm không đổi: lấp chỗ dòng ra	bobig-power|JE493ZLDB02|BW184H||BJL4125S|30|38|33|41|JE493ZLDB02|38|BW184H|1700*700*1300|1800*710*1170
+IB2600343070#0	ra	272	272	điểm không đổi: bị dòng điểm cao hơn đẩy ra	kaihua-genset|MTAA11G3|S4L1DD41||MODEL:HC250GF|400V|1500RPM|50HZ
+IB2600343070#0	ra	268	268	điểm không đổi: bị dòng điểm cao hơn đẩy ra	fdk-energy|YC6MK420D30|NIANFENGNF314E||Y344V1H1CONTACT|344KVA/275KW|313KVA/250KW|YC6MK420D30|YUCHAI(CHINA)|NIANFENGNF314E|CLICKHERE|DOWNLOAD
+IB2600343070#0	ra	267	267	điểm không đổi: bị dòng điểm cao hơn đẩy ra	jet-power|6DTAA89G23|JET274K||UK303S|303|242|275|220|6DTAA89G23|L6|ELECTRIC|973|126X130|JET274K
+IB2600343070#0	vao	285	285	điểm không đổi: lấp chỗ dòng ra	fdk-energy|6LTAA95G3|S4L1DD4||GENSETMODEL|FDKCD313/H1
+IB2600343070#0	vao	267	270	điểm 267→270: thông số chuẩn đổi theo model (ĐP UC274K: +compr/dims/disp/freg/other/vreg/weight −-)	acepow-fuan|YM6S4LD|UC274K||APYT220|60|3|220|242|275|303|UC274K|YM6S4LD
+IB2600343070#0	vao	268	268	điểm không đổi: lấp chỗ dòng ra	kaihua-genset|6M16G350/5|S4L1DE41||MODEL:HCBD350|400V|1500RPM|50HZ
