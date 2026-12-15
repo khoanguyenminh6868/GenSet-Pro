@@ -189,7 +189,7 @@ export function dispVoters(e, ef, { suppliers = new Map(), read, rowsMap } = {})
   for (const f of ef) if (f.key === "disp") { const v = val(f, undefined); if (v != null) add(vals, f.supplierId, v); }
   for (const u of e.uses || []) {
     const ctx = useNormCtx(u, rowsMap);
-    for (const f of u.specs || []) if (f.key === "disp") { const v = val(f, ctx); if (v != null) add(vals, u.supplierId, v); }
+    for (const f of u.specs || []) if (f.key === "disp" && !f.rowOnly) { const v = val(f, ctx); if (v != null) add(vals, u.supplierId, v); }
     for (const k of dimsCells(u.line || (u.lines?.rows || []).join(" | "))) if (!isContainerDims(k)) add(dims, u.supplierId, k);
   }
   const dsTables = (s) => new Set((suppliers.get(s)?.specTables || []).filter((t) => /^Datasheet: /.test(t.title || "")).map((t) => t.n));
