@@ -18,7 +18,7 @@ Sửa theo soát `nghiem-thu/soat-1774.md` + quyết định điều phối (C1 
   này: chưa rõ, không phải không đạt, vì chữ chưa đọc thành số) và 4TNV98 (genlitec n308 nhắc đúng "4TNV98" + nén 18.9:1 → giữ chưa rõ;
   soát coi là không đạt theo luật không gộp mã — câu C1 dưới).
 - Chấm hai lần giống nhau ở cả 25 lượt. Quét chữ: dựng chỉ mục ~20 s / tiến trình (21.124 tệp), mỗi truy vấn nhớ đệm.
-- Top 30 (`do-gop.mjs`, bidhist 15/12/2026 10:34Z): xem cuối báo cáo (lần 1 trên `f587c6e9`: 990 gói / 1.129 lượt giống từng byte).
+- Top 30 (`do-gop.mjs`, bidhist 15/12/2026 10:34Z): **990 gói / 1.129 lượt, main `683bcf2b` ↔ `57303bbb` giống từng byte**, 0 lỗi. CI #1774 xanh.
 - Test: `luat-dong-co-1512.test.mjs` 13 ca (thêm: chữ nguồn tờ tổ máy NCC khác / ô gộp mã có dấu cách / catalog khoảng trắng; mã gần giống
   4TNV98-GGE, QTA20V-EG3330D không tính; nguồn số cực); `confirm.test.mjs`: 2506C-E15TAG1 có chữ nguồn xi lanh → chưa rõ.
 
@@ -57,4 +57,5 @@ gói hai cỡ từng `sizes[i]`; `GENBID_SPEC_NORM=1`, `GENBID_STD_ENGINE=0`; ch
 suppliers/do-gop.mjs`, cùng bidhist (`--bidhist`), cùng `cn`.
 
 ### Top 30 bản đủ
-Đang chạy trên main `683bcf2b` ↔ `57303bbb`; cập nhật khi xong.
+Main `683bcf2b` ↔ `57303bbb`, cùng bidhist (10:34Z), cùng `cn` (439 NCC): 990 gói / 1.129 lượt, tệp kết quả giống từng byte, 0 lượt lỗi
+(chạy song song, RAM đỉnh 6,2 GB / 5,6 GB). CI #1774 trên `57303bbb`: `suppliers` ✓, `server` ✓.
