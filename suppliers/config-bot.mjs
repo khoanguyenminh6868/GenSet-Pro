@@ -1561,7 +1561,96 @@ export function modelFacts(cat, suppliers = [], { stdKeys = false } = {}) {
     }
     if (out.length) facts.set(`${kind}:${e.key}`, out);
   }
+  // Tờ chưa vào catalog, đọc tay (SHEET_ROWS, doc-to-dong-co): chỉ động cơ của danh mục, chỉ NCC có trong danh sách.
+  const usable = new Map((suppliers || []).map((s) => [s?.id, s]));
+  for (const f of sheetRowFacts()) {
+    const e = engineOf.get(f.model), s = usable.get(f.supplierId);
+    if (!e || !s || (!stdKeys && STD_ONLY_KEYS.has(f.key))) continue;
+    const { model, headLine, ...g } = f, h = { ...g, ...(s.role === "engine_maker" && isEngineMakerOf(e, s) ? { sheet: true } : {}) };
+    NORM_CTX.set(h, { title: "", header: headLine ? [headLine] : [], rows: [f.line] });
+    add(`engine:${model}`, h);
+  }
   return facts;
+}
+// ---------- Tờ chưa vào catalog, đọc tay vào modelFacts (doc-to-dong-co, soát #1774 việc (b), điều phối 15/12/2026) ----------
+// Các tờ bộ đọc chưa lấy được dòng động cơ: ô gộp cả bảng (googol n129 "Speed Governing System | Electronic Governing"; yangdong n110
+// "Compression ratio | 18"), bảng hai cột nhãn (hyundai-power-products n5001), tờ khoảng trắng (hyundai-power-products n4, aksa-power
+// n2004, một dòng mecca-power n5001), tờ một tổ máy mà lượt cào bỏ dòng lặp (tecgen-fujian n396 / n309 / n269 / n453 / n681), tờ hai mã
+// (hd-hyundai-infracore n1008 "DM01VP (StageV) / DM01PP (Tier4F)"). Mỗi mục: NCC, số nguồn, dòng NÊU mã động cơ (`head`: số dòng + chữ
+// nguyên văn; bảng nhiều cột thì là dòng tiêu đề cột) và các dòng số (số dòng + chữ nguyên văn + giá trị như nguồn viết). Code KIỂM chữ
+// mỗi dòng đúng từng ký tự với tệp nguồn ở số dòng đó (bỏ khoảng trắng / \r hai đầu), giá trị là đúng ô sau nhãn (bảng nhiều cột: đúng
+// cột của mã, ô gộp cả bảng thì ô duy nhất); sai một chỗ thì bỏ dòng đó (test doc-to-dong-co.test.mjs đòi 0 dòng bị bỏ). Khoá theo nhãn
+// (CAT.specKey) như modelFacts; `key` ghi tay chỉ khi nhãn nằm ở dòng tiêu đề (mecca "Cylinder" / "L" / "GOV.") hay là "Structure"
+// ("4 cylinder,inline"). Không đọc: dòng không có số / kiểu ("Type of Cylinders | V-Type", "Cylinder arrangement | In-line"), ô ít hơn
+// số cột ("Number of cylinders | 3 | 4" của 15 model), dung tích két nước ("Coolant Capacity ( In radiator)": của két, không phải động cơ),
+// tốc độ, và ô có dạng mà khoá của catalog không nhận (`CAT.SPEC[key].ok`: mecca "6/L", HD "1.794 liter"; không nới luật ở đây).
+// Không vào bản chuẩn / build(): chỉ Gợi ý cấu hình.
+const G129_1 = [76, "| | Model OUTPUT | QTA8V-EG1230D | QTA10V-EG1670D | QTA12VEG1960D | QTA16V-EG2220D | QTA16V-EG2440D"];
+const G129_2 = [92, "| | Model OUTPUT | Q TA16V-EG2660D | Q TA20V-EG2950D | Q TA20V-EG3100D | Q TA20V-EG3200D | QTA20V-EG3330D"];
+const G129_ROWS = (b) => (b === 1
+  ? [[83, "| No. of Cylinders | 8 | 10 | 12 | 16 | 16"], [84, "| Intake Method | Turbocharged &Water-Air Intercooled"], [87, "| Displacement [L] | 43 | 53.8 | 64.5 | 86 | 86"], [91, "| Speed Governing System | Electronic Governing"]]
+  : [[99, "| No. of Cylinders | 16 | 20 | 20 | 20 | 20"], [100, "| Intake Method | Turbocharged &Water-Air Intercooled"], [103, "| Displacement [L] | 86 | 107.5 | 107.5 | 107.5 | 107.5"], [107, "| Speed Governing System | Electronic Governing"]]);
+const YD110_HEAD = [40, "| Model | YD380D | YD385D | YD480D | YND485D | YSD490D | Y490D | Y495D | Y4100D | Y4102D | Y4105D | Y4110D | Y4102ZLD | Y4105ZLD | YD4EZLD | Y4110ZLD"];
+const HD1008 = { s: "hd-hyundai-infracore", n: 1008, head: [32, "| • Engine model | DM01VP (StageV) / DM01PP (Tier4F)"], rows: [
+  [34, "| • Aspiration | Turbocharged and air-to-air aftercooled"], [35, "| • Bore x Stroke | 90 x 94 mm"], [37, "| • Compression ratio | 17.0 : 1"], [55, "| • Governor | Controlled by ECU"]] };
+export const SHEET_ROWS = [
+  ...G129_1[1].split("|").slice(3).map((m) => ({ s: "googol", n: 129, model: m.trim(), head: G129_1, rows: G129_ROWS(1) })),
+  ...G129_2[1].split("|").slice(3).map((m) => ({ s: "googol", n: 129, model: m.trim(), head: G129_2, rows: G129_ROWS(2) })),
+  { s: "hyundai-power-products", n: 5001, model: "HY4A140Z-D25", head: [74, "| Model | HY4A140Z-D25"], rows: [[76, "| Structure | 4 cylinder,inline", { key: "cyl" }], [93, "| Low maintenance and repair cost | Compression ratio | 17.5:1", { label: "Compression ratio" }]] },
+  { s: "hyundai-power-products", n: 4, model: "HY4A140Z-D25", head: [91, "Model                                          HY4A140Z-D25"], rows: [
+    [95, "Structure                                      4 cylinder,inline", { key: "cyl" }], [103, "Governor                                              Electrical"], [121, "Low maintenance and repair cost                          Compression ratio                                     17.5:1", { label: "Compression ratio" }]] },
+  { s: "aksa-power", n: 2004, model: "6BTA5.9-G5", head: [52, "Engine Model                                                                                                          6BTA5.9-G5"], rows: [
+    [54, "Number of Cylinders / Type                                                                                            6 cylinders - in line"], [65, "Displacement l (cu. In)                                                                            5.9"],
+    [67, "Compression Ratio                                                                                  17.6:1"], [79, "Governor System                                                                                    Electronic"]] },
+  // mecca-power n5001 (catalog khoảng trắng): CHỈ dòng soát #1774 nêu; cột "Engine Model" / "Model (new)" cùng một động cơ, nhãn ở dòng tiêu đề 3052.
+  ...["YC6T660-D31", "YCT16660-G31"].map((model) => ({ s: "mecca-power", n: 5001, model, head: [3052, "Model         KVA / KW       KVA/KW       Model                  Model (new)    Origin  Cylinder  L             GOV.  L*W*H (MM)      (KGS)"], tokens: true, rows: [
+    [3138, "MC550YC       550       440  500   400    YC6T660-D31            YCT16660-G31   CN      6/L       16.35         ECU   3270*1410*1620  3730", { key: "disp", label: "L", value: "16.35" }],
+    [3138, "MC550YC       550       440  500   400    YC6T660-D31            YCT16660-G31   CN      6/L       16.35         ECU   3270*1410*1620  3730", { key: "gov", label: "GOV.", value: "ECU" }]] })),
+  { s: "tecgen-fujian", n: 396, model: "4DX21-45D-YFD10W", head: [145, "| Engine Model | 4DX21-45D-YFD10W"], rows: [[147, "| Injection | Indirect"], [148, "| Aspiration | Turbocharged"], [149, "| No. of cylinders | 4"], [152, "| Cooling | water"], [153, "| Compression Ratio | 18:1"], [156, "| Governor | Electric"]] },
+  { s: "tecgen-fujian", n: 309, model: "QC4102D", head: [123, "| Engine Model | QC4102D"], rows: [[120, "| Governor | MECH OR ELECTRIC"], [133, "| Number of Cylinders | 4"], [136, "| Aspiration | Natural Intake"], [138, "| Compression Ratio | 16:1"], [139, "| Cooling | Forced Water Cooled"]] },
+  { s: "tecgen-fujian", n: 269, model: "QC4105D", head: [127, "| Engine Model | QC4105D"], rows: [[124, "| Governor | MECH OR ELECTRIC"], [137, "| Number of Cylinders | 4"], [140, "| Aspiration | Natural Intake"], [142, "| Compression Ratio | 16:1"], [143, "| Cooling | Forced Water Cooled"]] },
+  { s: "tecgen-fujian", n: 453, model: "4DX21-53D-HMS20W", head: [151, "| Engine Model | 4DX21-53D-HMS20W"], rows: [[152, "| Number of Cylinders | 4 Cylinder in Line"], [154, "| Aspiration | Turbocharged"], [156, "| Compression ratio | 17:1"], [161, "| Speed Governor | MECH or Electrical"], [162, "| Cooling System | Forced water cooling cycle"]] },
+  { s: "tecgen-fujian", n: 681, model: "YCD4V22D-55", head: [139, "| Engine Model | YCD4V22D-55"], rows: [[141, "| Injection | Indirect"], [142, "| Aspiration | Turbocharged"], [143, "| No. of cylinders | 4"], [146, "| Cooling | water"], [147, "| Compression Ratio | 17.3:1"], [148, "| Engine Oil capacity (L) | 4.3"], [150, "| Governor | Electric"]] },
+  { s: "teksan", n: 174, model: "4M10G4D0/S", head: [585, "| Model | 4M10G4D0/S"], rows: [[586, "| No of Cylinders | 4"], [591, "| Compression Ratio | 17.5:1"], [592, "| Aspiration | TURBOCHARGED"], [593, "| Governor Type | ELECTRONIC"]] },
+  ...YD110_HEAD[1].split("|").slice(2).map((m) => ({ s: "yangdong", n: 110, model: m.trim(), head: YD110_HEAD, rows: [[45, "| Compression ratio | 18"]] })),
+  ...["DM01VP", "DM01PP"].map((model) => ({ ...HD1008, model })),
+];
+const SHEET_TEXT = new Map();
+const sheetLines = (dir, s, n) => {
+  const k = path.join(dir, s, `${n}.md`);
+  if (!SHEET_TEXT.has(k)) { let t = null; try { t = fs.readFileSync(k, "utf8").split("\n").map((l) => l.replace(/\r$/, "").trim()); } catch {} SHEET_TEXT.set(k, t); }
+  return SHEET_TEXT.get(k);
+};
+// Ô của một dòng: bảng "|" theo CAT.cellsOf; tờ khoảng trắng tách ở ≥ 2 dấu cách (mecca: từng chữ).
+const sheetCells = (line, tokens = false) => (line.includes("|") ? CAT.cellsOf(line) : line.trim().split(tokens ? /\s+/ : /\s{2,}/)).map((x) => String(x).trim()).filter(Boolean);
+// Fact của mọi mục SHEET_ROWS ({ model: khoá danh mục, key, label, value, supplierId, n, line, text, byHand }), kèm lỗi kiểm (`bad`).
+export function sheetRowFacts({ sourcesDir = path.join(ROOT, "sources"), withBad = false } = {}) {
+  const out = [], bad = [];
+  for (const it of SHEET_ROWS) {
+    const L = sheetLines(sourcesDir, it.s, it.n), mk = CAT.keyOf(it.model);
+    const at = (no, text) => !!L && L[no - 1] === String(text).trim();
+    if (!at(...it.head)) { bad.push({ it, why: "dòng tiêu đề không khớp nguồn" }); continue; }
+    // Ô nêu mã: đúng mã, hay một chữ của ô ("DM01VP (StageV) / DM01PP (Tier4F)"); tờ khoảng trắng nhiều cột (mecca) thì mã ở chính dòng số.
+    const hc = sheetCells(it.head[1], it.tokens), j = it.tokens ? 0 : hc.findIndex((c) => CAT.keyOf(c) === mk || String(c).split(/[\s/()]+/).some((w) => CAT.keyOf(w) === mk));
+    if (j < 0) { bad.push({ it, why: "dòng tiêu đề không nêu mã" }); continue; }
+    for (const [no, line, o = {}] of it.rows) {
+      if (!at(no, line)) { bad.push({ it, no, why: "dòng không khớp nguồn" }); continue; }
+      const rc = sheetCells(line, it.tokens);
+      let label = o.label || rc[0], value = o.value;
+      if (it.tokens) { if (!rc.includes(value) || !rc.some((c) => CAT.keyOf(c) === mk) || !hc.includes(label)) { bad.push({ it, no, why: "ô / mã / nhãn không có trong dòng" }); continue; } }
+      else {
+        const li = rc.indexOf(label);
+        // Bảng nhiều cột: số ô bằng dòng tiêu đề → ô đúng cột của mã; một ô sau nhãn → ô gộp cả bảng (hay tờ một model).
+        const want = li < 0 ? undefined : hc.length > 2 && rc.length === hc.length && li === 0 ? rc[j] : rc.length === li + 2 ? rc[li + 1] : undefined;
+        if (want === undefined || (value !== undefined && value !== want)) { bad.push({ it, no, why: "không xác định được ô của mã" }); continue; }
+        value = want;
+      }
+      const key0 = o.key || CAT.specKey(label), key = o.key ? key0 : CAT.lineKey ? CAT.lineKey(key0, [label, value]) : key0;
+      if (!key || CAT.SPEC[key]?.scope !== "engine" || !CAT.SPEC[key].ok.test(value)) { bad.push({ it, no, why: `nhãn / giá trị không đọc được (${key || "không khoá"})` }); continue; }
+      out.push({ model: mk, key, label, value, supplierId: it.s, n: it.n, line, text: [it.head[1], line].join(" \n "), headLine: it.head[1], byHand: "doc-to-dong-co" });
+    }
+  }
+  return withBad ? { facts: out, bad } : out;
 }
 // The facts of a model. A controller written without its generation ("DSE7320", as most genset tables write it) also
 // takes the facts of the datasheets of its generations ("DSE7320 MKII"), each marked with `version`, and its check
