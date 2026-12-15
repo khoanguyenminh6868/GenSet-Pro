@@ -118,6 +118,24 @@ test("bộ đo khong-cat-chu bắt được chữ bị cắt (tự kiểm)", asy
   expect((await clipReport(page, "#catFilt")).map((x) => x.what)).toEqual(expect.arrayContaining(["ra ngoài vùng"]));
 });
 
+// Thứ tự ô theo nhóm (Khoa 15/12/2026, C2 của cau-hoi/soat-1741.md): tìm + nguồn gốc → công suất → tần số + tốc độ → hình học → hệ thống →
+// phụ trợ → hiển thị. Kiểm cả thứ tự HIỆN (vị trí trên màn, từng dòng trái → phải), vì CSS order của điện thoại từng đẩy ô số xuống cuối.
+const LK_ORDER = ["catQ", "catMake", "catBrand", "catMade", "catPowerBox", "catPowBox", "catFreq", "catSpeed", "catCyl", "catLay", "catComprBox",
+  "catEmis", "catGov", "catCool", "catAsp", "catStart", "catSpec", "catSort"];
+for (const w of [360, 1366]) {
+  test(`thứ tự ô lọc theo nhóm ${w} px: DOM và vị trí hiện`, async ({ page }) => {
+    test.setTimeout(120000);
+    await page.setViewportSize({ width: w, height: 900 });
+    await page.goto("/#dong-co");
+    await ready(page);
+    await openFilter(page);
+    expect(await page.locator(".lkfilt > [id]").evaluateAll((xs) => xs.map((x) => x.id))).toEqual(LK_ORDER);
+    const shown = await page.evaluate((ids) => ids.map((id) => { const r = document.getElementById(id).getBoundingClientRect(); return { id, y: Math.round(r.top), x: Math.round(r.left) }; })
+      .sort((a, b) => a.y - b.y || a.x - b.x).map((p) => p.id), LK_ORDER);
+    expect(shown).toEqual(LK_ORDER);
+  });
+}
+
 for (const w of [360, 390, 768, 1024, 1366, 1920]) for (const theme of ["dark", "light"]) {
   test(`không mất chữ ${w} px ${theme === "dark" ? "tối" : "sáng"}: mọi ô, mọi lựa chọn, nhãn và giá trị dài nhất (dữ liệu thật)`, async ({ page }) => {
     test.setTimeout(400000);

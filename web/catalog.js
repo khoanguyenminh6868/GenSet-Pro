@@ -292,7 +292,9 @@
     ["standards", "genset", "Tiêu chuẩn, chứng nhận", /^\s*(standards|certifications?|certificates?|compl(y|ies|iance)\s*with|执行标准|产品标准|认证)\s*[:：]?\s*$/i, null, /\biso\s?-?\d|\biec\s?\d|\ben\s?\d|\bgb\s?\/?\s?t?\s?\d|\bbs\s?\d|\bce\b|\bcsa\b|\bul\s?\d|\bnema\b|\bdin\b|\bvde\b|\bjis\b|\bas\s?\d|\bccs\b|\bepa\b|\bcarb\b/i],
     ["overload", "genset", "Khả năng quá tải", /overload\s*(capa\w*|capabil\w*|ability)|过载能力|^\s*overload\s*[:：]?\s*$/i, /protect|timeout|alarm|trip|relay|action|measur|current|power|功率|load\s*shed|保护/i, /\d\s*(%|％|倍)|\d\s*(h|hrs?|hours?|min|mins?|minutes?|s|sec|seconds?|小时|分钟|秒)\b|\d\s*(小时|分钟|秒)/i],
     ["bore", "engine", "Đường kính × hành trình", /bore|stroke|storke|strock|cylinder\s*diameter|缸径|行程/i, null, BORE_VALUE],
-    ["disp", "engine", "Dung tích xi lanh", /displace|swept|\bdisp\b|排量|排气量/i, null, /^\d+([.,]\d+)?\s*(l|ltr|litres?|cc|ml)?$/i],
+    ["disp", "engine", "Dung tích xi lanh", /displace|swept|\bdisp\b|排量|排气量/i, null, /^\d+([.,]\d+)?\s*(l|ltr|litres?|cc|ml)?$|^\d+(\.\d+)?\s*(l|ltr|litres?|liters?)\s*[(（]\s*\d+(\.\d+)?\s*(in\.?\s*3|in³|cu\.?\s*in\.?)\s*[)）]$/i],
+    // ^ second form (dung-tich-in3, Khoa duyệt 15/12/2026): litres with the cubic inches in brackets, "50.3 litre (3067 in.3)" (Cummins
+    // sheets), "14 L (855 in³)" (genlitec), "8.8l (537 cu. in)" (fg-wilson); spec-norm reads the litres (litreIn3) when the two agree.
     ["cyl", "engine", "Số xi lanh", /cylinder|^cyl|^cil|气缸|缸数/i, /air\s*flow/i, /^(\d{1,2}|\d{1,2}\s*[-–]?\s*(l|v|in\s*-?\s*line|cyl\w*)\b.*|\d{1,2}\s*缸.*|[lv]\s?-?\d{1,2}|in-?line.*|vertical.*|v-?type.*)$/i],
     // ^ "6 in line" / "6in line" (longkai, xinhengxin), "12缸V型水冷" (lees): a count before the layout (bo-doc-tieu-hao).
     ["compr", "engine", "Tỉ số nén", /compression|压缩比/i, null, /^(?!\d+\s+\.\d)(?:[\s\S]*\d\s*[:：]\s*1|\d+(\.\d+)?$)/],
@@ -2614,6 +2616,22 @@
       return add.length ? { ...o, encSpecs: [...enc, ...add] } : o;
     });
   }
+  // web-dot-6-bo-cuc (Khoa 14/12/2026 "viết bộ đọc mới cho NCC đổi bố cục", test `web-dot-6-bo-cuc.test.mjs`): supermaly's product
+  // page now sets the block of its own set in TWO columns, two "label：value" pairs on a row ("| Genset Model：SC700GFK | Steady State
+  // Voltage Regulation： ≤±0.5%", "| Model: KTAA19-G6A | Type: 4-stroke, …"), the related sets below it in one column as before. The
+  // label reader takes one pair per row, so the page's own set was lost (the block reads as one cell). For the pages listed here (NCC +
+  // n), a row whose TWO cells are each "label[:：]value" is read as two rows, the left pair first: the row's own text, nothing guessed.
+  // Not a general rule: other suppliers' two-cell rows ("| Model | 4B3.9-G11") are a label and its value.
+  // n200–n205 = the pages n101–n106 crawled again 13/12/2026 (thu-cao/dot6-g9), kept BESIDE the old snapshot: the new page no
+  // longer prints the set's "Noise(LP1m)" line, so the old page stays for that cell (brief: a missing cell keeps the old one).
+  // The other 61 supermaly pages with this layout (#1667) are not listed: Khoa to decide (cau-hoi/web-dot-6-bo-cuc.md).
+  const PAIR_LABEL_ROWS = [{ supplierId: "supermaly", n: [200, 201, 202, 203, 204, 205], khoa: "Khoa 14/12/2026" }];
+  const PAIR_LABEL_ROW = /^\|\s*([^|:：]{2,60}[:：][^|]*?)\s*\|\s*([^|:：]{2,60}[:：][^|]*?)\s*$/;
+  const pairLabelRows = (s, t) => {
+    if (!PAIR_LABEL_ROWS.some((x) => x.supplierId === s.id && x.n.includes(+t.n)) || (t.header || []).length) return t;
+    const rows = (t.rows || []).flatMap((r) => { const m = String(r).trim().match(PAIR_LABEL_ROW); return m ? [`| ${m[1]}`, `| ${m[2]}`] : [r]; });
+    return rows.length === (t.rows || []).length ? t : { ...t, rows };
+  };
   function readSupplier(s, notes) {
     const out = [];
     if (s.role === "controller_maker") return out;
@@ -2629,7 +2647,8 @@
       const ti = (s.specTables || []).findIndex((t) => +t.n === x.n);
       note(ti >= 0 ? s.specTables[ti] : { n: x.n, title: "" }, ti >= 0 ? ti : null, null, "dòng tiêu đề bổ sung: bảng đổi tiêu đề / dòng đầu, không áp", `${x.header} / ${x.first}`);
     }
-    (s.specTables || []).forEach((t0, ti) => {
+    (s.specTables || []).forEach((tRaw, ti) => {
+      const t0 = pairLabelRows(s, tRaw);
       const url = ((s.sources || []).find((x) => x.n === t0.n) || {}).url || "";
       // Header lines the crawl lost (HEADER_LINES, buoc-3-r3): put back in front of the saved ones, for the reading only.
       const hl = headerLinesOf(s, t0);
@@ -9422,6 +9441,12 @@
     {"supplierId": "green-power-generators", "n": 108, "genset": "GP630 A/H", "line": "| GP630 A/H | O | 567 | 627 | DP180LA | E | 10 | 94.2 | 320 | 3400 | 1400 | 2100 | 3970 | | | |", "act": "dropspec", "keys": ["cyl"], "khoa": "Khoa 08/12/2026 (điều phối, đo top 30 #1343)", "why": "[green-power n108 GP630 A/H] mã động cơ theo tờ riêng là DP158CC; xi lanh / dung tích của bảng tổng là của mã khác (DP180LA) và tờ DP158CC đã bị bỏ hai số này: để trống"},
     {"supplierId": "green-power-generators", "n": 108, "genset": "GP700 A/H", "line": "| GP700 A/H | O | 640 | 710 | DP180LB | E | 10 | 103.8 | 320 | 3400 | 1400 | 2100 | 4000 | | | |", "act": "dropspec", "keys": ["cyl"], "khoa": "Khoa 08/12/2026 (điều phối, đo top 30 #1343)", "why": "[green-power n108 GP700 A/H] mã động cơ theo tờ riêng là DP158CD; xi lanh / dung tích của bảng tổng là của mã khác (DP180LB) và tờ DP158CD đã bị bỏ hai số này: để trống"}
   ];
+  // green-power-generators n1257 tờ GP11 SH/P-SV (sua-nho-1512-3 C3, Khoa duyệt 15/12/2026; test `suppliers/gp11-403j.test.mjs`): ô "Brand and
+  // model" ghi "403J-11G (M)", "(M)" = điều tốc cơ của chính tờ (ngay dưới: "Meccanico" và "| Regolatore di giri | Governor type … Mechanical";
+  // bảng tổng n122 của cùng NCC ghi "| GP11 A/P-SV | O | 9 | 10 | 403J-11G | M | …", cột M/E). Model động cơ là "403J-11G" (khoá của 8 NCC
+  // khác). NGOẠI LỆ TƯỜNG MINH một tờ (NCC + n + dòng nguyên văn), không nới luật chung đọc ngoặc; dòng đổi thì hết hiệu lực.
+  const GP11_403J = [{ supplierId: "green-power-generators", n: 1257, genset: "GP11 SH/P-SV", line: "403J-11G (M)", act: "setmodel", from: "403J-11G (M)", to: "403J-11G",
+    khoa: "Khoa 15/12/2026 (sua-nho-1512-3 C3)", why: "[green-power-generators n1257 GP11 SH/P-SV] \"403J-11G (M)\": (M) là điều tốc Mechanical của chính tờ, model động cơ là 403J-11G" }];
   // cgm-italia catalog 2026 (n5001, catalog-cgm.mjs): mã động cơ in sai so với dòng web n101 của CÙNG tổ máy (Khoa 13/12/2026 qua điều
   // phối, #1632: "Ngoại lệ sửa cho đúng"; test `catalog-cgm.test.mjs`). Căn cứ kiểm được: cùng model, cùng công suất prime / stand-by
   // kVA / kW, mọi ô số liệu khác (M/E, cấp khí thải, tiêu hao ¾ tải, bồn, mã / kg / kích thước bản trần và bản vỏ, dB(A), tủ) trùng dòng
@@ -9506,7 +9531,12 @@
     ["pulita-energy", 105, "PLC-1000GF", "H16V190ZLT-2", "| Displacement (L) | 71.4 | 52.5", "disp", "jichai: 97.53", "Khoa duyệt 14/12 câu C2"],
     ["chenxing-weifang", 166, "75GF", "SC4H115D2", "| 输出电流 | 135A | 压缩比 | 17:1 | 输出电流 | 135A", "compr", "depco-power, fdk-energy, landtop-fuzhou +2 NCC: 17.3", "Khoa duyệt 14/12 câu C2"],
   ].map(([supplierId, n, genset, model, line, key, others, via]) => ({ supplierId, n, ...(genset ? { genset } : { model }), line, act: "dropspec", keys: [key], khoa: via ? "điều phối 14/12/2026 (soát #1666 / #1667)" : "điều phối 13/12/2026 (brief web-dot-6, Khoa duyệt 12–13/12)",
-    why: `[${supplierId} n${n} ${model}] ô ${key} mâu thuẫn mọi nguồn khác (${others})${via ? ` (${via})` : " và làm đổi loại ứng viên ở top 30"}: bỏ riêng ô này` }));
+    why: `[${supplierId} n${n} ${model}] ô ${key} mâu thuẫn mọi nguồn khác (${others})${via ? ` (${via})` : " và làm đổi loại ứng viên ở top 30"}: bỏ riêng ô này` }))
+    // web-dot-6-bo-cuc (brief điều phối 14/12/2026, cùng cách bỏ riêng ở trên): bộ đọc hai cặp nhãn của supermaly đọc được tỉ số nén
+    // DP126LB "15.75:1" của n203 (trang SN400GFK chép y số của trang SC13G420D2); 5 NCC khác ghi 17.2:1 và ô này làm đổi top 30 ở 7 lượt.
+    // Dòng là hàng ĐÃ TÁCH (bản ghi giữ hàng tách); hàng nguồn nguyên văn "| Power: 408.75KVA | Compression ratio：15.75:1".
+    .concat([{ supplierId: "supermaly", n: 203, genset: "SN400GFK", line: "| Compression ratio：15.75:1", act: "dropspec", keys: ["compr"], khoa: "điều phối 14/12/2026 (brief web-dot-6-bo-cuc)",
+      why: "[supermaly n203 DP126LB] ô compr 15.75:1 mâu thuẫn mọi nguồn khác (aosif, depco-power, keypower, mpmc-powertech, powerzoo: 17.2:1; powerpack 17,2 : 1) và làm đổi loại ứng viên ở top 30: bỏ riêng ô này" }]);
   // Soát #1666 / #1667 (điều phối 14/12/2026, nghiem-thu/soat-1666-1667.md nhánh dieu-phoi; test suppliers/web-dot-6.test.mjs): bản ghi của trang
   // cào lại mà bộ đọc chung đọc LỆCH (không sửa bộ đọc chung): `drop` mã động cơ / đầu phát là chữ rác, mã đầu phát / bộ điều khiển / tên dòng đọc
   // thành động cơ (B, C, G); `nopower` công suất trộn hai sản phẩm / hai ô (D: standby < prime, tỉ số > 1,25, kVA / kW lệch); `setlevel` nhãn mức
@@ -9881,7 +9911,7 @@
     [10070, "KPX-YC55P", "KPX-YC69P", "KPX-YC69P 60Hz 55kW 69kVA YUCHAI engine YC4D100Z-D20 diesel generator", "p1113: tiêu đề + 55 kW / 69 kVA ghi KPX-YC69P; ô Model ghi KPX-YC55P (tên của máy 44 kW / 55 kVA YC4D80Z-D20, trang n10066)"],
   ].map(([n, from, to, title, why]) => ({ supplierId: "keypower", n, genset: from, line: `Model: ${from}`, pageTitle: title, act: "setgenset", from, to: [to], khoa: KP_TEN_TRANG_KHOA, why: `[keypower n${n}] ${why}: tên theo tiêu đề trang` }));
   function rowExceptions(s, list, note) {
-    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...CGM_CATALOG_SUA, ...LONGKAI_HEAD_KW, ...DEMAN_BANG_DU, ...CONG_SUAT_GHI_SAI, ...WEB_DOT6_DROPSPEC, ...WEB_DOT6_SOAT, ...KP_TEN_TRANG_SAI].filter((x) =>x.supplierId === s.id);
+    const ex = [...ROW_EXCEPTIONS, ...DISP_EXCEPTIONS, ...COT_CHEP_LECH, ...DONG_NGHI_SAI, ...SUA_GIA_TRI_SAI_67, ...CHANGCHAI_COT, ...KACHAI_SPI_U24M, ...CHUA_CHUAN_43, ...GP_CGM_TONG, ...GP11_403J, ...CGM_CATALOG_SUA, ...LONGKAI_HEAD_KW, ...DEMAN_BANG_DU, ...CONG_SUAT_GHI_SAI, ...WEB_DOT6_DROPSPEC, ...WEB_DOT6_SOAT, ...KP_TEN_TRANG_SAI].filter((x) =>x.supplierId === s.id);
     if (!ex.length) return list;
     const out = [];
     for (const o of list) {
