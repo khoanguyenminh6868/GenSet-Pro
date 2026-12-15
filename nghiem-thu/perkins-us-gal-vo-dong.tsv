@@ -1,0 +1,10 @@
+model	truong	nguon	dong_bang	truoc	sau	gop
+2806A-E18TAG1A	oil_capacity	perkins n1090 bảng 279 dòng 7	| Total lubricating oil capacity, litres | 62 (16.4)	62 (16.4) (chữ)	62 L	gộp vào mục 62 L (7 NCC, đã có perkins)
+2806A-E18TAG2	oil_capacity	perkins n1090 bảng 280 dòng 7	| Total lubricating oil capacity, litres | 62 (16.4)	62 (16.4) (chữ)	62 L	gộp vào mục 62 L (18 → 19 NCC)
+2806A-E18TAG3	oil_capacity	perkins n1090 bảng 281 dòng 7	| Total lubricating oil capacity, litres | 62 (16.4)	62 (16.4) (chữ)	62 L	gộp vào mục 62 L (3 → 4 NCC)
+2806A-E18TTAG4	oil_capacity	perkins n1090 bảng 282 dòng 7	| Total lubricating oil capacity, litres | 68 (18)	68 (18) (chữ)	68 L	gộp vào mục 68 L (3 → 4 NCC)
+2806A-E18TTAG5	oil_capacity	perkins n1090 bảng 283 dòng 7	| Total lubricating oil capacity, litres | 68 (18)	68 (18) (chữ)	68 L	gộp vào mục 68 L (4 → 5 NCC)
+2806A-E18TTAG6	oil_capacity	perkins n1090 bảng 284 dòng 7	| Total lubricating oil capacity, litres | 68 (18)	68 (18) (chữ)	68 L	gộp vào mục 68 L (1 → 2 NCC)
+2806A-E18TTAG7	oil_capacity	perkins n1090 bảng 285 dòng 7	| Total lubricating oil capacity, litres | 68 (18)	68 (18) (chữ)	68 L	gộp vào mục 68 L (1 → 2 NCC)
+403F-15G	coolant_capacity	perkins n1057 bảng 226 dòng 8	| Total coolant capacity, litres | 6.0 (1.6)	6.0 (1.6) (chữ)	6 L	mục mới
+403J-07G	coolant_capacity	perkins n1057 bảng 222 dòng 7	| Total coolant capacity, litres | 2.6 (0.7)	2.6 (0.7) (chữ)	2.6 L	mục mới
