@@ -6,12 +6,12 @@ import fs from "node:fs";
 const read = (p) => fs.readFileSync(new URL(p, import.meta.url), "utf8").replace(/\r\n/g, "\n");
 const list = () => { const s = read("../../bot/genbid-hsmt/files-extract.js"); return `(async () => ${s.slice(s.indexOf("await (async")).trim().replace(/;$/, "")})()`; };
 export const render = () => `// TỆP SINH RA (npm run gen), đừng sửa tay.\nexport const BRIDGE_SRC = ${JSON.stringify(read("../page/bridge.js"))};\nexport const LIST_SRC = ${JSON.stringify(list())};\n`;
-export const SAFARI_VERSION = "1.0.1";
+export const SAFARI_VERSION = "1.0.2";
 const SITE = "https://genset-pro-web.vercel.app/vnegp.user.js";
 export const renderSafari = () => {
   return `// ==UserScript==
 // @name         GenBid VNeGP
-// @description  Tải tệp muasamcong trên iPhone, không cần VNeGP Client Agent
+// @description  Tải tệp muasamcong trên iPhone (Safari) và Android (Firefox, Edge), không cần VNeGP Client Agent
 // @version      ${SAFARI_VERSION}
 // @match        https://muasamcong.mof.gov.vn/*
 // @run-at       document-start

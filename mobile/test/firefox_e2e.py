@@ -45,9 +45,11 @@ def go_soft(url):
     try: go(url)
     except Exception as e: log("mở trang chưa xong:", url, str(e)[:150])
 def wait_new(before, secs, what):
-    end = time.time() + secs
+    end, asked = time.time() + secs, False
     while time.time() < end:
-        tap_text(r"Download|Tải xuống|Tải về") or clear_screens(2)  # Firefox có lúc hỏi trước khi tải
+        # Firefox có lúc hỏi trước khi tải: bấm Download MỘT lần (thanh "Download" của trình xem PDF bấm mãi thì tải lặp tệp cũ).
+        if not asked and tap_text(r"Download|Tải xuống|Tải về"): asked = True
+        else: clear_screens(2)
         now = downloads(); new = {k: v for k, v in now.items() if k not in before or before[k] != v}
         if new and all(v > 0 for v in new.values()):
             time.sleep(3)
@@ -110,11 +112,13 @@ for _ in range(30):
 log("danh sách:", st["rows"], "|", st["note"]); shot("3-danh-sach")
 if not st["rows"]: sys.exit("KHÔNG đọc được danh sách tệp")
 
-for i in range(min(2, len(st["rows"]))):
+tabs = len(s("GET", "/window/handles"))
+for i in range(len(st["rows"])):
     before = downloads()
     js("[...document.getElementById('vnegp-safari').shadowRoot.querySelectorAll('.row:not(.head) button')][arguments[0]].click()", i)
-    ok &= bool(wait_new(before, 120, f"tải tệp {i + 1} ({st['rows'][i]})")); shot(f"4-tai-{i + 1}")
-    log("trang vẫn ở gói:", "notifyNo=" in s("GET", "/url"))
+    ok &= bool(wait_new(before, 180, f"tải tệp {i + 1} ({st['rows'][i]})")); shot(f"4-tai-{i + 1}")
+    stay = "notifyNo=" in s("GET", "/url") and len(s("GET", "/window/handles")) == tabs and bool(ui_state())
+    log("trang gói vẫn mở, không thêm thẻ:", stay, "| bảng:", (ui_state() or {}).get("note")); ok &= stay
 
 js("document.getElementById('vnegp-safari').shadowRoot.querySelector('.panel button').click()")
 before = downloads()

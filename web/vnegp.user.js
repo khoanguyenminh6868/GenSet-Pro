@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GenBid VNeGP
-// @description  Tải tệp muasamcong trên iPhone, không cần VNeGP Client Agent
-// @version      1.0.1
+// @description  Tải tệp muasamcong trên iPhone (Safari) và Android (Firefox, Edge), không cần VNeGP Client Agent
+// @version      1.0.2
 // @match        https://muasamcong.mof.gov.vn/*
 // @run-at       document-start
 // @inject-into  page
@@ -13,11 +13,14 @@
 // Bản cho Safari trên iPhone (tiện ích Userscripts), thay phần giao diện của app: npm run gen ghép tệp này TRƯỚC page/bridge.js
 // thành web/vnegp.user.js. Tệp công khai: chuyển Safari tới link tải (máy chủ trả "attachment" nên trang đứng yên, Safari hỏi Tải về).
 // Nhiều tệp cùng lúc: Safari chỉ giữ một câu hỏi, nên tệp sau hiện thành nút trong bảng để bấm từng cái.
+// Android (Firefox + Violentmonkey, Edge + Tampermonkey): chuyển tới link thì Firefox mở PDF trong trình xem và bỏ trang gói,
+// nên ở đó tải nội dung về (cùng gốc muasamcong) rồi lưu bằng link blob có tên tệp, lần lượt từng tệp (thử ở job firefox của CI).
 (function () {
   if (window.__vnegp) return;
   window.__vnegpSafari = true; // bridge.js: để Safari tự tải tệp trang dựng ra ("Tải TBMT")
   const SHARE = /^https:\/\/muasamcong\.mof\.gov\.vn\/api\/unau\/edocproxy\/file\/share\/[0-9a-f]{32,128}$/i;
-  let last = 0, ui, warned = false;
+  const ANDROID = /Android/i.test(navigator.userAgent), WHERE = ANDROID ? "thư mục Tải xuống (Download)" : "mục Tải về của Safari và trong app Tệp";
+  let last = 0, ui, warned = false, queue = Promise.resolve();
   const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
 
   function build() {
@@ -42,7 +45,7 @@
       title.textContent = "Tệp của gói"; list.replaceChildren(); ui.show("Đang đọc danh sách tệp…"); open.disabled = true;
       let r; try { r = await window.__vnegpList(); } catch (e) { r = { files: [], error: String((e && e.message) || e) }; }
       open.disabled = false; title.textContent = `Tệp gói ${r.notifyNo || ""}`;
-      note.textContent = r.files.length ? "Bấm Tải từng tệp. Tệp nằm ở mục Tải về của Safari và trong app Tệp."
+      note.textContent = r.files.length ? `Bấm Tải từng tệp. Tệp nằm ở ${WHERE}.`
         : `${r.error || "Không thấy tệp nào."} Mở mục "Thông báo mời thầu" của gói rồi bấm lại.`;
       for (const f of r.files) {
         const row = el("div", "", "row"), b = el("button", "Tải");
@@ -58,10 +61,28 @@
     a.href = m.url; row.append(el("span", m.name || `Tệp ${u.list.children.length + 2}`, "n"), a); u.list.append(row);
     u.show("Safari tải từng tệp một. Bấm Tải cho các tệp còn lại.");
   }
+  function fileName(m, res) { // tên trang đưa, không thì tên máy chủ trả (bỏ dấu thời gian đầu tên như app)
+    if (m.name) return m.name;
+    const h = res.headers.get("content-disposition") || "", x = /filename\*=UTF-8''([^;]+)/i.exec(h) || /filename="?([^";]+)"?/i.exec(h);
+    let n = x ? x[1] : ""; try { n = decodeURIComponent(n); } catch (e) { /* giữ nguyên */ }
+    return n.trim().replace(/^\d{12,17}_(?=.)/, "") || "tai-lieu";
+  }
+  async function save(m) { // Android: tải về rồi lưu, trang gói đứng yên
+    const u = build(), prev = u.panel.hidden; u.show(`Đang tải ${m.name || "tệp"}…`);
+    try {
+      const res = await fetch(m.url);
+      if (!res.ok) throw new Error(`máy chủ trả mã ${res.status}`);
+      const name = fileName(m, res), href = URL.createObjectURL(await res.blob()), a = el("a");
+      a.href = href; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(href), 60000);
+      u.show(`Đã lưu ${name} vào ${WHERE}.`); if (prev) setTimeout(() => { u.panel.hidden = true; }, 4000);
+    } catch (e) { u.show(`Không tải được ${m.name || "tệp"}: ${(e && e.message) || e}`); }
+  }
   window.ReactNativeWebView = { postMessage(s) {
     const m = JSON.parse(s);
     if (m.type === "file") {
       if (!SHARE.test(m.url)) return alert("GenBid VNeGP: link tải không phải của muasamcong.");
+      if (ANDROID) { queue = queue.then(() => save(m)); return; }
       if (Date.now() - last < 5000) return ready(m);
       last = Date.now(); location.href = m.url;
     } else if (m.type === "error") alert(`Không tải được tệp${m.name ? " " + m.name : ""}: ${m.message}`);
