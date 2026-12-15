@@ -3926,5 +3926,19 @@
       ]
     }
   ],
+  "marine": [
+    {
+      "n": 104,
+      "quote": "MAK 8M25 HFO Marine Generator Set. Rated at 2530kw, 60hz, 690v, 720rpm, 0.9PF, 4 Stroke, 8 Cylinder, 2385Amps, Tier 1. Year 2009, units have zero hours since new."
+    },
+    {
+      "n": 140,
+      "quote": "Caterpillar 3508B Marine Generator Set. Rated 910 kW Prime, 480 V, 1800 RPM, 60 HZ. Year 2014 with less than 1000 hours since new. ABS Certified."
+    },
+    {
+      "n": 150,
+      "quote": "Caterpillar 3406B DITA Marine Generator Sets. Rated at 190kw, 208hp, 480v, 1200rpm, 12 wire. Year 1996/1997, hours range between 3330 and 4000 hours since top-end rebuilt. Come with ABS Certificate, Heat exchanger cooled, starter electric/air. KATO Generator End."
+    }
+  ],
   "id": "younes-bros"
 }

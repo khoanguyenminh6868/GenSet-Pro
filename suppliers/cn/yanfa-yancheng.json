@@ -649,5 +649,19 @@
         "| CCFJ-1800GF | 1800 | 2250 | 1800 | 60 | QSK60-DMT | 60 | 1900 | 446 | 6150 | 2200 | 2500 | 15200"
       ]
     }
+  ],
+  "marine": [
+    {
+      "n": 111,
+      "quote": "| | CCFJ-康明斯（DCEC/CCEC)系列船用柴油发电机组"
+    },
+    {
+      "n": 112,
+      "quote": "| Technical Data of CCJ-DCEC/CCEC(Cummins) series of Marine Diesel Generating Sets (1800r/min 60Hz)"
+    },
+    {
+      "n": 113,
+      "quote": "| Technical Data of CCFJ-Cummins series of Marine Diesel Generating Sets (1500r/min 50Hz, 1800r/min 60Hz)"
+    }
   ]
 }

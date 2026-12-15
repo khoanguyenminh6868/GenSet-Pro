@@ -426,6 +426,16 @@
       "file": "sources/tecgen-fujian/140.md"
     },
     {
+      "n": 142,
+      "url": "https://www.dgdieselgenerator.com/sale-42701552-250kva-marine-generator-set-powered-by-weichai-wp10cd238e200-marine-engine.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Model Number | TG275WCM"
+      ],
+      "file": "sources/tecgen-fujian/142.md"
+    },
+    {
       "n": 143,
       "url": "https://www.dgdieselgenerator.com/quality-41340877-100kw-silent-deutz-diesel-generators-continuous-duty-diesel-generator",
       "accessedAt": "2026-12-13",
@@ -6586,6 +6596,16 @@
       "file": "sources/tecgen-fujian/837.md"
     },
     {
+      "n": 838,
+      "url": "https://www.dgdieselgenerator.com/sale-41240347-weichai-12kw-15kva-diesel-marine-generator-220v-690v-commercial.html",
+      "accessedAt": "2026-12-13",
+      "tier": "A",
+      "quote": [
+        "| Model Number | TGWC-15M"
+      ],
+      "file": "sources/tecgen-fujian/838.md"
+    },
+    {
       "n": 839,
       "url": "https://www.dgdieselgenerator.com/supplier-4319902p3-weichai-diesel-generator",
       "accessedAt": "2026-12-13",
@@ -8089,6 +8109,33 @@
         "| Prime Output: | 68kW / 85kVA",
         "| Standby Output: | 75kW / 94kVA",
         "| Standby Output: | 31kW /39kVA"
+      ]
+    },
+    {
+      "n": 142,
+      "title": "250kVA Marine Generator Set Powered By Weichai WP10CD238E200 Marine Engine",
+      "header": [],
+      "rows": [
+        "| Model Number | TG275WCM",
+        "| Engine | Weichai WP10CD238E200 | Cooling System | Sea-water Exchanger",
+        "| Genset Model | TG275WCM",
+        "| Rated Power | 200kW / 250kVA",
+        "| Standby Power | 220kW / 250kVA",
+        "| Rated Voltage | 230 / 400V",
+        "| Rated Current (A) | 360.9A",
+        "| Dimension (mm) | L2800 x W1200 x H1600",
+        "| Model | WP10CD238E200",
+        "| Rated Power | 216kW",
+        "| Rated Speed (rpm) | 1500rpm",
+        "| Cylinder No. | 4",
+        "| Bore*Stroke (mm) | 126 x 130",
+        "| Displacement(L) | 9.726",
+        "| Fuel Consumption (g/Kw*h) | 192@100% load",
+        "| Starting method | 24V DC",
+        "| Model | TGI274S200M",
+        "| Rated Power | 250kVA",
+        "| Voltage Regulation | <=±1",
+        "| Model | SGC-420"
       ]
     },
     {
@@ -21585,6 +21632,31 @@
       ]
     },
     {
+      "n": 838,
+      "title": "Weichai 12kW 15kVA Diesel Marine Generator 220V-690V Commercial",
+      "header": [],
+      "rows": [
+        "| Model Number | TGWC-15M",
+        "| Cooling System | Sea-weater Heater | Dimension | L1300 X W630 X H1000mm",
+        "| Frequency | 50Hz/60Hz | Fuel | Diesel",
+        "| Noise Level | ≤80dB(A) | Output | 12kW / 15kVA",
+        "| Speed | 1500rpm/1800rpm | Type | Marine Generators",
+        "| Voltage | 220V-690V | Warranty | 1-2 Years",
+        "| Weight | 650kgs",
+        "Prime Output: 12kW",
+        "| Voltage | 120V",
+        "| Prime Power | 12kW / 15kVA",
+        "| Engine Model | WP2.3CD25E200",
+        "| Alternator Model | TGM-10-4",
+        "| Weight (kgs) | 650",
+        "| Standby power (kW) | 25",
+        "| Bore of Stroke (mm) | 89 x 92",
+        "| Displacement (L) | 2.289",
+        "| Fuel consumption | at 60Hz",
+        "| Model | TGM-10-4"
+      ]
+    },
+    {
       "n": 839,
       "title": "Weichai Diesel Generator factory, Buy good quality Weichai Diesel Generator Products from China",
       "header": [],
@@ -22587,6 +22659,61 @@
         "| Frequency: | 50Hz",
         "| Output: | 125kVA / 138kVA"
       ]
+    }
+  ],
+  "marine": [
+    {
+      "n": 142,
+      "quote": "250kVA Marine Generator Set Powered By Weichai WP10CD238E200 Marine Engin"
+    },
+    {
+      "n": 310,
+      "quote": "Home / Other Generators / 154kw Marine Generator With Sea Water Heater For Continuous Emergency Power"
+    },
+    {
+      "n": 356,
+      "quote": "Home / Open Type Diesel Generators / 150kva Diesel Generator For Boat Powered By Chinese Engine"
+    },
+    {
+      "n": 473,
+      "lines": [
+        "| Engine Brand: | Weichai Marine WP10CD200E220"
+      ],
+      "quote": "| Engine Brand: | Weichai Marine WP10CD200E220"
+    },
+    {
+      "n": 489,
+      "quote": "Home / Other Generators / 9kW Marine Diesel Generator Set With Sea Water Pump Cooling System Marine USE"
+    },
+    {
+      "n": 522,
+      "quote": "Home / Weichai Diesel Generator / 193kva Marine Diesel Generator Powered By Weichai Engine For Sailboats"
+    },
+    {
+      "n": 531,
+      "quote": "Home / Weichai Diesel Generator / Marine Diesel Generator 150kW Weichai Marine Diesel Generator With Sea water Heater Exchanger"
+    },
+    {
+      "n": 689,
+      "lines": [
+        "| Engine Brand: | Weichai Marine WP10CD200E220"
+      ],
+      "quote": "| Engine Brand: | Weichai Marine WP10CD200E220"
+    },
+    {
+      "n": 737,
+      "lines": [
+        "| Engine Brand: | Weichai Marine WP10CD200E220"
+      ],
+      "quote": "| Engine Brand: | Weichai Marine WP10CD200E220"
+    },
+    {
+      "n": 752,
+      "quote": "Home / Weichai Diesel Generator / 150kW Marine Diesel Generator Powered by Weichai Marine Engine with Leory Somer Alternator"
+    },
+    {
+      "n": 838,
+      "quote": "Weichai 12kW 15kVA Diesel Marine Generator 220V-690V Commercial"
     }
   ],
   "controllers": [

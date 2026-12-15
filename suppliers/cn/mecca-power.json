@@ -354,6 +354,16 @@
       "file": "sources/mecca-power/188.md"
     },
     {
+      "n": 190,
+      "url": "https://www.meccapower.com.cn/CCS-IMO-Marine-Cummins-Diesel-Engine-Generator-20kw-1500kw-pd40747861.html",
+      "accessedAt": "2026-10-28",
+      "tier": "A",
+      "quote": [
+        "| Model | LTP | PRP | ENGINE | Fuel Cons. | Cylinder | Displacement | Gov. | Dimention | Weight"
+      ],
+      "file": "sources/mecca-power/190.md"
+    },
+    {
       "n": 1001,
       "url": "https://jmrorwxhnjnrln5q-static.micyjz.com/MC110YT+Generator+Set+Technical+Data-aidllBprKpilnSRokimmlikiq.pdf",
       "accessedAt": "2026-12-12",
@@ -1585,6 +1595,52 @@
       ]
     },
     {
+      "n": 190,
+      "title": "CCS/IMO Marine Cummins Diesel Engine Generator 20kw-1500kw from China manufacturer - Mecca Power",
+      "header": [
+        "| Model | LTP | PRP | ENGINE | Fuel Cons. | Cylinder | Displacement | Gov. | Dimention | Weight",
+        "| KVA | KW | KVA | KW | Model | L/H(100%) | L | L*W*H (MM) | KGS"
+      ],
+      "rows": [
+        "| CCFJ-20 | 28 | 22 | 25 | 20 | 4BTA3.9-GM47 | 12 | 4L | 3.9 | E | 1670*850*1270 | 800",
+        "| CCFJ-30 | 41 | 33 | 38 | 30 | 4BTA3.9-GM47 | 12 | 4L | 3.9 | E | 1670*850*1270 | 800",
+        "| CCFJ-40 | 55 | 44 | 50 | 40 | 4BTA3.9-GM47 | 12 | 4L | 3.9 | E | 1670*850*1270 | 800",
+        "| CCFJ-50 | 69 | 55 | 63 | 50 | 6BT5.9-GM83 | 22 | 6L | 5.9 | E | 1900*900*1300 | 1000",
+        "| CCFJ-64 | 88 | 70 | 80 | 64 | 6BT5.9-GM83 | 22 | 6L | 5.9 | E | 1900*900*1300 | 1100",
+        "| CCFJ-70 | 96 | 77 | 88 | 70 | 6BT5.9-GM83 | 22 | 6L | 5.9 | E | 1900*900*1300 | 1100",
+        "| CCFJ-76 | 105 | 84 | 95 | 76 | 6BTA5.9-GM100 | 26 | 6L | 5.9 | E | 1900*900*1300 | 1250",
+        "| CCFJ-85 | 117 | 94 | 106 | 85 | 6BTA5.9-GM100 | 26 | 6L | 5.9 | E | 2020*900*1300 | 1300",
+        "| CCFJ-96 | 132 | 106 | 120 | 96 | 6CT8.3-GM115 | 29 | 6L | 8.3 | E | 2080*900*1360 | 1650",
+        "| CCFJ-120 | 165 | 132 | 150 | 120 | 6CTA8.3-GM155 | 39 | 6L | 8.3 | E | 2080*1000*1790 | 1720",
+        "| CCFJ-132 | 182 | 145 | 165 | 132 | 6CTA8.3-GM155 | 39 | 6L | 8.3 | E | 2080*1000*1790 | 1720"
+      ]
+    },
+    {
+      "n": 190,
+      "title": "CCS/IMO Marine Cummins Diesel Engine Generator 20kw-1500kw from China manufacturer - Mecca Power",
+      "header": [
+        "| Model | LTP | PRP | ENGINE | Fuel Cons. | Cylinder | Displacement | Gov. | Dimention | Weight",
+        "| KVA | KW | KVA | KW | Model | L/H(100%) | L | L*W*H (MM) | KGS"
+      ],
+      "rows": [
+        "| CCFJ-150 | 206 | 165 | 188 | 150 | NT855-D(M) | 47 | 6L | 14 | E | 2760*1000*1790 | 2700",
+        "| CCFJ-180 | 248 | 198 | 225 | 180 | NT855-D(M) | 47 | 6L | 14 | E | 2760*1000*1790 | 2700",
+        "| CCFJ-200 | 275 | 220 | 250 | 200 | NT855-D(M) | 48 | 6L | 14 | E | 2760*1000*1790 | 2700",
+        "| CCFJ-250 | 344 | 275 | 313 | 250 | NT855-D(M) | 53 | 6L | 14 | E | 2760*1000*1790 | 2800",
+        "| CCFJ-280 | 385 | 308 | 350 | 280 | NT855-D(M) | 53 | 6L | 14 | E | 2998*1000*1790 | 2950",
+        "| CCFJ-300 | 413 | 330 | 375 | 300 | KTA19-D(M) | 82.5 | 6L | 19 | E | 2998*1000*1790 | 3360",
+        "| CCFJ-350 | 481 | 385 | 438 | 350 | KTA19-D(M) | 82.5 | 6L | 19 | E | 3170*1000*1920 | 3480",
+        "| CCFJ-400 | 550 | 440 | 500 | 400 | KTA19-D(M) | 82.5 | 6L | 19 | E | 3170*1000*1920 | 3650",
+        "| CCFJ-500 | 688 | 550 | 625 | 500 | KTA38-D(M) | 167 | 12V | 38 | E | 4050*1500*2480 | 7200",
+        "| CCFJ-600 | 825 | 660 | 750 | 600 | KTA38-D(M) | 167 | 12V | 38 | E | 4050*1500*2480 | 7200",
+        "| CCFJ-700 | 963 | 770 | 875 | 700 | KTA38-D(M) | 186 | 12V | 38 | E | 4050*1500*2480 | 7200",
+        "| CCFJ-800 | 1100 | 880 | 1000 | 800 | KTA38-D(M) | 195 | 12V | 38 | E | 4100*1500*2480 | 7350",
+        "| CCFJ-1000 | 1375 | 1100 | 1250 | 1000 | KTA50-D(M1) | 282 | 16V | 50 | E | 4500*1500*2480 | 9500",
+        "| CCFJ-1100 | 1513 | 1210 | 1375 | 1100 | KTA50-D(M2) | 282 | 16V | 50 | E | 4500*1500*2480 | 9500",
+        "| CCFJ-1500 | 2063 | 1650 | 1875 | 1500 | QSK60-D(M) | 461 | 16V | 60 | E | 5000*1760*1825 | 17630"
+      ]
+    },
+    {
       "n": 5001,
       "title": "Catalog mecca-power-catalog-2026 — trang 8 trái (50Hz)",
       "header": [
@@ -2782,6 +2838,20 @@
         "| Bearing | Single",
         "Control System"
       ]
+    }
+  ],
+  "marine": [
+    {
+      "n": 187,
+      "quote": "Home / Product list / Marine Generators / 373KW Cummins KTA19-M3 Marine Engine Diesel Generator BV"
+    },
+    {
+      "n": 188,
+      "quote": "Home / Product list / Marine Generators / 447KW Cummins KTA19-M3 Marine Engine Diesel Generator CCS/IMO"
+    },
+    {
+      "n": 190,
+      "quote": "Home / Product list / Marine Generators / CCS/IMO Marine Cummins Diesel Engine Generator 20kw-1500kw"
     }
   ],
   "controllers": [

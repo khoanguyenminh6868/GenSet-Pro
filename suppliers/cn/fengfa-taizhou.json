@@ -831,6 +831,16 @@
       ]
     }
   ],
+  "marine": [
+    {
+      "n": 101,
+      "quote": "Since its inception in 1919, Cummins has been dedicated to the development and production of marine diesel engines. In 1925, the company introduced the first fully enclosed marine diesel engine to the market. By the 1970s, Cummins had established a strong market presence with its V903, V504, and 555"
+    },
+    {
+      "n": 102,
+      "quote": "The Weichai Marine Generator is a type of shipboard diesel generator that belongs to the category of self-contained power plant alternating current power supply equipment. It is a small-scale power generation equipment that uses an internal combustion engine as the power source to drive the generato"
+    }
+  ],
   "controllers": [
     {
       "brand": "Deep Sea",
