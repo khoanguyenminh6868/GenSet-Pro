@@ -27,7 +27,7 @@ Tách từ [[config-suggest]] ngày 07/12/2026. Ngoại lệ từng ca (nguyên 
 
 ## Điện áp, chia chỗ (Khoa 15/12/2026)
 - Bản khớp điện áp HSMT +5, lệch −5, áp cho MỌI NCC; nhóm cố định {380, 400, 415, 416}, {220, 230, 240}, 440 riêng (Khoa 15/12, thay "lệch ≤ 10 %"); một dòng HSMT nêu hai mức khác nhóm ("400 & 440 VAC") thì không chấm. HSMT một pha mà dòng chỉ ghi "400/230 V", không rõ pha: 0 điểm (#1717).
-- HSMT ghi "G7, OECD, NICs" = nhóm mở rộng, không lọc chặt G7; đòi hãng TỔ MÁY G7 thì xưởng TQ dùng động cơ G7 vẫn không nhận. Máy ngoài G7 ở gói này chấm "cần xác nhận" (chưa có danh sách OECD / NICs có nguồn).
+- HSMT ghi "G7, OECD, NICs" hay "OECD/G20" = nhóm mở rộng, không lọc chặt G7; đòi hãng TỔ MÁY G7 thì xưởng TQ dùng động cơ G7 vẫn không nhận. Máy ngoài G7 ở gói này chấm "cần xác nhận" (chưa có danh sách OECD / NICs có nguồn).
 - Đầu phát phải đủ công suất ở MỌI điện áp HSMT nêu, không chỉ một điện áp.
 - Chia chỗ (#1703): dòng lặp cùng NCC nhường NCC khác, nhưng máy ĐẠT tỉ số nén thì không nhường.
 
