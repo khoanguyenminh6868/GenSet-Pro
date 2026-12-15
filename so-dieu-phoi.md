@@ -11,9 +11,9 @@ Luật ghi sổ:
 
 Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (15/12/2026 06:50 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
+## TRẠNG THÁI HIỆN TẠI (15/12/2026 07:05 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
 
-**Merged 15/12:** #1725 số hãng còn thiếu (506e993b), #1719 koten OCR 2 (946fed1b), #1712 Keypower (c72bceee), #1721 màn Động cơ (8c4579e6), #1703 chia chỗ (6ccabbc6), #1695 ComAp (167a019c), #1716 G7 (872e1a12), #1698 điều tốc (e14ace35), #1710 (88f5b2da), #1707 Keypower 234 tờ (55b90194), #1697 đầu phát ghép (3be7163e), #1686 koten OCR (3a6ff4e4), #1705 lees a5, #1704 màn Động cơ.
+**Merged 15/12:** #1714 416 V + tên đôi (3d76bf18), #1692 công suất 10 dòng (1c8d091c), #1725 số hãng còn thiếu (506e993b), #1719 koten OCR 2 (946fed1b), #1712 Keypower (c72bceee), #1721 màn Động cơ (8c4579e6), #1703 chia chỗ (6ccabbc6), #1695 ComAp (167a019c), #1716 G7 (872e1a12), #1698 điều tốc (e14ace35), #1710 (88f5b2da), #1707 Keypower 234 tờ (55b90194), #1697 đầu phát ghép (3be7163e), #1686 koten OCR (3a6ff4e4), #1705 lees a5, #1704 màn Động cơ.
 
 **Merged 14/12:** #1688 lees a4, #1685 chia chỗ, #1699 Keypower 85 tờ sót (nay 575 tờ), #1684 ComAp tách đời, #1690 ghép đầu phát, #1680 lees a3, #1665 lees 425 tờ, #1679 công suất (a9ad4fde), #1689 bộ nhớ, #1664 deman, #1662 westinpower, #1661 sửa nhỏ, #1663 PDF koten / kente / teksan, #1681 cách soát mới, #1669 / #1682 bộ nhớ. Phiên Khoa tự mở merge #1668, #1670–#1678, #1683.
 
@@ -23,9 +23,9 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 | PR | Việc | Phiên | Bước kế |
 |---|---|---|---|
 | (không PR) | 2806C = điện tử | session_011tAj4PzMgH9SX7EtMbDbzB | chờ #1696 merge rồi nhắn làm |
-| #1696 | 87 tờ Perkins | session_011tAj4SAfr2R4hjyDWmfAoi (trang-thai/perkins-87-sua.md) | soát KHÔNG ĐẠT 5c05463f (dữ liệu đúng; 33 dòng 1104D-44TG2 mở oan): đang sửa "tờ hãng thắng ở nén / dung tích" + đo lại → soát phần sửa → merge |
+| #1696 | 87 tờ Perkins + luật tờ hãng thắng | đã đóng | 098dc9b8; đang soát lần 2 session_011tAj4Q4p4RPZqx9vUQhaS1 (soat-1696-lan-2); 1106A-70 điều phối đã xem PDF: khớp |
 | #1666 / #1667 / #1717 | web đợt 6 (56c26f54 / beb702c0); điện áp (893bfebd) | xong | đang soát lại (soat-1666-1667-1717-sua); ĐẠT: merge #1666, đổi base #1667 sang main, merge, rồi nhắn …SXvn7 đo #1701 |
-| #1692 / #1693 / #1714 / #1715 | công suất 10 dòng; sửa nhỏ; 416 V + tên đôi; comappower | tác giả #1692 / #1693: …N7C8p | đang soát session_011tAj4RNpp7scppW4wErzSi (soat-sua-ncc-1512) |
+| #1715 (+ #1693) | comappower + sửa nhỏ 14/12, cả hai soát ĐẠT | đã đóng | điều phối gộp main + #1693 vào #1715 (fd4f494f, chỉ gỡ ghi chú CLAUDE.md); CI xanh thì merge, đóng #1693 |
 | #1713 / #1726 | lees, fg-wilson, genesal… (07bb6239); voltgent, powerpack (d00477c3) | xong, đã đóng | đang soát (soat-1713-1726) |
 | (chưa có PR) | ô lọc công suất động cơ + khí thải (không ô nào mất chữ) | session_011tAj4ScUNVBWeZXDi2djnT (loc-dong-co-cs) | đang làm → soát |
 | (chưa có PR) | số hãng tiếp: Perkins, Mitsubishi, 1.188 mục, nước làm mát | session_011tAj4P6Ct8yaLK9VWNDpLo (so-hang-tiep) | đang làm → soát |
