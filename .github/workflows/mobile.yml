@@ -35,7 +35,8 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: npm test
       - run: npx expo prebuild --platform android --no-install
-      - run: ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a,x86_64 --no-daemon -q
+      - name: Build APK (thử lại khi kho plugin Gradle trục trặc, đã gặp 15/12/2026)
+        run: for i in 1 2 3; do ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a,x86_64 --no-daemon -q && exit 0; echo "build hỏng lần $i, thử lại"; sleep 30; done; exit 1
         working-directory: mobile/android
       - name: Tách bản cho điện thoại (bỏ x86_64 của máy ảo, ký lại cùng khoá)
         run: |

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GenBid VNeGP
 // @description  Tải tệp muasamcong trên iPhone (Safari) và Android (Firefox, Edge), không cần VNeGP Client Agent
-// @version      1.0.6
+// @version      1.0.7
 // @match        https://muasamcong.mof.gov.vn/*
 // @run-at       document-start
 // @inject-into  page
@@ -113,19 +113,20 @@
   const post = (m) => window.ReactNativeWebView && window.ReactNativeWebView.postMessage(JSON.stringify(m));
   const realFetch = window.fetch.bind(window);
 
-  // Máy chủ có lúc trả 200 mà thiếu publicKey (thấy ở job firefox 15/12/2026, cùng tệp lượt khác lấy được): thử lại 4 lần.
+  // Máy chủ có lúc trả 200 mà thiếu publicKey, có lúc trả cả trang HTML (chặn tạm khi bị gọi dồn: job firefox 15/12/2026,
+  // cùng tệp lượt khác lấy được): thử lại 5 lần, chờ 2, 4, 8, 16 giây.
   async function linkOf(fileId) {
     let status = 0, said = "";
-    for (let i = 0; i < 4; i++) {
-      if (i) await new Promise((ok) => setTimeout(ok, 1500 * i));
+    for (let i = 0; i < 5; i++) {
+      if (i) await new Promise((ok) => setTimeout(ok, 1000 * 2 ** i));
       const r = await realFetch("/o/egp-portal-home/services/public/file/get-url", {
         method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ fileId, responseUrl: true }),
       });
       const t = await r.text().catch(() => ""); let j = null; try { j = JSON.parse(t); } catch (e) { /* không phải JSON */ }
       if (j && j.publicKey) return j.publicKey;
-      status = r.status; said = t.replace(/\s+/g, " ").slice(0, 120);
+      status = r.status; said = /^\s*</.test(t) ? "máy chủ trả trang web thay cho link, có thể đang chặn tạm" : t.replace(/\s+/g, " ").slice(0, 120);
     }
-    throw new Error(`muasamcong không cho link tải công khai của tệp này (HTTP ${status}${said ? ": " + said : ""})`);
+    throw new Error(`muasamcong không cho link tải công khai của tệp này (HTTP ${status}${said ? ": " + said : ""}). Đợi vài phút rồi bấm Tải lại.`);
   }
   // Lấy link rồi giao cho app tải. Trả true khi đã giao.
   async function get(fileId, name) {

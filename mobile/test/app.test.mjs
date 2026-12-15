@@ -39,11 +39,11 @@ test("XHR tới Agent: lấy link công khai, giao cho app, trang nhận 200 r�
   const a = new p.w.HTMLAnchorElement(); a.attrs.download = "x.pdf"; a.href = p.w.URL.createObjectURL(new Blob([r.x.response]));
   a.click(); assert.deepEqual(p.clicked, []); assert.equal(p.posts.length, 1);
 });
-test("máy chủ không cho link: thử lại 4 lần, trang nhận lỗi, app báo lỗi kèm lời máy chủ", async () => {
+test("máy chủ không cho link: thử lại 5 lần, trang nhận lỗi, app báo lỗi kèm lời máy chủ", async () => {
   const p = page({ success: false });
   p.w.setTimeout = (f) => setTimeout(f, 0); // bỏ thời gian chờ giữa các lần thử
   assert.equal((await xhr(p.w, `${AGENT}?fileId=${ID}`)).ok, false);
-  assert.equal(p.calls.filter((c) => c[0] === "fetch").length, 4);
+  assert.equal(p.calls.filter((c) => c[0] === "fetch").length, 5);
   assert.equal(p.posts[0].type, "error"); assert.match(p.posts[0].message, /HTTP 200: \{"success":false\}/);
 });
 test("chức năng khác của Agent (ký số, nộp thầu): báo cần máy tính, không gọi gì", async () => {
