@@ -36,7 +36,7 @@ def downloads():
 def tap_text(pattern):
     sh("shell", "uiautomator", "dump", "/sdcard/u.xml")
     x = sh("exec-out", "cat", "/sdcard/u.xml")
-    for m in re.finditer(r'<node[^>]*text="([^"]*)"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', x):
+    for m in re.finditer(r'<node[^>]*?(?:text|content-desc)="([^"]+)"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', x):
         if re.fullmatch(pattern, m.group(1), re.I):
             a = list(map(int, m.groups()[1:])); sh("shell", "input", "tap", str((a[0] + a[2]) // 2), str((a[1] + a[3]) // 2))
             log("bấm trên màn hình:", m.group(1)); return True
@@ -134,7 +134,8 @@ for i in range(len(st["rows"])):
 
 js("document.getElementById('vnegp-safari').shadowRoot.querySelector('.panel button').click()")
 before = downloads()
-js("""document.querySelector('a[href="#info-general"]')?.click(); window.scrollTo(0, 0);""")
+js("""document.querySelector('a[href="#info-general"]')?.click();
+  setTimeout(() => [...document.querySelectorAll('span.tags-fileAttach')].find(e => /Tải TBMT/.test(e.textContent))?.scrollIntoView({ block: 'center' }), 1500);""")
 time.sleep(4); log("chạm nút Tải TBMT:", tap_text(r"\s*Tải TBMT\s*"))  # chạm thật như người dùng: click() từ WebDriver trang bỏ qua
 ok &= bool(wait_new(before, 90, "Tải TBMT")); shot("5-tbmt"); back_home()
 log("thư mục Download:", downloads())
