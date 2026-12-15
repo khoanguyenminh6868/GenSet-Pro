@@ -22,6 +22,7 @@ Riêng SP344CB: chữ tờ "Coolant forced circulation by centrifugal" bị cắ
 **Tự chạy (C2):** suppliers 3.521/3.521, spec-norm 254, web Node 74, api 239, verify 0 lỗi. **(C3):** web Node loc-dong-co 16/16; Playwright loc-dong-co + loc-dong-co-cs **22/22**, gồm 12 ca "không mất chữ" ở 360–1920 px, sáng + tối.
 **Câu hỏi:** `cau-hoi/loc-dong-co-tiep.md` (1 câu, không chặn). Khoa duyệt C1 ngày 15/12 → làm ở **#1756** (`feat/loc-dong-co-c4`, base #1752, đầu 2ebb01c6, CI xanh).
 `web/to-may.js` `partItem`: mức không thang hiện `word` + mức ("Tier 2", "Stage 2"), ghi chú "nguồn không ghi thang tiêu chuẩn" giữ nguyên. Test Node + Playwright `to-may-tach-dong-co.spec.mjs`: 12 ca 360–1920 px × sáng / tối, `clipReport` 0 chữ bị cắt, không có EPA / EU.
+**Xếp ô lọc theo nhóm (Khoa 15/12, C2 soat-1741):** **#1757** (base #1753, đầu fa493b2f, CI xanh). Thứ tự mới và lý do từng nhóm ở mục "Thứ tự ô lọc" bên dưới. Ảnh: `loc-dong-co-thu-tu/`.
 **Ghi chú quy trình:** một sửa nhỏ ở test `web/test/loc-dong-co-cs.spec.mjs` (2 dòng: chú thích và mẫu 6BTA59G2 thêm `word: "Stage"`) làm bằng `sed`, PHIEN-CON cấm. Đã soát lại diff, nằm trong commit 0deded00.
 
 ---
@@ -41,3 +42,19 @@ Riêng SP344CB: chữ tờ "Coolant forced circulation by centrifugal" bị cắ
 
 ### Đã soát (script ở scratchpad, không commit)
 - `dump-std.mjs` (fields.emission của mọi doc, trước ↔ sau), `check-word.mjs` (bỏ `word` thì bằng bản trước; word có trong raw), `diff-keys.mjs` (khoá lọc từng động cơ), `dump-sheet.mjs` (mục tờ hãng + dòng nguồn của 19 động cơ C3).
+
+### Thứ tự ô lọc tab Động cơ (#1757)
+| Nhóm | Ô | Lý do |
+|---|---|---|
+| Tìm + nguồn gốc | Tìm, Hãng, Thương hiệu, Nơi sản xuất | Chọn máy của ai, làm ở đâu |
+| Công suất | Tổ máy cần, Công suất động cơ | Cùng một nhu cầu hỏi hai cách (kVA / kW tổ máy, kWm / HP trục), đặt liền nhau để so |
+| Vận hành | Tần số, Tốc độ quay | Đi theo nhau: 50 Hz ↔ 1500 v/p, 60 Hz ↔ 1800 v/p |
+| Hình học | Xi lanh, Bố trí xi lanh, Tỉ số nén | Kết cấu thân máy |
+| Hệ thống | Khí thải, Điều tốc | Tiêu chuẩn và điều khiển của động cơ |
+| Phụ trợ | Làm mát, Nạp khí, Khởi động | Các hệ đi kèm |
+| Hiển thị | Thông số, Sắp xếp | Không lọc theo động cơ, chỉ đổi cách xem |
+
+- Trước: Tìm, Hãng, Thương hiệu, Nơi SX, Tổ máy cần, Tần số, Thông số, Sắp xếp, Tỉ số nén, Công suất động cơ, Xi lanh, Bố trí, Khí thải, Tốc độ, Điều tốc, Làm mát, Khởi động, Nạp khí. Trên điện thoại, CSS `.gsfilt>.gspow{order:1}` (dùng chung với tab Tổ máy) còn đẩy cả ba ô số xuống cuối. Nay bỏ cho riêng `.lkfilt`; tab Tổ máy không đổi.
+- Dung tích và phun nhiên liệu (brief có nêu): tab Động cơ CHƯA có ô lọc cho hai thông số này. Không thêm; nếu cần thì phải làm mới.
+- Kiểm: ca mới trong `loc-dong-co-cs.spec.mjs` kiểm thứ tự DOM và thứ tự hiện theo vị trí trên màn (360, 1366 px). 12 ca không mất chữ dữ liệu thật (360–1920 × sáng / tối) và ca "1280: tối đa 4 dòng" đều xanh, tự chạy và CI (khong-cat-chu, web) trên fa493b2f.
+- Ảnh (dữ liệu thật, chỉ vùng ô lọc): `loc-dong-co-thu-tu/truoc-<px>-<sang|toi>.png`, `sau-…`. Ở 360 / 390 px vùng lọc tự cuộn (62 % màn), nên ảnh cắt ở cuối khung cuộn.
