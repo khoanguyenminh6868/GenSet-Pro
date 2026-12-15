@@ -867,12 +867,14 @@
   //   ("10.2 (2.7)") → A + "L" như nhãn ghi; số trong ngoặc là US gal, không đọc, không quy đổi (như `disp` "litres (in3)", soát #1365
   //   N2). Chỉ ĐÚNG hai số trơn: khoảng "26-30 (6.9-7.9)" vẫn missing "value"; nhãn chỉ ghi "litres" mà ô "A (B)" (không biết B là gì)
   //   vẫn missing "value".
+  //   NGOẠI LỆ TƯỜNG MINH nhãn vỡ dòng (perkins-us-gal-vo-dong, Khoa duyệt 15/12/2026, cau-hoi/us-gal-tier4i C1): `US_GAL_SPLIT` dưới,
+  //   cờ `usGalSplit` do normalizeRecord gắn. Nhãn chỉ "litres" ở nơi khác vẫn như trên (không nới luật chung).
   const LIT_UNIT = "(?:l|lt|ltr|ltrs|litres?|liters?|升)";
   function capacity(spec, ctx, r) {
     const L = nf(spec.label), V = nf(spec.value), H = ctx.hUnit || "";
     const one = V.match(new RegExp(`^(\\d+(?:[.,]\\d+)?)\\s*${LIT_UNIT}\\.?$`, "i"));
     const bare = V.match(/^(\d+(?:[.,]\d+)?)$/);
-    const usGal = /\blit(?:re|er)s?\s*\(\s*US\s*gal\.?\s*\)/i.test(L) && V.match(/^(\d+(?:[.,]\d+)?)\s*\(\s*\d+(?:[.,]\d+)?\s*\)$/);
+    const usGal = (/\blit(?:re|er)s?\s*\(\s*US\s*gal\.?\s*\)/i.test(L) || spec.usGalSplit) && V.match(/^(\d+(?:[.,]\d+)?)\s*\(\s*\d+(?:[.,]\d+)?\s*\)$/);
     if (usGal) {
       const n = numOf(usGal[1]);
       if (n.amb) return miss(r, "value");
@@ -936,7 +938,26 @@
   function normalizeRecord(o, rows) {
     const rs = rows || o.lines?.rows || (o.line ? [o.line] : []);
     const ctx = { title: o.title, header: o.header || o.lines?.header || [], decimalComma: !!decimalCommaEvidence(rs) };
-    return (o.specs || []).map((s) => normalize(s, ctx)).filter(Boolean);
+    return (o.specs || []).map((s) => normalize(usGalSplitOf(o, s) ? { ...s, usGalSplit: true } : s, ctx)).filter(Boolean);
+  }
+  // Nhãn "…, litres (US gal)" VỠ DÒNG ở tệp nguồn (perkins-us-gal-vo-dong, Khoa duyệt 15/12/2026, cau-hoi/us-gal-tier4i C1 nhánh
+  // dieu-phoi): tờ perkins.com ghi "| Total lubricating oil capacity, litres | 62 (16.4) | 68 (18)" rồi "(US gal)" một mình ở hàng sau
+  // (sources/perkins/1090.md dòng 67–68; 1057.md dòng 77–78 "| Total coolant capacity, litres | 2.6 (0.7) …" + "(US gal)"), nên bảng chỉ
+  // có nhãn "…, litres" và luật "litres (US gal)" của capacity() không áp. NGOẠI LỆ TƯỜNG MINH từng dòng: NCC + n + dòng bảng NGUYÊN VĂN
+  // (bảng tờ một model, maker-datasheets) + khoá + nhãn + ô nguyên văn; dòng đổi (nguồn cào lại) → hết hiệu lực, đọc như cũ. Đọc như
+  // luật US gal: số đầu + "L", số trong ngoặc không đọc / không quy đổi. Test: suppliers/perkins-us-gal-vo-dong.test.mjs.
+  const US_GAL_SPLIT = [
+    // dầu 2806A-E18TAG1A / TAG2 / TAG3 (tờ "Datasheet: 2806A-E18TAGx — Perkins")
+    { supplierId: "perkins", n: 1090, key: "oil", label: "Total lubricating oil capacity, litres", value: "62 (16.4)" },
+    // dầu 2806A-E18TTAG4 / 5 / 6 / 7
+    { supplierId: "perkins", n: 1090, key: "oil", label: "Total lubricating oil capacity, litres", value: "68 (18)" },
+    // nước làm mát 403J-07G
+    { supplierId: "perkins", n: 1057, key: "coolant", label: "Total coolant capacity, litres", value: "2.6 (0.7)" },
+    // nước làm mát 403F-15G
+    { supplierId: "perkins", n: 1057, key: "coolant", label: "Total coolant capacity, litres", value: "6.0 (1.6)" },
+  ].map((x) => ({ ...x, line: `| ${x.label} | ${x.value}` }));
+  function usGalSplitOf(o, s) {
+    return US_GAL_SPLIT.some((x) => o.supplierId === x.supplierId && o.n === x.n && String(o.line ?? "").trim() === x.line && s.key === x.key && s.label === x.label && String(s.value) === x.value);
   }
   // Genset power of a record as catalog.js powersIn read it: flags only, the reading is unchanged. "rating" when only an
   // unnamed ("rated") pair was read, "freq" when neither row nor table names 50 / 60 Hz.
