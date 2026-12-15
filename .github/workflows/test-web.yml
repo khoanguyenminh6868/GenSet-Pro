@@ -63,7 +63,8 @@ jobs:
           cache-dependency-path: web/test/package-lock.json
       - run: npm ci
       - run: npx playwright install --with-deps chromium
-      - run: npx playwright test loc-dong-co-cs.spec.mjs --grep "không mất chữ"
+      # loc-dong-co-loai.spec.mjs (ô Loại tab Động cơ): ca "3 dòng … không mất chữ" / điện thoại cũng bị job web bỏ (grep-invert), chạy ở đây.
+      - run: npx playwright test loc-dong-co-cs.spec.mjs loc-dong-co-loai.spec.mjs --grep "không mất chữ"
       - if: failure()
         uses: actions/upload-artifact@v4
         with:
