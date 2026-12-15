@@ -780,7 +780,8 @@
    "| Fuel consumption at 75% prime power, 1500 rpm, g/kWh | 212",
    "| Fuel consumption at 75% prime power, 1500 rpm, l/hr | 73",
    "| Fuel consumption at 50% prime power, 1500 rpm, g/kWh | 222",
-   "| Fuel consumption at 50% prime power, 1500 rpm, l/hr | 51"
+   "| Fuel consumption at 50% prime power, 1500 rpm, l/hr | 51",
+   "Governing to ISO 8528-5 class G3 with isochronous capability"
   ]
  },
  {
@@ -820,7 +821,8 @@
    "| Fuel consumption at 75% prime power, 1800 rpm, g/kWh | 212",
    "| Fuel consumption at 75% prime power, 1800 rpm, l/hr | 99",
    "| Fuel consumption at 50% prime power, 1800 rpm, g/kWh | 201",
-   "| Fuel consumption at 50% prime power, 1800 rpm, l/hr | 65"
+   "| Fuel consumption at 50% prime power, 1800 rpm, l/hr | 65",
+   "Governing to ISO 8528-5 class G3 with isochronous capability"
   ]
  },
  {
@@ -1470,6 +1472,7 @@
   "header": [],
   "rows": [
    "4012-46TAG2A",
+   "Governing to ISO 8528-5 class G2 with isochronous capability",
    "| Displacement | 45.842 litres",
    "| Total weight | 5517 kg | 6026 kg"
   ]
@@ -1501,6 +1504,7 @@
   "header": [],
   "rows": [
    "2806A-E18TAG2",
+   "Governing to ISO 8528-5 class G2 with isochronous capability",
    "| Bore and stroke | 145 mm x 183 mm",
    "| Total coolant capacity | 61 litres"
   ]
@@ -1525,6 +1529,7 @@
   "header": [],
   "rows": [
    "2506C-E15TAG2",
+   "Governing to ISO 8528-5 class G3 with isochronous capability",
    "| Cycle | 4 stroke",
    "| Cooling system | Water-cooled",
    "| Compression ratio | 16:1"
@@ -1567,6 +1572,7 @@
    "| Total lubricating capacity | 62 litres | 16.4 US gal",
    "| Cooling system | Water-cooled",
    "| Total coolant capacity | 61 litres | 16.1 US gal",
+   "Governing to ISO 8528-5 class G2 with isochronous capability",
    "| Weight | (dry) | 2050 kg | 4519 lb"
   ]
  },
@@ -1578,6 +1584,7 @@
   "header": [],
   "rows": [
    "2206A-E13TAG2",
+   "Governing to ISO 8528-5 class G2 with isochronous capability",
    "| Cooling system | Water-cooled",
    "| Compression ratio | 16.3:1",
    "| Total dry weight | 1478 kg"
@@ -1591,6 +1598,7 @@
   "header": [],
   "rows": [
    "2206A-E13TAG3",
+   "Governing to ISO 8528-5 class G2 with isochronous capability",
    "| Cooling system | Water-cooled",
    "| Compression ratio | 16.3:1"
   ]
@@ -1611,6 +1619,7 @@
    "| Total lubricating capacity | 62 litres | 16.4 US gal",
    "| Cooling system | Water-cooled",
    "| Total coolant capacity | 58 litres | 15.3 US gal",
+   "Governing to ISO 8528-5 class G3 with isochronous capability",
    "| Weight | (dry) | 1633 kg | 3600 lb"
   ]
  },
@@ -1904,6 +1913,7 @@
    "| Total lubricating capacity | 62 litres | 16.4 US gal",
    "| Cooling system | Water-cooled",
    "| Total coolant capacity | 58 litres | 15.3 US gal",
+   "Governing to ISO 8528-5 class G3 with isochronous capability",
    "| Weight | (dry) | 1633 kg | 3600 lb"
   ]
  },
@@ -2052,6 +2062,7 @@
    "| Total lubricating capacity | 62 litres | 16.4 US gal",
    "| Cooling system | Water-cooled",
    "| Total coolant capacity | 58 litres | 15.3 US gal",
+   "Governing to ISO 8528-5 class G3 with isochronous capability",
    "| Weight | (dry) | 1633 kg | 3600 lb",
    "| consumption | at | 1800"
   ]
@@ -2169,6 +2180,7 @@
    "| Total lubricating capacity | 67 litres | 17.7 US gal",
    "| Cooling system | Water-cooled",
    "| Total coolant capacity | 61 litres | 16.1 US gal",
+   "Governing to ISO 8528-5 class G2 with isochronous capability",
    "| Weight | (dry) | 2079kg | 4583 lb",
    "| consumption | at | 1500"
   ]
@@ -2209,6 +2221,7 @@
    "| Total lubricating capacity | 62 litres | 16.4 US gal",
    "| Cooling system | Water-cooled",
    "| Total coolant capacity | 58 litres | 15.3 US gal",
+   "Governing to ISO 8528-5 class G3 with isochronous capability",
    "| Weight | (dry) | 1633 kg | 3600 lb",
    "| consumption | at | 1800"
   ]
@@ -2550,6 +2563,7 @@
    "| Total lubricating capacity | 74 litres | 19.5 US gal",
    "| Cooling system | Water-cooled",
    "| Total coolant capacity | 56 litres | 14.8 US gal",
+   "Governing to ISO 8528-5 class G2 with isochronous capability",
    "| Weight | 2065 kg | 4552 lb",
    "| Weight | 263 kg | 580 lb",
    "| consumption | at | 1800",
@@ -2748,6 +2762,7 @@
    "| Total lubricating capacity | 40 litres | 10.5 US gal",
    "| Cooling system | Water-cooled",
    "| Total coolant capacity | 51.4 litres | 13.6 US gal",
+   "Governing to ISO 8528-5 class G2 with isochronous capability",
    "| Weight | (dry) | 1478 kg | 3258 lb",
    "| consumption at | 1800",
    "| consumption | at | 1800"
@@ -2785,6 +2800,7 @@
    "| Total lubricating capacity | 40 litres | 10.5 US gal",
    "| Cooling system | Water-cooled",
    "| Total coolant capacity | 51.4 litres | 13.6 US gal",
+   "Governing to ISO 8528-5 class G2 with isochronous capability",
    "| Weight | (dry) | 1478 kg | 3258 lb"
   ]
  },
@@ -2803,6 +2819,7 @@
    "| Total lubricating capacity | 62 litres | 16.4 US gal",
    "| Cooling system | Water-cooled",
    "| Total coolant capacity | 58 litres | 15.3 US gal",
+   "Governing to ISO 8528-5 class G3 with isochronous capability",
    "| Weight | (dry) | 1633 kg | 3600 lb",
    "| consumption at | 1500",
    "| consumption | at | 1500"
@@ -3583,7 +3600,8 @@
    "| Fuel consumption at 75% prime power, 1500 rpm, g/kWh | 215",
    "| Fuel consumption at 75% prime power, 1500 rpm, l/hr | 81",
    "| Fuel consumption at 50% prime power, 1500 rpm, g/kWh | 220",
-   "| Fuel consumption at 50% prime power, 1500 rpm, l/hr | 55"
+   "| Fuel consumption at 50% prime power, 1500 rpm, l/hr | 55",
+   "Governing to ISO 8528-5 class G3 with isochronous capability"
   ]
  },
  {
@@ -3604,7 +3622,8 @@
    "| Total lubricating capacity | 62 litres",
    "| Cooling system | Water-cooled",
    "| Total coolant capacity | 58 litres",
-   "| Net engine standby power, kWm, 1800 rpm | 597 kWm / 1800 rpm"
+   "| Net engine standby power, kWm, 1800 rpm | 597 kWm / 1800 rpm",
+   "Governing to ISO 8528-5 class G3 with isochronous capability"
   ]
  },
  {
@@ -3911,7 +3930,8 @@
    "| Fuel consumption at 75% prime power, 1500 rpm, g/kWh | 211",
    "| Fuel consumption at 75% prime power, 1500 rpm, l/hr | 121",
    "| Fuel consumption at 50% prime power, 1500 rpm, g/kWh | 213",
-   "| Fuel consumption at 50% prime power, 1500 rpm, l/hr | 83"
+   "| Fuel consumption at 50% prime power, 1500 rpm, l/hr | 83",
+   "| l Digital governing to ISO 8528-5 | Class G2 with"
   ]
  },
  {
@@ -3939,7 +3959,8 @@
    "| Fuel consumption at 75% prime power, 1800 rpm, g/kWh | 212",
    "| Fuel consumption at 75% prime power, 1800 rpm, l/hr | 129",
    "| Fuel consumption at 50% prime power, 1800 rpm, g/kWh | 212",
-   "| Fuel consumption at 50% prime power, 1800 rpm, l/hr | 90"
+   "| Fuel consumption at 50% prime power, 1800 rpm, l/hr | 90",
+   "| l Digital governing to ISO 8528-5 | Class G2 with"
   ]
  },
  {
@@ -3967,7 +3988,8 @@
    "| Fuel consumption at 75% prime power, 1500 rpm, g/kWh | 210",
    "| Fuel consumption at 75% prime power, 1500 rpm, l/hr | 130",
    "| Fuel consumption at 50% prime power, 1500 rpm, g/kWh | 213",
-   "| Fuel consumption at 50% prime power, 1500 rpm, l/hr | 90"
+   "| Fuel consumption at 50% prime power, 1500 rpm, l/hr | 90",
+   "| l Digital governing to ISO 8528-5 | Class G2 with"
   ]
  },
  {
@@ -3995,7 +4017,8 @@
    "| Fuel consumption at 75% prime power, 1800 rpm, g/kWh | 214",
    "| Fuel consumption at 75% prime power, 1800 rpm, l/hr | 144",
    "| Fuel consumption at 50% prime power, 1800 rpm, g/kWh | 205",
-   "| Fuel consumption at 50% prime power, 1800 rpm, l/hr | 96"
+   "| Fuel consumption at 50% prime power, 1800 rpm, l/hr | 96",
+   "| l Digital governing to ISO 8528-5 | Class G2 with"
   ]
  },
  {
@@ -4023,7 +4046,8 @@
    "| Fuel consumption at 75% prime power, 1800 rpm, g/kWh | 207",
    "| Fuel consumption at 75% prime power, 1800 rpm, l/hr | 147",
    "| Fuel consumption at 50% prime power, 1800 rpm, g/kWh | 204",
-   "| Fuel consumption at 50% prime power, 1800 rpm, l/hr | 129"
+   "| Fuel consumption at 50% prime power, 1800 rpm, l/hr | 129",
+   "| l Digital governing to ISO 8528-5 | Class G2 with"
   ]
  },
  {

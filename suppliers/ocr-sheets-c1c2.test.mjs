@@ -5,6 +5,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import http from "node:http";
 import { spawn } from "node:child_process";
 import { judge, votesOf, winnerOf, gapped, rangeWhy, cellNums, rowsOf, keepRows, pngGray, TEMPLATES } from "./ocr-sheets.mjs";
@@ -215,7 +216,7 @@ test("G1 (soát #1494): a run that fails midway still gets its read sheets check
     fs.writeFileSync(path.join(out, "queue.txt"), "p1\n");
     fs.writeFileSync(path.join(out, "_status.json"), JSON.stringify({ done: ["p0"], gated: "100" }));
     const code = await new Promise((res) => {
-      const p = spawn(process.execPath, [new URL("./ocr-sheets-run.mjs", import.meta.url).pathname, "--ncc", "keypower", "--queue", path.join(out, "queue.txt"), "--out", out, "--delay", "0"], { env: { ...process.env, OCR_SITE_BASE: `http://127.0.0.1:${server.address().port}`, OCR_NET_WAITS: "0.01,0.01,0.01,0.01" }, stdio: "ignore" });
+      const p = spawn(process.execPath, [fileURLToPath(new URL("./ocr-sheets-run.mjs", import.meta.url)), "--ncc", "keypower", "--queue", path.join(out, "queue.txt"), "--out", out, "--delay", "0"], { env: { ...process.env, OCR_SITE_BASE: `http://127.0.0.1:${server.address().port}`, OCR_NET_WAITS: "0.01,0.01,0.01,0.01" }, stdio: "ignore" });
       p.on("exit", res);
     });
     assert.notEqual(code, 0);

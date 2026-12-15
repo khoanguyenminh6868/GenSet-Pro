@@ -16,6 +16,8 @@ const KINDS = new Set(["genset", "engine", "alternator", "controller"]);
 const CONTACTS = new Set(["email", "phone", "whatsapp", "wechat"]);
 const MFG_SCOPES = new Set(["manufacture", "design"]);
 const MFG_KEYS = new Set(["country", "city", "scope", "products", "src", "quote", "khoa", "note"]);
+// Dấu hiệu tàu của câu trích `marine[]` (may-tau-phan-loai): chữ nguồn nói bản tàu / đăng kiểm tàu.
+export const MARINE_SIGN = /marine|mariner|船用|船舶|渔船|船机|船检|\bship|boat|vessel|yacht|offshore|\bccs\b|\bimo\b|\bdnv\b|\blloyd/i;
 
 // Keys a record may carry: whatever suppliers/schema.json declares (a missing schema file = no key check).
 let SCHEMA_KEYS = null;
@@ -176,6 +178,24 @@ export function checkRecord(rec, file) {
       const pages = srcOk(m.src, where).map((s) => (s.file && fs.existsSync(path.join(ROOT, s.file)) ? norm(fs.readFileSync(path.join(ROOT, s.file), "utf8")) : ""));
       for (const q of quotes) if (q && !pages.some((t) => t.includes(norm(q)))) err(`${where}: không tìm thấy câu trích "${String(q).slice(0, 70)}" trong nguồn ${(m.src || []).join(", ")}`);
     }
+  }
+  // Phân loại tàu (marine[], may-tau-phan-loai, Khoa 15/12/2026): theo CHỮ NGUỒN, không suy theo mã. Mỗi mục: n có mục nguồn, quote nguyên
+  // văn trong tệp nguồn n và có dấu hiệu tàu (MARINE_SIGN), lines (nếu có) là dòng của bảng cùng n; một n một mục.
+  if (rec.marine != null && !Array.isArray(rec.marine)) err("marine: phải là mảng");
+  const marineSeen = new Set();
+  for (const [i, m] of (Array.isArray(rec.marine) ? rec.marine : []).entries()) {
+    const where = `marine[${i}] n${m?.n}`;
+    for (const k of Object.keys(m || {})) if (!["n", "lines", "quote"].includes(k)) err(`${where}: khoá ${k} không khai`);
+    if (!Number.isInteger(m?.n)) { err(`${where}: n phải là số nguyên`); continue; }
+    if (marineSeen.has(m.n)) err(`${where}: trùng n`);
+    marineSeen.add(m.n);
+    const s = sources.get(m.n);
+    if (!s) { err(`${where}: src ${m.n} không có`); continue; }
+    const text = s.file && fs.existsSync(path.join(ROOT, s.file)) ? norm(fs.readFileSync(path.join(ROOT, s.file), "utf8")) : "";
+    if (!m.quote || !text.includes(norm(m.quote))) err(`${where}: không tìm thấy câu trích "${String(m.quote || "").slice(0, 70)}" trong nguồn ${m.n}`);
+    if (!MARINE_SIGN.test(String(m.quote || ""))) err(`${where}: câu trích không có dấu hiệu tàu`);
+    if (m.lines != null && (!Array.isArray(m.lines) || !m.lines.length)) err(`${where}: lines phải là mảng không rỗng`);
+    for (const l of Array.isArray(m.lines) ? m.lines : []) if (!(rec.specTables || []).some((t) => t.n === m.n && (t.rows || []).includes(l))) err(`${where}: dòng "${String(l).slice(0, 60)}" không có trong bảng n${m.n}`);
   }
   if (rec.manufacturingNote != null && !String(rec.manufacturingNote).trim()) err("manufacturingNote: rỗng");
   // Kết luận đọc manual BĐK (comap-manual-ket-luan, điều phối 14/12/2026): nhánh riêng — lời kết luận của mình + tên manual + trang,

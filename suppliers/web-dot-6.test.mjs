@@ -103,10 +103,16 @@ test("WEB_DOT6_SOAT F: cột \"Standy Power\" là standby (giá trị giữ), kh
   assert.deepEqual(o.power, { prime: { kVA: 750, kW: 600 }, standby: { kVA: 825, kW: 660 } });
 });
 
-test("soát #1667: weichai-hm n301 / n312 / n316 (tổ máy tàu) không nạp; huayuan 主要功率 = prime", () => {
+test("soát #1667: weichai-hm n301 / n312 / n316 (tổ máy tàu, lấy lại may-tau-phan-loai) đọc đúng cột (LEAD_COL_DROP); huayuan 主要功率 = prime", () => {
   const w = recsOf("weichai-heavy-machinery");
-  assert.ok(!w.some((o) => [301, 312, 316].includes(o.n)), "weichai-hm còn bản ghi n301 / n312 / n316");
-  assert.ok(!w.some((o) => o.kind === "engine" && /#/.test(o.model)), "weichai-hm còn mã động cơ có #");
+  const t = w.filter((o) => [301, 312, 316].includes(o.n));
+  assert.equal(t.length, 222, "weichai-hm n301 / n312 / n316: 19 + 186 + 17 bản ghi");
+  assert.ok(!w.some((o) => o.kind === "engine" && /#/.test(o.model)), "weichai-hm còn mã động cơ có # (cột Set model đọc thành động cơ)");
+  assert.ok(t.every((o) => /^C[CQ]FJ\d+J?-WM?[#*]?$/.test(o.genset)), "tổ máy phải là cột Set model");
+  const o301 = t.find((o) => o.n === 301 && o.genset === "CQFJ30J-W#");
+  assert.equal(o301.model, "WP4CD40E200NG");
+  assert.deepEqual(o301.power, { rated: { kW: 30 } });
+  assert.ok(t.every((o) => o.use === "marine"), "bản ghi trang tàu phải mang use marine");
   const h = recsOf("huayuan-weifang").find((o) => o.n === 117 && o.genset === "HY 15GF" && o.kind === "engine");
   assert.deepEqual(h.power, { standby: { kW: 16.5 }, prime: { kW: 15 } });
   for (const [id, n, m, key] of [["pulita-energy", 105, "H16V190ZLT-2", "disp"], ["chenxing-weifang", 166, "SC4H115D2", "compr"]]) {
@@ -115,13 +121,17 @@ test("soát #1667: weichai-hm n301 / n312 / n316 (tổ máy tàu) không nạp; 
   }
 });
 
-test("Khoa 15/12 câu C1: huayuan n119 / n121 (mục Marine Generator Set) bỏ cả trang; n120 (\"land power station\") giữ", () => {
+test("may-tau-phan-loai (Khoa 15/12 đổi ý): huayuan n119 / n121 (mục Marine Generator Set) giữ, loại tàu; n120 (\"land power station\") máy phát điện", () => {
   const h = recsOf("huayuan-weifang");
-  for (const n of [119, 121]) {
-    assert.ok(!h.some((o) => o.n === n), `huayuan n${n}: còn bản ghi`);
-    assert.ok(!fs.existsSync(path.join(ROOT, "sources", "huayuan-weifang", `${n}.md`)), `huayuan n${n}: còn tệp nguồn`);
+  for (const [n, k] of [[119, 2], [121, 8]]) {
+    const r = h.filter((o) => o.n === n);
+    assert.equal(r.length, k, `huayuan n${n}: số bản ghi`);
+    assert.ok(r.every((o) => o.use === "marine"), `huayuan n${n}: phải là tàu`);
+    assert.ok(fs.existsSync(path.join(ROOT, "sources", "huayuan-weifang", `${n}.md`)), `huayuan n${n}: thiếu tệp nguồn`);
   }
-  assert.equal(h.filter((o) => o.n === 120).length, 14, "huayuan n120 phải giữ 14 bản ghi");
+  const r120 = h.filter((o) => o.n === 120);
+  assert.equal(r120.length, 14, "huayuan n120 phải giữ 14 bản ghi");
+  assert.ok(r120.every((o) => !o.use), "huayuan n120 không rõ → máy phát điện");
 });
 
 test("WEB_DOT6_SOAT J (soát lần 2): nhãn mức sai chuyển đúng mức, giá trị kW / kVA giữ", () => {
@@ -187,10 +197,12 @@ test("tecgen n795 R6105ZD: hãng Ricardo (chữ của chính sản phẩm); n826
   for (const o of t.filter((o) => o.n === 826 && o.kind === "engine" && o.model === "R6105AZD")) assert.ok(!(o.makes || []).some((x) => x.via === "tên trang"));
 });
 
-test("Soát lần 2 H: trang tổ máy tàu power-hf n132, tecgen n142 / n838 bỏ cả trang (như weichai-hm n301 / n312 / n316)", () => {
-  for (const [id, n] of [["power-hf", 132], ["tecgen-fujian", 142], ["tecgen-fujian", 838]]) {
-    assert.ok(!recsOf(id).some((o) => o.n === n), `${id} n${n}: còn bản ghi`);
-    assert.ok(!fs.existsSync(path.join(ROOT, "sources", id, `${n}.md`)), `${id} n${n}: còn tệp nguồn`);
+test("may-tau-phan-loai: trang tổ máy tàu power-hf n132, tecgen n142 / n838 (soát lần 2 H từng bỏ) giữ, loại tàu", () => {
+  for (const [id, n, k] of [["power-hf", 132, 10], ["tecgen-fujian", 142, 1], ["tecgen-fujian", 838, 2]]) {
+    const r = recsOf(id).filter((o) => o.n === n);
+    assert.equal(r.length, k, `${id} n${n}: số bản ghi`);
+    assert.ok(r.every((o) => o.use === "marine"), `${id} n${n}: phải là tàu`);
+    assert.ok(fs.existsSync(path.join(ROOT, "sources", id, `${n}.md`)), `${id} n${n}: thiếu tệp nguồn`);
   }
 });
 

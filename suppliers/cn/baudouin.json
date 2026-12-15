@@ -2340,6 +2340,7 @@
         "| Engine dry weight with radiator and radiator pipes (kg) | 2017",
         "| Engine wet weight with radiator (includes oil, coolant) (kg) | 2162",
         "| Governor | ECU",
+        "| Governor steady state speed stability at constant load (ISO 8528-5 Class G3)2 | ≤ +/- 0.5 %",
         "| Diesel engine noise (Acoustic power level) (dB(A)) | 117.6",
         "| Noise - upper side (dB(A)) | 101.4",
         "| Noise - right side (view from flywheel) (dB(A)) | 101.5",
@@ -2376,7 +2377,10 @@
       "rows": [
         "\fEngine basic data  Engine model                             6M12G6D2/5          6M16G4D2/5    6M21G440/5E3           6M21G500/5E3 6M21G6D2/5                    8M21G688/5E3        6M33D660E310  8M33G5D2/5  12M26D968E200",
         "                   Suitable kVA rating                         250                320                 400                  500                   520             625                750           910           1010",
-        "                   Engine power* (kWm)                         235                290                 368                  409                   450             550                660           795           889"
+        "                   Engine power* (kWm)                         235                290                 368                  409                   450             550                660           795           889",
+        "                   Governing Class                             G3                 G3                  G3                   G3                    G3              G3                 G3            G3            G3",
+        "                   Engine model                 12M33D1210E200 12M33G1650/5       16M33G1900/5        16M33G2000/5 16M33G2250/5 20M33G2500/5                     12M55G2750/5       16M55G3300/5  16M55G3750/5  16M55G4000/5",
+        "                   Governing Class                     G3                  G3                 G3              G3                    G3                   G3                  G3             G3          G3      G3"
       ]
     },
     {

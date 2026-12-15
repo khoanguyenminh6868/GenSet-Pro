@@ -22,14 +22,14 @@
     ["current", "Dòng điện định mức", "A"], ["freq_regulation", "Ổn định tần số", "%"], ["voltage_adjust_range", "Dải chỉnh điện áp", "%"], ["fuel", "Nhiên liệu"],
     ["fuel_100", "Tiêu hao nhiên liệu 100% tải", "L/h"], ["fuel_75", "Tiêu hao nhiên liệu 75% tải", "L/h"], ["fuel_50", "Tiêu hao nhiên liệu 50% tải", "L/h"],
     ["tank", "Bồn nhiên liệu", "L"], ["speed", "Tốc độ quay", "rpm"], ["runtime", "Thời gian chạy với bồn", "h"], ["dimensions", "Kích thước D × R × C", "mm"],
-    ["weight", "Khối lượng", "kg"], ["noise", "Độ ồn", "dB(A)"], ["genset_type", "Loại máy (máy trần / máy có vỏ giảm thanh, cố định / di động)"], ["overload", "Khả năng quá tải"],
+    ["weight", "Khối lượng", "kg"], ["noise", "Độ ồn", "dB(A)"], ["genset_type", "Loại máy (máy trần / máy có vỏ giảm thanh, cố định / di động)"], ["application", "Loại: máy phát điện / tàu"], ["overload", "Khả năng quá tải"],
     ["load_step", "Nhận tải một bước", "%"], ["iso8528_class", "Cấp vận hành ISO 8528-5"], ["ambient", "Nhiệt độ môi trường, độ cao"], ["breaker", "Áp-tô-mát đầu ra"],
     ["battery", "Ắc quy"], ["standards", "Tiêu chuẩn, chứng nhận"],
   ].map(([id, vi, unit]) => ({ id, vi, ...(unit ? { unit } : {}) }));
   const FIELD = Object.fromEntries(FIELDS.map((f) => [f.id, f]));
   // Khối của chi tiết (mỗi trường đúng một khối; test kiểm).
   const SECTIONS = [
-    ["Nhận dạng", ["model", "supplier", "series", "brand", "brand_country", "made_in", "genset_type"]],
+    ["Nhận dạng", ["model", "supplier", "series", "brand", "brand_country", "made_in", "genset_type", "application"]],
     ["Bộ phận lắp kèm", ["engine_model", "alternator_model", "controller_model"]],
     ["Điện", ["power", "frequency", "voltage", "phases", "power_factor", "current", "freq_regulation", "voltage_adjust_range", "speed"]],
     ["Nhiên liệu", ["fuel", "fuel_100", "fuel_75", "fuel_50", "tank", "runtime"]],
@@ -41,6 +41,8 @@
   const RATING = { prime: "Liên tục (prime)", standby: "Dự phòng (standby)", rated: "Không ghi loại", continuous: "Liên tục (continuous)" };
   const RATING_ORDER = ["prime", "standby", "rated", "continuous"];
   const FUEL = { diesel: "Diesel", gas: "Khí", gasoline: "Xăng", dual: "Xăng + khí" };
+  // Loại (may-tau-phan-loai, trường đề xuất `application`, chờ Khoa duyệt tên): bản chuẩn chỉ ghi "marine".
+  const APPLICATION = { generator: "Máy phát điện", marine: "Tàu" };
   // Máy trần / máy có vỏ giảm thanh (cond.enclosure của spec-norm encOf): chữ trên màn (Khoa 12/12/2026; khoá dữ liệu giữ open / enclosed).
   const ENCLOSURE = { open: "Máy trần", enclosed: "Máy có vỏ giảm thanh" };
   const ENC_NONE = "Không ghi máy trần hay máy có vỏ giảm thanh";
@@ -162,6 +164,10 @@
   const NO_PART = "—", NO_MAKE = "?";
   const altTags = (r) => (r.alternators.length ? [...new Set(r.alternators.flatMap((x) => (x.make ? x.make.split(" / ").filter(Boolean) : [NO_MAKE])))] : [NO_PART]);
   const ctlTags = (r) => (r.controllers.length ? [...new Set(r.controllers.flatMap((x) => x.tags))] : [NO_PART]);
+  // Loại của một dòng (may-tau-phan-loai, Khoa 15/12/2026): "marine" khi có dòng nguồn loại tàu, "generator" (máy phát điện) khi có dòng
+  // nguồn không phải tàu; dòng gộp cả hai (cùng NCC + model ở trang tàu lẫn trang trên bờ) có cả hai nhãn, lọc loại nào cũng hiện.
+  const USE_VI = { generator: "Máy phát điện", marine: "Tàu" };
+  const useTags = (r) => { const m = r.marineRows || 0; return m === 0 ? ["generator"] : m >= r.rows ? ["marine"] : ["generator", "marine"]; };
   function indexOf(cat, keyOf) {
     const sets = new Map(), seen = new Map(), items = [];
     for (const [list, from] of [[cat.engines, false], [cat.alternators, false], [cat.gensets, true]]) for (const e of list || []) for (const u of e.uses) {
@@ -189,6 +195,8 @@
       if (!r) sets.set(sk, (r = { id: sk, sid: u.supplierId, key, mkey, mid: `${u.supplierId}|${mkey}`, eng: c.eng, split: c.split, configs: c.n, noEngine: c.split && !c.eng, model: name, power: [], freq: [], engines: [], alternators: [], controllers: [], engineMakes: [], rows: 0, noCode: false, uses: [] }));
       r.rows++;
       r.uses.push(u); // dòng nguồn của tổ máy (chi tiết: "Các dòng bảng ghi tổ máy này"); không chép
+      // Loại tàu (may-tau-phan-loai): số dòng nguồn `use: "marine"` (catalog.js useTags, theo chữ nguồn marine[] của hồ sơ NCC).
+      if (u.use === "marine") r.marineRows = (r.marineRows || 0) + 1;
 
       for (const [rating, p] of Object.entries(u.power || {})) pushUniq(r.power, { rating, kva: p.kVA ?? null, kw: p.kW ?? null, hz: u.freq ?? null }, (y) => `${y.rating} ${y.kva} ${y.kw} ${y.hz}`);
       // cong-suat-ghi-sai (Khoa 14/12/2026): dòng nguồn có ô công suất sửa / bỏ trống theo ngoại lệ `fixpower` → dấu "đã sửa" ở cột Công suất.
@@ -217,7 +225,7 @@
   // Ô chọn: NCC, hãng động cơ ("—" = nguồn không ghi hãng / không có động cơ), hãng đầu phát (altTags), bộ điều khiển (ctlTags).
   // Số đếm là số MODEL (NCC + model, không tính động cơ), không phải số dòng cấu hình: một model hai động cơ đếm một.
   function facetsOf(rows) {
-    const sup = new Map(), make = new Map(), alt = new Map(), ctl = new Map(), seenSup = new Set(), seenMake = new Set(), seenAlt = new Set(), seenCtl = new Set();
+    const sup = new Map(), make = new Map(), alt = new Map(), ctl = new Map(), use = new Map(), seenSup = new Set(), seenMake = new Set(), seenAlt = new Set(), seenCtl = new Set(), seenUse = new Set();
     const tally = (m, seen, mid, tags) => { for (const t of tags) if (!seen.has(`${mid}\u0000${t}`)) { seen.add(`${mid}\u0000${t}`); m.set(t, (m.get(t) || 0) + 1); } };
     for (const r of rows) {
       const mid = r.mid || r.id;
@@ -225,10 +233,12 @@
       tally(make, seenMake, mid, r.engineMakes.length ? r.engineMakes : ["—"]);
       tally(alt, seenAlt, mid, altTags(r));
       tally(ctl, seenCtl, mid, ctlTags(r));
+      tally(use, seenUse, mid, useTags(r));
     }
     const last = (k) => (k === NO_PART ? 2 : k === NO_MAKE ? 1 : 0);
     const by = (m) => [...m].sort((a, b) => last(a[0]) - last(b[0]) || b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
-    return { suppliers: by(sup), makes: by(make), alts: by(alt), ctls: by(ctl) };
+    // uses: luôn đủ hai loại, thứ tự cố định (máy phát điện, tàu), 0 khi không có.
+    return { suppliers: by(sup), makes: by(make), alts: by(alt), ctls: by(ctl), uses: Object.keys(USE_VI).map((k) => [k, use.get(k) || 0]) };
   }
   // Hai con số của một danh sách: model (NCC + model) và dòng cấu hình (NCC + model + động cơ).
   const countsOf = (rows) => ({ models: new Set(rows.map((r) => r.mid || r.id)).size, configs: rows.length });
@@ -244,6 +254,7 @@
     if (f.alt && !altTags(r).includes(f.alt)) return false;
     if (f.ctl && !ctlTags(r).includes(f.ctl)) return false;
     if (f.freq && !r.freq.includes(Number(f.freq))) return false;
+    if (f.use && !useTags(r).includes(f.use)) return false;
     const v = Number(String(f.power ?? "").replace(",", "."));
     const u = f.unit === "kW" ? "kw" : "kva";
     if (v > 0 && !r.power.some((p) => (!f.rating || p.rating === f.rating) && p[u] != null && p[u] >= v && p[u] <= v * 1.35)) return false;
@@ -294,10 +305,10 @@
     const list = (f, sort, supName = (x) => x) => {
       const base = sortedOf(sort, supName);
       const q = String(f.q || "").trim().toLowerCase();
-      const rest = { ...f, q: "" }, restKey = JSON.stringify([rest.sup, rest.make, rest.alt, rest.ctl, rest.freq, rest.power, rest.unit, rest.rating]);
+      const rest = { ...f, q: "" }, restKey = JSON.stringify([rest.sup, rest.make, rest.alt, rest.ctl, rest.freq, rest.use, rest.power, rest.unit, rest.rating]);
       const from = last && last.base === base && last.restKey === restKey && q.includes(last.q) ? last.out : base;
       // Không bộ lọc nào khác (matches(r, rest) luôn đúng): không gọi.
-      const none = !rest.sup && !rest.make && !rest.alt && !rest.ctl && !rest.freq && !(Number(String(rest.power ?? "").replace(",", ".")) > 0);
+      const none = !rest.sup && !rest.make && !rest.alt && !rest.ctl && !rest.freq && !rest.use && !(Number(String(rest.power ?? "").replace(",", ".")) > 0);
       const out = from.filter((r) => (!q || hit(r, q)) && (none || matches(r, rest)));
       last = { base, restKey, q, out };
       return out;
@@ -374,6 +385,7 @@
     if (fid === "brand_country" && typeof v === "object") return `${env.country ? env.country(v.country) : v.country}${v.groups?.length ? ` (nhóm ${v.groups.map((g) => String(g).toUpperCase()).join(", ")})` : ""}`;
     if (fid === "supplier") return env.supName ? env.supName(v) : String(v);
     if (fid === "fuel") return FUEL[v] || String(v);
+    if (fid === "application") return APPLICATION[v] || String(v);
     if (Array.isArray(v)) return v.map((x) => (Array.isArray(x) ? x.map(num).join("/") : num(x))).join(" / ");
     if (typeof v === "object" && v.min != null && v.max != null) return `${num(v.min)}–${num(v.max)}`;
     if (typeof v === "boolean") return v ? "Có" : "Không";
@@ -449,7 +461,7 @@
   // gộp từ mọi NCC và tờ hãng, KHÔNG phải số NCC ghi cho tổ máy này; khối có tiêu đề riêng, không trộn với khối tổ máy.
   // Bộ trường: BẢN SAO id / nhãn / đơn vị của suppliers/spec-fields.json `parts.<part>` (test so).
   const PART_FIELDS = {
-    engine: [["brand", "Hãng động cơ"], ["model", "Model động cơ"], ["brand_country", "Thương hiệu ở đâu (nước, nhóm)"], ["made_in", "Nơi sản xuất (ghi ở dòng nguồn)"], ["power_kwm", "Công suất cơ"], ["power_hp", "Công suất (HP / PS)"], ["genset_power", "Công suất điện của tổ máy mà nguồn ghi cho động cơ"], ["cylinders", "Số xi lanh"], ["cyl_layout", "Bố trí xi lanh"], ["bore_stroke", "Đường kính × hành trình", "mm"], ["displacement", "Dung tích xi lanh", "L"], ["compression", "Tỷ số nén"], ["engine_type", "Kiểu động cơ (4 kỳ, diesel)"], ["aspiration", "Nạp khí"], ["charge_cooling", "Làm mát khí nạp"], ["governor", "Điều tốc"], ["fuel_system", "Hệ thống phun nhiên liệu"], ["cooling", "Làm mát động cơ"], ["starting", "Khởi động"], ["electrical_vdc", "Điện áp hệ thống điện", "VDC"], ["coolant_capacity", "Dung tích nước làm mát", "L"], ["oil_capacity", "Dung tích dầu bôi trơn", "L"], ["speed", "Tốc độ quay", "rpm"], ["emission", "Tiêu chuẩn khí thải"], ["exhaust_temp", "Nhiệt độ khí xả", "°C"], ["exhaust_flow", "Lưu lượng khí xả", "m³/min"], ["exhaust_back_pressure", "Áp suất ngược khí xả cho phép", "kPa"], ["intake_air_flow", "Lưu lượng khí nạp (khí cháy)", "m³/min"], ["cooling_air_flow", "Lưu lượng gió làm mát (két nước / quạt két)", "m³/min"], ["starter_power", "Công suất đề", "kW"], ["charging_current", "Dòng sạc ắc quy", "A"], ["ambient", "Nhiệt độ môi trường làm việc (điều kiện chuẩn nguồn ghi cho động cơ)"]],
+    engine: [["brand", "Hãng động cơ"], ["model", "Model động cơ"], ["brand_country", "Thương hiệu ở đâu (nước, nhóm)"], ["made_in", "Nơi sản xuất (ghi ở dòng nguồn)"], ["power_kwm", "Công suất cơ"], ["power_hp", "Công suất (HP / PS)"], ["genset_power", "Công suất điện của tổ máy mà nguồn ghi cho động cơ"], ["cylinders", "Số xi lanh"], ["cyl_layout", "Bố trí xi lanh"], ["bore_stroke", "Đường kính × hành trình", "mm"], ["displacement", "Dung tích xi lanh", "L"], ["compression", "Tỷ số nén"], ["engine_type", "Kiểu động cơ (4 kỳ, diesel)"], ["application", "Loại: máy phát điện / tàu"], ["aspiration", "Nạp khí"], ["charge_cooling", "Làm mát khí nạp"], ["governor", "Điều tốc"], ["governing_class", "Lớp ổn tần theo ISO 8528-5 (điều tốc động cơ)"], ["fuel_system", "Hệ thống phun nhiên liệu"], ["cooling", "Làm mát động cơ"], ["starting", "Khởi động"], ["electrical_vdc", "Điện áp hệ thống điện", "VDC"], ["coolant_capacity", "Dung tích nước làm mát", "L"], ["oil_capacity", "Dung tích dầu bôi trơn", "L"], ["speed", "Tốc độ quay", "rpm"], ["emission", "Tiêu chuẩn khí thải"], ["exhaust_temp", "Nhiệt độ khí xả", "°C"], ["exhaust_flow", "Lưu lượng khí xả", "m³/min"], ["exhaust_back_pressure", "Áp suất ngược khí xả cho phép", "kPa"], ["intake_air_flow", "Lưu lượng khí nạp (khí cháy)", "m³/min"], ["cooling_air_flow", "Lưu lượng gió làm mát (két nước / quạt két)", "m³/min"], ["starter_power", "Công suất đề", "kW"], ["charging_current", "Dòng sạc ắc quy", "A"], ["ambient", "Nhiệt độ môi trường làm việc (điều kiện chuẩn nguồn ghi cho động cơ)"]],
     alternator: [["brand", "Hãng đầu phát"], ["model", "Model đầu phát"], ["brand_country", "Thương hiệu ở đâu (nước, nhóm)"], ["made_in", "Nơi sản xuất"], ["ratings", "Thông số điện theo từng điện áp"], ["insulation", "Cấp cách điện"], ["winding_pitch", "Bước quấn dây"], ["wires", "Số đầu dây"], ["phases", "Số pha"], ["ip", "Cấp bảo vệ"], ["altitude", "Độ cao làm việc", "m"], ["ambient", "Nhiệt độ môi trường làm việc"], ["overspeed", "Tốc độ vượt", "rpm"], ["overload", "Khả năng quá tải của đầu phát"], ["air_flow", "Lưu lượng gió làm mát", "m3/s"], ["short_circuit", "Dòng ngắn mạch duy trì"], ["excitation", "Hệ kích từ"], ["brushless", "Không chổi than"], ["avr", "Loại AVR"], ["voltage_regulation", "Ổn định điện áp", "%"], ["voltage_adjust_range", "Dải chỉnh điện áp", "%"], ["thd_no_load", "THD không tải", "%"], ["thd_linear_load", "THD tải tuyến tính", "%"], ["tif", "TIF"], ["thf", "THF", "%"], ["poles", "Số cực"], ["bearing", "Ổ đỡ"], ["type", "Kiểu (không chổi than, tự kích)"], ["cooling", "Làm mát"], ["standards", "Tiêu chuẩn"]],
     controller: [["brand", "Hãng bộ điều khiển"], ["model", "Model"], ["order_code", "Mã đặt hàng"], ["brand_country", "Thương hiệu ở đâu (nước, nhóm)"], ["made_in", "Nơi sản xuất"], ["kind", "Loại"], ["auto_start_stop", "Tự khởi động / dừng theo lưới"], ["mains_failure", "Phát hiện mất lưới (AMF)"], ["remote_start", "Khởi động từ xa"], ["scheduler", "Hẹn giờ chạy"], ["prot_earth_fault", "Bảo vệ chạm đất"], ["prot_reverse_power", "Bảo vệ công suất ngược"], ["prot_overcurrent", "Bảo vệ quá dòng"], ["prot_mains_decoupling", "Bảo vệ mất lưới khi hoà"], ["emergency_stop", "Dừng khẩn"], ["ecu_support", "Hỗ trợ động cơ điện tử (ECU, J1939)"], ["protections", "Danh mục bảo vệ chi tiết"], ["alarms", "Danh mục cảnh báo"], ["display", "Kiểu màn hình"], ["measure_voltage", "Dải đo điện áp", "V"], ["measure_frequency", "Dải đo tần số", "Hz"], ["measure_current", "Dải đo dòng điện", "A"], ["accuracy", "Độ chính xác đo"], ["usb", "USB"], ["rs232", "RS232"], ["rs485", "RS485"], ["ethernet", "Ethernet"], ["can", "CAN"], ["modbus_rtu", "Modbus RTU"], ["modbus_tcp", "Modbus TCP"], ["snmp", "SNMP"], ["remote_monitoring", "Giám sát từ xa"], ["cellular_sms", "4G / GSM / SMS"], ["event_log", "Nhật ký sự kiện (số sự kiện)"], ["data_logging", "Ghi dữ liệu"], ["plc", "PLC lập trình"], ["synchronising", "Hoà đồng bộ"], ["load_sharing", "Chia tải"], ["load_demand", "Chạy theo nhu cầu tải"], ["dead_bus", "Đóng thanh cái chết"], ["max_sets", "Số tổ máy hoà tối đa"], ["governor_avr_control", "Điều khiển governor / AVR"], ["languages", "Ngôn ngữ hiển thị"], ["dc_supply", "Nguồn DC", "V"], ["front_ip", "Cấp bảo vệ mặt trước"], ["operating_temp", "Nhiệt độ làm việc", "°C"], ["dimensions", "Kích thước", "mm"], ["io", "Số ngõ vào / ra"], ["ul", "Chứng nhận UL"]],
   };
@@ -457,7 +469,7 @@
   const PART_VI = { engine: "động cơ", alternator: "đầu phát", controller: "bộ điều khiển" };
   // Nhãn của giá trị enum (spec-fields.json `values`; self_excited có `labels` "Tự kích"); mã không có ở đây hiện nguyên văn.
   const ENUM_VI = {
-    cyl_layout: { inline: "Thẳng hàng", V: "Chữ V" }, aspiration: { natural: "Hút khí tự nhiên", turbo: "Tăng áp", turbo_aftercooled: "Tăng áp, làm mát khí nạp" },
+    application: { generator: "Máy phát điện", marine: "Tàu" }, cyl_layout: { inline: "Thẳng hàng", V: "Chữ V" }, aspiration: { natural: "Hút khí tự nhiên", turbo: "Tăng áp", turbo_aftercooled: "Tăng áp, làm mát khí nạp" },
     governor: { electronic: "Điện tử", mechanical: "Cơ khí", ecu: "ECU" }, excitation: { self_excited: "Tự kích", shunt: "Shunt", arep: "AREP", pmg: "PMG", aux_winding: "Cuộn phụ" },
     kind: { manual_start: "Khởi động tay", auto_start: "Tự khởi động", amf: "Tự khởi động khi mất lưới (AMF)", sync: "Hoà đồng bộ", ats: "Chuyển nguồn (ATS)", bus_tie: "Liên lạc thanh cái", remote_display: "Màn hình từ xa" },
   };
@@ -598,7 +610,7 @@
   }
   // Khoá danh mục (catalog.js) của từng trường động cơ: BẢN SAO `key` của spec-fields.json parts.engine + MAKER_KEY_EXTRA của
   // spec-standard.mjs (power_hp → engPower, cyl_layout → cyl), tức đúng cách bản chuẩn ghi `makerKeys` (test so).
-  const ENGINE_CAT_KEY = { power_kwm: "engPower", power_hp: "engPower", cylinders: "cyl", cyl_layout: "cyl", bore_stroke: "bore", displacement: "disp", compression: "compr", engine_type: "engType", aspiration: "asp", charge_cooling: "aircool", governor: "gov", fuel_system: "fuelsys", cooling: "cooling", starting: "start", electrical_vdc: "elecv", coolant_capacity: "coolant", oil_capacity: "oil", speed: "speed", emission: "emission", exhaust_temp: "exhTemp", exhaust_flow: "exhFlow", exhaust_back_pressure: "backPress", intake_air_flow: "intakeAir", cooling_air_flow: "coolAir", starter_power: "starterKw", charging_current: "chargeA", ambient: "engAmbient" };
+  const ENGINE_CAT_KEY = { power_kwm: "engPower", power_hp: "engPower", cylinders: "cyl", cyl_layout: "cyl", bore_stroke: "bore", displacement: "disp", compression: "compr", engine_type: "engType", aspiration: "asp", charge_cooling: "aircool", governor: "gov", governing_class: "govClass", fuel_system: "fuelsys", cooling: "cooling", starting: "start", electrical_vdc: "elecv", coolant_capacity: "coolant", oil_capacity: "oil", speed: "speed", emission: "emission", exhaust_temp: "exhTemp", exhaust_flow: "exhFlow", exhaust_back_pressure: "backPress", intake_air_flow: "intakeAir", cooling_air_flow: "coolAir", starter_power: "starterKw", charging_current: "chargeA", ambient: "engAmbient" };
   // Số của TỜ HÃNG cho một nhóm danh mục (catKey) của Danh mục mà màn chưa hiện được (dòng "Tờ của hãng có ghi mục này…", man-dong-co-3):
   // mục có cờ của các trường cùng khoá, tách bằng makerSplit, chữ như partItem. → [{ html }] (mỗi số một dòng in đậm) | null (không tách được).
   function partSheetVals(doc, catKey, makers, env = {}) {
@@ -701,6 +713,7 @@
   root.GenbidToMay = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   Object.assign(api, extra); // ba-viec-man-hinh: dòng riêng, không sửa dòng `api` (nhánh khác cũng sửa dòng đó)
+  Object.assign(api, { USE_VI, useTags }); // may-tau-phan-loai: dòng riêng như trên
   Object.assign(api, { lister }); // tang-toc-to-may: dòng riêng như trên
   Object.assign(api, { ctlOf, ctlCands, ctlPick }); // to-may-bdk: dòng riêng như trên
   Object.assign(api, { MK_NONE, MK_NOSPLIT, ENGINE_CAT_KEY, partSplit, partEngineHtml, partSheetVals }); // man-dong-co-3: dòng riêng như trên

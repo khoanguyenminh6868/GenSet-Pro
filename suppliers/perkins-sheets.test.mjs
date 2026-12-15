@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { GROUP, SKIP, powerRows, constants, strayFigures } from "./perkins-sheets.mjs";
+import { GROUP, SKIP, powerRows, constants, strayFigures, govRows } from "./perkins-sheets.mjs";
 import { modelFacts, makerOneHz } from "./config-bot.mjs";
 
 const CAT = globalThis.GenbidCatalog;
@@ -29,8 +29,20 @@ test("mỗi bảng: tiêu đề đúng một mã, mã đó in trong tờ, mọi 
     const at = s.indexOf(`### ${m}\n`);
     assert.ok(at > 0, `${t.n} ${m}`);
     const part = s.slice(at).split(/\n#{2,3} /)[0];
-    for (const r of t.rows) assert.ok(part.includes(r), `${t.n} ${m}: ${r}`);
+    // Câu lớp ổn tần ISO 8528-5 (govRows, lop-g-con-sot 16/12/2026) không viết lại nên không ở mục "Theo từng mã": đúng đoạn govRows của chữ tờ.
+    const gov = govRows(s.replace(/\n## Theo từng mã [^\n]*\n[\s\S]*?(?=\n## Chữ đầy đủ|$)/, "")).map((g) => g.row);
+    for (const r of t.rows) assert.ok(part.includes(r) || (gov.includes(r) && CAT.govClassOf(r)), `${t.n} ${m}: ${r}`);
   }
+});
+
+test("câu lớp ổn tần: chỉ tờ một mã, đúng đoạn nguyên văn của chữ tờ, lớp đúng chữ", () => {
+  const got = own.flatMap((t) => t.rows.filter((r) => CAT.govClassOf(r)).map((r) => `${t.n} ${t.title.slice(11, -10)} ${CAT.govClassOf(r).value}`));
+  assert.deepEqual(got, ["1014 2506C-E15TAG1 G3", "1015 2506C-E15TAG3 G3", "1087 2506C-E15TAG2 G3", "1088 2506C-E15TAG4 G3", "1093 4006-23TAG2A G2", "1094 4006-23TAG2A G2", "1095 4006-23TAG3A G2", "1096 4006-23TAG3A G2", "1097 4006-23TAG4 G2"]);
+  for (const t of own.filter((x) => x.rows.some((r) => CAT.govClassOf(r)))) assert.equal(own.filter((x) => x.n === t.n).length, 1, `${t.n} tờ một mã`);
+  // Tờ đã có câu ở bảng cũ cùng mã (n1045 2506A-E15TAG1…) không lặp ở bảng "— Perkins".
+  assert.ok(!own.some((t) => t.n === 1045 && t.rows.some((r) => CAT.govClassOf(r))));
+  const g = govRows("l\t\u0007Governing to ISO 8528-5 class G3 with isochronous capability\nl\tGoverning to ISO 8528-5 class G3 with isochronous capability\n| l Digital governing to ISO 8528-5 | Class G2 with\n| ISO 8528-5 G2 performance. The 2806J provides | size");
+  assert.deepEqual(g.map((x) => [x.row, x.gov]), [["Governing to ISO 8528-5 class G3 with isochronous capability", "G3"], ["| l Digital governing to ISO 8528-5 | Class G2 with", "G2"]]);
 });
 
 test("biến thể không in trên tờ không có bảng", () => {

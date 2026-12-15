@@ -9,6 +9,7 @@ process.env.GENBID_COMPOSED = "1";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import { fileURLToPath } from "node:url";
 import * as CB from "./config-bot.mjs";
 import * as CO from "./ctl-offer.mjs";
 
@@ -17,7 +18,7 @@ const rec = (id) => JSON.parse(fs.readFileSync(new URL(`./cn/${id}.json`, import
 const IDS = ["generatordieselchina", "fudiankang-hunan", "kaihua-genset", "rise-power", "deep-sea-electronics"];
 const sups = IDS.map(rec);
 const built = CAT.build(sups), sup = new Map(sups.map((s) => [s.id, s]));
-const idx = CO.ctlOfferIndex({ built, sup, sourcesDir: new URL("./sources", import.meta.url).pathname });
+const idx = CO.ctlOfferIndex({ built, sup, sourcesDir: fileURLToPath(new URL("./sources", import.meta.url)) });
 const useOf = (id, engine, pred = () => true) => built.engines.find((e) => e.key === CAT.keyOf(engine)).uses.find((u) => u.supplierId === id && pred(u));
 const kindOf = (id, engine, model, pred) => { const u = useOf(id, engine, pred); return idx.forRow({ ...u, engineKey: CAT.keyOf(engine) }).find((x) => x.entry.model === model)?.kind; };
 
@@ -135,7 +136,7 @@ test("không có tờ nào chứng minh: giữ chữ NCC ghi, nói rõ chưa có
 // là trang của đúng máy đó; tiêu đề dải ("20KW To 400KW", bobig-power [113]) và bảng giá nhiều máy (genmac [2007]) thì không.
 test("soát #1584: trang một tổ máy 50 / 60 Hz và trang sản phẩm trên bảng cả dãy là trang của đúng máy; dải công suất / bảng giá thì không", () => {
   const ss = ["koten-power", "stone-power", "bobig-power", "genmac"].map(rec), b = CAT.build(ss);
-  const ix = CO.ctlOfferIndex({ built: b, sup: new Map(ss.map((s) => [s.id, s])), sourcesDir: new URL("./sources", import.meta.url).pathname });
+  const ix = CO.ctlOfferIndex({ built: b, sup: new Map(ss.map((s) => [s.id, s])), sourcesDir: fileURLToPath(new URL("./sources", import.meta.url)) });
   const kinds = (id, n, engine, genset) => {
     const e = b.engines.find((x) => x.key === CAT.keyOf(engine)), u = e.uses.find((x) => x.supplierId === id && x.n === n && (!genset || x.genset === genset));
     return Object.fromEntries(ix.forRow({ ...u, engineKey: e.key }).map((x) => [x.entry.model, x.kind]));
@@ -147,7 +148,8 @@ test("soát #1584: trang một tổ máy 50 / 60 Hz và trang sản phẩm trên
   // Cùng SC450E5 450 kVA nhưng động cơ KTA19-G3 chỉ có trong bảng cả dãy: không phải máy của trang.
   assert.equal(kinds("stone-power", 107, "KTA19-G3", "SC450E5").DSE7320, "general");
   assert.equal(kinds("bobig-power", 113, "WP2.3D25E200", "BWC28").DSE7320, "general");
-  assert.equal(kinds("genmac", 2007, "1103A-33G", "ALPHA G30PO").DSE7320, "general");
+  // (catalogue-5-ncc 15/12/2026: bảng Tìm NCC n2007 thay bằng dòng catalogue n5001 cùng URL)
+  assert.equal(kinds("genmac", 5001, "1103A-33G", "ALPHA G30PO").DSE7320, "general");
 });
 
 test("kết quả cũ (không có asked / used / ctlUse): web vẫn vẽ như trước", () => {

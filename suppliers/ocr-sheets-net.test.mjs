@@ -6,11 +6,12 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import http from "node:http";
 import { spawn } from "node:child_process";
 import { isNetErr, withNetRetry, NetGiveUp, NET_WAITS, NET_CODES } from "./ocr-sheets-net.mjs";
 
-const RUN = new URL("./ocr-sheets-run.mjs", import.meta.url).pathname;
+const RUN = fileURLToPath(new URL("./ocr-sheets-run.mjs", import.meta.url));
 const netErr = (code) => Object.assign(new TypeError("fetch failed"), { cause: Object.assign(new Error(code), { code }) });
 
 test("only connect-timeout / connection-drop errors count as network errors", () => {

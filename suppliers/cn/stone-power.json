@@ -1035,6 +1035,20 @@
       ]
     }
   ],
+  "marine": [
+    {
+      "n": 101,
+      "quote": "Home Products Cummins Marine Engines Commercial 1800 RPM Cummins Marine Engines 261KW 350BHP Wet Type Manifold"
+    },
+    {
+      "n": 115,
+      "quote": "Home Products Marine Diesel Generator Set 220V 60hz Marine Diesel Generator Set 36kw Compact Structure Easy Installation"
+    },
+    {
+      "n": 116,
+      "quote": "Home Products Marine Diesel Generator Set 60Hz 24VDC Three Phase Marine Diesel Genset 160KW 200KVA"
+    }
+  ],
   "controllers": [
     {
       "brand": "ComAp",

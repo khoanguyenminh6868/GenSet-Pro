@@ -257,9 +257,87 @@ function readLead(spec, text, base) {
   return { tables, dropped, missing: starts.length ? [] : [`không thấy dòng trang "${p.page}"`] };
 }
 
+// genmac (catalogue-5-ncc, 15/12/2026; test `catalogue-genmac.test.mjs`): the two "Industrial" catalogs print EVERY model on two
+// lines, the same two lines on every page: "| DUPLEX G10PO | 10 | 9 | 403A-11G1 | 1500" + "| diesel | 3 | 1131 | 100 | 50 |
+// QFIA-G4500 | 1400 | 660 | 1360 | 358" (50 Hz: model, LTP kVA, PRP kVA, engine, RPM / fuel, cylinders, cm3, l, h, panel, L, W,
+// H, Kg) and "| DUPLEX GU17PO | 12 | 15 | 13 | 17 | 403A-15G1" + "| Diesel | 3 | 1496 | …" (60 Hz: PRP kW, PRP kVA, LTP kW, LTP
+// kVA). `pairs`: a row is a line of the first shape standing RIGHT above a line of the second shape (both whole, every cell of
+// its column's shape); a model line that is not such a pair is left out and listed (nothing is joined across other lines).
+// The pairs one after another make a block (a page's table); each block must have every `mark` line (the column titles, word
+// for word) between the block before it and its first row, and its title takes the code legend printed under it ("| P | Motore
+// PERKINS", word for word: the engine make of the page). Only the cells whose titles the reader knows are written (`keep`): the
+// fuel cell has no title (50 Hz) / stands under "refrigeración / cool." (60 Hz), "cm3" is a bare unit, "l" / "h" (tank,
+// autonomy at 75 % load) and the GENMAC panel code ("QFIA-G4500" would read as a controller) are not written. Only diesel rows
+// (the gas pages' "GPL" / "Gas" rows are left out, listed).
+// "gmPow": a power cell; "1.125" / "1.098" (a dot and three digits: the PDF's thousands, ≥ 1000 kVA, "ZEUS RGU1101PO | 796 | 995 |
+// 878 | 1.098") is not read as a figure (1.098 kVA beside 878 kW passes `fits` and would read wrong): the row is left out,
+// listed; no figure is changed.
+SHAPES.gmPow = (c) => NUM.test(c) && !/^\d{1,3}\.\d{3}$/.test(c);
+const GM_FIRST50 = ["model", "gmPow", "gmPow", "code", "num"], GM_FIRST60 = ["model", "gmPow", "gmPow", "gmPow", "gmPow", "code"];
+const GM_SECOND = ["diesel", "num", "num", "num", "num", "code", "num", "num", "num", "num"];
+const GM_LEGEND = /^\| [A-Z]{1,2} \| Motore? [A-Z][A-Z ]*[A-Z]$/;
+SHAPES.diesel = (c) => /^diesel$/i.test(c);
+const GM_MODEL = /^[A-Z]+(-[A-Z]+)? R?GU?\d+[A-Z]+(-[A-Z0-9]+)?\*?$/, GM_FUEL = /^(diesel|gas|gpl|gpl-lpg)$/i;
+CATALOG_TEXT.genmac = [
+  { file: "GENMAC_CG50Hz-Industrial", model: GM_MODEL, known: false,
+    pairs: { freq: 50, first: GM_FIRST50, second: GM_SECOND, keep: [0, 1, 2, 3, 4, 6, 14], power: [1, 2],
+      header: "| MODEL | LTP kVA | PRP kVA | ENGINE model | RPM | cylinders | Kg", mark: ["| LTP | PRP", "| kVA | kVA", "| model | RPM", "| cylinders | cm3"], legend: GM_LEGEND } },
+  { file: "GENMAC_CG60Hz-Industrial", model: GM_MODEL, known: false,
+    pairs: { freq: 60, first: GM_FIRST60, second: GM_SECOND, keep: [0, 1, 2, 3, 4, 5, 7, 15], power: [1, 2, 3, 4],
+      header: "| MODEL | PRP kW | PRP kVA | LTP kW | LTP kVA | ENGINE model | cylinders | Kg", mark: ["| kW | kVA", "| PRP | PRP", "| LTP | LTP", "| cylinders | cm3"], legend: GM_LEGEND } },
+];
+
+// `pairs` (genmac): { tables, dropped, missing } as readCatalog.
+function readPairs(spec, text, base) {
+  const p = spec.pairs, lines = text.split(/\r?\n/).map((l) => l.trim());
+  const ok = (cells, shape) => cells.length === shape.length && cells.every((c, i) => SHAPES[shape[i]](c, spec));
+  const dropped = [], blocks = [];
+  let cur = null;
+  for (let i = 0; i < lines.length; i++) {
+    const a = lines[i].startsWith("|") ? cellsOf(lines[i]) : [];
+    const b = (lines[i + 1] || "").startsWith("|") ? cellsOf(lines[i + 1]) : [];
+    // a model line, or any line right above a fuel line ("| EXPERT | G250VO | …", "| MINICAGE | RGU10000KEO | …"): listed when not read
+    if (!a.length || (!spec.model.test(a[0]) && !(b.length && GM_FUEL.test(b[0])))) continue;
+    // Every such line (read or not) belongs to the block it stands in: a row left out in the middle of a page does not cut the
+    // page's table in two (the code legend under the page names the make of the whole page, never of the page before).
+    const two = b.length && GM_FUEL.test(b[0]), line = two ? `${lines[i]} ⏎ ${lines[i + 1]}` : lines[i];
+    const why = !ok(a, p.first) ? `dòng model ${a.length} ô / không đúng dạng cột (cần ${p.first.length})` : !b.length ? "dòng sau không có ô" : b.length === p.second.length && !SHAPES.diesel(b[0]) ? `không phải diesel ("${b[0]}")` : !ok(b, p.second) ? `dòng sau ${b.length} ô / không đúng dạng cột (cần ${p.second.length})` : null;
+    if (!cur || cur.end !== i) blocks.push((cur = { start: i, end: i, rows: [] }));
+    cur.rows.push({ cells: [...a, ...b], line, why });
+    cur.end = i + (two ? 2 : 1);
+    if (two) i++;
+  }
+  const tables = [], missing = [];
+  blocks.forEach((bk, k) => {
+    const from = k ? blocks[k - 1].end : 0, to = blocks[k + 1] ? blocks[k + 1].start : lines.length;
+    const head = lines.slice(from, bk.start), label = `khối ${k + 1}`;
+    // The legend stands under the page, after its last table (a page of an open AND a silent table has one legend under
+    // both): looked for up to the start of the block after next, and kept only when its code letter is the make letter of
+    // EVERY model of the block ("| C | Motore CUMMINS" ↔ "EXTREME G800CS"; "GU460SO" ↔ "| S | Motor SCANIA"); else no make.
+    for (const r of bk.rows.filter((x) => !x.why)) {
+      const figs = p.power.map((j) => figOf(r.cells[j])).filter((v) => v != null);
+      if (!fits(r.cells[0], figs)) r.why = `số trong model ${r.cells[0]} không khớp công suất ${figs.join(" / ")}`;
+    }
+    const read = bk.rows.filter((x) => !x.why);
+    const codes = new Set(read.map((r) => (String(r.cells[0]).match(/\d+([A-Z]{1,2}?)[OS](?:-[A-Z0-9]+)?\*?$/) || [])[1] || "?"));
+    const far = blocks[k + 2] ? blocks[k + 2].start : lines.length;
+    const found = lines.slice(bk.end, far).filter((l) => p.legend.test(l)).map(cellsOf).filter((c) => codes.has(c[0]));
+    const legend = read.length && [...codes].every((c) => found.some((f) => f[0] === c)) ? [...new Set(found.map((c) => c.join(" ")))] : [];
+    const title = `${base} — ${label}${legend.length ? `: ${legend.join(" + ")}` : ""} (${p.freq}Hz)`;
+    for (const r of bk.rows.filter((x) => x.why)) dropped.push({ section: title, line: r.line, why: r.why });
+    if (!read.length) return;
+    const lacks = p.mark.filter((m) => !head.includes(m));
+    // a page whose column titles the text gives otherwise (60 Hz AIR COOLED: "| RP | PRP") is not read: its rows listed
+    if (lacks.length) { for (const r of read) dropped.push({ section: title, line: r.line, why: `trang không có đủ tiêu đề cột (${lacks.join(" / ")})` }); return; }
+    tables.push({ title, header: [p.header], rows: read.map((r) => `| ${p.keep.map((j) => r.cells[j]).join(" | ")}`), freq: p.freq, file: spec.file });
+  });
+  return { tables, dropped, missing };
+}
+
 // Read one catalog file: { tables: [{ title, header, rows }], dropped: [{ section, line, why }] }.
 export function readCatalog(spec, text, base) {
   if (spec.lead) return readLead(spec, text, base);
+  if (spec.pairs) return readPairs(spec, text, base);
   const lines = text.split(/\r?\n/);
   const starts = spec.sections.map((s) => {
     let k = 0;

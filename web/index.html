@@ -459,6 +459,14 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
 .gspow{display:flex;align-items:center;height:36px;border:1px solid var(--line);border-radius:8px;background:var(--panel2);overflow:hidden}.gspow:focus-within{border-color:var(--violet)}.gspow label{display:block!important;flex:none;padding:0 2px 0 10px;color:var(--muted);white-space:nowrap}
 .gspow input[type=number],.gspow select{border:0;border-radius:0;background:transparent;height:100%}.gspow input[type=number]{flex:1 1 44px!important;width:44px!important;padding:0 6px;appearance:textfield;-moz-appearance:textfield}.gspow input::-webkit-inner-spin-button,.gspow input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.gspow :is(input,select){order:0!important}.gspow :is(input,select):focus-visible{outline:0;box-shadow:none}.gspow:has(:focus-visible){outline:2px solid var(--violet);outline-offset:1px}.gspow select{flex:0 0 auto!important;width:auto!important;border-left:1px solid var(--line)}.gspow option{background:var(--panel2)}
 .gsinfo{grid-column:1/-1;display:flex;align-items:center;gap:10px;padding-left:2px;min-height:30px}
+/* Tab Tổ máy trên máy tính (may-tau-phan-loai, Khoa 15/12/2026: khối lọc 2 dòng, không ô nào mất chữ; test web/test/loc-to-may-gon.spec.mjs ở
+   1280 / 1440 / 1920): hàng ô tự xuống dòng thay lưới 4 cột; ô chọn rộng đúng chữ đang chọn (tmFit, đo bằng ô chọn ẩn như fitSel của .lkfilt),
+   ô tìm nền = chữ gợi ý theo phông thật (tmFitQ, tối thiểu 280 px) giãn theo chỗ còn, ô số công suất 76 px, dòng đếm + "Xoá lọc" cuối hàng. Điện thoại (≤ 640 px) giữ lưới 2 cột cũ. */
+@media (min-width:641px){.gsfilt.tmfilt{display:flex;flex-wrap:wrap}.gsfilt.tmfilt>*{flex:1 0 auto;max-width:100%}.gsfilt.tmfilt>:is(input,select){width:auto!important}
+.gsfilt.tmfilt>#gsQ{flex:2 0 280px}.gsfilt.tmfilt>select{padding:6px 4px 6px 8px}.tmfilt .gspow input[type=number]{flex:1 0 76px!important;width:76px!important}.tmfilt .gspow select{padding:0 4px 0 8px}
+.gsfilt.tmfilt>.gsinfo{flex:1 0 auto;min-height:36px}}
+/* Điện thoại: thêm ô Loại đẩy "Sắp xếp" sang ô nửa dòng một mình, chữ "Công suất tăng dần" không vừa nửa dòng 360 px → cả dòng. */
+@media (max-width:640px){.gsfilt.tmfilt>#gsSort{grid-column:1/-1}}
 @media (max-width:640px){.filtrows>.gsfilt{flex:1 1 100%;grid-template-columns:repeat(2,minmax(0,1fr))}.gsfilt>#gsQ,.gsfilt>#catQ,.gsfilt>.gspow{grid-column:1/-1}.gsfilt>input,.gsfilt>select,.gspow{height:40px}.gsfilt>select{padding:6px 8px}.gsfilt>.gspow{order:1}.gsinfo{grid-column:1/-1;order:2}.filttg+.filtrows .gsinfo:has(:is(#gsClear,#catClear)[hidden]){display:none}}
 /* Bộ lọc tab Động cơ (loc-dong-co, Khoa 14/12/2026): cùng lưới .gsfilt; ô tỉ số nén "từ – đến" + ô "chưa ghi" trong một khung .gspow. */
 .gsfilt>select[id^="cat"]{max-width:none!important}.lkcompr .lkdash{flex:none;color:var(--muted)}.lkcompr input[type=number]:disabled{opacity:.45}
@@ -4963,7 +4971,7 @@ function catTabsBind(body) {
 // ĐÚNG model đang mở (window.genbidSpecStdGenset → api/specstd.js ?part=genset&sid=&key=), nhớ trong trang; dấu phiên bản đọc một lần
 // mỗi trang, kiểm RIÊNG NCC của model (doc tổ máy là của một NCC): NCC đó sửa trên web sau lần đăng bản chuẩn, mã đọc khác, dấu
 // "writing" → không hiện bản chuẩn, có dòng ghi rõ lý do (SPEC_STD_WHY). Không câu trích (SHOW_SRC); nguồn là số [n] + link trang.
-let gsView = { q: "", sup: "", make: "", alt: "", ctl: "", freq: "", power: "", unit: "kVA", rating: "", sort: "power" };
+let gsView = { q: "", sup: "", make: "", alt: "", ctl: "", freq: "", use: "", power: "", unit: "kVA", rating: "", sort: "power" };
 // Một dòng = NCC + model + động cơ (to-may-tach-dong-co, Khoa 12/12/2026): byMid gom các cấu hình của một model (khoá `<NCC>|<model>`,
 // cũng là khoá cũ của link / lịch sử Back trước khi tách: mở khoá cũ của model đã tách thì hiện các cấu hình của model, gsModelHtml).
 let gsMemo = { cat: null, rows: [], byId: new Map(), byMid: new Map() };
@@ -5385,6 +5393,44 @@ function gsModelHtml(ms) {
     <div class="note">Model này có ${ms.length} cấu hình theo động cơ, mỗi cấu hình một dòng: công suất, đầu phát, thông số của dòng chỉ lấy từ các dòng bảng ghi đúng động cơ đó. Bấm một dòng để xem thông số.</div>
     <div id="catList">${raw(window.GenbidToMay.listHtml(ms, { showSup: false, open: "tab" }))}</div>`;
 }
+// Ô chọn của khối lọc tab Tổ máy trên máy tính (may-tau-phan-loai, Khoa 15/12/2026, CSS .tmfilt): rộng ĐÚNG bề rộng trình duyệt cần cho
+// lựa chọn đang chọn — đo bằng ô chọn ẩn cùng phông / lề, rộng tự nhiên, chỉ một lựa chọn (như fitSel của .lkfilt; ước bằng canvas hụt vài
+// px trên phông của CI). Chữ dài hơn cả hàng: bớt cỡ chữ từng nấc tới 11 px. Điện thoại: không đặt (fitSel của bindFilt lo, như cũ).
+function tmFit(sel) {
+  if (!sel?.closest(".tmfilt")) return;
+  if (matchMedia("(max-width:640px)").matches) { if (sel.dataset.tmfit) { sel.style.removeProperty("width"); sel.style.fontSize = ""; delete sel.dataset.tmfit; fitSel(sel); } return; }
+  sel.style.fontSize = "";
+  const probe = (tmFit.probe ||= Object.assign(document.createElement("select"), { tabIndex: -1, ariaHidden: "true" }));
+  if (!probe.isConnected) { probe.style.cssText = "position:absolute;left:-9999px;top:0;visibility:hidden;width:auto;min-width:0;max-width:none"; document.body.appendChild(probe); }
+  const cs = getComputedStyle(sel);
+  for (const p of ["fontFamily", "fontWeight", "letterSpacing", "paddingLeft", "paddingRight", "borderLeftWidth", "borderRightWidth", "borderStyle", "boxSizing", "appearance", "backgroundImage", "backgroundPosition", "backgroundSize", "backgroundRepeat"]) probe.style[p] = cs[p];
+  probe.replaceChildren(new Option(sel.selectedOptions[0]?.text || "", ""));
+  const need = (px) => { probe.style.fontSize = px + "px"; return Math.ceil(probe.getBoundingClientRect().width) + 1; };
+  const row = sel.closest(".tmfilt"), avail = (sel.closest(".gspow") ? row : sel.parentElement)?.clientWidth || Infinity, base = parseFloat(cs.fontSize);
+  let px = base, w = need(px);
+  while (w > avail && px > 11) { px -= 1; w = need(px); }
+  if (px !== base) sel.style.fontSize = px + "px";
+  sel.style.setProperty("width", w + "px", "important");
+  sel.dataset.tmfit = "1";
+}
+// Ô tìm của tab Tổ máy trên máy tính: nền = bề rộng chữ gợi ý (hay chữ đang gõ nếu dài hơn) theo phông thật + lề HAI lần + viền + 4 px
+// (như fitQ của tab Động cơ: Chromium trả clientWidth của ô nhập không gồm lề, bộ đo khong-cat-chu trừ lề lần nữa; phông DejaVu của CI rộng
+// hơn Inter ~5 px với "Tìm model tổ máy, động cơ, đầu phát..."). Điện thoại: không đặt.
+function tmFitQ(inp) {
+  if (!inp) return;
+  if (matchMedia("(max-width:640px)").matches) { inp.style.flexBasis = ""; return; }
+  const cs = getComputedStyle(inp);
+  fitCtx.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+  const pad = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight), bd = parseFloat(cs.borderLeftWidth) + parseFloat(cs.borderRightWidth);
+  inp.style.flexBasis = Math.max(280, Math.ceil(Math.max(fitCtx.measureText(inp.placeholder).width, fitCtx.measureText(inp.value).width) + 2 * pad + bd + 4)) + "px";
+}
+let tmFitBound = false;
+function tmFitAll(root) {
+  const q = root.querySelector(".tmfilt #gsQ");
+  if (q) { tmFitQ(q); q.addEventListener("input", () => tmFitQ(q)); document.fonts?.ready?.then(() => q.isConnected && tmFitQ(q)); }
+  for (const s of root.querySelectorAll(".tmfilt select")) { tmFit(s); s.addEventListener("change", () => tmFit(s)); }
+  if (!tmFitBound) { tmFitBound = true; matchMedia("(max-width:640px)").addEventListener("change", () => { document.querySelectorAll(".tmfilt select").forEach(tmFit); tmFitQ(document.querySelector(".tmfilt #gsQ")); }); }
+}
 function renderGensets(body) {
   const all = gsIndex();
   if (catView.open) {
@@ -5399,7 +5445,7 @@ function renderGensets(body) {
   const fc = (gsMemo.facets ||= window.GenbidToMay.facetsOf(all));
   const sups = fc.suppliers.map(([id, n]) => [id, gsSupName(id), n]).sort((a, b) => a[1].localeCompare(b[1], "vi"));
   // Bộ lọc xếp theo lưới (CSS .gsfilt, Khoa 12/12/2026): ô tìm và cụm công suất cùng cột, các ô chọn bằng nhau; ô đang lọc có viền (.on).
-  body.innerHTML = h`${raw(catTabsHtml(catalog()))}${raw(filtToggle("catFilt"))}<div class="gsfilt">
+  body.innerHTML = h`${raw(catTabsHtml(catalog()))}${raw(filtToggle("catFilt"))}<div class="gsfilt tmfilt">
       <input type="search" id="gsQ" placeholder="Tìm model tổ máy, động cơ, đầu phát..." aria-label="Tìm tổ máy" value="${f.q}">
       <select id="gsSup" aria-label="Nhà cung cấp">${raw(opt("", "Nhà cung cấp", f.sup) + sups.map(([id, nm, n]) => opt(id, `${nm} (${n})`, f.sup)).join(""))}</select>
       <select id="gsMake" aria-label="Hãng động cơ" title="Hãng động cơ lắp kèm">${raw(opt("", "Hãng động cơ", f.make) + fc.makes.map(([m, n]) => opt(m, m === "—" ? `Không ghi hãng động cơ (${n})` : `${m} (${n})`, f.make)).join(""))}</select>
@@ -5412,6 +5458,7 @@ function renderGensets(body) {
       </div>
       <select id="gsCtl" aria-label="Bộ điều khiển">${raw(opt("", "Bộ điều khiển", f.ctl) + fc.ctls.map(([m, n]) => opt(m, `${m === "—" ? "Không ghi bộ điều khiển" : m} (${n})`, f.ctl)).join(""))}</select>
       <select id="gsFreq" aria-label="Tần số">${raw(opt("", "Tần số", f.freq) + opt("50", "50 Hz", f.freq) + opt("60", "60 Hz", f.freq))}</select>
+      <select id="gsUse" aria-label="Loại" title="Loại theo chữ nguồn: máy phát điện (trên bờ) hay tổ máy tàu">${raw(opt("", "Loại", f.use) + fc.uses.map(([k, n]) => opt(k, `${window.GenbidToMay.USE_VI[k]} (${n})`, f.use)).join(""))}</select>
       <select id="gsSort" aria-label="Sắp xếp">${raw([["power", "Công suất tăng dần"], ["model", "Model A–Z"], ["sup", "Nhà cung cấp A–Z"]].map(([k, l]) => opt(k, l, f.sort)).join(""))}</select>
       <div class="gsinfo"><span class="muted small" id="catCount"></span><button type="button" class="btn sm" id="gsClear" hidden>Xoá lọc</button></div>
     </div></div>
@@ -5425,14 +5472,15 @@ function renderGensets(body) {
   $("#catList").addEventListener("pointerover", warm);
   $("#catList").addEventListener("touchstart", warm, { passive: true });
   bindFilt("catFilt");
+  tmFitAll(body); // sau bindFilt: fitSel (điện thoại) chạy trước, tmFit (máy tính) sau
   // Ô gõ (tìm, công suất): bộ lọc đổi ngay, danh sách vẽ lại sau GS_TYPE_WAIT không gõ thêm (gsListSoon); ô chọn vẽ ngay.
   // Viền ô đang lọc và nút "Xoá lọc" theo ngay chữ đang gõ (soát #1545 T2); số "N model" theo danh sách, đổi khi danh sách vẽ lại.
   const set = (k, v, soon) => { gsView = { ...gsView, [k]: v }; catView = { ...catView, limit: 60 }; if (soon) { gsFiltMarks(); gsListSoon(); } else renderGsList(); };
   catTabsBind(body);
   $("#gsQ").oninput = (e) => set("q", e.target.value, true);
-  for (const [id, k] of [["gsSup", "sup"], ["gsMake", "make"], ["gsAlt", "alt"], ["gsCtl", "ctl"], ["gsFreq", "freq"], ["gsUnit", "unit"], ["gsRating", "rating"], ["gsSort", "sort"]]) $("#" + id).onchange = (e) => set(k, e.target.value);
+  for (const [id, k] of [["gsSup", "sup"], ["gsMake", "make"], ["gsAlt", "alt"], ["gsCtl", "ctl"], ["gsFreq", "freq"], ["gsUse", "use"], ["gsUnit", "unit"], ["gsRating", "rating"], ["gsSort", "sort"]]) $("#" + id).onchange = (e) => set(k, e.target.value);
   $("#gsPower").oninput = (e) => set("power", e.target.value, true);
-  $("#gsClear").onclick = () => { gsView = { ...gsView, q: "", sup: "", make: "", alt: "", ctl: "", freq: "", power: "", rating: "" }; catView = { ...catView, limit: 60 }; renderGensets(body); };
+  $("#gsClear").onclick = () => { gsView = { ...gsView, q: "", sup: "", make: "", alt: "", ctl: "", freq: "", use: "", power: "", rating: "" }; catView = { ...catView, limit: 60 }; renderGensets(body); };
 }
 // Gõ nhanh (tang-toc-to-may, điều phối 12/12/2026): một lần vẽ cho một loạt phím. Chỉ lần hẹn cuối chạy, và chỉ khi danh sách
 // Tổ máy còn trên màn (không đè chi tiết / bảng cấu hình của một model, cũng có #catList); mỗi lần vẽ đọc gsView lúc đó, nên kết quả
@@ -5459,7 +5507,7 @@ function gsWarm() {
 }
 // Ô nào đang lọc (viền .on) và nút "Xoá lọc"; trả số bộ lọc đang bật.
 function gsFiltMarks() {
-  const on = { gsQ: !!gsView.q.trim(), gsSup: !!gsView.sup, gsMake: !!gsView.make, gsAlt: !!gsView.alt, gsCtl: !!gsView.ctl, gsFreq: !!gsView.freq, gsPower: Number(gsView.power) > 0 };
+  const on = { gsQ: !!gsView.q.trim(), gsSup: !!gsView.sup, gsMake: !!gsView.make, gsAlt: !!gsView.alt, gsCtl: !!gsView.ctl, gsFreq: !!gsView.freq, gsUse: !!gsView.use, gsPower: Number(gsView.power) > 0 };
   const n = Object.values(on).filter(Boolean).length;
   for (const id in on) (id === "gsPower" ? $("#gsPower")?.parentElement : $("#" + id))?.classList.toggle("on", on[id]);
   if ($("#gsClear")) $("#gsClear").hidden = !n && !gsView.rating;
