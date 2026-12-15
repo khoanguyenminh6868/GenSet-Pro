@@ -81,8 +81,8 @@ test("stephill: bồn dầu / độ ồn / khối lượng nguyên văn; ô 'MGW
 test("fg-wilson: mọi dung tích tròn một chữ số để trống (note), dòng gốc giữ; 5016-E61TRG3 không mang '61.1l'", () => {
   const { recs, notes } = recsOf("fg-wilson");
   assert.equal(recs.filter((x) => spec(x, "disp").length).length, 0);
-  // 79 ô trang web + 78 tờ PDF (#1604, cùng luật litreRounded: "61.1 (3730)")
-  assert.equal(notes.filter((x) => /tròn một chữ số/.test(x.reason)).length, 79 + 78);
+  // 79 ô trang web + 80 tờ PDF (78 của #1604 + P26-3S / P500-3_SA của sua-ncc-1512, cùng luật litreRounded: "61.1 (3730)")
+  assert.equal(notes.filter((x) => /tròn một chữ số/.test(x.reason)).length, 79 + 80);
   const e = recs.filter((x) => /5016A?C?-?E61TRG3/.test(x.model));
   assert.ok(e.length >= 3);
   // tờ PDF (#1604) ghi "160 × 190" + ô đơn vị "mm"; trang web "160 × 190 mm"
