@@ -5,7 +5,10 @@
 //     ghi cả hai kiểu) → giữ luật cũ. Chạy lại lũy đẳng (`noInfoRelease`).
 import test from "node:test";
 import assert from "node:assert/strict";
-import { speedReqOf, speedChecks, speedSources, SPEED_RULE, noInfoChecks, noInfoRelease, NOINFO_RULE, rankConfigs } from "./config-bot.mjs";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { speedReqOf, speedChecks, speedSources, SPEED_RULE, noInfoChecks, noInfoRelease, NOINFO_RULE, rankConfigs, sourceTextInfo } from "./config-bot.mjs";
 
 const cfg = (extra = {}) => ({ engine: { model: "6BTA5.9-G2", make: "Cummins" }, alternator: { model: "UCI274C" }, suppliers: [{ supplierId: "x", n: 101 }], checks: [], ...extra });
 const spReq = (requirement) => ({ item: "Tốc độ quay", code: "speed", part: "engine", level: "core", requirement, quote: requirement });
@@ -71,6 +74,10 @@ test("tốc độ: Hz + số cực nguồn ghi → n = 120 f / p; Hz trơ không
   speedChecks(c, [spReq("≤ 1500 v/p")], { row: r60, poles });
   assert.equal(c.checks[0].status, "not_met"); assert.equal(c.checks[0].speedTier, "poles");
   assert.equal(c.checks[0].conversions[0].formula, "rpm_from_poles");
+  // Nguồn số cực là của fact số cực (stamford [1001]), câu trích là dòng tổ máy (soát #1774: từng ghi NCC của dòng, nối hai chuỗi).
+  assert.deepEqual(c.checks[0].poleSrc, { supplierId: "stamford", n: 1001, line: "| Poles | 4 |" });
+  assert.equal(c.checks[0].sourceQuote, r60.line);
+  assert.match(c.checks[0].note, /dòng tổ máy x \[101\] 60 Hz \+ đầu phát 4 cực \(stamford \[1001\]: "\| Poles \| 4 \|"\)/);
   const c2 = cfg();
   assert.deepEqual(speedSources(c2, { row: r60 }).list, []);
   speedChecks(c2, [spReq("≤ 1500 v/p")], { row: r60 });
@@ -108,7 +115,7 @@ const govReq = { item: "Bộ điều tốc", code: "governor", part: "engine", l
 test("không thông tin: xi lanh / tỉ số nén / điều tốc không nguồn nào ghi → không đạt, cấu hình bị bỏ", () => {
   const c = cfg({ checks: [{ item: "Số xi lanh", status: "unclear", offered: "Nguồn chưa ghi", part: "engine" }, { item: "Tỷ số nén", status: "unclear", offered: "", part: "engine", byCode: true, rule: "ti-so-nen" }] });
   const r = { requirements: [cylReq, comprReq, govReq], configs: [c] };
-  noInfoChecks(c, r.requirements, { facts: [] });
+  noInfoChecks(c, r.requirements, { facts: [], noText: true });
   assert.deepEqual(c.checks.map((x) => [x.item, x.status, x.rule]), [["Số xi lanh", "not_met", NOINFO_RULE], ["Tỷ số nén", "not_met", NOINFO_RULE], ["Bộ điều tốc", "not_met", NOINFO_RULE]]);
   assert.match(c.checks[0].note, /không nguồn nào của động cơ 6BTA5\.9-G2.*ghi số xi lanh: không đạt/);
   rankConfigs(r);
@@ -120,9 +127,9 @@ test("không thông tin: có fact (kể cả số không đọc được) / bả
   assert.equal(keep({ facts: [{ key: "cyl", value: "6L", supplierId: "y", n: 2 }] }), "unclear");
   assert.equal(keep({ facts: [], row: { specs: [{ key: "cyl", value: "6" }] } }), "unclear");
   assert.equal(keep({ facts: [], std: { cylinders: [{ value: 6, ids: ["z"] }] } }), "unclear");
-  assert.equal(keep({ facts: [] }, { sourceQuote: "| Cylinders | 6 |" }), "unclear");
-  assert.equal(keep({ facts: [] }, { conflict: true }), "unclear");
-  assert.equal(keep({ facts: [] }, { status: "met" }), "met");
+  assert.equal(keep({ facts: [], noText: true }, { sourceQuote: "| Cylinders | 6 |" }), "unclear");
+  assert.equal(keep({ facts: [], noText: true }, { conflict: true }), "unclear");
+  assert.equal(keep({ facts: [], noText: true }, { status: "met" }), "met");
   // Điều tốc: NCC ghi cả hai kiểu (fact có) hay hệ nhiên liệu common rail của đúng mã → có thông tin.
   const g = cfg({ checks: [{ item: "Bộ điều tốc", status: "confirm", govBoth: ["y"], part: "engine" }] });
   noInfoChecks(g, [govReq], { facts: [{ key: "gov", value: "Mechanical / Electronic", supplierId: "y", n: 2 }] });
@@ -135,14 +142,53 @@ test("không thông tin: có fact (kể cả số không đọc được) / bả
 test("không thông tin: mức option giữ mức option (không làm bỏ cấu hình); chạy lại trả về check cũ rồi chấm lại", () => {
   const c = cfg({ checks: [{ item: "Số xi lanh", status: "unclear", offered: "Nguồn chưa ghi", note: "agent", part: "engine" }] });
   const r = { requirements: [{ ...cylReq, level: "option" }], configs: [c] };
-  noInfoChecks(c, r.requirements, { facts: [] });
+  noInfoChecks(c, r.requirements, { facts: [], noText: true });
   assert.equal(c.checks[0].level, "option"); assert.equal(c.checks[0].status, "not_met");
   rankConfigs(r);
   assert.equal(r.configs.length, 1);
   const back = noInfoRelease(c.checks);
   assert.deepEqual(back, [{ item: "Số xi lanh", status: "unclear", offered: "Nguồn chưa ghi", note: "agent", part: "engine" }]);
   const made = cfg();
-  noInfoChecks(made, [govReq], { facts: [] });
+  noInfoChecks(made, [govReq], { facts: [], noText: true });
   assert.equal(made.checks.length, 1);
   assert.deepEqual(noInfoRelease(made.checks), [], "check do luật tự thêm: gỡ hẳn");
+});
+
+// Soát #1774 (điều phối 15/12/2026 C1 (a) / C2): chữ nguồn chưa đọc thành số là CÓ thông tin. Dòng lấy nguyên văn từ tệp nguồn thật
+// (tecgen-fujian n396 tờ một tổ máy, googol n129 ô gộp, mecca-power n5001 catalog khoảng trắng) đặt trong thư mục tạm.
+const srcDir = () => {
+  const d = fs.mkdtempSync(path.join(os.tmpdir(), "nguon-chua-doc-"));
+  const put = (f, lines) => { fs.mkdirSync(path.dirname(path.join(d, f)), { recursive: true }); fs.writeFileSync(path.join(d, f), lines.join("\n")); };
+  put("tecgen-fujian/396.md", ["| Engine Specification", "| Brand | FAWDE", "| Engine Model | 4DX21-45D-YFD10W", "| No. of cylinders | 4", "| Compression Ratio | 18:1", "| Governor | Electric"]);
+  put("googol/129.md", ["| Speed Governing System | Electronic Governing", "| | Model OUTPUT | Q TA16V-EG2660D | Q TA20V-EG2950D | Q TA20V-EG3100D | Q TA20V-EG3200D | QTA20V-EG3330D"]);
+  put("mecca-power/5001.md", ["    MC550YC       550       440  500   400    YC6T660-D31            YCT16660-G31   CN      6/L       16.35         ECU   3270*1410*1620  3730"]);
+  put("genlitec/308.md", ["| Engine Model | 4TNV98-GGE", "| Compression Ratio | 18.9:1"]);
+  return d;
+};
+
+test("nguồn chưa đọc: tờ tổ máy NCC khác, ô gộp có mã cách chữ, catalog khoảng trắng → có thông tin; mã gần giống không tính", () => {
+  const d = srcDir();
+  try {
+    assert.deepEqual(sourceTextInfo("4DX21-45D-YFD10W", "compression", { sourcesDir: d }).map((h) => [h.file, h.line]), [["tecgen-fujian/396.md", 5]]);
+    assert.equal(sourceTextInfo("QTA20V-EG2950D", "governor", { sourcesDir: d })[0].file, "googol/129.md");
+    assert.equal(sourceTextInfo("YCT16660-G31", "governor", { sourcesDir: d })[0].file, "mecca-power/5001.md");
+    assert.equal(sourceTextInfo("YCT16660-G31", "cylinders", { sourcesDir: d })[0].file, "mecca-power/5001.md");
+    assert.deepEqual(sourceTextInfo("4TNV98", "compression", { sourcesDir: d }), [], "4TNV98-GGE là mã khác");
+    assert.deepEqual(sourceTextInfo("QTA20V-EG3330", "governor", { sourcesDir: d }), [], "QTA20V-EG3330D là mã khác");
+    // Check: giữ chưa rõ / cần xác nhận + tệp:dòng; chạy lại lũy đẳng; không tệp nào → không đạt như cũ.
+    const c = cfg({ engine: { model: "4DX21-45D-YFD10W", make: "FAWDE" }, checks: [{ item: "Tỷ số nén", status: "unclear", offered: "", part: "engine" }] });
+    noInfoChecks(c, [comprReq], { facts: [], sourcesDir: d });
+    assert.equal(c.checks[0].status, "unclear");
+    assert.match(c.checks[0].note, /chữ nguồn có: tecgen-fujian\/396\.md:5 "\| Compression Ratio \| 18:1"; cần xác nhận/);
+    const once = JSON.stringify(c.checks);
+    c.checks = noInfoRelease(c.checks); noInfoChecks(c, [comprReq], { facts: [], sourcesDir: d });
+    assert.equal(JSON.stringify(c.checks), once);
+    const k = cfg({ engine: { model: "HY4A140Z-D25" }, checks: [{ item: "Tỷ số nén", status: "confirm", rule: "ke-khai", part: "engine" }] });
+    noInfoChecks(k, [comprReq], { facts: [], sourcesDir: d });
+    assert.equal(k.checks[0].status, "not_met", "không tệp nào nhắc mã");
+    const g = cfg({ engine: { model: "QTA16V-EG2660D" } });
+    noInfoChecks(g, [govReq], { facts: [], sourcesDir: d });
+    assert.deepEqual(g.checks.map((x) => [x.status, x.rule]), [["unclear", "nguon-chua-doc"]]);
+    assert.deepEqual(noInfoRelease(g.checks), []);
+  } finally { fs.rmSync(d, { recursive: true, force: true }); }
 });

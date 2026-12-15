@@ -104,9 +104,10 @@ test("check(): an agent's confirm is unclear before the code decides; an order p
   const { result } = check(r, { hsmtText: hsmt, suppliers: sup, readWeb: () => null, origin: "all" });
   const st = Object.fromEntries(result.configs[0].checks.map((x) => [x.item, x.status]));
   assert.equal(st["Điện áp"], "confirm");
-  // Không nguồn nào ghi số xi lanh của 2506C-E15TAG1 (dòng không có ô, không tờ hãng): không đạt (luat-dong-co-1512, Khoa 15/12/2026).
-  assert.equal(st["Số xi lanh"], "not_met");
-  assert.equal(result.configs[0].checks.find((x) => x.item === "Số xi lanh").rule, "khong-thong-tin");
+  // Dữ liệu giả không có số xi lanh của 2506C-E15TAG1, nhưng chữ nguồn trong repo (suppliers/sources/) có: chưa rõ + tệp:dòng, không
+  // phải không đạt (luat-dong-co-1512, soát #1774).
+  assert.equal(st["Số xi lanh"], "unclear");
+  assert.ok(result.configs[0].checks.find((x) => x.item === "Số xi lanh").textSrc?.length);
   assert.equal(st["Cấp bảo vệ đầu phát (IP)"], "confirm");
   // Checking the checked result again gives the same.
   const again = check(JSON.parse(JSON.stringify(result)), { hsmtText: hsmt, suppliers: sup, readWeb: () => null, origin: "all" }).result;
