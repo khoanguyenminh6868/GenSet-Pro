@@ -780,7 +780,8 @@
    "| Fuel consumption at 75% prime power, 1500 rpm, g/kWh | 212",
    "| Fuel consumption at 75% prime power, 1500 rpm, l/hr | 73",
    "| Fuel consumption at 50% prime power, 1500 rpm, g/kWh | 222",
-   "| Fuel consumption at 50% prime power, 1500 rpm, l/hr | 51"
+   "| Fuel consumption at 50% prime power, 1500 rpm, l/hr | 51",
+   "Governing to ISO 8528-5 class G3 with isochronous capability"
   ]
  },
  {
@@ -820,7 +821,8 @@
    "| Fuel consumption at 75% prime power, 1800 rpm, g/kWh | 212",
    "| Fuel consumption at 75% prime power, 1800 rpm, l/hr | 99",
    "| Fuel consumption at 50% prime power, 1800 rpm, g/kWh | 201",
-   "| Fuel consumption at 50% prime power, 1800 rpm, l/hr | 65"
+   "| Fuel consumption at 50% prime power, 1800 rpm, l/hr | 65",
+   "Governing to ISO 8528-5 class G3 with isochronous capability"
   ]
  },
  {
@@ -3598,7 +3600,8 @@
    "| Fuel consumption at 75% prime power, 1500 rpm, g/kWh | 215",
    "| Fuel consumption at 75% prime power, 1500 rpm, l/hr | 81",
    "| Fuel consumption at 50% prime power, 1500 rpm, g/kWh | 220",
-   "| Fuel consumption at 50% prime power, 1500 rpm, l/hr | 55"
+   "| Fuel consumption at 50% prime power, 1500 rpm, l/hr | 55",
+   "Governing to ISO 8528-5 class G3 with isochronous capability"
   ]
  },
  {
@@ -3619,7 +3622,8 @@
    "| Total lubricating capacity | 62 litres",
    "| Cooling system | Water-cooled",
    "| Total coolant capacity | 58 litres",
-   "| Net engine standby power, kWm, 1800 rpm | 597 kWm / 1800 rpm"
+   "| Net engine standby power, kWm, 1800 rpm | 597 kWm / 1800 rpm",
+   "Governing to ISO 8528-5 class G3 with isochronous capability"
   ]
  },
  {
@@ -3926,7 +3930,8 @@
    "| Fuel consumption at 75% prime power, 1500 rpm, g/kWh | 211",
    "| Fuel consumption at 75% prime power, 1500 rpm, l/hr | 121",
    "| Fuel consumption at 50% prime power, 1500 rpm, g/kWh | 213",
-   "| Fuel consumption at 50% prime power, 1500 rpm, l/hr | 83"
+   "| Fuel consumption at 50% prime power, 1500 rpm, l/hr | 83",
+   "| l Digital governing to ISO 8528-5 | Class G2 with"
   ]
  },
  {
@@ -3954,7 +3959,8 @@
    "| Fuel consumption at 75% prime power, 1800 rpm, g/kWh | 212",
    "| Fuel consumption at 75% prime power, 1800 rpm, l/hr | 129",
    "| Fuel consumption at 50% prime power, 1800 rpm, g/kWh | 212",
-   "| Fuel consumption at 50% prime power, 1800 rpm, l/hr | 90"
+   "| Fuel consumption at 50% prime power, 1800 rpm, l/hr | 90",
+   "| l Digital governing to ISO 8528-5 | Class G2 with"
   ]
  },
  {
@@ -3982,7 +3988,8 @@
    "| Fuel consumption at 75% prime power, 1500 rpm, g/kWh | 210",
    "| Fuel consumption at 75% prime power, 1500 rpm, l/hr | 130",
    "| Fuel consumption at 50% prime power, 1500 rpm, g/kWh | 213",
-   "| Fuel consumption at 50% prime power, 1500 rpm, l/hr | 90"
+   "| Fuel consumption at 50% prime power, 1500 rpm, l/hr | 90",
+   "| l Digital governing to ISO 8528-5 | Class G2 with"
   ]
  },
  {
@@ -4010,7 +4017,8 @@
    "| Fuel consumption at 75% prime power, 1800 rpm, g/kWh | 214",
    "| Fuel consumption at 75% prime power, 1800 rpm, l/hr | 144",
    "| Fuel consumption at 50% prime power, 1800 rpm, g/kWh | 205",
-   "| Fuel consumption at 50% prime power, 1800 rpm, l/hr | 96"
+   "| Fuel consumption at 50% prime power, 1800 rpm, l/hr | 96",
+   "| l Digital governing to ISO 8528-5 | Class G2 with"
   ]
  },
  {
@@ -4038,7 +4046,8 @@
    "| Fuel consumption at 75% prime power, 1800 rpm, g/kWh | 207",
    "| Fuel consumption at 75% prime power, 1800 rpm, l/hr | 147",
    "| Fuel consumption at 50% prime power, 1800 rpm, g/kWh | 204",
-   "| Fuel consumption at 50% prime power, 1800 rpm, l/hr | 129"
+   "| Fuel consumption at 50% prime power, 1800 rpm, l/hr | 129",
+   "| l Digital governing to ISO 8528-5 | Class G2 with"
   ]
  },
  {
