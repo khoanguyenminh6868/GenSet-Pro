@@ -796,8 +796,11 @@
   const QUAL = [[/\b(epa|us)\b/i, "EPA Tier"], [/\beu\b|97-68|eu-?stage|\beuropean\b/i, "EU Stage"], [/国|\bchina\b|\bcn\b|\bgb\b|中国/i, "CN"], [/\beuro\b/i, "Euro"], [/\bimo\b/i, "IMO"]];
   function levelOf(s) {
     const t = s.trim().toUpperCase();
-    let m = t.match(/^(I{1,3}V?|IV|VI?)\s*([AB])?\b/); if (m && ROMAN[m[1]]) return `${ROMAN[m[1]]}${m[2] || ""}`;
-    m = t.match(/^([1-6])\s*([AB]|F\b|FINAL|I\b|INTERIM)?/); if (m) return `${m[1]}${m[2] ? (/^F/.test(m[2]) ? "F" : /^I/.test(m[2]) ? "i" : m[2]) : ""}`;
+    const suf = (x) => (x ? (/^F/.test(x) ? "F" : /^I/.test(x) ? "i" : x) : "");
+    // Số La Mã + "Final" / "Interim" ("TIER IV FINAL" của winco, "Tier IV Interim"; khi-thai-la-ma, điều phối 15/12/2026) → "4F" / "4i" như
+    // số Ả Rập (trước đây ra "4", mất "Final"). Hậu tố là CẢ TỪ hay "F" đứng riêng; "i" liền số La Mã ("IVi") không đọc (chữ i là số La Mã).
+    let m = t.match(/^(I{1,3}V?|IV|VI?)\s*([AB]|F\b|FINAL\b|INTERIM\b)?\b/); if (m && ROMAN[m[1]]) return `${ROMAN[m[1]]}${suf(m[2])}`;
+    m = t.match(/^([1-6])\s*([AB]|F\b|FINAL|I\b|INTERIM)?/); if (m) return `${m[1]}${suf(m[2])}`;
     m = s.trim().match(/^([一二三四五六])/); if (m) return String(CN_NUM[m[1]]);
     return null;
   }
@@ -813,7 +816,7 @@
       // "Tier 4i" / "T4i" (us-gal-tier4i, điều phối 15/12/2026): chữ "i" viết liền là Interim như nguồn ghi → mức "4i" (trước đây
       // token chỉ nhận "4" nên mất chữ "i"; levelOf vốn đọc "4I" thành "4i"). Chỉ "i" LIỀN số và hết từ: "Tier 3 i.e." / "4 in" không khớp.
       const toks = [];
-      for (const m of seg.matchAll(/(\bepa\b|\bus\b|\beu\b|\bcn\b|\bchina\b|tier|stage|\bt(?=\s*\d)|国|euro|imo)\s*(?:(stage|tier)\s*)?([ivx]+\s*[ab]?|[1-6](?:i\b|\s*(?:[ab]\b|f\b|final\b|interim\b))?|[一二三四五六])/gi)) {
+      for (const m of seg.matchAll(/(\bepa\b|\bus\b|\beu\b|\bcn\b|\bchina\b|tier|stage|\bt(?=\s*\d)|国|euro|imo)\s*(?:(stage|tier)\s*)?([ivx]+(?:\s*(?:final\b|interim\b|f\b)|\s*[ab])?|[1-6](?:i\b|\s*(?:[ab]\b|f\b|final\b|interim\b))?|[一二三四五六])/gi)) {
         // R312: the scale word after a qualifier ("EPA Stage III") is kept too, so the conflict check below sees it.
         const lv = levelOf(m[3]); if (lv) toks.push({ word: m[1].toLowerCase(), inner: (m[2] || "").toLowerCase(), lv, text: m[0].trim() });
       }
