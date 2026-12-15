@@ -108,11 +108,12 @@ test.describe("có bản chuẩn", () => {
     const row = (i) => pd.locator(":scope > div").nth(i), head = (i) => row(i).locator(":scope > span.muted"), conds = (i) => row(i).locator(".mkconds > div");
     await expect(head(0)).toHaveText("(1 nhà cung cấp)");
     await expect(row(0).locator("b")).toHaveText("11 kW");
-    await expect(conds(0)).toHaveText(["1500 rpm (1)"]);
+    // Bộ chỉ 1 NCC không ghi "(1)"; từ 2 NCC giữ số (Khoa 15/12/2026, cau-hoi/tach-dieu-kien-c1 C1).
+    await expect(conds(0)).toHaveText(["1500 rpm"]);
     await expect(row(1).locator("b")).toHaveText("13 kW");
-    await expect(conds(1)).toHaveText(["1800 rpm (1)"]);
+    await expect(conds(1)).toHaveText(["1800 rpm"]);
     await expect(row(2).locator("b")).toHaveText("15 kW");
-    await expect(conds(2)).toHaveText(["1500 rpm (1)"]);
+    await expect(conds(2)).toHaveText(["1500 rpm"]);
     // Ô khoảng hiện đúng chữ nguồn "70-75" (hai đầu), không "72,5", không chỉ "70" hay "75".
     await expect(row(3)).toHaveText("70-75 kW (1 nhà cung cấp)");
     await expect(conds(3)).toHaveCount(0);
@@ -120,7 +121,8 @@ test.describe("có bản chuẩn", () => {
     await expect(head(4)).toHaveText("(2 nhà cung cấp)");
     await expect(conds(4)).toHaveText(["liên tục (prime) · 1500 rpm (2)"]);
     await expect(head(5)).toHaveText("(2 nhà cung cấp)");
-    await expect(conds(5)).toHaveText(["không ghi điều kiện (1)", "1500 rpm (1)"]);
+    await expect(conds(5)).toHaveText(["không ghi điều kiện", "1500 rpm"]);
+    for (const t of await pd.locator(".mkconds > div").allTextContents()) expect(t).not.toMatch(/\(1\)$/);
     await expect(pd).not.toContainText("điều kiện nguồn ghi");
     await expect(pd).not.toContainText("1500 kW");
     await expect(pd).not.toContainText("1800 kW");

@@ -78,7 +78,8 @@ test("phần số NCC: mọi số có điều kiện (một hay nhiều bộ) m�
     expect(head).not.toContain("điều kiện");
     expect(head).toMatch(/^\([^()]*\)$/);
     if (lines.length > 1) multi++; else if (lines.length) single++;
-    for (const l of lines) { expect(l).toMatch(/\(\d+\)$/); expect(l).not.toContain(", "); }
+    // Bộ chỉ 1 NCC không ghi "(1)"; từ 2 NCC giữ "(n)" (Khoa 15/12/2026, cau-hoi/tach-dieu-kien-c1 C1).
+    for (const l of lines) { expect(l).not.toMatch(/\(1\)$/); expect(l).not.toContain(", "); }
   }
   // Dữ liệu thật của TAD840GE-B: phần NCC chỉ có số một bộ (số nhiều bộ ở phần hãng, ca trên).
   expect(multi + single).toBeGreaterThan(0);
@@ -109,6 +110,8 @@ test("chụp", async ({ page }) => {
     await open(page, "TAD840GE-B", "TAD840GEB");
     await page.evaluate((t) => document.documentElement.setAttribute("data-theme", t), theme);
     const pw = dd(page, "Công suất động cơ");
+    // SHOT_NCC=1: mở khối "Số liệu từ Nhà Cung Cấp" trước khi chụp (ảnh dòng điều kiện của NCC).
+    if (process.env.SHOT_NCC) await pw.locator("details.nccfold summary").click();
     await pw.scrollIntoViewIfNeeded();
     await page.waitForTimeout(200);
     await pw.screenshot({ path: `${process.env.SHOT_DIR}/${process.env.SHOT_TAG || "sau"}-TAD840GE-B-${theme}-${w}.png` });

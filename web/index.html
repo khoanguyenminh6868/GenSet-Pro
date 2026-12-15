@@ -4575,7 +4575,8 @@ const catStdSupText = (v) => (v.oneSource ? "một nguồn internet, chưa nhà 
 // Điều kiện nguồn ghi của một số công suất (tach-dieu-kien, Khoa 15/12/2026 C1 / C2): MỖI bộ (cả khi chỉ một bộ) một dòng "•" dưới
 // số, các phần nối " · " (GenbidToMay.condLines, chỉ chữ hiển thị); ngoặc sau số không còn chữ "điều kiện:". Thiếu to-may.js
 // (`catCondLines` null) thì giữ chữ một dòng trong ngoặc như trước. `catCondLinesHtml(null)` = "".
-const catStdCondItems = (v) => (v.conds && v.conds.some((c) => c.label) ? v.conds.map((c) => `${c.label || "không ghi điều kiện"} (${c.suppliers})`) : []);
+// Số NCC của bộ chỉ in khi từ 2 trở lên (Khoa 15/12/2026, cau-hoi/tach-dieu-kien-c1 C1: bộ 1 NCC không ghi "(1)").
+const catStdCondItems = (v) => (v.conds && v.conds.some((c) => c.label) ? v.conds.map((c) => `${c.label || "không ghi điều kiện"}${c.suppliers === 1 ? "" : ` (${c.suppliers})`}`) : []);
 const catCondLines = (xs) => window.GenbidToMay?.condLines?.(xs) || null;
 const catCondLinesHtml = (ls) => (ls ? h`<div class="mkconds muted small">${raw(ls.map((l) => h`<div>${l}</div>`).join(""))}</div>` : "");
 // Ngoặc sau số hãng ("số của hãng …"); chữ rỗng thì không in "()".

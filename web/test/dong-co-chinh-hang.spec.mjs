@@ -80,7 +80,7 @@ test("đủ số hãng: mọi dòng in đậm số của hãng kèm tên hãng; 
   await expect(pw.locator(".mkval")).not.toContainText("điều kiện:");
   const v113 = pw.locator("details.nccfold .ctlfoldb > div", { hasText: "113 kW" });
   await expect(v113.locator(":scope > span.muted")).toHaveText("(1 nhà cung cấp)");
-  await expect(v113.locator(".mkconds > div")).toHaveText(["dự phòng (standby) · 1500 rpm (1)"]);
+  await expect(v113.locator(".mkconds > div")).toHaveText(["dự phòng (standby) · 1500 rpm"]);
   // Nhóm đường cũ (đường kính × hành trình): giá trị catalog của NCC hãng in đậm.
   await expect(dd(page, "Đường kính").locator(".mkval")).toContainText("số của hãng FUJIAN TECGEN POWER CO., LTD.");
   await shot(page, "du-so-hang-may-tinh");
