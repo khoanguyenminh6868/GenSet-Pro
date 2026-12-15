@@ -62,6 +62,16 @@ test("Danh mục: bảng SL Mitsubishi không ra mã rác, ô HD 'DX05 (DP054CB)
   assert.deepEqual(models("hd-hyundai-infracore", 2012), ["DX22", "DP222CC"]);
 });
 
+test("Yuchai n1013 YCV2.5 (bảng ngang không hàng 'Generator'): chỉ makerAcrossFacts đọc; danh mục không đọc, 'valves per cylinder' không là số xi lanh (sua-1748)", () => {
+  const s = read("yuchai");
+  assert.deepEqual(C.fromSupplier(s).filter((o) => +o.n === 1013).map((o) => o.model), []);
+  const f = facts("yuchai", 1013);
+  assert.ok(f.includes("YCV2.5T55-G20|disp=2.5"), "fact bảng ngang vẫn có");
+  assert.ok(!f.some((x) => /\|cyl=2$/.test(x)), "không fact cyl = số van");
+  // Bảng ngang cũ (n1001, có hàng "Generator | PRP(kWe)") vẫn không ra bản ghi danh mục, như trước.
+  assert.deepEqual(C.fromSupplier(s).filter((o) => +o.n === 1001).map((o) => o.model), []);
+});
+
 test("Bộ điều khiển Cat GCCP: chỉ đời có số, tên hãng Cat", () => {
   assert.deepEqual(C.controllersIn("GCCP 1.3 – Control Panel").map((c) => `${c.brand}:${c.model}`), ["Cat:GCCP 1.3"]);
   assert.deepEqual(C.controllersIn("Control panels GCCP1.4 control panel").map((c) => c.model), ["GCCP 1.4"]);

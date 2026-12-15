@@ -12,13 +12,20 @@
   const post = (m) => window.ReactNativeWebView && window.ReactNativeWebView.postMessage(JSON.stringify(m));
   const realFetch = window.fetch.bind(window);
 
+  // Máy chủ có lúc trả 200 mà thiếu publicKey, có lúc trả cả trang HTML (chặn tạm khi bị gọi dồn: job firefox 15/12/2026,
+  // cùng tệp lượt khác lấy được): thử lại 5 lần, chờ 2, 4, 8, 16 giây.
   async function linkOf(fileId) {
-    const r = await realFetch("/o/egp-portal-home/services/public/file/get-url", {
-      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ fileId, responseUrl: true }),
-    });
-    const j = await r.json().catch(() => null);
-    if (!j || !j.publicKey) throw new Error(`muasamcong không cho link tải công khai của tệp này (HTTP ${r.status})`);
-    return j.publicKey;
+    let status = 0, said = "";
+    for (let i = 0; i < 5; i++) {
+      if (i) await new Promise((ok) => setTimeout(ok, 1000 * 2 ** i));
+      const r = await realFetch("/o/egp-portal-home/services/public/file/get-url", {
+        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ fileId, responseUrl: true }),
+      });
+      const t = await r.text().catch(() => ""); let j = null; try { j = JSON.parse(t); } catch (e) { /* không phải JSON */ }
+      if (j && j.publicKey) return j.publicKey;
+      status = r.status; said = /^\s*</.test(t) ? "máy chủ trả trang web thay cho link, có thể đang chặn tạm" : t.replace(/\s+/g, " ").slice(0, 120);
+    }
+    throw new Error(`muasamcong không cho link tải công khai của tệp này (HTTP ${status}${said ? ": " + said : ""}). Đợi vài phút rồi bấm Tải lại.`);
   }
   // Lấy link rồi giao cho app tải. Trả true khi đã giao.
   async function get(fileId, name) {
@@ -51,7 +58,7 @@
   function takeLink(a) {
     const href = a.href || "";
     if (href === EMPTY) return true;
-    if (window.__vnegpSafari) return false; // page/safari.js: Safari tự tải blob:
+    if (window.__vnegpSafari) return window.__vnegpSaveLink ? window.__vnegpSaveLink(a, blobs.get(href)) : false; // page/safari.js: Safari tự tải blob:, Android lưu lại
     if (!a.hasAttribute("download") || !blobs.has(href)) return false;
     const b = blobs.get(href), name = a.getAttribute("download") || "tai-lieu";
     if (b.size > 40 * 1024 * 1024) { post({ type: "error", name, message: "Tệp trang tạo ra quá lớn (trên 40 MB)" }); return true; }
@@ -73,10 +80,17 @@
   const X = XMLHttpRequest.prototype, open = X.open, send = X.send;
   X.open = function (method, url, ...rest) {
     const abs = new URL(String(url), location.href).href;
-    this.__vnegp = AGENT.test(abs) ? abs : null;
+    this.__vnegp = AGENT.test(abs) ? abs : null; this.__vnegpUrl = abs;
     return open.call(this, method, this.__vnegp ? location.origin + "/favicon.ico" : url, ...rest);
   };
+  // Ghi phản hồi danh sách tệp của tab Hồ sơ mời thầu (lcnt_tbmt_hsmt, kèm mã reCAPTCHA): máy chủ có lúc trả về không có tệp
+  // (app trên máy ảo 15/12/2026, 3/4 tệp IB2600617747); files-extract.js đọc window.__vnegpHsmt để báo "có thể thiếu".
+  const HSMT = /\/services\/lcnt_tbmt_hsmt\b/;
   X.send = function (body) {
+    if (!this.__vnegp && HSMT.test(this.__vnegpUrl || "")) this.addEventListener("loadend", () => {
+      let t = ""; try { t = !this.responseType || this.responseType === "text" ? this.responseText : JSON.stringify(this.response); } catch (e) { /* bỏ qua */ }
+      window.__vnegpHsmt = { status: this.status, files: /"file(Id|Name)"/i.test(t || ""), said: String(t || "").replace(/\s+/g, " ").slice(0, 160) };
+    });
     if (!this.__vnegp) return send.call(this, body);
     const xhr = this, set = (k, v) => Object.defineProperty(xhr, k, { configurable: true, get: () => v });
     agent(this.__vnegp).then((ok) => {
