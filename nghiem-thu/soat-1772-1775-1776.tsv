@@ -1,0 +1,974 @@
+pr	phan	id_hoac_dong	truoc	sau	ket_luan	ghi_chu
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2200014769_0	-	3:380	đúng	 | căn cứ sau: Điện áp: 220-380V
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2200015701_3	3:750	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2200015701_6	3:750	-	đúng	
+1772	voltNeedOf C (đổi mức)	chunk:IB2200040782_0	3:380/415	3:380	đúng	 | căn cứ sau: - Điện áp: 3 pha 220/380V
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2200070865_0	-	3:400	đúng	 | căn cứ sau: - Điện áp/ Tần số: 400V/ 50Hz
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2200073825_0	3:1000	-	đúng	
+1772	voltNeedOf C (đổi mức)	chunk:IB2200091298_0	3:380/400	3:400	đúng	 | căn cứ sau: - Điện áp, tần số: 230/400V, 3 pha - 4 dây, 50 Hz
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2300000816_0	-	3:400	đúng	 | căn cứ sau: 4 Điện áp 230V/400V
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2300030459_0	-	3:6600	đúng	 | căn cứ sau: suất 2.500kVA, điện áp 6.600V;
+1772	voltNeedOf C (đổi mức)	chunk:IB2300042675_0	3:380/400	3:380	đúng	 | căn cứ sau: Điện áp 380/220 V
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2300042764_1	-	3:6600	đúng	 | căn cứ sau: suất 2.500kVA, điện áp 6.600V;
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2300064290_0	-	3:380/400	đúng	 | căn cứ sau: + Điện áp: 220/380VAC (hoặc 230/400VAC)
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2300069124_0	3:3000	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2300078874_0	-	3:380/400	đúng	 | căn cứ sau: - Điện áp danh định: 220V/380V ± 1%, Bồn dầu theo máy: ≥ 400 Lít (Dung tích
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2300080302_0	3:690	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2300089150_0	-	3:380/400	đúng	 | căn cứ sau: 4 Điện áp ngõ ra 220/380V-230/400V
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2300089882_0	-	3:400	đúng	 | căn cứ sau: 8 Điện áp định mức 400/230Vac 3 pha
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2300116904_0	1:220/230	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2300136367_0	-	3:380/400	đúng	 | căn cứ sau: - Điện áp: 400V/3pha
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2300146729_0	3:400	-	đúng	
+1772	voltNeedOf C (đổi mức)	chunk:IB2300205363_0	3:380/415	3:415	trung tính	gói điều hòa VRF, không phải tổ máy; 380 V của dòng 'Điện áp: 3 pha, 380V' bị bỏ, 415 là cách đọc '380-415V' sẵn có | căn cứ sau: - Điện áp: 3 pha 4 dây/380-415V/50Hz
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2300218430_0	3:400	-	đúng	
+1772	voltNeedOf C (đổi mức)	chunk:IB2300220257_0	3:380/400/415	3:380/400	đúng	 | căn cứ sau: - Điện áp: 400V/3pha
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2300236144_0	-	3:380	đúng	 | căn cứ sau: Máy lắp vỏ chống ồn đồng bộ, 3 pha, điện áp 220/380V, tần số 50Hz, động cơ diesel.
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2300243166_0	-	3:400	đúng	 | căn cứ sau: Điện áp 230/400V, 3 pha - 4 dây, tần số 50 Hz.
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2300254479_0	3:380/400	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2300269124_0	-	3:400	đúng	 | căn cứ sau: + Điện áp hoạt động định mức: 230/400VAC
+1772	voltNeedOf C (đổi mức)	chunk:IB2300269619_0	3:380/400/415	3:400/415	trung tính	như IB2300205363_0 (VRF); 380 bỏ | căn cứ sau: - Điện áp: 3 pha 4 dây/380-415V/50Hz
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2300299959_0	3:690	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2300305099_0	-	3:380/400	đúng	 | căn cứ sau: 8 Điện áp định mức 400/230Vac 3 pha
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2300305484_0	-	3:380	đúng	 | căn cứ sau: - Điện áp 220/380V
+1772	voltNeedOf C (đổi mức)	chunk:IB2300319233_0	3:380/415	3:415	trung tính	như IB2300205363_0 (VRF) | căn cứ sau: - Điện áp: 3 pha 4 day/380-415V/50Hz
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2300322971_0	3:400	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2300331197_0	3:1000	-	đúng	
+1772	voltNeedOf C (đổi mức)	chunk:IB2300340274_0	3:380/400/415	3:380/400	đúng	 | căn cứ sau: - Điện áp: 400V/3pha
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2300340905_0	-	3:380/400	đúng	 | căn cứ sau: 4 Điện áp Tối thiểu 220 /380 VAC
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2300343208_0	-	3:380	đúng	 | căn cứ sau: Điện áp, số pha, tần 380/220 VAC ± 5%, 3 pha, 4 dây,
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2300347693_0	-	3:380	đúng	 | căn cứ sau: tối thiểu 250kVA, điện áp 220/380V, tần số 50Hz, sử
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2300368256_0	-	3:380	đúng	 | căn cứ sau: - Điện áp/tần so: 3 pha 220/380V/50Hz
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2300369012_0	3:690	-	đúng	
+1772	voltNeedOf C (đổi mức)	chunk:IB2400026437_0	3:380/400/415	3:400/415	trung tính	như IB2300205363_0 (VRF); 380 bỏ | căn cứ sau: Điện áp: 3P/380-415V/50Hz
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2400030643_0	-	3:380/400	đúng	 | căn cứ sau: 5 Điện áp danh định 220/380V hoặc 230/400V, 3 pha - 4 dây
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2400032948_0	3:400	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2400065926_0	-	3:400	đúng	 | căn cứ sau: 2. Điện áp 400/230 V
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2400067156_0	3:450	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2400077583_0	3:1000	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2400079896_0	3:380/400	-	sai (mất đúng giá trị)	Dòng "Điện áp : 380/220V hoặc 400/230V" nằm ở cột phải bảng hai cột, cùng khối với "Số pha 3 pha 4 dây / Hệ số công suất 0.8 / Tần số 50 Hz" của TỔ MÁY; chữ "Tủ đóng cắt đầu cực theo máy (MCCB)" ở cột trái bị PR coi là đề mục thiết bị khác. Mất điện áp tổ máy đúng (an toàn: không chấm, không bịa)
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2400100405_0	-	3:6300	đúng	 | căn cứ sau: - Điện áp ra: 6,3 kV
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2400101857_1	3:12700	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2400103308_0	3:690	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2400111794_0	3:690	-	đúng	
+1772	voltNeedOf C (đổi mức)	chunk:IB2400125924_0	1:220/230	1:230	đúng	 | căn cứ sau: 4 Điện áp ra 220-230 VAC Đạt
+1772	voltNeedOf C (đổi mức)	chunk:IB2400127023_0	1:220/230	1:230	đúng	 | căn cứ sau: 4 Điện áp ra 220-230 VAC Đạt
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2400131610_0	-	3:400	đúng	 | căn cứ sau: chân đế; Điện áp định mức 400Vac; Dòng định mức 400A, Tần số 50Hz.
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2400139788_0	-	3:380/400	đúng	 | căn cứ sau: + Điện áp: 220/380V hoặc 230/400V, 3 pha.
+1772	voltNeedOf C (đổi mức)	chunk:IB2400162597_0	3:380/400	3:400	đúng	 | căn cứ sau: 10 | Điện áp định mức 400V/230V G2)
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2400168837_0	-	3:10500	đúng (máy phát nhà máy điện)	'Điện áp đầu cực: U = 10,5 kV' của máy phát TBФ-120 (C1 tác giả) | căn cứ sau: + Điện áp đầu cực: U = 10,5 kV
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2400270154_0	-	3:380/400	đúng	 | căn cứ sau: - Máy phát điện 3 pha, điện áp 220/380V, tần
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2400303471_0	-	3:400	đúng	 | căn cứ sau: 4.1 Tổ máy phát điện - Điện áp: 230/400 V
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2400333932_0	-	3:6300	đúng	 | căn cứ sau: - Điện áp ra: 6,3 kV
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2400389666_0	-	3:400	đúng	 | căn cứ sau: 3 Điện áp 230/400V
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2400389856_0	-	3:400	đúng	 | căn cứ sau: Điện áp 230/400VAC, 3 pha - 4 dây; tần số 50Hz.
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2400479497_0	-	3:380	đúng	 | căn cứ sau: - Điện áp: 220/380 V/3P/4W
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2400481610_0	3:690	-	đúng	
+1772	voltNeedOf C (đổi mức)	chunk:IB2400528342_0	3:380/400	3:400	đúng	 | căn cứ sau: - Điện áp, tần số 230/400V, 50 Hz
+1772	voltNeedOf C (đổi mức)	chunk:IB2400545050_0	3:380/400	3:400	đúng	 | căn cứ sau: - Điện áp tiêu chuẩn: 230/400V – 3 pha – 50Hz - Hệ số
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2400554981_0	3:690	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2400562787_0	-	3:400	đúng	 | căn cứ sau: Điện áp 230/400V
+1772	voltNeedOf C (đổi mức)	chunk:IB2400573714_0	3:380/400	3:400	đúng	 | căn cứ sau: - Điện áp 230/400V, 3 pha - 4 dây, tần số 50 Hz.
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2400595350_0	-	3:400	đúng	 | căn cứ sau: - Kiểu : 2 cấp điện áp 3 pha 400 VAC hoặc 3 pha 200VAC
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2500020231_0	-	3:400	đúng	 | căn cứ sau: 6 Điện áp 400V, 3 pha – 4 dây
+1772	voltNeedOf C (đổi mức)	chunk:IB2500021409_0	3:380/400	3:400	đúng	 | căn cứ sau: - Điện áp, tần số 230/400V, 50 Hz
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2500055933_0	3:480	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2500056085_0	-	3:400	đúng	 | căn cứ sau: điện áp 230/400V
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2500058119_0	3:380/400/415	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2500076938_0	3:690	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2500102600_0	-	3:6300	đúng	 | căn cứ sau: - Điện áp ra: 6,3 kV
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2500155662_1	3:1000	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2500198459_0	3:690	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2500198948_0	-	3:400/415	đúng	 | căn cứ sau: - Điện áp và tần số đầu ra: 400/415 V, 50 Hz
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2500219677_0	-	3:380	đúng	 | căn cứ sau: 10 | Điện áp định mức 380V/220V
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2500287209_0	3:380	-	đúng	
+1772	voltNeedOf C (đổi mức)	chunk:IB2500291421_0	3:380/400	3:400	đúng	 | căn cứ sau: - Điện áp; tần số: 230/400V; 50Hz
+1772	voltNeedOf C (đổi mức)	chunk:IB2500314001_0	1:220/230	1:230	đúng	 | căn cứ sau: 13 Điện áp định mức 220-230V, ±1,5%, xoay chiều Đạt
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2500327119_0	-	3:400/415	đúng	 | căn cứ sau: - Điện áp và tần số đầu ra: 400/415 V, 50 Hz
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2500337345_0	-	3:380	đúng	 | căn cứ sau: 10 | Điện áp định mức 380V/220V
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2500360458_0	3:380	-	đúng	
+1772	voltNeedOf C (đổi mức)	chunk:IB2500376934_0	1:220/230	1:230	đúng	 | căn cứ sau: 4 Điện áp ra 220-230 VAC Đạt
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2500395874_0	3:400	-	đúng	
+1772	voltNeedOf C (đổi mức)	chunk:IB2500415487_0	1:220/230	1:230	đúng	 | căn cứ sau: 4 Điện áp ra 220-230 VAC Đạt
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2500416364_0	3:400	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2500460613_0	3:690	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2500462306_0	3:400	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2500474495_0	-	3:400	đúng	 | căn cứ sau: - Điện áp: 400/230V, 3 pha, 4 dây
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2500524888_0	3:415	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2500536474_0	1:220	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2500570880_0	3:1500	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2500571943_0	3:690	-	đúng	
+1772	voltNeedOf C (đổi mức)	chunk:IB2600021464_0	3:400/415	3:400	đúng	 | căn cứ sau: Điện áp | 400VAC, 50Hz, 1500rpm, 3-Phase + N, 4-Wire | Đạt: Đáp ứng
+1772	voltNeedOf C (đổi mức)	chunk:IB2600021464_2	3:400/415	3:400	đúng	 | căn cứ sau: Điện áp | 400VAC, 50Hz, 1500rpm, 3-Phase + N, 4-Wire | Đạt: Đáp ứng
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2600072892_0	3:380/415	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2600107587_0	3:18000	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2600120148_0	3:500	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2600164177_0	-	3:380/400/415	đúng	 | căn cứ sau: - Điện áp và tần số đầu ra: 380/400/415 V, 50 Hz
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2600192365_0	3:380/400	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2600252022_0	-	3:400	đúng	 | căn cứ sau: Điện áp; tần số: 230/400V; 50Hz
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2600278676_0	3:400	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2600307179_0	3:690	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2600320499_0	1:220	-	đúng	
+1772	voltNeedOf C (đổi mức)	chunk:IB2600337362_0	3:400/415	3:400	đúng	 | căn cứ sau: Điện áp, số pha, tần số, tốc độ | Điện áp 400V/230V, 3 pha, 4 dây, tần số 50Hz, tốc độ 1500 vòng/ phút | Đạt: Đáp ứng
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2600392438_0	3:400	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2600464766_7	-	3:400	đúng	 | căn cứ sau: 2 Điện áp danh định 3 pha - 4 dây, 230/400 V AC
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2600507094_0	1:220	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2600575567_2	3:8000	-	đúng	
+1772	voltNeedOf C (đổi mức)	chunk:IB2600588204_3	1:220/230	1:230	đúng	 | căn cứ sau: 14 Điện áp định mức 220-230V, ±1,5%, xoay chiều Đạt Không đạt
+1772	voltNeedOf A (không chấm→có mức)	chunk:IB2600591659_0	-	3:15750	đúng (máy phát nhà máy điện)	'điện áp/dòng điện định mức: 15,75 kV' máy phát 220 MW (C1 tác giả) | căn cứ sau: - Máy phát của nhà sản xuất Shanghai Electric Power Generation Equipment Co., Ltd (Trung Quốc), công suất định mức: 220MW, điện áp/dòng điện định mức:
+1772	voltNeedOf B (có mức→không chấm)	chunk:IB2600604403_tmxo4kw1a_0	3:6600	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2200014769	-	3:380	đúng	 | căn cứ sau: Điện áp: 220-380V
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2200015701	3:750	-	đúng	
+1772	voltNeedOf C (đổi mức)	pack:IB2200040782	3:380/415	3:380	đúng	 | căn cứ sau: - Điện áp: 3 pha 220/380V
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2200070865	-	3:400	đúng	 | căn cứ sau: - Điện áp/ Tần số: 400V/ 50Hz
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2200073825	3:1000	-	đúng	
+1772	voltNeedOf C (đổi mức)	pack:IB2200091298	3:380/400	3:400	đúng	 | căn cứ sau: - Điện áp, tần số: 230/400V, 3 pha - 4 dây, 50 Hz
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2300000816	-	3:400	đúng	 | căn cứ sau: 4 Điện áp 230V/400V
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2300030459	-	3:6600	đúng	 | căn cứ sau: suất 2.500kVA, điện áp 6.600V;
+1772	voltNeedOf C (đổi mức)	pack:IB2300042675	3:380/400	3:380	đúng	 | căn cứ sau: Điện áp 380/220 V
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2300064290	-	3:380/400	đúng	 | căn cứ sau: + Điện áp: 220/380VAC (hoặc 230/400VAC)
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2300069124	3:3000	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2300078874	-	3:380/400	đúng	 | căn cứ sau: - Điện áp danh định: 220V/380V ± 1%, Bồn dầu theo máy: ≥ 400 Lít (Dung tích
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2300080302	3:690	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2300089150	-	3:380/400	đúng	 | căn cứ sau: 4 Điện áp ngõ ra 220/380V-230/400V
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2300089882	-	3:400	đúng	 | căn cứ sau: 8 Điện áp định mức 400/230Vac 3 pha
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2300116904	1:220/230	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2300136367	-	3:380/400	đúng	 | căn cứ sau: - Điện áp: 400V/3pha
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2300146729	3:400	-	đúng	
+1772	voltNeedOf C (đổi mức)	pack:IB2300205363	3:380/415	3:415	trung tính	gói điều hòa VRF, không phải tổ máy; 380 V của dòng 'Điện áp: 3 pha, 380V' bị bỏ, 415 là cách đọc '380-415V' sẵn có | căn cứ sau: - Điện áp: 3 pha 4 dây/380-415V/50Hz
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2300218430	3:400	-	đúng	
+1772	voltNeedOf C (đổi mức)	pack:IB2300220257	3:380/400/415	3:380/400	đúng	 | căn cứ sau: - Điện áp: 400V/3pha
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2300236144	-	3:380	đúng	 | căn cứ sau: Máy lắp vỏ chống ồn đồng bộ, 3 pha, điện áp 220/380V, tần số 50Hz, động cơ diesel.
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2300238745	-	3:380	đúng	 | căn cứ sau: 9 Điện áp định mức 380V/220V
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2300243166	-	3:400	đúng	 | căn cứ sau: Điện áp 230/400V, 3 pha - 4 dây, tần số 50 Hz.
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2300254479	3:380/400	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2300269124	-	3:400	đúng	 | căn cứ sau: + Điện áp hoạt động định mức: 230/400VAC
+1772	voltNeedOf C (đổi mức)	pack:IB2300269619	3:380/400/415	3:400/415	trung tính	như IB2300205363_0 (VRF); 380 bỏ | căn cứ sau: - Điện áp: 3 pha 4 dây/380-415V/50Hz
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2300299959	3:690	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2300305099	-	3:380/400	đúng	 | căn cứ sau: 8 Điện áp định mức 400/230Vac 3 pha
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2300305484	-	3:380	đúng	 | căn cứ sau: - Điện áp 220/380V
+1772	voltNeedOf C (đổi mức)	pack:IB2300319233	3:380/415	3:415	trung tính	như IB2300205363_0 (VRF) | căn cứ sau: - Điện áp: 3 pha 4 day/380-415V/50Hz
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2300322971	3:400	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2300331197	3:1000	-	đúng	
+1772	voltNeedOf C (đổi mức)	pack:IB2300340274	3:380/400/415	3:380/400	đúng	 | căn cứ sau: - Điện áp: 400V/3pha
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2300340905	-	3:380/400	đúng	 | căn cứ sau: 4 Điện áp Tối thiểu 220 /380 VAC
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2300343208	-	3:380	đúng	 | căn cứ sau: Điện áp, số pha, tần 380/220 VAC ± 5%, 3 pha, 4 dây,
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2300347693	-	3:380	đúng	 | căn cứ sau: tối thiểu 250kVA, điện áp 220/380V, tần số 50Hz, sử
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2300368256	-	3:380	đúng	 | căn cứ sau: - Điện áp/tần so: 3 pha 220/380V/50Hz
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2300369012	3:690	-	đúng	
+1772	voltNeedOf C (đổi mức)	pack:IB2400026437	3:380/400/415	3:400/415	trung tính	như IB2300205363_0 (VRF); 380 bỏ | căn cứ sau: Điện áp: 3P/380-415V/50Hz
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2400030643	-	3:380/400	đúng	 | căn cứ sau: 5 Điện áp danh định 220/380V hoặc 230/400V, 3 pha - 4 dây
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2400031211	-	3:380/400/415	đúng một phần	có 400 đúng (tổ máy 500 kVA 230V/400V); 380 / 415 thêm từ dòng 'Điện áp đầu vào/ra 380/400/415V' của UPS (khối không rõ vẫn tính, như luật PR) — cùng nhóm 400 ±10 % | căn cứ sau: - Điện áp: 3 pha, 230V/400V
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2400032948	3:400	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2400065926	-	3:400	đúng	 | căn cứ sau: 2. Điện áp 400/230 V
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2400067156	3:450	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2400077583	3:1000	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2400079896	3:380/400	-	sai (mất đúng giá trị)	Dòng "Điện áp : 380/220V hoặc 400/230V" nằm ở cột phải bảng hai cột, cùng khối với "Số pha 3 pha 4 dây / Hệ số công suất 0.8 / Tần số 50 Hz" của TỔ MÁY; chữ "Tủ đóng cắt đầu cực theo máy (MCCB)" ở cột trái bị PR coi là đề mục thiết bị khác. Mất điện áp tổ máy đúng (an toàn: không chấm, không bịa)
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2400100405	-	3:6300	đúng	 | căn cứ sau: - Điện áp ra: 6,3 kV
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2400103308	3:690	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2400111794	3:690	-	đúng	
+1772	voltNeedOf C (đổi mức)	pack:IB2400125924	1:220/230	1:230	đúng	 | căn cứ sau: 4 Điện áp ra 220-230 VAC Đạt
+1772	voltNeedOf C (đổi mức)	pack:IB2400127023	1:220/230	1:230	đúng	 | căn cứ sau: 4 Điện áp ra 220-230 VAC Đạt
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2400131610	-	3:400	đúng	 | căn cứ sau: chân đế; Điện áp định mức 400Vac; Dòng định mức 400A, Tần số 50Hz.
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2400139788	-	3:380/400	đúng	 | căn cứ sau: + Điện áp: 220/380V hoặc 230/400V, 3 pha.
+1772	voltNeedOf C (đổi mức)	pack:IB2400162597	3:380/400	3:400	đúng	 | căn cứ sau: 10 | Điện áp định mức 400V/230V G2)
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2400168837	-	3:10500	đúng (máy phát nhà máy điện)	'Điện áp đầu cực: U = 10,5 kV' của máy phát TBФ-120 (C1 tác giả) | căn cứ sau: + Điện áp đầu cực: U = 10,5 kV
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2400270154	-	3:380/400	đúng	 | căn cứ sau: - Máy phát điện 3 pha, điện áp 220/380V, tần
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2400303471	-	3:400	đúng	 | căn cứ sau: 4.1 Tổ máy phát điện - Điện áp: 230/400 V
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2400333932	-	3:6300	đúng	 | căn cứ sau: - Điện áp ra: 6,3 kV
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2400389666	-	3:400	đúng	 | căn cứ sau: 3 Điện áp 230/400V
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2400389856	-	3:400	đúng	 | căn cứ sau: Điện áp 230/400VAC, 3 pha - 4 dây; tần số 50Hz.
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2400479497	-	3:380	đúng	 | căn cứ sau: - Điện áp: 220/380 V/3P/4W
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2400481610	3:690	-	đúng	
+1772	voltNeedOf C (đổi mức)	pack:IB2400528342	3:380/400	3:400	đúng	 | căn cứ sau: - Điện áp, tần số 230/400V, 50 Hz
+1772	voltNeedOf C (đổi mức)	pack:IB2400545050	3:380/400	3:400	đúng	 | căn cứ sau: - Điện áp tiêu chuẩn: 230/400V – 3 pha – 50Hz - Hệ số
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2400554981	3:690	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2400562787	-	3:400	đúng	 | căn cứ sau: Điện áp 230/400V
+1772	voltNeedOf C (đổi mức)	pack:IB2400573714	3:380/400	3:400	đúng	 | căn cứ sau: - Điện áp 230/400V, 3 pha - 4 dây, tần số 50 Hz.
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2400595350	-	3:400	đúng	 | căn cứ sau: - Kiểu : 2 cấp điện áp 3 pha 400 VAC hoặc 3 pha 200VAC
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2500020231	-	3:400	đúng	 | căn cứ sau: 6 Điện áp 400V, 3 pha – 4 dây
+1772	voltNeedOf C (đổi mức)	pack:IB2500021409	3:380/400	3:400	đúng	 | căn cứ sau: - Điện áp, tần số 230/400V, 50 Hz
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2500055933	3:480	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2500056085	-	3:400	đúng	 | căn cứ sau: điện áp 230/400V
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2500058119	3:380/400/415	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2500076938	3:690	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2500102600	-	3:6300	đúng	 | căn cứ sau: - Điện áp ra: 6,3 kV
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2500155662	3:1000	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2500198459	3:690	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2500198948	-	3:400/415	đúng	 | căn cứ sau: - Điện áp và tần số đầu ra: 400/415 V, 50 Hz
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2500219677	-	3:380	đúng	 | căn cứ sau: 10 | Điện áp định mức 380V/220V
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2500287209	3:380	-	đúng	
+1772	voltNeedOf C (đổi mức)	pack:IB2500291421	3:380/400	3:400	đúng	 | căn cứ sau: - Điện áp; tần số: 230/400V; 50Hz
+1772	voltNeedOf C (đổi mức)	pack:IB2500314001	1:220/230	1:230	đúng	 | căn cứ sau: 13 Điện áp định mức 220-230V, ±1,5%, xoay chiều Đạt
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2500327119	-	3:400/415	đúng	 | căn cứ sau: - Điện áp và tần số đầu ra: 400/415 V, 50 Hz
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2500337345	-	3:380	đúng	 | căn cứ sau: 10 | Điện áp định mức 380V/220V
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2500360458	3:380	-	đúng	
+1772	voltNeedOf C (đổi mức)	pack:IB2500376934	1:220/230	1:230	đúng	 | căn cứ sau: 4 Điện áp ra 220-230 VAC Đạt
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2500395874	3:400	-	đúng	
+1772	voltNeedOf C (đổi mức)	pack:IB2500415487	1:220/230	1:230	đúng	 | căn cứ sau: 4 Điện áp ra 220-230 VAC Đạt
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2500416364	3:400	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2500460613	3:690	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2500462306	3:400	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2500474495	-	3:400	đúng	 | căn cứ sau: - Điện áp: 400/230V, 3 pha, 4 dây
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2500524888	3:415	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2500536474	1:220	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2500570880	3:1500	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2500571943	3:690	-	đúng	
+1772	voltNeedOf C (đổi mức)	pack:IB2600021464	3:400/415	3:400	đúng	 | căn cứ sau: Điện áp | 400VAC, 50Hz, 1500rpm, 3-Phase + N, 4-Wire | Đạt: Đáp ứng
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2600072892	3:380/415	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2600107587	3:18000	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2600120148	3:500	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2600164177	-	3:380/400/415	đúng	 | căn cứ sau: - Điện áp và tần số đầu ra: 380/400/415 V, 50 Hz
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2600192365	3:380/400	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2600252022	-	3:400	đúng	 | căn cứ sau: Điện áp; tần số: 230/400V; 50Hz
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2600278676	3:400	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2600307179	3:690	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2600320499	1:220	-	đúng	
+1772	voltNeedOf C (đổi mức)	pack:IB2600337362	3:400/415	3:400	đúng	 | căn cứ sau: Điện áp, số pha, tần số, tốc độ | Điện áp 400V/230V, 3 pha, 4 dây, tần số 50Hz, tốc độ 1500 vòng/ phút | Đạt: Đáp ứng
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2600392438	3:400	-	đúng	
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2600464766	-	3:400	đúng	 | căn cứ sau: 2 Điện áp danh định 3 pha - 4 dây, 230/400 V AC
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2600507094	1:220	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2600575567	3:8000	-	đúng	
+1772	voltNeedOf C (đổi mức)	pack:IB2600588204	1:220/230	1:230	đúng	 | căn cứ sau: 14 Điện áp định mức 220-230V, ±1,5%, xoay chiều Đạt Không đạt
+1772	voltNeedOf A (không chấm→có mức)	pack:IB2600591659	-	3:15750	đúng (máy phát nhà máy điện)	'điện áp/dòng điện định mức: 15,75 kV' máy phát 220 MW (C1 tác giả) | căn cứ sau: - Máy phát của nhà sản xuất Shanghai Electric Power Generation Equipment Co., Ltd (Trung Quốc), công suất định mức: 220MW, điện áp/dòng điện định mức:
+1772	voltNeedOf B (có mức→không chấm)	pack:IB2600604403_tmxo4kw1a	3:6600	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	bidhist:IB2500155662	3:1000	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	bidhist:IB2500360434	1:230	-	đúng	
+1772	voltNeedOf B (có mức→không chấm)	bidhist:IB2600107587	3:18000	-	đúng	
+1775	govStateOf mọi động cơ (7.103; 251 fact)	2806CE18TAG1A|2806C-E18TAG1A	both (fdk-energy n1100 'Electric/Mechanical' + 20 nguồn điện tử)	sheet kind=e (câu GOV_MAKER_LINES perkins n1020)	đúng	1 động cơ đổi / 7.103; facts / catalog giống hệt (5.585 khoá, 217.091 fact)
+1775	top30 ĐỔI HẠNG	IB2300002060#1 | stone-power|KTA19G8|HCI544E||SC600E5|520|475|650|594|KTA19G8|HCI544E|MP4804A|WHI5E	hạng/điểm 16/388	hạng/điểm 17/388	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2300002060#1 | sanq-power|KTA19G8|HCI544E||SQC660|528/660|480/600|KTA19G8|HCI544E|126|4150|6800|3350×1280×1934|4800×1683×2200	hạng/điểm 17/387	hạng/điểm 18/387	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2300002060#1 | sanq-power|CR16TE1WS550|HCI544E||SQFP660|528/660|480/600|CR16TE1WS550|HCI544E|6L|159	hạng/điểm 18/387	hạng/điểm 21/387	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2300002060#1 | longkai-power|6M33G660/5|LSA473L9||LG480BD|528|660|480|600|6M33G660/5|LK544E|LSA473L9|OP3800*1600*2200|AT5280*2100*2500|	hạng/điểm 19/381	hạng/điểm 22/381	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 RA	IB2300002060#1 | sanq-power|QSZ13G3|HCI544D||SQC550|440/550|400/500|QSZ13G3|HCI544D|101|3700|6450|3250×1360×2100|5000×1983×2371	hạng/điểm 20/377	hạng/điểm -	giải thích được	bị đẩy khỏi top 30 khi 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2300002060#1 | gb-power|2506CE15TAG1|HCI544C|STANDARDFEATURES|MODEL|GBP500|STANDBYPOWER(50HZ)|440KW/550KVA|PRIMEPOWER(50HZ)|400KW/500KVA|ENGINE|PERKINS2506CE15TAG1|ALTERNATOR|	hạng/điểm 21/377	hạng/điểm 24/377	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2300002060#1 | camda-generator|KTA19G4|HCI544D||KDGC440S|550|440|500|400|KTA19G4|HCI544D|3350×1280×1934|3940	hạng/điểm 22/377	hạng/điểm 25/377	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2300002060#1 | gb-power|2506CE15TAG2|HCI544C|STANDARDFEATURES|MODEL|GBP500|STANDBYPOWER(50HZ)|440KW/550KVA|PRIMEPOWER(50HZ)|400KW/500KVA|ENGINE|PERKINS2506CE15TAG2|ALTERNATOR|	hạng/điểm 23/377	hạng/điểm 26/377	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2300002060#1 | stone-power|KTA19G4|HCI544D||SC500E5#|440|400|550|500|KTA19G4|HCI544D|MP4004A|WHI5D	hạng/điểm 24/377	hạng/điểm 27/377	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2300002060#1 | westinpower|6M21G550/5|S5L1DD41||MODEL|TB550T	hạng/điểm 25/377	hạng/điểm 28/377	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2300002060#1 | uleengen|YC6T660LD20|TCU318E||UY500GF|400|500|YC6T660LD20|YUCHAI|485|6L|145×165|1635|93|TCU318E|3500X1450X1970|4000	hạng/điểm 26/377	hạng/điểm 29/377	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 RA	IB2300002060#1 | dingbo|TAD1641GE|LSA472M7||XG400GF|400/500|440/550|TAD1641GE|LSA472M7|3200X1160X2022|3100	hạng/điểm 27/374	hạng/điểm -	giải thích được	bị đẩy khỏi top 30 khi 2806C chen vào
+1775	top30 RA	IB2300002060#1 | rcg-power|6M21G8D3/5|S5L1DC4||RWB500D5S(STAGE3)|500KVA/400KW|550KVA/440KW|6M21G8D3/5|S5L1DC4|PDF	hạng/điểm 28/367	hạng/điểm -	giải thích được	bị đẩy khỏi top 30 khi 2806C chen vào
+1775	top30 RA	IB2300002060#1 | rcg-power|6M21G500/5|S5L1DC4||RWB500D5S(STAGE2)|500KVA/400KW|550KVA/440KW|6M21G500/5|S5L1DC4|PDF	hạng/điểm 29/367	hạng/điểm -	giải thích được	bị đẩy khỏi top 30 khi 2806C chen vào
+1775	top30 VÀO	IB2300002060#1 | acepow-fuan|2806CE18TAG1A|HCI544E||50HZ|480|591|PERKINS|2806CE18TAG1A|514|HCI544E	hạng/điểm -	hạng/điểm 16/389	giải thích được	dòng 2806C-E18TAG1A điểm +40 (điện tử đạt)
+1775	top30 VÀO	IB2300002060#1 | jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825	hạng/điểm -	hạng/điểm 19/387	giải thích được	dòng 2806C-E18TAG1A điểm +40 (điện tử đạt)
+1775	top30 VÀO	IB2300002060#1 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200	hạng/điểm -	hạng/điểm 20/387	giải thích được	dòng 2806C-E18TAG1A điểm +40 (điện tử đạt)
+1775	top30 VÀO	IB2300002060#1 | yongcai-elecmama|QSZ13G3|HCI544C||YCM400DC|550|440|500|400|DCEC|QSZ13G3|450470|101L/H|ELECTRONIC|HCI544C|400KW	hạng/điểm -	hạng/điểm 23/377	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2300274793#2 | stone-power|KTA19G8|HCI544E||SC600E5|520|475|650|594|KTA19G8|HCI544E|MP4804A|WHI5E	hạng/điểm 16/388	hạng/điểm 17/388	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2300274793#2 | sanq-power|KTA19G8|HCI544E||SQC660|528/660|480/600|KTA19G8|HCI544E|126|4150|6800|3350×1280×1934|4800×1683×2200	hạng/điểm 17/387	hạng/điểm 18/387	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2300274793#2 | sanq-power|CR16TE1WS550|HCI544E||SQFP660|528/660|480/600|CR16TE1WS550|HCI544E|6L|159	hạng/điểm 18/387	hạng/điểm 21/387	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2300274793#2 | longkai-power|6M33G660/5|LSA473L9||LG480BD|528|660|480|600|6M33G660/5|LK544E|LSA473L9|OP3800*1600*2200|AT5280*2100*2500|	hạng/điểm 19/381	hạng/điểm 22/381	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 RA	IB2300274793#2 | sanq-power|QSZ13G3|HCI544D||SQC550|440/550|400/500|QSZ13G3|HCI544D|101|3700|6450|3250×1360×2100|5000×1983×2371	hạng/điểm 20/377	hạng/điểm -	giải thích được	bị đẩy khỏi top 30 khi 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2300274793#2 | gb-power|2506CE15TAG1|HCI544C|STANDARDFEATURES|MODEL|GBP500|STANDBYPOWER(50HZ)|440KW/550KVA|PRIMEPOWER(50HZ)|400KW/500KVA|ENGINE|PERKINS2506CE15TAG1|ALTERNATOR|	hạng/điểm 21/377	hạng/điểm 24/377	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2300274793#2 | camda-generator|KTA19G4|HCI544D||KDGC440S|550|440|500|400|KTA19G4|HCI544D|3350×1280×1934|3940	hạng/điểm 22/377	hạng/điểm 25/377	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2300274793#2 | gb-power|2506CE15TAG2|HCI544C|STANDARDFEATURES|MODEL|GBP500|STANDBYPOWER(50HZ)|440KW/550KVA|PRIMEPOWER(50HZ)|400KW/500KVA|ENGINE|PERKINS2506CE15TAG2|ALTERNATOR|	hạng/điểm 23/377	hạng/điểm 26/377	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2300274793#2 | stone-power|KTA19G4|HCI544D||SC500E5#|440|400|550|500|KTA19G4|HCI544D|MP4004A|WHI5D	hạng/điểm 24/377	hạng/điểm 27/377	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2300274793#2 | westinpower|6M21G550/5|S5L1DD41||MODEL|TB550T	hạng/điểm 25/377	hạng/điểm 28/377	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2300274793#2 | uleengen|YC6T660LD20|TCU318E||UY500GF|400|500|YC6T660LD20|YUCHAI|485|6L|145×165|1635|93|TCU318E|3500X1450X1970|4000	hạng/điểm 26/377	hạng/điểm 29/377	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 RA	IB2300274793#2 | dingbo|TAD1641GE|LSA472M7||XG400GF|400/500|440/550|TAD1641GE|LSA472M7|3200X1160X2022|3100	hạng/điểm 27/374	hạng/điểm -	giải thích được	bị đẩy khỏi top 30 khi 2806C chen vào
+1775	top30 RA	IB2300274793#2 | rcg-power|6M21G8D3/5|S5L1DC4||RWB500D5S(STAGE3)|500KVA/400KW|550KVA/440KW|6M21G8D3/5|S5L1DC4|PDF	hạng/điểm 28/367	hạng/điểm -	giải thích được	bị đẩy khỏi top 30 khi 2806C chen vào
+1775	top30 RA	IB2300274793#2 | rcg-power|6M21G500/5|S5L1DC4||RWB500D5S(STAGE2)|500KVA/400KW|550KVA/440KW|6M21G500/5|S5L1DC4|PDF	hạng/điểm 29/367	hạng/điểm -	giải thích được	bị đẩy khỏi top 30 khi 2806C chen vào
+1775	top30 VÀO	IB2300274793#2 | acepow-fuan|2806CE18TAG1A|HCI544E||50HZ|480|591|PERKINS|2806CE18TAG1A|514|HCI544E	hạng/điểm -	hạng/điểm 16/389	giải thích được	dòng 2806C-E18TAG1A điểm +40 (điện tử đạt)
+1775	top30 VÀO	IB2300274793#2 | jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825	hạng/điểm -	hạng/điểm 19/387	giải thích được	dòng 2806C-E18TAG1A điểm +40 (điện tử đạt)
+1775	top30 VÀO	IB2300274793#2 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200	hạng/điểm -	hạng/điểm 20/387	giải thích được	dòng 2806C-E18TAG1A điểm +40 (điện tử đạt)
+1775	top30 VÀO	IB2300274793#2 | yongcai-elecmama|QSZ13G3|HCI544C||YCM400DC|550|440|500|400|DCEC|QSZ13G3|450470|101L/H|ELECTRONIC|HCI544C|400KW	hạng/điểm -	hạng/điểm 23/377	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400201825#0 | yongcai-elecmama|KTA19G8|HCI544E||YCM480CC|660|528|600|480|CCEC|KTA19G8|575|6|ELECTRONIC|HCI544E|488KW	hạng/điểm 4/412	hạng/điểm 5/412	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400201825#0 | sanq-power|2806CE18TAG1A|HCI544E|MODEL:SQP660(S)	hạng/điểm 5/412	hạng/điểm 6/412	giải thích được	dòng 2806C-E18TAG1A điểm +40 (điện tử đạt)
+1775	top30 RA	IB2400201825#0 | camda-generator|KTA19G8|HCI544E||KDGC528S|660|528|600|480|KTA19G8|HCI544E|3350×1280×1934|4150	hạng/điểm 6/412	hạng/điểm -	giải thích được	bị đẩy khỏi top 30 khi 2806C chen vào
+1775	top30 VÀO	IB2400201825#0 | jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825	hạng/điểm -	hạng/điểm 4/412	giải thích được	dòng 2806C-E18TAG1A điểm +40 (điện tử đạt)
+1775	top30 RA	IB2400367041#0 | longkai-power|6M33D572E200|LK544E||MODEL|LG450WP	hạng/điểm 29/361	hạng/điểm -	giải thích được	bị đẩy khỏi top 30 khi 2806C chen vào
+1775	top30 VÀO	IB2400367041#0 | jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825	hạng/điểm -	hạng/điểm 29/362	giải thích được	dòng 2806C-E18TAG1A điểm +40 (điện tử đạt)
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | yongcai-elecmama|KTA19G8|HCI544E||YCM480CC|660|528|600|480|CCEC|KTA19G8|575|6|ELECTRONIC|HCI544E|488KW	hạng/điểm 4/432	hạng/điểm 5/432	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | sanq-power|2806CE18TAG1A|HCI544E|MODEL:SQP660(S)	hạng/điểm 5/432	hạng/điểm 6/432	giải thích được	dòng 2806C-E18TAG1A điểm +40 (điện tử đạt)
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | camda-generator|KTA19G8|HCI544E||KDGC528S|660|528|600|480|KTA19G8|HCI544E|3350×1280×1934|4150	hạng/điểm 6/432	hạng/điểm 7/432	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | kaihua-genset|2806AE18TAG2|S5L1DE41||MODEL:HC700GF|400V|1500RPM|50HZ	hạng/điểm 7/428	hạng/điểm 8/428	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | kaihua-genset|6M33G715/5|S5L1DE41||MODEL:HCBD700|400V|1500RPM|50HZ	hạng/điểm 8/428	hạng/điểm 9/428	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | sanq-power|CR16TE1WS550|HCI544E||SQFP660|528/660|480/600|CR16TE1WS550|HCI544E|6L|159	hạng/điểm 9/427	hạng/điểm 10/427	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | uleengen|KTAA19G5|HCI544E||UC600GF|480|600|KTAA19G5|CUMMINS|504|6L|159×159|189|112|HCI544E|3500X1420X2220|5000	hạng/điểm 10/427	hạng/điểm 11/427	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | fdk-energy|YC6TD840D31|NIANFENGNF354F||GENSETMODEL|FDKY688V2/H1	hạng/điểm 11/425	hạng/điểm 12/425	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | jet-power|2806AE18TAG2|HCI544F||P715|715|572|650|520|2806AE18TAG2|6L|145X183MM|181|132|HCI544F|3500*1550*2050|3950|4800*1800*2500|5950	hạng/điểm 12/424	hạng/điểm 13/424	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | sanq-power|2806AE18TAG2|HCI544F|MODEL:SQP700(S)	hạng/điểm 13/424	hạng/điểm 14/424	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | uleengen|6M33D633E200|S5L1DE41||UW625GF|500|625|6M33D633E200|575|6L|150×185|196|117|S5L1DE41|3600×1500×1850|5500	hạng/điểm 14/423	hạng/điểm 15/423	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | longkai-power|6M33G660/5|LSA473L9||LG480BD|528|660|480|600|6M33G660/5|LK544E|LSA473L9|OP3800*1600*2200|AT5280*2100*2500|	hạng/điểm 15/421	hạng/điểm 16/421	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | stone-power|KTAA19G6A|HCI544E||SC644E6|567|515|709|644|KTAA19G6A|HCI544E|MP4004|WHI5ES	hạng/điểm 16/420	hạng/điểm 17/420	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | stone-power|QSK19G4|HCI544F||SC650E5|580|520|725|650|QSK19G4|HCI544F|MX5604|WHI5F	hạng/điểm 17/419	hạng/điểm 18/419	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | fdk-energy|YC6TC840D31|NIANFENGNF354F||GENSETMODEL|FDKY688V1/H1	hạng/điểm 18/417	hạng/điểm 19/417	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | fdk-energy|YC6TD900D31|NIANFENGNF354H||GENSETMODEL|FDKY756V2/H1	hạng/điểm 19/414	hạng/điểm 20/414	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | fdk-energy|YC6TC900D31|NIANFENGNF354H||GENSETMODEL|FDKY756V1/H1	hạng/điểm 20/414	hạng/điểm 21/414	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | voltgent|2806AE18TTAG4|LL7224J||P7801|706|5648|780|624|2806AE18TTAG4|LL7224J|FG100	hạng/điểm 21/409	hạng/điểm 22/409	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | dingbo|TWD1645GE|LSA493M6||XG560GF|560/700|616/770|TWD1645GE|LSA493M6|3460X1400X2100|3600	hạng/điểm 22/404	hạng/điểm 23/404	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | dingbo|KTAA19G6A|HCI544FS1||XG500GF|500/625|550/6875|KTAA19G6A|HCI544FS1|3600X1550X2200|4590	hạng/điểm 23/393	hạng/điểm 24/393	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400433961#0 | uleengen|YC6TD840D31|TCU368D||UY625GF|500|625|YC6TD840D31|YUCHAI|572|6L|152×180|1959|116|TCU368D|3630X1480X2130|4500	hạng/điểm 24/393	hạng/điểm 25/393	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI ĐIỂM	IB2400433961#0 | jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825	hạng/điểm 25/392	hạng/điểm 4/432	giải thích được	dòng 2806C-E18TAG1A điểm +40 (điện tử đạt)
+1775	top30 ĐỔI HẠNG	IB2400564384#0 | acepow-fuan|6M33D572E200|HC534E||APW460|460|575|506|633|HC534E|480|528|6M33D572E200|520	hạng/điểm 22/319	hạng/điểm 23/319	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400564384#0 | uleengen|BF8M1015CPLAG5|5ES||UD562GF|450|562|BF8M1015CPLAG5|509|8V|132*145|15874|106|5ES|3200X1650X2015|3450	hạng/điểm 23/317	hạng/điểm 24/317	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2400564384#0 | beidou-yangzhou|2506CE15TAG2|BDI720A||BDP400|50|400/500|720|2506CE15TAG2|BDI720A|376*113*206|3570	hạng/điểm 24/314	hạng/điểm 25/314	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 RA	IB2400564384#0 | genlitec|2506CE15TAG2|S354G400||MODEL|GPP500S5|GPP500D5	hạng/điểm 25/309	hạng/điểm -	giải thích được	bị đẩy khỏi top 30 khi 2806C chen vào
+1775	top30 VÀO	IB2400564384#0 | bobig-power|2806CE18TAG1A|BWC5F||BP605|440|550|484|605|2806CE18TAG1AMADEINUSA|473|BWC5F|3600*1500*2460|4500*1810*2360	hạng/điểm -	hạng/điểm 22/319	giải thích được	dòng 2806C-E18TAG1A điểm +40 (điện tử đạt)
+1775	top30 ĐỔI HẠNG	IB2500056085#0 | acepow-fuan|6M33D572E200|HC534E||APW460|460|575|506|633|HC534E|480|528|6M33D572E200|520	hạng/điểm 23/319	hạng/điểm 24/319	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2500056085#0 | uleengen|BF8M1015CPLAG5|5ES||UD562GF|450|562|BF8M1015CPLAG5|509|8V|132*145|15874|106|5ES|3200X1650X2015|3450	hạng/điểm 24/317	hạng/điểm 25/317	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2500056085#0 | dingbo|YC6TD780D31|TFW24504A||XG450GF|450/5625|495/61875|YC6TD780D31|TFW24504A|4500X1750X1950|5100	hạng/điểm 25/316	hạng/điểm 26/316	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 ĐỔI HẠNG	IB2500056085#0 | longkai-power|6M26D484E200|LK544C||MODEL|LG400WP	hạng/điểm 26/306	hạng/điểm 27/306	giải thích được	cùng điểm 377, đổi chỗ vì 2806C chen vào
+1775	top30 RA	IB2500056085#0 | longkai-power|WP13D490E310|LK544D||MODEL|LG400WP	hạng/điểm 27/306	hạng/điểm -	giải thích được	bị đẩy khỏi top 30 khi 2806C chen vào
+1775	top30 VÀO	IB2500056085#0 | bobig-power|2806CE18TAG1A|BWC5F||BP605|440|550|484|605|2806CE18TAG1AMADEINUSA|473|BWC5F|3600*1500*2460|4500*1810*2360	hạng/điểm -	hạng/điểm 23/319	giải thích được	dòng 2806C-E18TAG1A điểm +40 (điện tử đạt)
+1775	all (danh sách ứng viên)	IB2200101576#0 | voltgent|2806CE18TAG1A|||VP6605|660|528|600|480|PERKINS|2806CE18TAG1A|[EN][RU][ES][PT]	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#0 | comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	239	279	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | acepow-fuan|2806CE18TAG1A|HCI544E||50HZ|480|591|PERKINS|2806CE18TAG1A|514|HCI544E	349	389	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825	347	387	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200	347	387	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200|	347	387	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | fdk-energy|2806CE18TAG1A|S5L1DE4||P660E/H1CONTACT|660KVA/528KW|600KVA/480KW|2806CE18TAG1A|PERKINSCHINA|STAMFORDS5L1DE4|CLICKHERE|DOWNLOAD	347	387	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | kaihua-genset|2806CE18TAG1A|HCI544E1||HC660GF|660|600|2806CE18TAG1A|HCI544E1|3600*1400*2100|5030*1860*2550|DOWNLOAD	317	357	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | bobig-power|2806CE18TAG1A|BWC5F||BP605|440|550|484|605|2806CE18TAG1AMADEINUSA|473|BWC5F|3600*1500*2460|4500*1810*2360	279	319	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | meao-jiangsu|2806CE18TAG1A|HCI544E||MP480GF|660|528|600|480|2806CE18TAG1A|HCI544E|3960X1535X2100|4298	257	297	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | kachai-hangzhou|2806CE18TAG1A|HCI544E||SPU480E|600|660|480|528|2806CE18TAG1A|ECM|K354E|HCI544E|3580X1700X2190|4600|4900*1800*2350|5700	257	297	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | long-gen|2806CE18TAG1A|LSA473L9||LGPL660|480|600|528|660|2806CE18TAG1A|LSA473L9|WHI5E|3500*1600*2200|4600|4600*2100*2450|5800|DOWNLOAD	251	291	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | kaihua-genset|2806CE18TAG1A|||KH450GF|61875|495|5625|450|2806CE18TAG1A|3960×1532X2100|4298	236	276	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | jiuan-power|2806CE18TAG1A|||MODEL|CDP650KVA|PRIMEPOWER|585KVA/468KW|STANDBYPOWER|650KVA/520KW|FREQUENCY/SPEED|50HZ/1500RPM,60HZ/1800RPM|PHASEWIRES|3PHASE4WIRE|POWERFACTOR|08(LAGGING)|ENGINEMODEL|PERKI	232	272	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | westinpower|2806CE18TAG1A|||TP660|650|520|591|473|2806CE18TAG1A|181|129|3465*1548*1980|6058*2438*2591	231	271	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | kaichen-jiangsu|2806CE18TAG1A|||KCP650GF|650|520|591|473|2806CE18TAG1A|3780*1536*2180|4555	231	271	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | kaihua-genset|2806CE18TAG1A|||KH480GF|660|528|600|480|2806CE18TAG1A|3960X1532X2100|4298	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | kaichen-jiangsu|2806CE18TAG1A|||PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|ENGINEMODEL|PERKINS2806CE18TAG1A|ENGINETYPE|6CYLINDER,INLINE|DISPLACEMENT|181L	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|1266|2806CE18TAG1A|3600X1450X2100|5400	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|2806CE18TAG1A|3600X1450X2100|5200X1450X2280|5400	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | rise-power|2806CE18TAG1A|||RPM480|600|480|660|528|2806CE18TAG1A|6L|18|<1266|62|3500*1540*2050|3800|4700*1980*2200|5990	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | wintpower|2806CE18TAG1A|||WTP660|660/528|600/480|129|2806CE18TAG1A|6L|181|24|628|ECM|3430*1570*2090|4382	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | voltgent|2806CE18TAG1A|||VP6605|660|528|600|480|PERKINS|2806CE18TAG1A|[EN][RU][ES][PT]	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | ettes-power|2806CE18TAG1A|||EP660|480|600|528|660|2806CE18TAG1A|TBA|6L|TBA|3600*1400*2100|4500|	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|4700×1983×2200|5993	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|3500×1540×2050|3813	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | longkai-power|2806CE18TAG1A|||LG480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500|	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | minsun-motor|2806CE18TAG1A|SYA354E||GFP600|600|480|2806CE18TAG1A|SYA354E	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | generatordieselchina|2806CE18TAG1A|||RP600D5/S|528/660|480/600|2806CE18TAG1A|896/1194|DETAILS→	214	254	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | awt-aiweite|2806CE18TAG1A|||AWTP520|473|591|520|650|2806CE18TAG1A|4100*1600*2200|4600|4900*2000*2500|6600	191	231	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | mecca-power|2806CE18TAG1A|||MC660P|660|528|600|480|2806CE18TAG1A|USA|123|6L|181|ECM|3230×1550×2050|4600	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | world-power-fuzhou|2806CE18TAG1A|||WDPGP600|480|600|528|660|2806CE18TAG1A|6|E|	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | xingguang-jiangsu|2806CE18TAG1A|||XG660S3|660|600|PERKINS|2806CE18TAG1A|PDF	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | runda-fujian|2806CE18TAG1A|||MP660|480|600|528|660|2806CE18TAG1A|	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | jianghao-genset|2806CE18TAG1A|||JHP480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|CLICK	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | jinlongteng-fujian|2806CE18TAG1A|S5L1SE4||JPE660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|48|61|181|145:1|JLT544E|S5L1SE4|4900*2000*2150|6000|3400*1600*2100|4500	182	222	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | landtop-fuzhou|2806CE18TAG1A|LTP354S480||LTP660P|660|528|600|480|2806CE18TAG1A(USA/EU)|LTP354S480	179	219	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | walter-yangzhou|2806CE18TAG1A|||WETP650|650|591|PERKINS|2806CE18TAG1A|3780*1536*2180	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | walter-yangzhou|2806CE18TAG1A|||WET520|650|520|591|473|2806CE18TAG1A|3780*1536*2180	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | gtl-power|2806CE18TAG1A|||PW591T5|591|473|650|520|2806CE18TAG1A	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | lees-power|2806CE18TAG1A|||LSP660S3|650|591|520|473|2806CE18TAG1A|PDF	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | mamo-power|2806CE18TAG1A|||TP650|473|591|520|650|2806CE18TAG1A|514|O|O|O	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | wiseke-taizhou|2806CE18TAG1A|||WDL520P1|59125/473|650/520|2806CE18TAG1A|514/565|6|145×183|4100×1600×2200|4600|	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | xinhengxin-fujian|2806CE18TAG1A|||XHXP480|480/600|528/660|50|2806CE18TAG1A|514|129|6|4100X15002100/4706|6058X2438X2896/7200	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | genlitec|2806CE18TAG1A|||FREQUENCY|50HZ|PHASE&WIRES|3PHASE,4WIRES|POWERFACTOR|08|PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|RATEDVOLTAGE|220/380V;230/400V;240/415V|RATEDSPEED|1500RPM|FUELTANKCA	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | waeta-fujian|2806CE18TAG1A|||WTAP660|660|528|600|480|2806CE18TAG1A|6L|181|PERKINSSERIESXLSX	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | yanan-power|2806CE18TAG1A|||YN660PE|660KVA|528KW|600KVA|480KW|2806CE18TAG1A|6|YN660PE	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | weiman-fujian|2806CE18TAG1A|||WTP660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|181|145:1|TC|MOREDATA	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | honto-power|2806CE18TAG1A|||BC480GF|480|600|864|2806CE18TAG1A|6|145×183|181|216|4100×1600×2200|4600	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | agg-fuzhou|2806CE18TAG1A|||P660E5|660/528|600/480|2806CE18TAG1A	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | jlmech-wuhan|2806CE18TAG1A|||JL480GF|480|600|864|2806CE18TAG1A|6|145*183|181|62|216|4100*1600*2200|4600	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | liangzi-yangzhou|2806CE18TAG1A|||LZP480|480/600|珀金斯|2806CE18TAG1A|6L|181|62|≤216|3600*1400*2100|4500|详细参数	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | kangwo-guangdong|2806CE18TAG1A|||GKW480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|获取	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | bdadl-shanghai|2806CE18TAG1A|||BDAP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | fukangsi-yangzhou|2806CE18TAG1A|||FKSP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300002060#1 | previa-ningde|2806CE18TAG1A|||PR480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500	124	164	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300031444#0 | voltgent|2806CE18TAG1A|||VP6605|660|528|600|480|PERKINS|2806CE18TAG1A|[EN][RU][ES][PT]	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300051402#0 | comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	219	259	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300230878#0 | comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	219	259	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300238745#0 | comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	239	279	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | acepow-fuan|2806CE18TAG1A|HCI544E||50HZ|480|591|PERKINS|2806CE18TAG1A|514|HCI544E	289	329	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825	287	327	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200	287	327	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200|	287	327	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | kaihua-genset|2806CE18TAG1A|HCI544E1||HC660GF|660|600|2806CE18TAG1A|HCI544E1|3600*1400*2100|5030*1860*2550|DOWNLOAD	287	327	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | fdk-energy|2806CE18TAG1A|S5L1DE4||P660E/H1CONTACT|660KVA/528KW|600KVA/480KW|2806CE18TAG1A|PERKINSCHINA|STAMFORDS5L1DE4|CLICKHERE|DOWNLOAD	287	327	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | bobig-power|2806CE18TAG1A|BWC5F||BP605|440|550|484|605|2806CE18TAG1AMADEINUSA|473|BWC5F|3600*1500*2460|4500*1810*2360	279	319	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | kaihua-genset|2806CE18TAG1A|||KH450GF|61875|495|5625|450|2806CE18TAG1A|3960×1532X2100|4298	236	276	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | jiuan-power|2806CE18TAG1A|||MODEL|CDP650KVA|PRIMEPOWER|585KVA/468KW|STANDBYPOWER|650KVA/520KW|FREQUENCY/SPEED|50HZ/1500RPM,60HZ/1800RPM|PHASEWIRES|3PHASE4WIRE|POWERFACTOR|08(LAGGING)|ENGINEMODEL|PERKI	232	272	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | westinpower|2806CE18TAG1A|||TP660|650|520|591|473|2806CE18TAG1A|181|129|3465*1548*1980|6058*2438*2591	231	271	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | kaichen-jiangsu|2806CE18TAG1A|||KCP650GF|650|520|591|473|2806CE18TAG1A|3780*1536*2180|4555	231	271	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | kaihua-genset|2806CE18TAG1A|||KH480GF|660|528|600|480|2806CE18TAG1A|3960X1532X2100|4298	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | kaichen-jiangsu|2806CE18TAG1A|||PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|ENGINEMODEL|PERKINS2806CE18TAG1A|ENGINETYPE|6CYLINDER,INLINE|DISPLACEMENT|181L	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|1266|2806CE18TAG1A|3600X1450X2100|5400	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|2806CE18TAG1A|3600X1450X2100|5200X1450X2280|5400	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | rise-power|2806CE18TAG1A|||RPM480|600|480|660|528|2806CE18TAG1A|6L|18|<1266|62|3500*1540*2050|3800|4700*1980*2200|5990	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | wintpower|2806CE18TAG1A|||WTP660|660/528|600/480|129|2806CE18TAG1A|6L|181|24|628|ECM|3430*1570*2090|4382	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | voltgent|2806CE18TAG1A|||VP6605|660|528|600|480|PERKINS|2806CE18TAG1A|[EN][RU][ES][PT]	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | ettes-power|2806CE18TAG1A|||EP660|480|600|528|660|2806CE18TAG1A|TBA|6L|TBA|3600*1400*2100|4500|	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|4700×1983×2200|5993	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|3500×1540×2050|3813	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | longkai-power|2806CE18TAG1A|||LG480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500|	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | minsun-motor|2806CE18TAG1A|SYA354E||GFP600|600|480|2806CE18TAG1A|SYA354E	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | meao-jiangsu|2806CE18TAG1A|HCI544E||MP480GF|660|528|600|480|2806CE18TAG1A|HCI544E|3960X1535X2100|4298	197	237	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | kachai-hangzhou|2806CE18TAG1A|HCI544E||SPU480E|600|660|480|528|2806CE18TAG1A|ECM|K354E|HCI544E|3580X1700X2190|4600|4900*1800*2350|5700	197	237	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | long-gen|2806CE18TAG1A|LSA473L9||LGPL660|480|600|528|660|2806CE18TAG1A|LSA473L9|WHI5E|3500*1600*2200|4600|4600*2100*2450|5800|DOWNLOAD	191	231	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | awt-aiweite|2806CE18TAG1A|||AWTP520|473|591|520|650|2806CE18TAG1A|4100*1600*2200|4600|4900*2000*2500|6600	191	231	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | mecca-power|2806CE18TAG1A|||MC660P|660|528|600|480|2806CE18TAG1A|USA|123|6L|181|ECM|3230×1550×2050|4600	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | world-power-fuzhou|2806CE18TAG1A|||WDPGP600|480|600|528|660|2806CE18TAG1A|6|E|	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | xingguang-jiangsu|2806CE18TAG1A|||XG660S3|660|600|PERKINS|2806CE18TAG1A|PDF	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | runda-fujian|2806CE18TAG1A|||MP660|480|600|528|660|2806CE18TAG1A|	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | jianghao-genset|2806CE18TAG1A|||JHP480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|CLICK	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | jinlongteng-fujian|2806CE18TAG1A|S5L1SE4||JPE660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|48|61|181|145:1|JLT544E|S5L1SE4|4900*2000*2150|6000|3400*1600*2100|4500	182	222	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | landtop-fuzhou|2806CE18TAG1A|LTP354S480||LTP660P|660|528|600|480|2806CE18TAG1A(USA/EU)|LTP354S480	179	219	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | walter-yangzhou|2806CE18TAG1A|||WETP650|650|591|PERKINS|2806CE18TAG1A|3780*1536*2180	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | walter-yangzhou|2806CE18TAG1A|||WET520|650|520|591|473|2806CE18TAG1A|3780*1536*2180	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | gtl-power|2806CE18TAG1A|||PW591T5|591|473|650|520|2806CE18TAG1A	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | lees-power|2806CE18TAG1A|||LSP660S3|650|591|520|473|2806CE18TAG1A|PDF	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | mamo-power|2806CE18TAG1A|||TP650|473|591|520|650|2806CE18TAG1A|514|O|O|O	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | wiseke-taizhou|2806CE18TAG1A|||WDL520P1|59125/473|650/520|2806CE18TAG1A|514/565|6|145×183|4100×1600×2200|4600|	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | xinhengxin-fujian|2806CE18TAG1A|||XHXP480|480/600|528/660|50|2806CE18TAG1A|514|129|6|4100X15002100/4706|6058X2438X2896/7200	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | genlitec|2806CE18TAG1A|||FREQUENCY|50HZ|PHASE&WIRES|3PHASE,4WIRES|POWERFACTOR|08|PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|RATEDVOLTAGE|220/380V;230/400V;240/415V|RATEDSPEED|1500RPM|FUELTANKCA	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | waeta-fujian|2806CE18TAG1A|||WTAP660|660|528|600|480|2806CE18TAG1A|6L|181|PERKINSSERIESXLSX	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | yanan-power|2806CE18TAG1A|||YN660PE|660KVA|528KW|600KVA|480KW|2806CE18TAG1A|6|YN660PE	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | weiman-fujian|2806CE18TAG1A|||WTP660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|181|145:1|TC|MOREDATA	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | honto-power|2806CE18TAG1A|||BC480GF|480|600|864|2806CE18TAG1A|6|145×183|181|216|4100×1600×2200|4600	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | agg-fuzhou|2806CE18TAG1A|||P660E5|660/528|600/480|2806CE18TAG1A	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | jlmech-wuhan|2806CE18TAG1A|||JL480GF|480|600|864|2806CE18TAG1A|6|145*183|181|62|216|4100*1600*2200|4600	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | liangzi-yangzhou|2806CE18TAG1A|||LZP480|480/600|珀金斯|2806CE18TAG1A|6L|181|62|≤216|3600*1400*2100|4500|详细参数	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | kangwo-guangdong|2806CE18TAG1A|||GKW480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|获取	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | bdadl-shanghai|2806CE18TAG1A|||BDAP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | fukangsi-yangzhou|2806CE18TAG1A|||FKSP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300260615#0 | previa-ningde|2806CE18TAG1A|||PR480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500	124	164	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300273061#2 | comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	239	279	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#0 | comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	239	279	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | acepow-fuan|2806CE18TAG1A|HCI544E||50HZ|480|591|PERKINS|2806CE18TAG1A|514|HCI544E	349	389	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825	347	387	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200	347	387	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200|	347	387	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | fdk-energy|2806CE18TAG1A|S5L1DE4||P660E/H1CONTACT|660KVA/528KW|600KVA/480KW|2806CE18TAG1A|PERKINSCHINA|STAMFORDS5L1DE4|CLICKHERE|DOWNLOAD	347	387	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | kaihua-genset|2806CE18TAG1A|HCI544E1||HC660GF|660|600|2806CE18TAG1A|HCI544E1|3600*1400*2100|5030*1860*2550|DOWNLOAD	317	357	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | bobig-power|2806CE18TAG1A|BWC5F||BP605|440|550|484|605|2806CE18TAG1AMADEINUSA|473|BWC5F|3600*1500*2460|4500*1810*2360	279	319	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | meao-jiangsu|2806CE18TAG1A|HCI544E||MP480GF|660|528|600|480|2806CE18TAG1A|HCI544E|3960X1535X2100|4298	257	297	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | kachai-hangzhou|2806CE18TAG1A|HCI544E||SPU480E|600|660|480|528|2806CE18TAG1A|ECM|K354E|HCI544E|3580X1700X2190|4600|4900*1800*2350|5700	257	297	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | long-gen|2806CE18TAG1A|LSA473L9||LGPL660|480|600|528|660|2806CE18TAG1A|LSA473L9|WHI5E|3500*1600*2200|4600|4600*2100*2450|5800|DOWNLOAD	251	291	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | kaihua-genset|2806CE18TAG1A|||KH450GF|61875|495|5625|450|2806CE18TAG1A|3960×1532X2100|4298	236	276	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | jiuan-power|2806CE18TAG1A|||MODEL|CDP650KVA|PRIMEPOWER|585KVA/468KW|STANDBYPOWER|650KVA/520KW|FREQUENCY/SPEED|50HZ/1500RPM,60HZ/1800RPM|PHASEWIRES|3PHASE4WIRE|POWERFACTOR|08(LAGGING)|ENGINEMODEL|PERKI	232	272	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | westinpower|2806CE18TAG1A|||TP660|650|520|591|473|2806CE18TAG1A|181|129|3465*1548*1980|6058*2438*2591	231	271	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | kaichen-jiangsu|2806CE18TAG1A|||KCP650GF|650|520|591|473|2806CE18TAG1A|3780*1536*2180|4555	231	271	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | kaihua-genset|2806CE18TAG1A|||KH480GF|660|528|600|480|2806CE18TAG1A|3960X1532X2100|4298	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | kaichen-jiangsu|2806CE18TAG1A|||PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|ENGINEMODEL|PERKINS2806CE18TAG1A|ENGINETYPE|6CYLINDER,INLINE|DISPLACEMENT|181L	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|1266|2806CE18TAG1A|3600X1450X2100|5400	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|2806CE18TAG1A|3600X1450X2100|5200X1450X2280|5400	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | rise-power|2806CE18TAG1A|||RPM480|600|480|660|528|2806CE18TAG1A|6L|18|<1266|62|3500*1540*2050|3800|4700*1980*2200|5990	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | wintpower|2806CE18TAG1A|||WTP660|660/528|600/480|129|2806CE18TAG1A|6L|181|24|628|ECM|3430*1570*2090|4382	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | voltgent|2806CE18TAG1A|||VP6605|660|528|600|480|PERKINS|2806CE18TAG1A|[EN][RU][ES][PT]	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | ettes-power|2806CE18TAG1A|||EP660|480|600|528|660|2806CE18TAG1A|TBA|6L|TBA|3600*1400*2100|4500|	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|4700×1983×2200|5993	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|3500×1540×2050|3813	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | longkai-power|2806CE18TAG1A|||LG480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500|	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | minsun-motor|2806CE18TAG1A|SYA354E||GFP600|600|480|2806CE18TAG1A|SYA354E	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | generatordieselchina|2806CE18TAG1A|||RP600D5/S|528/660|480/600|2806CE18TAG1A|896/1194|DETAILS→	214	254	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | awt-aiweite|2806CE18TAG1A|||AWTP520|473|591|520|650|2806CE18TAG1A|4100*1600*2200|4600|4900*2000*2500|6600	191	231	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | mecca-power|2806CE18TAG1A|||MC660P|660|528|600|480|2806CE18TAG1A|USA|123|6L|181|ECM|3230×1550×2050|4600	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | world-power-fuzhou|2806CE18TAG1A|||WDPGP600|480|600|528|660|2806CE18TAG1A|6|E|	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | xingguang-jiangsu|2806CE18TAG1A|||XG660S3|660|600|PERKINS|2806CE18TAG1A|PDF	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | runda-fujian|2806CE18TAG1A|||MP660|480|600|528|660|2806CE18TAG1A|	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | jianghao-genset|2806CE18TAG1A|||JHP480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|CLICK	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | jinlongteng-fujian|2806CE18TAG1A|S5L1SE4||JPE660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|48|61|181|145:1|JLT544E|S5L1SE4|4900*2000*2150|6000|3400*1600*2100|4500	182	222	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | landtop-fuzhou|2806CE18TAG1A|LTP354S480||LTP660P|660|528|600|480|2806CE18TAG1A(USA/EU)|LTP354S480	179	219	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | walter-yangzhou|2806CE18TAG1A|||WETP650|650|591|PERKINS|2806CE18TAG1A|3780*1536*2180	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | walter-yangzhou|2806CE18TAG1A|||WET520|650|520|591|473|2806CE18TAG1A|3780*1536*2180	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | gtl-power|2806CE18TAG1A|||PW591T5|591|473|650|520|2806CE18TAG1A	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | lees-power|2806CE18TAG1A|||LSP660S3|650|591|520|473|2806CE18TAG1A|PDF	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | mamo-power|2806CE18TAG1A|||TP650|473|591|520|650|2806CE18TAG1A|514|O|O|O	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | wiseke-taizhou|2806CE18TAG1A|||WDL520P1|59125/473|650/520|2806CE18TAG1A|514/565|6|145×183|4100×1600×2200|4600|	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | xinhengxin-fujian|2806CE18TAG1A|||XHXP480|480/600|528/660|50|2806CE18TAG1A|514|129|6|4100X15002100/4706|6058X2438X2896/7200	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | genlitec|2806CE18TAG1A|||FREQUENCY|50HZ|PHASE&WIRES|3PHASE,4WIRES|POWERFACTOR|08|PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|RATEDVOLTAGE|220/380V;230/400V;240/415V|RATEDSPEED|1500RPM|FUELTANKCA	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | waeta-fujian|2806CE18TAG1A|||WTAP660|660|528|600|480|2806CE18TAG1A|6L|181|PERKINSSERIESXLSX	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | yanan-power|2806CE18TAG1A|||YN660PE|660KVA|528KW|600KVA|480KW|2806CE18TAG1A|6|YN660PE	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | weiman-fujian|2806CE18TAG1A|||WTP660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|181|145:1|TC|MOREDATA	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | honto-power|2806CE18TAG1A|||BC480GF|480|600|864|2806CE18TAG1A|6|145×183|181|216|4100×1600×2200|4600	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | agg-fuzhou|2806CE18TAG1A|||P660E5|660/528|600/480|2806CE18TAG1A	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | jlmech-wuhan|2806CE18TAG1A|||JL480GF|480|600|864|2806CE18TAG1A|6|145*183|181|62|216|4100*1600*2200|4600	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | liangzi-yangzhou|2806CE18TAG1A|||LZP480|480/600|珀金斯|2806CE18TAG1A|6L|181|62|≤216|3600*1400*2100|4500|详细参数	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | kangwo-guangdong|2806CE18TAG1A|||GKW480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|获取	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | bdadl-shanghai|2806CE18TAG1A|||BDAP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | fukangsi-yangzhou|2806CE18TAG1A|||FKSP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300274793#2 | previa-ningde|2806CE18TAG1A|||PR480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500	124	164	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300275509#0 | comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	239	279	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300346506#0 | comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	239	279	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2300347693#0 | comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	239	279	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400030643#0 | comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	239	279	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400101681#0 | comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	219	259	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825	372	412	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200	367	407	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200|	367	407	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | fdk-energy|2806CE18TAG1A|S5L1DE4||P660E/H1CONTACT|660KVA/528KW|600KVA/480KW|2806CE18TAG1A|PERKINSCHINA|STAMFORDS5L1DE4|CLICKHERE|DOWNLOAD	367	407	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | kaihua-genset|2806CE18TAG1A|HCI544E1||HC660GF|660|600|2806CE18TAG1A|HCI544E1|3600*1400*2100|5030*1860*2550|DOWNLOAD	337	377	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | sanq-power|2806CE18TAG1A|HCI544D||SQP6886|550/688|500/625|2806CE18TAG1A|HCI544D|USA|3680|5911|3500×1540×2050|4700×1983×2200|	333	373	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | meao-jiangsu|2806CE18TAG1A|HCI544E||MP480GF|660|528|600|480|2806CE18TAG1A|HCI544E|3960X1535X2100|4298	277	317	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | kachai-hangzhou|2806CE18TAG1A|HCI544E||SPU480E|600|660|480|528|2806CE18TAG1A|ECM|K354E|HCI544E|3580X1700X2190|4600|4900*1800*2350|5700	277	317	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | long-gen|2806CE18TAG1A|LSA473L9||LGPL660|480|600|528|660|2806CE18TAG1A|LSA473L9|WHI5E|3500*1600*2200|4600|4600*2100*2450|5800|DOWNLOAD	271	311	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | wintpower|2806CE18TAG1A|||WTP660|660/528|600/480|129|2806CE18TAG1A|6L|181|24|628|ECM|3430*1570*2090|4382	254	294	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|3500×1540×2050|3813	254	294	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | kaihua-genset|2806CE18TAG1A|||KH480GF|660|528|600|480|2806CE18TAG1A|3960X1532X2100|4298	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | gordon-power|2806CE18TAG1A|||GDP660|480|600|528|660|2806CE18TAG1A|1500|532|129|6L145×183|181|335×154×202|500×180×253	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | kaichen-jiangsu|2806CE18TAG1A|||PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|ENGINEMODEL|PERKINS2806CE18TAG1A|ENGINETYPE|6CYLINDER,INLINE|DISPLACEMENT|181L	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|1266|2806CE18TAG1A|3600X1450X2100|5400	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|2806CE18TAG1A|3600X1450X2100|5200X1450X2280|5400	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | victory-generator|2806CE18TAG1A|||V530P|50|480|600|530|663|2806A/CE18TAG1A|123|6|145|183|62|61|3750*1550*2080|4382	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | rise-power|2806CE18TAG1A|||RPM480|600|480|660|528|2806CE18TAG1A|6L|18|<1266|62|3500*1540*2050|3800|4700*1980*2200|5990	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | voltgent|2806CE18TAG1A|||VP6605|660|528|600|480|PERKINS|2806CE18TAG1A|[EN][RU][ES][PT]	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | ettes-power|2806CE18TAG1A|||EP660|480|600|528|660|2806CE18TAG1A|TBA|6L|TBA|3600*1400*2100|4500|	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|4700×1983×2200|5993	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | longkai-power|2806CE18TAG1A|||LG480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500|	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | minsun-motor|2806CE18TAG1A|SYA354E||GFP600|600|480|2806CE18TAG1A|SYA354E	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | westinpower|2806CE18TAG1A|||TP690|687|550|625|500|2806CE18TAG1A|1813|130|3352*1536*1957|6058*2438*2591	245	285	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | westinpower|2806CE18TAG1A|||TP690|673|538|625|500|2806CE18TAG1A|1813|130|3440*1540*1960|6058*2438*2591	245	285	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | voltgent|2806CE18TAG1A|||VP6886|688|550|625|500|PERKINS|2806CE18TAG1A|[EN][RU][ES][PT]	245	285	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | gordon-power|2806CE18TAG1A|||GDP688|500|625|550|3875|2806CE18TAG1A|1800|568|130|6L145×183|181|335×154×202|500×180×253	245	285	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | kaihua-genset|2806CE18TAG1A|||KH500GF|715|572|650|500|2806CE18TAG1A|3960×1532X2100|4453	241	281	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | generatordieselchina|2806CE18TAG1A|||RP600D5/S|528/660|480/600|2806CE18TAG1A|896/1194|DETAILS→	234	274	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | mecca-power|2806CE18TAG1A|||MC660P|660|528|600|480|2806CE18TAG1A|USA|123|6L|181|ECM|3230×1550×2050|4600	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | world-power-fuzhou|2806CE18TAG1A|||WDPGP600|480|600|528|660|2806CE18TAG1A|6|E|	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | xingguang-jiangsu|2806CE18TAG1A|||XG660S3|660|600|PERKINS|2806CE18TAG1A|PDF	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | runda-fujian|2806CE18TAG1A|||MP660|480|600|528|660|2806CE18TAG1A|	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | jianghao-genset|2806CE18TAG1A|||JHP480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|CLICK	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | xingguang-jiangsu|2806CE18TAG1A|||XG700S36|700||PERKINS|2806CE18TAG1A|PDF	203	243	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | xingguang-jiangsu|2806CE18TAG1A|||XG700S36|700|560|||2806CE18TAG1A|	203	243	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | jinlongteng-fujian|2806CE18TAG1A|S5L1SE4||JPE660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|48|61|181|145:1|JLT544E|S5L1SE4|4900*2000*2150|6000|3400*1600*2100|4500	202	242	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | landtop-fuzhou|2806CE18TAG1A|LTP354S480||LTP660P|660|528|600|480|2806CE18TAG1A(USA/EU)|LTP354S480	199	239	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | landtop-fuzhou|2806CE18TAG1A|LTP354S500||LTP688P|688|550|625|500|2806CE18TAG1A|LTP354S500	195	235	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | genlitec|2806CE18TAG1A|||FREQUENCY|50HZ|PHASE&WIRES|3PHASE,4WIRES|POWERFACTOR|08|PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|RATEDVOLTAGE|220/380V;230/400V;240/415V|RATEDSPEED|1500RPM|FUELTANKCA	164	204	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | lees-power|2806CE18TAG1A|||MODEL|LSP660S3	164	204	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | xinhengxin-fujian|2806CE18TAG1A|||XHXP480|480/600|528/660|50|2806CE18TAG1A|514|129|6|4100X15002100/4706|6058X2438X2896/7200	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | genlitec|2806CE18TAG1A||||GPP600S5|480KW/600KVA|528KW/660KVA|2806CE18TAG1A|129L/H|VIEWMODELS	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | waeta-fujian|2806CE18TAG1A|||WTAP660|660|528|600|480|2806CE18TAG1A|6L|181|PERKINSSERIESXLSX	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | yanan-power|2806CE18TAG1A|||YN660PE|660KVA|528KW|600KVA|480KW|2806CE18TAG1A|6|YN660PE	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | weiman-fujian|2806CE18TAG1A|||WTP660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|181|145:1|TC|MOREDATA	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | honto-power|2806CE18TAG1A|||BC480GF|480|600|864|2806CE18TAG1A|6|145×183|181|216|4100×1600×2200|4600	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | agg-fuzhou|2806CE18TAG1A|||P660E5|660/528|600/480|2806CE18TAG1A	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | jlmech-wuhan|2806CE18TAG1A|||JL480GF|480|600|864|2806CE18TAG1A|6|145*183|181|62|216|4100*1600*2200|4600	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | liangzi-yangzhou|2806CE18TAG1A|||LZP480|480/600|珀金斯|2806CE18TAG1A|6L|181|62|≤216|3600*1400*2100|4500|详细参数	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | kangwo-guangdong|2806CE18TAG1A|||GKW480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|获取	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | bdadl-shanghai|2806CE18TAG1A|||BDAP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | fukangsi-yangzhou|2806CE18TAG1A|||FKSP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | genlitec|2806CE18TAG1A||||GPP625S6|500KW/625KVA|550KW/688KVA|2806CE18TAG1A|130L/H|VIEWMODELS	155	195	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | lees-power|2806CE18TAG1A|||LSP700S36|687|625|550|500|2806CE18TAG1A|PDF	155	195	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | waeta-fujian|2806CE18TAG1A|||WTAP688|688|550|625|500|2806CE18TAG1A|6L|181|PERKINSSERIESXLSX	155	195	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | wiseke-taizhou|2806CE18TAG1A|||WDL550P2|625/500|6875/550|2806CE18TAG1A|598|6|145×183|4100×1600×2200|4600|	155	195	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | agg-fuzhou|2806CE18TAG1A|||P688E6|688/550|625/500|2806CE18TAG1A	155	195	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400201825#0 | previa-ningde|2806CE18TAG1A|||PR480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500	144	184	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825	272	312	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | acepow-fuan|2806CE18TAG1A|HCI544E||50HZ|480|591|PERKINS|2806CE18TAG1A|514|HCI544E	269	309	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200	267	307	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200|	267	307	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | kaihua-genset|2806CE18TAG1A|HCI544E1||HC660GF|660|600|2806CE18TAG1A|HCI544E1|3600*1400*2100|5030*1860*2550|DOWNLOAD	267	307	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | fdk-energy|2806CE18TAG1A|S5L1DE4||P660E/H1CONTACT|660KVA/528KW|600KVA/480KW|2806CE18TAG1A|PERKINSCHINA|STAMFORDS5L1DE4|CLICKHERE|DOWNLOAD	267	307	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | bobig-power|2806CE18TAG1A|BWC5F||BP605|440|550|484|605|2806CE18TAG1AMADEINUSA|473|BWC5F|3600*1500*2460|4500*1810*2360	259	299	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | kaihua-genset|2806CE18TAG1A|||KH450GF|61875|495|5625|450|2806CE18TAG1A|3960×1532X2100|4298	216	256	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | wintpower|2806CE18TAG1A|||WTP660|660/528|600/480|129|2806CE18TAG1A|6L|181|24|628|ECM|3430*1570*2090|4382	214	254	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|3500×1540×2050|3813	214	254	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | jiuan-power|2806CE18TAG1A|||MODEL|CDP650KVA|PRIMEPOWER|585KVA/468KW|STANDBYPOWER|650KVA/520KW|FREQUENCY/SPEED|50HZ/1500RPM,60HZ/1800RPM|PHASEWIRES|3PHASE4WIRE|POWERFACTOR|08(LAGGING)|ENGINEMODEL|PERKI	212	252	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | westinpower|2806CE18TAG1A|||TP660|650|520|591|473|2806CE18TAG1A|181|129|3465*1548*1980|6058*2438*2591	211	251	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | kaichen-jiangsu|2806CE18TAG1A|||KCP650GF|650|520|591|473|2806CE18TAG1A|3780*1536*2180|4555	211	251	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | powerzoo|2806CE18TAG1A||MODEL:P590P5PRIMEPOWER(KW/KVA):472/590STANDBYPOWER(KW/KVA):520/650ENGINE:2806CE18TAG1AFREQUENCY:50HZFUELCONS100%(L/H):123ENGINEMODEL:2806CE18TAG1APROTECTIONGRADE:IP23	211	251	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | kaihua-genset|2806CE18TAG1A|||KH480GF|660|528|600|480|2806CE18TAG1A|3960X1532X2100|4298	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | gordon-power|2806CE18TAG1A|||GDP660|480|600|528|660|2806CE18TAG1A|1500|532|129|6L145×183|181|335×154×202|500×180×253	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | kaichen-jiangsu|2806CE18TAG1A|||PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|ENGINEMODEL|PERKINS2806CE18TAG1A|ENGINETYPE|6CYLINDER,INLINE|DISPLACEMENT|181L	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|1266|2806CE18TAG1A|3600X1450X2100|5400	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|2806CE18TAG1A|3600X1450X2100|5200X1450X2280|5400	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | victory-generator|2806CE18TAG1A|||V530P|50|480|600|530|663|2806A/CE18TAG1A|123|6|145|183|62|61|3750*1550*2080|4382	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | rise-power|2806CE18TAG1A|||RPM480|600|480|660|528|2806CE18TAG1A|6L|18|<1266|62|3500*1540*2050|3800|4700*1980*2200|5990	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | voltgent|2806CE18TAG1A|||VP6605|660|528|600|480|PERKINS|2806CE18TAG1A|[EN][RU][ES][PT]	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | ettes-power|2806CE18TAG1A|||EP660|480|600|528|660|2806CE18TAG1A|TBA|6L|TBA|3600*1400*2100|4500|	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|4700×1983×2200|5993	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | longkai-power|2806CE18TAG1A|||LG480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500|	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | minsun-motor|2806CE18TAG1A|SYA354E||GFP600|600|480|2806CE18TAG1A|SYA354E	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | generatordieselchina|2806CE18TAG1A|||RP600D5/S|528/660|480/600|2806CE18TAG1A|896/1194|DETAILS→	194	234	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | meao-jiangsu|2806CE18TAG1A|HCI544E||MP480GF|660|528|600|480|2806CE18TAG1A|HCI544E|3960X1535X2100|4298	177	217	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | kachai-hangzhou|2806CE18TAG1A|HCI544E||SPU480E|600|660|480|528|2806CE18TAG1A|ECM|K354E|HCI544E|3580X1700X2190|4600|4900*1800*2350|5700	177	217	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | awt-aiweite|2806CE18TAG1A|||AWTP520|473|591|520|650|2806CE18TAG1A|4100*1600*2200|4600|4900*2000*2500|6600	171	211	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | mecca-power|2806CE18TAG1A|||MC660P|660|528|600|480|2806CE18TAG1A|USA|123|6L|181|ECM|3230×1550×2050|4600	169	209	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | world-power-fuzhou|2806CE18TAG1A|||WDPGP600|480|600|528|660|2806CE18TAG1A|6|E|	169	209	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | xingguang-jiangsu|2806CE18TAG1A|||XG660S3|660|600|PERKINS|2806CE18TAG1A|PDF	169	209	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | runda-fujian|2806CE18TAG1A|||MP660|480|600|528|660|2806CE18TAG1A|	169	209	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | jianghao-genset|2806CE18TAG1A|||JHP480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|CLICK	169	209	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | jinlongteng-fujian|2806CE18TAG1A|S5L1SE4||JPE660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|48|61|181|145:1|JLT544E|S5L1SE4|4900*2000*2150|6000|3400*1600*2100|4500	162	202	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | landtop-fuzhou|2806CE18TAG1A|LTP354S480||LTP660P|660|528|600|480|2806CE18TAG1A(USA/EU)|LTP354S480	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | gtl-power|2806CE18TAG1A|||PW591T5|591|473|650|520|2806CE18TAG1A	126	166	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | genlitec|2806CE18TAG1A|||FREQUENCY|50HZ|PHASE&WIRES|3PHASE,4WIRES|POWERFACTOR|08|PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|RATEDVOLTAGE|220/380V;230/400V;240/415V|RATEDSPEED|1500RPM|FUELTANKCA	124	164	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | lees-power|2806CE18TAG1A|||MODEL|LSP660S3	124	164	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | walter-yangzhou|2806CE18TAG1A|||WETP650|650|591|PERKINS|2806CE18TAG1A|3780*1536*2180	121	161	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | walter-yangzhou|2806CE18TAG1A|||WET520|650|520|591|473|2806CE18TAG1A|3780*1536*2180	121	161	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | lees-power|2806CE18TAG1A|||LSP660S3|650|591|520|473|2806CE18TAG1A|PDF	121	161	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | mamo-power|2806CE18TAG1A|||TP650|473|591|520|650|2806CE18TAG1A|514|O|O|O	121	161	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | wiseke-taizhou|2806CE18TAG1A|||WDL520P1|59125/473|650/520|2806CE18TAG1A|514/565|6|145×183|4100×1600×2200|4600|	121	161	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | keypower|2806CE18TAG1A||FUELCONSL/H(100%):FREQUENCY:50HZMODEL:KPP590PPRIMEPOWER(KW/KVA):472/590STANDBYPOWER(KW/KVA):520/650FUELCONS100%(L/H):129ENGINEMODEL:2806CE18TAG1APROTECTIONGRADE:IP23	121	161	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | xinhengxin-fujian|2806CE18TAG1A|||XHXP480|480/600|528/660|50|2806CE18TAG1A|514|129|6|4100X15002100/4706|6058X2438X2896/7200	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | genlitec|2806CE18TAG1A||||GPP600S5|480KW/600KVA|528KW/660KVA|2806CE18TAG1A|129L/H|VIEWMODELS	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | waeta-fujian|2806CE18TAG1A|||WTAP660|660|528|600|480|2806CE18TAG1A|6L|181|PERKINSSERIESXLSX	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | yanan-power|2806CE18TAG1A|||YN660PE|660KVA|528KW|600KVA|480KW|2806CE18TAG1A|6|YN660PE	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | weiman-fujian|2806CE18TAG1A|||WTP660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|181|145:1|TC|MOREDATA	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | honto-power|2806CE18TAG1A|||BC480GF|480|600|864|2806CE18TAG1A|6|145×183|181|216|4100×1600×2200|4600	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | agg-fuzhou|2806CE18TAG1A|||P660E5|660/528|600/480|2806CE18TAG1A	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | jlmech-wuhan|2806CE18TAG1A|||JL480GF|480|600|864|2806CE18TAG1A|6|145*183|181|62|216|4100*1600*2200|4600	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | liangzi-yangzhou|2806CE18TAG1A|||LZP480|480/600|珀金斯|2806CE18TAG1A|6L|181|62|≤216|3600*1400*2100|4500|详细参数	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | kangwo-guangdong|2806CE18TAG1A|||GKW480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|获取	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | bdadl-shanghai|2806CE18TAG1A|||BDAP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | fukangsi-yangzhou|2806CE18TAG1A|||FKSP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | previa-ningde|2806CE18TAG1A|||PR480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500	104	144	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400254417#0 | long-gen|2806CE18TAG1A|LSA473L9||LGPL660|480|600|528|660|2806CE18TAG1A|LSA473L9|WHI5E|3500*1600*2200|4600|4600*2100*2450|5800|DOWNLOAD	-129	-89	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825	322	362	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | acepow-fuan|2806CE18TAG1A|HCI544E||50HZ|480|591|PERKINS|2806CE18TAG1A|514|HCI544E	319	359	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200	317	357	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200|	317	357	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | kaihua-genset|2806CE18TAG1A|HCI544E1||HC660GF|660|600|2806CE18TAG1A|HCI544E1|3600*1400*2100|5030*1860*2550|DOWNLOAD	317	357	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | fdk-energy|2806CE18TAG1A|S5L1DE4||P660E/H1CONTACT|660KVA/528KW|600KVA/480KW|2806CE18TAG1A|PERKINSCHINA|STAMFORDS5L1DE4|CLICKHERE|DOWNLOAD	317	357	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | bobig-power|2806CE18TAG1A|BWC5F||BP605|440|550|484|605|2806CE18TAG1AMADEINUSA|473|BWC5F|3600*1500*2460|4500*1810*2360	279	319	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | kaihua-genset|2806CE18TAG1A|||KH450GF|61875|495|5625|450|2806CE18TAG1A|3960×1532X2100|4298	236	276	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | wintpower|2806CE18TAG1A|||WTP660|660/528|600/480|129|2806CE18TAG1A|6L|181|24|628|ECM|3430*1570*2090|4382	234	274	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|3500×1540×2050|3813	234	274	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | jiuan-power|2806CE18TAG1A|||MODEL|CDP650KVA|PRIMEPOWER|585KVA/468KW|STANDBYPOWER|650KVA/520KW|FREQUENCY/SPEED|50HZ/1500RPM,60HZ/1800RPM|PHASEWIRES|3PHASE4WIRE|POWERFACTOR|08(LAGGING)|ENGINEMODEL|PERKI	232	272	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | westinpower|2806CE18TAG1A|||TP660|650|520|591|473|2806CE18TAG1A|181|129|3465*1548*1980|6058*2438*2591	231	271	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | kaichen-jiangsu|2806CE18TAG1A|||KCP650GF|650|520|591|473|2806CE18TAG1A|3780*1536*2180|4555	231	271	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | kaihua-genset|2806CE18TAG1A|||KH480GF|660|528|600|480|2806CE18TAG1A|3960X1532X2100|4298	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | kaichen-jiangsu|2806CE18TAG1A|||PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|ENGINEMODEL|PERKINS2806CE18TAG1A|ENGINETYPE|6CYLINDER,INLINE|DISPLACEMENT|181L	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|1266|2806CE18TAG1A|3600X1450X2100|5400	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|2806CE18TAG1A|3600X1450X2100|5200X1450X2280|5400	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | rise-power|2806CE18TAG1A|||RPM480|600|480|660|528|2806CE18TAG1A|6L|18|<1266|62|3500*1540*2050|3800|4700*1980*2200|5990	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | voltgent|2806CE18TAG1A|||VP6605|660|528|600|480|PERKINS|2806CE18TAG1A|[EN][RU][ES][PT]	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | ettes-power|2806CE18TAG1A|||EP660|480|600|528|660|2806CE18TAG1A|TBA|6L|TBA|3600*1400*2100|4500|	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|4700×1983×2200|5993	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | longkai-power|2806CE18TAG1A|||LG480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500|	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | minsun-motor|2806CE18TAG1A|SYA354E||GFP600|600|480|2806CE18TAG1A|SYA354E	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | meao-jiangsu|2806CE18TAG1A|HCI544E||MP480GF|660|528|600|480|2806CE18TAG1A|HCI544E|3960X1535X2100|4298	227	267	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | kachai-hangzhou|2806CE18TAG1A|HCI544E||SPU480E|600|660|480|528|2806CE18TAG1A|ECM|K354E|HCI544E|3580X1700X2190|4600|4900*1800*2350|5700	227	267	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | long-gen|2806CE18TAG1A|LSA473L9||LGPL660|480|600|528|660|2806CE18TAG1A|LSA473L9|WHI5E|3500*1600*2200|4600|4600*2100*2450|5800|DOWNLOAD	221	261	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | generatordieselchina|2806CE18TAG1A|||RP600D5/S|528/660|480/600|2806CE18TAG1A|896/1194|DETAILS→	214	254	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | awt-aiweite|2806CE18TAG1A|||AWTP520|473|591|520|650|2806CE18TAG1A|4100*1600*2200|4600|4900*2000*2500|6600	191	231	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | mecca-power|2806CE18TAG1A|||MC660P|660|528|600|480|2806CE18TAG1A|USA|123|6L|181|ECM|3230×1550×2050|4600	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | world-power-fuzhou|2806CE18TAG1A|||WDPGP600|480|600|528|660|2806CE18TAG1A|6|E|	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | xingguang-jiangsu|2806CE18TAG1A|||XG660S3|660|600|PERKINS|2806CE18TAG1A|PDF	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | runda-fujian|2806CE18TAG1A|||MP660|480|600|528|660|2806CE18TAG1A|	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | jianghao-genset|2806CE18TAG1A|||JHP480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|CLICK	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | jinlongteng-fujian|2806CE18TAG1A|S5L1SE4||JPE660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|48|61|181|145:1|JLT544E|S5L1SE4|4900*2000*2150|6000|3400*1600*2100|4500	182	222	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | landtop-fuzhou|2806CE18TAG1A|LTP354S480||LTP660P|660|528|600|480|2806CE18TAG1A(USA/EU)|LTP354S480	179	219	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | gtl-power|2806CE18TAG1A|||PW591T5|591|473|650|520|2806CE18TAG1A	146	186	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | genlitec|2806CE18TAG1A|||FREQUENCY|50HZ|PHASE&WIRES|3PHASE,4WIRES|POWERFACTOR|08|PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|RATEDVOLTAGE|220/380V;230/400V;240/415V|RATEDSPEED|1500RPM|FUELTANKCA	144	184	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | walter-yangzhou|2806CE18TAG1A|||WETP650|650|591|PERKINS|2806CE18TAG1A|3780*1536*2180	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | walter-yangzhou|2806CE18TAG1A|||WET520|650|520|591|473|2806CE18TAG1A|3780*1536*2180	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | lees-power|2806CE18TAG1A|||LSP660S3|650|591|520|473|2806CE18TAG1A|PDF	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | mamo-power|2806CE18TAG1A|||TP650|473|591|520|650|2806CE18TAG1A|514|O|O|O	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | wiseke-taizhou|2806CE18TAG1A|||WDL520P1|59125/473|650/520|2806CE18TAG1A|514/565|6|145×183|4100×1600×2200|4600|	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | xinhengxin-fujian|2806CE18TAG1A|||XHXP480|480/600|528/660|50|2806CE18TAG1A|514|129|6|4100X15002100/4706|6058X2438X2896/7200	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | waeta-fujian|2806CE18TAG1A|||WTAP660|660|528|600|480|2806CE18TAG1A|6L|181|PERKINSSERIESXLSX	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | yanan-power|2806CE18TAG1A|||YN660PE|660KVA|528KW|600KVA|480KW|2806CE18TAG1A|6|YN660PE	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | weiman-fujian|2806CE18TAG1A|||WTP660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|181|145:1|TC|MOREDATA	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | honto-power|2806CE18TAG1A|||BC480GF|480|600|864|2806CE18TAG1A|6|145×183|181|216|4100×1600×2200|4600	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | agg-fuzhou|2806CE18TAG1A|||P660E5|660/528|600/480|2806CE18TAG1A	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | jlmech-wuhan|2806CE18TAG1A|||JL480GF|480|600|864|2806CE18TAG1A|6|145*183|181|62|216|4100*1600*2200|4600	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | liangzi-yangzhou|2806CE18TAG1A|||LZP480|480/600|珀金斯|2806CE18TAG1A|6L|181|62|≤216|3600*1400*2100|4500|详细参数	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | kangwo-guangdong|2806CE18TAG1A|||GKW480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|获取	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | bdadl-shanghai|2806CE18TAG1A|||BDAP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | fukangsi-yangzhou|2806CE18TAG1A|||FKSP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400367041#0 | previa-ningde|2806CE18TAG1A|||PR480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500	124	164	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400429887#0 | comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	239	279	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825	392	432	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200	387	427	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200|	387	427	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | fdk-energy|2806CE18TAG1A|S5L1DE4||P660E/H1CONTACT|660KVA/528KW|600KVA/480KW|2806CE18TAG1A|PERKINSCHINA|STAMFORDS5L1DE4|CLICKHERE|DOWNLOAD	387	427	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | kaihua-genset|2806CE18TAG1A|HCI544E1||HC660GF|660|600|2806CE18TAG1A|HCI544E1|3600*1400*2100|5030*1860*2550|DOWNLOAD	357	397	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | sanq-power|2806CE18TAG1A|HCI544D||SQP6886|550/688|500/625|2806CE18TAG1A|HCI544D|USA|3680|5911|3500×1540×2050|4700×1983×2200|	353	393	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | meao-jiangsu|2806CE18TAG1A|HCI544E||MP480GF|660|528|600|480|2806CE18TAG1A|HCI544E|3960X1535X2100|4298	297	337	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | kachai-hangzhou|2806CE18TAG1A|HCI544E||SPU480E|600|660|480|528|2806CE18TAG1A|ECM|K354E|HCI544E|3580X1700X2190|4600|4900*1800*2350|5700	297	337	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | long-gen|2806CE18TAG1A|LSA473L9||LGPL660|480|600|528|660|2806CE18TAG1A|LSA473L9|WHI5E|3500*1600*2200|4600|4600*2100*2450|5800|DOWNLOAD	291	331	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | wintpower|2806CE18TAG1A|||WTP660|660/528|600/480|129|2806CE18TAG1A|6L|181|24|628|ECM|3430*1570*2090|4382	254	294	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|3500×1540×2050|3813	254	294	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | kaihua-genset|2806CE18TAG1A|||KH480GF|660|528|600|480|2806CE18TAG1A|3960X1532X2100|4298	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | gordon-power|2806CE18TAG1A|||GDP660|480|600|528|660|2806CE18TAG1A|1500|532|129|6L145×183|181|335×154×202|500×180×253	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | kaichen-jiangsu|2806CE18TAG1A|||PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|ENGINEMODEL|PERKINS2806CE18TAG1A|ENGINETYPE|6CYLINDER,INLINE|DISPLACEMENT|181L	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|1266|2806CE18TAG1A|3600X1450X2100|5400	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|2806CE18TAG1A|3600X1450X2100|5200X1450X2280|5400	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | victory-generator|2806CE18TAG1A|||V530P|50|480|600|530|663|2806A/CE18TAG1A|123|6|145|183|62|61|3750*1550*2080|4382	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | rise-power|2806CE18TAG1A|||RPM480|600|480|660|528|2806CE18TAG1A|6L|18|<1266|62|3500*1540*2050|3800|4700*1980*2200|5990	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | voltgent|2806CE18TAG1A|||VP6605|660|528|600|480|PERKINS|2806CE18TAG1A|[EN][RU][ES][PT]	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | ettes-power|2806CE18TAG1A|||EP660|480|600|528|660|2806CE18TAG1A|TBA|6L|TBA|3600*1400*2100|4500|	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|4700×1983×2200|5993	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | longkai-power|2806CE18TAG1A|||LG480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500|	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | minsun-motor|2806CE18TAG1A|SYA354E||GFP600|600|480|2806CE18TAG1A|SYA354E	249	289	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | westinpower|2806CE18TAG1A|||TP690|687|550|625|500|2806CE18TAG1A|1813|130|3352*1536*1957|6058*2438*2591	245	285	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | westinpower|2806CE18TAG1A|||TP690|673|538|625|500|2806CE18TAG1A|1813|130|3440*1540*1960|6058*2438*2591	245	285	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | voltgent|2806CE18TAG1A|||VP6886|688|550|625|500|PERKINS|2806CE18TAG1A|[EN][RU][ES][PT]	245	285	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | gordon-power|2806CE18TAG1A|||GDP688|500|625|550|3875|2806CE18TAG1A|1800|568|130|6L145×183|181|335×154×202|500×180×253	245	285	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | kaihua-genset|2806CE18TAG1A|||KH500GF|715|572|650|500|2806CE18TAG1A|3960×1532X2100|4453	241	281	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | generatordieselchina|2806CE18TAG1A|||RP600D5/S|528/660|480/600|2806CE18TAG1A|896/1194|DETAILS→	234	274	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | mecca-power|2806CE18TAG1A|||MC660P|660|528|600|480|2806CE18TAG1A|USA|123|6L|181|ECM|3230×1550×2050|4600	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | world-power-fuzhou|2806CE18TAG1A|||WDPGP600|480|600|528|660|2806CE18TAG1A|6|E|	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | xingguang-jiangsu|2806CE18TAG1A|||XG660S3|660|600|PERKINS|2806CE18TAG1A|PDF	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | runda-fujian|2806CE18TAG1A|||MP660|480|600|528|660|2806CE18TAG1A|	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | jianghao-genset|2806CE18TAG1A|||JHP480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|CLICK	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | xingguang-jiangsu|2806CE18TAG1A|||XG700S36|700||PERKINS|2806CE18TAG1A|PDF	203	243	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | xingguang-jiangsu|2806CE18TAG1A|||XG700S36|700|560|||2806CE18TAG1A|	203	243	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | jinlongteng-fujian|2806CE18TAG1A|S5L1SE4||JPE660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|48|61|181|145:1|JLT544E|S5L1SE4|4900*2000*2150|6000|3400*1600*2100|4500	202	242	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | landtop-fuzhou|2806CE18TAG1A|LTP354S480||LTP660P|660|528|600|480|2806CE18TAG1A(USA/EU)|LTP354S480	199	239	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | landtop-fuzhou|2806CE18TAG1A|LTP354S500||LTP688P|688|550|625|500|2806CE18TAG1A|LTP354S500	195	235	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | genlitec|2806CE18TAG1A|||FREQUENCY|50HZ|PHASE&WIRES|3PHASE,4WIRES|POWERFACTOR|08|PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|RATEDVOLTAGE|220/380V;230/400V;240/415V|RATEDSPEED|1500RPM|FUELTANKCA	164	204	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | lees-power|2806CE18TAG1A|||MODEL|LSP660S3	164	204	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | xinhengxin-fujian|2806CE18TAG1A|||XHXP480|480/600|528/660|50|2806CE18TAG1A|514|129|6|4100X15002100/4706|6058X2438X2896/7200	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | genlitec|2806CE18TAG1A||||GPP600S5|480KW/600KVA|528KW/660KVA|2806CE18TAG1A|129L/H|VIEWMODELS	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | waeta-fujian|2806CE18TAG1A|||WTAP660|660|528|600|480|2806CE18TAG1A|6L|181|PERKINSSERIESXLSX	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | yanan-power|2806CE18TAG1A|||YN660PE|660KVA|528KW|600KVA|480KW|2806CE18TAG1A|6|YN660PE	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | weiman-fujian|2806CE18TAG1A|||WTP660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|181|145:1|TC|MOREDATA	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | honto-power|2806CE18TAG1A|||BC480GF|480|600|864|2806CE18TAG1A|6|145×183|181|216|4100×1600×2200|4600	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | agg-fuzhou|2806CE18TAG1A|||P660E5|660/528|600/480|2806CE18TAG1A	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | jlmech-wuhan|2806CE18TAG1A|||JL480GF|480|600|864|2806CE18TAG1A|6|145*183|181|62|216|4100*1600*2200|4600	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | liangzi-yangzhou|2806CE18TAG1A|||LZP480|480/600|珀金斯|2806CE18TAG1A|6L|181|62|≤216|3600*1400*2100|4500|详细参数	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | kangwo-guangdong|2806CE18TAG1A|||GKW480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|获取	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | bdadl-shanghai|2806CE18TAG1A|||BDAP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | fukangsi-yangzhou|2806CE18TAG1A|||FKSP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | genlitec|2806CE18TAG1A||||GPP625S6|500KW/625KVA|550KW/688KVA|2806CE18TAG1A|130L/H|VIEWMODELS	155	195	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | lees-power|2806CE18TAG1A|||LSP700S36|687|625|550|500|2806CE18TAG1A|PDF	155	195	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | waeta-fujian|2806CE18TAG1A|||WTAP688|688|550|625|500|2806CE18TAG1A|6L|181|PERKINSSERIESXLSX	155	195	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | wiseke-taizhou|2806CE18TAG1A|||WDL550P2|625/500|6875/550|2806CE18TAG1A|598|6|145×183|4100×1600×2200|4600|	155	195	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | agg-fuzhou|2806CE18TAG1A|||P688E6|688/550|625/500|2806CE18TAG1A	155	195	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400433961#0 | previa-ningde|2806CE18TAG1A|||PR480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500	144	184	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | bobig-power|2806CE18TAG1A|BWC5F||BP605|440|550|484|605|2806CE18TAG1AMADEINUSA|473|BWC5F|3600*1500*2460|4500*1810*2360	279	319	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | kaihua-genset|2806CE18TAG1A|||KH450GF|61875|495|5625|450|2806CE18TAG1A|3960×1532X2100|4298	236	276	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | wintpower|2806CE18TAG1A|||WTP660|660/528|600/480|129|2806CE18TAG1A|6L|181|24|628|ECM|3430*1570*2090|4382	234	274	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|3500×1540×2050|3813	234	274	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | jiuan-power|2806CE18TAG1A|||MODEL|CDP650KVA|PRIMEPOWER|585KVA/468KW|STANDBYPOWER|650KVA/520KW|FREQUENCY/SPEED|50HZ/1500RPM,60HZ/1800RPM|PHASEWIRES|3PHASE4WIRE|POWERFACTOR|08(LAGGING)|ENGINEMODEL|PERKI	232	272	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | westinpower|2806CE18TAG1A|||TP660|650|520|591|473|2806CE18TAG1A|181|129|3465*1548*1980|6058*2438*2591	231	271	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | kaichen-jiangsu|2806CE18TAG1A|||KCP650GF|650|520|591|473|2806CE18TAG1A|3780*1536*2180|4555	231	271	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | kaihua-genset|2806CE18TAG1A|||KH480GF|660|528|600|480|2806CE18TAG1A|3960X1532X2100|4298	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | kaichen-jiangsu|2806CE18TAG1A|||PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|ENGINEMODEL|PERKINS2806CE18TAG1A|ENGINETYPE|6CYLINDER,INLINE|DISPLACEMENT|181L	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|1266|2806CE18TAG1A|3600X1450X2100|5400	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|2806CE18TAG1A|3600X1450X2100|5200X1450X2280|5400	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | rise-power|2806CE18TAG1A|||RPM480|600|480|660|528|2806CE18TAG1A|6L|18|<1266|62|3500*1540*2050|3800|4700*1980*2200|5990	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | voltgent|2806CE18TAG1A|||VP6605|660|528|600|480|PERKINS|2806CE18TAG1A|[EN][RU][ES][PT]	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | ettes-power|2806CE18TAG1A|||EP660|480|600|528|660|2806CE18TAG1A|TBA|6L|TBA|3600*1400*2100|4500|	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|4700×1983×2200|5993	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | longkai-power|2806CE18TAG1A|||LG480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500|	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | minsun-motor|2806CE18TAG1A|SYA354E||GFP600|600|480|2806CE18TAG1A|SYA354E	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | awt-aiweite|2806CE18TAG1A|||AWTP520|473|591|520|650|2806CE18TAG1A|4100*1600*2200|4600|4900*2000*2500|6600	191	231	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | mecca-power|2806CE18TAG1A|||MC660P|660|528|600|480|2806CE18TAG1A|USA|123|6L|181|ECM|3230×1550×2050|4600	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | world-power-fuzhou|2806CE18TAG1A|||WDPGP600|480|600|528|660|2806CE18TAG1A|6|E|	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | xingguang-jiangsu|2806CE18TAG1A|||XG660S3|660|600|PERKINS|2806CE18TAG1A|PDF	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | runda-fujian|2806CE18TAG1A|||MP660|480|600|528|660|2806CE18TAG1A|	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | jianghao-genset|2806CE18TAG1A|||JHP480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|CLICK	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | landtop-fuzhou|2806CE18TAG1A|LTP354S480||LTP660P|660|528|600|480|2806CE18TAG1A(USA/EU)|LTP354S480	179	219	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | gtl-power|2806CE18TAG1A|||PW591T5|591|473|650|520|2806CE18TAG1A	146	186	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | genlitec|2806CE18TAG1A|||FREQUENCY|50HZ|PHASE&WIRES|3PHASE,4WIRES|POWERFACTOR|08|PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|RATEDVOLTAGE|220/380V;230/400V;240/415V|RATEDSPEED|1500RPM|FUELTANKCA	144	184	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | walter-yangzhou|2806CE18TAG1A|||WETP650|650|591|PERKINS|2806CE18TAG1A|3780*1536*2180	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | walter-yangzhou|2806CE18TAG1A|||WET520|650|520|591|473|2806CE18TAG1A|3780*1536*2180	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | lees-power|2806CE18TAG1A|||LSP660S3|650|591|520|473|2806CE18TAG1A|PDF	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | mamo-power|2806CE18TAG1A|||TP650|473|591|520|650|2806CE18TAG1A|514|O|O|O	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | wiseke-taizhou|2806CE18TAG1A|||WDL520P1|59125/473|650/520|2806CE18TAG1A|514/565|6|145×183|4100×1600×2200|4600|	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | xinhengxin-fujian|2806CE18TAG1A|||XHXP480|480/600|528/660|50|2806CE18TAG1A|514|129|6|4100X15002100/4706|6058X2438X2896/7200	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | waeta-fujian|2806CE18TAG1A|||WTAP660|660|528|600|480|2806CE18TAG1A|6L|181|PERKINSSERIESXLSX	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | yanan-power|2806CE18TAG1A|||YN660PE|660KVA|528KW|600KVA|480KW|2806CE18TAG1A|6|YN660PE	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | agg-power|2806CE18TAG1A||600/480	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | weiman-fujian|2806CE18TAG1A|||WTP660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|181|145:1|TC|MOREDATA	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | honto-power|2806CE18TAG1A|||BC480GF|480|600|864|2806CE18TAG1A|6|145×183|181|216|4100×1600×2200|4600	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | conductorjasa|2806CE18TAG1A|||PJPS600WP2806CE18TAG1A|2806CE18TAG1A|600|660	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | agg-fuzhou|2806CE18TAG1A|||P660E5|660/528|600/480|2806CE18TAG1A	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | jlmech-wuhan|2806CE18TAG1A|||JL480GF|480|600|864|2806CE18TAG1A|6|145*183|181|62|216|4100*1600*2200|4600	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | liangzi-yangzhou|2806CE18TAG1A|||LZP480|480/600|珀金斯|2806CE18TAG1A|6L|181|62|≤216|3600*1400*2100|4500|详细参数	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | kangwo-guangdong|2806CE18TAG1A|||GKW480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|获取	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | bdadl-shanghai|2806CE18TAG1A|||BDAP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | fukangsi-yangzhou|2806CE18TAG1A|||FKSP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | previa-ningde|2806CE18TAG1A|||PR480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500	124	164	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | kaihua-genset|2806CE18TAG1A|HCI544E1||HC660GF|660|600|2806CE18TAG1A|HCI544E1|3600*1400*2100|5030*1860*2550|DOWNLOAD	337	377	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | long-gen|2806CE18TAG1A|LSA473L9||LGPL660|480|600|528|660|2806CE18TAG1A|LSA473L9|WHI5E|3500*1600*2200|4600|4600*2100*2450|5800|DOWNLOAD	271	311	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | jinlongteng-fujian|2806CE18TAG1A|S5L1SE4||JPE660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|48|61|181|145:1|JLT544E|S5L1SE4|4900*2000*2150|6000|3400*1600*2100|4500	182	222	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825	42	82	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | acepow-fuan|2806CE18TAG1A|HCI544E||50HZ|480|591|PERKINS|2806CE18TAG1A|514|HCI544E	39	79	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200	37	77	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200|	37	77	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | fdk-energy|2806CE18TAG1A|S5L1DE4||P660E/H1CONTACT|660KVA/528KW|600KVA/480KW|2806CE18TAG1A|PERKINSCHINA|STAMFORDS5L1DE4|CLICKHERE|DOWNLOAD	37	77	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | meao-jiangsu|2806CE18TAG1A|HCI544E||MP480GF|660|528|600|480|2806CE18TAG1A|HCI544E|3960X1535X2100|4298	-53	-13	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2400564384#0 | kachai-hangzhou|2806CE18TAG1A|HCI544E||SPU480E|600|660|480|528|2806CE18TAG1A|ECM|K354E|HCI544E|3580X1700X2190|4600|4900*1800*2350|5700	-53	-13	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500039578#0 | agg-power|2806CE18TAG1A||P660E5INDUSTRIALRANGEPOWEREDBYPERKINS	150	190	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500039578#0 | agg-power|2806CE18TAG1A||600/480	150	190	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825	302	342	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | acepow-fuan|2806CE18TAG1A|HCI544E||50HZ|480|591|PERKINS|2806CE18TAG1A|514|HCI544E	299	339	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200	297	337	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200|	297	337	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | kaihua-genset|2806CE18TAG1A|HCI544E1||HC660GF|660|600|2806CE18TAG1A|HCI544E1|3600*1400*2100|5030*1860*2550|DOWNLOAD	297	337	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | fdk-energy|2806CE18TAG1A|S5L1DE4||P660E/H1CONTACT|660KVA/528KW|600KVA/480KW|2806CE18TAG1A|PERKINSCHINA|STAMFORDS5L1DE4|CLICKHERE|DOWNLOAD	297	337	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | bobig-power|2806CE18TAG1A|BWC5F||BP605|440|550|484|605|2806CE18TAG1AMADEINUSA|473|BWC5F|3600*1500*2460|4500*1810*2360	259	299	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | kaihua-genset|2806CE18TAG1A|||KH450GF|61875|495|5625|450|2806CE18TAG1A|3960×1532X2100|4298	216	256	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | wintpower|2806CE18TAG1A|||WTP660|660/528|600/480|129|2806CE18TAG1A|6L|181|24|628|ECM|3430*1570*2090|4382	214	254	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|3500×1540×2050|3813	214	254	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | jiuan-power|2806CE18TAG1A|||MODEL|CDP650KVA|PRIMEPOWER|585KVA/468KW|STANDBYPOWER|650KVA/520KW|FREQUENCY/SPEED|50HZ/1500RPM,60HZ/1800RPM|PHASEWIRES|3PHASE4WIRE|POWERFACTOR|08(LAGGING)|ENGINEMODEL|PERKI	212	252	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | westinpower|2806CE18TAG1A|||TP660|650|520|591|473|2806CE18TAG1A|181|129|3465*1548*1980|6058*2438*2591	211	251	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | kaichen-jiangsu|2806CE18TAG1A|||KCP650GF|650|520|591|473|2806CE18TAG1A|3780*1536*2180|4555	211	251	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | kaihua-genset|2806CE18TAG1A|||KH480GF|660|528|600|480|2806CE18TAG1A|3960X1532X2100|4298	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | kaichen-jiangsu|2806CE18TAG1A|||PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|ENGINEMODEL|PERKINS2806CE18TAG1A|ENGINETYPE|6CYLINDER,INLINE|DISPLACEMENT|181L	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|1266|2806CE18TAG1A|3600X1450X2100|5400	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|2806CE18TAG1A|3600X1450X2100|5200X1450X2280|5400	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | rise-power|2806CE18TAG1A|||RPM480|600|480|660|528|2806CE18TAG1A|6L|18|<1266|62|3500*1540*2050|3800|4700*1980*2200|5990	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | voltgent|2806CE18TAG1A|||VP6605|660|528|600|480|PERKINS|2806CE18TAG1A|[EN][RU][ES][PT]	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | ettes-power|2806CE18TAG1A|||EP660|480|600|528|660|2806CE18TAG1A|TBA|6L|TBA|3600*1400*2100|4500|	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|4700×1983×2200|5993	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | longkai-power|2806CE18TAG1A|||LG480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500|	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | minsun-motor|2806CE18TAG1A|SYA354E||GFP600|600|480|2806CE18TAG1A|SYA354E	209	249	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | meao-jiangsu|2806CE18TAG1A|HCI544E||MP480GF|660|528|600|480|2806CE18TAG1A|HCI544E|3960X1535X2100|4298	207	247	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | kachai-hangzhou|2806CE18TAG1A|HCI544E||SPU480E|600|660|480|528|2806CE18TAG1A|ECM|K354E|HCI544E|3580X1700X2190|4600|4900*1800*2350|5700	207	247	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | long-gen|2806CE18TAG1A|LSA473L9||LGPL660|480|600|528|660|2806CE18TAG1A|LSA473L9|WHI5E|3500*1600*2200|4600|4600*2100*2450|5800|DOWNLOAD	201	241	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | generatordieselchina|2806CE18TAG1A|||RP600D5/S|528/660|480/600|2806CE18TAG1A|896/1194|DETAILS→	194	234	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | awt-aiweite|2806CE18TAG1A|||AWTP520|473|591|520|650|2806CE18TAG1A|4100*1600*2200|4600|4900*2000*2500|6600	171	211	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | mecca-power|2806CE18TAG1A|||MC660P|660|528|600|480|2806CE18TAG1A|USA|123|6L|181|ECM|3230×1550×2050|4600	169	209	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | world-power-fuzhou|2806CE18TAG1A|||WDPGP600|480|600|528|660|2806CE18TAG1A|6|E|	169	209	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | xingguang-jiangsu|2806CE18TAG1A|||XG660S3|660|600|PERKINS|2806CE18TAG1A|PDF	169	209	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | runda-fujian|2806CE18TAG1A|||MP660|480|600|528|660|2806CE18TAG1A|	169	209	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | jianghao-genset|2806CE18TAG1A|||JHP480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|CLICK	169	209	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | jinlongteng-fujian|2806CE18TAG1A|S5L1SE4||JPE660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|48|61|181|145:1|JLT544E|S5L1SE4|4900*2000*2150|6000|3400*1600*2100|4500	162	202	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | landtop-fuzhou|2806CE18TAG1A|LTP354S480||LTP660P|660|528|600|480|2806CE18TAG1A(USA/EU)|LTP354S480	159	199	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | gtl-power|2806CE18TAG1A|||PW591T5|591|473|650|520|2806CE18TAG1A	126	166	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | genlitec|2806CE18TAG1A|||FREQUENCY|50HZ|PHASE&WIRES|3PHASE,4WIRES|POWERFACTOR|08|PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|RATEDVOLTAGE|220/380V;230/400V;240/415V|RATEDSPEED|1500RPM|FUELTANKCA	124	164	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | walter-yangzhou|2806CE18TAG1A|||WETP650|650|591|PERKINS|2806CE18TAG1A|3780*1536*2180	121	161	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | walter-yangzhou|2806CE18TAG1A|||WET520|650|520|591|473|2806CE18TAG1A|3780*1536*2180	121	161	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | lees-power|2806CE18TAG1A|||LSP660S3|650|591|520|473|2806CE18TAG1A|PDF	121	161	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | mamo-power|2806CE18TAG1A|||TP650|473|591|520|650|2806CE18TAG1A|514|O|O|O	121	161	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | wiseke-taizhou|2806CE18TAG1A|||WDL520P1|59125/473|650/520|2806CE18TAG1A|514/565|6|145×183|4100×1600×2200|4600|	121	161	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | xinhengxin-fujian|2806CE18TAG1A|||XHXP480|480/600|528/660|50|2806CE18TAG1A|514|129|6|4100X15002100/4706|6058X2438X2896/7200	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | waeta-fujian|2806CE18TAG1A|||WTAP660|660|528|600|480|2806CE18TAG1A|6L|181|PERKINSSERIESXLSX	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | yanan-power|2806CE18TAG1A|||YN660PE|660KVA|528KW|600KVA|480KW|2806CE18TAG1A|6|YN660PE	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | weiman-fujian|2806CE18TAG1A|||WTP660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|181|145:1|TC|MOREDATA	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | honto-power|2806CE18TAG1A|||BC480GF|480|600|864|2806CE18TAG1A|6|145×183|181|216|4100×1600×2200|4600	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | agg-fuzhou|2806CE18TAG1A|||P660E5|660/528|600/480|2806CE18TAG1A	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | jlmech-wuhan|2806CE18TAG1A|||JL480GF|480|600|864|2806CE18TAG1A|6|145*183|181|62|216|4100*1600*2200|4600	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | liangzi-yangzhou|2806CE18TAG1A|||LZP480|480/600|珀金斯|2806CE18TAG1A|6L|181|62|≤216|3600*1400*2100|4500|详细参数	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | kangwo-guangdong|2806CE18TAG1A|||GKW480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|获取	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | bdadl-shanghai|2806CE18TAG1A|||BDAP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | fukangsi-yangzhou|2806CE18TAG1A|||FKSP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	119	159	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500042107#0 | previa-ningde|2806CE18TAG1A|||PR480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500	104	144	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | bobig-power|2806CE18TAG1A|BWC5F||BP605|440|550|484|605|2806CE18TAG1AMADEINUSA|473|BWC5F|3600*1500*2460|4500*1810*2360	279	319	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | kaihua-genset|2806CE18TAG1A|||KH450GF|61875|495|5625|450|2806CE18TAG1A|3960×1532X2100|4298	236	276	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | wintpower|2806CE18TAG1A|||WTP660|660/528|600/480|129|2806CE18TAG1A|6L|181|24|628|ECM|3430*1570*2090|4382	234	274	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|3500×1540×2050|3813	234	274	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | jiuan-power|2806CE18TAG1A|||MODEL|CDP650KVA|PRIMEPOWER|585KVA/468KW|STANDBYPOWER|650KVA/520KW|FREQUENCY/SPEED|50HZ/1500RPM,60HZ/1800RPM|PHASEWIRES|3PHASE4WIRE|POWERFACTOR|08(LAGGING)|ENGINEMODEL|PERKI	232	272	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | westinpower|2806CE18TAG1A|||TP660|650|520|591|473|2806CE18TAG1A|181|129|3465*1548*1980|6058*2438*2591	231	271	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | kaichen-jiangsu|2806CE18TAG1A|||KCP650GF|650|520|591|473|2806CE18TAG1A|3780*1536*2180|4555	231	271	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | kaihua-genset|2806CE18TAG1A|||KH480GF|660|528|600|480|2806CE18TAG1A|3960X1532X2100|4298	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | kaichen-jiangsu|2806CE18TAG1A|||PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|ENGINEMODEL|PERKINS2806CE18TAG1A|ENGINETYPE|6CYLINDER,INLINE|DISPLACEMENT|181L	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|1266|2806CE18TAG1A|3600X1450X2100|5400	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | superwatt-power|2806CE18TAG1A|||SP650|480/600|520/650|2806CE18TAG1A|3600X1450X2100|5200X1450X2280|5400	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | rise-power|2806CE18TAG1A|||RPM480|600|480|660|528|2806CE18TAG1A|6L|18|<1266|62|3500*1540*2050|3800|4700*1980*2200|5990	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | voltgent|2806CE18TAG1A|||VP6605|660|528|600|480|PERKINS|2806CE18TAG1A|[EN][RU][ES][PT]	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | ettes-power|2806CE18TAG1A|||EP660|480|600|528|660|2806CE18TAG1A|TBA|6L|TBA|3600*1400*2100|4500|	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | camda-generator|2806CE18TAG1A|||KDGP528S|660|528|600|480|2806CE18TAG1A|4700×1983×2200|5993	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | longkai-power|2806CE18TAG1A|||LG480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500|	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | minsun-motor|2806CE18TAG1A|SYA354E||GFP600|600|480|2806CE18TAG1A|SYA354E	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | generatordieselchina|2806CE18TAG1A|||RP600D5/S|528/660|480/600|2806CE18TAG1A|896/1194|DETAILS→	214	254	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | awt-aiweite|2806CE18TAG1A|||AWTP520|473|591|520|650|2806CE18TAG1A|4100*1600*2200|4600|4900*2000*2500|6600	191	231	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | mecca-power|2806CE18TAG1A|||MC660P|660|528|600|480|2806CE18TAG1A|USA|123|6L|181|ECM|3230×1550×2050|4600	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | world-power-fuzhou|2806CE18TAG1A|||WDPGP600|480|600|528|660|2806CE18TAG1A|6|E|	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | xingguang-jiangsu|2806CE18TAG1A|||XG660S3|660|600|PERKINS|2806CE18TAG1A|PDF	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | runda-fujian|2806CE18TAG1A|||MP660|480|600|528|660|2806CE18TAG1A|	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | jianghao-genset|2806CE18TAG1A|||JHP480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|CLICK	189	229	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | landtop-fuzhou|2806CE18TAG1A|LTP354S480||LTP660P|660|528|600|480|2806CE18TAG1A(USA/EU)|LTP354S480	179	219	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | gtl-power|2806CE18TAG1A|||PW591T5|591|473|650|520|2806CE18TAG1A	146	186	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | genlitec|2806CE18TAG1A|||FREQUENCY|50HZ|PHASE&WIRES|3PHASE,4WIRES|POWERFACTOR|08|PRIMEPOWER|480KW/600KVA|STANDBYPOWER|528KW/660KVA|RATEDVOLTAGE|220/380V;230/400V;240/415V|RATEDSPEED|1500RPM|FUELTANKCA	144	184	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | walter-yangzhou|2806CE18TAG1A|||WETP650|650|591|PERKINS|2806CE18TAG1A|3780*1536*2180	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | walter-yangzhou|2806CE18TAG1A|||WET520|650|520|591|473|2806CE18TAG1A|3780*1536*2180	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | lees-power|2806CE18TAG1A|||LSP660S3|650|591|520|473|2806CE18TAG1A|PDF	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | mamo-power|2806CE18TAG1A|||TP650|473|591|520|650|2806CE18TAG1A|514|O|O|O	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | wiseke-taizhou|2806CE18TAG1A|||WDL520P1|59125/473|650/520|2806CE18TAG1A|514/565|6|145×183|4100×1600×2200|4600|	141	181	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | xinhengxin-fujian|2806CE18TAG1A|||XHXP480|480/600|528/660|50|2806CE18TAG1A|514|129|6|4100X15002100/4706|6058X2438X2896/7200	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | waeta-fujian|2806CE18TAG1A|||WTAP660|660|528|600|480|2806CE18TAG1A|6L|181|PERKINSSERIESXLSX	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | yanan-power|2806CE18TAG1A|||YN660PE|660KVA|528KW|600KVA|480KW|2806CE18TAG1A|6|YN660PE	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | agg-power|2806CE18TAG1A||600/480	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | weiman-fujian|2806CE18TAG1A|||WTP660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|181|145:1|TC|MOREDATA	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | honto-power|2806CE18TAG1A|||BC480GF|480|600|864|2806CE18TAG1A|6|145×183|181|216|4100×1600×2200|4600	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | conductorjasa|2806CE18TAG1A|||PJPS600WP2806CE18TAG1A|2806CE18TAG1A|600|660	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | agg-fuzhou|2806CE18TAG1A|||P660E5|660/528|600/480|2806CE18TAG1A	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | jlmech-wuhan|2806CE18TAG1A|||JL480GF|480|600|864|2806CE18TAG1A|6|145*183|181|62|216|4100*1600*2200|4600	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | liangzi-yangzhou|2806CE18TAG1A|||LZP480|480/600|珀金斯|2806CE18TAG1A|6L|181|62|≤216|3600*1400*2100|4500|详细参数	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | pengpai-yangzhou|2806CE18TAG1A|||PPDLP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | kangwo-guangdong|2806CE18TAG1A|||GKW480GF|480|600|864|2806CE18TAG1A|6|145*183|181|216|4100*1600*2200|4600|获取	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | bdadl-shanghai|2806CE18TAG1A|||BDAP480|480/600|珀金斯|2806CE18TAG1A|6|18|62|≤206|3600*1400*2100|4200	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | fukangsi-yangzhou|2806CE18TAG1A|||FKSP480|480/600|珀金斯(PERKINS)|2806CE18TAG1A|6|181|62|145*183|3600*1400*2100|4500	139	179	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | previa-ningde|2806CE18TAG1A|||PR480P|660|528|600|480|2806CE18TAG1A|OP3600*1300*2200|AT4888*1800*2500	124	164	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | jet-power|2806CE18TAG1A|HCI544E||P660|660|528|600|480|2806CE18TAG1A|6L|145X183MM|181|129|HCI544E|3500*1550*2050|3825|4800*1800*2500|5825	292	332	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | acepow-fuan|2806CE18TAG1A|HCI544E||50HZ|480|591|PERKINS|2806CE18TAG1A|514|HCI544E	289	329	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200	287	327	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | sanq-power|2806CE18TAG1A|HCI544E||SQP660|528/660|480/600|2806CE18TAG1A|HCI544E|USA|3925|6041|3500×1540×2050|4700×1983×2200|	287	327	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | kaihua-genset|2806CE18TAG1A|HCI544E1||HC660GF|660|600|2806CE18TAG1A|HCI544E1|3600*1400*2100|5030*1860*2550|DOWNLOAD	287	327	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | fdk-energy|2806CE18TAG1A|S5L1DE4||P660E/H1CONTACT|660KVA/528KW|600KVA/480KW|2806CE18TAG1A|PERKINSCHINA|STAMFORDS5L1DE4|CLICKHERE|DOWNLOAD	287	327	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | meao-jiangsu|2806CE18TAG1A|HCI544E||MP480GF|660|528|600|480|2806CE18TAG1A|HCI544E|3960X1535X2100|4298	197	237	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | kachai-hangzhou|2806CE18TAG1A|HCI544E||SPU480E|600|660|480|528|2806CE18TAG1A|ECM|K354E|HCI544E|3580X1700X2190|4600|4900*1800*2350|5700	197	237	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | long-gen|2806CE18TAG1A|LSA473L9||LGPL660|480|600|528|660|2806CE18TAG1A|LSA473L9|WHI5E|3500*1600*2200|4600|4600*2100*2450|5800|DOWNLOAD	191	231	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500056085#0 | jinlongteng-fujian|2806CE18TAG1A|S5L1SE4||JPE660|480|600|528|660|2806CE18TAG1A|522|574|216|129|6×145×183|48|61|181|145:1|JLT544E|S5L1SE4|4900*2000*2150|6000|3400*1600*2100|4500	182	222	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500114642#2 | comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	239	279	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500249932#0 | voltgent|2806CE18TAG1A|||VP6605|660|528|600|480|PERKINS|2806CE18TAG1A|[EN][RU][ES][PT]	229	269	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500410852#0 | comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	219	259	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500438703#0 | comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	239	279	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500474495#0 | comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	219	259	giải thích được	dòng 2806C-E18TAG1A 40
+1775	all (danh sách ứng viên)	IB2500533266#1 | comappower|2806CE18TAG1A|||COM660PE|275KVA|220KW|600KVA|480KW|2806CE18TAG1A|6|COM660PE	239	279	giải thích được	dòng 2806C-E18TAG1A 40
+1776	cn/ ô khí thải (normalizeRecord)	winco|1013|18	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1013|18	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1013|18	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1013|18	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1013|18	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1054|59	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1054|59	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1054|59	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1054|59	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1054|59	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1055|60	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1055|60	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1055|60	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1056|61	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1056|61	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1056|61	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1058|63	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1058|63	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1058|63	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1059|64	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	cn/ ô khí thải (normalizeRecord)	winco|1059|64	[{"scale":"EPA Tier","level":"4","text":"TIER IV"}]	[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}]	đúng	chữ nguồn ô 'TIER IV FINAL' (winco)
+1776	sources/*.md ô khí thải (normalize)	mpmc-powertech/1112.md:62 | Emission Certification | EPA Tier IV Final	{"e":[{"scale":"EPA Tier","level":"4","text":"EPA Tier IV"}],"m":[]}	{"e":[{"scale":"EPA Tier","level":"4F","text":"EPA Tier IV Final"}],"m":[]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	mpmc-powertech/1122.md:62 | Emission Certification | EPA Tier IV Final	{"e":[{"scale":"EPA Tier","level":"4","text":"EPA Tier IV"}],"m":[]}	{"e":[{"scale":"EPA Tier","level":"4F","text":"EPA Tier IV Final"}],"m":[]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	mpmc-powertech/1131.md:62 | Emission Certification | EPA Tier IV Final	{"e":[{"scale":"EPA Tier","level":"4","text":"EPA Tier IV"}],"m":[]}	{"e":[{"scale":"EPA Tier","level":"4F","text":"EPA Tier IV Final"}],"m":[]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	mpmc-powertech/1182.md:62 | Emission Certification | EPA Tier IV Final	{"e":[{"scale":"EPA Tier","level":"4","text":"EPA Tier IV"}],"m":[]}	{"e":[{"scale":"EPA Tier","level":"4F","text":"EPA Tier IV Final"}],"m":[]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	mpmc-powertech/1190.md:62 | Emission Certification | EPA Tier IV Final	{"e":[{"scale":"EPA Tier","level":"4","text":"EPA Tier IV"}],"m":[]}	{"e":[{"scale":"EPA Tier","level":"4F","text":"EPA Tier IV Final"}],"m":[]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	mpmc-powertech/1195.md:62 | Emission Certification | EPA Tier IV Final	{"e":[{"scale":"EPA Tier","level":"4","text":"EPA Tier IV"}],"m":[]}	{"e":[{"scale":"EPA Tier","level":"4F","text":"EPA Tier IV Final"}],"m":[]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1005.md:67 | EPA APPROVED | TIER IV FINAL	{"e":[{"scale":"EPA Tier","level":"4","text":"TIER IV"}],"m":[]}	{"e":[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}],"m":[]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1005.md:69 | CARB APPROVED | TIER IV FINAL	{"e":[{"scale":null,"level":"4","text":"TIER IV"}],"m":["scale"]}	{"e":[{"scale":null,"level":"4F","text":"TIER IV FINAL"}],"m":["scale"]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1008.md:111 | EPA APPROVED | TIER IV FINAL	{"e":[{"scale":"EPA Tier","level":"4","text":"TIER IV"}],"m":[]}	{"e":[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}],"m":[]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1008.md:113 | CARB APPROVED | TIER IV FINAL	{"e":[{"scale":null,"level":"4","text":"TIER IV"}],"m":["scale"]}	{"e":[{"scale":null,"level":"4F","text":"TIER IV FINAL"}],"m":["scale"]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1010.md:86 | EPA APPROVED | TIER IV FINAL	{"e":[{"scale":"EPA Tier","level":"4","text":"TIER IV"}],"m":[]}	{"e":[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}],"m":[]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1010.md:88 | CARB APPROVED | TIER IV FINAL	{"e":[{"scale":null,"level":"4","text":"TIER IV"}],"m":["scale"]}	{"e":[{"scale":null,"level":"4F","text":"TIER IV FINAL"}],"m":["scale"]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1011.md:68 | EPA APPROVED | TIER IV FINAL	{"e":[{"scale":"EPA Tier","level":"4","text":"TIER IV"}],"m":[]}	{"e":[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}],"m":[]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1011.md:70 | CARB APPROVED | TIER IV FINAL	{"e":[{"scale":null,"level":"4","text":"TIER IV"}],"m":["scale"]}	{"e":[{"scale":null,"level":"4F","text":"TIER IV FINAL"}],"m":["scale"]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1013.md:34 | EPA APPROVED | TIER IV FINAL	{"e":[{"scale":"EPA Tier","level":"4","text":"TIER IV"}],"m":[]}	{"e":[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}],"m":[]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1013.md:36 | CARB APPROVED | TIER IV FINAL	{"e":[{"scale":null,"level":"4","text":"TIER IV"}],"m":["scale"]}	{"e":[{"scale":null,"level":"4F","text":"TIER IV FINAL"}],"m":["scale"]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/105.md:110 | Emissions | Tier IV Final	{"e":[{"scale":null,"level":"4","text":"Tier IV"}],"m":["scale"]}	{"e":[{"scale":null,"level":"4F","text":"Tier IV Final"}],"m":["scale"]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1054.md:36 | EPA APPROVED | TIER IV FINAL	{"e":[{"scale":"EPA Tier","level":"4","text":"TIER IV"}],"m":[]}	{"e":[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}],"m":[]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1054.md:38 | CARB APPROVED | TIER IV FINAL	{"e":[{"scale":null,"level":"4","text":"TIER IV"}],"m":["scale"]}	{"e":[{"scale":null,"level":"4F","text":"TIER IV FINAL"}],"m":["scale"]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1054.md:47 | RATING | TIER IV FINAL	{"e":[{"scale":null,"level":"4","text":"TIER IV"}],"m":["scale"]}	{"e":[{"scale":null,"level":"4F","text":"TIER IV FINAL"}],"m":["scale"]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1055.md:35 | EPA APPROVED | TIER IV FINAL	{"e":[{"scale":"EPA Tier","level":"4","text":"TIER IV"}],"m":[]}	{"e":[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}],"m":[]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1055.md:37 | CARB APPROVED | TIER IV FINAL	{"e":[{"scale":null,"level":"4","text":"TIER IV"}],"m":["scale"]}	{"e":[{"scale":null,"level":"4F","text":"TIER IV FINAL"}],"m":["scale"]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1055.md:46 | RATING | TIER IV FINAL	{"e":[{"scale":null,"level":"4","text":"TIER IV"}],"m":["scale"]}	{"e":[{"scale":null,"level":"4F","text":"TIER IV FINAL"}],"m":["scale"]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1056.md:35 | EPA APPROVED | TIER IV FINAL	{"e":[{"scale":"EPA Tier","level":"4","text":"TIER IV"}],"m":[]}	{"e":[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}],"m":[]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1056.md:37 | CARB APPROVED | TIER IV FINAL	{"e":[{"scale":null,"level":"4","text":"TIER IV"}],"m":["scale"]}	{"e":[{"scale":null,"level":"4F","text":"TIER IV FINAL"}],"m":["scale"]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1056.md:46 | RATING | TIER IV FINAL	{"e":[{"scale":null,"level":"4","text":"TIER IV"}],"m":["scale"]}	{"e":[{"scale":null,"level":"4F","text":"TIER IV FINAL"}],"m":["scale"]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1057.md:43 | EPA APPROVED | TIER V FINAL	{"e":[{"scale":"EPA Tier","level":"5","text":"TIER V"}],"m":[]}	{"e":[{"scale":"EPA Tier","level":"5F","text":"TIER V FINAL"}],"m":[]}	đúng	'5F' đúng chữ nguồn (ca C1 tác giả, điều phối đã duyệt giữ)
+1776	sources/*.md ô khí thải (normalize)	winco/1057.md:45 | CARB APPROVED | TIER IV FINAL	{"e":[{"scale":null,"level":"4","text":"TIER IV"}],"m":["scale"]}	{"e":[{"scale":null,"level":"4F","text":"TIER IV FINAL"}],"m":["scale"]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1057.md:54 | RATING | TIER IV FINAL	{"e":[{"scale":null,"level":"4","text":"TIER IV"}],"m":["scale"]}	{"e":[{"scale":null,"level":"4F","text":"TIER IV FINAL"}],"m":["scale"]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1058.md:35 | EPA APPROVED | TIER IV FINAL	{"e":[{"scale":"EPA Tier","level":"4","text":"TIER IV"}],"m":[]}	{"e":[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}],"m":[]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1058.md:37 | CARB APPROVED | TIER IV FINAL	{"e":[{"scale":null,"level":"4","text":"TIER IV"}],"m":["scale"]}	{"e":[{"scale":null,"level":"4F","text":"TIER IV FINAL"}],"m":["scale"]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1058.md:46 | RATING | TIER IV FINAL	{"e":[{"scale":null,"level":"4","text":"TIER IV"}],"m":["scale"]}	{"e":[{"scale":null,"level":"4F","text":"TIER IV FINAL"}],"m":["scale"]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1059.md:34 | EPA APPROVED | TIER IV FINAL	{"e":[{"scale":"EPA Tier","level":"4","text":"TIER IV"}],"m":[]}	{"e":[{"scale":"EPA Tier","level":"4F","text":"TIER IV FINAL"}],"m":[]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1059.md:36 | CARB APPROVED | TIER IV FINAL	{"e":[{"scale":null,"level":"4","text":"TIER IV"}],"m":["scale"]}	{"e":[{"scale":null,"level":"4F","text":"TIER IV FINAL"}],"m":["scale"]}	đúng	số La Mã + Final đọc đủ chữ
+1776	sources/*.md ô khí thải (normalize)	winco/1059.md:45 | RATING | TIER IV FINAL	{"e":[{"scale":null,"level":"4","text":"TIER IV"}],"m":["scale"]}	{"e":[{"scale":null,"level":"4F","text":"TIER IV FINAL"}],"m":["scale"]}	đúng	số La Mã + Final đọc đủ chữ
+1776	bản chuẩn (standardOf) doc đổi	engine:3CE1 emission	[{"value":[{"scale":"EPA Tier","level":"4"}],"raw":"TIER IV FINAL","src":{"supplierId":"winco","n":1013,"table":18,"row":10},"suppliers":1,"ids":["winco"]}]	[{"value":[{"scale":"EPA Tier","level":"4F"}],"raw":"TIER IV FINAL","src":{"supplierId":"winco","n":1013,"table":18,"row":10},"suppliers":1,"ids":["winco"]}]	đúng	4 → 4F
+1776	bản chuẩn (standardOf) doc đổi	engine:4LE2T emission	[{"value":[{"scale":"EPA Tier","level":"4"}],"raw":"TIER IV FINAL","src":{"supplierId":"winco","n":1054,"table":59,"row":10},"suppliers":1,"ids":["winco"]},{"value":[{"scale":"EPA Tier","level":"4F"}],"raw":"Tier 4 Final","src":{"supplierId":"airman","n":2004,"table":3,"row":null},"suppliers":1,"ids	[{"value":[{"scale":"EPA Tier","level":"4F"}],"raw":"Tier 4 Final","src":{"supplierId":"airman","n":2004,"table":3,"row":null},"suppliers":2,"ids":["airman","winco"]}]	đúng	mục winco '4' gộp vào mục airman '4F' (cùng chữ 'Tier 4 Final')
+1776	bản chuẩn (standardOf) doc đổi	engine:C13ENTZW69 emission	[{"value":[{"scale":"EPA Tier","level":"4"}],"raw":"TIER IV FINAL","src":{"supplierId":"winco","n":1059,"table":64,"row":6},"suppliers":1,"ids":["winco"]}]	[{"value":[{"scale":"EPA Tier","level":"4F"}],"raw":"TIER IV FINAL","src":{"supplierId":"winco","n":1059,"table":64,"row":6},"suppliers":1,"ids":["winco"]}]	đúng	4 → 4F
+1776	bản chuẩn (standardOf) doc đổi	engine:F5C emission	[{"value":[{"scale":"EPA Tier","level":"4"}],"raw":"TIER IV FINAL","src":{"supplierId":"winco","n":1055,"table":60,"row":6},"suppliers":1,"ids":["winco"]}]	[{"value":[{"scale":"EPA Tier","level":"4F"}],"raw":"TIER IV FINAL","src":{"supplierId":"winco","n":1055,"table":60,"row":6},"suppliers":1,"ids":["winco"]}]	đúng	4 → 4F
+1776	bản chuẩn (standardOf) doc đổi	engine:N67 emission	[{"value":[{"scale":"EPA Tier","level":"4"}],"raw":"TIER IV FINAL","src":{"supplierId":"winco","n":1058,"table":63,"row":6},"suppliers":1,"ids":["winco"]}]	[{"value":[{"scale":"EPA Tier","level":"4F"}],"raw":"TIER IV FINAL","src":{"supplierId":"winco","n":1058,"table":63,"row":6},"suppliers":1,"ids":["winco"]}]	đúng	4 → 4F
+1776	bộ lọc tab Động cơ (loc-dong-co-so --json)	EPA Tier 4 / EPA Tier 4 Final	6 model / 49 model	1 model / 53 model	đúng	0 lệch cả hai bên; 5 model chuyển từ 'Tier 4' sang 'Tier 4 Final' (một model gộp với mục airman 4F)
