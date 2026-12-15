@@ -780,8 +780,7 @@
    "| Fuel consumption at 75% prime power, 1500 rpm, g/kWh | 212",
    "| Fuel consumption at 75% prime power, 1500 rpm, l/hr | 73",
    "| Fuel consumption at 50% prime power, 1500 rpm, g/kWh | 222",
-   "| Fuel consumption at 50% prime power, 1500 rpm, l/hr | 51",
-   "Governing to ISO 8528-5 class G3 with isochronous capability"
+   "| Fuel consumption at 50% prime power, 1500 rpm, l/hr | 51"
   ]
  },
  {
@@ -821,8 +820,7 @@
    "| Fuel consumption at 75% prime power, 1800 rpm, g/kWh | 212",
    "| Fuel consumption at 75% prime power, 1800 rpm, l/hr | 99",
    "| Fuel consumption at 50% prime power, 1800 rpm, g/kWh | 201",
-   "| Fuel consumption at 50% prime power, 1800 rpm, l/hr | 65",
-   "Governing to ISO 8528-5 class G3 with isochronous capability"
+   "| Fuel consumption at 50% prime power, 1800 rpm, l/hr | 65"
   ]
  },
  {
@@ -3585,7 +3583,6 @@
    "2506C-E15TAG2",
    "| Number of cylinders | 6 vertical in-line",
    "| Displacement | 15.2 litres",
-   "Governing to ISO 8528-5 class G3 with isochronous capability",
    "| Aspiration | Turbocharged and air-to-air charge cooled",
    "| Bore and stroke | 137 x 171 mm",
    "| Combustion system | Direct injection",
@@ -3614,7 +3611,6 @@
    "2506C-E15TAG4",
    "| Number of cylinders | 6 vertical in-line",
    "| Displacement | 15.2 litres",
-   "Governing to ISO 8528-5 class G3 with isochronous capability",
    "| Aspiration | Turbocharged and air-to-air charge cooled",
    "| Bore and stroke | 137 x 171 mm",
    "| Combustion system | Direct injection",
