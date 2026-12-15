@@ -1,0 +1,233 @@
+id	truoc	sau	ket_luan	ghi_chu	cau_can_cu_sau	de_muc_khoi_to_may	so_dong_bo	dong_bo_dau	de_muc_dong_bo
+bidhist:IB2500155662	3:1000	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	điện. Dùng cho máy điện chịu điện áp 600V-1000V.	Dây đồng tròn, tráng men. Dùng sửa chữa động cơ
+bidhist:IB2500360434	1:230	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			3	Cấp điện áp 0,4kV.	Máy cắt hạ thế 1 pha (MCB).
+bidhist:IB2600107587	3:18000	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	Chống sét van 18kV 10kA + - Đặc tính điện áp tần số - Đặc tính điện áp tần	Chống sét van 18kV 10kA + - Đặc tính điện áp tần số - Đặc tính điện áp tần
+chunk:IB2200014769_0	-	3:380	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	Điện áp: 220-380V	Các thông số kỹ thuật của máy phát điện dạng container:	2	- Điện áp hạ thế: 0,4kV	2.1.1.1 Máy biến áp:
+chunk:IB2200015701_3	3:750	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			5	Dây điện bọc nhựa PVC có điện áp danh định đến và bằng 450/750V phải phù hợp	Dây điện bọc nhựa PVC có điện áp danh định đến và bằng 450/750V phải phù hợp
+chunk:IB2200015701_6	3:750	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			5	Dây điện bọc nhựa PVC có điện áp danh định đến và bằng 450/750V phải phù hợp	Dây điện bọc nhựa PVC có điện áp danh định đến và bằng 450/750V phải phù hợp
+chunk:IB2200040782_0	3:380/415	3:380	đúng	bớt mức của thiết bị khác	- Điện áp: 3 pha 220/380V		1	14 200A - Điện áp định mức: 415V.	VC-CXV - Màu sắc: Đen.
+chunk:IB2200070865_0	-	3:400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	- Điện áp/ Tần số: 400V/ 50Hz	Máy phát điện 200 KVA ngoài trời	4	Cấp điện áp U0/U: 0,6/1 kV.	1.Loại Cu/XLPE/DSTA/PVC/PVC 3x150+1x120mm2
+chunk:IB2200073825_0	3:1000	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	2010 kim loại dùng cho điện áp danh định lớn hơn 1 kV đến	52 Ruột dẫn của cáp cách điện
+chunk:IB2200091298_0	3:380/400	3:400	đúng	bớt mức của thiết bị khác	- Điện áp, tần số: 230/400V, 3 pha - 4 dây, 50 Hz	Máy phát điện	1	- Điện áp hoạt động: 380V/50Hz	Tủ chuyển nguồn tự động ATS 250A
+chunk:IB2300000816_0	-	3:400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	4 Điện áp 230V/400V	1 Model tổ máy Ghi rõ	2	8 Điện áp cuộn hạ áp 0,4kV	Máy biến áp ngâm dầu, kiểu kín tự
+chunk:IB2300030459_0	-	3:6600	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	suất 2.500kVA, điện áp 6.600V;	suất 2.500kVA, điện áp 6.600V;	3	ông, điện áp 7,2 kV Cái ] - fn Ak pe of	Tủ lộ ra máy cit chân không, điện
+chunk:IB2300042675_0	3:380/400	3:380	đúng	bớt mức của thiết bị khác	Điện áp 380/220 V	THÔNG SỐ KỸ THUẬT TỔ MÁY PHÁT ĐIỆN	1	Điện áp hoạt động 230/400V	THÔNG SỐ KỸ THUẬT BỘ CHUYỂN NGUỒN TỰ ĐỘNG ATS 4P-630A
+chunk:IB2300042764_1	-	3:6600	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	suất 2.500kVA, điện áp 6.600V;	suất 2.500kVA, điện áp 6.600V;	1	ông, điện áp 7,2 kV Cái ] - fn Ak pe of	Tủ lộ ra máy cit chân không, điện
+chunk:IB2300064290_0	-	3:380/400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	+ Điện áp: 220/380VAC (hoặc 230/400VAC)	1.1 Chủng loại Máy phát điện 3 pha Diesel	8	Thông số điện áp cấp 3 pha 220/380VAC (hoặc 230/400VAC)	Bộ chuyển đổi nguồn Máy phát – Máy phát
+chunk:IB2300069124_0	3:3000	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			8	+ Voltage: 36,0/70,0/3,0/170kV, 50Hz	PT đo lường tổ máy ST14
+chunk:IB2300078874_0	-	3:380/400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	- Điện áp danh định: 220V/380V ± 1%, Bồn dầu theo máy: ≥ 400 Lít (Dung tích	b.1. Tổ máy phát điện	5	- Điện áp định mức (Um): 0,6 kV.	Ví dụ: Các ký hiệu phải theo trình tự như trên. Do đó nếu nhà thầu là XE, tiết diện
+chunk:IB2300080302_0	3:690	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	(Ue) Rated operational voltage: 690 V AC 50/60 Hz	(Ue) Rated operational voltage: 690 V AC 50/60 Hz
+chunk:IB2300089150_0	-	3:380/400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	4 Điện áp ngõ ra 220/380V-230/400V	1 Chủng loại máy nổ Máy phát điện xoay chiều 3 pha, 4 dây	3	2 Điện áp danh định 0,6/1kV	1 Quy cách 3x16mm2 + 1x10mm2
+chunk:IB2300089882_0	-	3:400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	8 Điện áp định mức 400/230Vac 3 pha	4 Kiểu máy phát điện Máy có vỏ cách âm	13	Tủ đóng cắt xoay chiều vỏ kim loại và thiết bị đóng cắt điện áp định mức từ 1kV đến 52kV	Tủ đóng cắt xoay chiều vỏ kim loại và thiết bị đóng cắt điện áp định mức từ 1kV đến 52kV
+chunk:IB2300116904_0	1:220/230	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			2	Điện áp làm việc : 220Vac hoặc 230Vac	MCCB Schneider, ABB, Mitsubishi, Siemen hoặc tương đương
+chunk:IB2300136367_0	-	3:380/400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	- Điện áp: 400V/3pha	1 Máy phát điện dự phòng 150 KVA	3	- Mức điện áp bảo vệ CS4 P-100/400: < 1.5kV	3 Thiết bị cắt xung sét (3P- 40kA)
+chunk:IB2300146729_0	3:400	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	6. Điện áp cuộn ha thé 0.4 kV	I Máy biến áp công suất 560kVA
+chunk:IB2300205363_0	3:380/415	3:415	trung tính	chỉ bớt 380 của quạt; 415 là cách đọc '380-415V' sẵn có; cùng nhóm 400 ±10 %	- Điện áp: 3 pha 4 dây/380-415V/50Hz		13	Điện áp 220V	Ro le áp thấp có tác dụng tự động ngắt
+chunk:IB2300218430_0	3:400	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	- Điện áp: 230/400VAC	Tủ chuyển nguồn tự động ATS công suất ≥ 400A
+chunk:IB2300220257_0	3:380/400/415	3:380/400	đúng	bớt mức của thiết bị khác	- Điện áp: 400V/3pha	1 Máy phát điện dự phòng 150 KVA	3	- Điện áp: 415VAC	20 Aptomat 3P- 100A (MCB 3P- 100A)
+chunk:IB2300236144_0	-	3:380	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	Máy lắp vỏ chống ồn đồng bộ, 3 pha, điện áp 220/380V, tần số 50Hz, động cơ diesel.	Máy lắp vỏ chống ồn đồng bộ, 3 pha, điện áp 220/380V, tần số 50Hz, động cơ diesel.	2	8 | Điện áp hoạt động 220V Đạt Không đạt	Bộ nạp điện ắc-quy -
+chunk:IB2300243166_0	-	3:400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	Điện áp 230/400V, 3 pha - 4 dây, tần số 50 Hz.	Đầu phát: Hiệu Leroy Somer – Pháp hoặc tương đương.	3	Dòng làm việc 65A-3P, 3 pha - 4 dây, tần số 50 Hz, điện áp 220/380V.	Contactor (MC) hoặc Bộ chuyển nguồn ATS
+chunk:IB2300254479_0	3:380/400	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	- Điện áp làm việc: 220/380V; 230/400V, 50Hz phù hợp lưới điện quốc gia Việt Nam	- Bộ sạc ắc quy tự động, hệ thống đèn báo
+chunk:IB2300269124_0	-	3:400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	+ Điện áp hoạt động định mức: 230/400VAC	Máy phát điện dự chỉnh điện áp	13	+ Điện áp định mức phía hạ áp: 0,4kV	BIẾN ÁP
+chunk:IB2300269619_0	3:380/400/415	3:400/415	đúng	bớt mức của thiết bị khác	- Điện áp: 3 pha 4 dây/380-415V/50Hz	I May phat Bô 2	13	Điện áp 220V	Ro le áp thấp có tác dụng tự động ngắt
+chunk:IB2300299959_0	3:690	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ		+ Máy phát điện Diesel, có đề điện, đủ	1	+ Điện áp hoạt động Ue: ≥ 690V;	+ Điện áp hoạt động Ue: ≥ 690V;
+chunk:IB2300305099_0	-	3:380/400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	8 Điện áp định mức 400/230Vac 3 pha	4 Kiểu máy phát điện Máy có vỏ cách âm	5	điện áp định mức từ 1kV đến 52kV	1. Tủ trung thế
+chunk:IB2300305484_0	-	3:380	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	- Điện áp 220/380V	Máy phát điện diezen:	3	- Biến điện áp 6/0.1kV-30VA	- Biến điện áp 6/0.1kV-30VA
+chunk:IB2300319233_0	3:380/415	3:415	trung tính	như IB2300205363_0 (cùng hồ sơ cơ điện tòa nhà)	- Điện áp: 3 pha 4 day/380-415V/50Hz		15	Điện áp 220V	Rơ le áp thấp có tác dụng tự động ngắt
+chunk:IB2300322971_0	3:400	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			2	- Điện áp 222*2,5%/0,4KV.	* Máy biến áp:
+chunk:IB2300331197_0	3:1000	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	200:2010 kim loại dùng cho điện áp danh định lớn hơn 1 kV đến	đèn điện led
+chunk:IB2300340274_0	3:380/400/415	3:380/400	đúng	bớt mức của thiết bị khác	- Điện áp: 400V/3pha	1 Máy phát điện dự phòng 150 KVA	3	- Điện áp: 415VAC	20 Aptomat 3P- 100A (MCB 3P- 100A)
+chunk:IB2300340905_0	-	3:380/400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	4 Điện áp Tối thiểu 220 /380 VAC	Tổ máy phát điện	2	Điện áp dây/pha: 400/230VAC hoặc	Tủ chuyển nguồn tự động
+chunk:IB2300343208_0	-	3:380	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	Điện áp, số pha, tần 380/220 VAC ± 5%, 3 pha, 4 dây,	Tên loại đầu phát	3	Điện áp định mức :440/500V	Yêu cầu về ắc quy Mới 100%
+chunk:IB2300347693_0	-	3:380	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	tối thiểu 250kVA, điện áp 220/380V, tần số 50Hz, sử	tối thiểu 250kVA, điện áp 220/380V, tần số 50Hz, sử	2	3 Điện áp định mức Phù hợp với mạng điện 220/380V.	Thiết bị chuyển mạch là loại chuyên dụng (có
+chunk:IB2300368256_0	-	3:380	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	- Điện áp/tần so: 3 pha 220/380V/50Hz	1 Tổ máy phát điện 100KVA nhà sản xuất hoặc tương đương còn hiệu lực đến thời	2	- Điện áp: 4P, 200A, 380V	Tủ chuyển đổi nguồn tự động
+chunk:IB2300369012_0	3:690	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	(Ue) Rated operational voltage: 690 V AC 50/60 Hz	(Ue) Rated operational voltage: 690 V AC 50/60 Hz
+chunk:IB2400026437_0	3:380/400/415	3:400/415	đúng	bớt mức của thiết bị khác	Điện áp: 3P/380-415V/50Hz	Đầu phát:	11	Điện áp: 1P/220V/50Hz	4.1 Quạt hướng trục hút, cấp gió tươi ……..-nt-…….. Cái 8,000 ……..-nt-……..
+chunk:IB2400030643_0	-	3:380/400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	5 Điện áp danh định 220/380V hoặc 230/400V, 3 pha - 4 dây	đầu phát điện xuất máy phát điện thiết kế và lắp đặt đồng bộ.	8	- Điện áp: 220/380VAC (230/400VAC)	cap/hoi dâu riêng biệt.
+chunk:IB2400032948_0	3:400	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			3	- Điện áp định mức: ≥ 400 VAC	Bộ chuyển nguồn tự động ATS 4P 1600A
+chunk:IB2400065926_0	-	3:400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	2. Điện áp 400/230 V	1. Kiểu đầu phát Xoay chiều	1	1 Điện áp định mức 440V	h) Tụ bù hạ thế 3 pha:
+chunk:IB2400067156_0	3:450	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			5	Điện áp hoạt - Loại 1 cực: ≥ 220 VAC	1.3.4 MCB mã hiệu, xuất
+chunk:IB2400077583_0	3:1000	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			3	Sứ đấu nối tại cấp điện áp xoay chiều trên 1 kV. IEC 137	Sứ đấu nối tại cấp điện áp xoay chiều trên 1 kV. IEC 137
+chunk:IB2400079896_0	3:380/400	-	mất, đúng luật	dòng duy nhất là 'Tủ đóng cắt đầu cực theo máy Điện áp: 380/220V hoặc 400/230V' (tủ đóng cắt, không phải dòng tổ máy)			1	- Tủ đóng cắt đầu cực theo máy Điện áp : 380/220V hoặc 400/230V	- Tủ đóng cắt đầu cực theo máy Điện áp : 380/220V hoặc 400/230V
+chunk:IB2400100405_0	-	3:6300	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	- Điện áp ra: 6,3 kV	Tổ máy phát điện diesel 2500kVA	8	- Điện áp định mức: 7,2kV	* Máy cắt
+chunk:IB2400101857_1	3:12700	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	Điện áp định mức: 12.7kV(pha – đất).	104 x tiết diện dây đồng của nhánh rẽ lớn nhất (Nhà thầu phải trình bày dòng điện ổn định nhiệt cho từng loại kẹp sử dụng nối dây đồng)
+chunk:IB2400103308_0	3:690	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ		2 Tính chính hãng năm sản xuất đầu phát phải tra cứu được trên Đạt Không đạt	1	+ Điện áp hoạt động Ue: ≥ 690V;	+ Điện áp hoạt động Ue: ≥ 690V;
+chunk:IB2400111794_0	3:690	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ		III Yêu cầu đối với đầu phát điện	2	nguồn điện áp: 0 ~ 275 VAC.	ATS
+chunk:IB2400125924_0	1:220/230	1:230	đúng	bớt mức của thiết bị khác	4 Điện áp ra 220-230 VAC Đạt	III Yêu cầu đối với đầu phát điện	1	- Điện áp định mức (V): 220 VAC	1 Thiết bị đóng cắt Đạt
+chunk:IB2400127023_0	1:220/230	1:230	đúng	bớt mức của thiết bị khác	4 Điện áp ra 220-230 VAC Đạt	III Yêu cầu đối với đầu phát điện	1	- Điện áp định mức (V): 220 VAC	D Yêu cầu đối với tủ tự động chuyển nguồn ATS
+chunk:IB2400131610_0	-	3:400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	chân đế; Điện áp định mức 400Vac; Dòng định mức 400A, Tần số 50Hz.	a. Yêu cầu đối với tổ hợp Máy phát điện Diesel trọn bộ	2	Điện áp định mức: 400Vac	Tủ kiểu đứng, đặt trong nhà, KT (CxRxS):
+chunk:IB2400139788_0	-	3:380/400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	+ Điện áp: 220/380V hoặc 230/400V, 3 pha.	- Máy phát điện có các thông số kỹ thuật chính:	1	1 | Điệnáp định mức 440V	5. Tụ bù ha thé 3 pha:
+chunk:IB2400162597_0	3:380/400	3:400	đúng	bớt mức của thiết bị khác	10 | Điện áp định mức 400V/230V G2)	1 | Loại máy Máy phát điện công suất > 35 kVA — 3 pha -	1	5 | Điện áp - tan số làm việc 220/380V - 50 Hz (+)	IX | TU ATS
+chunk:IB2400168837_0	-	3:10500	đúng, cần biết	điện áp đầu cực máy phát nhà máy điện 10,5 kV (gói không phải tổ máy diesel)	+ Điện áp đầu cực: U = 10,5 kV	- Thông số cơ bản Máy phát điện	6	+ Điện áp phía hạ định mức: Uđm = 10,5 kV	- Thông số cơ bản Máy biến áp T3
+chunk:IB2400270154_0	-	3:380/400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	- Máy phát điện 3 pha, điện áp 220/380V, tần	- Máy phát điện 3 pha, điện áp 220/380V, tần	2	10. |Cấp điện áp 0.6/1kV	8. Vo boc bén ngoai PVC
+chunk:IB2400303471_0	-	3:400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	4.1 Tổ máy phát điện - Điện áp: 230/400 V	4.1 Tổ máy phát điện - Điện áp: 230/400 V	1	- Điện áp định mức: 0.6/1kV	+ Rơ le, phụ kiện
+chunk:IB2400333932_0	-	3:6300	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	- Điện áp ra: 6,3 kV	Tổ máy phát điện diesel 2500kVA	4	- Điện áp định mức: 7,2kV	* Máy cắt
+chunk:IB2400389666_0	-	3:400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	3 Điện áp 230/400V	A Máy phát điện dự phòng	2	1 Điện áp ≥400V	B Thông số tủ chuyển nguồn ATS
+chunk:IB2400389856_0	-	3:400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	Điện áp 230/400VAC, 3 pha - 4 dây; tần số 50Hz.	Máy phát điện tương đương.	1	2 điện áp 660V 1 cái	Cầu dao đảo
+chunk:IB2400479497_0	-	3:380	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	- Điện áp: 220/380 V/3P/4W	1 Tổ máy phát điện DIESEL - Công suất dự phòng: 27.5 kVA /22 KW	2	Điện áp thiết kế: 440V	Tủ điện hạ thế ngoài trời KT 1000x600x350 tôn
+chunk:IB2400481610_0	3:690	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ		đầu phát phải tra cứu được trên website của hãng sản xuất đạt	1	+ Điện áp hoạt động Ue: ≥ 690V;	+ Điện áp hoạt động Ue: ≥ 690V;
+chunk:IB2400528342_0	3:380/400	3:400	đúng	bớt mức của thiết bị khác	- Điện áp, tần số 230/400V, 50 Hz	7 Máy phát điện 100Kva - máy trần	3	- Điện áp định mức phía hạ áp (pha – pha): 0,4kV	2 Máy biến áp 22/0,4kV- 160kVA amorphous
+chunk:IB2400545050_0	3:380/400	3:400	đúng	bỏ 220/380V của tủ ATS, giữ 230/400V tổ máy	- Điện áp tiêu chuẩn: 230/400V – 3 pha – 50Hz - Hệ số		1	630A - 3P điện áp 220/380V.	Tủ chuyển nguồn tự động ATS Dòng làm việc 630A-3P, 3 pha - 4 dây, tần số 50 Hz,
+chunk:IB2400554981_0	3:690	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	+ Điện áp hoạt động Ue: ≥ 690V;	+ Điện áp hoạt động Ue: ≥ 690V;
+chunk:IB2400562787_0	-	3:400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	Điện áp 230/400V	Đầu phát: Hiệu Leroy Somer - Pháp, sản xuất tại nhà máy Leroy	1	Điện áp danh định: Từ 0,6/1kV đến 18/30 kV	Mặt cắt danh định: Từ 1,5 mm2 đến 1000 mm2
+chunk:IB2400573714_0	3:380/400	3:400	đúng	bớt mức của thiết bị khác	- Điện áp 230/400V, 3 pha - 4 dây, tần số 50 Hz.	Máy phát điện 320kVA, 3P/380V/50Hz	1	- Dòng làm việc 630A-4P, 3 pha - 4 dây, tần số 50 Hz, điện áp 220/380V.	Tủ tự động chuyển nguồn ATS 630A.
+chunk:IB2400595350_0	-	3:400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	- Kiểu : 2 cấp điện áp 3 pha 400 VAC hoặc 3 pha 200VAC	* Đầu phát điện	1	+ Điện áp hoạt động Ue: ≥ 690V;	+ Điện áp hoạt động Ue: ≥ 690V;
+chunk:IB2500020231_0	-	3:400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	6 Điện áp 400V, 3 pha – 4 dây	Máy phát điện xoay chiều, 3 pha, tự động	16	- Điện áp: 3 Phase/ 380-420 V/ 50 Hz	Tủ trung tâm điện thoại địa
+chunk:IB2500021409_0	3:380/400	3:400	đúng	bớt mức của thiết bị khác	- Điện áp, tần số 230/400V, 50 Hz	7 Máy phát điện 100Kva - máy trần	3	- Điện áp định mức phía hạ áp (pha – pha): 0,4kV	2 Máy biến áp 22/0,4kV- 160kVA amorphous
+chunk:IB2500055933_0	3:480	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	- Điện áp định mức: 480V AC/3 pha;	- Cáp nguồn vòi thổi bụi Kích thước dây dẫn 2.5/4 (4x2.5mm2);
+chunk:IB2500056085_0	-	3:400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	điện áp 230/400V	Tổ máy phát điện công suất dự	23	điện áp 380…415V AC Đáp ứng: 5 điểm;	ACB 3 pha, 3 cực, tích hợp tiếp điểm phụ, truyền
+chunk:IB2500058119_0	3:380/400/415	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	- Điện áp ngõ ra: 3 pha 380/400/415 V	ắc quy mới, cài đặt, kiểm tra, hiệu chỉnh, cấu
+chunk:IB2500076938_0	3:690	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ		2 | Tính chính băng đầu phát phải tra cứu được trên website của hãng sản xuất A dat	1	+ Điện áp hoạt động Ue: > 690V;	+ Điện áp hoạt động Ue: > 690V;
+chunk:IB2500102600_0	-	3:6300	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	- Điện áp ra: 6,3 kV	Tổ máy phát điện diesel 2500kVA	10	- Điện áp định mức ≥ 7,2kV	1. Máy cắt (Trong nhà, kiểu ngăn kéo)
+chunk:IB2500155662_1	3:1000	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			2	điện. Dùng cho máy điện chịu điện áp 600V-1000V.	Dây điện từ Enamelled copper round winding wire. Used for
+chunk:IB2500198459_0	3:690	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ		bấm mềm trên bảng điều khiển máy phát và ổ	2	+ Điện áp AC: 160VAC - 280VAC (pha-	ắc quy khởi động …
+chunk:IB2500198948_0	-	3:400/415	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	- Điện áp và tần số đầu ra: 400/415 V, 50 Hz	Yêu cầu kỹ thuật chung của tổ máy	2	Điện áp 0.6/1 KV.	Cáp điện Cu/XLPE/PVC/DSTA/PVC
+chunk:IB2500219677_0	-	3:380	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	10 | Điện áp định mức 380V/220V	máy phát điện	2	3 | Điệnáp 600V(1kV)	2 | Tiết diện dây 35mm?
+chunk:IB2500287209_0	3:380	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	3 pha 4 cực. Điện áp 220/380VAC, 50Hz	Yêu cầu kỹ thuật bộ chuyển đổi nguồn tự động ATS
+chunk:IB2500291421_0	3:380/400	3:400	đúng	bớt mức của thiết bị khác	- Điện áp; tần số: 230/400V; 50Hz	Tổ máy phát điện	1	+ Điện áp – tần số hoạt động: 220V/380V -50hz	Tủ chuyển đổi điện tự động (ATS) 1250A – 4P (ngoài trời)
+chunk:IB2500314001_0	1:220/230	1:230	đúng	bớt mức của thiết bị khác	13 Điện áp định mức 220-230V, ±1,5%, xoay chiều Đạt	10 Loại máy điều khiển máy phát và ổ khóa điện Đạt	1	3 Điện áp định mức 220/230V Đạt	ắc quy từ điện lưới đạt
+chunk:IB2500327119_0	-	3:400/415	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	- Điện áp và tần số đầu ra: 400/415 V, 50 Hz	Yêu cầu chung tổ máy phát điện	2	Điện áp danh định: 0.6/1kV	Vỏ ngoài: PVC, màu đen
+chunk:IB2500337345_0	-	3:380	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	10 | Điện áp định mức 380V/220V	máy phát điện	2	3 | Điệnáp 600V(1kV)	2 | Tiết diện dây 35mm?
+chunk:IB2500360458_0	3:380	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	4 | Điện áp làm việc 220/380VAC	Tủ đóng cắt bảo vệ máy phát và hệ thống điện hiện hữu
+chunk:IB2500376934_0	1:220/230	1:230	đúng	bớt mức của thiết bị khác	4 Điện áp ra 220-230 VAC Đạt	III Yêu cầu đối với đầu phát điện	1	- Điện áp định mức (V): 220 VAC	D Yêu cầu đối với tủ tự động chuyển nguồn ATS
+chunk:IB2500395874_0	3:400	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	+ Điện áp định mức : cao áp 22KV, hạ áp 0,4KV	Máy biến áp dầu 3 pha 1000kVA-22/0,4kV
+chunk:IB2500415487_0	1:220/230	1:230	đúng	bớt mức của thiết bị khác	4 Điện áp ra 220-230 VAC Đạt	III Yêu cầu đối với đầu phát điện	2	- Điện áp định mức (V): 220VAC	VI Yêu cầu đối với tủ ATS
+chunk:IB2500416364_0	3:400	-	đúng	tổ máy ghi 'Điện áp ra 220 VAC' (một pha), 400 V là của tủ ATS		2. Tính chính hãng tháng năm sản xuất đầu phát phải tra cứu Đạt Không đạt	1	2. Điện áp làm việc 230/400VAC Đạt Không đạt	1.2.2. Yêu cầu kỹ thuật tủ ATS
+chunk:IB2500460613_0	3:690	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	+ Điện áp hoạt động Ue: ≥ 690V;	+ Điện áp hoạt động Ue: ≥ 690V;
+chunk:IB2500462306_0	3:400	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	- Điện áp hoạt động: 230V/400V 3P 4N	Tủ chuyển đổi nguồn tự động (tủ ATS) 630A
+chunk:IB2500474495_0	-	3:400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	- Điện áp: 400/230V, 3 pha, 4 dây	1.1. Tổ máy phát điện	5	Điện áp (in /out) : 230V/400VAC, tần số 50Hz	1.2.1. Tủ ATS (Bao gồm linh kiện, phụ kiện kèm theo)
+chunk:IB2500524888_0	3:415	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	o Điện áp làm việc định mức: ≥415V	- Cầu chì bảo vệ 2A
+chunk:IB2500536474_0	1:220	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	- Điện áp định mức (V): 220VAC	Thiết bị đóng cắt
+chunk:IB2500570880_0	3:1500	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	- Điện áp dư không превыш 1,5 kV	Thiết bị bảo vệ máy phát:
+chunk:IB2500571943_0	3:690	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ		máy phát và ổ khóa điện đề nổ trong	1	+ Điện áp hoạt động Ue: ≥ 690V;	+ Điện áp hoạt động Ue: ≥ 690V;
+chunk:IB2600021464_0	3:400/415	3:400	đúng	bớt mức của thiết bị khác	Điện áp | 400VAC, 50Hz, 1500rpm, 3-Phase + N, 4-Wire | Đạt: Đáp ứng	- 1 phao báo mức tuyến tính 0-100% đưa tín hiệu về bộ điều khiển máy phát	1	Điện áp | 400/415VAC - 3 pha - 50Hz. | Đạt: Đáp ứng	6 | Tủ đầu cực máy phát
+chunk:IB2600021464_2	3:400/415	3:400	đúng	bớt mức của thiết bị khác	Điện áp | 400VAC, 50Hz, 1500rpm, 3-Phase + N, 4-Wire | Đạt: Đáp ứng	- 1 phao báo mức tuyến tính 0-100% đưa tín hiệu về bộ điều khiển máy phát	1	Điện áp | 400/415VAC - 3 pha - 50Hz. | Đạt: Đáp ứng	6 | Tủ đầu cực máy phát
+chunk:IB2600072892_0	3:380/415	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	- Điện áp định mức: 380V/415V (3 pha + N).	- Bộ chuyển nguồn tự động ATS.
+chunk:IB2600107587_0	3:18000	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	Chống sét van 18kV 10kA + - Đặc tính điện áp tần số - Đặc tính điện áp tần	Chống sét van 18kV 10kA + - Đặc tính điện áp tần số - Đặc tính điện áp tần
+chunk:IB2600120148_0	3:500	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	Điện áp danh định: 300V/500V;	Cáp gia nhiệt cảm ứng
+chunk:IB2600164177_0	-	3:380/400/415	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	- Điện áp và tần số đầu ra: 380/400/415 V, 50 Hz	sản xuất, thông tin này có trên website hãng sản xuất tổ máy. (Nhà	4	Điện áp danh định: 0.6/1kV	VC Vỏ ngoài: PVC, màu đen
+chunk:IB2600192365_0	3:380/400	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			2	Điện áp 220/380 V.	Tủ chuyển nguồn tự động (ATS)
+chunk:IB2600252022_0	-	3:400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	Điện áp; tần số: 230/400V; 50Hz	Máy phát điện	2	+Điện áp sử dụng: 0,6/1KV	+Quy cách sản phẩm: Cu/XLPE/PVC
+chunk:IB2600278676_0	3:400	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			2	Điện áp làm việc định mức của thiết bị (Ue) (1 pha/ 3 pha): 230/400 VAC	Điện áp làm việc định mức của thiết bị (Ue) (1 pha/ 3 pha): 230/400 VAC
+chunk:IB2600307179_0	3:690	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ		Máy phát điện chạy dầu Diesel mới 100%,	2	+ Điện áp AC: 160VAC - 280VAC (pha-	ATS) - Đáp ứng nguồn điện trạm sử dụng:
+chunk:IB2600320499_0	1:220	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			2	- Điện áp: 220V	Bộ sạc ắc quy di động 12V/60A
+chunk:IB2600337362_0	3:400/415	3:400	đúng	bớt mức của thiết bị khác	Điện áp, số pha, tần số, tốc độ | Điện áp 400V/230V, 3 pha, 4 dây, tần số 50Hz, tốc độ 1500 vòng/ phút | Đạt: Đáp ứng	I | Máy phát điện	1	Điện áp | 400/415VAC - 3 pha - 50Hz. | Đạt: Đáp ứng	6 | Tủ đầu cực máy phát
+chunk:IB2600392438_0	3:400	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			2	Điện áp làm việc định mức của thiết bị (Ue) (1 pha/ 3 pha): 230/400 VAC	Điện áp làm việc định mức của thiết bị (Ue) (1 pha/ 3 pha): 230/400 VAC
+chunk:IB2600464766_7	-	3:400	đúng	hết xung đột: dòng thiết bị khác bị bỏ, có dòng khối tổ máy	2 Điện áp danh định 3 pha - 4 dây, 230/400 V AC	II. THÔNG SỐ ĐIỆN ĐẦU RA (ALTERNATOR &	1	1 Điện áp định mức 0,6/1 kV	2.2 Cáp lực 0,6/1 kV Cu/XLPE/PVC 3×185 + 1×120 mm²
+chunk:IB2600507094_0	1:220	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			2	- Điện áp định mức (Un): ≥ 220 Vac.	Cắt lọc sét bảo vệ (SPD)
+chunk:IB2600575567_2	3:8000	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			2	Автомат impulse withstand voltage 8 kV; [Ue] rated operational voltage 690	Автомат impulse withstand voltage 8 kV; [Ue] rated operational voltage 690
+chunk:IB2600588204_3	1:220/230	1:230	đúng	bớt mức của thiết bị khác	14 Điện áp định mức 220-230V, ±1,5%, xoay chiều Đạt Không đạt	khiển máy phát và ổ khóa điện đề nổ	1	3 Điện áp định mức 220/230V Đạt Không đạt	b) Yêu cầu kỹ thuật đối với tủ chuyển nguồn tự động (ATS)
+chunk:IB2600591659_0	-	3:15750	đúng, cần biết	máy phát tua-bin 220 MW 15,75 kV (gói sửa chữa nhà máy nhiệt điện) — câu C1	- Máy phát của nhà sản xuất Shanghai Electric Power Generation Equipment Co., Ltd (Trung Quốc), công suất định mức: 220MW, điện áp/dòng điện định mức: 15,75 kV/	1.2.2.2. Máy phát điện	1	Máy biến điện áp khô điện áp 6kV÷21kV	Máy biến điện áp khô điện áp 6kV÷21kV
+chunk:IB2600604403_tmxo4kw1a_0	3:6600	-	đúng	mọi dòng nêu số ở khối thiết bị khác / thiết bị khác bị bỏ			1	cấp điện áp 6.600V hoạt động liên tục.	Quạt gió chính FDF hút không khí từ môi trường bên ngoài đưa vào ống góp gió được điều
+
+# Phần 2: gói ghép (đường bot hsmtTextOf → hintsOf) đổi điện áp cần: gói | trước (#1765 17dcb580) | sau (PR 4d67eddd). Trùng thay đổi của khúc trong gói (phần 1), trừ 2 gói riêng: IB2400031211, IB2500344346 (soát: đúng — bỏ cáp 300/500V, 600/1000V; có dòng khối tổ máy).
+pkg:IB2200014769	-	3:380
+pkg:IB2200040782	3:380/415	3:380
+pkg:IB2200070865	-	3:400
+pkg:IB2200073825	3:1000	-
+pkg:IB2200091298	3:380/400	3:400
+pkg:IB2300000816	-	3:400
+pkg:IB2300030459	-	3:6600
+pkg:IB2300042675	3:380/400	3:380
+pkg:IB2300042764	-	3:6600
+pkg:IB2300064290	-	3:380/400
+pkg:IB2300069124	3:3000	-
+pkg:IB2300078874	-	3:380/400
+pkg:IB2300080302	3:690	-
+pkg:IB2300089150	-	3:380/400
+pkg:IB2300089882	-	3:400
+pkg:IB2300116904	1:220/230	-
+pkg:IB2300136367	-	3:380/400
+pkg:IB2300146729	3:400	-
+pkg:IB2300205363	3:380/415	3:415
+pkg:IB2300218430	3:400	-
+pkg:IB2300220257	3:380/400/415	3:380/400
+pkg:IB2300243166	-	3:400
+pkg:IB2300254479	3:380/400	-
+pkg:IB2300269124	-	3:400
+pkg:IB2300269619	3:380/400/415	3:400/415
+pkg:IB2300299959	3:690	-
+pkg:IB2300305099	-	3:380/400
+pkg:IB2300305484	-	3:380
+pkg:IB2300319233	3:380/415	3:415
+pkg:IB2300322971	3:400	-
+pkg:IB2300331197	3:1000	-
+pkg:IB2300340274	3:380/400/415	3:380/400
+pkg:IB2300340905	-	3:380/400
+pkg:IB2300343208	-	3:380
+pkg:IB2300347693	-	3:380
+pkg:IB2300368256	-	3:380
+pkg:IB2300369012	3:690	-
+pkg:IB2400026437	3:380/400/415	3:400/415
+pkg:IB2400030643	-	3:380/400
+pkg:IB2400031211	-	3:380/400/415
+pkg:IB2400032948	3:400	-
+pkg:IB2400065926	-	3:400
+pkg:IB2400067156	3:450	-
+pkg:IB2400077583	3:1000	-
+pkg:IB2400079896	3:380/400	-
+pkg:IB2400100405	-	3:6300
+pkg:IB2400103308	3:690	-
+pkg:IB2400111794	3:690	-
+pkg:IB2400125924	1:220/230	1:230
+pkg:IB2400127023	1:220/230	1:230
+pkg:IB2400131610	-	3:400
+pkg:IB2400139788	-	3:380/400
+pkg:IB2400162597	3:380/400	3:400
+pkg:IB2400168837	-	3:10500
+pkg:IB2400270154	-	3:380/400
+pkg:IB2400303471	-	3:400
+pkg:IB2400333932	-	3:6300
+pkg:IB2400389666	-	3:400
+pkg:IB2400389856	-	3:400
+pkg:IB2400479497	-	3:380
+pkg:IB2400481610	3:690	-
+pkg:IB2400528342	3:380/400	3:400
+pkg:IB2400545050	3:380/400	3:400
+pkg:IB2400554981	3:690	-
+pkg:IB2400562787	-	3:400
+pkg:IB2400573714	3:380/400	3:400
+pkg:IB2400595350	-	3:400
+pkg:IB2500020231	-	3:400
+pkg:IB2500021409	3:380/400	3:400
+pkg:IB2500055933	3:480	-
+pkg:IB2500056085	-	3:400
+pkg:IB2500058119	3:380/400/415	-
+pkg:IB2500076938	3:690	-
+pkg:IB2500102600	-	3:6300
+pkg:IB2500198459	3:690	-
+pkg:IB2500198948	-	3:400/415
+pkg:IB2500219677	-	3:380
+pkg:IB2500287209	3:380	-
+pkg:IB2500291421	3:380/400	3:400
+pkg:IB2500314001	1:220/230	1:230
+pkg:IB2500327119	-	3:400/415
+pkg:IB2500337345	-	3:380
+pkg:IB2500344346	-	3:400
+pkg:IB2500360458	3:380	-
+pkg:IB2500376934	1:220/230	1:230
+pkg:IB2500395874	3:400	-
+pkg:IB2500415487	1:220/230	1:230
+pkg:IB2500416364	3:400	-
+pkg:IB2500460613	3:690	-
+pkg:IB2500462306	3:400	-
+pkg:IB2500474495	-	3:400
+pkg:IB2500524888	3:415	-
+pkg:IB2500536474	1:220	-
+pkg:IB2500570880	3:1500	-
+pkg:IB2500571943	3:690	-
+pkg:IB2600021464	3:400/415	3:400
+pkg:IB2600072892	3:380/415	-
+pkg:IB2600107587	3:18000	-
+pkg:IB2600120148	3:500	-
+pkg:IB2600164177	-	3:380/400/415
+pkg:IB2600192365	3:380/400	-
+pkg:IB2600252022	-	3:400
+pkg:IB2600278676	3:400	-
+pkg:IB2600307179	3:690	-
+pkg:IB2600320499	1:220	-
+pkg:IB2600337362	3:400/415	3:400
+pkg:IB2600392438	3:400	-
+pkg:IB2600464766	-	3:400
+pkg:IB2600507094	1:220	-
+pkg:IB2600591659	-	3:15750

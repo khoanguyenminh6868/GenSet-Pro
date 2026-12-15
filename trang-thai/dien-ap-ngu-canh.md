@@ -1,0 +1,8 @@
+- 2026-12-15 ~12:30 UTC — XONG việc dien-ap-ngu-canh (Khoa duyệt C2 tau-va-dien-ap-cap + C1 soat-sua-nho-1512-3).
+- PR nháp #1772 `claude/dien-ap-ngu-canh`, base main, đầu `ee049dce` (gộp main 3bb17ccb sau squash #1765). Không merge.
+- Khối ngữ cảnh trong `voltNeedOf`: bỏ dòng ở khối thiết bị khác, gỡ xung đột chỉ khi có dòng khối tổ máy mạnh.
+- Quét mọi chữ: 117 khúc / 110 gói / 3 bidhist đổi, soát từng chữ: 115 đúng, 2 trung tính, 1 mất đúng luật, 2 đúng cần biết, 0 sai.
+- 27 chữ không chấm vì cáp: 20 nay chấm, 7 vẫn không chấm (IB2500061368_0 còn sót). Top 30: 0 lượt đổi (giống từng byte).
+- CI xanh 4d67eddd (suppliers 49528191990, server 49528191807); ee049dce: server xanh 49534800048, suppliers đang chạy lúc ghi.
+- Báo cáo: nghiem-thu/dien-ap-ngu-canh.md + .tsv. Câu hỏi: cau-hoi/dien-ap-ngu-canh.md (C1–C3, không chặn).
+- Không việc bị chặn.
