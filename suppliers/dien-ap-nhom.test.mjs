@@ -16,6 +16,19 @@ test("nhóm {380, 400, 415}: mọi cặp trong nhóm khớp, hai chiều", () =>
   assert.equal(fit(v3(415), row("380V")), "match");
 });
 
+test("416 V cùng nhóm {380, 400, 415} (Khoa duyệt 15/12/2026, sua-nho-1512-3 mục 4); 416 ↔ 440 / 480 vẫn lệch", () => {
+  for (const h of [380, 400, 415, 416]) for (const r of ["416V", "240/416V", "380V", "400/230V", "415V"]) assert.equal(fit(v3(h), row(r)), "match", `${h} ↔ ${r}`);
+  assert.equal(fit(v3(416), row("440V")), "off");
+  assert.equal(fit(v3(440), row("416V")), "off");
+  assert.equal(fit(v3(480), row("240/416V")), "off");
+  assert.equal(fit(v3(440), row("400-416V")), "off");
+  assert.equal(fit(v3(380), row("400-416V")), "match");
+  assert.deepEqual(voltNeedOf("Điện áp: 400 V\nĐiện áp: 416 V", 3)?.volts, [400, 416]);
+  assert.equal(voltNeedOf("Điện áp: 416 V\nĐiện áp: 440 V", 3), null);
+  // "400 & 440 VAC" cùng dòng: Khoa giữ không chấm (không đổi)
+  assert.equal(voltNeedOf("Điện áp: 400 & 440 VAC", 3), null);
+});
+
 test("440 V riêng: 440 ↔ 400 lệch (trước khớp: đúng 10 %), 440 ↔ 380 / 415 lệch, 440 ↔ 440 khớp", () => {
   assert.equal(fit(v3(400), row("440V")), "off");
   assert.equal(fit(v3(440), row("400V")), "off");

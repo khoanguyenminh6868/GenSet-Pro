@@ -1780,7 +1780,8 @@ export function onePhaseOf(u) {
 // Tương đương: NHÓM CỐ ĐỊNH (Khoa duyệt 15/12/2026, câu C1 của cau-hoi/dien-ap-sua.md; thay dung sai "lệch ≤ 10 %" của bản đầu, vốn
 // không bắc cầu: 400 ↔ 440 khớp mà 380 ↔ 440 lệch): {380, 400, 415} V một mức, {220, 230, 240} V một mức (tổ máy một pha so điện áp
 // pha); 440 V riêng; mọi điện áp khác (127/220, 480, 6,3 / 6,6 kV…) chỉ khớp đúng số. currentChecks (dòng điện) giữ cách 10 % của nó.
-const VOLT_GROUPS = [[380, 400, 415], [220, 230, 240]];
+// 416 V vào nhóm {380, 400, 415} (Khoa duyệt 15/12/2026, sua-nho-1512-3 mục 4; jet-power "416V / 60Hz / 1800RPM", "240/416V").
+const VOLT_GROUPS = [[380, 400, 415, 416], [220, 230, 240]];
 const voltGroupOf = (v) => VOLT_GROUPS.find((g) => g.some((x) => Math.abs(x - v) < 1e-6)) || [v];
 const sameVolt = (a, b) => voltGroupOf(a).some((x) => Math.abs(x - b) < 1e-6);
 // Điểm của bước chọn: khớp +VOLT_POINTS, lệch −VOLT_POINTS. Nhỏ hơn nửa mức cộng nhỏ nhất của một thông số đạt HSMT (spec-wants POINTS:
