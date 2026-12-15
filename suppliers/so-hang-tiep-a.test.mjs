@@ -27,7 +27,7 @@ test("1103A-33TG1 (n1032): xi lanh 3, dầu 7.9 litres, điện áp 12 V, phun D
   for (const k of ["cyl", "oil", "elecv", "fuelsys"]) assert.ok(d.makerKeys.includes(k), `makerKeys thiếu ${k}`);
   const got = (fid) => mk(d, fid, "perkins").map((it) => [it.value, it.unit ?? null, it.raw, it.src.n, it.ext]);
   assert.deepEqual(got("cylinders"), [[3, null, "3 vertical in-line", 1032, ["perkins"]]]);
-  assert.deepEqual(got("oil_capacity"), [["7.9 litres", null, "7.9 litres", 1032, ["perkins"]]]);
+  assert.deepEqual(got("oil_capacity"), [[7.9, "L", "7.9 litres", 1032, ["perkins"]]]);
   assert.deepEqual(got("electrical_vdc"), [[12, "VDC", "12 volt", 1032, ["perkins"]]]);
   assert.deepEqual(got("fuel_system"), [["Direct injection", null, "Direct injection", 1032, ["perkins"]]]);
   const L = lines("perkins", 1032);
