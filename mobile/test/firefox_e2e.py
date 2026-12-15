@@ -1,0 +1,114 @@
+"""Máy ảo Android (CI): Firefox thật + Violentmonkey + web/vnegp.user.js trên một gói thật, xem tệp có vào thư mục Download không.
+Chạy trong mobile/test: python3 firefox_e2e.py <adb> <cổng geckodriver> <violentmonkey.xpi> <link script>. Ảnh và nhật ký ở shots/ff-*.
+Cài được Violentmonkey thì script chạy y như trên điện thoại; không cài được thì chèn script vào trang và in rõ "CHÈN TAY"."""
+import base64, json, re, subprocess, sys, time, urllib.request
+from goi_url import URL
+ADB, PORT, XPI, SCRIPT_URL = sys.argv[1:5]
+BASE = f"http://127.0.0.1:{PORT}"
+
+def sh(*a, t=60):
+    try: return subprocess.run([ADB, *a], capture_output=True, timeout=t).stdout.decode("utf8", "replace")
+    except subprocess.TimeoutExpired: return ""
+def shot(n): open(f"../shots/ff-{n}.png", "wb").write(subprocess.run([ADB, "exec-out", "screencap", "-p"], capture_output=True, timeout=60).stdout)
+def log(*a): print(time.strftime("%H:%M:%S"), *a, flush=True)
+
+def wd(method, path, body=None, t=120):
+    req = urllib.request.Request(BASE + path, method=method, data=None if body is None else json.dumps(body).encode(),
+                                 headers={"Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=t) as r: return json.loads(r.read() or b"{}").get("value")
+    except urllib.error.HTTPError as e: raise RuntimeError(f"{method} {path}: {e.read().decode()[:400]}")
+
+sid = None
+def s(method, path, body=None, t=120): return wd(method, f"/session/{sid}{path}", body, t)
+def js(code, *args): return s("POST", "/execute/sync", {"script": code, "args": list(args)})
+def go(url): s("POST", "/url", {"url": url}, t=180)
+
+def downloads():
+    out = sh("shell", "ls", "-l", "/sdcard/Download/")
+    return {m.group(2): int(m.group(1)) for m in re.finditer(r"\s(\d+)\s+\d{4}-\d\d-\d\d \d\d:\d\d (.+?)\s*$", out, re.M)}
+def tap_text(pattern):
+    sh("shell", "uiautomator", "dump", "/sdcard/u.xml")
+    x = sh("exec-out", "cat", "/sdcard/u.xml")
+    for m in re.finditer(r'<node[^>]*text="([^"]*)"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', x):
+        if re.fullmatch(pattern, m.group(1), re.I):
+            a = list(map(int, m.groups()[1:])); sh("shell", "input", "tap", str((a[0] + a[2]) // 2), str((a[1] + a[3]) // 2))
+            log("bấm trên màn hình:", m.group(1)); return True
+    return False
+def wait_new(before, secs, what):
+    end = time.time() + secs
+    while time.time() < end:
+        tap_text(r"Download|Tải xuống|Tải về")  # Firefox có lúc hỏi trước khi tải
+        now = downloads(); new = {k: v for k, v in now.items() if k not in before or before[k] != v}
+        if new and all(v > 0 for v in new.values()):
+            time.sleep(3)
+            if downloads() == now: log(f"{what}: có tệp", new); return new
+        time.sleep(3)
+    shot("loi-" + re.sub(r"\W+", "-", what)); log(f"{what}: KHÔNG thấy tệp mới sau {secs} giây"); return {}
+
+def ui_state():
+    return js("""const h = document.getElementById('vnegp-safari'); if (!h || !h.shadowRoot) return null;
+      const r = h.shadowRoot; return { open: !!r.querySelector('.open') && !r.querySelector('.open').hidden,
+        panel: !r.querySelector('.panel').hidden, note: r.querySelector('.note').textContent,
+        rows: [...r.querySelectorAll('.row:not(.head) .n')].map(e => e.textContent) };""")
+
+ok = True
+sh("shell", "rm", "-rf", "/sdcard/Download/*")
+sid = wd("POST", "/session", {"capabilities": {"alwaysMatch": {"moz:firefoxOptions": {"androidPackage": "org.mozilla.firefox"}}}}, t=300)["sessionId"]
+log("đã mở Firefox trên máy ảo")
+mode = "VIOLENTMONKEY"
+try:
+    s("POST", "/moz/addon/install", {"addon": base64.b64encode(open(XPI, "rb").read()).decode(), "temporary": True}, t=180)
+    log("đã cài Violentmonkey"); time.sleep(8)
+    go(SCRIPT_URL); time.sleep(10)
+    installed = False
+    for _ in range(20):
+        for h in s("GET", "/window/handles"):
+            s("POST", "/window", {"handle": h})
+            if not s("GET", "/url").startswith("moz-extension://"): continue
+            clicked = js("""const b = [...document.querySelectorAll('button')].find(b => /^(install|reinstall|confirm|cài)/i.test(b.textContent.trim()) && !b.disabled);
+              if (b) { b.click(); return b.textContent.trim(); } return [...document.querySelectorAll('button')].map(b => b.textContent.trim()).join(' | ');""")
+            log("trang cài của Violentmonkey:", clicked)
+            if re.match(r"(?i)install|reinstall|confirm|cài", clicked or ""): installed = True
+        if installed: break
+        time.sleep(3)
+    shot("1-cai-script")
+    if not installed: raise RuntimeError("không bấm được nút cài script của Violentmonkey")
+    time.sleep(5); s("POST", "/window", {"handle": s("GET", "/window/handles")[0]})
+except Exception as e:
+    mode = "CHÈN TAY"; log("không cài được qua Violentmonkey:", str(e)[:300])
+
+go(URL); time.sleep(20)
+if mode == "CHÈN TAY" or not ui_state():
+    if mode != "CHÈN TAY": log("Violentmonkey đã cài nhưng script không chạy trên trang (không thấy nút 'Tệp của gói')"); ok = False
+    mode = "CHÈN TAY"
+    src = urllib.request.urlopen(SCRIPT_URL, timeout=60).read().decode()
+    go(URL); time.sleep(2)
+    js("const e = document.createElement('script'); e.textContent = arguments[0]; document.documentElement.appendChild(e);", src); time.sleep(15)
+log("cách chạy script:", mode)
+st = ui_state(); log("giao diện:", st); shot("2-goi")
+if not st or not st["open"]: sys.exit("KHÔNG thấy nút 'Tệp của gói'")
+js("document.getElementById('vnegp-safari').shadowRoot.querySelector('.open').click()")
+for _ in range(30):
+    st = ui_state()
+    if st["rows"]: break
+    time.sleep(2)
+log("danh sách:", st["rows"], "|", st["note"]); shot("3-danh-sach")
+if not st["rows"]: sys.exit("KHÔNG đọc được danh sách tệp")
+
+for i in range(min(2, len(st["rows"]))):
+    before = downloads()
+    js("[...document.getElementById('vnegp-safari').shadowRoot.querySelectorAll('.row:not(.head) button')][arguments[0]].click()", i)
+    ok &= bool(wait_new(before, 120, f"tải tệp {i + 1} ({st['rows'][i]})")); shot(f"4-tai-{i + 1}")
+    log("trang vẫn ở gói:", "notifyNo=" in s("GET", "/url"))
+
+js("document.getElementById('vnegp-safari').shadowRoot.querySelector('.panel button').click()")
+before = downloads()
+js("""document.querySelector('a[href="#info-general"]')?.click();
+  setTimeout(() => [...document.querySelectorAll('span.tags-fileAttach')].find(e => /Tải TBMT/.test(e.textContent))?.click(), 3000);""")
+ok &= bool(wait_new(before, 90, "Tải TBMT")); shot("5-tbmt")
+log("thư mục Download:", downloads())
+try: s("DELETE", "")
+except Exception: pass
+print("KẾT QUẢ:", "ĐẠT" if ok else "CHƯA ĐẠT", "| cách chạy script:", mode)
+sys.exit(0 if ok else 1)
