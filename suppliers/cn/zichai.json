@@ -439,5 +439,11 @@
         "| | Weight(kg) | 18000 | 22000"
       ]
     }
+  ],
+  "marine": [
+    {
+      "n": 116,
+      "quote": "ZICHAI L6160 Marine Diesel Engine"
+    }
   ]
 }

@@ -664,6 +664,24 @@
       ]
     }
   ],
+  "marine": [
+    {
+      "n": 108,
+      "quote": "URL: https://penlucky.com/generator/marine-generator/plwm-series-models-power-by-weichai/"
+    },
+    {
+      "n": 116,
+      "quote": "4BT3.9-GM Marine Generator Engine（47-65KW)"
+    },
+    {
+      "n": 119,
+      "quote": "Cummins 6BT5.9-GM Series Marine Generator Engine(80-115KW)"
+    },
+    {
+      "n": 120,
+      "quote": "Cummins 6CTA8.3-GM Series Genuine Marine Auxiliary Engine(115-175KW)"
+    }
+  ],
   "controllers": [
     {
       "brand": "ComAp",

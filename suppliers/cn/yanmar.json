@@ -473,5 +473,11 @@
         "| The TNV engines now proudly take up the running as Yanmar’s premium small | 3.5L Capacity Shallow Oil Pan"
       ]
     }
+  ],
+  "marine": [
+    {
+      "n": 108,
+      "quote": "single-engine-single-shaft vessels"
+    }
   ]
 }

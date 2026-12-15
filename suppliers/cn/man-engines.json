@@ -780,5 +780,23 @@
         "| depend on engine | configuration"
       ]
     }
+  ],
+  "marine": [
+    {
+      "n": 104,
+      "quote": "URL: https://www.man.eu/engines/en/products/marine/auxiliary-motors/auxiliary-motors.html"
+    },
+    {
+      "n": 110,
+      "quote": "URL: https://www.man.eu/engines/en/products/marine/engines-for-commercial-shipping/man-in-line-six-cylinder-motor.html"
+    },
+    {
+      "n": 1004,
+      "quote": "URL: https://www.man.eu/content/dam/man/man-engines/doc/produkte/marine-1/Marine-DualFuel-EN.pdf/_jcr_content/renditions/original./Marine-DualFuel-EN.pdf"
+    },
+    {
+      "n": 1005,
+      "quote": "From: https://www.man.eu/engines/en/products/marine/auxiliary-motors/auxiliary-motors.html"
+    }
   ]
 }

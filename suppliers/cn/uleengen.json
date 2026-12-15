@@ -3036,6 +3036,24 @@
       ]
     }
   ],
+  "marine": [
+    {
+      "n": 114,
+      "quote": "船用发电机 玉柴船用发电机"
+    },
+    {
+      "n": 115,
+      "quote": "家 产品 船用发电机 潍柴船用发电机"
+    },
+    {
+      "n": 116,
+      "quote": "船用发电机 康明斯船用发电机"
+    },
+    {
+      "n": 118,
+      "quote": "Home Products Marine Generator Weichai Marine Generator"
+    }
+  ],
   "controllers": [
     {
       "brand": "ComAp",

@@ -1404,6 +1404,24 @@
       ]
     }
   ],
+  "marine": [
+    {
+      "n": 101,
+      "quote": "Description of SDEC Marine Generator"
+    },
+    {
+      "n": 106,
+      "quote": "Description of Cummins Marine Generator"
+    },
+    {
+      "n": 127,
+      "quote": "Description of Deutz Marine Engine"
+    },
+    {
+      "n": 128,
+      "quote": "The RISE Power Leroy Somer alternator is specially designed and adapted for applications in marine industry, rental and telecommunications, to name a few."
+    }
+  ],
   "controllers": [
     {
       "brand": "Deep Sea",

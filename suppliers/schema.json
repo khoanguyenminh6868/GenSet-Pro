@@ -57,6 +57,20 @@
         "properties": { "n": { "type": "integer" }, "title": { "type": "string" }, "header": { "type": "array", "items": { "type": "string" } }, "rows": { "type": "array", "items": { "type": "string" } } }
       }
     },
+    "marine": {
+      "type": "array",
+      "description": "Phân loại TÀU (may-tau-phan-loai, Khoa 15/12/2026): trang nguồn n là tổ máy / động cơ / đầu phát bản tàu (marine) theo CHỮ NGUỒN (tiêu đề, mục, dòng: Marine, 船用, Ship, CCS / IMO…), không suy theo mã. Mọi bản ghi web/catalog.js đọc từ trang đó mang `use: \"marine\"`; có `lines` thì CHỈ các dòng bảng đó (trang lẫn tàu và bờ). Trang / dòng không có ở đây là máy phát điện (trên bờ). verify.mjs kiểm quote có trong tệp nguồn n và có dấu hiệu tàu, lines là dòng của bảng cùng n",
+      "items": {
+        "type": "object",
+        "required": ["n", "quote"],
+        "additionalProperties": false,
+        "properties": {
+          "n": { "type": "integer" },
+          "lines": { "type": "array", "items": { "type": "string" }, "minItems": 1, "description": "Dòng bảng nguyên văn (specTables cùng n) là bản tàu; không có = cả trang" },
+          "quote": { "type": "string", "description": "Câu nguyên văn trong sources/<id>/<n>.md nói trang / dòng là bản tàu" }
+        }
+      }
+    },
     "manufacturing": {
       "type": "array",
       "description": "Nơi sản xuất (đầu phát / bộ điều khiển / hãng): nước, thành phố, dòng sản phẩm nếu nguồn nói. Có src + quote (nguyên văn, kiểm trong trang đã lưu) hoặc khoa (quyết định của Khoa khi nguồn không nói thẳng)",

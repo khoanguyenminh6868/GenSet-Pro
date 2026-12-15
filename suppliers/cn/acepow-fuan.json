@@ -5263,6 +5263,36 @@
       ]
     }
   ],
+  "marine": [
+    {
+      "n": 164,
+      "quote": "Home Products Ship Diesel Generator 24KW Marine Genset Generator"
+    },
+    {
+      "n": 176,
+      "quote": "Home Products Ship Diesel Generator 100KVA Marine Diesel Genset"
+    },
+    {
+      "n": 189,
+      "quote": "Home Products Ship Diesel Generator 40KW 3 Phase Ship Diesel Generator , Marine Diesel Generator Set"
+    },
+    {
+      "n": 197,
+      "quote": "Home Products Ship Diesel Generator CCS 6 Cylinders 30KVA Ship Diesel Generator , Genset Generator For Boats"
+    },
+    {
+      "n": 213,
+      "quote": "Home Products Ship Diesel Generator ISO9001 50KVA 40KW 380V Ship Diesel Generator"
+    },
+    {
+      "n": 227,
+      "quote": "Home Products Ship Diesel Generator CCS Ship Diesel Generator"
+    },
+    {
+      "n": 236,
+      "quote": "Home Products Ship Diesel Generator Vertical 1500RPM Ship Diesel Generator , Water Cooled Marine Generator"
+    }
+  ],
   "controllers": [
     {
       "brand": "ComAp",

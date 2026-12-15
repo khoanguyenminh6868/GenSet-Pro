@@ -424,5 +424,15 @@
         "B4.5-DM        129  173         1800           Prime – 60 Hz     33.7 (8.9)     16.7 (4.4)          —                          3        —"
       ]
     }
+  ],
+  "marine": [
+    {
+      "n": 2003,
+      "quote": "Marine Propulsion and Auxiliary Engines"
+    },
+    {
+      "n": 2004,
+      "quote": "MARINE PROPULSION AND"
+    }
   ]
 }

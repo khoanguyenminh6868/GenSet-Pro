@@ -2631,6 +2631,21 @@
   // The other 61 supermaly pages with this layout (#1667) are not listed: Khoa to decide (cau-hoi/web-dot-6-bo-cuc.md).
   const PAIR_LABEL_ROWS = [{ supplierId: "supermaly", n: [200, 201, 202, 203, 204, 205], khoa: "Khoa 14/12/2026" }];
   const PAIR_LABEL_ROW = /^\|\s*([^|:：]{2,60}[:：][^|]*?)\s*\|\s*([^|:：]{2,60}[:：][^|]*?)\s*$/;
+  // Bảng mà cột ĐẦU là tên dòng động cơ đứng trước cột model tổ máy (may-tau-phan-loai, Khoa 15/12/2026 lấy lại trang tàu): danh sách
+  // TƯỜNG MINH NCC + n + dòng tiêu đề ĐẦU nguyên văn, không phải luật. weichai-heavy-machinery n301 / n312 / n316 "| Engine series | Set
+  // model | Genset power(kW) | Engine model | …": đọc nguyên bảng thì "WP4" thành tổ máy, "CQFJ30J-W#" thành động cơ, dung tích thành
+  // công suất (lý do #1667 bỏ trang). Bỏ ô đầu của tiêu đề và của từng dòng trước khi đọc: dòng còn lại vẫn là đoạn nguyên văn của dòng nguồn
+  // (`line` của bản ghi là đoạn đó, `row` vẫn là chỉ số dòng của bảng lưu). Tiêu đề đổi → đọc như cũ.
+  const LEAD_COL_DROP = [
+    { supplierId: "weichai-heavy-machinery", n: [301], header: "| Engine series | Set model | Genset power(kW) | Engine model | Frequency (Hz) | Emission | Rating | Main Dimensions(L*W*H)(mm) | Dry Weight(kg) | Fuel" },
+    { supplierId: "weichai-heavy-machinery", n: [312], header: "| Engine series | Displacement (L) | Set model | Genset power(kW) | Engine model | Frequency (Hz) | Governor | Emission | Rating | Main Dimensions(L*W*H)(mm) | Dry Weight(kg) | Fuel" },
+    { supplierId: "weichai-heavy-machinery", n: [316], header: "| Engine series | Set model | Genset power(kW) | Engine model | Frequency (Hz) | Governor | Emission | Rating | Main Dimensions(L*W*H)) | Dry Weight | Fuel" },
+  ];
+  const leadColDrop = (s, t) => {
+    if (!LEAD_COL_DROP.some((x) => x.supplierId === s.id && x.n.includes(+t.n) && String((t.header || [])[0] ?? "").trim() === x.header)) return t;
+    const drop = (l) => "| " + cellsOf(l).slice(1).join(" | ");
+    return { ...t, header: (t.header || []).map(drop), rows: (t.rows || []).map(drop) };
+  };
   const pairLabelRows = (s, t) => {
     if (!PAIR_LABEL_ROWS.some((x) => x.supplierId === s.id && x.n.includes(+t.n)) || (t.header || []).length) return t;
     const rows = (t.rows || []).flatMap((r) => { const m = String(r).trim().match(PAIR_LABEL_ROW); return m ? [`| ${m[1]}`, `| ${m[2]}`] : [r]; });
@@ -2652,7 +2667,7 @@
       note(ti >= 0 ? s.specTables[ti] : { n: x.n, title: "" }, ti >= 0 ? ti : null, null, "dòng tiêu đề bổ sung: bảng đổi tiêu đề / dòng đầu, không áp", `${x.header} / ${x.first}`);
     }
     (s.specTables || []).forEach((tRaw, ti) => {
-      const t0 = pairLabelRows(s, tRaw);
+      const t0 = pairLabelRows(s, leadColDrop(s, tRaw));
       const url = ((s.sources || []).find((x) => x.n === t0.n) || {}).url || "";
       // Header lines the crawl lost (HEADER_LINES, buoc-3-r3): put back in front of the saved ones, for the reading only.
       const hl = headerLinesOf(s, t0);
@@ -3087,7 +3102,7 @@
     }
     if (notes) silentRows(s, out, notes, note);
     const done = powerDoubts(s, titleGensets(s, meccaFreq(s, altMakeAsk(mergeRepeats(splitEngineCells(s, namedPower(s, tableDrops(s, rowExceptions(s, comboCyls(s, decimalCommaPages(s, headingDoubts(s, headerVolts(s, columnSpecs(s, out, note), note))), note), note), note), note), note))))));
-    return sheetConfigs(s, fdkSetNames(s, done, note), note);
+    return useTags(s, sheetConfigs(s, fdkSetNames(s, done, note), note));
   }
   // fdk-energy: the sheet's set and the web row's set are ONE set (fdk-ghep-ten, Khoa duyệt 13/12/2026; nghiem-thu/pdf-dot-1a-tiep.md
   // câu 1 nhánh dieu-phoi): the sheet prints "FDK-CG250/H1", the web table "CG250-H1 CONTACT" (catalog-a reads "CG250-H1"). A sheet
@@ -3311,6 +3326,8 @@
     ["mecca-power", 181, "| MC825MT | 825 | 660 | 750 | 600 | S6R2-PTAA | JP | 170 | 6L | 30.0 | E", "| Powered by Mitsubishi 50HZ 220-440 V 825-2750KVA"],
     ["mecca-power", 187, "| MC41MC | 41 | 33 | 37.5 | 30 | 4BTA3.9-GM47 | 47 | 12.0 | 4L | 3.9 | 1750*750*1130 | 850", "| Powered by CUMMINS Marine Series 50HZ 400/230 V 41-1100KVA"],
     ["mecca-power", 188, "| MC41M | 41 | 33 | 37.5 | 30 | 4BTA3.9-GM47 | 47 | 12.0 | 4L | 3.9 | 1750*750*1130 | 850", "| CUMMINS Marine Series 50HZ 400/230 V 41-1100KVA"],
+    ["mecca-power", 190, "| CCFJ-20 | 28 | 22 | 25 | 20 | 4BTA3.9-GM47 | 12 | 4L | 3.9 | E | 1670*850*1270 | 800", "| DCEC Cummins Marine Diesel Generator Set 50HZ 430/230V 20-132KW"],
+    ["mecca-power", 190, "| CCFJ-150 | 206 | 165 | 188 | 150 | NT855-D(M) | 47 | 6L | 14 | E | 2760*1000*1790 | 2700", "| CCEC Cummins Marine Diesel Generator Set 50HZ 400/230V 150-1500KW"],
     // web-dot-5 PR 2 (điều phối 13/12/2026, Khoa duyệt đợt 5): dòng một ô ngay trên tiêu đề bảng của minsun-motor "| … QUOTATION (50Hz)",
     // acepow-fuan "| 50HZ YANGDONG DIESEL GENERATOR …", rise-power "| Deutz Series Generator Set 50Hz …". Bỏ, không đưa vào: rise n106
     // "50/60Hz" (hai tần số); minsun n105 bảng GF-C25 "(60Hz)" và n109 bảng GF-S15 "(50Hz)", acepow n101 bảng APYD-20 / YND485D "60HZ …" và
@@ -3371,6 +3388,10 @@
     ["walter-yangzhou", 115, "| CCFJ24JW | 24 | 30 | 50/400 | D226B-3CD | 30/1500 | 3 | 105*120 | 3.117 | 5.52 | 1580*1200*1180 | 1130", "| 50HZ"],
     ["walter-yangzhou", 115, "| CCFJ24JW | 24 | 30 | 60/440 | D226B-3CD1 | 40/1800 | 3 | 105*120 | 3.117 | 5.52 | 1580*1200*1180 | 1130", "| 60HZ"],
     ["walter-yangzhou", 115, "| CCFJ350JW | 350 | 437.5 | 50/400 | 6M26CD447E200 | 406/1500 | 6 | 150*150 | 15.9 | 69 | 3500*1500*1800 | 4000", "| 50HZ"],
+    ["walter-yangzhou", 116, "| CCFJ50JW | 50 | 62.5 | 60/480 | 4BTA3.9-GM65 | 65/1800 | 4 | 102*102 | 3.9 | 12.53 | 1740*850*1270 | 850", "| 60HZ"],
+    ["walter-yangzhou", 116, "| CCFJ30JW | 30 | 37.5 | 50/400 | 4BTA3.9-GM47 | 47/1500 | 4 | 102*102 | 3.9 | 6.39 | 1650*850*1270 | 760", "| 50HZ"],
+    ["walter-yangzhou", 116, "| CCFJ40JW | 40 | 50 | 50/400 | B3.9CMII64G | 47/1500 | 4 | 102*102 | 3.9 | 8.8 | 1750*850*1350 | 950", "| 50HZ"],
+    ["walter-yangzhou", 116, "| CCFJ150JW | 150 | 187.5 | 50/400 | NT855-DM | 180/1500 | 6 | 140*152 | 14 | 28.65 | 300*1050*1650 | 2600", "| 50HZ"],
     ["walter-yangzhou", 2002, "| WET-220 | 275 | 220 | 250 | 200 | YC6MK350L-D20 | 2900*1100*1600", "| 50HZ"],
     ["walter-yangzhou", 2003, "| WET-200 | 250 | 200 | 237.5 | 190 | WP10D238E200 | 2850*1040*1580", "| 50HZ"],
     ["ettes-power", 101, "| EM-66B5 | 66 | 93 | E0834LE322 | 80 | 4.L | 4.6 | 36.5% | 45.0% | 81.5% |", "| MAN Biogas Engine Generator & CHP (50Hz, 1500rpm)"],
@@ -9497,6 +9518,7 @@
     ["tecgen-fujian", 159, null, "QSK19-G13", "| Compression Ratio | 13.9:1 | 15:1", "compr", "longkai-power: 17"],
     ["tecgen-fujian", 470, null, "YND490D", "| Displacement (L) | 2.156 | 2.54", "disp", "bobig-power 2.42, lees-power 2.54, waeta-fujian 2.41, wintpower 2.417"],
     ["tecgen-fujian", 336, "TG18QCSD6", "QC480D", "| Displacement (L) | 1.357", "disp", "yongcai-elecmama: 1.809"],
+    ["tecgen-fujian", 142, "TG275WCM", "WP10CD238E200", "| Cylinder No. | 4", "cyl", "fengfa-taizhou, kangwo-guangdong, yongcai-elecmama: 6"],
     ["tecgen-fujian", 272, "TG34B", "F4L912", "| Displacement | 3.77L", "disp", "kanpor-fuan: 4.086"],
     ["tecgen-fujian", 573, null, "SC7H250D2", "| Compression Ratio | 17.3:1 | 17:1", "compr", "depco-power, fdk-energy, genlitec, longkai-power, pauway-tianjin: 16"],
     ["tecgen-fujian", 695, null, "YC4A180L-D20", "| Compression Ratio | 17:1 | 18:1", "compr", "keypower, mpmc-powertech, pauway-tianjin, powerzoo: 17.5"],
@@ -9617,6 +9639,8 @@
     ["tecgen-fujian", 829, null, "JE493DB-04", null, "| Engine Model: | JE493DB-04", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
     ["tecgen-fujian", 833, null, "R6105ZD", null, "| Engine Model: | R6105ZD", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
     ["tecgen-fujian", 833, null, "TGI274S75", "alternator", "| Alternator: | TGI274S75", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 838, "TGWC-15M", null, null, "| Engine Model | WP2.3CD25E200", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
+    ["tecgen-fujian", 838, "TGWC-15M", null, null, "| Alternator Model | TGM-10-4", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
     ["tecgen-fujian", 845, "TG165WCS", null, null, "| Engine Model | WP6D152E200", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
     ["tecgen-fujian", 851, null, "1-3 Years", null, "| Voltage | 220-690V | Warranty | 1-3 Years", "drop", null, "B: mã động cơ là chữ rác"],
     ["tecgen-fujian", 852, null, "6BTA5.9-G2", null, "| Engine Model: | 6BTA5.9-G2", "nopower", null, "D: công suất trộn hai sản phẩm / hai ô (standby < prime, tỉ số > 1,25 hoặc kVA / kW lệch)"],
@@ -9734,7 +9758,11 @@
       [117, "HY 150GF", "| HY 150GF | 150 | 165 | R6113ZLD | 178 | 232"], [117, "HY 180GF", "| HY 180GF | 180 | 198 | 6126ZLD3 | 200 | 210"], [117, "HY 200GF", "| HY 200GF | 200 | 220 | 6126ZLD4 | 220 | 210"],
       [117, "HY 250S", "| HY 250S | 250 | 275 | G128ZLD1 | 260 | 210"], [117, "HY 300S", "| HY 300S | 300 | 330 | 12V135AZD | 330 | 210"], [117, "HY 350S", "| HY 350S | 350 | 385 | 12V135AZLD | 372 | 210"],
       [117, "HY 400S", "| HY 400S | 400 | 440 | 12V135BZLD | 445 | 210"], [117, "HY 450S", "| HY 450S | 450 | 495 | 12V135BZLD-2 | 505 | 210"], [117, "HY 500S", "| HY 500S | 500 | 550 | 12V135BZLD-1 | 555 | 210"],
-      // n119 / n121 (mục "Marine Generator Set") bỏ cả trang — Khoa 15/12/2026 câu C1 (giữ n120: trang ghi "land power station").
+      [119, "HY 15GF", "| HY 15GF | 15 | 16.5 | 495D | 25.5 | 258"], [119, "HY 200GF", "| HY 200GF | 200 | 220 | 6126ZLD4 | 223 | 210"],
+      [121, "HY 500J", "| HY 500J | 500 | 550 | 6190ZLD | 540 | 205"], [121, "HY 550J", "| HY 550J | 550 | 605 | Z8V190 | 588 | 205"], [121, "HY 700J", "| HY 700J | 700 | 770 | 8190ZLC | 720 | 205"],
+      [121, "HY 800J", "| HY 800J | 800 | 880 | Z12V190D | 882 | 209"], [121, "HY 900J", "| HY 900J | 900 | 990 | Z12V190BD7 | 992 | 209"], [121, "HY 1000J", "| HY 1000J | 1000 | 1100 | A12V190ZL | 1200 | 209"],
+      [121, "HY 1500J", "| HY 1500J | 1500 | 1650 | H12V190ZL | 1740 | 209"], [121, "HY 2000J", "| HY 2000J | 2000 | 2200 | H16V190ZL | 2400 | 209"],
+      // n119 / n121 (mục "Marine Generator Set"): Khoa 15/12/2026 từng bảo bỏ, rồi ĐỔI Ý cùng ngày (may-tau-phan-loai): giữ, gắn loại "tàu".
     ].map(([n, genset, line]) => ["huayuan-weifang", n, genset, null, null, line, "setlevel", { from: "rated", to: "prime" }, "F: cột \"主要功率\" (= 主用 / prime) đọc thành mức rated; cột 备用功率 là standby"]),
     ...[["MP-320GF", "| MP-320GF | 462 | 370 | NA | NA | NTAA855-G7A | HCI444F | 3400x1280x1800 | 3050"], ["MP-480GF", "| MP-480GF | 660 | 528 | NA | NA | KTA19-G8 | HCI544E | 3550x1550x2100 | 4400"],
       ["MP-500GF", "| MP-500GF | 688 | 550 | NA | NA | KTAA19-G6A | HCI544F | 3550x1550x2100 | 4400"], ["MP-900GF", "| MP-900GF | 1265 | 1012 | NA | NA | KTA38-G9 | HCI634K | 4500x2100x2500 | 7500"],
@@ -12127,7 +12155,7 @@
     });
     // ROW_EXCEPTIONS apply to these set rows too (gia-tri-sai 24/11/2026: googol "Weight (kg)" `unsurespec`); they match by the
     // set model (`genset` of the entry) and the line word for word, like the rows of fromSupplier.
-    return rowExceptions(s, out, note);
+    return useTags(s, rowExceptions(s, out, note));
   }
   // The sets of GENSET_SHEETS (see there). A record has no `line` (the whole table is its source, as a sheet of fromSupplier:
   // the Tổ máy tab shows every line of the table), `row` null; a `columns` record has `column` (0 = first model column).
@@ -12251,6 +12279,19 @@
     if (!t || !CTL_GENSET_TABLES.some((x) => x.supplierId === s.id && x.n.includes(+t.n) && (t.header || []).includes(x.header))) return o.line;
     return "| " + cellsOf(o.line).slice(1).join(" | ");
   };
+  // Phân loại tàu (may-tau-phan-loai, Khoa 15/12/2026): bản ghi đọc từ trang ghi ở `marine[]` của hồ sơ NCC (chữ nguồn nói bản tàu, verify.mjs
+  // kiểm câu trích) mang `use: "marine"` + `useWhy` (câu trích); mục có `lines` chỉ gắn các dòng bảng đó (trang lẫn tàu và bờ). Mọi bản ghi
+  // khác không có `use` = máy phát điện (trên bờ). Không suy theo mã ("-GM", "-M", "CD"…). Gợi ý cấu hình đọc cờ MARINE_IN_SUGGEST của config-bot.mjs.
+  const useTags = (s, list) => {
+    const ms = Array.isArray(s.marine) ? s.marine : [];
+    if (!ms.length) return list;
+    for (const o of list) {
+      const m = ms.find((x) => x.n === o.n && (!x.lines || (o.line != null && x.lines.includes(o.line))));
+      if (m) { o.use = "marine"; o.useWhy = m.quote; }
+    }
+    return list;
+  };
+  const useOf = (u) => (u && u.use === "marine" ? "marine" : "generator");
   const rowsOf = (s) => {
     if (!rowsMemo.has(s)) {
       const rows = fromSupplier(s);
@@ -12951,7 +12992,7 @@
 
   // fuelOf(table, url, line?): { fuel, from, why } or null (the rule of the section "Fuel of a table and of its rows").
   const fuelOf = (t, url, line = null) => fuelFrom(fuelSigns(t, url), line);
-  const api = { build, builder, fuelOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, HEADER_VOLTS, V_LISTED_SHEETS, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, gensetKeyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, COLUMN_FIRST, V_SECOND_ENGINE, sheetPick, setVoltKey, SHEET_FORMATS, makerAcrossFacts, makerList, isPageNo, isSheetNo, KP_OCR_ROWS, kpOcrLine, KP_TEN_TRANG_SAI: KP_TEN_TRANG_SAI.map(({ n, from, to, pageTitle, khoa, why }) => ({ n, from, to: to[0], title: pageTitle, khoa, why })) };
+  const api = { build, builder, fuelOf, useOf, tally, partsIn, fromSupplier, gensetsOf, adjustCell, lineKey, GENSET_TABLES, MODEL_MAKES: MODEL_MAKES_LIST, MAKE_ORIGIN, HEADER_LINES, HEADER_VOLTS, V_LISTED_SHEETS, TABLE_CAPTIONS, MECCA_FREQ, unread, linePower,prime: (s) => { if (s && typeof s === "object") rowsOf(s); }, readsOf, useReads, needsOf, suggest, isCode, powersIn, cellsOf, keyOf, gensetKeyOf, specKey, headingOf, originOf, originIn, groupOf, groupIn, brandOf, entryMakes, madeOf, madeAt, madeIn, useManufacturing, controllersIn, SPEC, NEW_KEYS: [...NEW_KEYS], dispTwo, ENGINE_BRANDS, ALT_BRANDS, FOREIGN_ENGINE, ENGINE_COUNTRY, NO_GROUP, COUNTRY_GROUP, CONTROLLERS, columnSheets, COLUMN_FIRST, V_SECOND_ENGINE, sheetPick, setVoltKey, SHEET_FORMATS, makerAcrossFacts, makerList, isPageNo, isSheetNo, KP_OCR_ROWS, kpOcrLine, KP_TEN_TRANG_SAI: KP_TEN_TRANG_SAI.map(({ n, from, to, pageTitle, khoa, why }) => ({ n, from, to: to[0], title: pageTitle, khoa, why })) };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.GenbidCatalog = api;
 })(typeof window !== "undefined" ? window : globalThis);
