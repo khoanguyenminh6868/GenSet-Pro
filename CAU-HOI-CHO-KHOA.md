@@ -3,8 +3,8 @@
 Tệp do `cong-cu/cau-hoi.mjs` gộp từ `cau-hoi/*.md`, đừng sửa tay.
 
 ## Chưa hỏi Khoa (2)
-- tau-va-dien-ap-cap · C1 | không chặn | Ngoài mecca n190 / walter n116 (đã bỏ ở #1764) và huayuan n103 / n104 (#1730), cn/ còn khoảng 150 bảng có tiêu đề "Marine / 船用 / Ship" ở khoảng 40 NCC (elitech-power ~45 trang "… Marine Diesel Generator", yongcai-elecmama ~30, uleengen n114–n118, walter n114 / n115, mecca n187 / n188, fengfa n101 / n102, kangwo n108 / n109, tecgen, stone-power, hosem…; pengpai-yangzhou n101–n131 chỉ là tên site, không phải trang tàu). Có bỏ hết trang tổ máy tàu theo một luật chung không, hay giữ như hiện tại và chỉ bỏ từng ca khi gây lỗi? | Đề xuất: việc riêng quét mọi trang theo tiêu đề + chữ nguồn, liệt kê từng trang (tàu thật / chỉ tên site / lẫn máy trên bờ), Khoa duyệt danh sách rồi mới bỏ; đo top 30.
-- tau-va-dien-ap-cap · C2 | không chặn | Điện áp HSMT (#1765): 26 chữ hsmttext đang "không chấm điện áp" vì dòng cáp 0,6/1 kV xung đột với số khác; 7 trong đó là số thiết bị khác, còn 19 trông như điện áp tổ máy thật nhưng chưa soát từng chữ (IB2600341462_4 "400VAC hoặc rộng hơn", IB2600511162_0 "IEC 60439" có vẻ là ATS / tủ điện) (vd. IB2300243166_0 "Điện áp 230/400V, 3 pha - 4 dây", IB2500061368_0 "380V/220V hoặc 400V/230V"). #1765 giữ chúng không chấm (cáp vẫn tính xung đột), vì bỏ hẳn dòng cáp làm 7 chữ khác lộ số tụ bù 440 V, ATS 690 V, MCCB 380…415 V, cáp 450/750 V, tua-bin 15,75 kV. Có cần làm tiếp để những chữ đó chấm đúng điện áp tổ máy không? | Đề xuất: không làm bây giờ (bidhist — đường do-gop / top 30 — không có chữ nào như vậy; chỉ đường bot đọc hsmttext); nếu cần thì việc riêng: nhận dòng thiết bị theo khối ngữ cảnh (tên thiết bị ở dòng trên), quét lại mọi chữ.
+- soat-1767-1768 · C1 | không chặn | NCC winco ghi khí thải "TIER IV FINAL" (21 ô, catalog) mà spec-norm đọc thành mức "4" (mất "Final"), trong khi "Tier 4 Final" viết số ra "4F". Lỗi có từ trước hai PR (cùng loại với lỗi "4i" mà #1767 sửa: số La Mã không nhận hậu tố Final / Interim). Có sửa không? | Đề xuất: PR riêng nhỏ, số La Mã IV / V + "Final" / "Interim" → 4F / 4i như số Ả Rập; đo lại 21 ô winco + ô lọc trước khi merge.
+- soat-1767-1768 · C2 | không chặn | Sáu ô nước làm mát perkins n1022 / n1098 / n1099 và gfe-power n1013 (tờ Perkins đăng lại) có nhãn "Total coolant capacity, litres (US gal)*" với chú thích nguồn "*dependant on cooling pack selected" (số phụ thuộc bộ làm mát chọn kèm); #1768 đọc chúng thành "A L" như ô không dấu sao (cùng số cũng có ở hàng không dấu sao của chính tờ đó). Giữ như vậy được không? | Đề xuất: giữ (đơn vị đúng, chữ nguồn còn ở `raw`); chỉ cần ghi chú trong báo cáo #1768 rằng 4 dạng "*" và gfe-power n1013 nằm trong số ô đổi.
 
 ## Đã hỏi, chờ Khoa đáp (5)
 - dung-tich-in3 · C1 | không chặn | Tờ Cummins QSB7-G5 (cummins-engines n1006) ghi "6.69 litre (275 in.3)": 275 in³ = 4,51 L, không khớp 6,69 L, nên bộ đọc mới KHÔNG đọc ô này (hai số không cùng thể tích, giữ "ambiguous" như trước). Đường kính × hành trình của chính tờ (107 × 124 mm, 6 xi lanh) ra 6,69 L. Có cho ngoại lệ tường minh đọc 6,69 L cho đúng tờ này không? | Đề xuất: cho ngoại lệ tường minh (NCC + n + dòng nguyên văn), làm cùng lúc với PR #1738 vì ô này chỉ tới bộ đọc qua makerSourceUses của #1738.
@@ -13,5 +13,10 @@ Tệp do `cong-cu/cau-hoi.mjs` gộp từ `cau-hoi/*.md`, đừng sửa tay.
 - soat-1742-1752-1753 · C1 | không chặn | Ô lọc Khởi động của tab Động cơ xếp TR2 (Lister Petter, tờ ghi "Starting | Hand (electric)") vào "Điện, không ghi điện áp" vì chữ có "electr"; tờ không nói rõ là khởi động bằng tay hay bằng điện. Có giữ như vậy (cùng bộ đọc với đường NCC) hay xếp những ô có chữ "Hand" vào "Đề tay / giật nổ"? | Đề xuất: giữ nguyên ở #1753; nếu muốn đổi thì PR riêng sửa `startOf` cho cả hai đường (chỉ TR2 đổi trong dữ liệu hiện có).
 - soat-1760 · C2 | không chặn | Sau #1760, 17 / 54 gói đổi có InteliLite 4 AMF25 và InteliLite 4 MRS16 hoà hẳn (cùng số đạt, bậc 2, cùng mô-đun); bộ chọn lấy dòng đứng trước theo thứ tự danh sách model nên MRS16 (chỉ khởi động) có thể thắng AMF25 khi HSMT không đòi AMF. Có cần luật phá hoà (vd. ưu tiên loại AMF) không? | Giữ như hiện tại cho #1760; hỏi riêng khi sửa `lowestCtlRows` (cùng PR bỏ InteliDrive, C4 của comap-khe-cam).
 
-## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (1)
+## Báo cáo có câu hỏi mới hoặc đã đổi, chưa đưa vào sổ (6)
+- nghiem-thu/gop-1696-1750.md
+- nghiem-thu/perkins-us-gal-vo-dong.md
 - nghiem-thu/soat-1696-1750.md
+- nghiem-thu/soat-sua-nho-1512-3.md
+- trang-thai/perkins-us-gal-vo-dong.md
+- trang-thai/soat-sua-nho-1512-3.md
