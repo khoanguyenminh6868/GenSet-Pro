@@ -117,7 +117,26 @@ const DM_HC = ["| Genset Model | Standby Power", "| (kVA/kW) | Prime Power (kVA/
 const DM_HB = ["| Genset Model | Standby Power", "| Prime Power (kVA/kW) | Engine Model", "| No. of | Details", "| (kVA/kW) | Cylinders"];
 const DM_DEU_H = ["| Genset | Prime Power", "| No.of | Bore ×", "| Fuel | Dimensions", "Weight", "| Model | (kVA/kW)", "| Engine Model | Cylinder", "| Stroke (mm) | Consumption", "| (L × W × H) (mm) | (KG)", "Details", "(L/h)"];
 const DM_END = "| All configurations can be tailored to | meet your", DM_END2 = "| All configurations can be tailored to meet your | specific project requirements.";
-const dmFile = (file, after, sections, end) => ({ file, model: DM_MODEL, fragments: true, known: false, after, sections, end });
+const dmFile = (file, after, sections, end, joins) => ({ file, model: DM_MODEL, fragments: true, known: false, after, sections, end, ...(joins ? { joins } : {}) });
+// `joins` (sua-nho-1412-b, Khoa duyệt 14/12/2026: NGOẠI LỆ TƯỜNG MINH, không phải luật): the PDF splits these 9 rows of the band
+// catalogs in two, "| DM250C | 250kVA | 200kW" + "| / | / | 6CTAA8.3-G9 | 6" (standby only, "/" in both prime cells). Each pair is
+// listed word for word with its section; the two lines must stand one right under the other, and the row read is the two lines
+// joined, cell for cell as printed ("/" kept: no prime figure). Any other split row is left out as before.
+const DM_JOIN_SHAPE = ["model", "kva", "kw", "numNa", "numNa", "code", "num"];
+const dmJoin = (section, first, second) => ({ section, first, second, shape: DM_JOIN_SHAPE });
+const DM_JOINS_1 = [dmJoin("Cummins 50 Hz Models", "| DM250C | 250kVA | 200kW", "| / | / | 6CTAA8.3-G9 | 6")];
+const DM_JOINS_2 = [
+  dmJoin("Cummins 50 Hz Models", "| DM450C | 450kVA | 360kW", "| / | / | NTAA855-G7A | 6"),
+  dmJoin("Cummins 50 Hz Models", "| DM650C | 650kVA | 520kW", "| / | / | KTA19-G8 | 6"),
+  dmJoin("Cummins 50 Hz Models", "| DM688C | 688kVA | 550kW", "| / | / | KTAA19-G6A | 6"),
+  dmJoin("Cummins 60 Hz Models", "| DM275C | 275kVA | 220kW", "| / | / | 6CTAA8.3-G9 | 6"),
+  dmJoin("Cummins 60 Hz Models", "| DM275C | 275kVA | 220kW", "| / | / | NT855-GA | 6"),
+  dmJoin("Cummins 60 Hz Models", "| DM750C | 750kVA | 600kW", "| / | / | KTAA19-G6A | 6"),
+];
+const DM_JOINS_3 = [
+  dmJoin("Cummins 50 Hz Models", "| DM1250C | 1250kVA | 1000kW", "| / | / | KTA38-G9 | 12"),
+  dmJoin("Cummins 60 Hz Models", "| DM1375C | 1375kVA | 1100kW", "| / | / | KTA38-G9 | 12"),
+];
 CATALOG_TEXT["deman-power"] = [
   dmFile("30kW-200kW", false, [
     dm("Cummins 50 Hz Models", 50, DM_STD, "Cummins", 1, ["50 Hz Models", ...DM_H]),
@@ -133,7 +152,7 @@ CATALOG_TEXT["deman-power"] = [
     dm("Yuchai 50Hz (Tier 3) Models", 50, DM_STD, "50Hz (Tier 3) Models", 1, ["| Standby Power | Prime Power", "No. of", "| Genset Model | (kVA/kW) | (kVA/kW)", "| Engine Model | Cylinder", "Details", "s"]),
     dm("Yuchai 60Hz (Tier 2) Models", 60, DM_STD, "60Hz (Tier 2) Models", 1, DM_H),
     dm("Yuchai 60Hz (Tier 3) Models", 60, DM_STD, "60Hz (Tier 3) Models", 1, DM_H),
-  ], DM_END),
+  ], DM_END, DM_JOINS_1),
   dmFile("200kW-600kW", false, [
     dm("Cummins 50 Hz Models", 50, DM_STD, "Cummins", 1, ["50 Hz Models", ...DM_H]),
     dm("Cummins 60 Hz Models", 60, DM_STD, "60 Hz Models", 1, DM_H),
@@ -151,7 +170,7 @@ CATALOG_TEXT["deman-power"] = [
     dm("Yuchai 50Hz (Tier 3) Models", 50, DM_STD, "50Hz (Tier 3) Models", 2, DM_H),
     dm("Yuchai 60Hz (Tier 2) Models", 60, DM_STD, "60Hz (Tier 2) Models", 2, DM_H),
     dm("Yuchai 60Hz (Tier 3) Models", 60, DM_STD, "60Hz (Tier 3) Models", 1, DM_H),
-  ], DM_END),
+  ], DM_END, DM_JOINS_2),
   dmFile("600kW-3000kW", false, [
     dm("Cummins 50 Hz Models", 50, DM_STD, "Cummins", 1, ["50 Hz Models", "| Genset Model | Standby Power", "| (kVA/kW) | Prime Power (kVA/kW)", "| Engine | No. of", "Details", "| Model | Cylinders"]),
     dm("Cummins 60 Hz Models", 60, DM_STD, "60 Hz Models", 1, ["| Engine | No. of", "| Genset Model | Standby Power", "| (kVA/kW) | Prime Power (kVA/kW)", "| Model | Cylinder", "Details", "s"]),
@@ -162,7 +181,7 @@ CATALOG_TEXT["deman-power"] = [
     dm("Perkins 60 Hz Models", 60, DM_STD, "60 Hz Models", 3, DM_H),
     dm("Yuchai 50Hz (Tier 3) Models", 50, DM_STD, "Yuchai", 1, ["50Hz (Tier 3) Models", ...DM_H]),
     dm("Yuchai 60Hz (Tier 3) Models", 60, DM_STD, "60Hz (Tier 3) Models", 1, DM_H),
-  ], DM_END),
+  ], DM_END, DM_JOINS_3),
   dmFile("Baudouin Generator Set", true, [
     dm("Baudouin 50 Hz Models (khối 1)", 50, DM_STD, "Baudouin 50 Hz Models", 1, DM_HB),
     dm("Baudouin 50 Hz Models (khối 2)", 50, DM_STD, "Baudouin 50 Hz Models", 2, DM_HB),
@@ -213,8 +232,13 @@ export function readCatalog(spec, text, base) {
     const groups = s.twin ? [{ freq: s.freq, rows: [] }, { freq: s.twin, rows: [] }] : [{ freq: s.freq, rows: [] }];
     const body = lines.slice(at + s.head.length, stop);
     let last = null; // the row kept last ({ g, row, line }), for `fragments`
+    let skip = -1, shape = s.shape; // `joins`: the second line of a listed pair (read with the first), and the pair's own shapes
     for (const [bi, raw] of body.entries()) {
-      const l = raw.trim();
+      if (bi === skip) continue;
+      let l = raw.trim();
+      shape = s.shape;
+      const jn = (spec.joins || []).find((j) => j.section === s.label && j.first === l && (body[bi + 1] || "").trim() === j.second);
+      if (jn) { l = `${jn.first} | ${jn.second.replace(/^\|\s*/, "")}`; skip = bi + 1; shape = jn.shape; }
       // `fragments` (deman "Yuchai Generator Set": "| DM1100YC | … | YC12VTD1350-D3 | 12" + "| Contact | us" + "0", where the
       // 600kW-3000kW PDF prints "YC12VTD1350-D30"): a line of one bare figure followed by a row (a page number is followed by
       // the page header, never by a row) is a piece of the row kept before it: that row is left out, listed (its cells are not
@@ -233,7 +257,7 @@ export function readCatalog(spec, text, base) {
       if (cells.length !== n * halves) { dropped.push({ section: s.label, line: l, why: `${cells.length} ô, tiêu đề ${n * halves} cột` }); continue; }
       for (let h = 0; h < halves; h++) {
         const part = cells.slice(h * n, (h + 1) * n);
-        const bad = part.map((c, i) => (SHAPES[s.shape[i]](c, spec) ? -1 : i)).filter((i) => i >= 0);
+        const bad = part.map((c, i) => (SHAPES[shape[i]](c, spec) ? -1 : i)).filter((i) => i >= 0);
         if (bad.length) { dropped.push({ section: s.label, line: l, why: `ô không đúng dạng cột: ${bad.map((i) => `${i + 1} "${part[i]}"`).join(", ")}` }); continue; }
         const figs = (s.power || []).map((i) => figOf(part[i])).filter((v) => v != null);
         if (!fits(part[0], figs)) { dropped.push({ section: s.label, line: l, why: `số trong model ${part[0]} không khớp công suất ${figs.join(" / ")}` }); continue; }
