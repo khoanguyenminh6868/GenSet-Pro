@@ -426,12 +426,18 @@
   // "| Governor steady state speed stability at constant load (ISO 8528-5 Class G3)2 | ≤ +/- 0.5 %" (số 2 cuối nhãn là chú thích). KHÔNG
   // đọc: câu ghi hai lớp ("ISO 8528-5 G2 and G3", tờ 5000 Series), câu năng lực nhận tải ("… with ISO 8528-5 Class G3 load acceptance",
   // 404J-E22TAG), câu của TỔ MÁY ("The generator set complies with ISO 8528-5, Class G3"), "G3 Class(ISO 8528-5)" không nói điều tốc
-  // (HD Hyundai), câu bị PDF hai cột cắt đôi (Volvo Penta "Engine speed governing in" / "accordance with ISO 8528-5 G3.").
+  // (HD Hyundai), câu bị PDF hai cột cắt đôi (Volvo Penta "Engine speed governing in" / "accordance with ISO 8528-5 G3."), câu tiếp thị
+  // "Maximising productivity by achieving ISO 8528-5 G2 performance" (2806J / 2806F, không nói điều tốc).
+  // Dạng thứ tư (lop-g-con-sot, điều phối duyệt 16/12/2026): tờ Perkins 4006-23TAG2A / 3A / 4 (n1093–1097) mục "Fuel system", chữ tờ tách ô
+  // giả ở cột đơn "| l Digital governing to ISO 8528-5 | Class G2 with" + dòng sau "| isochronous | capability": chỉ đúng dòng đầu, nguyên
+  // dòng (điều tốc + ISO 8528-5 + lớp ở cùng một dòng); dòng cắt khác ("| Governing to ISO 8528-5 class G2 with isochronous | capability") vẫn không.
+  // Bảng ngang Baudouin "Engines for Genset" (n2001, hàng "Governing Class G3 G3 …" dưới "Fuel system") đọc ở MAKER_LISTS.baudouin, không ở đây.
   // Trả { value: "G2", quote: đoạn nguyên văn khớp } hoặc null; `quote` là dòng lưu ở bảng tờ (verify.mjs tìm nguyên văn trong nguồn).
   const GOV_CLASS_RE = [
     /\bGoverning to ISO 8528-5 class (G[1-4]) with isochronous capability\b/i,
     /\bElectronic governing \(conforms to Class (G[1-4]) ISO 8528-5\)/i,
     /^\| Governor steady state speed stability at constant load \(ISO 8528-5 Class (G[1-4])\)\d? \| [^|]+$/i,
+    /^\| l Digital governing to ISO 8528-5 \| Class (G[1-4]) with$/,
   ];
   const govClassOf = (line) => {
     const s = String(line ?? "").trim();
@@ -13110,6 +13116,24 @@
       for (const [key, label, re] of [["bore", "Bore x Stroke", /^Bore x Stroke (\d+ x \d+ mm)$/], ["disp", "Displacement", /^Displacement ([\d.]+ L)$/], ["cyl", "N° of Cylinders", /^N° of Cylinders (\d{1,2})$/]]) {
         const hit = t.rows.map((line) => ({ line, m: flat(line).match(re) })).filter((x) => x.m);
         if (hit.length === 1) for (const m of names) put(m, key, label, hit[0].m[1], hit[0].line);
+      }
+    } },
+    // Baudouin India "Engines for Genset" (n2001, chữ PDF -layout, cột theo khoảng trắng; lop-g-con-sot, điều phối duyệt 16/12/2026): CHỈ hàng
+    // "Governing Class G3 G3 …" dưới "Fuel system" → `govClass` (lớp ổn tần ISO 8528-5 của động cơ) theo cột model của hàng "Engine model"
+    // ĐỨNG TRƯỚC (trang 1 = tiêu đề bảng, trang 2 = hàng "Engine model" trong `rows`), theo THỨ TỰ ô. Số ô lớp phải bằng số model VÀ mọi ô
+    // cùng một lớp: chữ -layout dồn mã trang 2 ("16M33G2000/5 16M33G2250/5 20M33G2500/5" cách một dấu cách) nên vị trí ký tự lệch cột, hai
+    // lớp khác nhau trên một hàng thì không chắc cột → bỏ cả hàng.
+    // Mã do Weichai làm (12M26D968E200, 12M33D1210E200) không thành fact (isEngineMakerOf). `catalog: false`: bảng chưa từng cho bản ghi.
+    { head: /^\s*(?:Engine basic data\s+)?Engine model\s+\d{1,2}M\d{2}[DG]\S+(?:\s+\d{1,2}M\d{2}[DG]\S+)+\s*$/, catalog: false, read(t, put) {
+      const namesOf = (l) => { const m = String(l).match(/^\s*(?:Engine basic data\s+)?Engine model\s+(.+?)\s*$/); const w = m ? m[1].split(/\s+/) : []; return w.length > 1 && w.every((x) => /^\d{1,2}M\d{2}[DG][0-9A-Z]+(?:\/[0-9A-Z]+)?$/.test(x)) ? w : null; };
+      let names = namesOf(t.header[0]);
+      for (const line of t.rows) {
+        const n = namesOf(line);
+        if (n) { names = n; continue; }
+        const g = String(line).match(/^\s*Governing Class((?:\s+G[1-4])+)\s*$/);
+        if (!g || !names) continue;
+        const v = g[1].trim().split(/\s+/);
+        if (v.length === names.length && v.every((x) => x === v[0])) names.forEach((m, i) => put(m, "govClass", "Governing Class", v[i], line));
       }
     } }],
     // volvopenta.com trang dòng động cơ off-road "Technical data" (D13 / D8 EU Stage V): "Crankshaft power" ở 1900 / 2210 rpm không là prime /
