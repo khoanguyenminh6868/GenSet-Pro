@@ -1,0 +1,26 @@
+# may-tau-tiep — C6 màn Động cơ hiện loại tàu, C7 bộ đọc Rating / Frequency weichai-hm (tiếp may-tau-phan-loai)
+
+**Kết luận:** hai PR NHÁP từ origin/main 9d567566 (đã có #1779, #1780), chưa merge. **#1792** (C6, web, đầu 999e0859), **#1791** (C7, bộ đọc, đầu b11be7af, CI xanh hết).
+- **C6 — màn Động cơ:** ô lọc "Loại: Máy phát điện (N) / Tàu (N)", mặc định tất cả, cùng luật `GenbidToMay.useTags` của màn Tổ máy (theo dòng nguồn `use: "marine"` của #1779; lẫn → cả hai). Số = số ĐỘNG CƠ: 7.310 động cơ, **547 chỉ tàu + 36 lẫn** → Tàu (583), Máy phát điện (6.763) (brief ghi 537 / 34 — số lúc soát trước; dữ liệu main nay thêm trang tàu). Lọc Tàu → đúng 583 model, Máy phát điện → 6.763 (test đếm độc lập bằng catalog.js). Nhãn: chip "Tàu" / "Tàu + máy phát điện" ở dòng danh sách (chỉ khi có dòng tàu), chi tiết "Loại: Động cơ · tàu / · máy phát điện / · tàu (N dòng nguồn) và máy phát điện (M dòng nguồn)", chip "Tàu" ở từng dòng nguồn tàu.
+- **Bố cục C6:** máy tính giữ **3 dòng** ở 1280 / 1440 / 1920 sáng / tối, mặc định và khi lọc Tàu (nút "Xoá lọc" hiện). Ô Loại đặt **đầu dòng 3** — đo 1280 px: đặt ở dòng 1 thì dòng đếm / "Xoá lọc" rơi xuống, khối thành 4 dòng (lần đầu thử: 4 dòng, đã sửa); dòng 2 dư ~40 px, dòng 3 dư ~176 px. Điện thoại: ô sau "Nơi sản xuất", "Tổ máy cần" cả dòng (360 px chung dòng với ô Loại thì "vd. 500" bị cắt — đã sửa). Không ô nào mất chữ: `khong-cat-chu` 12 / 12 (6 bề rộng × sáng / tối, mọi lựa chọn).
+- **C7 — weichai-heavy-machinery n301 / n312 / n316:** `leadColLevels` (catalog.js) CHỈ cho 3 bảng của `LEAD_COL_DROP` (NCC + n + tiêu đề nguyên văn), tìm cột theo tiêu đề sau khi bỏ ô đầu: ô `Rating` đúng "PRP" → mức prime; "COP" giữ `rated` (catalog không có mức liên tục — như luật stemac sẵn có); ô `Frequency (Hz)` đúng 50 / 60 → tần số; dòng khác số ô hoặc giá trị khác thì để nguyên. **222 dòng: 89 thành prime (n301 10, n312 68, n316 11), 133 COP giữ rated; 222 nhận tần số** (n301 19, n312 186, n316 17).
+- **So trước / sau C7 (mọi bản ghi, build() toàn cn/, khoá nội dung bỏ `table`):** 89.930 → 89.930; 89.708 y hệt, **222 đổi** (chỉ `power` / `freq`, đều 3 trang trên), 0 thêm, 0 mất; đối chiếu TỪNG dòng đổi với ô nguồn: 222 đúng / 0 sai (`may-tau-tiep/ban-ghi-doi.tsv`). Bản chuẩn 11.729 doc: 0 giá trị thêm / đổi / mất (doc động cơ không mang công suất / tần số tổ máy).
+- **Top 30:**
+  - **C7** (do-gop cloud, bidhist 2026-12-15T19:11:59Z, 990 gói / 1.129 lượt, 0 lỗi, main 9d567566 ↔ b11be7af): **1.129 / 1.129 lượt top 30 y hệt** (cả thứ tự, điểm). Danh sách ứng viên đầy đủ đổi ở 9 lượt: **19 dòng weichai-hm (tàu) rời** vì ô Frequency (Hz) ghi 60 nay được đọc → lệch tần số gói; hạng cũ 573–1.703, chưa từng vào top 30; 0 dòng vào, 0 điểm đổi (`may-tau-tiep/ung-vien-doi.tsv`).
+  - **C6**: không đo — PR chỉ đổi `web/index.html` + test + CI web; do-gop / config-bot không nạp index.html, `suppliers/` và `web/catalog.js` của nhánh = main 9d567566 nên top 30 y hệt theo cấu tạo.
+- **Kiểm:** C7: verify.mjs 0 lỗi; CI b11be7af xanh hết (suppliers 3.727 / 3.729 qua — 2 bỏ qua sẵn — 0 hỏng; web; khong-cat-chu; to-may-loc; spec-diff; server); `quality --check` "không chỉ số nào xấu đi quá ngưỡng"; spec-diff 222 đổi / 0 mất / 0 thêm, đảo vai 0 → 0, spec-norm 0 đổi. C6: cục bộ 27 / 27 Playwright tab Động cơ + 12 / 12 khong-cat-chu, `node --test web/test/*.test.mjs` 380 / 0; CI 999e0859: server, to-may-loc xanh, web / khong-cat-chu đang chạy lúc ghi (xem trang-thai).
+- **Câu Khoa:** không chặn — C7 mức COP hiện "không ghi loại" (catalog không có mức liên tục); muốn hiện riêng COP cần trường mới (`cau-hoi/may-tau-tiep.md` C1).
+- **Lệch quy tắc:** hai lần sửa mã bằng heredoc Python (C6 lần đầu ở index.html, C7 ở catalog.js) thay vì Edit — đã soát diff, không có dấu gạch chéo ngược / xuống dòng hỏng; phần sau dùng Edit.
+
+Tệp: `nghiem-thu/may-tau-tiep.tsv` (222 ô đổi C7: NCC, n, dòng, tổ máy, động cơ, trước / sau, ô nguồn, khớp); thư mục `nghiem-thu/may-tau-tiep/`: `ban-ghi-doi.tsv` (= .tsv), `ung-vien-doi.tsv` (19 dòng rời ứng viên), `dong-co-loai.tsv` (7.310 động cơ: khoá, model, loại, số dòng tàu / số dòng), ảnh `truoc-dong-co-loc-*.png`, `sau-dong-co-loc-*.png` (1280 / 1440 / 1920 sáng / tối, 390; `-tau` = đang lọc Tàu), `sau-dong-co-chi-tiet-tau-1440-dark.png`.
+
+---
+
+## Chi tiết C6
+- Mã: `catView.use`; `catUseTags(e)` = `GenbidToMay.useTags({ marineRows, rows })`; `catUseFacets(all)` (nhớ theo danh sách); `catMatches` lọc `f.use` chỉ tab Động cơ; `LK_ORDER` thêm `catUse` sau `catMade`; CSS máy tính `order:3`; `catFiltMarks` viền ô; "Xoá lọc", đổi tab (`catTabsBind`), mở từ link (`openCat`) đặt `use: ""`. Đường dự phòng hai hàng (bộ lọc mới chưa sẵn) cũng có ô.
+- Test mới `web/test/loc-dong-co-loai.spec.mjs` (dữ liệu thật mọi NCC). `loc-dong-co-cs.spec.mjs` thứ tự DOM / hiện (máy tính: Loại đầu dòng 3), `loc-dong-co.spec.mjs` 19 ô. CI `test-web.yml` job khong-cat-chu chạy thêm tệp mới (tên ca có "không mất chữ" nên job web bỏ).
+- Ghi web/CLAUDE.md: mục "Ô Loại tab Động cơ" (vị trí dòng 3 và lý do đo, điện thoại).
+
+## Chi tiết C7
+- Luật ở `suppliers/CLAUDE.md` (mục Máy tàu); test mới cuối `suppliers/may-tau-phan-loai.test.mjs`.
+- COP: tài liệu Weichai ghi COP (continuous) — catalog chỉ có prime / standby / rated; giữ `rated` = "không ghi loại", không gán sai thành prime.
