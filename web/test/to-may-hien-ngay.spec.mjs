@@ -51,7 +51,7 @@ async function openTimed(page, r, mobile = false) {
 }
 // Đọc kho mà không tạo kho rỗng thay trang.
 const idb = (page, fn) => page.evaluate((src) => new Promise((res) => { try { const r = indexedDB.open("genbid-specstd"); r.onupgradeneeded = () => r.transaction.abort(); r.onsuccess = () => { const d = r.result; try { new Function("d", "res", src)(d, (v) => { d.close(); res(v); }); } catch { d.close(); res(null); } }; r.onerror = () => res(null); } catch { res(null); } }), fn);
-const syncAt = (page) => idb(page, 'const g = d.transaction("meta").objectStore("meta").get("sync-v2"); g.onsuccess = () => res(g.result?.at || null); g.onerror = () => res(null);');
+const syncAt = (page) => idb(page, 'const g = d.transaction("meta").objectStore("meta").get("sync-v3"); g.onsuccess = () => res(g.result?.at || null); g.onerror = () => res(null);');
 const recOf = (page, id) => idb(page, `const g = d.transaction("doc").objectStore("doc").get(${JSON.stringify(id)}); g.onsuccess = () => res(g.result ?? null); g.onerror = () => res(null);`);
 const synced = (page, at = "auto") => expect.poll(() => syncAt(page), { timeout: 60000 }).toBe(at);
 const meta = (at, extra = {}) => ({ v: 1, state: "done", at, readers: { "web/catalog.js": "auto" }, ahead: [], suppliers: "auto", ...extra });

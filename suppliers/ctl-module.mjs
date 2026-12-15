@@ -309,10 +309,10 @@ export function stash(x) { if (!x.codeWas) x.codeWas = Object.fromEntries(CODE_F
 export function commRestore(x) {
   if (x?.codeWas) {
     for (const k of CODE_FIELDS) { if (x.codeWas[k] == null) delete x[k]; else x[k] = x.codeWas[k]; }
-    if (x.ctlStd) delete x.confirm;
+    if (x.ctlStd || x.ctlManual) delete x.confirm;
     if (x.codeWas.unverifiedWas) x.unverified = true;
   }
-  for (const k of ["codeWas", "viaModule", "wordsMissing", "alsoQuotes", "bmsVia", "moduleNote", "ctlOption", "ctlStd"]) delete x?.[k];
+  for (const k of ["codeWas", "viaModule", "wordsMissing", "alsoQuotes", "bmsVia", "moduleNote", "ctlOption", "ctlStd", "ctlManual"]) delete x?.[k];
 }
 
 // Chức năng manual ghi là TUỲ CHỌN / tuỳ cấu hình (bdk-manual-2, Khoa 21/11/2026: chỉ chấm đạt phần có sẵn, tuỳ chọn → "cần
@@ -394,17 +394,44 @@ export function commModules(c, parts = [], ctlFacts = [], compat = [], modFacts 
 }
 // A pair scored by code alone (Q1): every ctl_comm part name → "met" when each function it names is shown (controller or a
 // module of the pair), else "unclear" (a datasheet that does not say a function is no proof it lacks it: never "not_met").
-export function pairScore(names = [], ctlFacts = [], mods = []) {
-  const res = names.map((n) => { const e = commEval(n, ctlFacts, mods); return { item: n, status: e.subs.length && e.per.every((p) => p.by) ? "met" : "unclear", modules: [...new Set(e.per.filter((p) => p.by === "module").map((p) => p.m.model))] }; });
+// `manual` (ctl-manual.mjs manualPairOf, comap-manual-ket-luan): tên phần → kết luận manual của đúng tờ (yes / module / confirm / no / null):
+// yes → đạt; module → chỉ đạt qua mô-đun của cặp; confirm / no → dòng datasheet không đủ (chưa rõ). null / không truyền: như trước.
+export function pairScore(names = [], ctlFacts = [], mods = [], manual = null) {
+  const res = names.map((n) => {
+    const e = commEval(n, ctlFacts, mods), mv = manual ? manual(n) : null, viaMods = [...new Set(e.per.filter((p) => p.by === "module").map((p) => p.m.model))];
+    let met = !!(e.subs.length && e.per.every((p) => p.by)), used = viaMods, byManual = [], slot = false;
+    // Cổng Q2 manual ghi có nhờ mô-đun nêu tên (ctl-manual.mjs moduleRoute, comap-mo-dun): đạt khi cặp có mô-đun đó cho mọi chức năng cần
+    // mô-đun; cặp ≥ 2 mô-đun thì chưa biết số khe cắm → chưa rõ (cần xác nhận).
+    const route = mv === "module" && manual.route ? manual.route(n, new Map(mods.map((x) => [x.m.key, x.facts]))) : null;
+    if (mv === "yes") { met = true; used = []; }
+    else if (route) {
+      const inPair = new Set(mods.map((x) => x.m.key)), pick = (g) => g.mods.find((m) => inPair.has(m.key));
+      const ok = route.groups.every((g) => g.how === "yes" || pick(g));
+      used = ok ? [...new Set(route.groups.filter((g) => g.how !== "yes").map((g) => pick(g).model))] : [];
+      slot = ok && mods.length >= 2;
+      met = ok && !slot;
+      byManual = met ? used : [];
+    } else if (mv === "module") {
+      // Manual: chức năng chỉ có qua mô-đun → chỉ mô-đun của cặp được tính (dòng datasheet của bộ không đủ), theo luật mô-đun (Q2).
+      const m = commEval(n, [], mods);
+      met = !!(m.subs.length && m.per.every((p) => p.by));
+      used = met ? [...new Set(m.per.map((p) => p.m.model))] : [];
+    } else if (mv) met = false;
+    // Không có kết luận manual: `modules` như trước PR (mọi mô-đun của cặp có dòng, kể cả phần chưa đạt; soát #1695 (c)).
+    return { item: n, status: met ? "met" : "unclear", modules: mv ? (met ? used : []) : viaMods, ...(mv ? { manual: mv } : {}), ...(byManual.length ? { byManual } : {}), ...(slot ? { slot: true } : {}) };
+  });
+  const byManual = [...new Set(res.flatMap((r) => r.byManual || []))];
   return { met: res.filter((r) => r.status === "met").length, total: res.length, unclear: res.filter((r) => r.status !== "met").map((r) => r.item), parts: res,
-    modules: [...new Set(res.flatMap((r) => r.modules))] };
+    modules: [...new Set(res.flatMap((r) => r.modules))], ...(byManual.length ? { manualModules: byManual } : {}) };
 }
 // The best pair of one controller: its compatible modules added one at a time (at most 2) while they turn a part met.
-export function bestPair(names = [], ctlFacts = [], compat = [], modFacts = new Map()) {
+export function bestPair(names = [], ctlFacts = [], compat = [], modFacts = new Map(), manual = null) {
   const cands = compat.map(({ m }) => ({ m, facts: modFacts.get(m.key) || [] })).filter((x) => x.facts.length), chosen = [];
-  let cur = pairScore(names, ctlFacts, chosen);
+  // Mô-đun manual của chính bộ nêu tên cho cổng Q2 (comap-mo-dun): ghép được dù datasheet không nêu, sau các mô-đun datasheet nêu.
+  for (const m of manual?.mods ? manual.mods(names, modFacts) : []) if (!cands.some((x) => x.m.key === m.key)) cands.push({ m, facts: modFacts.get(m.key) || [] });
+  let cur = pairScore(names, ctlFacts, chosen, manual);
   for (let i = 0; i < 2; i++) {
-    const best = cands.filter((x) => !chosen.includes(x)).map((x) => ({ x, s: pairScore(names, ctlFacts, [...chosen, x]) })).filter((y) => y.s.met > cur.met).sort((a, b) => b.s.met - a.s.met)[0];
+    const best = cands.filter((x) => !chosen.includes(x)).map((x) => ({ x, s: pairScore(names, ctlFacts, [...chosen, x], manual) })).filter((y) => y.s.met > cur.met).sort((a, b) => b.s.met - a.s.met)[0];
     if (!best) break;
     chosen.push(best.x); cur = best.s;
   }
