@@ -1,0 +1,810 @@
+key	word	muc	chu_nguon	ncc
+1103A33G	Tier	2	T2	hanyang-weifang
+1103A33TG1	Tier	2	T2	hanyang-weifang
+1103A33TG2	Tier	2	T2	hanyang-weifang
+1103D33G2	Stage	3A	STAGE 3A	baifa-power,wiseke-taizhou
+1103D33G2	Tier	3	T3	hanyang-weifang
+1104A44TG1	Tier	2	T2	hanyang-weifang
+1104A44TG2	Tier	2	T2	hanyang-weifang
+1104C44TAG1	Tier	2	T2	hanyang-weifang
+1104C44TAG2	Stage	2	Stage 2	elcos
+1104C44TAG2	Tier	2	T2	hanyang-weifang
+1104D44TG1	Tier	3	Tier 3	wiseke-taizhou
+1104D44TG2	Stage	3A	STAGE 3A	baifa-power,nenjo-generator,wiseke-taizhou
+1104D44TG2	Tier	3	T3	hanyang-weifang
+1104DE44TAG1	Stage	3A	STAGE 3A	baifa-power,elcos,wiseke-taizhou
+1104DE44TAG1	Tier	3	T3	hanyang-weifang
+1104DE44TAG2	Stage	3A	STAGE 3A	baifa-power,elcos,wiseke-taizhou
+1104DE44TAG2	Tier	3	T3	hanyang-weifang,wiseke-taizhou
+1104DE44TG1	Tier	3	Tier 3	wiseke-taizhou
+1106A70TAG2	Tier	2	T2	hanyang-weifang
+1106A70TAG3	Tier	2	T2	hanyang-weifang
+1106A70TAG4	Tier	2	T2	hanyang-weifang
+1106A70TG1	Tier	2	T2	hanyang-weifang
+1106DE70TAG2	Tier	3	T3	hanyang-weifang,wiseke-taizhou
+1106DE70TAG2	Stage	3A	STAGE 3A	baifa-power,wiseke-taizhou
+1106DE70TAG3	Tier	3	T3	hanyang-weifang,wiseke-taizhou
+1106DE70TAG3	Stage	3A	STAGE 3A	baifa-power,wiseke-taizhou
+1106DE70TAG4	Tier	3	T3	hanyang-weifang,wiseke-taizhou
+1106DE70TAG4	Stage	3A	STAGE 3A	baifa-power,wiseke-taizhou
+1204JE44TAG2	Tier	3	T3	hanyang-weifang
+1204JE44TAG2	Stage	5	STAGE V	baifa-power
+1204JE44TTAG	Tier	4	Tier 4	wiseke-taizhou
+1204JE44TTAG	Stage	5	Stage V	wiseke-taizhou
+1206AE70TTAG1	Tier	2	T2	hanyang-weifang
+1206AE70TTAG2	Tier	2	T2	hanyang-weifang
+1206AE70TTAG3	Tier	2	T2	hanyang-weifang
+1206DE70TTAG1	Stage	3A	STAGE 3A	baifa-power,wiseke-taizhou
+1206DE70TTAG1	Tier	3	T3	hanyang-weifang
+1206DE70TTAG2	Stage	3A	STAGE 3A	baifa-power,wiseke-taizhou
+1206DE70TTAG2	Tier	3	T3	hanyang-weifang
+1206DE70TTAG3	Stage	3A	STAGE 3A	baifa-power,wiseke-taizhou
+1206DE70TTAG3	Tier	3	T3	hanyang-weifang
+12GTAA27G31	Tier	3	T3	hanyang-weifang
+12GTAA27G32	Tier	3	T3	hanyang-weifang
+12GTAA27G33	Tier	3	T3	hanyang-weifang
+12GTAA27G34	Tier	3	T3	hanyang-weifang
+12KTA58G31	Tier	3	T3	hanyang-weifang
+12KTA58G32	Tier	3	T3	hanyang-weifang
+12KTA58G33	Tier	3	T3	hanyang-weifang
+12KTA58G34	Tier	3	T3	hanyang-weifang
+12KTA58G35	Tier	3	T3	hanyang-weifang
+12KTA58G36	Tier	3	T3	hanyang-weifang
+12M26D1012E201	Tier	2	T2	landtop-fuzhou
+12M26D748E200	Tier	2	T2	acepow-fuan
+12M26D792E200	Tier	2	T2	acepow-fuan,hanyang-weifang,landtop-fuzhou
+12M26D902E200	Tier	2	T2	acepow-fuan,hanyang-weifang,landtop-fuzhou
+12M26D902E201	Tier	2	T2	landtop-fuzhou
+12M26D968E200	Tier	2	T2	acepow-fuan,hanyang-weifang,landtop-fuzhou
+12M33D1108E200	Tier	2	T2	acepow-fuan,landtop-fuzhou
+12M33D1108E310	Tier	3	T3	acepow-fuan,hanyang-weifang
+12M33D110BE200	Tier	2	T2	hanyang-weifang
+12M33D1210E200	Tier	2	T2	acepow-fuan,hanyang-weifang,landtop-fuzhou
+12M33D1240E310	Tier	3	T3	acepow-fuan,hanyang-weifang
+12M33D1265E201	Tier	2	T2	landtop-fuzhou
+12M33D1320E200	Tier	2	T2	hanyang-weifang,landtop-fuzhou
+12M33D1320E201	Tier	2	T2	landtop-fuzhou
+12M33D1320E310	Tier	3	T3	hanyang-weifang
+12M33D1420E201	Tier	2	T2	landtop-fuzhou
+12M33D1500E310	Tier	3	T3	hanyang-weifang,landtop-fuzhou
+12M33D748E310	Tier	3	T3	acepow-fuan
+12M33D792E310	Tier	3	T3	acepow-fuan
+12M33D902E310	Tier	3	T3	acepow-fuan,hanyang-weifang
+12M33D968E310	Tier	3	T3	acepow-fuan,hanyang-weifang
+12M55D1870E310	Tier	3	T3	acepow-fuan
+12M55D2020E310	Tier	3	T3	acepow-fuan
+12M55D2210E310	Tier	3	T3	hanyang-weifang,landtop-fuzhou
+12M55D2450E310	Tier	3	T3	hanyang-weifang,landtop-fuzhou
+12M55D2700E310	Tier	3	T3	hanyang-weifang,landtop-fuzhou
+16KTA76G310	Tier	3	T3	mpmc-powertech
+16M33D1400E310	Tier	3	T3	acepow-fuan
+16M33D1530E310	Tier	3	T3	acepow-fuan,hanyang-weifang,landtop-fuzhou
+16M33D1580E310	Tier	3	T3	acepow-fuan,hanyang-weifang,landtop-fuzhou
+16M33D1680E310	Tier	3	T3	acepow-fuan,hanyang-weifang,landtop-fuzhou
+16M33D1680E311	Tier	3	T3	landtop-fuzhou
+16M33D1785E311	Tier	3	T3	landtop-fuzhou
+16M33D1800E310	Tier	3	T3	hanyang-weifang,landtop-fuzhou
+16M33D1920E311	Tier	3	T3	landtop-fuzhou
+16M33D1980E310	Tier	3	T3	hanyang-weifang,landtop-fuzhou
+16M55D2750E310	Tier	3	T3	hanyang-weifang
+16M55D2900E310	Tier	3	T3	hanyang-weifang,landtop-fuzhou
+16M55D3300E310	Tier	3	T3	hanyang-weifang,landtop-fuzhou
+16M55D3600E310	Tier	3	T3	hanyang-weifang,landtop-fuzhou
+1706AE93TAG1	Tier	2	T2	hanyang-weifang
+1706AE93TAG1	Stage	5	Stage V	wiseke-taizhou
+1706DE93TAG1	Tier	3	Tier 3	wiseke-taizhou
+1706DE93TAG2	Tier	3	Tier 3	wiseke-taizhou
+1706JE93TAG1	Tier	3	T3	hanyang-weifang
+1706JE93TAG1	Stage	5	STAGE V	baifa-power
+1706JE93TAG2	Stage	5	STAGE V	baifa-power,wiseke-taizhou
+1706JE93TAG2	Tier	3	T3	hanyang-weifang
+1706JE93TAG2	Tier	4	Tier 4	wiseke-taizhou
+20M33D2020E310	Tier	3	T3	hanyang-weifang,landtop-fuzhou
+20M33D2210E310	Tier	3	T3	hanyang-weifang,landtop-fuzhou
+2206CE13TAG2	Tier	2	T2	hanyang-weifang
+2206CE13TAG3	Tier	2	T2	hanyang-weifang
+2206DE13TAG3	Tier	3	T3	hanyang-weifang
+2206DE13TAG3	Stage	3A	STAGE 3A	baifa-power
+2206FE13TAG2	Tier	4	Tier 4	wiseke-taizhou
+2406JE13TAG3	Stage	5	STAGE V	baifa-power,wiseke-taizhou
+2406JE13TAG3	Tier	4	Tier 4	wiseke-taizhou
+2506CE15TAG1	Tier	2	T2	hanyang-weifang
+2506CE15TAG2	Tier	2	T2	hanyang-weifang
+2506CE15TAG3	Tier	2	Tier 2	wiseke-taizhou
+2506CE15TAG4	Tier	2	Tier 2	wiseke-taizhou
+2506DE15TAG2	Tier	3	T3	hanyang-weifang
+2506DE15TAG2	Stage	3A	STAGE 3A	baifa-power
+2806AE18TAG2	Tier	2	T2	hanyang-weifang
+2806AE18TTAG4	Tier	2	T2	hanyang-weifang
+2806AE18TTAG5	Tier	2	T2	hanyang-weifang
+2806CE15TAG1	Tier	2	Tier 2	wiseke-taizhou
+2806CE18TAG1A	Tier	2	T2	hanyang-weifang
+2806CE18TAG3	Tier	2	Tier 2	wiseke-taizhou
+2806CE18TTAG6	Tier	2	TIER 2	baifa-power,wiseke-taizhou
+2806CE18TTAG7	Tier	2	TIER 2	baifa-power,wiseke-taizhou
+2806DE18TAG1A	Tier	2	T2	hanyang-weifang
+2806DE18TAG1A	Tier	3	T3	hanyang-weifang
+2806JE18TAG1	Stage	5	STAGE V	baifa-power,wiseke-taizhou
+3D11G3/A	Stage	5	Stage V	voltgent
+3M18G0/5	Stage	5	Stage V	voltgent
+3M18TG0/5	Stage	5	Stage V	voltgent
+3M18TG1/5	Stage	5	Stage V	voltgent
+3M18TG5/5	Stage	5	Stage V	voltgent
+3TNM74FNGGE	Stage	5	Stage V	voltgent
+3TNM80FNGGE	Stage	5	Stage V	voltgent
+3TNM88FUGGE	Stage	5	Stage V	voltgent
+3TNV76	Stage	3A	Stage 3A	elcos
+3TNV80F	Stage	5	Stage 5	elcos
+3TNV88	Stage	3A	Stage 3A	elcos
+3TNV88F	Stage	5	Stage 5	elcos
+400623TAG2A	Tier	2	T2	hanyang-weifang
+400623TAG3A	Tier	2	T2	hanyang-weifang
+400830TAG3	Tier	2	T2	hanyang-weifang
+4008TAG1A	Tier	2	T2	hanyang-weifang
+4008TAG2A	Tier	2	T2	hanyang-weifang
+401246TAG2A	Tier	2	T2	hanyang-weifang
+401246TAG3A	Tier	2	T2	hanyang-weifang
+401246TWG2A	Tier	2	T2	hanyang-weifang
+401246TWG3A	Tier	2	T2	hanyang-weifang
+401661TRG2	Tier	2	T2	hanyang-weifang
+401661TRG3	Tier	2	T2	hanyang-weifang
+4016TAG1A	Tier	2	T2	hanyang-weifang
+4016TAG2A	Tier	2	T2	hanyang-weifang
+403A11G1	Tier	2	T2	hanyang-weifang
+403A15G1	Tier	2	T2	hanyang-weifang
+403A15G2	Tier	2	T2	hanyang-weifang
+403A15G2	Stage	3A	Stage IIIA	wiseke-taizhou
+403D11G	Tier	3	T3	hanyang-weifang
+403D11G	Tier	4	Tier 4i	wiseke-taizhou
+403D15G	Tier	3	T3	hanyang-weifang
+403D15G	Tier	4	Tier 4i	wiseke-taizhou
+403F15G	Tier	4	Tier 4	wiseke-taizhou
+403J11G	Stage	5	STAGE V	baifa-power,wiseke-taizhou
+403J11G	Tier	3	T3	hanyang-weifang
+404A22G1	Tier	2	T2	hanyang-weifang
+404D22G	Tier	3	T3	hanyang-weifang
+404D22G	Tier	4	Tier 4i	wiseke-taizhou
+404D22G	Stage	3A	UN ECE R96 Stage IIIA constant speed and U.S. EPA Stationary Emergency Engine UN	perkins
+404D22TAG	Tier	4	Tier 4i	wiseke-taizhou
+404D22TAG	Stage	3A	UN ECE R96 Stage IIIA constant speed and U.S. EPA Stationary Emergency Engine UN	perkins
+404D22TG	Tier	2	T2	hanyang-weifang
+404D22TG	Tier	3	Tier 3	nenjo-generator
+404D22TG	Stage	3A	Stage IIIA	nenjo-generator,perkins
+404D22TG	Tier	4	Tier 4i	wiseke-taizhou
+404J22G	Stage	5	STAGE V	baifa-power,elcos,wiseke-taizhou
+404J22G	Tier	3	T3	hanyang-weifang
+404JE22TAG	Stage	5	STAGE V	baifa-power,wiseke-taizhou
+404JE22TAG	Tier	4	Tier 4	wiseke-taizhou
+4B39G1	Tier	2	T2	hanyang-weifang,nenjo-generator
+4B39G11	Tier	2	T2	hanyang-weifang,nenjo-generator
+4B39G12	Tier	2	T2	hanyang-weifang,nenjo-generator
+4B39G2	Tier	2	T2	hanyang-weifang,nenjo-generator
+4BT39G1	Tier	2	T2	hanyang-weifang,nenjo-generator
+4BT39G2	Tier	2	T2	hanyang-weifang,nenjo-generator
+4BTA39G11	Tier	2	T2	hanyang-weifang,nenjo-generator
+4BTA39G13	Tier	2	T2	nenjo-generator
+4BTA39G2	Tier	2	T2	hanyang-weifang,nenjo-generator
+4BTAA33G14	Stage	3A	Stage IIIa	ade-power,baifa-power
+4BTAA39G3	Tier	2	T2	nenjo-generator
+4D30TIG01/5	Stage	5	Stage V	voltgent
+4D36TIG00/5	Stage	5	Stage V	voltgent
+4D36TIG01/5	Stage	5	Stage V	voltgent
+4D36TIG03/5	Stage	5	Stage V	voltgent
+4F24TIG11	Stage	5	Stage V	voltgent
+4F24TIG12	Stage	5	Stage V	voltgent
+4F24TIG15	Stage	5	Stage V	voltgent
+4HTAA43G31	Tier	3	T3	hanyang-weifang
+4HTAA43G32	Tier	3	T3	hanyang-weifang
+4HTAA43G33	Tier	3	T3	hanyang-weifang
+4HTAA43G34	Tier	3	T3	hanyang-weifang
+4HTAA43G35	Tier	3	T3	hanyang-weifang
+4HTAA43G36	Tier	3	T3	hanyang-weifang
+4HTAA45G5E1	Stage	5	Stage V	sr-genset
+4HTAA45G5E11	Stage	5	Stage V	sr-genset
+4HTAA45G5E2	Stage	5	Stage V	sr-genset
+4HTAA45G5E21	Stage	5	Stage V	sr-genset
+4HTAA45G5E3	Stage	5	Stage V	sr-genset
+4HTAA45G5E31	Stage	5	Stage V	sr-genset
+4HTAA45G5E4	Stage	5	Stage V	sr-genset
+4HTAA45G5E41	Stage	5	Stage V	sr-genset
+4HTAA45G5E5	Stage	5	Stage V	sr-genset,voltgent
+4HTAA45G5E51	Stage	5	Stage V	sr-genset
+4HTAA45G5E6	Stage	5	Stage V	sr-genset,voltgent
+4HTAA45G5E61	Stage	5	Stage V	sr-genset
+4HTAA45G5E71	Stage	5	Stage V	sr-genset
+4M08G10D3/5	Stage	3A	Stage IIIA	weichai-power
+4M08G2D3/5	Stage	3A	Stage IIIA	weichai-power
+4M08G4D3/5	Stage	3A	Stage IIIA	weichai-power
+4M08G6D3/5	Stage	3A	Stage IIIA	weichai-power
+4M08G8D3/5	Stage	3A	Stage IIIA	weichai-power
+4M10G2D3/5	Stage	3A	Stage IIIA	weichai-power
+4M10G4D3/5	Stage	3A	Stage IIIA	weichai-power
+4M10G6D3/5	Stage	3A	Stage IIIA	weichai-power
+4M12G2D3/5	Stage	3	Stage III	weichai-power
+4M12G4D3/5	Stage	3	Stage III	weichai-power
+4TNV88	Stage	3A	Stage 3A	elcos
+4TNV88BIECS	Stage	5	Stage 5	elcos
+4TNV88BIGE	Stage	5	Stage V	voltgent
+4TNV98	Stage	3A	Stage 3A	elcos
+4TNV98CIYE	Stage	5	Stage 5	elcos,voltgent
+4TNV98CTIYE	Stage	5	Stage 5	elcos,voltgent
+4TNV98T	Stage	2	Stage 2	elcos
+4TNV98TZGECS	Stage	3A	Stage 3A	elcos
+5006ACE23TAG2	Tier	2	TIER 2	baifa-power,mpmc-powertech
+5008ACE30TAG1	Tier	2	TIER 2	baifa-power
+5008ACE30TAG2	Tier	2	TIER 2	baifa-power
+5008ACE30TAG3	Tier	2	TIER 2	baifa-power
+5012CE46TAG6	Tier	2	Tier 2	mpmc-powertech
+6BT59G1	Tier	2	T2	hanyang-weifang,nenjo-generator
+6BT59G2	Tier	2	T2	hanyang-weifang,nenjo-generator
+6BTA59G2	Tier	2	T2	hanyang-weifang,nenjo-generator
+6BTAA59G12	Tier	2	T2	hanyang-weifang,nenjo-generator
+6BTAA59G2	Tier	2	T2	hanyang-weifang,nenjo-generator
+6CTA83G1	Tier	2	T2	nenjo-generator
+6CTA83G2	Tier	2	T2	hanyang-weifang,nenjo-generator
+6CTAA83G2	Tier	2	T2	hanyang-weifang,nenjo-generator
+6CTAA83G9	Tier	2	T2	nenjo-generator
+6DTAA89G31	Tier	3	T3	hanyang-weifang
+6DTAA89G32	Tier	3	T3	hanyang-weifang
+6DTAA89G33	Tier	3	T3	hanyang-weifang
+6DTAA89G34	Tier	3	T3	hanyang-weifang
+6DTAA89G5E1	Stage	5	Stage V	sr-genset
+6DTAA89G5E11	Stage	5	Stage V	sr-genset
+6DTAA89G5E2	Stage	5	Stage V	sr-genset,voltgent
+6DTAA89G5E21	Stage	5	Stage V	sr-genset
+6DTAA89G5E3	Stage	5	Stage V	sr-genset,voltgent
+6DTAA89G5E31	Stage	5	Stage V	sr-genset
+6DTAA89G5E4	Stage	5	Stage V	sr-genset,voltgent
+6DTAA89G5E41	Stage	5	Stage V	sr-genset
+6ETAA118G31	Tier	3	T3	hanyang-weifang
+6ETAA118G32	Tier	3	T3	hanyang-weifang
+6ETAA118G33	Tier	3	T3	hanyang-weifang
+6ETAA128G31	Tier	3	T3	hanyang-weifang
+6ETAA128G32	Tier	3	T3	hanyang-weifang
+6HTAA65G31	Tier	3	T3	hanyang-weifang
+6HTAA65G32	Tier	3	T3	hanyang-weifang
+6HTAA65G33	Tier	3	T3	hanyang-weifang
+6HTAA65G34	Tier	3	T3	hanyang-weifang
+6HTAA65G35	Tier	3	T3	hanyang-weifang
+6HTAA72G5E1	Stage	5	Stage V	sr-genset
+6HTAA72G5E11	Stage	5	Stage V	sr-genset
+6HTAA72G5E2	Stage	5	Stage V	sr-genset,voltgent
+6HTAA72G5E21	Stage	5	Stage V	sr-genset
+6HTAA72G5E3	Stage	5	Stage V	sr-genset,voltgent
+6HTAA72G5E31	Stage	5	Stage V	sr-genset
+6HTAA72G5E4	Stage	5	Stage V	sr-genset,voltgent
+6HTAA72G5E41	Stage	5	Stage V	sr-genset
+6HTAA72G5E5	Stage	5	Stage V	voltgent
+6KTAA25G31	Tier	3	T3	hanyang-weifang
+6KTAA25G310	Tier	3	T3	hanyang-weifang
+6KTAA25G311	Tier	3	T3	hanyang-weifang
+6KTAA25G32	Tier	3	T3	hanyang-weifang
+6KTAA25G33	Tier	3	T3	hanyang-weifang
+6KTAA25G34	Tier	3	T3	hanyang-weifang
+6KTAA25G35	Tier	3	T3	hanyang-weifang
+6KTAA25G36	Tier	3	T3	hanyang-weifang
+6KTAA25G38	Tier	3	T3	hanyang-weifang
+6KTAA25G39	Tier	3	T3	hanyang-weifang
+6LTAA89G2	Tier	2	T2	hanyang-weifang,nenjo-generator
+6LTAA89G3	Tier	2	T2	hanyang-weifang,nenjo-generator
+6LTAA95G1	Tier	2	T2	hanyang-weifang,nenjo-generator
+6LTAA95G3	Tier	2	T2	hanyang-weifang,nenjo-generator
+6M12G4D3/5	Stage	3A	Stage IIIA	weichai-power
+6M12G6D3/5	Stage	3A	Stage IIIA	weichai-power
+6M12G8D3/5	Stage	3A	Stage IIIA	weichai-power
+6M21G4D3/5	Stage	3A	Stage IIIA	weichai-power
+6M21G8D3/5	Stage	3A	Stage IIIA	weichai-power
+6M26D447E200	Tier	2	T2	acepow-fuan
+6M26D484E200	Tier	2	T2	acepow-fuan
+6M33D506E310	Tier	3	T3	acepow-fuan
+6M33D572E200	Tier	2	T2	acepow-fuan,hanyang-weifang
+6M33D572E310	Tier	3	T3	acepow-fuan
+6M33D633E200	Tier	2	T2	acepow-fuan,hanyang-weifang,landtop-fuzhou
+6M33D633E310	Tier	3	T3	acepow-fuan,hanyang-weifang
+6M33D670E200	Tier	2	T2	hanyang-weifang,landtop-fuzhou
+6M33D725E310	Tier	3	T3	hanyang-weifang,landtop-fuzhou
+6M33D740E311	Tier	3	T3	landtop-fuzhou
+6WTAA35G31	Tier	3	T3	hanyang-weifang
+6WTAA35G310	Tier	3	T3	hanyang-weifang
+6WTAA35G311	Tier	3	T3	hanyang-weifang
+6WTAA35G32	Tier	3	T3	hanyang-weifang
+6ZTAA13G2	Tier	2	T2	hanyang-weifang,nenjo-generator
+6ZTAA13G3	Tier	2	T2	hanyang-weifang,nenjo-generator
+6ZTAA13G4	Tier	2	T2	hanyang-weifang,nenjo-generator
+BF4L2011	Stage	2	Stage 2	elcos
+BF4M2011	Stage	2	Stage 2	elcos
+BF4M2011C	Stage	2	Stage 2	elcos
+C13ETVP03A363	Stage	5	STAGE V	baifa-power,voltgent
+C13ETVP03A395	Stage	5	STAGE V	baifa-power,voltgent
+C13TE1F	Stage	3A	Stage 3A	elcos
+C13TE2A	Stage	2	Stage 2	elcos
+C13TE2F	Stage	3A	Stage 3A	elcos
+C13TE3A	Stage	2	Stage 2	elcos
+C87TE3F	Stage	3A	Stage 3A	elcos
+C87TE4F	Stage	3A	Stage 3A	elcos
+C87TEVP0100	Stage	5	STAGE V	baifa-power,voltgent
+C87TEVP0400	Stage	5	STAGE V	baifa-power,voltgent
+CA6DN1J45D	Stage	2	StageⅡ	yongcai-elecmama
+D1105	Tier	2	T2	jet-power
+D1703	Tier	2	T2	jet-power
+D18	Stage	5	Stage 5	elcos
+D24	Stage	5	Stage 5	elcos
+D34	Stage	5	Stage 5	elcos
+D905	Tier	2	T2	jet-power
+DC09320A0261	Stage	5	Stage 5	elcos
+DC09320A0262	Stage	5	Stage V	voltgent
+DC09320A0263	Stage	5	Stage 5	elcos,voltgent
+DC09320A0264	Stage	5	Stage V	voltgent
+DC13071A0202	Stage	3A	Stage 3A	elcos
+DC13320A0261	Stage	5	STAGE V	baifa-power,elcos
+DC13320A0262	Stage	5	STAGE V	baifa-power,elcos,voltgent
+DC13320A0263	Stage	5	STAGE V	baifa-power,elcos,voltgent
+DC13505A	Stage	5	STAGE V	baifa-power,voltgent
+DC16320A0261	Stage	5	STAGE V	baifa-power
+DC16320A0262	Stage	5	STAGE V	baifa-power,elcos
+DC16320A0263	Stage	5	STAGE V	baifa-power,voltgent
+DP086LA	Stage	2	Stage 2	elcos
+DP158LD	Tier	2	TierⅡ	mecca-power
+F2L2011	Stage	2	Stage 2	elcos
+F2M2011	Stage	2	Stage 2	elcos
+F34TEVP0100	Stage	5	STAGE V	baifa-power,elcos
+F34TEVP0200	Stage	5	STAGE V	baifa-power
+F34TEVP0400	Stage	5	STAGE V	baifa-power
+F36ETVP03A62	Stage	5	STAGE V	baifa-power
+F36ETVP03A85	Stage	5	STAGE V	baifa-power,elcos,voltgent
+F36ETVP03A94	Stage	5	STAGE V	baifa-power,elcos,voltgent
+F3L2011	Stage	2	Stage 2	elcos
+F3M2011	Stage	2	Stage 2	elcos
+F4L2011	Stage	2	Stage 2	elcos
+F4M2011	Stage	2	Stage 2	elcos
+HY618ZLD	Tier	2	T2	hanyang-weifang
+HYP10DZLD	Tier	2	T2	hanyang-weifang
+HYP10IZLD	Tier	2	T2	hanyang-weifang
+HYP10ZLD	Tier	2	T2	hanyang-weifang
+HYP12ZLD	Tier	2	T2	hanyang-weifang
+HYP13ZLD	Tier	2	T2	hanyang-weifang
+K4100D	Tier	2	T2	hanyang-weifang
+KD15440	Stage	5	STAGE V	green-power-generators
+KD350	Stage	5	STAGE V	green-power-generators
+KDI1903TCR	Stage	5	STAGE V	green-power-generators
+KDI2504TCR	Stage	5	STAGE V	green-power-generators
+KDW1003	Stage	5	STAGE V	green-power-generators
+KDW702	Stage	5	STAGE V	green-power-generators
+KSD1403NA	Stage	5	STAGE V	green-power-generators
+KSD1403TC	Stage	5	STAGE V	green-power-generators
+KSD1403TCA	Stage	5	STAGE V	green-power-generators
+L100V	Stage	5	STAGE V	green-power-generators
+L70V	Stage	5	STAGE V	green-power-generators
+LP612G3	Stage	2	Stage II	lister-petter
+LP625EG3	Stage	3	Stage III	lister-petter
+LP665EG4	Stage	3	Stage III	lister-petter
+N45SM1A	Stage	2	Stage 2	elcos
+N45SM1F	Stage	3A	Stage 3A	elcos
+N45TE1F	Stage	3A	Stage 3A	elcos
+N45TE2P	Stage	3A	Stage 3A	elcos
+N45TM2A	Stage	2	Stage 2	elcos
+N67TE1F	Stage	3A	Stage 3A	elcos
+N67TE2F	Stage	3A	Stage 3A	elcos
+N67TE3F	Stage	3A	Stage 3A	elcos
+N67TEVP0500	Stage	5	STAGE V	baifa-power,elcos,voltgent
+N67TEVP0600	Stage	5	STAGE V	baifa-power,elcos,voltgent
+N67TM1F	Stage	3A	Stage 3A	elcos
+P086TI	Stage	2	Stage 2	elcos
+P086TI	Tier	2	TierⅡ	mecca-power
+P126TI	Stage	2	Stage 2	elcos
+P126TI	Tier	2	TierⅡ	mecca-power
+P126TIII	Tier	1	Tier 1	saudi-diesel
+P158LE	Tier	1	Tier 1	saudi-diesel
+QSB39G2	Tier	3	T3	hanyang-weifang,nenjo-generator
+QSB39G3	Tier	3	T3	hanyang-weifang,nenjo-generator
+QSB39G31	Stage	3A	Stage IIIA / CHINA STAGE3	baifa-power
+QSB39G31	Tier	3	T3	nenjo-generator
+QSB39G33	Stage	3A	Stage IIIA / CHINA STAGE3	baifa-power
+QSB39G33	Tier	3	T3	nenjo-generator
+QSB39G35	Stage	3A	Stage IIIA / CHINA STAGE3	baifa-power
+QSB39G35	Tier	3	T3	nenjo-generator
+QSB39G37	Tier	3	T3	nenjo-generator
+QSB39G39	Tier	3	T3	nenjo-generator
+QSB59G2	Tier	3	T3	hanyang-weifang,nenjo-generator
+QSB59G3	Tier	3	T3	hanyang-weifang,nenjo-generator
+QSB59G30	Tier	3	T3	nenjo-generator
+QSB59G31	Tier	3	T3	nenjo-generator
+QSB59G33	Tier	3	T3	nenjo-generator
+QSB5G1	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB5G1	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB5G13	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB5G13	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB5G2	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB5G2	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB5G3	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB5G3	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB5G4	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB5G4	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB5G5	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB5G5	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB5G6	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB5G6	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB67G3	Tier	3	T3	hanyang-weifang,nenjo-generator
+QSB67G31	Tier	3	T3	nenjo-generator
+QSB67G32	Tier	3	T3	nenjo-generator
+QSB67G4	Tier	3	T3	hanyang-weifang,nenjo-generator
+QSB7G1	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB7G1	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB7G2	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB7G2	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB7G3	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB7G3	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB7G4	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB7G4	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB7G5	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB7G5	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSB7G5	Stage	3A	Stage IIIa	ade-power
+QSK23G8	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+QSK23G9	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+QSK38G10	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+QSK38G2	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+QSK38G3	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+QSK38G5	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+QSK50G13	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+QSK50G19	Tier	2	TIER 2	baifa-power
+QSK50G2	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+QSK50G20	Tier	2	TIER 2	baifa-power
+QSK50G21	Tier	2	TIER 2	baifa-power
+QSK50G3	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+QSK50G4	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+QSK50G7	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+QSK60G10	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+QSK60G11	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+QSK60G12	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+QSK60G18	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+QSK60G21	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+QSK60G23	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+QSK78G15	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+QSK95G10	Tier	2	TIER 2	baifa-power
+QSL89G2	Tier	3	T3	hanyang-weifang,nenjo-generator
+QSL89G3	Tier	3	T3	hanyang-weifang,nenjo-generator
+QSL89G30	Tier	3	T3	nenjo-generator
+QSL89G33	Tier	3	T3	nenjo-generator
+QSL89G34	Tier	3	T3	nenjo-generator
+QSL89G4	Tier	3	T3	hanyang-weifang,nenjo-generator
+QSL9G1	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSL9G1	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSL9G2	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSL9G2	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSL9G3	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSL9G3	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSL9G4	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSL9G4	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSL9G7	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSL9G7	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSM11G4	Tier	3	TIER 3	baifa-power
+QST30G4	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+QSX15G11	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSX15G11	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSX15G12	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSX15G12	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSX15G13	Tier	3	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSX15G13	Stage	3A	TIER 3/ STAGE 3A/ CHINA STAGE3	baifa-power
+QSX15G16	Stage	3A	STAGE 3A	baifa-power
+QSZ13G10	Tier	2	T2	hanyang-weifang,nenjo-generator
+QSZ13G11	Tier	2	T2	nenjo-generator
+QSZ13G2	Tier	2	T2	hanyang-weifang,nenjo-generator
+QSZ13G3	Tier	2	T2	hanyang-weifang,nenjo-generator
+QSZ13G5	Tier	2	T2	hanyang-weifang
+QSZ13G5	Tier	3	T3	nenjo-generator
+QSZ13G6	Tier	3	T3	hanyang-weifang,nenjo-generator
+QSZ13G7	Tier	3	T3	hanyang-weifang,nenjo-generator
+R4105ZD	Tier	2	T2	hanyang-weifang
+R4108ZLD	Tier	2	T2	hanyang-weifang
+R6105AZLD	Tier	2	T2	hanyang-weifang
+R6105IZLD	Tier	2	T2	hanyang-weifang
+R6108ZLD	Tier	2	T2	hanyang-weifang
+S16R2A2PTAWC	Tier	2	TIER 2/ CHINA STAGE3	baifa-power
+SC10E380D2	Tier	2	T2	hanyang-weifang
+SC12E420D2	Tier	2	T2	hanyang-weifang
+SC12E460D2	Tier	2	T2	hanyang-weifang
+SC13G420D2	Tier	2	T2	hanyang-weifang
+SC15G500D2	Tier	2	T2	hanyang-weifang
+SC25G610D2	Tier	2	T2	hanyang-weifang
+SC25G690D2	Tier	2	T2	hanyang-weifang
+SC27G755D2	Tier	2	T2	hanyang-weifang
+SC27G830D2	Tier	2	T2	hanyang-weifang
+SC27G900D2	Tier	2	T2	hanyang-weifang
+SC33W1150D2	Tier	2	T2	hanyang-weifang
+SC33W990D2	Tier	2	T2	hanyang-weifang
+SC4H115D2	Tier	2	T2	hanyang-weifang
+SC4H160D2	Tier	2	T2	hanyang-weifang
+SC4H180D2	Tier	2	T2	hanyang-weifang
+SC4H95D2	Tier	2	T2	hanyang-weifang
+SC7H230D2	Tier	2	T2	hanyang-weifang
+SC7H250D2	Tier	2	T2	hanyang-weifang
+SC8D280D2	Tier	2	T2	hanyang-weifang
+SC9D310D2	Tier	2	T2	hanyang-weifang
+SC9D340D2	Tier	2	T2	hanyang-weifang
+TAD1341GE	Stage	2	Stage 2	elcos
+TAD1342GE	Stage	2	Stage 2	elcos
+TAD1342GEB	Stage	2	Stage II	jet-power
+TAD1343GE	Stage	2	Stage 2	elcos
+TAD1343GEB	Stage	2	Stage II	jet-power
+TAD1344GE	Stage	2	Stage 2	elcos
+TAD1344GEB	Stage	2	Stage II	jet-power
+TAD1345GE	Stage	2	Stage 2	elcos
+TAD1345GEB	Stage	2	Stage II	jet-power
+TAD1346GE	Stage	2	Stage II	jet-power
+TAD1350GE	Tier	3	T3	nenjo-generator
+TAD1351GE	Tier	3	STAGE IIIA/ TIER 3	baifa-power,jet-power
+TAD1351GE	Stage	3A	STAGE IIIA/ TIER 3	baifa-power,jet-power
+TAD1351GE	Tier	3	T3	nenjo-generator
+TAD1351GE	Stage	3A	Stage 3A	elcos
+TAD1352GE	Tier	3	Stage IIIA / Tier 3	jet-power
+TAD1352GE	Stage	3A	Stage IIIA / Tier 3	jet-power
+TAD1352GE	Tier	3	T3	nenjo-generator
+TAD1352GE	Stage	3A	Stage 3A	elcos
+TAD1353GE	Tier	3	T3	nenjo-generator
+TAD1354GE	Tier	3	STAGE IIIA/ TIER 3	baifa-power,jet-power
+TAD1354GE	Stage	3A	STAGE IIIA/ TIER 3	baifa-power,jet-power
+TAD1354GE	Tier	3	T3	nenjo-generator
+TAD1355GE	Tier	3	STAGE IIIA/ TIER 3	baifa-power,jet-power
+TAD1355GE	Stage	3A	STAGE IIIA/ TIER 3	baifa-power,jet-power
+TAD1355GE	Tier	3	T3	nenjo-generator
+TAD1355GE	Stage	3A	Stage 3A	elcos
+TAD1380GE	Stage	5	STAGE V	baifa-power
+TAD1381GE	Stage	5	STAGE V	baifa-power
+TAD1382GE	Stage	5	STAGE V	baifa-power
+TAD1641GE	Stage	2	Stage 2	elcos
+TAD1641GEB	Stage	2	Stage II	jet-power
+TAD1642GE	Stage	2	Stage 2	elcos
+TAD1642GEB	Stage	2	Stage II	jet-power
+TAD1650GE	Tier	3	STAGE IIIA/ TIER 3	baifa-power,jet-power
+TAD1650GE	Stage	3A	STAGE IIIA/ TIER 3	baifa-power,jet-power
+TAD1650GE	Tier	3	T3	nenjo-generator
+TAD1650GE	Stage	3A	Stage 3A	elcos
+TAD1651GE	Tier	3	STAGE IIIA/ TIER 3	baifa-power,jet-power
+TAD1651GE	Stage	3A	STAGE IIIA/ TIER 3	baifa-power,jet-power
+TAD1651GE	Tier	3	T3	nenjo-generator
+TAD1651GE	Stage	3A	Stage 3A	elcos
+TAD530GE	Stage	2	Stage II / Tier 2	saudi-diesel
+TAD530GE	Tier	2	Stage II / Tier 2	saudi-diesel
+TAD530GE	Stage	2	Stage 2	elcos
+TAD531GE	Stage	2	Stage II / Tier 2	saudi-diesel
+TAD531GE	Tier	2	Stage II / Tier 2	saudi-diesel
+TAD531GE	Stage	2	Stage 2	elcos
+TAD532GE	Stage	2	Stage 2	elcos
+TAD550GE	Tier	3	T3	nenjo-generator
+TAD551GE	Tier	3	T3	nenjo-generator
+TAD551GE	Stage	3A	Stage 3A	elcos
+TAD580VE	Stage	5	STAGE V	baifa-power
+TAD581VE	Stage	5	STAGE V	baifa-power
+TAD582VE	Stage	5	STAGE V	baifa-power
+TAD731GE	Stage	2	Stage 2	elcos
+TAD732GE	Stage	2	Stage 2	elcos
+TAD733GE	Stage	2	Stage 2	elcos
+TAD734GE	Stage	2	Stage 2	elcos
+TAD750GE	Tier	3	T3	nenjo-generator
+TAD750GE	Stage	3A	Stage 3A	elcos
+TAD751GE	Tier	3	T3	nenjo-generator
+TAD751GE	Stage	3A	Stage 3A	elcos
+TAD752GE	Tier	3	T3	nenjo-generator
+TAD753GE	Tier	3	T3	nenjo-generator
+TAD753GE	Stage	3A	Stage 3A	elcos
+TAD754GE	Tier	3	T3	nenjo-generator
+TAD754GE	Stage	3A	Stage 3A	elcos
+TAD840GEB	Stage	2	Stage II	jet-power
+TAD841GE	Stage	2	Stage II	jet-power
+TAD842GE	Stage	2	Stage 2	elcos,jet-power
+TAD843GE	Stage	2	Stage II	jet-power
+TAD851GE	Tier	3	STAGE IIIA/ TIER 3	baifa-power,jet-power
+TAD851GE	Stage	3A	STAGE IIIA/ TIER 3	baifa-power,jet-power
+TAD852GE	Tier	3	STAGE IIIA/ TIER 3	baifa-power,jet-power
+TAD852GE	Stage	3A	STAGE IIIA/ TIER 3	baifa-power,jet-power
+TAD880GE	Stage	5	STAGE V	baifa-power
+TAD881GE	Stage	5	STAGE V	baifa-power
+TAD882GE	Stage	5	STAGE V	baifa-power
+TR2	Stage	2	Stage II	lister-petter
+TWD1643GE	Stage	2	Stage 2	elcos
+TWD1644GE	Stage	2	Stage 2	elcos,jet-power
+TWD1645GE	Stage	2	Stage 2	elcos,jet-power
+TWD1645GE	Stage	2	STAGE II /TIER 2	baifa-power
+TWD1645GE	Tier	2	STAGE II /TIER 2	baifa-power
+TWD1652GE	Tier	3	STAGE IIIA/ TIER 3	baifa-power,jet-power
+TWD1652GE	Stage	3A	STAGE IIIA/ TIER 3	baifa-power,jet-power
+TWD1652GE	Tier	3	T3	nenjo-generator
+TWD1653GE	Tier	3	STAGE IIIA/ TIER 3	baifa-power,jet-power
+TWD1653GE	Stage	3A	STAGE IIIA/ TIER 3	baifa-power,jet-power
+TWD1653GE	Tier	3	T3	nenjo-generator
+TWD1683GE	Stage	5	STAGE V	baifa-power
+TWD1744GE	Stage	2	STAGE II /TIER 2	baifa-power
+TWD1744GE	Tier	2	STAGE II /TIER 2	baifa-power
+TWD1744GE	Stage	2	Stage II	jet-power
+V1505	Tier	2	T2	jet-power
+V2003T	Tier	2	T2	jet-power
+V2203	Tier	2	T2	jet-power
+V3300	Tier	2	T2	jet-power
+V3300T	Tier	2	T2	jet-power
+WP10D200E200	Tier	2	T2	acepow-fuan,hanyang-weifang,landtop-fuzhou
+WP10D200E201	Tier	2	T2	landtop-fuzhou
+WP10D238E200	Tier	2	T2	acepow-fuan,hanyang-weifang,landtop-fuzhou
+WP10D238E201	Tier	2	T2	landtop-fuzhou
+WP10D264E200	Tier	2	T2	acepow-fuan,hanyang-weifang,landtop-fuzhou
+WP10D264E201	Tier	2	T2	landtop-fuzhou
+WP10D264E350	Tier	3	T3	hanyang-weifang
+WP10D320E200	Tier	2	T2	acepow-fuan,landtop-fuzhou
+WP10D320E350	Tier	3	T3	hanyang-weifang
+WP10D360E201	Tier	2	T2	landtop-fuzhou
+WP12D317E200	Tier	2	T2	acepow-fuan
+WP12D353E200	Tier	2	T2	landtop-fuzhou
+WP13D385E200	Tier	2	T2	acepow-fuan,hanyang-weifang,landtop-fuzhou
+WP13D385E201	Tier	2	T2	landtop-fuzhou
+WP13D385E310	Tier	3	T3	hanyang-weifang
+WP13D405E200	Tier	2	T2	acepow-fuan,hanyang-weifang,landtop-fuzhou
+WP13D440E310	Tier	3	T3	acepow-fuan,hanyang-weifang,landtop-fuzhou
+WP13D490E310	Tier	3	T3	landtop-fuzhou
+WP13D510E311	Tier	3	T3	landtop-fuzhou
+WP1OD320E200	Tier	2	T2	hanyang-weifang
+WP23D25E200	Tier	2	T2	acepow-fuan,hanyang-weifang,landtop-fuzhou
+WP23D30E201	Tier	2	T2	landtop-fuzhou
+WP23D33E200	Tier	2	T2	acepow-fuan,hanyang-weifang,landtop-fuzhou
+WP23D40E200	Tier	2	T2	acepow-fuan,hanyang-weifang,landtop-fuzhou
+WP23D41E201	Tier	2	T2	landtop-fuzhou
+WP23D47E201	Tier	2	T2	landtop-fuzhou
+WP23D48E200	Tier	2	T2	acepow-fuan,hanyang-weifang,landtop-fuzhou
+WP23D58E201	Tier	2	T2	landtop-fuzhou
+WP23ND105E313	Tier	3	T3	acepow-fuan
+WP32D20E310	Tier	3	T3	hanyang-weifang
+WP32D28E310	Tier	3	T3	hanyang-weifang
+WP32D36E310	Tier	3	T3	hanyang-weifang
+WP32D44E310	Tier	3	T3	hanyang-weifang
+WP3ND132E313	Tier	3	T3	acepow-fuan
+WP41D100E200	Tier	2	T2	acepow-fuan,hanyang-weifang,landtop-fuzhou
+WP41D105E310	Tier	3	T3	hanyang-weifang
+WP41D115E201	Tier	2	T2	landtop-fuzhou
+WP41D66E200	Tier	2	T2	acepow-fuan,hanyang-weifang,landtop-fuzhou
+WP41D66E310	Tier	3	T3	hanyang-weifang
+WP41D80E200	Tier	2	T2	acepow-fuan,hanyang-weifang,landtop-fuzhou
+WP41D80E201	Tier	2	T2	landtop-fuzhou
+WP41D84E310	Tier	3	T3	hanyang-weifang
+WP41D95E201	Tier	2	T2	landtop-fuzhou
+WP46ND120E310	Tier	3	T3	hanyang-weifang
+WP46ND138E310	Tier	3	T3	hanyang-weifang
+WP46ND148E310A	Tier	3	T3	hanyang-weifang
+WP4D100E200	Tier	2	T2	acepow-fuan
+WP4D108E200	Tier	2	T2	acepow-fuan
+WP6D132E200	Tier	2	T2	acepow-fuan,landtop-fuzhou
+WP6D132E201	Tier	2	T2	landtop-fuzhou
+WP6D152E200	Tier	2	T2	acepow-fuan,hanyang-weifang,landtop-fuzhou
+WP6D152E310	Tier	3	T3	hanyang-weifang
+WP6D158E201	Tier	2	T2	landtop-fuzhou
+WP6D167E200	Tier	2	T2	acepow-fuan,hanyang-weifang,landtop-fuzhou
+WP6D180E201	Tier	2	T2	landtop-fuzhou
+WP7D185E310	Tier	3	T3	hanyang-weifang
+WP7D240E310	Tier	3	T3	hanyang-weifang
+WP7D264E310	Tier	3	T3	hanyang-weifang
+YC12VC2070D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC12VC2270D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC12VC2510D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC12VC2700D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC12VC3000D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC12VTD1350D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC12VTD1350D32	Tier	3	T3	nenjo-generator
+YC12VTD1500D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC12VTD1500D32	Tier	3	T3	nenjo-generator
+YC12VTD1680D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC12VTD1680D32	Tier	3	T3	nenjo-generator
+YC12VTD1830D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC12VTD1860D32	Tier	3	T3	nenjo-generator
+YC12VTD2000D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC12VTD2070D32	Tier	3	T3	nenjo-generator
+YC16VC3000D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC16VC3300D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC16VC3600D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC16VC4000D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC16VTD2270D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC16VTD2270D32	Tier	3	T3	nenjo-generator
+YC16VTD2510D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC16VTD2510D32	Tier	3	T3	nenjo-generator
+YC16VTD2700D30	Tier	3	T3	nenjo-generator
+YC16VTD2700D32	Tier	3	T3	nenjo-generator
+YC4A100ZD25	Tier	2	T2	hanyang-weifang,nenjo-generator
+YC4A140D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC4A140LD25	Tier	2	T2	hanyang-weifang,nenjo-generator
+YC4A155D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC4A165D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC4A180LD20	Tier	2	T2	hanyang-weifang,nenjo-generator
+YC4A190D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC4A205D32	Tier	3	T3	nenjo-generator
+YC4D100ZD20	Tier	2	T2	nenjo-generator
+YC4D105D34	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC4D140D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC4D140D33	Tier	3	T3	nenjo-generator
+YC4D155D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC4D155D33	Tier	3	T3	nenjo-generator
+YC4D180D33	Tier	3	T3	nenjo-generator
+YC4D60D25	Tier	2	T2	hanyang-weifang,nenjo-generator
+YC4D65D20	Tier	2	T2	nenjo-generator
+YC4D80D34	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC4D80ZD20	Tier	2	T2	nenjo-generator
+YC4D90D34	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC4D90ZD25	Tier	2	T2	hanyang-weifang,nenjo-generator
+YC4V35D20	Tier	2	T2	nenjo-generator
+YC4V35D21	Tier	2	T2	nenjo-generator
+YC4V45ZD20	Tier	2	T2	nenjo-generator
+YC4V45ZD21	Tier	2	T2	nenjo-generator
+YC4V55ZD20	Tier	2	T2	nenjo-generator
+YC4V55ZD21	Tier	2	T2	nenjo-generator
+YC6A205D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6A230D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6A245D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6A245D32	Tier	3	T3	nenjo-generator
+YC6A245LD20	Tier	2	T2	nenjo-generator
+YC6A245LD21	Tier	2	T2	hanyang-weifang,nenjo-generator
+YC6A275D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6A285D32	Tier	3	T3	nenjo-generator
+YC6A305D32	Tier	3	T3	nenjo-generator
+YC6B130ZD20	Tier	2	T2	nenjo-generator
+YC6B160ZD20	Tier	2	T2	nenjo-generator
+YC6B180LD20	Tier	2	T2	hanyang-weifang,nenjo-generator
+YC6B205LD20	Tier	2	T2	hanyang-weifang,nenjo-generator
+YC6B210LD20	Tier	2	T2	nenjo-generator
+YC6C1020D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6C1070D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6C1220D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6C1320D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6C1520D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6C1660D30	Tier	3	T3	nenjo-generator
+YC6C1660D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6K500D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6K500D31	Tier	3	T3	nenjo-generator
+YC6K520D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6K600D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6K660D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6MJ500D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6MJ500LD21	Tier	2	T2	hanyang-weifang,nenjo-generator
+YC6MJ515LD22	Tier	2	T2	nenjo-generator
+YC6MJ540D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6MJ600D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6MK350D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6MK350LD20	Tier	2	T2	hanyang-weifang,nenjo-generator
+YC6MK360D30	Tier	3	T3	nenjo-generator
+YC6MK360LD20	Tier	2	T2	nenjo-generator
+YC6MK420D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6MK420D31	Tier	3	T3	nenjo-generator
+YC6MK420LD20	Tier	2	T2	hanyang-weifang,nenjo-generator
+YC6MK420LD21	Tier	2	T2	nenjo-generator
+YC6MK450D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6MK500D32	Tier	3	T3	nenjo-generator
+YC6T600LD22	Tier	2	T2	hanyang-weifang,nenjo-generator
+YC6T660D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6T660LD20	Tier	2	T2	hanyang-weifang,nenjo-generator
+YC6T660LD21	Tier	2	T2	nenjo-generator
+YC6TD1000D30	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6TD1020D32	Tier	3	T3	nenjo-generator
+YC6TD780D30	Tier	3	T3	nenjo-generator
+YC6TD780D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6TD780D32	Tier	3	T3	nenjo-generator
+YC6TD840D30	Tier	3	T3	nenjo-generator
+YC6TD840D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6TD840D32	Tier	3	T3	nenjo-generator
+YC6TD900D30	Tier	3	T3	nenjo-generator
+YC6TD900D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6TD940D32	Tier	3	T3	nenjo-generator
+YC6TH1070D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6TH1070D33	Tier	3	T3	nenjo-generator
+YC6TH1220D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6TH1220D33	Tier	3	T3	nenjo-generator
+YC6TH1320D31	Tier	3	T3	hanyang-weifang,nenjo-generator
+YC6TH1350D33	Tier	3	T3	nenjo-generator
+YCA08350D30	Tier	3	T3	nenjo-generator
+YCD4V33H675	Tier	3	T3	nenjo-generator
+YCD6Q23H8210	Tier	3	T3	hanyang-weifang,nenjo-generator
+YCD6Q33H6260	Tier	3	T3	hanyang-weifang,nenjo-generator
+YCDV254FHZ25	Tier	3	T3	hanyang-weifang
+YCDV254FHZ25	Tier	4	T4	nenjo-generator
+YCDV254FHZ35	Tier	3	T3	hanyang-weifang
+YCDV254FHZ35	Tier	4	T4	nenjo-generator
+YCDV254FHZ40	Tier	3	T3	hanyang-weifang
+YCDV254FHZ40	Tier	4	T4	nenjo-generator
+YCDV254FHZ50	Tier	3	T3	hanyang-weifang
+YCDV254FHZ50	Tier	4	T4	nenjo-generator
+ZH4100D	Tier	2	T2	hanyang-weifang
+ZH4100ZD	Tier	2	T2	hanyang-weifang
+ZH4105ZD	Tier	2	T2	hanyang-weifang
