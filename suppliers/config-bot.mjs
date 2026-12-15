@@ -1802,9 +1802,12 @@ export function onePhaseOf(u) {
 // Máy ghi điện áp khớp HSMT xếp trên máy ghi điện áp lệch, ở bước chọn (candidates) và bước chấm (voltChecks); mọi NCC, mọi cấu hình.
 // Điện áp là của TỔ MÁY / đầu phát của chính dòng (spec `voltage` của dòng, `setVolt` của tờ, ô tiêu đề bảng ghi "400/230V"), không của
 // động cơ, không suy từ dòng điện hay tên máy. HSMT không nêu điện áp, hoặc dòng không ghi: không cộng không trừ. Lệch KHÔNG loại máy.
-// Tương đương: cách sẵn có của currentChecks (Codex R261) — điện áp dây lệch ≤ 10 % là cùng một mức (380 ↔ 400 ↔ 415 V), 440 / 480 V
-// với 380 / 400 V là khác; tổ máy một pha so điện áp pha (220 ↔ 230 ↔ 240 V).
-const VOLT_TOL = 0.1;
+// Tương đương: NHÓM CỐ ĐỊNH (Khoa duyệt 15/12/2026, câu C1 của cau-hoi/dien-ap-sua.md; thay dung sai "lệch ≤ 10 %" của bản đầu, vốn
+// không bắc cầu: 400 ↔ 440 khớp mà 380 ↔ 440 lệch): {380, 400, 415} V một mức, {220, 230, 240} V một mức (tổ máy một pha so điện áp
+// pha); 440 V riêng; mọi điện áp khác (127/220, 480, 6,3 / 6,6 kV…) chỉ khớp đúng số. currentChecks (dòng điện) giữ cách 10 % của nó.
+const VOLT_GROUPS = [[380, 400, 415], [220, 230, 240]];
+const voltGroupOf = (v) => VOLT_GROUPS.find((g) => g.some((x) => Math.abs(x - v) < 1e-6)) || [v];
+const sameVolt = (a, b) => voltGroupOf(a).some((x) => Math.abs(x - b) < 1e-6);
 // Điểm của bước chọn: khớp +VOLT_POINTS, lệch −VOLT_POINTS. Nhỏ hơn nửa mức cộng nhỏ nhất của một thông số đạt HSMT (spec-wants POINTS:
 // IP / nạp khí 20), nên máy khớp điện áp không vượt máy đạt thêm một yêu cầu kỹ thuật (đo các mức ở nghiem-thu/g7-dien-ap.md).
 // GENBID_VOLT_POINTS chỉ để đo; "0" tắt.
@@ -1834,14 +1837,16 @@ function voltSystems(nums) {
   return nums.map((v) => ({ line: v, phase: null }));
 }
 // Điện áp HSMT đòi (ba pha: điện áp dây ≥ 300 V; một pha: 100–260 V) từ các dòng nêu điện áp. Các dòng nêu những mức không cùng một mức
-// (380 và 480 V) → null (không chấm). → { phase, volts: [số], quote } hoặc null.
+// (380 và 480 V; 400 và 440 V: khác nhóm, VOLT_GROUPS) → null (không chấm). → { phase, volts: [số], quote } hoặc null.
 export function voltNeedOf(text, phase = null) {
   const out = [], quotes = [];
   for (const l0 of String(text || "").normalize("NFC").split("\n")) {
     const l = l0.replace(/\s+/g, " ").trim();
     if (!VOLT_LINE.test(l) || VOLT_NOT.test(l) || voltOtherLine(l) || l.length > 400) continue;
     // "400 & 440 VAC" (IB2400073761): mỗi số là một mức.
-    const vs = voltsIn(l.replace(/(\d{3})\s*(?:&|và|hoặc|hay)\s*(?=\d{3}\s*V)/gi, "$1V / ")).filter((v) => v >= 100 && v <= 20000);
+    // Ghi chú "(văn bản scan ghi 220VI390V)" của bản trích bidhist là chữ OCR sai đã sửa ngay trước nó (IB2600327742: "Điện áp 220V/380V
+    // (văn bản scan ghi 220VI390V)"): không đọc số trong đó (dien-ap-nhom: 390 khác nhóm 380 làm mất cả điện áp cần).
+    const vs = voltsIn(l.replace(/\(\s*v[ăa]n\s*b[ảa]n\s*scan\s*ghi\b[^)]*\)/gi, " ").replace(/(\d{3})\s*(?:&|và|hoặc|hay)\s*(?=\d{3}\s*V)/gi, "$1V / ")).filter((v) => v >= 100 && v <= 20000);
     if (!vs.length) continue;
     const sys = voltSystems(vs);
     // Hai số không thành một hệ mà lệch nhau quá 2 lần ("Điện áp 4000/230V": gõ thiếu / thừa số): không biết mức nào, bỏ dòng.
@@ -1851,7 +1856,7 @@ export function voltNeedOf(text, phase = null) {
     out.push(...got); quotes.push(l);
   }
   const vs = [...new Set(out)].sort((a, b) => a - b);
-  if (!vs.length || vs[vs.length - 1] > vs[0] * (1 + VOLT_TOL) + 1e-9) return null;
+  if (!vs.length || !vs.every((v) => sameVolt(vs[0], v))) return null;
   return { phase: phase === 1 ? 1 : 3, volts: vs, quote: quotes[0].slice(0, 300) };
 }
 // Điện áp chính dòng ghi: ô spec `voltage` (số trơ cũng được: ô nằm dưới nhãn điện áp), `setVolt` của tờ, ô tiêu đề bảng có số kèm "V".
@@ -1882,7 +1887,7 @@ export function rowVoltsOf(u) {
   for (const h of u.header || []) for (const c of CAT.cellsOf(h)) if (!VOLT_NOT.test(c)) { const m = c.match(VOLT_HEADS); if (m) out.push(...voltCells(m.join(";"))); }
   return out;
 }
-// Dòng so với HSMT: "match" khi một điện áp dòng ghi cùng mức HSMT (lệch ≤ 10 %, dải chứa mức đó), "off" khi dòng có ghi điện áp so được
+// Dòng so với HSMT: "match" khi một điện áp dòng ghi cùng mức HSMT (cùng nhóm VOLT_GROUPS / đúng số; dải chứa một số của mức đó), "off" khi dòng có ghi điện áp so được
 // mà không cái nào cùng mức, null khi HSMT không nêu / dòng không ghi điện áp so được (ba pha: số < 300 V đứng một mình, "230V", không
 // biết là điện áp pha của hệ nào → không so). → { fit, row: [chữ ô], want } hoặc null.
 // HSMT một pha (soát #1717 D1; Khoa duyệt 15/12/2026, câu C2 của cau-hoi/soat-1695-1716-1717.md): một điện áp của dòng → các số đem so (điện áp pha /
@@ -1897,8 +1902,10 @@ function onePhaseVolts(x, rowPh) {
 // rowPh: số pha của chính dòng (rowPhaseOf(u)?.phase), chỉ dùng cho HSMT một pha.
 export function voltFitOf(need, rv, rowPh = null) {
   if (!need?.volts?.length || !rv?.length) return null;
-  const near = (v) => need.volts.some((h) => Math.abs(v - h) <= h * VOLT_TOL + 1e-9);
-  const inRange = (x) => need.volts.some((h) => h >= x.lo * (1 - VOLT_TOL) && h <= x.line * (1 + VOLT_TOL));
+  const near = (v) => need.volts.some((h) => sameVolt(h, v));
+  // Dải "380–415 V" / "220–240 V": khớp khi chứa một số cùng mức HSMT (HSMT 400 V ↔ dải 380–390 V: 380 cùng nhóm → khớp; HSMT 440 V ↔
+  // dải 380–415 V: lệch).
+  const inRange = (x) => need.volts.some((h) => voltGroupOf(h).some((g) => g >= x.lo - 1e-6 && g <= x.line + 1e-6));
   const cand = need.phase === 1 ? rv.flatMap((x) => onePhaseVolts(x, rowPh))
     : rv.filter((x) => x.range || x.line >= 300 || x.phase != null).map((x) => ({ ...x, v: x.line }));
   if (!cand.length) return null;
