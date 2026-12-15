@@ -12281,7 +12281,7 @@
   };
   // Phân loại tàu (may-tau-phan-loai, Khoa 15/12/2026): bản ghi đọc từ trang ghi ở `marine[]` của hồ sơ NCC (chữ nguồn nói bản tàu, verify.mjs
   // kiểm câu trích) mang `use: "marine"` + `useWhy` (câu trích); mục có `lines` chỉ gắn các dòng bảng đó (trang lẫn tàu và bờ). Mọi bản ghi
-  // khác không có `use` = máy phát điện (trên bờ). Không suy theo mã ("-GM", "-M", "CD"…). Gợi ý cấu hình đọc cờ MARINE_IN_SUGGEST của config-bot.mjs.
+  // khác không có `use` = máy phát điện (trên bờ). Không suy theo mã ("-GM", "-M", "CD"…). Gợi ý cấu hình: marineOff của config-bot.mjs (dòng tàu chỉ là ứng viên khi HSMT ghi rõ máy tàu).
   const useTags = (s, list) => {
     const ms = Array.isArray(s.marine) ? s.marine : [];
     if (!ms.length) return list;
