@@ -670,7 +670,11 @@
     if (m[2] && !FUEL_UNIT_CELL.test(m[2])) return null;
     return { nums, loads, unit: m[2] || null };
   }
-  const specVal = (v) => { const s = String(v || "").trim(); return s && s.length <= 80 && !/^[-–—/]+$/.test(s) && !/[:：]$/.test(s) && !/^[(（][^)）]*[一-鿿]/.test(s) ? s : null; };
+  // Ô chỉ ghi "Zero emission" (weichai-power, cột "Emission standard" của 8 trang Industrial Engine n143… và 4 bảng tổ máy n107–n110;
+  // sua-nho-1512-3 mục 5, Khoa duyệt 15/12/2026 "sửa bộ đọc ở PR riêng"): không là một tiêu chuẩn khí thải (không thang, không mức), nên
+  // là ô KHÔNG có giá trị như "-": trước đây ô không khớp dạng `emission` làm `lined` bỏ cả hàng (8 trang ra động cơ không số nào).
+  const NO_VALUE_CELL = /^zero\s+emissions?$/i;
+  const specVal = (v) => { const s = String(v || "").trim(); return s && s.length <= 80 && !/^[-–—/]+$/.test(s) && !NO_VALUE_CELL.test(s) && !/[:：]$/.test(s) && !/^[(（][^)）]*[一-鿿]/.test(s) ? s : null; };
   // A value fits its kind when it has the expected shape and is not a model code (a code there means a shifted column).
   // Keys added by buoc-4-d (25/11/2026). Their labels are columns of many tables whose cells are no value of the key ("Fuel System |
   // Control System", "Starting voltage | V"): a cell that does not fit leaves the key out and the walk goes on, as before the key
@@ -9736,7 +9740,10 @@
     // sản phẩm thuộc hãng khác → bỏ hãng "tên trang" của mọi bản ghi động cơ ở các trang này (hãng ghi ở dòng của chính sản phẩm, "dòng bảng", giữ).
     ...[[307, "N490D"], [311, "JE493DB-04"], [485, "JE493DB-04"], [602, "R6105ZD"], [617, "WP13D440E310"], [638, "WP13D440E310"], [643, "12M26D1012E201"],
       [691, "6BTA5.9-G2"], [730, "WP2.3D58E201"], [734, "4M06G50/5"], [753, "6BTA5.9-G2"], [761, "WP13D440E310"], [788, "12M26D1012E201"], [788, "4DX22-65D-HMS60W"],
-      [788, "4M06G50/5"], [788, "JE493DB-04"], [789, "4M06G50/5"], [795, "R6105ZD"], [806, "6BTA5.9-G2"], [811, "12M26D1012E201"], [826, "R6105AZD"],
+      // n795 R6105ZD KHÔNG có ở đây (sua-nho-1512-3 mục 6, Khoa duyệt 15/12/2026, câu C1 của nghiem-thu/soat-1666-1667-1717-sua.md): khối của
+      // chính sản phẩm ghi "Chinese Diesel Generator 94kVA Weifang Ricardo Diesel Engine Generator Set Soundproof" / "| Product: | Weifang Ricardo
+      // Generator" / "| Engine Model: | R6105ZD" (sources/tecgen-fujian/795.md) → hãng Ricardo giữ. n826 R6105AZD (sản phẩm không ghi hãng) vẫn bỏ.
+      [788, "4M06G50/5"], [788, "JE493DB-04"], [789, "4M06G50/5"], [806, "6BTA5.9-G2"], [811, "12M26D1012E201"], [826, "R6105AZD"],
       [829, "JE493DB-04"], [833, "R6105ZD"], [846, "JE493DB-04"], [852, "6BTA5.9-G2"], [861, "WP13D440E310"], [869, "12M26D1012E201"], [875, "4M06G50/5"],
       [876, "12M26D1012E201"],
     ].map(([n, model]) => ["tecgen-fujian", n, null, model, null, `| Engine Model: | ${model}`, "dropmake", { via: "tên trang" }, "M1: hãng lấy từ tên trang danh sách nhiều sản phẩm, không phải của sản phẩm này"]),
