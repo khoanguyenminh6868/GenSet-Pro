@@ -2615,6 +2615,23 @@
     const rows = (t.rows || []).flatMap((r) => { const m = String(r).trim().match(PAIR_LABEL_ROW); return m ? [`| ${m[1]}`, `| ${m[2]}`] : [r]; });
     return rows.length === (t.rows || []).length ? t : { ...t, rows };
   };
+  // C6 web-dot-6 (Khoa 15/12/2026, cau-hoi/web-dot-6-supermaly-61.md): on a listed supplier's label page, a "Power:" line standing after
+  // the "Model:" line of a set's engine / alternator (each block starts at "Genset Model：") is the ENGINE's / alternator's output
+  // ("| Model: DP180LB", "| Power: 636.25KVA"), not the set's: left out of the reading. Without it a related block with no "Power："
+  // line of its own took the engine's 636.25 / 881.25 kVA as the set's rated power (the own set says 625). Only single-pair lines (after
+  // PAIR_LABEL_ROWS); the set's own "Power：…" stands before the first "Model:" and is kept.
+  const ENGINE_POWER_AFTER_MODEL = [{ supplierId: "supermaly", khoa: "Khoa 15/12/2026 (C6)" }];
+  const dropPartPower = (s, t) => {
+    if (!ENGINE_POWER_AFTER_MODEL.some((x) => x.supplierId === s.id) || (t.header || []).length) return t;
+    let afterModel = false;
+    const rows = (t.rows || []).filter((r) => {
+      const c = cellsOf(r), label = String(r).trim().replace(/^\|\s*/, "").split(/[:：|]/)[0].trim();
+      if (/^genset\s*model$/i.test(label)) { afterModel = false; return true; }
+      if (/^model$/i.test(label)) { afterModel = true; return true; }
+      return !(afterModel && c.length === 1 && /^power$/i.test(label));
+    });
+    return rows.length === (t.rows || []).length ? t : { ...t, rows };
+  };
   function readSupplier(s, notes) {
     const out = [];
     if (s.role === "controller_maker") return out;
@@ -2631,7 +2648,7 @@
       note(ti >= 0 ? s.specTables[ti] : { n: x.n, title: "" }, ti >= 0 ? ti : null, null, "dòng tiêu đề bổ sung: bảng đổi tiêu đề / dòng đầu, không áp", `${x.header} / ${x.first}`);
     }
     (s.specTables || []).forEach((tRaw, ti) => {
-      const t0 = pairLabelRows(s, tRaw);
+      const t0 = dropPartPower(s, pairLabelRows(s, tRaw));
       const url = ((s.sources || []).find((x) => x.n === t0.n) || {}).url || "";
       // Header lines the crawl lost (HEADER_LINES, buoc-3-r3): put back in front of the saved ones, for the reading only.
       const hl = headerLinesOf(s, t0);
