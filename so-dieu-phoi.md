@@ -302,3 +302,5 @@ Danh sách đầy đủ trong bản lưu (mục cùng tên). Gần nhất:
 - đánh dấu số công suất theo tờ hãng trên màn Thông số (08/12 "không cần").
 - bấm Gợi ý lại IB2600601829 (09/12 "bỏ qua");
 - cấp quyền cho phiên cloud tự báo về (09/12 "bỏ qua"): vẫn đọc trang-thai/ khi dò.
+
+- Khoa 15/12 ~13:25: sua-nho-1512-3 C1 ok (việc riêng điện áp cáp Uo/U 0,6/1 kV + dải kV–kV thiết bị trung thế, quét mọi chữ trước khi nối), C2 ok (bỏ trang tàu mecca-power n190, walter-yangzhou n116 như #1730, đo top 30). C3 + tach-dieu-kien C1/C2: đã gửi ảnh, chờ đáp.
