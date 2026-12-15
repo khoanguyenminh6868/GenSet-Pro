@@ -414,7 +414,14 @@ test("danh sách tệp: tab Hồ sơ mời thầu về chậm hơn 10 giây thì
 });
 test("danh sách tệp: tab không bao giờ về thì vẫn trả tệp thấy được, kèm cảnh báo có thể thiếu", async () => {
   const r = await slowTab(1e9, { done: false });
-  assert.equal(r.files.length, 3); assert.match(r.warning, /chưa tải xong.*có thể thiếu/);
+  assert.equal(r.files.length, 3); assert.match(r.warning, /chưa tải được.*có thể thiếu/);
+});
+test("danh sách tệp: app ghi máy chủ trả danh sách tab không có tệp (từ chối) thì cảnh báo kèm lời máy chủ", async () => {
+  const f = (n) => ({ id: `00000000-0000-0000-0000-00000000000${n},T${n}.pdf` });
+  const page = { downloads: [f(1), f(2), f(3)], search: "?notifyNo=IB1", tabButtons: () => false, requests: () => ["https://x/o/a/services/lcnt_tbmt_hsmt?token=y"],
+    window: { __vnegpHsmt: { status: 200, files: false, said: '{"success":false,"message":"captcha"}' } } };
+  const r = await runSnippet("files-extract.js", page);
+  assert.equal(r.files.length, 3); assert.match(r.warning, /có thể thiếu.*HTTP 200.*captcha/);
 });
 test("danh sách tệp: yêu cầu của tab đã xong mà không có nút (gói chỉ có webform) thì không cảnh báo", async () => {
   const f = (n) => ({ id: `00000000-0000-0000-0000-00000000000${n},T${n}.pdf` });

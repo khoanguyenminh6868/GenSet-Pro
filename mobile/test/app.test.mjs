@@ -51,6 +51,16 @@ test("chức năng khác của Agent (ký số, nộp thầu): báo cần máy t
   assert.equal((await xhr(p.w, "http://localhost:1234/api/sign")).ok, false);
   assert.deepEqual(p.posts, [{ type: "unsupported", path: "/api/sign" }]); assert.equal(p.calls.some((c) => c[0] === "fetch"), false);
 });
+test("danh sách tab Hồ sơ mời thầu (lcnt_tbmt_hsmt): ghi phản hồi để báo khi máy chủ không trả tệp", () => {
+  const hsmt = (text) => {
+    const p = page(), x = new p.w.XMLHttpRequest();
+    x.open("POST", "/o/egp-portal-contractor-selection-v2/services/lcnt_tbmt_hsmt?token=abc"); x.send("{}");
+    x.status = 200; x.responseText = text; x.dispatchEvent(new Event("loadend"));
+    return p.w.__vnegpHsmt;
+  };
+  assert.deepEqual(hsmt('{"success":false}'), { status: 200, files: false, said: '{"success":false}' });
+  assert.equal(hsmt('{"bidoInvitationFiles":[{"fileId":"x","fileName":"Bản vẽ.pdf"}]}').files, true);
+});
 test("XHR và fetch khác đi nguyên như cũ; fetch tới Agent cũng được đổi", async () => {
   const p = page();
   const x = new p.w.XMLHttpRequest(); x.open("GET", "/o/abc"); x.send();

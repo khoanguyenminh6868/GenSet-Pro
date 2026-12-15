@@ -41,8 +41,8 @@ export async function runSnippet(file, page = {}, repl = {}) {
   const setTimeout = (f) => { page.ticks = (page.ticks || 0) + 1; if (page.onTick) page.onTick(page.ticks); return globalThis.setTimeout(f, 0); };
   // page.requests: tên các yêu cầu mạng trang đã xong (performance.getEntriesByType("resource")).
   const performance = { setResourceTimingBufferSize() {}, getEntriesByType: () => (page.requests?.() || []).map((name) => ({ name, responseEnd: 1 })) };
-  const run = new Function("document", "location", "setTimeout", "performance", `return (\n${code}\n);`);
-  return run(document, location, setTimeout, performance);
+  const run = new Function("document", "location", "setTimeout", "performance", "window", `return (\n${code}\n);`);
+  return run(document, location, setTimeout, performance, page.window || {});
 }
 
 // A table of goods as the page draws it (history-extract.js compares its column titles).

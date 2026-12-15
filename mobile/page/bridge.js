@@ -80,10 +80,17 @@
   const X = XMLHttpRequest.prototype, open = X.open, send = X.send;
   X.open = function (method, url, ...rest) {
     const abs = new URL(String(url), location.href).href;
-    this.__vnegp = AGENT.test(abs) ? abs : null;
+    this.__vnegp = AGENT.test(abs) ? abs : null; this.__vnegpUrl = abs;
     return open.call(this, method, this.__vnegp ? location.origin + "/favicon.ico" : url, ...rest);
   };
+  // Ghi phản hồi danh sách tệp của tab Hồ sơ mời thầu (lcnt_tbmt_hsmt, kèm mã reCAPTCHA): máy chủ có lúc trả về không có tệp
+  // (app trên máy ảo 15/12/2026, 3/4 tệp IB2600617747); files-extract.js đọc window.__vnegpHsmt để báo "có thể thiếu".
+  const HSMT = /\/services\/lcnt_tbmt_hsmt\b/;
   X.send = function (body) {
+    if (!this.__vnegp && HSMT.test(this.__vnegpUrl || "")) this.addEventListener("loadend", () => {
+      let t = ""; try { t = !this.responseType || this.responseType === "text" ? this.responseText : JSON.stringify(this.response); } catch (e) { /* bỏ qua */ }
+      window.__vnegpHsmt = { status: this.status, files: /"file(Id|Name)"/i.test(t || ""), said: String(t || "").replace(/\s+/g, " ").slice(0, 160) };
+    });
     if (!this.__vnegp) return send.call(this, body);
     const xhr = this, set = (k, v) => Object.defineProperty(xhr, k, { configurable: true, get: () => v });
     agent(this.__vnegp).then((ok) => {

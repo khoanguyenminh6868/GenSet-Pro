@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GenBid VNeGP
 // @description  Tải tệp muasamcong trên iPhone (Safari) và Android (Firefox, Edge), không cần VNeGP Client Agent
-// @version      1.0.7
+// @version      1.0.8
 // @match        https://muasamcong.mof.gov.vn/*
 // @run-at       document-start
 // @inject-into  page
@@ -181,10 +181,17 @@
   const X = XMLHttpRequest.prototype, open = X.open, send = X.send;
   X.open = function (method, url, ...rest) {
     const abs = new URL(String(url), location.href).href;
-    this.__vnegp = AGENT.test(abs) ? abs : null;
+    this.__vnegp = AGENT.test(abs) ? abs : null; this.__vnegpUrl = abs;
     return open.call(this, method, this.__vnegp ? location.origin + "/favicon.ico" : url, ...rest);
   };
+  // Ghi phản hồi danh sách tệp của tab Hồ sơ mời thầu (lcnt_tbmt_hsmt, kèm mã reCAPTCHA): máy chủ có lúc trả về không có tệp
+  // (app trên máy ảo 15/12/2026, 3/4 tệp IB2600617747); files-extract.js đọc window.__vnegpHsmt để báo "có thể thiếu".
+  const HSMT = /\/services\/lcnt_tbmt_hsmt\b/;
   X.send = function (body) {
+    if (!this.__vnegp && HSMT.test(this.__vnegpUrl || "")) this.addEventListener("loadend", () => {
+      let t = ""; try { t = !this.responseType || this.responseType === "text" ? this.responseText : JSON.stringify(this.response); } catch (e) { /* bỏ qua */ }
+      window.__vnegpHsmt = { status: this.status, files: /"file(Id|Name)"/i.test(t || ""), said: String(t || "").replace(/\s+/g, " ").slice(0, 160) };
+    });
     if (!this.__vnegp) return send.call(this, body);
     const xhr = this, set = (k, v) => Object.defineProperty(xhr, k, { configurable: true, get: () => v });
     agent(this.__vnegp).then((ok) => {
@@ -228,7 +235,9 @@ window.__vnegpList = () => (async () => await (async () => {
   for (let i = 0; tab && i < 33 && !tabButtons(); i++) await sleep(300);
   for (let i = 0; tab && i < 50 && !tabButtons() && !hsmtDone(); i++) await sleep(400);
   if (tab && !tabButtons() && hsmtDone()) await sleep(2000); // yêu cầu xong, chờ trang vẽ nút
-  const warning = tab && !tabButtons() && !hsmtDone() ? "Danh sách tệp của tab Hồ sơ mời thầu chưa tải xong (trang muasamcong chậm): có thể thiếu tệp. Tải lại trang rồi thử lại." : "";
+  // App / bản script ghi phản hồi của yêu cầu đó (mobile/page/bridge.js): về mà không có tệp nào (máy chủ từ chối) cũng báo.
+  const got = window.__vnegpHsmt, refused = got && !got.files ? ` Máy chủ trả (HTTP ${got.status}): ${got.said || "rỗng"}` : "";
+  const warning = tab && !tabButtons() && (!hsmtDone() || refused) ? `Danh sách tệp của tab Hồ sơ mời thầu chưa tải được: có thể thiếu tệp. Tải lại trang rồi thử lại.${refused}` : "";
   const read = () => {
     const files = new Map();
     for (const el of document.getElementsByClassName("file-download-all")) {

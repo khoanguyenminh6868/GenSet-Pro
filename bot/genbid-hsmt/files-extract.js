@@ -23,7 +23,9 @@ await (async () => {
   for (let i = 0; tab && i < 33 && !tabButtons(); i++) await sleep(300);
   for (let i = 0; tab && i < 50 && !tabButtons() && !hsmtDone(); i++) await sleep(400);
   if (tab && !tabButtons() && hsmtDone()) await sleep(2000); // yêu cầu xong, chờ trang vẽ nút
-  const warning = tab && !tabButtons() && !hsmtDone() ? "Danh sách tệp của tab Hồ sơ mời thầu chưa tải xong (trang muasamcong chậm): có thể thiếu tệp. Tải lại trang rồi thử lại." : "";
+  // App / bản script ghi phản hồi của yêu cầu đó (mobile/page/bridge.js): về mà không có tệp nào (máy chủ từ chối) cũng báo.
+  const got = window.__vnegpHsmt, refused = got && !got.files ? ` Máy chủ trả (HTTP ${got.status}): ${got.said || "rỗng"}` : "";
+  const warning = tab && !tabButtons() && (!hsmtDone() || refused) ? `Danh sách tệp của tab Hồ sơ mời thầu chưa tải được: có thể thiếu tệp. Tải lại trang rồi thử lại.${refused}` : "";
   const read = () => {
     const files = new Map();
     for (const el of document.getElementsByClassName("file-download-all")) {
