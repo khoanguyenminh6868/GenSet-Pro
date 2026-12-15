@@ -1,0 +1,31 @@
+phan	loai	nguon	dong_so	nguyen_van	ghi_chu
+1-chuan	ISO 8528-5	techcomm.kohler.com/techcomm/pdf/ISO%208528-5%20and%20Generator%20Transient%20Performance_WP.pdf	-	| Steady state frequency band |  | β f | % | ≤±2.5 | ≤±1.5 | ≤±0.5 | AMC |	đoạn trích kết quả tìm kiếm (không tải trọn tệp); bảng "Derived from Table 4 … of ISO 8528-5:2022"
+1-chuan	ISO 8528-5	techcomm.kohler.com (như trên)	-	| Steady state voltage deviation |  | δ Ust | % | ≤+5 | ≤+2.5 | ≤+1 | AMC |	G1 / G2 / G3 / G4
+1-chuan	ISO 8528-5	techcomm.kohler.com (như trên)	-	| Frequency droop |  | δ fst | % | ≤-8 | ≤-5 | ≤-3r | AMC |	độ sụt tần số (droop) khác dải tần số ổn định β_f
+1-chuan	ISO 8528-5	mart.cummins.com/imagelibrary/data/assetfiles/0058629.pdf	-	| G3 | Hz | ± 0.5% | 3% | 10% | 7% (15%)(1) | 2.0% | 3 s |	"Transient Performance Of Generating Sets" (Cummins), đoạn trích tìm kiếm
+1-chuan	ISO 8528-5	mart.cummins.com (như trên)	-	| G3 | V | ± 1% | --- | 20% | 15% | 2.0% | 4 s |
+1-chuan	ISO 8528-5	torospower.com.tr/generator-electrical-performance-classes-g1-g4/	-	G1–G4 are **genset-level electrical performance classes**.	đoạn trích tìm kiếm; trang NCC Thổ Nhĩ Kỳ, không phải hãng / tiêu chuẩn
+1-chuan	ISO 8528-5	torospower.com.tr (như trên)	-	Final genset G-class = **engine capability + alternator + AVR + control system**
+2-to-dau-phat	Stamford (tờ hãng)	stamford-avk-china	1050	| A.V.R. | MX321 | MX341	HCI 534F/544F - Winding 311
+2-to-dau-phat	Stamford (tờ hãng)	stamford-avk-china	1050	| VOLTAGE REGULATION | ± 0.5 % | ± 1.0 % | With 4% ENGINE GOVERNING	±0,5 % chỉ với MX321; số gắn điều kiện điều tốc động cơ 4 %
+2-to-dau-phat	Stamford (tờ hãng)	stamford-avk-china	1050	| VOLTAGE REGULATION | ± 1.0 % | With 4% ENGINE GOVERNING	dòng 75, AVR AS440 (tự kích)
+2-to-dau-phat	Stamford (tờ hãng)	stamford-avk-china	1062	| VOLTAGE REGULATION | ± 1 % | ± 0.5 % | With 4% ENGINE GOVERNING	dòng 69 "| A.V.R. | MX341 | MX321"
+2-to-dau-phat	Leroy-Somer (tờ hãng)	leroy-somer-fuzhou	1001	| AVR type | R120 | R180	dòng 132
+2-to-dau-phat	Leroy-Somer (tờ hãng)	leroy-somer-fuzhou	1001	| Voltage regulation (*) |  1 % |  0.5 %	dòng 134; chú thích "(*) Steady state"
+2-to-may	supermaly (NCC tổ máy)	supermaly	101	| Steady State Voltage Regulation： ≤±0.5%	dòng 170, SC700GFK; cùng tờ dòng 208 "| Model: HC534FS", dòng 211 "| Adjustment method: AVR (automatic voltage regulator)" (không ghi loại AVR)
+2-to-may	supermaly (NCC tổ máy)	supermaly	101	| Steady State Frequency Regulation： ≤±2%	dòng 180, cùng tờ; động cơ KTAA19-G6A
+2-to-may	kaihua-genset	kaihua-genset	1008	| Steady-state voltage deviation | ≤±1%	dòng 129, dưới đề mục "GENERATING SET DATA" (chữ ISO 8528-5); catalog.js không đọc nhãn này (SPECS vreg đòi "voltage regul/stab/stead")
+2-to-may	kaihua-genset	kaihua-genset	1008	| Steady-state frequency band | ≤1.5%	dòng 140, = β_f lớp G2; catalog.js đọc → genset.freg
+2-to-may	pauway-tianjin	pauway-tianjin	1001	| 稳态频率降 | ≤1.5%	dòng 80; dòng 79 "| 频率降 | ≤5%"
+2-to-may	fg-wilson (tờ tổ máy)	fg-wilson	1052	| Governing Class | ISO 8528 G3	dòng 73; động cơ dòng 50 "| Engine Model: | 2206A-E13TAG5"
+2-to-may	fg-wilson (tờ tổ máy)	fg-wilson	1052	| Voltage Regulation: (Steady state) | % | +/- 1.0	dòng 149; dòng 145 "| AVR Model: | R150"
+2-to-may	fg-wilson (tờ tổ máy)	fg-wilson	1054	| Governing Class | ISO 8528 G3	dòng 73; "| Engine Model: | 2206A-E13TAG6"
+2-to-dong-co	Perkins (tờ hãng)	perkins	1067	Governing to ISO 8528-5 class G2 with isochronous capability	dòng 84; 2206A-E13TAG5 → KHÁC fg-wilson 1052 (G3)
+2-to-dong-co	Perkins (tờ hãng)	perkins	1065	Governing to ISO 8528-5 class G2 with isochronous capability	dòng 79; 2206A-E13TAG6 → KHÁC fg-wilson 1054 (G3)
+2-to-dong-co	Perkins (tờ hãng)	perkins	1056	Governing to ISO 8528-5 class G3 with isochronous capability	dòng 78; 2506A-E15TAG3 = fg-wilson 1056 G3 (trùng)
+2-dem	quét sources/**/*.md	21.063 tệp	-	5.151 tệp có dòng ổn áp kèm %, 1.873 tệp có dòng ổn tần	phân loại tờ thô theo chữ (xem .md)
+3-hsmt	bidhist 1.630 doc (1.426 có chữ Chương V), tải 15/12/2026	-	-	397 gói có dòng ổn áp kèm số %, 126 gói có dòng ổn tần kèm số %	chữ HSMT KHÔNG ghi vào repo (PHIEN-CON.md); chỉ số đếm
+3-hsmt	ổn áp: phần nêu trong dòng (dòng có số %)	-	-	đầu phát 160; tổ máy 118; đầu phát + tổ máy 84; không nêu 60; AVR + tổ máy 45; AVR + đầu phát 42; AVR + đầu phát + tổ máy 22; AVR 13	"tổ máy" gồm tiền tố lô "Tổ máy 12,5 kVA: Đầu phát - …" và chữ "máy phát điện" (mơ hồ)
+3-hsmt	ổn tần: phần nêu trong dòng (dòng có số %)	-	-	tổ máy 43; đầu phát 25; động cơ 23; đầu phát + tổ máy 17; không nêu 15; động cơ + tổ máy 7; điều tốc + động cơ (+ tổ máy) 8	"ISO 8528-5 G2/G3" dưới mục động cơ / điều tốc được tính là ổn tần
+3-hsmt	ổn áp: mức ±% (mọi dòng)	-	-	±1 % 243 (+ "1.0" 17); ±0,5 % 79; ±1,5 % 71; ±5 % 35; ±2,5 % 19; ±0,25 % 9
+3-hsmt	ổn tần: mức ±% (mọi dòng)	-	-	±5 % 45; ±1 % 31; ±0,5 % 25; ±1,5 % 17; ±0,25 % 14
