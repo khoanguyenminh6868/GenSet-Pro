@@ -60,6 +60,28 @@ test("catalogMd: dòng giữ in dòng cùng tổ máy đã gộp kèm supplierId
   assert.equal((md.match(/^### \d+\./gm) || []).length, 1);
 });
 
+test("tên đôi fg-wilson (sua-ncc-1512 mục 8, Khoa duyệt 15/12/2026): web 'P1250-1M / P1250-1' + tờ 'P1250-1M' cùng động cơ, công suất: một chỗ; không vế nào trùng / NCC khác / công suất khác: giữ riêng", () => {
+  const T = [web(["| P12-1S | 12 | 9.6 | 403A-11G1 |"]), sheet(["| P12-1S | 12 | 9.6 | 403A-11G1 | FGL10031 |"])];
+  const r = run(T, { sheets: [] }), w = r.all.find((x) => x.u.n === 101), s = r.all.find((x) => x.u.n === 1006);
+  const rowsOf = (webName, sheetName, id = "fg-wilson", wp = w.u.power) => [
+    { ...w, u: { ...w.u, supplierId: id, genset: webName, power: wp }, why: [] },
+    { ...s, u: { ...s.u, supplierId: id, genset: sheetName, sheetParts: true }, why: [] }];
+  const gone = (rows) => [...oneSetRows(rows)].map((x) => x.u.n);
+  // trùng đúng một vế (vế đầu hay vế sau): một chỗ
+  const rows = rowsOf("P1250-1M / P1250-1", "P1250-1M");
+  assert.equal(gone(rows).length, 1);
+  const kept = rows.find((x) => x.sameSet);
+  assert.ok(kept && /cùng tổ máy/.test(kept.why.join(" ")));
+  assert.equal(oneSetRows(rowsOf("P2000-3M / P2000-3", "P2000-3")).size, 1);
+  // không vế nào trùng, NCC khác (không trong danh sách), công suất khác: giữ riêng
+  assert.equal(oneSetRows(rowsOf("P1250-1M / P1250-1", "P1100-1M")).size, 0);
+  assert.equal(oneSetRows(rowsOf("P1250-1M / P1250-1", "P1250-1M", "ncc-a")).size, 0);
+  assert.equal(oneSetRows(rowsOf("P1250-1M / P1250-1", "P1250-1M", "fg-wilson", { prime: { kVA: 13, kW: 10.4 } })).size, 0);
+  // cả hai vế đều có tờ (hai tờ khác tên): không biết vế nào, giữ riêng dòng web
+  const two = [...rowsOf("P1250-1M / P1250-1", "P1250-1M"), { ...s, u: { ...s.u, supplierId: "fg-wilson", genset: "P1250-1", n: 1007, sheetParts: true }, why: [] }];
+  assert.ok(![...oneSetRows(two)].some((x) => x.u.n === 101) && !two[0].sameSet);
+});
+
 test("KHÔNG gộp: hai bên ghi hai đầu phát khác nhau (hai cấu hình thật)", () => {
   const W2 = "| Model | Prime kVA | Prime kW | Engine | Alternator |";
   const r = run([{ n: 101, title: "Diesel gensets 50Hz", header: [W2], rows: ["| P12-1S | 12 | 9.6 | 403A-11G1 | S0L1-P1 |"] }, sheet(["| P12-1S | 12 | 9.6 | 403A-11G1 | FGL10031 |"])]);

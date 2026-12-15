@@ -67,11 +67,15 @@ test("22 tờ 2026 của cặp 2021 ↔ 2026 nạp đúng n cũ của URL 2026; 
   assert.equal(ds.find((x) => x.url === "https://www.fudiankang.com/cdn/shop/files/CC250-H1_NT855GA.pdf").title, "Datasheet: Download");
 });
 
-test("winco n1003 (VANGUARD 3564) xăng mức K; Honda GC160 n1001 / n1002 không nhiên liệu", () => {
+test("winco n1003 (VANGUARD 3564) xăng mức K; Honda GC160 n1001 / n1002 xăng mức K (Khoa duyệt 15/12/2026, sua-ncc-1512 mục 4)", () => {
   const W = sup("winco"), wr = C.fromSupplier(W, []);
   const v = wr.filter((o) => o.n === 1003);
   assert.ok(v.length && v.every((o) => o.fuel === "gasoline" && o.fuelFrom === "K"));
-  assert.ok(wr.filter((o) => o.n === 1001 || o.n === 1002).every((o) => !o.fuel));
+  const gc = wr.filter((o) => o.n === 1001 || o.n === 1002);
+  assert.equal(gc.length, 2);
+  assert.ok(gc.every((o) => o.model === "GC160" && o.fuel === "gasoline" && o.fuelFrom === "K" && /Khoa 15\/12\/2026.*GC160/.test(o.fuelWhy)));
+  const W3 = { ...W, specTables: W.specTables.map((t) => (t.n === 1001 ? { ...t, rows: t.rows.map((l) => (l === "| ENGINE MODEL | GC160 OHC" ? "| ENGINE MODEL | GC160 X" : l)) } : t)) };
+  assert.ok(C.fromSupplier(W3, []).filter((o) => o.n === 1001).every((o) => !o.fuel));
   // đổi chữ dòng ENGINE MODEL thì hết hiệu lực
   const W2 = { ...W, specTables: W.specTables.map((t) => (t.n === 1003 ? { ...t, rows: t.rows.map((l) => (l === "| ENGINE MODEL | VANGUARD 3564" ? "| ENGINE MODEL | VANGUARD 3564 X" : l)) } : t)) };
   assert.ok(C.fromSupplier(W2, []).filter((o) => o.n === 1003).every((o) => !o.fuel));
