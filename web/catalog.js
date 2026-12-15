@@ -2640,6 +2640,33 @@
     const rows = (t.rows || []).flatMap((r) => { const m = String(r).trim().match(PAIR_LABEL_ROW); return m ? [`| ${m[1]}`, `| ${m[2]}`] : [r]; });
     return rows.length === (t.rows || []).length ? t : { ...t, rows };
   };
+  // C7 web-dot-6 (điều phối 15/12/2026, cau-hoi/web-dot-6-bo-cuc-top30.md): a set block of a listed supplier's label page is
+  // "Genset Model：…" + the SET's lines, then "Model: <engine>" + the engine's lines, then "Model: <alternator>" + the alternator's.
+  // A cell read from the set's lines (voltage / frequency regulation, size, weight, fuel…) or from the OTHER part's lines (the engine's
+  // compression ratio on the alternator record) is not a figure of this engine / alternator model: it stays on the record for the
+  // supplier's own genset ROW, marked `rowOnly`, and the readers that gather figures by MODEL (modelFacts, the standard's engine /
+  // alternator docs, the model's figures in `build`) leave it out. Without it the set's "Steady State Voltage Regulation： ≤±0.5%"
+  // became a fact of the alternator UC274C and every other supplier's row with UC274C scored +33 (vreg meets the HSMT +30, one key +3).
+  // A cell found under the record's own "Model:" line is its own (also when the set's lines write the same cell); a cell found nowhere
+  // in the block, or a block with no "Model:" line, is left as it was.
+  const PART_CELLS_OWN = [{ supplierId: "supermaly", khoa: "điều phối 15/12/2026 (C7)" }];
+  const ownPartSpecs = (s, block, model, specs) => {
+    if (!PART_CELLS_OWN.some((x) => x.supplierId === s.id) || !specs?.length) return specs;
+    const sq = (x) => String(x ?? "").replace(/\s+/g, "").toLowerCase();
+    const labelOf = (r) => String(r ?? "").trim().replace(/^\|\s*/, "").split(/[:：|]/)[0].trim();
+    // seg[i]: the index of the "Model:" line that line i stands under; "set" before the first one.
+    let cur = "set";
+    const seg = block.map((r, i) => (/^model$/i.test(labelOf(r)) && cellsOf(r).length === 1 ? (cur = i) : cur));
+    // Only the label layout: a block with no "Model: …" line (n113, a table of six sets in columns) is read as before.
+    if (seg.every((x) => x === "set")) return specs;
+    const mk = keyOf(model || "");
+    const own = mk ? block.findIndex((r, i) => seg[i] === i && (() => { const v = keyOf(String(r).replace(/^[^:：]*[:：]/, "")); return !!v && (v.includes(mk) || mk.includes(v)); })()) : -1;
+    return specs.map((sp) => {
+      const at = block.map((r, i) => (sq(r).includes(sq(sp.label)) && sq(r).includes(sq(sp.value)) ? seg[i] : null)).filter((x) => x !== null);
+      if (!at.length || (own >= 0 && at.includes(own))) return sp;
+      return own >= 0 || at.every((x) => x === "set") ? { ...sp, rowOnly: true } : sp;
+    });
+  };
   function readSupplier(s, notes) {
     const out = [];
     if (s.role === "controller_maker") return out;
@@ -2798,7 +2825,7 @@
             return false;
           });
           if (c.engine && isCode(c.engine.replace(/^[a-z]+\s+(?=\S*\d)/i, (m) => (brandIn(m, ENGINE_BRANDS).length ? "" : m))))
-            out.push({ ...base, kind: "engine", model: engineCode(c.engine.replace(/^(cummins|perkins|weichai|yuchai|deutz|volvo|baudouin|mtu|doosan|mitsubishi|sdec|kubota|yanmar|isuzu|ricardo|lovol|fawde)\s+/i, "")), makes: makesFor("engine", c.engine + " " + (c.engineBrand || ""), c.engineBrand, "", relatedBlock(block)), genset: c.genset || null, power, freq: tFreq || freqIn(block.join(" "), true), other: c.alternator || null, specs: c.specs || [], lines: { header: t.header || [], rows: t.rows } });
+            out.push({ ...base, kind: "engine", model: engineCode(c.engine.replace(/^(cummins|perkins|weichai|yuchai|deutz|volvo|baudouin|mtu|doosan|mitsubishi|sdec|kubota|yanmar|isuzu|ricardo|lovol|fawde)\s+/i, "")), makes: makesFor("engine", c.engine + " " + (c.engineBrand || ""), c.engineBrand, "", relatedBlock(block)), genset: c.genset || null, power, freq: tFreq || freqIn(block.join(" "), true), other: c.alternator || null, specs: ownPartSpecs(s, block, c.engine, c.specs || []), lines: { header: t.header || [], rows: t.rows } });
           // A cell that offers two alternators, each with its own make ("Stamford UCI274H / Leroy-Somer TAL-A44-M"): one record per
           // model, each with the make written next to it (a make is never guessed from a code, the two are not merged).
           const altSplit = splitAltCell(c.alternator);
@@ -2810,7 +2837,7 @@
           const oneAlt = (x) => { const m = ALT_PREFIX.test(x) && x.match(FREQ_TAIL); return m ? { cell: x.replace(FREQ_TAIL, ""), freq: Number(m[1]) } : { cell: x, freq: null }; };
           for (const { cell: ac, freq: af } of altSplit || (c.alternator ? [oneAlt(c.alternator)] : []))
           if (isCode(ac.replace(/^[a-z-]+\s+(?=\S*\d)/i, "")) || ((altSplit || FG_PREFIX.test(ac)) && isCode(ac.replace(ALT_PREFIX, ""))) || spaced(ac))
-            out.push({ ...base, kind: "alternator", model: ac.replace(ALT_PREFIX, ""), makes: altSplit ? makesFor("alternator", ac, null, ac, relatedBlock(block)) : makesFor("alternator", ac + " " + (c.altBrand || ""), c.altBrand, ac, relatedBlock(block)), genset: c.genset || null, power, freq: af || tFreq || freqIn(block.join(" "), true), other: c.engine || null, specs: c.specs || [], lines: { header: t.header || [], rows: t.rows } });
+            out.push({ ...base, kind: "alternator", model: ac.replace(ALT_PREFIX, ""), makes: altSplit ? makesFor("alternator", ac, null, ac, relatedBlock(block)) : makesFor("alternator", ac + " " + (c.altBrand || ""), c.altBrand, ac, relatedBlock(block)), genset: c.genset || null, power, freq: af || tFreq || freqIn(block.join(" "), true), other: c.engine || null, specs: ownPartSpecs(s, block, ac, c.specs || []), lines: { header: t.header || [], rows: t.rows } });
         }
         return;
       }
@@ -12363,6 +12390,7 @@
       // show engine figures and an engine not alternator ones; genset figures (fuel, noise, size...) go with both.
       const specs = new Map();
       for (const u of e.uses) for (const sp of u.specs || []) {
+        if (sp.rowOnly) continue; // C7 web-dot-6 (PART_CELLS_OWN): the row's cell, not this model's
         const def = SPEC[sp.key];
         // A genset row of a table naming no engine model gives the figures of its unnamed engine too (cylinders, displacement).
         if (!def || (def.scope !== "genset" && def.scope !== e.kind && !(e.kind === "genset" && def.scope === "engine"))) continue;
