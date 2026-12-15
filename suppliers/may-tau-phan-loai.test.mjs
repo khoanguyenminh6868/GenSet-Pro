@@ -57,6 +57,10 @@ test("mục `lines` chỉ gắn đúng dòng đó (trang lẫn tàu và bờ)", 
   assert.ok(sea.length && sea.every((o) => o.use === "marine"));
   // Không có marine[]: không bản ghi nào mang `use`.
   assert.ok(C.fromSupplier({ ...s, marine: undefined }, []).every((o) => !o.use));
+  // Soát #1779 C4: hnd-henan n101 — bảng 船用主机 / 船用电站 (10 dòng) là tàu; bảng 陆用电站 / 车用 cùng trang là máy phát điện.
+  const h = C.fromSupplier(load("hnd-henan"), []).filter((o) => o.n === 101);
+  assert.equal(h.filter((o) => o.use === "marine").length, 10);
+  assert.ok(h.filter((o) => !o.use).length >= 2 && h.filter((o) => !o.use).every((o) => /\| 191 \| 227 \|/.test(o.line)), "dòng trên bờ (191 / 227 kW) không là tàu");
 });
 
 test("mọi mục marine[] của cn/: n có bảng hoặc nguồn, câu trích có dấu hiệu tàu, lines là dòng bảng", () => {
@@ -72,8 +76,9 @@ test("mọi mục marine[] của cn/: n có bảng hoặc nguồn, câu trích c
       for (const l of m.lines || []) assert.ok(S.specTables.some((t) => t.n === m.n && t.rows.includes(l)), `${S.id} n${m.n}: ${l}`);
     }
   }
-  // Soát #1779: + wartsila n101, tongchai-nantong n2001 / n2002, jichai n101 / n102; − rise-power n128 (đầu phát dùng chung, không bản tàu).
-  assert.equal(k, 188);
+  // Soát #1779: + wartsila n101, tongchai-nantong n2001 / n2002, jichai n101 / n102, hnd-henan n101 (10 dòng), zichai n106; − rise-power n128
+  // (đầu phát dùng chung, không bản tàu).
+  assert.equal(k, 190);
   assert.ok(!load("rise-power").marine.some((m) => m.n === 128));
 });
 
@@ -82,7 +87,7 @@ test("toàn bộ danh mục: số bản ghi tàu; không động cơ nào bị �
   const all = fs.readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")));
   const b = C.build(all);
   const n = (list) => list.reduce((a, e) => a + e.uses.filter((u) => u.use === "marine").length, 0);
-  assert.equal(n(b.engines), 1422);
+  assert.equal(n(b.engines), 1432);
   assert.equal(n(b.alternators), 240);
   assert.equal(n(b.gensets), 0);
   // elitech n174: 3 dòng EPM…-M (Marine) chưa cho bản ghi nào (không mã động cơ); dòng khác của trang không là tàu.
