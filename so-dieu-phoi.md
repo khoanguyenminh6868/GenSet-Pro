@@ -297,3 +297,5 @@ Danh sách đầy đủ trong bản lưu (mục cùng tên). Gần nhất:
 - đánh dấu số công suất theo tờ hãng trên màn Thông số (08/12 "không cần").
 - bấm Gợi ý lại IB2600601829 (09/12 "bỏ qua");
 - cấp quyền cho phiên cloud tự báo về (09/12 "bỏ qua"): vẫn đọc trang-thai/ khi dò.
+
+- 16/12 00:10 (Khoa đi ngủ, "ok, làm đi"): giao cloud: …MzYnXp sửa nhỏ 16/12 (easYgen-600/800 bẫy, Valves per Cylinder weichai-power, "(M)" lees/xingguang, FPT R24 + unregulated); …Rx2LAq catalogue genmac / saonon / tide / senci / bobig; …R9GjZG do-gop đọc cả hsmttext. Agent trên máy: test thu-tu-bdk-ghep đỏ Windows (worktree wt-test-win). Bộ nhớ: PR #1781 sao lưu (tự merge khi CI xanh). CÒN CHỜ: weichai-hm Rating / Frequency (sau #1779); lớp G3 2506C-E15TAG1 / 3 / 4 qua perkins-sheets (lop-g-dong-co C4, sau #1778); đọc 7 tờ + chấm theo NCC khác cùng model (sau #1774); phân loại tàu màn Động cơ (sau #1779 / #1780); gọn 4 tệp bộ nhớ quá 15 KB (chuan-hoa-datasheet 19,0 KB, config-suggest 18,9 KB, supplier-db 16,2 KB, config-suggest-bo-phan 15,7 KB).
