@@ -161,3 +161,62 @@ test("facets: số model mỗi giá trị, chưa ghi; thứ tự tốc độ ch�
   assert.equal(fc.none.speed, 1);
   assert.equal(fc.comprNone, 4);
 });
+
+// ---------- loc-dong-co-cs (Khoa duyệt 15/12/2026): công suất ĐỘNG CƠ + khí thải tờ hãng ----------
+test("công suất động cơ (chữ catalog thật): số + đơn vị như nguồn, HP / PS giữ số gốc, khoảng hai đầu, chữ không đọc được là Khác", () => {
+  const cases = [
+    ["Max Power (kW/Hp)", "1380/1849", ["kW|1380"]], ["Prime power / Speed (KW/RPM)", "28.2kw/1500", ["kW|28.2"]],
+    ["Max. Standby power at rated speed", "1227KW/1669HP", ["kW|1227"]], ["Engine power/kw", "1097", ["kW|1097"]],
+    ["Rated power (HP)", "100 hp / 1500 rpm", ["HP|100"]], ["Power (PS)", "136PS", ["PS|136"]],
+    ["额定功率/转速（kw/rpm）", "75-118/3000", ["kW|75-118"]], ["Engine power", "abc", ["khac"]],
+  ];
+  for (const [label, value, want] of cases) assert.deepEqual(L.powOld({ label, value }), want, `${label} | ${value}`);
+  // keysOf: nhóm engPower → khoá pow; không có nhóm → không có khoá.
+  assert.deepEqual(L.keysOf({ specs: [{ key: "engPower", values: [{ label: "Engine power/kw", value: "1097", suppliers: ["a"] }, { label: "Rated power (HP)", value: "100 hp / 1500 rpm", suppliers: ["b"] }] }] }).pow, ["kW|1097", "HP|100"]);
+  assert.equal(L.keysOf({ specs: [] }).pow, undefined);
+});
+
+test("công suất động cơ (bản chuẩn): kW / kWm → kW, HP / bhp → HP, PS → PS, khoảng; không đơn vị / chữ nguyên văn → Khác; số hãng thay số NCC", () => {
+  const f = { power_kwm: [{ value: { rating: "prime", rpm: 1500, kwm: 103 }, unit: "kWm", suppliers: 2, ids: ["a", "h"], maker: true }, { value: { rating: "standby", rpm: 1500, kwm: { min: 618, max: 680 } }, unit: "kW", suppliers: 1, ids: ["b"] },
+    { value: { rating: null, rpm: null, figure: 50 }, suppliers: 1, ids: ["c"] }], power_hp: [{ value: { rating: null, rpm: 1500, hp: 136 }, unit: "PS", suppliers: 1, ids: ["d"] }, { value: { rating: null, rpm: 1500, hp: 140 }, unit: "bhp", suppliers: 1, ids: ["e"] }] };
+  const c = S.groupOf("power", f, String);
+  assert.deepEqual(L.powStd(c).sort(), ["HP|140", "PS|136", "kW|103", "kW|618-680", "khac"].sort());
+  const g = { key: "engPower", std: c, values: c.values, sname: "power", fields: f, unread: null };
+  assert.deepEqual(L.withStd({ pow: ["kW|1"] }, [g]).pow.sort(), L.powStd(c).sort());
+  // NCC hãng "h": chỉ số của tờ hãng (103 kWm), không lấy số NCC khác.
+  assert.deepEqual(L.withMakers({ pow: ["kW|1"] }, [g], new Set(["h"])).pow, ["kW|103"]);
+});
+
+test("lọc công suất: cùng đơn vị so thẳng, khác đơn vị đổi về kW bằng conversions.js; khoảng giao; chưa có số; facets", () => {
+  const k = (...pow) => ({ pow });
+  const m = (key, f) => L.matches(key, { powFrom: "", powTo: "", powUnit: "kW", powNone: "", ...f });
+  assert.ok(m(k("kW|100"), { powFrom: "100", powTo: "100" }));
+  assert.ok(m(k("HP|134"), { powFrom: "134", powTo: "134", powUnit: "HP" })); // cùng đơn vị: không quy đổi
+  assert.ok(!m(k("HP|134.1"), { powFrom: "100" })); // 134,1 × 0,7457 = 99,998 kW < 100
+  assert.ok(m(k("HP|134.11"), { powFrom: "100" })); // 100,006 kW
+  assert.ok(m(k("kW|100"), { powFrom: "134", powTo: "135", powUnit: "HP" })); // 134 hp = 99,92 kW, 135 hp = 100,67 kW
+  assert.ok(m(k("PS|136"), { powFrom: "100", powTo: "100.1" })); // 136 × 0,73549875 = 100,03 kW
+  assert.ok(m(k("kW|618-680"), { powFrom: "650", powTo: "660" }) && !m(k("kW|618-680"), { powFrom: "700" }));
+  assert.ok(!m(k("khac"), { powFrom: "1" }) && !m({}, { powTo: "99999" }));
+  assert.ok(m(k("khac"), { powNone: "1" }) && m({}, { powNone: "1" }) && !m(k("kW|5"), { powNone: "1" }));
+  assert.equal(L.on({ powUnit: "HP" }), 0); // chỉ đổi đơn vị: chưa lọc
+  assert.equal(L.on({ powFrom: "10" }), 1);
+  const fc = L.facets([k("kW|5"), k("khac"), {}, k("HP|7", "khac")]);
+  assert.deepEqual([fc.pow, fc.powNone, fc.powOther], [2, 2, 1]);
+});
+
+test("khí thải tờ hãng: {thang, mức} → mã ô lọc bằng bảng tường minh; thang null không gán; NCC không ghi khí thải vẫn theo tờ", () => {
+  assert.deepEqual(L.emisStdIds([{ scale: "EPA Tier", level: "4F" }, { scale: "EU Stage", level: "5" }]), ["EPA Tier|4F", "EU Stage|5"]);
+  assert.deepEqual(L.emisStdIds([{ scale: null, level: "3A" }]), ["?|3A"]); // tờ ghi "Stage IIIA", không kèm EU
+  assert.equal(L.labelOf("emis", "?|3A"), "Mức IIIA (không rõ thang)");
+  assert.deepEqual(L.emisStdIds([{ scale: "CN", level: "2" }, { scale: "Foo", level: "2" }, { scale: "CN", level: "x" }]), ["CN|2", "khac"]);
+  for (const [sc, lv, id] of [["EPA Tier", "2", "EPA Tier|2"], ["EU Stage", "3A", "EU Stage|3A"], ["Euro", "3", "Euro|3"], ["IMO", "2", "IMO|2"]]) assert.deepEqual(L.emisStdIds([{ scale: sc, level: lv }]), [id]);
+  const more = { keys: new Set(["emission"]), sheet: { emission: [{ value: [{ scale: "EPA Tier", level: "2" }], ids: ["h"] }, { value: [{ scale: "CN", level: "3" }], ids: ["x"] }] } };
+  // Nhóm khí thải có nhưng không giá trị nào của NCC hãng → số của tờ (chỉ mục của NCC hãng).
+  const g = { key: "emission", values: [{ value: "国三", label: "排放", suppliers: ["a"] }] };
+  assert.deepEqual(L.withMakers({ emis: ["CN|3"] }, [g], new Set(["h"]), more).emis, ["EPA Tier|2"]);
+  // Không NCC nào ghi khí thải (không có nhóm) → dòng tờ hãng của chi tiết → ô lọc theo tờ.
+  assert.deepEqual(L.withMakers({}, [], new Set(["h"]), more).emis, ["EPA Tier|2"]);
+  // makerKeys không có emission → không đổi.
+  assert.equal(L.withMakers({}, [], new Set(["h"]), { ...more, keys: new Set() }).emis, undefined);
+});
