@@ -295,7 +295,10 @@
     ["disp", "engine", "Dung tích xi lanh", /displace|swept|\bdisp\b|排量|排气量/i, null, /^\d+([.,]\d+)?\s*(l|ltr|litres?|cc|ml)?$|^\d+(\.\d+)?\s*(l|ltr|litres?|liters?)\s*[(（]\s*\d+(\.\d+)?\s*(in\.?\s*3|in³|cu\.?\s*in\.?)\s*[)）]$/i],
     // ^ second form (dung-tich-in3, Khoa duyệt 15/12/2026): litres with the cubic inches in brackets, "50.3 litre (3067 in.3)" (Cummins
     // sheets), "14 L (855 in³)" (genlitec), "8.8l (537 cu. in)" (fg-wilson); spec-norm reads the litres (litreIn3) when the two agree.
-    ["cyl", "engine", "Số xi lanh", /cylinder|^cyl|^cil|气缸|缸数/i, /air\s*flow/i, /^(\d{1,2}|\d{1,2}\s*[-–]?\s*(l|v|in\s*-?\s*line|cyl\w*)\b.*|\d{1,2}\s*缸.*|[lv]\s?-?\d{1,2}|in-?line.*|vertical.*|v-?type.*)$/i],
+    // "Valves per Cylinder | 4" (weichai-power n111 / n129, weichai-heavy-machinery n102 / n103: số xu páp mỗi xi lanh, sua-1748 C1,
+    // điều phối 15/12/2026) không phải số xi lanh: nhãn không có khoá (chưa có trường xu páp). "N° of Cylinders / Valves | 6 / 24"
+    // (Baudouin [1021], `cylValves`) vẫn là `cyl`.
+    ["cyl", "engine", "Số xi lanh", /cylinder|^cyl|^cil|气缸|缸数/i, /air\s*flow|valves?\s*(?:per|\/)\s*cylinders?/i,/^(\d{1,2}|\d{1,2}\s*[-–]?\s*(l|v|in\s*-?\s*line|cyl\w*)\b.*|\d{1,2}\s*缸.*|[lv]\s?-?\d{1,2}|in-?line.*|vertical.*|v-?type.*)$/i],
     // ^ "6 in line" / "6in line" (longkai, xinhengxin), "12缸V型水冷" (lees): a count before the layout (bo-doc-tieu-hao).
     ["compr", "engine", "Tỉ số nén", /compression|压缩比/i, null, /^(?!\d+\s+\.\d)(?:[\s\S]*\d\s*[:：]\s*1|\d+(\.\d+)?$)/],
     ["asp", "engine", "Nạp khí", /aspirat|intake|进气|吸气/i, null, /turbo|natural|aftercool|intercool|增压|自然|ta\b|na\b/i],
@@ -426,12 +429,18 @@
   // "| Governor steady state speed stability at constant load (ISO 8528-5 Class G3)2 | ≤ +/- 0.5 %" (số 2 cuối nhãn là chú thích). KHÔNG
   // đọc: câu ghi hai lớp ("ISO 8528-5 G2 and G3", tờ 5000 Series), câu năng lực nhận tải ("… with ISO 8528-5 Class G3 load acceptance",
   // 404J-E22TAG), câu của TỔ MÁY ("The generator set complies with ISO 8528-5, Class G3"), "G3 Class(ISO 8528-5)" không nói điều tốc
-  // (HD Hyundai), câu bị PDF hai cột cắt đôi (Volvo Penta "Engine speed governing in" / "accordance with ISO 8528-5 G3.").
+  // (HD Hyundai), câu bị PDF hai cột cắt đôi (Volvo Penta "Engine speed governing in" / "accordance with ISO 8528-5 G3."), câu tiếp thị
+  // "Maximising productivity by achieving ISO 8528-5 G2 performance" (2806J / 2806F, không nói điều tốc).
+  // Dạng thứ tư (lop-g-con-sot, điều phối duyệt 16/12/2026): tờ Perkins 4006-23TAG2A / 3A / 4 (n1093–1097) mục "Fuel system", chữ tờ tách ô
+  // giả ở cột đơn "| l Digital governing to ISO 8528-5 | Class G2 with" + dòng sau "| isochronous | capability": chỉ đúng dòng đầu, nguyên
+  // dòng (điều tốc + ISO 8528-5 + lớp ở cùng một dòng); dòng cắt khác ("| Governing to ISO 8528-5 class G2 with isochronous | capability") vẫn không.
+  // Bảng ngang Baudouin "Engines for Genset" (n2001, hàng "Governing Class G3 G3 …" dưới "Fuel system") đọc ở MAKER_LISTS.baudouin, không ở đây.
   // Trả { value: "G2", quote: đoạn nguyên văn khớp } hoặc null; `quote` là dòng lưu ở bảng tờ (verify.mjs tìm nguyên văn trong nguồn).
   const GOV_CLASS_RE = [
     /\bGoverning to ISO 8528-5 class (G[1-4]) with isochronous capability\b/i,
     /\bElectronic governing \(conforms to Class (G[1-4]) ISO 8528-5\)/i,
     /^\| Governor steady state speed stability at constant load \(ISO 8528-5 Class (G[1-4])\)\d? \| [^|]+$/i,
+    /^\| l Digital governing to ISO 8528-5 \| Class (G[1-4]) with$/,
   ];
   const govClassOf = (line) => {
     const s = String(line ?? "").trim();
@@ -2678,6 +2687,26 @@
     const drop = (l) => "| " + cellsOf(l).slice(1).join(" | ");
     return { ...t, header: (t.header || []).map(drop), rows: (t.rows || []).map(drop) };
   };
+  // C7 (may-tau-tiep, điều phối 16/12/2026): ba bảng LEAD_COL_DROP ghi mức công suất và tần số ở CỘT RIÊNG ("| Rating |" ô "PRP" /
+  // "COP", "| Frequency (Hz) |" ô "50" / "60"), bộ đọc chung không đọc hai cột đó (công suất "rated", tần số trống). Chỉ các bảng đó,
+  // theo tiêu đề nguyên văn (sau khi bỏ ô đầu): ô Rating ĐÚNG "PRP" → công suất "Genset power(kW)" là prime; ô "COP" (continuous)
+  // không phải prime / standby (như stemac, PRIME / RATE_OTHER) → giữ "rated". Ô Frequency (Hz) ĐÚNG "50" / "60" → tần số. Dòng có số ô
+  // khác tiêu đề, ô khác, hay bản ghi có tần số khác đã đọc → không đổi.
+  const LEAD_COL_LEVELS = { rating: "Rating", freq: "Frequency (Hz)" };
+  const leadColLevels = (s, list) => {
+    if (!LEAD_COL_DROP.some((x) => x.supplierId === s.id)) return list;
+    for (const o of list) {
+      const t = s.specTables?.[o.table];
+      if (!t || o.line == null || o.sheetSet || !LEAD_COL_DROP.some((x) => x.supplierId === s.id && x.n.includes(+t.n) && String((t.header || [])[0] ?? "").trim() === x.header)) continue;
+      const head = cellsOf("| " + cellsOf(t.header[0]).slice(1).join(" | ")), cells = cellsOf(o.line);
+      if (cells.length !== head.length) continue;
+      const rc = head.indexOf(LEAD_COL_LEVELS.rating), fc = head.indexOf(LEAD_COL_LEVELS.freq);
+      if (rc >= 0 && cells[rc] === "PRP" && o.power && Object.keys(o.power).length === 1 && o.power.rated) { o.power = { prime: o.power.rated }; }
+      const hz = fc >= 0 && /^(50|60)$/.test(cells[fc]) ? Number(cells[fc]) : null;
+      if (hz && (o.freq == null || o.freq === hz)) o.freq = hz;
+    }
+    return list;
+  };
   const pairLabelRows = (s, t) => {
     if (!PAIR_LABEL_ROWS.some((x) => x.supplierId === s.id && x.n.includes(+t.n)) || (t.header || []).length) return t;
     const rows = (t.rows || []).flatMap((r) => { const m = String(r).trim().match(PAIR_LABEL_ROW); return m ? [`| ${m[1]}`, `| ${m[2]}`] : [r]; });
@@ -3183,7 +3212,7 @@
     }
     if (notes) silentRows(s, out, notes, note);
     const done = powerDoubts(s, titleGensets(s, meccaFreq(s, altMakeAsk(mergeRepeats(splitEngineCells(s, namedPower(s, tableDrops(s, rowExceptions(s, comboCyls(s, decimalCommaPages(s, headingDoubts(s, headerVolts(s, columnSpecs(s, out, note), note))), note), note), note), note), note))))));
-    return useTags(s, sheetConfigs(s, fdkSetNames(s, done, note), note));
+    return useTags(s, leadColLevels(s, sheetConfigs(s, fdkSetNames(s, done, note), note)));
   }
   // fdk-energy: the sheet's set and the web row's set are ONE set (fdk-ghep-ten, Khoa duyệt 13/12/2026; nghiem-thu/pdf-dot-1a-tiep.md
   // câu 1 nhánh dieu-phoi): the sheet prints "FDK-CG250/H1", the web table "CG250-H1 CONTACT" (catalog-a reads "CG250-H1"). A sheet
@@ -13151,6 +13180,24 @@
       for (const [key, label, re] of [["bore", "Bore x Stroke", /^Bore x Stroke (\d+ x \d+ mm)$/], ["disp", "Displacement", /^Displacement ([\d.]+ L)$/], ["cyl", "N° of Cylinders", /^N° of Cylinders (\d{1,2})$/]]) {
         const hit = t.rows.map((line) => ({ line, m: flat(line).match(re) })).filter((x) => x.m);
         if (hit.length === 1) for (const m of names) put(m, key, label, hit[0].m[1], hit[0].line);
+      }
+    } },
+    // Baudouin India "Engines for Genset" (n2001, chữ PDF -layout, cột theo khoảng trắng; lop-g-con-sot, điều phối duyệt 16/12/2026): CHỈ hàng
+    // "Governing Class G3 G3 …" dưới "Fuel system" → `govClass` (lớp ổn tần ISO 8528-5 của động cơ) theo cột model của hàng "Engine model"
+    // ĐỨNG TRƯỚC (trang 1 = tiêu đề bảng, trang 2 = hàng "Engine model" trong `rows`), theo THỨ TỰ ô. Số ô lớp phải bằng số model VÀ mọi ô
+    // cùng một lớp: chữ -layout dồn mã trang 2 ("16M33G2000/5 16M33G2250/5 20M33G2500/5" cách một dấu cách) nên vị trí ký tự lệch cột, hai
+    // lớp khác nhau trên một hàng thì không chắc cột → bỏ cả hàng.
+    // Mã do Weichai làm (12M26D968E200, 12M33D1210E200) không thành fact (isEngineMakerOf). `catalog: false`: bảng chưa từng cho bản ghi.
+    { head: /^\s*(?:Engine basic data\s+)?Engine model\s+\d{1,2}M\d{2}[DG]\S+(?:\s+\d{1,2}M\d{2}[DG]\S+)+\s*$/, catalog: false, read(t, put) {
+      const namesOf = (l) => { const m = String(l).match(/^\s*(?:Engine basic data\s+)?Engine model\s+(.+?)\s*$/); const w = m ? m[1].split(/\s+/) : []; return w.length > 1 && w.every((x) => /^\d{1,2}M\d{2}[DG][0-9A-Z]+(?:\/[0-9A-Z]+)?$/.test(x)) ? w : null; };
+      let names = namesOf(t.header[0]);
+      for (const line of t.rows) {
+        const n = namesOf(line);
+        if (n) { names = n; continue; }
+        const g = String(line).match(/^\s*Governing Class((?:\s+G[1-4])+)\s*$/);
+        if (!g || !names) continue;
+        const v = g[1].trim().split(/\s+/);
+        if (v.length === names.length && v.every((x) => x === v[0])) names.forEach((m, i) => put(m, "govClass", "Governing Class", v[i], line));
       }
     } }],
     // volvopenta.com trang dòng động cơ off-road "Technical data" (D13 / D8 EU Stage V): "Crankshaft power" ở 1900 / 2210 rpm không là prime /

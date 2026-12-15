@@ -148,7 +148,8 @@ test("soát #1584: trang một tổ máy 50 / 60 Hz và trang sản phẩm trên
   // Cùng SC450E5 450 kVA nhưng động cơ KTA19-G3 chỉ có trong bảng cả dãy: không phải máy của trang.
   assert.equal(kinds("stone-power", 107, "KTA19-G3", "SC450E5").DSE7320, "general");
   assert.equal(kinds("bobig-power", 113, "WP2.3D25E200", "BWC28").DSE7320, "general");
-  assert.equal(kinds("genmac", 2007, "1103A-33G", "ALPHA G30PO").DSE7320, "general");
+  // (catalogue-5-ncc 15/12/2026: bảng Tìm NCC n2007 thay bằng dòng catalogue n5001 cùng URL)
+  assert.equal(kinds("genmac", 5001, "1103A-33G", "ALPHA G30PO").DSE7320, "general");
 });
 
 test("kết quả cũ (không có asked / used / ctlUse): web vẫn vẽ như trước", () => {
