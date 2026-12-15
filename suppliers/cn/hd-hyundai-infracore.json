@@ -476,6 +476,16 @@
         "| • Engine model | DM03VP (StageV) / DM03PP (Tier4F)"
       ],
       "file": "sources/hd-hyundai-infracore/1013.md"
+    },
+    {
+      "n": 1014,
+      "url": "https://www.hd-hyundaiengine.com/download/prmo/DP054C_DP086C%20leaflet.pdf",
+      "accessedAt": "2026-12-15",
+      "tier": "A",
+      "quote": [
+        "| DP086CE | 294 | 267 | 335 | 305 | 269 | 336 | 244 | 305 | 304 | 380 | 276 | 345"
+      ],
+      "file": "sources/hd-hyundai-infracore/1014.md"
     }
   ],
   "confidence": "medium",
@@ -1080,6 +1090,26 @@
         "Stage V",
         "| 60 | Hz | 1800 | 92.4 | 84.8 | 89.1 | 81.4",
         "(DOC+SDPF+SCR)"
+      ]
+    },
+    {
+      "n": 1014,
+      "title": "HD Hyundai Infracore New DP054C / DP086C Series for Generator — Non-Tier Engine Lineup",
+      "header": [
+        "| Model | Gross Engine Output | Typical Generator Set Output",
+        "| 50Hz | 60Hz | 50Hz | 60Hz",
+        "| ESP | PRP | ESP | PRP | ESP | PRP | ESP | PRP",
+        "| kWm | kWm | kWm | kWm | kWe | kVA | kWe | kVA | kWe | kVA | kWe | kVA"
+      ],
+      "rows": [
+        "| DP054CA | 125 | 114 | 150 | 136 | 111 | 139 | 101 | 126 | 131 | 164 | 118 | 148",
+        "| DP054CB | 156 | 142 | 175 | 159 | 140 | 175 | 127 | 159 | 154 | 193 | 139 | 174",
+        "| DP054CC | 188 | 177 | 210 | 197 | 170 | 213 | 160 | 200 | 187 | 234 | 175 | 219",
+        "| DP086CA | 210 | 191 | 234 | 213 | 191 | 239 | 173 | 216 | 209 | 261 | 190 | 238",
+        "| DP086CB | 225 | 205 | 260 | 236 | 205 | 256 | 186 | 233 | 234 | 293 | 211 | 264",
+        "| DP086CC | 245 | 223 | 285 | 259 | 224 | 280 | 203 | 254 | 257 | 321 | 233 | 291",
+        "| DP086CD | 270 | 245 | 310 | 282 | 247 | 309 | 224 | 280 | 280 | 350 | 254 | 318",
+        "| DP086CE | 294 | 267 | 335 | 305 | 269 | 336 | 244 | 305 | 304 | 380 | 276 | 345"
       ]
     }
   ]

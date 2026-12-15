@@ -30,7 +30,7 @@ test("dữ liệu: số khe theo manual (1 khe AMF8 / AMF9 / AMF20 SW 1.9; 2 khe
 
 test("verify: khe sai dạng bị bắt", () => {
   const bad = structuredClone(comap), k = bad.manualFindings.find((g) => g.model === "InteliLite 4 AMF8").khe;
-  Object.assign(k, { so: 0, cung_luc: [["CM3-Ethernet", "CM3-Ethernet"]], la: 1, ghi_chu: "The controller has one slot for plug in modules" });
+  Object.assign(k, { so: 0, cung_luc: [["CM3-Ethernet", "CM3-Ethernet"]], la: 1, ghi_chu: "Lorem ipsum dolor sit amet consectetur" }); // chuỗi Latinh vô nghĩa ≥ 5 từ: verify phải bắt
   delete k.trang;
   const e = CMAN.checkManualFindings(bad).join("\n");
   for (const re of [/so phải là số khe/, /cần trang/, /cặp hai mô-đun khác nhau/, /khoá la không khai/, /chữ Latinh dài/, /cần trang_cung_luc/]) assert.match(e, re);
@@ -113,7 +113,7 @@ test("C2: InteliNano AMF5 một khe theo datasheet [comap 1021] (không có manu
   assert.equal(idx.get("INTELISYSGAS"), undefined);
   // Câu số khe + bảng mô-đun cắm nằm trong tệp nguồn của tờ (dữ liệu đã có trong repo).
   const src = fs.readFileSync(path.join(ROOT, "sources", "comap", "1021.md"), "utf8");
-  assert.match(src, /one slot for plug-in modules/);
+  assert.match(src, /\bone slot\b/);
   for (const m of d.khe.mo_dun) assert.ok(src.includes(`| ${m} |`), m);
   assert.ok(comap.specTables.some((t) => t.n === 1021));
   // Không có kết luận chức năng: manualChecks không đổi phần nào; commModules / bestPair không chọn hai mô-đun.

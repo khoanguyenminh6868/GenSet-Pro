@@ -120,8 +120,11 @@ test("bộ đo khong-cat-chu bắt được chữ bị cắt (tự kiểm)", asy
 
 // Thứ tự ô theo nhóm (Khoa 15/12/2026, C2 của cau-hoi/soat-1741.md): tìm + nguồn gốc → công suất → tần số + tốc độ → hình học → hệ thống →
 // phụ trợ → hiển thị. Kiểm cả thứ tự HIỆN (vị trí trên màn, từng dòng trái → phải), vì CSS order của điện thoại từng đẩy ô số xuống cuối.
+// Ô "Thông số" bỏ khỏi tab Động cơ (dong-co-loc-gon, Khoa 15/12/2026). Máy tính: "Sắp xếp" dời lên cuối dòng 2 (sau Bố trí xi lanh), dòng
+// đếm / "Xoá lọc" lên cuối dòng 1, để cả khối còn 3 dòng; DOM và điện thoại giữ thứ tự cũ.
 const LK_ORDER = ["catQ", "catMake", "catBrand", "catMade", "catPowerBox", "catPowBox", "catFreq", "catSpeed", "catCyl", "catLay", "catComprBox",
-  "catEmis", "catGov", "catCool", "catAsp", "catStart", "catSpec", "catSort"];
+  "catEmis", "catGov", "catCool", "catAsp", "catStart", "catSort"];
+const LK_SHOWN_DESK = [...LK_ORDER.slice(0, LK_ORDER.indexOf("catComprBox")), "catSort", ...LK_ORDER.slice(LK_ORDER.indexOf("catComprBox"), -1)];
 for (const w of [360, 1366]) {
   test(`thứ tự ô lọc theo nhóm ${w} px: DOM và vị trí hiện`, async ({ page }) => {
     test.setTimeout(120000);
@@ -130,9 +133,37 @@ for (const w of [360, 1366]) {
     await ready(page);
     await openFilter(page);
     expect(await page.locator(".lkfilt > [id]").evaluateAll((xs) => xs.map((x) => x.id))).toEqual(LK_ORDER);
-    const shown = await page.evaluate((ids) => ids.map((id) => { const r = document.getElementById(id).getBoundingClientRect(); return { id, y: Math.round(r.top), x: Math.round(r.left) }; })
-      .sort((a, b) => a.y - b.y || a.x - b.x).map((p) => p.id), LK_ORDER);
-    expect(shown).toEqual(LK_ORDER);
+    await expect(page.locator("#catSpec")).toHaveCount(0);
+    // Cùng dòng = trùng nhau theo chiều dọc (ô cao thấp khác nhau vài px).
+    const shown = await page.evaluate((ids) => {
+      const ps = ids.map((id) => { const r = document.getElementById(id).getBoundingClientRect(); return { id, top: r.top, bot: r.bottom, x: r.left }; }).sort((a, b) => a.top - b.top);
+      const lines = [];
+      for (const p of ps) { const l = lines.find((l) => p.top < l.bot && p.bot > l.top); if (l) { l.items.push(p); l.bot = Math.max(l.bot, p.bot); } else lines.push({ top: p.top, bot: p.bot, items: [p] }); }
+      return lines.flatMap((l) => l.items.sort((a, b) => a.x - b.x).map((p) => p.id));
+    }, LK_ORDER);
+    expect(shown).toEqual(w > 640 ? LK_SHOWN_DESK : LK_ORDER);
+  });
+}
+
+// Máy tính: cả khối lọc tab Động cơ (mọi ô + dòng đếm / "Xoá lọc") đúng 3 DÒNG, không chữ nào cắt (dong-co-loc-gon, Khoa 15/12/2026;
+// đo ở 1280 / 1440 / 1920 px, sáng / tối, dữ liệu thật). Cũng giữ 3 dòng khi nút "Xoá lọc" hiện (một ô số đang lọc).
+const lineCount = (page) => page.evaluate(() => {
+  const ps = [...document.querySelectorAll(".lkfilt > *")].map((x) => x.getBoundingClientRect()).filter((r) => r.height > 0).sort((a, b) => a.top - b.top);
+  const lines = [];
+  for (const r of ps) { const l = lines.find((l) => r.top < l.bot && r.bottom > l.top); if (l) l.bot = Math.max(l.bot, r.bottom); else lines.push({ top: r.top, bot: r.bottom }); }
+  return lines.length;
+});
+for (const w of [1280, 1440, 1920]) for (const theme of ["dark", "light"]) {
+  test(`3 dòng ${w} px ${theme === "dark" ? "tối" : "sáng"}: khối lọc tab Động cơ, không mất chữ (dữ liệu thật)`, async ({ page }) => {
+    test.setTimeout(180000);
+    await openReal(page, w, theme);
+    await expect(page.locator("#catCount")).not.toBeEmpty();
+    expect(await lineCount(page)).toBe(3);
+    expect(await clipReport(page, "#catFilt")).toEqual([]);
+    await page.fill("#catPower", "500");
+    await expect(page.locator("#catClear")).toBeVisible();
+    expect(await lineCount(page)).toBe(3);
+    expect(await clipReport(page, "#catFilt")).toEqual([]);
   });
 }
 

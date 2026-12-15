@@ -177,7 +177,7 @@ const NOT_ALT_IP = /(?<!\p{L})v[ỏo](?!\p{L})|t[ủu]\s|t[ủu]$|canopy|enclos|
 const SKIP_ALL = /b[ảa]o\s*d[ưu][ỡo]ng|ki[ểe]m\s*tra|th[ửu]\s*nghi[ệe]m|nh[ớo]t|15W|turbomax|\bdầu\s*b[ôo]i/i;
 // → { governor?, insulation?, ip?, excitation?, aspiration?, avr? } (chỉ mục có yêu cầu rõ).
 export function wantsOf(text) {
-  const L = linesOf(text).filter((l) => !SKIP_ALL.test(l)), got = { governor: [], insulation: [], ip: [], excitation: [], aspiration: [], avr: [] };
+  const L = linesOf(text).filter((l) => !SKIP_ALL.test(l)), got = { governor: [], insulation: [], ip: [], excitation: [], aspiration: [], avr: [], freg: [] };
   for (const l of L) {
     if (/đi[ềe]u\s*t[ốo]c|governor/i.test(l)) got.governor.push(govWantOf(l));
     if (/c[áa]ch\s*đi[ệe]n|insulat/i.test(l)) got.insulation.push(insWantOf(l));
@@ -185,6 +185,7 @@ export function wantsOf(text) {
     if (/k[íi]ch\s*t[ừu]|k[íi]ch\s*th[íi]ch|excit|\bPMG\b|\bAREP\b/i.test(l)) got.excitation.push(excWantOf(l));
     if (/n[ạa]p\s*kh[íi]|h[úu]t\s*kh[íi]|t[ăa]ng\s*[áa]p|turbo|aspirat/i.test(l)) got.aspiration.push(aspWantOf(l));
     if (/đi[ệe]n\s*[áa]p|voltage\s*regulat|\bAVR\b/i.test(l) && /±/.test(l)) got.avr.push(avrWantOf(l));
+    if (/t[ầa]n\s*s[ốo]|frequen/i.test(l) && /±/.test(l)) { const w = fregWantOf(l); if (w != null) got.freg.push(w); }
   }
   const out = {};
   for (const [k, list] of Object.entries(got)) { const v = one(list); if (v != null) out[k] = v; }
@@ -206,6 +207,67 @@ const excKinds = (v) => {
 const aspKind = (v) => { const t = String(v || ""); return /turbo|增压|charged|\bT\s*C\s*A\b|\b[TL]?TA\b|aftercool|intercool/i.test(t) ? "turbo" : /natural|自然|\bNA\b|non[\s-]*turbo/i.test(t) ? "na" : null; };
 const vregOf = (v) => { const t = String(v || "").replace(/,/g, "."), pc = [...t.matchAll(/(\d+(?:\.\d+)?)\s*%/g)], pm = [...t.matchAll(/(?:±|\+\s*\/\s*-)\s*(\d+(?:\.\d+)?)(?![\d.])/g)];
   const ms = (pc.length ? pc : pm).map((m) => +m[1]); return ms.length && new Set(ms).size === 1 ? ms[0] : null; };
+// ---------- Ổn áp / ổn tần theo nguồn (on-ap-on-tan-sua, Khoa duyệt 15/12/2026 C1–C3; nghiem-thu/on-ap-on-tan.md nhánh dieu-phoi) ----------
+// Ô của CHÍNH dòng chào trong fact của model (main: ô tổ máy vào fact đầu phát kèm NCC + n + `line`): cùng NCC, cùng số nguồn của dòng,
+// và cùng dòng bảng khi cả hai có `line` (bảng nhiều dòng: ô dòng khác không phải của dòng này).
+export const rowHas = (own, f) => (own || []).some((o) => o && typeof o === "object" && o.supplierId === f.supplierId
+  && (o.n == null || [].concat(o.n).some((n) => n != null && Number(n) === Number(f.n))) && (!o.line || !f.line || o.line === f.line));
+// Số ổn áp của tờ hãng đầu phát theo từng cột AVR: "| VOLTAGE REGULATION | ± 0.5 % | ± 1.0 % | With 4% ENGINE GOVERNING" → [0.5, 1]
+// (ô điều kiện "With 4% …" / governing không phải số ổn áp). Dòng không có ô → giá trị fact.
+const AVR_COND = /\bwith\b|govern/i;
+export function vregSheetPcts(f) {
+  const cells = String(f?.line || "").split("|").map((x) => x.trim()).filter(Boolean);
+  const vs = (cells.length > 1 ? cells.slice(1) : [String(f?.value ?? "")]).filter((x) => !AVR_COND.test(x)).map(vregOf).filter((x) => x != null);
+  return [...new Set(vs)];
+}
+const pctVi = (x) => String(x).replace(".", ",");
+// Ổn áp của một dòng (C1): (1) ô của chính dòng / tờ tổ máy của dòng thắng; dòng ghi chặt hơn MỌI cột AVR của tờ hãng đầu phát → "cần xác
+// nhận AVR"; (2) dòng không ghi → tờ hãng đầu phát (fact `sheet`) theo từng cột AVR: mọi cột đạt → đạt, không cột nào đạt → không đạt, có
+// cột đạt có cột không (HSMT chặt hơn số lỏng nhất) → "cần xác nhận AVR"; (3) không có cả hai → các nguồn khác của model như trước C1.
+// row: ô vreg của dòng ({ value, supplierId, n, line }); facts: fact `vreg` của model đầu phát (null: dòng không có đầu phát đọc được).
+export function vregStateOf(want, row = [], facts = [], own = []) {
+  const all = (facts || []).filter((f) => f.key === "vreg"), mine = all.filter((f) => !f.sheet && rowHas(own, f));
+  const rows = [...row, ...mine].filter((f, i, a) => a.findIndex((g) => String(g.value).trim() === String(f.value).trim()) === i);
+  const sheet = all.filter((f) => f.sheet), sv = [...new Set(sheet.flatMap(vregSheetPcts))].sort((a, b) => a - b);
+  if (rows.length) {
+    const v = verdictOf(rows.map((f) => fitOf("avr", want, f.value))), rv = rows.map((f) => vregOf(f.value)).filter((x) => x != null);
+    if (v === "met" && sv.length && rv.some((x) => x < sv[0] - 1e-9)) return { verdict: "unclear", src: "row", list: rows, sheet, ask: `${LABEL.avr} (dòng chào ghi chặt hơn mọi AVR của tờ hãng đầu phát ±${sv.map(pctVi).join(" / ±")}%, cần xác nhận AVR)` };
+    return { verdict: v, src: "row", list: rows };
+  }
+  if (sv.length) {
+    const ok = sv.filter((x) => x <= want + 1e-9).length, v = ok === sv.length ? "met" : ok ? "unclear" : "not_met";
+    return { verdict: v, src: "sheet", list: sheet, vals: `±${sv.map(pctVi).join(" / ±")}% (tờ hãng đầu phát)`, ...(v === "unclear" ? { ask: `${LABEL.avr} (tờ hãng đầu phát ghi theo AVR ±${sv.map(pctVi).join(" / ±")}%, cần xác nhận AVR)` } : {}) };
+  }
+  const others = all.filter((f) => !f.sheet);
+  return { verdict: verdictOf(others.map((f) => fitOf("avr", want, f.value))), src: "others", list: others };
+}
+// Ổn tần (C2 + C3): CHƯA chấm điểm, chỉ ghi "cần xác nhận" kèm căn cứ. Số của dòng / tờ tổ máy (ô `freg`, cấp `iso8528`) thắng; lớp G
+// của động cơ (ô điều tốc ghi "ISO 8528 … G2") chỉ dùng khi tổ máy không ghi, ghi rõ "năng lực điều tốc động cơ"; tổ máy và động cơ ghi
+// khác lớp → nêu cả hai. Không so số với HSMT: HSMT hay ghi lẫn độ sụt tần số (±5 %, droop) với dải ổn định β_f (±0,5 %).
+// row: ô của dòng ({ key: "freg" | "iso8528" | "gov", value }); ef: fact động cơ (ô `gov`). Chưa có bộ đọc lớp G của tờ hãng động cơ
+// (Perkins "Governing to ISO 8528-5 class G2", câu không phải ô): chỉ ô điều tốc có chữ "8528 … Gx" được dùng.
+const G_OF = (v) => { const m = String(v ?? "").match(/8528[^G\n]{0,30}\bG\s*([1-4])\b|^\s*G([1-4])\s*$/); return m ? `G${m[1] || m[2]}` : null; };
+export function fregNoteOf(want, row = [], ef = []) {
+  const fr = [...new Set(row.filter((f) => f.key === "freg").map((f) => String(f.value).trim()))];
+  // Lớp G ghi trong ô điều tốc (cả ô của dòng: "Electronic ( ISO 8528 Part1 Class G3)") là năng lực điều tốc của động cơ, không phải lớp tổ máy.
+  const gRow = [...new Set(row.filter((f) => f.key === "iso8528").map((f) => G_OF(f.value)).filter(Boolean))];
+  const gEng = [...new Set([...row, ...(ef || [])].filter((f) => f.key === "gov").map((f) => G_OF(f.value)).filter(Boolean))];
+  const head = `ổn tần: HSMT ±${pctVi(want)}%, cần xác nhận (chưa chấm điểm)`;
+  if (fr.length || gRow.length) {
+    const said = [...(fr.length ? [fr.join(" / ")] : []), ...(gRow.length ? [`ISO 8528-5 ${gRow.join(" / ")}`] : [])].join(", ");
+    const diff = gRow.length && gEng.length && gEng.some((g) => !gRow.includes(g)) ? `; nguồn ghi khác lớp: tổ máy ${gRow.join(" / ")}, năng lực điều tốc động cơ ${gEng.join(" / ")}` : "";
+    return `${head}; dòng chào ghi ${said}${diff}`;
+  }
+  if (gEng.length) return `${head}; tổ máy không ghi, năng lực điều tốc động cơ ISO 8528-5 ${gEng.join(" / ")} (chưa phải lớp của tổ máy)`;
+  return `${head}; nguồn không ghi`;
+}
+// Dải ổn định tần số "±0,5%" của HSMT (C3: chỉ để ghi "cần xác nhận"). Câu quá độ / tức thời, câu nói cả điện áp: không xét.
+export function fregWantOf(l) {
+  if (!/([ổo]n\s*đ[ịi]nh|bi[ếe]n\s*thi[êe]n|dao\s*đ[ộo]ng|sai\s*s[ốo]|đ[ộo]\s*ch[íi]nh\s*x[áa]c|đi[ềe]u\s*ch[ỉi]nh)\s*(c[ủu]a\s*)?t[ầa]n\s*s[ốo]|frequency\s*(regulation|variation|stability|band)/i.test(l)) return null;
+  if (/đi[ệe]n\s*[áa]p|voltage|qu[áa]\s*đ[ộo]|t[ứu]c\s*th[ờo]i|transient|instant/i.test(l)) return null;
+  const ms = [...l.matchAll(/±\s*(\d+(?:[.,]\d+)?)\s*%/g)].map((m) => num(m[1]));
+  return ms.length && new Set(ms).size === 1 ? ms[0] : null;
+}
 // (mục, yêu cầu, giá trị nguồn) → true đạt, false không đạt, null không đọc được.
 export function fitOf(kind, want, value) {
   if (kind === "governor") { const g = govKind(value); return g ? g === want : null; }
@@ -236,14 +298,25 @@ export function wantText(kind, want) {
 }
 // Một dòng ứng viên: facts của động cơ (ef) và đầu phát (af, null khi dòng không có đầu phát đọc được) → { score, why[], marks{} }.
 // opts.model: khoá / mã động cơ của dòng, opts.own: dòng ([{ supplierId, n }], xem ownHas; điều tốc: tờ hãng đúng mã).
-export function scoreRow(wants, ef, af, { model = null, own = [] } = {}) {
+// opts.row: ô của CHÍNH dòng ({ key, value, supplierId, n, line }; ô `vreg` / `freg` / `iso8528` / `gov` của bản ghi dòng, kể cả ô
+// `rowOnly` không vào fact model): ổn áp của dòng thắng (vregStateOf, C1), ổn tần chỉ ghi chú (fregNoteOf, C2 / C3 → `info`, không điểm,
+// không vào "cần xác nhận" của các mục chấm).
+export function scoreRow(wants, ef, af, { model = null, own = [], row = [] } = {}) {
   let score = 0;
-  const why = [], ask = [], marks = {}, basis = {};
+  const why = [], ask = [], marks = {}, basis = {}, info = [];
   for (const [kind, want] of Object.entries(wants || {})) {
     if (!(kind in FACT_KEY)) continue;
+    const rowV = kind === "avr" ? (row || []).filter((f) => f.key === "vreg") : [];
     const facts = PART[kind] === "engine" ? ef : af;
-    if (!facts) continue;
-    let list = facts.filter((f) => f.key === FACT_KEY[kind]), fits = null, gs = null, askText = null, vals = null;
+    if (!facts && !rowV.length) continue;
+    let list = (facts || []).filter((f) => f.key === FACT_KEY[kind]), fits = null, gs = null, askText = null, vals = null, vs = null;
+    if (kind === "avr") {
+      vs = vregStateOf(want, rowV, facts || [], own);
+      list = vs.list; askText = vs.ask || null;
+      if (vs.src === "row") vals = `${[...new Set(list.map((f) => String(f.value).trim()))].slice(0, 3).join(" / ")} (dòng chào)`;
+      else if (vs.vals) vals = vs.vals;
+      basis.avr = { src: vs.src, [vs.src]: list.map((f) => ({ supplierId: f.supplierId, n: f.n, line: f.line, value: f.value })) };
+    }
     // Điều tốc (dieu-toc-doc-dung): Perkins tuỳ chọn, tờ hãng đúng mã, NCC ghi cả hai kiểu, ngoại lệ tường minh, hệ nhiên liệu (govStateOf).
     if (kind === "governor") {
       gs = govStateOf(facts, { model, own });
@@ -259,7 +332,7 @@ export function scoreRow(wants, ef, af, { model = null, own = [] } = {}) {
       if (gs.state === "row") basis[kind] = { row: gs.rows.map((f) => ({ supplierId: f.supplierId, n: f.n, line: f.line })), both: gs.both };
       if (gs.state === "sheet" || gs.state === "m-opt-e") basis[kind] = { sheet: [gs.sheet || gs.maker].map((f) => ({ supplierId: f.supplierId, n: f.n, line: f.line })), ...(gs.others ? { others: gs.others } : {}) };
     }
-    const v = verdictOf(fits || list.map((f) => fitOf(kind, want, f.value)));
+    const v = vs ? vs.verdict : verdictOf(fits || list.map((f) => fitOf(kind, want, f.value)));
     marks[kind] = v;
     if (gs?.state === "e" && gs.fuel) basis[kind] = { fuel: gs.fuel.map((f) => ({ supplierId: f.supplierId, n: f.n, line: f.line, value: f.value })) };
     vals ||= [...new Set(list.map((f) => String(f.value).trim()))].slice(0, 3).join(" / ");
@@ -268,5 +341,6 @@ export function scoreRow(wants, ef, af, { model = null, own = [] } = {}) {
     else ask.push(v === "none" ? LABEL[kind] : askText || `${LABEL[kind]} (nguồn ghi khác nhau)`);
   }
   if (ask.length) why.push(`cần xác nhận: ${ask.join(", ")}`);
-  return { score, why, marks, ...(Object.keys(basis).length ? { basis } : {}) };
+  if (wants?.freg != null) info.push(fregNoteOf(wants.freg, row || [], ef || []));
+  return { score, why, marks, ...(Object.keys(basis).length ? { basis } : {}), ...(info.length ? { info } : {}) };
 }
