@@ -1404,6 +1404,20 @@
       ]
     }
   ],
+  "marine": [
+    {
+      "n": 101,
+      "quote": "Description of SDEC Marine Generator"
+    },
+    {
+      "n": 106,
+      "quote": "Description of Cummins Marine Generator"
+    },
+    {
+      "n": 127,
+      "quote": "Description of Deutz Marine Engine"
+    }
+  ],
   "controllers": [
     {
       "brand": "Deep Sea",

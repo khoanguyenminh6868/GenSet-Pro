@@ -1352,6 +1352,10 @@ export function standardOf(suppliers, opts = {}) {
       // C7 web-dot-6 (catalog.js PART_CELLS_OWN): cells of the set's lines (or of the other part's) are the row's, not this model's.
       // (on-ap-on-tan-sua C4: ô δU_st của tờ kaihua cũng `rowOnly`.)
       for (const u0 of e.uses) { const u = u0.specs?.some((x) => x.rowOnly) ? { ...u0, specs: u0.specs.filter((x) => !x.rowOnly) } : u0; if (u.specs?.length || u.encSpecs?.length) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key }, geoBoth ? geoBoth.of(null, u) : undefined); }
+      // Loại tàu (may-tau-phan-loai, đề xuất chờ Khoa duyệt tên trường): CHỈ dòng `use: "marine"` (marine[] của hồ sơ NCC); dòng máy phát điện
+      // không ghi trường, nên doc không có dòng tàu giữ y băm cũ.
+      // raw null (như fuel): câu căn cứ nằm ở marine[] / tệp nguồn của trang, không ở dòng bảng mà src trỏ tới.
+      if (part === "engine") for (const u of e.uses) if (u.use === "marine") bag.add("application", { value: "marine", unit: null, cond: null, missing: [], raw: null }, srcOf(u));
       // Tờ của hãng động cơ (makerSheetUses): bảng "Datasheet:" không có trong e.uses.
       if (part === "engine") for (const u of makerSheetUses(factsOf().get(`engine:${e.key}`), byId, e.uses, e.key)) addSpecs(bag, part, u, rowsOf(u), audit, { key: e.key });
       // Số tờ hãng Gợi ý không đọc (so-hang-con-thieu): tốc độ / nước làm mát của tờ một model, công suất cơ của hãng. Bag riêng, mục mang `ext`.
@@ -1454,6 +1458,7 @@ export function standardOf(suppliers, opts = {}) {
     }
     if (u.freq != null) bag.add("frequency", { value: u.freq, unit: "Hz", cond: null, missing: [], raw: null }, srcOf(u));
     if (u.fuel) bag.add("fuel", { value: u.fuel, unit: null, cond: null, missing: [], raw: null }, srcOf(u));
+    if (u.use === "marine") bag.add("application", { value: "marine", unit: null, cond: null, missing: [], raw: null }, srcOf(u));
     bag.add("model", { value: name, unit: null, cond: null, missing: [], raw: name }, srcOf(u));
     bag.add("supplier", { value: u.supplierId, unit: null, cond: null, missing: [], raw: null }, null);
     const home = byId.get(u.supplierId)?.country;

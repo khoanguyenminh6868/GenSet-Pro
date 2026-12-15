@@ -599,5 +599,43 @@
         "| | | | | | | | |"
       ]
     }
+  ],
+  "marine": [
+    {
+      "n": 102,
+      "quote": "| 船用发电机组 Marine generator set | | | | | | |"
+    },
+    {
+      "n": 104,
+      "quote": "您的位置： 首页 > 产品中心 > 船用发电机组 > CS21系列 产品中心 · Product"
+    },
+    {
+      "n": 105,
+      "quote": "您的位置： 首页 > 产品中心 > 船用发电机组 > 320系列 产品中心 · Product"
+    },
+    {
+      "n": 106,
+      "quote": "您的位置： 首页 > 产品中心 > 船用发电机组 > G32系列 产品中心 · Product"
+    },
+    {
+      "n": 107,
+      "quote": "您的位置： 首页 > 产品中心 > 船用发电机组 > G26系列 产品中心 · Product"
+    },
+    {
+      "n": 114,
+      "quote": "| Marine generator set | | |"
+    },
+    {
+      "n": 115,
+      "quote": "| Marine generator set | | | | | |"
+    },
+    {
+      "n": 116,
+      "quote": "| Marine generator set | | | |"
+    },
+    {
+      "n": 121,
+      "quote": "Marine generator set"
+    }
   ]
 }

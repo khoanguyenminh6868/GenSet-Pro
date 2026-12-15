@@ -928,5 +928,11 @@
         "| TC1650 | 1200 | 1500 | 1320 | 1650 | KTA50-G9 | 1384 | O | O |"
       ]
     }
+  ],
+  "marine": [
+    {
+      "n": 110,
+      "quote": "Weichai Deutz & Baudouin Series Marine Generator (38-688kVA)"
+    }
   ]
 }

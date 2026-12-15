@@ -674,5 +674,11 @@
         "| DCP(kWe) | /"
       ]
     }
+  ],
+  "marine": [
+    {
+      "n": 112,
+      "quote": "Adapted Models： Mainly equipped with 12~15m official boats, yachts, 18~25m cruise ships, 90~120kW marine generator sets"
+    }
   ]
 }
