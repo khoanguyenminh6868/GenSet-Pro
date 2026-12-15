@@ -3035,6 +3035,18 @@ function twinFacts(e, ef, facts) {
 }
 // Điểm thông số chuẩn ở bước chọn ứng viên (diem-thong-so-chuan, Khoa 14/12/2026): mặc định BẬT, GENBID_SPEC_POINTS=0 tắt (so trước / sau).
 export const specPointsOn = () => process.env.GENBID_SPEC_POINTS !== "0";
+// Ô ổn áp / ổn tần / cấp ISO 8528 / điều tốc của CHÍNH dòng chào (on-ap-on-tan-sua C1 / C2, Khoa 15/12/2026; spec-wants scoreRow `row`):
+// bản ghi động cơ của dòng (u) và bản ghi đầu phát cùng dòng (cùng NCC, n, `line`), kể cả ô `rowOnly` (ô tổ máy không vào fact model).
+const ROW_CELL_KEYS = new Set(["vreg", "freg", "iso8528", "gov"]);
+export function specRowCells(u, a) {
+  const au = a?.uses?.find((x) => x.supplierId === u?.supplierId && Number(x.n) === Number(u?.n) && (x.line || "") === (u?.line || ""));
+  const out = [];
+  for (const s of [...(u?.specs || []), ...(au?.specs || [])]) {
+    if (!ROW_CELL_KEYS.has(s.key) || out.some((g) => g.key === s.key && String(g.value).trim() === String(s.value).trim())) continue;
+    out.push({ key: s.key, label: s.label, value: s.value, supplierId: u.supplierId, n: u.n, ...(u.line ? { line: u.line } : {}) });
+  }
+  return out;
+}
 export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", cn = new Set(), facts = modelFacts(cat, suppliers), focus = null, max = 30, sync = null, keep = null, makeCap = MAKE_CAP, patches = true, blocked = null, pinTop = PIN_TOP, std = null } = {}) {
   // std: Map khoá động cơ → SE.engineStd (mục của doc bản chuẩn; chỉ khi cờ GENBID_STD_ENGINE BẬT — mặc định, "0" = tắt —, prep / do-gop
   // truyền). null = đường cũ. Cờ bật: SỐ + `ids` + cờ K2 từ doc, luật loại y như đường cũ (web/spec-std.js; K1, Khoa 01/12/2026).
@@ -3382,7 +3394,7 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
       // Sáu mục thông số chuẩn (diem-thong-so-chuan, Khoa 14/12/2026 "Làm hết đi"; spec-wants.mjs): đạt +20..+40, mọi nguồn không đạt -300
       // (dòng ở lại, không loại), không nguồn / nguồn khác nhau 0 và "cần xác nhận". Độ ồn không chấm.
       if (specPointsOn() && hints.wants) {
-        const sp = SW.scoreRow(hints.wants, rf, a ? af : null, { model: e.key, own: u.supplierId ? [{ supplierId: u.supplierId, n: [u.n, ...(u.also || []).map((x) => x.n)], ...(u.line ? { line: u.line } : {}) }] : [] });
+        const sp = SW.scoreRow(hints.wants, rf, a ? af : null, { model: e.key, own: u.supplierId ? [{ supplierId: u.supplierId, n: [u.n, ...(u.also || []).map((x) => x.n)], ...(u.line ? { line: u.line } : {}) }] : [], row: specRowCells(u, a) });
         score += sp.score;
         // Căn cứ giữ để truy lại (điều tốc điện tử theo hệ nhiên liệu common rail / EUI / EUP, dieu-toc-doc-dung): không in lên màn hình.
         if (sp.basis) specBasis = sp.basis;
@@ -3390,6 +3402,8 @@ export function candidates(cat, cap, hints0, { suppliers = [], origin = "all", c
         const ask = sp.why.find((w) => w.startsWith("cần xác nhận: "));
         why.push(...sp.why.filter((w) => w !== ask));
         if (ask) specAsk.push(ask.slice("cần xác nhận: ".length));
+        // Ổn tần (C3, Khoa 15/12/2026): chỉ ghi chú, không điểm, không làm dòng "chưa sạch" (`clean`).
+        if (sp.info) why.push(...sp.info);
       }
       if (specAsk.length) why.push(`cần xác nhận: ${specAsk.join(", ")}`);
       // NCC tự ghi nước sản xuất ngay trước mã động cơ ("India 4006-23TAG2A", kaihua n122; Khoa 21/11/2026): nước ngoài nhóm
