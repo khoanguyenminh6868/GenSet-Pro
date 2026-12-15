@@ -25,6 +25,20 @@ test("hai nguồn hãng ghi loại khác nhau cho cùng số (1500 rpm, net ↔ 
   assert.deepEqual(g.values[0].conds.map((c) => c.label), ["liên tục (prime), 1500 rpm, 50 Hz, công suất net"]);
 });
 
+// Sửa #1742 (soát soat-so-hang-tiep C1): một loại có từ hai giá trị → không gộp, giữ từng điều kiện riêng (không in tích).
+test("TAD840GEB 194 kWm: dự phòng 1500 rpm 50 Hz ↔ liên tục 1800 rpm 60 Hz → hai điều kiện riêng, giữ cặp mức ↔ tốc độ", () => {
+  const f = { power_kwm: [it(194, "standby", 1500, { hz: 50, output: "net" }, ["volvo"]), it(194, "prime", 1800, { hz: 60, output: "net" }, ["volvo"])] };
+  const g = S.groupOf("power", S.makerSplit(f, ["power_kwm"], new Set(["volvo"])).mk, String, null, { part: true });
+  assert.equal(g.values.length, 1);
+  assert.deepEqual(g.values[0].conds.map((c) => c.label), ["dự phòng (standby), 1500 rpm, 50 Hz, công suất net", "liên tục (prime), 1800 rpm, 60 Hz, công suất net"]);
+});
+
+test("cùng số, chỉ một loại hai giá trị (50 Hz ↔ 60 Hz): không gộp, hai điều kiện riêng như main", () => {
+  const f = { power_kwm: [it(100, "prime", null, { hz: 50 }, ["h"]), it(100, "prime", null, { hz: 60 }, ["h"])] };
+  const g = S.groupOf("power", S.makerSplit(f, ["power_kwm"], new Set(["h"])).mk, String, null, { part: true });
+  assert.deepEqual(g.values[0].conds.map((c) => c.label), ["liên tục (prime), 50 Hz", "liên tục (prime), 60 Hz"]);
+});
+
 test("phần NCC: mỗi điều kiện vẫn riêng kèm số NCC (không gộp)", () => {
   const f = { power_kwm: [it(80, "prime", 1800, { hz: 60 }, ["a"], { maker: undefined }), it(80, "prime", 1800, {}, ["b"], { maker: undefined })] };
   const sp = S.makerSplit(f, ["power_kwm"], new Set(["perkins"]));

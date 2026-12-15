@@ -570,10 +570,16 @@
   const powerCond = (e) => [e.rating ? RATING_VI[e.rating] : "", e.rpm ? `${e.rpm} rpm` : "", e.hz ? `${e.hz} Hz` : "", e.basis ? `công suất ${e.basis}` : ""].filter(Boolean).join(", ");
   // Hợp điều kiện của nhiều mục cùng một số (so-hang-tiep E): mỗi loại (mức, tốc độ, tần số, gross / net) theo thứ tự của powerCond, mỗi
   // chữ một lần; mục không ghi loại đó không thêm gì. Cùng chữ powerCond cho từng phần.
+  // Sửa #1742 (soát soat-so-hang-tiep C1, điều phối duyệt 15/12/2026): CHỈ hợp khi mỗi loại có TỐI ĐA MỘT giá trị. Một loại có từ hai
+  // giá trị ("dự phòng, 1500 rpm" ↔ "liên tục, 1800 rpm" của TAD840GEB) thì hợp in tích "liên tục, dự phòng, 1500 rpm, 1800 rpm" làm
+  // mất cặp mức ↔ tốc độ → null: giữ từng điều kiện riêng như trước E.
   const condUnion = (list) => {
     const parts = [];
-    for (const [k, f] of [["rating", (v) => RATING_VI[v]], ["rpm", (v) => `${v} rpm`], ["hz", (v) => `${v} Hz`], ["basis", (v) => `công suất ${v}`]])
-      for (const v of [...new Set(list.map((e) => e[k]).filter((x) => x != null && x !== ""))].sort((a, b) => (typeof a === "number" ? a - b : String(a).localeCompare(String(b))))) parts.push(f(v));
+    for (const [k, f] of [["rating", (v) => RATING_VI[v]], ["rpm", (v) => `${v} rpm`], ["hz", (v) => `${v} Hz`], ["basis", (v) => `công suất ${v}`]]) {
+      const vs = [...new Set(list.map((e) => e[k]).filter((x) => x != null && x !== ""))];
+      if (vs.length > 1) return null;
+      if (vs.length) parts.push(f(vs[0]));
+    }
     return parts.join(", ");
   };
   const powerLabel = (e) => {
@@ -606,8 +612,8 @@
       for (const e of list) { const k = powerCond(e); conds.set(k, [...(conds.get(k) || []), e]); }
       // so-hang-tiep E (điều phối 15/12/2026): cùng một số của HÃNG (phần hãng của makerSplit, `mkPart`) do hai nguồn của hãng ghi với
       // điều kiện khác nhau ("liên tục (prime), 1800 rpm, 60 Hz, công suất net" và "liên tục (prime), 1800 rpm, công suất net") → MỘT
-      // điều kiện, mỗi chữ một lần (mức, tốc độ, tần số, gross / net theo thứ tự đó; nhiều giá trị khác nhau của một loại thì đủ cả, không
-      // chọn). Phần NCC giữ từng điều kiện kèm số NCC như cũ.
+      // điều kiện, mỗi chữ một lần (mức, tốc độ, tần số, gross / net theo thứ tự đó). Một loại có từ hai giá trị khác nhau thì KHÔNG gộp
+      // (condUnion null, sửa #1742): từng điều kiện riêng như cũ. Phần NCC giữ từng điều kiện kèm số NCC như cũ.
       const merged = conds.size > 1 && list.every((e) => e.mkPart) ? condUnion(list) : null;
       return { n: list[0].nums[0], nums: list[0].nums, range: !!list[0].range, col: list[0].col, oneSource: list[0].oneSource, unknown: list.every((e) => e.unknown), label: powerLabel(list[0]), ...joinSup(list),
         conds: merged != null ? [{ label: merged, ...joinSup(list) }] : [...conds].map(([label, es]) => ({ label, ...joinSup(es) })).sort((a, b) => a.label.localeCompare(b.label)) };
