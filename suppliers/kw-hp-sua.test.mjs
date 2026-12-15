@@ -61,9 +61,14 @@ test("số của 5 ô không vào công suất động cơ: enginePowerOf, rated
   assert.ok(flagged.every((it) => it.unit == null && it.missing.includes("unit")));
 });
 
-test("ricardo: 10 dòng kw/hp/rpm đọc kW, HP, v/p; n103 nhãn kw/rpm giữ nguyên", () => {
+test("ricardo: 11 dòng kw/hp/rpm đọc kW, HP, v/p; n103 nhãn kw/rpm giữ nguyên", () => {
   const rows = R.map((r) => ({ r, sp: r.specs.find((s) => s.key === "engPower") })).filter((x) => x.sp && /kw\/hp\/rpm/i.test(x.sp.label));
-  assert.equal(rows.length, 10);
+  // 10 dòng cũ (n101–n111 trừ n103) + n112 R6105IZLD "132/179/1500" (tờ hãng agy-nap-bc phần B, 14/12/2026; HP/kW = 1,356):
+  // dòng thật mới của nguồn, không phải đọc sai (sua-1748).
+  assert.equal(rows.length, 11);
+  const r112 = rows.find((x) => x.r.n === 112);
+  assert.equal(r112?.sp.value, "132/179/1500");
+  assert.deepEqual([norm(r112.r).num, norm(r112.r).cond.hp, norm(r112.r).cond.rpm], [132, 179, 1500]);
   for (const { r, sp } of rows) {
     const [a, b, c] = sp.value.split("/").map(Number), x = norm(r);
     assert.equal(x.num, a); assert.equal(x.unit, "kW"); assert.equal(x.cond.hp, b); assert.equal(x.cond.rpm, c);
