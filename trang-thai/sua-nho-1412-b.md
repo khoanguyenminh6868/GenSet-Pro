@@ -6,3 +6,4 @@
 - Top 30 đo trên gốc trước #1698 / #1710 (đọc điều tốc, đơn vị kW động cơ): có thể cần đo lại khi soát.
 - Câu chờ Khoa: không. Bị chặn: không.
 - 21:37 UTC: main 872e1a12 (#1703, #1695, #1716) làm #1693 xung đột, CHỈ ở suppliers/CLAUDE.md (dòng ghi chú, không mã / dữ liệu). Theo tin điều phối "ngừng đẩy", CHƯA gộp: báo điều phối, gộp khi được bảo (giữ cả hai dòng). #1692 không xung đột.
+- 23:59 UTC: #1692 ĐÃ MERGE (Khoa). #1693 vẫn chỉ xung đột suppliers/CLAUDE.md với main mới; chưa gộp, chờ điều phối.
