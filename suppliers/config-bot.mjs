@@ -1752,7 +1752,8 @@ const PH_COL = /^(?:(?:no\.?|number)\s*of\s*)?phases?$|^相数?$|^ph$/i, PH_WORD
 // 1005 / 1006 / 1008 / 1010, ngoài dải 24–220 kVA), P26-3SU (n1015), P55-6S (n1025), P90-3S (n1030), P90-6S (n1031).
 const FGW_ONE_PHASE = [[1079, "P26-3S", "LLB1514J"], [1080, "P40-4S", "LLB1514P"], [1014, "P26-6S", "LLB1514J"], [1019, "P40-3S", "LLB1514P"], [1022, "P50-5S", "LL2014J"]]
   .map(([n, genset, alt]) => ({ supplierId: "fg-wilson", n, genset, title: `Datasheet: ${genset}`, alt }));
-function fgwOnePhase(u) {
+// (spec-standard.mjs dùng lại cho genset.phases: sua-nho-1512-3 mục 2)
+export function fgwOnePhase(u) {
   const x = FGW_ONE_PHASE.find((e) => e.supplierId === u.supplierId && e.n === u.n && e.genset === String(u.genset || "").trim() && e.title === String(u.title || ""));
   if (!x || !(u.lines?.rows || []).some((l) => String(l).trim() === "Ratings at 1 power factor.")) return null;
   return { phase: 1, from: "maker", text: "Ratings at 1 power factor.", basis: `brochure FG Wilson 24–220 kVA [fg-wilson 7001]: đầu phát Leroy-Somer ${x.alt} chuẩn cho máy một pha, kVA = kW; tờ n${x.n} chỉ ghi số ở 220 / 230 / 240 V (Khoa 15/12/2026)` };
