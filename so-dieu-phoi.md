@@ -11,9 +11,9 @@ Luật ghi sổ:
 
 Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (15/12/2026 16:30 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
+## TRẠNG THÁI HIỆN TẠI (15/12/2026 16:45 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
 
-**Merged 15/12:** #1761 dung tích in.3 C2 (0d20f2ee), #1757 ô lọc theo nhóm (f432dad2), #1756 Tier hiển thị (223b7a0a), #1755 dung tích in.3 (308f604a; #1761 đổi base main ecae2776), #1760 ComAp khe cắm (65f1edbc), #1758 ô 961500 (a614717a), #1762 bộ nhớ (cafd1f07), #1753 lọc động cơ C3 làm mát / nạp khí / khởi động (7fe62402), #1752 lọc động cơ C2 (6e086e75; #1753 đổi base main d5594e17), #1743 số hãng D (ac2c9129), #1742 số hãng E (a9da1744), #1723 agy-nap/a tờ đầu phát (74e886f0), #1737 fg-wilson 5 tờ một pha (9dcdfa5a), #1741 ô lọc công suất động cơ (4848c437; #1752 đổi base main), #1667 web đợt 6 p2 (ee30311a), #1740 số hãng C, #1738 số hãng A (d837ecf7), #1739 B (920f39a4), #1730 (d91e20b8), #1731 (5297c349), #1735 (22aa6075), #1666 web đợt 6 p1 (5b6896a6), #1747 bộ nhớ, #1713 sửa dữ liệu NCC 15/12 PR A (21b9f249; #1737 đổi base main, gộp 7bcadb46), #1726 spec-norm nén ±1 / phẩy (a203e969), #1727 Deutz FL912 + MTU (02a19fd8), #1715 comappower kích thước + gồm #1693 sửa nhỏ 14/12 (646093a0, đóng #1693), #1714 416 V + tên đôi (3d76bf18), #1692 công suất 10 dòng (1c8d091c), #1725 số hãng còn thiếu (506e993b), #1719 koten OCR 2 (946fed1b), #1712 Keypower (c72bceee), #1721 màn Động cơ (8c4579e6), #1703 chia chỗ (6ccabbc6), #1695 ComAp (167a019c), #1716 G7 (872e1a12), #1698 điều tốc (e14ace35), #1710 (88f5b2da), #1707 Keypower 234 tờ (55b90194), #1697 đầu phát ghép (3be7163e), #1686 koten OCR (3a6ff4e4), #1705 lees a5, #1704 màn Động cơ.
+**Merged 15/12:** #1701 web đợt 6 bộ đọc mới (5cdae0dc), #1759 tách điều kiện mỗi dòng (dc8d436c), #1766 GP11 (55c68a13), #1761 dung tích in.3 C2 (0d20f2ee), #1757 ô lọc theo nhóm (f432dad2), #1756 Tier hiển thị (223b7a0a), #1755 dung tích in.3 (308f604a; #1761 đổi base main ecae2776), #1760 ComAp khe cắm (65f1edbc), #1758 ô 961500 (a614717a), #1762 bộ nhớ (cafd1f07), #1753 lọc động cơ C3 làm mát / nạp khí / khởi động (7fe62402), #1752 lọc động cơ C2 (6e086e75; #1753 đổi base main d5594e17), #1743 số hãng D (ac2c9129), #1742 số hãng E (a9da1744), #1723 agy-nap/a tờ đầu phát (74e886f0), #1737 fg-wilson 5 tờ một pha (9dcdfa5a), #1741 ô lọc công suất động cơ (4848c437; #1752 đổi base main), #1667 web đợt 6 p2 (ee30311a), #1740 số hãng C, #1738 số hãng A (d837ecf7), #1739 B (920f39a4), #1730 (d91e20b8), #1731 (5297c349), #1735 (22aa6075), #1666 web đợt 6 p1 (5b6896a6), #1747 bộ nhớ, #1713 sửa dữ liệu NCC 15/12 PR A (21b9f249; #1737 đổi base main, gộp 7bcadb46), #1726 spec-norm nén ±1 / phẩy (a203e969), #1727 Deutz FL912 + MTU (02a19fd8), #1715 comappower kích thước + gồm #1693 sửa nhỏ 14/12 (646093a0, đóng #1693), #1714 416 V + tên đôi (3d76bf18), #1692 công suất 10 dòng (1c8d091c), #1725 số hãng còn thiếu (506e993b), #1719 koten OCR 2 (946fed1b), #1712 Keypower (c72bceee), #1721 màn Động cơ (8c4579e6), #1703 chia chỗ (6ccabbc6), #1695 ComAp (167a019c), #1716 G7 (872e1a12), #1698 điều tốc (e14ace35), #1710 (88f5b2da), #1707 Keypower 234 tờ (55b90194), #1697 đầu phát ghép (3be7163e), #1686 koten OCR (3a6ff4e4), #1705 lees a5, #1704 màn Động cơ.
 
 **Merged 14/12:** #1688 lees a4, #1685 chia chỗ, #1699 Keypower 85 tờ sót (nay 575 tờ), #1684 ComAp tách đời, #1690 ghép đầu phát, #1680 lees a3, #1665 lees 425 tờ, #1679 công suất (a9ad4fde), #1689 bộ nhớ, #1664 deman, #1662 westinpower, #1661 sửa nhỏ, #1663 PDF koten / kente / teksan, #1681 cách soát mới, #1669 / #1682 bộ nhớ. Phiên Khoa tự mở merge #1668, #1670–#1678, #1683.
 
@@ -29,15 +29,13 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 | Việc | Phiên | Trạng thái / bước kế |
 |---|---|---|
 | Soát 7 PR sửa nhỏ 3: #1717 @2d17a749, #1736 @1def1fae, #1744 @76f24ec1, #1745 @ef16778d, #1746 @65ec3b88, #1749 @93bb8262, #1751 @7f04b7d2 | …S1USxgCofp34ADdit | đang soát → ĐẠT thì merge (cmp-pr.sh) |
-| #1759 lần 2 ĐẠT @46905ac0 + phần thêm bỏ "(1)" @f13e3190; #1766 GP11 @db1a4bd6 | …SbPPgE4m8kveZYzk2 | đang soát phần thêm + #1766 |
-| #1696 @0df203a0 (87 tờ Perkins) + #1750 @8cc970ce | …SAerzLq9FaxeKnZTp | đang soát → merge; SAU #1696: PR 2806C-E18TAG1A điều tốc = điện tử (phiên mới) |
-| web đợt 6 #1701 @53fee2b6 → #1720 @13c74b84 → #1732 @4a9621c9 | …Q5YDctdf72QvGaeAW | đang soát chuỗi |
+| #1696 (ĐẠT) → #1750 (ĐẠT) → #1768: gộp main sau #1759 (xung đột spec so-hang-con-thieu + 3 tệp #1750; Khoa: ô đã gộp giữ một dòng) | …SZdioEgbtUKDxVmGn | đang gộp → điều phối kiểm diff ngoài phần giải y cũ → merge #1696, #1750; SAU #1696: PR 2806C điều tốc |
+| #1720 / #1732 (soát ĐẠT) đổi base main sau #1701 + bỏ 3 ô dung tích supermaly n171 / n183 / n186 (C1 soát, điều phối duyệt) | …Rc2ZG6UZmUyC4cPw1 | đang làm → soát nhẹ phần thêm → merge |
+| Soát #1764 @2fd646b2 (bỏ trang tàu) + #1765 @b57ab650 (điện áp cáp, chồng #1717) | …PYe6uDVhESsk2VZ7b | đang soát |
 | #1748 @36358e29 + #1763 (agy-nap/c) + top 30 | …NYCY4g4KmEoJ5Vm2Y | chờ local agy-nap-c dựng lại #1763 trên #1748 mới + sửa CI suppliers đỏ |
 | #1768 @07ca74b8 (US gal, chồng #1750) + #1767 @099bf485 (Tier 4i) | …QKB1YudSb5oArjGzC | đang soát |
-| Bỏ trang tàu mecca n190 / walter n116 + điện áp cáp 0,6/1 kV | …P2oEiVEpNZhbVBgNe | đang làm → soát |
 | Ổn áp / ổn tần PR A (C1–C3) + PR B (nhãn ISO) | …Rx4KzUP6sDKRugACK | đang làm → soát |
 | perkins n1057 / n1090 "(US gal)" vỡ dòng 9 ô, chồng #1768 | …R974vG9dqySNaYJH6 | đang làm → soát |
-| #1759 bỏ "(1)" + #1766 | …S3T21XXR1w2ox76en | xong, đóng khi soát ĐẠT |
 | ComAp bỏ InteliDrive / InteliMains: nhánh `feat/comap-bo-intelidrive` (76f4cf43 lowestCtlRows, b21b314b chuỗi test, 87ffdd7a ctlCands bỏ thiết bị) | local_832eddfd (comap-khe-cam) | đang đo top 30 → PR nháp base main → giao soát |
 | Dựng lại #1763 trên #1748 mới | local_60d05e19 (agy-nap-c) | chờ test + modelFacts → báo …NYCY4 |
 
