@@ -1,6 +1,6 @@
 // node --test suppliers/*.test.mjs — điện áp tổ máy ở bước chọn và chấm (dien-ap-hsmt, Khoa duyệt 15/12/2026; câu C3 của
 // cau-hoi/cau-cu-loc.md nhánh dieu-phoi): máy ghi điện áp khớp HSMT xếp trên máy lệch, lệch không loại; HSMT không nêu / dòng không ghi:
-// không cộng không trừ; 380 ↔ 400 ↔ 415 V cùng mức (≤ 10 %, như currentChecks); điện áp của tổ máy / đầu phát, không của động cơ.
+// không cộng không trừ; 380 ↔ 400 ↔ 415 V cùng mức (nhóm cố định, dien-ap-nhom.test.mjs); điện áp của tổ máy / đầu phát, không của động cơ.
 import test from "node:test";
 import assert from "node:assert/strict";
 import { candidates, hintsOf, voltNeedOf, rowVoltsOf, voltFitOf, voltChecks, scoreOf, voltPoints, rowPhaseOf, sizesOf, runsOf, capacity } from "./config-bot.mjs";
@@ -13,7 +13,9 @@ test("voltNeedOf: điện áp của tổ máy, không của ắc quy / ổn đ�
   assert.deepEqual(voltNeedOf("Điện áp: 220/380V", 3)?.volts, [380]);
   assert.deepEqual(voltNeedOf("Điện áp định mức: 380V/220V ± 5%", null)?.volts, [380]);
   assert.deepEqual(voltNeedOf("Điện áp: 230/400 V\nĐiện áp: 380 V", 3)?.volts, [380, 400]);
-  assert.deepEqual(voltNeedOf("Máy 250 kVA: Điện áp: 400 & 440 VAC, 200 & 220 VAC", 3)?.volts, [400, 440]);
+  // "400 & 440 VAC": hai mức khác nhóm (440 V riêng, dien-ap-nhom Khoa 15/12/2026) → không chấm (trước: lệch 10 % nên cùng mức)
+  assert.equal(voltNeedOf("Máy 250 kVA: Điện áp: 400 & 440 VAC, 200 & 220 VAC", 3), null);
+  assert.deepEqual(voltNeedOf("Điện áp: 380/400/415 V", 3)?.volts, [380, 400, 415]);
   assert.deepEqual(voltNeedOf("Điện áp: 220V", 1), { phase: 1, volts: [220], quote: "Điện áp: 220V" });
   for (const t of ["Dao động điện áp: ≤ ±1% (400 V)", "Điện áp ắc quy: 12V", "Điện áp khởi động 24 VDC", "Tủ ATS: điện áp 220/380VAC", "Cáp điện: điện áp 0,6/1 kV",
     "Ổn áp 3 pha: Dải điện áp đầu vào 260V ~ 430V", "Tần số 50 Hz", "Điện áp 4000/230V, 50Hz"]) assert.equal(voltNeedOf(t, 3), null, t);
