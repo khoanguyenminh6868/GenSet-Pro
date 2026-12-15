@@ -11,48 +11,43 @@ Luật ghi sổ:
 
 Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so-dieu-phoi-2026-12-07.md`. Chi tiết việc mở cũ (17/11): `chi-tiet-viec-mo.md`.
 
-## TRẠNG THÁI HIỆN TẠI (15/12/2026 07:05 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
+## TRẠNG THÁI HIỆN TẠI (15/12/2026 16:30 VN) — đọc mục này trước, các dòng ngày cũ ở dưới là nhật ký
 
 **Merged 15/12:** #1761 dung tích in.3 C2 (0d20f2ee), #1757 ô lọc theo nhóm (f432dad2), #1756 Tier hiển thị (223b7a0a), #1755 dung tích in.3 (308f604a; #1761 đổi base main ecae2776), #1760 ComAp khe cắm (65f1edbc), #1758 ô 961500 (a614717a), #1762 bộ nhớ (cafd1f07), #1753 lọc động cơ C3 làm mát / nạp khí / khởi động (7fe62402), #1752 lọc động cơ C2 (6e086e75; #1753 đổi base main d5594e17), #1743 số hãng D (ac2c9129), #1742 số hãng E (a9da1744), #1723 agy-nap/a tờ đầu phát (74e886f0), #1737 fg-wilson 5 tờ một pha (9dcdfa5a), #1741 ô lọc công suất động cơ (4848c437; #1752 đổi base main), #1667 web đợt 6 p2 (ee30311a), #1740 số hãng C, #1738 số hãng A (d837ecf7), #1739 B (920f39a4), #1730 (d91e20b8), #1731 (5297c349), #1735 (22aa6075), #1666 web đợt 6 p1 (5b6896a6), #1747 bộ nhớ, #1713 sửa dữ liệu NCC 15/12 PR A (21b9f249; #1737 đổi base main, gộp 7bcadb46), #1726 spec-norm nén ±1 / phẩy (a203e969), #1727 Deutz FL912 + MTU (02a19fd8), #1715 comappower kích thước + gồm #1693 sửa nhỏ 14/12 (646093a0, đóng #1693), #1714 416 V + tên đôi (3d76bf18), #1692 công suất 10 dòng (1c8d091c), #1725 số hãng còn thiếu (506e993b), #1719 koten OCR 2 (946fed1b), #1712 Keypower (c72bceee), #1721 màn Động cơ (8c4579e6), #1703 chia chỗ (6ccabbc6), #1695 ComAp (167a019c), #1716 G7 (872e1a12), #1698 điều tốc (e14ace35), #1710 (88f5b2da), #1707 Keypower 234 tờ (55b90194), #1697 đầu phát ghép (3be7163e), #1686 koten OCR (3a6ff4e4), #1705 lees a5, #1704 màn Động cơ.
 
 **Merged 14/12:** #1688 lees a4, #1685 chia chỗ, #1699 Keypower 85 tờ sót (nay 575 tờ), #1684 ComAp tách đời, #1690 ghép đầu phát, #1680 lees a3, #1665 lees 425 tờ, #1679 công suất (a9ad4fde), #1689 bộ nhớ, #1664 deman, #1662 westinpower, #1661 sửa nhỏ, #1663 PDF koten / kente / teksan, #1681 cách soát mới, #1669 / #1682 bộ nhớ. Phiên Khoa tự mở merge #1668, #1670–#1678, #1683.
 
-**Khoa 15/12 06:30 đáp hết 28 câu:** đồng ý đề xuất, trừ: 5 + 6 làm luôn, 14 nhìn ảnh (đã nhìn, nạp), 26 tìm hiểu (1 pha, căn cứ brochure FG Wilson). Không làm: COP.
+**Khoa 15/12 đã đáp mọi câu** (sổ câu hỏi không còn câu `[ ]` mới). Quyết định 15/12 chưa có chỗ khác:
+- sua-nho-1512-3: C1 điện áp cáp Uo/U 0,6/1 kV + dải kV–kV thiết bị trung thế (quét mọi chữ trước khi nối), C2 bỏ trang tàu mecca-power n190 / walter-yangzhou n116 như #1730 (đo top 30), C3 GP11 n1257 bỏ "(M)" → 403J-11G (#1766).
+- tach-dieu-kien: ô một bộ cũng xuống dòng " · ", BỎ chữ "; điều kiện:", giữ "công suất net"; bộ điều kiện 1 NCC thì không ghi "(1)"; soat-1759-lan-2 C1 giữ ô gộp một dòng như #1750.
+- Bộ thấp nhất đủ hoà: KHÔNG thêm luật phá hoà; bộ hoà đã hiện ở "Phương án khác đạt tương đương" có sẵn (đã kiểm: 3.807 / 5.902 dòng hoà hiện, phần còn lại bị cắt ở 2; AMF25 ↔ MRS16 160 / 160 hiện). Thiết bị không phải BĐK tổ máy (InteliDrive, InteliMains, DSE8660…) không được chọn → sửa ở nhánh comap (dưới).
+- on-ap-on-tan C1–C4 ok theo đề xuất (báo cáo nghiem-thu/on-ap-on-tan.md; luật ở bộ nhớ config-suggest-bo-phan).
+- us-gal C1 ngoại lệ perkins ok, C2 giữ chữ khoảng. soat-1755 C1 giữ "4i" (đã làm ở #1767), C2 giữ "Tier n".
+- Điều phối quyết: #1763 C2 / C3 giữ (không suy mức prime), C1 FPT R24 + "unregulated" làm phiên sau; sua-1748 C1 "Valves per Cylinder" làm PR riêng; gp11 C1 đọc tờ 5 bản ghi "(M)" (ngoại lệ chỉ khi "(M)" = điều tốc theo chính tờ).
 
-**PR đang mở**
-| PR | Việc | Phiên | Bước kế |
-|---|---|---|---|
-| (không PR) | 2806C = điện tử | session_011tAj4PzMgH9SX7EtMbDbzB | chờ #1696 merge rồi nhắn làm |
-| #1696 | 87 tờ Perkins + luật tờ hãng thắng | đã đóng | 098dc9b8; đang soát lần 2 session_011tAj4Q4p4RPZqx9vUQhaS1 (soat-1696-lan-2); 1106A-70 điều phối đã xem PDF: khớp |
-| #1666 / #1667 / #1717 | web đợt 6 (56c26f54 / beb702c0); điện áp (893bfebd) | xong | đang soát lại (soat-1666-1667-1717-sua); ĐẠT: merge #1666, đổi base #1667 sang main, merge, rồi nhắn …SXvn7 đo #1701 |
-| #1715 (+ #1693) | comappower + sửa nhỏ 14/12, cả hai soát ĐẠT | đã đóng | điều phối gộp main + #1693 vào #1715 (fd4f494f, chỉ gỡ ghi chú CLAUDE.md); CI xanh thì merge, đóng #1693 |
-| #1713 / #1726 | lees, fg-wilson, genesal… (07bb6239); voltgent, powerpack (d00477c3) | xong, đã đóng | đang soát (soat-1713-1726) |
-| (chưa có PR) | ô lọc công suất động cơ + khí thải (không ô nào mất chữ) | session_011tAj4ScUNVBWeZXDi2djnT (loc-dong-co-cs) | đang làm → soát |
-| (chưa có PR) | số hãng tiếp: Perkins, Mitsubishi, 1.188 mục, nước làm mát | session_011tAj4P6Ct8yaLK9VWNDpLo (so-hang-tiep) | đang làm → soát |
-| (chưa có PR) | koten 3 dòng, p1113, huayuan n103 / n104, P126TI, IB2300062472, Weichai "Zero emission" (sau #1666), fg-wilson 1 pha | session_011tAj4PpaJnzsgdvLJWgfH4 (sua-nho-1512-2) | đang làm → soát |
-| (chưa có PR) | agy phần B, C + TAL 047 (archive.org) | local_23f7da2a-f957-4c33-a6b9-48c813048bc1 (agy-nap-bc) | đang làm → soát |
-| (chưa có PR) | ComAp số khe cắm | local_832eddfd-dee8-4780-9fa5-5f8bf15f478e (comap-khe-cam) | đang làm → soát |
-| #1701 / #1720 | web đợt 6 bộ đọc mới; supermaly 61 trang + C5 (b), C6 | session_011tAj4SXvn7UruaCyvVg2cD | làm mã C5 / C6; đo top 30 sau khi #1666 / #1667 merge |
-| #1723 / #1727 | agy: đầu phát (84997a4b); Deutz FL912 + MTU (7b66200a) | local_d71be0bf | 2 lỗi chặn #1723 (tờ 1 pha nối cho S1L2-K1(32KW), DPC184J/S1L2-N1; xoá nguồn mecc-alte n1017 / n1018); đang soát session_011tAj4Sb6HENEYiBv8WktDS (soat-1723-1727). Phần B còn lại + C cần PHIÊN MỚI trên máy. TAL 047 chờ Khoa C8 |
+**PR / việc đang chạy (cloud = session_011tAj4…; local = local_…)**
+| Việc | Phiên | Trạng thái / bước kế |
+|---|---|---|
+| Soát 7 PR sửa nhỏ 3: #1717 @2d17a749, #1736 @1def1fae, #1744 @76f24ec1, #1745 @ef16778d, #1746 @65ec3b88, #1749 @93bb8262, #1751 @7f04b7d2 | …S1USxgCofp34ADdit | đang soát → ĐẠT thì merge (cmp-pr.sh) |
+| #1759 lần 2 ĐẠT @46905ac0 + phần thêm bỏ "(1)" @f13e3190; #1766 GP11 @db1a4bd6 | …SbPPgE4m8kveZYzk2 | đang soát phần thêm + #1766 |
+| #1696 @0df203a0 (87 tờ Perkins) + #1750 @8cc970ce | …SAerzLq9FaxeKnZTp | đang soát → merge; SAU #1696: PR 2806C-E18TAG1A điều tốc = điện tử (phiên mới) |
+| web đợt 6 #1701 @53fee2b6 → #1720 @13c74b84 → #1732 @4a9621c9 | …Q5YDctdf72QvGaeAW | đang soát chuỗi |
+| #1748 @36358e29 + #1763 (agy-nap/c) + top 30 | …NYCY4g4KmEoJ5Vm2Y | chờ local agy-nap-c dựng lại #1763 trên #1748 mới + sửa CI suppliers đỏ |
+| #1768 @07ca74b8 (US gal, chồng #1750) + #1767 @099bf485 (Tier 4i) | …QKB1YudSb5oArjGzC | đang soát |
+| Bỏ trang tàu mecca n190 / walter n116 + điện áp cáp 0,6/1 kV | …P2oEiVEpNZhbVBgNe | đang làm → soát |
+| Ổn áp / ổn tần PR A (C1–C3) + PR B (nhãn ISO) | …Rx4KzUP6sDKRugACK | đang làm → soát |
+| perkins n1057 / n1090 "(US gal)" vỡ dòng 9 ô, chồng #1768 | …R974vG9dqySNaYJH6 | đang làm → soát |
+| #1759 bỏ "(1)" + #1766 | …S3T21XXR1w2ox76en | xong, đóng khi soát ĐẠT |
+| ComAp bỏ InteliDrive / InteliMains: nhánh `feat/comap-bo-intelidrive` (76f4cf43 lowestCtlRows, b21b314b chuỗi test, 87ffdd7a ctlCands bỏ thiết bị) | local_832eddfd (comap-khe-cam) | đang đo top 30 → PR nháp base main → giao soát |
+| Dựng lại #1763 trên #1748 mới | local_60d05e19 (agy-nap-c) | chờ test + modelFacts → báo …NYCY4 |
 
-**Phiên không PR:** dieu-toc-hai-loai (…PX6bU, điều tra); ds-perkins-fawde (phiên trên máy, Chrome của Khoa).
+**Chờ giao (theo thứ tự):** 2806C điều tốc (sau #1696); "Valves per Cylinder" weichai-power n111 / n129 9 ô (sau #1748, cùng chỗ catalog.js với YCV2.5, so mọi bản ghi + top 30); "(M)" lees-power n113, xingguang n101 / n102 / n130 (đọc từng tờ); FPT R24 + "unregulated" (sau #1763, bộ đọc riêng, soát ảnh trang); catalogue genmac / saonon / tide / senci / bobig; sao lưu bộ nhớ (sửa sau #1762: chuan-hoa-bdk, config-suggest-bo-phan — tệp này 15,4 KB, vượt trần, gọn lại khi sao lưu).
 
-**Câu chờ Khoa:** chỉ ở `cau-hoi/*.md`, gộp ở `CAU-HOI-CHO-KHOA.md` (chạy `node cong-cu/cau-hoi.mjs`). Không ghi câu hỏi ở sổ này.
+**agy datasheet:** lô 2 / 3 / 4 xong (1.000 / 3.477 / 3.155). Lô 5: 2.257 dòng, xong 1.403 (261 tải được tờ), còn 854; mọi model Gemini hết hạn mức tới 2026-12-21T16:11 UTC, script nền Invoke-AgyRetry.ps1 (máy này) tự chờ rồi chạy tiếp. Xong lô 5 → LÔ 6 `genbid-work\agy\datasheet-lo6` (191 dòng: 13 Cummins / Weichai cần điều tốc, 103 Perkins, 75 FAWDE), cùng lệnh.
 
-**Khoa đã duyệt 14/12 tối, đang làm:**
-- 6 câu nhỏ + 5 dòng công suất + 5 trang depco → session_011tAj4N7C8ppiYSYjMYfS2p (PR A #1692, PR B chưa có), trang-thai/sua-nho-1412-b.md
-- Động cơ: #1710 (chứa #1709) đã merge 15/12 02:15 (kiểm Supplier publish đăng lại bản chuẩn); #1721 (ô lọc, 189 dòng tờ hãng, tab Tổ máy) đã đổi base sang main, cần gộp main + soát (soat-1721); số hãng còn thiếu (công suất, nước làm mát; ca 1103A-33TG1) + chữ bhp + ghi chú bot kWm: session_011tAj4Q4yjrNeDT1CGcjfRw (trang-thai/so-hang-con-thieu.md), PR chồng #1721
-- Gói IB2600626251 "Gần đạt nhất" + xếp máy mã gốc không đạt xuống sau: Khoa 14/12 TẠM BỎ QUA, không hỏi lại tới khi Khoa nhắc
-- agy lô 5 chạy từ 14/12 20:49 (một lô một lúc: script giết mọi agy khi quá giờ). XONG lô 5 → chạy LÔ 6 `genbid-work\agy\datasheet-lo6` (191 dòng: 13 động cơ Cummins / Weichai cần điều tốc, 103 Perkins, 75 FAWDE) bằng cùng lệnh Invoke-AgyRetry.ps1
-- lees Mitsubishi bù công suất: KHÔNG còn việc (8 / 9 máy đã có số từ tờ chữ #1665), chỉ còn LSSM2500S3 chờ Khoa
-- Lọc 13 nhóm câu cũ: session_011tAj4QTJuiFPCnFtWcXqsK → cau-hoi/cau-cu-loc.md
-- Điều tốc #1698 + 52 mã: phiên "Điều tốc: theo tờ hãng…" (trang-thai/dieu-toc-52.md); Khoa CHƯA chốt luật chung "cả hai loại", chờ kết quả điều tra
-- Bộ đọc mới 6 NCC đổi bố cục: session_011tAj4SXvn7UruaCyvVg2cD (web-dot-6-bo-cuc)
-- Ghép đầu phát theo từng dòng + quy đổi kW: …QQitM, PR sau #1690 (ghep-dau-phat-2)
-- Nạp 87 tờ Perkins: phiên trên máy local_09edfc80-d7bf-42c9-b66d-789e9f44c327 (trang-thai/perkins-87.md)
-- Khoa duyệt 15/12 00:30 (25 câu): phiên "Gợi ý: hãng G7 đọc đúng + điện áp" (trang-thai/g7-dien-ap.md, 2 PR); phiên "Sửa dữ liệu NCC 15/12" (trang-thai/sua-ncc-1512.md, PR A / B / C; mục lees LSSM2500S3 chờ #1705 merge); supermaly 61 trang + hãng máy liên quan ở …SXvn7 (PR chồng #1701; #1701 đo top 30 SAU khi #1666 / #1667 merge). Chờ Khoa: cau-hoi/anh-to-goc-1512.md (T1, T2), web-dot-6 W3
-- Khoa duyệt 15/12 00:45 (10 câu): lees 2 tờ chỉ kVA, fg-wilson P400-3 + P500-3_SA riêng (chữ 4 tờ ở nghiem-thu/fgw-4-to), PR D voltgent nén 16,8±1 + phẩy thập phân powerpack / himoinsa → phiên sua-ncc-1512; 4Z3.0-G12 + 4BTAA3.3-G14 cơ khí → #1698; AMF20 quá dòng = cần xác nhận → #1695; #1709 giữ cách tách 96/1500, 890/1500; 55 dung tích không đơn vị giữ nguyên văn; nhãn "Standy" chưa đổi bộ đọc chung.
-- Chưa giao: catalogue genmac / saonon / tide / senci / bobig
+**Tạm bỏ / chờ Khoa nhắc:** gói IB2600626251 "Gần đạt nhất" (Khoa 14/12 tạm bỏ qua). lees LSSM2500S3 đã làm ngoại lệ (#1713). Không làm: COP.
+
+**Phiên local đã xong, Khoa tự lưu trữ:** agy-nap-bc (local_23f7da2a), agy-nap-c khi xong.
 
 **Bẫy vừa gặp:** điều phối đề xuất "trừ điểm chưa rõ để máy trượt một mục lên trên" mà quên luật Khoa 13/12 (cấu hình KHÔNG ĐẠT bị bỏ khỏi danh sách, `dropNotMet`): máy đó lên đầu ứng viên rồi bị bỏ, danh sách còn tệ hơn.
 
@@ -302,15 +297,3 @@ Danh sách đầy đủ trong bản lưu (mục cùng tên). Gần nhất:
 - đánh dấu số công suất theo tờ hãng trên màn Thông số (08/12 "không cần").
 - bấm Gợi ý lại IB2600601829 (09/12 "bỏ qua");
 - cấp quyền cho phiên cloud tự báo về (09/12 "bỏ qua"): vẫn đọc trang-thai/ khi dò.
-
-- Khoa 15/12 ~13:25: sua-nho-1512-3 C1 ok (việc riêng điện áp cáp Uo/U 0,6/1 kV + dải kV–kV thiết bị trung thế, quét mọi chữ trước khi nối), C2 ok (bỏ trang tàu mecca-power n190, walter-yangzhou n116 như #1730, đo top 30). C3 + tach-dieu-kien C1/C2: đã gửi ảnh, chờ đáp.
-- Khoa 15/12 ~13:40: sua-nho-1512-3 C3 ok (ngoại lệ GP11 n1257 bỏ "(M)" → 403J-11G); tach-dieu-kien C1 có (ô một bộ cũng xuống dòng " · ") + BỎ chữ "; điều kiện:", C2 giữ "công suất net". Giao phiên …P2oEi (tàu + điện áp cáp), phiên sửa nhỏ (4) (#1759 + GP11).
-- 15/12 ~13:50 #1763 agy-nap/c (chồng #1748) @d5c17fee: điều phối quyết C2, C3 giữ (không suy ra mức prime); C1 nạp tờ FPT R24 + "unregulated" ở phiên sau (bộ đọc riêng, soát ảnh trang). Soát #1748 + #1763 + đo top 30 trên cloud SAU KHI …QsnKH chốt #1748.
-- 15/12 ~14:05 điều phối quyết: soat-1755 C1 sửa spec-norm giữ "4i" (PR riêng, phiên us-gal-tier4i), C2 giữ "Tier n" cho T2/T3/T4, C3 điều phối tự rebase; soat-1758 C1 chưa cần; soat-1760 C1 đổi chuỗi test trong PR InteliDrive, C2 (hoà AMF25 ↔ MRS16) hỏi Khoa sau khi đo. Giao: …SAerz soát #1696 + #1750; …QQ9AX PR litres (US gal) + Tier 4i.
-- Khoa 15/12 ~15:00: tach-dieu-kien-c1 C1 — bộ điều kiện 1 NCC thì không ghi "(1)" (giao …S3T21 sửa #1759); web-dot-6 C8 — tìm hiểu ổn áp / ổn tần nên đọc từ tổ máy hay đầu phát (giao …RBBaP, báo cáo nghiem-thu/on-ap-on-tan.md). #1766 GP11 PR xong (…S3T21), chờ giao soát.
-- 15/12 ~15:10: đóng …SXvn7 (web đợt 6, việc đã chuyển …QmLsG → soát …Q5YDc) và …PzMgH (điều tốc, #1698 đã merge). VIỆC CÒN: 2806C-E18TAG1A điều tốc = điện tử theo tờ hãng Perkins — làm sau khi #1696 merge (phiên mới, PR nhỏ; bối cảnh trang-thai của …PzMgH / nghiem-thu điều tốc). agy-nap-c (local) xong PR #1763, chờ soát cùng #1748.
-- 15/12 ~15:15: #1748 chốt 36358e29 (CI xanh, …QsnKH đóng). Giao …NYCY4 soát #1748 + #1763 + top 30; agy-nap-c (local) dựng lại #1763 trên #1748 mới + sửa CI suppliers đỏ.
-- Điều phối quyết sua-1748 C1: sửa "Valves per Cylinder" (weichai-power n111 / n129, 9 ô) không đọc thành số xi lanh — PR riêng sau khi #1748 merge (cùng chỗ catalog.js với sửa YCV2.5), so mọi bản ghi + top 30.
-- 15/12 ~15:35: us-gal-tier4i xong (#1768 @07ca74b8 chồng #1750, #1767 @099bf485) → giao soát; on-ap-on-tan xong (báo cáo nghiem-thu/on-ap-on-tan.md), C1–C4 đã hỏi Khoa. Đóng hai phiên.
-- 15/12 ~15:45: soát #1759 lần 2 ĐẠT @46905ac0 (đầu mới f13e3190 bỏ "(1)", …SbPPg soát phần thêm). Điều phối quyết gp11 C1: làm việc riêng đọc tờ 5 bản ghi "(M)" lees-power n113, xingguang n101 / n102 / n130 (ngoại lệ chỉ khi "(M)" = điều tốc theo chính tờ). #1766 @db1a4bd6 đang soát ở …SbPPg.
-- Khoa 15/12 ~16:00: on-ap-on-tan C1–C4 ok theo đề xuất (giao phiên ổn áp / ổn tần sửa); us-gal C1 ok (giao phiên perkins vỡ dòng), C2 giữ chữ khoảng; soat-1759-lan-2 C1 giữ ô gộp một dòng như #1750.
