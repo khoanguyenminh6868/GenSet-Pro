@@ -1,0 +1,7 @@
+- 2026-12-15 18:00 UTC — phiên con sua-nho-1612 (cloud).
+- Việc 1 easYgen-600/800: PR nháp #1784 (`claude/easygen-to-chung` @ 7ce36c512): ngoại lệ `CTL_LINE_MODELS` + bẫy ở suppliers/CLAUDE.md; mất đúng 1 fact BĐK, bản chuẩn 0 đổi; top 30 đang đo.
+- Việc 2 Valves per Cylinder: nhánh `claude/valves-per-cylinder` @ 55c857959 (chưa PR, chờ test + top 30): 8 ô cyl 4 bỏ (weichai-power n111/n129 + weichai-heavy-machinery n102/n103), 4 doc bản chuẩn bỏ cylinders.
+- Việc 3 "(M)": KHÔNG PR. lees n113 → tờ n1015/n1032 ghi "Engine governor…Electronic" ⇒ "(M)" không là điều tốc, không ngoại lệ. xingguang n101/n102/n130: repo không có tờ, starlightgenset.com bị proxy cloud chặn (403) → chưa đọc được.
+- Việc 4 FPT R24 + unregulated: BỊ CHẶN — fptindustrial.com bị proxy cloud chặn, PDF chỉ ở máy Windows (genbid-work\datasheet-hang\dong-co\R24…). Không lách.
+- Không nhắn được phiên điều phối: send_message bị từ chối (elevated_session_untrusted_device).
+- Báo cáo: nghiem-thu/sua-nho-1612.md (viết sau khi đo top 30). Câu hỏi: cau-hoi/sua-nho-1612.md.
