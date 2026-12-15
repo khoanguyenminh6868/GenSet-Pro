@@ -26,7 +26,7 @@ Tách từ [[config-suggest]] ngày 07/12/2026. Ngoại lệ từng ca (nguyên 
 - Khoa 15/12: loại điều tốc lấy theo DÒNG CHÀO của NCC, trừ NCC mà mỗi trang chỉ ghi một loại. 2806C-E18TAG1A = điện tử; 4Z3.0-G12, 4BTAA3.3-G14 = cơ khí.
 
 ## Điện áp, chia chỗ (Khoa 15/12/2026)
-- Bản khớp điện áp HSMT +5, lệch −5, áp cho MỌI NCC; lệch ≤ 10 % (380 / 400 / 415 V) là cùng mức. HSMT một pha mà dòng chỉ ghi "400/230 V", không rõ pha: 0 điểm (#1717).
+- Bản khớp điện áp HSMT +5, lệch −5, áp cho MỌI NCC; nhóm cố định {380, 400, 415}, {220, 230, 240}, 440 riêng (Khoa 15/12, thay "lệch ≤ 10 %"). HSMT một pha mà dòng chỉ ghi "400/230 V", không rõ pha: 0 điểm (#1717).
 - HSMT ghi "G7, OECD, NICs" = nhóm mở rộng, không lọc chặt G7; đòi hãng TỔ MÁY G7 thì xưởng TQ dùng động cơ G7 vẫn không nhận.
 - Đầu phát phải đủ công suất ở MỌI điện áp HSMT nêu, không chỉ một điện áp.
 - Chia chỗ (#1703): dòng lặp cùng NCC nhường NCC khác, nhưng máy ĐẠT tỉ số nén thì không nhường.
