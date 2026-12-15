@@ -1,0 +1,2 @@
+# Câu hỏi — soát #1759 lần 2
+- [ ] C1 | không chặn | Khi gộp #1750 (gộp nhãn kWm / kW net của Perkins) với #1759: ô đã gộp vẫn ghi điều kiện của hai tờ trong ngoặc ("tờ hãng ghi: 41 kWm (liên tục (prime), 50 Hz); 41 kW (liên tục (prime), 1500 rpm, công suất net)"), không xuống dòng "•" như mọi ô khác. Có tách ô gộp thành mỗi tờ một dòng " · " cho đồng bộ không? | Đề xuất: giữ ghi chú gộp như #1750 (chữ từng tờ cần đọc liền để thấy hai tờ ghi cùng số); chỉ ô KHÔNG gộp đi theo dòng "•".
