@@ -1,0 +1,205 @@
+phan	loai	ncc	n	to_may	kind	model	ghi_chu
+A	mat	mecca-power	190	CCFJ-150	engine	NT855-D(M)	| CCFJ-150 | 206 | 165 | 188 | 150 | NT855-D(M) | 47 | 6L | 14 | E | 2760*1000*1790 | 2700
+A	mat	mecca-power	190	CCFJ-20	engine	4BTA3.9-GM47	| CCFJ-20 | 28 | 22 | 25 | 20 | 4BTA3.9-GM47 | 12 | 4L | 3.9 | E | 1670*850*1270 | 800
+A	mat	mecca-power	190	CCFJ-180	engine	NT855-D(M)	| CCFJ-180 | 248 | 198 | 225 | 180 | NT855-D(M) | 47 | 6L | 14 | E | 2760*1000*1790 | 2700
+A	mat	mecca-power	190	CCFJ-30	engine	4BTA3.9-GM47	| CCFJ-30 | 41 | 33 | 38 | 30 | 4BTA3.9-GM47 | 12 | 4L | 3.9 | E | 1670*850*1270 | 800
+A	mat	mecca-power	190	CCFJ-132	engine	6CTA8.3-GM155	| CCFJ-132 | 182 | 145 | 165 | 132 | 6CTA8.3-GM155 | 39 | 6L | 8.3 | E | 2080*1000*1790 | 1720
+A	mat	mecca-power	190	CCFJ-700	engine	KTA38-DM	| CCFJ-700 | 963 | 770 | 875 | 700 | KTA38-D(M) | 186 | 12V | 38 | E | 4050*1500*2480 | 7200
+A	mat	mecca-power	190	CCFJ-800	engine	KTA38-DM	| CCFJ-800 | 1100 | 880 | 1000 | 800 | KTA38-D(M) | 195 | 12V | 38 | E | 4100*1500*2480 | 7350
+A	mat	mecca-power	190	CCFJ-1000	engine	KTA50-D(M1)	| CCFJ-1000 | 1375 | 1100 | 1250 | 1000 | KTA50-D(M1) | 282 | 16V | 50 | E | 4500*1500*2480 | 9500
+A	mat	mecca-power	190	CCFJ-1100	engine	KTA50-D(M2)	| CCFJ-1100 | 1513 | 1210 | 1375 | 1100 | KTA50-D(M2) | 282 | 16V | 50 | E | 4500*1500*2480 | 9500
+A	mat	mecca-power	190	CCFJ-1500	engine	QSK60-D(M)	| CCFJ-1500 | 2063 | 1650 | 1875 | 1500 | QSK60-D(M) | 461 | 16V | 60 | E | 5000*1760*1825 | 17630
+A	mat	mecca-power	190	CCFJ-200	engine	NT855-D(M)	| CCFJ-200 | 275 | 220 | 250 | 200 | NT855-D(M) | 48 | 6L | 14 | E | 2760*1000*1790 | 2700
+A	mat	mecca-power	190	CCFJ-40	engine	4BTA3.9-GM47	| CCFJ-40 | 55 | 44 | 50 | 40 | 4BTA3.9-GM47 | 12 | 4L | 3.9 | E | 1670*850*1270 | 800
+A	mat	mecca-power	190	CCFJ-250	engine	NT855-D(M)	| CCFJ-250 | 344 | 275 | 313 | 250 | NT855-D(M) | 53 | 6L | 14 | E | 2760*1000*1790 | 2800
+A	mat	mecca-power	190	CCFJ-50	engine	6BT5.9-GM83	| CCFJ-50 | 69 | 55 | 63 | 50 | 6BT5.9-GM83 | 22 | 6L | 5.9 | E | 1900*900*1300 | 1000
+A	mat	mecca-power	190	CCFJ-280	engine	NT855-D(M)	| CCFJ-280 | 385 | 308 | 350 | 280 | NT855-D(M) | 53 | 6L | 14 | E | 2998*1000*1790 | 2950
+A	mat	mecca-power	190	CCFJ-64	engine	6BT5.9-GM83	| CCFJ-64 | 88 | 70 | 80 | 64 | 6BT5.9-GM83 | 22 | 6L | 5.9 | E | 1900*900*1300 | 1100
+A	mat	mecca-power	190	CCFJ-300	engine	KTA19-DM	| CCFJ-300 | 413 | 330 | 375 | 300 | KTA19-D(M) | 82.5 | 6L | 19 | E | 2998*1000*1790 | 3360
+A	mat	mecca-power	190	CCFJ-70	engine	6BT5.9-GM83	| CCFJ-70 | 96 | 77 | 88 | 70 | 6BT5.9-GM83 | 22 | 6L | 5.9 | E | 1900*900*1300 | 1100
+A	mat	mecca-power	190	CCFJ-350	engine	KTA19-DM	| CCFJ-350 | 481 | 385 | 438 | 350 | KTA19-D(M) | 82.5 | 6L | 19 | E | 3170*1000*1920 | 3480
+A	mat	mecca-power	190	CCFJ-76	engine	6BTA5.9-GM100	| CCFJ-76 | 105 | 84 | 95 | 76 | 6BTA5.9-GM100 | 26 | 6L | 5.9 | E | 1900*900*1300 | 1250
+A	mat	mecca-power	190	CCFJ-400	engine	KTA19-DM	| CCFJ-400 | 550 | 440 | 500 | 400 | KTA19-D(M) | 82.5 | 6L | 19 | E | 3170*1000*1920 | 3650
+A	mat	mecca-power	190	CCFJ-85	engine	6BTA5.9-GM100	| CCFJ-85 | 117 | 94 | 106 | 85 | 6BTA5.9-GM100 | 26 | 6L | 5.9 | E | 2020*900*1300 | 1300
+A	mat	mecca-power	190	CCFJ-500	engine	KTA38-DM	| CCFJ-500 | 688 | 550 | 625 | 500 | KTA38-D(M) | 167 | 12V | 38 | E | 4050*1500*2480 | 7200
+A	mat	mecca-power	190	CCFJ-96	engine	6CT8.3-GM115	| CCFJ-96 | 132 | 106 | 120 | 96 | 6CT8.3-GM115 | 29 | 6L | 8.3 | E | 2080*900*1360 | 1650
+A	mat	mecca-power	190	CCFJ-120	engine	6CTA8.3-GM155	| CCFJ-120 | 165 | 132 | 150 | 120 | 6CTA8.3-GM155 | 39 | 6L | 8.3 | E | 2080*1000*1790 | 1720
+A	mat	mecca-power	190	CCFJ-600	engine	KTA38-DM	| CCFJ-600 | 825 | 660 | 750 | 600 | KTA38-D(M) | 167 | 12V | 38 | E | 4050*1500*2480 | 7200
+A	chi-so-bang	walter-yangzhou	108	WET-200	engine	WP10D238E200	chỉ also[].table đổi (bảng phía trước bị bỏ)
+A	chi-so-bang	walter-yangzhou	108	WET-250	engine	WP10D264E200	chỉ also[].table đổi (bảng phía trước bị bỏ)
+A	chi-so-bang	walter-yangzhou	109	WET-220	engine	YC6MK350L-D20	chỉ also[].table đổi (bảng phía trước bị bỏ)
+A	mat	walter-yangzhou	116	CCFJ150JW	engine	NT855-DM	| CCFJ150JW | 150 | 187.5 | 50/400 | NT855-DM | 180/1500 | 6 | 140*152 | 14 | 28.65 | 300*1050*1650 | 2600
+A	mat	walter-yangzhou	116	CCFJ30JW	engine	4BTA3.9-GM47	| CCFJ30JW | 30 | 37.5 | 50/400 | 4BTA3.9-GM47 | 47/1500 | 4 | 102*102 | 3.9 | 6.39 | 1650*850*1270 | 760
+A	mat	walter-yangzhou	116	CCFJ40JW	engine	B3.9CMII64G	| CCFJ40JW | 40 | 50 | 50/400 | B3.9CMII64G | 47/1500 | 4 | 102*102 | 3.9 | 8.8 | 1750*850*1350 | 950
+A	mat	walter-yangzhou	116	CCFJ50JW	engine	4BTA3.9-GM65	| CCFJ50JW | 50 | 62.5 | 60/480 | 4BTA3.9-GM65 | 65/1800 | 4 | 102*102 | 3.9 | 12.53 | 1740*850*1270 | 850
+A	mat	walter-yangzhou	116	CCFJ200JW	engine	NTA855-DM	| CCFJ200JW | 200 | 250 | 50/400 | NTA855-D(M) | 240/1500 | 6 | 140*152 | 14 | 48.94 | 2760*990*1790 | 3100
+A	mat	walter-yangzhou	116	CCFJ40JW	engine	4BTA3.9-GM47	| CCFJ40JW | 40 | 50 | 50/400 | 4BTA3.9-GM47 | 47/1500 | 4 | 102*102 | 3.9 | 10.02 | 1740*850*1270 | 800
+A	mat	walter-yangzhou	116	CCFJ50JW	engine	B3.9CMII82G	| CCFJ50JW | 50 | 62.5 | 50/400 | B3.9CMII82G | 60/1500 | 4 | 102*102 | 3.9 | 10.6 | 1800*900*1400 | 960
+A	mat	walter-yangzhou	116	CCFJ80JW	engine	6BT5.9-GM100	| CCFJ80JW | 80 | 100 | 60/480 | 6BT5.9-GM100 | 100/1800 | 6 | 102*120 | 5.9 | 15.96 | 1900*890*1300 | 1100
+A	mat	walter-yangzhou	116	CCFJ350JW	engine	K19-DM	| CCFJ350JW | 350 | 437.5 | 50/400 | K19-DM | 410/1500 | 6 | 159*159 | 19 | 49.5 | 3170*1000*1900 | 3800
+A	mat	walter-yangzhou	116	CCFJ400JW	engine	K19-DM	| CCFJ400JW | 400 | 500 | 60/480 | K19-DM | 485/1800 | 6 | 159*159 | 19 | 96.94 | 3170*1000*1900 | 3950
+A	mat	walter-yangzhou	116	CCFJ400JW	engine	KTA19-DM	| CCFJ400JW | 400 | 500 | 50/400 | KTA19-D(M) | 448/1500 | 6 | 159*159 | 19 | 54.2 | 3170*1000*1900 | 3950
+A	mat	walter-yangzhou	116	CCFJ450JW	engine	KTA19-DM	| CCFJ450JW | 450 | 562.5 | 60/480 | KTA19-D(M) | 507/1800 | 6 | 159*159 | 19 | 109.06 | 3550*1000*1900 | 4000
+A	mat	walter-yangzhou	116	CCFJ400JW	engine	K19-DM	| CCFJ400JW | 400 | 500 | 50/400 | K19-DM | 448/1500 | 6 | 159*159 | 19 | 54.2 | 3170*1000*1900 | 3950
+A	mat	walter-yangzhou	116	CCFJ600JW	engine	KTA38-DM	| CCFJ600JW | 600 | 750 | 60/480 | KTA38-D(M) | 679/1800 | 12 | 159*159 | 38 | 146.11 | 4100*1500*2500 | 6300
+A	mat	walter-yangzhou	116	CCFJ500JW	engine	KT38-DM	| CCFJ500JW | 500 | 625 | 50/400 | KT38-DM | 560/1500 | 12 | 159*159 | 38 | 78.5 | 3950*1500*2500 | 6200
+A	mat	walter-yangzhou	116	CCFJ720JW	engine	KTA38-DM	| CCFJ720JW | 720 | 900 | 60/480 | KTA38-D(M) | 809/1800 | 12 | 159*159 | 38 | 170.47 | 4100*1500*2500 | 6400
+A	mat	walter-yangzhou	116	CCFJ600JW	engine	KTA38-DM	| CCFJ600JW | 600 | 750 | 50/400 | KTA38-D(M) | 664/1500 | 12 | 159*159 | 38 | 87.5 | 4050*1400*2550 | 6550
+A	mat	walter-yangzhou	116	CCFJ720JW	engine	K38-DM	| CCFJ720JW | 720 | 900 | 60/480 | K38-DM | 821/1800 | 12 | 159*159 | 38 | 180 | 4100*1500*2500 | 6400
+A	mat	walter-yangzhou	116	CCFJ630JW	engine	K38-DM	| CCFJ630JW | 630 | 787.5 | 50/400 | K38-DM | 746/1500 | 12 | 159*159 | 38 | 95.6 | 4050*1400*2550 | 6980
+A	mat	walter-yangzhou	116	CCFJ800JW	engine	K38-DM	| CCFJ800JW | 800 | 1000 | 60/480 | K38-DM | 970/1800 | 12 | 159*159 | 38 | 197.82 | 4100*1500*2500 | 7100
+A	mat	walter-yangzhou	116	CCFJ630JW	engine	KTA38-DM	| CCFJ630JW | 630 | 787.5 | 50/400 | KTA38-D(M) | 814/1500 | 12 | 159*159 | 38 | 103.65 | 4050*1400*2600 | 7000
+A	mat	walter-yangzhou	116	CCFJ900JW	engine	KTA38-DM	| CCFJ900JW | 900 | 1125 | 60/480 | KTA38-D(M) | 1007/1800 | 12 | 159*159 | 38 | 219.18 | 4250*1500*2500 | 7500
+A	mat	walter-yangzhou	116	CCFJ1100JW	engine	K50-DM	| CCFJ1100JW | 1100 | 1375 | 60/480 | K50-DM | 1291/1800 | 12 | 159*159 | 50 | 287.5 | 4250*1500*2500 | 7500
+A	mat	walter-yangzhou	116	CCFJ800JW	engine	K38-DM	| CCFJ800JW | 800 | 1000 | 50/400 | K38-DM | 880/1500 | 12 | 159*159 | 38 | 109.4 | 4100*1500*2600 | 7000
+A	mat	walter-yangzhou	116	CCFJ800JW	engine	KTA38-DM	| CCFJ800JW | 800 | 1000 | 50/400 | KTA38-D(M) | 880/1500 | 12 | 159*159 | 38 | 123.5 | 4150*1500*2600 | 7200
+A	mat	walter-yangzhou	116	CCFJ980JW	engine	K50-DM	| CCFJ980JW | 980 | 1225 | 50/400 | K50-DM | 1097/1500 | 12 | 159*159 | 38 | 141.7 | 4250*1500*2600 | 7500
+A	mat	walter-yangzhou	116	CCFJ100JW	engine	6BTA5.9-GM120	| CCFJ100JW | 100 | 125 | 60/480 | 6BTA5.9-GM120 | 120/1800 | 6 | 102*120 | 5.9 | 24.94 | 2110*890*1360 | 1650
+A	mat	walter-yangzhou	116	CCFJ200JW	engine	N855-DM	| CCFJ200JW | 200 | 250 | 50/400 | N855-DM | 240/1500 | 6 | 140*152 | 14 | 48.94 | 2760*990*1790 | 3100
+A	mat	walter-yangzhou	116	CCFJ50JW	engine	6BT5.9-GM83	| CCFJ50JW | 50 | 62.5 | 50/400 | 6BT5.9-GM83 | 83/1500 | 6 | 102*120 | 5.9 | 12.47 | 1900*890*1300 | 1000
+A	mat	walter-yangzhou	116	CCFJ64JW	engine	B5.9CMII113G	| CCFJ64JW | 64 | 80 | 50/400 | B5.9CMII113G | 83/1500 | 6 | 102*120 | 5.9 | 13.88 | 2160*800*1300 | 1000
+A	mat	walter-yangzhou	116	CCFJ120JW	engine	6CTA8.3-GM175	| CCFJ120JW | 120 | 150 | 60/480 | 6CTA8.3-GM175 | 175/1800 | 6 | 114*135 | 8.3 | 29.93 | 2110*860*1360 | 1700
+A	mat	walter-yangzhou	116	CCFJ250JW	engine	NTA855-DM	| CCFJ250JW | 250 | 312.5 | 50/400 | NTA855-D(M) | 284/1500 | 6 | 140*152 | 14 | 61.18 | 2760*990*1790 | 3180
+A	mat	walter-yangzhou	116	CCFJ64JW	engine	6BT5.9-GM83	| CCFJ64JW | 64 | 80 | 50/400 | 6BT5.9-GM83 | 83/1500 | 6 | 102*120 | 5.9 | 15.96 | 1900*890*1300 | 1100
+A	mat	walter-yangzhou	116	CCFJ80JW	engine	B5.9CMII136G	| CCFJ80JW | 80 | 100 | 50/400 | B5.9CMII136G | 100/1500 | 6 | 102*120 | 5.9 | 17.2 | 2200*800*1300 | 1050
+A	mat	walter-yangzhou	116	CCFJ100JW	engine	B5.9CMII156G	| CCFJ100JW | 100 | 125 | 50/400 | B5.9CMII156G | 115/1500 | 6 | 102*120 | 5.9 | 21.3 | 2200*800*1300 | 1100
+A	mat	walter-yangzhou	116	CCFJ150JW	engine	6CTA8.3-GM175	| CCFJ150JW | 150 | 187.5 | 60/480 | 6CTA8.3-GM175 | 175/1800 | 6 | 114*135 | 8.3 | 37.41 | 2680*860*1790 | 1750
+A	mat	walter-yangzhou	116	CCFJ250JW	engine	N855-DM	| CCFJ250JW | 250 | 312.5 | 50/400 | N855-DM | 284/1500 | 6 | 140*152 | 14 | 61.18 | 2760*990*1790 | 3180
+A	mat	walter-yangzhou	116	CCFJ75JW	engine	6BT5.9-GM83	| CCFJ75JW | 75 | 93.75 | 50/400 | 6BT5.9-GM83 | 100/1500 | 6 | 102*120 | 5.9 | 18.71 | 1920*890*1300 | 1250
+A	mat	walter-yangzhou	116	CCFJ120JW	engine	L8.9CMII211G	| CCFJ120JW | 120 | 150 | 50/400 | L8.9CMII211G | 155/1500 | 6 | 114*145 | 8.9 | 25.92 | 2640*970*1450 | 2000
+A	mat	walter-yangzhou	116	CCFJ250JW	engine	NTA855-DM	| CCFJ250JW | 250 | 312.5 | 60/480 | NTA855-D(M) | 287/1800 | 6 | 140*152 | 14 | 61.18 | 2760*990*1790 | 3180
+A	mat	walter-yangzhou	116	CCFJ280JW	engine	NTA855-DM	| CCFJ280JW | 280 | 350 | 50/400 | NTA855-DM | 317/1500 | 6 | 140*152 | 14 | 68.52 | 2990*990*1790 | 3250
+A	mat	walter-yangzhou	116	CCFJ90JW	engine	6BTA5.9-GM100	| CCFJ90JW | 90 | 112.5 | 50/400 | 6BTA5.9-GM100 | 100/1500 | 6 | 102*120 | 5.9 | 22.45 | 1990*890*1300 | 1300
+A	mat	walter-yangzhou	116	CCFJ100JW	engine	6CT8.3--GM115	| CCFJ100JW | 100 | 125 | 50/400 | 6CT8.3--GM115 | 115/1500 | 6 | 114*135 | 8.3 | 24.94 | 2110*860*1360 | 1650
+A	mat	walter-yangzhou	116	CCFJ180JW	engine	L8.9CMII272G	| CCFJ180JW | 180 | 225 | 50/400 | L8.9CMII272G | 200/1500 | 6 | 114*145 | 8.9 | 37.8 | 2650*1050*1450 | 2250
+A	mat	walter-yangzhou	116	CCFJ250JW	engine	N855-DM	| CCFJ250JW | 250 | 312.5 | 60/480 | N855-DM | 287/1800 | 6 | 140*152 | 14 | 61.18 | 2760*990*1790 | 3180
+A	mat	walter-yangzhou	116	CCFJ280JW	engine	N855-DM	| CCFJ280JW | 280 | 350 | 50/400 | N855-DM | 317/1500 | 6 | 140*152 | 14 | 68.52 | 2990*990*1790 | 3250
+A	mat	walter-yangzhou	116	CCFJ120JW	engine	6CTA8.3-GM155	| CCFJ120JW | 120 | 150 | 50/400 | 6CTA8.3-GM155 | 155/1500 | 6 | 114*135 | 8.3 | 29.93 | 2110*860*1360 | 1700
+A	mat	walter-yangzhou	116	CCFJ280JW	engine	N855-DM	| CCFJ280JW | 280 | 350 | 60/480 | N855-DM | 313/1800 | 6 | 140*152 | 14 | 66.07 | 2850*990*1790 | 3250
+A	mat	walter-yangzhou	116	CCFJ300JW	engine	KTA19-DM	| CCFJ300JW | 300 | 375 | 50/400 | KTA19-D(M) | 336/1500 | 6 | 159*159 | 19 | 44.8 | 3170*1000*1900 | 3750
+A	mat	walter-yangzhou	116	CCFJ320JW	engine	K19-DM	| CCFJ320JW | 320 | 400 | 50/400 | K19-DM | 358/1500 | 6 | 159*159 | 19 | 49.5 | 3170*1000*1900 | 3750
+A	mat	walter-yangzhou	116	CCFJ350JW	engine	KTA19-DM	| CCFJ350JW | 350 | 437.5 | 60/480 | KTA19-D(M) | 392/1800 | 6 | 159*159 | 19 | 84.82 | 3170*1000*1900 | 3800
+A	mat	walter-yangzhou	116	CCFJ350JW	engine	KTA19-DM	| CCFJ350JW | 350 | 437.5 | 50/400 | KTA19-D(M) | 403/1500 | 6 | 159*159 | 19 | 49.5 | 3170*1000*1900 | 3800
+A	mat	walter-yangzhou	116	CCFJ380JW	engine	K19-DM	| CCFJ380JW | 380 | 475 | 60/480 | K19-DM | 425/1800 | 6 | 159*159 | 19 | 95 | 3170*1000*1900 | 3850
+A	build-doi-ncc	engines		4BTA39GM65			["ettes-power","kangwo-guangdong","walter-yangzhou"] -> ["ettes-power","kangwo-guangdong"]
+A	build-doi-ncc	engines		6BT59GM100			["kangwo-guangdong","mecca-power","penlucky","walter-yangzhou"] -> ["kangwo-guangdong","mecca-power","penlucky"]
+A	build-doi-ncc	engines		6BT59GM83			["ettes-power","fengfa-taizhou","haitai-weifang","kaihua-genset","kangwo-guangdong","mecca-power","penlucky","taihai-taizhou","uleengen","vantek-jiangsu","walter-yangzhou","yongcai-elecmama"] -> ["ettes-power","fengfa-taizhou","haitai-weifang","kaihua-genset","kangwo-guangdong","penlucky","taihai-taizhou","uleengen","vantek-jiangsu","walter-yangzhou","yongcai-elecmama"]
+A	build-doi-ncc	engines		6BTA59GM100			["ettes-power","fengfa-taizhou","haitai-weifang","kaihua-genset","kangwo-guangdong","mecca-power","penlucky","taihai-taizhou","uleengen","vantek-jiangsu","walter-yangzhou","yongcai-elecmama"] -> ["ettes-power","fengfa-taizhou","haitai-weifang","kaihua-genset","kangwo-guangdong","penlucky","taihai-taizhou","uleengen","vantek-jiangsu","yongcai-elecmama"]
+A	build-doi-ncc	engines		6BTA59GM120			["kangwo-guangdong","penlucky","walter-yangzhou"] -> ["kangwo-guangdong","penlucky"]
+A	build-doi-ncc	engines		6CT83GM115			["ettes-power","fengfa-taizhou","haitai-weifang","kaihua-genset","kangwo-guangdong","mecca-power","penlucky","rise-power","taihai-taizhou","uleengen","vantek-jiangsu","walter-yangzhou","yongcai-elecmama"] -> ["ettes-power","fengfa-taizhou","haitai-weifang","kaihua-genset","kangwo-guangdong","penlucky","rise-power","taihai-taizhou","uleengen","vantek-jiangsu","yongcai-elecmama"]
+A	build-doi-ncc	engines		6CTA83GM175			["ettes-power","kangwo-guangdong","penlucky","walter-yangzhou"] -> ["ettes-power","kangwo-guangdong","penlucky"]
+A	build-mat	engines		B39CMII64G			["walter-yangzhou"]
+A	build-mat	engines		B39CMII82G			["walter-yangzhou"]
+A	build-mat	engines		B59CMII113G			["walter-yangzhou"]
+A	build-mat	engines		B59CMII136G			["walter-yangzhou"]
+A	build-mat	engines		B59CMII156G			["walter-yangzhou"]
+A	build-doi-ncc	engines		K19DM			["ettes-power","fengfa-taizhou","haitai-weifang","kaihua-genset","kangwo-guangdong","taihai-taizhou","vantek-jiangsu","walter-yangzhou"] -> ["ettes-power","fengfa-taizhou","haitai-weifang","kaihua-genset","kangwo-guangdong","taihai-taizhou","vantek-jiangsu"]
+A	build-doi-ncc	engines		K38DM			["ettes-power","fengfa-taizhou","haitai-weifang","kangwo-guangdong","taihai-taizhou","vantek-jiangsu","walter-yangzhou"] -> ["ettes-power","fengfa-taizhou","haitai-weifang","kangwo-guangdong","taihai-taizhou","vantek-jiangsu"]
+A	build-doi-ncc	engines		K50DM			["ettes-power","fengfa-taizhou","haitai-weifang","kaihua-genset","kangwo-guangdong","taihai-taizhou","walter-yangzhou"] -> ["ettes-power","fengfa-taizhou","haitai-weifang","kaihua-genset","kangwo-guangdong","taihai-taizhou"]
+A	build-mat	engines		KTA50D(M1)			["mecca-power"]
+A	build-mat	engines		KTA50D(M2)			["mecca-power"]
+A	build-mat	engines		L89CMII211G			["walter-yangzhou"]
+A	build-mat	engines		L89CMII272G			["walter-yangzhou"]
+A	build-doi-ncc	engines		N855DM			["ettes-power","fengfa-taizhou","haitai-weifang","kangwo-guangdong","taihai-taizhou","vantek-jiangsu","walter-yangzhou"] -> ["ettes-power","fengfa-taizhou","haitai-weifang","kangwo-guangdong","taihai-taizhou","vantek-jiangsu"]
+A	build-mat	engines		NT855D(M)			["mecca-power"]
+A	build-doi-ncc	engines		NT855DM			["kaihua-genset","taihai-taizhou","walter-yangzhou","yanfa-yancheng"] -> ["kaihua-genset","taihai-taizhou","yanfa-yancheng"]
+A	build-mat	engines		QSK60D(M)			["mecca-power"]
+
+phan	nguon	id	can_1717	can_PR	dong_can_sau	dong_doi
+B	bidhist	IB2500393358	-	-		51:3:1000→- Điện áp danh định: 0,6/1kV.
+B	hsmttext	IB2200009054_0	-	-		1282:3:400→- - Quyết định số 10373/QĐ-EVNHCMC ngày 28/12/2012 của Tổng công ty Điện lực Tp.HCM về ban hành quy định tiêu chuẩn cơ sở  ‖ 1363:3:400→- Quy định tiêu chuẩn cơ sở vật tư thiết bị sử dụng cho lưới điện ngầm cấp điện áp từ 0,4 kV đến 22kV
+B	hsmttext	IB2200070865_0	-	-		424:3:1000→- Cấp điện áp U0/U: 0,6/1 kV. ‖ 429:3:1000→- Cấp điện áp U0/U: 0,6/1 kV. ‖ 434:3:1000→- Cấp điện áp U0/U: 0,6/1 kV.
+B	hsmttext	IB2300027073_2	-	-		903:3:1000→- c. Điện áp cách điệ: 0.6/1.0 kV
+B	hsmttext	IB2300046186_0	-	-		374:3:400→- - Quyết định số 10373/QĐ-EVNHCMC ngày 28/12/2012 của Tổng công ty Điện lực Tp.HCM về ban hành quy định tiêu chuẩn cơ sở  ‖ 455:3:400→- Quy định tiêu chuẩn cơ sở vật tư thiết bị sử dụng cho lưới điện ngầm cấp điện áp từ 0,4 kV đến 22kV
+B	hsmttext	IB2300050730_0	3:400	-		255:3:400→- - Quyết định số 10373/QĐ-EVNHCMC ngày 28/12/2012 của Tổng công ty Điện lực Tp.HCM về ban hành quy định tiêu chuẩn cơ sở  ‖ 336:3:400→- Quy định tiêu chuẩn cơ sở vật tư thiết bị sử dụng cho lưới điện ngầm cấp điện áp từ 0,4 kV đến 22kV
+B	hsmttext	IB2300063230_0	3:400	-		336:3:400→- - Quyết định số 10373/QĐ-EVNHCMC ngày 28/12/2012 của Tổng công ty Điện lực Tp.HCM về ban hành quy định tiêu chuẩn cơ sở  ‖ 417:3:400→- Quy định tiêu chuẩn cơ sở vật tư thiết bị sử dụng cho lưới điện ngầm cấp điện áp từ 0,4 kV đến 22kV
+B	hsmttext	IB2300088957_0	-	-		103:3:1000→- pháp đùn ép với điện áp định mức từ 1kV tới 36 kV.
+B	hsmttext	IB2300089150_0	-	-		344:3:1000→- 2 Điện áp danh định 0,6/1kV ‖ 362:3:1000→- 2 Điện áp danh định 0,6/1kV ‖ 380:3:1000→- 2 Điện áp danh định 0,6/1kV
+B	hsmttext	IB2300089882_0	-	-		41:3:1000→- Tủ đóng cắt xoay chiều vỏ kim loại và thiết bị đóng cắt điện áp định mức từ 1kV đến 52kV
+B	hsmttext	IB2300224940_0	-	-		92:3:1000→- với điện áp định mức từ 1kV tới 36 kV có chống thấm. ‖ 100:3:1000→- pháp đùn ép với điện áp định mức từ 1kV tới 36 kV.
+B	hsmttext	IB2300228168_5	-	-		2347:3:1000→- • Cấp điện áp Uo/U: 0,6/1 kV. ‖ 2372:3:1000→- • Cấp điện áp Uo/U: 0,6/1 kV.
+B	hsmttext	IB2300236144_0	3:380	3:380	Máy lắp vỏ chống ồn đồng bộ, 3 pha, điện áp 220/380V, tần số 50Hz, động cơ diesel.	467:3:1000→- 2 | Cấp điện áp 0,6/1 kV Đạt Không đạt
+B	hsmttext	IB2300238745_0	3:1000	-		2880:3:1000→- ▪ Điện áp định mức: 0,6/1kV
+B	hsmttext	IB2300305099_0	-	-		69:3:1000→- điện áp định mức từ 1kV đến 52kV ‖ 320:3:1000→- TCVN 5935-1 : 2013 (IEC 60502-2) dùng cho điện áp danh định từ 1kV đến 30kV. ‖ 324:3:1000→- dùng cho điện áp danh định từ 1kV đến 30kV.
+B	hsmttext	IB2300305637_0	3:10500	3:10500	+ Điện áp đầu cực: U = 10,5 kV	1321:3:10500→- Vệ sinh bảo dưỡng máy biến điện áp 6,3-10,5kV
+B	hsmttext	IB2300340905_0	-	-		221:3:1000→- hoặc tương đương với hàng Cấp điện áp 0,6/1kV
+B	hsmttext	IB2300347693_0	-	-		450:3:1000→- 11 Cấp điện áp 0,6/1 kV
+B	hsmttext	IB2400030643_0	-	-		1177:3:1000→- 9.12 | Cấp điện áp 0,6/ 1kV
+B	hsmttext	IB2400031211_2	-	-		313:3:1000→- Điện áp danh định: 0,6/1kV ‖ 402:3:1000→- Điện áp danh định: 0,6/1kV
+B	hsmttext	IB2400095756_0	3:3000	-		107:3:3000→- Điện áp làm việc 3kV-40.5kV
+B	hsmttext	IB2400101857_2	-	-		2807:3:1000→- Trên mặt ngoài của lớp vỏ bọc bên ngoài, cách khoảng 01 mét phải được in nổi dòng chữ : Cấp điện áp “0,6/1kV-XLPE(EPR)”+ ‖ 2994:3:1000→- Trên mặt ngoài của lớp vỏ bọc bên ngoài, cách khoảng 01 mét phải được in nổi dòng chữ : Cấp điện áp “0,6/1kV-XLPE(EPR)”+ ‖ 3058:3:1000→- + Điện áp định mức : 0,6/1 kV ‖ 3120:3:1000→- Trên mặt ngoài của lớp vỏ bọc bên ngoài, cách khoảng 01 mét phải được in nổi dòng chữ: Cấp điện áp “0,6/1 kV-XLPE (EPR)” ‖ 3382:3:1000→- Trên mặt ngoài của lớp vỏ bọc bên ngoài, cách khoảng 01 mét phải được in nổi dòng chữ: Cấp điện áp “0,6/1 kV-XLPE (EPR)”
+B	hsmttext	IB2400101857_3	-	-		2352:3:1000→- + Điện áp định mức : 0,6/1 kV ‖ 2451:3:1000→- Trên mặt ngoài của lớp vỏ bọc bên ngoài, cách khoảng 01 mét phải được in nổi dòng chữ: Cấp điện áp “0,6/1 kV-XLPE (EPR)” ‖ 2906:3:1000→- Trên mặt ngoài của lớp vỏ bọc bên ngoài, cách khoảng 01 mét phải được in nổi dòng chữ: Cấp điện áp “0,6/1 kV-XLPE(EPR)”+ ‖ 2960:3:1000→- Quy cách kỹ thuật này được áp dụng cho cáp xoắn treo hạ thế điện áp làm việc đến 0,6/1 kV.
+B	hsmttext	IB2400129388_0	3:3000	-		150:3:3000→- Điện áp làm việc 3kV-40.5kV
+B	hsmttext	IB2400168837_0	-	-		2305:3:10500→- Vệ sinh bảo dưỡng máy biến điện áp 6,3-10,5kV ‖ 3003:3:10500→- Vệ sinh bảo dưỡng máy biến điện áp 6,3-10,5kV
+B	hsmttext	IB2400224179_4	-	-		2148:3:1000→- 8 Điện áp danh định 0,6/1 kV ‖ 2166:3:1000→- 8 Điện áp danh định 0,6/1 kV
+B	hsmttext	IB2400258097_0	-	-		951:3:1000→- - Cấp điện áp Uu/U: 0,6/1 kV. ‖ 962:3:1000→- - Cấp điện áp Uy/U: 0,6/1 kV. ‖ 973:3:1000→- - Cấp điện áp Uø/U: 0,6/1 kV.
+B	hsmttext	IB2400258597_0	-	-		913:3:1000→- - Cp điện áp Uu/U: 0,6/1 kV. ‖ 920:3:1000→- - Cấp điện áp Uo/U: 0,6/1 kV.
+B	hsmttext	IB2400270154_0	-	-		549:3:1000→- 10. |Cấp điện áp 0.6/1kV
+B	hsmttext	IB2400281653_1	3:1000	-		1777:3:1000→- 43 Dây điện CVV 2x4mm2 m − Cấp điện áp Uo/U: 0,6/1 kV. ‖ 2050:3:1000→- − Cấp điện áp Uo/U: 0,6/1 kV.
+B	hsmttext	IB2400303471_0	-	-		423:3:1000→- - Điện áp định mức: 0.6/1kV
+B	hsmttext	IB2400324041_2	-	-		2019:3:1000→- 3 Cấp điện áp U0/U 0.6/1KV Bắt Buộc
+B	hsmttext	IB2400348479_0	3:1000	-		151:3:1000→- Điện áp danh định 0,6/1 kV; nhiệt độ làm việc dài hạn cho phép tối đa 70 độ C ‖ 157:3:1000→- Điện áp danh định 0,6/1 kV; nhiệt độ làm việc dài hạn cho phép tối đa 70 độ C
+B	hsmttext	IB2400352866_0	-	-		668:3:1000→- 10 |Cấp điện áp (điện áp danh định) |0,6/1kV
+B	hsmttext	IB2400389666_0	-	-		179:3:1000→- 6 Điện áp danh định 0,6/1kV
+B	hsmttext	IB2400446772_0	-	-		50:3:1000→- điện áp định mức từ 1kV đến 52kV.
+B	hsmttext	IB2400446772_1	-	-		1184:3:1000→- với điện áp định mức từ 1kV đến 52kV.
+B	hsmttext	IB2400452091_0	3:1000	-		34:3:1000→- Điện áp danh định 0,6/1 kV; nhiệt độ làm việc dài hạn cho phép tối đa 70 độ C ‖ 40:3:1000→- Điện áp danh định 0,6/1 kV; nhiệt độ làm việc dài hạn cho phép tối đa 70 độ C
+B	hsmttext	IB2500025236_1	3:1000	-		2294:3:1000→- - Điện áp hoạt động: 0.6/1 kV
+B	hsmttext	IB2500056085_0	-	-		2329:3:1000→- 6,4 Cấp điện áp 0,6/1 kV
+B	hsmttext	IB2500061368_0	-	-		390:3:1000→- - Cấp điện áp: 0,6/1kV ‖ 406:3:1000→- - Cấp điện áp: 0,6/1kV ‖ 423:3:1000→- 3 | Cap đồng CXV 3x240+1x150mm?; - Cấp điện áp: 0,6/1kV ‖ 443:3:1000→- - Cấp điện áp: 0,6/1kV ‖ 453:3:1000→- - Cấp điện áp: 0,6/1kV ‖ 470:3:1000→- - Cấp điện ap: 0,6/1kV
+B	hsmttext	IB2500143055_0	3:1000	-		423:3:1000→- Cấp điện áp: 0.6/1kV
+B	hsmttext	IB2500198948_0	-	-		230:3:1000→- Điện áp 0.6/1 KV. ‖ 234:3:1000→- Điện áp danh định: 0,6/1 kv.
+B	hsmttext	IB2500311404_1	-	-		2093:3:1000→- mm²; rated voltage 0.6/1 kV
+B	hsmttext	IB2500327119_0	-	-		453:3:1000→- Điện áp danh định: 0.6/1kV ‖ 460:3:1000→- Điện áp danh định: 0.6/1kV
+B	hsmttext	IB2500344109_0	3:10500	-		1348:3:10500→- Vệ sinh bảo dưỡng máy biến điện áp 6,3-10,5kV
+B	hsmttext	IB2500353129_1	3:1000	-		2404:3:1000→- - Điện áp hoạt động: 0.6/1 kV
+B	hsmttext	IB2500360434_1	-	-		1236:3:1000→- Quy cách kỹ thuật này được áp dụng cho cáp xoắn treo hạ thế điện áp làm việc đến 0,6/1 KV
+B	hsmttext	IB2500364714_0	-	-		500:3:1000→- - Cu/XLPE/PVC/DSTA/PVC 3x35+1x25mm2 , điện áp 0,6/1kV, dài 115m ‖ 501:3:1000→- - Cu/XLPE/PVC/DSTA/PVC 3x25+1x16mm2 , điện áp 0,6/1kV, dài 180m
+B	hsmttext	IB2500441397_16	-	-		2049:3:6000→- D4.421 | Hộp nối cáp khô điện áp 3 - 6kV | Đơn vị tính 1 đầu cáp (3 pha); Trường hợp <= 2pha ĐMx0,8 | D ‖ 2085:3:15000→- D4.422 | Hộp nối cáp khô điện áp 10 - 15kV | Đơn vị tính 1 đầu cáp (3 pha); Trường hợp <= 2pha ĐMx0,8 | D ‖ 2121:3:6000→- D4.423 | Hộp nối cáp dầu điện áp 3 - 6kV | D ‖ 2213:3:15000→- D4.424 | Hộp nối cáp dầu điện áp 10 - 15kV | Đơn vị tính 1 đầu cáp (3 pha); Trường hợp <= 2pha ĐMx0,8 | D
+B	hsmttext	IB2500441397_25	-	-		2390:3:1000→- Đặc tính kỹ thuật này được áp dụng cho cáp xoắn treo hạ thế điện áp làm việc đến 0,6/1 KV.
+B	hsmttext	IB2500474495_0	-	-		157:3:1000→- + Cáp động lực chống cháy, ruột đồng, cấp điện áp 0,6/1kV, ‖ 159:3:1000→- + Cáp động lực chống cháy, ruột đồng, cấp điện áp 0,6/1kV, ‖ 161:3:1000→- + Dây điều khiển chống cháy, cấp điện áp 0,6/1kV, 4 lõi tiết ‖ 164:3:1000→- + Dây tiếp địa, ruột đồng, cấp điện áp 0,6/1kV, 1 lõi tiết diện
+B	hsmttext	IB2600041157_0	-	-		260:3:1000→- - Điện áp danh định: 0.6/1kV ‖ 266:3:1000→- - Điện áp danh định: 0.6/1kV
+B	hsmttext	IB2600157125_0	3:10500	-		754:3:10500→- 1.3 Vệ sinh bảo dưỡng máy biến điện áp 6,3-10,5kV Máy 1 pha 12.00
+B	hsmttext	IB2600164177_0	-	-		378:3:1000→- Điện áp danh định: 0.6/1kV ‖ 383:3:1000→- Điện áp danh định: 0.6/1kV ‖ 789:3:1000→- Điện áp danh định: 0.6/1kV ‖ 796:3:1000→- Điện áp danh định: 0.6/1kV
+B	hsmttext	IB2600173566_0	-	-		135:3:1000→- - Điện áp danh định: 0.6/1kV ‖ 143:3:1000→- - Điện áp danh định: 0.6/1kV
+B	hsmttext	IB2600252022_0	-	-		91:3:1000→- +Điện áp sử dụng: 0,6/1KV ‖ 225:3:1000→- +Điện áp sử dụng: 0,6/1KV
+B	hsmttext	IB2600309163_0	-	-		792:3:1000→- 4 Điện áp danh định: 0,6/1 kV
+B	hsmttext	IB2600337089_0	3:1000	-		32:3:1000→- Điện áp: 0.6/1KV ‖ 57:3:1000→- Điện áp: 0.6/1KV ‖ 72:3:1000→- Điện áp: 0.6/1KV
+B	hsmttext	IB2600341462_4	-	-		217:3:1000→- - Điện áp danh nghĩa: 03 Tối thiểu 0,6/1kV ‖ 240:3:1000→- Hu - Điện áp danh nghĩa: Tối thiểu 0,6/1kV ‖ 256:3:1000→- - Điện áp danh nghĩa: Tối thiểu 0,6/1kV ‖ 273:3:1000→- - Điện áp danh nghĩa: Tối thiểu 0,6/1kV
+B	hsmttext	IB2600450087_0	1:220	1:220	1.5 Điện áp định mức 220V	539:3:1000→- 4 | Cấp điện áp 0,6/1kV
+B	hsmttext	IB2600450900_0	1:220	1:220	1.5 lĐiện áp định mức 220V	710:3:1000→- 4 |Cấp điện áp 0,6/1kV
+B	hsmttext	IB2600464766_7	-	-		1384:3:1000→- 1 Điện áp định mức 0,6/1 kV
+B	hsmttext	IB2600511162_0	-	-		3576:3:1000→- điện áp: 0.6/1 kV.
+B	hsmttext	IB2600591659_0	-	-		1812:3:6000→- Máy biến điện áp khô điện áp 6kV÷21kV
+B	hsmtgoi	IB2300238745	3:1000	-		
+B	hsmtgoi	IB2400281653	3:1000	-
+
+# top 30 PR A ↔ main cafd1f07: mọi dòng vào / ra + lý do
+luot	vao_ra	hang	diem_goc	diem_nhanh	diem30_goc	diem30_nhanh	loai	dong
+IB2200067764#0	ra	29	371	363	368	368	đổi điểm 371 → 363	kaihua-genset|NT855DM|||CCFJ150JW|188|150|NT855DM|2300X800X1670|1750
+IB2200067764#0	vao	30	368	368	368	368	điểm y nguyên, đổi hạng do dòng khác	ettes-power|6CTA83G|||EC200|144|180|160|200|6CTA83G|180/241|6L|83|2480*880*1650|1850|
+IB2300100202#0	ra	30	724	716	724	717	đổi điểm 724 → 716	yongcai-elecmama|6BTA59GM100|UCM274E||CCFJ90JWDC|90|113|DCEC|6BTA59GM100|100KW|6|2245|MPH904|UCM274E
+IB2300100202#0	vao	30	717	717	724	717	điểm y nguyên, đổi hạng do dòng khác	aosif|QSB59G30|||AC125I|112/90|125/100|QSB59G30|277|6L|59|
+IB2300204696#0	ra	15	79		66	66	mất khỏi all (dòng của trang bị bỏ)	walter-yangzhou|B59CMII156G|||CCFJ100JW|100|125|50/400|B59CMII156G|115/1500|6|102*120|59|213|2200*800*1300|1100
+IB2300276270#0	ra	29	694	686	687	687	đổi điểm 694 → 686	kaihua-genset|6CT83GM115|||CCFJ90JW|113|90|6CT83GM115|2140X810X1360|1300
+IB2300276270#0	vao	30	687	687	687	687	điểm y nguyên, đổi hạng do dòng khác	yunding-jiangsu|QSB39G39|||YDK90GF|90|1125|162|QSB39G39|4|102*120|39|11|203|2000*900*1400|1100
+IB2300301211#0	ra	29	724	716	724	716	đổi điểm 724 → 716	yongcai-elecmama|6BTA59GM100|UCM274E||CCFJ90JWDC|90|113|DCEC|6BTA59GM100|100KW|6|2245|MPH904|UCM274E
+IB2300301211#0	ra	30	724	716	724	716	đổi điểm 724 → 716	uleengen|6BTA59GM100|MPH904||CCFJ90C|90|1125|6BTA59GM100|100|6|102*120|59|164|202|1500|MPH904|2000*850*1550|1000
+IB2300301211#0	vao	29	717	717	724	716	điểm y nguyên, đổi hạng do dòng khác	aosif|QSB59G30|||AC125I|112/90|125/100|QSB59G30|277|6L|59|
+IB2300301211#0	vao	30	716	716	724	716	điểm y nguyên, đổi hạng do dòng khác	voltgent|QSB59G30|||VC1255S3|125|100|113|90|CUMMINS|QSB59G30|[EN][RU][ES][PT]
+IB2300356147#0	ra	24	219	211	212	211	đổi điểm 219 → 211	yongcai-elecmama|6BTA59GM100|UCM274D||CCFJ75JWDC|75|94|DCEC|6BTA59GM100|100KW|6|1871|MPH754|UCM274D
+IB2300356147#0	vao	30	211	211	212	211	điểm y nguyên, đổi hạng do dòng khác	eastern-lion-fuan|WJ65TD8|EL224G||GF/GFSWX68|68|85|76|95|WJ65TD8/1500|84924|EL224G|68|SMARTGEN6120|DETAIL
+IB2300390432#0	ra	17	383		277	269	mất khỏi all (dòng của trang bị bỏ)	walter-yangzhou|B39CMII82G|||CCFJ50JW|50|625|50/400|B39CMII82G|60/1500|4|102*102|39|106|1800*900*1400|960
+IB2300390432#0	vao	30	269	269	277	269	điểm y nguyên, đổi hạng do dòng khác	hengke-jiangsu|1103A33TG2||额定功率:50(KW)
+IB2400156683#0	ra	28	419	411	416	416	đổi điểm 419 → 411	yongcai-elecmama|6BTA59GM100|UCM274D||CCFJ75JWDC|75|94|DCEC|6BTA59GM100|100KW|6|1871|MPH754|UCM274D
+IB2400156683#0	vao	20	435	435	416	416	điểm y nguyên, đổi hạng do dòng khác	bobig-power|R6105ZD|BW274C||BWT103|75|94|83|103|R6105ZD|84|BW274C|2200*720*1500|2850*1040*1400
+IB2400389856#0	ra	24	637		510	499	mất khỏi all (dòng của trang bị bỏ)	mecca-power|6CT83GM115|||CCFJ96|132|106|120|96|6CT83GM115|29|6L|83|E|2080*900*1360|1650
+IB2400389856#0	vao	30	499	499	510	499	điểm y nguyên, đổi hạng do dòng khác	gb-power|TD226B6D|UCI274C||MODEL|GBD100|STANDBYPOWER(50HZ)|88KW/110KVA|PRIMEPOWER(50HZ)|80KW/100KVA|ENGINE|DEUTZTD226B6D|ALTERNATOR|STAMFORD
+IB2500553750#0	ra	22	128		-150	65	mất khỏi all (dòng của trang bị bỏ)	mecca-power|NT855D(M)|||CCFJ180|248|198|225|180|NT855D(M)|47|6L|14|E|2760*1000*1790|2700
+IB2500553750#0	ra	30	-150	-150	-150	65	điểm y nguyên, đổi hạng do dòng khác	eastern-lion-fuan|1506AE88TAG2L|EL274J||GFSP256|184|230|204|256|1506AE88TAG2L|112299|EL274J|184|SMARTGEN6120|DETAIL
+IB2500553750#0	vao	25	94	86	-150	65	đổi điểm 94 → 86	taihai-taizhou|N855DM|||CCFJ180J|180/225|N855DM|6L|140/152|14|2860*1300*1850|3100
+IB2500553750#0	vao	30	65	65	-150	65	điểm y nguyên, đổi hạng do dòng khác	mecca-power|QSB7G9|||MC220C|160|200|176|220|QSB7G9|
+IB2600487332#0	ra	29	724	716	724	716	đổi điểm 724 → 716	yongcai-elecmama|6BTA59GM100|UCM274E||CCFJ90JWDC|90|113|DCEC|6BTA59GM100|100KW|6|2245|MPH904|UCM274E
+IB2600487332#0	ra	30	724	716	724	716	đổi điểm 724 → 716	uleengen|6BTA59GM100|MPH904||CCFJ90C|90|1125|6BTA59GM100|100|6|102*120|59|164|202|1500|MPH904|2000*850*1550|1000
+IB2600487332#0	vao	29	717	717	724	716	điểm y nguyên, đổi hạng do dòng khác	aosif|QSB59G30|||AC125I|112/90|125/100|QSB59G30|277|6L|59|
+IB2600487332#0	vao	30	716	716	724	716	điểm y nguyên, đổi hạng do dòng khác	voltgent|QSB59G30|||VC1255S3|125|100|113|90|CUMMINS|QSB59G30|[EN][RU][ES][PT]

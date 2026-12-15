@@ -1,0 +1,7 @@
+- 15/12/2026 ~09:05 UTC: XONG cả hai PR. Không merge, ngừng đẩy.
+- PR A #1764 `claude/bo-trang-tau-mecca-walter` (base main) SHA chốt 2fd646b2: bỏ trang tàu mecca n190 + walter n116 (79 bản ghi mất, NCC khác 0).
+- PR B #1765 `claude/dien-ap-cap-uo-u` CHỒNG #1717 (base `claude/dien-ap-hsmt` @ 2d17a749, #1717 chưa merge) SHA chốt b57ab650: cáp Uo/U + dải kV chỉ tính xung đột.
+- CI xanh trên đúng hai SHA (#1764: suppliers / spec-diff / web / khong-cat-chu / server; #1765: suppliers / server). Lần 1 của #1764 (02e4d4b1) đỏ 2 test, đã sửa.
+- Top 30: #1764 ↔ main cafd1f07: 11 lượt đổi tập, 27 dòng vào / ra, giải thích hết. #1765 ↔ #1717: 0 lượt đổi (giống từng byte).
+- Quét mọi chữ HSMT cho #1765: bidhist 0 đổi; hsmttext 16 chữ đổi, đều thành không chấm.
+- Báo cáo nghiem-thu/tau-va-dien-ap-cap.md (+ .tsv). Câu hỏi cau-hoi/tau-va-dien-ap-cap.md: C1 (các trang Marine khác), C2 (26 chữ hsmttext còn không chấm); không chặn.
