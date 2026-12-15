@@ -1,7 +1,8 @@
 # on-ap-on-tan-sua (phiên con viết mã, C1–C4 Khoa duyệt 15/12/2026)
 
-- 2026-12-15 ~10:20 UTC: ĐANG ĐO top 30. Mã xong, PR nháp: #1770 (A = C1 + C2 + C3, `feat/on-ap-on-tan` d7e44c3b) · #1771 (B = C4, chồng A, `feat/on-ap-on-tan-doc` 19a14d28). Không merge.
-- main nhận #1701 giữa chừng → đo lại trên main 5cdae0dc (bidhist 15/12 09:28Z, chung một tệp): main ↔ A ↔ B đang chạy.
-- Đã kiểm: A bản ghi / modelFacts / doc bản chuẩn giống từng byte main (238.157 mục, đo trên gốc 0d20f2ee); B verify 0 lỗi, quality --check đạt.
-- Bị từ chối quyền: `git push --force-with-lease` nhánh A (sau rebase lên main mới) — không lách; thay bằng commit gộp main (cây trùng bản rebase). Nhánh B đã force-push được trước đó rồi gộp lại cho khớp A.
-- Báo cáo (khi xong): nghiem-thu/on-ap-on-tan-sua.md (+ .tsv); câu hỏi: cau-hoi/on-ap-on-tan-sua.md.
+- 2026-12-15 ~12:00 UTC: XONG. Không merge, PR nháp chờ điều phối.
+- PR A #1770 `feat/on-ap-on-tan` **d7e44c3b** (C1 + C2 + C3); PR B #1771 `feat/on-ap-on-tan-doc` **6b702753** (C4, chồng A). CI xanh cả hai (suppliers / web / server / spec-diff / khong-cat-chu). Gộp main sạch.
+- Top 30 đo trên main 5cdae0dc (bidhist 15/12 09:28Z): A 86 lượt đổi tập / 20 chỉ thứ tự; B (so với A) 57 / 12. Mọi dòng đổi giải thích được (Δ khớp 100 %). main đã tiến ≥ 10 PR sau 5cdae0dc (#1696 Perkins…): nên đo lại trước khi merge.
+- Bản ghi / fact / doc: main ↔ A giống từng byte; B chỉ thêm (fg-wilson iso8528, kaihua vreg `rowOnly`, dòng lưu 304 bảng).
+- Báo cáo: nghiem-thu/on-ap-on-tan-sua.md (+ .tsv). Câu chờ Khoa: cau-hoi/on-ap-on-tan-sua.md C1–C4, không chặn.
+- Bị từ chối quyền: force-push nhánh A sau rebase. Không lách, thay bằng commit gộp main (cây trùng bản đã đo).
