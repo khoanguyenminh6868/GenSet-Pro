@@ -23,7 +23,7 @@ function page(server = { publicKey: LINK }) {
   class FileReader { readAsDataURL(b) { b.arrayBuffer().then((a) => { this.result = "data:;base64," + Buffer.from(a).toString("base64"); this.onload(); }); } }
   const w = { XMLHttpRequest, HTMLAnchorElement, URL: U, Blob, FileReader, Event, ProgressEvent: Event, Response, ArrayBuffer, Map, JSON, Promise, Error, TypeError, Object, String,
     location: { href: "https://muasamcong.mof.gov.vn/web/guest/x", origin: "https://muasamcong.mof.gov.vn" }, document: new EventTarget(),
-    fetch: async (u, i) => { calls.push(["fetch", String(u), i?.body]); return { status: 200, json: async () => server }; },
+    fetch: async (u, i) => { calls.push(["fetch", String(u), i?.body]); return { status: 200, json: async () => server, text: async () => JSON.stringify(server) }; },
     ReactNativeWebView: { postMessage: (s) => posts.push(JSON.parse(s)) } };
   w.window = w; vm.createContext(w); vm.runInContext(BRIDGE, w);
   return { w, posts, calls, clicked };
@@ -39,15 +39,27 @@ test("XHR tới Agent: lấy link công khai, giao cho app, trang nhận 200 r�
   const a = new p.w.HTMLAnchorElement(); a.attrs.download = "x.pdf"; a.href = p.w.URL.createObjectURL(new Blob([r.x.response]));
   a.click(); assert.deepEqual(p.clicked, []); assert.equal(p.posts.length, 1);
 });
-test("máy chủ không cho link: trang nhận lỗi, app báo lỗi", async () => {
+test("máy chủ không cho link: thử lại 5 lần, trang nhận lỗi, app báo lỗi kèm lời máy chủ", async () => {
   const p = page({ success: false });
+  p.w.setTimeout = (f) => setTimeout(f, 0); // bỏ thời gian chờ giữa các lần thử
   assert.equal((await xhr(p.w, `${AGENT}?fileId=${ID}`)).ok, false);
-  assert.equal(p.posts[0].type, "error");
+  assert.equal(p.calls.filter((c) => c[0] === "fetch").length, 5);
+  assert.equal(p.posts[0].type, "error"); assert.match(p.posts[0].message, /HTTP 200: \{"success":false\}/);
 });
 test("chức năng khác của Agent (ký số, nộp thầu): báo cần máy tính, không gọi gì", async () => {
   const p = page();
   assert.equal((await xhr(p.w, "http://localhost:1234/api/sign")).ok, false);
   assert.deepEqual(p.posts, [{ type: "unsupported", path: "/api/sign" }]); assert.equal(p.calls.some((c) => c[0] === "fetch"), false);
+});
+test("danh sách tab Hồ sơ mời thầu (lcnt_tbmt_hsmt): ghi phản hồi để báo khi máy chủ không trả tệp", () => {
+  const hsmt = (text) => {
+    const p = page(), x = new p.w.XMLHttpRequest();
+    x.open("POST", "/o/egp-portal-contractor-selection-v2/services/lcnt_tbmt_hsmt?token=abc"); x.send("{}");
+    x.status = 200; x.responseText = text; x.dispatchEvent(new Event("loadend"));
+    return p.w.__vnegpHsmt;
+  };
+  assert.equal(JSON.stringify(hsmt('{"success":false}')), JSON.stringify({ status: 200, files: false, said: '{"success":false}' }));
+  assert.equal(hsmt('{"bidoInvitationFiles":[{"fileId":"x","fileName":"Bản vẽ.pdf"}]}').files, true);
 });
 test("XHR và fetch khác đi nguyên như cũ; fetch tới Agent cũng được đổi", async () => {
   const p = page();

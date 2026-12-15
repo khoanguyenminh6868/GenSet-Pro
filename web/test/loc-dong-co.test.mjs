@@ -24,7 +24,9 @@ test("làm mát: nước (két nước) / không khí; ô hai môi chất là Kh
   const cases = { Water: ["water"], "水冷": ["water"], "Forced Water Cooling Cycle": ["water"], Radiator: ["water"], "Liquid (water + 50% glycol)": ["water"], "wassergekühlt": ["water"],
     "整体自带风扇闭式 循环水冷": ["water"], "Air cooled": ["air"], "风冷": ["air"], "air-water": ["khac"], "OIL TO AIR & AIR TO AIR": ["khac"], "1 Pump / 2 Loop Cooling System": ["khac"],
     // soát #1668 điểm 2: cụm intercooler / aftercooler không đẩy ô sang Khác.
-    "Water-cooled, turbocharged, air to air intercooled": ["water"], "Radiator cooled, air-to-air aftercooler": ["water"], "Air to air charge cooled": ["khac"] };
+    "Water-cooled, turbocharged, air to air intercooled": ["water"], "Radiator cooled, air-to-air aftercooler": ["water"], "Air to air charge cooled": ["khac"],
+    // sua-nho-1512-2 PR 2: "charge air cooled" là làm mát khí nạp, bỏ trước khi đọc (Hyundai P126TI).
+    "Jacket Water and Charge Air Cooled": ["water"], "Water cooled, charge-air cooler": ["water"], "Charge Air Cooled": ["khac"] };
   for (const [t, want] of Object.entries(cases)) assert.deepEqual(L.coolOf(t), want, t);
 });
 
