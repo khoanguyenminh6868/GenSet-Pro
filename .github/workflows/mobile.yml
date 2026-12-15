@@ -35,7 +35,8 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: npm test
       - run: npx expo prebuild --platform android --no-install
-      - run: ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a,x86_64 --no-daemon -q
+      - name: Build APK (thử lại khi kho plugin Gradle trục trặc, đã gặp 15/12/2026)
+        run: for i in 1 2 3; do ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a,x86_64 --no-daemon -q && exit 0; echo "build hỏng lần $i, thử lại"; sleep 30; done; exit 1
         working-directory: mobile/android
       - name: Tách bản cho điện thoại (bỏ x86_64 của máy ảo, ký lại cùng khoá)
         run: |
@@ -55,24 +56,8 @@ jobs:
         timeout-minutes: 20
         shell: bash {0}
         run: |
-          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules
-          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
-          mkdir -p shots "$HOME/.android/avd"
-          export ANDROID_AVD_HOME="$HOME/.android/avd" # avdmanager và emulator phải nhìn cùng một chỗ
-          SDK=$ANDROID_HOME; IMG="system-images;android-35;google_apis;x86_64"
-          yes | $SDK/cmdline-tools/latest/bin/sdkmanager --install "$IMG" emulator platform-tools > /dev/null
-          echo no | $SDK/cmdline-tools/latest/bin/avdmanager create avd -n t -k "$IMG" -d pixel_7
-          nohup $SDK/emulator/emulator -avd t -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -memory 4096 > shots/emu.log 2>&1 &
-          EMU=$!
-          A=$SDK/platform-tools/adb
-          # Máy ảo chết hoặc không lên thì dừng ngay kèm log, không ngồi chờ thiết bị.
-          for i in $(seq 1 100); do
-            [ "$(timeout 10 $A shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && UP=1 && break
-            kill -0 $EMU 2>/dev/null || { echo "Máy ảo thoát sớm"; break; }
-            [ $((i % 5)) = 0 ] && echo "$(date +%T) chờ máy ảo khởi động, lượt $i/100"
-            sleep 4
-          done
-          [ "$UP" = 1 ] || { echo "Máy ảo không khởi động"; tail -40 shots/emu.log; ls -la "$ANDROID_AVD_HOME"; exit 1; }
+          bash test/start-emulator.sh || exit 1
+          A=$ANDROID_HOME/platform-tools/adb
           timeout 180 $A install may-ao.apk || exit 1
           python3 test/android_e2e.py $A; RC=$?; timeout 30 $A logcat -d > shots/logcat.txt
           [ $RC = 0 ] || exit $RC
@@ -80,6 +65,32 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: android-shots, path: mobile/shots }
+
+  # Bản script (web/vnegp.user.js) trên Firefox Android thật + Violentmonkey: tải tệp của một gói thật vào thư mục Download.
+  firefox:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Firefox Android + Violentmonkey trên máy ảo
+        timeout-minutes: 30
+        shell: bash {0}
+        run: |
+          bash test/start-emulator.sh || exit 1
+          A=$ANDROID_HOME/platform-tools/adb
+          V=$(curl -sf https://product-details.mozilla.org/1.0/mobile_versions.json | jq -r .version); echo "Firefox Android $V"
+          curl -sfL -o ff.apk "https://archive.mozilla.org/pub/fenix/releases/$V/android/fenix-$V-android-x86_64/fenix-$V.multi.android-x86_64.apk" || exit 1
+          curl -sfL -o vm.xpi https://addons.mozilla.org/firefox/downloads/latest/violentmonkey/latest.xpi || exit 1
+          timeout 300 $A install ff.apk || exit 1
+          $A shell am set-debug-app --persistent org.mozilla.firefox # geckodriver điều khiển được bản phát hành
+          (cd ../web && nohup python3 -m http.server 8765 > /dev/null 2>&1 &); $A reverse tcp:8765 tcp:8765 # script của PR này
+          nohup $GECKOWEBDRIVER/geckodriver --port 4444 > shots/geckodriver.log 2>&1 &
+          sleep 3
+          cd test && python3 firefox_e2e.py $A 4444 ../vm.xpi http://localhost:8765/vnegp.user.js; RC=$?; cd ..
+          timeout 30 $A logcat -d > shots/logcat.txt; exit $RC
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: firefox-shots, path: mobile/shots }
 
   ios:
     if: github.event_name == 'workflow_dispatch' || !github.event.repository.private

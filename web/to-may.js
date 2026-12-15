@@ -490,7 +490,10 @@
       notes = [v.duty ? DUTY_VI[v.duty] || v.duty : "", v.connection || "", v.insulation_rise ? `tăng nhiệt ${v.insulation_rise}` : "", v.efficiency_pct != null ? `hiệu suất ${num(v.efficiency_pct)}%` : "",
         v.rpm != null ? `${num(v.rpm)} v/p` : "", v.winding ? `dây quấn ${v.winding}` : "", v.ambient_c != null ? `môi trường ${num(v.ambient_c)} °C` : ""].filter(Boolean);
     } else if (fid === "emission" && Array.isArray(v)) {
-      text = v.map((x) => (x && typeof x === "object" ? [x.scale, x.level].filter((y) => y != null && y !== "").join(" ") : String(x))).join(", ");
+      // Thang null: chữ nguồn giữ ở `word` ("Tier" / "Stage", loc-dong-co-tiep C2) hiện trước mức, KHÔNG gán thang EPA / EU
+      // (Khoa duyệt 15/12/2026, C1 của cau-hoi/loc-dong-co-tiep.md); ghi chú "nguồn không ghi thang tiêu chuẩn" giữ nguyên.
+      const W = { Tier: "Tier", Stage: "Stage" };
+      text = v.map((x) => (x && typeof x === "object" ? [x.scale ?? W[x.word] ?? null, x.level].filter((y) => y != null && y !== "").join(" ") : String(x))).join(", ");
     } else if (fid === "io" && v && typeof v === "object") {
       head = IO_VI[v.kind] || String(v.kind || ""); text = num(v.count);
     } else if (fid === "made_in") {
@@ -645,6 +648,18 @@
     return count + dl(idRows.join("") + rows.map((r) => head(r.f) + `<dd data-tmp="${r.f.id}">${r.own || `<div class="muted small mkno">${esc(MK_NONE)}</div>`}${r.n ? nccFold(nccSum(r.n, r.ids, r.one), r.body) : ""}</dd>`).join("")) + emptyFold(none);
   }
 
+  // ---------- tach-dieu-kien (Khoa 15/12/2026, C1 cau-hoi/sua-1742) ----------
+  // Một số công suất mà các mục ghi với một hay nhiều bộ điều kiện (`conds` của GenbidSpecStd.powerOf: mỗi bộ = mức, tốc độ, tần số, gross / net
+  // của một hay nhiều mục, chữ nối ", " ở `powerCond`): mỗi bộ một DÒNG, các phần trong bộ nối " · ", chữ từng phần giữ nguyên. Chỉ chữ
+  // hiển thị (bản chuẩn, Gợi ý, ô lọc không đổi; spec-std.js nằm trong dấu bản chuẩn nên tách ở đây). Không có chữ thì "" (trang thay
+  // bằng câu của nó). Khoa 15/12/2026 (C1, C2 cau-hoi/tach-dieu-kien): ô chỉ MỘT bộ cũng xuống dòng như ô nhiều bộ, trang bỏ chữ
+  // "điều kiện:" khỏi ngoặc; giữ "công suất net / gross". → null khi không có bộ nào | [chuỗi], cùng thứ tự `labels`.
+  const COND_PART_SEP = ", ";
+  function condLines(labels) {
+    const xs = Array.isArray(labels) ? labels.map((l) => String(l ?? "")) : [];
+    return xs.length ? xs.map((l) => l.split(COND_PART_SEP).join(" · ")) : null;
+  }
+
   // Số giá trị bản chuẩn mà chi tiết vẽ (mỗi mục một dòng): suppliers/tab-to-may-so.mjs so với số mục của doc trên mọi model.
   const shownCount = (std) => FIELDS.reduce((a, f) => a + itemsOf(f.id, std?.fields?.[f.id]).length, 0);
 
@@ -655,4 +670,5 @@
   Object.assign(api, { lister }); // tang-toc-to-may: dòng riêng như trên
   Object.assign(api, { ctlOf, ctlCands, ctlPick }); // to-may-bdk: dòng riêng như trên
   Object.assign(api, { MK_NONE, MK_NOSPLIT, ENGINE_CAT_KEY, partSplit, partEngineHtml, partSheetVals }); // man-dong-co-3: dòng riêng như trên
+  Object.assign(api, { condLines }); // tach-dieu-kien: dòng riêng như trên
 })(typeof window !== "undefined" ? window : globalThis);
