@@ -93,9 +93,11 @@ test("tờ long-gen / uleengen / mecca: tên tổ máy = tên in trên tờ, s�
     ["UC100GFS 274C  supplier", "UP100GFS 274C  supplier", "UY30GFS 184G  supplier", "UD50GFS TAL-A42-G Leroy-Somer -", "UY200GFS 274K  supplier"]);
   for (const g of ["UC100GFS", "UP100GFS", "UY30GFS", "UY200GFS"]) assert.ok(recsOf("uleengen").some((o) => o.genset === g && o.kind === "engine" && o.other === null), g);
   const cell = (g, k) => ua.find((o) => o.genset === g).specs.find((s) => s.key === k)?.value;
+  // (UY30GFS n1004: tờ gãy dòng "| Exciter Type | Brush" + "less, self-exciting"; ô đã lưu ghép lại theo
+  // sources/uleengen/1004.md, điều phối duyệt 15/12/2026, soát sua-nho-1512-3 C2)
   assert.deepEqual(["UC100GFS", "UP100GFS", "UY30GFS", "UY200GFS"].map((g) => ["altPhase", "ip", "excit", "vreg"].map((k) => cell(g, k)).join(" / ")),
     // (ô ổn áp in hai ký tự riêng PDF U+F0A3 U+F0B1 — "≤±" của phông Symbol — trước "1%": giữ như chữ tờ)
-    ["three / IP23 / Brush less, self-exciting / \uf0a3\uf0b11%", "three / IP23 / Brush less, self-exciting / \uf0a3\uf0b11%", "three / IP23 / Brush / \uf0a3\uf0b11%", "three / IP22 / Brush less, self-exciting / \uf0a3\uf0b11%"]);
+    ["three / IP23 / Brush less, self-exciting / \uf0a3\uf0b11%", "three / IP23 / Brush less, self-exciting / \uf0a3\uf0b11%", "three / IP23 / Brush less, self-exciting / \uf0a3\uf0b11%", "three / IP22 / Brush less, self-exciting / \uf0a3\uf0b11%"]);
   // khoá danh mục: riêng NCC, "274C" chung không có dòng tờ uleengen
   const built = C.build([S.uleengen]);
   assert.deepEqual(built.alternators.filter((e) => e.key.startsWith("uleengen|")).map((e) => `${e.key} ${e.uses.length}`).sort(), ["uleengen|184G 1", "uleengen|274C 2", "uleengen|274K 1"]);
