@@ -36,8 +36,19 @@ export function manualIndex(suppliers = []) {
     if (s?.role !== "controller_maker" || !Array.isArray(s.manualFindings)) continue;
     for (const g of s.manualFindings) { const key = MANUAL_KEYS.get(g.model); if (key && Array.isArray(g.rows)) out.set(key, { ...g, key, supplierId: s.id }); }
   }
+  // Bộ chưa có manual mà datasheet hãng ghi số khe (SHEET_SLOTS): mục không có kết luận chức năng (rows rỗng), chỉ luật khe áp.
+  for (const d of SHEET_SLOTS) {
+    const s = (suppliers || []).find((y) => y?.id === d.supplierId && y.role === "controller_maker");
+    if (s && !out.has(d.key) && (s.specTables || []).some((t) => t.n === d.n)) out.set(d.key, { model: d.model, manual: null, sheet: `datasheet ${d.sheet} [${d.supplierId} ${d.n}]`, rows: [], key: d.key, supplierId: s.id, khe: d.khe });
+  }
   return out;
 }
+// Số khe theo datasheet hãng khi trên máy không có manual (comap-khe-cam C2, Khoa 15/12/2026): InteliNano AMF5 theo tờ [comap 1021], tờ ghi
+// bộ có MỘT khe cắm mô-đun và bảng mô-đun cắm kể ba mô-đun dưới. Tờ không nói cặp nào (một khe: hai mô-đun cắm khe không cắm cùng lúc được).
+// InteliSys Gas: tờ không ghi số khe → không có mục (Khoa giữ như cũ). Test comap-khe-cam.test.mjs kiểm câu và bảng trong tệp nguồn.
+export const SHEET_SLOTS = [
+  { model: "InteliNano AMF5", key: "INTELINANOAMF5", supplierId: "comap", n: 1021, sheet: "InteliNano AMF 5", khe: { so: 1, mo_dun: ["CM-RS232-485", "CM2-4G-GPS", "CM3-Ethernet"] } },
+];
 export const tokensOf = (r) => String(r?.tu_khoa || "").split(";").map((x) => x.trim()).filter(Boolean);
 // Ghi chú "Chưa chắc…" (5 dòng: AMF8 / AMF9 công suất ngược, InteliGen 500 Modbus TCP + SNMP, NTC GC màn hình): cần xác nhận (điều phối 14/12/2026).
 export function rowVerdict(r) {
@@ -181,13 +192,38 @@ const VI = { yes: "có sẵn", module: "cần mô-đun", confirm: "cần xác nh
 // "Mô-đun chọn theo tài liệu hãng, NCC chưa chào", rfqOf hỏi NCC chào kèm), ghi chú "RS232 nằm trên mô-đun CM-RS232-485, không có sẵn trên
 // bộ điều khiển". Giữ nguyên: manual không nêu tên mô-đun / cần dongle / tuỳ cấu hình / "Chưa chắc" → cần xác nhận; mô-đun manual nêu
 // mà không có trong COMM_MODULES (IL-NT RS232-485, IL-NT-S-USB, IB-Lite, CM-Ethernet: chưa có tờ, chưa có mã) → cần xác nhận; phần chỉ
-// gồm 4G / GSM / Internet / Ethernet → luật mô-đun cũ (commModules, tờ mô-đun). Manual không ghi số khe cắm mô-đun: cấu hình cần ≥ 2
-// mô-đun mà một mô-đun do luật này thêm → cần xác nhận, nêu tên các mô-đun (không tính đạt cả hai khi chưa biết số khe).
+// gồm 4G / GSM / Internet / Ethernet → luật mô-đun cũ (commModules, tờ mô-đun). Cấu hình cần ≥ 2 mô-đun: theo khe cắm của manual (slotFit).
 export const MODULE_PORTS = new Set(["RS485", "RS232", "USB", "BMS", "Modbus", "SNMP", "CAN"]);
 // Mô-đun của một dòng manual (`mo_dun`, "A hoặc B" = một trong hai) có trong COMM_MODULES, đúng tên model.
 export const namedModules = (r) => String(r?.mo_dun || "").split(/\s+hoặc\s+|\s*[;,]\s*/).map((x) => x.trim()).flatMap((x) => COMM_MODULES.filter((m) => m.model === x));
 export const portNote = (ks, model) => `${ks.join(", ")} nằm trên mô-đun ${model}, không có sẵn trên bộ điều khiển.`;
-export const SLOT_NOTE = (doc, mods) => `Manual ${doc.manual} không ghi số khe cắm mô-đun: cần NCC xác nhận ${doc.model} cắm được cùng lúc ${mods.join(" + ")}.`;
+// Khe cắm mô-đun (comap-khe-cam, Khoa duyệt 15/12/2026; `khe` của manualFindings). Các mô-đun `models` (tên) cắm cùng lúc vào bộ của `doc`:
+//  "ok"      một mô-đun, hoặc mọi cặp được manual đánh dấu cắm cùng lúc được và không quá số khe;
+//  "no"      quá số khe, hoặc có cặp manual đánh dấu không cắm cùng lúc;
+//  "unknown" manual không ghi số khe, hoặc cặp manual không nêu (mô-đun lạ, InternetBridge-NT đặt ngoài) → cần xác nhận.
+export function slotFit(doc, models = []) {
+  const ms = [...new Set(models)], khe = doc?.khe;
+  if (ms.length < 2) return "ok";
+  if (!khe) return "unknown";
+  const plug = ms.filter((m) => khe.mo_dun.includes(m)), has = (list, a, b) => (list || []).some((p) => p.includes(a) && p.includes(b));
+  const pairs = ms.flatMap((a, i) => ms.slice(i + 1).map((b) => [a, b]));
+  if (plug.length > khe.so || pairs.some(([a, b]) => has(khe.khong_cung, a, b))) return "no";
+  return pairs.every(([a, b]) => has(khe.cung_luc, a, b)) ? "ok" : "unknown";
+}
+// Tài liệu ghi số khe: manual (kèm trang) hoặc datasheet hãng (SHEET_SLOTS).
+const docName = (doc) => (doc.manual ? `Manual ${doc.manual}` : `Theo ${doc.sheet}`);
+export const SLOT_NOTE = (doc, mods) => {
+  const khe = doc.khe, names = mods.join(" + ");
+  if (!khe) return `${docName(doc)} không ghi số khe cắm mô-đun: cần NCC xác nhận ${doc.model} cắm được cùng lúc ${names}.`;
+  const has = `${docName(doc)} ghi ${doc.model} có ${khe.so} khe cắm mô-đun${khe.trang ? ` (trang ${khe.trang})` : ""}`;
+  // Hết khe / cặp không cắm cùng lúc (C1, Khoa 15/12/2026): không đạt.
+  return slotFit(doc, mods) === "no" ? `${has}: không cắm cùng lúc được ${names} nên không đạt với bộ này, cần NCC chọn bộ điều khiển khác hoặc nêu cách đáp ứng khác.`
+    : `${has} nhưng không nói ${names} cắm cùng lúc được: cần NCC xác nhận.`;
+};
+const SLOT_OK = (doc, mods) => `${mods.join(" + ")} cắm cùng lúc được: ${doc.model} có ${doc.khe.so} khe (manual ${doc.manual}, trang ${doc.khe.trang_cung_luc}).`;
+// Phần cần một trong các mô-đun `alts` mà mọi mô-đun đó cùng các mô-đun `inCfg` đều quá khe / không cắm cùng lúc (C1: không đạt).
+export const noSlotFor = (doc, inCfg = [], alts = []) => inCfg.length > 0 && alts.length > 0 && alts.every((m) => !inCfg.includes(m) && slotFit(doc, [...inCfg, m]) === "no");
+const altsOf = (rows) => [...new Set(rows.flatMap((r) => String(r.mo_dun || "").split(/\s+hoặc\s+/)).map((m) => m.trim()).filter(Boolean))];
 // Một phần → { groups: [{ sub, v, rows, mods, how }] } khi MỌI chức năng nó nêu có sẵn hoặc có mô-đun nêu tên, và ít nhất một là cổng Q2
 // qua mô-đun; null thì phần đi luật cũ. how: "yes" có sẵn; "port" cổng Q2 qua mô-đun manual nêu; "sheet" 4G / Ethernet… qua mô-đun manual
 // nêu mà tờ của mô-đun ghi chức năng (modShows, như luật cũ). `modFacts`: key mô-đun → dòng tờ của nó.
@@ -231,9 +267,15 @@ function moduleChecks(parts, doc, { stash, ctl, modFacts }) {
   }
   if (!routed.length) return;
   const have = (ctl?.modules || []).flatMap((m) => COMM_MODULES.filter((y) => y.model === m.model));
-  const chosen = pickModules(routed.map((y) => y.r), have), all = [...new Set([...have, ...chosen].map((m) => m.model))];
-  const slot = chosen.length > 0 && all.length >= 2;
+  const picked = pickModules(routed.map((y) => y.r), have), names = (ms) => [...new Set(ms.map((m) => m.model))];
+  // Quá số khe: giữ mô-đun đã có, thêm mô-đun mới theo số phần nó phục vụ tới khi hết khe; phần của mô-đun không còn khe → cần xác nhận.
+  const serves = (m) => routed.filter(({ r }) => r.groups.some((g) => g.use === m)).length, chosen = [];
+  for (const m of [...picked].sort((a, b) => serves(b) - serves(a))) if (slotFit(doc, names([...have, ...chosen, m])) !== "no") chosen.push(m);
+  const inCfg = names([...have, ...chosen]), unknown = chosen.length > 0 && slotFit(doc, inCfg) === "unknown";
   for (const { x, r } of routed) {
+    const over = r.groups.filter((g) => g.use && !inCfg.includes(g.use.model)).map((g) => g.use.model);
+    // Hết khe (over: mô-đun của phần không còn khe) → không đạt (C1, Khoa 15/12/2026); chỉ chưa rõ cặp → cần xác nhận.
+    const full = over.length > 0, slot = unknown || full, all = [...new Set([...inCfg, ...over])];
     const mg = r.groups.filter((g) => g.use), used = [...new Map(mg.map((g) => [g.use.key, g.use])).values()];
     const first = mg.find((g) => g.how === "port").rows[0], quote = sentenceOf(doc, first);
     const also = r.groups.flatMap((g) => g.rows).filter((y) => y !== first).map((y) => ({ sub: y.chuc_nang, supplierId: doc.supplierId, n: null, line: sentenceOf(doc, y) }));
@@ -242,9 +284,15 @@ function moduleChecks(parts, doc, { stash, ctl, modFacts }) {
     if (x.unverified) { x.codeWas.unverifiedWas = true; delete x.unverified; }
     const notes = used.map((m) => { const ks = mg.filter((g) => g.use === m).map((g) => g.sub.k); return ks.every((k) => k === "Ethernet") ? `Ethernet nằm trên mô-đun ${m.model}, không phải trên bộ điều khiển.` : portNote(ks, m.model); });
     Object.assign(x, { sourceQuote: quote, factSrc: { supplierId: doc.supplierId, n: null, line: quote, manual: doc.manual, page: first.trang || null },
-      ctlManual: { key: doc.key, v: "module", rows: r.groups.flatMap((g) => g.rows.map((y) => y.id)), modules: used.map((m) => m.model), ...(slot ? { open: true, slot: all } : {}) } });
+      ctlManual: { key: doc.key, v: "module", rows: r.groups.flatMap((g) => g.rows.map((y) => y.id)), modules: used.map((m) => m.model), ...(full ? { slot: all, full: true } : slot ? { open: true, slot: all } : {}) } });
     if (also.length) x.alsoQuotes = also; else delete x.alsoQuotes;
     delete x.hint; delete x.wordsMissing;
+    if (full) {
+      delete x.confirm;
+      Object.assign(x, { status: "not_met", offered: `Theo manual ${doc.model}: cần mô-đun ${used.map((m) => m.model).join(" + ")}`,
+        note: `${was === "met" ? "Datasheet / câu trả lời ghi có, nhưng manual ghi cần mô-đun. " : ""}${notes.join(" ")} ${SLOT_NOTE(doc, all)}` });
+      continue;
+    }
     if (slot) {
       Object.assign(x, { status: "confirm", confirm: "order", offered: `Theo manual ${doc.model}: cần mô-đun ${used.map((m) => m.model).join(" + ")}`,
         note: `${was === "met" ? "Datasheet / câu trả lời ghi có, nhưng manual ghi cần mô-đun. " : ""}${notes.join(" ")} ${SLOT_NOTE(doc, all)}` });
@@ -253,12 +301,12 @@ function moduleChecks(parts, doc, { stash, ctl, modFacts }) {
     delete x.confirm;
     Object.assign(x, { status: "met", viaModule: used.map((m) => m.model), moduleNote: MODULE_LABEL,
       offered: `Qua mô-đun ${used.map((m) => `${m.model}${m.order ? ` (mã ${m.order})` : ""}`).join(" + ")}: ${r.groups.map((g) => `${g.sub.k} (${g.use ? g.use.model : "bộ điều khiển"})`).join(", ")}`,
-      note: `${MODULE_LABEL}. ${notes.join(" ")} Theo manual ${doc.manual}.` });
+      note: `${MODULE_LABEL}. ${notes.join(" ")} Theo manual ${doc.manual}.${inCfg.length >= 2 && slotFit(doc, inCfg) === "ok" ? ` ${SLOT_OK(doc, inCfg)}` : ""}` });
   }
-  if (slot || !ctl) return;
+  if (unknown || !ctl) return;
   // Mô-đun vào cấu hình (thẻ web, rfqOf hỏi NCC); mô-đun commModules đã chọn thì chỉ thêm chức năng vào `why`.
   for (const m of [...have, ...chosen]) {
-    const ks = [...new Set(routed.flatMap(({ r }) => r.groups.filter((g) => g.use?.key === m.key).map((g) => g.sub.k)))];
+    const ks = [...new Set(routed.filter(({ x }) => x.status === "met").flatMap(({ r }) => r.groups.filter((g) => g.use?.key === m.key).map((g) => g.sub.k)))];
     if (!ks.length) continue;
     const cur = (ctl.modules || []).find((y) => y.model === m.model);
     if (cur) { cur.why = [...new Set([...(cur.why || []), ...ks])]; continue; }
@@ -272,6 +320,10 @@ function moduleChecks(parts, doc, { stash, ctl, modFacts }) {
 export function manualChecks(parts = [], doc, { stash, ctl = null, modFacts = new Map() }) {
   if (!doc) return;
   moduleChecks(parts, doc, { stash, ctl, modFacts });
+  // Phần còn cần mô-đun (kể cả mô-đun chưa có tờ như EM-BIO8-EFCP) mà khe đã dùng hết cho mô-đun của cấu hình: nói rõ trong ghi chú.
+  const inCfg = (ctl?.modules || []).map((m) => m.model);
+  // Hết khe → không đạt (C1, Khoa 15/12/2026), ghi chú số khe + trang.
+  const isFull = (rows) => noSlotFor(doc, inCfg, altsOf(rows)), fullNote = (rows) => ` ${SLOT_NOTE(doc, [...inCfg, altsOf(rows)[0]])}`;
   for (const x of parts) {
     if (x.part !== "controller" || x.ctlManual) continue;
     const pv = partVerdict(doc, x.name || x.item);
@@ -290,9 +342,11 @@ export function manualChecks(parts = [], doc, { stash, ctl = null, modFacts = ne
     if (x.status === "unclear") {
       if (pv.v === "yes") set("met", `Code chấm theo kết luận đọc manual ${doc.manual}.`);
       else if (pv.v === "no") set("not_met", `Code chấm theo kết luận đọc manual ${doc.manual}: bộ điều khiển không có chức năng này.`);
+      else if (pv.v === "module" && isFull(pv.rows)) set("not_met", `Manual ${doc.manual} ghi cần mô-đun (${[...new Set(pv.rows.map((r) => r.mo_dun).filter(Boolean))].join("; ")}).${fullNote(pv.rows)}`);
       else set("confirm", `Manual ${doc.manual} ghi ${VI[pv.v]}${pv.v === "module" ? ` (${[...new Set(pv.rows.map((r) => r.mo_dun).filter(Boolean))].join("; ")})` : ""}: cần NCC xác nhận cấu hình có chức năng này.`, true);
     } else if (x.status === "met" && pv.v !== "yes" && !(pv.v === "module" && x.viaModule?.length)) {
-      set("confirm", `Datasheet / câu trả lời ghi có, nhưng manual ${doc.manual} ghi ${VI[pv.v]}: hai tài liệu hãng trái nhau, cần NCC xác nhận.`, true);
+      if (pv.v === "module" && isFull(pv.rows)) set("not_met", `Datasheet / câu trả lời ghi có, nhưng manual ${doc.manual} ghi cần mô-đun (${[...new Set(pv.rows.map((r) => r.mo_dun).filter(Boolean))].join("; ")}).${fullNote(pv.rows)}`);
+      else set("confirm", `Datasheet / câu trả lời ghi có, nhưng manual ${doc.manual} ghi ${VI[pv.v]}: hai tài liệu hãng trái nhau, cần NCC xác nhận.`, true);
     }
   }
 }
@@ -302,6 +356,9 @@ export function manualPairOf(doc) {
   if (!doc) return null;
   const fn = (name) => partVerdict(doc, name)?.v ?? null;
   fn.route = (name, modFacts) => moduleRoute(doc, name, modFacts);
+  fn.fits = (models) => slotFit(doc, models);
+  // Phần manual ghi cần mô-đun mà mô-đun nào cũng hết khe bên cạnh mô-đun của cặp (C1: không đạt).
+  fn.noSlot = (name, models = []) => { const pv = partVerdict(doc, name); return pv?.v === "module" && noSlotFor(doc, models, altsOf(pv.rows)); };
   // Mô-đun manual nêu cho các phần: ứng viên của bestPair (manual nêu tên = ghép được), kể cả khi datasheet không nêu.
   fn.mods = (names = [], modFacts = new Map()) => [...new Map(names.flatMap((n) => (fn(n) === "module" ? moduleRoute(doc, n, modFacts)?.groups || [] : []).filter((g) => g.how === "port").flatMap((g) => g.mods)).map((m) => [m.key, m])).values()];
   return fn;

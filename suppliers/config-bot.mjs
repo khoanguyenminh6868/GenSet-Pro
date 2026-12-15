@@ -4185,7 +4185,7 @@ export function lowestCtlMd(models, facts, suppliers, hsmtText, kinds) {
     const step = (r) => (r.step == null ? Infinity : r.step);
     out.push(`### ${make}`);
     for (const r of [...rows].sort((a, b) => step(a) - step(b) || b.met - a.met)) {
-      out.push(`- ${r.model}${r.modules.length ? ` + ${r.modules.map((y) => y.model).join(" + ")}` : ""}${r.kind ? ` (${CM.KIND_VI[r.kind]})` : ""}: đạt ${r.met}/${r.total}${r.unclear.length ? `, chưa rõ: ${r.unclear.join(", ")}` : ""}${r === pick ? (r.met === r.total ? " ← thấp nhất đủ" : " ← thấp nhất trong các bộ đạt nhiều nhất của hãng (chưa bộ nào đủ)") : ""}`);
+      out.push(`- ${r.model}${r.modules.length ? ` + ${r.modules.map((y) => y.model).join(" + ")}` : ""}${r.kind ? ` (${CM.KIND_VI[r.kind]})` : ""}: đạt ${r.met}/${r.total}${r.unclear.length ? `, chưa rõ: ${r.unclear.join(", ")}` : ""}${r.notMet?.length ? `, không đạt (hết khe cắm mô-đun theo manual): ${r.notMet.join(", ")}` : ""}${r === pick ? (r.met === r.total ? " ← thấp nhất đủ" : " ← thấp nhất trong các bộ đạt nhiều nhất của hãng (chưa bộ nào đủ)") : ""}`);
     }
     out.push("");
   }
@@ -5719,13 +5719,15 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
         Object.assign(x, { status: "met", byCode: true, offered: e.per.map((p) => p.sub.k).join(", "), sourceQuote: first.line, factSrc: { supplierId: first.f.supplierId, n: first.f.n, line: first.f.line }, note: `Code đọc trên datasheet ${c.controller.model}.`, ...(also.length ? { alsoQuotes: also } : {}) });
         delete x.hint; delete x.unverified; delete x.wordsMissing;
       }
-      CM.commModules(c, c.checks.filter(isComm), ctlF, compatOf(ctlModelOf(c.controller), ctlF), modFacts);
+      // Số khe cắm theo manual của đúng model (comap-khe-cam): không chọn hai mô-đun mà bộ chỉ có một khe.
+      const ctlMan = manIdx.get(CAT.keyOf(ctlModelOf(c.controller)));
+      CM.commModules(c, c.checks.filter(isComm), ctlF, compatOf(ctlModelOf(c.controller), ctlF), modFacts, ctlMan ? (ms) => CMAN.slotFit(ctlMan, ms) : null);
       ctlAlternatives(c, result.requirements || []);
       // A function the controller's manual lists as optional / configuration-dependent: "confirm" with the manual's line (bdk-manual-2).
       CM.ctlOptions(c.checks.filter((y) => y.group && y.part === "controller"), ctlF, ctlOptRows);
       // Kết luận đọc manual của ĐÚNG model (ctl-manual.mjs, comap-manual-ket-luan): chưa rõ → đạt / không đạt / cần xác nhận; đạt mà manual
       // ghi cần mô-đun / không có → cần xác nhận (manual trái datasheet). Tên trơn / không đời không có khoá manual.
-      CMAN.manualChecks(c.checks.filter((y) => y.part === "controller" && !isTraitCtlItem(y)), manIdx.get(CAT.keyOf(ctlModelOf(c.controller))), { stash: CM.stash, ctl: c.controller, modFacts });
+      CMAN.manualChecks(c.checks.filter((y) => y.part === "controller" && !isTraitCtlItem(y)), ctlMan, { stash: CM.stash, ctl: c.controller, modFacts });
     } else if (c.controller) { delete c.controller.modules; delete c.controller.alternatives; delete c.controller.altLine; }
     if (groups.size) c.checks = c.checks.flatMap((x) => {
       if (!x.group) return [x];

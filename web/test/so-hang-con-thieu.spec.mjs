@@ -40,8 +40,9 @@ test.describe("Perkins 1103A-33TG1 (dữ liệu thật)", () => {
     const pow = dd(page, "Công suất động cơ");
     // Nhãn đúng nguồn của từng tờ (soát #1696 lần 2, C2): "kWm" theo Hz của catalog n5001, "kW" net theo rpm của tờ perkins.com n1070.
     await expect(pow.locator(".mkval b")).toHaveText(["41 kWm", "41 kW", "46 kWm", "46 kW", "49 kWm", "49 kW", "54 kWm", "54 kW"]);
-    for (const c of ["liên tục (prime), 50 Hz", "dự phòng (standby), 50 Hz", "liên tục (prime), 60 Hz", "dự phòng (standby), 60 Hz",
-      "liên tục (prime), 1500 rpm, công suất net", "dự phòng (standby), 1500 rpm, công suất net", "liên tục (prime), 1800 rpm, công suất net", "dự phòng (standby), 1800 rpm, công suất net"]) await expect(pow.locator(".mkval")).toContainText([c]);
+    // Điều kiện một dòng dưới số, các phần nối " · " (tach-dieu-kien, Khoa 15/12/2026 C1).
+    for (const c of ["liên tục (prime) · 50 Hz", "dự phòng (standby) · 50 Hz", "liên tục (prime) · 60 Hz", "dự phòng (standby) · 60 Hz",
+      "liên tục (prime) · 1500 rpm · công suất net", "dự phòng (standby) · 1500 rpm · công suất net", "liên tục (prime) · 1800 rpm · công suất net", "dự phòng (standby) · 1800 rpm · công suất net"]) await expect(pow.locator(".mkval .mkconds > div")).toContainText([c]);
     await expect(dd(page, "Tốc độ quay").locator(".mkval b")).toHaveText(["1500 rpm", "1800 rpm"]);
     const cool = dd(page, "Nước làm mát");
     // so-hang-tiep D: spec-norm đọc "10.2 litres" (n1032) ra 10.2 L, màn in "10,2 L"; n1070 "10.2 (2.7)" (cột "litres (US gal)",

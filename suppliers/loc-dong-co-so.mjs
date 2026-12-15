@@ -162,6 +162,15 @@ function withMk(e, k0) {
   const emisMk = () => (doc.makerKeys || []).includes("emission") ? [...new Set((doc.fields.emission || []).filter((it) => it && it.maker && own(it.ids).length).flatMap((it) => (Array.isArray(it.value) ? it.value : [it.value]).map(emisSheet)))] : [];
   // Không NCC nào ghi khí thải (không có nhóm) mà tờ hãng có: chi tiết thêm dòng của mục → ô lọc theo tờ.
   if (!groupsOf(e).some((g) => g.key === "emission")) { const xs = emisMk(); if (xs.length) k.emis = xs; }
+  // Cùng cách cho điều tốc / làm mát / khởi động / nạp khí (loc-dong-co-tiep C3): không nhóm nào mà doc ghi khoá ở makerKeys → chữ của
+  // mục có cờ maker (id ∩ makers), mỗi giá trị đọc riêng bằng indep rồi hợp lại; nạp khí đọc cả tập (nhóm nhiều NCC nhất).
+  for (const [key, fld] of Object.entries(SHEET)) {
+    if (groupsOf(e).some((g) => g.key === key && g.scope !== "genset") || !(doc.makerKeys || []).includes(key)) continue;
+    const vs = (doc.fields[fld] || []).filter((it) => it && it.maker && own(it.ids).length).map((it) => ({ value: `${it.value}${it.unit ? ` ${it.unit}` : ""}`, label: "", suppliers: own(it.ids) }));
+    if (!vs.length) continue;
+    const f = FK[key], got = key === "asp" ? fake([{ key, values: vs }]).asp || [] : [...new Set(vs.flatMap((v) => fake([{ key, values: [v] }])[f] || []))];
+    if (got.length) k[f] = got;
+  }
   for (const g of groupsOf(e)) { // chỉ lấy danh sách nhóm (khoá + giá trị catalog); số bản chuẩn đọc lại từ doc bên dưới
     if (!FK[g.key] || g.scope === "genset") continue;
     const name = { cyl: "cyl", compr: "compr", speed: "speed", engPower: "power" }[g.key], c = name && S.groupOf(name, doc.fields);
