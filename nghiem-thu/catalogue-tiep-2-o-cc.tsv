@@ -1,0 +1,163 @@
+ade-power	2082	1		Doosan DP222CC	1
+ade-power	2168	1		Doosan DP222CC	1
+agg-fuzhou	101	3	发动机型号	DP222CC	2
+agg-fuzhou	102	3	发动机型号	DP086CC	1
+agg-fuzhou	102	3	发动机型号	DP158CC	2
+agg-fuzhou	103	3	发动机型号	DP054CC	2
+agg-fuzhou	103	3	发动机型号	DP086CC	1
+agg-fuzhou	103	3	发动机型号	SP344CC	2
+agg-fuzhou	111	3	发动机型号	DP054CC	2
+agg-fuzhou	111	3	发动机型号	DP086CC	2
+agg-fuzhou	111	3	发动机型号	DP158CC	2
+agg-fuzhou	111	3	发动机型号	DP222CC	2
+agg-fuzhou	111	3	发动机型号	SP344CC	2
+aj-power	102	6	Engine	DP054CC	1
+aj-power	102	6	Engine	DP086CC	1
+aj-power	102	6	Engine	SP344CC	1
+aj-power	104	6	Engine	DP222CC	2
+aosif	104	3	Fuel Consumption	DP054CC	1
+aosif	104	3	Fuel Consumption	DP086CC	1
+aosif	104	3	Fuel Consumption	DP158CC	1
+aosif	104	3	Fuel Consumption	DP222CC	1
+aosif	104	3	Fuel Consumption	DP372CC	1
+aosif	104	3	Fuel Consumption	SP344CC	1
+aosif	1109	1		SP344CC	1
+aosif	1113	1		DP054CC	1
+aosif	1118	1		DP086CC	1
+aosif	1130	1		DP158CC	1
+aosif	115	3	Fuel Consumption	DP054CC	1
+aosif	115	3	Fuel Consumption	DP086CC	1
+aosif	115	3	Fuel Consumption	DP158CC	1
+aosif	115	3	Fuel Consumption	DP222CC	1
+aosif	115	3	Fuel Consumption	DP372CC	1
+aosif	115	3	Fuel Consumption	SP344CC	1
+astra-fuan	394	1		DP222CC	1
+astra-fuan	425	1		SP344CC	1
+cgm-italia	1001	5		DP222 CC	1
+cgm-italia	101	5	M/E	DP054CC	1
+cgm-italia	101	5	M/E	DP086CC	1
+cgm-italia	101	5	M/E	DP222CC	1
+comappower	110	5	Engine Model	DP222CC	2
+depco-power	2091	0		DP222CC	1
+depco-power	2091	1		DP222CC	1
+depco-power	2173	0		DP222CC	1
+depco-power	2173	1		DP222CC	1
+elitech-power	10637	1		D6CC	1
+fengfa-taizhou	105	5	Weight(KG)	DP222CC	1
+genlitec	407	0		Engine Model: DP222CC	1
+green-power-generators	1032	0		DP054CC	1
+green-power-generators	1034	0		DP086CC	1
+green-power-generators	1042	0		DP158CC	1
+green-power-generators	1043	0		DP158CC	1
+green-power-generators	1049	0		DP222CC	1
+green-power-generators	108	4	SERBATOIO TANK	DP086CC	1
+green-power-generators	108	4	SERBATOIO TANK	DP222CC	1
+haitai-weifang	105	0	Engine Model	DP222CC	1
+haitai-weifang	105	0	Engine Model	SP344CC	1
+hd-hyundai-infracore	1014	0	Model	DP054CC	1
+hd-hyundai-infracore	1014	0	Model	DP086CC	1
+jet-power	107	5		DP086CC	1
+jet-power	107	5		DP222CC	1
+jet-power	107	5		SP344CC	1
+keypower	110	0		Engine Model: DP222CC	1
+keypower	1343	1		DP222CC	1
+keypower	1821	1		DP222CC	1
+keypower	395	0		Engine Model: DP222CC	1
+keypower	516	0		Engine Model: SP344CC	1
+lees-power	105	5	Engine	DP158CC	2
+lees-power	105	5	Engine	DP222CC	1
+lees-power	1124	1		DP222CC	2
+lees-power	1199	1		DP222CC	2
+lees-power	1203	0		Model…………………………………………DP158CC	1
+lees-power	1208	0		Model……………………………………..……DP158CC	1
+lees-power	129	5	Engine	DP158CC	1
+lees-power	129	5	Engine	DP222CC	1
+long-gen	108	5	Dimension& Weight	DP222CC	2
+long-gen	108	5	Dimension& Weight	SP344CC	2
+longkai-power	123	5	Datasheet	DP222CC	2
+longkai-power	123	5	Datasheet	SP344CC	2
+mamo-power	108	5	ENGINE MODEL	SP344CC	2
+mecca-power	129	5	Cylinder	DP222CC	2
+mecca-power	129	5	Cylinder	SP344CC	2
+mecca-power	5001	5	Engine model	DP054CC	2
+mecca-power	5001	5	Engine model	DP086CC	2
+mecca-power	5001	5	Engine model	DP158CC	2
+mpmc-powertech	1025	1		DP222CC	1
+nenjo-generator	146	2	发动机型号 Engine Model	DP222CC	2
+nenjo-generator	146	2	发动机型号 Engine Model	SP344CC	2
+nenjo-generator	147	2	发动机型号 Engine Model	DP222CC	2
+nenjo-generator	147	2	发动机型号 Engine Model	SP344CC	2
+powerpack	152	1	Prime	DP222CC	1
+powerpack	153	1	Prime	DP054CC	1
+powerpack	155	1	Prime	DP086CC	1
+powerzoo	1153	1		DP222CC	1
+powerzoo	1280	1		DP222CC	1
+powerzoo	194	3	Engine	SP344CC	1
+powerzoo	356	0		Engine Model: SP344CC	1
+powerzoo	356	0		Engine: SP344CC	1
+powerzoo	369	0		Engine Model: DP222CC	1
+powerzoo	369	0		Engine: DP222CC	1
+powerzoo	515	0		Engine Model: DP222CC	1
+powerzoo	515	0		Engine: DP222CC	1
+previa-ningde	106	5		DP222CC	2
+previa-ningde	106	5		SP344CC	2
+rcg-power	113	3	Engine	DP222CC	2
+sr-genset	2010	4	Open Type Dimension	DP222CC	2
+sr-genset	2010	4	Open Type Dimension	SP344CC	2
+tide-power	5001	5	ENGINE	DP222CC	1
+tide-power	5001	5	ENGINE	SP344CC	1
+tide-power	5002	5	ENGINE	DP222CC	1
+waeta-fujian	106	5		DP222CC	2
+waeta-fujian	106	5		SP344CC	2
+walter-yangzhou	102	4	Dimension(MM)L*W*H	DP222CC	2
+walter-yangzhou	105	4	Dimension(MM)L*W*H	SP344CC	2
+walter-yangzhou	113	5		DP222CC	2
+walter-yangzhou	113	5		SP344CC	2
+xingguang-jiangsu	103	4	Specifications	DP222CC	1
+xingguang-jiangsu	104	4	Specifications	DP222CC	1
+xinhengxin-fujian	102	5		D8000CC	1
+yongcai-elecmama	117	0	Genset Model	YCM1000CC	1
+yongcai-elecmama	117	0	Genset Model	YCM1100CC	1
+yongcai-elecmama	117	0	Genset Model	YCM1200CC	1
+yongcai-elecmama	117	0	Genset Model	YCM200CC	1
+yongcai-elecmama	117	0	Genset Model	YCM220CC	1
+yongcai-elecmama	117	0	Genset Model	YCM250CC	1
+yongcai-elecmama	117	0	Genset Model	YCM280CC	1
+yongcai-elecmama	117	0	Genset Model	YCM300CC	1
+yongcai-elecmama	117	0	Genset Model	YCM320CC	1
+yongcai-elecmama	117	0	Genset Model	YCM360CC	1
+yongcai-elecmama	117	0	Genset Model	YCM400CC	1
+yongcai-elecmama	117	0	Genset Model	YCM440CC	1
+yongcai-elecmama	117	0	Genset Model	YCM480CC	1
+yongcai-elecmama	117	0	Genset Model	YCM500CC	1
+yongcai-elecmama	117	0	Genset Model	YCM520CC	1
+yongcai-elecmama	117	0	Genset Model	YCM600CC	1
+yongcai-elecmama	117	0	Genset Model	YCM640CC	1
+yongcai-elecmama	117	0	Genset Model	YCM720CC	1
+yongcai-elecmama	117	0	Genset Model	YCM800CC	1
+yongcai-elecmama	117	0	Genset Model	YCM900CC	1
+yongcai-elecmama	306	0	Genset Model	YCM1000CC	1
+yongcai-elecmama	306	0	Genset Model	YCM1100CC	1
+yongcai-elecmama	306	0	Genset Model	YCM1200CC	1
+yongcai-elecmama	306	0	Genset Model	YCM200CC	1
+yongcai-elecmama	306	0	Genset Model	YCM220CC	1
+yongcai-elecmama	306	0	Genset Model	YCM250CC	1
+yongcai-elecmama	306	0	Genset Model	YCM280CC	1
+yongcai-elecmama	306	0	Genset Model	YCM300CC	1
+yongcai-elecmama	306	0	Genset Model	YCM320CC	1
+yongcai-elecmama	306	0	Genset Model	YCM360CC	1
+yongcai-elecmama	306	0	Genset Model	YCM400CC	1
+yongcai-elecmama	306	0	Genset Model	YCM440CC	1
+yongcai-elecmama	306	0	Genset Model	YCM480CC	1
+yongcai-elecmama	306	0	Genset Model	YCM500CC	1
+yongcai-elecmama	306	0	Genset Model	YCM520CC	1
+yongcai-elecmama	306	0	Genset Model	YCM600CC	1
+yongcai-elecmama	306	0	Genset Model	YCM640CC	1
+yongcai-elecmama	306	0	Genset Model	YCM720CC	1
+yongcai-elecmama	306	0	Genset Model	YCM800CC	1
+yongcai-elecmama	306	0	Genset Model	YCM900CC	1
+zc-power	109	5	Engine	OHV 208cc	1
+zc-power	109	5	Engine	OHV 223cc	1
+zc-power	109	5	Engine	OHV 389cc	1
+zc-power	109	5	Engine	OHV 420cc	1
+zc-power	109	5	Engine	OHV 460cc	1

@@ -1,0 +1,57 @@
+name: senci page images (catalogue-tiep-2 C5)
+
+# Ảnh trang catalogue senci 2025 (202504287584.pdf, 23 trang) để soát mắt trang HAI bảng 50 | 60 Hz (DCEC 03–04, Yuchai, SDEC):
+# catalogue-tiep-2 C5, Khoa 16/12/2026 "theo đề xuất" (việc riêng trên Actions). Một lần tải PDF trên runner (một yêu cầu), băm
+# phải trùng băm lúc tách chữ (pdf-dot-3/text/senci/_index.tsv), render mọi trang (pdftoppm) + chữ từng trang (pdftotext -layout),
+# xoá PDF. Ảnh + chữ trang lên nhánh tạm `tmp/catalogue-tiep-2-senci-anh` (không phải nhánh mã; không PDF). 401 / 403 / 429 → dừng.
+# Chỉ chạy trên nhánh tạm tmp/catalogue-tiep-2-senci-wf (không merge).
+on:
+  push:
+    branches: ['tmp/catalogue-tiep-2-senci-wf']
+    paths: ['.github/workflows/senci-trang-anh.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  anh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      URL: https://www.senci.com/uploads/202504287584.pdf
+      SHA: f3598a4d20e6cca6dc48cc259762952992091530d40e113ec57fbfb8d3dc8a68
+    steps:
+      - name: poppler
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils > /dev/null
+      - name: Tải PDF (một yêu cầu) + kiểm băm
+        run: |
+          mkdir -p "$RUNNER_TEMP/pdf"
+          code=$(curl -sS -L -o "$RUNNER_TEMP/pdf/c.pdf" -w '%{http_code}' "$URL")
+          echo "HTTP $code"
+          [ "$code" = "200" ] || { echo "dừng: HTTP $code"; exit 1; }
+          got=$(sha256sum "$RUNNER_TEMP/pdf/c.pdf" | cut -d' ' -f1)
+          echo "sha256 $got" | tee -a "$GITHUB_STEP_SUMMARY"
+          [ "$got" = "$SHA" ] || echo "::warning::băm khác lúc tách chữ ($SHA): PDF đã đổi" | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "BAM=$got" >> "$GITHUB_ENV"
+      - name: Render + chữ từng trang, xoá PDF
+        run: |
+          mkdir -p "$RUNNER_TEMP/out/senci-202504287584"
+          cd "$RUNNER_TEMP/out/senci-202504287584"
+          pdfinfo "$RUNNER_TEMP/pdf/c.pdf" | tee pdfinfo.txt
+          pdftoppm -r 110 -png "$RUNNER_TEMP/pdf/c.pdf" p
+          n=$(pdfinfo "$RUNNER_TEMP/pdf/c.pdf" | awk '/^Pages:/{print $2}')
+          for i in $(seq 1 "$n"); do pdftotext -f "$i" -l "$i" -layout "$RUNNER_TEMP/pdf/c.pdf" "t-$(printf %02d "$i").txt"; done
+          echo "$URL $BAM" > nguon.txt
+          rm -rf "$RUNNER_TEMP/pdf"
+          ls -la | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Đẩy ảnh lên nhánh tạm
+        run: |
+          cd "$RUNNER_TEMP/out"
+          git init -q -b tmp/catalogue-tiep-2-senci-anh
+          git config user.name "genbid-pdf[bot]"
+          git config user.email "genbid-pdf@users.noreply.github.com"
+          git add -A
+          git commit -q -m "senci 202504287584: ảnh + chữ từng trang (catalogue-tiep-2 C5, soát mắt; nhánh tạm)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:tmp/catalogue-tiep-2-senci-anh
