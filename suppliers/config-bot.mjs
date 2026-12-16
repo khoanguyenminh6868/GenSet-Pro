@@ -31,7 +31,7 @@ import { norm } from "./verify.mjs";
 import { familyOf } from "./supplier-family.mjs";
 import { htmlToText } from "./crawl-specs.mjs";
 import { REQ_CODES, CODE_BY, OTHER as OTHER_CODE, codeOf, withCode, missingCodes, codesMd, kindOf, confirmKindOf, voltsIn, clausesOf } from "./reqcodes.mjs";
-import { ratingsOf, stamfordRatings, altSheetAttrs, lsSheetAttrs, lsStandards, stdCodes, meccDerate, meccSheetAttrs } from "./ratings.mjs";
+import { ratingsOf, stamfordRatings, stamfordDedicatedSingle, altSheetAttrs, lsSheetAttrs, lsStandards, stdCodes, meccDerate, meccSheetAttrs } from "./ratings.mjs";
 import { brochureRatings } from "./brochure-ratings.mjs";
 import { apiMeter, switchToPlan, taskEnv } from "./api-budget.mjs";
 import * as MEMO from "./web-memo.mjs";
@@ -1082,6 +1082,14 @@ const ctlLineModels = (s, t, line) => CTL_LINE_MODELS.find((x) => x.supplierId =
 const CTL_LINE_PARTS = [
   { supplierId: "woodward", n: 1004, line: "| (Reverse polarity protected) | Supply. | easYgen-800: | 237", parts: [{ text: "| (Reverse polarity protected) | Supply.", models: ["EASYGEN600", "EASYGEN800"] }, { text: "| easYgen-800: | 237", models: ["EASYGEN800"] }] },
   { supplierId: "woodward", n: 1004, line: "| Minimum supply voltage | 6.5 V | easYgen-800: | 214", parts: [{ text: "| Minimum supply voltage | 6.5 V", models: ["EASYGEN600", "EASYGEN800"] }, { text: "| easYgen-800: | 214", models: ["EASYGEN800"] }] },
+  // easygen-1600 (Khoa duyệt 16/12/2026, cau-hoi/easygen-2-dong.md C1; soát theo ảnh trang 2 của B37686A_H.pdf): Woodward n1001
+  // (một tờ cho easYgen-1400 / 1600 / 1700 / 1800). Cột trái "Power Supply" không nêu model (của cả tờ); cột phải là ô "Excitation
+  // current D+ (easYgen-1600, -1700 and -1800) | 110 mA (12 V); 230 mA (24 V)", nhãn ô vỡ qua bốn dòng ("(easYgen-1600, -1700" +
+  // "and -" + "1800)"). Trước đây "Operating Voltage …" chỉ gắn cho 1600 (dòng nêu "easYgen-1600") và ô D+ gắn cả cho 1400. Dòng
+  // "| and | -" ở giữa đi tiếp phần phải của dòng trên (luật nối dòng sẵn có) nên không cần mục riêng.
+  { supplierId: "woodward", n: 1001, line: "| Power Supply | Excitation current D+ | 110 mA (12 V); 230 mA (24 V)", parts: [{ text: "| Power Supply", models: ["EASYGEN1400", "EASYGEN1600", "EASYGEN1700", "EASYGEN1800"] }, { text: "| Excitation current D+ | 110 mA (12 V); 230 mA (24 V)", models: ["EASYGEN1600", "EASYGEN1700", "EASYGEN1800"] }] },
+  { supplierId: "woodward", n: 1001, line: "| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power | (easYgen-1600, -1700", parts: [{ text: "| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power", models: ["EASYGEN1400", "EASYGEN1600", "EASYGEN1700", "EASYGEN1800"] }, { text: "| (easYgen-1600, -1700", models: ["EASYGEN1600", "EASYGEN1700", "EASYGEN1800"] }] },
+  { supplierId: "woodward", n: 1001, line: "| (Reverse polarity protected) | Supply. | 1800)", parts: [{ text: "| (Reverse polarity protected) | Supply.", models: ["EASYGEN1400", "EASYGEN1600", "EASYGEN1700", "EASYGEN1800"] }, { text: "| 1800)", models: ["EASYGEN1600", "EASYGEN1700", "EASYGEN1800"] }] },
 ];
 // The parts of a line of CTL_LINE_PARTS (null when none): [{ text, models }].
 export const ctlLineParts = (supplierId, n, line) => {
@@ -1417,6 +1425,10 @@ export function sheetPhaseOf(supplierId, n, dir = path.join(ROOT, "sources")) {
     const text = fs.readFileSync(file, "utf8"), rs = ratingsOf(text).filter((r) => r.part === "alternator");
     const seen = sourcePhases(text, { free: rs.length > 0 }), p = seen.size === 1 ? [...seen][0] : null;
     if (p && rs.every((r) => r.phase === p)) ph = p;
+    // Tờ Stamford "Dedicated Single Phase" mẫu PI144 (n1101–1103, stamford-mot-pha 16/12/2026; `stamfordDedicatedSingle`): khối định
+    // mức "| Series (V) |" + "| Parallel (V) |" chưa có bộ đọc nên `rs` rỗng và chữ tự do không xét (dòng "three-phase full-wave bridge
+    // rectifier" của tờ là bộ chỉnh lưu của máy kích từ, không phải số pha đầu ra). Pha 1 chỉ khi không dòng nhãn nào ghi số pha.
+    else if (!rs.length && !seen.size && stamfordDedicatedSingle(text)) ph = 1;
     // Ghi cả hai: chữ nguồn nêu cả hai, hoặc định mức có cả cột "3 ph." lẫn "1 ph." (Leroy-Somer 1004: "| Phase | 3 ph. | 1 ph. | …").
     const rph = new Set(rs.map((r) => r.phase));
     SOURCE_BOTH.set(k, seen.size === 2 || (rph.has(1) && rph.has(3)));
@@ -1597,7 +1609,7 @@ export function modelFacts(cat, suppliers = [], { stdKeys = false } = {}) {
   }
   // Tờ chưa vào catalog, đọc tay (SHEET_ROWS, doc-to-dong-co): chỉ động cơ của danh mục, chỉ NCC có trong danh sách.
   const usable = new Map((suppliers || []).map((s) => [s?.id, s]));
-  for (const f of sheetRowFacts()) {
+  for (const f of [...sheetRowFacts(), ...(usable.has(MECCA_TEXT.s) ? meccaTextFacts(cat) : [])]) {
     const e = engineOf.get(f.model), s = usable.get(f.supplierId);
     if (!e || !s || (!stdKeys && STD_ONLY_KEYS.has(f.key))) continue;
     const { model, headLine, ...g } = f, h = { ...g, ...(s.role === "engine_maker" && isEngineMakerOf(e, s) ? { sheet: true } : {}) };
@@ -1700,6 +1712,105 @@ export function sheetRowFacts({ sourcesDir = path.join(ROOT, "sources"), withBad
     }
   }
   return withBad ? { facts: out, bad } : out;
+}
+// ---------- mecca-power n5001: cột xi lanh / dung tích của chữ PDF catalog (mecca-n5001, Khoa duyệt 16/12/2026 câu C2 luat-dong-co-tiep) ----------
+// Tệp nguồn có hai phần: bảng đã kiểm ("| Genset model | Prime kW | … | Engine model |", catalog đọc, KHÔNG có xi lanh / dung tích) và
+// "--- Toàn bộ chữ của PDF ---" (pdftotext -table, khoảng trắng). Dòng chữ PDF tách theo khoảng trắng, đọc từ PHẢI: [khối lượng]
+// ← kích thước "a*b*c" ← Gov. ← dung tích (cột "L") ← xi lanh (cột "Cylinder"); bên trái: model tổ máy, LTP kVA / kW, PRP kVA / kW,
+// mã động cơ (trang Yuchai thêm cột "Model (new)"), nơi SX, [tiêu hao]. Mã động cơ KHÔNG đọc từ chữ PDF: mỗi dòng bảng đã kiểm mà catalog
+// đọc thành bản ghi động cơ (`u.line`) ghép với dòng chữ PDF cùng trang + cùng model tổ máy + cùng 4 số công suất; ô mã động cơ của dòng
+// chữ PDF phải ĐÚNG chữ mã của dòng bảng (trang Yuchai: ô đầu của hai ô) — khác ("BFM3" ↔ "BFM3 G3", "DC13" ↔ "DC13 072A 02-11",
+// "1706A-E93TAG1" ↔ "1706A － E93TAG1") → `ask` (cần xác nhận), không đọc. Cùng động cơ mà các dòng ghi khác số → `ask`, không chọn.
+// Xi lanh giữ chữ nguồn ("4L", "6/L", "12V/TCA"): số trước L / V là số xi lanh, L / V là chữ cột (spec-norm đọc bố trí); "/NA", "/TC",
+// "/TCA" không đọc nghĩa (tờ không chú giải). Cột Gov. (M / E / M/E / ECU / ECM / Elec / HPCR / ADEC / ECR / EUI / M/T2 / E/T3) KHÔNG đọc:
+// tờ không có chú giải chữ viết tắt (đã tìm cả 4.069 dòng; trang 1–7 không có chữ). Không vào build() (bản ghi catalog).
+export const MECCA_TEXT = { s: "mecca-power", n: 5001 };
+const MT_DIMS = /^\d+\*\d+\*\d+$/, MT_CYL = /^\d{1,2}(?:[LV](?:\/(?:NA|TC|TCA))?|\/[LV])$/, MT_DISP = /^\d{1,3}(?:\.\d+)?$/;
+const MT_ORIGIN = /^(?:[A-Z]{2}(?:\/[A-Z]{2})*|Korea|USA|SWE)$/, MT_POW = /^(?:\d+(?:\.\d+)?|\/|NA|N\.A\.|N\/A)$/;
+// Dòng chữ PDF có cột xi lanh: { page, no (số dòng tệp), line (đã cắt khoảng trắng hai đầu), genset, powers [LTP kVA, LTP kW, PRP kVA, PRP kW],
+// engine (chữ ô mã động cơ), newCode (cột "Model (new)"), cyl, disp, head (dòng tiêu đề có "Cylinder" gần nhất phía trên, cùng trang) }.
+export function meccaTextRows({ sourcesDir = path.join(ROOT, "sources") } = {}) {
+  let L; try { L = fs.readFileSync(path.join(sourcesDir, MECCA_TEXT.s, `${MECCA_TEXT.n}.md`), "utf8").split("\n").map((l) => l.replace(/\r$/, "")); } catch { return []; }
+  const start = L.findIndex((l) => l.startsWith("--- Toàn bộ chữ của PDF ---"));
+  if (start < 0) return [];
+  const out = [];
+  let page = null, head = null, newCol = false;
+  for (let i = start + 1; i < L.length; i++) {
+    const raw = L[i], line = raw.trim();
+    const pm = line.match(/^## (trang \d+ (?:trái|phải))$/);
+    if (pm) { page = pm[1]; head = null; newCol = false; continue; }
+    if (!page || !line) continue;
+    // Trang Yuchai có cột "Model (new)" (dòng tiêu đề đầu hay dòng đơn vị dưới, tuỳ trang): cả trang có hai ô mã.
+    if (/Model \(new\)/.test(line)) newCol = true;
+    if (/\bCylinder\b/.test(line) && /\b(?:Gov\.|GOV\.)/.test(line)) { head = line; continue; }
+    const t = line.split(/\s+/);
+    if (!/^[A-Z]{2}\d/.test(t[0])) continue;
+    const di = t.findIndex((x) => MT_DIMS.test(x));
+    if (di < 4 || t.length - di > 2 || !head) continue;
+    const mid = t.slice(1, di - 3), rest = mid.slice(4);
+    if (mid.length < 6 || !mid.slice(0, 4).every((x) => MT_POW.test(x))) continue;
+    let oi = -1; for (let j = rest.length - 1; j >= 0; j--) if (MT_ORIGIN.test(rest[j]) && rest.length - j <= 2) { oi = j; break; }
+    if (oi < 1) continue;
+    const eng = rest.slice(0, oi);
+    const row = { page, no: i + 1, line, genset: t[0], powers: mid.slice(0, 4), cyl: t[di - 3], disp: t[di - 2], head };
+    if (newCol) { if (eng.length !== 2) continue; row.engine = eng[0]; row.newCode = eng[1]; } else row.engine = eng.join(" ");
+    out.push(row);
+  }
+  return out;
+}
+// Fact xi lanh / dung tích của động cơ catalog từ dòng chữ PDF mecca n5001, kèm `ask` (cần xác nhận) và `unmatched`.
+// Lượt 1: dòng bảng đã kiểm của n5001 ↔ dòng chữ PDF cùng trang. Lượt 2: dòng chữ PDF còn lại (catalog-pdf không chép vào bảng vì trang
+// web mecca n101+ đã có dòng cùng model + mã) ↔ bản ghi động cơ của trang web mecca cùng model tổ máy + 4 số công suất (`u.power`) +
+// đúng chữ mã (`u.model`). Dòng không ghép được bản ghi nào thì không đọc (`unmatched`): mã động cơ không đọc từ chữ PDF.
+export function meccaTextFacts(cat, { sourcesDir, withAsk = false } = {}) {
+  const rows = meccaTextRows({ sourcesDir }), byKey = new Map();
+  for (const r of rows) { const k = `${r.page}|${r.genset}`; if (!byKey.has(k)) byKey.set(k, []); byKey.get(k).push(r); }
+  const per = new Map(), ask = [], unmatched = [], hitRow = new Set(), askRow = new Set(), miss = [];
+  const pageOf = (title) => String(title || "").match(/trang \d+ (?:trái|phải)/)?.[0] || null;
+  const take = (model, r, via) => { if (!per.has(model)) per.set(model, new Map()); per.get(model).set(r.no, { r, via }); hitRow.add(r.no); };
+  const web = [];
+  for (const e of cat?.engines || []) for (const u of e.uses || []) {
+    if (u.supplierId !== MECCA_TEXT.s || !u.line) continue;
+    if (u.n !== MECCA_TEXT.n) { web.push({ e, u }); continue; }
+    const c = CAT.cellsOf(u.line).map((x) => String(x).trim());
+    // "| MC22C | 16 | 20 | 17.6 | 22 | 4B3.9-G11 |": prime kW, prime kVA, standby kW, standby kVA, động cơ (ô trống cuối = đầu phát).
+    if (c.length < 6) { unmatched.push({ engine: e.key, line: u.line, why: "dòng bảng không đủ ô" }); continue; }
+    const [genset, pKW, pKVA, sKW, sKVA, code] = c, page = pageOf(u.title);
+    const same = (byKey.get(`${page}|${genset}`) || []).filter((r) => r.powers.join(" ") === [sKVA, sKW, pKVA, pKW].join(" "));
+    // Ô phải là mã của CHÍNH bản ghi: ô hai mã mà catalog tách ("4Z2.3-G12/21" → 4Z2.3-G12 + 4Z2.3-G21) không cho số động cơ
+    // (luật ô nhiều mã: dòng không nói số thuộc mã nào).
+    if (CAT.keyOf(code) !== e.key) { unmatched.push({ engine: e.key, line: u.line, page, why: "ô động cơ của dòng bảng không phải mã của bản ghi (ô nhiều mã)" }); continue; }
+    const hit = same.filter((r) => r.engine === code);
+    if (hit.length) for (const r of hit) take(e.key, r, u.line);
+    else miss.push({ e, u, page, code, same });
+  }
+  for (const { e, u, page, code, same } of miss) {
+    const free = same.filter((r) => !hitRow.has(r.no));
+    if (free.length) { ask.push({ engine: e.key, line: u.line, page, why: "mã động cơ ghi khác", code, rows: free.map((r) => r.no), text: free.map((r) => `${r.no}: ${r.engine}`) }); for (const r of free) askRow.add(r.no); }
+    else unmatched.push({ engine: e.key, line: u.line, page, why: same.length ? "dòng chữ PDF cùng model, công suất đã thuộc dòng bảng khác" : "không có dòng chữ PDF cùng trang, model, công suất" });
+  }
+  const unmatchedRows = [];
+  for (const r of rows) {
+    if (hitRow.has(r.no) || askRow.has(r.no)) continue;
+    const P = r.powers.map(Number), cands = web.filter(({ u }) => u.genset === r.genset && u.power?.standby?.kVA === P[0] && u.power?.standby?.kW === P[1] && u.power?.prime?.kVA === P[2] && u.power?.prime?.kW === P[3]);
+    const hits = cands.filter(({ e, u }) => u.model === r.engine && CAT.keyOf(u.model) === e.key);
+    if (hits.length) { const ks = new Set(hits.map(({ e }) => e.key)); if (ks.size === 1) take([...ks][0], r, hits[0].u.line); else ask.push({ row: r.no, why: "dòng web cùng chữ mã ra nhiều khoá", text: [...ks] }); }
+    else if (cands.length) ask.push({ row: r.no, rows: [r.no], why: "mã động cơ ghi khác dòng web", code: r.engine, text: [...new Set(cands.map(({ u }) => u.model))] });
+    else unmatchedRows.push(r);
+  }
+  const facts = [];
+  for (const [model, m] of per) {
+    const rs = [...m.values()].map((x) => x.r);
+    for (const [key, label] of [["cyl", "Cylinder"], ["disp", "L"]]) {
+      // Dung tích so theo SỐ ("14" = "14.0", mỗi fact giữ chữ dòng của nó); xi lanh so theo chữ ("12L" ≠ "12V").
+      const ok = key === "cyl" ? MT_CYL : MT_DISP, vals = new Set(rs.map((r) => (key === "disp" ? Number(r[key]) : r[key])));
+      const bad = rs.filter((r) => !ok.test(r[key]));
+      if (bad.length) { ask.push({ engine: model, key, why: "ô không đúng dạng", text: bad.map((r) => `${r.no}: ${r[key]}`) }); continue; }
+      if (vals.size > 1) { ask.push({ engine: model, key, why: "các dòng ghi khác số", text: rs.map((r) => `${r.no}: ${r[key]}`) }); continue; }
+      for (const r of rs) facts.push({ model, key, label, value: r[key], supplierId: MECCA_TEXT.s, n: MECCA_TEXT.n, line: r.line, text: [r.head, r.line].join(" \n "), headLine: r.head, byHand: "mecca-n5001" });
+    }
+  }
+  return withAsk ? { facts, ask, unmatched, unmatchedRows, rows, per } : facts;
 }
 // The facts of a model. A controller written without its generation ("DSE7320", as most genset tables write it) also
 // takes the facts of the datasheets of its generations ("DSE7320 MKII"), each marked with `version`, and its check
@@ -9721,19 +9832,36 @@ const NOINFO_KEY = { cylinders: "cyl", compression: "compr", governor: "gov" }, 
 // nhãn của mục kèm giá trị (nén "Compression ratio | 17.5:1"; điều tốc "Governor / Governing | …"; xi lanh "Cylinders | 6"), hoặc dòng có
 // chính mã kèm giá trị (catalog khoảng trắng "YCT16660-G31 CN 6/L 16.35 ECU") → CÓ thông tin: giữ chưa rõ / cần xác nhận, ghi tệp + dòng.
 // Mọi NCC, cả tờ một tổ máy của NCC khác (C2). Chỉ mục đọc một lần mỗi tiến trình (bộ nhớ đệm theo thư mục), kết quả nhớ theo mã + mục.
+// Chỉ mục CHỈ giữ bản ép chữ-số của mỗi tệp (một Buffer), chữ tệp đọc lại từ đĩa khi bản ép có mã (tran-bo-nho-1774, 16/12/2026):
+// giữ cả chữ gốc của 21.000 tệp (195 MB) thêm ~600 MB heap suốt lượt, `config-bot run` / `check` vượt trần 2 GB của Node (mã thoát 134).
 const TEXT_LABEL = { compression: /compression\s*ratio|t[ỉỷ]\s*(?:s[ốo]|l[ệe])\s*n[ée]n|压缩比/i, governor: /govern|đi[ềe]u\s*t[ốo]c|调速/i, cylinders: /cylinder|(?:xi|xy)\s*-?\s*lanh|缸数|气缸数|汽缸数/i };
 const TEXT_VALUE = { compression: /\d{1,2}(?:[.,]\d{1,2})?\s*[:：]\s*0?1(?![\d.])|\|\s*\d{1,2}(?:[.,]\d{1,2})?\s*\|?\s*$/, governor: /electr|mechan|\bECU\b|\bECM\b|đi[ệe]n\s*t[ửu]|c[ơo]\s*kh[íi]|电子|电控|机械|hydraul|isochron/i, cylinders: /(?<![\d.,])\d{1,2}(?![\d.,])/ };
 const ROW_VALUE = { compression: /\d{1,2}(?:[.,]\d{1,2})?\s*[:：]\s*0?1(?![\d.])/, governor: /\bECU\b|\bECM\b|electronic|mechanical|电子|机械/i, cylinders: /(?<![\d.,])\d{1,2}\s*\/\s*[LV](?![a-z])|\b[LV]\s*\d{1,2}\b|\d{1,2}\s*(?:cyl|xi\s*lanh|xy\s*lanh)/i };
 const SRC_TEXT = new Map();
 const squashCode = (s) => String(s || "").normalize("NFKC").toUpperCase().replace(/[^A-Z0-9]/g, "");
+// Bản ép của mọi tệp nối thành MỘT Buffer (1 byte / ký tự, ngoài heap JS), ngăn bằng "\n" (không phải chữ-số nên mã không khớp vắt
+// qua hai tệp); `starts[i]` = vị trí đầu tệp i. Chuỗi JS ép từ chữ Unicode vẫn 2 byte / ký tự (~250 MB): đừng giữ chuỗi.
 function srcTextIndex(dir) {
   if (SRC_TEXT.has(dir)) return SRC_TEXT.get(dir);
-  const files = [];
-  const walk = (d) => { let es = []; try { es = fs.readdirSync(d, { withFileTypes: true }); } catch { return; } for (const e of es) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else if (e.name.endsWith(".md")) { const t = fs.readFileSync(p, "utf8"); files.push({ file: path.relative(dir, p).split(path.sep).join("/"), text: t, sq: squashCode(t) }); } } };
+  const files = [], parts = [], starts = [];
+  let off = 0;
+  const walk = (d) => { let es = []; try { es = fs.readdirSync(d, { withFileTypes: true }); } catch { return; } for (const e of es) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else if (e.name.endsWith(".md")) { const b = Buffer.from(squashCode(fs.readFileSync(p, "utf8")) + "\n", "latin1"); files.push({ file: path.relative(dir, p).split(path.sep).join("/"), path: p }); starts.push(off); parts.push(b); off += b.length; } } };
   walk(dir);
-  const ix = { files, memo: new Map() };
+  const ix = { files, starts, buf: Buffer.concat(parts, off), memo: new Map() };
   SRC_TEXT.set(dir, ix);
   return ix;
+}
+// Chỉ số các tệp (tăng dần, đúng thứ tự `files`) mà bản ép có `sq`.
+function srcFilesWith(ix, sq) {
+  const out = [], needle = Buffer.from(sq, "latin1");
+  for (let at = ix.buf.indexOf(needle); at >= 0; ) {
+    let lo = 0, hi = ix.starts.length - 1;
+    while (lo < hi) { const mid = (lo + hi + 1) >> 1; if (ix.starts[mid] <= at) lo = mid; else hi = mid - 1; }
+    out.push(lo);
+    const next = lo + 1 < ix.starts.length ? ix.starts[lo + 1] : ix.buf.length;
+    at = ix.buf.indexOf(needle, next);
+  }
+  return out;
 }
 export function sourceTextInfo(model, code, { sourcesDir = path.join(ROOT, "sources") } = {}) {
   const sq = squashCode(model);
@@ -9742,9 +9870,9 @@ export function sourceTextInfo(model, code, { sourcesDir = path.join(ROOT, "sour
   if (ix.memo.has(mk)) return ix.memo.get(mk);
   const sep = String.raw`[\s\-_.·–—/]*`, re = new RegExp(`(?<![A-Za-z0-9])${[...sq].join(sep)}(?![A-Za-z0-9])(?!-[A-Za-z0-9])(?!\\.[A-Za-z0-9])`, "i");
   const out = [];
-  for (const f of ix.files) {
-    if (!f.sq.includes(sq)) continue;
-    const lines = f.text.normalize("NFKC").split("\n");
+  for (const fi of srcFilesWith(ix, sq)) {
+    const f = ix.files[fi];
+    const lines = fs.readFileSync(f.path, "utf8").normalize("NFKC").split("\n");
     if (!lines.some((l) => re.test(l))) continue;
     lines.forEach((l, i) => {
       const own = re.test(l);

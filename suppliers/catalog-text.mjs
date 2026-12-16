@@ -33,6 +33,12 @@ const SHAPES = {
   kw: (c) => /^\d+(\.\d+)?kW$/.test(c),
   // bore × stroke in one cell (deman "105/120", "100*115")
   bs: (c) => /^\d{2,3}\s*[/*×xX]\s*\d{2,3}$/.test(c),
+  // a code that may print "*" for its "-" (senci Yuchai 60 Hz "YC4V35*D21"), copied as printed
+  codeStar: (c) => /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z0-9.\-/()* ]{3,}$/.test(c),
+  // cylinders as the saonon 2023 catalogue prints them ("4L", "6L", "12V", "16V")
+  cyl: (c) => /^\d{1,2}[LV]$/.test(c),
+  // a figure that may carry the catalogue's note mark "*" (saonon 2023 "242*": "вместимостью только двигателя")
+  numStar: (c) => /^\d+(\.\d+)?\*?$/.test(c),
   any: () => true,
 };
 // The figure of a power cell (a bare figure, or one with its unit "41kVA" / "33kW"), for `fits` only.
@@ -72,9 +78,9 @@ export const CATALOG_TEXT = {
 // (open model, soundproof model, ESP kW, PRP kW, engine, cylinders, displacement L, open dimensions mm / weight kg, soundproof
 // dimensions / weight; the titles are bilingual and scattered over the lines of the marker). `keep`: the soundproof model is not
 // written (read as the engine). The page's frequency is its heading ("| DCEC | 50Hz") and its footer note ("rotating speed
-// 1500RPM, frequency 50Hz …"). Not read: the pages of TWO tables side by side ("| DCEC | 50Hz" + "| DCEC | 60Hz", DCEC 03–04,
-// YUCHAI, SDEC): the text does not tell which half is which (rows of the left half end with the 60 Hz note, the right half with
-// 50 Hz rows of other names), listed in the report; the Pangu (other columns), gas and NG / LPG pages. These rows were the old
+// 1500RPM, frequency 50Hz …"). The pages of TWO tables side by side ("| DCEC | 50Hz" + "| DCEC | 60Hz", DCEC, YUCHAI, SDEC): the
+// text does not tell which half is which, the page images do (catalogue-tiep-2 C5: the sections at the end, `single`). Not read:
+// the Pangu (other columns), gas and NG / LPG pages. These rows were the old
 // one-cell tables n2001 (the `-layout` text, 12 tables, 0 records): the tables are removed, the source n2001 stays (its quote,
 // `productLines`, `controllers`).
 const SC_SHAPE = ["model", "model", "num", "num", "code", "any", "num", "dims", "num", "dims", "num"];
@@ -82,7 +88,19 @@ const SC_HEADER = "| Model (Open Type) | ESP kW | PRP kW | Engine Model | Cyl | 
 // WEICHAI 60Hz: five rows print the cylinder count of another engine (6M33… "8", 8M33… "12"), every other supplier writes 6 / 8 for
 // the same code (jet-power "6L" / "8L", uleengen, wiseke…, aosif): left out, listed (`drop`, the row as printed); no cell is changed.
 const SC_CYL = (row, cyl) => ({ line: row, why: `ô xi lanh "${cyl}" khác mọi NCC khác ghi cho cùng mã động cơ` });
+// DCEC 50 Hz of page 05 (soát #1801 C1, Khoa duyệt 16/12/2026): the left table prints its first block of models again twice;
+// three models + engines come back with OTHER figures (ESP 112 ↔ 110, 120 ↔ 110; enclosure / weights of SC188DCF) — both rows
+// of each pair are left out, no row chosen (the 16 rows printed again word for word stay "dòng lặp").
+const SC_TWIN_PAIR = "PDF in hai dòng cùng model + động cơ khác số";
 const SC_DROP = {
+  "DCEC trái | phải (trang 05–06)": [
+    "| SC125DCF | SC125DCE | 112 | 100 | QSB5.9-G3 | L6 | 5.9 | 2350*950*1500 | 1280 | 2800*1100*1480 | 1700",
+    "| SC125DCF | SC125DCE | 110 | 100 | QSB5.9-G3 | L6 | 5.9 | 2350*950*1500 | 1280 | 2800*1100*1480 | 1700",
+    "| SC125DCF | SC125DCE | 120 | 100 | QSB5.9-G31 | L6 | 5.9 | 2350*950*1500 | 1280 | 2800*1100*1480 | 1700",
+    "| SC125DCF | SC125DCE | 110 | 100 | QSB5.9-G31 | L6 | 5.9 | 2350*950*1500 | 1280 | 2800*1100*1480 | 1700",
+    "| SC188DCF | SC188DCE | 165 | 150 | QSB6.7-G32 | L6 | 6.7 | 2400*950*1570 | 1680 | 2800*1100*1800 | 2300",
+    "| SC188DCF | SC188DCE | 165 | 150 | QSB6.7-G32 | L6 | 6.7 | 2400*950*1570 | 1650 | 2800*1100*1700 | 2250",
+  ].map((line) => ({ line, why: SC_TWIN_PAIR })),
   "WEICHAI 60Hz": [
     SC_CYL("| SC718WCF | SC718WCE | 633 | 575 | 6M33D710E201 | 8 | 19.6 | 3800*1600*1900 | 6000 | 5300*2200*2300 | 7100", 8),
     SC_CYL("| SC750WCF | SC750WCE | 660 | 600 | 6M33D740E311 | 8 | 19.6 | 3800*1600*1900 | 6200 | 5300*2200*2300 | 7300", 8),
@@ -92,6 +110,10 @@ const SC_DROP = {
   ],
 };
 const sc = (label, freq, head, end) => ({ label, freq, start: head[0], head, header: SC_HEADER, shape: SC_SHAPE, power: [2, 3], kwOnly: true, above: [2, 3], keep: [0, 2, 3, 4, 5, 6, 7, 8, 9, 10], drop: SC_DROP[label] || [], ...(end ? { end } : {}) });
+// Marker of the pages of two tables (catalogue-tiep-2 C5): every heading line of the page, word for word.
+const SC_H_DCEC = ["| DCEC | 50Hz","| DCEC | 60Hz","| 技术参数 Technical Parameters | 技术参数 Technical Parameters","| Open | Soundproof","| Engine | Cyl","| Displacement | Open TypeDimention","| Weight | Soundproof","| Weight | Open","| Soundproof | Engine","| Cyl | Displacement","| Open TypeDimention | Weight","| Soundproof | Weight","| Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","| 重量 | Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","重量","| 开架机型 | 静音机型","| 备用 | 常用","| 动力型号 | 数","| 静音尺寸 | 备用","| 常用 | 静音尺寸","| kW | kW","| L | mm","| Kg | mm","| Kg | 开架机型","| 静音机型 | kW | kW","| 动力型号 | 数","| L | mm","| Kg | mm","Kg"];
+const SC_H_YUCHAI = ["| YUCHAI | 50Hz","| YUCHAI | 60Hz","| 技术参数 Technical Parameters | 技术参数 Technical Parameters","| Open | Soundproof","| Engine | Cyl","| Displacement | Open TypeDimention","| Weight | Soundproof","| Open | Soundproof","| Engine | Cyl","| Displacement | Open TypeDimention","| Weight | Soundproof","Weight","| Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","| Weight 重量 | Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","重量","| 开架机型 | 静音机型","| 备用 | 常用","| 动力型号 | 数","| 静音尺寸 | 开架机型","| 静音机型 | 备用","| 常用 | 动力型号","| 数 | 静音尺寸","| kW | kW","| L | mm","| Kg | mm","| Kg | kW | kW","| L | mm","| Kg | mm","Kg"];
+const SC_H_SDEC = ["| SDEC | 50Hz","| SDEC | 60Hz","| 技术参数 Technical Parameters | 技术参数 Technical Parameters","| Open | Soundproof","| Engine | Cyl","| Displacement | Open TypeDimention","| Weight | Soundproof","| Weight | Open","| Soundproof | Engine","| Cyl | Displacement","| Open TypeDimention | Weight","| Soundproof | Weight","| Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","| 重量 | Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","重量","| 开架机型 | 静音机型","| 备用 | 常用","| 动力型号 | 数","| 静音尺寸 | 开架机型","| 静音机型 | 备用","| 常用 | 动力型号","| 数 | 静音尺寸","| kW | kW","| L | mm","| Kg | mm","| Kg | kW | kW","| L | mm","| Kg | mm","Kg"];
 CATALOG_TEXT.senci = [{
   file: "202504287584",
   model: /^SC\d+[A-Z]+$/,
@@ -102,6 +124,15 @@ CATALOG_TEXT.senci = [{
     sc("WEICHAI 60Hz", 60, ["| WEICHAI | 60Hz","| 技术参数 Technical Parameters | SDEC SERIES","| Open | Soundproof","| Engine | Cyl","| Displacement | Open TypeDimention","| Weight | Soundproof","| Weight | 上柴系列","| Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","重量","| 开架机型 | 静音机型","| 备用 | 常用","| 动力型号 | 数","静音尺寸","| kW | kW","| L | mm","| Kg | mm","Kg"], "| SDEC | 50Hz"),
     sc("PERKINS 50Hz", 50, ["| PERKINS SERIES | PERKINS | 50Hz","技术参数 Technical Parameters","| 珀金斯系列 | Open","| Soundproof | Engine","| Cyl | Displacement","| Open TypeDimention | Weight","| Soundproof | Weight","| Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","重量","| 开架机型 | 静音机型","| 备用 | 常用","| 动力型号 | 数","静音尺寸","| kW | kW","| L | mm","| Kg | mm","Kg"]),
     sc("VOLVO PENTA 50Hz (trang 17–18)", 50, ["| 17. | .18","| Open | Soundproof","| Engine | Cyl","| Displacement | Open TypeDimention","| Weight | Soundproof","Weight","| Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","重量","| 开架机型 | 静音机型","| 备用 | 常用","| 动力型号 | 数","静音尺寸","| kW | kW","| L | mm","| Kg | mm","Kg"], "| PANGU SERIES | PANGU | 50Hz"),
+    // Pages of TWO tables 50 | 60 Hz (catalogue-tiep-2 C5, Khoa 16/12/2026 "theo đề xuất"; read from the page images rendered on
+    // Actions, PDF pages 5 / 7 / 10 = printed 05–06, 09–10, 15–16): each page prints "50Hz" over the LEFT table (its note "rotating
+    // speed 1500RPM, frequency 50Hz") and "60Hz" over the RIGHT one (Chinese note "转速为1800RPM，频率60Hz"; the SDEC English note
+    // prints "1500RPM, frequency 60Hz"): `twin` left 50 / right 60. A line of one row only (`single`) is a row of the table the
+    // image shows running on alone: DCEC and SDEC the left (50 Hz; DCEC's left also has rows where the right has none), YUCHAI the
+    // right (60 Hz, 40 rows beside 25). Yuchai 60 Hz prints "*" for "-" in its engine codes ("YC4V35*D21"): copied as printed.
+    { ...sc("DCEC trái | phải (trang 05–06)", 50, SC_H_DCEC), nth: 2, twin: 60, single: { half: 0, at: { 11: 0, 12: 0, 14: 0 } } },
+    { ...sc("YUCHAI trái | phải (trang 09–10)", 50, SC_H_YUCHAI), twin: 60, shape: SC_SHAPE.map((x, i) => (i === 4 ? "codeStar" : x)), single: { half: 1, at: { 11: 0, 12: 1 } } },
+    { ...sc("SDEC trái | phải (trang 15–16)", 50, SC_H_SDEC), twin: 60, single: { half: 0, at: { 12: 0 } } },
   ],
 }];
 
@@ -163,12 +194,11 @@ const SN_DROP = {
     ["| S1000CC | S1000CCS | 1000 | 800 | 910 | 728 | 196 | 4200×1805×2383 | 6058×2438×2896 | 7140 | 12450 | 1800 | KTA38-G2A | 135 | 235 | HCI634H", "bản Nga 20190716044241180 in prime 900 | 720"],
   ],
 };
-// "S250CC" … "S1650CC" (CCEC, 50 Hz): the catalog's set-name reader takes "250CC" for a displacement and writes the row with no
-// set (23 rows; "S275CC6" of the 60 Hz sheet is read): left out, listed — the catalog reader is not changed here.
-const SN_CC = { model: /^S\d+CC$/, why: "tên tổ máy \"S…CC\": danh mục đọc \"250CC\" như dung tích, bản ghi không có tổ máy" };
+// "S250CC" … "S1650CC" (CCEC, 50 Hz; 23 rows) were left out until the catalog's code reader took "250CC" for a displacement
+// (catalogue-tiep-2 C3: `SAONON_CC` of web/catalog.js `isCode`); they are read as every other row.
 const snFile = (file, label, freq, alt, head) => ({ file, model: SN_MODEL, sections: [{ label, freq, start: head[0], head, header: snHeader(alt), shape: SN_SHAPE,
   power: [2, 3, 4, 5], keep: [0, 2, 3, 4, 5, 12, 15, 6, 7, 9, 8, 10, 11, 13], side: true,
-  drop: [...(SN_DROP[file] || []).map(([line, why]) => ({ line, why: `các bản in khác số: ${why}` })), SN_CC] }] });
+  drop: [...(SN_DROP[file] || []).map(([line, why]) => ({ line, why: `các bản in khác số: ${why}` }))] }] });
 CATALOG_TEXT.saonon = [
   snFile("20190627034437862", "DIESEL GENSET POWERED BY IMPORTED CUMMINS", 50, "STAMFORD", ["DIESEL GENSET","POWERED BY IMPORTED CUMMINS","| General Specification | Engine Specification","Alternator Model","| Standby power | Prime Power","| Cons | Dimension | Dimension","| Weight | Weight","fuel tank","| Silent | Lube","Coolant","| Open Type | Silent Canopy | 100%","| （Open Type） | （Silent Canopy）","| Open Type | Canopy","| capacity | Engine Model","| Capacity | Capacity","STAMFORD","| kVA | kW","| kVA | kW","| （L/h） | L×W×H（mm）","| L×W×H(mm) | （kg） | （kg）","| （L） | (L) | (L)"]),
   snFile("20190627035137518", "DIESEL GENSET POWERED BY PERKINS", 50, "LEROYSOMER", ["DIESEL GENSET","POWERED BY PERKINS","| General | Specification","| Engine | Specification","Alternator Model","| Standby | Prime Power","| power | Cons","| Dimension | Dimension","| Weight | Weight","| fuel tank | Lube","Coolant","| Open Type | Silent | 100%","| （Open Type） | （Silent Canopy）","| Open Type | Silent","| capacity | Engine","| Model | Capacity","| capacity | LEROYSOMER","| Canopy | （L/h）","| L×W×H（mm） | L×W×H(mm)","| （kg） | Canopy","| （L） | (L) | (L)","| kVA | kW","| kVA | kW","（kg）"]),
@@ -179,6 +209,37 @@ CATALOG_TEXT.saonon = [
   snFile("20190627043534034", "DIESEL GENSET POWERED BY DCEC | POWERED BY CCEC", 60, "STAMFORD", ["| DIESEL GENSET | DIESEL GENSET","| POWERED BY DCEC | POWERED BY CCEC","| Alternator | General","| Specification | Engine","| Specification | Alternator","| General | Specification","| Engine | Specification","| Model | Model","| Standby | Prime","| Power | Cons","| Dimension | Dimension","| Weight | Weight","| fuel tank | Lube","Coolant","| Standbypower | Prime Power","| Cons | Dimension | Dimension","| Weight | Weight","| fuel tank | Lube","| Coolant | Open Type","| Silent Canopy | power | 100%","| （Open Type） | （Silent Canopy）","| Open Type | Silent","| capacity | Engine","| Model | Capacity | Capacity","STAMFORD","| Open Type Silent Canopy | 100%","| （Open Type） | （Silent Canopy）","| Open Type | Silent","| capacity | Engine","| Model | Capacity | Capacity","| STAMFORD | （L/h）","| L×W×H（mm） | （kg）","| Canopy | （L）","| (L) | (L)","| Canopy | kVA","| kW | kVA","| kW | L×W×H(mm)","（kg）","| kVA | kW","| kVA | kW","| （L/h） | L×W×H（mm）","| L×W×H(mm) | （kg） | （kg）","| （L） | (L) | (L)"]),
   snFile("20190627043645877", "DIESEL GENSET POWERED BY PERKINS", 60, "LEROYSOMER", ["DIESEL GENSET","POWERED BY PERKINS","| General | Specification","| Engine Specification | Alternator Model","| Standby | Prime Power","Weight","| power | Cons","| Dimension | Dimension","| Weight | Silent","| fuel tank | Lube","Coolant","| Open Type Silent Canopy | 100%","| （Open Type） | （Silent Canopy）","| Open Type | Canopy","| capacity | EngineModel","| Capacity | Capacity","LEROYSOMER","| kVA | kW","| kVA | kW","| （L/h） | L×W×H（mm）","| L×W×H(mm) | （kg） | （kg）","| （L） | (L) | (L)"]),
 ];
+// saonon catalogue 2023 (Russian, 20231220145229031; catalogue-tiep-2 C4, Khoa 16/12/2026 "theo đề xuất"; test
+// `catalogue-saonon-2023.test.mjs`): four series tables, all "50Hz 3Ph 400V Pf0.8" — SC (Cummins / CCEC), S YC (Yuchai), SSM
+// (Mitsubishi) and SYM (MTU) printed beside SSM on the same lines (`parts`: a line of 16 cells is an SSM row, 12 a SYM row, 28
+// one of each). The marker is every heading line word for word (Russian); the header
+// written gives the columns in English, in the words of the 2019 English sheets of the same series ("Резервная мощность" =
+// Standby power, "Основная мощность" = Prime Power, "Расход топлив 100% (L/h)", "Стандартная форма." = Open Type, "Беззвучный
+// режим." = Silent Canopy, "Модель двигателя", "объём", "Цилиндров", "Ёмкость машинного масла (L)", "Модель генератора"): the
+// order of the columns is the order of the heading words in the `-layout` text, and the oil figure is the 2019 sheets' Lube
+// Capacity for the same sets (S30HC 11, S45HC 11 …). Not written: the coolant column ("Ёмкость охлаждающей жидкости", as for the
+// 2019 sheets: the editions print other figures). These tables replace the old one-row `-layout` tables n2001–2078 whose row
+// they hold whole (`SN23_OLD` of the reading notes): an old table with no row read here stays.
+const SN23 = "20231220145229031";
+const SN23_HEADER = "| Model | Standby power kVA | Standby power kW | Prime Power kVA | Prime Power kW | Engine Model | Alternator Model | Fuel Cons. 100% (L/h) | Dimension (Open Type) L×W×H(mm) | Weight (Open Type) (kg) | Dimension (Silent Canopy) L×W×H(mm) | Weight (Silent Canopy) (kg) | Displacement (L) | Cylinders | Lube Capacity (L)";
+const SN23_SHAPE = ["model", "num", "num", "num", "num", "num", "dims", "num", "dims", "num", "code", "num", "cyl", "num", "numStar", "code"];
+const SN23_KEEP = [0, 1, 2, 3, 4, 10, 15, 5, 6, 7, 8, 9, 11, 12, 13];
+const SN23_YM_HEADER = "| Model | Standby power kVA | Standby power kW | Prime Power kVA | Prime Power kW | Engine Model | Alternator Model | Fuel Cons. 100% (L/h) | Displacement (L) | Cylinders | Lube Capacity (L)";
+const SN23_H_SC = ["| 50Hz 3Ph | 400V Pf0.8", "| Резервная | Основная", "| Расход | Стандартная форма.", "| Беззвучный режим. | Мотор!", "Генератор.", "| мощность | мощность", "| Стандартная | топлив", "| модель | 100%", "Ёмкость", "| Внешний размер | вес", "| Внешний размер | вес", "| Цилиндров Ёмкость охлаждающей | Модель", "| экипажа | kVA", "| kW | kVA", "| kW | Модель двигателя", "| объём | счита машинного жидкости", "| (L/h) | L×W×H (mm)", "| (kg) | L×W×H (mm)", "| (kg) | маслаL)", "генератора", "(L)", "SC Cер"];
+const SN23_H_YC = ["50Hz 3Ph 400V Pf0.8", "| Резервная | Основная", "| Стандартная | форма.", "| Беззвучный режим. | Мотор!", "Генератор.", "| мощность | мощность", "Расход", "| Стандартная | топлив", "| модель | 100%", "| Внешний размер | вес | вес", "| Цилиндров | Ёмкость", "| S | YC Cер", "| экипажа | kVA", "| kW | kVA", "| kW | (L/h)", "| Внешний размер | Модель двигателя", "| объём | счита Ёмкостьохлаждающей", "Модель", "машинного жидкости", "| L×W×H (mm) | (kg)", "| L×W×H (mm) | (kg)", "| (L) | генератора", "маслаL)"];
+const SN23_H_SM = ["| 50Hz | 3Ph 400V Pf0.8 | 50Hz 3Ph | 400V Pf0.8", "| Резервная | Основная", "| Расход | Стандартная", "| форма. | Беззвучный режим.", "| Мотор! | Генератор.", "| Резервная | Основная", "| Расход | Мото", "| р! | Генератор.", "| мощность | мощность | мощность | мощность", "| Стандартная | топлив", "| Стандартная | топлив", "| модель | 100%", "| Внешний размер | вес", "| Внешний размер | вес", "| Цилиндров Ёмкость | Ёмкость", "| Модель | модель | 100%", "| Ёмкость | Ёмкость", "Модель", "| экипажа | kVA", "| kW | kVA", "| kW | Модель двигателя", "| объём | счита машинногоохлаждающей", "| экипажа | kVA", "| kW | kVA", "| kW | (L/h)", "| Модель двигателя | объём", "| Цилиндров | машинного", "охлаждающей", "| (L/h) | L×W×H (mm)", "| (kg) | L×W×H (mm)", "| (kg) | маслаL)", "| жидкости генератора | счита", "| маслаL) | жидкости", "генератора", "| (L) | (L)"];
+const sn23 = (label, head, extra) => ({ label, freq: 50, start: head[0], head, header: SN23_HEADER, shape: SN23_SHAPE, power: [1, 2, 3, 4], keep: SN23_KEEP, ...extra });
+CATALOG_TEXT.saonon.push({ file: SN23, model: SN_MODEL, known: false, sections: [
+  // page 01 prints its list "1 Международный известный бренд…" beside the last rows: the line is 1–2 cells of that text + the
+  // 16 cells of the row (S1375CC … S1875CC); the row is the 16 cells at the end, checked as any row.
+  sn23("SC Cер", SN23_H_SC, { parts: { 16: [0], 17: [1], 18: [2] } }),
+  sn23("S YC Cер", SN23_H_YC),
+  sn23("SSM Cep", SN23_H_SM, { parts: { 16: [0], 28: [0], 12: [] }, end: "| 05 | Точные данные определяются окончательной доставкой заказа",
+    drop: [{ line: "| S1375SSM | 1375 | 1100 | 1250 | 1000 | 2266 | 4550*2200*2443 | 9000 | 12192*2438*2896 | 14400 | S12R-PTA-C | 49.03 | 12V | 180 | 391 | S6L1D-G4",
+      why: "tiêu hao in \"2266\" L/h ở 1000 kW prime (gấp ~9 lần các dòng cùng cỡ; tờ 2019 n5004 ghi 257): ô in lỗi, không biết số đúng → bỏ cả dòng" }] }),
+  { label: "SYM Cap", freq: 50, start: SN23_H_SM[0], head: SN23_H_SM, header: SN23_YM_HEADER, shape: ["model", "num", "num", "num", "num", "num", "code", "num", "num", "num", "numStar", "code"],
+    power: [1, 2, 3, 4], keep: [0, 1, 2, 3, 4, 6, 11, 5, 7, 8, 9], parts: { 12: [0], 28: [16], 16: [] }, end: "| 05 | Точные данные определяются окончательной доставкой заказа" },
+] });
 
 // deman-power (deman-bang-du, Khoa duyệt 14/12/2026): three catalogs by power band (30kW-200kW, 200kW-600kW, 600kW-3000kW) and
 // seven by engine make, every table under a heading "<make>" + "50 Hz Models" / "50Hz (Tier 2) Models" … (a page without its make
@@ -373,20 +434,76 @@ function readLead(spec, text, base) {
 // (the gas pages' "GPL" / "Gas" rows are left out, listed).
 // "gmPow": a power cell; "1.125" / "1.098" (a dot and three digits: the PDF's thousands, ≥ 1000 kVA, "ZEUS RGU1101PO | 796 | 995 |
 // 878 | 1.098") is not read as a figure (1.098 kVA beside 878 kW passes `fits` and would read wrong): the row is left out,
-// listed; no figure is changed.
+// listed; no figure is changed. Only the rows of GM_THOUSANDS below (each listed word for word) are read, as Khoa decided.
 SHAPES.gmPow = (c) => NUM.test(c) && !/^\d{1,3}\.\d{3}$/.test(c);
 const GM_FIRST50 = ["model", "gmPow", "gmPow", "code", "num"], GM_FIRST60 = ["model", "gmPow", "gmPow", "gmPow", "gmPow", "code"];
 const GM_SECOND = ["diesel", "num", "num", "num", "num", "code", "num", "num", "num", "num"];
 const GM_LEGEND = /^\| [A-Z]{1,2} \| Motore? [A-Z][A-Z ]*[A-Z]$/;
 SHAPES.diesel = (c) => /^diesel$/i.test(c);
 const GM_MODEL = /^[A-Z]+(-[A-Z]+)? R?GU?\d+[A-Z]+(-[A-Z0-9]+)?\*?$/, GM_FUEL = /^(diesel|gas|gpl|gpl-lpg)$/i;
+// Ngoại lệ TƯỜNG MINH (genmac-tiep, Khoa 16/12/2026, cau-hoi catalogue-5-ncc C1): các dòng ≥ 1000 kVA in số bằng dấu chấm hàng
+// nghìn kiểu Ý ("1.125" = 1125 kVA). CHỈ đúng các dòng này của hai catalogue genmac, liệt kê nguyên văn (mọi dòng của mục, theo thứ
+// tự trang: dòng model, dòng diesel, có khi dòng "n.a." của các ô kích thước / kg ngay dưới); phần tử cuối là dòng ghi vào bảng:
+// từng ô như in, chỉ (1) bỏ dấu chấm của ô "d.ddd", (2) tách ô gộp hai số ("1.002 1.253" = PRP kW + PRP kVA, "1500 diesel" =
+// RPM + nhiên liệu), (3) nối model gãy hai ô ("ZEUS | GU1001CO"), (4) đưa ô "n.a." của dòng ngay dưới vào cuối (không là số: không
+// đọc), (5) tách model khỏi ô chấm nghìn dính sau nó ("PLATINUM G900DSS 1.000", soát #1798 C1). Không nới `gmPow` / NUM chung: dòng khác có "d.ddd" vẫn bị bỏ. Chữ trang đổi (một dòng khác một ký tự) → mục không áp, dòng
+// bị bỏ như trước. Dòng vẫn qua mọi phép kiểm khác (dạng ô, số trong model khớp công suất: "GU13011CO" bị bỏ). Test
+// `catalogue-genmac.test.mjs` kiểm (1)–(5).
+export const GM_THOUSANDS = {
+  "GENMAC_CG50Hz-Industrial": [
+    ["| ZEUS G1000PO | 1.125 | 1.035 | 4008-TAG2A | 1500", "| diesel | 8 | 30560 | 400 | 3 | QTVA-7320 | 4900 | 2100 | 2300 | 8020", "| ZEUS G1000PO | 1125 | 1035 | 4008-TAG2A | 1500 | diesel | 8 | 30560 | 400 | 3 | QTVA-7320 | 4900 | 2100 | 2300 | 8020"],
+    ["| ZEUS G1150PO | 1.250 | 1.130 | 4008-30TAG3 | 1500", "| diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 4810 | 2200 | 2100 | 8500", "| ZEUS G1150PO | 1250 | 1130 | 4008-30TAG3 | 1500 | diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 4810 | 2200 | 2100 | 8500"],
+    ["| ZEUS G1260PO | 1.350 | 1.253 | 4012-46TWG2A | 1500", "| diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 5300 | 2050 | 2400 | 10500", "| ZEUS G1260PO | 1350 | 1253 | 4012-46TWG2A | 1500 | diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 5300 | 2050 | 2400 | 10500"],
+    ["| ZEUS G1500PO | 1.656 | 1.505 | 4012-46TAG2A | 1500", "| diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 5300 | 2100 | 2400 | 12150", "| ZEUS G1500PO | 1656 | 1505 | 4012-46TAG2A | 1500 | diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 5300 | 2100 | 2400 | 12150"],
+    ["| ZEUS G1700PO | 1.875 | 1.705 | 4012-46TAG3A | 1500", "| diesel | 12 | 45840 | 400 | 1 | QTV2A-7320 | 5300 | 2200 | 2400 | 12700", "| ZEUS G1700PO | 1875 | 1705 | 4012-46TAG3A | 1500 | diesel | 12 | 45840 | 400 | 1 | QTV2A-7320 | 5300 | 2200 | 2400 | 12700"],
+    ["| ZEUS G2000PO | 2.250 | 2.000 | 4016-61TRG2 | 1500", "| diesel | 16 | 61120 | 400 | 1 | QTV2A-7320 | 6050 | 2150 | 2550 | 13920", "| ZEUS G2000PO | 2250 | 2000 | 4016-61TRG2 | 1500 | diesel | 16 | 61120 | 400 | 1 | QTV2A-7320 | 6050 | 2150 | 2550 | 13920"],
+    ["| ZEUS G2250PO | 2.500 | 2.250 | 4016-61TRG3 | 1500", "| diesel | 16 | 61120 | 400 | 1 | QTV2A-7320 | 6400 | 2150 | 2550 | 16220", "| ZEUS G2250PO | 2500 | 2250 | 4016-61TRG3 | 1500 | diesel | 16 | 61120 | 400 | 1 | QTV2A-7320 | 6400 | 2150 | 2550 | 16220"],
+    ["| EXTREME G1000PS | 1.125 | 1.035 | 4008-TAG2A | 1500", "| diesel | 8 | 30560 | 400 | 3 | QTVA-7320 | 8600 | 2200 | 3200 | 11450", "| EXTREME G1000PS | 1125 | 1035 | 4008-TAG2A | 1500 | diesel | 8 | 30560 | 400 | 3 | QTVA-7320 | 8600 | 2200 | 3200 | 11450"],
+    ["| EXTREME G1150PS | 1.250 | 1.130 | 4008-30TAG3 | 1500", "| diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14100", "| EXTREME G1150PS | 1250 | 1130 | 4008-30TAG3 | 1500 | diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14100"],
+    ["| EXTREME G1260PS | 1.350 | 1.253 | 4012-46TWG2A | 1500", "| diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14100", "| EXTREME G1260PS | 1350 | 1253 | 4012-46TWG2A | 1500 | diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14100"],
+    ["| EXTREME G1500PS | 1.656 | 1.505 | 4012-46TAG2A | 1500", "| diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 9380 | 2200 | 3400 | 14050", "| EXTREME G1500PS | 1656 | 1505 | 4012-46TAG2A | 1500 | diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 9380 | 2200 | 3400 | 14050"],
+    ["| EXTREME G1700PS | 1.875 | 1.705 | 4012-46TAG3A | 1500", "| diesel | 12 | 45840 | 400 | 1 | QTV2A-7320 | 9380 | 2900 | 3550 | 15500", "| EXTREME G1700PS | 1875 | 1705 | 4012-46TAG3A | 1500 | diesel | 12 | 45840 | 400 | 1 | QTV2A-7320 | 9380 | 2900 | 3550 | 15500"],
+    ["| ZEUS G1010CO | 1.100 | 1.000 | KTA38G14 | 1500 diesel | 12 | 37800 | 400 | 2 | QTVA-7320 | 5000 | 2200 | 2400 | 9000", "| ZEUS G1010CO | 1100 | 1000 | KTA38G14 | 1500 | diesel | 12 | 37800 | 400 | 2 | QTVA-7320 | 5000 | 2200 | 2400 | 9000"],
+    ["| ZEUS G1250CO | 1.350 | 1.260 | KTA50G3 | 1500 diesel | 16 | 50300 | 400 | 2 | QTV2A-7320 | 5500 | 2200 | 2400 | 11200", "| ZEUS G1250CO | 1350 | 1260 | KTA50G3 | 1500 | diesel | 16 | 50300 | 400 | 2 | QTV2A-7320 | 5500 | 2200 | 2400 | 11200"],
+    ["| EXTREME G1010CS | 1.100 | 1.000 | KTA38G14 | 1500", "| diesel | 12 | 37800 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 12300", "| EXTREME G1010CS | 1100 | 1000 | KTA38G14 | 1500 | diesel | 12 | 37800 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 12300"],
+    ["| EXTREME G1250CS | 1.350 | 1.260 | KTA50G3 | 1500", "| diesel | 16 | 50300 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14870", "| EXTREME G1250CS | 1350 | 1260 | KTA50G3 | 1500 | diesel | 16 | 50300 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14870"],
+    ["| ZEUS G1000BO | 1.100 | 1.000 | 12M26G1100/5 | 1500", "| diesel | 12 | 3180 | 400 | 3 | QTVA-7320 | 4100 | 2100 | 2000 | 6500", "| ZEUS G1000BO | 1100 | 1000 | 12M26G1100/5 | 1500 | diesel | 12 | 3180 | 400 | 3 | QTVA-7320 | 4100 | 2100 | 2000 | 6500"],
+    ["| ZEUS G1150BO | 1.250 | 1.150 | 12M33G1250/5 | 1500", "| diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2530 | 9000", "| ZEUS G1150BO | 1250 | 1150 | 12M33G1250/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2530 | 9000"],
+    ["| ZEUS G1250BO | 1.350 | 1.250 | 12M33G1400/5 | 1500", "| diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2530 | 9100", "| ZEUS G1250BO | 1350 | 1250 | 12M33G1400/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2530 | 9100"],
+    ["| ZEUS G1500BO | 1.650 | 1.500 | 12M33G1650/5 | 1500", "| diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2530 | 9300", "| ZEUS G1500BO | 1650 | 1500 | 12M33G1650/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2530 | 9300"],
+    ["| ZEUS G1700BO | 1.900 | 1.750 | 16M33G1900/5 | 1500", "| diesel | 16 | 5230 | 400 | 2 | QTVA-7320 | 5400 | 2220 | 2700", "n.a.", "| ZEUS G1700BO | 1900 | 1750 | 16M33G1900/5 | 1500 | diesel | 16 | 5230 | 400 | 2 | QTVA-7320 | 5400 | 2220 | 2700 | n.a."],
+    ["| ZEUS G2000BO | 2.250 | 2.080 | 20M33G2250/5 | 1500", "| diesel | 20 | 6540 | 400 | 1 | QTVA-7320 | 5400 | 2220 | 2700 | 15930", "| ZEUS G2000BO | 2250 | 2080 | 20M33G2250/5 | 1500 | diesel | 20 | 6540 | 400 | 1 | QTVA-7320 | 5400 | 2220 | 2700 | 15930"],
+    ["| ZEUS G2500BO | 2.750 | 2.500 | 12M55G2750/5 | 1500", "| diesel | 12 | 6565 | 400 | 1 | QTVA-7320", "| n.a. | n.a. | n.a. | n.a.", "| ZEUS G2500BO | 2750 | 2500 | 12M55G2750/5 | 1500 | diesel | 12 | 6565 | 400 | 1 | QTVA-7320 | n.a. | n.a. | n.a. | n.a."],
+    ["| PLATINUM G1000BS | 1.100 | 1.000 | 12M26G1100/5 | 1500", "| diesel | 12 | 3180 | 400 | 3 | QTVA-7320 | 5800 | 1940 | 2550 | 8800", "| PLATINUM G1000BS | 1100 | 1000 | 12M26G1100/5 | 1500 | diesel | 12 | 3180 | 400 | 3 | QTVA-7320 | 5800 | 1940 | 2550 | 8800"],
+    ["| EXTREME G1150BS | 1.250 | 1.150 | 12M33G1250/5 | 1500", "| diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14000", "| EXTREME G1150BS | 1250 | 1150 | 12M33G1250/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14000"],
+    ["| EXTREME G1250BS | 1.350 | 1.250 | 12M33G1400/5 | 1500", "| diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14000", "| EXTREME G1250BS | 1350 | 1250 | 12M33G1400/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14000"],
+    ["| EXTREME G1500BS | 1.650 | 1.500 | 12M33G1650/5 | 1500", "| diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14500", "| EXTREME G1500BS | 1650 | 1500 | 12M33G1650/5 | 1500 | diesel | 12 | 3920 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3400 | 14500"],
+    ["| EXPERT G900DSO | 1.000 | 910 | DP222CC | 1500 diesel | 12 | 21927 | 900 | 7 | QTVA-7320 | 3640 | 1700 | 2440 | 5500", "| EXPERT G900DSO | 1000 | 910 | DP222CC | 1500 | diesel | 12 | 21927 | 900 | 7 | QTVA-7320 | 3640 | 1700 | 2440 | 5500"],
+    // (5) model dính ô chấm nghìn "PLATINUM G900DSS 1.000" (soát #1798 C1, Khoa duyệt 16/12/2026): tách model + LTP 1000
+    ["| PLATINUM G900DSS 1.000 | 910 | DP222CC | 1500", "| diesel | 12 | 21927 | 400 | 3 | QTVA-7320 | 5800 | 1940 | 2550 | 6900", "| PLATINUM G900DSS | 1000 | 910 | DP222CC | 1500 | diesel | 12 | 21927 | 400 | 3 | QTVA-7320 | 5800 | 1940 | 2550 | 6900"],
+  ],
+  "GENMAC_CG60Hz-Industrial": [
+    ["| ZEUS RGU1101PO | 796 | 995 | 878 | 1.098 | 4008-TAG2", "| Diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2300 | 8000", "| ZEUS RGU1101PO | 796 | 995 | 878 | 1098 | 4008-TAG2 | Diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 4900 | 2100 | 2300 | 8000"],
+    ["| ZEUS RGU1301PO | 1.002 1.253 | 1.108 1.385 | 4012-46TWG2A", "| Diesel | 12 | 45480 | 400 | 2 | QTV2A-7320 | 5300 | 2050 | 2400 | 10290", "| ZEUS RGU1301PO | 1002 | 1253 | 1108 | 1385 | 4012-46TWG2A | Diesel | 12 | 45480 | 400 | 2 | QTV2A-7320 | 5300 | 2050 | 2400 | 10290"],
+    ["| ZEUS GU1601PO | 1.208 1.510 | 1.329 1.661 | 4012-46TAG2A", "| Diesel | 12 | 45480 | 400 | 2 | QTV2A-7320 | 5230 | 2030 | 2352 | 12000", "| ZEUS GU1601PO | 1208 | 1510 | 1329 | 1661 | 4012-46TAG2A | Diesel | 12 | 45480 | 400 | 2 | QTV2A-7320 | 5230 | 2030 | 2352 | 12000"],
+    ["| EXTREME GU1101PS | 796 | 995 | 878 | 1.098 | 4008-TAG2", "| Diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3200 | 11450", "| EXTREME GU1101PS | 796 | 995 | 878 | 1098 | 4008-TAG2 | Diesel | 8 | 30560 | 400 | 2 | QTVA-7320 | 8600 | 2200 | 3200 | 11450"],
+    ["| EXTREME RGU1301PS | 1.002 1.253 | 1.108 1.385 | 4012-46TWG2A", "| Diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 9380 | 2900 | 3550 | 14900", "| EXTREME RGU1301PS | 1002 | 1253 | 1108 | 1385 | 4012-46TWG2A | Diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 9380 | 2900 | 3550 | 14900"],
+    ["| EXTREME GU1601PS | 1.208 1.510 | 1.329 1.661 | 4012-46TAG2A", "| Diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 9380 | 2900 | 3550 | 14970", "| EXTREME GU1601PS | 1208 | 1510 | 1329 | 1661 | 4012-46TAG2A | Diesel | 12 | 45840 | 400 | 2 | QTV2A-7320 | 9380 | 2900 | 3550 | 14970"],
+    ["| ZEUS | GU1001CO | 727 | 909 | 800 | 1.000 | QSK23G3", "| Diesel | 6 | 23100 | 400 | 3 | QTVA-7320 | 4500 | 2200 | 2400 | 3770", "| ZEUS GU1001CO | 727 | 909 | 800 | 1000 | QSK23G3 | Diesel | 6 | 23100 | 400 | 3 | QTVA-7320 | 4500 | 2200 | 2400 | 3770"],
+    ["| ZEUS | GU13011CO | 910 | 1.138 | 1.000 1.250 | KTA38G14", "| Diesel | 12 | 37800 | 400 | 2 | QTV2A-7320 | 5000 | 2200 | 2400 | 9000", "| ZEUS GU13011CO | 910 | 1138 | 1000 | 1250 | KTA38G14 | Diesel | 12 | 37800 | 400 | 2 | QTV2A-7320 | 5000 | 2200 | 2400 | 9000"],
+    ["| ZEUS | GU1601CO | 1.135 1.419 | 1.280 1.600 | KTA50G3", "| Diesel | 16 | 50000 | 400 | 2 | QTV2A-7320 | 5500 | 2200 | 2400 | 11200", "| ZEUS GU1601CO | 1135 | 1419 | 1280 | 1600 | KTA50G3 | Diesel | 16 | 50000 | 400 | 2 | QTV2A-7320 | 5500 | 2200 | 2400 | 11200"],
+    ["| EXTREME | GU1001CS | 727 | 909 | 800 | 1.000 | QSK23G3", "| Diesel | 6 | 23100 | 400 | 3 | QTVA-7320 | 5700 | 2200 | 3400 | 9600", "| EXTREME GU1001CS | 727 | 909 | 800 | 1000 | QSK23G3 | Diesel | 6 | 23100 | 400 | 3 | QTVA-7320 | 5700 | 2200 | 3400 | 9600"],
+    ["| EXTREME | GU1311CS | 910 | 1.138 | 1.000 1.250 | KTA38G14", "| Diesel | 12 | 37800 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 12540", "| EXTREME GU1311CS | 910 | 1138 | 1000 | 1250 | KTA38G14 | Diesel | 12 | 37800 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 12540"],
+    ["| EXTREME | GU1601CS | 1.135 1.419 | 1.280 1.600 | KTA50G3", "| Diesel | 16 | 50000 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14870", "| EXTREME GU1601CS | 1135 | 1419 | 1280 | 1600 | KTA50G3 | Diesel | 16 | 50000 | 400 | 2 | QTV2A-7320 | 8600 | 2200 | 3400 | 14870"],
+  ],
+};
 CATALOG_TEXT.genmac = [
   { file: "GENMAC_CG50Hz-Industrial", model: GM_MODEL, known: false,
-    pairs: { freq: 50, first: GM_FIRST50, second: GM_SECOND, keep: [0, 1, 2, 3, 4, 6, 14], power: [1, 2],
-      header: "| MODEL | LTP kVA | PRP kVA | ENGINE model | RPM | cylinders | Kg", mark: ["| LTP | PRP", "| kVA | kVA", "| model | RPM", "| cylinders | cm3"], legend: GM_LEGEND } },
+    pairs: { freq: 50, first: GM_FIRST50, second: GM_SECOND, keep: [0, 1, 2, 3, 4, 6, 7, 14], power: [1, 2],
+      header: "| MODEL | LTP kVA | PRP kVA | ENGINE model | RPM | cylinders | cm3 | Kg", mark: ["| LTP | PRP", "| kVA | kVA", "| model | RPM", "| cylinders | cm3"], legend: GM_LEGEND } },
   { file: "GENMAC_CG60Hz-Industrial", model: GM_MODEL, known: false,
-    pairs: { freq: 60, first: GM_FIRST60, second: GM_SECOND, keep: [0, 1, 2, 3, 4, 5, 7, 15], power: [1, 2, 3, 4],
-      header: "| MODEL | PRP kW | PRP kVA | LTP kW | LTP kVA | ENGINE model | cylinders | Kg", mark: ["| kW | kVA", "| PRP | PRP", "| LTP | LTP", "| cylinders | cm3"], legend: GM_LEGEND } },
+    pairs: { freq: 60, first: GM_FIRST60, second: GM_SECOND, keep: [0, 1, 2, 3, 4, 5, 7, 8, 15], power: [1, 2, 3, 4],
+      header: "| MODEL | PRP kW | PRP kVA | LTP kW | LTP kVA | ENGINE model | cylinders | cm3 | Kg", mark: ["| kW | kVA", "| PRP | PRP", "| LTP | LTP", "| cylinders | cm3"], legend: GM_LEGEND } },
 ];
 
 // `pairs` (genmac): { tables, dropped, missing } as readCatalog.
@@ -394,8 +511,22 @@ function readPairs(spec, text, base) {
   const p = spec.pairs, lines = text.split(/\r?\n/).map((l) => l.trim());
   const ok = (cells, shape) => cells.length === shape.length && cells.every((c, i) => SHAPES[shape[i]](c, spec));
   const dropped = [], blocks = [];
+  // GM_THOUSANDS: a listed entry whose lines stand word for word from line i on is one row (its written cells); "n.a." (from the
+  // line under it, listed) passes the figure shape of the size / kg cells only, and is not read (no figure)
+  const listed = GM_THOUSANDS[spec.file] || [];
+  const naOk = (cells, shape) => cells.length === shape.length && cells.every((c, i) => SHAPES[shape[i]](c, spec) || (c === "n.a." && i >= 6 && shape[i] === "num"));
   let cur = null;
   for (let i = 0; i < lines.length; i++) {
+    const hit = listed.find((x) => x.slice(0, -1).every((l, j) => lines[i + j] === l));
+    if (hit) {
+      const c = cellsOf(hit[hit.length - 1]), a = c.slice(0, p.first.length), b = c.slice(p.first.length);
+      const why = !ok(a, p.first) ? `dòng model (ngoại lệ chấm nghìn) không đúng dạng cột` : !naOk(b, p.second) ? `dòng sau (ngoại lệ chấm nghìn) không đúng dạng cột` : null;
+      if (!cur || cur.end !== i) blocks.push((cur = { start: i, end: i, rows: [] }));
+      cur.rows.push({ cells: c, line: hit.slice(0, -1).join(" ⏎ "), why, listed: true });
+      cur.end = i + hit.length - 1;
+      i += hit.length - 2;
+      continue;
+    }
     const a = lines[i].startsWith("|") ? cellsOf(lines[i]) : [];
     const b = (lines[i + 1] || "").startsWith("|") ? cellsOf(lines[i + 1]) : [];
     // a model line, or any line right above a fuel line ("| EXPERT | G250VO | …", "| MINICAGE | RGU10000KEO | …"): listed when not read
@@ -480,10 +611,19 @@ export function readCatalog(spec, text, base) {
       if (!hasModel) { if (cells.some((c) => /\d/.test(c))) { last = null; dropped.push({ section: s.label, line: l, why: "dòng không có model (mảnh dòng tách / chữ trang)" }); } continue; }
       last = null;
       // `side` (saonon): two tables of the same frequency side by side — a line of one or two rows, each n cells
-      const blocks = s.side && cells.length === 2 * n ? 2 : halves;
-      if (cells.length !== n * blocks) { dropped.push({ section: s.label, line: l, why: `${cells.length} ô, tiêu đề ${n * halves} cột${s.side ? ` (hoặc ${2 * n} ô: hai dòng cạnh nhau)` : ""}` }); continue; }
+      // `parts` (saonon 2023 SSM | SYM): two tables of DIFFERENT widths side by side, each its own section over the same heading;
+      // { <cells of the line>: [offset of this section's row] } — [] = a row of the other section only (passed over, the other
+      // section reads or lists it); a line of a width not named is left out and listed.
+      // `single` (senci pages of two tables 50 | 60 Hz, catalogue-tiep-2 C5): a line that holds ONE row (the other table has no row
+      // at that height, or ended) — { half, at: { <cells of the line>: offset of the row } }; the half is the one the PAGE IMAGE shows
+      // (soát mắt ảnh trang trên Actions: every such line of the page is a row of that table), the offset passes over a note cell
+      // printed on the same line ("以上技术参数…", "Mecc Alte, Marathon…"). A line of another width is left out and listed.
+      if (s.parts && s.parts[cells.length] && !s.parts[cells.length].length) continue;
+      const one = s.twin && s.single && cells.length !== 2 * n ? s.single.at[cells.length] : undefined;
+      const blocks = one != null ? 1 : s.parts ? (s.parts[cells.length] || []).length : s.side && cells.length === 2 * n ? 2 : halves;
+      if (one == null && (s.parts ? !blocks : cells.length !== n * blocks)) { dropped.push({ section: s.label, line: l, why: `${cells.length} ô, tiêu đề ${n * halves} cột${s.side ? ` (hoặc ${2 * n} ô: hai dòng cạnh nhau)` : ""}${s.parts ? ` (dòng ${Object.keys(s.parts).join(" / ")} ô)` : ""}` }); continue; }
       for (let h = 0; h < blocks; h++) {
-        const part = cells.slice(h * n, (h + 1) * n);
+        const at0 = one != null ? one : s.parts ? s.parts[cells.length][h] : h * n, part = cells.slice(at0, at0 + n);
         const bad = part.map((c, i) => (SHAPES[shape[i]](c, spec) ? -1 : i)).filter((i) => i >= 0);
         if (bad.length) { dropped.push({ section: s.label, line: l, why: `ô không đúng dạng cột: ${bad.map((i) => `${i + 1} "${part[i]}"`).join(", ")}` }); continue; }
         let figs = (s.power || []).map((i) => figOf(part[i])).filter((v) => v != null);
@@ -497,7 +637,7 @@ export function readCatalog(spec, text, base) {
         const dr = (s.drop || []).find((d) => (d.model ? d.model.test(part[0]) : d.line === `| ${part.join(" | ")}`));
         if (dr) { dropped.push({ section: s.label, line: `| ${part.join(" | ")}`, why: dr.why }); continue; }
         // `keep` (saonon): the cells written, in the order of the header written (the others are only checked for shape)
-        const row = `| ${(s.keep ? s.keep.map((i) => part[i]) : part).join(" | ")}`, g = s.twin ? h : 0;
+        const row = `| ${(s.keep ? s.keep.map((i) => part[i]) : part).join(" | ")}`, g = s.twin ? (one != null ? s.single.half : h) : 0;
         groups[g].rows.push(row);
         last = { g, row, line: l };
       }

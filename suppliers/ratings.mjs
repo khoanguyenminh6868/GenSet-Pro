@@ -53,6 +53,24 @@ const dashLines = (L, at, n, w) => {
 };
 // Phase as the sheet itself writes it: "Single Phase" (title "(Single Phase)", "Single Phase Efficiency Curves") and no "Three
 // Phase" → 1; the reverse → 3; neither or both → null (never from the voltages).
+// Tờ Stamford "Dedicated Single Phase" mẫu PI144 (PI144G / PI144F / PI144D Winding 05 / 06, stamford-avk-china n1101–1103;
+// stamford-mot-pha, Khoa duyệt 16/12/2026 C1 soát #1803): tờ tự ghi "Dedicated Single Phase generators have 4 ends brought" (mục
+// TERMINALS & TERMINAL BOX) và mọi dòng điện áp của khối định mức là "| Series (V) | 220 | 230 | 240 …" liền trên "| Parallel (V) |
+// 110 | 115 | 120 …" (không dòng Star / Delta nào). Bộ đọc định mức CHƯA đọc khối này (không ra dòng `ratings`), nên hàm chỉ là
+// căn cứ số pha nguồn cho `sheetPhaseOf` (config-bot), không sinh số. Cần ĐỦ cả hai ý; không suy từ điện áp.
+export function stamfordDedicatedSingle(text) {
+  const L = String(text || "").split("\n");
+  if (!L.some((l) => /Dedicated Single Phase generators have 4 ends/i.test(l))) return false;
+  if (L.some((l) => /(?:Star|Delta) \(V\)/i.test(l))) return false;
+  let pairs = 0;
+  for (let i = 0; i < L.length; i++) {
+    if (/^\|\s*Parallel \(V\)\s*\|/.test(L[i]) && !/^\|\s*Series \(V\)\s*\|/.test(L[i - 1] || "")) return false;
+    if (!/^\|\s*Series \(V\)\s*\|/.test(L[i])) continue;
+    if (!/^\|\s*Parallel \(V\)\s*\|/.test(L[i + 1] || "")) return false;
+    pairs++;
+  }
+  return pairs > 0;
+}
 const sheetPhase = (L) => { const t = L.join("\n"), one = /single[\s-]phase/i.test(t), three = /three[\s-]phase/i.test(t); return one && !three ? 1 : three && !one ? 3 : null; };
 const FIG = /^\d+(\.\d+)?$/;
 // The rows of a dashLines block (n1075): group g = heading group g, its voltages the g-th voltage line, its kVA / kW / efficiency
