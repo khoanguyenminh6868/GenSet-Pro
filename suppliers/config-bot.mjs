@@ -9699,19 +9699,36 @@ const NOINFO_KEY = { cylinders: "cyl", compression: "compr", governor: "gov" }, 
 // nhãn của mục kèm giá trị (nén "Compression ratio | 17.5:1"; điều tốc "Governor / Governing | …"; xi lanh "Cylinders | 6"), hoặc dòng có
 // chính mã kèm giá trị (catalog khoảng trắng "YCT16660-G31 CN 6/L 16.35 ECU") → CÓ thông tin: giữ chưa rõ / cần xác nhận, ghi tệp + dòng.
 // Mọi NCC, cả tờ một tổ máy của NCC khác (C2). Chỉ mục đọc một lần mỗi tiến trình (bộ nhớ đệm theo thư mục), kết quả nhớ theo mã + mục.
+// Chỉ mục CHỈ giữ bản ép chữ-số của mỗi tệp (một Buffer), chữ tệp đọc lại từ đĩa khi bản ép có mã (tran-bo-nho-1774, 16/12/2026):
+// giữ cả chữ gốc của 21.000 tệp (195 MB) thêm ~600 MB heap suốt lượt, `config-bot run` / `check` vượt trần 2 GB của Node (mã thoát 134).
 const TEXT_LABEL = { compression: /compression\s*ratio|t[ỉỷ]\s*(?:s[ốo]|l[ệe])\s*n[ée]n|压缩比/i, governor: /govern|đi[ềe]u\s*t[ốo]c|调速/i, cylinders: /cylinder|(?:xi|xy)\s*-?\s*lanh|缸数|气缸数|汽缸数/i };
 const TEXT_VALUE = { compression: /\d{1,2}(?:[.,]\d{1,2})?\s*[:：]\s*0?1(?![\d.])|\|\s*\d{1,2}(?:[.,]\d{1,2})?\s*\|?\s*$/, governor: /electr|mechan|\bECU\b|\bECM\b|đi[ệe]n\s*t[ửu]|c[ơo]\s*kh[íi]|电子|电控|机械|hydraul|isochron/i, cylinders: /(?<![\d.,])\d{1,2}(?![\d.,])/ };
 const ROW_VALUE = { compression: /\d{1,2}(?:[.,]\d{1,2})?\s*[:：]\s*0?1(?![\d.])/, governor: /\bECU\b|\bECM\b|electronic|mechanical|电子|机械/i, cylinders: /(?<![\d.,])\d{1,2}\s*\/\s*[LV](?![a-z])|\b[LV]\s*\d{1,2}\b|\d{1,2}\s*(?:cyl|xi\s*lanh|xy\s*lanh)/i };
 const SRC_TEXT = new Map();
 const squashCode = (s) => String(s || "").normalize("NFKC").toUpperCase().replace(/[^A-Z0-9]/g, "");
+// Bản ép của mọi tệp nối thành MỘT Buffer (1 byte / ký tự, ngoài heap JS), ngăn bằng "\n" (không phải chữ-số nên mã không khớp vắt
+// qua hai tệp); `starts[i]` = vị trí đầu tệp i. Chuỗi JS ép từ chữ Unicode vẫn 2 byte / ký tự (~250 MB): đừng giữ chuỗi.
 function srcTextIndex(dir) {
   if (SRC_TEXT.has(dir)) return SRC_TEXT.get(dir);
-  const files = [];
-  const walk = (d) => { let es = []; try { es = fs.readdirSync(d, { withFileTypes: true }); } catch { return; } for (const e of es) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else if (e.name.endsWith(".md")) { const t = fs.readFileSync(p, "utf8"); files.push({ file: path.relative(dir, p).split(path.sep).join("/"), text: t, sq: squashCode(t) }); } } };
+  const files = [], parts = [], starts = [];
+  let off = 0;
+  const walk = (d) => { let es = []; try { es = fs.readdirSync(d, { withFileTypes: true }); } catch { return; } for (const e of es) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else if (e.name.endsWith(".md")) { const b = Buffer.from(squashCode(fs.readFileSync(p, "utf8")) + "\n", "latin1"); files.push({ file: path.relative(dir, p).split(path.sep).join("/"), path: p }); starts.push(off); parts.push(b); off += b.length; } } };
   walk(dir);
-  const ix = { files, memo: new Map() };
+  const ix = { files, starts, buf: Buffer.concat(parts, off), memo: new Map() };
   SRC_TEXT.set(dir, ix);
   return ix;
+}
+// Chỉ số các tệp (tăng dần, đúng thứ tự `files`) mà bản ép có `sq`.
+function srcFilesWith(ix, sq) {
+  const out = [], needle = Buffer.from(sq, "latin1");
+  for (let at = ix.buf.indexOf(needle); at >= 0; ) {
+    let lo = 0, hi = ix.starts.length - 1;
+    while (lo < hi) { const mid = (lo + hi + 1) >> 1; if (ix.starts[mid] <= at) lo = mid; else hi = mid - 1; }
+    out.push(lo);
+    const next = lo + 1 < ix.starts.length ? ix.starts[lo + 1] : ix.buf.length;
+    at = ix.buf.indexOf(needle, next);
+  }
+  return out;
 }
 export function sourceTextInfo(model, code, { sourcesDir = path.join(ROOT, "sources") } = {}) {
   const sq = squashCode(model);
@@ -9720,9 +9737,9 @@ export function sourceTextInfo(model, code, { sourcesDir = path.join(ROOT, "sour
   if (ix.memo.has(mk)) return ix.memo.get(mk);
   const sep = String.raw`[\s\-_.·–—/]*`, re = new RegExp(`(?<![A-Za-z0-9])${[...sq].join(sep)}(?![A-Za-z0-9])(?!-[A-Za-z0-9])(?!\\.[A-Za-z0-9])`, "i");
   const out = [];
-  for (const f of ix.files) {
-    if (!f.sq.includes(sq)) continue;
-    const lines = f.text.normalize("NFKC").split("\n");
+  for (const fi of srcFilesWith(ix, sq)) {
+    const f = ix.files[fi];
+    const lines = fs.readFileSync(f.path, "utf8").normalize("NFKC").split("\n");
     if (!lines.some((l) => re.test(l))) continue;
     lines.forEach((l, i) => {
       const own = re.test(l);

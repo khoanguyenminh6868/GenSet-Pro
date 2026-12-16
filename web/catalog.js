@@ -13177,6 +13177,49 @@
         }
       }
       if (list.every((x) => x.rating !== "standby" || !list.some((y) => y.model === x.model && y.rating === "prime" && y.rpm === x.rpm && y.kW > x.kW))) putPower(put, list);
+    } },
+    // ---- fpt-r24 (Khoa 16/12/2026; test `fpt-r24.test.mjs`). Dòng ghép từ chữ poppler -bbox theo tung độ, đã soát ảnh trang.
+    // FPT R24 G-Drive Data Sheet (n1002), bảng POWER NODES: mỗi dải hàng hai mã xếp chồng (…A01 trên, …A02 dưới) và MỘT dòng số ở giữa
+    // (ô gộp theo chiều dọc trên ảnh trang) → dòng mã | dòng 19 ô số | dòng mã: số cho cả hai mã. 19 ô = 50 Hz stand-by kWm kWe kVA |
+    // prime kWm kWe kVA | 60 Hz như vậy | hiệu suất | "≤ | g/kWh" × 3. Phần SPECIFICATIONS ghi cho cả nền R24 (một dung tích, một
+    // bố trí, một bore × stroke) → gán mọi mã của bảng. Tỉ số nén / kích thước / khối lượng ghi theo "NA 20kVA" / "TC 30/40 kVA",
+    // không theo mã → không đọc (ghép mã ↔ NA / TC là suy ra).
+    { head: /^\| Engine Model \| 50 Hz \/ 1,500 rpm \| 60 Hz \/ 1,800 rpm \| Typical Generator eff\. \| Fuel Consumption/, read(t, put) {
+      const rows = t.rows || [], isCode = (c) => c.length === 1 && /^R24M[A-Z]{3}\d{2}\.\d{2}A\d{2}$/.test(c[0]), list = [], models = [];
+      rows.forEach((line, i) => {
+        const c = cellsOf(line);
+        if (c.length !== 19 || !c.slice(0, 12).every((v) => /^\d+$/.test(v)) || !/^\d+%$/.test(c[12])) return;
+        const a = cellsOf(rows[i - 1] || ""), b = cellsOf(rows[i + 1] || "");
+        if (!isCode(a) || !isCode(b)) return;
+        for (const model of [a[0], b[0]]) {
+          models.push(model);
+          for (const [rating, j, rpm, label] of [["standby", 0, 1500, "50 Hz / 1,500 rpm Stand-by Power kWm (net)"], ["prime", 3, 1500, "50 Hz / 1,500 rpm Prime Power kWm (net)"],
+            ["standby", 6, 1800, "60 Hz / 1,800 rpm Stand-by Power kWm (net)"], ["prime", 9, 1800, "60 Hz / 1,800 rpm Prime Power kWm (net)"]])
+            list.push({ model, rating, rpm, kW: Number(c[j]), raw: c[j], label, line });
+        }
+      });
+      for (const m of models) putLabels(t, put, m, [["disp", "Displacement [L]", /^Displacement \[L\] (\d+\.\d+)$/], ["cyl", "Number of cylinders / valves", /^Number of cylinders \/ valves (\d+ in line) \/ \d+ per cyl\.$/],
+        ["bore", "Bore x Stroke [mm]", /^Bore x Stroke \[mm\] (\d+ x \d+)$/]]);
+      if (list.every((x) => x.rating !== "standby" || !list.some((y) => y.model === x.model && y.rating === "prime" && y.rpm === x.rpm && y.kW > x.kW))) putPower(put, list);
+    } },
+    // FPT Unregulated G-Drive line-up bản 10/2026 (n1003; bản cũ cùng tên tệp là n2001: chữ -layout, hôm nay không bộ đọc nào ra số): 18 ô = tên dòng máy | model |
+    // dung tích (l) | bố trí / nạp khí | phun | 50 Hz stand-by kWm kWe kVA | prime kWm kWe kVA | 60 Hz như vậy | hiệu suất. Chú thích ¹
+    // (TA-Luft) cạnh tên dòng máy là chữ nhỏ, đã tách thành dòng "| 1" riêng nên không nằm trong ô. "-" = không có số.
+    // `catalog: false`: đường bảng chung lấy ô "Engine Name" ("R24", "N45", "CURSOR 13") làm mã động cơ. Hệ quả: model chỉ có trong tờ
+    // này (C13ETNP01.*) không vào danh mục nên `modelFacts` không có fact của chúng tới khi NCC nào ghi.
+    { head: /^\| Engine Name \| Engine Model \| Displacement Litres \| Cylinder Arrangement Air intake Exhaust System \|/, catalog: false, read(t, put) {
+      const list = [];
+      for (const line of t.rows || []) {
+        const c = cellsOf(line);
+        if (c.length !== 18 || !/^(R24|R38|NEF|CURSOR|C13)[A-Z0-9.]+$/.test(c[1]) || !/^\d+\.\d$/.test(c[2]) || !/^\d+L\//.test(c[3])) continue;
+        put(c[1], "cyl", "Cylinder Arrangement", c[3].split("/")[0], line);
+        put(c[1], "disp", "Displacement Litres", c[2], line);
+        for (const [rating, i, rpm, label] of [["standby", 5, 1500, "50 Hz / 1,500 rpm Stand-by Power kWm (net)"], ["prime", 8, 1500, "50 Hz / 1,500 rpm Prime Power kWm (net)"],
+          ["standby", 11, 1800, "60 Hz / 1,800 rpm Stand-by Power kWm (net)"], ["prime", 14, 1800, "60 Hz / 1,800 rpm Prime Power kWm (net)"]]) {
+          if (/^\d+$/.test(c[i]) && /^\d+$/.test(c[i + 2])) list.push({ model: c[1], rating, rpm, kW: Number(c[i]), raw: c[i], label, line });
+        }
+      }
+      if (list.every((x) => x.rating !== "standby" || !list.some((y) => y.model === x.model && y.rating === "prime" && y.rpm === x.rpm && y.kW > x.kW))) putPower(put, list);
     } }],
     // Cummins "G-DRIVE ENGINES" (mart.cummins.com 0057734), bốn bảng REGULATED / UNREGULATED × 1500 / 1800 RPM (tốc độ ở tên bảng): mã ở CUỐI
     // dòng; đọc từ phải sang: [ô DUAL "■"], 9 số công suất (COP kVA … ESP kWm), 4 số kích thước / khối lượng, ô "N inline/…" / "NV/…". Ô COOLPAC
