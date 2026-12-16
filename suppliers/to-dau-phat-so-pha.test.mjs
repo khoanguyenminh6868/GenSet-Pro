@@ -115,7 +115,8 @@ test("tờ ghi cả hai số pha, đề mục không ghi pha (LS 1004 / 1010 / 1
   const list = ids.map(real), facts = modelFacts(C.build(list), list);
   const mine = (f) => (f.supplierId === "leroy-somer-fuzhou" && [1004, 1010, 1018].includes(f.n)) || (f.supplierId === "kwise-generator" && f.n === 1002);
   const fx = [...facts].filter(([k]) => k.startsWith("alternator:")).flatMap(([, v]) => v).filter((f) => mine(f) && ["thd", "vreg"].includes(f.key));
-  assert.equal(fx.length, 30, "30 fact THD / vreg của bốn tờ");
+  // 32 từ catalogue-tiep (#1793): saonon chào LSA46.3M7 / M8 nên dòng vreg của LS 1010 gắn thêm cho hai model đó (phase 3)
+  assert.equal(fx.length, 32, "32 fact THD / vreg của bốn tờ");
   assert.deepEqual(fx.filter((f) => f.phase !== 3).map((f) => `${f.supplierId} ${f.n} ${f.key} ${f.line}`), []);
   assert.ok(fx.every((f) => !phaseFits(f, 1) && phaseFits(f, 3)), "không dùng cho tổ máy một pha");
   const at = [...sourceRatings([real("leroy-somer-fuzhou")]).attr.values()].flat().filter((a) => mine(a) && a.key === "vreg");
