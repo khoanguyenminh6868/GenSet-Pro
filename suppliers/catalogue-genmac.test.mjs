@@ -113,3 +113,19 @@ test("genmac cột cm3 (Khoa 16/12/2026): chỉ cặp động cơ + ô nguyên v
   // cặp đúng thì đọc ở mọi dòng của nó
   assert.ok(recs.some((o) => o.n === 5001 && o.model === "6M16G220/5" && o.specs.some((x) => x.key === "disp" && x.value === "9730")));
 });
+
+test("genmac xi lanh lệch trong catalogue (Khoa 16/12/2026): bỏ ô trái tờ hãng đúng mã, mỗi động cơ còn MỘT số xi lanh = tờ hãng", () => {
+  const cyls = (m) => [...new Set(recs.filter((o) => o.n >= 5001 && o.model === m).flatMap((o) => o.specs.filter((x) => x.key === "cyl").map((x) => x.value)))];
+  assert.deepEqual(cyls("3029HFU20"), ["3"]); // john-deere-power 2001 "M 2.9L 3 cyl."
+  assert.deepEqual(cyls("4045HFU20"), ["4"]); // "M 4.5L 4cyl."
+  assert.deepEqual(cyls("KDI2504M"), ["4"]); // rehlko 1001 "| Cylinders | n. | 3 | 4"
+  assert.deepEqual(cyls("4M10G4D0/S"), ["4"]); // baudouin 1008 "| N° of Cylinders | 4"
+  // căn cứ có trong tệp nguồn đã lưu
+  const src = (id, n) => fs.readFileSync(path.join(ROOT, "sources", id, `${n}.md`), "utf8");
+  assert.match(src("john-deere-power", 2001), /M 2\.9L {7}3 cyl\. {2}3029HFG20 {2}3029HFU20/);
+  assert.match(src("john-deere-power", 2001), /M 4\.5L {7}4cyl\. 4045HFG20 4045HFU20/);
+  assert.match(src("rehlko", 1001), /\| Cylinders \| n\. \| 3 \| 4\n[^]*\| Displacement \| cm 3 \| 1861 \| 2482/);
+  assert.match(src("baudouin", 1008), /\| N° of Cylinders \| 4/);
+  // dòng bị bỏ ô vẫn còn bản ghi (công suất, động cơ, kg như in)
+  assert.deepEqual(recs.filter((o) => o.genset === "PYREX G141BS").map((o) => [o.model, o.power, o.specs.map((x) => x.key)]), [["4M10G4D0/S", { standby: { kVA: 150 }, prime: { kVA: 140 } }, ["speed", "weight"]]]);
+});

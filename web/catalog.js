@@ -8892,7 +8892,24 @@
   // genset model AND the source line, word for word, all match, so an exception lapses by itself when the source is
   // re-crawled. `nopower`: the record stays, its power is left empty; `drop`: the row gives no record. Each hit is
   // written in `notes` (reason "ngoại lệ theo dòng"). Test: suppliers/bang-r1.test.mjs.
+  // genmac catalogue "Industrial" (genmac-tiep, Khoa 16/12/2026 cau-hoi soat-1784-1786-1785-1789 C1 "tìm số đúng"): bốn động cơ in số
+  // xi lanh khác nhau giữa các dòng của CHÍNH catalogue. Ô xi lanh trái tờ hãng ĐÚNG MÃ bị bỏ (dòng giữ, mọi ô khác đọc như cũ; ô cm3 của
+  // các dòng này cũng không có trong danh sách cm3 của COLUMN_SPECS): 3029HFU20 tờ John Deere [john-deere-power 2001] "M 2.9L 3 cyl.
+  // 3029HFG20 3029HFU20" (dòng 50 Hz in "4 | 4500" = số của 4045; dòng 60 Hz "3 | 2900" đúng); 4045HFU20 cùng tờ "M 4.5L 4cyl. 4045HFG20
+  // 4045HFU20" (dòng 60 Hz GU148 in "6 | 6800" = số của 6068); KDI2504M tờ Kohler [rehlko 1001] "| Cylinders | n. | 3 | 4" + "| Displacement
+  // | cm 3 | 1861 | 2482" (KDI 1903 M | KDI 2504 M; dòng G26KO-E3 in "3 | 1861" = số của KDI1903M, dòng cách âm cùng máy "4 | 2480");
+  // 4M10G4D0/S tờ Baudouin [baudouin 1008] "| N° of Cylinders | 4" (dòng PYREX G141BS in "6 | 6750" = số của 6M11, cùng 150 / 140 kVA
+  // trong khi tờ ghi 4M10G4D0/S tối đa 88 kVA ESP: dòng nghi in nhầm động cơ, công suất giữ như in, chờ Khoa). Chỉ khi dòng y nguyên văn.
+  const GENMAC_CYL_DROP = [
+    [5001, "| ALPHA G60JO | 65 | 59 | 3029HFU20 | 1500 | 4 | 4500 | 801", "tờ John Deere [john-deere-power 2001]: 3029HFU20 3 xi lanh"],
+    [5001, "| KING G60JS | 65 | 59 | 3029HFU20 | 1500 | 4 | 4500 | 1390", "tờ John Deere [john-deere-power 2001]: 3029HFU20 3 xi lanh"],
+    [5002, "| GAMMA GU148JO | 107 | 134 | 118 | 148 | 4045HFU20 | 6 | 6800 | 1382", "tờ John Deere [john-deere-power 2001]: 4045HFU20 4 xi lanh"],
+    [5002, "| QUEEN GU148JS | 107 | 134 | 118 | 148 | 4045HFU20 | 6 | 6800 | 1821", "tờ John Deere [john-deere-power 2001]: 4045HFU20 4 xi lanh"],
+    [5001, "| DUPLEX G26KO-E3 | 28 | 25 | KDI2504M | 1500 | 3 | 1861 | 550", "tờ Kohler [rehlko 1001]: KDI 2504 M 4 xi lanh 2482 cm3 (3 | 1861 là KDI 1903 M)"],
+    [5001, "| PYREX G141BS | 150 | 140 | 4M10G4D0/S | 1500 | 6 | 6750 | 2190", "tờ Baudouin [baudouin 1008]: 4M10 4 xi lanh"],
+  ].map(([n, line, why]) => ({ supplierId: "genmac", n, genset: line.split("|")[1].trim(), line, act: "dropspec", keys: ["cyl"], khoa: "Khoa 16/12/2026", why }));
   const ROW_EXCEPTIONS = [
+    ...GENMAC_CYL_DROP,
     // kaihua OC16 (gas): the page's Standby column holds 360/360/360/349 kVA under Prime 364/409/455/395 kVA, i.e. the
     // two ratings swapped or one of them wrong; read by size it would be a guess.
     ...["| KH-291GF | 360 | 288 | 364 | 291 | OC16 071A 02-81 | 5200*2100*2390 | 5300",
