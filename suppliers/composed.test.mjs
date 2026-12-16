@@ -71,7 +71,7 @@ test("chỉ động cơ có dòng qua mọi luật, trần mỗi hãng, BĐK NCC
   for (const c of r.configs) {
     assert.equal(c.composed, true); assert.match(c.composedId, /^G\d$/);
     assert.equal(c.alternator.fromMaker, true); assert.equal(c.alternator.src.kind, "maker");
-    assert.ok(c.suppliers.length >= 1 && c.suppliers.length <= 3);
+    assert.ok(c.suppliers.length >= 1 && c.suppliers.length <= 5); // ncc-5-bdk (Khoa 16/12/2026): tối đa 5 (trước 3)
     assert.ok(c.gaps.some((g) => /chưa NCC nào chào trọn bộ/.test(g)));
   }
   // ten-bdk-dung-may (Khoa 13/12/2026 quyết 2; trước: a "chào" cho mọi động cơ, kể cả động cơ của b qua tầng "NCC khác của lượt"):
