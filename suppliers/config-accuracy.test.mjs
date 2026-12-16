@@ -83,14 +83,18 @@ test("a factSrc that is not a figure line of this model, or a genset figure of t
     [{ offered: "6", sourceQuote: lineA, factSrc: factA, part: "alternator" }, "other part"],
   ]) {
     const { result } = run(config([{ item: "Số xi lanh", hsmtQuote: "số xi lanh ≥ 6", part: "engine", status: "met", ...x }]));
-    assert.equal(result.configs[0].checks[0].status, "unclear", why);
-    assert.ok(result.configs[0].checks[0].unverified, why);
+    const y = result.configs[0].checks.find((q) => q.item === (x.item || "Số xi lanh"));
+    if (x.item) { assert.equal(y.status, "unclear", why); assert.ok(y.unverified, why); continue; }
+    // ncc-khac-dong-co (Khoa 15/12/2026): câu trích của agent không kiểm được, NCC của cấu hình (b) không ghi số xi lanh mà NCC khác (a)
+    // ghi cho đúng mã → code chấm lại theo dòng thật của a (không theo câu trích của agent).
+    assert.equal(y.status, "met", why); assert.equal(y.rule, "ncc-khac", why);
+    assert.deepEqual(y.factSrc, { supplierId: "a", n: 101, line: lineA }, why); assert.equal(y.unverified, undefined, why);
   }
 });
 
 test("a figure the sources of the model give differently is not met", () => {
   const { result } = run(config([{ item: "Dung tích", hsmtQuote: "Dung tích xi lanh ≥ 11 lít", offered: "14 L", sourceQuote: "| 6 | 14 |", part: "engine", status: "met", factSrc: factA }]));
-  const x = result.configs[0].checks[0];
+  const x = result.configs[0].checks.find((q) => q.item === "Dung tích");
   assert.equal(x.status, "unclear");
   assert.ok(x.conflict);
   assert.match(x.note, /10\.8 L/);

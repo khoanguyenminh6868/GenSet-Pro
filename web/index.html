@@ -483,7 +483,11 @@ table.bdmain td.num,table.bdrows td.num,table.bprows td.num{text-align:right;whi
    dòng 2 / 3 thừa 23–66 px (Inter), phông DejaVu của CI còn thừa hơn. */
 @media (min-width:641px){.gsfilt.lkfilt>#catQ{flex:1 0 236px;width:auto!important}
 .gsfilt.lkfilt>select,.lkfilt .gspow select{padding:6px 4px 6px 8px}.gsfilt.lkfilt>.gsinfo{order:1;flex:1 1 150px}
-.gsfilt.lkfilt>:is(#catPowBox,#catFreq,#catSpeed,#catCyl,#catLay,#catSort){order:2}.gsfilt.lkfilt>:is(#catComprBox,#catEmis,#catGov,#catCool,#catAsp,#catStart){order:3}}
+.gsfilt.lkfilt>:is(#catPowBox,#catFreq,#catSpeed,#catCyl,#catLay,#catSort){order:2}.gsfilt.lkfilt>:is(#catUse,#catComprBox,#catEmis,#catGov,#catCool,#catAsp,#catStart){order:3}}
+/* Ô "Loại" (may-tau-phan-loai C6): máy tính đầu DÒNG 3 — đo 1280 px (Inter, ô ở chữ mặc định): dòng 1 thêm ô thì cả dòng đếm / "Xoá lọc"
+   rơi xuống kéo khối thành 4 dòng; dòng 2 dư ~40 px; dòng 3 dư ~176 px. Điện thoại giữ sau "Nơi sản xuất" (LK_ORDER); "Tổ máy cần" cả dòng
+   (ở 360 px chung dòng với ô Loại thì chữ "vd. 500" bị cắt). */
+@media (max-width:640px){.gsfilt.lkfilt>#catPowerBox{flex:1 1 100%}}
 /* Điện thoại: khung từ – đến (Tỉ số nén, Công suất động cơ) rộng hơn dòng → nhãn một dòng riêng, ô số + lựa chọn ở dòng dưới (xuống dòng tiếp nếu vẫn chưa vừa). */
 @media (max-width:640px){.gsfilt.lkfilt>.gspow{order:0}.gsfilt.lkfilt>#catQ{flex:1 1 100%}.gsfilt.lkfilt>select{flex:1 0 auto}.lkfilt .gspow input[type=number]{min-width:52px}
 .lkfilt .lkcompr{flex-wrap:wrap;height:auto;min-height:40px}.lkfilt .lkcompr>label{flex:1 0 100%!important;padding:6px 10px 0}.lkfilt .lkcompr>:is(input,select){height:34px}
@@ -4404,7 +4408,7 @@ function catalog() {
 // lk: các ô lọc của tab Động cơ (loc-dong-co, Khoa 14/12/2026; LK0), đổi tab / mở từ link thì xoá như make / brand / made.
 // powFrom / powTo / powUnit / powNone: công suất ĐỘNG CƠ (loc-dong-co-cs, Khoa 15/12/2026; khác ô "Tổ máy cần" = công suất tổ máy).
 const LK0 = { comprFrom: "", comprTo: "", comprNone: "", powFrom: "", powTo: "", powUnit: "kW", powNone: "", cyl: "", lay: "", emis: "", gov: "", cool: "", start: "", speed: "", asp: "" };
-let catView = { kind: "engine", q: "", make: "", brand: "", made: "", power: "", unit: "kVA", freq: "", spec: "", sort: "sup", limit: 60, open: null, lk: LK0 };
+let catView = { kind: "engine", q: "", make: "", brand: "", made: "", use: "", power: "", unit: "kVA", freq: "", spec: "", sort: "sup", limit: 60, open: null, lk: LK0 };
 const catRange = (r, u) => (r ? (r[0] === r[1] ? `${fmtNum(r[0])} ${u}` : `${fmtNum(r[0])}–${fmtNum(r[1])} ${u}`) : "");
 const catSrcUrl = (sid, n) => state.supplier?.[sid]?.sources?.find((x) => x.n === n)?.url || "";
 const catPow = (p) => [p.kVA != null ? fmtNum(p.kVA) + " kVA" : "", p.kW != null ? fmtNum(p.kW) + " kW" : ""].filter(Boolean).join(" / ");
@@ -4721,7 +4725,7 @@ function openCatalog(kind, key, q = null, name = null) {
   needSup();
   catMissing = key && name ? { key, name } : null;
   filtOpen = false; // điện thoại: gập sẵn (Khoa 13/12/2026, thay ý 05/11)
-  catView = { ...catView, kind, open: key || null, limit: 60, ...(kind !== catView.kind ? { make: "", brand: "", made: "", q: "", lk: LK0 } : {}), ...(q ? { q, make: "", brand: "", made: "", spec: "", power: "", lk: LK0 } : {}) };
+  catView = { ...catView, kind, open: key || null, limit: 60, ...(kind !== catView.kind ? { make: "", brand: "", made: "", use: "", q: "", lk: LK0 } : {}), ...(q ? { q, make: "", brand: "", made: "", use: "", spec: "", power: "", lk: LK0 } : {}) };
   modal(mBanner("cat", "Thông số cấu hình", "Rút từ bảng thông số của các nhà cung cấp", "catTitle", "#" + SCREEN_HASH[kind]) + '<div id="catBody"></div>', () => renderCatalog(), "wide pane");
 }
 // Nước của thương hiệu và nơi sản xuất (web/catalog.js brandOf / madeOf; Khoa, 2026-11-17): "?" là nguồn không cho biết.
@@ -4808,7 +4812,7 @@ function catLkParts(all) {
 // 1500, 60 Hz ↔ 1800 v/p) → hình học (xi lanh, bố trí, tỉ số nén) → hệ thống (khí thải, điều tốc) → phụ trợ (làm mát, nạp khí, khởi động)
 // → hiển thị (sắp xếp). Hàng tự xuống dòng nên nhóm đứng liền nhau ở mọi bề rộng. Ô "Thông số" bỏ khỏi tab Động cơ (dong-co-loc-gon,
 // Khoa 15/12/2026: cả khối lọc 3 dòng trên máy tính); tab Bộ điều khiển / Đầu phát giữ ô đó.
-const LK_ORDER = ["catQ", "catMake", "catBrand", "catMade", "catPowerBox", "catPowBox", "catFreq", "catSpeed", "catCyl", "catLay", "catComprBox",
+const LK_ORDER = ["catQ", "catMake", "catBrand", "catMade", "catUse", "catPowerBox", "catPowBox", "catFreq", "catSpeed", "catCyl", "catLay", "catComprBox",
   "catEmis", "catGov", "catCool", "catAsp", "catStart", "catSort"];
 // Ô công suất ĐỘNG CƠ (loc-dong-co-cs, Khoa duyệt 15/12/2026): từ – đến + đơn vị kWm / HP (so khác đơn vị bằng conversions.js, số hiển thị
 // không đổi), lựa chọn thứ ba "chưa có số (N)" = động cơ không có số công suất nào đọc được. Nhãn "Công suất động cơ" khác ô "Tổ máy cần".
@@ -4838,7 +4842,7 @@ function catLkSelsRedraw(all) {
 // Viền ô đang lọc + nút "Xoá lọc" của tab Động cơ; trả số bộ lọc đang bật (cả ô cũ).
 function catFiltMarks() {
   const f = catView, lk = f.lk, L = window.GenbidLocDongCo;
-  const on = { catQ: !!f.q.trim(), catMake: !!f.make, catBrand: !!f.brand, catMade: !!f.made, catFreq: !!f.freq, catSpec: !!f.spec, catPowerBox: Number(f.power) > 0,
+  const on = { catQ: !!f.q.trim(), catMake: !!f.make, catBrand: !!f.brand, catMade: !!f.made, catUse: !!f.use, catFreq: !!f.freq, catSpec: !!f.spec, catPowerBox: Number(f.power) > 0,
     catComprBox: !!lk.comprNone || L.numIn(lk.comprFrom) != null || L.numIn(lk.comprTo) != null, catPowBox: L.powOn(lk) };
   for (const [id, s] of LK_SEL) on[id] = !!lk[s];
   const n = Object.values(on).filter(Boolean).length;
@@ -4846,12 +4850,35 @@ function catFiltMarks() {
   if ($("#catClear")) $("#catClear").hidden = !n;
   return n;
 }
+// Loại của một động cơ (may-tau-phan-loai C6, Khoa 15/12/2026): cùng luật GenbidToMay.useTags của tab Tổ máy, theo dòng nguồn `use: "marine"`
+// (catalog.js useTags, chữ nguồn marine[] của hồ sơ NCC): mọi dòng tàu → ["marine"], không dòng tàu → ["generator"], lẫn → cả hai.
+const catUseTags = (e) => window.GenbidToMay.useTags({ marineRows: e.uses.filter((u) => u.use === "marine").length, rows: e.uses.length });
+const catUseFacets = (all) => (catUseFacets.memo?.all === all ? catUseFacets.memo.out : (catUseFacets.memo = { all, out: Object.keys(window.GenbidToMay.USE_VI).map((k) => [k, all.filter((e) => catUseTags(e).includes(k)).length]) }).out);
+// Nhãn loại ở dòng danh sách / chi tiết: chỉ khi có dòng tàu (đa số là máy phát điện, không gắn nhãn cho mọi dòng).
+function catUseChip(e) {
+  if (e.kind !== "engine") return "";
+  const m = e.uses.filter((u) => u.use === "marine").length;
+  if (!m) return "";
+  return m >= e.uses.length ? h` <span class="chip mut" title="Mọi dòng nguồn của động cơ này là bản tàu (theo chữ trang nguồn)">Tàu</span>`
+    : h` <span class="chip mut" title="${m} / ${e.uses.length} dòng nguồn là bản tàu (theo chữ trang nguồn), còn lại là máy phát điện">Tàu + máy phát điện</span>`;
+}
+// Ô Loại: lựa chọn đang chọn mang chữ ngắn (data-short), các lựa chọn khác chữ đủ kèm số (data-full); gọi trước fitSel.
+function catUseLabels(sel) {
+  for (const o of sel.options) o.textContent = o.selected ? o.dataset.short : o.dataset.full;
+}
+// Chi tiết: "Động cơ · tàu" / "Động cơ · máy phát điện" / lẫn thì số dòng mỗi loại (dòng nguồn có nhãn "Tàu" ở bảng bên dưới).
+function catUseDetail(e) {
+  if (e.kind !== "engine") return "";
+  const m = e.uses.filter((u) => u.use === "marine").length, n = e.uses.length;
+  return m === 0 ? " · máy phát điện" : m >= n ? " · tàu" : ` · tàu (${m} dòng nguồn) và máy phát điện (${n - m} dòng nguồn)`;
+}
 function catMatches(e, f = catView) {
   if (e.kind === "engine" && f.lk && window.GenbidLocDongCo?.on(f.lk) && catLkOn() && !window.GenbidLocDongCo.matches(catLkOf(e), f.lk)) return false;
   const q = f.q.trim().toLowerCase();
   if (f.make && !(e.make || "").split(" / ").includes(f.make) && !(f.make === "—" && !e.make)) return false;
   if (f.brand && !catOriginOf(e).brand.includes(f.brand)) return false;
   if (f.made && !catOriginOf(e).made.includes(f.made)) return false;
+  if (f.use && e.kind === "engine" && !catUseTags(e).includes(f.use)) return false;
   if (f.freq && !e.freq.includes(Number(f.freq))) return false;
   if (f.spec && !catSpec(e, f.spec)) return false;
   if (q && ![e.model, ...e.names, e.make, ...e.uses.map((u) => u.genset), ...e.uses.map((u) => u.other)].some((x) => String(x || "").toLowerCase().includes(q))) return false;
@@ -4898,13 +4925,19 @@ function renderCatalog() {
   const selMake = h`<select id="catMake" aria-label="Hãng">${raw(opt("", "Hãng", f.make) + makes.map(([m, n]) => opt(m, m === "—" ? `Nguồn không ghi hãng (${n})` : `${m} (${n})`, f.make)).join(""))}</select>`;
   const selBrand = h`<select id="catBrand" aria-label="Thương hiệu" title="Thương hiệu (TH): nước của hãng">${raw(opt("", "Thương hiệu", f.brand) + brandOpts.map(([c, n]) => opt(c, c === "?" ? `TH: không ghi (${n})` : `TH: ${catCountry(c)} (${n})`, f.brand)).join(""))}</select>`;
   const selMade = h`<select id="catMade" aria-label="Nơi sản xuất" title="Nơi sản xuất (SX): Trung Quốc khi hãng Trung Quốc hoặc dòng nguồn ghi nhà máy ở Trung Quốc của hãng ngoại (DCEC, CCEC, Stamford Vô Tích...)">${raw(opt("", "Nơi sản xuất", f.made) + madeOpts.map(([c, n]) => opt(c, c === "?" ? `SX: không ghi (${n})` : `SX: ${catCountry(c)} (${n})`, f.made)).join(""))}</select>`;
+  // Loại (may-tau-phan-loai C6, Khoa 15/12/2026): như ô "Loại" của tab Tổ máy; số = số động cơ, đếm trên mọi động cơ (không theo ô khác).
+  const useN = catView.kind === "engine" ? catUseFacets(all) : null;
+  // Lựa chọn ĐANG CHỌN hiện chữ ngắn không kèm số ("Máy phát điện", "Tàu"; catUseLabels), danh sách thả xuống giữ "(N)": "Máy phát điện (6763)"
+  // rộng 195 px làm khối lọc máy tính thành 4 dòng (dòng 3 còn ~168 px; soát #1792); số model đang hiện ở dòng đếm.
+  const useOpt = (k, l) => h`<option value="${k}" data-full="${l}" data-short="${k ? window.GenbidToMay.USE_VI[k] : l}" ${k === String(f.use) ? "selected" : ""}>${l}</option>`;
+  const selUse = useN ? h`<select id="catUse" aria-label="Loại" title="Loại theo chữ nguồn: động cơ của máy phát điện (trên bờ) hay động cơ tàu; động cơ có dòng của cả hai loại hiện ở cả hai">${raw(useOpt("", "Loại") + useN.map(([k, n]) => useOpt(k, `${window.GenbidToMay.USE_VI[k]} (${n})`)).join(""))}</select>` : "";
   const selFreq = h`<select id="catFreq" aria-label="Tần số">${raw(opt("", "Tần số", f.freq) + opt("50", "50 Hz", f.freq) + opt("60", "60 Hz", f.freq))}</select>`;
   const selSpec = h`<select id="catSpec" aria-label="Thông số">${raw(specOptsHtml)}</select>`;
   const selUnit = h`<select id="catUnit" aria-label="Đơn vị công suất">${raw(["kVA", "kW"].map((u) => opt(u, u, f.unit)).join(""))}</select>`;
   const selSort = h`<select id="catSort" aria-label="Sắp xếp">${raw([["sup", "Nhiều nhà cung cấp nhất"], ["power", "Công suất tổ máy tăng dần"], ["model", "Model A–Z"]].map(([k, l]) => opt(k, l, f.sort)).join(""))}</select>`;
   // Tab Động cơ (loc-dong-co, Khoa 14/12/2026): lưới như tab Tổ máy (.gsfilt), thêm các ô lọc và nút "Xoá lọc"; tab khác giữ hai hàng cũ.
   const lk = catView.kind === "engine" && catLkOn();
-  const lkParts = lk ? { ...catLkParts(all), catMake: selMake, catBrand: selBrand, catMade: selMade, catFreq: selFreq, catSort: selSort,
+  const lkParts = lk ? { ...catLkParts(all), catMake: selMake, catBrand: selBrand, catMade: selMade, catUse: selUse, catFreq: selFreq, catSort: selSort,
     catQ: h`<input type="search" id="catQ" placeholder="Tìm model, hãng, model tổ máy..." aria-label="Tìm động cơ" value="${f.q}">`,
     catPowerBox: h`<div class="gspow" id="catPowerBox" role="group" aria-label="Tổ máy cần" title="Lấy model có tổ máy công suất từ số cần đến cao hơn 35%">
         <label for="catPower">Tổ máy cần</label>
@@ -4917,7 +4950,7 @@ function renderCatalog() {
     </div></div>`
     : h`<div class="row suprow">
       <input type="search" id="catQ" placeholder="Tìm model, hãng, model tổ máy..." value="${f.q}" style="flex:1;min-width:180px;max-width:340px">
-      ${raw(selMake + selBrand + selMade + selFreq + (catView.kind === "engine" ? "" : selSpec))}
+      ${raw(selMake + selBrand + selMade + selUse + selFreq + (catView.kind === "engine" ? "" : selSpec))}
     </div>
     <div class="row suprow">
       <label class="muted small" for="catPower">Tổ máy cần</label>
@@ -4939,6 +4972,7 @@ function renderCatalog() {
   $("#catFreq").onchange = (e) => set("freq", e.target.value);
   $("#catBrand").onchange = (e) => set("brand", e.target.value);
   $("#catMade").onchange = (e) => set("made", e.target.value);
+  if ($("#catUse")) { catUseLabels($("#catUse")); fitSel($("#catUse")); $("#catUse").onchange = (e) => { catUseLabels(e.target); fitSel(e.target); set("use", e.target.value); }; }
   $("#catPower").oninput = (e) => set("power", e.target.value);
   $("#catUnit").onchange = (e) => set("unit", e.target.value);
   $("#catSort").onchange = (e) => set("sort", e.target.value);
@@ -4956,7 +4990,7 @@ function renderCatalog() {
     renderCatList();
   };
   for (const [id, s] of LK_SEL) $("#" + id).onchange = (e) => setLk(s, e.target.value);
-  $("#catClear").onclick = () => { catView = { ...catView, q: "", make: "", brand: "", made: "", freq: "", spec: "", power: "", lk: LK0, limit: 60 }; renderCatalog(); };
+  $("#catClear").onclick = () => { catView = { ...catView, q: "", make: "", brand: "", made: "", use: "", freq: "", spec: "", power: "", lk: LK0, limit: 60 }; renderCatalog(); };
 }
 // Thanh tab của Danh mục: tab Tổ máy đứng đầu (Khoa 12/12/2026) rồi ba tab của CAT_KIND (tab-to-may; số = model tổ máy của mọi NCC).
 function catTabsHtml(cat) {
@@ -4964,7 +4998,7 @@ function catTabsHtml(cat) {
   return h`<div class="seg cattabs" role="tablist">${raw(tab("genset", "Tổ máy", gsCounts().models) + Object.entries(CAT_KIND).map(([k, x]) => tab(k, x.tab, cat[x.list].length)).join(""))}</div>`;
 }
 function catTabsBind(body) {
-  body.querySelectorAll("[data-catkind]").forEach((b) => (b.onclick = () => { if (b.dataset.catkind === catView.kind) return; catView = { ...catView, kind: b.dataset.catkind, make: "", brand: "", made: "", q: "", spec: "", limit: 60, open: null, lk: LK0 }; renderCatalog(); }));
+  body.querySelectorAll("[data-catkind]").forEach((b) => (b.onclick = () => { if (b.dataset.catkind === catView.kind) return; catView = { ...catView, kind: b.dataset.catkind, make: "", brand: "", made: "", use: "", q: "", spec: "", limit: 60, open: null, lk: LK0 }; renderCatalog(); }));
 }
 // ---------- Tab "Tổ máy" (tab-to-may, Khoa duyệt 12/12/2026; hàm thuần ở web/to-may.js) ----------
 // Danh sách: từ danh mục trên máy (GenbidToMay.indexOf: cùng cách đi dòng như bản chuẩn, 0 byte tải thêm). Chi tiết: bản chuẩn của
@@ -5540,7 +5574,7 @@ function renderCatList() {
   // Hiện ở mọi bề rộng (#catCount ẩn trên điện thoại; dòng .gsinfo hiện khi có bộ lọc vì nút "Xoá lọc").
   const pm = $("#catPowMiss");
   if (pm) { pm.hidden = !powMiss; pm.textContent = powMiss ? `${powMiss} động cơ khớp các ô khác nhưng chưa có số công suất động cơ nên không hiện (chọn "chưa có số" để xem)` : ""; }
-  filtNote("catFilt", $("#catClear") ? catFiltMarks() : [catView.q.trim(), catView.make, catView.brand, catView.made, catView.freq, catView.spec, Number(catView.power) > 0].filter(Boolean).length, `${list.length} model`);
+  filtNote("catFilt", $("#catClear") ? catFiltMarks() : [catView.q.trim(), catView.make, catView.brand, catView.made, catView.use, catView.freq, catView.spec, Number(catView.power) > 0].filter(Boolean).length, `${list.length} model`);
   const shown = list.slice(0, catView.limit);
   // Bộ điều khiển: ô "Thông số" là tóm tắt bản chuẩn (catCtlCell); model chưa có thì giữ dòng nguồn như trước. Cột tên "Thông số" khi
   // ít nhất một model đang hiện có tóm tắt (ô dòng nguồn khi đó ghi rõ "Dòng nguồn:"), không thì "Dòng nguồn" như trước.
@@ -5548,7 +5582,7 @@ function renderCatList() {
   const ctlHead = ctlCells && [...ctlCells.values()].some((c) => c.label === "Thông số") ? "Thông số" : "Dòng nguồn";
   const ctlTd = (e) => { const c = ctlCells.get(e); return c.label !== ctlHead ? h`<span class="muted small">${c.label}:</span> ${raw(c.html)}` : c.html; };
   $("#catList").innerHTML = catStdNoteHtml(catView.kind) + (list.length ? h`<div class="tablewrap"><table class="suptable supcards"><thead><tr><th>Model</th><th>Hãng</th><th>Tổ máy dùng model này</th><th>${catView.kind === "controller" ? ctlHead : "Thông số"}</th><th>Tần số</th><th>Nhà cung cấp</th></tr></thead><tbody>${raw(shown.map((e) => h`<tr data-catitem="${e.key}">
-      <td><b class="hlname">${e.model}</b>${raw(e.names.length > 1 ? h`<div class="muted small">cũng ghi: ${e.names.filter((x) => x !== e.model).slice(0, 3).join(", ")}</div>` : "")}</td>
+      <td><b class="hlname">${e.model}</b>${raw(catUseChip(e))}${raw(e.names.length > 1 ? h`<div class="muted small">cũng ghi: ${e.names.filter((x) => x !== e.model).slice(0, 3).join(", ")}</div>` : "")}</td>
       <td data-l="Hãng">${raw(catMakeHtml(e))}</td>
       <td data-l="Tổ máy" class="small">${raw([catRange(e.kva, "kVA"), catRange(e.kw, "kW")].filter(Boolean).map((x) => h`<div>${x}</div>`).join("") || '<span class="muted">bảng không ghi công suất</span>')}</td>
       <td data-l="${e.kind === "controller" ? ctlHead : "Thông số"}" class="small" style="white-space:normal;overflow-wrap:anywhere">${raw(e.kind === "controller" ? ctlTd(e) : catSpecsCell(e))}</td>
@@ -5685,7 +5719,7 @@ function catDetailHtml(e) {
   return h`<div class="dethead"><div class="row"><button class="btn sm" id="catBack">← Danh sách</button><span class="spacer"></span><span class="muted small">${e.suppliers.length} nhà cung cấp · ${e.uses.length} dòng bảng</span></div>
     <div><h3 class="hlname" style="margin:4px 0">${e.model}</h3>${raw(e.names.length > 1 ? h`<div class="muted small">Cách ghi khác: ${e.names.filter((x) => x !== e.model).join(", ")}</div>` : "")}</div></div>
     <dl class="kv kvd">
-      <dt>Loại</dt><dd>${K.one.replace(/^./, (c) => c.toUpperCase())}</dd>
+      <dt>Loại</dt><dd>${K.one.replace(/^./, (c) => c.toUpperCase())}${raw(catUseDetail(e))}</dd>
       <dt>Hãng</dt><dd>${raw(e.makes.length ? [...new Set(e.makes.map((m) => m.name))].map((nm) => e.makes.filter((m) => m.name === nm).sort((a, b) => (CAT_VIA_RANK[b.via] || 0) - (CAT_VIA_RANK[a.via] || 0))[0]).map((m) => h`${m.name} <span class="muted small">(theo ${m.via}, ${supName(state.supplier?.[m.supplierId]) || m.supplierId} [${m.n}])</span>`).join("<br>") : e.makeConflict ? h`<span class="muted">Chưa rõ hãng: các nguồn ghi khác nhau (${e.makeConflict.map((x) => `${x.name} ${x.suppliers} NCC`).join(", ")})</span>` : '<span class="muted">Nguồn không ghi hãng</span>')}</dd>
       <dt>Tổ máy dùng model này</dt><dd>${[catRange(e.kva, "kVA"), catRange(e.kw, "kW")].filter(Boolean).join(" · ") || "bảng không ghi công suất"}</dd>
       <dt>Tần số</dt><dd>${e.freq.map((x) => x + " Hz").join(", ") || "—"}</dd>
@@ -5695,7 +5729,7 @@ function catDetailHtml(e) {
     <h4>${e.kind === "controller" ? "Các dòng nguồn ghi bộ điều khiển này" : "Các dòng bảng ghi model này"}</h4>
     ${raw(Object.entries(bySup).map(([sid, us]) => h`<details class="supspec" ${Object.keys(bySup).length <= 3 ? "open" : ""}><summary><b>${supName(state.supplier?.[sid]) || sid}</b> · ${us.length} dòng <button class="btn sm" data-supopen="${sid}" style="margin-left:6px">Hồ sơ nhà cung cấp</button></summary>
       <div class="tablewrap"><table class="suptable supcards catrows"><colgroup><col class="c-gs"><col class="c-pw"><col class="c-sp"><col></colgroup><thead><tr><th>Tổ máy</th><th>Công suất tổ máy</th><th>Thông số trong dòng</th><th>Dòng nguyên văn</th></tr></thead><tbody>${raw(us.map((u) => h`<tr>
-        <td data-l="Tổ máy">${u.genset || "—"}</td>
+        <td data-l="Tổ máy">${u.genset || "—"}${raw(e.kind === "engine" && u.use === "marine" ? ' <span class="chip mut" title="Dòng của trang / bảng ghi bản tàu">Tàu</span>' : "")}</td>
         <td data-l="Công suất" class="small">${raw(Object.entries(u.power || {}).map(([r, p]) => h`<div>${CAT_RATING[r]}: <b>${catPow(p)}</b></div>`).join("") || "—")}${raw(catPowFixedHtml(u))}</td>
         <td data-l="Thông số" class="small">${raw(rowSpecs(u))}</td>
         <td data-l="Dòng" class="small" style="white-space:normal;overflow-wrap:anywhere">${raw(u.line ? h`<code>${u.line}</code>${raw(u.header?.length ? h`<div class="muted small">Tiêu đề bảng: ${u.header.join(" ")}</div>` : "")}` : h`<span class="muted">Bảng thông số một model (${u.title})</span>`)}<div class="catsrc">${raw(src(u))}</div></td></tr>`).join(""))}</tbody></table></div></details>`).join(""))}
