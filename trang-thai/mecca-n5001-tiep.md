@@ -6,3 +6,4 @@
 - Bản chuẩn: 34 cấu hình tổ máy mecca gộp vào cấu hình dòng web.
 - Báo cáo `nghiem-thu/mecca-n5001-tiep.md` + `.tsv`. Câu hỏi `cau-hoi/mecca-n5001-tiep.md` C1–C3, không chặn.
 - Bị chặn: không. Thêm ngoài brief: gỡ mục MODEL_MAKES "BFM3" (khoá không còn sau C3).
+- 11:50 UTC: gộp main (xung đột `suppliers/CLAUDE.md`, giữ cả hai phần) → đầu `74d4d372`. Top 30 đo trên main `93c8cbb1`; main đã nhận #1814 (tecgen vào modelFacts, đụng cách chọn máy) sau lần đo.
