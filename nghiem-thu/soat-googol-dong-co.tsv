@@ -1,0 +1,292 @@
+loại	ncc	n	đổi	kind	model	tổ máy	dòng nguồn nguyên văn
+bản ghi fromSupplier	googol	119	MẤT	engine	GPDG3300E		| GPDG3300E | 2640/3300 | 2400/3000 | QTA20V-EG2950C | 2950 | 2680 | V20 | GP3000-4P | 725
+bản ghi fromSupplier	googol	119	MẤT	engine	GPDG3438E		| GPDG3438E | 2750/3438 | 2500/3125 | QTA20V-EG3100C | 3100 | 2810 | V20 | GP3125-4P | 740
+bản ghi fromSupplier	googol	119	MẤT	engine	GPDG3575E		| GPDG3575E | 2860/3575 | 2600/3250 | QTA20V-EG3200C | 3200 | 2900 | V20 | GP3250-4P | 740
+bản ghi fromSupplier	googol	119	MẤT	engine	GPDG3750E		| GPDG3750E | 3000/3750 | 2700/3375 | QTA20V-EG3330C | 3330 | 3010 | V20 | GP3500-4P | 750
+bản ghi fromSupplier	googol	119	MẤT	engine	GPDG4125E		| GPDG4125E | 3300/4125 | 3000/3750 | QTA20V-EG3600C | 3600 | 3300 | V20 | GP3750-4P | 760
+bản ghi fromSupplier	googol	123	MẤT	engine	GPDG2063E		| GPDG2063E | 1650/2063 | 1500/1875 | QTA12V-EG1850C | 1850 | 1680 | V12 | GP1875-4P | 560
+bản ghi fromSupplier	googol	123	MẤT	engine	GPDG2250E		| GPDG2250E | 1800/2250 | 1640/2050 | QTA12V-EG1990C | 1990 | 1810 | V12 | GP2050-4P | 560
+bản ghi fromSupplier	googol	124	MẤT	engine	GPDG2500E		| GPDG2500E | 2000/2500 | 1800/2250 | QTA16V-EG2220C | 2220 | 2000 | V16 | GP2250-4P | 610
+bản ghi fromSupplier	googol	124	MẤT	engine	GPDG2750E		| GPDG2750E | 2200/2750 | 2000/2500 | QTA16V-EG2440C | 2440 | 2220 | V16 | GP2500-4P | 645
+bản ghi fromSupplier	googol	124	MẤT	engine	GPDG3000E		| GPDG3000E | 2420/3025 | 2200/2750 | QTA16V-EG2660C | 2660 | 2440 | V16 | GP2750-4P | 660
+bản ghi fromSupplier	googol	119	THÊM	engine	QTA20V-EG2950C	GPDG3300E	| GPDG3300E | 2640/3300 | 2400/3000 | QTA20V-EG2950C | 2950 | 2680 | V20 | GP3000-4P | 725
+bản ghi fromSupplier	googol	119	THÊM	alternator	GP3000-4P	GPDG3300E	| GPDG3300E | 2640/3300 | 2400/3000 | QTA20V-EG2950C | 2950 | 2680 | V20 | GP3000-4P | 725
+bản ghi fromSupplier	googol	119	THÊM	engine	QTA20V-EG3100C	GPDG3438E	| GPDG3438E | 2750/3438 | 2500/3125 | QTA20V-EG3100C | 3100 | 2810 | V20 | GP3125-4P | 740
+bản ghi fromSupplier	googol	119	THÊM	alternator	GP3125-4P	GPDG3438E	| GPDG3438E | 2750/3438 | 2500/3125 | QTA20V-EG3100C | 3100 | 2810 | V20 | GP3125-4P | 740
+bản ghi fromSupplier	googol	119	THÊM	engine	QTA20V-EG3200C	GPDG3575E	| GPDG3575E | 2860/3575 | 2600/3250 | QTA20V-EG3200C | 3200 | 2900 | V20 | GP3250-4P | 740
+bản ghi fromSupplier	googol	119	THÊM	alternator	GP3250-4P	GPDG3575E	| GPDG3575E | 2860/3575 | 2600/3250 | QTA20V-EG3200C | 3200 | 2900 | V20 | GP3250-4P | 740
+bản ghi fromSupplier	googol	119	THÊM	engine	QTA20V-EG3330C	GPDG3750E	| GPDG3750E | 3000/3750 | 2700/3375 | QTA20V-EG3330C | 3330 | 3010 | V20 | GP3500-4P | 750
+bản ghi fromSupplier	googol	119	THÊM	alternator	GP3500-4P	GPDG3750E	| GPDG3750E | 3000/3750 | 2700/3375 | QTA20V-EG3330C | 3330 | 3010 | V20 | GP3500-4P | 750
+bản ghi fromSupplier	googol	119	THÊM	engine	QTA20V-EG3600C	GPDG4125E	| GPDG4125E | 3300/4125 | 3000/3750 | QTA20V-EG3600C | 3600 | 3300 | V20 | GP3750-4P | 760
+bản ghi fromSupplier	googol	119	THÊM	alternator	GP3750-4P	GPDG4125E	| GPDG4125E | 3300/4125 | 3000/3750 | QTA20V-EG3600C | 3600 | 3300 | V20 | GP3750-4P | 760
+bản ghi fromSupplier	googol	123	THÊM	engine	QTA12V-EG1850C	GPDG2063E	| GPDG2063E | 1650/2063 | 1500/1875 | QTA12V-EG1850C | 1850 | 1680 | V12 | GP1875-4P | 560
+bản ghi fromSupplier	googol	123	THÊM	alternator	GP1875-4P	GPDG2063E	| GPDG2063E | 1650/2063 | 1500/1875 | QTA12V-EG1850C | 1850 | 1680 | V12 | GP1875-4P | 560
+bản ghi fromSupplier	googol	123	THÊM	engine	QTA12V-EG1990C	GPDG2250E	| GPDG2250E | 1800/2250 | 1640/2050 | QTA12V-EG1990C | 1990 | 1810 | V12 | GP2050-4P | 560
+bản ghi fromSupplier	googol	123	THÊM	alternator	GP2050-4P	GPDG2250E	| GPDG2250E | 1800/2250 | 1640/2050 | QTA12V-EG1990C | 1990 | 1810 | V12 | GP2050-4P | 560
+bản ghi fromSupplier	googol	124	THÊM	engine	QTA16V-EG2220C	GPDG2500E	| GPDG2500E | 2000/2500 | 1800/2250 | QTA16V-EG2220C | 2220 | 2000 | V16 | GP2250-4P | 610
+bản ghi fromSupplier	googol	124	THÊM	alternator	GP2250-4P	GPDG2500E	| GPDG2500E | 2000/2500 | 1800/2250 | QTA16V-EG2220C | 2220 | 2000 | V16 | GP2250-4P | 610
+bản ghi fromSupplier	googol	124	THÊM	engine	QTA16V-EG2440C	GPDG2750E	| GPDG2750E | 2200/2750 | 2000/2500 | QTA16V-EG2440C | 2440 | 2220 | V16 | GP2500-4P | 645
+bản ghi fromSupplier	googol	124	THÊM	alternator	GP2500-4P	GPDG2750E	| GPDG2750E | 2200/2750 | 2000/2500 | QTA16V-EG2440C | 2440 | 2220 | V16 | GP2500-4P | 645
+bản ghi fromSupplier	googol	124	THÊM	engine	QTA16V-EG2660C	GPDG3000E	| GPDG3000E | 2420/3025 | 2200/2750 | QTA16V-EG2660C | 2660 | 2440 | V16 | GP2750-4P | 660
+bản ghi fromSupplier	googol	124	THÊM	alternator	GP2750-4P	GPDG3000E	| GPDG3000E | 2420/3025 | 2200/2750 | QTA16V-EG2660C | 2660 | 2440 | V16 | GP2750-4P | 660
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD250		| WD250 | 250 | 200 | 275 | 220 | WD129TAD23 | WD274K | 3200×1100×1800 | 3000 | 4350×1650×
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD275		| WD275 | 275 | 220 | 303 | 242 | WD129TAD25 | WD444D | 3200×1100×1800 | 3000 | 4350×1650×
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD313		| WD313 | 313 | 250 | 344 | 275 | WD135TAD28 | WD4AAEc | 3250×1250×1800 | 3200 | 4350×1650
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD350		| WD350 | 350 | 280 | 385 | 308 | WD145TAD30 | WD444E | 3250×1250×1800 | 3400 | 4350×1650×
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD375		| WD375 | 375 | 300 | 413 | 330 | WD145TAD33L | WD444FS | 3250×1250×1800 | 3400 | 4350×165
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD400		| WD400 | 400 | 320 | 440 | 352 | WD145TAD35 | WD444F | 3250×1250×1800 | 3600 | 4350×1650×
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD438		| WD438 | 438 | 350 | 481 | 385 | WD269TAD38 | WD544C | 3520×1550×2250 | 4000 | 5035×1885×
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD450		| WD450 | 450 | 360 | 495 | 396 | WD269TAD41 | WD544C | 3520×1550×2250 | 4200 | 5035×1885×
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD500		| WD500 | 500 | 400 | 550 | 440 | WD269TAD43 | WD544C | 3520×1550×2250 | 4200 | 5035×1885×
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD525		| WD525 | 525 | 420 | 578 | 462 | WD269TAD48 | WD544D | 3600×1620×2300 | 4200 | 5035×1885×
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD563		| WD563 | 563 | 450 | 619 | 495 | WD269TAD50 | WD544DL | 3600×1620×2300 | 4200 | 5035×1885
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD625		| WD625 | 625 | 500 | 688 | 550 | WD269TAD56 | WD544FS | 3600×1620×2300 | 4400 | 5035×1885
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD650		| WD650 | 650 | 520 | 715 | 572 | WD287TAD58 | WD544F | 3600×1620×2300 | 4400 | 5035×1885×
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD688		| WD688 | 688 | 550 | 756 | 605 | WD287TAD61L | WD634B | 3600×1620×2300 | 4400 | 5035×1885
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD750		| WD750 | 750 | 600 | 825 | 660 | WX287TAD68 | WD634B | 3600×1620×2300 | 4400 | 5035×1885×
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD875		| WD875 | 875 | 700 | 963 | 770 | WD327TAD78 | WD634B | 4050×1950×2600 | 5500 | 6050×2435×
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD900		| WD900 | 900 | 720 | 990 | 792 | WD327TAD82 | WD634D | 4050×1950×2600 | 7700 | 6050×2435×
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD1000		| WD1000 | 1000 | 800 | 1100 | 880 | WD327TAD88 | WD634E | 4050×1950×2600 | 7900 | 6050×24
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD1125		| WD1125 | 1125 | 900 | 1375 | 1100 | WD327TAD100 | WD634F | 4050×1950×2600 | 7900 | 6050×
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD1250		| WD1250 | 1250 | 1000 | 1513 | 1210 | WD360TAD110 | WD634G | 4050×1950×2600 | 7900 | 6050
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WD1375		| WD1375 | 1375 | 1100 | 1650 | 1320 | WD360TAD120 | WD734B | 4050×1950×2600 | 7900 | 6050
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE563		| WDE563 | 563 | 450 | 619 | 495 | WD287E3TAD50 | WD544DL | 3600×1620×2300 | 4200 | >5035×
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE625		| WDE625 | 625 | 500 | 688 | 500 | WD287E3TAD56 | WD544FS | 3600×1620×2300 | 4400 | >5035×
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE650		| WDE650 | 650 | 520 | 715 | 572 | WD287E3TAD58 | WD544F | 3600×1620×2300 | 4400 | >5035×1
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE688		| WDE688 | 688 | 550 | 756 | 605 | WD287E3TAD61 | WD634B | 3600×1620×2300 | 4400 | >5035×1
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE750		| WDE750 | 750 | 600 | 825 | 660 | WX287E3TAD68 | WD634B | 3600×1620×2300 | 4400 | >5035×1
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE750		| WDE750 | 750 | 600 | 825 | 660 | WD327E3TAD68 | WD634B | 3600×1620×2300 | 4400 | >5035×1
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE800		| WDE800 | 800 | 640 | 880 | 704 | WX287E3TAD73 | WD634C | 3600×1620×2300 | 4400 | >5035×1
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE800		| WDE800 | 800 | 640 | 880 | 704 | WD327E3TAD73 | WD634C | 4050×1950×2600 | 5500 | 6050×24
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE875		| WDE875 | 875 | 700 | 963 | 770 | WD327E3TAD78 | WD634D | 4050×1950×2600 | 5500 | 6050×24
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE900		| WDE900 | 900 | 720 | 990 | 792 | WD327E3TAD82 | WD634D | 4050×1950×2600 | 7700 | 6050×24
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE1000		| WDE1000 | 1000 | 800 | 1100 | 880 | WD327E3TAD88 | WD634E | 4050×1950×2600 | 7900 | 6050
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE1000		| WDE1000 | 1000 | 800 | 1100 | 880 | WD327E3TAD92 | WD634E | 4050×1950×2600 | 7900 | 6050
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE1125		| WDE1125 | 1125 | 900 | 1238 | 990 | WD327E3TAD100 | WD634F | 4050×1950×2600 | 7900 | 605
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE1250		| WDE1250 | 1250 | 1000 | 1375 | 1100 | WD360E3TAD110 | WD634G | 4050×1950×2600 | 7900 | 6
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE1375		| WDE1375 | 1375 | 1100 | 1513 | 1210 | WD360E3TAD120 | WD734B | 4050×1950×2600 | 7900 | 6
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE1500		| WDE1500 | 1500 | 1200 | 1650 | 320 | WD360E3TAD130 | WD734C | 4050×1950×2600 | 7900 | 60
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE1875		| WDE1875 | 1875 | 1500 | 2063 | 1650 | WD628E3TWD168 | WD734E | 6500×2500×3060 | 16000 | 
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE2062		| WDE2062 | 2062 | 1650 | 2268 | 1815 | WD628E3TWD182 | WD734F | 6500×2500×3060 | 16000 | 
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE2250		| WDE2250 | 2250 | 1800 | 2475 | 1980 | WD628E3TWD201 | WD734G | 6500×2500×3060 | 16000 | 
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE2500		| WDE2500 | 2500 | 2000 | 2750 | 2200 | WD708E3TWD222 | WD734H | 6500×2500×3060 | 16000 | 
+bản ghi fromSupplier	wudong-wuxi	105	MẤT	engine	WDE2750		| WDE2750 | 2750 | 2200 | 3025 | 2420 | WD708E3TWD241 | WD734J | 6500×2500×3060 | 16000 | 
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD129TAD23	WD250	| WD250 | 250 | 200 | 275 | 220 | WD129TAD23 | WD274K | 3200×1100×1800 | 3000 | 4350×1650×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD274K	WD250	| WD250 | 250 | 200 | 275 | 220 | WD129TAD23 | WD274K | 3200×1100×1800 | 3000 | 4350×1650×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD129TAD25	WD275	| WD275 | 275 | 220 | 303 | 242 | WD129TAD25 | WD444D | 3200×1100×1800 | 3000 | 4350×1650×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD444D	WD275	| WD275 | 275 | 220 | 303 | 242 | WD129TAD25 | WD444D | 3200×1100×1800 | 3000 | 4350×1650×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD135TAD28	WD313	| WD313 | 313 | 250 | 344 | 275 | WD135TAD28 | WD4AAEc | 3250×1250×1800 | 3200 | 4350×1650
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD4AAEc	WD313	| WD313 | 313 | 250 | 344 | 275 | WD135TAD28 | WD4AAEc | 3250×1250×1800 | 3200 | 4350×1650
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD145TAD30	WD350	| WD350 | 350 | 280 | 385 | 308 | WD145TAD30 | WD444E | 3250×1250×1800 | 3400 | 4350×1650×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD444E	WD350	| WD350 | 350 | 280 | 385 | 308 | WD145TAD30 | WD444E | 3250×1250×1800 | 3400 | 4350×1650×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD145TAD33L	WD375	| WD375 | 375 | 300 | 413 | 330 | WD145TAD33L | WD444FS | 3250×1250×1800 | 3400 | 4350×165
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD444FS	WD375	| WD375 | 375 | 300 | 413 | 330 | WD145TAD33L | WD444FS | 3250×1250×1800 | 3400 | 4350×165
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD145TAD35	WD400	| WD400 | 400 | 320 | 440 | 352 | WD145TAD35 | WD444F | 3250×1250×1800 | 3600 | 4350×1650×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD444F	WD400	| WD400 | 400 | 320 | 440 | 352 | WD145TAD35 | WD444F | 3250×1250×1800 | 3600 | 4350×1650×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD269TAD38	WD438	| WD438 | 438 | 350 | 481 | 385 | WD269TAD38 | WD544C | 3520×1550×2250 | 4000 | 5035×1885×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD544C	WD438	| WD438 | 438 | 350 | 481 | 385 | WD269TAD38 | WD544C | 3520×1550×2250 | 4000 | 5035×1885×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD269TAD41	WD450	| WD450 | 450 | 360 | 495 | 396 | WD269TAD41 | WD544C | 3520×1550×2250 | 4200 | 5035×1885×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD544C	WD450	| WD450 | 450 | 360 | 495 | 396 | WD269TAD41 | WD544C | 3520×1550×2250 | 4200 | 5035×1885×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD269TAD43	WD500	| WD500 | 500 | 400 | 550 | 440 | WD269TAD43 | WD544C | 3520×1550×2250 | 4200 | 5035×1885×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD544C	WD500	| WD500 | 500 | 400 | 550 | 440 | WD269TAD43 | WD544C | 3520×1550×2250 | 4200 | 5035×1885×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD269TAD48	WD525	| WD525 | 525 | 420 | 578 | 462 | WD269TAD48 | WD544D | 3600×1620×2300 | 4200 | 5035×1885×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD544D	WD525	| WD525 | 525 | 420 | 578 | 462 | WD269TAD48 | WD544D | 3600×1620×2300 | 4200 | 5035×1885×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD269TAD50	WD563	| WD563 | 563 | 450 | 619 | 495 | WD269TAD50 | WD544DL | 3600×1620×2300 | 4200 | 5035×1885
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD544DL	WD563	| WD563 | 563 | 450 | 619 | 495 | WD269TAD50 | WD544DL | 3600×1620×2300 | 4200 | 5035×1885
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD269TAD56	WD625	| WD625 | 625 | 500 | 688 | 550 | WD269TAD56 | WD544FS | 3600×1620×2300 | 4400 | 5035×1885
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD544FS	WD625	| WD625 | 625 | 500 | 688 | 550 | WD269TAD56 | WD544FS | 3600×1620×2300 | 4400 | 5035×1885
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD287TAD58	WD650	| WD650 | 650 | 520 | 715 | 572 | WD287TAD58 | WD544F | 3600×1620×2300 | 4400 | 5035×1885×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD544F	WD650	| WD650 | 650 | 520 | 715 | 572 | WD287TAD58 | WD544F | 3600×1620×2300 | 4400 | 5035×1885×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD287TAD61L	WD688	| WD688 | 688 | 550 | 756 | 605 | WD287TAD61L | WD634B | 3600×1620×2300 | 4400 | 5035×1885
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD634B	WD688	| WD688 | 688 | 550 | 756 | 605 | WD287TAD61L | WD634B | 3600×1620×2300 | 4400 | 5035×1885
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WX287TAD68	WD750	| WD750 | 750 | 600 | 825 | 660 | WX287TAD68 | WD634B | 3600×1620×2300 | 4400 | 5035×1885×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD634B	WD750	| WD750 | 750 | 600 | 825 | 660 | WX287TAD68 | WD634B | 3600×1620×2300 | 4400 | 5035×1885×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD327TAD78	WD875	| WD875 | 875 | 700 | 963 | 770 | WD327TAD78 | WD634B | 4050×1950×2600 | 5500 | 6050×2435×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD634B	WD875	| WD875 | 875 | 700 | 963 | 770 | WD327TAD78 | WD634B | 4050×1950×2600 | 5500 | 6050×2435×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD327TAD82	WD900	| WD900 | 900 | 720 | 990 | 792 | WD327TAD82 | WD634D | 4050×1950×2600 | 7700 | 6050×2435×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD634D	WD900	| WD900 | 900 | 720 | 990 | 792 | WD327TAD82 | WD634D | 4050×1950×2600 | 7700 | 6050×2435×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD327TAD88	WD1000	| WD1000 | 1000 | 800 | 1100 | 880 | WD327TAD88 | WD634E | 4050×1950×2600 | 7900 | 6050×24
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD634E	WD1000	| WD1000 | 1000 | 800 | 1100 | 880 | WD327TAD88 | WD634E | 4050×1950×2600 | 7900 | 6050×24
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD327TAD100	WD1125	| WD1125 | 1125 | 900 | 1375 | 1100 | WD327TAD100 | WD634F | 4050×1950×2600 | 7900 | 6050×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD634F	WD1125	| WD1125 | 1125 | 900 | 1375 | 1100 | WD327TAD100 | WD634F | 4050×1950×2600 | 7900 | 6050×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD360TAD110	WD1250	| WD1250 | 1250 | 1000 | 1513 | 1210 | WD360TAD110 | WD634G | 4050×1950×2600 | 7900 | 6050
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD634G	WD1250	| WD1250 | 1250 | 1000 | 1513 | 1210 | WD360TAD110 | WD634G | 4050×1950×2600 | 7900 | 6050
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD360TAD120	WD1375	| WD1375 | 1375 | 1100 | 1650 | 1320 | WD360TAD120 | WD734B | 4050×1950×2600 | 7900 | 6050
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD734B	WD1375	| WD1375 | 1375 | 1100 | 1650 | 1320 | WD360TAD120 | WD734B | 4050×1950×2600 | 7900 | 6050
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD287E3TAD50	WDE563	| WDE563 | 563 | 450 | 619 | 495 | WD287E3TAD50 | WD544DL | 3600×1620×2300 | 4200 | >5035×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD544DL	WDE563	| WDE563 | 563 | 450 | 619 | 495 | WD287E3TAD50 | WD544DL | 3600×1620×2300 | 4200 | >5035×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD287E3TAD56	WDE625	| WDE625 | 625 | 500 | 688 | 500 | WD287E3TAD56 | WD544FS | 3600×1620×2300 | 4400 | >5035×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD544FS	WDE625	| WDE625 | 625 | 500 | 688 | 500 | WD287E3TAD56 | WD544FS | 3600×1620×2300 | 4400 | >5035×
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD287E3TAD58	WDE650	| WDE650 | 650 | 520 | 715 | 572 | WD287E3TAD58 | WD544F | 3600×1620×2300 | 4400 | >5035×1
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD544F	WDE650	| WDE650 | 650 | 520 | 715 | 572 | WD287E3TAD58 | WD544F | 3600×1620×2300 | 4400 | >5035×1
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD287E3TAD61	WDE688	| WDE688 | 688 | 550 | 756 | 605 | WD287E3TAD61 | WD634B | 3600×1620×2300 | 4400 | >5035×1
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD634B	WDE688	| WDE688 | 688 | 550 | 756 | 605 | WD287E3TAD61 | WD634B | 3600×1620×2300 | 4400 | >5035×1
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WX287E3TAD68	WDE750	| WDE750 | 750 | 600 | 825 | 660 | WX287E3TAD68 | WD634B | 3600×1620×2300 | 4400 | >5035×1
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD634B	WDE750	| WDE750 | 750 | 600 | 825 | 660 | WX287E3TAD68 | WD634B | 3600×1620×2300 | 4400 | >5035×1
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD327E3TAD68	WDE750	| WDE750 | 750 | 600 | 825 | 660 | WD327E3TAD68 | WD634B | 3600×1620×2300 | 4400 | >5035×1
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD634B	WDE750	| WDE750 | 750 | 600 | 825 | 660 | WD327E3TAD68 | WD634B | 3600×1620×2300 | 4400 | >5035×1
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WX287E3TAD73	WDE800	| WDE800 | 800 | 640 | 880 | 704 | WX287E3TAD73 | WD634C | 3600×1620×2300 | 4400 | >5035×1
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD634C	WDE800	| WDE800 | 800 | 640 | 880 | 704 | WX287E3TAD73 | WD634C | 3600×1620×2300 | 4400 | >5035×1
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD327E3TAD73	WDE800	| WDE800 | 800 | 640 | 880 | 704 | WD327E3TAD73 | WD634C | 4050×1950×2600 | 5500 | 6050×24
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD634C	WDE800	| WDE800 | 800 | 640 | 880 | 704 | WD327E3TAD73 | WD634C | 4050×1950×2600 | 5500 | 6050×24
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD327E3TAD78	WDE875	| WDE875 | 875 | 700 | 963 | 770 | WD327E3TAD78 | WD634D | 4050×1950×2600 | 5500 | 6050×24
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD634D	WDE875	| WDE875 | 875 | 700 | 963 | 770 | WD327E3TAD78 | WD634D | 4050×1950×2600 | 5500 | 6050×24
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD327E3TAD82	WDE900	| WDE900 | 900 | 720 | 990 | 792 | WD327E3TAD82 | WD634D | 4050×1950×2600 | 7700 | 6050×24
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD634D	WDE900	| WDE900 | 900 | 720 | 990 | 792 | WD327E3TAD82 | WD634D | 4050×1950×2600 | 7700 | 6050×24
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD327E3TAD88	WDE1000	| WDE1000 | 1000 | 800 | 1100 | 880 | WD327E3TAD88 | WD634E | 4050×1950×2600 | 7900 | 6050
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD634E	WDE1000	| WDE1000 | 1000 | 800 | 1100 | 880 | WD327E3TAD88 | WD634E | 4050×1950×2600 | 7900 | 6050
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD327E3TAD92	WDE1000	| WDE1000 | 1000 | 800 | 1100 | 880 | WD327E3TAD92 | WD634E | 4050×1950×2600 | 7900 | 6050
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD634E	WDE1000	| WDE1000 | 1000 | 800 | 1100 | 880 | WD327E3TAD92 | WD634E | 4050×1950×2600 | 7900 | 6050
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD327E3TAD100	WDE1125	| WDE1125 | 1125 | 900 | 1238 | 990 | WD327E3TAD100 | WD634F | 4050×1950×2600 | 7900 | 605
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD634F	WDE1125	| WDE1125 | 1125 | 900 | 1238 | 990 | WD327E3TAD100 | WD634F | 4050×1950×2600 | 7900 | 605
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD360E3TAD110	WDE1250	| WDE1250 | 1250 | 1000 | 1375 | 1100 | WD360E3TAD110 | WD634G | 4050×1950×2600 | 7900 | 6
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD634G	WDE1250	| WDE1250 | 1250 | 1000 | 1375 | 1100 | WD360E3TAD110 | WD634G | 4050×1950×2600 | 7900 | 6
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD360E3TAD120	WDE1375	| WDE1375 | 1375 | 1100 | 1513 | 1210 | WD360E3TAD120 | WD734B | 4050×1950×2600 | 7900 | 6
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD734B	WDE1375	| WDE1375 | 1375 | 1100 | 1513 | 1210 | WD360E3TAD120 | WD734B | 4050×1950×2600 | 7900 | 6
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD360E3TAD130	WDE1500	| WDE1500 | 1500 | 1200 | 1650 | 320 | WD360E3TAD130 | WD734C | 4050×1950×2600 | 7900 | 60
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD734C	WDE1500	| WDE1500 | 1500 | 1200 | 1650 | 320 | WD360E3TAD130 | WD734C | 4050×1950×2600 | 7900 | 60
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD628E3TWD168	WDE1875	| WDE1875 | 1875 | 1500 | 2063 | 1650 | WD628E3TWD168 | WD734E | 6500×2500×3060 | 16000 | 
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD734E	WDE1875	| WDE1875 | 1875 | 1500 | 2063 | 1650 | WD628E3TWD168 | WD734E | 6500×2500×3060 | 16000 | 
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD628E3TWD182	WDE2062	| WDE2062 | 2062 | 1650 | 2268 | 1815 | WD628E3TWD182 | WD734F | 6500×2500×3060 | 16000 | 
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD734F	WDE2062	| WDE2062 | 2062 | 1650 | 2268 | 1815 | WD628E3TWD182 | WD734F | 6500×2500×3060 | 16000 | 
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD628E3TWD201	WDE2250	| WDE2250 | 2250 | 1800 | 2475 | 1980 | WD628E3TWD201 | WD734G | 6500×2500×3060 | 16000 | 
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD734G	WDE2250	| WDE2250 | 2250 | 1800 | 2475 | 1980 | WD628E3TWD201 | WD734G | 6500×2500×3060 | 16000 | 
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD708E3TWD222	WDE2500	| WDE2500 | 2500 | 2000 | 2750 | 2200 | WD708E3TWD222 | WD734H | 6500×2500×3060 | 16000 | 
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD734H	WDE2500	| WDE2500 | 2500 | 2000 | 2750 | 2200 | WD708E3TWD222 | WD734H | 6500×2500×3060 | 16000 | 
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	engine	WD708E3TWD241	WDE2750	| WDE2750 | 2750 | 2200 | 3025 | 2420 | WD708E3TWD241 | WD734J | 6500×2500×3060 | 16000 | 
+bản ghi fromSupplier	wudong-wuxi	105	THÊM	alternator	WD734J	WDE2750	| WDE2750 | 2750 | 2200 | 3025 | 2420 | WD708E3TWD241 | WD734J | 6500×2500×3060 | 16000 | 
+khoá build engines			MẤT		GPDG2063E		
+khoá build engines			MẤT		GPDG2250E		
+khoá build engines			MẤT		GPDG2500E		
+khoá build engines			MẤT		GPDG2750E		
+khoá build engines			MẤT		GPDG3000E		
+khoá build engines			MẤT		GPDG3300E		
+khoá build engines			MẤT		GPDG3438E		
+khoá build engines			MẤT		GPDG3575E		
+khoá build engines			MẤT		GPDG3750E		
+khoá build engines			MẤT		GPDG4125E		
+khoá build engines			MẤT		WD1000		
+khoá build engines			MẤT		WD1125		
+khoá build engines			MẤT		WD1250		
+khoá build engines			MẤT		WD1375		
+khoá build engines			MẤT		WD250		
+khoá build engines			MẤT		WD275		
+khoá build engines			MẤT		WD313		
+khoá build engines			MẤT		WD350		
+khoá build engines			MẤT		WD375		
+khoá build engines			MẤT		WD400		
+khoá build engines			MẤT		WD438		
+khoá build engines			MẤT		WD450		
+khoá build engines			MẤT		WD500		
+khoá build engines			MẤT		WD525		
+khoá build engines			MẤT		WD563		
+khoá build engines			MẤT		WD625		
+khoá build engines			MẤT		WD650		
+khoá build engines			MẤT		WD688		
+khoá build engines			MẤT		WD750		
+khoá build engines			MẤT		WD875		
+khoá build engines			MẤT		WD900		
+khoá build engines			MẤT		WDE1000		
+khoá build engines			MẤT		WDE1125		
+khoá build engines			MẤT		WDE1250		
+khoá build engines			MẤT		WDE1375		
+khoá build engines			MẤT		WDE1500		
+khoá build engines			MẤT		WDE1875		
+khoá build engines			MẤT		WDE2062		
+khoá build engines			MẤT		WDE2250		
+khoá build engines			MẤT		WDE2500		
+khoá build engines			MẤT		WDE2750		
+khoá build engines			MẤT		WDE563		
+khoá build engines			MẤT		WDE625		
+khoá build engines			MẤT		WDE650		
+khoá build engines			MẤT		WDE688		
+khoá build engines			MẤT		WDE750		
+khoá build engines			MẤT		WDE800		
+khoá build engines			MẤT		WDE875		
+khoá build engines			MẤT		WDE900		
+khoá build engines			THÊM		QTA12VEG1850C		
+khoá build engines			THÊM		QTA12VEG1990C		
+khoá build engines			THÊM		QTA16VEG2220C		
+khoá build engines			THÊM		QTA16VEG2440C		
+khoá build engines			THÊM		QTA16VEG2660C		
+khoá build engines			THÊM		QTA20VEG2950C		
+khoá build engines			THÊM		QTA20VEG3100C		
+khoá build engines			THÊM		QTA20VEG3200C		
+khoá build engines			THÊM		QTA20VEG3330C		
+khoá build engines			THÊM		QTA20VEG3600C		
+khoá build engines			ĐỔI số dòng		WD129TAD23		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD129TAD25		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD135TAD28		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD145TAD30		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD145TAD33L		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD145TAD35		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD269TAD38		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD269TAD41		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD269TAD43		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD269TAD48		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD269TAD50		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD269TAD56		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD287E3TAD50		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD287E3TAD56		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD287E3TAD58		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD287E3TAD61		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD287TAD58		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD287TAD61L		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD327E3TAD100		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD327E3TAD68		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD327E3TAD73		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD327E3TAD78		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD327E3TAD82		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD327E3TAD88		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD327E3TAD92		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD327TAD100		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD327TAD78		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD327TAD82		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD327TAD88		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD360E3TAD110		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD360E3TAD120		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD360E3TAD130		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD360TAD110		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD360TAD120		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD628E3TWD168		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD628E3TWD182		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD628E3TWD201		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD708E3TWD222		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WD708E3TWD241		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WX287E3TAD68		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WX287E3TAD73		(số dòng nguồn của khoá đổi)
+khoá build engines			ĐỔI số dòng		WX287TAD68		(số dòng nguồn của khoá đổi)
+khoá build alternators			THÊM		WD274K		
+khoá build alternators			THÊM		WD444D		
+khoá build alternators			THÊM		WD444E		
+khoá build alternators			THÊM		WD444F		
+khoá build alternators			THÊM		WD444FS		
+khoá build alternators			THÊM		WD4AAEC		
+khoá build alternators			THÊM		WD544C		
+khoá build alternators			THÊM		WD544D		
+khoá build alternators			THÊM		WD544DL		
+khoá build alternators			THÊM		WD544F		
+khoá build alternators			THÊM		WD544FS		
+khoá build alternators			THÊM		WD634B		
+khoá build alternators			THÊM		WD634C		
+khoá build alternators			THÊM		WD634D		
+khoá build alternators			THÊM		WD634E		
+khoá build alternators			THÊM		WD634F		
+khoá build alternators			THÊM		WD634G		
+khoá build alternators			THÊM		WD734B		
+khoá build alternators			THÊM		WD734C		
+khoá build alternators			THÊM		WD734E		
+khoá build alternators			THÊM		WD734F		
+khoá build alternators			THÊM		WD734G		
+khoá build alternators			THÊM		WD734H		
+khoá build alternators			THÊM		WD734J		
+khoá build alternators			ĐỔI số dòng		GP18754P		(số dòng nguồn của khoá đổi)
+khoá build alternators			ĐỔI số dòng		GP20504P		(số dòng nguồn của khoá đổi)
+khoá build alternators			ĐỔI số dòng		GP22504P		(số dòng nguồn của khoá đổi)
+khoá build alternators			ĐỔI số dòng		GP25004P		(số dòng nguồn của khoá đổi)
+khoá build alternators			ĐỔI số dòng		GP27504P		(số dòng nguồn của khoá đổi)
+khoá build alternators			ĐỔI số dòng		GP30004P		(số dòng nguồn của khoá đổi)
+khoá build alternators			ĐỔI số dòng		GP31254P		(số dòng nguồn của khoá đổi)
+khoá build alternators			ĐỔI số dòng		GP32504P		(số dòng nguồn của khoá đổi)
+khoá build alternators			ĐỔI số dòng		GP35004P		(số dòng nguồn của khoá đổi)
+khoá build alternators			ĐỔI số dòng		GP37504P		(số dòng nguồn của khoá đổi)
