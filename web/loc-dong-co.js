@@ -24,7 +24,8 @@
   // ECU: chữ ECU / ECM / EMS, common rail, bơm cao áp đơn (unit pump) = phun điện tử; khi có, chữ "electronic" đi kèm là của nó.
   const GOV_ECU = /\becu\b|\becm\b|\bems\s*\d?\b|common[\s-]*rail|unit[\s-]*pump|电控/i;
   const GOV_ELEC = /electr|电子|电调/i;
-  const GOV_MECH = /mm?echan|机械/i;
+  // Ô ghi đúng một chữ "MECH" / "Mech" là cơ khí (tecgen-mech, Khoa duyệt 16/12/2026; như SPEC.gov.ok của catalog.js). "ECM" đã là ECU.
+  const GOV_MECH = /mm?echan|机械|^\s*mech\s*$/i;
   function govOf(text) {
     const t = nf(text), out = [];
     if (GOV_ECU.test(t)) out.push("ecu");
