@@ -1,0 +1,6 @@
+- 2026-12-16 ~06:20 UTC — XONG việc mecca-n5001 (C2 luat-dong-co-tiep): đọc xi lanh / dung tích cả tờ mecca-power n5001 vào modelFacts; cột Gov. không đọc (không có chú giải).
+- PR nháp #1812, nhánh `mecca-n5001`, đầu `b1a0c245` (từ origin/main `1b9a4861`); CI suppliers + server xanh trên `b1a0c245`. Không merge.
+- Số: 868 / 1.108 dòng chữ PDF đọc, modelFacts +1.723 (725 động cơ), mất 0; bản chuẩn 3 doc đổi (chỉ `copy` dung tích); top 30 đổi 56 / 1.129 lượt (102 vào / 109 ra), `all` 928 dòng ra đều do luật ngưỡng / bố trí có sẵn đọc số mecca mới; 0 dòng chưa giải thích.
+- Báo cáo: `nghiem-thu/mecca-n5001.md` + `.tsv` (dữ liệu từng dòng, top 30, lý do từng dòng ra).
+- Câu chờ Khoa: `cau-hoi/mecca-n5001.md` C1–C4 (Gov. ECU / ECM / Elec; mã "Model (new)" Yuchai; 103 dòng mã ghi khác do bảng cắt đuôi mã; 137 dòng không ghép được) — đều không chặn.
+- Bị chặn: không.

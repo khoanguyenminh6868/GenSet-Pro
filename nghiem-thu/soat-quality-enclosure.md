@@ -1,6 +1,6 @@
 # Soát `quality --check` đỏ: tank thiếu "enclosure" (C5 genmac-tiep)
 
-**Kết luận:** dữ liệu đúng, KHÔNG có lỗi bộ đọc. Đã mở PR nháp ghi lại mốc: #1810 (nhánh `claude/soat-quality-enclosure-baseline`, commit 5bcb99bc). Không merge, không đụng #1798.
+**Kết luận:** dữ liệu đúng, KHÔNG có lỗi bộ đọc. CẬP NHẬT 16/12: #1799 (catalogue-tiep-2) đã ghi lại mốc trên main (tank n = 6053, 58,3 %, `--check` xanh) nên `quality --check` hết đỏ; #1810 (nháp) đã bỏ phần đổi mốc, chỉ còn tệp lý do `suppliers/quality-baseline-ly-do.md` — đóng hoặc giữ tuỳ Khoa. Không merge, không đụng #1798.
 
 **Số liệu (so toàn bộ bản ghi `tank`, không lấy mẫu):**
 - Trước #1793 (d60e529e^): n = 5.407, thiếu enclosure 2.883 = 53,3 % (mốc cũ 54,6 %, n = 5.265 đã cũ).
