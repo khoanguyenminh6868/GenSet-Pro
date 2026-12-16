@@ -343,5 +343,71 @@
    "| Weight | 185 kg",
    "| Emissions | Stage II"
   ]
+ },
+ {
+  "n": 1018,
+  "url": "https://listerpetter.com/product/lp322evg1/",
+  "title": "Datasheet: Mercury Max LP322EVG1 - Lister Petter",
+  "from": "https://listerpetter.com/product/lp322evg1/",
+  "header": [],
+  "rows": [
+   "| Cooling System | Liquid",
+   "| Minimum Full Load Speed | 1500 r/min",
+   "| Maximum Full Load Speed | 1800 r/min",
+   "| Number of Cylinders | 3L",
+   "| Bore | 94 mm",
+   "| Stroke | 107 mm",
+   "| Displacement | 2.2 litres",
+   "| Injection | BOSCH Common Rail with ECU",
+   "| Aspiration | Natural",
+   "| Starting | Electric",
+   "| Compression Ratio | 18.0:1",
+   "| Weight | 130 kg",
+   "| Emissions | Stage V"
+  ]
+ },
+ {
+  "n": 1019,
+  "url": "https://listerpetter.com/product/lp322evg2/",
+  "title": "Datasheet: Mercury Max LP322EVG2 - Lister Petter",
+  "from": "https://listerpetter.com/product/lp322evg2/",
+  "header": [],
+  "rows": [
+   "| Cooling System | Liquid",
+   "| Minimum Full Load Speed | 1500 r/min",
+   "| Maximum Full Load Speed | 1800 r/min",
+   "| Number of Cylinders | 3L",
+   "| Bore | 94 mm",
+   "| Stroke | 107 mm",
+   "| Displacement | 2.2 litres",
+   "| Injection | BOSCH Common Rail with ECU",
+   "| Aspiration | Turbo & Intercooler",
+   "| Starting | Electric",
+   "| Compression Ratio | 17.5:1",
+   "| Weight | 288 kg",
+   "| Emissions | Stage V"
+  ]
+ },
+ {
+  "n": 1020,
+  "url": "https://listerpetter.com/product/lp430evg2/",
+  "title": "Datasheet: Mercury Max LP430EVG2 - Lister Petter",
+  "from": "https://listerpetter.com/product/lp430evg2/",
+  "header": [],
+  "rows": [
+   "| Cooling System | Liquid",
+   "| Minimum Full Load Speed | 1500 r/min",
+   "| Maximum Full Load Speed | 1800 r/min",
+   "| Number of Cylinders | 4L",
+   "| Bore | 94 mm",
+   "| Stroke | 107 mm",
+   "| Displacement | 3.0 litres",
+   "| Injection | BOSCH Common Rail with ECU",
+   "| Aspiration | Turbo",
+   "| Starting | Electric",
+   "| Compression Ratio | 17.5:1",
+   "| Weight | 302 kg",
+   "| Emissions | Stage V"
+  ]
  }
 ]
