@@ -1,0 +1,17 @@
+lượt	loại	dòng	điểm gốc	điểm nhánh	lý do máy	ghi chú
+IB2200019427#0	chỉ đổi chỗ / điểm					
+IB2300233670#0	VÀO	penlucky|QST60G8|PI734E1ORS7L1DJ4||PLC2500Q|2500|2250|QST60G8|PI734E1ORS7L1DJ4|5820*2200*2800|ISO40’FTGP|VIEW	152	152	A3 có ở gốc, điểm bằng 152: được vào do dòng khác ra / nhường chỗ	NCC / động cơ khác
+IB2300233670#0	VÀO	superwatt-power|410661TRG3|||SP2500HV11|1800/2250|2000/2500|410661TRG3|63/6/6/10/105/11KV|7200X2300X3000|18000	152	152	A3 có ở gốc, điểm bằng 152: được vào do dòng khác ra / nhường chỗ	NCC / động cơ khác
+IB2300233670#0	VÀO	longkai-power|12M55D2230E311|||LG1800WP|2475|1980|2250|1800|12M55D2230E311|OP5400*2250*2500|40HQ*|	152	152	A3 có ở gốc, điểm bằng 152: được vào do dòng khác ra / nhường chỗ	NCC / động cơ khác
+IB2300233670#0	RA	rcg-power|16M33G8D3/5|S0L2G1||RWB2000D5S(STAGE3)|2000KVA/1600KW|2200KVA/1760KW|16M33G8D3/5|S0L2G1|PDF	221		B1 không còn trong ứng viên của nhánh (dòng bị xoá / đổi khoá / bị loại)	thuộc dữ liệu đổi
+IB2300233670#0	RA	rcg-power|16M33G8D3/5|LSA523S7||RWB2000D5S(STAGE3)|2000KVA/1600KW|2200KVA/1760KW|16M33G8D3/5|LSA523S7|PDF	221		B1 không còn trong ứng viên của nhánh (dòng bị xoá / đổi khoá / bị loại)	thuộc dữ liệu đổi
+IB2300233670#0	RA	penlucky|16M33G8D3/5|LSA523S6||PLW2250B73|2250|/|16M33G8D3/5|LSA523S6|6500*2750*3058|ISO40’FTHQ|VIEW	219		B1 không còn trong ứng viên của nhánh (dòng bị xoá / đổi khoá / bị loại)	thuộc dữ liệu đổi
+IB2400027592#0	chỉ đổi chỗ / điểm					
+IB2400029771#0	VÀO	voltgent|12M33G10D3/5|||VB15005S3|1500|1200|1375|1100|BAUDOUIN|12M33G10D3/5|	163	187	A2 có ở gốc, điểm đổi 163→187	thuộc dữ liệu đổi
+IB2400029771#0	RA	elitech-power|18K2000G18F||MODEL:EPS1250MTA3S|1250KVA|3PHASE|50HZ|POWER(KVA)|1250|ENGINEMODEL|18K2000G18F|PHASE|3PHASE|FREQUENCY(HZ)|50HZ	165	165	B3 vẫn có ở nhánh, điểm bằng 165: bị đẩy khỏi top	NCC / động cơ khác
+IB2400058723#0	chỉ đổi chỗ / điểm					
+IB2400058723#1	chỉ đổi chỗ / điểm					
+IB2400064176#0	VÀO	voltgent|12M33G10D3/5|||VB15005S3|1500|1200|1375|1100|BAUDOUIN|12M33G10D3/5|	163	187	A2 có ở gốc, điểm đổi 163→187	thuộc dữ liệu đổi
+IB2400064176#0	RA	hosem-power|401246TWG2|||AP13752|1375|1100|1250|1000|401246TWG2|12192X2438X2896|12900|DOWNLOAD	165	165	B3 vẫn có ở nhánh, điểm bằng 165: bị đẩy khỏi top	NCC / động cơ khác
+IB2400475109#0	VÀO	comappower|S12A2PTA2|||COM1100SL|1100KVA|880KW|1000KVA|800KW|S12A2PTA2|JAPAN|12|COM1100SL	29	29	A3 có ở gốc, điểm bằng 29: được vào do dòng khác ra / nhường chỗ	NCC / động cơ khác
+IB2400475109#0	RA	rcg-power|12M33G6D3/5|WR634F||RWB1125D5S(STAGE3)|1125KVA/900KW|1238KVA/990KW|12M33G6D3/5|WR634F|PDF	160		B1 không còn trong ứng viên của nhánh (dòng bị xoá / đổi khoá / bị loại)	thuộc dữ liệu đổi

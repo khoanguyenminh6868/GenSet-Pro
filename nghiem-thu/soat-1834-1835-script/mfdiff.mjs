@@ -1,0 +1,12 @@
+import fs from "node:fs";
+const [a,b,tag]=process.argv.slice(2);
+const A=JSON.parse(fs.readFileSync(a)),B=JSON.parse(fs.readFileSync(b));
+const id=(k,f)=>[k,f.key,f.supplierId,f.n,f.line||"",f.rpm??"",f.value,f.kW??""].join("\u0001");
+const sa=new Map(),sb=new Map();
+for(const [k,v] of Object.entries(A)) for(const f of v) sa.set(id(k,f),[k,f]);
+for(const [k,v] of Object.entries(B)) for(const f of v) sb.set(id(k,f),[k,f]);
+const add=[...sb].filter(([i])=>!sa.has(i)).map(x=>x[1]), rem=[...sa].filter(([i])=>!sb.has(i)).map(x=>x[1]);
+const cnt=l=>l.reduce((m,[k,f])=>(m[f.key]=(m[f.key]||0)+1,m),{});
+console.log(tag,'facts main',sa.size,'branch',sb.size,'added',add.length,JSON.stringify(cnt(add)),'removed',rem.length,JSON.stringify(cnt(rem)));
+console.log(' keys added',Object.keys(B).filter(k=>!(k in A)).length,'keys removed',Object.keys(A).filter(k=>!(k in B)).length);
+fs.writeFileSync(`out/mfdiff-${tag}.tsv`,[...add.map(([k,f])=>['+',k,f.key,f.value,f.rpm??'',f.supplierId,f.n,f.line].join('\t')),...rem.map(([k,f])=>['-',k,f.key,f.value,f.rpm??'',f.supplierId,f.n,f.line].join('\t'))].join('\n'));
