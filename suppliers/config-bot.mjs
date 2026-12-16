@@ -31,7 +31,7 @@ import { norm } from "./verify.mjs";
 import { familyOf } from "./supplier-family.mjs";
 import { htmlToText } from "./crawl-specs.mjs";
 import { REQ_CODES, CODE_BY, OTHER as OTHER_CODE, codeOf, withCode, missingCodes, codesMd, kindOf, confirmKindOf, voltsIn, clausesOf } from "./reqcodes.mjs";
-import { ratingsOf, stamfordRatings, altSheetAttrs, lsSheetAttrs, lsStandards, stdCodes, meccDerate, meccSheetAttrs } from "./ratings.mjs";
+import { ratingsOf, stamfordRatings, stamfordDedicatedSingle, altSheetAttrs, lsSheetAttrs, lsStandards, stdCodes, meccDerate, meccSheetAttrs } from "./ratings.mjs";
 import { brochureRatings } from "./brochure-ratings.mjs";
 import { apiMeter, switchToPlan, taskEnv } from "./api-budget.mjs";
 import * as MEMO from "./web-memo.mjs";
@@ -1425,6 +1425,10 @@ export function sheetPhaseOf(supplierId, n, dir = path.join(ROOT, "sources")) {
     const text = fs.readFileSync(file, "utf8"), rs = ratingsOf(text).filter((r) => r.part === "alternator");
     const seen = sourcePhases(text, { free: rs.length > 0 }), p = seen.size === 1 ? [...seen][0] : null;
     if (p && rs.every((r) => r.phase === p)) ph = p;
+    // Tờ Stamford "Dedicated Single Phase" mẫu PI144 (n1101–1103, stamford-mot-pha 16/12/2026; `stamfordDedicatedSingle`): khối định
+    // mức "| Series (V) |" + "| Parallel (V) |" chưa có bộ đọc nên `rs` rỗng và chữ tự do không xét (dòng "three-phase full-wave bridge
+    // rectifier" của tờ là bộ chỉnh lưu của máy kích từ, không phải số pha đầu ra). Pha 1 chỉ khi không dòng nhãn nào ghi số pha.
+    else if (!rs.length && !seen.size && stamfordDedicatedSingle(text)) ph = 1;
     // Ghi cả hai: chữ nguồn nêu cả hai, hoặc định mức có cả cột "3 ph." lẫn "1 ph." (Leroy-Somer 1004: "| Phase | 3 ph. | 1 ph. | …").
     const rph = new Set(rs.map((r) => r.phase));
     SOURCE_BOTH.set(k, seen.size === 2 || (rph.has(1) && rph.has(3)));
