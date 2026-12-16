@@ -1,5 +1,20 @@
 # codex-nap-1612: nghiệm thu (16/12/2026, phiên máy Windows)
-- KẾT LUẬN: NẠP 0 tờ. Không có PR, không commit mã. Worktree `wt-codex-nap-1612` đã tạo từ origin/main 919aedcf3 rồi xoá vì không có thay đổi.
+- LƯỢT 2 (sau Khoa duyệt C1–C6 + codex-3lo C1 / C3): NẠP 18 tờ / bảng mã, 3 PR nháp từ origin/main 327986fae (chưa merge).
+  - #1830 `codex-nap/sdec` aa9d8645d35f157c7063e53ca30566ebbb7d041b: sdec.vn n1001 Z / n1002 H / n1003 D (14 mã khớp đúng),
+    n1004 VK chỉ nguồn (cùng số n2012), `MAKER_LISTS.sdec` (`catalog: false`), bẫy ghi ở suppliers/CLAUDE.md.
+  - #1831 `codex-nap/lister` a9ccdb1cae6fa2be2e4cfb09a5d073e24a246498: listerpetter.com n1018–1020 cho mã gốc
+    LP322EVG1 / LP322EVG2 / LP430EVG2 (không gán "_sNNN").
+  - #1832 `codex-nap/perkins` c7ccb77b24b0b4edfbc2c37023f286220f3afdaf: dbg.co.th 1306C-E87TAG5 n1143 (chữ poppler -bbox, 9 dòng).
+  - Kiểm (mọi bản ghi, so 327986fae): verify 0 lỗi; spec-diff 88.290 / 88.290 khác 0, chỉ cũ / mới 0, đảo vai 0, soát tay 0
+    (cả 3 nhánh); `quality --check` (sdec, đổi catalog.js) không xấu đi; md5 `C.build` y main; modelFacts mất 0, thêm 48 / 24 / 6,
+    mọi số có trong dòng nguồn; bản chuẩn 11.803 doc mất 0 doc / 0 giá trị (chỉ `hash`), thêm 104 / 88 / 19 mục ở đúng 14 / 3 / 1
+    doc; test mới 4 + 3 + 4 xanh, test tờ hãng liên quan 33 / 33. Không đo top 30 (máy này).
+  - Không nạp (lượt 2): sdec.vn 3Z1.1 / 3ZT1.1-G41 (3000 rpm), 4HT4.3-G21 + SC13G355D2 / SC13GT260D2 (trang download 0 dòng),
+    SC12E500D2 + 10 mã tàu (bảng tổ máy), 12KTA58-G37 (chỉ nguồn n1004). Scania giữ bỏ, Deutz cửa hàng / Volvo vpcenter.bg không dùng,
+    varriale chờ Khoa, Baudouin brochure sau #1819. TSV: ghaddar / dieselpartsdirect / shopify / baifapower → `reseller` (15 dòng).
+  - Sửa lượt 1: lượt 1 ghi "cột theo dải nên không khớp 4HT4.3-G22" là SAI cho bảng H / D / Z: các bảng có dòng ghi đủ mã
+    (4HT4.3-G22 …); chỉ một số dòng ghi dải. Câu hỏi mới C7 (Lister 130 kg).
+- LƯỢT 1 — KẾT LUẬN: NẠP 0 tờ. Không có PR, không commit mã. Worktree `wt-codex-nap-1612` đã tạo từ origin/main 919aedcf3 rồi xoá vì không có thay đổi.
 - Phạm vi: 141 model có nguồn maker / licensed / name variant của codex-3lo-1612. Lô A SDEC có 45, lô B hãng phương Tây có 96.
   Mỗi model một dòng kèm lý do ở `codex-nap-1612.tsv`.
 - Lô A SDEC (45): không nạp 45.

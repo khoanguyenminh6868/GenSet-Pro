@@ -11,3 +11,4 @@
   - Khoa 16/12 16:25: ok theo đề xuất.
 - [x] C6 | không chặn | Volvo Penta: TAD55OGE chỉ có tờ ở vpcenter.bg (đại lý Bulgaria, tải qua Firecrawl ở codex-3lo); mã NCC có chữ "O" thay số "0". TAD1643GE ở volvopenta-mexico.com.mx trả 404. Dùng vpcenter.bg không? | Đề xuất: không dùng; tìm lại trên volvopenta.com.
   - Khoa 16/12 16:25: ok theo đề xuất.
+- [ ] C7 | không chặn | Lister Petter: trang listerpetter.com LP322EVG1 (n1018, PR #1831) ghi "Weight | 130 kg", trùng y số trang LP311EVG1 (n1012), trong khi LP322EVG2 ghi 288 kg, LP430EVG2 302 kg. Có thể trang chép mẫu. Dòng giữ nguyên văn; hôm nay khối lượng không thành fact của động cơ nên không ảnh hưởng Gợi ý. Giữ dòng hay bỏ khỏi bảng n1018? | Đề xuất: bỏ dòng "| Weight | 130 kg" khỏi bảng n1018 (tệp nguồn giữ), như các dòng nghi sai khác của tờ hãng.
