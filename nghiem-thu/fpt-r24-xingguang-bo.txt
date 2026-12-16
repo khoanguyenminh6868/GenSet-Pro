@@ -1,0 +1,29 @@
+== IB2200012854#0 cap {"value":36,"unit":"kW"} hints {"maxDisp":null,"freq":50,"compr":17.5}
+BỎ mecca-power R38MSNS0155A01 ruled=["disp"] ["NCC có dùng ComAp, Deep Sea, DEIF, chưa rõ cho máy này","dung tích 3.8 L < 4.5 L HSMT yêu cầu","ổn tần: HSMT ±5%, cần xác nhận (chưa chấm điểm); nguồn không ghi","cần xác nhận: tỉ số nén, điều tốc, nạp khí"]
+BỎ voltgent R38MSNS0155A01 ruled=["disp"] ["NCC có dùng Deep Sea DSE6120, Deep Sea DSE7410, Deep Sea DSE7420, chưa rõ cho máy này","bộ điều khiển có datasheet hãng","dung tích 3.8 L < 4.5 L HSMT yêu cầu","ổn tần: HSMT ±5%, cần xác nhận (chưa chấm điểm); nguồn không ghi","cần xác nhận: tỉ số nén, điều tốc, nạp khí"]
+== IB2300212042#0 cap {"value":65,"unit":"kVA"} hints {"maxDisp":null,"freq":50,"compr":null}
+BỎ mecca-power R38MSNS0166A01 ruled=["cyl"] ["NCC có dùng ComAp, Deep Sea, DEIF, chưa rõ cho máy này","4 xi lanh < 6 HSMT yêu cầu"]
+BỎ voltgent R38MSNS0166A01 ruled=["cyl"] ["NCC có dùng Deep Sea DSE6120, Deep Sea DSE7410, Deep Sea DSE7420, chưa rõ cho máy này","bộ điều khiển có datasheet hãng","4 xi lanh < 6 HSMT yêu cầu"]
+== IB2400311120#2 cap {"value":45,"unit":"kVA"} hints {"maxDisp":null,"freq":50,"compr":null}
+BỎ mecca-power R38MSNS0155A01 ruled=["disp"] ["NCC có dùng ComAp, Deep Sea, DEIF, chưa rõ cho máy này","dung tích 3.8 L < 4.5 L HSMT yêu cầu","cần xác nhận: tỉ số nén, điều tốc"]
+BỎ voltgent R38MSNS0155A01 ruled=["disp"] ["NCC có dùng Deep Sea DSE6120, Deep Sea DSE7410, Deep Sea DSE7420, chưa rõ cho máy này","bộ điều khiển có datasheet hãng","dung tích 3.8 L < 4.5 L HSMT yêu cầu","cần xác nhận: tỉ số nén, điều tốc"]
+== IB2400427929#3 cap {"value":45,"unit":"kVA"} hints {"maxDisp":13,"freq":50,"compr":null}
+BỎ mecca-power R38MSNS0155A01 ruled=["disp"] ["NCC có dùng ComAp, Deep Sea, DEIF, chưa rõ cho máy này","dung tích 3.8 L < 4.2 L HSMT yêu cầu"]
+BỎ voltgent R38MSNS0155A01 ruled=["disp"] ["NCC có dùng Deep Sea DSE6120, Deep Sea DSE7410, Deep Sea DSE7420, chưa rõ cho máy này","bộ điều khiển có datasheet hãng","dung tích 3.8 L < 4.2 L HSMT yêu cầu"]
+== IB2400434949#0 cap {"value":45,"unit":"kVA"} hints {"maxDisp":null,"freq":50,"compr":17.5}
+BỎ mecca-power R38MSNS0155A01 ruled=["disp"] ["NCC có dùng ComAp, Deep Sea, DEIF, chưa rõ cho máy này","dung tích 3.8 L < 4.5 L HSMT yêu cầu","cần xác nhận: tỉ số nén"]
+BỎ voltgent R38MSNS0155A01 ruled=["disp"] ["NCC có dùng Deep Sea DSE6120, Deep Sea DSE7410, Deep Sea DSE7420, chưa rõ cho máy này","bộ điều khiển có datasheet hãng","dung tích 3.8 L < 4.5 L HSMT yêu cầu","cần xác nhận: tỉ số nén"]
+== IB2400470242#0 cap {"value":33,"unit":"kVA"} hints {"maxDisp":null,"freq":50,"compr":null}
+BỎ mecca-power R24MSNS0131A02 ruled=["disp","prime"] ["NCC có dùng ComAp, Deep Sea, DEIF, chưa rõ cho máy này","dung tích 2.4 L < 3.9 L HSMT yêu cầu","Prime 30 kVA / 24 kW < 33 kVA HSMT yêu cầu"]
+BỎ mecca-power R24MSNS0131A02 ruled=["disp"] ["NCC có dùng ComAp, Deep Sea, DEIF, chưa rõ cho máy này","dung tích 2.4 L < 3.9 L HSMT yêu cầu"]
+BỎ voltgent R24MSNS0131A02 ruled=["disp"] ["NCC có dùng Deep Sea DSE6120, Deep Sea DSE7410, Deep Sea DSE7420, chưa rõ cho máy này","bộ điều khiển có datasheet hãng","dung tích 2.4 L < 3.9 L HSMT yêu cầu"]
+BỎ mecca-power R24MSNS0140A02 ruled=["disp"] ["NCC có dùng ComAp, Deep Sea, DEIF, chưa rõ cho máy này","dung tích 2.4 L < 3.9 L HSMT yêu cầu"]
+BỎ mecca-power R24MSNS0140A02 ruled=["disp"] ["NCC có dùng ComAp, Deep Sea, DEIF, chưa rõ cho máy này","dung tích 2.4 L < 3.9 L HSMT yêu cầu"]
+BỎ voltgent R24MSNS0140A02 ruled=["disp"] ["NCC có dùng Deep Sea DSE6120, Deep Sea DSE7410, Deep Sea DSE7420, chưa rõ cho máy này","bộ điều khiển có datasheet hãng","dung tích 2.4 L < 3.9 L HSMT yêu cầu"]
+== IB2400474549#0 cap {"value":18,"unit":"kW"} hints {"maxDisp":null,"freq":50,"compr":null}
+BỎ mecca-power R24MSNS0131A02 ruled=["cyl"] ["NCC có dùng ComAp, Deep Sea, DEIF, chưa rõ cho máy này","4 xi lanh, HSMT ghi 2 xi lanh"]
+BỎ voltgent R24MANS0123A02 ruled=["cyl"] ["NCC có dùng Deep Sea DSE6120, Deep Sea DSE7410, Deep Sea DSE7420, chưa rõ cho máy này","bộ điều khiển có datasheet hãng","4 xi lanh, HSMT ghi 2 xi lanh"]
+== IB2500553750#0 cap {"value":200,"unit":"kVA"} hints {"maxDisp":null,"freq":50,"compr":null}
+BỎ mecca-power NEF67TM7A200 ruled=["disp"] ["bộ điều khiển sản xuất tại Anh (hãng ghi nơi sản xuất — hồ sơ hãng, nguồn 6001/6002 (Hunmanby, North Yorkshire, mọi sản phẩm))","NCC có dùng ComAp, Deep Sea, DEIF, chưa rõ cho máy này","dung tích 6.7 L < 9.726 L HSMT yêu cầu","cần xác nhận: điều tốc"]
+== IB2500611943#0 cap {"value":100,"unit":"kVA"} hints {"maxDisp":null,"freq":50,"compr":17}
+BỎ mecca-power NEF45TM2AA96 ruled=["disp"] ["NCC có dùng ComAp, Deep Sea, DEIF, chưa rõ cho máy này","dung tích 4.5 L < 4.7 L HSMT yêu cầu","cần xác nhận: tỉ số nén"]
