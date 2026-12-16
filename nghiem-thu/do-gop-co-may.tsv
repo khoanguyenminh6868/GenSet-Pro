@@ -1,0 +1,363 @@
+goi	luot_cu	luot_moi	cap_cu	cap_moi	loai	nguyen_nhan	co_bidhist	co_phan_tich	sizing_cu	sizing_moi	dau_vao_khac	ra	vao	doi_thu_tu	doi_diem
+IB2200003043	IB2200003043#0	IB2200003043#0	800 kVA	800 kVA standby	doi-cap	cỡ lượt 800 kVA → 800 kVA standby (phan-tich)	800 kVA	800 kVA standby				19	19	0	0
+IB2200003383	IB2200003383#0	IB2200003383#0	800 kVA	800 kVA standby	doi-cap	cỡ lượt 800 kVA → 800 kVA standby (phan-tich)	800 kVA	800 kVA standby				19	19	0	0
+IB2200004566	IB2200004566#0	IB2200004566#0	35 kVA	35 kVA standby	doi-cap	cỡ lượt 35 kVA → 35 kVA standby (phan-tich)	33 kVA	33 kVA				5	5	0	1
+IB2200004916	IB2200004916#0	IB2200004916#0	35 kVA	35 kVA standby	doi-cap	cỡ lượt 35 kVA → 35 kVA standby (phan-tich)	33 kVA	33 kVA				5	5	0	1
+IB2200006257	IB2200006257#0	IB2200006257#0	3 kVA	3 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	3 kVA, 5 kVA	3x3 kVA, 2x5 kVA	3 kVA + 5 kVA	3x3 kVA + 2x5 kVA		0	0	0	0
+IB2200006257	IB2200006257#1	IB2200006257#1	5 kVA	5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	3 kVA, 5 kVA	3x3 kVA, 2x5 kVA	3 kVA + 5 kVA	3x3 kVA + 2x5 kVA		0	0	0	0
+IB2200016199	IB2200016199#0	IB2200016199#0	8.5 kVA	8.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.phase hints.cylLayout hints.minDisp hints.minCyl hints.minPrime hints.maxFuel hints.multiSize hints.comprReq hints.volt	8.5 kVA, 12 kVA	8.5 kVA	8.5 kVA + 12 kVA		hints.phase hints.cylLayout hints.minDisp hints.minCyl hints.minPrime hints.maxFuel hints.multiSize hints.comprReq hints.volt	23	23	0	0
+IB2200016199	IB2200016199#1		12 kVA		luot-mat	kiểu bot không có lượt cỡ 12 kVA (phan-tich)	8.5 kVA, 12 kVA	8.5 kVA	8.5 kVA + 12 kVA			30	0	0	0
+IB2200016981	IB2200016981#0	IB2200016981#0	8 kVA	8 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8 kVA, 40 kVA	3x8 kVA, 2x40 kVA	8 kVA + 40 kVA	3x8 kVA + 2x40 kVA		0	0	0	0
+IB2200016981	IB2200016981#1	IB2200016981#1	40 kVA	40 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8 kVA, 40 kVA	3x8 kVA, 2x40 kVA	8 kVA + 40 kVA	3x8 kVA + 2x40 kVA		0	0	0	0
+IB2200022333	IB2200022333#0	IB2200022333#0	400 kVA	400 kVA standby	doi-cap	cỡ lượt 400 kVA → 400 kVA standby (phan-tich)	400 kVA	1x400 kVA				0	0	0	0
+IB2200026268	IB2200026268#0		3 kW		luot-mat	kiểu bot không có lượt cỡ 3 kW (khong-phan-tich)	3 kW, 30 kVA		3 kW + 30 kVA			9	0	0	0
+IB2200026268	IB2200026268#1		30 kVA		luot-mat	kiểu bot không có lượt cỡ 30 kVA (khong-phan-tich)	3 kW, 30 kVA		3 kW + 30 kVA			30	0	0	0
+IB2200029929	IB2200029929#0		12 kVA		luot-mat	kiểu bot không có lượt cỡ 12 kVA (khong-phan-tich)	12 kVA, 15.5 kW		12 kVA + 15.5 kW			30	0	0	0
+IB2200029929	IB2200029929#1		15.5 kW		luot-mat	kiểu bot không có lượt cỡ 15.5 kW (khong-phan-tich)	12 kVA, 15.5 kW		12 kVA + 15.5 kW			30	0	0	0
+IB2200034488	IB2200034488#0		1.5 kW		luot-mat	kiểu bot không có lượt cỡ 1.5 kW (khong-phan-tich)	1.5 kW, 5 kW, 23 kW, 150 kVA, 400 kVA	150 kVA	1.5 kW + 5 kW + 23 kW + 150 kVA + 400 kVA			3	0	0	0
+IB2200034488	IB2200034488#1		5 kW		luot-mat	kiểu bot không có lượt cỡ 5 kW (khong-phan-tich)	1.5 kW, 5 kW, 23 kW, 150 kVA, 400 kVA	150 kVA	1.5 kW + 5 kW + 23 kW + 150 kVA + 400 kVA			30	0	0	0
+IB2200034488	IB2200034488#2		23 kW		luot-mat	kiểu bot không có lượt cỡ 23 kW (khong-phan-tich)	1.5 kW, 5 kW, 23 kW, 150 kVA, 400 kVA	150 kVA	1.5 kW + 5 kW + 23 kW + 150 kVA + 400 kVA			30	0	0	0
+IB2200034488	IB2200034488#3	IB2200034488#0	150 kVA	150 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.phase hints.multiSize	1.5 kW, 5 kW, 23 kW, 150 kVA, 400 kVA	150 kVA	1.5 kW + 5 kW + 23 kW + 150 kVA + 400 kVA		hints.phase hints.multiSize	0	0	0	0
+IB2200044785	IB2200044785#0	IB2200044785#0	35 kVA	35 kVA standby	doi-cap	cỡ lượt 35 kVA → 35 kVA standby (phan-tich)	33 kVA	33 kVA				5	5	0	1
+IB2200052716	IB2200052716#0		10 kVA		luot-mat	kiểu bot không có lượt cỡ 10 kVA (phan-tich)	10 kVA, 15 kVA	10 kVA	10 kVA + 15 kVA			30	0	0	0
+IB2200052716	IB2200052716#1		15 kVA		luot-mat	kiểu bot không có lượt cỡ 15 kVA (phan-tich)	10 kVA, 15 kVA	10 kVA	10 kVA + 15 kVA			30	0	0	0
+IB2200052716		IB2200052716#0		10 kW	luot-moi	kiểu bot thêm lượt cỡ 10 kW (phan-tich)	10 kVA, 15 kVA	10 kVA				0	30	0	0
+IB2200059725	IB2200059725#0		1000 kW		luot-mat	kiểu bot không có lượt cỡ 1000 kW (khong-phan-tich)	1000 kW, 1500 kW		1000 kW + 1500 kW			30	0	0	0
+IB2200059725	IB2200059725#1		1500 kW		luot-mat	kiểu bot không có lượt cỡ 1500 kW (khong-phan-tich)	1000 kW, 1500 kW		1000 kW + 1500 kW			30	0	0	0
+IB2200060447	IB2200060447#0		300 kVA		luot-mat	kiểu bot không có lượt cỡ 300 kVA (khong-phan-tich)	300 kVA					30	0	0	0
+IB2200062073	IB2200062073#0	IB2200062073#0	12.5 kVA	12.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	12.5 kVA, 30 kVA	2x12.5 kVA, 2x30 kVA	12.5 kVA + 30 kVA	2x12.5 kVA + 2x30 kVA		0	0	0	0
+IB2200062073	IB2200062073#1	IB2200062073#1	30 kVA	30 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	12.5 kVA, 30 kVA	2x12.5 kVA, 2x30 kVA	12.5 kVA + 30 kVA	2x12.5 kVA + 2x30 kVA		0	0	0	0
+IB2200066148	IB2200066148#0	IB2200066148#0	3 kVA	3 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	3 kVA, 5 kVA	6x3 kVA, 2x5 kVA	3 kVA + 5 kVA	6x3 kVA + 2x5 kVA		0	0	0	0
+IB2200066148	IB2200066148#1	IB2200066148#1	5 kVA	5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	3 kVA, 5 kVA	6x3 kVA, 2x5 kVA	3 kVA + 5 kVA	6x3 kVA + 2x5 kVA		0	0	0	0
+IB2200068912	IB2200068912#0	IB2200068912#0	275 kVA	275 kVA standby	doi-cap	cỡ lượt 275 kVA → 275 kVA standby (phan-tich)	250 kVA	275 kVA standby				23	23	0	0
+IB2200069142	IB2200069142#0		400 kVA		luot-mat	kiểu bot không có lượt cỡ 400 kVA (khong-phan-tich)	400 kVA, 630 kVA		400 kVA + 630 kVA			30	0	0	0
+IB2200069142	IB2200069142#1		630 kVA		luot-mat	kiểu bot không có lượt cỡ 630 kVA (khong-phan-tich)	400 kVA, 630 kVA		400 kVA + 630 kVA			30	0	0	0
+IB2200074313	IB2200074313#0		500 kW		luot-mat	kiểu bot không có lượt cỡ 500 kW (khong-phan-tich)	500 kW					30	0	0	0
+IB2200080385	IB2200080385#0		175 kVA		luot-mat	kiểu bot không có lượt cỡ 175 kVA (khong-phan-tich)	175 kVA					30	0	0	0
+IB2200107622	IB2200107622#0		250 kVA		luot-mat	kiểu bot không có lượt cỡ 250 kVA (khong-phan-tich)	250 kVA					30	0	0	0
+IB2300014304	IB2300014304#0	IB2300014304#0	1250 kVA	1250 kVA standby	doi-cap	cỡ lượt 1250 kVA → 1250 kVA standby (phan-tich)	1250 kVA	1250 kVA standby				5	5	0	0
+IB2300016900	IB2300016900#0		1 kVA		luot-mat	kiểu bot không có lượt cỡ 1 kVA (khong-phan-tich)	1 kVA, 160 kVA		1 kVA + 160 kVA			0	0	0	0
+IB2300016900	IB2300016900#1		160 kVA		luot-mat	kiểu bot không có lượt cỡ 160 kVA (khong-phan-tich)	1 kVA, 160 kVA		1 kVA + 160 kVA			30	0	0	0
+IB2300027073	IB2300027073#0		1.5 kW		luot-mat	kiểu bot không có lượt cỡ 1.5 kW (khong-phan-tich)	1.5 kW, 2.2 kW, 6 kVA, 10 kVA, 15 kW, 22 kW, 100 kVA, 198 kW, 390 kW, 1600 kVA		1.5 kW + 2.2 kW + 6 kVA + 10 kVA + 15 kW + 22 kW + 100 kVA + 198 kW + 390 kW + 1600 kVA			0	0	0	0
+IB2300027073	IB2300027073#1		2.2 kW		luot-mat	kiểu bot không có lượt cỡ 2.2 kW (khong-phan-tich)	1.5 kW, 2.2 kW, 6 kVA, 10 kVA, 15 kW, 22 kW, 100 kVA, 198 kW, 390 kW, 1600 kVA		1.5 kW + 2.2 kW + 6 kVA + 10 kVA + 15 kW + 22 kW + 100 kVA + 198 kW + 390 kW + 1600 kVA			0	0	0	0
+IB2300027073	IB2300027073#2		6 kVA		luot-mat	kiểu bot không có lượt cỡ 6 kVA (khong-phan-tich)	1.5 kW, 2.2 kW, 6 kVA, 10 kVA, 15 kW, 22 kW, 100 kVA, 198 kW, 390 kW, 1600 kVA		1.5 kW + 2.2 kW + 6 kVA + 10 kVA + 15 kW + 22 kW + 100 kVA + 198 kW + 390 kW + 1600 kVA			12	0	0	0
+IB2300027073	IB2300027073#3		10 kVA		luot-mat	kiểu bot không có lượt cỡ 10 kVA (khong-phan-tich)	1.5 kW, 2.2 kW, 6 kVA, 10 kVA, 15 kW, 22 kW, 100 kVA, 198 kW, 390 kW, 1600 kVA		1.5 kW + 2.2 kW + 6 kVA + 10 kVA + 15 kW + 22 kW + 100 kVA + 198 kW + 390 kW + 1600 kVA			30	0	0	0
+IB2300032777	IB2300032777#0	IB2300032777#0	10 kW	10 kW	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	10 kW, 12 kW	2x10 kW, 1x12 kW	10 kW + 12 kW	2x10 kW + 1x12 kW		0	0	0	0
+IB2300032777	IB2300032777#1	IB2300032777#1	12 kW	12 kW	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	10 kW, 12 kW	2x10 kW, 1x12 kW	10 kW + 12 kW	2x10 kW + 1x12 kW		0	0	0	0
+IB2300034820	IB2300034820#0		25 kW		luot-mat	kiểu bot không có lượt cỡ 25 kW (khong-phan-tich)	25 kW					30	0	0	0
+IB2300046166	IB2300046166#0	IB2300046166#0	150 kVA	150 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	150 kVA, 400 kVA, 450 kVA, 550 kVA	150 kVA, 400 kVA, 450 kVA, 550 kVA standby	150 kVA + 400 kVA + 450 kVA + 550 kVA	150 kVA + 400 kVA + 450 kVA + 550 kVA standby		0	0	0	0
+IB2300046166	IB2300046166#1	IB2300046166#1	400 kVA	400 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	150 kVA, 400 kVA, 450 kVA, 550 kVA	150 kVA, 400 kVA, 450 kVA, 550 kVA standby	150 kVA + 400 kVA + 450 kVA + 550 kVA	150 kVA + 400 kVA + 450 kVA + 550 kVA standby		0	0	0	0
+IB2300046166	IB2300046166#2	IB2300046166#2	450 kVA	450 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	150 kVA, 400 kVA, 450 kVA, 550 kVA	150 kVA, 400 kVA, 450 kVA, 550 kVA standby	150 kVA + 400 kVA + 450 kVA + 550 kVA	150 kVA + 400 kVA + 450 kVA + 550 kVA standby		0	0	0	0
+IB2300046166	IB2300046166#3		550 kVA		luot-mat	kiểu bot không có lượt cỡ 550 kVA (phan-tich)	150 kVA, 400 kVA, 450 kVA, 550 kVA	150 kVA, 400 kVA, 450 kVA, 550 kVA standby	150 kVA + 400 kVA + 450 kVA + 550 kVA			30	0	0	0
+IB2300046166		IB2300046166#3		550 kVA standby	luot-moi	kiểu bot thêm lượt cỡ 550 kVA standby (phan-tich)	150 kVA, 400 kVA, 450 kVA, 550 kVA	150 kVA, 400 kVA, 450 kVA, 550 kVA standby		150 kVA + 400 kVA + 450 kVA + 550 kVA standby		0	30	0	0
+IB2300100562	IB2300100562#0	IB2300100562#0	150 kVA	150 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	150 kVA, 212.96 kVA, 250 kVA, 304.2 kVA	150 kVA, 250 kVA	150 kVA + 212.96 kVA + 250 kVA + 304.2 kVA	150 kVA + 250 kVA		0	0	0	0
+IB2300100562	IB2300100562#1		212.96 kVA		luot-mat	kiểu bot không có lượt cỡ 212.96 kVA (khong-phan-tich)	150 kVA, 212.96 kVA, 250 kVA, 304.2 kVA	150 kVA, 250 kVA	150 kVA + 212.96 kVA + 250 kVA + 304.2 kVA			30	0	0	0
+IB2300100562	IB2300100562#2	IB2300100562#1	250 kVA	250 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	150 kVA, 212.96 kVA, 250 kVA, 304.2 kVA	150 kVA, 250 kVA	150 kVA + 212.96 kVA + 250 kVA + 304.2 kVA	150 kVA + 250 kVA		0	0	0	0
+IB2300100562	IB2300100562#3		304.2 kVA		luot-mat	kiểu bot không có lượt cỡ 304.2 kVA (khong-phan-tich)	150 kVA, 212.96 kVA, 250 kVA, 304.2 kVA	150 kVA, 250 kVA	150 kVA + 212.96 kVA + 250 kVA + 304.2 kVA			30	0	0	0
+IB2300111427	IB2300111427#0	IB2300111427#0	5 kW	5 kW	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.phase hints.minCyl hints.multiSize hints.sizeNote	5 kW, 5.8 kW	5 kW	5 kW + 5.8 kW		hints.phase hints.minCyl hints.multiSize hints.sizeNote	28	28	0	0
+IB2300111427	IB2300111427#1		5.8 kW		luot-mat	kiểu bot không có lượt cỡ 5.8 kW (phan-tich)	5 kW, 5.8 kW	5 kW	5 kW + 5.8 kW			30	0	0	0
+IB2300111875	IB2300111875#0		18 kVA		luot-mat	kiểu bot không có lượt cỡ 18 kVA (khong-phan-tich)	18 kVA					30	0	0	0
+IB2300115832	IB2300115832#0		17 kW		luot-mat	kiểu bot không có lượt cỡ 17 kW (khong-phan-tich)	15 kVA					30	0	0	0
+IB2300120176	IB2300120176#0		12 kVA		luot-mat	kiểu bot không có lượt cỡ 12 kVA (phan-tich)	12 kVA, 40 kVA	7x12.5 kVA, 1x40 kVA	12 kVA + 40 kVA			30	0	0	0
+IB2300120176	IB2300120176#1	IB2300120176#1	40 kVA	40 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	12 kVA, 40 kVA	7x12.5 kVA, 1x40 kVA	12 kVA + 40 kVA	7x12.5 kVA + 1x40 kVA		0	0	0	0
+IB2300120176		IB2300120176#0		12.5 kVA	luot-moi	kiểu bot thêm lượt cỡ 12.5 kVA (phan-tich)	12 kVA, 40 kVA	7x12.5 kVA, 1x40 kVA		7x12.5 kVA + 1x40 kVA		0	30	0	0
+IB2300126693	IB2300126693#0		2 kVA		luot-mat	kiểu bot không có lượt cỡ 2 kVA (khong-phan-tich)	2 kVA					6	0	0	0
+IB2300153051	IB2300153051#0	IB2300153051#0	125 kVA	125 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.phase hints.multiSize	125 kVA, 145 kVA	125 kVA	125 kVA + 145 kVA		hints.phase hints.multiSize	17	17	0	1
+IB2300153051	IB2300153051#1		145 kVA		luot-mat	kiểu bot không có lượt cỡ 145 kVA (phan-tich)	125 kVA, 145 kVA	125 kVA	125 kVA + 145 kVA			30	0	0	0
+IB2300154003	IB2300154003#0		3.5 kW		luot-mat	kiểu bot không có lượt cỡ 3.5 kW (khong-phan-tich)	3.5 kW, 12.5 kVA, 21 kW	12.5 kVA	3.5 kW + 12.5 kVA + 21 kW			12	0	0	0
+IB2300154003	IB2300154003#1	IB2300154003#0	12.5 kVA	12.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.multiSize	3.5 kW, 12.5 kVA, 21 kW	12.5 kVA	3.5 kW + 12.5 kVA + 21 kW		hints.multiSize	0	0	0	0
+IB2300154003	IB2300154003#2		21 kW		luot-mat	kiểu bot không có lượt cỡ 21 kW (khong-phan-tich)	3.5 kW, 12.5 kVA, 21 kW	12.5 kVA	3.5 kW + 12.5 kVA + 21 kW			30	0	0	0
+IB2300163186	IB2300163186#0	IB2300163186#0	15 kVA	15 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	15 kVA, 30 kVA, 100 kVA, 200 kVA	27x15 kVA, 36x30 kVA, 30x100 kVA, 4x200 kVA	15 kVA + 30 kVA + 100 kVA + 200 kVA	27x15 kVA + 36x30 kVA + 30x100 kVA + 4x200 kVA		0	0	0	0
+IB2300163186	IB2300163186#1	IB2300163186#1	30 kVA	30 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	15 kVA, 30 kVA, 100 kVA, 200 kVA	27x15 kVA, 36x30 kVA, 30x100 kVA, 4x200 kVA	15 kVA + 30 kVA + 100 kVA + 200 kVA	27x15 kVA + 36x30 kVA + 30x100 kVA + 4x200 kVA		0	0	0	0
+IB2300163186	IB2300163186#2	IB2300163186#2	100 kVA	100 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	15 kVA, 30 kVA, 100 kVA, 200 kVA	27x15 kVA, 36x30 kVA, 30x100 kVA, 4x200 kVA	15 kVA + 30 kVA + 100 kVA + 200 kVA	27x15 kVA + 36x30 kVA + 30x100 kVA + 4x200 kVA		0	0	0	0
+IB2300163186	IB2300163186#3	IB2300163186#3	200 kVA	200 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	15 kVA, 30 kVA, 100 kVA, 200 kVA	27x15 kVA, 36x30 kVA, 30x100 kVA, 4x200 kVA	15 kVA + 30 kVA + 100 kVA + 200 kVA	27x15 kVA + 36x30 kVA + 30x100 kVA + 4x200 kVA		0	0	0	0
+IB2300163844	IB2300163844#0	IB2300163844#0	8 kVA	8 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8 kVA, 30 kVA	8x8 kVA, 1x30 kVA	8 kVA + 30 kVA	8x8 kVA + 1x30 kVA		0	0	0	0
+IB2300163844	IB2300163844#1	IB2300163844#1	30 kVA	30 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8 kVA, 30 kVA	8x8 kVA, 1x30 kVA	8 kVA + 30 kVA	8x8 kVA + 1x30 kVA		0	0	0	0
+IB2300164047	IB2300164047#0	IB2300164047#0	40 kVA	40 kVA standby	doi-cap	cỡ lượt 40 kVA → 40 kVA standby (phan-tich)	40 kVA	1x40 kVA standby				10	10	0	1
+IB2300189341	IB2300189341#0		1 kW		luot-mat	kiểu bot không có lượt cỡ 1 kW (khong-phan-tich)	1 kW, 1.5 kW, 2.7 kW, 4.5 kW, 23 kW, 160 kVA, 320 kVA	160 kVA	1 kW + 1.5 kW + 2.7 kW + 4.5 kW + 23 kW + 160 kVA + 320 kVA			0	0	0	0
+IB2300189341	IB2300189341#1		1.5 kW		luot-mat	kiểu bot không có lượt cỡ 1.5 kW (khong-phan-tich)	1 kW, 1.5 kW, 2.7 kW, 4.5 kW, 23 kW, 160 kVA, 320 kVA	160 kVA	1 kW + 1.5 kW + 2.7 kW + 4.5 kW + 23 kW + 160 kVA + 320 kVA			3	0	0	0
+IB2300189341	IB2300189341#2		2.7 kW		luot-mat	kiểu bot không có lượt cỡ 2.7 kW (khong-phan-tich)	1 kW, 1.5 kW, 2.7 kW, 4.5 kW, 23 kW, 160 kVA, 320 kVA	160 kVA	1 kW + 1.5 kW + 2.7 kW + 4.5 kW + 23 kW + 160 kVA + 320 kVA			7	0	0	0
+IB2300189341	IB2300189341#3		4.5 kW		luot-mat	kiểu bot không có lượt cỡ 4.5 kW (khong-phan-tich)	1 kW, 1.5 kW, 2.7 kW, 4.5 kW, 23 kW, 160 kVA, 320 kVA	160 kVA	1 kW + 1.5 kW + 2.7 kW + 4.5 kW + 23 kW + 160 kVA + 320 kVA			30	0	0	0
+IB2300189341		IB2300189341#0		160 kVA	luot-moi	kiểu bot thêm lượt cỡ 160 kVA (khong-phan-tich)	1 kW, 1.5 kW, 2.7 kW, 4.5 kW, 23 kW, 160 kVA, 320 kVA	160 kVA				0	30	0	0
+IB2300192935	IB2300192935#0	IB2300192935#0	1250 kVA	1250 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.minPrime hints.multiSize	1250 kVA, 1500 kVA	1250 kVA	1250 kVA + 1500 kVA		hints.minPrime hints.multiSize	19	19	0	1
+IB2300192935	IB2300192935#1		1500 kVA		luot-mat	kiểu bot không có lượt cỡ 1500 kVA (phan-tich)	1250 kVA, 1500 kVA	1250 kVA	1250 kVA + 1500 kVA			30	0	0	0
+IB2300202439	IB2300202439#0		1.1 kW		luot-mat	kiểu bot không có lượt cỡ 1.1 kW (khong-phan-tich)	1.1 kW, 1.5 kW, 2.2 kW, 3 kW, 4 kW, 6 kVA, 7.5 kW, 11 kW, 25 kW, 33.3 kW, 55 kW, 132 kW, 910 kVA		1.1 kW + 1.5 kW + 2.2 kW + 3 kW + 4 kW + 6 kVA + 7.5 kW + 11 kW + 25 kW + 33.3 kW + 55 kW + 132 kW + 910 kVA			1	0	0	0
+IB2300202439	IB2300202439#1		1.5 kW		luot-mat	kiểu bot không có lượt cỡ 1.5 kW (khong-phan-tich)	1.1 kW, 1.5 kW, 2.2 kW, 3 kW, 4 kW, 6 kVA, 7.5 kW, 11 kW, 25 kW, 33.3 kW, 55 kW, 132 kW, 910 kVA		1.1 kW + 1.5 kW + 2.2 kW + 3 kW + 4 kW + 6 kVA + 7.5 kW + 11 kW + 25 kW + 33.3 kW + 55 kW + 132 kW + 910 kVA			3	0	0	0
+IB2300202439	IB2300202439#2		2.2 kW		luot-mat	kiểu bot không có lượt cỡ 2.2 kW (khong-phan-tich)	1.1 kW, 1.5 kW, 2.2 kW, 3 kW, 4 kW, 6 kVA, 7.5 kW, 11 kW, 25 kW, 33.3 kW, 55 kW, 132 kW, 910 kVA		1.1 kW + 1.5 kW + 2.2 kW + 3 kW + 4 kW + 6 kVA + 7.5 kW + 11 kW + 25 kW + 33.3 kW + 55 kW + 132 kW + 910 kVA			7	0	0	0
+IB2300202439	IB2300202439#3		3 kW		luot-mat	kiểu bot không có lượt cỡ 3 kW (khong-phan-tich)	1.1 kW, 1.5 kW, 2.2 kW, 3 kW, 4 kW, 6 kVA, 7.5 kW, 11 kW, 25 kW, 33.3 kW, 55 kW, 132 kW, 910 kVA		1.1 kW + 1.5 kW + 2.2 kW + 3 kW + 4 kW + 6 kVA + 7.5 kW + 11 kW + 25 kW + 33.3 kW + 55 kW + 132 kW + 910 kVA			9	0	0	0
+IB2300208535	IB2300208535#0	IB2300208535#0	350 kVA	350 kVA standby	doi-cap	cỡ lượt 350 kVA → 350 kVA standby (phan-tich)	325 kVA	325 kVA				9	9	0	0
+IB2300218430		IB2300218430#0		250 kVA	luot-moi	kiểu bot thêm lượt cỡ 250 kVA (phan-tich-khong-ghi-cong-suat)						0	30	0	0
+IB2300230878	IB2300230878#0	IB2300230878#0	250 kVA	250 kVA standby	doi-cap	cỡ lượt 250 kVA → 250 kVA standby (phan-tich)	250 kVA	250 kVA				0	0	0	0
+IB2300232318	IB2300232318#0	IB2300232318#0	12 kW	12 kW	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.phase hints.multiSize	12 kW	12 kW, 15.2 kW		12 kW + 15.2 kW	hints.phase hints.multiSize	0	0	0	0
+IB2300232318		IB2300232318#1		15.2 kW	luot-moi	kiểu bot thêm lượt cỡ 15.2 kW (phan-tich)	12 kW	12 kW, 15.2 kW		12 kW + 15.2 kW		0	30	0	0
+IB2300232850	IB2300232850#0	IB2300232850#0	12.5 kVA	12.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	12.5 kVA, 27 kVA	1x12.5 kVA, 1x27 kVA	12.5 kVA + 27 kVA	1x12.5 kVA + 1x27 kVA		0	0	0	0
+IB2300232850	IB2300232850#1	IB2300232850#1	27 kVA	27 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	12.5 kVA, 27 kVA	1x12.5 kVA, 1x27 kVA	12.5 kVA + 27 kVA	1x12.5 kVA + 1x27 kVA		0	0	0	0
+IB2300233747	IB2300233747#0		7 kVA		luot-mat	kiểu bot không có lượt cỡ 7 kVA (khong-phan-tich)	7 kVA					30	0	0	0
+IB2300233853	IB2300233853#0		1 kVA		luot-mat	kiểu bot không có lượt cỡ 1 kVA (khong-phan-tich)	1 kVA, 560 kVA		1 kVA + 560 kVA			0	0	0	0
+IB2300233853	IB2300233853#1		560 kVA		luot-mat	kiểu bot không có lượt cỡ 560 kVA (khong-phan-tich)	1 kVA, 560 kVA		1 kVA + 560 kVA			30	0	0	0
+IB2300236743	IB2300236743#0	IB2300236743#0	10 kVA	10 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	10 kVA, 18 kVA	30x10 kVA, 2x18 kVA	10 kVA + 18 kVA	30x10 kVA + 2x18 kVA		0	0	0	0
+IB2300236743	IB2300236743#1	IB2300236743#1	18 kVA	18 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	10 kVA, 18 kVA	30x10 kVA, 2x18 kVA	10 kVA + 18 kVA	30x10 kVA + 2x18 kVA		0	0	0	0
+IB2300243920	IB2300243920#0		20 kVA		luot-mat	kiểu bot không có lượt cỡ 20 kVA (khong-phan-tich)	20 kVA					30	0	0	0
+IB2300248981	IB2300248981#0	IB2300248981#0	1500 kW	1200 kW	doi-cap	cỡ lượt 1500 kW → 1200 kW (phan-tich)	1500 kW					30	30	0	0
+IB2300253227	IB2300253227#0	IB2300253227#0	100 kVA	100 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	100 kVA, 150 kVA	2x100 kVA, 1x150 kVA	100 kVA + 150 kVA	2x100 kVA + 1x150 kVA		0	0	0	0
+IB2300253227	IB2300253227#1	IB2300253227#1	150 kVA	150 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	100 kVA, 150 kVA	2x100 kVA, 1x150 kVA	100 kVA + 150 kVA	2x100 kVA + 1x150 kVA		0	0	0	0
+IB2300260615	IB2300260615#0	IB2300260615#0	500 kVA	500 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	500 kVA, 2000 kVA	1x500 kVA, 1x2000 kVA	500 kVA + 2000 kVA	1x500 kVA + 1x2000 kVA		0	0	0	0
+IB2300260615	IB2300260615#1	IB2300260615#1	2000 kVA	2000 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	500 kVA, 2000 kVA	1x500 kVA, 1x2000 kVA	500 kVA + 2000 kVA	1x500 kVA + 1x2000 kVA		0	0	0	0
+IB2300260682	IB2300260682#0		1 kW		luot-mat	kiểu bot không có lượt cỡ 1 kW (khong-phan-tich)	1 kW, 3.6 kW, 5.2 kW, 10 kW, 12.5 kW, 16 kW, 18.08 kW, 28 kW, 45 kW, 67 kW, 96 kW, 191 kW		1 kW + 3.6 kW + 5.2 kW + 10 kW + 12.5 kW + 16 kW + 18.08 kW + 28 kW + 45 kW + 67 kW + 96 kW + 191 kW			0	0	0	0
+IB2300260682	IB2300260682#1		3.6 kW		luot-mat	kiểu bot không có lượt cỡ 3.6 kW (khong-phan-tich)	1 kW, 3.6 kW, 5.2 kW, 10 kW, 12.5 kW, 16 kW, 18.08 kW, 28 kW, 45 kW, 67 kW, 96 kW, 191 kW		1 kW + 3.6 kW + 5.2 kW + 10 kW + 12.5 kW + 16 kW + 18.08 kW + 28 kW + 45 kW + 67 kW + 96 kW + 191 kW			30	0	0	0
+IB2300260682	IB2300260682#2		5.2 kW		luot-mat	kiểu bot không có lượt cỡ 5.2 kW (khong-phan-tich)	1 kW, 3.6 kW, 5.2 kW, 10 kW, 12.5 kW, 16 kW, 18.08 kW, 28 kW, 45 kW, 67 kW, 96 kW, 191 kW		1 kW + 3.6 kW + 5.2 kW + 10 kW + 12.5 kW + 16 kW + 18.08 kW + 28 kW + 45 kW + 67 kW + 96 kW + 191 kW			30	0	0	0
+IB2300260682	IB2300260682#3		10 kW		luot-mat	kiểu bot không có lượt cỡ 10 kW (khong-phan-tich)	1 kW, 3.6 kW, 5.2 kW, 10 kW, 12.5 kW, 16 kW, 18.08 kW, 28 kW, 45 kW, 67 kW, 96 kW, 191 kW		1 kW + 3.6 kW + 5.2 kW + 10 kW + 12.5 kW + 16 kW + 18.08 kW + 28 kW + 45 kW + 67 kW + 96 kW + 191 kW			30	0	0	0
+IB2300263053	IB2300263053#0		550 kVA		luot-mat	kiểu bot không có lượt cỡ 550 kVA (khong-phan-tich)	550 kVA					30	0	0	0
+IB2300273061	IB2300273061#0	IB2300273061#0	100 kVA	100 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	100 kVA, 160 kVA, 250 kVA	2x100 kVA, 1x160 kVA, 1x250 kVA	100 kVA + 160 kVA + 250 kVA	2x100 kVA + 1x160 kVA + 1x250 kVA		0	0	0	0
+IB2300273061	IB2300273061#1	IB2300273061#1	160 kVA	160 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	100 kVA, 160 kVA, 250 kVA	2x100 kVA, 1x160 kVA, 1x250 kVA	100 kVA + 160 kVA + 250 kVA	2x100 kVA + 1x160 kVA + 1x250 kVA		0	0	0	0
+IB2300273061	IB2300273061#2	IB2300273061#2	250 kVA	250 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	100 kVA, 160 kVA, 250 kVA	2x100 kVA, 1x160 kVA, 1x250 kVA	100 kVA + 160 kVA + 250 kVA	2x100 kVA + 1x160 kVA + 1x250 kVA		0	0	0	0
+IB2300274793	IB2300274793#0	IB2300274793#0	250 kVA	250 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	250 kVA, 400 kVA, 500 kVA	2x250 kVA, 1x400 kVA, 2x500 kVA	250 kVA + 400 kVA + 500 kVA	2x250 kVA + 1x400 kVA + 2x500 kVA		0	0	0	0
+IB2300274793	IB2300274793#1	IB2300274793#1	400 kVA	400 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	250 kVA, 400 kVA, 500 kVA	2x250 kVA, 1x400 kVA, 2x500 kVA	250 kVA + 400 kVA + 500 kVA	2x250 kVA + 1x400 kVA + 2x500 kVA		0	0	0	0
+IB2300274793	IB2300274793#2	IB2300274793#2	500 kVA	500 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	250 kVA, 400 kVA, 500 kVA	2x250 kVA, 1x400 kVA, 2x500 kVA	250 kVA + 400 kVA + 500 kVA	2x250 kVA + 1x400 kVA + 2x500 kVA		0	0	0	0
+IB2300280138	IB2300280138#0	IB2300280138#0	250 kVA	250 kVA standby	doi-cap	cỡ lượt 250 kVA → 250 kVA standby (phan-tich)	250 kVA	250 kVA standby				2	2	0	0
+IB2300280677	IB2300280677#0		1000 kW		luot-mat	kiểu bot không có lượt cỡ 1000 kW (khong-phan-tich)	1000 kW, 1500 kW		1000 kW + 1500 kW			30	0	0	0
+IB2300280677	IB2300280677#1		1500 kW		luot-mat	kiểu bot không có lượt cỡ 1500 kW (khong-phan-tich)	1000 kW, 1500 kW		1000 kW + 1500 kW			30	0	0	0
+IB2300307198	IB2300307198#0	IB2300307198#0	250 kVA	250 kVA standby	doi-cap	cỡ lượt 250 kVA → 250 kVA standby (phan-tich)	250 kVA	250 kVA				2	2	0	0
+IB2300311829	IB2300311829#0		3 kVA		luot-mat	kiểu bot không có lượt cỡ 3 kVA (khong-phan-tich)	3 kVA, 800 kW		3 kVA + 800 kW			5	0	0	0
+IB2300311829	IB2300311829#1		800 kW		luot-mat	kiểu bot không có lượt cỡ 800 kW (khong-phan-tich)	3 kVA, 800 kW		3 kVA + 800 kW			30	0	0	0
+IB2300320565	IB2300320565#0		2.8 kW		luot-mat	kiểu bot không có lượt cỡ 2.8 kW (khong-phan-tich)	2.8 kW, 5 kVA		2.8 kW + 5 kVA			7	0	0	0
+IB2300320565	IB2300320565#1		5 kVA		luot-mat	kiểu bot không có lượt cỡ 5 kVA (khong-phan-tich)	2.8 kW, 5 kVA		2.8 kW + 5 kVA			30	0	0	0
+IB2300320688	IB2300320688#0	IB2300320688#0	5.5 kVA	5.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	5.5 kVA, 6.5 kVA	42x5.5 kVA, 27x6.5 kVA	5.5 kVA + 6.5 kVA	42x5.5 kVA + 27x6.5 kVA		0	0	0	0
+IB2300320688	IB2300320688#1	IB2300320688#1	6.5 kVA	6.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	5.5 kVA, 6.5 kVA	42x5.5 kVA, 27x6.5 kVA	5.5 kVA + 6.5 kVA	42x5.5 kVA + 27x6.5 kVA		0	0	0	0
+IB2300324220	IB2300324220#0	IB2300324220#0	116 kVA	116 kVA standby	doi-cap	cỡ lượt 116 kVA → 116 kVA standby (phan-tich)	116 kVA	145 kVA standby				4	4	0	0
+IB2300329118	IB2300329118#0	IB2300329118#0	200 kVA	200 kVA standby	doi-cap	cỡ lượt 200 kVA → 200 kVA standby (phan-tich)	200 kVA	200 kVA standby				6	6	0	1
+IB2300335255	IB2300335255#0	IB2300335255#0	200 kVA	200 kVA standby	doi-cap	cỡ lượt 200 kVA → 200 kVA standby (phan-tich)	180 kVA	180 kVA				7	7	0	1
+IB2300337008	IB2300337008#0	IB2300337008#0	5.6 kVA	5.6 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.multiSize	5.6 kVA, 6.5 kVA	5.6 kVA	5.6 kVA + 6.5 kVA		hints.multiSize	0	0	0	0
+IB2300337008	IB2300337008#1		6.5 kVA		luot-mat	kiểu bot không có lượt cỡ 6.5 kVA (phan-tich)	5.6 kVA, 6.5 kVA	5.6 kVA	5.6 kVA + 6.5 kVA			30	0	0	0
+IB2300363576		IB2300363576#0		51.5 kW	luot-moi	kiểu bot thêm lượt cỡ 51.5 kW (phan-tich)						0	30	0	0
+IB2300364360	IB2300364360#0		2 kW		luot-mat	kiểu bot không có lượt cỡ 2 kW (khong-phan-tich)	2 kW, 5 kVA, 320 kVA, 1000 kVA	320 kVA	2 kW + 5 kVA + 320 kVA + 1000 kVA			4	0	0	0
+IB2300364360	IB2300364360#1		5 kVA		luot-mat	kiểu bot không có lượt cỡ 5 kVA (khong-phan-tich)	2 kW, 5 kVA, 320 kVA, 1000 kVA	320 kVA	2 kW + 5 kVA + 320 kVA + 1000 kVA			30	0	0	0
+IB2300364360	IB2300364360#2	IB2300364360#0	320 kVA	320 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.multiSize	2 kW, 5 kVA, 320 kVA, 1000 kVA	320 kVA	2 kW + 5 kVA + 320 kVA + 1000 kVA		hints.multiSize	0	0	0	0
+IB2300364360	IB2300364360#3		1000 kVA		luot-mat	kiểu bot không có lượt cỡ 1000 kVA (khong-phan-tich)	2 kW, 5 kVA, 320 kVA, 1000 kVA	320 kVA	2 kW + 5 kVA + 320 kVA + 1000 kVA			30	0	0	0
+IB2300383652	IB2300383652#0		6 kW		luot-mat	kiểu bot không có lượt cỡ 6 kW (khong-phan-tich)	6 kW, 20 kVA		6 kW + 20 kVA			30	0	0	0
+IB2300383652	IB2300383652#1		20 kVA		luot-mat	kiểu bot không có lượt cỡ 20 kVA (khong-phan-tich)	6 kW, 20 kVA		6 kW + 20 kVA			30	0	0	0
+IB2400023840	IB2400023840#0	IB2400023840#0	20 kVA	20 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	20 kVA, 25 kVA	1x20 kVA, 1x25 kVA	20 kVA + 25 kVA	1x20 kVA + 1x25 kVA		0	0	0	0
+IB2400023840	IB2400023840#1	IB2400023840#1	25 kVA	25 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	20 kVA, 25 kVA	1x20 kVA, 1x25 kVA	20 kVA + 25 kVA	1x20 kVA + 1x25 kVA		0	0	0	0
+IB2400027657		IB2400027657#0		706 kVA standby	luot-moi	kiểu bot thêm lượt cỡ 706 kVA standby (phan-tich)		640 kVA				0	30	0	0
+IB2400032948	IB2400032948#0		1.5 kW		luot-mat	kiểu bot không có lượt cỡ 1.5 kW (phan-tich-khong-ghi-cong-suat)	1.5 kW, 200 kVA		1.5 kW + 200 kVA			3	0	0	0
+IB2400032948	IB2400032948#1		200 kVA		luot-mat	kiểu bot không có lượt cỡ 200 kVA (phan-tich-khong-ghi-cong-suat)	1.5 kW, 200 kVA		1.5 kW + 200 kVA			30	0	0	0
+IB2400052694	IB2400052694#0	IB2400052694#0	11 kVA	11 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	11 kVA, 35 kVA	3x11 kVA, 1x35 kVA	11 kVA + 35 kVA	3x11 kVA + 1x35 kVA		0	0	0	0
+IB2400052694	IB2400052694#1	IB2400052694#1	35 kVA	35 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	11 kVA, 35 kVA	3x11 kVA, 1x35 kVA	11 kVA + 35 kVA	3x11 kVA + 1x35 kVA		0	0	0	0
+IB2400058723	IB2400058723#0	IB2400058723#0	630 kVA	630 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	630 kVA, 800 kVA	1x630 kVA, 1x800 kVA	630 kVA + 800 kVA	1x630 kVA + 1x800 kVA		0	0	0	0
+IB2400058723	IB2400058723#1	IB2400058723#1	800 kVA	800 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	630 kVA, 800 kVA	1x630 kVA, 1x800 kVA	630 kVA + 800 kVA	1x630 kVA + 1x800 kVA		0	0	0	0
+IB2400062394	IB2400062394#0	IB2400062394#0	50 kVA	50 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	50 kVA, 100 kVA, 150 kVA	15x50 kVA, 41x100 kVA, 23x150 kVA	50 kVA + 100 kVA + 150 kVA	15x50 kVA + 41x100 kVA + 23x150 kVA		0	0	0	0
+IB2400062394	IB2400062394#1	IB2400062394#1	100 kVA	100 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	50 kVA, 100 kVA, 150 kVA	15x50 kVA, 41x100 kVA, 23x150 kVA	50 kVA + 100 kVA + 150 kVA	15x50 kVA + 41x100 kVA + 23x150 kVA		0	0	0	0
+IB2400062394	IB2400062394#2	IB2400062394#2	150 kVA	150 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	50 kVA, 100 kVA, 150 kVA	15x50 kVA, 41x100 kVA, 23x150 kVA	50 kVA + 100 kVA + 150 kVA	15x50 kVA + 41x100 kVA + 23x150 kVA		0	0	0	0
+IB2400077583	IB2400077583#0		2500 kVA		luot-mat	kiểu bot không có lượt cỡ 2500 kVA (phan-tich-khong-ghi-cong-suat)	2500 kVA					30	0	0	0
+IB2400100405	IB2400100405#0	IB2400100405#0	2500 kVA	2500 kVA standby	doi-cap	cỡ lượt 2500 kVA → 2500 kVA standby (phan-tich)	2250 kVA	2250 kVA				5	5	0	1
+IB2400113875	IB2400113875#0	IB2400113875#0	66 kVA	66 kVA standby	doi-cap	cỡ lượt 66 kVA → 66 kVA standby (phan-tich)	60 kVA	60 kVA				23	23	0	0
+IB2400116787	IB2400116787#0	IB2400116787#0	12 kVA	12 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	12 kVA, 40 kVA	42x12 kVA, 1x40 kVA	12 kVA + 40 kVA	42x12 kVA + 1x40 kVA		0	0	0	0
+IB2400116787	IB2400116787#1	IB2400116787#1	40 kVA	40 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	12 kVA, 40 kVA	42x12 kVA, 1x40 kVA	12 kVA + 40 kVA	42x12 kVA + 1x40 kVA		0	0	0	0
+IB2400121273	IB2400121273#0	IB2400121273#0	8.5 kVA	0.5 kVA	doi-cap	cỡ lượt 8.5 kVA → 0.5 kVA (phan-tich)	8.5 kVA	85 kVA				30	0	0	0
+IB2400125043	IB2400125043#0		100 kVA		luot-mat	kiểu bot không có lượt cỡ 100 kVA (khong-phan-tich)	100 kVA					30	0	0	0
+IB2400125924	IB2400125924#0	IB2400125924#0	8.5 kVA	8.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8.5 kVA, 12.5 kVA	15x8.5 kVA, 6x12.5 kVA	8.5 kVA + 12.5 kVA	15x8.5 kVA + 6x12.5 kVA		0	0	0	0
+IB2400125924	IB2400125924#1	IB2400125924#1	12.5 kVA	12.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8.5 kVA, 12.5 kVA	15x8.5 kVA, 6x12.5 kVA	8.5 kVA + 12.5 kVA	15x8.5 kVA + 6x12.5 kVA		0	0	0	0
+IB2400145438	IB2400145438#0	IB2400145438#0	7 kVA	7 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	7 kVA, 12 kVA	7 kVA, 12 kVA, 13.7 kVA	7 kVA + 12 kVA	7 kVA + 12 kVA + 13.7 kVA		0	0	0	0
+IB2400145438	IB2400145438#1	IB2400145438#1	12 kVA	12 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.cylLayout hints.minCyl hints.maxFuel hints.maxFuel75 hints.sizeNote	7 kVA, 12 kVA	7 kVA, 12 kVA, 13.7 kVA	7 kVA + 12 kVA	7 kVA + 12 kVA + 13.7 kVA	hints.cylLayout hints.minCyl hints.maxFuel hints.maxFuel75 hints.sizeNote	0	0	0	0
+IB2400145438		IB2400145438#2		13.7 kVA	luot-moi	kiểu bot thêm lượt cỡ 13.7 kVA (phan-tich)	7 kVA, 12 kVA	7 kVA, 12 kVA, 13.7 kVA		7 kVA + 12 kVA + 13.7 kVA		0	30	0	0
+IB2400167992	IB2400167992#0		250 kVA		luot-mat	kiểu bot không có lượt cỡ 250 kVA (khong-phan-tich)	250 kVA					30	0	0	0
+IB2400184214	IB2400184214#0		120 kVA		luot-mat	kiểu bot không có lượt cỡ 120 kVA (khong-phan-tich)	120 kVA, 160 kVA, 180 kVA, 1000 kVA		120 kVA + 160 kVA + 180 kVA + 1000 kVA			30	0	0	0
+IB2400184214	IB2400184214#1		160 kVA		luot-mat	kiểu bot không có lượt cỡ 160 kVA (khong-phan-tich)	120 kVA, 160 kVA, 180 kVA, 1000 kVA		120 kVA + 160 kVA + 180 kVA + 1000 kVA			30	0	0	0
+IB2400184214	IB2400184214#2		180 kVA		luot-mat	kiểu bot không có lượt cỡ 180 kVA (khong-phan-tich)	120 kVA, 160 kVA, 180 kVA, 1000 kVA		120 kVA + 160 kVA + 180 kVA + 1000 kVA			30	0	0	0
+IB2400184214	IB2400184214#3		1000 kVA		luot-mat	kiểu bot không có lượt cỡ 1000 kVA (khong-phan-tich)	120 kVA, 160 kVA, 180 kVA, 1000 kVA		120 kVA + 160 kVA + 180 kVA + 1000 kVA			30	0	0	0
+IB2400186078	IB2400186078#0	IB2400186078#0	6 kVA	6 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	6 kVA, 12 kVA	7x6 kVA, 14x12 kVA	6 kVA + 12 kVA	7x6 kVA + 14x12 kVA		0	0	0	0
+IB2400186078	IB2400186078#1	IB2400186078#1	12 kVA	12 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	6 kVA, 12 kVA	7x6 kVA, 14x12 kVA	6 kVA + 12 kVA	7x6 kVA + 14x12 kVA		0	0	0	0
+IB2400215103	IB2400215103#0		5 kVA		luot-mat	kiểu bot không có lượt cỡ 5 kVA (phan-tich)	5 kVA, 15 kVA	5 kVA	5 kVA + 15 kVA			30	0	0	0
+IB2400215103	IB2400215103#1	IB2400215103#0	15 kVA	15 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.multiSize	5 kVA, 15 kVA	5 kVA	5 kVA + 15 kVA		hints.multiSize	0	0	0	0
+IB2400218348	IB2400218348#0	IB2400218348#0	30 kVA	30 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 250 kVA	27x30 kVA, 2x250 kVA	30 kVA + 250 kVA	27x30 kVA + 2x250 kVA		0	0	0	0
+IB2400218348	IB2400218348#1	IB2400218348#1	250 kVA	250 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 250 kVA	27x30 kVA, 2x250 kVA	30 kVA + 250 kVA	27x30 kVA + 2x250 kVA		0	0	0	0
+IB2400232891	IB2400232891#0	IB2400232891#0	100 kVA	100 kVA standby	doi-cap	cỡ lượt 100 kVA → 100 kVA standby (phan-tich)	100 kVA	100 kVA				5	5	0	0
+IB2400236068	IB2400236068#0	IB2400236068#0	500 kVA	500 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	500 kVA, 660 kVA	1x500 kVA, 1x660 kVA	500 kVA + 660 kVA	1x500 kVA + 1x660 kVA		0	0	0	0
+IB2400236068	IB2400236068#1	IB2400236068#1	660 kVA	660 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	500 kVA, 660 kVA	1x500 kVA, 1x660 kVA	500 kVA + 660 kVA	1x500 kVA + 1x660 kVA		0	0	0	0
+IB2400238472	IB2400238472#0	IB2400238472#0	100 kVA	100 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.multiSize	100 kVA, 150 kVA	2x100 kVA	100 kVA + 150 kVA		hints.multiSize	0	0	0	0
+IB2400238472	IB2400238472#1		150 kVA		luot-mat	kiểu bot không có lượt cỡ 150 kVA (phan-tich)	100 kVA, 150 kVA	2x100 kVA	100 kVA + 150 kVA			30	0	0	0
+IB2400249622	IB2400249622#0	IB2400249622#0	160 kVA	160 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	160 kVA, 200 kVA	2x160 kVA, 1x200 kVA	160 kVA + 200 kVA	2x160 kVA + 1x200 kVA		0	0	0	0
+IB2400249622	IB2400249622#1	IB2400249622#1	200 kVA	200 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	160 kVA, 200 kVA	2x160 kVA, 1x200 kVA	160 kVA + 200 kVA	2x160 kVA + 1x200 kVA		0	0	0	0
+IB2400265203	IB2400265203#0	IB2400265203#0	50 kVA	50 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	50 kVA, 100 kVA	234x50 kVA, 26x100 kVA	50 kVA + 100 kVA	234x50 kVA + 26x100 kVA		0	0	0	0
+IB2400265203	IB2400265203#1	IB2400265203#1	100 kVA	100 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	50 kVA, 100 kVA	234x50 kVA, 26x100 kVA	50 kVA + 100 kVA	234x50 kVA + 26x100 kVA		0	0	0	0
+IB2400267465	IB2400267465#0		0.4 kW		luot-mat	kiểu bot không có lượt cỡ 0.4 kW (khong-phan-tich)	375 kW					0	0	0	0
+IB2400275648	IB2400275648#0	IB2400275648#0	30 kVA	30 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 60 kVA	5x30 kVA, 5x60 kVA	30 kVA + 60 kVA	5x30 kVA + 5x60 kVA		0	0	0	0
+IB2400275648	IB2400275648#1	IB2400275648#1	60 kVA	60 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 60 kVA	5x30 kVA, 5x60 kVA	30 kVA + 60 kVA	5x30 kVA + 5x60 kVA		0	0	0	0
+IB2400299108	IB2400299108#0	IB2400299108#0	50 kVA	50 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	50 kVA, 60 kVA, 100 kVA	1x50 kVA, 2x60 kVA, 1x100 kVA	50 kVA + 60 kVA + 100 kVA	1x50 kVA + 2x60 kVA + 1x100 kVA		0	0	0	0
+IB2400299108	IB2400299108#1	IB2400299108#1	60 kVA	60 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	50 kVA, 60 kVA, 100 kVA	1x50 kVA, 2x60 kVA, 1x100 kVA	50 kVA + 60 kVA + 100 kVA	1x50 kVA + 2x60 kVA + 1x100 kVA		0	0	0	0
+IB2400299108	IB2400299108#2	IB2400299108#2	100 kVA	100 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	50 kVA, 60 kVA, 100 kVA	1x50 kVA, 2x60 kVA, 1x100 kVA	50 kVA + 60 kVA + 100 kVA	1x50 kVA + 2x60 kVA + 1x100 kVA		0	0	0	0
+IB2400313681	IB2400313681#0	IB2400313681#0	30 kVA	30 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 42 kVA	3x30 kVA, 1x42 kVA	30 kVA + 42 kVA	3x30 kVA + 1x42 kVA		0	0	0	0
+IB2400313681	IB2400313681#1	IB2400313681#1	42 kVA	42 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 42 kVA	3x30 kVA, 1x42 kVA	30 kVA + 42 kVA	3x30 kVA + 1x42 kVA		0	0	0	0
+IB2400315025	IB2400315025#0	IB2400315025#0	7 kVA	7 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.multiSize	7 kVA	7 kVA, 8 kVA		7 kVA + 8 kVA	hints.multiSize	0	0	0	0
+IB2400315025		IB2400315025#1		8 kVA	luot-moi	kiểu bot thêm lượt cỡ 8 kVA (phan-tich)	7 kVA	7 kVA, 8 kVA		7 kVA + 8 kVA		0	30	0	0
+IB2400342554	IB2400342554#0	IB2400342554#0	250 kVA	250 kVA standby	doi-cap	cỡ lượt 250 kVA → 250 kVA standby (phan-tich)	250 kVA	250 kVA standby				5	5	0	0
+IB2400349459	IB2400349459#0		2.7 kW		luot-mat	kiểu bot không có lượt cỡ 2.7 kW (khong-phan-tich)	2.7 kW, 5 kVA, 6.45 kW, 10 kVA, 12.3 kW, 14.1 kW, 15.8 kW, 67.2 kW, 89.6 kW, 134.4 kW, 151.2 kW		2.7 kW + 5 kVA + 6.45 kW + 10 kVA + 12.3 kW + 14.1 kW + 15.8 kW + 67.2 kW + 89.6 kW + 134.4 kW + 151.2 kW			1	0	0	0
+IB2400349459	IB2400349459#1		5 kVA		luot-mat	kiểu bot không có lượt cỡ 5 kVA (khong-phan-tich)	2.7 kW, 5 kVA, 6.45 kW, 10 kVA, 12.3 kW, 14.1 kW, 15.8 kW, 67.2 kW, 89.6 kW, 134.4 kW, 151.2 kW		2.7 kW + 5 kVA + 6.45 kW + 10 kVA + 12.3 kW + 14.1 kW + 15.8 kW + 67.2 kW + 89.6 kW + 134.4 kW + 151.2 kW			11	0	0	0
+IB2400349459	IB2400349459#2		6.45 kW		luot-mat	kiểu bot không có lượt cỡ 6.45 kW (khong-phan-tich)	2.7 kW, 5 kVA, 6.45 kW, 10 kVA, 12.3 kW, 14.1 kW, 15.8 kW, 67.2 kW, 89.6 kW, 134.4 kW, 151.2 kW		2.7 kW + 5 kVA + 6.45 kW + 10 kVA + 12.3 kW + 14.1 kW + 15.8 kW + 67.2 kW + 89.6 kW + 134.4 kW + 151.2 kW			17	0	0	0
+IB2400349459	IB2400349459#3		10 kVA		luot-mat	kiểu bot không có lượt cỡ 10 kVA (khong-phan-tich)	2.7 kW, 5 kVA, 6.45 kW, 10 kVA, 12.3 kW, 14.1 kW, 15.8 kW, 67.2 kW, 89.6 kW, 134.4 kW, 151.2 kW		2.7 kW + 5 kVA + 6.45 kW + 10 kVA + 12.3 kW + 14.1 kW + 15.8 kW + 67.2 kW + 89.6 kW + 134.4 kW + 151.2 kW			30	0	0	0
+IB2400365165	IB2400365165#0	IB2400365165#0	7.2 kVA	7.2 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	7.2 kVA, 12.5 kVA	20x7.2 kVA, 60x12.5 kVA	7.2 kVA + 12.5 kVA	20x7.2 kVA + 60x12.5 kVA		0	0	0	0
+IB2400365165	IB2400365165#1	IB2400365165#1	12.5 kVA	12.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	7.2 kVA, 12.5 kVA	20x7.2 kVA, 60x12.5 kVA	7.2 kVA + 12.5 kVA	20x7.2 kVA + 60x12.5 kVA		0	0	0	0
+IB2400366979	IB2400366979#0		40 kVA		luot-mat	kiểu bot không có lượt cỡ 40 kVA (khong-phan-tich)	40 kVA					30	0	0	0
+IB2400377239	IB2400377239#0		400 kVA		luot-mat	kiểu bot không có lượt cỡ 400 kVA (phan-tich)	400 kVA, 450 kVA	400 kVA	400 kVA + 450 kVA			30	0	0	0
+IB2400377239	IB2400377239#1		450 kVA		luot-mat	kiểu bot không có lượt cỡ 450 kVA (phan-tich)	400 kVA, 450 kVA	400 kVA	400 kVA + 450 kVA			30	0	0	0
+IB2400377239		IB2400377239#0		450 kVA standby	luot-moi	kiểu bot thêm lượt cỡ 450 kVA standby (phan-tich)	400 kVA, 450 kVA	400 kVA				0	30	0	0
+IB2400379144	IB2400379144#0		40 kVA		luot-mat	kiểu bot không có lượt cỡ 40 kVA (khong-phan-tich)	40 kVA					30	0	0	0
+IB2400427929	IB2400427929#0	IB2400427929#0	8.5 kVA	8.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8.5 kVA, 20 kVA, 30 kVA, 45 kVA, 60 kVA	11x8.5 kVA, 3x20 kVA, 1x30 kVA, 1x45 kVA, 1x60 kVA	8.5 kVA + 20 kVA + 30 kVA + 45 kVA + 60 kVA	11x8.5 kVA + 3x20 kVA + 1x30 kVA + 1x45 kVA + 1x60 kVA		0	0	0	0
+IB2400427929	IB2400427929#1	IB2400427929#1	20 kVA	20 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8.5 kVA, 20 kVA, 30 kVA, 45 kVA, 60 kVA	11x8.5 kVA, 3x20 kVA, 1x30 kVA, 1x45 kVA, 1x60 kVA	8.5 kVA + 20 kVA + 30 kVA + 45 kVA + 60 kVA	11x8.5 kVA + 3x20 kVA + 1x30 kVA + 1x45 kVA + 1x60 kVA		0	0	0	0
+IB2400427929	IB2400427929#2	IB2400427929#2	30 kVA	30 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8.5 kVA, 20 kVA, 30 kVA, 45 kVA, 60 kVA	11x8.5 kVA, 3x20 kVA, 1x30 kVA, 1x45 kVA, 1x60 kVA	8.5 kVA + 20 kVA + 30 kVA + 45 kVA + 60 kVA	11x8.5 kVA + 3x20 kVA + 1x30 kVA + 1x45 kVA + 1x60 kVA		0	0	0	0
+IB2400427929	IB2400427929#3	IB2400427929#3	45 kVA	45 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8.5 kVA, 20 kVA, 30 kVA, 45 kVA, 60 kVA	11x8.5 kVA, 3x20 kVA, 1x30 kVA, 1x45 kVA, 1x60 kVA	8.5 kVA + 20 kVA + 30 kVA + 45 kVA + 60 kVA	11x8.5 kVA + 3x20 kVA + 1x30 kVA + 1x45 kVA + 1x60 kVA		0	0	0	0
+IB2400428936	IB2400428936#0	IB2400428936#0	80 kVA	80 kVA standby	doi-cap	cỡ lượt 80 kVA → 80 kVA standby (phan-tich)	80 kVA	80 kVA				0	0	0	0
+IB2400438227	IB2400438227#0	IB2400438227#0	80 kVA	80 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.phase hints.multiSize	80 kVA, 96 kVA	80 kVA	80 kVA + 96 kVA		hints.phase hints.multiSize	0	0	0	0
+IB2400438227	IB2400438227#1		96 kVA		luot-mat	kiểu bot không có lượt cỡ 96 kVA (phan-tich)	80 kVA, 96 kVA	80 kVA	80 kVA + 96 kVA			30	0	0	0
+IB2400448320	IB2400448320#0		150 kVA		luot-mat	kiểu bot không có lượt cỡ 150 kVA (phan-tich)	150 kVA, 300 kVA	150 kVA standby, 300 kVA standby	150 kVA + 300 kVA			30	0	0	0
+IB2400448320	IB2400448320#1		300 kVA		luot-mat	kiểu bot không có lượt cỡ 300 kVA (phan-tich)	150 kVA, 300 kVA	150 kVA standby, 300 kVA standby	150 kVA + 300 kVA			30	0	0	0
+IB2400448320		IB2400448320#0		150 kVA standby	luot-moi	kiểu bot thêm lượt cỡ 150 kVA standby (phan-tich)	150 kVA, 300 kVA	150 kVA standby, 300 kVA standby		150 kVA standby + 300 kVA standby		0	30	0	0
+IB2400448320		IB2400448320#1		300 kVA standby	luot-moi	kiểu bot thêm lượt cỡ 300 kVA standby (phan-tich)	150 kVA, 300 kVA	150 kVA standby, 300 kVA standby		150 kVA standby + 300 kVA standby		0	30	0	0
+IB2400453417	IB2400453417#0		6.3 kVA		luot-mat	kiểu bot không có lượt cỡ 6.3 kVA (phan-tich)	6.3 kVA, 7.3 kVA	6.3 kVA	6.3 kVA + 7.3 kVA			30	0	0	0
+IB2400453417	IB2400453417#1		7.3 kVA		luot-mat	kiểu bot không có lượt cỡ 7.3 kVA (phan-tich)	6.3 kVA, 7.3 kVA	6.3 kVA	6.3 kVA + 7.3 kVA			30	0	0	0
+IB2400453417		IB2400453417#0		7 kVA	luot-moi	kiểu bot thêm lượt cỡ 7 kVA (phan-tich)	6.3 kVA, 7.3 kVA	6.3 kVA				0	30	0	0
+IB2400475145	IB2400475145#0	IB2400475145#0	8.5 kVA	8.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.cylLayout hints.minDisp hints.minCyl hints.minPrime hints.maxFuel hints.maxFuel75 hints.maxFuel50 hints.multiSize hints.comprReq	8.5 kVA, 10 kVA	8x8.5 kVA	8.5 kVA + 10 kVA		hints.cylLayout hints.minDisp hints.minCyl hints.minPrime hints.maxFuel hints.maxFuel75 hints.maxFuel50 hints.multiSize hints.comprReq	25	25	0	1
+IB2400475145	IB2400475145#1		10 kVA		luot-mat	kiểu bot không có lượt cỡ 10 kVA (phan-tich)	8.5 kVA, 10 kVA	8x8.5 kVA	8.5 kVA + 10 kVA			30	0	0	0
+IB2400487460	IB2400487460#0	IB2400487460#0	8.8 kVA	8.8 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8.8 kVA, 40 kVA	42x8.8 kVA, 3x40 kVA	8.8 kVA + 40 kVA	42x8.8 kVA + 3x40 kVA		0	0	0	0
+IB2400487460	IB2400487460#1	IB2400487460#1	40 kVA	40 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8.8 kVA, 40 kVA	42x8.8 kVA, 3x40 kVA	8.8 kVA + 40 kVA	42x8.8 kVA + 3x40 kVA		0	0	0	0
+IB2400495696	IB2400495696#0	IB2400495696#0	30 kVA	30 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 100 kVA, 200 kVA	36x30 kVA, 23x100 kVA, 3x200 kVA	30 kVA + 100 kVA + 200 kVA	36x30 kVA + 23x100 kVA + 3x200 kVA		0	0	0	0
+IB2400495696	IB2400495696#1	IB2400495696#1	100 kVA	100 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 100 kVA, 200 kVA	36x30 kVA, 23x100 kVA, 3x200 kVA	30 kVA + 100 kVA + 200 kVA	36x30 kVA + 23x100 kVA + 3x200 kVA		0	0	0	0
+IB2400495696	IB2400495696#2	IB2400495696#2	200 kVA	200 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 100 kVA, 200 kVA	36x30 kVA, 23x100 kVA, 3x200 kVA	30 kVA + 100 kVA + 200 kVA	36x30 kVA + 23x100 kVA + 3x200 kVA		0	0	0	0
+IB2400496799	IB2400496799#0		200 kVA		luot-mat	kiểu bot không có lượt cỡ 200 kVA (phan-tich)	200 kVA, 250 kVA	250 kVA	200 kVA + 250 kVA			30	0	0	0
+IB2400496799	IB2400496799#1		250 kVA		luot-mat	kiểu bot không có lượt cỡ 250 kVA (phan-tich)	200 kVA, 250 kVA	250 kVA	200 kVA + 250 kVA			30	0	0	0
+IB2400496799		IB2400496799#0		250 kVA standby	luot-moi	kiểu bot thêm lượt cỡ 250 kVA standby (phan-tich)	200 kVA, 250 kVA	250 kVA				0	30	0	0
+IB2400497000	IB2400497000#0	IB2400497000#0	15 kVA	15 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	15 kVA, 20 kVA	2x15 kVA, 4x20 kVA	15 kVA + 20 kVA	2x15 kVA + 4x20 kVA		0	0	0	0
+IB2400497000	IB2400497000#1	IB2400497000#1	20 kVA	20 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	15 kVA, 20 kVA	2x15 kVA, 4x20 kVA	15 kVA + 20 kVA	2x15 kVA + 4x20 kVA		0	0	0	0
+IB2400508791	IB2400508791#0	IB2400508791#0	7 kVA	7 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	7 kVA, 11 kVA	1x7 kVA, 11 kVA	7 kVA + 11 kVA	1x7 kVA + 11 kVA		0	0	0	0
+IB2400508791	IB2400508791#1	IB2400508791#1	11 kVA	11 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	7 kVA, 11 kVA	1x7 kVA, 11 kVA	7 kVA + 11 kVA	1x7 kVA + 11 kVA		0	0	0	0
+IB2400559944	IB2400559944#0		23 kVA		luot-mat	kiểu bot không có lượt cỡ 23 kVA (khong-phan-tich)	22.5 kVA					30	0	0	0
+IB2400560998	IB2400560998#0	IB2400560998#0	320 kVA	320 kVA standby	doi-cap	cỡ lượt 320 kVA → 320 kVA standby (phan-tich)	320 kVA	320 kVA standby				18	18	0	0
+IB2400563426	IB2400563426#0	IB2400563426#0	8.5 kVA	8.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8.5 kVA, 70 kVA	10x8.5 kVA, 1x70 kVA	8.5 kVA + 70 kVA	10x8.5 kVA + 1x70 kVA		0	0	0	0
+IB2400563426	IB2400563426#1	IB2400563426#1	70 kVA	70 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8.5 kVA, 70 kVA	10x8.5 kVA, 1x70 kVA	8.5 kVA + 70 kVA	10x8.5 kVA + 1x70 kVA		0	0	0	0
+IB2400577020	IB2400577020#0		7.5 kW		luot-mat	kiểu bot không có lượt cỡ 7.5 kW (khong-phan-tich)	7.5 kW, 200 kVA	200 kVA	7.5 kW + 200 kVA			30	0	0	0
+IB2400577020	IB2400577020#1	IB2400577020#0	200 kVA	200 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.multiSize	7.5 kW, 200 kVA	200 kVA	7.5 kW + 200 kVA		hints.multiSize	0	0	0	0
+IB2400577658	IB2400577658#0	IB2400577658#0	110 kW	110 kW standby	doi-cap	cỡ lượt 110 kW → 110 kW standby (phan-tich)	125 kVA	100 kW				14	14	0	0
+IB2400614433	IB2400614433#0	IB2400614433#0	10 kVA	10 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.multiSize	10 kVA, 250 kVA	10 kVA	10 kVA + 250 kVA		hints.multiSize	0	0	0	0
+IB2400614433	IB2400614433#1		250 kVA		luot-mat	kiểu bot không có lượt cỡ 250 kVA (phan-tich)	10 kVA, 250 kVA	10 kVA	10 kVA + 250 kVA			30	0	0	0
+IB2500007745	IB2500007745#0		6.5 kVA		luot-mat	kiểu bot không có lượt cỡ 6.5 kVA (khong-phan-tich)	6.5 kVA, 7.5 kVA, 30 kVA, 200 kVA, 350 kVA, 850 kVA		6.5 kVA + 7.5 kVA + 30 kVA + 200 kVA + 350 kVA + 850 kVA			30	0	0	0
+IB2500007745	IB2500007745#1		7.5 kVA		luot-mat	kiểu bot không có lượt cỡ 7.5 kVA (khong-phan-tich)	6.5 kVA, 7.5 kVA, 30 kVA, 200 kVA, 350 kVA, 850 kVA		6.5 kVA + 7.5 kVA + 30 kVA + 200 kVA + 350 kVA + 850 kVA			30	0	0	0
+IB2500007745	IB2500007745#2		30 kVA		luot-mat	kiểu bot không có lượt cỡ 30 kVA (khong-phan-tich)	6.5 kVA, 7.5 kVA, 30 kVA, 200 kVA, 350 kVA, 850 kVA		6.5 kVA + 7.5 kVA + 30 kVA + 200 kVA + 350 kVA + 850 kVA			30	0	0	0
+IB2500007745	IB2500007745#3		200 kVA		luot-mat	kiểu bot không có lượt cỡ 200 kVA (khong-phan-tich)	6.5 kVA, 7.5 kVA, 30 kVA, 200 kVA, 350 kVA, 850 kVA		6.5 kVA + 7.5 kVA + 30 kVA + 200 kVA + 350 kVA + 850 kVA			30	0	0	0
+IB2500025912		IB2500025912#0		1710 kW	luot-moi	kiểu bot thêm lượt cỡ 1710 kW (phan-tich-khong-ghi-cong-suat)						0	30	0	0
+IB2500031588	IB2500031588#0	IB2500031588#0	25 kVA	25 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	25 kVA, 50 kVA	1x25 kVA, 1x50 kVA	25 kVA + 50 kVA	1x25 kVA + 1x50 kVA		0	0	0	0
+IB2500031588	IB2500031588#1	IB2500031588#1	50 kVA	50 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	25 kVA, 50 kVA	1x25 kVA, 1x50 kVA	25 kVA + 50 kVA	1x25 kVA + 1x50 kVA		0	0	0	0
+IB2500039578	IB2500039578#0		550 kVA		luot-mat	kiểu bot không có lượt cỡ 550 kVA (phan-tich)	550 kVA, 2500 kVA	1x550 kVA standby, 1x2500 kVA standby	550 kVA + 2500 kVA			18	0	0	0
+IB2500039578	IB2500039578#1		2500 kVA		luot-mat	kiểu bot không có lượt cỡ 2500 kVA (phan-tich)	550 kVA, 2500 kVA	1x550 kVA standby, 1x2500 kVA standby	550 kVA + 2500 kVA			20	0	0	0
+IB2500039578		IB2500039578#0		550 kVA standby	luot-moi	kiểu bot thêm lượt cỡ 550 kVA standby (phan-tich)	550 kVA, 2500 kVA	1x550 kVA standby, 1x2500 kVA standby		1x550 kVA standby + 1x2500 kVA standby		0	27	0	0
+IB2500039578		IB2500039578#1		2500 kVA standby	luot-moi	kiểu bot thêm lượt cỡ 2500 kVA standby (phan-tich)	550 kVA, 2500 kVA	1x550 kVA standby, 1x2500 kVA standby		1x550 kVA standby + 1x2500 kVA standby		0	30	0	0
+IB2500056085	IB2500056085#0	IB2500056085#0	500 kVA	500 kVA standby	doi-cap	cỡ lượt 500 kVA → 500 kVA standby (phan-tich)	500 kVA	500 kVA				13	13	0	0
+IB2500058119	IB2500058119#0		20 kVA		luot-mat	kiểu bot không có lượt cỡ 20 kVA (khong-phan-tich)	20 kVA, 120 kVA		20 kVA + 120 kVA			30	0	0	0
+IB2500058119	IB2500058119#1		120 kVA		luot-mat	kiểu bot không có lượt cỡ 120 kVA (khong-phan-tich)	20 kVA, 120 kVA		20 kVA + 120 kVA			30	0	0	0
+IB2500062950	IB2500062950#0		30 kVA		luot-mat	kiểu bot không có lượt cỡ 30 kVA (khong-phan-tich)	30 kVA, 50 kVA, 100 kVA		30 kVA + 50 kVA + 100 kVA			30	0	0	0
+IB2500062950	IB2500062950#1		50 kVA		luot-mat	kiểu bot không có lượt cỡ 50 kVA (khong-phan-tich)	30 kVA, 50 kVA, 100 kVA		30 kVA + 50 kVA + 100 kVA			30	0	0	0
+IB2500062950	IB2500062950#2		100 kVA		luot-mat	kiểu bot không có lượt cỡ 100 kVA (khong-phan-tich)	30 kVA, 50 kVA, 100 kVA		30 kVA + 50 kVA + 100 kVA			30	0	0	0
+IB2500067556	IB2500067556#0	IB2500067556#0	6 kVA	6 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	6 kVA, 12.5 kVA	8x6 kVA, 17x6.5 kVA, 3x12.5 kVA	6 kVA + 12.5 kVA	8x6 kVA + 17x6.5 kVA + 3x12.5 kVA		0	0	0	0
+IB2500067556	IB2500067556#1	IB2500067556#2	12.5 kVA	12.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	6 kVA, 12.5 kVA	8x6 kVA, 17x6.5 kVA, 3x12.5 kVA	6 kVA + 12.5 kVA	8x6 kVA + 17x6.5 kVA + 3x12.5 kVA		0	0	0	0
+IB2500067556		IB2500067556#1		6.5 kVA	luot-moi	kiểu bot thêm lượt cỡ 6.5 kVA (phan-tich)	6 kVA, 12.5 kVA	8x6 kVA, 17x6.5 kVA, 3x12.5 kVA		8x6 kVA + 17x6.5 kVA + 3x12.5 kVA		0	30	0	0
+IB2500075505	IB2500075505#0		250 kVA		luot-mat	kiểu bot không có lượt cỡ 250 kVA (khong-phan-tich)	250 kVA, 750 kW		250 kVA + 750 kW			30	0	0	0
+IB2500075505	IB2500075505#1		750 kW		luot-mat	kiểu bot không có lượt cỡ 750 kW (khong-phan-tich)	250 kVA, 750 kW		250 kVA + 750 kW			30	0	0	0
+IB2500089757	IB2500089757#0	IB2500089757#0	30 kVA	30 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 100 kVA, 200 kVA	36x30 kVA, 23x100 kVA, 3x200 kVA	30 kVA + 100 kVA + 200 kVA	36x30 kVA + 23x100 kVA + 3x200 kVA		0	0	0	0
+IB2500089757	IB2500089757#1	IB2500089757#1	100 kVA	100 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 100 kVA, 200 kVA	36x30 kVA, 23x100 kVA, 3x200 kVA	30 kVA + 100 kVA + 200 kVA	36x30 kVA + 23x100 kVA + 3x200 kVA		0	0	0	0
+IB2500089757	IB2500089757#2	IB2500089757#2	200 kVA	200 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 100 kVA, 200 kVA	36x30 kVA, 23x100 kVA, 3x200 kVA	30 kVA + 100 kVA + 200 kVA	36x30 kVA + 23x100 kVA + 3x200 kVA		0	0	0	0
+IB2500114642	IB2500114642#0	IB2500114642#0	8.3 kVA	8.3 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8.3 kVA, 10.4 kVA, 250 kVA	1x8.3 kVA, 1x10.4 kVA, 1x250 kVA	8.3 kVA + 10.4 kVA + 250 kVA	1x8.3 kVA + 1x10.4 kVA + 1x250 kVA		0	0	0	0
+IB2500114642	IB2500114642#1	IB2500114642#1	10.4 kVA	10.4 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8.3 kVA, 10.4 kVA, 250 kVA	1x8.3 kVA, 1x10.4 kVA, 1x250 kVA	8.3 kVA + 10.4 kVA + 250 kVA	1x8.3 kVA + 1x10.4 kVA + 1x250 kVA		0	0	0	0
+IB2500114642	IB2500114642#2	IB2500114642#2	250 kVA	250 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8.3 kVA, 10.4 kVA, 250 kVA	1x8.3 kVA, 1x10.4 kVA, 1x250 kVA	8.3 kVA + 10.4 kVA + 250 kVA	1x8.3 kVA + 1x10.4 kVA + 1x250 kVA		0	0	0	0
+IB2500140108	IB2500140108#0		3.5 kW		luot-mat	kiểu bot không có lượt cỡ 3.5 kW (khong-phan-tich)	3.5 kW, 5 kVA, 24 kVA, 250 kVA, 400 kVA		3.5 kW + 5 kVA + 24 kVA + 250 kVA + 400 kVA			12	0	0	0
+IB2500140108	IB2500140108#1		5 kVA		luot-mat	kiểu bot không có lượt cỡ 5 kVA (khong-phan-tich)	3.5 kW, 5 kVA, 24 kVA, 250 kVA, 400 kVA		3.5 kW + 5 kVA + 24 kVA + 250 kVA + 400 kVA			30	0	0	0
+IB2500140108	IB2500140108#2		24 kVA		luot-mat	kiểu bot không có lượt cỡ 24 kVA (khong-phan-tich)	3.5 kW, 5 kVA, 24 kVA, 250 kVA, 400 kVA		3.5 kW + 5 kVA + 24 kVA + 250 kVA + 400 kVA			30	0	0	0
+IB2500140108	IB2500140108#3		250 kVA		luot-mat	kiểu bot không có lượt cỡ 250 kVA (khong-phan-tich)	3.5 kW, 5 kVA, 24 kVA, 250 kVA, 400 kVA		3.5 kW + 5 kVA + 24 kVA + 250 kVA + 400 kVA			30	0	0	0
+IB2500167533	IB2500167533#0		200 kVA		luot-mat	kiểu bot không có lượt cỡ 200 kVA (khong-phan-tich)	200 kVA					30	0	0	0
+IB2500172970	IB2500172970#0		250 kVA		luot-mat	kiểu bot không có lượt cỡ 250 kVA (khong-phan-tich)	250 kVA, 450 kVA, 560 kVA, 630 kVA		250 kVA + 450 kVA + 560 kVA + 630 kVA			30	0	0	0
+IB2500172970	IB2500172970#1		450 kVA		luot-mat	kiểu bot không có lượt cỡ 450 kVA (khong-phan-tich)	250 kVA, 450 kVA, 560 kVA, 630 kVA		250 kVA + 450 kVA + 560 kVA + 630 kVA			30	0	0	0
+IB2500172970	IB2500172970#2		560 kVA		luot-mat	kiểu bot không có lượt cỡ 560 kVA (khong-phan-tich)	250 kVA, 450 kVA, 560 kVA, 630 kVA		250 kVA + 450 kVA + 560 kVA + 630 kVA			30	0	0	0
+IB2500172970	IB2500172970#3		630 kVA		luot-mat	kiểu bot không có lượt cỡ 630 kVA (khong-phan-tich)	250 kVA, 450 kVA, 560 kVA, 630 kVA		250 kVA + 450 kVA + 560 kVA + 630 kVA			30	0	0	0
+IB2500177469	IB2500177469#0	IB2500177469#0	8.5 kVA	8.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8.5 kVA, 12.5 kVA	6x8.5 kVA, 1x12.5 kVA	8.5 kVA + 12.5 kVA	6x8.5 kVA + 1x12.5 kVA		0	0	0	0
+IB2500177469	IB2500177469#1	IB2500177469#1	12.5 kVA	12.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8.5 kVA, 12.5 kVA	6x8.5 kVA, 1x12.5 kVA	8.5 kVA + 12.5 kVA	6x8.5 kVA + 1x12.5 kVA		0	0	0	0
+IB2500189675	IB2500189675#0	IB2500189675#0	2250 kVA	2250 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.multiSize	2250 kVA	1x2250 kVA, 2x2500 kVA		1x2250 kVA + 2x2500 kVA	hints.multiSize	0	0	0	0
+IB2500189675		IB2500189675#1		2500 kVA	luot-moi	kiểu bot thêm lượt cỡ 2500 kVA (phan-tich)	2250 kVA	1x2250 kVA, 2x2500 kVA		1x2250 kVA + 2x2500 kVA		0	16	0	0
+IB2500249901	IB2500249901#0	IB2500249901#0	1000 kVA	1000 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	1000 kVA, 2000 kVA	4x1000 kVA, 2000 kVA	1000 kVA + 2000 kVA	4x1000 kVA + 2000 kVA		0	0	0	0
+IB2500249901	IB2500249901#1	IB2500249901#1	2000 kVA	2000 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	1000 kVA, 2000 kVA	4x1000 kVA, 2000 kVA	1000 kVA + 2000 kVA	4x1000 kVA + 2000 kVA		0	0	0	0
+IB2500258586	IB2500258586#0		150000 kVA		luot-mat	kiểu bot không có lượt cỡ 150000 kVA (khong-phan-tich)	150000 kVA					0	0	0	0
+IB2500271331	IB2500271331#0	IB2500271331#0	12 kVA	12 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	12 kVA, 30 kVA	11x12 kVA, 2x30 kVA	12 kVA + 30 kVA	11x12 kVA + 2x30 kVA		0	0	0	0
+IB2500271331	IB2500271331#1	IB2500271331#1	30 kVA	30 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	12 kVA, 30 kVA	11x12 kVA, 2x30 kVA	12 kVA + 30 kVA	11x12 kVA + 2x30 kVA		0	0	0	0
+IB2500287209	IB2500287209#0	IB2500287209#0	10 kVA	10 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	10 kVA, 25 kVA	3x10 kVA, 3x25 kVA	10 kVA + 25 kVA	3x10 kVA + 3x25 kVA		0	0	0	0
+IB2500287209	IB2500287209#1	IB2500287209#1	25 kVA	25 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	10 kVA, 25 kVA	3x10 kVA, 3x25 kVA	10 kVA + 25 kVA	3x10 kVA + 3x25 kVA		0	0	0	0
+IB2500315839	IB2500315839#0		2 kVA		luot-mat	kiểu bot không có lượt cỡ 2 kVA (khong-phan-tich)	2 kVA, 3 kW, 6 kVA, 7.1 kW, 9 kW, 11 kW, 16 kW, 28 kW, 85 kW, 96 kW, 135 kW, 168 kW, 630 kVA		2 kVA + 3 kW + 6 kVA + 7.1 kW + 9 kW + 11 kW + 16 kW + 28 kW + 85 kW + 96 kW + 135 kW + 168 kW + 630 kVA			6	0	0	0
+IB2500315839	IB2500315839#1		3 kW		luot-mat	kiểu bot không có lượt cỡ 3 kW (khong-phan-tich)	2 kVA, 3 kW, 6 kVA, 7.1 kW, 9 kW, 11 kW, 16 kW, 28 kW, 85 kW, 96 kW, 135 kW, 168 kW, 630 kVA		2 kVA + 3 kW + 6 kVA + 7.1 kW + 9 kW + 11 kW + 16 kW + 28 kW + 85 kW + 96 kW + 135 kW + 168 kW + 630 kVA			9	0	0	0
+IB2500315839	IB2500315839#2		6 kVA		luot-mat	kiểu bot không có lượt cỡ 6 kVA (khong-phan-tich)	2 kVA, 3 kW, 6 kVA, 7.1 kW, 9 kW, 11 kW, 16 kW, 28 kW, 85 kW, 96 kW, 135 kW, 168 kW, 630 kVA		2 kVA + 3 kW + 6 kVA + 7.1 kW + 9 kW + 11 kW + 16 kW + 28 kW + 85 kW + 96 kW + 135 kW + 168 kW + 630 kVA			30	0	0	0
+IB2500315839	IB2500315839#3		7.1 kW		luot-mat	kiểu bot không có lượt cỡ 7.1 kW (khong-phan-tich)	2 kVA, 3 kW, 6 kVA, 7.1 kW, 9 kW, 11 kW, 16 kW, 28 kW, 85 kW, 96 kW, 135 kW, 168 kW, 630 kVA		2 kVA + 3 kW + 6 kVA + 7.1 kW + 9 kW + 11 kW + 16 kW + 28 kW + 85 kW + 96 kW + 135 kW + 168 kW + 630 kVA			30	0	0	0
+IB2500327119	IB2500327119#0	IB2500327119#0	82.5 kVA	82.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	82.5 kVA, 100 kVA, 125 kVA, 320 kVA	2x82.5 kVA, 1x100 kVA, 1x125 kVA, 1x320 kVA	82.5 kVA + 100 kVA + 125 kVA + 320 kVA	2x82.5 kVA + 1x100 kVA + 1x125 kVA + 1x320 kVA		0	0	0	0
+IB2500327119	IB2500327119#1	IB2500327119#1	100 kVA	100 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	82.5 kVA, 100 kVA, 125 kVA, 320 kVA	2x82.5 kVA, 1x100 kVA, 1x125 kVA, 1x320 kVA	82.5 kVA + 100 kVA + 125 kVA + 320 kVA	2x82.5 kVA + 1x100 kVA + 1x125 kVA + 1x320 kVA		0	0	0	0
+IB2500327119	IB2500327119#2	IB2500327119#2	125 kVA	125 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	82.5 kVA, 100 kVA, 125 kVA, 320 kVA	2x82.5 kVA, 1x100 kVA, 1x125 kVA, 1x320 kVA	82.5 kVA + 100 kVA + 125 kVA + 320 kVA	2x82.5 kVA + 1x100 kVA + 1x125 kVA + 1x320 kVA		0	0	0	0
+IB2500327119	IB2500327119#3	IB2500327119#3	320 kVA	320 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	82.5 kVA, 100 kVA, 125 kVA, 320 kVA	2x82.5 kVA, 1x100 kVA, 1x125 kVA, 1x320 kVA	82.5 kVA + 100 kVA + 125 kVA + 320 kVA	2x82.5 kVA + 1x100 kVA + 1x125 kVA + 1x320 kVA		0	0	0	0
+IB2500337925	IB2500337925#0	IB2500337925#0	12.5 kVA	12.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	12.5 kVA, 30 kVA	7x12.5 kVA, 5x30 kVA	12.5 kVA + 30 kVA	7x12.5 kVA + 5x30 kVA		0	0	0	0
+IB2500337925	IB2500337925#1	IB2500337925#1	30 kVA	30 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	12.5 kVA, 30 kVA	7x12.5 kVA, 5x30 kVA	12.5 kVA + 30 kVA	7x12.5 kVA + 5x30 kVA		0	0	0	0
+IB2500351271	IB2500351271#0	IB2500351271#0	800 kVA	800 kVA standby	doi-cap	cỡ lượt 800 kVA → 800 kVA standby (phan-tich)	800 kVA	800 kVA				1	1	0	0
+IB2500363751	IB2500363751#0		3 kVA		luot-mat	kiểu bot không có lượt cỡ 3 kVA (khong-phan-tich)	3 kVA, 11 kW, 15 kW, 500 kVA, 1250 kVA		3 kVA + 11 kW + 15 kW + 500 kVA + 1250 kVA			5	0	0	0
+IB2500363751	IB2500363751#1		11 kW		luot-mat	kiểu bot không có lượt cỡ 11 kW (khong-phan-tich)	3 kVA, 11 kW, 15 kW, 500 kVA, 1250 kVA		3 kVA + 11 kW + 15 kW + 500 kVA + 1250 kVA			30	0	0	0
+IB2500363751	IB2500363751#2		15 kW		luot-mat	kiểu bot không có lượt cỡ 15 kW (khong-phan-tich)	3 kVA, 11 kW, 15 kW, 500 kVA, 1250 kVA		3 kVA + 11 kW + 15 kW + 500 kVA + 1250 kVA			30	0	0	0
+IB2500363751	IB2500363751#3		500 kVA		luot-mat	kiểu bot không có lượt cỡ 500 kVA (khong-phan-tich)	3 kVA, 11 kW, 15 kW, 500 kVA, 1250 kVA		3 kVA + 11 kW + 15 kW + 500 kVA + 1250 kVA			30	0	0	0
+IB2500380933	IB2500380933#0	IB2500380933#0	630 kVA	630 kVA standby	doi-cap	cỡ lượt 630 kVA → 630 kVA standby (phan-tich)	573 kVA	573 kVA				11	11	0	1
+IB2500385135	IB2500385135#0	IB2500385135#0	10.5 kVA	10.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	10.5 kVA, 20 kVA	3x10.5 kVA, 1x20 kVA	10.5 kVA + 20 kVA	3x10.5 kVA + 1x20 kVA		0	0	0	0
+IB2500385135	IB2500385135#1	IB2500385135#1	20 kVA	20 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	10.5 kVA, 20 kVA	3x10.5 kVA, 1x20 kVA	10.5 kVA + 20 kVA	3x10.5 kVA + 1x20 kVA		0	0	0	0
+IB2500393358	IB2500393358#0		4 kW		luot-mat	kiểu bot không có lượt cỡ 4 kW (khong-phan-tich)	4 kW, 300 kVA, 500 kVA		4 kW + 300 kVA + 500 kVA			30	0	0	0
+IB2500393358	IB2500393358#1		300 kVA		luot-mat	kiểu bot không có lượt cỡ 300 kVA (khong-phan-tich)	4 kW, 300 kVA, 500 kVA		4 kW + 300 kVA + 500 kVA			30	0	0	0
+IB2500393358	IB2500393358#2		500 kVA		luot-mat	kiểu bot không có lượt cỡ 500 kVA (khong-phan-tich)	4 kW, 300 kVA, 500 kVA		4 kW + 300 kVA + 500 kVA			30	0	0	0
+IB2500394492	IB2500394492#0	IB2500394492#0	750 kVA	750 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	750 kVA, 1600 kVA	2x750 kVA, 1600 kVA	750 kVA + 1600 kVA	2x750 kVA + 1600 kVA		0	0	0	0
+IB2500394492	IB2500394492#1	IB2500394492#1	1600 kVA	1600 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	750 kVA, 1600 kVA	2x750 kVA, 1600 kVA	750 kVA + 1600 kVA	2x750 kVA + 1600 kVA		0	0	0	0
+IB2500410768	IB2500410768#0	IB2500410768#0	30 kVA	30 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 100 kVA, 200 kVA	43x30 kVA, 38x100 kVA, 5x200 kVA	30 kVA + 100 kVA + 200 kVA	43x30 kVA + 38x100 kVA + 5x200 kVA		0	0	0	0
+IB2500410768	IB2500410768#1	IB2500410768#1	100 kVA	100 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 100 kVA, 200 kVA	43x30 kVA, 38x100 kVA, 5x200 kVA	30 kVA + 100 kVA + 200 kVA	43x30 kVA + 38x100 kVA + 5x200 kVA		0	0	0	0
+IB2500410768	IB2500410768#2	IB2500410768#2	200 kVA	200 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 100 kVA, 200 kVA	43x30 kVA, 38x100 kVA, 5x200 kVA	30 kVA + 100 kVA + 200 kVA	43x30 kVA + 38x100 kVA + 5x200 kVA		0	0	0	0
+IB2500415487	IB2500415487#0	IB2500415487#0	12.5 kVA	12.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	12.5 kVA, 15 kVA	16x12.5 kVA, 4x15 kVA	12.5 kVA + 15 kVA	16x12.5 kVA + 4x15 kVA		0	0	0	0
+IB2500415487	IB2500415487#1	IB2500415487#1	15 kVA	15 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	12.5 kVA, 15 kVA	16x12.5 kVA, 4x15 kVA	12.5 kVA + 15 kVA	16x12.5 kVA + 4x15 kVA		0	0	0	0
+IB2500445635		IB2500445635#0		414 kW	luot-moi	kiểu bot thêm lượt cỡ 414 kW (phan-tich)						0	30	0	0
+IB2500456429		IB2500456429#0		250 kW	luot-moi	kiểu bot thêm lượt cỡ 250 kW (phan-tich)						0	30	0	0
+IB2500459891	IB2500459891#0	IB2500459891#0	440 kVA	440 kVA standby	doi-cap	cỡ lượt 440 kVA → 440 kVA standby (phan-tich)	400 kVA	400 kVA				3	14	0	1
+IB2500460613	IB2500460613#0	IB2500460613#0	8.5 kVA	8.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.cylLayout hints.minDisp hints.minCyl hints.maxFuel hints.maxFuel75	8.5 kVA, 10 kVA, 12.5 kVA	40x8.5 kVA, 17x12.5 kVA	8.5 kVA + 10 kVA + 12.5 kVA	40x8.5 kVA + 17x12.5 kVA	hints.cylLayout hints.minDisp hints.minCyl hints.maxFuel hints.maxFuel75	23	0	0	0
+IB2500460613	IB2500460613#1		10 kVA		luot-mat	kiểu bot không có lượt cỡ 10 kVA (phan-tich)	8.5 kVA, 10 kVA, 12.5 kVA	40x8.5 kVA, 17x12.5 kVA	8.5 kVA + 10 kVA + 12.5 kVA			30	0	0	0
+IB2500460613	IB2500460613#2	IB2500460613#1	12.5 kVA	12.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8.5 kVA, 10 kVA, 12.5 kVA	40x8.5 kVA, 17x12.5 kVA	8.5 kVA + 10 kVA + 12.5 kVA	40x8.5 kVA + 17x12.5 kVA		0	0	0	0
+IB2500500319	IB2500500319#0	IB2500500319#0	8.5 kVA	8.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8.5 kVA, 12 kVA	21x8.5 kVA, 10x12 kVA	8.5 kVA + 12 kVA	21x8.5 kVA + 10x12 kVA		0	0	0	0
+IB2500500319	IB2500500319#1	IB2500500319#1	12 kVA	12 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	8.5 kVA, 12 kVA	21x8.5 kVA, 10x12 kVA	8.5 kVA + 12 kVA	21x8.5 kVA + 10x12 kVA		0	0	0	0
+IB2500512614	IB2500512614#0	IB2500512614#0	22 kVA	22 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	22 kVA, 40 kVA	1x22 kVA, 5x40 kVA	22 kVA + 40 kVA	1x22 kVA + 5x40 kVA		0	0	0	0
+IB2500512614	IB2500512614#1	IB2500512614#1	40 kVA	40 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	22 kVA, 40 kVA	1x22 kVA, 5x40 kVA	22 kVA + 40 kVA	1x22 kVA + 5x40 kVA		0	0	0	0
+IB2500597081	IB2500597081#0	IB2500597081#0	80 kVA	80 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	80 kVA, 300 kVA	2x80 kVA, 1x300 kVA	80 kVA + 300 kVA	2x80 kVA + 1x300 kVA		0	0	0	0
+IB2500597081	IB2500597081#1	IB2500597081#1	300 kVA	300 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	80 kVA, 300 kVA	2x80 kVA, 1x300 kVA	80 kVA + 300 kVA	2x80 kVA + 1x300 kVA		0	0	0	0
+IB2600027651	IB2600027651#0	IB2600027651#0	20 kVA	20 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	20 kVA, 60 kVA	2x20 kVA, 2x60 kVA	20 kVA + 60 kVA	2x20 kVA + 2x60 kVA		0	0	0	0
+IB2600027651	IB2600027651#1	IB2600027651#1	60 kVA	60 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	20 kVA, 60 kVA	2x20 kVA, 2x60 kVA	20 kVA + 60 kVA	2x20 kVA + 2x60 kVA		0	0	0	0
+IB2600083151	IB2600083151#0		2000 kVA		luot-mat	kiểu bot không có lượt cỡ 2000 kVA (khong-phan-tich)	2000 kVA, 2250 kVA		2000 kVA + 2250 kVA			30	0	0	0
+IB2600083151	IB2600083151#1		2250 kVA		luot-mat	kiểu bot không có lượt cỡ 2250 kVA (khong-phan-tich)	2000 kVA, 2250 kVA		2000 kVA + 2250 kVA			30	0	0	0
+IB2600098464	IB2600098464#0		350 kVA		luot-mat	kiểu bot không có lượt cỡ 350 kVA (phan-tich)	350 kVA, 440 kVA	320 kVA, 400 kVA	350 kVA + 440 kVA			30	0	0	0
+IB2600098464	IB2600098464#1		440 kVA		luot-mat	kiểu bot không có lượt cỡ 440 kVA (phan-tich)	350 kVA, 440 kVA	320 kVA, 400 kVA	350 kVA + 440 kVA			30	0	0	0
+IB2600098464		IB2600098464#0		320 kVA	luot-moi	kiểu bot thêm lượt cỡ 320 kVA (phan-tich)	350 kVA, 440 kVA	320 kVA, 400 kVA		320 kVA + 400 kVA		0	30	0	0
+IB2600098464		IB2600098464#1		400 kVA	luot-moi	kiểu bot thêm lượt cỡ 400 kVA (phan-tich)	350 kVA, 440 kVA	320 kVA, 400 kVA		320 kVA + 400 kVA		0	30	0	0
+IB2600113066		IB2600113066#0		8 kVA	luot-moi	kiểu bot thêm lượt cỡ 8 kVA (phan-tich-khong-ghi-cong-suat)						0	30	0	0
+IB2600116950	IB2600116950#0	IB2600116950#0	1800 kVA	1800 kVA standby	doi-cap	cỡ lượt 1800 kVA → 1800 kVA standby (phan-tich)	1700 kVA	1700 kVA				8	8	0	1
+IB2600152962	IB2600152962#0	IB2600152962#0	354500 kVA	300000 kW	doi-cap	cỡ lượt 354500 kVA → 300000 kW (phan-tich)	354500 kVA	2x354500 kVA				0	0	0	0
+IB2600164177	IB2600164177#0	IB2600164177#0	125 kVA	125 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	125 kVA, 160 kVA	2x125 kVA, 1x160 kVA	125 kVA + 160 kVA	2x125 kVA + 1x160 kVA		0	0	0	0
+IB2600164177	IB2600164177#1	IB2600164177#1	160 kVA	160 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	125 kVA, 160 kVA	2x125 kVA, 1x160 kVA	125 kVA + 160 kVA	2x125 kVA + 1x160 kVA		0	0	0	0
+IB2600245437	IB2600245437#0	IB2600245437#0	30 kVA	30 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 60 kVA	4x30 kVA, 4x60 kVA	30 kVA + 60 kVA	4x30 kVA + 4x60 kVA		0	0	0	0
+IB2600245437	IB2600245437#1	IB2600245437#1	60 kVA	60 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 60 kVA	4x30 kVA, 4x60 kVA	30 kVA + 60 kVA	4x30 kVA + 4x60 kVA		0	0	0	0
+IB2600300483	IB2600300483#0		6 kW		luot-mat	kiểu bot không có lượt cỡ 6 kW (khong-phan-tich)	6 kW, 30 kW, 60 kW, 120 kVA, 350 kW, 700 kW, 1050 kW, 1400 kW, 2000 kVA		6 kW + 30 kW + 60 kW + 120 kVA + 350 kW + 700 kW + 1050 kW + 1400 kW + 2000 kVA			30	0	0	0
+IB2600300483	IB2600300483#1		30 kW		luot-mat	kiểu bot không có lượt cỡ 30 kW (khong-phan-tich)	6 kW, 30 kW, 60 kW, 120 kVA, 350 kW, 700 kW, 1050 kW, 1400 kW, 2000 kVA		6 kW + 30 kW + 60 kW + 120 kVA + 350 kW + 700 kW + 1050 kW + 1400 kW + 2000 kVA			30	0	0	0
+IB2600300483	IB2600300483#2		60 kW		luot-mat	kiểu bot không có lượt cỡ 60 kW (khong-phan-tich)	6 kW, 30 kW, 60 kW, 120 kVA, 350 kW, 700 kW, 1050 kW, 1400 kW, 2000 kVA		6 kW + 30 kW + 60 kW + 120 kVA + 350 kW + 700 kW + 1050 kW + 1400 kW + 2000 kVA			30	0	0	0
+IB2600300483	IB2600300483#3		120 kVA		luot-mat	kiểu bot không có lượt cỡ 120 kVA (khong-phan-tich)	6 kW, 30 kW, 60 kW, 120 kVA, 350 kW, 700 kW, 1050 kW, 1400 kW, 2000 kVA		6 kW + 30 kW + 60 kW + 120 kVA + 350 kW + 700 kW + 1050 kW + 1400 kW + 2000 kVA			30	0	0	0
+IB2600307179	IB2600307179#0	IB2600307179#0	8.5 kVA	8.5 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: hints.phase hints.cylLayout hints.minCyl hints.maxFuel hints.maxFuel75 hints.multiSize	8.5 kVA, 10 kVA	80x8.5 kVA	8.5 kVA + 10 kVA		hints.phase hints.cylLayout hints.minCyl hints.maxFuel hints.maxFuel75 hints.multiSize	1	1	0	1
+IB2600307179	IB2600307179#1		10 kVA		luot-mat	kiểu bot không có lượt cỡ 10 kVA (phan-tich)	8.5 kVA, 10 kVA	80x8.5 kVA	8.5 kVA + 10 kVA			30	0	0	0
+IB2600341462	IB2600341462#0	IB2600341462#0	30 kVA	30 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 50 kVA, 100 kVA	4x30 kVA, 3x50 kVA, 2x100 kVA	30 kVA + 50 kVA + 100 kVA	4x30 kVA + 3x50 kVA + 2x100 kVA		0	0	0	0
+IB2600341462	IB2600341462#1	IB2600341462#1	50 kVA	50 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 50 kVA, 100 kVA	4x30 kVA, 3x50 kVA, 2x100 kVA	30 kVA + 50 kVA + 100 kVA	4x30 kVA + 3x50 kVA + 2x100 kVA		0	0	0	0
+IB2600341462	IB2600341462#2	IB2600341462#2	100 kVA	100 kVA	doi-sizing	cùng cỡ, tập cỡ của gói khác: chỉ sizing	30 kVA, 50 kVA, 100 kVA	4x30 kVA, 3x50 kVA, 2x100 kVA	30 kVA + 50 kVA + 100 kVA	4x30 kVA + 3x50 kVA + 2x100 kVA		0	0	0	0
+IB2600343070	IB2600343070#0		270 kVA		luot-mat	kiểu bot không có lượt cỡ 270 kVA (khong-phan-tich)	250 kVA					30	0	0	0
+IB2600395994	IB2600395994#0	IB2600395994#0	800 kVA	800 kVA standby	doi-cap	cỡ lượt 800 kVA → 800 kVA standby (phan-tich)	750 kVA	750 kVA				2	15	0	1
+IB2600437361	IB2600437361#0		1.2 kW		luot-mat	kiểu bot không có lượt cỡ 1.2 kW (khong-phan-tich)	1.2 kW, 8.5 kVA, 11 kW		1.2 kW + 8.5 kVA + 11 kW			1	0	0	0
+IB2600437361	IB2600437361#1		8.5 kVA		luot-mat	kiểu bot không có lượt cỡ 8.5 kVA (khong-phan-tich)	1.2 kW, 8.5 kVA, 11 kW		1.2 kW + 8.5 kVA + 11 kW			30	0	0	0
+IB2600437361	IB2600437361#2		11 kW		luot-mat	kiểu bot không có lượt cỡ 11 kW (khong-phan-tich)	1.2 kW, 8.5 kVA, 11 kW		1.2 kW + 8.5 kVA + 11 kW			30	0	0	0
+IB2600443105	IB2600443105#0		120 kVA		luot-mat	kiểu bot không có lượt cỡ 120 kVA (khong-phan-tich)	120 kVA, 2000 kVA		120 kVA + 2000 kVA			30	0	0	0
+IB2600443105	IB2600443105#1		2000 kVA		luot-mat	kiểu bot không có lượt cỡ 2000 kVA (khong-phan-tich)	120 kVA, 2000 kVA		120 kVA + 2000 kVA			30	0	0	0
+IB2600513216	IB2600513216#0	IB2600513216#0	2750 kVA	2750 kVA standby	doi-cap	cỡ lượt 2750 kVA → 2750 kVA standby (phan-tich)	2500 kVA	2500 kVA				13	13	0	0
+IB2600584005	IB2600584005#0		350 kVA		luot-mat	kiểu bot không có lượt cỡ 350 kVA (khong-phan-tich)	350 kVA					30	0	0	0
+IB2600604619	IB2600604619#0		37.5 kVA		luot-mat	kiểu bot không có lượt cỡ 37.5 kVA (khong-phan-tich)	37.5 kVA					30	0	0	0
