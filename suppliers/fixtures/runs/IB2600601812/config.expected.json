@@ -29,7 +29,7 @@
    ],
    "checks": {
     "genset": "5/0/6/9",
-    "engine": "5/0/7/0",
+    "engine": "3/0/8/1",
     "alternator": "0/0/4/0",
     "controller": "4/0/3/0"
    },
@@ -55,7 +55,7 @@
    ],
    "checks": {
     "genset": "10/0/4/6",
-    "engine": "4/0/7/1",
+    "engine": "3/0/7/2",
     "alternator": "1/0/3/0",
     "controller": "3/0/4/0"
    },
