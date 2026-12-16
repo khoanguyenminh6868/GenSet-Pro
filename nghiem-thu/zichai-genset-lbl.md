@@ -8,7 +8,7 @@ PR #1828 (nháp, base main) — nhánh `fix/zichai-genset-lbl`, đầu `3e42fc31
 5. Bản chuẩn (`spec-standard --out` hai cây): 11.793 → 11.776, đúng −17 doc `engine-CCFJ…` / `engine-1000GF` / `engine-400GF`; 0 doc thêm, 0 doc đổi. catalog.js trong READERS → đăng lại bản chuẩn sau merge.
 6. Tab Tổ máy (`tab-to-may-so --std`, nhánh): 54.259 dòng, 0 lệch mọi loại (doc tổ máy không đổi).
 7. Test: mới `suppliers/zichai-genset-lbl.test.mjs` 3 / 3 qua (gốc trượt 2 / 3: n107–n109 và bảng "Set model"); n110 / n113 (cột "Model" = động cơ thật) giữ nguyên. `node --test suppliers/*.test.mjs` 3.825 ca 0 trượt; `verify.mjs` 0 lỗi; `quality.mjs --check` không chỉ số nào xấu đi. Tất cả tự chạy.
-8. Top 30: KHÔNG đo (điều phối giao soát cloud đo). spec-diff: CI của PR.
+8. Top 30: KHÔNG đo (điều phối giao soát cloud đo). CI PR #1828 trên 3e42fc31: 7 / 7 xanh; spec-diff: 88.357 → 88.325, 32 mất ở 3 bảng của 1 NCC, 0 đổi, 0 thêm, đảo vai 0, "bảng không cho bản ghi nào" 5.904 → 5.907 (+3 = n107–n109).
 9. Chưa làm (việc riêng, chưa giao): n107–n109 thành bản ghi tổ máy không động cơ ở màn Tổ máy (bước 2 của C1).
 10. Câu chờ Khoa: không. Danh sách: `zichai-genset-lbl.tsv`.
 
