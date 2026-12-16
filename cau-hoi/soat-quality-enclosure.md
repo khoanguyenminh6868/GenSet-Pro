@@ -1,0 +1,1 @@
+- [ ] C1 | chặn: #1798 (CI quality, sau khi #1810 merge) | PR #1810 ghi lại mốc `quality-baseline.json` vì 600 bản ghi bồn mới của saonon (n5001–n5008) không ghi vỏ / enclosure ở tờ (dữ liệu đúng, không lỗi đọc). Có duyệt ghi lại mốc không? | Đề xuất: duyệt và merge #1810, rồi #1798 rebase lại để hết đỏ.
