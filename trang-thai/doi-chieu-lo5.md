@@ -1,0 +1,6 @@
+- 2026-12-16 ~07:30 UTC: XONG. C3 đối chiếu 43 / 43 tờ lô 5 / 6 với bản gốc hãng trên máy Windows: 43 khớp, 0 lệch, 0 không tải được.
+- Tải: 40 curl 200; 3 Cummins www.cummins.com (n1018–1020) curl 403 → Firecrawl khoá 2 (khoá 1 402): 7 lượt gọi, 3 credit.
+- C2: PDF n1011 in đúng "8.8 litre (543 in.3)"; bẫy (21) (+ (22) mạng) vào suppliers/CLAUDE.md.
+- PR #1815 NHÁP, nhánh doi-chieu-lo5, đầu 3d137f9350f2bb32902d0bea828ce08a01f5a0b4 (main 612468969 sau #1802), chỉ tài liệu. Không merge.
+- Báo cáo: nghiem-thu/doi-chieu-lo5.md + .tsv. Bản gốc: genbid-work\doi-chieu-lo5-1612\ (không commit).
+- Câu hỏi: cau-hoi/doi-chieu-lo5.md (không có câu). Không bị chặn.

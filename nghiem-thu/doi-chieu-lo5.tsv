@@ -1,0 +1,44 @@
+ncc	n	nhanh	url	cach_tai	http	loai	dong_bang	khop_dung_dong	khop_lien_chu	dong_bang_thieu	dong_chu	dong_chu_thieu	fact	so_fact_thieu	dong_bang_nap	dong_bang_nap_thieu	trich	trich_thieu	ket_qua	firecrawl_luot	firecrawl_credit
+baudouin	7008	agy-nap/lo5-dong-co	https://baudouin.com/wp-content/uploads/2021/05/10403_6M16_Spec_Sheet_revB_.pdf	curl	200	pdf	0	0	0	0	100	0	0	0	0	0	1	0	KHỚP	0	0
+cummins-engines	1011	agy-nap/lo5-dong-co	https://mart.cummins.com/imagelibrary/data/assetfiles/0070373.pdf	curl	200	pdf	104	104	0	0	39	0	3	0	5	0	1	0	KHỚP	0	0
+cummins-engines	1016	agy-nap/lo5-dong-co	https://mart.cummins.com/imagelibrary/data/assetfiles/0070611.pdf	curl	200	pdf	110	110	0	0	43	0	5	0	9	0	1	0	KHỚP	0	0
+cummins-engines	1017	agy-nap/lo5-dong-co	https://mart.cummins.com/imagelibrary/data/assetfiles/0070377.pdf	curl	200	pdf	115	115	0	0	56	0	4	0	7	0	1	0	KHỚP	0	0
+cummins-engines	1018	agy-nap/lo5-dong-co	https://www.cummins.com/sites/default/files/2019-05/NT855G6.pdf	firecrawl rawBase64 (khoá 2)	curl 403; fc 200	pdf	94	94	0	0	45	0	3	0	7	0	1	0	KHỚP	3	1
+cummins-engines	1019	agy-nap/lo5-dong-co	https://www.cummins.com/sites/default/files/2019-06/QSX15G9.pdf	firecrawl rawBase64 (khoá 2)	curl 403; fc 200	pdf	109	109	0	0	30	0	3	0	6	0	1	0	KHỚP	2	1
+cummins-engines	1020	agy-nap/lo5-dong-co	https://www.cummins.com/sites/default/files/2018-10/QSK50-G6.pdf	firecrawl rawBase64 (khoá 2)	curl 403; fc 200	pdf	80	80	0	0	54	0	5	0	9	0	1	0	KHỚP	2	1
+john-deere-power	1003	agy-nap/lo5-dong-co	https://www.deere.com/assets/pdfs/common/industries/engines-and-drivetrain/specsheets/6135HF475_A.pdf	curl	200	pdf	39	39	0	0	39	0	0	0	7	0	1	0	KHỚP	0	0
+mitsubishi-engines	1012	agy-nap/lo5-dong-co	https://f.hubspotusercontent10.net/hubfs/5570069/00.%20Website/02.%20Industrial/02.%20Products/Contant%20Speed/000.%20Documents/Mitsubishi%20Diesel%20Engine%20-%20S16R2-PTAW2-E.pdf	curl	200	pdf	81	81	0	0	50	0	6	0	13	0	1	0	KHỚP	0	0
+mitsubishi-engines	1014	agy-nap/lo5-dong-co	https://f.hubspotusercontent10.net/hubfs/5570069/00.%20Website/02.%20Industrial/02.%20Products/Contant%20Speed/000.%20Documents/Mitsubishi%20Diesel%20Engine%20-%20S4L2-61SD-NP2.pdf	curl	200	pdf	54	54	0	0	17	0	0	0	11	0	1	0	KHỚP	0	0
+mitsubishi-engines	1015	agy-nap/lo5-dong-co	https://f.hubspotusercontent10.net/hubfs/5570069/00.%20Website/02.%20Industrial/02.%20Products/Contant%20Speed/000.%20Documents/Mitsubishi%20Diesel%20Engine%20-%20S3L2-61SD-NP2.pdf	curl	200	pdf	108	108	0	0	34	0	0	0	15	0	1	0	KHỚP	0	0
+perkins	1126	agy-nap/lo5-dong-co	https://s7d2.scene7.com/is/content/Caterpillar/C10379416	curl	200	pdf	49	49	0	0	107	0	8	0	11	0	1	0	KHỚP	0	0
+perkins	1128	agy-nap/lo5-dong-co	https://s7d2.scene7.com/is/content/Caterpillar/C10378886	curl	200	pdf	49	49	0	0	98	0	4	0	11	0	1	0	KHỚP	0	0
+perkins	1130	agy-nap/lo5-dong-co	https://s7d2.scene7.com/is/content/Caterpillar/CM20240208-cb6fb-40382	curl	200	pdf	103	103	0	0	69	0	24	0	15	0	1	0	KHỚP	0	0
+perkins	1133	agy-nap/lo5-dong-co	https://s7d2.scene7.com/is/content/Caterpillar/CM20150811-14238-15438	curl	200	pdf	55	55	0	0	112	0	7	0	12	0	1	0	KHỚP	0	0
+perkins	1135	agy-nap/lo5-dong-co	https://s7d2.scene7.com/is/content/Caterpillar/CM20160121-29249-23258	curl	200	pdf	46	46	0	0	103	0	7	0	11	0	1	0	KHỚP	0	0
+perkins	1136	agy-nap/lo5-dong-co	https://s7d2.scene7.com/is/content/Caterpillar/CM20160121-29028-16713	curl	200	pdf	48	48	0	0	100	0	7	0	11	0	1	0	KHỚP	0	0
+perkins	1139	agy-nap/lo5-dong-co	https://s7d2.scene7.com/is/content/Caterpillar/CM20220711-e95fb-10f1f	curl	200	pdf	36	36	0	0	48	0	3	0	8	0	1	0	KHỚP	0	0
+perkins	1140	agy-nap/lo5-dong-co	https://s7d2.scene7.com/is/content/Caterpillar/C10378958	curl	200	pdf	41	41	0	0	100	0	3	0	10	0	1	0	KHỚP	0	0
+perkins	1142	agy-nap/lo5-dong-co	https://s7d2.scene7.com/is/content/Caterpillar/C10379340	curl	200	pdf	51	51	0	0	105	0	4	0	13	0	1	0	KHỚP	0	0
+ricardo-weifang	1001	agy-nap/lo5-dong-co	https://www.ricardoengine.com/a/Products/ricardoengine/17.html	curl	200	html	16	16	0	0	0	0	0	0	10	0	1	0	KHỚP	0	0
+ricardo-weifang	1002	agy-nap/lo5-dong-co	https://www.ricardoengine.com/a/Products/ricardoengine/33.html	curl	200	html	17	17	0	0	0	0	0	0	10	0	1	0	KHỚP	0	0
+weichai-power	1006	agy-nap/lo5-dong-co	https://de-product.weichai.com/eportal/ui?pageId=1476c73d1e184004843335ce4a2dc25b&articleKey=9905f9d28567455aa7c13c731c65ac24&columnId=423adb2b2a0e4833bfcb09d9dec1dde0	curl	200	html	5	5	0	0	0	0	3	0	5	0	1	0	KHỚP	0	0
+weichai-power	1007	agy-nap/lo5-dong-co	https://de-product.weichai.com/eportal/ui?pageId=1476c73d1e184004843335ce4a2dc25b&articleKey=ac2fcdbd675b4ecfb829f9847c7449cc&columnId=423adb2b2a0e4833bfcb09d9dec1dde0	curl	200	html	5	5	0	0	0	0	1	0	5	0	1	0	KHỚP	0	0
+weichai-power	1008	agy-nap/lo5-dong-co	https://www.weichaipower.com/subsidiary/weichaipower/cn/products/energy-power/power-generation/weichai/diesel/2026090122021821837/index.html	curl	200	html	4	4	0	0	0	0	3	0	4	0	1	0	KHỚP	0	0
+weichai-power	1009	agy-nap/lo5-dong-co	https://en-product.weichai.com/group/product/en/products/power-generation/power-generation/baudouin/fuel/2026060415465576497/index.html	curl	200	html	16	16	0	0	0	0	0	0	15	0	1	0	KHỚP	0	0
+weichai-power	1014	agy-nap/lo5-dong-co	https://www.weichaipower.com/subsidiary/weichaipower/cn/products/energy-power/power-generation/weichai/gas/2026090122030073347/index.html	curl	200	html	7	7	0	0	0	0	8	0	7	0	1	0	KHỚP	0	0
+yanmar	1003	agy-nap/lo5-dong-co	https://yanmarengines.com/wp-content/uploads/Sales-Sheet-3TNV74F-NGGE.pdf	curl	200	pdf	30	30	0	0	39	0	6	0	11	0	1	0	KHỚP	0	0
+yanmar	1004	agy-nap/lo5-dong-co	https://yanmarengines.com/wp-content/uploads/Sales-Sheet-3TNV80F-NGGE.pdf	curl	200	pdf	30	30	0	0	40	0	6	0	11	0	1	0	KHỚP	0	0
+yanmar	1005	agy-nap/lo5-dong-co	https://yanmarengines.com/wp-content/uploads/Sales-Sheet-3TNV88F-UGGE.pdf	curl	200	pdf	28	28	0	0	40	0	6	0	11	0	1	0	KHỚP	0	0
+yanmar	1006	agy-nap/lo5-dong-co	https://yanmarengines.com/wp-content/uploads/Sales-Sheet-4TNV98C-GGE.pdf	curl	200	pdf	27	27	0	0	41	0	6	0	10	0	1	0	KHỚP	0	0
+yanmar	1007	agy-nap/lo5-dong-co	https://yanmarengines.com/l100v/	curl	200	html	12	12	0	0	0	0	3	0	6	0	1	0	KHỚP	0	0
+yanmar	1008	agy-nap/lo5-dong-co	https://yanmarengines.com/l70v-diesel-engine/	curl	200	html	12	12	0	0	0	0	3	0	6	0	1	0	KHỚP	0	0
+yuchai	1024	agy-nap/lo5-dong-co	https://en.yuchaidiesel.com/product/pro-detail-95.htm	curl	200	html	11	11	0	0	0	0	6	0	10	0	1	0	KHỚP	0	0
+stamford-avk-china	1101	agy-nap/lo5-stamford	https://www.stamford-avk.com/sites/stamfordavk/files/PI144G-05-TD-EN_Rev_A.pdf	curl	200	pdf	136	136	0	0	85	0	7	0	17	0	1	0	KHỚP	0	0
+stamford-avk-china	1102	agy-nap/lo5-stamford	https://www.stamford-avk.com/sites/stamfordavk/files/PI144F-06-TD-EN_Rev_A.pdf	curl	200	pdf	137	137	0	0	88	0	7	0	17	0	1	0	KHỚP	0	0
+stamford-avk-china	1103	agy-nap/lo5-stamford	https://www.stamford-avk.com/sites/stamfordavk/files/PI144D-05-TD-EN_Rev_A.pdf	curl	200	pdf	136	136	0	0	87	0	7	0	17	0	1	0	KHỚP	0	0
+stamford-avk-china	1104	agy-nap/lo5-stamford	https://www.stamford-avk.com/sites/stamfordavk/files/A061X229_S5L1D-E4_RevA.311.pdf	curl	200	pdf	149	149	0	0	86	0	0	0	19	0	1	0	KHỚP	0	0
+stamford-avk-china	1105	agy-nap/lo5-stamford	https://www.stamford-avk.com/sites/stamfordavk/files/A056E880-S4L1D-F4-F-W311.pdf	curl	200	pdf	177	177	0	0	118	0	0	0	20	0	1	0	KHỚP	0	0
+stamford-avk-china	1106	agy-nap/lo5-stamford	https://www.stamford-avk.com/sites/stamfordavk/files/A057E451-S4L1S-E4-C-W311.pdf	curl	200	pdf	177	177	0	0	116	0	0	0	18	0	1	0	KHỚP	0	0
+stamford-avk-china	1107	agy-nap/lo5-stamford	https://www.stamford-avk.com/sites/stamfordavk/files/UCI274H-311-TD-EN_Rev_C.pdf	curl	200	pdf	244	244	0	0	83	0	3	0	20	0	1	0	KHỚP	0	0
+stamford-avk-china	1108	agy-nap/lo5-stamford	https://www.stamford-avk.com/sites/stamfordavk/files/UCI274E-27-TD-EN_Rev_A.pdf	curl	200	pdf	141	141	0	0	89	0	6	0	20	0	1	0	KHỚP	0	0
+stamford-avk-china	1109	agy-nap/lo5-stamford	https://www.stamford-avk.com/sites/stamfordavk/files/A061J545-S6L1D-G4-B-W26.pdf	curl	200	pdf	152	152	0	0	70	0	0	0	17	0	1	0	KHỚP	0	0
