@@ -1,0 +1,8 @@
+- 2026-12-16 ~12:30 UTC — XONG mecca-n5001-tiep (cau-hoi/mecca-n5001 C2 + C3, Khoa duyệt 16/12).
+- PR nháp #1823, nhánh `mecca-n5001-tiep`, đầu `2a6506c0` (base main `93c8cbb1`); CI xanh hết trên `2a6506c0`.
+- C3: `MECCA_N5001_SUA` 68 dòng bảng → mã như in (77 dòng chữ PDF). Còn cần xác nhận: 6 dòng Scania in hai mã, 8 dòng web khác mã.
+- C2: 29 khoá "Model (new)" nhận số. modelFacts +211, mất 0; 211 / 211 số kiểm độc lập đúng ô.
+- Top 30: 27 / 1.129 lượt đổi (43 vào / 43 ra); `all` 649 dòng ra đều có luật; 0 dòng chưa giải thích.
+- Bản chuẩn: 34 cấu hình tổ máy mecca gộp vào cấu hình dòng web.
+- Báo cáo `nghiem-thu/mecca-n5001-tiep.md` + `.tsv`. Câu hỏi `cau-hoi/mecca-n5001-tiep.md` C1–C3, không chặn.
+- Bị chặn: không. Thêm ngoài brief: gỡ mục MODEL_MAKES "BFM3" (khoá không còn sau C3).
