@@ -13327,6 +13327,22 @@
     // dòng; đọc từ phải sang: [ô DUAL "■"], 9 số công suất (COP kVA … ESP kWm), 4 số kích thước / khối lượng, ô "N inline/…" / "NV/…". Ô COOLPAC
     // "■" có hay không nên không đếm từ trái. "QSK60-G3 TAL 2g": "TAL 2g" là chú thích "T: 2g TA Luft Compliant" của trang. COP không đọc.
     // `catalog: false`: đường bảng chung của danh mục lấy số kWm ESP làm khối lượng ("weight=47" cho 4BTAA3.3-G16).
+    // sdec.vn (Khoa 16/12/2026 cho dùng làm nguồn SDEC, codex-nap-1612; test `codex-nap-1612-sdec.test.mjs`): bảng "Công suất máy phát điện (kVA) |
+    // Model động cơ | Công suất động cơ (kW)" của trang dòng Z / H / D. Dòng 13 ô = tổ máy 50 Hz PRP / ESP, 60 Hz PRP / ESP (kVA) | mã động cơ |
+    // động cơ 1500 rpm định mức (PRP) / dự phòng (ESP), 1800 rpm định mức / dự phòng (kW) | xi lanh | bánh đà | nhiên liệu | khí thải. Chỉ đọc
+    // công suất động cơ của mã ghi trong chính ô mã (không gán theo dải "4Z3.2 (G41-G42)"); "/" = không có; ô "16.8（3000）" (3000 rpm) không
+    // đọc. `catalog: false`: đường bảng chung đọc bảng tổ máy + động cơ ra bản ghi rác (bẫy (19)).
+    sdec: [{ head: /^\| 50H[Zz] \| 60H[Zz] \| 1500rpm \| 1800rpm \| Xi[- ]lanh \|/, catalog: false, read(t, put) {
+      const list = [];
+      for (const line of t.rows) {
+        const c = cellsOf(line);
+        if (c.length !== 13 || !isCode(c[4])) continue;
+        for (const [rating, i, rpm, label] of [["prime", 5, 1500, "Công suất động cơ 1500rpm Định mức (PRP) kW"], ["standby", 6, 1500, "Công suất động cơ 1500rpm Dự phòng (ESP) kW"], ["prime", 7, 1800, "Công suất động cơ 1800rpm Định mức (PRP) kW"], ["standby", 8, 1800, "Công suất động cơ 1800rpm Dự phòng (ESP) kW"]]) {
+          if (/^\d+(?:\.\d+)?$/.test(c[i])) list.push({ model: c[4], rating, rpm, kW: Number(c[i]), raw: c[i], label, line });
+        }
+      }
+      if (list.every((x) => x.rating !== "standby" || !list.some((y) => y.model === x.model && y.rating === "prime" && y.rpm === x.rpm && y.kW > x.kW))) putPower(put, list);
+    } }],
     "cummins-engines": [{ head: /^\| EMISSIONS \| COOLPAC \| NO\. OF CYLINDERS\/COOLING \|/, catalog: false, read(t, put) {
       const sp = String(t.title).match(/\b(1500|1800) RPM \((50|60)HZ\)/), rpm = Number(sp?.[1]), list = [];
       if (!RUN_OF[rpm] || RUN_OF[rpm] !== Number(sp[2])) return;
