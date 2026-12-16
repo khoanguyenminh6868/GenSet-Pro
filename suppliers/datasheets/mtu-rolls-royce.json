@@ -147,5 +147,164 @@
    "| 20V 4000 G94S | 3490 (4680) | x | x | x",
    "| Fan power requirement not considered, reference to emission level in price list"
   ]
+ },
+ {
+  "n": 1008,
+  "url": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3238421_PG_spec_16V4000DS2500_2360kVA_3F_FC_50Hz.pdf",
+  "title": "Datasheet: 16V4000G24F",
+  "from": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3238421_PG_spec_16V4000DS2500_2360kVA_3F_FC_50Hz.pdf",
+  "header": [],
+  "rows": [
+   "| Arrangement | 16V",
+   "| Displacement: l | 76.3",
+   "| Compression ratio | 16.4",
+   "| Rated speed: rpm | 1500",
+   "| Engine governor | ECU 9 | Coolant flow rate (HT circuit): m3/hr | 68.5",
+   "| Total oil system capacity: l | 300",
+   "| Engine jacket water capacity: l | 175"
+  ]
+ },
+ {
+  "n": 1009,
+  "url": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3238411_PG_spec_16V4000DS2250_2160kVA_3F_FC_50Hz.pdf",
+  "title": "Datasheet: 16V4000G14F",
+  "from": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3238411_PG_spec_16V4000DS2250_2160kVA_3F_FC_50Hz.pdf",
+  "header": [],
+  "rows": [
+   "| Arrangement | 16V",
+   "| Displacement: l | 76.3",
+   "| Compression ratio | 16.4",
+   "| Rated speed: rpm | 1500",
+   "| Engine governor | ECU 9 | Coolant flow rate (HT circuit): m3/hr | 68.5",
+   "| Total oil system capacity: l | 300",
+   "| Engine jacket water capacity: l | 175"
+  ]
+ },
+ {
+  "n": 1010,
+  "url": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3238321_PG_spec_12V4000DS2000_1880kVA_3E_FC_50Hz.pdf",
+  "title": "Datasheet: 12V4000G24F",
+  "from": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3238321_PG_spec_12V4000DS2000_1880kVA_3E_FC_50Hz.pdf",
+  "header": [],
+  "rows": [
+   "| Arrangement | 12V",
+   "| Displacement: l | 57.2",
+   "| Compression ratio | 16.4",
+   "| Rated speed: rpm | 1500",
+   "| Engine governor | ECU 9 | Coolant flow rate (HT circuit): m3/hr | 56",
+   "| Total oil system capacity: l | 260",
+   "| Engine jacket water capacity: l | 160"
+  ]
+ },
+ {
+  "n": 1011,
+  "url": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3237791_PG_spec_20V4000DS3300_2940kVA_3B_NEA_50Hz.pdf",
+  "title": "Datasheet: 20V4000G34F",
+  "from": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3237791_PG_spec_20V4000DS3300_2940kVA_3B_NEA_50Hz.pdf",
+  "header": [],
+  "rows": [
+   "| Arrangement | 20V",
+   "| Displacement: l | 95.4",
+   "| Compression ratio | 16.4",
+   "| Rated speed: rpm | 1500",
+   "| Engine governor | ECU 9 | Coolant flow rate (HT circuit): m3/hr | 80",
+   "| Total oil system capacity: l | 390",
+   "| Engine jacket water capacity: l | 205"
+  ]
+ },
+ {
+  "n": 1012,
+  "url": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3237701_PG_spec_20V4000DS3100_2910kVA_3B_NOx_50Hz.pdf",
+  "title": "Datasheet: 20V4000G24F",
+  "from": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3237701_PG_spec_20V4000DS3100_2910kVA_3B_NOx_50Hz.pdf",
+  "header": [],
+  "rows": [
+   "| Arrangement | 20V",
+   "| Displacement: l | 95.4",
+   "| Compression ratio | 16.4",
+   "| Rated speed: rpm | 1500",
+   "| Engine governor | ECU 9 | Coolant flow rate (HT circuit): m3/hr | 80",
+   "| Total oil system capacity: l | 390",
+   "| Engine jacket water capacity: l | 205"
+  ]
+ },
+ {
+  "n": 1013,
+  "url": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3238351_PG_spec_20V4000DS2750_2660kVA_3E_FC_50Hz.pdf",
+  "title": "Datasheet: 20V4000G14F",
+  "from": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3238351_PG_spec_20V4000DS2750_2660kVA_3E_FC_50Hz.pdf",
+  "header": [],
+  "rows": [
+   "| Arrangement | 20V",
+   "| Displacement: l | 95.4",
+   "| Compression ratio | 16.4",
+   "| Rated speed: rpm | 1500",
+   "| Engine governor | ECU 9 | Coolant flow rate (HT circuit): m3/hr | 80",
+   "| Total oil system capacity: l | 390",
+   "| Engine jacket water capacity: l | 205"
+  ]
+ },
+ {
+  "n": 1014,
+  "url": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3237721_PG_spec_12V4000DS1650_1600kVA_3B_NEA_50Hz.pdf",
+  "title": "Datasheet: 12V4000G14F",
+  "from": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3237721_PG_spec_12V4000DS1650_1600kVA_3B_NEA_50Hz.pdf",
+  "header": [],
+  "rows": [
+   "| Arrangement | 12V",
+   "| Displacement: l | 57.2",
+   "| Compression ratio | 16.4",
+   "| Rated speed: rpm | 1500",
+   "| Engine governor | ECU 9 | Coolant flow rate (HT circuit): m3/hr | 56",
+   "| Total oil system capacity: l | 260",
+   "| Engine jacket water capacity: l | 160"
+  ]
+ },
+ {
+  "n": 1015,
+  "url": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/231233_PG_Spec_16V4000DS2000G04_1825kW_3F_FC_60Hz_45C.pdf",
+  "title": "Datasheet: 16V4000G14S",
+  "from": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/231233_PG_Spec_16V4000DS2000G04_1825kW_3F_FC_60Hz_45C.pdf",
+  "header": [],
+  "rows": [
+   "| Arrangement | 16-V",
+   "| Displacement: L (in3) | 76.3 (4,656)",
+   "| Compression ratio | 16.5:1 | and discharge side of radiator: kPa (in. H₂0) | 0.12 (0.5)",
+   "| Rated rpm | 1,800",
+   "| Engine governor | electronic",
+   "| Total oil system: L (gal) | 300 (79.3)",
+   "| Engine jacket water capacity: L (gal) | 175 (46.2) | Aspirating: *m3/min (SCFM) | 168 (5,933)"
+  ]
+ },
+ {
+  "n": 1016,
+  "url": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/16120973_PG_spec_12V1600DS650_650kVA_3D_50Hz.pdf",
+  "title": "Datasheet: 12V1600G70F",
+  "from": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/16120973_PG_spec_12V1600DS650_650kVA_3D_50Hz.pdf",
+  "header": [],
+  "rows": [
+   "| Arrangement | 12V",
+   "| Displacement: l | 21",
+   "| Compression ratio | 17.5",
+   "| Rated: rpm | 1,500",
+   "| Engine governor | ECU 8",
+   "| Total oil system: l | 72.5 | Cooling air flow: m3/s | 11.7",
+   "| Total coolant capacity: l | 99"
+  ]
+ },
+ {
+  "n": 1017,
+  "url": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3239601_PG_spec_16V2000DS1100_1100kVA_3D_NOx_50Hz.pdf/_jcr_content/renditions/original./3239601_PG_spec_16V2000DS1100_1100kVA_3D_NOx_50Hz.pdf",
+  "title": "Datasheet: 16V2000G76F",
+  "from": "https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3239601_PG_spec_16V2000DS1100_1100kVA_3D_NOx_50Hz.pdf/_jcr_content/renditions/original./3239601_PG_spec_16V2000DS1100_1100kVA_3D_NOx_50Hz.pdf",
+  "header": [],
+  "rows": [
+   "| Arrangement | 16V",
+   "| Displacement: l | 35.7 | Coolant flow rate (HT circuit): m3/hr | 41.6",
+   "| Compression ratio | 17.5",
+   "| Rated speed: rpm | 1500",
+   "| Engine governor | ADEC (ECU 9)",
+   "| Total oil system capacity: l | 102"
+  ]
  }
 ]

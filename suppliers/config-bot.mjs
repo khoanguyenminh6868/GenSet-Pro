@@ -1640,6 +1640,12 @@ const G129_ROWS = (b) => (b === 1
 const YD110_HEAD = [40, "| Model | YD380D | YD385D | YD480D | YND485D | YSD490D | Y490D | Y495D | Y4100D | Y4102D | Y4105D | Y4110D | Y4102ZLD | Y4105ZLD | YD4EZLD | Y4110ZLD"];
 const HD1008 = { s: "hd-hyundai-infracore", n: 1008, head: [32, "| • Engine model | DM01VP (StageV) / DM01PP (Tier4F)"], rows: [
   [34, "| • Aspiration | Turbocharged and air-to-air aftercooled"], [35, "| • Bore x Stroke | 90 x 94 mm"], [37, "| • Compression ratio | 17.0 : 1"], [55, "| • Governor | Controlled by ECU"]] };
+// Tờ một tổ máy của tecgen-fujian (tecgen-to-sot, Khoa duyệt 16/12/2026 cau-hoi luat-dong-co-tiep C3): lượt cào bỏ dòng lặp "Compression
+// Ratio" / "Governor" / "No. of cylinders" nên các dòng này không có trong `specTables`. `sheet-rows-tecgen.json` ghi từng tờ như mục ở dưới
+// (n, mã, dòng nêu mã, dòng số + chữ nguyên văn, sinh từ tệp nguồn rồi soát); sheetRowFacts kiểm lại từng ký tự. Ghi MỌI dòng nguồn ghi, kể cả
+// khi các tờ ghi khác nhau cho cùng mã (4B3.9-G1 16.5:1 / 17.3:1; 4DX21-45D-YFD10W "Electric" n396 ↔ "Mechanical" n535): không chọn số,
+// luật chấm (otherNccChecks, govChecks, comprChecks) thấy nhiều số thì để cần xác nhận / chưa rõ.
+const TECGEN_ROWS = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "sheet-rows-tecgen.json"), "utf8")).map((it) => ({ s: "tecgen-fujian", byHand: "tecgen-to-sot", ...it })); } catch { return []; } })();
 export const SHEET_ROWS = [
   ...G129_1[1].split("|").slice(3).map((m) => ({ s: "googol", n: 129, model: m.trim(), head: G129_1, rows: G129_ROWS(1) })),
   ...G129_2[1].split("|").slice(3).map((m) => ({ s: "googol", n: 129, model: m.trim(), head: G129_2, rows: G129_ROWS(2) })),
@@ -1661,6 +1667,7 @@ export const SHEET_ROWS = [
   { s: "teksan", n: 174, model: "4M10G4D0/S", head: [585, "| Model | 4M10G4D0/S"], rows: [[586, "| No of Cylinders | 4"], [591, "| Compression Ratio | 17.5:1"], [592, "| Aspiration | TURBOCHARGED"], [593, "| Governor Type | ELECTRONIC"]] },
   ...YD110_HEAD[1].split("|").slice(2).map((m) => ({ s: "yangdong", n: 110, model: m.trim(), head: YD110_HEAD, rows: [[45, "| Compression ratio | 18"]] })),
   ...["DM01VP", "DM01PP"].map((model) => ({ ...HD1008, model })),
+  ...TECGEN_ROWS,
 ];
 const SHEET_TEXT = new Map();
 const sheetLines = (dir, s, n) => {
@@ -1678,7 +1685,9 @@ export function sheetRowFacts({ sourcesDir = path.join(ROOT, "sources"), withBad
     const at = (no, text) => !!L && L[no - 1] === String(text).trim();
     if (!at(...it.head)) { bad.push({ it, why: "dòng tiêu đề không khớp nguồn" }); continue; }
     // Ô nêu mã: đúng mã, hay một chữ của ô ("DM01VP (StageV) / DM01PP (Tier4F)"); tờ khoảng trắng nhiều cột (mecca) thì mã ở chính dòng số.
-    const hc = sheetCells(it.head[1], it.tokens), j = it.tokens ? 0 : hc.findIndex((c) => CAT.keyOf(c) === mk || String(c).split(/[\s/()]+/).some((w) => CAT.keyOf(w) === mk));
+    // Ô "FAWDE 4110/125Z-09D-YFD10W" / "BTA3.9-G2 Cummins" (tecgen-to-sot): bỏ đúng một chữ đầu hoặc cuối (tên hãng) rồi so cả phần còn lại.
+    const brandCut = (c) => { const w = String(c).trim().split(/\s+/); return w.length > 1 && [w.slice(1).join(" "), w.slice(0, -1).join(" ")].some((p) => CAT.keyOf(p) === mk); };
+    const hc = sheetCells(it.head[1], it.tokens), j = it.tokens ? 0 : hc.findIndex((c) => CAT.keyOf(c) === mk || String(c).split(/[\s/()]+/).some((w) => CAT.keyOf(w) === mk) || brandCut(c));
     if (j < 0) { bad.push({ it, why: "dòng tiêu đề không nêu mã" }); continue; }
     for (const [no, line, o = {}] of it.rows) {
       if (!at(no, line)) { bad.push({ it, no, why: "dòng không khớp nguồn" }); continue; }
@@ -1688,13 +1697,18 @@ export function sheetRowFacts({ sourcesDir = path.join(ROOT, "sources"), withBad
       else {
         const li = rc.indexOf(label);
         // Bảng nhiều cột: số ô bằng dòng tiêu đề → ô đúng cột của mã; một ô sau nhãn → ô gộp cả bảng (hay tờ một model).
-        const want = li < 0 ? undefined : hc.length > 2 && rc.length === hc.length && li === 0 ? rc[j] : rc.length === li + 2 ? rc[li + 1] : undefined;
+        // tecgen-to-sot: `pair` = dòng hai cặp nhãn | giá trị ("| Governor | MECH | Controller | DC52D"): ô ngay sau nhãn ở vị trí chẵn;
+        // `same` = ô của mọi cột tổ máy (bản trần / vỏ) giống hệt chữ, tiêu đề là dòng một mã động cơ ("| Governor | Electric | Electric").
+        const want = li < 0 ? undefined
+          : o.pair ? (li % 2 === 0 && rc.length % 2 === 0 ? rc[li + 1] : undefined)
+          : o.same ? (li === 0 && rc.length > 2 && rc.slice(1).every((c) => c === rc[1]) ? rc[1] : undefined)
+          : hc.length > 2 && rc.length === hc.length && li === 0 ? rc[j] : rc.length === li + 2 ? rc[li + 1] : undefined;
         if (want === undefined || (value !== undefined && value !== want)) { bad.push({ it, no, why: "không xác định được ô của mã" }); continue; }
         value = want;
       }
       const key0 = o.key || CAT.specKey(label), key = o.key ? key0 : CAT.lineKey ? CAT.lineKey(key0, [label, value]) : key0;
       if (!key || CAT.SPEC[key]?.scope !== "engine" || !CAT.SPEC[key].ok.test(value)) { bad.push({ it, no, why: `nhãn / giá trị không đọc được (${key || "không khoá"})` }); continue; }
-      out.push({ model: mk, key, label, value, supplierId: it.s, n: it.n, line, text: [it.head[1], line].join(" \n "), headLine: it.head[1], byHand: "doc-to-dong-co" });
+      out.push({ model: mk, key, label, value, supplierId: it.s, n: it.n, line, text: [it.head[1], line].join(" \n "), headLine: it.head[1], byHand: it.byHand || "doc-to-dong-co" });
     }
   }
   return withBad ? { facts: out, bad } : out;
@@ -1755,18 +1769,22 @@ export function meccaTextFacts(cat, { sourcesDir, withAsk = false } = {}) {
   const pageOf = (title) => String(title || "").match(/trang \d+ (?:trái|phải)/)?.[0] || null;
   const take = (model, r, via) => { if (!per.has(model)) per.set(model, new Map()); per.get(model).set(r.no, { r, via }); hitRow.add(r.no); };
   const web = [];
+  // Dòng bảng mà catalog-pdf cắt đuôi mã: `MECCA_N5001_SUA` (catalog.js, `setmodel`, mecca-n5001-tiep C3) ghi mã như in + các dòng chữ PDF
+  // nguyên văn; bản ghi mang mã như in, dòng chữ PDF phải là một dòng của mục và ô mã đúng chữ in.
+  const sua = new Map((CAT.MECCA_N5001_SUA || []).map((x) => [`${x.pageTitle}|${x.line}`, x]));
   for (const e of cat?.engines || []) for (const u of e.uses || []) {
     if (u.supplierId !== MECCA_TEXT.s || !u.line) continue;
     if (u.n !== MECCA_TEXT.n) { web.push({ e, u }); continue; }
     const c = CAT.cellsOf(u.line).map((x) => String(x).trim());
     // "| MC22C | 16 | 20 | 17.6 | 22 | 4B3.9-G11 |": prime kW, prime kVA, standby kW, standby kVA, động cơ (ô trống cuối = đầu phát).
     if (c.length < 6) { unmatched.push({ engine: e.key, line: u.line, why: "dòng bảng không đủ ô" }); continue; }
-    const [genset, pKW, pKVA, sKW, sKVA, code] = c, page = pageOf(u.title);
+    const [genset, pKW, pKVA, sKW, sKVA, cell] = c, page = pageOf(u.title);
+    const fix = sua.get(`${u.title}|${u.line}`), code = fix && fix.from === cell && CAT.keyOf(fix.to) === e.key ? fix.to : cell;
     const same = (byKey.get(`${page}|${genset}`) || []).filter((r) => r.powers.join(" ") === [sKVA, sKW, pKVA, pKW].join(" "));
     // Ô phải là mã của CHÍNH bản ghi: ô hai mã mà catalog tách ("4Z2.3-G12/21" → 4Z2.3-G12 + 4Z2.3-G21) không cho số động cơ
     // (luật ô nhiều mã: dòng không nói số thuộc mã nào).
     if (CAT.keyOf(code) !== e.key) { unmatched.push({ engine: e.key, line: u.line, page, why: "ô động cơ của dòng bảng không phải mã của bản ghi (ô nhiều mã)" }); continue; }
-    const hit = same.filter((r) => r.engine === code);
+    const hit = same.filter((r) => r.engine === code && (code === cell || fix.pdf.some(([no, t]) => no === r.no && t === r.line)));
     if (hit.length) for (const r of hit) take(e.key, r, u.line);
     else miss.push({ e, u, page, code, same });
   }
@@ -1783,6 +1801,14 @@ export function meccaTextFacts(cat, { sourcesDir, withAsk = false } = {}) {
     if (hits.length) { const ks = new Set(hits.map(({ e }) => e.key)); if (ks.size === 1) take([...ks][0], r, hits[0].u.line); else ask.push({ row: r.no, why: "dòng web cùng chữ mã ra nhiều khoá", text: [...ks] }); }
     else if (cands.length) ask.push({ row: r.no, rows: [r.no], why: "mã động cơ ghi khác dòng web", code: r.engine, text: [...new Set(cands.map(({ u }) => u.model))] });
     else unmatchedRows.push(r);
+  }
+  // Trang Yuchai "Engine Model | Model (new)" (mecca-n5001-tiep C2, Khoa duyệt 16/12/2026): số của dòng đã ghép (mã cột "Engine Model"
+  // kiểm được với dòng bảng / dòng web) cũng là số của mã cột "Model (new)" ghi trên CÙNG dòng. Dòng không ghép được (C4) không đọc; không
+  // suy tương đương ngoài dòng đó. Các dòng cùng mã mới ghi khác số → `ask` như mọi mã.
+  for (const [, m] of [...per]) for (const { r } of [...m.values()]) {
+    // Ô "/" của cột "Model (new)" = không có mã mới.
+    const k = /[A-Z]/i.test(r.newCode || "") && /\d/.test(r.newCode) ? CAT.keyOf(r.newCode) : null;
+    if (k && !(per.get(k)?.has(r.no))) take(k, r, "Model (new)");
   }
   const facts = [];
   for (const [model, m] of per) {
@@ -6260,7 +6286,9 @@ export function check(result, { hsmtText, suppliers, readWeb, origin, basis, siz
       // An "unclear" whose source has a line about it: the agent wrote "Nguồn không ghi" for the event log of a DSE8610
       // whose datasheet says "The event log records 250 events" (2026-11-03). The code does not judge the line; it
       // names it, the agent reads it (check prints it) and the web shows it.
-      const h = x.status === "unclear" && !x.byCode && hintFor(c, x);
+      // `govBoth` (govChecks lượt trước: NCC ghi cả hai kiểu điều tốc → "cần xác nhận khi đặt hàng") không là chưa rõ thật: dòng
+      // 6027 vừa trả "confirm" về "unclear", govChecks bên dưới đặt lại; gợi ý ở đây làm lượt check thứ hai khác lượt đầu (tecgen-to-sot).
+      const h = x.status === "unclear" && !x.byCode && !x.govBoth && hintFor(c, x);
       if (h) { x.hint = h; hints.push(`#${c.rank} ${x.item}: ${h.where} có dòng: ${JSON.stringify(h.line)}${h.factSrc ? ` — factSrc ${JSON.stringify(h.factSrc)}` : ""}`); }
     }
     // Q4: the modules (NCC chưa chào) that make the configuration's communication parts met; Q1: the other controllers the
@@ -9659,6 +9687,9 @@ export function govChecks(c, reqs, facts = []) {
       x.was = x.was || x.status;
       Object.assign(x, { status: "confirm", confirm: "order", govBoth: gs.both });
       if (!String(x.note || "").includes(why)) x.note = [x.note, why].filter(Boolean).join(" ");
+      // Lũy đẳng cả thứ tự khoá (tecgen-to-sot): lượt check sau, check() trả "confirm" về "unclear" và xoá `confirm` trước khi tới đây,
+      // nên Object.assign thêm lại nó SAU govBoth / note. Đưa các khoá của luật này về cuối theo một thứ tự cố định ở mọi lượt.
+      for (const k of ["was", "confirm", "govBoth", "note"]) if (Object.hasOwn(x, k)) { const v = x[k]; delete x[k]; x[k] = v; }
       continue;
     }
     if (gs.state === "e" && gs.fuel) {
@@ -9820,6 +9851,9 @@ export function otherNccChecks(c, reqs, facts = [], { row = null, sf = [], hsmtC
       byCode: true, rule: OTHER_NCC_RULE, otherNcc: src, ...(byOwn ? { ownNcc: true } : {}), note });
     if (!byOwn) delete x?.ownNcc;
     if (ours) { if (was === undefined) delete x.was; else x.was = was; if (!split) delete x.confirm; }
+    // Lũy đẳng cả thứ tự khoá (tecgen-to-sot): lượt sau check() xoá `confirm` trước khi tới đây, putCheck thêm lại nó ở cuối.
+    const y = (c.checks || []).find((z) => norm(z.item) === norm(r.item));
+    if (y) for (const k of ["was", "confirm", "byCode", "rule", "otherNcc", "ownNcc"]) if (Object.hasOwn(y, k)) { const v = y[k]; delete y[k]; y[k] = v; }
   }
   return c;
 }

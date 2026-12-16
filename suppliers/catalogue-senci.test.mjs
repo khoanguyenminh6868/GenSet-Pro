@@ -22,7 +22,18 @@ test("senci: bảng lưu = bộ đọc đọc lại chữ PDF đã lưu; bảng 
   assert.deepEqual(missing, []);
   // catalog-text bỏ dòng lặp trong một bảng (DCEC trái in lại 16 dòng): bảng lưu = dòng đọc, mỗi dòng một lần
   assert.deepEqual(S.specTables.filter((t) => t.n === 5001).map((t) => [t.title, t.header, t.rows]), tables.map((t) => [t.title, t.header, [...new Set(t.rows)]]));
-  assert.deepEqual(tables.map((t) => new Set(t.rows).size), [22, 28, 25, 21, 25, 36, 21, 25, 25, 32, 8, 29]);
+  // catalogue-tiep-3 a: +28 dòng có nhãn / chữ giới thiệu in trước ô đầu (`strip`): DCEC 50Hz +2, WEICHAI 50Hz +2, PERKINS +7, VOLVO +17
+  assert.deepEqual(tables.map((t) => new Set(t.rows).size), [24, 28, 27, 21, 32, 53, 21, 25, 25, 32, 8, 29]);
+  // mỗi mục `strip` là một dòng nguyên văn của chữ đã lưu; ô bỏ là chữ trang (không có model), phần còn lại đủ 11 ô
+  const lines = new Set(text.split(/\r?\n/).map((l) => l.trim()));
+  for (const s of spec.sections) for (const [l, k] of s.strip || []) {
+    assert.ok(lines.has(l), l);
+    const c = l.replace(/^\|\s*/, "").split(" | ");
+    assert.equal(c.length - k, 11, l);
+    assert.equal(c.slice(0, k).some((x) => /^SC\d/.test(x)), false, l);
+  }
+  // không gỡ được thì vẫn bỏ: ô kích thước "40HQ" / "20ft container", SC675WCF thiếu ô xi lanh
+  assert.equal(recs.some((o) => ["SC1562WCF", "SC675WCF", "SC1000PF"].includes(o.genset)), false);
   assert.equal(S.specTables.filter((t) => t.n === 2001).length, 0);
   assert.ok(S.sources.find((s) => s.n === 2001) && S.sources.find((s) => s.n === 5001).url === S.sources.find((s) => s.n === 2001).url);
 });

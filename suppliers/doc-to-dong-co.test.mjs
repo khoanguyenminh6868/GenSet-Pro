@@ -58,7 +58,8 @@ test("bảng nhiều cột: mỗi mã lấy đúng ô của cột mình; ô gộ
 });
 
 test("không gộp mã gần giống: chỉ đúng mã có fact", () => {
-  const F = sheetRowFacts({ sourcesDir: SRC });
+  // Tờ tecgen-fujian (sheet-rows-tecgen.json, tecgen-to-sot) ghi đúng các mã này trên tờ của chính chúng: test đó kiểm riêng.
+  const F = sheetRowFacts({ sourcesDir: SRC }).filter((f) => !(f.supplierId === "tecgen-fujian" && f.byHand === "tecgen-to-sot"));
   for (const m of ["4DW93-42D-YFD10W", "QTA20V-EG2950", "6BTA5.9G2", "4TNV98", "HY4A140Z", "DM01"]) assert.deepEqual(factOf(F, m, "compr").concat(factOf(F, m, "gov")), [], m);
 });
 
