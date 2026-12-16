@@ -8050,6 +8050,38 @@
     { supplierId: "green-power-generators", n: [105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 116, 118, 119, 120, 121], why: "Khoa 07/12/2026 (cột CIL.)",
       titles: [[0, 4, "MOTORE ENGINE"], [1, 2, "REG"], [1, 3, "CIL."]], engCell: 4,
       specs: [["cyl", 6, "CIL. N."]] },
+    // genmac catalogue "Industrial" 50 / 60 Hz (genmac-tiep, Khoa 16/12/2026 cau-hoi catalogue-5-ncc C2 "tìm cách đọc cho đúng"): cột
+    // "cm3" (chỉ đơn vị, không nhãn) in đúng cc ở phần lớn dòng nhưng KHÔNG theo trang: trang Baudouin in "1254" cho 6M21 (12,54 L), "1960"
+    // cho 6M33, "9000" cho 6M16G275/5 (9,726 L); dòng Volvo TAD842GE "12780" (số của TAD13), Iveco CURSOR13TE2F "1288", Kohler KDI1903M
+    // "1649", Perkins 2506A-E15TAG1 "15000" (15,2 L)… nên KHÔNG có luật theo trang. CHỈ đọc cặp động cơ + ô cm3 nguyên văn của danh sách
+    // `only` (đọc là cc qua nhãn "cm3": spec-norm `l_from_cc`, không nhân / chia gì khác): số / 1000 khớp ĐẾN ĐỘ LÀM TRÒN (`roundCompat`)
+    // tờ hãng ĐÚNG MÃ trong repo (john-deere-power n2001, fpt-industrial n1001, cummins-engines, baudouin, weichai-power) hoặc, không có
+    // tờ hãng, ≥ 2 NCC khác cùng mã và số NCC ghi số khác ≤ 1/3 (cách soát + mọi cặp bỏ: `nghiem-thu/genmac-tiep.tsv` nhánh dieu-phoi).
+    // Cặp khác (ô khác một ký tự, đổi dòng) không đọc.
+    { supplierId: "genmac", n: [5001], why: "Khoa 16/12/2026 (genmac-tiep, cột cm3)", titles: [[0, 3, "ENGINE model"], [0, 6, "cm3"]], engCell: 3,
+      specs: [["disp", 6, "cm3"]], only: ["403A-11G1:1131", "403A-15G1:1496", "403A-15G2:1496", "404A-22G1:2216", "1103A-33G:3300", "1103A-33TG1:3300",
+        "1103A-33TG2:3300", "1104A-44TG2:4400", "1104C-44TAG2:4400", "1106A-70TG1:7010", "1106A-70TAG2:7010", "1106A-70TAG3:7010", "1106A-70TAG4:7010",
+        "1206A-E70TTAG3:7010", "1506A-E88TAG5:8800", "2206A-E13TAG2:12500", "2206A-E13TAG3:12500", "2806A-E18TAG1A:18100", "2806A-E18TAG2:18130",
+        "4006-23TAG2A:22900", "4006-23TAG3A:22900", "4008-TAG2A:30560", "4012-46TWG2A:45840", "4012-46TAG2A:45840", "4012-46TAG3A:45840",
+        "4016-61TRG2:61120", "4016-61TRG3:61120", "403A-15G2:1500", "404A-22G1:2220", "NEF45AM2:4500", "R38MSNS01.55A02:3760", "NEF45SM1A:4500",
+        "R38MSNS01.66A02:3760", "NEF45SM3:4500", "NEF45TM3:4500", "NEF67TM4:6700", "NEF67TM7:6700", "NEF67TE8P:6700", "CURSOR87TE4:8700",
+        "CURSOR13TE2A:12900", "CURSOR13TE3A:12900", "CURSOR13TE7W:12900", "CURSOR16TE1W:15900", "KTA38G14:37800", "KTA50G3:50300", "3029DFU20:2900",
+        "3029TFU20:2900", "4045TFU20:4500", "4045HFU20:4500", "6068HFU20:6800", "BF4M2012C:4040", "BF4M1013EC:4764", "BF4M1013FC:4764",
+        "BF6M1013EC:7150", "TAD1342GE-B:12780", "TAD1343GE-B:12780", "TAD1344GE-B:12780", "TAD1345GE-B:12780", "TAD1642GE-B:16120", "TWD1644GE:16120",
+        "TWD1645GE:16120", "TWD1744GE:17260", "KDI1903M:1860", "KDI2504M:2480", "4M06G4D0/S:2300", "4M06G8D0/S:2300", "4M06G10D0/S:2300",
+        "4M10G4D0/S:4090", "4M10G110/5:4090", "6M11G2D0/S:6750", "6M11G4D0/S:6750", "6M16G220/5:9730", "6M16G250/5:9730", "DP222CC:21927",
+        "DP158LC:14618", "DP158LD:14618", "DP180LB:18273", "DP222LC:21927", "1106D-E70TAG3:7010", "NEF45SM1F:4500", "NEF45TE1P:4500", "NEF45TE2P:4500",
+        "NEF67TE1PV:6700", "NEF67TE3PV:6700", "CURSOR87TE1PV:8700"] },
+    { supplierId: "genmac", n: [5002], why: "Khoa 16/12/2026 (genmac-tiep, cột cm3)", titles: [[0, 5, "ENGINE model"], [0, 7, "cm3"]], engCell: 5,
+      specs: [["disp", 7, "cm3"]], only: ["403A-15G1:1496", "403A-15G2:1496", "1103A-33G:3300", "1103A-33TG1:3300", "1103A-33TG2:3300", "1104A-44TG2:4400",
+        "1104C-44TAG2:4400", "1106A-70TG1:7010", "1106A-70TAG2:7010", "1106A-70TAG3:7010", "1206A-E70TTAG3:7010", "1506A-E88TAG5:8800",
+        "2206A-E13TAG2:12500", "2206D-E13TAG3:12500", "2506A-E15TAG1:15200", "2506C-E15TAG3:15200", "4006-23TAG2A:22920", "4006-23TAG3A:22920",
+        "4008-TAG2:30560", "2506C-E15TAG4:15200", "4012-46TWG2A:45840", "4012-46TAG2A:45840", "NEF45SM1A:4500", "NEF45SM3:4500", "NEF45TM2A:4500",
+        "NEF45TM3:4500", "NEF67SM1:6700", "NEF67TM4:6700", "NEF67TM7:6700", "NEF67TE8P:6700", "CURSOR87TE4:8700", "CURSOR13TE2A:12900",
+        "CURSOR13TE3A:12900", "CURSOR16TE1W:15900", "KTA50G3:50000", "KTA38G14:37800", "3029DFU20:2900", "3029TFU20:2900", "3029HFU20:2900",
+        "4045TFU20:4500", "4045HFU20:4500", "6068HFU20:6800", "BF4M2012C:4040", "BF4M1013EC:4760", "BF4M1013FC:4760", "TAD1342GE:12780",
+        "TAD1344GE:12780", "TAD1641GE:16120", "TAD1642GE:16120", "TWD1645GE:16120", "KDW1404:1370", "KDI1903M:1860", "KDI2504M:2480",
+        "KDI2504TM:2480"] },
   ];
   // The count of a "cylinders - bore × stroke" cell (comboSpecs, duong-kinh-hanh-trinh-2): a `cyl` of the record when the row gives no
   // cylinder cell of its own; the same count there → nothing more; another count → neither the count nor the bore × stroke of the cell
@@ -8078,6 +8110,8 @@
       if (String(cells[x.engCell] ?? "").trim() !== String(o.model).trim()) return o;
       const add = [];
       for (const [key, i, label] of x.specs) {
+        // `only` (genmac cm3): just the listed "engine:cell" pairs, word for word
+        if (x.only && !x.only.includes(`${String(cells[x.engCell]).trim()}:${String(cells[i] ?? "").trim()}`)) continue;
         const v = specVal(cells[i]);
         if (!v || /^[-–—\s]+$/.test(v) || [...(o.specs || []), ...add].some((sp) => sp.key === key && (key !== "engPower" || sp.label === label))) continue;
         if (!specFits(key, v)) { note(t, o.table, o.row ?? null, "thông số không đúng dạng: để trống", `${key}=${v}`); continue; }
@@ -8863,7 +8897,24 @@
   // genset model AND the source line, word for word, all match, so an exception lapses by itself when the source is
   // re-crawled. `nopower`: the record stays, its power is left empty; `drop`: the row gives no record. Each hit is
   // written in `notes` (reason "ngoại lệ theo dòng"). Test: suppliers/bang-r1.test.mjs.
+  // genmac catalogue "Industrial" (genmac-tiep, Khoa 16/12/2026 cau-hoi soat-1784-1786-1785-1789 C1 "tìm số đúng"): bốn động cơ in số
+  // xi lanh khác nhau giữa các dòng của CHÍNH catalogue. Ô xi lanh trái tờ hãng ĐÚNG MÃ bị bỏ (dòng giữ, mọi ô khác đọc như cũ; ô cm3 của
+  // các dòng này cũng không có trong danh sách cm3 của COLUMN_SPECS): 3029HFU20 tờ John Deere [john-deere-power 2001] "M 2.9L 3 cyl.
+  // 3029HFG20 3029HFU20" (dòng 50 Hz in "4 | 4500" = số của 4045; dòng 60 Hz "3 | 2900" đúng); 4045HFU20 cùng tờ "M 4.5L 4cyl. 4045HFG20
+  // 4045HFU20" (dòng 60 Hz GU148 in "6 | 6800" = số của 6068); KDI2504M tờ Kohler [rehlko 1001] "| Cylinders | n. | 3 | 4" + "| Displacement
+  // | cm 3 | 1861 | 2482" (KDI 1903 M | KDI 2504 M; dòng G26KO-E3 in "3 | 1861" = số của KDI1903M, dòng cách âm cùng máy "4 | 2480");
+  // 4M10G4D0/S tờ Baudouin [baudouin 1008] "| N° of Cylinders | 4" (dòng PYREX G141BS in "6 | 6750" = số của 6M11, cùng 150 / 140 kVA
+  // trong khi tờ ghi 4M10G4D0/S tối đa 88 kVA ESP: dòng nghi in nhầm động cơ, công suất giữ như in, chờ Khoa). Chỉ khi dòng y nguyên văn.
+  const GENMAC_CYL_DROP = [
+    [5001, "| ALPHA G60JO | 65 | 59 | 3029HFU20 | 1500 | 4 | 4500 | 801", "tờ John Deere [john-deere-power 2001]: 3029HFU20 3 xi lanh"],
+    [5001, "| KING G60JS | 65 | 59 | 3029HFU20 | 1500 | 4 | 4500 | 1390", "tờ John Deere [john-deere-power 2001]: 3029HFU20 3 xi lanh"],
+    [5002, "| GAMMA GU148JO | 107 | 134 | 118 | 148 | 4045HFU20 | 6 | 6800 | 1382", "tờ John Deere [john-deere-power 2001]: 4045HFU20 4 xi lanh"],
+    [5002, "| QUEEN GU148JS | 107 | 134 | 118 | 148 | 4045HFU20 | 6 | 6800 | 1821", "tờ John Deere [john-deere-power 2001]: 4045HFU20 4 xi lanh"],
+    [5001, "| DUPLEX G26KO-E3 | 28 | 25 | KDI2504M | 1500 | 3 | 1861 | 550", "tờ Kohler [rehlko 1001]: KDI 2504 M 4 xi lanh 2482 cm3 (3 | 1861 là KDI 1903 M)"],
+    [5001, "| PYREX G141BS | 150 | 140 | 4M10G4D0/S | 1500 | 6 | 6750 | 2190", "tờ Baudouin [baudouin 1008]: 4M10 4 xi lanh"],
+  ].map(([n, line, why]) => ({ supplierId: "genmac", n, genset: line.split("|")[1].trim(), line, act: "dropspec", keys: ["cyl"], khoa: "Khoa 16/12/2026", why }));
   const ROW_EXCEPTIONS = [
+    ...GENMAC_CYL_DROP,
     // kaihua OC16 (gas): the page's Standby column holds 360/360/360/349 kVA under Prime 364/409/455/395 kVA, i.e. the
     // two ratings swapped or one of them wrong; read by size it would be a guess.
     ...["| KH-291GF | 360 | 288 | 364 | 291 | OC16 071A 02-81 | 5200*2100*2390 | 5300",
