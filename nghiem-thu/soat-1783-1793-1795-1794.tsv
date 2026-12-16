@@ -1,0 +1,5 @@
+PR	SHA	kết luận	phát hiện
+1783	0ace4e7f	ĐẠT	bidhist-mode y byte main; bot-mode 810/1129 lượt đổi khớp tác giả; chữ HSMT giống từng ký tự 99/99 gói; notice/extra không thực đo
+1793	421d57e9	ĐẠT	600/600 bản ghi khớp PDF; 0 mất; thiếu 42 dòng tách (chưa đọc)
+1795	421d57e9→b241ff43	ĐẠT	157/157 khớp; 45 dòng PDF thật chưa đọc; 50 dòng NCC khác bị loại do fact mới (disp/cyl) đúng chữ PDF; ngưỡng 2,289 vs 2,3 L
+1794	6f620752	ĐẠT CÓ ĐIỀU KIỆN	252/252 khớp 8 ô + kiểm số học; chưa xem ảnh tiêu đề trang 1–2 (host chặn)

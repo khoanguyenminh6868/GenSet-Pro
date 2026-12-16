@@ -1,0 +1,1130 @@
+lượt	kết quả	nguồn chữ	dài chữ bidhist	dài chữ bot	đầu vào khác (trừ bounds)
+IB2200001635#0	đổi tập top 30	hsmttext	2059	5141	hints.wants, hints.volt
+IB2200003043#0	y nguyên	hsmttext	1615	28997	
+IB2200003383#0	y nguyên	hsmttext	711	29270	
+IB2200004566#0	y nguyên	hsmttext	1870	6759	
+IB2200004914#0	đổi tập top 30	hsmttext	5487	9574	hints.comprReq, hints.wants
+IB2200004916#0	y nguyên	hsmttext	1942	6759	
+IB2200005800#0	y nguyên	hsmttext	396	20378	
+IB2200006257#0	y nguyên	hsmttext	2704	35431	hints.wants, hints.phase, hints.volt
+IB2200006257#1	y nguyên	hsmttext	2704	35431	hints.wants
+IB2200008717#0	đổi tập top 30	hsmttext	5981	350284	origin, auto, gs, hints.cylLayout, hints.madeRule, hints.maxDisp, hints.minCyl, hints.minPrime, hints.maxFuel75, hints.compr, hints.comprReq, hints.wants
+IB2200011237#0	y nguyên	bidhist-thay	4479	4479	
+IB2200011710#0	y nguyên	hsmttext	2037	24949	hints.ctrlMakes
+IB2200012797#0	đổi thứ tự top 30	hsmttext	5969	14878	hints.comprReq, hints.wants, hints.madeRule
+IB2200012854#0	đổi thứ tự top 30	hsmttext	4452	13500	hints.wants, hints.phase, hints.volt
+IB2200012983#0	y nguyên	bidhist-thay	1916	1916	
+IB2200014769#0	đổi tập top 30	hsmttext	2152	51601	hints.wants, hints.engineMakes, hints.ctrlMakes
+IB2200015404#0	đổi tập top 30	hsmttext	5999	31966	hints.comprReq, hints.wants, hints.cylExact
+IB2200015701#0	đổi tập top 30	hsmttext	469	941740	hints.phase, hints.fuel, hints.wants
+IB2200015953#0	đổi tập top 30	hsmttext	5033	11393	hints.comprReq, hints.wants
+IB2200016199#0	đổi tập top 30	hsmttext	5998	32057	sync, hints.wants, hints.compr
+IB2200016199#1	đổi tập top 30	hsmttext	5998	32057	sync, hints.wants, hints.volt, hints.cylLayout, hints.minDisp, hints.minCyl, hints.minPrime, hints.maxFuel75, hints.compr
+IB2200016981#0	đổi tập top 30	hsmttext	5936	29654	hints.comprReq, hints.volt, hints.minCyl
+IB2200016981#1	đổi tập top 30	hsmttext	5936	29654	hints.comprReq, hints.phase, hints.minPrime, hints.maxFuel, hints.maxFuel75
+IB2200018828#0	y nguyên	hsmttext	5999	52627	
+IB2200019427#0	y nguyên	hsmttext	3924	7722	hints.comprReq
+IB2200020589#0	đổi tập top 30	hsmttext	5999	62102	sync, hints.comprReq, hints.wants, hints.ctrlMakes, hints.volt
+IB2200021335#0	đổi tập top 30	hsmttext	2204	8243	hints.minPrime
+IB2200021336#0	y nguyên	hsmttext	5936	15303	sync
+IB2200022333#0	đổi tập top 30	hsmttext	5843	57507	hints.wants, hints.phase, hints.volt, hints.cylLayout, hints.minCyl
+IB2200022891#0	đổi tập top 30	hsmttext	719	34051	hints.engineMakes, hints.freq, hints.phase, hints.volt, hints.minPrime, hints.freqSilent
+IB2200023019#0	y nguyên	hsmttext	1233	4844	
+IB2200023806#0	đổi tập top 30	hsmttext	1405	35048	hints.volt
+IB2200026268#0	đổi tập top 30	hsmttext	1528	390	sync
+IB2200026268#1	đổi tập top 30	hsmttext	1528	390	sync, hints.phase
+IB2200028736#0	y nguyên	hsmttext	2111	3458	
+IB2200029720#0	y nguyên	hsmttext	1857	42963	hints.ctrlMakes
+IB2200029877#0	đổi tập top 30	hsmttext	5984	48635	hints.phase, hints.minDisp, hints.minCyl, hints.compr, hints.comprReq, hints.wants, hints.volt
+IB2200029921#0	đổi thứ tự top 30	hsmttext	5499	49153	hints.comprReq, hints.wants
+IB2200029929#0	y nguyên	bidhist-thay	574	574	
+IB2200029929#1	y nguyên	bidhist-thay	574	574	
+IB2200029952#0	đổi tập top 30	hsmttext	5998	48567	hints.minCyl, hints.compr, hints.comprReq, hints.wants
+IB2200029975#0	đổi tập top 30	hsmttext	2043	2309	hints.wants, hints.freq, hints.minDisp, hints.minCyl, hints.cylExact, hints.freqSilent
+IB2200030059#0	đổi tập top 30	hsmttext	5980	48983	hints.wants, hints.phase, hints.minDisp, hints.minCyl, hints.compr, hints.comprReq, hints.volt
+IB2200030282#0	đổi tập top 30	hsmttext	3198	3781	hints.wants, hints.cylLayout
+IB2200031943#0	y nguyên	hsmttext	143	4776	
+IB2200032133#0	đổi tập top 30	hsmttext	5104	11631	hints.comprReq, hints.wants, hints.engineMakes, hints.volt
+IB2200034488#0	y nguyên	bidhist-thay	2605	2605	
+IB2200034488#1	y nguyên	bidhist-thay	2605	2605	
+IB2200034488#2	y nguyên	bidhist-thay	2605	2605	
+IB2200034488#3	y nguyên	bidhist-thay	2605	2605	
+IB2200035219#0	đổi thứ tự top 30	hsmttext	3891	6857	hints.wants, hints.maxFuel
+IB2200035894#0	y nguyên	hsmttext	1516	31427	hints.phase
+IB2200037783#0	y nguyên	hsmttext	1914	47007	
+IB2200038691#0	đổi tập top 30	hsmttext	3426	58455	hints.comprReq, hints.wants, hints.freq, hints.freqSilent
+IB2200038751#0	y nguyên	hsmttext	3309	5864	
+IB2200039869#0	đổi thứ tự top 30	hsmttext	5950	14920	hints.comprReq, hints.volt, hints.wants
+IB2200040782#0	đổi tập top 30	hsmttext	2558	20139	hints.wants
+IB2200043097#0	y nguyên	hsmttext	5994	70706	hints.comprReq
+IB2200043601#0	y nguyên	hsmttext	1986	8591	
+IB2200043616#0	y nguyên	hsmttext	1773	19970	
+IB2200044785#0	y nguyên	hsmttext	2237	7684	hints.marine
+IB2200046063#0	đổi tập top 30	hsmttext	5965	216119	sync, hints.wants, hints.engineMakes, hints.madeRule, hints.minDisp, hints.minCyl, hints.comprReq, hints.volt
+IB2200046063#1	đổi tập top 30	hsmttext	5965	216119	sync, hints.comprReq, hints.wants, hints.engineMakes, hints.madeRule, hints.minDisp, hints.minCyl
+IB2200049404#0	y nguyên	hsmttext	1277	28294	
+IB2200049662#0	y nguyên	hsmttext	5994	18516	sync, hints.phase, hints.minPrime, hints.maxFuel75
+IB2200052056#0	đổi tập top 30	hsmttext	5935	15842	sync, hints.wants, hints.volt, hints.minDisp, hints.minCyl, hints.minPrime, hints.compr, hints.comprReq
+IB2200052323#0	y nguyên	hsmttext	5507	29352	origin, auto, gs, hints.wants, hints.engineMakes, hints.madeRule
+IB2200052716#0	đổi tập top 30	hsmttext	2329	14679	hints.freq, hints.phase, hints.volt, hints.fuel, hints.freqSilent
+IB2200052716#1	đổi tập top 30	hsmttext	2329	14679	hints.freq, hints.volt, hints.fuel, hints.freqSilent
+IB2200053768#0	đổi tập top 30	hsmttext	5967	18721	hints.comprReq, hints.wants, hints.engineMakes, hints.volt, hints.minCyl, hints.maxFuel
+IB2200054989#0	y nguyên	bidhist-thay	720	720	
+IB2200059725#0	y nguyên	hsmttext	1909	7204	
+IB2200059725#1	y nguyên	hsmttext	1909	7204	
+IB2200060447#0	y nguyên	hsmttext	1132	31615	
+IB2200060818#0	đổi tập top 30	hsmttext	5733	22535	hints.wants, hints.volt
+IB2200062073#0	đổi tập top 30	hsmttext	5990	44142	hints.wants, hints.engineMakes, hints.cylLayout, hints.madeRule, hints.minDisp
+IB2200062073#1	đổi tập top 30	hsmttext	5990	44142	hints.comprReq, hints.wants, hints.engineMakes, hints.phase, hints.madeRule, hints.minCyl
+IB2200062524#0	đổi thứ tự top 30	hsmttext	4864	21279	hints.wants, hints.maxFuel
+IB2200063776#0	đổi tập top 30	hsmttext	5974	265180	sync, hints.engineMakes, hints.phase, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.compr, hints.comprReq, hints.wants
+IB2200064629#0	đổi tập top 30	hsmttext	2699	5866	hints.minDisp, hints.minCyl, hints.cylExact, hints.maxFuel
+IB2200065274#0	đổi tập top 30	hsmttext	5978	22394	hints.wants, hints.minPrime
+IB2200065469#0	đổi tập top 30	hsmttext	5186	22120	hints.wants, hints.freq, hints.maxFuel, hints.maxFuel50, hints.freqSilent
+IB2200066148#0	y nguyên	hsmttext	2572	5241	hints.phase, hints.volt, hints.minCyl, hints.sizeNote
+IB2200066148#1	đổi tập top 30	hsmttext	2572	5241	hints.phase, hints.volt, hints.minCyl, hints.sizeNote
+IB2200066534#0	chỉ đổi ngoài top 30	hsmttext	2764	10269	hints.volt
+IB2200067367#0	đổi tập top 30	hsmttext	3199	21263	hints.wants, hints.freq, hints.volt
+IB2200067764#0	y nguyên	hsmttext	3281	44117	
+IB2200068759#0	đổi tập top 30	hsmttext	2572	4145	hints.volt
+IB2200068912#0	y nguyên	bidhist-thay	566	566	
+IB2200069142#0	y nguyên	hsmttext	404	5948	
+IB2200069142#1	y nguyên	hsmttext	404	5948	
+IB2200069185#0	đổi tập top 30	hsmttext	3739	6483	hints.minDisp
+IB2200069368#0	đổi tập top 30	hsmttext	5680	29603	sync, hints.comprReq, hints.freq, hints.volt, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.freqSilent
+IB2200070865#0	đổi tập top 30	hsmttext	2675	88347	hints.wants
+IB2200071778#0	đổi tập top 30	hsmttext	4173	8897	hints.wants
+IB2200072535#0	y nguyên	bidhist-thay	1888	1888	
+IB2200073279#0	đổi tập top 30	hsmttext	3131	38302	origin, auto, partsOnly, gs
+IB2200073368#0	y nguyên	hsmttext	2722	9777	
+IB2200073825#0	đổi tập top 30	hsmttext	2150	50605	hints.volt, hints.wants
+IB2200074313#0	y nguyên	hsmttext	296	3004	
+IB2200074392#0	y nguyên	hsmttext	3232	8274	
+IB2200075147#0	y nguyên	hsmttext	2659	9297	
+IB2200079244#0	y nguyên	hsmttext	2555	7331	
+IB2200080385#0	chỉ đổi ngoài top 30	hsmttext	1107	12821	hints.phase, hints.minPrime
+IB2200082109#0	đổi tập top 30	hsmttext	2551	7087	hints.cylLayout, hints.maxFuel, hints.maxFuel75, hints.maxFuel50
+IB2200083057#0	đổi tập top 30	hsmttext	5953	15975	hints.wants, hints.volt, hints.maxFuel, hints.maxFuel75
+IB2200083564#0	y nguyên	hsmttext	1860	268553	
+IB2200084263#0	y nguyên	hsmttext	1602	3990	hints.phase
+IB2200086314#0	đổi tập top 30	hsmttext	5679	36161	hints.comprReq, hints.wants, hints.minDisp, hints.compr
+IB2200091251#0	đổi tập top 30	hsmttext	1006	186806	hints.engineMakes, hints.altMakes, hints.ctrlMakes, hints.freq, hints.freqSilent, hints.phase, hints.minCyl, hints.wants, hints.volt
+IB2200092179#0	đổi tập top 30	hsmttext	5571	9436	hints.comprReq, hints.wants, hints.minDisp, hints.minPrime
+IB2200093803#0	đổi tập top 30	hsmttext	5980	161489	sync, hints.engineMakes, hints.volt, hints.maxFuel75, hints.compr, hints.comprReq, hints.wants
+IB2200093814#0	đổi tập top 30	hsmttext	4287	357653	hints.comprReq, hints.wants, hints.ctrlMakes, hints.cylLayout, hints.fuel, hints.cylExact, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.compr
+IB2200094981#0	y nguyên	hsmttext	1542	12539	
+IB2200095862#0	đổi tập top 30	hsmttext	1887	4586	hints.phase, hints.volt, hints.minPrime, hints.maxFuel
+IB2200097596#0	y nguyên	hsmttext	1616	4024	hints.phase
+IB2200098082#0	y nguyên	hsmttext	1186	9539	
+IB2200100465#0	đổi tập top 30	hsmttext	3085	93954	hints.wants, hints.engineMakes, hints.freq, hints.phase, hints.volt, hints.minCyl, hints.cylExact, hints.minPrime
+IB2200101576#0	đổi tập top 30	hsmttext	5972	11844	hints.comprReq, hints.wants, hints.engineMakes, hints.volt
+IB2200104478#0	chỉ đổi ngoài top 30	hsmttext	5977	38534	hints.comprReq, hints.wants, hints.phase, hints.cylLayout
+IB2200105676#0	y nguyên	hsmttext	1081	33156	
+IB2200106999#0	đổi tập top 30	hsmttext	3582	8641	hints.wants, hints.engineMakes
+IB2200107622#0	đổi tập top 30	hsmttext	2129	46304	hints.wants
+IB2300000242#0	đổi tập top 30	hsmttext	5200	8544	auto, partsOnly, brand, hints.wants, hints.volt, hints.minPrime
+IB2300000816#0	đổi tập top 30	hsmttext	3545	46674	origin, auto, gs, hints.wants, hints.altMakes, hints.freq
+IB2300002060#0	đổi tập top 30	hsmttext	5999	25024	hints.wants
+IB2300002060#1	đổi tập top 30	hsmttext	5999	25024	hints.wants
+IB2300003199#0	đổi tập top 30	hsmttext	5384	10291	hints.wants, hints.phase, hints.volt, hints.cylLayout, hints.sizeNote
+IB2300003199#1	đổi điểm top 30	hsmttext	5384	10291	hints.wants, hints.phase, hints.volt, hints.sizeNote
+IB2300005377#0	y nguyên	hsmttext	5945	105565	hints.ctrlMakes, hints.phase, hints.minPrime
+IB2300010852#0	đổi tập top 30	hsmttext	5998	18234	hints.volt
+IB2300010931#0	đổi tập top 30	hsmttext	990	16688	hints.wants
+IB2300013484#0	đổi tập top 30	hsmttext	4552	357653	hints.comprReq, hints.wants, hints.ctrlMakes, hints.cylLayout, hints.fuel, hints.cylExact, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.compr
+IB2300014304#0	y nguyên	hsmttext	2744	13364	
+IB2300015080#0	đổi tập top 30	hsmttext	886	187877	hints.engineMakes, hints.altMakes, hints.ctrlMakes, hints.freq, hints.freqSilent, hints.phase, hints.fuel, hints.minCyl, hints.wants, hints.volt
+IB2300015591#0	y nguyên	hsmttext	978	7328	
+IB2300015591#1	y nguyên	hsmttext	978	7328	
+IB2300016900#0	y nguyên	hsmttext	2821	32772	
+IB2300016900#1	y nguyên	hsmttext	2821	32772	
+IB2300017270#0	đổi tập top 30	hsmttext	1977	6396	hints.freq
+IB2300018261#0	đổi tập top 30	hsmttext	5937	12139	hints.comprReq, hints.wants, hints.minDisp
+IB2300022380#0	đổi tập top 30	hsmttext	2469	29542	hints.engineMakes, hints.phase
+IB2300022940#0	đổi tập top 30	hsmttext	4828	10596	hints.comprReq, hints.wants, hints.volt, hints.minCyl, hints.cylExact, hints.minPrime
+IB2300025731#0	y nguyên	hsmttext	1391	3443	
+IB2300026252#0	đổi tập top 30	hsmttext	3366	4089	hints.wants, hints.minDisp
+IB2300027073#0	y nguyên	hsmttext	5992	587676	hints.wants, hints.freq, hints.phase, hints.freqSilent
+IB2300027073#1	y nguyên	hsmttext	5992	587676	hints.wants, hints.freq, hints.freqSilent
+IB2300027073#2	đổi tập top 30	hsmttext	5992	587676	hints.wants, hints.freq, hints.phase, hints.freqSilent
+IB2300027073#3	đổi tập top 30	hsmttext	5992	587676	hints.wants, hints.freq, hints.freqSilent
+IB2300027083#0	đổi tập top 30	hsmttext	3791	94867	hints.wants, hints.engineMakes, hints.ctrlMakes, hints.freq, hints.phase, hints.volt, hints.minPrime
+IB2300030889#0	đổi tập top 30	hsmttext	2773	6214	hints.wants
+IB2300031444#0	đổi tập top 30	hsmttext	5960	10185	hints.comprReq, hints.wants, hints.volt, hints.maxFuel, hints.maxFuel75
+IB2300031541#0	đổi tập top 30	hsmttext	4011	6046	hints.wants, hints.cylLayout, hints.volt
+IB2300032459#0	y nguyên	hsmttext	1834	49180	
+IB2300032777#0	đổi tập top 30	hsmttext	5567	15791	hints.engineMakes, hints.freq, hints.minCyl, hints.maxFuel, hints.sizeNote, hints.freqSilent
+IB2300032777#1	đổi tập top 30	hsmttext	5567	15791	hints.engineMakes, hints.freq, hints.minCyl, hints.maxFuel, hints.freqSilent, hints.sizeNote
+IB2300034820#0	đổi tập top 30	hsmttext	1047	3015	hints.engineMakes, hints.freq, hints.phase, hints.freqSilent
+IB2300035759#0	đổi tập top 30	hsmttext	4777	10675	hints.wants, hints.minPrime, hints.volt
+IB2300036798#0	y nguyên	bidhist-thay	955	955	
+IB2300042675#0	đổi tập top 30	hsmttext	4039	40788	hints.comprReq, hints.engineMakes, hints.phase, hints.minPrime, hints.compr
+IB2300044204#0	đổi tập top 30	hsmttext	4138	23038	hints.wants, hints.phase, hints.volt, hints.maxFuel
+IB2300044204#1	chỉ đổi ngoài top 30	hsmttext	4138	23038	hints.wants, hints.phase, hints.minPrime, hints.maxFuel
+IB2300046166#0	y nguyên	hsmttext	5990	15826	
+IB2300046166#1	y nguyên	hsmttext	5990	15826	
+IB2300046166#2	y nguyên	hsmttext	5990	15826	
+IB2300046166#3	y nguyên	hsmttext	5990	15826	
+IB2300046231#0	y nguyên	hsmttext	5933	33872	hints.comprReq, hints.wants
+IB2300046353#0	đổi tập top 30	hsmttext	5977	40085	hints.comprReq, hints.engineMakes, hints.cylExact, hints.sizeNote
+IB2300046353#1	đổi tập top 30	hsmttext	5977	40085	hints.comprReq, hints.engineMakes, hints.cylExact, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.sizeNote
+IB2300048642#0	đổi tập top 30	hsmttext	5968	20015	hints.volt, hints.cylLayout, hints.maxDisp, hints.minCyl, hints.compr, hints.comprReq, hints.wants
+IB2300048778#0	đổi tập top 30	hsmttext	5422	14458	hints.wants, hints.volt, hints.cylLayout, hints.minDisp, hints.minCyl, hints.minPrime, hints.maxFuel
+IB2300051402#0	đổi tập top 30	hsmttext	2754	25621	hints.wants, hints.ctrlMakes, hints.freq
+IB2300054067#0	đổi tập top 30	hsmttext	5934	11044	hints.wants, hints.minCyl, hints.cylExact, hints.maxFuel
+IB2300054246#0	y nguyên	hsmttext	2313	252808	
+IB2300056149#0	đổi tập top 30	hsmttext	1713	24083	hints.phase, hints.volt, hints.wants
+IB2300057123#0	đổi tập top 30	hsmttext	3356	38824	hints.comprReq, hints.phase, hints.compr
+IB2300059621#0	y nguyên	hsmttext	2611	77211	hints.freq, hints.freqSilent, hints.phase, hints.volt
+IB2300062472#0	đổi tập top 30	hsmttext	5986	35578	hints.comprReq, hints.wants, hints.volt, hints.maxFuel, hints.maxFuel50
+IB2300064290#0	đổi tập top 30	hsmttext	4498	61070	hints.freq, hints.phase, hints.minPrime, hints.volt
+IB2300065310#0	đổi điểm top 30	hsmttext	3539	7274	hints.wants
+IB2300065474#0	đổi thứ tự top 30	hsmttext	5955	23205	hints.comprReq, hints.wants, hints.volt
+IB2300067107#0	chỉ đổi ngoài top 30	hsmttext	100	36708	hints.freq, hints.freqSilent, hints.phase
+IB2300067312#0	đổi tập top 30	hsmttext	5894	52924	hints.comprReq, hints.wants, hints.minCyl, hints.minPrime, hints.maxFuel75
+IB2300067330#0	đổi tập top 30	hsmttext	5964	50196	sync, hints.wants, hints.madeRule, hints.minDisp, hints.minCyl, hints.compr, hints.comprReq
+IB2300073034#0	y nguyên	bidhist-thay	665	665	
+IB2300073418#0	đổi tập top 30	hsmttext	2383	3057	hints.comprReq, hints.wants, hints.freq, hints.freqSilent, hints.phase, hints.cylExact
+IB2300074496#0	đổi tập top 30	hsmttext	3808	19139	hints.comprReq, hints.engineMakes, hints.ctrlMakes, hints.phase
+IB2300076217#0	y nguyên	bidhist-thay	401	401	
+IB2300077135#0	đổi tập top 30	hsmttext	5378	108579	hints.comprReq, hints.wants, hints.engineMakes, hints.ctrlMakes
+IB2300078874#0	đổi tập top 30	hsmttext	4441	63451	hints.wants, hints.freq, hints.fuel, hints.madeRule
+IB2300080302#0	đổi tập top 30	hsmttext	5920	19016	auto, sync, partsOnly, hints.wants, hints.minDisp, hints.minPrime
+IB2300083282#0	y nguyên	hsmttext	2194	51534	
+IB2300083611#0	đổi tập top 30	hsmttext	5915	21405	hints.comprReq, hints.engineMakes, hints.cylExact
+IB2300083662#0	y nguyên	hsmttext	4612	14555	
+IB2300087393#0	y nguyên	hsmttext	3061	6374	
+IB2300088930#0	đổi thứ tự top 30	hsmttext	5905	17363	hints.comprReq, hints.wants, hints.volt
+IB2300088957#0	chỉ đổi ngoài top 30	hsmttext	4290	90434	hints.comprReq, hints.freq, hints.freqSilent, hints.phase
+IB2300089150#0	y nguyên	hsmttext	5977	54779	hints.comprReq, hints.wants
+IB2300089882#0	đổi điểm top 30	hsmttext	3081	45646	sync, hints.wants, hints.phase
+IB2300092659#0	đổi tập top 30	hsmttext	5933	21860	hints.wants
+IB2300094137#0	đổi tập top 30	hsmttext	5886	13409	auto, partsOnly, hints.comprReq, hints.compr
+IB2300096122#0	đổi tập top 30	hsmttext	4256	54068	hints.fuel, hints.minDisp, hints.minPrime, hints.maxFuel, hints.maxFuel75
+IB2300098387#0	đổi tập top 30	hsmttext	3046	4595	hints.volt, hints.maxFuel
+IB2300099865#0	đổi tập top 30	hsmttext	1452	88847	hints.wants
+IB2300100202#0	đổi tập top 30	hsmttext	1357	22908	hints.phase, hints.minPrime, hints.wants
+IB2300100347#0	đổi tập top 30	hsmttext	1613	9227	hints.engineMakes
+IB2300100562#0	y nguyên	hsmttext	2878	19267	
+IB2300100562#1	y nguyên	hsmttext	2878	19267	
+IB2300100562#2	y nguyên	hsmttext	2878	19267	
+IB2300100562#3	y nguyên	hsmttext	2878	19267	
+IB2300102941#0	đổi tập top 30	hsmttext	5912	39893	hints.comprReq, hints.wants, hints.engineMakes, hints.minCyl, hints.cylExact, hints.minPrime, hints.volt, hints.sizeNote
+IB2300102941#1	đổi tập top 30	hsmttext	5912	39893	hints.comprReq, hints.wants, hints.engineMakes, hints.minCyl, hints.cylExact, hints.volt, hints.sizeNote
+IB2300106309#0	đổi điểm top 30	hsmttext	1771	2547	hints.freq, hints.freqSilent, hints.volt
+IB2300106309#1	chỉ đổi ngoài top 30	hsmttext	1771	2547	hints.freq, hints.freqSilent
+IB2300107769#0	y nguyên	hsmttext	2818	4653	
+IB2300108940#0	đổi tập top 30	hsmttext	3879	8303	hints.freq, hints.freqSilent, hints.fuel, hints.minDisp, hints.cylExact, hints.compr
+IB2300108940#1	đổi tập top 30	hsmttext	3879	8303	hints.comprReq, hints.freq, hints.freqSilent, hints.volt, hints.fuel, hints.minDisp, hints.cylExact, hints.compr
+IB2300111427#0	chỉ đổi ngoài top 30	hsmttext	1788	4762	hints.freq, hints.freqSilent
+IB2300111427#1	chỉ đổi ngoài top 30	hsmttext	1788	4762	hints.freq, hints.freqSilent
+IB2300111838#0	chỉ đổi ngoài top 30	hsmttext	1636	41311	hints.fuel
+IB2300111875#0	y nguyên	hsmttext	1568	28559	hints.altMakes
+IB2300115832#0	y nguyên	hsmttext	2430	10563	
+IB2300116009#0	đổi tập top 30	hsmttext	5606	17411	hints.wants, hints.cylLayout, hints.maxFuel
+IB2300116904#0	đổi tập top 30	hsmttext	5995	98493	hints.wants, hints.engineMakes, hints.freq, hints.volt
+IB2300117998#0	y nguyên	hsmttext	1748	36627	
+IB2300119452#0	y nguyên	hsmttext	5992	15359	hints.phase
+IB2300119789#0	đổi tập top 30	hsmttext	273	565	hints.phase
+IB2300120176#0	đổi tập top 30	hsmttext	5994	65421	hints.wants, hints.engineMakes, hints.madeRule, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq
+IB2300120176#1	đổi tập top 30	hsmttext	5994	65421	hints.wants, hints.engineMakes, hints.cylLayout, hints.madeRule, hints.minDisp, hints.minCyl, hints.compr, hints.comprReq, hints.volt
+IB2300123990#0	đổi tập top 30	hsmttext	3794	3005	hints.wants, hints.minDisp, hints.minCyl, hints.cylExact, hints.maxFuel, hints.compr, hints.comprExact
+IB2300126693#0	y nguyên	hsmttext	1107	58986	hints.ctrlMakes, hints.wants
+IB2300127113#0	đổi tập top 30	hsmttext	4548	12275	origin, auto, partsOnly, gs, hints.comprReq, hints.madeRule, hints.minPrime
+IB2300130364#0	đổi tập top 30	hsmttext	1434	49464	hints.freq, hints.volt, hints.freqSilent
+IB2300130792#0	đổi tập top 30	hsmttext	1979	6848	hints.compr, hints.comprExact
+IB2300131187#0	đổi tập top 30	hsmttext	5945	147751	hints.wants, hints.minPrime
+IB2300131371#0	y nguyên	hsmttext	4188	8698	hints.maxFuel75
+IB2300133361#0	đổi tập top 30	hsmttext	5999	19894	sync, hints.comprReq, hints.engineMakes, hints.volt, hints.minDisp, hints.minCyl, hints.minPrime
+IB2300134568#0	y nguyên	hsmttext	4560	9323	
+IB2300134577#0	đổi tập top 30	hsmttext	5827	211909	hints.wants, hints.maxFuel, hints.sizeNote
+IB2300134577#1	chỉ đổi ngoài top 30	hsmttext	5827	211909	hints.wants, hints.phase
+IB2300134577#2	chỉ đổi ngoài top 30	hsmttext	5827	211909	hints.wants, hints.phase
+IB2300135189#0	y nguyên	hsmttext	1671	1569	
+IB2300135650#0	đổi tập top 30	hsmttext	5992	95640	hints.wants, hints.volt, hints.minPrime, hints.maxFuel, hints.maxFuel75
+IB2300136320#0	đổi tập top 30	hsmttext	5962	88761	hints.wants, hints.minPrime
+IB2300139360#0	đổi tập top 30	hsmttext	2100	4070	hints.marine, hints.volt
+IB2300139580#0	đổi tập top 30	hsmttext	5986	77835	hints.wants, hints.engineMakes
+IB2300139646#0	đổi tập top 30	hsmttext	2210	4920	hints.wants, hints.freq, hints.minDisp, hints.freqSilent
+IB2300144900#0	y nguyên	hsmttext	1518	66198	hints.minPrime
+IB2300146335#0	đổi tập top 30	hsmttext	5954	15881	hints.comprReq, hints.wants, hints.freq, hints.minDisp, hints.minPrime, hints.freqSilent
+IB2300146729#0	đổi tập top 30	hsmttext	2023	7971	hints.wants, hints.volt
+IB2300147640#0	đổi tập top 30	hsmttext	2723	129226	hints.wants, hints.engineMakes, hints.ctrlMakes, hints.minDisp
+IB2300147913#0	đổi thứ tự top 30	hsmttext	5993	13298	sync, hints.wants, hints.volt
+IB2300150966#0	y nguyên	hsmttext	1631	11297	
+IB2300153051#0	đổi tập top 30	hsmttext	1489	2774	hints.ctrlMakes, hints.ctrlModels, hints.minPrime, hints.compr, hints.comprExact, hints.sizeNote, hints.wants
+IB2300153051#1	đổi tập top 30	hsmttext	1489	2774	hints.ctrlMakes, hints.ctrlModels, hints.compr, hints.comprExact, hints.sizeNote, hints.wants
+IB2300154003#0	y nguyên	hsmttext	1466	31164	
+IB2300154003#1	đổi tập top 30	hsmttext	1466	31164	hints.phase
+IB2300154003#2	y nguyên	hsmttext	1466	31164	
+IB2300158312#0	đổi tập top 30	hsmttext	4886	7458	hints.wants
+IB2300158982#0	đổi tập top 30	hsmttext	5029	8858	hints.wants, hints.volt, hints.minCyl, hints.cylExact
+IB2300159650#0	y nguyên	hsmttext	1136	4107	
+IB2300162912#0	đổi tập top 30	hsmttext	5976	23744	hints.wants, hints.phase, hints.cylLayout, hints.minDisp, hints.minCyl, hints.maxFuel, hints.compr
+IB2300162912#1	đổi tập top 30	hsmttext	5976	23744	hints.comprReq, hints.wants, hints.volt, hints.minCyl, hints.compr
+IB2300163186#0	đổi tập top 30	hsmttext	5973	28430	hints.cylLayout, hints.minDisp, hints.compr
+IB2300163186#1	đổi tập top 30	hsmttext	5973	28430	hints.comprReq, hints.cylLayout, hints.minPrime, hints.compr, hints.sizeNote, hints.volt
+IB2300163186#2	đổi tập top 30	hsmttext	5973	28430	hints.comprReq, hints.cylLayout, hints.minPrime, hints.maxFuel, hints.compr, hints.sizeNote, hints.volt
+IB2300163186#3	đổi tập top 30	hsmttext	5973	28430	hints.cylLayout, hints.minPrime, hints.compr, hints.sizeNote, hints.volt
+IB2300163844#0	đổi tập top 30	hsmttext	5958	15544	hints.wants, hints.volt, hints.minDisp, hints.minCyl, hints.compr, hints.comprReq
+IB2300163844#1	đổi tập top 30	hsmttext	5958	15544	hints.comprReq, hints.wants, hints.phase, hints.volt, hints.compr
+IB2300164047#0	y nguyên	hsmttext	1707	49108	
+IB2300165112#0	đổi tập top 30	hsmttext	2758	5901	hints.wants, hints.volt
+IB2300165131#0	y nguyên	hsmttext	2957	6057	
+IB2300165519#0	đổi tập top 30	hsmttext	2067	4070	hints.marine, hints.volt
+IB2300171891#0	y nguyên	hsmttext	1279	2406	
+IB2300177056#0	đổi tập top 30	hsmttext	3110	15506	hints.wants, hints.volt, hints.maxFuel75
+IB2300178837#0	đổi tập top 30	hsmttext	5999	19654	hints.comprReq, hints.wants, hints.cylLayout, hints.minDisp, hints.minCyl, hints.compr
+IB2300188511#0	đổi tập top 30	hsmttext	5982	230825	sync, hints.wants, hints.oemBan
+IB2300189076#0	chỉ đổi ngoài top 30	hsmttext	378	9629	hints.phase
+IB2300189145#0	đổi tập top 30	hsmttext	1334	77993	hints.volt, hints.minDisp, hints.minPrime
+IB2300189341#0	y nguyên	hsmttext	5469	15658	
+IB2300189341#1	y nguyên	hsmttext	5469	15658	
+IB2300189341#2	y nguyên	hsmttext	5469	15658	
+IB2300189341#3	y nguyên	hsmttext	5469	15658	
+IB2300190927#0	đổi tập top 30	hsmttext	5956	18257	origin, auto, gs, hints.wants, hints.phase, hints.cylLayout, hints.madeRule, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.sizeNote
+IB2300190927#1	đổi tập top 30	hsmttext	5956	18257	origin, auto, gs, hints.comprReq, hints.wants, hints.phase, hints.cylLayout, hints.madeRule, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.sizeNote
+IB2300191244#0	đổi tập top 30	hsmttext	5489	13682	hints.comprReq, hints.wants, hints.madeRule, hints.maxFuel50
+IB2300192935#0	đổi tập top 30	hsmttext	5166	55129	hints.wants, hints.minPrime
+IB2300192935#1	đổi tập top 30	hsmttext	5166	55129	hints.wants
+IB2300193337#0	đổi tập top 30	hsmttext	5421	6172	hints.comprReq, hints.wants, hints.volt
+IB2300194512#0	đổi tập top 30	hsmttext	5364	17727	auto, partsOnly, hints.wants, hints.volt
+IB2300194791#0	đổi tập top 30	hsmttext	2030	26985	hints.phase, hints.volt, hints.wants
+IB2300198163#0	y nguyên	hsmttext	2922	14355	
+IB2300198424#0	đổi tập top 30	hsmttext	5902	31655	hints.comprReq, hints.wants, hints.minPrime, hints.maxFuel75
+IB2300200126#0	y nguyên	bidhist-thay	121	121	
+IB2300201430#0	đổi tập top 30	hsmttext	5589	11186	hints.wants, hints.volt
+IB2300202439#0	y nguyên	hsmttext	5989	110837	hints.freqSilent
+IB2300202439#1	y nguyên	hsmttext	5989	110837	hints.freqSilent
+IB2300202439#2	y nguyên	hsmttext	5989	110837	hints.freqSilent
+IB2300202439#3	y nguyên	hsmttext	5989	110837	hints.freqSilent
+IB2300204696#0	y nguyên	hsmttext	3935	6199	hints.volt, hints.cylLayout
+IB2300204857#0	đổi tập top 30	hsmttext	5939	40417	hints.comprReq, hints.wants, hints.volt
+IB2300208535#0	đổi tập top 30	hsmttext	3343	13302	hints.freq, hints.phase, hints.volt, hints.minPrime
+IB2300212042#0	đổi tập top 30	hsmttext	3012	15439	hints.freq
+IB2300212821#0	y nguyên	hsmttext	5978	13116	hints.comprReq
+IB2300213223#0	đổi tập top 30	hsmttext	3339	25719	hints.wants, hints.freq, hints.phase, hints.freqSilent
+IB2300214975#0	y nguyên	hsmttext	4595	6279	hints.comprReq, hints.wants
+IB2300215868#0	đổi tập top 30	hsmttext	4395	9437	sync, hints.comprReq, hints.wants, hints.maxDisp, hints.minCyl
+IB2300217161#0	y nguyên	hsmttext	116	18515	
+IB2300217672#0	đổi tập top 30	hsmttext	5210	27529	hints.wants, hints.minPrime, hints.maxFuel, hints.maxFuel75
+IB2300220302#0	đổi tập top 30	hsmttext	5977	12737	hints.volt, hints.minPrime, hints.maxFuel, hints.maxFuel75
+IB2300220577#0	y nguyên	hsmttext	796	3098	
+IB2300220876#0	y nguyên	hsmttext	3206	4347	hints.comprReq
+IB2300222010#0	đổi thứ tự top 30	hsmttext	5971	283408	hints.comprReq, hints.wants
+IB2300225452#0	đổi tập top 30	hsmttext	4328	17764	hints.wants, hints.freq, hints.volt, hints.maxFuel, hints.freqSilent
+IB2300229145#0	y nguyên	hsmttext	1622	4146	
+IB2300230061#0	đổi thứ tự top 30	hsmttext	5380	41257	hints.comprReq, hints.wants, hints.trait, hints.minDisp, hints.minCyl, hints.cylExact, hints.minPrime
+IB2300230755#0	đổi tập top 30	hsmttext	5997	47422	hints.wants, hints.cylLayout, hints.maxDisp, hints.minCyl, hints.maxFuel75, hints.compr, hints.comprReq
+IB2300230878#0	đổi tập top 30	hsmttext	3459	26046	hints.wants, hints.ctrlMakes, hints.freq, hints.maxFuel, hints.volt
+IB2300231276#0	chỉ đổi ngoài top 30	hsmttext	2778	4662	hints.minCyl, hints.cylExact
+IB2300232318#0	y nguyên	hsmttext	1382	19737	
+IB2300232850#0	đổi tập top 30	hsmttext	3537	5280	hints.wants
+IB2300232850#1	đổi tập top 30	hsmttext	3537	5280	hints.wants
+IB2300233670#0	đổi thứ tự top 30	hsmttext	5965	18403	hints.wants, hints.maxFuel, hints.maxFuel75
+IB2300233747#0	y nguyên	bidhist-thay	1523	1523	
+IB2300233853#0	y nguyên	hsmttext	2246	25433	hints.freq, hints.volt, hints.freqSilent
+IB2300233853#1	đổi tập top 30	hsmttext	2246	25433	hints.freq, hints.phase, hints.volt, hints.minPrime, hints.freqSilent
+IB2300234954#0	đổi tập top 30	hsmttext	5954	70096	hints.phase, hints.volt
+IB2300236144#0	đổi tập top 30	hsmttext	5994	37583	origin, auto, partsOnly, gs, hints.comprReq, hints.wants, hints.engineMakes, hints.volt, hints.cylLayout, hints.madeRule, hints.maxDisp
+IB2300236743#0	đổi tập top 30	hsmttext	5991	21135	auto, partsOnly, brand, hints.wants, hints.volt, hints.cylLayout, hints.madeRule, hints.maxDisp, hints.minCyl, hints.maxFuel, hints.maxFuel75
+IB2300236743#1	đổi tập top 30	hsmttext	5991	21135	auto, partsOnly, brand, hints.comprReq, hints.wants, hints.volt, hints.madeRule
+IB2300237033#0	đổi tập top 30	hsmttext	933	108790	hints.ctrlMakes, hints.freq, hints.wants
+IB2300238745#0	đổi tập top 30	hsmttext	5756	308131	hints.wants, hints.phase, hints.volt, hints.minPrime, hints.maxFuel, hints.maxFuel50
+IB2300239791#0	chỉ đổi ngoài top 30	hsmttext	5371	20064	hints.wants
+IB2300243166#0	y nguyên	hsmttext	5875	22403	hints.minPrime
+IB2300243355#0	y nguyên	hsmttext	5601	40471	
+IB2300243355#1	y nguyên	hsmttext	5601	40471	
+IB2300243920#0	y nguyên	hsmttext	1522	261573	
+IB2300244588#0	y nguyên	hsmttext	599	13147	
+IB2300244692#0	y nguyên	hsmttext	1980	3508	
+IB2300245556#0	đổi tập top 30	hsmttext	5970	129190	hints.wants, hints.engineMakes, hints.minDisp, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.compr, hints.comprReq, hints.volt
+IB2300245556#1	đổi tập top 30	hsmttext	5970	129190	hints.wants, hints.engineMakes, hints.minDisp, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.compr, hints.sizeNote, hints.comprReq, hints.volt
+IB2300245556#2	đổi tập top 30	hsmttext	5970	129190	hints.wants, hints.engineMakes, hints.phase, hints.minDisp, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.compr, hints.comprReq, hints.volt
+IB2300245748#0	đổi tập top 30	hsmttext	5993	128649	hints.comprReq, hints.wants, hints.engineMakes, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.volt
+IB2300245748#1	đổi tập top 30	hsmttext	5993	128649	hints.wants, hints.engineMakes, hints.minDisp, hints.minCyl, hints.minPrime, hints.comprReq, hints.volt
+IB2300245748#2	đổi tập top 30	hsmttext	5993	128649	hints.wants, hints.engineMakes, hints.minDisp, hints.minCyl, hints.minPrime, hints.comprReq, hints.volt
+IB2300247709#0	đổi tập top 30	hsmttext	4002	7435	hints.wants
+IB2300248981#0	đổi tập top 30	hsmttext	5992	165525	sync, hints.comprReq, hints.engineMakes, hints.freq, hints.freqSilent, hints.phase, hints.minPrime, hints.maxFuel50, hints.wants, hints.volt
+IB2300249535#0	y nguyên	hsmttext	2818	6465	hints.madeRule
+IB2300252125#0	đổi tập top 30	hsmttext	4054	56261	hints.wants, hints.ctrlMakes, hints.phase, hints.minPrime
+IB2300252701#0	y nguyên	hsmttext	2446	9779	
+IB2300253227#0	đổi tập top 30	hsmttext	4167	32625	hints.wants, hints.minPrime
+IB2300253227#1	đổi tập top 30	hsmttext	4167	32625	hints.wants
+IB2300254479#0	đổi tập top 30	hsmttext	5996	11162	hints.comprReq, hints.wants
+IB2300254910#0	đổi tập top 30	hsmttext	4925	25382	hints.comprReq, hints.wants, hints.minPrime
+IB2300255495#0	chỉ đổi ngoài top 30	hsmttext	2525	2262	hints.volt
+IB2300255930#0	đổi tập top 30	hsmttext	5988	29409	hints.wants, hints.volt, hints.cylLayout, hints.minDisp, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq
+IB2300260615#0	đổi tập top 30	hsmttext	5991	19380	hints.wants, hints.freq, hints.freqSilent, hints.compr, hints.comprExact
+IB2300260615#1	đổi tập top 30	hsmttext	5991	19380	hints.wants, hints.freq, hints.freqSilent, hints.phase, hints.maxDisp, hints.compr, hints.comprExact, hints.comprReq
+IB2300260682#0	y nguyên	hsmttext	5992	138893	hints.ctrlMakes, hints.freq, hints.volt, hints.wants, hints.freqSilent
+IB2300260682#1	đổi tập top 30	hsmttext	5992	138893	hints.ctrlMakes, hints.freq, hints.volt, hints.wants, hints.freqSilent
+IB2300260682#2	đổi tập top 30	hsmttext	5992	138893	hints.ctrlMakes, hints.freq, hints.volt, hints.wants, hints.freqSilent
+IB2300260682#3	đổi tập top 30	hsmttext	5992	138893	hints.ctrlMakes, hints.freq, hints.volt, hints.wants, hints.freqSilent
+IB2300261152#0	đổi thứ tự top 30	hsmttext	1151	86103	hints.wants
+IB2300262532#0	đổi tập top 30	hsmttext	2709	5910	hints.wants, hints.volt, hints.minCyl, hints.cylExact
+IB2300263053#0	y nguyên	hsmttext	3020	7192	hints.phase, hints.minPrime
+IB2300263757#0	đổi tập top 30	hsmttext	2401	7372	hints.phase
+IB2300263757#1	y nguyên	hsmttext	2401	7372	
+IB2300265021#0	đổi tập top 30	hsmttext	5999	23519	hints.wants, hints.volt, hints.minPrime, hints.maxFuel
+IB2300266461#0	đổi tập top 30	hsmttext	5982	26792	origin, auto, gs, hints.comprReq, hints.wants, hints.madeRule, hints.minPrime, hints.maxFuel75
+IB2300268389#0	đổi thứ tự top 30	hsmttext	3692	157590	hints.wants
+IB2300268623#0	y nguyên	hsmttext	1484	3439	
+IB2300268629#0	y nguyên	bidhist-thay	208	208	
+IB2300269124#0	đổi tập top 30	hsmttext	3570	89547	hints.comprReq, hints.wants, hints.cylExact, hints.volt
+IB2300273061#0	đổi tập top 30	hsmttext	5976	27979	hints.wants
+IB2300273061#1	đổi tập top 30	hsmttext	5976	27979	hints.wants, hints.phase, hints.minPrime
+IB2300273061#2	đổi tập top 30	hsmttext	5976	27979	hints.wants
+IB2300274793#0	đổi tập top 30	hsmttext	5981	29999	hints.wants
+IB2300274793#1	đổi tập top 30	hsmttext	5981	29999	hints.wants
+IB2300274793#2	đổi tập top 30	hsmttext	5981	29999	hints.wants
+IB2300275509#0	đổi tập top 30	hsmttext	5998	14749	hints.wants, hints.minPrime
+IB2300275764#0	chỉ đổi ngoài top 30	hsmttext	4538	1158153	hints.ctrlModels, hints.minCyl, hints.cylExact, hints.minPrime, hints.maxFuel75, hints.maxFuel50
+IB2300276270#0	y nguyên	hsmttext	1424	119952	
+IB2300277166#0	đổi tập top 30	hsmttext	5214	11268	hints.minPrime
+IB2300278513#0	đổi tập top 30	hsmttext	5972	31337	hints.maxFuel50
+IB2300278731#0	đổi tập top 30	hsmttext	5032	7912	hints.comprReq, hints.wants, hints.minPrime
+IB2300280138#0	y nguyên	hsmttext	1447	22234	
+IB2300280537#0	đổi tập top 30	hsmttext	1545	26019	hints.volt
+IB2300280677#0	y nguyên	hsmttext	2570	8225	
+IB2300280677#1	y nguyên	hsmttext	2570	8225	
+IB2300281362#0	y nguyên	hsmttext	3227	4344	hints.comprReq
+IB2300284871#0	đổi tập top 30	hsmttext	5383	11091	hints.wants, hints.volt
+IB2300285436#0	đổi tập top 30	hsmttext	601	1862	hints.freq, hints.phase, hints.volt, hints.freqSilent
+IB2300285618#0	đổi tập top 30	hsmttext	3426	6776	hints.minPrime, hints.maxFuel
+IB2300286234#0	y nguyên	hsmttext	4949	18896	
+IB2300288051#0	chỉ đổi ngoài top 30	hsmttext	2214	31174	hints.freq, hints.freqSilent
+IB2300288169#0	đổi tập top 30	hsmttext	3907	40867	hints.comprReq, hints.wants, hints.maxDisp, hints.maxFuel
+IB2300290906#0	y nguyên	hsmttext	2144	4169	
+IB2300292168#0	đổi tập top 30	hsmttext	5993	30037	origin, auto, gs, hints.cylLayout, hints.madeRule, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq, hints.wants
+IB2300293049#0	đổi tập top 30	hsmttext	5703	9044	hints.comprReq, hints.wants, hints.volt
+IB2300293341#0	đổi tập top 30	hsmttext	2892	4743	hints.wants
+IB2300293753#0	đổi tập top 30	hsmttext	5983	81240	hints.wants, hints.minDisp, hints.maxDisp, hints.minCyl, hints.maxFuel75
+IB2300293753#1	đổi tập top 30	hsmttext	5983	81240	hints.wants, hints.maxDisp, hints.maxFuel75
+IB2300293753#2	đổi tập top 30	hsmttext	5983	81240	hints.wants, hints.maxFuel75
+IB2300296794#0	đổi tập top 30	hsmttext	4356	9397	hints.wants, hints.volt
+IB2300299959#0	đổi tập top 30	hsmttext	5996	74749	hints.phase, hints.volt, hints.minDisp, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq, hints.wants
+IB2300301211#0	đổi thứ tự top 30	hsmttext	1227	29248	hints.wants
+IB2300301452#0	đổi tập top 30	hsmttext	4618	20615	hints.comprReq, hints.ctrlMakes, hints.freq, hints.phase
+IB2300302196#0	y nguyên	hsmttext	1437	6743	
+IB2300302196#1	y nguyên	hsmttext	1437	6743	
+IB2300305099#0	đổi tập top 30	hsmttext	3596	102185	origin, auto, gs, hints.comprReq, hints.wants, hints.volt
+IB2300305247#0	đổi tập top 30	hsmttext	5930	12177	hints.comprReq, hints.wants, hints.cylLayout, hints.minPrime, hints.compr
+IB2300305484#0	y nguyên	hsmttext	4749	19955	
+IB2300305914#0	đổi tập top 30	hsmttext	4594	5477	hints.comprReq, hints.wants, hints.volt
+IB2300307198#0	y nguyên	hsmttext	2460	22234	
+IB2300307974#0	đổi điểm top 30	hsmttext	4812	14661	hints.wants, hints.minPrime
+IB2300308988#0	đổi tập top 30	hsmttext	2191	5400	hints.freq, hints.volt, hints.freqSilent
+IB2300311829#0	y nguyên	hsmttext	1882	21973	
+IB2300311829#1	y nguyên	hsmttext	1882	21973	
+IB2300312776#0	đổi tập top 30	hsmttext	5963	31052	hints.cylLayout, hints.maxDisp, hints.minCyl, hints.maxFuel75, hints.compr, hints.comprReq, hints.wants
+IB2300315082#0	y nguyên	hsmttext	5947	8809	hints.wants
+IB2300319233#0	đổi tập top 30	hsmttext	1985	109094	hints.ctrlMakes, hints.freq, hints.volt, hints.fuel, hints.wants
+IB2300319854#0	y nguyên	hsmttext	2400	6767	
+IB2300320565#0	đổi tập top 30	hsmttext	1147	4587	hints.fuel, hints.sizeNote
+IB2300320565#1	đổi tập top 30	hsmttext	1147	4587	hints.fuel, hints.sizeNote
+IB2300320688#0	đổi tập top 30	hsmttext	4008	9966	hints.wants, hints.phase, hints.volt, hints.minPrime
+IB2300320688#1	đổi tập top 30	hsmttext	4008	9966	hints.wants, hints.phase, hints.volt, hints.minPrime
+IB2300321444#0	đổi tập top 30	hsmttext	2078	89743	hints.freq, hints.freqSilent, hints.wants
+IB2300322971#0	đổi tập top 30	hsmttext	1613	69173	hints.freq, hints.freqSilent, hints.wants
+IB2300324220#0	đổi tập top 30	hsmttext	2621	12093	hints.wants
+IB2300325153#0	đổi tập top 30	hsmttext	5958	11462	hints.wants, hints.minCyl, hints.cylExact, hints.maxFuel
+IB2300327096#0	chỉ đổi ngoài top 30	hsmttext	1653	25334	hints.minPrime
+IB2300329118#0	đổi tập top 30	hsmttext	2116	53960	hints.ctrlMakes, hints.wants
+IB2300329776#0	đổi tập top 30	hsmttext	5994	53415	sync, hints.wants, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq
+IB2300331197#0	đổi tập top 30	hsmttext	2644	115022	hints.volt, hints.wants
+IB2300331398#0	y nguyên	hsmttext	3118	7049	
+IB2300335088#0	đổi tập top 30	hsmttext	5992	21419	hints.volt, hints.minDisp, hints.minCyl, hints.compr, hints.comprReq
+IB2300335255#0	y nguyên	hsmttext	4289	9072	hints.comprReq
+IB2300335322#0	y nguyên	hsmttext	5924	75891	
+IB2300337008#0	đổi tập top 30	hsmttext	159	2188	hints.engineMakes, hints.fuel
+IB2300337008#1	đổi tập top 30	hsmttext	159	2188	hints.engineMakes, hints.fuel
+IB2300340070#0	đổi tập top 30	hsmttext	2763	6168	hints.freq, hints.minDisp, hints.freqSilent
+IB2300340114#0	đổi tập top 30	hsmttext	3764	11832	hints.wants, hints.volt, hints.minPrime
+IB2300340274#0	chỉ đổi ngoài top 30	hsmttext	1546	26926	hints.phase, hints.volt, hints.minPrime
+IB2300340671#0	y nguyên	hsmttext	2986	7528	
+IB2300340905#0	đổi tập top 30	hsmttext	4894	17343	hints.wants, hints.maxFuel
+IB2300343208#0	đổi tập top 30	hsmttext	5998	22040	hints.wants, hints.maxFuel, hints.maxFuel75, hints.comprExact
+IB2300343943#0	đổi tập top 30	hsmttext	3856	4702	hints.wants, hints.volt, hints.minPrime
+IB2300346506#0	đổi tập top 30	hsmttext	2452	60362	hints.wants, hints.phase, hints.minPrime
+IB2300347693#0	đổi tập top 30	hsmttext	5995	42424	hints.wants, hints.ctrlMakes, hints.volt
+IB2300349086#0	đổi tập top 30	hsmttext	2765	4366	hints.volt
+IB2300349583#0	đổi tập top 30	hsmttext	5876	18758	hints.comprReq, hints.wants, hints.cylLayout, hints.minPrime, hints.maxFuel, hints.maxFuel75
+IB2300356137#0	y nguyên	hsmttext	3063	80260	hints.minPrime
+IB2300356147#0	y nguyên	hsmttext	3632	4129	hints.minPrime
+IB2300356962#0	đổi tập top 30	hsmttext	4083	11186	hints.wants, hints.phase, hints.volt, hints.sizeNote
+IB2300356962#1	đổi tập top 30	hsmttext	4083	11186	hints.wants, hints.phase, hints.minCyl, hints.sizeNote
+IB2300359120#0	y nguyên	hsmttext	5991	13801	
+IB2300360864#0	đổi tập top 30	hsmttext	3755	79558	hints.wants, hints.volt
+IB2300363458#0	y nguyên	hsmttext	1659	8475	hints.cylExact, hints.sizeNote
+IB2300363458#1	y nguyên	hsmttext	1659	8475	hints.cylExact, hints.sizeNote
+IB2300363623#0	đổi tập top 30	hsmttext	4859	30185	hints.wants, hints.engineMakes, hints.phase, hints.minPrime, hints.volt
+IB2300363623#1	đổi tập top 30	hsmttext	4859	30185	hints.wants, hints.engineMakes, hints.phase, hints.maxFuel, hints.maxFuel75
+IB2300364360#0	y nguyên	bidhist-thay	1323	1323	
+IB2300364360#1	y nguyên	bidhist-thay	1323	1323	
+IB2300364360#2	y nguyên	bidhist-thay	1323	1323	
+IB2300364360#3	y nguyên	bidhist-thay	1323	1323	
+IB2300364488#0	đổi thứ tự top 30	hsmttext	2505	92630	hints.wants, hints.volt
+IB2300364915#0	đổi tập top 30	hsmttext	5117	11275	hints.comprReq, hints.minCyl, hints.maxFuel, hints.maxFuel75
+IB2300366912#0	y nguyên	hsmttext	1093	17389	hints.minPrime
+IB2300368256#0	y nguyên	hsmttext	3459	7891	hints.cylLayout
+IB2300369012#0	đổi tập top 30	hsmttext	5486	18691	auto, sync, partsOnly, hints.wants, hints.madeRule, hints.minDisp, hints.minPrime
+IB2300370623#0	đổi tập top 30	hsmttext	3862	4596	hints.wants, hints.volt
+IB2300371415#0	y nguyên	hsmttext	1478	8179	
+IB2300371456#0	y nguyên	hsmttext	2736	10925	
+IB2300372629#0	đổi tập top 30	hsmttext	2894	21868	hints.fuel, hints.minDisp, hints.minCyl, hints.cylExact, hints.wants
+IB2300374375#0	đổi tập top 30	hsmttext	5203	10571	hints.wants, hints.volt, hints.minPrime
+IB2300379454#0	đổi tập top 30	hsmttext	477	2832	hints.wants
+IB2300383652#0	đổi tập top 30	hsmttext	674	1519	hints.freq, hints.volt, hints.freqSilent
+IB2300383652#1	đổi tập top 30	hsmttext	674	1519	hints.freq, hints.phase, hints.volt, hints.minPrime, hints.maxFuel, hints.freqSilent
+IB2300386535#0	đổi thứ tự top 30	hsmttext	4839	12609	hints.wants, hints.maxFuel
+IB2300389043#0	đổi tập top 30	hsmttext	4512	14174	hints.wants, hints.volt
+IB2300389043#1	đổi tập top 30	hsmttext	4512	14174	hints.wants, hints.volt
+IB2300390432#0	đổi tập top 30	hsmttext	4604	8442	hints.wants
+IB2400008052#0	đổi tập top 30	hsmttext	2404	12094	hints.maxFuel
+IB2400011202#0	y nguyên	hsmttext	2575	5679	
+IB2400023840#0	y nguyên	hsmttext	613	7572	
+IB2400023840#1	y nguyên	hsmttext	613	7572	
+IB2400024056#0	chỉ đổi ngoài top 30	hsmttext	2807	29181	hints.ctrlMakes, hints.fuel
+IB2400026437#0	đổi tập top 30	hsmttext	3437	207290	hints.comprReq, hints.wants, hints.freq, hints.phase, hints.volt, hints.minPrime
+IB2400027592#0	đổi tập top 30	hsmttext	5979	46146	auto, partsOnly, hints.wants, hints.volt, hints.madeRule
+IB2400029771#0	đổi tập top 30	hsmttext	2528	36726	hints.ctrlMakes, hints.freq, hints.minPrime, hints.volt
+IB2400030247#0	chỉ đổi ngoài top 30	hsmttext	1878	20014	hints.freq, hints.freqSilent
+IB2400030247#1	chỉ đổi ngoài top 30	hsmttext	1878	20014	hints.freq, hints.freqSilent, hints.minPrime
+IB2400030643#0	đổi tập top 30	hsmttext	5946	53369	sync, hints.wants, hints.ctrlMakes, hints.maxFuel
+IB2400031211#0	đổi tập top 30	hsmttext	5335	358210	hints.wants, hints.freq, hints.phase, hints.volt
+IB2400031785#0	đổi tập top 30	hsmttext	3394	7098	hints.maxFuel, hints.maxFuel75
+IB2400032584#0	chỉ đổi ngoài top 30	hsmttext	2914	5990	hints.phase
+IB2400032948#0	y nguyên	hsmttext	4418	137335	hints.ctrlMakes
+IB2400032948#1	đổi tập top 30	hsmttext	4418	137335	hints.ctrlMakes
+IB2400037458#0	đổi tập top 30	hsmttext	5942	33032	hints.wants, hints.volt
+IB2400040566#0	y nguyên	hsmttext	1626	4141	
+IB2400041536#0	y nguyên	hsmttext	3495	8192	
+IB2400043707#0	y nguyên	hsmttext	4252	8276	
+IB2400043707#1	y nguyên	hsmttext	4252	8276	
+IB2400044943#0	đổi tập top 30	hsmttext	5702	11912	hints.wants, hints.minPrime, hints.volt
+IB2400052694#0	y nguyên	hsmttext	5534	18948	
+IB2400052694#1	y nguyên	hsmttext	5534	18948	
+IB2400054276#0	đổi tập top 30	hsmttext	4935	11189	hints.freq, hints.maxFuel, hints.freqSilent
+IB2400058421#0	chỉ đổi ngoài top 30	hsmttext	1688	2486	hints.minPrime
+IB2400058723#0	đổi tập top 30	hsmttext	5897	11842	hints.comprReq, hints.wants
+IB2400058723#1	đổi thứ tự top 30	hsmttext	5897	11842	hints.wants
+IB2400060910#0	đổi tập top 30	hsmttext	4511	7589	auto, partsOnly, hints.comprReq, hints.volt, hints.madeRule
+IB2400061965#0	đổi tập top 30	hsmttext	5955	83403	hints.wants, hints.engineMakes
+IB2400062394#0	y nguyên	hsmttext	5973	343921	
+IB2400062394#1	chỉ đổi ngoài top 30	hsmttext	5973	343921	hints.phase
+IB2400062394#2	đổi tập top 30	hsmttext	5973	343921	hints.maxFuel, hints.maxFuel75, hints.volt
+IB2400062449#0	đổi tập top 30	hsmttext	5996	97252	hints.wants, hints.volt, hints.minPrime, hints.maxFuel, hints.maxFuel75
+IB2400063033#0	đổi tập top 30	hsmttext	5988	49613	sync, hints.wants, hints.volt, hints.minDisp, hints.minCyl, hints.maxFuel50, hints.compr, hints.comprReq
+IB2400064139#0	đổi tập top 30	hsmttext	5985	83027	hints.wants
+IB2400064176#0	đổi tập top 30	hsmttext	4949	37268	hints.ctrlMakes, hints.minPrime, hints.volt
+IB2400067035#0	đổi tập top 30	hsmttext	3143	26149	hints.wants, hints.phase, hints.volt, hints.minPrime
+IB2400067509#0	đổi tập top 30	hsmttext	5994	32374	hints.wants, hints.cylLayout, hints.maxDisp, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.compr, hints.comprReq
+IB2400073761#0	đổi tập top 30	hsmttext	3919	16969	origin, auto, gs, hints.wants
+IB2400073944#0	đổi tập top 30	hsmttext	4995	13377	hints.wants, hints.volt
+IB2400077583#0	đổi tập top 30	hsmttext	782	81084	hints.freq, hints.freqSilent, hints.wants
+IB2400078017#0	y nguyên	hsmttext	3742	18126	
+IB2400078716#0	đổi tập top 30	hsmttext	1910	26258	hints.freqSilent, hints.phase, hints.minPrime
+IB2400079896#0	đổi tập top 30	hsmttext	2672	12882	hints.volt
+IB2400085846#0	đổi tập top 30	hsmttext	4278	53980	hints.wants, hints.ctrlMakes, hints.phase, hints.minCyl, hints.cylExact, hints.minPrime, hints.maxFuel, hints.maxFuel75
+IB2400090868#0	đổi tập top 30	hsmttext	3852	11189	hints.freq, hints.maxFuel, hints.freqSilent
+IB2400095756#0	đổi tập top 30	hsmttext	3520	29088	hints.wants, hints.phase, hints.volt
+IB2400099464#0	y nguyên	hsmttext	2723	8832	sync, hints.comprReq
+IB2400100405#0	đổi tập top 30	hsmttext	5917	26540	sync, hints.wants, hints.trait, hints.freq, hints.phase
+IB2400101681#0	đổi tập top 30	hsmttext	4257	31637	hints.wants, hints.freq, hints.volt, hints.fuel, hints.maxFuel
+IB2400103308#0	đổi tập top 30	hsmttext	5992	77006	sync, hints.phase, hints.minDisp, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq, hints.wants
+IB2400104800#0	đổi tập top 30	hsmttext	5831	40186	hints.comprReq, hints.wants, hints.minPrime
+IB2400104884#0	y nguyên	hsmttext	1792	5551	
+IB2400104884#1	y nguyên	hsmttext	1792	5551	
+IB2400110579#0	y nguyên	hsmttext	1341	4707	
+IB2400111485#0	đổi thứ tự top 30	hsmttext	5941	40111	hints.wants, hints.freq, hints.volt, hints.madeRule, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.freqSilent
+IB2400111737#0	đổi tập top 30	hsmttext	5929	18016	hints.comprReq, hints.wants
+IB2400111794#0	đổi tập top 30	hsmttext	5958	106773	hints.phase, hints.volt, hints.minCyl, hints.maxFuel, hints.compr, hints.comprReq, hints.wants
+IB2400111929#0	chỉ đổi ngoài top 30	hsmttext	5986	38138	hints.comprReq, hints.volt
+IB2400113875#0	y nguyên	hsmttext	2452	3973	hints.cylLayout
+IB2400116021#0	đổi tập top 30	hsmttext	1070	135059	hints.ctrlMakes, hints.freqSilent, hints.phase, hints.wants, hints.volt
+IB2400116787#0	đổi tập top 30	hsmttext	5961	37868	hints.engineMakes, hints.cylLayout, hints.madeRule, hints.minDisp, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.compr
+IB2400116787#1	đổi tập top 30	hsmttext	5961	37868	hints.engineMakes, hints.cylLayout, hints.madeRule, hints.minDisp, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.compr
+IB2400120387#0	y nguyên	hsmttext	4286	12986	hints.comprReq
+IB2400121273#0	đổi tập top 30	hsmttext	5942	12828	hints.comprReq, hints.wants, hints.minDisp, hints.minCyl, hints.minPrime
+IB2400122312#0	y nguyên	hsmttext	5880	20255	
+IB2400122841#0	đổi tập top 30	hsmttext	4375	37524	hints.ctrlMakes, hints.volt, hints.minPrime
+IB2400125043#0	y nguyên	hsmttext	1808	144092	
+IB2400125924#0	đổi tập top 30	hsmttext	5998	76500	hints.maxFuel, hints.wants, hints.volt
+IB2400125924#1	đổi tập top 30	hsmttext	5998	76500	hints.maxFuel, hints.wants, hints.volt
+IB2400127023#0	đổi tập top 30	hsmttext	5979	75453	hints.wants, hints.phase, hints.minCyl, hints.maxFuel50, hints.volt
+IB2400129388#0	đổi tập top 30	hsmttext	3173	31843	hints.wants, hints.phase
+IB2400131610#0	đổi tập top 30	hsmttext	5984	26251	hints.wants
+IB2400133175#0	đổi tập top 30	hsmttext	5896	35142	hints.comprReq, hints.wants, hints.engineMakes, hints.maxFuel75
+IB2400133990#0	đổi tập top 30	hsmttext	2156	5835	hints.volt
+IB2400134652#0	đổi tập top 30	hsmttext	4340	8174	hints.comprReq, hints.wants, hints.engineMakes, hints.cylLayout, hints.minPrime, hints.maxFuel75
+IB2400139788#0	đổi tập top 30	hsmttext	2747	106518	hints.wants
+IB2400141856#0	y nguyên	hsmttext	5051	51369	
+IB2400144224#0	đổi tập top 30	hsmttext	5982	38943	hints.cylLayout, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq, hints.wants
+IB2400145438#0	đổi tập top 30	hsmttext	5983	35258	hints.wants, hints.fuel
+IB2400145438#1	đổi tập top 30	hsmttext	5983	35258	hints.wants, hints.cylLayout, hints.fuel, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.sizeNote
+IB2400146806#0	y nguyên	hsmttext	5168	8278	hints.comprReq, hints.volt, hints.madeRule
+IB2400152304#0	đổi tập top 30	hsmttext	5128	7024	hints.wants, hints.cylLayout, hints.minPrime
+IB2400153322#0	đổi tập top 30	hsmttext	5987	22848	sync, hints.volt, hints.minDisp, hints.minCyl, hints.maxFuel75, hints.compr, hints.comprReq
+IB2400155713#0	đổi tập top 30	hsmttext	1927	2955	hints.minDisp, hints.minPrime, hints.maxFuel
+IB2400156683#0	đổi tập top 30	hsmttext	5019	14617	hints.wants
+IB2400159665#0	đổi tập top 30	hsmttext	5807	19086	hints.comprReq, hints.wants, hints.cylLayout, hints.minPrime
+IB2400162597#0	đổi tập top 30	hsmttext	5973	18710	hints.wants
+IB2400164837#0	chỉ đổi ngoài top 30	hsmttext	5992	14819	sync, hints.wants, hints.madeRule
+IB2400167992#0	y nguyên	bidhist-thay	1629	1629	
+IB2400180911#0	đổi tập top 30	hsmttext	5988	30974	origin, auto, partsOnly, gs, hints.comprReq, hints.wants, hints.phase, hints.madeRule, hints.volt
+IB2400182235#0	đổi tập top 30	hsmttext	5998	42543	hints.comprReq, hints.wants, hints.minDisp, hints.maxFuel50
+IB2400183459#0	đổi tập top 30	hsmttext	1956	16252	hints.volt, hints.wants
+IB2400183966#0	y nguyên	hsmttext	1618	8427	
+IB2400184214#0	y nguyên	hsmttext	1902	330806	
+IB2400184214#1	y nguyên	hsmttext	1902	330806	
+IB2400184214#2	y nguyên	hsmttext	1902	330806	
+IB2400184214#3	y nguyên	hsmttext	1902	330806	
+IB2400185291#0	đổi tập top 30	hsmttext	3759	11424	hints.wants, hints.ctrlMakes, hints.volt, hints.fuel
+IB2400186078#0	đổi tập top 30	hsmttext	5969	549883	auto, sync, partsOnly, hints.wants, hints.madeRule, hints.minDisp, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.comprReq, hints.volt
+IB2400186078#1	đổi tập top 30	hsmttext	5969	549883	auto, sync, partsOnly, hints.wants, hints.cylLayout, hints.madeRule, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.comprReq, hints.volt
+IB2400191578#0	đổi tập top 30	hsmttext	5990	39031	auto, gs, hints.wants, hints.engineMakes, hints.cylLayout, hints.madeRule, hints.minCyl, hints.compr, hints.comprReq
+IB2400191798#0	đổi tập top 30	hsmttext	5982	23989	hints.comprReq, hints.wants, hints.ctrlMakes, hints.volt, hints.fuel, hints.minPrime
+IB2400200509#0	chỉ đổi ngoài top 30	hsmttext	1339	362704	hints.phase
+IB2400201825#0	đổi tập top 30	hsmttext	5968	30064	hints.wants, hints.volt
+IB2400202566#0	đổi tập top 30	hsmttext	3375	346514	hints.wants, hints.phase, hints.minPrime
+IB2400208175#0	y nguyên	hsmttext	5972	12205	hints.comprReq, hints.madeRule
+IB2400210643#0	y nguyên	hsmttext	1420	40422	
+IB2400213775#0	đổi tập top 30	hsmttext	909	3405	hints.volt, hints.minDisp
+IB2400215103#0	y nguyên	hsmttext	1118	3245	
+IB2400215103#1	y nguyên	hsmttext	1118	3245	
+IB2400216393#0	y nguyên	hsmttext	2054	6080	
+IB2400216847#0	đổi tập top 30	hsmttext	5828	19283	sync, hints.comprReq, hints.wants, hints.trait, hints.freq, hints.phase, hints.fuel, hints.minPrime, hints.maxFuel
+IB2400217107#0	y nguyên	hsmttext	1684	24070	hints.minPrime
+IB2400218348#0	đổi tập top 30	hsmttext	5937	46895	hints.engineMakes, hints.minDisp, hints.minCyl, hints.minPrime, hints.comprReq, hints.wants
+IB2400218348#1	đổi tập top 30	hsmttext	5937	46895	hints.engineMakes, hints.minDisp, hints.minCyl, hints.comprReq, hints.wants, hints.volt
+IB2400224420#0	đổi tập top 30	hsmttext	5995	73978	hints.engineMakes, hints.freq, hints.volt
+IB2400226406#0	đổi tập top 30	hsmttext	5991	23756	hints.volt, hints.minDisp, hints.compr, hints.comprReq
+IB2400229394#0	đổi tập top 30	hsmttext	4666	114993	origin, auto, gs, hints.wants, hints.engineMakes, hints.altMakes, hints.ctrlMakes, hints.fuel, hints.compr, hints.comprExact
+IB2400232266#0	y nguyên	bidhist-thay	372	372	
+IB2400232269#0	đổi tập top 30	hsmttext	3843	16011	hints.comprReq, hints.wants, hints.volt
+IB2400232891#0	y nguyên	hsmttext	1978	8193	
+IB2400233711#0	y nguyên	hsmttext	2079	6753	hints.minPrime
+IB2400234459#0	chỉ đổi ngoài top 30	hsmttext	2220	78085	hints.freq, hints.freqSilent
+IB2400236068#0	đổi tập top 30	hsmttext	5925	21428	sync, hints.comprReq, hints.wants, hints.phase, hints.maxDisp
+IB2400236068#1	đổi tập top 30	hsmttext	5925	21428	sync, hints.comprReq, hints.wants, hints.maxDisp
+IB2400237184#0	chỉ đổi ngoài top 30	hsmttext	5229	12624	hints.minDisp
+IB2400237184#1	chỉ đổi ngoài top 30	hsmttext	5229	12624	hints.minDisp
+IB2400238472#0	đổi tập top 30	hsmttext	2804	10060	hints.wants, hints.freq, hints.freqSilent, hints.phase, hints.volt
+IB2400238472#1	đổi tập top 30	hsmttext	2804	10060	hints.wants, hints.freq, hints.freqSilent, hints.phase, hints.volt
+IB2400238834#0	đổi tập top 30	hsmttext	5826	19371	sync, hints.comprReq, hints.wants, hints.volt, hints.maxDisp, hints.minCyl
+IB2400249622#0	đổi tập top 30	hsmttext	5991	24339	sync, hints.wants, hints.cylLayout, hints.minCyl, hints.maxFuel
+IB2400249622#1	đổi tập top 30	hsmttext	5991	24339	sync, hints.wants, hints.phase, hints.cylLayout, hints.minCyl, hints.maxFuel, hints.volt
+IB2400253545#0	y nguyên	hsmttext	113	2935	
+IB2400254417#0	y nguyên	hsmttext	3762	3821	hints.minPrime
+IB2400255232#0	đổi tập top 30	hsmttext	5952	99186	hints.wants, hints.minCyl, hints.maxFuel, hints.maxFuel75
+IB2400257256#0	đổi tập top 30	hsmttext	5230	27043	hints.wants, hints.minDisp, hints.maxFuel, hints.volt
+IB2400257900#0	đổi tập top 30	hsmttext	5983	12663	sync, hints.wants, hints.ctrlMakes
+IB2400258097#0	đổi tập top 30	hsmttext	2790	91934	hints.ctrlMakes, hints.minCyl, hints.minPrime, hints.compr, hints.wants
+IB2400258597#0	đổi tập top 30	hsmttext	3627	91416	hints.wants, hints.ctrlMakes, hints.volt, hints.cylExact, hints.comprExact
+IB2400265203#0	đổi tập top 30	hsmttext	5974	215557	hints.freq, hints.freqSilent, hints.phase, hints.minCyl, hints.minPrime, hints.volt, hints.sizeNote
+IB2400265203#1	đổi tập top 30	hsmttext	5974	215557	hints.freq, hints.freqSilent, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.volt
+IB2400265303#0	đổi tập top 30	hsmttext	5996	30203	origin, auto, gs, hints.engineMakes, hints.phase, hints.madeRule, hints.minCyl, hints.wants, hints.volt
+IB2400267274#0	y nguyên	hsmttext	1572	9292	
+IB2400267465#0	y nguyên	hsmttext	547	11188	hints.freq, hints.freqSilent, hints.wants
+IB2400268013#0	đổi tập top 30	hsmttext	5992	98112	hints.wants, hints.minCyl, hints.minPrime
+IB2400268027#0	chỉ đổi ngoài top 30	hsmttext	5985	135779	hints.wants, hints.minCyl, hints.maxFuel75
+IB2400270154#0	đổi tập top 30	hsmttext	5922	22662	hints.comprReq, hints.ctrlMakes, hints.maxFuel, hints.maxFuel75
+IB2400275648#0	đổi tập top 30	hsmttext	5980	25784	hints.comprReq, hints.engineMakes, hints.volt, hints.minPrime
+IB2400275648#1	y nguyên	hsmttext	5980	25784	hints.comprReq, hints.engineMakes, hints.volt
+IB2400282042#0	đổi tập top 30	hsmttext	5983	23919	hints.comprReq, hints.wants, hints.cylLayout
+IB2400285076#0	đổi tập top 30	hsmttext	2484	9883	hints.comprReq, hints.trait, hints.volt
+IB2400291063#0	đổi tập top 30	hsmttext	5954	21002	hints.comprReq, hints.cylLayout, hints.minDisp, hints.maxFuel, hints.maxFuel75, hints.wants
+IB2400296884#0	đổi tập top 30	hsmttext	5979	18017	hints.wants, hints.volt, hints.minDisp, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.compr, hints.comprReq
+IB2400298819#0	đổi tập top 30	hsmttext	5903	17047	hints.wants, hints.volt, hints.maxFuel, hints.maxFuel75, hints.maxFuel50
+IB2400299108#0	đổi tập top 30	hsmttext	3160	8491	hints.wants, hints.minDisp, hints.minPrime
+IB2400299108#1	đổi tập top 30	hsmttext	3160	8491	hints.wants, hints.minDisp, hints.minPrime
+IB2400299108#2	đổi tập top 30	hsmttext	3160	8491	hints.wants, hints.minDisp
+IB2400302943#0	chỉ đổi ngoài top 30	hsmttext	4446	29318	hints.comprReq, hints.phase, hints.fuel
+IB2400303471#0	đổi tập top 30	hsmttext	5867	33460	hints.wants
+IB2400311120#0	đổi tập top 30	hsmttext	5959	76869	hints.comprReq, hints.wants, hints.maxFuel75
+IB2400311120#1	đổi tập top 30	hsmttext	5959	76869	hints.comprReq, hints.wants, hints.maxFuel75
+IB2400311120#2	đổi tập top 30	hsmttext	5959	76869	hints.comprReq, hints.wants, hints.maxFuel75
+IB2400311290#0	y nguyên	hsmttext	1415	10731	
+IB2400313213#0	đổi tập top 30	hsmttext	5983	133146	sync, hints.wants, hints.ctrlMakes, hints.volt, hints.minPrime
+IB2400313681#0	đổi tập top 30	hsmttext	5959	38272	hints.engineMakes, hints.minDisp, hints.maxFuel, hints.maxFuel75, hints.comprReq, hints.wants
+IB2400313681#1	đổi tập top 30	hsmttext	5959	38272	hints.engineMakes, hints.minCyl, hints.maxFuel, hints.comprReq, hints.wants
+IB2400315025#0	đổi tập top 30	hsmttext	4311	10714	hints.wants
+IB2400316516#0	đổi tập top 30	hsmttext	2925	346588	hints.wants, hints.phase, hints.minPrime
+IB2400317224#0	y nguyên	hsmttext	5983	15505	hints.comprReq, hints.wants
+IB2400325367#0	y nguyên	hsmttext	5920	16722	hints.minPrime
+IB2400333602#0	đổi tập top 30	hsmttext	5540	11382	hints.comprReq, hints.wants, hints.volt, hints.minPrime
+IB2400333932#0	đổi thứ tự top 30	hsmttext	5957	13124	sync, hints.comprReq, hints.wants, hints.trait, hints.phase
+IB2400337082#0	y nguyên	hsmttext	2089	6753	hints.minPrime
+IB2400339967#0	đổi tập top 30	hsmttext	5848	23370	sync
+IB2400342554#0	đổi tập top 30	hsmttext	1616	40506	hints.wants
+IB2400344105#0	y nguyên	hsmttext	1923	3649	
+IB2400349459#0	đổi tập top 30	hsmttext	2349	68213	origin, auto, gs, hints.engineMakes, hints.ctrlMakes, hints.freq, hints.freqSilent, hints.wants
+IB2400349459#1	đổi tập top 30	hsmttext	2349	68213	origin, auto, gs, hints.engineMakes, hints.ctrlMakes, hints.freq, hints.freqSilent, hints.wants
+IB2400349459#2	đổi tập top 30	hsmttext	2349	68213	origin, auto, gs, hints.engineMakes, hints.ctrlMakes, hints.freq, hints.freqSilent, hints.wants
+IB2400349459#3	đổi tập top 30	hsmttext	2349	68213	origin, auto, gs, hints.engineMakes, hints.ctrlMakes, hints.freq, hints.freqSilent, hints.wants
+IB2400352866#0	đổi tập top 30	hsmttext	5999	25691	sync, hints.ctrlMakes, hints.volt, hints.minPrime, hints.maxFuel75, hints.maxFuel50, hints.wants
+IB2400355321#0	đổi tập top 30	hsmttext	5994	18935	hints.volt, hints.cylLayout, hints.maxDisp, hints.minCyl, hints.compr, hints.comprReq, hints.wants
+IB2400355810#0	y nguyên	hsmttext	4936	36867	hints.comprReq, hints.phase
+IB2400355977#0	đổi tập top 30	hsmttext	3046	10096	sync, hints.comprReq, hints.wants, hints.volt
+IB2400356423#0	đổi tập top 30	hsmttext	5992	18346	hints.wants
+IB2400362458#0	đổi tập top 30	hsmttext	5987	19893	hints.wants, hints.madeRule, hints.minDisp, hints.minPrime
+IB2400362865#0	đổi tập top 30	hsmttext	4301	54170	hints.ctrlMakes, hints.phase, hints.volt, hints.cylLayout, hints.fuel, hints.madeRule
+IB2400365165#0	đổi tập top 30	hsmttext	5878	12266	hints.wants, hints.volt, hints.fuel, hints.minDisp, hints.minPrime
+IB2400365165#1	đổi tập top 30	hsmttext	5878	12266	hints.comprReq, hints.wants, hints.fuel, hints.minDisp, hints.minPrime
+IB2400365763#0	đổi tập top 30	hsmttext	3015	7726	hints.wants
+IB2400366979#0	y nguyên	hsmttext	1014	5360	
+IB2400367041#0	đổi tập top 30	hsmttext	5981	22034	hints.wants, hints.volt, hints.minPrime
+IB2400367398#0	đổi tập top 30	hsmttext	4506	271597	origin, auto, gs
+IB2400367420#0	y nguyên	hsmttext	4913	10964	sync, hints.comprReq, hints.oemBan
+IB2400371783#0	đổi tập top 30	hsmttext	5981	13444	sync, hints.wants, hints.volt, hints.maxFuel
+IB2400377239#0	y nguyên	hsmttext	4128	5660	
+IB2400377239#1	đổi tập top 30	hsmttext	4128	5660	hints.volt
+IB2400377756#0	đổi tập top 30	hsmttext	5897	56996	hints.comprReq, hints.wants, hints.phase, hints.volt, hints.minPrime
+IB2400378609#0	y nguyên	hsmttext	4110	7811	hints.comprReq
+IB2400379144#0	đổi tập top 30	hsmttext	4249	8690	hints.wants, hints.phase
+IB2400382139#0	đổi tập top 30	hsmttext	5999	19865	hints.comprReq, hints.wants, hints.volt, hints.cylLayout, hints.minDisp, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.maxFuel50
+IB2400384429#0	y nguyên	hsmttext	1856	6272	hints.wants
+IB2400385050#0	đổi tập top 30	hsmttext	5992	54556	sync, hints.wants, hints.phase, hints.volt, hints.cylLayout, hints.maxDisp, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.compr, hints.comprReq
+IB2400389666#0	y nguyên	hsmttext	4080	14525	
+IB2400389856#0	đổi tập top 30	hsmttext	5176	14607	hints.wants, hints.ctrlModels, hints.maxFuel, hints.maxFuel75, hints.maxFuel50
+IB2400390611#0	đổi tập top 30	hsmttext	2562	4724	hints.volt
+IB2400391446#0	y nguyên	hsmttext	2963	7186	
+IB2400393855#0	y nguyên	hsmttext	1403	15372	
+IB2400410218#0	đổi tập top 30	hsmttext	5937	12215	hints.comprReq, hints.wants
+IB2400416979#0	đổi tập top 30	hsmttext	3522	7005	hints.wants, hints.volt
+IB2400424576#0	đổi tập top 30	hsmttext	5976	24729	hints.engineMakes, hints.volt, hints.madeRule, hints.wants
+IB2400426562#0	đổi tập top 30	hsmttext	4063	20311	hints.comprReq, hints.wants, hints.engineMakes, hints.volt
+IB2400427929#0	đổi thứ tự top 30	hsmttext	5998	79153	hints.wants, hints.engineMakes, hints.fuel, hints.madeRule, hints.minCyl, hints.compr
+IB2400427929#1	đổi tập top 30	hsmttext	5998	79153	hints.wants, hints.engineMakes, hints.fuel, hints.madeRule, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.compr, hints.sizeNote
+IB2400427929#2	đổi tập top 30	hsmttext	5998	79153	hints.wants, hints.engineMakes, hints.phase, hints.fuel, hints.madeRule, hints.maxDisp, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.compr
+IB2400427929#3	đổi tập top 30	hsmttext	5998	79153	hints.wants, hints.engineMakes, hints.volt, hints.fuel, hints.madeRule, hints.maxDisp, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.compr
+IB2400428063#0	đổi tập top 30	hsmttext	5979	375801	hints.comprReq, hints.wants
+IB2400428936#0	y nguyên	hsmttext	3383	4866	hints.minPrime
+IB2400429380#0	đổi tập top 30	hsmttext	5937	26859	hints.wants, hints.volt, hints.cylLayout, hints.minCyl
+IB2400429887#0	đổi tập top 30	hsmttext	5920	9363	hints.wants, hints.madeRule
+IB2400431781#0	y nguyên	hsmttext	1210	11507	
+IB2400432065#0	y nguyên	hsmttext	2324	25176	hints.minPrime
+IB2400433961#0	đổi tập top 30	hsmttext	5960	17634	hints.wants, hints.volt, hints.cylLayout
+IB2400433961#1	đổi tập top 30	hsmttext	5960	17634	hints.wants
+IB2400434949#0	đổi tập top 30	hsmttext	5990	29033	hints.comprReq, hints.minCyl, hints.wants
+IB2400438227#0	đổi tập top 30	hsmttext	5437	45000	hints.wants, hints.ctrlMakes, hints.phase
+IB2400438227#1	đổi tập top 30	hsmttext	5437	45000	hints.wants, hints.ctrlMakes, hints.volt
+IB2400439995#0	đổi tập top 30	hsmttext	5947	17370	hints.wants, hints.volt, hints.maxFuel, hints.maxFuel75, hints.maxFuel50
+IB2400440222#0	đổi tập top 30	hsmttext	2900	73612	origin, auto, gs, hints.wants
+IB2400440257#0	đổi thứ tự top 30	hsmttext	5934	10302	sync, hints.wants, hints.volt, hints.madeRule
+IB2400440445#0	đổi tập top 30	hsmttext	2694	3232	hints.wants, hints.minDisp, hints.minPrime
+IB2400440704#0	y nguyên	hsmttext	1347	6651	hints.comprReq
+IB2400440994#0	đổi tập top 30	hsmttext	5935	23811	hints.wants, hints.madeRule
+IB2400442989#0	y nguyên	hsmttext	4799	18397	hints.comprReq
+IB2400444280#0	đổi tập top 30	hsmttext	5364	10650	hints.wants, hints.volt, hints.madeRule
+IB2400446772#0	đổi tập top 30	hsmttext	5997	298851	hints.wants, hints.altMakes, hints.freq, hints.phase, hints.volt, hints.cylLayout, hints.fuel, hints.madeRule, hints.minCyl, hints.minPrime
+IB2400448320#0	đổi tập top 30	hsmttext	5143	37759	sync, hints.comprReq, hints.wants, hints.phase, hints.volt, hints.cylLayout, hints.cylExact
+IB2400448320#1	đổi điểm top 30	hsmttext	5143	37759	sync, hints.comprReq, hints.wants, hints.phase, hints.volt, hints.cylExact
+IB2400453053#0	chỉ đổi ngoài top 30	hsmttext	5665	165818	hints.comprReq, hints.wants, hints.ctrlMakes, hints.phase
+IB2400453359#0	đổi tập top 30	hsmttext	5970	21055	hints.comprReq, hints.wants, hints.volt
+IB2400453417#0	y nguyên	hsmttext	2349	237520	
+IB2400453417#1	y nguyên	hsmttext	2349	237520	
+IB2400457172#0	đổi tập top 30	hsmttext	5996	43700	sync, hints.wants, hints.engineMakes, hints.minDisp, hints.minCyl, hints.compr, hints.comprReq
+IB2400459339#0	đổi tập top 30	hsmttext	3229	7983	hints.wants
+IB2400459339#1	đổi tập top 30	hsmttext	3229	7983	hints.wants, hints.phase
+IB2400466201#0	đổi tập top 30	hsmttext	5995	24343	hints.engineMakes, hints.volt, hints.madeRule, hints.wants
+IB2400470041#0	đổi tập top 30	hsmttext	1530	81492	hints.phase
+IB2400470242#0	y nguyên	hsmttext	4269	4638	
+IB2400473260#0	đổi tập top 30	hsmttext	5997	38442	hints.wants, hints.cylLayout, hints.madeRule, hints.minCyl, hints.maxFuel50, hints.compr, hints.comprReq
+IB2400474549#0	đổi tập top 30	hsmttext	950	3664	hints.volt, hints.cylExact
+IB2400475109#0	đổi tập top 30	hsmttext	3798	55727	auto, sync, partsOnly, gs, hints.comprReq, hints.wants, hints.freq, hints.volt, hints.maxDisp
+IB2400475145#0	đổi tập top 30	hsmttext	5981	30131	hints.wants, hints.compr
+IB2400475145#1	đổi tập top 30	hsmttext	5981	30131	hints.wants, hints.cylLayout, hints.minCyl, hints.compr
+IB2400479497#0	đổi tập top 30	hsmttext	1506	49002	hints.freq, hints.minPrime
+IB2400481114#0	đổi tập top 30	hsmttext	4152	83329	hints.comprReq, hints.wants
+IB2400481610#0	đổi tập top 30	hsmttext	5981	91896	sync, hints.comprReq, hints.wants, hints.phase, hints.volt, hints.minPrime, hints.maxFuel50
+IB2400482562#0	đổi tập top 30	hsmttext	5991	21956	auto, partsOnly, hints.wants, hints.engineMakes, hints.volt, hints.madeRule
+IB2400484488#0	đổi tập top 30	hsmttext	4913	15942	sync, hints.wants, hints.volt
+IB2400487460#0	đổi tập top 30	hsmttext	5989	87292	hints.comprReq, hints.wants, hints.maxDisp, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.compr
+IB2400487460#1	đổi tập top 30	hsmttext	5989	87292	hints.wants, hints.cylLayout, hints.minDisp, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq
+IB2400487645#0	đổi tập top 30	hsmttext	5986	22025	sync, hints.wants, hints.minCyl, hints.minPrime, hints.maxFuel, hints.volt
+IB2400489270#0	đổi thứ tự top 30	hsmttext	5973	18991	sync, hints.wants, hints.engineMakes, hints.madeRule
+IB2400489361#0	đổi tập top 30	hsmttext	3599	12342	hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.maxFuel50
+IB2400491226#0	đổi tập top 30	hsmttext	3864	6821	hints.phase, hints.compr, hints.comprReq
+IB2400493077#0	y nguyên	hsmttext	5979	28470	hints.madeRule
+IB2400494037#0	đổi tập top 30	hsmttext	5906	69679	origin, auto, gs, hints.comprReq, hints.wants, hints.engineMakes, hints.madeRule, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.sizeNote, hints.volt
+IB2400494037#1	đổi tập top 30	hsmttext	5906	69679	origin, auto, gs, hints.wants, hints.engineMakes, hints.cylLayout, hints.madeRule, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.comprReq, hints.volt
+IB2400495088#0	đổi tập top 30	hsmttext	3719	13336	hints.comprReq, hints.wants, hints.freq, hints.volt, hints.minPrime, hints.freqSilent
+IB2400495407#0	đổi tập top 30	hsmttext	5992	19797	hints.wants, hints.madeRule, hints.minDisp, hints.minPrime
+IB2400495696#0	đổi tập top 30	hsmttext	5677	14877	hints.comprReq, hints.wants, hints.minDisp, hints.minPrime, hints.volt
+IB2400495696#1	đổi tập top 30	hsmttext	5677	14877	hints.comprReq, hints.wants, hints.cylLayout, hints.volt
+IB2400495696#2	đổi tập top 30	hsmttext	5677	14877	hints.wants, hints.minCyl, hints.volt
+IB2400496799#0	đổi tập top 30	hsmttext	5996	61418	hints.wants, hints.madeRule, hints.compr
+IB2400496799#1	đổi tập top 30	hsmttext	5996	61418	hints.wants, hints.volt, hints.madeRule, hints.compr, hints.comprReq
+IB2400497000#0	đổi tập top 30	hsmttext	5947	55763	hints.comprReq, hints.wants, hints.volt, hints.minCyl, hints.maxFuel, hints.maxFuel75
+IB2400497000#1	đổi tập top 30	hsmttext	5947	55763	hints.comprReq, hints.wants, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.volt
+IB2400497572#0	đổi tập top 30	hsmttext	5979	22481	hints.wants, hints.volt, hints.cylLayout, hints.maxDisp, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq
+IB2400503492#0	y nguyên	hsmttext	5928	13680	hints.comprReq, hints.madeRule
+IB2400508791#0	đổi tập top 30	hsmttext	5735	21877	hints.madeRule
+IB2400508791#1	đổi tập top 30	hsmttext	5735	21877	hints.madeRule
+IB2400509473#0	đổi tập top 30	hsmttext	5983	23326	origin, auto, gs, hints.engineMakes, hints.volt, hints.madeRule, hints.wants
+IB2400513782#0	đổi thứ tự top 30	hsmttext	5974	38747	hints.comprReq, hints.wants, hints.madeRule
+IB2400514548#0	đổi tập top 30	hsmttext	4997	5219	hints.phase
+IB2400514548#1	đổi tập top 30	hsmttext	4997	5219	hints.phase
+IB2400514548#2	đổi tập top 30	hsmttext	4997	5219	hints.phase, hints.volt
+IB2400514819#0	đổi tập top 30	hsmttext	5992	46979	origin, auto, sync, gs, hints.cylLayout, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.compr, hints.comprReq, hints.wants
+IB2400515309#0	đổi tập top 30	hsmttext	3303	38604	hints.ctrlMakes
+IB2400517601#0	đổi tập top 30	hsmttext	5589	248177	hints.comprReq, hints.wants, hints.engineMakes, hints.ctrlMakes, hints.freq, hints.phase, hints.fuel, hints.maxFuel50
+IB2400519662#0	y nguyên	hsmttext	951	19355	
+IB2400529458#0	y nguyên	hsmttext	5921	25670	hints.wants, hints.madeRule
+IB2400531851#0	đổi điểm top 30	hsmttext	5994	10718	hints.comprReq, hints.wants, hints.volt, hints.minCyl, hints.minPrime
+IB2400533348#0	đổi tập top 30	hsmttext	5995	23347	hints.engineMakes, hints.freq, hints.freqSilent, hints.phase, hints.volt, hints.madeRule, hints.maxFuel, hints.wants
+IB2400533611#0	chỉ đổi ngoài top 30	hsmttext	5949	14804	hints.comprReq, hints.freq, hints.cylLayout, hints.freqSilent
+IB2400536400#0	đổi tập top 30	hsmttext	2163	16833	hints.volt
+IB2400541628#0	đổi tập top 30	hsmttext	5958	9083	hints.wants, hints.engineMakes, hints.volt, hints.madeRule
+IB2400542354#0	đổi tập top 30	hsmttext	5994	10813	hints.volt, hints.cylLayout, hints.minDisp, hints.minPrime, hints.compr, hints.comprReq
+IB2400545050#0	đổi tập top 30	hsmttext	4170	11370	hints.comprReq, hints.wants, hints.maxFuel, hints.maxFuel75, hints.maxFuel50
+IB2400546306#0	y nguyên	hsmttext	3783	10681	
+IB2400551129#0	y nguyên	hsmttext	3674	4866	hints.minPrime
+IB2400557793#0	y nguyên	hsmttext	1692	2933	
+IB2400558775#0	y nguyên	hsmttext	5975	35879	
+IB2400559944#0	đổi tập top 30	hsmttext	1608	2478	hints.freq, hints.phase, hints.volt, hints.minPrime, hints.freqSilent
+IB2400560854#0	đổi tập top 30	hsmttext	5583	43996	hints.wants, hints.volt
+IB2400560982#0	đổi tập top 30	hsmttext	5999	30171	hints.madeRule, hints.minCyl, hints.volt
+IB2400560998#0	y nguyên	hsmttext	1468	30432	
+IB2400561834#0	đổi tập top 30	hsmttext	5990	31269	hints.madeRule, hints.minCyl
+IB2400562787#0	đổi tập top 30	hsmttext	5172	45445	hints.wants, hints.freq, hints.cylLayout, hints.maxFuel50
+IB2400563426#0	đổi tập top 30	hsmttext	5950	33560	hints.comprReq, hints.wants, hints.phase, hints.volt, hints.minDisp, hints.sizeNote
+IB2400563426#1	đổi tập top 30	hsmttext	5950	33560	hints.wants, hints.cylLayout, hints.minDisp, hints.minCyl, hints.sizeNote
+IB2400564384#0	đổi tập top 30	hsmttext	5976	22684	hints.wants, hints.comprExact
+IB2400573523#0	đổi tập top 30	hsmttext	5927	9149	sync, hints.comprReq, hints.wants, hints.ctrlMakes, hints.maxFuel75
+IB2400573714#0	đổi tập top 30	hsmttext	2614	9259	hints.minPrime, hints.wants
+IB2400577020#0	đổi tập top 30	hsmttext	2291	5052	origin, auto, gs, hints.volt
+IB2400577020#1	đổi tập top 30	hsmttext	2291	5052	origin, auto, gs, hints.volt
+IB2400577658#0	đổi tập top 30	hsmttext	4773	16633	hints.wants, hints.cylLayout, hints.minPrime
+IB2400584038#0	đổi tập top 30	hsmttext	1533	4005	hints.volt
+IB2400587900#0	đổi tập top 30	hsmttext	4649	10051	hints.wants, hints.volt
+IB2400589278#0	đổi điểm top 30	hsmttext	5948	17445	hints.wants
+IB2400589278#1	đổi điểm top 30	hsmttext	5948	17445	hints.wants
+IB2400589278#2	đổi tập top 30	hsmttext	5948	17445	hints.wants
+IB2400592848#0	đổi thứ tự top 30	hsmttext	5971	20138	hints.comprReq, hints.wants, hints.madeRule, hints.minPrime
+IB2400592848#1	đổi tập top 30	hsmttext	5971	20138	sync, hints.cylLayout, hints.fuel, hints.madeRule, hints.minDisp, hints.maxFuel, hints.compr, hints.comprReq, hints.wants
+IB2400595350#0	chỉ đổi ngoài top 30	hsmttext	4615	26730	hints.phase
+IB2400596787#0	chỉ đổi ngoài top 30	hsmttext	5248	12126	hints.comprReq, hints.freq, hints.cylLayout, hints.freqSilent
+IB2400602840#0	đổi tập top 30	hsmttext	5980	20303	hints.wants, hints.volt, hints.minDisp
+IB2400602840#1	đổi tập top 30	hsmttext	5980	20303	hints.wants, hints.volt, hints.minDisp
+IB2400606080#0	y nguyên	hsmttext	5959	21908	hints.volt
+IB2400607862#0	y nguyên	hsmttext	3640	10309	
+IB2400614433#0	y nguyên	hsmttext	1228	2569	
+IB2400614433#1	y nguyên	hsmttext	1228	2569	
+IB2400617546#0	đổi tập top 30	hsmttext	5994	105260	hints.comprReq, hints.wants, hints.engineMakes, hints.ctrlMakes, hints.phase, hints.fuel
+IB2500001551#0	đổi tập top 30	hsmttext	2210	19458	hints.wants, hints.minCyl
+IB2500007745#0	y nguyên	hsmttext	616	7972	
+IB2500007745#1	y nguyên	hsmttext	616	7972	
+IB2500007745#2	y nguyên	hsmttext	616	7972	
+IB2500007745#3	y nguyên	hsmttext	616	7972	
+IB2500008885#0	y nguyên	hsmttext	4523	5199	
+IB2500015269#0	đổi tập top 30	hsmttext	1486	85436	hints.ctrlMakes
+IB2500017038#0	đổi tập top 30	hsmttext	2965	10903	hints.wants, hints.volt
+IB2500021409#0	y nguyên	hsmttext	1963	18549	
+IB2500031588#0	đổi tập top 30	hsmttext	5939	28882	hints.volt, hints.wants
+IB2500031588#1	đổi tập top 30	hsmttext	5939	28882	hints.volt, hints.wants
+IB2500039578#0	đổi tập top 30	hsmttext	5981	52880	hints.wants, hints.trait, hints.fuel, hints.cylExact, hints.compr, hints.comprExact, hints.comprReq, hints.volt
+IB2500039578#1	đổi thứ tự top 30	hsmttext	5981	52880	hints.wants, hints.trait, hints.phase, hints.cylLayout, hints.fuel, hints.maxDisp, hints.minCyl, hints.cylExact, hints.compr, hints.comprExact, hints.sizeNote
+IB2500042107#0	đổi tập top 30	hsmttext	5957	31252	hints.wants, hints.volt
+IB2500056085#0	đổi tập top 30	hsmttext	5987	155145	sync, hints.wants, hints.engineMakes, hints.volt, hints.fuel
+IB2500057816#0	đổi tập top 30	hsmttext	3278	3034798	hints.wants, hints.freq, hints.phase, hints.fuel
+IB2500058119#0	đổi tập top 30	hsmttext	993	13391	hints.volt
+IB2500058119#1	đổi tập top 30	hsmttext	993	13391	hints.volt
+IB2500062950#0	y nguyên	bidhist-thay	5999	5999	
+IB2500062950#1	y nguyên	bidhist-thay	5999	5999	
+IB2500062950#2	y nguyên	bidhist-thay	5999	5999	
+IB2500065864#0	y nguyên	bidhist-thay	3348	3348	
+IB2500067556#0	đổi tập top 30	hsmttext	5055	5218	hints.phase, hints.volt
+IB2500067556#1	đổi tập top 30	hsmttext	5055	5218	hints.phase
+IB2500068145#0	đổi tập top 30	hsmttext	5999	40757	hints.cylLayout, hints.minDisp, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.compr, hints.comprReq, hints.wants
+IB2500068327#0	y nguyên	hsmttext	2941	11420	
+IB2500073242#0	đổi tập top 30	hsmttext	2854	71154	auto, partsOnly, hints.wants, hints.freq, hints.madeRule
+IB2500075505#0	y nguyên	bidhist-thay	1658	1658	
+IB2500075505#1	y nguyên	bidhist-thay	1658	1658	
+IB2500076938#0	đổi tập top 30	hsmttext	5994	38712	hints.comprReq, hints.wants, hints.phase, hints.volt, hints.minCyl, hints.minPrime
+IB2500084609#0	đổi tập top 30	hsmttext	5948	20259	auto, partsOnly, brand, hints.comprReq, hints.wants, hints.volt, hints.madeRule, hints.minDisp, hints.maxDisp, hints.minCyl, hints.minPrime
+IB2500089757#0	đổi tập top 30	hsmttext	5994	36029	hints.comprReq, hints.wants, hints.volt
+IB2500089757#1	đổi tập top 30	hsmttext	5994	36029	hints.comprReq, hints.wants, hints.volt
+IB2500089757#2	đổi tập top 30	hsmttext	5994	36029	hints.wants, hints.cylLayout, hints.minDisp, hints.minCyl, hints.maxFuel, hints.volt
+IB2500092506#0	y nguyên	hsmttext	5964	13181	sync, hints.wants, hints.phase
+IB2500102600#0	đổi tập top 30	hsmttext	5988	21503	sync, hints.comprReq, hints.wants, hints.trait, hints.freq, hints.freqSilent, hints.phase, hints.cylLayout, hints.fuel, hints.minDisp, hints.minCyl, hints.cylExact
+IB2500114642#0	chỉ đổi ngoài top 30	hsmttext	4519	15067	hints.minDisp
+IB2500114642#1	y nguyên	hsmttext	4519	15067	hints.volt, hints.minCyl
+IB2500114642#2	y nguyên	hsmttext	4519	15067	
+IB2500118115#0	đổi tập top 30	hsmttext	4575	10899	hints.wants, hints.cylLayout, hints.minDisp
+IB2500118275#0	đổi tập top 30	hsmttext	5980	78091	hints.wants, hints.engineMakes, hints.phase, hints.volt
+IB2500118283#0	đổi tập top 30	hsmttext	5996	78117	hints.wants, hints.engineMakes, hints.volt, hints.minCyl
+IB2500118294#0	đổi tập top 30	hsmttext	5996	78081	hints.wants, hints.engineMakes, hints.phase, hints.minCyl, hints.volt
+IB2500124299#0	đổi tập top 30	hsmttext	3808	13952	origin, auto, partsOnly, gs, hints.comprReq
+IB2500129189#0	đổi tập top 30	hsmttext	4683	11930	hints.wants, hints.maxFuel
+IB2500140108#0	y nguyên	hsmttext	1290	37611	
+IB2500140108#1	y nguyên	hsmttext	1290	37611	
+IB2500140108#2	y nguyên	hsmttext	1290	37611	
+IB2500140108#3	y nguyên	hsmttext	1290	37611	
+IB2500140418#0	đổi tập top 30	hsmttext	5988	21843	hints.wants, hints.volt, hints.maxDisp, hints.minCyl, hints.compr, hints.comprReq
+IB2500143055#0	đổi tập top 30	hsmttext	1988	84984	hints.freq, hints.volt, hints.minPrime
+IB2500144659#0	đổi điểm top 30	hsmttext	5378	14119	hints.volt
+IB2500152724#0	đổi tập top 30	hsmttext	4295	21729	hints.phase, hints.maxFuel, hints.sizeNote
+IB2500152724#1	đổi tập top 30	hsmttext	4295	21729	hints.phase, hints.maxFuel
+IB2500159012#0	đổi thứ tự top 30	hsmttext	5498	9452	hints.comprReq, hints.wants, hints.volt, hints.minPrime
+IB2500167533#0	đổi tập top 30	hsmttext	2357	9380	origin, auto, gs
+IB2500172970#0	y nguyên	hsmttext	1901	10878	
+IB2500172970#1	y nguyên	hsmttext	1901	10878	
+IB2500172970#2	y nguyên	hsmttext	1901	10878	
+IB2500172970#3	y nguyên	hsmttext	1901	10878	
+IB2500173287#0	y nguyên	hsmttext	3998	22169	
+IB2500173287#1	y nguyên	hsmttext	3998	22169	
+IB2500177469#0	đổi tập top 30	hsmttext	5947	29402	hints.wants, hints.volt, hints.minCyl, hints.minPrime
+IB2500177469#1	đổi tập top 30	hsmttext	5947	29402	hints.wants, hints.minCyl, hints.minPrime
+IB2500177769#0	y nguyên	hsmttext	4450	43394	sync, hints.comprReq
+IB2500187868#0	đổi tập top 30	hsmttext	2688	5902	hints.wants, hints.cylLayout
+IB2500189560#0	đổi điểm top 30	hsmttext	5991	26267	hints.comprReq, hints.wants, hints.engineMakes, hints.freq, hints.madeRule, hints.minCyl, hints.minPrime
+IB2500189675#0	đổi tập top 30	hsmttext	5965	52429	auto, partsOnly, hints.engineMakes, hints.wants, hints.volt
+IB2500189935#0	đổi tập top 30	hsmttext	5993	76083	hints.wants, hints.trait, hints.phase, hints.volt, hints.madeRule, hints.maxDisp, hints.minPrime, hints.compr, hints.comprReq
+IB2500198459#0	đổi tập top 30	hsmttext	5996	78891	origin, auto, sync, gs, hints.wants, hints.engineMakes, hints.phase, hints.cylLayout, hints.minDisp, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq
+IB2500198727#0	y nguyên	hsmttext	1258	7328	
+IB2500198948#0	đổi tập top 30	hsmttext	5993	23002	sync, hints.freq, hints.freqSilent, hints.cylLayout, hints.minCyl, hints.maxFuel, hints.compr, hints.comprReq, hints.wants, hints.volt
+IB2500206907#0	y nguyên	hsmttext	5952	18344	hints.minPrime
+IB2500211376#0	đổi tập top 30	hsmttext	5963	20826	auto, partsOnly, brand, hints.comprReq, hints.wants, hints.volt, hints.madeRule, hints.minDisp, hints.maxDisp, hints.minCyl
+IB2500219677#0	đổi tập top 30	hsmttext	5992	62344	hints.ctrlMakes, hints.maxFuel, hints.compr, hints.comprReq, hints.wants
+IB2500222084#0	đổi tập top 30	hsmttext	4709	13938	hints.minDisp, hints.minPrime
+IB2500235727#0	đổi tập top 30	hsmttext	5999	15842	hints.engineMakes, hints.volt, hints.madeRule, hints.minPrime, hints.maxFuel, hints.wants
+IB2500249901#0	đổi tập top 30	hsmttext	5950	17559	hints.comprReq, hints.wants, hints.volt, hints.madeRule
+IB2500249901#1	đổi tập top 30	hsmttext	5950	17559	hints.comprReq, hints.wants, hints.phase, hints.madeRule
+IB2500249932#0	đổi tập top 30	hsmttext	5998	11352	hints.comprReq, hints.wants, hints.volt, hints.compr
+IB2500257211#0	y nguyên	hsmttext	2668	15892	
+IB2500257276#0	đổi tập top 30	hsmttext	1650	103908	origin, auto, partsOnly, gs, hints.ctrlMakes, hints.madeRule, hints.wants
+IB2500258586#0	y nguyên	hsmttext	1548	86495	
+IB2500261097#0	đổi tập top 30	hsmttext	2456	3664	hints.wants
+IB2500266050#0	y nguyên	hsmttext	893	884	
+IB2500268545#0	đổi tập top 30	hsmttext	5054	169634	hints.wants, hints.freq, hints.phase, hints.volt, hints.fuel, hints.minPrime
+IB2500271331#0	đổi tập top 30	hsmttext	5947	451993	origin, auto, partsOnly, gs, hints.wants, hints.engineMakes, hints.cylLayout, hints.madeRule, hints.minCyl, hints.minPrime, hints.maxFuel, hints.compr, hints.comprReq, hints.volt
+IB2500271331#1	đổi tập top 30	hsmttext	5947	451993	origin, auto, brand, gs, hints.wants, hints.engineMakes, hints.cylLayout, hints.madeRule, hints.minCyl, hints.minPrime, hints.maxFuel, hints.compr, hints.comprReq, hints.volt
+IB2500271735#0	đổi tập top 30	hsmttext	5297	17840	sync, hints.wants, hints.cylExact
+IB2500279384#0	đổi tập top 30	hsmttext	5957	116227	hints.comprReq, hints.wants, hints.volt, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.compr
+IB2500280002#0	đổi tập top 30	hsmttext	5998	32577	sync, hints.madeRule, hints.minPrime, hints.comprReq, hints.wants
+IB2500280002#1	đổi tập top 30	hsmttext	5998	32577	sync, hints.madeRule, hints.minPrime, hints.comprReq, hints.wants, hints.volt
+IB2500280916#0	đổi tập top 30	hsmttext	5965	121598	hints.comprReq, hints.wants, hints.volt, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.compr
+IB2500281552#0	đổi tập top 30	hsmttext	4257	8917	hints.wants, hints.phase, hints.volt
+IB2500287209#0	đổi tập top 30	hsmttext	5994	11180	hints.fuel, hints.minDisp, hints.minCyl, hints.minPrime, hints.maxFuel, hints.comprReq, hints.wants
+IB2500287209#1	đổi tập top 30	hsmttext	5994	11180	hints.cylLayout, hints.fuel, hints.minDisp, hints.minPrime, hints.comprReq, hints.wants
+IB2500291421#0	y nguyên	hsmttext	4921	6165	
+IB2500302333#0	đổi tập top 30	hsmttext	5936	460385	hints.wants, hints.ctrlMakes, hints.volt, hints.fuel, hints.minPrime
+IB2500303497#0	y nguyên	hsmttext	643	11527	
+IB2500312373#0	đổi tập top 30	hsmttext	507	449753	hints.freq, hints.freqSilent, hints.phase, hints.minCyl, hints.maxFuel75, hints.wants, hints.volt
+IB2500314001#0	đổi tập top 30	hsmttext	5968	59955	sync, hints.engineMakes, hints.cylLayout, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq, hints.wants, hints.volt
+IB2500314401#0	đổi tập top 30	hsmttext	3962	903919	hints.comprReq, hints.maxFuel, hints.maxFuel75
+IB2500315839#0	y nguyên	hsmttext	5996	836276	hints.engineMakes, hints.freqSilent, hints.cylExact, hints.wants, hints.volt
+IB2500315839#1	đổi thứ tự top 30	hsmttext	5996	836276	hints.engineMakes, hints.freqSilent, hints.cylExact, hints.wants, hints.volt
+IB2500315839#2	đổi tập top 30	hsmttext	5996	836276	hints.engineMakes, hints.freqSilent, hints.cylExact, hints.wants, hints.volt
+IB2500315839#3	đổi tập top 30	hsmttext	5996	836276	hints.engineMakes, hints.freqSilent, hints.cylExact, hints.wants, hints.volt
+IB2500323621#0	đổi tập top 30	hsmttext	5933	554697	hints.cylLayout, hints.maxDisp, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq, hints.wants
+IB2500327119#0	đổi tập top 30	hsmttext	5924	36126	sync, hints.wants, hints.maxFuel
+IB2500327119#1	đổi tập top 30	hsmttext	5924	36126	sync, hints.wants, hints.maxFuel
+IB2500327119#2	đổi tập top 30	hsmttext	5924	36126	sync, hints.wants, hints.cylLayout
+IB2500327119#3	đổi tập top 30	hsmttext	5924	36126	sync, hints.wants, hints.cylLayout, hints.minCyl, hints.maxFuel
+IB2500331496#0	đổi tập top 30	hsmttext	471	17854	hints.volt
+IB2500336823#0	đổi tập top 30	hsmttext	5977	17945	hints.comprReq, hints.wants, hints.volt
+IB2500337345#0	đổi tập top 30	hsmttext	5993	62481	hints.wants, hints.ctrlMakes, hints.compr, hints.comprReq
+IB2500337925#0	đổi tập top 30	hsmttext	5920	36507	hints.comprReq, hints.wants, hints.engineMakes, hints.cylLayout, hints.maxFuel, hints.compr
+IB2500337925#1	đổi tập top 30	hsmttext	5920	36507	hints.wants, hints.engineMakes, hints.minPrime, hints.compr
+IB2500342833#0	đổi tập top 30	hsmttext	5925	22174	hints.comprReq, hints.wants, hints.volt, hints.madeRule, hints.minCyl
+IB2500344346#0	đổi tập top 30	hsmttext	5887	2287723	hints.wants, hints.minPrime
+IB2500344830#0	đổi tập top 30	hsmttext	1092	19875	hints.freqSilent
+IB2500351271#0	y nguyên	hsmttext	1542	39615	
+IB2500360231#0	đổi thứ tự top 30	hsmttext	5992	38146	sync, hints.comprReq, hints.wants, hints.phase, hints.volt, hints.compr
+IB2500360458#0	đổi tập top 30	hsmttext	5976	11756	auto, partsOnly, gs, hints.wants, hints.freq, hints.volt, hints.madeRule, hints.maxFuel75, hints.freqSilent
+IB2500363177#0	đổi tập top 30	hsmttext	5995	27566	hints.cylLayout, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq, hints.wants
+IB2500363403#0	y nguyên	hsmttext	3172	25139	
+IB2500363751#0	y nguyên	hsmttext	5987	37982	hints.freq, hints.freqSilent
+IB2500363751#1	chỉ đổi ngoài top 30	hsmttext	5987	37982	hints.freq, hints.freqSilent
+IB2500363751#2	chỉ đổi ngoài top 30	hsmttext	5987	37982	hints.freq, hints.freqSilent
+IB2500363751#3	chỉ đổi ngoài top 30	hsmttext	5987	37982	hints.freq, hints.freqSilent
+IB2500364714#0	đổi thứ tự top 30	hsmttext	5965	32124	sync, hints.comprReq, hints.wants, hints.volt
+IB2500371475#0	đổi tập top 30	hsmttext	5981	40059	hints.ctrlMakes, hints.madeRule
+IB2500372309#0	đổi thứ tự top 30	hsmttext	3185	10748	hints.wants, hints.phase, hints.volt
+IB2500376934#0	đổi tập top 30	hsmttext	5993	63475	hints.minCyl, hints.maxFuel50, hints.wants
+IB2500380933#0	y nguyên	hsmttext	2553	19939	hints.minPrime
+IB2500381511#0	đổi tập top 30	hsmttext	5996	24324	sync, hints.wants, hints.freq, hints.freqSilent, hints.phase, hints.cylLayout, hints.fuel, hints.minDisp, hints.minCyl, hints.cylExact, hints.maxFuel, hints.compr, hints.comprExact
+IB2500385135#0	đổi tập top 30	hsmttext	5078	18959	hints.wants, hints.freq, hints.volt, hints.cylExact, hints.maxFuel, hints.maxFuel75
+IB2500385135#1	đổi tập top 30	hsmttext	5078	18959	hints.wants, hints.freq, hints.volt, hints.minCyl, hints.cylExact, hints.maxFuel, hints.maxFuel75
+IB2500386288#0	y nguyên	hsmttext	1842	7516	
+IB2500386288#1	y nguyên	hsmttext	1842	7516	
+IB2500386455#0	y nguyên	hsmttext	5928	20237	hints.comprReq, hints.wants, hints.madeRule, hints.minPrime
+IB2500386628#0	đổi tập top 30	hsmttext	5825	14511	auto, partsOnly, hints.wants, hints.phase, hints.madeRule
+IB2500390999#0	đổi tập top 30	hsmttext	5985	69401	sync, hints.cylLayout, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq, hints.wants, hints.volt
+IB2500393358#0	y nguyên	hsmttext	5781	20977	hints.freq, hints.freqSilent
+IB2500393358#1	chỉ đổi ngoài top 30	hsmttext	5781	20977	hints.freq, hints.freqSilent
+IB2500393358#2	chỉ đổi ngoài top 30	hsmttext	5781	20977	hints.freq, hints.freqSilent
+IB2500394492#0	đổi thứ tự top 30	hsmttext	4647	10120	sync, hints.wants, hints.compr
+IB2500394492#1	đổi thứ tự top 30	hsmttext	4647	10120	sync, hints.wants, hints.compr
+IB2500395874#0	đổi tập top 30	hsmttext	3846	14718	hints.volt
+IB2500400828#0	đổi tập top 30	hsmttext	3116	34208	auto, partsOnly, hints.volt
+IB2500402318#0	y nguyên	hsmttext	5870	13117	hints.comprReq
+IB2500403212#0	đổi tập top 30	hsmttext	5997	21588	hints.comprReq, hints.volt, hints.minCyl, hints.wants
+IB2500403535#0	đổi tập top 30	hsmttext	5905	46512	hints.wants, hints.volt
+IB2500403535#1	đổi tập top 30	hsmttext	5905	46512	hints.wants
+IB2500405459#0	đổi tập top 30	hsmttext	5986	42814	auto, sync, gs, hints.engineMakes, hints.volt, hints.cylLayout, hints.madeRule, hints.maxDisp, hints.minCyl, hints.cylExact, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.compr, hints.comprReq, hints.wants
+IB2500410768#0	đổi tập top 30	hsmttext	5942	53682	hints.comprReq, hints.wants, hints.madeRule, hints.volt
+IB2500410768#1	đổi tập top 30	hsmttext	5942	53682	hints.comprReq, hints.wants, hints.phase, hints.madeRule, hints.maxFuel, hints.volt
+IB2500410768#2	đổi tập top 30	hsmttext	5942	53682	hints.comprReq, hints.wants, hints.phase, hints.madeRule, hints.maxFuel, hints.volt
+IB2500410852#0	y nguyên	hsmttext	1697	10227	
+IB2500415487#0	đổi tập top 30	hsmttext	5986	91214	hints.comprReq, hints.maxFuel75, hints.volt
+IB2500415487#1	đổi tập top 30	hsmttext	5986	91214	hints.comprReq, hints.maxFuel75, hints.volt
+IB2500416364#0	đổi tập top 30	hsmttext	5991	67254	hints.wants, hints.engineMakes, hints.trait, hints.phase, hints.volt, hints.madeRule, hints.maxFuel
+IB2500419471#0	đổi tập top 30	hsmttext	5968	54253	hints.wants, hints.cylLayout, hints.madeRule, hints.minCyl, hints.compr, hints.comprReq, hints.volt
+IB2500422009#0	đổi tập top 30	hsmttext	5952	34293	origin, auto, gs, hints.engineMakes, hints.phase, hints.cylLayout, hints.madeRule, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq, hints.wants, hints.volt
+IB2500430242#0	chỉ đổi ngoài top 30	hsmttext	1691	5520	hints.phase, hints.minPrime
+IB2500432527#0	đổi tập top 30	hsmttext	5990	22353	hints.wants, hints.engineMakes, hints.cylLayout
+IB2500438703#0	đổi tập top 30	hsmttext	5131	23757	hints.madeRule
+IB2500442970#0	đổi tập top 30	hsmttext	5994	26500	hints.cylLayout, hints.minDisp, hints.minCyl, hints.minPrime, hints.maxFuel75, hints.maxFuel50, hints.compr, hints.comprReq, hints.wants
+IB2500448140#0	đổi tập top 30	hsmttext	5974	21942	sync, hints.comprReq, hints.wants, hints.ctrlMakes, hints.cylLayout, hints.minPrime, hints.maxFuel
+IB2500459891#0	chỉ đổi ngoài top 30	hsmttext	5990	13389	hints.comprReq, hints.wants, hints.volt, hints.madeRule
+IB2500460613#0	đổi thứ tự top 30	hsmttext	5989	57867	auto, gs, hints.comprReq, hints.wants, hints.freq, hints.volt, hints.cylLayout, hints.madeRule, hints.minDisp, hints.minCyl, hints.minPrime
+IB2500460613#1	đổi tập top 30	hsmttext	5989	57867	auto, gs, hints.wants, hints.freq, hints.madeRule
+IB2500460613#2	đổi thứ tự top 30	hsmttext	5989	57867	auto, gs, hints.comprReq, hints.wants, hints.freq, hints.madeRule, hints.maxFuel, hints.maxFuel75, hints.volt
+IB2500462306#0	chỉ đổi ngoài top 30	hsmttext	5958	21863	hints.comprReq, hints.wants, hints.madeRule, hints.minPrime
+IB2500464050#0	đổi tập top 30	hsmttext	5481	12151	hints.comprReq, hints.wants, hints.phase, hints.cylLayout, hints.minDisp, hints.minPrime
+IB2500465111#0	đổi tập top 30	hsmttext	5964	25027	hints.comprReq, hints.wants, hints.minPrime
+IB2500471911#0	đổi điểm top 30	hsmttext	5970	14574	hints.comprReq, hints.wants, hints.volt
+IB2500472394#0	y nguyên	hsmttext	3752	17265	
+IB2500472655#0	y nguyên	hsmttext	3184	16047	
+IB2500473200#0	y nguyên	hsmttext	5076	11346	sync, hints.comprReq, hints.cylLayout
+IB2500474495#0	y nguyên	hsmttext	5940	24987	
+IB2500474803#0	đổi tập top 30	hsmttext	4470	19938	hints.wants
+IB2500476713#0	đổi thứ tự top 30	hsmttext	5978	22288	sync, hints.comprReq, hints.wants, hints.freq, hints.volt, hints.maxFuel50
+IB2500480924#0	đổi tập top 30	hsmttext	5994	96590	hints.wants, hints.volt, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.maxFuel50
+IB2500483608#0	đổi điểm top 30	hsmttext	5999	22298	hints.comprReq, hints.wants, hints.volt
+IB2500498271#0	đổi tập top 30	hsmttext	5997	16729	hints.wants, hints.cylLayout, hints.madeRule, hints.minDisp, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq
+IB2500498331#0	đổi tập top 30	hsmttext	5990	14147	hints.volt, hints.cylLayout, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq, hints.wants
+IB2500500319#0	đổi tập top 30	hsmttext	5962	43879	auto, gs, hints.engineMakes, hints.phase, hints.cylLayout, hints.madeRule, hints.minDisp, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75
+IB2500500319#1	đổi tập top 30	hsmttext	5962	43879	auto, gs, hints.comprReq, hints.engineMakes, hints.cylLayout, hints.madeRule, hints.minDisp, hints.minCyl, hints.maxFuel, hints.maxFuel75
+IB2500503506#0	y nguyên	hsmttext	3183	5606	hints.minPrime
+IB2500512614#0	y nguyên	hsmttext	5892	15535	hints.madeRule
+IB2500512614#1	y nguyên	hsmttext	5892	15535	hints.comprReq, hints.madeRule
+IB2500514971#0	y nguyên	hsmttext	4670	12258	hints.wants
+IB2500531255#0	đổi thứ tự top 30	hsmttext	5990	42877	hints.comprReq, hints.wants, hints.freq, hints.volt, hints.madeRule, hints.compr
+IB2500531255#1	đổi tập top 30	hsmttext	5990	42877	hints.wants, hints.freq, hints.phase, hints.madeRule, hints.minDisp, hints.compr, hints.comprReq
+IB2500532997#0	đổi tập top 30	hsmttext	5961	24459	hints.engineMakes, hints.cylLayout, hints.madeRule, hints.minDisp, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq
+IB2500533266#0	đổi tập top 30	hsmttext	5989	27412	auto, partsOnly, gs, hints.comprReq, hints.wants, hints.altMakes, hints.freq, hints.volt, hints.madeRule, hints.freqSilent
+IB2500533266#1	đổi tập top 30	hsmttext	5989	27412	auto, partsOnly, gs, hints.wants, hints.altMakes, hints.freq, hints.cylLayout, hints.madeRule, hints.minDisp, hints.minCyl, hints.comprReq, hints.freqSilent
+IB2500536474#0	đổi tập top 30	hsmttext	5967	18420	hints.comprReq, hints.wants, hints.volt
+IB2500553750#0	y nguyên	hsmttext	2832	16729	
+IB2500569560#0	đổi tập top 30	hsmttext	2683	61094	hints.wants, hints.freq, hints.freqSilent, hints.phase, hints.volt, hints.minDisp
+IB2500570880#0	đổi tập top 30	hsmttext	5997	11321	sync, hints.comprReq, hints.wants, hints.engineMakes, hints.freq, hints.volt, hints.madeRule, hints.maxDisp, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.compr, hints.freqSilent
+IB2500571943#0	đổi tập top 30	hsmttext	5989	115662	sync, hints.phase, hints.cylLayout, hints.minCyl, hints.compr, hints.comprReq, hints.wants
+IB2500573995#0	đổi tập top 30	hsmttext	5960	34656	auto, gs, hints.wants, hints.engineMakes, hints.freq, hints.freqSilent, hints.cylLayout, hints.madeRule, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq, hints.volt
+IB2500597081#0	đổi tập top 30	hsmttext	5979	34553	sync, hints.madeRule, hints.maxFuel50, hints.compr, hints.comprReq, hints.volt
+IB2500597081#1	đổi tập top 30	hsmttext	5979	34553	sync, hints.comprReq, hints.madeRule, hints.maxFuel50, hints.compr
+IB2500598824#0	đổi tập top 30	hsmttext	5883	429339	hints.engineMakes, hints.ctrlMakes, hints.freq, hints.phase, hints.volt, hints.minPrime, hints.sizeNote
+IB2500598824#1	đổi tập top 30	hsmttext	5883	429339	hints.engineMakes, hints.ctrlMakes, hints.freq, hints.phase, hints.volt, hints.minPrime, hints.sizeNote
+IB2500598824#2	đổi tập top 30	hsmttext	5883	429339	hints.engineMakes, hints.ctrlMakes, hints.freq, hints.minPrime, hints.volt, hints.sizeNote
+IB2500600028#0	y nguyên	hsmttext	4205	10357	
+IB2500611943#0	đổi tập top 30	hsmttext	3789	6325	hints.comprReq, hints.wants, hints.madeRule
+IB2500626302#0	đổi thứ tự top 30	hsmttext	5987	16558	sync, hints.comprReq, hints.wants, hints.volt, hints.madeRule, hints.maxFuel
+IB2600006758#0	đổi tập top 30	hsmttext	1810	159458	hints.freq, hints.minPrime
+IB2600020985#0	đổi tập top 30	hsmttext	5980	98803	hints.comprReq, hints.wants, hints.engineMakes, hints.altMakes, hints.volt
+IB2600027562#0	đổi tập top 30	hsmttext	5942	179600	hints.wants, hints.volt, hints.minPrime
+IB2600027651#0	đổi tập top 30	hsmttext	5957	424914	hints.engineMakes, hints.ctrlMakes, hints.minPrime, hints.wants, hints.sizeNote
+IB2600027651#1	đổi tập top 30	hsmttext	5957	424914	hints.engineMakes, hints.ctrlMakes, hints.minPrime, hints.wants, hints.sizeNote
+IB2600041157#0	đổi điểm top 30	hsmttext	3691	13834	hints.wants
+IB2600046158#0	đổi tập top 30	hsmttext	5975	22591	origin, auto, gs, hints.phase, hints.minCyl, hints.volt
+IB2600046158#1	đổi tập top 30	hsmttext	5975	22591	origin, auto, gs, hints.minCyl
+IB2600064877#0	đổi tập top 30	hsmttext	306	502860	hints.freq, hints.freqSilent, hints.phase, hints.minCyl, hints.wants, hints.sizeNote
+IB2600064877#1	đổi tập top 30	hsmttext	306	502860	hints.freq, hints.freqSilent, hints.phase, hints.minCyl, hints.wants, hints.sizeNote
+IB2600064878#0	đổi tập top 30	hsmttext	414	406045	hints.freq, hints.freqSilent, hints.phase, hints.minCyl, hints.maxFuel75, hints.wants
+IB2600072892#0	đổi tập top 30	hsmttext	5999	12736	hints.wants
+IB2600075436#0	y nguyên	hsmttext	4810	17973	hints.madeRule
+IB2600075436#1	chỉ đổi ngoài top 30	hsmttext	4810	17973	hints.madeRule
+IB2600083151#0	đổi tập top 30	hsmttext	5993	542730	origin, auto, partsOnly, gs, hints.madeRule, hints.cylExact, hints.compr, hints.comprExact, hints.wants
+IB2600083151#1	đổi tập top 30	hsmttext	5993	542730	origin, auto, partsOnly, gs, hints.madeRule, hints.cylExact, hints.compr, hints.comprExact, hints.wants
+IB2600089010#0	y nguyên	hsmttext	2442	7371	
+IB2600092758#0	đổi tập top 30	hsmttext	5377	90718	hints.comprReq, hints.wants, hints.engineMakes, hints.altMakes, hints.volt
+IB2600098464#0	đổi tập top 30	hsmttext	5019	522677	origin, auto, gs, hints.wants, hints.freq, hints.sizeNote
+IB2600098464#1	đổi tập top 30	hsmttext	5019	522677	origin, auto, gs, hints.wants, hints.freq, hints.sizeNote
+IB2600112737#0	đổi tập top 30	hsmttext	4330	17973	hints.madeRule, hints.maxFuel, hints.maxFuel75
+IB2600112737#1	chỉ đổi ngoài top 30	hsmttext	4330	17973	hints.madeRule, hints.minPrime, hints.maxFuel, hints.maxFuel75
+IB2600116950#0	đổi tập top 30	hsmttext	3360	13031	hints.madeRule
+IB2600118095#0	đổi tập top 30	hsmttext	3042	8420	hints.wants, hints.minPrime
+IB2600152962#0	y nguyên	hsmttext	855	8954	
+IB2600164177#0	đổi tập top 30	hsmttext	5998	61113	sync, hints.wants, hints.cylLayout, hints.minCyl
+IB2600164177#1	đổi tập top 30	hsmttext	5998	61113	sync, hints.wants, hints.cylLayout, hints.minCyl, hints.maxFuel, hints.comprReq, hints.volt
+IB2600173566#0	đổi điểm top 30	hsmttext	4954	19921	hints.wants
+IB2600184587#0	đổi tập top 30	hsmttext	5996	639388	sync, hints.comprReq, hints.maxFuel50, hints.wants
+IB2600184876#0	đổi tập top 30	hsmttext	5996	35563	hints.comprReq, hints.cylLayout, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.wants
+IB2600192365#0	đổi tập top 30	hsmttext	5998	14550	hints.phase, hints.cylLayout, hints.minDisp, hints.minCyl, hints.cylExact, hints.minPrime, hints.compr, hints.comprExact, hints.wants
+IB2600194231#0	đổi tập top 30	hsmttext	5627	43512	sync, hints.wants, hints.ctrlMakes, hints.volt
+IB2600219527#0	đổi tập top 30	hsmttext	5578	26929	origin, auto, partsOnly, gs, hints.wants, hints.phase, hints.madeRule, hints.cylExact
+IB2600219527#1	đổi tập top 30	hsmttext	5578	26929	origin, auto, partsOnly, gs, hints.wants, hints.madeRule, hints.cylExact
+IB2600225281#0	đổi tập top 30	hsmttext	5981	14147	hints.comprReq, hints.wants, hints.volt, hints.cylLayout, hints.minPrime, hints.maxFuel, hints.maxFuel75
+IB2600229874#0	đổi tập top 30	hsmttext	3458	8637	hints.volt, hints.minPrime
+IB2600245437#0	đổi tập top 30	hsmttext	5959	47907	hints.engineMakes, hints.volt
+IB2600245437#1	đổi tập top 30	hsmttext	5959	47907	hints.engineMakes, hints.volt
+IB2600248328#0	đổi tập top 30	hsmttext	1550	3536	hints.wants, hints.minPrime
+IB2600252022#0	y nguyên	hsmttext	4188	16591	
+IB2600252436#0	đổi tập top 30	hsmttext	5954	18013	hints.maxFuel75, hints.maxFuel50, hints.wants
+IB2600253287#0	đổi tập top 30	hsmttext	5996	20902	sync, hints.engineMakes, hints.minPrime, hints.maxFuel75, hints.wants
+IB2600260970#0	đổi tập top 30	hsmttext	5992	22225	hints.comprReq, hints.wants, hints.volt
+IB2600278676#0	đổi tập top 30	hsmttext	5962	30744	auto, partsOnly, hints.wants, hints.phase, hints.volt, hints.madeRule
+IB2600280799#0	đổi tập top 30	hsmttext	5997	64639	hints.phase, hints.minCyl, hints.wants, hints.volt
+IB2600282153#0	đổi tập top 30	hsmttext	2886	48042	hints.volt, hints.minPrime
+IB2600300483#0	y nguyên	hsmttext	3887	244521	
+IB2600300483#1	y nguyên	hsmttext	3887	244521	
+IB2600300483#2	y nguyên	hsmttext	3887	244521	
+IB2600300483#3	y nguyên	hsmttext	3887	244521	
+IB2600307179#0	đổi tập top 30	hsmttext	5960	86179	hints.freqSilent, hints.madeRule, hints.compr, hints.comprReq, hints.wants
+IB2600307179#1	đổi tập top 30	hsmttext	5960	86179	hints.freqSilent, hints.madeRule, hints.compr, hints.wants
+IB2600308125#0	y nguyên	hsmttext	4058	16869	hints.fuel, hints.madeRule
+IB2600309163#0	đổi tập top 30	hsmttext	5993	100744	hints.phase, hints.cylLayout, hints.minCyl, hints.minPrime, hints.compr, hints.comprReq, hints.wants
+IB2600313010#0	đổi điểm top 30	hsmttext	5318	29593	sync, hints.wants, hints.minPrime
+IB2600315904#0	đổi tập top 30	hsmttext	5846	20615	hints.volt
+IB2600321165#0	y nguyên	hsmttext	1449	1882	
+IB2600327742#0	y nguyên	bidhist-thay	2188	2188	
+IB2600327799#0	đổi tập top 30	hsmttext	5996	28419	hints.phase, hints.madeRule, hints.minDisp, hints.minCyl, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.volt
+IB2600327799#1	chỉ đổi ngoài top 30	hsmttext	5996	28419	hints.madeRule, hints.minPrime
+IB2600327799#2	y nguyên	hsmttext	5996	28419	hints.madeRule
+IB2600341462#0	đổi tập top 30	hsmttext	5987	871549	hints.freq, hints.freqSilent, hints.minPrime, hints.maxFuel75, hints.maxFuel50, hints.wants, hints.volt
+IB2600341462#1	đổi tập top 30	hsmttext	5987	871549	hints.freq, hints.freqSilent, hints.minPrime, hints.maxFuel75, hints.maxFuel50, hints.wants
+IB2600341462#2	đổi tập top 30	hsmttext	5987	871549	hints.freq, hints.freqSilent, hints.minPrime, hints.maxFuel75, hints.maxFuel50, hints.wants, hints.volt
+IB2600343070#0	đổi tập top 30	hsmttext	1293	38428	hints.engineMakes, hints.phase, hints.minPrime
+IB2600347583#0	đổi tập top 30	hsmttext	5984	34529	origin, auto, partsOnly, gs, hints.wants
+IB2600350175#0	đổi tập top 30	hsmttext	5991	72523	origin, auto, partsOnly, gs, hints.ctrlMakes, hints.cylLayout, hints.madeRule, hints.minDisp, hints.minCyl, hints.cylExact, hints.maxFuel, hints.maxFuel75, hints.compr, hints.comprReq, hints.wants
+IB2600350338#0	đổi tập top 30	hsmttext	5940	12059	hints.wants, hints.cylLayout, hints.madeRule, hints.minPrime
+IB2600365013#0	y nguyên	hsmttext	5805	19091	
+IB2600374560#0	y nguyên	hsmttext	2624	9152	hints.minDisp, hints.minCyl
+IB2600392438#0	đổi tập top 30	hsmttext	5916	32031	auto, partsOnly, hints.wants, hints.phase, hints.volt, hints.madeRule
+IB2600395994#0	đổi tập top 30	hsmttext	5991	40203	hints.wants, hints.oemBan, hints.volt, hints.cylLayout, hints.madeRule, hints.minDisp, hints.maxFuel, hints.maxFuel75, hints.maxFuel50, hints.compr, hints.comprReq
+IB2600419125#0	đổi tập top 30	hsmttext	4647	976199	hints.comprReq, hints.wants, hints.minDisp, hints.maxFuel
+IB2600429093#0	y nguyên	bidhist-thay	5991	5991	
+IB2600434462#0	đổi tập top 30	hsmttext	5967	23531	hints.cylLayout, hints.minDisp, hints.minCyl, hints.minPrime, hints.maxFuel50, hints.compr, hints.comprReq, hints.wants
+IB2600437361#0	đổi thứ tự top 30	hsmttext	5044	18640	origin, auto, partsOnly, gs, hints.madeRule
+IB2600437361#1	đổi tập top 30	hsmttext	5044	18640	origin, auto, partsOnly, gs, hints.madeRule, hints.minPrime
+IB2600437361#2	đổi tập top 30	hsmttext	5044	18640	origin, auto, partsOnly, gs, hints.madeRule
+IB2600438484#0	đổi tập top 30	hsmttext	5939	28394	hints.comprReq, hints.wants, hints.madeRule
+IB2600443105#0	y nguyên	hsmttext	2008	438728	
+IB2600443105#1	y nguyên	hsmttext	2008	438728	
+IB2600448676#0	chỉ đổi ngoài top 30	hsmttext	5958	27479	hints.comprReq, hints.madeRule, hints.maxFuel
+IB2600450087#0	đổi tập top 30	hsmttext	5984	29557	hints.ctrlMakes, hints.minCyl, hints.minPrime, hints.maxFuel, hints.wants
+IB2600450900#0	đổi tập top 30	hsmttext	5994	28972	hints.minPrime, hints.maxFuel, hints.wants
+IB2600457659#0	đổi tập top 30	hsmttext	3161	8656	hints.wants, hints.phase, hints.volt
+IB2600457659#1	đổi tập top 30	hsmttext	3161	8656	hints.wants, hints.phase
+IB2600465194#0	y nguyên	hsmttext	5956	50898	
+IB2600470479#0	y nguyên	hsmttext	4920	9284	
+IB2600472762#0	đổi điểm top 30	hsmttext	4553	16313	hints.comprReq, hints.wants, hints.phase, hints.madeRule
+IB2600477305#0	đổi tập top 30	hsmttext	5954	70592	hints.comprReq, hints.wants, hints.volt, hints.compr
+IB2600477305#1	đổi tập top 30	hsmttext	5954	70592	hints.wants, hints.volt, hints.minCyl, hints.maxFuel, hints.maxFuel75, hints.compr
+IB2600478079#0	đổi tập top 30	hsmttext	5167	17222	hints.wants
+IB2600487332#0	đổi thứ tự top 30	hsmttext	2380	6365	hints.wants
+IB2600490077#0	đổi tập top 30	hsmttext	4355	15893	origin, auto, partsOnly, gs, hints.comprReq, hints.madeRule
+IB2600490227#0	chỉ đổi ngoài top 30	hsmttext	810	11318	hints.maxFuel, hints.sizeNote
+IB2600490227#1	y nguyên	hsmttext	810	11318	hints.sizeNote
+IB2600490227#2	y nguyên	hsmttext	810	11318	
+IB2600507094#0	đổi điểm top 30	hsmttext	5979	26928	hints.comprReq, hints.wants, hints.volt, hints.minCyl
+IB2600511162#0	đổi tập top 30	hsmttext	5973	158810	hints.ctrlMakes, hints.phase, hints.madeRule, hints.minDisp, hints.minPrime, hints.maxFuel, hints.wants
+IB2600511196#0	đổi tập top 30	hsmttext	5996	25055	hints.wants, hints.engineMakes, hints.minPrime, hints.maxFuel, hints.maxFuel75, hints.maxFuel50
+IB2600513216#0	đổi tập top 30	hsmttext	5355	113376	hints.comprReq, hints.wants, hints.ctrlMakes, hints.cylLayout, hints.compr
+IB2600552343#0	chỉ đổi ngoài top 30	hsmttext	3553	17273	hints.minPrime
+IB2600584005#0	y nguyên	bidhist-thay	5348	5348	
+IB2600604619#0	y nguyên	bidhist-thay	5954	5954	

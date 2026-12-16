@@ -1,0 +1,12 @@
+import fs from "node:fs"; import path from "node:path"; import {pathToFileURL} from "node:url";
+process.env.GENBID_SPEC_NORM="1";
+const W="wt/main";
+const B=await import(pathToFileURL(path.resolve(W,"suppliers/config-bot.mjs")).href);
+const bid=JSON.parse(fs.readFileSync("data/bidhist.json","utf8")).docs;
+const store=JSON.parse(fs.readFileSync("data/hsmt.json","utf8")).docs;
+const HT=await import(pathToFileURL(path.resolve("wt/p1783/suppliers/hsmt-run-text.mjs")).href);
+const d=Object.values(bid).map(x=>x.d).find(d=>d.notifyNo==="IB2300005377");
+const t=(await HT.botTextOf(B,"IB2300005377",store)).text;
+const h=B.hintsOf(t,"",null,d.bidName);
+console.log(Object.keys(h).join(","));
+console.log(JSON.stringify(h).slice(0,1500));

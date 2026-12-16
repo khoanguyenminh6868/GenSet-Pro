@@ -1,0 +1,33 @@
+// Chạy MỘT lượt do-gop (kiểu bidhist) trên cây <tree> với mã của <tree>; in trường của dòng có khoá chứa <sub>.
+// node one.mjs <tree> <notifyNo> <ri> <sub> <out.json>
+import fs from "node:fs"; import path from "node:path"; import {pathToFileURL} from "node:url";
+const [tree,KEY,RI,SUB,OUT]=process.argv.slice(2);
+process.env.GENBID_SPEC_NORM="1";
+const WT=path.resolve(tree);
+const B=await import(pathToFileURL(path.join(WT,"suppliers/config-bot.mjs")).href);
+const RF=await import(pathToFileURL(path.join(WT,"suppliers/row-flags-lib.mjs")).href);
+const CAT=globalThis.GenbidCatalog,BP=globalThis.GenbidBidprice;
+const dir=path.join(WT,"suppliers/cn");
+const sups=fs.readdirSync(dir).filter(f=>f.endsWith(".json")).sort().map(f=>JSON.parse(fs.readFileSync(path.join(dir,f),"utf8"))).filter(d=>d.status!=="incomplete");
+const bid=JSON.parse(fs.readFileSync("data/bidhist.json","utf8")).docs;
+const d=Object.values(bid).map(x=>x.d).find(x=>x&&x.notifyNo===KEY&&x.config?.text);
+const blocked=RF.blockedRows(sups,{});
+const full=CAT.build(sups),cn=B.cnSuppliers(sups);
+const STDE0=await import(pathToFileURL(path.join(WT,"suppliers/std-engine.mjs")).href);const stdMap=STDE0.stdEngineOn()?await STDE0.localSource(sups):null;
+const kvaText=(d.config.kvas||[]).map(k=>`${k.v} ${k.u}`).join(", "),text=d.config.text;
+const found=B.sizesOf([kvaText,d.bidName],d.bidName,text);
+const runs=B.runsOf(found,text,()=>B.capacity([d.bidName,kvaText]));
+const rn=runs[+RI];
+const hints0=B.hintsOf(text,"",rn.sizing,d.bidName||""),auto=B.originOfHsmt(text,rn.sizing),origin=auto?.origin||"all",sync=B.syncOfRun(text,rn.sizing);
+const partsOnly=B.partsOnlyOf(origin,text,rn.sizing),brand=auto?.basis==="brand"&&!partsOnly;
+const gs=B.gensetOriginOf(origin,text,rn.sizing);
+const grp=B.groupSuppliers(sups,gs,!!sync,partsOnly,brand);
+const cat={...full,engines:B.byOrigin(full.engines,origin,cn,grp)};
+const facts=grp?B.modelFacts({...full,engines:B.byOrigin(full.engines,origin,cn)},sups):B.modelFacts(cat,sups);
+const R=B.candidates(cat,rn.cap,hints0,{suppliers:sups,origin,cn,sync,facts,blocked,...(stdMap?{std:stdMap}:{})});
+const rowKey=r=>`${r.u.supplierId}|${r.e.key}|${r.a?.key||""}|${CAT.keyOf(r.u.line||(r.u.lines?.rows||[]).join(" "))}`;
+const hit=R.all.filter(r=>rowKey(r).includes(SUB));
+const strip=(r)=>JSON.parse(JSON.stringify(r,(k,v)=>k==="u"||k==="e"||k==="a"?undefined:v));
+const dr=R.dropped.filter(r=>rowKey(r).includes(SUB));console.log("dropped khớp:",dr.length,"hints min/max:",JSON.stringify({minDisp:hints0.minDisp,maxDisp:hints0.maxDisp,minCyl:hints0.minCyl,cylExact:hints0.cylExact}));for(const r of dr.slice(0,3))console.log("  loại:",rowKey(r).slice(0,80),"ruled=",JSON.stringify(r.ruled),"why=",JSON.stringify(r.why||r.reason||r.note||"").slice(0,300),Object.keys(r).join(","));
+fs.writeFileSync(OUT,JSON.stringify(hit.map(r=>({key:rowKey(r),...strip(r),eKey:r.e.key,aKey:r.a?.key}))));
+console.log(tree,"hit",hit.length,"origin",origin,"cap",JSON.stringify(rn.cap),"keys",hit[0]?Object.keys(hit[0]).join(","):"");
