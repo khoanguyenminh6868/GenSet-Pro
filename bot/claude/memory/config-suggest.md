@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 712171b8-1398-4e8a-b507-1e2692a83bce
-  modified: 2026-12-15T16:22:43.435Z
+  modified: 2026-12-16T02:40:04.942Z
 ---
 
 **Luồng:** web `configreq/<TBMT>` → `suppliers/config-bot.mjs run` (agent `claude -p` Opus theo `config-prompt.md`) → `check` kiểm bằng code → `configmatch/<TBMT>`. Code xếp sẵn 30 dòng ứng viên; mọi số / câu trích phải có nguyên văn trong nguồn, sai → "Đạt" thành "Chưa rõ". Yêu cầu theo bộ mã `suppliers/reqcodes.mjs` (thêm mã: dòng `R(...)` đúng thứ tự + test, tăng `REQ_VERSION`). Cách thử, lệnh, bẫy code: `suppliers/CLAUDE.md`. Đầu phát, BĐK, tần số, pha, nhiên liệu, mã động cơ: [[config-suggest-bo-phan]]. Ngoại lệ từng ca (nguyên văn): `genbid-work\dieu-phoi\nghiem-thu\quyet-dinh-khoa-goc-2026-12-07.md`.
@@ -69,4 +69,4 @@ Cấu hình đúng: Baudouin 6M31G825/5 + Leroy-Somer LSA 49.3 M8, AREP + AVR D3
 ## Nguồn datasheet hãng
 - Wintpower: wintpower.com/uploads/<model>.pdf. Stamford: stamford-avk.com/alternators/stamford/<frame> (HCI4xx đời mới ≠ HCI444), Ratings Book Ed4. Leroy-Somer: leroy-somer.com/documentation_pdf/6608–6613_en.pdf (TAL); LSA ở moen.nidec.com. Baudouin: baudouin.com.
 - Deep Sea: <trang model>/downloads/datasheet (manual 403 → Khoa tải tay vào `C:\Projects\GenSet Pro\Datasheets\`). SmartGen: smartgen.cn/yun/data/download/<tên>_en.pdf. ComAp: /productfile/<id>. Nguồn chính hãng: sdeciepower.com (SDEC), cn.yuchaiie.com (Yuchai).
-- Cummins: mart.cummins.com; cummins.com và perkins.com trả 403 khi tải thẳng. Khoa 15/12/2026 ("cứ dùng firecrawl đi, không sao"): trang hãng CÔNG KHAI bị 403 / chặn khi tải thẳng thì đọc qua Firecrawl được (vẫn không đăng nhập, không CAPTCHA, không biểu mẫu; việc nhiều lượt thì báo số lượt trước). Không có datasheet theo model: Jet-Power, Bobig, Acepow, Nianfeng. Kho "đã tìm không ra": `genbid-work\web-memo\negative.json` (90 ngày).
+- Cummins: mart.cummins.com; cummins.com và perkins.com trả 403 khi tải thẳng. Khoa 15/12/2026 ("cứ dùng firecrawl đi, không sao"): trang hãng CÔNG KHAI bị 403 / chặn khi tải thẳng thì đọc qua Firecrawl được (vẫn không đăng nhập, không CAPTCHA, không biểu mẫu; việc nhiều lượt thì báo số lượt trước). Khoa 16/12/2026: bỏ kiểm chứng chỉ TLS RIÊNG cho googol-power.com (Firecrawl skipTlsVerification); nơi khác không. Khoá `.firecrawl-key-2` chỉ dùng khi khoá chính trả 402. Không có datasheet theo model: Jet-Power, Bobig, Acepow, Nianfeng. Kho "đã tìm không ra": `genbid-work\web-memo\negative.json` (90 ngày).
