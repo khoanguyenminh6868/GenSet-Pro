@@ -212,6 +212,26 @@
         "| Engine Model | R6105IZLD"
       ],
       "file": "sources/ricardo-weifang/112.md"
+    },
+    {
+      "n": 1001,
+      "url": "https://www.ricardoengine.com/a/Products/ricardoengine/17.html",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| Rated Power/Speed(kw/hp/rpm) | 160/218/1500"
+      ],
+      "file": "sources/ricardo-weifang/1001.md"
+    },
+    {
+      "n": 1002,
+      "url": "https://www.ricardoengine.com/a/Products/ricardoengine/33.html",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| Rated Power/Speed(kw/hp/rpm) | 21/28.5/1500"
+      ],
+      "file": "sources/ricardo-weifang/1002.md"
     }
   ],
   "confidence": "medium",
@@ -372,6 +392,40 @@
         "| Cooling Mode | Forced Cooling",
         "| Packing Dimension(mm) | 1450*740*1220",
         "| Gross Weight(kg) | 620"
+      ]
+    },
+    {
+      "n": 1001,
+      "title": "Datasheet: 160KW Weifang Ricardo Engine R6113AZLD_Weifang Ricardo Diesel Power Co., Ltd",
+      "header": [],
+      "rows": [
+        "| Rated Power/Speed(kw/hp/rpm) | 160/218/1500",
+        "| Cylinder Number | 6",
+        "| Bore*Stroke | 113*130",
+        "| Total Displacement of Piston(L) | 7.82",
+        "| Air Intake Type | Turbocharger and inter cooler",
+        "| Fuel Consumption(g/kw.h) | 208",
+        "| Exhaust Temperature(℃） | 600",
+        "| Cooling Mode | Forced Cooling",
+        "| Packing Dimension(mm) | 1350*750*1490",
+        "| Gross Weight(kg) | 700"
+      ]
+    },
+    {
+      "n": 1002,
+      "title": "Datasheet: 21KW Weifang Ricardo Engine 490D_Weifang Ricardo Diesel Power Co., Ltd",
+      "header": [],
+      "rows": [
+        "| Rated Power/Speed(kw/hp/rpm) | 21/28.5/1500",
+        "| Cylinder Number | 4",
+        "| Bore*Stroke | 90*100",
+        "| Total Displacement of Piston(L) | 2.54",
+        "| Air Intake Type | Naturally Asp.",
+        "| Fuel Consumption(g/kw.h) | 243.3",
+        "| Exhaust Temperature(℃） | 470",
+        "| Cooling Mode | Forced Cooling",
+        "| Packing Dimension(mm) | 1150*750*1000",
+        "| Gross Weight(kg) | 300"
       ]
     }
   ]
