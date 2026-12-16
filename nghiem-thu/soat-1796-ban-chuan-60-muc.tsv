@@ -1,0 +1,75 @@
+ADD	engine:CURSOR16TE1W	prime 505 hz=50 rpm=null raw=505 ids=fpt-industrial
+ADD	engine:CURSOR16TE1W	prime 523 hz=60 rpm=null raw=523 ids=fpt-industrial
+ADD	engine:CURSOR16TE1W	standby 557 hz=50 rpm=null raw=557 ids=fpt-industrial
+ADD	engine:CURSOR16TE1W	standby 578 hz=60 rpm=null raw=578 ids=fpt-industrial
+ADD	engine:CURSOR87TE4	prime 275 hz=50 rpm=null raw=275 ids=fpt-industrial
+ADD	engine:CURSOR87TE4	standby 299 hz=50 rpm=null raw=299 ids=fpt-industrial
+ADD	engine:CURSOR87TE4	prime 306 hz=60 rpm=null raw=306 ids=fpt-industrial
+ADD	engine:CURSOR87TE4	standby 333 hz=60 rpm=null raw=333 ids=fpt-industrial
+OTHER	engine:NEF45TM2AA96	thay đổi ngoài power_kwm
+ADD	engine:NEF45TM2AA96	standby 107 hz=60 rpm=null raw=107 ids=fpt-industrial
+ADD	engine:NEF45TM2AA96	prime 88 hz=50 rpm=null raw=88 ids=fpt-industrial
+ADD	engine:NEF45TM2AA96	standby 96 hz=50 rpm=null raw=96 ids=fpt-industrial
+ADD	engine:NEF45TM2AA96	prime 98 hz=60 rpm=null raw=98 ids=fpt-industrial
+OTHER	engine:NEF45TM3A120	thay đổi ngoài power_kwm
+ADD	engine:NEF45TM3A120	prime 107 hz=50 rpm=null raw=107 ids=fpt-industrial
+ADD	engine:NEF45TM3A120	standby 118 hz=50 rpm=null raw=118 ids=fpt-industrial
+OTHER	engine:NEF67SM1A125	thay đổi ngoài power_kwm
+ADD	engine:NEF67SM1A125	prime 110 hz=50 rpm=null raw=110 ids=fpt-industrial
+ADD	engine:NEF67SM1A125	standby 121 hz=50 rpm=null raw=121 ids=fpt-industrial
+OTHER	engine:NEF67TE8PA263	thay đổi ngoài power_kwm
+ADD	engine:NEF67TE8PA263	prime 216 hz=50 rpm=null raw=216 ids=fpt-industrial
+ADD	engine:NEF67TE8PA263	prime 230 hz=60 rpm=null raw=230 ids=fpt-industrial
+ADD	engine:NEF67TE8PA263	standby 239 hz=50 rpm=null raw=239 ids=fpt-industrial
+ADD	engine:NEF67TE8PA263	standby 254 hz=60 rpm=null raw=254 ids=fpt-industrial
+OTHER	engine:NEF67TM3AA156	thay đổi ngoài power_kwm
+ADD	engine:NEF67TM3AA156	prime 138 hz=50 rpm=null raw=138 ids=fpt-industrial
+ADD	engine:NEF67TM3AA156	prime 149 hz=60 rpm=null raw=149 ids=fpt-industrial
+ADD	engine:NEF67TM3AA156	standby 152 hz=50 rpm=null raw=152 ids=fpt-industrial
+ADD	engine:NEF67TM3AA156	standby 165 hz=60 rpm=null raw=165 ids=fpt-industrial
+OTHER	engine:NEF67TM4A170	thay đổi ngoài power_kwm
+ADD	engine:NEF67TM4A170	prime 150 hz=50 rpm=null raw=150 ids=fpt-industrial
+ADD	engine:NEF67TM4A170	standby 165 hz=50 rpm=null raw=165 ids=fpt-industrial
+OTHER	engine:NEF67TM7A200	thay đổi ngoài power_kwm
+ADD	engine:NEF67TM7A200	prime 177 hz=50 rpm=null raw=177 ids=fpt-industrial
+ADD	engine:NEF67TM7A200	standby 195 hz=50 rpm=null raw=195 ids=fpt-industrial
+OTHER	engine:R24MAFS0123A01	thay đổi ngoài power_kwm
+ADD	engine:R24MAFS0123A01	prime 22 hz=50 rpm=null raw=22 ids=fpt-industrial
+ADD	engine:R24MAFS0123A01	standby 22 hz=50 rpm=null raw=22 ids=fpt-industrial
+ADD	engine:R24MAFS0123A01	prime 23 hz=60 rpm=null raw=23 ids=fpt-industrial
+ADD	engine:R24MAFS0123A01	standby 23 hz=60 rpm=null raw=23 ids=fpt-industrial
+OTHER	engine:R24MANS0123A02	thay đổi ngoài power_kwm
+ADD	engine:R24MANS0123A02	prime 22 hz=50 rpm=null raw=22 ids=fpt-industrial
+ADD	engine:R24MANS0123A02	standby 22 hz=50 rpm=null raw=22 ids=fpt-industrial
+ADD	engine:R24MANS0123A02	prime 23 hz=60 rpm=null raw=23 ids=fpt-industrial
+ADD	engine:R24MANS0123A02	standby 23 hz=60 rpm=null raw=23 ids=fpt-industrial
+OTHER	engine:R24MSFS0131A01	thay đổi ngoài power_kwm
+ADD	engine:R24MSFS0131A01	prime 27 hz=50 rpm=null raw=27 ids=fpt-industrial
+ADD	engine:R24MSFS0131A01	standby 30 hz=50 rpm=null raw=30 ids=fpt-industrial
+ADD	engine:R24MSFS0131A01	prime 30 hz=60 rpm=null raw=30 ids=fpt-industrial
+ADD	engine:R24MSFS0131A01	standby 33 hz=60 rpm=null raw=33 ids=fpt-industrial
+OTHER	engine:R24MSFS0140A01	thay đổi ngoài power_kwm
+ADD	engine:R24MSFS0140A01	prime 34 hz=60 rpm=null raw=34 ids=fpt-industrial
+ADD	engine:R24MSFS0140A01	prime 35 hz=50 rpm=null raw=35 ids=fpt-industrial
+ADD	engine:R24MSFS0140A01	standby 37 hz=60 rpm=null raw=37 ids=fpt-industrial
+ADD	engine:R24MSFS0140A01	standby 38 hz=50 rpm=null raw=38 ids=fpt-industrial
+OTHER	engine:R24MSNS0131A02	thay đổi ngoài power_kwm
+ADD	engine:R24MSNS0131A02	prime 27 hz=50 rpm=null raw=27 ids=fpt-industrial
+ADD	engine:R24MSNS0131A02	standby 30 hz=50 rpm=null raw=30 ids=fpt-industrial
+ADD	engine:R24MSNS0131A02	prime 30 hz=60 rpm=null raw=30 ids=fpt-industrial
+ADD	engine:R24MSNS0131A02	standby 33 hz=60 rpm=null raw=33 ids=fpt-industrial
+OTHER	engine:R24MSNS0140A02	thay đổi ngoài power_kwm
+ADD	engine:R24MSNS0140A02	prime 34 hz=60 rpm=null raw=34 ids=fpt-industrial
+ADD	engine:R24MSNS0140A02	prime 35 hz=50 rpm=null raw=35 ids=fpt-industrial
+ADD	engine:R24MSNS0140A02	standby 37 hz=60 rpm=null raw=37 ids=fpt-industrial
+ADD	engine:R24MSNS0140A02	standby 38 hz=50 rpm=null raw=38 ids=fpt-industrial
+OTHER	engine:R38MSNS0155A01	thay đổi ngoài power_kwm
+ADD	engine:R38MSNS0155A01	prime 46 hz=60 rpm=null raw=46 ids=fpt-industrial
+ADD	engine:R38MSNS0155A01	prime 48 hz=50 rpm=null raw=48 ids=fpt-industrial
+ADD	engine:R38MSNS0155A01	standby 51 hz=60 rpm=null raw=51 ids=fpt-industrial
+ADD	engine:R38MSNS0155A01	standby 53 hz=50 rpm=null raw=53 ids=fpt-industrial
+OTHER	engine:R38MSNS0166A01	thay đổi ngoài power_kwm
+ADD	engine:R38MSNS0166A01	prime 56 hz=60 rpm=null raw=56 ids=fpt-industrial
+ADD	engine:R38MSNS0166A01	prime 58 hz=50 rpm=null raw=58 ids=fpt-industrial
+ADD	engine:R38MSNS0166A01	standby 62 hz=60 rpm=null raw=62 ids=fpt-industrial
+ADD	engine:R38MSNS0166A01	standby 64 hz=50 rpm=null raw=64 ids=fpt-industrial
