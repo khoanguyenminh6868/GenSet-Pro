@@ -762,5 +762,63 @@
    "| Aspiration : T/A-A = Turbocharged & Air-to-Air Aftercooled",
    "| ^ These engines are designed for emergency standby power (ESP) applications only. The indicated PRP Power is for reference only."
   ]
+ },
+ {
+  "n": 1024,
+  "url": "https://baudouin.com/wp-content/uploads/2021/04/Fiche-A4-6M21-2020.pdf",
+  "title": "PowerKit Engine 6M21 Series (Fiche A4 2020)",
+  "from": "https://baudouin.com/wp-content/uploads/2021/04/Fiche-A4-6M21-2020.pdf",
+  "header": [
+   "| Diesel Engine | Speed | Prime Power PRP | Standby Power ESP | Prime Power PRP | Standby Power ESP | Asp. | Gov.",
+   "| | Rpm | kWm | kWm | kWe | kVA | kWe | kVA"
+  ],
+  "rows": [
+   "| Bore x Stroke | 127 x 165 mm",
+   "| Displacement | 12.54 L",
+   "| N° of Cylinders | 6",
+   "| Cylinders Arrangement | In line",
+   "| Fuel System | Mechanical Pump / Common Rail",
+   "| Governor (Gov.) | Electronic / ECU",
+   "| Aspiration (Asp.) | T/A-A",
+   "| 6M21G385/5 | 1500 | 350 | 385 | 280 | 350 | 308 | 385 | T/A-A | Elec¹",
+   "| 6M21G440/5 | 1500 | 368 | 405 | 320 | 400 | 352 | 440 | T/A-A | Elec¹",
+   "| 6M21G500/5^ | 1500 | 409 | 450 | 360 | 450 | 400 | 500 | T/A-A | ECU",
+   "| 6M21G330/6 | 1800 | 350 | 385 | 300 | 375 | 330 | 413 | T/A-A | Elec¹",
+   "| 6M21G390/6 | 1800 | 407 | 448 | 350 | 438 | 390 | 488 | T/A-A | Elec¹",
+   "| 6M21G400/6^ | 1800 | 418 | 460 | 360 | 450 | 400 | 500 | T/A-A | ECU",
+   "| Aspiration : T/A-A = Turbocharged & Air-to-Air Aftercooled",
+   "| ¹ : Mechanical governor available as option",
+   "| ^ These engines are designed for emergency standby power (ESP) applications only. The indicated PRP Power is for reference only."
+  ]
+ },
+ {
+  "n": 1025,
+  "url": "https://baudouin.com/wp-content/uploads/2021/04/Fiche-A4-12M26-2020.pdf",
+  "title": "PowerKit Engine 12M26 Series (Fiche A4 2020)",
+  "from": "https://baudouin.com/wp-content/uploads/2021/04/Fiche-A4-12M26-2020.pdf",
+  "header": [
+   "| Diesel Engine | Speed | Prime Power PRP | Standby Power ESP | Prime Power PRP | Standby Power ESP | Asp. | Gov.",
+   "| | Rpm | kWm | kWm | kWe | kVA | kWe | kVA"
+  ],
+  "rows": [
+   "| Bore x Stroke | 150 x 150 mm",
+   "| Displacement | 31.8 L",
+   "| N° of Cylinders | 12",
+   "| Cylinders Arrangement | At Vee",
+   "| Fuel System | Mechanical Pump",
+   "| Governor (Gov.) | Electronic",
+   "| Aspiration (Asp.) | T/A-A",
+   "| 12M26G825/5 | 1500 | 683 | 748 | 600 | 750 | 660 | 825 | T/A-A | Elec",
+   "| 12M26G900/5 | 1500 | 725 | 793 | 652 | 815 | 720 | 900 | T/A-A | Elec",
+   "| 12M26G1000/5 | 1500 | 820 | 902 | 720 | 900 | 800 | 1000 | T/A-A | Elec",
+   "| 12M26G1100/5 | 1500 | 889 | 973 | 816 | 1020 | 898 | 1120 | T/A-A | Elec",
+   "| 12M26G660/6 | 1800 | 680 | 748 | 600 | 750 | 660 | 825 | T/A-A | Elec",
+   "| 12M26G704/6 | 1800 | 720 | 792 | 640 | 800 | 704 | 880 | T/A-A | Elec",
+   "| 12M26G800/6 | 1800 | 820 | 902 | 720 | 900 | 800 | 1000 | T/A-A | Elec",
+   "| 12M26G900/6 | 1800 | 920 | 1012 | 800 | 1000 | 900 | 1125 | T/A-A | Elec",
+   "| 12M26G1000/6^ | 1800 | 1014 | 1115 | 910 | 1138 | 1000 | 1250 | T/A-A | Elec",
+   "| Aspiration : T/A-A = Turbocharged & Air-to-Air Aftercooled",
+   "| ^ These engines are designed for emergency standby power (ESP) applications only. The indicated PRP Power is for reference only."
+  ]
  }
 ]
