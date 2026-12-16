@@ -1,0 +1,291 @@
+phần	loại	NCC	n	model	động cơ	chi tiết / dòng
+a/b	dòng mới (ghép dòng tách)	saonon	5001	S2500EC	QSK60-G21	| S2500EC | 2500 | 2000 | 2250 | 1800 | QSK60-G21 | PI734H | / | 6000*2660*2900 | 16500 | 13000*3300*3400 | 33500 | 3000 | 280
+a/b	dòng mới (ghép dòng tách)	saonon	5001	S2750EC	QSK78-G18	| S2750EC | 2750 | 2200 | 2500 | 2000 | QSK78-G18 | LVSI804S | / | 7200*2900*3830 | 20000 | 13000*3500*4350 | 38000 | 3000 | 466
+a/b	dòng mới (ghép dòng tách)	saonon	5001	S3000EC	QSK78-G9	| S3000EC | 3000 | 2400 | 2750 | 2200 | QSK78-G9 | LVSI804S | / | 7200*2900*3830 | 20000 | 13000*3500*4350 | 38000 | 3000 | 466
+a/b	dòng mới (ghép dòng tách)	saonon	5003	S450CC	NTAA855-G7A	| S450CC | 450 | 360 | / | / | NTAA855-G7A | HCI444F | 87 | 3250×1120×1721 | 2880 | 4500×1583×2100 | 5360 | 1100 | 39
+a/b	dòng mới (ghép dòng tách)	saonon	5003	S650CC	KTA19-G8	| S650CC | 650 | 520 | / | / | KTA19-G8 | HCI544E | 126 | 3350×1280×1934 | 4150 | 4800×1683×2200 | 6800 | 1200 | 50
+a/b	dòng mới (ghép dòng tách)	saonon	5003	S688CC	KTAA19-G6A	| S688CC | 688 | 550 | / | / | KTAA19-G6A | HCI544FS | 128 | 3525×1550×2032 | 4220 | 5000×1983×2371 | 6700 | 1700 | 50
+a/b	dòng mới (ghép dòng tách)	saonon	5003	S300HC	6LTAA9.5-G3	| S300HC | 300 | 240 | 275 | 220 | 6LTAA9.5-G3 | HCI444D | 58 | / | / | / | / | / | /
+a/b	dòng mới (ghép dòng tách)	saonon	5003	S688CC	KT38-G	| S688CC | 688 | 550 | 625 | 500 | KT38-G | HCI544FS | 140 | 4200×1805×2383 | 6785 | 6058×2438×2896 | 11900 | 1800 | 135
+a/b	dòng mới (ghép dòng tách)	saonon	5003	S715CC	QSKTAA19-G4 NR2	| S715CC | 713 | 570 | 650 | 520 | QSKTAA19-G4 NR2 | HCI544F | 145 | 3525×1550×2032 | 6600 | 5000×1983×2371 | 9000 | 1700 | 84
+a/b	dòng mới (ghép dòng tách)	saonon	5003	S800CC	KT38-GA	| S800CC | 800 | 640 | 725 | 580 | KT38-GA | LVI634B | 172 | 4200×1805×2383 | 6785 | 6058×2438×2896 | 11985 | 1800 | 135
+a/b	dòng mới (ghép dòng tách)	saonon	5003	S400HC	QSZ13-G6	| S400HC | 400 | 320 | 360 | 288 | QSZ13-G6 | HCI444FS | 82.1 | 3100×1360×2100 | 3460 | 5000×1983×2371 | 6345 | 1594 | —
+a/b	dòng mới (ghép dòng tách)	saonon	5003	S880CC	KTA38-G2B	| S880CC | 880 | 705 | 800 | 640 | KTA38-G2B | HCI634G | 169 | 4200×1805×2383 | 7140 | 6058×2438×2896 | 12350 | 1800 | 135
+a/b	dòng mới (ghép dòng tách)	saonon	5003	S450HC	QSZ13-G7	| S450HC | 450 | 360 | 400 | 320 | QSZ13-G7 | HCI444F | 89.7 | 3200×1360×2100 | 3600 | 5000×1983×2371 | 6420 | 1594 | —
+a/b	dòng mới (ghép dòng tách)	saonon	5003	S1250CC	KTA38-G9	| S1250CC | 1250 | 1000 | / | / | KTA38-G9 | HCI634K | 210 | 4350×2090×2178 | 8100 | 6058×2438×2896 | 13417 | 1800 | 135
+a/b	dòng mới (ghép dòng tách)	saonon	5003	S500HC	QSZ13-G5	| S500HC | 500 | 400 | 450 | 360 | QSZ13-G5 | HCI544C | 93.7 | 3250×1360×2100 | 3700 | 5000×1983×2371 | 6450 | 1594 | —
+a/b	dòng mới (ghép dòng tách)	saonon	5003	S88HC	QSB3.9-G3	| S88HC | 88 | 70 | 80 | 64 | QSB3.9-G3 | UCI224G | / | / | / | / | / | / | /
+a/b	dòng mới (ghép dòng tách)	saonon	5003	S138HC	QSB5.9-G3	| S138HC | 138 | 110 | 125 | 100 | QSB5.9-G3 | UCI274E | / | / | / | / | / | / | /
+a/b	dòng mới (ghép dòng tách)	saonon	5003	S1650CC	KTA50-G8	| S1650CC | 1650 | 1320 | / | / | KTA50-G8 | PI734C | 289 | 5200×2260×2510 | 9522 | 12192×2438×2896 | 18500 | 3000 | 204
+a/b	dòng mới (ghép dòng tách)	saonon	5003	S198HC	QSB6.7-G4	| S198HC | 198 | 158 | 180 | 144 | QSB6.7-G4 | UCI274G | / | / | / | / | / | / | /
+a/b	dòng mới (ghép dòng tách)	saonon	5003	S1650CC	KTA50-GS8	| S1650CC | 1650 | 1320 | 1500 | 1200 | KTA50-GS8 | PI734C | 309 | 5200×2260×2510 | 9900 | 12192×2438×2896 | 18500 | 3000 | 204
+a/b	dòng mới (ghép dòng tách)	saonon	5004	S275JMI	S6B-PTA	| S275JMI | 275 | 220 | 250 | 200 | S6B-PTA | UCDI274K | / | / | / | / | / | / | /
+a/b	dòng mới (ghép dòng tách)	saonon	5004	S330JMI	S6B-PTA2	| S330JMI | 330 | 264 | 300 | 240 | S6B-PTA2 | HCI444D | / | / | / | / | / | / | /
+a/b	dòng mới (ghép dòng tách)	saonon	5004	S415JMI	S6B3-PTA	| S415JMI | 413 | 330 | 375 | 300 | S6B3-PTA | HCI444FS | / | / | / | / | / | / | 50
+a/b	dòng mới (ghép dòng tách)	saonon	5004	S550JMI	S6A3-PTAA	| S550JMI | 550 | 440 | 500 | 400 | S6A3-PTAA | HCI544C | / | / | / | / | / | / | 80
+a/b	dòng mới (ghép dòng tách)	saonon	5004	S650JMI	S6R-PTA	| S650JMI | 650 | 520 | 575 | 460 | S6R-PTA | HCI544E | / | 3600×1610×2180 | 5300 | 5000×1900×2500 | 7000 | 1200 | 94
+a/b	dòng mới (ghép dòng tách)	saonon	5004	S2500JMI	S16R2-PTAW	| S2500JMI | 2500 | 2000 | 2250 | 1800 | S16R2-PTAW | PI734H | / | 5900×2200×2550 | 15900 | 12192×2438×2896 | 23900 | 3000 | 290
+a/b	dòng mới (ghép dòng tách)	saonon	5005	S480YC	YC6K570-D30	| S480YC | / | / | 437.5 | 350 | YC6K570-D30 | HCI544C | 92.8 | 3500*1400*1800 | 3261 | 4400*1600*2000 | 3867 | 900 | 32
+a/b	dòng mới (ghép dòng tách)	saonon	5007	S275CC6	NT855-GA	| S275CC6 | 275 | 220 | / | / | NT855-GA | UCI274H | 60.4 | 3000×1054×1758 | 2485 | 4300×1483×2145 | 4120 | 960 | 39
+a/b	dòng mới (ghép dòng tách)	saonon	5007	S750CC6	KTAA19-G6A	| S750CC6 | 750 | 600 | / | / | KTAA19-G6A | HCI544E | 142 | 3525×1550×2032 | 4100 | 5000×1983×2371 | 6800 | 1700 | 50
+a/b	dòng mới (ghép dòng tách)	saonon	5007	S375HC6	QSM11-G2	| S375HC6 | 375 | 300 | 344 | 275 | QSM11-G2 | HCI444D | 77 | 2940×1000×1555 | 3090 | 4300×1483×2145 | 4127 | 883 | —
+a/b	dòng mới (ghép dòng tách)	saonon	5007	S1030CC6	KTA38-G2B	| S1030CC6 | 1030 | 825 | 938 | 750 | KTA38-G2B | LVI634B | 206 | 4200×1805×2383 | 7130 | 6058×2438×2896 | 12834 | 1800 | 135
+a/b	dòng mới (ghép dòng tách)	saonon	5007	S440CC6	QSZ13-G6	| S440CC6 | 438 | 350 | 395 | 315 | QSZ13-G6 | HCI444ES | 89.2 | 3100×1360×2100 | 3460 | 5000×1983×2371 | 6345 | 1594 | —
+a/b	dòng mới (ghép dòng tách)	saonon	5007	S460HC6	6ZTAA13-G4	| S460HC6 | 460 | 368 | 450 | 360 | 6ZTAA13-G4 | HCI444FS | 95.2 | 3250×1360×2100 | 3600 | 5000×1983×2371 | 6400 | 1594 | 45
+a/b	dòng mới (ghép dòng tách)	saonon	5007	S1375CC6	KTA38-G9	| S1375CC6 | 1375 | 1100 | / | / | KTA38-G9 | HCI634J | 255.3 | 4200×1805×2244 | 8610 | 6058×2438×2896 | 15030 | 1800 | 135
+a/b	dòng mới (ghép dòng tách)	saonon	5007	S500HC6	QSZ13-G2	| S500HC6 | 500 | 400 | 450 | 360 | QSZ13-G2 | HCI444FS | 90.7 | 3200×1360×2100 | 3600 | 5000×1983×2371 | 6430 | 1594 | —
+a/b	dòng mới (ghép dòng tách)	saonon	5007	S1575CC6	KTA50-G3	| S1575CC6 | 1575 | 1260 | 1375 | 1100 | KTA50-G3 | HCI634K | 281.5 | 5000×1850×2343 | 9150 | 12192×2438×2896 | 17020 | 3000 | 177
+a/b	dòng mới (ghép dòng tách)	saonon	5007	S500HC6	QSZ13-G7	| S500HC6 | 500 | 400 | 450 | 360 | QSZ13-G7 | HCI444FS | 101.8 | 3200×1360×2100 | 3600 | 5000×1983×2371 | 6430 | 1594 | —
+a/b	dòng mới (ghép dòng tách)	saonon	5007	S550HC6	QSZ13-G3	| S550HC6 | 550 | 440 | 500 | 400 | QSZ13-G3 | HCI444F | 104.8 | 3200×1360×2100 | 3600 | 5000×1983×2371 | 6430 | 1594 | —
+a/b	dòng mới (ghép dòng tách)	saonon	5007	S550HC6	QSZ13-G5	| S550HC6 | 550 | 440 | 500 | 400 | QSZ13-G5 | HCI444F | 102.7 | 3200×1360×2100 | 3600 | 5000×1983×2371 | 6430 | 1594 | —
+a/b	dòng mới (ghép dòng tách)	saonon	5008	S70EP6	1104D-44TG1	| S70EP6 | 70 | 56 | / | / | 1104D-44TG1 | LSA42.3M8 | 16.3 | 2240×850×1320 | 925 | 2500×1133×1566 | 1590 | 300 | 8.4
+a/b	dòng mới (ghép dòng tách)	saonon	5008	S80EP6	1104D-E44TG1	| S80EP6 | 80 | 64 | / | / | 1104D-E44TG1 | LSA42.3L9 | 18.7 | 2240×850×1320 | 940 | 2700×1133×1666 | 1780 | 300 | 8.4
+a/b	dòng mới (ghép dòng tách)	saonon	5008	S100EP6	1104D-E44TAG1	| S100EP6 | 100 | 80 | / | / | 1104D-E44TAG1 | LSA44.3S3 | 23.69 | 2240×850×1320 | 1014 | 2700×1133×1666 | 1805 | 300 | 8
+a/b	dòng mới (ghép dòng tách)	saonon	5008	S125EP6	1104D-E44TAG2	| S125EP6 | 125 | 100 | / | / | 1104D-E44TAG2 | LSA44.3S4 | 27.77 | 2240×850×1320 | 1254 | 2700×1133×1666 | 1805 | 300 | 8
+a/b	dòng mới (ghép dòng tách)	saonon	5008	S438EP6	2206D-E13TAG2	| S438EP6 | 438 | 350 | / | / | 2206D-E13TAG2 | LSA46.3L10 | 90.3 | 3200×1206×1980 | 2955 | 4500×1583×2200 | 4774 | 1200 | 40
+a/b	dòng mới (ghép dòng tách)	saonon	5008	S500EP6	2206D-E13TAG3	| S500EP6 | 500 | 400 | / | / | 2206D-E13TAG3 | LSA46.3L11 | 94 | 3200×1206×1980 | 2985 | 4500×1583×2200 | 4800 | 1200 | 40
+a/b	dòng mới (ghép dòng tách)	saonon	5008	S550EP6	2506D-E15TAG1	| S550EP6 | 550 | 440 | / | / | 2506D-E15TAG1 | LSA47.2S4 | 97.8 | 3500×1540×1850 | 3375 | 4700×1583×2200 | 5089 | 1200 | 62
+a/b	dòng mới (ghép dòng tách)	saonon	5008	S688EP6	2806C-E18TAG1A	| S688EP6 | 688 | 550 | / | / | 2806C-E18TAG1A | LSA47.2M7 | 121.6 | 3500×1540×2050 | 3680 | 4700×1983×2200 | 5911 | 1450 | 87
+a/b	dòng mới (ghép dòng tách)	saonon	5008	S750EP6	2806C-E18TAG3	| S750EP6 | 750 | 600 | / | / | 2806C-E18TAG3 | LSA47.2M8 | 139.7 | 3500×1540×2050 | 3769 | 4700×1983×2200 | 5960 | 1450 | 87
+a/b	dòng mới (ghép dòng tách)	saonon	5009	S650CC	KTA19-G8	| S650CC | 650 | 520 | / | / | KTA19-G8 | S5L1D-E4 | 126 | 3450*1380*1900 | 4000 | 4650*1744*2434 | 5680 | 18.9 | 6L | 50
+a/b	dòng mới (ghép dòng tách)	saonon	5009	S688CC	KTAA19-G6A	| S688CC | 688 | 550 | / | / | KTAA19-G6A | S5L1D-F4 | 128 | 3650*1500*2105 | 4100 | 5000*1844*2534 | 5850 | 18.9 | 6L | 50
+a/b	dòng mới (ghép dòng tách)	saonon	5009	S1250CC	KTA38-G9	| S1250CC | 1250 | 1000 | / | / | KTA38-G9 | S6L1D-F4 | 210 | 4350*2035*2320 | 7200 | 6400*2294*2604 | 10500 | 37.8 | 12V | 135
+a/b	dòng mới (ghép dòng tách)	saonon	5009	S2250EC	QSK60-G4	| S2250EC | 2250 | 1800 | 2000 | 1600 | QSK60-G4 | S7L1D-G4 | 434 | 6000*2500*3000 | 16000 | / | / | 60 | 16V | 280
+a/b	dòng mới (ghép dòng tách)	saonon	5009	S2500EC	QSK60-G8	| S2500EC | 2500 | 2000 | 2250 | 1800 | QSK60-G8 | S7L1D-H4 | 449 | 6200*2500*3000 | 16500 | / | / | 60 | 16V | 280
+a/b	dòng mới (ghép dòng tách)	saonon	5009	S2750EC	QSK60-G23	| S2750EC | 2750 | 2200 | 2500 | 2000 | QSK60-G23 | S7L1D-J4 | 497 | 6500*2568*2767 | 17000 | / | / | 60 | 16V | 280
+a/b	dòng mới (ghép dòng tách)	saonon	5009	S3000EC	QSK78-G9	| S3000EC | 3000 | 2400 | 2750 | 2200 | QSK78-G9 | LVSI804S | 528 | 6950*2744*3318 | 22000 | / | / | 78 | 18V | 466
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC438DCF	QSZ13-G2	| SC438DCF | 375 | 350 | QSZ13-G2 | L6 | 13 | 3500*1350*2110 | 4200 | 4800*2100*2280 | 5400
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC450DCF	QSZ13-G5	| SC450DCF | 400 | 360 | QSZ13-G5 | L6 | 13 | 3500*1350*2110 | 4300 | 4800*2100*2280 | 5500
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC900WCF	8M33D890E200	| SC900WCF | 800 | 720 | 8M33D890E200 | 8 | 26.14 | 4300*1800*2000 | 6200 | 5300*2200*2300 | 7100
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC900WCF	12M26D902E200	| SC900WCF | 800 | 720 | 12M26D902E200 | 12 | 31.8 | 4500*1800*2200 | 6700 | 5500*2200*2450 | 7600
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC250PF	1206A-E70TTAG3	| SC250PF | 220 | 200 | 1206A-E70TTAG3 | 6 | 7.01 | 2700*1100*1850 | 2300 | 3800*1300*2000 | 3380
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC306PF	1706A-E93TAG1	| SC306PF | 270 | 245 | 1706A-E93TAG1 | 6 | 9.3 | 2700*1100*1850 | 2700 | 4200*1500*2100 | 3810
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC500PF	2506C-E15TAG2	| SC500PF | 440 | 400 | 2506C-E15TAG2 | 6 | 15.2 | 3500*1250*2120 | 3840 | 4800*1700*2280 | 5590
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC600PF	2806C-E18TAG1A	| SC600PF | 528 | 480 | 2806C-E18TAG1A | 6 | 18.13 | 3500*1250*2120 | 3940 | 4800*1700*2280 | 5690
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC650PF	2806A-E18TAG2	| SC650PF | 560 | 520 | 2806A-E18TAG2 | 6 | 18.13 | 3500*1250*2120 | 4150 | 4800*1700*2280 | 5900
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC750PF	4006-23TAG2A	| SC750PF | 660 | 600 | 4006-23TAG2A | 6 | 22.921 | 4100*1750*2210 | 4750 | 5800*2250*2500 | 7250
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC800PF	4006-23TAG3A	| SC800PF | 720 | 640 | 4006-23TAG3A | 6 | 22.921 | 4100*1750*2210 | 4800 | 5800*2250*2500 | 7300
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC100VF	TAD531GE	| SC100VF | 88 | 80 | TAD531GE | 4 | 4.76 | 2050*900*1600 | 1350 | 2800*1100*1800 | 1830
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC150VF	TAD731GE	| SC150VF | 132 | 120 | TAD731GE | 6 | 7.15 | 2550*1050*1730 | 1800 | 3400*1100*1800 | 2500
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC188VF	TAD732GE	| SC188VF | 165 | 150 | TAD732GE | 6 | 7.15 | 2600*1050*1730 | 1850 | 3800*1300*2050 | 2700
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC463VF	TAD16SOGE	| SC463VF | 407 | 370 | TAD16SOGE | 6 | 16.12 | 3200*1100*1900 | 3530 | 4200*1500*2100 | 4790
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC600VF	TWD1652GE	| SC600VF | 528 | 480 | TWD1652GE | 6 | 16.12 | 3350*1230*2300 | 3950 | 4800*1700*2280 | 5150
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC150VF	TAD88OVE	| SC150VF | 132 | 120 | TAD88OVE | 6 | 7.7 | 2550*1050*1730 | 1800 | 3400x1100x1800 | 2500
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC188VF	TAD882VE	| SC188VF | 165 | 150 | TAD882VE | 6 | 7.7 | 2600*1050*1730 | 1850 | 3800*1300*2050 | 2700
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC250VF	TAD1181VE	| SC250VF | 220 | 200 | TAD1181VE | 6 | 10.84 | 2660*1050*1730 | 2000 | 3800*1300*2050 | 2940
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC313VF	TAD1382VE	| SC313VF | 275 | 250 | TAD1382VE | 6 | 12.78 | 3120*1150*1900 | 3270 | 4200*1500*2100 | 4620
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC394VF	TAD1385VE	| SC394VF | 347 | 315 | TAD1385VE | 6 | 12.78 | 3120*1150*1900 | 3400 | 4200*1500*2100 | 4720
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC100VF	TAD58OVE	| SC100VF | 86 | 80 | TAD58OVE | 4 | 5.13 | 2050*900*1600 | 1350 | 2800x1100*1800 | 1830
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC119VF	TAD581VE	| SC119VF | 104 | 95 | TAD581VE | 4 | 5.13 | 2200*920*1600 | 1450 | 3200*1100*1800 | 2080
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC135VF	TAD582VE	| SC135VF | 118 | 108 | TAD582VE | 4 | 5.13 | 2200*920*1600 | 1450 | 3200*1100*1800 | 2080
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC150VF	TAD880GE	| SC150VF | 132 | 120 | TAD880GE | 6 | 7.7 | 2550*1050*1730 | 1800 | 3400*1100*1800 | 2500
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC200VF	TAD881GE	| SC200VF | 176 | 160 | TAD881GE | 6 | 7.7 | 2600*1050*1730 | 1850 | 3800*1300*2050 | 2700
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC250VF	TAD882GE	| SC250VF | 220 | 200 | TAD882GE | 6 | 7.7 | 2660*1050x1730 | 2000 | 3800*1300*2050 | 2940
+a	dòng mới (gỡ chữ trang đầu dòng)	senci	5001	SC300VF	TAD1380GE	| SC300VF | 264 | 240 | TAD1380GE | 6 | 12.78 | 3120x1150x1900 | 3270 | 4200*1500*2100 | 4620
+a	dòng ghép bỏ (bản Trung / Nga khác số)	saonon	5003	S275HC	6LTAA8.9-G3	dòng ghép (PDF tách dòng), các bản in khác số: bản Nga 20190716044241180 in S275HC với 6LTAA8.9-G2, 53 L/h, 1985 / 3400 kg, dầu 24 ⏎ | S275HC | S275HCS | 275 | 220 | 250 | 200 | 54 | 2540×1018×1527 | 3600×1333×2040 | 2204 | 3619 | 573 | 6LTAA8.9-G3 | 28 | 35 | UCDI274K
+a	dòng ghép bỏ (bản Trung / Nga khác số)	saonon	5003	S350HC	6LTAA9.5-G1	dòng ghép (PDF tách dòng), các bản in khác số: bản Nga 20190716044241180 in S350HC 350 | 280 | 312 | 250 | 69 với QSM11-G2 ⏎ | S350HC | S350HCS | 350 | 280 | 318 | 255 | 70 | / | / | / | / | / | 6LTAA9.5-G1 | / | / | HCI444ES
+a	dòng ghép bỏ (bản Trung / Nga khác số)	saonon	5003	S330HC	QSM11-G2	dòng ghép (PDF tách dòng), các bản in khác số: bản Nga 20190716044241180 in cùng động cơ / tiêu hao / kích thước / khối lượng dưới tên S350HC 350 | 280 | 312 | 250 ⏎ | S330HC | S330HCS | 330 | 264 | / | / | 69 | 2940×1000×1555 | 4300×1483×2145 | 3165 | 4152 | 883 | QSM11-G2 | — | 36.7 | HCI444D
+a	dòng ghép bỏ (bản Trung / Nga khác số)	saonon	5003	S275HC	QSB8.9-G4	dòng ghép (PDF tách dòng), các bản in khác số: bản Nga 20190716044241180 in S275HC với 6LTAA8.9-G2 và đủ số ⏎ | S275HC | S275HCS | 275 | 220 | 250 | 200 | / | / | / | / | / | / | QSB8.9-G4 | / | / | UCDI274K
+a	dòng ghép bỏ (bản Trung / Nga khác số)	saonon	5007	S1875CC6	KTA50-G9	dòng ghép (PDF tách dòng), các bản in khác số: bản Trung 20190627113837018 và bản Nga 20190716051021274 in đầu phát PI734B ⏎ | S1875CC6 | S1875CC6S | 1875 | 1500 | / | / | 327 | 5200×2260×2510 | 12192×2438×2896 | 9590 | 18200 | 3000 | KTA50-G9 | 204 | 291 | PI734C
+a	dòng ghép bỏ (bản Trung / Nga khác số)	saonon	5008	S688EP6	2506C-E15TAG4	dòng ghép (PDF tách dòng), các bản in khác số: bản Trung 20190627113957127 và bản Nga 20190716051111102 in 146 L/h, cách âm 4700×1583×2200, 3617 / 5283 kg ⏎ | S688EP6 | S688EP6S | 688 | 550 | / | / | 121.6 | 3500×1540×2050 | 4700×1983×2200 | 3680 | 5911 | 1450 | 2506C-E15TAG4 | 62 | 58 | LSA47.2M7
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1562WCF		WEICHAI 50Hz: 13 ô, tiêu đề 11 cột ⏎ | 潍柴动力股份有限公司在产业规模、研发能力、工程 | Weichai Power Co., Ltd. is in a leading position in the industry | SC1562WCF | SC1562WCE | 1400 | 1250 | 16M33D1530E310 | 16 | 52.3 | 7200*2100*2300 | 12000 | 40HQ | 16500
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1750WCF		WEICHAI 50Hz: 13 ô, tiêu đề 11 cột ⏎ | 开发体系建设等方面处于行业的领先位置，在国内各 | in terms of industrial scale, research and development capa- | SC1750WCF | SC1750WCE | 1520 | 1400 | 16M33D1680E310 | 16 | 52.3 | 7200*2100*2300 | 12500 | 40HQ | 17000
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1875WCF		WEICHAI 50Hz: 13 ô, tiêu đề 11 cột ⏎ | 自细分市场均处于绝对优势地位。 | bilities, and engineering development system construction, | SC1875WCF | SC1875WCE | 1650 | 1500 | 16M33D1800E310 | 16 | 52.3 | 7200*2100*2300 | 13000 | 40HQ | 17500
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC2000WCF		WEICHAI 50Hz: 13 ô, tiêu đề 11 cột ⏎ | 潍柴创建于1946年，是山东重工集团有限公司的核心 | and has an absolute advantage in its respective segmented | SC2000WCF | SC2000WCE | 1800 | 1600 | 16M33D1980E310 | 16 | 52.3 | 7200*2100*2300 | 13500 | 40HQ | 18000
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC2250WCF		WEICHAI 50Hz: 13 ô, tiêu đề 11 cột ⏎ | 子公司，已发展成为中国领先、在全球具有重要影响 | markets in China. Weichai was founded in 1946 and is a core | SC2250WCF | SC2250WCE | 2000 | 1800 | 12M55D2210E310 | 12 | 65.2 | 6600*2200*2500 | 14000 | 40HQ | 18500
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC2500WCF		WEICHAI 50Hz: 13 ô, tiêu đề 11 cột ⏎ | 力的工业装备跨国集团。拥有潍柴动力、陕汽重卡、 | subsidiary of Shandong Heavy Industry Group Co., Ltd. It has | SC2500WCF | SC2500WCE | 2200 | 2000 | 12M55D2450E310 | 12 | 65.2 | 6600*2200*2500 | 14300 | 40HQ | 19000
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC2750WCF		WEICHAI 50Hz: 13 ô, tiêu đề 11 cột ⏎ | 潍柴雷沃智慧农业、法士特变速器、汉德车桥、火炬 | developed into a leading industrial equipment multinational | SC2750WCF | SC2750WCE | 2400 | 2200 | 12M55D2700E310 | 12 | 65.2 | 6600*2200*2500 | 15500 | 40HQ | 20500
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1125WCF		WEICHAI 60Hz: ô không đúng dạng cột: 10 "40HQ" ⏎ | SC1125WCF | SC1125WCE | 1000 | 900 | 12M33D1108E201 | 16 | 39.2 | 4900*2100*2450 | 7000 | 40HQ | 11900
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1250WCF		WEICHAI 60Hz: ô không đúng dạng cột: 10 "40HQ" ⏎ | SC1250WCF | SC1250WCE | 1100 | 1000 | 12M33D1265E201 | 16 | 39.2 | 4900*2100*2450 | 7300 | 40HQ | 12000
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1375WCF		WEICHAI 60Hz: 13 ô, tiêu đề 11 cột ⏎ | SC1375WCF | SC1375WCE | 1200 | 1100 | 12M33D1320E201 | 16 | 39.2 | 4900*2100*2450 | 7800 | 40HQ | 12600 | 上海柴油机股份有限公司创建于1947年，拥有50多年 | Shanghai Diesel Engine Co., Ltd, established in 1947, has
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1500WCF		WEICHAI 60Hz: ô không đúng dạng cột: 10 "40HQ" ⏎ | SC1500WCF | SC1500WCE | 1300 | 1200 | 12M33D1420E201 | 16 | 39.2 | 4900*2100*2450 | 8000 | 40HQ | 12500
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1750WCF		WEICHAI 60Hz: ô không đúng dạng cột: 10 "40HQ" ⏎ | SC1750WCF | SC1750WCE | 1520 | 1400 | 16M33D1680E311 | 16 | 52.3 | 7200*2100*2300 | 12500 | 40HQ | 17500
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1875WCF		WEICHAI 60Hz: ô không đúng dạng cột: 10 "40HQ" ⏎ | SC1875WCF | SC1875WCE | 1650 | 1500 | 16M33D1785E311 | 16 | 52.3 | 7200*2100*2300 | 13000 | 40HQ | 17000
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC2000WCF		WEICHAI 60Hz: 12 ô, tiêu đề 11 cột ⏎ | SC2000WCF | SC2000WCE | 1750 | 1600 | 16M33D1920E311 | 16 | 52.3 | 7200*2100*2300 | 13500 | 40HQ | 18000 | 于1958年自行设计制造了我国第一台6135柴油机，开
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC2250WCF		WEICHAI 60Hz: ô không đúng dạng cột: 10 "40HQ" ⏎ | SC2250WCF | SC2250WCE | 2000 | 1800 | 20M33D2230E311 | 16 | 65.4 | 9000*2100*2450 | 15500 | 40HQ | 20000
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC2500WCF		WEICHAI 60Hz: ô không đúng dạng cột: 10 "40HQ" ⏎ | SC2500WCF | SC2500WCE | 2200 | 2000 | 20M33D2460E311 | 16 | 65.4 | 9000*2100*2450 | 15500 | 40HQ | 20000
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC2750WCF		WEICHAI 60Hz: 12 ô, tiêu đề 11 cột ⏎ | SC2750WCF | SC2750WCE | 2420 | 2200 | 12M55D2420E311 | 16 | 65.65 | 6600*2200*2500 | 14000 | 40HQ | 18500 | 有直列4缸、6缸；V型12缸。其功率覆盖范围为
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC2812WCF		WEICHAI 60Hz: 13 ô, tiêu đề 11 cột ⏎ | SC2812WCF | SC2812WCE | 2500 | 2250 | 12M55D2700E311 | 20 | 65.65 | 6600*2200*2500 | 14500 | 40HQ | 19000 | 50KW—800KW，具有优良的动力性、经济性、稳定 | has 4, 6 cylinders in line and 12 cylinders V, and covers 50KW
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1000PF		PERKINS 50Hz: 13 ô, tiêu đề 11 cột ⏎ | 珀金斯发动机进口机型是由美国卡特彼勒及英国劳斯 | excellent service to customers in every corner of the world. | SC1000PF | SC1000PE | 880 | 800 | 4008TAG2 | 8 | 30.561 | 4700*2050*2300 | 7611 | 20ft container | 11111
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1000PF		PERKINS 50Hz: 13 ô, tiêu đề 11 cột ⏎ | 莱斯生产的，此类发动机采用新技术及高强度耐磨材 | The imported Perkins engine is manufactured by Caterpillar | SC1000PF | SC1000PE | 880 | 800 | 4008TAG2A | 8 | 30.561 | 4700*2050*2300 | 7611 | 20ft container | 11111
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1125PF		PERKINS 50Hz: 13 ô, tiêu đề 11 cột ⏎ | 料，品质优越。此外，Perkins在中国无锡设有生产基 | and Rolls Royce. These engines are made of new technology | SC1125PF | SC1125PE | 1000 | 900 | 4008-30TAG3 | 8 | 30.561 | 4900*2100*2400 | 7750 | 20ft container | 11250
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1250PF		PERKINS 50Hz: 13 ô, tiêu đề 11 cột ⏎ | 地由Perkins直接生产管理。 | and high-strength wear-resistant materials. In addition, | SC1250PF | SC1250PE | 1100 | 1000 | 4012*46TWG2A | 12 | 45.842 | 5100*2220*2300 | 9154 | 20HQ container | 13154
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1500PF		PERKINS 50Hz: 13 ô, tiêu đề 11 cột ⏎ | 珀金斯柴油发电机组规格全、品种多、结构紧凑、效 | Perkins has a production facility in Wuxi, China, which is | SC1500PF | SC1500PE | 1320 | 1200 | 4012-46TAG2A | 12 | 45.842 | 5100*2220x2350 | 11580 | 20HQ container | 15580
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1710PF		PERKINS 50Hz: 13 ô, tiêu đề 11 cột ⏎ | 率高、废气排放污染低、达到欧三环保排放标准，部 | directly managed by Perkins. | SC1710PF | SC1710PE | 1500 | 1368 | 4012-46TAG3A | 12 | 45.842 | 5100x2220*2400 | 11580 | 20HQ container | 15580
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1850PF		PERKINS 50Hz: 13 ô, tiêu đề 11 cột ⏎ | 分机型符合美国EPA排放标准。其功率覆盖范围为 | Perkins diesel generator sets have full specifications, | SC1850PF | SC1850PE | 1600 | 1480 | 4016TAG1A | 16 | 61.123 | 6600*2250*2750 | 16500 | 40HQ container | 24500
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC2000PF		PERKINS 50Hz: 13 ô, tiêu đề 11 cột ⏎ | 7KW-1800KW。 | variet-ies, compact structure, high efficiency, low emission | SC2000PF | SC2000PE | 1800 | 1600 | 4016TAG2A | 16 | 61.123 | 6600*2250*2750 | 16500 | 40HQ container | 24500
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC2250PF		PERKINS 50Hz: 12 ô, tiêu đề 11 cột ⏎ | pollution, and meet Euro Ill environmental emission stan- | SC2250PF | SC2250PE | 2000 | 1800 | 4016-61TRG3 | 16 | 61.123 | 6900*2250x2750 | 17500 | 40HQ container | 25500
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1000YCF		YUCHAI trái | phải (trang 09–10): ô không đúng dạng cột: 10 "20ft container" ⏎ | SC1000YCF | SC1000YCE | 880 | 800 | YC12VTD1350*D32 | 12 | 39.2 | 4800*2550*2520 | 7350 | 20ft container | 9150
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1125YCF		YUCHAI trái | phải (trang 09–10): ô không đúng dạng cột: 10 "20ft container" ⏎ | SC1125YCF | SC1125YCE | 1000 | 900 | YC12VTD1500*D32 | 12 | 39.2 | 4800*2550*2520 | 8700 | 20ft container | 13700
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1250YCF		YUCHAI trái | phải (trang 09–10): ô không đúng dạng cột: 10 "20ft container" ⏎ | SC1250YCF | SC1250YCE | 1100 | 1000 | YC12VTD1680*D32 | 12 | 39.2 | 4800*2550*2520 | 14156 | 20ft container | 22156
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1375YCF		YUCHAI trái | phải (trang 09–10): ô không đúng dạng cột: 10 "20ft container" ⏎ | SC1375YCF | SC1375YCE | 1200 | 1100 | YC12VTD1860*D32 | 12 | 39.2 | 4800*2550*2520 | 14356 | 20ft container | 22356
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1500YCF		YUCHAI trái | phải (trang 09–10): ô không đúng dạng cột: 10 "20ft container" ⏎ | SC1500YCF | SC1500YCE | 1320 | 1200 | YC12VTD2070*D32 | 12 | 39.2 | 4800*2550*2520 | 14614 | 20ft container | 22614
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1688YCF		YUCHAI trái | phải (trang 09–10): ô không đúng dạng cột: 10 "4Oft container" ⏎ | SC1688YCF | SC1688YCE | 1500 | 1350 | YC16VTD2270*D32 | 16 | 52.26 | 5200*2200*2820 | 12014 | 4Oft container | 20014
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC1875YCF		YUCHAI trái | phải (trang 09–10): ô không đúng dạng cột: 10 "4Oft container" ⏎ | SC1875YCF | SC1875YCE | 1650 | 1500 | YC16VTD2510*D32 | 16 | 52.26 | 5200*2200*2820 | 12352 | 4Oft container | 20352
+a	senci vẫn bỏ: ô kích thước container / 40HQ (C1)	senci	5001	SC2125YCF		YUCHAI trái | phải (trang 09–10): ô không đúng dạng cột: 10 "4Oft container" ⏎ | SC2125YCF | SC2125YCE | 1800 | 1700 | YC16VTD2700*D32 | 16 | 52.26 | 5200*2200*2820 | 12352 | 4Oft container | 20352
+a	senci vẫn bỏ: thiếu ô xi lanh	senci	5001	SC675WCF	6M33D670E200	| SC675WCF | SC675WCE | 600 | 540 | 6M33D670E200 | 19.6 | 3800*1600*1900 | 5200 | 4500*2000*2250 | 6100
+c	bản ghi đổi (alternator)	sr-genset	2010		SA224-70	other: "SA224-70" → "SP344CC" ⏎ | 87.5 | 70 | 80 | 64 | SP344CC | ECM | TAL-A44-C | SA224-70 | UCI224G | 2268*1094*1576 | 3151*1142*1714
+c	bản ghi đổi (alternator)	sr-genset	2010		SA224-77	other: "SA224-77" → "SP344CC" ⏎ | 88 | 80.3 | 80 | 73 | SP344CC | ECM | TAL-A44-C | SA224-77 | UCI 224F | 2268*1094*1576 | 3151*1142*1714
+c	bản ghi đổi (engine)	sr-genset	2010		SA224-70	model: "SA224-70" → "SP344CC" ⏎ | 87.5 | 70 | 80 | 64 | SP344CC | ECM | TAL-A44-C | SA224-70 | UCI224G | 2268*1094*1576 | 3151*1142*1714
+c	bản ghi đổi (engine)	sr-genset	2010		SA224-77	model: "SA224-77" → "SP344CC" ⏎ | 88 | 80.3 | 80 | 73 | SP344CC | ECM | TAL-A44-C | SA224-77 | UCI 224F | 2268*1094*1576 | 3151*1142*1714
+c	bản ghi đổi (engine)	aosif	1109	264723127178.pdf	SP344CC	freq: 50 → null ; genset: "264723127178.pdf" → null ; power: {"prime":{"kVA":80,"kW":64}} → {"prime":{"kVA":80,"kW":64},"standby":{"kVA":88,"kW":70}} ; sheet: "bảng dọc" → undefined ; specs: [{"key":"controller","label":"Control module","value":"Deepsea 6120"},{"key":"pf → [{"key":"controller","label":"Control module","value":"Deepsea 6120"},{"key":"pf ⏎ 
+c	bản ghi đổi (engine)	powerzoo	356	H80P5	SP344CC	sheet: "bảng dọc" → undefined ; specs: [{"key":"fuel","label":"Fuel cons 100%(L/H)","value":"18.1"}] → [{"key":"fuel","label":"Fuel cons 100%(L/H)","value":"18.1"},{"key":"ip","label" ⏎ 
+c	bản ghi đổi (engine)	keypower	516	KP-H80P	SP344CC	sheet: "bảng dọc" → undefined ; specs: [{"key":"fuel","label":"Fuel cons 100%(L/H)","value":"18.1"}] → [{"key":"fuel","label":"Fuel cons 100%(L/H)","value":"18.1"},{"key":"ip","label" ⏎ 
+c	bản ghi đổi (alternator)	haitai-weifang	105			genset: null → "SP344CC" ⏎ | SP344CC | 64 | 80 | 70 | 88 | 73 | ECM | 68 | TAL-A44-C
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		KTA50-G3	genset: null → "YCM1000CC" ⏎ | YCM1000CC | 1375 | 1100 | 1250 | 1000 | CCEC | KTA50-G3 | 1097-1227 | 16 | Electronic | LVI634G | 1000kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		KTA50-G8	genset: null → "YCM1100CC" ⏎ | YCM1100CC | 1513 | 1210 | 1375 | 1100 | CCEC | KTA50-G8 | 1200-1429 | 16 | Electronic | PI734B | 1120kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		KTA50-GS8	genset: null → "YCM1200CC" ⏎ | YCM1200CC | 1650 | 1320 | 1500 | 1200 | CCEC | KTA50-GS8 | 1287-1429 | 16 | Electronic | PI734C | 1240kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		NT855-GA	genset: null → "YCM200CC" ⏎ | YCM200CC | 275 | 220 | 250 | 200 | CCEC | NT855-GA | 231-254 | 6 | Electronic | UCD274K | 200kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		NTA855-G1A	genset: null → "YCM220CC" ⏎ | YCM220CC | 303 | 242 | 275 | 220 | CCEC | NTA855-G1A | 261-291 | 6 | Electronic | HCI444D | 240kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		NTA855-G1B	genset: null → "YCM250CC" ⏎ | YCM250CC | 344 | 275 | 312.5 | 250 | CCEC | NTA855-G1B | 284-321 | 6 | Electronic | HCI444ES | 260kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		NTA855-G2A	genset: null → "YCM280CC" ⏎ | YCM280CC | 385 | 308 | 350 | 280 | CCEC | NTA855-G2A | 310-343 | 6 | Electronic | HCI444E | 280kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		NTAA855-G7	genset: null → "YCM300CC" ⏎ | YCM300CC | 413 | 330 | 375 | 300 | CCEC | NTAA855-G7 | 343-377 | 6 | Electronic | HCI444FS | 304kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		NTAA855-G7A	genset: null → "YCM320CC" ⏎ | YCM320CC | 440 | 352 | 400 | 320 | CCEC | NTAA855-G7A | 407 | 6 | Electronic | HCI444F | 320kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		KTA19-G3	genset: null → "YCM360CC" ⏎ | YCM360CC | 495 | 396 | 450 | 360 | CCEC | KTA19-G3 | 403-448 | 6 | Electronic | HCI544C | 400kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		KTA19-G3A	genset: null → "YCM400CC" ⏎ | YCM400CC | 550 | 440 | 500 | 400 | CCEC | KTA19-G3A | 448-504 | 6 | Electronic | HCI544C | 400kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		KTAA19-G5	genset: null → "YCM440CC" ⏎ | YCM440CC | 605 | 484 | 550 | 440 | CCEC | KTAA19-G5 | 470-555 | 6 | Electronic | HCI544D | 440kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		KTA19-G8	genset: null → "YCM480CC" ⏎ | YCM480CC | 660 | 528 | 600 | 480 | CCEC | KTA19-G8 | 575 | 6 | Electronic | HCI544E | 488kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		KTAA19-G6A	genset: null → "YCM500CC" ⏎ | YCM500CC | 688 | 550 | 625 | 500 | CCEC | KTAA19-G6A | 527-610 | 6 | Electronic | HCI544FS | 500kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		QSKTAA19-G3	genset: null → "YCM520CC" ⏎ | YCM520CC | 715 | 572 | 650 | 520 | CCEC | QSKTAA19-G3 | 574-634 | 6 | Electronic | HCI544F | 536kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		KTA38-G2	genset: null → "YCM600CC" ⏎ | YCM600CC | 825 | 660 | 750 | 600 | CCEC | KTA38-G2 | 664-731 | 12 | Electronic | LVI634B | 600kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		KTA38-G2B	genset: null → "YCM640CC" ⏎ | YCM640CC | 880 | 704 | 800 | 640 | CCEC | KTA38-G2B | 711-789 | 12 | Electronic | LVI634C | 640kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		KTA38-G2A	genset: null → "YCM720CC" ⏎ | YCM720CC | 990 | 792 | 900 | 720 | CCEC | KTA38-G2A | 813-895 | 12 | Electronic | LVI634D | 728kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		KTA38-G5	genset: null → "YCM800CC" ⏎ | YCM800CC | 1100 | 880 | 1000 | 800 | CCEC | KTA38-G5 | 880-970 | 12 | Electronic | LVI634E | 800kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	117		KTA38-G9	genset: null → "YCM900CC" ⏎ | YCM900CC | 1238 | 990 | 1125 | 900 | CCEC | KTA38-G9 | 1090 | 12 | Electronic | LVI634F | 904kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		KTA50-G3	genset: null → "YCM1000CC" ⏎ | YCM1000CC | 1375 | 1100 | 1250 | 1000 | CCEC | KTA50-G3 | 1097-1227 | 16 | Electronic | LVI634G | 1000kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		KTA50-G8	genset: null → "YCM1100CC" ⏎ | YCM1100CC | 1513 | 1210 | 1375 | 1100 | CCEC | KTA50-G8 | 1200-1429 | 16 | Electronic | PI734B | 1120kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		KTA50-GS8	genset: null → "YCM1200CC" ⏎ | YCM1200CC | 1650 | 1320 | 1500 | 1200 | CCEC | KTA50-GS8 | 1287-1429 | 16 | Electronic | PI734C | 1240kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		NT855-GA	genset: null → "YCM200CC" ⏎ | YCM200CC | 275 | 220 | 250 | 200 | CCEC | NT855-GA | 231-254 | 6 | Electronic | UCD274K | 200kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		NTA855-G1A	genset: null → "YCM220CC" ⏎ | YCM220CC | 303 | 242 | 275 | 220 | CCEC | NTA855-G1A | 261-291 | 6 | Electronic | HCI444D | 240kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		NTA855-G1B	genset: null → "YCM250CC" ⏎ | YCM250CC | 344 | 275 | 312.5 | 250 | CCEC | NTA855-G1B | 284-321 | 6 | Electronic | HCI444ES | 260kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		NTA855-G2A	genset: null → "YCM280CC" ⏎ | YCM280CC | 385 | 308 | 350 | 280 | CCEC | NTA855-G2A | 310-343 | 6 | Electronic | HCI444E | 280kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		NTAA855-G7	genset: null → "YCM300CC" ⏎ | YCM300CC | 413 | 330 | 375 | 300 | CCEC | NTAA855-G7 | 343-377 | 6 | Electronic | HCI444FS | 304kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		NTAA855-G7A	genset: null → "YCM320CC" ⏎ | YCM320CC | 440 | 352 | 400 | 320 | CCEC | NTAA855-G7A | 407 | 6 | Electronic | HCI444F | 320kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		KTA19-G3	genset: null → "YCM360CC" ⏎ | YCM360CC | 495 | 396 | 450 | 360 | CCEC | KTA19-G3 | 403-448 | 6 | Electronic | HCI544C | 400kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		KTA19-G3A	genset: null → "YCM400CC" ⏎ | YCM400CC | 550 | 440 | 500 | 400 | CCEC | KTA19-G3A | 448-504 | 6 | Electronic | HCI544C | 400kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		KTAA19-G5	genset: null → "YCM440CC" ⏎ | YCM440CC | 605 | 484 | 550 | 440 | CCEC | KTAA19-G5 | 470-555 | 6 | Electronic | HCI544D | 440kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		KTA19-G8	genset: null → "YCM480CC" ⏎ | YCM480CC | 660 | 528 | 600 | 480 | CCEC | KTA19-G8 | 575 | 6 | Electronic | HCI544E | 488kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		KTAA19-G6A	genset: null → "YCM500CC" ⏎ | YCM500CC | 688 | 550 | 625 | 500 | CCEC | KTAA19-G6A | 527-610 | 6 | Electronic | HCI544FS | 500kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		QSKTAA19-G3	genset: null → "YCM520CC" ⏎ | YCM520CC | 715 | 572 | 650 | 520 | CCEC | QSKTAA19-G3 | 574-634 | 6 | Electronic | HCI544F | 536kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		KTA38-G2	genset: null → "YCM600CC" ⏎ | YCM600CC | 825 | 660 | 750 | 600 | CCEC | KTA38-G2 | 664-731 | 12 | Electronic | LVI634B | 600kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		KTA38-G2B	genset: null → "YCM640CC" ⏎ | YCM640CC | 880 | 704 | 800 | 640 | CCEC | KTA38-G2B | 711-789 | 12 | Electronic | LVI634C | 640kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		KTA38-G2A	genset: null → "YCM720CC" ⏎ | YCM720CC | 990 | 792 | 900 | 720 | CCEC | KTA38-G2A | 813-895 | 12 | Electronic | LVI634D | 728kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		KTA38-G5	genset: null → "YCM800CC" ⏎ | YCM800CC | 1100 | 880 | 1000 | 800 | CCEC | KTA38-G5 | 880-970 | 12 | Electronic | LVI634E | 800kw
+c	bản ghi đổi (engine)	yongcai-elecmama	117		KTA38-G9	genset: null → "YCM900CC" ⏎ | YCM900CC | 1238 | 990 | 1125 | 900 | CCEC | KTA38-G9 | 1090 | 12 | Electronic | LVI634F | 904kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		KTA50-G3	genset: null → "YCM1000CC" ⏎ | YCM1000CC | 1375 | 1100 | 1250 | 1000 | CCEC | KTA50-G3 | 1097-1227 | 261 L/h | Electronic | LVI634G | 1000kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		KTA50-G8	genset: null → "YCM1100CC" ⏎ | YCM1100CC | 1513 | 1210 | 1375 | 1100 | CCEC | KTA50-G8 | 1200-1429 | 289 L/h | Electronic | PI734B | 1120kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		KTA50-GS8	genset: null → "YCM1200CC" ⏎ | YCM1200CC | 1650 | 1320 | 1500 | 1200 | CCEC | KTA50-GS8 | 1287-1429 | 309 L/h | Electronic | PI734C | 1240kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		NT855-GA	genset: null → "YCM200CC" ⏎ | YCM200CC | 275 | 220 | 250 | 200 | CCEC | NT855-GA | 231-254 | 53 L/h | Electronic | UCD274K | 200kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		NTA855-G1A	genset: null → "YCM220CC" ⏎ | YCM220CC | 303 | 242 | 275 | 220 | CCEC | NTA855-G1A | 261-291 | 61 L/h | Electronic | HCI444D | 240kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		NTA855-G1B	genset: null → "YCM250CC" ⏎ | YCM250CC | 344 | 275 | 312.5 | 250 | CCEC | NTA855-G1B | 284-321 | 68 L/h | Electronic | HCI444ES | 260kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		NTA855-G2A	genset: null → "YCM280CC" ⏎ | YCM280CC | 385 | 308 | 350 | 280 | CCEC | NTA855-G2A | 310-343 | 72 L/h | Electronic | HCI444E | 280kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		NTAA855-G7	genset: null → "YCM300CC" ⏎ | YCM300CC | 413 | 330 | 375 | 300 | CCEC | NTAA855-G7 | 343-377 | 86 L/h | Electronic | HCI444FS | 304kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		NTAA855-G7A	genset: null → "YCM320CC" ⏎ | YCM320CC | 440 | 352 | 400 | 320 | CCEC | NTAA855-G7A | 407 | 108 L/h | Electronic | HCI444F | 320kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		KTA19-G3	genset: null → "YCM360CC" ⏎ | YCM360CC | 495 | 396 | 450 | 360 | CCEC | KTA19-G3 | 403-448 | 97 L/h | Electronic | HCI544C | 400kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		KTA19-G3A	genset: null → "YCM400CC" ⏎ | YCM400CC | 550 | 440 | 500 | 400 | CCEC | KTA19-G3A | 448-504 | 90.95 Kg/hr | Electronic | HCI544C | 400kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		KTAA19-G5	genset: null → "YCM440CC" ⏎ | YCM440CC | 605 | 484 | 550 | 440 | CCEC | KTAA19-G5 | 470-555 | 113L per hour | Electronic | HCI544D | 440kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		KTA19-G8	genset: null → "YCM480CC" ⏎ | YCM480CC | 660 | 528 | 600 | 480 | CCEC | KTA19-G8 | 575 | 118.5 L/h | Electronic | HCI544E | 488kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		KTAA19-G6A	genset: null → "YCM500CC" ⏎ | YCM500CC | 688 | 550 | 625 | 500 | CCEC | KTAA19-G6A | 527-610 | 127.8 L/h | Electronic | HCI544FS | 500kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		QSKTAA19-G3	genset: null → "YCM520CC" ⏎ | YCM520CC | 715 | 572 | 650 | 520 | CCEC | QSKTAA19-G3 | 574-634 | 143 L/h | Electronic | HCI544F | 536kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		KTA38-G2	genset: null → "YCM600CC" ⏎ | YCM600CC | 825 | 660 | 750 | 600 | CCEC | KTA38-G2 | 664-731 | 167 L/h | Electronic | LVI634B | 600kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		KTA38-G2B	genset: null → "YCM640CC" ⏎ | YCM640CC | 880 | 704 | 800 | 640 | CCEC | KTA38-G2B | 711-789 | 125 L/h | Electronic | LVI634C | 640kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		KTA38-G2A	genset: null → "YCM720CC" ⏎ | YCM720CC | 990 | 792 | 900 | 720 | CCEC | KTA38-G2A | 813-895 | 191 L/h | Electronic | LVI634D | 728kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		KTA38-G5	genset: null → "YCM800CC" ⏎ | YCM800CC | 1100 | 880 | 1000 | 800 | CCEC | KTA38-G5 | 880-970 | 209 L/h | Electronic | LVI634E | 800kw
+c	bản ghi đổi (alternator)	yongcai-elecmama	306		KTA38-G9	genset: null → "YCM900CC" ⏎ | YCM900CC | 1238 | 990 | 1125 | 900 | CCEC | KTA38-G9 | 1090 | 211 Kg/hr | Electronic | LVI634F | 904kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		KTA50-G3	genset: null → "YCM1000CC" ⏎ | YCM1000CC | 1375 | 1100 | 1250 | 1000 | CCEC | KTA50-G3 | 1097-1227 | 261 L/h | Electronic | LVI634G | 1000kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		KTA50-G8	genset: null → "YCM1100CC" ⏎ | YCM1100CC | 1513 | 1210 | 1375 | 1100 | CCEC | KTA50-G8 | 1200-1429 | 289 L/h | Electronic | PI734B | 1120kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		KTA50-GS8	genset: null → "YCM1200CC" ⏎ | YCM1200CC | 1650 | 1320 | 1500 | 1200 | CCEC | KTA50-GS8 | 1287-1429 | 309 L/h | Electronic | PI734C | 1240kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		NT855-GA	genset: null → "YCM200CC" ⏎ | YCM200CC | 275 | 220 | 250 | 200 | CCEC | NT855-GA | 231-254 | 53 L/h | Electronic | UCD274K | 200kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		NTA855-G1A	genset: null → "YCM220CC" ⏎ | YCM220CC | 303 | 242 | 275 | 220 | CCEC | NTA855-G1A | 261-291 | 61 L/h | Electronic | HCI444D | 240kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		NTA855-G1B	genset: null → "YCM250CC" ⏎ | YCM250CC | 344 | 275 | 312.5 | 250 | CCEC | NTA855-G1B | 284-321 | 68 L/h | Electronic | HCI444ES | 260kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		NTA855-G2A	genset: null → "YCM280CC" ⏎ | YCM280CC | 385 | 308 | 350 | 280 | CCEC | NTA855-G2A | 310-343 | 72 L/h | Electronic | HCI444E | 280kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		NTAA855-G7	genset: null → "YCM300CC" ⏎ | YCM300CC | 413 | 330 | 375 | 300 | CCEC | NTAA855-G7 | 343-377 | 86 L/h | Electronic | HCI444FS | 304kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		NTAA855-G7A	genset: null → "YCM320CC" ⏎ | YCM320CC | 440 | 352 | 400 | 320 | CCEC | NTAA855-G7A | 407 | 108 L/h | Electronic | HCI444F | 320kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		KTA19-G3	genset: null → "YCM360CC" ⏎ | YCM360CC | 495 | 396 | 450 | 360 | CCEC | KTA19-G3 | 403-448 | 97 L/h | Electronic | HCI544C | 400kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		KTA19-G3A	genset: null → "YCM400CC" ⏎ | YCM400CC | 550 | 440 | 500 | 400 | CCEC | KTA19-G3A | 448-504 | 90.95 Kg/hr | Electronic | HCI544C | 400kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		KTAA19-G5	genset: null → "YCM440CC" ⏎ | YCM440CC | 605 | 484 | 550 | 440 | CCEC | KTAA19-G5 | 470-555 | 113L per hour | Electronic | HCI544D | 440kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		KTA19-G8	genset: null → "YCM480CC" ⏎ | YCM480CC | 660 | 528 | 600 | 480 | CCEC | KTA19-G8 | 575 | 118.5 L/h | Electronic | HCI544E | 488kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		KTAA19-G6A	genset: null → "YCM500CC" ⏎ | YCM500CC | 688 | 550 | 625 | 500 | CCEC | KTAA19-G6A | 527-610 | 127.8 L/h | Electronic | HCI544FS | 500kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		QSKTAA19-G3	genset: null → "YCM520CC" ⏎ | YCM520CC | 715 | 572 | 650 | 520 | CCEC | QSKTAA19-G3 | 574-634 | 143 L/h | Electronic | HCI544F | 536kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		KTA38-G2	genset: null → "YCM600CC" ⏎ | YCM600CC | 825 | 660 | 750 | 600 | CCEC | KTA38-G2 | 664-731 | 167 L/h | Electronic | LVI634B | 600kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		KTA38-G2B	genset: null → "YCM640CC" ⏎ | YCM640CC | 880 | 704 | 800 | 640 | CCEC | KTA38-G2B | 711-789 | 125 L/h | Electronic | LVI634C | 640kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		KTA38-G2A	genset: null → "YCM720CC" ⏎ | YCM720CC | 990 | 792 | 900 | 720 | CCEC | KTA38-G2A | 813-895 | 191 L/h | Electronic | LVI634D | 728kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		KTA38-G5	genset: null → "YCM800CC" ⏎ | YCM800CC | 1100 | 880 | 1000 | 800 | CCEC | KTA38-G5 | 880-970 | 209 L/h | Electronic | LVI634E | 800kw
+c	bản ghi đổi (engine)	yongcai-elecmama	306		KTA38-G9	genset: null → "YCM900CC" ⏎ | YCM900CC | 1238 | 990 | 1125 | 900 | CCEC | KTA38-G9 | 1090 | 211 Kg/hr | Electronic | LVI634F | 904kw
+c	bản ghi đổi (alternator)	jet-power	107	HD-100		other: null → "SP344CC" ⏎ | HD-100 | 100 | 80 | 91.25 | 73 | SP344CC | L4 | 3.4 | 98 x 113 | 15.7 | N/A | TAL-A44-C
+c	bản ghi đổi (engine)	xinhengxin-fujian	102		192F	genset: null → "D8000CC" ⏎ 
+c	bản ghi thêm (engine)	nenjo-generator	146	HJ64DS	SP344CC	 ⏎ | HJ64DS | 斗山 Doosan | SP344CC | 64.0 | 73.0
+c	bản ghi thêm (engine)	nenjo-generator	146	HJ73DS	SP344CC	 ⏎ | HJ73DS | 斗山 Doosan | SP344CC | 73.0 | 83.0
+c	bản ghi thêm (engine)	aosif	104	AD88	SP344CC	 ⏎ | AD88 | 80/64 | 88/70 | SP344CC | 13.6 | 4L | 3.4 |
+c	bản ghi thêm (engine)	elitech-power	10637	EPS500HYA-3S	D6CC	 ⏎ 
+c	bản ghi thêm (engine)	tide-power	5001	FB80-K	SP344CC	 ⏎ | FB80-K | 64 | 80 | 70 | 88 | SP344CC | 4L/TC | DSE4520
+c	bản ghi thêm (engine)	mecca-power	129	MC88D	SP344CC	 ⏎ | MC88D | 88 | 70 | 80 | 64 | SP344CC | Korea | 18.1 | 4L | 3.4 | ECU | China 3 | 2300*1000*1400 | 850
+c	bản ghi thêm (engine)	walter-yangzhou	113	WET-72	SP344CC	 ⏎ | WET-72 | 90 | 72 | 81 | 65 | SP344CC | 1850*800*1180
+c	bản ghi thêm (engine)	walter-yangzhou	105	WET-H90	SP344CC	 ⏎ | WET-H90 | 90 | 81 | Doosan | SP344CC | 1850*800*1180
+c	bản ghi thêm (engine)	aosif	115	AD98	SP344CC	 ⏎ | AD98 | 90/72 | 98/79 | SP344CC | 15.7 | 4L | 3.4 |
+c	bản ghi thêm (engine)	jet-power	107	HD-100	SP344CC	 ⏎ | HD-100 | 100 | 80 | 91.25 | 73 | SP344CC | L4 | 3.4 | 98 x 113 | 15.7 | N/A | TAL-A44-C
+c	bản ghi thêm (engine)	mecca-power	129	MC100D	SP344CC	 ⏎ | MC100D | 100 | 80 | 91 | 73 | SP344CC | Korea | 20.7 | 4L | 3.4 | ECU | China 3 | 2300*1000*1400 | 850
+c	bản ghi thêm (engine)	walter-yangzhou	113	WET-81	SP344CC	 ⏎ | WET-81 | 102 | 81 | 93 | 74 | SP344CC | 1850*800*1180
+c	bản ghi thêm (engine)	walter-yangzhou	105	WET-HD102	SP344CC	 ⏎ | WET-HD102 | 102 | 93 | Doosan | SP344CC | 1850*800*1180
+c	bản ghi thêm (engine)	agg-fuzhou	103	H100E6	SP344CC	 ⏎ | H100E6 | 100/80 | 90/72 | SP344CC | Hyundai
+c	bản ghi thêm (engine)	agg-fuzhou	111	H100E6	SP344CC	 ⏎ | H100E6 | 100/80 | 90/72 | SP344CC
+c	bản ghi thêm (engine)	powerzoo	194	H80P5	SP344CC	 ⏎ | H80P5 | 64/80 | 70/87.5 | SP344CC | View detail »
+c	bản ghi thêm (engine)	agg-fuzhou	103	H88E5	SP344CC	 ⏎ | H88E5 | 88/70 | 80/64 | SP344CC | Hyundai
+c	bản ghi thêm (engine)	agg-fuzhou	111	H88E5	SP344CC	 ⏎ | H88E5 | 88/70 | 80/64 | SP344CC
+c	bản ghi thêm (engine)	longkai-power	123	LG65DS	SP344CC	 ⏎ | LG65DS | 90 | 72 | 81 | 65 | SP344CC | OP1850*800*1180 | AT2388*1000*1450 |
+c	bản ghi thêm (engine)	longkai-power	123	LG74DS/I	SP344CC	 ⏎ | LG74DS/I | 102 | 81 | 93 | 74 | SP344CC | OP1850*800*1180 | AT2388*1000*1450 |
+c	bản ghi thêm (engine)	previa-ningde	106	PR65DS	SP344CC	 ⏎ | PR65DS | 90 | 72 | 81 | 65 | SP344CC | OP1850*800*1180 | AT2388*1000*1450
+c	bản ghi thêm (engine)	previa-ningde	106	PR74DS/I	SP344CC	 ⏎ | PR74DS/I | 102 | 81 | 93 | 74 | SP344CC | OP1850*800*1180 | AT2388*1000*1450
+c	bản ghi thêm (engine)	mamo-power	108	TD100	SP344CC	 ⏎ | TD100 | 72 | 90 | 79 | 100 | SP344CC | 83 | O | O | O
+c	bản ghi thêm (engine)	mamo-power	108	TD83	SP344CC	 ⏎ | TD83 | 60 | 75 | 66 | 83 | SP344CC | 73 | O | O | O
+c	bản ghi thêm (engine)	waeta-fujian	106	WTA-DS100	SP344CC	 ⏎ | WTA-DS100 | 100 | 80 | 91 | 73 | SP344CC | 4 L | 3.4 | Doosan Series.xlsx
+c	bản ghi thêm (engine)	waeta-fujian	106	WTA-DS88	SP344CC	 ⏎ | WTA-DS88 | 88 | 70 | 80 | 64 | SP344CC | 4 L | 3.4 | Doosan Series.xlsx
+a/b	top 30 vào: ranh (lượt có dòng mới / bản ghi mới vào, ra)	longkai-power	IB2200030282#0	LG90I	6BG1ZL1	longkai-power|6BG1ZL1|||LG90I|125|100|113|90|6BG1ZL1|OP2250*880*1300|AT3288*1130*1850|
+a/b	top 30 vào: ranh (lượt có dòng mới / bản ghi mới vào, ra)	longkai-power	IB2200030282#0	LG93I	6BG1Z1	longkai-power|6BG1Z1|||LG93I|128|102|116|93|6BG1Z1|OP2250*880*1300|AT3288*1130*1850|
+a/b	top 30 ra: động cơ có bản ghi mới / đổi	baifa-power	IB2200030282#0	BFV130V	TAD581VE	baifa-power|TAD581VE|UCI274D1||BFV130V|130|118|VOLVOPENTA|TAD581VE|ECU|UCI274D1|165|STAGEV|FRANCE|45MONTHS|●
+a/b	top 30 ra: động cơ có bản ghi mới / đổi	powerzoo	IB2200030282#0		TAD581VE	powerzoo|TAD581VE||MODEL:V115P5PRIMEPOWER(KW/KVA):92/115STANDBYPOWER(KW/KVA):100/125ENGINE:TAD581VEFREQUENCY:50HZFUELCONS100%(L/H):248ENGINEMODEL:TAD581VEPROTECTIONGRADE:IP23
+a/b	top 30 vào: dòng saonon mới	saonon	IB2300116009#0	S715CC	QSKTAA19G4NR2	saonon|QSKTAA19G4NR2|HCI544F||S715CC|713|570|650|520|QSKTAA19G4NR2|HCI544F|145|3525×1550×2032|6600|5000×1983×2371|9000|1700|84
+a/b	top 30 ra: ranh (lượt có dòng mới / bản ghi mới vào, ra)	elitech-power	IB2300116009#0	625KVA	12V1600G12F	elitech-power|12V1600G12F||MODEL:EPS625MTA3S|625KVA|3PHASE|50HZ|POWER(KVA)|625|ENGINEMODEL|12V1600G12F|PHASE|3PHASE|FREQUENCY(HZ)|50HZ
+a/b	top 30 vào: ranh (lượt có dòng mới / bản ghi mới vào, ra)	rcg-power	IB2300127113#0	RHD400D5S	P158LE	rcg-power|P158LE|TALA473A||RHD400D5S|400KVA/320KW|440KVA/352KW|P158LE|TALA473A|PDF
+a/b	top 30 vào: dòng saonon mới	saonon	IB2300127113#0	S415JMI	S6B3PTA	saonon|S6B3PTA|HCI444FS||S415JMI|413|330|375|300|S6B3PTA|HCI444FS|/|/|/|/|/|/|50
+a/b	top 30 ra: ranh (lượt có dòng mới / bản ghi mới vào, ra)	kaihua-genset	IB2300127113#0	KH300GF	P158LE	kaihua-genset|P158LE|||KH300GF|4125|330|375|300|P158LE|3120X1390X1690|2885
+a/b	top 30 ra: động cơ có bản ghi mới / đổi	suneco-linyi	IB2300127113#0	ECO413SL	S6B3PTA	suneco-linyi|S6B3PTA|ECO413SL||ECO413SL|413KVA|330KW|375KVA|300KW|S6B3PTA|JAPAN|6|ECO413SL
+a/b	top 30 vào: dòng saonon mới	saonon	IB2400100405#0	S2500EC	QSK60G8	saonon|QSK60G8|S7L1DH4||S2500EC|2500|2000|2250|1800|QSK60G8|S7L1DH4|449|6200*2500*3000|16500|/|/|60|16V|280
+a/b	top 30 ra: động cơ có bản ghi mới / đổi	aksa-power	IB2400100405#0		QSK60G8	aksa-power|QSK60G8||400/23120000250018160022703609
+a/b	top 30 vào: dòng saonon mới	saonon	IB2400325367#0	S88HC	QSB39G3	saonon|QSB39G3|UCI224G||S88HC|88|70|80|64|QSB39G3|UCI224G|/|/|/|/|/|/|/
+a/b	top 30 ra: động cơ có bản ghi mới / đổi	longkai-power	IB2400325367#0	LG64C	QSB39G3	longkai-power|QSB39G3|||LG64C|88|70|80|64|QSB39G3|OP1850*800*1290|AT2538*1000*1550|DOWNLOAD
+a/b	top 30 =: chỉ đổi chỗ		IB2400533611#0			
+a/b	top 30 =: chỉ đổi chỗ		IB2400596787#0			
+a/b	top 30 vào: dòng saonon mới	saonon	IB2500268545#0	S715CC	QSKTAA19G4NR2	saonon|QSKTAA19G4NR2|HCI544F||S715CC|713|570|650|520|QSKTAA19G4NR2|HCI544F|145|3525×1550×2032|6600|5000×1983×2371|9000|1700|84
+a/b	top 30 ra: ranh (lượt có dòng mới / bản ghi mới vào, ra)	elitech-power	IB2500268545#0	660KVA	12V1600G12F	elitech-power|12V1600G12F||MODEL:EPS660MTA3SB|660KVA|3PHASE|50HZ|POWER(KVA)|660|ENGINEMODEL|12V1600G12F|PHASE|3PHASE|FREQUENCY(HZ)|50HZ
+a/b	top 30 vào: dòng saonon mới	saonon	IB2500291421#0	S650JMI	S6RPTA	saonon|S6RPTA|HCI544E||S650JMI|650|520|575|460|S6RPTA|HCI544E|/|3600×1610×2180|5300|5000×1900×2500|7000|1200|94
+a/b	top 30 ra: động cơ có bản ghi mới / đổi	jianghao-genset	IB2500291421#0	JHSL500GF	S6RPTA	jianghao-genset|S6RPTA|||JHSL500GF|500|625|900|S6RPTA|6|170*180|245|196|3600*1600*2300|5000|CLICK
+a/b	top 30 vào: dòng saonon mới	saonon	IB2500371475#0	S550JMI	S6A3PTAA	saonon|S6A3PTAA|HCI544C||S550JMI|550|440|500|400|S6A3PTAA|HCI544C|/|/|/|/|/|/|80
+a/b	top 30 ra: động cơ có bản ghi mới / đổi	comappower	IB2500371475#0	COM651SL	S6RPTA	comappower|S6RPTA|||COM651SL|651KVA|521KW|593KVA|474KW|S6RPTA|JAPAN|6|COM651SL
+a/b	top 30 =: chỉ đổi chỗ		IB2500473200#0			
+a/b	top 30 vào: dòng saonon mới	saonon	IB2500533266#1	S330JMI	S6BPTA2	saonon|S6BPTA2|HCI444D||S330JMI|330|264|300|240|S6BPTA2|HCI444D|/|/|/|/|/|/|/
+a/b	top 30 vào: động cơ có bản ghi mới / đổi	wintpower	IB2500533266#1	WTMEE315	S6BPTA2	wintpower|S6BPTA2|||WTMEE315|315/252|288/230|66|S6BPTA2|6L|1288|24|291|ELEC|3180*1350*1770|2858
+a/b	top 30 ra: ranh (lượt có dòng mới / bản ghi mới vào, ra)	ettes-power	IB2500533266#1	ET300	6R1600G10F	ettes-power|6R1600G10F|||ET300|220|275|240|300|6R1600G10F|274|6L|TBA|3120*1180*1800|2950|
+a/b	top 30 ra: ranh (lượt có dòng mới / bản ghi mới vào, ra)	victory-generator	IB2500533266#1	V240M	6R1600G70F	victory-generator|6R1600G70F|||V240M|50|220|275|240|300|6R1600G70F|52|6L|3000*1450*1815|2760|4350*1500*2260|4870
+a/b	top 30 vào: ranh (lượt có dòng mới / bản ghi mới vào, ra)	longkai-power	IB2600252022#0	LG80X	6CDF2D14DYFD10W	longkai-power|6CDF2D14DYFD10W|||LG80X|110|88|100|80|6CDF2D14DYFD10W|OP2250*880*1300|AT2688*1080*1450|
+a/b	top 30 ra: động cơ có bản ghi mới / đổi	baifa-power	IB2600252022#0	BFV130V	TAD581VE	baifa-power|TAD581VE|UCI274D1||BFV130V|130|118|VOLVOPENTA|TAD581VE|ECU|UCI274D1|165|STAGEV|FRANCE|45MONTHS|●
+a/b	top 30 vào: dòng saonon mới	saonon	IB2600513216#0	S3000EC	QSK78G9	saonon|QSK78G9|LVSI804S||S3000EC|3000|2400|2750|2200|QSK78G9|LVSI804S|/|7200*2900*3830|20000|13000*3500*4350|38000|3000|466
+a/b	top 30 ra: động cơ có bản ghi mới / đổi	aosif	IB2600513216#0	PRIMEPOWER	QSK78G9	aosif|QSK78G9||GENERALPERFORMANCEDATA|PRIMEPOWER|2750KVA/2200KW|BRAND|CUMMINSENGINE|STANDBYPOWER|3000KVA/2400KW|MODEL|QSK78G9|FREQUENCY/SPEED|50HZ/1500RPM|CONTROLMODULE|DEEPSEA7320|RATEDPOWERFACTOR(COSΦ)|08|RATEDCURRENT|3969A|STANDARDVOLTAGE|230V/400V|PHASES|3|STARTINGVOLTAGE|DC24V|FUELCONSUMPTION|S
+c	top 30 vào: dòng sr-genset mới	sr-genset	IB2300201430#0	875	SP344CC	sr-genset|SP344CC|TALA44C||875|70|80|64|SP344CC|ECM|TALA44C|SA22470|UCI224G|2268*1094*1576|3151*1142*1714
+c	top 30 ra: ranh (lượt có dòng mới / bản ghi mới vào, ra)	sanq-power	IB2300201430#0	SQP1006	1104C44TAG1	sanq-power|1104C44TAG1|UCI224F||SQP1006|80/100|72/90|1104C44TAG1|UCI224F|WUXI|805|1597|1750×850×1300|2300×1133×1376|
+c	top 30 vào: dòng tide-power có ở gốc	tide-power	IB2300340671#0	PC75LP	LP435EG2	tide-power|LP435EG2|||PC75LP|60|75|64|80|LP435EG2|4L/TCW|DSE4520
+c	top 30 vào: dòng longkai-power có ở gốc	longkai-power	IB2300340671#0	LG65X	4110/125Z11DYFD10W	longkai-power|4110/125Z11DYFD10W|||LG65X|89|72|81|65|4110/125Z11DYFD10W|OP1900*800*1250|AT2688*1080*1450|
+c	top 30 ra: dòng sr-genset có ở gốc	sr-genset	IB2300340671#0	875	SA22470	sr-genset|SA22470|TALA44C||875|70|80|64|SP344CC|ECM|TALA44C|SA22470|UCI224G|2268*1094*1576|3151*1142*1714
+c	top 30 ra: dòng sr-genset có ở gốc	sr-genset	IB2300340671#0	88	SA22477	sr-genset|SA22477|TALA44C||88|803|80|73|SP344CC|ECM|TALA44C|SA22477|UCI224F|2268*1094*1576|3151*1142*1714
+c	top 30 vào: dòng elitech-power có ở gốc	elitech-power	IB2400156683#0	80KVA	R6105ZDS	elitech-power|R6105ZDS||MODEL:EPS80KFA3SB|80KVA|3PHASE|50HZ|POWER(KVA)|80|ENGINEMODEL|R6105ZDS|PHASE|3PHASE|FREQUENCY(HZ)|50HZ|FUELTANKCAPACITY|8HOURS|EXTENDEDOPTIONAVAILABLE
+c	top 30 ra: dòng sr-genset có ở gốc	sr-genset	IB2400156683#0	875	SA22470	sr-genset|SA22470|TALA44C||875|70|80|64|SP344CC|ECM|TALA44C|SA22470|UCI224G|2268*1094*1576|3151*1142*1714
+c	top 30 vào: dòng sr-genset mới	sr-genset	IB2400563426#1	875	SP344CC	sr-genset|SP344CC|TALA44C||875|70|80|64|SP344CC|ECM|TALA44C|SA22470|UCI224G|2268*1094*1576|3151*1142*1714
+c	top 30 ra: ranh (lượt có dòng mới / bản ghi mới vào, ra)	wintpower	IB2400563426#1	GENSETMODELNO	R4105BZLDS	wintpower|R4105BZLDS|WT224G68||GENSETMODELNO|WTR83
+c	top 30 vào: dòng sr-genset mới	sr-genset	IB2400584038#0	875	SP344CC	sr-genset|SP344CC|TALA44C||875|70|80|64|SP344CC|ECM|TALA44C|SA22470|UCI224G|2268*1094*1576|3151*1142*1714
+c	top 30 vào: dòng powerzoo mới	powerzoo	IB2400584038#0	H80P5	SP344CC	powerzoo|SP344CC|||H80P5|64/80|70/875|SP344CC|VIEWDETAIL»
+c	top 30 vào: ranh (lượt có dòng mới / bản ghi mới vào, ra)	sanq-power	IB2400584038#0	SQFP88	NEF45SM3S500	sanq-power|NEF45SM3S500|UCI224G||SQFP88|70/88|64/80|NEF45SM3S500|UCI224G|4L|45
+c	top 30 vào: dòng longkai-power có ở gốc	longkai-power	IB2400584038#0	LG64BD	4M10G88/5	longkai-power|4M10G88/5|LSA443S2||LG64BD|704|88|64|80|4M10G88/5|LK224F|LSA443S2|OP1900*870*1180|AT2688*1080*1450|
+c	top 30 ra: dòng powerzoo có ở gốc	powerzoo	IB2400584038#0		SP344CC	powerzoo|SP344CC||MODEL:H80P5PRIMEPOWER(KW/KVA):64/80STANDBYPOWER(KW/KVA):70/875ENGINE:SP344CCFREQUENCY:50HZFUELCONS100%(L/H):181ENGINEMODEL:SP344CCPROTECTIONGRADE:IP23
+c	top 30 ra: dòng sr-genset có ở gốc	sr-genset	IB2400584038#0	875	SA22470	sr-genset|SA22470|TALA44C||875|70|80|64|SP344CC|ECM|TALA44C|SA22470|UCI224G|2268*1094*1576|3151*1142*1714
+c	top 30 ra: dòng sr-genset có ở gốc	sr-genset	IB2400584038#0	88	SA22477	sr-genset|SA22477|TALA44C||88|803|80|73|SP344CC|ECM|TALA44C|SA22477|UCI224F|2268*1094*1576|3151*1142*1714
+c	top 30 ra: động cơ có bản ghi mới / đổi	long-gen	IB2400584038#0	LGDO88	SP344CC	long-gen|SP344CC|TALA44C||LGDO88|64|80|70|88|SP344CC|WHI224G|TALA44C|1850*800*1350|800|2280*950*1510|1150|DOWNLOAD
