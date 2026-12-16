@@ -41,10 +41,10 @@ test("genmac: bản ghi theo đúng ô của đúng model (50 Hz LTP / PRP kVA; 
   const r = (g) => recs.filter((o) => o.n >= 5001 && o.genset === g);
   const [a] = r("DUPLEX G10PO");
   assert.deepEqual([a.model, a.freq, a.power, a.makes.map((x) => x.name)], ["403A-11G1", 50, { standby: { kVA: 10 }, prime: { kVA: 9 } }, ["Perkins"]]);
-  assert.deepEqual(Object.fromEntries(a.specs.map((x) => [x.key, x.value])), { speed: "1500", cyl: "3", weight: "358" });
+  assert.deepEqual(Object.fromEntries(a.specs.map((x) => [x.key, x.value])), { speed: "1500", cyl: "3", weight: "358", disp: "1131" });
   const [b] = r("DUPLEX GU17PO");
   assert.deepEqual([b.model, b.freq, b.power], ["403A-15G1", 60, { prime: { kW: 12, kVA: 15 }, standby: { kW: 13, kVA: 17 } }]);
-  assert.deepEqual(Object.fromEntries(b.specs.map((x) => [x.key, x.value])), { cyl: "3", weight: "380" });
+  assert.deepEqual(Object.fromEntries(b.specs.map((x) => [x.key, x.value])), { cyl: "3", weight: "380", disp: "1496" });
   // trang Doosan (mở + cách âm, một chú thích "| DS | Motore DOOSAN" dưới cả hai bảng): mã "DSS" ↔ chữ DS
   const t = S.specTables.find((x) => x.n === 5001 && x.rows.some((y) => y.startsWith("| DIAMOND G308DSS |")));
   assert.match(t.title, /: DS Motore DOOSAN \(50Hz\)$/);
@@ -59,8 +59,8 @@ test("genmac: dòng không đủ chắc bị bỏ, không ghép / không đổi 
   assert.match(why(b, "| BETA-GAS GU40GO |"), /dòng model 10 ô/);
   assert.match(why(b, "| ALPHA-AIR GU50DO |"), /không có đủ tiêu đề cột \(\| PRP \| PRP\)/); // chữ tiêu đề "| RP | PRP"
   for (const g of ["ZEUS GU13011CO", "EXPERT G250VO", "ALPHA-AIR GU50DO"]) assert.equal(recs.filter((o) => o.n >= 5001 && o.genset === g).length, 0, g);
-  // chỉ ô có tiêu đề bộ đọc hiểu: không ô "cm3", "l", "h", mã tủ "QFIA-G4500" (không thành bộ điều khiển)
-  assert.deepEqual([...new Set(recs.filter((o) => o.n >= 5001).flatMap((o) => o.specs.map((x) => x.key)))].sort(), ["cyl", "speed", "weight"]);
+  // chỉ ô có tiêu đề bộ đọc hiểu: không ô "l", "h", mã tủ "QFIA-G4500" (không thành bộ điều khiển); "cm3" chỉ theo danh sách (test dưới)
+  assert.deepEqual([...new Set(recs.filter((o) => o.n >= 5001).flatMap((o) => o.specs.map((x) => x.key)))].sort(), ["cyl", "disp", "speed", "weight"]);
   assert.equal(recs.filter((o) => o.n >= 5001 && o.kind !== "engine").length, 0);
 });
 
@@ -89,4 +89,27 @@ test("genmac GM_THOUSANDS (Khoa 16/12/2026): mỗi mục là dòng nguyên văn 
   assert.deepEqual(one("ZEUS RGU1101PO").map((o) => [o.model, o.power]), [["4008-TAG2", { prime: { kW: 796, kVA: 995 }, standby: { kW: 878, kVA: 1098 } }]]);
   assert.deepEqual(one("ZEUS GU1001CO").map((o) => [o.model, o.freq]), [["QSK23G3", 60]]);
   assert.deepEqual(one("ZEUS G2500BO").map((o) => o.specs.map((x) => x.key)), [["speed", "cyl"]]);
+});
+
+test("genmac cột cm3 (Khoa 16/12/2026): chỉ cặp động cơ + ô nguyên văn đã soát với tờ hãng / NCC khác; đọc là cc qua nhãn, không đổi số", async () => {
+  await import(pathToFileURL(path.join(ROOT, "..", "web", "spec-norm.js")).href);
+  const SN = globalThis.GenbidSpecNorm;
+  const cm = (o) => { const c = String(o.line).replace(/^\|\s*/, "").split(" | "); return o.n === 5001 ? [c[3], c[6]] : [c[5], c[7]]; };
+  const got = recs.filter((o) => o.n >= 5001 && o.specs.some((x) => x.key === "disp"));
+  assert.equal(got.length, 280);
+  assert.equal(new Set(got.map((o) => `${o.n}|${cm(o).join(":")}`)).size, 139);
+  for (const o of got) {
+    const sp = o.specs.find((x) => x.key === "disp"), [eng, cell] = cm(o);
+    assert.deepEqual([sp.label, sp.value, eng], ["cm3", cell, o.model]); // số y ô in
+    const nm = SN.normalizeRecord(o).find((x) => x.key === "disp");
+    assert.deepEqual([nm.unit, nm.num, nm.missing], ["L", +cell / 1000, []], `${o.genset}`); // cc → L do spec-norm (l_from_cc)
+  }
+  // ô in sai số máy / mất chữ số / làm tròn khác tờ hãng: không đọc
+  const none = (n, eng, cell) => assert.equal(recs.filter((o) => o.n === n && o.model === eng && cm(o)[1] === cell && o.specs.some((x) => x.key === "disp")).length, 0, `${eng} ${cell}`);
+  none(5001, "6M21G440/5", "1254"); none(5001, "6M33G660/5", "1960"); none(5001, "6M16G275/5", "9000"); none(5001, "12M26G1100/5", "3180");
+  none(5001, "TAD842GE", "12780"); none(5001, "TAD841GE", "7150"); none(5001, "CURSOR13TE2F", "1288"); none(5001, "KDI1903M", "1649");
+  none(5001, "KDI2504M", "1861"); none(5001, "2506A-E15TAG1", "15000"); none(5001, "3029HFU20", "4500"); none(5002, "4045HFU20", "6800");
+  none(5002, "4012-46TWG2A", "45480"); none(5002, "S8000 AM1", "3200"); none(5001, "DP086CE", "11051");
+  // cặp đúng thì đọc ở mọi dòng của nó
+  assert.ok(recs.some((o) => o.n === 5001 && o.model === "6M16G220/5" && o.specs.some((x) => x.key === "disp" && x.value === "9730")));
 });

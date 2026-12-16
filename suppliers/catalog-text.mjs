@@ -334,11 +334,11 @@ export const GM_THOUSANDS = {
 };
 CATALOG_TEXT.genmac = [
   { file: "GENMAC_CG50Hz-Industrial", model: GM_MODEL, known: false,
-    pairs: { freq: 50, first: GM_FIRST50, second: GM_SECOND, keep: [0, 1, 2, 3, 4, 6, 14], power: [1, 2],
-      header: "| MODEL | LTP kVA | PRP kVA | ENGINE model | RPM | cylinders | Kg", mark: ["| LTP | PRP", "| kVA | kVA", "| model | RPM", "| cylinders | cm3"], legend: GM_LEGEND } },
+    pairs: { freq: 50, first: GM_FIRST50, second: GM_SECOND, keep: [0, 1, 2, 3, 4, 6, 7, 14], power: [1, 2],
+      header: "| MODEL | LTP kVA | PRP kVA | ENGINE model | RPM | cylinders | cm3 | Kg", mark: ["| LTP | PRP", "| kVA | kVA", "| model | RPM", "| cylinders | cm3"], legend: GM_LEGEND } },
   { file: "GENMAC_CG60Hz-Industrial", model: GM_MODEL, known: false,
-    pairs: { freq: 60, first: GM_FIRST60, second: GM_SECOND, keep: [0, 1, 2, 3, 4, 5, 7, 15], power: [1, 2, 3, 4],
-      header: "| MODEL | PRP kW | PRP kVA | LTP kW | LTP kVA | ENGINE model | cylinders | Kg", mark: ["| kW | kVA", "| PRP | PRP", "| LTP | LTP", "| cylinders | cm3"], legend: GM_LEGEND } },
+    pairs: { freq: 60, first: GM_FIRST60, second: GM_SECOND, keep: [0, 1, 2, 3, 4, 5, 7, 8, 15], power: [1, 2, 3, 4],
+      header: "| MODEL | PRP kW | PRP kVA | LTP kW | LTP kVA | ENGINE model | cylinders | cm3 | Kg", mark: ["| kW | kVA", "| PRP | PRP", "| LTP | LTP", "| cylinders | cm3"], legend: GM_LEGEND } },
 ];
 
 // `pairs` (genmac): { tables, dropped, missing } as readCatalog.
