@@ -98,9 +98,14 @@
   // The make may be written before it ("DEUTZ TCD 24V12", cgm-italia n101 750DZ; tidyModel then drops it) and the code may be
   // "TCD 24V12" (two figures, V, two figures) instead of four figures (sua-nho-luot-7).
   const DEUTZ_CODE = /^(?:DEUTZ\s)?(?:BF\d?M|TCD)\s?(?:\d{4}|\d{2}V\d{2})(?:\s[A-Z0-9]{1,3}){0,3}$/i;
-  // Doosan DP054CC / DP086CC / DP222CC (the trailing "CC" is part of the code, not a displacement in cc): the one exception to the "<digit>CC" rule of `isCode`.
+  // Doosan DP054CC / DP086CC / DP222CC (the trailing "CC" is part of the code, not a displacement in cc): an exception to the "<digit>CC" rule of `isCode`.
   // cgm-italia n1001 writes "DP222 CC" with a space (buoc-3-p2).
   const DOOSAN_DP = /^DP\d{3}\s?CC$/i;
+  // saonon's Cummins CCEC gensets "S250CC" … "S1650CC" (tờ 2019 n5003, catalogue-tiep-2 C3, Khoa 16/12/2026 "theo đề xuất"): the
+  // second exception, as narrow — one capital S joined to 2–4 digits and capital "CC", the whole cell. Before it the "250CC" read as
+  // a displacement and the row gave a record with no genset. NOT widened to other letters joined to digits + CC (yongcai-elecmama
+  // "YCM200CC", Doosan "SP344CC", "D8000CC"): those cells change records of other suppliers, a question of their own.
+  const SAONON_CC = /^S\d{2,4}CC$/;
   const DOOSAN_P = /^P\d{3}(?:TI|LE)\b/i; // Doosan engines that look like an alternator's P-frame ALT_CODE
   // Doosan P-engines the suppliers write with another ending ("P086T1-1", "P126T1-11", "P086TA", "P086LA", "P158FE", "P222FE"): the same
   // rule as DOOSAN_P (one alternator-shaped code of the row, under an engine title, nothing else taken as the engine), an explicit
@@ -757,7 +762,7 @@
     if (/[\u3000-\u9fff\uff00-\uffef]/.test(s) || /^\d+(\.\d+)?\s*k(w|va)\s*\/\s*\d/i.test(s)) return false;
     if (/\d\s*[*×xX]\s*\d+\s*[*×xX]\s*\d/.test(s)) return false;
     if (/^\d+(\.\d+)?\s*[*×xX]\s*\d+/.test(s)) return false;
-    if (/^[\d.,~\-–/\s]+(hz|rpm|r\/min|v|vac|kv|l|ltr|kg|kgs|mm|kw|kva|kwe|db|dba|a|%|cc|ml|g\/kwh|g\/kw\.h|l\/h|l\/jam|hp|ps|nm|°c|h|hrs?)$/i.test(s) || (/\d\s?cc$/i.test(s) && !DOOSAN_DP.test(s))) return false;
+    if (/^[\d.,~\-–/\s]+(hz|rpm|r\/min|v|vac|kv|l|ltr|kg|kgs|mm|kw|kva|kwe|db|dba|a|%|cc|ml|g\/kwh|g\/kw\.h|l\/h|l\/jam|hp|ps|nm|°c|h|hrs?)$/i.test(s) || (/\d\s?cc$/i.test(s) && !DOOSAN_DP.test(s) && !SAONON_CC.test(s))) return false;
     // A standard / class / emission word in front ("GB/T 2820", "BS 5514", "IP23", "Tier 3") is not a model; the same letters
     // joined by "-" to a letter are a maker's own model prefix ("GB-P10" gb-power, "BS-YT94" tesla-fujian, "BS-H2000iS" bison;
     // 45-ncc-0-model, 13/12/2026: no standard of cn/ is written "GB-<letter>" / "BS-<letter>"). A standard written with "-" in place
