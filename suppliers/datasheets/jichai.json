@@ -1,0 +1,69 @@
+[
+ {
+  "n": 1001,
+  "url": "https://www.cnpcjichai.com/h12v190-marine/h12v190-marine.html",
+  "title": "H12V190 Marine Engine Series(1160-1680kW) Factory_Manufacture_Supplier - CNPC JICHAI POWER COMPANY LIMITED",
+  "from": "https://www.cnpcjichai.com/h12v190-marine/h12v190-marine.html",
+  "header": [
+   "| Engine Model | H12V190ZLC-2 | H12V190ZLC-1 | H12V190ZLC-3 | H12V190ZLC",
+   "| Type | Four strokes, V-type, Turbocharged and inter cooling, Water-cooled,Direct injection | Four strokes, V-type, Turbocharged and inter cooling, Water-cooled,Direct injection | Four strokes, V-type, Turbocharged and inter cooling, Water-cooled,Direct injection | Four strokes, V-type, Turbocharged and inter cooling, Water-cooled,Direct injection"
+  ],
+  "rows": [
+   "| Rated power | 1160kw/1578hp | 1390kw/1891hp | 1500kw/2041hp | 1680kw/2286hp",
+   "| Speed | 1000rpm | 1200rpm | 1300rpm | 1450rpm",
+   "| Bore | 190mm | 190mm | 190mm | 190mm",
+   "| Stroke | 215mm | 215mm | 215mm | 215mm",
+   "| Total displacement | 73.15L | 73.15L | 73.15L | 73.15L",
+   "| Compression ratio | 14.5:1 | 14.5:1 | 14.5:1 | 14.5:1",
+   "| Minimal stable speed | 600kw | 600kw | 600kw | 600kw",
+   "| Fuel consumption | ≤196g/kW.h | ≤196g/kW.h | ≤196g/kW.h | ≤196g/kW.h",
+   "| Oil consumption | ≤0.8g/kW.h | ≤0.8g/kW.h | ≤0.8g/kW.h | ≤0.8g/kW.h",
+   "| Starting method | Electric starting or air starting | Electric starting or air starting | Electric starting or air starting | Electric starting or air starting",
+   "| Outline size(LxWxH) | 3212x1597x2211mm | 3212x1597x2211mm | 3212x1597x2211mm | 3212x1597x2211mm"
+  ]
+ },
+ {
+  "n": 1002,
+  "url": "https://www.cnpcjichai.com/l6190-series-540/l6190-series-marine.html",
+  "title": "L6190 Series Marine Diesel Engine(540-750kw) Factory_Manufacture_Supplier - CNPC JICHAI POWER COMPANY LIMITED",
+  "from": "https://www.cnpcjichai.com/l6190-series-540/l6190-series-marine.html",
+  "header": [
+   "| Engine Model | L6190ZLC-2 | L6190ZLC-1 | L6190ZLC",
+   "| Type | Four strokes, In-line, Turbocharged and inter cooling, Water-cooled,Direct injection | Four strokes, In-line, Turbocharged and inter cooling, Water-cooled,Direct injection | Four strokes, In-line, Turbocharged and inter cooling, Water-cooled,Direct injection"
+  ],
+  "rows": [
+   "| Rated power | 625kw/850hp | 750kw/1020hp | 540kw/735hp",
+   "| Speed | 1000rpm | 1200rpm | 900rpm",
+   "| Bore | 190mm | 190mm | 190mm",
+   "| Stroke | 255mm | 255mm | 255mm",
+   "| Total displacement | 43.38L | 43.38L | 43.38L",
+   "| Compression ratio | 14.5:1 | 14.5:1 | 14.5:1",
+   "| Minimal stable speed | 540kw | 540kw | 540kw",
+   "| Starting method | Electric starting or air starting | Electric starting or air starting | Electric starting or air starting",
+   "| Outline size(LxWxH) | 3144x1571x2246mm | 3144x1571x2246mm | 3144x1571x2246mm",
+   "| Net weight | 7200kg | 7200kg | 7200kg"
+  ]
+ },
+ {
+  "n": 1003,
+  "url": "https://www.cnpcjichai.com/a12v190-marine/a12v190-marine.html",
+  "title": "A12V190 Marine Engine Series(810-1200kW) Factory_Manufacture_Supplier - CNPC JICHAI POWER COMPANY LIMITED",
+  "from": "https://www.cnpcjichai.com/a12v190-marine/a12v190-marine.html",
+  "header": [
+   "| Engine Model | A12V190ZLC-2 | A12V190ZLC-1 | A12V190ZLC-1 | A12V190ZLC",
+   "| Type | Four strokes, V-type, Turbocharged and inter cooling, Water-cooled,Direct injection | Four strokes, V-type, Turbocharged and inter cooling, Water-cooled,Direct injection | Four strokes, V-type, Turbocharged and inter cooling, Water-cooled,Direct injection | Four strokes, V-type, Turbocharged and inter cooling, Water-cooled,Direct injection"
+  ],
+  "rows": [
+   "| Bore | 190mm | 190mm | 190mm | 190mm",
+   "| Stroke | 215mm | 215mm | 215mm | 215mm",
+   "| Total displacement | 73.15L | 73.15L | 73.15L | 73.15L",
+   "| Compression ratio | 14.5:1 | 14.5:1 | 14.5:1 | 14.5:1",
+   "| Minimal stable speed | 600kw | 600kw | 600kw | 600kw",
+   "| Fuel consumption | ≤205g/kW.h | ≤205g/kW.h | ≤205g/kW.h | ≤205g/kW.h",
+   "| Oil consumption | ≤1.0g/kW.h | ≤1.0g/kW.h | ≤1.0g/kW.h | ≤1.0g/kW.h",
+   "| Starting method | Electric starting or air starting | Electric starting or air starting | Electric starting or air starting | Electric starting or air starting",
+   "| Outline size(LxWxH) | 2969x1907x2206mm | 2969x1907x2206mm | 2969x1907x2206mm | 2969x1907x2206mm",
+   "| Net weight | 9300kg | 9300kg | 9300kg | 9300kg"
+  ]
+ }
+]

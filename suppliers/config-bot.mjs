@@ -1769,18 +1769,22 @@ export function meccaTextFacts(cat, { sourcesDir, withAsk = false } = {}) {
   const pageOf = (title) => String(title || "").match(/trang \d+ (?:trái|phải)/)?.[0] || null;
   const take = (model, r, via) => { if (!per.has(model)) per.set(model, new Map()); per.get(model).set(r.no, { r, via }); hitRow.add(r.no); };
   const web = [];
+  // Dòng bảng mà catalog-pdf cắt đuôi mã: `MECCA_N5001_SUA` (catalog.js, `setmodel`, mecca-n5001-tiep C3) ghi mã như in + các dòng chữ PDF
+  // nguyên văn; bản ghi mang mã như in, dòng chữ PDF phải là một dòng của mục và ô mã đúng chữ in.
+  const sua = new Map((CAT.MECCA_N5001_SUA || []).map((x) => [`${x.pageTitle}|${x.line}`, x]));
   for (const e of cat?.engines || []) for (const u of e.uses || []) {
     if (u.supplierId !== MECCA_TEXT.s || !u.line) continue;
     if (u.n !== MECCA_TEXT.n) { web.push({ e, u }); continue; }
     const c = CAT.cellsOf(u.line).map((x) => String(x).trim());
     // "| MC22C | 16 | 20 | 17.6 | 22 | 4B3.9-G11 |": prime kW, prime kVA, standby kW, standby kVA, động cơ (ô trống cuối = đầu phát).
     if (c.length < 6) { unmatched.push({ engine: e.key, line: u.line, why: "dòng bảng không đủ ô" }); continue; }
-    const [genset, pKW, pKVA, sKW, sKVA, code] = c, page = pageOf(u.title);
+    const [genset, pKW, pKVA, sKW, sKVA, cell] = c, page = pageOf(u.title);
+    const fix = sua.get(`${u.title}|${u.line}`), code = fix && fix.from === cell && CAT.keyOf(fix.to) === e.key ? fix.to : cell;
     const same = (byKey.get(`${page}|${genset}`) || []).filter((r) => r.powers.join(" ") === [sKVA, sKW, pKVA, pKW].join(" "));
     // Ô phải là mã của CHÍNH bản ghi: ô hai mã mà catalog tách ("4Z2.3-G12/21" → 4Z2.3-G12 + 4Z2.3-G21) không cho số động cơ
     // (luật ô nhiều mã: dòng không nói số thuộc mã nào).
     if (CAT.keyOf(code) !== e.key) { unmatched.push({ engine: e.key, line: u.line, page, why: "ô động cơ của dòng bảng không phải mã của bản ghi (ô nhiều mã)" }); continue; }
-    const hit = same.filter((r) => r.engine === code);
+    const hit = same.filter((r) => r.engine === code && (code === cell || fix.pdf.some(([no, t]) => no === r.no && t === r.line)));
     if (hit.length) for (const r of hit) take(e.key, r, u.line);
     else miss.push({ e, u, page, code, same });
   }
@@ -1797,6 +1801,14 @@ export function meccaTextFacts(cat, { sourcesDir, withAsk = false } = {}) {
     if (hits.length) { const ks = new Set(hits.map(({ e }) => e.key)); if (ks.size === 1) take([...ks][0], r, hits[0].u.line); else ask.push({ row: r.no, why: "dòng web cùng chữ mã ra nhiều khoá", text: [...ks] }); }
     else if (cands.length) ask.push({ row: r.no, rows: [r.no], why: "mã động cơ ghi khác dòng web", code: r.engine, text: [...new Set(cands.map(({ u }) => u.model))] });
     else unmatchedRows.push(r);
+  }
+  // Trang Yuchai "Engine Model | Model (new)" (mecca-n5001-tiep C2, Khoa duyệt 16/12/2026): số của dòng đã ghép (mã cột "Engine Model"
+  // kiểm được với dòng bảng / dòng web) cũng là số của mã cột "Model (new)" ghi trên CÙNG dòng. Dòng không ghép được (C4) không đọc; không
+  // suy tương đương ngoài dòng đó. Các dòng cùng mã mới ghi khác số → `ask` như mọi mã.
+  for (const [, m] of [...per]) for (const { r } of [...m.values()]) {
+    // Ô "/" của cột "Model (new)" = không có mã mới.
+    const k = /[A-Z]/i.test(r.newCode || "") && /\d/.test(r.newCode) ? CAT.keyOf(r.newCode) : null;
+    if (k && !(per.get(k)?.has(r.no))) take(k, r, "Model (new)");
   }
   const facts = [];
   for (const [model, m] of per) {
