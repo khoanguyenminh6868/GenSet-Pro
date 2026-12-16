@@ -91,6 +91,7 @@ const DATA_SKIP = {
   "suppliers/engine-traits.json": "dữ liệu của engine-traits.mjs (không được gọi)",
   "suppliers/discover-watchlist.json": "danh sách công ty theo dõi cho lượt Tìm NCC",
   "suppliers/unread-tables.json": "tệp ra của unread-tables.mjs (bản chụp danh sách bảng chưa đọc)",
+  "suppliers/sheet-rows-tecgen.json": "dòng tờ tecgen-fujian (genset_oem) vào modelFacts không mang `sheet` nên makerSheetUses / makerFactUses không đọc; đo 16/12/2026 (tecgen-to-sot) bản chuẩn 0 doc đổi",
 };
 
 test("bao đóng của spec-standard.mjs: mỗi tệp ở READERS hoặc ở danh sách bỏ qua có lý do", () => {

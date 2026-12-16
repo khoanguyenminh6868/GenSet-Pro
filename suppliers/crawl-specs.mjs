@@ -91,14 +91,78 @@ const charRef = (n, m) => (n <= 0x10ffff ? String.fromCodePoint(n) : m);
 // newlines still break lines: some sites show their spec lists with CSS white-space: pre-line.
 const cellLine = (html) => html.replace(/<table\b[\s\S]*?<\/table>/gi, (t) => t.replace(/\s+/g, " ")).replace(/<(t[dh])\b[^>]*>([\s\S]*?)(?=<\/?t[dhr]\b|<\/table)/gi, (m, tag, inner) =>
   `<${tag}>` + inner.replace(/<br\s*\/?>|<\/?(p|div|li|ul|ol|h[1-6]|section|article|dd|dt|dl)\b[^>]*>/gi, " "));
+// Merged cells (html-o-gop, Khoa 16/12/2026; test `html-o-gop.test.mjs`): a cell with rowspan / colspan stood once in
+// the text, so every row below it (or every column after it) moved one cell to the left: jichai.com "| L6190ZLC-1 |
+// 750/1020 | 1200" (the shared Type / Cylinders / bore cells of the rows above were missing), and C6190ZLC's 39.13 L
+// displacement stood under "Fuel oil consumption". Each table is now laid out as the browser shows it: a rowspan cell's
+// text is written again in each row it covers, a colspan cell's in each column it covers, word for word (nothing is
+// worked out). Only the innermost tables (a table inside a cell is left as it is), and only a table with a span: any
+// other table reads exactly as before. Exceptions: a section title and a row label over split label columns are written
+// once (`once` below), and a table whose spans cross (staggered, below) is left whole.
+const SPAN_MAX = 1000;
+const spanOf = (attrs, name) => {
+  const m = attrs.match(new RegExp(`\\b${name}\\s*=\\s*["']?\\s*(\\d+)`, "i"));
+  const n = m ? parseInt(m[1], 10) : 1;
+  return n >= 1 ? Math.min(n, SPAN_MAX) : 1;
+};
+export function gridTables(html) {
+  return html.replace(/(<table\b[^>]*>)((?:(?!<table\b)[\s\S])*?)(<\/table\s*>)/gi, (whole, open, body, close) => {
+    if (!/<t[dh]\b[^>]*\b(row|col)span\s*=\s*["']?\s*0*[2-9]|<t[dh]\b[^>]*\b(row|col)span\s*=\s*["']?\s*0*[1-9]\d/i.test(body)) return whole;
+    const trs = [...body.matchAll(/<tr\b[^>]*>([\s\S]*?)(?=<tr\b|$)/gi)];
+    if (!trs.length) return whole;
+    const head = body.slice(0, trs[0].index);
+    const rows = trs.map((m) => [...m[1].matchAll(/<(t[dh])\b([^>]*)>([\s\S]*?)(?=<t[dh]\b|<\/tr\b|<\/t(body|head|foot)\b|$)/gi)]
+      .map((c) => ({ tag: c[1].toLowerCase(), inner: c[3].replace(/<\/t[dh]\s*>\s*$/i, ""), rs: spanOf(c[2], "rowspan"), cs: spanOf(c[2], "colspan") })));
+    const grid = rows.map(() => []);
+    rows.forEach((cells, r) => {
+      let col = 0;
+      for (const c of cells) {
+        while (grid[r][col]) col++;
+        c.col = col;
+        for (let dr = 0; dr < c.rs && r + dr < rows.length; dr++) for (let dc = 0; dc < c.cs; dc++) grid[r + dr][col + dc] = c;
+        col += c.cs;
+      }
+    });
+    const width = Math.max(0, ...grid.map((g) => g.length));
+    // Cells that cross (a cell of one row starts inside a cell of another row and ends past it: cnpcjichai.com "| model A |
+    // model B (colspan 2) | …" over "| value a (colspan 2) | value b (colspan 2) | …") have no column to repeat into:
+    // the browser draws them staggered. Such a table is left exactly as it was.
+    const spans = grid.map((g) => { const out = []; for (let i = 0; i < g.length; ) { let j = i; while (j < g.length && g[j] === g[i]) j++; if (g[i]) out.push([i, j]); i = j; } return out; });
+    for (let r = 0; r < spans.length; r++) for (const [a, b] of spans[r]) if (b - a > 1)
+      for (let s = 0; s < spans.length; s++) if (s !== r && spans[s].some(([c, d]) => (c > a && c < b && d > b) || (c < a && d > a && d < b))) return whole;
+    // Written ONCE, as before (`once`):
+    // - a section title: the only cell with text of its own row, spanning to the last column ("| Perkins Series（60HZ）", kofo "| | Equip
+    //   with Radiator …" beside the rowspan series cell). It has no column to stand in; tablesOf reads such a line as a section.
+    // - a row label over the label columns: a colspan cell in column 0 where another row splits those columns into a rowspan
+    //   group label + a sub-label (yuchaidiesel.com "| Model (colspan 2) | YCA4.8140-G30 …" over "| Generator (rowspan) |
+    //   PRP(kWe) | 80 …"). It names the row; readers take the values as the last cells of the row. A colspan cell in column 0
+    //   over plain columns (googol "Generator Set" over "Genset Model | Standby | DCP") is repeated like any other.
+    const splitLabel = (k) => grid.some((g) => g[0] && g[0].rs > 1 && g[0].cs < k);
+    const once = new Set();
+    rows.forEach((cells) => {
+      const full = cells.filter((c) => c.inner.replace(/<[^>]*>|&nbsp;|\s/gi, ""));
+      if (full.length === 1 && full[0].cs > 1 && full[0].col + full[0].cs >= width) once.add(full[0]);
+      for (const c of cells) if (c.col === 0 && c.cs > 1 && splitLabel(c.cs)) once.add(c);
+    });
+    const out = grid.map((g) => {
+      const cells = [];
+      for (let i = 0; i < g.length; i++) {
+        if (i > 0 && g[i] && g[i] === g[i - 1] && once.has(g[i])) continue;
+        cells.push(g[i] ? `<${g[i].tag}>${g[i].inner}</${g[i].tag}>` : "<td></td>");
+      }
+      return `<tr>${cells.join("")}</tr>`;
+    });
+    return `${open}${head}${out.join("\n")}${close}`;
+  });
+}
 // fetch-source.mjs uses this too, so a saved page reads the same either way.
 // Cloudflare hides e-mail addresses as hex XOR-ed with the first byte ("[email protected]" on the page).
 const cfEmail = (hex) => { const k = parseInt(hex.slice(0, 2), 16); let s = ""; for (let i = 2; i < hex.length; i += 2) s += String.fromCharCode(parseInt(hex.slice(i, i + 2), 16) ^ k); return s; };
 export function htmlToText(html) {
   html = html.replace(/<(span|a)\b[^>]*data-cfemail="([0-9a-f]+)"[^>]*>[\s\S]*?<\/\1>/gi, (_, t, x) => cfEmail(x));
-  return decode(cellLine(html
+  return decode(cellLine(gridTables(html
     .replace(/<(script|style|noscript|svg|template)[\s\S]*?<\/\1>/gi, " ")
-    .replace(/<!--[\s\S]*?-->/g, " "))
+    .replace(/<!--[\s\S]*?-->/g, " ")))
     .replace(/<br\s*\/?>/gi, "\n")
     .replace(/<\/(p|div|li|tr|h[1-6]|table|section|article|dd|dt)>/gi, "\n")
     .replace(/<t[dh][^>]*>/gi, " | ")
