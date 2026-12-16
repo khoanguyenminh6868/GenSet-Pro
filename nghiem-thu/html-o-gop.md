@@ -88,3 +88,12 @@ nhận; hd-hyundai, baudouin tiêu đề nhiều tầng đủ cột).
   đúng 10 khoá; H12V không khối lượng, L6190 không tiêu hao từ bảng mới).
 - Top 30: không đo trên máy. Gợi ý đọc tỉ số nén từ bản chuẩn (`GENBID_STD_ENGINE` bật) → 10 model có thêm số nén 14.5:1
   (HSMT ghi tỉ số nén thì dòng jichai các model này đổi điểm / loại): cloud đo.
+
+## Sửa theo soát #1818 (16/12/2026)
+- #1818 đầu mới `a5c7af0a5f8c348f4c681894cd0c1d10d46c4c24`: bảng tháp đèn "I Series Lighting Tower" n105 của `specs/jichai.json`
+  trả về y main (39 dòng; không đọc lại, không bộ đọc riêng — tháp đèn không dùng cho Gợi ý). So từng bảng với origin/main:
+  cn/ 12 bảng, specs/ 13 bảng — mọi bảng số dòng BẰNG main (không bảng nào ít hơn). Test mới trong `html-o-gop.test.mjs`
+  "every jichai table re-read has at least as many rows as before" (11 / 11). Bẫy (c) ghi `suppliers/CLAUDE.md` mục
+  to-hang-html: trước khi đọc lại trang hãng phải đo số dòng `tablesOf` mất theo bảng. verify 0 lỗi.
+- Báo cáo "mất 0" lần trước sai ở chỗ này: spec-diff / modelFacts / bản chuẩn chỉ đếm bản ghi, bảng n105 không ra bản ghi.
+- #1824 rebase lên a5c7af0a: đầu mới `f95a341c602d792fc89178ec17f10c2bab205bf6`; test html-o-gop + cnpcjichai-en 14 / 14.
