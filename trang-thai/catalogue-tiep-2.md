@@ -5,3 +5,4 @@
 - #1801 C5 `catalogue-tiep-2/senci-50-60` b91a42d1 (base #1795): ảnh trang trên Actions, trái 50 / phải 60 Hz, +146 bản ghi; top 30 1 lượt đổi.
 - Báo cáo `nghiem-thu/catalogue-tiep-2.md` + `.tsv` + `-top30-c3/c4/c5.tsv`; câu hỏi `cau-hoi/catalogue-tiep-2.md` C1–C6 (không chặn).
 - Lưu ý merge: #1800 và #1801 cùng sửa `readCatalog` / `SHAPES` (catalog-text.mjs) + một dòng suppliers/CLAUDE.md: gộp tay giữ cả hai. Nhánh tạm `tmp/catalogue-tiep-2-senci-wf`, `tmp/catalogue-tiep-2-senci-anh` (C6).
+- 04:50 UTC: tin báo về phiên điều phối (send_message session_011tAj4PjqoKhorAt48WnvbA) bị từ chối: "elevated_session_untrusted_device" (phiên cloud không được nhắn vào phiên chạy trên máy Khoa); không lách — báo cáo chỉ ở các tệp trên nhánh này.
