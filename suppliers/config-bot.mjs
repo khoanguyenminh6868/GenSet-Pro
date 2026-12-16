@@ -1072,6 +1072,27 @@ const CTL_LINE_MODELS = [
   { supplierId: "woodward", n: 1004, line: "| X | 166 | x 45 | mm3", models: ["EASYGEN600"] },
 ];
 const ctlLineModels = (s, t, line) => CTL_LINE_MODELS.find((x) => x.supplierId === s?.id && x.n === t?.n && x.line === line)?.models || null;
+// Ngoại lệ TƯỜNG MINH (easygen-2-dong, Khoa duyệt 16/12/2026 "sửa luôn 2 dòng", cau-hoi/sua-nho-1612.md C2): dòng PDF ghép HAI cột
+// của tờ chung, nửa trái là thông số CHUNG của mọi model, nửa phải là ô của MỘT model. Woodward n1004 (easYgen-600 / 800): cột trái
+// "Power Supply" ("| Operating Voltage | 8.0 VDC to 35.0 VDC, Continuous Power" + "| (Reverse polarity protected) | Supply.", "|
+// Minimum supply voltage | 6.5 V"), cột phải "Housing" (ô kích thước / lỗ khoét của 800: "easYgen-800: | 237", "easYgen-800: |
+// 214"); cùng bố cục với tờ chị em n1001 (easYgen-1600 / 1700 / 1800). Trước đây cả dòng chỉ gắn cho 800. Mỗi phần thành một fact
+// riêng (`line` / `value` / `text` = chữ của phần, `row` = dòng gốc) của đúng các model ghi ở phần đó. Chỉ khi NCC + n + dòng đúng
+// nguyên văn, và các phần ghép bằng một dấu cách ra lại đúng dòng; không nới luật nối dòng.
+const CTL_LINE_PARTS = [
+  { supplierId: "woodward", n: 1004, line: "| (Reverse polarity protected) | Supply. | easYgen-800: | 237", parts: [{ text: "| (Reverse polarity protected) | Supply.", models: ["EASYGEN600", "EASYGEN800"] }, { text: "| easYgen-800: | 237", models: ["EASYGEN800"] }] },
+  { supplierId: "woodward", n: 1004, line: "| Minimum supply voltage | 6.5 V | easYgen-800: | 214", parts: [{ text: "| Minimum supply voltage | 6.5 V", models: ["EASYGEN600", "EASYGEN800"] }, { text: "| easYgen-800: | 214", models: ["EASYGEN800"] }] },
+];
+// The parts of a line of CTL_LINE_PARTS (null when none): [{ text, models }].
+export const ctlLineParts = (supplierId, n, line) => {
+  const e = CTL_LINE_PARTS.find((x) => x.supplierId === supplierId && x.n === n && x.line === line);
+  return e && e.parts.map((p) => p.text).join(" ") === e.line ? e.parts : null;
+};
+// The text of a row that is `model`'s: the parts of CTL_LINE_PARTS that name it (joined by a space), else the whole row.
+export const ctlLineTextOf = (supplierId, n, line, model) => {
+  const parts = ctlLineParts(supplierId, n, line);
+  return parts ? parts.filter((p) => p.models.includes(model)).map((p) => p.text).join(" ") : line;
+};
 // Each fact carries `row`, the index in t.rows of the line it gives (R276): a line repeated under another model's heading is
 // the same text at another row, so the text alone does not say which copy (and which section) the fact is of.
 export function controllerSheetFacts(s, t) {
@@ -1238,8 +1259,11 @@ export function controllerSheetFacts(s, t) {
       for (let j = out.length - 1; j >= lastOut.from; j--) if (out[j].f.line === lastOut.line && names.includes(out[j].model)) out.splice(j, 1);
     }
     const from = out.length;
-    for (const k of own) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, row: i, text: line, sheetModel: nameOf.get(k) || k } });
-    prev = own; last = bare; lastOut = { from, line };
+    const parts = ctlLineParts(s.id, t.n, line);
+    if (parts) for (const p of parts) for (const k of p.models.filter((m) => sheet.has(m))) out.push({ model: k, f: { key: "ctl", label: "", value: p.text, supplierId: s.id, n: t.n, line: p.text, row: i, text: p.text, sheetModel: nameOf.get(k) || k } });
+    else for (const k of own) out.push({ model: k, f: { key: "ctl", label: "", value: line, supplierId: s.id, n: t.n, line, row: i, text: line, sheetModel: nameOf.get(k) || k } });
+    // A line that goes on after it ("| x | 172 | x 45 | mm3") goes on with its LAST part (the right column), not the whole line.
+    prev = parts ? parts[parts.length - 1].models.filter((m) => sheet.has(m)) : own; last = bare; lastOut = parts ? null : { from, line };
     if (keyRow) {
       const cells = line.split("|").map((x) => x.trim()).filter(Boolean);
       key = { from, name: cells[0], text: flat(bare), tailed: false, twin: null };
