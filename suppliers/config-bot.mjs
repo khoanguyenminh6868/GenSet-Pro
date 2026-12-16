@@ -1922,9 +1922,11 @@ export function ctlOnLine(line, ctl) {
   const m = ctlModelOf(ctl);
   if (!m || !line) return false;
   const ck = CM.ctlKey(m);
-  if (ctlNames(line).some((x) => CM.ctlKey(x.model) === ck)) return true;
-  const sq = squashOf(m);
-  return sq.length >= 5 && squashOf(line).includes(sq);
+  // Only the controller models catalog.js reads from the row, compared by key (the MK generation dropped). No substring match:
+  // soát #1827 (điều phối 16/12/2026) — a substring of the squashed row took HGM6120N from "HGM6120NC", AMF25 from "AMF250",
+  // InteliGen 500 from "InteliGen 500 G2", SICES GC600 from agestar's genset "GC-600(S)" and TG350 across the cells "3012TG | 3500".
+  // A name catalog.js does not read ("AMF 20" alone, DynaGen "TG350") gets no place ahead.
+  return ctlNames(line).some((x) => CM.ctlKey(x.model) === ck);
 }
 export const cfgSupKey = (c, s, j) => [!s.unverified && ctlOnLine(s.line, c.controller) ? 0 : 1, !s.unverified && s.hasController ? 0 : 1, s.unverified ? 1 : 0, c.genset?.src?.supplierId === s.supplierId ? 0 : 1, s.hasAlternator ? 0 : 1, j];
 const cmpKey = (a, b) => { for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return a[i] - b[i]; return 0; };

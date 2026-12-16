@@ -1,6 +1,6 @@
 // ncc-5-bdk (Khoa 16/12/2026 "ok đổi thành 5 đi. Và cần chấm thêm điểm cho ncc có dòng ghi đúng bộ điều khiển"): mỗi cấu hình tối
 // đa 5 NCC (trước 3); code xếp lại sau agent: NCC có DÒNG BẢNG (`line`) ghi đúng model BĐK của cấu hình lên trước, còn lại giữ thứ
-// tự agent; NCC Tìm NCC (`fromFind`) giữ chỗ sau cùng; dòng không có trong CSDL (`unverified`) không được lên. check chạy lại
+// tự agent; NCC Tìm NCC (`fromFind`) vào cùng khoá như NCC khác (như trước); dòng không có trong CSDL (`unverified`) không được lên. check chạy lại
 // ra y nguyên (lũy đẳng), rankConfigs gộp NCC của cấu hình bị bỏ cũng xếp theo cùng luật.
 process.env.GENBID_STD_ENGINE = "0";
 process.env.GENBID_STD_CTL = "0";
@@ -27,6 +27,36 @@ test("ctlOnLine: dòng ghi đúng model BĐK (không tính đời MK), model kh�
   assert.equal(ctlOnLine("| 50kVA | SmartGen HGM6110N/6120N |", { model: "HGM6120N" }), true);
   assert.equal(ctlOnLine("| 50kVA | x |", null), false);
   assert.equal(ctlOnLine("", dse), false);
+});
+
+// Soát #1827 (điều phối 16/12/2026, `nghiem-thu/soat-1827-1828.tsv` nhánh dieu-phoi): dòng thật mà bản đầu (chuỗi con của dòng bỏ
+// mọi ký tự không chữ-số) nhận nhầm. Chỉ tính model catalog.js đọc ra từ dòng, so khoá (bỏ đời MK): không chuỗi con, không ghép ô.
+test("ctlOnLine: không chuỗi con, không ghép qua ranh giới ô (ca của soát #1827)", () => {
+  const no = [
+    ["HGM6120N", "| ● Controller | HGM6120NC"], // long-gen
+    ["HGM6120N", "Generating Set Control System HGM6120NC"], // wintpower
+    ["HGM6120N", "Fixed HGM6110CAN, HGM6120NC application diagram error;"], // smartgen
+    ["HGM6120", "| Controller | SMARTGEN HGM6120N"], // genlitec: HGM6120 ≠ HGM6120N
+    ["HGM6120", "| SCF-175 | 193 | 154 | 175 | 140 | 6BTAA5.9-G12 | SK-112-L | HGM6120N"], // sunkings
+    ["HGM6110", "| Control Panel | Smartgen HGM6110N"], // koten
+    ["TG350", "| 484GF | 484/605 | 3012TG | 3500*1406*2000 | 4500"], // huatai / xinzhengfa / changsong: ghép "TG" + "350" qua ô
+    ["TG350", "| TG350B | 320 | 256 | 350 | 280 | 6M16G350/5 | 320 | 6L | Elec | TGI314S256 | 71.5 | 3100x1100x1850"], // tecgen
+    ["TG350", "| TG350 kW: 350 Engine: Doosan, 18.3L, Turbocharged, Air Cooled V-10 Download Spec | TG350 | 350 |"], // taylor: tên tổ máy
+    ["6110K", "| GPC138S6 | 110kW/138kVA"], // ghép "S6" + "110k" qua ô
+    ["AMF25", "| E | 0 | 38 | 250 | B300 | 2115 | 2800 x 1310 x 1800 | C300 | 2780 | 3700 x 1400 x 2250 | 69 | QA250AMF25 | Q"], // cgm
+    ["GC600", "| GC-600(S) | 600 | 480 | 550 | 440 | KTAA19-G5 | 151 | Electrical | 18.9 | ASG544E | 4800*1830*2500 | 5050"], // agestar: tên tổ máy
+    ["GC350", "| GC-350(S) | 350 | 280 | 313 | 250 | NTA855-G1B | 94 | Electrical | 13 | ASG444D | 4300*1430*2160 | 3700"],
+    ["InteliGen 500", "InteliGen 500 G2"], // comap: hai khoá theo đời (comap-tach-doi)
+    ["DSE7320", "| 100kVA | DSE73200 |"],
+  ];
+  for (const [m, line] of no) assert.equal(ctlOnLine(line, { model: m }), false, `${m} ← ${line}`);
+  const yes = [
+    ["HGM6120N", "| SCF-175 | 193 | 154 | 175 | 140 | 6BTAA5.9-G12 | SK-112-L | HGM6120N"],
+    ["HGM6120NC", "| ● Controller | HGM6120NC"],
+    ["HGM6110N", "| Control Panel | Smartgen HGM6110N"],
+    ["DSE7320 MKII", "| 100kVA | DSE7320 |"],
+  ];
+  for (const [m, line] of yes) assert.equal(ctlOnLine(line, { model: m }), true, `${m} ← ${line}`);
 });
 
 test("orderCfgSuppliers: dòng ghi BĐK trước, rồi các khoá cũ (chào BĐK, dòng có trong CSDL, NCC dòng tổ máy, đầu phát), rồi thứ tự agent", () => {
