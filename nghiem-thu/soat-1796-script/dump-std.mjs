@@ -1,0 +1,13 @@
+import fs from "node:fs";
+import path from "node:path";
+import { pathToFileURL } from "node:url";
+const [WT, OUT] = process.argv.slice(2);
+process.env.GENBID_SPEC_NORM = "1";
+const SS = await import(pathToFileURL(path.join(WT, "suppliers", "spec-standard.mjs")).href);
+const CN = path.join(WT, "suppliers", "cn");
+const sups = fs.readdirSync(CN).filter((f) => f.endsWith(".json")).sort().map((f) => JSON.parse(fs.readFileSync(path.join(CN, f), "utf8")));
+const docs = SS.standardOf(sups, { sourcesDir: path.join(WT, "suppliers", "sources") });
+const o = {};
+for (const d of docs) o[d.id] = d;
+fs.writeFileSync(OUT, JSON.stringify(o));
+console.log(WT, docs.length);

@@ -1,0 +1,170 @@
+phan	doi_tuong	chi_tiet	ketqua	giai_thich
+A-modelFacts	engine:CURSOR87TE4	cyl=6L	n1003 khớp PDF	| CURSOR 9 | CURSOR87TE4 | 8.7 | 6L/TAA | ECR | 299 | 278 | 348 | 275 | 256 | 320 | 333 | 310 | 387 | 306 | 285 | 356 | 93%
+A-modelFacts	engine:CURSOR87TE4	disp=8.7	n1003 khớp PDF	| CURSOR 9 | CURSOR87TE4 | 8.7 | 6L/TAA | ECR | 299 | 278 | 348 | 275 | 256 | 320 | 333 | 310 | 387 | 306 | 285 | 356 | 93%
+A-modelFacts	engine:CURSOR87TE4	engStandby=299@1500	n1003 khớp PDF	| CURSOR 9 | CURSOR87TE4 | 8.7 | 6L/TAA | ECR | 299 | 278 | 348 | 275 | 256 | 320 | 333 | 310 | 387 | 306 | 285 | 356 | 93%
+A-modelFacts	engine:CURSOR87TE4	engPrime=275@1500	n1003 khớp PDF	| CURSOR 9 | CURSOR87TE4 | 8.7 | 6L/TAA | ECR | 299 | 278 | 348 | 275 | 256 | 320 | 333 | 310 | 387 | 306 | 285 | 356 | 93%
+A-modelFacts	engine:CURSOR87TE4	engStandby=333@1800	n1003 khớp PDF	| CURSOR 9 | CURSOR87TE4 | 8.7 | 6L/TAA | ECR | 299 | 278 | 348 | 275 | 256 | 320 | 333 | 310 | 387 | 306 | 285 | 356 | 93%
+A-modelFacts	engine:CURSOR87TE4	engPrime=306@1800	n1003 khớp PDF	| CURSOR 9 | CURSOR87TE4 | 8.7 | 6L/TAA | ECR | 299 | 278 | 348 | 275 | 256 | 320 | 333 | 310 | 387 | 306 | 285 | 356 | 93%
+A-modelFacts	engine:CURSOR16TE1W	cyl=6L	n1003 khớp PDF	| CURSOR 16 | CURSOR16TE1W | 15.9 | 6L/TAA | ECR | 557 | 529 | 661 | 505 | 480 | 600 | 578 | 549 | 686 | 523 | 497 | 621 | 95%
+A-modelFacts	engine:CURSOR16TE1W	disp=15.9	n1003 khớp PDF	| CURSOR 16 | CURSOR16TE1W | 15.9 | 6L/TAA | ECR | 557 | 529 | 661 | 505 | 480 | 600 | 578 | 549 | 686 | 523 | 497 | 621 | 95%
+A-modelFacts	engine:CURSOR16TE1W	engStandby=557@1500	n1003 khớp PDF	| CURSOR 16 | CURSOR16TE1W | 15.9 | 6L/TAA | ECR | 557 | 529 | 661 | 505 | 480 | 600 | 578 | 549 | 686 | 523 | 497 | 621 | 95%
+A-modelFacts	engine:CURSOR16TE1W	engPrime=505@1500	n1003 khớp PDF	| CURSOR 16 | CURSOR16TE1W | 15.9 | 6L/TAA | ECR | 557 | 529 | 661 | 505 | 480 | 600 | 578 | 549 | 686 | 523 | 497 | 621 | 95%
+A-modelFacts	engine:CURSOR16TE1W	engStandby=578@1800	n1003 khớp PDF	| CURSOR 16 | CURSOR16TE1W | 15.9 | 6L/TAA | ECR | 557 | 529 | 661 | 505 | 480 | 600 | 578 | 549 | 686 | 523 | 497 | 621 | 95%
+A-modelFacts	engine:CURSOR16TE1W	engPrime=523@1800	n1003 khớp PDF	| CURSOR 16 | CURSOR16TE1W | 15.9 | 6L/TAA | ECR | 557 | 529 | 661 | 505 | 480 | 600 | 578 | 549 | 686 | 523 | 497 | 621 | 95%
+A-modelFacts	engine:R24MAFS0123A01	disp=2.4	n1002 khớp PDF	| Displacement [L] | 2.4
+A-modelFacts	engine:R24MAFS0123A01	cyl=4 in line	n1002 khớp PDF	| Number of cylinders / valves | 4 in line / 2 per cyl.
+A-modelFacts	engine:R24MAFS0123A01	bore=87 x 103	n1002 khớp PDF	| Bore x Stroke [mm] | 87 x 103
+A-modelFacts	engine:R24MAFS0123A01	engStandby=22@1500	n1002 khớp PDF	| 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88% | ≤ | 250 | ≤ | 240 | ≤ | 243
+A-modelFacts	engine:R24MAFS0123A01	engPrime=22@1500	n1002 khớp PDF	| 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88% | ≤ | 250 | ≤ | 240 | ≤ | 243
+A-modelFacts	engine:R24MAFS0123A01	engStandby=23@1800	n1002 khớp PDF	| 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88% | ≤ | 250 | ≤ | 240 | ≤ | 243
+A-modelFacts	engine:R24MAFS0123A01	engPrime=23@1800	n1002 khớp PDF	| 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88% | ≤ | 250 | ≤ | 240 | ≤ | 243
+A-modelFacts	engine:R24MANS0123A02	disp=2.4	n1002 khớp PDF	| Displacement [L] | 2.4
+A-modelFacts	engine:R24MANS0123A02	cyl=4 in line	n1002 khớp PDF	| Number of cylinders / valves | 4 in line / 2 per cyl.
+A-modelFacts	engine:R24MANS0123A02	bore=87 x 103	n1002 khớp PDF	| Bore x Stroke [mm] | 87 x 103
+A-modelFacts	engine:R24MANS0123A02	engStandby=22@1500	n1002 khớp PDF	| 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88% | ≤ | 250 | ≤ | 240 | ≤ | 243
+A-modelFacts	engine:R24MANS0123A02	engPrime=22@1500	n1002 khớp PDF	| 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88% | ≤ | 250 | ≤ | 240 | ≤ | 243
+A-modelFacts	engine:R24MANS0123A02	engStandby=23@1800	n1002 khớp PDF	| 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88% | ≤ | 250 | ≤ | 240 | ≤ | 243
+A-modelFacts	engine:R24MANS0123A02	engPrime=23@1800	n1002 khớp PDF	| 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88% | ≤ | 250 | ≤ | 240 | ≤ | 243
+A-modelFacts	engine:R24MANS0123A02	cyl=4L	n1003 khớp PDF	| R24 | R24MANS01.23A02 | 2.4 | 4L/NA | M | 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88%
+A-modelFacts	engine:R24MANS0123A02	disp=2.4	n1003 khớp PDF	| R24 | R24MANS01.23A02 | 2.4 | 4L/NA | M | 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88%
+A-modelFacts	engine:R24MANS0123A02	engStandby=22@1500	n1003 khớp PDF	| R24 | R24MANS01.23A02 | 2.4 | 4L/NA | M | 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88%
+A-modelFacts	engine:R24MANS0123A02	engPrime=22@1500	n1003 khớp PDF	| R24 | R24MANS01.23A02 | 2.4 | 4L/NA | M | 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88%
+A-modelFacts	engine:R24MANS0123A02	engStandby=23@1800	n1003 khớp PDF	| R24 | R24MANS01.23A02 | 2.4 | 4L/NA | M | 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88%
+A-modelFacts	engine:R24MANS0123A02	engPrime=23@1800	n1003 khớp PDF	| R24 | R24MANS01.23A02 | 2.4 | 4L/NA | M | 22 | 20 | 24 | 22 | 20 | 24 | 23 | 20 | 25 | 23 | 20 | 25 | 88%
+A-modelFacts	engine:R24MSFS0131A01	disp=2.4	n1002 khớp PDF	| Displacement [L] | 2.4
+A-modelFacts	engine:R24MSFS0131A01	cyl=4 in line	n1002 khớp PDF	| Number of cylinders / valves | 4 in line / 2 per cyl.
+A-modelFacts	engine:R24MSFS0131A01	bore=87 x 103	n1002 khớp PDF	| Bore x Stroke [mm] | 87 x 103
+A-modelFacts	engine:R24MSFS0131A01	engStandby=30@1500	n1002 khớp PDF	| 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88% | ≤ | 245 | ≤ | 251 | ≤ | 257
+A-modelFacts	engine:R24MSFS0131A01	engPrime=27@1500	n1002 khớp PDF	| 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88% | ≤ | 245 | ≤ | 251 | ≤ | 257
+A-modelFacts	engine:R24MSFS0131A01	engStandby=33@1800	n1002 khớp PDF	| 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88% | ≤ | 245 | ≤ | 251 | ≤ | 257
+A-modelFacts	engine:R24MSFS0131A01	engPrime=30@1800	n1002 khớp PDF	| 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88% | ≤ | 245 | ≤ | 251 | ≤ | 257
+A-modelFacts	engine:R24MSNS0131A02	disp=2.4	n1002 khớp PDF	| Displacement [L] | 2.4
+A-modelFacts	engine:R24MSNS0131A02	cyl=4 in line	n1002 khớp PDF	| Number of cylinders / valves | 4 in line / 2 per cyl.
+A-modelFacts	engine:R24MSNS0131A02	bore=87 x 103	n1002 khớp PDF	| Bore x Stroke [mm] | 87 x 103
+A-modelFacts	engine:R24MSNS0131A02	engStandby=30@1500	n1002 khớp PDF	| 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88% | ≤ | 245 | ≤ | 251 | ≤ | 257
+A-modelFacts	engine:R24MSNS0131A02	engPrime=27@1500	n1002 khớp PDF	| 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88% | ≤ | 245 | ≤ | 251 | ≤ | 257
+A-modelFacts	engine:R24MSNS0131A02	engStandby=33@1800	n1002 khớp PDF	| 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88% | ≤ | 245 | ≤ | 251 | ≤ | 257
+A-modelFacts	engine:R24MSNS0131A02	engPrime=30@1800	n1002 khớp PDF	| 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88% | ≤ | 245 | ≤ | 251 | ≤ | 257
+A-modelFacts	engine:R24MSNS0131A02	cyl=4L	n1003 khớp PDF	| R24 | R24MSNS01.31A02 | 2.4 | 4L/TC | M | 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88%
+A-modelFacts	engine:R24MSNS0131A02	disp=2.4	n1003 khớp PDF	| R24 | R24MSNS01.31A02 | 2.4 | 4L/TC | M | 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88%
+A-modelFacts	engine:R24MSNS0131A02	engStandby=30@1500	n1003 khớp PDF	| R24 | R24MSNS01.31A02 | 2.4 | 4L/TC | M | 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88%
+A-modelFacts	engine:R24MSNS0131A02	engPrime=27@1500	n1003 khớp PDF	| R24 | R24MSNS01.31A02 | 2.4 | 4L/TC | M | 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88%
+A-modelFacts	engine:R24MSNS0131A02	engStandby=33@1800	n1003 khớp PDF	| R24 | R24MSNS01.31A02 | 2.4 | 4L/TC | M | 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88%
+A-modelFacts	engine:R24MSNS0131A02	engPrime=30@1800	n1003 khớp PDF	| R24 | R24MSNS01.31A02 | 2.4 | 4L/TC | M | 30 | 26 | 33 | 27 | 24 | 30 | 33 | 29 | 36 | 30 | 26 | 33 | 88%
+A-modelFacts	engine:R24MSFS0140A01	disp=2.4	n1002 khớp PDF	| Displacement [L] | 2.4
+A-modelFacts	engine:R24MSFS0140A01	cyl=4 in line	n1002 khớp PDF	| Number of cylinders / valves | 4 in line / 2 per cyl.
+A-modelFacts	engine:R24MSFS0140A01	bore=87 x 103	n1002 khớp PDF	| Bore x Stroke [mm] | 87 x 103
+A-modelFacts	engine:R24MSFS0140A01	engStandby=38@1500	n1002 khớp PDF	| 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88% | ≤ | 244 | ≤ | 248 | ≤ | 258
+A-modelFacts	engine:R24MSFS0140A01	engPrime=35@1500	n1002 khớp PDF	| 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88% | ≤ | 244 | ≤ | 248 | ≤ | 258
+A-modelFacts	engine:R24MSFS0140A01	engStandby=37@1800	n1002 khớp PDF	| 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88% | ≤ | 244 | ≤ | 248 | ≤ | 258
+A-modelFacts	engine:R24MSFS0140A01	engPrime=34@1800	n1002 khớp PDF	| 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88% | ≤ | 244 | ≤ | 248 | ≤ | 258
+A-modelFacts	engine:R24MSNS0140A02	disp=2.4	n1002 khớp PDF	| Displacement [L] | 2.4
+A-modelFacts	engine:R24MSNS0140A02	cyl=4 in line	n1002 khớp PDF	| Number of cylinders / valves | 4 in line / 2 per cyl.
+A-modelFacts	engine:R24MSNS0140A02	bore=87 x 103	n1002 khớp PDF	| Bore x Stroke [mm] | 87 x 103
+A-modelFacts	engine:R24MSNS0140A02	engStandby=38@1500	n1002 khớp PDF	| 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88% | ≤ | 244 | ≤ | 248 | ≤ | 258
+A-modelFacts	engine:R24MSNS0140A02	engPrime=35@1500	n1002 khớp PDF	| 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88% | ≤ | 244 | ≤ | 248 | ≤ | 258
+A-modelFacts	engine:R24MSNS0140A02	engStandby=37@1800	n1002 khớp PDF	| 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88% | ≤ | 244 | ≤ | 248 | ≤ | 258
+A-modelFacts	engine:R24MSNS0140A02	engPrime=34@1800	n1002 khớp PDF	| 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88% | ≤ | 244 | ≤ | 248 | ≤ | 258
+A-modelFacts	engine:R24MSNS0140A02	cyl=4L	n1003 khớp PDF	| R24 | R24MSNS01.40A02 | 2.4 | 4L/TC | M | 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88%
+A-modelFacts	engine:R24MSNS0140A02	disp=2.4	n1003 khớp PDF	| R24 | R24MSNS01.40A02 | 2.4 | 4L/TC | M | 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88%
+A-modelFacts	engine:R24MSNS0140A02	engStandby=38@1500	n1003 khớp PDF	| R24 | R24MSNS01.40A02 | 2.4 | 4L/TC | M | 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88%
+A-modelFacts	engine:R24MSNS0140A02	engPrime=35@1500	n1003 khớp PDF	| R24 | R24MSNS01.40A02 | 2.4 | 4L/TC | M | 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88%
+A-modelFacts	engine:R24MSNS0140A02	engStandby=37@1800	n1003 khớp PDF	| R24 | R24MSNS01.40A02 | 2.4 | 4L/TC | M | 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88%
+A-modelFacts	engine:R24MSNS0140A02	engPrime=34@1800	n1003 khớp PDF	| R24 | R24MSNS01.40A02 | 2.4 | 4L/TC | M | 38 | 34 | 42 | 35 | 30 | 38 | 37 | 33 | 41 | 34 | 30 | 37 | 88%
+A-modelFacts	engine:R38MSNS0155A01	cyl=4L	n1003 khớp PDF	| R38 | R38MSNS01.55A01 | 3.8 | 4L/TC | M | 53 | 47 | 59 | 48 | 43 | 54 | 51 | 46 | 57 | 46 | 41 | 52 | 89%
+A-modelFacts	engine:R38MSNS0155A01	disp=3.8	n1003 khớp PDF	| R38 | R38MSNS01.55A01 | 3.8 | 4L/TC | M | 53 | 47 | 59 | 48 | 43 | 54 | 51 | 46 | 57 | 46 | 41 | 52 | 89%
+A-modelFacts	engine:R38MSNS0155A01	engStandby=53@1500	n1003 khớp PDF	| R38 | R38MSNS01.55A01 | 3.8 | 4L/TC | M | 53 | 47 | 59 | 48 | 43 | 54 | 51 | 46 | 57 | 46 | 41 | 52 | 89%
+A-modelFacts	engine:R38MSNS0155A01	engPrime=48@1500	n1003 khớp PDF	| R38 | R38MSNS01.55A01 | 3.8 | 4L/TC | M | 53 | 47 | 59 | 48 | 43 | 54 | 51 | 46 | 57 | 46 | 41 | 52 | 89%
+A-modelFacts	engine:R38MSNS0155A01	engStandby=51@1800	n1003 khớp PDF	| R38 | R38MSNS01.55A01 | 3.8 | 4L/TC | M | 53 | 47 | 59 | 48 | 43 | 54 | 51 | 46 | 57 | 46 | 41 | 52 | 89%
+A-modelFacts	engine:R38MSNS0155A01	engPrime=46@1800	n1003 khớp PDF	| R38 | R38MSNS01.55A01 | 3.8 | 4L/TC | M | 53 | 47 | 59 | 48 | 43 | 54 | 51 | 46 | 57 | 46 | 41 | 52 | 89%
+A-modelFacts	engine:R38MSNS0166A01	cyl=4L	n1003 khớp PDF	| R38 | R38MSNS01.66A01 | 3.8 | 4L/TC | M | 64 | 57 | 71 | 58 | 52 | 65 | 62 | 56 | 69 | 56 | 50 | 63 | 89%
+A-modelFacts	engine:R38MSNS0166A01	disp=3.8	n1003 khớp PDF	| R38 | R38MSNS01.66A01 | 3.8 | 4L/TC | M | 64 | 57 | 71 | 58 | 52 | 65 | 62 | 56 | 69 | 56 | 50 | 63 | 89%
+A-modelFacts	engine:R38MSNS0166A01	engStandby=64@1500	n1003 khớp PDF	| R38 | R38MSNS01.66A01 | 3.8 | 4L/TC | M | 64 | 57 | 71 | 58 | 52 | 65 | 62 | 56 | 69 | 56 | 50 | 63 | 89%
+A-modelFacts	engine:R38MSNS0166A01	engPrime=58@1500	n1003 khớp PDF	| R38 | R38MSNS01.66A01 | 3.8 | 4L/TC | M | 64 | 57 | 71 | 58 | 52 | 65 | 62 | 56 | 69 | 56 | 50 | 63 | 89%
+A-modelFacts	engine:R38MSNS0166A01	engStandby=62@1800	n1003 khớp PDF	| R38 | R38MSNS01.66A01 | 3.8 | 4L/TC | M | 64 | 57 | 71 | 58 | 52 | 65 | 62 | 56 | 69 | 56 | 50 | 63 | 89%
+A-modelFacts	engine:R38MSNS0166A01	engPrime=56@1800	n1003 khớp PDF	| R38 | R38MSNS01.66A01 | 3.8 | 4L/TC | M | 64 | 57 | 71 | 58 | 52 | 65 | 62 | 56 | 69 | 56 | 50 | 63 | 89%
+A-modelFacts	engine:NEF45TM2AA96	cyl=4L	n1003 khớp PDF	| N45 | NEF45TM2A.A96 | 4.5 | 4L/TAA | M | 96 | 89 | 111 | 88 | 81 | 101 | 107 | 99 | 123 | 98 | 90 | 112 | 92%
+A-modelFacts	engine:NEF45TM2AA96	disp=4.5	n1003 khớp PDF	| N45 | NEF45TM2A.A96 | 4.5 | 4L/TAA | M | 96 | 89 | 111 | 88 | 81 | 101 | 107 | 99 | 123 | 98 | 90 | 112 | 92%
+A-modelFacts	engine:NEF45TM2AA96	engStandby=96@1500	n1003 khớp PDF	| N45 | NEF45TM2A.A96 | 4.5 | 4L/TAA | M | 96 | 89 | 111 | 88 | 81 | 101 | 107 | 99 | 123 | 98 | 90 | 112 | 92%
+A-modelFacts	engine:NEF45TM2AA96	engPrime=88@1500	n1003 khớp PDF	| N45 | NEF45TM2A.A96 | 4.5 | 4L/TAA | M | 96 | 89 | 111 | 88 | 81 | 101 | 107 | 99 | 123 | 98 | 90 | 112 | 92%
+A-modelFacts	engine:NEF45TM2AA96	engStandby=107@1800	n1003 khớp PDF	| N45 | NEF45TM2A.A96 | 4.5 | 4L/TAA | M | 96 | 89 | 111 | 88 | 81 | 101 | 107 | 99 | 123 | 98 | 90 | 112 | 92%
+A-modelFacts	engine:NEF45TM2AA96	engPrime=98@1800	n1003 khớp PDF	| N45 | NEF45TM2A.A96 | 4.5 | 4L/TAA | M | 96 | 89 | 111 | 88 | 81 | 101 | 107 | 99 | 123 | 98 | 90 | 112 | 92%
+A-modelFacts	engine:NEF45TM3A120	cyl=4L	n1003 khớp PDF	| N45 | NEF45TM3.A120 | 4.5 | 4L/TAA | M | 118 | 109 | 136 | 107 | 98 | 123 | - | - | - | - | - | - | 92%
+A-modelFacts	engine:NEF45TM3A120	disp=4.5	n1003 khớp PDF	| N45 | NEF45TM3.A120 | 4.5 | 4L/TAA | M | 118 | 109 | 136 | 107 | 98 | 123 | - | - | - | - | - | - | 92%
+A-modelFacts	engine:NEF45TM3A120	engStandby=118@1500	n1003 khớp PDF	| N45 | NEF45TM3.A120 | 4.5 | 4L/TAA | M | 118 | 109 | 136 | 107 | 98 | 123 | - | - | - | - | - | - | 92%
+A-modelFacts	engine:NEF45TM3A120	engPrime=107@1500	n1003 khớp PDF	| N45 | NEF45TM3.A120 | 4.5 | 4L/TAA | M | 118 | 109 | 136 | 107 | 98 | 123 | - | - | - | - | - | - | 92%
+A-modelFacts	engine:NEF67SM1A125	cyl=6L	n1003 khớp PDF	| N67 | NEF67SM1.A125 | 6.7 | 6L/TC | M | 121 | 111 | 139 | 110 | 101 | 127 | - | - | - | - | - | - | 92%
+A-modelFacts	engine:NEF67SM1A125	disp=6.7	n1003 khớp PDF	| N67 | NEF67SM1.A125 | 6.7 | 6L/TC | M | 121 | 111 | 139 | 110 | 101 | 127 | - | - | - | - | - | - | 92%
+A-modelFacts	engine:NEF67SM1A125	engStandby=121@1500	n1003 khớp PDF	| N67 | NEF67SM1.A125 | 6.7 | 6L/TC | M | 121 | 111 | 139 | 110 | 101 | 127 | - | - | - | - | - | - | 92%
+A-modelFacts	engine:NEF67SM1A125	engPrime=110@1500	n1003 khớp PDF	| N67 | NEF67SM1.A125 | 6.7 | 6L/TC | M | 121 | 111 | 139 | 110 | 101 | 127 | - | - | - | - | - | - | 92%
+A-modelFacts	engine:NEF67TM3AA156	cyl=6L	n1003 khớp PDF	| N67 | NEF67TM3A.A156 | 6.7 | 6L/TAA | M | 152 | 140 | 175 | 138 | 127 | 158 | 165 | 152 | 190 | 149 | 137 | 172 | 92%
+A-modelFacts	engine:NEF67TM3AA156	disp=6.7	n1003 khớp PDF	| N67 | NEF67TM3A.A156 | 6.7 | 6L/TAA | M | 152 | 140 | 175 | 138 | 127 | 158 | 165 | 152 | 190 | 149 | 137 | 172 | 92%
+A-modelFacts	engine:NEF67TM3AA156	engStandby=152@1500	n1003 khớp PDF	| N67 | NEF67TM3A.A156 | 6.7 | 6L/TAA | M | 152 | 140 | 175 | 138 | 127 | 158 | 165 | 152 | 190 | 149 | 137 | 172 | 92%
+A-modelFacts	engine:NEF67TM3AA156	engPrime=138@1500	n1003 khớp PDF	| N67 | NEF67TM3A.A156 | 6.7 | 6L/TAA | M | 152 | 140 | 175 | 138 | 127 | 158 | 165 | 152 | 190 | 149 | 137 | 172 | 92%
+A-modelFacts	engine:NEF67TM3AA156	engStandby=165@1800	n1003 khớp PDF	| N67 | NEF67TM3A.A156 | 6.7 | 6L/TAA | M | 152 | 140 | 175 | 138 | 127 | 158 | 165 | 152 | 190 | 149 | 137 | 172 | 92%
+A-modelFacts	engine:NEF67TM3AA156	engPrime=149@1800	n1003 khớp PDF	| N67 | NEF67TM3A.A156 | 6.7 | 6L/TAA | M | 152 | 140 | 175 | 138 | 127 | 158 | 165 | 152 | 190 | 149 | 137 | 172 | 92%
+A-modelFacts	engine:NEF67TM4A170	cyl=6L	n1003 khớp PDF	| N67 | NEF67TM4.A170 | 6.7 | 6L/TAA | M | 165 | 152 | 190 | 150 | 138 | 172 | - | - | - | - | - | - | 92%
+A-modelFacts	engine:NEF67TM4A170	disp=6.7	n1003 khớp PDF	| N67 | NEF67TM4.A170 | 6.7 | 6L/TAA | M | 165 | 152 | 190 | 150 | 138 | 172 | - | - | - | - | - | - | 92%
+A-modelFacts	engine:NEF67TM4A170	engStandby=165@1500	n1003 khớp PDF	| N67 | NEF67TM4.A170 | 6.7 | 6L/TAA | M | 165 | 152 | 190 | 150 | 138 | 172 | - | - | - | - | - | - | 92%
+A-modelFacts	engine:NEF67TM4A170	engPrime=150@1500	n1003 khớp PDF	| N67 | NEF67TM4.A170 | 6.7 | 6L/TAA | M | 165 | 152 | 190 | 150 | 138 | 172 | - | - | - | - | - | - | 92%
+A-modelFacts	engine:NEF67TM7A200	cyl=6L	n1003 khớp PDF	| N67 | NEF67TM7.A200 | 6.7 | 6L/TAA | M | 195 | 179 | 224 | 177 | 163 | 204 | - | - | - | - | - | - | 92%
+A-modelFacts	engine:NEF67TM7A200	disp=6.7	n1003 khớp PDF	| N67 | NEF67TM7.A200 | 6.7 | 6L/TAA | M | 195 | 179 | 224 | 177 | 163 | 204 | - | - | - | - | - | - | 92%
+A-modelFacts	engine:NEF67TM7A200	engStandby=195@1500	n1003 khớp PDF	| N67 | NEF67TM7.A200 | 6.7 | 6L/TAA | M | 195 | 179 | 224 | 177 | 163 | 204 | - | - | - | - | - | - | 92%
+A-modelFacts	engine:NEF67TM7A200	engPrime=177@1500	n1003 khớp PDF	| N67 | NEF67TM7.A200 | 6.7 | 6L/TAA | M | 195 | 179 | 224 | 177 | 163 | 204 | - | - | - | - | - | - | 92%
+A-modelFacts	engine:NEF67TE8PA263	cyl=6L	n1003 khớp PDF	| N67 | NEF67TE8P.A263 | 6.7 | 6L/TAA | ECR | 239 | 219 | 274 | 216 | 199 | 248 | 254 | 233 | 292 | 230 | 211 | 264 | 92%
+A-modelFacts	engine:NEF67TE8PA263	disp=6.7	n1003 khớp PDF	| N67 | NEF67TE8P.A263 | 6.7 | 6L/TAA | ECR | 239 | 219 | 274 | 216 | 199 | 248 | 254 | 233 | 292 | 230 | 211 | 264 | 92%
+A-modelFacts	engine:NEF67TE8PA263	engStandby=239@1500	n1003 khớp PDF	| N67 | NEF67TE8P.A263 | 6.7 | 6L/TAA | ECR | 239 | 219 | 274 | 216 | 199 | 248 | 254 | 233 | 292 | 230 | 211 | 264 | 92%
+A-modelFacts	engine:NEF67TE8PA263	engPrime=216@1500	n1003 khớp PDF	| N67 | NEF67TE8P.A263 | 6.7 | 6L/TAA | ECR | 239 | 219 | 274 | 216 | 199 | 248 | 254 | 233 | 292 | 230 | 211 | 264 | 92%
+A-modelFacts	engine:NEF67TE8PA263	engStandby=254@1800	n1003 khớp PDF	| N67 | NEF67TE8P.A263 | 6.7 | 6L/TAA | ECR | 239 | 219 | 274 | 216 | 199 | 248 | 254 | 233 | 292 | 230 | 211 | 264 | 92%
+A-modelFacts	engine:NEF67TE8PA263	engPrime=230@1800	n1003 khớp PDF	| N67 | NEF67TE8P.A263 | 6.7 | 6L/TAA | ECR | 239 | 219 | 274 | 216 | 199 | 248 | 254 | 233 | 292 | 230 | 211 | 264 | 92%
+B-top30	IB2200012854#0	RA voltgent|R38MSNS0155A01|||VFP555|55|44|50|40|FPT|R38MSNS0155A01|[EN][RU][ES][PT]	điểm 154 → (không còn trong pool)	động cơ R38MSNS0155A01 mất khỏi pool: ["disp"] (dung tích / xi lanh của tờ hãng dưới yêu cầu HSMT)
+B-top30	IB2200012854#0	VÀO weiman-fujian|F6L912D|||WTD55F|40|50|44|55|F6L912D|48|60|228|1288|6×100×120|5655|17:1|N/A|MOREDATA	điểm 144 → 144	dòng không đổi điểm, vào top 30 bù chỗ dòng bị đẩy / loại
+B-top30	IB2200043616#0	điểm các dòng đổi (cùng tập 30)	cũ 571,534,534,512,495,481,433,428,423,388,375,346,292,292,292,292,292,292,292,292,292,292,289,289,287,287,287,287,287,286 | mới 571,534,534,512,495,481,455,433,428,388,375,346,292,292,292,292,292,292,292,292,292,292,289,289,287,287,287,287,287,286	dòng của động cơ FPT được cộng điểm khoá fact mới (8 × số khoá), xếp lại thứ tự
+B-top30	IB2200069185#0	điểm các dòng đổi (cùng tập 30)	cũ 1894,1841,1632,1617,1604,1551,814,714,679,619,610,577,494,478,468,451,451,445,443,442,440,429,429,429,425,425,421,414,409,405 | mới 1894,1841,1632,1617,1604,1551,814,714,679,651,642,577,494,478,468,451,451,445,443,442,440,429,429,429,425,425,421,414,409,405	dòng của động cơ FPT được cộng điểm khoá fact mới (8 × số khoá), xếp lại thứ tự
+B-top30	IB2300044204#1	RA rcg-power|4M08G10D3/5|TALA42E||RWB38D5S(STAGE3)|38KVA/30KW|41KVA/33KW|4M08G10D3/5|TALA42E|PDF	điểm 274 → 274	dòng không đổi điểm, bị dòng FPT điểm cao hơn đẩy khỏi top 30
+B-top30	IB2300044204#1	VÀO sr-genset|R24MSFS0140A01|S1L2K1||42|34|38|30|R24MSFS0140A01|FPT|S1L2K1|TALA42E|/	điểm 250 → 274	dòng FPT R24MSFS0140A01 được cộng điểm (250 → 274) nên vào top 30
+B-top30	IB2300046353#1	điểm các dòng đổi (cùng tập 30)	cũ 402,402,402,402,402,397,397,392,384,372,364,364,364,357,357,357,355,354,333,332,326,324,319,314,313,307,307,304,301,299 | mới 402,402,402,402,402,397,397,392,384,372,364,364,364,357,357,357,355,354,337,333,332,326,324,319,314,307,307,304,301,299	dòng của động cơ FPT được cộng điểm khoá fact mới (8 × số khoá), xếp lại thứ tự
+B-top30	IB2300193337#0	RA dingbo|TAD731GE|LSA443L10||XG120GF|120/150|132/165|TAD731GE|LSA443L10|2600X1000X1650|1480	điểm 624 → 624	dòng không đổi điểm, bị dòng FPT điểm cao hơn đẩy khỏi top 30
+B-top30	IB2300193337#0	VÀO mecca-power|NEF67TM4A170|||MC190FP|138|173|152|190|NEF67TM4A170|	điểm 610 → 642	dòng FPT NEF67TM4A170 được cộng điểm (610 → 642) nên vào top 30
+B-top30	IB2300212042#0	RA voltgent|R38MSNS0166A01|||VFP685|68|55|65|50|FPT|R38MSNS0166A01|[EN][RU][ES][PT]	điểm 165 → (không còn trong pool)	động cơ R38MSNS0166A01 mất khỏi pool: ["cyl"] (dung tích / xi lanh của tờ hãng dưới yêu cầu HSMT)
+B-top30	IB2300212042#0	VÀO longkai-power|R4105ZLDS|||LG60KF|83|66|75|60|R4105ZLDS|OP1900*800*1190|AT2538*1000*1450|	điểm 158 → 158	dòng không đổi điểm, vào top 30 bù chỗ dòng bị đẩy / loại
+B-top30	IB2300220302#0	điểm các dòng đổi (cùng tập 30)	cũ 821,762,734,729,623,545,542,542,542,542,542,542,542,542,542,539,539,537,537,537,537,536,536,534,534,531,529,529,529,524 | mới 821,762,734,729,655,545,542,542,542,542,542,542,542,542,542,539,539,537,537,537,537,536,536,534,534,531,529,529,529,524	dòng của động cơ FPT được cộng điểm khoá fact mới (8 × số khoá), xếp lại thứ tự
+B-top30	IB2300236743#1	điểm các dòng đổi (cùng tập 30)	cũ 389,385,384,364,364,270,248,230,180,221,218,210,210,202,202,178,178,174,154,141,132,126,126,125,123,115,103,99,64,33 | mới 389,385,384,364,364,270,248,230,180,221,218,210,210,202,202,178,178,174,166,154,141,132,126,125,123,115,103,99,64,33	dòng của động cơ FPT được cộng điểm khoá fact mới (8 × số khoá), xếp lại thứ tự
+B-top30	IB2300284871#0	điểm các dòng đổi (cùng tập 30)	cũ 405,393,392,387,380,378,378,375,367,359,358,358,356,356,356,349,336,334,333,321,316,310,309,308,307,307,306,304,303,301 | mới 405,393,392,387,380,378,378,375,367,359,358,358,356,356,356,349,336,334,333,328,321,316,310,309,308,307,307,306,303,301	dòng của động cơ FPT được cộng điểm khoá fact mới (8 × số khoá), xếp lại thứ tự
+B-top30	IB2300293753#1	điểm các dòng đổi (cùng tập 30)	cũ 308,303,303,302,301,303,301,290,289,270,264,263,260,258,257,252,241,237,236,231,231,230,230,228,225,225,225,223,223,223 | mới 308,303,303,302,301,303,301,290,289,270,264,263,261,260,258,257,252,241,236,231,231,230,230,228,225,225,225,223,223,223	dòng của động cơ FPT được cộng điểm khoá fact mới (8 × số khoá), xếp lại thứ tự
+B-top30	IB2300343943#0	RA acepow-fuan|4DW9235DYFD10W|BC184F||APF20|20|25|22|275|BC184F|22|242|4DW9235DYFD10W	điểm 269 → 269	dòng không đổi điểm, bị dòng FPT điểm cao hơn đẩy khỏi top 30
+B-top30	IB2300343943#0	VÀO sr-genset|R24MSFS0131A01|TALA42C||33|26|30|24|R24MSFS0131A01|FPT|SOL2P1|TALA42C|/	điểm 248 → 272	dòng FPT R24MSFS0131A01 được cộng điểm (248 → 272) nên vào top 30
+B-top30	IB2400146806#0	RA cgm-italia|4TNV98CTIYE|||V43Y||43|344|473|378|4TNV98CTIYE|E|5|4|536/40|85|100|B50|700|1650X850X1600|C50|875|2000X885X1335|69|QM45A|QA60A	điểm 192 → 192	dòng không đổi điểm, bị dòng FPT điểm cao hơn đẩy khỏi top 30
+B-top30	IB2400146806#0	VÀO cgm-italia|4TNV98TGECS|||40Y||40|32|44|352|4TNV98TGECS|M|2|4|505/377|78|100|B50|665|1650X850X1600|C50|840|2000X885X1335|69|QM45|QA60	điểm 83 → 83	dòng không đổi điểm, vào top 30 bù chỗ dòng bị đẩy / loại
+B-top30	IB2400311120#2	RA voltgent|R38MSNS0155A01|||VFP555|55|44|50|40|FPT|R38MSNS0155A01|[EN][RU][ES][PT]	điểm 154 → (không còn trong pool)	động cơ R38MSNS0155A01 mất khỏi pool: ["disp"] (dung tích / xi lanh của tờ hãng dưới yêu cầu HSMT)
+B-top30	IB2400311120#2	VÀO jianghao-genset|WP46D44E2|||JHW40GF|40|50|72|WP46D44E2|4|108*125|458|12|235|1600*650*1180|820	điểm 146 → 146	dòng không đổi điểm, vào top 30 bù chỗ dòng bị đẩy / loại
+B-top30	IB2400427929#1	điểm các dòng đổi (cùng tập 30)	cũ 304,269,269,269,269,269,264,244,229,229,229,229,229,223,221,213,213,189,173,165,165,145,140,140,139,123,115,110,97,75 | mới 304,269,269,269,269,269,264,247,244,229,229,229,229,229,221,213,213,189,180,173,165,165,145,140,139,123,115,110,97,75	dòng của động cơ FPT được cộng điểm khoá fact mới (8 × số khoá), xếp lại thứ tự
+B-top30	IB2400427929#2	điểm các dòng đổi (cùng tập 30)	cũ 307,304,297,295,295,292,290,287,287,287,275,267,243,240,237,229,229,221,221,209,189,189,181,165,153,125,123,123,101,91 | mới 307,304,297,295,295,292,290,287,287,287,275,267,267,240,237,229,229,221,221,209,189,189,181,165,165,153,123,123,101,91	dòng của động cơ FPT được cộng điểm khoá fact mới (8 × số khoá), xếp lại thứ tự
+B-top30	IB2400427929#3	RA voltgent|R38MSNS0155A01|||VFP555|55|44|50|40|FPT|R38MSNS0155A01|[EN][RU][ES][PT]	điểm 154 → (không còn trong pool)	động cơ R38MSNS0155A01 mất khỏi pool: ["disp"] (dung tích / xi lanh của tờ hãng dưới yêu cầu HSMT)
+B-top30	IB2400427929#3	RA mecca-power|R38MSNS0155A01|||MC59FP|43|54|47|59|R38MSNS0155A01|	điểm 105 → (không còn trong pool)	động cơ R38MSNS0155A01 mất khỏi pool: ["disp"] (dung tích / xi lanh của tờ hãng dưới yêu cầu HSMT)
+B-top30	IB2400434949#0	RA voltgent|R38MSNS0155A01|||VFP555|55|44|50|40|FPT|R38MSNS0155A01|[EN][RU][ES][PT]	điểm 154 → (không còn trong pool)	động cơ R38MSNS0155A01 mất khỏi pool: ["disp"] (dung tích / xi lanh của tờ hãng dưới yêu cầu HSMT)
+B-top30	IB2400434949#0	VÀO rcg-power|R48GE|R404||R50D5/S|50KVA/40KW|55KVA/44KW|R48GE|R404|PDF	điểm 154 → 154	dòng không đổi điểm, vào top 30 bù chỗ dòng bị đẩy / loại
+B-top30	IB2400440994#0	RA yongcai-elecmama|Y4100D|ELECMAMA184G||YCM24YD50|33|26|30|24|YANGDONG|Y4100D|30|ELECMAMA184G|25KW	điểm 298 → 298	dòng không đổi điểm, bị dòng FPT điểm cao hơn đẩy khỏi top 30
+B-top30	IB2400440994#0	VÀO sr-genset|R24MAFS0123A01|TALA40G||FPT|24|20|24|20|R24MAFS0123A01|FPT|SOL2M1|TALA40G|/	điểm 274 → 298	dòng FPT R24MAFS0123A01 được cộng điểm (274 → 298) nên vào top 30
+B-top30	IB2400470242#0	RA voltgent|R24MSNS0131A02|||VFP366|36|28|33|26|FPT|R24MSNS0131A02|[EN][RU][ES][PT]	điểm 165 → (không còn trong pool)	động cơ R24MSNS0131A02 mất khỏi pool: ["disp"] (dung tích / xi lanh của tờ hãng dưới yêu cầu HSMT)
+B-top30	IB2400470242#0	RA voltgent|R24MSNS0140A02|||VFP426|42|33|38|30|FPT|R24MSNS0140A02|[EN][RU][ES][PT]	điểm 150 → (không còn trong pool)	động cơ R24MSNS0140A02 mất khỏi pool: ["disp"] (dung tích / xi lanh của tờ hãng dưới yêu cầu HSMT)
+B-top30	IB2400470242#0	RA mecca-power|R24MSNS0131A02|||MC36FP|26|33|29|36|R24MSNS0131A02|	điểm 125 → (không còn trong pool)	động cơ R24MSNS0131A02 mất khỏi pool: ["disp","prime"] ; ["disp"] (dung tích / xi lanh của tờ hãng dưới yêu cầu HSMT)
+B-top30	IB2400470242#0	RA mecca-power|R24MSNS0140A02|||MC41FP|30|37|33|41|R24MSNS0140A02|	điểm 113 → (không còn trong pool)	động cơ R24MSNS0140A02 mất khỏi pool: ["disp"] (dung tích / xi lanh của tờ hãng dưới yêu cầu HSMT)
+B-top30	IB2400474549#0	RA voltgent|R24MANS0123A02|||VFP286|28|22|25|20|FPT|R24MANS0123A02|[EN][RU][ES][PT]	điểm 154 → (không còn trong pool)	động cơ R24MANS0123A02 mất khỏi pool: ["cyl"] (dung tích / xi lanh của tờ hãng dưới yêu cầu HSMT)
+B-top30	IB2400474549#0	VÀO sr-genset|YTN4NR33|KAL184E3||35|28|32|25|YTN4NR33|YTO|/|KAL184E3|	điểm 144 → 144	dòng không đổi điểm, vào top 30 bù chỗ dòng bị đẩy / loại
+B-top30	IB2400482562#0	điểm các dòng đổi (cùng tập 30)	cũ 210,201,198,167,162,196,159,158,143,142,140,135,113,107,106,106,85,77,77,69,61,61,61,53,52,40,-43,-80,-202,-228 | mới 225,210,198,167,162,196,159,158,143,142,140,135,113,109,107,106,106,77,77,69,61,61,61,53,52,40,-43,-80,-202,-228	dòng của động cơ FPT được cộng điểm khoá fact mới (8 × số khoá), xếp lại thứ tự
+B-top30	IB2400561834#0	điểm các dòng đổi (cùng tập 30)	cũ 285,278,269,269,229,229,229,229,209,204,197,197,196,189,185,182,165,165,165,165,160,131,131,107,102,99,99,89,82,35 | mới 285,278,269,269,229,229,229,229,209,209,204,197,197,196,189,182,165,165,165,165,160,131,131,107,102,99,99,89,82,35	dòng của động cơ FPT được cộng điểm khoá fact mới (8 × số khoá), xếp lại thứ tự
+B-top30	IB2500001551#0	điểm các dòng đổi (cùng tập 30)	cũ 229,156,135,130,115,111,105,91,79,71,71,51,7,-51,-213,-389,-425 | mới 229,159,156,130,115,111,105,91,79,71,71,51,7,-51,-213,-389,-425	dòng của động cơ FPT được cộng điểm khoá fact mới (8 × số khoá), xếp lại thứ tự
+B-top30	IB2500124299#0	điểm các dòng đổi (cùng tập 30)	cũ 396,383,383,222,282,245,244,240,210,194,180,162,159,159,154,154,154,153,146,146,146,145,144,131,120,110,104,90,82,64 | mới 396,383,383,222,282,245,244,240,210,194,180,162,159,159,154,154,154,153,152,146,146,146,145,144,142,131,104,90,82,64	dòng của động cơ FPT được cộng điểm khoá fact mới (8 × số khoá), xếp lại thứ tự
+B-top30	IB2500472394#0	RA tecnogen|1103D33G3|||PK37TSX**|33|30|40|36|1103D33G3/G2|M|3|3300|29|33,1|5,7|6,1|N|AUS7310|ACP7320|67|135|196|98|136|1000	điểm 139 → 139	dòng không đổi điểm, bị dòng FPT điểm cao hơn đẩy khỏi top 30
+B-top30	IB2500472394#0	RA green-power-generators|KDI1903TCR|||GP33A/KSV|GP33S/KSV	điểm 131 → 131	dòng không đổi điểm, bị dòng FPT điểm cao hơn đẩy khỏi top 30
+B-top30	IB2500472394#0	VÀO tecnogen|3029TFU70|||JD36TSX*|34|30|||3029TFU70|M|3|2900|27||56||T|AUS7310|ACP7320|67|135|196|98|136|990	điểm 91 → 91	dòng không đổi điểm, vào top 30 bù chỗ dòng bị đẩy / loại
+B-top30	IB2500472394#0	VÀO green-power-generators|R24MSNS0131A01|||GP33A/I|GP33S/I	điểm 91 → 91	dòng không đổi điểm, vào top 30 bù chỗ dòng bị đẩy / loại
+B-top30	IB2500512614#0	điểm các dòng đổi (cùng tập 30)	cũ 301,301,298,238,238,238,215,214,211,208,207,196,194,191,161,137,129,117,116,103,102,99,95,93,87,79,55,55,55,48 | mới 301,301,298,238,238,238,220,215,214,211,208,207,194,191,161,137,129,117,116,103,103,102,99,95,93,87,55,55,55,48	dòng của động cơ FPT được cộng điểm khoá fact mới (8 × số khoá), xếp lại thứ tự
+B-top30	IB2500512614#1	RA cgm-italia|4TNV98CTIYE|||V43Y||43|344|473|378|4TNV98CTIYE|E|5|4|536/40|85|100|B50|700|1650X850X1600|C50|875|2000X885X1335|69|QM45A|QA60A	điểm 192 → 192	dòng không đổi điểm, bị dòng FPT điểm cao hơn đẩy khỏi top 30
+B-top30	IB2500512614#1	VÀO cgm-italia|4TNV98TGECS|||40Y||40|32|44|352|4TNV98TGECS|M|2|4|505/377|78|100|B50|665|1650X850X1600|C50|840|2000X885X1335|69|QM45|QA60	điểm 83 → 83	dòng không đổi điểm, vào top 30 bù chỗ dòng bị đẩy / loại
+B-top30	IB2500533266#0	điểm các dòng đổi (cùng tập 30)	cũ 492,492,492,492,487,479,478,464,447,447,443,434,434,427,419,419,407,402,357,341,314,269,229,228,189,179,165,145,124,84 | mới 492,492,492,492,487,479,478,464,447,447,443,434,434,427,419,419,407,402,357,341,314,269,229,228,189,179,165,156,145,84	dòng của động cơ FPT được cộng điểm khoá fact mới (8 × số khoá), xếp lại thứ tự
+B-top30	IB2500553750#0	RA mecca-power|NEF67TM7A200|||MC224FP|163|204|179|224|NEF67TM7A200|	điểm 123 → (không còn trong pool)	động cơ NEF67TM7A200 mất khỏi pool: ["disp"] (dung tích / xi lanh của tờ hãng dưới yêu cầu HSMT)
+B-top30	IB2500611943#0	RA mecca-power|NEF45TM2AA96|||MC111FP|81|101|89|111|NEF45TM2AA96|	điểm 124 → (không còn trong pool)	động cơ NEF45TM2AA96 mất khỏi pool: ["disp"] (dung tích / xi lanh của tờ hãng dưới yêu cầu HSMT)
+B-top30	IB2500611943#0	VÀO sr-genset|NEF45TE2PA100|UCI274C||113|91|103|82|NEF45TE2PA100|FPT|UCI274C|TALA44D|/	điểm 210 → 210	dòng không đổi điểm, vào top 30 bù chỗ dòng bị đẩy / loại
+B-top30	IB2600350338#0	điểm các dòng đổi (cùng tập 30)	cũ 372,372,372,372,372,342,327,327,327,327,295,283,282,277,274,241,234,234,229,229,229,227,224,219,218,145,144,140,123,75 | mới 372,372,372,372,372,342,327,327,327,327,307,295,282,277,274,241,234,234,229,229,229,227,224,219,218,180,145,144,123,75	dòng của động cơ FPT được cộng điểm khoá fact mới (8 × số khoá), xếp lại thứ tự
