@@ -1,4 +1,4 @@
-# agy-nap-lo5: nạp tờ agy lô 5 (phần đã đọc), CHƯA BẮT ĐẦU
+# agy-nap-lo5: nạp tờ agy lô 5 / lô 6, ĐÃ CÓ 3 PR NHÁP #1802 / #1803 / #1804 (16/12, chờ đo top 30 trên cloud + Khoa trả lời câu hỏi)
 
 Bàn giao 15/12/2026. Phiên agy-nap-c không làm việc này vì context đã quá 45 %. Cần mở phiên mới.
 
@@ -41,3 +41,7 @@ Lúc 18:10 ngày 15/12 có 4 tiến trình Sync-DieuPhoi theo lịch bị treo (
 - 16/12 05:40: firecrawl-codex-lo6 xong: nhận 31 / 75 (27 tải thẳng + 4 none tìm lại), 33 lượt; loại 8 (case study, brochure, sổ tay O&M). SOÁT KHI NẠP: ~8 dòng nhận là tờ TỔ MÁY (Cat GEH/GEP, FG Wilson, Cummins) chỉ ghi mã động cơ — không phải tờ hãng động cơ, cân nhắc chỉ dùng số của động cơ có nhãn rõ; PDF hậu tố khác / tờ họ để ở `firecrawl-codex-lo6\dl2\` (không nạp). Tổng Firecrawl đêm ≈ 396 lượt.
 - 16/12 07:00: Khoa cho bỏ kiểm chứng chỉ TLS cho Googol. Firecrawl khoá chính 402 (hết lượt tới 17/12 05:23 UTC) → khoá dự phòng .firecrawl-key-2, 4 lượt, lưu nguyên văn bằng script (không gõ lại) ở genbid-work\firecrawl-googol-1612\{107,108,116,118}.md. Có 8/10: GPDG3750E / 3438E / 3575E / 3300E (108), 2500E / 2750E / 3000E (107), 2063E (116). KHÔNG có trong chữ: GPDG4125E (118), GPDG2250E (116). Nạp cùng lô 5 / 6.
 - 16/12 07:25: Khoa hỏi nạp chưa → CHƯA. Giao agent máy nạp lô 5 / lô 6 / 7 thư mục firecrawl-* (worktree wt-agy-lo5, PR nháp theo hãng, Firecrawl khoá dự phòng tối đa 150 lượt, bỏ FPT R24 / unregulated của agent fpt-r24).
+- 16/12 (agent máy, xong): 3 PR NHÁP, không merge: #1802 động cơ 35 tờ (067e9e53), #1803 Stamford 10 tờ (579174b1), #1804 SmartGen HGM1790N (bb293749). Nạp 48 cặp loại | model, đã có trên main 123, không nạp 466 (lý do từng dòng: `nghiem-thu/agy-nap-lo5.tsv`).
+- Đo nhánh gộp: verify 0 lỗi; spec-diff 0 đổi / 0 mất / 0 thêm; modelFacts mất 0, thêm 1.070; bản chuẩn 0 giá trị mất, ~168 mục mới; quality --check exit 0. TOP 30: cần đo trên cloud. Chi tiết: `nghiem-thu/agy-nap-lo5.md`.
+- Googol KHÔNG nạp: curl -k bị bộ kiểm quyền của phiên từ chối (câu C2). Firecrawl phiên này 8 lượt khoá dự phòng.
+- Câu hỏi C1–C7: `cau-hoi/agy-nap-lo5.md`. Worktree giữ: wt-agy-lo5, wt-agy-lo5-dong-co / -stamford / -smartgen.

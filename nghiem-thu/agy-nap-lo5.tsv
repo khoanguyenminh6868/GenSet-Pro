@@ -1,0 +1,965 @@
+nguon	loai	model	source_kind	url	ket_qua	to	ly_do
+lo5	bdk	DSE8920MKII	name variant	https://www.deepseaelectronics.com/genset/load-sharing-synchronising-control-modules/dse8920/downloads/datasheet	không nạp		tờ DSE8920 đã có trên main (n DSE8920 SPECIFICATIONS); bản MKII khác đời, thêm tờ Deep Sea làm hỏng test ctl-twin / ctl-module (suppliers/CLAUDE.md) → không nạp, cần Khoa
+lo5	bdk	HGM1790	name variant	https://www.smartgen.cn/yun/data/download/HGM1790N_en.pdf	nạp	smartgen:1015	
+lo5	dau-phat	UC224C	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/ESUCI224C-311-TD-EN_Rev_C.pdf	đã có trên main	stamford-avk-china:1092	
+lo5	dau-phat	PI734B1	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/PI7B-28-TD-EN_Rev_A.pdf	nạp	stamford-avk-china:1100	
+lo5	dau-phat	PI 734ES1	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/PI7E-312-TD-EN_Rev_A.pdf	đã có trên main	stamford-avk-china:1063	
+lo5	dau-phat	PI734E1	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/PI7E-312-TD-EN_Rev_A.pdf	đã có trên main	stamford-avk-china:1063	
+lo5	dau-phat	PT144G	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/PI144G-05-TD-EN_Rev_A.pdf	nạp	stamford-avk-china:1101	
+lo5	dau-phat	PT144F	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/PI144F-06-TD-EN_Rev_A.pdf	nạp	stamford-avk-china:1102	
+lo5	dau-phat	S4L1-D41	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/A056E878-S4L1D-D4-D-W311.pdf	đã có trên main	stamford-avk-china:1016	
+lo5	dau-phat	S4G	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/A056E881-S4L1D-G4-G-W311.pdf	đã có trên main	stamford-avk-china:1020	
+lo5	dau-phat	PI734F1	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/PI7F-07-TD-EN_Rev_B.pdf	đã có trên main	stamford-avk-china:1064	
+lo5	dau-phat	PT144D	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/PI144D-05-TD-EN_Rev_A.pdf	nạp	stamford-avk-china:1103	
+lo5	dau-phat	PT044F	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/PI044F-14-TD-EN_Rev_A.pdf	đã có trên main	stamford-avk-china:1094	
+lo5	dau-phat	PT044E	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/PI044E-14-TD-EN_Rev_A.pdf	đã có trên main	stamford-avk-china:1093	
+lo5	dau-phat	S5L1D-H1	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/ES10461983_S5L1D-H4-B-W311.pdf	đã có trên main	stamford-avk-china:1018	
+lo5	dau-phat	S5L1D-G41(560KW)	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/ES10461982_S5L1D-G4-B-W311.pdf	đã có trên main	stamford-avk-china:1035	
+lo5	dau-phat	S5E	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/A061X229_S5L1D-E4_RevA.311.pdf	nạp	stamford-avk-china:1104	
+lo5	dau-phat	S4L1S-D41	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/A057E449_Rev_A.pdf	đã có trên main	stamford-avk-china:1087	
+lo5	dau-phat	S4LID-F41	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/A056E880-S4L1D-F4-F-W311.pdf	nạp	stamford-avk-china:1105	
+lo5	dau-phat	S4L1S-E41	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/A057E451-S4L1S-E4-C-W311.pdf	nạp	stamford-avk-china:1106	
+lo5	dau-phat	PI734D1	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/2020-06/NEWAGE-STAMFORD-AvK-STAMFORD-Alternator-Ratings-Book-06-2020.pdf	không nạp		maker-datasheets: chỉ 2 dòng thông số
+lo5	dau-phat	UCDI274F1	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/UCI274F-311-TD-EN_Rev_C.pdf	đã có trên main	stamford-avk-china:1004	
+lo5	dau-phat	TAL-A49-B1	name variant	https://www.leroy-somer.com/documentation_pdf/5376_en.pdf	không nạp	leroy-somer-fuzhou:1023	soát tay: tờ 3 khung TAL-A46 / A473 / A49 một tiêu đề: không cho fact
+lo5	dau-phat	UCDI 274H1	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/UCI274H-311-TD-EN_Rev_C.pdf	nạp	stamford-avk-china:1107	
+lo5	dau-phat	UCI 274ES1	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/UCI274E-27-TD-EN_Rev_A.pdf	nạp	stamford-avk-china:1108	
+lo5	dau-phat	UCI224D1	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/ESUCI224D-311-TD-EN_Rev_D.pdf	đã có trên main	stamford-avk-china:1040	
+lo5	dau-phat	UCI224E1	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/UCI224E-14-TD-EN_Rev_B.pdf	đã có trên main	stamford-avk-china:1099	
+lo5	dau-phat	S6L1D-E5	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/A059B537-S6L1D-E4-C-W311_312.pdf	đã có trên main	stamford-avk-china:1023	
+lo5	dau-phat	S6LID-E4	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/A059B537-S6L1D-E4-C-W311_312.pdf	đã có trên main	stamford-avk-china:1023	
+lo5	dau-phat	S6E	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/A059B537-S6L1D-E4-C-W311_312.pdf	đã có trên main	stamford-avk-china:1023	
+lo5	dau-phat	S5LID-E4	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/A061X229_S5L1D-E4_RevA.311.pdf	nạp	stamford-avk-china:1104	
+lo5	dau-phat	S5LID-C4	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/ES10461946_S5L1D-C4-B-W311.pdf	đã có trên main	stamford-avk-china:1036	
+lo5	dau-phat	S6F	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/ESA059B538_S6L1D-F4-D-W311_312.pdf	đã có trên main	stamford-avk-china:1024	
+lo5	dau-phat	S6L1-C41	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/ESA059B535_S6L1D-C4-D-W311_312.pdf	đã có trên main	stamford-avk-china:1021	
+lo5	dau-phat	S6G	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/A061J545-S6L1D-G4-B-W26.pdf	nạp	stamford-avk-china:1109	
+lo5	dau-phat	SOL2-P1	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/A055B797_Rev_D.pdf	đã có trên main	stamford-avk-china:1091	
+lo5	dau-phat	BC164D	maker	https://www.stamford-avk.com/sites/stamfordavk/files/2020-07/BC-Owners-Manual-English.pdf	không nạp	stamford-avk-china:1110	soát tay: tiêu đề không ghi mã (BC164D, tờ cũ 2010)
+lo5	dau-phat	LVSI804T2	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/LVSI804T%20Wdg%2012.pdf	đã có trên main	stamford-avk-china:1067	
+lo5	dau-phat	LVI634E-800kw	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/2020-11/P6-Owners-Manual-English.pdf	không nạp	stamford-avk-china:1111	soát tay: sổ hướng dẫn, không phải tờ thông số
+lo5	dau-phat	HCI5444FS1	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/HCI5F-14-TD-EN_Rev_A.pdf	đã có trên main	stamford-avk-china:1097	
+lo5	dau-phat	HC6H	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/HCI6H-07-TD-EN_Rev_A.pdf	đã có trên main	stamford-avk-china:1095	
+lo5	dau-phat	HCI6K	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/HCI6K-13-TD-EN_Rev_A.pdf	đã có trên main	stamford-avk-china:1098	
+lo5	dau-phat	HC5F	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/HCI5F-14-TD-EN_Rev_A.pdf	đã có trên main	stamford-avk-china:1097	
+lo5	dau-phat	HC4D	name variant	https://www.stamford-avk.com/sites/stamfordavk/files/HCI4D-14-TD-EN_Rev_A.pdf	đã có trên main	stamford-avk-china:1096	
+lo5	dong-co	D1146T	name variant	https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/24a88bf1-86c4-4b42-9bc1-10c98bd36282	không nạp	hd-hyundai-infracore:1015	soát tay: tờ động cơ TÀU L136T/TL, không phải D1146T máy phát
+lo5	dong-co	WP10D200E201	name variant	https://weichai.com.vn/sites/default/files/wp10cd.pdf	không nạp		nguồn không dùng: đại lý Việt Nam (Khoa 08/12: không phải trang hãng)
+lo5	dong-co	D1146	name variant	https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/fda32d1a-30bf-430e-9e81-ed469b8717ae	không nạp	hd-hyundai-infracore:1016	soát tay: tờ động cơ TÀU L136, không phải D1146
+lo5	dong-co	10V1600G20F	maker	https://ueg.qa/wp-content/uploads/2018/01/MTU/3237941_OE_spec_MTU10V1600DS560_3B_50Hz_2_14.pdf	không nạp		tên miền ueg.qa chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	16V2000G45	maker	http://www.mtu-allison.com.ar/pdf/Series_2000_for_power_generation.pdf	không nạp		nguồn không dùng: đại lý (brochure-nhieu-model: không nạp)
+lo5	dong-co	12V2000G85	maker	http://www.mtu-allison.com.ar/pdf/Series_2000_for_power_generation.pdf	không nạp		nguồn không dùng: đại lý (brochure-nhieu-model: không nạp)
+lo5	dong-co	18V2000G85	maker	http://www.mtu-allison.com.ar/pdf/Series_2000_for_power_generation.pdf	không nạp		nguồn không dùng: đại lý (brochure-nhieu-model: không nạp)
+lo5	dong-co	QSL9-G5	maker	https://mart.cummins.com/imagelibrary/data/assetfiles/0070373.pdf	đã có trên main	cummins-inc:2001	
+lo5	dong-co	QSK19-G8	maker	https://mart.cummins.com/imagelibrary/data/assetfiles/0058394.pdf	không nạp		maker-datasheets: chỉ 0 dòng thông số
+lo5	dong-co	12M33D1500E310	maker	https://de-product.weichai.com/eportal/ui?pageId=1476c73d1e184004843335ce4a2dc25b&articleKey=9905f9d28567455aa7c13c731c65ac24&columnId=423adb2b2a0e4833bfcb09d9dec1dde0	nạp	weichai-power:1006	
+lo5	dong-co	TAD1346GE	maker	https://www.volvopenta.com/industrial/power-generation-engines/power-generation-engine-range/d13-eu-stage-ii-epa-tier-2/	đã có trên main	volvo-penta:1015	
+lo5	dong-co	16M55D2900E310	maker	https://de-product.weichai.com/eportal/ui?pageId=1476c73d1e184004843335ce4a2dc25b&articleKey=ac2fcdbd675b4ecfb829f9847c7449cc&columnId=423adb2b2a0e4833bfcb09d9dec1dde0	nạp	weichai-power:1007	
+lo5	dong-co	YC4V55Z-D20	maker	https://www.yuchaidiesel.com/product/pro-detail-1637.htm	không nạp	yuchai:1015	soát tay: bảng ô gộp (rowspan) lệch cột
+lo5	dong-co	404D-22TAG	maker	https://s7d2.scene7.com/is/content/Caterpillar/C10378998	đã có trên main	perkins:1112	
+lo5	dong-co	8V1600G10F	licensed distributor	https://www.mtu-allison.com.ar/pdf/MTU_BR1600_E.pdf	không nạp		nguồn không dùng: đại lý (brochure-nhieu-model: không nạp)
+lo5	dong-co	WD287TAD61L	maker	http://www.wdpower.com/product_item.asp?plt=95&Pone=130	đã có trên main	wudong-wuxi:105	
+lo5	dong-co	6DTAA8.9-G31	maker	https://sdec-engine.com/sdec-6dtaa8-9-g31-g-drive-engine/	không nạp		nguồn không dùng: SinoMac tự nhận đại lý (kiem-agy-lo4: không đạt)
+lo5	dong-co	4Z3.2-G11	maker	https://sdec-engine.com/sdec-z-t2-generator-drive-engine/	không nạp		nguồn không dùng: SinoMac tự nhận đại lý (kiem-agy-lo4: không đạt)
+lo5	dong-co	4Z2.3-G12	maker	https://sdec-engine.com/z-t2-m-governor/	không nạp		nguồn không dùng: SinoMac tự nhận đại lý (kiem-agy-lo4: không đạt)
+lo5	dong-co	YCA08350-D30	maker	https://www.yuchaiglobal.com/product/yca08/	đã có trên main	yuchai:1014	
+lo5	dong-co	4HT4.3-G21	maker	https://sdec-engine.com/products/sdec-generator-drive-engine/h-g-drive-engine/	không nạp		nguồn không dùng: SinoMac tự nhận đại lý (kiem-agy-lo4: không đạt)
+lo5	dong-co	8M33D975E310	maker	https://www.weichaipower.com/subsidiary/weichaipower/cn/products/energy-power/power-generation/weichai/diesel/2026090122021821837/index.html	nạp	weichai-power:1008	
+lo5	dong-co	6M16G300/5	maker	https://baudouin.com/wp-content/uploads/2021/05/10403_6M16_Spec_Sheet_revB_.pdf	nạp	baudouin:7008	
+lo5	dong-co	DC16 093A 02-54	name variant	https://www.scania.com/content/dam/scanianoe/market/master/products-and-services/engines/pdf/specs/power-gen/DC1693A_558-634kW.pdf	không nạp	scania-engines:1001	soát tay: tiêu đề không phải mã; DC16 093A cùng dạng DC13 072A Khoa đã bỏ (nhiều mức cùng mã)
+lo5	dong-co	16V4000G24F	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3238421_PG_spec_16V4000DS2500_2360kVA_3F_FC_50Hz.pdf	không nạp	mtu-rolls-royce:1008	soát tay: tờ TỔ MÁY mtu DS…: cần lọc tay dòng động cơ và đặt tiêu đề mã động cơ như #1727
+lo5	dong-co	20M33D2210E310	maker	https://www.weichaipower.com/subsidiary/weichaipower/cn/products/energy-power/power-generation/weichai/diesel/2026090122021718639/index.html	không nạp		maker-datasheets: chỉ 2 dòng bảng
+lo5	dong-co	QSK50-G3	maker	https://mart.cummins.com/imagelibrary/data/assetfiles/0070822.pdf	đã có trên main	cummins-inc:2017	
+lo5	dong-co	YCDV254FHZ-25	maker	https://www.yuchaidiesel.com/product/pro-detail-1501.htm	không nạp	yuchai:1016	soát tay: bảng ra bản ghi rác 'GB20891-2014'
+lo5	dong-co	20M33D2020E310	maker	https://www.weichaipower.com/subsidiary/weichaipower/cn/products/energy-power/power-generation/weichai/diesel/2026090122021718639/index.html	không nạp		maker-datasheets: chỉ 2 dòng bảng
+lo5	dong-co	16V4000G14F	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3238411_PG_spec_16V4000DS2250_2160kVA_3F_FC_50Hz.pdf	không nạp	mtu-rolls-royce:1009	soát tay: tờ TỔ MÁY mtu DS…: cần lọc tay dòng động cơ và đặt tiêu đề mã động cơ như #1727
+lo5	dong-co	12V4000G24F	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3238321_PG_spec_12V4000DS2000_1880kVA_3E_FC_50Hz.pdf	không nạp	mtu-rolls-royce:1010	soát tay: tờ TỔ MÁY mtu DS…: cần lọc tay dòng động cơ và đặt tiêu đề mã động cơ như #1727
+lo5	dong-co	20V4000G34F	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3237791_PG_spec_20V4000DS3300_2940kVA_3B_NEA_50Hz.pdf	không nạp	mtu-rolls-royce:1011	soát tay: tờ TỔ MÁY mtu DS…: cần lọc tay dòng động cơ và đặt tiêu đề mã động cơ như #1727
+lo5	dong-co	20V4000G24F	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3237701_PG_spec_20V4000DS3100_2910kVA_3B_NOx_50Hz.pdf	không nạp	mtu-rolls-royce:1012	soát tay: tờ TỔ MÁY mtu DS…: cần lọc tay dòng động cơ và đặt tiêu đề mã động cơ như #1727
+lo5	dong-co	20V4000G14F	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3238351_PG_spec_20V4000DS2750_2660kVA_3E_FC_50Hz.pdf	không nạp	mtu-rolls-royce:1013	soát tay: tờ TỔ MÁY mtu DS…: cần lọc tay dòng động cơ và đặt tiêu đề mã động cơ như #1727
+lo5	dong-co	6M33D633E310	maker	https://www.weichaipower.com/subsidiary/weichaipower/cn/products/energy-power/power-generation/weichai/diesel/2026090122021825537/index.html	không nạp		maker-datasheets: chỉ 2 dòng bảng
+lo5	dong-co	6HTAA6.5-G31	maker	https://sdeciepower.com/2018/1-3-h-series-industrial-diesel-engine.html	không nạp	sdec:1001	soát tay: bảng ô gộp: cột ít hơn tiêu đề, lệch cột
+lo5	dong-co	12V4000G14F	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3237721_PG_spec_12V4000DS1650_1600kVA_3B_NEA_50Hz.pdf	không nạp	mtu-rolls-royce:1014	soát tay: tờ TỔ MÁY mtu DS…: cần lọc tay dòng động cơ và đặt tiêu đề mã động cơ như #1727
+lo5	dong-co	4M10G100/6	maker	https://en-product.weichai.com/group/product/en/products/power-generation/power-generation/baudouin/fuel/2026060415465576497/index.html	nạp	weichai-power:1009	
+lo5	dong-co	QSX15-G9	maker	https://www.cummins.com/sites/default/files/2019-06/QSX15G9.pdf	nạp	cummins-engines:1019	
+lo5	dong-co	QSK50-G6	maker	https://www.cummins.com/sites/default/files/2018-10/QSK50-G6.pdf	nạp	cummins-engines:1020	
+lo5	dong-co	WP7D264E310	maker	https://www.weichaipower.com/subsidiary/weichaipower/cn/products/energy-power/power-generation/weichai/diesel/2026090122022098542/index.html	đã có trên main	weichai-power:1003	
+lo5	dong-co	WP7D240E310	maker	https://www.weichaipower.com/subsidiary/weichaipower/cn/products/energy-power/power-generation/weichai/diesel/2026090122022098542/index.html	đã có trên main	weichai-power:1003	
+lo5	dong-co	YC6T700L-D20	maker	http://www.yuchaiie.com/product/11109.html	không nạp		tên miền yuchaiie.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	TAD840GE-B	maker	https://www.volvopenta.com/industrial/power-generation-engines/power-generation-engine-range/d8-eu-stage-ii/	đã có trên main	volvo-penta:1013	
+lo5	dong-co	16V4000G14S	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/231233_PG_Spec_16V4000DS2000G04_1825kW_3F_FC_60Hz_45C.pdf	không nạp	mtu-rolls-royce:1015	soát tay: tờ TỔ MÁY mtu DS…: cần lọc tay dòng động cơ và đặt tiêu đề mã động cơ như #1727
+lo5	dong-co	S16R2 PTAW2-E	maker	https://f.hubspotusercontent10.net/hubfs/5570069/00.%20Website/02.%20Industrial/02.%20Products/Contant%20Speed/000.%20Documents/Mitsubishi%20Diesel%20Engine%20-%20S16R2-PTAW2-E.pdf	nạp	mitsubishi-engines:1012	
+lo5	dong-co	12V1600G70F	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/16120973_PG_spec_12V1600DS650_650kVA_3D_50Hz.pdf	không nạp	mtu-rolls-royce:1016	soát tay: tờ TỔ MÁY mtu DS…: cần lọc tay dòng động cơ và đặt tiêu đề mã động cơ như #1727
+lo5	dong-co	10V1600G80F	licensed distributor	https://www.mtu-allison.com.ar/pdf/stand_by/550_KVA.pdf	không nạp		nguồn không dùng: đại lý (brochure-nhieu-model: không nạp)
+lo5	dong-co	12V4000G14S	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/32311361_MTU_Gendrive_spec_12V16V20V4000Gx4_3D_3E_3F_W2A.pdf	đã có trên main	mtu-rolls-royce:1007	
+lo5	dong-co	12V4000G24S	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/32311361_MTU_Gendrive_spec_12V16V20V4000Gx4_3D_3E_3F_W2A.pdf	đã có trên main	mtu-rolls-royce:1007	
+lo5	dong-co	DC13 072A 02-12	name variant	https://www.scania.com/content/dam/scanianoe/market/master/products-and-services/engines/pdf/specs/power-gen/DC1372A_326-406kW.pdf	không nạp	scania-engines:1002	soát tay: DC13 072A: Khoa bỏ (4 mức cho cùng một mã)
+lo5	dong-co	16V4000G43S	name variant	https://www.curtispowersolutions.com/hubfs/Files/Technical%20Information/MTU%20Onsite%20Energy/Spec%20Sheets/60%20Hz%20Diesel/S4000/MTU16V4000DS2000_1800kW_Prime.pdf	không nạp		tên miền curtispowersolutions.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	TC283LW58	maker	http://www.ntdec.cn/Product/Product.aspx?ID=210	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	H12V190ZLD	maker	https://www.jinanengine.com/1-2-6000-Generating.html	không nạp	jichai:1001	soát tay: trang tổ máy
+lo5	dong-co	WP4.6ND148E310A	maker	https://ar-product.weichai.com/group/product/cn/products/energy-power/generator-set/diesel/non-road-stageIII/2026042910584429899/index.html	không nạp		maker-datasheets: chỉ 2 dòng bảng
+lo5	dong-co	YC6T550L-D20	maker	http://www.yuchaiie.com/product/11109.html	không nạp		tên miền yuchaiie.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	6R1600G80S	maker	https://www.mtu-solutions.com/content/dam/mtu/technical-information/operating-instructions/diesel/mtu-series-1600/powergen/MS15022_04E.pdf/_jcr_content/renditions/original./MS15022_04E.pdf	không nạp	mtu-rolls-royce:1017	soát tay: 6R1600Gx0x là sổ vận hành (kW / xi lanh), phần C đã không nạp
+lo5	dong-co	6R1600G70S	maker	https://www.mtu-solutions.com/content/dam/mtu/technical-information/operating-instructions/diesel/mtu-series-1600/powergen/MS15022_04E.pdf/_jcr_content/renditions/original./MS15022_04E.pdf	không nạp	mtu-rolls-royce:1017	soát tay: 6R1600Gx0x là sổ vận hành (kW / xi lanh), phần C đã không nạp
+lo5	dong-co	E3262LE232	licensed distributor	https://manrollo.com/wp-content/uploads/MAN-Rollo-gas-engines-brochure.pdf	không nạp		tên miền manrollo.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	R6113AZLD	maker	https://www.ricardoengine.com/a/Products/ricardoengine/17.html	nạp	ricardo-weifang:1001	
+lo5	dong-co	PHF6132ZLD1	maker	https://en.powerhf.com/pro/fadianji/ranyou/0524/10.html	không nạp		tên miền en.powerhf.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YC6TF1660-D31	maker	https://www.yuchaidiesel.com/product/pro-detail-1506.htm	không nạp	yuchai:1017	soát tay: bảng ô gộp lệch cột
+lo5	dong-co	YCA245-D30	name variant	https://www.yuchaiglobal.com/product/yca7-3-yc6a/	đã có trên main	yuchai:1002	
+lo5	dong-co	YCA230-D30	name variant	https://www.yuchaiglobal.com/product/yca7-3-yc6a/	đã có trên main	yuchai:1002	
+lo5	dong-co	ZH490D	name variant	https://www.ricardoengine.com/a/Products/ricardoengine/33.html	đã có trên main	ricardo-weifang:105	
+lo5	dong-co	YCA275-D30	name variant	https://www.yuchaidiesel.com/product/pro-detail-1133.htm	không nạp	yuchai:1018	soát tay: bảng ô gộp lệch cột
+lo5	dong-co	TWD1673GE	maker	https://www.volvopenta.com/-/media/volvopenta/local/us/industrial/resources-downloads/meetingtier4finaldemands477086912018.pdf	không nạp	volvo-penta:1020	soát tay: tiêu đề không ghi mã TWD1673GE
+lo5	dong-co	WP6D180E201^	maker	https://en-product.weichai.com/group/product/en/products/power-generation/generator-set/diesel/non-road/2026060415322696247/index.html	đã có trên main	weichai-power:1005	
+lo5	dong-co	WP6D132E300NG	maker	https://www.weichaipower.com/subsidiary/weichaipower/cn/products/energy-power/power-generation/weichai/gas/2026090122030137168/index.html	không nạp		maker-datasheets: chỉ 2 dòng bảng
+lo5	dong-co	WP4D77E300NG	maker	https://www.weichaipower.com/subsidiary/weichaipower/cn/products/energy-power/power-generation/weichai/gas/2026090122030150025/index.html	không nạp		maker-datasheets: chỉ 2 dòng bảng
+lo5	dong-co	WP10D200E300NG	maker	https://es.weichai.com/eportal/ui?pageId=1409251c7cd540ebbf843b6d517fc585&articleKey=ed2565173e6d46278ec61cce98bbfac5&columnId=ade98b0ea4814078b721ca75f1f42a2c	không nạp		maker-datasheets: chỉ 2 dòng bảng
+lo5	dong-co	6M33CD550E200	maker	https://product.weichai.com/eportal/ui?pageId=1476c73d1e184004843335ce4a2dc25b&articleKey=52ee38eaa65645be833d8321bd77555c&columnId=bf8d81737d8e409bb42df6cf0ec739f1	không nạp	weichai-power:1010	soát tay: tổ máy TÀU
+lo5	dong-co	KDI1903M	maker	https://resources.kohler.com/power/kohler/enginesUS/pdf/E-2195-C%20DieselKDI%207064-03.pdf	không nạp		maker-datasheets: chỉ 0 dòng thông số
+lo5	dong-co	KDI3404TM	maker	https://resources.kohler.com/power/kohler/industrial/pdf/g5437.pdf	không nạp	rehlko:1002	soát tay: tờ TỔ MÁY 40REOZK
+lo5	dong-co	KDI 2504TCR	maker	https://resources.kohler.com/power/kohler/enginesUS/pdf/E-2195-C%20DieselKDI%207064-03.pdf	không nạp		maker-datasheets: chỉ 0 dòng thông số
+lo5	dong-co	KDI 1903TCR	maker	https://resources.kohler.com/power/kohler/enginesUS/pdf/E-2195-C%20DieselKDI%207064-03.pdf	không nạp		maker-datasheets: chỉ 0 dòng thông số
+lo5	dong-co	E3262LE212	licensed distributor	https://shop.manrollo.com/engine/engine/67	không nạp		tên miền shop.manrollo.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	H12V190ZL	maker	https://www.jichai.com/product/190_series_660kw2400kw/6000_series_1160kw2400kw.html	không nạp	jichai:1002	soát tay: bảng ô gộp (rowspan) lệch cột
+lo5	dong-co	S16R-PTA-S	maker	https://www.mhi.com/group/mhiesme/products/mgs/series	đã có trên main	mhiet:101	
+lo5	dong-co	S16R-PTA2-S	maker	https://www.mhi.com/group/mhiesme/products/mgs/series	đã có trên main	mhiet:101	
+lo5	dong-co	S6A3-PTAA-S	maker	https://www.mhi.com/group/mhiesme/products/mgs/series	đã có trên main	mhiet:101	
+lo5	dong-co	S6R-PTA-S	maker	https://www.mhi.com/group/mhiesme/products/mgs/series	đã có trên main	mhiet:101	
+lo5	dong-co	S6A3-PTA-S	maker	https://www.mhi.com/group/mhiesme/products/mgs/series	đã có trên main	mhiet:101	
+lo5	dong-co	S12A2-PTA2-S	maker	https://www.mhi.com/group/mhiesme/products/mgs/series	đã có trên main	mhiet:101	
+lo5	dong-co	S12H-PTA-S	maker	https://www.mhi.com/group/mhiesme/products/mgs/series	đã có trên main	mhiet:101	
+lo5	dong-co	S12R-PTA-S	maker	https://www.mhi.com/group/mhiesme/products/mgs/series	đã có trên main	mhiet:101	
+lo5	dong-co	S12R-PTA2-S	maker	https://www.mhi.com/group/mhiesme/products/mgs/series	đã có trên main	mhiet:101	
+lo5	dong-co	3TNM74F-NGGE	maker	https://yanmarengines.com/wp-content/uploads/Sales-Sheet-3TNV74F-NGGE.pdf	nạp	yanmar:1003	
+lo5	dong-co	3TNV80F-NGGE	maker	https://yanmarengines.com/wp-content/uploads/Sales-Sheet-3TNV80F-NGGE.pdf	nạp	yanmar:1004	
+lo5	dong-co	3TNV88-BGGE	maker	https://yanmarengines.com/wp-content/uploads/2020/09/3TNV88-BGGE.pdf	không nạp		maker-datasheets: chỉ 2 dòng thông số
+lo5	dong-co	3TNV82A-BGGE	name variant	https://yanmarengines.com/wp-content/uploads/2020/09/3TNV82A-GGE.pdf	đã có trên main	yanmar:1001	
+lo5	dong-co	3TNV88F-UGGE	maker	https://yanmarengines.com/wp-content/uploads/Sales-Sheet-3TNV88F-UGGE.pdf	nạp	yanmar:1005	
+lo5	dong-co	12M33D968E200	name variant	https://baudouinindia.com/marine-gensets/12m33cd968e200/	không nạp		tên miền baudouinindia.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	BF4M 2011 C	maker	https://www.deutz.com/fileadmin/contents/global/produkte/datasheets/en/legacy/datenblatt_bfm_2011_gen_englisch.pdf	không nạp	deutz-ag:1002	soát tay: tiêu đề không ghi mã model (tờ họ 2011)
+lo5	dong-co	4TNV98C	name variant	https://yanmarengines.com/wp-content/uploads/Sales-Sheet-4TNV98C-GGE.pdf	nạp	yanmar:1006	
+lo5	dong-co	E0836 E312	maker	https://manrollo.com/wp-content/uploads/MAN-Rollo-gas-engines-brochure.pdf	không nạp		tên miền manrollo.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	E3872LE201	maker	https://manrollo.com/wp-content/uploads/MAN-Rollo-gas-engines-brochure.pdf	không nạp		tên miền manrollo.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	CHD622V20	maker	http://www.hnd.com.cn/docs/2022-06/68b50a67211340cd97eee2eb3a11a6c4.pdf	không nạp		tên miền hnd.com.cn chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	TAD940GE	licensed distributor	https://www.navalmotor.com/mediaserver/web/vp-gen/downloads/Ficha_TAD940GE.pdf	không nạp		tên miền navalmotor.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	TAD720GE	licensed distributor	https://www.dbmoteurs.fr/sites/default/files/TAD520GE-%20TAD720GE-TAD722GE-VOLVO-PENTA-DBMOTEURS.pdf	không nạp		nguồn không dùng: đại lý (brochure-nhieu-model: không nạp)
+lo5	dong-co	TAD721GE	licensed distributor	https://www.dbmoteurs.fr/sites/default/files/TAD520GE-%20TAD720GE-TAD722GE-VOLVO-PENTA-DBMOTEURS.pdf	không nạp		nguồn không dùng: đại lý (brochure-nhieu-model: không nạp)
+lo5	dong-co	TAD722GE	licensed distributor	https://www.dbmoteurs.fr/sites/default/files/TAD520GE-%20TAD720GE-TAD722GE-VOLVO-PENTA-DBMOTEURS.pdf	không nạp		nguồn không dùng: đại lý (brochure-nhieu-model: không nạp)
+lo5	dong-co	TAD1241GE	licensed distributor	https://www.dbmoteurs.fr/sites/default/files/7741314-VOLVO-PENTA-DBMOTEURS-DB-MOTEURS.pdf	không nạp		nguồn không dùng: đại lý (brochure-nhieu-model: không nạp)
+lo5	dong-co	TAD1242GE	licensed distributor	https://www.dbmoteurs.fr/sites/default/files/7741314-VOLVO-PENTA-DBMOTEURS-DB-MOTEURS.pdf	không nạp		nguồn không dùng: đại lý (brochure-nhieu-model: không nạp)
+lo5	dong-co	TAD520GE	licensed distributor	https://www.dbmoteurs.fr/sites/default/files/TAD520GE-%20TAD720GE-TAD722GE-VOLVO-PENTA-DBMOTEURS.pdf	không nạp		nguồn không dùng: đại lý (brochure-nhieu-model: không nạp)
+lo5	dong-co	WP10D64E200	name variant	https://en-product.weichai.com/group/product/en/products/power-generation/generator-set/diesel/non-road/2026060415271845197/index.html	không nạp	weichai-power:1011	soát tay: trùng dòng bảng đã có
+lo5	dong-co	WP1OD320E200	name variant	https://en-product.weichai.com/group/product/en/products/power-generation/generator-set/diesel/non-road/2026060415271845197/index.html	không nạp	weichai-power:1011	soát tay: trùng dòng bảng đã có
+lo5	dong-co	TWD1672GE	maker	https://www.volvopenta.com/en-us/industrial/power-generation-engines/power-generation-engine-range/d16-stage-iv-epa-tier-4f/	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	V20 TE2	maker	https://irp-cdn.multiscreensite.com/57941968/files/uploaded/Brochure_SEZIONE_POWERGEN.pdf	không nạp		tên miền irp-cdn.multiscreensite.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	V20 TE1	maker	https://irp-cdn.multiscreensite.com/57941968/files/uploaded/Brochure_SEZIONE_POWERGEN.pdf	không nạp		tên miền irp-cdn.multiscreensite.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	TD720GE	licensed distributor	https://www.dbmoteurs.fr/sites/default/files/47703953-VOLVO-PENTA-DBMOTEURS-DB-MOTEURS.pdf	không nạp		nguồn không dùng: đại lý (brochure-nhieu-model: không nạp)
+lo5	dong-co	VTA28-G7	maker	https://www.cummins.com.tw/product/VTA28.asp	không nạp		tên miền cummins.com.tw chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	QSK60-D(M)	name variant	https://mart.cummins.com/imagelibrary/data/assetfiles/0043523.pdf	không nạp	cummins-engines:1013	soát tay: tờ QSK60 chung: dòng công suất là QSK60-M (tàu), không đúng mã yêu cầu
+lo5	dong-co	QSK60-G9	maker	https://mart.cummins.com/imagelibrary/data/assetfiles/0058574.pdf	không nạp	cummins-engines:1014	soát tay: tiêu đề tờ không ghi mã (chữ chú thích đầu trang), không gán được model
+lo5	dong-co	R4105AZD	maker	https://www.ricardoengines.com/a/Ricardo_Engine/For_Land_Generator/2020/1118/73.html	không nạp		tên miền ricardoengines.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	P034TI	maker	https://daewoo.ru/filez/engines/gas_diesel/daewoo_engines.pdf	không nạp		tên miền daewoo.ru chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	SC4H115CF2	maker	https://www.sdeciepower.com/marine-diesel-generator/	không nạp	sdec:1002	soát tay: tổ máy TÀU
+lo5	dong-co	SC33W99002	name variant	https://sdeciepower.com/2018/1-4-w-series-industrial-diesel-engine.html	đã có trên main	sdec:2010	
+lo5	dong-co	S6R-PTAA	name variant	https://engine-genset.mhi.com/industrial-engines-constant-speed/s6r2-ptaa	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	SC4H15D2	name variant	https://sdeciepower.com/2018/1-3-h-series-industrial-diesel-engine.html	không nạp	sdec:1001	soát tay: bảng ô gộp: cột ít hơn tiêu đề, lệch cột
+lo5	dong-co	SC7H230CF2	maker	https://www.sdeciepower.com/marine-diesel-generator/	không nạp	sdec:1002	soát tay: tổ máy TÀU
+lo5	dong-co	SC7H250CF2	maker	https://www.sdeciepower.com/marine-diesel-generator/	không nạp	sdec:1002	soát tay: tổ máy TÀU
+lo5	dong-co	SC8D220D	maker	https://www.sdeciepower.com/SC8D_series.htm	không nạp		maker-datasheets: chỉ 2 dòng bảng
+lo5	dong-co	SC8D200D	maker	https://www.sdeciepower.com/SC8D_series.htm	không nạp		maker-datasheets: chỉ 2 dòng bảng
+lo5	dong-co	SC5D122D	maker	https://www.sdeciepower.com/SC-SC_series.htm	không nạp	sdec:1003	soát tay: trang tổ máy
+lo5	dong-co	SC4H160CF2	maker	https://www.sdeciepower.com/marine-diesel-generator/	không nạp	sdec:1002	soát tay: tổ máy TÀU
+lo5	dong-co	SC4H16002	name variant	https://sdeciepower.com/2018/1-3-h-series-industrial-diesel-engine.html	không nạp	sdec:1001	soát tay: bảng ô gộp: cột ít hơn tiêu đề, lệch cột
+lo5	dong-co	SC4H180CF2	maker	https://www.sdeciepower.com/marine-diesel-generator/	không nạp	sdec:1002	soát tay: tổ máy TÀU
+lo5	dong-co	SC5D108D	maker	https://www.sdeciepower.com/SC-SC_series.htm	không nạp	sdec:1003	soát tay: trang tổ máy
+lo5	dong-co	SC4H95CF2	maker	https://www.sdeciepower.com/marine-diesel-generator/	không nạp	sdec:1002	soát tay: tổ máy TÀU
+lo5	dong-co	S4K-DT	maker	https://www.mhi.com/products/industry/engine/pdf/multi_purpose_generators.pdf	không nạp	mitsubishi-engines:1013	soát tay: tiêu đề ghi 4 mã L2E / L3E / S3L2 / S4L2
+lo5	dong-co	S4L2 SD	name variant	https://f.hubspotusercontent10.net/hubfs/5570069/00.%20Website/02.%20Industrial/02.%20Products/Contant%20Speed/000.%20Documents/Mitsubishi%20Diesel%20Engine%20-%20S4L2-61SD-NP2.pdf	nạp	mitsubishi-engines:1014	
+lo5	dong-co	S3L2 SD	name variant	https://f.hubspotusercontent10.net/hubfs/5570069/00.%20Website/02.%20Industrial/02.%20Products/Contant%20Speed/000.%20Documents/Mitsubishi%20Diesel%20Engine%20-%20S3L2-61SD-NP2.pdf	nạp	mitsubishi-engines:1015	
+lo5	dong-co	YCTD52TA2510-G30	name variant	http://www.yuchaiie.com/product/41791.html	không nạp		tên miền yuchaiie.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YCTD52TA2270-G30	name variant	http://www.yuchaiie.com/product/41791.html	không nạp		tên miền yuchaiie.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YCTD52TA2700-G30	name variant	http://www.yuchaiie.com/product/41791.html	không nạp		tên miền yuchaiie.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YCTD40TA2000-G30	name variant	https://www.yuchaiglobal.com/product/yctd40-yc12vtd/	đã có trên main	yuchai:1010	
+lo5	dong-co	YCTD20900-G31	name variant	https://www.yuchaiglobal.com/product/yct16-yctd20-yc6t-yc6td/	đã có trên main	yuchai:1009	
+lo5	dong-co	YCTD20780-G31	name variant	https://www.yuchaiglobal.com/product/yct16-yctd20-yc6t-yc6td/	đã có trên main	yuchai:1009	
+lo5	dong-co	YCTD40TA1500-G30	name variant	https://www.yuchaiglobal.com/product/yctd40-yc12vtd/	đã có trên main	yuchai:1010	
+lo5	dong-co	YCTD40TA1830-G30	name variant	https://www.yuchaiglobal.com/product/yctd40-yc12vtd/	đã có trên main	yuchai:1010	
+lo5	dong-co	YCTD40TA1680-G30	name variant	https://www.yuchaiglobal.com/product/yctd40-yc12vtd/	đã có trên main	yuchai:1010	
+lo5	dong-co	YCT16TAA660-G20	maker	https://en.yuchaicd.com/core/control/common/down_doc.jsp?doc_id=276	không nạp		tên miền en.yuchaicd.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YCT16TAA600-G20	maker	https://en.yuchaicd.com/core/control/common/down_doc.jsp?doc_id=275	không nạp		tên miền en.yuchaicd.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YCTD201000-G30	maker	https://en.yuchaicd.com/core/control/common/down_doc.jsp?doc_id=280	không nạp		tên miền en.yuchaicd.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YCT16660-G31	maker	https://en.yuchaicd.com/core/control/common/down_doc.jsp?doc_id=274	không nạp		tên miền en.yuchaicd.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YCMK10TAA285-G20	maker	https://en.yuchaicd.com/core/control/common/down_doc.jsp?doc_id=263	không nạp		tên miền en.yuchaicd.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YCM4.8TAA140-G20	name variant	https://en.yuchaicd.com/core/control/common/down_doc.jsp?doc_id=225	không nạp		tên miền en.yuchaicd.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	ZS1115	maker	http://en.changchai.com/shows/33/28.html	không nạp		tên miền en.changchai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	ZS1110	maker	http://en.changchai.com/shows/33/28.html	không nạp		tên miền en.changchai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	ZS1125A	maker	http://en.changchai.com/shows/33/28.html	không nạp		tên miền en.changchai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	ZL1100	maker	http://en.changchai.com/shows/33/28.html	không nạp		tên miền en.changchai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YV4D105-D34	name variant	https://www.yuchaidiesel.com/product/pro-detail-1638.htm	không nạp	yuchai:1019	soát tay: bảng ô gộp lệch cột
+lo5	dong-co	ZS1105	maker	http://en.changchai.com/shows/33/28.html	không nạp		tên miền en.changchai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YC12VC1680N-D31	maker	http://www.yuchaiie.com/product/41765.html	không nạp		tên miền yuchaiie.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	Y06MK350L-D20	name variant	https://www.yuchaidiesel.com/product/pro-detail-1196.htm	không nạp	yuchai:1020	soát tay: bảng ô gộp lệch cột
+lo5	dong-co	YC4A100-D20	name variant	http://www.yuchaiie.com/product/11139.html	không nạp		tên miền yuchaiie.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YC4085Z-D20	name variant	http://www.yuchaiie.com/product/11139.html	không nạp		tên miền yuchaiie.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YC3MJ480L-D20	name variant	http://www.yuchaiie.com/product/11110.html	không nạp		tên miền yuchaiie.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YC16VC400-D31	maker	http://www.yuchaiie.com/product/41114.html	không nạp		tên miền yuchaiie.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WP4D77E301NG	maker	https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/generator-set/gas/2026091513563089576/index.html	đã có trên main	weichai-power:241	
+lo5	dong-co	WP2.3D63E211	maker	https://es.weichai.com/eportal/ui?pageId=1409251c7cd540ebbf843b6d517fc585&articleKey=64b15cef169a4313bfeb8e2c1377a188&columnId=8f323f763ebc4744a45f6ecf73c0d36b	không nạp	weichai-power:1012	soát tay: trang tổ máy (bản tiếng Tây Ban Nha)
+lo5	dong-co	WP2.3D20E200	maker	https://es.weichai.com/eportal/ui?pageId=1409251c7cd540ebbf843b6d517fc585&articleKey=64b15cef169a4313bfeb8e2c1377a188&columnId=8f323f763ebc4744a45f6ecf73c0d36b	không nạp	weichai-power:1012	soát tay: trang tổ máy (bản tiếng Tây Ban Nha)
+lo5	dong-co	WP2.3D53E210	maker	https://es.weichai.com/eportal/ui?pageId=1409251c7cd540ebbf843b6d517fc585&articleKey=64b15cef169a4313bfeb8e2c1377a188&columnId=8f323f763ebc4744a45f6ecf73c0d36b	không nạp	weichai-power:1012	soát tay: trang tổ máy (bản tiếng Tây Ban Nha)
+lo5	dong-co	YC6TF1520-D31	maker	https://www.yuchaidiesel.com/product/pro-detail-1506.htm	không nạp	yuchai:1017	soát tay: bảng ô gộp lệch cột
+lo5	dong-co	YC6ID900-D31	name variant	https://www.yuchaiglobal.com/product/yct16-yctd20-yc6t-yc6td/	đã có trên main	yuchai:1009	
+lo5	dong-co	6M33D450E310NG	maker	https://product.weichai.com/group/product/cn/products/energy-power/generator-set/gas/2026042909234671110/index.html	không nạp		maker-datasheets: chỉ 1 dòng bảng
+lo5	dong-co	8M33D975E310^	name variant	https://service.weichai.com/group/product/cn/products/energy-power/generator-set/diesel/non-road-stageIII/2026042910423871205/index.html	không nạp	weichai-power:1013	soát tay: trang tổ máy: dựng bản ghi động cơ mới trong danh mục từ bảng tổ máy
+lo5	dong-co	12M55D1588A0NG	maker	https://www.weichaipower.com/subsidiary/weichaipower/cn/products/energy-power/power-generation/weichai/gas/2026090122025996332/index.html	không nạp		maker-datasheets: chỉ 2 dòng bảng
+lo5	dong-co	12KTA58-G37	maker	https://sdeciepower.com/2018/1-8-vk-series-diesel-engine-for-genset.html	đã có trên main	sdec:2012	
+lo5	dong-co	16M33D1280NG10	maker	https://www.weichaipower.com/subsidiary/weichaipower/cn/products/energy-power/power-generation/weichai/gas/2026090122030073347/index.html	nạp	weichai-power:1014	
+lo5	dong-co	3TNV70-GGE	licensed distributor	https://www.paul-forrer.ch/fr/downloads/10415/41384/3TNV70-GGE.pdf	không nạp		tên miền paul-forrer.ch chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	KD15440	maker	https://resources.kohler.com/power/kohler/enginesUS/pdf/AirCooled_DieselEngines.pdf	không nạp	rehlko:1003	soát tay: sổ tay nhiều model KD15 (tiêu đề không phải mã, nhiều số khác nhau cùng nhãn)
+lo5	dong-co	L100V	maker	https://yanmarengines.com/l100v/	nạp	yanmar:1007	
+lo5	dong-co	L3E-W461DG	name variant	https://www.genrep.com/wp-content/uploads/2026/10/L3E-W461-DGL.pdf	không nạp		tên miền genrep.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	K2105D	name variant	https://www.ricardoengines.com/a/Ricardo_Engine/For_Land_Generator/2020/1118/62.html	không nạp		tên miền ricardoengines.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	K25G829D	maker	http://www.kwpod.net/product/570.html	không nạp		tên miền kwpod.net chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	K29G1210D	maker	http://www.kwpod.net/product/562.html	không nạp		tên miền kwpod.net chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	K29G1120D	maker	http://www.kwpod.net/product/562.html	không nạp		tên miền kwpod.net chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	NEF45TM1A	name variant	https://aslabruna.it/pdf/ASLabruna-power-generation-gruppi-aperti-N45-GE-NEF85MA.pdf	không nạp		tên miền aslabruna.it chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	NEF67TE2F	name variant	https://aslabruna.it/pdf/ASLabruna-power-generation-G-drive-N67-TE2F-ENG.pdf	không nạp		tên miền aslabruna.it chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	NEF67TE1F	name variant	https://aslabruna.it/pdf/ASLabruna-power-generation-G-drive-N67-TE1F-ENG.pdf	không nạp		tên miền aslabruna.it chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	NEF45TE2F	name variant	https://www.aslabruna.it/pdf/ASLabruna-power-generation-G-drive-N45-TE2F-ENG.pdf	không nạp		tên miền aslabruna.it chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	N67 TM3A	licensed distributor	https://www.aslabruna.it/pdf/ASLabruna-power-generation-G-drive-N67-TM3A-ENG.pdf	không nạp		tên miền aslabruna.it chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	NEF45SM2A	name variant	https://www.thtsales.com.au/wp-content/uploads/2016/09/N45SM2A73kW.pdf	không nạp		tên miền thtsales.com.au chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	NEF45TE1F	name variant	https://thtsales.com.au/wp-content/uploads/2016/09/N45TE1F80kW.pdf	không nạp		tên miền thtsales.com.au chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	NT129ZA17	maker	http://www.ntdec.cn/en/Product.aspx?ID=21	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	NEF67TM2A	licensed distributor	https://www.aslabruna.it/pdf/ASLabruna-power-generation-insonorizzati-N67-GS-NEF130-ESP.pdf	không nạp		tên miền aslabruna.it chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	L70V	maker	https://yanmarengines.com/l70v-diesel-engine/	nạp	yanmar:1008	
+lo5	dong-co	N67 TE2A	licensed distributor	https://aslabruna.it/pdf/ASLabruna-power-generation-G-drive-N67-TE2A-ENG.pdf	không nạp		tên miền aslabruna.it chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	N67 TE2X	licensed distributor	https://thtsales.com.au/wp-content/uploads/2016/09/N67TE2X200kW.pdf	không nạp		tên miền thtsales.com.au chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	N67 TM2A	licensed distributor	https://aslabruna.it/pdf/ASLabruna-power-generation-G-drive-N67-TM2A-ENG.pdf	không nạp		tên miền aslabruna.it chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	N45 SM2A	licensed distributor	https://www.thtsales.com.au/wp-content/uploads/2016/09/N45SM2A73kW.pdf	không nạp		tên miền thtsales.com.au chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	B5.9CMII113G	maker	https://www.dcec.com.cn/product/cyf-pro-detail-2100.htm	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	B3.9CMII82G	maker	https://www.dcec.com.cn/product/cyf-pro-detail-2099.htm	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	B5.9CMII136G	maker	https://www.dcec.com.cn/product/cyf-pro-detail-2100.htm	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	B5.9CMII156G	maker	https://www.dcec.com.cn/product/cyf-pro-detail-2100.htm	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	DM03PG	maker	https://www.hd-hyundaiengine.com/hd-infra-engine/file/down/882dc436-443b-421e-9123-dae44016c8d3	đã có trên main	hd-hyundai-infracore:1007	
+lo5	dong-co	E2876LE202	licensed distributor	https://shop.manrollo.com/engine/engine/60	không nạp		tên miền shop.manrollo.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	F32 TM1X	maker	https://thtsales.com.au/wp-content/uploads/2016/09/F32TM1X.pdf	không nạp		tên miền thtsales.com.au chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	F32 SM1X	maker	https://thtsales.com.au/wp-content/uploads/2016/09/F32SM1X46.5kW.pdf	không nạp		tên miền thtsales.com.au chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	SIGMA25-15	name variant	https://shawdiesels.co.nz/wp-content/uploads/2026/06/Sigma-25-1500-rpm.pdf	không nạp		tên miền shawdiesels.co.nz chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	SIGMA30-15	name variant	https://shawdiesels.co.nz/wp-content/uploads/2026/06/Sigma-30-1500-rpm.pdf	không nạp		tên miền shawdiesels.co.nz chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	SIGMA20-15	name variant	https://shawdiesels.co.nz/wp-content/uploads/2026/06/Sigma-20-1500-rpm.pdf	không nạp		tên miền shawdiesels.co.nz chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	SA315G2	maker	https://listerpetter.com/wp-content/uploads/2025/10/Generating-Set-Power-Selector-V2509.pdf	không nạp		maker-datasheets: chỉ 0 dòng thông số
+lo5	dong-co	SIGMA40-15	name variant	https://shawdiesels.co.nz/wp-content/uploads/2026/06/Sigma-40-1500-rpm.pdf	không nạp		tên miền shawdiesels.co.nz chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	S8190ZLC-5	maker	https://www.jichai.com/product/2000_series_330kw2200kw/2000_series_330kw2200kw.html	đã có trên main	jichai:101	
+lo5	dong-co	S8190ZLC-7	maker	https://www.jichai.com/product/2000_series_330kw2200kw/2000_series_330kw2200kw.html	đã có trên main	jichai:101	
+lo5	dong-co	S8190ZLC-4	maker	https://www.jichai.com/product/2000_series_330kw2200kw/2000_series_330kw2200kw.html	đã có trên main	jichai:101	
+lo5	dong-co	S6190ZLC-2	maker	https://www.jichai.com/product/2000_series_330kw2200kw/2000_series_330kw2200kw.html	đã có trên main	jichai:101	
+lo5	dong-co	S6190ZLC-4	maker	https://www.jichai.com/product/2000_series_330kw2200kw/2000_series_330kw2200kw.html	đã có trên main	jichai:101	
+lo5	dong-co	S6A3-PTAR	maker	https://www.mhi.com/group/mhiesa/diesel-generator-380v-50hz-critical-power-1	không nạp	mitsubishi-engines:1017	soát tay: trang TỔ MÁY MGS0500R
+lo5	dong-co	S8190ZLC-2	maker	https://www.jichai.com/product/2000_series_330kw2200kw/2000_series_330kw2200kw.html	đã có trên main	jichai:101	
+lo5	dong-co	S6190ZLC-5	maker	https://www.jichai.com/product/2000_series_330kw2200kw/2000_series_330kw2200kw.html	đã có trên main	jichai:101	
+lo5	dong-co	S6190ZLC-7	maker	https://www.jichai.com/product/2000_series_330kw2200kw/2000_series_330kw2200kw.html	đã có trên main	jichai:101	
+lo5	dong-co	TAD730GE	licensed distributor	https://www.dbmoteurs.fr/sites/default/files/TAD520GE%2C%20TAD530GE%2C%20TAD531GE%2C%20TAD732GE%2C%20TAD720GE%2C%20TAD730GE%2C%20TAD731GE%2C%20TAD733GE.pdf	không nạp		nguồn không dùng: đại lý (brochure-nhieu-model: không nạp)
+lo5	dong-co	TCD 24V12	name variant	https://g-drive.deutz.com/fileadmin/contents/trade-fair/g-drive/NEU_DEUTZ_Datenblatt_TCD_24_GDU-L_20261023.pdf	không nạp		tên miền g-drive.deutz.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	SO21275	licensed distributor	https://www.qbengine.com/6cta8-3-m220-cummins-6cta8-3-m-marine-engine-6cta8-3-motor-cummins-6cta-8-3-marine-for-sale.html	không nạp		nguồn không dùng: nhà buôn, không phải hãng
+lo5	dong-co	LR6A3L-DA	maker	https://www.ytopower.com/power-generation-engines-120kw-lr6a3l-da-product/	không nạp		tên miền ytopower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	LR6M3L-DA	maker	https://www.ytopower.com/power-generation-engines-142kw-lr6m3l-da-product-1/	không nạp		tên miền ytopower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	QC6112ZD	maker	https://en.quanchai.com.cn/p_display.php?id=2289	không nạp		trang hãng chuyển hướng vô tận (Node, curl và Firecrawl: ERR_TOO_MANY_REDIRECTS)
+lo5	dong-co	QC6112ZLD	maker	https://en.quanchai.com.cn/p_display.php?id=2290	không nạp		trang hãng chuyển hướng vô tận (Node, curl và Firecrawl: ERR_TOO_MANY_REDIRECTS)
+lo5	dong-co	QSNT-4X	name variant	https://ccec-engine.com/qsnt-g4x-g-drive-engine/	không nạp		nguồn không dùng: SinoMac tự nhận đại lý (kiem-agy-lo4: không đạt)
+lo5	dong-co	QSK60G4 HPI	name variant	https://mart.cummins.com/imagelibrary/data/assetfiles/0070613.pdf	không nạp	cummins-engines:1015	soát tay: tiêu đề tờ không ghi mã ('0BSpecification Sheet')
+lo5	dong-co	QSK60G3 HPI	name variant	https://mart.cummins.com/imagelibrary/data/assetfiles/0070611.pdf	nạp	cummins-engines:1016	
+lo5	dong-co	YCA05210-D40	maker	https://investor.cyilimited.com/news-releases/news-release-details/yuchai-power-generation-engine-certified-road-tier-4-emission	không nạp		tên miền investor.cyilimited.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YC6TD600L C20	maker	https://en.yuchaicd.com/product/pro-detail-487.htm	không nạp		tên miền en.yuchaicd.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YC8CL1630L C20	maker	https://www.yuchaiinternational.com/engine/marine-engine/yc8cl-marine-power-auxilaries.html	không nạp		tên miền yuchaiinternational.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YC6B165L C22	maker	https://www.yc-europe.com/marine-engines/yc6byc6j/	không nạp		tên miền yc-europe.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YC6MK240L C22	maker	https://en.yuchaidiesel.com/product/pro-detail-147.htm	không nạp	yuchai:1021	soát tay: động cơ TÀU C20 / C22, ô số bị tách ('-55', '/1500')
+lo5	dong-co	YC6K420L C20	maker	https://www.yuchaidiesel.com/product/pro-detail-1111.htm	không nạp	yuchai:1022	soát tay: bảng ô gộp lệch cột
+lo5	dong-co	YC6K450L C20	maker	https://www.yuchaiinternational.com/engine/marine-engine/yc6k-marine-main-engine.html	không nạp		tên miền yuchaiinternational.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YC4D55Z-C12	maker	https://en.yuchaidiesel.com/product/pro-detail-137.htm	không nạp	yuchai:1023	soát tay: động cơ TÀU, ô số bị tách
+lo5	dong-co	YC6108ZLCA	maker	https://www.yc-europe.com/marine-engines/yc6byc6j/	không nạp		tên miền yc-europe.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YC6108ZC	maker	https://www.yc-europe.com/marine-engines/yc6byc6j/	không nạp		tên miền yc-europe.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	Z6170ZLC-20	maker	https://www.zichai.net/Content/upload/pdf/20205300/Z170-Technical-paramater.pdf	không nạp	zichai:1001	soát tay: bảng nhiều cột model dưới tiêu đề họ máy: số đầu hàng gán cho họ, dựng 6 bản ghi danh mục
+lo5	dong-co	Z6170ZLC-3	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z6170ZLC-19	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z6170ZLC-2	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z6170ZLC-4	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z6170ZLC-7	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z6170ZLC-8	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z6170ZLC-5	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z6170ZLC-6	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z6170ZLC-18	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z6170ZLC-1	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z6170ZLC-14	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z6170ZLC	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z6170ZLC-9	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z8170ZLC-9	maker	https://www.zichai.net/z8170zlc	không nạp	zichai:1005	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z8170ZLC-7	maker	https://www.zichai.net/a16v170a	không nạp	zichai:1006	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z8170ZLC-8	maker	https://www.zichai.net/z8170zlc	không nạp	zichai:1005	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z8170ZLC-6	maker	https://www.zichai.net/z8170zlc	không nạp	zichai:1005	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z8170ZLC-18	maker	https://www.zichai.net/z8170zlc	không nạp	zichai:1005	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z8170ZLC-19	maker	https://www.zichai.net/a16v170a	không nạp	zichai:1006	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z8170ZLC	maker	https://www.zichai.net/z8170zlc	không nạp	zichai:1005	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z8170ZLC-1	maker	https://www.zichai.net/z8170zlc	không nạp	zichai:1005	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z8170ZLC-2	maker	https://www.zichai.net/a16v170a	không nạp	zichai:1006	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z8170ZLC-4	maker	https://www.zichai.net/a16v170a	không nạp	zichai:1006	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z8170ZLC-5	maker	https://www.zichai.net/a16v170a	không nạp	zichai:1006	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z8170ZLC-20	maker	https://www.zichai.net/a16v170a	không nạp	zichai:1006	soát tay: trùng dòng bảng đã có
+lo5	dong-co	Z8170ZLC-3	maker	https://www.zichai.net/a16v170a	không nạp	zichai:1006	soát tay: trùng dòng bảng đã có
+lo5	dong-co	WD650	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD688	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD628E3TWD182	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD628E3TWD201	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD708E3TWD222	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD750	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD875	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD708E3TWD241	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD628E3TWD168	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD400	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD438	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD375	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD450	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD563	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD625	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD500	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD525	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD900	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	V3300-T-BG	maker	https://ptkubota.co.id/products/v3300-t-bg/	không nạp		tên miền ptkubota.co.id chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	V3300-T-E2BG2	maker	https://www.kubotaengine.com/engine/v3300-t-e2-bg2/	không nạp		kubotaengine.com tải được bảng, nhưng hồ sơ kubota-japan là genset_oem (cần mục MAKER_LISTS) và số hệ Anh (in, cu.in., HP, lbs) → không nạp
+lo5	dong-co	V3800DI-T-BG	licensed distributor	https://kubotaenginepartsdirect.com/manuals/	không nạp		nguồn không dùng: cửa hàng phụ tùng, không phải hãng
+lo5	dong-co	TR3A08TR3STD	name variant	https://listerpetter.com/wp-content/uploads/2025/10/10816-TR-Generator-Engines-TDS.pdf	đã có trên main	lister-petter:2002	
+lo5	dong-co	VAT28-G5	name variant	https://mart.cummins.com/imagelibrary/data/assetfiles/0070377.pdf	nạp	cummins-engines:1017	
+lo5	dong-co	WD250	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD1375	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD313	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD350	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD275	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD1125	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WD1250	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	VAT28-G6	name variant	https://mart.cummins.com/imagelibrary/data/assetfiles/0070378.pdf	đã có trên main	cummins-engines:1007	
+lo5	dong-co	WD1000	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WPGC2750B3	maker	https://en-product.weichai.com/group/product/en/products/power-generation/generator-set/overseas-heavy-fuel-oil/2026080719294711898/index.html	không nạp	weichai-power:1015	soát tay: trang tổ máy: dựng bản ghi động cơ mới
+lo5	dong-co	WPGC2000B3	maker	https://en-product.weichai.com/group/product/en/products/power-generation/generator-set/overseas-heavy-fuel-oil/2026080719294712085/index.html	không nạp	weichai-power:1016	soát tay: trang tổ máy: dựng bản ghi động cơ mới
+lo5	dong-co	WPGC2000B36	maker	https://en-product.weichai.com/group/product/en/products/power-generation/generator-set/overseas-heavy-fuel-oil/2026080719294711898/index.html	không nạp	weichai-power:1015	soát tay: trang tổ máy: dựng bản ghi động cơ mới
+lo5	dong-co	WR544C	maker	https://www.brushlessacgenerator.com/sale-2027442-ac-excitation-brushless-synchronous-generator-400kw-500kva-for-cummins-genset.html	không nạp		tên miền brushlessacgenerator.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WT12-330DE	licensed distributor	https://nhattruongminh.com/san-pham/may-phat-dien-kofo-325kva/	không nạp		tên miền nhattruongminh.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WPGC1600B36	maker	https://en-product.weichai.com/group/product/en/products/power-generation/generator-set/overseas-heavy-fuel-oil/2026080719294711898/index.html	không nạp	weichai-power:1015	soát tay: trang tổ máy: dựng bản ghi động cơ mới
+lo5	dong-co	WPG1200B36	maker	https://en-product.weichai.com/group/product/en/products/power-generation/generator-set/overseas-heavy-fuel-oil/2026080719294712085/index.html	không nạp	weichai-power:1016	soát tay: trang tổ máy: dựng bản ghi động cơ mới
+lo5	dong-co	WPGC1500B36	maker	https://de-product.weichai.com/group/product/de/products/power-generation/generator-set/overseas-heavy-fuel-oil/2026080719294668964/index.html	không nạp	weichai-power:1017	soát tay: trang tổ máy (bản tiếng Đức)
+lo5	dong-co	WP6D180E201 6M11G160/6	name variant	https://baudouin.com/wp-content/uploads/2021/11/2021-PowerKit-Rating-Card-60-Hz-3.pdf	không nạp		maker-datasheets: chỉ 0 dòng thông số
+lo5	dong-co	XHX-D320	maker	https://imrorwxhrjrklk5o.ldycdn.com/400kva-aidpkBpoKpmRljSojopnrlpl.pdf	không nạp		tên miền imrorwxhrjrklk5o.ldycdn.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	XHX-D240	maker	https://www.hensingpower.com/doosan-series-genset.html	không nạp		tên miền hensingpower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	XHX-D300	maker	https://www.hensingpower.com/doosan-series-genset.html	không nạp		tên miền hensingpower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	Y485BD2	maker	https://www.kofopower.com/2020/Y-series_0117/48.html	không nạp		tên miền kofopower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	YC12VC1680	name variant	https://en.yuchaidiesel.com/product/pro-detail-95.htm	nạp	yuchai:1024	
+lo5	dong-co	XHX-D220	maker	https://www.hensingpower.com/doosan-series-genset.html	không nạp		tên miền hensingpower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	X6170ZCD280-1	maker	https://ar-product.weichai.com/group/product/cn/products/powertrain/engine/marine/marine/2026051216303918064/index.html	không nạp	weichai-power:1018	soát tay: tổ máy TÀU
+lo5	dong-co	X6170ZCD330-1	maker	https://en-product.weichai.com/group/product/en/products/powertrain-system/engine/marine/vessels/2026051216312966910/index.html	không nạp	weichai-power:1019	soát tay: tổ máy TÀU
+lo5	dong-co	X6170ZCD500-5	licensed distributor	https://maythuynanibi.com.vn/may-phat-dien-thuy-weichai-he-trung-toc	không nạp		nguồn không dùng: đại lý Việt Nam, không phải trang hãng
+lo5	dong-co	XHX-D134	maker	https://www.hensingpower.com/doosan-series-genset.html	không nạp		tên miền hensingpower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	XHX-D160	maker	https://www.hensingpower.com/doosan-series-genset.html	không nạp		tên miền hensingpower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	X6170ZCD556-5	licensed distributor	https://maythuynanibi.com.vn/may-phat-dien-thuy-weichai-he-trung-toc	không nạp		nguồn không dùng: đại lý Việt Nam, không phải trang hãng
+lo5	dong-co	X6170ZCD601-5	licensed distributor	https://maythuynanibi.com.vn/may-phat-dien-thuy-weichai-he-trung-toc	không nạp		nguồn không dùng: đại lý Việt Nam, không phải trang hãng
+lo5	dong-co	WP10D238E201 6M16G200/6	name variant	https://baudouin.com/wp-content/uploads/2021/04/2020-Baudouin-flyer-60Hz.pdf	không nạp		maker-datasheets: chỉ 0 dòng thông số
+lo5	dong-co	WHI4D	maker	https://www.wattekalternator.com/whi-4-15343167930443270.html	không nạp		tên miền wattekalternator.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WHI4F	maker	https://www.wattekalternator.com/whi-4-15343167930443270.html	không nạp		tên miền wattekalternator.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WP10D264E201 6M16G220/6	name variant	https://baudouin.com/wp-content/uploads/2021/04/2020-Baudouin-flyer-60Hz.pdf	không nạp		maker-datasheets: chỉ 0 dòng thông số
+lo5	dong-co	WP10D288E201 6M16G250/6	name variant	https://baudouin.com/wp-content/uploads/2021/04/2020-Baudouin-flyer-60Hz.pdf	không nạp		maker-datasheets: chỉ 0 dòng thông số
+lo5	dong-co	WHI274K	maker	https://es.wattekalternator.com/whi274-15421800541855430.html	không nạp		tên miền es.wattekalternator.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WHI274G	maker	https://es.wattekalternator.com/whi274-15421800541855430.html	không nạp		tên miền es.wattekalternator.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WHI274H	maker	https://es.wattekalternator.com/whi274-15421800541855430.html	không nạp		tên miền es.wattekalternator.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WHI224G	maker	https://es.wattekalternator.com/whi224-15421799324714288.html	không nạp		tên miền es.wattekalternator.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WHI274F	maker	https://es.wattekalternator.com/whi274-15421800541855430.html	không nạp		tên miền es.wattekalternator.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WP12CD290E201	maker	https://www.weichaihm.com/product/marine_generator_set/cyfdjz/202004/t20200421_63166.html	không nạp		tên miền weichaihm.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	WP13D385E200 6M21G385/5	name variant	https://baudouin.com/wp-content/uploads/2021/04/Fiche-A4-6M21-2020.pdf	không nạp		tờ nhiều model, brochureRatings đọc 0 hàng; cần bộ đọc MAKER_LISTS Fiche như 6M26 / 6M33 (#1763)
+lo5	dong-co	500GF-T4	maker	https://www.jichai.com/product/190_series_450kw2200kw/2000_series_450kw640kw.html	đã có trên main	jichai:111	
+lo5	dong-co	500GF-T3	maker	https://www.jichai.com/product/190_series_450kw2200kw/2000_series_450kw640kw.html	đã có trên main	jichai:111	
+lo5	dong-co	5H17/28	maker	https://www.hyundai-engine.com/en/products/detail/52	đã có trên main	hd-hyundai-heavy:2002	
+lo5	dong-co	5H21C	maker	https://www.hyundai-engine.com/ko/products/detail/31	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	4TNV98CT	maker	https://www.yanmar.com/in/engine/products/diesel/v_watercooled/4tnv98ct/	không nạp	yanmar:1009	soát tay: trang 4TNV98CT công nghiệp tốc độ thay đổi (2000~2500 v/p), 0 fact
+lo5	dong-co	4TNV98T-ZGGE	maker	https://www.yanmar.com/media/news/2021/02/01094537/4TNV98T-ZGGE-bro.pdf	không nạp		PDF gốc (Firecrawl 16/12) chỉ 2 dòng thông số nhãn | giá trị
+lo5	dong-co	4TNV98-ZGGE	maker	https://www.yanmar.com/media/news/2021/02/01094547/4TNV98-ZGGE-bro.pdf	không nạp		PDF gốc (Firecrawl 16/12) chỉ 2 dòng thông số nhãn | giá trị
+lo5	dong-co	6126ZLD	licensed distributor	https://nhattruongminh.com/wp-content/uploads/2020/12/CATALOGUE-KOFO-R6110ZLDS-6126ZLD-6126A260DE-WT12D308E.pdf	không nạp		tên miền nhattruongminh.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	6135HFG06	maker	https://www.deere.ca/assets/pdfs/common/industries/engines-and-drivetrain/specsheets/6135HFG06_PSL.pdf	không nạp		deere.ca (John Deere) tải được PDF, nhưng chữ PDF lệch hàng nhãn ↔ giá trị ở khối General data ("Model | 13.5 (824)") → không nạp; 6135HFG06 đã có bảng Performance data range trên main
+lo5	dong-co	6135HF475(C)	name variant	https://www.deere.com/assets/pdfs/common/industries/engines-and-drivetrain/specsheets/6135HF475_A.pdf	nạp	john-deere-power:1003	
+lo5	dong-co	6068HFS55-228	name variant	https://www.deere.com/assets/pdfs/common/qrg/6068hfs55-power-unit-for-gen-set-non-certified-engine-%28sdmo%29.pdf	không nạp		maker-datasheets: chỉ 1 dòng thông số
+lo5	dong-co	4C2-40C31	maker	https://en.quanchai.com.cn/p_display.php?id=1203	không nạp		trang hãng chuyển hướng vô tận (Node, curl và Firecrawl: ERR_TOO_MANY_REDIRECTS)
+lo5	dong-co	4B5-62C31	maker	https://en.quanchai.com.cn/p_display.php?id=1203	không nạp		trang hãng chuyển hướng vô tận (Node, curl và Firecrawl: ERR_TOO_MANY_REDIRECTS)
+lo5	dong-co	4190ZLC	maker	https://www.jinanengine.com/4-4-Cylinder.html	không nạp	jichai:1005	soát tay: động cơ TÀU
+lo5	dong-co	4C2-35C31	maker	https://en.quanchai.com.cn/p_display.php?id=1203	không nạp		trang hãng chuyển hướng vô tận (Node, curl và Firecrawl: ERR_TOO_MANY_REDIRECTS)
+lo5	dong-co	4LE2N	maker	https://www.isuzu.co.jp/product/i_engine/industrial_engines/generator/s3a.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	4J1-110C31	maker	https://en.quanchai.com.cn/p_display.php?id=1203	không nạp		trang hãng chuyển hướng vô tận (Node, curl và Firecrawl: ERR_TOO_MANY_REDIRECTS)
+lo5	dong-co	4J1-130C31	maker	https://en.quanchai.com.cn/p_display.php?id=1203	không nạp		trang hãng chuyển hướng vô tận (Node, curl và Firecrawl: ERR_TOO_MANY_REDIRECTS)
+lo5	dong-co	4LE1N	maker	https://www.isuzu.co.jp/world/product/industrial/generator/s3a.html	đã có trên main	isuzu-motors:2001	
+lo5	dong-co	4JJ1T	maker	https://www.isuzu.co.jp/product/i_engine/industrial_engines/generator/s3a.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	6M11V1D0	maker	https://baudouin.com/it/engine_product/6m11-heat-exchanger/	không nạp		maker-datasheets: chỉ 2 dòng bảng
+lo5	dong-co	6M33CD605E200	maker	https://en-product.weichai.com/group/product/en/products/powertrain-system/engine/marine/vessels/2026080710254822157/index.html	không nạp	weichai-power:1020	soát tay: tổ máy TÀU (khẩn cấp)
+lo5	dong-co	6M21G6D0/S	maker	https://baudouin.com/engine_product/6m21/	đã có trên main	baudouin:1011	
+lo5	dong-co	6M11V0D0	maker	https://baudouin.com/it/engine_product/6m11-heat-exchanger/	không nạp		maker-datasheets: chỉ 2 dòng bảng
+lo5	dong-co	6WH17CD539-1	maker	https://ar-product.weichai.com/group/product/cn/products/powertrain/engine/marine/marine/2026051216303918064/index.html	không nạp	weichai-power:1018	soát tay: tổ máy TÀU
+lo5	dong-co	6WH17CD638-2	maker	https://www.weichai.co.th/medium-speed-series-marine-diesel-generator-set-P0057	không nạp		tên miền weichai.co.th chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	6WH17CD660-5	maker	https://ar-product.weichai.com/group/product/cn/products/powertrain/engine/marine/marine/2026051216303918064/index.html	không nạp	weichai-power:1018	soát tay: tổ máy TÀU
+lo5	dong-co	7H21/32	maker	https://www.hyundai-engine.com/en/products/detail/42	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	7H21C	maker	https://www.hyundai-engine.com/Download/Catalog?id=14	không nạp	hd-hyundai-heavy:1001	soát tay: tờ động cơ TÀU / tiêu đề sai
+lo5	dong-co	6WH17CD809-5	maker	https://en-product.weichai.com/group/product/en/products/powertrain-system/engine/marine/vessels/2026051216312966910/index.html	không nạp	weichai-power:1019	soát tay: tổ máy TÀU
+lo5	dong-co	7H17/28	maker	https://www.hyundai-engine.com/ko/products/detail/52	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	6210ZLC-22	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+lo5	dong-co	6210ZLC-3	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+lo5	dong-co	6210ZLC-2	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+lo5	dong-co	6210ZLC-21	maker	https://www.zichai.net/Content/upload/pdf/20205300/210-Technical-paramater.pdf	không nạp	zichai:1002	soát tay: tờ họ Z6210 (tiêu đề họ máy)
+lo5	dong-co	6210ZLC-4	maker	https://www.zichai.net/w6210w	không nạp	zichai:1008	soát tay: trùng dòng bảng đã có
+lo5	dong-co	6210ZLC-7	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+lo5	dong-co	6210ZLC-8	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+lo5	dong-co	6210ZLC-5	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+lo5	dong-co	6210ZLC-6	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+lo5	dong-co	6210ZLC-12	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+lo5	dong-co	6190ZLC-2	maker	https://www.jichai.com/product/2000_series_330kw2200kw/2000_series_330kw2200kw.html	đã có trên main	jichai:101	
+lo5	dong-co	6190ZLC-3	maker	https://ru.cnpcjichai.com/6190-series-330/6190-series-diesel.html	không nạp		tên miền ru.cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	6190ZLC-1	maker	https://ru.cnpcjichai.com/6190-series-330/6190-series-diesel.html	không nạp		tên miền ru.cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	6210ZLC-10	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+lo5	dong-co	6210ZLC-11	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+lo5	dong-co	6210ZLC	maker	https://www.zichai.net/Content/upload/pdf/20205300/210-Technical-paramater.pdf?rnd=749	không nạp	zichai:1003	soát tay: trùng dòng bảng đã có
+lo5	dong-co	6210ZLC-1	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+lo5	dong-co	6210ZLC-9	maker	https://www.zichai.net/Content/upload/pdf/20205300/210-Technical-paramater.pdf	không nạp	zichai:1002	soát tay: tờ họ Z6210 (tiêu đề họ máy)
+lo5	dong-co	6H21C	maker	https://www.hyundai-engine.com/Download/Catalog?id=14	không nạp	hd-hyundai-heavy:1001	soát tay: tờ động cơ TÀU / tiêu đề sai
+lo5	dong-co	6H25/33	maker	https://www.hyundai-engine.com/en/products/detail/76	đã có trên main	hd-hyundai-heavy:2003	
+lo5	dong-co	6H21/32	maker	https://www.hyundai-engine.com/Download/Catalog?id=49	không nạp	hd-hyundai-heavy:1002	soát tay: tờ động cơ tàu 2 kỳ, tiêu đề là câu quảng cáo
+lo5	dong-co	12M55G2200/6	maker	https://baudouin.com/wp-content/uploads/2021/11/2021-PowerKit-Rating-Card-60-Hz-3.pdf	không nạp		maker-datasheets: chỉ 0 dòng thông số
+lo5	dong-co	12M26G825/5	maker	https://baudouin.com/wp-content/uploads/2021/04/Fiche-A4-12M26-2020.pdf	không nạp		tờ nhiều model, brochureRatings đọc 0 hàng; cần bộ đọc MAKER_LISTS Fiche như 6M26 / 6M33 (#1763)
+lo5	dong-co	12M55G8D0/5	maker	https://baudouin.com/engine_product/12m55/	đã có trên main	baudouin:1017	
+lo5	dong-co	16V2000B76	maker	https://www.mtu-solutions.com/content/dam/mtu/download/technical-info/reach/MTU%20REACH%20SVHC_2025-09-19-DE_final.pdf/_jcr_content/renditions/original./MTU%20REACH%20SVHC_2025-09-19-DE_final.pdf	không nạp		PDF MTU REACH SVHC, không phải tờ thông số
+lo5	dong-co	16V2000G76F	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3239601_PG_spec_16V2000DS1100_1100kVA_3D_NOx_50Hz.pdf/_jcr_content/renditions/original./3239601_PG_spec_16V2000DS1100_1100kVA_3D_NOx_50Hz.pdf	không nạp	mtu-rolls-royce:1018	soát tay: tờ TỔ MÁY mtu DS…: cần lọc tay dòng động cơ và đặt tiêu đề mã động cơ như #1727
+lo5	dong-co	16V4000G83L	maker	https://www.mtu-solutions.com/content/dam/mtu/download/technical-info/reach/MTU%20REACH%20SVHC_2025-09-19-EN_final.pdf/_jcr_content/renditions/original./MTU%20REACH%20SVHC_2025-09-19-EN_final.pdf	không nạp		PDF MTU REACH SVHC, không phải tờ thông số
+lo5	dong-co	1500GF-T	maker	https://tr.cnpcjichai.com/natural-gas-genset/1100kw-gas-generator.html	không nạp		tên miền tr.cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	12V2000G63	maker	https://www.mtu-solutions.com/content/dam/mtu/download/technical-info/reach/MTU%20REACH%20SVHC_2025-09-19-EN_final.pdf/_jcr_content/renditions/original./MTU%20REACH%20SVHC_2025-09-19-EN_final.pdf	không nạp		PDF MTU REACH SVHC, không phải tờ thông số
+lo5	dong-co	12V2632	maker	https://www.jichai.com/product/2632_series_2085kw4170kw/2632_series_2085kw4170kw.html	đã có trên main	jichai:106	
+lo5	dong-co	12WH17CD990-1	maker	https://ar-product.weichai.com/group/product/cn/products/powertrain/engine/marine/marine/2026051216303918064/index.html	không nạp	weichai-power:1018	soát tay: tổ máy TÀU
+lo5	dong-co	1100GF1-T	maker	https://www.jichai.com/ru/product/seriya1904502200kvt/seriya600013201680kvt.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	1100GF-T	maker	https://tr.cnpcjichai.com/natural-gas-genset/1100kw-gas-generator.html	không nạp		tên miền tr.cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	1200GF-T	maker	https://jinanengine.com/3-1-5-natural-gas-generator.html	không nạp	jichai:1007	soát tay: tổ máy khí
+lo5	dong-co	3TNV88F	maker	https://www.yanmar.com/in/engine/products/diesel/v_watercooled/3tnv88f/	không nạp		trang không có bảng <table> (Firecrawl rawHtml 16/12, 0 dòng)
+lo5	dong-co	3TNV80F	maker	https://www.yanmar.com/in/engine/products/diesel/v_watercooled/3tnv80f/	không nạp		trang không có bảng <table> (Firecrawl rawHtml 16/12, 0 dòng)
+lo5	dong-co	3516C HD	maker	https://www.cat.com/en_US/products/new/power-systems/oil-and-gas/well-service-engines/18491575.html	không nạp		tên miền cat.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	20M55G5000/5	maker	https://baudouin.com/engine_product/20m55-generator-set/	đã có trên main	baudouin:103	
+lo5	dong-co	2000GF10-T	maker	https://jinanengine.com/3-1-5-natural-gas-generator.html	không nạp	jichai:1007	soát tay: tổ máy khí
+lo5	dong-co	7H25/33	maker	https://www.hyundai-engine.com/Download/Catalog?id=14	không nạp	hd-hyundai-heavy:1001	soát tay: tờ động cơ TÀU / tiêu đề sai
+lo5	dong-co	H16V190ZLC-2	maker	https://www.jichai.com/product/6000_series_700kw2400kw/6000_series_330kw2200kw.html	đã có trên main	jichai:104	
+lo5	dong-co	H16V190ZLC-3	maker	https://www.jichai.com/product/6000_series_700kw2400kw/6000_series_330kw2200kw.html	đã có trên main	jichai:104	
+lo5	dong-co	H12V190ZLC-3	maker	https://www.cnpcjichai.com/h12v190-marine/h12v190-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	H16V190ZLC-1	maker	https://www.jichai.com/product/6000_series_700kw2400kw/6000_series_330kw2200kw.html	đã có trên main	jichai:104	
+lo5	dong-co	H16V190ZLT-1	maker	https://www.jichai.com/product/190_series_450kw2200kw/6000_series_1320kw1680kw.html	đã có trên main	jichai:112	
+lo5	dong-co	H8L190ZLC-3	maker	https://www.jichai.com/product/6000_series_700kw2400kw/6000_series_330kw2200kw.html	đã có trên main	jichai:104	
+lo5	dong-co	H8L190ZLC-1	maker	https://www.jichai.com/product/6000_series_700kw2400kw/6000_series_330kw2200kw.html	đã có trên main	jichai:104	
+lo5	dong-co	H8L190ZLC-2	maker	https://www.jichai.com/product/6000_series_700kw2400kw/6000_series_330kw2200kw.html	đã có trên main	jichai:104	
+lo5	dong-co	K19N	maker	https://ccec-engine.com/products/gas-g-drive-engine/	không nạp		nguồn không dùng: SinoMac tự nhận đại lý (kiem-agy-lo4: không đạt)
+lo5	dong-co	KD83L06T-AA56B	maker	https://www.powersystems.rehlko.com/emea/en/Industrial-Power-Generators/KD250_220	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	KD59L06T-AA56	maker	https://www.powersystems.rehlko.com/emea/Industrial-Power-Generators/KD165	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	KD625-2	maker	https://resources.kohler.com/power/kohler/enginesUS/pdf/ED0053029380_MO_KD_625_2_GB.pdf	không nạp	rehlko:1004	soát tay: sổ tay, tiêu đề là mã tài liệu
+lo5	dong-co	K38N	maker	https://ccec-engine.com/products/gas-g-drive-engine/ccec-k38n-gas-g-drive-engine/	không nạp		nguồn không dùng: SinoMac tự nhận đại lý (kiem-agy-lo4: không đạt)
+lo5	dong-co	KD425-2	maker	https://resources.kohler.com/power/kohler/enginesUS/pdf/KD625_2_SM_ES.pdf	không nạp	rehlko:1005	soát tay: sổ tay, tiêu đề là mã tài liệu
+lo5	dong-co	G12V190ZLDT-1	maker	https://www.jichai.com/es/product/190_series450kw2200kw/2000_series_450kw640kw.html	không nạp	jichai:1010	soát tay: bản tiếng Tây Ban Nha, ô gộp lệch cột
+lo5	dong-co	G6190ZLC-1	maker	https://www.jichai.com/ru/product/seriya2000_3302200kvt/seriya20003302200kvt.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	G12V190ZLC-2	maker	https://www.cnpcjichai.com/g12v190-marine/g12v190-marin-engine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	G12V190ZLC-3	maker	https://www.cnpcjichai.com/g12v190-marine/g12v190-marin-engine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	G6190ZLC-2	maker	https://www.jichai.com/ru/product/seriya2000_3302200kvt/seriya20003302200kvt.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	GPDG4125E	maker	https://www.googol-power.com/en/products/118.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; trang không ghi GPDG4125E (firecrawl-googol)
+lo5	dong-co	H12V190ZLC-1	maker	https://www.cnpcjichai.com/h12v190-marine/h12v190-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	H12V190ZLC-2	maker	https://www.cnpcjichai.com/h12v190-marine/h12v190-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	GPDG3750E	maker	https://www.googol-power.com/en/products/108.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; bản Firecrawl 16/12 là markdown, maker-datasheets chỉ nhận HTML / PDF (câu C2)
+lo5	dong-co	GPDG2250E	maker	https://www.googol-power.com/en/products/116.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; bản Firecrawl 16/12 là markdown, maker-datasheets chỉ nhận HTML / PDF (câu C2)
+lo5	dong-co	GPDG2500E	maker	https://www.googol-power.com/en/products/107.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; bản Firecrawl 16/12 là markdown, maker-datasheets chỉ nhận HTML / PDF (câu C2)
+lo5	dong-co	G6190ZLC-3	maker	https://www.jichai.com/ru/product/seriya2000_3302200kvt/seriya20003302200kvt.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	GPDG2063E	maker	https://www.googol-power.com/en/products/116.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; bản Firecrawl 16/12 là markdown, maker-datasheets chỉ nhận HTML / PDF (câu C2)
+lo5	dong-co	GPDG2750E	maker	https://www.googol-power.com/en/products/107.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; bản Firecrawl 16/12 là markdown, maker-datasheets chỉ nhận HTML / PDF (câu C2)
+lo5	dong-co	GPDG3438E	maker	https://www.googol-power.com/en/products/108.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; bản Firecrawl 16/12 là markdown, maker-datasheets chỉ nhận HTML / PDF (câu C2)
+lo5	dong-co	GPDG3575E	maker	https://www.googol-power.com/en/products/108.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; bản Firecrawl 16/12 là markdown, maker-datasheets chỉ nhận HTML / PDF (câu C2)
+lo5	dong-co	GPDG3000E	maker	https://www.googol-power.com/en/products/107.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; bản Firecrawl 16/12 là markdown, maker-datasheets chỉ nhận HTML / PDF (câu C2)
+lo5	dong-co	GPDG3300E	maker	https://www.googol-power.com/en/products/108.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; bản Firecrawl 16/12 là markdown, maker-datasheets chỉ nhận HTML / PDF (câu C2)
+lo5	dong-co	L8190ZLC-1	maker	https://www.jichai.com/zh-hans/node/280	không nạp	jichai:1011	soát tay: trùng dòng bảng đã có
+lo5	dong-co	L8190ZLC-2	maker	https://jinanengine.com/4-10-l8190748-1129kw.html	không nạp	jichai:1012	soát tay: động cơ TÀU
+lo5	dong-co	L6190ZLC-1	maker	https://www.cnpcjichai.com/l6190-series-540/l6190-series-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	L6190ZLC-2	maker	https://www.cnpcjichai.com/l6190-series-540/l6190-series-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	L6190ZLC	maker	https://www.cnpcjichai.com/l6190-series-540/l6190-series-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	L12V190ZLC-2	maker	https://www.jichai.com/zh-hans/node/280	không nạp	jichai:1011	soát tay: trùng dòng bảng đã có
+lo5	dong-co	AS6190ZLC-2	maker	https://www.jichai.com/ru/product/seriya2000_3302200kvt/seriya20003302200kvt.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	AS8190ZLC-2	maker	https://www.jichai.com/ru/product/seriya2000_3302200kvt/seriya20003302200kvt.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	B6190ZLC	maker	https://www.jichai.com/es/product/2000_series/2000_series_330kw2200kw.html	không nạp	jichai:1013	soát tay: bản tiếng Tây Ban Nha, lệch cột (C6190ZLC tiêu hao = 39.13 là dung tích)
+lo5	dong-co	9H21/32	maker	https://www.hyundai-engine.com/Download/Catalog?id=49	không nạp	hd-hyundai-heavy:1002	soát tay: tờ động cơ tàu 2 kỳ, tiêu đề là câu quảng cáo
+lo5	dong-co	9H21C	maker	https://www.hyundai-engine.com/Download/Catalog?id=14	không nạp	hd-hyundai-heavy:1001	soát tay: tờ động cơ TÀU / tiêu đề sai
+lo5	dong-co	9H25/33	maker	https://www.hyundai-engine.com/Download/Catalog?id=14	không nạp	hd-hyundai-heavy:1001	soát tay: tờ động cơ TÀU / tiêu đề sai
+lo5	dong-co	A12V190ZLC1	maker	https://www.jichai.com/zh-hans/node/279	không nạp	jichai:1014	soát tay: trùng dòng bảng đã có
+lo5	dong-co	A12V190ZLC-2	maker	https://www.cnpcjichai.com/a12v190-marine/a12v190-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	9L2632	maker	https://www.cnpcjichai.com/diesel-genset/diesel-genset-2400.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	B6190ZLC-1	maker	https://www.jichai.com/ru/product/seriya2000_3302200kvt/seriya20003302200kvt.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	B6190ZLC-2	maker	https://www.jichai.com/ru/product/seriya2000_3302200kvt/seriya20003302200kvt.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	B6190ZLC-3	maker	https://www.jichai.com/es/product/2000_series/2000_series_330kw2200kw.html	không nạp	jichai:1013	soát tay: bản tiếng Tây Ban Nha, lệch cột (C6190ZLC tiêu hao = 39.13 là dung tích)
+lo5	dong-co	8300ZLCA	maker	https://www.zichai.net/t8300ml	không nạp	zichai:1009	soát tay: trùng dòng bảng đã có
+lo5	dong-co	8300ZLCA-1	maker	https://www.zichai.net/w8300m	không nạp	zichai:1010	soát tay: trùng dòng bảng đã có
+lo5	dong-co	8190ZLC-3	maker	https://www.cnpcjichai.com/8190-series-500/8190-series-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	8300ZLCA-2	maker	https://www.zichai.net/t8300ml	không nạp	zichai:1009	soát tay: trùng dòng bảng đã có
+lo5	dong-co	8H17/28	maker	https://www.hyundai-engine.com/ko/products/detail/52	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	8H21/32	maker	https://www.hyundai-engine.com/Download/Catalog?id=14	không nạp	hd-hyundai-heavy:1001	soát tay: tờ động cơ TÀU / tiêu đề sai
+lo5	dong-co	8300ZLCA-3	maker	https://www.zichai.net/t8300ml	không nạp	zichai:1009	soát tay: trùng dòng bảng đã có
+lo5	dong-co	8300ZLCA-4	maker	https://www.zichai.net/t8300ml	không nạp	zichai:1009	soát tay: trùng dòng bảng đã có
+lo5	dong-co	8190ZLC-2	maker	https://www.cnpcjichai.com/8190-series-500/8190-series-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	8170ZCD600-5	maker	https://www.weichai.co.th/medium-speed-series-marine-diesel-generator-set-P0057	không nạp		tên miền weichai.co.th chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	8190ZLC-1	maker	https://www.cnpcjichai.com/8190-series-500/8190-series-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	8170ZCD441-1	maker	https://ar-product.weichai.com/group/product/cn/products/powertrain/engine/marine/marine/2026051216303918064/index.html	không nạp	weichai-power:1018	soát tay: tổ máy TÀU
+lo5	dong-co	8H21C	maker	https://www.hyundai-engine.com/Download/Catalog?id=14	không nạp	hd-hyundai-heavy:1001	soát tay: tờ động cơ TÀU / tiêu đề sai
+lo5	dong-co	8M33G875/5	maker	https://baudouin.com/engine_product/8m33/	đã có trên main	baudouin:1014	
+lo5	dong-co	8H25/33	maker	https://www.hyundai-engine.com/en/products/detail/76	đã có trên main	hd-hyundai-heavy:2003	
+lo5	dong-co	8L2632	maker	https://www.jichai.com/product/2632_series_2085kw4170kw/2632_series_2085kw4170kw.html	đã có trên main	jichai:106	
+lo5	dong-co	D3872LE	maker	https://media.man.eu/is/content/MAN/WP-Registration-06-2025pdf	không nạp		maker-datasheets: chỉ 0 dòng thông số
+lo5	dong-co	CR16TE1W	licensed distributor	https://technopowergroup.com/upload/editor_upload/file/fpt-datasheet/FPT%20600.pdf	không nạp		tên miền technopowergroup.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	C8190ZLC-3	maker	https://jinanengine.com/4-9-c8190-735-1000kw.html	không nạp	jichai:1015	soát tay: động cơ TÀU
+lo5	dong-co	C8190ZLC-2	maker	https://www.jinanengine.com/4-9-c8190-735-1000kw.html	không nạp	jichai:1016	soát tay: trùng dòng bảng đã có
+lo5	dong-co	C6190ZLC	maker	https://www.jichai.com/es/product/2000_series/2000_series_330kw2200kw.html	không nạp	jichai:1013	soát tay: bản tiếng Tây Ban Nha, lệch cột (C6190ZLC tiêu hao = 39.13 là dung tích)
+lo5	dong-co	C6190ZLC-1	maker	https://www.jichai.com/es/product/2000_series/2000_series_330kw2200kw.html	không nạp	jichai:1013	soát tay: bản tiếng Tây Ban Nha, lệch cột (C6190ZLC tiêu hao = 39.13 là dung tích)
+lo5	dong-co	C8190ZLC	maker	https://www.jinanengine.com/4-9-c8190-735-1000kw.html	không nạp	jichai:1016	soát tay: trùng dòng bảng đã có
+lo5	dong-co	C8190ZLC-1	maker	https://www.jinanengine.com/4-9-c8190-735-1000kw.html	không nạp	jichai:1016	soát tay: trùng dòng bảng đã có
+lo5	dong-co	C6190ZLC-2	maker	https://www.jichai.com/ru/product/seriya2000_3302200kvt/seriya20003302200kvt.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+lo5	dong-co	C6190ZLC-3	maker	https://www.jichai.com/es/product/2000_series/2000_series_330kw2200kw.html	không nạp	jichai:1013	soát tay: bản tiếng Tây Ban Nha, lệch cột (C6190ZLC tiêu hao = 39.13 là dung tích)
+lo5	dong-co	CCFJ600J-W600GF	maker	https://www.zichai.net/z250zld	không nạp	zichai:1011	soát tay: trùng dòng bảng đã có
+lo5	dong-co	CCFJ700J-W700GF	maker	https://www.zichai.net/z250zld	không nạp	zichai:1011	soát tay: trùng dòng bảng đã có
+lo5	dong-co	CCFJ450J-W450GF	maker	https://www.zichai.net/z210zld	không nạp	zichai:1012	soát tay: trùng dòng bảng đã có
+lo5	dong-co	CCFJ550J-W550GF	maker	https://www.zichai.net/z210zld	không nạp	zichai:1012	soát tay: trùng dòng bảng đã có
+lo5	dong-co	CCFJ800J-W800GF	maker	https://www.zichai.net/z250zld	không nạp	zichai:1011	soát tay: trùng dòng bảng đã có
+lo5	dong-co	CCFJ900J-W900GF	maker	https://www.zichai.net/z250zld	không nạp	zichai:1011	soát tay: trùng dòng bảng đã có
+lo5	dong-co	CCFJ1300J-W1300GF	maker	https://www.zichai.net/z250zld	không nạp	zichai:1011	soát tay: trùng dòng bảng đã có
+lo5	dong-co	CCFJ1000J-W1000GF	maker	https://www.zichai.net/z250zld	không nạp	zichai:1011	soát tay: trùng dòng bảng đã có
+lo5	dong-co	CCFJ1200J-W1200GF	maker	https://www.zichai.net/z250zld	không nạp	zichai:1011	soát tay: trùng dòng bảng đã có
+lo5	dong-co	WP10D320E350	maker	https://m.en.weichai.com/products_and_service/our_business/powertrain/fddj/wcpp/202309/t20230913_96315.htm	không nạp		tên miền m.en.weichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	8M33D895E310	maker	https://service.weichai.com/group/product/cn/products/energy-power/generator-set/diesel/non-road-stageIII/2026042910423871205/index.html	không nạp	weichai-power:1013	soát tay: trang tổ máy: dựng bản ghi động cơ mới trong danh mục từ bảng tổ máy
+lo5	dong-co	12V135BZLD1	maker	https://www.sdeciepower.com/3-12v135-diesel-engine.html	không nạp	sdec:1004	soát tay: bảng ô gộp lệch cột
+lo5	dong-co	8M33D800E310	maker	https://m.weichaipower.com/product_business/powertrain/engine/fddj/wcpp/202504/t20250403_114291.html	không nạp		tên miền m.weichaipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	K38N-G6	maker	https://ccec-engine.com/products/gas-g-drive-engine/ccec-k38n-gas-g-drive-engine/	không nạp		nguồn không dùng: SinoMac tự nhận đại lý (kiem-agy-lo4: không đạt)
+lo5	dong-co	12M55D2200E310	maker	https://www.weichaihm.com/product/Land_Generator_Set/jyxfdjz/201812/t20181207_49817.html	không nạp		tên miền weichaihm.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+lo5	dong-co	12M33CD968E200	maker	https://en-product.weichai.com/group/product/en/products/powertrain-system/engine/marine/vessels/2026080710254822157/index.html	không nạp	weichai-power:1020	soát tay: tổ máy TÀU (khẩn cấp)
+lo6	dong-co	4B3.9-G2	maker	https://www.cummins.com/sites/default/files/Brazil/folheto-supermercados-05.pdf	không nạp		tờ TỔ MÁY Cummins Brazil (folheto), không phải tờ động cơ
+lo6	dong-co	4BT3.9-G2	maker	https://www.cummins.com/en-na/generators/products/4b39-g2?v=3921	không nạp		maker-datasheets: HTTP 403
+lo6	dong-co	6BT5.9-G1	maker	https://www.cummins.com/sites/default/files/2025-08/diesel-gen-set-rating-cards-china-50hz-2025-aug.pdf	không nạp		bảng định mức TỔ MÁY Cummins China
+lo6	dong-co	6CTA8.3-G1	maker	https://www.cummins.com/sites/default/files/Brazil/catalogoinstitucionalcompleto-01.pdf	không nạp		catalogo không có mã 6CTA8.3-G1 (chỉ G2), theo firecrawl-codex-lo6
+lo6	dong-co	WP2.3D25E200	maker	https://de-product.weichai.com/group/product/de/products/power-generation/generator-set/diesel/non-road/2026060514520482399/index.html	không nạp	weichai-power:1021	soát tay: trang tổ máy (bản tiếng Đức)
+lo6	dong-co	WP2.3D33E200	maker	https://de-product.weichai.com/group/product/de/products/power-generation/generator-set/diesel/non-road/2026060514520482399/index.html	không nạp	weichai-power:1021	soát tay: trang tổ máy (bản tiếng Đức)
+lo6	dong-co	WP2.3D48E200	maker	https://de-product.weichai.com/group/product/de/products/power-generation/generator-set/diesel/non-road/2026060514520482399/index.html	không nạp	weichai-power:1021	soát tay: trang tổ máy (bản tiếng Đức)
+lo6	dong-co	WP4.1D66E200	maker	https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/generator-set/diesel/non-road/2026091513560481531/index.html	đã có trên main	weichai-power:233	
+lo6	dong-co	WP4.1D80E200	maker	https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/generator-set/diesel/non-road/2026091513560481531/index.html	đã có trên main	weichai-power:233	
+lo6	dong-co	WP4.1D100E200	maker	https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/generator-set/diesel/non-road/2026091513560481531/index.html	đã có trên main	weichai-power:233	
+lo6	dong-co	1606A-E93TAG5	maker	https://s7d2.scene7.com/is/content/Caterpillar/C10803137	không nạp	perkins:1125	soát tay: tờ TỔ MÁY Cat GEH330-1
+lo6	dong-co	1103C-33TG3	maker	https://s7d2.scene7.com/is/content/Caterpillar/C10379416	nạp	perkins:1126	
+lo6	dong-co	1306A-E87TAG4	maker	https://s7d2.scene7.com/is/content/Caterpillar/C10803138	không nạp	perkins:1127	soát tay: tờ TỔ MÁY Cat GEH249-1
+lo6	dong-co	1506-E88TAG3	maker	https://s7d2.scene7.com/is/content/Caterpillar/C10378886	nạp	perkins:1128	
+lo6	dong-co	1106C-E66TAG3	maker	https://s7d2.scene7.com/is/content/Caterpillar/C10622014	không nạp	perkins:1129	soát tay: tờ TỔ MÁY FG Wilson P165-4
+lo6	dong-co	2606C-E13TAG2	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines.html	không nạp		maker-datasheets: HTTP 403
+lo6	dong-co	2606A-E13TAG3	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20240208-cb6fb-40382	nạp	perkins:1130	
+lo6	dong-co	2606C-E13TAG3	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines.html	không nạp		maker-datasheets: HTTP 403
+lo6	dong-co	2606A-E13TAG2	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20240208-cb6fb-40382	nạp	perkins:1130	
+lo6	dong-co	404J-E22TA	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20231114-1a0af-28ef9	không nạp	perkins:1131	soát tay: sổ vận hành O&M (M0094137)
+lo6	dong-co	403A-11G	maker	https://www.perkins.com/zh_CN/products/new/perkins/electric-power-generation/diesel-engines/1000002605.html	không nạp		maker-datasheets: HTTP 403
+lo6	dong-co	1204J-E44TTA	maker	https://www.perkins.com/zh_CN/products/new/perkins/industrial/industrial-diesel-engines/1000024069.html	không nạp		maker-datasheets: HTTP 403
+lo6	dong-co	904J-E36TA	maker	https://emc.perkins.com/n/api/pubdirect?media_string_id=100406EN-	không nạp		maker-datasheets: chỉ 1 dòng thông số
+lo6	dong-co	5016A-E61TRG0	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines.html	không nạp		maker-datasheets: HTTP 403
+lo6	dong-co	5016AC-E61TRG2	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines.html?page=4	không nạp		maker-datasheets: HTTP 403
+lo6	dong-co	5016AC-E61TRG1	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines.html	không nạp		maker-datasheets: HTTP 403
+lo6	dong-co	5016AC-E61TRG0	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines.html	không nạp		maker-datasheets: HTTP 403
+lo6	dong-co	1104A-44TAG2	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20171123-15799-16044	không nạp	perkins:1132	soát tay: tờ không phải chữ Anh / Trung (bộ lọc FOREIGN của merge-specs)
+lo6	dong-co	1204F-E44TTAG2	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20150811-14238-15438	nạp	perkins:1133	
+lo6	dong-co	4006-E23TRS4	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20180516-26743-04119	không nạp	perkins:1134	soát tay: sổ vận hành O&M (M0081360)
+lo6	dong-co	4006-E23TRS3	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20180516-26743-04119	không nạp	perkins:1134	soát tay: sổ vận hành O&M (M0081360)
+lo6	dong-co	1506D-E88TAG5	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20160121-29249-23258	nạp	perkins:1135	
+lo6	dong-co	1506D-E88TAG3	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20160121-29028-16713	nạp	perkins:1136	
+lo6	dong-co	1104C-44TAG	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20230626-8626d-6d616	không nạp		maker-datasheets: chỉ 0 dòng thông số
+lo6	dong-co	1104C-44TAG2★	name variant	https://s7d2.scene7.com/is/content/Caterpillar/C10803143	không nạp	perkins:1137	soát tay: tờ TỔ MÁY Cat GEP125-1
+lo6	dong-co	1104C-44TG	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines/1000002443.html	đã có trên main	perkins:112	
+lo6	dong-co	1104A-44TG	maker	https://www.perkins.com/zh_CN/products/new/perkins/electric-power-generation/diesel-engines/1000002360.html	không nạp		maker-datasheets: HTTP 403
+lo6	dong-co	1103A-33TG	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines/1000002507.html	đã có trên main	perkins:2004	
+lo6	dong-co	1106A-70TAG	maker	https://www.perkins.com/zh_CN/products/new/perkins/electric-power-generation/diesel-engines/1000002183.html	không nạp		maker-datasheets: HTTP 403
+lo6	dong-co	1106A-70TAG3★	name variant	https://s7d2.scene7.com/is/content/Caterpillar/C10803146	không nạp	perkins:1138	soát tay: tờ TỔ MÁY Cat GEP218-3
+lo6	dong-co	1106A-70TG1★	name variant	https://s7d2.scene7.com/is/content/Caterpillar/CM20210301-e3760-08c3c	đã có trên main	perkins:1007	
+lo6	dong-co	4008-30TAG3A	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20211123-9e875-81ac3	không nạp		maker-datasheets: chỉ 0 dòng thông số
+lo6	dong-co	4016-61TRG3A	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20240605-4f3fe-13b22	không nạp		maker-datasheets: chỉ 2 dòng thông số
+lo6	dong-co	4012-46TAG4A	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20230630-b7681-2854e	không nạp		maker-datasheets: chỉ 1 dòng thông số
+lo6	dong-co	404J-E22T	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20220711-e95fb-10f1f	nạp	perkins:1139	
+lo6	dong-co	403D-11G★	name variant	https://s7d2.scene7.com/is/content/Caterpillar/C10378958	nạp	perkins:1140	
+lo6	dong-co	403A-15G	maker	https://www.perkins.com/zh_CN/products/new/perkins/electric-power-generation/diesel-engines/1000002635.html	không nạp		maker-datasheets: HTTP 403
+lo6	dong-co	2206D-E13TAG3A	maker	https://s7d2.scene7.com/is/content/Caterpillar/C10547058	không nạp	perkins:1141	soát tay: bảng định mức tổ máy FG Wilson
+lo6	dong-co	2806A-E18TTAG	maker	https://www.perkins.com/zh_CN/products/new/perkins/electric-power-generation/diesel-engines/15969737.html	không nạp		maker-datasheets: HTTP 403
+lo6	dong-co	2606C-E13TAG1	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines.html?page=4	không nạp		maker-datasheets: HTTP 403
+lo6	dong-co	2606C-E13TAG4	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines.html	không nạp		maker-datasheets: HTTP 403
+lo6	dong-co	2606A-E13TAG1	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20240208-cb6fb-40382	nạp	perkins:1130	
+lo6	dong-co	2606A-E13TAG4	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20240208-cb6fb-40382	nạp	perkins:1130	
+fc255		YCV2.5T45-G20	maker	https://www.yuchaiglobal.com/product/ycv2-5-ycdv25/	đã có trên main	yuchai:1013	
+fc255		YCV2.5N35-G20	maker	https://www.yuchaiglobal.com/product/ycv2-5-ycdv25/	đã có trên main	yuchai:1013	
+fc255		YCV2.5T55-G20	maker	https://www.yuchaiglobal.com/product/ycv2-5-ycdv25/	đã có trên main	yuchai:1013	
+fc255		6M31G660/5	maker	https://baudouin.com/engine_product/6m31/	đã có trên main	baudouin:115	
+fc255		6M31G750/5	maker	https://baudouin.com/engine_product/6m31/	đã có trên main	baudouin:115	
+fc255		6M31G1000/5	maker	https://baudouin.com/wp-content/uploads/2025/04/Baudouin_RatingCard_Diesel_50Hz-0425-1.pdf	không nạp		maker-datasheets: chỉ 0 dòng thông số
+fc255		8M33G900/6^	maker	https://baudouin.com/wp-content/uploads/2023/10/10707_8M33_Spec_Sheet_revE.pdf	đã có trên main	baudouin:1014	
+fc255		WP10D320E200 6M16G350/5	maker	https://baudouin.com/wp-content/uploads/2021/05/2022_Baudouin-EMEA-Rating-Card_080222.pdf	đã có trên main	baudouin:7001	
+fc255		WP13D510E311 6M21G460/6	maker	https://baudouin.com/wp-content/uploads/2021/05/2022_Baudouin-EMEA-Rating-Card_080222.pdf	đã có trên main	baudouin:7001	
+fc255		WP13D385E201 6M21G330/6	maker	https://baudouin.com/wp-content/uploads/2021/05/2022_Baudouin-EMEA-Rating-Card_080222.pdf	đã có trên main	baudouin:7001	
+fc255		WP13D360E201 6M16G308/6	maker	https://baudouin.com/wp-content/uploads/2021/05/10403_6M16_Spec_Sheet_revB_.pdf	nạp	baudouin:7008	
+fc255		TCG2020V12 CG170-12	maker	https://www.mwm.net/en/gas-engines-gensets/gas-engine-tcg-2020/	đã có trên main	mwm:1044	
+fc255		TCG2020V16 CG170-16	maker	https://www.mwm.net/en/gas-engines-gensets/gas-engine-tcg-2020/	đã có trên main	mwm:1044	
+fc255		TCG2020V12K CG170-12	maker	https://www.mwm.net/en/gas-engines-gensets/gas-engine-tcg-2020/	đã có trên main	mwm:1044	
+fc255		TCG2020V12K CG17-12	maker	https://www.mwm.net/en/gas-engines-gensets/gas-engine-tcg-2020/	đã có trên main	mwm:1044	
+fc255		TCG2020V16K CG170-16	maker	https://www.mwm.net/en/gas-engines-gensets/gas-engine-tcg-2020/	đã có trên main	mwm:1044	
+fc255		TCG3016V16S CG132-16	maker	https://www.mwm.net/en/gas-engines-gensets/gas-engine-tcg-3016/	đã có trên main	mwm:1014	
+fc255		TCG3016V16S CG132-16S	maker	https://www.mwm.net/en/gas-engines-gensets/gas-engine-tcg-3016/	đã có trên main	mwm:1014	
+fc255		TCG3016V16 CG132-16	maker	https://www.mwm.net/en/gas-engines-gensets/gas-engine-tcg-3016/	đã có trên main	mwm:1014	
+fc255		TCG3016V12 CG132-12	maker	https://www.mwm.net/en/gas-engines-gensets/gas-engine-tcg-3016/	đã có trên main	mwm:1014	
+fc255		TCG3016V08 CG132-8	maker	https://www.mwm.net/en/gas-engines-gensets/gas-engine-tcg-3016/	đã có trên main	mwm:1014	
+fc255		TCG3020V20 CG170-20	maker	https://www.mwm.net/en/gas-engines-gensets/gas-engine-tcg-3020-v20/	đã có trên main	mwm:1026	
+fc255		DP034CDV	maker	https://www.hd-hyundaiengine.com/en/engine/generator-detail/199	không nạp		trang không có bảng <table> (HTML Firecrawl rawHtml 16/12 cho 0 dòng bảng); markdown cũ do agent gõ lại
+fc255		DP086CDP	maker	https://www.hd-hyundaiengine.com/en/engine/generator-detail/177	không nạp		trang không có bảng <table> (HTML Firecrawl rawHtml 16/12 cho 0 dòng bảng); markdown cũ do agent gõ lại
+fc255		BF6M 1015 C	maker	https://www.deutz.com/fileadmin/contents/global/produkte/datasheets/en/legacy/bfm_1015_mobile_machinery_en.pdf	không nạp	deutz-ag:1003	soát tay: tờ máy di động họ 1015, tiêu đề không ghi mã
+fc255		BF8M 1015 C	maker	https://www.deutz.com/fileadmin/contents/global/produkte/datasheets/en/legacy/bfm_1015_mobile_machinery_en.pdf	không nạp	deutz-ag:1003	soát tay: tờ máy di động họ 1015, tiêu đề không ghi mã
+fc117		4BTA3.9-G2	maker	https://www.cummins.com/en-na/generators/products/c55d5	không nạp		maker-datasheets: HTTP 403
+fc117		6CTA8.3-G2	maker	https://www.cummins.com/en-na/generators/products/c170d6	không nạp		maker-datasheets: HTTP 403
+fc117		6BTAA5.9-G2	maker	https://www.cummins.com/en-na/generators/products/c140d5	không nạp		maker-datasheets: HTTP 403
+fc117		6CTAA8.3-G2	maker	https://www.cummins.com/en-na/generators/products/c250d5	không nạp		maker-datasheets: HTTP 403
+fc117		6BTA5.9-G2	maker	https://www.cummins.com/en-na/generators/products/c145d6	không nạp		maker-datasheets: HTTP 403
+fc117		KTAA19-G6A	maker	https://www.cummins.com/en-na/generators/products/c690d5	không nạp		maker-datasheets: HTTP 403
+fc117		KTAA19-G6	maker	https://www.cummins.com/en-na/generators/products/c640d5	không nạp		maker-datasheets: HTTP 403
+fc117		4006-23TAG4	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20160418-25836-05046	đã có trên main	perkins:1097	
+fc117		2506C-E15TAG4	maker	https://s7d2.scene7.com/is/content/Caterpillar/C10378966	đã có trên main	perkins:1088	
+fc117		1104D-E44TG1	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines/1000002480.html	đã có trên main	perkins:115	
+fc117		3TNM74F	maker	https://www.yanmar.com/media/news/2020/07/17092129/3TNM74F_etc.pdf	không nạp		yanmar.com 403 (curl và Node); chỉ có markdown agent gõ lại; tờ 3TNM74F-NGGE của yanmarengines.com nạp ở yanmar n1003
+fc117		KSD 1403TCA	maker	https://techcomm.rehlko.com/$web/techcomm/contentful/Rehlko_KSD_1403.pdf	không nạp	rehlko:1006	soát tay: tờ KSD, tiêu đề là câu văn, không gán model
+fc117		KSD 1403 NA	maker	https://techcomm.rehlko.com/$web/techcomm/contentful/Rehlko_KSD_1403.pdf	không nạp	rehlko:1006	soát tay: tờ KSD, tiêu đề là câu văn, không gán model
+fc117		NT855G6	maker	https://www.cummins.com/sites/default/files/2019-05/NT855G6.pdf	nạp	cummins-engines:1018	
+fc117		YD4GZLD	maker	http://m.yangdong.net/other-engines/generator-diesel-engine/100kw-generator-diesel-engine.html	đã có trên main	yangdong:103	
+fcbs	dong-co	6M31G1000/5	maker	https://baudouin.com/wp-content/uploads/2025/04/Baudouin_RatingCard_Diesel_50Hz-0425-1.pdf	không nạp		maker-datasheets: chỉ 0 dòng thông số
+fcbs	dong-co	WP13D360E201 6M16G308/6	maker	https://baudouin.com/wp-content/uploads/2021/05/10403_6M16_Spec_Sheet_revB_.pdf	nạp	baudouin:7008	
+fcbs	dong-co	6CTAA8.3-G2	maker	https://www.cummins.com/en-na/generators/products/c250d5	không nạp		maker-datasheets: HTTP 403
+fcbs	dong-co	6BTA5.9-G2	maker	https://www.cummins.com/en-na/generators/products/c145d6	không nạp		maker-datasheets: HTTP 403
+fcbs	dong-co	KTAA19-G6A	maker	https://www.cummins.com/en-na/generators/products/c690d5	không nạp		maker-datasheets: HTTP 403
+fcbs	dong-co	KTAA19-G6	maker	https://www.cummins.com/en-na/generators/products/c640d5	không nạp		maker-datasheets: HTTP 403
+fcbs	dong-co	NEF45TE1P.A82	maker	https://www.fptindustrial.com/-/media/FPT/Brochures/Engines/POWER-GEN/FPT_Power_Generation_Brochure_EN_.pdf?rev=70e0c10952604c858f9b9945b1bad19b	không nạp		brochure FPT: 0 dòng thông số nhãn | giá trị; công suất 2 dòng NEF45TE1P.A82 / NEF45TE2P.A100 chỉ gán theo thứ tự hàng (không có mã từng hàng): không chắc, không nạp
+fcbs	dong-co	NEF45TE2P.A100	maker	https://www.fptindustrial.com/-/media/FPT/Brochures/Engines/POWER-GEN/FPT_Power_Generation_Brochure_EN_.pdf?rev=70e0c10952604c858f9b9945b1bad19b	không nạp		brochure FPT: 0 dòng thông số nhãn | giá trị; công suất 2 dòng NEF45TE1P.A82 / NEF45TE2P.A100 chỉ gán theo thứ tự hàng (không có mã từng hàng): không chắc, không nạp
+fcc	dong-co	SO21275	licensed distributor	https://www.qbengine.com/6cta8-3-m220-cummins-6cta8-3-m-marine-engine-6cta8-3-motor-cummins-6cta-8-3-marine-for-sale.html	không nạp		nguồn không dùng: nhà buôn, không phải hãng
+fcc	dong-co	LR6A3L-DA	maker	https://www.ytopower.com/power-generation-engines-120kw-lr6a3l-da-product/	không nạp		tên miền ytopower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	LR6M3L-DA	maker	https://www.ytopower.com/power-generation-engines-142kw-lr6m3l-da-product-1/	không nạp		tên miền ytopower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	QC6112ZD	maker	https://en.quanchai.com.cn/p_display.php?id=2289	không nạp		trang hãng chuyển hướng vô tận (Node, curl và Firecrawl: ERR_TOO_MANY_REDIRECTS)
+fcc	dong-co	QC6112ZLD	maker	https://en.quanchai.com.cn/p_display.php?id=2290	không nạp		trang hãng chuyển hướng vô tận (Node, curl và Firecrawl: ERR_TOO_MANY_REDIRECTS)
+fcc	dong-co	QSNT-4X	name variant	https://ccec-engine.com/qsnt-g4x-g-drive-engine/	không nạp		nguồn không dùng: SinoMac tự nhận đại lý (kiem-agy-lo4: không đạt)
+fcc	dong-co	QSK60G4 HPI	name variant	https://mart.cummins.com/imagelibrary/data/assetfiles/0070613.pdf	không nạp	cummins-engines:1015	soát tay: tiêu đề tờ không ghi mã ('0BSpecification Sheet')
+fcc	dong-co	QSK60G3 HPI	name variant	https://mart.cummins.com/imagelibrary/data/assetfiles/0070611.pdf	nạp	cummins-engines:1016	
+fcc	dong-co	YCA05210-D40	maker	https://investor.cyilimited.com/news-releases/news-release-details/yuchai-power-generation-engine-certified-road-tier-4-emission	không nạp		tên miền investor.cyilimited.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	YC6TD600L C20	maker	https://en.yuchaicd.com/product/pro-detail-487.htm	không nạp		tên miền en.yuchaicd.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	YC8CL1630L C20	maker	https://www.yuchaiinternational.com/engine/marine-engine/yc8cl-marine-power-auxilaries.html	không nạp		tên miền yuchaiinternational.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	YC6B165L C22	maker	https://www.yc-europe.com/marine-engines/yc6byc6j/	không nạp		tên miền yc-europe.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	YC6MK240L C22	maker	https://en.yuchaidiesel.com/product/pro-detail-147.htm	không nạp	yuchai:1021	soát tay: động cơ TÀU C20 / C22, ô số bị tách ('-55', '/1500')
+fcc	dong-co	YC6K420L C20	maker	https://www.yuchaidiesel.com/product/pro-detail-1111.htm	không nạp	yuchai:1022	soát tay: bảng ô gộp lệch cột
+fcc	dong-co	YC6K450L C20	maker	https://www.yuchaiinternational.com/engine/marine-engine/yc6k-marine-main-engine.html	không nạp		tên miền yuchaiinternational.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	YC4D55Z-C12	maker	https://en.yuchaidiesel.com/product/pro-detail-137.htm	không nạp	yuchai:1023	soát tay: động cơ TÀU, ô số bị tách
+fcc	dong-co	YC6108ZLCA	maker	https://www.yc-europe.com/marine-engines/yc6byc6j/	không nạp		tên miền yc-europe.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	YC6108ZC	maker	https://www.yc-europe.com/marine-engines/yc6byc6j/	không nạp		tên miền yc-europe.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	Z6170ZLC-20	maker	https://www.zichai.net/Content/upload/pdf/20205300/Z170-Technical-paramater.pdf	không nạp	zichai:1001	soát tay: bảng nhiều cột model dưới tiêu đề họ máy: số đầu hàng gán cho họ, dựng 6 bản ghi danh mục
+fcc	dong-co	Z6170ZLC-3	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z6170ZLC-19	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z6170ZLC-2	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z6170ZLC-4	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z6170ZLC-7	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z6170ZLC-8	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z6170ZLC-5	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z6170ZLC-6	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z6170ZLC-18	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z6170ZLC-1	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z6170ZLC-14	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z6170ZLC	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z6170ZLC-9	maker	https://www.zichai.net/z6170zlc	không nạp	zichai:1004	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z8170ZLC-9	maker	https://www.zichai.net/z8170zlc	không nạp	zichai:1005	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z8170ZLC-7	maker	https://www.zichai.net/a16v170a	không nạp	zichai:1006	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z8170ZLC-8	maker	https://www.zichai.net/z8170zlc	không nạp	zichai:1005	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z8170ZLC-6	maker	https://www.zichai.net/z8170zlc	không nạp	zichai:1005	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z8170ZLC-18	maker	https://www.zichai.net/z8170zlc	không nạp	zichai:1005	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z8170ZLC-19	maker	https://www.zichai.net/a16v170a	không nạp	zichai:1006	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z8170ZLC	maker	https://www.zichai.net/z8170zlc	không nạp	zichai:1005	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z8170ZLC-1	maker	https://www.zichai.net/z8170zlc	không nạp	zichai:1005	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z8170ZLC-2	maker	https://www.zichai.net/a16v170a	không nạp	zichai:1006	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z8170ZLC-4	maker	https://www.zichai.net/a16v170a	không nạp	zichai:1006	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z8170ZLC-5	maker	https://www.zichai.net/a16v170a	không nạp	zichai:1006	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z8170ZLC-20	maker	https://www.zichai.net/a16v170a	không nạp	zichai:1006	soát tay: trùng dòng bảng đã có
+fcc	dong-co	Z8170ZLC-3	maker	https://www.zichai.net/a16v170a	không nạp	zichai:1006	soát tay: trùng dòng bảng đã có
+fcc	dong-co	WD650	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD688	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD628E3TWD182	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD628E3TWD201	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD708E3TWD222	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD750	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD875	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD708E3TWD241	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD628E3TWD168	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD400	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD438	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD375	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD450	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD563	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD625	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD500	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD525	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD900	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	V3300-T-BG	maker	https://ptkubota.co.id/products/v3300-t-bg/	không nạp		tên miền ptkubota.co.id chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	V3300-T-E2BG2	maker	https://www.kubotaengine.com/engine/v3300-t-e2-bg2/	không nạp		kubotaengine.com tải được bảng, nhưng hồ sơ kubota-japan là genset_oem (cần mục MAKER_LISTS) và số hệ Anh (in, cu.in., HP, lbs) → không nạp
+fcc	dong-co	V3800DI-T-BG	licensed distributor	https://kubotaenginepartsdirect.com/manuals/	không nạp		nguồn không dùng: cửa hàng phụ tùng, không phải hãng
+fcc	dong-co	TR3A08TR3STD	name variant	https://listerpetter.com/wp-content/uploads/2025/10/10816-TR-Generator-Engines-TDS.pdf	đã có trên main	lister-petter:2002	
+fcc	dong-co	VAT28-G5	name variant	https://mart.cummins.com/imagelibrary/data/assetfiles/0070377.pdf	nạp	cummins-engines:1017	
+fcc	dong-co	WD250	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD1375	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD313	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD350	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD275	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD1125	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WD1250	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	VAT28-G6	name variant	https://mart.cummins.com/imagelibrary/data/assetfiles/0070378.pdf	đã có trên main	cummins-engines:1007	
+fcc	dong-co	WD1000	maker	https://www.wandipower.com/WD-Series.html	không nạp		tên miền wandipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WPGC2750B3	maker	https://en-product.weichai.com/group/product/en/products/power-generation/generator-set/overseas-heavy-fuel-oil/2026080719294711898/index.html	không nạp	weichai-power:1015	soát tay: trang tổ máy: dựng bản ghi động cơ mới
+fcc	dong-co	WPGC2000B3	maker	https://en-product.weichai.com/group/product/en/products/power-generation/generator-set/overseas-heavy-fuel-oil/2026080719294712085/index.html	không nạp	weichai-power:1016	soát tay: trang tổ máy: dựng bản ghi động cơ mới
+fcc	dong-co	WPGC2000B36	maker	https://en-product.weichai.com/group/product/en/products/power-generation/generator-set/overseas-heavy-fuel-oil/2026080719294711898/index.html	không nạp	weichai-power:1015	soát tay: trang tổ máy: dựng bản ghi động cơ mới
+fcc	dong-co	WR544C	maker	https://www.brushlessacgenerator.com/sale-2027442-ac-excitation-brushless-synchronous-generator-400kw-500kva-for-cummins-genset.html	không nạp		tên miền brushlessacgenerator.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WT12-330DE	licensed distributor	https://nhattruongminh.com/san-pham/may-phat-dien-kofo-325kva/	không nạp		tên miền nhattruongminh.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WPGC1600B36	maker	https://en-product.weichai.com/group/product/en/products/power-generation/generator-set/overseas-heavy-fuel-oil/2026080719294711898/index.html	không nạp	weichai-power:1015	soát tay: trang tổ máy: dựng bản ghi động cơ mới
+fcc	dong-co	WPG1200B36	maker	https://en-product.weichai.com/group/product/en/products/power-generation/generator-set/overseas-heavy-fuel-oil/2026080719294712085/index.html	không nạp	weichai-power:1016	soát tay: trang tổ máy: dựng bản ghi động cơ mới
+fcc	dong-co	WPGC1500B36	maker	https://de-product.weichai.com/group/product/de/products/power-generation/generator-set/overseas-heavy-fuel-oil/2026080719294668964/index.html	không nạp	weichai-power:1017	soát tay: trang tổ máy (bản tiếng Đức)
+fcc	dong-co	WP6D180E201 6M11G160/6	name variant	https://baudouin.com/wp-content/uploads/2021/11/2021-PowerKit-Rating-Card-60-Hz-3.pdf	không nạp		maker-datasheets: chỉ 0 dòng thông số
+fcc	dong-co	XHX-D320	maker	https://imrorwxhrjrklk5o.ldycdn.com/400kva-aidpkBpoKpmRljSojopnrlpl.pdf	không nạp		tên miền imrorwxhrjrklk5o.ldycdn.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	XHX-D240	maker	https://www.hensingpower.com/doosan-series-genset.html	không nạp		tên miền hensingpower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	XHX-D300	maker	https://www.hensingpower.com/doosan-series-genset.html	không nạp		tên miền hensingpower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	Y485BD2	maker	https://www.kofopower.com/2020/Y-series_0117/48.html	không nạp		tên miền kofopower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	YC12VC1680	name variant	https://en.yuchaidiesel.com/product/pro-detail-95.htm	nạp	yuchai:1024	
+fcc	dong-co	XHX-D220	maker	https://www.hensingpower.com/doosan-series-genset.html	không nạp		tên miền hensingpower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	X6170ZCD280-1	maker	https://ar-product.weichai.com/group/product/cn/products/powertrain/engine/marine/marine/2026051216303918064/index.html	không nạp	weichai-power:1018	soát tay: tổ máy TÀU
+fcc	dong-co	X6170ZCD330-1	maker	https://en-product.weichai.com/group/product/en/products/powertrain-system/engine/marine/vessels/2026051216312966910/index.html	không nạp	weichai-power:1019	soát tay: tổ máy TÀU
+fcc	dong-co	X6170ZCD500-5	licensed distributor	https://maythuynanibi.com.vn/may-phat-dien-thuy-weichai-he-trung-toc	không nạp		nguồn không dùng: đại lý Việt Nam, không phải trang hãng
+fcc	dong-co	XHX-D134	maker	https://www.hensingpower.com/doosan-series-genset.html	không nạp		tên miền hensingpower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	XHX-D160	maker	https://www.hensingpower.com/doosan-series-genset.html	không nạp		tên miền hensingpower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	X6170ZCD556-5	licensed distributor	https://maythuynanibi.com.vn/may-phat-dien-thuy-weichai-he-trung-toc	không nạp		nguồn không dùng: đại lý Việt Nam, không phải trang hãng
+fcc	dong-co	X6170ZCD601-5	licensed distributor	https://maythuynanibi.com.vn/may-phat-dien-thuy-weichai-he-trung-toc	không nạp		nguồn không dùng: đại lý Việt Nam, không phải trang hãng
+fcc	dong-co	WP10D238E201 6M16G200/6	name variant	https://baudouin.com/wp-content/uploads/2021/04/2020-Baudouin-flyer-60Hz.pdf	không nạp		maker-datasheets: chỉ 0 dòng thông số
+fcc	dong-co	WHI4D	maker	https://www.wattekalternator.com/whi-4-15343167930443270.html	không nạp		tên miền wattekalternator.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WHI4F	maker	https://www.wattekalternator.com/whi-4-15343167930443270.html	không nạp		tên miền wattekalternator.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WP10D264E201 6M16G220/6	name variant	https://baudouin.com/wp-content/uploads/2021/04/2020-Baudouin-flyer-60Hz.pdf	không nạp		maker-datasheets: chỉ 0 dòng thông số
+fcc	dong-co	WP10D288E201 6M16G250/6	name variant	https://baudouin.com/wp-content/uploads/2021/04/2020-Baudouin-flyer-60Hz.pdf	không nạp		maker-datasheets: chỉ 0 dòng thông số
+fcc	dong-co	WHI274K	maker	https://es.wattekalternator.com/whi274-15421800541855430.html	không nạp		tên miền es.wattekalternator.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WHI274G	maker	https://es.wattekalternator.com/whi274-15421800541855430.html	không nạp		tên miền es.wattekalternator.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WHI274H	maker	https://es.wattekalternator.com/whi274-15421800541855430.html	không nạp		tên miền es.wattekalternator.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WHI224G	maker	https://es.wattekalternator.com/whi224-15421799324714288.html	không nạp		tên miền es.wattekalternator.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WHI274F	maker	https://es.wattekalternator.com/whi274-15421800541855430.html	không nạp		tên miền es.wattekalternator.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WP12CD290E201	maker	https://www.weichaihm.com/product/marine_generator_set/cyfdjz/202004/t20200421_63166.html	không nạp		tên miền weichaihm.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	WP13D385E200 6M21G385/5	name variant	https://baudouin.com/wp-content/uploads/2021/04/Fiche-A4-6M21-2020.pdf	không nạp		tờ nhiều model, brochureRatings đọc 0 hàng; cần bộ đọc MAKER_LISTS Fiche như 6M26 / 6M33 (#1763)
+fcc	dong-co	500GF-T4	maker	https://www.jichai.com/product/190_series_450kw2200kw/2000_series_450kw640kw.html	đã có trên main	jichai:111	
+fcc	dong-co	500GF-T3	maker	https://www.jichai.com/product/190_series_450kw2200kw/2000_series_450kw640kw.html	đã có trên main	jichai:111	
+fcc	dong-co	5H17/28	maker	https://www.hyundai-engine.com/en/products/detail/52	đã có trên main	hd-hyundai-heavy:2002	
+fcc	dong-co	5H21C	maker	https://www.hyundai-engine.com/ko/products/detail/31	không nạp		maker-datasheets: chỉ 0 dòng bảng
+fcc	dong-co	4TNV98CT	maker	https://www.yanmar.com/in/engine/products/diesel/v_watercooled/4tnv98ct/	không nạp	yanmar:1009	soát tay: trang 4TNV98CT công nghiệp tốc độ thay đổi (2000~2500 v/p), 0 fact
+fcc	dong-co	4TNV98T-ZGGE	maker	https://www.yanmar.com/media/news/2021/02/01094537/4TNV98T-ZGGE-bro.pdf	không nạp		PDF gốc (Firecrawl 16/12) chỉ 2 dòng thông số nhãn | giá trị
+fcc	dong-co	4TNV98-ZGGE	maker	https://www.yanmar.com/media/news/2021/02/01094547/4TNV98-ZGGE-bro.pdf	không nạp		PDF gốc (Firecrawl 16/12) chỉ 2 dòng thông số nhãn | giá trị
+fcc	dong-co	6126ZLD	licensed distributor	https://nhattruongminh.com/wp-content/uploads/2020/12/CATALOGUE-KOFO-R6110ZLDS-6126ZLD-6126A260DE-WT12D308E.pdf	không nạp		tên miền nhattruongminh.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fcc	dong-co	6135HFG06	maker	https://www.deere.ca/assets/pdfs/common/industries/engines-and-drivetrain/specsheets/6135HFG06_PSL.pdf	không nạp		deere.ca (John Deere) tải được PDF, nhưng chữ PDF lệch hàng nhãn ↔ giá trị ở khối General data ("Model | 13.5 (824)") → không nạp; 6135HFG06 đã có bảng Performance data range trên main
+fcc	dong-co	6135HF475(C)	name variant	https://www.deere.com/assets/pdfs/common/industries/engines-and-drivetrain/specsheets/6135HF475_A.pdf	nạp	john-deere-power:1003	
+fcc	dong-co	6068HFS55-228	name variant	https://www.deere.com/assets/pdfs/common/qrg/6068hfs55-power-unit-for-gen-set-non-certified-engine-%28sdmo%29.pdf	không nạp		maker-datasheets: chỉ 1 dòng thông số
+fcc	dong-co	4C2-40C31	maker	https://en.quanchai.com.cn/p_display.php?id=1203	không nạp		trang hãng chuyển hướng vô tận (Node, curl và Firecrawl: ERR_TOO_MANY_REDIRECTS)
+fcc	dong-co	4B5-62C31	maker	https://en.quanchai.com.cn/p_display.php?id=1203	không nạp		trang hãng chuyển hướng vô tận (Node, curl và Firecrawl: ERR_TOO_MANY_REDIRECTS)
+fcc	dong-co	4190ZLC	maker	https://www.jinanengine.com/4-4-Cylinder.html	không nạp	jichai:1005	soát tay: động cơ TÀU
+fcc	dong-co	4C2-35C31	maker	https://en.quanchai.com.cn/p_display.php?id=1203	không nạp		trang hãng chuyển hướng vô tận (Node, curl và Firecrawl: ERR_TOO_MANY_REDIRECTS)
+fcc	dong-co	4LE2N	maker	https://www.isuzu.co.jp/product/i_engine/industrial_engines/generator/s3a.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+fcc	dong-co	4J1-110C31	maker	https://en.quanchai.com.cn/p_display.php?id=1203	không nạp		trang hãng chuyển hướng vô tận (Node, curl và Firecrawl: ERR_TOO_MANY_REDIRECTS)
+fcc	dong-co	4J1-130C31	maker	https://en.quanchai.com.cn/p_display.php?id=1203	không nạp		trang hãng chuyển hướng vô tận (Node, curl và Firecrawl: ERR_TOO_MANY_REDIRECTS)
+fcc	dong-co	4LE1N	maker	https://www.isuzu.co.jp/world/product/industrial/generator/s3a.html	đã có trên main	isuzu-motors:2001	
+fcc	dong-co	4JJ1T	maker	https://www.isuzu.co.jp/product/i_engine/industrial_engines/generator/s3a.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+fccb	dong-co	6M11V1D0	maker	https://baudouin.com/it/engine_product/6m11-heat-exchanger/	không nạp		maker-datasheets: chỉ 2 dòng bảng
+fccb	dong-co	6M33CD605E200	maker	https://en-product.weichai.com/group/product/en/products/powertrain-system/engine/marine/vessels/2026080710254822157/index.html	không nạp	weichai-power:1020	soát tay: tổ máy TÀU (khẩn cấp)
+fccb	dong-co	6M21G6D0/S	maker	https://baudouin.com/engine_product/6m21/	đã có trên main	baudouin:1011	
+fccb	dong-co	6M11V0D0	maker	https://baudouin.com/it/engine_product/6m11-heat-exchanger/	không nạp		maker-datasheets: chỉ 2 dòng bảng
+fccb	dong-co	6WH17CD539-1	maker	https://ar-product.weichai.com/group/product/cn/products/powertrain/engine/marine/marine/2026051216303918064/index.html	không nạp	weichai-power:1018	soát tay: tổ máy TÀU
+fccb	dong-co	6WH17CD638-2	maker	https://www.weichai.co.th/medium-speed-series-marine-diesel-generator-set-P0057	không nạp		tên miền weichai.co.th chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	6WH17CD660-5	maker	https://ar-product.weichai.com/group/product/cn/products/powertrain/engine/marine/marine/2026051216303918064/index.html	không nạp	weichai-power:1018	soát tay: tổ máy TÀU
+fccb	dong-co	7H21/32	maker	https://www.hyundai-engine.com/en/products/detail/42	không nạp		maker-datasheets: chỉ 0 dòng bảng
+fccb	dong-co	7H21C	maker	https://www.hyundai-engine.com/Download/Catalog?id=14	không nạp	hd-hyundai-heavy:1001	soát tay: tờ động cơ TÀU / tiêu đề sai
+fccb	dong-co	6WH17CD809-5	maker	https://en-product.weichai.com/group/product/en/products/powertrain-system/engine/marine/vessels/2026051216312966910/index.html	không nạp	weichai-power:1019	soát tay: tổ máy TÀU
+fccb	dong-co	7H17/28	maker	https://www.hyundai-engine.com/ko/products/detail/52	không nạp		maker-datasheets: chỉ 0 dòng bảng
+fccb	dong-co	6210ZLC-22	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+fccb	dong-co	6210ZLC-3	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+fccb	dong-co	6210ZLC-2	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+fccb	dong-co	6210ZLC-21	maker	https://www.zichai.net/Content/upload/pdf/20205300/210-Technical-paramater.pdf	không nạp	zichai:1002	soát tay: tờ họ Z6210 (tiêu đề họ máy)
+fccb	dong-co	6210ZLC-4	maker	https://www.zichai.net/w6210w	không nạp	zichai:1008	soát tay: trùng dòng bảng đã có
+fccb	dong-co	6210ZLC-7	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+fccb	dong-co	6210ZLC-8	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+fccb	dong-co	6210ZLC-5	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+fccb	dong-co	6210ZLC-6	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+fccb	dong-co	6210ZLC-12	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+fccb	dong-co	6190ZLC-2	maker	https://www.jichai.com/product/2000_series_330kw2200kw/2000_series_330kw2200kw.html	đã có trên main	jichai:101	
+fccb	dong-co	6190ZLC-3	maker	https://ru.cnpcjichai.com/6190-series-330/6190-series-diesel.html	không nạp		tên miền ru.cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	6190ZLC-1	maker	https://ru.cnpcjichai.com/6190-series-330/6190-series-diesel.html	không nạp		tên miền ru.cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	6210ZLC-10	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+fccb	dong-co	6210ZLC-11	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+fccb	dong-co	6210ZLC	maker	https://www.zichai.net/Content/upload/pdf/20205300/210-Technical-paramater.pdf?rnd=749	không nạp	zichai:1003	soát tay: trùng dòng bảng đã có
+fccb	dong-co	6210ZLC-1	maker	https://www.zichai.net/z6210zlc	không nạp	zichai:1007	soát tay: trùng dòng bảng đã có
+fccb	dong-co	6210ZLC-9	maker	https://www.zichai.net/Content/upload/pdf/20205300/210-Technical-paramater.pdf	không nạp	zichai:1002	soát tay: tờ họ Z6210 (tiêu đề họ máy)
+fccb	dong-co	6H21C	maker	https://www.hyundai-engine.com/Download/Catalog?id=14	không nạp	hd-hyundai-heavy:1001	soát tay: tờ động cơ TÀU / tiêu đề sai
+fccb	dong-co	6H25/33	maker	https://www.hyundai-engine.com/en/products/detail/76	đã có trên main	hd-hyundai-heavy:2003	
+fccb	dong-co	6H21/32	maker	https://www.hyundai-engine.com/Download/Catalog?id=49	không nạp	hd-hyundai-heavy:1002	soát tay: tờ động cơ tàu 2 kỳ, tiêu đề là câu quảng cáo
+fccb	dong-co	12M55G2200/6	maker	https://baudouin.com/wp-content/uploads/2021/11/2021-PowerKit-Rating-Card-60-Hz-3.pdf	không nạp		maker-datasheets: chỉ 0 dòng thông số
+fccb	dong-co	12M26G825/5	maker	https://baudouin.com/wp-content/uploads/2021/04/Fiche-A4-12M26-2020.pdf	không nạp		tờ nhiều model, brochureRatings đọc 0 hàng; cần bộ đọc MAKER_LISTS Fiche như 6M26 / 6M33 (#1763)
+fccb	dong-co	12M55G8D0/5	maker	https://baudouin.com/engine_product/12m55/	đã có trên main	baudouin:1017	
+fccb	dong-co	16V2000B76	maker	https://www.mtu-solutions.com/content/dam/mtu/download/technical-info/reach/MTU%20REACH%20SVHC_2025-09-19-DE_final.pdf/_jcr_content/renditions/original./MTU%20REACH%20SVHC_2025-09-19-DE_final.pdf	không nạp		PDF MTU REACH SVHC, không phải tờ thông số
+fccb	dong-co	16V2000G76F	maker	https://www.mtu-solutions.com/content/dam/mtu/products/power-generation/powergeneration-product-list-latest/3239601_PG_spec_16V2000DS1100_1100kVA_3D_NOx_50Hz.pdf/_jcr_content/renditions/original./3239601_PG_spec_16V2000DS1100_1100kVA_3D_NOx_50Hz.pdf	không nạp	mtu-rolls-royce:1018	soát tay: tờ TỔ MÁY mtu DS…: cần lọc tay dòng động cơ và đặt tiêu đề mã động cơ như #1727
+fccb	dong-co	16V4000G83L	maker	https://www.mtu-solutions.com/content/dam/mtu/download/technical-info/reach/MTU%20REACH%20SVHC_2025-09-19-EN_final.pdf/_jcr_content/renditions/original./MTU%20REACH%20SVHC_2025-09-19-EN_final.pdf	không nạp		PDF MTU REACH SVHC, không phải tờ thông số
+fccb	dong-co	1500GF-T	maker	https://tr.cnpcjichai.com/natural-gas-genset/1100kw-gas-generator.html	không nạp		tên miền tr.cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	12V2000G63	maker	https://www.mtu-solutions.com/content/dam/mtu/download/technical-info/reach/MTU%20REACH%20SVHC_2025-09-19-EN_final.pdf/_jcr_content/renditions/original./MTU%20REACH%20SVHC_2025-09-19-EN_final.pdf	không nạp		PDF MTU REACH SVHC, không phải tờ thông số
+fccb	dong-co	12V2632	maker	https://www.jichai.com/product/2632_series_2085kw4170kw/2632_series_2085kw4170kw.html	đã có trên main	jichai:106	
+fccb	dong-co	12WH17CD990-1	maker	https://ar-product.weichai.com/group/product/cn/products/powertrain/engine/marine/marine/2026051216303918064/index.html	không nạp	weichai-power:1018	soát tay: tổ máy TÀU
+fccb	dong-co	1100GF1-T	maker	https://www.jichai.com/ru/product/seriya1904502200kvt/seriya600013201680kvt.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+fccb	dong-co	1100GF-T	maker	https://tr.cnpcjichai.com/natural-gas-genset/1100kw-gas-generator.html	không nạp		tên miền tr.cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	1200GF-T	maker	https://jinanengine.com/3-1-5-natural-gas-generator.html	không nạp	jichai:1007	soát tay: tổ máy khí
+fccb	dong-co	3TNV88F	maker	https://www.yanmar.com/in/engine/products/diesel/v_watercooled/3tnv88f/	không nạp		trang không có bảng <table> (Firecrawl rawHtml 16/12, 0 dòng)
+fccb	dong-co	3TNV80F	maker	https://www.yanmar.com/in/engine/products/diesel/v_watercooled/3tnv80f/	không nạp		trang không có bảng <table> (Firecrawl rawHtml 16/12, 0 dòng)
+fccb	dong-co	3516C HD	maker	https://www.cat.com/en_US/products/new/power-systems/oil-and-gas/well-service-engines/18491575.html	không nạp		tên miền cat.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	20M55G5000/5	maker	https://baudouin.com/engine_product/20m55-generator-set/	đã có trên main	baudouin:103	
+fccb	dong-co	2000GF10-T	maker	https://jinanengine.com/3-1-5-natural-gas-generator.html	không nạp	jichai:1007	soát tay: tổ máy khí
+fccb	dong-co	7H25/33	maker	https://www.hyundai-engine.com/Download/Catalog?id=14	không nạp	hd-hyundai-heavy:1001	soát tay: tờ động cơ TÀU / tiêu đề sai
+fccb	dong-co	H16V190ZLC-2	maker	https://www.jichai.com/product/6000_series_700kw2400kw/6000_series_330kw2200kw.html	đã có trên main	jichai:104	
+fccb	dong-co	H16V190ZLC-3	maker	https://www.jichai.com/product/6000_series_700kw2400kw/6000_series_330kw2200kw.html	đã có trên main	jichai:104	
+fccb	dong-co	H12V190ZLC-3	maker	https://www.cnpcjichai.com/h12v190-marine/h12v190-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	H16V190ZLC-1	maker	https://www.jichai.com/product/6000_series_700kw2400kw/6000_series_330kw2200kw.html	đã có trên main	jichai:104	
+fccb	dong-co	H16V190ZLT-1	maker	https://www.jichai.com/product/190_series_450kw2200kw/6000_series_1320kw1680kw.html	đã có trên main	jichai:112	
+fccb	dong-co	H8L190ZLC-3	maker	https://www.jichai.com/product/6000_series_700kw2400kw/6000_series_330kw2200kw.html	đã có trên main	jichai:104	
+fccb	dong-co	H8L190ZLC-1	maker	https://www.jichai.com/product/6000_series_700kw2400kw/6000_series_330kw2200kw.html	đã có trên main	jichai:104	
+fccb	dong-co	H8L190ZLC-2	maker	https://www.jichai.com/product/6000_series_700kw2400kw/6000_series_330kw2200kw.html	đã có trên main	jichai:104	
+fccb	dong-co	K19N	maker	https://ccec-engine.com/products/gas-g-drive-engine/	không nạp		nguồn không dùng: SinoMac tự nhận đại lý (kiem-agy-lo4: không đạt)
+fccb	dong-co	KD83L06T-AA56B	maker	https://www.powersystems.rehlko.com/emea/en/Industrial-Power-Generators/KD250_220	không nạp		maker-datasheets: chỉ 0 dòng bảng
+fccb	dong-co	KD59L06T-AA56	maker	https://www.powersystems.rehlko.com/emea/Industrial-Power-Generators/KD165	không nạp		maker-datasheets: chỉ 0 dòng bảng
+fccb	dong-co	KD625-2	maker	https://resources.kohler.com/power/kohler/enginesUS/pdf/ED0053029380_MO_KD_625_2_GB.pdf	không nạp	rehlko:1004	soát tay: sổ tay, tiêu đề là mã tài liệu
+fccb	dong-co	K38N	maker	https://ccec-engine.com/products/gas-g-drive-engine/ccec-k38n-gas-g-drive-engine/	không nạp		nguồn không dùng: SinoMac tự nhận đại lý (kiem-agy-lo4: không đạt)
+fccb	dong-co	KD425-2	maker	https://resources.kohler.com/power/kohler/enginesUS/pdf/KD625_2_SM_ES.pdf	không nạp	rehlko:1005	soát tay: sổ tay, tiêu đề là mã tài liệu
+fccb	dong-co	G12V190ZLDT-1	maker	https://www.jichai.com/es/product/190_series450kw2200kw/2000_series_450kw640kw.html	không nạp	jichai:1010	soát tay: bản tiếng Tây Ban Nha, ô gộp lệch cột
+fccb	dong-co	G6190ZLC-1	maker	https://www.jichai.com/ru/product/seriya2000_3302200kvt/seriya20003302200kvt.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+fccb	dong-co	G12V190ZLC-2	maker	https://www.cnpcjichai.com/g12v190-marine/g12v190-marin-engine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	G12V190ZLC-3	maker	https://www.cnpcjichai.com/g12v190-marine/g12v190-marin-engine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	G6190ZLC-2	maker	https://www.jichai.com/ru/product/seriya2000_3302200kvt/seriya20003302200kvt.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+fccb	dong-co	GPDG4125E	maker	https://www.googol-power.com/en/products/118.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; trang không ghi GPDG4125E (firecrawl-googol)
+fccb	dong-co	H12V190ZLC-1	maker	https://www.cnpcjichai.com/h12v190-marine/h12v190-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	H12V190ZLC-2	maker	https://www.cnpcjichai.com/h12v190-marine/h12v190-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	GPDG3750E	maker	https://www.googol-power.com/en/products/108.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; bản Firecrawl 16/12 là markdown, maker-datasheets chỉ nhận HTML / PDF (câu C2)
+fccb	dong-co	GPDG2250E	maker	https://www.googol-power.com/en/products/116.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; bản Firecrawl 16/12 là markdown, maker-datasheets chỉ nhận HTML / PDF (câu C2)
+fccb	dong-co	GPDG2500E	maker	https://www.googol-power.com/en/products/107.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; bản Firecrawl 16/12 là markdown, maker-datasheets chỉ nhận HTML / PDF (câu C2)
+fccb	dong-co	G6190ZLC-3	maker	https://www.jichai.com/ru/product/seriya2000_3302200kvt/seriya20003302200kvt.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+fccb	dong-co	GPDG2063E	maker	https://www.googol-power.com/en/products/116.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; bản Firecrawl 16/12 là markdown, maker-datasheets chỉ nhận HTML / PDF (câu C2)
+fccb	dong-co	GPDG2750E	maker	https://www.googol-power.com/en/products/107.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; bản Firecrawl 16/12 là markdown, maker-datasheets chỉ nhận HTML / PDF (câu C2)
+fccb	dong-co	GPDG3438E	maker	https://www.googol-power.com/en/products/108.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; bản Firecrawl 16/12 là markdown, maker-datasheets chỉ nhận HTML / PDF (câu C2)
+fccb	dong-co	GPDG3575E	maker	https://www.googol-power.com/en/products/108.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; bản Firecrawl 16/12 là markdown, maker-datasheets chỉ nhận HTML / PDF (câu C2)
+fccb	dong-co	GPDG3000E	maker	https://www.googol-power.com/en/products/107.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; bản Firecrawl 16/12 là markdown, maker-datasheets chỉ nhận HTML / PDF (câu C2)
+fccb	dong-co	GPDG3300E	maker	https://www.googol-power.com/en/products/108.html	không nạp		chặn: tải lại bằng curl bỏ kiểm chứng chỉ TLS bị bộ kiểm quyền từ chối; bản Firecrawl 16/12 là markdown, maker-datasheets chỉ nhận HTML / PDF (câu C2)
+fccb	dong-co	L8190ZLC-1	maker	https://www.jichai.com/zh-hans/node/280	không nạp	jichai:1011	soát tay: trùng dòng bảng đã có
+fccb	dong-co	L8190ZLC-2	maker	https://jinanengine.com/4-10-l8190748-1129kw.html	không nạp	jichai:1012	soát tay: động cơ TÀU
+fccb	dong-co	L6190ZLC-1	maker	https://www.cnpcjichai.com/l6190-series-540/l6190-series-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	L6190ZLC-2	maker	https://www.cnpcjichai.com/l6190-series-540/l6190-series-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	L6190ZLC	maker	https://www.cnpcjichai.com/l6190-series-540/l6190-series-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	L12V190ZLC-2	maker	https://www.jichai.com/zh-hans/node/280	không nạp	jichai:1011	soát tay: trùng dòng bảng đã có
+fccb	dong-co	AS6190ZLC-2	maker	https://www.jichai.com/ru/product/seriya2000_3302200kvt/seriya20003302200kvt.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+fccb	dong-co	AS8190ZLC-2	maker	https://www.jichai.com/ru/product/seriya2000_3302200kvt/seriya20003302200kvt.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+fccb	dong-co	B6190ZLC	maker	https://www.jichai.com/es/product/2000_series/2000_series_330kw2200kw.html	không nạp	jichai:1013	soát tay: bản tiếng Tây Ban Nha, lệch cột (C6190ZLC tiêu hao = 39.13 là dung tích)
+fccb	dong-co	9H21/32	maker	https://www.hyundai-engine.com/Download/Catalog?id=49	không nạp	hd-hyundai-heavy:1002	soát tay: tờ động cơ tàu 2 kỳ, tiêu đề là câu quảng cáo
+fccb	dong-co	9H21C	maker	https://www.hyundai-engine.com/Download/Catalog?id=14	không nạp	hd-hyundai-heavy:1001	soát tay: tờ động cơ TÀU / tiêu đề sai
+fccb	dong-co	9H25/33	maker	https://www.hyundai-engine.com/Download/Catalog?id=14	không nạp	hd-hyundai-heavy:1001	soát tay: tờ động cơ TÀU / tiêu đề sai
+fccb	dong-co	A12V190ZLC1	maker	https://www.jichai.com/zh-hans/node/279	không nạp	jichai:1014	soát tay: trùng dòng bảng đã có
+fccb	dong-co	A12V190ZLC-2	maker	https://www.cnpcjichai.com/a12v190-marine/a12v190-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	9L2632	maker	https://www.cnpcjichai.com/diesel-genset/diesel-genset-2400.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	B6190ZLC-1	maker	https://www.jichai.com/ru/product/seriya2000_3302200kvt/seriya20003302200kvt.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+fccb	dong-co	B6190ZLC-2	maker	https://www.jichai.com/ru/product/seriya2000_3302200kvt/seriya20003302200kvt.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+fccb	dong-co	B6190ZLC-3	maker	https://www.jichai.com/es/product/2000_series/2000_series_330kw2200kw.html	không nạp	jichai:1013	soát tay: bản tiếng Tây Ban Nha, lệch cột (C6190ZLC tiêu hao = 39.13 là dung tích)
+fccb	dong-co	8300ZLCA	maker	https://www.zichai.net/t8300ml	không nạp	zichai:1009	soát tay: trùng dòng bảng đã có
+fccb	dong-co	8300ZLCA-1	maker	https://www.zichai.net/w8300m	không nạp	zichai:1010	soát tay: trùng dòng bảng đã có
+fccb	dong-co	8190ZLC-3	maker	https://www.cnpcjichai.com/8190-series-500/8190-series-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	8300ZLCA-2	maker	https://www.zichai.net/t8300ml	không nạp	zichai:1009	soát tay: trùng dòng bảng đã có
+fccb	dong-co	8H17/28	maker	https://www.hyundai-engine.com/ko/products/detail/52	không nạp		maker-datasheets: chỉ 0 dòng bảng
+fccb	dong-co	8H21/32	maker	https://www.hyundai-engine.com/Download/Catalog?id=14	không nạp	hd-hyundai-heavy:1001	soát tay: tờ động cơ TÀU / tiêu đề sai
+fccb	dong-co	8300ZLCA-3	maker	https://www.zichai.net/t8300ml	không nạp	zichai:1009	soát tay: trùng dòng bảng đã có
+fccb	dong-co	8300ZLCA-4	maker	https://www.zichai.net/t8300ml	không nạp	zichai:1009	soát tay: trùng dòng bảng đã có
+fccb	dong-co	8190ZLC-2	maker	https://www.cnpcjichai.com/8190-series-500/8190-series-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	8170ZCD600-5	maker	https://www.weichai.co.th/medium-speed-series-marine-diesel-generator-set-P0057	không nạp		tên miền weichai.co.th chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	8190ZLC-1	maker	https://www.cnpcjichai.com/8190-series-500/8190-series-marine.html	không nạp		tên miền cnpcjichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	8170ZCD441-1	maker	https://ar-product.weichai.com/group/product/cn/products/powertrain/engine/marine/marine/2026051216303918064/index.html	không nạp	weichai-power:1018	soát tay: tổ máy TÀU
+fccb	dong-co	8H21C	maker	https://www.hyundai-engine.com/Download/Catalog?id=14	không nạp	hd-hyundai-heavy:1001	soát tay: tờ động cơ TÀU / tiêu đề sai
+fccb	dong-co	8M33G875/5	maker	https://baudouin.com/engine_product/8m33/	đã có trên main	baudouin:1014	
+fccb	dong-co	8H25/33	maker	https://www.hyundai-engine.com/en/products/detail/76	đã có trên main	hd-hyundai-heavy:2003	
+fccb	dong-co	8L2632	maker	https://www.jichai.com/product/2632_series_2085kw4170kw/2632_series_2085kw4170kw.html	đã có trên main	jichai:106	
+fccb	dong-co	D3872LE	maker	https://media.man.eu/is/content/MAN/WP-Registration-06-2025pdf	không nạp		maker-datasheets: chỉ 0 dòng thông số
+fccb	dong-co	CR16TE1W	licensed distributor	https://technopowergroup.com/upload/editor_upload/file/fpt-datasheet/FPT%20600.pdf	không nạp		tên miền technopowergroup.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	C8190ZLC-3	maker	https://jinanengine.com/4-9-c8190-735-1000kw.html	không nạp	jichai:1015	soát tay: động cơ TÀU
+fccb	dong-co	C8190ZLC-2	maker	https://www.jinanengine.com/4-9-c8190-735-1000kw.html	không nạp	jichai:1016	soát tay: trùng dòng bảng đã có
+fccb	dong-co	C6190ZLC	maker	https://www.jichai.com/es/product/2000_series/2000_series_330kw2200kw.html	không nạp	jichai:1013	soát tay: bản tiếng Tây Ban Nha, lệch cột (C6190ZLC tiêu hao = 39.13 là dung tích)
+fccb	dong-co	C6190ZLC-1	maker	https://www.jichai.com/es/product/2000_series/2000_series_330kw2200kw.html	không nạp	jichai:1013	soát tay: bản tiếng Tây Ban Nha, lệch cột (C6190ZLC tiêu hao = 39.13 là dung tích)
+fccb	dong-co	C8190ZLC	maker	https://www.jinanengine.com/4-9-c8190-735-1000kw.html	không nạp	jichai:1016	soát tay: trùng dòng bảng đã có
+fccb	dong-co	C8190ZLC-1	maker	https://www.jinanengine.com/4-9-c8190-735-1000kw.html	không nạp	jichai:1016	soát tay: trùng dòng bảng đã có
+fccb	dong-co	C6190ZLC-2	maker	https://www.jichai.com/ru/product/seriya2000_3302200kvt/seriya20003302200kvt.html	không nạp		maker-datasheets: chỉ 0 dòng bảng
+fccb	dong-co	C6190ZLC-3	maker	https://www.jichai.com/es/product/2000_series/2000_series_330kw2200kw.html	không nạp	jichai:1013	soát tay: bản tiếng Tây Ban Nha, lệch cột (C6190ZLC tiêu hao = 39.13 là dung tích)
+fccb	dong-co	CCFJ600J-W600GF	maker	https://www.zichai.net/z250zld	không nạp	zichai:1011	soát tay: trùng dòng bảng đã có
+fccb	dong-co	CCFJ700J-W700GF	maker	https://www.zichai.net/z250zld	không nạp	zichai:1011	soát tay: trùng dòng bảng đã có
+fccb	dong-co	CCFJ450J-W450GF	maker	https://www.zichai.net/z210zld	không nạp	zichai:1012	soát tay: trùng dòng bảng đã có
+fccb	dong-co	CCFJ550J-W550GF	maker	https://www.zichai.net/z210zld	không nạp	zichai:1012	soát tay: trùng dòng bảng đã có
+fccb	dong-co	CCFJ800J-W800GF	maker	https://www.zichai.net/z250zld	không nạp	zichai:1011	soát tay: trùng dòng bảng đã có
+fccb	dong-co	CCFJ900J-W900GF	maker	https://www.zichai.net/z250zld	không nạp	zichai:1011	soát tay: trùng dòng bảng đã có
+fccb	dong-co	CCFJ1300J-W1300GF	maker	https://www.zichai.net/z250zld	không nạp	zichai:1011	soát tay: trùng dòng bảng đã có
+fccb	dong-co	CCFJ1000J-W1000GF	maker	https://www.zichai.net/z250zld	không nạp	zichai:1011	soát tay: trùng dòng bảng đã có
+fccb	dong-co	CCFJ1200J-W1200GF	maker	https://www.zichai.net/z250zld	không nạp	zichai:1011	soát tay: trùng dòng bảng đã có
+fccb	dong-co	WP10D320E350	maker	https://m.en.weichai.com/products_and_service/our_business/powertrain/fddj/wcpp/202309/t20230913_96315.htm	không nạp		tên miền m.en.weichai.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	8M33D895E310	maker	https://service.weichai.com/group/product/cn/products/energy-power/generator-set/diesel/non-road-stageIII/2026042910423871205/index.html	không nạp	weichai-power:1013	soát tay: trang tổ máy: dựng bản ghi động cơ mới trong danh mục từ bảng tổ máy
+fccb	dong-co	12V135BZLD1	maker	https://www.sdeciepower.com/3-12v135-diesel-engine.html	không nạp	sdec:1004	soát tay: bảng ô gộp lệch cột
+fccb	dong-co	8M33D800E310	maker	https://m.weichaipower.com/product_business/powertrain/engine/fddj/wcpp/202504/t20250403_114291.html	không nạp		tên miền m.weichaipower.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	K38N-G6	maker	https://ccec-engine.com/products/gas-g-drive-engine/ccec-k38n-gas-g-drive-engine/	không nạp		nguồn không dùng: SinoMac tự nhận đại lý (kiem-agy-lo4: không đạt)
+fccb	dong-co	12M55D2200E310	maker	https://www.weichaihm.com/product/Land_Generator_Set/jyxfdjz/201812/t20181207_49817.html	không nạp		tên miền weichaihm.com chưa xác nhận là trang hãng / đại lý chính thức (cần Khoa)
+fccb	dong-co	12M33CD968E200	maker	https://en-product.weichai.com/group/product/en/products/powertrain-system/engine/marine/vessels/2026080710254822157/index.html	không nạp	weichai-power:1020	soát tay: tổ máy TÀU (khẩn cấp)
+fclo6	dong-co	4B3.9-G2	maker	https://www.cummins.com/sites/default/files/Brazil/folheto-supermercados-05.pdf	không nạp		tờ TỔ MÁY Cummins Brazil (folheto), không phải tờ động cơ
+fclo6	dong-co	4BT3.9-G2	maker	https://www.cummins.com/en-na/generators/products/4b39-g2?v=3921	không nạp		maker-datasheets: HTTP 403
+fclo6	dong-co	6BT5.9-G1	maker	https://www.cummins.com/sites/default/files/2025-08/diesel-gen-set-rating-cards-china-50hz-2025-aug.pdf	không nạp		bảng định mức TỔ MÁY Cummins China
+fclo6	dong-co	6CTA8.3-G1	maker	https://www.cummins.com/sites/default/files/Brazil/catalogoinstitucionalcompleto-01.pdf	không nạp		catalogo không có mã 6CTA8.3-G1 (chỉ G2), theo firecrawl-codex-lo6
+fclo6	dong-co	WP2.3D25E200	maker	https://de-product.weichai.com/group/product/de/products/power-generation/generator-set/diesel/non-road/2026060514520482399/index.html	không nạp	weichai-power:1021	soát tay: trang tổ máy (bản tiếng Đức)
+fclo6	dong-co	WP2.3D33E200	maker	https://de-product.weichai.com/group/product/de/products/power-generation/generator-set/diesel/non-road/2026060514520482399/index.html	không nạp	weichai-power:1021	soát tay: trang tổ máy (bản tiếng Đức)
+fclo6	dong-co	WP2.3D48E200	maker	https://de-product.weichai.com/group/product/de/products/power-generation/generator-set/diesel/non-road/2026060514520482399/index.html	không nạp	weichai-power:1021	soát tay: trang tổ máy (bản tiếng Đức)
+fclo6	dong-co	WP4.1D66E200	maker	https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/generator-set/diesel/non-road/2026091513560481531/index.html	đã có trên main	weichai-power:233	
+fclo6	dong-co	WP4.1D80E200	maker	https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/generator-set/diesel/non-road/2026091513560481531/index.html	đã có trên main	weichai-power:233	
+fclo6	dong-co	WP4.1D100E200	maker	https://en.weichaipower.com/subsidiary/weichaipower/en/products/energy-power/generator-set/diesel/non-road/2026091513560481531/index.html	đã có trên main	weichai-power:233	
+fclo6	dong-co	1606A-E93TAG5	maker	https://s7d2.scene7.com/is/content/Caterpillar/C10803137	không nạp	perkins:1125	soát tay: tờ TỔ MÁY Cat GEH330-1
+fclo6	dong-co	1103C-33TG3	maker	https://s7d2.scene7.com/is/content/Caterpillar/C10379416	nạp	perkins:1126	
+fclo6	dong-co	1306A-E87TAG4	maker	https://s7d2.scene7.com/is/content/Caterpillar/C10803138	không nạp	perkins:1127	soát tay: tờ TỔ MÁY Cat GEH249-1
+fclo6	dong-co	1506-E88TAG3	maker	https://s7d2.scene7.com/is/content/Caterpillar/C10378886	nạp	perkins:1128	
+fclo6	dong-co	1106C-E66TAG3	maker	https://s7d2.scene7.com/is/content/Caterpillar/C10622014	không nạp	perkins:1129	soát tay: tờ TỔ MÁY FG Wilson P165-4
+fclo6	dong-co	2606C-E13TAG2	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines.html	không nạp		maker-datasheets: HTTP 403
+fclo6	dong-co	2606A-E13TAG3	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20240208-cb6fb-40382	nạp	perkins:1130	
+fclo6	dong-co	2606C-E13TAG3	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines.html	không nạp		maker-datasheets: HTTP 403
+fclo6	dong-co	2606A-E13TAG2	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20240208-cb6fb-40382	nạp	perkins:1130	
+fclo6	dong-co	404J-E22TA	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20231114-1a0af-28ef9	không nạp	perkins:1131	soát tay: sổ vận hành O&M (M0094137)
+fclo6	dong-co	403A-11G	maker	https://www.perkins.com/zh_CN/products/new/perkins/electric-power-generation/diesel-engines/1000002605.html	không nạp		maker-datasheets: HTTP 403
+fclo6	dong-co	1204J-E44TTA	maker	https://www.perkins.com/zh_CN/products/new/perkins/industrial/industrial-diesel-engines/1000024069.html	không nạp		maker-datasheets: HTTP 403
+fclo6	dong-co	904J-E36TA	maker	https://emc.perkins.com/n/api/pubdirect?media_string_id=100406EN-	không nạp		maker-datasheets: chỉ 1 dòng thông số
+fclo6	dong-co	5016A-E61TRG0	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines.html	không nạp		maker-datasheets: HTTP 403
+fclo6	dong-co	5016AC-E61TRG2	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines.html?page=4	không nạp		maker-datasheets: HTTP 403
+fclo6	dong-co	5016AC-E61TRG1	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines.html	không nạp		maker-datasheets: HTTP 403
+fclo6	dong-co	5016AC-E61TRG0	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines.html	không nạp		maker-datasheets: HTTP 403
+fclo6	dong-co	1104A-44TAG2	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20171123-15799-16044	không nạp	perkins:1132	soát tay: tờ không phải chữ Anh / Trung (bộ lọc FOREIGN của merge-specs)
+fclo6	dong-co	1204F-E44TTAG2	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20150811-14238-15438	nạp	perkins:1133	
+fclo6	dong-co	4006-E23TRS4	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20180516-26743-04119	không nạp	perkins:1134	soát tay: sổ vận hành O&M (M0081360)
+fclo6	dong-co	4006-E23TRS3	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20180516-26743-04119	không nạp	perkins:1134	soát tay: sổ vận hành O&M (M0081360)
+fclo6	dong-co	1506D-E88TAG5	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20160121-29249-23258	nạp	perkins:1135	
+fclo6	dong-co	1506D-E88TAG3	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20160121-29028-16713	nạp	perkins:1136	
+fclo6	dong-co	1104C-44TAG	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20230626-8626d-6d616	không nạp		maker-datasheets: chỉ 0 dòng thông số
+fclo6	dong-co	1104C-44TAG2★	name variant	https://s7d2.scene7.com/is/content/Caterpillar/C10803143	không nạp	perkins:1137	soát tay: tờ TỔ MÁY Cat GEP125-1
+fclo6	dong-co	1104C-44TG	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines/1000002443.html	đã có trên main	perkins:112	
+fclo6	dong-co	1104A-44TG	maker	https://www.perkins.com/zh_CN/products/new/perkins/electric-power-generation/diesel-engines/1000002360.html	không nạp		maker-datasheets: HTTP 403
+fclo6	dong-co	1103A-33TG	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines/1000002507.html	đã có trên main	perkins:2004	
+fclo6	dong-co	1106A-70TAG	maker	https://www.perkins.com/zh_CN/products/new/perkins/electric-power-generation/diesel-engines/1000002183.html	không nạp		maker-datasheets: HTTP 403
+fclo6	dong-co	1106A-70TAG3★	name variant	https://s7d2.scene7.com/is/content/Caterpillar/C10803146	không nạp	perkins:1138	soát tay: tờ TỔ MÁY Cat GEP218-3
+fclo6	dong-co	1106A-70TG1★	name variant	https://s7d2.scene7.com/is/content/Caterpillar/CM20210301-e3760-08c3c	đã có trên main	perkins:1007	
+fclo6	dong-co	4008-30TAG3A	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20211123-9e875-81ac3	không nạp		maker-datasheets: chỉ 0 dòng thông số
+fclo6	dong-co	4016-61TRG3A	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20240605-4f3fe-13b22	không nạp		maker-datasheets: chỉ 2 dòng thông số
+fclo6	dong-co	4012-46TAG4A	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20230630-b7681-2854e	không nạp		maker-datasheets: chỉ 1 dòng thông số
+fclo6	dong-co	404J-E22T	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20220711-e95fb-10f1f	nạp	perkins:1139	
+fclo6	dong-co	403D-11G★	name variant	https://s7d2.scene7.com/is/content/Caterpillar/C10378958	nạp	perkins:1140	
+fclo6	dong-co	403A-15G	maker	https://www.perkins.com/zh_CN/products/new/perkins/electric-power-generation/diesel-engines/1000002635.html	không nạp		maker-datasheets: HTTP 403
+fclo6	dong-co	2206D-E13TAG3A	maker	https://s7d2.scene7.com/is/content/Caterpillar/C10547058	không nạp	perkins:1141	soát tay: bảng định mức tổ máy FG Wilson
+fclo6	dong-co	2806A-E18TTAG	maker	https://www.perkins.com/zh_CN/products/new/perkins/electric-power-generation/diesel-engines/15969737.html	không nạp		maker-datasheets: HTTP 403
+fclo6	dong-co	2606C-E13TAG1	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines.html?page=4	không nạp		maker-datasheets: HTTP 403
+fclo6	dong-co	2606C-E13TAG4	maker	https://www.perkins.com/en_GB/products/new/perkins/electric-power-generation/diesel-engines.html	không nạp		maker-datasheets: HTTP 403
+fclo6	dong-co	2606A-E13TAG1	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20240208-cb6fb-40382	nạp	perkins:1130	
+fclo6	dong-co	2606A-E13TAG4	maker	https://s7d2.scene7.com/is/content/Caterpillar/CM20240208-cb6fb-40382	nạp	perkins:1130	
