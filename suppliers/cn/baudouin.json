@@ -700,6 +700,26 @@
         "| 12M26G825/5 | 1500 | 683 | 748 | 600 | 750 | 660 | 825 | T/A-A | Elec"
       ],
       "file": "sources/baudouin/1025.md"
+    },
+    {
+      "n": 7009,
+      "url": "https://baudouin.com/wp-content/uploads/2021/05/4M10_10403D_PK.S.308.EN_.06.22.pdf",
+      "accessedAt": "2026-12-16",
+      "tier": "A",
+      "quote": [
+        "4M10G2D0/S              66           60      57                                72      52         65        1500     T           ELEC"
+      ],
+      "file": "sources/baudouin/7009.md"
+    },
+    {
+      "n": 7010,
+      "url": "https://us.baudouin.com/wp-content/uploads/2023/10/10707_8M33_Spec_Sheet_revE.pdf",
+      "accessedAt": "2026-12-16",
+      "tier": "A",
+      "quote": [
+        "8M33G900/5                      800            730                        720       900            640        800       1500  T/A-A              ELEC"
+      ],
+      "file": "sources/baudouin/7010.md"
     }
   ],
   "confidence": "medium",
