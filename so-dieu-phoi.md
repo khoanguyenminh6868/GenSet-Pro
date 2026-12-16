@@ -20,7 +20,6 @@ Dọn 07/12/2026 (317 KB → khoảng 5 KB). Bản cũ nguyên văn: `luu-tru/so
 **PR / việc đang chạy (cloud = session_011tAj4…; máy = agent nền của phiên điều phối local_7aee80e5)**
 | Việc | Phiên | Bước kế |
 |---|---|---|
-| #1794 tide trang 1–2: soát ĐẠT có điều kiện (ảnh tiêu đề) → điều phối xem ảnh trang 2–3 PDF 50 + 60 Hz trên máy (`genbid-work\tide-anh\`), thoả; gộp tay CLAUDE.md f4e4baab, tác giả thêm 1 dòng tài liệu → 7606bac8, rồi gộp main → 97d75aa0 (merge-loop GIONG so 7606bac8) | tác giả …Qhb9tc | CI xanh → merge `--match-head-commit 97d75aa0ffb17f644ee6d3b8a7e664e40bb11e8c`; đóng …Qhb9tc |
 | #1783 do-gop đọc chữ HSMT bot: soát ĐẠT @0ace4e7f | tác giả …R9GjZG | merge SAU CÙNG khi không còn phiên đang đo top 30; đóng …R9GjZG |
 | #1798 genmac-tiep (39 dòng "1.125" ngoại lệ, cm3 280 bản ghi theo tờ hãng / NCC khác, xi lanh) @3d47635e | tác giả …QnHfe9, soát …RBDK8h | chờ soát |
 | #1799 saonon "S…CC" catalog.js, #1800 catalogue 2023 bản Nga (base #1799), #1801 senci 50 | 60 Hz theo ảnh (base cũ senci → đã nhờ đổi base main) | …RkX3Fu (catalogue-tiep-2) | chờ báo cáo xong → giao soát sonnet |
@@ -349,3 +348,4 @@ Danh sách đầy đủ trong bản lưu (mục cùng tên). Gần nhất:
 - 16/12 09:25: merged #1795 senci (544a2873), #1797 easYgen 2 dòng n1004 (b311c144; soát ĐẠT @097e47d4). #1794: tác giả đẩy 7606bac8 (khôi phục dòng tide CLAUDE.md borrow / TD_ORDER, chỉ tài liệu) → chờ CI rồi merge. genmac-tiep đo xong (top 30 26 lượt đổi, 0 chưa giải thích) → giao soát #1798 …RBDK8h. Đóng …SBUTzd, …QHcWZg. #1801 base cũ catalogue-tiep/senci (đã merge) → tác giả đổi base. #1796 fpt-r24 + agent nạp lô 5/6 chưa báo xong.
 - 16/12 09:40: sổ: viết lại mục TRẠNG THÁI HIỆN TẠI (16/12 09:30), mục 15/12 dời xuống TRẠNG THÁI CŨ. Bộ nhớ dieu-phoi-bay +1 dòng, sao lưu #1805 merged.
 - 16/12 09:50: agent máy xong: #1796 fpt-r24 (@f2d535a6) → soát …NdrrSL; nạp lô 5/6 → #1802 / #1803 / #1804 (46 tờ) → soát …SJEGhN (sonnet, đo top 30 trên cloud). #1794 tác giả gộp main → 97d75aa0 (merge-loop GIONG), chờ CI suppliers. Lượt đo top 30 nền của agent fpt trên máy (pid 6616, bash 26952) còn chạy, em dừng bị chặn quyền → để chạy hết. Bộ nhớ config-suggest +Googol TLS / khoá -2 (sao lưu #1806 merged c223b219). agy-nap-lo5 C2: curl -k Googol bị bộ kiểm quyền chặn — báo Khoa.
+- 16/12 09:48: merged #1794 tide trang 1–2 (da8dbcce, @97d75aa0). Đóng …Qhb9tc. Nhắn …RkX3Fu đổi base #1799 / #1801 sang main sau khi đo. Lịch dò kế trig_011s57Nq 03:34 UTC.
