@@ -14,7 +14,8 @@
 - check + rankConfigs chạy lại trên MỌI configmatch đã lưu (22 gói, 47 cấu hình), main ↔ nhánh, cùng `suppliers/cn`:
   cấu hình có NCC thứ 4–5: 0 (agent cũ ghi ≤ 3; chỉ lượt Gợi ý MỚI mới có thể ra 4–5); đổi NCC đứng đầu vì BĐK: 0; đổi thứ tự khác: 0.
   Chỉ 1 / 47 cấu hình có NCC mà dòng ghi BĐK (IB2600601812 HY4A140Z-D25, một NCC). → không có dòng đổi nào phải giải thích.
-- Top 30 do-gop (990 gói, 1.129 lượt, bidhist tải 16/12/2026 10:2xZ): main ↔ nhánh: xem mục "Top 30" (candidates không đổi).
+- Top 30 do-gop (990 gói, 1.129 lượt, bidhist tải 16/12/2026 10:31Z, 0 lượt lỗi): main 81ac637c ↔ nhánh 282fce7a: tệp kết quả
+  GIỐNG TỪNG BYTE (0 dòng vào / ra / đổi điểm), đúng như dự kiến vì `candidates` / `modelFacts` không đổi.
   Trên top 30: 1.273 / 32.073 dòng (4,0 %) ghi một BĐK trong chính dòng, ở 644 / 1.129 lượt; nhóm động cơ có ≥ 4 NCC khác nhau
   trong top 30: 26 / 20.612 (luật B của candidates trải chỗ cho model khác) → cấu hình 4–5 NCC sẽ hiếm nếu agent chỉ lấy NCC từ top 30.
 - Web: `web/test/ncc-5-bdk.spec.mjs` 5 NCC đúng thứ tự, `clipReport` 0 ô cắt chữ cả thẻ (ô cũ cùng hàng: tên, chip, nút Hồ sơ),
@@ -23,7 +24,7 @@
 **Câu cần Khoa quyết:** C1 ở `cau-hoi/ncc-5-bdk.md` (cộng điểm dòng ghi BĐK đạt HSMT ở bước chọn 30 dòng ứng viên) — đề xuất:
 chưa làm, đo trước.
 
-**CI:** xem `trang-thai/ncc-5-bdk.md`.
+**CI** trên 282fce7a: suppliers, web, khong-cat-chu, server, to-may-loc xanh (Supabase Preview skipped).
 
 ---
 
@@ -45,7 +46,11 @@ chưa làm, đo trước.
 - `ctlOnLine` phải thuần (dòng + BĐK, không chỉ mục trang) để `rankConfigs` (không có chỉ mục) ra cùng thứ tự.
 
 ### Top 30
-(điền sau khi lượt nhánh xong)
+- main (worktree origin/main 81ac637c) 3.624 s, nhánh 3.459 s, cùng `--bidhist` (băm chung) + `cn` của main; `cmp` hai tệp kết quả:
+  giống nhau. Không cần TSV dòng vào / ra (không có dòng nào).
+- Chỉ số phụ trên top 30 của main (`do/top30.mjs`): 32.073 dòng, 32.051 tìm lại được chữ dòng; 1.273 dòng ghi BĐK (`controllersIn`
+  có model) ở 644 lượt; 20.612 nhóm (lượt × động cơ), 26 nhóm có ≥ 4 NCC khác nhau (24 nhóm ≥ 6), mỗi nhóm ở một lượt khác nhau.
+  Đây là cận dưới cho cấu hình ghép (composeConfigs đọc mọi dòng ứng viên, không chỉ 30 dòng).
 
 ### Cách đo
 - configmatch: script tạm `ma/run.mjs` (không commit): đọc 22 doc configmatch + chữ HSMT (`hsmtTextOf`) qua web (chỉ đọc), check +
