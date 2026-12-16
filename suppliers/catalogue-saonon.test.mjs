@@ -1,6 +1,6 @@
 // node --test suppliers/catalogue-saonon.test.mjs — saonon (catalogue-tiep, 16/12/2026): 8 tờ series 2019 tiếng Anh (n5001–5008) đọc từ
 // chữ đã lưu bằng mục `sections` của catalog-text.mjs (`keep`, `side`, `drop`); bản tiếng Trung / Nga dùng để soát chéo, cột nước làm mát
-// không ghi (các bản in khác số), bảng 2023 n2001–2078 giữ nguyên.
+// không ghi (các bản in khác số), bảng 2023 n2001–2078: xem catalogue-saonon-2023.test.mjs (68 bảng thay bằng n5009).
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -26,7 +26,8 @@ test("saonon: bảng lưu = bộ đọc đọc lại chữ PDF đã lưu; bảng
     assert.ok(S.sources.find((s) => s.n === n).url.endsWith(`/${FILES[n].file}.pdf`));
   }
   assert.deepEqual(N.map((n) => S.specTables.filter((t) => t.n === n).reduce((a, t) => a + t.rows.length, 0)), [36, 57, 45, 23, 67, 21, 37, 37]);
-  assert.equal(S.specTables.filter((t) => t.n >= 2001 && t.n <= 2078).length, 78);
+  // bảng 2023 cũ: 68 bảng được catalogue 2023 đọc lại (n5009, catalogue-saonon-2023.test.mjs) thay; 10 bảng dòng tách còn lại
+  assert.equal(S.specTables.filter((t) => t.n >= 2001 && t.n <= 2078).length, 10);
 });
 
 test("saonon: bản ghi theo đúng ô (model trần, công suất, động cơ, đầu phát, tiêu hao, kích thước / khối lượng hai bản, bồn, dầu)", () => {
