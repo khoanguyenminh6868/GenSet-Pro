@@ -2945,8 +2945,15 @@
       const hasAltCol = ALT_LBL.test(headerText) || hAlt.length > 0;
       const ownAlt = hasAltCol && /alternator\s*model/i.test(headerText) ? OWN_ALT.find((x) => x.supplierId === s.id && x.n.includes(+t.n))?.code || null : null;
       const own = (c) => !!ownAlt && ownAlt.test(String(c).trim());
-      // An engine maker's own engine table: the first cell of each row is the engine.
-      const engineTable = layoutRole(s) === "engine_maker" && !GENSET_LBL.test(headerText) && !/genset|generator set|机组/i.test(cellsOf(t.header?.[0] || "")[0] || "");
+      // An engine maker's own engine table: the first cell of each row is the engine. Not when a header row titles, past
+      // its first cell, both an engine column and an alternator column (two cells): the first cell is then the SET's
+      // model of the maker's genset table (googol n119 / n123 / n124 "Model | Standby | Prime | Engine (Output Power) |
+      // Alternator", wudong-wuxi n105 "型号 | 常用功率 | 备用功率 | 发动机 | 发电机"; bang-to-may-hang-dong-co, 16/12/2026).
+      const setHeader = (t.header || []).map(cellsOf).some((h) => {
+        const e = h.findIndex((x, i) => i > 0 && ENGINE_LBL.test(x));
+        return e > 0 && h.some((x, i) => i > 0 && i !== e && altTitle(x));
+      });
+      const engineTable = layoutRole(s) === "engine_maker" && !setHeader && !GENSET_LBL.test(headerText) && !/genset|generator set|机组/i.test(cellsOf(t.header?.[0] || "")[0] || "");
       const altFirst = (t.header || []).map(cellsOf).some((h) => {
         const a = h.map((x, i) => (altTitle(x) && !GENSET_LBL.test(x) ? i : -1)).filter((i) => i >= 0), e = h.map((x, i) => (engTitle(x) ? i : -1)).filter((i) => i >= 0);
         return a.length === 1 && e.length === 1 && a[0] < e[0] && a[0] > h.findIndex((x) => x);
