@@ -1,0 +1,1412 @@
+phần	động cơ / n	khoá	giá trị	n / dòng	chữ nguồn / lý do
+thêm	1103A33TG1	cyl	3 Cylinder	563:106	| Engine Model | 1103A-33TG1 | Engine Cylinder | 3 Cylinder
+thêm	1103A33TG1	gov	MECH OR ELECTRIC	563:129	| Governor | MECH OR ELECTRIC
+thêm	1103A33TG1	cyl	3	563:142	| Number of Cylinders | 3
+thêm	1103A33TG1	compr	17.25:1	563:147	| Compression Ratio | 17.25:1
+thêm	1103A33TG1	cyl	3 Cylinder in Line	575:147	| Number of Cylinders | 3 Cylinder in Line
+thêm	1103A33TG1	compr	17.25:1	575:151	| Compression ratio | 17.25:1
+thêm	1103A33TG1	gov	Electrical	575:156	| Speed Governor | Electrical
+thêm	1103A33TG1	cyl	3	790:149	| No. of cylinders | 3
+thêm	1103A33TG1	compr	17.5:1	790:153	| Compression Ratio | 17.5:1
+thêm	1103A33TG1	gov	Electric	790:156	| Governor | Electric
+thêm	1103A33G	cyl	3 Cylinder	331:178	| No. of Cylinders | 3 Cylinder
+thêm	1103A33G	gov	Electric	331:184	| governor | Electric
+thêm	1103A33G	gov	Mechanical or electronic	447:140	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	1103A33G	gov	Electric	447:157	| Speed Governor | Electric
+thêm	4BTA39G2	cyl	4	187:141	| No. of cylinders | 4
+thêm	4BTA39G2	compr	17.3:1	187:145	| Compression Ratio | 17.3:1
+thêm	4BTA39G2	gov	Electric	187:148	| Governor | Electric
+thêm	4BTA39G2	compr	17.5:1	357:144	| Compression Ratio | 17.5:1
+thêm	4BTA39G2	cyl	4	490:127	| Number of Cylinders | 4
+thêm	4BTA39G2	compr	16.5:1	490:132	| Compression Ratio | 16.5:1
+thêm	4BTA39G2	gov	Electric	490:133	| Speed Governor | Electric
+thêm	4BTA39G2	gov	ELECTRIC	697:107	| Option | ATS, Deepsea, SYNC | Governor | ELECTRIC
+thêm	4BTA39G2	cyl	4	783:149	| No. of Cylinders | 4
+thêm	1104C44TAG2	cyl	4	121:124	| No. of Cylinders | 4
+thêm	1104C44TAG2	gov	Electronic	121:127	| Governor | Electronic
+thêm	1104C44TAG2	compr	18.2:1	121:130	| Compression Ratio | 18.2:1
+thêm	1104C44TAG2	gov	Mechanical or electronic	708:139	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	1104C44TAG2	cyl	4 Cylinder	708:149	| Cylinder | 4 Cylinder
+thêm	1104C44TAG2	gov	Electric	708:156	| Speed Governor | Electric
+thêm	1104C44TAG2	cyl	4	873:143	| No. of cylinders | 4
+thêm	1104C44TAG2	compr	18.23:1	873:147	| Compression Ratio | 18.23:1
+thêm	1104C44TAG2	gov	Electric	873:150	| Governor | Electric
+thêm	1104A44TG2	cyl	4	120:122	| No. of Cylinders | 4
+thêm	1104A44TG2	gov	Mechanical	120:125	| Governor | Mechanical
+thêm	1104A44TG2	gov	Electronic	767:163	| Governor | Electronic
+thêm	6CTA83G2	gov	Electric	571:129	| Governor | Electric
+thêm	6CTA83G2	cyl	6	571:142	| Cylinder No. | 6
+thêm	6CTA83G2	cyl	6	760:179	| No. of cylinders | 6
+thêm	6CTA83G2	compr	17.3:1	760:184	| Compression Ratio | 17.3:1
+thêm	6CTA83G2	gov	Electric	777:167	| Governor | Mechanical | Electric
+thêm	1103A33TG2	cyl	3	116:122	| No. of Cylinders | 3
+thêm	1103A33TG2	gov	Mechanical	116:125	| Governor | Mechanical
+thêm	1103A33TG2	cyl	3	655:147	| No. of cylinders | 3
+thêm	1103A33TG2	compr	17.25:1	655:151	| Compression Ratio | 17.25:1
+thêm	1103A33TG2	gov	Electric	655:154	| Governor | Electric
+thêm	1103A33TG2	compr	17.5:1	864:154	| Compression Ratio | 17.5:1
+thêm	1106A70TAG2	compr	16:1	762:150	| Compression Ratio | 16:1 | 15.8:1
+thêm	1106A70TAG2	cyl	6	858:149	| No. of cylinders | 6
+thêm	1106A70TAG2	compr	16:1	858:153	| Compression Ratio | 16:1
+thêm	1106A70TAG2	gov	Electric	858:156	| Governor | Electric
+thêm	6LTAA89G2	cyl	6 Cylinder in Line	251:142	| Number of Cylinders | 6 Cylinder in Line
+thêm	6LTAA89G2	compr	16.6:1	251:146	| Compression ratio | 16.6:1
+thêm	6LTAA89G2	gov	MECH or Electrical	251:151	| Speed Governor | MECH or Electrical
+thêm	6LTAA89G2	cyl	6	657:154	| No. of cylinders | 6
+thêm	6LTAA89G2	compr	16.6:1	657:158	| Compression Ratio | 16.6:1
+thêm	6LTAA89G2	gov	Electric	657:161	| Governor | Electric
+thêm	6LTAA89G2	cyl	6	669:149	| No. of Cylinders | 6
+thêm	6LTAA89G2	gov	Electronic	669:152	| Governor | Electronic
+thêm	6LTAA89G2	cyl	6	891:135	| Number of Cylinders | 6
+thêm	6LTAA89G2	compr	16:1	891:140	| Compression Ratio | 16:1
+thêm	6LTAA89G2	gov	Electric	891:141	| Speed Governor | Electric
+thêm	6BTAA59G2	cyl	6	728:147	| No. of cylinders | 6
+thêm	6BTAA59G2	compr	17.3:1	728:151	| Compression Ratio | 17.3:1
+thêm	6BTAA59G2	gov	Electric	728:154	| Governor | Electric
+thêm	6BTAA59G2	cyl	6	775:128	| Number of Cylinders | 6
+thêm	6BTAA59G2	compr	16.5:1	775:133	| Compression Ratio | 16.5:1
+thêm	6BTAA59G2	gov	Electric	775:134	| Speed Governor | Electric
+thêm	6BTAA59G2	cyl	6 Cylinder in Line	837:142	| Number of Cylinders | 6 Cylinder in Line
+thêm	6BTAA59G2	compr	17.3:1	837:146	| Compression ratio | 17.3:1
+thêm	6BTAA59G2	gov	Electrical	837:151	| Speed Governor | Electrical
+thêm	6BTAA59G2	cyl	6	849:129	| No. of Cylinders | 6
+thêm	6BTAA59G2	gov	Electronic	849:132	| Governor | Electronic
+thêm	KTA38G2	gov	Electric	888:157	| Speed Governor | Electric
+thêm	KTA38G2	compr	14.5:1	888:161	| Compression ratio | 14.5:1
+thêm	6BTA59G2	cyl	4	101:143	| No. of cylinders | 4
+thêm	6BTA59G2	compr	17.3:1	101:147	| Compression Ratio | 17.3:1
+thêm	6BTA59G2	gov	Electric	101:150	| Governor | Electric
+thêm	6BTA59G2	cyl	6	106:127	| Number of Cylinders | 6
+thêm	6BTA59G2	gov	Electric	106:133	| Speed Governor | Electric
+thêm	6BTA59G2	cyl	6 CYLINDER	246:99	| Voltage Range | 220-440V | Number Of Cylinders | 6 CYLINDER
+thêm	6BTA59G2	gov	Electric	246:100	| Speed Governor | Electric | Genset Standby Ouput | 110kW / 138kVA
+thêm	6BTA59G2	cyl	6 Cylinder in Line	791:143	| Number of Cylinders | 6 Cylinder in Line
+thêm	6BTA59G2	compr	17.3:1	791:147	| Compression ratio | 17.3:1
+thêm	6BTA59G2	gov	Electrical	791:152	| Speed Governor | Electrical
+thêm	KTA38G2A	cyl	12	683:149	| No. of Cylinders | 12
+thêm	KTA38G2A	compr	14.5:1	683:154	| Compression Ratio | 14.5:1
+thêm	400623TAG2A	cyl	6 CYLINDER	475:107	| Speed Governor | Electric | Number Of Cylinders | 6 CYLINDER
+thêm	400623TAG2A	cyl	6	475:148	| No. of cylinders | 6
+thêm	400623TAG2A	compr	13.6:1	475:152	| Compression Ratio | 13.6:1
+thêm	400623TAG2A	gov	Electric	475:155	| Governor | Electric
+thêm	6BT59G2	cyl	6	154:132	| Number of Cylinders | 6
+thêm	6BT59G2	compr	17.5:1	154:137	| Compression Ratio | 17.5:1
+thêm	6BT59G2	gov	Electric	154:138	| Speed Governor | Electric
+thêm	6BT59G2	gov	Electric	186:150	| Governor | Mechanical | Electric
+thêm	6BT59G2	cyl	6 CYLINDER	265:98	| Number Of Cylinders | 6 CYLINDER | Voltage Range | 220-440V
+thêm	6BT59G2	gov	Electric	265:99	| Genset Standby Ouput | 88kW / 110kVA | Speed Governor | Electric
+thêm	6BT59G2	gov	Electric	265:127	| Governor | Electric
+thêm	6BT59G2	compr	17.3:1	265:138	| Compression Ratio | 17.3:1
+thêm	6BT59G2	gov	Mechanical or electronic	577:139	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	6BT59G2	cyl	6 Cylinder	577:149	| Cylinder | 6 Cylinder
+thêm	1106A70TAG4	cyl	6	122:133	| No. of Cylinders | 6
+thêm	1106A70TAG4	gov	Electronic	122:136	| Governor | Electronic
+thêm	1106A70TAG4	compr	16:1	122:139	| Compression Ratio | 16:1
+thêm	1106A70TAG4	cyl	6	649:141	| No. of cylinders | 6
+thêm	1106A70TAG4	gov	Electric	649:148	| Governor | Electric
+thêm	6CTAA83G2	cyl	6	221:145	| No. of cylinders | 6
+thêm	6CTAA83G2	compr	18:1	221:150	| Compression Ratio | 18:1
+thêm	6CTAA83G2	gov	Electric	221:153	| Governor | Electric
+thêm	1104A44TG1	cyl	4	529:137	| No. of Cylinders | 4
+thêm	1104A44TG1	gov	Mechanical	529:140	| Governor | Mechanical
+thêm	1104A44TG1	compr	17.25:1	529:143	| Compression Ratio | 17.25:1
+thêm	1104A44TG1	cyl	4	611:153	| No. of cylinders | 4
+thêm	1106A70TG1	cyl	6	156:152	| No. of cylinders | 6
+thêm	1106A70TG1	compr	18.2:1	156:156	| Compression Ratio | 18.2:1
+thêm	1106A70TG1	cyl	6	801:151	| No. of Cylinders | 6
+thêm	1106A70TG1	gov	Mechanical	801:154	| Governor | Mechanical
+thêm	1106A70TG1	cyl	4	804:106	| Cylinder | 4 | Engine Brand | Perkins (Wuxi)
+thêm	KTA19G3	cyl	6	136:125	| No. of Cylinders | 6
+thêm	KTA19G3	compr	13.9:1	136:130	| Compression Ratio | 13.9:1
+thêm	4BT39G2	cyl	4	110:148	| No. of cylinders | 4
+thêm	4BT39G2	compr	18:1	110:153	| Compression Ratio | 18:1
+thêm	4BT39G2	gov	Electric	110:156	| Governor | Electric
+thêm	4BT39G2	cyl	4 Cylinder in Line	565:143	| Number of Cylinders | 4 Cylinder in Line
+thêm	4BT39G2	compr	18:1	565:147	| Compression ratio | 18:1
+thêm	4BT39G2	gov	MECH or Electrical	565:152	| Speed Governor | MECH or Electrical
+thêm	4BT39G2	gov	Mechanical or electronic	746:139	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	4BT39G2	cyl	4 Cylinder	746:149	| Cylinder | 4 Cylinder
+thêm	4BT39G2	gov	Electric	746:157	| Speed Governor | Electric
+thêm	4BT39G2	cyl	4	821:146	| Cylinder No. | 4
+thêm	1106A70TAG3	cyl	6	117:149	| No. of Cylinders | 6
+thêm	1106A70TAG3	gov	Mechanical	117:152	| Governor | Mechanical
+thêm	1106A70TAG3	compr	16:1	117:155	| Compression Ratio | 16:1
+thêm	1106A70TAG3	gov	Electric	702:125	| Governor | Electric
+thêm	1106A70TAG3	cyl	6L	702:138	| Cylinder No. | 6L
+thêm	KTA38G2B	cyl	12	663:149	| No. of Cylinders | 12
+thêm	KTA38G2B	compr	14.5:1	663:154	| Compression Ratio | 14.5:1
+thêm	KTA38G2B	gov	Electric	857:150	| Speed Governor | Electric
+thêm	KTA38G2B	compr	14.5:1	857:154	| Compression ratio | 14.5:1
+thêm	KTA38G9	gov	Electric	823:129	| Governor | Electric
+thêm	KTA38G9	cyl	12	823:140	| Cylinder No. | 12
+thêm	KTA19G3A	cyl	6	159:141	| No. of cylinders | 6 | 6
+thêm	KTA19G3A	compr	13.9:1	159:145	| Compression Ratio | 13.9:1 | 15:1
+thêm	KTA19G3A	gov	Electric	159:148	| Governor | Electric | Electric
+thêm	KTAA19G6A	cyl	6	126:132	| No. of Cylinders | 6
+thêm	KTAA19G6A	compr	13:1	126:137	| Compression Ratio | 13:1
+thêm	NTA855G2A	cyl	6	112:130	| No. of Cylinders | 6
+thêm	NTA855G2A	compr	14:1	112:137	| Compression Ratio | 14:1
+thêm	6BTAA59G12	cyl	6	109:139	| No. of cylinders | 6
+thêm	6BTAA59G12	compr	17.3:1	109:143	| Compression Ratio | 17.3:1
+thêm	6BTAA59G12	gov	Electric	109:146	| Governor | Electric
+thêm	KTAA19G5	cyl	6	212:151	| No. of cylinders | 6
+thêm	KTAA19G5	compr	13.5:1	212:155	| Compression Ratio | 13.5:1
+thêm	KTAA19G5	gov	Electric	212:158	| Governor | Electric
+thêm	KTAA19G5	gov	Electric	584:149	| Speed Governor | Electric
+thêm	KTAA19G5	compr	13.5:1	584:153	| Compression ratio | 13.5:1
+thêm	4B39G2	cyl	4	462:141	| No. of cylinders | 4
+thêm	4B39G2	compr	17.3:1	462:145	| Compression Ratio | 17.3:1
+thêm	4B39G2	gov	Electric	462:148	| Governor | Electric
+thêm	4B39G2	compr	18:1	605:148	| Compression Ratio | 18:1
+thêm	2506CE15TAG2	cyl	6	506:145	| No. of cylinders | 6 | 6
+thêm	2506CE15TAG2	gov	Electric	506:152	| Governor | Electric | Electric
+thêm	4BTA39G11	cyl	4	539:152	| No. of Cylinders | 4
+thêm	4BTA39G11	gov	Electronic	539:155	| Governor | Electronic
+thêm	4BTA39G11	cyl	4	704:159	| No. of cylinders | 4
+thêm	4BTA39G11	compr	17.3:1	704:163	| Compression Ratio | 17.3:1
+thêm	4BTA39G11	gov	ECU	704:166	| Governor | ECU
+thêm	4BTA39G11	gov	Electric	786:164	| Governor | Electric
+thêm	4BTA39G11	gov	Electric	847:153	| Speed Governor | Electric
+thêm	4BTA39G11	compr	17.3:1	847:157	| Compression ratio | 17.3:1
+thêm	4BTA39G11	gov	Mech Or Electric	900:99	| Engine Model | 4BTA3.9G11 | Governor | Mech Or Electric
+thêm	QSZ13G3	cyl	6	631:160	| No. of cylinders | 6
+thêm	QSZ13G3	compr	17:1	631:164	| Compression Ratio | 17:1
+thêm	QSZ13G3	gov	ECU	631:167	| Governor | ECU
+thêm	QSZ13G3	cyl	6 L	764:146	| No. of cylinders | 6 L
+thêm	2206CE13TAG3	cyl	6	506:145	| No. of cylinders | 6 | 6
+thêm	2206CE13TAG3	gov	Electric	506:152	| Governor | Electric | Electric
+thêm	403A15G2	cyl	4	210:127	| Number of Cylinders | 4
+thêm	403A15G2	compr	22.5:1	210:131	| Compression Ratio | 22.5:1
+thêm	403A15G2	gov	Mechanical	210:132	| Speed Governor | Mechanical
+thêm	403A15G2	gov	MECH or Electric	634:151	| Speed Governor | MECH or Electric
+thêm	403A15G2	compr	22.5:1	634:155	| Compression ratio | 22.5:1
+thêm	403A15G2	cyl	3	645:144	| No. of cylinders | 3
+thêm	NTAA855G7	gov	Electric	828:106	| Rate Speed | 1500rpm | Governor | Electric
+thêm	NTAA855G7	cyl	6	828:161	| No. of cylinders | 6
+thêm	NTAA855G7	compr	17:1	828:165	| Compression Ratio | 17:1
+thêm	NTAA855G7	gov	Electric	828:168	| Governor | Electric
+thêm	4BT39G1	cyl	4L	104:134	| Cyl / Arrangement | 4L
+thêm	4BT39G1	compr	16.5:1	104:138	| Compression Ratio | 16.5:1
+thêm	4BT39G1	gov	Mechanical	104:139	| Speed Governor | Mechanical
+thêm	4BT39G1	gov	Mechanical	322:137	| Governor | | Mechanical | Mechanical | Mechanical
+thêm	4BT39G1	gov	MECH / ELECTRIC	722:107	| Option | ATS, ABB Breaker, Deepsea, SYNC | Governor | MECH / ELECTRIC
+thêm	4BT39G1	compr	17.3:1	722:156	| Compression ratio | 17.3:1
+thêm	4BT39G1	cyl	4	860:142	| No. of Cylinders | 4
+thêm	4BT39G1	gov	Mechanical	860:145	| Governor | Mechanical
+thêm	404A22G1	cyl	4	639:160	| No. of cylinders | 4
+thêm	404A22G1	compr	23.3:1	639:164	| Compression Ratio | 23.3:1
+thêm	404A22G1	gov	Electric	687:158	| Governor | Electric
+thêm	404D22G	cyl	4	118:132	| No. of Cylinders | 4
+thêm	404D22G	gov	Mechanical	118:135	| Governor | Mechanical
+thêm	403D11G	gov	MECH or Electric	487:149	| Speed Governor | MECH or Electric
+thêm	403D11G	compr	23:1	487:153	| Compression ratio | 23:1
+thêm	NT855GA	cyl	6Cylinder	749:178	| No. of Cylinders | 6Cylinder
+thêm	NT855GA	compr	15:1	749:180	| Compression Ratio | 15:1
+thêm	NT855GA	gov	Electric	749:184	| governor | Electric
+thêm	6ZTAA13G3	cyl	6	281:157	| No. of cylinders | 6
+thêm	6ZTAA13G3	compr	17:1	281:161	| Compression Ratio | 17:1
+thêm	6ZTAA13G3	gov	Electric	281:164	| Governor | Electric
+thêm	403A15G1	cyl	3	630:139	| Cylinder No. | 3
+thêm	403A15G1	compr	22.5:1	630:142	| Compression ratio | 22.5:1
+thêm	403A15G1	cyl	3 Cylinder	726:98	| Engine Model | 403A-15G1 | No Of Cylinder | 3 Cylinder
+thêm	403A15G1	gov	MECH or Electric	726:143	| Speed Governor | MECH or Electric
+thêm	6ZTAA13G2	cyl	6	199:140	| No. of cylinders | 6
+thêm	6ZTAA13G2	compr	17:1	199:144	| Compression Ratio | 17:1
+thêm	6ZTAA13G2	gov	Electric	199:147	| Governor | Electric
+thêm	4B39G1	cyl	4L	102:146	| Cyl / Arrangement | 4L
+thêm	4B39G1	compr	16.5:1	102:150	| Compression Ratio | 16.5:1
+thêm	4B39G1	gov	Mechanical	102:151	| Speed Governor | Mechanical
+thêm	4B39G1	gov	Mechanical	322:137	| Governor | | Mechanical | Mechanical | Mechanical
+thêm	4B39G1	cyl	4	719:139	| No. of Cylinders | 4
+thêm	4B39G1	gov	Mechanical	719:142	| Governor | Mechanical
+thêm	4B39G1	gov	MECH / ELECTRIC	796:107	| Option | ATS, ABB Breaker, Deepsea, SYNC | Governor | MECH / ELECTRIC
+thêm	4B39G1	compr	17.3:1	796:157	| Compression ratio | 17.3:1
+thêm	404D22TG	cyl	4 Cylinder	589:159	| No. of Cylinders | 4 Cylinder
+thêm	404D22TG	compr	23.3 : 1	589:161	| Compression Ratio | 23.3 : 1
+thêm	404D22TG	gov	Electric	589:165	| governor | Electric
+thêm	404D22TG	cyl	4	603:155	| No. of cylinders | 4
+thêm	404D22TG	compr	23.3:1	603:159	| Compression Ratio | 23.3:1
+thêm	404D22TG	gov	Electric	603:162	| Governor | Electric
+thêm	NTA855G4	cyl	6	254:144	| No. of cylinders | 6
+thêm	NTA855G4	compr	14:1	254:148	| Compression Ratio | 14:1
+thêm	NTA855G4	gov	Electric	254:151	| Governor | Electric
+thêm	KTA19G8	cyl	6	383:149	| No. of cylinders | 6
+thêm	KTA19G8	compr	13.5:1	383:153	| Compression Ratio | 13.5:1
+thêm	KTA19G8	gov	Electric	383:156	| Governor | Electric
+thêm	QSZ13G2	cyl	6 CYLINDER	337:105	| Number Of Cylinders | 6 CYLINDER | Voltage Range | 220-440V
+thêm	QSZ13G2	gov	ECU	337:107	| Maintenance | Easy | Speed Governor | ECU
+thêm	QSZ13G2	cyl	6	337:150	| No. of cylinders | 6
+thêm	QSZ13G2	compr	17:1	337:154	| Compression Ratio | 17:1
+thêm	QSZ13G2	gov	ECU	337:157	| Governor | ECU
+thêm	QSZ13G2	cyl	6 Cylinder in Line	827:144	| Number of Cylinders | 6 Cylinder in Line
+thêm	QSZ13G2	compr	17:1	827:148	| Compression ratio | 17:1
+thêm	QSZ13G2	gov	ECU	827:153	| Speed Governor | ECU
+thêm	6LTAA95G3	cyl	6	545:158	| No. of cylinders | 6
+thêm	6LTAA95G3	compr	17.5:1	545:162	| Compression Ratio | 17.5:1
+thêm	6LTAA95G3	gov	Electric	545:165	| Governor | Electric
+thêm	6BT59G1	gov	Mechanical	186:150	| Governor | Mechanical | Electric
+thêm	SC27G830D2	cyl	12	153:149	| No. of cylinders | 12 | 6
+thêm	SC27G830D2	compr	16:1	153:153	| Compression Ratio | 16:1 | 16:1
+thêm	SC27G830D2	gov	Electric	153:156	| Governor | Electric | Electric
+thêm	YC6MK420LD20	cyl	6	654:142	| No. of cylinders | 6
+thêm	YC6MK420LD20	compr	16.6:1	654:146	| Compression Ratio | 16.6:1
+thêm	YC6MK420LD20	gov	Electric	654:149	| Governor | Electric
+thêm	403A11G1	cyl	3	460:130	| No. of Cylinders | 3
+thêm	403A11G1	gov	Mechanical	460:132	| Governor | Mechanical
+thêm	403A11G1	compr	23:1	460:135	| Compression Ratio | 23:1
+thêm	SC4H180D2	cyl	4 Cylinder	493:107	| Engine Model | SC4H180D2 | Cylinder | 4 Cylinder
+thêm	SC4H180D2	gov	Electric	493:156	| Speed Governor | Electric
+thêm	SC4H180D2	compr	17.3:1	493:160	| Compression ratio | 17.3:1
+thêm	YC6T660LD20	cyl	6	183:143	| No. of cylinders | 6 | 6
+thêm	YC6T660LD20	compr	14:1	183:147	| Compression Ratio | 14:1 | 14:1
+thêm	YC6T660LD20	gov	Electric	183:150	| Governor | Electric | Electric
+thêm	YC6T660LD20	cyl	6-Cylinder In Line	569:99	| No. Of Cylinder | 6-Cylinder In Line | Alternator Model | TIG354S400
+thêm	YC6T660LD20	gov	Electric	569:148	| Speed Governor | Electric
+thêm	YC6T660LD20	compr	18.4:1	569:152	| Compression ratio | 18.4:1
+thêm	SC7H250D2	cyl	6L	548:147	| Cyl / Arrangement | 6L
+thêm	SC7H250D2	gov	Electronic	548:150	| Speed Governor | Electronic
+thêm	SC7H250D2	cyl	6	573:150	| No. of cylinders | 6 | 6
+thêm	SC7H250D2	compr	17.3:1	573:154	| Compression Ratio | 17.3:1 | 17:1
+thêm	SC7H250D2	gov	Electric	573:157	| Governor | Electric | Electric
+thêm	SC4H160D2	cyl	4L	533:135	| | Cyl / Arrangement | 4L
+thêm	SC4H160D2	gov	Electronic	533:138	| | Speed Governor | Electronic
+thêm	SC4H160D2	cyl	4L	580:136	| Cyl / Arrangement | 4L
+thêm	SC4H160D2	gov	Electronic	580:139	| Speed Governor | Electronic
+thêm	YC6MK350LD20	cyl	6	354:144	| No. of cylinders | 6
+thêm	YC6MK350LD20	compr	16.6:1	354:148	| Compression Ratio | 16.6:1
+thêm	YC6MK350LD20	gov	Electric	354:151	| Governor | Electric
+thêm	4B39G11	cyl	4L	103:129	| Cyl / Arrangement | 4L
+thêm	4B39G11	compr	18:1	103:133	| Compression Ratio | 18:1
+thêm	4B39G11	gov	Mechanical	103:134	| Speed Governor | Mechanical
+thêm	4B39G11	cyl	4	113:129	| No. of Cylinders | 4
+thêm	4B39G11	gov	Mechanical	113:132	| Governor | Mechanical
+thêm	4B39G11	gov	Mechanical	322:137	| Governor | | Mechanical | Mechanical | Mechanical
+thêm	4B39G11	cyl	4	384:149	| No. of cylinders | 4
+thêm	4B39G11	cyl	4 Cylinder	613:154	| No. of Cylinders | 4 Cylinder
+thêm	4B39G11	compr	18 : 1	613:156	| Compression Ratio | 18 : 1
+thêm	4B39G11	gov	Electric	613:160	| governor | Electric
+thêm	4B39G11	cyl	4L	825:133	| | Cyl / Arrangement | 4L
+thêm	4B39G11	compr	16.5:1	825:137	| | Compression Ratio | 16.5:1
+thêm	4B39G11	gov	Mechanical	825:138	| | Speed Governor | Mechanical
+thêm	WP6D132E200	cyl	6	578:141	| No. of cylinders | 6
+thêm	WP6D132E200	compr	17:1	578:145	| Compression Ratio | 17:1
+thêm	MTAA11G3	cyl	6	111:143	| No. of cylinders | 6
+thêm	MTAA11G3	compr	15:1	111:147	| Compression Ratio | 15:1
+thêm	MTAA11G3	gov	Electric	111:150	| Governor | Electric
+thêm	SC8D280D2	cyl	6L	672:155	| Cyl / Arrangement | 6L
+thêm	SC8D280D2	gov	Electronic	672:158	| Speed Governor | Electronic
+thêm	YC6B180LD20	cyl	6	695:162	| No. of cylinders | 4 | 6
+thêm	YC6B180LD20	compr	18:1	695:166	| Compression Ratio | 17:1 | 18:1
+thêm	1506AE88TAG3	cyl	6	119:151	| No. of cylinders | 6
+thêm	1506AE88TAG3	compr	16:1	119:155	| Compression Ratio | 16:1
+thêm	6CTA83G1	gov	Mechanical	777:167	| Governor | Mechanical | Electric
+thêm	1206AE70TTAG3	cyl	6	739:150	| No. of cylinders | 6
+thêm	1206AE70TTAG3	compr	16:1	739:154	| Compression Ratio | 16:1
+thêm	WP6D152E200	cyl	6	780:160	| No. of cylinders | 6
+thêm	WP6D152E200	compr	17.3:1	780:164	| Compression Ratio | 17.3:1
+thêm	WP6D152E200	gov	Electric	780:167	| Governor | Electric
+thêm	WP10D238E200	cyl	6	479:142	| No. of cylinders | 6
+thêm	WP10D238E200	compr	17:1	479:146	| Compression Ratio | 17:1
+thêm	WP10D238E200	gov	Electric	479:149	| Governor | Electric
+thêm	SC25G610D2	gov	Electric	600:172	| Speed Governor | Electric
+thêm	SC25G610D2	compr	17:1	600:176	| Compression ratio | 17:1
+thêm	YC6T600LD22	cyl	6	183:143	| No. of cylinders | 6 | 6
+thêm	YC6T600LD22	compr	14:1	183:147	| Compression Ratio | 14:1 | 14:1
+thêm	YC6T600LD22	gov	Electric	183:150	| Governor | Electric | Electric
+thêm	4B39G12	cyl	4	853:148	| No. of cylinders | 4
+thêm	4B39G12	compr	18:1	853:153	| Compression Ratio | 18:1
+thêm	4B39G12	gov	Electric	853:156	| Governor | Electric
+thêm	QSNTG3	cyl	6	263:151	| No. of cylinders | 6
+thêm	QSNTG3	compr	16.7:1	263:156	| Compression Ratio | 16.7:1
+thêm	QSNTG3	gov	ECU	263:159	| Governor | ECU
+thêm	WP10D200E200	gov	Electric	851:109	| Governor | Electric | Type | Silent Generator
+thêm	WP10D200E200	cyl	6	851:148	| No. of cylinders | 6
+thêm	WP10D200E200	compr	17.3:1	851:152	| Compression Ratio | 17.3:1
+thêm	WP10D200E200	gov	Electric	851:155	| Governor | Electric
+thêm	SC12E460D2	cyl	6L	615:124	| Cyl / Arrangement | 6L
+thêm	SC12E460D2	gov	Electrical	615:127	| Speed Governor | Electrical
+thêm	WP13D385E200	cyl	6Cylinder	641:152	| No. of Cylinders | 6Cylinder
+thêm	WP13D385E200	compr	17.5:1	641:154	| Compression Ratio | 17.5:1
+thêm	WP13D385E200	gov	Electric	641:158	| governor | Electric
+thêm	WP13D385E200	cyl	6L	698:162	| Cyl / Arrangement | 6L
+thêm	WP13D385E200	gov	Electrical	698:165	| Speed Governor | Electrical
+thêm	NTA855G3	cyl	6 Cylinder	591:99	| Model | NTA855-G3 | Cylinder | 6 Cylinder
+thêm	NTA855G3	gov	Electric	591:148	| Speed Governor | Electric
+thêm	NTA855G3	compr	14:1	591:152	| Compression ratio | 14:1
+thêm	SC7H230D2	cyl	6L	144:142	| Cyl / Arrangement | 6L
+thêm	SC7H230D2	gov	Electronic	144:145	| Speed Governor | Electronic
+thêm	YC6B205LD20	cyl	6	511:142	| No. of cylinders | 6
+thêm	YC6B205LD20	compr	17.5:1	511:146	| Compression Ratio | 17.5:1
+thêm	YC6B205LD20	gov	Electric	511:149	| Governor | Electric
+thêm	1206AE70TTAG2	cyl	6	125:143	| No. of cylinders | 6
+thêm	1206AE70TTAG2	compr	15.8:1	125:147	| Compression Ratio | 15.8:1
+thêm	WP41D66E200	cyl	4	250:149	| No. of cylinders | 4
+thêm	WP41D66E200	compr	17.3:1	250:153	| Compression Ratio | 17.3:1
+thêm	WP41D66E200	gov	Electric	250:156	| Governor | Electric
+thêm	1506AE88TAG2	cyl	6 Cylinder	332:180	| No. of Cylinders | 6 Cylinder
+thêm	1506AE88TAG2	compr	16.1 : 1	332:182	| Compression Ratio | 16.1 : 1
+thêm	1506AE88TAG2	gov	Electric	332:186	| governor | Electric
+thêm	12M26D792E200	gov	Electric	546:148	| Speed Governor | Electric
+thêm	12M26D792E200	compr	15:1	546:152	| Compression ratio | 15:1
+thêm	12M33D1210E200	gov	Electric	540:126	| Governor | Electric
+thêm	12M33D1210E200	cyl	12	540:140	| Number of Cylinders | 12
+thêm	12M33D1210E200	compr	15:1	540:145	| Compression Ratio | 15:1
+thêm	WP10D320E200	cyl	6	859:177	| No. of cylinders | 6
+thêm	WP10D320E200	compr	17.3:1	859:181	| Compression Ratio | 17.3:1
+thêm	WP10D320E200	gov	Electric	859:184	| Governor | Electric
+thêm	QSZ13G10	gov	ECU	105:108	| Breaker | 1600A MCB Breaker | Governor | ECU
+thêm	QSZ13G10	cyl	6	105:154	| No. of cylinders | 6
+thêm	QSZ13G10	compr	17:1	105:158	| Compression Ratio | 17:1
+thêm	QSZ13G10	gov	ECU	105:161	| Governor | ECU
+thêm	12M26D968E200	cyl	12	508:105	| Engine Model | 12M26D968E200 | Cylinder | 12
+thêm	12M26D968E200	gov	Mechanical or electronic	508:138	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	12M26D968E200	cyl	12 Cylinder	508:148	| Cylinder | 12 Cylinder
+thêm	12M26D968E200	gov	Electric	508:155	| Speed Governor | Electric
+thêm	YC6A245LD21	cyl	6	163:141	| No. of cylinders | 6
+thêm	YC6A245LD21	compr	17.5:1	163:145	| Compression Ratio | 17.5:1
+thêm	YC6A245LD21	gov	Electric	163:148	| Governor | Electric
+thêm	WP23D33E200	cyl	4	376:149	| No. of cylinders | 4
+thêm	WP23D33E200	compr	17.3:1	376:153	| Compression Ratio | 17.3:1
+thêm	WP23D33E200	gov	Electric	376:156	| Governor | Electric
+thêm	WP23D33E200	gov	Mechanical or electronic	606:141	| Controller | Smartgen HGM6110N | Governor | Mechanical or electronic
+thêm	WP23D33E200	cyl	4 Cylinder	606:151	| Cylinder | 4 Cylinder
+thêm	WP23D33E200	gov	Electric	606:158	| Speed Governor | Electric
+thêm	WP23D33E200	cyl	4L	658:150	| Cyl / Arrangement | 4L
+thêm	WP23D33E200	gov	Electrical	658:153	| Speed Governor | Electrical
+thêm	WP23D48E200	cyl	4	559:143	| No. of cylinders | 4
+thêm	WP23D48E200	compr	17.3:1	559:147	| Compression Ratio | 17.3:1
+thêm	WP23D48E200	gov	Electric	559:150	| Governor | Electric
+thêm	WP23D25E200	cyl	4	552:148	| No. of cylinders | 4
+thêm	WP23D25E200	compr	17.3:1	552:152	| Compression Ratio | 17.3:1
+thêm	WP23D25E200	gov	Electric	552:155	| Governor | Electric
+thêm	WP23D40E200	cyl	4	632:150	| No. of cylinders | 4
+thêm	WP23D40E200	compr	17.3:1	632:154	| Compression Ratio | 17.3:1
+thêm	WP23D40E200	gov	Electric	632:157	| Governor | Electric
+thêm	BF4M1013FC	cyl	4L	143:140	| Cyl / Arrangement | 4L
+thêm	BF4M1013FC	gov	Electrical	143:143	| Speed Governor | Electrical
+thêm	WP41D80E200	cyl	4L	626:125	| | Cyl / Arrangement | 4L
+thêm	WP41D80E200	gov	Electrical	626:128	| | Speed Governor | Electrical
+thêm	BF4M2012	gov	Electric	330:157	| Speed Governor | Electric
+thêm	BF4M2012	compr	18.4:1	330:161	| Compression ratio | 18.4:1
+thêm	1206AE70TTAG1	cyl	6	115:153	| No. of cylinders | 6
+thêm	1206AE70TTAG1	compr	18:1	115:157	| Compression Ratio | 18:1
+thêm	1206AE70TTAG1	compr	15.8:1	762:150	| Compression Ratio | 16:1 | 15.8:1
+thêm	BF6M1013FCG3	cyl	6L	694:130	| Cyl / Arrangement | 6L
+thêm	BF6M1013FCG3	gov	Electrical	694:133	| Speed Governor | Electrical
+thêm	WP13D440E310	cyl	6	491:98	| Engine Model | WP13D440E310 | Cylinder | 6
+thêm	WP13D440E310	gov	Mechanical or electronic	491:131	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	WP13D440E310	gov	Electric	491:148	| Speed Governor | Electric
+thêm	4BTA39G13	cyl	4	107:139	| No. of cylinders | 4
+thêm	4BTA39G13	compr	17.5:1	107:143	| Compression Ratio | 17.5:1
+thêm	4BTA39G13	gov	Electric	107:146	| Governor | Electric
+thêm	4BTA39G13	compr	17.3:1	379:146	| Compression Ratio | 17.3:1
+thêm	WP13D405E200	cyl	6L	255:164	| Cyl / Arrangement | 6L
+thêm	WP13D405E200	gov	Electrical	255:167	| Speed Governor | Electrical
+thêm	WP13D405E200	cyl	6	705:139	| Cylinder No. | 6
+thêm	YC6MK450D30	cyl	6 Cylinder in Line	525:144	| Number of Cylinders | 6 Cylinder in Line
+thêm	YC6MK450D30	compr	17.5:1	525:148	| Compression ratio | 17.5:1
+thêm	YC6MK450D30	gov	Electrical	525:153	| Speed Governor | Electrical
+thêm	BF8M1015CPLAG5	cyl	8	567:145	| No. of cylinders | 8 | 12
+thêm	BF8M1015CPLAG5	gov	Electric	567:152	| Governor | Electric | Electric
+thêm	YD480D	cyl	4L	238:137	| Cyl / Arrangement | 4L
+thêm	YD480D	gov	Mechanical	238:140	| Speed Governor | Mechanical
+thêm	YD480D	cyl	4	267:143	| No. of cylinders | 4 | 4
+thêm	YD480D	compr	18:1	267:147	| Compression Ratio | 18:1 | 18:1
+thêm	YD480D	gov	Mechanical	267:150	| Governor | Mechanical | Mechanical
+thêm	YD480D	cyl	4 Cylinder	301:155	| No. of Cylinders | 4 Cylinder
+thêm	YD480D	compr	18: 1	301:157	| Compression Ratio | 18: 1
+thêm	YD480D	gov	MECH or Electric	301:161	| governor | MECH or Electric
+thêm	YD480D	cyl	4 Cylinder in Line	458:148	| Number of Cylinders | 4 Cylinder in Line
+thêm	YD480D	compr	18:1	458:152	| Compression ratio | 18:1
+thêm	YD480D	gov	MECH or Electrical	458:157	| Speed Governor | MECH or Electrical
+thêm	YND485D	cyl	4	267:143	| No. of cylinders | 4 | 4
+thêm	YND485D	compr	18:1	267:147	| Compression Ratio | 18:1 | 18:1
+thêm	YND485D	gov	Mechanical	267:150	| Governor | Mechanical | Mechanical
+thêm	YND485D	cyl	4 Cylinder	302:168	| No. of Cylinders | 4 Cylinder
+thêm	YND485D	compr	18 : 1	302:170	| Compression Ratio | 18 : 1
+thêm	YND485D	gov	Electric	302:174	| governor | Electric
+thêm	YND485D	cyl	4	382:145	| No. of cylinders | 4
+thêm	YND485D	compr	18:1	382:149	| Compression Ratio | 18:1
+thêm	WP41D100E200	cyl	4	175:150	| No. of cylinders | 4
+thêm	WP41D100E200	compr	18.23:1	175:154	| Compression Ratio | 18.23:1
+thêm	WP41D100E200	gov	Electric	175:157	| Governor | Electric
+thêm	WP41D100E200	cyl	4L	664:159	| Cyl / Arrangement | 4L
+thêm	WP41D100E200	gov	Electrical	664:162	| Speed Governor | Electrical
+thêm	WP13D490E310	cyl	6 Cylinder	295:106	| Engine Model | WP13D490E310 | Engine Cylinder | 6 Cylinder
+thêm	WP13D490E310	gov	Electric	295:153	| Speed Governor | Electric
+thêm	WP13D490E310	compr	17:1	295:157	| Compression ratio | 17:1
+thêm	YD385D	cyl	3	131:152	| No. of cylinders | 3 | 3
+thêm	YD385D	compr	17.3:1	131:156	| Compression Ratio | 18:1 | 17.3:1
+thêm	YD385D	gov	Mechanical	131:159	| Governor | Mechanical | Mechanical
+thêm	YD385D	cyl	3L	402:142	| Cyl / Arrangement | 3L
+thêm	YD385D	gov	Mechanical	402:145	| Speed Governor | Mechanical
+thêm	6KTAA25G311	cyl	6-Cylinder	327:100	| Cylinder | 6-Cylinder | Max Power Of Engine | 800kW
+thêm	6KTAA25G311	gov	ECU	327:148	| Speed Governor | ECU
+thêm	6KTAA25G311	compr	18:1	327:152	| Compression ratio | 18:1
+thêm	BF8M1015CLAG1A	cyl	8	523:146	| No. of cylinders | 8
+thêm	BF8M1015CLAG1A	compr	16.5:1	523:150	| Compression Ratio | 16.5:1
+thêm	BF8M1015CLAG1A	gov	Electric	523:153	| Governor | Electric
+thêm	YSD490D	cyl	4L	132:131	| Cyl / Arrangement | 4L
+thêm	YSD490D	gov	Mechanical	132:134	| Speed Governor | Mechanical
+thêm	YSD490D	cyl	4 Cylinder	166:154	| No. of Cylinders | 4 Cylinder
+thêm	YSD490D	cyl	4 Cylinder in Line	305:140	| Number of Cylinders | 4 Cylinder in Line
+thêm	YSD490D	compr	18:1	305:144	| Compression ratio | 18:1
+thêm	YSD490D	gov	MECH or Electrical	305:149	| Speed Governor | MECH or Electrical
+thêm	YSD490D	cyl	4	342:148	| No. of cylinders | 4
+thêm	YSD490D	compr	18:1	342:152	| Compression Ratio | 18:1
+thêm	YSD490D	gov	Mechanical	342:155	| Governor | Mechanical
+thêm	YSD490D	cyl	4	470:153	| No. of cylinders | 4 | 4
+thêm	YSD490D	compr	18:1	470:157	| Compression Ratio | 18:1 | 18:1
+thêm	YSD490D	gov	Mechanical	470:160	| Governor | Mechanical | Mechanical
+thêm	Y4105ZLD	cyl	4L	133:146	| Cyl / Arrangement | 4L
+thêm	Y4105ZLD	gov	Electric	133:149	| Speed Governor | Electric
+thêm	Y4105ZLD	gov	Mechanical or electronic	217:130	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	Y4105ZLD	cyl	4 Cylinder	217:140	| Cylinder | 4 Cylinder
+thêm	Y4105ZLD	cyl	4 Cylinder in Line	252:139	| Number of Cylinders | 4 Cylinder in Line
+thêm	Y4105ZLD	gov	Electrical	252:148	| Speed Governor | Electrical
+thêm	Y4102D	cyl	4	127:155	| No. of cylinders | 4 | 4
+thêm	Y4102D	compr	18:1	127:159	| Compression Ratio | 18:1 | 18:1
+thêm	Y4102D	gov	Mechanical	127:162	| Governor | Mechanical | Mechanical
+thêm	Y4102D	gov	Mechanical or electronic	249:139	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	YC6MJ500LD21	cyl	6-Cylinder	574:105	| Engine Model | Yuchai YC6MJ500L-D21 | No Of Cylinder | 6-Cylinder
+thêm	YC6MJ500LD21	cyl	6Cylinder	574:171	| No. of Cylinders | 6Cylinder
+thêm	YC6MJ500LD21	compr	17.5:1	574:173	| Compression Ratio | 17.5:1
+thêm	YC6MJ500LD21	gov	Electric	574:177	| governor | Electric
+thêm	WP6D167E200	cyl	6	417:148	| No. of cylinders | 6
+thêm	WP6D167E200	compr	17:1	417:152	| Compression Ratio | 17:1
+thêm	WP6D167E200	gov	Electric	417:155	| Governor | Electric
+thêm	YD380D	cyl	3	131:152	| No. of cylinders | 3 | 3
+thêm	YD380D	compr	18:1	131:156	| Compression Ratio | 18:1 | 17.3:1
+thêm	YD380D	gov	Mechanical	131:159	| Governor | Mechanical | Mechanical
+thêm	Y4100D	cyl	4L	225:131	| Cyl / Arrangement | 4L
+thêm	Y4100D	gov	Mechanical	225:134	| Speed Governor | Mechanical
+thêm	Y4100D	cyl	4	349:148	| No. of cylinders | 4 | 4
+thêm	Y4100D	compr	18:1	349:152	| Compression Ratio | 18:1 | 18:1
+thêm	Y4100D	gov	Mechanical	349:155	| Governor | Mechanical | Mechanical
+thêm	Y4100D	cyl	4 Cylinder	444:157	| No. of Cylinders | 4 Cylinder
+thêm	6KTAA25G39	cyl	6	153:149	| No. of cylinders | 12 | 6
+thêm	6KTAA25G39	compr	16:1	153:153	| Compression Ratio | 16:1 | 16:1
+thêm	6KTAA25G39	gov	Electric	153:156	| Governor | Electric | Electric
+thêm	6KTAA25G39	cyl	6	176:100	| Engine Model | 6KTAA25-G39 | Cylinder | 6
+thêm	6KTAA25G39	cyl	6	176:141	| No. of cylinders | 6
+thêm	6KTAA25G39	compr	16:1	176:145	| Compression Ratio | 16:1
+thêm	6KTAA25G39	gov	Electric	176:148	| Governor | Electric
+thêm	YC4A180LD20	cyl	4 Cylinder	543:107	| Engine Cylinder | 4 Cylinder | Genset Output | 100kW / 110kW
+thêm	YC4A180LD20	gov	Mechanical or electronic	543:140	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	YC4A180LD20	cyl	4 Cylinder	543:150	| Cylinder | 4 Cylinder
+thêm	YC4A180LD20	gov	Electric	543:157	| Speed Governor | Electric
+thêm	YC4A180LD20	cyl	4	695:162	| No. of cylinders | 4 | 6
+thêm	YC4A180LD20	compr	17:1	695:166	| Compression Ratio | 17:1 | 18:1
+thêm	YC4A180LD20	gov	Electric	695:169	| Governor | Electric | MECH
+thêm	Y4105D	cyl	4	127:155	| No. of cylinders | 4 | 4
+thêm	Y4105D	compr	18:1	127:159	| Compression Ratio | 18:1 | 18:1
+thêm	Y4105D	gov	Mechanical	127:162	| Governor | Mechanical | Mechanical
+thêm	Y4105D	cyl	4	130:150	| No. of cylinders | 4
+thêm	Y4105D	compr	17.3:1	130:154	| Compression Ratio | 17.3:1
+thêm	Y4105D	gov	Mechanical or electronic	294:137	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	Y4105D	cyl	4 Cylinder	294:147	| Cylinder | 4 Cylinder
+thêm	Y495D	cyl	4 Cylinder	237:178	| No. of Cylinders | 4 Cylinder
+thêm	Y495D	cyl	4	349:148	| No. of cylinders | 4 | 4
+thêm	Y495D	compr	18:1	349:152	| Compression Ratio | 18:1 | 18:1
+thêm	Y495D	gov	Mechanical	349:155	| Governor | Mechanical | Mechanical
+thêm	YD4EZLD	cyl	4	207:140	| No. of cylinders | 4 | 4
+thêm	YD4EZLD	compr	18:1	207:144	| Compression Ratio | 18:1 | 18:1
+thêm	YD4EZLD	gov	Electric	207:147	| Governor | Electric | Electric
+thêm	YD4EZLD	cyl	4	298:151	| No. of cylinders | 4
+thêm	YD4EZLD	compr	17:1	298:155	| Compression Ratio | 17:1
+thêm	YD4EZLD	gov	Mech or Electric	298:158	| Governor | Mech or Electric
+thêm	YD4EZLD	cyl	4 Cylinder in Line	312:139	| Number of Cylinders | 4 Cylinder in Line
+thêm	YD4EZLD	gov	Electrical	312:148	| Speed Governor | Electrical
+thêm	6KTAA25G321	cyl	6	215:162	| No. of cylinders | 6
+thêm	6KTAA25G321	compr	18:1	215:166	| Compression Ratio | 18:1
+thêm	6KTAA25G321	gov	Electric	215:169	| Governor | Electric
+thêm	Y4102ZLD	cyl	4L	192:136	| Cyl / Arrangement | 4L
+thêm	Y4102ZLD	gov	Mechanical	192:139	| Speed Governor | Mechanical
+thêm	Y4102ZLD	gov	MECH OR Electric	203:163	| Speed Governor | MECH OR Electric
+thêm	Y4102ZLD	compr	18.4:1	203:167	| Compression ratio | 18.4:1
+thêm	Y4102ZLD	cyl	4	484:144	| No. of cylinders | 4 | 4
+thêm	Y4102ZLD	compr	18:1	484:148	| Compression Ratio | 18:1 | 18:1
+thêm	Y4102ZLD	gov	Mechanical	484:151	| Governor | Mechanical | Mechanical
+thêm	KTA50G15X	cyl	16 Cylinder	636:106	| Cylinder | 16 Cylinder | Canopy | 40ft Conatainer
+thêm	KTA50G15X	cyl	16	636:172	| No. of cylinders | 16
+thêm	KTA50G15X	compr	14.5:1	636:176	| Compression Ratio | 14.5:1
+thêm	KTA50G15X	gov	Electric	636:179	| Governor | Electric
+thêm	YC6A245LD20	cyl	6	438:98	| Cylinder Number | 6 | Genset Rate Output | 150kW / 188kVA
+thêm	YC6A245LD20	gov	Electric	438:140	| Governor | Electric
+thêm	YC6A245LD20	cyl	4	438:151	| Cylinder No. | 4
+thêm	4M06G50/5	cyl	4 Cylinder in Line	439:144	| Number of Cylinders | 4 Cylinder in Line
+thêm	4M06G50/5	compr	17.5:1	439:148	| Compression ratio | 17.5:1
+thêm	4M06G50/5	gov	MECH or Electrical	439:153	| Speed Governor | MECH or Electrical
+thêm	HC12V132ZLLAG1A	cyl	12	567:145	| No. of cylinders | 8 | 12
+thêm	HC12V132ZLLAG1A	gov	Electric	567:152	| Governor | Electric | Electric
+thêm	YC4D100ZD20	cyl	4 Cylinder in Line	419:155	| Number of Cylinders | 4 Cylinder in Line
+thêm	YC4D100ZD20	compr	17.5:1	419:159	| Compression ratio | 17.5:1
+thêm	YC4D100ZD20	gov	Electrical	419:164	| Speed Governor | Electrical
+thêm	YC4D80ZD20	cyl	4 Cylinder in Line	554:139	| Number of Cylinders | 4 Cylinder in Line
+thêm	YC4D80ZD20	compr	17.5:1	554:143	| Compression ratio | 17.5:1
+thêm	YC4D80ZD20	gov	Electrical	554:148	| Speed Governor | Electrical
+thêm	2206AE13TAG6	gov	Electric	544:153	| Speed Governor | Electric
+thêm	2206AE13TAG6	compr	16.3:1	544:157	| Compression ratio | 16.3:1
+thêm	YC4D65D20	cyl	4 Cylinder in Line	629:142	| Number of Cylinders | 4 Cylinder in Line
+thêm	YC4D65D20	compr	17.5:1	629:146	| Compression ratio | 17.5:1
+thêm	YC4D65D20	gov	Electrical	629:151	| Speed Governor | Electrical
+thêm	YC6MK420LD21	cyl	6 Cylinder in Line	562:146	| Number of Cylinders | 6 Cylinder in Line
+thêm	YC6MK420LD21	compr	17.5:1	562:150	| Compression ratio | 17.5:1
+thêm	YC6MK420LD21	gov	Electrical	562:155	| Speed Governor | Electrical
+thêm	BF6M1013EC	cyl	6 Cylinder	509:157	| No. of Cylinders | 6 Cylinder
+thêm	BF6M1013EC	compr	18:1	509:159	| Compression Ratio | 18:1
+thêm	BF6M1013EC	gov	ELECTRIC	509:163	| governor | ELECTRIC
+thêm	YC6B130ZD20	gov	Electric	686:156	| Speed Governor | Electric
+thêm	YC6B130ZD20	compr	17.5:1	686:160	| Compression ratio | 17.5:1
+thêm	YC6B210LD20	gov	Electric	257:131	| Governor | Electric
+thêm	YC6B210LD20	cyl	6	257:144	| Number of Cylinders | 6
+thêm	YC6B210LD20	compr	17:1	257:149	| Compression Ratio | 17:1
+thêm	6M11G150/5	cyl	6 Cylinder in Line	147:143	| Number of Cylinders | 6 Cylinder in Line
+thêm	6M11G150/5	compr	17.5:1	147:147	| Compression ratio | 17.5:1
+thêm	6M11G150/5	gov	Electrical	147:152	| Speed Governor | Electrical
+thêm	YC6MK360LD20	cyl	6	581:159	| No. of cylinders | 6
+thêm	YC6MK360LD20	compr	17.3:1	581:163	| Compression Ratio | 17.3:1
+thêm	YC6MK360LD20	gov	Electric	581:166	| Governor | Electric
+thêm	YC6B160ZD20	gov	Mechanical or electronic	534:133	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	YC6B160ZD20	cyl	6 Cylinder	534:143	| Cylinder | 6 Cylinder
+thêm	YC6B160ZD20	gov	Electric	534:150	| Speed Governor | Electric
+thêm	SC10E380D2	cyl	6	573:150	| No. of cylinders | 6 | 6
+thêm	SC10E380D2	compr	17:1	573:154	| Compression Ratio | 17.3:1 | 17:1
+thêm	SC10E380D2	gov	Electric	573:157	| Governor | Electric | Electric
+thêm	Y4102ZD	cyl	4L	173:137	| Cyl / Arrangement | 4L
+thêm	Y4102ZD	gov	Mechanical	173:140	| Speed Governor | Mechanical
+thêm	Y4102ZD	gov	Mechanical or electronic	241:140	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	Y4102ZD	cyl	4 Cylinder	241:150	| Cylinder | 4 Cylinder
+thêm	Y4102ZD	cyl	4	273:141	| No. of cylinders | 4
+thêm	Y4102ZD	compr	18:1	273:145	| Compression Ratio | 18:1
+thêm	Y4102ZD	gov	Mechanical	273:148	| Governor | Mechanical
+thêm	Y4102ZD	cyl	4	484:144	| No. of cylinders | 4 | 4
+thêm	Y4102ZD	compr	18:1	484:148	| Compression Ratio | 18:1 | 18:1
+thêm	Y4102ZD	gov	Mechanical	484:151	| Governor | Mechanical | Mechanical
+thêm	4DW8123D	cyl	4L	440:136	| Cyl / Arrangement | 4L
+thêm	4DW8123D	gov	Mechanical	440:139	| Speed Governor | Mechanical
+thêm	K4100D	cyl	4	260:146	| No. of cylinders | 4
+thêm	K4100D	compr	19:1	260:150	| Compression Ratio | 19:1
+thêm	K4100D	cyl	4L	355:142	| Cyl / Arrangement | 4L
+thêm	K4100D	gov	Mechanical	355:145	| Speed Governor | Mechanical
+thêm	BF6M1013ECG1	gov	Electric	450:153	| Speed Governor | Electric
+thêm	BF6M1013ECG1	compr	19:1	450:157	| Compression ratio | 19:1
+thêm	BF6M1013ECG1	gov	Mechanical or electronic	652:140	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	4ZTAA41G21	gov	Mechanical or electronic	648:143	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	4ZTAA41G21	cyl	4 Cylinder	648:153	| Cylinder | 4 Cylinder
+thêm	4ZTAA41G21	gov	Electric	648:160	| Speed Governor | Electric
+thêm	WP23D47E201	gov	ELECTRIC	464:130	| Governor | ELECTRIC
+thêm	WP23D47E201	cyl	4	464:144	| Number of Cylinders | 4
+thêm	WP23D47E201	compr	17:1	464:149	| Compression Ratio | 17:1
+thêm	WP10D200E201	cyl	6	752:136	| No. of cylinders | 6
+thêm	WP10D200E201	compr	18:1	752:140	| Compression Ratio | 18:1
+thêm	WP10D200E201	gov	Electric	752:143	| Governor | Electric
+thêm	BF4M1013ECG2	cyl	4 Cylinder	297:106	| Engine | BF4M1013EC G2 | Cylinder | 4 Cylinder
+thêm	BF4M1013ECG2	cyl	6	297:152	| No. of cylinders | 6
+thêm	BF4M1013ECG2	compr	19:1	297:157	| Compression Ratio | 19:1
+thêm	BF4M1013ECG2	gov	Electric	297:160	| Governor | Electric
+thêm	BF4M1013ECG2	cyl	4	560:144	| Number of Cylinders | 4
+thêm	R6105AZLD	cyl	6L	271:151	| Cyl / Arrangement | 6L
+thêm	R6105AZLD	gov	Mechanical	271:154	| Speed Governor | Mechanical
+thêm	WP41D80E201	cyl	4	197:142	| No. of cylinders | 4
+thêm	WP41D80E201	compr	16:1	197:146	| Compression Ratio | 16:1
+thêm	WP41D80E201	gov	Electric	197:149	| Governor | Electric
+thêm	4M10G110/5	cyl	4 Cylinder in Line	467:145	| Number of Cylinders | 4 Cylinder in Line
+thêm	4M10G110/5	compr	17.5:1	467:149	| Compression ratio | 17.5:1
+thêm	4M10G110/5	gov	MECH or Electrical	467:154	| Speed Governor | MECH or Electrical
+thêm	4M06G20/5	cyl	4 Cylinder in Line	216:145	| Number of Cylinders | 4 Cylinder in Line
+thêm	4M06G20/5	compr	17.5:1	216:149	| Compression ratio | 17.5:1
+thêm	4M06G20/5	gov	MECH or Electrical	216:154	| Speed Governor | MECH or Electrical
+thêm	4M06G44/5	cyl	4 Cylinder in Line	178:151	| Number of Cylinders | 4 Cylinder in Line
+thêm	4M06G44/5	compr	17.5:1	178:155	| Compression ratio | 17.5:1
+thêm	4M06G44/5	gov	MECH or Electrical	178:160	| Speed Governor | MECH or Electrical
+thêm	SC7H205D2	cyl	6	666:146	| No. of cylinders | 6
+thêm	SC7H205D2	compr	17.3:1	666:150	| Compression Ratio | 17.3:1
+thêm	SC7H205D2	gov	Electric	666:153	| Governor | Electric
+thêm	4M10G88/5	gov	Electric	526:118	| Governor | Electric
+thêm	4M10G88/5	cyl	4	526:129	| Cylinder No. | 4
+thêm	6KTAA25G320	cyl	6-Cylinder	328:99	| Engine Cylinder | 6-Cylinder | Genset Output | Standby 1000kVA / 800kW
+thêm	6KTAA25G320	gov	ECU	328:151	| Speed Governor | ECU
+thêm	6KTAA25G320	compr	18.4:1	328:155	| Compression ratio | 18.4:1
+thêm	QSNTG6	cyl	6 CYLINDER	223:97	| Number Of Cylinders | 6 CYLINDER | Voltage Regulation | AVR
+thêm	QSNTG6	gov	Electric	223:98	| Voltage Range | 220-440V | Speed Governor | Electric
+thêm	QSNTG6	cyl	6	223:143	| No. of cylinders | 6
+thêm	QSNTG6	gov	ECU	223:150	| Governor | ECU
+thêm	Y4110ZLD	cyl	4 Cylinder in Line	177:148	| Number of Cylinders | 4 Cylinder in Line
+thêm	Y4110ZLD	gov	Electrical	177:157	| Speed Governor | Electrical
+thêm	Y4110ZLD	cyl	4	207:140	| No. of cylinders | 4 | 4
+thêm	Y4110ZLD	compr	18:1	207:144	| Compression Ratio | 18:1 | 18:1
+thêm	Y4110ZLD	gov	Electric	207:147	| Governor | Electric | Electric
+thêm	Y4110ZLD	cyl	4	235:152	| No. of cylinders | 4
+thêm	Y4110ZLD	compr	18:1	235:156	| Compression Ratio | 18:1
+thêm	Y4110ZLD	gov	Electric	235:159	| Governor | Electric
+thêm	Y4110ZLD	gov	Electric	268:107	| Prime Power | 64kW / 80kVA | Governor | Electric
+thêm	BF6M1013ECG2	cyl	6	375:150	| No. of cylinders | 6
+thêm	BF6M1013ECG2	compr	19:1	375:154	| Compression Ratio | 19:1
+thêm	BF6M1013ECG2	gov	Electric (EMR)	375:157	| Governor | Electric (EMR)
+thêm	BF4M1013ECG1	cyl	4 Cylinder in Line	659:145	| Number of Cylinders | 4 Cylinder in Line
+thêm	BF4M1013ECG1	compr	19:1	659:149	| Compression ratio | 19:1
+thêm	BF4M1013ECG1	gov	Electrical	659:154	| Speed Governor | Electrical
+thêm	BF4M1013ECG1	cyl	4L	720:138	| Cyl / Arrangement | 4L
+thêm	Y490D	cyl	4	128:152	| No. of cylinders | 4
+thêm	Y490D	compr	18:1	128:156	| Compression Ratio | 18:1
+thêm	Y490D	cyl	4	180:135	| Number of Cylinders | 4
+thêm	Y490D	cyl	4 Cylinder In Line	306:107	| Engine Power | 28kW | Cylinder Of Engine | 4 Cylinder In Line
+thêm	Y490D	cyl	4 Cylinder in Line	306:147	| Number of Cylinders | 4 Cylinder in Line
+thêm	Y490D	compr	18:1	306:151	| Compression ratio | 18:1
+thêm	Y490D	gov	MECH or Electrical	306:156	| Speed Governor | MECH or Electrical
+thêm	BFM3C	cyl	4L	157:137	| Cyl / Arrangement | 4L
+thêm	BFM3C	gov	Mechanical	157:140	| Speed Governor | Mechanical
+thêm	BFM3C	cyl	4	480:146	| No. of cylinders | 4
+thêm	BFM3C	compr	18.5:1	480:150	| Compression Ratio | 18.5:1
+thêm	BFM3C	gov	Electric (GAC)	480:153	| Governor | Electric (GAC)
+thêm	JE493DB04	cyl	4 Cylinder in Line	287:150	| Number of Cylinders | 4 Cylinder in Line
+thêm	JE493DB04	gov	MECH or Electrical	287:159	| Speed Governor | MECH or Electrical
+thêm	BF4M2012C	gov	Electric	532:152	| Speed Governor | Electric
+thêm	BF4M2012C	compr	18.1:1	532:156	| Compression ratio | 18.1:1
+thêm	SC4H140D2	cyl	4L	542:140	| Cyl / Arrangement | 4L
+thêm	SC4H140D2	gov	Electronic	542:143	| Speed Governor | Electronic
+thêm	SC4H140D2	cyl	4	680:146	| No. of cylinders | 4
+thêm	SC4H140D2	compr	17.3:1	680:150	| Compression Ratio | 17.3:1
+thêm	SC4H140D2	gov	Electric	680:153	| Governor | Electric
+thêm	4M06G35/5	cyl	4 Cylinder in Line	288:137	| Number of Cylinders | 4 Cylinder in Line
+thêm	4M06G35/5	compr	17.5:1	288:141	| Compression ratio | 17.5:1
+thêm	4M06G35/5	gov	MECH or Electrical	288:146	| Speed Governor | MECH or Electrical
+thêm	WP23D58E201	gov	Mechanical or electronic	501:137	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	WP23D58E201	gov	Electric	501:154	| Speed Governor | Electric
+thêm	R4105ZD	cyl	4L	668:128	| Cyl / Arrangement | 4L
+thêm	R4105ZD	gov	Mechanical	668:131	| Speed Governor | Mechanical
+thêm	WP23D30E201	gov	Electric	592:107	| Prime Power | 20kW / 25kVA | Governor | Electric
+thêm	WP23D30E201	gov	Mechanical or electronic	592:141	| Controller | Smartgen HGM6110N | Governor | Mechanical or electronic
+thêm	WP23D30E201	cyl	4 Cylinder	592:151	| Cylinder | 4 Cylinder
+thêm	WP23D30E201	gov	Electric	592:158	| Speed Governor | Electric
+thêm	8M33G1000/5	cyl	8	420:142	| Cylinder No. | 8
+thêm	QSK19G13	cyl	6	159:141	| No. of cylinders | 6 | 6
+thêm	QSK19G13	compr	15:1	159:145	| Compression Ratio | 13.9:1 | 15:1
+thêm	QSK19G13	gov	Electric	159:148	| Governor | Electric | Electric
+thêm	BFM3T	cyl	4	579:148	| No. of cylinders | 4
+thêm	BFM3T	compr	18.5:1	579:153	| Compression Ratio | 18.5:1
+thêm	BFM3T	gov	Electric (GAC)	579:156	| Governor | Electric (GAC)
+thêm	4Z27G21	cyl	4	437:142	| No. of cylinders | 4
+thêm	4Z27G21	compr	18:1	437:147	| Compression Ratio | 18:1
+thêm	4Z27G21	gov	Electric	437:150	| Governor | Electric
+thêm	R6105IZLD	cyl	6L	333:143	| Cyl / Arrangement | 6L
+thêm	R6105IZLD	gov	Mechanical	333:146	| Speed Governor | Mechanical
+thêm	R6105IZLD	gov	ELECTRIC	714:125	| Governor | ELECTRIC
+thêm	R6105IZLD	cyl	6	714:138	| Number of Cylinders | 6
+thêm	R6105IZLD	compr	16:1	714:143	| Compression Ratio | 16:1
+thêm	4M10G70/5	cyl	4	495:139	| No. of cylinders | 4
+thêm	4M10G70/5	compr	17.25:1	495:143	| Compression Ratio | 17.25:1
+thêm	4M10G70/5	gov	Electric	495:146	| Governor | Electric
+thêm	WP4D100E200	cyl	4L	572:130	| | Cyl / Arrangement | 4L
+thêm	WP4D100E200	gov	Electrical	572:133	| | Speed Governor | Electrical
+thêm	4Z23G11	cyl	4 Cylinder	204:175	| No. of Cylinders | 4 Cylinder
+thêm	4Z23G11	compr	18:1	204:177	| Compression Ratio | 18:1
+thêm	4M06G25/5	cyl	4 Cylinder in Line	452:149	| Number of Cylinders | 4 Cylinder in Line
+thêm	4M06G25/5	compr	17.5:1	452:153	| Compression ratio | 17.5:1
+thêm	4M06G25/5	gov	MECH or Electrical	452:158	| Speed Governor | MECH or Electrical
+thêm	BFM3G2	cyl	4L	614:131	| Cyl / Arrangement | 4L
+thêm	BFM3G2	gov	Mechanical	614:134	| Speed Governor | Mechanical
+thêm	4Z30G11	cyl	4	380:140	| No. of cylinders | 4
+thêm	4Z30G11	compr	18:1	380:144	| Compression Ratio | 18:1
+thêm	3TNV88GGE	gov	MECH or Electric	151:156	| Speed Governor | MECH or Electric
+thêm	3TNV88GGE	compr	17.5:1	151:160	| Compression ratio | 17.5:1
+thêm	3TNV88GGE	cyl	3	171:146	| No. of cylinders | 3
+thêm	3TNV88GGE	compr	17.5:1	171:150	| Compression Ratio | 17.5:1
+thêm	4Z27G11	cyl	4 Cylinder	325:168	| No. of Cylinders | 4 Cylinder
+thêm	4Z27G11	compr	18:1	325:170	| Compression Ratio | 18:1
+thêm	JE493ZDB04	cyl	4 Cylinder in Line	514:140	| Number of Cylinders | 4 Cylinder in Line
+thêm	JE493ZDB04	gov	MECH or Electrical	514:149	| Speed Governor | MECH or Electrical
+thêm	12M26D1012E201	cyl	12	275:105	| Engine Model | 12M26D1012E201 | Cylinder | 12
+thêm	12M26D1012E201	gov	Mechanical or electronic	275:138	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	12M26D1012E201	cyl	12 Cylinder	275:148	| Cylinder | 12 Cylinder
+thêm	12M26D1012E201	gov	Electric	275:155	| Speed Governor | Electric
+thêm	YC12VTD1500D30	gov	Electric	595:130	| Governor | Electric
+thêm	YC12VTD1500D30	cyl	12	595:141	| Cylinder No. | 12
+thêm	R6105ZD	gov	MECH OR ELECTRIC	590:131	| Governor | MECH OR ELECTRIC
+thêm	R6105ZD	cyl	6	590:144	| Number of Cylinders | 6
+thêm	R6105ZD	compr	16:1	590:149	| Compression Ratio | 16:1
+thêm	R6105ZD	cyl	6L	646:137	| Cyl / Arrangement | 6L
+thêm	R6105ZD	gov	Mechanical	646:140	| Speed Governor | Mechanical
+thêm	R6105ZD	cyl	4 CYLINDER	795:128	| Number Of Cylinders: | 4 CYLINDER
+thêm	JE493ZLDB02	cyl	4 Cylinder in Line	441:165	| Number of Cylinders | 4 Cylinder in Line
+thêm	JE493ZLDB02	gov	MECH or Electrical	441:174	| Speed Governor | MECH or Electrical
+thêm	SC7H220D2	cyl	6	628:148	| No. of cylinders | 6
+thêm	SC7H220D2	compr	17.3:1	628:152	| Compression Ratio | 17.3:1
+thêm	SC7H220D2	gov	Electric	628:155	| Governor | Electric
+thêm	YC4A140LD25	cyl	4	345:148	| No. of cylinders | 4
+thêm	YC4A140LD25	compr	17.5:1	345:152	| Compression Ratio | 17.5:1
+thêm	YC4A140LD25	gov	Electric	345:155	| Governor | Electric
+thêm	JE493DB02	cyl	4 Cylinder in Line	422:163	| Number of Cylinders | 4 Cylinder in Line
+thêm	JE493DB02	gov	MECH or Electrical	422:172	| Speed Governor | MECH or Electrical
+thêm	YC4D60D25	cyl	4	667:144	| No. of cylinders | 4
+thêm	YC4D60D25	compr	17.3:1	667:148	| Compression Ratio | 17.3:1
+thêm	YC4D60D25	gov	Electric	667:151	| Governor | Electric
+thêm	YC4D60D25	compr	17.5:1	758:159	| Compression Ratio | 17.5:1
+thêm	YND490D	cyl	4	149:148	| No. of cylinders | 4
+thêm	YND490D	compr	18:1	149:152	| Compression Ratio | 18:1
+thêm	YND490D	cyl	4 Cylinder in Line	242:148	| Number of Cylinders | 4 Cylinder in Line
+thêm	YND490D	compr	18:1	242:152	| Compression ratio | 18:1
+thêm	YND490D	gov	MECH or Electrical	242:157	| Speed Governor | MECH or Electrical
+thêm	YND490D	cyl	4	470:153	| No. of cylinders | 4 | 4
+thêm	YND490D	compr	18:1	470:157	| Compression Ratio | 18:1 | 18:1
+thêm	YND490D	gov	Mechanical	470:160	| Governor | Mechanical | Mechanical
+thêm	K4100ZD	cyl	4L	618:129	| Cyl / Arrangement | 4L
+thêm	K4100ZD	gov	Mechanical	618:132	| Speed Governor | Mechanical
+thêm	KTA50G8E	gov	Electric	521:146	| Speed Governor | Electric
+thêm	KTA50G8E	compr	14.7:1	521:150	| Compression ratio | 14.7:1
+thêm	4ZTAA41G31	gov	Mechanical or electronic	502:141	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	4ZTAA41G31	cyl	4 Cylinder	502:151	| Cylinder | 4 Cylinder
+thêm	4ZTAA41G31	gov	Electric	502:158	| Speed Governor | Electric
+thêm	JE493DB03	gov	MECH or Electric	505:154	| Speed Governor | MECH or Electric
+thêm	JE493DB03	compr	18.2:1	505:158	| Compression ratio | 18.2:1
+thêm	JE493DB01	gov	MECH or Electric	290:148	| Speed Governor | MECH or Electric
+thêm	JE493DB01	compr	18.2:1	290:152	| Compression ratio | 18.2:1
+thêm	F4L912	cyl	4 Cylinder	272:106	| No. Of Cylinder | 4 Cylinder | Engine Power | 32kW
+thêm	F4L912	cyl	4 Cylinder in Line	272:151	| Number of Cylinders | 4 Cylinder in Line
+thêm	F4L912	compr	17.5:1	272:155	| Compression ratio | 17.5:1
+thêm	F4L912	gov	MECH or Electrical	272:160	| Speed Governor | MECH or Electrical
+thêm	JE493ZLDB01	gov	Mechanical or electronic	398:146	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	JE493ZLDB01	cyl	4 Cylinder	398:156	| Cylinder | 4 Cylinder
+thêm	JE493ZDB03	gov	Mechanical or electronic	219:148	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	JE493ZDB03	cyl	4 Cylinder	219:158	| Cylinder | 4 Cylinder
+thêm	WP23D41E201	cyl	4	435:145	| No. of cylinders | 4
+thêm	WP23D41E201	compr	17.3:1	435:149	| Compression Ratio | 17.3:1
+thêm	WP23D41E201	gov	Electric	435:152	| Governor | Electric
+thêm	YC4A100ZD25	cyl	4	137:155	| No. of cylinders | 4
+thêm	YC4A100ZD25	compr	17:1	137:159	| Compression Ratio | 17:1
+thêm	YC4A100ZD25	gov	Electric	137:162	| Governor | Electric
+thêm	F3L912	cyl	3 Cylinder	341:106	| No. Of Cylinder | 3 Cylinder | Engine Power | 24kW
+thêm	F3L912	cyl	3 Cylinder in Line	341:148	| Number of Cylinders | 3 Cylinder in Line
+thêm	F3L912	compr	17:1	341:152	| Compression ratio | 17:1
+thêm	F3L912	gov	MECH or Electrical	341:157	| Speed Governor | MECH or Electrical
+thêm	4Z23G12	compr	18:1	568:155	| Compression Ratio | 18:1 | 18:1
+thêm	12GTAA27G34	cyl	12-Cylinder	326:106	| Engine Model | 12GTAA27-G34 | No Of Cylinder | 12-Cylinder
+thêm	12GTAA27G34	gov	ECU	326:180	| Speed Governor | ECU
+thêm	12GTAA27G34	compr	18.4:1	326:184	| Compression ratio | 18.4:1
+thêm	F2L912	cyl	2	351:143	| No. of cylinders | 2
+thêm	F2L912	compr	17:1	351:147	| Compression Ratio | 17:1
+thêm	4Z27G12	cyl	4	353:143	| No. of cylinders | 4
+thêm	4Z27G12	compr	18:1	353:148	| Compression Ratio | 18:1
+thêm	4Z27G12	gov	Electric	353:151	| Governor | Electric
+thêm	4Z27G12	compr	18:1	568:155	| Compression Ratio | 18:1 | 18:1
+thêm	4Z30G12	gov	Electric	642:126	| Governor | Electric
+thêm	YCA08350D30	cyl	6	292:152	| No. of cylinders | 6
+thêm	YCA08350D30	compr	16:1	292:156	| Compression Ratio | 16:1
+thêm	N4105ZDS	cyl	4	745:149	| No. of cylinders | 4
+thêm	N4105ZDS	compr	17:1	745:153	| Compression Ratio | 17:1
+thêm	4RT5588D	cyl	4	211:159	| No. of cylinders | 4
+thêm	4RT5588D	compr	17:1	211:163	| Compression Ratio | 17:1
+thêm	N4105ZLDS	cyl	4	748:139	| No. of cylinders | 4
+thêm	N4105ZLDS	compr	17:1	748:143	| Compression Ratio | 17:1
+thêm	4DW9239DHMS20W	gov	MECH OR Electric	504:151	| Speed Governor | MECH OR Electric
+thêm	4DW9239DHMS20W	compr	17:1	504:155	| Compression ratio | 17:1
+thêm	N4100DS30	cyl	4	174:158	| No. of cylinders | 4
+thêm	N4100DS30	compr	17:1	174:162	| Compression Ratio | 17:1
+thêm	4RT55110D	cyl	4	220:142	| No. of cylinders | 4
+thêm	4RT55110D	compr	17:1	220:146	| Compression Ratio | 17:1
+thêm	6RT80132D	cyl	4	185:139	| No. of cylinders | 4
+thêm	6RT80132D	compr	17:1	185:143	| Compression Ratio | 17:1
+thêm	6RT80132D	cyl	6L	224:136	| Cyl / Arrangement | 6L
+thêm	6RT80132D	gov	Mechanical	224:139	| Speed Governor | Mechanical
+thêm	6RT80132D	compr	17:1	703:157	| Compression ratio | 17:1
+thêm	3Z11G42	gov	Mechanical or electronic	608:141	| Controller | ComAp AMF 8 | Governor | Mechanical or electronic
+thêm	3Z11G42	cyl	3 Cylinder	608:151	| Cylinder | 3 Cylinder
+thêm	3Z11G42	gov	Electric	608:158	| Speed Governor | Electric
+thêm	4DX2378DHMS20W	cyl	6 Cylinder in Line	588:148	| Number of Cylinders | 6 Cylinder in Line
+thêm	4DX2378DHMS20W	compr	17:1	588:152	| Compression ratio | 17:1
+thêm	4DX2378DHMS20W	gov	MECH or Electrical	588:157	| Speed Governor | MECH or Electrical
+thêm	CA6DM3J48D	cyl	6	148:137	| Cylinder No. | 6
+thêm	4YT2320D	cyl	4	155:159	| No. of cylinders | 4
+thêm	4YT2320D	compr	18:1	155:163	| Compression Ratio | 18:1
+thêm	4YT2320D	cyl	6 Cylinder	597:174	| No. of Cylinders | 6 Cylinder
+thêm	4YT2320D	compr	18 : 1	597:176	| Compression Ratio | 18 : 1
+thêm	4YT2320D	gov	Electric	597:180	| governor | Electric
+thêm	4YT2320D	cyl	4 Cylinder	723:173	| No. of Cylinders | 4 Cylinder
+thêm	LR4B5D	gov	Mechanical or electronic	248:142	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	LR4B5D	cyl	4 Cylinder	248:152	| Cylinder | 4 Cylinder
+thêm	LR4B5D	gov	Electric	248:159	| Speed Governor | Electric
+thêm	N4105ZLD	gov	Mechanical or electronic	520:140	| Controller | 6110U | Governor | Mechanical or electronic
+thêm	N4105ZLD	cyl	4 Cylinder	520:150	| Cylinder | 4 Cylinder
+thêm	N4105ZLD	gov	Electric	520:157	| Speed Governor | Electric
+thêm	N4105DS38	cyl	4	488:147	| No. of cylinders | 4
+thêm	N4105DS38	compr	17:1	488:151	| Compression Ratio | 17:1
+thêm	R6105ZDS	cyl	4	640:156	| No. of cylinders | 4
+thêm	R6105ZDS	compr	17:1	640:160	| Compression Ratio | 17:1
+thêm	3ZT11G42	cyl	3 Cylinder	524:99	| No Of Cylinder | 3 Cylinder | Displacement | 1.1L
+thêm	3ZT11G42	gov	MECH or Electric	524:156	| Speed Governor | MECH or Electric
+thêm	3ZT11G42	compr	17:1	524:160	| Compression ratio | 17:1
+thêm	F4L913	cyl	4	364:143	| No. of cylinders | 4
+thêm	F4L913	compr	17:1	364:147	| Compression Ratio | 17:1
+thêm	BF6L913	cyl	6 Cylinder	206:162	| No. of Cylinders | 6 Cylinder
+thêm	BF6L913	compr	18:1	206:164	| Compression Ratio | 18:1
+thêm	BF6L913	gov	ELECTRIC	206:168	| governor | ELECTRIC
+thêm	BF6L913	gov	Electric	266:126	| Governor | Electric
+thêm	BF6L913	cyl	6	266:139	| Number of Cylinders | 6
+thêm	WP6CD152E200	cyl	6	356:134	| No. of cylinders | 6 | Poles | 4
+thêm	WP6CD152E200	compr	17.0:1	356:137	| Compression ratio | 17.0:1 | Insulation type | H class
+thêm	WP6CD152E200	gov	Mechanical Or Electronic	356:143	| Governor | Mechanical Or Electronic | Altitude | ≤1000
+thêm	ZH4105ZD	cyl	4L	222:136	| Cyl / Arrangement | 4L
+thêm	ZH4105ZD	gov	Mechanical	222:139	| Speed Governor | Mechanical
+thêm	LR4B3ZD	gov	Mechanical or electronic	405:140	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	LR4B3ZD	cyl	4 Cylinder	405:150	| Cylinder | 4 Cylinder
+thêm	LR4B3ZD	gov	Electric	405:157	| Speed Governor | Electric
+thêm	QC498D	cyl	4	231:133	| Cylinder No. | 4
+thêm	4JB1T	cyl	4	152:147	| No. of cylinders | 4
+thêm	4JB1T	compr	17.4:1	152:151	| Compression Ratio | 17.4:1
+thêm	K4102D	cyl	4L	362:134	| Cyl / Arrangement | 4L
+thêm	K4102D	gov	Mechanical	362:137	| Speed Governor | Mechanical
+thêm	K4102D	cyl	4	709:144	| No. of cylinders | 4
+thêm	K4102D	compr	17:1	709:148	| Compression Ratio | 17:1
+thêm	K4102D	gov	Electric	709:151	| Governor | Electric
+thêm	BF6L913C	gov	Electric	283:135	| Governor | Electric
+thêm	BF6L913C	cyl	6	283:148	| Number of Cylinders | 6
+thêm	BF6L913C	compr	18:1	283:153	| Compression Ratio | 18:1
+thêm	4Z32G41	gov	Electric	279:166	| Speed Governor | Electric
+thêm	4Z32G41	compr	17:1	279:170	| Compression ratio | 17:1
+thêm	QC490D	gov	MECH OR ELECTRIC	169:124	| Governor | MECH OR ELECTRIC
+thêm	QC490D	cyl	4	169:137	| Number of Cylinders | 4
+thêm	QC490D	compr	16:1	169:142	| Compression Ratio | 16:1
+thêm	QC490D	cyl	4 Cylinder	313:98	| Engine Model | QC490D | Engine Cylinder | 4 Cylinder
+thêm	4YT2330D	cyl	4 Cylinder	570:161	| No. of Cylinders | 4 Cylinder
+thêm	4YT2330D	compr	18 : 1	570:163	| Compression Ratio | 18 : 1
+thêm	4YT2330D	gov	Electric	570:167	| governor | Electric
+thêm	R6105AZD	cyl	6L	434:126	| Cyl / Arrangement | 6L
+thêm	R6105AZD	gov	Mechanical	434:129	| Speed Governor | Mechanical
+thêm	R6105AZD	cyl	4 CYLINDER	826:114	| Number Of Cylinders: | 4 CYLINDER
+thêm	N485D	cyl	4	386:140	| No. of cylinders | 4
+thêm	N485D	compr	18:1	386:144	| Compression Ratio | 18:1
+thêm	N485D	gov	Mechanical or Electronical	386:147	| Governor | Mechanical or Electronical
+thêm	QC480D	cyl	4	336:141	| No. of cylinders | 4
+thêm	QC480D	compr	18:1	336:145	| Compression Ratio | 18:1
+thêm	QC480D	gov	Mechanical or Electronical	336:148	| Governor | Mechanical or Electronical
+thêm	F6L913	cyl	6-Cylinder In Line	315:107	| Cooling Method | Air-cooled | Cylinder Of Engine | 6-Cylinder In Line
+thêm	F6L913	cyl	6 Cylinder In line	315:144	| Cylinder No. | 6 Cylinder In line
+thêm	4Z32G42	gov	Mechanical or electronic	394:141	| Controller | ComAp AMF 8 | Governor | Mechanical or electronic
+thêm	4Z32G42	cyl	4 Cylinder	394:151	| Cylinder | 4 Cylinder
+thêm	4Z32G42	gov	Electric	394:158	| Speed Governor | Electric
+thêm	4Z32G42	gov	MECH Or Electric	653:99	| Engine Model | 4Z3.2-G42 | Speed Governor | MECH Or Electric
+thêm	4Z32G42	gov	MECH or Electric	653:153	| Speed Governor | MECH or Electric
+thêm	4Z32G42	compr	17.5:1	653:157	| Compression ratio | 17.5:1
+thêm	YT3A2ZD	cyl	3 Cylinder	446:106	| Engine Cylinder | 3 Cylinder | Engine Power | 38kW Prime
+thêm	YT3A2ZD	gov	Mechanical or electronic	446:140	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	YT3A2ZD	cyl	3 Cylinder	446:150	| Cylinder | 3 Cylinder
+thêm	YT3A2ZD	gov	Electric	446:157	| Speed Governor | Electric
+thêm	YT3B2D	cyl	3 Cylinder	432:106	| Engine Cylinder | 3 Cylinder | Engine Power | 33kW Prime
+thêm	YT3B2D	gov	Mechanical or electronic	432:140	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	YT3B2D	cyl	3 Cylinder	432:150	| Cylinder | 3 Cylinder
+thêm	YT3B2D	gov	Electric	432:157	| Speed Governor | Electric
+thêm	JE493ZLDC02	gov	MECH or Electric	483:150	| Speed Governor | MECH or Electric
+thêm	JE493ZLDC02	compr	18.2:1	483:154	| Compression ratio | 18.2:1
+thêm	K4102ZD	cyl	4	650:149	| No. of cylinders | 4
+thêm	K4102ZD	compr	17:1	650:153	| Compression Ratio | 17:1
+thêm	4BG1Z	cyl	4 Cylinder	497:174	| No. of Cylinders | 4 Cylinder
+thêm	4BG1Z	compr	18:1	497:176	| Compression Ratio | 18:1
+thêm	BF4L913	cyl	4	365:140	| No. of cylinders | 4
+thêm	BF4L913	compr	18:1	365:144	| Compression Ratio | 18:1
+thêm	BF4L913	gov	Electric	365:145	| Governor | Electric
+thêm	4DW8123DYFD10W	gov	MECH or Electric	468:149	| Speed Governor | MECH or Electric
+thêm	4DW8123DYFD10W	compr	17:1	468:153	| Compression ratio | 17:1
+thêm	4DW9235DYFD10W	cyl	4	205:146	| No. of cylinders | 4
+thêm	4DW9235DYFD10W	compr	18:1	205:150	| Compression Ratio | 18:1
+thêm	4DW9235DYFD10W	gov	Electric	205:153	| Governor | Electric
+thêm	N490D	cyl	4 Cylinder In Line	229:98	| Engine Model | N490D | Cylinder Of Engine | 4 Cylinder In Line
+thêm	N490D	gov	MECH Or Electric	229:100	| Prime Power | 17kW | Speed Governor | MECH Or Electric
+thêm	N490D	gov	Mechanical or electronic	387:114	| Controller | Smartgen / Deepsea / DEIF, etc. | Governor | Mechanical or electronic
+thêm	N490D	cyl	4	387:147	| No. of cylinders | 4
+thêm	N490D	compr	18:1	387:151	| Compression Ratio | 18:1
+thêm	N490D	gov	Mechanical or Electronical	387:154	| Governor | Mechanical or Electronical
+thêm	R6110ZLD	cyl	6L	461:149	| Cyl / Arrangement | 6L
+thêm	R6110ZLD	gov	Mechanical	461:152	| Speed Governor | Mechanical
+thêm	4DW9129DYFD10W	cyl	4 Cylinders In Line	198:107	| No. Of Cylinder | 4 Cylinders In Line | Genset Size | L2000 * W900 * H1000mm
+thêm	4DW9129DYFD10W	gov	MECH or Electric	198:155	| Speed Governor | MECH or Electric
+thêm	4DW9129DYFD10W	compr	17:1	198:159	| Compression ratio | 17:1
+thêm	4110/125Z09DYFD10W	cyl	6	233:147	| No. of cylinders | 6
+thêm	4110/125Z09DYFD10W	compr	17.25:1	233:151	| Compression Ratio | 17.25:1
+thêm	4110/125Z09DYFD10W	gov	Electric	233:154	| Governor | Electric
+thêm	4DX2250DYFD10W	cyl	4 Cylinder in Line	421:143	| Number of Cylinders | 4 Cylinder in Line
+thêm	4DX2250DYFD10W	compr	17:1	421:147	| Compression ratio | 17:1
+thêm	4DX2250DYFD10W	gov	MECH or Electrical	421:152	| Speed Governor | MECH or Electrical
+thêm	YCD4V12D35	cyl	4	145:155	| No. of cylinders | 4
+thêm	YCD4V12D35	compr	17.3:1	145:159	| Compression Ratio | 17.3:1
+thêm	YCD4V12D35	gov	Electric	145:162	| Governor | Electric
+thêm	YT4B2ZD	gov	Mechanical or electronic	170:140	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	YT4B2ZD	cyl	4 Cylinder	170:150	| Cylinder | 4 Cylinder
+thêm	YT4B2ZD	gov	Electric	170:157	| Speed Governor | Electric
+thêm	WP23CD25E200	cyl	4	838:150	| No. of cylinders | 4
+thêm	WP23CD25E200	compr	17.3:1	838:154	| Compression Ratio | 17.3:1
+thêm	4DX2275DHMS20W	cyl	4	482:154	| No. of cylinders | 4
+thêm	4DX2275DHMS20W	gov	MECH or Electric	482:162	| Governor | MECH or Electric
+thêm	YD485D	cyl	4L	424:131	| Cyl / Arrangement | 4L
+thêm	YD485D	gov	Mechanical	424:134	| Speed Governor | Mechanical
+thêm	4DX2365DYFD10W	cyl	4	243:147	| No. of cylinders | 4
+thêm	4DX2365DYFD10W	compr	18:1	243:151	| Compression Ratio | 18:1
+thêm	4DX2365DYFD10W	gov	Electric	243:154	| Governor | Electric
+thêm	4Z29G420	gov	Mechanical or electronic	466:142	| Controller | ComAp AMF 8 | Governor | Mechanical or electronic
+thêm	4Z29G420	cyl	4 Cylinder	466:152	| Cylinder | 4 Cylinder
+thêm	4Z29G420	gov	Electric	466:159	| Speed Governor | Electric
+thêm	D11A2	cyl	6 Cylinder, V Type	227:144	| Number of Cylinders | 6 Cylinder, V Type
+thêm	D11A2	compr	14.6:1	227:148	| Compression ratio | 14.6:1
+thêm	D11A2	gov	MECH or Electrical	227:153	| Speed Governor | MECH or Electrical
+thêm	ZH4102D	gov	MECH Or Electric	139:99	| Alternator | Copy Stamford | Speed Governor | MECH Or Electric
+thêm	ZH4102D	gov	MECH OR Electric	139:159	| Speed Governor | MECH OR Electric
+thêm	ZH4102D	compr	19:1	139:163	| Compression ratio | 19:1
+thêm	R4105AZLD	gov	Electric	476:129	| Governor | Electric
+thêm	R4105AZLD	cyl	4	476:143	| Number of Cylinders | 4
+thêm	R4105AZLD	compr	16:1	476:148	| Compression Ratio | 16:1
+thêm	4BTAA39G11	cyl	4L	773:133	| Cyl / Arrangement | 4L
+thêm	4BTAA39G11	gov	Electronic	773:135	| Speed Governor | Electronic
+thêm	TCD13G1	cyl	6Cylinder	240:182	| No. of Cylinders | 6Cylinder
+thêm	TCD13G1	gov	Electric	240:188	| governor | Electric
+thêm	YC6TC900D31	gov	Electric	622:146	| Speed Governor | Electric
+thêm	YC6TC900D31	compr	17:1	622:150	| Compression ratio | 17:1
+thêm	4Z29G430	gov	Mechanical or electronic	586:141	| Controller | ComAp AMF 8 | Governor | Mechanical or electronic
+thêm	4Z29G430	cyl	4 Cylinder	586:151	| Cylinder | 4 Cylinder
+thêm	4Z29G430	gov	Electric	586:158	| Speed Governor | Electric
+thêm	4DX2382DYFD10W	gov	Mech Or Electric	513:106	| Alternator | Leroy Somer Brushless, Self Exciting | Governing Type | Mech Or Electric
+thêm	4DX2382DYFD10W	cyl	4	513:149	| No. of cylinders | 4
+thêm	4DX2382DYFD10W	compr	17:1	513:154	| Compression Ratio | 17:1
+thêm	4DX2382DYFD10W	gov	MECH or Electric	513:157	| Governor | MECH or Electric
+thêm	JE493ZLDC01	gov	Mechanical or electronic	454:145	| Controller | DEIF SGC-420 | Governor | Mechanical or electronic
+thêm	JE493ZLDC01	cyl	4 Cylinder	454:155	| Cylinder | 4 Cylinder
+thêm	YM6S9L15	cyl	6L	245:130	| Cyl / Arrangement | 6L
+thêm	YM6S9L15	gov	Electric	245:133	| Speed Governor | Electric
+thêm	ZH4105D	gov	MECH OR ELECTRIC	662:124	| Governor | MECH OR ELECTRIC
+thêm	ZH4105D	cyl	4	662:138	| Number of Cylinders | 4
+thêm	ZH4105D	compr	17:1	662:143	| Compression Ratio | 17:1
+thêm	ZH4105D	gov	MECH OR Electric	727:152	| Speed Governor | MECH OR Electric
+thêm	ZH4105D	compr	18:1	727:156	| Compression ratio | 18:1
+thêm	MN4100ZDS42	cyl	4 Cylinder	721:165	| No. of Cylinders | 4 Cylinder
+thêm	MN4100ZDS42	gov	Electric	721:171	| governor | Electric
+thêm	MN4105DS38	cyl	4 Cylinder	564:167	| No. of Cylinders | 4 Cylinder
+thêm	MN4105DS38	compr	17: 1	564:169	| Compression Ratio | 17: 1
+thêm	MN4105DS38	gov	Electric	564:173	| governor | Electric
+thêm	4JA1F1	cyl	4	261:151	| No. of cylinders | 4
+thêm	4JA1F1	compr	17:1	261:155	| Compression Ratio | 17:1
+thêm	CA6DF2D14DYFD10W	cyl	6 Cylinder	550:147	| No. of cylinders | 6 Cylinder
+thêm	CA6DF2D14DYFD10W	compr	18.23:1	550:151	| Compression Ratio | 18.23:1
+thêm	CA6DF2D14DYFD10W	gov	Electric	550:154	| Governor | Electric
+thêm	LR6B3L15	cyl	6L	277:130	| Cyl / Arrangement | 6L
+thêm	LR6B3L15	gov	Electric	277:133	| Speed Governor | Electric
+thêm	LR6M3L15	cyl	6L	209:130	| Cyl / Arrangement | 6L
+thêm	LR6M3L15	gov	Electric	209:133	| Speed Governor | Electric
+thêm	NTA855G7A	cyl	6	114:128	| No. of Cylinders | 6
+thêm	NTA855G7A	compr	14:1	114:135	| Compression Ratio | 14:1
+thêm	R4105IZLD	cyl	4L	604:149	| Cyl / Arrangement | 4L
+thêm	R4105IZLD	gov	Mechanical	604:152	| Speed Governor | Mechanical
+thêm	D15	cyl	8	161:162	| No. of cylinders | 8
+thêm	D15	compr	14.6:1	161:166	| Compression Ratio | 14.6:1
+thêm	D15	gov	Electric	161:169	| Governor | Electric
+thêm	YC6TF1660D31	gov	Electric	675:129	| Governor | Electric
+thêm	YC6TF1660D31	cyl	6	675:142	| Number of Cylinders | 6
+thêm	YC6TF1660D31	compr	15:1	675:147	| Compression Ratio | 15:1
+thêm	ZH490D	gov	MECH OR Electric	673:148	| Speed Governor | MECH OR Electric
+thêm	ZH490D	compr	18:1	673:152	| Compression ratio | 18:1
+thêm	4DX2265DHMS60W	cyl	4 Cylinder in Line	596:143	| Number of Cylinders | 4 Cylinder in Line
+thêm	4DX2265DHMS60W	compr	17:1	596:147	| Compression ratio | 17:1
+thêm	4DX2265DHMS60W	gov	MECH or Electrical	596:152	| Speed Governor | MECH or Electrical
+thêm	YC6M260LD20	cyl	6	601:133	| No. of Cylinders | 6
+thêm	ZH490ZD	cyl	4 Cylinder in Line	576:139	| Number of Cylinders | 4 Cylinder in Line
+thêm	ZH490ZD	compr	18:1	576:143	| Compression ratio | 18:1
+thêm	ZH490ZD	gov	MECH or Electrical	576:148	| Speed Governor | MECH or Electrical
+thêm	ZH493D	gov	MECH OR Electric	253:167	| Speed Governor | MECH OR Electric
+thêm	ZH493D	compr	18:1	253:171	| Compression ratio | 18:1
+thêm	ZH493D	cyl	4	557:157	| No. of cylinders | 4
+thêm	ZH493D	compr	18:1	557:161	| Compression Ratio | 18:1
+thêm	ZH493ZD	cyl	4	718:150	| No. of cylinders | 4
+thêm	ZH493ZD	compr	18:1	718:154	| Compression Ratio | 18:1
+thêm	ZH493ZD	gov	Mech or Electric	718:157	| Governor | Mech or Electric
+thêm	YD380	cyl	3L	247:143	| Cyl / Arrangement | 3L
+thêm	YD380	gov	Mechanical	247:146	| Speed Governor | Mechanical
+thêm	403A22G1	cyl	4	320:121	| No. of Cylinders | 4
+thêm	403A22G1	gov	Mechanical	320:123	| Governor | Mechanical
+thêm	403A22G1	compr	23.3:1	320:126	| Compression Ratio | 23.3:1
+thêm	N4105DS	cyl	4	677:145	| No. of cylinders | 4
+thêm	N4105DS	compr	17:1	677:149	| Compression Ratio | 17:1
+thêm	LR4M3L	cyl	4L	202:143	| Cyl / Arrangement | 4L
+thêm	LR4M3L	gov	Electric	202:146	| Speed Governor | Electric
+thêm	WP10CD200E220	cyl	6	522:137	| No. of cylinders | 6 | Poles | 4
+thêm	WP10CD200E220	compr	17.0:1	522:140	| Compression ratio | 17.0:1 | Insulation type | H class
+thêm	WP10CD200E220	gov	Mechanical Or Electronic	522:146	| Governor | Mechanical Or Electronic | Altitude | ≤1000
+thêm	WP10CD200E221	cyl	6	310:140	| No. of cylinders | 6 | Poles | 4
+thêm	WP10CD200E221	compr	17.0:1	310:143	| Compression ratio | 17.0:1 | Insulation type | H class
+thêm	WP10CD200E221	gov	Mechanical Or Electronic	310:149	| Governor | Mechanical Or Electronic | Altitude | ≤1000
+thêm	YCV25T55G20	gov	Electric	395:159	| Speed Governor | Electric
+thêm	YCV25T55G20	compr	17:1	395:163	| Compression ratio | 17:1
+thêm	YM6S4LF15	cyl	6L	348:142	| Cyl / Arrangement | 6L
+thêm	YM6S4LF15	gov	Electric	348:145	| Speed Governor | Electric
+không đọc	1206AE70TTAG1	gov		115:160	giá trị không qua SPEC.ok «| Governor | ECM»
+không đọc	1506AE88TAG3	gov		119:158	giá trị không qua SPEC.ok «| Governor | ECM»
+không đọc	1206AE70TTAG2	gov		125:150	giá trị không qua SPEC.ok «| Governor | MECH»
+không đọc	Y490D	gov		128:159	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	Y4105D	gov		130:157	giá trị không qua SPEC.ok «| Governor | MECH»
+không đọc	YD380D,YD385D	cyl		131:106	dòng cặp, trang không đúng một mã «| Engine Model | YD380D | Cylinder | 4»
+không đọc	2206CE13TAG2,2206AE13TAG6	cyl		138:153	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 6»
+không đọc	2206CE13TAG2,2206AE13TAG6	compr		138:158	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 16.3:1»
+không đọc	2206CE13TAG2,2206AE13TAG6	gov		138:161	trang không đúng một mã động cơ của danh mục «| Governor | Electric»
+không đọc		gov		142:122	trang không đúng một mã động cơ của danh mục «| Governor | Electric»
+không đọc		cyl		142:134	trang không đúng một mã động cơ của danh mục «| Cylinder No. | 4»
+không đọc	D11,VMAND11	cyl		146:160	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 6»
+không đọc	D11,VMAND11	compr		146:164	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 14.6:1»
+không đọc	D11,VMAND11	gov		146:167	trang không đúng một mã động cơ của danh mục «| Governor | Electric»
+không đọc	YND490D	gov		149:155	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	4JB1T	gov		152:152	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	4YT2320D	gov		155:166	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	1106A70TG1	gov		156:159	giá trị không qua SPEC.ok «| Governor | MECH»
+không đọc	YSD490D	compr		166:156	giá trị không qua SPEC.ok «| Compression Ratio | Direct Injection»
+không đọc	YSD490D	gov		166:160	giá trị không qua SPEC.ok «| governor | MECH»
+không đọc	BF4M2012C,BF4M2012CG2	cyl		168:145	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 4»
+không đọc	BF4M2012C,BF4M2012CG2	compr		168:150	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 19:1»
+không đọc	BF4M2012C,BF4M2012CG2	gov		168:153	trang không đúng một mã động cơ của danh mục «| Governor | Electric (DDE)»
+không đọc	3TNV88GGE	gov		171:151	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	N4100DS30	gov		174:107	giá trị không qua SPEC.ok «| Governor | MECH | Controller | DC52D»
+không đọc	N4100DS30	gov		174:165	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	Y4110ZLD	compr		177:152	giá trị không qua SPEC.ok «| Compression ratio | N.A»
+không đọc	Y490D	gov		180:100	giá trị không qua SPEC.ok «| Governor | Mech | Power Factor | P.F 0.8»
+không đọc	Y490D	gov		180:122	giá trị không qua SPEC.ok «| Governor | MECH»
+không đọc	YC6T600LD22,YC6T660LD20	cyl		183:107	dòng cặp, trang không đúng một mã «| Cylinder | 6 | Transport Package | Packing Under Shrunk Plastic Film»
+không đọc	6RT80132D	gov		185:99	giá trị không qua SPEC.ok «| Alternator Type | Brushless / Single Bearing | Governor | MECH»
+không đọc	6RT80132D	gov		185:146	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	6BT59G1,6BT59G2	cyl		186:143	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 6»
+không đọc	6BT59G1,6BT59G2	compr		186:147	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 17.3:1»
+không đọc	4DW9129DYFD10W	cyl		198:107	giá trị không qua SPEC.ok «| No. Of Cylinder | 4 Cylinders In Line | Genset Size | L2000 * W900 * H1000mm»
+không đọc	4Z23G11	gov		204:181	giá trị không qua SPEC.ok «| governor | MECH»
+không đọc	4RT5588D	gov		211:166	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	WP12D353E200,WP12D317E200	cyl		213:147	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 6»
+không đọc	WP12D353E200,WP12D317E200	compr		213:151	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 17.3:1»
+không đọc	WP12D353E200,WP12D317E200	gov		213:154	trang không đúng một mã động cơ của danh mục «| Governor | Electric»
+không đọc	BF6M1015CPLAG,BF6M1015CPLA	cyl		214:146	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 6»
+không đọc	BF6M1015CPLAG,BF6M1015CPLA	compr		214:150	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 16.5:1»
+không đọc	BF6M1015CPLAG,BF6M1015CPLA	gov		214:153	trang không đúng một mã động cơ của danh mục «| Governor | Electric»
+không đọc	3TNV88GGE	gov		218:144	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	JE493ZDB03	gov		219:165	giá trị không qua SPEC.ok «| Speed Governor | MECH»
+không đọc	4RT55110D	gov		220:99	giá trị không qua SPEC.ok «| Governor | MECH | Power Rating | 138KVA»
+không đọc	4RT55110D	gov		220:149	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	QSNTG6	cyl		223:97	giá trị không qua SPEC.ok «| Number Of Cylinders | 6 CYLINDER | Voltage Regulation | AVR»
+không đọc	QSNTG6	compr		223:147	giá trị không qua SPEC.ok «| Compression Ratio | 16.7.:1»
+không đọc		gov		232:146	trang không đúng một mã động cơ của danh mục «| Governor | Electric»
+không đọc		cyl		232:157	trang không đúng một mã động cơ của danh mục «| Cylinder No. | 4»
+không đọc	Y495D	compr		237:180	giá trị không qua SPEC.ok «| Compression Ratio | Direct Injection»
+không đọc	Y495D	gov		237:184	giá trị không qua SPEC.ok «| governor | MECH»
+không đọc	TCD13G1	compr		240:184	giá trị không qua SPEC.ok «| Compression Ratio | Direct Injection»
+không đọc	Y4102ZD	gov		241:157	giá trị không qua SPEC.ok «| Speed Governor | MECH»
+không đọc	Y4102D	gov		249:156	giá trị không qua SPEC.ok «| Speed Governor | MECH»
+không đọc	Y4105ZLD	compr		252:143	giá trị không qua SPEC.ok «| Compression ratio | N.A»
+không đọc	YC6B210LD20	cyl		257:107	giá trị không qua SPEC.ok «| Engine Type | 6 Cylinder, Turbocharged | Alternator Type | AC, Single Bearing, Brushless»
+không đọc	K4100D	gov		260:153	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	4JA1F1	gov		261:156	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	4YT2320D	gov		262:100	giá trị không qua SPEC.ok «| Governor | Manual | Power Rating | 25KVA»
+không đọc	4YT2320D	gov		262:151	giá trị không qua SPEC.ok «| Governor | MECH»
+không đọc	6BT59G2	cyl		265:98	giá trị không qua SPEC.ok «| Number Of Cylinders | 6 CYLINDER | Voltage Range | 220-440V»
+không đọc	BF6L913	cyl		266:99	giá trị không qua SPEC.ok «| Cylinder | 6-cylinder | Cooling Method | Air Cooling»
+không đọc	F4L912	cyl		272:106	giá trị không qua SPEC.ok «| No. Of Cylinder | 4 Cylinder | Engine Power | 32kW»
+không đọc	4YT2320D	gov		278:99	giá trị không qua SPEC.ok «| Cooling System | Water | Governor | Manual»
+không đọc	4YT2320D	gov		278:146	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	VMAND11,D11	cyl		280:151	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 6»
+không đọc	VMAND11,D11	compr		280:155	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 14.6:1»
+không đọc	VMAND11,D11	gov		280:158	trang không đúng một mã động cơ của danh mục «| Governor | Electric»
+không đọc		cyl		282:99	dòng cặp, trang không đúng một mã «| Cooling Method | Air Cooled | Engine Cylinder | 6 Cylinder In Liner»
+không đọc		gov		282:126	giá trị không qua SPEC.ok «| Governor | MECH»
+không đọc		cyl		282:137	trang không đúng một mã động cơ của danh mục «| Cylinder No. | 6 Cylinder In line»
+không đọc	JE493DB04	compr		287:154	giá trị không qua SPEC.ok «| Compression ratio | 18.2L»
+không đọc	YCA08350D30	gov		292:159	giá trị không qua SPEC.ok «| Governor | ECM»
+không đọc	BFM3,BFM3G2	cyl		293:150	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 4»
+không đọc	BFM3,BFM3G2	compr		293:155	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 18.5:1»
+không đọc	BFM3,BFM3G2	gov		293:158	trang không đúng một mã động cơ của danh mục «| Governor | Electric (GAC)»
+không đọc	Y4105D	gov		294:154	giá trị không qua SPEC.ok «| Speed Governor | MECH»
+không đọc		cyl		299:105	dòng cặp, trang không đúng một mã «| Frequency | 50Hz / 60Hz | Engine Cylinder | 4 Cylinder Water Cooled»
+không đọc		cyl		299:135	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		gov		299:135	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		cyl		303:103	giá trị không qua SPEC.ok «| Type | Portbale Silent Diesel Generator | Cylinder | Single Cylinder»
+không đọc		cyl		304:100	giá trị không qua SPEC.ok «| Engine Type | Single-Cylinder,Vertical 4-Cycle,Air-cooled Diesel | DC Output（V/A） | 12/8.3»
+không đọc		gov		308:100	dòng cặp, trang không đúng một mã «| Speed Governor | Mech Or Electric | ATS | 63A Built-in ATS»
+không đọc		cyl		308:133	trang không đúng một mã động cơ của danh mục «| Cylinder No. | 4»
+không đọc	YD4EZLD	compr		312:143	giá trị không qua SPEC.ok «| Compression ratio | N.A»
+không đọc	F6L913	gov		315:106	giá trị không qua SPEC.ok «| Governor | Mech | Engine Model | F6L913»
+không đọc	F6L913	gov		315:133	giá trị không qua SPEC.ok «| Governor | MECH»
+không đọc	4B39G11,4B39G1,4BT39G1	cyl		322:138	giá trị không qua SPEC.ok «| Cylinder | QTY | 4 | 4 | 4»
+không đọc	4Z27G11	gov		325:174	giá trị không qua SPEC.ok «| governor | MECH»
+không đọc	6KTAA25G311	cyl		327:100	giá trị không qua SPEC.ok «| Cylinder | 6-Cylinder | Max Power Of Engine | 800kW»
+không đọc	6KTAA25G320	cyl		328:99	giá trị không qua SPEC.ok «| Engine Cylinder | 6-Cylinder | Genset Output | Standby 1000kVA / 800kW»
+không đọc	1103A33G	compr		331:180	giá trị không qua SPEC.ok «| Compression Ratio | Direct Injection»
+không đọc		gov		334:130	trang không đúng một mã động cơ của danh mục «| Governor | ECU»
+không đọc		cyl		334:141	trang không đúng một mã động cơ của danh mục «| Cylinder No. | 6»
+không đọc		gov		335:129	trang không đúng một mã động cơ của danh mục «| Governor | Electric»
+không đọc		cyl		335:140	trang không đúng một mã động cơ của danh mục «| Cylinder No. | 4»
+không đọc	QSZ13G2	cyl		337:105	giá trị không qua SPEC.ok «| Number Of Cylinders | 6 CYLINDER | Voltage Range | 220-440V»
+không đọc	F3L912	cyl		341:106	giá trị không qua SPEC.ok «| No. Of Cylinder | 3 Cylinder | Engine Power | 24kW»
+không đọc	Y4102D	gov		343:149	giá trị không qua SPEC.ok «| Speed Governor | MECH»
+không đọc	F2L912	gov		351:148	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	D30A2,VMAND30A2	cyl		358:99	dòng cặp, trang không đúng một mã «| Cylinder | 16 Cylinder | Alternator | AC Brushless Copy Stamford»
+không đọc	D30A2,VMAND30A2	cyl		358:99	giá trị không qua SPEC.ok «| Cylinder | 16 Cylinder | Alternator | AC Brushless Copy Stamford»
+không đọc	D30A2,VMAND30A2	cyl		358:163	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 16»
+không đọc	D30A2,VMAND30A2	compr		358:167	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 14.6:1»
+không đọc	D30A2,VMAND30A2	gov		358:170	trang không đúng một mã động cơ của danh mục «| Governor | Electric»
+không đọc		gov		361:148	trang không đúng một mã động cơ của danh mục «| Governor | Electric»
+không đọc		cyl		361:159	trang không đúng một mã động cơ của danh mục «| Cylinder No. | 4»
+không đọc		gov		363:136	trang không đúng một mã động cơ của danh mục «| Governor | ECU»
+không đọc		cyl		363:147	trang không đúng một mã động cơ của danh mục «| Cylinder No. | 6»
+không đọc	F4L913	gov		364:148	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc		gov		373:100	dòng cặp, trang không đúng một mã «| Speed Governor | Electric / MECH / ECU / ECM | Voltage | 380V/400V/415V/440V/480V»
+không đọc		gov		373:123	trang không đúng một mã động cơ của danh mục «| Speed Governor | Electric / MECH / ECU / ECM»
+không đọc	4Z30G11	gov		380:147	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	YND485D	gov		382:153	giá trị không qua SPEC.ok «| Governor | MECH»
+không đọc	4B39G11	gov		384:157	giá trị không qua SPEC.ok «| Governor | MECH»
+không đọc	BFM3G1,BFM3	cyl		393:140	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 4»
+không đọc	BFM3G1,BFM3	compr		393:145	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 18.5:1»
+không đọc	BFM3G1,BFM3	gov		393:148	trang không đúng một mã động cơ của danh mục «| Governor | Electric (GAC)»
+không đọc	JE493ZLDB01	gov		398:163	giá trị không qua SPEC.ok «| Speed Governor | MECH»
+không đọc		cyl		414:121	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		gov		414:121	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		cyl		415:153	trang không đúng một mã động cơ của danh mục «| Cylinder No. | 4»
+không đọc		cyl		418:98	giá trị không qua SPEC.ok «| Speed | 1500RPM / 1800RPM | Engine Cylinder | 4, 6, 8,, 12 Cylinder»
+không đọc		cyl		418:139	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		gov		418:139	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc	JE493DB02	compr		422:167	giá trị không qua SPEC.ok «| Compression ratio | 18.2L»
+không đọc	YT3B2D	cyl		432:106	giá trị không qua SPEC.ok «| Engine Cylinder | 3 Cylinder | Engine Power | 33kW Prime»
+không đọc	N4100DS30	gov		433:151	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	JE493ZLDB02	compr		441:169	giá trị không qua SPEC.ok «| Compression ratio | 18.2L»
+không đọc	Y4100D	compr		444:159	giá trị không qua SPEC.ok «| Compression Ratio | Direct Injection»
+không đọc	Y4100D	gov		444:163	giá trị không qua SPEC.ok «| governor | MECH»
+không đọc	YT3A2ZD	cyl		446:106	giá trị không qua SPEC.ok «| Engine Cylinder | 3 Cylinder | Engine Power | 38kW Prime»
+không đọc		cyl		448:99	giá trị không qua SPEC.ok «| Cylinder | 2 & 4 & 6 Cylinder | Engine Origin | Weifang»
+không đọc		cyl		448:99	giá trị không qua SPEC.ok «| Cylinder | 2 & 4 & 6 Cylinder | Engine Origin | Weifang»
+không đọc		cyl		448:118	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		gov		448:118	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		gov		451:107	dòng cặp, trang không đúng một mã «| Speed Governor | Electric / MECH / ECU / ECM | Voltage | 380V/400V/415V/440V/480V»
+không đọc		gov		451:125	trang không đúng một mã động cơ của danh mục «| Speed Governor | Electric / MECH / ECU / ECM»
+không đọc	JE493ZLDC01	gov		454:162	giá trị không qua SPEC.ok «| Speed Governor | MECH»
+không đọc	4B39G11	gov		463:156	giá trị không qua SPEC.ok «| Governor | MECH»
+không đọc	QC490D,JE493DB04	cyl		469:85	giá trị không qua SPEC.ok «| Cylinder: | Single Cylinder»
+không đọc	Y490D	gov		477:154	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc		cyl		481:99	giá trị không qua SPEC.ok «| Engine Cylinder | 4, 6, 8, 12, 16, 20 Cylinders | Alternator Brnad | Stamford, Leroy Somer, Meccalte, Tecgen»
+không đọc		cyl		481:99	giá trị không qua SPEC.ok «| Engine Cylinder | 4, 6, 8, 12, 16, 20 Cylinders | Alternator Brnad | Stamford, Leroy Somer, Meccalte, Tecgen»
+không đọc		cyl		481:126	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		gov		481:126	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc	N4105DS38	gov		488:106	giá trị không qua SPEC.ok «| Alternator Type | Brushless / Single Bearing | Governor | Manual»
+không đọc	N4105DS38	gov		488:154	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc		gov		489:101	giá trị không qua SPEC.ok «| Governor | MECH | Controller | Smartgen HGM6120N»
+không đọc		cyl		489:142	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 4»
+không đọc		compr		489:146	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 17.3:1»
+không đọc		gov		489:147	giá trị không qua SPEC.ok «| Governor | MECH»
+không đọc	CA4DF212DYFD10W	gov		496:153	trang không đúng một mã động cơ của danh mục «| Speed Governor | Electric»
+không đọc	CA4DF212DYFD10W	compr		496:157	trang không đúng một mã động cơ của danh mục «| Compression ratio | 17:1»
+không đọc	4BG1Z	gov		497:180	giá trị không qua SPEC.ok «| governor | MECH»
+không đọc	2206CE13TAG3,2506CE15TAG2	cyl		506:107	trang không đúng một mã động cơ của danh mục «| Engine Cylinder | 6 Cylinder»
+không đọc	2206CE13TAG3,2506CE15TAG2	compr		506:149	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 16:1»
+không đọc		cyl		510:122	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine MAX Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		gov		510:122	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine MAX Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc	JE493ZDB04	compr		514:144	giá trị không qua SPEC.ok «| Compression ratio | 18.2L»
+không đọc	3ZT11G42	cyl		524:99	giá trị không qua SPEC.ok «| No Of Cylinder | 3 Cylinder | Displacement | 1.1L»
+không đọc	JE493DB04	compr		528:141	giá trị không qua SPEC.ok «| Compression ratio | 18.2L»
+không đọc		gov		531:130	trang không đúng một mã động cơ của danh mục «| Governor | Electric»
+không đọc		cyl		531:143	trang không đúng một mã động cơ của danh mục «| Number of Cylinders | 6»
+không đọc		cyl		531:144	trang không đúng một mã động cơ của danh mục «| Cylinder arrangement | In-line»
+không đọc		compr		531:148	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 19:1»
+không đọc		cyl		535:126	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		gov		535:126	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc	4BG1Z	gov		536:176	giá trị không qua SPEC.ok «| governor | MECH»
+không đọc		cyl		538:119	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		gov		538:119	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc	YC4A180LD20	cyl		543:107	giá trị không qua SPEC.ok «| Engine Cylinder | 4 Cylinder | Genset Output | 100kW / 110kW»
+không đọc		cyl		547:121	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		gov		547:121	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		cyl		549:100	giá trị không qua SPEC.ok «| Alternator | Tecgen, Stamford, Leory Somer, Meccalte | Engine Cylinder | 4, 6 , 12, 16, 20 Cylinder»
+không đọc		cyl		549:125	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		gov		549:125	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		cyl		556:127	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		gov		556:127	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc	ZH493D	gov		557:164	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc		gov		561:152	trang không đúng một mã động cơ của danh mục «| Governor | Electric»
+không đọc		cyl		561:163	trang không đúng một mã động cơ của danh mục «| Cylinder No. | 4»
+không đọc	1103A33TG1	cyl		563:123	giá trị không qua SPEC.ok «| Technical Parameter for 3 Cylinder 42kW Perkins Generator | Genset Model | TG58PSD6»
+không đọc		cyl		566:100	giá trị không qua SPEC.ok «| Engine Cylinder | 4, 6, 12, 16, 20 Cylinders | Alternator Brand | Stamford, Tecgen, Leroy Somer, Meccalte»
+không đọc		cyl		566:100	giá trị không qua SPEC.ok «| Engine Cylinder | 4, 6, 12, 16, 20 Cylinders | Alternator Brand | Stamford, Tecgen, Leroy Somer, Meccalte»
+không đọc		cyl		566:131	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		gov		566:131	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc	BF8M1015CPLAG5,HC12V132ZLLAG1A	compr		567:149	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 16.5:1»
+không đọc	4Z23G12,4Z27G12	cyl		568:150	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 4»
+không đọc	4Z23G12,4Z27G12	gov		568:158	trang không đúng một mã động cơ của danh mục «| Governor | Electric»
+không đọc	YC6T660LD20	cyl		569:99	giá trị không qua SPEC.ok «| No. Of Cylinder | 6-Cylinder In Line | Alternator Model | TIG354S400»
+không đọc	WP6D132E200	gov		578:148	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	BF4M2012C,BF4M2012CG1	cyl		585:152	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 4»
+không đọc	BF4M2012C,BF4M2012CG1	compr		585:157	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 19:1»
+không đọc	BF4M2012C,BF4M2012CG1	gov		585:160	trang không đúng một mã động cơ của danh mục «| Governor | Electric»
+không đọc		cyl		598:136	trang không đúng một mã động cơ của danh mục «| Cylinder No. | 12»
+không đọc	BF6M1013EC,BF6M1013ECG2	cyl		599:141	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 6»
+không đọc	BF6M1013EC,BF6M1013ECG2	compr		599:145	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 19:1»
+không đọc	BF6M1013EC,BF6M1013ECG2	gov		599:148	trang không đúng một mã động cơ của danh mục «| Governor | Electric (EMR)»
+không đọc	1104A44TG1	gov		611:160	giá trị không qua SPEC.ok «| Governor | MECH»
+không đọc	BFM3,BFM3G1	cyl		627:152	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 4»
+không đọc	BFM3,BFM3G1	compr		627:156	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 18.5:1»
+không đọc	BFM3,BFM3G1	gov		627:159	trang không đúng một mã động cơ của danh mục «| Governor | Electric (GAC)»
+không đọc	KTA50G15X	cyl		636:106	giá trị không qua SPEC.ok «| Cylinder | 16 Cylinder | Canopy | 40ft Conatainer»
+không đọc	404A22G1	gov		639:167	giá trị không qua SPEC.ok «| Governor | MECH»
+không đọc	R6105ZDS	gov		640:163	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	403A15G2	gov		645:151	giá trị không qua SPEC.ok «| Governor | MECH»
+không đọc	K4102ZD	gov		650:156	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc		cyl		651:100	giá trị không qua SPEC.ok «| Engine Cylinder | 4, 6, 12, 16 Cylinders | Alternator Brand | Stamford, Tecgen, Leroy Somer, Meccalte»
+không đọc		cyl		651:100	giá trị không qua SPEC.ok «| Engine Cylinder | 4, 6, 12, 16 Cylinders | Alternator Brand | Stamford, Tecgen, Leroy Somer, Meccalte»
+không đọc		cyl		651:133	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		gov		651:133	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine Max Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc	BF4M1013FC	gov		671:140	dòng cặp, trang không đúng một mã «| Controller | DEIF SGC-420 | Governor | Mechanical or electronic»
+không đọc	BF4M1013FC	cyl		671:150	trang không đúng một mã động cơ của danh mục «| Cylinder | 4 Cylinder»
+không đọc	BF4M1013FC	gov		671:157	trang không đúng một mã động cơ của danh mục «| Speed Governor | Electric»
+không đọc	4Z30G11	cyl		674:149	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 4»
+không đọc	4Z30G11	compr		674:153	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 18:1»
+không đọc	4Z30G11	gov		674:156	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	N4105DS	gov		677:152	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	N4105DS	gov		682:156	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	CCECKTA38G5,KTA38G5	cyl		688:142	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 12»
+không đọc	CCECKTA38G5,KTA38G5	compr		688:146	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 13.9:1»
+không đọc	CCECKTA38G5,KTA38G5	gov		688:149	trang không đúng một mã động cơ của danh mục «| Governor | Electric»
+không đọc	4BT39G1,6BT59G2	gov		692:107	dòng cặp, trang không đúng một mã «| Option | ATS, ABB Breaker, Deepsea, SYNC | Governor | ELECTRIC»
+không đọc	4BT39G1,6BT59G2	cyl		692:148	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 6 Cylinder»
+không đọc	4BT39G1,6BT59G2	compr		692:152	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 17.3:1»
+không đọc	4BT39G1,6BT59G2	gov		692:155	trang không đúng một mã động cơ của danh mục «| Governor | Electric»
+không đọc		gov		699:131	trang không đúng một mã động cơ của danh mục «| Governor | Electric»
+không đọc		cyl		699:142	trang không đúng một mã động cơ của danh mục «| Cylinder No. | 4»
+không đọc	6RT80132D	gov		703:153	giá trị không qua SPEC.ok «| Speed Governor | MECH»
+không đọc		gov		713:106	dòng cặp, trang không đúng một mã «| Warranty | 1500 Running Hours | Speed Governor | Electric / MECH / ECU / ECM»
+không đọc		gov		713:135	trang không đúng một mã động cơ của danh mục «| Speed Governor | Electric / MECH / ECU / ECM»
+không đọc	BFM3,BFM3G1	cyl		716:141	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 4»
+không đọc	BFM3,BFM3G1	compr		716:145	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 18.5:1»
+không đọc	BFM3,BFM3G1	gov		716:148	trang không đúng một mã động cơ của danh mục «| Governor | Electric (GAC)»
+không đọc	4BT39G1	gov		722:152	giá trị không qua SPEC.ok «| Speed Governor | MECH»
+không đọc	BFM3,BFM3G2	cyl		733:142	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 4»
+không đọc	BFM3,BFM3G2	compr		733:146	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 18.5:1»
+không đọc	BFM3,BFM3G2	gov		733:149	trang không đúng một mã động cơ của danh mục «| Governor | Electric (GAC)»
+không đọc	1106A70TG1,1106A70TAG2	cyl		735:153	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 6»
+không đọc	1106A70TG1,1106A70TAG2	compr		735:158	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 16:1»
+không đọc	1106A70TG1,1106A70TAG2	gov		735:161	trang không đúng một mã động cơ của danh mục «| Governor | Electric»
+không đọc	1206AE70TTAG3	gov		739:157	giá trị không qua SPEC.ok «| Governor | ECM»
+không đọc	N4105ZDS	gov		745:156	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	N4105ZLDS	gov		748:100	giá trị không qua SPEC.ok «| Governor | MECH | Controller | Mebay DC52D»
+không đọc	N4105ZLDS	gov		748:146	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc		gov		751:156	trang không đúng một mã động cơ của danh mục «| Speed Governor | Electric»
+không đọc		compr		751:160	trang không đúng một mã động cơ của danh mục «| Compression ratio | 17.3:1»
+không đọc	K4100D	gov		759:145	giá trị không qua SPEC.ok «| Governor | MECH»
+không đọc	1106A70TAG2,1206AE70TTAG1	cyl		762:107	trang không đúng một mã động cơ của danh mục «| Engine Cylinder | 6 Cylinder»
+không đọc	1106A70TAG2,1206AE70TTAG1	cyl		762:146	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 6»
+không đọc	1106A70TAG2,1206AE70TTAG1	gov		762:153	trang không đúng một mã động cơ của danh mục «| Governor | Electric»
+không đọc		cyl		763:107	giá trị không qua SPEC.ok «| Engine Cylinder | 4, 6 Cylinders | Alternator Brand | Stamford, Tecgen, Leroy Somer, Meccalte»
+không đọc		cyl		763:107	giá trị không qua SPEC.ok «| Engine Cylinder | 4, 6 Cylinders | Alternator Brand | Stamford, Tecgen, Leroy Somer, Meccalte»
+không đọc		cyl		763:131	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine MAX Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		gov		763:131	giá trị không qua SPEC.ok «| Genset Model | Genset Prime Power | Genset Standby Power | Engine Model | Engine MAX Power | Cylinders | Governor | Alternator Model | Fuel Consumption | Dimension (LxWxH) mm»
+không đọc		gov		770:123	trang không đúng một mã động cơ của danh mục «| Speed Governor | Electric / MECH / ECU / ECM»
+không đọc	N4100DS30	gov		774:158	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	6CTA83G1,6CTA83G2	cyl		777:160	trang không đúng một mã động cơ của danh mục «| No. of cylinders | 6»
+không đọc	6CTA83G1,6CTA83G2	compr		777:164	trang không đúng một mã động cơ của danh mục «| Compression Ratio | 17.3:1»
+không đọc	403A15G2	gov		779:146	giá trị không qua SPEC.ok «| Governor | MECH»
+không đọc	4RT5588D	gov		782:156	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	4B39G1	gov		796:153	giá trị không qua SPEC.ok «| Speed Governor | MECH»
+không đọc	1106A70TG1	gov		804:159	giá trị không qua SPEC.ok «| Governor | MECH»
+không đọc		cyl		805:138	trang không đúng một mã động cơ của danh mục «| Number Of Cylinders: | 6 CYLINDER»
+không đọc	4YT2320D	gov		812:151	giá trị không qua SPEC.ok «| Governor | MECH»
+không đọc	WP23CD25E200	gov		838:155	giá trị không qua SPEC.ok «| Governor | MECH»
+không đọc	N4105ZDS	gov		878:159	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	N4100DS30	gov		880:159	giá trị không qua SPEC.ok «| Governor | Mech»
+không đọc	YC6B180LD20			695:169	cột của YC6B180LD20: nhãn / giá trị không đọc được (gov) «| Governor | Electric | MECH»
+không đọc	6BTA59G2	cyl		106:128	giá trị không cho số (Vertical in-line) «| Cylinder arrangement | Vertical in-line»
+không đọc	NTA855G2A	cyl		112:131	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	4B39G11	cyl		113:130	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	NTA855G7A	cyl		114:129	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	1103A33TG2	cyl		116:123	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	1106A70TAG3	cyl		117:150	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	404D22G	cyl		118:133	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	1104A44TG2	cyl		120:123	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	1104C44TAG2	cyl		121:125	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	1106A70TAG4	cyl		122:134	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	KTAA19G6A	cyl		126:133	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	KTA19G3	cyl		136:126	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	6BT59G2	cyl		154:133	giá trị không cho số (Vertical in-line) «| Cylinder arrangement | Vertical in-line»
+không đọc	QC490D	cyl		169:138	giá trị không cho số (In-line) «| Cylinder arrangement | In-line»
+không đọc	Y490D	cyl		180:136	giá trị không cho số (In-line) «| Cylinder arrangement | In-line»
+không đọc	6BTA59G2	cyl		246:129	giá trị không cho số (Vertical in-line) «| Cylinder arrangement | Vertical in-line»
+không đọc	YC6B210LD20	cyl		257:145	giá trị không cho số (In-line) «| Cylinder arrangement | In-line»
+không đọc	6BT59G2	cyl		265:134	giá trị không cho số (Vertical in-line) «| Cylinder arrangement | Vertical in-line»
+không đọc	BF6L913	cyl		266:140	giá trị không cho số (In-line) «| Cylinder arrangement | In-line»
+không đọc	QC4105D	cyl		269:138	giá trị không cho số (In-line) «| Cylinder arrangement | In-line»
+không đọc	BF6L913C	cyl		283:149	giá trị không cho số (In-line) «| Cylinder arrangement | In-line»
+không đọc	QC4102D	cyl		309:134	giá trị không cho số (In-line) «| Cylinder arrangement | In-line»
+không đọc	WP23D47E201	cyl		464:145	giá trị không cho số (In-line) «| Cylinder arrangement | In-line»
+không đọc	R4105AZLD	cyl		476:144	giá trị không cho số (In-line) «| Cylinder arrangement | In-line»
+không đọc	4DX2275DHMS20W	compr		482:159	giá trị không cho số (171) «| Compression Ratio | 171»
+không đọc	4BTA39G2	cyl		490:128	giá trị không cho số (Vertical in-line) «| Cylinder arrangement | Vertical in-line»
+không đọc	1104A44TG1	cyl		529:138	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	4BTA39G11	cyl		539:153	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	12M33D1210E200	cyl		540:141	giá trị không cho số (V-type) «| Cylinder arrangement | V-type»
+không đọc	BF4M1013ECG2	cyl		560:145	giá trị không cho số (In-line) «| Cylinder arrangement | In-line»
+không đọc	1103A33TG1	cyl		563:143	giá trị không cho số (In-line) «| Cylinder arrangement | In-line»
+không đọc	R6105ZD	cyl		590:145	giá trị không cho số (In-line) «| Cylinder arrangement | In-line»
+không đọc	YC6M260LD20	cyl		601:134	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	404D22G	cyl		623:121	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	ZH4105D	cyl		662:139	giá trị không cho số (In-line) «| Cylinder arrangement | In-line»
+không đọc	KTA38G2B	cyl		663:150	giá trị không cho số (Vertical in Line) «| Cylinder Arrangement | Vertical in Line»
+không đọc	6LTAA89G2	cyl		669:150	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	YC6TF1660D31	cyl		675:143	giá trị không cho số (V-type) «| Cylinder arrangement | V-type»
+không đọc	KTA38G2A	cyl		683:150	giá trị không cho số (Vertical in Line) «| Cylinder Arrangement | Vertical in Line»
+không đọc	R6105IZLD	cyl		714:139	giá trị không cho số (In-line) «| Cylinder arrangement | In-line»
+không đọc	1104A44TG1	cyl		717:159	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	4B39G1	cyl		719:140	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	MN4100ZDS42	compr		721:167	giá trị không cho số (1 : 1) «| Compression Ratio | 1 : 1»
+không đọc	ZH4105D	cyl		742:140	giá trị không cho số (In-line) «| Cylinder arrangement | In-line»
+không đọc	1103A33TG1	cyl		754:142	giá trị không cho số (In-line) «| Cylinder arrangement | In-line»
+không đọc	1104A44TG2	cyl		767:161	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	6BTAA59G2	cyl		775:129	giá trị không cho số (Vertical in-line) «| Cylinder arrangement | Vertical in-line»
+không đọc	4BTA39G2	cyl		783:150	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	1106A70TG1	cyl		801:152	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	6BTAA59G2	cyl		843:135	giá trị không cho số (Vertical in-line) «| Cylinder arrangement | Vertical in-line»
+không đọc	6BTAA59G2	cyl		849:130	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	4BT39G1	cyl		860:143	giá trị không cho số (In-line) «| Cylinder Arrangement | In-line»
+không đọc	6LTAA89G2	cyl		891:136	giá trị không cho số (Vertical in-line) «| Cylinder arrangement | Vertical in-line»
+không đọc	4BTA39G2	cyl		898:128	giá trị không cho số (Vertical in-line) «| Cylinder arrangement | Vertical in-line»
+cần xác nhận	1103A33G	gov	cơ khí / điện tử		n414 «Mechanical»; n331 «Electric»; n447 «Mechanical or electronic»; n447 «Electric»
+cần xác nhận	1103A33TG1	compr	17.25 / 17.5		n563 «17.25:1»; n575 «17.25:1»; n790 «17.5:1»
+cần xác nhận	1103A33TG1	gov	cơ khí / điện tử		n414 «Mechanical»; n563 «MECH OR ELECTRIC»; n575 «Electrical»; n790 «Electric»
+cần xác nhận	1103A33TG2	compr	17.25 / 17.5		n655 «17.25:1»; n864 «17.5:1»
+cần xác nhận	1103A33TG2	gov	cơ khí / điện tử		n414 «Mechanical»; n116 «Mechanical»; n655 «Electric»
+cần xác nhận	1104A44TG2	gov	cơ khí / điện tử		n414 «Mechanical»; n120 «Mechanical»; n767 «Electronic»
+cần xác nhận	1104C44TAG2	compr	18.2 / 18.23		n121 «18.2:1»; n873 «18.23:1»
+cần xác nhận	1106A70TAG2	gov	cơ khí / điện tử		n414 «Mechanical»; n858 «Electric»
+cần xác nhận	1106A70TAG3	gov	cơ khí / điện tử		n414 «Mechanical»; n117 «Mechanical»; n702 «Electric»
+cần xác nhận	1106A70TG1	cyl	6 / 4		n414 «6L»; n556 «6L»; n156 «6»; n801 «6»; n804 «4»
+cần xác nhận	1206AE70TTAG1	compr	18 / 15.8		n115 «18:1»; n762 «15.8:1»
+cần xác nhận	403A15G2	cyl	3 / 4		n414 «3L»; n556 «3L»; n210 «4»; n645 «3»
+cần xác nhận	404A22G1	gov	cơ khí / điện tử		n414 «Mechanical»; n687 «Electric»
+cần xác nhận	4110/125Z09DYFD10W	cyl	4 / 6		n535 «4L»; n233 «6»
+cần xác nhận	4B39G11	compr	18 / 16.5		n103 «18:1»; n613 «18 : 1»; n825 «16.5:1»
+cần xác nhận	4B39G11	gov	điện tử / cơ khí		n651 «Electrical»; n103 «Mechanical»; n113 «Mechanical»; n322 «Mechanical»; n613 «Electric»; n825 «Mechanical»
+cần xác nhận	4B39G1	compr	16.5 / 17.3		n102 «16.5:1»; n796 «17.3:1»
+cần xác nhận	4B39G2	compr	17.3 / 18		n462 «17.3:1»; n605 «18:1»
+cần xác nhận	4BT39G1	compr	16.5 / 17.3		n104 «16.5:1»; n722 «17.3:1»
+cần xác nhận	4BTA39G13	compr	17.5 / 17.3		n107 «17.5:1»; n379 «17.3:1»
+cần xác nhận	4BTA39G2	compr	17.3 / 17.5 / 16.5		n187 «17.3:1»; n357 «17.5:1»; n490 «16.5:1»
+cần xác nhận	4DW9235DYFD10W	gov	cơ khí / điện tử		n535 «Mechanical»; n205 «Electric»
+cần xác nhận	4DX2365DYFD10W	gov	cơ khí / điện tử		n535 «Mechanical»; n243 «Electric»
+cần xác nhận	4DX2378DHMS20W	cyl	4 / 6		n535 «4L»; n588 «6 Cylinder in Line»
+cần xác nhận	4YT2320D	cyl	4 / 6		n763 «4L»; n155 «4»; n597 «6 Cylinder»; n723 «4 Cylinder»
+cần xác nhận	4YT2320D	gov	cơ khí / điện tử		n763 «Mechanical»; n597 «Electric»
+cần xác nhận	4YT2330D	gov	cơ khí / điện tử		n763 «Mechanical»; n570 «Electric»
+cần xác nhận	6BT59G2	compr	17.3 / 17.5		n407 «17.3:1»; n154 «17.5:1»; n265 «17.3:1»
+cần xác nhận	6BTA59G2	cyl	6 / 4		n651 «6L»; n101 «4»; n106 «6»; n246 «6 CYLINDER»; n791 «6 Cylinder in Line»
+cần xác nhận	6BTAA59G2	compr	17.3 / 16.5		n728 «17.3:1»; n775 «16.5:1»; n837 «17.3:1»
+cần xác nhận	6LTAA89G2	compr	16.6 / 16		n251 «16.6:1»; n657 «16.6:1»; n891 «16:1»
+cần xác nhận	6RT80132D	cyl	6 / 4		n763 «6L»; n185 «4»; n224 «6L»
+cần xác nhận	BF4M1013ECG2	cyl	4 / 6		n418 «4L»; n547 «4L»; n297 «4 Cylinder»; n297 «6»; n560 «4»
+cần xác nhận	BFM3C	gov	điện tử / cơ khí		n418 «Electrical»; n547 «ELECTRIC»; n157 «Mechanical»; n480 «Electric (GAC)»
+cần xác nhận	BFM3G2	gov	điện tử / cơ khí		n418 «Electrical»; n547 «ELECTRIC»; n614 «Mechanical»
+cần xác nhận	CA6DF2D14DYFD10W	gov	cơ khí / điện tử		n535 «Mechanical»; n550 «Electric»
+cần xác nhận	K4102D	gov	cơ khí / điện tử		n448 «Mechanical»; n362 «Mechanical»; n709 «Electric»
+cần xác nhận	N4105ZLD	gov	cơ khí / điện tử		n448 «Mechanical»; n520 «Mechanical or electronic»; n520 «Electric»
+cần xác nhận	R6105AZD	cyl	6 / 4		n448 «6L»; n538 «6L»; n434 «6L»; n826 «4 CYLINDER»
+cần xác nhận	R6105IZLD	gov	cơ khí / điện tử		n448 «Mechanical»; n333 «Mechanical»; n714 «ELECTRIC»
+cần xác nhận	R6105ZD	cyl	6 / 4		n448 «6L»; n538 «6L»; n590 «6»; n646 «6L»; n795 «4 CYLINDER»
+cần xác nhận	Y4102ZLD	compr	18.4 / 18		n203 «18.4:1»; n484 «18:1»
+cần xác nhận	Y4105D	compr	18 / 17.3		n127 «18:1»; n130 «17.3:1»
+cần xác nhận	YC4D60D25	compr	17.3 / 17.5		n667 «17.3:1»; n758 «17.5:1»
+cần xác nhận	YC6A245LD20	cyl	6 / 4		n438 «6»; n438 «4»
+cần xác nhận	YC6T660LD20	compr	14 / 18.4		n183 «14:1»; n569 «18.4:1»
+cần xác nhận	YD4EZLD	compr	18 / 17		n207 «18:1»; n298 «17:1»
+cần xác nhận	YND485D	gov	cơ khí / điện tử		n299 «Mechanical»; n267 «Mechanical»; n302 «Electric»
+cần xác nhận	ZH4105D	compr	17 / 18		n662 «17:1»; n727 «18:1»
