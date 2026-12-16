@@ -1,0 +1,595 @@
+phan	doi_tuong	muc	gia_tri
+1-ban-chuan-them	engine:12V2632	bore_stroke	"260 × 320"
+1-ban-chuan-them	engine:12V2632	cyl_layout	"V"
+1-ban-chuan-them	engine:12V2632	cylinders	12
+1-ban-chuan-them	engine:12V2632	displacement	204
+1-ban-chuan-them	engine:12V2632	power_hp	{"hp":5673,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:12V2632	power_kwm	{"kwm":4170,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:12V2632	speed	1000
+1-ban-chuan-them	engine:6190ZLC1	bore_stroke	"190 × 210"
+1-ban-chuan-them	engine:6190ZLC1	cyl_layout	"inline"
+1-ban-chuan-them	engine:6190ZLC1	cylinders	6
+1-ban-chuan-them	engine:6190ZLC1	displacement	35.73
+1-ban-chuan-them	engine:6190ZLC1	power_hp	{"hp":540,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:6190ZLC1	power_kwm	{"kwm":400,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:6190ZLC1	speed	1200
+1-ban-chuan-them	engine:6190ZLC2	bore_stroke	"190 × 210"
+1-ban-chuan-them	engine:6190ZLC2	cyl_layout	"inline"
+1-ban-chuan-them	engine:6190ZLC2	cylinders	6
+1-ban-chuan-them	engine:6190ZLC2	displacement	35.73
+1-ban-chuan-them	engine:6190ZLC2	power_hp	{"hp":450,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:6190ZLC2	power_kwm	{"kwm":330,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:6190ZLC2	speed	1000
+1-ban-chuan-them	engine:6190ZLC3	bore_stroke	"190 × 210"
+1-ban-chuan-them	engine:6190ZLC3	cyl_layout	"inline"
+1-ban-chuan-them	engine:6190ZLC3	cylinders	6
+1-ban-chuan-them	engine:6190ZLC3	displacement	35.73
+1-ban-chuan-them	engine:6190ZLC3	power_hp	{"hp":540,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:6190ZLC3	power_kwm	{"kwm":400,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:6190ZLC3	speed	1300
+1-ban-chuan-them	engine:8190ZLC	displacement	47.63
+1-ban-chuan-them	engine:8190ZLC	power_hp	{"hp":980,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:8190ZLC	power_kwm	{"kwm":720,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:8190ZLC	speed	1450
+1-ban-chuan-them	engine:8190ZLC1	bore_stroke	"190 × 210"
+1-ban-chuan-them	engine:8190ZLC1	cyl_layout	"inline"
+1-ban-chuan-them	engine:8190ZLC1	cylinders	8
+1-ban-chuan-them	engine:8190ZLC1	displacement	47.63
+1-ban-chuan-them	engine:8190ZLC1	power_hp	{"hp":816,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:8190ZLC1	power_kwm	{"kwm":600,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:8190ZLC1	speed	1200
+1-ban-chuan-them	engine:8190ZLC2	bore_stroke	"190 × 210"
+1-ban-chuan-them	engine:8190ZLC2	cyl_layout	"inline"
+1-ban-chuan-them	engine:8190ZLC2	cylinders	8
+1-ban-chuan-them	engine:8190ZLC2	displacement	47.63
+1-ban-chuan-them	engine:8190ZLC2	power_hp	{"hp":680,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:8190ZLC2	power_kwm	{"kwm":500,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:8190ZLC2	speed	1000
+1-ban-chuan-them	engine:8190ZLC3	bore_stroke	"190 × 210"
+1-ban-chuan-them	engine:8190ZLC3	cyl_layout	"inline"
+1-ban-chuan-them	engine:8190ZLC3	cylinders	8
+1-ban-chuan-them	engine:8190ZLC3	displacement	47.63
+1-ban-chuan-them	engine:8190ZLC3	power_hp	{"hp":884,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:8190ZLC3	power_kwm	{"kwm":650,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:8190ZLC3	speed	1300
+1-ban-chuan-them	engine:8L2632	bore_stroke	"260 × 320"
+1-ban-chuan-them	engine:8L2632	cyl_layout	"inline"
+1-ban-chuan-them	engine:8L2632	cylinders	8
+1-ban-chuan-them	engine:8L2632	displacement	136
+1-ban-chuan-them	engine:8L2632	power_hp	{"hp":3782,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:8L2632	power_kwm	{"kwm":2780,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:8L2632	speed	1000
+1-ban-chuan-them	engine:9L2632	bore_stroke	"260 × 320"
+1-ban-chuan-them	engine:9L2632	cyl_layout	"inline"
+1-ban-chuan-them	engine:9L2632	cylinders	9
+1-ban-chuan-them	engine:9L2632	displacement	153
+1-ban-chuan-them	engine:9L2632	power_hp	{"hp":4259,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:9L2632	power_kwm	{"kwm":3130,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:9L2632	speed	1000
+1-ban-chuan-them	engine:A12V190ZLC	compression	14.5
+1-ban-chuan-them	engine:A12V190ZLC	starting	"Electric starting or air starting"
+1-ban-chuan-them	engine:A12V190ZLC1	bore_stroke	"190 × 215"
+1-ban-chuan-them	engine:A12V190ZLC1	compression	14.5
+1-ban-chuan-them	engine:A12V190ZLC1	cyl_layout	"V"
+1-ban-chuan-them	engine:A12V190ZLC1	cylinders	12
+1-ban-chuan-them	engine:A12V190ZLC1	displacement	73.15
+1-ban-chuan-them	engine:A12V190ZLC1	power_hp	{"hp":1225,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:A12V190ZLC1	power_hp	{"hp":1470,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:A12V190ZLC1	power_kwm	{"kwm":1080,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:A12V190ZLC1	power_kwm	{"kwm":900,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:A12V190ZLC1	speed	1200
+1-ban-chuan-them	engine:A12V190ZLC1	speed	1350
+1-ban-chuan-them	engine:A12V190ZLC1	starting	"Electric starting or air starting"
+1-ban-chuan-them	engine:A12V190ZLC2	bore_stroke	"190 × 215"
+1-ban-chuan-them	engine:A12V190ZLC2	compression	14.5
+1-ban-chuan-them	engine:A12V190ZLC2	cyl_layout	"V"
+1-ban-chuan-them	engine:A12V190ZLC2	cylinders	12
+1-ban-chuan-them	engine:A12V190ZLC2	displacement	73.15
+1-ban-chuan-them	engine:A12V190ZLC2	power_hp	{"hp":1100,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:A12V190ZLC2	power_kwm	{"kwm":810,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:A12V190ZLC2	speed	1000
+1-ban-chuan-them	engine:A12V190ZLC2	starting	"Electric starting or air starting"
+1-ban-chuan-them	engine:AS6190ZLC2	bore_stroke	"190 × 275"
+1-ban-chuan-them	engine:AS6190ZLC2	cyl_layout	"inline"
+1-ban-chuan-them	engine:AS6190ZLC2	cylinders	6
+1-ban-chuan-them	engine:AS6190ZLC2	displacement	46.78
+1-ban-chuan-them	engine:AS6190ZLC2	power_hp	{"hp":1361,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:AS6190ZLC2	power_kwm	{"kwm":1000,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:AS6190ZLC2	speed	1200
+1-ban-chuan-them	engine:AS8190ZLC2	bore_stroke	"190 × 275"
+1-ban-chuan-them	engine:AS8190ZLC2	cyl_layout	"inline"
+1-ban-chuan-them	engine:AS8190ZLC2	cylinders	8
+1-ban-chuan-them	engine:AS8190ZLC2	displacement	62.38
+1-ban-chuan-them	engine:AS8190ZLC2	power_hp	{"hp":1796,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:AS8190ZLC2	power_kwm	{"kwm":1320,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:AS8190ZLC2	speed	1200
+1-ban-chuan-them	engine:B6190ZLC	bore_stroke	"190 × 210"
+1-ban-chuan-them	engine:B6190ZLC	cyl_layout	"inline"
+1-ban-chuan-them	engine:B6190ZLC	cylinders	6
+1-ban-chuan-them	engine:B6190ZLC	displacement	35.73
+1-ban-chuan-them	engine:B6190ZLC	power_hp	{"hp":610,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:B6190ZLC	power_kwm	{"kwm":450,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:B6190ZLC	speed	1450
+1-ban-chuan-them	engine:B6190ZLC1	bore_stroke	"190 × 210"
+1-ban-chuan-them	engine:B6190ZLC1	cyl_layout	"inline"
+1-ban-chuan-them	engine:B6190ZLC1	cylinders	6
+1-ban-chuan-them	engine:B6190ZLC1	displacement	35.73
+1-ban-chuan-them	engine:B6190ZLC1	power_hp	{"hp":540,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:B6190ZLC1	power_kwm	{"kwm":400,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:B6190ZLC1	speed	1200
+1-ban-chuan-them	engine:B6190ZLC2	bore_stroke	"190 × 210"
+1-ban-chuan-them	engine:B6190ZLC2	cyl_layout	"inline"
+1-ban-chuan-them	engine:B6190ZLC2	cylinders	6
+1-ban-chuan-them	engine:B6190ZLC2	displacement	35.73
+1-ban-chuan-them	engine:B6190ZLC2	power_hp	{"hp":450,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:B6190ZLC2	power_kwm	{"kwm":330,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:B6190ZLC2	speed	1000
+1-ban-chuan-them	engine:B6190ZLC3	bore_stroke	"190 × 210"
+1-ban-chuan-them	engine:B6190ZLC3	cyl_layout	"inline"
+1-ban-chuan-them	engine:B6190ZLC3	cylinders	6
+1-ban-chuan-them	engine:B6190ZLC3	displacement	35.73
+1-ban-chuan-them	engine:B6190ZLC3	power_hp	{"hp":540,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:B6190ZLC3	power_kwm	{"kwm":400,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:B6190ZLC3	speed	1300
+1-ban-chuan-them	engine:C6190ZLC	bore_stroke	"190 × 230"
+1-ban-chuan-them	engine:C6190ZLC	cyl_layout	"inline"
+1-ban-chuan-them	engine:C6190ZLC	cylinders	6
+1-ban-chuan-them	engine:C6190ZLC	displacement	39.13
+1-ban-chuan-them	engine:C6190ZLC	power_hp	{"hp":748,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:C6190ZLC	power_kwm	{"kwm":550,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:C6190ZLC	speed	1350
+1-ban-chuan-them	engine:C6190ZLC1	bore_stroke	"190 × 230"
+1-ban-chuan-them	engine:C6190ZLC1	cyl_layout	"inline"
+1-ban-chuan-them	engine:C6190ZLC1	cylinders	6
+1-ban-chuan-them	engine:C6190ZLC1	displacement	39.13
+1-ban-chuan-them	engine:C6190ZLC1	power_hp	{"hp":667,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:C6190ZLC1	power_kwm	{"kwm":490,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:C6190ZLC1	speed	1200
+1-ban-chuan-them	engine:C6190ZLC2	bore_stroke	"190 × 230"
+1-ban-chuan-them	engine:C6190ZLC2	cyl_layout	"inline"
+1-ban-chuan-them	engine:C6190ZLC2	cylinders	6
+1-ban-chuan-them	engine:C6190ZLC2	displacement	39.13
+1-ban-chuan-them	engine:C6190ZLC2	power_hp	{"hp":544,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:C6190ZLC2	power_kwm	{"kwm":400,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:C6190ZLC2	speed	1000
+1-ban-chuan-them	engine:C6190ZLC3	bore_stroke	"190 × 230"
+1-ban-chuan-them	engine:C6190ZLC3	cyl_layout	"inline"
+1-ban-chuan-them	engine:C6190ZLC3	cylinders	6
+1-ban-chuan-them	engine:C6190ZLC3	displacement	39.13
+1-ban-chuan-them	engine:C6190ZLC3	power_hp	{"hp":721,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:C6190ZLC3	power_kwm	{"kwm":530,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:C6190ZLC3	speed	1300
+1-ban-chuan-them	engine:C8190ZLC	bore_stroke	"190 × 230"
+1-ban-chuan-them	engine:C8190ZLC	cyl_layout	"inline"
+1-ban-chuan-them	engine:C8190ZLC	cylinders	8
+1-ban-chuan-them	engine:C8190ZLC	displacement	52.17
+1-ban-chuan-them	engine:C8190ZLC	power_hp	{"hp":735,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:C8190ZLC	power_kwm	{"kwm":540,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:C8190ZLC	speed	1000
+1-ban-chuan-them	engine:C8190ZLC1	bore_stroke	"190 × 230"
+1-ban-chuan-them	engine:C8190ZLC1	cyl_layout	"inline"
+1-ban-chuan-them	engine:C8190ZLC1	cylinders	8
+1-ban-chuan-them	engine:C8190ZLC1	displacement	52.17
+1-ban-chuan-them	engine:C8190ZLC1	power_hp	{"hp":884,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:C8190ZLC1	power_kwm	{"kwm":650,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:C8190ZLC1	speed	1200
+1-ban-chuan-them	engine:C8190ZLC2	bore_stroke	"190 × 230"
+1-ban-chuan-them	engine:C8190ZLC2	cyl_layout	"inline"
+1-ban-chuan-them	engine:C8190ZLC2	cylinders	8
+1-ban-chuan-them	engine:C8190ZLC2	displacement	52.17
+1-ban-chuan-them	engine:C8190ZLC2	power_hp	{"hp":952,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:C8190ZLC2	power_kwm	{"kwm":700,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:C8190ZLC2	speed	1300
+1-ban-chuan-them	engine:C8190ZLC3	bore_stroke	"190 × 230"
+1-ban-chuan-them	engine:C8190ZLC3	cyl_layout	"inline"
+1-ban-chuan-them	engine:C8190ZLC3	cylinders	8
+1-ban-chuan-them	engine:C8190ZLC3	displacement	52.17
+1-ban-chuan-them	engine:C8190ZLC3	power_hp	{"hp":1000,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:C8190ZLC3	power_kwm	{"kwm":735,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:C8190ZLC3	speed	1350
+1-ban-chuan-them	engine:G12V190ZLC1	bore_stroke	"190 × 210"
+1-ban-chuan-them	engine:G12V190ZLC1	cyl_layout	"V"
+1-ban-chuan-them	engine:G12V190ZLC1	cylinders	12
+1-ban-chuan-them	engine:G12V190ZLC1	power_hp	{"hp":1020,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:G12V190ZLC1	power_hp	{"hp":1360,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:G12V190ZLC1	power_kwm	{"kwm":1000,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:G12V190ZLC1	power_kwm	{"kwm":750,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:G12V190ZLC1	speed	1200
+1-ban-chuan-them	engine:G12V190ZLC1	speed	1450
+1-ban-chuan-them	engine:G12V190ZLC2	bore_stroke	"190 × 210"
+1-ban-chuan-them	engine:G12V190ZLC2	cyl_layout	"V"
+1-ban-chuan-them	engine:G12V190ZLC2	cylinders	12
+1-ban-chuan-them	engine:G12V190ZLC2	displacement	71.45
+1-ban-chuan-them	engine:G12V190ZLC2	power_hp	{"hp":844,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:G12V190ZLC2	power_kwm	{"kwm":620,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:G12V190ZLC2	speed	1000
+1-ban-chuan-them	engine:G12V190ZLC3	bore_stroke	"190 × 210"
+1-ban-chuan-them	engine:G12V190ZLC3	cyl_layout	"V"
+1-ban-chuan-them	engine:G12V190ZLC3	cylinders	12
+1-ban-chuan-them	engine:G12V190ZLC3	displacement	71.45
+1-ban-chuan-them	engine:G12V190ZLC3	power_hp	{"hp":1102,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:G12V190ZLC3	power_kwm	{"kwm":810,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:G12V190ZLC3	speed	1300
+1-ban-chuan-them	engine:G12V190ZLDT1	bore_stroke	"190 × 210"
+1-ban-chuan-them	engine:G12V190ZLDT1	cyl_layout	"V"
+1-ban-chuan-them	engine:G12V190ZLDT1	cylinders	12
+1-ban-chuan-them	engine:G12V190ZLDT1	displacement	71.5
+1-ban-chuan-them	engine:G12V190ZLDT1	speed	1200
+1-ban-chuan-them	engine:G12V190ZLDT1	starting	"Electric start"
+1-ban-chuan-them	engine:G6190ZLC	bore_stroke	"190 × 210"
+1-ban-chuan-them	engine:G6190ZLC	cyl_layout	"inline"
+1-ban-chuan-them	engine:G6190ZLC	cylinders	6
+1-ban-chuan-them	engine:G6190ZLC	power_hp	{"hp":735,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:G6190ZLC	power_kwm	{"kwm":540,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:G6190ZLC	speed	1450
+1-ban-chuan-them	engine:G6190ZLC1	bore_stroke	"190 × 210"
+1-ban-chuan-them	engine:G6190ZLC1	cyl_layout	"inline"
+1-ban-chuan-them	engine:G6190ZLC1	cylinders	6
+1-ban-chuan-them	engine:G6190ZLC1	displacement	35.37
+1-ban-chuan-them	engine:G6190ZLC1	power_hp	{"hp":612,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:G6190ZLC1	power_kwm	{"kwm":450,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:G6190ZLC1	speed	1200
+1-ban-chuan-them	engine:G6190ZLC2	bore_stroke	"190 × 210"
+1-ban-chuan-them	engine:G6190ZLC2	cyl_layout	"inline"
+1-ban-chuan-them	engine:G6190ZLC2	cylinders	6
+1-ban-chuan-them	engine:G6190ZLC2	displacement	35.37
+1-ban-chuan-them	engine:G6190ZLC2	power_hp	{"hp":517,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:G6190ZLC2	power_kwm	{"kwm":380,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:G6190ZLC2	speed	1000
+1-ban-chuan-them	engine:G6190ZLC3	bore_stroke	"190 × 210"
+1-ban-chuan-them	engine:G6190ZLC3	cyl_layout	"inline"
+1-ban-chuan-them	engine:G6190ZLC3	cylinders	6
+1-ban-chuan-them	engine:G6190ZLC3	displacement	35.37
+1-ban-chuan-them	engine:G6190ZLC3	power_hp	{"hp":653,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:G6190ZLC3	power_kwm	{"kwm":480,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:G6190ZLC3	speed	1300
+1-ban-chuan-them	engine:H12V190ZLC	bore_stroke	"190 × 215"
+1-ban-chuan-them	engine:H12V190ZLC	compression	14.5
+1-ban-chuan-them	engine:H12V190ZLC	cyl_layout	"V"
+1-ban-chuan-them	engine:H12V190ZLC	cylinders	12
+1-ban-chuan-them	engine:H12V190ZLC	power_hp	{"hp":2286,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:H12V190ZLC	power_kwm	{"kwm":1680,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:H12V190ZLC	speed	1450
+1-ban-chuan-them	engine:H12V190ZLC	starting	"Electric starting or air starting"
+1-ban-chuan-them	engine:H12V190ZLC1	bore_stroke	"190 × 215"
+1-ban-chuan-them	engine:H12V190ZLC1	compression	14.5
+1-ban-chuan-them	engine:H12V190ZLC1	cyl_layout	"V"
+1-ban-chuan-them	engine:H12V190ZLC1	cylinders	12
+1-ban-chuan-them	engine:H12V190ZLC1	displacement	73.15
+1-ban-chuan-them	engine:H12V190ZLC1	power_hp	{"hp":1891,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:H12V190ZLC1	power_kwm	{"kwm":1390,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:H12V190ZLC1	speed	1200
+1-ban-chuan-them	engine:H12V190ZLC1	starting	"Electric starting or air starting"
+1-ban-chuan-them	engine:H12V190ZLC2	bore_stroke	"190 × 215"
+1-ban-chuan-them	engine:H12V190ZLC2	compression	14.5
+1-ban-chuan-them	engine:H12V190ZLC2	cyl_layout	"V"
+1-ban-chuan-them	engine:H12V190ZLC2	cylinders	12
+1-ban-chuan-them	engine:H12V190ZLC2	displacement	73.15
+1-ban-chuan-them	engine:H12V190ZLC2	power_hp	{"hp":1578,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:H12V190ZLC2	power_kwm	{"kwm":1160,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:H12V190ZLC2	speed	1000
+1-ban-chuan-them	engine:H12V190ZLC2	starting	"Electric starting or air starting"
+1-ban-chuan-them	engine:H12V190ZLC3	bore_stroke	"190 × 215"
+1-ban-chuan-them	engine:H12V190ZLC3	compression	14.5
+1-ban-chuan-them	engine:H12V190ZLC3	cyl_layout	"V"
+1-ban-chuan-them	engine:H12V190ZLC3	cylinders	12
+1-ban-chuan-them	engine:H12V190ZLC3	displacement	73.15
+1-ban-chuan-them	engine:H12V190ZLC3	power_hp	{"hp":2041,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:H12V190ZLC3	power_kwm	{"kwm":1500,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:H12V190ZLC3	speed	1300
+1-ban-chuan-them	engine:H12V190ZLC3	starting	"Electric starting or air starting"
+1-ban-chuan-them	engine:H16V190ZLC	bore_stroke	"190 × 215"
+1-ban-chuan-them	engine:H16V190ZLC	cyl_layout	"V"
+1-ban-chuan-them	engine:H16V190ZLC	cylinders	16
+1-ban-chuan-them	engine:H16V190ZLC1	bore_stroke	"190 × 215"
+1-ban-chuan-them	engine:H16V190ZLC1	cyl_layout	"V"
+1-ban-chuan-them	engine:H16V190ZLC1	cylinders	16
+1-ban-chuan-them	engine:H16V190ZLC1	displacement	97.53
+1-ban-chuan-them	engine:H16V190ZLC1	power_hp	{"hp":2476,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:H16V190ZLC1	power_kwm	{"kwm":1820,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:H16V190ZLC1	speed	1200
+1-ban-chuan-them	engine:H16V190ZLC2	bore_stroke	"190 × 215"
+1-ban-chuan-them	engine:H16V190ZLC2	cyl_layout	"V"
+1-ban-chuan-them	engine:H16V190ZLC2	cylinders	16
+1-ban-chuan-them	engine:H16V190ZLC2	displacement	97.53
+1-ban-chuan-them	engine:H16V190ZLC2	power_hp	{"hp":2068,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:H16V190ZLC2	power_kwm	{"kwm":1520,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:H16V190ZLC2	speed	1000
+1-ban-chuan-them	engine:H16V190ZLC3	bore_stroke	"190 × 215"
+1-ban-chuan-them	engine:H16V190ZLC3	cyl_layout	"V"
+1-ban-chuan-them	engine:H16V190ZLC3	cylinders	16
+1-ban-chuan-them	engine:H16V190ZLC3	displacement	97.53
+1-ban-chuan-them	engine:H16V190ZLC3	power_hp	{"hp":2694,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:H16V190ZLC3	power_kwm	{"kwm":1980,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:H16V190ZLC3	speed	1300
+1-ban-chuan-them	engine:H16V190ZLT1	bore_stroke	"190 × 215"
+1-ban-chuan-them	engine:H16V190ZLT1	cyl_layout	"V"
+1-ban-chuan-them	engine:H16V190ZLT1	cylinders	16
+1-ban-chuan-them	engine:H16V190ZLT1	displacement	97.53
+1-ban-chuan-them	engine:H16V190ZLT1	speed	1200
+1-ban-chuan-them	engine:H16V190ZLT1	starting	"Gas/Electric start"
+1-ban-chuan-them	engine:H8L190ZLC1	bore_stroke	"190 × 215"
+1-ban-chuan-them	engine:H8L190ZLC1	cyl_layout	"inline"
+1-ban-chuan-them	engine:H8L190ZLC1	cylinders	8
+1-ban-chuan-them	engine:H8L190ZLC1	displacement	48.77
+1-ban-chuan-them	engine:H8L190ZLC1	power_hp	{"hp":1129,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:H8L190ZLC1	power_kwm	{"kwm":830,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:H8L190ZLC1	speed	1200
+1-ban-chuan-them	engine:H8L190ZLC2	bore_stroke	"190 × 215"
+1-ban-chuan-them	engine:H8L190ZLC2	cyl_layout	"inline"
+1-ban-chuan-them	engine:H8L190ZLC2	cylinders	8
+1-ban-chuan-them	engine:H8L190ZLC2	displacement	48.77
+1-ban-chuan-them	engine:H8L190ZLC2	power_hp	{"hp":952,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:H8L190ZLC2	power_kwm	{"kwm":700,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:H8L190ZLC2	speed	1000
+1-ban-chuan-them	engine:H8L190ZLC3	bore_stroke	"190 × 215"
+1-ban-chuan-them	engine:H8L190ZLC3	cyl_layout	"inline"
+1-ban-chuan-them	engine:H8L190ZLC3	cylinders	8
+1-ban-chuan-them	engine:H8L190ZLC3	displacement	48.77
+1-ban-chuan-them	engine:H8L190ZLC3	power_kwm	{"kwm":900,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:H8L190ZLC3	speed	1300
+1-ban-chuan-them	engine:L12V190ZLC1	bore_stroke	"190 × 255"
+1-ban-chuan-them	engine:L12V190ZLC1	cyl_layout	"V"
+1-ban-chuan-them	engine:L12V190ZLC1	cylinders	12
+1-ban-chuan-them	engine:L12V190ZLC2	bore_stroke	"190 × 255"
+1-ban-chuan-them	engine:L12V190ZLC2	cyl_layout	"V"
+1-ban-chuan-them	engine:L12V190ZLC2	cylinders	12
+1-ban-chuan-them	engine:L12V190ZLC2	displacement	86.72
+1-ban-chuan-them	engine:L12V190ZLC2	power_hp	{"hp":1361,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:L12V190ZLC2	power_kwm	{"kwm":1000,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:L12V190ZLC2	speed	1000
+1-ban-chuan-them	engine:L6190ZLC	bore_stroke	"190 × 255"
+1-ban-chuan-them	engine:L6190ZLC	compression	14.5
+1-ban-chuan-them	engine:L6190ZLC	displacement	43.38
+1-ban-chuan-them	engine:L6190ZLC	starting	"Electric starting or air starting"
+1-ban-chuan-them	engine:L6190ZLC1	bore_stroke	"190 × 255"
+1-ban-chuan-them	engine:L6190ZLC1	compression	14.5
+1-ban-chuan-them	engine:L6190ZLC1	cyl_layout	"inline"
+1-ban-chuan-them	engine:L6190ZLC1	cylinders	6
+1-ban-chuan-them	engine:L6190ZLC1	displacement	43.38
+1-ban-chuan-them	engine:L6190ZLC1	power_hp	{"hp":1020,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:L6190ZLC1	power_kwm	{"kwm":750,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:L6190ZLC1	speed	1200
+1-ban-chuan-them	engine:L6190ZLC1	starting	"Electric starting or air starting"
+1-ban-chuan-them	engine:L6190ZLC2	bore_stroke	"190 × 255"
+1-ban-chuan-them	engine:L6190ZLC2	compression	14.5
+1-ban-chuan-them	engine:L6190ZLC2	cyl_layout	"inline"
+1-ban-chuan-them	engine:L6190ZLC2	cylinders	6
+1-ban-chuan-them	engine:L6190ZLC2	displacement	43.38
+1-ban-chuan-them	engine:L6190ZLC2	power_hp	{"hp":850,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:L6190ZLC2	power_kwm	{"kwm":625,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:L6190ZLC2	speed	1000
+1-ban-chuan-them	engine:L6190ZLC2	starting	"Electric starting or air starting"
+1-ban-chuan-them	engine:L8190ZLC1	bore_stroke	"190 × 255"
+1-ban-chuan-them	engine:L8190ZLC1	cyl_layout	"inline"
+1-ban-chuan-them	engine:L8190ZLC1	cylinders	8
+1-ban-chuan-them	engine:L8190ZLC1	displacement	57.84
+1-ban-chuan-them	engine:L8190ZLC1	power_hp	{"hp":1361,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:L8190ZLC1	power_kwm	{"kwm":1000,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:L8190ZLC1	speed	1200
+1-ban-chuan-them	engine:L8190ZLC2	displacement	57.84
+1-ban-chuan-them	engine:S6190ZLC1	bore_stroke	"190 × 275"
+1-ban-chuan-them	engine:S6190ZLC1	cyl_layout	"inline"
+1-ban-chuan-them	engine:S6190ZLC1	cylinders	6
+1-ban-chuan-them	engine:S6190ZLC2	bore_stroke	"190 × 275"
+1-ban-chuan-them	engine:S6190ZLC2	cyl_layout	"inline"
+1-ban-chuan-them	engine:S6190ZLC2	cylinders	6
+1-ban-chuan-them	engine:S6190ZLC2	displacement	46.78
+1-ban-chuan-them	engine:S6190ZLC2	power_hp	{"hp":1020,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:S6190ZLC2	power_kwm	{"kwm":750,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:S6190ZLC2	speed	1000
+1-ban-chuan-them	engine:S6190ZLC4	displacement	46.78
+1-ban-chuan-them	engine:S6190ZLC5	bore_stroke	"190 × 275"
+1-ban-chuan-them	engine:S6190ZLC5	cyl_layout	"inline"
+1-ban-chuan-them	engine:S6190ZLC5	cylinders	6
+1-ban-chuan-them	engine:S6190ZLC5	displacement	46.78
+1-ban-chuan-them	engine:S6190ZLC5	power_hp	{"hp":1122,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:S6190ZLC5	power_kwm	{"kwm":825,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:S6190ZLC5	speed	1100
+1-ban-chuan-them	engine:S6190ZLC7	displacement	46.78
+1-ban-chuan-them	engine:S8190ZLC1	bore_stroke	"190 × 275"
+1-ban-chuan-them	engine:S8190ZLC1	cyl_layout	"inline"
+1-ban-chuan-them	engine:S8190ZLC1	cylinders	8
+1-ban-chuan-them	engine:S8190ZLC2	bore_stroke	"190 × 275"
+1-ban-chuan-them	engine:S8190ZLC2	cyl_layout	"inline"
+1-ban-chuan-them	engine:S8190ZLC2	cylinders	8
+1-ban-chuan-them	engine:S8190ZLC2	displacement	62.38
+1-ban-chuan-them	engine:S8190ZLC2	power_hp	{"hp":1361,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:S8190ZLC2	power_kwm	{"kwm":1000,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:S8190ZLC2	speed	1000
+1-ban-chuan-them	engine:S8190ZLC4	displacement	62.38
+1-ban-chuan-them	engine:S8190ZLC5	bore_stroke	"190 × 275"
+1-ban-chuan-them	engine:S8190ZLC5	cyl_layout	"inline"
+1-ban-chuan-them	engine:S8190ZLC5	cylinders	8
+1-ban-chuan-them	engine:S8190ZLC5	displacement	62.38
+1-ban-chuan-them	engine:S8190ZLC5	power_hp	{"hp":1497,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:S8190ZLC5	power_kwm	{"kwm":1100,"rating":null,"rpm":null}
+1-ban-chuan-them	engine:S8190ZLC5	speed	1100
+1-ban-chuan-them	engine:S8190ZLC7	displacement	62.38
+2-modelFacts-them	engine:8190ZLC	cyl	8 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:8190ZLC	bore	190 × 210 | jichai n101
+2-modelFacts-them	engine:8190ZLC	disp	47.63 | jichai n101
+2-modelFacts-them	engine:A12V190ZLC1	cyl	12 cylinders V type | jichai n102
+2-modelFacts-them	engine:A12V190ZLC1	bore	190 × 215 | jichai n102
+2-modelFacts-them	engine:A12V190ZLC1	disp	73.15 | jichai n102
+2-modelFacts-them	engine:A12V190ZLC1	cyl	12 cylinders V type | jichai n102
+2-modelFacts-them	engine:A12V190ZLC1	bore	190 × 215 | jichai n102
+2-modelFacts-them	engine:A12V190ZLC1	disp	73.15 | jichai n102
+2-modelFacts-them	engine:A12V190ZLC2	cyl	12 cylinders V type | jichai n102
+2-modelFacts-them	engine:A12V190ZLC2	bore	190 × 215 | jichai n102
+2-modelFacts-them	engine:A12V190ZLC2	disp	73.15 | jichai n102
+2-modelFacts-them	engine:G12V190ZLC1	cyl	12 cylinders V type | jichai n101
+2-modelFacts-them	engine:G12V190ZLC1	bore	190 × 210 | jichai n101
+2-modelFacts-them	engine:G12V190ZLC1	disp	71.45 | jichai n101
+2-modelFacts-them	engine:G12V190ZLC1	cyl	12 cylinders V type | jichai n101
+2-modelFacts-them	engine:G12V190ZLC1	bore	190 × 210 | jichai n101
+2-modelFacts-them	engine:G12V190ZLC1	disp	71.45 | jichai n101
+2-modelFacts-them	engine:H12V190ZLC	cyl	12 cylinders V type | jichai n104
+2-modelFacts-them	engine:H12V190ZLC	bore	190 × 215 | jichai n104
+2-modelFacts-them	engine:H12V190ZLC	disp	73.15 | jichai n104
+2-modelFacts-them	engine:H12V190ZLC1	cyl	12 cylinders V type | jichai n104
+2-modelFacts-them	engine:H12V190ZLC1	bore	190 × 215 | jichai n104
+2-modelFacts-them	engine:H12V190ZLC1	disp	73.15 | jichai n104
+2-modelFacts-them	engine:H12V190ZLC2	cyl	12 cylinders V type | jichai n104
+2-modelFacts-them	engine:H12V190ZLC2	bore	190 × 215 | jichai n104
+2-modelFacts-them	engine:H12V190ZLC2	disp	73.15 | jichai n104
+2-modelFacts-them	engine:H12V190ZLC3	cyl	12 cylinders V type | jichai n104
+2-modelFacts-them	engine:H12V190ZLC3	bore	190 × 215 | jichai n104
+2-modelFacts-them	engine:H12V190ZLC3	disp	73.15 | jichai n104
+2-modelFacts-them	engine:L6190ZLC	disp	43.38 | jichai n103
+2-modelFacts-them	engine:L6190ZLC1	cyl	6 cylinders, in-line | jichai n103
+2-modelFacts-them	engine:L6190ZLC1	bore	190 × 255 | jichai n103
+2-modelFacts-them	engine:L6190ZLC1	disp	43.38 | jichai n103
+2-modelFacts-them	engine:L6190ZLC2	cyl	6 cylinders, in-line | jichai n103
+2-modelFacts-them	engine:L6190ZLC2	bore	190 × 255 | jichai n103
+2-modelFacts-them	engine:L6190ZLC2	disp	43.38 | jichai n103
+2-modelFacts-them	engine:12V2632	cyl	12 cylinders V type | jichai n106
+2-modelFacts-them	engine:12V2632	bore	260 × 320 | jichai n106
+2-modelFacts-them	engine:12V2632	disp	204 | jichai n106
+2-modelFacts-them	engine:6190ZLC1	cyl	6 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:6190ZLC1	bore	190 × 210 | jichai n101
+2-modelFacts-them	engine:6190ZLC1	disp	35.73 | jichai n101
+2-modelFacts-them	engine:6190ZLC2	cyl	6 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:6190ZLC2	bore	190 × 210 | jichai n101
+2-modelFacts-them	engine:6190ZLC2	disp	35.73 | jichai n101
+2-modelFacts-them	engine:6190ZLC3	cyl	6 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:6190ZLC3	bore	190 × 210 | jichai n101
+2-modelFacts-them	engine:6190ZLC3	disp	35.73 | jichai n101
+2-modelFacts-them	engine:8190ZLC1	cyl	8 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:8190ZLC1	bore	190 × 210 | jichai n101
+2-modelFacts-them	engine:8190ZLC1	disp	47.63 | jichai n101
+2-modelFacts-them	engine:8190ZLC2	cyl	8 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:8190ZLC2	bore	190 × 210 | jichai n101
+2-modelFacts-them	engine:8190ZLC2	disp	47.63 | jichai n101
+2-modelFacts-them	engine:8190ZLC3	cyl	8 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:8190ZLC3	bore	190 × 210 | jichai n101
+2-modelFacts-them	engine:8190ZLC3	disp	47.63 | jichai n101
+2-modelFacts-them	engine:8L2632	cyl	8 cylinders, in-line | jichai n106
+2-modelFacts-them	engine:8L2632	bore	260 × 320 | jichai n106
+2-modelFacts-them	engine:8L2632	disp	136 | jichai n106
+2-modelFacts-them	engine:9L2632	cyl	9 cylinders, in-line | jichai n106
+2-modelFacts-them	engine:9L2632	bore	260 × 320 | jichai n106
+2-modelFacts-them	engine:9L2632	disp	153 | jichai n106
+2-modelFacts-them	engine:AS6190ZLC2	cyl	6 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:AS6190ZLC2	bore	190 × 275 | jichai n101
+2-modelFacts-them	engine:AS6190ZLC2	disp	46.78 | jichai n101
+2-modelFacts-them	engine:AS8190ZLC2	cyl	8 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:AS8190ZLC2	bore	190 × 275 | jichai n101
+2-modelFacts-them	engine:AS8190ZLC2	disp	62.38 | jichai n101
+2-modelFacts-them	engine:B6190ZLC	cyl	6 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:B6190ZLC	bore	190 × 210 | jichai n101
+2-modelFacts-them	engine:B6190ZLC	disp	35.73 | jichai n101
+2-modelFacts-them	engine:B6190ZLC1	cyl	6 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:B6190ZLC1	bore	190 × 210 | jichai n101
+2-modelFacts-them	engine:B6190ZLC1	disp	35.73 | jichai n101
+2-modelFacts-them	engine:B6190ZLC2	cyl	6 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:B6190ZLC2	bore	190 × 210 | jichai n101
+2-modelFacts-them	engine:B6190ZLC2	disp	35.73 | jichai n101
+2-modelFacts-them	engine:B6190ZLC3	cyl	6 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:B6190ZLC3	bore	190 × 210 | jichai n101
+2-modelFacts-them	engine:B6190ZLC3	disp	35.73 | jichai n101
+2-modelFacts-them	engine:C6190ZLC	cyl	6 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:C6190ZLC	bore	190 × 230 | jichai n101
+2-modelFacts-them	engine:C6190ZLC	disp	39.13 | jichai n101
+2-modelFacts-them	engine:C6190ZLC1	cyl	6 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:C6190ZLC1	bore	190 × 230 | jichai n101
+2-modelFacts-them	engine:C6190ZLC1	disp	39.13 | jichai n101
+2-modelFacts-them	engine:C6190ZLC2	cyl	6 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:C6190ZLC2	bore	190 × 230 | jichai n101
+2-modelFacts-them	engine:C6190ZLC2	disp	39.13 | jichai n101
+2-modelFacts-them	engine:C6190ZLC3	cyl	6 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:C6190ZLC3	bore	190 × 230 | jichai n101
+2-modelFacts-them	engine:C6190ZLC3	disp	39.13 | jichai n101
+2-modelFacts-them	engine:C8190ZLC	cyl	8 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:C8190ZLC	bore	190 × 230 | jichai n101
+2-modelFacts-them	engine:C8190ZLC	disp	52.17 | jichai n101
+2-modelFacts-them	engine:C8190ZLC1	cyl	8 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:C8190ZLC1	bore	190 × 230 | jichai n101
+2-modelFacts-them	engine:C8190ZLC1	disp	52.17 | jichai n101
+2-modelFacts-them	engine:C8190ZLC2	cyl	8 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:C8190ZLC2	bore	190 × 230 | jichai n101
+2-modelFacts-them	engine:C8190ZLC2	disp	52.17 | jichai n101
+2-modelFacts-them	engine:C8190ZLC3	cyl	8 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:C8190ZLC3	bore	190 × 230 | jichai n101
+2-modelFacts-them	engine:C8190ZLC3	disp	52.17 | jichai n101
+2-modelFacts-them	engine:G12V190ZLC2	cyl	12 cylinders V type | jichai n101
+2-modelFacts-them	engine:G12V190ZLC2	bore	190 × 210 | jichai n101
+2-modelFacts-them	engine:G12V190ZLC2	disp	71.45 | jichai n101
+2-modelFacts-them	engine:G12V190ZLC3	cyl	12 cylinders V type | jichai n101
+2-modelFacts-them	engine:G12V190ZLC3	bore	190 × 210 | jichai n101
+2-modelFacts-them	engine:G12V190ZLC3	disp	71.45 | jichai n101
+2-modelFacts-them	engine:G12V190ZLDT1	cyl	12 cylinders V type | jichai n111
+2-modelFacts-them	engine:G12V190ZLDT1	bore	190 × 210 | jichai n111
+2-modelFacts-them	engine:G12V190ZLDT1	disp	71.5 | jichai n111
+2-modelFacts-them	engine:G12V190ZLDT1	fuel	≤11000 | jichai n111
+2-modelFacts-them	engine:G12V190ZLDT1	start	Electric start | jichai n111
+2-modelFacts-them	engine:G6190ZLC	cyl	6 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:G6190ZLC	bore	190 × 210 | jichai n101
+2-modelFacts-them	engine:G6190ZLC	disp	35.37 | jichai n101
+2-modelFacts-them	engine:G6190ZLC1	cyl	6 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:G6190ZLC1	bore	190 × 210 | jichai n101
+2-modelFacts-them	engine:G6190ZLC1	disp	35.37 | jichai n101
+2-modelFacts-them	engine:G6190ZLC2	cyl	6 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:G6190ZLC2	bore	190 × 210 | jichai n101
+2-modelFacts-them	engine:G6190ZLC2	disp	35.37 | jichai n101
+2-modelFacts-them	engine:G6190ZLC3	cyl	6 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:G6190ZLC3	bore	190 × 210 | jichai n101
+2-modelFacts-them	engine:G6190ZLC3	disp	35.37 | jichai n101
+2-modelFacts-them	engine:H16V190ZLC	cyl	16 cylinders V type | jichai n104
+2-modelFacts-them	engine:H16V190ZLC	bore	190 × 215 | jichai n104
+2-modelFacts-them	engine:H16V190ZLC	disp	97.53 | jichai n104
+2-modelFacts-them	engine:H16V190ZLC1	cyl	16 cylinders V type | jichai n104
+2-modelFacts-them	engine:H16V190ZLC1	bore	190 × 215 | jichai n104
+2-modelFacts-them	engine:H16V190ZLC1	disp	97.53 | jichai n104
+2-modelFacts-them	engine:H16V190ZLC2	cyl	16 cylinders V type | jichai n104
+2-modelFacts-them	engine:H16V190ZLC2	bore	190 × 215 | jichai n104
+2-modelFacts-them	engine:H16V190ZLC2	disp	97.53 | jichai n104
+2-modelFacts-them	engine:H16V190ZLC3	cyl	16 cylinders V type | jichai n104
+2-modelFacts-them	engine:H16V190ZLC3	bore	190 × 215 | jichai n104
+2-modelFacts-them	engine:H16V190ZLC3	disp	97.53 | jichai n104
+2-modelFacts-them	engine:H16V190ZLT1	cyl	16 cylinders V type | jichai n112
+2-modelFacts-them	engine:H16V190ZLT1	bore	190 × 215 | jichai n112
+2-modelFacts-them	engine:H16V190ZLT1	disp	97.53 | jichai n112
+2-modelFacts-them	engine:H16V190ZLT1	fuel	≤9500 | jichai n112
+2-modelFacts-them	engine:H16V190ZLT1	start	Gas/Electric start | jichai n112
+2-modelFacts-them	engine:H8L190ZLC1	cyl	8 cylinders , in-line | jichai n104
+2-modelFacts-them	engine:H8L190ZLC1	bore	190 × 215 | jichai n104
+2-modelFacts-them	engine:H8L190ZLC1	disp	48.77 | jichai n104
+2-modelFacts-them	engine:H8L190ZLC2	cyl	8 cylinders , in-line | jichai n104
+2-modelFacts-them	engine:H8L190ZLC2	bore	190 × 215 | jichai n104
+2-modelFacts-them	engine:H8L190ZLC2	disp	48.77 | jichai n104
+2-modelFacts-them	engine:H8L190ZLC3	cyl	8 cylinders , in-line | jichai n104
+2-modelFacts-them	engine:H8L190ZLC3	bore	190 × 215 | jichai n104
+2-modelFacts-them	engine:H8L190ZLC3	disp	48.77 | jichai n104
+2-modelFacts-them	engine:L12V190ZLC1	cyl	12 cylinders V type | jichai n103
+2-modelFacts-them	engine:L12V190ZLC1	bore	190 × 255 | jichai n103
+2-modelFacts-them	engine:L12V190ZLC1	disp	86.72 | jichai n103
+2-modelFacts-them	engine:L12V190ZLC2	cyl	12 cylinders V type | jichai n103
+2-modelFacts-them	engine:L12V190ZLC2	bore	190 × 255 | jichai n103
+2-modelFacts-them	engine:L12V190ZLC2	disp	86.72 | jichai n103
+2-modelFacts-them	engine:L8190ZLC1	cyl	8 cylinders, in-line | jichai n103
+2-modelFacts-them	engine:L8190ZLC1	bore	190 × 255 | jichai n103
+2-modelFacts-them	engine:L8190ZLC1	disp	57.84 | jichai n103
+2-modelFacts-them	engine:L8190ZLC2	disp	57.84 | jichai n103
+2-modelFacts-them	engine:S6190ZLC1	cyl	6 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:S6190ZLC1	bore	190 × 275 | jichai n101
+2-modelFacts-them	engine:S6190ZLC1	disp	46.78 | jichai n101
+2-modelFacts-them	engine:S6190ZLC2	cyl	6 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:S6190ZLC2	bore	190 × 275 | jichai n101
+2-modelFacts-them	engine:S6190ZLC2	disp	46.78 | jichai n101
+2-modelFacts-them	engine:S6190ZLC4	disp	46.78 | jichai n101
+2-modelFacts-them	engine:S6190ZLC5	cyl	6 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:S6190ZLC5	bore	190 × 275 | jichai n101
+2-modelFacts-them	engine:S6190ZLC5	disp	46.78 | jichai n101
+2-modelFacts-them	engine:S6190ZLC7	disp	46.78 | jichai n101
+2-modelFacts-them	engine:S8190ZLC1	cyl	8 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:S8190ZLC1	bore	190 × 275 | jichai n101
+2-modelFacts-them	engine:S8190ZLC1	disp	62.38 | jichai n101
+2-modelFacts-them	engine:S8190ZLC2	cyl	8 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:S8190ZLC2	bore	190 × 275 | jichai n101
+2-modelFacts-them	engine:S8190ZLC2	disp	62.38 | jichai n101
+2-modelFacts-them	engine:S8190ZLC4	disp	62.38 | jichai n101
+2-modelFacts-them	engine:S8190ZLC5	cyl	8 cylinders, in-line | jichai n101
+2-modelFacts-them	engine:S8190ZLC5	bore	190 × 275 | jichai n101
+2-modelFacts-them	engine:S8190ZLC5	disp	62.38 | jichai n101
+2-modelFacts-them	engine:S8190ZLC7	disp	62.38 | jichai n101
