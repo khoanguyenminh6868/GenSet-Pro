@@ -33,6 +33,10 @@ const SHAPES = {
   kw: (c) => /^\d+(\.\d+)?kW$/.test(c),
   // bore × stroke in one cell (deman "105/120", "100*115")
   bs: (c) => /^\d{2,3}\s*[/*×xX]\s*\d{2,3}$/.test(c),
+  // cylinders as the saonon 2023 catalogue prints them ("4L", "6L", "12V", "16V")
+  cyl: (c) => /^\d{1,2}[LV]$/.test(c),
+  // a figure that may carry the catalogue's note mark "*" (saonon 2023 "242*": "вместимостью только двигателя")
+  numStar: (c) => /^\d+(\.\d+)?\*?$/.test(c),
   any: () => true,
 };
 // The figure of a power cell (a bare figure, or one with its unit "41kVA" / "33kW"), for `fits` only.
@@ -67,6 +71,44 @@ export const CATALOG_TEXT = {
   }],
 };
 
+// senci (catalogue-tiep, 16/12/2026; test `catalogue-senci.test.mjs`): "SENCI 2025 Industrial Genset catalogue" (202504287584), the
+// pages of ONE table each: "| SC21DCF | SC21DCE | 19 | 17 | 4B3.9-G11 | L4 | 3.9 | 1800*850*1300 | 710 | 2000*900*1250 | 900"
+// (open model, soundproof model, ESP kW, PRP kW, engine, cylinders, displacement L, open dimensions mm / weight kg, soundproof
+// dimensions / weight; the titles are bilingual and scattered over the lines of the marker). `keep`: the soundproof model is not
+// written (read as the engine). The page's frequency is its heading ("| DCEC | 50Hz") and its footer note ("rotating speed
+// 1500RPM, frequency 50Hz …"). Not read: the pages of TWO tables side by side ("| DCEC | 50Hz" + "| DCEC | 60Hz", DCEC 03–04,
+// YUCHAI, SDEC): the text does not tell which half is which (rows of the left half end with the 60 Hz note, the right half with
+// 50 Hz rows of other names), listed in the report; the Pangu (other columns), gas and NG / LPG pages. These rows were the old
+// one-cell tables n2001 (the `-layout` text, 12 tables, 0 records): the tables are removed, the source n2001 stays (its quote,
+// `productLines`, `controllers`).
+const SC_SHAPE = ["model", "model", "num", "num", "code", "any", "num", "dims", "num", "dims", "num"];
+const SC_HEADER = "| Model (Open Type) | ESP kW | PRP kW | Engine Model | Cyl | Displacement (L) | Open Type Dimension (mm) | Open Type Weight (Kg) | Soundproof Type Dimension (mm) | Soundproof Type Weight (Kg)";
+// WEICHAI 60Hz: five rows print the cylinder count of another engine (6M33… "8", 8M33… "12"), every other supplier writes 6 / 8 for
+// the same code (jet-power "6L" / "8L", uleengen, wiseke…, aosif): left out, listed (`drop`, the row as printed); no cell is changed.
+const SC_CYL = (row, cyl) => ({ line: row, why: `ô xi lanh "${cyl}" khác mọi NCC khác ghi cho cùng mã động cơ` });
+const SC_DROP = {
+  "WEICHAI 60Hz": [
+    SC_CYL("| SC718WCF | SC718WCE | 633 | 575 | 6M33D710E201 | 8 | 19.6 | 3800*1600*1900 | 6000 | 5300*2200*2300 | 7100", 8),
+    SC_CYL("| SC750WCF | SC750WCE | 660 | 600 | 6M33D740E311 | 8 | 19.6 | 3800*1600*1900 | 6200 | 5300*2200*2300 | 7300", 8),
+    SC_CYL("| SC800WCF | SC800WCE | 700 | 640 | 8M33D845E201 | 12 | 26.14 | 4300*1800*2000 | 6500 | 5500*2200*2400 | 7500", 12),
+    SC_CYL("| SC900WCF | SC900WCE | 800 | 720 | 8M33D909E201 | 12 | 26.14 | 4300*1800*2000 | 6200 | 5500*2200*2450 | 7600", 12),
+    SC_CYL("| SC1000WCF | SC1000WCE | 900 | 800 | 8M33D1012E311 | 12 | 26.14 | 4300*1800*2000 | 6350 | 5500*2200*2450 | 7800", 12),
+  ],
+};
+const sc = (label, freq, head, end) => ({ label, freq, start: head[0], head, header: SC_HEADER, shape: SC_SHAPE, power: [2, 3], kwOnly: true, above: [2, 3], keep: [0, 2, 3, 4, 5, 6, 7, 8, 9, 10], drop: SC_DROP[label] || [], ...(end ? { end } : {}) });
+CATALOG_TEXT.senci = [{
+  file: "202504287584",
+  model: /^SC\d+[A-Z]+$/,
+  sections: [
+    sc("DCEC 50Hz (trang 01)", 50, ["| DCEC | 50Hz","| CUMMINS SERIES | 技术参数 Technical Parameters","| 康明斯系列DCEC | Soundproof","| Open | Soundproof","| ESP | PRP","| Engine | Cyl","| Displacement | Open TypeDimention","| Weight | TypeDimention","Weight","| Type | Type","| 备用 | 常用","| Model | 缸","| 排量 | 开架尺寸","| 重量 | 静音尺寸","重量","| 开架机型 | 静音机型","| kW | kW","| 动力型号 | 数","| L | mm","| Kg | mm","Kg"], "| 03. | .04"),
+    sc("CCEC 50Hz", 50, ["| 康明斯系列CCEC | 50Hz","YUCHAI SERIES","| Soundproof | 玉柴系列","| Open | Soundproof","| ESP | PRP","| Engine | Cyl","| Displacement | Open TypeDimention","| Weight | TypeDimention","Weight","| Type | Type","| 备用 | 常用","| Model | 缸","| 排量 | 开架尺寸","| 重量 | 静音尺寸","重量","| 开架机型 | 静音机型","| kW | kW","| 动力型号 | 数","| L | mm","| Kg | mm","Kg"], "| YUCHAI | 50Hz"),
+    sc("WEICHAI 50Hz", 50, ["| WEICHAI | 50Hz","| WEICHAI SERIES | 技术参数 Technical Parameters","| 潍柴系列 | Open","| Soundproof | Engine","| Cyl | Displacement","| Open TypeDimention | Weight","| Soundproof | Weight","| Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","重量","| 开架机型 | 静音机型","| 备用 | 常用","| 动力型号 | 数","静音尺寸","| kW | kW","| L | mm","| Kg | mm","Kg"]),
+    sc("WEICHAI 60Hz", 60, ["| WEICHAI | 60Hz","| 技术参数 Technical Parameters | SDEC SERIES","| Open | Soundproof","| Engine | Cyl","| Displacement | Open TypeDimention","| Weight | Soundproof","| Weight | 上柴系列","| Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","重量","| 开架机型 | 静音机型","| 备用 | 常用","| 动力型号 | 数","静音尺寸","| kW | kW","| L | mm","| Kg | mm","Kg"], "| SDEC | 50Hz"),
+    sc("PERKINS 50Hz", 50, ["| PERKINS SERIES | PERKINS | 50Hz","技术参数 Technical Parameters","| 珀金斯系列 | Open","| Soundproof | Engine","| Cyl | Displacement","| Open TypeDimention | Weight","| Soundproof | Weight","| Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","重量","| 开架机型 | 静音机型","| 备用 | 常用","| 动力型号 | 数","静音尺寸","| kW | kW","| L | mm","| Kg | mm","Kg"]),
+    sc("VOLVO PENTA 50Hz (trang 17–18)", 50, ["| 17. | .18","| Open | Soundproof","| Engine | Cyl","| Displacement | Open TypeDimention","| Weight | Soundproof","Weight","| Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","重量","| 开架机型 | 静音机型","| 备用 | 常用","| 动力型号 | 数","静音尺寸","| kW | kW","| L | mm","| Kg | mm","Kg"], "| PANGU SERIES | PANGU | 50Hz"),
+  ],
+}];
+
 // long-gen "Product-catalogue": KW | KVA under PrimePower then Standby Power; two alternator columns (the reader takes the
 // one it knows, as on long-gen's web rows); "N/A" prime cells fail the figure shape (the row would read as one rating).
 const LG_POW = ["PrimePower KW", "PrimePower KVA", "Standby Power KW", "Standby Power KVA"];
@@ -94,6 +136,83 @@ CATALOG_TEXT["long-gen"] = [{
     lg("trang 31–32 — LONGEN", 50, ["| GENERATOR | LONGEN 50Hz 3P", "| Model | PrimePower", "| Standby | Power", "| Engine | Alternator", "| Dimension | &", "Weight", "| Powered by LONGEN. | KW", "| KVA | KW", "| KVA | LONGEN | LONGEN", "| L*W*H(mm) | KG", "| L*W*H(mm) | KG", ...LG_TAIL], "LONGEN", ["LONGEN"], { end: "| 35 | 36" }),
   ],
 }];
+
+// saonon (catalogue-tiep, 16/12/2026; test `catalogue-saonon.test.mjs`): the 2019 English series sheets (one PDF a make and
+// frequency, each also printed in Chinese and in Russian with the same rows: read the English one). Every set is one line of
+// 16 cells: "| S10JSP | S10JSPS | 10 | 8 | 9 | 7 | 2.6 | 1500×650×1225 | 2200×1033×1304 | 425 | 896 | 160 | 403A-11G1 | 4.9 |
+// 5.2 | LSA40VS1" (open model, silent model, standby kVA / kW, prime kVA / kW, fuel L/h at 100 %, dimensions open / silent,
+// weight open / silent, fuel tank, engine, lube oil, coolant, alternator; the order of the `-layout` text and of the Chinese
+// sheet's titles "开式机组 | 静音机组 … 燃油箱 | 发动机型号 | 机油容量 | 冷却液容量"). The PDF scatters the titles over many
+// lines (the marker is every one of them, word for word); the header written is one line in the row's order. `keep`: the
+// silent model is not written (the reader would take it as the engine, the second model cell): the row is the open set's
+// (its silent cells are the encSpecs). Two tables side by side (Cummins "POWERED BY CCEC | POWERED BY DCEC"): `side` — a line
+// of 2 × 16 cells is two rows, each read whole (a line of any other count is left out, listed). Left out, listed: a row of
+// another engine under a set printed with "/" for its cells ("| / | / | 87 | … | NTAA855-G7A |"), a row with the brand /
+// emission cell of the first column ("| Shanghai | S1500SSM | …", "| National stageⅡ | S165YC | …"), a row cut over lines.
+// The silent-canopy sheet (`…042612455`, Cummins | Perkins side by side, three alternator makes a row, the Perkins rows cut
+// into the next line) is not read. A row whose model + every code is on a row of the record already (the 2023 catalogue
+// n2001–2078) is not added (`known`).
+// The editions do not agree (soát chéo EN ↔ CN ↔ RU, every row read): the COOLANT column differs in 58 rows (EN "98" ↔ CN / RU
+// "67" for KTA19, "234" ↔ "149" / "162" for 4008TAG…) → that column is not written for any sheet (nothing chosen); a row whose
+// other cells differ between editions is left out (`drop`, the row as the English sheet prints it, the edition's cells).
+const SN_MODEL = /^S\d+[A-Z]+\d?[A-Z]*$/;
+const SN_SHAPE = ["model", "model", "num", "num", "num", "num", "num", "dims", "dims", "num", "num", "num", "code", "num", "num", "code"];
+const snHeader = (alt) => `| Model (Open Type) | Standby power kVA | Standby power kW | Prime Power kVA | Prime Power kW | Engine Model | Alternator Model ${alt} | Fuel Cons. 100% (L/h) | Dimension (Open Type) L×W×H(mm) | Weight (Open Type) (kg) | Dimension (Silent Canopy) L×W×H(mm) | Weight (Silent Canopy) (kg) | Fuel tank capacity (L) | Lube Capacity (L)`;
+const SN_DROP = {
+  "20190627034437862": [["| S90AC | S90ACS | 90 | 72 | 82 | 66 | 17.5 | 2200×830×1250 | 3200×1133×1766 | 1150 | 1978 | 374 | QSB5-G3 | 12.2 | 25 | UCI224G", "bản Nga 20190716044727617 in kích thước trần 1500×830×1250"]],
+  "20190627035242674": [
+    ["| S65HC | S65HCS | 63 | 50 | 56 | 45 | 13.8 | 1900×783×1257 | 2350×1133×1516 | 975 | 1540 | 267 | 4BTA3.9-G2 | 11 | 23 | UCI224E", "bản Nga 20190716044241180 in công suất 66 | 53 | 60 | 48"],
+    ["| S115HC | S115HCS | 115 | 92 | 105 | 84 | 23.6 | 2200×830×1278 | 3200×1133×1766 | 1297 | 2084 | 374 | 6BT5.9-G2 | 16 | 24 | UCI274D", "bản Nga 20190716044241180 in prime 106 | 85"],
+    ["| S125HC | S125HCS | 125 | 100 | 115 | 92 | 25.5 | 2200×830×1325 | 3200×1133×1766 | 1297 | 2130 | 374 | 6BTA5.9-G2 | 16 | 27 | UCI274D", "bản Nga 20190716044241180 in prime 112 | 90"],
+    ["| S1000CC | S1000CCS | 1000 | 800 | 910 | 728 | 196 | 4200×1805×2383 | 6058×2438×2896 | 7140 | 12450 | 1800 | KTA38-G2A | 135 | 235 | HCI634H", "bản Nga 20190716044241180 in prime 900 | 720"],
+  ],
+};
+// "S250CC" … "S1650CC" (CCEC, 50 Hz; 23 rows) were left out until the catalog's code reader took "250CC" for a displacement
+// (catalogue-tiep-2 C3: `SAONON_CC` of web/catalog.js `isCode`); they are read as every other row.
+const snFile = (file, label, freq, alt, head) => ({ file, model: SN_MODEL, sections: [{ label, freq, start: head[0], head, header: snHeader(alt), shape: SN_SHAPE,
+  power: [2, 3, 4, 5], keep: [0, 2, 3, 4, 5, 12, 15, 6, 7, 9, 8, 10, 11, 13], side: true,
+  drop: [...(SN_DROP[file] || []).map(([line, why]) => ({ line, why: `các bản in khác số: ${why}` }))] }] });
+CATALOG_TEXT.saonon = [
+  snFile("20190627034437862", "DIESEL GENSET POWERED BY IMPORTED CUMMINS", 50, "STAMFORD", ["DIESEL GENSET","POWERED BY IMPORTED CUMMINS","| General Specification | Engine Specification","Alternator Model","| Standby power | Prime Power","| Cons | Dimension | Dimension","| Weight | Weight","fuel tank","| Silent | Lube","Coolant","| Open Type | Silent Canopy | 100%","| （Open Type） | （Silent Canopy）","| Open Type | Canopy","| capacity | Engine Model","| Capacity | Capacity","STAMFORD","| kVA | kW","| kVA | kW","| （L/h） | L×W×H（mm）","| L×W×H(mm) | （kg） | （kg）","| （L） | (L) | (L)"]),
+  snFile("20190627035137518", "DIESEL GENSET POWERED BY PERKINS", 50, "LEROYSOMER", ["DIESEL GENSET","POWERED BY PERKINS","| General | Specification","| Engine | Specification","Alternator Model","| Standby | Prime Power","| power | Cons","| Dimension | Dimension","| Weight | Weight","| fuel tank | Lube","Coolant","| Open Type | Silent | 100%","| （Open Type） | （Silent Canopy）","| Open Type | Silent","| capacity | Engine","| Model | Capacity","| capacity | LEROYSOMER","| Canopy | （L/h）","| L×W×H（mm） | L×W×H(mm)","| （kg） | Canopy","| （L） | (L) | (L)","| kVA | kW","| kVA | kW","（kg）"]),
+  snFile("20190627035242674", "DIESEL GENSET POWERED BY CCEC | POWERED BY DCEC", 50, "STAMFORD", ["| DIESEL GENSET | DIESEL GENSET","| POWERED BY CCEC | POWERED BY DCEC","| General | Specification","| Engine Specification | Alternator","| General Specification | Engine","| Specification | Alternator","| Model | Model","| Standby | power","| Prime | Power","| Cons | Dimension | Dimension","| Weight | Weight","| fuel tank | Lube","| Coolant | Weight | Weight","| Open Type | Silent Canopy | 100%","| （Open Type） | （Silent Canopy）","| Open | Silent","| capacity | Engine Model","| Capacity | Capacity","| STAMFORD | Standby power","| Prime Power | Cons","| Dimension | Dimension","| fuel tank | Lube","Coolant","| Type | Canopy","| Open Type | Silent Canopy | 100%","| （Open Type） | （Silent Canopy）","| Open | Silent","| capacity | Engine Model","| Capacity | Capacity","STAMFORD","| kVA | kW","| kVA | kW","| （L/h） | L×W×H（mm）","| L×W×H(mm) | （kg） | （kg）","| （L） | (L) | (L)","| （L/h） | Type","| Canopy | （L）","| kVA | kW","| kVA | kW","| L×W×H（mm） | L×W×H(mm)","| （kg） | （kg）","| (L) | (L)"]),
+  snFile("20190627035317330", "DIESEL GENSET POWERED BY MITSUBISHI", 50, "STAMFORD", ["DIESEL GENSET","POWERED BY MITSUBISHI","50Hz3Ph400VPf0.8","| General | Specification","| Engine | Specification","Alternator Model","| Standby | power","| Prime | Power","| Cons | Dimension | Dimension","| Weight | Weight","| Fuel tank | Lube","Coolant","| Brand | Open Type","| Silent Canopy | 100%","| （Open Type） | （Silent Canopy）","| Open Type | Silent","| Capacity | Engine Model","| Capacity | Capacity","STAMFORD","| （L/h） | （kg）","| Canopy | （L）","| (L) | (L)","| kVA | kW","| kVA | kW","| L×W×H（mm） | L×W×H(mm)","（kg）"]),
+  snFile("20190627042228893", "DIESEL GENSET POWERED BY YUCHAI", 50, "STAMFORD", ["DIESEL GENSET","POWERED BY YUCHAI","| General | Specification","| Engine Spe | cifica","| tion | Alternator","Model","| Type | Standby","| Prime | Power","| Cons | Dimension | Dimension","| Weight | Weight","| fuel | Lube","| Open | Silent","| power | 100%","| （Open Type） | （Silent Canopy）","| Open | Silent","Coolant","| Type | Canopy","| Type | Canopy","| tank | Engine Model","| C | apaci","| ty | Capacity","STAMFORD","| kVA | kW","| kVA | kW","| （L/h） | L×W×H（mm）","| L×W×H(mm) | （kg） | （kg）","| c | apacity","| (L) | (L)"]),
+  snFile("20190627043433565", "DIESEL GENSET POWERED BY IMPORTED CUMMINS", 60, "STAMFORD", ["DIESEL GENSET","| POWERED BY IMPORTED | CUMMINS","| General | Specification","| Engine Specification | Alternator Model","| Stand by | power","| Prime | Power","| Cons | Dimension | Dimension","| Weight | Weight","| Fuel tank | Lube","Coolant","| Open Type | Silent Canopy | 100%","| L×W×H(mm) | L×W×H(mm)","| (kg) | (kg)","| capacity | EngineModel","| Capacity | capacity","STAMFORD","| 开架型机组 | (L/h)","| Open Type | Silent Canopy","| Open Type | Silent","| (L) | (L) | (L)","Canopy"]),
+  snFile("20190627043534034", "DIESEL GENSET POWERED BY DCEC | POWERED BY CCEC", 60, "STAMFORD", ["| DIESEL GENSET | DIESEL GENSET","| POWERED BY DCEC | POWERED BY CCEC","| Alternator | General","| Specification | Engine","| Specification | Alternator","| General | Specification","| Engine | Specification","| Model | Model","| Standby | Prime","| Power | Cons","| Dimension | Dimension","| Weight | Weight","| fuel tank | Lube","Coolant","| Standbypower | Prime Power","| Cons | Dimension | Dimension","| Weight | Weight","| fuel tank | Lube","| Coolant | Open Type","| Silent Canopy | power | 100%","| （Open Type） | （Silent Canopy）","| Open Type | Silent","| capacity | Engine","| Model | Capacity | Capacity","STAMFORD","| Open Type Silent Canopy | 100%","| （Open Type） | （Silent Canopy）","| Open Type | Silent","| capacity | Engine","| Model | Capacity | Capacity","| STAMFORD | （L/h）","| L×W×H（mm） | （kg）","| Canopy | （L）","| (L) | (L)","| Canopy | kVA","| kW | kVA","| kW | L×W×H(mm)","（kg）","| kVA | kW","| kVA | kW","| （L/h） | L×W×H（mm）","| L×W×H(mm) | （kg） | （kg）","| （L） | (L) | (L)"]),
+  snFile("20190627043645877", "DIESEL GENSET POWERED BY PERKINS", 60, "LEROYSOMER", ["DIESEL GENSET","POWERED BY PERKINS","| General | Specification","| Engine Specification | Alternator Model","| Standby | Prime Power","Weight","| power | Cons","| Dimension | Dimension","| Weight | Silent","| fuel tank | Lube","Coolant","| Open Type Silent Canopy | 100%","| （Open Type） | （Silent Canopy）","| Open Type | Canopy","| capacity | EngineModel","| Capacity | Capacity","LEROYSOMER","| kVA | kW","| kVA | kW","| （L/h） | L×W×H（mm）","| L×W×H(mm) | （kg） | （kg）","| （L） | (L) | (L)"]),
+];
+// saonon catalogue 2023 (Russian, 20231220145229031; catalogue-tiep-2 C4, Khoa 16/12/2026 "theo đề xuất"; test
+// `catalogue-saonon-2023.test.mjs`): four series tables, all "50Hz 3Ph 400V Pf0.8" — SC (Cummins / CCEC), S YC (Yuchai), SSM
+// (Mitsubishi) and SYM (MTU) printed beside SSM on the same lines (`parts`: a line of 16 cells is an SSM row, 12 a SYM row, 28
+// one of each). The marker is every heading line word for word (Russian); the header
+// written gives the columns in English, in the words of the 2019 English sheets of the same series ("Резервная мощность" =
+// Standby power, "Основная мощность" = Prime Power, "Расход топлив 100% (L/h)", "Стандартная форма." = Open Type, "Беззвучный
+// режим." = Silent Canopy, "Модель двигателя", "объём", "Цилиндров", "Ёмкость машинного масла (L)", "Модель генератора"): the
+// order of the columns is the order of the heading words in the `-layout` text, and the oil figure is the 2019 sheets' Lube
+// Capacity for the same sets (S30HC 11, S45HC 11 …). Not written: the coolant column ("Ёмкость охлаждающей жидкости", as for the
+// 2019 sheets: the editions print other figures). These tables replace the old one-row `-layout` tables n2001–2078 whose row
+// they hold whole (`SN23_OLD` of the reading notes): an old table with no row read here stays.
+const SN23 = "20231220145229031";
+const SN23_HEADER = "| Model | Standby power kVA | Standby power kW | Prime Power kVA | Prime Power kW | Engine Model | Alternator Model | Fuel Cons. 100% (L/h) | Dimension (Open Type) L×W×H(mm) | Weight (Open Type) (kg) | Dimension (Silent Canopy) L×W×H(mm) | Weight (Silent Canopy) (kg) | Displacement (L) | Cylinders | Lube Capacity (L)";
+const SN23_SHAPE = ["model", "num", "num", "num", "num", "num", "dims", "num", "dims", "num", "code", "num", "cyl", "num", "numStar", "code"];
+const SN23_KEEP = [0, 1, 2, 3, 4, 10, 15, 5, 6, 7, 8, 9, 11, 12, 13];
+const SN23_YM_HEADER = "| Model | Standby power kVA | Standby power kW | Prime Power kVA | Prime Power kW | Engine Model | Alternator Model | Fuel Cons. 100% (L/h) | Displacement (L) | Cylinders | Lube Capacity (L)";
+const SN23_H_SC = ["| 50Hz 3Ph | 400V Pf0.8", "| Резервная | Основная", "| Расход | Стандартная форма.", "| Беззвучный режим. | Мотор!", "Генератор.", "| мощность | мощность", "| Стандартная | топлив", "| модель | 100%", "Ёмкость", "| Внешний размер | вес", "| Внешний размер | вес", "| Цилиндров Ёмкость охлаждающей | Модель", "| экипажа | kVA", "| kW | kVA", "| kW | Модель двигателя", "| объём | счита машинного жидкости", "| (L/h) | L×W×H (mm)", "| (kg) | L×W×H (mm)", "| (kg) | маслаL)", "генератора", "(L)", "SC Cер"];
+const SN23_H_YC = ["50Hz 3Ph 400V Pf0.8", "| Резервная | Основная", "| Стандартная | форма.", "| Беззвучный режим. | Мотор!", "Генератор.", "| мощность | мощность", "Расход", "| Стандартная | топлив", "| модель | 100%", "| Внешний размер | вес | вес", "| Цилиндров | Ёмкость", "| S | YC Cер", "| экипажа | kVA", "| kW | kVA", "| kW | (L/h)", "| Внешний размер | Модель двигателя", "| объём | счита Ёмкостьохлаждающей", "Модель", "машинного жидкости", "| L×W×H (mm) | (kg)", "| L×W×H (mm) | (kg)", "| (L) | генератора", "маслаL)"];
+const SN23_H_SM = ["| 50Hz | 3Ph 400V Pf0.8 | 50Hz 3Ph | 400V Pf0.8", "| Резервная | Основная", "| Расход | Стандартная", "| форма. | Беззвучный режим.", "| Мотор! | Генератор.", "| Резервная | Основная", "| Расход | Мото", "| р! | Генератор.", "| мощность | мощность | мощность | мощность", "| Стандартная | топлив", "| Стандартная | топлив", "| модель | 100%", "| Внешний размер | вес", "| Внешний размер | вес", "| Цилиндров Ёмкость | Ёмкость", "| Модель | модель | 100%", "| Ёмкость | Ёмкость", "Модель", "| экипажа | kVA", "| kW | kVA", "| kW | Модель двигателя", "| объём | счита машинногоохлаждающей", "| экипажа | kVA", "| kW | kVA", "| kW | (L/h)", "| Модель двигателя | объём", "| Цилиндров | машинного", "охлаждающей", "| (L/h) | L×W×H (mm)", "| (kg) | L×W×H (mm)", "| (kg) | маслаL)", "| жидкости генератора | счита", "| маслаL) | жидкости", "генератора", "| (L) | (L)"];
+const sn23 = (label, head, extra) => ({ label, freq: 50, start: head[0], head, header: SN23_HEADER, shape: SN23_SHAPE, power: [1, 2, 3, 4], keep: SN23_KEEP, ...extra });
+CATALOG_TEXT.saonon.push({ file: SN23, model: SN_MODEL, known: false, sections: [
+  // page 01 prints its list "1 Международный известный бренд…" beside the last rows: the line is 1–2 cells of that text + the
+  // 16 cells of the row (S1375CC … S1875CC); the row is the 16 cells at the end, checked as any row.
+  sn23("SC Cер", SN23_H_SC, { parts: { 16: [0], 17: [1], 18: [2] } }),
+  sn23("S YC Cер", SN23_H_YC),
+  sn23("SSM Cep", SN23_H_SM, { parts: { 16: [0], 28: [0], 12: [] }, end: "| 05 | Точные данные определяются окончательной доставкой заказа",
+    drop: [{ line: "| S1375SSM | 1375 | 1100 | 1250 | 1000 | 2266 | 4550*2200*2443 | 9000 | 12192*2438*2896 | 14400 | S12R-PTA-C | 49.03 | 12V | 180 | 391 | S6L1D-G4",
+      why: "tiêu hao in \"2266\" L/h ở 1000 kW prime (gấp ~9 lần các dòng cùng cỡ; tờ 2019 n5004 ghi 257): ô in lỗi, không biết số đúng → bỏ cả dòng" }] }),
+  { label: "SYM Cap", freq: 50, start: SN23_H_SM[0], head: SN23_H_SM, header: SN23_YM_HEADER, shape: ["model", "num", "num", "num", "num", "num", "code", "num", "num", "num", "numStar", "code"],
+    power: [1, 2, 3, 4], keep: [0, 1, 2, 3, 4, 6, 11, 5, 7, 8, 9], parts: { 12: [0], 28: [16], 16: [] }, end: "| 05 | Точные данные определяются окончательной доставкой заказа" },
+] });
 
 // deman-power (deman-bang-du, Khoa duyệt 14/12/2026): three catalogs by power band (30kW-200kW, 200kW-600kW, 600kW-3000kW) and
 // seven by engine make, every table under a heading "<make>" + "50 Hz Models" / "50Hz (Tier 2) Models" … (a page without its make
@@ -223,9 +342,19 @@ SHAPES.tdReg = (c) => /^(\d{1,2}[LV]?|L\d)\/(NA|TC|TCA|TCW)$/.test(c);
 SHAPES.tdCtl = (c) => /^DSE\d{4}$/.test(c);
 const TD_LEAD = ["num", "num", "num", "num", "code", "tdReg", "tdCtl", "model"];
 const TD_MARK = ["| PRP | PRP", "| ESP | ESP", "| ENGINE | REG.", "| CONTROL | MODEL", "| kW | kVA"];
+// `borrow` (catalogue-tiep, điều phối duyệt 16/12/2026 theo cau-hoi/catalogue-5-ncc C4): pages 1–2 (FENOVA, no title line in the
+// text, the titles are a picture) are read under the titles of page 3 of the same file, the page the titles stand on, only when
+// EVERY row of the page passes `TD_ORDER`, the check that its eight cells stand in the order of page 3: the figure of the model is
+// the PRP kVA cell ("FB12-SA" ↔ 12), each kW is 0.8 × its kVA (within the PDF's rounding: 0.5 kW or 2 %), ESP above PRP. The same
+// check holds on every titled row (test). A row that fails is left out, listed.
+const TD_ORDER = (c) => {
+  const [pw, pa, ew, ea] = c.slice(0, 4).map(Number), m = String(c[7]).match(/\d+/);
+  const pf = (kw, kva) => Math.abs(kva * 0.8 - kw) <= Math.max(0.5, kw * 0.02);
+  return m && +m[0] === pa && pf(pw, pa) && pf(ew, ea) && ew > pw && ea > pa;
+};
 const tdFile = (file, freq) => ({ file, model: /^(FB|PC)-?\d+[A-Z0-9]*(-[A-Z0-9]+)?$/, known: false,
   lead: { freq, page: `${freq}Hz`, shape: TD_LEAD, keep: [7, 0, 1, 2, 3, 4, 5, 6], power: [0, 1, 2, 3], mark: TD_MARK,
-    header: "| MODEL | PRP kW | PRP kVA | ESP kW | ESP kVA | ENGINE | REG. | CONTROL PANEL" } });
+    header: "| MODEL | PRP kW | PRP kVA | ESP kW | ESP kVA | ENGINE | REG. | CONTROL PANEL", borrow: { pages: [1, 2], from: 3, order: TD_ORDER } } });
 CATALOG_TEXT["tide-power"] = [tdFile("50Hz-Diesel-Genset-Selector-Sheets-v2603", 50), tdFile("60Hz-Diesel-Genset-Selector-Sheets-v2603", 60)];
 
 const cellsOf = (l) => String(l).trim().replace(/^\|/, "").split("|").map((c) => c.trim());
@@ -241,18 +370,25 @@ function readLead(spec, text, base) {
     const body = lines.slice(at, starts[k + 1] ?? lines.length), title = `${base} — trang ${k + 1} (${p.freq}Hz)`;
     const first = body.findIndex(cand);
     if (first < 0) return;
-    const lacks = p.mark.filter((m) => !body.slice(0, first).includes(m));
+    let lacks = p.mark.filter((m) => !body.slice(0, first).includes(m));
+    // `borrow`: a listed page with no title line takes the titles of page `from` when that page has every one of them
+    const bw = p.borrow && lacks.length === p.mark.length && p.borrow.pages.includes(k + 1) ? p.borrow : null;
+    let lent = false;
+    if (bw) {
+      const fb = lines.slice(starts[bw.from - 1] ?? lines.length, starts[bw.from] ?? lines.length), ff = fb.findIndex(cand);
+      if (ff >= 0 && p.mark.every((m) => fb.slice(0, ff).includes(m))) { lacks = []; lent = true; }
+    }
     const rows = [];
     for (const l of body.filter(cand)) {
       const c = cellsOf(l), lead = c.slice(0, p.shape.length);
       const bad = c.length < p.shape.length ? [-1] : lead.map((x, i) => (SHAPES[p.shape[i]](x, spec) ? -1 : i)).filter((i) => i >= 0);
       const figs = p.power.map((j) => figOf(lead[j])).filter((v) => v != null);
-      const why = lacks.length ? `trang không có tiêu đề cột (${lacks.join(" / ")})` : bad.length ? `ô không đúng dạng cột: ${bad.map((i) => (i < 0 ? `${c.length} ô` : `${i + 1} "${lead[i]}"`)).join(", ")}` : !fits(lead[7], figs) ? `số trong model ${lead[7]} không khớp công suất ${figs.join(" / ")}` : null;
+      const why = lacks.length ? `trang không có tiêu đề cột (${lacks.join(" / ")})` : bad.length ? `ô không đúng dạng cột: ${bad.map((i) => (i < 0 ? `${c.length} ô` : `${i + 1} "${lead[i]}"`)).join(", ")}` : !fits(lead[7], figs) ? `số trong model ${lead[7]} không khớp công suất ${figs.join(" / ")}` : lent && !bw.order(lead) ? `trang không có tiêu đề cột: đọc theo tiêu đề trang ${bw.from} nhưng 8 ô không qua phép kiểm thứ tự cột` : null;
       if (why) { dropped.push({ section: title, line: l, why }); continue; }
       const row = `| ${p.keep.map((j) => lead[j]).join(" | ")}`;
       if (rows.includes(row)) dropped.push({ section: title, line: l, why: "dòng lặp" }); else rows.push(row);
     }
-    if (rows.length) tables.push({ title, header: [p.header], rows, freq: p.freq, file: spec.file });
+    if (rows.length) tables.push({ title: lent ? `${base} — trang ${k + 1}, tiêu đề cột theo trang ${bw.from} (${p.freq}Hz)` : title, header: [p.header], rows, freq: p.freq, file: spec.file });
   });
   return { tables, dropped, missing: starts.length ? [] : [`không thấy dòng trang "${p.page}"`] };
 }
@@ -377,15 +513,31 @@ export function readCatalog(spec, text, base) {
       const hasModel = cells.some((c) => spec.model.test(c));
       if (!hasModel) { if (cells.some((c) => /\d/.test(c))) { last = null; dropped.push({ section: s.label, line: l, why: "dòng không có model (mảnh dòng tách / chữ trang)" }); } continue; }
       last = null;
-      if (cells.length !== n * halves) { dropped.push({ section: s.label, line: l, why: `${cells.length} ô, tiêu đề ${n * halves} cột` }); continue; }
-      for (let h = 0; h < halves; h++) {
-        const part = cells.slice(h * n, (h + 1) * n);
+      // `side` (saonon): two tables of the same frequency side by side — a line of one or two rows, each n cells
+      // `parts` (saonon 2023 SSM | SYM): two tables of DIFFERENT widths side by side, each its own section over the same heading;
+      // { <cells of the line>: [offset of this section's row] } — [] = a row of the other section only (passed over, the other
+      // section reads or lists it); a line of a width not named is left out and listed.
+      if (s.parts && s.parts[cells.length] && !s.parts[cells.length].length) continue;
+      const blocks = s.parts ? (s.parts[cells.length] || []).length : s.side && cells.length === 2 * n ? 2 : halves;
+      if (s.parts ? !blocks : cells.length !== n * blocks) { dropped.push({ section: s.label, line: l, why: `${cells.length} ô, tiêu đề ${n * halves} cột${s.side ? ` (hoặc ${2 * n} ô: hai dòng cạnh nhau)` : ""}${s.parts ? ` (dòng ${Object.keys(s.parts).join(" / ")} ô)` : ""}` }); continue; }
+      for (let h = 0; h < blocks; h++) {
+        const at0 = s.parts ? s.parts[cells.length][h] : h * n, part = cells.slice(at0, at0 + n);
         const bad = part.map((c, i) => (SHAPES[shape[i]](c, spec) ? -1 : i)).filter((i) => i >= 0);
         if (bad.length) { dropped.push({ section: s.label, line: l, why: `ô không đúng dạng cột: ${bad.map((i) => `${i + 1} "${part[i]}"`).join(", ")}` }); continue; }
-        const figs = (s.power || []).map((i) => figOf(part[i])).filter((v) => v != null);
+        let figs = (s.power || []).map((i) => figOf(part[i])).filter((v) => v != null);
+        // `kwOnly` (senci): the power cells are kW, the model's figure is the kVA ("SC375WCF" over 320 / 300 kW): for `fits` only,
+        // the kVA at pf 0.8 stands beside each kW (nothing written from it)
+        if (s.kwOnly) figs = [...figs, ...figs.map((v) => v / 0.8)];
         if (!fits(part[0], figs)) { dropped.push({ section: s.label, line: l, why: `số trong model ${part[0]} không khớp công suất ${figs.join(" / ")}` }); continue; }
-        groups[h].rows.push(`| ${part.join(" | ")}`);
-        last = { g: h, row: `| ${part.join(" | ")}`, line: l };
+        // `above` (senci): the standby cell must be above the prime cell ("SC200WCF | … | 150 | 160": the row contradicts itself)
+        if (s.above && !(+part[s.above[0]] > +part[s.above[1]])) { dropped.push({ section: s.label, line: l, why: `ESP ${part[s.above[0]]} không lớn hơn PRP ${part[s.above[1]]}` }); continue; }
+        // `drop` (saonon): a row listed word for word (the n cells as printed) is left out with its reason
+        const dr = (s.drop || []).find((d) => (d.model ? d.model.test(part[0]) : d.line === `| ${part.join(" | ")}`));
+        if (dr) { dropped.push({ section: s.label, line: `| ${part.join(" | ")}`, why: dr.why }); continue; }
+        // `keep` (saonon): the cells written, in the order of the header written (the others are only checked for shape)
+        const row = `| ${(s.keep ? s.keep.map((i) => part[i]) : part).join(" | ")}`, g = s.twin ? h : 0;
+        groups[g].rows.push(row);
+        last = { g, row, line: l };
       }
     }
     // `freq: null`: the section names no frequency (deman Deutz / Ricardo pages): none in the title either.

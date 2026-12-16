@@ -362,5 +362,120 @@
    "| UR | 18V/2P2L | 3062 | 1570 | 2031 | 9220 | 3028 | 2737 | 2397 | 2760 | 3450 | 2512 | 3140 | 2189 | 2737 | QSK78-G8",
    "| UR | 16V/2P2L | 3654 | 1732 | 2359 | 12784 | 3767 | 3213 | 2955 | 3503 | 4379 | 3007 | 3759 | 2760 | 3450 | QSK95-G2"
   ]
+ },
+ {
+  "n": 1011,
+  "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0070373.pdf",
+  "title": "Datasheet: QSL9-G5",
+  "from": "https://mart.cummins.com/imagelibrary/data/assetfiles/0070373.pdf",
+  "header": [],
+  "rows": [
+   "| Displacement litre | 8.8 litre (543 in.3)",
+   "| Cylinder block | 6 cylinder",
+   "| Lube oil capacity (l) | 26.5",
+   "| Coolant capacity (l) | 36",
+   "| Limiting ambient temp.** (°C) | 50 (50Hz); 55 (60Hz)"
+  ]
+ },
+ {
+  "n": 1012,
+  "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0070822.pdf",
+  "title": "Datasheet: QSK50-G3",
+  "from": "https://mart.cummins.com/imagelibrary/data/assetfiles/0070822.pdf",
+  "header": [],
+  "rows": [
+   "QSK50-G3",
+   "| Bore mm | 159",
+   "| Stroke mm | 159",
+   "| Displacement litre | 50.3",
+   "| Cylinder block | 16 cylinder",
+   "| Fuel system | Cummins direct injection MCRS",
+   "| Lube oil capacity (l) | 234.7",
+   "| Coolant capacity (l) | 294",
+   "| Limiting ambient temp.** (°C) | 52 (50Hz); 50 (60Hz)"
+  ]
+ },
+ {
+  "n": 1016,
+  "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0070611.pdf",
+  "title": "Datasheet: QSK60-G3",
+  "from": "https://mart.cummins.com/imagelibrary/data/assetfiles/0070611.pdf",
+  "header": [],
+  "rows": [
+   "QSK60-G3",
+   "| Bore mm | 159",
+   "| Stroke mm | 190",
+   "| Displacement litre | 60.2",
+   "| Cylinder block | 16 cylinder",
+   "| Fuel system | Direct Injection Cummins MCRS",
+   "| Lube oil capacity (l) | 280",
+   "| Coolant capacity (l) | 490",
+   "| Limiting ambient temp.** (°C) | 50"
+  ]
+ },
+ {
+  "n": 1017,
+  "url": "https://mart.cummins.com/imagelibrary/data/assetfiles/0070377.pdf",
+  "title": "Datasheet: VTA28-G5",
+  "from": "https://mart.cummins.com/imagelibrary/data/assetfiles/0070377.pdf",
+  "header": [],
+  "rows": [
+   "VTA28-G5",
+   "| Displacement litre | 28 litre (1710 in.3)",
+   "| Cylinder block | 12 cylinder",
+   "| Fuel system | Direct Injection Cummins PT",
+   "| Lube oil capacity (l) | 83.0",
+   "| Coolant capacity (l) | 83",
+   "| Limiting ambient temp.** (°C) | 50 (50 Hz)"
+  ]
+ },
+ {
+  "n": 1018,
+  "url": "https://www.cummins.com/sites/default/files/2019-05/NT855G6.pdf",
+  "title": "Datasheet: NT855-G6",
+  "from": "https://www.cummins.com/sites/default/files/2019-05/NT855G6.pdf",
+  "header": [],
+  "rows": [
+   "NT855-G6",
+   "| Displacement litre | 14.0 litre (855 in.3)",
+   "| Fuel system | Direct injection",
+   "| Lube oil capacity (l) | 38.6",
+   "| Flywheel dimensions | 1/14",
+   "| Coolant capacity (l) | 45.0",
+   "| Limiting ambient temp.** (°C) | 58.0"
+  ]
+ },
+ {
+  "n": 1019,
+  "url": "https://www.cummins.com/sites/default/files/2019-06/QSX15G9.pdf",
+  "title": "Datasheet: QSX15-G9",
+  "from": "https://www.cummins.com/sites/default/files/2019-06/QSX15G9.pdf",
+  "header": [],
+  "rows": [
+   "QSX15-G9",
+   "| Displacement litre | 15.0 litre (912 in.3)",
+   "| Fuel system | Direct Injection",
+   "| Lube oil capacity (l) | 91.0",
+   "| Coolant capacity (l) | 42.0",
+   "| Limiting ambient temp.** (°C) | 55"
+  ]
+ },
+ {
+  "n": 1020,
+  "url": "https://www.cummins.com/sites/default/files/2018-10/QSK50-G6.pdf",
+  "title": "Datasheet: QSK50-G6",
+  "from": "https://www.cummins.com/sites/default/files/2018-10/QSK50-G6.pdf",
+  "header": [],
+  "rows": [
+   "QSK50-G6",
+   "| Bore mm | 159",
+   "| Stroke mm | 159",
+   "| Displacement Litre | 50.3",
+   "| Starting Voltage | 24V | DIN 6271 and BS 5514.",
+   "| Fuel System | Direct injection Cummins MCRS",
+   "| Lube Oil Capacity (l) | 235",
+   "| Coolant Capacity (l) | 294",
+   "| Limiting Ambient Temp (°C)** | 50 | accordance with ISO 3046, AS 2789,"
+  ]
  }
 ]
