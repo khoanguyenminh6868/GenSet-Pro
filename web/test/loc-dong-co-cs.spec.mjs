@@ -122,9 +122,11 @@ test("bộ đo khong-cat-chu bắt được chữ bị cắt (tự kiểm)", asy
 // phụ trợ → hiển thị. Kiểm cả thứ tự HIỆN (vị trí trên màn, từng dòng trái → phải), vì CSS order của điện thoại từng đẩy ô số xuống cuối.
 // Ô "Thông số" bỏ khỏi tab Động cơ (dong-co-loc-gon, Khoa 15/12/2026). Máy tính: "Sắp xếp" dời lên cuối dòng 2 (sau Bố trí xi lanh), dòng
 // đếm / "Xoá lọc" lên cuối dòng 1, để cả khối còn 3 dòng; DOM và điện thoại giữ thứ tự cũ.
-const LK_ORDER = ["catQ", "catMake", "catBrand", "catMade", "catPowerBox", "catPowBox", "catFreq", "catSpeed", "catCyl", "catLay", "catComprBox",
+const LK_ORDER = ["catQ", "catMake", "catBrand", "catMade", "catUse", "catPowerBox", "catPowBox", "catFreq", "catSpeed", "catCyl", "catLay", "catComprBox",
   "catEmis", "catGov", "catCool", "catAsp", "catStart", "catSort"];
-const LK_SHOWN_DESK = [...LK_ORDER.slice(0, LK_ORDER.indexOf("catComprBox")), "catSort", ...LK_ORDER.slice(LK_ORDER.indexOf("catComprBox"), -1)];
+// Ô "Loại" (may-tau-phan-loai C6): DOM sau "Nơi sản xuất", máy tính hiện ở đầu dòng 3 (dòng 1 / 2 hết chỗ).
+const LK_ROW12 = LK_ORDER.slice(0, LK_ORDER.indexOf("catComprBox")).filter((id) => id !== "catUse");
+const LK_SHOWN_DESK = [...LK_ROW12, "catSort", "catUse", ...LK_ORDER.slice(LK_ORDER.indexOf("catComprBox"), -1)];
 for (const w of [360, 1366]) {
   test(`thứ tự ô lọc theo nhóm ${w} px: DOM và vị trí hiện`, async ({ page }) => {
     test.setTimeout(120000);
