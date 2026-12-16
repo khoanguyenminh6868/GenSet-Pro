@@ -1,0 +1,21 @@
+PR	phép kiểm	kết quả	số liệu	nguồn
+1799	so dòng bảng n5003 S…CC ↔ chữ PDF thô	ĐẠT	23/23 dòng, 0 lệch	tự chạy chk1799
+1799	so bản ghi (46) ↔ dòng PDF	ĐẠT	46/46, 0 lệch (công suất, Hz, động cơ, đầu phát, tiêu hao, kích thước/khối lượng hở+vỏ, bồn, dầu)	tự chạy chk1799
+1799	bản ghi n2013–2035 chỉ đổi genset	ĐẠT	23/23 cặp chỉ khác genset	tự chạy
+1799	isCode S…CC không bắt nhầm	ĐẠT	token S\d{2,4}CC chỉ ở saonon.json; 438 NCC khác y nguyên	tự chạy cmp + grep
+1799	verify + node --test + quality + spec-diff + web	ĐẠT	3.770 test, 0 hỏng	CI trên f9ca85ce
+1800	so dòng bảng n5009 ↔ chữ PDF 2023	ĐẠT	69/69 (70 đủ dạng − S1375SSM bỏ vì tiêu hao 2266)	tự chạy chk1800
+1800	so bản ghi (138) ↔ dòng PDF	ĐẠT	138/138, 0 lệch	tự chạy chk1800b
+1800	bảng cũ bỏ không mất máy / số	ĐẠT	68/68 có bản mới; 0 mất số; ô cũ không có ở mới = cột nước làm mát + chữ trang	tự chạy
+1800	kiểm chéo thứ tự cột với tờ 2019	ĐẠT	34 cặp: tiêu hao y 19, dầu y 21, không hoán cột	tự chạy
+1800	verify + node --test + quality	ĐẠT	3.774 test, 0 hỏng	CI trên b1b0367e
+1801	nửa trái 50 Hz / phải 60 Hz theo ảnh trang 05, 07, 10	ĐẠT	tiêu đề + chú thích trên ảnh, 3/3 trang	tự xem ảnh
+1801	dòng PR ⊂ dòng PDF đúng thứ tự, 6 nửa	ĐẠT	146/146; PDF 194 dòng, 48 không vào đều có lý do	tự chạy chk1801 / chk1801b
+1801	so bản ghi (146) ↔ dòng PDF	ĐẠT	146/146, 0 lệch	tự chạy chk1801b
+1801	mâu thuẫn nguồn trong bảng	KHÔNG ĐẠT	3 cặp (6 dòng) cùng model + động cơ khác số ở DCEC 50 Hz	tự chạy dupchk
+1801	verify + node --test	ĐẠT	3.770 test, 0 hỏng (quality: cảnh báo nền cũ, hết ở cây gộp)	CI trên 711a0745
+cả 3	so MỌI bản ghi 439 NCC theo nội dung	ĐẠT	#1799 −23/+69 saonon; #1800 −68/+138 saonon; #1801 +146 senci; NCC khác 0	tự chạy dump + cmp
+cả 3	gộp thử lên main a0369fc08	CÓ XUNG ĐỘT (gộp được)	#1801 ↔ #1800: catalog-text.mjs 2 chỗ + CLAUDE.md 2 chỗ; #1801 ↔ #1799: CLAUDE.md 1 chỗ	tự chạy
+cả 3	cây gộp: test + verify + quality + spec-diff + tab-to-may-so	ĐẠT	3.779 test (3.777 đạt, 2 bỏ qua), verify 0 lỗi, đảo vai 0→0, tab 0 lệch	tự chạy
+cả 3	top 30 main ↔ main+3	ĐẠT	6 lượt đổi, 16 vào / 16 ra, 0 chưa giải thích, = TSV tác giả 32/32	tự chạy do-gop
+cả 3	danh sách ứng viên (all)	ĐẠT	+1.877 (saonon 1.720, senci 157, NCC khác 0); −873 (saonon 786; NCC khác 87 giải thích); 37 dòng +8 đều giải thích	tự chạy allcmp2

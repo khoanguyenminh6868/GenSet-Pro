@@ -1,0 +1,7 @@
+bảng	dòng PDF (trang 05, nửa trái = 50 Hz, ảnh trang)	model	động cơ	ESP kW	PRP kW	khác
+DCEC 50 Hz	khối đầu	SC125DCF	QSB5.9-G3	112	100	—
+DCEC 50 Hz	khối in lại	SC125DCF	QSB5.9-G3	110	100	ESP 112 ↔ 110
+DCEC 50 Hz	khối đầu	SC125DCF	QSB5.9-G31	120	100	—
+DCEC 50 Hz	khối in lại	SC125DCF	QSB5.9-G31	110	100	ESP 120 ↔ 110
+DCEC 50 Hz	khối đầu	SC188DCF	QSB6.7-G32	165	150	vỏ: 2800*1100*1800 / 2300 kg; khung hở nặng 1680 kg
+DCEC 50 Hz	khối in lại	SC188DCF	QSB6.7-G32	165	150	vỏ: 2800*1100*1700 / 2250 kg; khung hở nặng 1650 kg
