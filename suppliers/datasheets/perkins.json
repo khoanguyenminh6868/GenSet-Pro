@@ -5146,5 +5146,23 @@
    "| consumption at | 1800",
    "| consumption | at | 1800"
   ]
+ },
+ {
+  "n": 1143,
+  "url": "https://www.dbg.co.th/perkins/downloads/ss/1306C-E87TAG5.pdf",
+  "title": "Datasheet: 1306C-E87TAG5",
+  "from": "https://www.dbg.co.th/perkins/downloads/ss/1306C-E87TAG5.pdf",
+  "header": [],
+  "rows": [
+   "| Number of Cylinders | 6",
+   "| Cycle | 4 stroke",
+   "| Combustion System | Direct injection",
+   "| Cooling System | Water-cooled",
+   "| Bore and Stroke | 116.6 x 135.9 mm",
+   "| Displacement | 8.7 litres",
+   "| Compression Ratio | 16.9:1",
+   "| Total Coolant Capacity | 37.2 litres",
+   "| Dry Weight (Engine) | 895 kg"
+  ]
  }
 ]
