@@ -10,10 +10,10 @@
  },
  "keys": {
   "fuel": {
-   "n": 24403,
+   "n": 24449,
    "valuePct": 100,
    "missingPct": {
-    "load": 50.4,
+    "load": 50.3,
     "unit": 4.7,
     "number": 0,
     "ambiguous": 0.1
@@ -43,27 +43,27 @@
    }
   },
   "dims": {
-   "n": 33553,
+   "n": 33442,
    "valuePct": 100,
    "missingPct": {
-    "order": 51.4,
-    "enclosure": 75.2,
-    "unit": 23.1,
+    "order": 51.1,
+    "enclosure": 75.4,
+    "unit": 23.2,
     "ambiguous": 0.1
    }
   },
   "weight": {
-   "n": 32546,
+   "n": 32435,
    "valuePct": 100,
    "missingPct": {
-    "basis": 80.4,
-    "enclosure": 72.7,
+    "basis": 80.3,
+    "enclosure": 72.9,
     "ambiguous": 0.2,
     "unit": 3.5
    }
   },
   "disp": {
-   "n": 20550,
+   "n": 20393,
    "valuePct": 99.5,
    "missingPct": {
     "number": 0.5,
@@ -80,10 +80,10 @@
    }
   },
   "cyl": {
-   "n": 25310,
+   "n": 25153,
    "valuePct": 100,
    "missingPct": {
-    "layout": 71,
+    "layout": 70.9,
     "value": 0
    }
   },
@@ -121,13 +121,13 @@
    }
   },
   "tank": {
-   "n": 6007,
-   "valuePct": 83.9,
+   "n": 6053,
+   "valuePct": 84,
    "missingPct": {
-    "enclosure": 58,
+    "enclosure": 58.3,
     "ambiguous": 0,
     "unit": 4.7,
-    "value": 16.1
+    "value": 16
    }
   },
   "engPower": {
@@ -249,30 +249,30 @@
    }
   },
   "oil": {
-   "n": 11224,
+   "n": 11270,
    "valuePct": 97.3,
    "missingPct": {
     "value": 2.7,
-    "unit": 15.1
+    "unit": 15
    }
   }
  },
  "power": {
-  "n": 68040,
+  "n": 67780,
   "missingPct": {
-   "rating": 12.6,
-   "freq": 55.7,
+   "rating": 12.7,
+   "freq": 55.9,
    "value": 8.8
   }
  },
  "conflicts": {
   "cyl": {
-   "before": 102,
+   "before": 101,
    "strict": 11,
    "loose": 11
   },
   "disp": {
-   "before": 470,
+   "before": 469,
    "strict": 163,
    "loose": 161
   },

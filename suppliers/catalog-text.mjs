@@ -163,12 +163,11 @@ const SN_DROP = {
     ["| S1000CC | S1000CCS | 1000 | 800 | 910 | 728 | 196 | 4200×1805×2383 | 6058×2438×2896 | 7140 | 12450 | 1800 | KTA38-G2A | 135 | 235 | HCI634H", "bản Nga 20190716044241180 in prime 900 | 720"],
   ],
 };
-// "S250CC" … "S1650CC" (CCEC, 50 Hz): the catalog's set-name reader takes "250CC" for a displacement and writes the row with no
-// set (23 rows; "S275CC6" of the 60 Hz sheet is read): left out, listed — the catalog reader is not changed here.
-const SN_CC = { model: /^S\d+CC$/, why: "tên tổ máy \"S…CC\": danh mục đọc \"250CC\" như dung tích, bản ghi không có tổ máy" };
+// "S250CC" … "S1650CC" (CCEC, 50 Hz; 23 rows) were left out until the catalog's code reader took "250CC" for a displacement
+// (catalogue-tiep-2 C3: `SAONON_CC` of web/catalog.js `isCode`); they are read as every other row.
 const snFile = (file, label, freq, alt, head) => ({ file, model: SN_MODEL, sections: [{ label, freq, start: head[0], head, header: snHeader(alt), shape: SN_SHAPE,
   power: [2, 3, 4, 5], keep: [0, 2, 3, 4, 5, 12, 15, 6, 7, 9, 8, 10, 11, 13], side: true,
-  drop: [...(SN_DROP[file] || []).map(([line, why]) => ({ line, why: `các bản in khác số: ${why}` })), SN_CC] }] });
+  drop: [...(SN_DROP[file] || []).map(([line, why]) => ({ line, why: `các bản in khác số: ${why}` }))] }] });
 CATALOG_TEXT.saonon = [
   snFile("20190627034437862", "DIESEL GENSET POWERED BY IMPORTED CUMMINS", 50, "STAMFORD", ["DIESEL GENSET","POWERED BY IMPORTED CUMMINS","| General Specification | Engine Specification","Alternator Model","| Standby power | Prime Power","| Cons | Dimension | Dimension","| Weight | Weight","fuel tank","| Silent | Lube","Coolant","| Open Type | Silent Canopy | 100%","| （Open Type） | （Silent Canopy）","| Open Type | Canopy","| capacity | Engine Model","| Capacity | Capacity","STAMFORD","| kVA | kW","| kVA | kW","| （L/h） | L×W×H（mm）","| L×W×H(mm) | （kg） | （kg）","| （L） | (L) | (L)"]),
   snFile("20190627035137518", "DIESEL GENSET POWERED BY PERKINS", 50, "LEROYSOMER", ["DIESEL GENSET","POWERED BY PERKINS","| General | Specification","| Engine | Specification","Alternator Model","| Standby | Prime Power","| power | Cons","| Dimension | Dimension","| Weight | Weight","| fuel tank | Lube","Coolant","| Open Type | Silent | 100%","| （Open Type） | （Silent Canopy）","| Open Type | Silent","| capacity | Engine","| Model | Capacity","| capacity | LEROYSOMER","| Canopy | （L/h）","| L×W×H（mm） | L×W×H(mm)","| （kg） | Canopy","| （L） | (L) | (L)","| kVA | kW","| kVA | kW","（kg）"]),
