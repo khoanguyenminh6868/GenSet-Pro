@@ -103,9 +103,11 @@
   const DOOSAN_DP = /^DP\d{3}\s?CC$/i;
   // saonon's Cummins CCEC gensets "S250CC" … "S1650CC" (tờ 2019 n5003, catalogue-tiep-2 C3, Khoa 16/12/2026 "theo đề xuất"): the
   // second exception, as narrow — one capital S joined to 2–4 digits and capital "CC", the whole cell. Before it the "250CC" read as
-  // a displacement and the row gave a record with no genset. NOT widened to other letters joined to digits + CC (yongcai-elecmama
-  // "YCM200CC", Doosan "SP344CC", "D8000CC"): those cells change records of other suppliers, a question of their own.
-  const SAONON_CC = /^S\d{2,4}CC$/;
+  // a displacement and the row gave a record with no genset. catalogue-tiep-3 c (Khoa duyệt 16/12/2026): widened to CAPITALS joined to
+  // digits + capital "CC", the whole cell — yongcai-elecmama "YCM200CC" … "YCM1200CC" (n117 / n306), Doosan "SP344CC" (~20 suppliers),
+  // xinhengxin "D8000CC" (n102), elitech "D6CC" (n10637). A displacement keeps its space or lower case ("OHV 208cc", "250 cc", "2500cc")
+  // or has no letter before its figure ("250CC"): still not a code.
+  const CAPS_CC = /^[A-Z]{1,4}\d{1,4}CC$/;
   const DOOSAN_P = /^P\d{3}(?:TI|LE)\b/i; // Doosan engines that look like an alternator's P-frame ALT_CODE
   // Doosan P-engines the suppliers write with another ending ("P086T1-1", "P126T1-11", "P086TA", "P086LA", "P158FE", "P222FE"): the same
   // rule as DOOSAN_P (one alternator-shaped code of the row, under an engine title, nothing else taken as the engine), an explicit
@@ -762,7 +764,7 @@
     if (/[\u3000-\u9fff\uff00-\uffef]/.test(s) || /^\d+(\.\d+)?\s*k(w|va)\s*\/\s*\d/i.test(s)) return false;
     if (/\d\s*[*×xX]\s*\d+\s*[*×xX]\s*\d/.test(s)) return false;
     if (/^\d+(\.\d+)?\s*[*×xX]\s*\d+/.test(s)) return false;
-    if (/^[\d.,~\-–/\s]+(hz|rpm|r\/min|v|vac|kv|l|ltr|kg|kgs|mm|kw|kva|kwe|db|dba|a|%|cc|ml|g\/kwh|g\/kw\.h|l\/h|l\/jam|hp|ps|nm|°c|h|hrs?)$/i.test(s) || (/\d\s?cc$/i.test(s) && !DOOSAN_DP.test(s) && !SAONON_CC.test(s))) return false;
+    if (/^[\d.,~\-–/\s]+(hz|rpm|r\/min|v|vac|kv|l|ltr|kg|kgs|mm|kw|kva|kwe|db|dba|a|%|cc|ml|g\/kwh|g\/kw\.h|l\/h|l\/jam|hp|ps|nm|°c|h|hrs?)$/i.test(s) || (/\d\s?cc$/i.test(s) && !DOOSAN_DP.test(s) && !CAPS_CC.test(s))) return false;
     // A standard / class / emission word in front ("GB/T 2820", "BS 5514", "IP23", "Tier 3") is not a model; the same letters
     // joined by "-" to a letter are a maker's own model prefix ("GB-P10" gb-power, "BS-YT94" tesla-fujian, "BS-H2000iS" bison;
     // 45-ncc-0-model, 13/12/2026: no standard of cn/ is written "GB-<letter>" / "BS-<letter>"). A standard written with "-" in place
