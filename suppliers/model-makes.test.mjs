@@ -41,8 +41,9 @@ const hasMake = (text, kind, name) => {
 const MAKER_ROLE = { e: "engine_maker", a: "alternator_maker" };
 const OWN = [["comler-power", "康姆勒"], ["kingway-power", "Kingway"], ["voltgent", "RAYWIN"]];
 
-test("danh sách: 616 mục, mức A / B, mỗi model một mục", () => {
-  assert.equal(L.length, 616);
+test("danh sách: 615 mục, mức A / B, mỗi model một mục", () => {
+  // 616 → 615: gỡ "BFM3" (mecca-n5001-tiep C3: khoá BFM3 chỉ có từ dòng bảng mecca cắt đuôi mã, nay là BFM3 G1 / G2 / G3).
+  assert.equal(L.length, 615);
   // soát #1369 (08/12/2026): R504 là ký hiệu bản vẽ, C13 là động cơ Caterpillar của cat-tianjin, "SDEC Engine Model" là nhãn khuôn mẫu
   for (const [k, m] of [["a", "R-50-4"], ["e", "C13"], ["e", "YC6C935N-D30"]]) assert.equal(L.some((r) => r[0] === k && C.keyOf(r[1]) === C.keyOf(m)), false, m);
   // câu trích nêu lựa chọn / hãng thứ hai ("Honda or LT420", "Stamford/SURIRELLA 274K") không phải căn cứ hãng

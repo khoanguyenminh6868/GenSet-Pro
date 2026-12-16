@@ -11328,6 +11328,8 @@
   // 184J" and "Stamford/SURIRELLA 274K" (plus-power: the code is SURIRELLA's or the cell names two makes), gb-power "STAFMORD …"
   // (Stamford only at another code's "Alternator Model | UCI224E"), green-power "KSD 1403 TC" (the key already has Kohler), and a
   // page <title> line (jenbacher.com "J316 | … | Jenbacher" is the page title, level C; the body line "Jenbacher J316" is used).
+  // Gỡ (mecca-n5001-tiep C3, 16/12/2026): "BFM3" → Deutz (genlitec n158 dòng 5 "Deutz BFM3 G4"): khoá BFM3 chỉ có từ dòng bảng mecca
+  // n5001 cắt đuôi mã; nay các dòng đó mang mã như in (BFM3 G1 / G2 / G3, MECCA_N5001_SUA) nên không còn khoá BFM3.
   const MODEL_MAKES_LIST = [
     ["e","8M21G5D3/5","Baudouin","baudouin",1005,160,"B","| 8M21G5D3/5 |"],
     ["e","VANGUARD 3564","Briggs & Stratton","winco",1003,45,"A",["| ENGINE BRAND | BRIGGS & STRATTON","| VANGUARD 3564"]],
@@ -11348,7 +11350,6 @@
     ["e","QSZ10-G12","Cummins","plus-power",2001,111,"A","Cummins QSZ10-G12"],
     ["e","BF6L914","Deutz","elcos",2001,470,"A","Deutz     BF6L 914"],
     ["e","BF6M1015-LA","Deutz","agg-fuzhou",103,210,"A","| BF6M1015-LA GA | Deutz"],
-    ["e","BFM3","Deutz","genlitec",158,5,"A","Deutz BFM3"],
     ["e","DP158LCF","Doosan","elcos",2001,647,"A","Doosan    DP158 LCF"],
     ["e","DP158LDF","Doosan","elcos",2001,665,"A","Doosan    DP158 LDF"],
     ["e","DP180LAF","Doosan","elcos",2001,679,"A","Doosan    DP180LAF"],
