@@ -860,6 +860,56 @@
         "| Genset Model | Engine Model | Displacement (L) | Speed (rpm) | Continuous Power (kVA/kW) | Prime Power (kVA/kW)"
       ],
       "file": "sources/weichai-power/247.md"
+    },
+    {
+      "n": 1006,
+      "url": "https://de-product.weichai.com/eportal/ui?pageId=1476c73d1e184004843335ce4a2dc25b&articleKey=9905f9d28567455aa7c13c731c65ac24&columnId=423adb2b2a0e4833bfcb09d9dec1dde0",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "| 机型 | 排量(L) | 单缸气门数 | 常用功率/转速(kWm/rpm) | 备用功率/转速(kWm/rpm) | 建议机组常用功率(kWe) | 建议机组备用功率（kWe） | 技术路线"
+      ],
+      "file": "sources/weichai-power/1006.md"
+    },
+    {
+      "n": 1007,
+      "url": "https://de-product.weichai.com/eportal/ui?pageId=1476c73d1e184004843335ce4a2dc25b&articleKey=ac2fcdbd675b4ecfb829f9847c7449cc&columnId=423adb2b2a0e4833bfcb09d9dec1dde0",
+      "accessedAt": "2026-12-08",
+      "tier": "A",
+      "quote": [
+        "| 机型 | 排量(L) | 单缸气门数 | 常用功率/转速(kWm/rpm) | 备用功率/转速(kWm/rpm) | 建议机组常用功率(kWe) | 建议机组备用功率（kWe） | 技术路线"
+      ],
+      "file": "sources/weichai-power/1007.md"
+    },
+    {
+      "n": 1008,
+      "url": "https://www.weichaipower.com/subsidiary/weichaipower/cn/products/energy-power/power-generation/weichai/diesel/2026090122021821837/index.html",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| 机型 | 排量(L) | 单缸气门数 | 常用功率/转速(kWm/rpm) | 备用功率/转速(kWm/rpm) | 建议机组常用功率(kWe) | 建议机组备用功率（kWe） | 技术路线"
+      ],
+      "file": "sources/weichai-power/1008.md"
+    },
+    {
+      "n": 1009,
+      "url": "https://en-product.weichai.com/group/product/en/products/power-generation/power-generation/baudouin/fuel/2026060415465576497/index.html",
+      "accessedAt": "2026-12-14",
+      "tier": "A",
+      "quote": [
+        "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Technical route"
+      ],
+      "file": "sources/weichai-power/1009.md"
+    },
+    {
+      "n": 1014,
+      "url": "https://www.weichaipower.com/subsidiary/weichaipower/cn/products/energy-power/power-generation/weichai/gas/2026090122030073347/index.html",
+      "accessedAt": "2026-12-15",
+      "tier": "A",
+      "quote": [
+        "| 机型 | 排量(L) | 单缸气门数 | 常用功率/转速(kWm/rpm) | 备用功率/转速(kWm/rpm) | 建议机组常用功率(kWe) | 建议机组备用功率（kWe） | 燃料"
+      ],
+      "file": "sources/weichai-power/1014.md"
     }
   ],
   "confidence": "high",
@@ -1847,6 +1897,72 @@
       "rows": [
         "| PG312*8NG | WP13D317E300NG | 12.54 | 1500 | 250/200 | 310/250",
         "| PG250*86NG | WP13D317E301NG | 12.54 | 1500 | 250/200 | 310/250"
+      ]
+    },
+    {
+      "n": 1006,
+      "title": "12M33系列发电用发动机-潍柴产品站",
+      "header": [
+        "| 机型 | 排量(L) | 单缸气门数 | 常用功率/转速(kWm/rpm) | 备用功率/转速(kWm/rpm) | 建议机组常用功率(kWe) | 建议机组备用功率（kWe） | 技术路线"
+      ],
+      "rows": [
+        "| 12M33D1108E310 | 39.2 | 4 | 1007 | 1108 | 900 | 1000 | 电控高压共轨",
+        "| 12M33D1240E310 | 39.2 | 4 | 1130 | 1240 | 1000 | 1100 | 电控高压共轨",
+        "| 13M33D1320E310 | 39.2 | 4 | 1200 | 1320 | 1100 | 1200 | 电控高压共轨",
+        "| 12M33D1500E310 | 39.2 | 4 | 1350 | 1500 | 1200 | 1320 | 电控高压共轨"
+      ]
+    },
+    {
+      "n": 1007,
+      "title": "16M55系列发电用发动机-潍柴产品站",
+      "header": [
+        "| 机型 | 排量(L) | 单缸气门数 | 常用功率/转速(kWm/rpm) | 备用功率/转速(kWm/rpm) | 建议机组常用功率(kWe) | 建议机组备用功率（kWe） | 技术路线"
+      ],
+      "rows": [
+        "| 16M55D2750E310 | 87.5 | 4 | 2500 | 2750 | 2250 | 2500 | 电控高压共轨",
+        "| 16M55D2900E310 | 87.5 | 4 | 2646 | 2900 | 2400 | 2650 | 电控高压共轨",
+        "| 16M55D3300E310 | 87.5 | 4 | 2900 | 3300 | 2600 | 3000 | 电控高压共轨",
+        "| 16M55D3600E310 | 87.5 | 4 | 3300 | 3600 | 3000 | 3300 | 电控高压共轨"
+      ]
+    },
+    {
+      "n": 1008,
+      "title": "8M33系列发电用发动机-潍柴动力官方网站",
+      "header": [
+        "| 机型 | 排量(L) | 单缸气门数 | 常用功率/转速(kWm/rpm) | 备用功率/转速(kWm/rpm) | 建议机组常用功率(kWe) | 建议机组备用功率（kWe） | 技术路线"
+      ],
+      "rows": [
+        "| 8M33D800E310 | 26.14 | 4 | 730 | 800 | 640 | 700 | 电控高压共轨",
+        "| 8M33D895E310 | 26.14 | 4 | 815 | 895 | 720 | 800 | 电控高压共轨",
+        "| 8M33D975E310 | 26.14 | 4 | 890 | 975 | 800 | 880 | 电控高压共轨"
+      ]
+    },
+    {
+      "n": 1009,
+      "title": "4M10 Series Power Generation Engine-Weichai Products Site",
+      "header": [
+        "| Engine Model | Displacement (L) | Valves per Cylinder | Prime Power/Speed (kWm/rpm) | Standby Power/Speed (kWm/rpm) | Recommended Prime Power of the genset (kWe) | Recommended Standby Power of the genset (kWe) | Technical route",
+        "| 4M10 EU Stage IIIA Product Spectrum"
+      ],
+      "rows": [
+        "| 4M10G2D3/6 | 4.087 | 2 | 72/1800 | 80/1800 | 60 | 66 | Electronically controlled high-pressure common rail",
+        "| 4M10G4D3/6 | 4.087 | 2 | 85/1800 | 95/1800 | 75 | 83 | Electronically controlled high-pressure common rail",
+        "| 4M10G6D3/6 | 4.087 | 2 | 105/1800 | 115/1800 | 90 | 100 | Electronically controlled high-pressure common rail"
+      ]
+    },
+    {
+      "n": 1014,
+      "title": "16M33燃气系列发电用发动机-潍柴动力官方网站",
+      "header": [
+        "| 机型 | 排量(L) | 单缸气门数 | 常用功率/转速(kWm/rpm) | 备用功率/转速(kWm/rpm) | 建议机组常用功率(kWe) | 建议机组备用功率（kWe） | 燃料"
+      ],
+      "rows": [
+        "| 16M33D1150A0BG | 52.3 | 4 | 1150/1500 | / | 1000 | / | 沼气",
+        "| 16M33D1280NG10 | 52.3 | 4 | 1280/1500 | / | 1100 | / | 天然气",
+        "| 16M33D1280A0AG | 52.3 | 4 | 1280/1500 | / | 1100 | / | 伴生气",
+        "| 16M33D1150A0AG | 52.3 | 4 | 1150/1500 | / | 1000 | / | 伴生气",
+        "| 16M33D1280NG11 | 52.3 | 4 | 1280/1800 | / | 1100 | / | 天然气",
+        "| 16M33D1150A0BG | 52.3 | 4 | 1150/1800 | / | 1000 | / | 沼气"
       ]
     }
   ]
