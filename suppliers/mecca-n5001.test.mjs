@@ -32,9 +32,10 @@ test("dòng chữ PDF: đúng 1.108 dòng có cột xi lanh, mỗi dòng là dò
 
 test("fact: chỉ xi lanh / dung tích, giá trị là chữ ô đúng cột của dòng nguồn, dòng có ô mã của động cơ", () => {
   // 1.724 của #1812 + 154 (C3: 77 dòng chữ PDF theo mã như in, MECCA_N5001_SUA) + 144 (C2: mã cột "Model (new)" của 72 dòng Yuchai đã
-  // ghép; chỉ khoá có trong danh mục vào modelFacts) — mecca-n5001-tiep.
-  assert.equal(R.facts.length, 2022);
-  assert.equal(new Set(R.facts.map((f) => f.model)).size, 846);
+  // ghép; chỉ khoá có trong danh mục vào modelFacts) — mecca-n5001-tiep; + 4 (xi lanh / dung tích của 2 dòng SP344CC, từ khi `isCode`
+  // nhận "SP344CC", catalogue-tiep-3 c).
+  assert.equal(R.facts.length, 2026);
+  assert.equal(new Set(R.facts.map((f) => f.model)).size, 847);
   for (const f of R.facts) {
     assert.ok(["cyl", "disp"].includes(f.key), f.key);
     assert.equal(f.supplierId, MECCA_TEXT.s); assert.equal(f.n, MECCA_TEXT.n);
@@ -78,7 +79,7 @@ test("modelFacts: fact vào động cơ của danh mục, chuẩn hoá ra đúng
   const F = modelFacts(cat, [MECCA]);
   const mine = [...F.values()].flat().filter((f) => f.byHand === "mecca-n5001");
   // 1.723 + 154 của C3 (khoá C2 không có trong danh mục chỉ-mecca nên không vào); một dung tích
-  assert.equal(mine.length, 1877); // một dung tích (YC6T660-D31 dòng 3138) trùng dòng SHEET_ROWS #1787
+  assert.equal(mine.length, 1881); // + 4 SP344CC (catalogue-tiep-3 c); một dung tích (YC6T660-D31 dòng 3138) trùng dòng SHEET_ROWS #1787
   for (const f of mine) {
     const { r, ok } = normFig(f);
     assert.ok(ok, `${f.key} ${f.value}`);

@@ -89,7 +89,8 @@ test("saonon: tên tổ máy \"S…CC\" (CCEC 50 Hz, catalogue-tiep-2 C3) là t�
   assert.equal(cc.filter((o) => o.kind === "engine").length, 33);
   const [a] = cc.filter((o) => o.genset === "S250CC" && o.kind === "engine");
   assert.deepEqual([a.model, a.other, a.freq, a.power], ["NT855-GA", "UCDI274J", 50, { standby: { kVA: 250, kW: 200 }, prime: { kVA: 225, kW: 180 } }]);
-  // bộ đọc chung: chỉ "S" + 2–4 số + "CC" cả ô; số + cc vẫn là dung tích, mẫu khác (YCM200CC, SP344CC) như cũ
-  assert.equal(C.isCode("S250CC"), true);
-  for (const x of ["250CC", "250 cc", "OHV 208cc", "YCM200CC", "SP344CC", "S2CC", "s250cc"]) assert.equal(C.isCode(x), false, x);
+  // bộ đọc chung (catalogue-tiep-3 c, Khoa duyệt 16/12/2026): chữ HOA liền số + "CC" cả ô là mã; số + cc (có dấu cách / chữ thường /
+  // không chữ trước số) vẫn là dung tích
+  for (const x of ["S250CC", "YCM200CC", "YCM1200CC", "SP344CC", "D8000CC", "D6CC", "DP222CC", "DP222 CC"]) assert.equal(C.isCode(x), true, x);
+  for (const x of ["250CC", "250 cc", "2500cc", "OHV 208cc", "s250cc", "Ycm200cc", "S 250CC", "SP344cc"]) assert.equal(C.isCode(x), false, x);
 });

@@ -34,7 +34,8 @@ test("mọi bản ghi của bảng trong danh sách có điện áp = số V c�
     assert.deepEqual(vs.map((sp) => [sp.titleCell, sp.label, sp.value]), [[x[2], `${v}V`, `${v}V`]], `n${t.n} ${o.model}`);
     k++;
   }
-  assert.equal(k, 1020);
+  // 1021: + bản ghi động cơ SP344CC của HD-100 (n107), có từ khi `isCode` nhận "SP344CC" (catalogue-tiep-3 c)
+  assert.equal(k, 1021);
 });
 
 test("không gán: n105 (tiêu đề 60 Hz, tên trang 50Hz → tần số trống), n119 (hai tần số), n111 (dòng tiêu đề không được lưu)", () => {
