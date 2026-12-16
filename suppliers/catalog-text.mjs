@@ -39,6 +39,10 @@ const SHAPES = {
   cyl: (c) => /^\d{1,2}[LV]$/.test(c),
   // a figure that may carry the catalogue's note mark "*" (saonon 2023 "242*": "вместимостью только двигателя")
   numStar: (c) => /^\d+(\.\d+)?\*?$/.test(c),
+  // cells of a row the PDF splits over lines, read only through a listed `joins` entry (catalogue-tiep-3): the catalogue prints "/"
+  // or "—" where it gives no figure (saonon "| S450CC | S450CCS | 450 | 360" + "| / | / | 87 | …": no prime rating); copied as printed
+  numNaD: (c) => NUM.test(c) || NA.test(c) || c === "—",
+  dimsNa: (c) => SHAPES.dims(c) || NA.test(c) || c === "—",
   any: () => true,
 };
 // The figure of a power cell (a bare figure, or one with its unit "41kVA" / "33kW"), for `fits` only.
@@ -109,7 +113,50 @@ const SC_DROP = {
     SC_CYL("| SC1000WCF | SC1000WCE | 900 | 800 | 8M33D1012E311 | 12 | 26.14 | 4300*1800*2000 | 6350 | 5500*2200*2450 | 7800", 12),
   ],
 };
-const sc = (label, freq, head, end) => ({ label, freq, start: head[0], head, header: SC_HEADER, shape: SC_SHAPE, power: [2, 3], kwOnly: true, above: [2, 3], keep: [0, 2, 3, 4, 5, 6, 7, 8, 9, 10], drop: SC_DROP[label] || [], ...(end ? { end } : {}) });
+// Rows whose line begins with a label or a line of the page's text printed beside the table (catalogue-tiep-3 a, Khoa duyệt 16/12/2026
+// cau-hoi soat-1783-1793-1795-1794 C1 "gỡ chữ dính khỏi ô đầu dòng": NGOẠI LỆ TƯỜNG MINH): "| 康明斯系列 | SC438DCF | …", "| 沃尔沃公司于1927年…
+// | Founded in 1927, … | SC150VF | …". Each line word for word with the number of cells of that text in front of the row (`strip`); the row is
+// the cells after them, checked as any row. A row whose cells fail (the size cell "40HQ" / "20ft container", SC675WCF printed without its
+// cylinder cell) stays out, listed; nothing is filled in.
+const SC_STRIP = {
+  "DCEC 50Hz (trang 01)": [
+    ["| 康明斯系列 | SC438DCF | SC438DCE | 375 | 350 | QSZ13-G2 | L6 | 13 | 3500*1350*2110 | 4200 | 4800*2100*2280 | 5400", 1],
+    ["| CUMMINS SERIES | SC450DCF | SC450DCE | 400 | 360 | QSZ13-G5 | L6 | 13 | 3500*1350*2110 | 4300 | 4800*2100*2280 | 5500", 1],
+  ],
+  "WEICHAI 50Hz": [
+    ["| 潍柴系列 | SC900WCF | SC900WCE | 800 | 720 | 8M33D890E200 | 8 | 26.14 | 4300*1800*2000 | 6200 | 5300*2200*2300 | 7100", 1],
+    ["| WEICHAI SERIES | SC900WCF | SC900WCE | 800 | 720 | 12M26D902E200 | 12 | 31.8 | 4500*1800*2200 | 6700 | 5500*2200*2450 | 7600", 1],
+  ],
+  "PERKINS 50Hz": [
+    ["| 珀金斯系列 | SC250PF | SC250PE | 220 | 200 | 1206A-E70TTAG3 | 6 | 7.01 | 2700*1100*1850 | 2300 | 3800*1300*2000 | 3380", 1],
+    ["| PERKINS SERIES | SC306PF | SC306PE | 270 | 245 | 1706A-E93TAG1 | 6 | 9.3 | 2700*1100*1850 | 2700 | 4200*1500*2100 | 3810", 1],
+    ["| 英国Perkins（珀金斯）发动机有限公司创建于1932 | Perkins Engines Company Limited, established in 1932, is | SC500PF | SC500PE | 440 | 400 | 2506C-E15TAG2 | 6 | 15.2 | 3500*1250*2120 | 3840 | 4800*1700*2280 | 5590", 2],
+    ["| 年，是全球领先的发动机制造商之一。全球网络超过 | one of world‘s leading engine manufacturers. With more than | SC600PF | SC600PE | 528 | 480 | 2806C-E18TAG1A | 6 | 18.13 | 3500*1250*2120 | 3940 | 4800*1700*2280 | 5690", 2],
+    ["| 118家，遍及180多个国家和地区，超过3,500个服务 | 118 global networks in more than 180 countries and regions, | SC650PF | SC650PE | 560 | 520 | 2806A-E18TAG2 | 6 | 18.13 | 3500*1250*2120 | 4150 | 4800*1700*2280 | 5900", 2],
+    ["| 网点提供产品支持，所有网点均秉承最严格的标准， | more than 3,500 service outlets provide product support. All | SC750PF | SC750PE | 660 | 600 | 4006-23TAG2A | 6 | 22.921 | 4100*1750*2210 | 4750 | 5800*2250*2500 | 7250", 2],
+    ["| 保证在世界每个角落的客户都可获得优质的服务。 | outlets adhere to the most stringent standards, ensuring | SC800PF | SC800PE | 720 | 640 | 4006-23TAG3A | 6 | 22.921 | 4100*1750*2210 | 4800 | 5800*2250*2500 | 7300", 2],
+  ],
+  "VOLVO PENTA 50Hz (trang 17–18)": [
+    ["| VOLVO PENTA SERIES | SC100VF | SC100VE | 88 | 80 | TAD531GE | 4 | 4.76 | 2050*900*1600 | 1350 | 2800*1100*1800 | 1830", 1],
+    ["| 沃尔沃系列 | SC150VF | SC150VE | 132 | 120 | TAD731GE | 6 | 7.15 | 2550*1050*1730 | 1800 | 3400*1100*1800 | 2500", 1],
+    ["| 50Hz | SC188VF | SC188VE | 165 | 150 | TAD732GE | 6 | 7.15 | 2600*1050*1730 | 1850 | 3800*1300*2050 | 2700", 1],
+    ["| 沃尔沃系列 | SC463VF | SC463VE | 407 | 370 | TAD16SOGE | 6 | 16.12 | 3200*1100*1900 | 3530 | 4200*1500*2100 | 4790", 1],
+    ["| VOLVO PENTA SERIES | SC600VF | SC600VE | 528 | 480 | TWD1652GE | 6 | 16.12 | 3350*1230*2300 | 3950 | 4800*1700*2280 | 5150", 1],
+    ["| 沃尔沃公司于1927年在瑞典哥德堡创建，是瑞典最大 | Founded in 1927, Volvo is Sweden‘s largest industrial com- | SC150VF | SC150VE | 132 | 120 | TAD88OVE | 6 | 7.7 | 2550*1050*1730 | 1800 | 3400x1100x1800 | 2500", 2],
+    ["| 的工业企业。沃尔沃一直全力致力于降低柴油机的油 | pa-ny. Volvo has been fully committed to reducing the fuel | SC188VF | SC188VE | 165 | 150 | TAD882VE | 6 | 7.7 | 2600*1050*1730 | 1850 | 3800*1300*2050 | 2700", 2],
+    ["| 耗和排放的研究。长期以来，它的三个核心价值 | consumption and emissions of diesel engines. For a long | SC250VF | SC250VE | 220 | 200 | TAD1181VE | 6 | 10.84 | 2660*1050*1730 | 2000 | 3800*1300*2050 | 2940", 2],
+    ["| 观——质量、安全、环保，一直与它的品牌紧密联 | time, its three core values - quality, safety, and environmental | SC313VF | SC313VE | 275 | 250 | TAD1382VE | 6 | 12.78 | 3120*1150*1900 | 3270 | 4200*1500*2100 | 4620", 2],
+    ["| 系。 | protection, have always been closely linked to its brand. | SC394VF | SC394VE | 347 | 315 | TAD1385VE | 6 | 12.78 | 3120*1150*1900 | 3400 | 4200*1500*2100 | 4720", 2],
+    ["| 沃尔沃系列柴油发电机组属于环保型机组，排放标准 | Volvo diesel generator sets are environmentally friendly units | SC100VF | SC100VE | 86 | 80 | TAD58OVE | 4 | 5.13 | 2050*900*1600 | 1350 | 2800x1100*1800 | 1830", 2],
+    ["| 达到欧川及EPA环保标准，其功率覆盖范围为80KW一 | with emission standards up to Euro Ill and EPA environmental | SC119VF | SC119VE | 104 | 95 | TAD581VE | 4 | 5.13 | 2200*920*1600 | 1450 | 3200*1100*1800 | 2080", 2],
+    ["| 550KW，具有性能可靠、马力强劲、绿色环保、冷启 | standards. Power ranges from 80KW to 550KW. The advan- | SC135VF | SC135VE | 118 | 108 | TAD582VE | 4 | 5.13 | 2200*920*1600 | 1450 | 3200*1100*1800 | 2080", 2],
+    ["| 动特性好、加载能力强、人性化的安全设计等优点， | tag es of reliable performance, strong horsepower, green | SC150VF | SC150VE | 132 | 120 | TAD880GE | 6 | 7.7 | 2550*1050*1730 | 1800 | 3400*1100*1800 | 2500", 2],
+    ["| 深得全球客户的青睐。 | environmental protection, cold start characteristics, strong | SC200VF | SC200VE | 176 | 160 | TAD881GE | 6 | 7.7 | 2600*1050*1730 | 1850 | 3800*1300*2050 | 2700", 2],
+    ["| loading capacity, humanized safety design and others have | SC250VF | SC250VE | 220 | 200 | TAD882GE | 6 | 7.7 | 2660*1050x1730 | 2000 | 3800*1300*2050 | 2940", 1],
+    ["| won the favor of customers all over the world. | SC300VF | SC300VE | 264 | 240 | TAD1380GE | 6 | 12.78 | 3120x1150x1900 | 3270 | 4200*1500*2100 | 4620", 1],
+  ],
+};
+const sc = (label, freq, head, end) => ({ label, freq, start: head[0], head, header: SC_HEADER, shape: SC_SHAPE, power: [2, 3], kwOnly: true, above: [2, 3], keep: [0, 2, 3, 4, 5, 6, 7, 8, 9, 10], drop: SC_DROP[label] || [], ...(SC_STRIP[label] ? { strip: SC_STRIP[label] } : {}), ...(end ? { end } : {}) });
 // Marker of the pages of two tables (catalogue-tiep-2 C5): every heading line of the page, word for word.
 const SC_H_DCEC = ["| DCEC | 50Hz","| DCEC | 60Hz","| 技术参数 Technical Parameters | 技术参数 Technical Parameters","| Open | Soundproof","| Engine | Cyl","| Displacement | Open TypeDimention","| Weight | Soundproof","| Weight | Open","| Soundproof | Engine","| Cyl | Displacement","| Open TypeDimention | Weight","| Soundproof | Weight","| Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","| 重量 | Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","重量","| 开架机型 | 静音机型","| 备用 | 常用","| 动力型号 | 数","| 静音尺寸 | 备用","| 常用 | 静音尺寸","| kW | kW","| L | mm","| Kg | mm","| Kg | 开架机型","| 静音机型 | kW | kW","| 动力型号 | 数","| L | mm","| Kg | mm","Kg"];
 const SC_H_YUCHAI = ["| YUCHAI | 50Hz","| YUCHAI | 60Hz","| 技术参数 Technical Parameters | 技术参数 Technical Parameters","| Open | Soundproof","| Engine | Cyl","| Displacement | Open TypeDimention","| Weight | Soundproof","| Open | Soundproof","| Engine | Cyl","| Displacement | Open TypeDimention","| Weight | Soundproof","Weight","| Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","| Weight 重量 | Type | Type","| ESP | PRP","| Model | 缸","| 排量 | 开架尺寸","| 重量 | TypeDimention","重量","| 开架机型 | 静音机型","| 备用 | 常用","| 动力型号 | 数","| 静音尺寸 | 开架机型","| 静音机型 | 备用","| 常用 | 动力型号","| 数 | 静音尺寸","| kW | kW","| L | mm","| Kg | mm","| Kg | kW | kW","| L | mm","| Kg | mm","Kg"];
@@ -196,9 +243,91 @@ const SN_DROP = {
 };
 // "S250CC" … "S1650CC" (CCEC, 50 Hz; 23 rows) were left out until the catalog's code reader took "250CC" for a displacement
 // (catalogue-tiep-2 C3: `SAONON_CC` of web/catalog.js `isCode`); they are read as every other row.
+// Rows the PDF splits over two to four lines (catalogue-tiep-3, Khoa duyệt 16/12/2026 cau-hoi soat-1783-1793-1795-1794 C1: NGOẠI LỆ
+// TƯỜNG MINH, không phải luật): each entry is the lines word for word, one right under the other; the cells of the lines in order make one
+// row of 16 cells, or two (a line of the CCEC | DCEC tables side by side, the right row cut onto the lines below: "| S800CC | … | LVI634B |
+// S400HC | … | QSZ13-G6" + "| — | 75.3 | HCI444FS"). The catalogue prints "/" or "—" where it gives no figure (no prime rating, no
+// fuel figure, no size): copied as printed (`numNaD` / `dimsNa`, these entries only), nothing worked out. Each row is checked as any
+// row (shape, model figure ↔ power, `known`), and against the Chinese / Russian edition of the sheet (coolant aside, as for every row):
+// a row an edition prints with other figures is left out (`SN_JOIN_DROP`). Any other split row is left out as before.
+const SN_JOIN_SHAPE = SN_SHAPE.map((x) => (x === "num" ? "numNaD" : x === "dims" ? "dimsNa" : x));
+const SN_JOINS = {
+  "20190627034437862": [
+    ["| S2500EC | S2500ECS | 2500 | 2000 | 2250 | 1800","| / | 6000*2660*2900 | 13000*3300*3400 | 16500 | 33500 | 3000 | QSK60-G21 | 280 | 242 | PI734H"],
+    ["| S2750EC | S2750ECS | 2750 | 2200 | 2500 | 2000","| / | 7200*2900*3830 | 13000*3500*4350 | 20000 | 38000 | 3000 | QSK78-G18 | 466 | 295 | LVSI804S"],
+    ["| S3000EC | S3000ECS | 3000 | 2400 | 2750 | 2200","| / | 7200*2900*3830 | 13000*3500*4350 | 20000 | 38000 | 3000 | QSK78-G9 | 466 | 295 | LVSI804S"],
+  ],
+  "20190627035242674": [
+    ["| S450CC | S450CCS | 450 | 360","| / | / | 87 | 3250×1120×1721 | 4500×1583×2100 | 2880 | 5360 | 1100 | NTAA855-G7A | 39 | 78 | HCI444F"],
+    ["| S650CC | S650CCS | 650 | 520","| / | / | 126 | 3350×1280×1934 | 4800×1683×2200 | 4150 | 6800 | 1200 | KTA19-G8 | 50 | 98 | HCI544E | S275HC | S275HCS | 275 | 220 | 250 | 200 | 54 | 2540×1018×1527 | 3600×1333×2040 | 2204 | 3619 | 573 | 6LTAA8.9-G3 | 28 | 35 | UCDI274K"],
+    ["| S688CC | S688CCS | 688 | 550","| / | / | 128 | 3525×1550×2032 | 5000×1983×2371 | 4220 | 6700 | 1700 | KTAA19-G6A | 50 | 122 | HCI544FS | S300HC | S300HCS | 300 | 240 | 275 | 220 | 58","| / | / | / | / | / | 6LTAA9.5-G3","| / | / | HCI444D"],
+    ["| S688CC | S688CCS | 688 | 550 | 625 | 500 | 140 | 4200×1805×2383 | 6058×2438×2896 | 6785 | 11900 | 1800 | KT38-G | 135 | 235 | HCI544FS | S350HC | S350HCS | 350 | 280 | 318 | 255 | 70","| / | / | / | / | / | 6LTAA9.5-G1","| / | / | HCI444ES"],
+    ["| S715CC | S715CCS | 713 | 570 | 650 | 520 | 145 | 3525×1550×2032 | 5000×1983×2371 | 6600 | 9000 | 1700 | QSKTAA19-G4 NR2 | 84 | 133 | HCI544F | S330HC | S330HCS | 330 | 264","| / | / | 69 | 2940×1000×1555 | 4300×1483×2145 | 3165 | 4152 | 883 | QSM11-G2","| — | 36.7 | HCI444D"],
+    ["| S800CC | S800CCS | 800 | 640 | 725 | 580 | 172 | 4200×1805×2383 | 6058×2438×2896 | 6785 | 11985 | 1800 | KT38-GA | 135 | 235 | LVI634B | S400HC | S400HCS | 400 | 320 | 360 | 288 | 82.1 | 3100×1360×2100 | 5000×1983×2371 | 3460 | 6345 | 1594 | QSZ13-G6","| — | 75.3 | HCI444FS"],
+    ["| S880CC | S880CCS | 880 | 705 | 800 | 640 | 169 | 4200×1805×2383 | 6058×2438×2896 | 7140 | 12350 | 1800 | KTA38-G2B | 135 | 235 | HCI634G | S450HC | S450HCS | 450 | 360 | 400 | 320 | 89.7 | 3200×1360×2100 | 5000×1983×2371 | 3600 | 6420 | 1594 | QSZ13-G7","| — | 75.3 | HCI444F"],
+    ["| S1250CC | S1250CCS | 1250 | 1000","| / | / | 210 | 4350×2090×2178 | 6058×2438×2896 | 8100 | 13417 | 1800 | KTA38-G9 | 135 | 283 | HCI634K"],
+    ["| S500HC | S500HCS | 500 | 400 | 450 | 360 | 93.7 | 3250×1360×2100 | 5000×1983×2371 | 3700 | 6450 | 1594 | QSZ13-G5","| — | 75.3 | HCI544C"],
+    ["| S88HC | S88HCS | 88 | 70 | 80 | 64","| / | / | / | / | / | / | QSB3.9-G3","| / | / | UCI224G"],
+    ["| S138HC | S138HCS | 138 | 110 | 125 | 100","| / | / | / | / | / | / | QSB5.9-G3","| / | / | UCI274E"],
+    ["| S1650CC | S1650CCS | 1650 | 1320","| / | / | 289 | 5200×2260×2510 | 12192×2438×2896 | 9522 | 18500 | 3000 | KTA50-G8 | 204 | 346 | PI734C | S198HC | S198HCS | 198 | 158 | 180 | 144","| / | / | / | / | / | / | QSB6.7-G4","| / | / | UCI274G"],
+    ["| S1650CC | S1650CCS | 1650 | 1320 | 1500 | 1200 | 309 | 5200×2260×2510 | 12192×2438×2896 | 9900 | 18500 | 3000 | KTA50-GS8 | 204 | 371 | PI734C | S275HC | S275HCS | 275 | 220 | 250 | 200","| / | / | / | / | / | / | QSB8.9-G4","| / | / | UCDI274K"],
+  ],
+  "20190627035317330": [
+    ["| S275JMI | S275JMIS | 275 | 220 | 250 | 200","| / | / | / | / | / | / | S6B-PTA","| / | / | UCDI274K"],
+    ["| S330JMI | S330JMIS | 330 | 264 | 300 | 240","| / | / | / | / | / | / | S6B-PTA2","| / | / | HCI444D"],
+    ["| S415JMI | S415JMIS | 413 | 330 | 375 | 300","| / | / | / | / | / | / | S6B3-PTA | 50 | 70 | HCI444FS"],
+    ["| S550JMI | S550JMIS | 550 | 440 | 500 | 400","| / | / | / | / | / | / | S6A3-PTAA | 80 | 115 | HCI544C"],
+    ["| S650JMI | S650JMIS | 650 | 520 | 575 | 460","| / | 3600×1610×2180 | 5000×1900×2500 | 5300 | 7000 | 1200 | S6R-PTA | 94 | 135 | HCI544E"],
+    ["| S2500JMI | S2500JMIS | 2500 | 2000 | 2250 | 1800","| / | 5900×2200×2550 | 12192×2438×2896 | 15900 | 23900 | 3000 | S16R2-PTAW | 290 | 453 | PI734H"],
+  ],
+  "20190627042228893": [
+    ["| S480YC | S480YCS","| / | / | 437.5 | 350 | 92.8 | 3500*1400*1800 | 4400*1600*2000 | 3261 | 3867 | 900 | YC6K570-D30 | 32 | 70 | HCI544C"],
+  ],
+  "20190627043534034": [
+    ["| S275CC6 | S275CC6S | 275 | 220","| / | / | 60.4 | 3000×1054×1758 | 4300×1483×2145 | 2485 | 4120 | 960 | NT855-GA | 39 | 60.6 | UCI274H"],
+    ["| S750CC6 | S750CC6S | 750 | 600","| / | / | 142 | 3525×1550×2032 | 5000×1983×2371 | 4100 | 6800 | 1700 | KTAA19-G6A | 50 | 122 | HCI544E"],
+    ["| S375HC6 | S375HC6S | 375 | 300 | 344 | 275 | 77 | 2940×1000×1555 | 4300×1483×2145 | 3090 | 4127 | 883 | QSM11-G2","| — | 36.7 | HCI444D | S1030CC6 | S1030CC6S | 1030 | 825 | 938 | 750 | 206 | 4200×1805×2383 | 6058×2438×2896 | 7130 | 12834 | 1800 | KTA38-G2B | 135 | 235 | LVI634B"],
+    ["| S440CC6 | S440CC6S | 438 | 350 | 395 | 315 | 89.2 | 3100×1360×2100 | 5000×1983×2371 | 3460 | 6345 | 1594 | QSZ13-G6","| — | 75.3 | HCI444ES"],
+    ["| S460HC6 | S460HC6S | 460 | 368 | 450 | 360 | 95.2 | 3250×1360×2100 | 5000×1983×2371 | 3600 | 6400 | 1594 | 6ZTAA13-G4 | 45 | 55 | HCI444FS | S1375CC6 | S1375CC6S | 1375 | 1100","| / | / | 255.3 | 4200×1805×2244 | 6058×2438×2896 | 8610 | 15030 | 1800 | KTA38-G9 | 135 | 283 | HCI634J"],
+    ["| S500HC6 | S500HC6S | 500 | 400 | 450 | 360 | 90.7 | 3200×1360×2100 | 5000×1983×2371 | 3600 | 6430 | 1594 | QSZ13-G2","| — | 75.3 | HCI444FS | S1575CC6 | S1575CC6S | 1575 | 1260 | 1375 | 1100 | 281.5 | 5000×1850×2343 | 12192×2438×2896 | 9150 | 17020 | 3000 | KTA50-G3 | 177 | 291 | HCI634K"],
+    ["| S500HC6 | S500HC6S | 500 | 400 | 450 | 360 | 101.8 | 3200×1360×2100 | 5000×1983×2371 | 3600 | 6430 | 1594 | QSZ13-G7","| — | 75.3 | HCI444FS"],
+    ["| S550HC6 | S550HC6S | 550 | 440 | 500 | 400 | 104.8 | 3200×1360×2100 | 5000×1983×2371 | 3600 | 6430 | 1594 | QSZ13-G3","| — | 75.3 | HCI444F"],
+    ["| S1875CC6 | S1875CC6S | 1875 | 1500","| / | / | 327 | 5200×2260×2510 | 12192×2438×2896 | 9590 | 18200 | 3000 | KTA50-G9 | 204 | 291 | PI734C"],
+    ["| S550HC6 | S550HC6S | 550 | 440 | 500 | 400 | 102.7 | 3200×1360×2100 | 5000×1983×2371 | 3600 | 6430 | 1594 | QSZ13-G5","| — | 75.3 | HCI444F"],
+  ],
+  "20190627043645877": [
+    ["| S70EP6 | S70EP6S | 70 | 56","| / | / | 16.3 | 2240×850×1320 | 2500×1133×1566 | 925 | 1590 | 300 | 1104D-44TG1 | 8.4 | 13.2 | LSA42.3M8"],
+    ["| S80EP6 | S80EP6S | 80 | 64","| / | / | 18.7 | 2240×850×1320 | 2700×1133×1666 | 940 | 1780 | 300 | 1104D-E44TG1 | 8.4 | 13.2 | LSA42.3L9"],
+    ["| S100EP6 | S100EP6S | 100 | 80","| / | / | 23.69 | 2240×850×1320 | 2700×1133×1666 | 1014 | 1805 | 300 | 1104D-E44TAG1 | 8 | 17 | LSA44.3S3"],
+    ["| S125EP6 | S125EP6S | 125 | 100","| / | / | 27.77 | 2240×850×1320 | 2700×1133×1666 | 1254 | 1805 | 300 | 1104D-E44TAG2 | 8 | 17 | LSA44.3S4"],
+    ["| S438EP6 | S438EP6S | 438 | 350","| / | / | 90.3 | 3200×1206×1980 | 4500×1583×2200 | 2955 | 4774 | 1200 | 2206D-E13TAG2 | 40 | 51.4 | LSA46.3L10"],
+    ["| S500EP6 | S500EP6S | 500 | 400","| / | / | 94 | 3200×1206×1980 | 4500×1583×2200 | 2985 | 4800 | 1200 | 2206D-E13TAG3 | 40 | 51.4 | LSA46.3L11"],
+    ["| S550EP6 | S550EP6S | 550 | 440","| / | / | 97.8 | 3500×1540×1850 | 4700×1583×2200 | 3375 | 5089 | 1200 | 2506D-E15TAG1 | 62 | 58 | LSA47.2S4"],
+    ["| S688EP6 | S688EP6S | 688 | 550","| / | / | 121.6 | 3500×1540×2050 | 4700×1983×2200 | 3680 | 5911 | 1450 | 2506C-E15TAG4 | 62 | 58 | LSA47.2M7"],
+    ["| S688EP6 | S688EP6S | 688 | 550","| / | / | 121.6 | 3500×1540×2050 | 4700×1983×2200 | 3680 | 5911 | 1450 | 2806C-E18TAG1A | 87 | 61 | LSA47.2M7"],
+    ["| S750EP6 | S750EP6S | 750 | 600","| / | / | 139.7 | 3500×1540×2050 | 4700×1983×2200 | 3769 | 5960 | 1450 | 2806C-E18TAG3 | 87 | 61 | LSA47.2M8"],
+  ],
+};
+// Joined rows an edition prints otherwise (soát chéo EN ↔ CN ↔ RU of catalogue-tiep-3; coolant not compared): left out, nothing chosen.
+const SN_JOIN_DROP = {
+  "20190627035242674": [
+    ["| S275HC | S275HCS | 275 | 220 | 250 | 200 | 54 | 2540×1018×1527 | 3600×1333×2040 | 2204 | 3619 | 573 | 6LTAA8.9-G3 | 28 | 35 | UCDI274K", "bản Nga 20190716044241180 in S275HC với 6LTAA8.9-G2, 53 L/h, 1985 / 3400 kg, dầu 24"],
+    ["| S350HC | S350HCS | 350 | 280 | 318 | 255 | 70 | / | / | / | / | / | 6LTAA9.5-G1 | / | / | HCI444ES", "bản Nga 20190716044241180 in S350HC 350 | 280 | 312 | 250 | 69 với QSM11-G2"],
+    ["| S330HC | S330HCS | 330 | 264 | / | / | 69 | 2940×1000×1555 | 4300×1483×2145 | 3165 | 4152 | 883 | QSM11-G2 | — | 36.7 | HCI444D", "bản Nga 20190716044241180 in cùng động cơ / tiêu hao / kích thước / khối lượng dưới tên S350HC 350 | 280 | 312 | 250"],
+    ["| S275HC | S275HCS | 275 | 220 | 250 | 200 | / | / | / | / | / | / | QSB8.9-G4 | / | / | UCDI274K", "bản Nga 20190716044241180 in S275HC với 6LTAA8.9-G2 và đủ số"],
+  ],
+  "20190627043534034": [
+    ["| S1875CC6 | S1875CC6S | 1875 | 1500 | / | / | 327 | 5200×2260×2510 | 12192×2438×2896 | 9590 | 18200 | 3000 | KTA50-G9 | 204 | 291 | PI734C", "bản Trung 20190627113837018 và bản Nga 20190716051021274 in đầu phát PI734B"],
+  ],
+  "20190627043645877": [
+    ["| S688EP6 | S688EP6S | 688 | 550 | / | / | 121.6 | 3500×1540×2050 | 4700×1983×2200 | 3680 | 5911 | 1450 | 2506C-E15TAG4 | 62 | 58 | LSA47.2M7", "bản Trung 20190627113957127 và bản Nga 20190716051111102 in 146 L/h, cách âm 4700×1583×2200, 3617 / 5283 kg"],
+  ],
+};
 const snFile = (file, label, freq, alt, head) => ({ file, model: SN_MODEL, sections: [{ label, freq, start: head[0], head, header: snHeader(alt), shape: SN_SHAPE,
   power: [2, 3, 4, 5], keep: [0, 2, 3, 4, 5, 12, 15, 6, 7, 9, 8, 10, 11, 13], side: true,
-  drop: [...(SN_DROP[file] || []).map(([line, why]) => ({ line, why: `các bản in khác số: ${why}` }))] }] });
+  drop: [...(SN_DROP[file] || []).map(([line, why]) => ({ line, why: `các bản in khác số: ${why}` })),
+    ...(SN_JOIN_DROP[file] || []).map(([line, why]) => ({ line, why: `dòng ghép (PDF tách dòng), các bản in khác số: ${why}` }))] }],
+  ...(SN_JOINS[file] ? { joins: SN_JOINS[file].map((lines) => ({ section: label, lines, shape: SN_JOIN_SHAPE })) } : {}) });
 CATALOG_TEXT.saonon = [
   snFile("20190627034437862", "DIESEL GENSET POWERED BY IMPORTED CUMMINS", 50, "STAMFORD", ["DIESEL GENSET","POWERED BY IMPORTED CUMMINS","| General Specification | Engine Specification","Alternator Model","| Standby power | Prime Power","| Cons | Dimension | Dimension","| Weight | Weight","fuel tank","| Silent | Lube","Coolant","| Open Type | Silent Canopy | 100%","| （Open Type） | （Silent Canopy）","| Open Type | Canopy","| capacity | Engine Model","| Capacity | Capacity","STAMFORD","| kVA | kW","| kVA | kW","| （L/h） | L×W×H（mm）","| L×W×H(mm) | （kg） | （kg）","| （L） | (L) | (L)"]),
   snFile("20190627035137518", "DIESEL GENSET POWERED BY PERKINS", 50, "LEROYSOMER", ["DIESEL GENSET","POWERED BY PERKINS","| General | Specification","| Engine | Specification","Alternator Model","| Standby | Prime Power","| power | Cons","| Dimension | Dimension","| Weight | Weight","| fuel tank | Lube","Coolant","| Open Type | Silent | 100%","| （Open Type） | （Silent Canopy）","| Open Type | Silent","| capacity | Engine","| Model | Capacity","| capacity | LEROYSOMER","| Canopy | （L/h）","| L×W×H（mm） | L×W×H(mm)","| （kg） | Canopy","| （L） | (L) | (L)","| kVA | kW","| kVA | kW","（kg）"]),
@@ -229,7 +358,28 @@ const SN23_H_SC = ["| 50Hz 3Ph | 400V Pf0.8", "| Резервная | Основ
 const SN23_H_YC = ["50Hz 3Ph 400V Pf0.8", "| Резервная | Основная", "| Стандартная | форма.", "| Беззвучный режим. | Мотор!", "Генератор.", "| мощность | мощность", "Расход", "| Стандартная | топлив", "| модель | 100%", "| Внешний размер | вес | вес", "| Цилиндров | Ёмкость", "| S | YC Cер", "| экипажа | kVA", "| kW | kVA", "| kW | (L/h)", "| Внешний размер | Модель двигателя", "| объём | счита Ёмкостьохлаждающей", "Модель", "машинного жидкости", "| L×W×H (mm) | (kg)", "| L×W×H (mm) | (kg)", "| (L) | генератора", "маслаL)"];
 const SN23_H_SM = ["| 50Hz | 3Ph 400V Pf0.8 | 50Hz 3Ph | 400V Pf0.8", "| Резервная | Основная", "| Расход | Стандартная", "| форма. | Беззвучный режим.", "| Мотор! | Генератор.", "| Резервная | Основная", "| Расход | Мото", "| р! | Генератор.", "| мощность | мощность | мощность | мощность", "| Стандартная | топлив", "| Стандартная | топлив", "| модель | 100%", "| Внешний размер | вес", "| Внешний размер | вес", "| Цилиндров Ёмкость | Ёмкость", "| Модель | модель | 100%", "| Ёмкость | Ёмкость", "Модель", "| экипажа | kVA", "| kW | kVA", "| kW | Модель двигателя", "| объём | счита машинногоохлаждающей", "| экипажа | kVA", "| kW | kVA", "| kW | (L/h)", "| Модель двигателя | объём", "| Цилиндров | машинного", "охлаждающей", "| (L/h) | L×W×H (mm)", "| (kg) | L×W×H (mm)", "| (kg) | маслаL)", "| жидкости генератора | счита", "| маслаL) | жидкости", "генератора", "| (L) | (L)"];
 const sn23 = (label, head, extra) => ({ label, freq: 50, start: head[0], head, header: SN23_HEADER, shape: SN23_SHAPE, power: [1, 2, 3, 4], keep: SN23_KEEP, ...extra });
-CATALOG_TEXT.saonon.push({ file: SN23, model: SN_MODEL, known: false, sections: [
+// Rows of the SC table the PDF splits in two (catalogue-tiep-3 b, Khoa duyệt 16/12/2026: NGOẠI LỆ TƯỜNG MINH, như `joins` deman): "| S650CC |
+// 650 | 520" + "| / | / | 126 | …" (standby only: "/" in both prime cells, copied as printed) and "| S2750EC | … | 17000" + "| / | / |
+// QSK60-G23 | …" ("/" in the silent size / weight cells). S2250EC / S2500EC print the model and its standby kVA in one cell ("S2500EC
+// 2500", the old `-layout` tables n2036 / n2037 print the same two words) and the first line of S2250EC begins with a line of the
+// page's list: `row` gives the cells written — the cells of the two lines in order, that cell split in two, the page text left out.
+// The old one-row tables n2020 / 2021 / 2029 / 2036–2039 (`-layout`, same URL) are removed by hand as for C4 (every old cell is in
+// the new row). S2000CC ("S2000CC 2000" on ONE line), S2500SSM (cells run together) and S1375SSM (fuel "2266") keep their old table.
+const SN23_JOIN_CC = SN23_SHAPE.map((x, i) => (i === 3 || i === 4 ? "numNaD" : x));
+const SN23_JOIN_EC = SN23_SHAPE.map((x, i) => (i === 8 ? "dimsNa" : i === 9 ? "numNaD" : x));
+const sn23Join = (shape, lines, row) => ({ section: "SC Cер", lines, shape, ...(row ? { row } : {}) });
+const SN23_JOINS = [
+  sn23Join(SN23_JOIN_CC, ["| S650CC | 650 | 520", "| / | / | 126 | 3450*1380*1900 | 4000 | 4650*1744*2434 | 5680 | KTA19-G8 | 18.9 | 6L | 50 | 98 | S5L1D-E4"]),
+  sn23Join(SN23_JOIN_CC, ["| S688CC | 688 | 550", "| / | / | 128 | 3650*1500*2105 | 4100 | 5000*1844*2534 | 5850 | KTAA19-G6A | 18.9 | 6L | 50 | 122 | S5L1D-F4"]),
+  sn23Join(SN23_JOIN_CC, ["| S1250CC | 1250 | 1000", "| / | / | 210 | 4350*2035*2320 | 7200 | 6400*2294*2604 | 10500 | KTA38-G9 | 37.8 | 12V | 135 | 289 | S6L1D-F4"]),
+  sn23Join(SN23_JOIN_EC, ["| комплектующих, поэтому продукция имеет низкую себестоимость | S2250EC 2250 | 1800 | 2000 | 1600 | 434 | 6000*2500*3000 | 16000", "| / | / | QSK60-G4 | 60 | 16V | 280 | 242* | S7L1D-G4"],
+    "| S2250EC | 2250 | 1800 | 2000 | 1600 | 434 | 6000*2500*3000 | 16000 | / | / | QSK60-G4 | 60 | 16V | 280 | 242* | S7L1D-G4"),
+  sn23Join(SN23_JOIN_EC, ["| S2500EC 2500 | 2000 | 2250 | 1800 | 449 | 6200*2500*3000 | 16500", "| / | / | QSK60-G8 | 60 | 16V | 280 | 242* | S7L1D-H4"],
+    "| S2500EC | 2500 | 2000 | 2250 | 1800 | 449 | 6200*2500*3000 | 16500 | / | / | QSK60-G8 | 60 | 16V | 280 | 242* | S7L1D-H4"),
+  sn23Join(SN23_JOIN_EC, ["| S2750EC | 2750 | 2200 | 2500 | 2000 | 497 | 6500*2568*2767 | 17000", "| / | / | QSK60-G23 | 60 | 16V | 280 | 242* | S7L1D-J4"]),
+  sn23Join(SN23_JOIN_EC, ["| S3000EC | 3000 | 2400 | 2750 | 2200 | 528 | 6950*2744*3318 | 22000", "| / | / | QSK78-G9 | 78 | 18V | 466 | 295* | LVSI804S"]),
+];
+CATALOG_TEXT.saonon.push({ file: SN23, model: SN_MODEL, known: false, joins: SN23_JOINS, sections: [
   // page 01 prints its list "1 Международный известный бренд…" beside the last rows: the line is 1–2 cells of that text + the
   // 16 cells of the row (S1375CC … S1875CC); the row is the 16 cells at the end, checked as any row.
   sn23("SC Cер", SN23_H_SC, { parts: { 16: [0], 17: [1], 18: [2] } }),
@@ -639,13 +789,23 @@ export function readCatalog(spec, text, base) {
     const groups = s.twin ? [{ freq: s.freq, rows: [] }, { freq: s.twin, rows: [] }] : [{ freq: s.freq, rows: [] }];
     const body = lines.slice(at + s.head.length, stop);
     let last = null; // the row kept last ({ g, row, line }), for `fragments`
-    let skip = -1, shape = s.shape; // `joins`: the second line of a listed pair (read with the first), and the pair's own shapes
+    let skip = -1, shape = s.shape; // `joins`: the lines after the first of a listed entry (read with it), and the entry's own shapes
     for (const [bi, raw] of body.entries()) {
-      if (bi === skip) continue;
+      if (bi <= skip) continue;
       let l = raw.trim();
       shape = s.shape;
-      const jn = (spec.joins || []).find((j) => j.section === s.label && j.first === l && (body[bi + 1] || "").trim() === j.second);
-      if (jn) { l = `${jn.first} | ${jn.second.replace(/^\|\s*/, "")}`; skip = bi + 1; shape = jn.shape; }
+      // `lines` (catalogue-tiep-3): two to four lines, each word for word, one right under the other; the row(s) read are the cells of
+      // the lines in order (a line of 2 × n cells is two rows, as `side`); `row` (saonon 2023): the cells written when the PDF prints
+      // the model and its first figure in one cell ("S2250EC 2250"), listed word for word with the lines it comes from.
+      const jn = (spec.joins || []).find((j) => j.section === s.label && (j.lines ? j.lines.every((x, k) => (body[bi + k] || "").trim() === x) : j.first === l && (body[bi + 1] || "").trim() === j.second));
+      if (jn) {
+        const ls = jn.lines || [jn.first, jn.second];
+        l = jn.row || ls.map((x, k) => (k ? x.replace(/^\|\s*/, "") : x)).join(" | ");
+        skip = bi + ls.length - 1; shape = jn.shape;
+      }
+      // `strip` (senci, catalogue-tiep-3): a listed line word for word, minus the cells of page text printed in front of its row
+      const st = (s.strip || []).find(([x]) => x === l);
+      if (st) l = `| ${cellsOf(l).slice(st[1]).join(" | ")}`;
       // `fragments` (deman "Yuchai Generator Set": "| DM1100YC | … | YC12VTD1350-D3 | 12" + "| Contact | us" + "0", where the
       // 600kW-3000kW PDF prints "YC12VTD1350-D30"): a line of one bare figure followed by a row (a page number is followed by
       // the page header, never by a row) is a piece of the row kept before it: that row is left out, listed (its cells are not
@@ -736,7 +896,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     const old = (rec.sources || []).filter((s) => s.n >= FIRST && s.url === url).map((s) => s.n);
     rec.sources = (rec.sources || []).filter((s) => !old.includes(s.n));
     rec.specTables = (rec.specTables || []).filter((t) => !old.includes(t.n));
-    const have = rec.specTables.flatMap((t) => t.rows).map((r) => new Set(C.cellsOf(r).map((c) => C.keyOf(c.trim()))));
+    // `known` = on the WEB pages (n < 5001): a row another catalog of the supplier also prints (saonon 2019 ↔ 2023 n5009) is kept —
+    // reading the files again in another order must not drop rows (catalogue-tiep-3: S110HC / S200HC / S220HC of n5003)
+    const have = rec.specTables.filter((t) => t.n < FIRST).flatMap((t) => t.rows).map((r) => new Set(C.cellsOf(r).map((c) => C.keyOf(c.trim()))));
     const { tables, dropped, missing } = readCatalog(spec, text, base);
     if (missing.length) { console.error(`${id}: không thấy mục ${missing.join("; ")} (dấu nhận không khớp chữ)`); process.exit(1); }
     let onWeb = 0;
